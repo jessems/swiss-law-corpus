@@ -1,960 +1,1136 @@
 ---
 jurisdiction: "TI"
 number: "416.110"
-title: "Regolamento della Legge sull’orientamento scolastico e professionale e sulla formazione professionale e continua (Lorform)"
+title: "Regolamento della formazione professionale e continua"
 lang: "it"
-version: "2014-03-14"
-source: "https://www.lexfind.ch/tolv/108611/it"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/108617/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20451"
 format: "pdf"
 ---
 
 5.2.1.1.1
 Regolamento
-della Legge sull’orientamento scolastico e professionale
-e sulla formazione professionale e continua (Lorform)
-(del 1° aprile 2008)
+della formazione professionale e continua
+(del 1° luglio 2014)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamate:
-la Legge federale sulla formazione professionale del 13 dicembre 2002 (LFPr);
-l’Ordinanza federale sulla formazione professionale del 19 novembre 2003 (OFPr);
-la Legge sull’orientamento scolastico e professionale e sulla formazione professionale e
-continua del 4 febbraio 1998 (Lorform), modifica del 17 ottobre 2007,
 decreta:
-Capitolo primo
+TITOLO I
 Disposizioni generali
-Dipartimento competente
-1Dipartimento competente ai sensi della Lorform è il Dipartimento dell’educazione della
+Direzione generale della formazione professionale
+1La direzione generale della formazione professionale compete al Consiglio di Stato,
 Art. 1
-cultura e dello sport (in seguito Dipartimento).
-2Esso esercita tutti i compiti previsti dalla Lorform per il tramite della Divisione della formazione
-professionale (in seguito Divisione) e dell’Ufficio dell’orientamento scolastico e professionale; per
-le decisioni di natura finanziaria valgono i limiti di credito previsti dall’art. 89 del Regolamento.
-3La Divisione emana le prescrizioni relative allo svolgimento dei suoi compiti.
+che la esercita per mezzo del Dipartimento dell’educazione, della cultura e dello sport (di seguito
+Dipartimento).
+2Il Dipartimento esercita le competenze delegate per mezzo della Divisione della formazione
+professionale (di seguito Divisione) e degli uffici ad essa sottoposti, in specie degli uffici di
+formazione ovvero:
+a) l’Ufficio della formazione industriale, agraria, artigianale e artistica;
+b) l’Ufficio della formazione commerciale e dei servizi;
+c) l’Ufficio della formazione sanitaria e sociale.
 Collaborazioni
-1Nell’esecuzione dei suoi compiti il Dipartimento si vale anche della collaborazione dei
+1Nell’esecuzione dei suoi compiti di formazione professionale il Dipartimento si avvale
 Art. 2
-comuni.
-2I servizi del Dipartimento collaborano con tutti i servizi dello Stato confrontati con problemi di
+anche della collaborazione dei Comuni.
+2Il Dipartimento e i suoi servizi collaborano con tutti i servizi dello Stato confrontati con problemi di
 formazione professionale e continua, segnatamente nel campo della promozione
 dell’occupazione.
-Servizio per documentazione
-e sussidi didattici
-1Il servizio per documentazione e sussidi didattici predispone traduzione, elaborazione
-Art. 3
-e stampa di sussidi didattici.
-2Il servizio opera su mandato di prestazione della Divisione sulla base dell’auto-finanziamento e
-con l’obiettivo di prezzi alla portata degli allievi o delle aziende.
-3Esso è autorizzato a prelevare nelle scuole contributi forfetari per allievo.
-4La traduzione o l’elaborazione di sussidi didattici è affidata di regola a docenti delle scuole
-professionali.
-Servizio «Lingue e stage all’estero»
-Art. 4
-La promozione dello scambio di apprendisti e studenti fra le regioni linguistiche, nonché
-degli studi linguistici e dei periodi di pratica fuori Cantone è affidata al servizio «lingue e stage
-all’estero»(LSE).
-Provvedimenti per regioni e gruppi sfavoriti
-1Fra i provvedimenti a favore di regioni sfavorite, sono compresi, in particolare:
-Art. 5
-a) corsi di formazione continua in loco;
-b) la facilitazione dell’accesso all’insegnamento a distanza;
-c) l’insegnamento professionale a distanza durante periodi limitati per gli apprendisti.
-2Fra i provvedimenti a favore di gruppi sfavoriti sono compresi, in particolare:
-a) corsi di recupero per l’illettrismo;
-b) corsi e attività di reinserimento professionale per adulti.
-
-3Per
-
-i gruppi di giovani a rischio nella formazione è istituito il servizio Case Management
-1
-Formazione Professionale (CM FP).
-4Il servizio ha lo scopo di far ottenere ai giovani seguiti un titolo professionale di base nel
-2
-secondario II.
-Norme per la qualità riconosciute
-1Sono riconosciuti ai fini dell’erogazione di sussidi i sistemi per la gestione e lo sviluppo
-Art. 6
-della qualità certificati secondo:
-a) le rispettive norme ISO per le attività di formazione professionale di base, nonché superiore
-scolastica;
-b) la norma eduQua per le attività di formazione:
-1. superiore non scolastica;
-2. continua.
-2La Divisione può riconoscere altri sistemi.
-Convalida di prestazioni di formazione
-Art. 7
-La decisione sulla convalida di prestazioni di formazione già fornite spetta:
-a) alla Divisione nel caso di riduzioni individuali dei cicli di formazione con contratto di tirocinio;
-b) alle direzioni delle scuole negli altri casi.
-Servizio per il bilancio delle competenze
-1La consulenza per la raccolta, il bilancio e la certificazione delle competenze è affidata
-Art. 8
-al servizio per le procedure di qualificazione degli adulti.
-2Nel servizio operano esperti dell’insegnamento professionale agli adulti e orientatori scolastici e
-professionali.
-3Per le tariffe delle prestazioni erogate il servizio si conforma a quelle adottate intercantonalmente.
-4La Divisione emana le disposizioni per:
-a) ammissione, svolgimento, conclusione e tariffa della procedura;
-b) affido a terzi della consulenza e della raccolta per il bilancio delle competenze.
-Capitolo secondo
+TITOLO II
 Formazione professionale di base
-Sezione I
+Capitolo primo
 Pretirocinio
-Pretirocinio
-1Il pretirocinio dura di regola un anno.
-Art. 9
-2Il pretirocinio alterna periodi di formazione scolastica teorica a pratica in laboratori scolastici e
+Principi
+1Il pretirocinio è destinato ad allievi di ambo i sessi che, assolto l’obbligo scolastico,
+Art. 3
+non sono in grado di iniziare un tirocinio.
+2Esso dura di regola un anno e si articola, a seconda delle ragioni alla base dell’impossibilità di
+iniziare il tirocinio, in tre tipologie:
+a) pretirocinio di orientamento, per allievi che non hanno maturato una scelta definitiva di
+formazione professionale o non hanno trovato un posto di tirocinio;
+b) pretirocinio di motivazione, per allievi al beneficio di provvedimenti della legge federale
+sull’assicurazione obbligatoria contro la disoccupazione e l’indennità per insolvenza del 25
+giugno 1982 (LADI);
+c) pretirocinio di integrazione, per allievi immigrati con difficoltà linguistiche.
+3Il pretirocinio alterna periodi di formazione scolastica teorica, a pratica in laboratori scolastici e
 stage in aziende o corsi interaziendali.
-3Sull’arco dell’anno la parte di pratica deve raggiungere di regola mediamente tre giorni su cinque
+4Nell’arco dell’anno la parte di pratica deve raggiungere di regola mediamente tre giorni su cinque
 della settimana.
-4Al termine del pretirocinio è rilasciato un attestato con le valutazioni della parte scolastica e della
-parte pratica giudicabile.
-Sezione II
-Assunzione di apprendisti
+Procedura di ammissione
+1La domanda di ammissione al pretirocinio deve essere presentata alla Divisione.
+Art. 4
+2Alla domanda di ammissione devono essere allegati, a seconda dell’indirizzo:
+a) per gli allievi che hanno frequentato le scuole cantonali, il giudizio motivato dell’orientatore
+professionale sull’opportunità di seguire tale corso;
+b) le attestazioni dei servizi cantonali del mercato del lavoro;
+c) il rapporto delle autorità scolastiche attestante l’iter scolastico seguito dal richiedente.
+
+3La Divisione esamina la domanda, se del caso chiede informazioni alle autorità scolastiche che
+
+conoscono il richiedente e decide sull’ammissione al pretirocinio dandone comunicazione alle parti
+interessate.
+Insegnamento e periodi di pratica
+1L’insegnamento viene impartito da docenti particolarmente qualificati nell’ambito di un
+Art. 5
+istituto scolastico specifico.
+2Esso comprende materie di cultura generale e di orientamento professionale, secondo un
+programma commisurato alle attitudini degli allievi e si conclude con una valutazione.
+3Alla fine dell’anno scolastico l’istituto trasmette alla Divisione un rapporto dettagliato che attesta il
+grado di preparazione nelle materie scolastiche e le possibilità di collocamento professionale degli
+allievi.
+4I periodi di pratica (stages professionali) si possono tenere in aziende pubbliche o private, come
+pure nei centri professionali riconosciuti dall’autorità cantonale.
+Frequenza
+Art. 6
+L’allievo ammesso al pretirocinio deve presenziare regolarmente alle attività
+scolastiche e lavorative proposte.
+Orientamento e collocamento
+1L’allievo in pretirocinio compie ogni sforzo d’intesa con i docenti, gli orientatori
+Art. 7
+professionali ed eventualmente gli ispettori del tirocinio, affinché entro il termine dell’anno possa
+stipulare un contratto di tirocinio.
+2Se durante il corso, prima della fine dell’anno scolastico, egli sottoscrive un contratto di tirocinio,
+viene esonerato dalla frequenza al pretirocinio.
+Attestato
+Art. 8
+Alla fine del corso la Divisione rilascia all’allievo un attestato di frequenza in cui sono
+indicati i giorni di scuola, le materie trattate, gli stages seguiti e le valutazioni della parte scolastica
+e della parte pratica valutabile.
+Capitolo secondo
+Contratto di tirocinio e ordinanza in materia di formazione
 Termine di assunzione
-1L’assunzione di un apprendista deve avvenire al più tardi con l’inizio dell’anno
+1L’assunzione di una persona in formazione deve avvenire al più tardi con l’inizio
+Art. 9
+dell’anno scolastico.
+2Per fondati motivi l’assunzione può avvenire più tardi, fino al 31 ottobre; successivamente ciò è
+possibile solo con l’autorizzazione della Divisione.
+Contratto
+1Il contratto di tirocinio per l’assunzione di una persona in formazione deve essere
 Art. 10
-scolastico.
-2Assunzioni possono avvenire più tardi per fondati motivi fino al 31 ottobre, successivamente solo
-con l’autorizzazione della Divisione.
-Contratto di tirocinio
-1Il contratto di tirocinio per l’assunzione di un apprendista deve essere inoltrato alla
-Art. 11
-Divisione in tre esemplari sui moduli ufficiali prima dell’inizio del tirocinio.
-
-1
-2
-
-Cpv. introdotto dal R 11.3.2014; in vigore dal 14.3.2014 - BU 2014, 135.
-Cpv. introdotto dal R 11.3.2014; in vigore dal 14.3.2014 - BU 2014, 135.
-
-2Al contratto di tirocinio deve essere allegata la notifica di assunzione; questa deve pervenire al
-
-più presto alla Divisione anche se il contratto non è ancora stato perfezionato, per consentire la
-convocazione dell’apprendista a scuola.
-3La Divisione, dopo aver provveduto d’intesa con le parti alle eventuali correzioni o completazioni,
-approva il contratto e ne rinvia una copia a ciascuna delle parti.
-4La terza copia del contratto resta alla Divisione e fa stato in caso di contestazioni.
-5Ogni successiva modificazione del contratto di tirocinio convenuta tra le parti deve essere
-notificata alla Divisione per l’approvazione.
+inoltrato alla Divisione in tre esemplari sui moduli ufficiali prima dell’inizio del tirocinio.
+2La Divisione, dopo aver provveduto d’intesa con le parti alle eventuali correzioni o completazioni,
+approva il contratto e ne rinvia una copia a ciascuna delle parti. La terza copia del contratto resta
+alla Divisione e fa stato in caso di contestazioni.
+3Ogni successiva modifica del contratto di tirocinio convenuta tra le parti deve essere notificata
+alla Divisione per approvazione.
 Deroghe all’età minima
+1Il contratto di tirocinio per l’assunzione di una persona in formazione che non ha
+Art. 11
+compiuto 15 anni ma li compie entro l’anno civile deve essere corredato di un certificato medico.
+2L’approvazione del contratto di tirocinio e l’inizio della formazione pratica sono subordinate alla
+decisione dell’autorità cantonale in materia di legislazione sul lavoro.
+Ordinanza in materia di formazione
+e documentazione dell’apprendimento
+1Le scuole professionali o le organizzazioni del mondo del lavoro (di seguito OML)
 Art. 12
-Il contratto di tirocinio per l’assunzione di un apprendista che non ha compiuto 15 anni
-ma li compie entro l’anno civile deve essere corredato di un certificato medico che ne attesti
-l’idoneità.
+competenti consegnano alle persone in formazione una copia dell’ordinanza in materia di
+formazione e la documentazione dell’apprendimento, le presentano e ne promuovono la regolare
+consultazione.
+
+2Il
+
+formatore in azienda segue regolarmente l’allestimento della documentazione
+dell’apprendimento da parte della persona in formazione, concedendogli il tempo necessario per la
+stesura, controlla e firma la documentazione nei termini stabiliti dalla Divisione.
+3Se l’ordinanza, rispettivamente il piano di formazione, prescrive la tenuta del libro di lavoro, il
+formatore in azienda lo mette a disposizione gratuitamente, concede il tempo necessario per la
+stesura e lo controlla regolarmente.
+4La Divisione tiene la raccolta dei regolamenti, rispettivamente delle ordinanze sulla formazione e
+dei piani di formazione.
+Rapporto di formazione
+1Nelle professioni dove non è previsto uno specifico rapporto di formazione, la
+Art. 13
+Divisione invia semestralmente alle aziende formatrici i moduli per la stesura del rapporto di
+formazione standard.
+2Il formatore in azienda allestisce il rapporto sulla scorta della documentazione
+dell’apprendimento, lo discute con la persona in formazione e, se questa è minorenne, lo invia
+firmato da entrambi al rappresentante legale affinché lo sottoscriva e ne rinvii una copia firmata al
+formatore in azienda.
+3I rapporti di formazione devono essere mostrati all’ispettore del tirocinio nel corso di ogni visita.
+4Se ritenuto necessario il rapporto può essere inviato alla Divisione per sollecitarne l’intervento; a
+sua volta la Divisione può sollecitarne la presa di conoscenza.
+5Le direzioni di istituto definiscono le persone che sono autorizzate a consultare il rapporto di
+formazione presso la Divisione.
+Capitolo terzo
+Norme durante il tirocinio
 Tempo di prova
 1La durata del tempo di prova, che deve essere indicata nel contratto, è compresa nella
-Art. 13
+Art. 14
 durata del tirocinio e non è inferiore a un mese né superiore a tre.
 2La durata massima del tempo di prova può essere eccezionalmente prolungata, prima della
-scadenza, fino a sei mesi, con l’accordo delle parti e l’approvazione della Divisione.
-Sezione III
-Rapporto di tirocinio
-Orario di lavoro degli apprendisti
-1L’orario settimanale di lavoro dell’apprendista non può superare quello degli altri
-Art. 14
-lavoratori dello stesso ramo che operano nell’azienda.
-2La Divisione pubblica annualmente sul Foglio ufficiale e sul suo sito la distinta degli orari
-settimanali degli apprendisti, rilevati dai contratti collettivi di lavoro, da altre convenzioni o dall’uso
-locale.
-Retribuzione degli apprendisti
-1La Divisione pubblica annualmente sul Foglio ufficiale e sul suo sito la distinta delle
+scadenza, per un ulteriore periodo fino a 3 mesi con l’accordo delle parti e l’approvazione della
+Divisione.
+Orario di lavoro
+1L’orario settimanale di lavoro della persona in formazione non può superare quello
 Art. 15
-retribuzioni degli apprendisti convenute con le organizzazioni del mondo del lavoro.
-2Nella procedura di approvazione del contratto la Divisione verifica la retribuzione degli apprendisti
-e interviene per invitare le parti ad attenersi a quelle pubblicate.
-Prestazioni assicurative in caso di infortunio
+degli altri lavoratori dello stesso ramo che operano nell’azienda formatrice.
+2La Divisione pubblica annualmente sul Foglio ufficiale e sul suo sito la distinta degli orari
+settimanali delle persone in formazione, rilevati dai contratti collettivi di lavoro, da altre convenzioni
+o dall’uso locale.
+Retribuzione
+1La Divisione pubblica annualmente sul Foglio ufficiale e sul suo sito internet la distinta
 Art. 16
-In caso di infortunio all’apprendista sono assicurate le prestazioni minime definite dal
-Cantone con le compagnie assicurative.
-Vacanze
+delle retribuzioni delle persone in formazione convenute con le OML.
+2Nella procedura di approvazione del contratto la Divisione verifica la retribuzione delle persone in
+formazione e interviene per invitare le parti ad attenersi a quelle pubblicate.
+Prestazioni assicurative in caso di infortunio
 Art. 17
-Almeno due settimane di vacanza devono
-consecutivamente.
-
-essere concesse all’apprendista
-
-Sezione IV
-Reti di aziende di tirocinio
-Reti di aziende di tirocinio
-1Reti di aziende di tirocinio possono essere costituite:
+In caso di infortunio alla persona in formazione sono assicurate le prestazioni minime
+definite dal Cantone con le compagnie assicurative.
+Vacanze
 Art. 18
-a) spontaneamente su richiesta di un gruppo di aziende;
-b) per iniziativa di organizzazioni del mondo del lavoro o di altri enti;
-c) d’ufficio per consentire l’autorizzazione ad assumere apprendisti ad aziende che:
-1) non dispongono di tutti i requisiti;
-2) sono ad andamento stagionale.
-2Nelle procedure di autorizzazione gli ispettori del tirocinio:
-a) appurano l’esigenza di una rete per completare la formazione di un apprendista;
-b) si adoperano per trovare una o più aziende che in rete soddisfino i requisiti per
-l’autorizzazione.
-Sezione V
-Considerazione dei bisogni individuali
-
-Modificazione della durata del tirocinio
+Alla persona in formazione devono essere concesse almeno due settimane di vacanza
+consecutive.
+Capitolo quarto
+Scioglimento del contratto di tirocinio
+Durante il periodo di prova
 Art. 19
-Su proposta delle parti o della scuola, la Divisione può:
-a) abbreviare la durata del tirocinio, segnatamente se l’apprendista ha già una formazione
-preliminare, ed esonerare in parte o totalmente l’apprendista dalla frequenza scolastica o dei
-corsi interaziendali;
-b) prolungare la durata del tirocinio, se gli obiettivi di formazione non possono essere
-presumibilmente conseguiti nella durata normale.
-Formazione empirica
-1La formazione empirica, fino alla sua completa sostituzione con i tirocini biennali, dura
+Durante il periodo di prova il contratto di tirocinio può essere sciolto, anche
+unilateralmente, con un preavviso di sette giorni e immediata notifica alla Divisione.
+
+Dopo il periodo di prova
+1Dopo il periodo di prova il contratto può essere sciolto:
 Art. 20
-di regola due anni.
-2I contratti di formazione empirica sono stipulati su domanda delle parti o su segnalazione della
-scuola secondaria o professionale.
-3Con il contratto di formazione empirica l’azienda presenta il programma di formazione.
-Tirocinio pratico
-Art. 21
-Chi conclude una formazione empirica o una formazione ritenuta equivalente può
-sottoscrivere un contratto di tirocinio pratico per completare la formazione e ottenere l’attestato
-cantonale.
-Diritto applicabile
-Art. 22
-Per il pretirocinio la formazione empirica e il tirocinio pratico valgono le norme sul
-tirocinio.
-Sezione VI
-Ordinanza, regolamento e rapporto di formazione
-Ordinanza o regolamento in materia
-di formazione professionale di base
-1L’ordinanza con il relativo piano di formazione, rispettivamente il regolamento fino ad
-Art. 23
-esaurimento della sua validità, sono consegnati e presentati a scuola, che ne promuove pure la
-regolare consultazione.
-2Il formatore consegna all’apprendista la guida metodica o il piano di formazione dell’azienda.
-3Il formatore segue regolarmente l’allestimento della documentazione dell’apprendimento da parte
-dell’apprendista, concedendogli il tempo necessario per la stesura, e controlla e firma la
-documentazione ogni trimestre.
-4Se il regolamento, rispettivamente il piano di formazione, prescrive la tenuta del libro di lavoro, il
-formatore lo mette a disposizione gratuitamente e concede il tempo necessario per la stesura e lo
-controlla regolarmente.
-5La Divisione tiene la raccolta dei regolamenti, rispettivamente delle ordinanze sulla formazione e
-delle guide metodiche, rispettivamente dei piani di formazione.
-Rapporto di formazione
-1La Divisione invia semestralmente alle aziende di tirocinio i moduli per la stesura del
-Art. 24
-rapporto di formazione.
-2Per l’allestimento del rapporto può essere utilizzato il rapporto di formazione specifico della
-professione distribuito dall’organizzazione del mondo del lavoro.
-3Il formatore allestisce il rapporto sulla scorta della documentazione dell’apprendimento, lo discute
-con l’apprendista e lo invia firmato da entrambi al rappresentante legale; una copia firmata da
-quest’ultimo è riportata al formatore.
-4I rapporti di formazione devono essere mostrati all’ispettore del tirocinio in ogni visita.
-5Se ritenuto necessario il rapporto può essere inviato alla Divisione per sollecitarne l’intervento; a
-sua volta la Divisione può chiederne l’invio.
-6Le scuole sono autorizzate a consultare il rapporto di formazione presso la Divisione.
-Sezione VII
-Aziende di tirocinio
-Autorizzazione ad assumere apprendisti
-
-1La domanda per formare apprendisti per la prima volta deve essere inoltrata alla
-Art. 25
-Divisione corredata:
-a) della descrizione sommaria dell’attività dell’azienda;
-b) dei certificati professionali del curriculum vitae del formatore.
-2L’idoneità dell’azienda a formare apprendisti è verificata dalla Divisione di regola con la visita di
-un ispettore.
-3La Divisione è competente ad autorizzare un’azienda a formare apprendisti, a porre e modificare
-le condizioni per l’autorizzazione nei casi di deroga previsti dalle leggi federali e a revocare
-l’autorizzazione.
-4L’azienda di tirocinio è tenuta a informare tempestivamente la Divisione di ogni modifica nel suo
-stato connessa con l’autorizzazione a formare apprendisti.
-
-Superamento del numero massimo di apprendisti
-Art. 26
-L’azienda di tirocinio che intende superare il numero massimo di apprendisti ammesso
-deve presentare domanda preventiva alla Divisione.
-Rappresentante del formatore
-1Se il formatore delega la responsabilità della formazione a un suo rappresentante
-Art. 27
-quest’ultimo viene espressamente indicato nel contratto.
-2Di regola anche il rappresentante deve essere formato come formatore.
-Cessazione dell’attività
-Art. 28
-Se un’azienda di tirocinio cessa l’attività durante il periodo di formazione
-dell’apprendista, la Divisione provvede per garantire la continuità della formazione.
-Sezione VIII
-Corsi interaziendali
-Organizzazione dei corsi interaziendali
-1I corsi interaziendali sono organizzati dalle organizzazioni del mondo del lavoro, di
-Art. 29
-regola imprenditoriali o paritetiche, per il tramite delle Commissioni dei corsi istituite dalle
-organizzazioni stesse, nel rispetto delle norme federali.
-2Nelle professioni non rappresentate da un’organizzazione del mondo del lavoro la Divisione
-s’incarica, con la collaborazione delle aziende di tirocinio, dell’organizzazione dei corsi
-interaziendali, se del caso delegandola a una scuola.
-3La parte di formazione che è svolta nei centri aziendali o interaziendali esentati dai corsi
-interaziendali ed è equivalente ai contenuti di questi ultimi è soggetta a contributi cantonali e
-federali.
-Compiti della Divisione
-1La Divisione collabora nell’organizzazione dei corsi interaziendali, partecipando con
-Art. 30
-una sua rappresentanza nelle Commissioni dei corsi, e ne verifica l’attuazione.
-2La Divisione assicura che la formazione nei corsi interaziendali sia coordinata con l’insegnamento
-a scuola.
-Istruttori
-Art. 31
-Gli istruttori dei corsi interaziendali sono assunti:
-a) dall’organizzazione del mondo del lavoro organizzatrice, sentito l’avviso della Commissione
-dei corsi e della Divisione;
-b) dalla commissione dei corsi nel caso non esista un’organizzazione del mondo del lavoro
-organizzatrice.
-Sezione IX
-Vigilanza sul tirocinio
-Ispettori del tirocinio
-1Gli ispettori del tirocinio vigilano per conto della Divisione sulla formazione nelle
-Art. 32
-aziende di tirocinio visitandole almeno una volta all’anno o su richiesta delle parti.
-2Nel corso della visita, o secondo altre modalità appropriate, l’ispettore:
-a) tiene un colloquio personale con ogni apprendista;
-
-verifica lo stato della formazione alla luce dell’ordinanza o regolamento, dei piani di
-formazione, dei rapporti di formazione e, se esistono, della guida metodica e del libro di
-lavoro;
-c) controlla il rispetto delle condizioni per l’autorizzazione ad assumere apprendisti, in particolare
-il rispetto dei requisiti del formatore;
-d) consiglia il formatore nell’allestimento dei programmi di formazione;
-e) si adopera per risolvere eventuali contenziosi fra le parti;
-3Sulla visita l’ispettore redige un rapporto all’intenzione delle parti e della Divisione.
-4Gli ispettori del tirocinio visitano pure i corsi interaziendali, almeno una volta per corso annuale.
-5Gli ispettori collaborano con altri servizi dello Stato, segnatamente:
-a) con l’Ufficio dell’orientamento scolastico e professionale nel collocamento dei giovani a
-tirocinio;
-b) con la Sezione del lavoro nella formazione e nel collocamento degli adulti.
-b)
-
-Obbligo di informazione
-Art. 33
-Il formatore è tenuto a dare all’ispettore tutte le informazioni necessarie per lo
-svolgimento della sua funzione.
-Esame intermedio
-1Su segnalazione degli ispettori, specialmente se l’azienda forma apprendisti per la
-Art. 34
-prima volta, o su richiesta delle parti, la Divisione può predisporre un esame intermedio in
-un’azienda di tirocinio.
-2Esami intermedi generalizzati per una professione sono decisi dal Dipartimento sentita la relativa
-organizzazione del mondo del lavoro.
-Scioglimento del contratto
-1Durante il periodo di prova il contratto di tirocinio può essere sciolto su richiesta anche
-Art. 35
-di una sola delle parti, con un preavviso di sette giorni e immediata notifica alla Divisione.
-2Dopo il periodo di prova il contratto può essere sciolto:
 a) di comune accordo tra le parti;
 b) unilateralmente per cause gravi;
 c) d’ufficio, da parte della Divisione, se appare dubbio il successo del tirocinio o per altre
 inadempienze dell’una o dell’altra delle parti.
-3In ogni caso prima dello scioglimento, la Divisione deve essere informata; essa cerca, qualora lo
+2In ogni caso, prima dello scioglimento la Divisione deve essere informata; essa cerca, qualora lo
 ritenesse opportuno, un’intesa per la continuazione del rapporto.
-4Se l’intesa non può essere ristabilita, la Divisione ratifica lo scioglimento e provvede, se
-necessario e per quanto possibile, affinché l’apprendista possa concludere il tirocinio presso
-un’altra azienda.
-Capitolo terzo
-Formazione continua
-Sezione I
-Formazione superiore non scolastica
-Formazione professionale superiore non scolastica
+3Se l’intesa non può essere ristabilita, la Divisione ratifica lo scioglimento e provvede, se
+necessario e per quanto possibile, affinché la persona in formazione possa concludere il tirocinio
+presso un’altra azienda formatrice.
+Capitolo quinto
+Considerazione dei bisogni individuali
+Modifica della durata del tirocinio
+Art. 21
+Su proposta delle parti o della direzione di istituto, la Divisione può:
+a) abbreviare la durata del tirocinio, segnatamente se la persona in formazione ha già una
+formazione preliminare, ed esonerare in parte o totalmente la persona in formazione dalla
+frequenza scolastica o dei corsi interaziendali;
+b) prolungare la durata del tirocinio, se gli obiettivi di formazione non possono essere
+presumibilmente conseguiti nella durata normale.
+Capitolo sesto
+Aziende formatrici
+Autorizzazione ad assumere persone in formazione
+1La domanda per formare persone in formazione per la prima volta deve essere
+Art. 22
+inoltrata alla Divisione corredata:
+a) della descrizione sommaria dell’attività dell’azienda;
+b) dei certificati professionali e del curriculum vitae del formatore in azienda.
+2L’idoneità dell’azienda a formare persone in formazione è verificata dalla Divisione di regola con
+la visita di un ispettore del tirocinio.
+3La Divisione è competente ad autorizzare un’azienda a formare persone in formazione, a porre e
+modificare le condizioni per l’autorizzazione nei casi di deroga previsti dalle norme federali e a
+revocare l’autorizzazione.
+4L’azienda formatrice è tenuta a informare tempestivamente la Divisione di ogni modifica nel suo
+stato connessa con l’autorizzazione a formare persone in formazione.
+5L’azienda formatrice che intende superare il numero massimo di persone in formazione ammesso
+deve presentare domanda preventiva alla Divisione.
+Rappresentante del formatore
+1I formatori in azienda sono persone designate come tali dall’azienda formatrice e il
+Art. 23
+loro nome figura nel contratto di tirocinio.
+2I formatori in azienda possono incaricare il personale qualificato presente in azienda
+dell’insegnamento della pratica professionale alle persone in formazione. È considerato personale
+qualificato di regola unicamente chi ha concluso una formazione professionale di base nel settore
+o che è titolare di un diploma equivalente.
+Cessazione dell’attività
+Art. 24
+Se un’azienda formatrice cessa l’attività durante il periodo di formazione della persona
+in formazione, la Divisione provvede a garantire la continuità della formazione.
+Capitolo settimo
+Reti di aziende formatrici
+Costituzione
+1Possono essere costituite reti di aziende formatrici:
+Art. 25
+a) spontaneamente, su richiesta di un gruppo di aziende;
+b) per iniziativa di OML o di altri enti;
+c) d’ufficio, per consentire l’autorizzazione ad assumere persone in formazione ad aziende che
+non dispongono di tutti i requisiti o che hanno un andamento stagionale.
+
+2Nel quadro della loro attività gli ispettori del tirocinio:
+
+a)
+b)
+
+appurano l’esigenza di una rete per completare la formazione di una persona in formazione;
+si adoperano per trovare una o più aziende che in rete soddisfino i requisiti per
+l’autorizzazione.
+Capitolo ottavo
+Corsi interaziendali
+Sezione 1
+In generale
+
+Organizzazione
+1I corsi interaziendali (di seguito corsi) sono organizzati nel rispetto delle norme federali
+Art. 26
+dalle OML, di regola imprenditoriali o paritetiche, per il tramite delle commissioni dei corsi istituite
+dalle organizzazioni stesse.
+2La parte di formazione che è svolta nei centri aziendali o interaziendali esentati dai corsi
+interaziendali ed è equivalente ai contenuti di questi ultimi è soggetta a contributi cantonali e
+federali.
+3Nelle professioni non rappresentate da un’OML la Divisione s’incarica, con la collaborazione delle
+aziende formatrici, dell’organizzazione dei corsi istituendo la commissione o, se del caso,
+delegandola a una scuola professionale.
+Tipologia
+Art. 27
+Sono considerati corsi interaziendali:
+a) i corsi regolamentati sul piano federale;
+b) i corsi organizzati solo nel Cantone in assenza della regolamentazione federale;
+c) i corsi supplementari, di consolidamento o di sviluppo delle conoscenze delle persone in
+formazione, considerando le specificità territoriali e aziendali della regione linguistica;
+d) i corsi integrativi per le persone in formazione;
+e) i corsi per ripetenti;
+f) i corsi per candidati singoli alle procedure di qualificazione secondo l’art. 33 della Legge
+federale sulla formazione professionale del 13 dicembre 2002.
+Composizione delle commissioni dei corsi
+Art. 28
+Le commissioni dei corsi sono composte di rappresentanti delle OML e da un
+rappresentante della Divisione oppure, ove queste non esistono, da formatori in azienda, da due
+rappresentanti della Divisione e da un rappresentante delle scuole professionali designato dal
+rispettivo ufficio di formazione.
+Vigilanza
+1La vigilanza sui corsi è esercitata dalla Divisione tramite gli uffici dipartimentali
+Art. 29
+competenti, che hanno libero accesso a tutta la documentazione didattica e amministrativa e
+possono convocare in riunione la direzione e i formatori dei corsi.
+2La Divisione assicura che la formazione nei corsi sia coordinata con l’insegnamento nelle scuole
+professionali.
+Sezione 2
+Disposizioni organizzative
+Direzione e segreteria
+1Per lo svolgimento del loro mandato le commissioni dei corsi si avvalgono di una
+Art. 30
+direzione e di una segreteria, che possono essere esercitate congiuntamente.
+2Durante lo svolgimento dei corsi, direzione e segreteria devono essere costantemente
+raggiungibili.
+Calendario
+1Il calendario annuale di massima dei corsi viene stabilito dalla commissione dei corsi
+Art. 31
+entro il 30 giugno antecedente l’anno scolastico di riferimento e comunicato all’ufficio di
+formazione e alle scuole professionali competenti.
+2Di regola il calendario dei corsi segue quello dell’anno scolastico.
+Sede
+Art. 32
+
+1I corsi si svolgono:
+
+a) nei centri di formazione delle OML;
+b) nei centri di formazione aziendali o interaziendali;
+c) nei laboratori o nelle officine delle scuole professionali;
+d) in aziende formatrici, qualora non fossero date le possibilità precedenti.
+2La sede dei corsi deve essere raggiungibile con mezzi pubblici e, nel limite del possibile, trovarsi
+nelle vicinanze di un ristorante scolastico o di un servizio analogo.
+Attrezzature didattiche
+Art. 33
+Le infrastrutture tecniche e le attrezzature didattiche delle sedi dei corsi devono
+corrispondere per livello di qualità a quelle delle aziende formatrici ed essere aggiornate allo
+sviluppo tecnologico.
+Programma
+1Sulla scorta di quanto previsto dai piani di formazione federali, le Commissioni dei
+Art. 34
+corsi elaborano un programma di dettaglio, coordinato con l’insegnamento professionale.
+2Il programma è inviato all’ufficio di formazione competente che lo mette a disposizione degli enti
+interessati.
+Durata
+1Per i corsi regolamentati sul piano federale fa stato la durata prevista dal piano di
+Art. 35
+formazione definito dalla legislazione federale.
+2L’ufficio di formazione competente, sentita la commissione dei corsi, approva lo svolgimento di
+corsi supplementari o integrativi.
+Numero di persone in formazione
+1Il numero minimo di corsisti per formatore attivo nei corsi interaziendali è di regola di
 Art. 36
-La Divisione promuove la formazione superiore non scolastica mediante:
-a) il rilevamento del fabbisogno nei settori professionali;
-b) lo stimolo delle organizzazioni del mondo del lavoro responsabili dell’organizzazione dei corsi
-di preparazione;
-c) la consulenza e l’aiuto nella programmazione amministrativa e didattica;
-d) la traduzione dei materiali didattici;
-e) l’accompagnamento e il monitoraggio dei corsi di preparazione;
-f) il sostegno a corsi di recupero per candidati non promossi agli esami.
-Sezione II
-Corsi per adulti
-Formazione per adulti
-1Il servizio di formazione per adulti organizzato dal Cantone è svolto dai Corsi per
+10 unità.
+2Nelle professioni con un numero esiguo di persone in formazione, per raggiungere l’effettivo
+previsto al cpv. 1, i corsisti di differenti anni di formazione possono essere raggruppati in un unico
+corso.
+Convocazione
+1La convocazione ai corsi è effettuata dalle commissioni dei corsi, mediante avviso alle
 Art. 37
-adulti.
-2I Corsi per adulti hanno lo statuto di scuola specializzata superiore.
-
-Collaboratori dei Corsi per adulti
-1La vigilanza sui corsi è svolta da ispettori della formazione continua e da esperti di
+aziende formatrici e alla persona in formazione almeno un mese prima dell’inizio, sulla base degli
+elenchi messi a disposizione dalle scuole professionali o dagli uffici di formazione competenti.
+2Alla convocazione sono allegati:
+a) il programma generale del corso;
+b) l’elenco degli eventuali attrezzi individuali necessari;
+c) eventuali indicazioni particolari (abiti di lavoro, dispositivi di protezione individuali, occhiali di
+protezione, scarpe di sicurezza, protezioni auricolari ecc.);
+d) le modalità di segnalazione delle assenze.
+Sezione 3
+Formatori attivi nei corsi interaziendali
+Assunzione
 Art. 38
-materia incaricati o nominati.
-2I docenti dei corsi, gli animatori locali e gli altri collaboratori esterni sono assunti dai Corsi per
-adulti nella forma del mandato, limitatamente a un anno scolastico e a dipendenza della frequenza
-dei partecipanti ai corsi.
-3Il tariffario dei compensi e delle indennità è stabilito dal Consiglio di Stato.
-Tasse
-1La Divisione stabilisce le tasse d’iscrizione ai corsi.
+I formatori attivi nei corsi interaziendali sono assunti con l’approvazione della Divisione:
+a) dall’OML organizzatrice, sentito il preavviso della commissione dei corsi;
+b) dalla commissione dei corsi nel caso non esista un’OML organizzatrice.
+Requisiti
+1I formatori attivi nei corsi interaziendali devono possedere al momento della loro
 Art. 39
-2Le tasse sono fissate con l’obiettivo dell’autofinanziamento.
-Regolamento interno
-1I particolari sulla frequenza e sul funzionamento dei corsi sono disciplinati da un
+assunzione i requisiti professionali definiti dalla legislazione federale e disporre di adeguate
+competenze pedagogiche, metodologiche e didattiche.
+2Eccezionalmente possono essere assunti senza tali requisiti, ma con l’obbligo di seguire il più
+presto possibile la formazione definita dalla Divisione e impartita dall’Istituto universitario federale
+per la formazione professionale.
+3Le commissioni dei corsi provvedono alla designazione e alla formazione di uno o più sostituti dei
+formatori titolari.
+
+4I
+
+formatori attivi nei corsi interaziendali sono tenuti a frequentare le apposite occasioni di
+formazione continua organizzate da istituzioni pubbliche, OML o altri enti atte ad aggiornare
+costantemente le loro conoscenze e capacità professionali.
+Rapporto di lavoro
+1Sono considerati a tempo pieno i formatori attivi nei corsi interaziendali che sono
 Art. 40
-regolamento interno emanato dalla Divisione.
-2Il regolamento interno ha valore di base contrattuale per gli utenti e i collaboratori.
-Sezione III
-Corsi postuniversitari
-Autorità d’esecuzione dei corsi postuniversitari
+impiegati dalle OML per 52 settimane all’anno, di cui almeno 40 effettive, calcolato un onere di 40
+ore a settimana.
+2I formatori attivi nei corsi interaziendali con un grado di occupazione inferiore al 50% sono assunti
+su mandato.
+Sezione 4
+Svolgimento dei corsi
+Orario giornaliero e trasferte
+1L’orario dei corsi è di 8 ore giornaliere, comprensive di una pausa di un quarto d’ora al
 Art. 41
-La promozione di corsi postuniversitari cui non provvedono strutture universitarie o
-professionali e la collaborazione nell’organizzazione di corsi e seminari è svolta dalla Divisione
-d’intesa con i servizi universitari della Divisione della cultura e degli studi universitari.
-Sedi
+mattino e al pomeriggio.
+2La persona in formazione frequenta i corsi utilizzando di principio i mezzi pubblici.
+Assenze e ritardi
+1È fatto obbligo alla persona in formazione di segnalare l’assenza al formatore attivo
 Art. 42
-I locali e le infrastrutture dell’Università e della Scuola universitaria professionale della
-Svizzera italiana sono messi a disposizione gratuitamente per i corsi postuniversitari.
-Sezione IV
-Aggiornamento, perfezionamento e riqualificazione professionali
-Collaborazioni
-1Per l’attuazione di provvedimenti di aggiornamento, perfezionamento e riqualificazione
+nei corsi interaziendali e all’azienda formatrice, che in seguito la giustificherà per iscritto.
+2Il formatore attivo nei corsi interaziendali verifica le presenze e la puntualità delle persone in
+formazione per ogni mezza giornata di corso e in caso di assenza prende contatto il più presto
+possibile con il formatore in azienda.
+Piano di lavoro
+1L’istruzione delle persone in formazione avviene secondo un piano di lavoro
 Art. 43
-professionali il Cantone si vale della collaborazione di:
-a) organizzazioni del mondo del lavoro;
-b) scuole professionali;
-c) aziende;
-d) altri istituti.
-2La Divisione, l’Ufficio dell’orientamento scolastico e professionale, i Corsi per adulti e la Sezione
-del lavoro collaborano nella promozione, nell’attuazione e nella vigilanza sulla formazione
-professionale continua offerta nell’ambito delle misure di sostegno all’occupazione.
-Offerta delle scuole professionali
-1Le scuole professionali allestiscono annualmente, su mandato delle organizzazioni del
+giornaliero elaborato dal formatore attivo nei corsi interaziendali; la parte di attività di carattere
+prettamente teorico del piano di lavoro giornaliero può comprendere mediamente al massimo
+un’ora.
+2Il piano di lavoro, con l’indicazione degli obiettivi di formazione, deve essere presentato alle
+persone in formazione e tenuto sempre a disposizione dei membri della commissione dei corsi o
+dei rappresentanti della Divisione.
+Coordinamento con l’insegnamento professionale
+1Per coordinare i piani di lavoro con l’insegnamento professionale il formatore attivo nei
 Art. 44
-mondo del lavoro o di altri enti o per propria iniziativa, un programma di formazione professionale
-continua che tiene conto delle esigenze del pubblico.
-2Le scuole professionali collaborano con i servizi cantonali e regionali preposti nell’attuazione di
-provvedimenti formativi previsti dalla legge federale e cantonale in materia di sostegno
-all’occupazione.
-3Di regola, dedotti i sussidi, deve valere il principio della copertura dei costi.
-Sezione V
-Vigilanza sulla formazione continua
-Ispettori della formazione continua
-1Le attività di formazione continua, segnatamente di quella professionale, sono vigilate
+corsi interaziendali stabilisce adeguati contatti con i docenti di conoscenze professionali, in
+particolare con il rappresentante della Divisione in seno alla commissione dei corsi.
+2Le commissioni dei corsi, in accordo con l’ufficio di formazione competente, convocano almeno
+una volta all’anno una riunione di coordinamento a cui partecipano tutti i formatori attivi nei corsi
+interaziendali e i docenti di conoscenze professionali interessati.
+Attività del formatore dei corsi
+1L’istruzione delle persone in formazione avviene con la costante assistenza del
 Art. 45
-per il tramite di ispettori designati dalla Divisione sentiti eventuali altri servizi interessati.
-2La funzione di ispettore della formazione continua può essere cumulata con quella di ispettore del
-tirocinio.
-
-3Previo avviso agli enti interessati, agli ispettori è dato libero accesso alle attività di formazione
-
-continua.
-Requisiti dei formatori d’adulti
-1Gli enti che organizzano attività di formazione continua tengono a disposizione
+formatore attivo nei corsi interaziendali; questi può assentarsi dal corso solo se è stato
+preventivamente autorizzato dalla direzione dei corsi, per giustificati motivi e alla condizione che
+sia idoneamente sostituito.
+2In caso di assenza sono applicabili per analogia le disposizioni del regolamento dei dipendenti
+dello Stato del 13 dicembre 1995.
+3Durante i giorni di frequenza scolastica il formatore attivo nei corsi interaziendali con un grado
+d’occupazione pari o superiore al 50% svolge attività di preparazione o di verifica dei corsi.
+4Quando i corsi si svolgono in un centro di formazione di un’OML, ogni formatore attivo nei corsi
+interaziendali con un impiego pari o superiore al 50% prepara il materiale per gli esami pratici
+intermedi e finali in collaborazione con il capoperiti come parte delle sue attività regolari.
+Attività della persona in formazione
 Art. 46
-l’elenco aggiornato dei formatori impiegati con le loro qualifiche professionali e andragogiche.
-2La Divisione allestisce l’elenco dei titoli abilitanti alla formazione di adulti.
-Dovere d’informazione
-1Enti che allestiscono regolarmente un’offerta di formazione continua, segnatamente di
+Durante i corsi la persona in formazione si impegna a conseguire gli obiettivi di
+formazione previsti dal piano di lavoro, adeguandosi alle indicazioni del formatore attivo nei corsi
+interaziendali e mantenendo un comportamento irreprensibile, in conformità con i regolamenti e
+con le direttive vigenti.
+
+Copertura assicurativa
 Art. 47
-formazione professionale continua, sono tenuti ad annunciarla entro le scadenze fissate dalla
-Divisione mediante pubblicazione sul Foglio Ufficiale.
-2La Divisione predispone l’allestimento e l’aggiornamento di una banca dati annuale dell’offerta di
-formazione professionale continua, accessibile per l’utenza.
-Coordinamento
-1Qualora per una stessa attività di aggiornamento, perfezionamento, o riqualificazione
+Durante lo svolgimento dei corsi vale per la persona in formazione la copertura
+assicurativa stipulata dalle aziende formatrici.
+Lavori di riordino e di pulizia
+1Compatibilmente con le caratteristiche della professione, le persone in formazione,
 Art. 48
-professionali fossero presentate offerte di più enti, la Divisione interviene in funzione di
-mediazione.
-2La Divisione può ridurre o negare i sussidi, quando, pur essendo date le premesse per un
-coordinamento, gli enti lo rifiutassero.
-Capitolo quarto
-Certificazioni
-Sezione I
-Abilitazioni e titoli cantonali
-Certificati di partecipazione
-1La Divisione, in comune con l’ente organizzatore, rilascia su richiesta certificati di
+sotto la guida dei formatori attivi nei corsi interaziendali, svolgono giornalmente le attività di
+riordino delle attrezzature individuali e comuni, rispettivamente di pulizia dei laboratori.
+2Le pulizie correnti degli altri spazi del centro di formazione sono organizzate dalla direzione dei
+corsi e, nei limiti degli importi riconosciuti a preventivo, affidate a personale specializzato.
+Visita del corso
 Art. 49
-partecipazione ad attività di formazione al beneficio di sussidi cantonali.
-2La Divisione può controfirmare su richiesta preventiva certificati di partecipazione ad attività di
-formazione non sussidiate organizzate da terzi, purché rispondano alle condizioni fissate per
-l’ottenimento dei sussidi cantonali.
-Diploma cantonale
-1Per attività di formazione che si concludono con esami o altre procedure di
+Le commissioni dei corsi fissano nel programma una giornata durante la quale i
+formatori in azienda possono visitare il corso; un invito in tal senso è inserito nella convocazione ai
+corsi.
+Rapporti
+1I formatori attivi nei corsi interaziendali redigono un rapporto annuale sullo
 Art. 50
-qualificazione, in particolare con la frequenza convalidata dei moduli prescritti, può essere
-rilasciato un diploma cantonale.
-2Il titolare del diploma è autorizzato a utilizzare il titolo rilasciato con la menzione «diplomato
-cantonale».
-Regolamento di diploma cantonale
-1Il diploma cantonale è rilasciato se i relativi esami o le altre procedure di qualificazione
+svolgimento dei corsi all’indirizzo della commissione; copia del rapporto è inviata anche all’ufficio
+di formazione competente.
+2Essi redigono, per le persone in formazione al beneficio del sostegno individuale, dei rapporti
+specifici sui risultati conseguiti durante i corsi interaziendali che vengono inviati all’incaricato del
+sostegno individuale e all’ispettore del tirocinio.
+Sezione 5
+Valutazione, frequenza e sanzioni
+Valutazione delle persone in formazione
+1Al termine di ogni corso il formatore attivo nei corsi interaziendali comunica la
 Art. 51
-sono disciplinati da un regolamento approvato dal Dipartimento.
-2La domanda di approvazione del regolamento deve essere inoltrata alla Divisione e
-comprendere:
-a) la composizione della commissione esaminatrice;
-b) la procedura d’iscrizione all’esame o alla procedura di qualificazione;
-c) le condizioni di ammissione all’esame o alla procedura di qualificazione;
-d) le materie e l’oggetto dell’esame o della procedura di qualificazione, come pure la natura e la
-durata degli stessi;
-e) le modalità di assegnazione delle note;
-f) le condizioni per il superamento dell’esame o della procedura di qualificazione;
-g) il titolo cantonale conferito.
-Sezione II
-Altre abilitazioni e altri titoli di studio
-Autorità di riconoscimento di titoli e abilitazioni
-
-1Le funzioni di riconoscimento, di coordinamento e di vigilanza in materia di titoli di
+valutazione alla persona in formazione.
+2Nel caso in cui le norme federali prevedano una valutazione sommativa, la nota è comunicata al
+formatore in azienda e alla persona in formazione, rispettivamente al suo rappresentante legale se
+minorenne, come pure alla direzione di istituto e all’ufficio di formazione competente secondo le
+direttive definite dalla Divisione.
+3Se le norme federali prevedono una valutazione formativa, il formatore attivo nei corsi
+interaziendali indica sull’apposito formulario elaborato dalla Divisione d’intesa con le commissioni
+dei corsi, una valutazione individuale dell’attività svolta da ogni persona in formazione,
+esprimendo in particolare un apprezzamento sul grado di conseguimento degli obiettivi di
+formazione contemplati dal piano di lavoro.
+4La valutazione formativa è comunicata al formatore in azienda e alla persona in formazione,
+rispettivamente al suo rappresentante legale se minorenne, come pure all’ufficio di formazione
+competente, il quale, se del caso, prende i necessari provvedimenti coinvolgendo gli ispettori del
+tirocinio.
+Esonero, mancata frequenza e ripetizione
+1Le persone in formazione che beneficiano di una riduzione del tirocinio, di regola,
 Art. 52
-studio e di abilitazioni per professioni o per interi settori professionali sono esercitate dal
-Dipartimento per il tramite della Divisione.
-2La Commissione cantonale per la formazione professionale (in seguito Commissione) è istanza
-obbligatoria di preavviso.
-3Istanze di singole persone sono decise direttamente dalla Divisione, avuto riguardo di non
-pregiudicare le decisioni di carattere generale di competenza del Dipartimento e riservate le
-funzioni di riconoscimento di competenza federale, intercantonale o della Croce rossa svizzera.
+sono tenuti a frequentare tutti i corsi previsti.
+2Se l’azienda formatrice e la persona in formazione richiedono l’esonero da un corso, decide
+l’ufficio di formazione competente su preavviso della direzione dei corsi.
+3Se per giustificati motivi un corso non può essere frequentato, esso deve essere recuperato,
+possibilmente entro l’anno.
+4Le commissioni dei corsi sono tenute a segnalare all’ufficio di formazione competente i casi di
+assenze ingiustificate al termine di ogni corso.
+5Le persone in formazione che prolungano la durata del tirocinio, di regola, sono tenute a
+frequentare nuovamente il corso dell’anno di tirocinio che ripetono; ai fini dell’allestimento
+dell’attestato delle note finali, sono tenute in considerazione le ultime note conseguite.
+Sanzioni disciplinari
 
-Equivalenza
-1Per il riconoscimento di titoli o di abilitazioni l’Autorità cantonale verifica anzitutto le
+1Un comportamento riprovevole da parte di una persona in formazione nei corsi
 Art. 53
-possibilità di equivalenza con titoli o abilitazioni riconosciuti dal diritto federale o dagli accordi
-intercantonali.
-2La Divisione promuove la domanda di equivalenza presso le adeguate istanze federali o
-intercantonali.
-Protezione degli utenti
-Art. 54
-I requisiti posti per il conseguimento di un’abilitazione si conformano all’esigenza di
-protezione degli utenti che ne dipendono, in particolare:
-a) all’esecuzione secondo le regole dell’arte dei lavori relativi all’abilitazione;
-b) alla sicurezza generale;
-c) alla tutela della salute;
-d) alla salvaguardia ambientale.
-Certificazione di moduli o di
-unità di insegnamento
-1Certificazioni di moduli o di altre unità d’insegnamento ai fini del conseguimento di titoli
-Art. 55
-o di abilitazioni sono delegate per principio a istanze federali o sovracantonali riconosciute dal
-Cantone; se richiesto il Cantone formula un preavviso.
-2In assenza della possibilità di ricorrere a istanze esterne la certificazione è decisa dalla Divisione
-su preavviso facoltativo della Commissione.
-3Per il riconoscimento la Divisione si attiene a criteri invalsi a livello nazionale.
-Procedura di riconoscimento o
-equivalenza di titoli
-1Le domande di riconoscimento o di equivalenze di titoli o di abilitazioni devono essere
-Art. 56
-inoltrate alla Divisione.
-2La domanda di riconoscimento di titoli o di abilitazioni deve comprendere:
-a) titolo o abilitazione di cui si chiede il riconoscimento;
-b) descrizione del curricolo per l’ottenimento del titolo o dell’abilitazione;
-c) programmi di formazione;
-d) prescrizioni d’esame, in particolare composizione della commissione d’esame;
-e) nel caso di singole persone, risultati che consentono il possesso del titolo o dell’abilitazione;
-f) ogni altro certificato utile all’evasione della domanda.
-3La domanda di equivalenza di un titolo o di un’abilitazione con titoli o abilitazioni già riconosciuti
-deve comprendere gli stessi elementi.
-4La domanda di certificazione di moduli o di unità d’insegnamento deve comprendere:
-a) obiettivi di formazione;
-b) durata;
-c) requisiti d’ingresso chiesti agli utenti;
-d) profilo richiesto ai formatori impiegati;
-e) sussidi didattici impiegati;
-f) metodi di valutazione intermedie e finali degli utenti;
-g) modalità di controllo della qualità dell’insegnamento.
-Criteri per l’offerta di titoli
-1Ogni ente che offre pubblicamente la possibilità di conseguire un titolo di studio deve
-Art. 57
-indicare specificatamente nell’offerta:
-a) il grado di riconoscimento del momento del titolo o le aspettative di esserlo;
-b) il curricolo per conseguirlo, conformato ai criteri per la certificazione di moduli o di unità
-d’insegnamento.
+interaziendali è oggetto di un colloquio chiarificatore con il formatore attivo nei corsi interaziendali
+o con il direttore dei corsi.
+2Se del caso, considerata la natura e la gravità dell’accaduto, il formatore attivo nei corsi
+interaziendali può richiedere l’intervento dell’ufficio di formazione competente.
+3In casi gravi d’indisciplina, il formatore attivo nei corsi interaziendali, sentito il direttore dei corsi,
+può adottare secondo la gravità, una delle seguenti sanzioni disciplinari:
+a) l’ammonimento;
+b) la sospensione dai corsi fino a 3 giorni effettivi.
+4L’ufficio di formazione competente, sentito il direttore dei corsi, può, per gravi motivi, escludere
+dai corsi una persona in formazione.
+5Le sanzioni disciplinari sono comunicate per iscritto alla persona in formazione, al rappresentante
+legale se minorenne, all’azienda formatrice e all’ufficio di formazione competente.
+6L’adozione di una sanzione disciplinare implica un congruo abbassamento della nota di condotta
+del corso interaziendale.
+7Una persona in formazione che deve ripetere un corso interaziendale in seguito ad una sanzione
+disciplinare può essere chiamata a partecipare alle spese fino ad una somma pari a due mesi
+dello stipendio riconosciuto nell’anno di formazione nel quale ripete il corso.
 
-2Se
-
-la Divisione di propria iniziativa o su segnalazione di utenti, riscontra indizi di inganno
-nell’offerta può intervenire per:
-a) chiedere la rettifica delle denominazioni;
-b) informare gli utenti in merito.
-Sezione III
-Esami intermedi, parziali e finali di tirocinio
+Capitolo nono
+Procedura di qualificazione, esami parziali e finali
 Organizzazione e collaborazione
-1L’organizzazione degli esami intermedi, parziali e finali di tirocinio è affidata alla
-Art. 58
-Divisione che funge d’autorità d’esame.
-2La Divisione si vale della collaborazione delle organizzazioni del mondo del lavoro.
+1L’organizzazione della procedura di qualificazione secondo le normative federali in
+Art. 54
+vigore è affidata alla Divisione, che funge d’autorità d’esame.
+2La Divisione si avvale della collaborazione delle OML.
 Delega
-Art. 59
-Il Consiglio di Stato può delegare per convenzione l’organizzazione degli esami
-intermedi, parziali o finali di tirocinio a un’organizzazione del mondo del lavoro che ne faccia
-richiesta.
-Iscrizione
-1Il maestro di tirocinio iscrive l’apprendista agli esami secondo le modalità e i termini
-Art. 60
-comunicati sul Foglio ufficiale.
-2Candidati agli esami da praticanti o da privatisti e ripetenti senza contratto di tirocinio si iscrivono
-agli esami direttamente presso la Divisione.
-Esonero parziale dagli esami
-Art. 61
-La Divisione può esonerare da parte degli esami finali di tirocinio candidati che ne
-fanno richiesta e dimostrano di aver altrimenti acquisito le competenze richieste.
+Art. 55
+Il Consiglio di Stato può delegare per convenzione l’organizzazione della procedura di
+qualificazione o di parte di essa a un’OML che ne faccia richiesta.
+Iscrizione alla procedura di qualificazione
+1Le persone in formazione che stanno frequentando l’ultimo anno sono iscritte d’ufficio
+Art. 56
+alle procedure di qualificazione.
+2Candidati alla procedura di qualificazione da praticanti o da privatisti e ripetenti senza contratto di
+tirocinio si iscrivono direttamente presso la Divisione.
+Esonero parziale dalla procedura di qualificazione
+Art. 57
+La Divisione può esonerare da una parte della procedura di qualificazione candidati
+che ne fanno richiesta e dimostrano di aver altrimenti acquisito le competenze previste.
 Sede
 1La sede degli esami è stabilita dalla Divisione indipendentemente dal luogo di tirocinio
-Art. 62
+Art. 58
 o dalla sede della scuola professionale frequentata.
-2Di regola gli esami si svolgono nei locali dei corsi interaziendali o nei laboratori delle scuole.
+2Per la definizione della sede la Divisione tiene in considerazione i criteri fissati dalle normative
+federali; di regola gli esami si svolgono nei locali dei corsi interaziendali o nelle sedi scolastiche.
 
 Periti d’esame
-1Su proposta delle organizzazioni del mondo del lavoro la Divisione nomina per la
-Art. 63
-durata del periodo amministrativo i periti d’esame, che devono essere attivi nella professione o
-nell’insegnamento professionale e soddisfare i requisiti previsti dalle norme federali.
-2Per ogni professione la Divisione nomina un capoperito con compiti di sovrintendenza da essa
+1Sentite le OML, la Divisione nomina i periti d’esame, che devono essere attivi nella
+Art. 59
+professione o nell’insegnamento professionale e soddisfare i requisiti previsti dalle norme federali.
+2L’incarico dei periti è quadriennale e scade il 31 agosto dell’anno successivo al rinnovo del
+Consiglio di Stato.
+3Per ogni professione la Divisione nomina un capoperito con compiti di sovrintendenza da essa
 stabiliti.
-3Nel caso in cui l’organizzazione è delegata, la relativa convenzione definisce le responsabilità di
-capoperito.
-4La Divisione promuove, in collaborazione con le organizzazioni del mondo del lavoro, l’attuazione
-di corsi di formazione per periti d’esame da parte dell’Istituto universitario federale per la
-formazione professionale o li organizza in proprio.
-5La Divisione può rendere obbligatoria la partecipazione di periti ai corsi.
+4Nel caso in cui l’organizzazione della procedura di qualificazione è delegata, la relativa
+convenzione definisce le responsabilità di capoperito.
+5La Divisione, in collaborazione con le OML, promuove l’organizzazione di corsi di formazione per
+periti d’esame.
+6La Divisione può rendere obbligatoria la partecipazione di periti ai corsi.
 Assenza dall’esame
-1Se un candidato non si presenta all’esame, la Divisione ne accerta i motivi e
-Art. 64
-provvede, se l’assenza è giustificata, alla sua riconvocazione a una successiva sessione.
+
+1Se un candidato non si presenta all’esame è tenuto ad avvisare immediatamente la
+Art. 60
+Divisione e a motivare la sua assenza; se la stessa è giustificata, la Divisione provvede alla sua
+riconvocazione a una successiva sessione.
 2Se la Divisione considera l’assenza ingiustificata, può ritenere l’esame come non superato o
 riconvocare il candidato a una successiva sessione per la quale lo stesso è tenuto a risarcire le
 spese.
+
 Comportamenti illeciti all’esame
 1Comportamenti illeciti in sede d’esame devono essere segnalati dai periti alla
-Art. 65
+Art. 61
 Divisione.
 2Un comportamento illecito può comportare, per decisione della Divisione:
 a) una diminuzione della nota per la parte d’esame in oggetto;
 b) l’esclusione dal seguito degli esami;
-c) l’annullamento a posteriori della parte d’esame in oggetto o dell’intero esame e l’obbligo della
-sua ripetizione.
-
+c) l’annullamento a posteriori del campo di qualificazione in oggetto o dell’intera procedura di
+qualificazione e l’obbligo della sua ripetizione.
 Accesso agli esami
-Art. 66
-Gli esami non sono pubblici: la Divisione può accordare deroghe.
-Rilascio di certificati e attestati
+Art. 62
+Gli esami non sono pubblici; la Divisione può accordare deroghe.
+Certificato delle note e pubblicazione
 1La Divisione rilascia gratuitamente:
-Art. 67
-a) il certificato delle note all’apprendista e al suo formatore non appena concluso l’esame;
-b) il certificato di formazione pratica o l’attestato federale di capacità al termine del rapporto di
+Art. 63
+a) il certificato delle note alla persona in formazione e all’azienda formatrice;
+b) il certificato di formazione pratica o l’attestato federale di capacità al termine del contratto di
 tirocinio.
-2Nel caso di delega dell’organizzazione dell’esame a un’organizzazione del mondo del lavoro il
-certificato delle note è rilasciato secondo le modalità stabilite nella convenzione, mentre l’attestato
-di capacità o il certificato di formazione pratica sono rilasciati dalla Divisione.
+2L’elenco dei candidati che hanno superato l’esame è pubblicato dalla Divisione, per professione,
+sul Foglio ufficiale.
 3Il rilascio di duplicati è soggetto a una tassa.
-Pubblicazione
-Art. 68
-L’elenco dei candidati che hanno superato l’esame è pubblicato dalla Divisione, per
-professione, sul Foglio ufficiale.
-Reclamo e ricorso
-3
-1Contro l’esito dell’esame finale di tirocinio il candidato o il suo formatore possono
-Art. 69
-inoltrare reclamo all’istituzione che ha emesso la decisione, per iscritto e debitamente motivato,
-entro 10 giorni dalla comunicazione dei risultati; non è ammesso il reclamo di periti d’esame.
-2Se il reclamo è accolto l’istituzione che ha emesso la decisione può ordinare la ripetizione
-parziale o totale dell’esame o procedere d’ufficio agli atti conseguenti.
-3Contro la decisione su reclamo è dato ricorso al Consiglio di Stato entro 15 giorni dalla
-comunicazione della decisione; non è ammesso il ricorso di periti d’esame.
-Tasse d’esame
-1Ai ripetenti senza contratto è chiesta la tassa fissata dalla Divisione.
-Art. 70
-2Il formatore rimborsa le spese di viaggio e di vitto all’apprendista di cui il domicilio e il luogo di
-tirocinio distano più di 5 km dalla sede dell’esame; se l’apprendista non può rincasare rimborsa
-anche le spese di alloggio.
-Spese per l’esame
-1Le spese per gli esami finali di tirocinio organizzati dalla Divisione sono assunte dal
-Art. 71
-Cantone, dedotti i sussidi federali e i contributi dei formatori per le spese del materiale d’esame.
-2I contributi dei formatori per le spese del materiale d’esame sono un importo forfetario unico,
-indipendentemente dalla professione, stabilito dalla Divisione in base ai costi complessivi e
-incassato da essa.
-3Per gli esami organizzati in delega dal Cantone dalle organizzazioni del mondo del lavoro
-valgono le condizioni stabilite nella convenzione.
+Spese per le procedure di qualificazione
+Art. 64
+Le spese per le procedure di qualificazione e il materiale d’esame sono assunte dal
+Fondo cantonale per la formazione professionale.
 Locali, attrezzature e materiali
 1I locali e le attrezzature dei corsi interaziendali sono messi a disposizione per gli
-Art. 72
+Art. 65
 esami gratuitamente.
-2Se l’esame si svolge nell’azienda di tirocinio, gli spazi, le attrezzature e il materiale sono messi a
-disposizione gratuitamente.
-3Se l’esame si svolge in un’azienda che non è quella di tirocinio, le spese per l’uso degli spazi e
-delle infrastrutture sono assunte dal Cantone.
+2Se l’esame si svolge nell’azienda formatrice, gli spazi, le attrezzature e il materiale sono messi a
+disposizione gratuitamente da quest’ultima.
+3Se l’esame si svolge in un’altra azienda, le spese per l’uso degli spazi e delle infrastrutture sono
+assunte dal Fondo cantonale per la formazione professionale.
+Rimborso spese d’esame
+Art. 66
+L’azienda formatrice rimborsa le spese di viaggio e di vitto alla persona in formazione di
+cui il domicilio e il luogo di tirocinio distano più di 5 km dalla sede dell’esame; se la persona in
+formazione non può rincasare rimborsa anche le spese di alloggio.
+Capitolo decimo
+Vigilanza sul tirocinio
+Ispettori del tirocinio
+1Gli ispettori del tirocinio vigilano per conto della Divisione sulla formazione nelle
+Art. 67
+aziende formatrici visitandole d’ufficio almeno una volta all’anno o su richiesta delle parti.
+2Nel corso della visita, o secondo altre modalità appropriate, l’ispettore:
+a) tiene un colloquio personale con ogni persona in formazione;
+b) verifica la situazione alla luce dell’ordinanza di formazione, del piano di formazione, di
+eventuali rapporti di formazione e della documentazione dell’apprendimento in genere;
+c) controlla il rispetto delle condizioni per l’autorizzazione ad assumere persone in formazione,
+in particolare il rispetto dei requisiti del formatore aziendale e per la costituzione di una rete di
+aziende;
+d) consiglia il formatore aziendale sui vari aspetti della formazione pratica;
+e) si adopera per risolvere eventuali contenziosi fra le parti.
+3Sulla visita l’ispettore del tirocinio redige un rapporto all’intenzione delle parti e della Divisione.
+
+4Gli ispettori del tirocinio visitano pure i corsi interaziendali, almeno una volta per corso annuale.
+5Gli ispettori del tirocinio collaborano con altri servizi dello Stato, segnatamente:
+
+a)
+b)
+c)
+
+con l’Ufficio dell’orientamento scolastico e professionale nel collocamento dei giovani a
+tirocinio;
+con la Sezione del lavoro nella formazione e nel collocamento degli adulti;
+con l’Ufficio dell’ispettorato del lavoro.
+
+Obbligo di informazione
+Art. 68
+L’ispettore del tirocinio può chiedere al formatore aziendale tutte le informazioni
+necessarie per lo svolgimento della sua funzione e questi è tenuto a fornirle.
+TITOLO III
+Formazione continua e superiore
+Capitolo primo
+Formazione continua
+Principi e competenze
+1La promozione della formazione di base e continua degli adulti, come pure il sostegno
+Art. 69
+alla progettazione e alla sperimentazione finalizzate a facilitare lo sviluppo professionale continuo
+delle persone compete all’Ufficio della formazione continua e dell’innovazione.
+2Esso presta inoltre consulenza alle OML, alle aziende e ad enti di formazione nella progettazione
+e attuazione di misure di formazione professionale continua in ambito pubblico, interaziendale o
+aziendale.
+Capitolo secondo
+Formazione professionale superiore
+Formazione professionale superiore relativa
+agli esami federali
+Art. 70
+La Divisione promuove, tramite l’Ufficio della formazione continua e dell’innovazione, la
+formazione superiore relativa agli esami federali mediante:
+a) il rilevamento del fabbisogno nei settori professionali;
+b) lo stimolo delle OML responsabili dell’organizzazione dei corsi di preparazione;
+c) la consulenza e l’aiuto nella programmazione amministrativa e didattica;
+d) la traduzione dei materiali didattici;
+e) l’accompagnamento e il monitoraggio dei corsi di preparazione;
+f) il sostegno a corsi di recupero per candidati non promossi agli esami.
+Capitolo terzo
+Formazione per adulti
+Corsi per adulti
+Art. 71
+Il servizio di formazione per adulti organizzato dal Cantone è svolto dai Corsi per adulti.
+Vigilanza e collaboratori
+1La vigilanza sui corsi è svolta da ispettori della formazione continua e da esperti di
+Art. 72
+materia incaricati o nominati.
+2I docenti, gli animatori locali e gli altri collaboratori esterni dei Corsi per adulti sono assunti nella
+forma del mandato, limitatamente a un anno scolastico e a dipendenza della frequenza dei
+partecipanti ai corsi.
+3Il tariffario dei compensi e delle indennità è stabilito dal Consiglio di Stato.
+Tasse
+1La Divisione stabilisce le tasse d’iscrizione ai corsi.
+Art. 73
+2Le tasse sono fissate con l’obiettivo dell’autofinanziamento.
+Regolamento interno
+1I particolari sulla frequenza e sul funzionamento dei Corsi per adulti sono disciplinati
+Art. 74
+da un regolamento interno emanato dalla Divisione.
+2Il regolamento interno ha valore di base contrattuale per gli utenti e i collaboratori.
+Capitolo quarto
+
+Aggiornamento, perfezionamento e riqualificazione professionali
+Collaborazioni
+1Per l’attuazione di provvedimenti di aggiornamento, perfezionamento e riqualificazione
+Art. 75
+professionali il Cantone si avvale della collaborazione di OML, scuole professionali, aziende e altri
+istituti.
+2La Divisione, l’Ufficio dell’orientamento scolastico e professionale e la Sezione del lavoro
+collaborano nella promozione, nell’attuazione e nella vigilanza sulla formazione professionale
+continua offerta nell’ambito delle misure di sostegno all’occupazione.
 Capitolo quinto
+Vigilanza sulla formazione continua
+Ispettori della formazione continua
+1Le attività di formazione continua, segnatamente di quella professionale, sono
+Art. 76
+sorvegliate da ispettori designati dalla Divisione sentiti eventuali altri servizi interessati e sono
+attribuiti all’Ufficio della formazione continua e dell’innovazione.
+2La funzione di ispettore della formazione continua può essere cumulata con quella di ispettore del
+tirocinio.
+3Previo avviso agli enti interessati, agli ispettori è dato libero accesso alle attività di formazione
+continua.
+Requisiti dei formatori di adulti
+1Gli enti che organizzano attività di formazione continua tengono a disposizione
+Art. 77
+l’elenco aggiornato dei formatori impiegati con le loro qualifiche professionali e pedagogiche.
+2La Divisione allestisce l’elenco dei titoli abilitanti alla formazione di adulti.
+Dovere d’informazione
+1Gli enti che allestiscono regolarmente un’offerta di formazione professionale continua
+Art. 78
+riconosciuta sono tenuti ad annunciarla alla Divisione.
+2La Divisione predispone l’allestimento e l’aggiornamento di una banca dati dell’offerta di
+formazione professionale continua riconosciuta, accessibile per l’utenza.
+Coordinamento
+Art. 79
+Qualora per una stessa attività di aggiornamento, perfezionamento, o riqualificazione
+professionali fossero presentate offerte di più enti, la Divisione interviene in funzione di
+mediazione e se ciò non fosse possibile può ridurre o negare i contributi.
+TITOLO IV
+Servizi
+Capitolo primo
+Sostegno individuale
+Istituzione e compiti
+1È istituito il Servizio di sostegno individuale, che si occupa di persone con difficoltà
+Art. 80
+d’apprendimento nella formazione professionale di base, prevalentemente nei tirocini biennali.
+2Le sue attività si svolgono presso l’istituto scolastico della formazione professionale di base.
+3Esso è gestito nell’ambito di un istituto scolastico specifico. Il responsabile del servizio informa
+regolarmente gli uffici dipartimentali competenti delle attività del servizio stesso.
+Incaricati del sostegno individuale
+1Il sostegno individuale è svolto da incaricati con lo statuto di docente.
+Art. 81
+2Gli incaricati sono scelti dal Consiglio di Stato in base a pubblico concorso o per chiamata.
+3La Divisione, sentito il responsabile del servizio, può affidare l’incarico direttamente a docenti già
+nominati o incaricati per l’insegnamento professionale.
+4Nello svolgimento dei loro compiti gli incaricati rispondono per gli aspetti pedagogico-didattici al
+responsabile del servizio e per gli aspetti d’ordine scolastico alla direzione di istituto di sede.
+5Il responsabile del servizio, d’intesa con gli uffici dipartimentali competenti, promuove la
+formazione degli incaricati. Essi sono convocati a una riunione plenaria almeno una volta all’anno
+dalla Divisione per trattare temi d’interesse comune.
+
+Avvio dell’intervento
+1L’intervento di sostegno individuale può essere avviato:
+Art. 82
+a) dall’inizio del tirocinio biennale, sulla scorta delle indicazioni del contratto di tirocinio, degli
+orientatori o delle scuole precedenti;
+b) nel corso del tirocinio, su richiesta di uno o più docenti dell’insegnamento professionale,
+rispettivamente dell’ispettore del tirocinio;
+c) alla fine di ogni semestre, sulla scorta delle valutazioni.
+2La decisione di avviare, rispettivamente di concludere il sostegno individuale per una persona in
+formazione è presa con atto formale dal responsabile del servizio sulla base dei preavvisi più
+opportuni; essa è comunicata alle parti del contratto di tirocinio.
+3In aggiunta a interventi di sostegno individuale formalizzati come al cpv. 2, l’incaricato può
+assumere, per un periodo di tempo limitato al massimo a un mese, interventi di sostegno
+individuale su richiesta e decisione della Direzione di istituto di sede.
+Modalità di intervento
+1L’incaricato del sostegno individuale svolge di regola il suo intervento:
+Art. 83
+a) d’intesa con i docenti titolari, in locali separati dall’insegnamento professionale regolare,
+durante l’insegnamento professionale stesso;
+b) in casi particolari, d’intesa con il docente titolare, in aula, durante l’insegnamento
+professionale;
+c) fuori dell’insegnamento professionale, di regola nella sede scolastica più vicina all’azienda
+formatrice;
+d) nell’azienda formatrice per affrontare problemi di formazione pratica.
+2Non sono ammessi interventi in altri luoghi, segnatamente al domicilio della persona in
+formazione.
+Rapporti
+1Al termine di ogni intervento l’incaricato del sostegno individuale annota quanto svolto
+Art. 84
+in un sintetico rapporto all’intenzione del responsabile del servizio.
+2I rapporti sono trasmessi, di regola semestralmente, all’ufficio di formazione competente; se
+l’incaricato lo ritiene opportuno, la trasmissione può avvenire in ogni momento.
+Capitolo secondo
+Case management formazione professionale
+Istituzione e compiti
+1È istituito il Servizio Case management formazione professionale per seguire i gruppi
+Art. 85
+di giovani a rischio nella formazione.
+2Esso è gestito nell’ambito di un istituto scolastico specifico. Il responsabile del servizio informa
+regolarmente gli uffici dipartimentali competenti delle attività del servizio stesso.
+3Il servizio ha l’obiettivo di far ottenere ai giovani seguiti un titolo professionale di base nel
+secondario II.
+Capitolo terzo
+Provvedimenti per regioni e gruppi sfavoriti
+Tipologia
+1I provvedimenti a favore di regioni sfavorite sono in particolare:
+Art. 86
+a) i corsi di formazione continua in loco;
+b) la facilitazione dell’accesso all’insegnamento a distanza.
+2Fra i provvedimenti a favore di gruppi sfavoriti sono compresi, in particolare:
+a) corsi di recupero per l’illetteratismo;
+b) corsi e attività di reinserimento professionale per adulti.
+Capitolo quarto
+Bilancio delle competenze e convalida della formazione acquisita
+Istituzione e compiti
+1È istituito il Servizio per le procedure di qualificazione degli adulti, che si occupa della
+Art. 87
+consulenza per la raccolta, il bilancio e la certificazione delle competenze.
+
+2Nel servizio operano esperti dell’insegnamento professionale agli adulti e orientatori scolastici e
+
+professionali.
+3Per le tariffe delle prestazioni erogate il servizio si conforma a quelle adottate intercantonalmente.
+4La Divisione definisce:
+a) le regole di ammissione, svolgimento e conclusione della procedura, nonché le tariffe ad esse
+applicabili;
+b) i casi in cui la consulenza e la raccolta per il bilancio delle competenze sono affidate a terzi.
+Convalida delle formazioni acquisite
+Art. 88
+L’autorità competente per decidere sulla convalida di formazioni già acquisite è:
+a) la Divisione per le decisioni sulla riduzione del ciclo di formazione con contratto di tirocinio per
+la persona in formazione;
+b) le direzioni di istituto in tutti gli altri casi.
+Capitolo quinto
+Servizio di documentazione e sussidi didattici
+Istituzione e compiti
+1È istituito il Servizio per documentazione e sussidi didattici della formazione
+Art. 89
+professionale, che predispone la traduzione, l’elaborazione e la stampa di sussidi didattici.
+2Il servizio opera su mandato di prestazione della Divisione sulla base del principio
+dell’autofinanziamento e con l’obiettivo di prezzi alla portata delle persone in formazione e delle
+aziende formatrici.
+3Esso è autorizzato a prelevare nelle scuole professionali contributi fissi per allievo per coprire i
+costi delle prestazioni del servizio.
+4La traduzione o l’elaborazione di sussidi didattici può essere affidata a docenti delle scuole
+professionali.
+Capitolo sesto
+Servizio Lingue e stage all’estero
+Istituzione e compiti
+Art. 90
+È istituito il Servizio lingue e stage all’estero, che promuove lo scambio di persone in
+formazione e studenti fra le regioni linguistiche, nonché gli studi linguistici e i periodi di pratica fuori
+Cantone.
+Capitolo settimo
+Controllo della qualità
+Sistemi di qualità riconosciuti
+1Sono riconosciuti ai fini dell’erogazione di sussidi i sistemi per la gestione e lo sviluppo
+Art. 91
+della qualità certificati secondo:
+a) le rispettive norme ISO per le attività di formazione professionale di base, nonché per le
+attività di formazione superiore scolastica;
+b) la norma eduQua per le attività di formazione superiore non scolastica e di formazione
+continua.
+2La Divisione può riconoscere altri sistemi.
+TITOLO IV
+Certificazioni
+Capitolo primo
+Titoli cantonali
+Attestati di partecipazione
+Art. 92
+La Divisione, in comune con l’ente organizzatore, rilascia su richiesta attestati di
+partecipazione ad attività di formazione al beneficio di sussidi cantonali.
+Diploma cantonale
+1I diplomi cantonali sono titoli di studio conseguibili attraverso un esame o altri sistemi
+Art. 93
+di qualificazione, retti da specifici regolamenti approvati dal Dipartimento.
+2Questi ultimi definiscono in particolare:
+a) la composizione della commissione esaminatrice;
+
+la procedura d’iscrizione all’esame o alla procedura di qualificazione;
+le condizioni di ammissione all’esame o alla procedura di qualificazione;
+le materie e l’oggetto dell’esame o della procedura di qualificazione, come pure la natura e la
+durata degli stessi;
+e) le modalità di assegnazione delle note;
+f) le condizioni per il superamento dell’esame o della procedura di qualificazione;
+g) la denominazione esatta del titolo cantonale conferito.
+3Una domanda di approvazione di un nuovo regolamento deve essere inoltrata alla Divisione, la
+quale istruisce la pratica all’indirizzo del Dipartimento.
+4Il titolare del diploma cantonale è autorizzato a utilizzare il titolo rilasciato con la menzione
+«diplomato cantonale».
+b)
+c)
+d)
+
+Capitolo secondo
+Altre certificazioni
+Autorità competente
+1Il riconoscimento, il coordinamento e la vigilanza in materia di certificazione di titoli di
+Art. 94
+studio e abilitazioni per professioni o per interi settori professionali sono esercitate dal
+Dipartimento tramite la Divisione.
+2La Commissione cantonale per la formazione professionale è istanza obbligatoria di preavviso.
+3Istanze di singole persone sono decise direttamente dalla Divisione, avuto riguardo di non
+pregiudicare le decisioni di carattere generale di competenza del Dipartimento e riservate le
+funzioni di riconoscimento di competenza federale e intercantonale.
+Equivalenze
+1Per il riconoscimento di titoli di studio o di abilitazioni l’Autorità cantonale verifica
+Art. 95
+anzitutto le possibilità di equivalenza con titoli di studio o abilitazioni riconosciuti dal diritto federale
+o dagli accordi intercantonali.
+2La Divisione promuove la domanda di equivalenza presso le competenti istanze federali o
+intercantonali.
+Principio della protezione degli utenti
+Art. 96
+Per il conseguimento di un’abilitazione, i requisiti richiesti ai candidati devono rispettare
+il principio della protezione degli utenti, in particolare:
+a) pretendere una capacità di esecuzione secondo le regole dell’arte;
+b) garantire competenza in merito alla sicurezza generale;
+c) garantire competenza nella tutela della salute;
+d) garantire competenza nella salvaguardia ambientale.
+Certificazione di moduli o di unità di insegnamento
+1Le certificazioni di moduli o di altre unità d’insegnamento ai fini del conseguimento di
+Art. 97
+titoli di studio o di abilitazioni sono delegate per principio a istanze federali o intercantonali
+riconosciute dal Cantone; se richiesto il Cantone formula un preavviso.
+2In assenza della possibilità di ricorrere a istanze federali o intercantonali, queste certificazioni
+sono decise dalla Divisione, su preavviso facoltativo della Commissione della formazione
+professionale, sulla base di criteri riconosciuti a livello nazionale.
+Procedura
+1Le domande di riconoscimento o di equivalenze di titoli di studio o di abilitazioni,
+Art. 98
+generali o singole, devono essere inoltrate alla Divisione.
+2Esse devono comprendere:
+a) il titolo di studio o dell’abilitazione di cui si chiede il riconoscimento;
+b) la descrizione del curricolo per l’ottenimento del titolo di studio o dell’abilitazione;
+c) i programmi di formazione seguiti;
+d) le prescrizioni d’esame, in particolare le modalità, i contenuti e le durate degli esami;
+e) nel caso di domande singole, i risultati che consentono il possesso del titolo di studio o
+dell’abilitazione;
+f) ogni altro documento utile all’evasione della domanda.
+3La domanda di equivalenza di un titolo di studio o di un’abilitazione con titoli di studio o
+abilitazioni già riconosciuti deve comprendere gli stessi elementi.
+
+4Le
+
+domande di certificazione di moduli o di unità d’insegnamento devono comprendere
+l’indicazione:
+a) degli obiettivi di formazione;
+b) della durata di tali moduli o unità;
+c) dei requisiti d’ingresso chiesti agli utenti;
+d) del profilo richiesto ai formatori;
+e) dei sussidi didattici impiegati;
+f) dei metodi delle valutazioni intermedie e finali dei candidati;
+g) delle modalità di controllo della qualità dell’insegnamento.
+Obblighi inerenti all’offerta di titoli
+1Ogni ente che offre pubblicamente la possibilità di conseguire un titolo di studio deve
+Art. 99
+indicare specificatamente nell’offerta:
+a) la situazione quanto allo stato del riconoscimento di tale titolo;
+b) il curricolo per conseguirlo, conformato ai criteri per la certificazione di moduli o di unità
+d’insegnamento.
+2Se il Dipartimento, d’ufficio o su segnalazione di terzi, riscontra indizi di inganno nell’offerta, può
+intervenire per:
+a) chiedere la rettifica delle denominazioni;
+b) informare gli utenti in merito.
+TITOLO V
 Formazione dei responsabili della formazione professionale
 Corsi per formatori in azienda
-1La Divisione organizza, per il tramite del Centro di formazione per formatori, se del
-Art. 73
-caso in collaborazione con le organizzazioni del mondo del lavoro, i corsi di formazione e di
-perfezionamento per i formatori.
+Art. 100 1La Divisione organizza, tramite un istituto specifico, se del caso in collaborazione con
+le OML, i corsi di formazione di base e continua per i formatori in azienda.
 2Su domanda, l’organizzazione può essere delegata eccezionalmente dalla Divisione, sotto la sua
-vigilanza, a organizzazioni del mondo del lavoro o ad altri enti.
-3
-
-Art. modificato dal R 7.7.2009; in vigore dal 7.7.2009 - BU 2009, 310.
-
+vigilanza, a OML o ad altri enti.
 3La durata dei corsi di formazione è, di regola, di quaranta ore-lezione d’aula.
 4L’attestato di frequenza o di esonero dalla stessa, quest’ultimo da richiedere per iscritto, è
-
-rilasciato in ogni caso dalla Divisione, che tiene l’elenco aggiornato dei formatori formati o
-esonerati.
+rilasciato in ogni caso dalla Divisione, che tiene l’elenco aggiornato dei formatori in azienda formati
+o esonerati.
 5La Divisione organizza pure il percorso formativo individuale per l’ottenimento del diploma
-federale per formatori di apprendisti in azienda.
+federale per formatori in azienda.
 6Per la frequenza dei corsi ai partecipanti viene chiesta una tassa a copertura delle spese, dedotti
 i contributi della Confederazione o di terzi e la partecipazione del Cantone.
 Corsi per altri responsabili della formazione
-Art. 74
-I corsi per altri responsabili della formazione professionale, segnatamente promotori di
+Art. 101 I corsi per altri responsabili della formazione professionale, segnatamente promotori di
 posti di tirocinio, ispettori del tirocinio, funzionari cantonali della formazione professionale, sono
-organizzati dal Centro di formazione per formatori.
-Capitolo sesto
-Orientamento a studi, professione e carriera
-Sezione I
-Autorità d’applicazione
-Ufficio cantonale
-Art. 75
-La direzione dell’Ufficio cantonale dell’orientamento scolastico e professionale:
-a) dirige e coordina l’attività degli uffici regionali, del servizio di orientamento alle scuole
-universitarie e del servizio di documentazione;
-b) designa il responsabile del servizio di documentazione;
-c) assicura le relazioni con enti e servizi che svolgono attività o ricerche utili per l’orientamento;
-d) rappresenta l’Ufficio nei rapporti con i diversi settori scolastici e con il mondo dell’economia;
-e) cura i rapporti con i servizi di orientamento scolastico e professionale degli altri cantoni;
-f) presiede il Collegio degli orientatori.
-Uffici regionali
-1Gli uffici regionali sono istituiti secondo necessità dal Consiglio di Stato, il quale
-Art. 76
-stabilisce le sedi e designa i capisede.
-2Gli uffici regionali assicurano, nel comprensorio d’attività definito dalla Divisione della scuola:
-a) l’orientamento degli allievi nella scuola media;
-b) la consulenza degli allievi delle scuole professionali interessati all’orientamento di carriera
-(specializzazione, perfezionamento, frequenza di scuole specializzate superiori o di scuole
-universitarie);
-c) la consulenza ai giovani e agli adulti che intendono cambiare professione, specializzarsi o
-avviarsi verso una nuova formazione.
-3Il caposede assicura il buon funzionamento della sede regionale, collabora con la Direzione
-dell’Ufficio cantonale e la rappresenta nei confronti delle autorità, delle istituzioni regionali e
-comunali e delle associazioni.
-Servizio di orientamento alle scuole universitarie
-Art. 77
-Il servizio di orientamento alle scuole universitarie ha lo scopo di informare e prestare
-consulenze:
-a) agli allievi delle scuole medie superiori e, in collaborazione con gli uffici regionali, agli allievi
-delle scuole professionali interessati a frequentare una scuola universitaria;
-b) agli studenti delle scuole universitarie e alle persone interessate a studi accademici o di livello
-equivalente.
-Servizio di documentazione
-1Il servizio di documentazione assicura l’informazione su professioni, formazioni e
-Art. 78
-mondo del lavoro.
-2In particolare, il servizio:
-a) redige testi e documenti informativi destinati alle scuole e alle persone interessate;
-b) gestisce i siti internet e le banche dati relative all’informazione documentaria
-dell’orientamento;
-c) svolge attività di informazione verso il pubblico.
-3Il responsabile del servizio dirige i progetti e coordina le relative procedure di realizzazione.
-Collegio degli orientatori
-
-Art. 79
-Il Collegio degli orientatori si riunisce almeno due volte all’anno per esaminare problemi
-di ordine generale relativi all’orientamento scolastico e professionale e per elaborare proposte
-all’intenzione dell’Ufficio cantonale.
-Sezione II
-Compiti
-Consulenza
-1La consulenza individuale ha lo scopo di fornire, a giovani e adulti, elementi di
-Art. 80
-conoscenza su attitudini, interessi, capacità personali o sulle esigenze delle diverse vie di
-formazione in modo da favorire scelte consapevoli e responsabili e da aiutarli nella definizione di
-progetti di carriera e di formazione continua.
-2Essa consiste in uno o più colloqui che possono venir completati, previo consenso
-dell’interessato, da specifici esami psicodiagnostici e da eventuali stage di orientamento.
-3La consulenza può essere prestata anche collettivamente, in forma di bilancio socioprofessionale, segnatamente nel caso di adulti, e in corsi di preparazione a procedure di
-qualificazione.
-4Per le prestazioni di cui all’art. 29 cpv. 3 lett. c) della Lorform, la tariffa oraria è di 80 franchi all’ora
-per gli adulti attivi professionalmente che già hanno concluso una formazione di base; per gli
-4
-studenti non è prelevata alcuna tassa.
-Informazione scolastica e professionale
-1L’informazione collettiva ha lo scopo di presentare ai giovani l’insieme delle possibilità
-Art. 81
-formative e professionali che si offrono alla loro scelta.
-2Essa avviene mediante incontri, visite aziendali e a centri professionali, serate o dibattiti sulle
-scuole e sul mondo del lavoro, pubblicazioni e utilizzazione di supporti multimediali.
-3A livello individuale gli uffici regionali assicurano l’informazione sulle possibilità di formazione e di
-perfezionamento nelle singole professioni e sull’evoluzione del mercato del lavoro.
-Collocamento a tirocinio
-1L’Ufficio cantonale e gli uffici regionali possono stabilire accordi di collaborazione con
-Art. 82
-le associazioni professionali, con le scuole e con le aziende per l’opera di informazione e per
-l’aiuto al collocamento a tirocinio dei giovani.
-2Essi collaborano con la Divisione nell’indagine annuale sul collocamento a tirocinio.
-Sezione III
-Collaborazioni
-Collaborazione con la scuola media
-1Nel secondo biennio di scuola media l’informazione collettiva nelle scuole si svolge di
-Art. 83
-regola con la collaborazione del docente di classe o di un’altra persona designata dalla Direzione
-della scuola e con il coordinamento dell’Ufficio cantonale e degli uffici regionali.
-2Gli uffici cantonale e regionali:
-a) elaborano e forniscono il materiale informativo necessario;
-b) assicurano l’informazione e la formazione alle persone incaricate della sensibilizzazione dei
-giovani, della preparazione alla scelta e dell’informazione collettiva.
-Collaborazione con altri enti
-1L’Ufficio offre la collaborazione a enti pubblici e privati preposti alla formazione
-Art. 84
-professionale e continua e al reinserimento professionale.
-2Le modalità della collaborazione e le persone designate sono stabilite dalla direzione dell’Ufficio.
-Capitolo settimo
-Partecipazione alle spese per la formazione professionale
-Modalità di richiesta di sussidi
-1Organizzazioni del mondo del lavoro, aziende, singole persone o altri enti che
-Art. 85
-intendono chiedere un sussidio al Cantone e alla Confederazione per attività o investimenti
-contemplati dalla presente legge devono farne richiesta preventiva alla Divisione.
-4
-
-Cpv. modificato dal R 26.9.2012; in vigore dal 1.1.2013 - BU 2012, 461.
-
-2Dell’attività prevista la domanda deve contenere:
-
+organizzati dal medesimo istituto.
+TITOLO VI
+Finanziamento della formazione professionale
+Domanda
+Art. 102 1OML, aziende o altri enti che intendono chiedere contributi al Cantone e alla
+Confederazione per attività della formazione professionale di cui agli articoli 31 e seguenti Lorform
+devono inoltrare una domanda alla Divisione.
+2La domanda deve contenere le indicazioni seguenti relativamente all’attività prevista:
 a) scopo, genere e durata;
 b) progetto e piano d’attuazione;
 c) numero probabile degli utenti;
 d) sede di attuazione;
-e) nome del responsabile;
+e) nome dell’ente richiedente e del responsabile;
 f) nome e qualifica dei formatori;
-g) obiettivi di formazione ed eventuali titoli ufficiali perseguiti;
+g) obiettivi di formazione ed eventuali titoli di studio o abilitazioni perseguiti;
 h) eventuali sussidi didattici utilizzati;
 i)
 metodi di valutazione degli utenti;
-j)
+l)
 modalità di accompagnamento e di valutazione;
-k) preventivo dettagliato di spesa e d’investimento e piano di finanziamento.
-3Nel caso di attività ricorrenti, come i corsi interaziendali, il preventivo per l’anno civile delle spese
-e dei ricavi, nonché delle uscite e delle entrate per investimenti, deve essere inoltrato entro i
-termini previsti per l’allestimento dei preventivi federali e cantonali.
-4Entro due mesi dalla conclusione dell’attività deve essere inoltrato il rendiconto delle spese e dei
-ricavi, nonché delle uscite e delle entrate corredato dei giustificativi, per l’approvazione da parte
-della Divisione.
-Spese e uscite computabili
-Art. 86
-Per il sussidio cantonale obbligatorio o facoltativo sono computabili le spese e le uscite
-per:
-a) retribuzioni, di regola senza gli oneri sociali, comprese quelle di direzione e del personale
-amministrativo, per ogni attività contemplata dalla legge;
-b) retribuzioni di eventuali supplenti dei formatori;
-c) promozione, progettazione, allestimento e diffusione di sussidi didattici o di materiale
-informativo;
-d) trasferte ai fini della formazione;
-e) tasse di frequenza a corsi;
-f) introduzione di nuove tecnologie, nuovi macchinari, nuovi sistemi di produzione e di
-organizzazione aziendale;
-g) formazione dei formatori;
-h) locazioni, comprese tutte le spese accessorie e di pulizia, affitti e leasing;
-i)
-costruzioni, infrastrutture tecniche e primo arredamento;
-j)
-attrezzature scientifiche, didattiche e dimostrative;
-k) materiale scolastico, di laboratorio e d’officina d’uso generale e personale.
-Entità del sussidio:
-a) sussidi obbligatori
-1Nel caso dei sussidi obbligatori il Cantone:
-Art. 87
-a) assume totalmente:
-1. le spese del personale, compresi in questo caso gli oneri sociali, per i corsi interaziendali e
-per la progettazione delle attività di cui all’art. 32 cpv. 1 lett. c della legge;
-2. le pigioni per i locali dei corsi interaziendali, a condizione che negli stessi si svolgano
-anche gli esami finali di tirocinio e le attività di formazione professionale continua;
-b) partecipa nella misura massima del 50% sulle singole altre spese di gestione o sulle uscite
-per investimenti per il resto previsto dall’art. 32 cpv. 1 della legge.
-b) sussidi facoltativi
-2L’aliquota dei sussidi facoltativi è:
-a) al massimo del 50% sulle singole spese di gestione corrente e sulle uscite per investimenti
-computabili delle organizzazioni del mondo del lavoro o degli altri enti pubblici o privati
-d’interesse pubblico per le attività di cui all’art. 32 cpv. 2 lett. a della legge;
-b) del 50% sulle spese di gestione corrente e sulle uscite per investimenti computabili delle reti
-di aziende e al 30% delle spese computabili delle singole aziende per le attività di cui all’art.
-32 cpv. 2 lett b della legge;
-c) al massimo del 50% sulle singole spese di gestione corrente e sulle uscite per investimenti
-computabili delle singole persone per le attività di cui all’art. 32 cpv. 2 lett. c della legge.
-3Sia per i sussidi obbligatori sia per quelli facoltativi è in ogni caso riservata la possibilità di cui
-all’art. 32 cpv. 3 lett. d della legge di erogare sussidi fino all’aliquota del 100% sulle spese per il
-personale, compresi gli oneri sociali.
-4Competente per decidere sul carattere obbligatorio o facoltativo dei sussidi è la Divisione.
+m) preventivo dettagliato di spesa e d’investimento e piano di finanziamento.
 
-Sussidio alle singole persone
-1Il sussidio alle singole persone può essere concesso quando sono esaurite le altre
-Art. 88
-possibilità, segnatamente gli assegni di studio e gli assegni di riqualificazione, senza limiti d’età.
-2L’ammontare del sussidio è commisurato alle possibilità economiche del richiedente ma non può
-comunque essere superiore al 50% delle spese.
-3In mancanza di equivalenti possibilità di formazione nel Cantone, quest’ultimo può assumere la
-differenza tra la tassa di frequenza imputata agli allievi domiciliati nel Ticino e quella richiesta per
-la frequenza di scuole di ugual grado nel Cantone.
-Competenze per l’erogazione di sussidi
-1I sussidi sulla gestione corrente, compreso il riversamento dei sussidi federali, sono
-Art. 89
-decisi:
-a) fino a 20’000 franchi dall’Ufficio amministrativo, delle finanze e del controllo;
-b) fino a 60’000 franchi dalla Divisione;
-c) fino a 200’000 franchi dal Dipartimento;
-d) oltre dal Consiglio di Stato.
-2I sussidi sugli investimenti, compreso il riversamento dei sussidi federali depositati nel fondo di
-cui all’art. 34 cpv. 4 della legge, sono decisi:
-a) fino a 20’000 franchi dall’Ufficio amministrativo, delle finanze e del controllo;
-b) fino a 60’000 franchi dalla Divisione;
-c) fino a 200’000 franchi dal Dipartimento;
-d) fino a 500’000 franchi dal Consiglio di Stato;
-e) oltre dal Gran Consiglio.
+3Per i corsi interaziendali, con il preventivo l’ente richiedente indica pure i volumi di frequenza
+
+previsti per la determinazione della quota giornaliera per persona in formazione e per professione
+delle spese residue non coperte da contributi cantonali e federali o da mezzi di terzi.
+In caso di attività ricorrenti
+Art. 103 1In caso di attività ricorrenti, come i corsi interaziendali, il preventivo per l’anno civile
+delle spese e dei ricavi, nonché delle uscite e delle entrate per investimenti, deve essere inoltrato
+entro la fine del primo semestre dell’anno precedente tale attività.
+2Sulla base dei crediti a disposizione, lo stanziamento dei contributi è deciso dall’autorità
+competente e comunicato nel corso del secondo semestre dell’anno precedente quello di attività.
+Anticipo dei contributi cantonali
+Art. 104 1Allo scopo di evitare oneri d’interesse, l’autorità competente può decidere il
+versamento di anticipi sui contributi presumibilmente riconosciuti in sede di consuntivo.
+2Tali anticipi non possono eccedere i 4/5 dell’importo massimo presumibilmente riconosciuto.
+Rendiconto
+Art. 105 1Entro due mesi dalla conclusione dell’attività, l’ente richiedente deve inoltrare alla
+Divisione il rendiconto delle spese e dei ricavi, rispettivamente delle uscite e delle entrate per
+investimenti, corredato dei giustificativi.
+2La Divisione analizza la documentazione, prepara la decisione e la trasmette all’autorità
+competente a decidere.
+Autorità competenti a decidere
+Art. 106 1Per decidere sui i contributi alla gestione corrente, compreso il riversamento dei
+sussidi federali, è competente:
+a) fino a fr. 20’000.– l’Ufficio amministrativo, delle finanze e del controllo;
+b) fino a fr. 60’000.– la Divisione;
+c) fino a fr. 200’000.– il Dipartimento;
+d) oltre il Consiglio di Stato.
+2Per decidere sui contributi agli investimenti, compreso il riversamento dei sussidi federali
+depositati nel fondo di cui all’art. 34 cpv. 4 Lorform, è competente:
+a) fino a fr. 20’000.– l’Ufficio amministrativo, delle finanze e del controllo;
+b) fino a fr. 60’000.– la Divisione;
+c) fino a fr. 200’000.– il Dipartimento;
+d) fino a fr. 500’000.– il Consiglio di Stato;
+e) oltre il Gran Consiglio.
+Spese e uscite computabili
+Art. 107 Per i contributi cantonali, obbligatori o facoltativi, sono computabili le spese e le uscite
+per:
+a) le retribuzioni, di regola senza gli oneri sociali, comprese quelle di direzione e del personale
+amministrativo, per ogni attività contemplata dalla legge;
+b) le retribuzioni di eventuali supplenti dei formatori;
+c) la promozione, la progettazione, l’allestimento e la diffusione di sussidi didattici o di materiale
+informativo;
+d) le trasferte ai fini della formazione;
+e) le tasse di frequenza a corsi che, in mancanza di equivalenti possibilità di formazione in
+Ticino, possono essere assunte fino alla quota massima richiesta dall’organizzatore del corso
+ai partecipanti non domiciliati nel Cantone dove si svolge l’attività didattica;
+f) l’introduzione di nuove tecnologie, di nuovi macchinari, di nuovi sistemi di produzione e di
+organizzazione aziendale;
+g) la formazione dei formatori;
+h) le pigioni, comprese le spese accessorie e di pulizia, gli affitti e i leasing;
+i)
+le costruzioni, le infrastrutture tecniche e il primo arredamento;
+l)
+le attrezzature scientifiche, didattiche e dimostrative;
+m) il materiale scolastico, di laboratorio e d’officina d’uso generale e personale.
+Entità dei contributi obbligatori
+Art. 108 1Richiamata la possibilità di cui all’art. 32 cpv. 3 lett. d Lorform, quando eroga contributi
+obbligatori il Cantone partecipa nella misura minima del 50%, fino all’assunzione totale delle
+spese:
+
+a)
+b)
+
+alle spese del personale, compresi gli oneri sociali, dei corsi e centri interaziendali;
+al costo delle pigioni degli spazi adibiti allo svolgimento dei corsi interaziendali; nel casi in cui
+in questi spazi si svolgono anche gli esami finali di tirocinio e le attività di formazione
+continua, il costo è assunto totalmente.
+2Esso partecipa nella misura massima del 50% alle singole altre spese di gestione o alle uscite
+per investimenti per le altre attività previste dall’art. 32 cpv. 1 Lorform.
+Entità dei contributi facoltativi
+Art. 109 Riservata la possibilità di cui all’art. 32 cpv. 3 lett. d Lorform, l’aliquota dei contributi
+facoltativi è:
+a) al massimo del 50% sulle singole spese di gestione corrente e sulle uscite per investimenti
+computabili delle OML o degli altri enti pubblici o privati d’interesse pubblico per le attività di
+cui all’art. 32 cpv. 2 lett. a della legge;
+b) del 50% sulle spese di gestione corrente e sulle uscite per investimenti computabili delle reti
+di aziende;
+c) del 30% delle spese computabili delle singole aziende per le attività di cui all’art. 32 cpv. 2
+lett. b della legge.
+Costi residui dei corsi interaziendali
+Art. 110 1La quota giornaliera per persona in formazione e per professione delle spese residue
+non coperte da contributi cantonali e federali o da mezzi di terzi dei corsi interaziendali va a carico
+del Fondo cantonale per la formazione professionale.
+2Se l’ente organizzatore dei corsi ottiene l’esenzione dalla partecipazione al Fondo cantonale per
+la formazione professionale, esso deve provvedere al finanziamento della quota non finanziata dai
+contributi cantonali con mezzi propri. Non è ammesso il ricorso a risorse dei dipendenti.
+3Nella quota delle spese residue è calcolato anche l’ammortamento della quota non finanziata dal
+Cantone relativa alle spese d’investimento.
 Gratuità delle infrastrutture e spese rimborsabili
-Art. 90
-Per le infrastrutture messe a disposizione gratuitamente il Cantone o il Comune
-possono chiedere il rimborso delle spese per la presenza del custode e per il materiale di
-consumo.
+Art. 111 Per le infrastrutture messe a disposizione gratuitamente, il Cantone o il Comune
+possono chiedere il rimborso delle spese per la presenza del custode, per il materiale di consumo
+e per le pulizie.
 Attività svolte direttamente dal Cantone
-1Se una delle attività contemplate dalla legge, in particolare corsi interaziendali, per
-Art. 91
-adulti e per periti d’esame, è organizzata e attuata direttamente dal Cantone, l’autorizzazione è
-rilasciata dall’autorità cantonale competente secondo l’art. 89 del presente regolamento.
+Art. 112 1Se una delle attività di formazione professionale contemplate dalla Lorform è
+organizzata e attuata direttamente dal Cantone, l’autorizzazione è rilasciata dall’autorità cantonale
+competente secondo l’art. 97 del presente regolamento.
 2Nella decisione è definito l’ammontare del contributo a carico di terzi.
 Inventario
-1L’ente che dispone delle infrastrutture tecniche e delle attrezzature scientifiche,
-Art. 92
-didattiche e dimostrative deve tenerne un inventario aggiornato a disposizione in ogni momento
-della Divisione.
+Art. 113 1L’ente organizzatore che dispone delle infrastrutture tecniche e delle attrezzature
+scientifiche, didattiche e dimostrative deve tenerne un inventario aggiornato a disposizione della
+Divisione in ogni momento.
 2L’alienazione dell’inventario o di una sua parte è possibile solo previo consenso della Divisione.
 Riserve e accantonamenti
-Art. 93
-Nel caso di attività sussidiate di formazione professionale di base, superiore o continua
-che si estendono su più anni, le organizzazioni del mondo del lavoro o gli altri enti organizzatori
-possono costituire, secondo le direttive della Divisione, riserve e accantonamenti segnatamente
-per stabilizzare le quote a carico dei partecipanti o per successivi investimenti.
-Direttive per il computo e la gestione dei sussidi
-Art. 94
-Per il computo dei sussidi cantonali e la loro gestione da parte degli enti sussidiati la
-Divisione può, in aggiunta alle prescrizioni federali o intercantonali, emanare direttive, in
-particolare con l’adozione di criteri forfetari o di importi massimi computabili, segnatamente per:
+Art. 114 Nel caso di attività al beneficio di contributi di formazione professionale di base,
+superiore o continua che si estendono su più anni, le OML o gli altri enti organizzatori possono
+costituire, con l’accordo della Divisione, riserve e accantonamenti segnatamente per stabilizzare le
+quote a carico dei partecipanti o per successivi investimenti.
+Direttive per il computo e la gestione dei contributi
+Art. 115 Per il computo dei contributi cantonali e la loro gestione da parte degli enti richiedenti,
+la Divisione può, in aggiunta alle prescrizioni federali o intercantonali, emanare direttive con la
+definizione di importi fissi o importi massimi computabili, segnatamente per:
 a) lo svolgimento dei corsi interaziendali;
 b) il funzionamento dei centri di formazione aziendali o interaziendali e delle reti d’aziende;
 c) le procedure di qualificazione degli adulti;
 d) la realizzazione nelle aziende delle attività di ricerca applicata e sviluppo e di trasferimento di
 tecnologia.
-Riversamento dei contributi federali forfetari
-1Il riversamento dei contributi federali forfetari è effettuato all’aliquota massima del 50%
-Art. 95
-delle spese o delle uscite considerate computabili di cui all’art. 86 del presente regolamento.
+Riversamento dei contributi federali
+
+Art. 116 1Il riversamento dei contributi federali è effettuato all’aliquota massima del 50% delle
+spese o delle uscite considerate computabili di cui all’art. 107 del presente regolamento.
 2La quota del contributo federale sulle spese di gestione per i corsi interaziendali è interamente
 incamerata dal Cantone.
-
-Progetti di terzi ai sensi degli art. 54 e 55 LFPr
-Art. 96
-Richieste da parte di enti terzi non cantonali di sussidi federali per progetti di sviluppo
+Progetti di terzi ai sensi degli articoli 54 e 55 LFPr
+Art. 117 Richieste da parte di enti terzi non cantonali di contributi federali per progetti di sviluppo
 della formazione professionale e della qualità e per prestazioni particolari di interesse pubblico
-sono inoltrati all’UFFT per il tramite della Divisione che può esprimere un parere non vincolante.
-Capitolo ottavo
+sono inoltrati alla Segreteria di Stato per la formazione, la ricerca e l’innovazione per il tramite
+della Divisione, che può esprimere un parere non vincolante.
+TITOLO VII
 Commissione cantonale per la formazione professionale
-Commissione cantonale per
-la formazione professionale
-1La Commissione cantonale per la formazione professionale è composta di 25 membri
-Art. 97
+Composizione
+Art. 118 1La Commissione cantonale per la formazione professionale è composta da 25 membri
 e comprende:
 a) 6 rappresentanti delle associazioni professionali degli imprenditori di categoria dell’agricoltura,
-dell’industria , dell’artigianato e del commercio;
-b) 3 rappresentanti dei datori di lavoro o di categoria del settore sociosanitario;
+dell’industria, dell’artigianato e del commercio;
+b) 3 rappresentanti dei datori di lavoro o di categoria del settore sanitario e sociale;
 c) 4 rappresentanti dello Stato, fra cui il presidente;
 d) 6 rappresentanti dei sindacati;
-e) 3 rappresentanti degli apprendisti e degli studenti.
-2Per l’esame di temi specifici la Commissione può costituire sottocommissioni permanenti
-allargate alla partecipazione di membri esterni, segnatamente nel campo:
+e) 3 rappresentanti delle persone in formazione.
+2Per l’esame di temi specifici la commissione può costituire sottocommissioni permanenti allargate
+alla partecipazione di membri esterni, segnatamente nel campo:
 a) dell’orientamento;
 b) della formazione di base;
 c) della formazione continua.
@@ -964,31 +1140,33 @@ partecipano alle riunioni della Commissione con parere consultivo.
 iniziativa del presidente o su richiesta di almeno 5 membri.
 5La Divisione e l’Ufficio informano la Commissione mediante periodici rapporti, sulla loro attività e
 su ogni aspetto d’interesse della commissione e le sottopongono in esame un rapporto annuale.
-Capitolo nono
-Rimedi giuridici
+TITOLO VIII
+Rimedi giuridici e norme penali
 Reclami e ricorsi
-5
-1Il reclamo verso l’istanza decisionale è ammesso nel termine di 10 giorni.
-Art. 98
-2Contro le decisioni su reclamo degli uffici della Divisione e della Divisione è dato ricorso al
+Art. 119 1Il reclamo verso l’istanza decisionale è ammesso nel termine di 10 giorni. Contro
+l’esito dell’esame finale di tirocinio il reclamo è possibile per il candidato e per l’azienda formatrice.
+2Contro le decisioni su reclamo degli uffici di formazione e della Divisione è dato ricorso al
 Consiglio di Stato nel termine di 15 giorni.
-Capitolo decimo
-Disposizioni finali
 Norme penali
-Art. 99
-Le infrazioni alla legge federale e alle relative disposizioni esecutive sono perseguite in
-applicazione della legge di procedura per le contravvenzioni; l’avvertimento o la multa sono
-pronunciate dalla Divisione.
+Art. 120 Le infrazioni alla legge federale e alle relative disposizioni esecutive sono perseguite in
+applicazione della legge di procedura per le contravvenzioni del 20 aprile 2010; l’avvertimento o la
+multa sono pronunciati dalla Divisione.
+TITOLO IX
+Disposizioni finali
 Abrogazioni
-Art. 100 Con l’entrata in vigore del presente Regolamento sono abrogati il Regolamento
-d’applicazione del 20 ottobre 1998 della Legge sull’orientamento scolastico e professionale e sulla
-formazione continua del 4 febbraio 1998.
+Art. 121 I seguenti regolamenti sono abrogati:
+–
+regolamento della legge sull’orientamento scolastico e professionale e sulla formazione
+professionale e continua del 1° aprile 2008;
+–
+regolamento sul pretirocinio del 4 settembre 2001;
+–
+regolamento sul sostegno individuale dell’11 settembre 2007;
+–
+regolamento sui corsi interaziendali del 7 settembre 2010.
 Entrata in vigore
-Art. 101 Il presente Regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-esecutivi ed entra in vigore il 1° gennaio 2008.
 
-Pubblicato nel BU 2008, 183.
+Art. 122 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
+esecutivi del Cantone Ticino ed entra in vigore il 1° agosto 2014.
 
-5
-
-Art. modificato dal R 7.7.2009; in vigore dal 7.7.2009 - BU 2009, 310.
+Pubblicato nel BU 2014, 344.
