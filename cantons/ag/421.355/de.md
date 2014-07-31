@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.355"
 title: "Verordnung über die Übertrittsprüfungen in die Sekundar- und Bezirksschule"
 lang: "de"
-version: "2005-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.355/versions/690/show_as_json"
+version: "2014-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.355/versions/1973/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/993"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Übertrittsprüfungen in die Sekundar- und Bezirksschule
 
 (Übertrittsprüfungsverordnung)
 
-Vom 17.11.2004 (Stand 01.01.2005)
+Vom 17.11.2004 (Stand 01.08.2014)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -35,11 +35,11 @@ beschliesst:
 
 ## 2.1. Übertrittsprüfung in die 1. Klasse
 
-###### § 2 Zulasssung
+###### § 2 Zulassung \*
 
-<sup>1</sup> Schülerinnen und Schüler der 5. Klasse der Primarschule, die keine Empfehlung für den Übertritt in die Sekundar- oder Bezirksschule erhalten haben, können eine Übertrittsprüfung ablegen.
+<sup>1</sup> Schülerinnen und Schüler der 6. Klasse der Primarschule, die keine Empfehlung für den Übertritt in die Sekundar- oder Bezirksschule erhalten haben, können eine Übertrittsprüfung ablegen. \*
 
-<sup>2</sup> Schülerinnen und Schüler der 1. Real- und Sekundarschule können die Prüfung nach Absatz 1 ebenfalls ablegen, auch wenn sie diese bereits in der 5. Klasse abgelegt haben. Nicht zugelassen sind Schülerinnen und Schüler, welche die 1. Klasse repetieren.
+<sup>2</sup> Schülerinnen und Schüler der 1. Real- und Sekundarschule können die Prüfung nach Absatz 1 ebenfalls ablegen, auch wenn sie diese bereits in der 6. Klasse abgelegt haben. Nicht zugelassen sind Schülerinnen und Schüler, welche die 1. Klasse repetieren. \*
 
 ###### § 3 Prüfungsfächer und Anzahl Prüfungen
 
@@ -49,7 +49,7 @@ beschliesst:
 
 ###### § 4 Anlage, Dauer und Form der Prüfungen
 
-<sup>1</sup> Die Prüfungsaufgaben orientieren sich an den Zielen und Inhalten des Lehrplans für die 5. Klasse der Primarschule.
+<sup>1</sup> Die Prüfungsaufgaben orientieren sich an den Zielen und Inhalten des Lehrplans für die 6. Klasse der Primarschule. \*
 
 <sup>2</sup> Im Fach Deutsch werden folgende Bereiche geprüft:
 
@@ -70,43 +70,15 @@ beschliesst:
 
 <sup>1</sup> Für den Übertritt in die Bezirksschule ist eine Gesamtnote (Mittelwert aller Prüfungsnoten) von mindestens 5.0 und für den Übertritt in die Sekundarschule von mindestens 4.5 erforderlich. Die Gesamtnote wird auf einen Zehntel gerundet.
 
-## 2.2. Übertrittsprüfung in die 3. Klasse
+## 2.2. … \*
 
-###### § 6 Zulassung
+###### § 6 \* …
 
-<sup>1</sup> Schülerinnen und Schüler der 3. Klasse der Real- und Sekundarschule, die in die 3. Klasse der Sekundar- beziehungsweise Bezirksschule übertreten wollen und keine Empfehlung erhalten haben, können eine Übertrittsprüfung ablegen. Nicht zugelassen sind Schülerinnen und Schüler, welche die 3. Klasse repetieren oder im Provisorium sind.
+###### § 7 \* …
 
-###### § 7 Prüfungsfächer und Anzahl Prüfungen
+###### § 8 \* …
 
-<sup>1</sup> Prüfungsfächer sind Deutsch, Mathematik und Französisch beim Übertritt von der Sekundar- in die Bezirksschule beziehungsweise wahlweise Französisch oder Englisch beim Übertritt von der Real- in die Sekundarschule.
-
-<sup>2</sup> In den Fächern Deutsch und Mathematik finden je zwei Prüfungen, im Fach Fremdsprache eine Prüfung statt.
-
-###### § 8 Anlage, Dauer und Form der Prüfungen
-
-<sup>1</sup> Die Prüfungsaufgaben orientieren sich an den Zielen und Inhalten des Lehrplans der 3. Klasse der Real- beziehungsweise Sekundarschule.
-
-<sup>2</sup> Im Fach Deutsch werden folgende Bereiche geprüft:
-
-- a) Texte verfassen
-- b) Textverständnis und Grammatik
-
-<sup>3</sup> Im Fach Mathematik werden folgende Bereiche geprüft:
-
-- a) Fertigkeiten
-- b) Problemlösungen
-
-<sup>4</sup> Im Fach Fremdsprache werden folgende Bereiche geprüft:
-
-- a) Fertigkeiten, Textverständnis, Grammatik und kommunikative Elemente
-
-<sup>5</sup> Sämtliche Prüfungen sind schriftlich.
-
-<sup>6</sup> Die Prüfungen finden je halbtags an zwei Tagen statt. Dabei sind an beiden Tagen Bereiche von mindestens zwei Fächern zu prüfen.
-
-###### § 9 Übertrittsbedingungen
-
-<sup>1</sup> Für den Übertritt in die Sekundar- beziehungsweise Bezirksschule ist eine Gesamtnote (Mittelwert aller Prüfungsnoten) von mindestens 5.0 erforderlich. Die Gesamtnote wird auf einen Zehntel gerundet.
+###### § 9 \* …
 
 ## 2.3. Gemeinsame Bestimmungen
 
@@ -148,6 +120,10 @@ beschliesst:
 
 # 4. Schlussbestimmungen
 
+###### § 15a \* Übergangsregelung
+
+<sup>1</sup> Für Schülerinnen und Schüler, die noch die vierjährige Oberstufe durchlaufen, gilt das bisherige Recht.
+
 ###### § 16 Änderung bisherigen Rechts
 
 <sup>1</sup> Die Verordnung über die Volksschule vom 29. April 1985[^3] wird wie folgt geändert:
@@ -183,12 +159,32 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 17.11.2004 | 01.01.2005 | Erlass | Erstfassung | 2004 S. 302 |
+| 27.06.2012 | 01.08.2014 | § 2 | Titel geändert | 2014/3-01 |
+| 27.06.2012 | 01.08.2014 | § 2 Abs. 1 | geändert | 2014/3-01 |
+| 27.06.2012 | 01.08.2014 | § 2 Abs. 2 | geändert | 2014/3-01 |
+| 27.06.2012 | 01.08.2014 | § 4 Abs. 1 | geändert | 2014/3-01 |
+| 27.06.2012 | 01.08.2014 | Titel 2.2. | aufgehoben | 2014/3-01 |
+| 27.06.2012 | 01.08.2014 | § 6 | aufgehoben | 2014/3-01 |
+| 27.06.2012 | 01.08.2014 | § 7 | aufgehoben | 2014/3-01 |
+| 27.06.2012 | 01.08.2014 | § 8 | aufgehoben | 2014/3-01 |
+| 27.06.2012 | 01.08.2014 | § 9 | aufgehoben | 2014/3-01 |
+| 27.06.2012 | 01.08.2014 | § 15a | eingefügt | 2014/3-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.11.2004 | 01.01.2005 | Erstfassung | 2004 S. 302 |
+| § 2 | 27.06.2012 | 01.08.2014 | Titel geändert | 2014/3-01 |
+| § 2 Abs. 1 | 27.06.2012 | 01.08.2014 | geändert | 2014/3-01 |
+| § 2 Abs. 2 | 27.06.2012 | 01.08.2014 | geändert | 2014/3-01 |
+| § 4 Abs. 1 | 27.06.2012 | 01.08.2014 | geändert | 2014/3-01 |
+| Titel 2.2. | 27.06.2012 | 01.08.2014 | aufgehoben | 2014/3-01 |
+| § 6 | 27.06.2012 | 01.08.2014 | aufgehoben | 2014/3-01 |
+| § 7 | 27.06.2012 | 01.08.2014 | aufgehoben | 2014/3-01 |
+| § 8 | 27.06.2012 | 01.08.2014 | aufgehoben | 2014/3-01 |
+| § 9 | 27.06.2012 | 01.08.2014 | aufgehoben | 2014/3-01 |
+| § 15a | 27.06.2012 | 01.08.2014 | eingefügt | 2014/3-01 |
 
 [^1]: SAR 401.100
 [^2]: SAR 165.170
