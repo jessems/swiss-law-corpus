@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "400a"
 title: "Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/54027/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/54029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10156"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 400a
 Gesetz
 über die Volksschulbildung
-vom 22. März 1999* (Stand 1. Juli 2014)
+vom 22. März 1999* (Stand 1. August 2014)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997 1,
@@ -59,10 +59,10 @@ sinnvolle Bewältigung und Gestaltung des Lebens.
 1
 
 2
+
 Bildung fördert die Reflexions-, Handlungs- und Entwicklungsfähigkeit der einzelnen
 Menschen, ihrer Gemeinschaften und der Gesellschaft.
 3
-
 Sie befähigt Menschen, Leistungen zu erbringen, Eigenverantwortung zu übernehmen,
 das gesellschaftliche, kulturelle und wirtschaftliche Leben mitzugestalten und sich darin
 zu bewähren. 3
@@ -477,7 +477,6 @@ Besuch des Unterrichts und der Schulveranstaltungen
 Die Erziehungsberechtigten sind für den Schulbesuch und die Einhaltung der schulischen Pflichten ihrer Kinder mitverantwortlich. Sie sorgen insbesondere auch dafür,
 dass die Lernenden unter geeigneten Bedingungen lernen können und den Unterricht
 ausgeruht besuchen. 19
-
 2
 Sie sind berechtigt, für ihre Kinder Urlaub vom Unterricht und von Schulveranstaltungen zu beantragen.
 3
@@ -641,7 +640,6 @@ Aufgaben
 1
 
 Der Kanton trägt die Gesamtverantwortung für die Volksschule, die aus dem kantonalen und dem kommunalen Volksschulangebot besteht.
-
 2
 Das kommunale Volksschulangebot ist eine gemeinsame Aufgabe des Kantons und der
 Gemeinden (Verbundaufgabe).
@@ -704,8 +702,10 @@ Leistungsaufträge
 Die Leistungsaufträge umschreiben für alle kantonalen und kommunalen Volksschulangebote die zu erbringenden Leistungen und die damit verbundenen finanziellen Mittel
 sowie die Verantwortlichkeiten, die Mitwirkungs- und die Kontrollrechte der Trägerschaft.
 2
+
 Die Schulpflegen legen die Leistungsaufträge für das kommunale Volksschulangebot
 fest, welche vom Gemeinderat zu genehmigen sind.
+
 3
 
 Das zuständige Departement legt die Leistungsaufträge für das kantonale Volksschulangebot fest, welche vom Regierungsrat zu genehmigen sind.
@@ -745,11 +745,15 @@ Der Unterricht umfasst obligatorische und fakultative Angebote.
 Der Religionsunterricht wird auch als Bekenntnisunterricht in der Regel im Rahmen
 der Unterrichtszeiten erteilt, wofür die Schulleitung nach Möglichkeit Zeit und Räume
 zur Verfügung stellt.
+4
+
+Im Kindergarten werden Mundart und Hochdeutsch gleichwertig gefördert. 26
 
 § 35
 1
 
 Schulkreise und Schulorte
+
 Jede Gemeinde bildet in der Regel einen Primarschulkreis.
 
 2
@@ -759,6 +763,10 @@ kann aber auch in mehrere Primarschulkreise gegliedert werden.
 3
 
 Die Primarschulkreise umfassen in der Regel auch die Kindergartenkreise.
+
+26
+
+Eingefügt durch Änderung vom 11. März 2013, in Kraft seit dem 1. August 2014 (G 2013 641).
 
 Nr. 400a
 
@@ -771,17 +779,17 @@ Die Lernenden besuchen den öffentlichen Kindergarten und die öffentliche Prima
 5
 
 Der Regierungsrat legt auf Vorschlag des Gemeinderates und der Schulpflege die
-Schulkreise und Schulorte (regionale Schulzentren) für die Sekundarstufe I, die Sonderschulen, die Förderangebote und die schulischen Dienste fest. 26
+Schulkreise und Schulorte (regionale Schulzentren) für die Sekundarstufe I, die Sonderschulen, die Förderangebote und die schulischen Dienste fest. 27
 6
 
 Wird der Besuch des Unterrichts ausserhalb des ordentlichen Schulkreises beabsichtigt,
 kann die Schulpflege des Wohnortes beim Vorliegen spezieller Gründe mit Zustimmung
-der Schulpflege des gewünschten Schulortes sowie auf der Sekundarstufe I nach Anhören der Schulpflege des bisherigen Schulortes den auswärtigen Unterrichtsbesuch bewilligen. 27
+der Schulpflege des gewünschten Schulortes sowie auf der Sekundarstufe I nach Anhören der Schulpflege des bisherigen Schulortes den auswärtigen Unterrichtsbesuch bewilligen. 28
 7
 Die Schulpflege teilt die Lernenden innerhalb eines Primarschulkreises abschliessend
 einem Schulhaus oder Kindergarten zu.
 
-§ 36 28
+§ 36 29
 
 Schul- und familienergänzende Tagesstrukturen
 Die Gemeinden sorgen dafür, dass den Lernenden bedarfsgerecht schul- und familienergänzende Tagesstrukturen zur Verfügung stehen. Die Erziehungsberechtigten haben
@@ -793,11 +801,10 @@ sich an den entstehenden Kosten zu beteiligen.
 
 Für die regionalen Schulzentren regeln die Standortgemeinden die schul- und familienergänzenden Tagesstrukturen.
 
-§ 36a 29
+§ 36a 30
 
 Transport
 Sind die Schulwege für die Lernenden unzumutbar, sorgen die Gemeinden unter Berücksichtigung der konkreten Umstände für einen unentgeltlichen Schultransport.
-
 1
 
 2
@@ -818,15 +825,15 @@ Regierungsrat
 Der Regierungsrat
 a. erlässt die zum Vollzug dieses Gesetzes erforderlichen Regelungen,
 
-26
+27
 
 Fassung gemäss Änderung vom 8. September 2008, in Kraft seit dem 1. Januar 2009 (G 2008 381).
 Fassung gemäss Änderung vom 8. September 2008, in Kraft seit dem 1. Januar 2009 (G 2008 381).
 Fassung gemäss Änderung vom 8. September 2008, in Kraft seit dem 1. Januar 2009 (G 2008 381).
-29
+30
 Eingefügt durch Änderung vom 8. September 2008, in Kraft seit dem 1. Januar 2009 (G 2008 381).
-27
 28
+29
 
 14
 
@@ -872,7 +879,7 @@ c. die Elternbildung.
 
 Nr. 400a
 
-§ 39 30
+§ 39 31
 
 15
 Zuständige Dienststelle
@@ -904,8 +911,8 @@ Sie sorgt für die Erbringung des kantonalen Weiterbildungsangebots für die Leh
 
 Der Regierungsrat regelt die einzelnen Aufgaben durch Verordnung.
 
-§§ 40–42 31
-§ 43 32
+§§ 40–42 32
+§ 43 33
 
 IX. Organe der Gemeinden
 § 44
@@ -921,18 +928,18 @@ a. eine Schulpflege, die mit dem Gemeinderat nicht identisch ist,
 b. eine Schulleitung, die mit der Schulpflege nicht identisch ist.
 3–4
 
-30
+31
 
-… 33
+… 34
 
 Fassung gemäss Änderung vom 8. September 2008, in Kraft seit dem 1. Januar 2009 (G 2008 381).
 Aufgehoben durch Änderung vom 8. September 2008, in Kraft seit dem 1. Januar 2009 (G 2008 381).
 Aufgehoben durch Gesetz über die Aufhebung der Kommission für Erziehungs- und Bildungsfragen
 vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 188).
-33
+34
 Aufgehoben durch Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381).
-31
 32
+33
 
 16
 
@@ -940,7 +947,7 @@ Nr. 400a
 
 5
 
-Die Stimmberechtigten der Einwohnergemeinden können in der Gemeindeordnung oder in Reglementen von den nachfolgenden Grundsätzen über die Organe der Gemeinden abweichen. 34
+Die Stimmberechtigten der Einwohnergemeinden können in der Gemeindeordnung oder in Reglementen von den nachfolgenden Grundsätzen über die Organe der Gemeinden abweichen. 35
 
 § 45
 
@@ -973,7 +980,8 @@ Schulpflege
 1
 
 Die Schulpflege ist unter Vorbehalt der Zuständigkeit des Gemeinderates die oberste
-kommunale Führungs- und Aufsichtsbehörde für die Volksschule. 35
+kommunale Führungs- und Aufsichtsbehörde für die Volksschule. 36
+
 2
 
 Die Schulpflege
@@ -985,13 +993,12 @@ d. wählt die Schulleitung,
 e. wählt die Lehrpersonen und die Fachpersonen der schulischen Dienste unter Mitwirkung der Schulleitung,
 f. trifft auf Antrag der Schulleitung die übrigen personalrechtlichen Entscheide,
 
-34
+35
 
 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381).
 Gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381), wurde
 ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3.
-
-35
+36
 
 Nr. 400a
 
@@ -1003,10 +1010,10 @@ h. verfügt über die von den Stimmberechtigten bewilligten Betriebsmittel der l
 i. sorgt dafür, dass alle schulpflichtigen Kinder, die sich in der Gemeinde aufhalten,
 die Schule besuchen,
 k. nimmt weitere von der Gemeinde übertragene Aufgaben wahr,
-l. sorgt für ihre Aus- und Weiterbildung. 36
+l. sorgt für ihre Aus- und Weiterbildung. 37
 3
 
-Die einzelnen Aufgaben und Zuständigkeiten der Schulpflege und des Schulpflegepräsidiums werden in Reglementen oder Verordnungen geregelt. 37
+Die einzelnen Aufgaben und Zuständigkeiten der Schulpflege und des Schulpflegepräsidiums werden in Reglementen oder Verordnungen geregelt. 38
 
 § 48
 
@@ -1014,8 +1021,7 @@ Schulleitung
 
 1
 
-Die Schulleitung ist für die pädagogische und betriebliche Leitung, Führung und Entwicklung der Schule verantwortlich. 38
-
+Die Schulleitung ist für die pädagogische und betriebliche Leitung, Führung und Entwicklung der Schule verantwortlich. 39
 2
 
 Die Schulleitung
@@ -1027,17 +1033,13 @@ d. ist verantwortlich für die Beurteilung der Lehrpersonen,
 e. vertritt die Schule gegen aussen und sucht die Zusammenarbeit mit Institutionen
 ausserhalb der Schule und mit den Erziehungsberechtigten,
 f. nimmt weitere von der Schulpflege übertragene Aufgaben wahr,
-g. bildet sich aus und weiter. 39
+g. bildet sich aus und weiter. 40
 3
-
 Die einzelnen Aufgaben und Zuständigkeiten der Schulleitung werden in Reglementen
-oder Verordnungen geregelt. 40
+oder Verordnungen geregelt. 41
 
-36
-
-Gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381), wurde
-ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3.
 37
+
 Gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381), wurde
 ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3.
 38
@@ -1047,6 +1049,9 @@ ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Abs
 Gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381), wurde
 ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3.
 40
+Gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381), wurde
+ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3.
+41
 Gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. August 2008 (G 2004 381), wurde
 ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3.
 
@@ -1065,7 +1070,7 @@ a. wirken bei der Planung und der Vorbereitung aller wichtigen Entscheidungen na
 diesem Gesetz mit finanziellen und organisatorischen Auswirkungen auf die Gemeinden mit,
 b. unterbreiten Vorschläge für die Schulkreiseinteilung und die Schulorte bei regionalen Volksschulangeboten.
 
-§ 49a 41
+§ 49a 42
 
 Lehrmittel und Schulmaterial
 
@@ -1107,7 +1112,7 @@ oder Personen, die Privatunterricht erteilen.
 Grundsätze
 Die Volksschule kann auch bei einer privaten Anbieterin besucht werden.
 
-41
+42
 
 Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 171).
 
@@ -1157,7 +1162,7 @@ Förderung der Zusatzangebote
 Der Kanton kann Zusatzangebote zur Volksschule, die dem Erreichen der Bildungsziele
 dienen, fördern.
 
-§ 56 42
+§ 56 43
 
 Musikschulen
 Die Gemeinden bieten den Lernenden während der obligatorischen Schulzeit Zugang
@@ -1168,7 +1173,7 @@ zu einer Musikschule.
 
 Die Gemeinden führen die Musikschulen selber oder zusammen mit anderen Gemeinden. Sie können das Angebot öffentlich-rechtlichen Dritten oder privatrechtlichen Leistungserbringern übertragen.
 
-42
+43
 
 Fassung gemäss Änderung vom 26. Januar 2009, in Kraft seit dem 1. August 2010 (G 2010 65).
 
@@ -1186,11 +1191,11 @@ Ausbildung.
 
 Der Regierungsrat regelt das Nähere durch Verordnung.
 
-§ 57 43
+§ 57 44
 
 Freiwilliger Schulsport
 Der freiwillige Schulsport richtet sich nach dem Gesetz über die Förderung von Sport
-und Bewegung (Kantonales Sportförderungsgesetz) vom 9. Dezember 2013 44.
+und Bewegung (Kantonales Sportförderungsgesetz) vom 9. Dezember 2013 45.
 
 § 58
 
@@ -1225,13 +1230,13 @@ Kostenbeteiligung
 Der Unterricht an den öffentlichen Volksschulen sowie die Lehrmittel und das allgemeine Schulmaterial, die zum Erreichen der Lernziele gemäss den Lehrplänen notwendig sind, sind unentgeltlich.
 1
 
-43
+44
 
 Fassung gemäss Kantonalem Sportförderungsgesetz vom 9. Dezember 2013, in Kraft seit dem 1. Juli
 2014 (G 2014 25).
 SRL Nr. 804a
 
-44
+45
 
 Nr. 400a
 2
@@ -1245,10 +1250,10 @@ Die Benützung der schulischen Dienste ist grundsätzlich unentgeltlich.
 Der Kanton und die Gemeinden legen in ihrem Bereich die Kostenbeteiligung der Erziehungsberechtigten für die schul- und familienergänzenden Tagesstrukturen, für die
 weiteren fakultativen Schulangebote, für die Materialien, für besondere Schulveranstaltungen und Dienstleistungen sowie für die Benützung von Infrastrukturen fest. Bei der
 Beteiligung an den eigentlichen Betreuungskosten der schul- und familienergänzenden
-Tagesstrukturen sind die finanziellen Verhältnisse der Erziehungsberechtigten zu berücksichtigen. 45
+Tagesstrukturen sind die finanziellen Verhältnisse der Erziehungsberechtigten zu berücksichtigen. 46
 4
 
-Der Regierungsrat und die Gemeinderäte erlassen die Gebührentarife in ihren Zuständigkeitsbereichen. 46
+Der Regierungsrat und die Gemeinderäte erlassen die Gebührentarife in ihren Zuständigkeitsbereichen. 47
 
 § 61
 
@@ -1260,40 +1265,40 @@ Standortgemeinden Beiträge, die untereinander vereinbart werden.
 
 2
 Für den Besuch von regionalen Schulzentren der Sekundarstufe I, von Förderangeboten
-und von schulischen Diensten entrichten die Wohnortsgemeinden den Standortgemeinden oder den Trägern Beiträge, die untereinander vereinbart werden. 47
+und von schulischen Diensten entrichten die Wohnortsgemeinden den Standortgemeinden oder den Trägern Beiträge, die untereinander vereinbart werden. 48
 3
 Der Regierungsrat legt die Höhe der Abgeltung fest, sofern sich die Wohnortsgemeinde und die Standortgemeinde oder die Träger der Förderangebote und der schulischen
 Dienste nicht einigen können.
 4
 An die Kosten der Sonderschulung gemäss § 7 entrichten die Gemeinden Beiträge im
 Umfang von 50 Prozent der Betriebskosten. Die Beiträge werden von der Gesamtheit
-der Gemeinden nach Massgabe der Einwohnerzahl getragen. 48
+der Gemeinden nach Massgabe der Einwohnerzahl getragen. 49
 
-§ 62 49
+§ 62 50
 
 Kantonsbeiträge
 
 1
 
 Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten (gemäss
-§ 59 Abs. 2) für das kommunale Volksschulangebot. Die Staatsbeiträge decken 25 Prozent der gesamten im Kanton entstehenden Betriebskosten. 50
+§ 59 Abs. 2) für das kommunale Volksschulangebot. Die Staatsbeiträge decken 25 Prozent der gesamten im Kanton entstehenden Betriebskosten. 51
 
-45
+46
 
 Fassung gemäss Änderung vom 24. Januar 2011, in Kraft seit dem 1. August 2011 (G 2011 153).
 Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar
 2003 (G 2002 257).
-47
+48
 Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde
 Absatz 2 neu gefasst und Absatz 4 eingefügt.
-48
-Fassung gemäss Änderung vom 24. Januar 2011, in Kraft seit dem 1. August 2011 (G 2011 153).
 49
+Fassung gemäss Änderung vom 24. Januar 2011, in Kraft seit dem 1. August 2011 (G 2011 153).
+50
 Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar
 2003 (G 2002 257).
-50
+51
 Fassung gemäss Änderung vom 24. Januar 2011, in Kraft seit dem 1. August 2011 (G 2011 153).
-46
+47
 
 22
 
@@ -1301,23 +1306,23 @@ Nr. 400a
 
 2
 Der Kanton entrichtet den Gemeinden seinen Anteil in Form von pauschalen Pro-KopfBeiträgen für Lernende des Kindergartens oder der Basisstufe, der Primarschule und der
-Sekundarschule sowie für Lernende fremder Sprache und Lernende in schul- und familienergänzenden Tagesstrukturen. 51
+Sekundarschule sowie für Lernende fremder Sprache und Lernende in schul- und familienergänzenden Tagesstrukturen. 52
 3
 
 An die Kosten der Sonderschulung gemäss § 7 entrichtet der Kanton Staatsbeiträge im
 Umfang von 50 Prozent der Betriebskosten. Den Trägerinnen von privaten Sonderschulen richtet er seinen Anteil in Form von Beiträgen pro Lernende oder Lernenden und pro
-Schultag aus. 52
+Schultag aus. 53
 4
 
-Der Kanton leistet Beiträge an Trägerschaften, die im Auftrag des Kantons ein Bildungsangebot erbringen. 53
+Der Kanton leistet Beiträge an Trägerschaften, die im Auftrag des Kantons ein Bildungsangebot erbringen. 54
 
 5
 
-Der Kanton kann Beiträge an private Anbieterinnen ausrichten. 54
+Der Kanton kann Beiträge an private Anbieterinnen ausrichten. 55
 
 6
 
-Der Regierungsrat regelt das Nähere in einer Verordnung. 55
+Der Regierungsrat regelt das Nähere in einer Verordnung. 56
 
 XIV. Disziplinar-, Straf- und Rechtsmittelbestimmungen
 § 63
@@ -1339,15 +1344,11 @@ Rechtsmittel
 
 Gegen Entscheide der Lehrpersonen und der Fachpersonen der schulischen Dienste,
 der Schulleitung, der Leitung von Förderangeboten, der Leitung schulischer Dienste, der
-Schulpflege und der zuständigen Dienststelle kann innert 20 Tagen Verwaltungsbeschwerde beim zuständigen Departement geführt werden. 56
-51
+Schulpflege und der zuständigen Dienststelle kann innert 20 Tagen Verwaltungsbeschwerde beim zuständigen Departement geführt werden. 57
+52
 
 Fassung gemäss Änderung vom 24. Januar 2011, in Kraft seit dem 1. August 2011 (G 2011 153).
 Fassung gemäss Änderung vom 24. Januar 2011, in Kraft seit dem 1. August 2011 (G 2011 153).
-53
-Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurden
-die Absätze 1 und 2 neu gefasst und ein neuer Absatz 3 eingefügt. Die bisherigen Absätze 3–5 wurden
-neu zu den Absätzen 4–6.
 54
 Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurden
 die Absätze 1 und 2 neu gefasst und ein neuer Absatz 3 eingefügt. Die bisherigen Absätze 3–5 wurden
@@ -1357,18 +1358,21 @@ Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 20
 die Absätze 1 und 2 neu gefasst und ein neuer Absatz 3 eingefügt. Die bisherigen Absätze 3–5 wurden
 neu zu den Absätzen 4–6.
 56
+Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurden
+die Absätze 1 und 2 neu gefasst und ein neuer Absatz 3 eingefügt. Die bisherigen Absätze 3–5 wurden
+neu zu den Absätzen 4–6.
+57
 Fassung gemäss Änderung vom 8. September 2008, in Kraft seit dem 1. Januar 2009 (G 2008 381).
-52
+53
 
 Nr. 400a
 
 23
 
 2
-
-Gegen Entscheide des zuständigen Departements ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege 57 nicht ausschliesst.
+Gegen Entscheide des zuständigen Departements ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege 58 nicht ausschliesst.
 3
-Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 58.
+Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 59.
 
 XV. Schlussbestimmungen
 § 65
@@ -1376,11 +1380,11 @@ XV. Schlussbestimmungen
 
 Aufhebung des Erziehungsgesetzes
 
-Das Erziehungsgesetz vom 28. Oktober 1953 59 wird aufgehoben.
+Das Erziehungsgesetz vom 28. Oktober 1953 60 wird aufgehoben.
 
 2
 
-Der Regierungsrat bestimmt, welche Teile des Erziehungsgesetzes 60 weiter gelten, falls
+Der Regierungsrat bestimmt, welche Teile des Erziehungsgesetzes 61 weiter gelten, falls
 dieses Gesetz nicht zusammen mit den übrigen Bereichsgesetzen in Kraft tritt.
 3
 
@@ -1390,7 +1394,7 @@ Besondere Bestimmungen in den übrigen Bereichsgesetzen bleiben vorbehalten.
 
 Änderung des Gemeindegesetzes
 
-Das Gemeindegesetz vom 9. Oktober 1962 61 wird wie folgt geändert:
+Das Gemeindegesetz vom 9. Oktober 1962 62 wird wie folgt geändert:
 § 2 Absatz 1a Ziffer 4 (neu) sowie 1b Ziffer 2
 1
 Die Stimmberechtigten der Einwohnergemeinden haben folgende Befugnisse:
@@ -1404,23 +1408,23 @@ Die Schulpflege ist Verwaltungs- und Aufsichtsbehörde für die Volksschule nach
 den Bestimmungen des Gesetzes über die Volksschulbildung.
 2
 Die Stimmberechtigten wählen die Schulpflege nach den Bestimmungen des
-Stimmrechtsgesetzes 62 alle vier Jahre, zusammen mit den übrigen Gemeindebehörden.
+Stimmrechtsgesetzes 63 alle vier Jahre, zusammen mit den übrigen Gemeindebehörden.
 3
 Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Schulpflege von Amtes wegen an.
 
-57
+58
 
 SRL Nr. 40
 SRL Nr. 40
 G XIV 361 (SRL Nr. 400)
-60
-G XIV 361 (SRL Nr. 400)
 61
-SRL Nr. 150
+G XIV 361 (SRL Nr. 400)
 62
+SRL Nr. 150
+63
 SRL Nr. 10
-58
 59
+60
 
 24
 
@@ -1437,50 +1441,50 @@ gelten die bisherigen Erlasse als Vollzugsbestimmungen, sofern sie diesem Gesetz
 widersprechen.
 2–3
 
-... 63
+... 64
 
 4
 Die Gemeinden haben die schul- und familienergänzenden Tagesstrukturen gemäss
-§ 36 dieses Gesetzes innert vier Jahren seit Inkrafttreten dieser Bestimmung zu realisieren. 64
+§ 36 dieses Gesetzes innert vier Jahren seit Inkrafttreten dieser Bestimmung zu realisieren. 65
 5
 
-Die Gemeinden haben das zweijährige Kindergartenangebot innert fünf Jahren seit Inkrafttreten der Änderung dieses Gesetzes vom 24. Januar 2011 zu realisieren. 65
+Die Gemeinden haben das zweijährige Kindergartenangebot innert fünf Jahren seit Inkrafttreten der Änderung dieses Gesetzes vom 24. Januar 2011 zu realisieren. 66
 
-§ 67a 66
+§ 67a 67
 § 68
 
 Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten. 67
+Der Regierungsrat bestimmt das Inkrafttreten. 68
 
 2
 
-Das Gesetz unterliegt dem fakultativen Referendum. 68
+Das Gesetz unterliegt dem fakultativen Referendum. 69
 
 Luzern, 22. März 1999
 Im Namen des Grossen Rates
 Der Präsident: Ruedi Lustenberger
 Der Staatsschreiber: Viktor Baumeler
 
-63
+64
 
 Aufgehoben durch Änderung vom 24. Januar 2011, in Kraft seit dem 1. August 2011 (G 2011 153).
 Eingefügt durch Änderung vom 8. September 2008, in Kraft seit dem 1. Januar 2009 (G 2008 381).
 Eingefügt durch Änderung vom 24. Januar 2011, in Kraft seit dem 1. August 2011 (G 2011 153).
-66
+67
 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008
 (G 2007 342).
-67
-Gegen das Gesetz über die Volksschulbildung wurde das Referendum eingereicht (K 1999 1411). In
-der Volksabstimmung vom 12. September 1999 wurde das Gesetz angenommen (K 1999 2314). Der
-Regierungsrat setzte das Gesetz am 21. Dezember 1999 auf den 1. Januar 2000 in Kraft (G 1999 366;
-SRL Nr. 400y).
 68
 Gegen das Gesetz über die Volksschulbildung wurde das Referendum eingereicht (K 1999 1411). In
 der Volksabstimmung vom 12. September 1999 wurde das Gesetz angenommen (K 1999 2314). Der
 Regierungsrat setzte das Gesetz am 21. Dezember 1999 auf den 1. Januar 2000 in Kraft (G 1999 366;
 SRL Nr. 400y).
-64
+69
+Gegen das Gesetz über die Volksschulbildung wurde das Referendum eingereicht (K 1999 1411). In
+der Volksabstimmung vom 12. September 1999 wurde das Gesetz angenommen (K 1999 2314). Der
+Regierungsrat setzte das Gesetz am 21. Dezember 1999 auf den 1. Januar 2000 in Kraft (G 1999 366;
+SRL Nr. 400y).
 65
+66
