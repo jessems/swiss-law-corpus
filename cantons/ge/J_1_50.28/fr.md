@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.28"
 title: "Convention collective de travail pour le métier de ferblantier et installateur sanitaire dans le canton de Genève"
 lang: "fr"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/170576/fr"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/170577/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30959"
 format: "pdf"
 ---
@@ -235,34 +235,34 @@ Art.
 
 Salaires
 
-3.01(1)
+3.01(3)
 Le salaire est payé à l’heure. Il est fixé, au plus tard, après un mois d’essai. Si un accord n’intervient pas, les salaires minimaux indiqués ci-après sont obligatoirement applicables.
 Les salaires minimaux sont fixés comme suit :
 Ferblantiers, installateurs sanitaires, ou ferblantiers et installateurs sanitaires titulaires du certificat de capacité professionnelle :
 
 – pendant la 1 re
-année après la fin
-de l’apprentissage
+année après
+l’apprentissage
 
 26,92 F
 
-– pendant la 2 e année
-après la fin de
+– pendant la 2 e
+année après
 l’apprentissage
 
 27,47 F
 
 – dès la 3 e année
-après la fin de
+après
 l’apprentissage
 
-28,85 F
+29,25 F
 
-Aide-monteur
+Aide-monteurs
 
 24,68 F
 
-Les salaires réels sont augmentés de 57 F par mois (pour un travail à temps complet) ou de 0,33 F de l’heure.
+Les salaires réels sont augmentés de 70 F par mois (pour un travail à temps complet) ou de 0,40 F de l’heure.
 Si pour une raison valable un monteur ne pouvait exécuter un travail suffisant, le salaire serait établi par la Commission paritaire en accord avec l’employeur et le travailleur prévue à
 l’article 6.01.
 Le travail à la tâche est interdit. Des dérogations à ce principe peuvent être admises par la Commission paritaire.
@@ -483,6 +483,7 @@ pendant la première année d’emploi dans l’entreprise : à concurrence de 2
 à partir d’un an de contrat de travail dans l’entreprise : à concurrence d’au moins 40% des jours de travail effectivement accomplis.
 
 Pour les citoyens suisses ayant accompli leur école de recrues dans l’année de référence, les normes ci-dessus sont élargies pour correspondre aux jours de travail perdus de ce fait.
+
 Les indemnités de vacances relatives à la quatrième semaine sont versées par la Caisse de compensation prévue à l’article 6.02, la semaine précédant Noël.
 Toutefois, pour tenir compte des diverses situations, les parties sont convenues de modalités d’application en ce qui concerne la prise des vacances, modalités figurant dans les
 dispositions ci-après.
@@ -1002,8 +1003,8 @@ dès
 32
 
 d) Fixation et paiement des vacances
-
 Pour prendre leurs vacances, les salariés disposent de 15 mois à compter de la fin de l’exercice-vacances au cours duquel ils ont acquis leur droit.
+
 Les vacances sont prises individuellement suite à un accord entre l’employeur et le travailleur.
 Les entreprises qui procèdent à une fermeture annuelle pour cause de vacances doivent en informer leur personnel avant le 28 février de chaque année, en indiquant exactement la
 ou les date(s) de fermeture choisie(s).
@@ -1262,6 +1263,7 @@ Commission paritaire professionnelle
 
 Une Commission paritaire professionnelle est instituée. Elle comprend un nombre égal de représentants des employeurs et des travailleurs, désignés par les parties signataires de la
 présente convention collective.
+
 Pour être valables, ses décisions doivent être prises à la majorité des voix de chaque délégation.
 Ses tâches et compétences sont définies à l’article 7.01.
 Art. 6.02
@@ -1409,7 +1411,7 @@ Apprentis
 Les apprentis sont soumis à la présente CCT, à l’exception des dispositions suivantes :
 1.
 
-2.(1)
+2.(3)
 
 Texte de la CCT
 Art. 2.05
@@ -1446,7 +1448,7 @@ Retraite anticipée
 
 Rémunération des apprentis
 
-Les salaires d’apprentissage sont augmentés de 2,55% soit :
+Les apprentis sont rémunérés de la manière suivante :
 Apprentis ferblantiers, ferblantiers installateurs sanitaires, monteurs sanitaires
 1 re année
 
@@ -1454,20 +1456,20 @@ Apprentis ferblantiers, ferblantiers installateurs sanitaires, monteurs sanitair
 
 2 e année
 
-1 145 F / mois
+1 150 F / mois
 
 3 e année
 
-1 435 F / mois
+1 500 F / mois
 
 4 e année
 
-1 775 F / mois
+1 850 F / mois
 
 Apprentis projeteurs en technique du bâtiment sanitaire
 1 re année
 
-650 F / mois
+840 F / mois
 
 2 e année
 
@@ -1475,11 +1477,11 @@ Apprentis projeteurs en technique du bâtiment sanitaire
 
 3 e année
 
-1 440 F / mois
+1 500 F / mois
 
 4 e année
 
-1 785 F / mois
+1 850 F / mois
 
 3.
 
@@ -1514,12 +1516,15 @@ vigueur
 
 18.05.2011
 24.04.2013
+18.06.2014
 
 01.08.2011
 01.07.2013
+01.08.2014
 
 a. ad 2.04, 4.01d, 4.02 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de
 fête légale et les jours fériés du 10.05.1844)
 Modifications :
 1. n.t. : 3.01, annexe I/2.
 2. n.t. : 4.06/c; a. : 4.06/b
+3. n.t. : 3.01, annexe I/2.
