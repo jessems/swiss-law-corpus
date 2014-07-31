@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.14"
 title: "Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/104860/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/104863/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20083"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Reglement
 über die Maturitätsprüfungen an den kantonalen und an
 den anerkannten privaten Gymnasien
-Vom 2. Mai 2008 (Stand 1. Januar 2013)
+Vom 2. Mai 2008 (Stand 1. August 2014)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 gestützt auf die Verordnung des Bundesrates bzw. das Reglement der
@@ -171,46 +171,33 @@ Zweite Landessprache (Französisch oder Italienisch)
 Dritte Sprache (Englisch oder dritte Landessprache oder Latein)
 4.
 Mathematik
-5.
-Biologie1)
-6.
-Chemie2)
-7.
-Physik3)
-8.
-Geschichte4)
-9.
-Geografie5)
+5. * Biologie1)
+6. * Chemie2)
+7. * Physik3)
+8. * Geschichte4)
+9. * Geografie5)
 10. Bildnerisches Gestalten oder Musik
 11. Schwerpunktfach
+12. Ergänzungsfach
+13. Maturaarbeit
 1)
-
 2)
-
 3)
-
 4)
 
 5)
 
 4
 
-Kantonales Gymnasium Menzingen: inklusive Integrationsfach Naturwissenschaften (4.
-Klasse)
-Kantonales Gymnasium Menzingen: inklusive Integrationsfach Naturwissenschaften (4.
-Klasse)
-Kantonales Gymnasium Menzingen: inklusive Integrationsfach Naturwissenschaften (4.
-Klasse)
-Kantonales Gymnasium Menzingen: inklusive Integrationsfach Geistes- und Sozialwissenschaften (4. Klasse)
-Kantonales Gymnasium Menzingen: inklusive Integrationsfach Geistes- und Sozialwissenschaften (4. Klasse)
+Kantonsschule Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
+Kantonsschule Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
+Kantonsschule Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
+Kantonsschule Menzingen: inklusive Integrationsfach Geistes- und Sozialwissenschaften
+(4. Klasse)
+Kantonsschule Menzingen: inklusive Integrationsfach Geistes- und Sozialwissenschaften
+(4. Klasse)
 
 414.14
-12.
-13.
-
-Ergänzungsfach
-Maturaarbeit
-
 § 10
 Prüfungsfächer
 1
@@ -243,8 +230,7 @@ Mitte zwischen zwei möglichen Maturitätsnoten, entscheiden Examinierende und E
 
 1)
 
-Das Ergänzungsfach Biologie, Chemie und Physik wird nur am Kantonalen Gymasium
-Menzingen geführt.
+Das Ergänzungsfach Biologie, Chemie und Physik wird nur an der Kantonsschule Menzingen geführt.
 
 5
 
@@ -258,15 +244,14 @@ in der Mitte zwischen zwei möglichen Maturitätsnoten, so entscheidet die
 Lehrperson über Auf- und Abrunden. Falls sie abrundet, kann sie durch ein
 Pluszeichen neben ihrer Note erklären, dass sie aufrundet, wenn das Bestehen der ganzen Prüfung durch höchstens zwei Korrekturen ermöglicht wird.
 2
-Für die Maturitätsnote der Fächer Geographie und Geschichte zählen am
-Kantonalen Gymnasium Menzingen der Durchschnitt der beiden Zeugnisnoten dieser beiden Fächer in der 3. Klasse und der Durchschnitt der beiden
-Zeugnisnoten des Integrationsfachs Geistes- und Sozialwissenschaften in
-der 4. Klasse je zur Hälfte. Für die Maturitätsnote in den Fächern Biologie,
-Chemie und Physik zählen der Durchschnitt der beiden Zeugnisnoten dieser
-drei Fächer der 3. Klasse und der Durchschnitt der beiden Zeugnisnoten des
-Integrationsfachs Naturwissenschaften in der 4. Klasse ebenfalls je zur
-Hälfte. Liegt der aus der 3. und 4. Klasse resultierende Durchschnitt eines
-Faches genau in der Mitte zwischen zwei möglichen Maturitätsnoten, entscheidet die jeweilige Lehrperson über Auf- und Abrunden. *
+Für die Maturitätsnote der Fächer Geographie und Geschichte zählen an
+der Kantonsschule Menzingen der Durchschnitt der beiden Zeugnisnoten
+dieser beiden Fächer in der 3. Klasse und der Durchschnitt der beiden Zeugnisnoten des Integrationsfachs Geistes- und Sozialwissenschaften in der 4.
+Klasse je zur Hälfte. Für die Maturitätsnote in den Fächern Biologie, Chemie und Physik zählen der Durchschnitt der beiden Zeugnisnoten dieser drei
+Fächer der 3. Klasse und der Durchschnitt der beiden Zeugnisnoten des Integrationsfachs Naturwissenschaften in der 4. Klasse ebenfalls je zur Hälfte.
+Liegt der aus der 3. und 4. Klasse resultierende Durchschnitt eines Fachs
+genau in der Mitte zwischen zwei möglichen Maturitätsnoten, entscheidet
+die jeweilige Lehrperson über Auf- und Abrunden. *
 3
 Falls die Lehrperson abrundet, kann sie durch ein Pluszeichen neben ihrer
 Note erklären, dass sie aufrundet, wenn das Bestehen der ganzen Prüfung
@@ -396,6 +381,13 @@ Beschluss
 04.09.2012
 04.09.2012
 26.02.2013
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
 
 10
 
@@ -411,6 +403,13 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.01.2013
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
 
 Element
 Erlass
@@ -424,6 +423,13 @@ Erlass
 § 13 Abs. 2
 § 13 Abs. 3
 § 3 Abs. 1
+§ 9 Abs. 1, 5.
+§ 9 Abs. 1, 6.
+§ 9 Abs. 1, 7.
+§ 9 Abs. 1, 8.
+§ 9 Abs. 1, 9.
+§ 12 Abs. 2
+§ 13 Abs. 2
 
 Änderung
 Erstfassung
@@ -433,6 +439,13 @@ geändert
 eingefügt
 eingefügt
 totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -450,6 +463,13 @@ GS 31, 683
 GS 31, 683
 GS 31, 683
 GS 2013/008
+GS 2014/032
+GS 2014/032
+GS 2014/032
+GS 2014/032
+GS 2014/032
+GS 2014/032
+GS 2014/032
 
 414.14
 
@@ -458,7 +478,14 @@ Element
 Erlass
 § 3 Abs. 1
 § 6 Abs. 1
+§ 9 Abs. 1, 5.
+§ 9 Abs. 1, 6.
+§ 9 Abs. 1, 7.
+§ 9 Abs. 1, 8.
+§ 9 Abs. 1, 9.
 § 12 Abs. 2
+§ 12 Abs. 2
+§ 13 Abs. 2
 § 13 Abs. 2
 § 13 Abs. 3
 § 13 Abs. 4
@@ -471,8 +498,15 @@ Beschluss
 02.05.2008
 26.02.2013
 22.10.2010
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
 04.09.2012
+24.06.2014
 04.09.2012
+24.06.2014
 04.09.2012
 06.05.2011
 06.05.2011
@@ -484,8 +518,15 @@ Inkrafttreten
 02.05.2008
 01.01.2013
 01.08.2011
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
 01.08.2012
+01.08.2014
 01.08.2012
+01.08.2014
 01.08.2012
 01.08.2011
 01.08.2011
@@ -495,6 +536,13 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -510,8 +558,15 @@ GS Fundstelle
 GS 29, 737
 GS 2013/008
 GS 30, 617
+GS 2014/032
+GS 2014/032
+GS 2014/032
+GS 2014/032
+GS 2014/032
 GS 31, 683
+GS 2014/032
 GS 31, 683
+GS 2014/032
 GS 31, 683
 GS 31, 135
 GS 31, 135
