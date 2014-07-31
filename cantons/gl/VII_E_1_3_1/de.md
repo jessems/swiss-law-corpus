@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "VII E/1/3/1"
 title: "Vollzugsverordnung über den Energiefonds"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/38692/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/38694/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7592"
 format: "pdf"
 ---
 
 VII E/1/3/1
 Vollzugsverordnung über den Energiefonds
-Vom 21. Dezember 2010 (Stand 1. Januar 2014)
+Vom 21. Dezember 2010 (Stand 1. August 2014)
 
 Der Regierungsrat,
 gestützt auf die Artikel 7 und 8 der Verordnung über den Energiefonds 1),
@@ -34,6 +34,16 @@ für Ein- und Zweifamilienhäuser bzw. 15'000 Franken für Mehrfamilienhäuser
 ausbezahlt, falls 80 Prozent der Aussenhülle (Dach, Wand, Fenster) gleichzeitig saniert werden. Beiträge nach Absatz 1 entfallen. Der Förderbetrag ist
 in Glarus Süd um 25 Prozent erhöht. Voraussetzung ist die Einhaltung der
 Anforderungen des nationalen Gebäudeprogramms. *
+Art. 1a *
+
+Ersatzneubauten
+
+1
+
+Für Ersatzneubauten, welche die Anforderungen von Artikel 7 und 10 der
+Verordnung über den Energiefonds erfüllen, wird ein Pauschalbetrag von
+10‘000 Franken und ein Flächenbeitrag von 100 Franken pro Quadratmeter
+Energiebezugsfläche, maximal 30‘000 Franken, gewährt.
 Art. 2 *
 
 Minergiebauten, Neubauten
@@ -61,10 +71,6 @@ Minergie-P-ECO
 d.
 Minergie-A-(ECO)
 4,0.
-4
-Gebühren für die Zertifizierung von Minergiebauten werden vom Kanton
-übernommen.
-
 1)
 
 GS VII E/1/3
@@ -74,6 +80,10 @@ SBE XI/8 527
 1
 
 VII E/1/3/1
+4
+
+Gebühren für die Zertifizierung von Minergiebauten werden vom Kanton
+übernommen.
 Art. 3 *
 
 Minergiebauten, Sanierungen
@@ -130,17 +140,16 @@ a.
 Neubauten: Planung der einzelnen Gewerke in der GA-Effizienzklasse
 B, 10 Prozent der Investitionen pro Gewerk
 max. 5000 Franken
-b.
-Neubauten: Planung der einzelnen Gewerke in der GA-Effizienzklasse
-A, 20 Prozent der Investitionen pro Gewerk
-max. 10'000 Franken
-
 2
 
 VII E/1/3/1
+b.
 c.
 d.
 
+Neubauten: Planung der einzelnen Gewerke in der GA-Effizienzklasse
+A, 20 Prozent der Investitionen pro Gewerk
+max. 10'000 Franken
 Sanierungen: Verbesserung um eine GA-Effizienzklasse A, 10 Prozent
 der Investitionen pro Gewerk
 max. 5000 Franken
@@ -197,7 +206,6 @@ ein Flächenbeitrag von 250 Franken pro Quadratmeter gewährt. Hybridkollektoren
 2
 Für solare Heubelüftungsanlagen beträgt der Förderbeitrag 30 Prozent der
 nicht amortisierbaren Mehrkosten, im Maximum 10'000 Franken pro Objekt. *
-
 3
 
 VII E/1/3/1
@@ -228,7 +236,7 @@ Für den Anschluss an Wärmenetze wird ein pauschaler Beitrag von
 Art. 7b * * Mikro-Blockheizkraftwerke
 1
 
-Für den Einsatz eines Mikro-Blockheizkraftwerkes für Ein- und Zweifamilienhäuser wird ein einmaliger Investitionsbeitrag von 4000 Franken gewährt.
+Für den Einsatz eines Mikro-Blockheizkraftwerkes für Ein- und Zweifamili enhäuser wird ein einmaliger Investitionsbeitrag von 4000 Franken gewährt.
 2
 Für Mehrfamilienhäuser (ab drei Wohneinheiten) und für Nicht-Wohnbauten
 beträgt der Beitrag 2000 Franken pro kW elektrischer Leistung. Der maxima le Beitrag pro Anlage beträgt 50'000 Franken. Im Sinne einer Förderung von
@@ -522,6 +530,16 @@ eingefügt
 
 SBE 2014 02
 
+03.07.2014
+
+01.08.2014
+
+Art. 1a
+
+eingefügt
+
+SBE 2014 31
+
 6
 
 VII E/1/3/1
@@ -566,6 +584,16 @@ Art. 1 Abs. 2
 geändert
 
 SBE XII/3 216
+
+Art. 1a
+
+03.07.2014
+
+01.08.2014
+
+eingefügt
+
+SBE 2014 31
 
 Art. 2
 
