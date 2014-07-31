@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/126283/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/126288/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -543,7 +543,8 @@ Abgangsentschädigung
 1 Wird das Arbeitsverhältnis nach Artikel 25 Absatz 2 Buchstabe a oder Artikel 30 Absatz 1 ohne
 
 Verschulden der betroffenen Person gekündigt und kann ihr keine zumutbare Stelle beim Kanton
-angeboten werden, wird der betroffenen Person eine Abgangsentschädigung ausgerichtet.
+angeboten werden, wird der betroffenen Person eine Abgangsentschädigung ausgerichtet. Vorbehalten
+bleibt Absatz 4. [Fassung vom 9. 9. 2013]
 2 Der Regierungsrat legt die Höhe der Entschädigung abgestuft nach Dienst- und Lebensalter durch
 
 Verordnung fest. Die Entschädigung darf den Betrag nicht übersteigen, der dem Gehalt der betroffenen
@@ -551,6 +552,12 @@ Person für 18 Monate entspricht.
 3 Erfüllt die betroffene Person die Voraussetzungen für eine Rente nach Artikel 33, ist eine
 
 Abgangsentschädigung ausgeschlossen.
+4 Tritt die betroffene Person innert 18 Monaten seit der Auflösung des Arbeitsverhältnisses eine
+
+zumutbare Stelle beim Kanton oder einem anderen Arbeitgeber an, wird die Abgangsentschädigung ganz
+oder teilweise gekürzt. Der Regierungsrat regelt die Einzelheiten durch Verordnung. [Eingefügt am 9. 9.
+2013]
+
 2.2.4 Vorsorgerechtliche Folgen
 Art. 33
 Besondere Rentenansprüche
@@ -564,6 +571,7 @@ Vorsorgeeinrichtung nachweisen.
 2 Die Sonderrente wird bis zum Erreichen des vollen reglementarischen Altersrentenanspruchs
 
 ausgerichtet. [Fassung vom 2. 4. 2008]
+
 3 Wer zu einer Sonderrente berechtigt ist, hat gegenüber der Vorsorgeeinrichtung zudem Anspruch auf
 
 eine Überbrückungsrente.
@@ -571,7 +579,6 @@ eine Überbrückungsrente.
 
 Vorsorgeeinrichtung. An den besonderen Rentenanspruch bei unverschuldeter Auflösung des
 Arbeitsverhältnisses werden eine ausgerichtete Austrittsleistung und allfällige Leistungen anderer
-
 Sozialversicherungen angerechnet.
 5 Nimmt eine Person, die eine Sonderrente bezieht, die Erwerbstätigkeit wieder auf, kommen die
 
@@ -622,6 +629,7 @@ Amtsdauer, so gilt sie bis zu deren Ablauf.
 Art. 38 [Fassung vom 5. 4. 2011]
 Aufsichtsbehörde
 Aufsichtsbehörden über die hauptamtlichen Behördenmitglieder sind
+
 a
 
 die Justizkommission des Grossen Rates für die Mitglieder des Obergerichts, des
@@ -716,7 +724,6 @@ sie Anspruch auf Parteikostenersatz.
 Art. 42
 ... [Aufgehoben am 5. 4. 2011]
 Art. 43 [Fassung vom 5. 4. 2011]
-
 Folgen unverschuldeter Abberufung oder Nichtwiederwahl
 Im Falle einer unverschuldeten Abberufung oder Nichtwiederwahl gelten die Bestimmungen der Artikel 31
 bis 36. Das Abberufungsgericht stellt fest, ob die Nichtwiederwahl oder die Auflösung vor Ablauf der
@@ -761,6 +768,7 @@ Die Direktionen und die Staatskanzlei können zur Sicherung der Führungsqualit�
 Instrumente zur Beurteilung der Vorgesetzten einführen.
 Art. 50
 Arbeitszeugnis
+
 1 Die Mitarbeiterinnen und Mitarbeiter können jederzeit ein Zeugnis verlangen, das sich über die Art und
 
 Dauer des Arbeitsverhältnisses sowie über ihre Leistungen und ihr Verhalten ausspricht.
@@ -769,7 +777,6 @@ Dauer des Arbeitsverhältnisses sowie über ihre Leistungen und ihr Verhalten au
 des Arbeitsverhältnisses beschränkt.
 Art. 51
 Kostenersatz
-
 1 Werden Mitarbeiterinnen und Mitarbeiter in Ausübung ihres Amtes durch Dritte in ein Verfahren
 
 gezogen, übernimmt der Arbeitgeber auf Gesuch hin die Gerichts- und Anwaltskosten ganz oder teilweise
@@ -821,13 +828,13 @@ Art. 56
 Mitwirkung bei der Ausbildung
 Der Regierungsrat regelt durch Verordnung, ob und wieweit die Mitarbeiterinnen und Mitarbeiter bei der
 Ausbildung von Lehrlingen, Praktikantinnen und Praktikanten mitzuwirken haben.
+
 Art. 57
 Arbeitszeit und Arbeitszeitformen
 Der Regierungsrat legt die Arbeitszeit und die Arbeitszeitformen durch Verordnung fest. Er ist
 insbesondere ermächtigt, dabei nach verschiedenen Personalkategorien zu unterscheiden und
 Ausnahmeregelungen zu treffen.
 Art. 58
-
 Amtsgeheimnis, Aussagen vor Gericht
 1 Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, über die Angelegenheiten zu schweigen, die ihnen
 
@@ -900,6 +907,7 @@ erwerben.
 teilweise auf die Rechte des Arbeitgebers verzichten.
 Art. 61
 Annahme von Geschenken
+
 1 Den Mitarbeiterinnen und Mitarbeitern ist es untersagt, Geschenke oder andere Vergünstigungen, die im
 
 Zusammenhang mit ihrer beruflichen Tätigkeit stehen oder stehen könnten, für sich oder für andere
@@ -908,7 +916,6 @@ anzunehmen oder sich versprechen zu lassen.
 
 4. Gehalt und andere finanzielle Leistungen
 4.1 Gehalt
-
 4.1.1 Allgemeine Bestimmungen
 Art. 62
 Gehaltsanspruch
@@ -974,6 +981,7 @@ Mutterschaftsurlaub
 Die Mitarbeiterinnen haben Anspruch auf bezahlten Mutterschaftsurlaub. Der Regierungsrat legt die
 Dauer unter Berücksichtigung der Dauer des Arbeitsverhältnisses fest.
 Art. 67
+
 Gehaltsfortzahlung für Familienangehörige
 1 Im Todesfall haben die Familienangehörigen bzw. andere Personen, deren Versorgerin die verstorbene
 
@@ -984,7 +992,6 @@ weitere Monate.
 Betrag gemäss Absatz 1 nicht übersteigen. [Fassung vom 2. 4. 2008] Haben Berechtigte
 Unterhaltsleistungen erhalten, die auf Vertrag oder Urteil beruhen, werden diese Leistungen höchstens im
 bisherigen Umfang längstens drei Monate weiter ausgerichtet.
-
 4.1.2 Gehaltssystem
 Art. 68
 Gehaltsbestandteile
@@ -1043,7 +1050,6 @@ Verhaltensbeurteilung als unzweckmässig erscheinen lässt. Er legt für diese F
 Gehaltsaufstieg oder die Gehaltshöhe fest.
 Art. 74
 Genereller Gehaltsaufstieg
-
 1 Der Regierungsrat kann die im Anhang festgelegten Grundgehälter, insbesondere zur Erhaltung der
 
 Kaufkraft, anheben. Er berücksichtigt dabei die Verhältnisse auf dem Arbeitsmarkt, die
@@ -1052,11 +1058,22 @@ Teuerungsentwicklung und die Finanzlage des Kantons.
 
 Art. 75
 Finanzierung des Gehaltsaufstiegs
-Der Regierungsrat legt jährlich den Anteil der Gehaltssumme fest, der für den generellen und individuellen
-Gehaltsaufstieg zur Verfügung steht.
-2 Er berichtet dem Grossen Rat periodisch über die Verwendung des Gehaltssummenanteils für den
+1 Der Regierungsrat legt jährlich den Anteil der Gehaltssumme fest, der für den generellen und
 
-individuellen Gehaltsaufstieg bzw. den generellen Gehaltsaufstieg.
+individuellen Gehaltsaufstieg zur Verfügung steht.
+2 Der Anteil für den individuellen Gehaltsaufstieg wird so festgelegt, dass die Ziele des Gehaltssystems
+
+erreicht werden können. [Fassung vom 9. 9. 2013]
+3 In ausserordentlichen Finanzlagen kann der Anteil reduziert werden. Zumindest der Gehaltsaufstieg, der
+
+sich innerhalb der im genehmigten Voranschlag eingestellten Lohnsumme finanzieren lässt, ist jedoch zu
+gewähren. [Eingefügt am 9. 9. 2013]
+4 Der Regierungsrat kann zur Aufhebung von Gehaltsrückständen zusätzlich Mittel zur Verfügung stellen.
+
+[Eingefügt am 9. 9. 2013]
+5 Er berichtet dem Grossen Rat periodisch über die Verwendung des Gehaltssummenanteils für den
+
+individuellen Gehaltsaufstieg bzw. den generellen Gehaltsaufstieg. [Entspricht dem bisherigen Absatz 2]
 4.1.3 Besondere Entschädigungen
 Art. 76
 Auslagenersatz
@@ -1111,7 +1128,6 @@ Justizbehörden [Fassung vom 20. 11. 2012]
 
 Vizepräsidentin oder der Vizepräsident der Steuerrekurskommission, die Generalstaatsanwältin oder der
 Generalstaatsanwalt sind in der höchsten Gehaltsklasse eingereiht. [Fassung vom 11. 6. 2009]
-
 2 Die Mitglieder der Justizleitung [Fassung vom 20. 11. 2012] erhalten eine jährliche Zulage von 4000
 
 Franken. Der Regierungsrat kann diesen Betrag der Teuerung anpassen.
@@ -1147,21 +1163,27 @@ a
 b
 c
 d
-e
-f
 
 bei einem Kind
 bei zwei Kindern
 bei drei Kindern
 bei vier Kindern
-bei fünf Kindern
-bei sechs Kindern
 
 3600 Franken
 3000 Franken
 2400 Franken
 1800 Franken
+
+e
+
+bei fünf Kindern
+
 1200 Franken
+
+f
+
+bei sechs Kindern
+
 600 Franken
 
 2 Eltern von mehr als sechs zulagenberechtigten Kindern erhalten keine Betreuungszulage.
@@ -1180,7 +1202,6 @@ Art. 87
 1 Den Mitarbeiterinnen und Mitarbeitern kann für die vorübergehende Übernahme von zusätzlichen
 
 Aufgaben oder für die länger dauernde Vertretung eine funktionsbezogene Zulage gewährt werden.
-
 2 Der Regierungsrat regelt die Höhe und die Voraussetzungen zur Gewährung der Zulagen durch
 
 Verordnung.
@@ -1222,6 +1243,7 @@ bezahltem Urlaub bis zu einem Kalendermonat oder aus einem entsprechenden Entgel
 
 Arbeitsverhältnisses durch Verordnung.
 Art. 92
+
 Weitere Anreizsysteme
 Der Regierungsrat kann durch Verordnung weitere Anreizsysteme zur Leistungsförderung und zur
 Erhaltung der Konkurrenzfähigkeit auf dem Arbeitsmarkt schaffen.
@@ -1241,7 +1263,6 @@ Weiterbildungsbeiträgen im Einzelfall öffentlich-rechtliche Verträge abschlie
 4 Rückzahlungsverpflichtungen gegenüber anderen Arbeitgeberinnen und Arbeitgebern für
 
 Bildungsbeiträge können durch den Arbeitgeber abgelöst werden, wenn ein betriebliches Interesse
-
 nachgewiesen ist.
 5 Der Regierungsrat regelt das Nähere durch Verordnung. Er regelt namentlich die Zuständigkeiten sowie
 
@@ -1281,6 +1302,7 @@ Ferien oder arbeitsfreie Tage handelt.
 4.6 Verjährung
 Art. 97
 Ansprüche aus Arbeitsverhältnissen einschliesslich Abgangsentschädigungen nach Artikel 32 und
+
 Ersatzansprüchen nach Artikel 51 und 54 verjähren mit Ablauf von fünf Jahren seit ihrer Fälligkeit.
 5. Versicherungsschutz
 Art. 98
@@ -1299,7 +1321,6 @@ Berufliche Vorsorge
 1 Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf angemessene Versicherung gegen die Risiken
 
 Alter, Tod und Invalidität.
-
 2 Der Kanton führt eine oder mehrere Vorsorgeeinrichtungen. Diese Aufgabe kann Dritten übertragen
 
 werden.
@@ -1342,6 +1363,7 @@ Personen ganz oder teilweise verzichten, wenn es nach den Umständen gerechtfert
 sind insbesondere die Entstehung der Schädigung, das bisherige Verhalten und eine allfällige finanzielle
 Notlage der Betroffenen zu berücksichtigen.
 Art. 103
+
 Haftung
 1 Die verantwortlichen Personen haften gegenüber dem Kanton oder der öffentlichen Organisation für
 
@@ -1363,7 +1385,6 @@ in deren Aufgabenbereich sich der anspruchsbegründende Sachverhalt ereignet hat
 2 Die Begehren auf Schadenersatz oder Genugtuung sind der zuständigen Direktion schriftlich, begründet
 
 und im Doppel einzureichen.
-
 3 Im Übrigen richten sich das Verfahren und die Rechtspflege nach den Bestimmungen des VRPG.
 
 Art. 104a [Eingefügt am 10. 4. 2008]
@@ -1404,6 +1425,7 @@ Aussprache mit ihren Vorgesetzten. Die Anzeige ist schriftlich einzureichen und 
 Parteikosten gesprochen.
 Art. 107
 Verfügung
+
 1 Unter Vorbehalt anders lautender Vorschriften dieses Gesetzes oder besonderer Gesetze erlässt der
 
 Arbeitgeber eine Verfügung, wenn bei Streitigkeiten aus dem Arbeitsverhältnis keine Einigung zu Stande
@@ -1430,7 +1452,6 @@ Artikel 72.
 Art. 108
 Rechtspflege [Fassung vom 20. 11. 2012]
 1 Soweit dieses Gesetz nichts anderes bestimmt, gilt das VRPG.
-
 2 Beschwerden gegen die Kündigung von Arbeitsverhältnissen und gegen die vorläufige Einstellung
 
 haben keine aufschiebende Wirkung, ausser die instruierende Behörde ordne sie an.
@@ -1478,6 +1499,7 @@ Gehaltsskala. Der GAV regelt den Bezug und die Verwendung des Solidaritätsbeitr
 Art. 111
 Bestehende Arbeitsverhältnisse
 1 Laufende Amtsperioden werden mit dem Inkrafttreten dieses Gesetzes nicht unterbrochen.
+
 2 Unbefristete Arbeitsverhältnisse, die bei Inkrafttreten dieses Gesetzes bestehen, werden nach neuem
 
 Recht weitergeführt.
@@ -1498,7 +1520,6 @@ ausgerichtet.
 Art. 113
 Finanzielle Leistungen an nebenamtlich Tätige
 Bis zum Erlass einer Regelung gemäss Artikel 80 werden die nebenamtlich tätigen Personen gemäss den
-
 bisherigen Vorschriften entschädigt
 Art. 114
 Hängige Verfahren
@@ -1542,6 +1563,7 @@ berücksichtigt werden.
 
 ausserordentlicher Gehaltsaufstieg gewährt werden, wenn es die besonderen Verhältnisse erfordern.
 4 Auf den Gehaltsanstieg besteht kein Anspruch.
+
 5 Der Regierungsrat regelt das Nähere durch Verordnung.
 
 3. Für den Fall, dass der am 16. April 2004 eingereichte «Volksvorschlag für ein gerechtes Lohnsystem»
@@ -1558,7 +1580,6 @@ Art. 117
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Publikationsgesetz vom 18. Januar 1993 (PuG) [BSG 103.1]:
-
 2. Einführungsgesetz vom 16. November 1998 zum Bundesgesetz über die Gleichstellung von Frau
 und Mann (EG GIG) [BSG 152.072]:
 3. Gesetz vom 30. Juni 1993 über die bernische Pensionskasse (BPKG) [BSG 153.41]:
@@ -1591,9 +1612,10 @@ Kantonsverwaltung (Gehaltsdekret) (153.311)
 Art. 119
 Veröffentlichung
 Die Bekanntgabe gemäss Artikel 54 des Gesetzes vom 5. Mai 1980 über die politischen Rechte (GPR)
-[Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1] erfolgt nach der Erwahrung des
 
+[Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1] erfolgt nach der Erwahrung des
 Ergebnisses der Volksabstimmung zum «Volksvorschlag für ein gerechtes Lohnsystem» (Art. 18 GPR).
+
 Art. 120
 Inkrafttreten
 Dieses Gesetz tritt am 1. Juli 2005 in Kraft.
@@ -1740,7 +1762,6 @@ BAG 06–39, in Kraft am 1. 1. 2007
 31.3.2008 G
 Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
 2.4.2008 G
-
 BAG 08–108, in Kraft am 1. 1. 2009
 III.
 Übergangsbestimmung
@@ -1772,3 +1793,5 @@ am 1. 6. 2010 (Art. 19) bzw. 1. 1. 2011; RRB Nr. 591 vom 21. 4. 2010; BAG 10–4
 BAG 13–23, in Kraft am 1. 6. 2013
 4.6.2013 G
 über den Grossen Rat, BAG 13–86 (Art. 108), in Kraft am 1. 6. 2014
+9.9.2013 G
+über die Anstellung der Lehrkräfte, BAG 14–24 (II.), in Kraft am 1. 8. 2014
