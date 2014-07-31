@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.116.21"
 title: "Vertrag über das Regionale Gymnasium Laufental-Thierstein"
 lang: "de"
-version: "2006-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.116.21/versions/4229/show_as_json"
+version: "2014-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.116.21/versions/4294/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15211"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vertrag über das Regionale Gymnasium Laufental-Thierstein
 
-Vom 13.11.2001 (Stand 01.07.2006)
+Vom 13.11.2001 (Stand 01.08.2014)
 
 Der Kanton Basel-Landschaft, vertreten durch den Regierungsrat, dieser vertreten durch Regierungspräsident Peter Schmid, Vorsteher der Erziehungs- und Kulturdirektion
 
@@ -29,7 +29,7 @@ schliessen folgenden Vertrag:
 
 ###### § 2 Angebot
 
-<sup>1</sup> Am Gymnasium wird die progymnasiale Abteilung von vier Jahren Dauer (6. bis 9. Schuljahr) und die gymnasiale Abteilung von mindestens drei Jahren Dauer (ab 10. Schuljahr) geführt.
+<sup>1</sup> Am Gymnasium werden das Niveau P der Sekundarschule von drei Jahren Dauer (9. bis 11. Schuljahr nach HarmoS-Zählung) und die gymnasiale Abteilung von mindestens drei Jahren Dauer (ab 12. Schuljahr nach HarmoS-Zählung) geführt.\*
 
 ###### § 3 Zulassung
 
@@ -43,9 +43,9 @@ schliessen folgenden Vertrag:
 
 ###### § 5 Schulgeld
 
-<sup>1</sup> Der Kanton Solothurn leistet pro Schülerin oder Schüler pro Schulsemester eine nach den Bestimmungen des Regionalen Schulabkommens der Nordwestschweizerischen Erziehungsdirektorenkonferenz berechnete und um einen Investitionskostenbeitrag von 1'500 Franken erhöhte Pauschale.
+<sup>1</sup> Der Kanton Solothurn leistet pro Schüler oder Schülerin pro Schulsemester eine nach dem Regionalen Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009) berechnete und um einen Investitionskostenbeitrag von 1'500 Franken pro Jahr erhöhte Pauschale.\*
 
-<sup>2</sup> Im Falle der Aufhebung des Regionalen Schulabkommens oder der Kündigung desselben seitens eines Vertragskantons, werden die Schülerpauschalen innert sechs Monaten seit der Aufhebung oder Kündigung einvernehmlich festgelegt. Die Schülerpauschalen dürfen die Betriebskosten zuzüglich 1'500 Franken Anteil an den Investitionskosten des Gymnasiums pro Schülerin und Schüler nicht übersteigen. Erfolgt innert Frist keine Einigung, kann der Vertrag beidseits unter Einhaltung der unter § 8 Abs. 2 beschriebenen Fristen gekündigt werden.
+<sup>2</sup> Im Falle der Aufhebung des Regionalen Schulabkommens oder der Kündigung desselben seitens eines Vertragskantons werden die Schülerpauschalen innert sechs Monaten seit der Aufhebung oder Kündigung einvernehmlich festgelegt. Die Schülerpauschalen dürfen die Betriebskosten zuzüglich 1'500 Franken Anteil pro Jahr an den Investitionskosten des Gymnasiums pro Schüler oder Schülerin nicht übersteigen. Erfolgt innert Frist keine Einigung, kann der Vertrag beidseits unter Einhaltung der unter § 8 Abs. 2 beschriebenen Fristen gekündigt werden.\*
 
 <sup>3</sup> Die Pauschale ist jeweilen für ein ganzes Schulsemester geschuldet, ungeachtet des Ein- oder Austrittsdatums der Schülerin oder des Schülers.
 
@@ -53,11 +53,11 @@ schliessen folgenden Vertrag:
 
 <sup>5</sup> Die Höhe des Investitionskostenbeitrages wird per 1.1.2006 überprüft und allenfalls einvernehmlich neu festgelegt.
 
-###### § 6 Aufsichtskommission
+###### § 6 Schulrat\*
 
-<sup>1</sup> Die Aufsichtskommission besteht aus sieben Mitgliedern, wovon drei aus dem Kanton Solothurn stammen.
+<sup>1</sup> Der Schulrat besteht aus sieben Mitgliedern, wovon drei aus dem Kanton Solothurn stammen.\*
 
-<sup>2</sup> Sie erfüllt die Aufgaben gemäss Schulgesetzgebung des Kantons Basel-Landschaft und regelt zusätzlich den zeitlichen Schuljahresablauf (Schuljahresbeginn, Schulferien, Feiertage) und die Mischpensen (Progymnasium/Gymnasium).
+<sup>2</sup> Er erfüllt die Aufgaben gemäss Bildungsgesetzgebung des Kantons Basel-Landschaft und regelt zusätzlich den zeitlichen Schuljahresablauf (Schuljahresbeginn, Schulferien, Feiertage) und die Mischpensen (Niveau P Sekundarschule/Gymnasium).\*
 
 ###### § 7 Baurechtsvertrag, Übertragung Mobilien und Immobilien
 
@@ -85,10 +85,22 @@ schliessen folgenden Vertrag:
 |---|---|---|---|---|
 | 13.11.2001 | 01.01.2002 | Erlass | Erstfassung | -- |
 | 15.05.2006 | 01.07.2006 | § 8 Abs. 2 | geändert | - |
+| 25.03.2014 | 01.08.2014 | § 2 Abs. 1 | geändert | GS 2014, 4 |
+| 25.03.2014 | 01.08.2014 | § 5 Abs. 1 | geändert | GS 2014, 4 |
+| 25.03.2014 | 01.08.2014 | § 5 Abs. 2 | geändert | GS 2014, 4 |
+| 25.03.2014 | 01.08.2014 | § 6 | Sachüberschrift geändert | GS 2014, 4 |
+| 25.03.2014 | 01.08.2014 | § 6 Abs. 1 | geändert | GS 2014, 4 |
+| 25.03.2014 | 01.08.2014 | § 6 Abs. 2 | geändert | GS 2014, 4 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.11.2001 | 01.01.2002 | Erstfassung | -- |
+| § 2 Abs. 1 | 25.03.2014 | 01.08.2014 | geändert | GS 2014, 4 |
+| § 5 Abs. 1 | 25.03.2014 | 01.08.2014 | geändert | GS 2014, 4 |
+| § 5 Abs. 2 | 25.03.2014 | 01.08.2014 | geändert | GS 2014, 4 |
+| § 6 | 25.03.2014 | 01.08.2014 | Sachüberschrift geändert | GS 2014, 4 |
+| § 6 Abs. 1 | 25.03.2014 | 01.08.2014 | geändert | GS 2014, 4 |
+| § 6 Abs. 2 | 25.03.2014 | 01.08.2014 | geändert | GS 2014, 4 |
 | § 8 Abs. 2 | 15.05.2006 | 01.07.2006 | geändert | - |
