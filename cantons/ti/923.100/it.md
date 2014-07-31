@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "923.100"
 title: "Legge cantonale sulla pesca e sulla protezione dei pesci e gamberi indigeni"
 lang: "it"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/129402/it"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/129406/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23035"
 format: "pdf"
 ---
 
-8.5.2.1
+923.100
+
 Legge
 cantonale sulla pesca e sulla protezione dei pesci
 e gamberi indigeni
@@ -63,9 +64,9 @@ Art. 5
 È consentita unicamente la cattura di pesci e gamberi delle specie non protette, nei
 periodi fissati dal regolamento.
 Attrezzi e sistemi
-
 1
 
+923.100
 1Gli attrezzi e i sistemi di pesca consentiti sono definiti nel regolamento.
 Art. 6
 2E' ovunque vietata ogni forma di pasturazione; possono essere concesse deroghe per gare di
@@ -76,8 +77,7 @@ Art. 7
 L'uso di qualsiasi natante a scopo di pesca e per il trasporto di attrezzi atti a tale scopo
 è vietato su tutte le acque del Cantone, fatta eccezione per i laghi Verbano e Ceresio.
 Statistica
-1
-Art. 8
+Art. 81
 Le catture devono essere iscritte nell’apposito libretto di statistica secondo le modalità
 stabilite dal regolamento.
 Gare
@@ -100,15 +100,11 @@ c) guardie volontarie della natura e del paesaggio;
 d) guardie svizzere di confine.
 3Il Consiglio di Stato fissa i criteri per riconoscere a privati cittadini, proposti dall’Ufficio della caccia
 e della pesca, dalle federazioni o dalle associazioni ticinesi per l’acquicoltura e la pesca
-2
-riconosciute, la qualità di guardapesca volontario.
+riconosciute, la qualità di guardapesca volontario.2
 Segnalazioni, ritiro della patente e
 privazione amministrativa del diritto di
-3
-esercitare la pesca
-4
-1Gli agenti della polizia della pesca e i loro collaboratori segnalano le infrazioni
-Art. 11
+esercitare la pesca3
+Art. 114 1Gli agenti della polizia della pesca e i loro collaboratori segnalano le infrazioni
 constatate alla legge federale sulla pesca, alla presente legge, alla legge federale sulla protezione
 delle acque e alla legge federale sulla protezione della natura.
 2Gli agenti della polizia della pesca, in particolare:
@@ -129,18 +125,16 @@ Controlli
 1Gli agenti della polizia della pesca ed i loro collaboratori sono autorizzati a controllare
 Art. 12
 gli indumenti, i recipienti, gli attrezzi, i veicoli ed i natanti dei pescatori.
-1
-
 Art. modificato dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43.
 Cpv. modificato dalla L 24.11.2003; in vigore dal 1.1.2004 - BU 2004, 42.
-3
-Nota marginale modificata dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43.
-4
-Art. modificato dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43.
+3 Nota marginale modificata dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43.
+4 Art. modificato dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43.
+1
 2
 
 2
 
+923.100
 2Essi sequestrano attrezzi usati abusivamente e le catture illecite. Possono pure procedere al
 
 sequestro a scopo di pegno.
@@ -151,26 +145,21 @@ respingere violenze o superare pericoli incombenti e non altrimenti evitabili.
 TITOLO III
 Patenti
 Patente
-5
-1L’esercizio della pesca presuppone l’ottenimento della patente.
-Art. 13
+Art. 135 1L’esercizio della pesca presuppone l’ottenimento della patente.
 2È riservato il caso dei ragazzi di età inferiore ai 14 anni in possesso dell’autorizzazione
 dell’esercente l’autorità parentale e dei motulesi su sedie a rotelle, i quali possono esercitare la
 pesca senza patente, nel rispetto delle normative vigenti. Sono comunque tenuti ad iscrivere le
 catture nell’apposito libretto di statistica conformemente all’art. 8.
 3Sono riservati i diritti privati di pesca legalmente riconosciuti.
 Condizioni per l’ottenimento della patente
-6
-1La patente annuale per la pesca dilettantistica (tipo D) può essere rilasciata
-Art. 14
+Art. 146 1La patente annuale per la pesca dilettantistica (tipo D) può essere rilasciata
 unicamente:
 a) ai richiedenti che possono provare di avere staccato, dopo il compimento del 14° anno d’età,
 una patente annuale di pesca a partire dal 1992;
 b) ai richiedenti che hanno frequentato il corso di introduzione alla pesca organizzato dal
 Cantone o, in caso di delega, da terzi riconosciuti dal Consiglio di Stato, oppure corsi
 equivalenti organizzati in altri Cantoni svizzeri, ai sensi dell’art. 5a della OLFP (certificato
-7
-SaNa).
+SaNa).7
 2L’ottenimento della patente di pesca con reti (tipo P) è soggetto al superamento di un esame
 organizzato dall’ASSORETI e riconosciuto dal Consiglio di Stato, nonché alle condizioni stabilite
 dal regolamento.
@@ -182,16 +171,13 @@ pesca con reti;
 b) non ha compiuto i 16 anni e non è in possesso dell'autorizzazione dell'esercente l'autorità
 parentale, per la pesca dilettantistica;
 c) è privato, a titolo cautelativo (art. 11 cpv. 2 e 4) o per decisione dell’autorità competente (art.
-8
-33), del diritto di pescare;
+33), del diritto di pescare;8
 d) è in mora con il pagamento di multe relative a contravvenzioni alla legislazione sulla pesca o
 sulla caccia;
 e) è recidivo nella mancata consegna della statistica del pescato.
 2Il Consiglio di Stato revoca la patente ottenuta in contrasto ai vincoli previsti dal presente articolo.
 Categorie di patenti e tasse
-9
-1Sono stabiliti i seguenti tipi di patenti, le seguenti categorie e tasse:
-Art. 16
+Art. 169 1Sono stabiliti i seguenti tipi di patenti, le seguenti categorie e tasse:
 a) Patenti di tipo P, annuale per la pesca con reti nei laghi Verbano o Ceresio:
 - Categoria P1, professionale
 fr. 1200.–
@@ -206,21 +192,18 @@ fr. 170.–
 fr. 350.–
 - per gli stranieri non domiciliati e non dimoranti in Svizzera
 fr. 600.–
-5
-
 Art. modificato dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43.
 Art. modificato dalla L 24.11.2003; in vigore dal 1.1.2004 - BU 2004, 42.
-7
-Cpv. modificato dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43.
-8
-Lett. modificata dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43.
-9
-Art. modificato dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43; precedenti modifiche: BU 2001,
+7 Cpv. modificato dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43.
+8 Lett. modificata dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43.
+9 Art. modificato dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43; precedenti modifiche: BU 2001,
 63; BU 2002, 249; BU 2004, 42; BU 2009, 81.
+5
 6
 
 3
 
+923.100
 -
 
 Categoria D2, per la pesca dalla riva dei laghi Verbano e Ceresio:
@@ -275,12 +258,8 @@ In alternativa al versamento alle federazioni o alle associazioni per l’acquic
 riconosciute, la sovrattassa va devoluta al Fondo per la fauna ittica e la pesca.
 6Il Consiglio di Stato stabilisce per regolamento i periodi di validità delle diverse patenti.
 7…
-10
-
-Obblighi del pescatore
-11
-1Il detentore della patente deve portarla con sé nell’esercizio della pesca e deve
-Art. 17
+Obblighi del pescatore10
+Art. 1711 1Il detentore della patente deve portarla con sé nell’esercizio della pesca e deve
 presentarla, su richiesta, agli organi di sorveglianza unitamente ad un documento di legittimazione
 valido.
 2È riservato il caso dei ragazzi di età inferiore ai 14 anni e dei motulesi su sedie a rotelle, i quali
@@ -288,25 +267,22 @@ devono portare con sé nell’esercizio della pesca unicamente il libretto di st
 su richiesta, agli organi di sorveglianza unitamente ad un documento di legittimazione valido.
 3La patente e il libretto di statistica sono personali e non trasferibili.
 Ripartizione degli introiti
-12
-1Sul ricavo complessivo delle patenti per la pesca con reti (tipo P) e dilettantistica (tipo
-Art. 18
+Art. 1812 1Sul ricavo complessivo delle patenti per la pesca con reti (tipo P) e dilettantistica (tipo
 D e T) viene assegnato:
 a) il 7% ai Comuni, in base all’importo delle patenti da loro rilasciate;
 b) il 55% al Fondo per la fauna ittica e la pesca;
 c) il 38% al Cantone per le spese di amministrazione e di polizia della pesca.
 
-10
-
 Nota marginale modificata dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43.
 Art. modificato dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43.
-12
-Art. modificato dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43; precedenti modifiche: BU 2001,
+12 Art. modificato dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43; precedenti modifiche: BU 2001,
 63; BU 2004, 42; BU 2009, 81.
+10
 11
 
 4
 
+923.100
 2Il 10% del ricavo complessivo sulle patenti turistiche (tipo T) viene versato annualmente alla
 
 Federazione acquicoltura e pesca ticinese ed è a carico della quota assegnata al Cantone prevista
@@ -333,10 +309,8 @@ l'informazione sulla fauna ittica e sul suo ambiente di vita.
 Finanziamento
 Art. 20
 Il Fondo per la fauna ittica e la pesca è alimentato dai seguenti finanziamenti:
-13
-a) dal gettito delle tasse per le patenti, secondo l’art. 18 cpv. 1 lett. b) della presente Legge;
-14
-b) dalla sovrattassa, giusta l’art. 16 cpv. 4;
+a) dal gettito delle tasse per le patenti, secondo l’art. 18 cpv. 1 lett. b) della presente Legge;13
+b) dalla sovrattassa, giusta l’art. 16 cpv. 4;14
 c) dalle indennità e dalle fatturazioni di cui agli art. 25 cpv. 2 e 37;
 d) dalle multe e dai risarcimenti;
 e) da sussidi e proventi vari;
@@ -365,15 +339,14 @@ stato naturale e il ripristino di quelli degradati.
 Interventi sui corpi d'acqua
 1Ogni intervento tecnico sui corpi d'acqua è soggetto ad autorizzazione.
 Art. 25
-13
-
 Lett. modificata dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43; precedente modifica: BU
 2001, 63.
-14
-Lett. modificata dalla L 4.12.2000; in vigore dal 1.1.2001 - BU 2001, 63.
+14 Lett. modificata dalla L 4.12.2000; in vigore dal 1.1.2001 - BU 2001, 63.
+13
 
 5
 
+923.100
 2Qualora gli interventi autorizzati cagionino pregiudizi alla fauna ittica, alla biocenosi acquatica, al
 
 biotopo o alla pesca e non si trovino i provvedimenti atti ad evitarli oppure gli stessi comportino
@@ -401,12 +374,9 @@ Consiglio di Stato se i loro scopi e i loro statuti si conciliano con la present
 nell'informazione del pubblico, coordinando la loro attività con il Dipartimento competente.
 3...15
 Corsi di introduzione
-16
-1Il Cantone organizza almeno una volta all’anno dei corsi introduttivi alla pesca,
-Art. 29
+Art. 2916 1Il Cantone organizza almeno una volta all’anno dei corsi introduttivi alla pesca,
 rilasciando il relativo certificato di partecipazione. Il Consiglio di Stato può delegare a terzi
-17
-l’organizzazione del corso d’introduzione alla pesca.
+l’organizzazione del corso d’introduzione alla pesca.17
 2L’ASSORETI organizza, una volta all’anno se vi sono candidati, gli esami per l’ottenimento della
 patente di tipo P.
 Commissione consultiva
@@ -431,16 +401,15 @@ relative norme di applicazione è punibile con una multa sino a fr. 5000.--.
 2Il tentativo e la complicità sono punibili.
 Divieto di esercitare la pesca
 
-15
-
 Cpv. abrogato dalla L 24.11.2003; in vigore dal 1.1.2004 - BU 2004, 42.
 Art. modificato dalla L 24.11.2003; in vigore dal 1.1.2004 - BU 2004, 42.
-17
-Cpv. modificato dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43.
+17 Cpv. modificato dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43.
+15
 16
 
 6
 
+923.100
 Art. 33
 Oltre ai casi previsti dalla legge federale sulla pesca, quando esiste grave o reiterata
 trasgressione agli art. 5-8 e 17 cpv. 2, o in altri casi di grave violazione della presente legge,
@@ -451,8 +420,7 @@ Art. 34
 giudicati dall'autorità giudiziaria penale.
 2Gli altri reati previsti dalla legge federale sulla pesca e le contravvenzioni di diritto cantonale sono
 perseguiti e giudicati dal Consiglio di Stato, in applicazione delle norme della legge sulle
-18
-contravvenzioni.
+contravvenzioni.18
 Risarcimento danni
 1Chi contravviene alle disposizioni federali o cantonali è tenuto a risarcire il danno.
 Art. 35
@@ -464,10 +432,10 @@ confisca dei pesci e gamberi illegalmente catturati od uccisi, imbalsamati, offe
 comperati, trasportati, importati, in fase di importazione o transito come pure, indipendentemente
 dalla proprietà, degli attrezzi di pesca illegalmente adoperati.
 2L'autorità competente può ordinare che gli oggetti confiscati siano resi inservibili o distrutti.
-Prestazioni dell'Amministrazione
-Art. 37
-Le prestazioni dell'Amministrazione a tutela della fauna ittica nella pianificazione e
-nell'esecuzione di interventi tecnici vengono fatturate.
+Prestazioni dell’Amministrazione
+Art. 3719 Le prestazioni dell’Amministrazione a tutela della fauna ittica nella pianificazione e
+nell’esecuzione di interventi tecnici vengono fatturate ai committenti, salvo in caso di ripristino di
+corsi d’acqua a seguito di danni alluvionali.
 Ricorso
 Art. 38
 Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale amministrativo
@@ -480,14 +448,10 @@ Il Consiglio di Stato è autorizzato ad emanare direttamente le necessarie dispo
 applicazione della legge federale sulla pesca.
 Art. 40
 
-19
-
-…
+…20
 
 Esami per patenti di categoria P
-20
-Art. 41
-Gli attuali detentori di patenti di tipo P sono esonerati dall’esame, fatta eccezione per il
+Art. 4121 Gli attuali detentori di patenti di tipo P sono esonerati dall’esame, fatta eccezione per il
 passaggio dalla categoria P2 alla P1.
 Raggiungimento del contingente
 Art. 42
@@ -495,41 +459,37 @@ Non sono rilasciate nuove patenti per reti fino a quando non è raggiunto il con
 fissato nel regolamento.
 Art. 43
 
-21
-
-…
+…22
 
 Abrogazione
 Art. 44
 La legge cantonale sulla pesca del 31 gennaio 1977 e il relativo regolamento di
 applicazione dell'8 febbraio 1977 sono abrogati.
 Pubblicazione ed entrata in vigore
-1Trascorsi i termini per l'esercizio del diritto di referendum ed ottenuta l'approvazione
-Art. 45
-22
-dell'autorità federale in conformità con l'Art. 26 cpv. 1 della legge federale sulla pesca, la
-18
-
 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 19.
-Art. abrogato dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43.
-20
-Art. modificato dalla L 24.11.2003; in vigore dal 1.1.2004 - BU 2004, 42.
-21
-Art. abrogato dalla L 24.11.2003; in vigore dal 1.1.2004 - BU 2004, 42.
+Art. modificato dalla L 16.4.2014; in vigore dal 1.8.2014 - BU 2014, 411.
+20 Art. abrogato dalla L 9.11.2009; in vigore dal 1.1.2010 - BU 2010, 43.
+21 Art. modificato dalla L 24.11.2003; in vigore dal 1.1.2004 - BU 2004, 42.
+22 Art. abrogato dalla L 24.11.2003; in vigore dal 1.1.2004 - BU 2004, 42.
+18
 19
 
 7
 
+923.100
+1Trascorsi i termini per l'esercizio del diritto di referendum ed ottenuta l'approvazione
+Art. 45
+dell'autorità federale23 in conformità con l'Art. 26 cpv. 1 della legge federale sulla pesca, la
 presente legge è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone
 Ticino.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.23
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.24
 
 Pubblicato nel BU 1996, 419.
 
-22
 23
+24
+
+8
 
 Approvazione federale: 13 novembre 1996.
 Entrata in vigore: 1° gennaio 1997 - BU 1996, 426.
-
-8
