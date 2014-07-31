@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.413"
 title: "Studien- und Prüfungsreglement der Pädagogischen Hochschule Schwyz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/86206/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/86209/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17532"
 format: "pdf"
 ---
@@ -51,8 +51,7 @@ c) Studienabschluss einer Fachhochschule;
 d) EDK-anerkanntes Lehrdiplom;
 e) Berufsmaturität mit bestandener Ergänzungsprüfung gemäss Passerellenreglement;
 f) bestandene Zulassungsprüfung gemäss § 6.
-
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 1
 
@@ -170,7 +169,7 @@ etc.) Ausnahmen bewilligen.
 1
 2
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 3
 
@@ -284,29 +283,29 @@ den erlaubten Hilfsmitteln und Hilfen verfasst und dass sie alle Zitate kenntlic
 gemacht haben.
 1
 
-§ 17
+§ 17 3
 
 Leistungsbewertung
 
 Die Leistungen der Studierenden werden mit Noten bewertet und erfolgen auf
 einer Skala von 6 bis 1 mit ganzen und halben Noten. 6 ist die beste, 1 ist die
 geringste Note; 6, 5, 4 sind Noten für genügende Leistungen (sehr gut, gut,
-genügend), 3, 2, 1 für ungenügende Leistungen (ungenügend, schwach, sehr
-schwach).
+genügend), Noten unter 4 für ungenügende Leistungen (ungenügend, schwach,
+sehr schwach).
 2
 In ausgewählten Modulen, die nicht zum Bachelordiplom gerechnet werden,
 können die Leistungen der Studierenden auch mit „erfüllt/nicht erfüllt“ beurteilt
 werden.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 5
 
 631.413
-3
 Die Dozierenden unterstützen den Lernprozess der Studierenden durch formative Rückmeldungen. Diese können in verschiedenen Formen erfolgen.
 4 Formative Rückmeldungen sind interne Daten. Sie dienen Ausbildungszwecken und haben keine Referenzfunktion nach aussen.
+3
 
 § 18
 
@@ -367,10 +366,11 @@ Thema gewählt werden.
 6
 
 631.413
-§ 20
+§ 20 4
 
 Studienabschluss und Diplomierung
 
+1
 Für den Studienabschluss sind die gemäss Ausbildungsplan erforderlichen
 Pflicht-, Wahlpflicht- und Wahlmodule sowie alle Praktika im Umfang von mindestens 180 CP erfolgreich abzuschliessen und die im Studiengang Primarstufe
 erforderlichen Sprachkompetenzen und Sprachaufenthalte nachzuweisen. Die
@@ -379,10 +379,13 @@ Bachelorarbeit muss mindestens mit E bewertet worden sein.
 Mindestens 60 CP inkl. Bachelorarbeit müssen an der PHSZ erworben worden
 sein.
 3
-Nach erfolgreichem Abschluss des Studiums wird das Lehrdiplom gemäss dem
-einschlägigen Anerkennungsreglement der EDK ausgestellt und der akademische
-Titel eines "Bachelor of Arts" entsprechend dem aktuell gültigen Reglement über
-die Benennung der Diplome der EDK verliehen.
+Nach erfolgreichem Abschluss des Studiums wird das Lehrdiplom gemäss Art.
+9 des Reglements über die Anerkennung von Hochschuldiplomen für Lehrkräfte
+der Vorschulstufe und der Primarstufe vom 10. Juni 1999 der EDK erteilt. Die
+Diplomurkunde enthält die in Art. 10 des Reglements genannten Punkte und
+trägt den Diplomtitel „Lehrdiplom für die Vorschulstufe und die Primarstufe“
+bzw. „Lehrdiplom für die Primarstufe“. Zudem wird der akademische Titel eines
+„Bachelor of Arts“ verliehen.
 4
 Gleichzeitig mit dem Lehrdiplom und der Bachelorurkunde werden ausgehändigt:
 a) ein Diplomzusatz / Diploma Supplement nach dem von der Europäischen
@@ -390,18 +393,17 @@ Kommission, dem Europarat und der UNESCO/CEPES entwickelten Modell,
 welches über das Profil des Studiengangs, das Bewertungsschema (Noten
 und/oder ECTS-Grades) und die Hochschule informiert und
 b) ein „Transcript of records“ mit den bestandenen Modulen sowie den erzielten Leistungsbewertungen und dem Thema der Bachelorarbeit.
-1
 
 § 21
 
 Unredlichkeit
 
-1
 Wer in einer Modulprüfung oder bei der Bachelorarbeit unerlaubte Mittel einsetzt (z.B. Plagiarismus), hat die entsprechende Leistungsüberprüfung nicht
 bestanden.
 2
 Ein allenfalls bereits ausgestellter Nachweis von Studienleistungen wird als
 ungültig erklärt. Es gelten die Verjährungsfristen des Strafgesetzbuches.
+1
 
 § 22
 
@@ -418,19 +420,20 @@ Ausbildung. Ein Wiedereintritt ist frühestens nach zwei Jahren möglich.
 Die erste Wiederholung einer Modulprüfung ist zum nächstmöglichen Zeitpunkt
 zu absolvieren. Den Termin für die zweite Wiederholung der Modulprüfung legt
 der Prorektor Ausbildung fest.
-5
-Den Termin für die Wiederholung eines obligatorischen Praktikums legt der
-Prorektor Ausbildung fest.
-6
-Bestandene Modulprüfungen können nicht wiederholt werden.
 1
 2
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 7
 
 631.413
+Den Termin für die Wiederholung eines obligatorischen Praktikums legt der
+Prorektor Ausbildung fest.
+6
+Bestandene Modulprüfungen können nicht wiederholt werden.
+5
+
 V.
 
 Gebühren
@@ -448,26 +451,36 @@ Fr. 400.-e) Gebühr für Vorbereitungskurs
 Fr. 500.-f) Gebühr für Eignungsabklärung
 Fr. 200.--
 
-§ 24
+§ 24 5
 
 Weitere Gebühren
 
 Es gelten folgende weitere Gebühren an der PHSZ:
 a) Einschreibegebühr Vorbereitungskurs
-Fr. 200.-b) Vorbereitungskurs für Teilnehmer mit Wohnsitz
-in einem Kanton, der Mitglied eines regionalen
-oder bilateralen Abkommens ist
-Fr. 500.-c) Vorbereitungskurs für Teilnehmer mit
-Wohnsitz in einem Kanton, der nicht Mitglied eines
-regionalen oder bilateralen Abkommens ist
-Fr. 9600.-d) Wiederholung Vorbereitungskurs, unabhängig
+Fr.
+200.-b) Vorbereitungskurs für Teilnehmer mit mind. 2 Jahren
+Wohnsitz im Kanton Schwyz oder einem Kanton,
+der Vereinbarungskanton eines regionalen oder
+bilateralen Abkommens ist.
+Fr.
+500.-c) Vorbereitungskurs für alle übrigen Teilnehmer
+Fr. 10‘100.-d) Wiederholung Vorbereitungskurs, unabhängig
 vom Wohnsitz
 Fr. 4200.-e) Wiederholung Zulassungsprüfung
-Fr. 125.-f) Gasthörer pro Semesterwochenstunde
-Fr. 150.-g) Freiwilliger Instrumentalunterricht pro Semester
-Fr. 900.-h) Ausstellung des Diploms
-Fr. 220.-i) Ausstellung von Duplikaten
-Fr. 200.-2
+Fr.
+125.-f) Gasthörer pro Semesterwochenstunde
+Fr.
+150.-g) Freiwilliger Instrumentalunterricht pro Semester
+Fr.
+900.-h) Ausstellung des Diploms
+Fr.
+220.-i) Ausstellung von Duplikaten
+Fr.
+200.-j) Mündliche Fremdsprachenprüfung C1
+Fr.
+200.-k) Wiederholung Fremdsprachenprüfung C1
+Fr.
+200.-2
 Für Nachprüfungen in den ersten vier Wochen des neuen Semesters werden
 keine Semestergebühren erhoben.
 3
@@ -476,14 +489,22 @@ in der Regel nicht zurückerstattet. Eine Beurlaubung berechtigt nicht zur Reduk
 wird die Einschreibegebühr erneut erhoben.
 1
 
-§ 25
-Erlass von Gebühren
-In Härtefällen kann der Rektor die Gebühren ganz oder teilweise erlassen oder
-Teilzahlungen bewilligen. Davon ausgenommen sind die Einschreibegebühren.
-
 8
 
 631.413
+§ 25 6
+
+Zahlungspflicht, Erlass von Gebühren
+
+Die Bezahlung der Einschreibe- und Studien- bzw. Kursgebühr ist Voraussetzung für die Zulassung zum Studium bzw. zum Vorbereitungskurs.
+2
+Die Bezahlung der Prüfungsgebühren ist Voraussetzung für die Zulassung zur
+entsprechenden Prüfung.
+3
+In Härtefällen kann der Rektor die Gebühren ganz oder teilweise erlassen oder
+Teilzahlungen bewilligen. Davon ausgenommen sind die Einschreibegebühren.
+1
+
 VI. Disziplinarordnung
 
 § 26
@@ -524,9 +545,14 @@ b verfügen.
 3
 Der Rektor kann Disziplinarmassnahmen gemäss § 27 Bst. a bis e verfügen.
 
+SRSZ 1.1.2015
+
+9
+
+631.413
 VII. Verfahrens- und Schlussbestimmungen
 
-§ 29 3
+§ 29 7
 
 Rechtspflege
 
@@ -535,15 +561,11 @@ Gegen Entscheide des Prorektors Ausbildung kann innert zehn Tagen schriftlich un
 Im Weiteren richtet sich das Verfahren nach § 28 des Hochschulgesetzes.
 1
 
-§ 30 4
-SRSZ 1.2.2014
+§ 30 8
 
 Übergangsbestimmung
-9
 
-631.413
-1
-Die im Zeitpunkt des Inkrafttretens des Hochschulgesetzes 5 laufenden Studiengänge werden nach den Bestimmungen durchgeführt und abgeschlossen, die
+Die im Zeitpunkt des Inkrafttretens des Hochschulgesetzes 9 laufenden Studiengänge werden nach den Bestimmungen durchgeführt und abgeschlossen, die
 zu Beginn des jeweiligen Studienganges gültig waren.
 2
 Studierende, die ihr Studium an der PHZ nach EDK-anerkanntem Studienplan
@@ -552,6 +574,8 @@ absolvieren müssen, erhalten ein PHZ-Diplom, welches vom Präsidenten des
 Hochschulrats und dem Rektor der PHSZ unterzeichnet wird.
 3
 Alle anderen Studierenden erhalten ein PHSZ-Diplom, welches vom Präsidenten des Hochschulrats und dem Rektor der PHSZ unterzeichnet wird.
+1
+
 § 31
 
 Vollzug
@@ -564,21 +588,29 @@ Inkrafttreten
 Dieses Reglement wird im Amtsblatt veröffentlicht und nach Inkrafttreten in
 die Gesetzsammlung aufgenommen.
 2
-Es tritt per 1. August 2013 in Kraft. 6
+Es tritt per 1. August 2013 in Kraft. 10
 1
 
 1
-GS 23-73 mit Änderungen vom 29. November 2013 (HRB Anpassung an neue Kantonsverfassung, GS 23-99).
+GS 23-73 mit Änderungen vom 29. November 2013 (HRB Anpassung an neue Kantonsverfassung, GS 23-99) und vom 22. Mai 2014 (GS 24-11).
 2
 SRSZ 631.410.
 3
-Abs. 2 in der Fassung vom 29. November 2013.
+Abs. 1 in der Fassung vom 22. Mai 2014.
 4
-Abs. 1 in der Fassung vom 29. November 2013.
+Abs. 3 in der Fassung vom 22. Mai 2014.
 5
-Inkraftgetreten am 1. August 2013 als Verordnung über die Hochschulen.
+Abs. 1 Bst. b, c in der Fassung vom und Bst. j, k neu eingefügt am 22. Mai 2014.
 6
-Abl 2013 714; Änderungen vom 29. November 2013 am 1. Januar 2014 (Abl 2014 3) in Kraft
-getreten.
+Überschrift, Abs. 1 in der Fassung vom und Abs. 2, 3 neu eingefügt am 22. Mai 2014.
+7
+Abs. 2 in der Fassung vom 29. November 2013.
+8
+Abs. 1 in der Fassung vom 29. November 2013.
+9
+Inkraftgetreten am 1. August 2013 als Verordnung über die Hochschulen.
+10
+Abl 2013 714; Änderungen vom 29. November 2013 am 1. Januar 2014 (Abl 2014 3) und
+vom 22. Mai 2014 am 1. August 2014 (Abl 2014 1315) in Kraft getreten.
 
 10
