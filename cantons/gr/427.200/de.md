@@ -1,407 +1,441 @@
 ---
 jurisdiction: "GR"
 number: "427.200"
-title: "Gesetz über die Pädagogische Hochschule"
+title: "Gesetz über Hochschulen und Forschung"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/46987/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/46995/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8830"
 format: "pdf"
 ---
 
 427.200
 
-Gesetz über die Pädagogische Hochschule (PHG)
-vom 8. Dezember 2004
-Der Grosse Rat des Kantons Graubünden 1),
-gestützt auf Art. 47 Ziff. 5 und Art. 89 Abs. 3 der Kantonsverfassung 2),
-nach Einsicht in die Botschaft der Regierung vom 21. September 2004 3),
+Gesetz über Hochschulen und Forschung (GHF)
+Vom 24. Oktober 2012 (Stand 1. August 2014)
+
+Der Grosse Rat des Kantons Graubünden1),
+gestützt auf Art. 31 Abs. 1 und Art. 89 Abs. 3 der Kantonsverfassung2),
+nach Einsicht in die Botschaft der Regierung vom 26. Juni 2012 3),
 beschliesst:
 
-I.
-
-Allgemeine Bestimmungen
-
+1. Allgemeine Bestimmungen
 Art. 1
-Dieses Gesetz regelt die Führung und Finanzierung der Pädagogischen Gegenstand
-Hochschule (Hochschule).
+Gegenstand
+1
+Dieses Gesetz regelt vorbehältlich einschlägiger bundesrechtlicher Bestimmungen
+sowie interkantonaler Vereinbarungen die Förderung der Hochschulen sowie der
+universitären und anderen Forschungsstätten durch den Kanton.
+2
+Es bildet die rechtliche Grundlage für die Finanzierung von Vorbereitungskursen
+für Ausbildungen im Tertiärbereich.
 Art. 2
+Zweck
 1
-Die Hochschule sorgt für eine qualitativ hochstehende Ausbildung von Aufgaben
-Lehrpersonen, insbesondere auch für das deutsch-, romanisch- und italienischsprachige Kantonsgebiet.
+Hochschulen und Forschungsstätten sind Einrichtungen der wissenschaftlichen
+Lehre, Forschung, Dienstleistung und Weiterbildung.
 2
-Sie erbringt praxisorientierte Ausbildungsangebote in den Bereichen
-Diplomstudien und Weiterbildung sowie Angebote in den Bereichen Forschung und Entwicklung, Ausbildung von Praktikumslehrpersonen sowie
-Dienstleistungen für Dritte.
+Sie tragen zur gesellschaftlichen und wirtschaftlichen Entwicklung des Kantons
+und seiner Regionen bei.
 3
-Die Hochschule stellt Ausbildungsangebote bereit, welche zur Unterrichtserteilung in anderen Kantonen und im Fürstentum Liechtenstein
-befähigen.
-4
-Die Regierung kann der Hochschule weitere Aufgaben übertragen.
+Der Kanton fördert den Interessen des Kantons dienende Ansiedlungen von Hochschulen und Forschungsstätten.
 Art. 3
+Lehr- und Forschungsfreiheit
 1
-Die Zulassung zu den einzelnen Ausbildungsgängen setzt eine geeignete Zulassungsvoraussetzungen
-Vorbildung voraus.
-zum Studium
-2
-Als Nachweis dienen in der Regel:
-1. Für die Ausbildung zur Lehrperson der Primarschule die gymnasiale
-Maturität;
-1) GRP 2004/2005, 908
-2) BR 110.100
-3) Seite 1115
+Lehre und Forschung sind frei.
+1)
+2)
+3)
 
-1.01.2009
+GRP 2012/2013, 255
+BR 110.100
+Seite 445
+
+* Änderungstabellen am Schluss des Erlasses
 
 1
 
 427.200
+2
 
-Gesetz über die Pädagogische Hochschule (PHG)
-2.
-
-Für jene zur Lehrperson für den Kindergarten der erfolgreiche Abschluss einer Diplom- oder Fachmittelschule.
-3
-Die Regierung erlässt Bestimmungen über die Zulassung weiterer Vorbildungen, insbesondere aus dem berufsbildenden Bereich.
-
-Studium,
-Ausbildungsabschlüsse
-
-Zusammenarbeit
-
-Vereinbarungen
-
+Die ethische Beurteilung der eingesetzten Mittel und die Verantwortung für einen
+nachhaltigen Umgang mit Umwelt und Ressourcen sind Bestandteil der wissenschaftlichen Tätigkeit.
 Art. 4
+Kooperationen
 1
-Die Studiengänge für Lehrpersonen für den Kindergarten und für die Primarschule dauern in der Regel drei Jahre. Sie vermitteln fachliche, berufspraktische, erzieherische und kulturelle Kenntnisse und Fähigkeiten und
-fördern die Entwicklung der Persönlichkeit.
-2
-Die Hochschule vermittelt in den Studiengängen nach Massgabe der
-Prüfungsreglemente schweizerisch anerkannte Ausbildungsabschlüsse.
+Hochschulen und Forschungsstätten kooperieren in ihrem Aufgabenbereich mit der
+Wirtschaft sowie mit in- und ausländischen Organisationen und Institutionen aus
+Bildung, Wissenschaft und Forschung.
 Art. 5
-Die Hochschule arbeitet in ihrem Aufgabenbereich mit anderen Ausbildungs- und Forschungseinrichtungen zusammen und kann sich einem Verbund von Hochschulen anschliessen.
+Immaterialgüterrechte
+1
+Mit Ausnahme der Urheberrechte gehören den kantonalen Hochschulen alle Rechte
+an Immaterialgütern, die von Personen in Ausübung ihrer dienstlichen Tätigkeit an
+diesen Hochschulen geschaffen wurden.
 Art. 6
-Die Regierung kann mit anderen Kantonen oder Staaten sowie mit weiteren Schulträgern öffentlichen oder privaten Rechts Vereinbarungen über
-die Zusammenarbeit bei der Ausbildung oder bezüglich Erlangung einer
-geeigneten Vorbildung für das Studium an der Hochschule abschliessen.
-
-II.
-Rechtsform, Sitz
-
-Leistungsauftrag,
-Berichterstattung
-
-Organisation,
-Betriebs- und
-Rechnungsführung
-
+Verwertung der Forschungsergebnisse
+1
+Die Hochschulen und Forschungsstätten streben die Verwertung ihrer Forschungsergebnisse an.
 2
+Sie können sich im Rahmen ihrer gesetzlichen Aufgaben und ihres Leistungsauf trags zur Verwertung von Immaterialgüterrechten an juristischen Personen des öffentlichen und privaten Rechts beteiligen.
+3
+Der Kanton unterstützt die Hochschulen und Forschungsstätten bei im Kanton domizilierten Ausgründungen und kann dazu Beiträge ausrichten.
 
-Rechtsform, Leistungserbringung und Organisation
-
+2. Hochschulen mit kantonaler Trägerschaft
 Art. 7
-Die Pädagogische Hochschule ist eine selbstständige Anstalt des kantonalen öffentlichen Rechts mit Sitz in Chur.
+Schaffung neuer Hochschulen
+1
+Der Grosse Rat beschliesst über die Schaffung neuer Hochschulen mit kantonaler
+Trägerschaft.
+2
+Die Einfügung in die schweizerische Hochschullandschaft, der Mehrwert für den
+Kanton und seine Wirtschaft sowie die Finanzierbarkeit sind nachzuweisen.
+3
+Hochschulen mit kantonaler Trägerschaft werden als selbstständige öffentlich-rechtliche Anstalten geführt.
 Art. 8
+Bestehende Hochschulen
 1
-Die Regierung bestimmt die von der Hochschule zu erbringenden
-Leistungen in einem Rahmen- und einem Jahreskontrakt.
+Die Pädagogische Hochschule Graubünden (PHGR) und die Hochschule für Technik und Wirtschaft Chur (HTW Chur) sind Hochschulen mit kantonaler Träger schaft.
+
 2
-Die Anforderungen an die Berichterstattung werden im Rahmenkontrakt
-geregelt. Diese hat mindestens jährlich zu erfolgen und insbesondere die
-wesentlichen Kennzahlen zur Leistungs-, Wirkungs- und Qualitätsbeurteilung zu umfassen.
+
+427.200
 Art. 9
+PHGR
 1
-Die Hochschule ist in ihrer Organisation selbstständig und in der
-Betriebsführung frei, soweit dies mit dem Leistungsauftrag vereinbar ist.
-
-1.01.2009
-
-Gesetz über die Pädagogische Hochschule (PHG)
-
-427.200
-
-Sie führt eine eigene Rechnung. Der Anwendungsbereich der Gesetzgebung über den Finanzhaushalt des Kantons Graubünden beschränkt sich
-auf die Grundsätze der Gesetzmässigkeit, Sparsamkeit, Wirtschaftlichkeit
-und Wirksamkeit sowie der ordnungsgemässen Rechnungslegung.
+Die PHGR sorgt für die Ausbildung von Lehrpersonen, wobei sie die Bedürfnisse
+des Kantons und der umliegenden Kantone besonders berücksichtigt. Sie bietet pädagogische Bachelorprogramme an und kann Masterprogramme durchführen.
 2
-
+Sie fördert die Weiterbildung von Lehrpersonen aller Stufen der Volksschule und
+die Ausbildung der Praktikumslehrpersonen, betreibt angewandte Forschung und
+Entwicklung im Bereich der Volksschule und bietet Dritten Dienstleistungen an.
 Art. 10
-Organe sind der Hochschulrat, die Schulleitung und die Revisionsstelle. Organe
-1. Arten und Wahl
-2
-Die Regierung wählt den Hochschulrat, bezeichnet dessen Präsidium
-und legt die strategischen Grundsätze für den Betrieb der Hochschule fest.
-Sie wählt die Revisionsstelle.
-3
-Die Amtsdauer der Mitglieder des Hochschulrats beträgt vier Jahre.
-Zweimalige Wiederwahl ist möglich.
+HTW Chur
 1
-
+Die HTW Chur bietet technische und ökonomische Bachelor- und Masterprogramme an.
+2
+Sie fördert die Weiterbildung von Kaderkräften aus Wirtschaft und Verwaltung, betreibt angewandte Forschung und Entwicklung und erbringt Dienstleistungen für
+Dritte.
 Art. 11
+Zulassung
 1
-Dem Hochschulrat gehören höchstens sieben Mitglieder an. Er ist das 2. Hochschulrat
-oberste Organ.
+Die Zulassung zu den einzelnen Ausbildungsgängen der Hochschulen richtet sich
+nach den Vorschriften des Bundes und interkantonaler Vereinbarungen.
 2
-Der Hochschulrat ist insbesondere zuständig für:
-1. Festlegung der Schwerpunkte in der Aus- und Weiterbildung, in Forschung und Entwicklung sowie im Dienstleistungsangebot; Verabschiedung von Leitbild und Lehrplänen;
-2. Antragsstellung an die Regierung zum Erlass von Bestimmungen
-betreffend die Zulassungsvoraussetzungen, die Studien- und Promotionsordnung sowie betreffend die Festlegung der Studiengelder der
-Studierenden;
-3. Wahl und Entlassung des Rektors oder der Rektorin, der übrigen
-Schulleitungsmitglieder und der hauptamtlich Lehrenden; Verleihung
-des Professortitels;
-4. Verabschiedung des Budgets, des Rahmen- und Jahreskontraktes, des
-Jahresberichts und der Jahresrechnung zuhanden der Regierung;
-5. Erlass von ergänzenden Bestimmungen über Organisation und Betrieb, über die Mitwirkung der Angehörigen, über weitere Gebühren
-und über die Abgeltung für die Inanspruchnahme von Räumlichkeiten, Einrichtungen und Material;
-6. Aufsicht über die Geschäftsführung, das Controlling und die Qualitätssicherung.
+Die Regierung kann auf Antrag des Hochschulrates für einzelne Hochschulen oder
+Studiengänge Zulassungsbeschränkungen erlassen.
 3
-Der Hochschulrat kann für besondere Aufgaben Ausschüsse einsetzen
-oder Fachleute beiziehen.
+Bei Zulassungsbeschränkungen entscheidet die Eignung der Studienanwärterinnen
+und -anwärter. Die Eignung wird vor Aufnahme des Studiums durch ein vom Hochschulrat festgelegtes Eignungsverfahren und nach Studienbeginn durch Vorprüfungen abgeklärt.
 Art. 12
-Der Schulleitung gehören der Rektor oder die Rektorin und die Abtei- 3. Schulleitung
-lungsleitenden an. Die Schulleitung ist für die operative und pädagogische
-Führung der Hochschule verantwortlich. Der Rektor oder die Rektorin
-vertritt die Hochschule gegen aussen.
-
-1.01.2009
-
+Organe der Hochschulen und Wahl
+1
+Jede Hochschule verfügt über eigene Organe. Diese sind der maximal sieben Mitglieder umfassende Hochschulrat, die Hochschulleitung und die Revisionsstelle.
+2
+Die Regierung wählt den Hochschulrat und dessen Präsidium. Sie berücksichtigt
+dabei die Interessen der Wirtschaft und der Bildungsinstitutionen.
+3
+Die Regierung wählt die Revisionsstelle.
+Art. 13
+Hochschulrat
+1
+Der Hochschulrat als schulinternes strategisches Organ ist insbesondere zuständig
+für:
+a)
+die Planung und Überwachung der Zielerreichung im Zusammenhang mit
+dem von der Regierung erteilten Leistungsauftrag;
+b)
+die Verabschiedung des Budgets zuhanden der Regierung und die Aufsicht
+über den Finanzhaushalt;
+c)
+die Festlegung der Führungsorganisation sowie der Vorgaben für das Reporting und das Qualitätsmanagement in Form eines Reglements;
 3
 
 427.200
+d)
 
-Gesetz über die Pädagogische Hochschule (PHG)
-
-4. Revisionsstelle
-
-Art. 13
-Die Revisionsstelle überprüft die Rechnungsführung und erstattet der
-Regierung und dem Hochschulrat Bericht.
-
-Angehörige der
-Hochschule
-1. Personal
-a) Anstellung 1)
-
+die Wahl und Abwahl der Rektorin oder des Rektors, der Mitglieder der Hochschulleitung und der hauptamtlich Dozierenden;
+e)
+die Vergabe und den Entzug des Professorentitels;
+f)
+die Regelung von Verfahrensabläufen des Hochschulbetriebs und die Festlegung der Studiengebühren im Rahmen des schweizerischen Mittels;
+g)
+den Entscheid über Ausgründungen.
+2
+Der Hochschulrat kann für besondere Aufgaben Ausschüsse einsetzen oder Fachleute beiziehen.
 Art. 14
+Hochschulleitung
 1
-Die Anstellungsverhältnisse richten sich nach der Verordnung über das
-Arbeitsverhältnis der Mitarbeitenden 2) des Kantons Graubünden.
+Der Hochschulleitung gehören neben der Rektorin oder dem Rektor mindestens die
+für die Lehre und für die Forschung Verantwortlichen an.
 2
-Deren Bestimmungen gelten für die Hochschule in gleicher Weise wie
-für das Bildungszentrum für Gesundheit und Soziales.
-
-b) Entzug der
-Unterrichtsberechtigung
-
-2. Studierende
-
-Art. 14a 3)
-1
-Das Departement kann die Unterrichtsberechtigung entziehen und den
-Entzug im Lehrdiplom vermerken, wenn die Eignung für die Lehrtätigkeit
-fehlt. Bei wesentlicher Änderung der Verhältnisse kann das Departement
-den Entzug widerrufen und der betroffenen Person ein Lehrdiplom ohne
-Vermerk ausstellen.
-2
-Das Departement kann den Entzug und die Wiedereinräumung der
-Unterrichtsberechtigung den innerkantonalen schulischen Anstellungsbehörden bekannt geben und meldet diese der mit der Führung einer gesamtschweizerischen Liste über Lehrpersonen ohne Unterrichtsberechtigung
-betrauten Stelle.
-3
-… 4)
+Die Hochschulen werden operativ durch die Rektorin oder den Rektor geführt. Sie
+oder er hat den Vorsitz der Hochschulleitung, besitzt Weisungsrecht gegenüber den
+Mitgliedern der Hochschulleitung und vertritt die Hochschule gegen aussen.
 Art. 15
+Angehörige der Hochschule
 1
-Studierende haben für die Aufnahme in einen Ausbildungsgang die
-Zulassungsvoraussetzungen zu erfüllen.
+Hochschulangehörige sind:
+a)
+Hochschulleitung;
+b)
+Dozierende;
+c)
+Assistierende, wissenschaftliche Mitarbeitende und Doktorierende;
+d)
+Studierende und Hörende;
+e)
+administrative und technische Mitarbeitende.
+Art. 16
+Anstellung Angehörige der Hochschulen
+1
+Die Anstellungsverhältnisse richten sich nach dem Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden.
+
+3. Hochschulen ohne kantonale Trägerschaft
+Art. 17
+Betriebsbewilligung
+1
+Die Errichtung und die Führung von Institutionen des Hochschulbereichs ohne
+kantonale Trägerschaft bedürfen einer Betriebsbewilligung durch die Regierung,
+falls akademische Grade verliehen werden.
 2
-Die Schulleitung kann Studierende aus der Hochschule ausschliessen:
-1. Bei Nichteignung zum Lehrberuf;
-2. Als schwerste Disziplinarmassnahme.
-
-1) Fassung gemäss Art. 1 des Gesetzes über die Anpassung von Erlassen an die In-
-
-terkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen
-vom 25. April 2006; AGS 2006, KA 2006_1797; am 1. Januar 2007 in Kraft getreten.
-2) Nunmehr Personalgesetz, BR 170.400, und Anschlussgesetzgebung
-3) Fassung gemäss Art. 1 des Gesetzes über die Anpassung von Erlassen an die Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen
-vom 25. April 2006; AGS 2006, KA 2006_1797; am 1. Januar 2007 in Kraft getreten.
-4) Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
-(VRG), AGS 2006, KA 3315, am 1. Januar 2007 in Kraft getreten.
-
+Die Betriebsbewilligung kann erteilt werden, wenn die Institution auf eigene
+Kosten nachweist, dass:
+a)
+Gewähr für die Erfüllung der Aufgaben auf Dauer gegeben ist;
+b)
+das Bedürfnis für die Führung einer derartigen Institution auf Hochschulstufe
+besteht;
+c)
+die vermittelte Ausbildung den gesetzlichen Anforderungen an eine schweizerische Hochschulausbildung entspricht.
 4
 
-1.01.2009
-
-Gesetz über die Pädagogische Hochschule (PHG)
-
-III.
-
 427.200
-
-Finanzen
-
-Art. 16
-Die zur Erfüllung der Aufgaben erforderlichen finanziellen Mittel werden Finanzierung
-insbesondere aufgebracht durch:
-1. Studiengelder, Kursgebühren und Entgelte für Dienstleistungen;
-2. Beiträge des Kantons, anderer Kantone und des Bundes;
-3. Beiträge und Zuwendungen Dritter;
-4. Aufnahme von Darlehen und Krediten.
-Art. 17
-1
-Der Kanton leistet der Hochschule einen Beitrag an das Betriebsdefizit. Kantonsbeitrag,
-Er kann den Beitrag im Rahmen eines Globalbudgets oder in Form von Rückstellungen
-und Rücklagen
-leistungsbezogenen Pauschalen ausrichten.
-2
-Die Regierung regelt die Einzelheiten zur Budgetierung und Rechnungslegung, zu den anrechenbaren Aufwändungen und Erträgen, zu den Rahmen- und Jahreskontrakten, zur Berichterstattung, zur Bildung und Verwendung von Rücklagen und Rückstellungen sowie über die Ausrichtung
-von Vorschusszahlungen.
+4. Universitäre und andere Forschungsstätten
 Art. 18
+Erteilung Leistungsauftrag
 1
-Das Budget, die Rahmen- und Jahreskontrakte sowie der Jahresbericht Aufsicht
-und die Jahresrechnung sind der Regierung zur Genehmigung zu unterbreiten.
-2
-Der Jahresbericht und die Jahresrechnung sind dem Grossen Rat zur
-Kenntnis zu bringen.
+Die Regierung kann für universitäre und andere Forschungsstätten einen Leistungsauftrag mit Globalbeitrag erteilen, sofern folgende Voraussetzungen kumulativ erfüllt sind:
+a)
+es besteht ein ausreichendes kantonales Interesse;
+b)
+die wissenschaftliche Qualität ist nachgewiesen;
+c)
+die Trägerschaft weist eine stabile Finanzierung nach.
+
+5. Organisation
 Art. 19
-Die Haftung der Hochschule richtet sich nach der kantonalen Verantwort- Haftung
-lichkeitsgesetzgebung.
 
-IV.
-
-Rechtspflege
-
-Art. 20 1)
+Leistungsauftrag
+1. Grundsatz
 1
-Entscheide der Schulleitung können an den Hochschulrat und dessen Rechtsweg
-Entscheide an das Departement weitergezogen werden.
+Die in der Regel vierjährigen Leistungsaufträge bestimmen in Absprache mit den
+zuständigen strategischen Organen die Bedingungen, unter denen Globalbeiträge
+ausgerichtet werden.
 2
-Die Rechtsmittelfrist beträgt:
-a) zehn Tage bei Entscheiden betreffend Nichtzulassung zum Studium
-sowie betreffend Nichtbestehen der Abschlussprüfung;
-1) Einfügung
-
-gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
-(VRG), AGS 2006, KA 3315, am 1. Januar 2007 in Kraft getreten.
-
-1.01.2009
+Die in den Leistungsaufträgen vereinbarten Globalbeiträge werden vorbehältlich
+der jährlichen Budgetgenehmigung durch den Grossen Rat von der Regierung ausgerichtet.
+3
+Die Anwendung der Gesetzgebung über den Finanzhaushalt des Kantons beschränkt sich auf die Grundsätze der Gesetzmässigkeit, Sparsamkeit, Wirtschaftlichkeit und Wirksamkeit sowie auf die ordnungsgemässe Rechnungslegung.
+Art. 20
+2. Erteilung
+1
+Die Regierung erteilt den Hochschulen mit kantonaler Trägerschaft einen Leistungsauftrag mit Globalbeitrag.
+2
+Liegt für eine Institution des Hochschulbereichs ohne kantonale Trägerschaft eine
+Betriebsbewilligung vor und besteht ein ausreichendes kantonales Interesse, kann
+die Regierung einen Leistungsauftrag mit Globalbeitrag erteilen.
+Art. 21
+Zuständigkeit der Regierung
+1
+Die Regierung ist zuständig für:
+a)
+die Festlegung der kantonalen Hochschul- und Forschungsstrategie;
+b)
+die Genehmigung der Leistungsaufträge;
+c)
+die Freigabe der jährlichen Globalbeiträge gestützt auf den vom Grossen Rat
+genehmigten Budgetkredit;
+d)
+die Festlegung der Kriterien zur Überprüfung der Zielerreichung von Leis tungsaufträgen sowie Vorgaben für Budgetierung und Rechnungslegung;
 
 5
 
 427.200
+e)
 
-Gesetz über die Pädagogische Hochschule (PHG)
-b) 30 Tage in den übrigen Fällen.
-3
-… 1)
-
-Titel
-
-Art. 21
-1
-Ein Titel, welcher auf unrechtmässige Weise erworben wurde, wird
-durch die Instanz entzogen, die ihn verliehen hat.
-2
-Die Strafverfolgung wegen unbefugter Führung eines geschützten Titels
-bleibt vorbehalten.
-
-V.
-Vollzug
-
-Vorkehren für
-Verselbstständigung
-
-Vermögenszuordnung
-
-Weiterführung
-und Anpassung
-von Rechtsverhältnissen
-
-Schlussbestimmungen
+den Erlass von Bestimmungen für Hochschulen mit kantonaler Trägerschaft,
+welche Mitwirkung, Finanz- und Rechnungswesen, Immobilienmanagement
+sowie die Absicherung des Liegenschafteneigentums regeln.
 
 Art. 22
+Berichterstattung an den Grossen Rat
 1
-Die Regierung erlässt die erforderlichen Ausführungsbestimmungen 2).
-2
-Das Departement kann Massnahmen unterstützen, welche der Zusammenarbeit und Koordination unter den einzelnen Institutionen im Hochschulbereich und im Bereich der Höheren Berufsbildung dienen.
+Der Jahresbericht und die Jahresrechnung der kantonalen Hochschulen sind dem
+Grossen Rat zur Kenntnis zu bringen.
+
+6. Finanzierung
 Art. 23
-Die Regierung trifft auf den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes sämtliche erforderlichen Vorkehren für die Verselbstständigung der
-Pädagogischen Hochschule. Sie ist befugt, sämtliche damit im Zusammenhang stehenden Rechtshandlungen vorzunehmen.
+Beitragszahlungen
+1
+Die auf der Grundlage von Leistungsaufträgen auszurichtenden Globalbeiträge
+werden im Rahmen des Budgets festgelegt.
+2
+An die Grundfinanzierung von Forschungseinrichtungen von nationaler Bedeutung
+gemäss Bundesgesetzgebung leistet der Kanton einen Beitrag, der maximal 80 Prozent des Beitrages des Bundes beträgt.
+3
+Der Kanton kann an weitere Forschungsstätten Beiträge von maximal 50 Prozent
+der anrechenbaren Kosten ausrichten. Die Regierung bestimmt die anrechenbaren
+Kosten unter Anwendung der entsprechenden bundesrechtlichen Bestimmungen.
 Art. 24
+Investitionsbeiträge
 1
-Grundstücke, die zum Zeitpunkt des In-Kraft-Tretens dieses Gesetzes
-dem Betrieb der Hochschule dienen, bleiben im Eigentum des Kantons
-und werden der Anstalt mit schuldrechtlichem Vertrag zur Verfügung gestellt.
+Der Kanton kann im Rahmen der Finanzkompetenzen gemäss Kantonsverfassung
+Beiträge an die anrechenbaren Kosten für Neubauten, Erweiterungs- oder Umbau ten, Sanierungen sowie die damit verbundenen Einrichtungen und Forschungsinfrastrukturen gewähren.
 2
-Das der Pädagogischen Fachhochschule dienende Mobiliar und die Warenvorräte gehen unentgeltlich an die Anstalt über.
+Die Regierung bestimmt die anrechenbaren Kosten.
+3
+Die Hochschulen und Forschungsstätten beteiligen sich im Rahmen ihrer Möglichkeiten angemessen an den Investitionen.
+4
+Baubeiträge oder Beiträge an den Kauf von Liegenschaften können auch als Pau schale ausgerichtet werden.
 Art. 25
-Die Hochschule übernimmt die Vertragsverhältnisse, welche die Pädagogische Fachhochschule betreffen.
-2
-Sie führt als Arbeitgeberin die Arbeitsverhältnisse weiter, welche die Pädagogische Fachhochschule betreffen. Die Anstellungsverhältnisse sind
-innert eines Jahres seit In-Kraft-Treten dieses Gesetzes neu zu begründen.
+Auszeichnung und Förderbeiträge
 1
-
-1) Aufgehoben
-
-gemäss Art. 19bis Ziff. 2 Mittelschulgesetz, BR 425.000, am
-1. September 2008 in Kraft getreten.
-2) BR 427.205
+Die Regierung kann besondere wissenschaftliche Leistungen auszeichnen und Förderbeiträge an vorzügliche bündnerische Wissenschafterinnen oder Wissenschafter
+sowie Doktorierende ausrichten. Dabei berücksichtigt sie auch sprachliche und kul turelle Anliegen.
 
 6
 
-1.01.2009
+427.200
+Art. 26
+Beiträge für Zusammenarbeit
+1
+Das Departement kann Massnahmen unterstützen, welche die Zusammenarbeit und
+die Koordination unter den einzelnen Hochschulen und Forschungsstätten mit der
+höheren Berufsbildung und der Sekundarstufe II fördern.
+Art. 27
+Beiträge an Vorbereitungskurse
+1
+Der Kanton kann Beiträge an Vorbereitungskurse für Ausbildungen im Tertiärbereich ausrichten. Die Regierung bestimmt die Beiträge im Rahmen von Leistungsaufträgen.
+2
+Der Kanton trägt jene Kosten, welche sich nach Abzug allfälliger Gemeindebeiträge aus verwaltungsrechtlichen Vereinbarungen ergeben.
+Art. 28
+Ertragsquellen
+1
+Die Hochschulen und Forschungsstätten mit einem Leistungsauftrag verfügen insbesondere über folgende Ertragsquellen:
+a)
+Studien- und Kursgebühren;
+b)
+Beitrag des Kantons;
+c)
+Beiträge anderer Institutionen der öffentlichen Hand und des Bundes;
+d)
+Beiträge und Zuwendungen Dritter;
+e)
+Erträge aus Dienstleistungs- und Weiterbildungsangeboten.
+Art. 29
+Budgetierung
+1
+Jede Hochschule und Forschungsstätte mit Leistungsauftrag erstellt jährlich ein
+Budget, welches den kantonalen Globalbeitrag enthält und den Bezug zum Leistungsauftrag herstellt.
+Art. 30
+Kürzung Globalbeitrag
+1
+Werden die Ziele des Leistungsauftrages nicht oder nicht vollständig erreicht, kann
+die Regierung den gesamten Globalbeitrag oder einen Teil davon zurückhalten oder
+zurückfordern.
 
-Gesetz über die Pädagogische Hochschule (PHG)
+7. Rechtspflege
+Art. 31
+Rechtsweg
+1
+Nach Ausschöpfung des schulinternen Rechtsmittelverfahrens können folgende
+Entscheide der Hochschulen mit kantonaler Trägerschaft innert zehn Tagen mit Beschwerde beim Verwaltungsgericht angefochten werden:
+a)
+Entscheide betreffend Nichtzulassung zum Studium;
+b)
+Entscheide betreffend Ausscheiden während des Studiums;
+c)
+Entscheide betreffend Nichtbestehen des Studiums.
+7
+
+427.200
+8. Schlussbestimmungen
+Art. 32
+Aufhebung bisherigen Rechts
+1
+Mit dem Inkrafttreten dieses Gesetzes werden folgende Erlasse aufgehoben:
+a)
+Gesetz über die Pädagogische Hochschule vom 8. Dezember 2004 (BR
+427.200);
+b)
+Gesetz über die Hochschule für Technik und Wirtschaft vom 8. Dezember
+2004 (BR 427.500).
+2
+Verweisen geltende Erlasse auf Bestimmungen, die durch dieses Gesetz ersetzt
+werden, finden die entsprechenden Bestimmungen dieses Gesetzes Anwendung.
+Art. 33
+
+Änderung bisherigen Rechts1)
+
+Art. 34
+Übergangsrecht
+1
+Bei Inkrafttreten dieses Gesetzes hängige Verfahren werden nach bisherigem Recht
+zu Ende geführt.
+Art. 35
+Referendum und Inkrafttreten
+1
+Dieses Gesetz untersteht dem fakultativen Referendum 2).
+2
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes 3).
+
+1)
+2)
+3)
+
+8
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Die Referendumsfrist ist am 30. Januar 2013 unbenutzt abgelaufen.
+Mit RB vom 8. Juli 2014 auf den 1. August 2014 in Kraft gesetzt.
 
 427.200
 
-3
-Auf die vor In-Kraft-Treten dieses Gesetzes erlassenen Verfügungen sowie auf hängige Verfahren und Rechtsmittel gelangt das bisherige Recht
-sinngemäss zur Anwendung.
+Änderungstabelle - Nach Beschluss
+Beschluss
+24.10.2012
 
-Art. 26
+Inkrafttreten
+01.08.2014
+
+Element
+Erlass
+
 Änderung
-Die nachfolgenden Gesetze werden wie folgt geändert:
-bisherigen Rechts
-1. Gesetz über die Kindergärten im Kanton Graubünden (Kindergartengesetz) vom 17. Mai 1992 1)
-Art. 11 Marginalie sowie Absätze 1 und 2
-1
-Als Lehrperson kann angestellt werden, wer im Besitz eines Bünd- Anstellungsner Diploms, eines schweizerisch anerkannten Ausbildungsabschlus- voraussetzungen
-ses oder einer vom Amt erteilten Lehrbewilligung ist.
-2
-Aufgehoben
-2.
+Erstfassung
 
-Gesetz für die Volksschulen des Kantons Graubünden (Schulgesetz)
-vom 26. November 2000 2) (BR 421.000)
-Art. 32 Marginalie sowie Absätze 1 und 2
-Als Lehrperson für die Primarschule kann angestellt werden, wer Anstellungsdas Bündner Lehrpatent, einen schweizerisch anerkannten Ausbil- voraussetzungen
-dungsabschluss oder eine vom Amt erteilte Lehrbewilligung besitzt.
-2
-Als Lehrperson für Kleinklassen, die Realschule, die Sekundarschule und als Fachlehrperson kann angestellt werden, wer einen
-schweizerisch oder von der Regierung anerkannten Ausbildungsabschluss oder eine vom Amt erteilte Lehrbewilligung besitzt.
-1
+AGS Fundstelle
+-
 
-Art. 27
-Das Gesetz über die Pädagogische Fachhochschule vom 27. September Aufhebung
-bisherigen Rechts
-1998 3) wird aufgehoben.
-Art. 28
-Referendum und
-Dieses Gesetz untersteht dem fakultativen Referendum.
-In-Kraft-Treten
-2
-Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 4) dieses
-Gesetzes.
-1
+9
 
-1) BR 420.500
-2) BR 421.000
-3) AGS 2000, 4627, AGS 2004, KA 1567 und AGS 2005, KA 2724
-4) Die Referendumsfrist am 23. März 2005 unbenutzt abgelaufen. Mit RB vom 1.
+427.200
 
-November 2005 mit Ausnahme von Artikel 23 auf den 1. Januar 2006 in Kraft
-gesetzt. Artikel 23 tritt am 1. November 2005 in Kraft.
-1.01.2009
+Änderungstabelle - Nach Artikel
+Element
+Erlass
 
-7
+10
+
+Beschluss
+24.10.2012
+
+Inkrafttreten
+01.08.2014
+
+Änderung
+Erstfassung
+
+AGS Fundstelle
+-
