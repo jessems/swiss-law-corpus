@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.321"
 title: "Verordnung über die Ressourcierung der Volksschule"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/6227/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/6231/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1644"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Ressourcierung der Volksschule
 (Ressourcenverordnung)
-Vom 27. Juni 2012 (Stand 1. August 2013)
+Vom 27. Juni 2012 (Stand 1. August 2014)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 14 Abs. 1 und 2, 14a Abs. 3, 15 Abs. 6 sowie 91 Abs. 1 des
@@ -37,10 +37,10 @@ In die Zuteilung der Lektionen eingeschlossen ist je eine Lektion pro Abteilung 
 die Erfüllung der Aufgaben als Klassenlehrperson.
 § 2
 Kindergarten
+1
 Als Höchstschülerzahl für eine Abteilung gelten 25 Schülerinnen und Schüler.
 2
 Als Mindestschülerzahl für eine Abteilung gelten 7 Schülerinnen und Schüler.
-1
 
 1)
 
@@ -57,8 +57,7 @@ Primarschule
 1
 Als Höchstschülerzahlen gelten
 a)
-für einklassige bis vierklassige Abteilungen
-25 Schülerinnen und Schüler,
+für einklassige bis vierklassige Abteilungen 25 Schülerinnen und Schüler,
 b)
 für fünfklassige und sechsklassige Abteilungen 22 Schülerinnen und Schüler.
 2
@@ -69,109 +68,104 @@ Oberstufe
 Als Höchstschülerzahlen gelten für Abteilungen
 a)
 an der Bezirksschule
+25 Schülerinnen und Schüler,
 b)
 an der Sekundarschule
+25 Schülerinnen und Schüler,
 c)
 an der Realschule
+22 Schülerinnen und Schüler,
 d)
 im Berufswahljahr
+20 Schülerinnen und Schüler.
 2
 Als Mindestschülerzahlen gelten für Abteilungen
 a)
 an der Bezirksschule
+18 Schülerinnen und Schüler,
 b)
 an der Sekundarschule
+13 Schülerinnen und Schüler,
 c)
 an der Realschule
+11 Schülerinnen und Schüler,
 d)
 im Berufswahljahr
-
-25 Schülerinnen und Schüler,
-25 Schülerinnen und Schüler,
-22 Schülerinnen und Schüler,
-20 Schülerinnen und Schüler.
-18 Schülerinnen und Schüler,
-13 Schülerinnen und Schüler,
-11 Schülerinnen und Schüler,
 12 Schülerinnen und Schüler.
-
 § 5
 Fachunterricht, Grundsatz
+1
 Als Höchstschülerzahlen gelten für eine Lerngruppe
-a)
-in den Fächern Textiles Werken Primarschule
-und Oberstufe, Werken Oberstufe,
-Hauswirtschaft, Naturkundliches Praktikum,
-Geometrisches Zeichnen, Musikgrundschule
+a) * in den Fächern Textiles Werken ab 3. Klasse Primarschule, Werken ab 6. Klasse Primarschule, Hauswirtschaft, Realienpraktikum, Geometrisches Zeichnen,
+Musikgrundschule
 14 Schülerinnen und Schüler,
 b)
-im Fach Deutsch für Fremdsprachige
-6 Schülerinnen und Schüler,
+im Fach Deutsch für Fremdsprachige6 Schülerinnen und
+Schüler,
 c)
-im Instrumentalunterricht
-3 Schülerinnen und Schüler.
+im Instrumentalunterricht 3 Schülerinnen und Schüler.
 2
 Als Mindestschülerzahlen gelten für eine Lerngruppe
 a)
-in den Wahlpflichtfächern und Wahlfächern im
-Allgemeinen
+in den Wahlpflichtfächern und Wahlfächern im Allgemeinen
 8 Schülerinnen und Schüler,
 b)
-in den Wahlpflichtfächern und Wahlfächern,
-die für die Schullaufbahn unabdingbar sind
-6 Schülerinnen und Schüler,
+in den Wahlpflichtfächern und Wahlfächern, die für die
+Schullaufbahn unabdingbar sind
+6 Schülerinnen und
+Schüler,
 c)
 im Ensembleunterricht
 6 Schülerinnen und Schüler.
-1
-
 § 6
 Fachunterricht, Spezialfälle
+1
 Bei mehrklassigen Lerngruppen im Fremdsprachenunterricht wird die Lektionenzahl um eine Lektion pro darin vertretene zusätzliche Jahrgangsklasse erhöht. Für
 die Bemessung der Lektionenzahl gilt folgende Basis:
-a)
-die unterste Jahrgangsklasse für Fremdsprachen an der Primarschule,
-b)
-diejenige Jahrgangsklasse mit den meisten Schülerinnen und Schülern im
-Fach Latein.
-
-1
 
 2
 
 421.321
-2
+a)
+b)
 
+die unterste Jahrgangsklasse für Fremdsprachen an der Primarschule,
+diejenige Jahrgangsklasse mit den meisten Schülerinnen und Schülern im
+Fach Latein.
+2
 Bei Lerngruppen im Fremdsprachenunterricht mit weniger als sechs Schülerinnen
 und Schülern wird die Lektionenzahl um eine Lektion reduziert.
 3
-Das BKS kann im übrigen Fachunterricht bei Vorliegen besonderer Umstände
-kleinere Lerngruppen bewilligen und die Anzahl der Lektionen angemessen reduzieren.
+Das BKS kann im übrigen Fachunterricht bei Vorliegen besonderer Umstände kleinere Lerngruppen bewilligen und die Anzahl der Lektionen angemessen reduzieren.
 4
 Bei weniger als drei Schülerinnen und Schülern im Instrumentalunterricht wird die
 Lektion gedrittelt.
 § 7
 Einschulungsklasse und Kleinklassen
+1
 Als Höchstschülerzahlen gelten für Abteilungen
 a)
-an der Einschulungsklasse
+an der Einschulungsklasse 15 Schülerinnen und Schüler,
 b)
 an Kleinklassen, inklusive Werkjahr
+12 Schülerinnen
+und Schüler.
 2
 Als Mindestschülerzahlen gelten für Abteilungen
 a)
-an der Einschulungsklasse
+an der Einschulungsklasse 8 Schülerinnen und Schüler,
 b)
-an Kleinklassen, inklusive Werkjahr
+an Kleinklassen, inklusive Werkjahr 8 Schülerinnen und
+Schüler.
+§ 7a * Spezialklasse
 1
-
-15 Schülerinnen und Schüler,
-12 Schülerinnen und Schüler.
-8 Schülerinnen und Schüler,
-8 Schülerinnen und Schüler.
-
+Als Höchstschülerzahl für eine Abteilung der Spezialklasse gelten acht Schülerinnen und Schüler.
+2
+Je eine Person mit heilpädagogischer und eine Person mit sozialpädagogischer
+Ausbildung führen gemeinsam eine Abteilung. Zur Erfüllung des Berufsauftrags stehen maximal 200 Stellenprozente zur Verfügung.
 § 8
 Überschreiten der Höchstschülerzahlen
+1
 Die Höchstschülerzahl einer Abteilung des Kindergartens, der Primarschule und
 der Oberstufe kann aus wichtigen Gründen, namentlich bei im Verlauf eines Schuljahrs Eintretenden, um höchstens drei Schülerinnen und Schüler überschritten werden.
 2
@@ -179,13 +173,15 @@ Die Höchstschülerzahl einer Abteilung der Einschulungsklasse, der Kleinklasse
 (ohne Werkjahr) und einer Lerngruppe im Fachunterricht kann aus wichtigen Gründen, namentlich bei im Verlauf eines Schuljahrs Eintretenden, um höchstens zwei
 Schülerinnen und Schüler überschritten werden.
 3
-Die Höchstschülerzahl einer Abteilung Werkjahr kann aus wichtigen Gründen,
-namentlich bei im Verlauf eines Schuljahrs Eintretenden, um höchstens fünf Schülerinnen und Schüler überschritten werden.
+Die Höchstschülerzahl einer Abteilung Werkjahr kann aus wichtigen Gründen, namentlich bei im Verlauf eines Schuljahrs Eintretenden, um höchstens fünf Schülerinnen und Schüler überschritten werden.
+
+3
+
+421.321
 4
+
 Die Höchstschülerzahl einer Abteilung kann überschritten werden, wenn im Einverständnis der beteiligten Lehrpersonen Abteilungen in einzelnen Fächern oder in
 einzelnen Lektionen zusammengelegt werden.
-1
-
 § 9
 Unterschreiten der Mindestschülerzahlen
 1
@@ -195,18 +191,18 @@ Lerngruppe im Fachunterricht kann aus wichtigen Gründen, namentlich bei im Verl
 unterschritten werden.
 2
 Das BKS kann in diesen Fällen die Lektionenzahl angemessen reduzieren.
-
-3
-
-421.321
 § 10
 Schulleitungen
 1
-Die Zuteilung der Ressourcen für die Schulleitungen durch das BKS an die Gemeinden beziehungsweise an die Gemeindeverbände basiert auf der im Anhang 5
+Die Zuteilung der Ressourcen für die Schulleitungen durch das BKS an die
+Gemeinden beziehungsweise an die Gemeindeverbände basiert auf der im Anhang 5
 dieser Verordnung aufgeführten Pensentabelle für die Schulleitung.
+1bis
+Gemeinden, die Spezialklassen führen, erhalten zusätzliche zehn Stellenprozente
+für ihre Schulleitung. *
 2
-Stichtag für die Berechnung ist der 15. September. Die zugeteilten Ressourcen
-gelten alsdann für die Dauer von drei Jahren, soweit die bestehende Schulorganisation in diesem Zeitraum keine substanziellen Veränderungen erfährt.
+Stichtag für die Berechnung ist der 15. September. Die zugeteilten Ressourcen gel ten alsdann für die Dauer von drei Jahren, soweit die bestehende Schulorganisation
+in diesem Zeitraum keine substanziellen Veränderungen erfährt.
 3
 Das BKS koordiniert die Einreihung der Löhne der Schulleitungen, wenn sich im
 Vergleich zu anderen Schulen mit ähnlichen Strukturen und Schulleitungsmodellen
@@ -216,7 +212,7 @@ wesentliche Differenzen ergeben.
 § 11
 Zuteilung
 1
-Das BKS teilt die vom Grossen Rat beschlossenen finanziellen Mittel für Zusatzlektionen den Gemeinden und Gemeindeverbänden für deren Schulen (ohne Bezirksschule) nach Massgabe folgender Faktoren zu:
+Das BKS teilt die vom Grossen Rat beschlossenen finanziellen Mittel für Zusatz lektionen den Gemeinden und Gemeindeverbänden für deren Schulen (ohne Bezirksschule) nach Massgabe folgender Faktoren zu:
 a)
 Anteil der Schülerinnen und Schüler ohne schweizerisches, deutsches, liechtensteinisches oder österreichisches Bürgerrecht mit Wohnsitz in der Gemeinde, gemessen am Gesamtbestand der Schülerinnen und Schüler mit Wohnsitz
 am gleichen Ort (Ausländerquote),
@@ -224,43 +220,43 @@ b)
 Anteil der Sozialhilfe beziehenden Kinder im Alter zwischen fünf und vierzehn Jahren mit Wohnsitz in der Gemeinde, gemessen am Gesamtbestand der
 Bevölkerung der entsprechenden Altersklasse mit Wohnsitz am gleichen Ort
 (Sozialhilfequote),
-c)
-Anteil der Einkommensschwachen, das heisst, Anteil der Steuerpflichtigen der
-Gemeinde mit Unterstützungsabzug, die in der unteren Hälfte der kantonalen
-Einkommensverteilung (satzbestimmendes Einkommen) liegen, gemessen am
-Gesamtbestand der Bevölkerung mit Unterstützungsabszug mit Wohnsitz am
-gleichen Ort (Quote Einkommensschwache).
+
+4
+
+421.321
+c) * Anteil der Einkommensschwachen, das heisst, Anteil der Steuerpflichtigen der
+Gemeinde mit Kinder- oder Unterstützungsabzug, die in der unteren Hälfte
+der kantonalen Einkommensverteilung (satzbestimmendes Einkommen) liegen, gemessen am Gesamtbestand der Bevölkerung mit Kinder- oder Unterstützungsabzug mit Wohnsitz am gleichen Ort (Quote Einkommensschwache).
 2
-Bei Schulen in Gemeinden mit sozial unterschiedlichen Quartierstrukturen, die
-aufgrund der gemeindeweiten Faktoren gemäss Absatz 1 unterhalb der Anspruchsberechtigung liegen, wird auf Basis der drei Faktoren ein allfälliger Anspruch pro
+Bei Schulen in Gemeinden mit sozial unterschiedlichen Quartierstrukturen, die aufgrund der gemeindeweiten Faktoren gemäss Absatz 1 unterhalb der Anspruchsberechtigung liegen, wird auf Basis der drei Faktoren ein allfälliger Anspruch pro
 Quartierschule berechnet.
+3
+In ausserordentlich sozial belasteten Klassensituationen, die Gemeinden oder
+Gemeindeverbände ohne Anspruch auf Zusatzlektionen gemäss Absatz 1 betreffen,
+kann das BKS auch diesen Zusatzlektionen für das laufende Schulhalbjahr oder
+Schuljahr zuteilen. Ausnahmsweise ist eine einmalige Verlängerung bis maximal ein
+weiteres Schuljahr möglich. *
 § 12
 Verwendung
+1
 Mindestens die Hälfte der zugesprochenen Zusatzlektionen haben die Schulen für
 den Unterricht nach Stundentafel zu verwenden. Maximal die Hälfte des Gegenwerts
 der zugesprochenen Zusatzlektionen darf anderweitig eingesetzt werden, soweit die
 Verwendung dieser Mittel dem Ausgleich ungleicher Voraussetzungen gemäss § 11
 Abs. 1 lit. a–c dient.
-1
-
-4
-
-421.321
 2
-
 Das BKS kann die Zuteilung der Zusatzlektionen an weitere Bedingungen und
 Auflagen knüpfen.
 § 13
 Wirkungsüberprüfung
-Das BKS sorgt für eine periodische Wirkungsüberprüfung der Zusatzlektionen.
-
 1
+Das BKS sorgt für eine periodische Wirkungsüberprüfung der Zusatzlektionen.
 
 3. Assistenzen in sehr schwierigen Klassensituationen
 § 14
 Zuteilung
 1
-Das BKS kann bei sehr schwierigen Klassensituationen an Real- und Sekundarschulen auf Gesuch der Schulpflege eine Assistenzperson oder eine zusätzliche
+Das BKS kann bei sehr schwierigen Klassensituationen an Real- und Sekundar schulen auf Gesuch der Schulpflege eine Assistenzperson oder eine zusätzliche
 Lehrperson zuteilen.
 2
 Von einer sehr schwierigen Klassensituation an Real- und Sekundarschulen wird
@@ -271,25 +267,24 @@ Bandenbildung, starke Leistungs- und Motivationsprobleme, gehäufte Verweigerung
 b)
 schwerwiegende Vorfälle zu verzeichnen sind, wie beispielsweise Mobbing,
 Gewalt und Auswüchse von Suchtverhalten.
-§ 15
-Subsidiarität und Befristung
-Die Assistenz wird nur gewährt, wenn alle zur Verfügung stehenden schulinternen
-Ressourcen für Schülerinnen und Schüler sowie Unterstützungsangebote für Lehrpersonen ausgeschöpft sind.
-2
-Die Zuteilung einer Assistenz ist auf ein halbes Jahr befristet.
-1
 
 5
 
 421.321
+§ 15
+Subsidiarität und Befristung
+1
+Die Assistenz wird nur gewährt, wenn alle zur Verfügung stehenden schulinternen
+Ressourcen für Schülerinnen und Schüler sowie Unterstützungsangebote für Lehrpersonen ausgeschöpft sind.
+2
+Die Zuteilung einer Assistenz ist auf ein halbes Jahr befristet.
 
 4. Schlussbestimmung
 § 16
 Inkrafttreten
 1
-Diese Verordnung tritt mit Ausnahme der §§ 1–9 sowie der Anhänge 2–4 am
-1. August 2013 in Kraft. Die §§ 1–9 sowie die Anhänge 2–4 treten am 1. August
-2014 in Kraft.
+Diese Verordnung tritt mit Ausnahme der §§ 1–9 sowie der Anhänge 2–4 am 1. August 2013 in Kraft. Die §§ 1–9 sowie die Anhänge 2–4 treten am 1. August 2014 in
+Kraft.
 
 Aarau, 27. Juni 2012
 
@@ -302,7 +297,107 @@ GRÜNENFELDER
 6
 
 421.321
-Anhang 1 1 (Stand 1. August 2013) 2
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+20.11.2013
+20.11.2013
+26.03.2014
+26.03.2014
+26.03.2014
+26.03.2014
+26.03.2014
+
+Inkrafttreten
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+
+Element
+§ 7a
+§ 10 Abs. 1bis
+§ 5 Abs. 1, lit. a)
+§ 11 Abs. 1, lit. c)
+§ 11 Abs. 3
+Anhang 1
+Anhang 2
+
+Änderung
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+
+AGS Fundstelle
+AGS 2014/3-7
+AGS 2014/3-7
+AGS 2014/3-14
+AGS 2014/3-14
+AGS 2014/3-14
+AGS 2014/3-14
+AGS 2014/3-14
+
+7
+
+421.321
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 5 Abs. 1, lit. a)
+§ 7a
+§ 10 Abs. 1bis
+§ 11 Abs. 1, lit. c)
+§ 11 Abs. 3
+Anhang 1
+Anhang 2
+
+8
+
+Beschluss
+26.03.2014
+20.11.2013
+20.11.2013
+26.03.2014
+26.03.2014
+26.03.2014
+26.03.2014
+
+Inkrafttreten
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+
+Änderung
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+
+AGS Fundstelle
+AGS 2014/3-14
+AGS 2014/3-7
+AGS 2014/3-7
+AGS 2014/3-14
+AGS 2014/3-14
+AGS 2014/3-14
+AGS 2014/3-14
+
+421.321
+Anhang 1 1 (Stand 1. August 2014) 2
 
 Schülerzahlen und Zuteilung von Lektionen an den Kindergärten
 Einzelkindergarten
@@ -372,25 +467,23 @@ Höchstschülerzahl pro Abteilung: 25
 In den Zuteilungen der Tabelle ist jeweils eine Lektion für die Klassenlehrperson als
 Teil der Entlastung von 60 Stunden pro Schuljahr enthalten (vgl. § 38b Abs. 1
 VALL).
-Eine für die Randstundenbetreuung eingesetzte Lektion wird mit 90 Minuten
-verrechnet.
 
 1
-
 2
 
 Anhang 1 zur Verordnung über die Ressourcierung der Volksschule (Ressourcenverordnung) vom 27. Juni 2012 (SAR 421.321)
-AGS 2013/1-14
+AGS 2014/3-14
 
 1
 
 421.321
 Anhang 2 1 (Stand 1. August 2014) 2
 
-Schülerzahlen und Zuteilungen von Lektionen an der Primarschule
-1-klassig
-Abteilung /
+Schülerzahlen und Zuteilung von Lektionen an der Primarschule
+Abteilung/
 Klasse
+
+1-klassig
 1.
 
 2.
@@ -399,58 +492,63 @@ Klasse
 
 4.
 
+2-klassig
 5.
-
-Schülerzahl
 
 6.
 
-2-klassig
-obere
+Schülerzahl
+
+1./2.
+2./3.
+
+3./4.
 
 3-klassig
-oberste
+4./5.
+5./6.
 
-2.
-oder
-3.
+1.-3.
 
-3.
+2.-4.
 
-4.,
-5., 6.
+3.-5.
+4.-6.
+
+4klassig
+
+5-kl.
+und
+6-kl.
+
+Anzahl Lektionen
+
+28
+27
 
 30
 
-25
-24
-23
-22
-21
-20
-
 31
 
-36
+34
 
 36
+
+26
+25
+24
+
+36
+
+23
+
 32
+
+22
+
 28
 
-17
-16
-
-13
-12
-11
-10
-
-6-kl.
-
-4.,
-5., 6.
-
-34
+21
 
 34
 
@@ -458,32 +556,16 @@ oder
 
 36
 
+20
 19
-18
-
-14
-
-5-kl.
-
-Anzahl Lektionen
-
-28
-27
-26
-
-15
-
-4-kl.
-
-25
-
-26
 
 30
 
 32
 
 34
+
+27
 
 29
 
@@ -497,6 +579,25 @@ Anzahl Lektionen
 
 32
 
+18
+17
+
+25
+
+16
+15
+14
+13
+12
+11
+10
+
+26
+
+25
+
+26
+
 21
 
 22
@@ -512,6 +613,8 @@ Anzahl Lektionen
 24
 
 25
+
+26
 
 20
 
@@ -531,7 +634,11 @@ Anzahl Lektionen
 
 25
 
+25
+
 26
+
+27
 
 28
 
@@ -555,7 +662,11 @@ Anzahl Lektionen
 
 25
 
+25
+
 26
+
+27
 
 27
 
@@ -563,16 +674,15 @@ Anzahl Lektionen
 
 In den Zuteilungen der Tabelle ist eine Lektion für die Klassenlehrperson als Teil der
 Entlastung von 60 Stunden pro Schuljahr enthalten (siehe § 38b Abs. 1 VALL).
-Nicht enthalten sind folgende Fächer, die im Fachunterricht erteilt werden: Musikgrundschule, Textiles Werken, Englisch und Französisch, Werken ab der 6. Klasse.
+Nicht enthalten sind folgende Fächer, die im Fachunterricht erteilt werden: Musikgrundschule, Textiles Werken, Werken/Textiles Werken 6. Klasse, Englisch und Französisch.
 Für den Unterricht mit Blockzeiten (siehe § 7 Abs. 4 SchulG) werden den Abteilungen der
 1. und 2. Klasse mindestens 24 Lektionen (exkl. Musikgrundschule) bewilligt.
 
 1
-
 2
 
 Anhang 2 zur Verordnung über die Ressourcierung der Volksschule (Ressourcenverordnung) vom 27. Juni 2012 (SAR 421.321)
-AGS 2013/1-14
+AGS 2014/3-14
 
 1
 
