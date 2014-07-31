@@ -1,21 +1,21 @@
 ---
 jurisdiction: "ZG"
 number: "414.131"
-title: "Promotionsordnung für das Kantonale Gymnasium Menzingen"
+title: "Promotionsordnung für die Kantonsschule Menzingen"
 lang: "de"
-version: "2011-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.131/versions/698/show_as_json"
+version: "2014-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.131/versions/1346/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20141"
 format: "lexwork"
 ---
 
 414.131
 
-Promotionsordnung für das Kantonale Gymnasium Menzingen
+Promotionsordnung für die Kantonsschule Menzingen \*
 
-Vom 26. Juni 2002 (Stand 1. August 2011)
+Vom 26. Juni 2002 (Stand 1. August 2014)
 
-Die Schulkommission der Kantonsschule Zug und des Kantonalen Gymnasiums Menzingen,
+Die Schulkommission der Kantonalen Mittelschulen des Kantons Zug,
 
 gestützt auf § 5 Abs. 3 des Gesetzes über die kantonalen Schulen vom 27. September 1990[^1],
 
@@ -101,7 +101,7 @@ beschliessen:
 
 <sup>1</sup> Diese Verordnung tritt am 1. August 2002 in Kraft.
 
-<sup>2</sup> Die Bestimmungen von § 3 und § 4 Bst. b) gelten erstmals für Schülerinnen und Schüler, die im Schuljahr 2008/2009 in die erste Klasse des kantonalen Gymnasiums Menzingen eingetreten sind.
+<sup>2</sup> Die Bestimmungen von § 3 und § 4 Bst. b gelten erstmals für Schülerinnen und Schüler, die im Schuljahr 2008/2009 in die erste Klasse der Kantonsschule Menzingen eingetreten sind. \*
 
 GS 27, 451
 
@@ -118,12 +118,15 @@ GS 27, 451
 | 12.06.2008 | 01.08.2008 | § 4 Abs. 1, b) | geändert | GS 29, 789 |
 | 22.12.2008 | 01.01.2009 | § 8 | aufgehoben | GS 29, 1063 |
 | 30.06.2010 | 01.08.2011 | § 3 Abs. 1, d) | geändert | GS 30, 527 |
+| 24.06.2014 | 01.08.2014 | Erlasstitel | geändert | GS 2014/033 |
+| 24.06.2014 | 01.08.2014 | § 9 Abs. 2 | geändert | GS 2014/033 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.06.2002 | 01.08.2002 | Erstfassung | GS 27, 451 |
+| Erlasstitel | 24.06.2014 | 01.08.2014 | geändert | GS 2014/033 |
 | § 3 Abs. 1, a) | 12.06.2008 | 01.08.2008 | geändert | GS 29, 789 |
 | § 3 Abs. 1, b) | 12.06.2008 | 01.08.2008 | geändert | GS 29, 789 |
 | § 3 Abs. 1, c) | 12.06.2008 | 01.08.2008 | geändert | GS 29, 789 |
@@ -132,5 +135,6 @@ GS 27, 451
 | § 4 Abs. 1, b) | 12.06.2008 | 01.08.2008 | geändert | GS 29, 789 |
 | § 6 Abs. 2, a) | 13.01.2003 | 01.01.2003 | geändert | GS 27, 623 |
 | § 8 | 22.12.2008 | 01.01.2009 | aufgehoben | GS 29, 1063 |
+| § 9 Abs. 2 | 24.06.2014 | 01.08.2014 | geändert | GS 2014/033 |
 
 [^1]: BGS 414.11
