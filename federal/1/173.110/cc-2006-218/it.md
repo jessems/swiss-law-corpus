@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/218"
 title: "Legge del 17 giugno 2005 sul Tribunale federale (LTF)"
 short: "LTF"
 lang: "it"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20140701-it-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20140801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20140801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul Tribunale federale
 173.110
 
 (LTF)
-del 17 giugno 2005 (Stato 1° luglio 2014)
+del 17 giugno 2005 (Stato 1° agosto 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 188–191c della Costituzione federale1;
@@ -2242,29 +2242,34 @@ c.
 
 nei procedimenti nel campo dell’assistenza giudiziaria internazionale in materia penale, se è diretto contro una decisione di chiusura o contro qualsiasi
 altra decisione che autorizza la comunicazione di informazioni inerenti alla
-sfera segreta o la consegna di oggetti o beni.
+sfera segreta o la consegna di oggetti o beni;
 
+d.71 nei procedimenti nel campo dell’assistenza amministrativa internazionale in
+materia fiscale.
 3 Il giudice dell’istruzione può, d’ufficio o ad istanza di parte, decidere altrimenti
 
 circa l’effetto sospensivo.
-Art. 104
-
-Altre misure cautelari
-
-Il giudice dell’istruzione può, d’ufficio o ad istanza di parte, ordinare misure cautelari al fine di conservare lo stato di fatto o tutelare provvisoriamente interessi minacciati.
 
 70
+71
 
 32
 
 Abrogato dal n. II 2 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
 dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Introdotta dal n. II della LF del 21 mar. 2014, in vigore dal 1° ago. 2014
+(RU 2014 2309; FF 2013 7203).
 
 Tribunale federale. L
 
-Art. 105
+Art. 104
 
 173.110
+
+Altre misure cautelari
+
+Il giudice dell’istruzione può, d’ufficio o ad istanza di parte, ordinare misure cautelari al fine di conservare lo stato di fatto o tutelare provvisoriamente interessi minacciati.
+Art. 105
 
 Fatti determinanti
 
@@ -2277,7 +2282,7 @@ dell’articolo 95.
 
 pecuniarie dell’assicurazione militare o dell’assicurazione contro gli infortuni, il
 Tribunale federale non è vincolato dall’accertamento dei fatti operato dall’autorità
-inferiore.71
+inferiore.72
 Art. 106
 
 Applicazione del diritto
@@ -2302,26 +2307,10 @@ materia fiscale, il Tribunale federale prende la decisione di non entrare nel me
 entro 15 giorni dalla chiusura di un eventuale scambio di scritti. Nel campo
 dell’assistenza giudiziaria internazionale non è tenuto a rispettare tale termine se la
 procedura d’estradizione concerne una persona sulla cui domanda d’asilo non è
-ancora stata pronunciata una decisione finale passata in giudicato.72
+ancora stata pronunciata una decisione finale passata in giudicato.73
 
-Sezione 6: Procedura semplificata
-Art. 108
-
-Giudice unico
-
-1 Il presidente della corte decide in procedura semplificata circa:
-
-71
 72
-
-a.
-
-la non entrata nel merito su ricorsi manifestamente inammissibili;
-
-b.
-
-la non entrata nel merito su ricorsi manifestamente non motivati in modo
-sufficiente (art. 42 cpv. 2);
+73
 
 Nuovo testo giusta il n. IV 1 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007
 (RU 2006 2003; FF 2005 2751).
@@ -2332,9 +2321,26 @@ internazionale in materia fiscale, in vigore dal 1° feb. 2013 (RU 2013 231; FF 
 33
 
 173.110
-c.
 
 Autorità giudiziarie federali
+
+Sezione 6: Procedura semplificata
+Art. 108
+
+Giudice unico
+
+1 Il presidente della corte decide in procedura semplificata circa:
+
+a.
+
+la non entrata nel merito su ricorsi manifestamente inammissibili;
+
+b.
+
+la non entrata nel merito su ricorsi manifestamente non motivati in modo
+sufficiente (art. 42 cpv. 2);
+
+c.
 
 la non entrata nel merito su ricorsi querulomani o abusivi.
 
@@ -2382,26 +2388,21 @@ Unità procedurale
 1 Chi ha diritto di ricorrere al Tribunale federale deve poter essere parte nei proce-
 
 dimenti dinanzi a tutte le autorità cantonali inferiori.
+
+34
+
+Tribunale federale. L
+
+173.110
+
 2 Le autorità federali che hanno diritto di ricorrere al Tribunale federale possono
 
 avvalersi dei rimedi giuridici previsti dal diritto cantonale e, in quanto ne facciano
 richiesta, partecipare ai procedimenti dinanzi alle autorità cantonali inferiori.
 3 L’autorità di grado immediatamente inferiore al Tribunale federale deve poter
 
-esaminare almeno le censure di cui agli articoli 95–98. …73
-
-73
-
-34
-
-Per. abrogato dal n. II 2 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con
-effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-
-Tribunale federale. L
-
+esaminare almeno le censure di cui agli articoli 95–98. …74
 Art. 112
-
-173.110
 
 Notificazione delle decisioni
 
@@ -2452,7 +2453,18 @@ Autorità inferiori
 
 Le disposizioni del capitolo 3 concernenti le autorità cantonali inferiori (art. 75 e 86)
 si applicano per analogia.
+
+74
+
+Per. abrogato dal n. II 2 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con
+effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+
+35
+
+173.110
 Art. 115
+
+Autorità giudiziarie federali
 
 Diritto di ricorso
 
@@ -2466,12 +2478,7 @@ b.
 ha un interesse legittimo all’annullamento o alla modifica della decisione
 impugnata.
 
-35
-
-173.110
 Art. 116
-
-Autorità giudiziarie federali
 
 Motivi di ricorso
 
@@ -2504,22 +2511,17 @@ medesima istanza.
 
 ricorso.
 
-Capitolo 5a:74
+Capitolo 5a:75
 Revisione di decisioni delle corti penali del Tribunale penale federale
 Art. 119a
 1 Il Tribunale federale giudica le istanze di revisione delle decisioni delle corti penali
 
 del Tribunale penale federale.
-2 La procedura di revisione è retta dal CPP75; l’articolo 413 capoverso 2 lettera b
+2 La procedura di revisione è retta dal CPP76; l’articolo 413 capoverso 2 lettera b
 
 CPP non è applicabile.
-
-Capitolo 6: Azione
-Art. 120
-1 Il Tribunale federale giudica su azione come giurisdizione unica:
-
-74
 75
+76
 
 36
 
@@ -2531,6 +2533,10 @@ Tribunale federale. L
 
 173.110
 
+Capitolo 6: Azione
+Art. 120
+1 Il Tribunale federale giudica su azione come giurisdizione unica:
+
 a.
 
 i conflitti di competenza tra autorità federali, da una parte, e autorità cantonali, dall’altra;
@@ -2540,14 +2546,14 @@ b.
 le controversie di diritto civile e di diritto pubblico tra la Confederazione e i
 Cantoni o tra Cantoni;
 
-c.76 le pretese di risarcimento del danno o di indennità a titolo di riparazione
+c.77 le pretese di risarcimento del danno o di indennità a titolo di riparazione
 morale risultanti dall’attività ufficiale delle persone di cui all’articolo 1
-capoverso 1 lettere a–cbis della legge del 14 marzo 195877 sulla responsabilità.
+capoverso 1 lettere a–cbis della legge del 14 marzo 195878 sulla responsabilità.
 2 L’azione è inammissibile se un’altra legge federale abilita un’altra autorità a pro-
 
 nunciare su tali controversie. La decisione di questa autorità è impugnabile in ultima
 istanza con ricorso al Tribunale federale.
-3 La procedura in sede di azione è retta dalla PC78.
+3 La procedura in sede di azione è retta dalla PC79.
 
 Capitolo 7: Revisione, interpretazione e rettifica
 Sezione 1: Revisione
@@ -2580,13 +2586,24 @@ Art. 122
 
 Violazione della Convenzione europea dei diritti dell’uomo
 
-La revisione di una sentenza del Tribunale federale per violazione della Convenzione del 4 novembre 195079 per la salvaguardia dei diritti dell’uomo e delle libertà
+La revisione di una sentenza del Tribunale federale per violazione della Convenzione del 4 novembre 195080 per la salvaguardia dei diritti dell’uomo e delle libertà
 fondamentali (CEDU) può essere domandata se:
-
-76
 77
 78
 79
+80
+
+Nuovo testo giusta il n. II 5 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
+autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+RS 170.32
+RS 273
+RS 0.101
+
+37
+
+173.110
+
+Autorità giudiziarie federali
 
 a.
 
@@ -2599,18 +2616,8 @@ un’indennità non è atta a compensare le conseguenze della violazione; e
 c.
 
 la revisione è necessaria per rimediare alla violazione.
-Nuovo testo giusta il n. II 5 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
-autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-RS 170.32
-RS 273
-RS 0.101
 
-37
-
-173.110
 Art. 123
-
-Autorità giudiziarie federali
 
 Altri motivi
 
@@ -2627,7 +2634,7 @@ in materia civile e di diritto pubblico, se l’instante, dopo la pronuncia dell
 sentenza, viene a conoscenza di fatti rilevanti o ritrova mezzi di prova decisivi che non ha potuto addurre nel procedimento precedente, esclusi i fatti e i
 mezzi di prova posteriori alla sentenza;
 
-b.80 in materia penale, se sono adempiute le condizioni di cui all’articolo 410 capoversi 1 lettere a e b e 2 CPP81.
+b.81 in materia penale, se sono adempiute le condizioni di cui all’articolo 410 capoversi 1 lettere a e b e 2 CPP82.
 Art. 124
 
 Termine
@@ -2646,7 +2653,7 @@ del testo integrale della sentenza;
 
 c.
 
-per violazione della CEDU82, entro 90 giorni da quello in cui la sentenza
+per violazione della CEDU83, entro 90 giorni da quello in cui la sentenza
 della Corte europea dei diritti dell’uomo diviene definitiva ai sensi
 dell’articolo 44 CEDU;
 
@@ -2657,6 +2664,13 @@ per altri motivi, entro 90 giorni dalla loro scoperta, non prima però della not
 2 Dopo dieci anni dalla pronuncia della sentenza la revisione non può più essere
 
 domandata, salvo:
+
+81
+82
+83
+
+38
+
 a.
 
 in materia penale, per i motivi di cui all’articolo 123 capoversi 1 e 2 lettera b;
@@ -2665,21 +2679,6 @@ b.
 
 negli altri casi, per il motivo di cui all’articolo 123 capoverso 1.
 
-Art. 125
-
-Perenzione
-
-La revisione di una sentenza del Tribunale federale che conferma la decisione
-dell’autorità inferiore non può essere chiesta per un motivo scoperto prima della
-pronuncia della sentenza e che avrebbe potuto essere invocato con domanda di
-revisione dinanzi a tale autorità.
-
-80
-81
-82
-
-38
-
 Nuovo testo giusta il n. II 3 dell’all. 1 al Codice di procedura penale del 5 ott. 2007,
 in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 RS 312.0
@@ -2687,9 +2686,17 @@ RS 0.101
 
 Tribunale federale. L
 
-Art. 126
+Art. 125
 
 173.110
+
+Perenzione
+
+La revisione di una sentenza del Tribunale federale che conferma la decisione
+dell’autorità inferiore non può essere chiesta per un motivo scoperto prima della
+pronuncia della sentenza e che avrebbe potuto essere invocato con domanda di
+revisione dinanzi a tale autorità.
+Art. 126
 
 Misure cautelari
 
@@ -2715,7 +2722,7 @@ federale determina gli effetti di tale annullamento nei riguardi della nuova dec
 eventualmente già pronunciata dall’autorità inferiore.
 3 Se pronuncia una nuova sentenza in una causa penale, si applica per analogia
 
-l’articolo 415 CPP83.84
+l’articolo 415 CPP84.85
 
 Sezione 2: Interpretazione e rettifica
 Art. 129
@@ -2731,8 +2738,8 @@ soltanto se l’autorità inferiore non ha ancora pronunciato la nuova decisione
 
 3 Si applicano per analogia gli articoli 126 e 127.
 
-83
 84
+85
 
 RS 312.0
 Nuovo testo giusta il n. II 3 dell’all. 1 al Codice di procedura penale del 5 ott. 2007,
@@ -2745,7 +2752,7 @@ in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 Autorità giudiziarie federali
 
 Capitolo 8: Disposizioni finali
-Art. 13085
+Art. 13086
 
 Disposizioni cantonali di esecuzione
 
@@ -2777,13 +2784,13 @@ Art. 131
 
 Abrogazione e modifica del diritto vigente
 
-1 La legge federale del 16 dicembre 194386 sull’organizzazione giudiziaria è abroga-
+1 La legge federale del 16 dicembre 194387 sull’organizzazione giudiziaria è abroga-
 
 ta.
 2 La modifica del diritto vigente è disciplinata nell’allegato.
-85
-
 86
+
+87
 
 40
 
@@ -2822,16 +2829,16 @@ decisione impugnata è stata pronunciata dopo la sua entrata in vigore.
 
 nunciate dal Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
 comunicazioni per quanto concerne la seconda fase della realizzazione della NFTA
-(art. 10bis cpv. 1 lett. b del DF del 4 ott. 199187 concernente la costruzione di una
+(art. 10bis cpv. 1 lett. b del DF del 4 ott. 199188 concernente la costruzione di una
 ferrovia transalpina) sono direttamente impugnabili mediante ricorso al Tribunale
 federale. In tali casi, il Tribunale federale può esaminare liberamente i fatti.
 3 I giudici ordinari e i giudici supplenti eletti in base alla legge del 16 dicembre
 
-194388 sull’organizzazione giudiziaria o al decreto federale del 23 marzo 198489
+194389 sull’organizzazione giudiziaria o al decreto federale del 23 marzo 198490
 concernente l’aumento del numero dei giudici supplenti del Tribunale federale e
-quelli eletti nel 2007 e nel 2008 restano in carica fino al 31 dicembre 2008.90
+quelli eletti nel 2007 e nel 2008 restano in carica fino al 31 dicembre 2008.91
 4 La limitazione del numero dei giudici supplenti secondo l’articolo 1 capoverso 4 si
-applica dal 2009.91
+applica dal 2009.92
 
 Art. 133
 
@@ -2840,16 +2847,16 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200792
+Data dell’entrata in vigore: 1° gennaio 200793
 
-87
 88
 89
 90
-
 91
 
 92
+
+93
 
 RS 742.104
 CS 3 499
@@ -2872,9 +2879,9 @@ Allegato
 (art. 131 cpv. 2)
 
 Modifica del diritto vigente
-…93
+…94
 
-93
+94
 
 42
 
