@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/108385/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/108408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -965,9 +965,11 @@ Art. 49 [Fassung vom 22. 12. 1999]
 1 Die Anzahl der Abstellplätze für Motorfahrzeuge und Fahrräder nach den Artikeln 16 und 17 des
 
 Baugesetzes [BSG 721.0] sind auf Grund der nachstehenden Bestimmungen zu ermitteln.
-2 Die Geschossfläche (GF) zur Berechnung der Anzahl Abstellplätze umfasst die Hauptnutz- und
+2 Als Geschossflächen (GF) im Sinne der nachfolgenden Bestimmungen gelten die Hauptnutzflächen, die
 
-Konstruktionsflächen der jeweiligen Wohnungen. [Fassung vom 25. 5. 2011]
+Verkehrsflächen und die Konstruktionsflächen. Nicht angerechnet werden Verkehrsflächen für die
+Parkierung von Fahrzeugen sowie Lagerräume, die weder publikumsoffen noch mit Arbeitsplätzen belegt
+sind. [Fassung vom 7. 5. 2014]
 3 Abstellplätze auf fremden Boden sind grundbuchlich sicherzustellen. Die Gemeinden können die
 
 Sicherstellung abweichend regeln.
@@ -991,64 +993,30 @@ b
 Motorfahrzeuge mit über- oder unterdurchschnittlichem Platzbedarf wie Lastwagen, Cars und
 Motorräder.
 
-Art. 51 [Fassung vom 22. 12. 1999]
+Art. 51
 2.2 Wohnnutzung
-1 Für das Wohnen beträgt die Bandbreite bis fünf Wohnungen:
+1 Für das Wohnen beträgt die Bandbreite [Absatz 1 Fassung vom 7. 5. 2014]
 
-bis 120 m² GF [Fassung vom 25. über 120 m² GF [Fassung vom
-Anzahl Wohnungen
+a
 
-5. 2011]
+bei einer Wohnung ein bis vier Abstellplätze,
 
-25. 5. 2011]
+b
 
-1
+bei zwei Wohnungen ein bis fünf Abstellplätze,
 
-1 bis 3 Abstellplätze
+c
 
-1 bis 4 Abstellplätze
+bei drei Wohnungen zwei bis sieben Abstellplätze.
 
-2
+2 Ab vier Wohnungen beträgt die Bandbreite 0,5 bis 2 Abstellplätze pro Wohnung. [Fassung vom 7. 5.
 
-2 bis 4 Abstellplätze
-
-2 bis 5 Abstellplätze
-
-3
-
-3 bis 5 Abstellplätze
-
-3 bis 7 Abstellplätze
-
-4
-
-4 bis 6 Abstellplätze
-
-4 bis 8 Abstellplätze
-
-5
-
-5 bis 7 Abstellplätze
-
-5 bis 10 Abstellplätze
-
-2 Ab sechs Wohnungen beträgt die Bandbreite:
-
-je Wohnung bis 120 m² GF [Fassung vom 25. 5.
-
-0,75 bis 1,25 Abstellplätze
-
-2011]
-
-je Wohnung über 120 m² GF [Fassung vom 25. 5.
-
-1 bis 2 Abstellplätze
-
-2011]
+2014]
 3 Die Abstellplätze für das Wohnen berechnen sich getrennt von denjenigen der übrigen Nutzungen nach
 
-den Artikeln 52 und 53.
+den Artikeln 52 und 53. [Fassung vom 22. 12. 1999]
 Art. 52 [Fassung vom 22. 12. 1999]
+
 2.3 Übrige Nutzungen
 1 Für die übrigen Nutzungen berechnet sich die Bandbreite nach den folgenden Formeln:
 
@@ -1155,6 +1123,7 @@ mindestens dieses Minimum zu erstellen.
 Fahrten dargestellt wird, dass die Vorschriften der Umweltschutzgesetzgebung eingehalten werden.
 Art. 54 [Fassung vom 22. 12. 1999]
 2.5 Besondere Verhältnisse
+
 Besondere Verhältnisse, die zum Abweichen von der Bandbreite oder vom Grundbedarf führen können,
 sind gegeben, wenn das Vorhaben deutlich über- oder unterdurchschnittlich ist, beispielsweise
 a
@@ -1170,42 +1139,72 @@ c
 
 in der Eignung des öffentlichen Verkehrs für seine Erschliessung.
 
-Art. 54a [Eingefügt am 22. 12. 1999]
-3. Fahrräder
+Art. 54a [Fassung vom 7. 5. 2014]
+2.6 Motorfahrzeugarme und motorfahrzeugfreie Wohnüberbauungen
+2.6.1 Mobilitätskonzept
+1 Von der unteren Grenze der Bandbreite nach Artikel 51 kann abgewichen werden bei
+
+Wohnüberbauungen mit mindestens zehn Wohnungen, die auf Bewohnerinnen und Bewohner
+ausgerichtet sind, die sehr wenige oder keine Motorfahrzeuge besitzen.
+2 Der reduzierte Bedarf an Abstellplätzen ist von der Bauherrschaft durch ein Konzept nachzuweisen, das
+
+die bestehenden und geplanten Mobilitätsangebote sowie die dauerhafte Sicherung und die Kontrolle der
+reduzierten Parkplatzbenutzung aufzeigt (Mobilitätskonzept).
+3 Die Mindestzahl der Abstellplätze bestimmt sich nach dem Mobilitätskonzept und der Qualität der
+
+Erschliessung mit dem öffentlichen Verkehr. Auf jeden Fall ist für Besucherinnen und Besucher, Menschen
+mit Behinderung, Notfalldienste, Güterumschlag und dergleichen eine angemessene Zahl von Parkplätzen
+bereitzustellen.
+Art. 54b [Eingefügt am 7. 5. 2014]
+2.6.2 Durchsetzung des Mobilitätskonzepts
+1 Weichen Grundeigentümerinnen, Grundeigentümer bzw. deren Mieterinnen oder Mieter länger als drei
+
+Monate von den Vorgaben des Mobilitätskonzepts ab, setzt die Gemeindebaupolizeibehörde den
+verantwortlichen Grundeigentümerinnen und Grundeigentümern eine angemessene Frist zur
+Wiederherstellung des rechtmässigen Zustands.
+2 Wird der rechtmässige Zustand nicht innert der gesetzten Frist wiederhergestellt, kann die Gemeinde bei
+
+den verantwortlichen Grundeigentümerinnen und Grundeigentümern pro beanspruchten Parkplatz eine
+Ersatzabgabe nach Artikel 18 Buchstabe c BauG erheben.
+3 Wird nach Leistung der Ersatzabgabe durch Verzicht auf das Motorfahrzeug oder durch Mieter- oder
+
+Eigentümerwechsel das Mobilitätskonzept wieder eingehalten, besteht kein Anspruch auf Rückerstattung
+der Abgabe.
+Art. 54c [Eingefügt am 7. 5. 2014]
+3. Fahrräder und Motorfahrräder
 1 Für Fahrräder und Motorfahrräder ist mindestens die folgende Anzahl Abstellplätze zu erstellen:
 
 Wohnen
 
-je Wohnung bis und mit 70 m²
-GF [Fassung vom 25. 5. 2011]
-je Wohnung mit mehr als 70 m²
-GF [Fassung vom 25. 5. 2011]
+je Wohnung
 
 2
-3
 
 Arbeiten, Gewerbe,
 Dienstleistungen, Hotel
 
-je 100 m² GF [Fassung vom 25. 5. 2
+je 100 m2 GF
+
+2
 
 Einkaufen, Freizeit, Kultur und
 Restaurant
 
-je 100 m² GF [Fassung vom 25. 5. 3
+je 100 m2 GF
+
+3
 
 Spital, Heim
 
-je 100 m² GF [Fassung vom 25. 5. 1
+je 100 m2 GF
 
-2011]
-2011]
-2011]
+1
 
 Schulen
 
-je 100 m² GF [Fassung vom 25. 5. 10
-2011]
+je 100 m2 GF
+
+10
 
 2 Die Abstellplätze sind so anzulegen, dass sie auf kurzem und sicherem Weg erreicht werden können.
 
@@ -1215,8 +1214,9 @@ Wenigstens die Hälfte ist zu überdachen.
 insbesondere gegeben, wenn der Anteil des Fahrradverkehrs deutlich über- oder unterdurchschnittlich ist,
 beispielsweise aufgrund der vorgesehenen Nutzungen oder der Topografie. Die Normen des
 Schweizerischen Verbandes der Strassen- und Verkehrsfachleute (VSS) können ergänzend beigezogen
-werden. [Fassung vom 24. 6. 2009]
+werden.
 Art. 55
+
 4. Hindernisse in der Erfüllung der Parkplatzpflicht [Randtitel Fassung vom 22. 12. 1999]
 1 Die Baubewilligungsbehörde befreit den Bauherrn im erforderlichen Umfang von der Erfüllung der
 
@@ -1232,7 +1232,6 @@ Bedingungen und Auflagen noch mit einer Projektänderung begegnet werden kann.
 
 wird, ist im Dispositiv des Bauentscheides festzuhalten. Sie bildet die Grundlage für den Bezug einer
 allfälligen Ersatzabgabe (Art. 56).
-
 Art. 56
 5. Ersatzabgabe; Zweckbindung [Randtitel Fassung vom 22. 12. 1999]
 1 Die Gemeinde bestimmt in ihrem Reglement, ob eine Ersatzabgabe erhoben wird und für welche
@@ -1287,6 +1286,7 @@ Art. 59
 2 In Mehrfamilienhäusern im Sinne von Artikel 43 Absatz 3 und in Geschäftshäusern sind die
 
 Treppenläufe und -podeste, Estrichtreppen ausgenommen, in einer Breite von mindestens 120 cm
+
 (Lichtmass) zu erstellen. [Fassung vom 25. 5. 2005]
 3 Die Pflicht zum Einbau von Personenaufzügen richtet sich nach Artikel 22 Absätze 3 und 4 des
 
@@ -1301,7 +1301,6 @@ Art. 60
 Versorgungsnetz unabhängigen, bei Ausfall des Netzstroms sich automatisch einschaltenden
 Notstromanlage zur Beleuchtung der wichtigen Gänge, Treppenhäuser, Luftschutzräume, Ausgänge und
 zum Betrieb eventuell notwendiger Entlüftungsanlagen zu versehen. Die ständige Betriebsbereitschaft ist
-
 zu gewährleisten.
 Art. 61
 5. Bauten mit besonderen Betriebsgefahren
@@ -1350,6 +1349,7 @@ Kinderspielraum) nicht nach Norden orientiert sein.
 
 Geschäftshäusern, Spitälern und dergleichen, die nicht oder nur mit unverhältnismässigem Aufwand
 natürlich belichtet und belüftet werden könnten.
+
 4 Ausschankräume von Gastgewerbebetrieben und Fumoirs [Fassung vom 1. 4. 2009] von
 
 Gastgewerbebetrieben sind mit einer ausreichenden mechanischen Be- und Entlüftungsanlage zu
@@ -1366,7 +1366,6 @@ gegen Wärmeverluste genügend isoliert sein.
 2 Für Heizung und Isolation gelten die Vorschriften der Energiegesetzgebung, für die Heizung ausserdem
 
 jene der Umweltschutzgesetzgebung.
-
 Art. 66
 3.3 Schutz vor Feuchtigkeit
 1 Wohn- und Arbeitsräume sind zu unterkellern oder genügend gegen Feuchtigkeit zu isolieren.
@@ -1419,6 +1418,7 @@ getrennt sein. [Fassung vom 9. 4. 2008]
 4 Badezimmer und Toiletten dürfen ausschliesslich künstliche Beleuchtung und Belüftung haben. Die
 
 Bestimmungen für Wohnräume über Heizung und Isolation gegen Wärmeverluste und Feuchtigkeit sind
+
 anwendbar. [Eingefügt am 9. 4. 2008]
 Art. 69a [Eingefügt am 9. 4. 2008]
 6. Nachtlokale
@@ -1490,6 +1490,7 @@ Art. 73
 1 Beziehen Arbeitnehmer auf einer Baustelle Unterkunft (Wohn- und Schlafstätte), so sind, ausser einem
 
 Aufenthaltsraum gemäss Artikel 72, Schlafräume und zusätzliche sanitäre Einrichtungen erforderlich.
+
 2 Die Schlafräume müssen den allgemeinen Anforderungen (Art. 71) und den nachstehenden
 
 Bestimmungen entsprechen:
@@ -1594,7 +1595,6 @@ Waschgelegenheit zu bieten.
 3 Es ist eine ausreichende Abortanlage mit Pissoir bereitzustellen. Die Anlage hat folgenden
 
 Bestimmungen zu entsprechen:
-
 a
 
 sie hat auf je 15 Arbeitnehmer einen Abort aufzuweisen;
@@ -1743,7 +1743,6 @@ Rollstuhlfahrer.
 2 In Gebäuden mit Lifteinbaupflicht müssen auf allen mit Lift erschlossenen Geschossen auch die
 
 Verbindungsgänge und Türen zu den Wohnungen beziehungsweise zu den hauptsächlichen
-
 Arbeitsräumen (Art. 63 Abs. 2) rollstuhlgängig sein; Türen müssen eine Mindestbreite von 80 cm
 aufweisen.
 Art. 87
@@ -1803,6 +1802,7 @@ scharfkantige Schaukästen, Automaten, Signalstangen und -tafeln, angebracht wer
 Abschrankungen dürfen keine nachgebenden Materialien (Ketten und dgl.) verwendet werden.
 XIII. Immissionsschutz
 Art. 89
+
 1. Im allgemeinen
 1 Bauten und Anlagen dürfen nicht zu Einwirkungen führen, die der Zonenordnung widersprechen. Es
 
@@ -1821,7 +1821,6 @@ Art. 90
 
 Gewerbe bewilligt werden, sofern sie sich baulich gut einordnen und weder durch ihren Betrieb
 (Einwirkungen durch Lärm, Rauch, Staub, Geruch, Abgase, Licht, Erschütterungen und dgl.) noch durch
-
 den verursachten Verkehr störend wirken können.
 2 Die Neueinrichtung oder die Erweiterung von Mast- und Zuchtbetrieben sowie die gewerbsmässige
 
@@ -1874,6 +1873,7 @@ b
 alle Fahrten, wenn die Anlage nach diesem Datum bewilligt worden ist.
 
 Art. 91c [Eingefügt am 24. 6. 2009]
+
 3. Standorte von kantonaler Bedeutung
 1 Das Amt für Gemeinden und Raumordnung teilt einen Fahrtenkredit zu, wenn
 
@@ -1901,7 +1901,6 @@ sind.
 nach Artikel 91d ist ausgeschlossen.
 Art. 91d [Eingefügt am 24. 6. 2009]
 4. Standorte in den Agglomerationen Bern, Biel und Thun
-
 Die Nutzungsplanungs- bzw. Baubewilligungsbehörde teilt einen Fahrtenkredit zu, wenn
 a
 
@@ -1955,6 +1954,7 @@ Art. 92
 [Berichtigung vom 29. 4. 1986] fehlen, durch die für das Baugrundstück geltenden baupolizeilichen Masse
 (Bauabstände, Gebäudedimensionen) festgelegt. Vorbehalten bleiben dieser Nutzung allenfalls
 entgegenstehende Bestimmungen, insbesondere Artikel 10b des Baugesetzes [BSG 721.0] [Fassung vom
+
 25. 5. 2011].
 2 Die Gemeinden können das Mass der zulässigen baulichen Nutzung bestimmen mit [Absatz 2 Fassung
 
@@ -1981,7 +1981,6 @@ Art. 93 – 98
 Art. 99
 4. Zusätzlicher Wohnraum nach Artikel 81 Absatz 2 BauG
 ... [Aufgehoben am 26. 10. 1994]
-
 Art. 100
 5. Standortgebundene Bauvorhaben nach Artikel 86 Absatz 3 BauG; Begriff und Bedeutung
 1 Unter standortgebundenen Bauvorhaben im Sinne von Artikel 86 des Baugesetzes [BSG 721.0] sind
@@ -2027,6 +2026,7 @@ In einer kantonalen Planungszone bedürfen Baubewilligungen der Zustimmung des k
 das die Planungszone angeordnet hat (Art. 62 Abs. 2 BauG [BSG 721.0]).
 Art. 102 [Fassung vom 29. 10. 1997]
 3. Zuständigkeit des Amtes für Gemeinden und Raumordnung [Fassung vom 29. 10. 1997]
+
 1 Das Amt für Gemeinden und Raumordnung überträgt Gemeinden mit weniger als 10 000 Einwohnern
 
 die volle Bewilligungskompetenz (Art. 33 Abs. 3 BauG [BSG 721.0]).
@@ -2053,7 +2053,6 @@ Regierungsstatthalter gemäss Artikel 49 des Dekretes über das Baubewilligungsv
 
 Art. 103 [Fassung vom 29. 10. 1997]
 4. Zuständigkeit des Amtes für Geoinformation [Fassung vom 26. 1. 2005]
-
 Das Amt für Geoinformation [Fassung vom 26. 1. 2005] :
 a
 
@@ -2108,13 +2107,15 @@ Gesuchstellers begründet ist; [Fassung vom 26. 10. 1994]
 
 c
 
-das Bauen aufgrund einer anderen Ausnahmebewilligung (Art. 81 des Strassengesetzes vom 4.
-Juni 2008 [SG [ BSG 732.11] ] [Fassung vom 24. 6. 2009] ), wenn persönliche oder betriebliche
-Verhältnisse des Gesuchstellers den massgebenden wichtigen Grund bilden.
+das Bauen aufgrund einer anderen Ausnahmebewilligung (Art. 26 BauG, Art. 81 des
+Strassengesetzes vom 4. Juni 2008 [SG [ BSG 732.11] ] [Fassung vom 24. 6. 2009] ), wenn
+persönliche oder betriebliche Verhältnisse des Gesuchstellers den massgebenden wichtigen
+Grund bilden.
 
 2 Rechtsnachfolger des Gesuchstellers können diese Bewilligung nur ausnützen, wenn sie ebenfalls die
 
 besonderen Voraussetzungen erfüllen.
+
 3 In den in Absatz 1 genannten Fällen ist die vorgesehene Ausnützung der Bewilligung durch den
 
 Rechtsnachfolger der für das Bauvorhaben zuständigen Baubewilligungsbehörde anzuzeigen. Mit dem
@@ -2136,7 +2137,6 @@ benötigen, um die Einhaltung der Vorschriften dieser Verordnung zu prüfen.
 2 Die Baupolizeiorgane der Gemeinden und die Regierungsstatthalter sind verpflichtet, die Befolgung der
 
 Bestimmungen dieser Verordnung zu überwachen und nötigenfalls durchzusetzen (Massnahmen gemäss
-
 Art. 45 ff. des Baugesetzes [BSG 721.0]).
 Art. 108
 9. Widerhandlungen, Strafen
@@ -2270,6 +2270,7 @@ Genehmigung entgegenstehen.
 
 mit technischem Bericht in je sechs Ausfertigungen dem Amt für Gemeinden und Raumordnung zur
 Genehmigung ein.
+
 Art. 113
 2.2 Regionale Richtpläne
 1 Die Richtplanentwürfe der Planungsregion bzw. Regionalkonferenz [Fassung vom 24. 10. 2007] sind mit
@@ -2332,6 +2333,7 @@ Ausnützung.
 verlangen (z. B. Modelle oder Photomontagen) und die Profilierung vorschreiben. Es kann, wenn es die
 rechtzeitige Durchführung der Vorprüfung erfordert, auch zusätzliche Ausfertigungen der einzureichenden
 Unterlagen anfordern.
+
 4 Es prüft,
 
 a
@@ -2360,7 +2362,6 @@ machen. Vorbehalten bleibt Artikel 122b. [Fassung vom 26. 10. 1994]
 2 Strassenbauvorhaben sind bei der Auflage des Strassenplans beziehungsweise des Bauprojekts im
 
 Gelände auszustecken. Wo nötig, sind die Höhenkoten zu markieren.
-
 3 Die Baupolizeibehörde, bei Strassen die Strassenaufsichtsbehörde, kann für die Profilierung oder
 
 Aussteckung besondere Anordnungen oder Erleichterungen treffen, wenn wichtige Gründe dies erfordern.
@@ -2434,7 +2435,6 @@ Sie legt die Entwürfe in den Gemeinden des berührten Gebietes öffentlich auf.
 3 Während der Auflagefrist kann bei der Geschäftsleitung der Regionalkonferenz schriftlich und begründet
 
 Einsprache erhoben werden. Zur Einsprache befugt sind die in Artikel 35 Absatz 2 und Artikel 35a BauG
-
 [Fassung vom 24. 6. 2009] aufgeführten Körperschaften, Personen und Organisationen. Die
 Geschäftsleitung führt vor dem Beschluss der Regionalversammlung nach Absatz 4 die
 Einspracheverhandlungen durch.
@@ -2474,7 +2474,7 @@ vorgenommen werden. [Fassung vom 18. 9. 2013]
 
 öffentliche Einspracheverfahren nach Artikel 60 des Baugesetzes durchzuführen mit dem Hinweis, dass
 beabsichtigt ist, die Änderung im Verfahren der geringfügigen Änderung von Nutzungsplänen
-vorzunehmen.[Entspricht dem bisherigen Absatz 6]
+vorzunehmen. [Entspricht dem bisherigen Absatz 6]
 Art. 122a [Fassung vom 10. 6. 1998]
 5. Verzicht auf Überbauungsordnung nach Projektwettbewerb (Art. 93 Abs. 1 Bst. b BauG)
 1 Der Regierungsrat legt die Verfahrensregeln, welche eine hohe Qualität der Ergebnisse des
@@ -2505,7 +2505,6 @@ nicht entspricht. [Die Absätze 2 bis 7 entsprechen den bisherigen Absätzen 1 b
 7 Der Entscheid über den definitiven Verzicht wird mit dem Bauentscheid eröffnet und ist mit diesem
 
 zusammen mit Baubeschwerde anfechtbar. [Die Absätze 2 bis 7 entsprechen den bisherigen Absätzen 1 bis 6]
-
 Art. 122b [Eingefügt am 26. 10. 1994]
 6. Überbauungsordnung als Baubewilligung
 Soweit eine Überbauungsordnung nach Artikel 88 Absatz 6 [Fassung vom 24. 6. 2009] des Baugesetzes
@@ -2634,6 +2633,7 @@ GS 1992/440, in Kraft am 31. 12. 1992
 24.3.1993 V
 GS 1993/254, in Kraft am 1. 1. 1993
 10.11.1993 V
+
 GS 1993/682, in Kraft am 1. 1. 1994
 29.6.1994 V
 Parkplatzverordnung für lufthygienische Massnahmenplangebiete, BAG 94–66 (Art. 12), in Kraft am 1. 9.
@@ -2653,7 +2653,6 @@ drei Jahren zu erlassen. Es ist den Stimmberechtigten zur Genehmigung vorzulegen
 Stimmberechtigten sind dabei gemäss Artikel 60a Absatz 2 des Baugesetzes über die Folgekosten zu
 informieren.
 29.10.1997 V
-
 BAG 97–96, in Kraft am 1. 1. 1998
 29.10.1997 V
 BAG 97–100, in Kraft am 1. 1. 1998
@@ -2691,6 +2690,7 @@ Vorschriften in diese zu integrieren sind.
 Werden Entwürfe von Bauinventaren vor dem 31. Dezember 2004 gemäss Artikel 13a Absatz 1
 veröffentlicht, gelten die Baudenkmäler im Sinne von Artikel 152 des Baugesetzes als
 bezeichnet.
+
 26.2.2003 V
 über die Organisation und die Aufgaben der Volkswirtschaftsdirektion, BAG 03–31 (II.), in Kraft am 1. 5.
 2003
@@ -2708,7 +2708,6 @@ Kraft am 1. 1. 2006
 9.4.2008 V
 Gastgewerbeverordnung, BAG 08–42 (II.), in Kraft am 1. 7. 2008
 Übergangsbestimmung
-
 Vereine müssen bestehende Vereinslokale für die Anerkennung als Ausnahme gemäss Artikel 3 Absatz 1
 Buchstabe g GGG bis zum 31. Dezember 2008 bei der Bewilligungsbehörde melden.
 29.10.2008 V
@@ -2734,3 +2733,5 @@ BAG 12–6, in Kraft am 1. 3. 2012
 18.9.2013 EV
 zur eidgenössischen Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen,
 BAG 13–80 (Art. 9), in Kraft am 1. 1. 2014
+7.5.2014 V
+BAG 14–48, in Kraft am 1. 8. 2014

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/108385/fr"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/108408/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -1007,15 +1007,16 @@ Art. 49 [Teneur du 22. 12. 1999]
 1 Le nombre de places de stationnement requises pour les véhicules à moteur et les cycles en vertu des
 
 articles 16 et 17 de la loi sur les constructions [RSB 721.0] se calcule sur la base des dispositions ci-après.
-2 La surface de plancher (SP) à partir de laquelle se calcule le nombre de places de stationnement
+2 Sont comptabilisées comme surface de plancher (SP) au sens des dispositions ci-dessous les surfaces
 
-comprend la surface utile principale et la surface de construction pour chaque logement. [Teneur du 25. 5.
-2011]
+utiles principales, les surfaces de dégagement et les surfaces de construction. Ne sont pas prises en
+compte les surfaces de dégagement consacrées au stationnement de véhicules, pas plus que les
+entrepôts qui ne sont ni ouverts au public, ni dotés de places de travail. [Teneur du 2. 7. 2014]
 3 Les places de stationnement aménagées sur du terrain ne faisant pas partie de l'immeuble doivent être
 
 garanties au moyen d'une opération au registre foncier. Les communes peuvent réglementer la garantie
-différemment.
 
+différemment.
 Art. 50 [Teneur du 22. 12. 1999]
 2. Véhicules à moteur
 2.1 Fourchette [Teneur du 22. 12. 1999]
@@ -1040,52 +1041,23 @@ requérant au contraire moins de place que la moyenne tels que motocycles.
 
 Art. 51 [Teneur du 22. 12. 1999]
 2.2 Logements [Teneur du 22. 12. 1999]
-1 La fourchette suivante est appliquée en matière de logements:
+1 La fourchette suivante est appliquée en matière de logements: [Teneur du 7. 5. 2014]
 
-Nombre de logements
+a
 
-SP [Teneur du 25. 5. 2011] de
-120 m² au plus
+pour un logement, de une à quatre places de stationnement,
 
-SP [Teneur du 25. 5. 2011] de
-plus de 120 m²
+b
 
-1
+pour deux logements, de une à cinq places de stationnement,
 
-1 à 3 places de stationnement
+c
 
-1 à 4 places de stationnement
+pour trois logements, de deux à sept places de stationnement.
 
-2
+2 A partir de quatre logements, la fourchette est de 0,5 à 2 places de stationnement par logement. [Teneur
 
-2 à 4 places de stationnement
-
-2 à 5 places de stationnement
-
-3
-
-3 à 5 places de stationnement
-
-3 à 7 places de stationnement
-
-4
-
-4 à 6 places de stationnement
-
-4 à 8 places de stationnement
-
-5
-
-5 à 7 places de stationnement
-
-5 à 10 places de stationnement
-
-2 A partir de six logements, la fourchette est la suivante:
-
-par logement d'une SP [Teneur du 25. 5. 2011] de 0,75 à 1,25 place de stationnement
-120 m² au plus
-par logement d'une SP [Teneur du 25. 5. 2011] de 1 à 2 places de stationnement
-plus de 120 m²
+du 7. 5. 2014]
 3 Les places de stationnement liées au logement se calculent séparément de celles qui sont destinées
 
 aux autres affectations au sens des articles 52 et 53.
@@ -1213,54 +1185,82 @@ c
 
 possibilités de desserte par les transports publics.
 
-Art. 54a [Introduit le 22. 12. 1999]
-3. Cycles
+Art. 54a [Teneur du 7. 5. 2014]
+2.6 Zones résidentielles totalement ou partiellement interdites à la circulation
+2.6.1 Concept de mobilité [Teneur du 7. 5. 2014]
+1 Il peut être dérogé à la limite inférieure de la fourchette prévue à l'article 51 pour les ensembles
+
+d'habitation comptant au moins dix logements destinés à des personnes ne possédant que très peu ou
+pas de véhicules à moteur.
+2 Un besoin réduit en places de stationnement doit être établi par le maître d'ouvrage dans un programme
+
+qui présente les offres de transports publics existantes et projetées ainsi qu'une assurance à long terme
+de l'utilisation minimale des places de stationnement et les modalités de contrôle de cette utilisation
+(concept de mobilité).
+3 Le nombre minimal de places de stationnement est défini d'après le concept de mobilité et la qualité de
+
+la desserte par les transports publics. Dans tous les cas, un nombre raisonnable de places de
+stationnement doit être mis à la disposition des visiteurs, des personnes handicapées, des services
+d'urgence, du transport de marchandises et autres.
+Art. 54b [Introduit le 7. 5. 2014]
+2.6.2 Application du concept de mobilité
+1 Lorsque les propriétaires fonciers ou leurs locataires ne se conforment pas aux prescriptions du concept
+
+de mobilité pendant plus de trois mois, l'autorité communale de police des constructions fixe aux
+propriétaires fonciers responsables un délai raisonnable pour rétablir l'état conforme au droit.
+2 Si l'état conforme au droit n'est pas rétabli à l'échéance du délai fixé, la commune peut prélever auprès
+
+des propriétaires fonciers responsables une taxe de remplacement pour chaque place de stationnement
+occupée, conformément à l'article 18, lettre c LC.
+3 Le retour au respect du concept de mobilité suite à la renonciation au véhicule ou au changement de
+
+locataire ou de propriétaire ne donne aucun droit au remboursement de la taxe de remplacement déjà
+acquittée.
+Art. 54c [Introduit le 7. 5. 2014]
+3. Cycles et cyclomoteurs
 1 Le nombre suivant de places de stationnement sera, au minimum, aménagé pour les cycles et les
 
 cyclomoteurs:
 Logements
 
-par logement d'une SP [Teneur
-du 25. 5. 2011] de 70 m² au plus
-par logement d'une SP [Teneur
-du 25. 5. 2011] de plus de 70 m²
+par logement
 
 2
-3
 
 Industrie, artisanat, tertiaire,
 hôtels
 
-par 100 m² de SP [Teneur du 25. 2
+par 100 m2 de SP
+
+2
 
 Achats, loisirs, culture et
 restaurants
 
-par 100 m² de SP [Teneur du 25. 3
+par 100 m2 de SP
+
+3
 
 Hôpitaux, foyers
 
-par 100 m² de SP [Teneur du 25. 1
+par 100 m2 de SP
 
-5. 2011]
-5. 2011]
-5. 2011]
+1
 
 Ecoles
 
-par 100 m² de SP [Teneur du 25. 10
-5. 2011]
+par 100 m2 de SP
 
-2 Les places de stationnement seront disposées de façon à pouvoir être atteintes par un chemin d'accès
+10
 
-court et sûr. La moitié d'entre elles au moins seront couvertes.
-3 Il y a circonstances particulières justifiant une dérogation au nombre prévu par l'alinéa 1 lorsque,
+2 Les places de stationnement doivent être disposées de façon à pouvoir être atteintes par un chemin
 
-notamment, la part du trafic cycliste est nettement supérieure ou inférieure à la moyenne, par exemple en
+d'accès court et sûr. La moitié d'entre elles au moins sont couvertes.
+3 Il y a circonstances particulières justifiant une dérogation au nombre prévu par l'alinéa 1 lorsque, en
+
+particulier, la part du trafic cycliste est nettement supérieure ou inférieure à la moyenne, par exemple en
 raison des affectations prévues ou de la topographie. Les normes de l'Association suisse des
-professionnels de la route et des transports (VSS) peuvent être appliquées à titre complémentaire. [Teneur
-du 24. 6. 2009]
-
+professionnels de la route et des transports (VSS) peuvent être appliquées à titre complémentaire.
 Art. 55
 4. Obstacles à l'exécution de l'obligation d'aménager des places de stationnement [Teneur du 22. 12. 1999]
 1 L'autorité chargée de l'octroi du permis de construire libère dans la mesure requise, le maître de
@@ -1304,7 +1304,6 @@ Art. 57
 1 Les règles de l'art reconnues doivent être observées lors de la construction des bâtiments et
 
 installations. Ni les travaux de construction, ni la présence ou l'exploitation de bâtiments et d'installations
-
 ne doivent constituer un danger pour les personnes et les choses.
 2 Les dispositions de la présente ordonnance, les prescriptions de la législation spéciale ainsi que les
 
@@ -1354,6 +1353,7 @@ couloirs importants, des cages d'escalier, des abris de protection civile, des s
 des installations de ventilation éventuellement nécessaires. Elle doit en tout temps être en état de
 fonctionner.
 Art. 61
+
 5. Bâtiments présentant des dangers d'exploitation particuliers
 1 L'autorité de la police des constructions peut, pour assurer la sécurité et l'hygiène des usagers, exiger
 
@@ -1368,7 +1368,6 @@ toilettes.
 permis de construire.
 X. Hygiène
 Art. 62
-
 1. Principe; prescriptions déterminantes
 1 Les bâtiments et installations, s'ils sont utilisés correctement, ne doivent pas nuire à la santé des
 
@@ -1419,6 +1418,7 @@ possibilité d'en aménager une. Ils doivent être isolés contre les déperditi
 2 Les prescriptions de la législation sur l'énergie sont applicables pour le chauffage et l'isolation; celles de
 
 la législation sur la protection de l'environnement sont en outre applicables pour le chauffage.
+
 Art. 66
 3.3 Protection contre l'humidité
 1 Les locaux d'habitation et de travail doivent être construits sur un sous-sol ou être suffisamment isolés
@@ -1485,6 +1485,7 @@ femmes et réservés aux artistes de variétés.
 
 XI. Mesures d'hygiène et prévention des accidents sur les chantiers
 Art. 70
+
 1. Généralités
 1 Les dispositions suivantes, ainsi que les prescriptions de la Confédération et de la CNA sont applicables
 
@@ -1500,7 +1501,6 @@ du 26. 2. 2003] sont réservées.
 Art. 71
 2. Logements d'ouvriers sur les chantiers
 2.1 Exigences générales
-
 1 Les logements d'ouvriers sur les chantiers (baraquements) doivent être suffisamment isolés contre
 
 l'humidité, le froid et le bruit; ils doivent pouvoir être aérés convenablement et être parfaitement éclairés et
@@ -1651,6 +1651,7 @@ Art. 77
 2 Les ouvriers doivent disposer d'un nombre suffisant de lavabos sur le chantier ou à une distance
 
 raisonnable de celui-ci.
+
 3 Des toilettes en nombre suffisant avec des urinoirs doivent être mises à disposition. Elles doivent être
 
 conformes aux dispositions suivantes:
@@ -1722,6 +1723,7 @@ Art. 81
 5.4 Descente dans des puits, canaux, etc.
 Avant toute descente dans un puits, un canal, une fosse ou autre, les précautions suivantes doivent
 notamment être prises:
+
 a
 
 seuls des ouvriers qualifiés, avec des organes sensoriels normalement développés, peuvent
@@ -1815,7 +1817,6 @@ réservée.
 
 appartements ou sur les locaux de travail principaux (art. 63, 2e al.), et qui sont situés aux étages
 desservis par l'ascenseur, doivent aussi être accessibles en fauteuil roulant; les portes doivent avoir au
-
 minimum 80 cm de largeur.
 Art. 87
 3. Bâtiments et installations ouverts au public
@@ -1878,6 +1879,7 @@ fauteuil roulant.
 4 La voie publique ne doit comporter aucune installation dangereuse pour les aveugles et les mal-voyants,
 
 telle que vitrines aux arêtes aiguës, distributeurs automatiques, poteaux et panneaux indicateurs. Aucun
+
 matériau souple (chaîne ou autre) ne peut être utilisé pour les garde-corps et les barrières.
 XIII. Protection contre les nuisances
 Art. 89
@@ -1974,7 +1976,6 @@ il reste un nombre de trajets suffisant dans le crédit global pour les sites d�
 2 L’attribution d’un crédit de trajets au sens de l’alinéa1 est exclu pour des affectations liées aux achats ou
 
 aux loisirs dans les sites prévus à l’article 91d.
-
 Art. 91d [Introduit le 24. 6. 2009]
 4. Sites dans les agglomérations de Berne, Bienne et Thoune
 L’autorité d’édiction du plan d’affectation ou l’autorité d’octroi du permis de construire attribue un crédit de
@@ -2026,6 +2027,7 @@ après avoir entendu l‘organe spécialisé prévu à l’article 91e, de mesur
 conforme à la loi (art. 46 LC), telles que la gestion des places de stationnement ou des prescriptions
 relatives à l’exploitation.
 XIV. Notions de la législation sur les constructions et sur l'aménagement du territoire
+
 Art. 92
 1. Degré de l'affectation
 1.1 Généralités
@@ -2056,7 +2058,6 @@ d
 l'indice de surface verte.
 
 Art. 93 à 98
-
 ... [Abrogés le 25. 5. 2011]
 Art. 99
 ... [Abrogé le 26. 10. 1994]
@@ -2118,7 +2119,6 @@ permis de construire (art. 37, lit. c LC [RSB 721.0]).
 3 Il est le service compétent de la Direction de la justice, des affaires communales et des affaires
 
 ecclésiastiques [Teneur du 25. 5. 2005]
-
 a
 
 pour dresser la liste des services spécialisés cantonaux selon l'article 22, 1er alinéa du décret
@@ -2179,6 +2179,7 @@ tâches prévues à l'article 49 du décret concernant la procédure d'octroi du
 2 L'utilisation des données est régie par la législation sur la protection des données.
 
 Art. 105
+
 6. Validité du permis de construire pour les ayants cause (art. 42, 1er al. LC) [Ancien titre marginal 5]
 1 Sont accordés, eu égard à des conditions prouvées au sens de l’article 42, alinéa1 LC, les permis de
 
@@ -2246,6 +2247,7 @@ Art. 109
 1 La procédure applicable pour édicter, modifier et abroger des plans et prescriptions est régie par les
 
 articles 58 à 63 de la loi sur les constructions [RSB 721.0], et par les dispositions d'application ci-après.
+
 2 Dans leurs prescriptions, les communes peuvent
 
 a
@@ -2270,7 +2272,6 @@ chaussées est habilité à créer des zones réservées pour les plans de route
 des eaux au sens de l'article 62 LC [RSB 721.0]. [Introduit le 29. 10. 1997]
 Art. 109a [Introduit le 10. 6. 1998]
 1.2 Demande préalable
-
 1 Au début des travaux d'aménagement, les communes peuvent demander à l'Office des affaires
 
 communales et de l'organisation du territoire de leur communiquer les consignes et les paramètres fixés
@@ -2357,7 +2358,6 @@ Art. 112
 
 rapport sur l'information et la participation de la population doivent être adressés en six exemplaires
 chacun à l'Office des affaires communales et de l'organisation du territoire [Teneur du 10. 11. 1993] ; celui-ci
-
 informe la commune de l'existence et de la nature des éléments faisant éventuellement obstacle à
 l'approbation.
 2 Une fois la décision prise par l'organe communal compétent, le conseil communal adresse le plan
@@ -2403,6 +2403,7 @@ le plan directeur l’état de la coordination et publie régulièrement la mise
 2 Les adaptations du plan directeur (art. 9, al. 2 LAT [RS 700]) sont effectuées selon la procédure prévue
 
 à l’article 104 de la loi sur les constructions [RSB 721.0]. La Direction de la justice, des affaires
+
 communales et des affaires ecclésiastiques requiert au besoin l’approbation du Conseil fédéral. [Teneur du
 25. 5. 2005]
 3 La Direction de la justice, des affaires communales et des affaires ecclésiastiques introduit la procédure
@@ -2419,7 +2420,6 @@ l’information et la participation de la population et des explications requise
 doivent être adressés à l’Office des affaires communales et de l’organisation du territoire, le nombre
 d’exemplaires étant fixé d’entente avec ce dernier, au cas par cas. Une copie de la lettre
 d’accompagnement est transmise à la préfecture. [Teneur du 14. 10. 2009]
-
 2 Pour les bâtiments et installations de nature particulière (art. 19 et 20 LC [RSB 721.0] ) et pour les plans
 
 de quartier pour les zones à planification obligatoire (art. 72, 3e al. et 92 ss. LC [RSB 721.0]), des
@@ -2546,6 +2546,7 @@ préalable et sans dépôt public.
 2 Avant la décision, un délai de dix jours au moins doit être imparti par lettre recommandée aux
 
 propriétaires fonciers, à moins qu'ils n'aient consenti par écrit à la modification.
+
 3 Les plans et prescriptions modifiés doivent être remis à l'Office des affaires communales et de
 
 l'organisation du territoire, le nombre d'exemplaires étant fixé d'entente avec ce dernier, pour qu'il les
@@ -2567,7 +2568,6 @@ d'opposition au sens de l'article 60 de la loi sur les constructions [RSB 721.0]
 mention de la volonté de procéder à la modification selon la procédure applicable pour la modification
 mineure de plans d'affectation. [Ancien alinéa 6]
 Art. 122a [Teneur du 10. 6. 1998]
-
 5. Renonciation à un plan de quartier après un concours de projets (art. 93,1er al., lit. b LC)
 1 Le Conseil-exécutif fixe par voie d’arrêté des règles de procédure garantissant la haute qualité du
 
@@ -2702,6 +2702,7 @@ Art. 124
 constructions
 Les articles cités ci-après de l'ordonnance du 26 novembre 1970 sur les constructions restent
 temporairement en vigueur, selon les modalités suivantes:
+
 a
 
 les articles 49 à 53, 56 à 59 et 61 à 78, jusqu'à ce que les prescriptions sur la protection contre
@@ -2726,7 +2727,6 @@ Appendice
 BL 1985/112; en vigueur dès le 1. 1. 1986
 Modifications
 11.2.1987 O
-
 BL 1987/83; en vigueur dès le 16. 4. 1987
 2.12.1992 O
 BL 1992/461; en vigueur dès le 31. 12. 1992
@@ -2759,6 +2759,7 @@ ROB 97–100; en vigueur dès le 1. 1. 1998
 10.6.1998 O
 ROB 98–41; en vigueur dès le 1. 9. 1998
 22.12.1999 O
+
 ROB 00–12; en vigueur dès le 1. 3. 2000
 Dispositions transitoires
 1. Les règlements communaux contraires aux nouvelles dispositions concernant les places de
@@ -2780,7 +2781,6 @@ reconnus par voie de décision par le service cantonal spécialisé comme des in
 de l'article 10d de la loi sur les constructions après examen préalable par ce même service.
 L'article 13a de la présente ordonnance est applicable à la procédure de publication, d'édiction et
 de recours.
-
 2. Monuments historiques dans les plans et prescriptions des communes
 Les plans et prescriptions des communes publiés avant le 1er janvier 1995 qui désignent des
 monuments historiques, des objets archéologiques et des objets relevant de la protection
@@ -2814,6 +2814,7 @@ administratives; en vigueur dès le 1. 1. 2009
 29.10.2008 O
 ROB 08–124 (art. 62); O sur les routes (OR); en vigueur dès le 1. 1. 2009
 29.10.2008 O
+
 ROB 08–125 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et
 de l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
 1.4.2009 O
@@ -2834,3 +2835,7 @@ ROB 12–6; en vigueur dès le 1. 3. 2012
 18.9.2013 Oi
 ROB 13–80 (art. 9); O portant introduction de l'ordonnance fédérale sur le cadastre des restrictions de
 droit public à la propriété foncière (OiOCRDP); en vigueur dès le 1. 1. 2014
+7.5.2014 O
+ROB 14–48; en vigueur dès le 1. 8. 2014
+2.7.2014 O
+ROB 14–67; en vigueur dès le 1. 8. 2014
