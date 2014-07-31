@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.26"
 title: "Convention collective de travail pour le métier de monteur électricien dans le canton de Genève"
 lang: "fr"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/170330/fr"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/170331/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30930"
 format: "pdf"
 ---
@@ -234,7 +234,7 @@ Art. Pause
 Une pause de 10 minutes est accordée le matin à 9 heures sur le lieu de travail.
 
 III Salaires et indemnités diverses
-Art. 3.01(1)
+Art. 3.01(3)
 
 Salaires
 
@@ -249,7 +249,7 @@ qualifiés
 
 Réassujettis :
 
-28,85 F
+29,25 F
 
 –
 
@@ -264,7 +264,7 @@ pendant la 2 e année qui suit l’apprentissage
 
 27,47 F
 
-télématicien :
+télématiciens :
 pendant la 1 re année qui suit l’apprentissage
 
 –
@@ -286,7 +286,7 @@ Aide-monteurs
 
 24,68 F
 
-Les salaires réels sont augmentés de 57 F par mois (pour un travail à temps complet) ou de 0,33 F de l’heure.
+Les salaires réels sont augmentés de 70 F par mois (pour un travail à temps complet) ou de 0,40 F de l’heure.
 Si pour une raison valable un travailleur ne pouvait exécuter un travail suffisant, le salaire serait établi par la Commission paritaire en accord avec l’employeur et le travailleur prévue
 à l’article 6.01.
 Le travail à la tâche est interdit. Des dérogations à ce principe peuvent être admises par la Commission paritaire.
@@ -1495,7 +1495,7 @@ Apprentis
 Les apprentis sont soumis à la présente CCT, à l’exception des dispositions suivantes :
 1.
 
-2.(1)
+2.(3)
 
 Texte de la CCT
 Art. 2.05
@@ -1520,7 +1520,7 @@ Vacances
 
 Art. 4.06
 
-Assurance maladie
+Assurance-maladie
 
 Art. 4.09
 
@@ -1532,7 +1532,7 @@ Retraite anticipée
 
 Rémunération des apprentis
 
-Les salaires d’apprentissage sont augmentés de 2,55% soit :
+Les apprentis sont rémunérés de la manière suivante :
 Apprentis installateurs électriciens CFC, télématiciens CFS, électriciens de montage CFF
 1 re année
 
@@ -1599,12 +1599,15 @@ Convention collective de travail pour le métier de monteur électricien dans le
 
 18.05.2011
 24.04.2013
+18.06.2014
 
 01.08.2011
 01.07.2013
+01.08.2014
 
 a. ad 2.04, 4.01d, 4.02 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de
 fête légale et les jours fériés du 10.05.1844)
 Modifications :
 1. n.t. : 3.01, annexe I/2.
 2. n.t. : 4.06/c; a. : 4.06/b
+3. n.t. : 3.01, annexe I/2.
