@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "810.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/70776/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/70777/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14017"
 format: "pdf"
 ---
@@ -402,13 +402,14 @@ des kantonalen Katastrophen- und Nothilfegesetzes .
 Art. 28
 Der Kanton richtet für alle Schulen einen schulärztlichen Dienst Schulärztlicher
 und eine Schulzahnklinik ein. Der Anspruch auf Behandlung in der Dienst,
-Schulzahnklinik besteht während der Dauer des Kindergartens und Schulzahnklinik
-der Schulpflicht.
+11)
+Schulzahnklinik
+Schulzahnklinik besteht während der Dauer der Schulpflicht.
 1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2015
 
 9
 
@@ -843,20 +844,13 @@ Fussnoten:
 6) SR 311.0.
 7) SHR 210.100.
 8) SHR 172.200.
-9) In Kraft getreten am 1. Januar 2013, (Amtsblatt 2012, S.
+9) In Kraft getreten am 1. Januar 2013 (Amtsblatt 2012, S.
 1948).
 10) Amtsblatt 2012, S. 1929.
+11) Fassung gemäss KRB vom 20. Januar 2014, in Kraft getreten am 1. August 2014 (Amtsblatt 2014, S. 131, S. 856).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2015
 
 19
-
-810.100
-
-20
-
-Gesundheitsgesetz (GesG)
-
-Schaffhauser Rechtsbuch 1997
