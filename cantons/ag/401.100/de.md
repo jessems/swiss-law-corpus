@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/1881/show_as_json"
+version: "2014-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/2008/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schulgesetz
 
-Vom 17.03.1981 (Stand 01.01.2014)
+Vom 17.03.1981 (Stand 01.08.2014)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -120,7 +120,7 @@ beschliesst:
 
 ###### § 11 Gliederung
 
-<sup>1</sup> Die Volksschule gliedert sich in die Primarschule von 5 Jahren und die Oberstufe von 4 Jahren. \*
+<sup>1</sup> Die Volksschule gliedert sich in den Kindergarten von zwei Jahren, die Primarschule von sechs Jahren und die Oberstufe von drei Jahren. \*
 
 ###### § 12 Unterricht
 
@@ -146,11 +146,11 @@ beschliesst:
 
 ###### § 14 Schülerzahl der Abteilungen
 
-<sup>1</sup> Die Schülerzahl der Abteilungen soll dem Lehrer die besondere Förderung des einzelnen Kindes ermöglichen. Sie wird vom Regierungsrat nach Anhören des Erziehungsrates festgelegt, darf jedoch auf die Dauer an der Primarschule 28, an der Oberstufe 25 beziehungsweise an Realschulen von Oberstufenzentren 22 Schüler nicht übersteigen. \*
+<sup>1</sup> Die Schülerzahl der Abteilungen soll den Lehrpersonen die Förderung des einzelnen Kinds ermöglichen. Sie wird vom Regierungsrat festgelegt, darf jedoch auf die Dauer am Kindergarten, an der Primarschule, an der Bezirks- und Sekundarschule je 25 sowie an der Realschule 22 Schülerinnen und Schüler nicht übersteigen. \*
 
-<sup>2</sup> Für Abteilungen mit mehreren Schülern, die besondere Betreuung erfordern, und für mehr als zweiklassige Abteilungen kann das Erziehungsdepartement[^2] kleinere Schülerzahlen bewilligen.
+<sup>2</sup> Der Regierungsrat kann im Hinblick auf einen pädagogisch sinnvollen und wirtschaftlich effizienten Ressourceneinsatz an den Schulen die minimale Schülerzahl der Abteilung regeln. \*
 
-<sup>3</sup> Das Departement Bildung, Kultur und Sport verteilt die Ressourcen für die Einschulungsklassen, Kleinklassen, Werkjahre, Berufswahljahre sowie Integrations- und Berufsfindungsklassen der Volksschule aufgrund der durch den Regierungsrat definierten Zuteilungskriterien. Diese umfassen insbesondere die pädagogischen Kriterien, die regionale Verteilung der schulischen Angebote und die finanziellen Ressourcen. \*
+<sup>3</sup> … \*
 
 ###### § 14a \* Ressourcenzuteilung
 
@@ -175,6 +175,14 @@ beschliesst:
 <sup>5</sup> Schülerinnen und Schüler mit Behinderungen, für die der Besuch des Unterrichts mit geeigneter Unterstützung möglich und vertretbar ist, können im Kindergarten, in tragfähigen Regel-, Einschulungs- oder Kleinklassen gefördert werden. \*
 
 <sup>6</sup> Der Regierungsrat regelt die Einzelheiten, insbesondere die Ressourcenzuteilung und die Modalitäten der Unterstützung durch Verordnung. \*
+
+###### § 15a \* Spezialklassen
+
+<sup>1</sup> Der Regierungsrat kann Gemeinden oder Gemeindeverbänden die Führung von regionalen Spezialklassen für Kinder und Jugendliche mit disziplinarischen oder sozialen Auffälligkeiten gestatten.
+
+<sup>2</sup> Die Zuteilung in eine Spezialklasse ist eine vorübergehende Massnahme für Schülerinnen und Schüler, welche die Regelklasse kurzfristig nicht zu tragen vermag.
+
+<sup>3</sup> Der Regierungsrat regelt die Aufnahme, Schulung und Wiedereingliederung von Schülerinnen und Schülern in regionalen Spezialklassen durch Verordnung.
 
 ###### § 16 Lehrmittel
 
@@ -224,19 +232,31 @@ beschliesst:
 
 <sup>1</sup> Die Oberstufe baut auf der Primarschule auf. Sie vermittelt eine allgemeine Bildung und vertieft und ergänzt damit die Grundlagen für Urteilsfähigkeit sowie für selbstständiges Denken und Handeln. Sie schafft bei allen Schülern die Voraussetzungen zur Aus- und Weiterbildung.
 
-###### § 22 \* Organisation
+###### § 21a \* Schulführung
 
-<sup>1</sup> Die Oberstufe wird in Oberstufenzentren zusammengefasst.
+<sup>1</sup> Die Abteilungen an der Oberstufe werden einklassig geführt. Das zuständige Departement kann Ausnahmen bewilligen.
 
-<sup>2</sup> Ein Oberstufenzentrum umfasst mindestens 8 Abteilungen. Der Regierungsrat kann Ausnahmen beschliessen.
+###### § 22 \* Organisation der Sekundar- und Realschulen \*
 
-<sup>3</sup> Die einzelnen Schulanlagen umfassen mindestens 4 Oberstufenabteilungen. \*
+<sup>1</sup> Die Real- und Sekundarschulen werden in Oberstufenzentren zusammengefasst. \*
 
-<sup>4</sup> Die Abteilungen der Oberstufe werden einklassig geführt. Das Departement Bildung, Kultur und Sport kann Ausnahmen beschliessen.
+<sup>2</sup> Ein Oberstufenzentrum umfasst mindestens sechs Real- und Sekundarschulabteilungen. Der Regierungsrat kann befristete Ausnahmen beschliessen. \*
+
+<sup>3</sup> Die einzelnen Schulanlagen umfassen mindestens drei Oberstufenabteilungen. \*
+
+<sup>4</sup> … \*
+
+###### § 22a \* Organisation der Bezirksschulen
+
+<sup>1</sup> Bezirksschulen müssen mindestens sechs Abteilungen umfassen.
+
+<sup>2</sup> Die einzelnen Schulanlagen müssen mindestens sechs Abteilungen umfassen.
+
+<sup>3</sup> Bezirksschulen können an Oberstufenzentren geführt werden.
 
 ###### § 23 Gliederung; Zusammenarbeit
 
-<sup>1</sup> Die Oberstufe umfasst die vierjährigen Typen Realschule, Sekundarschule und Bezirksschule sowie im vierten Jahr die zusätzlichen Angebote Berufswahljahr, Werkjahr sowie Integrations- und Berufsfindungsklasse Volksschule. Der Grosse Rat ist befugt, das zusätzliche Angebot zu erweitern. \*
+<sup>1</sup> Die Oberstufe umfasst die dreijährigen Typen Realschule, Sekundarschule und Bezirksschule sowie im dritten Jahr die zusätzlichen Angebote Berufswahljahr, Werkjahr sowie Integrations- und Berufsfindungsklasse Volksschule. Der Grosse Rat ist befugt, das zusätzliche Angebot zu erweitern. \*
 
 <sup>2</sup> Die Lehrpläne und Lehrmittel der Schultypen sind aufeinander abzustimmen. Die Zusammenarbeit unter den Typen ist zu fördern. \*
 
@@ -250,7 +270,7 @@ beschliesst:
 
 <sup>1</sup> Die Realschule vermittelt eine breite Grundausbildung und schafft durch ein differenziertes Unterrichtsangebot die Voraussetzungen für eine berufliche Ausbildung.
 
-<sup>2</sup> Für Schüler mit lückenhaften Vorkenntnissen oder einseitiger Begabung bietet sie zusätzlichen Unterricht an.
+<sup>2</sup> … \*
 
 <sup>3</sup> … \*
 
@@ -258,7 +278,7 @@ beschliesst:
 
 <sup>1</sup> Die Sekundarschule vermittelt eine erweiterte Grundausbildung und schafft die Voraussetzungen für eine berufliche Ausbildung.
 
-<sup>2</sup> Für Schüler mit einseitiger Begabung bietet sie zusätzlichen Unterricht an.
+<sup>2</sup> … \*
 
 <sup>3</sup> … \*
 
@@ -366,7 +386,7 @@ beschliesst:
 
 <sup>2</sup> Bei vorsätzlichem unentschuldigtem Fernhalten des Kinds von der Schule bis höchstens drei Schultage werden die Eltern beziehungsweise Pflegeeltern von der Schulpflege gemahnt und im Wiederholungsfall mit einer Busse bestraft.
 
-<sup>3</sup> Wenn das Fernhalten gemäss Absatz 2 länger als drei Schultage dauert, erstattet die Schulpflege von Amtes wegen Strafanzeige bei der Staatsanwaltschaft für die Bezirke und nötigenfalls Meldung an die Kindes- und Erwachsenenschutzbehörde gemäss Art. 307 ff. des Schweizerischen Zivilgesetzbuchs (ZGB) vom 10. Dezember 1907[^3]. Die Eltern beziehungsweise Pflegeeltern sind mit einer Busse von mindestens Fr. 600.– bis höchstens Fr. 1'000.–, im Wiederholungsfall mit einer Busse von mindestens Fr. 1'000.– bis höchstens Fr. 2'000.–, zu bestrafen. \*
+<sup>3</sup> Wenn das Fernhalten gemäss Absatz 2 länger als drei Schultage dauert, erstattet die Schulpflege von Amtes wegen Strafanzeige bei der Staatsanwaltschaft für die Bezirke und nötigenfalls Meldung an die Kindes- und Erwachsenenschutzbehörde gemäss Art. 307 ff. des Schweizerischen Zivilgesetzbuchs (ZGB) vom 10. Dezember 1907[^2]. Die Eltern beziehungsweise Pflegeeltern sind mit einer Busse von mindestens Fr. 600.– bis höchstens Fr. 1'000.–, im Wiederholungsfall mit einer Busse von mindestens Fr. 1'000.– bis höchstens Fr. 2'000.–, zu bestrafen. \*
 
 ###### § 37a \* Strafkompetenz der Schulpflege; Rechtsmittel
 
@@ -378,7 +398,7 @@ beschliesst:
 
 <sup>4</sup> Gegen den Strafentscheid kann innert 20 Tagen nach Eröffnung bei der Bezirksgerichtspräsidentin beziehungsweise beim Bezirksgerichtspräsidenten als Einzelrichterin beziehungsweise als Einzelrichter schriftlich Beschwerde zum endgültigen Entscheid erhoben werden.
 
-<sup>5</sup> Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937[^4]. \*
+<sup>5</sup> Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937[^3]. \*
 
 ###### § 38 Unterrichtsbesuch; Dispensation; Urlaub \*
 
@@ -479,9 +499,9 @@ beschliesst:
 
 ###### § 48 Kantonalkonferenz
 
-<sup>1</sup> Die Lehrer aller öffentlichen Schulen des Kantons oder ihre Delegierten bilden die Kantonalkonferenz. Sie organisiert und konstituiert sich selbst; ihre Statuten bedürfen der Genehmigung durch das Erziehungsdepartement[^5].
+<sup>1</sup> Die Lehrer aller öffentlichen Schulen des Kantons oder ihre Delegierten bilden die Kantonalkonferenz. Sie organisiert und konstituiert sich selbst; ihre Statuten bedürfen der Genehmigung durch das Erziehungsdepartement[^4].
 
-<sup>2</sup> Die Kantonalkonferenz befasst sich mit Schulfragen von allgemeiner Bedeutung und begutachtet Schulangelegenheiten zuhanden des Erziehungsrates und des Erziehungsdepartementes[^6]. Sie hat das Recht der Antragstellung an Erziehungsrat und Erziehungsdepartement[^7].
+<sup>2</sup> Die Kantonalkonferenz befasst sich mit Schulfragen von allgemeiner Bedeutung und begutachtet Schulangelegenheiten zuhanden des Erziehungsrates und des Erziehungsdepartementes[^5]. Sie hat das Recht der Antragstellung an Erziehungsrat und Erziehungsdepartement[^6].
 
 <sup>3</sup> Sie hat das Vorschlagsrecht für die Wahl von vier Mitgliedern des Erziehungsrates.
 
@@ -500,7 +520,7 @@ beschliesst:
 - c) wiederholt durch ihr Verhalten die Sicherstellung des ordentlichen Schulbetriebs ernsthaft gefährdet haben;
 - d) sonst offensichtlich unfähig sind, genügenden Unterricht zu erteilen.
 
-<sup>2</sup> Das zuständige Departement erlässt eine beschwerdefähige Verfügung, wenn eine Weitermeldung gemäss Art. 12<sup>bis</sup> der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993[^8] notwendig erscheint.
+<sup>2</sup> Das zuständige Departement erlässt eine beschwerdefähige Verfügung, wenn eine Weitermeldung gemäss Art. 12<sup>bis</sup> der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993[^7] notwendig erscheint.
 
 ###### § 50b \* …
 
@@ -568,17 +588,17 @@ beschliesst:
 
 <sup>2</sup> Der Kreisschulverband übernimmt für seine Schulen die Rechte und Pflichten der beteiligten Gemeinden.
 
-<sup>3</sup> Für die Errichtung und die Organisation des Kreisschulverbandes gelten sinngemäss die einschlägigen Bestimmungen des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^9]. Die Kreisschulpflege tritt an die Stelle des Vorstandes oder sie bildet ein zusätzliches Organ.
+<sup>3</sup> Für die Errichtung und die Organisation des Kreisschulverbandes gelten sinngemäss die einschlägigen Bestimmungen des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^8]. Die Kreisschulpflege tritt an die Stelle des Vorstandes oder sie bildet ein zusätzliches Organ.
 
 ###### § 56a \* …
 
-###### § 57 \* Oberstufenzentren
+###### § 57 \* Oberstufenzentren und Bezirksschulen \*
 
-<sup>1</sup> Die Gemeinden einer Region arbeiten zusammen, wenn die organisatorischen Rahmenbedingungen dieses Gesetzes einer Gemeinde die eigenständige Errichtung und Führung eines Oberstufenzentrums nicht zulassen.
+<sup>1</sup> Die Gemeinden einer Region arbeiten zusammen, wenn die organisatorischen Rahmenbedingungen dieses Gesetzes einer Gemeinde die eigenständige Errichtung und Führung eines Oberstufenzentrums und einer Bezirksschule nicht zulassen oder wenn eine Zusammenarbeit im Hinblick auf einen lehrplangerechten und wirtschaftlichen Schulbetrieb als erforderlich erscheint. \*
 
-<sup>2</sup> Die Gemeinden, Regionalplanungsverbände und Schulräte der Bezirke planen gemeinsam unter Mithilfe des Kantons die Bildung von Schulkreisen für die Oberstufenzentren.
+<sup>2</sup> Die Gemeinden, Regionalplanungsverbände und Schulräte der Bezirke planen gemeinsam unter Mithilfe des Kantons die Bildung von Schulkreisen für Oberstufenzentren und Bezirksschulen. \*
 
-<sup>3</sup> Kommt es dabei zu keiner Einigung, legt der Regierungsrat die Schulkreise und Standorte fest.
+<sup>3</sup> Kommt es dabei zu keiner Einigung, legt der Regierungsrat die Schulkreise, die Standorte und die Art der Zusammenarbeit, namentlich die Zusammenlegung von Abteilungen, welche die Mindestschülerzahl unterschreiten, fest. \*
 
 <sup>4</sup> Die betroffenen Gemeinden regeln die Form der Zusammenarbeit unabhängig von der Anzahl Abteilungen in einer Gemeinde selbständig. Dabei kann ein Verband errichtet oder ein Vertrag abgeschlossen werden. \*
 
@@ -588,13 +608,13 @@ beschliesst:
 
 ###### § 57a \* Angebote für besondere schulische Bedürfnisse
 
-<sup>1</sup> Für die Koordination zwischen den Gemeinden im Bereich von besonderen schulischen Bedürfnissen im Sinne von § 15 dieses Gesetzes und von Sonderschulen gilt sinngemäss § 57.
+<sup>1</sup> Für die Koordination zwischen den Gemeinden im Bereich von besonderen schulischen Bedürfnissen gemäss § 15, bei der Führung von Spezialklassen gemäss § 15a und von Sonderschulen gilt sinngemäss § 57. \*
 
 ## 4.2. Privatschulen und private Schulung \*
 
 ###### § 58 \* Bewilligung; Nachweis des genügenden Unterrichts
 
-<sup>1</sup> Privatschulen, in denen Kinder ihre Schulpflicht erfüllen, bedürfen der Bewilligung des Erziehungsrats. Die Bewilligung von Sonderschulen richtet sich nach den Bestimmungen des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006[^10]. \*
+<sup>1</sup> Privatschulen, in denen Kinder ihre Schulpflicht erfüllen, bedürfen der Bewilligung des Erziehungsrats. Die Bewilligung von Sonderschulen richtet sich nach den Bestimmungen des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006[^9]. \*
 
 <sup>2</sup> Der Regierungsrat legt zur Sicherung einer den öffentlichen Schulen gleichwertigen Ausbildung die Bewilligungsvoraussetzungen fest. Die jeweilige Trägerschaft einer Privatschule muss vertrauenswürdig sein und Gewähr dafür bieten, dass die Schülerinnen und Schüler nicht Einflüssen ausgesetzt werden, die denjenigen Zielen der öffentlichen Schulen zuwiderlaufen, die sich aus der Präambel dieses Gesetzes ergeben.
 
@@ -674,7 +694,7 @@ beschliesst:
 
 <sup>2</sup> Der Grosse Rat legt die Zusammensetzung des Personalaufwands, die Berechnung sowie den Prozentsatz der Beteiligung gemäss Absatz 1 fest.
 
-<sup>3</sup> Bei Versetzungen in den vorzeitigen Ruhestand gemäss § 2 Abs. 2 des Dekrets über die Versetzung von Mitarbeitenden in den vorzeitigen Ruhestand zur Umsetzung von Stellenkürzungen vom 23. November 2004[^11] können die betreffenden Gemeinden an den Kosten beteiligt werden. Der Umfang bemisst sich am Prozentsatz, gemäss Absatz 2.
+<sup>3</sup> Bei Versetzungen in den vorzeitigen Ruhestand gemäss § 2 Abs. 2 des Dekrets über die Versetzung von Mitarbeitenden in den vorzeitigen Ruhestand zur Umsetzung von Stellenkürzungen vom 23. November 2004[^10] können die betreffenden Gemeinden an den Kosten beteiligt werden. Der Umfang bemisst sich am Prozentsatz, gemäss Absatz 2.
 
 <sup>4</sup> Der Kanton kann sich am Personalaufwand der Gemeinden oder Gemeindeverbände für weitere durch die Gesetzgebung vorgesehene Funktionen beteiligen. Der Grosse Rat regelt durch Dekret die Einzelheiten.
 
@@ -786,7 +806,7 @@ beschliesst:
 
 ###### § 79 Zusammensetzung und Wahl
 
-<sup>1</sup> Der Erziehungsrat besteht aus 11 Mitgliedern; den Vorsitz führt der Vorsteher des Erziehungsdepartementes[^12]; die übrigen Mitglieder werden vom Grossen Rat gewählt, 4 Mitglieder auf Vorschlag der Kantonalkonferenz.
+<sup>1</sup> Der Erziehungsrat besteht aus 11 Mitgliedern; den Vorsitz führt der Vorsteher des Erziehungsdepartementes[^11]; die übrigen Mitglieder werden vom Grossen Rat gewählt, 4 Mitglieder auf Vorschlag der Kantonalkonferenz.
 
 ###### § 80 Aufgaben
 
@@ -814,15 +834,15 @@ beschliesst:
 
 <sup>1</sup> Gegen Entscheide des Erziehungsrats kann innert 30 Tagen von der Zustellung an Beschwerde beim Regierungsrat geführt werden.
 
-## 7.4. Erziehungsdepartement[^13]
+## 7.4. Erziehungsdepartement[^12]
 
 ###### § 86 Aufgaben
 
-<sup>1</sup> Das Schul- und Bildungswesen des Kantons untersteht der Leitung des Erziehungsdepartementes[^14]. Es ist in allen Fragen zuständig, deren Behandlung nicht dem Regierungsrat, dem Erziehungsrat oder einer anderen Instanz durch Gesetz übertragen ist.
+<sup>1</sup> Das Schul- und Bildungswesen des Kantons untersteht der Leitung des Erziehungsdepartementes[^13]. Es ist in allen Fragen zuständig, deren Behandlung nicht dem Regierungsrat, dem Erziehungsrat oder einer anderen Instanz durch Gesetz übertragen ist.
 
 ###### § 86a \* Berichterstattung
 
-<sup>1</sup> Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Anzahl besetzter Stellen des dem Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002[^15] unterstellten Personals per Stichtag 1. November.
+<sup>1</sup> Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Anzahl besetzter Stellen des dem Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002[^14] unterstellten Personals per Stichtag 1. November.
 
 ###### § 87 \* …
 
@@ -852,7 +872,7 @@ beschliesst:
 
 ###### § 90 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Durch dieses Gesetz werden alle ihm widersprechenden Vorschriften aufgehoben, insbesondere das Schulgesetz vom 20. November 1940[^16] und das Gesetz über den Ausschluss der Jesuitenzöglinge von der Maturitäts- und Staatsprüfung vom 18. Dezember 1845[^17].
+<sup>1</sup> Durch dieses Gesetz werden alle ihm widersprechenden Vorschriften aufgehoben, insbesondere das Schulgesetz vom 20. November 1940[^15] und das Gesetz über den Ausschluss der Jesuitenzöglinge von der Maturitäts- und Staatsprüfung vom 18. Dezember 1845[^16].
 
 ###### § 90a \* …
 
@@ -861,6 +881,10 @@ beschliesst:
 ###### § 90c \* Einschulung
 
 <sup>1</sup> Der Gemeinderat entscheidet auf Antrag der Schulpflege über eine Staffelung der Verschiebung des Einschulungsstichtags gemäss § 4 Abs. 2. Die Verschiebung muss spätestens bis zum Schuljahresbeginn 2018/19 vollzogen sein.
+
+###### § 90d \* Organisation der Bezirksschulen
+
+<sup>1</sup> Die zum Zeitpunkt des Inkrafttretens von § 22a bestehenden Bezirksschulen mit weniger als sechs Abteilungen dürfen längstens acht Jahre weitergeführt werden, müssen aber mindestens drei Abteilungen umfassen.
 
 ###### § 91 Inkrafttreten
 
@@ -884,7 +908,7 @@ Sieber
 
 *Angenommen in der Volksabstimmung vom 27. September 1981.*
 
-*Inkrafttreten: 1. April 1982*[^18]*; §§ 42 und 43: 1. August 1984*[^19]
+*Inkrafttreten: 1. April 1982*[^17]*; §§ 42 und 43: 1. August 1984*[^18]
 
 Bd. 10 S. 529
 
@@ -1051,10 +1075,14 @@ Bd. 10 S. 529
 | 08.11.2011 | 01.08.2013 | § 9 | aufgehoben | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 10 Abs. 1 | geändert | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 10 Abs. 2 | eingefügt | 2012/7-04 |
+| 08.11.2011 | 01.08.2014 | § 11 Abs. 1 | geändert | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 12 Abs. 2 | aufgehoben | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 13 Abs. 1 | geändert | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 13 Abs. 2 | geändert | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 13 Abs. 3 | eingefügt | 2012/7-04 |
+| 08.11.2011 | 01.08.2014 | § 14 Abs. 1 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2014 | § 14 Abs. 2 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2014 | § 14 Abs. 3 | aufgehoben | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 14a | eingefügt | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 15 Abs. 1 | geändert | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 15 Abs. 2 | geändert | 2012/7-04 |
@@ -1072,6 +1100,16 @@ Bd. 10 S. 529
 | 08.11.2011 | 01.08.2013 | § 20 Abs. 1 | geändert | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 20 Abs. 2 | geändert | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 20 Abs. 3 | aufgehoben | 2012/7-04 |
+| 08.11.2011 | 01.08.2014 | § 21a | eingefügt | 2012/7-04 |
+| 08.11.2011 | 01.08.2014 | § 22 | Titel geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2014 | § 22 Abs. 1 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2014 | § 22 Abs. 2 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2014 | § 22 Abs. 3 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2014 | § 22 Abs. 4 | aufgehoben | 2012/7-04 |
+| 08.11.2011 | 01.08.2014 | § 22a | eingefügt | 2012/7-04 |
+| 08.11.2011 | 01.08.2014 | § 23 Abs. 1 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2014 | § 25 Abs. 2 | aufgehoben | 2012/7-04 |
+| 08.11.2011 | 01.08.2014 | § 26 Abs. 2 | aufgehoben | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 28 Abs. 3 | geändert | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 29 Abs. 2 | geändert | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 52 Abs. 1 | geändert | 2012/7-04 |
@@ -1079,6 +1117,10 @@ Bd. 10 S. 529
 | 08.11.2011 | 01.08.2013 | § 53 Abs. 1 | geändert | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 54 | aufgehoben | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 56a | aufgehoben | 2012/7-04 |
+| 08.11.2011 | 01.08.2014 | § 57 | Titel geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2014 | § 57 Abs. 1 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2014 | § 57 Abs. 2 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2014 | § 57 Abs. 3 | geändert | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 58b | Titel geändert | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 58b Abs. 1 | geändert | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 66 Abs. 1 | geändert | 2012/7-04 |
@@ -1096,12 +1138,15 @@ Bd. 10 S. 529
 | 08.11.2011 | 01.08.2013 | § 90a | aufgehoben | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 90b | aufgehoben | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 90c | eingefügt | 2012/7-04 |
+| 08.11.2011 | 01.08.2014 | § 90d | eingefügt | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 91 Abs. 2 | aufgehoben | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 91 Abs. 3 | aufgehoben | 2012/7-04 |
 | 08.11.2011 | 01.08.2013 | § 91 Abs. 4 | aufgehoben | 2012/7-04 |
 | 06.12.2011 | 01.01.2013 | § 37 Abs. 3 | geändert | 2012/6-03 |
 | 06.12.2011 | 01.01.2013 | § 38d Abs. 2 | geändert | 2012/6-03 |
 | 08.05.2012 | 01.01.2014 | § 74 Abs. 1 | geändert | 2013/7-01 |
+| 20.11.2013 | 01.08.2014 | § 15a | eingefügt | 2014/3-06 |
+| 02.07.2014 | 01.08.2014 | § 57a Abs. 1 | geändert | 2014/4-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1139,6 +1184,7 @@ Bd. 10 S. 529
 | § 10 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 10 Abs. 2 | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
 | § 11 Abs. 1 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
+| § 11 Abs. 1 | 08.11.2011 | 01.08.2014 | geändert | 2012/7-04 |
 | § 12 Abs. 2 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 13 Abs. 1 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
 | § 13 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
@@ -1146,7 +1192,10 @@ Bd. 10 S. 529
 | § 13 Abs. 3 | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
 | § 13a | 04.12.2007 | 01.08.2010 | eingefügt | 2010 S. 39 |
 | § 14 Abs. 1 | 11.01.2000 | 01.01.2003 | geändert | 2002 S. 329 |
+| § 14 Abs. 1 | 08.11.2011 | 01.08.2014 | geändert | 2012/7-04 |
+| § 14 Abs. 2 | 08.11.2011 | 01.08.2014 | geändert | 2012/7-04 |
 | § 14 Abs. 3 | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
+| § 14 Abs. 3 | 08.11.2011 | 01.08.2014 | aufgehoben | 2012/7-04 |
 | § 14a | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
 | § 15 | 17.03.1998 | 01.10.2000 | totalrevidiert | 1998 S. 175, 2000 S. 111 |
 | § 15 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
@@ -1157,6 +1206,7 @@ Bd. 10 S. 529
 | § 15 Abs. 5 | 02.05.2006 | 01.01.2007 | eingefügt | 2006 S. 131 |
 | § 15 Abs. 5 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 15 Abs. 6 | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
+| § 15a | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-06 |
 | § 16 Abs. 3 | 02.07.2002 | 01.01.2003 | eingefügt | 2002 S. 390 |
 | § 17 | 08.11.2011 | 01.08.2013 | Titel geändert | 2012/7-04 |
 | § 17 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
@@ -1171,12 +1221,22 @@ Bd. 10 S. 529
 | § 20 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 20 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 20 Abs. 3 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
+| § 21a | 08.11.2011 | 01.08.2014 | eingefügt | 2012/7-04 |
 | § 22 | 11.01.2000 | 01.01.2003 | totalrevidiert | 2002 S. 329 |
+| § 22 | 08.11.2011 | 01.08.2014 | Titel geändert | 2012/7-04 |
+| § 22 Abs. 1 | 08.11.2011 | 01.08.2014 | geändert | 2012/7-04 |
+| § 22 Abs. 2 | 08.11.2011 | 01.08.2014 | geändert | 2012/7-04 |
 | § 22 Abs. 3 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
+| § 22 Abs. 3 | 08.11.2011 | 01.08.2014 | geändert | 2012/7-04 |
+| § 22 Abs. 4 | 08.11.2011 | 01.08.2014 | aufgehoben | 2012/7-04 |
+| § 22a | 08.11.2011 | 01.08.2014 | eingefügt | 2012/7-04 |
 | § 23 Abs. 1 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
+| § 23 Abs. 1 | 08.11.2011 | 01.08.2014 | geändert | 2012/7-04 |
 | § 23 Abs. 2 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
 | § 23 Abs. 3 | 11.01.2000 | 01.01.2003 | geändert | 2002 S. 329 |
+| § 25 Abs. 2 | 08.11.2011 | 01.08.2014 | aufgehoben | 2012/7-04 |
 | § 25 Abs. 3 | 11.01.2000 | 01.01.2003 | aufgehoben | 2002 S. 329 |
+| § 26 Abs. 2 | 08.11.2011 | 01.08.2014 | aufgehoben | 2012/7-04 |
 | § 26 Abs. 3 | 11.01.2000 | 01.01.2003 | aufgehoben | 2002 S. 329 |
 | § 27 Abs. 3 | 11.01.2000 | 01.01.2003 | aufgehoben | 2002 S. 329 |
 | § 27a | 17.03.1998 | 01.08.1998 | eingefügt | 1998 S. 175 |
@@ -1242,10 +1302,15 @@ Bd. 10 S. 529
 | § 56a | 22.06.2004 | 01.03.2005 | totalrevidiert | 2005 S. 66 |
 | § 56a | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 57 | 11.01.2000 | 01.01.2003 | totalrevidiert | 2002 S. 329 |
+| § 57 | 08.11.2011 | 01.08.2014 | Titel geändert | 2012/7-04 |
+| § 57 Abs. 1 | 08.11.2011 | 01.08.2014 | geändert | 2012/7-04 |
+| § 57 Abs. 2 | 08.11.2011 | 01.08.2014 | geändert | 2012/7-04 |
+| § 57 Abs. 3 | 08.11.2011 | 01.08.2014 | geändert | 2012/7-04 |
 | § 57 Abs. 4 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
 | § 57 Abs. 5 | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
 | § 57 Abs. 6 | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
 | § 57a | 11.01.2000 | 01.01.2003 | eingefügt | 2002 S. 329 |
+| § 57a Abs. 1 | 02.07.2014 | 01.08.2014 | geändert | 2014/4-12 |
 | Titel 4.2. | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
 | § 58 | 01.03.2005 | 01.08.2005 | totalrevidiert | 2005 S. 254 |
 | § 58 Abs. 1 | 02.05.2006 | 01.01.2007 | geändert | 2006 S. 132 |
@@ -1314,26 +1379,26 @@ Bd. 10 S. 529
 | § 90b | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
 | § 90b | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 90c | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
+| § 90d | 08.11.2011 | 01.08.2014 | eingefügt | 2012/7-04 |
 | § 91 Abs. 2 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 91 Abs. 3 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 91 Abs. 4 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 
 [^1]: Vorzeitige Inkraftsetzung auf den 1. Dezember 2003 mit RRB vom 15. Oktober 2003 (AGS 2003 S. 250).
-[^2]: Heute: Departement Bildung, Kultur und Sport
-[^3]: SR 210
-[^4]: SR 311.0
+[^2]: SR 210
+[^3]: SR 311.0
+[^4]: Heute: Departement Bildung, Kultur und Sport
 [^5]: Heute: Departement Bildung, Kultur und Sport
 [^6]: Heute: Departement Bildung, Kultur und Sport
-[^7]: Heute: Departement Bildung, Kultur und Sport
-[^8]: SAR 400.700
-[^9]: SAR 171.100
-[^10]: SAR 428.500
-[^11]: AGS 2004 S. 352; aufgehoben (AGS 2004 S. 354)
+[^7]: SAR 400.700
+[^8]: SAR 171.100
+[^9]: SAR 428.500
+[^10]: AGS 2004 S. 352; aufgehoben (AGS 2004 S. 354)
+[^11]: Heute: Departement Bildung, Kultur und Sport
 [^12]: Heute: Departement Bildung, Kultur und Sport
 [^13]: Heute: Departement Bildung, Kultur und Sport
-[^14]: Heute: Departement Bildung, Kultur und Sport
-[^15]: SAR 411.200
-[^16]: AGS Bd. 3 S. 47; Bd. 7 S. 122; Bd. 8 S. 366; Bd. 10 S. 65
-[^17]: AGS Bd. 1 S. 87
-[^18]: RRB vom 7. Dezember 1981 (AGS Bd. 10 S. 553).
-[^19]: RRB vom 25. Juni 1984 (AGS Bd. 11 S. 335).
+[^14]: SAR 411.200
+[^15]: AGS Bd. 3 S. 47; Bd. 7 S. 122; Bd. 8 S. 366; Bd. 10 S. 65
+[^16]: AGS Bd. 1 S. 87
+[^17]: RRB vom 7. Dezember 1981 (AGS Bd. 10 S. 553).
+[^18]: RRB vom 25. Juni 1984 (AGS Bd. 11 S. 335).
