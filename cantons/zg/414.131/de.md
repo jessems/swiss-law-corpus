@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZG"
 number: "414.131"
-title: "Promotionsordnung für das Kantonale Gymnasium Menzingen"
+title: "Promotionsordnung für die Kantonsschule Menzingen"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/105418/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/105419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20141"
 format: "pdf"
 ---
@@ -13,11 +13,10 @@ Kanton Zug
 
 414.131
 
-Promotionsordnung für das Kantonale Gymnasium
-Menzingen
-Vom 26. Juni 2002 (Stand 1. August 2011)
+Promotionsordnung für die Kantonsschule Menzingen *
+Vom 26. Juni 2002 (Stand 1. August 2014)
 
-Die Schulkommission der Kantonsschule Zug und des Kantonalen Gymnasiums Menzingen,
+Die Schulkommission der Kantonalen Mittelschulen des Kantons Zug,
 gestützt auf § 5 Abs. 3 des Gesetzes über die kantonalen Schulen vom
 27. September 19901),
 beschliessen:
@@ -151,7 +150,8 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2002 in Kraft.
 2
-Die Bestimmungen von § 3 und § 4 Bst. b) gelten erstmals für Schülerinnen und Schüler, die im Schuljahr 2008/2009 in die erste Klasse des kantonalen Gymnasiums Menzingen eingetreten sind.
+Die Bestimmungen von § 3 und § 4 Bst. b gelten erstmals für Schülerinnen
+und Schüler, die im Schuljahr 2008/2009 in die erste Klasse der Kantonsschule Menzingen eingetreten sind. *
 
 4
 
@@ -168,6 +168,8 @@ Beschluss
 12.06.2008
 22.12.2008
 30.06.2010
+24.06.2014
+24.06.2014
 
 Inkrafttreten
 01.08.2002
@@ -179,6 +181,8 @@ Inkrafttreten
 01.08.2008
 01.01.2009
 01.08.2011
+01.08.2014
+01.08.2014
 
 Element
 Erlass
@@ -190,6 +194,8 @@ Erlass
 § 4 Abs. 1, b)
 §8
 § 3 Abs. 1, d)
+Erlasstitel
+§ 9 Abs. 2
 
 Änderung
 Erstfassung
@@ -200,6 +206,8 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
 geändert
 
 GS Fundstelle
@@ -212,6 +220,8 @@ GS 29, 789
 GS 29, 789
 GS 29, 1063
 GS 30, 527
+GS 2014/033
+GS 2014/033
 
 5
 
@@ -220,6 +230,7 @@ GS 30, 527
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
 § 3 Abs. 1, a)
 § 3 Abs. 1, b)
 § 3 Abs. 1, c)
@@ -228,11 +239,13 @@ Erlass
 § 4 Abs. 1, b)
 § 6 Abs. 2, a)
 §8
+§ 9 Abs. 2
 
 6
 
 Beschluss
 26.06.2002
+24.06.2014
 12.06.2008
 12.06.2008
 12.06.2008
@@ -241,9 +254,11 @@ Beschluss
 12.06.2008
 13.01.2003
 22.12.2008
+24.06.2014
 
 Inkrafttreten
 01.08.2002
+01.08.2014
 01.08.2008
 01.08.2008
 01.08.2008
@@ -252,6 +267,7 @@ Inkrafttreten
 01.08.2008
 01.01.2003
 01.01.2009
+01.08.2014
 
 Änderung
 Erstfassung
@@ -262,10 +278,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 27, 451
+GS 2014/033
 GS 29, 789
 GS 29, 789
 GS 29, 789
@@ -274,3 +293,4 @@ GS 30, 527
 GS 29, 789
 GS 27, 623
 GS 29, 1063
+GS 2014/033
