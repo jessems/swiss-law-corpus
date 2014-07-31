@@ -1,542 +1,417 @@
 ---
 jurisdiction: "OW"
 number: "419.11"
-title: "Verordnung über Ausbildungsbeiträge"
+title: "Verordnung über die Ausrichtung von Ausbildungsbeiträgen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/69265/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/69266/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13546"
 format: "pdf"
 ---
 
 419.11
 Verordnung
-über Ausbildungsbeiträge
+über die Ausrichtung von Ausbildungsbeiträgen
 (Stipendienverordnung)
-vom 23. April 1992 (Stand 1. Januar 2013)
-Der Kantonsrat des Kantons Obwalden erlässt,
-gestützt auf Artikel 29 und 72 der Kantonsverfassung vom 19. Mai 19681)
-und auf Artikel 66 und 67 des Schulgesetzes vom 28. Mai 19782),
-als Verordnung:
-1. Ausbildungsbeiträge
+vom 16. April 2014 (Stand 1. August 2014)
+Der Kantonsrat des Kantons Obwalden,
+gestützt auf Artikel 47 Absatz 2 des Bildungsgesetzes vom 16. Mai 2006 1),
+beschliesst:
+1. Allgemeine Bestimmungen
 Art. 1
+
+Ziel der Ausrichtung von Ausbildungsbeiträgen
+
+1
+
+Mit der Gewährung von Ausbildungsbeiträgen sollen insbesondere:
+a.
+die Chancengleichheit gefördert;
+b.
+der Zugang zur Bildung erleichtert;
+c.
+die Existenzsicherung während der Ausbildung unterstützt;
+d.
+die freie Wahl der Ausbildung und der Ausbildungsstätte gewährleistet und
+e.
+die Mobilität gefördert werden.
+Art. 2
 
 Grundsatz
 
 1
 
-Der Kanton leistet im Rahmen dieser Verordnung Beiträge in Form von
-Stipendien
-und/oder
-Darlehen
-an
-die
-Ausbildungsund
-Lebenshaltungskosten während der beruflichen Vor-, Aus- und
-Weiterbildung.
+Der Kanton leistet im Rahmen dieser Verordnung Ausbildungsbeiträge in
+Form von Stipendien und/oder Darlehen an die Ausbildungs- und Lebenshaltungskosten während der Erstausbildung auf der Sekundarstufe II (eingeschlossen Brückenangebote und Passerellen) sowie auf der Tertiärstufe und während der Zweitausbildung.
 2
 
-Die Ausbildungsfinanzierung ist in erster Linie Sache der Eltern und
-weiterer Personen, soweit die Gesetzgebung sie hiezu verpflichtet, sowie
-des Bewerbers. Der Kanton leistet nur Ausbildungsbeiträge, soweit die
-finanzielle Leistungsfähigkeit der genannten Personen nicht ausreicht.
-Art. 2
+Die Ausbildungsfinanzierung ist in erster Linie Sache der Erziehungsberechtigten und weiterer Personen, soweit die Gesetzgebung sie hierzu
+verpflichtet, sowie der Bewerberin bzw. des Bewerbers. Der Kanton leistet
+nur Ausbildungsbeiträge, soweit die finanzielle Leistungsfähigkeit der genannten Personen nicht ausreicht.
+1)
 
-Beitragsberechtigte Ausbildungen
+GDB 410.1
 
-1
-
-Beitragsberechtigte Ausbildungen sind:
-a.
-die
-anerkannte
-Vorbildung,
-die
-nach
-abgeschlossener
-obligatorischer Volksschulpflicht auf die berufliche Erstausbildung
-vorbereitet;
-b.
-die Erstausbildung an einer anerkannten Ausbildungsstätte, die als
-Grundausbildung über eine oder mehrere Stufen zu einem ersten
-anerkannten Berufsziel führt;
-
-1
-2
-
-GDB 101.0
-Heute Art. 47 Bildungsgesetz, GDB 410.1)
-
-OGS 1993, 22
+OGS 2014, 18
 
 419.11
-c.
-
-d.
-
-die Weiterbildung an einer anerkannten, weiterführenden
-Ausbildungsstätte, die das Erreichen einer nächsthöheren Stufe in
-einer bereits erlernten und abgeschlossenen Berufsrichtung
-ermöglicht und in der Regel auf der vorangegangenen
-Erstausbildung aufbaut;
-die Zweitausbildung an einer anerkannten Ausbildungsstätte,
-nachdem eine Erstausbildung mit Erfolg abgeschlossen wurde.
-
-2
-
-Die auf äusseren Umständen, wie Krankheit, Invalidität oder
-Arbeitslosigkeit, beruhende Umschulung von Berufsleuten kann als
-beitragsberechtigte Zweitausbildung anerkannt werden, soweit hiefür
-nicht Leistungen der Sozial- oder Kranken- und Unfallversicherung oder
-anderer Dritter erbracht werden.
-3
-
-An die Schulbildung während der obligatorischen Schulpflicht werden in
-der Regel keine Stipendien gewährt. Über Ausnahmen aus schulischen
-oder sozialen Gründen entscheidet das zuständige Departement.
-4
-
-Der Regierungsrat legt die beitragsberechtigten Ausbildungen im
-einzelnen fest. Er kann die Vorbildung, Erstausbildung, Weiterbildung,
-Zweitausbildung und Umschulung näher umschreiben.
 Art. 3
 
-Dauer der Beitragsleistung
+Definitionen
 
 1
 
-Ausbildungsbeiträge werden in der Regel bis zum Zeitpunkt
-ausgerichtet, da die Ausbildung ordentlicherweise abgeschlossen werden
-kann.
+Als Erstausbildung gilt jene Ausbildung, die auf der Sekundarstufe II und
+auf der Tertiärstufe zum angestrebten Berufsziel führt.
 2
 
-Wechselt der Beitragsempfänger die Ausbildungsrichtung, so kann die
-Dauer der Beitragsleistung verlängert werden.
-3
-
-Die Leistung von Ausbildungsbeiträgen kann je nach den besonderen
-Umständen erstreckt, beschränkt, verweigert oder mit besonderen
-Auflagen verbunden werden.
-4
-
-Die Beitragsverfügung gilt in der Regel für ein Jahr, auch wenn die
-Ausbildung länger dauert.
+Als Zweitausbildung gilt eine weitere Ausbildung auf derselben Ausbildungsstufe (ein weiterer Fähigkeitsausweis oder ein weiterer Bachelor
+oder Master).
 Art. 4
 
 Beitragsarten
 
 1
 
-Die Ausbildungsbeiträge können als Stipendien oder als Darlehen
-gewährt werden. Die beiden Beitragsarten können miteinander verbunden
-werden.
+Die Ausbildungsbeiträge werden in Form von Stipendien und Darlehen
+ausgerichtet.
 2
 
-Stipendien sind einmalige oder wiederkehrende Leistungen ohne
-Rückzahlungspflicht. Sie sollen dem Empfänger ermöglichen, eine
-Ausbildung aufzunehmen, fortzusetzen oder abzuschliessen.
-2
+Stipendien sind Beiträge, für die keine Rückzahlungspflicht besteht.
 
-419.11
 3
 
-Darlehen sind rückzahlungspflichtige Ausbildungsbeiträge und können
-als Ergänzung oder als Ersatz der Stipendien gewährt werden.
-Art. 5 *
+Darlehen sind Beiträge, die nach Abschluss oder Abbruch der Ausbildung zu verzinsen und zurückzuzahlen sind. Der Regierungsrat regelt die
+Verzinsung und die Rückzahlung in Ausführungsbestimmungen.
+4
 
-Grundsätze der Beitragsleistung
+Die beiden Beitragsarten können miteinander verbunden werden.
+
+2. Beitragsvoraussetzungen
+Art. 5
+
+Sachliche Voraussetzungen
+a. beitragsberechtigte Ausbildungen
 
 1
 
-Ausbildungsbeiträge werden nach den folgenden Grundsätzen gewährt:
-a.
-für die Schulbildung während der obligatorischen Schulpflicht sowie
-für die Vorbildung ausschliesslich als Stipendien;
-b.
-für die Erstausbildung und Weiterbildung als Stipendien, allenfalls in
-Verbindung mit Darlehen;
-c.
-für die Zweitausbildung bzw. Umschulung ausschliesslich als
-Darlehen.
+Als beitragsberechtigt gelten Ausbildungen auf der Sekundarstufe II und
+der Tertiärstufe (Tertiär A und B). Falls Art. 7 Abs. 4 dieser Verordnung angewendet wird, gelten auch Ausbildungen auf der Volksschulstufe als beitragsberechtigt.
 2
 
-An die Ausbildung von minderjährigen Stipendiaten werden nur
-Stipendien ausbezahlt. *
+Auf der Tertiärstufe sind höchstens zwei Ausbildungen beitragsberechtigt.
 3
 
-Stipendien werden bis zum vollendeten 30. Altersjahr entrichtet.
-
-4
-
-Das zuständige Departement kann in besonderen Fällen von diesen
-Grundsätzen abweichen.
+Der Regierungsrat umschreibt die Ausbildungsstufen und die beitragsberechtigten Ausbildungen in Ausführungsbestimmungen.
 Art. 6
+1
 
-Beitragsberechtigung
+b. anerkannte Ausbildungen
+
+Die beitragsberechtigten Ausbildungen gelten als anerkannt, wenn sie:
+a.
+zu einem vom Bund oder von den Vereinbarungskantonen schweizerisch anerkannten Abschluss führen;
+b.
+auf eine Ausbildung oder einen Abschluss vorbereiten, die vom
+Bund oder von den Kantonen anerkannt sind.
+2
+
+419.11
+2
+
+Ausbildungen im Ausland werden anerkannt, wenn sie die Anerkennungskriterien erfüllen.
+3
+
+Das Bildungs- und Kulturdepartement regelt die Anerkennung in
+Vollzugsrichtlinien.
+Art. 7
+
+Persönliche Voraussetzungen
+a. beitragsberechtigte Personen
 
 1
 
 Beitragsberechtigt sind:
 a.
-Schweizer
-Bürger
-und
-Ausländer
-mit
-kantonaler
-Niederlassungsbewilligung;
+Personen mit Schweizer Bürgerrecht und Wohnsitz in der Schweiz,
+unter Vorbehalt von Buchstabe b;
 b.
-von der Schweiz anerkannte Flüchtlinge und Staatenlose;
-c. * Bürger von Mitgliedstaaten der Europäischen Gemeinschaft, soweit
-sie gemäss dem Abkommen vom 21. Juni 1999 zwischen der
-Schweizerischen
-Eidgenossenschaft
-einerseits
-und
-der
-Europäischen Gemeinschaft anderseits über die Freizügigkeit in der
-Frage der Stipendien und Studiendarlehen den Schweizer Bürgern
-gleichgestellt sind.
+Schweizer Bürgerinnen und Bürger, deren Erziehungsberechtigte im
+Ausland leben oder die elternlos im Ausland leben, für Ausbildungen
+in der Schweiz, sofern sie an ihrem ausländischen Wohnsitz wegen
+fehlender Zuständigkeit nicht beitragsberechtigt sind;
+c.
+Personen mit ausländischem Bürgerrecht, die über eine Niederlassungsbewilligung (Bewilligung C) verfügen oder seit fünf Jahren in
+der Schweiz aufenthaltsberechtigt sind und über eine Aufenthaltsbewilligung (Bewilligung B) verfügen;
+d.
+in der Schweiz wohnhafte und von der Schweiz anerkannte Flüchtlinge und Staatenlose;
+e.
+Bürgerinnen und Bürger von EU-/EFTA-Mitgliedstaaten, soweit sie
+gemäss dem Freizügigkeitsabkommen2) bzw. dem EFTA-Übereinkommen3) zwischen der Schweizerischen Eidgenossenschaft einerseits und EU-/EFTA-Mitgliedsstaaten andererseits in der Frage der
+Stipendien und Studiendarlehen den Schweizer Bürgerinnen und
+Bürgern gleichgestellt sind sowie Bürgerinnen und Bürger aus Staaten, mit denen entsprechende internationale Abkommen geschlossen wurden.
 2
 
-Voraussetzung für die Beitragsgewährung ist ein stipendienrechtlicher
-Wohnsitz im Kanton.
-3
+Eine nach Absatz 1 beitragsberechtigte Person hat Anspruch auf Ausbildungsbeiträge, falls sie:
+a.
+die obligatorische Volksschulzeit abgeschlossen hat;
+b.
+die fachlichen Voraussetzungen für die Ausbildung erfüllt, insbesondere die Aufnahme- und Promotionsbedingungen;
+c.
+stipendienrechtlichen Wohnsitz im Kanton gemäss Art. 8 dieser Verordnung hat;
+d.
+einen finanziellen Bedarf gemäss Art. 9 bis 11 dieser Verordnung
+ausweist;
+2)
+3)
 
-Über Ausnahmen entscheidet das zuständige Departement.
-
-Art. 6a *
-
-Eignung der gesuchstellenden Person
-
-1
-
-Bei der Ausrichtung von Stipendien ist zu prüfen, ob die gesuchstellende
-Person für die Ausbildung geeignet ist.
-
+SR 0.142.112.681
+SR 0.632.31
 3
 
 419.11
-2
+e.
 
-Geeignet für die Ausbildung ist, wer die Aufnahme- und die
-Promotionsbestimmungen der Ausbildungsstätte erfüllt.
-Art. 7
-
-Stipendienrechtlicher Wohnsitz
-
-1
-
-Der stipendienrechtliche Wohnsitz eines Bewerbers befindet sich am
-zivilrechtlichen Wohnsitz3) seiner Eltern, des Inhabers der elterlichen
-Sorge
-oder
-am
-Sitz
-der
-zuständigen
-Kindesund
-Erwachsenenschutzbehörde. Volljährige Obwaldner Bewerber, die keine
-Eltern mehr haben, begründen den stipendienrechtlichen Wohnsitz am
-zivilrechtlichen Wohnsitz. *
-2
-
-Obwaldner Bürger, deren Eltern nicht in der Schweiz wohnen oder die
-elternlos im Ausland wohnen (Auslandschweizer), haben bei einer
-Ausbildung in der Schweiz stipendienrechtlichen Wohnsitz im Kanton
-Obwalden. Sind sie Bürger mehrerer Kantone, so sind sie im Kanton
-Obwalden stipendienberechtigt, sofern sie das obwaldnerische
-Bürgerrecht zuletzt erworben haben.
-3
-
-Volljährige Bewerber, die nach Abschluss einer Erstausbildung und vor
-Beginn der neuen Ausbildung während mindestens zwei Jahren im
-Kanton wohnhaft sowie aufgrund eigener Berufstätigkeit finanziell
-unabhängig waren, begründen dadurch den stipendienrechtlichen
-Wohnsitz im Kanton; einer Erstausbildung wird eine mindestens
-vierjährige vollzeitliche Berufstätigkeit gleichgestellt. Als Berufstätigkeit gilt
-auch die Führung eines Familienhaushaltes. *
-4
-
-Für volljährige, von der Schweiz anerkannte Flüchtlinge und
-Staatenlose, deren Eltern im Ausland Wohnsitz haben, ist der
-zivilrechtliche auch der stipendienrechtliche Wohnsitz. *
-5
-
-Der einmal erworbene stipendienrechtliche Wohnsitz bleibt bestehen,
-bis ein neuer begründet wird.
-6
-
-Der stipendienrechtliche Wohnsitz gilt auch für die Ausrichtung von
-Darlehen.
-7
+keine Ausbildungsbeiträge anderer Kantone oder Staaten bezieht.
 
 3
 
+Personen, die sich ausschliesslich zu Ausbildungszwecken in der
+Schweiz aufhalten, sind nicht beitragsberechtigt.
 4
 
-…*
-
-Art. 23 ff. ZGB (SR 210)
-
-419.11
+Das Bildungs- und Kulturdepartement kann in besonderen Fällen, insbesondere bei sozialen oder familiären Problemen, während der obligatorischen Schulzeit Ausnahmen bewilligen.
 Art. 8
 
-Berechnungsgrundsätze
+b. stipendienrechtlicher Wohnsitz
 
 1
 
-Für die Beitragshöhe sind massgebend:
+Die gesuchstellende Person hat stipendienrechtlichen Wohnsitz im
+Kanton, wenn:
 a.
-die finanziellen Verhältnisse des Bewerbers, seiner Eltern und
-allenfalls seines Ehegatten sowie anderer Personen, die gesetzlich
-verpflichtet sind, die Ausbildungskosten zu tragen oder sich daran
-zu beteiligen;
+die jetzigen oder zuletzt zuständigen Inhaber der elterlichen Sorge
+ihren zivilrechtlichen Wohnsitz im Kanton haben oder der Sitz der
+zuletzt zuständigen Kindes- und Erwachsenenschutzbehörde im
+Kanton liegt;
 b.
-die Ausbildungs- und notwendigen Lebenshaltungskosten.
+sie nach Abschluss der einen und vor Beginn der neuen Ausbildung
+während mindestens zwei Jahren ununterbrochen zivilrechtlichen
+Wohnsitz im Kanton hatte und gleichzeitig durch eigene Erwerbstätigkeit finanziell unabhängig war. Der abgeschlossenen Ausbildung
+wird eine mindestens vierjährige vollzeitliche Erwerbstätigkeit gleichgestellt. Die Führung des eigenen Familienhaushalts gilt als Erwerbstätigkeit;
+c.
+deren Erziehungsberechtigte im Ausland wohnen oder wenn sie elternlos im Ausland wohnt, aber das Obwaldner Bürgerrecht besitzt.
+Bei mehreren Kantonsbürgerrechten hat sie stipendienrechtlichen
+Wohnsitz im Kanton nur dann, wenn sie das Obwaldner Bürgerrecht
+zuletzt erworben hat.
 2
 
-Bei der Beurteilung der finanziellen Verhältnisse wird auf das steuerbare
-satzbestimmende Einkommen und Vermögen abgestellt.
+Für Flüchtlinge und Staatenlose gelten die bundesrechtlichen Vorschriften.
 3
 
-Die Ausbildungsbeiträge sind für alle Ausbildungsrichtungen nach den
-gleichen Berechnungsgrundsätzen zu ermitteln.
+Der einmal begründete stipendienrechtliche Wohnsitz einer Person
+bleibt bis zum Erwerb eines neuen stipendienrechtlichen Wohnsitzes bestehen.
 Art. 9
-
-Zumutbare Eigenleistung sowie Sonderfälle
-
 1
 
-Dem Bewerber, seinem Ehegatten, seinen Eltern und anderen
-Personen, die gesetzlich verpflichtet sind, die Ausbildungskosten zu
-tragen oder sich daran zu beteiligen, wird eine den Verhältnissen
-entsprechende Eigenleistung zugemutet.
-2
+c. finanzieller Bedarf
+1. Grundsatz
 
-Die finanzielle Leistungsfähigkeit der Eltern ist mitzuberücksichtigen,
-solange die Eltern gesetzlich unterhaltspflichtig sind. Bei Weiterbildungen
-und Zweitausbildungen ist die finanzielle Leistungsfähigkeit der Eltern bis
-zum erfüllten 25. Altersjahr des Bewerbers mitzuberücksichtigen. *
-3
+Die Ausbildungsbeiträge stellen einen Beitrag an den finanziellen Bedarf
+der gesuchstellenden Person dar.
 
-Befinden sich beide Ehegatten in Ausbildung, so
-Beitragsberechtigung für jeden Gatten getrennt festgesetzt.
-Art. 10
-
-wird
-
-die
-
-Auskunfts- und Mitteilungspflicht
-
-1
-
-Die Gesuchsteller haben alle erforderlichen Auskünfte zu erteilen oder
-die zuständigen Behörden und Amtsstellen zur Auskunftserteilung zu
-ermächtigen.
-2
-
-Die Empfänger von Ausbildungsbeiträgen sind verpflichtet, der
-zuständigen Amtsstelle den Unterbruch, den Abbruch sowie den Wechsel
-der Ausbildung mitzuteilen.
-3
-
-Sie müssen ferner auf Verlangen Auskünfte über den Verlauf der
-Ausbildung geben.
 4
 
-Darlehensnehmer müssen zudem den ordentlichen Abschluss der
-Ausbildung mitteilen.
+419.11
+Art. 10
 
+2. Berechnung des finanziellen Bedarfs
+
+1
+
+Bei der Berechnung des finanziellen Bedarfs wird von den vom Regierungsrat anerkannten durchschnittlichen Ausbildungs- und Lebenshaltungskosten sowie der zumutbaren Eigen- und Fremdleistung ausgegangen.
+2
+
+Den persönlichen, familiären und finanziellen Verhältnissen der gesuchstellenden Person wird Rechnung getragen.
+3
+
+Der Regierungsrat regelt die Berechnung des finanziellen Bedarfs in
+Ausführungsbestimmungen.
+Art. 11
+
+3. zumutbare Eigen- und Fremdleistung
+
+1
+
+Die zumutbare Eigen- und Fremdleistung bestimmt sich nach dem anrechenbaren Einkommen der gesuchstellenden Person, der Erziehungsberechtigten oder anderer gesetzlich zu Unterhalt verpflichteter Personen
+gemäss Absatz 2.
+2
+
+Das anrechenbare Einkommen wird gemäss Art. 7a der Verordnung zum
+Einführungsgesetz zum Krankenversicherungsgesetz 4) (Anspruch auf Prämienverbilligung) ermittelt. Bei steuerlichen Ermessensveranlagungen
+und bei fehlenden, nicht aktuellen oder nicht rechtskräftigen Steuerveranlagungen muss die gesuchstellende Person das anrechenbare Einkommen nachweisen.
+3
+
+Hat die gesuchstellende Person die Erstausbildung abgeschlossen und
+das 25. Altersjahr vollendet oder war sie vor Beginn der neuen Ausbildung
+während mindestens vier Jahren durch eigene Erwerbstätigkeit finanziell
+unabhängig oder führte sie den Haushalt der eigenen Familie, werden die
+zumutbaren Leistungen der Erziehungsberechtigten nur noch teilweise
+berücksichtigt.
+4
+
+Der Regierungsrat regelt weitere Einzelheiten zum anrechenbaren Einkommen, insbesondere zu Vollzeitausbildungen und zum Einbezug des
+Lernendenlohns, in Ausführungsbestimmungen.
+
+4)
+
+GDB 851.11
 5
 
 419.11
-5
+3. Ausbildungsbeiträge
+Art. 12
 
-Darlehensnehmer haben ferner allfällige Adressänderungen der
-zuständigen Amtsstelle innert zehn Tagen zu melden. Bei wiederholter
-Nichtbeachtung kann die sofortige Rückzahlung des ganzen Darlehens
-verlangt werden.
-Art. 11
-
-Kürzung, Verweigerung und Rückerstattung
+Form der Beitragsgewährung
 
 1
 
-Die zugesicherten Ausbildungsbeiträge können jederzeit gekürzt oder
-verweigert werden, wenn sich die Verhältnisse des Bewerbers ändern
-oder wenn dieser zu ernsthaften Klagen Anlass gibt.
-2
-
-Bei missbräuchlicher Verwendung der Ausbildungsbeiträge oder bei
-Verletzung der Mitteilungspflicht ist der Bewerber verpflichtet, diese ganz
-oder teilweise zurückzuerstatten.
-Art. 12 *
-
-Freiwillige Rückzahlung
-
-1
-
-Freiwillige Rückzahlungen
-gutgeschrieben.
+Die Ausbildungsbeiträge werden wie folgt gewährt:
+a.
+für die Erstausbildung auf der Sekundarstufe II ausschliesslich in
+Form von Stipendien;
+b.
+für die Erstausbildung auf der Tertiärstufe in Form von Stipendien
+und Darlehen;
+c.
+für Zweitausbildungen ausschliesslich in Form von Darlehen.
 Art. 13
 
-von
-
-Stipendien
-
-werden
-
-dem
-
-Kanton
-
-Finanzierung
+Höhe der Beiträge
 
 1
 
-Die Stipendien und die Studiendarlehen werden alljährlich im Rahmen
-des vom Kantonsrat im Voranschlag festgesetzten Kredites ausgerichtet.
+Der Regierungsrat legt Höchst- und Mindestansätze für die Ausbildungsbeiträge sowie die Höhe der Ausbildungsbeiträge bei Teilzeitausbildungen
+in Ausführungsbestimmungen fest.
 2
 
-Der nach Abzug des Bundesbeitrages verbleibende Betrag eines
-Stipendiums wird vom Kanton getragen. *
-3
-
-…*
-
-2. Organe
+Er regelt das Verhältnis von Stipendien zu Darlehen für die Erstausbildung auf der Tertiärstufe in Ausführungsbestimmungen. Vom berechneten
+Ausbildungsbeitrag dürfen höchstens 20 Prozent als Darlehen ausbezahlt
+werden.
 Art. 14
 
-Zuständiges Departement
+Dauer der Beitragsgewährung
 
 1
 
-Dem zuständigen Departement obliegt die unmittelbare Aufsicht über
-den Vollzug der Vorschriften über die Ausbildungsbeiträge. Es
-entscheidet
-über
-die
-Anerkennung
-von
-beitragsberechtigten
-Ausbildungsstätten.
+Ausbildungsbeiträge werden in der Regel gewährt, bis die Ausbildung
+ordentlicherweise abgeschlossen werden kann. Verzögert sich der Abschluss, kann die Dauer der Beitragsgewährung in begründeten Fällen
+angemessen verlängert werden.
 2
 
-Die zuständige Amtsstelle verfügt im Rahmen dieser Verordnung und
-der
-Ausführungsbestimmungen
-über
-die
-Ausrichtung
-der
-Ausbildungsbeiträge im Einzelfall.
-Art. 15 *
-6
+Wird die Ausbildung vor dem Abschluss gewechselt, kann die Beitragsgewährung je nach den besonderen Umständen erstreckt, beschränkt,
+verweigert oder mit Auflagen verbunden werden.
+Art. 15
 
-…
+Mitteilungspflicht
+
+1
+
+Die gesuchstellende Person ist verpflichtet, der Fachstelle Ausbildungsbeiträge die nötigen Auskünfte vollständig und wahrheitsgetreu zu erteilen, soweit erforderlich zu belegen und eingetretene Änderungen umgehend mitzuteilen.
+2
+
+Wird die Mitteilungspflicht verletzt, können die Ausbildungsbeiträge gekürzt oder verweigert werden.
+
+6
 
 419.11
 Art. 16
+
+Rückerstattung
+
+1
+
+Die Ausbildungsbeiträge sind ganz oder teilweise zurückzuerstatten,
+wenn sie:
+a.
+durch unwahre oder unvollständige Angaben zu Unrecht erwirkt wurden;
+b.
+zweckwidrig verwendet wurden.
+4. Verfahren und Organisation
+Art. 17
+
+Gesuch
+
+1
+
+Das Gesuch um Ausbildungsbeiträge ist mit den nötigen Angaben und
+Unterlagen bei der Fachstelle Ausbildungsbeiträge einzureichen.
+2
+
+Der Regierungsrat regelt das Verfahren in Ausführungsbestimmungen.
+
+Art. 18
+
+Bildungs- und Kulturdepartement
+
+1
+
+Dem Bildungs- und Kulturdepartement obliegt die unmittelbare Aufsicht
+über den Vollzug der Vorschriften über die Ausbildungsbeiträge. Es erlässt Vollzugsrichtlinien.
+Art. 19
+
+Fachstelle Ausbildungsbeiträge
+
+1
+
+Die Fachstelle Ausbildungsbeiträge vollzieht diese Verordnung und trifft
+die erforderlichen Verfügungen, soweit nicht eine andere Behörde ausdrücklich zuständig ist.
+Art. 20
 
 Rechts- und Amtshilfe
 
 1
 
-Die Amtsstellen des Kantons und der Gemeinden sind gegenüber den
-mit dem Vollzug dieser Verordnung betrauten Behörden und Amtsstellen
-zur Rechts- und Amtshilfe verpflichtet.
-2
-
-Alle in Anwendung dieser Vorschrift gemeldeten oder festgestellten
-Tatsachen sind geheimzuhalten.
-3. Freiplätze
-Art. 17
-
-Zuweisung
-
+Die kantonalen und kommunalen Ämter und Behörden sind gegenüber
+der Fachstelle Ausbildungsbeiträge zur Rechts- und Amtshilfe verpflichtet,
+soweit dies für den Vollzug dieser Verordnung notwendig ist.
+5. Schluss- und Übergangsbestimmungen
+Art. 21
 1
 
-Das zuständige Departement weist die dem Kanton zustehenden
-Freiplätze zu, insbesondere jene im Borromäischen Kollegium in Mailand.
-4. Schlussbestimmungen
-Art. 18 *
+Vollzug
 
-…
+Der Regierungsrat erlässt die Ausführungsbestimmungen.
 
-Art. 19
+7
 
-Ausführungsbestimmungen
-
-1
-
-Der Regierungsrat regelt in Ausführungsbestimmungen insbesondere
-die Zuständigkeiten und Verfahren im einzelnen, die Rückzahlung und
-Verzinsung der Darlehen, die Berechnungsgrundlagen und die
-anerkannten Ausbildungen und Höchststipendien.
-Art. 20
+419.11
+Art. 22
 
 Übergangsbestimmung
 
 1
 
-Für Ausbildungsbeiträge, die vor dem Inkrafttreten dieser Verordnung
-zugesprochen worden sind, gilt weiterhin das bisherige Recht.
+Gesuche, die bei Inkrafttreten dieser Verordnung hängig sind, werden
+nach neuem Recht beurteilt.
 2
 
-Gesuche, die vor dem 28. Februar 2005 eingereicht werden, werden
-nach der damals geltenden Regelung entschieden. Der Gesuchsteller
-muss sich zum Zeitpunkt der Gesuchseinreichung in Ausbildung
-befinden. *
+Hängige Beschwerdeverfahren werden nach altem Recht zu Ende geführt.
+3
 
-7
-
-419.11
-Art. 21
-
-Aufhebung bisherigen Rechts
-
-1
-
-Die dieser Verordnung widersprechenden Bestimmungen werden
-aufgehoben, insbesondere die Verordnung über Ausbildungsbeiträge vom
-3. Februar 19724).
-Art. 22
-1
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 5)
+Der Regierungsrat erstattet dem Kantonsrat fünf Jahre nach Inkrafttreten
+dieser Verordnung Bericht über die Auswirkungen des Systemwechsels.
 
 Informationen zum Erlass
-Ursprüngliche Fundstelle: OGS 1993, 22
-geändert durch
-- Nachtrag vom 18. Dezember 1997, in Kraft seit 1. Januar 1998 (OGS
-1997, 116),
-- das Gesetz über die Aufgabenteilung zwischen Kanton und Gemeinden
-(Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
-(OGS 2001, 83),
-- das Gesetz über das Entlastungsprogramm (GAP) für den
-Staatshaushalt vom 2. Dezember 2004, in Kraft seit 1. Januar 2005 (OGS
-2004, 73),
-- das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
-(Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007
-(OGS 2007, 13),
-- das Gesetz über die Umsetzung der Neuverteilung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen
-(NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38),
-- den Anhang zum Nachtrag zum Gesetz betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1.
-Januar 2013 (OGS 2012, 29 und 43)
-
-4
-5
+Ursprüngliche Fundstelle: OGS 2014, 18
+Botschaft und Entwurf des Regierungsrats vom 17. Dezember 2013,
+Kantonsratssitzung vom 16. April 2014 (23.14.02)
+Aufgebobene Erlasse:
+Verordnung über Ausbildungsbeiträge vom 23. April 1992 (OGS 1993, 22,
+OGS 1997, 116, OGS 2001, 83, OGS 2004, 73, OGS 2007, 13, OGS
+2007, 38, OGS 2012, 29 und 43)
 
 8
-
-OGS 1974, 7
-Vom Regierungsrat auf 1. Oktober 1992 in Kraft gesetzt
 
 419.11
 
@@ -551,95 +426,15 @@ Element
 
 Fundstelle
 
-23.04.1992
-18.12.1997
-20.09.2001
-20.09.2001
-20.09.2001
-20.09.2001
-20.09.2001
-20.09.2001
-02.12.2004
-02.12.2004
-15.03.2007
-29.06.2007
-29.06.2007
-03.05.2012
-03.05.2012
-03.05.2012
-03.05.2012
+16.04.2014
 
-01.10.1992
-01.01.1998
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2005
-01.01.2005
-01.08.2007
-01.01.2008
-01.01.2008
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+01.08.2014
 
 Erlass
-Art. 9 Abs. 2
-Art. 7 Abs. 7
-Art. 12
-Art. 13 Abs. 2
-Art. 13 Abs. 3
-Art. 15
-Art. 18
-Art. 5
-Art. 20 Abs. 2
-Art. 7 Abs. 1
-Art. 6 Abs. 1, c.
-Art. 6a
-Art. 5 Abs. 2
-Art. 7 Abs. 1
-Art. 7 Abs. 3
-Art. 7 Abs. 4
 
 Erstfassung
-geändert
-aufgehoben
-totalrevidiert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
 
-OGS 1993, 22
-OGS 1997, 116
-OGS 2001, 83
-OGS 2001, 83
-OGS 2001, 83
-OGS 2001, 83
-OGS 2001, 83
-OGS 2001, 83
-OGS 2004, 73
-OGS 2004, 73
-OGS 2007, 13
-OGS 2007, 38
-OGS 2007, 38
-OGS 2012, 29
-OGS 2012, 29
-OGS 2012, 29
-OGS 2012, 29
+OGS 2014, 18
 
 9
 
@@ -657,93 +452,13 @@ Inkrafttreten
 Fundstelle
 
 Erlass
-Art. 5
-Art. 5 Abs. 2
-Art. 6 Abs. 1, c.
-Art. 6a
-Art. 7 Abs. 1
-Art. 7 Abs. 1
-Art. 7 Abs. 3
-Art. 7 Abs. 4
-Art. 7 Abs. 7
-Art. 9 Abs. 2
-Art. 12
-Art. 13 Abs. 2
-Art. 13 Abs. 3
-Art. 15
-Art. 18
-Art. 20 Abs. 2
 
-23.04.1992
-02.12.2004
-03.05.2012
-29.06.2007
-29.06.2007
-15.03.2007
-03.05.2012
-03.05.2012
-03.05.2012
-20.09.2001
-18.12.1997
-20.09.2001
-20.09.2001
-20.09.2001
-20.09.2001
-20.09.2001
-02.12.2004
+16.04.2014
 
-01.10.1992
-01.01.2005
-01.01.2013
-01.01.2008
-01.01.2008
-01.08.2007
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2002
-01.01.1998
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2005
+01.08.2014
 
 Erstfassung
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-totalrevidiert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
 
-OGS 1993, 22
-OGS 2004, 73
-OGS 2012, 29
-OGS 2007, 38
-OGS 2007, 38
-OGS 2007, 13
-OGS 2012, 29
-OGS 2012, 29
-OGS 2012, 29
-OGS 2001, 83
-OGS 1997, 116
-OGS 2001, 83
-OGS 2001, 83
-OGS 2001, 83
-OGS 2001, 83
-OGS 2001, 83
-OGS 2004, 73
+OGS 2014, 18
 
 10
