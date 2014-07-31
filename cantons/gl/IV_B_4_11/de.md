@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/4/11"
 title: "Reglement für die Abschlussprüfung an der Fachmittelschule Glarus"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/36904/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/36905/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7332"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 IV B/4/11
 Reglement für die Abschlussprüfung an der
 Fachmittelschule Glarus *
-Vom 29. April 2003 (Stand 1. August 2004)
+Vom 29. April 2003 (Stand 1. August 2014)
 
 Der Kantonsschulrat,
-gestützt auf Artikel 10 Absatz 3 der Schulordnung der Kantonsschule 1),
+gestützt auf Artikel 10 Absatz 4 der Schulordnung der Kantonsschule 1), *
 erlässt folgendes Reglement:
 Art. 1 *
 
@@ -58,7 +58,7 @@ Prüfungsfächer; Prüfungsarten
 
 1
 
-In jedem der folgenden Grundlagenfächer findet eine Prüfung statt:
+In jedem der folgenden Grundlagenfächer findet eine Prüfung statt: *
 a.
 Deutsch: schriftlich und mündlich;
 b.
@@ -69,14 +69,8 @@ d.
 Naturwissenschaften: schriftlich oder mündlich;
 e.
 Gesellschaftswissenschaften: schriftlich oder mündlich;
-f.
-Bildnerisches Gestalten bzw. Musik oder Sport: praktisch bzw. praktisch/mündlich.
-2
-Im gewählten berufsfeldbezogenen Bereich wird geprüft:
-a.
-Berufsfeld Gesundheit: Fach Humanbiologie schriftlich;
-b.
-Berufsfeld Erziehung: Fach Gestalten praktisch/schriftlich;
+f. * Berufsfeld Pädagogik: Musik praktisch/mündlich;
+
 1)
 
 GS IV B/4/2
@@ -86,24 +80,29 @@ SBE VIII/7 403
 1
 
 IV B/4/11
-c.
-Berufsfeld Kommunikation: Fach Informatik praktisch/schriftlich.
+g. * Berufsfeld Gesundheit und Berufsfeld Kommunikation und Information: Musik oder Sport praktisch/mündlich bzw. praktisch.
+Die Schulleitung legt fest, ob Geografie oder Geschichte geprüft wird, und
+entscheidet nach Rücksprache mit der Fachlehrperson über die Durchführung der Prüfung gemäss Buchstaben d und e.
+2
+Im gewählten berufsfeldbezogenen Bereich wird geprüft:
+a. * Berufsfeld Gesundheit: Humanbiologie schriftlich;
+b. * Berufsfeld Pädagogik: Gestalten praktisch;
+c. * Berufsfeld Kommunikation: Medienkunde schriftlich.
 3
-Die Kandidatinnen bzw. Kandidaten wählen am Ende des vorletzten Semesters die zu prüfenden Fächer.
+…… *
 Art. 6
 
 Umfang und Abnahme der Prüfungen
 
 1
 
-Die Prüfungen umfassen im Allgemeinen den Stoff der ganzen Unterrichtszeit. Es soll mehr Gewicht auf das Verständnis der Zusammenhänge als auf
+Die Prüfungen umfassen im Allgemeinen den Stoff der ganzen Unterrichts zeit. Es soll mehr Gewicht auf das Verständnis der Zusammenhänge als auf
 den Umfang der erworbenen Kenntnisse gelegt werden.
 2
-Die Prüfungen werden durch die Fachlehrpersonen der betreffenden Klassen ausgearbeitet und unter Beizug von Experten und Expertinnen abgenommen. Als Experten und Expertinnen wirken in erster Linie die Mitglieder
-der Maturitätsprüfungskommission.
+Die Prüfungen werden durch die Fachlehrpersonen der betreffenden Klassen ausgearbeitet und unter Beizug von Experten und Expertinnen abgenommen. Als Experten und Expertinnen wirken in erster Linie Maturitätsprüfungsexpertinnen und -experten. *
 Art. 7
 
-Schriftliche Prüfungen
+Rahmenbedingungen der Prüfungen *
 
 1
 
@@ -111,52 +110,43 @@ Eine schriftliche Prüfung dauert höchstens vier Stunden. Am gleichen Tag
 darf nur eine schriftliche Prüfung durchgeführt werden.
 2
 Die erlaubten Hilfsmittel werden von den prüfenden Lehrpersonen rechtzeitig bekanntgegeben.
-Art. 8
+3
+Eine mündliche Prüfung dauert pro Kandidatin bzw. Kandidat eine Viertelstunde. *
+4
+Im Sport und der Musik dauert die praktische bzw. praktisch/mündliche
+Prüfung pro Kandidatin bzw. Kandidat 15–20 Minuten. *
+5
+In den berufsfeldbezogenen Fächern dauern die Prüfungen je 3–4 Stunden. *
+Art. 8 *
 
-Mündliche Prüfungen
+……
 
-1
+Art. 9 *
 
-Eine mündliche Prüfung dauert pro Kandidatin bzw. Kandidat eine Viertelstunde.
-Art. 9
+……
 
-Praktische Prüfungen
+Art. 10 *
 
-1
+……
 
-Im Bildnerischen Gestalten (Grundlagenfach) dauert die Prüfung drei bis
-vier Stunden. Im Sport dauert die Prüfung pro Kandidatin bzw. Kandidat 15
-bis 20 Minuten.
-Art. 10
+Art. 11 *
 
-Praktisch/mündliche Prüfungen
+……
 
-1
+2
 
-In der Musik dauert die Prüfung pro Kandidatin bzw. Kandidat 15 bis
-20 Minuten.
-Art. 11
-
-Praktisch/schriftliche Prüfungen
-
-1
-
-In den berufsfeldbezogenen Fächern Gestalten und Informatik dauert die
-Prüfung je drei bis vier Stunden.
+IV B/4/11
 Art. 12
-1
 
 Selbstständige Arbeit
+
+1
 
 Das Thema der selbstständigen Arbeit wird zusammen mit einer Fachlehrperson der FMS vor den Frühlingsferien des zweiten Jahres festgelegt. *
 2
 Die selbstständige Arbeit kann einzeln oder im Team erarbeitet werden; sie
 ist mündlich zu präsentieren. *
-2
-
-IV B/4/11
 3
-
 Die Arbeit ist der betreuenden Lehrperson vor den Herbstferien des dritten
 Jahres abzugeben. Die mündliche Präsentation sowie die Bewertung müssen vor den Weihnachtsferien abgeschlossen sein.
 4
@@ -191,53 +181,60 @@ Ermittlung der Noten
 
 1
 
-Erfahrungsnote; in allen Fächern gemäss Artikel 5 ist die Zeugnisnote
+a. * Erfahrungsnote: in allen Fächern gemäss Artikel 5 ist die Zeugnisnote
 des letzten Schuljahres die Erfahrungsnote.
-b. * Prüfungsnote; in jedem geprüften Fach gilt die erteilte Note als Prüfungsnote. In den Sprachfächern ist die Prüfungsnote das Mittel aus
+b. * Prüfungsnote: in jedem geprüften Fach gilt die erteilte Note als Prüfungsnote. In den Sprachfächern ist die Prüfungsnote das Mittel aus
 den Noten der schriftlichen und der mündlichen Prüfung.
 c. * Noten des Fachmittelschulausweises:
-1.
-Das Mittel aus Erfahrungs- und Prüfungsnote wird nach der
-nächsten halben Note gerundet. Liegt es genau in der Mitte zwischen einer ganzen und einer halben Note, so wird aufgerundet.
-Die so ermittelte Note ist die Note des Fachmittelschulausweises
-im entsprechenden Fach.
+1. * In den geprüften Fächern wird das Mittel aus Erfahrungs- und
+Prüfungsnote nach der nächsten halben Note gerundet. Liegt es
+genau in der Mitte zwischen einer ganzen und einer halben Note,
+so wird aufgerundet. Die so ermittelte Note ist die Note des
+Fachmittelschulausweises im entsprechenden Fach.
 2.
 In Fächern, die nicht geprüft werden, ist die Erfahrungsnote die
 Note des Fachmittelschulausweises.
 3.
 Die Note der selbstständigen Arbeit gilt als Note des Fachmittelschulausweises.
-a.
+3
 
+IV B/4/11
 Art. 16 *
 
 Erteilung des Fachmittelschulausweises
 
 1
 
-Die Abschlussprüfung ist bestanden, wenn gleichzeitig
+Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig: *
 a.
 der Durchschnitt aus allen Noten des Fachmittelschulausweises mindestens 4,0 beträgt,
-3
-
-IV B/4/11
 b.
-c.
-
 höchstens drei Noten des Fachmittelschulausweises ungenügend sind
 und
+c.
 die Summe der Notenabweichungen von 4,0 nach unten nicht mehr als
 2,0 Punkte beträgt.
+Art. 16a * Fachmaturität
+1
 
+In den Berufsfeldern Gesundheit sowie Kommunikation und Information
+kann nach bestandenem Abschluss der FMS die Fachmaturität erlangt werden.
+2
+Bedingungen für die Fachmaturität sind:
+a.
+das erfolgreich absolvierte Praktikum;
+b.
+eine mindestens genügende Fachmaturitätsarbeit.
+3
+Die Fachmaturitätsarbeit wird von einer Fachlehrperson der FMS Glarus
+betreut und zusammen mit einer Fachperson aus der Praxis bewertet.
 Art. 17 *
 
 Entscheid
 
 1
 
-Der Entscheid über die Erteilung des Fachmittelschulausweises wird durch
-die Konferenz der Expertinnen und Experten sowie der Examinatorinnen und
-Examinatoren gefällt. Die Leitung der Konferenz übernimmt der Präsident
-oder die Präsidentin der Maturitätsprüfungskommission.
+Der Entscheid über die Erteilung des Fachmittelschul- oder des Fachmaturitätsausweises wird durch die Konferenz der Expertinnen und Experten sowie der Examinatorinnen und Examinatoren gefällt. Die Leitung der Konferenz übernimmt der Präsident oder die Präsidentin der Maturitätsprüfungskommission. *
 Art. 18
 
 Wiederholung der Prüfung
@@ -250,10 +247,9 @@ er den Unterricht des letzten Jahres wiederholt hat.
 2
 Der Unterricht des letzten Jahres kann nur einmal wiederholt werden.
 Art. 19
+1
 
 Unregelmässigkeiten
-
-1
 
 Die Benützung unerlaubter Hilfsmittel und jede andere Unredlichkeit haben
 die Verweigerung des Fachmittelschulausweises zur Folge. Eine entsprechende Verfügung erfolgt auf Antrag des Leiters oder der Leiterin der FMS
@@ -261,22 +257,25 @@ durch die Maturitätsprüfungskommission. *
 2
 In schweren Fällen kann der Kantonsschulrat der Kandidatin bzw. dem
 Kandidaten auf Antrag der Maturitätsprüfungskommission eine Wiederholung der Prüfung verweigern.
+
+4
+
+IV B/4/11
 Art. 20 *
-1
 
 Fachmittelschulausweis
+
+1
 
 Der Fachmittelschulausweis enthält:
 a.
 die Aufschrift «Kanton Glarus» und «Fachmittelschule Glarus»;
 b.
 die Bezeichnung «Fachmittelschulausweis»;
-c.
-den Vermerk «gesamtschweizerisch anerkannter Fachmittelschulausweis »;
+c. * den Vermerk «gesamtschweizerisch anerkannter Fachmittelschulausweis»;
 d.
 Name, Vorname, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum;
-e.
-die Noten der Fächer des Fachmittelschulausweises gemäss Artikel 13;
+e. * die Noten der Fächer gemäss Artikel 13;
 f.
 das Thema und die Note der selbstständigen Arbeit;
 g.
@@ -284,10 +283,27 @@ den Ort und das Datum;
 h.
 die Unterschrift des Bildungsdirektors oder der Bildungsdirektorin und
 des Leiters oder der Leiterin der FMS.
+Art. 20a * Fachmaturitätsausweis
+1
 
-4
-
-IV B/4/11
+Der Fachmaturitätsausweis enthält:
+a.
+die Aufschrift «Kanton Glarus» und «Fachmittelschule Glarus»;
+b.
+die Bezeichnung «Fachmaturitätsausweis»;
+c.
+den Vermerk «gesamtschweizerisch anerkannter Fachmaturitätsausweis»;
+d.
+Name, Vorname, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum;
+e.
+die Noten der Fächer des Fachmittelschulausweises;
+f.
+das Thema und die Note der Fachmaturaarbeit;
+g.
+den Ort und das Datum;
+h.
+die Unterschrift des Bildungsdirektors oder der Bildungsdirektorin und
+des Leiters oder der Leiterin der FMS.
 Art. 21
 
 Rechtsmittel
@@ -480,7 +496,280 @@ totalrevidiert
 
 SBE IX/2 130
 
+14.08.2014
+
+01.08.2014
+
+Ingress
+
+geändert
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 5 Abs. 1
+
+geändert
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 5 Abs. 1, f.
+
+geändert
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 5 Abs. 1, g.
+
+eingefügt
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 5 Abs. 2, a.
+
+geändert
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 5 Abs. 2, b.
+
+geändert
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 5 Abs. 2, c.
+
+geändert
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 5 Abs. 3
+
+aufgehoben
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 6 Abs. 2
+
+geändert
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 7
+
+Sachüberschrift geänd.
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 7 Abs. 3
+
+eingefügt
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 7 Abs. 4
+
+eingefügt
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 7 Abs. 5
+
+eingefügt
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 8
+
+aufgehoben
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 9
+
+aufgehoben
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 10
+
+aufgehoben
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 11
+
+aufgehoben
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 15 Abs. 1, a.
+
+geändert
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 15 Abs. 1, b.
+
+geändert
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 15 Abs. 1, c., 1.
+
+geändert
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 16 Abs. 1
+
+geändert
+
+SBE 2014 61
+
 6
+
+IV B/4/11
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+14.08.2014
+
+01.08.2014
+
+Art. 16a
+
+eingefügt
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 17 Abs. 1
+
+geändert
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 20 Abs. 1, c.
+
+geändert
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 20 Abs. 1, e.
+
+geändert
+
+SBE 2014 61
+
+14.08.2014
+
+01.08.2014
+
+Art. 20a
+
+eingefügt
+
+SBE 2014 61
+
+7
 
 IV B/4/11
 
@@ -504,6 +793,16 @@ Erlasstitel
 geändert
 
 SBE IX/2 130
+
+Ingress
+
+14.08.2014
+
+01.08.2014
+
+geändert
+
+SBE 2014 61
 
 Art. 1
 
@@ -544,6 +843,166 @@ Art. 4 Abs. 1
 geändert
 
 SBE IX/2 130
+
+Art. 5 Abs. 1
+
+14.08.2014
+
+01.08.2014
+
+geändert
+
+SBE 2014 61
+
+Art. 5 Abs. 1, f.
+
+14.08.2014
+
+01.08.2014
+
+geändert
+
+SBE 2014 61
+
+Art. 5 Abs. 1, g.
+
+14.08.2014
+
+01.08.2014
+
+eingefügt
+
+SBE 2014 61
+
+Art. 5 Abs. 2, a.
+
+14.08.2014
+
+01.08.2014
+
+geändert
+
+SBE 2014 61
+
+Art. 5 Abs. 2, b.
+
+14.08.2014
+
+01.08.2014
+
+geändert
+
+SBE 2014 61
+
+Art. 5 Abs. 2, c.
+
+14.08.2014
+
+01.08.2014
+
+geändert
+
+SBE 2014 61
+
+Art. 5 Abs. 3
+
+14.08.2014
+
+01.08.2014
+
+aufgehoben
+
+SBE 2014 61
+
+Art. 6 Abs. 2
+
+14.08.2014
+
+01.08.2014
+
+geändert
+
+SBE 2014 61
+
+Art. 7
+
+14.08.2014
+
+01.08.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 61
+
+Art. 7 Abs. 3
+
+14.08.2014
+
+01.08.2014
+
+eingefügt
+
+SBE 2014 61
+
+Art. 7 Abs. 4
+
+14.08.2014
+
+01.08.2014
+
+eingefügt
+
+SBE 2014 61
+
+Art. 7 Abs. 5
+
+14.08.2014
+
+01.08.2014
+
+eingefügt
+
+SBE 2014 61
+
+Art. 8
+
+14.08.2014
+
+01.08.2014
+
+aufgehoben
+
+SBE 2014 61
+
+Art. 9
+
+14.08.2014
+
+01.08.2014
+
+aufgehoben
+
+SBE 2014 61
+
+Art. 10
+
+14.08.2014
+
+01.08.2014
+
+aufgehoben
+
+SBE 2014 61
+
+Art. 11
+
+14.08.2014
+
+01.08.2014
+
+aufgehoben
+
+SBE 2014 61
 
 Art. 12 Abs. 1
 
@@ -595,6 +1054,16 @@ geändert
 
 SBE IX/2 130
 
+Art. 15 Abs. 1, a.
+
+14.08.2014
+
+01.08.2014
+
+geändert
+
+SBE 2014 61
+
 Art. 15 Abs. 1, b.
 
 08.06.2004
@@ -604,6 +1073,16 @@ Art. 15 Abs. 1, b.
 geändert
 
 SBE IX/2 130
+
+Art. 15 Abs. 1, b.
+
+14.08.2014
+
+01.08.2014
+
+geändert
+
+SBE 2014 61
 
 Art. 15 Abs. 1, c.
 
@@ -615,6 +1094,16 @@ geändert
 
 SBE IX/2 130
 
+Art. 15 Abs. 1, c., 1.
+
+14.08.2014
+
+01.08.2014
+
+geändert
+
+SBE 2014 61
+
 Art. 16
 
 08.06.2004
@@ -625,6 +1114,26 @@ totalrevidiert
 
 SBE IX/2 130
 
+Art. 16 Abs. 1
+
+14.08.2014
+
+01.08.2014
+
+geändert
+
+SBE 2014 61
+
+Art. 16a
+
+14.08.2014
+
+01.08.2014
+
+eingefügt
+
+SBE 2014 61
+
 Art. 17
 
 08.06.2004
@@ -634,6 +1143,29 @@ Art. 17
 totalrevidiert
 
 SBE IX/2 130
+
+Art. 17 Abs. 1
+
+14.08.2014
+
+01.08.2014
+
+geändert
+
+SBE 2014 61
+
+8
+
+IV B/4/11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 19 Abs. 1
 
@@ -655,4 +1187,34 @@ totalrevidiert
 
 SBE IX/2 130
 
-7
+Art. 20 Abs. 1, c.
+
+14.08.2014
+
+01.08.2014
+
+geändert
+
+SBE 2014 61
+
+Art. 20 Abs. 1, e.
+
+14.08.2014
+
+01.08.2014
+
+geändert
+
+SBE 2014 61
+
+Art. 20a
+
+14.08.2014
+
+01.08.2014
+
+eingefügt
+
+SBE 2014 61
+
+9
