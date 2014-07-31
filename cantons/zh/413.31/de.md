@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.31"
 title: "Einführungsgesetz zum Bundesgesetz über die Berufsbildung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/129738/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/129744/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23081"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ a. die Aufsicht über die berufliche Grundbildung einschliesslich der
 Berufsvorbereitungsjahre und über die höheren Fachschulen, soweit
 diese eidgenössisch anerkannte Bildungsgänge anbieten,
 
-1. 1. 12 - 75
+1. 10. 14 - 86
 
 1
 
@@ -136,7 +136,7 @@ Allgemeines
 Führung von nichtkantonalen Berufsfachschulen gemäss § 21 beauftragen.
 4 Die kantonalen Schulen werden von ihren Organen im Rahmen
 der Rechtsordnung selbstständig geleitet.
-1. 1. 12 - 75
+1. 10. 14 - 86
 
 3
 
@@ -151,12 +151,14 @@ a. Schulkommission
 oberste Organ der Schule.
 2 Die Amtsdauer der Kommissionsmitglieder beträgt vier Jahre.
 Wiederwahl ist zweimal möglich.
-3 Die Schulleitung und eine Vertretung der Lehrpersonen und der
+3 Die Amtsdauer der Präsidentin oder des Präsidenten der Schulkommission beträgt vier Jahre. Wiederwahl ist zweimal möglich. In
+Ausnahmefällen kann die Amtszeit verlängert werden.20
+4 Die Schulleitung und eine Vertretung der Lehrpersonen und der
 Lernenden nehmen mit beratender Stimme an den Sitzungen der
 Schulkommission teil.
-4 Die Verordnung regelt die Zusammensetzung und das Verfahren
+5 Die Verordnung regelt die Zusammensetzung und das Verfahren
 der Schulkommission.
-5 Die Schulkommission
+6 Die Schulkommission
 a. legt die strategischen Ziele der Schule fest,
 b. stellt der Direktion Antrag auf Genehmigung der Schulordnung,
 c. macht Vorgaben für das Leitbild der Schule und beschliesst dieses,
@@ -183,7 +185,6 @@ vertritt diese nach aussen.
 oder ein Prorektor als Stellvertretung bilden die Schulleitung. Sie
 erhalten eine angemessene Stundenentlastung für ihre Tätigkeit in der
 Schulleitung.
-
 4
 
 EG BBG
@@ -224,7 +225,7 @@ das Ende des Arbeitsverhältnisses nicht bereits feststeht.
 2 Die befristete Anstellung ist längstens für sechs Jahre zulässig.
 3 Im Übrigen gelten die Bestimmungen des kantonalen Personalrechts.
 
-1. 1. 12 - 75
+1. 10. 14 - 86
 
 5
 
@@ -317,7 +318,7 @@ schluss über die Errichtung oder Aufhebung von kantonalen Vollzeit- und Lehrsch
 die kantonalen Berufsfachschulen sinngemäss, sofern die Verordnung
 nichts Abweichendes regelt.
 
-1. 1. 12 - 75
+1. 10. 14 - 86
 
 7
 
@@ -405,7 +406,7 @@ durch Beiträge des Bundes oder des Kantons gedeckt sind.
 ken geäufnet durch jährliche Beiträge der Arbeitgeber, die dem Kinderzulagengesetz vom 8. Juni 19588 unterstehen, sowie der Landwirtinnen
 und Landwirte, die landwirtschaftliche Angestellte beschäftigen.
 
-1. 1. 12 - 75
+1. 10. 14 - 86
 
 9
 
@@ -479,7 +480,7 @@ die entsprechenden Bestimmungen über die kantonalen Berufsfachschulen sinngemä
 § 30.15 1 Der Regierungsrat kann Zulassungsbeschränkungen an- Zulassungsordnen, soweit dies zur Gewährleistung eines ordnungsgemässen Stu- beschränkung
 dienbetriebs erforderlich ist.
 
-1. 1. 12 - 75
+1. 10. 14 - 86
 
 11
 
@@ -563,7 +564,7 @@ e. Qualitätssicherung und Qualitätsentwicklung,
 f. die Aufsicht durch den Kanton.
 2 Die Verordnung regelt das Verfahren.
 
-1. 1. 12 - 75
+1. 10. 14 - 86
 
 13
 
@@ -648,7 +649,7 @@ Zeitaufwand und den entstandenen Kosten.
 des eidgenössischen Fähigkeitszeugnisses, des eidgenössischen Berufsattests und des eidgenössischen Berufmaturitätszeugnisses anfallen,
 können den Anbietenden der Bildung in beruflicher Praxis in Rechnung gestellt werden (Art. 39 BBV11).
 
-1. 1. 12 - 75
+1. 10. 14 - 86
 
 15
 
@@ -736,7 +737,7 @@ vom 21. Juni 1987,
 b.14, 16 Gesetz über die Trägerschaft der Berufsschulen vom 2. Dezember 1984.
 a.15
 
-1. 1. 12 - 75
+1. 10. 14 - 86
 
 17
 
@@ -791,6 +792,8 @@ der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011
 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
 19 Eingefügt durch Kinder- und Jugendhilfegesetz vom 14. März 2011 (OS 66,
 991; ABl 2010, 17). In Kraft seit 1. Januar 2012.
+20 Eingefügt durch G vom 3. Februar 2014 (OS 69, 309; ABl 2013-07-05). In Kraft
+seit 1. August 2014.
 2
 
 18
