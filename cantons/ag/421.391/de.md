@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.391"
 title: "Verordnung über den Instrumentalunterricht"
 lang: "de"
-version: "2001-10-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.391/versions/677/show_as_json"
+version: "2014-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.391/versions/1974/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/246"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Instrumentalunterricht
 
-Vom 27.06.2001 (Stand 01.10.2001)
+Vom 27.06.2001 (Stand 01.08.2014)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1 Instrumentalunterricht nach Lehrplan
 
-<sup>1</sup> Der lehrplanmässige Instrumentalunterricht wird an der Oberstufe der Volksschule erteilt. Sologesang gehört nicht zum lehrplanmässigen Instrumentalunterricht.
+<sup>1</sup> Der lehrplanmässige Instrumentalunterricht wird in der 6. Klasse der Primarschule sowie an der Oberstufe erteilt. Sologesang gehört nicht zum lehrplanmässigen Instrumentalunterricht. \*
 
 ###### § 2 Aufteilung der Lektionen
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### § 3 Anspruch auf unentgeltlichen Instrumentalunterricht; Umfang und Inhalt
 
-<sup>1</sup> Schülerinnen und Schüler der Oberstufe haben im Rahmen von § 2 dieser Verordnung Anspruch auf unentgeltlichen Instrumentalunterricht.
+<sup>1</sup> Schülerinnen und Schüler der 6. Klasse der Primarschule sowie der Oberstufe haben im Rahmen von § 2 Anspruch auf unentgeltlichen Instrumentalunterricht. \*
 
 <sup>2</sup> Sie können ein Instrument wählen, für das ein Fachhochschulabschluss oder ein Diplom beim Schweizerischen Musikpädagogischen Verband (SMPV) erworben werden kann, soweit es die konkreten schulorganisatorischen Umstände ohne unverhältnismässigen Zusatzaufwand erlauben.
 
@@ -41,7 +41,7 @@ beschliesst:
 
 ###### § 4 Zulassung
 
-<sup>1</sup> Die Zulassung zum Instrumentalunterricht erfolgt in der Regel nur auf Beginn eines Schuljahres. Schülerinnen und Schüler der ersten Klasse der Oberstufe können den Instrumentalunterricht auch auf das zweite Semester hin beginnen.
+<sup>1</sup> Die Zulassung zum Instrumentalunterricht erfolgt in der Regel nur auf Beginn eines Schuljahrs. \*
 
 ###### § 5 Inkrafttreten; Aufhebung bisherigen Rechts; Übergangsregelung
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>2</sup> Die Verordnung über den Instrumentalunterricht vom 14. März 1988[^2] wird aufgehoben.
 
-<sup>3</sup> Schülerinnen und Schüler, die auf Empfehlung der Instrumentallehrperson ein Zweitinstrument belegen, können den betreffenden Instrumentalunterricht bis zum Abschluss des laufenden Semesters nach altem Recht abschliessen.
+<sup>3</sup> … \*
 
 Aarau, 27. Juni 2001
 
@@ -70,12 +70,20 @@ Pfirter
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 27.06.2001 | 01.10.2001 | Erlass | Erstfassung | 2001 S. 215 |
+| 27.06.2012 | 01.08.2014 | § 1 Abs. 1 | geändert | 2014/3-02 |
+| 27.06.2012 | 01.08.2014 | § 3 Abs. 1 | geändert | 2014/3-02 |
+| 27.06.2012 | 01.08.2014 | § 4 Abs. 1 | geändert | 2014/3-02 |
+| 27.06.2012 | 01.08.2014 | § 5 Abs. 3 | aufgehoben | 2014/3-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.06.2001 | 01.10.2001 | Erstfassung | 2001 S. 215 |
+| § 1 Abs. 1 | 27.06.2012 | 01.08.2014 | geändert | 2014/3-02 |
+| § 3 Abs. 1 | 27.06.2012 | 01.08.2014 | geändert | 2014/3-02 |
+| § 4 Abs. 1 | 27.06.2012 | 01.08.2014 | geändert | 2014/3-02 |
+| § 5 Abs. 3 | 27.06.2012 | 01.08.2014 | aufgehoben | 2014/3-02 |
 
 [^1]: SAR 401.100
 [^2]: AGS Bd. 12 S. 548; 1997 S. 144
