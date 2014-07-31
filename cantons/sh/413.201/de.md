@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "413.201"
 title: "Verordnung des Erziehungsrates über Aufnahme, Promotionen und Zeugnisse der Schülerinnen und Schüler der Maturitätsschule sowie über die Maturitätsprüfungen an der Kantonsschule Schaffhausen"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/73183/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/73186/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14473"
 format: "pdf"
 ---
@@ -647,7 +647,11 @@ e) die Maturitätsnoten der Maturitätsfächer nach § 35;
 14)
 f) das Thema und die Note der Maturaarbeit;
 g) die Note im Fach Sport;
-h) die Unterschrift des Rektors und des Vorstehers des Erziehungsdepartementes.
+h) die Note und den Titel des Interdisziplinären Angebotes
+20)
+(IDA);
+i) die Unterschrift des Rektors und des Vorstehers des Erzie21)
+hungsdepartementes.
 
 Va. Besondere Fälle 6)
 6)
@@ -663,16 +667,13 @@ VI. Rekurswesen
 Fristen,
 sion kann bei der Aufsichtskommission Rekurs erhoben werden.
 Verfahren
-2
-Gegen Entscheide der Maturitätsprüfungskommission oder der
+2 Gegen Entscheide der Maturitätsprüfungskommission oder der
 Aufsichtskommission kann beim Erziehungsrat Rekurs erhoben
 werden.
-3 Die Frist für sämtliche Rekurse beträgt 20 Tage, sofern nicht in
-besonders dringlichen Fällen die anordnende Behörde die Frist
-abkürzt.
+
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2015
 
 13
 
@@ -680,6 +681,10 @@ Schaffhauser Rechtsbuch 1997
 
 Promotions- und Maturitätsverordnung
 
+3
+Die Frist für sämtliche Rekurse beträgt 20 Tage, sofern nicht in
+besonders dringlichen Fällen die anordnende Behörde die Frist
+abkürzt.
 4
 Das Verfahren richtet sich nach den Vorschriften des Gesetzes
 3)
@@ -712,10 +717,11 @@ b) die Verordnung über die Maturitätsprüfung an der Kantonsschule Schaffhause
 § 48
 1 Für Schülerinnen und Schüler, welche im Schuljahr 2008/2009 in
 die 1. Klasse der Maturitätsschule eintreten, gelten die am 1. August 2008 in Kraft tretenden Bestimmungen dieser Verordnung.
-2 Für Schülerinnen und Schüler, welche im Schuljahr 2008/2009
+2
+Für Schülerinnen und Schüler, welche im Schuljahr 2008/2009
 die 2., 3. oder 4. Klasse der Maturitätsschule absolvieren, gelten
-bis und mit Abschluss der Maturitätsschule weiterhin die bis 31.
-Juli 2008 gültigen Bestimmungen dieser Verordnung.
+bis und mit Abschluss der Maturitätsschule weiterhin die bis
+31. Juli 2008 gültigen Bestimmungen dieser Verordnung.
 
 Fussnoten:
 1)
@@ -724,18 +730,14 @@ Fussnoten:
 4)
 5)
 
+14
+
 SHR 410.110.
 SHR 413.001.
 SHR 172.200.
 Amtsblatt 1996, S. 1855.
 Fassung gemäss ERB vom 24. Oktober 2001, in Kraft getreten am
 1. Januar 2002 (Amtsblatt 2001, S. 1635).
-6) Eingefügt durch ERB vom 24. Oktober 2001, in Kraft getreten am 1.
-Januar 2002 (Amtsblatt 2001, S. 1635).
-7) Aufgehoben durch ERB vom 24. Oktober 2001, in Kraft getreten am
-1. Januar 2002 (Amtsblatt 2001, S. 1635).
-
-14
 
 Schaffhauser Rechtsbuch 1997
 
@@ -743,6 +745,10 @@ Promotions- und Maturitätsverordnung
 
 413.201
 
+6) Eingefügt durch ERB vom 24. Oktober 2001, in Kraft getreten am
+1. Januar 2002 (Amtsblatt 2001, S. 1635).
+7) Aufgehoben durch ERB vom 24. Oktober 2001, in Kraft getreten am
+1. Januar 2002 (Amtsblatt 2001, S. 1635).
 8) Fassung gemäss ERB vom 21. November 2001, in Kraft getreten
 am 1. Januar 2002 (Amtsblatt 2001, S. 1789).
 9) Fassung gemäss ERB vom 17. Dezember 2003, in Kraft getreten
@@ -765,17 +771,12 @@ am 1. Januar 2008 (Amtsblatt 2008, S. 29).
 1. Februar 2011 (Amtsblatt 2011, S. 147).
 19) Fassung gemäss ERB vom 25. Januar 2012, in Kraft getreten am
 1. August 2012 (Amtsblatt 2012, S. 179).
+20) Fassung gemäss ERB vom 23. Juli 2014, in Kraft getreten am
+1. August 2014 (Amtsblatt 2014, S. 1130).
+21) Eingefügt durch ERB vom 23. Juli 2014, in Kraft getreten am 1. August 2014 (Amtsblatt 2014, S. 1130).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2015
 
 15
-
-413.201
-
-16
-
-Promotions- und Maturitätsverordnung
-
-Schaffhauser Rechtsbuch 1997
