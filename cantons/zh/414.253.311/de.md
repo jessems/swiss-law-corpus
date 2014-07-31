@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.311"
 title: "Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/133261/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/133264/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23742"
 format: "pdf"
 ---
@@ -33,9 +33,10 @@ Anzahl Credits pro Modul, werden in einem Anhang geregelt.
 § 3. 1 Am Departement Life Sciences und Facility Management Studiengänge
 der ZHAW können in den Bachelorstudiengängen folgende Vertiefun- und Studienform
 gen studiert werden:
+4
 a. Biotechnologie
 – Biotechnologie,
-– Pharmazeutische Biotechnologie,
+– Pharmazeutische Technologie,
 b. Chemie
 – Chemie,
 – Biologische Chemie,
@@ -43,7 +44,7 @@ c. Facility Management
 – Immobilienmanagement,
 – Hospitality Management,
 
-1. 4. 10 - 68
+1. 7. 14 - 85
 
 1
 
@@ -79,8 +80,7 @@ Anrechnung
 von Noten beim
 Übertritt innerhalb der ZHAW
 
-§ 6. Beim Übertritt aus einem Studiengang eines andern Departements der ZHAW entscheidet die Studienleitung, welche Noten
-übernommen werden und wie sie in die Modulnoten einfliessen.
+§ 6. Beim Übertritt aus einem Studiengang eines andern Departements der ZHAW entscheidet die Studienleitung, welche Noten übernommen werden und wie sie in die Modulnoten einfliessen.
 
 C. Eintritt ins dritte Semester
 Eintrittsbedingungen
@@ -124,7 +124,7 @@ wie in § 9 verfahren.
 § 12. Für Leistungsnachweise in der Bachelorarbeit kann eine c. Nacheinmalige Nachbesserung erbracht werden, wenn die Gesamtbewer- besserung
 tung der Bachelorarbeit zwischen 3,5 und 3,9 liegt. Für eine erfolgreiche Nachbesserung wird die Note 4,0 erteilt.
 
-1. 4. 10 - 68
+1. 7. 14 - 85
 
 3
 
@@ -180,8 +180,8 @@ Studienordnung für Bachelorstudiengänge an der ZHAW
 
 414.253.311
 
-§ 17. Das Studium ist bestanden, wenn aus Pflicht- und Wahlpflicht- Bestehensmodulen des Studienganges gemäss Anhang 180 Credits erworben oder voraussetzungen
-anerkannt wurden.
+§ 17. Das Studium ist bestanden, wenn aus Pflicht- und Wahl- Bestehenspflichtmodulen des Studienganges gemäss Anhang 180 Credits erwor- voraussetzungen
+ben oder anerkannt wurden.
 § 18. Die Abschlussnote setzt sich aus den Modulnoten aller im Abschlussnote
 Studium bewerteten Pflicht- und Wahlpflichtmodule zusammen. Die
 Modulnoten werden nach Credits gewichtet.
@@ -199,11 +199,38 @@ für Bachelorstudiengänge der Hochschule Wädenswil vom 1. September 2006 fort.
 regelt die Anrechnung bereits erbrachter Leistungen.
 
 1
-2
 
 OS 65, 31. Vom Fachhochschulrat genehmigt am 15. Dezember 2009.
 LS 414.252.3.
+3 Eingefügt durch B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft
+seit 1. August 2014.
+4 Fassung gemäss B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft
+seit 1. August 2014.
+2
 
-1. 4. 10 - 68
+1. 7. 14 - 85
 
 5
+
+414.253.311
+
+Studienordnung für Bachelorstudiengänge an der ZHAW
+
+Anhänge3
+zur Studienordnung für die Bachelorstudiengänge
+Biotechnologie, Chemie, Lebensmitteltechnologie,
+Umweltingenieurwesen und Facility Management an der
+Zürcher Hochschule für Angewandte Wissenschaften
+Die Anhänge zur Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen
+und Facility Management an der Zürcher Hochschule für Angewandte
+Wissenschaften werden weder in die Offizielle Gesetzessammlung
+(OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Sie
+können bei der
+Zürcher Hochschule für Angewandte Wissenschaften
+Ressort Lehre
+Gertrudstrasse 15
+Postfach
+8400 Winterthur
+bezogen oder unter www.zhaw.ch eingesehen werden.
+
+6
