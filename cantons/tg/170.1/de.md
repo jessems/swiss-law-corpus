@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "170.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.1/versions/538/show_as_json"
+version: "2014-08-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.1/versions/1024/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18365"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Verwaltungsrechtspflege
 
-vom 23.02.1981 (Stand 01.01.2013)
+vom 23.02.1981 (Stand 01.08.2014)
 
 # 1. Abschnitt: Geltungsbereich und Begriffe
 
@@ -462,7 +462,7 @@ vom 23.02.1981 (Stand 01.01.2013)
 
 <sup>1</sup> Soweit nicht das Bundesrecht die Beschwerde an das Bundesverwaltungsgericht oder eine andere Bundesbehörde vorsieht, können beim Regierungsrat mit Beschwerde angefochten werden: \*
 
-- 1. Entscheide gemäss § 34 Absatz 2 Ziffern 2 und 3 des Gesetzes über das Stimm- und Wahlrecht[^9];
+- 1. \* Entscheide gemäss § 45 Absatz 2 Ziffern 2 und 3 des Gesetzes über das Stimm- und Wahlrecht[^9];
 - 2. Entscheide des Departementes gemäss dem Gesetz über die Kulturförderung und die Kulturpflege[^10];
 - 3. Entscheide der Departemente über den Finanzausgleich und über Beiträge des Staates an Gemeinden und andere öffentlich-rechtliche Körperschaften;
 - 4. Entscheide der Departemente über Beiträge an Private, auf die kein Rechtsanspruch besteht;
@@ -831,6 +831,7 @@ ABl. 41/1981
 | § 55 | 18.08.1993 | 01.01.1994 | geändert | ABl. 34/1993 |
 | § 55 Abs. 1 | 20.12.2000 | 01.06.2004 | geändert | ABl. 1/2001 |
 | § 55 Abs. 1 | 10.09.2008 | 01.01.2009 | geändert | ABl. 38/2008 |
+| § 55 Abs. 1, 1. | 12.02.2014 | 01.08.2014 | geändert | ABl. 8/2014 |
 | § 55a | 10.09.2008 | 01.01.2009 | eingefügt | ABl. 38/2008 |
 | § 56 Abs. 3 | 18.08.1993 | 01.01.1994 | geändert | ABl. 34/1993 |
 | § 59 Abs. 3 | 18.08.1993 | 01.01.1994 | geändert | ABl. 34/1993 |
