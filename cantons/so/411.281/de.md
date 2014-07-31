@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "411.281"
 title: "Erlasse der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/81261/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/81263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16454"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Erlasse der Schweizerischen Konferenz
 der kantonalen Erziehungsdirektoren
 (EDK)
-Stand 1. August 2012
+Stand 1. August 2014
 
 Die nachfolgend aufgeführten Erlasstitel werden gemäss Artikel 9 Absatz 2
 der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 19931) publiziert.
@@ -76,8 +76,9 @@ BGS 411.251.
 
 Reglement über die Ergänzungsprüfung für die Zulassung von
 Inhaberinnen und Inhabern eines eidgenössischen
-Berufsmaturitätszeugnisses zu den universitären Hochschulen
-vom 17. März 2011
+Berufsmaturitätszeugnisses oder eines gesamtschweizerisch
+anerkannten Fachmaturitätszeugnisses zu den universitären
+Hochschulen vom 17. März 2011
 
 4.2.2. Lehrdiplome
 4.2.2.1.
@@ -142,13 +143,21 @@ Medienpädagogik/ICT vom 10. Dezember 2004
 Berufswahlunterricht" vom 25. Oktober 2007
 4.2.2.7.3. Profil für Zusatzausbildungen Schulleitung vom 29. Oktober
 2009
-4.2.2.8.
 
 2
 
+411.281
+4.2.2.8.
+
 Richtlinien für Weiterbildungsmaster (MAS) in der Lehrerinnenund Lehrerbildung vom 15. Dezember 2005
 
-411.281
+4.2.2.9
+
+Geschäftsreglement der Kommissionen für die Anerkennung der
+Hochschuldiplome für Lehrpersonen der Vorschul- und
+Primarstufe, der Sekundarstufe I, der Maturitätsschulen sowie
+für pädagogisch-therapeutische Lehrberufe vom 18. März 2014
+
 4.2.3. Anerkennung ausländischer Diplome
 4.2.3.1.
 
