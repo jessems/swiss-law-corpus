@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "416.100"
-title: "Verordnung über die Gewährung von Ausbildungsbeiträgen"
+title: "Verordnung über die Ausbildungsbeiträge (Stipendien und Ausbildungsdarlehen)"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/94706/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/94707/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "pdf"
 ---
@@ -13,7 +13,8 @@ format: "pdf"
 -1-
 
 Verordnung
-über die Gewährung von Ausbildungsbeiträgen
+über die Ausbildungsbeiträge (Stipendien und
+Ausbildungsdarlehen)
 vom 24. Juni 2011
 Der Staatsrat des Kantons Wallis
 eingesehen das Gesetz über die Ausbildungsbeiträge vom 18. November
@@ -33,236 +34,287 @@ Art. 2
 Gleichbehandlung
 In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Statuts
 oder der Funktion in gleicher Weise für Mann oder Frau.
-Art. 3
+Art. 3 3
 Anerkannte Ausbildungen
-Anspruch auf Beiträge haben alle im Sinne der Artikel 7 und 8 GAB
-anerkannten Ausbildungen, die eine Dauer von mindestens einem
-Studiensemester haben und die die Ausbildung in öffentlichen oder privaten
-Schulen ausserhalb des Kantons besuchen, welche zu einem anerkannten
-Diplom führen.
+Personen, die eine im Sinne der Artikel 7 und 8 des GAB anerkannte
+Ausbildung mit einer Dauer von mindestens einem Semester absolvieren,
+können einen Ausbildungsbeitrag erhalten.
 
 2. Abschnitt:
+Art. 4
+1
+
+3
 
 Berechnungsmodus
 
-Art. 4
-Berechnung und maximale Beträge
-Bei der Berechnung werden alle tatsächlichen Kosten bis zur Höhe der
-maximalen Beträge unter Anhang I berücksichtigt.
-Art. 5
-Abzüge
-Von den anerkannten Kosten werden abgezogen:
-a) die eigenen finanziellen Mittel des Gesuchstellers, namentlich:
-1. Einkommen, Nebenverdienste, andere Stipendien usw., die während
-des Jahres, für welches er eine finanzielle Hilfe verlangt, erzielt
-werden, sind nach Abzug von 30 Prozent, jedoch eines Betrags von
-mindestens 6'000 Franken, zu berücksichtigen;
-2. für tertiäre Ausbildungen kann dieser Freibetrag erhöht werden, sofern
-die Summe der Ausbildungsbeträge und der übrigen Einnahmen die
-anerkannten Kosten für Ausbildung und Lebenshaltung nicht
-übersteigt;
+Berechnung des Ausbildungsbeitrags
 
-416.100
--23. fünf Prozent des Reinvermögens nach Abzug eines Freibetrages von
-20'000 Franken;
-b) ein Beitrag der Eltern, der gemäss der Tabelle unter Anhang II berechnet
-wird.
-Art. 6
-Massgebendes Einkommen
-Das massgebende Einkommen setzt sich zusammen:
-a) aus dem steuerbaren Nettoeinkommen, zuzüglich gegebenenfalls von drei
-Prozent Sollzinsen auf den Anteil der Privatschulden, welcher 500'000
-Franken übersteigt;
-b) aus einem Beitrag von fünf Prozent vom Vermögen, nach Abzug eines
-Freibetrags von 40'000 Franken für die Eltern und 10'000 Franken pro
-Kind. Privatschulden werden nur bis zum Betrag in der Höhe von 500'000
-Franken berücksichtigt;
-c) aus Waisenrenten und Unterhaltsbeiträgen, sofern sie im steuerbaren
-Nettoeinkommen nicht bereits enthalten sind.
-Art. 7
-Beitrag der Eltern
-1
-Hat eine Familie mehrere Kinder, wird der Beitrag der Eltern durch die
-Anzahl Kinder geteilt, die noch minderjährig sind und/oder sich noch in der
-Ausbildung befinden.
+Bei der Berechnung des Ausbildungsbeitrags werden folgende Elemente
+hinzugezogen:
+a) die anerkannten Höchstkosten je nach Art der Ausbildung gemäss Anhang
+I der vorliegenden Verordnung;
+b) die finanziellen Mittel des Antragstellers, namentlich:
+1. die persönlichen Einkünfte,
+2. fünf Prozent des Nettovermögens sowie
+3. der Beitrag der Eltern.
 2
-Wenn die Familie mehr als drei Kinder hat und nur noch ein Kind in
-Ausbildung steht, wird der Beitrag der Eltern um 25 Prozent reduziert.
+Der Ausbildungsbeitrag errechnet sich gestützt auf die anerkannten
+Höchstkosten nach Abzug der finanziellen Mittel des Antragstellers.
 3
-Handelt es sich um eine Patchwork-Familie, wird der Beitrag der Eltern um
-die Hälfte gekürzt.
-Art. 8
-Aufteilung der Entschädigung
-Die Entschädigungen werden folgendermassen zugesprochen:
-a) die Beiträge werden aufgrund der Berechungstabelle «Stipendien»
-festgesetzt bei Vorbereitung zur Ausbildung, unter der Bedingung, dass
-diese nach Abschluss der obligatorischen Schulzeit erfolgt; bei Besuch des
-Unterrichts der Sekundarstufe I in einer anderen Sprachregion oder bei
-einer Sport-Kunst-Ausbildung; bei einer Lehre und bei der Ausbildung der
-Sekundarstufe II;
-b) die Höhe der Beiträge für Grundbildungen auf tertiärer Stufe sowie für
-Ausbildungen in Privatschulen wird bei Stipendien aufgrund der
-Berechnungstabelle "Stipendien" und bei Darlehen aufgrund der
-Berechnungstabelle "Darlehen" festgesetzt; von diesem Betrag werden im
-Rahmen der budgetären Möglichkeiten bis zu 80 Prozent aus der
-Berechnung "Stipendien" und bis zu 20 Prozent aus der Berechnung
-"Darlehen" als finanzielle Hilfe ausgerichtet; die Summe der Beträge
-dürfen den in Anhang I festgelegten Höchstbetrag nicht übersteigen; 1,2
-c) bei einer Ausbildungsdauer, welche die ordentliche Studienzeit um mehr
-als zwei Semester überschreitet, als auch bei berufsbegleitenden
-Weiterbildungen, universitären Zweitstudien, Nachdiplomstudien,
-Doktoraten und Praktika, die auf das Notars- und Anwaltspatent
-vorbereiten wird die Berechnung entsprechend den im oben festgehaltenen
-Buchstaben b vorgenommen; der Betrag, der sich aus der Berechnung mit
+Bei Ausbildungen, für die ein Schulgeld von über 6'000 Franken pro Jahr
+bezahlt werden muss, werden die in Anhang I der vorliegenden Verordnung
+festgelegten anerkannten Höchstkosten um jenen Anteil erhöht, der 6'000
+Franken übersteigt. Dieser Anteil kann nicht höher sein als 5'000 Franken.
 
 416.100
--3den Tabellen „Stipendien und Darlehen“ ergibt, wird nur in Form eines
-Darlehens gewährt.
+-23
+
+Art. 5
+Finanzielle Mittel
+Zu den finanziellen Mitteln des Antragstellers gehören:
+a) die persönlichen Einkünfte, d.h.:
+1. das Bruttoeinkommen, namentlich Lohn, Nebenverdienste, Renten,
+Unterhaltsbeiträge und andere im gleichen Jahr erhaltenen Stipendien,
+wobei eine Franchise von 30 Prozent, mindestens aber 6'000 Franken
+abgezogen werden. Erfüllt ein Antragsteller die Bestimmungen von
+Artikel 12 der vorliegenden Verordnung, liegt die Mindestfranchise bei
+30'000 Franken.
+2. Falls es sich um einen verheirateten oder in eingetragener Partnerschaft
+lebenden Antragsteller handelt: das erwirtschaftete Bruttoeinkommen
+sowie das erwirtschaftete Einkommen seines Partners für jenes Jahr, für
+das eine Hilfe beantragt wird; dies nach Abzug einer Franchise von 50
+Prozent, wobei aber mindestens 12'000 Franken abgezogen werden;
+Erfüllt ein Antragsteller die Bestimmungen von Artikel 12 der
+vorliegenden Verordnung, liegt die Mindestfranchise bei 45'000
+Franken.
+3. Falls es sich um einen Vollwaisen handelt: das erwirtschaftete
+Bruttoeinkommen für jenes Jahr, für das eine Hilfe beantragt wird; dies
+nach Abzug einer Franchise von 30 Prozent, wobei aber mindestens
+30'000 Franken abgezogen werden.
+b) fünf Prozent des Nettovermögens sowie
+c) der Beitrag der Eltern unter Vorbehalt der Bestimmungen in Artikel 12 der
+vorliegenden Verordnung.
+Art. 6 3
+1
+
+Massgebendes Einkommen der Eltern
+
+Das massgebende Einkommen der Eltern errechnet sich aus der definitiven
+Steuerveranlagung, die dem Schuljahr, für das ein Gesuch gestellt wird, zwei
+Jahre zurückliegt. Dieses setzt sich zusammen aus:
+a) dem Nettoeinkommen vor den persönlichen Abzügen (Ziffer 2400);
+b) zuzüglich fünf Prozent des aufgewerteten Nettovermögens, der Beiträge
+für anerkannte Formen der gebunden Selbstvorsorge (Säule 3a) bis zum
+für Arbeitnehmer zugelassenen Maximalbetrag, der im Ausland
+erworbenen Einkommens- und Vermögenswerte sowie des negativen
+Einkommens aus Liegenschaften;
+c) abzüglich der Unterhaltsbeiträge, welche gemäss des Familienrechts oder
+einer Vereinbarung überwiesen wurden, sowie der Kapitalleistungen
+(Ziffern 1010 und 1020).
+2
+Für Personen mit Quellenbesteuerung entspricht das massgebende
+Einkommen 80 Prozent des besteuerten Bruttoeinkommens des laufenden
+Jahres oder des Jahres, für das der Antrag gestellt wird, zuzüglich der 5
+Prozent des aufgewerteten Nettovermögens.
+3
+Wenn die Eltern nicht im gleichen Haushalt leben und unverheiratet,
+gerichtlich getrennt oder geschieden sind, wird das massgebende Einkommen
+der beiden Elternteile separat berechnet.
+4
+Leistet ein Elternteil gerichtlich festgelegte Unterhaltsbeiträge an den
+Antragsteller, so wird das Einkommen dieses Elternteils nicht berücksichtigt.
+
+416.100
+-3Vorbehalten bleibt die massgebende Steuerperiode bei Sondergesuchen
+gemäss Art. 6ter der vorliegenden Verordnung.
+5
+
+Art. 6bis 3 Aufgewertetes Brutto- und Nettovermögen
+1
+
+Das aufgewertete Bruttovermögen errechnet sich aus Ziffer 3500 der
+Steuerveranlagung zuzüglich des auf 145 Prozent aufgewerteten Steuerwerts
+der Privatgebäude (Ziffern 2920 und 2922). Die ersten 100'000 Franken für
+Privatgebäude werden nicht aufgewertet und zum Steuerwert berücksichtigt.
+2
+Das aufgewertete Nettovermögen entspricht dem aufgewerteten
+Bruttovermögen, abzüglich Schulden und Pauschalabzüge (Ziffer 4000).
+Art. 6ter 3 Sondergesuche
+Begründete Sondergesuche können gestellt werden bei:
+a) Änderungen des Zivilstandes (z.B.: ledig, verheiratet, verwitwet,
+geschieden, gerichtlich getrenntlebend, in eingetragener Partnerschaft);
+b) Änderungen beim Einkommen von mindestens 30 Prozent während zweier
+aufeinanderfolgender Jahre.
+Art. 7 3
+
+Beitrag der Eltern
+
+1
+
+Der für die Ausbildung der Kinder aufgewendete Gesamtbeitrag der Eltern
+errechnet sich als Differenz zwischen dem massgebenden Einkommen und
+den anerkannten Minimalbedürfnissen gemäss Tabelle in Anhang II der
+vorliegenden Verordnung.
+2
+Zu den anerkannten Minimalbedürfnissen gemäss Anhang II der
+vorliegenden Verordnung wird für jedes Kind in post-obligatorischer
+Ausbildung ein Zuschlag von 1'800 Franken hinzugefügt.
+3
+Der Beitrag pro Kind ergibt sich aus dem Gesamtbeitrag der Eltern geteilt
+durch die Anzahl unterhaltsberechtigter Kinder.
+4
+Ist ein oder sind beide Elternteile wiederverheiratet, wird der Beitrag um 50
+Prozent reduziert.
+Art. 8 3
+
+Aufteilung des Ausbildungsbeitrags
+
+Der Ausbildungsbeitrag wird wie folgt gewährt:3
+a) in Form eines Stipendiums; dies beim Besuch des Unterrichts der
+Sekundarstufe I in einer anderen Sprachregion oder bei einer
+Sport-Kunst-Ausbildung, beim Besuch von Vorbereitungskursen für eine
+Ausbildung, sofern diese nach Abschluss der obligatorischen Schulzeit
+erfolgen sowie bei Berufslehren und dem Besuch der Mittelschule;3
+b) in Form eines Stipendiums oder Darlehens für Grundbildungen auf
+tertiärer Stufe, wobei die Höhe des Stipendiums oder Darlehens von den
+budgetären Möglichkeiten und den Bestimmungen von Artikel 12 des
+GAB abhängt;1,2,3
+c) in Form eines Darlehens; dies namentlich für Ausbildungen, welche die
+reglementarische Studiendauer um mehr als zwei Semester übersteigen,
+für berufsbegleitende Weiterbildungen, Fortbildungen, universitäre
+Zweitausbildungen, postgraduale Ausbildungen wie dem Certificate of
+
+416.100
+-4Advanced Studies (CAS), dem Diploma of Advanced Studies (DAS) und
+dem Master of Advanced Studies (MAS), für Doktorate sowie Anwaltsund Notariatspraktika. 3
 Art. 9
 Beschränkung der finanziellen Hilfe
 1
-Übersteigt das massgebende Einkommen 84'000 Franken, wird keine
-finanzielle Hilfe zugesprochen. Diese Einkommensgrenze erhöht sich ab dem
-zweiten Kind für jedes weitere unterhaltspflichtige Kind um 6'000 Franken.
+Aufgehoben.3
 2
-Übersteigt das Vermögen vor Abzug der Schulden den Betrag von 800'000
-Franken, wird eine allfällige Hilfe nur in Form eines Ausbildungsdarlehens
-gewährt.
+Ist das gemäss Artikel 6bis Absatz 1 der vorliegenden Verordnung errechnete
+aufgewertete Bruttoeinkommen höher als 1'000'000 Franken, wird ein
+allfälliger Ausbildungsbeitrag für Ausbildungen auf tertiärer Ebene nur in
+Form eines Darlehens gewährt.3
 3
-Stipendien und Darlehen von Beträgen unter 500 Franken werden nicht
-gewährt.
+Nicht gewährt werden:3
+a) Stipendien unter 500 Franken;
+b) Darlehen unter 1'000 Franken.
+4
+Die vom Staat für sämtliche Ausbildungen eines Antragstellers gewährten
+Darlehen dürfen zusammengezählt nicht höher sein als 50'000 Franken.
+Art. 9bis 3 Dauer des Anspruchs auf einen Beitrag für Doktoranden
+Für Doktoranden liegt die Ausbildungsdauer, während der ein Anspruch auf
+einen Beitrag besteht, bei maximal drei Jahren.
 
 3. Abschnitt:
 
 Besondere Bestimmungen
 
-Art. 10
-Verheiratete Studenten
+Art. 10 3 Antragsteller mit Kindern
+Zu den anerkannten Höchstbeträgen unter Anhang I der vorliegenden
+Verordnung wird für jedes Kind, für das der Antragsteller aufkommt, eine
+Pauschale von 4'000 Franken hinzugefügt.
+Art. 11 3
+Aufgehoben.
+Art. 12 3
 1
-Der Höchstbetrag für einen verheirateten Studenten beträgt 24'000 Franken.
-Für jedes Kind erhält der Antragssteller einen Zuschuss von 4'000 Franken.
-2
-Von diesen Beträgen werden in Abzug gebracht: 50 Prozent der dem
-Antragssteller und seinem Ehepartner für das laufende Jahr (Stipendienjahr)
-zur Verfügung stehenden Mittel nach Abzug von 12'000 Franken sowie 50
-Prozent des elterlichen Beitrags (siehe oben stehende Bestimmungen).
-3
-Studieren beide Ehepartner, werden ihre Anträge einzeln und auf gleiche
-Weise wie ein Antrag eines ledigen Studenten behandelt; der kumulierte
-Höchstbetrag wird allerdings die in Absatz 1 festgehaltenen Normen nicht
-übersteigen.
-4
-Wenn ein verheirateter Antragssteller keine Kinder hat und sich der
-Ehepartner nicht in Ausbildung befindet noch einer Erwerbstätigkeit
-nachgeht, wird die finanzielle Hilfe gleich wie bei einem unverheirateten
-Studenten berechnet.
-5
-Diese Bestimmungen sind ebenfalls für verwitwete, getrennt lebende oder
-geschiedene Studenten mit Kindern anwendbar.
-Art. 11
-Vollwaisen
-Einer Vollwaise wird ein Höchstbetrag von 24'000 Franken zugestanden. In
-Abzug gebracht werden die eigenen finanziellen Mittel, über die der
-Gesuchsteller im Stipendienjahr verfügt.
-Art. 12
+
 Partiell unabhängige Berechnung der elterlichen Leistungen
-1
-Hat die auszubildende Person das 25. Altersjahr erreicht und bereits eine
-Erstausbildung absolviert, die ihr die Ausübung eines Berufes ermöglicht und
-war sie vor Beginn der neuen Ausbildung während zweier Jahre finanziell von
-ihren Eltern unabhängig, werden die zumutbaren Leistungen von Seiten der
-Eltern nur teilweise berücksichtigt.
+
+Das Einkommen der Eltern wird unter Vorbehalt von Absatz 3 des
+vorliegenden Artikels nicht berücksichtigt, falls der Antragsteller zu Beginn
+seiner neuen Ausbildung folgende kumulativen
+Bedingungen erfüllt:3
+a) Er hat sein 25. Altersjahr abgeschlossen.3
+b) Er hat eine Erstausbildung absolviert, die ihm die Ausübung eines Berufes
+ermöglicht.3
+c) Er war während mindestens zweier Jahre finanziell unabhängig.3
 2
-Übt die Person, die eine Entschädigung beantragt, während vier Jahren eine
-berufliche Tätigkeit aus, die ihre finanzielle Unabhängigkeit sicherstellt, ist
-dies gleichbedeutend mit einer Erstausbildung, die Zugang zu einem Beruf
+Erfüllt ein Antragsteller die Bedingungen des obigen Absatzes, wird der
+Ausbildungsbeitrag zu zwei Dritteln in Form eines Darlehens und zu einem
+Drittel in Form eines Stipendiums überwiesen.3
+3
+Die Obergrenze des massgebenden Einkommens der Eltern, ab der kein
+Ausbildungsbeitrag gewährt wird, liegt bei 180'000 Franken.3
+4
+Aufgehoben.3
 
 416.100
--4schafft. Weiter sind die übrigen Bedingungen unter Absatz 1 anwendbar.
-3
-Auch als berufliche Tätigkeit im Sinne der vorangehenden Absätze gilt die
-Führung seines Haushaltes mit minderjährigen oder pflegebedürftigen
-Personen, der Militär- und Zivildienst sowohl Arbeitslosigkeit.
-4
-Bei den Antragsstellern, welche die Bedingungen der vorangehenden
-Absätze erfüllen, wird zur Festsetzung des Betrags die finanzielle Situation
-der Eltern nur teilweise berücksichtigt. Diese dient in jedem Fall zur
-Festsetzung der Art der Ausbildungshilfe entsprechend den nachfolgenden
-Kriterien:
-Stipendium
-Darlehen
-bis zu einem
-2/3
-1/3
-massgebenden
-Einkommen von 44'999
-Franken
-von 45'000 Franken bis
-1/2
-1/2
-59'999 Franken
-von 60'000 Franken bis
-1/3
-2/3
-74'999 Franken
-von 75'000 Franken bis
-Finanzielle Hilfe wird
-119'999 Franken
-nur in Form eines
-Darlehens gewährt
-ab 120'000 Franken
-Es wird keinerlei
-Unterstützung gewährt
+-53
+
 Art. 13
-Vollzeit-Weiterbildungen
-Wer
-Vollzeit
-Weiterbildungen,
-Wiedereingliederungsoder
-Umschulungskurse besucht, kann gemäss den vorangehenden Bestimmungen
-in den Genuss von Stipendien und Ausbildungsdarlehen gelangen.
-Art. 14
-Berufsbegleitende Weiterbildungen
-1
-Wer berufsbegleitend Weiterbildungen, Wiedereingliederungs- oder
-Umschulungskurse besucht (Abendkurse, Kurse für Meisterprüfung usw.),
-kann in Form eines Ausbildungsdarlehens in den Genuss einer finanziellen
-Hilfe des Staates gelangen.
-2
-Die besuchten Kurse müssen zum Erwerb eines vom Departement für
-Erziehung, Kultur und Sport anerkannten Zeugnisses oder Diploms führen.
-Die Hilfe entspricht den dem Antragssteller entstandenen Auslagen für Taxen
-oder Einschreibegebühren, Bücher, Schulmaterial oder Werkzeuge,
-Mahlzeiten, Transporte und für andere in Zusammenhang mit dem Kurs
-stehende Auslagen; ausgenommen sind allerdings Lohnausfall, Taschengeld
-und andere vergleichbare Auslagen.
-3
-Belaufen sich die unter Absatz 2 vorgesehenen Kosten auf weniger als 4'000
-Franken, werden keine Beiträge zugesprochen.
-4
-Ebenso wird keine Unterstützung gewährt, wenn der Antragssteller während
-des Jahres, für das er ein Gesuch um finanzielle Unterstützung einreicht, ein
-Nettoeinkommen von über 3'000 Franken erzielt. Für verheiratete
+Aufgehoben.
+Art. 13bis 3
+Sprachkurse
+Sprachkurse, für die ein Anspruch auf einen Ausbildungsbeitrag besteht,
+müssen mindestens ein Semester à 16 Wochen mit wenigstens 20
+Wochenstunden dauern.
+Art. 14 3
 
-416.100
--5Antragssteller darf das Nettoeinkommen der Ehepartner 55'000 Franken nicht
-übersteigen. Beide Ansätze erhöhen sich für jedes unterhaltspflichtige Kind
+Berufsbegleitende Weiterbildungen, postgraduale Ausbildungen
+und Fortbildungen
+1
+Wer namentlich berufsbegleitende Weiterbildungs-, Wiedereingliederungsoder Umschulungskurse im Hinblick auf einen Fachausweis oder ein
+eidgenössisches Diplom/Meisterdiplom, Fortbildungen oder postgraduale
+Ausbildungen absolviert, hat Anspruch auf einen Ausbildungsbeitrag in Form
+eines Darlehens.
+2
+Die besuchten Kurse müssen zum Erwerb eines vom für Bildung zuständigen
+Departement anerkannten Zeugnisses oder Diploms führen. Die Hilfe
+entspricht den Auslagen des Antragstellers für Taxen oder
+Einschreibegebühren, Bücher, Schulmaterial oder Werkzeuge, Mahlzeiten,
+Transporte und für andere in Zusammenhang mit dem Kurs stehende
+Auslagen; ausgenommen sind allerdings Lohnausfälle. Die Beteiligung des
+Arbeitgebers an den Kosten einer berufsbegleitenden Weiterbildung wird
+abgezogen.
+3
+Belaufen sich die unter Absatz 2 des vorliegenden Artikels vorgesehenen
+Kosten auf weniger als 4'000 Franken, werden keine Beiträge gewährt. Die
+Obergrenze für Darlehen liegt bei jährlich 16'000 Franken.
+4
+Es wird keine Hilfe gewährt, wenn der Antragsteller während des Jahres, für
+das er eine Hilfe beantragt, ein Bruttoeinkommen von über 36'000 Franken
+erzielt. Für verheiratete oder in einer eingetragenen Partnerschaft lebende
+Antragsteller darf das Bruttoeinkommen des Paares 54'000 Franken nicht
+übersteigen. Beide Ansätze erhöhen sich für jedes unterhaltsberechtigte Kind
 um 6'000 Franken.
 Art. 15
 Rückzahlung von Darlehen und Begleichung der Zinsen
 1
-Die Darlehen sind spätestens innert zehn Jahren ab Beginn des dritten Jahres
-nach Abschluss des Studiums zurückzuzahlen. Während den ersten drei
-Jahren muss eine Monatsrate von mindestens 300 Franken und danach
-mindestens 400 Franken zurückbezahlt werden.
+Die Rückzahlungspflicht für Darlehen beginnt im dritten Jahr nach
+Abschluss des Studiums.3
+1bis
+Für Doktoranden beginnt die Rückzahlungspflicht im sechsten Jahr nach
+Beginn des Doktorats.3
+1ter
+Die Rückerstattung der Darlehen muss innerhalb einer Frist von maximal
+zehn Jahren erfolgt sein. Die monatlichen Mindestraten werden von der für
+die Ausbildungsbeiträge zuständigen Dienststelle festgelegt. Die Monatsraten
+betragen mindestens 300 Franken für die ersten drei Jahre und von mindestens
+400 Franken für die darauffolgenden Jahre.3
 2
-Ab Beginn der Rückzahlungspflicht sind die ausstehenden Darlehen mit drei
-Prozent zu verzinsen.
+Bis zum Beginn der Rückzahlungspflicht werden die Darlehen zinslos
+gewährt. Ab Beginn der Rückzahlungspflicht gilt ein Zinssatz von drei
+Prozent.3
+
+416.100
+-6Der in Absatz 2 des vorliegenden Artikels erwähnte Zinssatz ist mit den
+von den Banken angewandten Zinssätzen für Ausbildungskredite nach Artikel
+21 Absatz 3 des GAB zu vergleichen.3
 3
 Der Zins wird am Ende jedes Jahres berechnet und dem Schuldner mitgeteilt.
 Die aufgelaufenen Zinsen werden jeweils nach Ablauf einer Frist von fünf
 Jahren nach Beginn der Rückzahlungspflicht aber spätestens nach Ablauf des
 Darlehensvertrags fällig.
+4
+Wenn ein Antragsteller, der nach Abschluss seiner Ausbildung mindestens
+zwei Jahre lang einer Erwerbstätigkeit nachgegangen ist, eine neue
+Ausbildung antritt, können die Monatsraten auf begründetes Gesuch hin
+ausgesetzt werden. Die Zinsen der sistierten Monatsraten bleiben hingegen
+fällig.3
+2bis
 
 4. Abschnitt:
 
@@ -271,12 +323,18 @@ Verfahren
 Art. 16
 Einreichen der Gesuche
 1
-Die Gesuche für Ausbildungsbeiträge müssen dem Departement für
-Erziehung, Kultur und Sport im Prinzip unter Berücksichtigung folgender
-Fristen eingereicht werden:
-a) bis zum 25. Juli für Personen, die ihre Ausbildung im Herbst beginnen;
-b) bis zum 20. Februar für Personen, die ihre Ausbildung im Frühling
-beginnen.
+Die Gesuche für Ausbildungsbeiträge müssen der für die
+Ausbildungsbeiträge zuständigen Dienststelle grundsätzlich vor Beginn der
+3
+Ausbildung aber spätestens vor Ablauf folgender Fristen eingereicht werden:
+3
+a) bis 30. November für das Herbstsemester
+oder
+für
+das
+ganze
+Schuljahr;
+b) bis 31. März für das Frühlingssemester.3
 2
 Die Gesuche sind jährlich zu erneuern.
 3
@@ -288,166 +346,158 @@ d) Finanzierungsplan.
 Die Kommission kann andere Belege verlangen und wenn nötig die Meinung
 eines Experten in Sachen Berufsberatung einholen.
 5
-Wird ein Gesuch nach Beginn der Ausbildung eingereicht, werden die
-Beiträge für die verbleibende Dauer des Ausbildungsjahres berechnet.
+Die Gesuche werden grundsätzlich in der Reihenfolge ihres Eingangs
+bearbeitet.3
 6
-Es werden keine rückwirkenden Beiträge gewährt.
-Art. 17
-Entscheideröffnung
+Aufgehoben.3
+Art. 17 3
+
+Zustellung der Beschlüsse
+
 Grundsätzlich werden die Entscheide innerhalb von drei Monaten nach
-Einreichen des Gesuchs und entsprechend den in Artikel 16 festgesetzten
-Fristen eröffnet.
+Einreichen des vollständigen Gesuchs eröffnet.3
 Art. 18
 Schlussbestimmungen
 Die vorliegende Verordnung ersetzt das Reglement zur Berechnung der
 Stipendien und Ausbildungsdarlehen vom 16. Juni 2000. Sie wird im
 Amtsblatt veröffentlicht und tritt auf den 1. Juli 2011 in Kraft.
 So beschlossen im Staatsrat zu Sitten, den 24. Juni 2011.
+Der Präsident des Staatsrats: Jacques Melly
+Der Staatskanzler: Philipp Spörri
 
 416.100
--6Der Präsident des Staatsrats: Jacques Melly
-Der Staatskanzler: Philipp Spörri
-Titel und Änderungen
+-7Titel und Änderungen
 1
-2
 
 Änderung vom 20.06.2012
+2
 Änderung vom 19.06.2013
+3
+Änderung vom 3. September 2014
+Titel, Änderung vom 3. September 2014
 
 Veröffentlichung
+
+Inkrafftreten
+
 Abl. Nr. 27/2011
 Abl. Nr. 27/2012
 Abl. Nr. 26/2013
+Abl. Nr. 37/2014
+Abl. Nr. 37/2014
 
-Inkrafftreten
 01.07.2011
 01.09.2012
 01.09.2013
-
-416.100
--7-
-
-Anhang I
-Maximale Beträge
-
-Folgende Beträge werden maximal für Stipendien und Darlehen
-gewährt:
-Art der Ausbildung
-
-Für die Berechnung massgebende
-Maximalbeträge
-a) Vorbereitung zur Ausbildung unter der
-Bedingung, dass diese nach Abschluss der
-obligatorischen Schulzeit erfolgt;
-Besuch des Unterrichts der Sekundarstufe I in
-einer anderen Sprachregion oder einer
-Sport-Kunst-Ausbildung;
-Lehre;
-Ausbildung der Sekundarstufe II;
-- Ausbildung am Wohnort
-3'400 Franken
-- Mittagessen zu Hause verbunden mit
-4'300 Franken
-Reisekosten
-- Mittagessen auswärts
-6'100 Franken
-- Unterkunft und Verpflegung ausserhalb der
-9'300 Franken
-Familie
-- Unterkunft und Verpflegung ausserhalb des
-12'000 Franken
-Kantons
-b) Studenten der HES-SO Wallis und angegliederte
-kantonale Schulen;
-- Ausbildung am Wohnort
-4'000 Franken 1
-- Mittagessen zu Hause verbunden mit
-Reisekosten
-- Mittagessen auswärts
-
-5'000 Franken 1
-
-- Unterkunft und Verpflegung ausserhalb der
-Familie
-c) tertiäre Ausbildung ausserhalb des Kantons
-
-13'700 Franken 1
-
-7'500 Franken 1
-
-15'000 Franken 1
-
-d) Absolvieren Lehrlinge oder Studenten eine Ausbildung, bei der das
-Schulgeld den Betrag von 6'000 Franken übersteigt, so wird der
-Höchstansatz um 75 Prozent des diesen Betrag übersteigenden
-Schulgeldes angehoben.
-Dieser Zuschlag bleibt in jedem Fall auf 9'000 Franken beschränkt.
-Besteht im Wallis eine gleichwertige Ausbildungsmöglichkeit in
-derselben Sprache, so wird grundsätzlich das Schulgeld der im Kanton
-Wallis ansässigen Schule berücksichtigt.
+01.08.14
+01.08.14
 
 416.100
 -8-
 
+Anhang I
+
+Anerkannte jährliche Höchstbeträge nach Art der Ausbildung
+aufgelistet:3
+Art der Ausbildung
+
+Kosten für die Ausbildung
+inklusive:
+
+1. Sekundarstufe I
+Mittagessen zuhause
+(Orientierungsschule) in Mittagessen auswärts
+einer anderen
+Unterkunft und Verpflegung
+Sprachregion oder einer S ausserhalb der Familie im Kanton
+port-Kunst-Ausbildungsstr Unterkunft und Verpflegung
+uktur
+ausserhalb des Kantons
+2. Sekundarstufe II:
+Mittagessen zuhause
+- allgemeinbildener und Mittagessen auswärts
+berufsbildender Zweig
+Unterkunft und Verpflegung
+(namentlich Gymnasien, ausserhalb der Familie im Kanton
+Berufsfachschulen,
+Unterkunft und Verpflegung
+Handels- und
+ausserhalb des Kantons
+Fachmittelschulen);
+- vorbereitende Schulen
+(namentlich
+berufsvorbereitende
+Schulen)
+3. Tertiäre Schulen
+Mittagessen zuhause
+(namentlich
+Mittagessen auswärts
+Fachhochschulen,
+Unterkunft und Verpflegung
+Universitäten, eidg.
+ausserhalb der Familie im Kanton
+Technische Hochschulen) Unterkunft und Verpflegung
+ausserhalb des Kantons
+4. Fernstudium
+Anerkannte Kosten
+
+Maximal
+anerkannte
+Kosten (in
+Franken)
+4'500.–
+7'000.–
+10'500.–
+12'000.–
+4'500.–
+7'000.–
+10'500.–
+12'000.–
+
+5'000.–
+7'500.–
+13'500.–
+16'000.–
+5'000.–
+
+416.100
+-9-
+
 Anhang II
-Tabelle für die Berechnung der Elternbeiträge 1
-Massgebendes
-Einkommen in Franken
-20'000
-25'000
-30'000
-35'000
-40'000
-45'000
-50'000
-55'000
-60'000
-65'000
-70'000
-75'000
-80'000
-85'000
-90'000
-95'000
-100'000 und höher
+
+Anerkannte Minimalbedürfnisse3
+Anzahl im Haushalt
+Anerkannte Minimalbedürfnisse (in Franken)
+lebender Personen
+1
+35'000.–
+2
+46'500.–
+3
+57'000.–
+4
+66'000.–
+5
+75'500.–
+6
+83'500.–
+7
+91'500.–
+8
+99'500.–
+9
+107'500.–
+10
+115'500.–
+11
+123'500.–
+12
+132'000.–
+13
+140'000.–
+14
+148'000.–
+15
+156'000.–
 
 Powered by TCPDF (www.tcpdf.org)
-
-Beitrag der Eltern in Franken
-Für Stipendien
-1'955
-3'908
-5'861
-7'832
-10'232
-13'492
-16'944
-20'308
-23'676
-26'879
-30'499
-34'599
-38'949
-43'449
-47'949
-52'449
-55 %
-
-Für Darlehen
-1'564
-3'126
-4'688
-6'265
-8'185
-10'793
-13'555
-16'246
-18'940
-21'503
-24'399
-27'679
-31'159
-34'759
-38'359
-41'959
-44 %
