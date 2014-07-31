@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2014-07-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140717/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140717-de-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 17. Juli 2014)
+vom 16. Mai 2007 (Stand am 1. August 2014)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -237,7 +237,8 @@ ABl. L 175 vom 14.6.2014, S. 32.
 
 2. Fleischerzeugnisse;
 behandelte Mägen, Blasen
-und Därme für den menschlichen Verzehr
+und Därme für den
+menschlichen Verzehr
 
 Entscheidung 2007/777/EG der Kommission vom
 29. November 2007 zur Festlegung der Tiergesundheits- und
@@ -257,16 +258,15 @@ Bereinigt gemäss Ziff. I der V des BLV vom 29. Dez. 2011 (AS 2012 375), vom 16.
 V des BLV vom 29. März 2012 (AS 2012 1607), vom 11. Juni 2012 (AS 2012 3469),
 vom 16. Nov. 2012 (AS 2012 6439), vom 29. Nov. 2012 (AS 2012 6883), vom 28. Febr.
 2013 (AS 2013 801), vom 26. März 2013 (AS 2013 1061), vom 26. Juni 2013 (AS 2013
-2129), vom 15. Juli 2013 (AS 2013 2343), vom 6. Aug. 2013 (AS 2013 2487), vom 14.
-Aug. 2013 (AS 2013 2697), vom 19. Sept. 2013 (AS 2013 3249), vom 30. Sept. 2013 (AS
-2013 3265), vom 6. Nov. 2013 (AS 2013 4005), vom 11. Nov. 2013 (AS 2013 4089),
-vom 13. Nov. 2013 (AS 2013 4093), vom 11. Dez. 2013 (AS 2013 5345), vom 7. Jan.
-2014 (AS 2014 203), vom 24. Jan. 2014 (AS 2014 391), vom 18. Febr. 2014 (AS 2014
-509), vom 4. März 2014 (AS 2014 567), vom 13. März 2014 (AS 2014 705), vom 2. April
-2014 (AS 2014 873), vom 15. Mai 2014 (AS 2014 1209), vom 26. Mai 2014 (AS 2014
-1265), vom 12. Juni 2014 (AS 2014 1711), vom 19. Juni 2014 (AS 2014 1887), vom 15.
-Juli 2014 (AS 2014 2377) und vom 16. Juli 2014, in Kraft seit 17. Juli 2014
-(AS 2014 2379).
+2129), vom 15. Juli 2013 (AS 2013 2343), vom 14. Aug. 2013 (AS 2013 2697), vom 30.
+Sept. 2013 (AS 2013 3265), vom 6. Nov. 2013 (AS 2013 4005), vom 11. Nov. 2013 (AS
+2013 4089), vom 13. Nov. 2013 (AS 2013 4093), vom 11. Dez. 2013 (AS 2013 5345),
+vom 7. Jan. 2014 (AS 2014 203), vom 24. Jan. 2014 (AS 2014 391), vom 18. Febr. 2014
+(AS 2014 509), vom 4. März 2014 (AS 2014 567), vom 13. März 2014 (AS 2014 705),
+vom 2. April 2014 (AS 2014 873), vom 15. Mai 2014 (AS 2014 1209), vom 26. Mai 2014
+(AS 2014 1265), vom 12. Juni 2014 (AS 2014 1711), vom 19. Juni 2014 (AS 2014 1887),
+vom 15. Juli 2014 (AS 2014 2377), vom 16. Juli 2014 (AS 2014 2379) und vom 30. Juli
+2014, in Kraft seit 1. Aug. 2014 (AS 2014 2469).
 
 916.443.106
 
@@ -288,24 +288,8 @@ Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
 zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
 ABl. L 175 vom 14.6.2014, S. 32.
-3. Equiden; Equidensperma,
--eizellen und -embryonen
-
-Entscheidung 2004/211/EG der Kommission vom
-6. Januar 2004 zur Erstellung der Liste von Drittländern und
-Teilen von Drittländern, aus denen die Mitgliedstaaten die
-Einfuhr von lebenden Equiden sowie von Equidensperma,
--eizellen und -embryonen zulassen, und zur Änderung der
-Entscheidungen 93/195/EWG und 94/63/EG, ABl. L 73 vom
-11.3.2004, S. 1;
-zuletzt geändert durch Durchführungsbeschluss 2014/332/EU,
-ABl. L 167 vom 4.6.2014, S. 52.
-Durchführungsbeschluss 2014/440/EU der Kommission vom
-7. Juli 2014 über eine Abweichung von den Entscheidungen
-92/260/EWG und 2004/211/EG hinsichtlich der zeitweiligen
-Zulassung bestimmter männlicher registrierter Pferde, die an
-den Weltreiterspielen 2014 in Frankreich teilnehmen, Fassung
-gemäss ABl. L 200 vom 9.7.2014, S. 15.
+3. Equiden; Equidensperma, -eizellen und
+-embryonen
 
 4. Geflügel; Eintagsküken;
 Bruteier; spezifiziert
@@ -315,6 +299,23 @@ einschliesslich Laufvögeln
 und Wildgeflügel; Eier und
 Eiprodukte
 
+5. Rinderembryonen
+
+Entscheidung 2004/211/EG der Kommission vom
+6. Januar 2004 zur Erstellung der Liste von Drittländern und
+Teilen von Drittländern, aus denen die Mitgliedstaaten die
+Einfuhr von lebenden Equiden sowie von Equidensperma,
+-eizellen und -embryonen zulassen, und zur Änderung der
+Entscheidungen 93/195/EWG und 94/63/EG, ABl. L 73 vom
+11.3.2004, S. 1;
+zuletzt geändert durch Durchführungsbeschluss 2014/501/EU,
+ABl. L 222 vom 26.7.2014, S. 16.
+Durchführungsbeschluss 2014/440/EU der Kommission vom
+7. Juli 2014 über eine Abweichung von den Entscheidungen
+92/260/EWG und 2004/211/EG hinsichtlich der zeitweiligen
+Zulassung bestimmter männlicher registrierter Pferde, die an
+den Weltreiterspielen 2014 in Frankreich teilnehmen, Fassung
+gemäss ABl. L 200 vom 9.7.2014, S. 15.
 Verordnung (EG) Nr. 798/2008 der Kommission vom
 8. August 2008 zur Erstellung einer Liste von Drittländern,
 Gebieten, Zonen und Kompartimenten, aus denen die Einfuhr
@@ -330,9 +331,6 @@ Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
 zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
 ABl. L 175 vom 14.6.2014, S. 32.
-
-5. Rinderembryonen
-
 Entscheidung 2006/168/EG der Kommission vom
 4. Januar 2006 zur Festlegung der Veterinärbedingungen und
 Veterinärbescheinigungen für die Einfuhr von Rinderembryonen in die Gemeinschaft und zur Aufhebung der Entscheidung
@@ -430,9 +428,10 @@ Kategorie
 
 EU-Erlass
 
-12. Landschnecken, Froschschenkel, Gelatine, Honig
-und Gelee Royal zum
-menschlichen Verzehr
+12. Landschnecken,
+Froschschenkel, Gelatine,
+Honig und Gelee Royal
+zum menschlichen Verzehr
 
 Entscheidung 2003/812/EG der Kommission vom
 17. November 2003 zur Festlegung der Listen von Drittländern,
@@ -465,9 +464,9 @@ Nr. 1069/2009 des Europäischen Parlaments und des Rates mit
 Hygienevorschriften für nicht für den menschlichen Verzehr
 bestimmte tierische Nebenprodukte sowie zur Durchführung
 der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter
-gemäss der genannten Richtlinie von Veterinärkontrollen an
-der Grenze befreiter Proben und Waren, ABl. L 54 vom
-26.2.2011, S. 1;
+gemäss der genannten Richtlinie von Veterinärkontrollen an der
+Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011,
+S. 1;
 zuletzt geändert durch Verordnung (EU) Nr. 717/2013,
 ABl. L 201 vom 26.7.2013, S. 31.
 Entscheidung 2007/453/EG der Kommission vom
@@ -534,8 +533,8 @@ Manteltiere und Meeresschnecken zum menschlichen Verzehr
 Entscheidung 2006/766/EG der Kommission vom
 6. November 2006 zur Aufstellung der Listen der Drittländer
 und Gebiete, aus denen die Einfuhr von Muscheln, Stachelhäutern, Manteltieren und Meeresschnecken sowie Fischereierzeugnissen zulässig ist, ABl. L 320 vom 18.11.2006, S. 53;
-zuletzt geändert durch Durchführungsbeschluss 2013/415/EU,
-ABl. L 206 vom 2.8.2013, S. 7.
+zuletzt geändert durch Durchführungsbeschluss 2014/472/EU,
+ABl. L 212 vom 18.7.2014, S. 19.
 
 17. Hunde, Katzen und
 Frettchen
@@ -752,8 +751,8 @@ des Rates aufgeführten Gebiete, Fassung gemäss ABl. L 32 vom
 Entscheidung 92/260/EWG der Kommission vom
 10. April 1992 über die tierseuchenrechtlichen Bedingungen
 und die Beurkundung für die zeitweilige Zulassung registrierter Pferde, ABl. L 130 vom 15.5.1992, S. 67;
-zuletzt geändert durch Durchführungsbeschluss 2014/332/EU,
-ABl. L 167 vom 4.6.2014, S. 52.
+zuletzt geändert durch Durchführungsbeschluss 2014/501/EU,
+ABl. L 222 vom 26.7.2014, S. 16.
 Entscheidung 2008/698/EG der Kommission vom
 8. August 2008 über die vorübergehende Zulassung und die
 Einfuhr registrierter Pferde aus Südafrika in die Gemeinschaft,
@@ -803,8 +802,7 @@ Zucht- und Nutzequiden
 
 Entscheidung 93/197/EWG der Kommission vom
 5. Februar 1993 über die tierseuchenrechtlichen Bedingungen
-und die Beurkundung für die Einfuhr von registrierten Equiden
-sowie Zucht- und Nutzequiden, ABl. L 86 vom 6.4.1993,
+und die Beurkundung für die Einfuhr von registrierten Equiden sowie Zucht- und Nutzequiden, ABl. L 86 vom 6.4.1993,
 S. 16;
 zuletzt geändert durch Durchführungsbeschluss 2014/332/EU,
 ABl. L 167 vom 4.6.2014, S. 52.
@@ -819,9 +817,8 @@ Verordnung (EG) Nr. 798/2008 der Kommission vom
 8. August 2008 zur Erstellung einer Liste von Drittländern,
 Gebieten, Zonen und Kompartimenten, aus denen die Einfuhr
 von Geflügel und Geflügelerzeugnissen in die Gemeinschaft
-und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
-zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
-ABl. L 226 vom 23.8.2008, S. 1;
+und ihre Durchfuhr durch die Gemeinschaft zugelassen ist,
+und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
 Nr. 166/2014, ABl. L 54 vom 22.2.2014, S. 2.
 
