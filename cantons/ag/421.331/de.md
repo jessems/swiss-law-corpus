@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.331"
 title: "Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/945/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/290"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 Verordnung
 über die Förderung von Kindern und Jugendlichen mit
 besonderen schulischen Bedürfnissen
-Vom 28. Juni 2000 (Stand 1. August 2013)
+Vom 28. Juni 2000 (Stand 1. August 2014)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 15 Abs. 6 und 91 Abs. 1 des Schulgesetzes vom 17. März
-1981 1), *
+gestützt auf die §§ 15 Abs. 6, 15a Abs. 3 und 91 Abs. 1 des Schulgesetzes vom
+17. März 1981 1), *
 beschliesst:
 
 1. Einschulungs-, Klein- und Werkjahrklassen
@@ -34,6 +34,13 @@ Zusatzausbildung nicht erforderlich.
 3
 Soweit diese Verordnung nichts anderes bestimmt, sind für diese Klassen die Bestimmungen für die Volksschule massgebend.
 
+1.2. Einschulungsklasse
+§ 2
+Zweck
+1
+In den Einschulungsklassen wird dem Entwicklungsstand des Kindes durch eine
+gezielte, individuelle Förderung und mit einer allmählichen Eingewöhnung an das
+Schulleben Rechnung getragen.
 1)
 
 SAR 401.100
@@ -44,18 +51,10 @@ AGS 2000 S. 112
 1
 
 421.331
-1.2. Einschulungsklasse
-§ 2
-Zweck
-1
-In den Einschulungsklassen wird dem Entwicklungsstand des Kindes durch eine
-gezielte, individuelle Förderung und mit einer allmählichen Eingewöhnung an das
-Schulleben Rechnung getragen.
 § 3
 Lehrplan
-Für die Einschulungsklasse ist der Lehrplan der 1. Klasse Primarschule verbindlich. Der Lehrstoff wird auf 2 Jahre verteilt.
-
 1
+Für die Einschulungsklasse ist der Lehrplan der 1. Klasse Primarschule verbindlich. Der Lehrstoff wird auf 2 Jahre verteilt.
 
 1.3. Kleinklassen Primarschule und Oberstufe mit Werkjahr
 § 4
@@ -68,41 +67,40 @@ Zur Förderung der handwerklichen Fertigkeiten und der Berufswahlreife können i
 Kleinklassen Oberstufe besondere Vorkehrungen getroffen werden. Das Departement Bildung, Kultur und Sport bewilligt die entsprechenden Massnahmen.
 § 5
 Werkjahr
+1
 Im Werkjahr können Kleinklassenschülerinnen und -schüler ihr 11. obligatorisches
 Schuljahr absolvieren. Es können auch Realschülerinnen und -schüler aufgenommen
 werden. *
 2
 Für das Werkjahr erlässt der Regierungsrat einen speziellen Lehrplan.
-1
 
 2. Integrierte Heilpädagogik *
 § 6
 Zweck
 1
-Wo die pädagogischen, organisatorischen und strukturellen Voraussetzungen es
-zulassen, Kinder oder Jugendliche mit besonderen schulischen Bedürfnissen auf der
+Wo die pädagogischen, organisatorischen und strukturellen Voraussetzungen es zulassen, Kinder oder Jugendliche mit besonderen schulischen Bedürfnissen auf der
 Grundlage des Unterrichts in Regelklassen zu unterrichten und zu fördern, können
 Regelklassen heilpädagogisch unterstützt werden. Diese können auch an die Stelle
 von Kleinklassen und Einschulungsklassen treten.
 § 7
 Zuweisung
+1
 Für Schülerinnen und Schüler besteht kein Anspruch auf wahlweise Zuweisung in
 eine Regelklasse mit heilpädagogischer Unterstützung oder in eine Klein- bzw. Einschulungsklasse.
-1
-
-2
-
-421.331
 § 8
 Zuteilung von Ressourcen
 1
-Die Pensenzuteilung basiert auf einem Richtwert von wöchentlich 0,15 Lektionen
-pro Schülerin oder Schüler des Kindergartens sowie der Primar-, Real- und Sekundarschule zur Förderung bei Lernschwierigkeiten. *
+Pro Schülerin oder Schüler des Kindergartens, der Primar-, Real- und Sekundarschule werden zur Förderung bei Lernschwierigkeiten 0,15 Wochenlektionen zugeteilt. *
 a) * …
 b) * …
+2
+
+421.331
 c) * …
 d) * …
 e) * …
+1bis
+Pro Schülerin oder Schüler der Primarschule werden zur Förderung bei Minderleistungen von besonders begabten Schülerinnen und Schülern 0,02 Wochenlektionen zugeteilt. *
 2
 …*
 3
@@ -110,7 +108,8 @@ Bei paralleler Führung von Regelklassen mit heilpädagogischer Unterstützung u
 Kleinklassen dürfen die vom Kanton zugeteilten Lektionen insgesamt nicht höher
 sein als bei Führung von Regelklassen mit heilpädagogischer Unterstützung allein. *
 4
-Das Departement Bildung, Kultur und Sport formuliert Standards für die heilpädagogische Unterstützung von Regelklassen. *
+Das Departement Bildung, Kultur und Sport formuliert Standards für die
+heilpädagogische Unterstützung von Regelklassen. *
 § 9
 Lehrplan
 1
@@ -132,33 +131,38 @@ Die Massnahmen zur Integration fremdsprachiger Kinder und Jugendlicher schaffen 
 sicherzustellen, sprachlich bedingte Rückstände in rund 3 Jahren ohne Repetition
 aufzuholen und allfällige im fremdsprachlichen Umfeld begründete Schulschwierigkeiten zu überwinden.
 2
-Die Zusammenarbeit von Kanton und Gemeinden mit diplomatischen Vertretungen und privaten Institutionen ergänzt die entsprechenden Massnahmen und verfolgt
-das Ziel, dass fremdsprachige Schülerinnen und Schüler parallel zur Integration in
-ihrer Muttersprache und der Kultur ihres Heimatlandes verwurzelt bleiben.
+Die Zusammenarbeit von Kanton und Gemeinden mit diplomatischen Vertretungen
+und privaten Institutionen ergänzt die entsprechenden Massnahmen und verfolgt das
+Ziel, dass fremdsprachige Schülerinnen und Schüler parallel zur Integration in ihrer
+Muttersprache und der Kultur ihres Heimatlandes verwurzelt bleiben.
 
 3
 
 421.331
-§ 12 * Deutsch im Kindergarten
+§ 12 *
+Deutsch im Kindergarten
 1
 Für Kindergartenschülerinnen und -schüler, deren Erstsprache nicht Deutsch ist,
-bewilligt das Departement Bildung, Kultur und Sport den Gemeinden für 3 Kinder
-3, für 4 bis 6 Kinder 4, für 7 bis 10 Kinder 6, für 11 bis 13 Kinder 8 Lektionen und
-für jeweils 3 weitere Kinder je eine zusätzliche Lektion. Ausnahmsweise kann es auf
+bewilligt das Departement Bildung, Kultur und Sport pro Abteilung für 3 Kinder 3,
+für 4 bis 6 Kinder 4, für 7 bis 10 Kinder 6, für 11 bis 13 Kinder 8 Lektionen und für
+jeweils 3 weitere Kinder je eine zusätzliche Lektion. Ausnahmsweise kann es auf
 Antrag der Schulpflege auch für weniger als 3 Kinder bis 2 zusätzliche Lektionen
 bewilligen. *
 § 13
 Stützkurse
 1
-Schülerinnen und Schüler, deren Erstsprache nicht Deutsch ist, haben in der 1. und
-2. Klasse der Primarschule und in Ausnahmefällen in einer höheren Klasse Anspruch auf den Besuch eines Stützkurses von 2 Lektionen pro Woche. Werden nicht
-mindestens 2 Schülerinnen oder Schüler gemeinsam unterrichtet, besteht nur ein
-Anspruch auf eine Lektion. *
+Schülerinnen und Schüler der 1. und 2. Klasse der Primarschule, deren Erstsprache
+nicht Deutsch ist, haben während dieser Zeit einen Anspruch auf den Besuch eines
+Stützkurses. *
+1bis
+Schülerinnen und Schüler höherer Klassen, die im Anschluss an einen Intensivkurs oder einen Integrationskurs weiterer Förderung zur Beherrschung der deutschen
+Sprache bedürfen, haben für eine Dauer von bis zu drei Jahren Anspruch auf den Besuch eines Stützkurses. *
 2
-Das Departement Bildung, Kultur und Sport bewilligt die Stützkurse. In der Regel
-werden in einem Kurs maximal 6 Schülerinnen und Schüler gemeinsam unterrichtet.
-Bei der Bildung grösserer Kurse können mehr als 2 Lektionen pro Woche bewilligt
-werden.
+Das Departement Bildung, Kultur und Sport bewilligt die Stützkurse im Umfang
+von zwei Lektionen pro Woche und kann in Ausnahmefällen eine Verlängerung von
+maximal einem Semester gewähren. In der Regel werden in einem Kurs maximal sechs Schülerinnen und Schüler gemeinsam unterrichtet. Bei der Bildung grösserer Kurse können mehr als zwei Lektionen pro Woche bewilligt werden. Werden
+nicht mindestens zwei Schülerinnen oder Schüler unterrichtet, besteht nur Anspruch
+auf eine Lektion. *
 3
 Die Lektionen sind gleichmässig über die Woche zu verteilen. *
 § 14
@@ -174,19 +178,18 @@ unterrichtet. Bei der Bildung grösserer Kurse können mehr als 6 Lektionen pro 
 Fächerinhalt bewilligt werden.
 3
 Die Lektionen sind gleichmässig über die Woche zu verteilen. *
-§ 15
-Einschulungsbegleitung
-1
-Schülerinnen und Schülern, die nach Beginn der Primarschule oder später aus einem fremdsprachigen Land oder Gebiet einreisen und grosse schulische Bildungslücken haben, kann eine Einschulungsbegleitung als Zusatzangebot zum Intensivkurs
-gewährt werden. *
-2
-Das Departement Bildung, Kultur und Sport kann als Einschulungsbegleitung pro
-Schülerin bzw. Schüler eine Lektion während 12 Schulwochen bewilligen.
+
 4
 
 421.331
+§ 15
+Einschulungsbegleitung
+1
+Schülerinnen und Schülern, die nach Beginn der Primarschule oder später aus einem fremdsprachigen Land oder Gebiet einreisen und grosse schulische Bildungslücken haben, kann eine Einschulungsbegleitung als Zusatzangebot zum Intensivkurs gewährt werden. *
+2
+Das Departement Bildung, Kultur und Sport kann als Einschulungsbegleitung pro
+Schülerin bzw. Schüler eine Lektion während 12 Schulwochen bewilligen.
 3
-
 Das Departement Bildung, Kultur und Sport kann Gemeinden mit mindestens
 6 neu zugezogenen fremdsprachigen Kindern und Jugendlichen als feste Einschulungsbegleitung gestützt auf die erhobenen Bedürfnisse Lektionen im Rahmen von
 Absatz 2 für die Dauer von einem oder zwei Semestern bewilligen. *
@@ -202,6 +205,7 @@ In den regionalen Integrationskursen bleiben Schülerinnen und Schüler während
 3 Monaten bis zu einem Jahr und werden anschliessend in eine Klasse ihrer Wohngemeinde eingeschult. *
 § 17
 Kurse in heimatlicher Sprache und Kultur
+1
 Das Departement Bildung, Kultur und Sport vermittelt zwischen Schulpflegen,
 Konsulaten und Elternvereinigungen Kurse in heimatlicher Sprache und Kultur.
 2
@@ -211,22 +215,21 @@ allfällige Dispensationen und durch unentgeltliche Überlassung von Schulraum u
 Verbrauchsmaterialien die Integration dieser Kurse in die bestehende Schulorganisation. *
 3
 Der Besuch der Kurse wird im Zeugnis vermerkt. *
-1
-
 § 18
 Verfahren
+1
 Das Departement Bildung, Kultur und Sport klärt im Hinblick auf die gemäss den
 §§ 13–17 bereitzustellenden Angebote die jeweiligen Bedürfnisse von Schülerinnen
 und Schülern, die dem regulären Unterricht aus sprachlichen oder anderen Gründen
 nicht zu folgen vermögen, sowie der Schule vor Ort ab und koordiniert die entsprechenden Pensenmeldungen der Schulpflegen. *
-2
-Die Schulpflege entscheidet über die Zuweisung der betroffenen Schülerinnen und
-Schüler in das jeweilige Angebot, nachdem die entsprechenden Pensenbewilligungen des Departement Bildung, Kultur und Sportes vorliegen.
-1
-
 5
 
 421.331
+2
+
+Die Schulpflege entscheidet über die Zuweisung der betroffenen Schülerinnen und
+Schüler in das jeweilige Angebot, nachdem die entsprechenden Pensenbewilligungen des Departement Bildung, Kultur und Sportes vorliegen.
+
 4. Fördermassnahmen für Schülerinnen und Schüler mit
 besonderen Begabungen
 § 19
@@ -248,32 +251,31 @@ Besuch von Lektionen in einer höheren Klasse oder in einem anderen Schultyp ges
 Die Schulpflege kann in Ergänzung zur bestehenden Schulorganisation Gruppenund Einzelangebote für Schülerinnen und Schüler mit besonderen Begabungen einrichten.
 § 21
 Gruppenangebote
+1
 Sind die innerhalb der bestehenden Schulorganisation möglichen Fördermassnahmen ausgeschöpft, kann das Departement Bildung, Kultur und Sport auf
-Gesuch der Schulpflege die Kosten für ein Gruppenangebot zu Gunsten von mindestens 3 Schülerinnen und Schülern übernehmen, deren besondere Begabungen durch
+Gesuch der Schulpflege die Kosten für ein Gruppenangebot zu Gunsten von mindes tens 3 Schülerinnen und Schülern übernehmen, deren besondere Begabungen durch
 ihre Lehrperson, eine andere Fachperson oder eine Fachstelle bestätigt sind.
 2
 Die Schulpflege hat mit ihrem schriftlichen Gesuch einen Detailbeschrieb des vorgesehenen Gruppenangebots einzureichen.
 3
 Wird die erforderliche Mindestgrösse der Gruppe nicht erreicht, können die betroffenen Gemeinden ein regionales Angebot bereitstellen.
-1
-
 § 22
 Einzelangebote
+1
 Personen, welche bei Schülerinnen und Schülern mit besonderen Begabungen die
 elterliche Sorge ausüben, können bei der Schulpflege ein Gesuch stellen, in Ergänzung zu den bereits ergriffenen Fördermassnahmen ein Einzelangebot einzurichten.
+
+6
+
+421.331
 2
+
 Mit dem schriftlichen Gesuch sind folgende Unterlagen einzureichen:
 a)
 Bericht über die Vorgeschichte aus der Sicht der Eltern;
 b)
 Bericht des zuständigen psychologischen Schuldienstes.
-1
-
-6
-
-421.331
 3
-
 Soweit die Schulpflege das Gesuch unterstützt und die damit verbundenen Mehrkosten vom Kanton übernommen werden sollen, hat sie mit den am Förderprozess
 beteiligten Personen eine individuelle Lernvereinbarung abzuschliessen und diese
 zusammen mit dem privaten Gesuch um Gewährung eines Einzelangebots an das
@@ -283,6 +285,7 @@ Mit der individuellen Lernvereinbarung sind die Zielsetzung, die vorgesehenen
 Massnahmen und die Verantwortlichkeiten aller am Förderprozess beteiligten Personen auszuweisen.
 § 23
 Zuteilung von Ressourcen
+1
 Das Departement Bildung, Kultur und Sport teilt aus dem für Fördermassnahmen
 bereitgestellten Kredit den ein Gesuch stellenden Schulpflegen die entsprechenden
 Ressourcen zu.
@@ -296,13 +299,10 @@ die Bereitschaft der Gemeinde oder des Gemeindeverbandes, Schülerinnen
 und Schüler mit besonderen Begabungen aus anderen Gemeinden ohne Überbindung von Schulgeldern in ihr Förderprogramm aufzunehmen;
 c)
 die Schülerzahlen der bestehenden Abteilungen.
-1
-
 § 24
 Regionale Förderangebote
 1
-Das Departement Bildung, Kultur und Sport kann Förderangebote in Form von
-regionalen Einrichtungen für mehrere Schulen gemeinsam bereitstellen.
+Das Departement Bildung, Kultur und Sport kann Förderangebote in Form von regionalen Einrichtungen für mehrere Schulen gemeinsam bereitstellen.
 § 25
 Berichterstattung
 1
@@ -310,6 +310,9 @@ Schulpflegen von Gemeinden oder Gemeindeverbänden, denen in Ergänzung ihres
 Schulangebotes zusätzliche kostenwirksame Fördermassnahmen bewilligt wurden,
 haben dem Departement Bildung, Kultur und Sport jeweils am Ende eines Schuljahres oder nach Abschluss dieser Massnahmen Bericht zu erstatten.
 
+7
+
+421.331
 5. Unterstützende Massnahmen im Einzelfall
 § 26
 Bewilligung kostenwirksamer Massnahmen
@@ -319,11 +322,7 @@ heilpädagogische oder andere unterstützende Massnahmen im Einzelfall gewähren
 wo schulpflichtige, in den Regelklassenunterricht integrierte Kinder und Jugendliche
 auf Grund einer erheblichen gesundheitlichen Beeinträchtigung auf zusätzliche Hilfe
 angewiesen sind. Nicht unter solche Massnahmen fallen Therapien. *
-7
-
-421.331
 2
-
 Die Schulpflege hat dem Gesuch folgende Unterlagen beizulegen:
 a)
 Bericht über die Vorgeschichte aus der Sicht der Eltern oder der betroffenen
@@ -334,11 +333,12 @@ c) * Individuelle Lernvereinbarung.
 3
 Für die Dauer eines Schulausschlusses gemäss § 38c lit. f und § 38d des Schulgesetzes vom 17. März 1981 1) kann das Departement Bildung, Kultur und Sport auf
 Antrag der Schulpflege und Empfehlung des Inspektorats unterstützende Massnahmen im Einzelfall bis maximal 6 Lektionen pro Woche bewilligen. *
-§ 26a * Berichterstattung
+§ 26a *
+Berichterstattung
+1
 Schulpflegen von Gemeinden oder Gemeindeverbänden, denen in Ergänzung ihres
 Schulangebots zusätzliche unterstützende Massnahmen im Einzelfall bewilligt wurden, haben dem Departement Bildung, Kultur und Sport jeweils am Ende eines
 Schuljahrs oder nach Abschluss dieser Massnahmen Bericht zu erstatten.
-1
 
 6. … *
 6.1. … *
@@ -356,9 +356,15 @@ Schuljahrs oder nach Abschluss dieser Massnahmen Bericht zu erstatten.
 
 6.2. …
 § 30 *
+1)
+
+8
+
+SAR 401.100
 
 …
 
+421.331
 § 31 *
 
 …
@@ -366,15 +372,8 @@ Schuljahrs oder nach Abschluss dieser Massnahmen Bericht zu erstatten.
 6.3. … *
 § 32 *
 
-1)
-
-8
-
 …
 
-SAR 401.100
-
-421.331
 § 33 *
 
 …
@@ -383,6 +382,57 @@ SAR 401.100
 § 34 *
 
 …
+
+6bis Spezialklassen *
+§ 34a *
+Zweck
+1
+Schülerinnen und Schüler mit disziplinarischen oder sozialen Auffälligkeiten erhalten in Spezialklassen die Möglichkeit, ihre schulische Situation zu verbessern, damit
+sie nach rund 20 Wochen wieder in ihre Herkunftsschule oder eine andere Regel klasse zurückkehren und ihre Grundausbildung abschliessen können.
+§ 34b *
+Zuweisung
+1
+Die Schulpflege am Herkunftsort der betreffenden Schülerin beziehungsweise des
+betreffenden Schülers entscheidet aufgrund folgender Unterlagen über die Zuweisung:
+a)
+Gesamtbericht der Schulleitung und der Klassenlehrperson zur aktuellen Lage
+mit einer Liste der bisher getroffenen Massnahmen, mit den laufenden oder
+geplanten therapeutischen oder medizinischen Behandlungen, mit den erzielten Wirkungen und mit einer Absichtserklärung zur Wiederaufnahme;
+b)
+Bericht des Schulpsychologischen Dienstes zu den Auffälligkeiten, zu den
+möglichen Ursachen und zum Veränderungspotential;
+c)
+schriftliche Erklärung der Eltern zur Kooperationsbereitschaft und Übernahme
+eines Elternbeitrags für die Verpflegung ihres Kindes im Rahmen der Tagesschule.
+2
+Sie hat vorgängig das Inspektorat zu informieren und beim Departement Bildung,
+Kultur und Sport die Zustimmung zur beabsichtigten Zuweisung einzuholen.
+
+9
+
+421.331
+§ 34c *
+Organisation
+1
+Spezialklassen werden regional als Tagesschulen geführt, die bei der Gestaltung
+der Tagesstruktur auf die Mitarbeit und Mitverantwortung der Schülerinnen und
+Schüler aufbaut.
+2
+Zeugnis und Promotionsentscheide bleiben in der Zuständigkeit der betreffenden Lehrpersonen und Instanzen der Herkunftsschule. Basis bildet der Lernbericht
+der Lehrpersonen der Spezialklasse.
+§ 34d *
+Unterricht
+1
+Der Unterricht umfasst die Kernfächer gemäss Lehrplan des jeweiligen Schuljahrs
+der Schülerin oder des Schülers. Erweiterungsfächer werden soweit möglich angeboten.
+2
+Für Jugendliche ab vollendetem 14. Altersjahr dürfen Kooperationslösungen mit
+dem lokalen Gewerbe vereinbart werden.
+§ 34e *
+Wiedereingliederung
+1
+Die Wiedereingliederung in die Herkunftsschule erfolgt nach rund 20 Wochen auf
+der Grundlage eines Austrittsgesprächs.
 
 7. Übergangs- und Schlussbestimmungen
 § 35
@@ -405,9 +455,9 @@ PFIRTER
 
 1)
 
-AGS 1995 S. 36
+10
 
-9
+AGS 1995 S. 36
 
 421.331
 
@@ -462,8 +512,18 @@ Beschluss
 27.06.2012
 27.06.2012
 27.06.2012
-
-10
+20.11.2013
+20.11.2013
+20.11.2013
+20.11.2013
+20.11.2013
+20.11.2013
+20.11.2013
+26.03.2014
+26.03.2014
+26.03.2014
+26.03.2014
+26.03.2014
 
 Inkrafttreten
 01.08.2002
@@ -515,6 +575,18 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
 
 Element
 § 15 Abs. 3
@@ -566,6 +638,18 @@ Ingress
 § 13 Abs. 1
 § 14 Abs. 1
 § 15 Abs. 1
+Ingress
+Titel 6bis
+§ 34a
+§ 34b
+§ 34c
+§ 34d
+§ 34e
+§ 8 Abs. 1
+§ 8 Abs. 1bis
+§ 12 Abs. 1
+§ 13 Abs. 1
+§ 13 Abs. 1bis
 
 Änderung
 geändert
@@ -617,6 +701,18 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2002 S. 193
@@ -668,14 +764,48 @@ AGS 2012/7-14
 AGS 2012/7-14
 AGS 2012/7-14
 AGS 2012/7-14
+AGS 2014/3-7
+AGS 2014/3-7
+AGS 2014/3-7
+AGS 2014/3-7
+AGS 2014/3-7
+AGS 2014/3-7
+AGS 2014/3-7
+AGS 2014/3-15
+AGS 2014/3-15
+AGS 2014/3-15
+AGS 2014/3-15
+AGS 2014/3-15
+
+11
+
+421.331
+Beschluss
+26.03.2014
+
+12
+
+Inkrafttreten
+01.08.2014
+
+Element
+§ 13 Abs. 2
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2014/3-15
 
 421.331
 
 Änderungstabelle - Nach Paragraph
 Element
 Ingress
+Ingress
 § 5 Abs. 1
 Titel 2.
+§ 8 Abs. 1
 § 8 Abs. 1
 § 8 Abs. 1, lit. a)
 § 8 Abs. 1, lit. a)
@@ -685,6 +815,7 @@ Titel 2.
 § 8 Abs. 1, lit. c)
 § 8 Abs. 1, lit. d)
 § 8 Abs. 1, lit. e)
+§ 8 Abs. 1bis
 § 8 Abs. 2
 § 8 Abs. 3
 § 8 Abs. 3
@@ -694,8 +825,12 @@ Titel 2.
 § 10 Abs. 1
 § 12
 § 12 Abs. 1
+§ 12 Abs. 1
 § 13 Abs. 1
 § 13 Abs. 1
+§ 13 Abs. 1
+§ 13 Abs. 1bis
+§ 13 Abs. 2
 § 13 Abs. 3
 § 14 Abs. 1
 § 14 Abs. 3
@@ -722,20 +857,28 @@ Titel 6.3.
 § 33
 Titel 6.4.
 § 34
+Titel 6bis
+§ 34a
+§ 34b
+§ 34c
+§ 34d
 
 Beschluss
 27.06.2012
+20.11.2013
 27.06.2012
+20.06.2006
+27.06.2012
+26.03.2014
 20.06.2006
 27.06.2012
 20.06.2006
 27.06.2012
 20.06.2006
 27.06.2012
-20.06.2006
 27.06.2012
 27.06.2012
-27.06.2012
+26.03.2014
 20.06.2006
 25.11.2009
 27.04.2011
@@ -745,8 +888,12 @@ Beschluss
 20.06.2006
 20.06.2006
 27.06.2012
+26.03.2014
 11.03.2009
 27.06.2012
+26.03.2014
+26.03.2014
+26.03.2014
 20.06.2006
 27.06.2012
 20.06.2006
@@ -773,20 +920,28 @@ Beschluss
 19.08.2009
 19.08.2009
 19.08.2009
+20.11.2013
+20.11.2013
+20.11.2013
+20.11.2013
+20.11.2013
 
 Inkrafttreten
 01.08.2013
+01.08.2014
 01.08.2013
+01.01.2007
+01.08.2013
+01.08.2014
 01.01.2007
 01.08.2013
 01.01.2007
 01.08.2013
 01.01.2007
 01.08.2013
-01.01.2007
 01.08.2013
 01.08.2013
-01.08.2013
+01.08.2014
 01.01.2007
 01.08.2010
 01.08.2011
@@ -796,8 +951,12 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.08.2013
+01.08.2014
 01.08.2010
 01.08.2013
+01.08.2014
+01.08.2014
+01.08.2014
 01.01.2007
 01.08.2013
 01.01.2007
@@ -824,6 +983,11 @@ Inkrafttreten
 01.08.2010
 01.08.2010
 01.08.2010
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
 
 Änderung
 geändert
@@ -831,13 +995,16 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
+geändert
 geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
 aufgehoben
 aufgehoben
+aufgehoben
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -849,6 +1016,10 @@ totalrevidiert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 eingefügt
@@ -875,20 +1046,28 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 AGS 2012/7-14
+AGS 2014/3-7
 AGS 2012/7-14
+AGS 2006 S. 137
+AGS 2012/7-14
+AGS 2014/3-15
 AGS 2006 S. 137
 AGS 2012/7-14
 AGS 2006 S. 137
 AGS 2012/7-14
 AGS 2006 S. 137
 AGS 2012/7-14
-AGS 2006 S. 137
 AGS 2012/7-14
 AGS 2012/7-14
-AGS 2012/7-14
+AGS 2014/3-15
 AGS 2006 S. 137
 AGS 2010 S. 73
 AGS 2011/3-22
@@ -898,8 +1077,12 @@ AGS 2011/3-22
 AGS 2006 S. 137
 AGS 2006 S. 137
 AGS 2012/7-14
+AGS 2014/3-15
 AGS 2010 S. 41
 AGS 2012/7-14
+AGS 2014/3-15
+AGS 2014/3-15
+AGS 2014/3-15
 AGS 2006 S. 137
 AGS 2012/7-14
 AGS 2006 S. 137
@@ -926,5 +1109,28 @@ AGS 2010 S. 54
 AGS 2010 S. 54
 AGS 2010 S. 54
 AGS 2010 S. 54
+AGS 2014/3-7
+AGS 2014/3-7
+AGS 2014/3-7
+AGS 2014/3-7
+AGS 2014/3-7
 
-11
+13
+
+421.331
+Element
+§ 34e
+
+14
+
+Beschluss
+20.11.2013
+
+Inkrafttreten
+01.08.2014
+
+Änderung
+eingefügt
+
+AGS Fundstelle
+AGS 2014/3-7
