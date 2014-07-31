@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.21"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/121670/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/121673/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21983"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Rahmenbestimmungen, insbesondere für Promotion und Abschlussprüfungen,
 3. Zuteilung der Schultypen und Maturitätsprofile an die Schulen,
 4.–6.6
 
-1. 1. 12 - 75
+1. 10. 14 - 86
 
 1
 
@@ -61,7 +61,9 @@ Stellung
 Verordnung3 regelt Zusammensetzung und Verfahrensfragen.
 2 Die für das Bildungswesen zuständige Direktion wählt die Mitglieder. Die Amtsdauer beträgt vier Jahre; Wiederwahl ist zweimal
 möglich.5
-3 Die Schulleitung und die Vertreterin oder der Vertreter der Lehrerschaft nehmen mit beratender Stimme an den Sitzungen der Schulkommission teil.
+3 Die Amtsdauer der Präsidentin oder des Präsidenten der Schulkommission beträgt vier Jahre. Wiederwahl ist zweimal möglich. In
+Ausnahmefällen kann die Amtszeit verlängert werden.13
+4 Die Schulleitung und die Vertreterin oder der Vertreter der Lehrerschaft nehmen mit beratender Stimme an den Sitzungen der Schulkommission teil.
 
 Aufgaben
 
@@ -77,7 +79,8 @@ der Schulleitung,
 6. Erwahrung der Ergebnisse der Abschlussprüfungen,
 7. Ausschluss einer Schülerin oder eines Schülers aus disziplinarischen
 Gründen,
-8.6
+6
+8.
 2 Die Schulkommission kann für besondere Aufgaben Kommissionen einsetzen oder Fachleute beiziehen.
 
 2. Schulleitung
@@ -87,7 +90,6 @@ Aufgaben
 § 7. 1 Die Schulleitung ist für die pädagogische, administrative und
 finanzielle Führung der Schule verantwortlich und vertritt die Schule
 nach aussen.
-
 2
 
 Mittelschulgesetz
@@ -123,7 +125,7 @@ Schulleitung.
 die Schulkommission.
 5 Der Klassenkonvent entscheidet über Fragen, welche die Schülerinnen und Schüler der Klasse betreffen.
 
-1. 1. 12 - 75
+1. 10. 14 - 86
 
 3
 
@@ -209,7 +211,7 @@ organisation bedürfen der Genehmigung durch die Schulleitung.
 2 Die Schülerorganisation wählt die Vertretung der Schülerschaft
 für den Gesamtkonvent.
 
-1. 1. 12 - 75
+1. 10. 14 - 86
 
 5
 
@@ -299,7 +301,7 @@ F. Finanzen
 bezogen finanziert. Die Aufwendungen für Neu-, Um- und Erweiterungsbauten sowie für den Erneuerungsunterhalt werden gesondert
 finanziert.
 
-1. 1. 12 - 75
+1. 10. 14 - 86
 
 7
 
@@ -383,7 +385,7 @@ werden.
 terliegen nach Massgabe des Verwaltungsrechtspflegegesetzes dem
 Rekurs an die für das Bildungswesen zuständige Direktion.
 
-1. 1. 12 - 75
+1. 10. 14 - 86
 
 9
 
@@ -456,6 +458,8 @@ seit 1. Januar 2004 (OS 58, 373).
 12 Eingefügt durch G über die Administrativmassnahmen bei Lehrpersonen an
 der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011
 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
-1. 1. 12 - 75
+13 Eingefügt durch G vom 3. Februar 2014 (OS 69, 309; ABl 2013-07-05). In Kraft
+seit 1. August 2014.
+1. 10. 14 - 86
 
 11
