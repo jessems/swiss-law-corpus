@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076"
 title: "Verordnung des UVEK vom 24. November 1994 über Luftfahrzeuge besonderer Kategorien (VLK)"
 short: "VLK"
 lang: "de"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20130201-de-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20140801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20140801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des UVEK
 748.941
 
 (VLK)1
-vom 24. November 1994 (Stand am 1. Februar 2013)
+vom 24. November 1994 (Stand am 1. August 2014)
 
 Das Eidgenössische Departement für Umwelt, Verkehr,
 Energie und Kommunikation2 (UVEK),
@@ -128,7 +128,7 @@ Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr.
 Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
 (AS 2013 313).
 
-Luftfahrzeuge besonderer Kategorien
+Luftfahrzeuge besonderer Kategorien. V des UVEK
 
 748.941
 
@@ -246,7 +246,7 @@ lung der Haftpflichtansprüche Dritter auf der Erde auch auf den Gebrauch des Fa
 
 SR 748.121.11
 
-Luftfahrzeuge besonderer Kategorien
+Luftfahrzeuge besonderer Kategorien. V des UVEK
 
 748.941
 
@@ -314,7 +314,7 @@ militärischen Flugplatzes;
 b.
 
 in Kontrollzonen (CTR), sofern dabei eine Höhe von 150 m über Grund
-überstiegen wird.
+überstiegen wird;
 
 Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit 1. Dez. 2009
 (AS 2009 5399).
@@ -322,9 +322,13 @@ Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit 1. Dez. 
 5
 
 748.941
-Art. 1814
 
 Luftfahrt
+
+c.14 im Umkreis von weniger als 100 Metern um Menschenansammlungen im
+Freien, es sei denn, es handle sich um öffentliche Flugveranstaltungen nach
+Artikel 4.
+Art. 1815
 
 Ausnahmen von den Einschränkungen
 
@@ -335,11 +339,8 @@ a.
 von den Einschränkungen nach den Artikeln 15 Buchstabe b, 16 Buchstabe b
 und 17 Absatz 2: von der Flugverkehrsleitstelle oder dem Flugplatzleiter;
 
-b.
-
-von den Einschränkungen nach den Artikeln 15 Buchstabe a, 16 Buchstabe a
-und 17 Absatz 1: vom BAZL.
-
+b.16 von den Einschränkungen nach den Artikeln 15 Buchstabe a, 16 Buchstabe a
+und 17 Absätze 1 und 2 Buchstabe c: vom BAZL.
 2 Solche Ausnahmen dürfen nur bewilligt werden, wenn die übrigen Benützerinnen
 
 und Benützer des Luftraums sowie Dritte am Boden nicht gefährdet werden.
@@ -382,24 +383,27 @@ Modelluftfahrzeuge mit einem Gewicht von weniger als 0,5 kg.
 
 3 Der Haftpflichtversicherungsnachweis ist beim Betrieb mitzuführen.
 
-7a. Abschnitt:15 Strafbestimmung
-Art. 20a
-Wer eine Pflicht nach Artikel 10 verletzt, wird nach Artikel 91 Absatz 1 Buchstabe i
-LFG bestraft.
-
 14
 15
+16
 
 6
 
+Eingefügt durch Ziff. I der V des UVEK vom 30. Juni 2014, in Kraft seit 1. Aug. 2014
+(AS 2014 2315).
 Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit 1. Dez. 2009
 (AS 2009 5399).
-Eingefügt durch Ziff. I 8 der V des UVEK vom 4. März 2011, in Kraft seit 1. April 2011
-(AS 2011 1155).
+Fassung gemäss Ziff. I der V des UVEK vom 30. Juni 2014, in Kraft seit 1. Aug. 2014
+(AS 2014 2315).
 
-Luftfahrzeuge besonderer Kategorien
+Luftfahrzeuge besonderer Kategorien. V des UVEK
 
 748.941
+
+7a. Abschnitt:17 Strafbestimmung
+Art. 20a
+Wer eine Pflicht nach Artikel 10 verletzt, wird nach Artikel 91 Absatz 1 Buchstabe i
+LFG bestraft.
 
 8. Abschnitt: Schlussbestimmungen
 Art. 21
@@ -409,18 +413,18 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Hängegleiterverordnung vom 14. März 198816;
+die Hängegleiterverordnung vom 14. März 198818;
 
 b.
 
-die Verordnung vom 14. März 198817 über Einschränkungen für bestimmte
+die Verordnung vom 14. März 198819 über Einschränkungen für bestimmte
 Fluggeräte und Flugkörper.
 
 Art. 22
 
 Änderung bisherigen Rechts
 
-…18
+…20
 Art. 23
 
 Übergangsbestimmung
@@ -433,10 +437,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-16
 17
 18
+19
+20
 
+Eingefügt durch Ziff. I 8 der V des UVEK vom 4. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1155).
 [AS 1988 549]
 [AS 1988 554, 1992 548 Ziff. II 2]
 Die Änd. können unter AS 1994 3076 konsultiert werden.

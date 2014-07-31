@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076"
 title: "Ordonnance du DETEC du 24 novembre 1994 sur les aéronefs de catégories spéciales (OACS)"
 short: "OACS"
 lang: "fr"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20130201-fr-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20140801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20140801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les aéronefs de catégories spéciales
 748.941
 
 (OACS)1
-du 24 novembre 1994 (Etat le 1er février 2013)
+du 24 novembre 1994 (Etat le 1er août 2014)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC)2,
@@ -56,7 +56,7 @@ sages des aéronefs mentionnés à l’art. 1.
 
 RO 1994 3076
 1
-Nouvelle teneur selon le ch. I de l'O du DETEC du 16 oct. 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2009, en vigueur depuis le
 1er déc. 2009 (RO 2009 5399).
 2
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié)
@@ -66,7 +66,7 @@ RS 748.0
 RS 748.01
 5
 Nouvelle teneur selon le ch. I 8 de l’O du DETEC du 4 mars 2011, en vigueur depuis le
-1er avril 2011 (RO 2011 1155).
+1er avr. 2011 (RO 2011 1155).
 
 1
 
@@ -131,7 +131,7 @@ occasionnels non commerciaux.9
 
 2
 
-Nouveau terme selon le ch. I de l'O du DETEC du 16 oct. 2009, en vigueur depuis le
+Nouveau terme selon le ch. I de l’O du DETEC du 16 oct. 2009, en vigueur depuis le
 1er déc. 2009 (RO 2009 5399).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 1er mai 2001, en vigueur depuis le
 1er juin 2001 (RO 2001 1392).
@@ -140,7 +140,7 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur de
 Nouvelle teneur selon le ch. I de l’O du DETEC du 16 janv. 2013, en vigueur depuis le
 1er fév. 2013 (RO 2013 313).
 
-Aéronefs de catégories spéciales
+Aéronefs de catégories spéciales. O du DETEC
 
 748.941
 
@@ -171,7 +171,8 @@ la frontière doivent être emportés à bord. Le droit applicable à l’étran
 dant sont réservés en cas d’utilisation de planeurs de pente sur des eaux publiques.
 5 Une autorisation de l’OFAC est requise pour le remorquage de planeurs de pente
 
-au moyen de treuils, de véhicules ou de bateaux à une hauteur de plus de 150 m audessus du sol.
+au moyen de treuils, de véhicules ou de bateaux à une hauteur de plus de 150 m
+au-dessus du sol.
 6 Pour le reste, les dispositions relatives aux planeurs qui figurent dans l’ordonnance
 
 du DETEC du 4 mai 1981 concernant les règles de l’air applicables aux aéronefs11
@@ -265,6 +266,16 @@ tentions des tiers lésés au sol lors d’un saut d’urgence en parachute.
 
 responsabilité civile.
 
+12
+
+4
+
+RS 748.121.11
+
+Aéronefs de catégories spéciales. O du DETEC
+
+748.941
+
 Section 6
 
 Aéronefs sans occupants, d’un poids supérieur à 30 kg
@@ -276,16 +287,6 @@ Catégories
 1 L’utilisation d’aéronefs sans occupants, notamment les cerfs-volants, les parachu-
 
 tes ascensionnels, les ballons-captifs, les ballons libres et les modèles réduits
-12
-
-4
-
-RS 748.121.11
-
-Aéronefs de catégories spéciales
-
-748.941
-
 d’aéronefs d’un poids supérieur à 30 kg, requiert l’autorisation de l’OFAC. Celui-ci
 fixe dans chaque cas les conditions d’admission et d’utilisation.
 2 Afin de garantir les prétentions des tiers au sol, l’exploitant doit conclure une assu-
@@ -334,6 +335,9 @@ avoir constamment un contact visuel direct avec celui-ci.
 2 Il est interdit d’utiliser des modèles réduits d’aéronefs d’un poids compris entre 0,5
 
 et 30 kg:
+
+13
+
 a.
 
 à une distance de moins de 5 km des pistes d’un aérodrome civil ou militaire;
@@ -341,9 +345,20 @@ a.
 b.
 
 dans les zones de contrôle (CTR), s’ils dépassent une hauteur de 150 m
-au-dessus du sol.
+au-dessus du sol;
 
-Art. 1814
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2009, en vigueur depuis le
+1er déc. 2009 (RO 2009 5399).
+
+5
+
+748.941
+
+Aviation
+
+c.14 à moins de 100 m de rassemblements de personnes en plein air autres que les
+manifestations publiques d’aviation mentionnées à l’art. 4.
+Art. 1815
 
 Exceptions aux restrictions
 
@@ -351,25 +366,11 @@ Exceptions aux restrictions
 
 a.
 
-13
-14
-
 restrictions selon les art. 15, let. b, 16, let. b, et 17, al. 2: par l’organe du
 contrôle de la circulation aérienne ou le chef d’aérodrome;
-Nouvelle teneur selon le ch. I de l'O du DETEC du 16 oct. 2009, en vigueur depuis le
-1er déc. 2009 (RO 2009 5399).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 16 oct. 2009, en vigueur depuis le
-1er déc. 2009 (RO 2009 5399).
 
-5
-
-748.941
-b.
-
-Aviation
-
-restrictions selon les art. 15, let. a, 16, let. a, et 17, al. 1: par l’OFAC.
-
+b.16 restrictions selon les art. 15, let. a, 16, let. a, et 17, al. 1 et 2, let. c: par
+l’OFAC.
 2 De telles exceptions ne peuvent être autorisées que si elles ne mettent pas en dan-
 
 ger les autres utilisateurs de l’espace aérien ou les tiers au sol.
@@ -414,7 +415,24 @@ les modèles réduits d’aéronefs dont le poids est inférieur à 0,5 kg.
 
 sabilité civile.
 
-Section 7a15
+14
+15
+16
+
+6
+
+Introduite par le ch. I de l’O du DETEC du 30 juin 2014, en vigueur depuis le
+1er août 2014 (RO 2014 2315).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2009, en vigueur depuis le
+1er déc. 2009 (RO 2009 5399).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 juin 2014, en vigueur depuis le
+1er août 2014 (RO 2014 2315).
+
+Aéronefs de catégories spéciales. O du DETEC
+
+Section 7a17
+
+748.941
 
 Disposition pénale
 
@@ -431,33 +449,21 @@ Art. 21
 Abrogation du droit en vigueur
 
 Sont abrogées:
-
-15
-
-6
-
-Introduite par le ch. I 8 de l’O du DETEC du 4 mars 2011, en vigueur depuis le
-1er avril 2011 (RO 2011 1155).
-
-Aéronefs de catégories spéciales
-
-748.941
-
 a.
 
 l’ordonnance du 14 mars 1988 sur les planeurs de pente et certains autres
-aéronefs16;
+aéronefs18;
 
 b.
 
 l’ordonnance du 14 mars 1988 sur les restrictions applicables à certains
-appareils volants et projectiles17.
+appareils volants et projectiles19.
 
 Art. 22
 
 Modification du droit en vigueur
 
-…18
+…20
 Art. 23
 
 Disposition transitoire
@@ -470,10 +476,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-16
 17
 18
+19
+20
 
+Introduite par le ch. I 8 de l’O du DETEC du 4 mars 2011, en vigueur depuis le
+1er avr. 2011 (RO 2011 1155).
 [RO 1988 549]
 [RO 1988 554, 1992 548 ch. II 2]
 Les mod. peuvent être consultées au RO 1994 3076.
