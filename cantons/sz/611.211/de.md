@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "611.211"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84985/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/84988/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17223"
 format: "pdf"
 ---
@@ -73,7 +73,7 @@ e) im Bezirk Küssnacht: Küssnacht;
 f) im Bezirk Höfe: Wollerau, Freienbach und Pfäffikon.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 1
 
@@ -200,7 +200,7 @@ Die Klassenlehrperson oder die Abteilung Schulpsychologie können im Einverstän
 Schulleitung stellen.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 3
 
@@ -215,17 +215,16 @@ III. Sonderschulung
 Verfahren
 a) Abklärung
 
+1
 Die im Zusammenhang mit einer Sonderschulung notwendigen Abklärungen
 führt die Abteilung Schulpsychologie durch. Sie schlägt die notwendigen sonderschulischen Massnahmen vor.
 2
 Die im Zusammenhang mit einer Sprachheilschulung notwendigen Abklärungen führt die Abteilung Logopädie durch. Sie schlägt die notwendigen Massnahmen vor.
-1
 
 § 12 9
 
 b) Zuweisung
 
-1
 Das Amt für Volksschulen und Sport entscheidet über die Zuweisung in eine
 Sonderschule oder über sonderschulische Massnahmen nach Anhören des
 Schulträgers und der Erziehungsberechtigten sowie gestützt auf den Antrag der
@@ -240,6 +239,7 @@ der Erziehungsberechtigten und des Schulträgers fest.
 4
 Es entscheidet im gleichen Verfahren über die Aufhebung der Sonderschulung
 oder der sonderschulischen Massnahmen und kann in diesen Fällen nach Anhören des Schulträgers die Zuweisung in eine besondere Klasse direkt vornehmen.
+1
 
 § 13 10
 
@@ -264,19 +264,15 @@ Erziehungsberechtigten einen Beitrag, der sich an den durchschnittlichen Aufwend
 4
 
 611.211
-Der Beitrag beträgt pro Jahr bei interner Schulung Fr. 2 700.-- und bei externer Schulung Fr. 1 000.--.
+Der Beitrag beträgt pro Schuljahr bei interner Schulung Fr. 3510.--, bei einem
+Teilinternat (weniger als drei Übernachtungen pro Woche) Fr. 2180.-- und bei
+externer Schulung Fr. 1300.--.
 3
 Wenn ein Kind nicht das ganze Schuljahr in einer Sonderschule verbringt, wird
 der jährliche Beitrag anteilmässig nach Schulwochen berechnet.
 4
-Entrichtet die Invalidenversicherung bei interner Sonderschulung an die Erziehungsberechtigten eine halbe Hilflosenentschädigung und einen Kostgeldbeitrag
-gemäss Art. 42ter Abs. 2 des Bundesgesetzes über die Invalidenversicherung, 12
-erhöht sich der Beitrag der Erziehungsberechtigten gemäss Abs. 1 um diese
-Beträge.
-5
-Die Erziehungsberechtigten erteilen der Sonderschule und dem zuständigen
-Amt Auskunft über die IV-Beiträge gemäss Abs. 4. Sie richten den erhaltenen
-Beitrag der Sonderschule aus oder ermächtigen die IV-Stelle zur direkten Auszahlung.
+Der Regierungsrat regelt die Beiträge für den reduzierten Schulbesuch, insbesondere an den kantonalen Sonderschulen, den Sprachheilschulen Steinen und
+Freienbach sowie für die Entlastungstage.
 2
 
 § 16
@@ -287,7 +283,7 @@ Erziehungsberechtigte haben die Mehrkosten der Sonderschulung zu übernehmen, di
 - sie eine andere Institution der vom zuständigen Amt festgelegten vorziehen;
 - sie eine Heimplatzierung dem externen Besuch einer Sonderschule oder der
 Durchführung von ambulanten Massnahmen vorziehen.
-§ 17 13
+§ 17 12
 
 Kantonale Sonderschulen
 a) Schulorte
@@ -296,7 +292,7 @@ Der Kanton führt folgende Sonderschulen als unselbständig öffentlich-rechtlic
 Anstalten:
 - Heilpädagogisches Zentrum in Schwyz;
 - Heilpädagogisches Zentrum in Freienbach.
-§ 18 14
+§ 18 13
 
 b) Schulrat
 
@@ -305,7 +301,7 @@ Schulrates wahr. Ihm kommen in dieser Funktion folgende Aufgaben zu:
 - Festlegung der Organisation der Schulen;
 - Genehmigung des Qualitätskonzepts;
 - Erlass von Hausordnungen.
-§ 19 15
+§ 19 14
 
 c) Schulleitung
 
@@ -316,18 +312,18 @@ Sie nimmt insbesondere folgende Aufgaben wahr:
 - Umsetzung des Bildungs- sowie des Leistungsauftrags;
 - Weiterentwickeln des Schulkonzepts;
 - Vorbereiten der langfristigen Planung der Schulangebote;
+- Verwaltung der zugeteilten finanziellen Mittel;
+- Anstellung der Lehrpersonen und Fachpersonen im Rahmen des bewilligten
+Stellenplans;
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 5
 
 611.211
 -
 
-Verwaltung der zugeteilten finanziellen Mittel;
-Anstellung der Lehrpersonen und Fachpersonen im Rahmen des bewilligten
-Stellenplans;
 Umsetzung der Qualitätskonzepte, insbesondere Beurteilung der Lehr- und
 Fachpersonen sowie Förderung und Koordination der Weiterbildung der Lehrund Fachpersonen;
 Zusammenarbeit mit den anderen kantonalen Sonderschulen.
@@ -346,7 +342,7 @@ Förderung der Schulträger (ab Schuljahr 2010/2011) betragen die Faktoren für
 die integrative Förderung in Abweichung von § 8 Abs. 2 minimal 0.12 und maximal 0.2 Lektionen.
 1
 
-§ 21 16
+§ 21 15
 § 22
 
 Aufhebung und Änderung bisherigen Rechts
@@ -354,10 +350,10 @@ Aufhebung und Änderung bisherigen Rechts
 1
 Mit dem Inkrafttreten dieses Beschlusses werden der Regierungsratsbeschluss
 betreffend den Vollzug der Verordnung über die Volksschulen (Volksschul-Statut)
-vom 18. Februar 1974 17 und die Verordnung über die Verteilung der Kosten der
-Sonderschulung vom 21. April 1998 18 aufgehoben.
+vom 18. Februar 1974 16 und die Verordnung über die Verteilung der Kosten der
+Sonderschulung vom 21. April 1998 17 aufgehoben.
 2
-Die Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 10. Dezember 2002 19 wird wie folgt geändert:
+Die Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 10. Dezember 2002 18 wird wie folgt geändert:
 
 § 8a
 Weiterbildung
@@ -375,22 +371,22 @@ Die Kursspesen tragen die teilnehmenden Lehrpersonen.
 Zusatzausbildung
 Der Kanton übernimmt bei Zusatzausbildungen von Lehrkräften das Schulgeld
 gemäss den geltenden Bestimmungen des entsprechenden Schulgeldabkommens oder Konkordates, dem er beigetreten ist.
+
 1
-
-6
-
-611.211
 
 An den Schulkosten für Zusatzausbildungen, die nicht Bestandteil eines
 Schulgeldabkommens oder Konkordates sind, kann sich der Kanton zu höchstens einem Drittel beteiligen, sofern der Schulträger gleich hohe Beiträge leistet.
 
 2
 
+6
+
+611.211
 § 23
 
 Veröffentlichung, Inkrafttreten
 
-Dieser Beschluss tritt am 1. August 2006 20 in Kraft.
+Dieser Beschluss tritt am 1. August 2006 19 in Kraft.
 Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 1
 2
@@ -398,8 +394,7 @@ Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlun
 1
 
 GS 21-69 mit Änderungen vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159c) vom 17.
-Juni 2008 (GS 22-17 und Departementsreform, GS 22-22w), vom 25. November 2008 (GS 2246), vom 26. Juni 2013 (GS 23-42) und vom 17. Dezember 2013 (RRB Anpassung an neue
-Kantonsverfassung, GS 23-97).
+Juni 2008 (GS 22-17 und Departementsreform, GS 22-22w), vom 25. November 2008 (GS 2246), vom 26. Juni 2013 (GS 23-42), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 27. Mai 2014 (GS 24-12).
 2
 SRSZ 611.210.
 3
@@ -421,29 +416,28 @@ Abs. 1, 2 und 3 in der Fassung vom 17. Juni 2008.
 10
 Fassung vom 11. Dezember 2007.
 11
-Abs. 4 und 5 neu eingefügt am 25. November 2008.
+Abs. 2 und 4 in der Fassung vom und Abs. 5 aufgehoben am 27. Mai 2014.
 12
-SR 831.20.
-13
 Fassung vom 17. Juni 2008.
-14
+13
 Fassung vom 17. Juni 2008; Abs. 2 aufgehoben.
-15
+14
 Abs. 2 in der Fassung vom 17. Juni 2008.
-16
+15
 Aufgehoben am 17. Juni 2008.
-17
+16
 GS 16-375.
-18
+17
 GS 19-304.
-19
+18
 GS 20-319.
-20
+19
 Abl 2006 1064; Änderungen vom 11. Dezember 2007 sind am 1. Januar 2008 (Abl 2007
 2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1326, 1339), vom 25. November 2008
-am 1. Januar 2008 (Abl 2008 2503), vom 26. Juni 2012 am 1. August 2013 (Abl 2012 1626)
-und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+am 1. Januar 2008 (Abl 2008 2503), vom 26. Juni 2012 am 1. August 2013 (Abl 2012 1626),
+vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 27. Mai 2014 am 1.
+August 2014 (Abl 2014 1410) in Kraft getreten.
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 7
