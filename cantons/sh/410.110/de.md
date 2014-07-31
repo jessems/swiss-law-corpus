@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.110"
 title: "Schuldekret"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/72415/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/72416/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14328"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ während mindestens vier Lektionen unterrichtet. Diese vier Lektionen sind im St
 Amtsblatt 1981, S. 853; Rechtsbuch 1964, Nr. 54
 Schaffhauser Rechtsbuch 1997
 
-1/2007
+1/2015
 
 1
 
@@ -78,9 +78,10 @@ f) 6. Klasse: 35
 II.
 
 Schulpflicht und Recht auf Schulbildung
-29)
+41)
 
-Beginn der
+Aufschub der
+41)
 Schulpflicht
 
 Erfüllung der
@@ -90,28 +91,33 @@ Schulen und
 durch privaten
 Unterricht
 
+Verantwortlichkeit der Eltern
+
 2
 
-§ 3
-1 Kinder, die vor dem 1. Mai sechs Jahre alt sind, werden auf Beginn des neuen Schuljahres schulpflichtig.
-2 Vor der Schulpflicht ist der Besuch des 2. Kindergartenjahres für
-alle Kinder obligatorisch. Vorbehalten bleibt der vorzeitige Schuleintritt in die Primarschule.
-3
-Jüngere Kinder können auf Gesuch der Eltern bzw. Erziehungsberechtigten vorzeitig in die Primarschule eintreten, wenn die
-Schulreife des Kindes festgestellt ist. Die Art und Weise der Feststellung der Schulreife sowie die Entscheidungsbefugnis werden
-durch Verordnung des Erziehungsrates geregelt.
-4
-Die Schulbehörde kann, auf begründetes Gesuch der Eltern bzw.
+§3
+1 Die Schulbehörde kann, auf begründetes Gesuch der Eltern bzw.
 Erziehungsberechtigten, den Beginn der Schulpflicht um ein Jahr
-aufschieben. Nach Eintritt in die Schule ist, auf begründeten Antrag des Lehrers oder der Eltern bzw. Erziehungsberechtigten, bis
-zum Ende des ersten Schulquartals ein Aufschub möglich.
+aufschieben.
+2 Nach Eintritt in den Kindergarten ist, auf begründeten Antrag des
+Lehrers oder der Eltern bzw. Erziehungsberechtigten, bis zum Ende des ersten Schulquartals ein Aufschub der Schulpflicht möglich.
 § 4
-1 Eltern, deren Kinder die Schulpflicht nicht durch den Besuch der
+1
+Eltern, deren Kinder die Schulpflicht nicht durch den Besuch der
 öffentlichen Schulen erfüllen, sind verpflichtet, die Schulbehörde
 vorgängig zu unterrichten, durch welche Art von Unterricht die Erfüllung der Schulpflicht gewährleistet ist. Die Schulbehörde orien2)
 tiert das Erziehungsdepartement .
-2 Das Erziehungsdepartement 2) ist befugt, Überprüfungen durch
+2)
+2 Das Erziehungsdepartement
+ist befugt, Überprüfungen durch
 das Schulinspektorat anzuordnen.
+
+§ 5
+Die Eltern sind dafür verantwortlich, dass die Kinder den Unterricht
+regelmässig besuchen. Entschuldigungsgründe für Schulversäumnisse sind:
+a) Krankheit des Schülers,
+b) Tod von Angehörigen,
+c) besondere Umstände, welche die Abwesenheit rechtfertigen.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -119,19 +125,14 @@ Schuldekret
 
 410.110
 
-§ 5
-Die Eltern sind dafür verantwortlich, dass die Kinder den Unterricht Verantwortlichregelmässig besuchen. Entschuldigungsgründe für Schulversäum- keit der Eltern
-nisse sind:
-a) Krankheit des Schülers,
-b) Tod von Angehörigen,
-c) besondere Umstände, welche die Abwesenheit rechtfertigen.
 § 6
 1 Kinder können die Schule einer anderen Gemeinde oder eines Erfüllung der
 anderen Schulkreises besuchen, wenn dadurch der Schulweg be- Schulpflicht
 ausserhalb der
 trächtlich verkürzt oder erleichtert wird.
 Wohngemeinde
-2 Die Entschädigung an die Schulgemeinde wird von der Wohn1)
+2
+Die Entschädigung an die Schulgemeinde wird von der Wohn1)
 gemeinde entsprechend Art. 91 des Schulgesetzes getragen.
 3 Die Eltern haben ein entsprechendes Gesuch an die Schulbehörde der Wohngemeinde zu richten.
 
@@ -159,32 +160,25 @@ Schülers wichtig sind,
 b) Schwierigkeiten der Kinder in der Schule und allgemeiner Art
 im Interesse des Kindes zu beheben,
 c) Fragen zu besprechen, die den Bildungsgang und die Vorbereitung der Berufswahl betreffen.
-3
-Die Eltern haben nach Absprache mit dem Lehrer das Recht, den
+3 Die Eltern haben nach Absprache mit dem Lehrer das Recht, den
 Unterricht ihrer Kinder zu besuchen.
+§ 8
+Die Schüler und deren Eltern werden am Ende der Schulsemester Zeugnisse,
+durch ein Zeugnis oder einen Bericht darüber unterrichtet, ob und Promotionen
+in welcher Art der Schüler die Unterrichtsziele erreicht hat.
+§ 9
+An den Schulen sind für Schüler und Lehrer Bibliotheken einzu- Bibliotheken
+richten.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2015
 
 3
 
 410.110
 
 Schuldekret
-
-Zeugnisse,
-Promotionen
-
-§ 8
-Die Schüler und deren Eltern werden am Ende der Schulsemester
-durch ein Zeugnis oder einen Bericht darüber unterrichtet, ob und
-in welcher Art der Schüler die Unterrichtsziele erreicht hat.
-
-Bibliotheken
-
-§ 9
-An den Schulen sind für Schüler und Lehrer Bibliotheken einzurichten.
 
 Schülerzahlen
 
@@ -228,21 +222,24 @@ für die Primarschule
 14 Schüler
 für die Orientierungsschule
 12 Schüler
-3
-Bei tiefen Schülerzahlen gemäss Abs. 1 lit. a - d und Abs. 2 sind
+3 Bei tiefen Schülerzahlen gemäss Abs. 1 lit. a - d und Abs. 2 sind
 die Gemeinden verpflichtet, die Möglichkeit der Zusammenarbeit
 26)
 mit den Nachbargemeinden zu prüfen.
-4
-Die Maximalzahl der Schüler in den Klassen der Sonderschulen
+4 Die Maximalzahl der Schüler in den Klassen der Sonderschulen
 2)
 wird auf Antrag des Erziehungsdepartementes durch den Regierungsrat bestimmt.
-5
-Unterricht in Wahlfächern und fakultativen Fächern wird in der
+5 Unterricht in Wahlfächern und fakultativen Fächern wird in der
 Regel nur erteilt, wenn mindestens acht Schüler sich zum Besuch
 des Kurses verpflichten. Ausnahmen bedürfen der Zustimmung
 28)
 des Erziehungsdepartementes.
+6 Gemeinsamer Unterricht von Schülern verschiedener Klassen,
+Abteilungen und Schulen ist einzurichten, wenn die Lehrpläne und
+die Zahl der Schüler es gestatten.
+7
+An der Pädagogischen Hochschule soll die Klassengrösse, aus22)
+genommen Vorlesungen, 22 Studierende nicht übersteigen.
 2
 
 4
@@ -251,17 +248,9 @@ Schaffhauser Rechtsbuch 1997
 
 Schuldekret
 
-410.110
-
-6
-Gemeinsamer Unterricht von Schülern verschiedener Klassen,
-Abteilungen und Schulen ist einzurichten, wenn die Lehrpläne und
-die Zahl der Schüler es gestatten.
-7
-An der Pädagogischen Hochschule soll die Klassengrösse, aus22)
-genommen Vorlesungen, 22 Studierende nicht übersteigen.
-
 B.
+
+410.110
 
 Die Primarschule
 
@@ -285,38 +274,37 @@ C.
 Die Orientierungsschule
 
 § 13
-1 Die Schüler werden auf Grund ihrer Fähigkeiten und ihrer Leis- Eintritt
+1
+Die Schüler werden auf Grund ihrer Fähigkeiten und ihrer Leis- Eintritt
 tungen in die verschiedenen Abteilungen der Orientierungsschule
 aufgenommen.
-2 Die Einzelheiten des Aufnahmeverfahrens werden durch Verord6)
+2
+Die Einzelheiten des Aufnahmeverfahrens werden durch Verord6)
 nung des Erziehungsrates geregelt.
 § 14
 Übertritte von der einen Abteilung in die andere sind möglich. Sie Durchlässigkeit
 sollen durch die Auswahl der Lehrmittel und die Gestaltung der
 Lehrpläne erleichtert werden.
+§ 15
+Die freiwillige Wiederholung einer Klasse in der gleichen Abteilung Freiwillige
+ist nur in besonderen Fällen möglich. Die Schulbehörde entschei- Wiederholung
+von Klassen
+det über ein entsprechendes Gesuch der Eltern auf Grund einer
+Empfehlung des Lehrers.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2015
 
 5
 
 410.110
 
-Schuldekret
-
-Freiwillige
-Wiederholung
-von Klassen
-
-§ 15
-Die freiwillige Wiederholung einer Klasse in der gleichen Abteilung
-ist nur in besonderen Fällen möglich. Die Schulbehörde entscheidet über ein entsprechendes Gesuch der Eltern auf Grund einer
-Empfehlung des Lehrers.
-
 Zahl der
 wöchentlichen
 Unterrichtslektionen
+
+Schuldekret
 
 § 16
 Die Zahl der wöchentlichen Lektionen (Pflichtfächer und Wahlfächer) ist auf 36 begrenzt. Sie soll nicht weniger als 28 betragen.
@@ -339,8 +327,7 @@ entsprechenden Schülerjahrganges, werden nur mit Zustimmung
 der Schulleitung zur Aufnahmeprüfung in die Maturitätsschule und
 37)
 die Fachmittelschule zugelassen.
-2
-Die Einzelheiten der Aufnahmeverfahren für die verschiedenen
+2 Die Einzelheiten der Aufnahmeverfahren für die verschiedenen
 Abteilungen der Kantonsschule werden durch Verordnung des Er8)
 ziehungsrates geregelt.
 § 18
@@ -360,11 +347,15 @@ Prüfungen
 6
 
 § 20
-1
-Die Ausbildung an der Kantonsschule wird durch Prüfungen abgeschlossen.
-2 Der Umfang, die Durchführung und die Bestehensbedingungen
+1 Die Ausbildung an der Kantonsschule wird durch Prüfungen abgeschlossen.
+2
+Der Umfang, die Durchführung und die Bestehensbedingungen
 der Abschlussprüfungen werden unter Berücksichtigung des Maturitäts-Anerkennungsreglements (MAR) bzw. des Reglements über
-die Anerkennung der Abschlüsse von Fachmittelschulen der Er-
+die Anerkennung der Abschlüsse von Fachmittelschulen der Erziehungsdirektorenkonferenz durch Verordnung des Erziehungsra37)
+tes geregelt.
+3
+Die Abschlussprüfungen stehen unter der Aufsicht besonderer
+Prüfungskommissionen.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -372,15 +363,11 @@ Schaffhauser Rechtsbuch 1997
 
 Schuldekret
 
-ziehungsdirektorenkonferenz durch Verordnung des Erziehungsra37)
-tes geregelt.
-3
-Die Abschlussprüfungen stehen unter der Aufsicht besonderer
-Prüfungskommissionen.
 § 21
 1 Die Prüfungskommissionen bestehen aus fünf Mitgliedern. In je- Prüfungsder müssen der Erziehungsrat, die Aufsichtskommission und die kommissionen
 Schulleitung vertreten sein.
-2 Vorsitzender ist ein Mitglied des Erziehungsrates. Die Prüfungskommissionen werden vom Erziehungsrat gewählt.
+2
+Vorsitzender ist ein Mitglied des Erziehungsrates. Die Prüfungskommissionen werden vom Erziehungsrat gewählt.
 7)
 
 § 22
@@ -389,8 +376,7 @@ Rektor wird von mindestens zwei Prorektoren, vom Leiter der
 Fachmittelschule und vom Leiter der Schuladministration unterstützt. Sie bilden die Rektoratskommission, die wichtige Fragen
 der Schulführung behandelt und die Geschäfte der Kantonsschul37)
 konferenz vorbereitet.
-2
-Ihre Aufgaben, ihre Stellung und die Unterrichtsverpflichtungen
+2 Ihre Aufgaben, ihre Stellung und die Unterrichtsverpflichtungen
 sowie die weiteren Kommissionen, die ihr unterstellt sind, werden
 durch Verordnung des Regierungsrates auf Antrag des Erziehungsrates geregelt.
 
@@ -408,8 +394,7 @@ Die Maturitätsschule
 § 24
 Die Maturitätsschule schliesst an die zweite Klasse der Sekundar- Anschluss,
 schule an. Der Eintritt in die Maturitätsschule ist möglich, wenn der Aufnahmebe7)
-dingungen
-Schüler die Aufnahmebedingungen erfüllt. Massgebend für die
+Schüler die Aufnahmebedingungen erfüllt. Massgebend für die dingungen
 Aufnahme in die erste Klasse der Maturitätsschule ist die Beherrschung des Lehrstoffes der ersten zwei Klassen der Sekundarschule und des speziellen Vorbereitungsunterrichtes für künftige
 Maturitätsschüler. Voraussetzung für den Eintritt in eine höhere
 Klasse ist die Beherrschung des Lehrstoffes der vorausgehenden
@@ -419,9 +404,18 @@ Klassen des entsprechenden Ausbildungsprofils der Maturitätsschule.
 § 25
 Der Unterricht an der Maturitätsschule umfasst vier Schuljahre und Dauer
 schliesst mit einer eidgenössisch anerkannten Maturität ab.
+
+2.
+
+Die Fachmittelschule
+
+37)
+
+§ 26
+1 Die Fachmittelschule vermittelt den Schülern eine vertiefte Allge- Aufgabe
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2015
 
 7
 
@@ -429,20 +423,11 @@ Schaffhauser Rechtsbuch 1997
 
 Schuldekret
 
-2.
-
-Aufgabe
-
-Die Fachmittelschule
-
-37)
-
-§ 26
-1
-Die Fachmittelschule vermittelt den Schülern eine vertiefte Allgemeinbildung. Sie ermöglicht vor allem die Vorbereitung auf soziale,
+meinbildung. Sie ermöglicht vor allem die Vorbereitung auf soziale,
 paramedizinische, pädagogische und mediale Berufe, die eine höhere Vorbildung erfordern, als die Sekundarschule zu bieten ver37)
 mag.
-2 Die Lehrpläne sind so zu gestalten, dass der Anschluss an weiterführende Bildungsgänge gesichert ist.
+2
+Die Lehrpläne sind so zu gestalten, dass der Anschluss an weiterführende Bildungsgänge gesichert ist.
 37)
 
 Eintritt
@@ -460,7 +445,8 @@ Abschluss
 1 Der Unterricht an der Fachmittelschule umfasst drei Schuljahre
 und wird mit einer Abschlussprüfung beendet. Es wird ein Fachmittelschulausweis abgegeben.
 2 Nach dem Fachmittelschulabschluss kann nach einem Praktikum, einer Fachmaturitätsarbeit und einer Prüfung die Fachmaturität erworben werden.
-3 Das Nähere regelt der Erziehungsrat durch Verordnung.
+3
+Das Nähere regelt der Erziehungsrat durch Verordnung.
 
 E.
 
@@ -488,26 +474,31 @@ Das Aufnahmeverfahren wird durch Verordnung des Erziehungsrates geregelt.
 Dauer und
 Inhalte
 
-8
-
 § 31
 Die Ausbildung an der Pädagogischen Hochschule dauert drei
 Jahre (sechs Semester) und schliesst mit den Prüfungen für das
 Lehrdiplom ab.
-2 Der Erziehungsrat legt die Ausbildungsgänge durch Verordnung
+2
+Der Erziehungsrat legt die Ausbildungsgänge durch Verordnung
 fest.
 1
+
+23)
+
+Abschlussprüfungen
+
+8
+
+§ 32
+1 Die Ausbildung an der Pädagogischen Hochschule wird durch
+Prüfungen abgeschlossen.
 
 Schaffhauser Rechtsbuch 1997
 
 410.110
 
 Schuldekret
-23)
 
-§ 32
-1 Die Ausbildung an der Pädagogischen Hochschule wird durch Abschlussprüfungen
-Prüfungen abgeschlossen.
 2
 Der Umfang, die Durchführung und die Bestehensbedingungen
 der Abschlussprüfungen werden unter Berücksichtigung des Reglementes der Erziehungsdirektorenkonferenz über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und
@@ -516,6 +507,7 @@ der Primarstufe durch Verordnung des Erziehungsrates geregelt.
 Prüfungskommission, welche aus drei Mitgliedern besteht und vom
 Erziehungsrat gewählt wird. Es müssen der Erziehungsrat, die
 Aufsichtskommission und die Schulleitung vertreten sein. Vorsitzender ist das Mitglied aus dem Erziehungsrat.
+
 23)
 
 § 33
@@ -543,13 +535,16 @@ mindestens 12 Schülern ausgewiesen ist.
 11)
 
 § 36
-1
-Die Schulgemeinden können freiwillige Kurse für die hauswirt- Freiwillige
+1 Die Schulgemeinden können freiwillige Kurse für die hauswirt- Freiwillige
 schaftliche Weiterbildung einrichten, wenn für einen Kurs eine hauswirtschaftliche WeiterTeilnehmerzahl von mindestens zehn gewährleistet ist.
 bildung
+2
+Inhalt und Durchführung der Kurse werden durch Verordnung des
+Erziehungsrates geregelt.
+
 Schaffhauser Rechtsbuch 1997
 
-1/2007
+1/2015
 
 9
 
@@ -557,9 +552,6 @@ Schaffhauser Rechtsbuch 1997
 
 Schuldekret
 
-2
-Inhalt und Durchführung der Kurse werden durch Verordnung des
-Erziehungsrates geregelt.
 3
 Die Kursteilnehmer haben einen Beitrag von mindestens einem
 Drittel zu entrichten.
@@ -590,8 +582,7 @@ Schulen und
 Sonderschulen
 
 § 44
-1
-Die wöchentliche Unterrichtsverpflichtung der Lehrer beträgt bei
+1 Die wöchentliche Unterrichtsverpflichtung der Lehrer beträgt bei
 vollem Pensum:
 a) Kantonsschule
 24 bis 32 Lektionen
@@ -621,20 +612,23 @@ funktion
 für Lehrer ohne Klassenlehrerfunktion
 30 Lektionen + 1 Teamlektion
 c) Orientierungsschule
-für Lehrer mit Klassenlehrerfunktion
-28 Lektionen + 1 Teamlektion
+für Lehrer mit Klassenlehrer28 Lektionen + 1 Teamlektion
+funktion
+für Lehrer ohne Klassenlehrerfunktion
+29 Lektionen + 1 Teamlektion
 Schaffhauser Rechtsbuch 1997
 
 410.110
 
 Schuldekret
 
-für Lehrer ohne Klassenlehrerfunktion
-29 Lektionen + 1 Teamlektion
-d) Textilarbeit, Werken und
+d)
+
+Textilarbeit, Werken und
 Hauswirtschaftsunterricht
 30 Lektionen + 1 Teamlektion
-2 Die Lektion für Teamarbeit und Konferenzen (Teamlektion) ist im
+2
+Die Lektion für Teamarbeit und Konferenzen (Teamlektion) ist im
 Stundenplan verbindlich aufzuführen. Bei Teilzeitarbeit steht denjenigen Lehrern, welche konferenzpflichtig sind, eine Teamlektion
 zu.
 3 In besonderen Fällen können die Schulbehörden kleiner Schulen
@@ -684,17 +678,30 @@ te Lehrer dürfen keine Überstunden erteilen.
 Die Freiheit in der Wahl des Lehrstoffes und der Lehrverfahren gilt, Lehrfreiheit
 wenn die Gewähr besteht, dass die Erreichung der Lehrziele gesichert ist, der weitere Bildungsgang der Schüler nicht beeinträchtigt
 wird und der Unterricht den Bildungszielen nicht widerspricht.
+§ 49
+1
+Die Lehrerkonferenzen dienen der Zusammenarbeit:
+a) der Lehrer einzelner Schulen in Schulkonferenzen,
+
+Lehrerkonferenzen,
+Aufgabe
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2015
 
 11
 
 410.110
 
-Lehrerkonferenzen,
-Aufgabe
+Schuldekret
+
+b) der Lehrer der verschiedenen Schulstufen in Stufenkonferenzen,
+c) der Lehrer mit gleichem Fachunterricht in Fachkonferenzen,
+d) der gesamten Lehrerschaft in Gesamtkonferenzen.
+2
+Die Teilnahme an den Konferenzen ist für die einzelnen Lehrer
+obligatorisch.
 
 Lehrerkonferenzen,
 Organisation
@@ -702,26 +709,11 @@ Organisation
 Obligatorische
 Lehrerfortbildungskurse
 
-Schuldekret
-
-§ 49
-Die Lehrerkonferenzen dienen der Zusammenarbeit:
-a) der Lehrer einzelner Schulen in Schulkonferenzen,
-b) der Lehrer der verschiedenen Schulstufen in Stufenkonferenzen,
-c) der Lehrer mit gleichem Fachunterricht in Fachkonferenzen,
-d) der gesamten Lehrerschaft in Gesamtkonferenzen.
-2 Die Teilnahme an den Konferenzen ist für die einzelnen Lehrer
-obligatorisch.
-1
-
 § 50
 1 Die Konferenzen stehen unter der Leitung eines KonferenzPräsidenten.
 2 Die Konferenz der Präsidenten ist die zuständige Instanz für Vernehmlassungsverfahren des Erziehungsrates oder des Regierungsrates in Erziehungs- und Standesfragen.
-3
-Der kantonale Lehrerverein als Standesorganisation der Lehrerschaft ist mit ihrem Präsidenten in dieser Konferenz vertreten.
-13)
-4
-Der Erziehungsrat erlässt Konferenzreglemente.
+3 Der kantonale Lehrerverein als Standesorganisation der Lehrerschaft ist mit ihrem Präsidenten in dieser Konferenz vertreten.
+4 Der Erziehungsrat erlässt Konferenzreglemente. 13)
 § 51
 Die obligatorischen Fortbildungskurse können in der schulfreien
 Zeit angesetzt werden, für den einzelnen Lehrer jedoch nicht mehr
@@ -753,7 +745,8 @@ Das Erziehungsdepartement kann im Einverständnis mit der
 Schulbehörde Lehrer mit der Erfüllung besonderer Aufgaben, vor
 allem im Bereich der Lehrerfortbildung, der Erwachsenenbildung
 und der Schulkoordination, betrauen.
-
+2 Lehrer, die mit solchen Aufträgen betraut sind, können in ihrer
+Unterrichtsverpflichtung angemessen entlastet werden.
 1
 
 Schaffhauser Rechtsbuch 1997
@@ -762,15 +755,13 @@ Schuldekret
 
 410.110
 
-2
-Lehrer, die mit solchen Aufträgen betraut sind, können in ihrer
-Unterrichtsverpflichtung angemessen entlastet werden.
 3
 Zuständig für die Bewilligung von Entlastung ist der Regierungsrat.
 
 § 54
-1 Der Erziehungsrat ist im wesentlichen zuständig:
+1
 Erziehungsrat
+Der Erziehungsrat ist im wesentlichen zuständig:
 a) die Unterrichtsfächer, die Lehrpläne und die Lehrmittel sowie
 die Promotions-, Zeugnis- und Prüfungsverordnung aller öffentlichen Schulen zu bestimmen und durch Verordnungen zu regeln, wobei als Ausnahme auch das Überspringen einer Klasse
 5)
@@ -786,16 +777,17 @@ c) über Beschwerden und Rekurse gemäss Art. 93 des Schulgesetzes zu entscheide
 1 Die Schulbehörde ist gegenüber den Lehrern, den Schülern und Schulbehörden
 deren Eltern im Rahmen der gesetzlichen Bestimmungen über die
 Befugnisse der Schulbehörden weisungsberechtigt.
-2
-Die Schulbehörde hat im wesentlichen folgende Aufgaben und
+2 Die Schulbehörde hat im wesentlichen folgende Aufgaben und
 Befugnisse:
 a) sie beaufsichtigt die allgemeine Schulführung sowie das Schulverhalten der Schüler;
 b) sie ist dafür besorgt, dass die Verordnungen über Zeugnisse,
 Promotionen, Prüfungen und Stundenpläne eingehalten werden und dass die Schüler vorschriftsgemäss ihre Schulpflicht
 erfüllen;
-c) sie entscheidet, auf Gesuch der Eltern oder des Lehrers, über
-den Aufschub der Schulpflicht, über den vorzeitigen Eintritt in
-die Schule und beantragt dem Erziehungsrat die vorzeitige Entlassung aus der Schulpflicht;
+c) sie entscheidet, auf begründetes Gesuch der Eltern bzw. Erziehungsberechtigten oder des Lehrers, über den Aufschub der
+Schulpflicht, über das Überspringen einer Klasse und beantragt
+die Entlassung oder den Ausschluss aus der Schulpflicht beim
+41)
+Erziehungsrat;
 d) sie beschliesst die Einweisung von Kindern in die Sonderschulen und die Sonderklassen;
 e) sie ist verantwortlich für die Zusammenarbeit der Schule mit
 den Eltern;
@@ -804,9 +796,10 @@ g) sie rekrutiert die Lehrer und stellt sie zusammen mit dem Erziehungsdeparteme
 32)
 werden vom Regierungsrat geregelt;
 h) sie bestimmt den Schulvorsteher oder den Schulleiter;
+
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2015
 
 13
 
@@ -1012,14 +1005,14 @@ der Geschäftsordnung des Kantonsrates.
 zum Verlust von Abteilungsstunden führen.
 28) Fassung gemäss KRB vom 12. Januar 2004, in Kraft getreten am
 1. August 2004 (Amtsblatt 2004, S. 56).
-29) Fassung gemäss KRB vom 1. März 2004, in Kraft getreten am
-1. August 2004 (Amtsblatt 2004, S. 883).
 30) Eingefügt durch KRB vom 19. Januar 2004, in Kraft getreten am
 1. Januar 2005 (Amtsblatt 2004, S. 1332).
 31) Aufgehoben durch G vom 3. Mai 2004, in Kraft getreten am 1. Januar 2005 (Amtsblatt 2004, S. 1825, S. 1875).
+32) Fassung gemäss G vom 3. Mai 2004, in Kraft getreten am 1. Januar
+2005 (Amtsblatt 2004, S. 1825, S. 1875).
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2015
 
 17
 
@@ -1027,8 +1020,6 @@ Schaffhauser Rechtsbuch 1997
 
 Schuldekret
 
-32) Fassung gemäss G vom 3. Mai 2004, in Kraft getreten am 1. Januar
-2005 (Amtsblatt 2004, S. 1825, S. 1875).
 33) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004 (Amtsblatt 2004, S. 707, S. 1263).
 34) Fassung gemäss KRB vom 9. Mai 2005, in Kraft getreten am 1. August 2006 (Amtsblatt 2005, S. 641, S. 1522).
 35) Eingefügt durch KRB vom 9. Mai 2005, in Kraft getreten am 1. August 2006 (Amtsblatt 2005, S. 641, S. 1522). Als Blockzeitenmodell
@@ -1042,6 +1033,8 @@ an der Primarschule.
 39) Aufgehoben durch KRB vom 4. Juli 2011, in Kraft getreten am
 1. Januar 2012 (Amtsblatt 2011, S. 1470, S. 1475).
 40) Fassung gemäss KRB vom 1. Juli 2013, in Kraft getreten am 1. Januar 2014 (Amtsblatt 2013, S. 1861, S. 1863).
+41) Fassung gemäss KRB vom 20. Januar 2014, in Kraft getreten am
+1. August 2014 (Amtsblatt 2014, S. 855).
 
 18
 
