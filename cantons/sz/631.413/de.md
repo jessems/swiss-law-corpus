@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.413"
 title: "Studien- und Prüfungsreglement der Pädagogischen Hochschule Schwyz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/86206/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/86209/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17532"
 format: "pdf-layout"
 ---
@@ -183,9 +183,9 @@ Vorleistungen können angerechnet werden.
 
 <sup>6</sup> Bei der Einreichung von Seminararbeiten und der Bachelorarbeit haben die Studierenden eine schriftliche Redlichkeitserklärung abzugeben, mit der sie bestätigen, dass sie die Arbeit selbständig, nur mit den angegebenen Quellen, den erlaubten Hilfsmitteln und Hilfen verfasst und dass sie alle Zitate kenntlich gemacht haben.
 
-###### § 17 Leistungsbewertung
+###### § 17[^3] Leistungsbewertung
 
-<sup>1</sup> Die Leistungen der Studierenden werden mit Noten bewertet und erfolgen auf einer Skala von 6 bis 1 mit ganzen und halben Noten. 6 ist die beste, 1 ist die geringste Note; 6, 5, 4 sind Noten für genügende Leistungen (sehr gut, gut, genügend), 3, 2, 1 für ungenügende Leistungen (ungenügend, schwach, sehr schwach).
+<sup>1</sup> Die Leistungen der Studierenden werden mit Noten bewertet und erfolgen auf einer Skala von 6 bis 1 mit ganzen und halben Noten. 6 ist die beste, 1 ist die geringste Note; 6, 5, 4 sind Noten für genügende Leistungen (sehr gut, gut, genügend), Noten unter 4 für ungenügende Leistungen (ungenügend, schwach, sehr schwach).
 
 <sup>2</sup> In ausgewählten Modulen, die nicht zum Bachelordiplom gerechnet werden, können die Leistungen der Studierenden auch mit „erfüllt/nicht erfüllt“ beurteilt werden.
 
@@ -229,13 +229,13 @@ F entspricht den Noten unter 4.
 
 <sup>5</sup> Die Bachelorarbeit kann einmal wiederholt werden. Eine Nachbesserung gilt als Wiederholung. Muss die Arbeit neu geschrieben werden, muss ein neues Thema gewählt werden.
 
-###### § 20 Studienabschluss und Diplomierung
+###### § 20[^4] Studienabschluss und Diplomierung
 
 <sup>1</sup> Für den Studienabschluss sind die gemäss Ausbildungsplan erforderlichen Pflicht-, Wahlpflicht- und Wahlmodule sowie alle Praktika im Umfang von mindestens 180 CP erfolgreich abzuschliessen und die im Studiengang Primarstufe erforderlichen Sprachkompetenzen und Sprachaufenthalte nachzuweisen. Die Bachelorarbeit muss mindestens mit E bewertet worden sein.
 
 <sup>2</sup> Mindestens 60 CP inkl. Bachelorarbeit müssen an der PHSZ erworben worden sein.
 
-<sup>3</sup> Nach erfolgreichem Abschluss des Studiums wird das Lehrdiplom gemäss dem einschlägigen Anerkennungsreglement der EDK ausgestellt und der akademische Titel eines "Bachelor of Arts" entsprechend dem aktuell gültigen Reglement über die Benennung der Diplome der EDK verliehen.
+<sup>3</sup> Nach erfolgreichem Abschluss des Studiums wird das Lehrdiplom gemäss Art. 9 des Reglements über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999 der EDK erteilt. Die Diplomurkunde enthält die in Art. 10 des Reglements genannten Punkte und trägt den Diplomtitel „Lehrdiplom für die Vorschulstufe und die Primarstufe“ bzw. „Lehrdiplom für die Primarstufe“. Zudem wird der akademische Titel eines „Bachelor of Arts“ verliehen.
 
 <sup>4</sup> Gleichzeitig mit dem Lehrdiplom und der Bachelorurkunde werden ausgehändigt:
 
@@ -276,28 +276,34 @@ Die Studiengebühren betragen gemäss Verordnung über die Pädagogische Hochsch
 | e) Gebühr für Vorbereitungskurs | Fr. 500.-- |
 | f) Gebühr für Eignungsabklärung | Fr. 200.-- |
 
-###### § 24 Weitere Gebühren
+###### § 24[^5] Weitere Gebühren
 
 <sup>1</sup> Es gelten folgende weitere Gebühren an der PHSZ:
 
 | a) Einschreibegebühr Vorbereitungskurs | Fr. 200.-- |
 |---|---|
-| b) Vorbereitungskurs für Teilnehmer mit Wohnsitz in einem Kanton, der Mitglied eines regionalen oder bilateralen Abkommens ist | Fr. 500.-- |
-| c) Vorbereitungskurs für Teilnehmer mit Wohnsitz in einem Kanton, der nicht Mitglied eines regionalen oder bilateralen Abkommens ist | Fr. 9600.-- |
+| b) Vorbereitungskurs für Teilnehmer mit mind. 2 Jahren Wohnsitz im Kanton Schwyz oder einem Kanton, der Vereinbarungskanton eines regionalen oder bilateralen Abkommens ist. | Fr. 500.-- |
+| c) Vorbereitungskurs für alle übrigen Teilnehmer | Fr. 10‘100.-- |
 | d) Wiederholung Vorbereitungskurs, unabhängig vom Wohnsitz | Fr. 4200.-- |
 | e) Wiederholung Zulassungsprüfung | Fr. 125.-- |
 | f) Gasthörer pro Semesterwochenstunde | Fr. 150.-- |
 | g) Freiwilliger Instrumentalunterricht pro Semester | Fr. 900.-- |
 | h) Ausstellung des Diploms | Fr. 220.-- |
 | i) Ausstellung von Duplikaten | Fr. 200.-- |
+| j) Mündliche Fremdsprachenprüfung C1 | Fr. 200.-- |
+| k) Wiederholung Fremdsprachenprüfung C1 | Fr. 200.-- |
 
 <sup>2</sup> Für Nachprüfungen in den ersten vier Wochen des neuen Semesters werden keine Semestergebühren erhoben.
 
 <sup>3</sup> Geleistete Gebühren werden auch bei Abbruch des Studiums oder des Kurses in der Regel nicht zurückerstattet. Eine Beurlaubung berechtigt nicht zur Reduktion von Gebühren. Bei einem Studienunterbruch sind keine Gebühren geschuldet. Bei Wiederaufnahme des Studiums nach mehr als einjährigem Unterbruch wird die Einschreibegebühr erneut erhoben.
 
-###### § 25 Erlass von Gebühren
+###### § 25[^6] Zahlungspflicht, Erlass von Gebühren
 
-In Härtefällen kann der Rektor die Gebühren ganz oder teilweise erlassen oder Teilzahlungen bewilligen. Davon ausgenommen sind die Einschreibegebühren.
+<sup>1</sup> Die Bezahlung der Einschreibe- und Studien- bzw. Kursgebühr ist Voraussetzung für die Zulassung zum Studium bzw. zum Vorbereitungskurs.
+
+<sup>2</sup> Die Bezahlung der Prüfungsgebühren ist Voraussetzung für die Zulassung zur entsprechenden Prüfung.
+
+<sup>3</sup> In Härtefällen kann der Rektor die Gebühren ganz oder teilweise erlassen oder Teilzahlungen bewilligen. Davon ausgenommen sind die Einschreibegebühren.
 
 # VI. Disziplinarordnung
 
@@ -331,15 +337,15 @@ Können disziplinarische Schwierigkeiten nicht anders gelöst werden, stehen fol
 
 # VII. Verfahrens- und Schlussbestimmungen
 
-###### § 29[^3] Rechtspflege
+###### § 29[^7] Rechtspflege
 
 <sup>1</sup> Gegen Entscheide des Prorektors Ausbildung kann innert zehn Tagen schriftlich und begründet Beschwerde beim Rektor erhoben werden.
 
 <sup>2</sup> Im Weiteren richtet sich das Verfahren nach § 28 des Hochschulgesetzes.
 
-###### § 30[^4] Übergangsbestimmung
+###### § 30[^8] Übergangsbestimmung
 
-<sup>1</sup> Die im Zeitpunkt des Inkrafttretens des Hochschulgesetzes[^5] laufenden Studiengänge werden nach den Bestimmungen durchgeführt und abgeschlossen, die zu Beginn des jeweiligen Studienganges gültig waren.
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens des Hochschulgesetzes[^9] laufenden Studiengänge werden nach den Bestimmungen durchgeführt und abgeschlossen, die zu Beginn des jeweiligen Studienganges gültig waren.
 
 <sup>2</sup> Studierende, die ihr Studium an der PHZ nach EDK-anerkanntem Studienplan bis am 31.7.2013 abschliessen, aber im Laufe von 2013 noch Nachprüfungen absolvieren müssen, erhalten ein PHZ-Diplom, welches vom Präsidenten des Hochschulrats und dem Rektor der PHSZ unterzeichnet wird.
 
@@ -353,11 +359,15 @@ Der Rektor erlässt die für den Vollzug notwendigen Weisungen und Richtlinien.
 
 <sup>1</sup> Dieses Reglement wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Es tritt per 1. August 2013 in Kraft.[^6]
+<sup>2</sup> Es tritt per 1. August 2013 in Kraft.[^10]
 
-[^1]: GS 23-73 mit Änderungen vom 29. November 2013 (HRB Anpassung an neue Kantonsverfassung, GS 23-99).
+[^1]: GS 23-73 mit Änderungen vom 29. November 2013 (HRB Anpassung an neue Kantonsverfassung, GS 23-99) und vom 22. Mai 2014 (GS 24-11).
 [^2]: SRSZ 631.410.
-[^3]: Abs. 2 in der Fassung vom 29. November 2013.
-[^4]: Abs. 1 in der Fassung vom 29. November 2013.
-[^5]: Inkraftgetreten am 1. August 2013 als Verordnung über die Hochschulen.
-[^6]: Abl 2013 714; Änderungen vom 29. November 2013 am 1. Januar 2014 (Abl 2014 3) in Kraft getreten.
+[^3]: Abs. 1 in der Fassung vom 22. Mai 2014.
+[^4]: Abs. 3 in der Fassung vom 22. Mai 2014.
+[^5]: Abs. 1 Bst. b, c in der Fassung vom und Bst. j, k neu eingefügt am 22. Mai 2014.
+[^6]: Überschrift, Abs. 1 in der Fassung vom und Abs. 2, 3 neu eingefügt am 22. Mai 2014.
+[^7]: Abs. 2 in der Fassung vom 29. November 2013.
+[^8]: Abs. 1 in der Fassung vom 29. November 2013.
+[^9]: Inkraftgetreten am 1. August 2013 als Verordnung über die Hochschulen.
+[^10]: Abl 2013 714; Änderungen vom 29. November 2013 am 1. Januar 2014 (Abl 2014 3) und vom 22. Mai 2014 am 1. August 2014 (Abl 2014 1315) in Kraft getreten.
