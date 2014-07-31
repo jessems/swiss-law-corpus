@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII E/1/3/1"
 title: "Vollzugsverordnung über den Energiefonds"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20E/1/3/1/versions/1314/show_as_json"
+version: "2014-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20E/1/3/1/versions/1589/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7592"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VII E/1/3/1
 
 Vollzugsverordnung über den Energiefonds
 
-Vom 21.12.2010 (Stand 01.01.2014)
+Vom 21.12.2010 (Stand 01.08.2014)
 
 Der Regierungsrat,
 
@@ -28,6 +28,10 @@ verordnet:
 <sup>1</sup> Die Beiträge des nationalen Gebäudeprogramms der Kantone werden für Vorhaben in den Gemeinden Glarus Nord und Glarus um 40 Prozent und in der Gemeinde Glarus Süd um 50 Prozent erhöht. Voraussetzung ist, dass die Anforderungen des nationalen Gebäudeprogramms eingehalten werden. \*
 
 <sup>2</sup> Als Gesamtsanierungsbonus wird ein Pauschalbeitrag von 10'000 Franken für Ein- und Zweifamilienhäuser bzw. 15'000 Franken für Mehrfamilienhäuser ausbezahlt, falls 80 Prozent der Aussenhülle (Dach, Wand, Fenster) gleichzeitig saniert werden. Beiträge nach Absatz 1 entfallen. Der Förderbetrag ist in Glarus Süd um 25 Prozent erhöht. Voraussetzung ist die Einhaltung der Anforderungen des nationalen Gebäudeprogramms. \*
+
+###### Art. 1a \* Ersatzneubauten
+
+<sup>1</sup> Für Ersatzneubauten, welche die Anforderungen von Artikel 7 und 10 der Verordnung über den Energiefonds erfüllen, wird ein Pauschalbetrag von 10‘000 Franken und ein Flächenbeitrag von 100 Franken pro Quadratmeter Energiebezugsfläche, maximal 30‘000 Franken, gewährt.
 
 ###### Art. 2 \* Minergiebauten, Neubauten
 
@@ -181,6 +185,7 @@ SBE XI/8 527
 | 23.12.2013 | 01.01.2014 | Art. 3b \* | eingefügt | SBE 2014 02 |
 | 23.12.2013 | 01.01.2014 | Art. 6 Abs. 2 | eingefügt | SBE 2014 02 |
 | 23.12.2013 | 01.01.2014 | Art. 7b \* | eingefügt | SBE 2014 02 |
+| 03.07.2014 | 01.08.2014 | Art. 1a | eingefügt | SBE 2014 31 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -190,6 +195,7 @@ SBE XI/8 527
 | Art. 1 Abs. 1 | 08.05.2012 | 27.04.2012 | geändert | SBE XII/4 301 |
 | Art. 1 Abs. 2 | 05.04.2011 | 05.04.2011 | eingefügt | SBE XII/1 80 |
 | Art. 1 Abs. 2 | 29.11.2011 | 01.01.2012 | geändert | SBE XII/3 216 |
+| Art. 1a | 03.07.2014 | 01.08.2014 | eingefügt | SBE 2014 31 |
 | Art. 2 | 29.11.2011 | 01.01.2012 | totalrevidiert | SBE XII/3 216 |
 | Art. 3 | 29.11.2011 | 01.01.2012 | totalrevidiert | SBE XII/3 216 |
 | Art. 3a | 29.11.2011 | 01.01.2012 | eingefügt | SBE XII/3 216 |
