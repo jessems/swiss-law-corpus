@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.811"
 title: "Ausführungsbestimmungen über die für Hochbegabte anerkannten Vertragsschulen"
 lang: "de"
-version: "2012-08-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/410.811/versions/146/show_as_json"
+version: "2014-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/410.811/versions/837/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12786"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die für Hochbegabte anerkannten Vertragsschulen
 
-vom 07.02.2006 (Stand 01.08.2012)
+vom 07.02.2006 (Stand 01.08.2014)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -33,6 +33,8 @@ beschliesst:
 - 3. Luzern:
   -  FREI’S Talents School Luzern: Kauffrau/Kaufmann EFZ B- und E-Profil;
   -  FREI’S Talents School Luzern: Gewerblich-industrielle, technische und gesundheitliche Berufe;
+- 3a. \* Zug:
+  -  VINTO Academy Zug: Büroassistent/Büroassistentin EBA und Kauffrau/Kaufmann EFZ B- und E-Profil;
 - 4. Appenzell-Ausserrhoden:
   -  Kantonsschule Trogen: Gymnasium, Berufsfachschule Wirtschaft mit Berufsmaturität, Fachmittelschule FMS, Berufsfeld Gesundheit, Pädagogik, Soziale Arbeit;
 - 5. \* Graubünden:
@@ -53,7 +55,8 @@ geändert durch
 - Nachtrag vom 27. Februar 2007, in Kraft seit 1. August 2007 (OGS 2007, 9),
 - Nachtrag vom 26. Februar 2008, in Kraft seit 1. August 2008 (OGS 2008, 28),
 - Nachtrag vom 12. April 2011, in Kraft seit 1. August 2011 (OGS 2011, 24),
-- Nachtrag vom 17. Januar 2012, in Kraft seit 1. August 2012 (OGS 2012, 5)
+- Nachtrag vom 17. Januar 2012, in Kraft seit 1. August 2012 (OGS 2012, 5),
+- Nachtrag vom 11. Februar 2014, in Kraft seit 1. August 2014 (OGS 2014, 3)
 
 OGS 2006, 13
 
@@ -67,6 +70,7 @@ OGS 2006, 13
 | 26.02.2008 | 01.08.2008 | Art. 1 Abs. 1, 5. | geändert | OGS 2008, 28 |
 | 12.04.2011 | 01.08.2011 | Art. 1 | totalrevidiert | OGS 2011, 24 |
 | 17.01.2012 | 01.08.2012 | Art. 1 Abs. 1, 1. | eingefügt | OGS 2012, 5 |
+| 11.02.2014 | 01.08.2014 | Art. 1 Abs. 1, 3a. | eingefügt | OGS 2014, 3 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -76,6 +80,7 @@ OGS 2006, 13
 | Art. 1 | 12.04.2011 | 01.08.2011 | totalrevidiert | OGS 2011, 24 |
 | Art. 1 Abs. 1, 1. | 17.01.2012 | 01.08.2012 | eingefügt | OGS 2012, 5 |
 | Art. 1 Abs. 1, 2. | 26.02.2008 | 01.08.2008 | geändert | OGS 2008, 28 |
+| Art. 1 Abs. 1, 3a. | 11.02.2014 | 01.08.2014 | eingefügt | OGS 2014, 3 |
 | Art. 1 Abs. 1, 5. | 26.02.2008 | 01.08.2008 | geändert | OGS 2008, 28 |
 | Art. 2 | 27.02.2007 | 01.08.2007 | totalrevidiert | OGS 2007, 9 |
 
