@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/114978/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/114981/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -500,70 +500,9 @@ mitberücksichtigt. [Fassung vom 27. 5. 2011]
 4 Wer die Promotionsbedingungen ein weiteres Mal nicht erfüllt, wird vom Unterricht ausgeschlossen.
 5 Die Schulleitung kann in begründeten Fällen gemäss Absatz 2 bis 4 Ausnahmen beschliessen.
 
-2.4.3 Diplomprüfung [Titel eingefügt am 15. 1. 2008]
-Art. 33a [Eingefügt am 15 .1. 2008]
-Allgemeines
-1 Die dreijährige Handelsmittelschulausbildung wird mit der Diplomprüfung abgeschlossen.
-2 Die Bestimmungen über die Prüfungsfächer und die Prüfungsdauer der einzelnen Schulen finden sich
-
-im Anhang 1.
-3 Die Bestimmungen der BerV für das Qualifikationsverfahren gelten sinngemäss, soweit dieser
-
-Unterabschnitt keine abweichende Regelung enthält.
-Art. 33b [Eingefügt am 15. 1. 2008]
-Prüfungskommission, Zusammensetzung und Aufgaben
-Der Schulrat oder eine Prüfungskommission gemäss Schulreglement überwacht die Prüfungen, verfügt
-das Prüfungsresultat und stellt das Diplomzeugnis aus.
-Art. 33c [Eingefügt am 15. 1. 2008]
-
-Diplomfächer
-Als Diplomfächer zählen die Grundlagenfächer, das Schwerpunktfach, die belegten Ergänzungsfächer
-und die belegten Fächer des beruflichen Unterrichts.
-Art. 33d [Eingefügt am 15. 1. 2008]
-Erfahrungsnoten
-Die Zeugnisnoten der letzten zwei Semester, in denen das Fach unterrichtet wurde, bilden die
-Erfahrungsnoten.
-Art. 33e [Eingefügt am 15. 1. 2008]
-Berechnung der Diplomnoten
-1 In der schriftlichen und mündlichen Prüfung werden ganze und halbe Noten gesetzt.
-2 Die Diplomnote ist das arithmetische Mittel aus den beiden Erfahrungsnoten und den beiden
-
-Prüfungsnoten. Es wird auf eine halbe oder ganze Note gerundet.
-3 Wird ein Fach nur schriftlich oder nur mündlich geprüft, zählt diese Note doppelt.
-4 Die Diplomnote in allen nicht geprüften Fächern ist das arithmetische Mittel der beiden Erfahrungsnoten.
-
-Es wird auf eine halbe oder ganze Note gerundet.
-Art. 33f [Eingefügt am 15. 1. 2008]
-Gesamtnote
-Die Gesamtnote ist das arithmetische Mittel aus allen Diplomnoten gerundet auf eine Dezimale.
-Art. 33g [Eingefügt am 15. 1. 2008]
-Bestehensnorm und Eröffnung
-1 Die Diplomprüfung ist bestanden, wenn
-
-a
-
-die Gesamtnote mindestens 4,0 beträgt,
-
-b
-
-höchstens drei Diplomnoten ungenügend sind und
-
-c
-
-die Differenz der ungenügenden Diplomnoten zur Note 4,0 gesamthaft den Wert von 2,0 nicht
-übersteigt.
-
-2 Die Schulleitung eröffnet das Prüfungsresultat im Namen des Schulrats oder der Prüfungskommission
-
-mit einem Notenausweis und einer Rechtsmittelbelehrung.
-Art. 33h [Eingefügt am 15. 1. 2008]
-Prüfungswiederholung
-Wer die Prüfung nicht besteht, kann diese in der Regel nach einem Jahr einmal wiederholen.
-Art. 33i [Eingefügt am 15. 1. 2008]
-Handelsmittelschuldiplom
-Wer die Diplomprüfung bestanden hat, erhält das Handelsmittelschuldiplom. Es wird von der Vorsteherin
-bzw. dem Vorsteher des Mittelschul- und Berufsbildungsamts und von der Präsidentin oder dem
-Präsidenten der Prüfungskommission oder des Schulrats unterzeichnet.
+2.4.3 ... [Aufgehoben am 18. 6. 2013]
+Art. 33a bis 33i
+... [Aufgehoben am 18. 6. 2013]
 2.4a Informatikmittelschule (IMS) [Eingefügt am 18. 6. 2013]
 Art. 33k [Eingefügt am 18. 6. 2013]
 Aufnahme
@@ -645,7 +584,6 @@ einer Rechtsmittelbelehrung.
 
 Verfügung stehen, erfolgt die Aufnahme nach dem Ergebnis der Eignungsprüfung.
 Art. 33q [Eingefügt am 18. 6. 2013]
-
 Entscheid bei Ende des Probesemesters
 1 Definitiv aufgenommen wird, wer am Ende des Probesemesters die Promotionsbedingungen gemäss
 
@@ -746,6 +684,7 @@ ein Aufnahmegespräch absolviert hat.
 
 Erziehungsdirektion genehmigt. [Eingefügt am 15. 1. 2008]
 2.6 Berufsmaturität (BM)
+
 2.6.1 Aufnahme in die lehrbegleitende Berufsmaturitätsschule (BMS 1)
 Art. 35
 Prüfungsfreie Aufnahme und Eignungsprüfung
@@ -814,7 +753,6 @@ Art. 38
 
 Mittelschulvorbereitung im deutschsprachigen Kantonsteil bzw. nach Niveau B im französischsprachigen
 Kantonsteil (jeweils bis Ende des ersten Semesters des 9. Schuljahres).
-
 2 Die Prüfungspensen werden jeweils zu Beginn des Schuljahres im Amtlichen Schulblatt publiziert.
 
 Art. 39
@@ -823,6 +761,7 @@ Art. 39
 2 Die Schulleitung entscheidet über die Durchführung einer zusätzlichen mündlichen Prüfung und deren
 
 Dauer.
+
 Art. 40
 4. Prüfungsdauer
 1 Für die schriftliche Prüfung wird die Prüfungsdauer wie folgt festgelegt:
@@ -1000,21 +939,11 @@ Unterrichtsbeginn in den folgenden zwei Jahren.
 2.6.2 Aufnahme in die Berufsmaturitätsschule für gelernte Berufsleute (BMS 2)
 Art. 46
 Kaufmännische BMS 2
-1 In eine kaufmännische BMS 2 wird prüfungsfrei aufgenommen, wer
+1 In eine kaufmännische BMS 2 wird prüfungsfrei aufgenommen, wer im Zeugnis des 5. Semesters einer
 
-a
-
-im Berufsfachschulzeugnis des 5. Semesters in den Fächern Deutsch, Französisch, Englisch und
-Wirtschaft und Gesellschaft (zählt doppelt) einen Durchschnitt von mindestens 4,8 erzielt und bei
-dem keine dieser Noten ungenügend ist oder
-
-b
-
-im Zeugnis des 5. Semesters der Handelsmittelschule in den Fächern Deutsch, Französisch,
-Englisch, Rechnungswesen und Wirtschaftswissenschaften (Recht, Betriebswirtschaft,
-Volkswirtschaft) einen Durchschnitt von mindestens 4,8 erzielt und bei dem keine dieser Noten
-ungenügend ist.
-
+Berufsfachschule oder einer Handelsmittelschule in den Fächern Deutsch, Französisch, Englisch sowie
+Wirtschaft und Gesellschaft (zählt doppelt) einen Durchschnitt von mindestens 4,8 erzielt, wobei keine
+dieser Noten ungenügend ist. [Fassung vom 18. 6. 2013]
 2 In den Fächern gemäss Absatz 1, in welchen die Note 4,5 oder tiefer war, ist eine Aufnahmeprüfung
 
 abzulegen. Aufgenommen wird, wer in jedem Prüfungsfach mindestens die Note 4 erzielt.
@@ -1122,6 +1051,7 @@ von der Aufnahmeprüfung befreien.
 2 ... [Aufgehoben am 6. 3. 2007]
 
 Art. 49
+
 Aufnahme
 1 Die Aufnahme in eine BMS 2 erfolgt immer provisorisch für ein Semester.
 2 Im Übrigen richtet sich das Verfahren nach den Bestimmungen für die Aufnahme in die BMS 1.
@@ -1172,7 +1102,6 @@ Prüfungsfächer und -dauer
 Die Bestimmungen über die Prüfungsfächer und die Prüfungsdauer der einzelnen
 Berufsmaturitätsrichtungen finden sich im Anhang 2. [Fassung vom 15. 1. 2008]
 Art. 54
-
 Vorgezogene Prüfungen
 Vorgezogene Prüfungen finden an der BMS 1 frühestens nach dem zweiten Ausbildungsjahr, an der BMS
 2 frühestens nach dem ersten Ausbildungsjahr, statt. Die Kantonale Berufsmaturitätskommission (KBMK)
@@ -1184,6 +1113,7 @@ Berechnung der Erfahrungs-, Prüfungs- und Fachnoten
 
 in denen das Fach unterrichtet wurde. Sie wird auf eine Dezimale gerundet.
 2 In der schriftlichen und in der mündlichen Prüfung werden ganze und halbe Noten gesetzt.
+
 3 Die Prüfungsnote wird aus dem Durchschnitt der Noten aus der mündlichen und der schriftlichen
 
 Prüfung gebildet und auf eine ganze oder halbe Note gerundet. Wird nur eine mündliche oder nur eine
@@ -1232,7 +1162,6 @@ Zusatzprüfung absolviert werden. [Fassung vom 15. 1. 2008]
 3 BMS-Absolventinnen und -Absolventen, die bereits aufgrund der Diplom- und Zusatzprüfung die BM-
 
 Bestehensnorm nicht erfüllen, legen die Prüfung im Fach «Praktische Arbeiten» frühestens zusammen mit
-
 der Wiederholung der Diplom- bzw. Zusatzprüfung ab. [Eingefügt am 15. 1. 2008]
 4 Wird die BM-Bestehensnorm nach der Prüfung im Fach «Praktische Arbeiten» nicht erfüllt, erfolgt die
 
@@ -1241,14 +1170,14 @@ Arbeit im Fach «Praktische Arbeiten» geschrieben werden. [Eingefügt am 15. 1.
 Art. 61
 Fernbleiben von der Prüfung und Unregelmässigkeiten während der Prüfung
 Die Bestimmungen von Artikel 83 BerV gelten sinngemäss.
-Art. 62
+Art. 62 [Fassung vom 18. 6. 2013]
 Nichtbestehen der kaufmännischen BM-Prüfung
+
 1 Wird die kaufmännische BM-Prüfung nicht bestanden, können die BM-Fachnoten als Fachnoten der
 
-Lehrabschlussprüfung (LAP) bzw. als HMS-Diplomnoten übernommen werden.
-2 Wer die Bestehensnorm für die LAP bzw. für die HMS-Diplomprüfung erfüllt, erhält das Eidgenössische
+Lehrabschlussprüfung (LAP) übernommen werden.
+2 Wer die Bestehensnorm für die LAP erfüllt, erhält das Eidgenössische Fähigkeitszeugnis (EFZ).
 
-Fähigkeitszeugnis (EFZ) bzw. das Diplom.
 Art. 63
 Prüfungswiederholung
 1 Die Wiederholung der Berufsmaturitätsprüfung richtet sich nach Artikel 29 der
@@ -1329,6 +1258,7 @@ sorgt bei Beschwerden gegen die Lernleistungsbestätigung im Validierungsverfahr
 Stellungnahme zu Handen des Validierungsorgans. [Eingefügt am 27. 5. 2011]
 
 Art. 67
+
 Expertin, Experte
 1 Der Einsatz der Expertin oder des Experten richtet sich nach den Anweisungen der Chefexpertin oder
 
@@ -1372,7 +1302,6 @@ Art. 70c [Fassung vom 27. 5. 2011]
 1 Die Schlussprüfung ist als schriftliche Einzelprüfung von 120 bis 180 Minuten Dauer abzulegen.
 
 Art. 70d bis Art. 70i
-
 ... [Aufgehoben am 27. 5. 2011]
 2.8.2 Qualifikationsverfahren bei nicht formal erworbener Bildung
 Art. 71
@@ -1386,6 +1315,7 @@ vom 27. 5. 2011]
 3 In begründeten Fällen wird Teilzeitarbeit zu einem höheren als dem tatsächlich geleisteten
 
 Beschäftigungsgrad als Berufspraxis angerechnet.
+
 4 ... [Aufgehoben am 27. 5. 2011]
 
 Art. 72
@@ -1599,6 +1529,7 @@ Zielgruppenspezifische Angebote Themenspezifische Angebote
 Obersimmental-Saanen, Frutigen-Niedersimmental und Interlaken-Oberhasli sowie der Verwaltungskreis
 Emmental ohne die Agglomeration Burgdorf. Massgebend ist der Kursort. [Fassung vom 27. 5. 2011]
 Art. 79
+
 1. Beiträge an Beratung von Fachgruppen und Organisationen
 1 An Institutionen und Fachgruppen aus Organisationen, die in der Weiterbildung tätig sind, können auf
 
@@ -1677,7 +1608,6 @@ Mindestmass pro Seite beträgt 10,5×21 cm (entspricht Format A 6/5 [Fassung vom
 3 Es können Beiträge an die Publikation regionaler Kursprogramme im Internet ausgerichtet werden.
 
 Art. 81
-
 3. Beiträge an weitere begleitende Massnahmen [Fassung vom 18. 6. 2013]
 1 Die weiteren begleitenden Massnahmen umfassen insbesondere Leistungen wie Bildungsberatung,
 
@@ -1753,7 +1683,6 @@ Beschaffungswesen (ÖBG [BSG 731.2]).
 
 angefochten werden.
 6. Übrige Finanzierungsbestimmungen
-
 6.1 Budget und Jahresrechnung von subventionierten Angeboten
 Art. 85
 Kontenplan, Bruttoprinzip
@@ -1764,6 +1693,7 @@ Kontenplan, Bruttoprinzip
 
 Ertragskonto zu verbuchen. Aufwand- und Ertragsminderungen sind möglich, wenn die Korrekturen im
 selben Jahr erfolgen und denselben Gegenstand betreffen.
+
 Art. 86
 Mietverträge
 Die Mietkosten werden als Betriebskosten anerkannt. Für die Anerkennung der Kosten sind folgende
@@ -1932,7 +1862,6 @@ Franken. Es wird mindestens der Betrag für acht Prüfungen ausgerichtet.
 
 Kandidatin oder Kandidat 15 Franken. Es wird mindestens der Betrag für acht Prüfungen pro Halbtag oder
 zwölf Prüfungen pro Tag ausgerichtet.
-
 3 Die Entschädigung der BM-Expertinnen und -Experten für die Teilnahme an der Schlusssitzung oder an
 
 Besprechungen beträgt 15 Franken, sofern sie gleichentags an den Prüfungen beteiligt waren und dafür
@@ -1946,6 +1875,7 @@ entsprechen den bisherigen Absätzen 3 - 5]
 
 von dieser entschädigt. Andere Hauptexpertinnen und -experten erhalten eine Pauschale, welche sich
 nach der Entschädigung der Berner Fachhochschule richtet. [Absätze 4 - 6 entsprechen den bisherigen
+
 Absätzen 3 - 5]
 6 Bei Prüfungsbesuchen gelten für die Mitglieder der KBMK und für die BM-Hauptexpertinnen und -
 
@@ -1993,7 +1923,6 @@ August 2006.
 
 Bern, 6. April 2006
 Der Erziehungsdirektor: Annoni
-
 Anhang 1 [Aufgehoben am 27. 5. 2011]
 Anhang 2 [Entspricht dem bisherigen Anhang 1]
 Zu Artikel 53
@@ -2023,7 +1952,7 @@ neurechtliche Ausbildung ein. Fehlende Ausbildungsteile müssen nachgeholt werde
 3. Lernende des letzten Ausbildungsgangs nach bisherigem Recht, die die Diplomprüfung nicht
 bestehen, wiederholen die Diplomprüfung nach bisherigem Recht.
 18.6.2013 DV
-BAG 13–57, in Kraft am 1. 8. 2013 bzw. 1. 1. 2014
+BAG 13–57, in Kraft am 1. 8. 2013 bzw. 1. 1. 2014 und 1. 8. 2014
 Übergangsbestimmungen
 1. Auf den 1. August 2013 wird in eine kaufmännische BMS 2 prüfungsfrei aufgenommen, wer
 a
@@ -2042,7 +1971,6 @@ Durchschnitt von mindestens 4,8 erzielt, wobei keine dieser Noten ungenügend is
 2. Gehaltene Kursstunden im Jahr 2014 werden wie folgt unterstützt:
 2.1 Angebote gemäss Artikel 76 Absatz 1 mit bis zu 225 Franken,
 2.2 Angebote gemäss Artikel 76 Absatz 2 mit bis zu 195 Franken,
-
 2.3 Angebote gemäss Artikel 77 Absatz 2
 a
 
