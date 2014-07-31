@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.14"
 title: "Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.14/versions/1143/show_as_json"
+version: "2014-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.14/versions/1344/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20083"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien
 
-Vom 2. Mai 2008 (Stand 1. Januar 2013)
+Vom 2. Mai 2008 (Stand 1. August 2014)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 
@@ -110,11 +110,11 @@ verfügt:
 - 2. Zweite Landessprache (Französisch oder Italienisch)
 - 3. Dritte Sprache (Englisch oder dritte Landessprache oder Latein)
 - 4. Mathematik
-- 5. Biologie[^4]
-- 6. Chemie[^5]
-- 7. Physik[^6]
-- 8. Geschichte[^7]
-- 9. Geografie[^8]
+- 5. \* Biologie[^4]
+- 6. \* Chemie[^5]
+- 7. \* Physik[^6]
+- 8. \* Geschichte[^7]
+- 9. \* Geografie[^8]
 - 10. Bildnerisches Gestalten oder Musik
 - 11. Schwerpunktfach
 - 12. Ergänzungsfach
@@ -142,7 +142,7 @@ verfügt:
 
 <sup>1</sup> Zusammen mit den letzten Zeugnisnoten gibt die Lehrperson auch die Maturitätsnote ihres Faches ab. Dies ist jene Note, die dem Durchschnitt der beiden letzten Zeugnisnoten am nächsten ist. Liegt der Durchschnitt genau in der Mitte zwischen zwei möglichen Maturitätsnoten, so entscheidet die Lehrperson über Auf- und Abrunden. Falls sie abrundet, kann sie durch ein Pluszeichen neben ihrer Note erklären, dass sie aufrundet, wenn das Bestehen der ganzen Prüfung durch höchstens zwei Korrekturen ermöglicht wird.
 
-<sup>2</sup> Für die Maturitätsnote der Fächer Geographie und Geschichte zählen am Kantonalen Gymnasium Menzingen der Durchschnitt der beiden Zeugnisnoten dieser beiden Fächer in der 3. Klasse und der Durchschnitt der beiden Zeugnisnoten des Integrationsfachs Geistes- und Sozialwissenschaften in der 4. Klasse je zur Hälfte. Für die Maturitätsnote in den Fächern Biologie, Chemie und Physik zählen der Durchschnitt der beiden Zeugnisnoten dieser drei Fächer der 3. Klasse und der Durchschnitt der beiden Zeugnisnoten des Integrationsfachs Naturwissenschaften in der 4. Klasse ebenfalls je zur Hälfte. Liegt der aus der 3. und 4. Klasse resultierende Durchschnitt eines Faches genau in der Mitte zwischen zwei möglichen Maturitätsnoten, entscheidet die jeweilige Lehrperson über Auf- und Abrunden. \*
+<sup>2</sup> Für die Maturitätsnote der Fächer Geographie und Geschichte zählen an der Kantonsschule Menzingen der Durchschnitt der beiden Zeugnisnoten dieser beiden Fächer in der 3. Klasse und der Durchschnitt der beiden Zeugnisnoten des Integrationsfachs Geistes- und Sozialwissenschaften in der 4. Klasse je zur Hälfte. Für die Maturitätsnote in den Fächern Biologie, Chemie und Physik zählen der Durchschnitt der beiden Zeugnisnoten dieser drei Fächer der 3. Klasse und der Durchschnitt der beiden Zeugnisnoten des Integrationsfachs Naturwissenschaften in der 4. Klasse ebenfalls je zur Hälfte. Liegt der aus der 3. und 4. Klasse resultierende Durchschnitt eines Fachs genau in der Mitte zwischen zwei möglichen Maturitätsnoten, entscheidet die jeweilige Lehrperson über Auf- und Abrunden. \*
 
 <sup>3</sup> Falls die Lehrperson abrundet, kann sie durch ein Pluszeichen neben ihrer Note erklären, dass sie aufrundet, wenn das Bestehen der ganzen Prüfung durch höchstens zwei Korrekturen ermöglicht wird. \*
 
@@ -235,6 +235,13 @@ GS 29, 737
 | 04.09.2012 | 01.08.2012 | § 13 Abs. 2 | geändert | GS 31, 683 |
 | 04.09.2012 | 01.08.2012 | § 13 Abs. 3 | geändert | GS 31, 683 |
 | 26.02.2013 | 01.01.2013 | § 3 Abs. 1 | geändert | GS 2013/008 |
+| 24.06.2014 | 01.08.2014 | § 9 Abs. 1, 5. | geändert | GS 2014/032 |
+| 24.06.2014 | 01.08.2014 | § 9 Abs. 1, 6. | geändert | GS 2014/032 |
+| 24.06.2014 | 01.08.2014 | § 9 Abs. 1, 7. | geändert | GS 2014/032 |
+| 24.06.2014 | 01.08.2014 | § 9 Abs. 1, 8. | geändert | GS 2014/032 |
+| 24.06.2014 | 01.08.2014 | § 9 Abs. 1, 9. | geändert | GS 2014/032 |
+| 24.06.2014 | 01.08.2014 | § 12 Abs. 2 | geändert | GS 2014/032 |
+| 24.06.2014 | 01.08.2014 | § 13 Abs. 2 | geändert | GS 2014/032 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -243,8 +250,15 @@ GS 29, 737
 | Erlass | 02.05.2008 | 02.05.2008 | Erstfassung | GS 29, 737 |
 | § 3 Abs. 1 | 26.02.2013 | 01.01.2013 | geändert | GS 2013/008 |
 | § 6 Abs. 1 | 22.10.2010 | 01.08.2011 | geändert | GS 30, 617 |
+| § 9 Abs. 1, 5. | 24.06.2014 | 01.08.2014 | geändert | GS 2014/032 |
+| § 9 Abs. 1, 6. | 24.06.2014 | 01.08.2014 | geändert | GS 2014/032 |
+| § 9 Abs. 1, 7. | 24.06.2014 | 01.08.2014 | geändert | GS 2014/032 |
+| § 9 Abs. 1, 8. | 24.06.2014 | 01.08.2014 | geändert | GS 2014/032 |
+| § 9 Abs. 1, 9. | 24.06.2014 | 01.08.2014 | geändert | GS 2014/032 |
 | § 12 Abs. 2 | 04.09.2012 | 01.08.2012 | geändert | GS 31, 683 |
+| § 12 Abs. 2 | 24.06.2014 | 01.08.2014 | geändert | GS 2014/032 |
 | § 13 Abs. 2 | 04.09.2012 | 01.08.2012 | geändert | GS 31, 683 |
+| § 13 Abs. 2 | 24.06.2014 | 01.08.2014 | geändert | GS 2014/032 |
 | § 13 Abs. 3 | 04.09.2012 | 01.08.2012 | geändert | GS 31, 683 |
 | § 13 Abs. 4 | 06.05.2011 | 01.08.2011 | eingefügt | GS 31, 135 |
 | § 13 Abs. 5 | 06.05.2011 | 01.08.2011 | eingefügt | GS 31, 135 |
@@ -255,10 +269,10 @@ GS 29, 737
 [^1]: BGS 411.3
 [^2]: BGS 414.11
 [^3]: BGS 412.11
-[^4]: Kantonales Gymnasium Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
-[^5]: Kantonales Gymnasium Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
-[^6]: Kantonales Gymnasium Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
-[^7]: Kantonales Gymnasium Menzingen: inklusive Integrationsfach Geistes- und Sozialwissenschaften (4. Klasse)
-[^8]: Kantonales Gymnasium Menzingen: inklusive Integrationsfach Geistes- und Sozialwissenschaften (4. Klasse)
-[^9]: Das Ergänzungsfach Biologie, Chemie und Physik wird nur am Kantonalen Gymasium Menzingen geführt.
+[^4]: Kantonsschule Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
+[^5]: Kantonsschule Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
+[^6]: Kantonsschule Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
+[^7]: Kantonsschule Menzingen: inklusive Integrationsfach Geistes- und Sozialwissenschaften (4. Klasse)
+[^8]: Kantonsschule Menzingen: inklusive Integrationsfach Geistes- und Sozialwissenschaften (4. Klasse)
+[^9]: Das Ergänzungsfach Biologie, Chemie und Physik wird nur an der Kantonsschule Menzingen geführt.
 [^10]: BGS 412.11
