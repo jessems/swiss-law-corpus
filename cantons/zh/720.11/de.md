@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "720.11"
 title: "Submissionsverordnung"
 lang: "de"
-version: "2013-12-01"
-source: "https://zh.odat.ch/cc/720.11-083.html"
+version: "2014-08-01"
+source: "https://zh.odat.ch/cc/720.11-086.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22971"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -230,7 +230,7 @@ Die Fristen für Ausschreibungen im von Staatsverträgen nicht erfassten Bereich
 
 <sup>4</sup> Ein Prüfungsverfahren muss jederzeit garantieren, dass die Eignung einer jeden Bewerberin oder eines jeden Bewerbers, die oder der ein Gesuch um Aufnahme in die Liste stellt, überprüft werden kann.
 
-<sup>5</sup> Die eingetragenen Anbietenden werden über die Aufhebung einer Liste informiert. Der Ausschluss aus der Liste richtet sich nach § 28 und muss schriftlich begründet werden.
+<sup>5</sup> Die eingetragenen Anbietenden werden über die Aufhebung einer Liste informiert. Der Ausschluss aus der Liste richtet sich nach § 4 a des Beitrittsgesetzes und muss schriftlich begründet werden.[^5]
 
 # VI. Angebote
 
@@ -266,7 +266,7 @@ Die Ausarbeitung der Anträge auf Teilnahme im selektiven Verfahren oder der Ang
 
 <sup>4</sup> Allen Anbietenden wird spätestens nach dem Zuschlag auf Verlangen Einsicht in dieses Protokoll gewährt.
 
-###### § 28[^5]
+###### § 28[^6]
 
 ###### § 29 Prüfung der Angebote
 
@@ -315,7 +315,7 @@ Die Vergabestelle veröffentlicht Zuschläge im offenen und selektiven Verfahren
 - e. Name und Adresse der berücksichtigten Anbieterin oder des berücksichtigten Anbieters,
 - f. Preis des berücksichtigten Angebots.
 
-###### § 36[^5]
+###### § 36[^6]
 
 ###### § 37 Abbruch und Wiederholung des Verfahrens
 
@@ -357,7 +357,9 @@ Die Vergabestelle veröffentlicht Zuschläge im offenen und selektiven Verfahren
 
 <sup>2</sup> Aufsichtsbehörde über die Vergabestellen ist die jeweils für den Sachbereich zuständige Direktion. Vorbehalten bleibt die Aufsicht des Bezirksrates über die Gemeinden. Die Oberaufsicht steht dem Regierungsrat zu.
 
-###### § 40[^5]
+###### § 40[^6][^7] Liste der Ausschlüsse
+
+Die Baudirektion führt eine Liste der in Kraft stehenden Ausschlüsse gemäss § 4 b Abs. 3 des Beitrittsgesetzes.
 
 ###### § 41 Statistik
 
@@ -389,14 +391,16 @@ Der Regierungsrat wählt auf seine Amtsdauer eine verwaltungsinterne Kommission 
 
 ###### § 44 Inkrafttreten
 
-Diese Verordnung tritt, soweit das Gesetz dies vorschreibt, nach der Genehmigung[^6] durch den Kantonsrat, gleichzeitig mit dem Gesetz über den Beitritt zur revidierten Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. März 2001[^2]
+Diese Verordnung tritt, soweit das Gesetz dies vorschreibt, nach der Genehmigung[^8] durch den Kantonsrat, gleichzeitig mit dem Gesetz über den Beitritt zur revidierten Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. März 2001[^2]
 
-in Kraft[^7].
+in Kraft[^9].
 
 [^1]: OS 58, 351.
 [^2]: LS 720.1.
 [^3]: SR 172.056.5.
 [^4]: SR 943.02.
-[^5]: Aufgehoben durch RRB vom 14. März 2012 (OS 68, 371; ABl 2012, 506). In Kraft seit 1. Dezember 2013.
-[^6]: Vom Kantonsrat genehmigt am 1. Dezember 2003.
-[^7]: In Kraft seit 1. Januar 2004 (OS 58, 364).
+[^5]: Fassung gemäss RRB vom 20. November 2013 (OS 69, 331; ABl 2013-11-29). In Kraft seit 1. August 2014.
+[^6]: Aufgehoben durch RRB vom 14. März 2012 (OS 68, 371; ABl 2012, 506). In Kraft seit 1. Dezember 2013.
+[^7]: Eingefügt durch RRB vom 20. November 2013 (OS 69, 331; ABl 2013-11-29). In Kraft seit 1. August 2014.
+[^8]: Vom Kantonsrat genehmigt am 1. Dezember 2003.
+[^9]: In Kraft seit 1. Januar 2004 (OS 58, 364).
