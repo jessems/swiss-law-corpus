@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.251"
 title: "Verordnung über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/1575/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/1576/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/609"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Beteiligung der Gemeinden am Personalaufwand
 der Volksschulen und Kindergärten *
 (Gemeindebeteiligungsverordnung, GbV)
-Vom 16. November 2005 (Stand 1. August 2013)
+Vom 16. November 2005 (Stand 1. August 2014)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 2 Abs. 2 des Dekrets über die Beteiligung am Personalaufwand der
@@ -60,18 +60,19 @@ f)
 g) *
 h) *
 
-i) *
-
 Kleinklasse Werkjahr,
 Berufswahljahr,
 …
 Assistenzperson Volksschule und Lehrperson im Bereich der Krisenassistenz
 sowie im Bereich der vom Kanton zugeteilten Zusatzlektionen für Gemeinden
 mit erheblicher sozialer Belastung,
-Externe Fachperson I und II.
-
+i) * Externe Fachperson I und II.
+2
+Nicht unter Absatz 1 lit. h fallen diejenigen Zusatzlektionen, die Gemeinden oder
+Gemeindeverbände wegen ausserordentlich sozial belasteter Klassensituationen zugeteilt erhalten. *
 § 3
 b) Spezielle Massnahmen
+1
 …*
 2
 Der Kanton übernimmt den Anteil an den Kosten für den Personalaufwand gemäss
@@ -82,13 +83,10 @@ Volksschule besuchen;
 b)
 für Schülerinnen und Schüler aus anderen Kantonen oder Ländern, die im
 Austausch mit anderen Schülerinnen und Schülern die aargauische Volksschule besuchen, nach aargauischem Recht aber nicht mehr schulpflichtig sind.
-1
-
 § 4
 Inkrafttreten
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2006 in Kraft.
-
 1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2006 in Kraft.
 
 Aarau, 16. November 2005
 
@@ -115,6 +113,7 @@ Beschluss
 11.05.2011
 27.06.2012
 27.06.2012
+26.03.2014
 
 Inkrafttreten
 01.01.2010
@@ -124,6 +123,7 @@ Inkrafttreten
 01.08.2011
 01.08.2013
 01.08.2013
+01.08.2014
 
 Element
 Erlasstitel
@@ -133,6 +133,7 @@ Erlasstitel
 § 1 Abs. 2
 § 2 Abs. 1, lit. h)
 § 2 Abs. 1, lit. i)
+§ 2 Abs. 2
 
 Änderung
 geändert
@@ -140,6 +141,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -151,6 +153,7 @@ AGS2010 S. 28
 AGS 2011/3-30
 AGS 2012/7-13
 AGS 2012/7-13
+AGS 2014/3-14
 
 3
 
@@ -164,6 +167,7 @@ Erlasstitel
 § 2 Abs. 1, lit. g)
 § 2 Abs. 1, lit. h)
 § 2 Abs. 1, lit. i)
+§ 2 Abs. 2
 § 3 Abs. 1
 
 4
@@ -175,6 +179,7 @@ Beschluss
 16.12.2009
 27.06.2012
 27.06.2012
+26.03.2014
 16.12.2009
 
 Inkrafttreten
@@ -184,6 +189,7 @@ Inkrafttreten
 01.01.2010
 01.08.2013
 01.08.2013
+01.08.2014
 01.01.2010
 
 Änderung
@@ -191,6 +197,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+eingefügt
 eingefügt
 eingefügt
 aufgehoben
@@ -202,4 +209,5 @@ AGS2010 S. 28
 AGS2010 S. 28
 AGS 2012/7-13
 AGS 2012/7-13
+AGS 2014/3-14
 AGS2010 S. 28
