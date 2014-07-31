@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.412"
 title: "Verordnung über die Gebühren an der Pädagogischen Hochschule Zug"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.412/versions/1184/show_as_json"
+version: "2014-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.412/versions/1349/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21544"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Gebühren an der Pädagogischen Hochschule Zug
 
 (PHGeb)
 
-Vom 9. Juli 2013 (Stand 1. August 2013)
+Vom 9. Juli 2013 (Stand 1. August 2014)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -39,8 +39,8 @@ beschliesst:
 
 <sup>1</sup> Die Gebühr für die Teilnahme am Vorbereitungskurs beträgt
 
-- a) für Teilnehmerinnen und Teilnehmer mit Wohnsitz im Kanton Zug oder in einem Kanton, der Vereinbarungskanton eines regionalen oder bilateralen Abkommens ist, Fr. 500.– pro Semester;
-- b) für alle übrigen Teilnehmerinnen und Teilnehmer Fr. 500.– pro Semester zuzüglich des Kantonsbeitrags gemäss dem Regionalen Schulabkommen Zentralschweiz.
+- a) \* für Teilnehmerinnen und Teilnehmer mit Wohnsitz im Kanton Zug oder in einem Kanton, der Vereinbarungskanton eines regionalen oder bilateralen Abkommens ist, Fr. 500.– pro Kurs;
+- b) \* für alle übrigen Teilnehmerinnen und Teilnehmer Fr. 500.– pro Kurs zuzüglich des Kantonsbeitrags gemäss dem Regionalen Schulabkommen Zentralschweiz.
 
 <sup>2</sup> Der Wohnsitz richtet sich nach den Bestimmungen der Interkantonalen Fachhochschulvereinbarung.
 
@@ -184,9 +184,13 @@ GS 2013/040
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 09.07.2013 | 01.08.2013 | Erlass | Erstfassung | GS 2013/040 |
+| 01.07.2014 | 01.08.2014 | § 3 Abs. 1, a) | geändert | GS 2014/036 |
+| 01.07.2014 | 01.08.2014 | § 3 Abs. 1, b) | geändert | GS 2014/036 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.07.2013 | 01.08.2013 | Erstfassung | GS 2013/040 |
+| § 3 Abs. 1, a) | 01.07.2014 | 01.08.2014 | geändert | GS 2014/036 |
+| § 3 Abs. 1, b) | 01.07.2014 | 01.08.2014 | geändert | GS 2014/036 |
