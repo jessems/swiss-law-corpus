@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "70.1131"
 title: "REGLEMENT über die Berufsvorbereitungsschule"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/88509/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/88510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17915"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 70.1131
 REGLEMENT
 über die Berufsvorbereitungsschule
-(vom 3. März 2009 1 ; Stand am 1. April 2009)
+(vom 3. März 2009 1 ; Stand am 1. August 2014)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 6 Absatz 4 der Verordnung über die Berufs- und Weiterbildung (BWV) 2 ,
@@ -176,6 +176,11 @@ das allenfalls durchgeführte Aufnahmegespräch und den allenfalls eingeholten B
 Zuweisung zu einem Angebot. Artikel 6 Absatz 3 BWV bleibt vorbehalten.
 2 Der Aufnahmeentscheid kann mit Auflagen und Bedingungen verbunden
 werden.
+Artikel 15a 3
+
+Ergebnisse des Testsystems «Stellwerk»
+
+Lernende haben beim Eintritt in die BVS die Detailergebnisse des Testsystems «Stellwerk» vorzuweisen.
 5. Abschnitt:
 
 Unterricht
@@ -217,17 +222,22 @@ Rechtsmittel
 1 Die
 
 Entscheide der Aufnahmekommission können mit Verwaltungsbeschwerde bei der Bildungs- und Kulturdirektion angefochten werden.
-2 Gegen die Beschwerdeentscheide der Bildungs- und Kulturdirektion kann
-beim Obergericht Verwaltungsgerichtsbeschwerde erhoben werden.
-3 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 3 .
 ___________
 3
 
-RB 2.2345
+Eingefügt durch RRB vom 4. Februar 2014, in Kraft gesetzt auf den 1. August 2014
+(AB vom 14. Februar 2014).
 
 4
 
 70.1131
+2 Gegen die Beschwerdeentscheide der Bildungs- und Kulturdirektion kann
+
+beim Obergericht Verwaltungsgerichtsbeschwerde erhoben werden.
+Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 4 .
+
+3 Das
+
 7. Abschnitt:
 
 Schlussbestimmungen
@@ -241,5 +251,10 @@ Dieses Reglement tritt am 1. April 2009 in Kraft.
 Im Namen des Regierungsrates
 Der Landammann: Isidor Baumann
 Der Kanzleidirektor: Dr. Peter Huber
+
+___________
+4
+
+RB 2.2345
 
 5
