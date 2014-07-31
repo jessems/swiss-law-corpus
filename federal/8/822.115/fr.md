@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/692"
 title: "Ordonnance 5 du 28 septembre 2007 relative à la loi sur le travail (Ordonnance sur la protection des jeunes travailleurs, OLT 5)"
 short: "OLT 5"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/692/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-692-20130101-fr-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/692/20140801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-692-20140801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,18 @@ relative à la loi sur le travail
 822.115
 
 (Ordonnance sur la protection des jeunes travailleurs, OLT 5)
-du 28 septembre 2007 (Etat le 1er janvier 2013)
+du 28 septembre 2007 (Etat le 1er août 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 40 de la loi fédérale du 13 mars 1964 sur le travail (LTr)1,
 arrête:
 
 Section 1
-Art. 1
 
 Dispositions générales
+
+Art. 1
+
 Objet
 (art. 29, al. 1 et 2, LTr)
 
@@ -84,17 +86,54 @@ considérés comme dangereux. Il tient compte pour cela du fait que les jeunes, 
 raison de leur manque d’expérience ou de formation, n’ont pas une conscience des
 risques aussi développée que les adultes, pas plus qu’ils ne disposent des mêmes
 capacités de s’en prémunir.
-4 Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)4 peut,
-avec l’accord du Secrétariat d’Etat à l’économie (SECO), prévoir, en particulier dans
-les ordonnances sur la formation, des dérogations à cette interdiction pour les jeunes
-âgés de plus de 16 ans lorsque l’exécution de travaux dangereux est requise pour
-atteindre les buts de la formation professionnelle initiale ou de cours reconnus par
-les autorités. Il fixe les mesures de sécurité et de protection de la santé nécessaires.
-5 Le SECO peut en outre octroyer des autorisations exceptionnelles (permis indivi-
+4 Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI) peut,
 
-duels) lorsque l’exécution de travaux dangereux est indispensable pour atteindre les
-buts de la formation professionnelle initiale ou de cours reconnus par les autorités.
+avec l’accord du Secrétariat d’Etat à l’économie (SECO), prévoir, dans les ordonnances sur la formation, des dérogations à cette interdiction pour les jeunes âgés
+d’au moins 15 ans lorsque l’exécution de travaux dangereux est indispensable pour
+atteindre les buts de la formation professionnelle initiale ou de cours reconnus par
+les autorités. Les organisations du monde du travail définissent, en annexe aux plans
+de formation, des mesures d’accompagnement en matière de sécurité au travail et de
+protection de la santé. Elles consultent au préalable un spécialiste de la sécurité au
+travail au sens de l’ordonnance du 25 novembre 1996 sur les qualifications des
+spécialistes de la sécurité au travail4.5
+5 L’emploi de jeunes travailleurs à des travaux dangereux au sens des législations
+
+sur le travail et sur l’assurance-accidents qui est indispensable pour atteindre les buts
+de la formation professionnelle initiale ou de cours reconnus par les autorités, doit
+être prévu par l’autorisation cantonale de former des apprentis visée à l’art. 20, al. 2,
+LFPr6. L’office cantonal de formation professionnelle entend l’inspection cantonale
+du travail avant d’octroyer l’autorisation.7
+6 Le SECO peut octroyer des autorisations exceptionnelles (permis individuels) en
+dehors du cadre prévu par l’al. 4 lorsque l’exécution de travaux dangereux est indispensable pour atteindre les buts de la formation professionnelle initiale ou de cours
+reconnus par les autorités.8
+
+3
+
+4
+5
+6
+7
+8
+
+2
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+RS 822.116
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2241).
+RS 412.10
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2241).
+Introduit par le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2241).
+
+O sur la protection des jeunes travailleurs
+
 Art. 5
+
+822.115
 
 Service aux clients dans les entreprises de divertissement,
 les hôtels, les restaurants et les cafés
@@ -109,28 +148,8 @@ les hôtels, restaurants et cafés. Un tel emploi est néanmoins admis dans le c
 la formation professionnelle initiale ou de programmes organisés à des fins d’orientation professionnelle par des entreprises, des organisations du monde du travail
 assumant des responsabilités en matière de formation et d’examens, des organes
 chargés de l’orientation professionnelle ou des organismes responsables d’activités
-de jeunesse extrascolaires, conformément à la loi fédérale du 6 octobre 1989 concernant l’encouragement des activités de jeunesse extrascolaires5.
-3
-
-4
-
-5
-
-2
-
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-RS 446.1
-
-O sur la protection des jeunes travailleurs
-
+de jeunesse extrascolaires, conformément à la loi fédérale du 6 octobre 1989 concernant l’encouragement des activités de jeunesse extrascolaires9.
 Art. 6
-
-822.115
 
 Travail dans les entreprises cinématographiques, les cirques et
 les entreprises de spectacles
@@ -165,12 +184,7 @@ jeunes de plus de 13 ans peuvent être employés à des travaux qui, de par leur
 et les conditions dans lesquelles ils s’exercent, ne sont susceptibles de compromettre
 ni la santé, ni la sécurité, ni le développement physique ou psychique des jeunes, pas
 plus qu’ils ne risquent de porter préjudice à leur assiduité scolaire et à leurs prestations scolaires. Les jeunes de plus de 13 ans peuvent notamment être employés dans
-le cadre de programmes organisés à des fins d’orientation professionnelle par des
-entreprises, des organisations du monde du travail assumant des responsabilités en
-matière de formation et d’examens, des organes chargés de l’orientation professionnelle ou des organismes responsables d’activités de jeunesse extrascolaires, conformément à la loi fédérale du 6 octobre 1989 concernant l’encouragement des
-activités de jeunesse extrascolaires6.
-
-6
+9
 
 RS 446.1
 
@@ -179,6 +193,11 @@ RS 446.1
 822.115
 
 Protection des travailleurs
+
+le cadre de programmes organisés à des fins d’orientation professionnelle par des
+entreprises, des organisations du monde du travail assumant des responsabilités en
+matière de formation et d’examens, des organes chargés de l’orientation professionnelle ou des organismes responsables d’activités de jeunesse extrascolaires, conformément à la loi fédérale du 6 octobre 1989 concernant l’encouragement des
+activités de jeunesse extrascolaires10.
 
 Section 3
 Emploi de jeunes de moins de 15 ans libérés de la scolarité obligatoire
@@ -217,17 +236,26 @@ La durée maximale du travail pour les jeunes de plus de 13 ans soumis à la sco
 obligatoire est la suivante:
 a.
 
+10
+
+4
+
 durant les périodes scolaires: trois heures par jour et neuf heures par
 semaine;
 
+RS 446.1
+
+O sur la protection des jeunes travailleurs
+
 b.
+
+Art. 12
+
+822.115
 
 pendant la moitié des vacances ou pendant un stage d’orientation professionnelle: huit heures par jour et 40 heures par semaine, entre 6 heures et
 18 heures, avec une pause d’une demi-heure au moins pour toute plage de
 travail de plus de cinq heures; la durée d’un stage d’orientation professionnelle est limitée à deux semaines.
-
-Art. 12
-
 Autorisation exceptionnelle pour le travail de nuit
 (art. 17, al. 5, et 31, al. 4, LTr)
 
@@ -235,12 +263,6 @@ Autorisation exceptionnelle pour le travail de nuit
 
 neuf heures au maximum dans un intervalle de dix heures peut être autorisée pour
 autant:
-4
-
-O sur la protection des jeunes travailleurs
-
-822.115
-
 a.
 
 que cette occupation la nuit soit indispensable pour:
@@ -293,6 +315,12 @@ que cette occupation le dimanche ne porte pas préjudice à l’assiduité du je
 
 de plus de 16 ans peut également être autorisée le dimanche pour les branches et le
 nombre de dimanches fixés par le DEFR comme le prévoit l’art. 14.
+5
+
+822.115
+
+Protection des travailleurs
+
 3 L’occupation d’écoliers ayant achevé leur scolarité obligatoire peut être autorisée
 
 un dimanche sur deux dans les branches dans lesquelles des formations initiales
@@ -301,13 +329,7 @@ bénéficient d’une exemption du DEFR en vertu de l’art. 14, let. a.
 
 travail dominical temporaire ne dépassant pas six dimanches par année civile, à celle
 de l’autorité cantonale.
-
-5
-
-822.115
 Art. 14
-
-Protection des travailleurs
 
 Exemption de l’obligation de requérir une autorisation pour
 le travail de nuit ou du dimanche dans le cadre de la formation
@@ -336,9 +358,9 @@ Dérogation à l’interdiction du travail du soir et du dimanche
 che lors de manifestations culturelles, artistiques ou sportives qui n’ont lieu que le
 soir ou le dimanche.
 2 Les entreprises situées en région touristique, telles que l’art. 25 de l’ordonnance 2
-du 10 mai 2000 relative à la loi sur le travail7 les définit, peuvent occuper des jeunes
-en dehors du cadre de la formation professionnelle pendant 26 dimanches par année
-civile. Ces derniers peuvent être répartis de manière irrégulière sur l’année.
+du 10 mai 2000 relative à la loi sur le travail11 les définit, peuvent occuper des
+jeunes en dehors du cadre de la formation professionnelle pendant 26 dimanches par
+année civile. Ces derniers peuvent être répartis de manière irrégulière sur l’année.
 
 Art. 16
 
@@ -360,11 +382,8 @@ Travail supplémentaire
 
 jours ouvrables dans l’intervalle du travail de jour et du travail du soir jusqu’à
 22 heures.
-2 Les jeunes ne peuvent effectuer de travail supplémentaire pendant toute la durée de
 
-la formation initiale sauf dans les cas où leur collaboration est nécessaire pour remédier à des perturbations de l’exploitation dues à la force majeure.
-
-7
+11
 
 6
 
@@ -372,9 +391,13 @@ RS 822.112
 
 O sur la protection des jeunes travailleurs
 
-Section 5
-
 822.115
+
+2 Les jeunes ne peuvent effectuer de travail supplémentaire pendant toute la durée de
+
+la formation initiale sauf dans les cas où leur collaboration est nécessaire pour remédier à des perturbations de l’exploitation dues à la force majeure.
+
+Section 5
 
 Certificat médical
 
@@ -406,15 +429,23 @@ dès leur entrée dans l’entreprise.
 la sécurité du jeune.
 
 Section 7
-Art. 20
 
 Tâches et organisation des autorités
+
+Art. 20
+
 Commission fédérale du travail
 (art. 29, al. 3, et 43, al. 2, LTr)
 
 La Commission fédérale du travail réexamine tous les cinq ans l’ordonnance du
 département prévue à l’art. 4, al. 3, et formule ses recommandations à ce sujet.
+
+7
+
+822.115
 Art. 21
+
+Protection des travailleurs
 
 Collaboration entre le SECO, le SEFRI et la CNA
 
@@ -422,16 +453,11 @@ Collaboration entre le SECO, le SEFRI et la CNA
 
 collaborent pour toutes les questions en relation avec la protection de la santé et de
 la sécurité des jeunes en formation.
-2 Le SEFRI consulte le SECO lors de l’élaboration des ordonnances sur la formation
+2 Lors de l’élaboration des ordonnances sur la formation et avant d’approuver les
 
-et des plans de formation.
-
-7
-
-822.115
-
-Protection des travailleurs
-
+plans de formation, le SEFRI consulte le SECO; ce dernier sollicite l’avis de la CNA
+et, le cas échéant, celui d’autres organisations spécialisées dans la sécurité au travail
+et la protection de la santé.12
 3 Le SECO consulte le SEFRI lors de l’élaboration des ordonnances prévues aux
 
 art. 4, al. 3, et 14.
@@ -444,19 +470,74 @@ Art. 22
 
 Abrogation du droit en vigueur
 
-L’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail8 est modifiée comme
+L’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail13 est modifiée comme
 suit:
-…9
+…14
+Art. 22a15
+
+Dispositions transitoires relatives à la modification du 25 juin 2014
+
+1 Les organisations compétentes du monde du travail veillent, dans les trois ans qui
+
+suivent l’entrée en vigueur de la modification du 25 juin 2014 de la présente ordonnance, à ce que les mesures d’accompagnement en matière de sécurité au travail et
+de protection de la santé visées à l’art. 4, al. 4, soient définies et à ce qu’elles soient
+approuvées par le SEFRI. Si aucune mesure d’accompagnement n’a été approuvée
+au terme de ce délai, il n’est plus autorisé d’employer des jeunes au sens de l’art. 4,
+al. 4, dans la formation professionnelle initiale concernée.
+2 Les offices cantonaux de formation professionnelle vérifient, dans les deux ans qui
+
+suivent l’approbation des mesures d’accompagnement au sens de l’al. 1, les autorisations de former des apprentis prévues par l’art. 20, al. 2, LFPr16 qui ont déjà été
+octroyées à ce moment-là. Le droit antérieur s’applique jusqu’à l’achèvement de
+cette vérification. Si une entreprise de formation ne dispose pas d’une autorisation
+actualisée de former des apprentis au terme de ce délai de deux ans, elle ne peut plus
+employer de jeunes au sens de l’art. 4, al. 4.
+
+12
+13
+14
+15
+16
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2241).
+RS 822.111
+Les mod. peuvent être consultées au RO 2007 4959.
+Introduit par le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2241).
+RS 412.10
+
+O sur la protection des jeunes travailleurs
+
+822.115
+
+3 Les
+
+jeunes qui remplissent l’une des deux conditions suivantes achèvent leur
+formation selon le droit antérieur:
+a.
+
+ils ont entamé une formation professionnelle initiale sans que les mesures
+d’accompagnement prévues par l’art. 4, al. 4, aient été approuvées dans le
+délai fixé à l’al. 1;
+
+b.
+
+ils ont entamé une formation professionnelle initiale dans une entreprise
+dont l’autorisation de former des apprentis n’a pas été vérifiée dans le délai
+fixé à l’al. 2.
+
 Art. 23
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-8
 9
 
-8
+822.115
 
-RS 822.111
-Les mod. peuvent être consultées au RO 2007 4959.
+10
+
+Protection des travailleurs
