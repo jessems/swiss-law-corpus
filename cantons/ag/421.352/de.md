@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.352"
 title: "Verordnung über die Laufbahnentscheide an der Volksschule"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/5704/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/5710/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1500"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Laufbahnentscheide an der Volksschule
 (Promotionsverordnung)
-Vom 19. August 2009 (Stand 1. Januar 2014)
+Vom 19. August 2009 (Stand 1. August 2014)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 13a des Schulgesetzes vom 17. März 1981 1),
@@ -27,7 +27,7 @@ Beurteilungsarten
 a) Lernbericht
 1
 Die verantwortliche Lehrperson stellt jeder Schülerin und jedem Schüler jeweils
-am Ende der 1. Klasse der Primarschule, des 1. und 2. Schuljahrs der Einschulungsklasse sowie eines jeden Schuljahrs der übrigen Angebote für Kinder und Jugendliche mit besonderen schulischen Bedürfnissen einen Lernbericht aus. *
+am Ende der 1. Klasse der Primarschule, des 1. und 2. Schuljahrs der Einschulungsklasse sowie eines jeden Schuljahrs der übrigen Angebote für Kinder und Jugendli che mit besonderen schulischen Bedürfnissen einen Lernbericht aus. *
 2
 Der Lernbericht enthält eine in Worte gefasste Gesamtbeurteilung über die Leistungsentwicklung sowie über Stärken und Schwächen in der Sachkompetenz. *
 § 2
@@ -52,20 +52,20 @@ AGS 2010 S. 43
 421.352
 § 3
 c) Zwischenbericht
-Die verantwortliche Lehrperson stellt jeder Schülerin und jedem Schüler ab der
-1. Klasse der Primarschule am Ende jedes ersten Schulhalbjahrs einen Zwischenbericht aus. Auf ausdrücklichen Wunsch der Schülerin, des Schülers oder der Eltern
-oder wenn bedeutende Veränderungen in der Sach-, Sozial- oder Selbstkompetenz
-der Schülerin beziehungsweise des Schülers zu verzeichnen sind, stellt die verantwortliche Lehrperson auch am Ende des Schuljahrs einen solchen Bericht aus. *
+1
+Die verantwortliche Lehrperson stellt jeder Schülerin und jedem Schüler ab der 1.
+Klasse der Primarschule am Ende jedes ersten Schulhalbjahrs einen Zwischenbericht
+aus. Auf ausdrücklichen Wunsch der Schülerin, des Schülers oder der Eltern oder
+wenn bedeutende Veränderungen in der Sach-, Sozial- oder Selbstkompetenz der
+Schülerin beziehungsweise des Schülers zu verzeichnen sind, stellt die verantwortliche Lehrperson auch am Ende des Schuljahrs einen solchen Bericht aus. *
 2
 Der Zwischenbericht enthält eine in Worte gefasste Gesamtbeurteilung über die
 Leistungsentwicklung sowie über Stärken und Schwächen in der Selbst- und Sozialkompetenz. Die Sachkompetenz wird bei denjenigen Schülerinnen und Schülern, die
 ein Zeugnis erhalten, mit Noten zu den einzelnen Fächern beurteilt. Im Anhang 1 ist
-festgelegt, in welchen Fächern gemäss den Anhängen 2–5 zusätzlich eine Leistungsbeurteilung in Worten erfolgt. Bei denjenigen Schülerinnen und Schülern, die
-einen Lernbericht erhalten, erfolgt die Beurteilung der Sachkompetenz in Worten.
+festgelegt, in welchen Fächern gemäss den Anhängen 2–5 zusätzlich eine Leistungsbeurteilung in Worten erfolgt. Bei denjenigen Schülerinnen und Schülern, die einen
+Lernbericht erhalten, erfolgt die Beurteilung der Sachkompetenz in Worten.
 3
 …*
-1
-
 § 3a * d) Einschätzungsbogen
 1
 Die verantwortliche Lehrperson stellt jeder Schülerin und jedem Schüler im Kindergarten einmal im Jahr einen Einschätzungsbogen aus.
@@ -76,17 +76,16 @@ Entwicklungsstand der Schülerin beziehungsweise des Schülers in der Selbst-, S
 Form der Beurteilungsdokumente
 1
 Das Departement Bildung, Kultur und Sport macht verbindliche Vorgaben zur
-Form der Beurteilungsdokumente, insbesondere des Zeugnisses, der Lern- und Zwischenberichte, des Einschätzungsbogens, der Förderplanung und der Festlegung
-individueller Lernziele. *
+Form der Beurteilungsdokumente, insbesondere des Zeugnisses, der Lern- und Zwischenberichte, des Einschätzungsbogens, der Förderplanung und der Festlegung individueller Lernziele. *
 § 5
 Beurteilungsdossier; Beurteilungsbelege
+1
 Prüfungen, aussagekräftige Arbeiten sowie mündliche Leistungen von Schülerinnen und Schülern sind zu dokumentieren, mit dem Entstehungsdatum zu versehen
 und in einem Beurteilungsdossier zu sammeln.
 2
 Diese Beurteilungsbelege dienen der Ermittlung der einzelnen Zeugnisnoten beziehungsweise der Begründung eines Laufbahnentscheids, wo dieser nicht unmittelbar
 auf Zeugnisnoten basiert. Die Gewichtung liegt im pflichtgemässen Ermessen der
 Lehrpersonen, wobei auf die Entwicklung während der Beurteilungsperiode besonders Rücksicht genommen werden muss.
-1
 
 2
 
@@ -103,8 +102,8 @@ Schülerinnen und Schüler können Dokumente, die ihren Lernprozess aus ihrer
 Sicht nachzeichnen, in ihr Beurteilungsdossier geben.
 § 6
 Freiwillige Repetition und freiwilliger Übertritt
-Die freiwillige Repetition eines Kindergartenjahrs oder einer Klasse und der freiwillige Übertritt in einen Schultypus, der geringere Anforderungen an die Sachkompetenz der Schülerinnen und Schüler stellt, sind auf begründetes Gesuch hin mit
-Bewilligung der Schulpflege ausnahmsweise zulässig bei *
+1
+Die freiwillige Repetition eines Kindergartenjahrs oder einer Klasse und der freiwillige Übertritt in einen Schultypus, der geringere Anforderungen an die Sachkompetenz der Schülerinnen und Schüler stellt, sind auf begründetes Gesuch hin mit Bewilligung der Schulpflege ausnahmsweise zulässig bei *
 a)
 unregelmässigem Bildungsgang,
 b)
@@ -114,8 +113,6 @@ Vorliegen weiterer wichtiger Gründe, die während der Beurteilungsperiode
 wegen einschneidender persönlicher Umstände bei der betroffenen Schülerin
 beziehungsweise beim betroffenen Schüler die Entwicklung beeinträchtigt
 und zu einem Leistungseinbruch geführt haben.
-1
-
 § 7
 Überspringen
 1
@@ -143,12 +140,11 @@ Einschulung in die Kleinklasse. *
 421.352
 § 9
 Verfahren
+1
 Im Zeitraum Februar bis April findet ein Übertrittsgespräch zwischen der verantwortlichen Kindergartenlehrperson und den Eltern statt. Auf Wunsch der Eltern ist
 dabei auch das Kind anzuhören. *
 2
 Kommt keine Einigung über den Übertritt zustande, entscheidet die Schulpflege. *
-1
-
 § 10
 Zuweisung bei Eintritt während der obligatorischen Schuljahre
 1
@@ -175,11 +171,7 @@ Ausnahmefällen zulässig.
 Rückversetzungen aus der 1. Klasse in den Kindergarten oder aus der 2. Klasse der
 Primarschule in die Einschulungsklasse sind nicht zulässig.
 
-4
-
-421.352
-
-3.2. 2.–4. Klasse
+3.2. 2.–5. Klasse *
 § 12
 Promotion
 1
@@ -187,7 +179,12 @@ Kumulative Voraussetzungen für die Beförderung in die nächsthöhere Klasse bi
 a)
 ein ungerundeter Durchschnitt der Zeugnisnoten von mindestens 4 in den
 Kernfächern gemäss Anhang 2,
+
+4
+
+421.352
 b)
+
 ein ungerundeter Durchschnitt der Zeugnisnoten von mindestens 4, der sich
 aus dem Durchschnitt der Kern- und demjenigen der Erweiterungsfächer gemäss Anhang 2 errechnet.
 2
@@ -196,52 +193,48 @@ nicht erfüllt, wird demjenigen schulischen Angebot für Kinder und Jugendliche 
 besonderen Bedürfnissen zugewiesen, das den vorhandenen Fähigkeiten und dem
 Leistungsvermögen entspricht.
 
-3.3. 5. Klasse
+3.3. 6. Klasse *
 § 13
 
 Übertritt an die Oberstufe
 a) Empfehlung
 1
 Für den Übertritt in die Bezirksschule empfohlen wird, wer
-a)
-aufgrund der Gesamtbeurteilung im Zwischenbericht der 5. Klasse in den
-Kernfächern gemäss Anhang 2 überwiegend gute bis sehr gute und in den Erweiterungsfächern gemäss Anhang 2 überwiegend genügende Leistungen
-aufweist,
+a) * aufgrund der Gesamtbeurteilung im Zwischenbericht der 6. Klasse in den
+Kernfächern gemäss Anhang 2 überwiegend gute bis sehr gute und in den Erweiterungsfächern gemäss Anhang 2 überwiegend genügende Leistungen aufweist,
 b)
 sich bezüglich Selbstständigkeit, Problemlösefähigkeit und Auffassungsgabe
 besonders auszeichnet,
 c)
-eine günstige Entwicklungsprognose für den Verbleib in der Bezirksschule
-erhält.
+eine günstige Entwicklungsprognose für den Verbleib in der Bezirksschule erhält.
 2
 Für den Übertritt in die Sekundarschule empfohlen wird, wer
-a)
-aufgrund der Gesamtbeurteilung im Zwischenbericht der 5. Klasse in den
+a) * aufgrund der Gesamtbeurteilung im Zwischenbericht der 6. Klasse in den
 Kernfächern gemäss Anhang 2 überwiegend gute und in den Erweiterungsfächern gemäss Anhang 2 überwiegend genügende Leistungen aufweist,
 b)
 eine günstige Entwicklungsprognose für den Verbleib in der Sekundarschule
 erhält.
 3
-Für den Übertritt in die Realschule wird empfohlen, wer aufgrund der Gesamtbeurteilung im Zwischenbericht der 5. Klasse in den Kern- und Erweiterungsfächern
-gemäss Anhang 2 überwiegend genügende Leistungen aufweist.
-
-5
-
-421.352
+Für den Übertritt in die Realschule wird empfohlen, wer aufgrund der Gesamtbeurteilung im Zwischenbericht der 6. Klasse in den Kern- und Erweiterungsfächern ge mäss Anhang 2 überwiegend genügende Leistungen aufweist. *
 § 14
 b) Verfahren
+1
 Spätestens im Zeitraum Februar bis April findet ein Übertrittsgespräch zwischen
 der abgebenden und verantwortlichen Lehrperson, den Eltern sowie der Schülerin
 beziehungsweise dem Schüler statt.
 2
 Kommt keine Einigung über die Zuweisung zustande, entscheidet die Schulpflege
 über den prüfungsfreien Übertritt.
+
+5
+
+421.352
 3
+
 Wer keine Empfehlung für den gewünschten Schultyp erhält, hat die Möglichkeit,
 sich nach Massgabe einer Prüfung gemäss § 1 Abs. 1 und § 2 Abs. 1 der Verordnung
 über die Übertrittsprüfungen in die Sekundar- und Bezirksschule (Übertrittsprüfungsverordnung) vom 17. November 2004 1) für den jeweiligen Schultyp an der
 Oberstufe zu qualifizieren.
-1
 
 4. Realschule
 § 15
@@ -265,16 +258,21 @@ Leistungsvermögen entspricht.
 a) Empfehlung
 1
 Für den Übertritt in die Sekundarschule empfohlen wird, wer
-a)
-aufgrund der Gesamtbeurteilung im Zwischenbericht der 1., 2., 3. beziehungsweise 4. Klasse in den Kernfächern gemäss Anhang 3 überwiegend gute
-und sehr gute Leistungen aufweist,
+a) * aufgrund der Gesamtbeurteilung im Zwischenbericht der 1., 2. beziehungsweise 3. Klasse in den Kernfächern gemäss Anhang 3 überwiegend gute und
+sehr gute Leistungen aufweist,
 b)
 sich bezüglich Selbstständigkeit, Problemlösefähigkeit und Auffassungsgabe
 besonders auszeichnet,
 c)
 eine günstige Entwicklungsprognose für den Verbleib in der Sekundarschule
 erhält.
-
+2
+Die Schullaufbahn wird in derjenigen Klasse fortgesetzt, die der absolvierten Klasse der Realschule entspricht. Die Schulpflege kann den unmittelbaren Übertritt in
+die nächsthöhere Klasse gestatten, wenn das Beurteilungsdossier eine ausserordentliche Leistungsentwicklung der Schülerin beziehungsweise des Schülers ausweist.
+§ 17
+b) Verfahren
+1
+Auf Gesuch der Eltern findet spätestens im Zeitraum Februar bis April ein Übertrittsgespräch zwischen diesen, der abgebenden und verantwortlichen Lehrperson sowie der Schülerin beziehungsweise dem Schüler statt.
 1)
 
 6
@@ -284,19 +282,12 @@ SAR 421.355
 421.352
 2
 
-Die Schullaufbahn wird in derjenigen Klasse fortgesetzt, die der absolvierten Klasse der Realschule entspricht. Die Schulpflege kann den unmittelbaren Übertritt in
-die nächsthöhere Klasse gestatten, wenn das Beurteilungsdossier eine ausserordentliche Leistungsentwicklung der Schülerin beziehungsweise des Schülers ausweist.
-§ 17
-b) Verfahren
-1
-Auf Gesuch der Eltern findet spätestens im Zeitraum Februar bis April ein Übertrittsgespräch zwischen diesen, der abgebenden und verantwortlichen Lehrperson
-sowie der Schülerin beziehungsweise dem Schüler statt.
-2
 Kommt keine Einigung über die Zuweisung zustande, entscheidet die Schulpflege
 über den prüfungsfreien Übertritt.
 3
-Im Lauf der 1. und 3. Klasse der Realschule besteht überdies die Möglichkeit, sich
-nach Massgabe einer Prüfung gemäss § 2 Abs. 2 und § 6 der Übertrittsprüfungsverordnung für den jeweiligen Schultyp zu qualifizieren.
+Im Lauf der 1. Klasse der Realschule besteht überdies die Möglichkeit, sich nach
+Massgabe einer Prüfung gemäss § 2 Abs. 2 der Übertrittsprüfungsverordnung für
+den jeweiligen Schultyp zu qualifizieren. *
 
 5. Sekundarschule
 § 18
@@ -313,41 +304,38 @@ aus dem Durchschnitt der Kern- und demjenigen der Erweiterungsfächer gemäss An
 Wer am Ende der 1. Klasse die Promotionsvoraussetzungen nicht erfüllt, wird der
 2. Klasse der Realschule zugewiesen.
 3
-Wer nach Repetition der 2. oder 3. Klasse die Promotionsvoraussetzungen erneut
-nicht erfüllt, wird derjenigen Klasse der Realschule zugewiesen, die an die absolvierte Klasse anschliesst.
+Wer nach Repetition der 2. Klasse die Promotionsvoraussetzungen erneut nicht erfüllt, wird derjenigen Klasse der Realschule zugewiesen, die an die absolvierte Klasse anschliesst. *
 § 19
 
 Übertritt an die Bezirksschule
 a) Empfehlung
 1
 Für den Übertritt in die Bezirksschule empfohlen wird, wer
-a)
-aufgrund der Gesamtbeurteilung im Zwischenbericht der 1., 2., 3. beziehungsweise 4. Klasse in den Kernfächern gemäss Anhang 4 durchgehend gute
-und sehr gute Leistungen aufweist,
+a) * aufgrund der Gesamtbeurteilung im Zwischenbericht der 1., 2. beziehungsweise 3. Klasse in den Kernfächern gemäss Anhang 4 durchgehend gute und
+sehr gute Leistungen aufweist,
 b)
 sich bezüglich Selbstständigkeit, Problemlösefähigkeit und Auffassungsgabe
 besonders auszeichnet,
 c)
-eine günstige Entwicklungsprognose für den Verbleib in der Bezirksschule
-erhält.
+eine günstige Entwicklungsprognose für den Verbleib in der Bezirksschule erhält.
+2
+Die Schullaufbahn wird in derjenigen Klasse fortgesetzt, die der absolvierten Klasse der Sekundarschule entspricht. Die Schulpflege kann den unmittelbaren Übertritt
+in die nächsthöhere Klasse gestatten, wenn das Beurteilungsdossier eine ausserordentliche Leistungsentwicklung der Schülerin beziehungsweise des Schülers ausweist.
+
 7
 
 421.352
-2
-
-Die Schullaufbahn wird in derjenigen Klasse fortgesetzt, die der absolvierten Klasse der Sekundarschule entspricht. Die Schulpflege kann den unmittelbaren Übertritt
-in die nächsthöhere Klasse gestatten, wenn das Beurteilungsdossier eine ausserordentliche Leistungsentwicklung der Schülerin beziehungsweise des Schülers ausweist.
 § 20
 b) Verfahren
 1
-Auf Gesuch der Eltern findet spätestens im Zeitraum Februar bis April ein Übertrittsgespräch zwischen diesen, der abgebenden und verantwortlichen Lehrperson
-sowie der Schülerin beziehungsweise dem Schüler statt.
+Auf Gesuch der Eltern findet spätestens im Zeitraum Februar bis April ein Übertrittsgespräch zwischen diesen, der abgebenden und verantwortlichen Lehrperson sowie der Schülerin beziehungsweise dem Schüler statt.
 2
 Kommt keine Einigung über die Zuweisung zustande, entscheidet die Schulpflege
 über den prüfungsfreien Übertritt.
 3
-Im Lauf der 1. und 3. Klasse der Sekundarschule besteht überdies die Möglichkeit,
-sich nach Massgabe einer Prüfung gemäss § 2 Abs. 2 und § 6 der Übertrittsprüfungsverordnung für die Bezirksschule zu qualifizieren.
+Im Lauf der 1. Klasse der Sekundarschule besteht überdies die Möglichkeit, sich
+nach Massgabe einer Prüfung gemäss § 2 Abs. 2 der Übertrittsprüfungsverordnung
+für die Bezirksschule zu qualifizieren. *
 
 6. Bezirksschule
 § 21
@@ -364,20 +352,15 @@ aus dem Durchschnitt der Kern- und demjenigen der Erweiterungsfächer gemäss An
 Wer am Ende der 1. Klasse die Promotionsvoraussetzungen nicht erfüllt, wird der
 2. Klasse der Sekundarschule zugewiesen.
 3
-Wer nach Repetition der 2. oder 3. Klasse die Promotionsvoraussetzungen erneut
-nicht erfüllt, wird derjenigen Klasse der Sekundarschule zugewiesen, die an die
-absolvierte Klasse anschliesst.
+Wer nach Repetition der 2. Klasse die Promotionsvoraussetzungen erneut nicht erfüllt, wird derjenigen Klasse der Sekundarschule zugewiesen, die an die absolvierte
+Klasse anschliesst. *
 
 7. Angebote für Kinder und Jugendliche mit besonderen
 schulischen Bedürfnissen
 § 22 *
-
-8
+§ 23
 
 …
-
-421.352
-§ 23
 
 Promotion und Übertritte
 a) Einschulungsklasse
@@ -386,14 +369,16 @@ Wer gemäss Lernbericht nach zwei Jahren das Lernziel der 1. Klasse der Primarsc
 der Primarschule befördert.
 2
 Wer gemäss Lernbericht nach zwei Jahren das Lernziel der 1. Klasse der Primarschule nach Lehrplan nicht erreicht hat, wird in ein anderes Angebot für Kinder und
-Jugendliche mit besonderen schulischen Bedürfnissen oder der Sonderschulung
-zugewiesen. *
+Jugendliche mit besonderen schulischen Bedürfnissen oder der Sonderschulung zugewiesen. *
+8
+
+421.352
 § 24
 b) Kleinklasse
 1
-In der Kleinklasse wird am Ende des Schuljahrs zusätzlich zum Lernbericht gemäss § 2 ein Zeugnis erstellt, wenn die Beurteilung für die Zuweisung in eine Regelklasse spricht oder die Zuweisung in eine Regelklasse zwischen Eltern und Lehrperson strittig ist.
+In der Kleinklasse wird am Ende des Schuljahrs zusätzlich zum Lernbericht gemäss § 2 ein Zeugnis erstellt, wenn die Beurteilung für die Zuwei sung in eine Regelklasse spricht oder die Zuweisung in eine Regelklasse zwischen Eltern und Lehrper son strittig ist.
 1bis
-In Fächern, in denen das Lernziel nach Lehrplan erreicht wird, setzen die betreffenden Lehrpersonen eine Note im Lernbericht. *
+In Fächern, in denen das Lernziel nach Lehrplan erreicht wird, setzen die betref fenden Lehrpersonen eine Note im Lernbericht. *
 2
 Innerhalb der Kleinklasse gibt es weder eine Beförderung noch eine Rückversetzung.
 3
@@ -401,49 +386,48 @@ Im Zeitraum Mitte März bis April überprüft die verantwortliche Kleinklassenle
 an die Schulpflege, welche nach Anhörung der Eltern entscheidet.
 § 25
 c) Integrierte Heilpädagogik *
+1
 Für Schülerinnen und Schüler, die mit heilpädagogischer Unterstützung in Regelklassen unterrichtet werden, sind in den Fächern, in denen sie die Lernziele nach
 Lehrplan nicht erreichen können, mindestens für die Dauer der heilpädagogischen
 Unterstützung entsprechend angepasste individuelle Lernziele festzusetzen. *
 2
 In Fächern, in denen das Lernziel nach Lehrplan erreicht wird, setzen die betreffenden Lehrpersonen eine Note im Zeugnis.
 3
-In Fächern, in denen in der Förderplanung eine Befreiung vom Erreichen des Lernziels nach Lehrplan vorgesehen ist oder dieses nicht erreicht wird, verfassen die
+In Fächern, in denen in der Förderplanung eine Befreiung vom Erreichen des Lern ziels nach Lehrplan vorgesehen ist oder dieses nicht erreicht wird, verfassen die
 betreffenden Lehrpersonen einen Lernbericht.
 4
 Schülerinnen und Schüler, bei denen in mindestens einem Fach keine Note gesetzt
 wurde, werden aufgrund einer Gesamtbeurteilung und mit Blick auf das Erreichen
 der individuellen Lernziele befördert oder versetzt.
-1
-
-9
-
-421.352
 § 26
 d) Fremdsprachige
 1
-Für Schülerinnen und Schüler, deren Erstsprache nicht Deutsch ist, sind in den
-Fächern, in denen sie wegen ihrer Anderssprachigkeit die Lernziele nach Lehrplan
-voraussichtlich nicht erreichen können, mindestens für die Dauer der Fördermassnahme Deutsch als Zweitsprache entsprechend angepasste individuelle Lernziele
-festzusetzen. *
+Für Schülerinnen und Schüler, deren Erstsprache nicht Deutsch ist, sind in den Fächern, in denen sie wegen ihrer Anderssprachigkeit die Lernziele nach Lehrplan voraussichtlich nicht erreichen können, mindestens für die Dauer der Fördermassnahme
+Deutsch als Zweitsprache entsprechend angepasste individuelle Lernziele festzusetzen. *
 2
 Im Übrigen gilt § 25 Abs. 2–4 sinngemäss. *
 § 27
 e) Therapie von Lernschwierigkeiten
+1
 Bei Schülerinnen und Schülern sind in den Fächern, in denen sie wegen ihrer Lernschwierigkeiten die Lernziele nach Lehrplan nicht erreichen können, mindestens für
 die Dauer der therapeutischen Massnahme entsprechend angepasste individuelle
 Lernziele festzusetzen. *
 2
 Im Übrigen gilt § 25 Abs. 2–4 sinngemäss. *
+
+9
+
+421.352
 3
+
 …*
-1
 
 § 28
 f) Schülerinnen und Schüler mit besonderen Begabungen
 1
-Für Schülerinnen und Schüler mit besonderen Begabungen, die ein Angebot gemäss den §§ 21, 22 oder 24 der Verordnung über die Förderung von Kindern und
-Jugendlichen mit besonderen schulischen Bedürfnissen vom 28. Juni 2000 1) besuchen, sind angepasste individuelle Lernziele im entsprechenden Begabungsbereich
-festzusetzen. Die Beurteilung erfolgt in Form eines Lernberichts zu den individuellen Lernzielen. *
+Für Schülerinnen und Schüler mit besonderen Begabungen, die ein Angebot gemäss den §§ 21, 22 oder 24 der Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen vom 28. Juni 2000 1) besuchen,
+sind angepasste individuelle Lernziele im entsprechenden Begabungsbereich festzusetzen. Die Beurteilung erfolgt in Form eines Lernberichts zu den individuellen
+Lernzielen. *
 2
 Schülerinnen und Schüler, die gemäss § 20 Abs. 2 der oben erwähnten Verordnung
 Lektionen in einer höheren Klasse oder in einem anderen Schultyp besuchen, werden in diesem Fach oder in diesen Fächern mit einem Lernbericht beurteilt.
@@ -453,12 +437,21 @@ Im Übrigen gilt § 25 Abs. 2 und 4 sinngemäss. *
 g) Sonderschule und integrative Schulung *
 1
 In Fächern, in denen die Schülerinnen und Schüler an Sonderschulen das Lernziel
-nach Lehrplan erreichen, setzen die Lehrpersonen eine Note ins Zeugnis. In den
-übrigen Fächern legen sie auf der Grundlage der Förderplanung entsprechend angepasste individuelle Lernziele fest und verfassen darauf basierend einen Lernbericht. *
+nach Lehrplan erreichen, setzen die Lehrpersonen eine Note ins Zeugnis. In den übrigen Fächern legen sie auf der Grundlage der Förderplanung entsprechend angepasste individuelle Lernziele fest und verfassen darauf basierend einen Lernbe richt. *
 2
-Dasselbe gilt für Schülerinnen und Schüler mit Behinderungen in der Regelklasse. *
+Dasselbe gilt für Schülerinnen und Schüler mit Behinderungen in der Regelklas se. *
 3
 Im Übrigen gilt § 25 Abs. 4 sinngemäss. *
+§ 29a * Übergangsregelung
+1
+Für Schülerinnen und Schüler, die noch die vierjährige Oberstufe durchlaufen, gilt
+das bisherige Recht.
+
+8. Übergangs- und Schlussbestimmungen
+§ 30
+Publikation und Inkrafttreten
+1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. August 2010 in Kraft.
 
 1)
 
@@ -467,13 +460,6 @@ Im Übrigen gilt § 25 Abs. 4 sinngemäss. *
 SAR 421.331
 
 421.352
-8. Übergangs- und Schlussbestimmungen
-§ 30
-Publikation und Inkrafttreten
-1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
-1. August 2010 in Kraft.
-
 Aarau, 19. August 2009
 
 Regierungsrat Aargau
@@ -491,10 +477,36 @@ Beschluss
 22.12.2010
 22.12.2010
 22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
 27.04.2011
 27.04.2011
 27.04.2011
 27.04.2011
+25.04.2012
+25.04.2012
+25.04.2012
+25.04.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
 27.06.2012
 27.06.2012
 27.06.2012
@@ -531,9 +543,19 @@ Inkrafttreten
 01.03.2011
 01.03.2011
 01.08.2011
+01.03.2011
+01.03.2011
+01.08.2011
+01.08.2011
+01.03.2011
 01.08.2011
 01.08.2011
 01.08.2011
+01.08.2011
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
 01.08.2013
 01.08.2013
 01.08.2013
@@ -546,6 +568,22 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
 01.01.2014
 01.01.2014
 01.01.2014
@@ -567,10 +605,20 @@ Element
 § 1 Abs. 2
 § 3 Abs. 1
 § 24 Abs. 1bis
+Anhang 3
+Anhang 3
+Anhang 4
+Anhang 4
+Anhang 5
+Anhang 5
 § 25
 § 29
 § 29 Abs. 1
 § 29 Abs. 2
+Anhang 2
+Anhang 3
+Anhang 4
+Anhang 5
 § 1 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 3
@@ -583,6 +631,22 @@ Titel 2.
 § 8 Abs. 3
 § 9 Abs. 1
 § 9 Abs. 2
+Titel 3.2.
+Titel 3.3.
+§ 13 Abs. 1, lit. a)
+§ 13 Abs. 2, lit. a)
+§ 13 Abs. 3
+§ 16 Abs. 1, lit. a)
+§ 17 Abs. 3
+§ 18 Abs. 3
+§ 19 Abs. 1, lit. a)
+§ 20 Abs. 3
+§ 21 Abs. 3
+§ 29a
+Anhang 2
+Anhang 3
+Anhang 4
+Anhang 5
 § 1 Abs. 1
 § 3 Abs. 1
 § 3a
@@ -604,10 +668,20 @@ Titel 2.
 geändert
 geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Titel geändert
 Titel geändert
 geändert
 geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 geändert
 geändert
 aufgehoben
@@ -620,6 +694,22 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 geändert
 geändert
 eingefügt
@@ -641,10 +731,36 @@ AGS Fundstelle
 AGS 2011/1-4
 AGS 2011/1-4
 AGS 2011/1-4
+AGS 2011/1-4
+AGS 2011/1-4
+AGS 2011/1-4
+AGS 2011/1-4
+AGS 2011/1-4
+AGS 2011/1-4
 AGS 2011/3-22
 AGS 2011/3-22
 AGS 2011/3-22
 AGS 2011/3-22
+AGS 2012/3-10
+AGS 2012/3-10
+AGS 2012/3-10
+AGS 2012/3-10
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
 AGS 2012/7-15
 AGS 2012/7-15
 AGS 2012/7-15
@@ -696,6 +812,17 @@ Titel 2.
 § 8 Abs. 3
 § 9 Abs. 1
 § 9 Abs. 2
+Titel 3.2.
+Titel 3.3.
+§ 13 Abs. 1, lit. a)
+§ 13 Abs. 2, lit. a)
+§ 13 Abs. 3
+§ 16 Abs. 1, lit. a)
+§ 17 Abs. 3
+§ 18 Abs. 3
+§ 19 Abs. 1, lit. a)
+§ 20 Abs. 3
+§ 21 Abs. 3
 § 22
 § 23 Abs. 2
 § 24 Abs. 1bis
@@ -713,6 +840,21 @@ Titel 2.
 § 29 Abs. 1
 § 29 Abs. 2
 § 29 Abs. 3
+§ 29a
+Anhang 2
+Anhang 2
+Anhang 3
+Anhang 3
+Anhang 3
+Anhang 3
+Anhang 4
+Anhang 4
+Anhang 4
+Anhang 4
+Anhang 5
+Anhang 5
+Anhang 5
+Anhang 5
 
 Beschluss
 27.06.2012
@@ -733,6 +875,17 @@ Beschluss
 27.06.2012
 27.06.2012
 27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
 21.08.2013
 21.08.2013
 22.12.2010
@@ -750,6 +903,21 @@ Beschluss
 21.08.2013
 27.04.2011
 21.08.2013
+27.06.2012
+25.04.2012
+27.06.2012
+22.12.2010
+22.12.2010
+25.04.2012
+27.06.2012
+22.12.2010
+22.12.2010
+25.04.2012
+27.06.2012
+22.12.2010
+22.12.2010
+25.04.2012
+27.06.2012
 
 Inkrafttreten
 01.08.2013
@@ -770,6 +938,17 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
 01.01.2014
 01.01.2014
 01.03.2011
@@ -787,6 +966,21 @@ Inkrafttreten
 01.01.2014
 01.08.2011
 01.01.2014
+01.08.2014
+01.08.2012
+01.08.2014
+01.03.2011
+01.08.2011
+01.08.2012
+01.08.2014
+01.03.2011
+01.08.2011
+01.08.2012
+01.08.2014
+01.08.2011
+01.03.2011
+01.08.2012
+01.08.2014
 
 Änderung
 geändert
@@ -807,6 +1001,17 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -824,6 +1029,21 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2012/7-15
@@ -844,6 +1064,17 @@ AGS 2012/7-15
 AGS 2012/7-15
 AGS 2012/7-15
 AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
 AGS 2013/7-8
 AGS 2013/7-8
 AGS 2011/1-4
@@ -861,8 +1092,27 @@ AGS 2011/3-22
 AGS 2013/7-8
 AGS 2011/3-22
 AGS 2013/7-8
+AGS 2012/7-15
+AGS 2012/3-10
+AGS 2012/7-15
+AGS 2011/1-4
+AGS 2011/1-4
+AGS 2012/3-10
+AGS 2012/7-15
+AGS 2011/1-4
+AGS 2011/1-4
+AGS 2012/3-10
+AGS 2012/7-15
+AGS 2011/1-4
+AGS 2011/1-4
+AGS 2012/3-10
+AGS 2012/7-15
 
 13
+
+421.352
+
+14
 
 Anhang 1
 
@@ -885,8 +1135,7 @@ Anhang 1
 
 421.352
 
-Anhang 2 1 (Stand 1. August 2012)
-
+Anhang 2 1 (Stand 1. August 2014) 2
 Primarschule
 Kernfächer
 
@@ -898,39 +1147,43 @@ Klasse
 
 Deutsch
 
-1.–5.
+1.–6.
 
 Bildnerisches Gestalten
 
-1.–5.
+1.–6.
 
 Mathematik
 
-1.–5.
+1.–6.
 
 Werken
 
-1.–5.
+1.–6.
 
 Realien
 
-1.–5.
+1.–6.
 
 Textiles Werken
 
-3.–5.
+2.–6.
 
 Musik
 
-1.–5.
+1.–6.
 
 Bewegung und Sport
 
-1.–5.
+1.–6.
 
 Englisch
 
-3.–5.
+3.–6.
+
+Französisch
+
+6.
 
 Das Fach Ethik und Religionen ist nicht
 promotionswirksam.
@@ -939,99 +1192,75 @@ Bildung, Kultur und Sport fest, ob und wie
 dieses Fach im Zeugnis zu verzeichnen ist.
 
 1
+2
 
 Anhang 2 zur Verordnung über die Laufbahnentscheide an der Volksschule (Promotionsverordnung) vom 19. August 2009 (SAR 421.352)
+AGS 2012/7-15
 
 1
 
 421.352
 
-Anhang 3 1 (Stand 1. August 2012)
-
+Anhang 3 1 (Stand 1. August 2014) 2
 Realschule
 Kernfächer
-
-Klasse
-
-Erweiterungsfächer
-
-Klasse
-
 Deutsch
 
-1.–4.
-
-Geometrisch-technisches
-Zeichnen
-
-1.–4.
+Klasse
+1.–3.
 
 Mathematik
-
-1.–4.
-
-Bildnerisches Gestalten
-
-1.–4.
-
 Realien
-
-1.–4.
-
-Musik
-
-1.–4.
-
 Französisch oder Englisch
+eine Fremdsprache nach Wahl *
 
+1.–3.
+1.–3.
 1.
+2.–3.
 
-Textiles Werken
-
-1.
-
-2.–4.
-
-Werken
-
-1.
-
+Erweiterungsfächer
+Geometrisch-technisches
+Zeichnen
+Bildnerisches Gestalten
+Musik
 Bewegung und Sport
-
-1.–4.
-
 Hauswirtschaft
 
-3.
-
-eine Fremdsprache
-
-*
+Klasse
+1.–3.
+1.–3.
+1.–3.
+1.–3.
+2.
 
 Alle belegten Wahl- und
 Wahlpflichtfächer:
+
+*
+
+1
+2
+
 - weitere Fremdsprachen
 (Französisch, Englisch)
 
-1.–4.
+1.–3.
 
 - weitere Fremdsprachen
 (Italienisch)
 
-3./4.
+2./3.
 
 - Hauswirtschaft
 
-4.
+3.
 
 - Textiles Werken
 
-2.–4.
+1.–3.
 
 - Werken
-
-2.–4.
-
 Chor/Ensemble, Instrumentalunterricht, Realienpraktikum und
 das Fach Ethik und Religionen
 sind nicht promotionswirksam.
@@ -1039,20 +1268,19 @@ Gestützt auf § 4 legt das
 Departement Bildung, Kultur
 und Sport fest, ob und wie diese
 Fächer im Zeugnis zu verzeichnen sind.
-*
 
-1
+1.–3.
 
-Das Belegen des Kernfachs "Fremdsprache" ist freiwillig.
+Das Belegen des Kernfachs «Fremdsprache» ist freiwillig.
 
 Anhang 3 zur Verordnung über die Laufbahnentscheide an der Volksschule (Promotionsverordnung) vom 19. August 2009 (SAR 421.352)
+AGS 2012/7-15
 
 1
 
 421.352
 
-Anhang 4 1 (Stand 1. August 2012)
-
+Anhang 4 1 (Stand 1. August 2014) 2
 Sekundarschule
 Kernfächer
 
@@ -1064,86 +1292,81 @@ Klasse
 
 Deutsch
 
-1.–4.
+1.–3.
 
 Bildnerisches Gestalten
 
-1.–4.
+1.–3.
 
 Mathematik
 
-1.–4.
+1.–3.
 
 Musik
 
-1.–4.
+1.–3.
 
 Geschichte/Geografie
 
-1.–4.
-
-Textiles Werken
-
-1.
-
-Französisch
-
-1./2.
-
-Werken
-
-1.
-
-Englisch
-
-1./2.
+1.–3.
 
 Bewegung und Sport
 
-1.–4.
+1.–3.
 
-Französisch und/oder Englisch
+Französisch
 
-3./4.
+1.
 
 Hauswirtschaft
 
-3.
+2.
 
-Biologie/Physik/Chemie
+Englisch
 
-1.–4.
+1.
 
 Alle belegten Wahl- und
 Wahlpflichtfächer:
-- Italienisch
 
-3./4.
+Französisch und/oder Englisch
+
+2./3.
+
+-
+
+Italienisch
+
+2./3.
+
+Biologie/Physik/Chemie
+
+1.–3.
 
 -
 
 Geometrisch-technisches
 Zeichnen
 
-3./4.
+2./3.
 
 -
 
 Hauswirtschaft
 
-4.
+3.
 
 -
 
 Textiles Werken
 
-2.–4.
+1.–3.
 
 -
 
 Werken
 
-2.–4.
+1.–3.
 
 Chor/Ensemble, Instrumentalunterricht, Realienpraktikum und
 das Fach Ethik und Religionen
@@ -1154,15 +1377,16 @@ und Sport fest, ob und wie diese
 Fächer im Zeugnis zu verzeichnen sind.
 
 1
+2
 
 Anhang 4 zur Verordnung über die Laufbahnentscheide an der Volksschule (Promotionsverordnung) vom 19. August 2009 (SAR 421.352)
+AGS 2012/7-15
 
 1
 
 421.352
 
-Anhang 5 1 (Stand 1. August 2012)
-
+Anhang 5 1 (Stand 1. August 2014) 2
 Bezirksschule
 Kernfächer
 
@@ -1174,89 +1398,82 @@ Klasse
 
 Deutsch
 
-1.–4.
+1.–3.
 
 Bildnerisches Gestalten
 
-1.–4.
+1.–3.
 
 Mathematik
-
-1.–4.
-
-Werken
-
-1.
-
-Geschichte
-
-1.–4.
-
-Textiles Werken
-
-1.
-
-Geografie
 
 1.–3.
 
 Hauswirtschaft
 
-2.
+1.
 
-Biologie
+Geschichte
 
-1./2./4.
+1.–3.
 
 Musik
 
-1.–4.
-1.–4.
+1.–3.
 
-Französisch
+Geografie
 
-1.–4.
+1.–2.
 
 Bewegung und Sport
 
-Englisch
+1.–3.
 
-1.–4.
+Biologie
+
+1./3.
 
 Alle belegten Wahlfächer:
 
-Physik
+Französisch
 
-3.
+1.–3.
 
 - Italienisch
 
-3./4.
+2./3.
 
-Chemie
+Englisch
 
-4.
+1.–3.
 
 - Geometrisch-technisches
 Zeichnen
 
-3.
+2.
 
-Latein*
+Physik
 
-2.–4.
+2.
 
 - Hauswirtschaft
+
+2.
+
+Chemie
 
 3.
 
 - Textiles Werken
 
-2.–4.
+1.–3.
+
+Latein*
+
+1.–3.
 
 - Werken
 
-2.–4.
+1.–3.
 
 Chor/Ensemble, Instrumentalunterricht, Freies Gestalten,
 Realienpraktikum und das Fach
@@ -1270,9 +1487,11 @@ verzeichnen sind.
 *
 
 1
+2
 
-Das Belegen des Kernfachs "Latein" ist freiwillig.
+Das Belegen des Kernfachs «Latein» ist freiwillig.
 
 Anhang 5 zur Verordnung über die Laufbahnentscheide an der Volksschule (Promotionsverordnung) vom 19. August 2009 (SAR 421.352)
+AGS 2012/7-15
 
 1
