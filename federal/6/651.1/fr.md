@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/31"
 title: "Loi fédérale du 28 septembre 2012 sur l'assistance administrative internationale en matière fiscale (Loi sur l'assistance administrative fiscale, LAAF)"
 short: "LAAF"
 lang: "fr"
-version: "2014-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20140114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-31-20140114-fr-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20140801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-31-20140801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Loi fédérale
 sur l’assistance administrative internationale
 en matière fiscale
 
-672.5
+651.1
 
 (Loi sur l’assistance administrative fiscale, LAAF)
-du 28 septembre 2012 (Etat le 14 janvier 2014)
+du 28 septembre 2012 (Etat le 1er août 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 173, al. 2, de la Constitution1,
@@ -40,10 +40,7 @@ a.
 
 conventions contre les doubles impositions;
 
-b.3
-
-autres conventions internationales qui prévoient un échange de renseignements en matière fiscale.
-
+b.3 autres conventions internationales qui prévoient un échange de renseignements en matière fiscale.
 2 Les dispositions dérogatoires de la convention applicable dans les cas d’espèces
 
 sont réservées.
@@ -64,7 +61,7 @@ personne concernée: la personne au sujet de laquelle sont demandés les renseig
 
 b.
 
-détenteur des renseignements: la personne qui détient en Suisse les renseignements demandés.
+détenteur des renseignements: la personne qui détient en Suisse les renseignements demandés;
 
 RO 2013 231
 1
@@ -76,10 +73,12 @@ Erratum de la CdR de l’Ass. féd. du 13 nov. 2013, publié le 14 janv. 2014 (R
 
 1
 
-672.5
+651.1
 
 Double imposition
 
+c.4 demande groupée: une demande d’assistance administrative qui exige des
+renseignements sur plusieurs personnes ayant eu un modèle de comportement identique et étant identifiables à l’aide de données précises.
 Art. 4
 
 Principes
@@ -97,7 +96,7 @@ Droit de procédure applicable
 1 Pour
 
 autant que la présente loi n’en dispose autrement, la loi fédérale du
-20 décembre 1968 sur la procédure administrative (PA)4 est applicable.
+20 décembre 1968 sur la procédure administrative (PA)5 est applicable.
 
 2 L’art. 22a, al. 1, PA sur les féries n’est pas applicable.
 
@@ -119,6 +118,7 @@ demande et qu’aucune réglementation ne peut être déduite de la convention, 
 demande devra comprendre les informations suivantes:
 
 4
+5
 
 2
 
@@ -149,23 +149,26 @@ où ils sont connus;
 f.
 
 la déclaration selon laquelle la demande est conforme aux dispositions législatives et réglementaires ainsi qu’aux pratiques administratives de l’Etat
+Introduite par le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2309; FF 2013 7501).
+RS 172.021
+
+L sur l’assistance administrative fiscale
+
+651.1
+
 requérant, de sorte que, si les renseignements demandés relevaient de la
 compétence de l’Etat requérant, l’autorité requérante pourrait les obtenir en
 vertu de son droit ou dans le cadre normal de ses pratiques administratives;
-
-RS 172.021
-
-Loi sur l’assistance administrative fiscale
-
 g.
-
-672.5
 
 la déclaration précisant que l’Etat requérant a utilisé tous les moyens disponibles en vertu de sa procédure fiscale nationale.
 
-3 Lorsque ces conditions ne sont pas remplies, l’AFC en informe l’autorité requé-
+2bis Le Conseil fédéral fixe le contenu requis d’une demande groupée.6
+3 Lorsque les conditions visées aux al. 1 et 2 ne sont pas remplies, l’AFC en informe
 
-rante par écrit et lui donne la possibilité de compléter sa demande par écrit.
+l’autorité requérante par écrit et lui donne la possibilité de compléter sa demande par
+écrit.7
 Art. 7
 
 Non-entrée en matière
@@ -210,9 +213,24 @@ aux art. 9 à 12, dont elle peut admettre qu’elles détiennent ces renseigneme
 
 d’assister aux actes de procédure exécutés en Suisse.
 5 Les frais engendrés par la recherche de renseignements ne sont pas remboursés.
+
+6
+7
+
+Introduit par le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2309; FF 2013 7501).
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août
+2014 (RO 2014 2309; FF 2013 7501).
+
+3
+
+651.1
+
+Double imposition
+
 6 Les avocats qui sont autorisés à pratiquer la représentation en justice aux termes de
 
-la loi du 23 juin 2000 sur les avocats (LLCA)5 peuvent refuser de remettre des
+la loi du 23 juin 2000 sur les avocats (LLCA)8 peuvent refuser de remettre des
 documents et des informations qui sont couverts par le secret professionnel.
 Art. 9
 
@@ -222,16 +240,6 @@ Obtention de renseignements auprès de la personne concernée
 
 limitée ou illimitée qu’elle lui remette les renseignements vraisemblablement pertinents pour pouvoir répondre à la demande d’assistance administrative. Elle lui fixe
 un délai pour ce faire.
-5
-
-RS 935.61
-
-3
-
-672.5
-
-Double imposition
-
 2 Elle informe la personne concernée du contenu de la demande dans la mesure où
 
 cela est nécessaire à l’obtention de renseignements.
@@ -275,6 +283,16 @@ remettent les renseignements vraisemblablement pertinents pour pouvoir répondre
 la demande d’assistance administrative. Elle peut, si nécessaire, demander la remise
 de l’intégralité du dossier fiscal.
 
+8
+
+4
+
+RS 935.61
+
+L sur l’assistance administrative fiscale
+
+651.1
+
 2 Elle
 
 communique aux administrations fiscales cantonales l’intégralité de la
@@ -292,14 +310,7 @@ la demande d’assistance administrative.
 2 Elle informe les autorités requises des éléments essentiels de la demande et leur
 
 fixe un délai pour la remise des renseignements.
-
-4
-
-Loi sur l’assistance administrative fiscale
-
 Art. 13
-
-672.5
 
 Mesures de contrainte
 
@@ -347,33 +358,32 @@ assistent l’AFC dans l’exécution des mesures de contrainte.
 des mesures de contrainte.
 7 Au surplus, les art. 42 et 45 à 50, al. 1 et 2, de la loi fédérale du 22 mars 1974 sur
 
-le droit pénal administratif6 sont applicables.
-Art. 14
+le droit pénal administratif9 sont applicables.
 
-Information des personnes habilitées à recourir
-
-1 L’AFC informe la personne concernée de la demande d’assistance administrative,
-
-dans la mesure où l’autorité étrangère n’a pas émis de motifs vraisemblables de
-garder le secret sur la procédure.
-2 A la même condition, elle informe de la procédure d’assistance administrative les
-
-autres personnes dont elle peut supposer, sur la base du dossier, qu’elles sont habilitées à recourir en vertu de l’art. 19, al. 2.
-3 Lorsqu’une personne visée à l’al. 1 ou 2 (personne habilitée à recourir) est domici-
-
-liée à l’étranger, l’AFC invite le détenteur des renseignements à faire désigner par
-cette personne un représentant en Suisse autorisé à recevoir des notifications. Elle lui
-fixe un délai pour ce faire.
-6
+9
 
 RS 313.0
 
 5
 
-672.5
+651.1
 
 Double imposition
 
+Art. 14
+
+Information des personnes habilitées à recourir
+
+1 L’AFC informe la personne concernée des parties essentielles de la demande.10
+2 Elle informe de la procédure d’assistance administrative les autres personnes dont
+
+elle peut supposer, sur la base du dossier, qu’elles sont habilitées à recourir en vertu
+de l’art. 19, al. 2.11
+3 Lorsqu’une personne visée à l’al. 1 ou 2 (personne habilitée à recourir) est domici-
+
+liée à l’étranger, l’AFC invite le détenteur des renseignements à faire désigner par
+cette personne un représentant en Suisse autorisé à recevoir des notifications. Elle lui
+fixe un délai pour ce faire.
 4 Elle
 
 peut informer directement la personne habilitée à recourir domiciliée à
@@ -385,6 +395,70 @@ cas particulier.
 de la procédure d’assistance administrative par l’intermédiaire de l’autorité requérante ou par publication dans la Feuille fédérale. Elle invite la personne habilitée à
 recourir à désigner en Suisse un représentant autorisé à recevoir des notifications.
 Elle lui fixe un délai pour ce faire.
+Art. 14a12
+
+Information en cas de demandes groupées
+
+1 A la demande de l’AFC, le détenteur des renseignements doit identifier les per-
+
+sonnes concernées par une demande de renseignements.
+2 L’AFC informe de la demande les personnes habilitées à recourir qui sont domi-
+
+ciliées en Suisse ou y ont leur siège.
+3 Elle invite le détenteur des renseignements à informer de la demande les personnes
+
+habilitées à recourir qui sont domiciliées à l’étranger ou y ont leur siège et à les prier
+de désigner un représentant en Suisse autorisé à recevoir des notifications.
+4 Elle informe en outre par publication anonyme dans la Feuille fédérale les per-
+
+sonnes concernées par la demande groupée:
+
+10
+11
+12
+
+6
+
+a.
+
+de la réception et du contenu de la demande;
+
+b.
+
+de leur devoir d’indiquer à l’AFC leur adresse en Suisse si elles y sont
+domiciliées ou de désigner à l’AFC un représentant en Suisse autorisé à
+recevoir des notifications si elles sont domiciliées à l’étranger ou y ont leur
+siège;
+
+c.
+
+de la procédure simplifiée fixée à l’art. 16;
+
+d.
+
+qu’une décision finale est établie pour chaque personne habilitée à recourir,
+dans la mesure où la personne n’a pas consenti à la procédure simplifiée.
+
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2014, en vigueur depuis le
+1er août 2014 (RO 2014 2309; FF 2013 7501).
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2014, en vigueur depuis le
+1er août 2014 (RO 2014 2309; FF 2013 7501).
+Introduit par le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2309; FF 2013 7501).
+
+L sur l’assistance administrative fiscale
+
+651.1
+
+5 Le délai accordé pour indiquer une adresse en Suisse ou pour désigner le représen-
+
+tant autorisé à recevoir des notifications est de 20 jours; il court à compter du jour
+qui suit la publication dans la Feuille fédérale.
+6 Si l’AFC ne peut pas remettre une décision finale aux personnes habilitées à recou-
+
+rir, elle la leur notifie en la publiant dans la Feuille fédérale sans indiquer de nom.
+Le délai de recours court à compter du jour qui suit la notification dans la Feuille
+fédérale.
 Art. 15
 
 Droit de participation et consultation des pièces
@@ -394,9 +468,8 @@ Droit de participation et consultation des pièces
 les pièces.
 2 Dans la mesure où l’autorité étrangère émet des motifs vraisemblables de garder le
 
-secret sur la procédure ou sur certaines pièces du dossier, l’AFC peut, à sa demande,
-refuser à une personne habilitée à recourir la consultation des pièces en application
-de l’art. 27 PA7 ainsi que le droit d’être entendu en application de l’art. 30, al. 2, PA.
+secret sur certaines pièces du dossier, l’AFC peut refuser à une personne habilitée à
+recourir la consultation des pièces concernées, en application de l’art. 27 PA13.14
 
 Section 4
 
@@ -431,20 +504,22 @@ pertinents. Elle les extrait ou les rend anonymes.
 l’étranger par l’intermédiaire du représentant autorisé à recevoir des notifications.
 Lorsqu’aucun représentant n’a été désigné, elle notifie la décision par publication
 dans la Feuille fédérale.
-
-7
-
-6
-
-RS 172.021
-
-Loi sur l’assistance administrative fiscale
-
-672.5
-
 4 Elle informe simultanément les administrations fiscales cantonales concernées de
 
 la décision finale et de son contenu.
+13
+14
+
+RS 172.021
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août
+2014 (RO 2014 2309; FF 2013 7501).
+
+7
+
+651.1
+
+Double imposition
+
 Art. 18
 
 Frais
@@ -477,7 +552,7 @@ mesures de contrainte, est immédiatement exécutoire et ne peut faire l’objet
 recours qu’avec la décision finale.
 2 Ont qualité pour recourir la personne concernée ainsi que les autres personnes qui
 
-remplissent les conditions prévues à l’art. 48 PA8.
+remplissent les conditions prévues à l’art. 48 PA15.
 3 Le recours a un effet suspensif. L’art. 55, al. 2 à 4, PA est applicable.
 4 En principe, il n’y a qu’un seul échange d’écritures.
 5 Au surplus, les dispositions de la procédure fédérale sont applicables.
@@ -500,16 +575,7 @@ donne son consentement après examen. Lorsque les renseignements obtenus sont
 destinés à être transmis à des autorités pénales, l’AFC les donne en accord avec
 l’Office fédéral de la justice.
 
-8
-
-RS 172.021
-
-7
-
-672.5
 Art. 21
-
-Double imposition
 
 Utilisation des renseignements pour la mise en œuvre
 du droit fiscal suisse
@@ -517,6 +583,16 @@ du droit fiscal suisse
 1 Seuls les renseignements transmis à l’autorité requérante peuvent être utilisés pour
 
 mettre en œuvre le droit fiscal suisse.
+15
+
+8
+
+RS 172.021
+
+L sur l’assistance administrative fiscale
+
+651.1
+
 2 Les renseignements bancaires ne peuvent être utilisés que s’ils eussent pu être
 
 obtenus sur la base de la législation suisse.
@@ -525,6 +601,29 @@ obtenus sur la base de la législation suisse.
 elles ne peuvent être utilisées dans une procédure pénale dirigée contre cette même
 personne que si elle y consent ou s’il eût été également possible de les obtenir sans
 sa collaboration.
+
+Section 4a16
+Procédure avec information ultérieure des personnes habilitées
+à recourir
+Art. 21a
+1 Exceptionnellement, l’AFC n’informe d’une demande les personnes habilitées à
+
+recourir par une décision qu’après la transmission des renseignements, lorsque
+l’autorité requérante établit de manière vraisemblable que l’information préalable
+des personnes habilitées à recourir compromettrait le but de l’assistance administrative et l’aboutissement de son enquête.
+2 Si la décision fait l’objet d’un recours, seule la constatation de la non-conformité
+
+au droit peut être invoquée.
+3 L’AFC informe du report de l’information les détenteurs des renseignements et les
+
+autorités qui ont été mis au courant de la demande. Les détenteurs des renseignements et les autorités ne peuvent pas informer les personnes habilitées à recourir de
+la demande tant que celles-ci n’ont pas reçu l’information reportée.
+4 Si une personne enfreint volontairement ou par négligence l’interdiction d’infor-
+
+mer, elle est punie d’une amende de 10 000 francs au plus.
+5 L’AFC est l’autorité de poursuite et de jugement. L’art. 7, al. 1, de la loi fédérale
+
+du 22 mars 1974 sur le droit pénal administratif17 est applicable.
 
 Section 5
 
@@ -539,6 +638,19 @@ tive internationale à l’AFC.
 régissant l’assistance administrative de la convention applicable sont remplies.
 Lorsque ces conditions ne sont pas remplies, elle en informe l’autorité requérante
 par écrit et lui donne la possibilité de compléter sa demande par écrit.
+16
+17
+
+Introduite par le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2309; FF 2013 7501).
+RS 313.0
+
+9
+
+651.1
+
+Double imposition
+
 3 L’AFC transmet la demande à l’autorité étrangère compétente et suit la procédure
 
 d’assistance administrative jusqu’à sa clôture.
@@ -562,21 +674,25 @@ Art. 23
 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
-
-8
-
-Loi sur l’assistance administrative fiscale
-
 Art. 24
-
-672.5
 
 Disposition transitoire
 
 Les dispositions d’exécution fondées sur l’arrêté fédéral du 22 juin 1951 concernant
 l’exécution des conventions internationales conclues par la Confédération en vue
-d’éviter les doubles impositions9 demeurent applicables aux demandes d’assistance
+d’éviter les doubles impositions18 demeurent applicables aux demandes d’assistance
 administrative déposées avant l’entrée en vigueur de la présente loi.
+Art. 24a19
+
+Dispositions transitoires relatives à la modification du 21 mars 2014
+
+1 Les art. 6, al. 2bis, et 14a s’appliquent aux demandes groupées déposées depuis le
+
+1er février 2013.
+2 Les art. 14, al. 1 et 2, 15, al. 2, et 21a dans leur version de la modification du
+
+21 mars 2014 de la présente loi s’appliquent également aux demandes d’assistance
+administrative déjà déposées au moment de l’entrée en vigueur de cette modification.
 Art. 25
 
 Entrée en vigueur
@@ -584,28 +700,35 @@ Entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er février 201310
+Date de l’entrée en vigueur: 1er février 201320
+18
+19
+20
 
-9
 10
 
 RS 672.2
+Introduit par le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2309; FF 2013 7501).
 ACF du 16 janv. 2013
 
-9
+L sur l’assistance administrative fiscale
 
-672.5
-
-Double imposition
-
+651.1
 Annexe
 (art. 23)
 
 Modification du droit en vigueur
-…11
+…21
+
+21
+
+Les mod. peuvent être consultées au RO 2013 231.
 
 11
 
-10
+651.1
 
-Les mod. peuvent être consultées au RO 2013 231.
+12
+
+Double imposition
