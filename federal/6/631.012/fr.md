@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140701-fr-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er juillet 2014)
+du 4 avril 2007 (Etat le 1er août 2014)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -64,6 +64,10 @@ c.
 engagement d’emploi: engagement de validité générale à n’utiliser une marchandise que pour un emploi déterminé, sans restriction quant à la quantité
 ou à la provenance de la marchandise ni quant à la durée;
 
+d.
+
+bénéficiaire: personne:
+
 RO 2007 1633
 1
 RS 631.0
@@ -75,14 +79,14 @@ RS 632.10
 1
 
 631.012
-d.
+1.
+2.
 
 Régime général douanier
 
-bénéficiaire: personne:
-1. qui a déposé, pour des marchandises bénéficiant d’allégements douaniers, un engagement d’emploi accepté par la Direction générale des
+qui a déposé, pour des marchandises bénéficiant d’allégements douaniers, un engagement d’emploi accepté par la Direction générale des
 douanes (DGD), ou
-2. qui prend en charge sur le territoire douanier, en l’état, une marchandise
+qui prend en charge sur le territoire douanier, en l’état, une marchandise
 bénéficiant d’un allégement douanier et assortie d’une réserve d’emploi.
 
 Chapitre 2
@@ -138,6 +142,10 @@ d.
 les quantités importées, en kg de masse nette, pour les deux dernières années
 ainsi que les quantités dont l’importation est prévue pour l’année en cours;
 
+e.
+
+les possibilités d’acquisition dans des pays avec lesquels la Suisse a conclu
+des accords de libre-échange;
 Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
 agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 RS 916.01
@@ -145,11 +153,6 @@ RS 916.01
 O sur les allégements douaniers
 
 631.012
-
-e.
-
-les possibilités d’acquisition dans des pays avec lesquels la Suisse a conclu
-des accords de libre-échange;
 
 f.
 
@@ -216,13 +219,7 @@ utilisé les marchandises conformément à l’engagement d’emploi.
 2 S’il utilise les marchandises dans sa propre entreprise, il doit tenir des contrôles de
 
 fabrication ou apporter la preuve d’une autre manière appropriée.
-
-3
-
-631.012
 Art. 8
-
-Régime général douanier
 
 Remise en l’état de marchandises bénéficiant
 d’allégements douaniers
@@ -231,6 +228,12 @@ d’allégements douaniers
 
 sur le territoire douanier, les documents de vente et de livraison doivent être munis
 de la réserve d’emploi figurant dans l’annexe 2.
+3
+
+631.012
+
+Régime général douanier
+
 2 Quiconque utilise des marchandises bénéficiant d’allégements douaniers qui lui ont
 
 été remises en l’état d’une façon qui n’est pas conforme à l’engagement d’emploi
@@ -279,12 +282,6 @@ Refus ou demande de restitution du remboursement
 Si les conditions du remboursement ne sont pas remplies ou ne le sont que partiellement, la DGD refuse ou réduit le remboursement ou réclame la restitution du
 montant versé à tort.
 
-4
-
-O sur les allégements douaniers
-
-631.012
-
 Section 2
 Remboursements pour les fourrages pour animaux de jardins
 zoologiques, de laboratoire et autres
@@ -293,6 +290,12 @@ Art. 13
 Marchandises exonérées des droits de douane
 
 1 Sont exonérées des droits de douane les marchandises visées dans:
+
+4
+
+O sur les allégements douaniers
+
+631.012
 
 a.6 l’annexe 2 de l’ordonnance du 26 octobre 2011 sur les importations agricoles7, si elles ont été taxées d’après les taux de droits de douane des lignes tarifaires assorties de la mention «pour l’alimentation des animaux»;
 b.8 l’annexe 2, ch. 1, de l’ordonnance du DEFR9 du 7 décembre 1998 sur les
@@ -333,6 +336,10 @@ Demande de remboursement
 1 La demande de remboursement doit porter sur un mois civil ou un trimestre civil, à
 
 moins que la DGD n’ait autorisé une période de décompte différente.
+2 Elle doit être présentée à la DGD au cours du mois civil ou du trimestre civil
+
+suivant la période de décompte visée à l’al. 1, par écrit et accompagnée des documents suivants:
+a.
 
 6
 7
@@ -340,6 +347,10 @@ moins que la DGD n’ait autorisé une période de décompte différente.
 9
 10
 
+les décisions de taxation originales pour les diverses matières premières et
+une copie de ces décisions ou, si l’achat a eu lieu auprès d’un importateur, la
+facture de vente complétée par les indications concernant la taxation (numéro de la décision de taxation, date, bureau de douane et taux des droits de
+douane);
 Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
 agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 RS 916.01
@@ -354,16 +365,6 @@ RS 916.112.231
 631.012
 
 Régime général douanier
-
-2 Elle doit être présentée à la DGD au cours du mois civil ou du trimestre civil
-
-suivant la période de décompte visée à l’al. 1, par écrit et accompagnée des documents suivants:
-a.
-
-les décisions de taxation originales pour les diverses matières premières et
-une copie de ces décisions ou, si l’achat a eu lieu auprès d’un importateur, la
-facture de vente complétée par les indications concernant la taxation (numéro de la décision de taxation, date, bureau de douane et taux des droits de
-douane);
 
 b.
 
@@ -418,8 +419,6 @@ Preuve de l’emploi
 remboursement ont été utilisées ou vendues conformément à l’art. 13, al. 2.
 2 Sont réputés preuve de l’emploi:
 
-6
-
 a.
 
 les contrôles des stocks, les contrôles de fabrication et les statistiques des
@@ -435,15 +434,23 @@ c.
 
 les documents de vente et de livraison.
 
-O sur les allégements douaniers
-
-631.012
-
 3 Les documents de vente et de livraison des marchandises remises pour lesquelles
 
 un remboursement a été accordé ou sera accordé doivent être munis de la réserve
 d’emploi figurant dans l’annexe 2.11
+
+11
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du DFF du 17 juil. 2009, en vigueur depuis le
+1er juil. 2009 (RO 2009 3731).
+
+O sur les allégements douaniers
+
 Art. 18
+
+631.012
 
 Contrôle de fabrication et statistique des ventes
 
@@ -507,17 +514,7 @@ Demande de remboursement
 chandise ne fasse l’objet d’un emploi différent et dans un délai de trois ans à compter de l’établissement de la décision de taxation.
 2 Le requérant doit prouver le droit au remboursement au sens de l’art. 19.
 
-11
-
-Nouvelle teneur selon le ch. I de l’O du DFF du 17 juil. 2009, en vigueur depuis le
-1er juil. 2009 (RO 2009 3731).
-
-7
-
-631.012
 Art. 21
-
-Régime général douanier
 
 Contrôle
 
@@ -530,6 +527,13 @@ Assentiment préalable pour un autre emploi
 1 La marchandise ne peut être utilisée différemment ou remise en vue d’un autre
 
 emploi qu’avec l’assentiment de la DGD.
+
+7
+
+631.012
+
+Régime général douanier
+
 2 Si une marchandise est utilisée différemment ou remise en vue d’un autre emploi
 
 sans l’assentiment de la DGD, le droit à un remboursement est périmé.
@@ -578,10 +582,6 @@ raison sociale dans le Registre suisse du commerce, notamment ceux portant sur l
 désignation de l’entreprise ou sur son siège social, ou une éventuelle liquidation de
 l’entreprise.
 
-8
-
-O sur les allégements douaniers
-
 Section 2
 
 Evénements spéciaux
@@ -590,9 +590,10 @@ Art. 25
 
 Obligation d’annoncer
 
-631.012
-
 Le bénéficiaire est tenu d’annoncer par écrit à la DGD:
+
+8
+
 a.
 
 les marchandises bénéficiant d’allégements douaniers détruites par hasard ou
@@ -602,7 +603,11 @@ b.
 
 les manquants;
 
+O sur les allégements douaniers
+
 c.
+
+631.012
 
 toute irrégularité en rapport avec les marchandises bénéficiant d’allégements
 douaniers.
@@ -649,12 +654,6 @@ b.
 pour les autres marchandises: jusqu’à la fin février de l’année suivant
 l’année de transformation.
 
-9
-
-631.012
-
-Régime général douanier
-
 Chapitre 5
 
 Dispositions finales
@@ -665,31 +664,35 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 1.
-
-l’ordonnance du 20 septembre 1999 sur les allégements douaniers12;
-
-2.
-
-l’ordonnance du 20 mai 1996 concernant le remboursement de droits de
-douane sur les fourrages pour animaux de jardins zoologiques, de laboratoire
-et autres13.
-
-Art. 29
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er mai 2007.
-
 12
 
-13
-
-10
+l’ordonnance du 20 septembre 1999 sur les allégements douaniers12;
 
 [RO 1999 2474, 2001 129 1070, 2004 81 453 1841 2351 2965 3381 4127 4349 4563
 4969, 2005 501 727 1247 1827 2125 2509 4237 4567 4729 4955 5731 5733, 2006 75 217
 1073 1257 1431 2405 2407 2859 3245 3923 4129 4543 5349 5705, 2007 223 279 485
 731 1301]
+
+9
+
+631.012
+2.
+
+Art. 29
+
+Régime général douanier
+
+l’ordonnance du 20 mai 1996 concernant le remboursement de droits de
+douane sur les fourrages pour animaux de jardins zoologiques, de laboratoire
+et autres13.
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er mai 2007.
+
+13
+
+10
+
 [RO 1996 2122, 1997 1476, 1999 1068]
 
 631.012
@@ -774,8 +777,8 @@ du 26 sept. 2012 (RO 2012 5419), du 28 nov. 2012 (RO 2012 6799), du DFF du
 (RO 2013 3169), de la DGD du 27 sept. 2013 (RO 2013 3259), du 28 oct. 2013
 (RO 2013 3547), du 21 nov. 2013 (RO 2013 4127), du 24 déc. 2013 (RO 2014 65), du
 28 janv. 2014 (RO 2014 367), du 26 fév. 2014 (RO 2014 563), du 23 avril 2014
-(RO 2014 985), du 23 mai 2014 (RO 2014 1331) et du 23 juin 2014, en vigueur depuis le
-1er juil. 2014 (RO 2014 2071).
+(RO 2014 985), du 23 mai 2014 (RO 2014 1331), du 23 juin 2014 (RO 2014 2071) et du
+28 juil. 2014, en vigueur depuis le 1er août. 2014 (RO 2014 2397).
 RS 632.10 annexe
 
 11
@@ -1076,8 +1079,8 @@ L’allégement douanier est octroyé si,
 en moyenne, au cours d’un trimestre
 civil, au moins 64 % de produits de la
 mouture sont extraits du blé dur et
-utilisés conformément à l’engagement
-d’emploi.
+utilisés conformément à
+l’engagement d’emploi.
 1001.
 Froment (blé) dur
 19 29
@@ -1088,8 +1091,8 @@ L’allégement douanier est octroyé si,
 en moyenne, au cours d’un trimestre
 civil, au moins 64 % de produits de la
 mouture sont extraits du blé dur et
-utilisés conformément à l’engagement
-d’emploi.
+utilisés conformément à
+l’engagement d’emploi.
 1001.
 Froment (blé) dur
 19 29 Remarque:
@@ -1097,8 +1100,8 @@ L’allégement douanier est octroyé si,
 en moyenne, au cours d’un trimestre
 civil, au moins 64 % de produits de la
 mouture sont extraits du blé dur et
-utilisés conformément à l’engagement
-d’emploi.
+utilisés conformément à
+l’engagement d’emploi.
 1001.
 Froment (blé) dur
 19 39 Remarque:
@@ -1419,13 +1422,13 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-5.50
+6.50
 
-5.50
+6.50
 
-5.50
+7.50
 
-5.50
+6.50
 
 20.—
 20.—
@@ -1469,7 +1472,8 @@ Désignation de la marchandise
 19 99 – – – d’autres céréales
 – agglomérés sous forme de pellets
 20 19 – – de froment (blé)
-20 29 – – de seigle, de méteil ou de triticale
+20 29 – – de seigle, de méteil ou de
+triticale
 20 99 – – d’autres céréales
 
 1104.
@@ -1672,7 +1676,7 @@ humaine sans résidus
 pour l’affouragement
 
 10.—
-11.40
+12.60
 
 10.—
 10.—
@@ -1994,16 +1998,15 @@ une ou plusieurs des
 étapes suivantes du
 raffinage: désacidification, décoloration,
 désodorisation)
-pour raffinage subséquent et puis fabrication
-de graisses et huiles
-alimentaires
+pour raffinage subséquent et puis fabrication de graisses et
+huiles alimentaires
 (Par raffinage subséquent, on entend une ou
 plusieurs des étapes
 suivantes du raffinage:
 désacidification,
 décoloration, désodorisation.)
-pour raffinage subséquent et puis fabrication
-de graisses et huiles
+pour raffinage subséquent et puis fabrication de graisses et
+huiles
 alimentaires
 (Par raffinage subséquent, on entend une ou
 plusieurs des étapes
@@ -2094,17 +2097,15 @@ pour usages techniques
 
 1.—
 
-pour raffinage subséquent et puis fabrication
-de graisses et huiles
-alimentaires
+pour raffinage subséquent et puis fabrication de graisses et
+huiles alimentaires
 (Par raffinage subséquent, on entend une ou
 plusieurs des étapes
 suivantes du raffinage:
 désacidification,
 décoloration, désodorisation.)
-pour raffinage subséquent et puis fabrication
-de graisses et huiles
-alimentaires
+pour raffinage subséquent et puis fabrication de graisses et
+huiles alimentaires
 (Par raffinage subséquent, on entend une ou
 plusieurs des étapes
 suivantes du raffinage:
@@ -2177,13 +2178,8 @@ huiles ou fractions du no 1509
 
 Emploi
 
-Taux du droit
-Fr. par 100 kg
-brut
-
-pour raffinage subséquent et puis fabrication
-de graisses et huiles
-alimentaires
+pour raffinage subséquent et puis fabrication de graisses et
+huiles alimentaires
 (Par raffinage subséquent, on entend une ou
 plusieurs des étapes
 suivantes du raffinage:
@@ -2193,7 +2189,13 @@ pour la fabrication de
 graisses et d’huiles
 alimentaire
 
+Taux du droit
+Fr. par 100 kg
+brut
+
 140.90
+
+144.90
 
 pour la fabrication de
 graisses et d’huiles
@@ -2208,8 +2210,6 @@ pour usages techniques
 pour usages techniques
 
 1.—
-
-144.90
 
 23
 
@@ -2278,17 +2278,16 @@ pour usages techniques
 pour la fabrication de
 produits du numéro de
 tarif 2104.1000
-pour raffinage subséquent et puis fabrication
-de graisses et huiles
+pour raffinage subséquent et puis fabrication de graisses et
+huiles
 alimentaires
 (Par raffinage subséquent, on entend une ou
 plusieurs des étapes
 suivantes du raffinage:
 désacidification,
 décoloration, désodorisation.)
-pour raffinage subséquent et puis fabrication
-de graisses et huiles
-alimentaires
+pour raffinage subséquent et puis fabrication de graisses et
+huiles alimentaires
 (Par raffinage subséquent, on entend une ou
 plusieurs des étapes
 suivantes du raffinage:
@@ -2336,20 +2335,16 @@ Fractions de l’huile de palme
 1511.
 
 1511.
-1511.
 
 90 18
 
 Fractions de l’huile de palme
 
-Huile de palme et ses fractions, même
-90 98 raffinées, mais non chimiquement
-modifiées
+Huile de palme et ses fractions,
+90 98 même raffinées, mais non chimiquement modifiées
 
 90 98
-90 98
 
-Huile de palme, autre que brute
 Huile de palme, autre que brute
 
 Emploi
@@ -2367,17 +2362,16 @@ alimentaire
 pour la fabrication de
 produits du numéro de
 tarif 2104.1000
-pour raffinage subséquent et puis fabrication
-de produits du numéro
-de tarif 2104.1000
+pour raffinage subséquent et puis fabrication de produits du
+numéro de tarif
+2104.1000
 (Par raffinage subséquent, on entend une ou
 plusieurs des étapes
 suivantes du raffinage:
 désacidification,
 décoloration, désodorisation)
-pour raffinage subséquent et puis fabrication
-de graisses et huiles
-alimentaires
+pour raffinage subséquent et puis fabrication de graisses et
+huiles alimentaires
 (Par raffinage subséquent, on entend une ou
 plusieurs des étapes
 suivantes du raffinage:
@@ -2386,14 +2380,6 @@ décoloration, désodorisation.)
 pour la fabrication de
 produits du numéro de
 tarif 2104.1000
-pour raffinage subséquent et puis fabrication
-de produits du numéro
-de tarif 2104.1000
-(Par raffinage subséquent, on entend une ou
-plusieurs des étapes
-suivantes du raffinage:
-désacidification,
-décoloration, désodorisation)
 
 10.––
 ––.10
@@ -2401,17 +2387,60 @@ décoloration, désodorisation)
 140.20
 
 10.––
-––.10
 
 25
 
 631.012
 
-No du tarif
-
 Régime général douanier
 
+No du tarif
+
 Désignation de la marchandise
+
+Emploi
+
+1511.
+
+Huile de palme, autre que brute
+
+pour raffinage subséquent et puis fabrication de produits du
+numéro de tarif
+2104.1000
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+suivantes du raffinage:
+désacidification,
+décoloration, désodorisation)
+pour usages techniques
+
+––.10
+
+pour raffinage subséquent et puis fabrication de graisses et
+huiles alimentaires
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+suivantes du raffinage:
+désacidification,
+décoloration, désodorisation.)
+pour raffinage subséquent et puis fabrication de graisses et
+huiles alimentaires
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+suivantes du raffinage:
+désacidification,
+décoloration, désodorisation.)
+pour raffinage subséquent et puis fabrication de graisses et
+huiles alimentaires
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+suivantes du raffinage:
+désacidification,
+décoloration, désodorisation.)
+
+140.20
+
+90 98
 
 1512.
 
@@ -2450,42 +2479,11 @@ carthame
 
 26
 
-Emploi
-
 Taux du droit
 Fr. par 100 kg
 brut
 
-pour usages techniques
-
 1.—
-
-pour raffinage subséquent et puis fabrication
-de graisses et huiles
-alimentaires
-(Par raffinage subséquent, on entend une ou
-plusieurs des étapes
-suivantes du raffinage:
-désacidification,
-décoloration, désodorisation.)
-pour raffinage subséquent et puis fabrication
-de graisses et huiles
-alimentaires
-(Par raffinage subséquent, on entend une ou
-plusieurs des étapes
-suivantes du raffinage:
-désacidification,
-décoloration, désodorisation.)
-pour raffinage subséquent et puis fabrication
-de graisses et huiles
-alimentaires
-(Par raffinage subséquent, on entend une ou
-plusieurs des étapes
-suivantes du raffinage:
-désacidification,
-décoloration, désodorisation.)
-
-140.20
 
 139.75
 
@@ -2570,9 +2568,8 @@ pour usages techniques
 
 1.—
 
-pour raffinage subséquent et puis fabrication
-de graisses et huiles
-alimentaires
+pour raffinage subséquent et puis fabrication de graisses et
+huiles alimentaires
 (Par raffinage subséquent, on entend une ou
 plusieurs des étapes
 suivantes du raffinage:
@@ -2745,9 +2742,8 @@ pour usages techniques
 
 1.—
 
-pour raffinage subséquent et puis fabrication
-de graisses et huiles
-alimentaires
+pour raffinage subséquent et puis fabrication de graisses et
+huiles alimentaires
 (Par raffinage subséquent, on entend une ou
 plusieurs des étapes
 suivantes du raffinage:
@@ -2790,14 +2786,14 @@ Autres graisses et huiles végétales (y
 20 97
 20 98
 
-Graisses et huiles animales ou végétales et leurs fractions, partiellement ou
-totalement hydrogénées, interestérifiées, réestérifiées ou élaïdinisées,
+Graisses et huiles animales ou végétales et leurs fractions, partiellement
+ou totalement hydrogénées, interestérifiées, réestérifiées ou élaïdinisées,
 même raffinées, mais non autrement
 préparées
 
 1516.
 
-Graisses et huiles animales ou végéta10 91 les et leurs fractions, autres que les
+Graisses et huiles animales ou végé10 91 tales et leurs fractions, autres que les
 20 93 huiles de coco et de palmiste, partiellement ou totalement hydrogénées,
 interestérifiées, réestérifiées ou
 élaïdinisées, même raffinées, mais
@@ -2805,7 +2801,7 @@ non autrement préparées
 
 1516.
 
-Graisses et huiles animales ou végéta10 99 les et leurs fractions, autres que les
+Graisses et huiles animales ou végé10 99 tales et leurs fractions, autres que les
 20 98 huiles de coco et de palmiste, partiellement ou totalement hydrogénées,
 interestérifiées, réestérifiées ou
 élaïdinisées, même raffinées, mais
@@ -2819,9 +2815,8 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-pour raffinage subséquent et puis fabrication
-de graisses et huiles
-alimentaires
+pour raffinage subséquent et puis fabrication de graisses et
+huiles alimentaires
 (Par raffinage subséquent, on entend une ou
 plusieurs des étapes
 suivantes du raffinage:
@@ -2831,17 +2826,15 @@ pour usages techniques
 
 140.20
 
-pour raffinage subséquent et puis fabrication
-de graisses et huiles
-alimentaires
+pour raffinage subséquent et puis fabrication de graisses et
+huiles alimentaires
 (Par raffinage subséquent, on entend une ou
 plusieurs des étapes
 suivantes du raffinage:
 désacidification,
 décoloration, désodorisation.)
-pour raffinage subséquent et puis fabrication
-de graisses et huiles
-alimentaires
+pour raffinage subséquent et puis fabrication de graisses et
+huiles alimentaires
 (Par raffinage subséquent, on entend une ou
 plusieurs des étapes
 suivantes du raffinage:
@@ -2864,7 +2857,7 @@ No du tarif
 
 Désignation de la marchandise
 
-Graisses et huiles animales ou végéta10 91 les et leurs fractions, autres que les
+Graisses et huiles animales ou végé10 91 tales et leurs fractions, autres que les
 20 93 huiles de coco et de palmiste, partiellement ou totalement hydrogénées,
 interestérifiées, réestérifiées ou
 élaïdinisées, mais non autrement
@@ -2879,7 +2872,7 @@ refonte dans des récipients plus petits
 ou dans des formes déterminées pour
 la vente au détail ne suffit pas.
 1516.
-Graisses et huiles animales ou végéta10 99 les et leurs fractions, autres que les
+Graisses et huiles animales ou végé10 99 tales et leurs fractions, autres que les
 20 98 huiles de coco et de palmiste, partiellement ou totalement hydrogénées,
 interestérifiées, réestérifiées ou
 élaïdinisées, mais non autrement
@@ -2974,11 +2967,12 @@ Désignation de la marchandise
 
 1701.
 
-Sucre brut, à l’état solide, non travail12 00 lé, sans addition d’aromatisants ou de
-13 00 colorants
+Sucre brut, à l’état solide, non tra12 00 vaillé, sans addition d’aromatisants
+13 00 ou de colorants
 14 00
 1702.
-Glucose, à l’état solide, chimique30 29 ment pur ou non
+Glucose, à l’état solide,
+30 29 chimiquement pur ou non
 30 38
 1702.
 Sirop de glucose
@@ -3007,11 +3001,11 @@ Peperoncini (capsicum annuum L.),
 90 98 en récipients de plus de 50 kg
 2002.
 Pulpes, purées et concentrés de
-90 10 tomates, en récipients de plus de 5 kg,
-d’une teneur en extrait sec de 25 % en
-poids ou plus, composés de tomates et
-d’eau, même additionnés de sel ou
-d’assaisonnement
+90 10 tomates, en récipients de plus de 5
+kg, d’une teneur en extrait sec de 25
+% en poids ou plus, composés de
+tomates et d’eau, même additionnés
+de sel ou d’assaisonnement
 2002.
 
 Pulpes de tomates, d’une teneur en
@@ -3035,17 +3029,17 @@ RS 632.319
 
 Emploi
 
+pour le raffinage
+
 Taux du droit
 Fr. par 100 kg
 brut
 
-pour le raffinage
-
-2.60
+exempt
 
 pour usages techniques
 
-2.40
+2.10
 
 utilisé comme substance nutritive pour les
 bactéries lors de la
@@ -3187,7 +3181,6 @@ Jus de raisin, non concentré, non
 61 11 fermenté, sans addition d’alcool, en
 récipients d’une contenance excédant
 3l
-
 2009.
 
 Jus autres que de fruits tropicaux, non
@@ -3351,8 +3344,7 @@ moins de 80 % vol
 Sons de froment
 Sons de malt de froment, aromatisés
 
-Préparations d’aliments pour animaux
-90 81 sans valeur nutritive
+Préparations d’aliments pour ani90 81 maux sans valeur nutritive
 90 82 Remarque:
 90 89
 Indiquer dans la déclaration en
@@ -3480,6 +3472,21 @@ pour le tannage
 
 10.—
 
+pour la fabrication de
+papiers et cartons,
+couches et similaires
+
+—.35
+
+pour la fabrication de
+papiers et cartons,
+couches et similaires
+pour la fabrication de
+papiers et cartons,
+couches et similaires
+
+—.10
+
 —.30
 
 10 00
@@ -3508,20 +3515,6 @@ Pâtes mi-chimiques de bois, obtenues
 mécanique (CTMP = Chemical
 Thermo-Mecanical Pulp)
 
-pour la fabrication de
-papiers et cartons,
-couches et similaires
-
-—.35
-
-pour la fabrication de
-papiers et cartons,
-couches et similaires
-pour la fabrication de
-papiers et cartons,
-couches et similaires
-
-—.10
 —.10
 
 35
@@ -3576,8 +3569,8 @@ d’un poids au m2 de 115 g et d’une
 résistance minimale à l’éclatement
 Mullen de 393 kPa
 4810.
-Carton en cellulose, en rouleaux, d’un
-13 10 poids au m2 excédant 150 g
+Carton en cellulose, en rouleaux,
+13 10 d’un poids au m2 excédant 150 g
 4810.
 
 4810.
@@ -3635,8 +3628,8 @@ polystyrène, destinées à
 être utilisées comme
 support d’affichage de
 messages ou comme
-matériel de construction
-de stands pour foires
+matériel de construction de stands pour
+foires
 pour la fabrication
 d’emballages
 
@@ -3664,7 +3657,8 @@ Tissus de soie ou de déchets de soie,
 90 20
 5007.
 Tissus de Honan et autres tissus
-20 10 similaires de l’Asie orientale, entièrement en soie sauvage, écrus, décreusés ou blanchis
+20 10 similaires de l’Asie orientale, entièrement en soie sauvage, écrus,
+décreusés ou blanchis
 5107.
 Fils de laine peignée
 20 92
@@ -3733,6 +3727,8 @@ broderie chimique
 
 ––.10
 
+25.—
+
 tissus de fond pour la
 broderie chimique
 
@@ -3761,8 +3757,6 @@ broderie industrielle
 broderie industrielle
 
 10.—
-
-25.—
 
 ––.10
 
@@ -3944,8 +3938,8 @@ Cordura, fils texturés de polyamide,
 5402.
 Fils de filaments synthétiques (élas44 00 tomères) en polyuréthane, écrus,
 49 00 blanchis ou matés en blanc, simples,
-59 00 non texturés, non conditionnés pour la
-vente au détail
+59 00 non texturés, non conditionnés pour
+la vente au détail
 5402.
 Fils de filaments synthétiques
 31 00
@@ -3970,6 +3964,7 @@ fibres
 5404.
 Lames de polypropylène fibrillées
 90 00
+
 5407.
 
 Tissus obtenus à partir de fils à haute
@@ -4227,8 +4222,7 @@ Tissus de fibres artificielles disconti11 00 nues, écrus
 41 00
 91 00
 5806.
-Rubans en tissu de fibres synthétiques
-32 00
+Rubans en tissu de fibres synthéti32 00 ques
 5906.
 Bonneterie de jute, imprégnée de
 91 00 caoutchouc naturel par immersion, en
