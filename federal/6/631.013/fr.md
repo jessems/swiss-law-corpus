@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/253"
 title: "Ordonnance de l’OFDF du 4 avril 2007 sur les douanes (OD-OFDF)"
 short: "OD-OFDF"
 lang: "fr"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/253/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-253-20130201-fr-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/253/20140801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-253-20140801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les douanes
 631.013
 
 (OD-AFD)
-du 4 avril 2007 (Etat le 1er février 2013)
+du 4 avril 2007 (Etat le 1er août 2014)
 
 L’Administration fédérale des douanes (AFD),
 vu les art. 24, al. 4, 25, al. 3, 28, al. 2, 29, al. 1, 33, al. 2, 40, al. 1 et 3, 56, al. 1,
@@ -25,9 +25,11 @@ vu l’ordonnance du 1er novembre 2006 sur les douanes (OD)2,
 arrête:
 
 Titre 1
-Art. 1
 
 Assujettissement
+
+Art. 1
+
 Matériel de guerre de la Confédération
 (art. 8, al. 2, let. m, LD; art. 29 OD)
 
@@ -44,10 +46,12 @@ assumés par le requérant.
 
 Titre 2
 Chapitre 1
-Art. 3
 
 Procédure douanière
 Surveillance de la circulation des marchandises
+
+Art. 3
+
 Forme de la déclaration sommaire
 (art. 24, al. 4, LD)
 
@@ -67,7 +71,7 @@ RS 631.01
 631.013
 Art. 4
 
-Régime général
+Régime général douanier
 
 Délai pour la déclaration en douane
 (art. 25, al. 1, LD)
@@ -219,7 +223,7 @@ Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur 
 
 631.013
 
-Régime général
+Régime général douanier
 
 4 Si la DGD autorise la personne assujettie à l’obligation de déclarer à effectuer la
 
@@ -229,12 +233,14 @@ et déclarées sommairement en douane au moyen de ces systèmes. D’autres form
 de déclaration ne sont autorisées que si l’AFD ne peut pas offrir la déclaration en
 douane au moyen de ces systèmes.
 5 Pour les déclarations en douane de transit, l’al. 1, let. a, n’est pas applicable.
-6 La DGD attribue un numéro d’entreprise à la personne assujettie à l’obligation de
-
-déclarer.
-Art. 97
+6 Au plus tard dix jours après réception de l’intégralité des pièces justificatives, la
+DGD statue sur l’acceptation de la demande et attribue le cas échéant un numéro
+d’entreprise à la personne assujettie à l’obligation de déclarer.7
 
 Retrait de l’autorisation
+
+Art. 98
+
 (art. 28, al. 2, LD)
 
 La DGD retire l’autorisation d’utiliser le système «e-dec», le système «NCTS» ou
@@ -251,7 +257,7 @@ c.
 
 commet des infractions répétées au droit fédéral, dans la mesure où l’exécution en incombe à l’AFD.
 
-Art. 108
+Art. 109
 
 Annonce des personnes qui établissent des déclarations en douane
 (art. 28, al. 2, et 109, al. 1, LD)
@@ -262,7 +268,7 @@ l’identité et le numéro personnel des collaborateurs qui sont habilités à 
 déclarations en douane au moyen des systèmes «e-dec» et «NCTS».
 2 Elle annonce immédiatement toute modification à la DGD.
 
-Art. 119
+Art. 1110
 
 Identification des personnes qui établissent des déclarations
 en douane
@@ -274,9 +280,12 @@ Les personnes qui établissent des déclarations en douane au moyen des système
 7
 8
 9
+10
 
 4
 
+Nouvelle teneur selon le ch. I de l’O de l’AFD du 23 juin 2014, en vigueur depuis le
+1er août 2014 (RO 2014 2307).
 Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur depuis le
 1er fév. 2013 (RO 2013 219).
 Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur depuis le
@@ -299,13 +308,13 @@ Transmission des données
 2 Elle communique à la personne assujettie à l’obligation de déclarer les indications
 
 techniques dont celle-ci a besoin pour une transmission sûre aux systèmes «e-dec» et
-«NCTS».10
+«NCTS».11
 3 La personne assujettie à l’obligation de déclarer n’a pas accès aux données que
 
 l’AFD conserve sous forme électronique.
 4 Tant que le système «e-dec» ou «NCTS» n’a pas confirmé la réception des don-
 
-nées, la déclaration en douane électronique est réputée non présentée.11
+nées, la déclaration en douane électronique est réputée non présentée.12
 Art. 13
 
 Exclusion de la responsabilité
@@ -323,7 +332,7 @@ des dommages indirects et consécutifs en relation avec la transmission électro
 
 Art. 14
 
-Entretien et développement des systèmes «e-dec» et «NCTS»12
+Entretien et développement des systèmes «e-dec» et «NCTS»13
 (art. 28, al. 2, LD)
 
 1 La personne assujettie à l’obligation de déclarer doit maintenir son équipement
@@ -332,8 +341,8 @@ informatique dans un état correspondant aux exigences de l’AFD.
 2 La DGD annonce les modifications des systèmes «e-dec» et «NCTS» suffisam-
 
 ment tôt à la personne assujettie à l’obligation de déclarer. Celle-ci doit procéder aux
-modifications dans les délais.13
-Art. 1514
+modifications dans les délais.14
+Art. 1515
 
 Coûts
 (art. 28, al. 2, LD)
@@ -341,11 +350,11 @@ Coûts
 La personne assujettie à l’obligation de déclarer assume les coûts liés:
 a.
 
-10
 11
 12
 13
 14
+15
 
 à l’acquisition, à l’exploitation et à la maintenance de son équipement
 informatique; et
@@ -365,12 +374,12 @@ Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur 
 631.013
 b.
 
-Régime général
+Régime général douanier
 
 à la connexion, à l’exploitation et à la maintenance des lignes servant à la
 transmission des données aux systèmes «e-dec» et «NCTS».
 
-Art. 1615
+Art. 1616
 
 Acceptation de la déclaration en douane
 (art. 33, al. 2, LD)
@@ -381,12 +390,12 @@ succès le contrôle sommaire effectué par le système «e-dec» ou par le syst
 l’heure d’acceptation.
 Art. 17
 
-Sélection à l’importation16
+Sélection à l’importation17
 (art. 25, al. 1, 35, al. 1, et 40, al. 1, LD)
 
 1 Après l’acceptation de la déclaration en douane, le système «e-dec» procède à une
 
-sélection sur la base d’une analyse des risques.17
+sélection sur la base d’une analyse des risques.18
 2 Si le résultat de la sélection est «bloqué», la personne assujettie à l’obligation de
 
 déclarer doit présenter un tirage de la déclaration en douane et les documents
@@ -399,16 +408,16 @@ d’accompagnement nécessaires au bureau de douane. Les marchandises sont répu
 
 assujettie à l’obligation de déclarer doit présenter au bureau de douane les éventuels
 documents de transit et autorisations ainsi que les éventuels certificats ou attestations
-nécessaires à l’exécution des actes législatifs de la Confédération autres que douaniers. Les marchandises sont réputées libérées en ce qui concerne l’AFD.18
+nécessaires à l’exécution des actes législatifs de la Confédération autres que douaniers. Les marchandises sont réputées libérées en ce qui concerne l’AFD.19
 5 Si les marchandises sont soumises à des actes législatifs de la Confédération autres
 
 que douaniers, la personne assujettie à l’obligation de déclarer doit, indépendamment du résultat de la sélection:
 
-15
 16
 17
 18
 19
+20
 
 6
 
@@ -418,7 +427,7 @@ remettre les marchandises aux organes de contrôle compétents; ou
 
 b.
 
-prouver que les charges imposées par les organes de contrôle sont remplies.19
+prouver que les charges imposées par les organes de contrôle sont remplies.20
 
 Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur depuis le
 1er fév. 2013 (RO 2013 219).
@@ -433,7 +442,7 @@ Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur 
 
 Douanes. O de l’AFD
 
-Art. 17a20
+Art. 17a21
 
 631.013
 
@@ -467,7 +476,7 @@ d’accompagnement d’une marque d’identification permettant de les attribuer
 équivoque à la déclaration en douane à laquelle ils se rapportent.
 Art. 19
 
-Délais de présentation des documents à l’importation21
+Délais de présentation des documents à l’importation22
 (art. 25, al. 1, et 35, al. 1, LD)
 
 1 Si la déclaration en douane a lieu avant la présentation en douane des marchandi-
@@ -491,8 +500,8 @@ ses, la personne assujettie à l’obligation de déclarer doit, lorsque le rés
 sélection lui a été communiqué, présenter les documents visés à l’art. 17 au bureau
 de douane:
 a.
-20
 21
+22
 
 si le résultat de la sélection est «bloqué»: au plus tard deux heures
 d’ouverture des guichets après la déclaration en douane;
@@ -506,7 +515,7 @@ Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur 
 631.013
 b.
 
-Régime général
+Régime général douanier
 
 si le résultat de la sélection est «libre»: au plus tard le jour ouvrable suivant
 la déclaration en douane.
@@ -514,7 +523,7 @@ la déclaration en douane.
 3 Le bureau de douane peut adapter le délai à ses conditions d’exploitation.
 4 Les art. 38 à 41 sont réservés.
 
-Art. 19a22
+Art. 19a23
 
 Délais de présentation des documents à l’exportation
 (art. 25, al. 1, et 35, al. 1, LD)
@@ -548,36 +557,29 @@ la déclaration en douane soit rectifiée ou complétée.
 2 La personne assujettie à l’obligation de déclarer doit présenter à nouveau la décla-
 
 ration en douane rectifiée ou complétée au plus tard le dixième jour ouvrable suivant
-le refus. Pour de justes motifs, le bureau de douane peut prolonger ce délai.23
-3 Si elle ne présente pas la déclaration en douane rectifiée ou complétée dans les
+le refus. Pour de justes motifs, le bureau de douane peut prolonger ce délai.24
+3 Si la personne assujettie à l’obligation de déclarer ne présente pas la déclaration en
 
-délais, le bureau de douane:
+douane rectifiée ou complétée dans les délais, le bureau de douane peut taxer
+d’office les marchandises. Il taxe les marchandises importées au taux le plus élevé et
+d’après les bases de calcul les plus élevées applicables aux marchandises correspondantes.25
 
-22
 23
 24
+25
 
 8
 
-a.
-
-peut taxer les marchandises importées au taux le plus élevé et d’après les
-bases de calcul les plus élevées applicables à leur genre;
-
-b.
-
-annule la déclaration en douane d’exportation.24
-
 Introduit par le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur depuis le
 1er fév. 2013 (RO 2013 219).
-Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 avril 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 avr. 2008, en vigueur depuis le
 1er juil. 2008 (RO 2008 2119).
-Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur depuis le
-1er fév. 2013 (RO 2013 219).
+Nouvelle teneur selon le ch. I de l’O de l’AFD du 23 juin 2014, en vigueur depuis le
+1er août 2014 (RO 2014 2307).
 
 Douanes. O de l’AFD
 
-Art. 20a25
+Art. 20a26
 
 631.013
 
@@ -594,7 +596,7 @@ sion de taxation à l’importation sur support papier.
 3 Dans l’interface «Exportation» du système «NCTS», l’administration des douanes
 
 établit la décision de taxation sur support papier.
-Art. 20b26
+Art. 20b27
 
 Restitution de la décision de taxation
 (art. 174 OD)
@@ -607,9 +609,9 @@ L’annulation est communiquée à la personne assujettie à l’obligation de d
 l’obligation de déclarer doit la restituer au bureau de douane qui a procédé à la
 taxation de la marchandise au plus tard le jour ouvrable suivant l’annulation.
 
-Section 327
+Section 328
 Déclaration en douane électronique effectuée à l’aide de l’application
-Internet «e-dec web» 28
+Internet «e-dec web» 29
 Art. 20c
 
 Principe
@@ -626,12 +628,12 @@ Procédure
 1 La personne assujettie à l’obligation de déclarer doit déclarer les marchandises au
 
 moyen de l’application Internet «e-dec web» et imprimer la déclaration en douane.
-25
-
 26
 
 27
+
 28
+29
 
 Introduit par le ch. I de l’O de l’AFD du 27 fév. 2009 (RO 2009 1147). Nouvelle teneur
 selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur depuis le 1er fév. 2013
@@ -648,7 +650,7 @@ Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur 
 
 631.013
 
-Régime général
+Régime général douanier
 
 2 Elle présente la déclaration en douane, la marchandise présentée en douane et les
 
@@ -660,24 +662,26 @@ l’accepte. Il atteste l’acceptation de la déclaration en douane au moyen de
 
 L’art. 20b est applicable par analogie.
 
-Section 429
+Section 430
 
 Déclaration en douane sur support papier
 
-Art. 2130
+Art. 2131
 
 Champ d’application
 (art. 28, al. 1, let. b, LD)
 
-La déclaration en douane doit être établie sur support papier:
+La déclaration en douane sur support papier est admise:32
 a.
 
-29
 30
+31
+32
+33
 
 10
 
-lors de la mise en libre pratique de:
+lors de la mise en libre pratique (art. 48 LD) de:33
 1. marchandises destinées à des chefs d’Etat ainsi qu’à des services diplomatiques, consulaires ou internationaux et à leurs membres (art. 6 OD),
 2. cercueils, urnes et ornements funéraires (art. 7 OD),
 3. prix d’honneur, insignes commémoratifs et dons d’honneur (art. 8 OD),
@@ -698,24 +702,27 @@ l’étranger pour leurs études (art. 22 OD),
 11. marchandises du trafic de la zone frontière (art. 23 OD; art. 24a),
 12. raisins et vin provenant de biens-fonds situés dans la zone frontière
 (art. 24 OD), pour autant qu’ils ne soient soumis à aucune redevance,
-13. marchandises du trafic de marché (art. 25 OD), pour autant qu’elles ne
-soient soumises à aucune redevance,
-
 Anciennement section 3.
 Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur depuis le
 1er fév. 2013 (RO 2013 219).
+Nouvelle teneur selon le ch. I de l’O de l’AFD du 23 juin 2014, en vigueur depuis le
+1er août 2014 (RO 2014 2307).
+Nouvelle teneur selon le ch. I de l’O de l’AFD du 23 juin 2014, en vigueur depuis le
+1er août 2014 (RO 2014 2307).
 
 Douanes. O de l’AFD
 
 631.013
 
+13. marchandises du trafic de marché (art. 25 OD), pour autant qu’elles ne
+soient soumises à aucune redevance,
 14. échantillons et spécimens de marchandises (art. 27 OD), pour autant
 qu’ils ne soient soumis à aucune redevance,
 15. matériel d’emballage indigène (art. 28 OD),
 16. matériel de guerre de la Confédération (art. 29 OD),
 17. effets personnels (art. 63 et annexe 1 OD), pour autant qu’ils ne soient
 soumis à aucune redevance,
-18. envois cadeaux (art. 1 de l’O du DFF du 4 avril 2007 sur les douanes31),
+18. envois cadeaux (art. 1 de l’O du DFF du 4 avril 2007 sur les douanes34),
 pour autant qu’ils ne soient soumis à aucune redevance,
 19. marchandises provenant des zones franches de la Haute-Savoie et du
 Pays de Gex, pour autant qu’elles fassent l’objet d’une autorisation de
@@ -737,11 +744,7 @@ d.
 lors du placement de marchandises sous le régime du perfectionnement actif
 dans le système de la suspension simplifié et dans la procédure de remboursement simplifiée (art. 59 LD; art. 168, al. 3, OD);
 
-e.
-
-lors du placement sous le régime de l’exportation (art. 61 LD) de marchandises visées à la let. a qui ne sont pas destinées à des fins commerciales, à
-l’exception des ch. 9 à 11, 15, 17, 18 et 21.
-
+e.35 lors du placement sous le régime de l’exportation (art. 61 LD) de marchandises visées à la let. a, à l’exception des ch. 7 à 9, 15 et 16 ainsi que 19;
 f.
 
 lors du placement sous le régime de l’exportation (art. 61 LD) de tabacs
@@ -765,21 +768,25 @@ nom complet et de sa signature.
 2 Si le formulaire ou le document officiel est rempli à la main, il doit l’être au stylo à
 
 encre ou à bille et en caractères d’imprimerie.
-3 Lorsque des rectifications ou des compléments doivent être apportés à la déclara-
 
-tion en douane, la personne assujettie à l’obligation de déclarer doit les attester par
-sa signature.
-
-31
+34
+35
 
 RS 631.011
+Nouvelle teneur selon le ch. I de l’O de l’AFD du 23 juin 2014, en vigueur depuis le
+1er août 2014 (RO 2014 2307).
 
 11
 
 631.013
-Art. 23
 
-Régime général
+Régime général douanier
+
+3 Lorsque des rectifications ou des compléments doivent être apportés à la déclara-
+
+tion en douane, la personne assujettie à l’obligation de déclarer doit les attester par
+sa signature.
+Art. 23
 
 Etablissement de la déclaration en douane par l’AFD
 (art. 28, al. 1, let. b, LD)
@@ -791,7 +798,7 @@ formulaire officiel moyennant paiement d’un émolument.
 2 La personne assujettie à l’obligation de déclarer doit confirmer l’exactitude de la
 
 déclaration en y apposant sa signature.
-Art. 23a32
+Art. 23a36
 
 Utilisation de la boîte à déclarations
 (art. 28, al. 1, let. b, LD)
@@ -800,7 +807,7 @@ Quiconque importe ou exporte des marchandises du trafic touristique doit dépose
 déclaration en douane dans une boîte à déclarations autorisée par la direction
 d’arrondissement des douanes lorsque la déclaration en douane verbale ou la déclaration en douane par une autre forme d’expression de la volonté n’est pas possible
 ou pas admise.
-Art. 2433
+Art. 2437
 
 Acceptation de la déclaration en douane sur support papier
 (art. 33, al. 2, LD)
@@ -816,7 +823,7 @@ b.
 la personne assujettie à l’obligation de déclarer l’a déposée dans une boîte à
 déclaration au sens de l’art. 23a.
 
-Art. 24a34
+Art. 24a38
 
 Annonce préalable dans le trafic rural de frontière
 (art. 25, al. 1 et 3, 28, al. 1 et 2, et 43, al. 1, let. a, LD et 118 OD)
@@ -826,6 +833,13 @@ Annonce préalable dans le trafic rural de frontière
 l’importation pour des produits bruts du sol, des raisins ou du vin doit annoncer au
 bureau de douane mentionné dans sa pièce justificative (art. 118, al. 1, let. b, OD),
 par écrit, au moyen de la formule prévue à cet effet:
+
+36
+37
+38
+
+12
+
 a.
 
 le genre et la quantité de marchandises, et
@@ -834,29 +848,23 @@ b.
 
 l’heure et le lieu du passage de la frontière.
 
-2 L’annonce peut être transmise par fax, par voie électronique ou être remise direc-
-
-tement au bureau de douane. Elle est réputée déclaration en douane.
-3 La déclaration en douane est réputée acceptée au sens de l’art. 33, al. 2, LD dès
-
-qu’elle parvient, complète, au bureau de douane.
-32
-33
-34
-
-12
-
 Introduit par le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur depuis le
 1er fév. 2013 (RO 2013 219).
 Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur depuis le
 1er fév. 2013 (RO 2013 219).
-Introduit par le ch. I de l’O de l’AFD du 11 avril 2008, en vigueur depuis le 1er mai 2018
+Introduit par le ch. I de l’O de l’AFD du 11 avr. 2008, en vigueur depuis le 1er mai 2018
 (RO 2008 1811).
 
 Douanes. O de l’AFD
 
 631.013
 
+2 L’annonce peut être transmise par fax, par voie électronique ou être remise direc-
+
+tement au bureau de douane. Elle est réputée déclaration en douane.
+3 La déclaration en douane est réputée acceptée au sens de l’art. 33, al. 2, LD dès
+
+qu’elle parvient, complète, au bureau de douane.
 4 L’annonce doit parvenir au bureau de douane au plus tard deux heures avant
 
 l’importation des marchandises, y compris pour les marchandises qui doivent être
@@ -874,14 +882,16 @@ confirmation écrite ou la présentation ultérieure d’un justificatif.
 
 moyen de la formule prévue à cet effet et préciser ceux auxquels il accorde la procuration pour procéder à l’annonce prévue dans le présent article.
 
-Section 535
-Art. 25
+Section 539
 
 Déclaration en douane verbale
+
+Art. 25
+
 Champ d’application
 (art. 28, al. 1, let. c, LD)
 
-1 La déclaration en douane verbale est admise pour:36
+1 La déclaration en douane verbale est admise pour:40
 
 a.
 
@@ -890,19 +900,39 @@ les marchandises du trafic touristique;
 b.
 
 les moyens de transport immatriculés pour lesquels l’annexe C de la
-Convention du 26 juin 1990 relative à l’admission temporaire37 ne réclame
+Convention du 26 juin 1990 relative à l’admission temporaire41 ne réclame
 ni déclaration en douane ni fourniture de sûreté;
 
-c.38 les remorques étrangères affectées au transport de choses qui peuvent être
+c.42 les remorques étrangères affectées au transport de choses qui peuvent être
 admises temporairement pour des transports transfrontaliers en application
-de l’art. 34, al. 3, OD.
+de l’art. 34, al. 3, OD;
+d.43 les poissons frais pêchés dans les eaux frontières (art. 26 OD).
+
+39
+40
+41
+42
+
+43
+
+Anciennement section 4.
+Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur depuis le
+1er fév. 2013 (RO 2013 219).
+RS 0.631.24
+Introduite par le ch. I de l’O de l’AFD du 16 déc. 2010 (RO 2011 5). Nouvelle teneur
+selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur depuis le 1er fév. 2013
+(RO 2013 219).
+Introduite par le ch. I de l’O de l’AFD du 23 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2307).
+
+13
+
+631.013
+
+Régime général douanier
+
 2 Le bureau de douane peut exclure la personne assujettie à l’obligation de déclarer
 de la déclaration en douane verbale:
-
-35
-36
-37
-38
 
 a.
 
@@ -914,20 +944,7 @@ b.
 si les conditions d’exploitation du bureau de douane ou les actes législatifs
 de la Confédération autres que douaniers l’exigent.
 
-Anciennement section 4.
-Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur depuis le
-1er fév. 2013 (RO 2013 219).
-RS 0.631.24
-Introduite par le ch. I de l’O de l’AFD du 16 déc. 2010 (RO 2011 5). Nouvelle teneur
-selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur depuis le 1er fév. 2013
-(RO 2013 219).
-
-13
-
-631.013
 Art. 26
-
-Régime général
 
 Acceptation de la déclaration en douane verbale
 (art. 33, al. 2, LD)
@@ -935,7 +952,7 @@ Acceptation de la déclaration en douane verbale
 La déclaration en douane verbale est réputée acceptée au moment où elle est faite au
 bureau de douane.
 
-Section 639
+Section 644
 
 Déclaration en douane par utilisation de la voie verte
 
@@ -976,31 +993,29 @@ nier ou achemine hors du territoire douanier des marchandises autres que celles
 visées à l’al. 1, elle doit déclarer celles-ci conformément aux dispositions générales
 de la législation douanière.
 
-Section 740
+44
+
+14
+
+Anciennement section 5.
+
+Douanes. O de l’AFD
+
+Section 745
 
 Déclaration à vue verte dans le trafic par route
 
 Art. 29
 
 Déclaration à vue verte
+
+631.013
+
 (art. 28, al. 1, let. d, LD)
 
 La DGD peut autoriser la déclaration à vue verte pour les véhicules à moteur privés
 dans le trafic par route.
-
-39
-40
-
-14
-
-Anciennement section 5.
-Anciennement section 6.
-
-Douanes. O de l’AFD
-
 Art. 30
-
-631.013
 
 Utilisation de la déclaration à vue verte
 (art. 28, al. 1, let. d, et 33, al. 2, LD)
@@ -1008,7 +1023,7 @@ Utilisation de la déclaration à vue verte
 1 Le conducteur ne peut utiliser la déclaration à vue verte que s’il conduit un moyen
 
 de transport privé immatriculé pour lequel l’annexe C de la Convention du 26 juin
-1990 relative à l’admission temporaire41 ne réclame ni déclaration en douane ni
+1990 relative à l’admission temporaire46 ne réclame ni déclaration en douane ni
 fourniture de sûreté et que si toutes les marchandises qu’il transporte:
 a.
 
@@ -1038,7 +1053,7 @@ douanière.
 douanier des marchandises autres que celles visées à l’al. 1, il doit les déclarer
 conformément aux dispositions générales de la législation douanière.
 
-Section 842
+Section 847
 Plaque verte de déclaration en douane pour les moyens de transport
 publics
 Art. 31
@@ -1050,6 +1065,21 @@ Plaque verte de déclaration en douane
 
 port concessionnaires à munir les moyens de transport publics de plaques vertes de
 déclaration en douane si les conditions d’exploitation du bureau de douane le permettent.
+
+45
+46
+47
+
+Anciennement section 6.
+RS 0.631.24
+Anc. section 7.
+
+15
+
+631.013
+
+Régime général douanier
+
 2 Si l’apposition de plaques vertes de déclaration n’est pas possible, la direction
 
 d’arrondissement des douanes peut autoriser l’information des personnes assujetties
@@ -1057,18 +1087,7 @@ d’arrondissement des douanes peut autoriser l’information des personnes assu
 par haut-parleur.
 3 Les conditions et les charges sont fixées dans l’autorisation.
 
-41
-42
-
-RS 0.631.24
-Anc. section 7.
-
-15
-
-631.013
 Art. 32
-
-Régime général
 
 Utilisation d’un moyen de transport public muni d’une plaque verte
 de déclaration en douane
@@ -1100,7 +1119,7 @@ douanière.
 
 quels la personne assujettie à l’obligation de déclarer est informée de la réglementation visée à l’al. 1 sous une autre forme.
 
-Section 943
+Section 948
 Déclaration en douane sur les routes douanières munies d’un panneau
 de déclaration en douane
 Art. 33
@@ -1111,7 +1130,18 @@ Panneau de déclaration en douane
 La direction d’arrondissement des douanes peut autoriser l’installation de panneaux
 de déclaration en douane sur certaines routes douanières si les conditions
 d’exploitation du bureau de douane le permettent.
+
+48
+
+16
+
+Anc. section 8.
+
+Douanes. O de l’AFD
+
 Art. 34
+
+631.013
 
 Utilisation d’une route douanière munie du panneau de déclaration
 en douane «Rien à déclarer»
@@ -1136,17 +1166,7 @@ ne sont assujetties ni à un certificat ni à un permis.
 2 Le transport des marchandises visées à l’al. 1 avec un moyen de transport n’est
 
 autorisé que s’il s’agit d’un moyen de transport immatriculé pour lequel l’annexe C
-43
-
-16
-
-Anc. section 8.
-
-Douanes. O de l’AFD
-
-631.013
-
-de la Convention du 26 juin 1990 relative à l’admission temporaire44 ne réclame ni
+de la Convention du 26 juin 1990 relative à l’admission temporaire49 ne réclame ni
 déclaration en douane ni fourniture de sûreté.
 3 Le franchissement de la frontière douanière est réputé déclaration en douane. La
 
@@ -1192,18 +1212,10 @@ ne sont assujetties ni à un certificat ni à un permis.
 3 Le transport des marchandises visées à l’al. 2 avec un moyen de transport n’est
 
 autorisé que s’il s’agit d’un véhicule privé pour lequel l’annexe C de la Convention
-du 26 juin 1990 relative à l’admission temporaire45 ne réclame ni déclaration en
+du 26 juin 1990 relative à l’admission temporaire50 ne réclame ni déclaration en
 douane ni fourniture de sûreté.
-4 La déclaration en douane est réputée acceptée du fait du franchissement de la
-frontière douanière.
-5 Si la personne assujettie à l’obligation de déclarer introduit dans le territoire doua-
-
-nier ou achemine hors du territoire douanier des marchandises autres que celles
-visées à l’al. 2, elle doit les déclarer conformément aux dispositions générales de la
-législation douanière.
-
-44
-45
+49
+50
 
 RS 0.631.24
 RS 0.631.24
@@ -1212,7 +1224,15 @@ RS 0.631.24
 
 631.013
 
-Régime général
+Régime général douanier
+
+4 La déclaration en douane est réputée acceptée du fait du franchissement de la
+frontière douanière.
+5 Si la personne assujettie à l’obligation de déclarer introduit dans le territoire doua-
+
+nier ou achemine hors du territoire douanier des marchandises autres que celles
+visées à l’al. 2, elle doit les déclarer conformément aux dispositions générales de la
+législation douanière.
 
 Chapitre 3
 
@@ -1232,7 +1252,7 @@ b.
 
 du document de transport timbré par le bureau de douane;
 
-c.46 du document de délivrance non timbré pour les marchandises libérées par le
+c.51 du document de délivrance non timbré pour les marchandises libérées par le
 système «e-dec», l’interface «Exportation» du système «NCTS» ou l’application Internet «e-dec web».
 Art. 37
 
@@ -1258,22 +1278,11 @@ Délai de déclaration en douane
 1 Le destinataire agréé doit déclarer les marchandises conduites, présentées et décla-
 
 rées sommairement en douane au bureau de douane de contrôle au plus tard le
-trentième jour ouvrable suivant la présentation en douane.47
+trentième jour ouvrable suivant la présentation en douane.52
 2 Au surplus, l’art. 4, al. 2, est applicable.
 
-Art. 39
-
-Mode de paiement
-(art. 42, al. 1, let. a et d, et 73, al. 3, LD; art. 15, al. 1, let. a, de l’O du DFF du 4 avril 2007
-sur les douanes48)
-
-L’expéditeur agréé ou le destinataire agréé doit acquitter la dette douanière sans
-numéraire, contre facture, dans le cadre de la procédure centralisée de décompte de
-l’AFD (PCD).
-
-46
-47
-48
+51
+52
 
 18
 
@@ -1281,13 +1290,21 @@ Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur 
 1er fév. 2013 (RO 2013 219).
 Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur depuis le
 1er fév. 2013 (RO 2013 219).
-RS 631.011
 
 Douanes. O de l’AFD
 
-Art. 40
+Art. 39
 
 631.013
+
+Mode de paiement
+(art. 42, al. 1, let. a et d, et 73, al. 3, LD; art. 15, al. 1, let. a, de l’O du DFF du 4 avril 2007
+sur les douanes53)
+
+L’expéditeur agréé ou le destinataire agréé doit acquitter la dette douanière sans
+numéraire, contre facture, dans le cadre de la procédure centralisée de décompte de
+l’AFD (PCD).
+Art. 40
 
 Délai de présentation de la déclaration en douane et des documents
 d’accompagnement nécessaires
@@ -1296,7 +1313,7 @@ d’accompagnement nécessaires
 1 Lorsque le résultat de la sélection lui a été communiqué, l’expéditeur agréé ou le
 
 destinataire agréé doit présenter les documents visés à l’art. 17 ou à l’art. 17a au
-bureau de douane de contrôle:49
+bureau de douane de contrôle:54
 a.
 
 en cas d’intervention du bureau de contrôle au sens de l’art. 108 ou 112 OD:
@@ -1327,13 +1344,19 @@ b.
 d’une preuve de la taxation réglementaire dans les autres cas.
 
 Chapitre 5
-Art. 42
 
 Procédures de transit nationales
+
+Art. 42
+
 Genre de scellement
 (art. 49, al. 2, let. b, LD; art. 153, al. 1, OD)
 
 Le scellement s’effectue:
+
+53
+54
+
 a.
 
 par capacité si le bureau de douane a reconnu le moyen de transport apte à
@@ -1343,25 +1366,23 @@ b.
 
 par colis.
 
-Art. 43
-
-Coût du scellement
-(art. 49, al. 2, let. b, LD; art. 153, al. 1, OD)
-
-Le coût du scellement est à la charge de la personne assujettie à l’obligation de
-déclarer.
-
-49
-
+RS 631.011
 Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur depuis le
 1er fév. 2013 (RO 2013 219).
 
 19
 
 631.013
-Art. 44
+Art. 43
 
-Régime général
+Régime général douanier
+
+Coût du scellement
+(art. 49, al. 2, let. b, LD; art. 153, al. 1, OD)
+
+Le coût du scellement est à la charge de la personne assujettie à l’obligation de
+déclarer.
+Art. 44
 
 Apurement du régime de transit
 (art. 49, al. 3, LD; art. 155, al. 1, OD)
@@ -1411,6 +1432,12 @@ Contenu de l’inventaire
 en outre indiquer la masse nette de la marchandise.
 2 L’art. 184, al. 2 à 4, OD s’applique par analogie.
 
+20
+
+Douanes. O de l’AFD
+
+631.013
+
 Section 2
 
 Entrepôts de marchandises de grande consommation
@@ -1423,13 +1450,7 @@ Marchandises admises
 Sont réputées de grande consommation les marchandises présentées en quantité d’au
 moins 10 000 kg de masse nette qui, en raison de leurs caractéristiques physiques
 uniformes, se prêtent au transbordement et au transport en vrac.
-20
-
-Douanes. O de l’AFD
-
 Art. 50
-
-631.013
 
 Délai d’enregistrement dans l’inventaire
 (art. 56, al. 1, LD)
@@ -1446,9 +1467,11 @@ L’inventaire doit contenir les indications mentionnées à l’art. 184, al. 1
 k, m, n et p, OD. Il doit en outre indiquer la masse nette de la marchandise.
 
 Chapitre 7
-Art. 52
 
 Régime de l’admission temporaire
+
+Art. 52
+
 Preuve de l’identification
 (art. 58, al. 3, LD)
 
@@ -1472,7 +1495,13 @@ Chevaux
 3 L’identification des chevaux acheminés à travers la frontière douanière doit être
 
 prouvée au moyen du passeport pour équidés.
+
+21
+
+631.013
 Art. 55
+
+Régime général douanier
 
 Moyens de transport
 (art. 35, al. 1, et 164, al. 2, OD)
@@ -1480,12 +1509,6 @@ Moyens de transport
 Les personnes domiciliées hors du territoire douanier peuvent utiliser des moyens de
 transport destinés à leur propre usage sous le régime de l’admission temporaire sans
 déclaration en douane pendant une année au plus.
-
-21
-
-631.013
-
-Régime général
 
 Chapitre 8
 
@@ -1543,7 +1566,14 @@ Compétence en matière de remise des droits de douane
 (art. 86 LD)
 
 La DGD décide de la remise des droits de douane.
+
+22
+
+Douanes. O de l’AFD
+
 Art. 60
+
+631.013
 
 Coûts de la destruction de marchandises
 (art. 86 LD; art. 220 OD)
@@ -1551,15 +1581,9 @@ Coûts de la destruction de marchandises
 Les coûts de la destruction de marchandises sont assumés par le requérant.
 
 Titre 4
-(art. 100, al. 2, LD)
-
-22
 
 Compétences du personnel de l’AFD
-
-Douanes. O de l’AFD
-
-631.013
+(art. 100, al. 2, LD)
 
 Art. 61
 Les compétences visées aux art. 101, 102, al. 1 et 2, et 103 à 105 LD sont attribuées:
@@ -1567,7 +1591,10 @@ a.
 
 aux membres du Corps des gardes-frontière;
 
-b.50 aux collaborateurs de la section Antifraude douanière des directions d’arrondissement des douanes et de la division Affaires pénales de la DGD;
+b.55
+
+aux collaborateurs de la section Antifraude douanière des directions d’arrondissement des douanes et de la division Affaires pénales de la DGD;
+
 c.
 
 aux collaborateurs de l’AFD chargés des contrôles visés aux art. 30 et 31 LD
@@ -1585,12 +1612,12 @@ Les actes mentionnés ci-après sont abrogés:
 1.
 
 ordonnance de la Direction générale des douanes du 19 novembre 1987
-concernant les marchandises entreposées dans des locaux privés51;
+concernant les marchandises entreposées dans des locaux privés56;
 
 2.
 
 règlement de la Direction générale des douanes du 25 octobre 1967 concernant le traitement en douane du matériel de protection civile importé par la
-Confédération52.
+Confédération57.
 
 Art. 63
 
@@ -1598,9 +1625,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2007.
 
-50
-51
-52
+55
+56
+57
 
 Nouvelle teneur selon le ch. I de l’O de l’AFD du 16 déc. 2010, en vigueur depuis le
 1er janv. 2011 (RO 2011 5).
@@ -1611,7 +1638,7 @@ Non publié au RO.
 
 631.013
 
-Régime général
+Régime général douanier
 
 Annexe
 (art. 57)
@@ -1620,9 +1647,9 @@ Délivrance d’autorisations par les bureaux de douane
 Le perfectionnement des marchandises énumérées ci-après est autorisé par les
 bureaux de douane pour autant que la taxation soit effectuée conformément à la
 procédure visée aux art. 1 et 2 de l’ordonnance du DFF du 4 avril 2007 sur le trafic
-de perfectionnement53:
+de perfectionnement58:
 
-53
+58
 
 24
 
@@ -1660,15 +1687,3 @@ carrossage, transformation, montage
 d’accessoires et fins similaires
 
 RS 631.016
-
-Douanes. O de l’AFD
-
-631.013
-
-25
-
-631.013
-
-26
-
-Régime général
