@@ -1,915 +1,214 @@
 ---
 jurisdiction: "OW"
 number: "419.111"
-title: "Ausführungsbestimmungen über Ausbildungsbeiträge"
+title: "Ausführungsbestimmungen über die Ausrichtung von Ausbildungsbeiträgen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/68054/de"
+version: "2014-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/419.111/versions/867/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13269"
-format: "pdf"
+format: "lexwork"
 ---
 
 419.111
-Ausführungsbestimmungen
-über Ausbildungsbeiträge
-vom 30. Juni 1992 (Stand 1. Januar 2013)
-Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 19 der Verordnung über
-(Stipendienverordnung) vom 23. April 19921),
 
-Ausbildungsbeiträge
+Ausführungsbestimmungen<br>über die Ausrichtung von Ausbildungsbeiträgen
+
+vom 10.06.2014 (Stand 01.08.2014)
+
+Der Regierungsrat des Kantons Obwalden,
+
+gestützt auf Artikel 21 der Stipendienverordnung vom 16. April 2014[^1]
 
 beschliesst:
-1. Organisation
-Art. 1
 
-Ausschreibung
+# 1. Beitragsberechtigte Ausbildungen
 
-1
+###### Art. 1 Mindestdauer
 
-Ausbildungsbeiträge werden jährlich zweimal, im März und im August,
-zur Anmeldung im Amtsblatt ausgeschrieben.
-Art. 2
+<sup>1</sup> Teilzeitausbildungen müssen in der Regel mindestens einen Drittel eines Ausbildungsjahres umfassen (20 von 60 ECTS-Punkten oder 600 Lektionen).
 
-Anmeldung
+###### Art. 2 Ausbildungen auf der Sekundarstufe II
 
-2
+<sup>1</sup> Die Ausbildungen auf der Sekundarstufe II schliessen an die obligatorische Volksschule an. Zur Sekundarstufe II zählen insbesondere folgende Ausbildungen:
 
-Anmeldungen auf amtlichem Formular können das ganze Jahr bei der
-Fachstelle für Stipendien (nachfolgend Fachstelle) eingereicht werden.
-Art. 3
+- a. Berufsvorbereitungsschulen (beispielsweise Brückenangebote);
+- b. Berufslehren, Berufsfachschulen, berufspraktische Bildungen und eidgenössische Berufsmaturitätsschulen nach dem Bundesgesetz über die Berufsbildung;
+- c. Handelsmittelschulen, Fachmittelschulen und Gymnasien, PH-Vorbereitungskurse sowie Passerellen (eingeschlossen Austauschjahre).
 
-Mitteilung des Entscheids
+###### Art. 3 Ausbildungen auf der Tertiärstufe
 
-1
+<sup>1</sup> Die Ausbildungen auf der Tertiärstufe schliessen an die Ausbildungsgänge der Sekundarstufe II an und führen im Rahmen einer Erstausbildung zu einem anerkannten Abschluss (Diplom, Bachelor, Master). Zur Tertiärstufe zählen insbesondere:
 
-Die Fachstelle teilt den Entscheid über die Gewährung des
-Ausbildungsbeitrages
-dem
-Bewerber
-und
-der
-betroffenen
-Einwohnergemeinde mit. Nach Ablauf der Einsprachefrist beauftragt die
-Fachstelle
-die
-Finanzverwaltung
-mit
-der
-Auszahlung
-der
-Ausbildungsbeiträge. *
-
-1
-
-GDB 419.11
-
-OGS 1993, 41
-
-419.111
-2. Voraussetzungen für Ausbildungsbeiträge
-Art. 4
-
-Anerkannte Ausbildungen und Ausbildungsstätten
-
-1
-
-Ausbildungsbeiträge werden nur für die im Anhang 1 aufgeführten
-Ausbildungen gewährt. Der Anhang 1 bildet Bestandteil dieser
-Ausführungsbestimmungen.
-2
-
-Das Bildungs- und Kulturdepartement ist für die Anerkennung der
-Ausbildungsstätten zuständig. Die Fachstelle führt über die Anerkennung
-ein Verzeichnis. *
-Art. 5 *
-
-Teilzeitausbildungen sowie Vollzeitausbildungen
-mit Praktika mit Verdienstmöglichkeit
-
-1
-
-Ausbildungen mit einer Kursdauer von weniger als vier Monaten pro
-Jahr (Kalender-, Schul- oder Ausbildungsjahr) sowie berufsbegleitende
-Kurse, die umgerechnet nicht wenigstens vier Vollzeitmonate dauern, sind
-nicht beitragsberechtigt. Es wird grundsätzlich nur Präsenzunterricht
-berücksichtigt.
-2
-
-Bei Teilzeitausbildungen werden die geleisteten Lektionen einer Vollzeitausbildung gegenüber gestellt. Das Stipendium für Teilzeitausbildungen
-entspricht dem Anteil der Teilzeitausbildung an einer Vollzeitausbildung.
-Als Grundlage für die Berechnung wird von 1920 Lektionen für eine
-Vollzeitausbildung ausgegangen (4 Monate = 640 Lektionen, 12 Monate =
-1920 Lektionen).
-3
-
-Für Vollzeitausbildungen, welche Praktika mit Verdienstmöglichkeit
-beinhalten, wird während der Zeit des Praktikums kein Stipendium
-ausgerichtet.
-Art. 5a *
-
-Finanzielle Leistungsfähigkeit der Eltern
-
-1
-
-Die finanzielle Leistungsfähigkeit der Eltern im Sinne von Art. 9 Abs. 2
-der Stipendienverordnung2) wird berücksichtigt, wenn der Bewerber die
-massgebende Altersgrenze im Zeitpunkt des Eingabetermins für Gesuche
-um Ausbildungsbeiträge im Herbst bzw. Frühling noch nicht erreicht hat.
-Er wird dann für die zwei darauffolgenden Semester elternabhängig
-eingestuft.
-
-2
-
-2
-
-GDB 419.11
-
-419.111
-3. Stipendien
-Art. 6
-
-Berechnung
-
-1
-
-Die Stipendien werden nach folgendem Punktesystem berechnet:
-a.
-Grundlage + 35 Punkte
-+ 35 Punkte
-b.
-Einkommen und Vermögen (Art. 7)
-höchstens + 25 Punkte
-c. * Geschwister/Kinder
-1.
-vor- und schulpflichtig je + 10 Punkte
-je + 10 Punkte
-2.
-in Ausbildung
-je + 20 Punkte
-d.
-Fahrkosten für zuhause Wohnende (je Fr. 100.– = 2 Punkte)
-höchstens + 10 Punkte
-e.
-Ausbildungsjahr ab erfüllter Schulpflicht (1 Punkt pro Jahr) höchstens
-+ 10 Punkte
-f.
-Hochschulsemester (1 Punkt pro Semester) höchstens + 10 Punkte
-g.
-Abschlussprüfungen an Hochschulen und höheren Fachschulen
-(Diplom, Lizentiat, Doktorat usw.)
-je + 5 Punkte
-h.
-Waise, Halbwaise, geschiedene Ehe, alleinerziehende Eltern,
-Invalidität, Krankheit in der Familie, usw.
-je + 5 Punkte
-i.
-Zuschlag für verheiratete Stipendiaten
-je + 15 Punkte
-k. * Zuschlag für Studierende auf der Tertiärstufe an ausserregionalen
-Hochschulen, Fachhochschulen und höheren Fachschulen
-+ 15
-Punkte
-2
-
-Die ermittelte Punktzahl, multipliziert mit einem Prozent der anerkannten
-Ausbildungskosten gemäss Anhang 1, ergibt das Stipendium.
-3
-
-Bei der Berechnung werden die tatsächlichen, vom Stipendiaten
-angegebenen Kosten bis höchstens zum Betrag der anerkannten
-Ausbildungskosten gemäss Anhang 1 angerechnet.
-4
-
-Bei der Berechnung der Stipendien wird auf die letzte Veranlagung der
-Steuerbehörden abgestützt.
-Art. 7
-
-Steuerbares Einkommen
-
-1
-
-Das steuerbare satzbestimmende Einkommen der Eltern des
-Stipendiaten bzw. des Stipendiaten selber und allenfalls seines Ehegatten
-wird gemäss folgender Tabelle in Punkte umgesetzt:
-EInkommen (Fr.)
-–.–
-1 000.–
-
-Punkte
-+ 25
-+ 24
-3
-
-419.111
-
-EInkommen (Fr.)
-2 000.–
-3 000.–
-4 000.–
-5 000.–
-6 000.–
-7 000.–
-8 000.–
-9 000.–
-10 000.–
-11 000.–
-12 000.–
-13 000.–
-14 000.–
-15 000.–
-16 000.–
-17 000.–
-18 000.–
-19 000.–
-20 000.–
-21 000.–
-22 000.–
-23 000.–
-24 000.–
-25 000.–
-26 000.–
-27 000.–
-28 000.–
-29 000.–
-30 000.–
-31 000.–
-32 000.–
-33 000.–
-34 000.–
-35 000.–
-36 000.–
-37 000.–
-38 000.–
-39 000.–
-40 000.–
-41 000.–
-42 000.–
-4
-
-Punkte
-+ 23
-+ 22
-+ 21
-+ 20
-+ 19
-+ 18
-+ 17
-+ 16
-+ 15
-+ 14
-+ 13
-+ 12
-+ 11
-+ 10
-+ 9
-+ 8
-+ 7
-+ 6
-+ 5
-+ 4
-+ 3
-+ 2
-+ 1
-+ 0
-– 1
-– 2
-– 3
-– 4
-– 5
-– 6
-– 7
-– 8
-– 9
-– 10
-– 11
-– 12
-– 13
-– 14
-– 15
-– 16
-– 17
-
-419.111
-
-EInkommen (Fr.)
-43 000.–
-44 000.–
-45 000.–
-46 000.–
-47 000.–
-48 000.–
-49 000.–
-50 000.–
-51 000.–
-52 000.–
-53 000.–
-54 000.–
-55 000.–
-56 000.–
-57 000.–
-58 000.–
-je weitere Fr. 1 000.–
-
-Punkte
-– 18
-– 19
-– 20
-– 21
-– 22
-– 23
-– 24
-– 25
-– 26
-– 27
-– 28
-– 29
-– 30
-– 31
-– 32
-– 33
-je – 4 Punkte
-
-2
-
-Bei den Lehrlingen sind vom errechneten Stipendium 30 Prozent des
-Jahreslohnes in Abzug zu bringen.
-3
-
-Werden die Eltern des Stipendiaten steuerlich getrennt erfasst, so wird
-ihr
-zusammengerechnetes
-steuerbares
-Einkommen,
-abzüglich
-Fr. 20 000.–, angerechnet; das steuerbare Einkommen der Stiefeltern
-kann angemessen mitberücksichtigt werden. *
-Art. 8
-
-Anrechnung steuerbares Vermögen
-
-1
-
-Vom gesamten steuerbaren Vermögen werden für die Eltern des
-Stipendiaten Fr. 30 000.–, für den Stipendiaten selber und für jedes seiner
-Geschwister, welches in Ausbildung ist, je weitere Fr. 10 000.–
-freigestellt. Vom Rest werden zehn Prozent zum steuerbaren
-satzbestimmenden Einkommen geschlagen. *
-2
-
-Vom steuerbaren Vermögen des Stipendiaten wird die Hälfte zum
-steuerbaren satzbestimmenden Einkommen geschlagen.
-Art. 9
-
-Behandlung ausserhalb des Punktesystems
-
-1
-
-Das Bildungs- und Kulturdepartement kann ein Gesuch ausserhalb des
-Punktesystems behandeln, wenn aufgrund der aufgeführten Kriterien eine
-den Verhältnissen entsprechende Bemessung des Stipendiums nicht
-möglich ist. *
-5
-
-419.111
-Art. 10
-
-Auszahlung
-
-1
-
-Stipendien, die unter dem Minimalansatz gemäss Bundesgesetz liegen,
-werden nicht ausgerichtet.
-2
-
-Die Auszahlung der Stipendien hat bei Volljährigen an diese selbst, bei
-Minderjährigen an den gesetzlichen Vertreter oder bei besonderer
-Abmachung an einen Treuhänder zu erfolgen. *
-4. Studiendarlehen
-Art. 11
-
-Voraussetzung
-
-1
-
-Sofern die Berechnung gemäss Art. 6 Abs. 1 dieser Ausführungsbestimmungen mehr als 60 Minuspunkte ergibt, werden keine Darlehen
-ausgerichtet.
-Art. 12
-
-Höchstdarlehen
-
-1
-
-Die Darlehen für Studien oder Berufsbildung betragen im Jahr
-höchstens Fr. 8 000.– und im gesamten höchstens Fr. 40 000.–.
-Art. 13
-
-Darlehensvertrag
-
-1
-
-Die Fachstelle hat für jedes Studiendarlehen einen Darlehensvertrag
-auszufertigen und nach dessen Unterzeichnung diesen der Finanzverwaltung zur Auszahlung der Beträge weiterzuleiten. *
-2
-
-Der Darlehensvertrag wird dreifach ausgefertigt, je ein Exemplar für den
-Darlehensnehmer, die Finanzverwaltung und die Fachstelle. *
-Art. 14 *
-1
-
-Verzinsung
-
-Studiendarlehen sind vom Darlehensnehmer vom Zeitpunkt seines
-Eintritts ins Erwerbsleben an, spätestens aber sechs Monate nach
-Abschluss der Ausbildung, zu verzinsen, und zwar zum Zinssatz der
-Obwaldner
-Kantonalbank
-für
-Kredite
-an
-öffentlich-rechtliche
-Körperschaften.
-
-6
-
-419.111
-Art. 15
-
-Rückzahlung
-
-1
-
-Spätestens zwei Jahre nach abgeschlossenem Studium beginnt die
-Rückzahlungspflicht des Darlehensnehmers. Das Darlehen soll innert
-weiteren fünf Jahren zurückbezahlt sein.
-2
-
-Die jährliche Rückzahlungspflicht beträgt mindestens Fr. 4 000.–.
-
-3
-
-In Härtefällen und bei selbstverschuldetem Abbruch des Studiums
-können die Verzinsungs- und Rückzahlungsbedingungen durch das
-Bildungs- und Kulturdepartement im Einvernehmen mit dem
-Finanzdepartement abgeändert werden. *
-5. Schlussbestimmungen
-Art. 16
-
-Übergangsbestimmung
-
-1
-
-Die laufenden Darlehensverträge behalten ihre Gültigkeit und sind nach
-den darin enthaltenen Bestimmungen zu erfüllen.
-2
-
-Für die Verzinsung von Darlehen, deren Verträge vor dem 1. Februar
-2000 abgeschlossen wurden, gilt die darin vereinbarte Regelung weiter. *
-Art. 16a *
-
-Übergangsbestimmung zum Nachtrag vom 22. März 2005
-
-1
-
-Die Änderungen gemäss Nachtrag vom 22. März 2005 gelten für
-Stipendiengesuche, welche nach dem 31. März 2005 bei der Fachstelle
-Ausbildungsbeiträge eingegangen sind.
-Art. 17
-
-Inkrafttreten
-
-1
-
-Diese Ausführungsbestimmungen treten auf den 1. Oktober 1992 in
-Kraft.
-
-7
-
-419.111
-Informationen zum Erlass
-Ursprüngliche Fundstelle: OGS 1993, 41
-geändert durch
-- Nachtrag vom 30. September 1997, in Kraft seit 1. Oktober 1997 (OGS
-1997, 100),
-- Nachtrag vom 21. April 1998, in Kraft seit 1. Mai 1998 (OGS 1999, 20),
-- Nachtrag vom 15. Februar 2000, in Kraft seit 1. Februar 2000 (OGS
-2000, 17),
-- Nachtrag vom 14. September 2004, in Kraft rückwirkend seit 1.
-September 2004 (OGS 2004, 51),
-- Nachtrag vom 22. März 2005, in Kraft seit 1. April 2005 (OGS 2005, 23),
-- Nachtrag vom 29. August 2006, in Kraft rückwirkend seit 1. August 2006
-(OGS 2006, 65),
-- die Ausführungsbestimmungen über die Bereinigung des
-Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1.
-August 2007 (OGS 2007, 26 und 35),
-- die AB zur V betreffend die Einführung des Kindes- und
-Erwachsenenschutzrechts vom 26. Juni 2012, in Kraft seit 1. Januar 2013
-(OGS 2012, 48)
-
-8
-
-419.111
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-30.06.1992
-30.09.1997
-21.04.1998
-21.04.1998
-15.02.2000
-15.02.2000
-14.09.2004
-22.03.2005
-22.03.2005
-22.03.2005
-29.08.2006
-29.08.2006
-01.05.2007
-01.05.2007
-01.05.2007
-01.05.2007
-01.05.2007
-01.05.2007
-26.06.2012
-
-01.10.1992
-01.10.1997
-01.05.1998
-01.05.1998
-01.02.2000
-01.02.2000
-01.09.2004
-01.04.2005
-01.04.2005
-01.04.2005
-01.08.2006
-01.08.2006
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.01.2013
-
-Erlass
-Art. 5
-Art. 5a
-Art. 6 Abs. 1, c.
-Art. 14
-Art. 16 Abs. 2
-Art. 5
-Art. 7 Abs. 3
-Art. 8 Abs. 1
-Art. 16a
-Art. 6 Abs. 1, c.
-Art. 6 Abs. 1, k.
-Art. 3 Abs. 1
-Art. 4 Abs. 2
-Art. 9 Abs. 1
-Art. 13 Abs. 1
-Art. 13 Abs. 2
-Art. 15 Abs. 3
-Art. 10 Abs. 2
-
-Erstfassung
-totalrevidiert
-totalrevidiert
-geändert
-totalrevidiert
-eingefügt
-totalrevidiert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-OGS 1993, 41
-OGS 1997, 100
-OGS 1999, 20
-OGS 1999, 20
-OGS 2000, 17
-OGS 2000, 17
-OGS 2004, 51
-OGS 2005, 23
-OGS 2005, 23
-OGS 2005, 23
-OGS 2006, 65
-OGS 2006, 65
-OGS 2007, 26
-OGS 2007, 26
-OGS 2007, 26
-OGS 2007, 26
-OGS 2007, 26
-OGS 2007, 26
-OGS 2012, 48
-
-9
-
-419.111
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Art. 3 Abs. 1
-Art. 4 Abs. 2
-Art. 5
-Art. 5
-Art. 5a
-Art. 6 Abs. 1, c.
-Art. 6 Abs. 1, c.
-Art. 6 Abs. 1, k.
-Art. 7 Abs. 3
-Art. 8 Abs. 1
-Art. 9 Abs. 1
-Art. 10 Abs. 2
-Art. 13 Abs. 1
-Art. 13 Abs. 2
-Art. 14
-Art. 15 Abs. 3
-Art. 16 Abs. 2
-Art. 16a
-
-30.06.1992
-01.05.2007
-01.05.2007
-30.09.1997
-14.09.2004
-21.04.1998
-21.04.1998
-29.08.2006
-29.08.2006
-22.03.2005
-22.03.2005
-01.05.2007
-26.06.2012
-01.05.2007
-01.05.2007
-15.02.2000
-01.05.2007
-15.02.2000
-22.03.2005
-
-01.10.1992
-01.08.2007
-01.08.2007
-01.10.1997
-01.09.2004
-01.05.1998
-01.05.1998
-01.08.2006
-01.08.2006
-01.04.2005
-01.04.2005
-01.08.2007
-01.01.2013
-01.08.2007
-01.08.2007
-01.02.2000
-01.08.2007
-01.02.2000
-01.04.2005
-
-Erstfassung
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-
-OGS 1993, 41
-OGS 2007, 26
-OGS 2007, 26
-OGS 1997, 100
-OGS 2004, 51
-OGS 1999, 20
-OGS 1999, 20
-OGS 2006, 65
-OGS 2006, 65
-OGS 2005, 23
-OGS 2005, 23
-OGS 2007, 26
-OGS 2012, 48
-OGS 2007, 26
-OGS 2007, 26
-OGS 2000, 17
-OGS 2007, 26
-OGS 2000, 17
-OGS 2005, 23
-
-10
-
-419.111
-Anhang 1: Anerkannte Ausbildungen und
-Höchststipendien
-(Art. 4 Abs. 1 und Art. 6 Abs. 3 der Ausführungsbestimmungen)
-Für die anerkannten Ausbildungen werden folgende Höchststipendien
-festgelegt:
-1.
-
-Tertiärstufe
-
-Fr.
-
-1.1
-
-Hochschulen
-
-16 063.–
-
-1.2
-
-Fachhochschulen sowie Pädagogische Hochschulen
-
-16 063.–
-
-1.3
-
-Höhere Fachschulen und Fachschulen
-
-11 405.–
-
-2.
-
-Sekundarstufe II
-
-2.1
-
-Vollzeitschulen (inkl. Internate, Schüler und Schülerinnen
-der Kantonsschule Obwalden im Austauschjahr) sowie
-Berufslehren, Kost und Logis auswärts
-
-11 405.–
-
-2.2
-
-Vollzeitschulen sowie Berufslehren, Mittagessen auswärts
-
-5 352.–
-
-2.3
-
-Vollzeitschulen sowie Berufslehren, Mittagessen zu Hause
-
-2 327.–
-
-2.4
-
-Zusätzlich zu Ziffer 2.1 bis 2.3 Schulgeld bis höchstens
-
-4 657.–
-
-Die Höchststipendien beruhen auf dem Landesindex der Konsumentenpreise, Stand Ende Juni 2006 von 156,2 Punkten. Sie werden jährlich mit
-Stand Ende Juni der Teuerung angepasst und gelten jeweils für die im
-darauffolgenden Herbst und Frühjahr auszuzahlenden Stipendien.
-
-419.111
-Anhang 2: Definition der Begriffe gemäss Art. 2
-Abs. 4 der Stipendienverordnung
-
-1.
-
-Vorbildung
-Als geeignete Vorbildung gelten die durch den Kanton anerkannten und
-nach abgeschlossener Volksschulzeit in Angriff genommenen Vorbereitungen aller Art auf eine Erstausbildung.
-Beispiele von Vorbildungen:
-– 10. Schuljahr,
-– Berufswahljahr,
-– Ganztags-Sprachschulen (z.B. Zwischenjahr im Welschland),
-– Vorschulen für medizinisches Hilfspersonal,
-– Vorkurse Kunstgewerbeschule.
-
-2.
-
-Erstausbildung
-Als Erstausbildung gilt eine Grundausbildung, die über eine oder mehrere Stufen dauert und bis zum Abschluss und Erreichen eines ersten anerkannten Berufsziels verläuft.
-Beispiele von Erstausbildungen:
-– Kaufmännischer oder gewerblicher Abschluss,
-– Berufsmatura (lehrbegleitend, berufsbegleitend, Vollzeitmodell),1
-– Diplomhandelsschule gemäss Bundesgesetz über die Berufsbildung,
-– Diplom eines Lehrerseminars,
-– Gymnasium/Universität bis zum fachwissenschaftlichen Abschluss
-(Lizentiat),
-– Arztgehilfinnenschule mit Diplomabschluss,
-– Landwirtschaftliche Fachschule.
-
-1
-
-Eingefügt durch Nachtrag vom 30. September 1997
-
-419.111
-
-3.
-
-Weiterbildung
-Als Weiterbildung gilt der Besuch von anerkannten, weiterführenden
-Ausbildungsstätten, die das Erreichen einer nächsthöheren Stufe in einer bereits erlernten und abgeschlossenen Berufsrichtung (Erstausbildung) ermöglichen und die zwingend auf der vorangegangenen Ausbildung aufbaut.
-Beispiele von Weiterbildungen:
-Erstausbildung
-Handwerkliche Berufslehre
-Maurer
-Kaufmännische Lehre
-Krankenpflegeschule
-Primarlehrer
-
-Universität
-4.
-
-Weiterbildung
-– Ausbildung zum Meister
-– Technischer Kaufmann
-– HTL/ETH
-– Baupolier
-– Bauführer
-– HWV
-– Kaderausbildung
-– Sekundarlehrer
-– Reallehrer
-– Sonderschul- oder Kleinklassenlehrer
-– Pädagogische Berufe im universitären
-Bereich
-– Doktorat
-
-Zweitausbildung
-Der Begriff Zweitausbildung ist identisch mit dem ebenfalls gebrauchten
-Begriff zweiter Bildungsgang.
-Als Zweitausbildung gilt eine Ausbildung, die in Angriff genommen wird,
-nachdem eine Erstausbildung mit Erfolg abgeschlossen wurde. Der Beginn der Zweitausbildung beruht auf einem rein freiwillig gefassten Entschluss.
-Beispiele von Zweitausbildungen:
-Erstausbildung
-Abgeschlossene Berufslehre
-Abgeschlossene Berufslehre
-Abgeschlossene Lehre als
-Arztgehilfin
-Laborantinnenlehre
-
-2
-
-Zweitausbildung
-– Matura/Hochschule
-– theologische Schule; Universität
-
-– Lehre als kaufmännische Angestellte
-– Gymnasium/Universität
-
-419.111
-Lehrerdiplom
-Gymnasium, Universität
-Abgeschlossenes Hochschulstudium
-5.
-
-– nichtpädagogische universitäre
-Ausbildung
-– Berufslehre
-– zweites Hochschulstudium
-– Nachdiplomstudium
-
-Umschulung
-Eine Umschulung ist im Grunde genommen identisch mit einer zweiten
-Ausbildung, also einer Ausbildung, die in Angriff genommen wird, nachdem eine erste Ausbildung mit einem beruflichen Abschluss beendet
-wurde.
-Der Entschluss zu einer Umschulung beruht jedoch auf äusseren Einflüssen, allenfalls eventuell höherer Gewalt, wie z.B. nach besonderen
-Sachzwängen wie Krankheit, Invalidität oder Arbeitslosigkeit. Mit einer
-Umschulung ist das Ziel verbunden, einen neuen Weg in einen aktiven
-Beruf und in eine Verdienstmöglichkeit zu schaffen.
-
-3
+- a. eidgenössische Berufsprüfungen oder eidgenössische höhere Fachprüfungen;
+- b. höhere Fachschulen;
+- c. Fachhochschulen;
+- d. Pädagogische Hochschulen;
+- e. Universitäten und Eidgenössische Technische Hochschulen.
+
+# 2. Berechnung des finanziellen Bedarfs
+
+###### Art. 4 Datengrundlage
+
+<sup>1</sup> Die Berechnung des finanziellen Bedarfs wird in der Regel gestützt auf die letzte rechtskräftige Steuerveranlagung vorgenommen. Ist diese älter als zwei Jahre, kann auch auf provisorische Steuerdaten abgestellt werden.
+
+<sup>2</sup> Bei Studierenden, die ein Vollzeitstudium absolvieren, wird auf die zumutbare Eigenleistung gemäss Art. 9 Abs. 2 dieser Ausführungsbestimmungen und auf das steuerbare Vermögen abgestützt.
+
+###### Art. 5 Grundsatz
+
+<sup>1</sup> Der finanzielle Bedarf errechnet sich aus dem Total der anerkannten Ausbildungs- und Lebenshaltungskosten abzüglich der zumutbaren Eigen- und Fremdleistungen.
+
+<sup>2</sup> Die Höhe des Ausbildungsbeitrages entspricht dem finanziellen Bedarf. Er wird auf 100 Franken auf- oder abgerundet. Vorbehalten bleibt Artikel 12 dieser Ausführungsbestimmungen.
+
+<sup>3</sup> Der finanzielle Bedarf mehrerer gesuchstellender Personen der gleichen Familie wird zusammengerechnet. Vorbehalten bleibt Artikel 12 dieser Ausführungsbestimmungen.
+
+###### Art. 6 Anerkannte Ausbildungskosten
+
+<sup>1</sup> Für Ausbildungen auf der Sekundarstufe II gelten folgende Beträge als anerkannt:
+
+- a. Schulgeld und Prüfungsgebühren: tatsächliche Kosten, höchstens aber 5 000 Franken;
+- b. Schulmaterial, Laborgebühren und Exkursionen: tatsächliche Kosten, höchstens aber 1 000 Franken;
+- c. Reisekosten: tatsächliche Kosten der öffentlichen Verkehrsmittel, höchstens aber die Kosten eines Generalabonnements der 2. Klasse.
+
+<sup>2</sup> Für Ausbildungen auf der Tertiärstufe gelten folgende Beträge als anerkannt:
+
+- a. Schulgeld, Studien- und Prüfungsgebühren: tatsächliche Kosten, höchstens aber 10 000 Franken;
+- b. Schulmaterial, Laborgebühren und Exkursionen: tatsächliche Kosten, höchstens aber 2 000 Franken;
+- c. Reisekosten: tatsächliche Kosten der öffentlichen Verkehrsmittel, höchstens aber die Kosten eines Generalabonnements der 2. Klasse. Kann die Bildungsinstitution nicht oder nur erschwert mit öffentlichen Verkehrsmitteln erreicht werden, wird ein Zuschlag von 65 Prozent, höchstens aber ein Betrag von 3 500 Franken anerkannt.
+
+###### Art. 7 Anerkannte Lebenshaltungskosten a. ausbildungsbedingte Lebenshaltungskosten
+
+<sup>1</sup> Fallen bedingt durch die Ausbildung Kosten für Unterkunft und Verpflegung ausserhalb des Elternhauses an, gelten folgende Beträge als anerkannt:
+
+- a. Kostgeld (Morgen-, Mittag- und Abendessen) auswärts: 5 000 Franken;
+- b. nur Mittagessen auswärts: 3 000 Franken;
+- c. Logis auswärts: tatsächliche Kosten, höchstens aber 8 400 Franken;
+- d. Aufenthalt in einem Internat: tatsächliche Kosten, höchstens aber die Beträge nach Buchstabe a. und c.
+
+<sup>2</sup> Die Ansätze gelten für Vollzeitausbildungen und für ein Jahr. Für Teilzeitausbildungen und für Ausbildungen auf der Sekundarstufe II sind sie entsprechend zu kürzen.
+
+###### Art. 8 b. allgemeine Lebenshaltungskosten
+
+<sup>1</sup> Als allgemeine Lebenshaltungskosten werden folgende Beträge anerkannt:
+
+- a. Krankenkassenprämie abzüglich der entsprechenden, ausbezahlten Prämienverbilligung;
+- b. übrige Kosten wie Kleider, Wäsche und Taschengeld: bis 18 Jahre 0 Franken, ab 18 Jahren 2 500 Franken.
+
+<sup>2</sup> Ist der gesuchstellenden Person das Wohnen bei den Erziehungsberechtigten aus Gründen wie Alter oder persönlicher Verhältnisse nicht zumutbar, werden die Lebenshaltungskosten mit folgenden Pauschalbeträgen berücksichtigt:
+
+- a. 25 000 Franken abzüglich der ausbezahlten Prämienverbilligung;
+- b. für jedes minderjährige oder in Ausbildung stehende Kind, für dessen Unterhalt die gesuchstellende Person zu sorgen hat: 6 000 Franken.
+
+<sup>3</sup> Im Fall von Art. 8 Abs. 2 dieser Ausführungsbestimmungen werden die Beträge gemäss Art. 7 und Art. 8 Abs. 1 dieser Ausführungsbestimmungen nicht mehr berücksichtigt.
+
+###### Art. 9 Zumutbare Eigenleistung
+
+<sup>1</sup> Die zumutbare Eigenleistung bestimmt sich nach Art. 11 Abs. 2 der Stipendienverordnung.
+
+<sup>2</sup> Bei Vollzeitausbildungen ohne Verdienst werden auf der Sekundarstufe II 1 000 Franken und auf der Tertiärstufe 4 000 Franken pauschal für Lohn zuzüglich zehn Prozent des steuerbaren Vermögens als zumutbare Eigenleistung in die Berechnung einbezogen.
+
+<sup>3</sup> Bei Vollzeitausbildungen mit Verdienst, insbesondere bei Lernenden und Praktikumsleistenden, werden 90 Prozent des Jahreslohns in die Berechnung einbezogen.
+
+###### Art. 10 Zumutbare Fremdleistung
+
+<sup>1</sup> Die zumutbare Fremdleistung der Erziehungsberechtigten oder anderer zum Unterhalt verpflichteter Personen entspricht 90 Prozent der Differenz zwischen dem anrechenbaren Einkommen gemäss Art. 11 Abs. 2 der Stipendienverordnung und den stipendienrechtlichen Abzügen gemäss Art. 11 dieser Ausführungsbestimmungen.
+
+<sup>2</sup> Bei teilweiser Berücksichtigung der zumutbaren Leistung der Erziehungsberechtigten oder anderer gesetzlich zu Unterhalt verpflichteter Personen im Sinne von Art. 11 Abs. 3 der Stipendienverordnung wird als zumutbare Fremdleistung nur jener Teil angerechnet, der nach Abzug allfälliger Beiträge an weitere, sich in Ausbildung befindenden Kinder 40 000 Franken übersteigt.
+
+###### Art. 11 Stipendienrechtliche Abzüge
+
+<sup>1</sup> Die stipendienrechtlichen Abzüge betragen:
+
+- a. 65 000 Franken, wenn die Erziehungsberechtigten oder zum Unterhalt verpflichteten Personen einen gemeinsamen Haushalt führen;
+- b. je 40 000 Franken, wenn die Erziehungsberechtigten oder die zum Unterhalt verpflichteten Personen keinen gemeinsamen Haushalt führen;
+- c. 50 000 Franken für Alleinerziehende, wenn aus objektiven Gründen (z.B. Tod oder unbekannter Aufenthalt) nicht mit Leistungen von weiteren Erziehungsberechtigten oder zum Unterhalt verpflichteten Personen gerechnet werden kann.
+
+# 3. Ausbildungsbeiträge
+
+###### Art. 12 Höchst- und Mindestansätze
+
+<sup>1</sup> Die Höchstansätze für die Ausbildungsbeiträge betragen:
+
+- a. 12 000 Franken für Personen in Ausbildungen auf der Sekundarstufe II ;
+- b. 16 600 Franken für Personen in Ausbildungen auf der Tertiärstufe;
+
+<sup>2</sup> Die jährlichen Höchstansätze gemäss Absatz 1 erhöhen sich bei Personen in Ausbildung, die gegenüber Kindern unterhaltspflichtig sind, um 4 000 Franken pro Kind.
+
+<sup>3</sup> Ausbildungsbeiträge von weniger als 500 Franken werden nicht ausbezahlt.
+
+<sup>4</sup> Als Darlehen werden in der Regel pro Jahr höchstens 10 000 Franken ausbezahlt. Pro Ausbildung darf das gesamte Darlehen den Betrag von 50 000 Franken nicht übersteigen.
+
+<sup>5</sup> Die in Absatz 1 genannten Beträge werden vom Bildungs- und Kulturdepartement jährlich angepasst, sobald der Landesindex der Konsumentenpreise um fünf Indexpunkte angestiegen ist (Dezember 2011: 99.3 Punkte auf der Basis Dezember 2010: 100 Punkte). Dabei wird auf den nächsten Frankenbetrag aufgerundet.
+
+###### Art. 13 Verhältnis zwischen Stipendien und Darlehen
+
+<sup>1</sup> Für die erste Ausbildung auf der Tertiärstufe werden Stipendien und Darlehen gesplittet: 80 Prozent werden als Stipendium, 20 Prozent als Darlehen ausbezahlt.
+
+<sup>2</sup> Ergibt sich aus dem Splitting ein Darlehensbetrag von weniger als 500 Franken, so wird dieser Betrag als Stipendium ausbezahlt.
+
+# 4. Verzinsung und Rückzahlung der Darlehen
+
+###### Art. 14 Verzinsung
+
+<sup>1</sup> Darlehen sind ab dem auf den Abschluss oder Abbruch der Ausbildung folgenden Monat zu verzinsen. Der Beginn der Verzinsung kann in begründeten Fällen aufgeschoben werden.
+
+<sup>2</sup> Zur Anwendung kommt der Zinssatz “variable Hypotheken – Hypothek Wohnbau” der Obwaldner Kantonalbank. Stichtag für die Festlegung des Satzes ist jeweils der 1. Oktober.
+
+###### Art. 15 Beginn der Rückzahlungspflicht
+
+<sup>1</sup> Die Rückzahlungspflicht beginnt spätestens ein Jahr nach Abschluss oder Abbruch der Ausbildung. Die Darlehen sind innerhalb von höchstens sechs Jahren nach Abschluss oder Abbruch der Ausbildung in Raten zurückzuzahlen. Die jährliche Rückzahlungsrate beträgt mindestens 1 000 Franken.
+
+<sup>2</sup> Die Fachstelle Ausbildungsbeiträge vereinbart den Beginn der Rückzahlungspflicht im Darlehensvertrag.
+
+# 5. Verfahren
+
+###### Art. 16 Ausschreibung
+
+<sup>1</sup> Die Fachstelle Ausbildungsbeiträge schreibt die Ausbildungsbeiträge im Amtsblatt zweimal jährlich aus.
+
+###### Art. 17 Gesuch
+
+<sup>1</sup> Das Gesuch um Ausbildungsbeiträge ist während des laufenden Ausbildungsjahres bei der Fachstelle Ausbildungsbeiträge einzureichen. Pro Ausbildungsjahr kann nur ein Gesuch eingereicht werden.
+
+<sup>2</sup> Es muss die auf dem Formular für Ausbildungsbeiträge verlangten Angaben und Unterlagen enthalten.
+
+<sup>3</sup> Es besteht kein Anspruch auf Ausbildungsbeiträge, wenn das Gesuch unvollständig oder nicht rechtzeitig eingereicht worden ist, oder wenn die gesuchstellende Person die für die Ermittlung des anrechenbaren Einkommens und Vermögens erforderlichen Unterlagen trotz Aufforderung nicht fristgerecht einreicht.
+
+###### Art. 18 Mitteilung des Entscheides
+
+<sup>1</sup> Die Fachstelle Ausbildungsbeiträge teilt den Entscheid über die Gewährung des Ausbildungsbeitrages der gesuchstellenden Person in Form einer Verfügung schriftlich mit.
+
+###### Art. 19 Ausfertigung des Darlehensvertrages
+
+<sup>1</sup> Die Fachstelle Ausbildungsbeiträge fertigt in Verbindung mit der Finanzverwaltung den Darlehensvertrag pro Ausbildungsjahr aus und unterbreitet ihn der Darlehensnehmerin oder dem Darlehensnehmer zur Unterzeichnung.
+
+###### Art. 20 Auszahlung
+
+<sup>1</sup> Die Ausbildungsbeiträge werden nach Ablauf der Beschwerdefrist ausbezahlt. In begründeten Fällen kann die Auszahlung früher erfolgen.
+
+<sup>2</sup> Die Auszahlung der Darlehen erfolgt in jedem Fall erst nach der Unterzeichnung des Darlehensvertrages.
+
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2014, 28
+
+Ursprüngliches Inkrafttreten: 1. August 2014
+
+Aufgehobene Erlasse:
+
+AB über Ausbildungsbeiträge vom 30. Juni 1992 ( OGS 1993, 41, OGS 1997, 100, OGS 1999, 20, OGS 2000, 17, OGS 2004, 51, OGS 2005, 23, OGS 2006, 65, OGS 2007, 26 und 35, OGS 2012, 48)
+
+OGS 2014, 28
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 10.06.2014 | 01.08.2014 | Erlass | Erstfassung | OGS 2014, 28 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.06.2014 | 01.08.2014 | Erstfassung | OGS 2014, 28 |
+
+[^1]: GDB 419.11
