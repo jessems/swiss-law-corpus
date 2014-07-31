@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "450.11"
 title: "LOI sur la protection de la nature, des monuments et des sites"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/129417/fr"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/129429/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23025"
 format: "pdf"
 ---
 
-Adopté le 10.12.1969, entrée en vigueur le 01.01.1970 - Etat au 01.01.2011 (en vigueur)
+Adopté le 10.12.1969, entrée en vigueur le 01.01.1970 - Etat au 01.08.2014 (en vigueur)
 
 LOI
 sur la protection de la nature, des monuments et des sites
@@ -181,13 +181,13 @@ Protection de la nature, du paysage, des monuments et des sites
 
 450.11
 
-Art. 11 11
+Art. 11 11, 16
 1
 
 Si aucune enquête en vue du classement de l'objet au sens des dispositions des chapitres III, section II, et V, section II,
 ci-après n'a été ouverte dans un délai de six mois dès la date des mesures conservatoires, celles-ci deviennent caduques. En
-cas de nécessité, le Département de la sécurité et de l'environnement, respectivement le Département des infrastructures
-peut prolonger ce délai de six mois au plus.
+cas de nécessité, le Département de la sécurité et de l'environnement, respectivement le département en charge des
+monuments, sites et archéologieA peut prolonger ce délai de six mois au plus.
 Art. 11bis 1
 1
 
@@ -235,16 +235,16 @@ Avis aux propriétaires
 L'inventaire est public. L'inscription d'un objet à l'inventaire est publiée dans la «Feuille des avis officiels du Canton de
 Vaud».
 Art. 16
-Obligation du propriétaire 8
+Obligation du propriétaire 8, 16
 1
 Le propriétaire ou autre titulaire d'un droit réel sur un objet ou ses abords figurant à l'inventaire a l'obligation d'annoncer
-au Département de la sécurité et de l'environnement, respectivement le Département des infrastructuresA, tous travaux qu'il
-envisage d'y apporter.
+au Département de la sécurité et de l'environnement, respectivement le département en charge des monuments, sites et
+archéologieA, tous travaux qu'il envisage d'y apporter.
 Art. 17
-Effet de l'inventaire 8
+Effet de l'inventaire 8, 16
 1
-Le Département de la sécurité et de l'environnement, respectivement le Département des infrastructuresA peut, soit
-autoriser les travaux annoncés, soit ouvrir une enquête en vue de classement.
+Le Département de la sécurité et de l'environnement, respectivement le département en charge des monuments, sites et
+archéologieA peut, soit autoriser les travaux annoncés, soit ouvrir une enquête en vue de classement.
 2
 
 Aucune atteinte ne peut être portée à l'objet durant l'enquête.
@@ -289,17 +289,17 @@ Plan de classement
 1
 Le plan de classement délimite l'aire géographique d'application de la décision.
 Art. 23
-Effet du classement 8
+Effet du classement 8, 16
 1
 Aucune atteinte ne peut être portée à un objet classé sans autorisation préalable Département de la sécurité et de
-l'environnement, respectivement le Département des infrastructuresA.
+l'environnement, respectivement le département en charge des monuments, sites et archéologieA.
 Art. 24
 Procédure d'enquête publique 7, 9, 10, 11
 1
 Le projet de décision de classement, le cas échéant, le plan de classement sont soumis par le Service des forêts, de la
-faune et de la natureA à une enquête publique. Ils sont déposés, avec les pièces annexées, pendant trente jours au greffe
+faune et de la natureAà une enquête publique. Ils sont déposés, avec les pièces annexées, pendant trente jours au greffe
 municipal de la commune sur le territoire de laquelle se trouve l'objet à classer, où le public peut en prendre connaissance.
-L'article 73 LATCB est applicable par analogie.
+L'article 73 LATCBest applicable par analogie.
 Art. 25 7, 9
 
 …
@@ -340,24 +340,24 @@ SECTION III
 ENTRETIEN DES OBJETS CLASSÉS
 
 Art. 29
-Obligations du propriétaire 8, 13
+Obligations du propriétaire 8, 13, 16
 1
 Sous réserve des dispositions découlant des articles 32 à 34 ci-après, l'entretien d'un objet classé incombe à son
 propriétaire.
 2
 
-Si besoin est, Département de la sécurité et de l'environnement, respectivement le Département des infrastructuresA lui
-fixe un délai convenable pour effectuer les travaux d'entretien nécessaires.
+Si besoin est, Département de la sécurité et de l'environnement, respectivement le département en charge des monuments,
+sites et archéologieA lui fixe un délai convenable pour effectuer les travaux d'entretien nécessaires.
 3
 
 …
 
-Art. 30 8, 13
+Art. 30 8, 13, 16
 1
 
 Lorsque le propriétaire d'un objet classé lui a porté atteinte sans autorisation, il est tenu de le rétablir dans son état
-antérieur. Le Département de la sécurité et de l'environnement, respectivement le Département des infrastructuresA lui fixe
-un délai convenable à cet effet.
+antérieur. Le Département de la sécurité et de l'environnement, respectivement le département en charge des monuments,
+sites et archéologieA lui fixe un délai convenable à cet effet.
 
 Protection de la nature, du paysage, des monuments et des sites
 
@@ -367,7 +367,7 @@ Protection de la nature, du paysage, des monuments et des sites
 
 …
 
-Art. 31 8, 15
+Art. 31 8, 15, 16
 1
 
 S'agissant d'un immeuble, les frais engagés par l'Etat en application des articles 29, alinéa 3 et 30, alinéa 2, ci-dessus sont
@@ -375,9 +375,9 @@ garantis par une hypothèque légale, conformément au code de droit privé judi
 2
 
 L'hypothèque d'un montant supérieur à mille francs est inscrite au Registre foncier sur la réquisition Département de la
-sécurité et de l'environnement, respectivement le Département des infrastructuresB indiquant le nom du débiteur, les
-immeubles grevés et la durée de la garantie. La réquisition est accompagnée d'une copie de l'avis de perception certifiée
-conforme à l'original, ainsi que, le cas échéant, des décisions prises par l'autorité de recours.
+sécurité et de l'environnement, respectivement le département en charge des monuments, sites et archéologieA indiquant le
+nom du débiteur, les immeubles grevés et la durée de la garantie. La réquisition est accompagnée d'une copie de l'avis de
+perception certifiée conforme à l'original, ainsi que, le cas échéant, des décisions prises par l'autorité de recours.
 Art. 32
 Entretien des réserves
 1
@@ -522,10 +522,10 @@ Sont également protégés les terrains contenant ces objets et leurs abords.
 Aucune atteinte ne peut leur être portée qui en altère le caractère.
 
 Art. 47
-Mesures conservatoires
+Mesures conservatoires16
 1
-Lorsqu'un danger imminent menace un tel objet, le Département des infrastructuresA prend les mesures nécessaires à sa
-sauvegarde.
+Lorsqu'un danger imminent menace un tel objet, le département en charge des monuments, sites et archéologieA prend les
+mesures nécessaires à sa sauvegarde.
 2
 
 L'article 10, alinéas 2 et 3, est applicable.
@@ -618,11 +618,11 @@ Participation financière de l'Etat
 1
 L'Etat peut participer financièrement aux fouilles ainsi qu'à l'entretien et à la restauration des monuments historiques et
 antiquités classés.
-Art. 57
+Art. 57 16
 1
 
-Le Département des infrastructuresA peut réduire ou supprimer les subsides alloués pour des fouilles ou des restaurations
-lorsque les travaux ont été exécutés de manière non conforme aux conditions prescrites.
+Le département en charge des monuments, sites et archéologieA peut réduire ou supprimer les subsides alloués pour des
+fouilles ou des restaurations lorsque les travaux ont été exécutés de manière non conforme aux conditions prescrites.
 Art. 58
 Délégation de compétence
 1
@@ -647,14 +647,14 @@ Fonds
 Pour assurer le financement des tâches incombant à l'Etat en matière de conservation des monuments historiques et des
 antiquités, il est créé un «Fonds cantonal des monuments historiques».
 Art. 61
-Financement du fonds
+Financement du fonds16
 1
 Ce fonds est alimenté par:
 a. un crédit annuel prévu au budget de l'Etat;
 b. des libéralités et autres prestations.
 2
 
-Il est géré par le Département des infrastructuresA.
+Il est géré par le département en charge des monuments, sites et archéologieA.
 
 SECTION V
 
@@ -694,29 +694,29 @@ mise en gage.
 Ce droit doit s'exercer dans un délai de trois mois.
 
 Art. 66
-Objets mobiliers
+Objets mobiliers16
 1
 Les objets mobiliers classés appartenant à l'Etat ou à une commune sont inaliénables.
 2
 
-Lorsque le propriétaire d'un objet classé l'aliène ou le met en gage, il doit en informer immédiatement le Département des
-infrastructuresA.
+Lorsque le propriétaire d'un objet classé l'aliène ou le met en gage, il doit en informer immédiatement le département en
+charge des monuments, sites et archéologieA.
 
 Chapitre VI
 
 Trouvailles et fouilles
 
 Art. 67
-Régions archéologiques
+Régions archéologiques16
 1
-Le Département des infrastructuresA détermine les régions archéologiques dans lesquelles tous travaux dans le sol ou sous
-les eaux doivent faire l'objet d'une autorisation.
+Le département en charge des monuments, sites et archéologieA détermine les régions archéologiques dans lesquelles tous
+travaux dans le sol ou sous les eaux doivent faire l'objet d'une autorisation.
 Art. 68
-Signalement des trouvailles 8
+Signalement des trouvailles 8, 16
 1
 La découverte de toute construction ancienne ou de tout objet archéologique doit être immédiatement signalée au
-Département des infrastructuresAet la découverte de toute curiosité naturelle au sens de l'article 724 CCSBau Département
-de la sécurité et de l'environnementC.
+département en charge des monuments, sites et archéologieA et la découverte de toute curiosité naturelle au sens de
+l'article 724 CCSBau Département de la sécurité et de l'environnementC.
 Art. 69
 Suspension des travaux 8
 1
@@ -736,10 +736,10 @@ Art. 71
 En règle générale, les trouvailles sont déposées dans les musées cantonaux ou musées locaux officiels appropriés.
 
 Art. 72
-Fouilles archéologiques
+Fouilles archéologiques16
 1
-Aucune fouille archéologique ne peut être entreprise sans l'autorisation du Département des infrastructuresA.
-L'autorisation d'entreprendre de telles fouilles n'entraîne pas de droit sur les objets découverts.
+Aucune fouille archéologique ne peut être entreprise sans l'autorisation du département en charge des monuments, sites et
+archéologieA. L'autorisation d'entreprendre de telles fouilles n'entraîne pas de droit sur les objets découverts.
 Art. 73
 1
 
@@ -857,7 +857,7 @@ SECTION III
 COMMISSION DES MONUMENTS HISTORIQUES
 
 Art. 82
-Composition 10
+Composition 10, 16
 1
 La Commission des monuments historiques est composée de onze à treize membres, nommés par le Conseil d'Etat.
 
@@ -867,9 +867,10 @@ L. protection de la nature, des monuments et des sites
 
 2
 
-Présidée par le chef du Département des infrastructuresA, elle comprend notamment le chef du Département des
-institutions et relations extérieuresB, le chef du Service des affaires culturelles, l'architecte de l'Etat, l'archéologue cantonal,
-le conservateur cantonal des monuments historiques et le directeur du Musée cantonal d'archéologie et d'histoire.
+Présidée par le chef du département en charge des monuments, sites et archéologieA, elle comprend notamment le chef du
+Département des institutions et relations extérieuresB, le chef du Service des affaires culturelles, l'architecte de l'Etat,
+l'archéologue cantonal, le conservateur cantonal des monuments historiques et le directeur du Musée cantonal d'archéologie
+et d'histoire.
 Art. 83
 Compétences
 1
@@ -912,17 +913,17 @@ DÉPARTEMENTS 8
 SECTION V
 
 Art. 87
-Compétences 2, 8, 10, 14
+Compétences 2, 8, 10, 14, 16
 1
 L'exécution de la présente loi relève du Département :
 a.
 b.
 2
 
-des infrastructuresA;
+en charge des monuments, sites et archéologieA ;
 de la sécurité et de l'environnement.
 
-Les compétences spéciales attribuées au Département des institutions et des relations extérieuresB sont réservées.
+Les compétences spéciales attribuées au Département des institutions et des relations extérieuresBsont réservées.
 
 3
 
@@ -939,7 +940,7 @@ Le département concerné statue sur les demandes de subventions jusqu'à 200'00
 Art. 88
 Compétences
 1
-Le Département des institutions et des relations extérieuresA est compétent dans les cas suivants :
+Le Département des institutions et des relations extérieuresAest compétent dans les cas suivants :
 1.
 2.
 3.
@@ -1072,7 +1073,7 @@ Le Conseil d'Etat est chargé de la publication et de l'exécution de la présen
 
 Chapitre XII
 
-Dispositions transitoires de la loi du 11 février 2003 A
+Dispositions transitoires de la loi du 11 février 2003A
 
 Art. 2
 1
@@ -1083,7 +1084,7 @@ sont déjà prononcés au moment de l'entrée en vigueur de la présente loi.
 Entrée en vigueur : 01.01.1970.
 
 en vigueur
-Etat au 01.01.2011
+Etat au 01.08.2014
 
 Tableau des modifications ( LPNMS )
 
@@ -2035,9 +2036,161 @@ Art.
 Alinéa(s)
 1
 
+450.11-16
+
 En vigueur le
 
 Etat
+Modification
+
+modif. diff. le 08.04.2014 (RA/FAO 25.04.2014)
+
+historique
+
+ev le 01.08.2014
+
+(RA/FAO 11.07.2014)
+Actes liés
+
+Pour l'instant seul l'article 2 (dénomination des autorités compétentes) entre en vigueur au 01.08.2014. L'entrée en vigueur du reste de la loi sera ﬁxée
+ultérieurement.
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+historique
+
+Inconnue
+
+historique
+
+11
+
+1
+
+Modification
+
+historique
+
+16
+
+1
+
+Modification
+
+historique
+
+17
+
+1
+
+Modification
+
+historique
+
+23
+
+1
+
+Modification
+
+historique
+
+29
+
+1
+
+Modification
+
+historique
+
+30
+
+1
+
+Modification
+
+historique
+
+31
+
+2
+
+Modification
+
+historique
+
+47
+
+1
+
+Modification
+
+historique
+
+57
+
+1
+
+Modification
+
+historique
+
+61
+
+2
+
+Modification
+
+historique
+
+66
+
+2
+
+Modification
+
+historique
+
+67
+
+1
+
+Modification
+
+historique
+
+68
+
+1
+
+Modification
+
+historique
+
+72
+
+1
+
+Modification
+
+historique
+
+82
+
+2
+
+Modification
+
+historique
+
+87
+
+1
+
 Modification
 
 historique
@@ -2054,7 +2207,7 @@ Loi sur la protection de la nature, des monuments et des sites (LPNMS)
 du 10.12.1969
 
 C12
-Comm. A :
+Comm. A : RA 2003 101
 
 Art. 3 lien vers article
 Comm. A : Règlement du 22.03.1989 d'application de la loi du 10.12.1969 sur la protection de la nature, des
@@ -2077,52 +2230,42 @@ Art. 10 lien vers article
 Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
 monuments et des sites (R 2002 128)
 
+Art. 11 lien vers article
+Comm. A : Actuellement Département des finances et des relations extérieures
+
 Art. 12 lien vers article
 Comm. A : Cet inventaire a reçu l'approbation du Conseil d'Etat le 16.08.1972 et a été publié dans la
 FAO 1972, p. 2529 ; non publié dans le Recueil annuel ni dans le RSV, il peut être consulté auprès
 de la Direction générale de l'environnement
 
 Art. 16 lien vers article
-Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128). Actuellement Département des infrastructures et des
-ressources humaines.
+Comm. A : Actuellement Département des finances et des relations extérieures
 
 Art. 17 lien vers article
-
-Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128). Actuellement Département des infrastructures et des
-ressources humaines.
+Comm. A : Actuellement Département des finances et des relations extérieures
 
 Art. 19 lien vers article
 Comm. A : Loi fédérale du 01.07.1966 sur la protection de la nature et du paysage (RS 451)
 
 Art. 23 lien vers article
-Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128). Actuellement Département des infrastructures et des
-ressources humaines.
+Comm. A : Actuellement Département des finances et des relations extérieures
 
 Art. 24 lien vers article
-Comm. A : Actuellement Département du territoire et de l’environnement
+Comm. A : Direction générale de l'environnement
 Comm. B : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 26 lien vers article
 Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 29 lien vers article
-Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128). Actuellement Département des infrastructures et des
-ressources humaines.
+Comm. A : Actuellement Département des finances et des relations extérieures
 
 Art. 30 lien vers article
-Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128). Actuellement Département des infrastructures et des
-ressources humaines.
+Comm. A : Actuellement Département des finances et des relations extérieures
 
 Art. 31 lien vers article
+Comm. A : Actuellement Département des finances et des relations extérieures
 Comm. A : Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.02)
-Comm. B : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128). Actuellement Département des infrastructures et des
-ressources humaines.
 
 Art. 35 lien vers article
 Comm. A : Règlement du 22.03.1989 d'application de la loi du 10.12.1969 sur la protection de la nature, des
@@ -2139,9 +2282,7 @@ Art. 44 lien vers article
 Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
 
 Art. 47 lien vers article
-Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128). Actuellement Département des infrastructures et des
-ressources humaines.
+Comm. A : Actuellement Département des finances et des relations extérieures
 
 Art. 49 lien vers article
 Comm. A : Le premier inventaire dressé conformément à cet article a reçu l'approbation du Conseil d'Etat le
@@ -2149,14 +2290,10 @@ Comm. A : Le premier inventaire dressé conformément à cet article a reçu l'a
 bâtiments, monuments et archéologie
 
 Art. 57 lien vers article
-Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128). Actuellement Département des infrastructures et des
-ressources humaines.
+Comm. A : Actuellement Département des finances et des relations extérieures
 
 Art. 61 lien vers article
-Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128). Actuellement Département des infrastructures et des
-ressources humaines.
+Comm. A : Actuellement Département des finances et des relations extérieures
 
 Art. 62 lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
@@ -2165,48 +2302,40 @@ Art. 64 lien vers article
 Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
 
 Art. 66 lien vers article
-Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128). Actuellement Département des infrastructures et des
-ressources humaines.
+Comm. A : Actuellement Département des finances et des relations extérieures
 
 Art. 67 lien vers article
-Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128). Actuellement Département des infrastructures et des
-ressources humaines.
+Comm. A : Actuellement Département des finances et des relations extérieures
 
 Art. 68 lien vers article
-
-Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128)
+Comm. A : Actuellement Département des finances et des relations extérieures
 Comm. B : Code civil suisse du 10.12.1907 (RS 210)
 Comm. C : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
 monuments et des sites (R 2002 128)
 
 Art. 72 lien vers article
-Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128). Actuellement Département des infrastructures et des
-ressources humaines.
+Comm. A : Actuellement Département des finances et des relations extérieures
 
 Art. 73 lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 79 lien vers article
+
 Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
 monuments et des sites (R 2002 128)
 Comm. B : Actuellement Direction générale de l'environnement
 Comm. C : Service du développement territorial
 Comm. D : Actuellement Service des opérations foncières
 Comm. E : Actuellement Direction générale de l'environnement
+
 Art. 82 lien vers article
-Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128). Actuellement Département des infrastructures et des
-ressources humaines.
+Comm. A : Actuellement Département des finances et des relations extérieures
 Comm. B : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
 monuments et des sites (R 2002 128). Actuellement Département des ﬁnances et des relations
 extérieures.
 
 Art. 87 lien vers article
-Comm. A : Actuellement Département des infrastructures et des ressources humaines
+Comm. A : Actuellement Département des finances et des relations extérieures
 Comm. B : Actuellement Département des finances et des relations extérieures
 
 Art. 88 lien vers article
