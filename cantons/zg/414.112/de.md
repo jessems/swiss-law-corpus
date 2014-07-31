@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.112"
 title: "Verordnung über die Kantonsschule Menzingen"
 lang: "de"
-version: "2012-11-17"
-source: "https://www.lexfind.ch/tolv/106793/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/106797/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20275"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ Kanton Zug
 414.112
 
 Verordnung
-über das Kantonale Gymnasium Menzingen
-Vom 4. Dezember 2007 (Stand 17. November 2012)
+über die Kantonsschule Menzingen *
+Vom 4. Dezember 2007 (Stand 1. August 2014)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung des Schulgesetzes vom 27. September 1990 1) und des Gesetzes über die kantonalen Schulen vom 27. September 19902),
@@ -25,8 +25,7 @@ beschliesst:
 § 1
 Eintritt
 1
-Der Eintritt ins Kantonale Gymnasium Menzingen richtet sich nach dem
-Reglement über die Promotion an den öffentlichen Schulen3).
+Der Eintritt in die Kantonsschule Menzingen richtet sich nach dem Reglement über die Promotion an den öffentlichen Schulen3). *
 § 2
 Rechte und Pflichten
 1
@@ -435,6 +434,8 @@ Beschluss
 13.11.2012
 13.11.2012
 13.11.2012
+24.06.2014
+24.06.2014
 
 Inkrafttreten
 01.12.2007
@@ -443,6 +444,8 @@ Inkrafttreten
 17.11.2012
 17.11.2012
 17.11.2012
+01.08.2014
+01.08.2014
 
 Element
 Erlass
@@ -451,9 +454,13 @@ Erlass
 § 15 Abs. 2
 § 16 Abs. 1
 § 16 Abs. 2, a)
+Erlasstitel
+§ 1 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -467,6 +474,8 @@ GS 30, 615
 GS 31, 671
 GS 31, 671
 GS 31, 671
+GS 2014/031
+GS 2014/031
 
 11
 
@@ -475,6 +484,8 @@ GS 31, 671
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
+§ 1 Abs. 1
 § 15 Abs. 2
 § 15 Abs. 3
 § 15 Abs. 4
@@ -485,6 +496,8 @@ Erlass
 
 Beschluss
 04.12.2007
+24.06.2014
+24.06.2014
 13.11.2012
 26.10.2010
 18.08.2009
@@ -493,6 +506,8 @@ Beschluss
 
 Inkrafttreten
 01.12.2007
+01.08.2014
+01.08.2014
 17.11.2012
 30.10.2010
 22.08.2009
@@ -506,9 +521,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 29, 499
+GS 2014/031
+GS 2014/031
 GS 31, 671
 GS 30, 615
 GS 30, 249
