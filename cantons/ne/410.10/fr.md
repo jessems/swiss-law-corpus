@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.10"
 title: "Loi sur l'organisation scolaire"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/56571/fr"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/56573/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10670"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'organisation scolaire (LOS)
 
 Etat au
 er
-1 août 2013
+1 août 2014
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 27 de la Constitution fédérale1);
@@ -37,7 +37,7 @@ Champ d'application, définitions, organisation et principes7)
 Champ
 d'application
 
-Article premier
+Article premier8)
 
 1
 
@@ -46,11 +46,10 @@ La présente loi s'applique à la scolarité obligatoire.
 2
 
 Elle constitue la loi de référence de l'ensemble des lois cantonales sur
-l'instruction publique, à l'exception de la loi sur l'école enfantine et de celle sur
-l'Université.
+l'instruction publique, à l'exception de la loi sur l'Université.
 Définitions
 
-Art. 1a8) 1Les écoles du cycle 1 comprennent les quatre premières années de
+Art. 1a9) 1Les écoles du cycle 1 comprennent les quatre premières années de
 la scolarité obligatoire.
 2
 
@@ -86,6 +85,9 @@ RSN 152.510; actuellement L du 28 juin 1995
 Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
 8)
+er
+Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
+9)
 Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
 
@@ -94,7 +96,7 @@ Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'ann
 410.10
 Organisation
 
-Art. 29)
+Art. 210)
 
 1
 
@@ -106,7 +108,7 @@ En bénéficient tous les enfants dont les parents ou, à défaut, les
 représentants légaux sont domiciliés dans le canton.
 Principes
 
-Art. 310) 1La scolarité obligatoire s'accomplit dans les écoles publiques, soit
+Art. 311) 1La scolarité obligatoire s'accomplit dans les écoles publiques, soit
 les écoles des cycles 1, 2 et 3.
 2
 
@@ -116,13 +118,13 @@ Gratuité de la
 scolarité
 obligatoire
 
-Art. 411) La scolarité obligatoire est gratuite pour les enfants qui fréquentent
+Art. 412) La scolarité obligatoire est gratuite pour les enfants qui fréquentent
 une école publique au sens des articles 25.
 
 Laïcité de
 l'enseignement
 
-Art. 512)
+Art. 513)
 
 1
 
@@ -141,7 +143,7 @@ les principes de la coordination scolaire intercantonale.
 Enseignement
 privé
 
-Art. 713) 1L'enseignement privé correspondant à la scolarité obligatoire doit
+Art. 714) 1L'enseignement privé correspondant à la scolarité obligatoire doit
 être équivalent à celui des écoles publiques.
 2
 
@@ -163,15 +165,12 @@ Il a lieu dans des locaux que les écoles publiques mettent gratuitement à
 disposition à des heures favorables. La fréquentation de cet enseignement est
 facultative.
 
-CHAPITRE 214)
+CHAPITRE 215)
 Les écoles de la scolarité obligatoire
-Art. 915)
+Art. 916)
 
-9)
-
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
 10)
+
 Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
 11)
@@ -181,16 +180,19 @@ Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'ann�
 Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
 13)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+14)
 Teneur selon L du 30 janvier 1990 (RLN XV 15) et L du 25 janvier 2005 (FO 2005 N° 10)
 avec effet au 31 mai 2005. La désignation du département a été adaptée en application de
 l'article 12 de l'A fixant les attributions et l'organisation des départements et de la
 er
 chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-14)
+15)
 Teneur selon L du 30 janvier 1990 (RLN XV 15), L du 25 janvier 2005 (FO 2005 N° 10) avec
 effet au 31 mai 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année
 scolaire 2011-2012
-15)
+16)
 Abrogé par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
 
@@ -199,7 +201,7 @@ Abrogé par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'anné
 410.10
 Buts
 
-Art. 1016) 1Les écoles de la scolarité obligatoire dispensent l'instruction en
+Art. 1017) 1Les écoles de la scolarité obligatoire dispensent l'instruction en
 favorisant notamment l'acquisition des connaissances nécessaires à
 l'intégration à la vie sociale et professionnelle.
 2
@@ -214,29 +216,29 @@ capacités des élèves.
 Organisation des
 classes
 
-Art. 11 1Chaque école se subdivise en degrés et en classes selon l'âge et les
-capacités des élèves.
+Art. 1118) 1Chaque école se subdivise en années de scolarité et en classes
+selon l'âge et les capacités des élèves.
 2
 
-En règle générale, les classes comprennent un seul degré.
+En règle générale, les classes comprennent une seule année de scolarité.
 
 Normes d'effectifs
 
-Art. 1217) Le Conseil d'Etat fixe les normes minimales et maximales des
+Art. 1219) Le Conseil d'Etat fixe les normes minimales et maximales des
 effectifs pris en considération pour l'organisation des classes, après avoir
 consulté les autorités communales ou intercommunales compétentes.
 
 Scolarité
 obligatoire
 
-Art. 1318) 1L'ensemble des écoles des cycles 1, 2 et 3 d'un centre scolaire
+Art. 1320) 1L'ensemble des écoles des cycles 1, 2 et 3 d'un centre scolaire
 régional sont regroupées et placées sous une direction unique, avec à sa tête
 un organe politique commun.
 2
 
 Les autorités chargées de la surveillance et de la gestion des écoles de la
 scolarité obligatoire sont déterminées, ainsi que leurs compétences, dans la loi
-concernant les autorités scolaires (LAS), du 18 octobre 198319).
+concernant les autorités scolaires (LAS), du 18 octobre 198321).
 3
 
 Le Conseil d'Etat, après avoir consulté la ou les communes intéressées, se
@@ -244,15 +246,14 @@ prononce sur la création, l'implantation, l'importance des écoles, ainsi que s
 toute modification ultérieure.
 Enseignement
 
-Art. 1420) Les écoles de la scolarité obligatoire dispensent un enseignement
-commun à tous les élèves d’un même degré scolaire, sous réserve des options
-d’essai, en huitième année, dite année d’orientation et, dès la neuvième
-année, un enseignement différencié dans les sections de maturités, moderne
-et préprofessionnelle.
+Art. 1422) Les écoles de la scolarité obligatoire dispensent un enseignement
+commun à tous les élèves d'une même année scolaire, sous réserve:
+a) des disciplines organisées en niveaux de la neuvième à la onzième année;
+b) des disciplines à choix et à option en onzième année.
 
 Statut des écoles
 
-Art. 1521) 1Les écoles de l'enseignement obligatoire sont rattachées à un
+Art. 1523) 1Les écoles de l'enseignement obligatoire sont rattachées à un
 centre scolaire régional et reçoivent les élèves d'une ou de plusieurs
 commune-s.
 2
@@ -260,23 +261,27 @@ commune-s.
 Elles ont un statut communal ou intercommunal au sens de la loi sur les
 communes (syndicat) ou relèvent d'une convention que le Conseil d'Etat peut
 rendre obligatoire.
-16)
+17)
 
 Teneur selon L du 30 janvier 1990 (RLN XV 15), L du 25 janvier 2005 (FO 2005 N° 10) avec
 effet au 31 mai 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année
 scolaire 2011-2012
-17)
+18)
+er
+Teneur selon L du18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
+19)
 Teneur selon L du 25 juin 2008 (FO 2008 N° 33) et L du 25 janvier 2011 (FO 2011 N° 5)
 avec effet au début de l'année scolaire 2011-2012
-18)
+20)
 Teneur selon L du 7 décembre 2004 (FO 2004 N° 96) et L du 25 janvier 2011 (FO 2011 N°
 5) avec effet au début de l'année scolaire 2011-2012
-19)
-RSN 410.23
-20)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
 21)
+RSN 410.23
+22)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+er
+2011-2012 et L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
+23)
 Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
 
@@ -288,19 +293,23 @@ Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'ann�
 Le Conseil d'Etat, après avoir consulté les communes intéressées, se
 prononce sur la création, l'implantation, l'importance des écoles, ainsi que sur
 toute modification ultérieure.
-Art. 1622)
+Art. 1624)
 Admission
 
-Art. 1723) L’admission dans les différentes sections du cycle 3 est déterminée
-à l’issue du cycle 2 par les résultats obtenus aux épreuves cantonales
-d’orientation, la moyenne annuelle des notes et l’avis des maîtres prenant en
-compte notamment le comportement des élèves dans les options d’essai.
+Art. 1725) 1L’évaluation annuelle de l'élève dans les disciplines concernées,
+détermine, à l'issue du cycle 2, son admission dans les niveaux à l'entrée du
+cycle 3.
+2
+
+L'avis du personnel enseignant réuni en Conseil de classe, le résultat des
+épreuves cantonales et l’avis des parents sont pris en compte selon des
+modalités définies par le Conseil d'Etat.
 
 CHAPITRE 3
 Année scolaire
 Début et durée
 
-Art. 1824) 1L'année scolaire commence après les vacances d'été et prend fin
+Art. 1826) 1L'année scolaire commence après les vacances d'été et prend fin
 au terme de celles de l'année suivante.
 2
 
@@ -322,7 +331,7 @@ A. Organisation de la scolarité
 Scolarité - âge
 d'entrée à l'école
 
-Art. 2125) 1Les enfants âgés de quatre ans révolus au 31 juillet entrent en
+Art. 2127) 1Les enfants âgés de quatre ans révolus au 31 juillet entrent en
 première année.
 2
 
@@ -332,39 +341,44 @@ Intégration en
 scolarité
 neuchâteloise
 
-Art. 22 1Les élèves en provenance d'un autre canton ou de l'étranger sont, en
-principe, placés dans le degré scolaire correspondant à leur âge.
+Art. 2228) 1Les élèves en provenance d'un autre canton ou de l'étranger sont,
+en principe, placés dans l'année scolaire correspondant à leur âge.
 2
 
 Au besoin, ils bénéficient de mesures d'appui.
 
+24)
+
+Abrogé par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+25)
+L'entrée en vigueur a été fixée au début de l'année scolaire 1987-1988, selon A du 3
+septembre 1986 (RLN XII 43). Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet
+au début de l'année scolaire 2011-2012 et L du 18 février 2014 (FO 2014 N° 11) avec effet
+er
+au 1 août 2014
+26)
+Teneur selon L du 26 mars 1991 (RLN XV 454)
+27)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+28)
+er
+Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
+
+4
+
+410.10
 Avancement en
 cours de scolarité
 
 Art. 23 Les élèves particulièrement doués peuvent bénéficier, à titre
 exceptionnel, d'un avancement scolaire d'un an.
 
-22)
-
-Abrogé par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-23)
-L'entrée en vigueur a été fixée au début de l'année scolaire 1987-1988, selon A du 3
-septembre 1986 (RLN XII 43); Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet
-au début de l'année scolaire 2011-2012
-24)
-Teneur selon L du 26 mars 1991 (RLN XV 454)
-25)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-
-4
-
-410.10
 Prolongation de la
 scolarité
 
-Art. 2426) Pour compléter leur formation, les élèves peuvent être autorisés à
+Art. 2429) Pour compléter leur formation, les élèves peuvent être autorisés à
 effectuer une douzième, voire exceptionnellement une treizième année, dans
 le cadre de la scolarité obligatoire.
 
@@ -372,7 +386,7 @@ Fréquentation de
 l’école obligatoire
 1. Principe
 
-Art. 2527) 1Les élèves fréquentent l’école du cercle scolaire de la commune
+Art. 2530) 1Les élèves fréquentent l’école du cercle scolaire de la commune
 qu'ils habitent.
 2
 
@@ -381,7 +395,7 @@ peuvent déroger à l'alinéa 1 si des questions d'organisation ou de bonne
 marche de l'école l'exigent.
 2. Exception
 
-Art. 2628)1Pour les cycles 1 et 2, l’élève, par son représentant légal, peut
+Art. 2631)1Pour les cycles 1 et 2, l’élève, par son représentant légal, peut
 demander à l’autorité compétente du cercle scolaire où il habite de pouvoir
 fréquenter l’école d’un autre cercle scolaire si celle-ci est plus proche de son
 domicile et à condition que l’organisation ou la bonne marche de l’école de son
@@ -395,7 +409,7 @@ Fréquentation:
 responsabilité des
 parents
 
-Art. 2729) 1Les parents veillent à ce que leurs enfants fréquentent
+Art. 2732) 1Les parents veillent à ce que leurs enfants fréquentent
 régulièrement l'école.
 2
 
@@ -426,29 +440,29 @@ pédagogique
 
 Art. 30 1Les élèves en difficulté peuvent recevoir des leçons de soutien
 pédagogique.
-2
 
-Les titulaires de classe sont responsables du soutien pédagogique et
-l'assument, le cas échéant, avec la collaboration de personnel auxiliaire.
-
-26)
+29)
 
 Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
-27)
+30)
 Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 er
 2011-2012 et L du 24 avril 2012 (FO 2012 N° 18) avec effet au 1 août 2012
-28)
+31)
 Abrogé par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 er
 2011-2012 et introduit par L du 24 avril 2012 (FO 2012 N° 18) avec effet au 1 août 2012
-29)
+32)
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
 5
 
 410.10
+2
+
+Les titulaires de classe sont responsables du soutien pédagogique et
+l'assument, le cas échéant, avec la collaboration de personnel auxiliaire.
 Services
 parascolaires
 
@@ -506,16 +520,14 @@ Accès aux
 fonctions et titres
 légaux
 
-Art. 3630) Le département détermine les titres requis pour la nomination à un
+Art. 3633) Le département détermine les titres requis pour la nomination à un
 poste de directeur ou de membre du personnel enseignant:
 a) pour l'enseignement primaire:
 – le diplôme délivré par la Haute école pédagogique des cantons de
 Berne, du Jura et de Neuchâtel (HEP-BEJUNE) (- 2 à + 6);
 – le diplôme d'instituteur ou d'institutrice délivré par le Conseil d'Etat;
 – les brevets spéciaux délivrés par le Conseil d'Etat;
-– les titres jugés équivalents;
-b) pour l'enseignement secondaire:
-30)
+33)
 
 6
 
@@ -523,6 +535,8 @@ Teneur selon L du 21 juin 2000 (FO 2000 N° 49) et L du 25 janvier 2011 (FO 2011
 avec effet au début de l'année scolaire 2011-2012
 
 410.10
+– les titres jugés équivalents;
+b) pour l'enseignement secondaire:
 –
 –
 –
@@ -535,26 +549,26 @@ le diplôme d'instituteur ou d'institutrice délivré par le Conseil d'Etat;
 les brevets spéciaux délivrés par le Conseil d'Etat;
 les titres jugés équivalents.
 
-Art. 3731)
+Art. 3734)
 Exigences et
 équivalence
 
-Art. 3832) Le département fixe:
-a) les sections et les degrés d'enseignement dans lesquels les titres légaux
-permettent d'enseigner;
+Art. 3835) Le département fixe:
+a) les années d'enseignement, les domaines disciplinaires, les disciplines et
+les niveaux dans lesquels les titres légaux permettent d'enseigner;
 b) les conditions d'équivalence de titres d'enseignement.
 
 Autorisation
 d'enseigner
 
-Art. 3933) Le département peut exceptionnellement accorder l'autorisation
+Art. 3936) Le département peut exceptionnellement accorder l'autorisation
 d'enseigner à des personnes dont la compétence est reconnue.
 
 C. Devoirs du personnel enseignant
 Programme
 d'enseignement
 
-Art. 4034) 1Le personnel enseignant s'efforce d'atteindre les objectifs assignés
+Art. 4037) 1Le personnel enseignant s'efforce d'atteindre les objectifs assignés
 à l'école par la qualité de son enseignement, l'exemple et la discipline.
 2
 
@@ -592,43 +606,42 @@ Le personnel enseignant est tenu de traiter les élèves avec équité.
 Il tient compte de la personnalité de chacun d'eux.
 
 D. Formation et perfectionnement
-Art. 4335)
-Perfectionnement
-professionnel
+Art. 4338)
 
-Art. 4436) 1Les membres de la direction et du personnel enseignant sont tenus
-au perfectionnement professionnel propre à assurer l'efficacité de leur travail.
-2
-
-La HEP-BEJUNE organise des cours, des stages et des conférences à cet
-
-31)
+34)
 
 Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
 Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-33)
+er
+2011-2012 et L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
+36)
 Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
-34)
+37)
 er
 Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-35)
+38)
 Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
-36)
-Teneur selon L du 21 juin 2000 (FO 2000 N° 49)
-32)
+35)
 
 7
 
 410.10
+Perfectionnement
+professionnel
+
+Art. 4439) 1Les membres de la direction et du personnel enseignant sont tenus
+au perfectionnement professionnel propre à assurer l'efficacité de leur travail.
+2
+
+La HEP-BEJUNE organise des cours, des stages et des conférences à cet
 effet.
 
-CHAPITRE 637)
+CHAPITRE 640)
 Dispositions financières et systèmes de gestion
 Principe
 
-Art. 4538) 1L'Etat contribue aux dépenses des communes en accordant une
+Art. 4541) 1L'Etat contribue aux dépenses des communes en accordant une
 subvention (indemnité) à leurs écoles des cycles 1, 2 et 3.
 2
 
@@ -650,14 +663,14 @@ Les communes assument seules les dépenses relatives:
 
 a) au mobilier scolaire;
 b) au matériel d'équipement de salles.
-Elèves en école ou Art. 45a39) La participation des communes aux frais de scolarisation de leurs
+Elèves en école ou Art. 45a42) La participation des communes aux frais de scolarisation de leurs
 en établissement ressortissants en école ou en établissement spécialisé est égale au coût
 spécialisés
 
 moyen d'un élève en âge de scolarité obligatoire au sens de la présente loi et
-est déterminée, pour chaque degré d'enseignement, annuellement sur la base
-de la dernière version disponible des données publiées par l'Office fédéral de
-la statistique relativement aux dépenses publiques d'éducation.
+est déterminée, pour chaque année de la scolarité obligatoire, annuellement
+sur la base de la dernière version disponible des données publiées par l'Office
+fédéral de la statistique relativement aux dépenses publiques d'éducation.
 
 Responsabilité
 financière
@@ -666,11 +679,30 @@ Art. 46 La responsabilité financière inhérente aux charges d'enseignement
 appartient aux communes qui bénéficient des subventions de l'Etat.
 Art. 47 L'Etat ni les communes ne subventionnent l'enseignement privé.
 
+39)
+
+Teneur selon L du 21 juin 2000 (FO 2000 N° 49)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+41)
+Teneur selon L du 26 mars 1991 (RLN XV 454) et L du 31 août 2004 (FO 2004
+er
+N° 70) avec effet au 1 janvier 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au
+début de l'année scolaire 2011-2012
+42)
+Introduit par L du 3 novembre 2009 (FO 2009 N° 45) et modifié par L du 18 février 2014 (FO
+er
+2014 N° 11) avec effet au 1 août 2014
+40)
+
+8
+
+410.10
 Subventionnement des
 traitements
 a) Règle
 
-Art. 4840)
+Art. 4843)
 
 1
 
@@ -680,23 +712,6 @@ a) les 45% de l'ensemble des traitements légaux, augmentés des cotisations
 sociales à charge de l'employeur, servis aux membres du corps enseignant;
 b) les 45% de l'ensemble des traitements légaux, augmentés des cotisations
 sociales à charge de l'employeur, servis aux directeurs pour leurs heures
-37)
-
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-38)
-Teneur selon L du 26 mars 1991 (RLN XV 454) et L du 31 août 2004 (FO 2004
-er
-N° 70) avec effet au 1 janvier 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au
-début de l'année scolaire 2011-2012
-39)
-Introduit par L du 3 novembre 2009 (FO 2009 N° 45)
-40)
-Teneur selon L du 17 août 1999 (FO 1999 N° 66)
-
-8
-
-410.10
 d'enseignement, et les 25% du traitement inhérent à leurs tâches
 administratives;
 c) les 37% des prestations dues par les communes à la Caisse de pensions
@@ -707,7 +722,7 @@ de l'Etat pour les directeurs et les membres du personnel enseignant des
 Le présent article ne s'applique pas aux cotisations et autres contributions
 dues par l'employeur à la Caisse cantonale de remplacement du personnel des
 établissements d'enseignement public qui font l'objet d'autres lois.
-Art. 4941)
+Art. 4944)
 c) Réserve
 
 Art. 50 Aucune dépense nouvelle résultant de l'ouverture de classes ou de
@@ -715,7 +730,7 @@ l'introduction de branches d'enseignement ne sera subventionnée si elle n'a
 pas été préalablement approuvée par le département.
 
 d) Service
-Art. 5142) Les directeurs et les membres du corps enseignant accomplissant
+Art. 5145) Les directeurs et les membres du corps enseignant accomplissant
 militaire,
 du service dans l'armée suisse, exécutant un service civil ou de la protection
 protection civile,
@@ -723,7 +738,7 @@ civile suisse ainsi que ceux qui suivent un cours "Jeunesse et sport" sont
 Jeunesse et
 remplacés aux frais des communes.
 sport
-Subventionnement Art. 5243)
+Subventionnement Art. 5246)
 des constructions scolaires,
 a) Règle
 
@@ -752,34 +767,34 @@ Art. 53 Lorsqu'une commune est autorisée à loger temporairement des
 classes dans des locaux loués à des tiers, ou à utiliser de tels locaux à des fins
 scolaires, l'Etat participe au paiement du loyer.
 
-Subventionnement Art. 5444)
+Subventionnement Art. 5447)
 du matériel et du
 mobilier
-SubventionneArt. 5545) Lorsque des dépenses de transports d'élèves des sept premières
+
+43)
+
+Teneur selon L du 17 août 1999 (FO 1999 N° 66)
+Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+45)
+er
+Teneur selon L du 1 février 1999 (FO 1999 N° 12)
+46)
+Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
+47)
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+44)
+
+9
+
+410.10
+SubventionneArt. 5548) Lorsque des dépenses de transports d'élèves des sept premières
 ment des
 années de la scolarité obligatoire résultent de mesures d'organisation, l'Etat
 transports d'élèves
 
 accorde aux communes une subvention de 50%.
 
-41)
-
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
-er
-Teneur selon L du 1 février 1999 (FO 1999 N° 12)
-43)
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-44)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-45)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-42)
-
-9
-
-410.10
 Limites et
 modalités
 
@@ -803,24 +818,26 @@ traitements du
 personnel
 enseignant
 
-Art. 58a46) 1Sur l'ensemble du canton, la gestion des traitements du personnel
+Art. 58a49) 1Sur l'ensemble du canton, la gestion des traitements du personnel
 enseignant est réalisée à partir d'un système informatique unique et identique
 à celui utilisé par l'Etat.
 2
 
 Le département est le maître du fichier, au sens de la loi sur la protection des
-données (LCPD), du 30 septembre 200847), des données introduites par les
+données (LCPD), du 30 septembre 200850), des données introduites par les
 centres régionaux.
 Gestion
 administrative des
 écoles
 
-Art. 58b48) 1Sur l'ensemble du canton, la gestion administrative des écoles est
-réalisée à partir du système d'information mis à disposition par l'Etat.
+Art. 58b51) 1Sur l'ensemble du canton, la gestion administrative et la
+planification scolaire des écoles sont réalisées à partir du système
+d'information mis à disposition par l'Etat.
 2
 
 Les développements et les processus d'utilisation du système d'information
-sont gérés par le bureau de l'informatique scolaire.
+sont gérés par l'entité en charge de l'informatique scolaire, au sein du
+département.
 3
 
 Le département est le maître du fichier, au sens de la loi sur la protection des
@@ -847,8 +864,25 @@ Sont réservées les conventions avec d'autres cantons.
 
 Frais effectifs
 
-Art. 6049 1Les frais effectifs sont ceux qui demeurent à la charge de la
+Art. 6052 1Les frais effectifs sont ceux qui demeurent à la charge de la
 commune siège de l'école après déduction de toutes recettes et subventions.
+48)
+
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+49)
+Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+50)
+RSN 150.30
+51)
+Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+er
+2011-2012 et modifié par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
+
+10
+
+410.10
 2
 
 Le Conseil d'Etat détermine le mode de calcul.
@@ -857,26 +891,10 @@ Le Conseil d'Etat détermine le mode de calcul.
 
 Sont réservées les conventions entre communes.
 
-46)
-
-Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-47)
-RSN 150.30
-48)
-Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-49)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-
-10
-
-410.10
 Participation des
 parents
 
-Art. 6150) 1La commune de domicile peut demander aux parents qui envoient
+Art. 6153) 1La commune de domicile peut demander aux parents qui envoient
 leurs enfants dans une autre école du même genre le remboursement partiel
 de la contribution dont elle s'est acquittée en vertu de l'article 59.
 2
@@ -897,23 +915,51 @@ des articles 16 et 17.
 
 Le Conseil d'Etat détermine la date d'entrée en vigueur des dispositions
 relatives à l'orientation (art. 16 et 17).
-Art. 6351)
-Art. 6452)
-Art. 6553)
-Art. 6654) Les maîtres porteurs de brevets d'enseignement ou du certificat
+Art. 6354)
+Art. 6455)
+Art. 6556)
+Art. 6657) Les maîtres porteurs de brevets d'enseignement ou du certificat
 pédagogique obtenus selon des dispositions légales abrogées restent au
 bénéfice des droits acquis.
 Abrogation
 
 Art. 67 Sont abrogées, à partir de la mise en vigueur de la présente loi,
 toutes dispositions contraires, notamment:
-a) la loi sur l'enseignement primaire, du 18 novembre 190855);
-b) la loi sur l'enseignement secondaire, du 22 avril 191956), à l'exception des
+a) la loi sur l'enseignement primaire, du 18 novembre 190858);
+b) la loi sur l'enseignement secondaire, du 22 avril 191959), à l'exception des
 articles 3, 3a, 4, alinéa 2, 19, 20, 21, 22, 23, 24, 25, 26, 27, 48, 49, 56a, 58,
 alinéa 2, et 60a, qui concernent les gymnases cantonaux et communaux;
 c) la loi instituant une neuvième année de scolarité obligatoire, du 11 octobre
-194357);
-d) la loi concernant l'orientation scolaire, du 21 décembre 198358).
+194360);
+d) la loi concernant l'orientation scolaire, du 21 décembre 198361).
+
+52)
+
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+53)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+54)
+Abrogé par L du 26 mars 1991 (RLN XV 454)
+55)
+Abrogé par L du 26 mars 1991 (RLN XV 454)
+56)
+Abrogé par L du 26 mars 1991 (RLN XV 454)
+57)
+Teneur selon L du 26 mars 1991 (RLN XV 454)
+58)
+RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
+59)
+RLN I 123
+60)
+RLN I 825
+61)
+RLN X 174
+
+11
+
+410.10
 Art. 68
 
 1
@@ -924,52 +970,37 @@ La présente loi est soumise au référendum facultatif.
 
 Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
-50)
-
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-51)
-Abrogé par L du 26 mars 1991 (RLN XV 454)
-52)
-Abrogé par L du 26 mars 1991 (RLN XV 454)
-53)
-Abrogé par L du 26 mars 1991 (RLN XV 454)
-54)
-Teneur selon L du 26 mars 1991 (RLN XV 454)
-55)
-RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
-56)
-RLN I 123
-57)
-RLN I 825
-58)
-RLN X 174
-
-11
-
-410.10
 Loi promulguée par arrêté du 30 mai 1984. L'entrée en vigueur est fixée avec
 effet au 1er janvier 1985, sous réserve des articles 16 et 17. Le Conseil d'Etat
 déterminera la date d'entrée en vigueur des dispositions relatives à l'orientation
 (art. 16 et 17).
 
-Disposition finale à la modification du 26 mars 199159)
+Disposition finale à la modification du 26 mars 199162)
 Loi promulguée par le Conseil d'Etat le 21 mai 1991. L'entrée en vigueur est
 fixée avec effet au début de l'année scolaire 1991–1992, à l'exception de
 l'article 48 qui entrera en vigueur le 1er janvier 1992.
 
-Disposition finale à la modification du 21 juin 200060)
+Disposition finale à la modification du 21 juin 200063)
 L'entrée en vigueur est fixée au jour de la publication dans le Recueil officiel
 des lois fédérales du concordat intercantonal créant une Haute école
 pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel (HEPBEJUNE).
 
-59)
-60)
+Disposition finale à la modification liée à la rénovation du cycle 3, années
+9, 10 et 11 de la scolarité obligatoire (dès la rentrée scolaire 2015-2016)64)
+L'ancien droit prévoyant l'enseignement par sections reste applicable aux
+classes ayant débuté leur neuvième année avant la rentrée scolaire 20152016. Le Conseil d'Etat règlemente l'intégration dans le nouveau système à
+niveaux des élèves qui prolongent leur scolarité notamment pour cause de
+redoublement ou de congé de longue durée.
 
-12
+62)
 
 RLN XV 454
 FO 2000 N° 49
+64)
+FO 2014 N° 11
+63)
+
+12
 
 410.10
 TABLE DES MATIERES
