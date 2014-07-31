@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2014-07-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140717/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140717-fr-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 17 juillet 2014)
+du 16 mai 2007 (Etat le 1er août 2014)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -277,8 +277,8 @@ ch. I des O de l’OSAV du 29 mars 2012 (RO 2012 1607), du 11 juin 2012 (RO 2012
 (RO 2014 509), du 4 mars 2014 (RO 2014 567), du 13 mars 2014 (RO 2014 705), du
 2 avr. 2014 (RO 2011 873), du 15 mai 2014 (RO 2014 1209), du 26 mai 2014
 (RO 2014 1265), du 12 juin 2014 (RO 2014 1711), du 19 juin 2014 (RO 2014 1887), du
-15 juil. 2014 (RO 2014 2377) et du 16 juil. 2014, en vigueur depuis le 17 juil. 2014
-(RO 2014 2379).
+15 juil. 2014 (RO 2014 2377), du 16 juil. 2014 (RO 2014 2379) et du 30 juil. 2014, en
+vigueur depuis le 1er août 2014 (RO 2014 2469).
 
 916.443.106
 
@@ -312,13 +312,12 @@ les importations d’équidés vivants et de sperme, d’ovules
 et d’embryons de l’espèce équine, et modifiant les décisions
 93/195/CEE et 94/63/CE, JO L 73 du 11.3.2004, p. 1;
 modifiée en dernier lieu par la décision d’exécution
-2014/332/UE, JO L 167 du 4.6.2014, p. 52.
+2014/501/UE, JO L 222 du 26.7.2014, p. 16.
 Décision d’exécution 2014/440/UE de la Commission du
 7 juillet 2014 portant dérogation aux décisions 92/260/CEE et
 2004/211/CE en ce qui concerne lʼadmission temporaire de
-certains chevaux mâles enregistrés participant aux Jeux
-équestres mondiaux en France en 2014, version du JO L 200
-du 9.7.2014, p. 15.
+certains chevaux mâles enregistrés participant aux Jeux équestres mondiaux en France en 2014, version du JO L 200 du
+9.7.2014, p. 15.
 
 4. volailles; poussins d’un
 jour; œufs à couver; œufs
@@ -556,7 +555,7 @@ Décision 2006/766/CE de la Commission du 6 novembre 2006
 desquels l’importation de mollusques bivalves, d’échinodermes, de tuniciers, de gastéropodes marins et de produits
 de la pêche est autorisée, JO L 320 du 18.11.2006, p. 53;
 modifiée en dernier lieu par la décision d’exécution
-2013/415/UE, JO L 206 du 2.8.2013, p. 7.
+2014/472/UE, JO L 212 du 18.7.2014, p. 19.
 
 17. chiens, chats et furets
 
@@ -774,7 +773,7 @@ relative aux conditions sanitaires et à la certification sanitaire
 requises pour l’admission temporaire de chevaux enregistrés,
 JO L 130 du 15.5.1992, p. 67;
 modifiée en dernier lieu par la décision d’exécution
-2014/332/UE, JO L 167 du 4.6.2014, p. 52.
+2014/501/UE, JO L 222 du 26.7.2014, p. 16.
 Décision 2008/698/CE de la Commission du 8 août 2008
 concernant l’admission temporaire et les importations dans la
 Communauté de chevaux enregistrés en provenance d’Afrique
