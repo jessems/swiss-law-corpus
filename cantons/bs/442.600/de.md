@@ -3,143 +3,187 @@ jurisdiction: "BS"
 number: "442.600"
 title: "Ordnung betreffend die Erhebung von Gebühren an der Universität Basel"
 lang: "de"
-version: "2009-07-02"
-source: "https://www.lexfind.ch/tolv/10260/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/10266/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2792"
 format: "pdf"
 ---
 
-Gebühren an der Universität: O
+Gebührenordnung Universität
 
 442.600
 
-Ordnung betreffend die Erhebung von Gebühren
-an der Universität Basel1)
-Vom 4. August 1980
-Der Universitätsrat der Universität Basel beschliesst gestützt auf
-§ 25 lit. i des Vertrages zwischen den Kantonen Basel-Stadt und BaselLandschaft über die gemeinsame Trägerschaft der Universität Basel
-vom 27. Juni 20062) folgende Ordnung.3)
-Semestergebühr
-§ 1.4) Die Semestergebühr beträgt CHF 700.– für die immatrikulierten Studierenden.
+Ordnung betreffend die Erhebung von Gebühren an der
+Universität Basel (Gebührenordnung)
+Vom 19. Dezember 2013 (Stand 1. August 2014)
+Der Universitätsrat der Universität Basel,
+gestützt auf § 25 Abs. 1 lit. i des Vertrags zwischen den Kantonen
+Basel-Stadt und Basel-Landschaft über die gemeinsame Trägerschaft
+der Universität Basel vom 27. Juni 2006 1),
+beschliesst:
+
+I. Grundsätze
+§ 1.
+
+Geltungsbereich
+
+Dieser Erlass regelt die Zuständigkeit zur Festsetzung der Gebühren
+und die Höhe der Studiengebühren für Bachelor- und Masterstudierende und Doktorierende.
 2
-Für Studierende, die ordnungsgemäss vom Belegen der Lehrveranstaltungen dispensiert sind, für Medizinstudierende im Wahlstudienjahr sowie für Doktorierende, gilt die reduzierte Semestergebühr von
-CHF 150.–.
-3
-Doktorierende, die in der Graduiertenausbildung eingeschrieben
-sind, bezahlen zusätzlich zur reduzierten Semestergebühr von CHF
-150.– eine Gebühr von CHF 550.–.
-4
-Die Semestergebühr ist innert der festgelegten Frist zu entrichten.
-Reduzierte Semestergebühren
-§ 2.5)
-Gebühr für Hörerinnen und Hörer
-§ 3.6) Die Hörerinnen und Hörer haben innerhalb der festgelegten
-Frist eine Gebühr von CHF 50.– pro belegter Wochenstunde im Semester zu entrichten.
-2
-Hörerinnen und Hörer, die vierzehn Wochenstunden oder mehr belegen, entrichten eine Pauschale von CHF 700.– pro Semester.
-Versicherungsprämie
-§ 4.7)
+Darüber hinaus regelt dieser Erlass die Grundsätze aller übrigen Gebühren an der Universität Basel.
+1
+
+§ 2.
+
+Zuständigkeit des Universitätsrats
+
+Der Universitätsrat setzt die Höhe der Semestergebühren für immatrikulierte Studierende fest.
+1
+
+§ 3.
+
+Zuständigkeit des Rektorats
+
+Das Rektorat setzt die übrigen Gebühren fest. Es handelt sich dabei
+insbesondere um:
+a)
+Gebühren für Studierende anderer Hochschulen, Hörende
+sowie Weiterbildungsstudierende, sofern dies nicht bereits in
+der Studierenden-Ordnung der Universität Basel festgesetzt
+ist;
+b)
+für die Anmeldung oder Ummeldung und die Bearbeitung
+derselben;
+c)
+für verspätete Anmeldungen;
+d)
+für das Ausstellen von zusätzlichen Studienbescheinigungen,
+Ersatzdokumenten, Beglaubigungen u.ä.;
+e)
+für die Semestereinschreibung während der Nachfrist
+f)
+für das Belegen von Lehrveranstaltungen nach Ablauf der
+Frist;
+2.
+Legen Gliederungs- oder Verwaltungseinheiten der Universität Basel Administrativ- oder Benützungsgebühren fest, so sind diese vom
+Rektorat zu genehmigen.
+1
+
 1)
 
-Titel geändert durch Universitätsratsbeschluss vom 23. 1. 2003 (wirksam seit
-15. 6. 2003).
-SG 440.100.
-3)
-Ingress in der Fassung des Universitätsratsbeschlusses vom 3. 4. 2008 (wirksam
-seit 11. 5. 2008).
-4)
-§ 1 Abs. 2 und 4 und § 3 Abs. 1 und § 6 in der Fassung des Universitätsratsbeschlusses vom 23. 1. 2003 (wirksam seit 15. 6. 2003); § 1 Abs. 1 und 3 in der Fassung des Universitätsratsbeschlusses vom 19. 6. 2003 (wirksam seit 29. 6. 2003).
-5)
-§§ 2, 4, 5, und 7 aufgehoben durch Universitätsratsbeschluss vom 23. 1. 2003
-(wirksam seit 15. 6. 2003).
-6)
-§ 3 Abs. 1: Siehe Fussnote 4. Abs. 2 in der Fassung des Universitätsratsbeschlusses vom 19. 6. 2003 (wirksam seit 29. 6. 2003).
-7)
-§ 4: Siehe Fussnote 5.
-2)
+SG 442.400.
 
 1
-1. 1. 2010 83
 
 442.600
 
 Hochschulförderung. Finanzmittel der Universität
 
-Prüfungsgebühren
-§ 5.8)
-Besondere Gebühren
-§ 6.9) Besondere Gebühren werden erhoben
-a) bei der Anmeldung zur Immatrikulation CHF 100.–. Bei einer verspäteten Anmeldung zur Immatrikulation wird eine zusätzliche
-Gebühr erhoben.
-b) für den Ersatz eines Testatheftes mit Nachschrift CHF 100.–
-c) für das Ausstellen von zusätzlichen Studienbescheinigungen,
-Ersatzdokumenten, Beglaubigungen etc. pro Exemplar CHF 10.–
-d) für die Semestereinschreibung während der Nachfrist CHF 50.–
-e) für das Belegen von Lehrveranstaltungen nach Ablauf der Frist
-CHF 100.–
+II. Immatrikulierte Studierende
+§ 4.
+
+Gruppen der immatrikulierten Studierenden
+
+Bei den immatrikulierten Studierenden werden folgende Gruppen
+unterschieden:
+a)
+ordentliche Studierende im Bachelor- oder Masterstudium;
+b)
+beurlaubte Studierende gemäss § 25 der Studierenden-Ordnung der Universität Basel;
+c)
+Doktorierende;
+d)
+Studierende im Wahlstudienjahr des Masterstudiums Medizin.
+1
+
+§ 5.
+
+Semestergebühren
+
+Immatrikulierte Studierende entrichten je Semester für die Teilnahme am Lehrbetrieb und die dazugehörigen Prüfungen eine Semestergebühr in der Höhe von Fr. 850.–. Diese wird von den immatrikulierten Studierenden semesterweise erhoben.
 2
-Die Gebühren unter Abs. 1 lit. a sind mit dem Einreichen der Anmeldung fällig und werden in keinem Fall zurückerstattet oder angerechnet.
+Für beurlaubte Studierende wird eine reduzierte Gebühr von Fr.
+150.- je Semester erhoben.
 3
-Die Gebühr für die Bearbeitung einer verspäteten Anmeldung wird
-vom Rektorat festgelegt.
-Gebühreneinnahmen
-§ 7.10)
-Gebührenerlass
-§ 8.11) Keine Semestergebühren gemäss § 1 bezahlen immatrikulierte
-Studierende aus dem Ausland, die
-– Stipendiaten der Eidgenössischen Stipendienkommission oder der
-Kantone Basel-Stadt oder Basel-Landschaft sind;
-– im Rahmen eines vertraglich geregelten Austauschprogramms oder
-aufgrund eines Partnerschaftsabkommens vorübergehend in Basel
-studieren.
+Für Doktorierende wird eine Gebühr von Fr. 350.– je Semester erhoben.
+4
+Für Studierende im Wahlstudienjahr des Masterstudiums Medizin
+wird je Semester eine reduzierte Gebühr von Fr. 150.- erhoben.
+1
+
+III. Andere Teilnehmerinnen und Teilnehmer an
+Lehrveranstaltungen
+§ 6.
+
+Studierende anderer Hochschulen
+
+Studierende, die im Rahmen eines Austauschprogramms oder aufgrund eines Kooperationsabkommens vorübergehend in Basel studieren, entrichten die reguläre Semestergebühr, sofern nicht § 29 der Studierenden-Ordnung der Universität Basel zur Anwendung gelangt
+oder das Programm bzw. das Abkommen nicht den Erlass der Semestergebühr vorsieht.
 2
-Keine Hörergebühren gemäss § 3 bezahlt, wer
-– an einer anderen Höheren Lehranstalt der Kantone Basel-Stadt
-oder Basel-Landschaft mit vollem Pensum eingeschrieben ist,
-– an einer anderen schweizerischen Hochschule oder einer oberrheinischen Partneruniversität immatrikuliert ist, dort die vollen Gebühren bezahlt hat und an der Universität Basel nur einige Stunden belegt.
-8)
+Studierende anderer Hochschulen im Rahmen der freien Mobilität
+gemäss § 30 der Studierenden-Ordnung der Universität Basel entrichten keine Semestergebühren.
+3
+Gaststudierende und Gastdoktorierende gemäss § 31 der Studierenden-Ordnung der Universität Basel entrichten die reguläre Semestergebühr.
+1
 
-§ 5: Siehe Fussnote 5.
-§ 6: Abs. 1 lit. a in der Fassung des Universitätsratsbeschlusses vom 3. 4. 2008
-(wirksam seit 11. 5. 2008); Abs. 1 lit. b–c in der Fassung des Universitätsratsbeschlusses vom 23. 1. 2003 (wirksam seit 15. 6. 2003); Abs. 1 lit. e in der Fassung des Universitätsratsbeschlusses vom 18. 6. 2009 (wirksam seit 2. 7. 2009);
-Abs. 2 und 3 beigefügt durch vorgenannten Beschluss vom 3. 4. 2008.
-10)
-§ 7: Siehe Fussnote 5.
-11)
-§§ 8 und 9 eingefügt durch RRB vom 3. 3. 1992 (wirksam seit 26. 10. 1992); dadurch wurden die bisherigen §§ 8 und 9 zu §§ 10 und 11.
-9)
+§ 7.
+
+Hörerinnen und Hörer
+
+Für Hörerinnen und Hörer wird eine Gebühr je belegte Wochenstunde von Fr. 60.- festgesetzt.
+1
 
 2
 
-Gebühren an der Universität: O
+Gebührenordnung Universität
 
 442.600
 
-Rückerstattung
-§ 9.12) Die gemäss den §§ 1 und 2 bezahlten Semestergebühren können Studierenden in Fällen, wo die Bezahlung wegen Bedürftigkeit
-oder aus anderen wichtigen Gründen eine besondere Härte bedeutet,
-sowie Studierenden mit Stipendien auf begründetes Gesuch hin mit
-Zustimmung der Stipendienkommission der Regenz ganz oder teilweise zurückerstattet werden.
-Abgabe von Verbrauchsmaterial und Vervielfältigungen
-§ 10.13) Die Vorsteher der Kliniken, Institute und Seminare der Universität können im Rahmen des Unterrichts den Studierenden das individuelle Verbrauchsmaterial sowie Vervielfältigungen gegen Entgelt
-abgeben.
-Schlussbestimmungen
-§ 11.14) Durch diese Verordnung werden die Verordnung betreffend
-die Erhebung und Verwendung des Kollegiengeldes an der Universität
-Basel vom 9. September 1975 sowie die Verordnung über die Erhebung
-und Verwendung der Semestergebühren und spezifischen Verwaltungsgebühren an der Universität Basel (Universitätsgebührenverordnung) vom 25. März 1975 aufgehoben.
+Überschreitet der Betrag die Höhe der regulären Semestergebühr
+für Studierende, so wird eine Pauschalgebühr in derselben Höhe in
+Rechnung gestellt.
 2
-Bestimmungen in universitären Ordnungen, die § 5 dieser Verordnung widersprechen, sind von den zuständigen Instanzen aufzuheben.
-Diese Verordnung ist zu publizieren; sie tritt auf den 1. Oktober 1980
-in Wirksamkeit.
 
-12)
+§ 8.
 
-§ 9: Redaktionell berichtigt. Siehe im Übrigen Fussnote 11.
-§ 10: Siehe Fussnote 11.
-14)
-§ 11: Siehe Fussnote 11.
-13)
+Studierende in der Weiterbildung
+
+Die Teilnehmerinnen und Teilnehmer an Lehrveranstaltungen der
+Weiterbildung bezahlen die im jeweiligen Studienreglement festgelegte Gebühr. Diese wird gemäss § 14 lit. e des Vertrags zwischen den
+Kantonen Basel-Stadt und Basel-Landschaft über die gemeinsame
+Trägerschaft der Universität Basel kostendeckend festgesetzt.
+1
+
+IV. Weitere Gebühren
+§ 9.
+
+Benützungsgebühren
+
+Die Benützung der Infrastruktur und die Inanspruchnahme von
+Dienstleistungen der Universität Basel sind gebührenpflichtig. Sie
+sind in der Regel kostendeckend in Rechnung zu Stellen.
+1
+
+V. Rückerstattung und Erlass von Semestergebühren
+§ 10.
+
+Rückerstattung und Gebührenerlass
+
+Semestergebühren können Studierenden dann, wenn die Bezahlung
+wegen Bedürftigkeit oder aus anderen wichtigen Gründen eine besondere Härte bedeutet, sowie Studierenden mit Stipendien auf begründetes Gesuch hin, mit Zustimmung der Stipendienkommission der
+Regenz ganz oder teilweise zurückerstattet werden. 2)
+2
+Ausländischen Stipendiaten der Eidgenössischen Stipendienkommission oder der Kantone Basel-Stadt oder Basel-Landschaft werden die
+Semestergebühren erlassen.
+1
+
+Schlussbestimmung
+Diese Ordnung ist zu publizieren. Sie wird am 1. August 2014 wirksam.
+Auf den gleichen Zeitpunkt wird die Ordnung betreffend die Erhebung von Gebühren an der Universität Basel vom 4. August 1980 aufgehoben.
+
+2)
+
+§ 10 Abs. 1 in der Fassung des Beschlusses des Universitätsrats vom 19 12.
+2013 (wirksam seit 1. 8. 2014, Rektifikat publiziert am 9. 4. 2015).
 
 3
-1. 1. 2010 83
