@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "411.101"
 title: "Verordnung des Erziehungsrates betreffend die Schulordnung der Primar- und Orientierungsschulen des Kantons Schaffhausen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/72047/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/72048/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14261"
 format: "pdf"
 ---
@@ -114,72 +114,87 @@ Schulordnung der Primar- und Orientierungsschulen
 
 411.101
 
-g) Androhung des Ausschlusses bzw. Ausschluss für Schüler, die
-5)
-nicht mehr der Schulpflicht unterstellt sind;
-h) Antrag an den Erziehungsrat auf vorzeitige Entlassung aus der
-5)
-Schulpflicht.
+g) Androhung eines Antrags an den Erziehungsrat auf vorzeitigen
+14)
+Ausschluss aus der Schulpflicht;
+h) Antrag an den Erziehungsrat auf vorzeitigen Ausschluss aus
+14)
+der Schulpflicht.
 § 8
-Alle Massnahmen sind dem Alter und der Reife des Schülers an- Wahl der
+1 Alle Massnahmen sind dem Alter und der Reife des Schülers an- Wahl der
 Massnahmen
 zupassen und sollen erzieherisch sinnvoll sein.
-2 Schwierige Fälle sind mit den Erziehungsberechtigten zu besprechen und wenn notwendig von der Schulischen Abklärung und Beratung oder vom kantonalen Kinder- und Jugendpsychiatrischen
-13)
-Dienst beurteilen zu lassen.
-3 Eine vorzeitige Entlassung aus der Schulpflicht kann von der
+2 Schwierige Fälle sind mit den Erziehungsberechtigten zu besprechen und wenn notwendig von der Abteilung Schulische Abklärung
+und Beratung oder vom kantonalen Kinder- und Jugendpsychiatri14)
+schen Dienst beurteilen zu lassen.
+3 Ein vorzeitiger Ausschluss aus der Schulpflicht kann von der
 Schulbehörde beim Erziehungsrat nur beantragt werden, sofern
 das Verhalten des Schülers über längere Zeit untragbar gewesen
 ist, weniger weitgehende Massnahmen zu keinem Erfolg geführt
-haben und in der Regel auch ein schriftlicher Bericht der Schulischen Abklärung und Beratung oder des kantonalen Kinder- und
-Jugendpsychiatrischen Dienstes vorliegt. Soweit notwendig, benachrichtigt die Schulbehörde die zuständige Kindes- und Erwach14)
-senenschutzbehörde.
-1
+haben und auch ein schriftlicher Bericht der Abteilung Schulische
+Abklärung und Beratung oder des kantonalen Kinder- und Jugendpsychiatrischen Dienstes oder einer ähnlichen Fachstelle vor14)
+liegt.
+15)
 
+§ 8a
+Auf Gesuch der Erziehungsberechtigten entscheidet der Erzie- Entlassung aus
+Schulhungsrat, ob ein Schüler freiwillig aus der Schulpflicht entlassen der
+15)
+pflicht
+werden kann, weil der weitere Verbleib in der Schule eine übertriebene Härte bedeuten würde.
+15)
+
+§ 8b
+Vor dem Ergreifen von unaufschiebbaren Massnahmen zum UnaufschiebMassSchutz des Schulbetriebs, welche sehr zurückhaltend anzuwenden bare
+15)
+nahmen
+sind, ist das Erziehungsdepartement angemessen mit einzubeziehen.
 § 9
-1 Jeder Schüler hat das Recht, eine Aussprache mit dem Lehrer zu Rechte der
+Jeder Schüler hat das Recht, eine Aussprache mit dem Lehrer zu Rechte der
 verlangen und ihn um Rat zu fragen, vor der Verfügung von erzie- Schüler
 herischen Massnahmen angehört zu werden und eine Begründung
 der getroffenen Massnahmen zu erhalten.
-2 Die Schüler haben das Recht, Anliegen der ganzen Klasse beim
+2
+Die Schüler haben das Recht, Anliegen der ganzen Klasse beim
 Lehrer oder beim Schulvorsteher vorzubringen. Die Klasse hat Anspruch auf eine begründete Antwort.
-§ 10
-1 Erziehungsberechtigte und Lehrer sind gehalten, in Schul- und Zusammenarbeit der
-Erziehungsfragen zusammenzuarbeiten.
-Erziehungs2
-Sie unterrichten sich gegenseitig über Vorgänge, die für die kör- berechtigten
-perliche, charakterliche und die geistige Entwicklung des Kindes und Lehrer
-wichtig sind. Sie besprechen Schwierigkeiten der Kinder und versuchen, diese gemeinsam zu beheben.
+1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2015
 
 3
 
 411.101
 
-Schulordnung der Primar- und Orientierungsschulen
+Zusammenarbeit der
+Erziehungsberechtigten
+und Lehrer
 
 Recht der
 Erziehungsberechtigten auf
 Auskunft und
 Beratung
 
-§ 11
-Der Lehrer hat den Erziehungsberechtigten für Auskunft und Beratung zur Verfügung zu stehen.
-2
-Die Erziehungsberechtigten können mit Anliegen oder Beschwerden an den Klassenlehrer, den Schulvorsteher oder an die Schulbehörde gelangen.
-
 Verantwortung
 der Erziehungsberechtigten für
-den
-Schulbesuch
+den Schulbesuch
 
 Absenzen
 
+Schulordnung der Primar- und Orientierungsschulen
+
+§ 10
+Erziehungsberechtigte und Lehrer sind gehalten, in Schul- und
+Erziehungsfragen zusammenzuarbeiten.
+2
+Sie unterrichten sich gegenseitig über Vorgänge, die für die körperliche, charakterliche und die geistige Entwicklung des Kindes
+wichtig sind. Sie besprechen Schwierigkeiten der Kinder und versuchen, diese gemeinsam zu beheben.
 1
 
+§ 11
+1 Der Lehrer hat den Erziehungsberechtigten für Auskunft und Beratung zur Verfügung zu stehen.
+2 Die Erziehungsberechtigten können mit Anliegen oder Beschwerden an den Klassenlehrer, den Schulvorsteher oder an die Schulbehörde gelangen.
 § 12
 Die Erziehungsberechtigten sind für den regelmässigen Schulbesuch der Kinder verantwortlich. Diese Verpflichtung gilt auch für
 Wahlfachunterricht sowie für den Besuch des zehnten Schuljahres.
@@ -196,32 +211,22 @@ der Schüler.
 Voraussehbare
 Schulversäumnisse
 
+4
+
 § 14
-1 Für voraussehbare, begründete Schulversäumnisse bis auf die
+1
+Für voraussehbare, begründete Schulversäumnisse bis auf die
 Dauer von zwei Tagen ist vorbehältlich von § 14a Abs. 1 in Einzelfällen vorher die Erlaubnis des Klassenlehrers einzuholen. Betrifft
 das voraussehbare Versäumnis Schüler aus mehreren Klassen
 oder wird ein längeres Fernbleiben beantragt, ist die Bewilligung
 der Schulbehörde erforderlich.
-2
-Gesuche um Ferienverlängerung werden grundsätzlich nicht bewilligt. Fälle gemäss § 14a Abs. 1 sowie zwingende Ausnahmen,
+2 Gesuche um Ferienverlängerung werden grundsätzlich nicht bewilligt. Fälle gemäss § 14a Abs. 1 sowie zwingende Ausnahmen,
 über welche die Schulbehörde entscheidet, bleiben vorbehalten.
 10)
 3
 ...
 4 Bewilligte voraussehbare Schulversäumnisse und solche nach §
 14a Abs. 1 gelten als entschuldigte Absenzen.
-11)
-
-Jokertage
-
-4
-
-§ 14a
-1 Auf schriftliche Anmeldung der Erziehungsberechtigten hin hat
-jedes Kind ohne Begründung Anspruch auf zwanzig freie Halbtage
-im obligatorischen Kindergartenjahr bzw. vier freie Halbtage pro
-Schuljahr in der Primar- und Orientierungsschule. Die Beanspruchung dieser Jokertage ist der Kindergärtnerin bzw. dem Klassenlehrer spätestens drei Schultage vor Antritt der freien Tage oder
-Halbtage zu melden.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -229,9 +234,21 @@ Schulordnung der Primar- und Orientierungsschulen
 
 411.101
 
-2
-Während Schulanlässen gemäss Semester- oder Jahresprogramm der Schule können keine Jokertage eingesetzt werden.
+5
+Abgelehnte Gesuche um Schulabsenzen sind mit einem Hinweis
+auf Art. 292 des Strafgesetzbuches zu versehen, wonach mit Busse bestraft wird, wer einer an ihn erlassenen Verfügung nicht Folge
+15)
+leistet.
 
+11)
+
+§ 14a
+1 Auf schriftliche Anmeldung der Erziehungsberechtigten hin hat Jokertage
+jedes Kind ohne Begründung Anspruch auf zwanzig freie Halbtage
+im obligatorischen Kindergartenjahr bzw. vier freie Halbtage pro
+Schuljahr in der Primar- und Orientierungsschule. Die Beanspruchung dieser Jokertage ist der Kindergärtnerin bzw. dem Klassenlehrer spätestens drei Schultage vor Antritt der freien Tage oder
+Halbtage zu melden.
+2 Während Schulanlässen gemäss Semester- oder Jahresprogramm der Schule können keine Jokertage eingesetzt werden.
 § 15
 1 Als Entschuldigungsgründe für nicht voraussehbare Schulver- Nicht
 säumnisse gelten Krankheit des Schülers, Tod eines nächsten voraussehbare
@@ -241,7 +258,8 @@ stände.
 gleichentags zu melden und durch die Erziehungsberechtigten
 spätestens beim Wiedererscheinen des Schülers zum Unterricht
 mündlich oder schriftlich zu begründen.
-3 Erweist sich die Begründung als unzutreffend oder nicht stichhaltig, so gilt das Versäumnis als unentschuldigt.
+3
+Erweist sich die Begründung als unzutreffend oder nicht stichhaltig, so gilt das Versäumnis als unentschuldigt.
 13)
 
 § 16
@@ -250,49 +268,57 @@ befindet die Schulbehörde auf Gesuch hin bei Vorliegen eines ärztlichen Zeugni
 2 Über die Dispensation eines Schülers von promotionsrelevanten
 Fächern befindet die Schulbehörde gestützt auf eine Abklärung
 und einen Antrag der Schulischen Abklärung und Beratung.
-3 Über die Dispensation eines Schülers von einzelnen Lektionen
+3
+Über die Dispensation eines Schülers von einzelnen Lektionen
 oder Fächern im Zusammenhang mit einer Entlastung für Leistungssportler befindet die Schulbehörde auf Gesuch hin nach Abklärung und auf Antrag des Turninspektorates.
 § 17
 Liegt der Grund für eine unentschuldigte Absenz beim Schüler, so Massnahmen
 gegen Schüler
 ist nach § 7 und 8 vorzugehen.
-12)
-
-§ 18
-Liegt das Verschulden oder ein Mitverschulden für eine unent- Massnahmen
-schuldigte Absenz bei den Erziehungsberechtigten, so trifft die gegen
-ErziehungsSchulbehörde je nach den Umständen und der Schwere des Ver- berechtigte
-schuldens eine der folgenden Massnahmen:
-a) Ordnungsbusse von Fr. 50.-- für jeden unentschuldigten
-Schulhalbtag;
-b) in schweren Fällen: Antrag an das Erziehungsdepartement
-auf Bestrafung mit Busse gemäss Art. 25 Abs. 3 des Schulgesetzes.
-
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2015
 
 5
 
 411.101
 
+Schulordnung der Primar- und Orientierungsschulen
+
+Massnahmen
+gegen
+Erziehungsberechtigte
+
+§ 18
+1 Für Erziehungsberechtigte, die für unentschuldigte Absenzen von
+Schülern ein Verschulden oder Mitverschulden tragen, oder die
+unentschuldigt nicht an angeordneten Gesprächen oder Elternveranstaltungen teilnehmen, kann die Schulbehörde je nach den Umständen und der Schwere des Verschuldens eine der folgenden
+Massnahmen treffen:
+a) Ordnungsbusse von Fr. 50.-- für jeden unentschuldigten Schulhalbtag und jedes unentschuldigte Nichterscheinen zu obligatorischen Gesprächen oder obligatorischen Elternveranstaltungen;
+16)
+b) …
+2 Eine Busse ist spätestens ab dem zehnten aufeinanderfolgenden
+unentschuldigten Schulhalbtag auszufällen; die Schulbehörde erlässt die Bussenverfügung sofort und versieht diese mit einem
+Hinweis auf Art. 292 des Strafgesetzbuches, wonach mit Busse
+bestraft wird, wer einer an ihn erlassenen Verfügung auch nach erfolgter Zustellung nicht Folge leistet.
+3 Verfügungen, welche mit einem Hinweis auf Art. 292 des Strafgesetzbuches versehen werden, gelten als schwere Fälle im Sinne
+von Art. 25 Abs. 3 des Schulgesetzes.
+
 Bekanntmachung
 
 Ausführungsbestimmungen
 
-Inkrafttreten
+6
 
-Schulordnung der Primar- und Orientierungsschulen
+14)
 
 § 19
+1
 Die Lehrer haben die Schüler in geeigneter Weise mit dieser
 Schulordnung bekanntzumachen.
-2
-Die Schulordnung wird den Erziehungsberechtigten der in die 1.
+2 Die Schulordnung wird den Erziehungsberechtigten der in die 1.
 Primarklasse eintretenden Schüler sowie den Schülern beim Eintritt in die Orientierungsschule abgegeben. Sie ist ebenfalls allen
 neu in den Kanton zugezogenen Schülern abzugeben.
-1
-
 § 20
 1 Die Schulbehörden haben im Rahmen der Bestimmungen dieser
 Schulordnung für ihre Schulhäuser Schulhausordnungen zu erlassen. Darin sind insbesondere die notwendigen Bestimmungen
@@ -300,9 +326,15 @@ betreffend die geordnete Benützung der Schulräumlichkeiten und
 Aussenanlagen sowie den Schutz der Benützer (feuerpolizeiliche
 Anweisungen usw.) zu regeln.
 2 Der Unterhalt und die ausserschulische Benützung der Schulräumlichkeiten und Aussenanlagen werden von den Gemeindebehörden geregelt.
+
+Schaffhauser Rechtsbuch 1997
+
+Schulordnung der Primar- und Orientierungsschulen
+
+411.101
+
 § 21
-1
-Diese Verordnung tritt auf Beginn des Schuljahres 1988/89 in
+1 Diese Verordnung tritt auf Beginn des Schuljahres 1988/89 in Inkrafttreten
 2)
 Kraft. Sie ist im Amtsblatt zu veröffentlichen und in die kantonale
 Gesetzessammlung aufzunehmen.
@@ -320,18 +352,8 @@ Fussnoten:
 3) Aufgehoben durch ERB vom 5. Juli 2000, in Kraft getreten am 1.
 August 2000 (Amtsblatt 2000, S. 946).
 4) Fassung gemäss ERB vom 5. Juli 2000, in Kraft getreten am 1. August 2000 (Amtsblatt 2000, S. 946).
-5) Eingefügt durch ERB vom 5. Juli 2000, in Kraft getreten am 1. August 2000 (Amtsblatt 2000, S. 946).
 6) Eingefügt durch ERB vom 24. April 2002, in Kraft getreten am 1.
 August 2002 (Amtsblatt 2002, S. 671).
-
-6
-
-Schaffhauser Rechtsbuch 1997
-
-Schulordnung der Primar- und Orientierungsschulen
-
-411.101
-
 8) Aufgehoben durch ERB vom 7. Mai 2003, in Kraft getreten am
 1. August 2003 (Amtsblatt 2003, S. 757). § 13 Abs. 2 bleibt weiterhin
 anwendbar für Schülerinnen und Schüler, welche im Sommer des
@@ -343,23 +365,16 @@ beginnen.
 am 1. Dezember 2005 (Amtsblatt 2005, S. 1563).
 11) Eingefügt durch ERB vom 9. November 2005, in Kraft getreten am
 1. Dezember 2005 (Amtsblatt 2005, S. 1563).
-12) Fassung gemäss V vom 19. Dezember 2006, in Kraft getreten am
-1. Januar 2007 (Amtsblatt 2006, S. 1851).
 13) Fassung gemäss ERB vom 8. Dezember 2010, in Kraft getreten am
 1. Januar 2011 (Amtsblatt 2010, S. 1803).
-14) Fassung gemäss ERB vom 5. Dezember 2012, in Kraft getreten am
-1. Januar 2013 (Amtsblatt 2012, S. 1950).
+14) Fassung gemäss ERB vom 25. Juni 2014, in Kraft getreten am
+1. August 2014 (Amtsblatt 2014, S. 966).
+15) Eingefügt durch ERB vom 25. Juni 2014, in Kraft getreten am 1. August 2014 (Amtsblatt 2014, S. 966).
+16) Aufgehoben durch ERB vom 25. Juni 2014, in Kraft getreten am
+1. August 2014 (Amtsblatt 2014, S. 966).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2015
 
 7
-
-411.101
-
-8
-
-Schulordnung der Primar- und Orientierungsschulen
-
-Schaffhauser Rechtsbuch 1997
