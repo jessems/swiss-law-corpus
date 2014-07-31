@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/102583/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/102590/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -443,23 +443,22 @@ Art. 25
 2. Abzüge
 1 Vom anrechenbaren Einkommen werden die geleisteten Unterhaltsbeiträge abgezogen sowie pro
 
-Familienmitglied ein Pauschalbetrag von [Einleitungssatz Fassung vom 16. 9. 2012]
+Familienmitglied ein Pauschalbetrag von [Absatz 1 Fassung vom 3. 3. 2014]
 a
 
-3 640 Franken [Fassung vom 27. 3. 2012] bei einer Familiengrösse von drei Personen,
+3 680 Franken bei einer Familiengrösse von drei Personen,
 
 b
 
-5 710 Franken [Fassung vom 27. 3. 2012] bei einer Familiengrösse von vier Personen,
+5 770 Franken bei einer Familiengrösse von vier Personen,
 
 c
 
-6 750 Franken [Fassung vom 27. 3. 2012] bei einer Familiengrösse von fünf Personen,
+6 820 Franken bei einer Familiengrösse von fünf Personen,
 
 d
 
-7 270 Franken [Fassung vom 27. 3. 2012] bei einer Familiengrösse von sechs oder mehr
-Personen.
+7 340 Franken bei einer Familiengrösse von sechs oder mehr Personen.
 
 2 Massgebend für die abzugsberechtigten Pauschalbeträge sind die Verhältnisse am 31. Dezember des
 
@@ -485,6 +484,7 @@ Bemessungszeitraum
 2 Zur Ermittlung des massgebenden Einkommens und der Abzüge für Unterhaltsbeiträge sind die
 
 Verhältnisse des Vorjahres zu berücksichtigen.
+
 3 Wenn das Einkommen des laufenden Jahres um mehr als 20 Prozent tiefer ist als das
 
 Vorjahreseinkommen, bildet auf Antrag der Eltern das tiefere Einkommen ab Eintritt der Änderung die
@@ -498,15 +498,15 @@ Anzahl Betreuungstage, bei der Betreuung in Tagesfamilien der Anzahl Betreuungss
 
 Verantwortung seiner Eltern liegen, weniger Betreuungstage oder -stunden in Anspruch genommen hat als
 vereinbart.
-Art. 29 [Fassung vom 27. 3. 2012]
+Art. 29 [Fassung vom 3. 3. 2014]
 Minimal- und Maximaltarif
-1 Die Minimalgebühr wird bis zu einem massgebenden Einkommen von 41 210 Franken erhoben und
+1 Die Minimalgebühr wird bis zu einem massgebenden Einkommen von 41 620 Franken erhoben und
 
-beträgt 0.72 Franken je Betreuungsstunde für Kindertagesstätten und die Betreuung durch Tagesfamilien.
-2 Die Maximalgebühr wird ab einem massgebenden Einkommen von 153 720 Franken erhoben und
+beträgt 0.73 Franken je Betreuungsstunde für Kindertagesstätten und die Betreuung durch Tagesfamilien.
+2 Die Maximalgebühr wird ab einem massgebenden Einkommen von 155 260 Franken erhoben und
 
-beträgt je Betreuungsstunde für Kindertagesstätten 11.53 Franken und für die Betreuung durch
-Tagesfamilien 8.87 Franken.
+beträgt je Betreuungsstunde für Kindertagesstätten 11.65 Franken und für die Betreuung durch
+Tagesfamilien 8.96 Franken.
 Art. 30
 Gebührenberechnung
 1 Die tatsächliche Gebühr für die Betreuung eines Kindes pro Stunde wird linear zwischen dem Minimal-
@@ -554,8 +554,8 @@ Betreuungsstunden berechnet.
 
 Abrechnungsart.
 Art. 33
-
 Fälligkeit und Verzugsfolgen
+
 1 Die Gebühren werden bei Rechnungsstellung fällig. Sie sind binnen 30 Tagen zu bezahlen.
 2 Vom 31. Tag an ist ein Verzugszins in der Höhe von fünf Prozent geschuldet.
 
@@ -568,7 +568,7 @@ Anhebung der Gehälter anpassen.
 Art. 35
 Grundsatz
 Zum Lastenausgleich zugelassen sind die anrechenbaren Beiträge der Gemeinde an die
-Leistungserbringer abzüglich eines Selbstbehalts gemäss Artikel 42.
+Leistungserbringer abzüglich eines Selbstbehalts gemäss Artikel 42[Gemeint ist Artikel 41] .
 Art. 36
 Anrechenbare Beiträge
 Die anrechenbaren Beiträge berechnen sich wie folgt:
@@ -630,8 +630,8 @@ als diese Verordnung vorsieht, hat sie die Differenz zum Ertrag gemäss Gebühre
 Für die Ermittlung der lastenausgleichsberechtigten Aufwendungen sind die Erträge nach dem
 Gebührentarif zu berechnen und gegenüber dem SOA auszuweisen.
 Art. 39
-
 Ausbildungspauschale
+
 Die anrechenbaren Beiträge für die Ausbildung von Lernenden zur Fachfrau oder zum Fachmann
 Betreuung betragen
 a
@@ -777,8 +777,8 @@ Art. 52
 Der Leistungsbereich Entwicklung und Fachberatung richtet sich primär an Institutionen, Behörden sowie
 Gemeinwesen und umfasst die Förderung von geeigneten Rahmenbedingungen und Strukturen für die
 Anliegen von Kindern und Jugendlichen.
-
 Art. 53
+
 Zusammenarbeit
 Die offene Kinder- und Jugendarbeit arbeitet mit lokalen und regionalen Institutionen und Behörden
 zusammen, insbesondere in den Bereichen Schulsozialarbeit, Bildung, Gesundheitsförderung und
@@ -904,8 +904,8 @@ von Absatz 2 aufgehoben (BSG 860.113).
 2 Die Artikel 35 bis 49 treten am 1. August 2012 ausser Kraft.
 
 Art. 65
-
 Inkrafttreten
+
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2012 in Kraft.
 2 Die Artikel 9 und 21 bis 32 treten am 1. August 2012 in Kraft.
 3 Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PuG) [BSG
@@ -929,4 +929,4 @@ BAG 12–32, in Kraft am 1. 1. 2012 bzw. 1. 8. 2012 (Art. 25 und Art. 29)
 16.9.2012 V
 BAG 12–76, in Kraft am 1. 8. 2012
 3.3.2014 V
-BAG 14–33, in Kraft am 1. 1. 2014
+BAG 14–33, in Kraft am 1. 1. 2014 bzw. 1. 8. 2014 (Art. 25 und Art. 29)
