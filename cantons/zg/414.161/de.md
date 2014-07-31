@@ -3,19 +3,19 @@ jurisdiction: "ZG"
 number: "414.161"
 title: "Disziplinarordnung für die Kantonsschule Menzingen"
 lang: "de"
-version: "2007-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.161/versions/691/show_as_json"
+version: "2014-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.161/versions/1345/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20793"
 format: "lexwork"
 ---
 
 414.161
 
-Disziplinarordnung für das Kantonale Gymnasium Menzingen
+Disziplinarordnung für die Kantonsschule Menzingen \*
 
-Vom 24. September 2007 (Stand 1. Oktober 2007)
+Vom 24. September 2007 (Stand 1. August 2014)
 
-Die Schulkommission der Kantonsschule Zug und des Kantonalen Gymnasiums Menzingen,
+Die Schulkommission der Kantonalen Mittelschulen des Kantons Zug,
 
 gestützt auf § 4 Abs. 4 Bst. c des Gesetzes über die kantonalen Schulen vom 27. September 1990[^1],
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Zur Sicherstellung eines geordneten und zielgerichteten Schulbetriebes am Kantonalen Gymnasium Menzingen wird eine Disziplinarordnung erlassen.
+<sup>1</sup> Zur Sicherstellung eines geordneten und zielgerichteten Schulbetriebs an der Kantonsschule Menzingen wird eine Disziplinarordnung erlassen. \*
 
 ###### § 2 Verstösse
 
@@ -38,7 +38,7 @@ beschliesst:
 - 7. Verstösse gegen Vereinbarungen und Bestimmungen, welche schulische Anlässe betreffen, die ausserhalb des Stundenplanes stattfinden (Lager, Schul- und Maturareisen, Projektwochen, etc.);
 - 8. Verstösse gegen die Bestimmungen über das Verfassen einer schriftlichen Arbeit (Plagiat);
 - 9. Eindringen in geschützte Datenbereiche;
-- 10. Verwendung der Infrastruktur des Kantonalen Gymnasiums Menzingen zur Aufbewahrung und Verbreitung von Material und Daten, die den Leitideen der Schule zuwiderlaufen. Dies gilt insbesondere für Drogen und Alkohol sowie für Druckerzeugnisse, Filme und Daten mit Gewalt verherrlichendem, rassistischem oder pornographischem Inhalt.
+- 10. \* Verwendung der Infrastruktur der Kantonsschule Menzingen zur Aufbewahrung und Verbreitung von Material und Daten, die den Leitideen der Schule zuwiderlaufen. Dies gilt insbesondere für Drogen und Alkohol sowie für Druckerzeugnisse, Filme und Daten mit Gewalt verherrlichendem, rassistischem oder pornographischem Inhalt.
 
 ###### § 3 Leichte Fälle
 
@@ -93,12 +93,18 @@ GS 29, 661
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 24.09.2007 | 01.10.2007 | Erlass | Erstfassung | GS 29, 661 |
+| 24.06.2014 | 01.08.2014 | Erlasstitel | geändert | GS 2014/033 |
+| 24.06.2014 | 01.08.2014 | § 1 Abs. 1 | geändert | GS 2014/033 |
+| 24.06.2014 | 01.08.2014 | § 2 Abs. 1, 10. | geändert | GS 2014/033 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.09.2007 | 01.10.2007 | Erstfassung | GS 29, 661 |
+| Erlasstitel | 24.06.2014 | 01.08.2014 | geändert | GS 2014/033 |
+| § 1 Abs. 1 | 24.06.2014 | 01.08.2014 | geändert | GS 2014/033 |
+| § 2 Abs. 1, 10. | 24.06.2014 | 01.08.2014 | geändert | GS 2014/033 |
 
 [^1]: BGS 414.11
 [^2]: GS 28, 389
