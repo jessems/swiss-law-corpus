@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.391"
 title: "Verordnung über den Instrumentalunterricht"
 lang: "de"
-version: "2001-10-01"
-source: "https://www.lexfind.ch/tolv/856/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/193691/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/246"
 format: "pdf"
 ---
@@ -13,24 +13,20 @@ format: "pdf"
 
 Verordnung
 über den Instrumentalunterricht
-Vom 27. Juni 2001 (Stand 1. Oktober 2001)
+Vom 27. Juni 2001 (Stand 1. August 2014)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 13 Abs. 2 und 91 Abs. 1 des Schulgesetzes vom 17. März
-1981 1),
+gestützt auf die §§ 13 Abs. 2 und 91 Abs. 1 des Schulgesetzes vom 17. März 1981 1),
 beschliesst:
 § 1
 Instrumentalunterricht nach Lehrplan
-Der lehrplanmässige Instrumentalunterricht wird an der Oberstufe der Volksschule
-erteilt. Sologesang gehört nicht zum lehrplanmässigen Instrumentalunterricht.
 1
-
+Der lehrplanmässige Instrumentalunterricht wird in der 6. Klasse der Primarschule
+sowie an der Oberstufe erteilt. Sologesang gehört nicht zum lehrplanmässigen Instrumentalunterricht. *
 § 2
 Aufteilung der Lektionen
 1
-Der Unterricht wird in Gruppen mit drei Schülerinnen oder Schülern mit einer
-Lektion pro Woche erteilt. Anstelle des Gruppenunterrichts können einzelne
-Schülerinnen und Schüler in einer Drittelslektion pro Woche unterrichtet werden.
+Der Unterricht wird in Gruppen mit drei Schülerinnen oder Schülern mit einer Lektion pro Woche erteilt. Anstelle des Gruppenunterrichts können einzelne Schülerinnen und Schüler in einer Drittelslektion pro Woche unterrichtet werden.
 2
 Sofern mindestens sechs Schülerinnen oder Schüler teilnehmen, kann überdies eine
 wöchentliche Zusammenspiellektion (Ensemble) erteilt werden. Bei mehr als
@@ -39,47 +35,35 @@ und Sport eine weitere Zusammenspiellektion bewilligen.
 § 3
 Anspruch auf unentgeltlichen Instrumentalunterricht; Umfang und Inhalt
 1
-Schülerinnen und Schüler der Oberstufe haben im Rahmen von § 2 dieser
-Verordnung Anspruch auf unentgeltlichen Instrumentalunterricht.
+Schülerinnen und Schüler der 6. Klasse der Primarschule sowie der Oberstufe haben im Rahmen von § 2 Anspruch auf unentgeltlichen Instrumentalunterricht. *
 2
 Sie können ein Instrument wählen, für das ein Fachhochschulabschluss oder ein
 Diplom beim Schweizerischen Musikpädagogischen Verband (SMPV) erworben
-werden kann, soweit es die konkreten schulorganisatorischen Umstände ohne
-unverhältnismässigen Zusatzaufwand erlauben.
-
+werden kann, soweit es die konkreten schulorganisatorischen Umstände ohne unverhältnismässigen Zusatzaufwand erlauben.
+3
+Die zuständige Schulpflege sorgt nach Möglichkeit für das entsprechende Angebot.
 1)
 
 SAR 401.100
 
-AGS 2001 S. 215
+* Änderungstabellen am Schluss des Erlasses
+2001 S. 215
 
 1
 
 421.391
-3
-
-Die zuständige Schulpflege sorgt nach Möglichkeit für das entsprechende
-Angebot.
 § 4
 Zulassung
-Die Zulassung zum Instrumentalunterricht erfolgt in der Regel nur auf Beginn
-eines Schuljahres. Schülerinnen und Schüler der ersten Klasse der Oberstufe können
-den Instrumentalunterricht auch auf das zweite Semester hin beginnen.
-
 1
-
+Die Zulassung zum Instrumentalunterricht erfolgt in der Regel nur auf Beginn ei nes Schuljahrs. *
 § 5
 Inkrafttreten; Aufhebung bisherigen Rechts; Übergangsregelung
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
-1. Oktober 2001 in Kraft.
-2
-Die Verordnung über den Instrumentalunterricht vom 14. März 1988 1) wird
-aufgehoben.
-3
-Schülerinnen und Schüler, die auf Empfehlung der Instrumentallehrperson ein
-Zweitinstrument belegen, können den betreffenden Instrumentalunterricht bis zum
-Abschluss des laufenden Semesters nach altem Recht abschliessen.
 1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Oktober 2001 in Kraft.
+2
+Die Verordnung über den Instrumentalunterricht vom 14. März 1988 1) wird aufgehoben.
+3
+…*
 
 Aarau, 27. Juni 2001
 
@@ -94,3 +78,73 @@ PFIRTER
 2
 
 AGS Bd. 12 S. 548; 1997 S. 144
+
+421.391
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+
+Inkrafttreten
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+
+Element
+§ 1 Abs. 1
+§ 3 Abs. 1
+§ 4 Abs. 1
+§ 5 Abs. 3
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+
+AGS Fundstelle
+2014/3-02
+2014/3-02
+2014/3-02
+2014/3-02
+
+3
+
+421.391
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 1 Abs. 1
+§ 3 Abs. 1
+§ 4 Abs. 1
+§ 5 Abs. 3
+
+4
+
+Beschluss
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+
+Inkrafttreten
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+
+AGS Fundstelle
+2014/3-02
+2014/3-02
+2014/3-02
+2014/3-02
