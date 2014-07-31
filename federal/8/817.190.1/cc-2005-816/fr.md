@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/816"
 title: "Ordonnance du DFI du 23 novembre 2005 concernant l'hygiène lors de l'abattage d'animaux (OHyAb)"
 short: "OHyAb"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20130101-fr-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20140801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20140801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant l’hygiène lors de l’abattage d’animaux
 817.190.1
 
 (OHyAb)
-du 23 novembre 2005 (Etat le 1er janvier 2013)
+du 23 novembre 2005 (Etat le 1er août 2014)
 
 Le Département fédéral de l’intérieur (DFI)1,
 vu les art. 4, al. 4, 6, al. 5, 17, al. 5, 27, al. 4, 30, al. 2, 34, al. 1, 39, al. 3 et 41 de
@@ -144,7 +144,7 @@ tenu compte de cette mod. dans tout le texte.
 Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4811).
 
-Hygiène lors de l’abattage d’animaux
+Hygiène lors de l’abattage d’animaux. O du DFI
 
 b.
 
@@ -201,16 +201,18 @@ Temps disponible pour le contrôle des viandes
 
 cadence de telle sorte que pour chaque carcasse et les parties qui lui correspondent le
 laps de temps disponible pour le contrôle des viandes soit au minimum de:
-a.
-b.
 
 8
 9
+
+a.
 
 pour les animaux de l’espèce bovine âgés de plus
 de six semaines:
 
 4 minutes;
+
+b.
 
 pour les animaux de l’espèce bovine âgés de moins
 de six semaines:
@@ -331,7 +333,7 @@ b.
 contestation lors du contrôle des animaux avant l’abattage et lors du contrôle
 des viandes selon le modèle figurant à l’annexe 11;
 
-Hygiène lors de l’abattage d’animaux
+Hygiène lors de l’abattage d’animaux. O du DFI
 
 817.190.1
 
@@ -446,7 +448,7 @@ résistant et imperméable. Ils doivent être construits de façon à réduire l
 
 6
 
-Hygiène lors de l’abattage d’animaux
+Hygiène lors de l’abattage d’animaux. O du DFI
 
 1.2
 
@@ -522,7 +524,13 @@ b.
 d’un thermomètre; dans les locaux de plus de 200 m3: d’un thermomètre
 enregistreur.
 
+7
+
+817.190.1
+
 1.6
+
+Denrées alimentaires et objets usuels
 
 Dispositif de nettoyage des mains
 
@@ -530,12 +538,6 @@ Dispositif de nettoyage des mains
 
 de travail.
 2 Ce dispositif doit être pourvu:
-
-7
-
-817.190.1
-
-Denrées alimentaires et objets usuels
 
 a.
 
@@ -593,9 +595,14 @@ Elimination des sous-produits animaux
 
 vent être disposés de manière à ce que les sous-produits animaux ne souillent ni les
 carcasses ni les abats.
-3 Pour collecter les sous-produits animaux, on disposera:
 
 8
+
+Hygiène lors de l’abattage d’animaux. O du DFI
+
+817.190.1
+
+3 Pour collecter les sous-produits animaux, on disposera:
 
 a.
 
@@ -605,10 +612,6 @@ ou
 b.
 
 d’un local spécial pour les grandes quantités ou l’entreposage.
-
-Hygiène lors de l’abattage d’animaux
-
-817.190.1
 
 4 Les récipients et les locaux destinés à recevoir des sous-produits animaux doivent
 
@@ -649,16 +652,6 @@ l’enceinte de l’abattoir.
 
 installations de nettoyage et de désinfection devront se trouver dans
 l’enceinte ou dans un lieu à proximité facilement accessible:
-a.
-
-l’une, pour les véhicules destinés au transport d’animaux;
-
-b.
-
-l’autre, pour les véhicules destinés au transport de viandes.
-
-3 Le transbordement des animaux et des viandes requiert les installations séparées
-suivantes:
 
 12
 13
@@ -666,11 +659,11 @@ suivantes:
 
 a.
 
-des rampes ou une plate-forme élévatrice permettant de décharger les animaux;
+l’une, pour les véhicules destinés au transport d’animaux;
 
 b.
 
-un quai pour les véhicules de transport avec des aires de réception et de triage pour le chargement des viandes. Ce quai doit permettre d’éviter les souillures et les altérations des viandes par la poussière, la chaleur ou d’autres in-
+l’autre, pour les véhicules destinés au transport de viandes.
 
 RS 916.441.22
 Le renvoi a été adapté en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les
@@ -684,7 +677,18 @@ publications officielles (RS 170.512).
 
 Denrées alimentaires et objets usuels
 
-fluences nuisibles; il doit être séparé de la rampe de déchargement des animaux.
+3 Le transbordement des animaux et des viandes requiert les installations séparées
+suivantes:
+
+a.
+
+des rampes ou une plate-forme élévatrice permettant de décharger les animaux;
+
+b.
+
+un quai pour les véhicules de transport avec des aires de réception et de triage pour le chargement des viandes. Ce quai doit permettre d’éviter les souillures et les altérations des viandes par la poussière, la chaleur ou d’autres
+influences nuisibles; il doit être séparé de la rampe de déchargement des
+animaux.
 
 2.2
 
@@ -749,7 +753,13 @@ l’entreposage du gibier non dépouillé ou non plumé.
 
 le temps.
 
+10
+
+Hygiène lors de l’abattage d’animaux. O du DFI
+
 2.3
+
+817.190.1
 
 Installations pour le personnel
 
@@ -757,8 +767,6 @@ Installations pour le personnel
 
 douches et de toilettes.
 2 Les locaux doivent être équipés:
-
-10
 
 a.
 
@@ -773,10 +781,6 @@ c.
 de dispositifs de nettoyage des mains équipés conformément à l’annexe 1,
 ch. 1.6; l’installation d’essuie-mains en tissu avec dérouleur automatique est
 néanmoins autorisée.
-
-Hygiène lors de l’abattage d’animaux
-
-817.190.1
 
 3 Les toilettes ne doivent pas communiquer directement avec les locaux de travail ni
 
@@ -826,15 +830,19 @@ de l’abattoir.
 
 velle construction. La distance entre les murs doit être de 3,5 m au moins.
 
+11
+
+817.190.1
+
+Denrées alimentaires et objets usuels
+
 4
-4.1
-4.1.1
 
 Exigences particulières applicables aux abattoirs de bétail
 de boucherie et de gibier d’élevage à onglons
+4.1
 Grands établissements
-Hébergement des animaux
-
+4.1.1 Hébergement des animaux
 Les rampes, les locaux d’attente, les locaux de stabulation et les couloirs d’amenée
 doivent être pourvus:
 a.
@@ -850,12 +858,6 @@ c.
 
 de sols rainurés pour les déchets du métabolisme dans les locaux de stabulation;
 
-11
-
-817.190.1
-
-Denrées alimentaires et objets usuels
-
 d.
 
 d’installations facilitant le contrôle des animaux avant l’abattage et
@@ -866,10 +868,7 @@ e.
 d’une évacuation séparée des eaux résiduaires qui ne mette pas en danger la
 sécurité des denrées alimentaires.
 
-4.1.2
-
-Locaux supplémentaires
-
+4.1.2 Locaux supplémentaires
 1 Des locaux ou des emplacements séparés par une cloison sont requis:
 
 a.
@@ -904,29 +903,27 @@ par une cloison d’au moins 3 m de haut.
 estomacs et des intestins soient effectués dans le même local que l’abattage avec une
 séparation de celui-ci dans le temps.
 
-4.1.3
-
-Installations supplémentaires
-
+4.1.3 Installations supplémentaires
 1 Une grille de réception doit être installée à l’emplacement où tombent les animaux
 
 adultes de l’espèce bovine après avoir été étourdis.
+
+12
+
+Hygiène lors de l’abattage d’animaux. O du DFI
+
+817.190.1
+
 2 Un
 
 convoyeur transportera les carcasses vers les postes de travail après
 l’étourdissement et la saignée, puis dans les locaux de réfrigération.
 
-4.1.4
-
-Locaux et installations pour les contrôles et mesures
+4.1.4 Locaux et installations pour les contrôles et mesures
 officiels
-
 1 Les locaux et les installations suivants permettront d’exécuter les contrôles et les
 
 mesures officiels:
-
-12
-
 a.
 
 pour isoler les animaux malades ou suspects: un local de stabulation sanitaire que l’on peut fermer à clef ou un emplacement à part dans le local de
@@ -935,10 +932,6 @@ stabulation, doté de bouches d’évacuation des eaux indépendantes;
 b.
 
 un emplacement abrité pour le contrôle des animaux avant l’abattage;
-
-Hygiène lors de l’abattage d’animaux
-
-817.190.1
 
 c.
 
@@ -980,22 +973,19 @@ d’une plate-forme avec élévateur si elle permet de faciliter le contrôle de
 viandes.
 
 4.2
-4.2.1
-
 Etablissements de faible capacité
-Locaux ou emplacements supplémentaires
-
+4.2.1 Locaux ou emplacements supplémentaires
 Un local particulier ou un emplacement particulier est requis pour la vidange des
 estomacs et des intestins.
 
-4.2.2
+13
 
-Installations supplémentaires
+817.190.1
 
+Denrées alimentaires et objets usuels
+
+4.2.2 Installations supplémentaires
 Les installations suivantes sont requises:
-
-5
-
 a.
 
 un dispositif pour nettoyer les véhicules de transport, s’il n’est pas disponible ailleurs;
@@ -1009,18 +999,14 @@ c.
 un aménagement dans le local de réfrigération pour conserver séparément
 les carcasses et les parties mises sous séquestre.
 
+5
+
 Exigences particulières applicables aux abattoirs
 de volaille domestique et d’oiseaux coureurs
 
 1 Dans les grands abattoirs de volaille, les activités suivantes doivent être effectuées
 
 dans un local qui leur est destiné:
-13
-
-817.190.1
-
-Denrées alimentaires et objets usuels
-
 a.
 
 sortir les animaux de leurs contenants de transport, effectuer le contrôle
@@ -1051,10 +1037,11 @@ des viandes mises sous séquestre.
 
 14
 
-Hygiène lors de l’abattage d’animaux
+Hygiène lors de l’abattage d’animaux. O du DFI
 
 817.190.1
 Annexe 215
+(art. 2)
 
 15
 
@@ -1118,18 +1105,7 @@ avec le sol.
 4 Les outils, notamment les couteaux, doivent être conservés en un endroit propre.
 5 L’affûtage des couteaux doit être effectué dans un emplacement particulier.
 
-16
-
-16
-
-Mise à jour selon le ch. II al. 1 de l’O du DFI du 29 oct. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5173).
-
-Hygiène lors de l’abattage d’animaux
-
 1.3
-
-817.190.1
 
 Nettoyage des locaux, des installations et des outils
 
@@ -1138,6 +1114,17 @@ Nettoyage des locaux, des installations et des outils
 tions et les outils doivent être nettoyés et désinfectés à la fin de chaque journée de
 travail; les outils, notamment les couteaux et les scies, doivent l’être en outre chaque
 fois qu’ils ont été souillés.
+16
+
+16
+
+Mise à jour selon le ch. II al. 1 de l’O du DFI du 29 oct. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5173).
+
+Hygiène lors de l’abattage d’animaux. O du DFI
+
+817.190.1
+
 2 Lorsque le poste de travail a été fortement souillé par l’abattage d’un animal ou par
 
 des matières potentiellement pathogènes, il doit être soigneusement nettoyé et si
@@ -1199,17 +1186,9 @@ trachée et l’œsophage des animaux, sauf ceux des moutons non tondus.
 
 porcs ne sont pas dépouillés, ils doivent être épilés. Le vétérinaire officiel peut
 permettre des dérogations dans des cas particuliers pour des spécialités gastronomiques.
-17
-
-RS 817.190.4
-
-17
-
-817.190.1
-
-Denrées alimentaires et objets usuels
-
 3 Lors du dépouillement, la viande ne doit entrer en contact
+
+17
 
 a.
 
@@ -1219,8 +1198,15 @@ b.
 
 ni avec les mains et les appareils qui ont traité la partie externe de la peau.
 
-4 Lors du dépouillement, les mamelles en lactation ne doivent pas être incisées; la
+RS 817.190.4
 
+17
+
+817.190.1
+
+Denrées alimentaires et objets usuels
+
+4 Lors du dépouillement, les mamelles en lactation ne doivent pas être incisées; la
 carcasse ne doit pas être souillée par du lait ou du colostrum.
 5 Des mesures doivent être prises pour éviter le déversement du tractus digestif pen-
 
@@ -1276,14 +1262,8 @@ immergés dans de l’eau stagnante avant le contrôle des viandes.
 
 avant le contrôle des viandes.
 
-18
-
-Hygiène lors de l’abattage d’animaux
-
 3
 3.1
-
-817.190.1
 
 Règles d’hygiène particulières: abattage d’autres espèces
 animales
@@ -1298,6 +1278,13 @@ nettoyés, lavés et désinfectés.
 2 L’intestin doit être enlevé de manière à ne pas souiller la carcasse. Il doit être éli-
 
 miné dès que possible de la partie «propre» de l’abattoir.
+
+18
+
+Hygiène lors de l’abattage d’animaux. O du DFI
+
+817.190.1
+
 3 Après l’éviscération et le contrôle des viandes, les animaux abattus doivent être
 
 nettoyés et réfrigérés dès que possible jusqu’à une température ne dépassant pas
@@ -1310,11 +1297,8 @@ direction du flux de l’eau et le temps de réfrigération. L’équipement doi
 une fois par jour.
 
 3.2
-3.2.1
-
 Gibier
-Généralités
-
+3.2.1 Généralités
 1 Le gibier doit être saigné le plus rapidement possible après la mise à mort; les
 estomacs et les intestins doivent être retirés. Les estomacs et les intestins des lièvres
 et du gibier à plumes peuvent n’être retirés que dans l’établissement de traitement
@@ -1329,22 +1313,12 @@ transport vers l’établissement de traitement. Si les conditions climatiques l
 des défenses) et le diaphragme doivent accompagner le corps et être présentés au
 vétérinaire officiel.
 
-3.2.2
-
-Traitement du gibier dans les grands établissements
-
+3.2.2 Traitement du gibier dans les grands établissements
 1 S’ils sont destinés à un grand établissement, le corps et les viscères éventuellement
 
 retirés doivent être examinés dès que possible après la mise à mort conformément à
 l’art. 21 de l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et
 le contrôle des viandes. L’attention doit porter sur les caractéristiques anormales
-
-19
-
-817.190.1
-
-Denrées alimentaires et objets usuels
-
 observées avant la mise à mort, trouvées lors de l’examen ou faisant suspecter une
 contamination de l’environnement.
 2 Un certificat (annexe 14) doit être délivré à l’issue de l’examen.
@@ -1362,7 +1336,12 @@ Si l’examen visé à l’al. 1 révèle des caractéristiques anormales, la t�
 l’exception des défenses, et les viscères, à l’exception de l’estomac et des
 intestins, doivent accompagner le corps.
 
+19
+
+817.190.1
 c.
+
+Denrées alimentaires et objets usuels
 
 Si l’examen visé à l’al. 1 n’a pas pu être effectué, la tête à l’exception des
 défenses, des bois ou des cornes, ainsi que les viscères, à l’exception de
@@ -1399,13 +1378,7 @@ quant à la présence de parasites. Les poissons atteints d’un parasitisme sou
 ou musculaire marqué ou de parasites transmissibles à l’homme ne peuvent être
 remis pour être utilisés comme denrées alimentaires.
 
-20
-
-Hygiène lors de l’abattage d’animaux
-
 3.4
-
-817.190.1
 
 Autres animaux
 
@@ -1421,6 +1394,13 @@ ils sont impropres à la consommation.
 3 Immédiatement après leur préparation, les cuisses de grenouille doivent être abon-
 
 damment lavées à l’eau potable courante puis réfrigérées sans délai à une température approchant celle de la glace fondante, congelées ou transformées.
+
+20
+
+Hygiène lors de l’abattage d’animaux. O du DFI
+
+817.190.1
+
 4 Les
 
 crustacés, les mollusques, les échinodermes et les tuniciers vivants remis
@@ -1495,18 +1475,7 @@ provenance et lorsque l’examen global et le contrôle de la déclaration sanit
 (annexe 13) ne font rien suspecter de particulier, aucun contrôle supplémentaire
 n’est requis.
 
-18
-
-22
-
-Mise à jour selon le ch. 3 de l’annexe 2 à l’O du 24 janv. 2007 (Formation dans le Service
-vétérinaire public), en vigueur depuis le 1er avril 2007 (RO 2007 561).
-
-Hygiène lors de l’abattage d’animaux
-
 2
-
-817.190.1
 
 Mesures résultant du contrôle des animaux
 avant l’abattage
@@ -1516,7 +1485,17 @@ avant l’abattage
 peut ordonner qu’un animal:
 a.
 
+18
+
+22
+
 soit signalé en vue d’un examen plus approfondi lors du contrôle des viandes;
+Mise à jour selon le ch. 3 de l’annexe 2 à l’O du 24 janv. 2007 (Formation dans le Service
+vétérinaire public), en vigueur depuis le 1er avril 2007 (RO 2007 561).
+
+Hygiène lors de l’abattage d’animaux. O du DFI
+
+817.190.1
 
 b.
 
@@ -1569,16 +1548,18 @@ Préparation de la carcasse pour le contrôle des viandes
 Animaux de l’espèce bovine âgés de plus de six semaines
 
 1.1
-1.1.1
 
 La carcasse doit être présentée comme suit:
+
+1.1.1
+
 la carcasse: sans la tête, dépouillée, complètement éviscérée, les membres
 sectionnés au-dessus du canon (os metacarpale et os metatarsale), sans la
 queue; en demi-carcasses, quartiers ou en six morceaux;
 la tête: dépouillée, la langue dégagée de façon à permettre un examen
 visuel de la muqueuse de la bouche et de l’arrière-bouche; pour les
-animaux d’un poids mort égal ou inférieur à 150 kg, le dépouillement de
-la tête et le dégagement de la langue ne sont pas nécessaires;
+animaux d’un poids mort égal ou inférieur à 150 kg, le dépouillement
+de la tête et le dégagement de la langue ne sont pas nécessaires;
 le museau, s’il a été détaché de la tête;
 la queue: avec les muscles correspondants;
 la trachée et l’œsophage, le poumon, le péricarde non ouvert, le cœur non
@@ -1606,23 +1587,13 @@ les pieds, s’ils sont destinés à être utilisés comme denrées alimentaires
 1.1.12
 1.1.13
 1.2
+
+Les parties de la carcasse ci-dessous peuvent être enlevées avant
+le contrôle des viandes:
+
 1.2.1
 1.2.2
-1.2.3
-1.2.4
-1.2.5
-1.2.6
-1.2.7
-1.2.8
-1.2.9
-1.2.10
 
-19
-
-24
-
-Les parties de la carcasse ci-dessous peuvent être enlevées avant le
-contrôle des viandes:
 le sang;
 les yeux (seulement chez les animaux jusqu’à 12 mois), les paupières,
 les conduits auditifs externes;
@@ -1632,27 +1603,44 @@ les pieds, s’ils ne sont pas destinés à être utilisés comme denrées alime
 la moelle épinière et la dure-mère (Dura mater);
 le thymus;
 la vésicule biliaire;
-la mamelle, si elle n’est pas destinée à être utilisée comme denrée
-alimentaire;
-les organes génitaux mâles.
+
+1.2.3
+1.2.4
+1.2.5
+1.2.6
+1.2.7
+1.2.8
+
+19
+
+24
 
 Mise à jour selon le ch. II de l’O du DFI du 15 nov. 2006 (RO 2006 4811), le ch. 3 de
 l’annexe 2 à l’O du 24 janv. 2007 (Formation dans le Service vétérinaire public;
 (RO 2007 561) et le ch. II al. 1 de l’O du DFI du 29 oct. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 5173).
 
-Hygiène lors de l’abattage d’animaux
+Hygiène lors de l’abattage d’animaux. O du DFI
+
+1.2.9
 
 817.190.1
+
+1.2.10
+
+la mamelle, si elle n’est pas destinée à être utilisée comme denrée alimentaire;
+les organes génitaux mâles.
 
 2
 
 Animaux de l’espèce bovine âgés de moins de six semaines
 
 2.1
-2.1.1
 
 La carcasse doit être présentée comme suit:
+
+2.1.1
+
 la carcasse: sans la tête, dépouillée, éviscérée, avec ou sans les reins et
 leur enveloppe graisseuse, les membres sectionnés au-dessus du canon
 (os metacarpale et os metatarsale), sans la queue; en demi-carcasses;
@@ -1679,16 +1667,15 @@ l’intestin avec le mésentère ainsi que l’anus.
 2.1.10
 2.1.11
 2.2
+
+Les parties de la carcasse ci-dessous peuvent être enlevées avant
+le contrôle des viandes:
+
 2.2.1
 2.2.2
 2.2.3
 2.2.4
-2.2.5
-2.2.6
-2.2.7
 
-Les parties de la carcasse ci-dessous peuvent être enlevées avant le
-contrôle des viandes:
 le sang;
 les yeux, les paupières, les conduits auditifs externes;
 la peau;
@@ -1698,23 +1685,47 @@ la moelle épinière;
 la vésicule biliaire;
 les organes génitaux mâles et femelles.
 
+2.2.5
+2.2.6
+2.2.7
 3
 
 Animaux des espèces ovine et caprine, gibier d’élevage à onglons,
 autre bétail de boucherie (non cités aux ch. 1, 2, 4 et 5)
 
 3.1
-3.1.1
 
 La carcasse doit être présentée comme suit:
-la carcasse: sans la tête ou avec la tête lorsque les animaux sont âgés de
-moins de 12 mois (si la tête reste à la carcasse: sans les yeux, les
+
+3.1.1
+
+la carcasse: sans la tête ou avec la tête lorsque les animaux sont âgés
+de moins de 12 mois (si la tête reste à la carcasse: sans les yeux, les
 paupières, les conduits auditifs externes), dépouillée, éviscérée, avec ou
 sans les reins dégagés de leur capsule et de leur enveloppe graisseuse, les
-membres sectionnés au-dessus du canon (os metacarpale et os metatarsale), avec ou sans la queue; non fendue ou en demi-carcasses;
+membres sectionnés au-dessus du canon (os metacarpale et os
+metatarsale), avec ou sans la queue; non fendue ou en demi-carcasses;
 la tête: si elle est séparée de la carcasse, dépouillée ou non; avec les yeux
 si les animaux sont âgés de plus de 12 mois;
 le cas échéant la queue;
+
+3.1.2
+3.1.3
+
+25
+
+817.190.1
+3.1.4
+3.1.5
+3.1.6
+3.1.7
+3.1.8
+3.1.9
+3.1.10
+3.1.11
+
+Denrées alimentaires et objets usuels
+
 la trachée et l’œsophage, le poumon non soufflé, le cœur non ouvert et le
 diaphragme;
 le foie;
@@ -1722,35 +1733,20 @@ la rate;
 les reins: dégagés de leur capsule et de leur enveloppe graisseuse s’ils ont
 été retirés de la carcasse;
 les pré-estomacs et l’estomac avec le mésentère;
-
-3.1.2
-3.1.3
-3.1.4
-3.1.5
-3.1.6
-3.1.7
-3.1.8
-
-25
-
-817.190.1
-
-Denrées alimentaires et objets usuels
-
-3.1.9
-3.1.10
-3.1.11
-
 l’intestin avec le mésentère ainsi que l’anus;
 la mamelle des femelles adultes;
 les organes génitaux femelles.
 
 3.2
 
+Les parties de la carcasse ci-dessous peuvent être enlevées avant
+le contrôle des viandes:
+
+3.2.1
+3.2.2
+
 3.2.9
 
-Les parties de la carcasse ci-dessous peuvent être enlevées avant le
-contrôle des viandes:
 le sang;
 les yeux des animaux de moins de 12 mois, les paupières, les conduits
 auditifs externes;
@@ -1768,9 +1764,11 @@ les organes génitaux mâles.
 Animaux de l’espèce porcine
 
 4.1
-4.1.1
 
 La carcasse doit être présentée comme suit:
+
+4.1.1
+
 la carcasse: avec ou sans la tête, éviscérée, avec ou sans les reins dégagés
 de leur capsule et de leur enveloppe graisseuse, épilée ou sans la couenne,
 sans les onglons, avec la queue; en demi-carcasses, quartiers ou en six
@@ -1789,8 +1787,6 @@ les mamelles des truies;
 les organes génitaux femelles;
 la couenne, si l’on a procédé au dépouillage.
 
-3.2.1
-3.2.2
 3.2.3
 3.2.4
 3.2.5
@@ -1808,7 +1804,18 @@ la couenne, si l’on a procédé au dépouillage.
 4.1.9
 4.1.10
 4.1.11
+
+26
+
+Hygiène lors de l’abattage d’animaux. O du DFI
+
+817.190.1
+
 4.2
+
+Les parties de la carcasse ci-dessous peuvent être enlevées avant
+le contrôle des viandes:
+
 4.2.1
 4.2.2
 4.2.3
@@ -1816,10 +1823,8 @@ la couenne, si l’on a procédé au dépouillage.
 4.2.5
 4.2.6
 4.2.7
-26
+4.2.8
 
-Les parties de la carcasse ci-dessous peuvent être enlevées avant le
-contrôle des viandes:
 le sang;
 les yeux, les paupières, les conduits auditifs externes;
 les soies;
@@ -1827,13 +1832,6 @@ les onglons ou les pieds de truies et de verrats adultes;
 la moelle épinière;
 la vésicule biliaire;
 les organes génitaux mâles.
-
-Hygiène lors de l’abattage d’animaux
-
-817.190.1
-
-4.2.8
-
 les mamelles des truies, si elles ne sont pas destinées à être utilisées comme denrées alimentaires.
 
 5
@@ -1841,9 +1839,11 @@ les mamelles des truies, si elles ne sont pas destinées à être utilisées com
 Animaux de l’espèce équine
 
 5.1
-5.1.1
 
 La carcasse doit être présentée comme suit:
+
+5.1.1
+
 la carcasse: dépouillée, sans la tête, complètement éviscérée, les membres
 sectionnés au-dessus du canon (os metacarpale et os metatarsale), sans la
 queue; en demi-carcasses, quartiers ou en six morceaux;
@@ -1872,6 +1872,10 @@ les organes génitaux femelles.
 5.1.10
 5.1.11
 5.2
+
+Les parties de la carcasse ci-dessous peuvent être enlevées avant
+le contrôle des viandes:
+
 5.2.1
 5.2.2
 5.2.3
@@ -1880,8 +1884,6 @@ les organes génitaux femelles.
 5.2.6
 5.2.7
 
-Les parties de la carcasse ci-dessous peuvent être enlevées avant le
-contrôle des viandes:
 le sang;
 les yeux;
 la peau;
@@ -1890,14 +1892,22 @@ les pieds;
 la moelle épinière;
 les organes génitaux mâles.
 
+27
+
+817.190.1
+
+Denrées alimentaires et objets usuels
+
 6
 
 Volaille domestique, lapins domestiques et oiseaux coureurs
 
 6.1
-6.1.1
 
 La carcasse doit être présentée comme suit:
+
+6.1.1
+
 la carcasse: déplumée/dépouillée et ouverte de manière à pouvoir
 inspecter les viscères et les cavités corporelles. Si les viscères ont été
 enlevés de la carcasse, ils doivent rester attribuables à la carcasse dont ils
@@ -1905,42 +1915,46 @@ proviennent.
 
 6.2
 
-Les parties suivantes de la carcasse peuvent être enlevées avant le
-contrôle des viandes:
-le sang;
-la tête;
-la peau/les plumes;
-les pieds.
+Les parties suivantes de la carcasse peuvent être enlevées avant
+le contrôle des viandes:
 
 6.2.1
 6.2.2
 6.2.3
 6.2.4
 
-27
-
-817.190.1
-
-Denrées alimentaires et objets usuels
+le sang;
+la tête;
+la peau/les plumes;
+les pieds.
 
 7
 
 Gibier à l’exception du gibier d’élevage à onglons
 
 7.1
-7.1.1
 
 La carcasse doit être présentée comme suit:
+
+7.1.1
+
 la carcasse: déplumée/dépouillée et ouverte de manière à pouvoir
 inspecter les viscères et les cavités corporelles. Si les viscères ont été
-enlevés de la carcasse, ils doivent rester attribuables à la carcasse dont ils
-proviennent. Si le vétérinaire officiel l’exige, la tête et la colonne
+enlevés de la carcasse, ils doivent rester attribuables à la carcasse dont
+ils proviennent. Si le vétérinaire officiel l’exige, la tête et la colonne
 vertébrale doivent être fendues.
 
 7.2
 
-Les parties suivantes de la carcasse peuvent être enlevées avant le
-contrôle des viandes:
+Les parties suivantes de la carcasse peuvent être enlevées avant
+le contrôle des viandes:
+
+7.2.1
+7.2.2
+7.2.3
+7.2.4
+7.2.5
+
 le sang;
 la tête, sauf celle des sangliers;
 la peau/les plumes;
@@ -1949,30 +1963,25 @@ les viscères de la cavité thoracique et abdominale si un contrôle a été
 effectué conformément à l’art. 21 de l’ordonnance du 23 novembre 2005
 concernant l’abattage d’animaux et le contrôle des viandes.
 
-7.2.1
-7.2.2
-7.2.3
-7.2.4
-7.2.5
-
 28
 
 817.190.1
 
-Hygiène lors de l’abattage d’animaux
+Hygiène lors de l’abattage d’animaux. O du DFI
 
 Annexe 620
 (art. 6, al. 1)
 
 Instructions pour le contrôle des viandes
-1
-
-1.1
-
-Animaux de l’espèce bovine âgés de plus de six semaines
 Parties anatomiques
 
 à effectuer
+
+1
+
+Animaux de l’espèce bovine âgés de plus de six semaine
+
+1.1
 
 tête, museau
 gorge (muqueuse de la bouche et
@@ -1980,10 +1989,6 @@ de l’arrière-bouche)
 ganglions lymphatiques sousmaxillaires, rétropharyngiens et
 parotidiens (Lnn. retropharyngeales, mandibulares et parotidei)
 masséters externes (M. masseter)
-
-examen visuel
-examen visuel
-
 masséters internes
 (M. pterygoideus lat. et med.)
 langue
@@ -1996,6 +2001,8 @@ amygdales
 
 poumons
 
+examen visuel
+examen visuel
 examen visuel, incision
 
 examen visuel, deux larges
@@ -2098,8 +2105,8 @@ des deux ventricules
 examen visuel
 examen visuel, palpation, incision
 de la surface gastrique du foie
-(Facies visceralis) et de la base du
-lobe de Spigel (Processus
+(Facies visceralis) et de la base
+du lobe de Spigel (Processus
 caudatus), vider les canaux
 biliaires visibles; pour les animaux
 d’un poids mort égal ou inférieur
@@ -2117,14 +2124,14 @@ examen visuel
 examen visuel
 si la mamelle est destinée à être
 utilisée comme denrée alimentaire:
-examen visuel, chaque moitié de la
-mamelle est ouverte par une
+examen visuel, chaque moitié de
+la mamelle est ouverte par une
 longue et profonde incision
 jusqu’aux sinus lactifères
 
 817.190.1
 
-Hygiène lors de l’abattage d’animaux
+Hygiène lors de l’abattage d’animaux. O du DFI
 
 Parties anatomiques
 
@@ -2200,12 +2207,9 @@ pathologique.
 examen visuel, palpation si les
 poumons sont destinés à être
 utilisés comme denrées
-alimentaires:
-la trachée et les principales ramifications bronchiques doivent être
-ouvertes longitudinalement et les
-poumons incisés en leur tiers
-terminal perpendiculairement à
-leur grand axe
+alimentaires: la trachée et les
+principales ramifications bronchiques doivent être ouvertes longitudinalement et les poumons incisés
+en leur tiers terminal perpendiculairement à leur grand axe
 examen visuel, incision
 
 31
@@ -2316,7 +2320,7 @@ alimentaires: examen visuel
 
 817.190.1
 
-Hygiène lors de l’abattage d’animaux
+Hygiène lors de l’abattage d’animaux. O du DFI
 
 Parties anatomiques
 
@@ -2516,7 +2520,7 @@ examen visuel
 
 817.190.1
 
-Hygiène lors de l’abattage d’animaux
+Hygiène lors de l’abattage d’animaux. O du DFI
 
 Parties anatomiques
 
@@ -2713,7 +2717,7 @@ examen visuel
 
 817.190.1
 
-Hygiène lors de l’abattage d’animaux
+Hygiène lors de l’abattage d’animaux. O du DFI
 
 Parties anatomiques
 
@@ -2810,6 +2814,7 @@ Carcasse entière impropre à la consommation
 1.1.2
 
 21
+22
 
 38
 
@@ -2833,26 +2838,24 @@ m. peste porcine classique;
 autres maladies infectieuses (constat clinique ou
 anatomopathologique):
 a. rage;
-b. encéphalite équine (toutes les formes provoquées par des
-Togaviridae);
+b. atteintes encéphalomyélitiques équines visées au titre 3, chap. 4,
+section 9a, de l’ordonnance du 27 juin 1995 sur les épizooties22;
 c. morve;
 d. fièvre charbonneuse;
 e. charbon symptomatique;
-f. brucelloses (Brucella abortus, Brucella melitensis, Brucella
-suis) [seulement lors de la mise en évidence de l’agent
+f. brucelloses (Brucella abortus, Brucella melitensis, Brucella suis)
+[seulement lors de la mise en évidence de l’agent
 infectieux];
-g. tuberculose (Mycobacterium tuberculosis et Mycobacterium
-bovis);
-h. salmonellose, pour autant que l’agent infectieux ait été mis en
-évidence dans la musculature ou dans les organes destinés à être
-utilisés comme denrées alimentaires (à l’exception de
-l’intestin);
+g. tuberculose (Mycobacterium tuberculosis et Mycobacterium bovis);
+h. salmonellose, pour autant que l’agent infectieux ait été mis en évidence dans la musculature ou dans les organes destinés à être utilisés
+comme denrées alimentaires (à l’exception de l’intestin);
 i. encéphalopathie spongiforme transmissible;
 
-Mise à jour selon le ch. I de l’O du 12 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6847).
+Mise à jour selon le ch. I des O du DFI du 12 nov. 2012 (RO 2012 6847) et du 20 juin
+2014, en vigueur depuis le 1er août 2014 (RO 2014 2239).
+RS 916.401
 
-Hygiène lors de l’abattage d’animaux
+Hygiène lors de l’abattage d’animaux. O du DFI
 
 1.1.3
 
@@ -2877,17 +2880,14 @@ p. listériose;
 maladies parasitaires:
 a. sarcosporidiose généralisée;
 b. cysticercose généralisée (cysticerques vivants ou morts);
-c. trichinellose (également lors de détection par méthode directe
-ou par sérologie);
+c. trichinellose (également lors de détection par méthode directe ou par
+sérologie);
 autres maladies:
-a. symptômes cliniques ou anatomopathologiques de pyohémie,
-septicémie, toxémie, bactériémie ou virémie;
+a. symptômes cliniques ou anatomopathologiques de pyohémie, septicémie, toxémie, bactériémie ou virémie;
 b. tumeurs;
 c. abcès sur plusieurs parties anatomiques;
 d. blessures graves sur plusieurs parties anatomiques;
-e. amaigrissement prononcé (infiltrations aqueuses des tissus
-conjonctifs et adipeux ainsi que de la moelle osseuse et de la
-musculature);
+e. amaigrissement prononcé (infiltrations aqueuses des tissus conjonctifs et adipeux ainsi que de la moelle osseuse et de la musculature);
 lésions aiguës avec perturbation de l’état général, notamment à cause
 de pathologies inflammatoires, telles que pneumonie, péricardite,
 pleurésie, gastrite, entérite, péritonite, métrite, mammite, omphalite,
@@ -2897,32 +2897,33 @@ non-conformités liées à la mise à mort ou à l’abattage:
 a. animaux péris;
 b. animaux abattus à l’agonie;
 c. animaux mort-nés ou à naître;
-d. animaux qui n’ont pas été soumis au contrôle des animaux
-avant l’abattage;
+d. animaux qui n’ont pas été soumis au contrôle des animaux avant
+l’abattage;
 e. animaux dont certaines parties de la carcasse n’ont pas été
 soumises au contrôle des viandes;
 f. animaux abattus avant l’âge de sept jours;
-g. carcasses contenant du matériel à risque spécifié d’encéphalopathies spongiformes transmissibles (lorsque ce matériel n’a
-pas été enlevé malgré les injonctions du vétérinaire officiel
-vétérinaire; la colonne vertébrale fait exception);
+g. carcasses contenant du matériel à risque spécifié d’encéphalopathies
+spongiformes transmissibles (lorsque ce matériel n’a
+pas été enlevé malgré les injonctions du vétérinaire officiel vétérinaire; la colonne vertébrale fait exception);
 h. animaux qui n’ont pas été saignés ou insuffisamment saignés;
 i. carcasses fortement souillées notamment par des matières
-fécales, ayant subi un échaudage excessif ou contenant des
-corps étrangers;
+fécales, ayant subi un échaudage excessif ou contenant des corps
+étrangers;
 viandes présentant de nettes anomalies de couleur, d’odeur, notamment
 une odeur sexuelle prononcée, de consistance, de saveur ou
 d’apparence (altérations pathophysiologiques);
 substances étrangères et traitements:
+a. dépassement d’une valeur limite;
 39
 
 817.190.1
 
 Denrées alimentaires et objets usuels
 
-a.
-b.
-c.
-d.
+b. intoxication aiguë;
+c. mise en évidence d’une substance interdite;
+d. carcasses ou parties de celles-ci ayant subi un traitement
+physique ou de substances décontaminantes interdit.
 1.2
 
 1.2.1
@@ -2935,12 +2936,6 @@ d.
 1.2.7
 
 1.2.8
-
-dépassement d’une valeur limite;
-intoxication aiguë;
-mise en évidence d’une substance interdite;
-carcasses ou parties de celles-ci ayant subi un traitement
-physique ou de substances décontaminantes interdit.
 
 Parties de la carcasse impropres à la consommation
 Lorsqu’il n’y a pas de contestation selon le ch. 1.1 et lors des constats
@@ -2970,8 +2965,8 @@ f. adhérences du tissu conjonctif;
 g. altérations prononcées de la couenne;
 h. souillures localisées ou corps étrangers;
 i. sang contaminé par le contenu de l’estomac ou d’autres
-substances, sang qui peut présenter un risque pour la santé en
-raison de l’état de santé de l’animal de boucherie;
+substances, sang qui peut présenter un risque pour la santé en raison
+de l’état de santé de l’animal de boucherie;
 j. altérations répugnantes;
 k. dépassement d’une valeur limite dans un organe déterminé.
 morceau de viande où la puce électronique a été implantée,
@@ -2991,7 +2986,7 @@ Elles doivent être entreposées pendant un jour à la température de
 
 40
 
-Hygiène lors de l’abattage d’animaux
+Hygiène lors de l’abattage d’animaux. O du DFI
 
 817.190.1
 
@@ -3038,8 +3033,8 @@ viandes présentant de nettes anomalies de couleur, d’odeur,
 de consistance, de saveur ou d’apparence;
 non-conformités liées à la mise à mort ou à l’abattage:
 a. animaux péris;
-b. animaux qui n’ont pas été soumis au contrôle des animaux
-avant l’abattage;
+b. animaux qui n’ont pas été soumis au contrôle des animaux avant
+l’abattage;
 c. animaux dont certaines parties de la carcasse n’ont pas été
 soumises au contrôle des viandes;
 d. animaux qui n’ont pas été saignés ou insuffisamment saignés;
@@ -3119,7 +3114,7 @@ seules ces parties sont à éliminer comme sous-produits animaux.
 
 817.190.1
 
-Hygiène lors de l’abattage d’animaux
+Hygiène lors de l’abattage d’animaux. O du DFI
 
 Annexe 8
 (art. 8, al. 1, let. b)
@@ -3147,7 +3142,7 @@ Estampille de salubrité
 
 Denrées alimentaires et objets usuels
 
-Annexe 922
+Annexe 923
 (art. 8)
 
 Estampille de salubrité
@@ -3171,7 +3166,7 @@ b. Hauteur: au moins 4,5 cm
 Informations figurant sur l’estampille:
 Une combinaison de lettres et de chiffres indiquant le pays, le numéro de
 contrôle de l’abattoir et, le cas échéant, un numéro se référant au vétérinaire
-officiel
+officiel.
 
 4.
 
@@ -3182,14 +3177,14 @@ b. Hauteur des chiffres: au moins 1 cm
 Pour la viande issue des porcs qui n’ont pas été soumis à un examen à l’égard des
 trichinelles et qui proviennent d’établissements au sens de l’art. 31, al. 4, de
 l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et le contrôle
-des viandes23, l’estampille de salubrité est ovale, a une largeur de 4,5 cm et une
+des viandes24, l’estampille de salubrité est ovale, a une largeur de 4,5 cm et une
 hauteur de 2,7 cm et contient le numéro d’agrément de l’établissement. L’utilisation
 des estampilles du contrôle des viandes au sens de l’annexe 5 de l’ordonnance du
-3 mars 1995 sur le contrôle des viandes24 reste admise.
+3 mars 1995 sur le contrôle des viandes25 reste admise.
 
-22
 23
 24
+25
 
 44
 
@@ -3200,7 +3195,7 @@ RS 817.190
 
 817.190.1
 
-Hygiène lors de l’abattage d’animaux
+Hygiène lors de l’abattage d’animaux. O du DFI
 
 Annexe 10
 (art. 11, let. a)
@@ -3282,21 +3277,19 @@ Mesures immédiates:
 
 Décision:
 
-Mise sous
-séquestre
-Autre
-Date:
-Libération sans
-charges
-Traitement
-
 Carcasse
 
 Parties
 
+Mise sous
+séquestre
+
 
 
  _________________
+
+Autre
+Date:
 
 
 
@@ -3308,6 +3301,10 @@ Visa:
 
  _________________
  _________________
+
+Libération sans
+charges
+Traitement
 
 Elimination comme
 sous-produits
@@ -3346,9 +3343,9 @@ Voies de droit: voir au verso
 
 817.190.1
 
-Hygiène lors de l’abattage d’animaux
+Hygiène lors de l’abattage d’animaux. O du DFI
 
-Annexe 1225
+Annexe 1226
 (art. 11, let. c)
 Canton:
 
@@ -3454,7 +3451,7 @@ _________________________
 _________________________
 _________________________
 
-25
+26
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du DFI du 29 oct. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 5173).
@@ -3465,7 +3462,7 @@ Nouvelle teneur selon le ch. II al. 2 de l’O du DFI du 29 oct. 2008, en vigueu
 
 Denrées alimentaires et objets usuels
 
-Annexe 1326
+Annexe 1327
 (art. 11, let. d)
 Recto
 
@@ -3511,7 +3508,7 @@ Signature
 
 Sceau officiel
 
-26
+27
 
 48
 
@@ -3520,9 +3517,9 @@ Mise à jour selon le ch. II al. 1 de l’O du DFI du 29 oct. 2008, en vigueur d
 
 817.190.1
 
-Hygiène lors de l’abattage d’animaux
+Hygiène lors de l’abattage d’animaux. O du DFI
 
-Annexe 1427
+Annexe 1428
 (art. 11, let. e)
 Recto
 
@@ -3555,7 +3552,7 @@ Signature
 
 Sceau
 
-27
+28
 
 Mise à jour selon le ch. II al. 1 de l’O du DFI du 29 oct. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 5173).
