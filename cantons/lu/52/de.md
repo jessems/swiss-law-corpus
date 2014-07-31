@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/53013/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/53014/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 52
 Verordnung
 zum Personalgesetz (Personalverordnung)
-vom 24. September 2002* (Stand 1. Juli 2014)
+vom 24. September 2002* (Stand 1. August 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4,
@@ -61,7 +61,6 @@ Personalcontrolling
 
 Die Umsetzung der Personalpolitik wird durch das Personalcontrolling unterstützt. Der
 Regierungsrat, die Departemente, die Dienststellen und die Gerichte legen jährlich personalpolitische Ziele fest und überprüfen deren Wirksamkeit.
-
 2
 
 Der Regierungsrat legt insbesondere die personalpolitisch relevanten Kennzahlen fest,
@@ -286,7 +285,6 @@ Allgemeine tägliche Arbeitszeit
 Die tägliche Arbeit ist von Montag bis Freitag zwischen 6.00 Uhr und 20.00 Uhr zu
 leisten. Aus betrieblichen Gründen können Blockzeiten definiert werden. Vorbehalten
 bleibt eine besondere Regelung der Arbeitszeit gemäss § 12.
-
 1
 
 2
@@ -321,12 +319,12 @@ Ausgleich des Arbeitszeitsaldos
 Ein positiver Arbeitszeitsaldo ist durch Verkürzung der täglichen Soll-Arbeitszeit zu
 kompensieren. Ein ganz- oder halbtägiger Ausgleich ist an insgesamt 20 Arbeitstagen
 pro Jahr möglich. § 36 Absatz 3 findet sinngemäss Anwendung.
-
 2
 
 Die Vergütung eines positiven Arbeitszeitsaldos muss von der zuständigen Behörde
 bewilligt werden; vorbehalten bleiben die Absätze 3–5. Ein negativer Arbeitszeitsaldo
 führt spätestens im Zeitpunkt der Beendigung des Arbeitsverhältnisses zu einer Besoldungsrückforderung. 13
+
 3
 
 Angestellte der Funktionsgruppen Ia und Ib gemäss § 2 der Besoldungsordnung für das
@@ -466,9 +464,11 @@ Nr. 52
 9
 
 2
+
 Dauert die Arbeitsunfähigkeit bei Krankheit länger als sieben und bei Unfall länger als
 drei aufeinander folgende Kalendertage, hat die oder der Angestellte der zuständigen
 Behörde ein Arztzeugnis einzureichen. Dauert die Arbeitsunfähigkeit an, muss regelmässig ein Arztzeugnis eingereicht werden.
+
 3
 
 Bestehen begründete Zweifel, dass die oder der Angestellte arbeitsunfähig ist, kann die
@@ -522,7 +522,7 @@ In der Probezeit wird die Besoldung während eines Monats fortbezahlt.
 
 Für die Berechnung der Besoldung ist die tägliche Soll-Arbeitszeit und bei wiederholt
 wechselndem Beschäftigungsgrad die durchschnittliche Besoldung während der letzten
-zwölf Monaten massgebend.
+zwölf Monate massgebend.
 
 10
 
@@ -632,6 +632,7 @@ Besoldungsanspruch
 1
 
 Die Angestellten haben während der Zeit der Dienstleistungen Anspruch auf besoldeten Urlaub.
+
 2
 
 Der Besoldungsanspruch entfällt für die Zeit der zusätzlichen Dienstleistungen,
@@ -796,7 +797,6 @@ Bei besoldetem Urlaub bleibt der Besoldungsanspruch der Angestellten während de
 Urlaubs bestehen. Er wird für Angestellte mit unregelmässiger Teilzeitarbeit aufgrund
 der durchschnittlichen Besoldung während der letzten zwölf Monate berechnet.
 3
-
 Bei unbesoldetem oder teilweise besoldetem Urlaub entfällt der Besoldungsanspruch
 während des Urlaubs ganz oder teilweise.
 
@@ -881,9 +881,11 @@ Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007
 Nr. 52
 
 3
+
 Ein teilweise besoldeter Urlaub wird erteilt, wenn der Grund für die Freistellung der
 oder des Angestellten sowohl im öffentlichen Interesse als auch im Interesse der oder
 des Angestellten liegt.
+
 4
 Ein unbesoldeter Urlaub wird erteilt, wenn der Grund für die Freistellung überwiegend
 im Interesse der oder des Angestellten liegt.
@@ -909,8 +911,10 @@ Die Besoldung richtet sich nach dem Beschäftigungsgrad bei Antritt des Urlaubs.
 
 Der Anspruch auf Mutterschaftsurlaub und dessen Besoldung endet bei Wiederaufnahme der Arbeit oder mit der rechtsgültigen Beendigung des Arbeitsverhältnisses.
 3
+
 Die Angestellte kann den Arbeitsplatz wegen Beschwerden im Zusammenhang mit der
 Schwangerschaft nach einer Meldung an die vorgesetzte Person verlassen.
+
 4
 
 Krankheits- und Unfalltage während des Mutterschaftsurlaubs werden an den Mutterschaftsurlaub angerechnet. Besteht bei Beendigung des Mutterschaftsurlaubs eine
@@ -1063,10 +1067,8 @@ Zuständige Behörde für die Entbindung von der Geheimhaltungspflicht ist das V
 unterstellten Organs delegieren. Vorbehalten bleiben die Bestimmungen des Kantonsratsgesetzes vom 28. Juni 1976 27.
 
 2
-
 Sind in der gleichen Angelegenheit mehrere Angestellte verschiedener Organe von der
 Geheimhaltungspflicht zu entbinden, so ist das oberste betroffene oder bei Gleichrangigkeit das in der Hauptsache betroffene Aufsichtsorgan des Gemeinwesens für alle Entscheide zuständig. Ist die Zuständigkeit streitig, entscheidet die oberste Verwaltungsbehörde des Gemeinwesens.
-
 3
 
 Die Entbindung von der Geheimhaltungspflicht darf nur verweigert werden, wenn
@@ -1158,7 +1160,6 @@ b. den Erlass von Wegleitungen zum Vollzug des Personalrechts, insbesondere von
 Mustern für die Anstellungen gemäss den §§ 4 und 5 ff.,
 c. die Unterstützung der mit der Personalführung betrauten Stellen durch Information
 und Beratung sowie durch Mithilfe beim Erlass und beim Vollzug der personalrechtlichen Entscheide,
-
 1
 
 Nr. 52
@@ -1252,6 +1253,7 @@ Dezentrale Aufgabenerfüllung
 
 Einzelne Aufgaben der Dienststelle Personal können durch Regierungsratsbeschluss
 Dienststellen zum Vollzug übertragen werden.
+
 3
 
 Die Dienststelle Personal ist weisungsberechtigt.
@@ -1883,25 +1885,24 @@ Die wöchentliche Unterrichtsverpflichtung beträgt für
 –
 Lehrpersonen für den Kindergarten
 –
-Lehrpersonen für die Primarstufe (inkl.
-Lehrpersonen für die Kleinklassen und
-Sonderschulen)
+Lehrpersonen für die Primarschule
+(inkl. Lehrpersonen für die Sonderschulen)
 –
-Lehrpersonen für die Sekundarstufe I (inkl.
-Lehrpersonen für die Werk- und Sonderschulen)
+Lehrpersonen für die Sekundarschule
+(inkl. Lehrpersonen für die Sonderschulen)
 –
 Lehrpersonen für die Fächer Technisches
 Gestalten, Hauswirtschaft und Sport
 –
-... 59
+... 61
 –
 Lehrpersonen in Gruppen- und Einzelunterricht
 –
-Lehrpersonen für Integrative Förderung auf
-Primar- und Kindergartenstufe
+Lehrpersonen für Integrative Förderung
+im Kindergarten und in der Primarschule
 –
-Lehrpersonen für Integrative Förderung auf
-Sekundarstufe I
+Lehrpersonen für Integrative Förderung
+in der Sekundarschule
 –
 Lehrpersonen für die Musikschule
 –
@@ -1910,21 +1911,17 @@ Lehrpersonen für Musik und Bewegung
 Für Fachpersonen der schulischen Dienste beträgt
 der Zeitanteil für den Aufgabenbereich Kind und
 Bezugspersonen 75 Prozent der
-Normalarbeitszeit. 65
-Entlastung für Klassenlehrpersonen der 5. und der 6.
-Primarklassen und der Sekundarklassen des Niveaus C
+Normalarbeitszeit. 67
 
 29 Lektionen zu 45 Minuten
-29 Lektionen zu 45 Minuten
-28 Lektionen zu 45 Minuten
 29 Lektionen zu 45 Minuten 58
+28 Lektionen zu 45 Minuten 59
 29 Lektionen zu 45 Minuten 60
-29 Lektionen zu 45 Minuten 61
-28 Lektionen zu 45 Minuten 62
-28 Lektionen zu 60 Minuten 63
-29 Lektionen zu 45 Minuten 64
-
-2 Lektionen pro Woche 66
+29 Lektionen zu 45 Minuten 62
+29 Lektionen zu 45 Minuten 63
+28 Lektionen zu 45 Minuten 64
+28 Lektionen zu 60 Minuten 65
+29 Lektionen zu 45 Minuten 66
 
 57
 Fassung gemäss Änderung vom 17. Juni 2005 (G 2005 148). Die Änderung tritt für die Lehrpersonen
@@ -1932,35 +1929,40 @@ der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf de
 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in
 Kraft.
 58
-Fassung gemäss Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 57).
+Fassung gemäss Änderung vom 15. April 2014, in Kraft seit dem 1. August 2014 (G 2014 201).
 59
-Aufgehoben durch Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 57).
+Fassung gemäss Änderung vom 15. April 2014, in Kraft seit dem 1. August 2014 (G 2014 201).
 60
-Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).
+Fassung gemäss Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 57).
 61
-Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).
+Aufgehoben durch Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 57).
 62
-Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).
+Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).
 63
-Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).
+Fassung gemäss Änderung vom 15. April 2014, in Kraft seit dem 1. August 2014 (G 2014 201).
 64
-Eingefügt durch Änderung vom 3. April 2012, in Kraft seit dem 1. August 2012 (G 2012 89).
+Fassung gemäss Änderung vom 15. April 2014, in Kraft seit dem 1. August 2014 (G 2014 201).
 65
-Gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77), wurde der bisherige 8. Strich zum 10. Strich.
+Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).
 66
-Fassung gemäss Änderung vom 3. April 2012, in Kraft seit dem 1. August 2012 (G 2012 89).
+Eingefügt durch Änderung vom 3. April 2012, in Kraft seit dem 1. August 2012 (G 2012 89).
+67
+Gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77), wurde der bisherige 8. Strich zum 10. Strich.
 
 34
+Entlastung für Klassenlehrpersonen des Kindergartens,
+der 5. und 6. Primarklasse sowie der Sekundarschule
 Entlastung für die übrigen Klassenlehrpersonen
 
 Nr. 52
-1 Lektion pro Woche 67
+2 Lektionen pro Woche 68
+1 Lektion pro Woche 69
 
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer
 Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung
 fest.
 
-B. Kantonale Schulen der Sekundarstufe I 68
+B. Kantonale Schulen der Sekundarstufe I 70
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 –
 Lehrpersonen für die Fächer
@@ -1990,40 +1992,42 @@ Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhal
 Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung
 fest.
 
-C. Brückenangebote 69
+C. Brückenangebote 71
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 –
 Lehrpersonen für den Unterricht in
 Brückenangeboten
+
+68
+
+28 Lektionen zu 45 Minuten
+
+Fassung gemäss Änderung vom 15. April 2014, in Kraft seit dem 1. August 2014 (G 2014 201).
+Fassung gemäss Änderung vom 15. April 2014, in Kraft seit dem 1. August 2014 (G 2014 201).
+Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
+71
+Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
+69
+70
+
+Nr. 52
 Entlastung für
 –
 Klassenlehrpersonen an Brückenangeboten
 – kombinierte Angebote
 – schulische Angebote
 
-67
-68
-69
-
-28 Lektionen zu 45 Minuten
+35
 
 1/4 Lektion pro Woche und Klasse
 
 1 Lektion pro Woche und Klasse
 
-Fassung gemäss Änderung vom 3. April 2012, in Kraft seit dem 1. August 2012 (G 2012 89).
-Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
-Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
-
-Nr. 52
-
-35
-
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer
 Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung
 fest.
 
-D. Kantonale Schulen der Sekundarstufe II 70
+D. Kantonale Schulen der Sekundarstufe II 72
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 –
 Lehrpersonen in den Fächern
@@ -2064,6 +2068,9 @@ Klassenlehrpersonen an Obergymnasien
 Klassenlehrpersonen an Kurzzeitgymnasien
 (2. bis 4. Klasse)
 
+72
+73
+
 33 Lektionen zu 45 Minuten
 31 Lektionen zu 45 Minuten
 
@@ -2080,14 +2087,7 @@ Klassenlehrpersonen an Kurzzeitgymnasien
 1 Lektion pro Woche und Klasse
 
 1⁄2 Lektion pro Woche und Klasse
-1⁄2 Lektion pro Woche und Klasse 71
-
-Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer
-Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung
-fest.
-
-70
-71
+1⁄2 Lektion pro Woche und Klasse 73
 
 Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
 Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. August 2013 (G 2012 377).
@@ -2095,6 +2095,10 @@ Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. August 2013
 36
 
 Nr. 52
+
+Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer
+Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung
+fest.
 
 E. Kantonale Schulen der Tertiärstufe
 Tertiärschulen im Nichthochschulbereich
@@ -2123,7 +2127,7 @@ Nr. 52
 Anhang 2
 
 Entlastungen an kantonalen Schulen (§ 80)
-A. Kantonsschulen 72
+A. Kantonsschulen 74
 Schulleitungen an Kantonsschulen:
 Die Basisentlastung beträgt
 – am Untergymnasium mit bis zu 10 Klassen
@@ -2189,7 +2193,7 @@ bis höchstens
 1 Lektion
 
 Die Entlastung wird im Einzelfall von der Schulleitung festgelegt.
-72
+74
 
 Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173), wurde der
 Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen.
@@ -2198,7 +2202,7 @@ Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen.
 
 Nr. 52
 
-B. Berufsschulen
+B. 75 Berufsschulen
 Entlastungspool an Berufsschulen:
 Die Basisentlastung beträgt pro Vollzeitpensum
 – an der Berufsschule mit bis zu 10 Vollzeitpensen
@@ -2208,19 +2212,19 @@ Die Basisentlastung beträgt pro Vollzeitpensum
 – an der Berufsschule mit 41 bis 50 Vollzeitpensen
 – an der Berufsschule mit über 50 Vollzeitpensen
 
-2
 1,8
 1,6
 1,5
 1,4
 1,3
+1,2
 
 Die Zusatzentlastung beträgt pro Lehrperson
 – an der Berufsschule mit bis zu 30 Lehrpersonen
 – an der Berufsschule mit über 30 Lehrpersonen
 
-0,3 Lektionen
 0,25 Lektionen
+0,2 Lektionen
 
 Lektionen
 Lektionen
@@ -2244,8 +2248,8 @@ Lektionen
 
 Integrative Förderung, integrative Sonderschulung, Tagesstrukturen, schulische Dienste
 und Sonderschulen sind speziell zu berücksichtigen. Die Dienststelle Volksschulbildung
-erlässt Richtlinien. 73
-Sonderfunktionen (Schulpool) 74
+erlässt Richtlinien. 76
+Sonderfunktionen (Schulpool) 77
 –
 
 pro Klasse
@@ -2256,8 +2260,11 @@ Lektion
 
 Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen. Die Schulleitung ist für die Verwendung des Schulpools verantwortlich.
 
-73
-74
+75
 
+Fassung von Abschnitt B gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. August 2014
+(G 2012 377).
 Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).
+77
 Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
+76
