@@ -3,275 +3,388 @@ jurisdiction: "BL"
 number: "146.41"
 title: "Dienstordnung des Amtes für Volksschulen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/12364/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/207579/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3096"
 format: "pdf"
 ---
 
-Erlasstitel
-
-Dienstordnung
-des Amtes für Volksschulen
+146.41
 
 1
 
-SGS-Nr.
-
-146.41
-
-GS-Nr.
-
-37.0862
-
 Dienstordnung
 des Amtes für Volksschulen
+Vom 8. Juli 2014 (Stand 1. August 2014)
 
-Erlass-Datum
-
-13. März 2012
-
-In Kraft seit
-
-1. Januar 2012 (rückwirkend)
-
-Inkrafttreten der
-letzten Änderung
-
---
-
-146.41
-
-Vom 13. März 2012
-
-GS 37.0862
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 8 des Verwaltungsorganisationsgesetzes vom 6.Juni 1983 1 und § 6 des Dekrets vom
-6.Juni 1983 2 zum Verwaltungsorganisationsgesetz beschliesst:
-§1
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 8 des Verwaltungsorganisationsgesetzes vom 6 Juni 19831) und
+§ 6 des Dekrets vom 6. Juni 19832) zum Verwaltungsorganisationsgesetz,
+beschliesst:
+§ 1
+Unterstellung
+1
+Das Amt für Volksschulen (AVS) ist eine Dienststelle der Bildungs-, Kulturund Sportdirektion (BKSD) und untersteht deren Vorsteherin oder Vorsteher.
+§ 2
 Aufgaben
 1
-Das Amt für Volksschulen (AVS) ist Ansprechstelle für die Schulräte und die
-Schulleitungen.
+Das AVS ist die kantonale Behörde für Volksschulen und die Ansprechstelle
+für die Schulräte und Schulleitungen.
 2
 Seine Aufgaben ergeben sich aus der Bildungsgesetzgebung, insbesondere
-aus § 70 der Verordnung vom 13. Mai 2003 3 für den Kindergarten und die Primarschule, § 51 der Verordnung vom 13. Mai 2003 4 für die Sekundarschule
-sowie § 34 der Verordnung vom 13. Mai 2003 5 für die Musikschule.
-§2
-Organisation
-Das Amt gliedert sich in:
-a. die Dienststellenleitung,
-b. die Stabsstelle Dienste,
-c. die Abteilungen,
-– Aufsicht
-– Unterstützung
-– Evaluation
-– Sonderpädagogik
-d. die Fachstelle Musikschulen.
-§3
-Dienststellenleitung
-1
-Die Dienststellenleitung führt das AVS gemäss den Führungsrichtlinien der
-Direktion und der persönlichen Stellenbeschreibung.
-1
-2
+aus § 70 der Verordnung für den Kindergarten und die Primarschule vom
+13. Mai 20033), § 51 der Verordnung für die Sekundarschule vom 13. Mai
+20034), § 23a der Verordnung für die Sonderschulung vom 13. Mai 20035) sowie § 34 der Verordnung für die Musikschule vom 13. Mai 20036).
 3
+Ihm obliegt insbesondere die Verantwortung für schulbetriebliche, pädagogische, sonderpädagogische Belange sowie für die Steuerung der Evaluationund Entwicklung der Volksschule im Hinblick auf eine optimale Begleitung, Koordination und Weiterentwicklung der Volksschule auf kantonaler Ebene.
 4
-5
+Im Übrigen ist es zuständig für alle Belange der Volksschule, die durch Ge setz und Verordnung nicht anderen Organen übertragen sind.
+§ 3
+Gliederung
+1
+Das AVS gliedert sich in:
+a.
+die Dienststellenleitung;
+b.
+den Stab Zentrale Dienste;
+1)
+2)
+3)
+4)
+5)
+6)
 
-GS 28.436, SGS 140
-GS 28.448, SGS 140.1
-GS 34.947, SGS 641.11
-GS 34.968, SGS 642.11
-GS 34.1037, SGS 640.41
+SGS 140
+SGS 140.1
+SGS 641.11
+SGS 642.11
+SGS 640.71
+SGS 640.41
 
-89 - 1.9.2012
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.073
 
 2
 
 146.41
 
+c.
+
+die Abteilungen:
+1.
+Schulbetrieb;
+2.
+Pädagogik;
+3.
+Sonderpädagogik;
+4.
+Evaluation und Entwicklung.
 2
-
-Zu den Aufgaben der Dienststellenleitung gehören insbesondere:
-a. die Führung des AVS gegen innen;
-b. die Vertretung des AVS gegen aussen;
-c. der Erlass der Pflichtenhefte für alle ihr direkt unterstellten Mitarbeiterinnen
-und Mitarbeiter;
-d. die Koordination des Gesamtbudget- und Rechnungslegungsprozesses, die
-Antragstellung sowie die Durchsetzung der Finanzvorgaben der Direktion;
-e. die Gesamtverantwortung für Personelles sowie die Entscheidbefugnis über
-bezahlte Urlaube;
-f. die Sicherstellung und Durchführung des Leistungsauftrages des AVS;
-g. die Bearbeitung von Strukturfragen und Problemstellungen der Organisation
-des AVS;
-h. die Ausrichtung, W eiterentwicklung und Koordination interkantonaler Aufgaben.
-3
-
-Die Dienststellenleitung verfügt über die zur W ahrnehmung dieser Aufgaben
-erforderliche Weisungsbefugnis.
-4
-Die Dienststellenleitung entscheidet über den Beizug weiterer Personen in
-beratender Funktion in das Gremium der Geschäftsleitung.
-5
+Dem AVS zugeordnet ist der Präsidialausschuss der Schulleitungskonferenzen Primarstufe, Sekundarstufe I, Musikschulen und Sonderschulen.
+§ 4
+Führung des AVS
+1
+Die Dienststellenleiterin oder der Dienststellenleiter führt das AVS und ist für
+die operative Umsetzung der Planungsziele sowie die Koordinations- und Qualitätssicherungsaufgaben der Volksschule verantwortlich.
+2
+Zur Koordination der Aufgaben, zur Meinungsbildung sowie zur Entscheidung
+der von der Dienststellenleitung zugewiesenen Geschäfte finden unter der Leitung der Dienststellenleiterin oder des Dienststellenleiters regelmässige Sitzungen mit den Leitungen der Abteilungen und des Stabs Zentrale Dienste statt.
+§ 5
+Dienststellenleitung
+1
+Die Dienststellenleiterin oder der Dienststellenleiter hat insbesondere folgende Aufgaben:
+a.
+die Führung des AVS, der Abteilungsleitenden sowie der Leitung Stab
+Zentrale Dienste;
+b.
+die Beratung und Unterstützung der Direktionsvorsteherin oder des Direktionsvorstehers in strategischen Fragestellungen der Volksschulen;
+c.
+die Sicherstellung und Koordination der abteilungsübergreifenden Zusammenarbeit;
+d.
+die Koordination des internen Gesamtbudget- und Rechnungslegungsprozesses, die Antragstellung sowie die Durchsetzung der Finanzvorgaben der Direktion;
+e.
+die Gesamtverantwortung für Personelles;
+f.
+die Sicherstellung des Geschäftsverkehrs des AVS;
+g.
+die Entwicklung von Qualitätsstandards des AVS;
+h.
+die interne und externe Kommunikation;
+i.
+die Führung des Präsidialausschusses der Schulleitungskonferenzen und
+den Erlass einer Geschäftsordnung für diesen;
+j.
+operative Einzelfallentscheide, die nicht andernorts geregelt sind.
+2
 Bei Abwesenheit der Dienststellenleitung übernimmt die Stellvertreterin bzw.
 der Stellvertreter deren Aufgaben mit allen dazu gehörenden Rechten und
 Pflichten.
-§4
-Stabsstelle Dienste
-Die Stabsstelle Dienste ist zuständig für abteilungsübergreifende Koordinationsaufgaben, die Unterstützung der Vorbereitung und Umsetzung des Budgets
-sowie in Personalfragen, der Dienststellenleitung, das Berichtswesen (Reporting), das Controlling, die Statistiken, die Veröffentlichung von Informationsbroschüren, die Administration, die EDV und die Infrastruktur des AVS. Sie
-erbringt zudem Dienstleistungen für das AVS.
-2
-In Zusammenarbeit mit der Abteilung Sonderpädagogik ist sie zuständig für die
-finanziellen Aspekte der Sonderpädagogik, insbesondere für die Verträge mit
-Privatschulen im Rahmen der Speziellen Förderung, die Leistungsvereinbarungen und die Finanzcontrollings im Rahmen der Sonderschulung.
-3
-Sie koordiniert den Budgetprozess bei den Sekundarschulen.
 
-1
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.073
 
 3
-3
-
-Sie beaufsichtigt die Privatschulen.
-Sie stellt Anträge zu Lehrmitteln und Lehrplänen zu Handen des Bildungsrates.
-5
-Sie ist verantwortlich für die Durchführung der Übertrittsprüfungen.
-6
-Sie ist verantwortlich für die Förderung, Unterstützung und Kostenplanung der
-Austauschprojekte.
-4
-
-§6
-Abteilung Unterstützung
-Die Abteilung Unterstützung begleitet und unterstützt die Mitglieder der Schulräte und der Schulleitungen in ihrer Tätigkeit.
-2
-Sie wirkt bei der Ausbildung und W eiterbildung der Schulleitungen mit.
-3
-Sie ist verantwortlich für die Durchführung der Orientierungsarbeiten.
-4
-Sie bietet für befristete Schulausschlüsse von Schülerinnen und Schülern das
-Beschäftigungs- und Betreuungsprogramm 'TimeOut' an.
-5
-Bei ihr ist die Leitung von 'BerufsW egBereitung - BW B' für die Sekundarschulen
-angesiedelt.
-6
-Sie unterstützt und berät die Schulen im Bereich der geschlechtergerechten
-Pädagogik und der Gleichstellung der Geschlechter.
-7
-Sie begleitet die Berufseinsteigerinnen und Berufseinsteiger während deren
-erstem Berufsjahr.
-8
-Sie setzt auf Antrag von Schulleitungen oder von Lehrpersonen 'Fachpersonen
-für den Unterricht' oder Mentorinnen und Mentoren ein und ist für deren W eiterbildung zuständig.
-
-1
-
-§7
-Abteilung Evaluation
-Die Abteilung Evaluation ist verantwortlich für die Führung der Evaluationsteams.
-2
-Sie zieht zur Durchführung der Evaluationen erfahrene Lehrpersonen, Schulleitungsmitglieder und weitere Fachpersonen bei.
-3
-Sie ist verantwortlich für die evaluationsbezogene Aus- und Fortbildung der
-externen Mitglieder von Evaluationsteams, die sich aus dem Kreis der basellandschaftlichen Lehrpersonen und Schulleitungen rekrutieren.
-
-1
-
-§8
-Abteilung Sonderpädagogik
-Die Abteilung Sonderpädagogik ist zuständig für die Bereiche Spezielle Förderung und Sonderschulung.
-2
-Sie stellt Entscheide im Bereich der Speziellen Förderung und der Sonderschulung aus.
-3
-Sie ist verantwortlich für die Steuerung, die Bedarfsplanung, die Aufsicht und
-die Qualitätsentwicklung der Speziellen Förderung und der Sonderschulung.
-1
-
-§5
-Abteilung Aufsicht
-Die Abteilung Aufsicht ist zuständig für die Beurteilung der Schulleitungen im
-Unterricht zu Handen der Anstellungsbehörde.
-2
-Sie genehmigt die Klassenbildung der Sekundarschule und die Ausnahmen der
-Klassenbildung des Kindergartens und der Primarschule sowie die Ausnahmen
-der Kursbildung in der gesamten Volksschule.
-
-1
 
 146.41
 
-89 - 1.9.2012
+§ 6
+Abteilungen
+1
+Die Abteilungen nehmen Aufgaben und Verantwortungen in ihrem Zuständigkeitsbereich wahr und leiten in diesem Projekte und Arbeitsgruppen, sofern die
+Leitung nicht anderen übertragen wurde. Sie vertreten ihre Zuständigkeit in
+den interdisziplinären und interorganisationalen Projekten und Arbeitsgruppen.
+§ 7
+Stab Zentrale Dienste
+1
+Der Stab Zentrale Dienste ist zuständig für die Bereiche Personal, Finanzen
+und Controlling, Reporting/Statistik, Kommunikation, EDV, Qualitätsmanagement und Administration des AVS soweit diese nicht den Abteilungen übertragen sind.
+2
+Er hat insbesondere folgende Aufgaben:
+a.
+die Vorbereitung und Umsetzung des Budgets, der Rechnungslegung
+und des Controllings des AVS, sowie die Budgetierung der Primar-,
+Sonder- und Privatschulen in Zusammenarbeit mit der jeweiligen Abteilung, soweit diese in der Zuständigkeit des Kantons liegt;
+b.
+die Zuständigkeit in der Zusammenarbeit mit der Abteilung Sonderpädagogik für die finanziellen Aspekte der Sonderpädagogik, insbesondere für
+die Leistungsvereinbarungen mit Privatschulen und mit den Sonderschulen und die Finanzcontrollings der Sonderschulen;
+c.
+die Zuständigkeit für alle weiteren Leistungsvereinbarungen des AVS und
+der Sekundarstufe I
+§ 8
+Abteilung Schulbetrieb
+1
+Die Abteilung Schulbetrieb ist zuständig für alle schulbetrieblichen Belange
+der Primarstufe und der Sekundarstufe I, inklusive Privatschulen jedoch ohne
+Sonderschulen sowie für alle schulbetrieblichen und pädagogischen Angelegenheiten der Musikschule, soweit diese durch Gesetz und Verordnung nicht
+anderen Organen übertragen sind.
+2
+Sie gliedert sich in die Bereiche Primarstufe, Sekundarstufe I und Musikschulen.
+3
+Sie hat insbesondere folgende Aufgaben:
+a.
+die Steuerung der Sekundarstufe I, insbesondere die Budgetierung in Zusammenarbeit mit dem Generalsekretariat der BKSD;
+b.
+die Budgetierung der Primarschulen in der Zusammenarbeit mit dem Stab
+Zentrale Dienste, soweit diese in Zuständigkeit des Kantons liegt;
+c.
+die Genehmigung der Klassenbildung der Sekundarstufe I und der Ausnahmen der Klassenbildung des Kindergartens und der Primarstufe sowie
+die Genehmigung der Ausnahmen der Kursbildung der gesamten Volksschule;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.073
 
 4
 
 146.41
 
-4
+d.
 
-Sie unterstützt und berät die Schulträger und Schulleitungen in allen fachlichen
-Belangen der Speziellen Förderung und Sonderschulung.
-5
-In Zusammenarbeit mit der Stabsstelle Dienste ist sie zuständig für die fachlichen Aspekte der Sonderpädagogik, insbesondere für die Verträge mit Privatschulen im Rahmen der Speziellen Förderung, die Leistungsvereinbarungen und
-die Finanzcontrollings im Rahmen der Sonderschulung.
-6
-Sie bearbeitet Strukturfragen und Problemstellungen zur Organisation, Ausrichtung und W eiterentwicklung der integrativen und separativen Sonderschulung.
+die Bewilligung und Beaufsichtigung der Privatschulen und der privaten
+Schulung;
+die Kontrolle und Durchsetzung der kantonalen Regelungen;
+das Führen jährlicher Betriebsgespräche mit den Schulleitungen der
+Volksschulen und der Musikschulen;
+die inhaltliche Verantwortung und Mitwirkung bei der Aus- und Weiterbildung der Schulleitungen und des nicht unterrichtenden Schulpersonals in
+Zusammenarbeit mit den anderen Abteilungen des AVS;
+die Festlegung der Leitungszeit der Schulleitungen und deren Überprüfung alle 2 Jahre.
 
-5
+e.
+f.
+g.
 
-146.41
+h.
 
-ordnung des Amtes für Volksschulen vom 30. Juni 2009 1 . Ihre Aufgaben werden
-auf diesen Zeitpunkt, soweit sie beim Amt verbleiben, in die bestehenden Strukturen überführt.
-§ 15
-Inkrafttreten
-Diese Dienstordnung tritt rückwirkend auf den 1. Januar 2012 in Kraft.
-
-§9
-Fachstelle Musikschulen
+§ 9
+Abteilung Pädagogik
 1
-Die Fachstelle Musikschulen bearbeitet in ihrem Fachbereich stufenübergreifend Sachfragen, welche die Musikschulen betreffen.
+Die Abteilung Pädagogik ist zuständig für alle pädagogischen Belange der
+Primarstufe und der Sekundarstufe I, soweit diese durch Gesetz und Verordnung nicht anderen Organen übertragen sind.
 2
-Innerhalb des AVS unterstützt sie die Dienststellenleitung, die Stabsstelle
-Dienste und die Abteilungen in fachlichen Fragen.
+Sie gliedert sich in die Bereiche Unterricht und schulergänzende Angebote.
+3
+Sie hat insbesondere folgende Aufgaben:
+a.
+die Antragsstellung zu Lehrmitteln und Lehrplänen zu Handen des Bildungsrates;
+b.
+die Koordination der Inhalte der Schulfächer, der fachübergreifenden
+Themen und der überfachlichen Kompetenzen;
+c.
+die Koordination der kantonalen Leistungstests (Checks) und des Abschlusszertifikates am Ende der Volksschule sowie die Durchführung der
+Übertrittsprüfung;
+d.
+die Verantwortung für die Austauschprojekte;
+e.
+die Sicherstellung des Angebots eines TimeOuts für befristete Schulausschlüsse von Schülerinnen und Schülern;
+f.
+die Einsetzung der Fachpersonen und Mentorinnen und Mentoren auf Antrag der Schulleitung sowie der Expertinnen und Experten für die Begleitung von Sachgeschäften;
+g.
+die Sicherstellung des Angebotes BerufsWegBereitung (BWB) auf der
+Sekundarstufe I;
+h.
+die Kooperation mit den Ausbildungsstätten der Lehrerinnen- und Lehrerausbildung in berufspraktischen Anliegen;
+i.
+die Beurteilung der Schulleitungen im Unterricht zu Handen des Schulrats.
 § 10
-Mitarbeitende
-Die Aufgaben der Mitarbeitenden sind in den jeweiligen Stellenbeschreibungen
-geregelt.
-§ 11
-Geschäftsleitung
-Die Dienststellenleitung, die Leitungen der Abteilungen und die Leitung der
-Stabsstelle Dienste bilden die Geschäftsleitung.
-2
-Die Geschäftsleitung behandelt alle internen Geschäfte des AVS sowie die
-Fragen, welche für das Volksschulwesen des Kantons von pädagogischer,
-schulpolitischer und finanzieller Bedeutung sind.
-
+Abteilung Sonderpädagogik
 1
+Die Abteilung Sonderpädagogik ist zuständig für alle sonderpädagogischen
+Belange der Volksschule soweit diese durch Gesetz und Verordnung nicht
+anderen Organen übertragen sind.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.073
+
+5
+
+146.41
+
+2
+
+Sie gliedert sich in die Bereiche Spezielle Förderung und Sonderschulung im
+nicht stationären Bereich.
+3
+Sie hat insbesondere folgende Aufgaben:
+a.
+die Bewilligung von Massnahmen der Speziellen Förderung, soweit diese
+nicht in den Zuständigkeitsbereich der Schule fallen, und der Integrativen
+und Separativen Sonderschulung im nicht stationären Bereich sowie weitere die Sonderschulung ergänzende Entscheide;
+b.
+die Steuerung, Bedarfsplanung, Aufsicht und Qualitätsentwicklung der
+Speziellen Förderung und der Sonderschulung im nicht stationären Bereich und die Leistungscontrollings und Evaluationen der Sonderschulen;
+c.
+die Budgetierung der Massnahmen der Speziellen Förderung und der
+Sonderschulung im nicht stationären Bereich in Zusammenarbeit mit dem
+Stab Zentrale Dienste, soweit diese in der Zuständigkeit des Kantons
+liegt;
+d.
+die Beratung der strategischen und operativen Gremien in allen fachlichen Belangen der Speziellen Förderung und der Sonderschulung im
+nicht stationären Bereich;
+e.
+die Zuständigkeit für die fachlichen Aspekte der Sonderpädagogik in Zusammenarbeit mit dem Stab Zentrale Dienste, insbesondere für die Leistungsvereinbarungen mit Privatschulen und mit Sonderschulen und die
+Finanzcontrollings der Sonderschulen;
+f.
+die Bearbeitung von Strukturfragen und Problemstellungen zur Organisation, Ausrichtung und Weiterentwicklung der Speziellen Förderung und
+der Sonderschulung im nicht stationären Bereich;
+g.
+die Bewilligung und Anerkennung der Sonderschulen sowie der Leistungsanbieterinnen und -anbieter der Psychomotoriktherapie;
+h.
+die Überprüfung der Einhaltung von Erlassen und der internen Qualitätssicherung.
+§ 11
+Abteilung Evaluation und Entwicklung
+1
+Die Abteilung Evaluation und Entwicklung ist zuständig für die kontinuierliche
+Bereitstellung von Daten für die Durchführung von externen und internen Evaluationen, für das Erstellen von Analysen sowie für die Ableitung und Nutzung
+der entsprechenden Entwicklungserkenntnisse.
+2
+Sie gliedert sich in die Bereiche Evaluation und Entwicklung.
+3
+Sie hat insbesondere folgende Aufgaben:
+a.
+die Sicherstellung eines kantonalen Qualitätsrahmens;
+b.
+die Sicherstellung und Begleitung von Prozess-, Themen- und Betriebsevaluationen in Absprache mit den zuständigen Abteilungen;
+c.
+die kontinuierliche Bereitstellung von Daten zur Erfüllung des gesetzlichen Auftrags im Bildungsbereich im Allgemeinen sowie im Speziellen im
+Auftrag der Direktionsvorsteherin oder des Direktionsvorstehers;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.073
+
+6
+
+146.41
+
+d.
+e.
+
+die Ableitung von datengestützten Entwicklungserkenntnissen;
+die Formulierung bzw. Bestellung von entsprechenden Entwicklungsangeboten und die Festlegung der inhaltlichen Ausrichtung der Weiterbildungsangebote für Lehrerinnen, Lehrer und Schulleitungen in Absprache
+mit den anderen Abteilungen im AVS, dem Präsidialausschuss, den weiteren Dienststellen und dem Generalsekretariat der BKSD zuhanden der
+Fachstelle Erwachsenenbildung;
+die Zusammenstellung der Erkenntnisse aus den internen Evaluationen
+der Schulen und darauf basierend das Generieren des Steuerungswissen
+für die Schulen und das AVS bzw. die BKSD insgesamt.
+
+f.
 
 § 12
-Arbeitsgruppen, externe Fachpersonen
-Die Dienststellenleitung kann Mitglieder von Arbeitsgruppen einsetzen.
+Präsidialausschuss der Schulleitungskonferenzen
+1
+Die Mitglieder der Präsidien der Schulleitungskonferenzen und die Dienststellenleitung des AVS bilden den Präsidialausschuss der Schulleitungskonferenzen im AVS.
 2
-Die externen Fachpersonen der Arbeitsgruppen für den Unterricht sind bei ihrer
-Tätigkeit der Leiterin oder dem Leiter der Abteilung Unterstützung unterstellt.
+Dabei nehmen sie folgende Aufgaben wahr:
+a.
+die Stellungnahmen zu vom AVS oder dem Generalsekretariat der BKSD
+zugewiesenen ihre Schulart betreffenden Themen;
+b.
+die Koordination der schulübergreifenden Themen in Zusammenarbeit mit
+AVS;
+c.
+die Sicherstellung der Orientierung des Vorstands ihrer Schulart über geplante und laufende Aktivitäten;
+d.
+die Genehmigung der Geschäftsordnungen der Schulleitungskonferenzen.
 
-1
+* Änderungstabellen am Schluss des Erlasses
 
-§ 13
-Aufhebung bisherigen Rechts
-Die Dienstordnung vom 30. Juni 2009 1 des Amtes für Volksschulen wird aufgehoben.
-§ 14
-Übergangsbestimmungen
-Für die Fachstelle Jugend und Gesellschaft gilt bis zum 30. Juni 2012 die Dienst-
+GS 2014.073
 
-1
+146.41
 
-GS 36.1156, SGS 146.41
+7
 
-1
+Änderungstabelle - Nach Beschluss
+Beschluss
 
-GS 36.1156
+Inkraft seit
 
-89 - 1.9.2012
+Element
+
+Wirkung
+
+Publiziert mit
+
+08.07.2014
+
+01.08.2014
+
+Erlass
+
+Erstfassung
+
+GS 2014.073
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.073
+
+146.41
+
+8
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+08.07.2014
+
+01.08.2014
+
+Erstfassung
+
+GS 2014.073
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.073
