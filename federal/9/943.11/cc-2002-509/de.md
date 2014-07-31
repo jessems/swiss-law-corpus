@@ -4,8 +4,8 @@ sr: "943.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/509"
 title: "Verordnung vom 4. September 2002 über das Gewerbe der Reisenden (RGV)"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-509-20100701-de-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20140801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-509-20140801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 943.11
 
-vom 4. September 2002 (Stand am 1. Juli 2010)
+vom 4. September 2002 (Stand am 1. August 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 23. März 20011 über das Gewerbe der
@@ -135,7 +135,7 @@ den gesteigerten Gemeingebrauch und die Gastwirtschaftsgesetzgebung.
 
 2
 
-Fassung gemäss Ziff. I der V vom 21. Jan. 2004 (AS 2004 753).
+Fassung gemäss Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
 
 Gewerbe der Reisenden. V
 
@@ -382,11 +382,13 @@ Art. 17
 
 Aufgaben der zuständigen kantonalen Stelle
 
-1 Die zuständige kantonale Stelle prüft stichprobenweise, ob die ermächtigten Un-
+1 Die
 
-ternehmen und Branchenverbände die gesetzlichen Voraussetzungen erfüllen. Sie
+zuständige kantonale Stelle prüft stichprobenweise, ob die ermächtigten
+Unternehmen und Branchenverbände die gesetzlichen Voraussetzungen erfüllen. Sie
 überprüft zu diesem Zwecke periodisch die Kopien der Strafregisterauszüge und der
 Ausweiskarten.
+
 2 Sie kann einzelnen Reisenden die Ausweiskarte direkt entziehen, wenn die Bedin-
 
 gungen nach Artikel 10 Absatz 1 des Gesetzes erfüllt sind.
@@ -411,16 +413,15 @@ Art. 19
 Für die Gesuchseinreichung zuständiger Kanton
 
 Gesuche für eine Bewilligung sind einzureichen:
+a.
 
 6
+
+im Kanton, in dem der Schausteller oder der Zirkusbetreiber im Handelsregister eingetragen ist;
 
 Gewerbe der Reisenden. V
 
 943.11
-
-a.
-
-im Kanton, in dem der Schausteller oder der Zirkusbetreiber im Handelsregister eingetragen ist;
 
 b.
 
@@ -571,7 +572,8 @@ Name und Adresse der Inspektionsstelle;
 
 e.
 
-Name und Adresse der Akkreditierungsstelle oder einer anderen Stelle, welche die Inspektionsstelle akkreditiert, beziehungsweise anerkannt oder ermächtigt hat und Datum der Akkreditierung, beziehungsweise der Anerkennung oder Ermächtigung;
+Name und Adresse der Akkreditierungsstelle oder einer anderen Stelle, welche die Inspektionsstelle akkreditiert, beziehungsweise anerkannt oder
+ermächtigt hat und Datum der Akkreditierung, beziehungsweise der Anerkennung oder Ermächtigung;
 
 f.
 
@@ -611,6 +613,7 @@ für die Dauer der beantragten Bewilligung gültig ist.
 
 Anhang 3 aufgeführt.
 3 In Ausnahmefällen kann eine gesuchstellende Person, die ihren Sitz oder Wohnsitz
+
 im Ausland hat, auch bei einem Versicherer versichert sein, der nicht zum Geschäftsbetrieb in der Schweiz zugelassen ist, sofern die Bedingungen nach Absatz 1
 Buchstaben a–c und Absatz 2 erfüllt sind.
 Art. 25
@@ -775,8 +778,8 @@ Sicherheitsnachweis nach den geltenden kantonalen Vorschriften.10
 
 SR 152.1
 SR 0.631.121.1
-Fassung gemäss Ziff. I der V vom 21. Jan. 2004 (AS 2004 753).
-Eingefügt durch Ziff. I der V vom 21. Jan. 2004 (AS 2004 753).
+Fassung gemäss Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
+Eingefügt durch Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
 
 11
 
@@ -826,15 +829,16 @@ Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
 12
 
-Fassung gemäss Ziff. I der V vom 21. Jan. 2004 (AS 2004 753).
-Eingefügt durch Ziff. I der V vom 21. Jan. 2004 (AS 2004 753).
+Fassung gemäss Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
+Eingefügt durch Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
 [BS 10 224; AS 1956 1149 Art. 2, 1982 701 Ziff. II, 1997 1311, 2000 187 Art. 22 Abs. 1
 Ziff. 26]
 
+943.11
+
 Gewerbe der Reisenden. V
 
-943.11
-Anhang 1
+Anhang 114
 (Art. 3)
 
 Liste der Waren, deren Vertrieb durch Reisende eingeschränkt
@@ -847,7 +851,7 @@ verbunden ist;
 
 b.
 
-Medizinprodukte für die In-vitro-Diagnostik nach der Medizinprodukteverordnung vom 17. Oktober 200114;
+Medizinprodukte für die In-vitro-Diagnostik nach der Medizinprodukteverordnung vom 17. Oktober 200115;
 
 c.
 
@@ -868,31 +872,35 @@ ausgeschlossen:
 16
 17
 18
-
 19
+
+20
 
 a.
 
-Edelmetallwaren, Mehrmetallwaren, Plaquéwaren und Ersatzwaren nach Artikel 23 des Edelmetallkontrollgesetzes vom 20. Juni 193315;
+Edelmetallwaren, Mehrmetallwaren, Plaquéwaren und Ersatzwaren nach
+Artikel 23 des Edelmetallkontrollgesetzes vom 20. Juni 193316;
 
 b.
 
-Lose nach den Artikeln 9 und 40 des Bundesgesetzes vom 8. Juni 192316
+Lose nach den Artikeln 9 und 40 des Bundesgesetzes vom 8. Juni 192317
 betreffend die Lotterien und gewerbsmässigen Wetten;
 
 c.
 
-Sprengmittel und pyrotechnische Gegenstände nach Artikel 15 des Sprengstoffgesetzes vom 25. März 197717;
+Sprengmittel und pyrotechnische Gegenstände nach Artikel 15 des Sprengstoffgesetzes vom 25. März 197718;
 
 d.
 
-Gifte nach Artikel 13 Absatz 1 des Giftgesetzes vom 21. März 196918;
+Gifte nach Artikel 13 Absatz 1 des Giftgesetzes vom 21. März 196919;
 
 e.
 
 Arzneimittel der Abgabekategorien A, B, C und D nach Artikel 23 des
-Heilmittelgesetzes vom 15. Dezember 200019;
+Heilmittelgesetzes vom 15. Dezember 200020;
 
+Bereinigt gemäss Anhang Ziff. 5 der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014
+(AS 2014 2243).
 SR 812.213
 SR 941.31
 SR 935.51
@@ -907,10 +915,10 @@ SR 812.21
 
 943.11
 
-20
 21
 22
 23
+24
 
 14
 
@@ -918,13 +926,12 @@ Ausübung des Handels
 
 f.
 
-Konsumeier nach Artikel 5 der Eierverordnung vom 7. Dezember 199820,
-Fleisch und Konsumeier nach Artikel 2 der landwirtschaftlichen Deklarationsverordnung vom 3. November 199921 sowie allenfalls andere nach Artikel 18 des Landwirtschaftsgesetzes vom 29. April 199822 der Deklarationspflicht unterstellte landwirtschaftliche Erzeugnisse;
+Konsumeier nach Artikel 5 der Eierverordnung vom 7. Dezember 199821,
+Fleisch und Konsumeier nach Artikel 2 der landwirtschaftlichen Deklarationsverordnung vom 3. November 199922 sowie allenfalls andere nach Artikel 18 des Landwirtschaftsgesetzes vom 29. April 199823 der Deklarationspflicht unterstellte landwirtschaftliche Erzeugnisse;
 
 g.
 
-Tiere der Pferde-, Rinder-, Schaf-, Ziegen- und Schweinegattung sowie Geflügel und Kaninchen nach Artikel 21 des Tierseuchengesetzes vom 1. Juli
-196623.
+Tiere nach Artikel 21 des Tierseuchengesetzes vom 1. Juli 196624.
 
 [AS 1999 126, 2001 2513, 2002 2841. AS 2003 4947 Art. 11]. Siehe heute: Art. 4 der V
 vom 26. Nov. 2003 (SR 916.371).
@@ -936,7 +943,7 @@ SR 916.40
 
 Gewerbe der Reisenden. V
 
-Anhang 224
+Anhang 225
 (Art. 21)
 
 Periodizitäten für die Erneuerung des Sicherheitsnachweises
@@ -965,11 +972,12 @@ Auto-Scooter, Geisterbahnen, Kinder-Karusselle,
 Laufgeschäfte, Bodenkarusselle, Rutschbahnen,
 einfache Konstruktionen
 
-24
+25
 
 4 Jahre
 
-Fassung gemäss Ziff. II der V vom 21. Jan. 2004 (AS 2004 753).
+Fassung gemäss Ziff. II der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004
+(AS 2004 753).
 
 15
 
@@ -977,7 +985,7 @@ Fassung gemäss Ziff. II der V vom 21. Jan. 2004 (AS 2004 753).
 
 Ausübung des Handels
 
-Anhang 325
+Anhang 326
 (Art. 24 Abs. 2)
 
 Liste der Deckungssummen
@@ -989,12 +997,17 @@ Minimale Deckungssumme
 (in Mio. Franken)
 
 1. Kategorie
-– Zelte mit mehr als 2000 Plätzen
-– Zelte mit
+–
+–
+–
+–
+
+Zelte mit mehr als 2000 Plätzen
+Zelte mit
 1001–2000 Plätzen
-– Zelte mit
+Zelte mit
 101–1000 Plätzen
-– Zelte mit
+Zelte mit
 1– 100 Plätzen
 
 20
@@ -1018,10 +1031,11 @@ Auto-Scooter, Geisterbahnen, Kinder-Karusselle,
 Laufgeschäfte, Bodenkarusselle, Rutschbahnen,
 einfache Konstruktionen
 
-25
+26
 
 16
 
-Fassung gemäss Ziff. II der V vom 21. Jan. 2004 (AS 2004 753).
-
 2
+
+Fassung gemäss Ziff. II der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004
+(AS 2004 753).
