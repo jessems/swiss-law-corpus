@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "251.12"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister"
 lang: "de"
-version: "2013-05-04"
-source: "https://www.lexfind.ch/tolv/116019/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/116021/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21205"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ zum Einführungsgesetz zum Bundesgesetz über die
 Harmonisierung der Einwohnerregister und anderer
 amtlicher Personenregister
 (Verordnung zum EG RHG)
-Vom 3. März 2009 (Stand 4. Mai 2013)
+Vom 3. März 2009 (Stand 1. August 2014)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf die §§ 9 Abs. 2 und 12 des Einführungsgesetzes zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher
@@ -55,8 +55,7 @@ GS 30, 81
 
 251.12
 g) * die Schulverwaltungsregister des Gewerblich-industriellen Bildungszentrums Zug (GIBZ), des Kaufmännischen Bildungszentrums Zug
-(KBZ), des Gymnasiums Kantonsschule Zug (KSZ), des Kantonalen
-Gymnasiums Menzingen (kgm).
+(KBZ), des Gymnasiums Kantonsschule Zug (KSZ), der Kantonsschule Menzingen (KSM).
 § 2
 Gemeindliche Register
 1
@@ -208,6 +207,7 @@ Beschluss
 27.11.2012
 27.11.2012
 30.04.2013
+24.06.2014
 
 6
 
@@ -220,6 +220,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 04.05.2013
+01.08.2014
 
 Element
 Erlass
@@ -230,6 +231,7 @@ Erlass
 § 10
 § 10 Abs. 1
 § 1 Abs. 1, g)
+§ 1 Abs. 1, g)
 
 Änderung
 Erstfassung
@@ -238,6 +240,7 @@ geändert
 geändert
 geändert
 Titel geändert
+geändert
 geändert
 geändert
 
@@ -250,12 +253,14 @@ GS 31, 687
 GS 31, 687
 GS 31, 687
 GS 2013/016
+GS 2014/031
 
 251.12
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 1 Abs. 1, g)
 § 1 Abs. 1, g)
 § 9 Abs. 1, d)
 § 9 Abs. 1, e)
@@ -267,6 +272,7 @@ Erlass
 Beschluss
 03.03.2009
 30.04.2013
+24.06.2014
 27.11.2012
 27.11.2012
 27.11.2012
@@ -277,6 +283,7 @@ Beschluss
 Inkrafttreten
 01.01.2009
 04.05.2013
+01.08.2014
 01.01.2013
 01.01.2013
 01.01.2013
@@ -291,12 +298,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 
 GS Fundstelle
 GS 30, 81
 GS 2013/016
+GS 2014/031
 GS 31, 687
 GS 31, 687
 GS 31, 687
