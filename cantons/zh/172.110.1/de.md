@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.1"
 title: "Organisationsverordnung der Direktion der Justiz und des Innern"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/172.110.1-080.html"
+version: "2014-08-01"
+source: "https://zh.odat.ch/cc/172.110.1-086.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23692"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -65,15 +65,17 @@ verfügt:
 - d. weist dem Generalsekretariat und den Verwaltungseinheiten Aufgaben und Kompetenzen zu,
 - e. beaufsichtigt das Generalsekretariat, die Verwaltungseinheiten und die administrativ angegliederten Bereiche,
 - f. gewährleistet die Vollzugs- und Rechtspflegeaufgaben der Direktion,
-- g. führt die ihm direkt Unterstellten und legt die Führungsinstrumente der Direktion fest.
+- g. [^5] führt die ihr oder ihm direkt Unterstellten und legt die Führungs- und Controllinginstrumente der Direktion fest.
 
 ###### § 4[^3] Unterstellungen
 
-Der Direktionsvorsteherin oder dem Direktionsvorsteher sind direkt unterstellt:
+<sup>1</sup> Der Direktionsvorsteherin oder dem Direktionsvorsteher sind direkt unterstellt:
 
 - a. die Generalsekretärin oder der Generalsekretär,
 - b. die Leiterinnen und Leiter der Verwaltungseinheiten,
 - c. die Direktionsassistenz.
+
+<sup>2</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher kann die Leiterinnen und Leiter von Fachstellen stattdessen der Generalsekretärin oder dem Generalsekretär unterstellen.[^6]
 
 ## B. Generalsekretariat
 
@@ -104,11 +106,11 @@ Der Direktionsvorsteherin oder dem Direktionsvorsteher sind direkt unterstellt:
 
 - a. Planung und Steuerung der Aufgaben des Generalsekretariats,
 - b. Personalführung,
-- c. Geschäftszuteilung und Fristenkontrolle,
+- c. [^5] Regelung der Geschäftsverwaltung des Generalsekretariats,
 - d. Regelung organisatorischer Belange und Festlegung von Prozessen,
 - e. Qualitätsmanagement.
 
-<sup>4</sup> Sie oder er kann im Einvernehmen mit der Direktionsvorsteherin oder dem Direktionsvorsteher bestimmte Aufgaben an seine Stellvertretung oder andere Mitarbeitende des Generalsekretariats zur selbstständigen Erledigung übertragen.
+<sup>4</sup> Sie oder er kann im Einvernehmen mit der Direktionsvorsteherin oder dem Direktionsvorsteher bestimmte Aufgaben an ihre oder seine Stellvertretung oder andere Mitarbeitende des Generalsekretariats zur selbstständigen Erledigung übertragen.[^5]
 
 ###### § 7 b. Personalgeschäfte
 
@@ -120,9 +122,9 @@ Der Direktionsvorsteherin oder dem Direktionsvorsteher sind direkt unterstellt:
 
 <sup>4</sup> Personalgeschäfte von Mitarbeitenden der Hauptabteilung LFC und des Personaldienstes werden von deren Leitungen erledigt, ausgenommen wichtige Personalgeschäfte von Angestellten in Schlüsselpositionen.
 
-###### § 8 Bereich SFR
+###### § 8[^5] Bereich SFR
 
-<sup>1</sup> Der Bereich Support, Führung und Recht gliedert sich in zwei Fachteams.
+<sup>1</sup> Zum Bereich Support, Führung und Recht gehören zwei Fachteams sowie die oder der Kommunikationsbeauftragte.
 
 <sup>2</sup> Der Bereich nimmt insbesondere folgende Aufgaben wahr:
 
@@ -130,9 +132,9 @@ Der Direktionsvorsteherin oder dem Direktionsvorsteher sind direkt unterstellt:
 - b. Rechtspflege namens der Direktion (Rechtsmitteldienst),
 - c. Juristische und fachliche Unterstützung der Verwaltungseinheiten,
 - d. Leitung von oder Mitwirkung bei Rechtsetzungsvorhaben und anderen Projekten,
-- e. Aufgaben des Gesetzgebungsdienstes gemäss Rechtsetzungsverordnung vom 29. November 2000[^5],
-- f. Unterstützung und Koordination der Prävention und Intervention gegen häusliche Gewalt,
-- g. Vollzug des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^6] auf Stufe Direktion.
+- e. Aufgaben des Gesetzgebungsdienstes gemäss Rechtsetzungsverordnung vom 29. November 2000[^7],
+- f. Vollzug des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^8] auf Stufe Direktion,
+- g. Unterstützung und Koordination der Kommunikation gegen innen und aussen.
 
 <sup>3</sup> Die Leitung des Rechtsmitteldienstes unterzeichnet im Namen der Direktion Rechtsmittelentscheide sowie Eingaben an Rechtsmittelinstanzen. Prozessleitende Entscheide von untergeordneter Bedeutung unterzeichnen die Sachbearbeitenden im Namen der Direktion.
 
@@ -140,29 +142,32 @@ Der Direktionsvorsteherin oder dem Direktionsvorsteher sind direkt unterstellt:
 
 <sup>1</sup> Die Hauptabteilung LFC gliedert sich in den Bereich Logistik und Infrastruktur, den Bereich Rechnungswesen und die Abteilung Informatik.
 
-<sup>2</sup> Die Hauptabteilung nimmt insbesondere folgende Aufgaben wahr:
+<sup>2</sup> Die Hauptabteilung nimmt insbesondere folgende Aufgaben wahr:[^5]
 
-- a. Durchführung und Koordination der Prozesse gemäss Gesetz über Controlling und Rechnungslegung vom 9. Januar 2006 (CRG)[^7] einschliesslich Ressourcen- und Investitionsplanung aus Sicht der Direktion,
-- b. Finanzbuchungen für die Verwaltungseinheiten der Direktion und deren fachliche Beratung im Finanzwesen,
+- a. Durchführung und Koordination der Prozesse gemäss Gesetz über Controlling und Rechnungslegung vom 9. Januar 2006 (CRG)[^9] einschliesslich Ressourcen- und Investitionsplanung aus Sicht der Direktion,
+- b. Abwicklung des Rechnungswesens für einzelne Verwaltungseinheiten der Direktion und fachliche Beratung im Finanzwesen,
 - c. Unterstützungsleistungen für das Direktionscontrolling,
-- d. Durchführung und Begleitung von Submissionsverfahren,
-- e. Bereitstellung und Bewirtschaftung von Büro- und Betriebsräumlichkeiten sowie weiterer Infrastruktur für die Direktion,
-- f. Entwicklung der Informatikstrategie der Direktion sowie Erbringung und Vermittlung aller Informatikdienstleistungen,
-- g. Erbringung von Informatikdienstleistungen für die kantonale Verwaltung im Auftrag des Kantonalen IT-Teams (KITT; § 76 VOG RR[^2]).
+- d. Koordination der Bautätigkeiten und fachliche Beratung der Verwaltungseinheiten im Bauwesen,
+- e. Durchführung und Begleitung von Submissionsverfahren,
+- f. Bereitstellung und Bewirtschaftung von Büro- und Betriebsräumlichkeiten sowie weiterer Infrastruktur für die Direktion,
+- g. Entwicklung der Informatikstrategie der Direktion sowie Erbringung und Vermittlung aller Informatikdienstleistungen,
+- h. Erbringung von Informatikdienstleistungen für die kantonale Verwaltung im Auftrag des Kantonalen IT-Teams (KITT; § 76 VOG RR[^2]),
+- i. Koordination des Internen Kontrollsystems (IKS) einschliesslich Pflege der Datenbank.
 
 <sup>3</sup> Wichtige Schritte für die Bereitstellung von Infrastrukturleistungen zugunsten einer Verwaltungseinheit, insbesondere Vertragsabschlüsse, bedürfen der Zustimmung der Leiterin oder des Leiters dieser Verwaltungseinheit.
 
 ###### § 10 Personaldienst – a. Aufgaben im Allgemeinen
 
-Der Personaldienst nimmt insbesondere folgende Aufgaben wahr:
+Der Personaldienst nimmt insbesondere folgende Aufgaben wahr:[^5]
 
 - a. Entwicklung und Umsetzung der Personalmanagementstrategie der Direktion,
 - b. Festlegung einheitlicher Personalmanagementstandards,
 - c. Entwicklung und Umsetzung von Personalentwicklungsmassnahmen und Weiterbildungen,
 - d. Personalcontrolling einschliesslich Überwachung der Stellenpläne sowie der Lohnentwicklung,
 - e. Personaladministration und Unterstützung der Verwaltungseinheiten bei den Prozessen des Personalwesens einschliesslich Abschluss von Personalmanagementvereinbarungen,
-- f. Case Management (Rehabilitations-Unterstützung),
-- g. Unterstützung der Verwaltungseinheiten bei personalrechtlichen Konflikten und Vertretung der Direktion bei Personalrechtsstreitigkeiten.
+- f. Betriebliches Gesundheitsmanagement,
+- g. Unterstützung der Verwaltungseinheiten bei personalrechtlichen Konflikten und Vertretung der Direktion bei Personalrechtsstreitigkeiten,
+- h. Koordination des Internen Kontrollsystems (IKS) in Personalprozessen.
 
 ###### § 11 b. Personalrechtliche Entscheide
 
@@ -171,7 +176,7 @@ Der Personaldienst nimmt insbesondere folgende Aufgaben wahr:
 - a. der Direktionsvorsteherin oder des Direktionsvorstehers für die ihr oder ihm direkt Unterstellten,
 - b. der Generalsekretärin oder des Generalsekretärs für die Angestellten des Generalsekretariats.
 
-<sup>2</sup> Die Leiterin oder der Leiter des Personaldienstes entscheidet auf Antrag oder nach Rücksprache mit der Leiterin oder dem Leiter der Verwaltungseinheit. Bei wichtigen Personalgeschäften von Angestellten in Schlüsselpositionen nimmt sie oder er zudem Rücksprache mit der Direktionsvorsteherin, dem Direktionsvorsteher, der Generalsekretärin oder dem Generalsekretär.
+<sup>2</sup> Die Leiterin oder der Leiter des Personaldienstes entscheidet auf Antrag oder nach Rücksprache mit der Leiterin oder dem Leiter der Verwaltungseinheit. Bei wichtigen Personalgeschäften von Angestellten in Schlüsselpositionen nimmt sie oder er zudem Rücksprache mit der Generalsekretärin oder dem Generalsekretär.[^5]
 
 ###### § 12 Zusammenarbeit mit andern Verwaltungseinheiten
 
@@ -199,7 +204,8 @@ Die Verwaltungseinheiten
 - a. Umsetzung der Legislaturziele des Regierungsrates und der Direktion in der Verwaltungseinheit,
 - b. Festlegung der Ziele der Verwaltungseinheit,
 - c. Steuerung der Aufgabenerfüllung mit den von der Rechtsordnung vorgesehenen und der Direktion zur Verfügung gestellten Führungsinstrumenten,
-- d. Führung der ihr oder ihm direkt Unterstellten.
+- d. Führung der ihr oder ihm direkt Unterstellten,
+- e. [^6] Regelung der Geschäftsverwaltung der Verwaltungseinheit.
 
 ###### § 15 b. Organisationsregelungen
 
@@ -209,7 +215,7 @@ Die Verwaltungseinheiten
 - b. regelt schriftlich ihre oder seine Stellvertretung sowie die Stellvertretung der Direktunterstellten,
 - c. bezeichnet Ansprechpersonen für die Zusammenarbeit mit dem Generalsekretariat, andern Verwaltungseinheiten und Dritten,
 - d. legt die Information und Kommunikation innerhalb der Verwaltungseinheit und nach aussen fest,
-- e. trifft die nach IDG[^6] erforderlichen Regelungen für die Verwaltungseinheit.
+- e. trifft die nach IDG[^8] erforderlichen Regelungen für die Verwaltungseinheit.
 
 <sup>2</sup> Die Leiterin oder der Leiter eines Bereichs oder eines Fachamts legt überdies schriftlich fest:
 
@@ -228,12 +234,13 @@ Die Verwaltungseinheiten
 - c. Beförderungen, die eine Überschreitung der hierfür zur Verfügung stehenden Lohnsumme nach sich ziehen,
 - d. Festlegung ihrer oder seiner Stellvertretung.
 
-<sup>2</sup> Die Leiterin oder der Leiter informiert die Direktionsvorsteherin oder den Direktionsvorsteher umgehend über folgende Geschäfte:
+<sup>2</sup> Die Leiterin oder der Leiter informiert die Direktionsvorsteherin oder den Direktionsvorsteher umgehend über folgende Geschäfte:[^5]
 
 - a. Organisationsregelungen im Sinne von § 15 Abs. 2 lit. a,
 - b. Interviewanfragen und Medienkontakte sowie die Erteilung besonderer Auskünfte an andere Behörden oder Institutionen, ausgenommen Detailauskünfte, Routinefragen und Bagatellfragen,
-- c. Personalgeschäfte von Mitarbeitenden in Schlüsselpositionen von besonderer Tragweite, insbesondere Freistellungen, fristlose Kündigungen und weitere Kündigungen gegen den Willen der Mitarbeitenden,
-- d. die Verwaltungseinheit betreffende Verfahren bei der Ombudsstelle.
+- c. Personalgeschäfte von Mitarbeitenden in Schlüsselpositionen von besonderer Tragweite, insbesondere Anstellungen, Freistellungen, fristlose Kündigungen und weitere Kündigungen gegen den Willen der Mitarbeitenden,
+- d. die Verwaltungseinheit betreffende Verfahren bei der Ombudsstelle,
+- e. Geschäfte mit hohem Risiko, wenn ein solches neu auftritt oder sich verschärft.
 
 <sup>3</sup> Bei finanzwirksamen Geschäften und bei Personalgeschäften erfolgt die Vorlage zur Genehmigung oder Information auf dem Fachdienstweg.
 
@@ -244,7 +251,7 @@ Die Verwaltungseinheiten
 - a. in eigenem Namen: in Fällen gemäss § 66 Abs. 1 VOG RR[^2],
 - b. im Namen der Direktion: in den Aufgabenbereichen gemäss Anhang 2.
 
-<sup>2</sup> Wird in Fällen nach Abs. 1 lit. b den Begehren der Betroffenen nicht voll entsprochen, ist diesen mit der Eröffnung des Entscheids anzuzeigen, dass sie Einsprache nach § 10 a lit. c des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^8] erheben können.[^9]
+<sup>2</sup> Wird in Fällen nach Abs. 1 lit. b den Begehren der Betroffenen nicht voll entsprochen, ist diesen mit der Eröffnung des Entscheids anzuzeigen, dass sie Einsprache nach § 10 a lit. c des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^10] erheben können.[^11]
 
 <sup>3</sup> Wird Einsprache erhoben, entscheidet die Direktionsvorsteherin oder der Direktionsvorsteher.
 
@@ -277,7 +284,7 @@ Die Verwaltungseinheiten nehmen die in den Querschnittbereichen Planung und Steu
 <sup>1</sup> Die Verwaltungseinheiten und das Generalsekretariat beschliessen über
 
 - a. neue und gebundene Ausgaben bis zu den in Anhang 3 genannten Beträgen,
-- b. gebundene Ausgaben im Rahmen der Ausgabenkompetenz der Direktion ( § 39 Finanzcontrollingverordnung[^10]), wenn sie sich aus dem Vollzug einer Gesetzesbestimmung ergeben, die in Anhang 4 aufgeführt ist,
+- b. gebundene Ausgaben im Rahmen der Ausgabenkompetenz der Direktion (§ 39 Finanzcontrollingverordnung[^12]), wenn sie sich aus dem Vollzug einer Gesetzesbestimmung ergeben, die in Anhang 4 aufgeführt ist,
 - c. Ausgaben gemäss Spezialbestimmungen in einzelnen Sacherlassen.
 
 <sup>2</sup> Eine Ausgabe bedarf unabhängig ihrer Höhe der Zustimmung der Direktionsvorsteherin oder des Direktionsvorstehers, wenn sie
@@ -346,7 +353,7 @@ Vorgesetzte und Mitarbeitende engagieren sich gemeinsam für eine offene und kon
 <sup>2</sup> Die Leitungskonferenz
 
 - a. unterstützt und berät die Direktionsvorsteherin oder den Direktionsvorsteher in Fragen der Führung und Aufgabenerfüllung der Direktion,
-- b. erarbeitet Grundlagen für die Direktionsstrategie in den Querschnittaufgaben, insbesondere für die Personalpolitik und für die Informatik sowie für den Einsatz von Controllinginstrumenten,
+- b. [^5] erarbeitet Grundlagen für die Direktionsstrategie in den Querschnittaufgaben, insbesondere für die Personalpolitik und für die Informatik sowie für den Einsatz von Controllinginstrumenten und für die Geschäftsverwaltung,
 - c. pflegt den Informationsaustausch,
 - d. erörtert Schwerpunktthemen aus aktuellem Anlass, die die Mehrheit der Verwaltungseinheiten betreffen.
 
@@ -382,7 +389,7 @@ Vorgesetzte und Mitarbeitende engagieren sich gemeinsam für eine offene und kon
 <sup>2</sup> In den Rapporten werden die Rahmenbedingungen für die eigenverantwortliche Aufgabenerfüllung der Verwaltungseinheiten festgelegt und hierfür insbesondere folgende Inhalte thematisiert:
 
 - a. Führungs-, Planungs- und Steuerungsaufgaben sowie Auftragserteilung der Direktionsvorsteherin oder des Direktionsvorstehers,
-- b. Projektkoordination und einheitliches Vorgehen bei Querschnittaufgaben in den Bereichen Personal, Finanzen, Ressourcenmanagement, Controlling, Informationsmanagement und Kommunikation,
+- b. [^5] Projektkoordination und einheitliches Vorgehen bei Querschnittaufgaben in den Bereichen Personal, Finanzen, Ressourcenmanagement, Controlling, Bauwesen, Informationsmanagement und Kommunikation,
 - c. Berichterstattung über die Verwaltungseinheit anhand von Führungskennzahlen des Controllings (Budget, Rechnung, Jahresbericht, Personalcontrolling usw.),
 - d. Orientierung über wichtige Projekte, Entwicklungen, besondere Vorfälle und Personalia aus der Verwaltungseinheit und ihrem Umfeld,
 - e. Zielvereinbarung und Mitarbeitendenbeurteilung mit den Leiterinnen und Leitern der Verwaltungseinheiten.
@@ -424,25 +431,39 @@ Vorgesetzte und Mitarbeitende engagieren sich gemeinsam für eine offene und kon
 - a. Querschnittthemen,
 - b. direktionsübergreifende Schwerpunktthemen,
 - c. Weiterbildung,
-- d. Informationen durch Externe aus ausgewählten Bereichen.
+- d. [^6] Geschäftsverwaltung,
+- e. Informationen durch Externe aus ausgewählten Bereichen.
 
-## C. Kommunikation
+## C. Internes Kontrollsystem[^6]
+
+###### § 35a[^6] Internes Kontrollsystem
+
+<sup>1</sup> Die Direktion verfügt über ein Internes Kontrollsystem (IKS), das die wesentlichen finanzrelevanten Risiken abdeckt.
+
+<sup>2</sup> Das IKS ist ein Führungsinstrument und unterstützt:
+
+- a. die verlässliche finanzielle Berichterstattung,
+- b. die Einhaltung der massgeblichen Gesetze und Normen,
+- c. den Schutz des Staatsvermögens,
+- d. die Sicherstellung der Effektivität und Effizienz der Abläufe,
+- e. die Transparenz über Prozesse, Risiken und Kontrollen.
+
+<sup>3</sup> Im Übrigen richtet sich das IKS nach den Grundsätzen der Finanzdirektion, die diese gestützt auf § 39 der Rechnungslegungsverordnung vom 29. August 2007 (RLV)[^13] festlegt.
+
+## D.[^5] Kommunikation
 
 ###### § 36 Grundsatz
 
 Führungskräfte und Mitarbeitende kommunizieren aktiv und holen sich die für ihre Aufgabenerfüllung notwendigen Informationen (Gegenseitigkeitsprinzip).
 
-###### § 37 Information der Mitarbeitenden
+###### § 37[^5] Information der Mitarbeitenden
 
-<sup>1</sup> Die Direktion stellt den Mitarbeitenden der Direktion Informationen von allgemeinem Interesse über das Intranet zur Verfügung. Dort werden insbesondere folgende Dokumente aufgeschaltet:
+Die Direktion stellt den Mitarbeitenden der Direktion Informationen von allgemeinem Interesse über das Intranet zur Verfügung. Dort werden insbesondere folgende Dokumente aufgeschaltet:
 
-- a. Protokolle und Pendenzenliste der Geschäftsleitungssitzungen,
-- b. Informationen aus dem Direktionsrapport,
-- c. Weisungen, Richtlinien und Vorgaben, insbesondere zur Organisation, zu Querschnittaufgaben und zur Kommunikation,
-- d. vom Generalsekretariat erarbeitete Informationen und Hilfsmittel,
-- e. Veranstaltungshinweise.
-
-<sup>2</sup> Die Geschäftsleitung kann die Zugänglichkeit des Geschäftsleitungsprotokolls im Einzelfall einschränken.
+- a. Informationen aus der Leitungs- und Direktionskonferenz,
+- b. Weisungen, Richtlinien und Vorgaben, insbesondere zur Organisation, zu Querschnittaufgaben und zur Kommunikation,
+- c. vom Generalsekretariat erarbeitete Informationen und Hilfsmittel,
+- d. Veranstaltungshinweise.
 
 ###### § 38 Dienstweg
 
@@ -474,39 +495,37 @@ Führungskräfte und Mitarbeitende kommunizieren aktiv und holen sich die für i
 
 <sup>2</sup> Die Anfragen werden vertraulich behandelt.
 
-# 4. Abschnitt: Elektronischer Rechtsverkehr[^11]
+## E. Elektronischer Geschäftsverkehr[^5]
 
-###### § 40a[^11] Geltungsbereich
+###### § 40a[^5] Elektronischer Rechtsverkehr – a. Geltungsbereich
 
-Die Bestimmungen dieses Abschnitts gelten für Verwaltungseinheiten, die Verfahren durchführen, auf welche die Schweizerische Zivilprozessordnung vom 19. Dezember 2008[^12] oder die Schweizerische Strafprozessordnung vom 5. Oktober 2007[^13]
+Die Bestimmungen dieses Abschnitts über den elektronischen Rechtsverkehr gelten für Verwaltungseinheiten, die Verfahren durchführen, auf welche die Schweizerische Zivilprozessordnung vom 19. Dezember 2008[^14] oder die Schweizerische Strafprozessordnung vom 5. Oktober 2007[^15]
 
 Anwendung findet.
 
-###### § 40b[^11] Behördenadressen
+###### § 40b b. Behördenadressen
 
-<sup>1</sup> Das Generalsekretariat legt nach Rücksprache mit der betreffenden Verwaltungseinheit deren Behördenadresse gemäss Art. 5 der Verordnung über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren vom 18. Juni 2010 (VeÜ-ZSSchK)[^14] fest.
+<sup>1</sup> Das Generalsekretariat legt nach Rücksprache mit der betreffenden Verwaltungseinheit deren Behördenadresse gemäss Art. 5 der Verordnung über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren vom 18. Juni 2010 (VeÜ-ZSSV)[^16] fest.[^5]
 
 <sup>2</sup> Die Hauptabteilung LFC führt ein Verzeichnis der Behördenadressen. Sie meldet die Adressen und ihre Änderungen umgehend der Bundeskanzlei.
 
-###### § 40c[^11] Signaturberechtigte Person
+###### § 40c c. Signaturberechtigte Person
 
-<sup>1</sup> In jeder Verwaltungseinheit verfügen mindestens eine Person und eine Stellvertretung über eine qualifizierte elektronische Signatur nach Art. 7 VeÜ-ZSSchK[^14] (signaturberechtigte Personen).
+<sup>1</sup> In jeder Verwaltungseinheit verfügen mindestens eine Person und eine Stellvertretung über eine qualifizierte elektronische Signatur nach Art. 7 VeÜ-ZSSV[^16] (signaturberechtigte Personen).[^5]
 
 <sup>2</sup> Die Verwaltungseinheiten melden die signaturberechtigten Personen der Hauptabteilung LFC. Sie führt eine Liste über diese Personen.
 
-###### § 40d[^11] Elektronische Eingabe an die Verwaltung
+###### § 40d[^5] Elektronischer Schriftverkehr
 
-<sup>1</sup> Die signaturberechtigte Person prüft regelmässig, ob elektronische Eingaben eingegangen sind.
+<sup>1</sup> Die Mitarbeitenden der Direktion können Mitteilungen auf elektronischem Weg versenden und empfangen.
 
-<sup>2</sup> Erfolgt eine elektronische Eingabe, führt sie den Trägerwandel nach Art. 13 VeÜ-ZSSchK[^14] durch und stellt den Papierausdruck der zuständigen Person auf dem üblichen Postweg zu.
+<sup>2</sup> Sie können ihre Mitteilungen mit einer qualifizierten elektronischen Signatur versehen. Diese ist der eigenhändigen Unterschrift gleichgestellt, wenn sie auf einem qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im Sinne des Bundesgesetzes vom 19. Dezember 2003 über die elektronische Signatur (ZertES)[^17] beruht.
 
-###### § 40e[^11] Elektronische Zustellung durch die Verwaltung
+<sup>3</sup> Die Bestimmungen über den elektronischen Rechtsverkehr bleiben vorbehalten.
 
-<sup>1</sup> Verlangt eine Person die elektronische Zustellung von Mitteilungen gemäss Art. 9 Abs. 3 oder Art. 12 Abs. 1 VeÜ-ZSSchK[^14], bestätigt die signaturberechtigte Person mit einem Vermerk in der elektronischen Version der Mitteilung, dass diese mit der Originalversion der Mitteilung übereinstimmt. Sie übermittelt die elektronische Version der Mitteilung im Format PDF/A.
+###### § 40e[^18]
 
-<sup>2</sup> Personen, die in allen Verfahren die Mitteilungen auf elektronischem Weg wünschen (Art. 9 Abs. 3 VeÜ-ZSSchK[^14]), werden in der Geschäftskontrolle entsprechend gekennzeichnet.
-
-# 5. Abschnitt: Aussenkontakte und Medien[^3]
+# 4.[^5] Abschnitt: Aussenkontakte und Medien[^3]
 
 ###### § 41 Zuständigkeiten
 
@@ -514,7 +533,7 @@ Anwendung findet.
 
 <sup>2</sup> Die Verwaltungseinheiten äussern sich gegenüber Medien und Dritten zu Geschäften und Vorkommnissen aus ihrem Aufgabenbereich. Sie können auf in der Öffentlichkeit bereits geäusserte politische Standpunkte der Direktion Bezug nehmen.
 
-<sup>3</sup> Die Verwaltungseinheiten behandeln Gesuche um Informationszugang gemäss IDG[^6] in ihrem Aufgabenbereich. Betrifft ein Gesuch Belange der gesamten Direktion oder den Aufgabenbereich mehrerer Verwaltungseinheiten der Direktion, ist es dem Generalsekretariat zu überweisen.
+<sup>3</sup> Die Verwaltungseinheiten behandeln Gesuche um Informationszugang gemäss IDG[^8] in ihrem Aufgabenbereich. Betrifft ein Gesuch Belange der gesamten Direktion oder den Aufgabenbereich mehrerer Verwaltungseinheiten der Direktion, ist es dem Generalsekretariat zu überweisen.
 
 <sup>4</sup> In Zweifelsfällen nehmen die Verwaltungseinheiten vor der Erteilung von Auskünften an Medien und Dritte auf dem Dienstweg Rücksprache mit der Direktion.
 
@@ -542,7 +561,7 @@ Anwendung findet.
 
 <sup>4</sup> Treten Mitarbeitende der Direktion in der Öffentlichkeit auf, haben Inhalt und Erscheinung ihres Auftritts der Bedeutung der Angelegenheit und der Funktion der oder des Mitarbeitenden zu entsprechen.
 
-# 6. Abschnitt: Schlussbestimmungen[^3]
+# 5.[^5] Abschnitt: Schlussbestimmungen[^3]
 
 ###### § 45 Umsetzung
 
@@ -556,20 +575,27 @@ Diese Verordnung tritt am 1. November 2009 in Kraft.
 
 (§ 1)
 
-| Verwaltungseinheit | Gliederung |
+# Verwaltungseinheit
+
+# Gliederung
+
+## 1. Bereiche
+
+| 1.1<sup>[^5]</sup> Amt für Justizvollzug | a. Amtsleitung mit Stabsdienst b. Bewährungs- und Vollzugsdienste c. Psychiatrisch-Psychologischer Dienst d. Justizvollzugsanstalt Pöschwies e. Massnahmenzentrum Uitikon f. Untersuchungsgefängnisse Zürich g. Vollzugseinrichtungen Zürich |
 |---|---|
-| 1. Bereiche |  |
-| 1.1 Amt für Justizvollzug | a. Stabsdienst b. Bewährungs- und Vollzugsdienste c. Psychiatrisch-Psychologischer Dienst d.<sup>[^3]</sup> Justizvollzugsanstalt Pöschwies e. Massnahmenzentrum Uitikon f. Gefängnisse Kanton Zürich |
 | 1.2 Strafverfolgung Erwachsene | a. Oberstaatsanwaltschaft (OSTA) b. Allgemeine Staatsanwaltschaften (ASTA): I. Zürich-Limmat II. Zürich-Sihl III. Winterthur/Unterland IV. See/Oberland V. Limmattal/Albis c. Besondere Staatsanwaltschaften (BSTA): I. Besondere Untersuchungen und Rechtshilfe II. Betäubungsmitteldelikte und organisierte Kriminalität III. Wirtschaftsdelikte IV. Gewaltdelikte |
 | 1.3 Jugendstrafrechtspflege | a.<sup>[^3]</sup> Oberjugendanwaltschaft (OJUGA) b.<sup>[^3]</sup> Jugendanwaltschaften (JugA): I.<sup>[^3]</sup> Zürich-Stadt II. Winterthur III. Unterland IV. See/Oberland V. Limmattal/Albis |
+
+| Verwaltungseinheit | Gliederung |
+|---|---|
 | 1.4 Gemeindeamt | a. Stabsdienst b. Gemeindefinanzen c. Revisionsdienste d. Gemeinderecht e. Einbürgerungen f. Zivilstandswesen |
 
 ## 2. Fachämter
 
-| 2.1 Handelsregisteramt | a. Finanzen und Controlling b. Kundendienst und Logistik c. Sachbearbeitungen 1–3 |
-|---|---|
-| 2.2<sup>[^4]</sup> Statistisches Amt | a. Stabsdienst b. Daten und Info Management c. Analysen und Studien d. Wahlen, Abstimmungen und E-Voting e. Spezielle Projekte und Prozesse |
-| 2.3<sup>[^4]</sup> Staatsarchiv | a. Überlieferungsbildung b. Aktenerschliessung c. Individuelle Kundendienste d. Beständeerhaltung e. Editionsprojekte |
+| 2.1 Handelsregisteramt | a. b. c. | Finanzen und Controlling Kundendienst und Logistik Sachbearbeitungen 1–3 |
+|---|---|---|
+| 2.2<sup>[^5]</sup> Statistisches Amt | a. b. c. d. e. f. | Data Management Data Engineering Data Shop Analysen und Studien Befragungen und Sozialhilfestatistik Wahlen und Abstimmungen |
+| 2.3<sup>[^4]</sup> Staatsarchiv | a. b. c. d. e. | Überlieferungsbildung Aktenerschliessung Individuelle Kundendienste Beständeerhaltung Editionsprojekte |
 
 ## Anhang 2: Unselbstständige Entscheidbefugnisse
 
@@ -577,7 +603,7 @@ Diese Verordnung tritt am 1. November 2009 in Kraft.
 
 | Verwaltungseinheit | Sachbereiche mit Entscheidbefugnis im Namen der Direktion |
 |---|---|
-| Gemeindeamt | a. Antragstellung an das Eidgenössische Justiz- und Polizeidepartement betreffend erleichterte Einbürgerung und Wiedereinbürgerung, b.<sup>[^3]</sup> Beschwerdeentscheide gemäss Art. 90 Abs. 1 der eidgenössischen Zivilstandsverordnung vom 28. April 2004<sup>[^15]</sup> bei Rechtsmitteln gegen Anordnungen kommunaler Zivilstandsämter, c.<sup>[^9]</sup> Geschäfte als Aufsichtsbehörde über die Kindes- und Erwachsenenschutzbehörden. |
+| Gemeindeamt | a. Antragstellung an das Eidgenössische Justiz- und Polizeidepartement betreffend erleichterte Einbürgerung und Wiedereinbürgerung, b.<sup>[^3]</sup> Beschwerdeentscheide gemäss Art. 90 Abs. 1 der eidgenössischen Zivilstandsverordnung vom 28. April 2004<sup>[^19]</sup> bei Rechtsmitteln gegen Anordnungen kommunaler Zivilstandsämter, c.<sup>[^11]</sup> Geschäfte als Aufsichtsbehörde über die Kindes- und Erwachsenenschutzbehörden. |
 
 ## Anhang 3: Allgemeine Ausgabenkompetenzen
 
@@ -603,11 +629,10 @@ Diese Verordnung tritt am 1. November 2009 in Kraft.
 | Nr. | Erlass | Norm | Ausgabenkompetenz (in Franken) |
 |---|---|---|---|
 | LS 132.1<sup>[^4]</sup> | Finanzausgleichsgesetz – Ressourcenzuschuss | § 12 | unbegrenzt |
-|  | –Demografischer Sonderlastenausgleich | § 19 | unbegrenzt |
+|  | – Demografischer Sonderlastenausgleich | § 19 | unbegrenzt |
 |  | – Geografisch-topografischer Sonderlastenausgleich – Individueller Sonderlastenausgleich – Zentrumslastenausgleich | § 22 § 25 §§ 29 und 30 | unbegrenzt unbegrenzt unbegrenzt |
 |  | – Übergangsausgleich | § 37 | unbegrenzt |
-| LS 161 | Gesetz über die politischen Rechte – Druck von Wahl- und Abstimmungsunterlagen | §§ 60 f.; § 95 | – einmalig bis 1 Mio. – wiederkehrend bis 200 000 |
-| LS 321 | Kantonale Strafprozessordnung – Kosten einer Strafuntersuchung | §§ 20 ff. | unbegrenzt |
+| LS 161<sup>[^5]</sup> | Gesetz über die politischen Rechte – Druck von Wahl- und Abstimmungsunterlagen | §§ 60 ff.; § 95 | – einmalig bis 1 Mio. – wiederkehrend bis 200 000 |
 | SR 312.0 | Schweizerische Strafprozessordnung – Kosten einer Strafuntersuchung | Art. 299 ff.; Art. 308 ff. | unbegrenzt |
 | LS 331 | Straf- und Justizvollzugsgesetz – Kosten des Vollzugs einer strafrechtlichen Sanktion gegenüber einer erwachsenen Person – Kosten des Vollzugs von Schutzmassnahmen und Strafen gemäss Jugendstrafrecht | §§ 14 ff. §§ 33 ff. | unbegrenzt unbegrenzt |
 | LS 341 | Einführungsgesetz zum Opferhilfegesetz – Entschädigung und Genugtuung an Opfer | §§ 8 ff. | – einmalig bis 1 Mio. – wiederkehrend bis 200 000 |
@@ -617,15 +642,19 @@ Diese Verordnung tritt am 1. November 2009 in Kraft.
 [^2]: LS 172.11.
 [^3]: Fassung gemäss Vfg. vom 9. Dezember 2010 (OS 66, 6; ABl 2010, 3096). In Kraft seit 1. Januar 2011.
 [^4]: Fassung gemäss Vfg. vom 16. Januar 2012 (OS 67, 77; ABl 2012, 129). In Kraft seit 1. Januar 2012.
-[^5]: LS 172.16.
-[^6]: LS 170.4.
-[^7]: LS 611.
-[^8]: LS 175.2.
-[^9]: Fassung gemäss Vfg. vom 21. Januar 2013 (OS 68, 125; ABl 2013-02-01). In Kraft seit 1. Januar 2013.
-[^10]: LS 611.2.
-[^11]: Eingefügt durch Vfg. vom 9. Dezember 2010 (OS 66, 6; ABl 2010, 3096). In Kraft seit 1. Januar 2011.
-[^12]: SR 272.
-[^13]: SR 312.0.
-[^14]: SR 272.1.
-[^15]: SR 211.112.2.
-[^16]: SR 210.
+[^5]: Fassung gemäss Vfg. vom 20. Mai 2014 (OS 69, 301; ABl 2014-06-06). In Kraft seit 1. August 2014.
+[^6]: Eingefügt durch Vfg. vom 20. Mai 2014 (OS 69, 301; ABl 2014-06-06). In Kraft seit 1. August 2014.
+[^7]: LS 172.16.
+[^8]: LS 170.4.
+[^9]: LS 611.
+[^10]: LS 175.2.
+[^11]: Fassung gemäss Vfg. vom 21. Januar 2013 (OS 68, 125; ABl 2013-02-01). In Kraft seit 1. Januar 2013.
+[^12]: LS 611.2.
+[^13]: LS 611.1.
+[^14]: SR 272.
+[^15]: SR 312.0.
+[^16]: SR 272.1.
+[^17]: SR 943.03. Eingefügt durch Vfg. vom 9. Dezember 2010 (
+[^18]: Aufgehoben durch Vfg. vom 20. Mai 2014 (OS 69, 301; ABl 2014-06-06). In Kraft seit 1. August 2014.
+[^19]: SR 211.112.2.
+[^20]: OS 66, 6; ABl 2010, 3096). In Kraft seit 1. Januar 2011.
