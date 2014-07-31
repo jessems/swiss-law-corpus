@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/114978/fr"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/114981/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -513,71 +513,10 @@ pas prise en compte. [Teneur du 27. 5. 2011]
 4 Quiconque ne remplit pas une nouvelle fois les conditions de promotion est exclu des cours.
 5 Dans des cas motivés, la direction d'école peut autoriser des exceptions aux alinéas 2 à 4.
 
-2.4.3 Examen de diplôme [Introduit le 15. 1. 2008]
-Art. 33a [Introduit le 15. 1. 2008]
+2.4.3 ... [Abrogé le 18. 6. 2013]
+Art. 33a à 33i
 
-Dispositions générales
-1 La formation de trois ans en école supérieure de commerce est sanctionnée par un examen de diplôme.
-2 Les dispositions relatives aux branches d’examen et à la durée des examens dans les divers
-
-établissements figurent à l’annexe 1.
-3 Les dispositions de l’OFOP concernant la procédure de qualification sont applicables par analogie, sauf
-
-prescription contraire de la présente sous-section.
-Art. 33b [Introduit le 15. 1. 2008]
-Commission d’examen, composition et tâches
-Le conseil d’école ou une commission d’examen conforme au règlement d’école surveille les examens,
-statue sur leur résultat et délivre les diplômes.
-Art. 33c [Introduit le 15. 1. 2008]
-Branches de diplôme
-Comptent pour le diplôme les branches fondamentales, la branche spécifique, les branches
-complémentaires choisies et les branches choisies dans l’enseignement professionnel.
-Art. 33d [Introduit le 15. 1. 2008]
-Notes d’école
-Les notes de bulletin des deux derniers semestres au cours desquels la branche a été enseignée forment
-les notes d’école.
-Art. 33e [Introduit le 15. 1. 2008]
-Calcul des notes de diplôme
-1 Les notes d’examens écrits et oraux sont exprimées en points et demi-points.
-2 La note de diplôme correspond à la moyenne arithmétique des deux notes d’école et des deux notes
-
-d’examen. Elle est arrondie au point ou au demi-point près.
-3 Si l’examen est uniquement écrit ou uniquement oral, cette note compte double.
-4 La note de diplôme pour toutes les branches sans examen correspond à la moyenne arithmétique des
-
-deux notes d’école. Elle est arrondie au point ou au demi-point près.
-Art. 33f [Introduit le 15. 1. 2008]
-Note générale
-La note générale correspond à la moyenne arithmétique de toutes les notes de diplôme, arrondie à une
-décimale près.
-Art. 33g [Introduit le 15. 1. 2008]
-Réussite de l’examen et notification
-1 L’examen de diplôme est réussi si
-
-a
-
-la note générale est d’au moins 4,0,
-
-b
-
-le nombre de notes de diplôme insuffisantes ne dépasse pas trois, et
-
-c
-
-l’écart entre les notes de diplôme insuffisantes et la note 4,0 ne dépasse pas 2,0 au total.
-
-2 La direction d’école notifie les résultats d’examen assortis d’un bulletin des notes et de l’indication des
-
-voies de droit, au nom du conseil d’école ou de la commission d’examen.
-Art. 33h [Introduit le 15. 1. 2008]
-Répétition de l’examen
-Quiconque ne réussit pas l’examen peut en règle générale le répéter une fois après une année.
-Art. 33i [Introduit le 15. 1. 2008]
-Diplôme d’école supérieure de commerce
-Quiconque a réussi l’examen de diplôme reçoit le diplôme d’école supérieure de commerce. Celui-ci est
-
-signé par le chef ou la cheffe de l’Office de l’enseignement secondaire du 2e degré et de la formation
-professionnelle et par le président ou la présidente de la commission d’examen ou du conseil d’école.
+... [Abrogés le 18. 6. 2013]
 2.4a Ecoles moyennes d'informatique [Introduit le 18. 6. 2013]
 Art. 33k [Introduit le 18. 6. 2013]
 Admission
@@ -1016,25 +955,16 @@ indiquant les voies de droit.
 2.6.2 Admission en école de maturité professionnelle pour les professionnels qualifiés (EMP 2)
 Art. 46
 EMP 2 commerciale
-1 Est admis sans examen dans une EMP 2 commerciale quiconque
+1 Est admis sans examen dans une EMP 2 commerciale quiconque obtient une moyenne d'au moins 4,8
 
-a
+dans le bulletin de 5e semestre d'une école professionnelle ou d'une école supérieure de commerce en
+allemand, français et anglais ainsi qu'en économie et société (compte double) et n'a aucune note
+insuffisante dans ces branches. [Teneur du 18. 6. 2013]
+2 Dans les branches visées à l'alinéa 1 dans lesquelles la note obtenue est égale ou inférieure à 4,5, le
 
-obtient une moyenne d’au moins 4,8 dans le bulletin d’école professionnelle de 5e semestre en
-allemand, français, anglais et économie et société (compte double) et aucune note insuffisante
-dans ces branches ou
-
-b
-
-obtient une moyenne d’au moins 4,8 dans le bulletin de 5e semestre de l’école supérieure de
-commerce en allemand, français, anglais, comptabilité et sciences économiques (droit, économie
-d’entreprise, économie publique) et aucune note insuffisante dans ces branches.
-
-2 Dans les branches visées à l’alinéa 1 dans lesquelles la note obtenue est égale ou inférieure à 4,5, le
-
-candidat ou la candidate doit passer un examen d’admission. Est admis quiconque obtient au moins la
-note 4 dans chaque branche d’examen.
-3 Pour les groupes de professions apparentés, la direction d’école statue sur l’admission sans examen et
+candidat ou la candidate doit passer un examen d'admission. Est admis quiconque obtient au moins la
+note 4 dans chaque branche d'examen.
+3 Pour les groupes de professions apparentés, la direction d'école statue sur l'admission sans examen et
 
 sur les branches à examiner.
 Art. 47
@@ -1042,11 +972,11 @@ Autres types de maturité professionnelle
 1 Est admis sans examen quiconque a suivi avec succès le cours de culture générale étendue et
 
 commence l’école de maturité professionnelle au plus tard dans les trois années qui suivent ce cours et
-
 quiconque est admis sans examen dans une EMP 2 commerciale.
 2 L’admission en EMP 2 dans une autre orientation suppose la réussite d’un examen d’admission dans
 
 les disciplines suivantes, avec la pondération suivante: [Alinéa 2 selon teneur du 15. 1. 2008]
+
 Branche
 
 MP techn.
@@ -1165,7 +1095,6 @@ temps partiel à partir du second semestre.
 branches. Le fait de ne pas remplir cette condition revient à ne pas remplir les conditions de promotion. La
 direction de l’école statue sur les exceptions.
 2.6.4 Examen de maturité professionnelle (EMP)
-
 Art. 52
 Admission
 1 Est admis à l'examen de maturité professionnelle quiconque
@@ -1228,10 +1157,10 @@ Langue d’examen
 La langue d’examen correspond à celle dans laquelle a été dispensé l’enseignement. Pour les cours
 donnés en deux langues, le candidat ou la candidate peut choisir la langue dans laquelle il ou elle souhaite
 passer l’examen.
-
 Art. 59
 Conservation des travaux d’examen
 Les travaux écrits et les procès-verbaux des examens oraux sont conservés par l’école jusqu’à
+
 l’expiration du délai de recours ou jusqu’à ce que le règlement d’éventuels recours soit entré en force.
 Art. 60
 Examen de MP en ESC
@@ -1255,14 +1184,13 @@ rédigé dans la branche «travaux pratiques». [Introduit le 15. 1. 2008]
 Art. 61
 Absence aux examens et irrégularités durant les examens
 Les dispositions de l’article 83 OFOP sont applicables par analogie.
-Art. 62
-Echec à l’examen de MP commerciale
-1 En cas d’échec à l’examen de MP commerciale, il est possible de prendre les notes de branche de MP
+Art. 62 [Teneur du 18. 6. 2013]
+Echec à l'examen de MP commerciale
+1 En cas d'échec à l'examen de MP commerciale, il est possible de prendre les notes de branche de MP
 
-comme notes de branche de l’examen de fin d’apprentissage (EFA) ou comme notes de diplôme d’ESC.
-2 Quiconque remplit les critères de réussite de l’EFA ou des examens de diplôme d’ESC obtient le
+comme notes de branche de l'examen de fin d'apprentissage (EFA).
+2 Quiconque remplit les critères de réussite de l'EFA obtient le certificat fédéral de capacité (CFC).
 
-certificat fédéral de capacité (CFC) ou le diplôme d’ESC.
 Art. 63
 Répétition des examens
 1 La répétition de l’examen de maturité professionnelle est régie par l’article 29 de l’ordonnance sur la
@@ -1283,7 +1211,6 @@ Art. 65
 Responsables des examens
 Le ou la responsable des examens de la Section de la formation en entreprise de l'Office de
 l'enseignement secondaire du 2e degré et de la formation professionnelle
-
 a
 
 assure le secrétariat de la Commission cantonale d'examen;
@@ -1370,11 +1297,11 @@ Procédure de qualification en culture générale
 
 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation
 professionnelle initiale [RS 412.101.241] ainsi que par les dispositions figurant ci-après.
-
 2 Les enseignants et les enseignantes sont responsables de la préparation, de l'évaluation et de la
 
 conduite de la procédure de qualification en culture générale. Ils font appel si nécessaire à des experts et
 des expertes.
+
 Art. 70a [Teneur du 27. 5. 2011]
 2. Note d'école [Teneur du 27. 5. 2011]
 1 La note d'école correspond à la moyenne des notes semestrielles obtenues dans les domaines
@@ -1743,8 +1670,8 @@ e
 les coûts de l'offre pour le canton.
 
 4. Orientation professionnelle et personnelle [Teneur du 27. 5. 2011]
-
 Art. 82
+
 ... [Abrogé le 18. 6. 2013]
 Art. 83 [Teneur du 18. 6. 2013]
 Offre élargie
@@ -1983,7 +1910,6 @@ bernoise. [Anciens alinéas 3 à 5]
 principales de MP sont indemnisés selon les dispositions cantonales relatives aux indemnités journalières
 et de déplacement des membres des commissions cantonales. [Anciens alinéas 3 à 5]
 Art. 94
-
 4. Corps enseignant
 1 La collaboration des enseignants et des enseignantes en tant qu’examinateurs et examinatrices ou en
 
@@ -2058,7 +1984,7 @@ continuent leur formation selon le nouveau droit. Les modules de formation manqu
 3. Les élèves de la dernière volée ayant débuté la formation selon l'ancien droit qui échouent à
 l'examen de diplôme répètent cet examen selon l'ancien droit.
 18.6.2013 OD
-ROB 13–57; en vigueur dès le 1. 8. 2013 et le 1. 1. 2014
+ROB 13–57; en vigueur dès le 1. 8. 2013, le 1. 1. 2014 et le 1. 8. 2014
 Dispositions transitoires
 
 1. Est admis sans examen dans une EMP 2 commerciale au 1er août 2013
