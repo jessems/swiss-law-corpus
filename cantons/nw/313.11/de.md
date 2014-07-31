@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "313.11"
 title: "Vollzugsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/181143/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/181145/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32126"
 format: "pdf"
 ---
@@ -362,8 +362,8 @@ jede Absenz, deren Entschuldigung von der Klassenlehrperson oder der Schulleitun
 wurde.
 2 Bei unentschuldigten Absenzen trifft die Klassenlehrperson disziplinarische Massnahmen gemäss Art. 32 Abs. 1
 
-kBBG 2 ; vorbehalten bleiben Massnahmen der Schulleitung oder des Amtes gemäss Art. 32 Abs. 2 und 3 kBBG 2
-sowie die Einreichung eines Strafantrages gemäss § 60.
+kBBG 2 ; vorbehalten bleiben Massnahmen der Schulleitung oder des Amtes gemäss Art. 32 Abs. 2 und 3 kBBG sowie
+die Einreichung eines Strafantrages gemäss § 60.
 3.
 
 Unterricht
@@ -400,6 +400,15 @@ Disziplin
 
 Die Schulleitung und die Lehrpersonen benachrichtigen spätestens bei wiederholten disziplinarischen Verstössen den
 Anbieter der Bildung in beruflicher Praxis sowie die Inhaber der elterlichen Sorge.
+§ 29a
+
+Unregelmässigkeiten bei Prüfungen 10
+
+1 Die Benützung unerlaubter Hilfsmittel sowie andere Unregelmässigkeiten führen zu einer Bewertung der Prüfung mit
+der Note 1 (sehr schwach).
+2 Liegt lediglich der Verdacht einer Unregelmässigkeit vor, hat die Lernende oder der Lernende die Prüfung mit neuen
+Aufgaben zu wiederholen.
+
 4.
 
 Lehrpersonen
@@ -437,7 +446,6 @@ Lehrpersonen ohne Unterrichtserfahrung auf der Sekundarstufe II in den Beruf ein
 2.
 
 neue Lehrpersonen in den Schulbetrieb zu integrieren.
-
 2 Das Verfahren und die Aufgaben des Mentorats werden im Qualitätskonzept geregelt.
 
 5.
@@ -620,8 +628,8 @@ Nachholbildung
 
 1 Das Amt sorgt im Rahmen der regionalen Koordination für den Zugang zur Nachholbildung.
 2 Es prüft die Voraussetzungen, welche die Lernenden mitbringen müssen und legt die noch zu erbringenden
-Lernleistungen fest.
 
+Lernleistungen fest.
 II.
 
 HÖHERE BERUFSBILDUNG
@@ -632,21 +640,18 @@ Höhere Fachschulen
 
 1 Bildungsgänge an einer höheren Fachschule bedürfen einer eidgenössischen Anerkennung.
 2 Anerkennungsgesuche betreffend Bildungsangebote von nicht gesamtschweizerisch tätigen Organisationen der
-
 Arbeitswelt sind dem Amt einzureichen.
+
 § 49
 
-Vorbereitungsangebote für eidgenössische
-Berufs- und höhere Fachprüfungen
+Vorbereitungsangebote für eidgenössische Berufs- und höhere Fachprüfungen
 
 Berufsverbände, weitere Bildungsinstitutionen sowie die Berufsfachschule können Vorbereitungskurse für
 eidgenössische Berufs- und höhere Fachprüfungen anbieten.
 III.
-
-WEITERBILDUNG
-
 § 50
 
+WEITERBILDUNG
 Aufgaben
 
 1 Das Amt fördert die Weiterbildung durch Information und Beiträge im Rahmen der verfügbaren Mittel.
@@ -773,14 +778,12 @@ Diese betragen höchstens 50 Prozent der anerkannten Kosten.
 
 5. Projekte
 
-Der Kanton kann im Rahmen der verfügbaren Mittel Beiträge an Pilotprojekte gemäss Art. 14 kBBG entrichten. Diese
+Der Kanton kann im Rahmen der verfügbaren Mittel Beiträge an Pilotprojekte gemäss Art. 14 kBBG 2 entrichten. Diese
 decken höchstens 60 Prozent der anerkannten Kosten.
 VII.
-
-STRAF-, ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
 § 60
 
+STRAF-, ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
 Strafantrag
 
 Die Berufsbildungskommission ist zuständig, bei Verstössen gemäss Art. 38 kBBG 2 beim Verhöramt einen Strafantrag
@@ -836,8 +839,12 @@ SR 412.101
 
 8
 
-NG 313.112, A 2003, 112
+A 2003, 1395
 
 9
 
 Fassung gemäss Regierungsratsbeschluss vom 13. Juli 2010, A 2010, 1382, in Kraft seit 1. August 2010
+
+10
+
+Fassung gemäss Regierungsratsbeschluss vom 1. Juli 2014, A 2014, 1281; in Kraft seit 1. August 2014
