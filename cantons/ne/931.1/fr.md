@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "931.1"
 title: "Loi sur les mines et les carrières"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/59442/fr"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/59444/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11251"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les mines et les carrières (LMiCa)1)
 
 Etat au
 er
-1 août 2013
+1 août 2014
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 664 du code civil suisse2);
@@ -308,9 +308,19 @@ faire faire à leur frais les travaux nécessaires.
 Art. 34 Les dispositions des articles 20, 21, 24 et 25 sont applicables par
 analogie aux carrières en galerie.
 
+TITRE IIA
+Moratoire en matière de forages10)
+Art. 34a11) 1Dans le cadre de permis de recherche ou d'octroi de concessions,
+aucun forage destiné à la recherche ou à l'extraction d'hydrocarbures n'est
+autorisé avant le 30 juin 2024.
+2
+
+Par hydrocarbures, on entend le pétrole et le gaz naturel sous toutes les
+formes dans lesquelles ils peuvent être présents dans le sol.
+
 TITRE III
 Sanction pénale et clause abrogatoire
-Art. 3510) Celui qui, intentionnellement ou par négligence, aura contrevenu à
+Art. 3512) Celui qui, intentionnellement ou par négligence, aura contrevenu à
 la présente loi ou à ses dispositions d'exécution, sera passible de l'amende
 jusqu'à 40.000 francs.
 Art. 36 Sont abrogés:
@@ -322,11 +332,23 @@ l'exploitation des mines d'asphalte et des carrières en galerie;
 d'utilité publique.
 Art. 37 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, après les
 formalités du référendum, à la promulgation et à l'exécution de la présente loi.
+Disposition transitoire à la modification du 30 avril 201413)
+L'article 34a est applicable à tous les permis de recherche délivrés et à toutes
+les concessions existantes au moment de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 9 juillet 1935, avec effet immédiat.
 
 10)
 
-6
+er
 
+Introduit par L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1 août 2014
+er
+Introduit par L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1 août 2014
+12)
 Teneur selon L du 20 mars 1972 et L du 2 novembre 2010 (FO 2010 N° 45)
+13)
+FO 2014 N° 20
+11)
+
+6
