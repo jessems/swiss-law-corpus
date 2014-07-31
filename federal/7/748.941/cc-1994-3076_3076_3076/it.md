@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076"
 title: "Ordinanza del DATEC del 24 novembre 1994 sulle categorie speciali di aeromobili (OACS)"
 short: "OACS"
 lang: "it"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20130201-it-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20140801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20140801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle categorie speciali di aeromobili
 748.941
 
 (OACS)1
-del 24 novembre 1994 (Stato 1° febbraio 2013)
+del 24 novembre 1994 (Stato 1° agosto 2014)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
 comunicazioni (DATEC)2,
@@ -128,7 +128,7 @@ Nuovo testo giusta il n. I dell’O del DATEC del 16 gen. 2013, in vigore dal 1�
 Nuovo testo giusta il n. I dell’O del DATEC del 16 gen. 2013, in vigore dal 1° feb. 2013
 (RU 2013 313).
 
-Categorie speciali di aeromobili
+Categorie speciali di aeromobili. O del DATEC
 
 748.941
 
@@ -190,9 +190,7 @@ Assicurazione responsabilità civile
 1 La responsabilità civile verso terzi a terra dev’essere garantita dall’esercente con
 
 una copertura assicurativa di almeno un milione di franchi.
-2 Se l’esercente è domiciliato all’estero, è sufficiente, per effettuare voli in Svizzera,
 
-che egli sia coperto da un’assicurazione responsabilità civile conclusa all’estero a
 10
 11
 
@@ -206,6 +204,9 @@ RS 748.121.11
 
 Aviazione
 
+2 Se l’esercente è domiciliato all’estero, è sufficiente, per effettuare voli in Svizzera,
+
+che egli sia coperto da un’assicurazione responsabilità civile conclusa all’estero a
 suo nome, a condizione che la copertura sia dello stesso ammontare e che l’assicurazione copra anche le pretese di terzi in Svizzera.
 3 L’utilizzatore di un aliante da pendio deve recare seco l’attestato dell’assicurazione
 
@@ -252,18 +253,20 @@ Categorie
 dute ascensionali, palloni frenati, palloni liberi e aeromodelli di peso superiore a
 30 kg, necessita dell’autorizzazione dell’UFAC. L’UFAC stabilisce in ogni singolo
 caso le condizioni d’ammissione e di utilizzazione.
-2 La responsabilità civile verso terzi a terra dev’essere garantita dall’esercente con
 
-una copertura assicurativa di almeno un milione di franchi.
 12
 
 4
 
 RS 748.121.11
 
-Categorie speciali di aeromobili
+Categorie speciali di aeromobili. O del DATEC
 
 748.941
+
+2 La responsabilità civile verso terzi a terra dev’essere garantita dall’esercente con
+
+una copertura assicurativa di almeno un milione di franchi.
 
 Sezione 7:
 Aeromobili senza occupanti, di peso inferiore o uguale a 30 kg
@@ -310,9 +313,12 @@ ad una distanza inferiore a 5 km dalle piste di un aerodromo civile o militare;
 b.
 
 nelle zone di controllo (CTR), ad un’altezza superiore a 150 m sopra il
-suolo.
+suolo;
 
-Art. 1814
+c.14 ad una distanza inferiore a 100 m dagli assembramenti di persone all’aperto,
+sempre che non si tratti di manifestazioni aeronautiche pubbliche ai sensi
+dell’articolo 4.
+Art. 1815
 
 Eccezioni alle restrizioni
 
@@ -320,33 +326,33 @@ Eccezioni alle restrizioni
 
 a.
 
-alle restrizioni previste agli articoli 15 lettera b, 16 lettera b e 17 capoverso 2: l’organo di controllo della circolazione aerea o la direzione
-dell’aerodromo;
-
-b.
-
-alle restrizioni previste agli articoli 15 lettera a, 16 lettera a e 17 capoverso 1:
-l’UFAC.
-
-2 Tali eccezioni possono essere autorizzate solamente se gli altri utenti dello spazio
-
-aereo e terzi a terra non sono messi in pericolo.
-3 L’autorizzazione può sottostare a condizioni.
-
 13
 14
+15
 
+alle restrizioni previste agli articoli 15 lettera b, 16 lettera b e 17 capoverso 2: l’organo di controllo della circolazione aerea o la direzione
+dell’aerodromo;
 Nuovo testo giusta il n. I dell’O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
 (RU 2009 5399).
+Introdotta dal n. I dell’O del DATEC del 30 giu. 2014, in vigore dal 1° ago. 2014
+(RU 2014 2315).
 Nuovo testo giusta il n. I dell’O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
 (RU 2009 5399).
 
 5
 
 748.941
-Art. 19
 
 Aviazione
+
+b.16 alle restrizioni previste agli articoli 15 lettera a, 16 lettera a e 17 capoversi 1
+e 2 lettera c: l’UFAC.
+2 Tali eccezioni possono essere autorizzate solamente se gli altri utenti dello spazio
+
+aereo e terzi a terra non sono messi in pericolo.
+3 L’autorizzazione può sottostare a condizioni.
+
+Art. 19
 
 Diritto cantonale
 
@@ -383,10 +389,24 @@ gli aeromodelli il cui peso è inferiore a 0,5 kg.
 
 responsabilità civile.
 
-Sezione 7a:15 Disposizione penale
+Sezione 7a:17 Disposizione penale
 Art. 20a
 Chi viola uno degli obblighi di cui all’articolo 10 è punito in virtù dell’articolo 91
 capoverso 1 lettera i LNA.
+
+16
+17
+
+6
+
+Nuovo testo giusta il n. I dell’O del DATEC del 30 giu. 2014, in vigore dal 1° ago. 2014
+(RU 2014 2315).
+Introdotta dal n. I 8 dell’O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
+
+Categorie speciali di aeromobili. O del DATEC
+
+748.941
 
 Sezione 8: Disposizioni finali
 Art. 21
@@ -394,35 +414,19 @@ Art. 21
 Diritto previgente: abrogazione
 
 Sono abrogate:
-
-15
-16
-17
-
-6
-
 a.
 
-l’ordinanza del 14 marzo 198816 sugli alianti da pendio e taluni altri aeromobili;
+l’ordinanza del 14 marzo 198818 sugli alianti da pendio e taluni altri aeromobili;
 
 b.
 
-l’ordinanza del 14 marzo 198817 sulle restrizioni applicabili a taluni apparecchi volanti e proiettili.
-
-Introdotta dal n. I 8 dell’O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1155).
-[RU 1988 549]
-[RU 1988 554, 1992 548]
-
-Categorie speciali di aeromobili
+l’ordinanza del 14 marzo 198819 sulle restrizioni applicabili a taluni apparecchi volanti e proiettili.
 
 Art. 22
 
-748.941
-
 Diritto vigente: modifica
 
-…18
+…20
 Art. 23
 
 Disposizione transitoria
@@ -436,7 +440,11 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
 18
+19
+20
 
+[RU 1988 549]
+[RU 1988 554, 1992 548]
 Le mod. possono essere consultate alla RU 1994 3076.
 
 7
