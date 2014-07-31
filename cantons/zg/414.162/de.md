@@ -1,19 +1,19 @@
 ---
 jurisdiction: "ZG"
 number: "414.162"
-title: "Absenzenordnung für das Kantonale Gymnasium Menzingen"
+title: "Absenzenordnung für die Kantonsschule Menzingen"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.162/versions/1169/show_as_json"
+version: "2014-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.162/versions/1347/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21542"
 format: "lexwork"
 ---
 
 414.162
 
-Absenzenordnung für das Kantonale Gymnasium Menzingen
+Absenzenordnung für die Kantonsschule Menzingen \*
 
-Vom 7. Juni 2013 (Stand 1. August 2013)
+Vom 7. Juni 2013 (Stand 1. August 2014)
 
 Die Schulkommission der Kantonalen Mittelschulen des Kantons Zug,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Absenzenordnung gilt für die Schülerinnen und Schüler des Kantonalen Gymnasiums Menzingen.
+<sup>1</sup> Diese Absenzenordnung gilt für die Schülerinnen und Schüler der Kantonsschule Menzingen. \*
 
 ###### § 2 Pflichten
 
@@ -129,7 +129,7 @@ beschliesst:
 
 ###### § 14 Disziplinarische Massnahmen
 
-<sup>1</sup> Unentschuldigte Absenzen und weitere Verstösse gegen die Absenzenordnung haben disziplinarische Massnahmen zur Folge. Diese richten sich nach der Disziplinarordnung des Kantonalen Gymnasiums Menzingen[^2].
+<sup>1</sup> Unentschuldigte Absenzen und weitere Verstösse gegen die Absenzenordnung haben disziplinarische Massnahmen zur Folge. Diese richten sich nach der Disziplinarordnung der Kantonsschule Menzingen[^2]. \*
 
 # 6. Schlussbestimmung
 
@@ -144,12 +144,18 @@ GS 2013/025
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 07.06.2013 | 01.08.2013 | Erlass | Erstfassung | GS 2013/025 |
+| 24.06.2014 | 01.08.2014 | Erlasstitel | geändert | GS 2014/033 |
+| 24.06.2014 | 01.08.2014 | § 1 Abs. 1 | geändert | GS 2014/033 |
+| 24.06.2014 | 01.08.2014 | § 14 Abs. 1 | geändert | GS 2014/033 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.06.2013 | 01.08.2013 | Erstfassung | GS 2013/025 |
+| Erlasstitel | 24.06.2014 | 01.08.2014 | geändert | GS 2014/033 |
+| § 1 Abs. 1 | 24.06.2014 | 01.08.2014 | geändert | GS 2014/033 |
+| § 14 Abs. 1 | 24.06.2014 | 01.08.2014 | geändert | GS 2014/033 |
 
 [^1]: BGS 414.11
 [^2]: BGS 414.161
