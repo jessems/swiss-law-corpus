@@ -1,20 +1,17 @@
 ---
 jurisdiction: "NW"
 number: "313.24_Anhang"
-title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Anhang: Schuljahr 2013/2014)"
+title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Anhang: Schuljahr 2014/2015)"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/68620/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/68621/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13391"
 format: "pdf"
 ---
 
-313.24_Anhang Anhang zur Berufsfachschulvereinbarung / Schuljahr 2013/2014*
-*
-
-Entscheid der Konferenz der Vereinbarungskantone BFSV vom 28. Oktober 2011, Inkrafttreten per 1. August
-
-2013
+313.24_Anhang Anhang zur Berufsfachschulvereinbarung / Schuljahr 2014/2015*
+* Entscheid der Konferenz der Vereinbarungskantone BFSV vom 26. Oktober 2012, A 2014, 1292; Inkrafttreten
+per 1. August 2014
 1.
 
 Angebote und Tarife
@@ -28,82 +25,53 @@ Brückenangebote
 Schulischer Anteil
 1–2,5 Tage pro Woche
 
-7'500
+Hinweise
 
 Schulischer Anteil
 3–5 Tage pro Woche
-
-14'700
-
 Berufsfachschule
 
-Hinweise
-
-Tarif 1 pro Schuljahr
+Berufsmaturität nach der Lehre
 
 Einzeljahreslektion 2
 
 1–7 Jahreslektionen
 
-930 pro Jahreslektion
-
 Teilzeit 3
 
-Duale Lehre (1–2 Tage), mit
-oder ohne lehrbegleitende
-Berufsmaturität
-Nachholbildung (inkl.
-individuelle Begleitung EBA)
-
-7'500
-
-3
+Duale Lehre (1–2 Tage), mit oder ohne
+lehrbegleitende Berufsmaturität
+Nachholbildung (inkl. individuelle
+Begleitung EBA) 3
 
 Vollzeit
 
-Berufsmaturität nach der
-Lehre
-
-Überbetriebliche Kurse
-(üK)
-
-14'700
+Lehrwerkstätten HMS, Basislehrjahr (inkl.
+ÜK und individuelle Begleitung EBA)
 
 Vollzeit 1 Jahr 4
+berufsbegleitend 2 Jahre 4
 
-14'700
+Überbetriebliche Kurse (üK)
 
-berufsbegleitend
-2 Jahre 4
+Pauschale pro üK-Teilnehmertag
 
-7'500
-
-Pauschale pro üKTeilnehmertag
-
-Interkantonale Fachkurse
-(IFK)
+Interkantonale Fachkurse (IFK)
 Qualifikationsverfahren 5
 
-Lehrwerkstätten HMS,
-Basislehrjahr (inkl. ÜK und
-individuelle Begleitung EBA)
-
 Klärung durch SBBK (Art. 6)
 Klärung durch SBBK (Art. 6)
 
-Pauschale für
-administrativen Aufwand
+Pauschale für administrativen
+Aufwand
 
-Reguläres Verfahren gemäss 150 pro
-Art. 30 BBV
-Qualifikationsverfahren
+Reguläres Verfahren
+gemäss Art. 30 BBV
 
-Teilpauschalen pro Phase Validierungsverfahren
-6
-gemäss Art. 31 BBV
+Teilpauschalen pro Phase 6
 
-Maximal 7'500 pro
 Validierungsverfahren
+gemäss Art. 31 BBV
 
 In diesen Beiträgen ist ein pauschaler Infrastrukturaufwand in der Höhe von 10% der Nettobetriebskosten enthalten
 (gemäss Artikel 5 Absatz 2 litera b).
@@ -115,7 +83,7 @@ Stichdatum für die Ermittlung der Schülerzahl ist der 15. November.
 Endnoten
 1
 
-Die Basis für die Beiträge bilden die Ergebnisse der Erhebung des BBT für die Jahre 2008 bis 2010.
+Die Basis für die Beiträge bilden die Ergebnisse der Erhebung des BBT für die Jahre 2009 bis 2011.
 
 2
 
@@ -129,7 +97,7 @@ geregelt.
 
 4
 
-Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer 14'700.–).
+Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer 13'200.–).
 
 5
 
