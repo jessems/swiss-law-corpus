@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.161"
 title: "Disziplinarordnung für die Kantonsschule Menzingen"
 lang: "de"
-version: "2007-10-01"
-source: "https://www.lexfind.ch/tolv/112027/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/112029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20793"
 format: "pdf"
 ---
@@ -13,19 +13,18 @@ Kanton Zug
 
 414.161
 
-Disziplinarordnung für das Kantonale Gymnasium
-Menzingen
-Vom 24. September 2007 (Stand 1. Oktober 2007)
+Disziplinarordnung für die Kantonsschule Menzingen *
+Vom 24. September 2007 (Stand 1. August 2014)
 
-Die Schulkommission der Kantonsschule Zug und des Kantonalen Gymnasiums Menzingen,
+Die Schulkommission der Kantonalen Mittelschulen des Kantons Zug,
 gestützt auf § 4 Abs. 4 Bst. c des Gesetzes über die kantonalen Schulen vom
 27. September 19901),
 beschliesst:
 § 1
 Zweck
 1
-Zur Sicherstellung eines geordneten und zielgerichteten Schulbetriebes am
-Kantonalen Gymnasium Menzingen wird eine Disziplinarordnung erlassen.
+Zur Sicherstellung eines geordneten und zielgerichteten Schulbetriebs an
+der Kantonsschule Menzingen wird eine Disziplinarordnung erlassen. *
 § 2
 Verstösse
 1
@@ -48,6 +47,9 @@ Verstösse gegen Vereinbarungen und Bestimmungen, welche schulische Anlässe bet
 (Lager, Schul- und Maturareisen, Projektwochen, etc.);
 8.
 Verstösse gegen die Bestimmungen über das Verfassen einer schriftlichen Arbeit (Plagiat);
+9.
+Eindringen in geschützte Datenbereiche;
+
 1)
 
 BGS 414.11
@@ -57,16 +59,9 @@ GS 29, 661
 1
 
 414.161
-9.
-10.
-
-Eindringen in geschützte Datenbereiche;
-Verwendung der Infrastruktur des Kantonalen Gymnasiums Menzingen zur Aufbewahrung und Verbreitung von Material und Daten, die
-den Leitideen der Schule zuwiderlaufen. Dies gilt insbesondere für
-Drogen und Alkohol sowie für Druckerzeugnisse, Filme und Daten
-mit Gewalt verherrlichendem, rassistischem oder pornographischem
-Inhalt.
-
+10. * Verwendung der Infrastruktur der Kantonsschule Menzingen zur Aufbewahrung und Verbreitung von Material und Daten, die den Leitideen der Schule zuwiderlaufen. Dies gilt insbesondere für Drogen und
+Alkohol sowie für Druckerzeugnisse, Filme und Daten mit Gewalt
+verherrlichendem, rassistischem oder pornographischem Inhalt.
 § 3
 Leichte Fälle
 1
@@ -101,13 +96,13 @@ Rektor zu melden. Der Fall wird darauf in der Schulleitung besprochen.
 Aufgrund dieser Besprechung stehen der Schulleitung unter gleichzeitiger
 Mitteilung an die Erziehungsberechtigten folgende Massnahmen zu:
 a) Anordnung einer Massnahme nach § 3 Abs. 1;
+b) Schriftlicher Verweis;
+
 2
 
 414.161
-b)
 c)
 
-Schriftlicher Verweis;
 Androhung der Wegweisung von der Schule (Ultimatum) mit einer
 Bewährungsfrist von mindestens einem Semester;
 d) Ausschluss vom Unterricht für höchstens 14 Tage;
@@ -158,37 +153,67 @@ GS 28, 389
 Änderungstabelle - Nach Beschluss
 Beschluss
 24.09.2007
+24.06.2014
+24.06.2014
+24.06.2014
 
 4
 
 Inkrafttreten
 01.10.2007
+01.08.2014
+01.08.2014
+01.08.2014
 
 Element
 Erlass
+Erlasstitel
+§ 1 Abs. 1
+§ 2 Abs. 1, 10.
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 29, 661
+GS 2014/033
+GS 2014/033
+GS 2014/033
 
 414.161
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
+§ 1 Abs. 1
+§ 2 Abs. 1, 10.
 
 Beschluss
 24.09.2007
+24.06.2014
+24.06.2014
+24.06.2014
 
 Inkrafttreten
 01.10.2007
+01.08.2014
+01.08.2014
+01.08.2014
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 29, 661
+GS 2014/033
+GS 2014/033
+GS 2014/033
 
 5
