@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.31"
 title: "Lehrpersonalgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://zh.odat.ch/cc/412.31-083.html"
+version: "2014-08-01"
+source: "https://zh.odat.ch/cc/412.31-085.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23168"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -66,24 +66,24 @@ Enthält dieses Gesetz keine ausdrückliche Regelung, richtet sich das Arbeitsve
 
 <sup>1</sup> Die Schulpflege stellt die Lehrpersonen und die Schulleitung an.
 
-<sup>2</sup> Die Anstellung setzt insbesondere die Zulassung zum Schuldienst gemäss den gesetzlichen Bestimmungen über die Lehrerbildung und für die Schulleitungen eine entsprechende Zusatzausbildung voraus.
+<sup>2</sup> Die Anstellung als Lehrperson setzt insbesondere die Zulassung zum Schuldienst gemäss den gesetzlichen Bestimmungen über die Lehrerbildung und jene als Schulleiterin oder als Schulleiter eine entsprechende Ausbildung voraus.[^10]
 
 <sup>3</sup> Eine Probezeit ist ausgeschlossen.
 
 ###### § 8 Kündigung
 
-<sup>1</sup> Die Schulpflege[^10] ist für die Kündigung des Arbeitsverhältnisses zuständig.
+<sup>1</sup> Die Schulpflege[^11] ist für die Kündigung des Arbeitsverhältnisses zuständig.
 
 <sup>2</sup> Diese kann von der Schulpflege und der Lehrperson, der Schulleiterin oder dem Schulleiter unter Einhaltung einer Kündigungsfrist von vier Monaten erfolgen:[^1]
 
 - a. für das Anstellungsverhältnis einer Lehrperson auf das Ende eines anstellungsrechtlichen Schuljahres,
 - b. für das Anstellungsverhältnis einer Schulleiterin oder eines Schulleiters auf das Ende eines Monats.
 
-<sup>3</sup> Wenn Änderungen im Stellenplan es erfordern oder wenn eine beabsichtigte Kündigung infolge der Sperrfristen gemäss Art. 336 c OR[^11] nicht auf das Ende des Schuljahres ausgesprochen werden darf, kann die Schulpflege einer Lehrperson auf das Ende eines Monats kündigen. Es gilt die Kündigungsfrist gemäss Abs. 2.[^1]
+<sup>3</sup> Wenn Änderungen im Stellenplan es erfordern oder wenn eine beabsichtigte Kündigung infolge der Sperrfristen gemäss Art. 336 c OR[^12] nicht auf das Ende des Schuljahres ausgesprochen werden darf, kann die Schulpflege einer Lehrperson auf das Ende eines Monats kündigen. Es gilt die Kündigungsfrist gemäss Abs. 2.[^1]
 
 <sup>4</sup> Im ersten Anstellungsjahr an einem Schulort besteht kein Anspruch auf Einräumung einer Bewährungsfrist.
 
-<sup>5</sup> Der Anspruch auf eine Abfindung im Sinne von § 26 des Personalgesetzes[^12] entfällt, wenn die Lehrperson unter gleichen Bedingungen ohne zeitlichen Unterbruch wieder angestellt wird.[^13]
+<sup>5</sup> Der Anspruch auf eine Abfindung im Sinne von § 26 des Personalgesetzes[^13] entfällt, wenn die Lehrperson unter gleichen Bedingungen ohne zeitlichen Unterbruch wieder angestellt wird.[^14]
 
 ###### § 9 Stellenvermittlung
 
@@ -93,15 +93,15 @@ Enthält dieses Gesetz keine ausdrückliche Regelung, richtet sich das Arbeitsve
 
 ###### § 10 Rechtsweg
 
-<sup>1</sup> Gegen Anordnungen der Schulpflege[^10], welche das Arbeitsverhältnis der Lehrperson betreffen, kann an die für das Bildungswesen zuständige Direktion rekurriert werden.
+<sup>1</sup> Gegen Anordnungen der Schulpflege[^11], welche das Arbeitsverhältnis der Lehrperson betreffen, kann an die für das Bildungswesen zuständige Direktion rekurriert werden.
 
-<sup>2</sup> ...[^14]
+<sup>2</sup> ...[^15]
 
 ###### § 11 Aufsichtsrechtliches Einschreiten
 
-<sup>1</sup> Die für das Bildungswesen zuständige Direktion kann rechtswidrige Anordnungen der Schulpflege[^10] betreffend eine Lehrperson aufheben. Vorbehalten bleibt § 10 Abs. 1.
+<sup>1</sup> Die für das Bildungswesen zuständige Direktion kann rechtswidrige Anordnungen der Schulpflege[^11] betreffend eine Lehrperson aufheben. Vorbehalten bleibt § 10 Abs. 1.
 
-<sup>2</sup> Sie ist befugt, an Stelle der Schulpflegen[^10] zu handeln, wenn diese ihre Pflichten beim Vollzug dieses Gesetzes nicht erfüllen.
+<sup>2</sup> Sie ist befugt, an Stelle der Schulpflegen[^11] zu handeln, wenn diese ihre Pflichten beim Vollzug dieses Gesetzes nicht erfüllen.
 
 ###### § 11a[^4] Mitteilungspflichten
 
@@ -111,7 +111,7 @@ Enthält dieses Gesetz keine ausdrückliche Regelung, richtet sich das Arbeitsve
 
 ###### § 11b[^4] Verweis
 
-Wird einer Lehrperson ein Verweis gemäss § 30 des Personalgesetzes[^12] erteilt, ist innert Jahresfrist eine Mitarbeiterbeurteilung oder ein gleichwertiges Verfahren durchzuführen.
+Wird einer Lehrperson ein Verweis gemäss § 30 des Personalgesetzes[^13] erteilt, ist innert Jahresfrist eine Mitarbeiterbeurteilung oder ein gleichwertiges Verfahren durchzuführen.
 
 # II. Rechte und Pflichten
 
@@ -121,7 +121,7 @@ Wird einer Lehrperson ein Verweis gemäss § 30 des Personalgesetzes[^12] erteil
 
 <sup>1</sup> Staat und Gemeinden sorgen für ein Weiterbildungs- und Beratungsangebot.
 
-<sup>2</sup> Sie können an die von Dritten angebotenen Weiterbildungen und Beratungen Beiträge ausrichten.[^15]
+<sup>2</sup> Sie können an die von Dritten angebotenen Weiterbildungen und Beratungen Beiträge ausrichten.[^16]
 
 ###### § 13 Lohn
 
@@ -141,7 +141,7 @@ Wird einer Lehrperson ein Verweis gemäss § 30 des Personalgesetzes[^12] erteil
 
 <sup>1</sup> Die Löhne und Zulagen werden vom Staat ausgerichtet.
 
-<sup>2</sup> Für die Lohnadministration leisten die Gemeinden eine jährliche Pauschale. Die Verordnung[^9] regelt deren Höhe.[^16]
+<sup>2</sup> Für die Lohnadministration leisten die Gemeinden eine jährliche Pauschale. Die Verordnung[^9] regelt deren Höhe.[^17]
 
 ###### § 16 Niederlassungsfreiheit
 
@@ -149,13 +149,13 @@ Die Lehrpersonen können nicht verpflichtet werden, in der Gemeinde, in der sie 
 
 ###### § 17 Mitsprache
 
-Die Mitspracherechte gemäss § 47 des Personalgesetzes[^12] stehen den Vereinigungen zu, die wesentliche Teile der Volksschullehrerschaft vertreten.
+Die Mitspracherechte gemäss § 47 des Personalgesetzes[^13] stehen den Vereinigungen zu, die wesentliche Teile der Volksschullehrerschaft vertreten.
 
 ## B. Pflichten
 
-###### § 18[^10] Berufsauftrag
+###### § 18[^11] Berufsauftrag
 
-<sup>1</sup> Die Lehrperson unterrichtet und erzieht die Schülerinnen und Schüler im Sinne der Volksschulgesetzgebung[^17] und nach den im Lehrplan und dem Schulprogramm festgelegten Grundsätzen. Sie achtet die Persönlichkeit der Kinder.
+<sup>1</sup> Die Lehrperson unterrichtet und erzieht die Schülerinnen und Schüler im Sinne der Volksschulgesetzgebung[^18] und nach den im Lehrplan und dem Schulprogramm festgelegten Grundsätzen. Sie achtet die Persönlichkeit der Kinder.
 
 <sup>2</sup> Die Lehrperson bereitet den Unterricht gewissenhaft vor, gestaltet ihn und wertet ihn aus. Sie verwendet die obligatorischen Lehrmittel und Lernmaterialien und beachtet die Beschlüsse der Schulkonferenz. Im Übrigen gilt Methodenfreiheit.
 
@@ -173,7 +173,7 @@ Die Verordnung[^9] regelt die Zahl der wöchentlichen Pflichtlektionen und der z
 
 <sup>1</sup> Die für das Bildungswesen zuständige Direktion schafft für die Gemeinden verbindliche und einheitliche Instrumente für die periodische Beurteilung der Lehrpersonen.
 
-<sup>2</sup> Die Beurteilung bezweckt insbesondere, die fachliche und soziale Kompetenz der Lehrpersonen zu fördern.[^18]
+<sup>2</sup> Die Beurteilung bezweckt insbesondere, die fachliche und soziale Kompetenz der Lehrpersonen zu fördern.[^19]
 
 ###### § 21 Aufsicht der Schulpflege und der Schulleitung – 1. Allgemeines
 
@@ -185,9 +185,9 @@ Die Verordnung[^9] regelt die Zahl der wöchentlichen Pflichtlektionen und der z
 
 ###### § 22 2. Nebenbeschäftigungen und öffentliche Ämter
 
-Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes kann von der Schulpflege[^10] untersagt werden, wenn die Ausübung sich nicht mit dem Lehramt vereinbaren lässt oder die Lehrperson übermässig in Anspruch nimmt.
+Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes kann von der Schulpflege[^11] untersagt werden, wenn die Ausübung sich nicht mit dem Lehramt vereinbaren lässt oder die Lehrperson übermässig in Anspruch nimmt.
 
-###### § 23[^10] 3. Einhaltung des Stundenplans
+###### § 23[^11] 3. Einhaltung des Stundenplans
 
 <sup>1</sup> Die Schulpflege und die Schulleitung sorgen dafür, dass die Lehrpersonen den Unterricht gemäss Stundenplan erteilen.
 
@@ -197,15 +197,15 @@ Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes kann von 
 
 <sup>4</sup> Die Lehrperson oder die Schulleitung informieren die Eltern oder andere Erziehungsberechtigte frühzeitig über die Einstellung des Unterrichts oder Änderungen der Unterrichtszeiten.
 
-###### § 24[^10] Fachaufsicht und Freistellung
+###### § 24[^11] Fachaufsicht und Freistellung
 
 <sup>1</sup> Die Schulleitungen melden der Schulpflege schwer wiegende Mängel in der Erfüllung der Berufspflicht. Diese erstattet der für das Bildungswesen zuständigen Direktion Bericht, welche die notwendigen Massnahmen, insbesondere eine Fachaufsicht, veranlasst.
 
-<sup>2</sup> Der Schlussbericht bei einer Fachaufsicht kann an die Stelle der Mitarbeiterbeurteilung gemäss § 19 Abs. 2 des Personalgesetzes[^12] treten.
+<sup>2</sup> Der Schlussbericht bei einer Fachaufsicht kann an die Stelle der Mitarbeiterbeurteilung gemäss § 19 Abs. 2 des Personalgesetzes[^13] treten.
 
 <sup>3</sup> Wenn das Wohl der Schule es verlangt, insbesondere wenn eine Gefährdung von Schülerinnen und Schülern zu befürchten ist, kann die für das Bildungswesen zuständige Direktion eine Lehrperson vom Schuldienst freistellen und ein Vikariat errichten.
 
-<sup>4</sup> Wird während der Freistellung die Besoldung ausgerichtet, kann sie nachträglich zurückgefordert werden, wenn die freigestellte Lehrperson ihre Berufspflichten wiederholt oder schwer verletzt hat oder wenn ihre Vertrauenswürdigkeit in anderer Weise schwer beeinträchtigt erscheint. Letzteres gilt insbesondere bei Verurteilungen zu einer Freiheitsstrafe infolge eines Verbrechens oder Vergehens gegen die sexuelle Integrität von Kindern oder Abhängigen.[^19]
+<sup>4</sup> Wird während der Freistellung die Besoldung ausgerichtet, kann sie nachträglich zurückgefordert werden, wenn die freigestellte Lehrperson ihre Berufspflichten wiederholt oder schwer verletzt hat oder wenn ihre Vertrauenswürdigkeit in anderer Weise schwer beeinträchtigt erscheint. Letzteres gilt insbesondere bei Verurteilungen zu einer Freiheitsstrafe infolge eines Verbrechens oder Vergehens gegen die sexuelle Integrität von Kindern oder Abhängigen.[^20]
 
 ###### § 24a[^5] Beschäftigungsverbot
 
@@ -246,7 +246,7 @@ Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes kann von 
 
 <sup>2</sup> Die Vikarin oder der Vikar und die für das Bildungswesen zuständige Direktion können zudem das Arbeitsverhältnis unter Einhaltung einer Frist von drei Tagen kündigen. Eine Anhörung wird in der Regel nachträglich durchgeführt.
 
-<sup>3</sup> §§ 19 und 20 des Personalgesetzes[^12] sind nicht anwendbar.
+<sup>3</sup> §§ 19 und 20 des Personalgesetzes[^13] sind nicht anwendbar.
 
 ###### § 27 Lohn
 
@@ -262,23 +262,23 @@ Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes kann von 
 
 <sup>2</sup> Bestimmungen in Ausführung von § 13 Abs. 1 bedürfen der Genehmigung durch den Kantonsrat.
 
-###### § 29[^20] Überführung ins Angestelltenverhältnis
+###### § 29[^21] Überführung ins Angestelltenverhältnis
 
 <sup>1</sup> Die bei Inkrafttreten des Gesetzes gewählten Lehrpersonen behalten den Wahlstatus bis zum Ablauf der Amtsperiode.
 
 <sup>2</sup> Ihr Dienstverhältnis wandelt sich in diesem Zeitpunkt in ein Anstellungsverhältnis im Sinne dieses Gesetzes um, sofern das Dienstverhältnis nicht bis zum 15. Februar 2000 gekündigt wird.
 
-<sup>3</sup> Die Bestimmungen des Personalgesetzes[^12] über die Abfindung sind auf diese Kündigungen anwendbar.
+<sup>3</sup> Die Bestimmungen des Personalgesetzes[^13] über die Abfindung sind auf diese Kündigungen anwendbar.
 
 ###### § 30 Änderung bisherigen Rechts
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. das Wahlgesetz vom 4. September 1983: . . .[^20][^21]
-- b. das Unterrichtsgesetz vom 23. Dezember 1859: . . .[^20][^21]
-- c. das Volksschulgesetz vom 11. Juni 1899: . . .[^21]
-- d. das Schulleistungsgesetz vom 2. Februar 1919: . . .[^21]
-- e. das Lehrerbildungsgesetz vom 24. September 1978: . . .[^21]
+- a. das Wahlgesetz vom 4. September 1983: . . .[^21][^22]
+- b. das Unterrichtsgesetz vom 23. Dezember 1859: . . .[^21][^22]
+- c. das Volksschulgesetz vom 11. Juni 1899: . . .[^22]
+- d. das Schulleistungsgesetz vom 2. Februar 1919: . . .[^22]
+- e. das Lehrerbildungsgesetz vom 24. September 1978: . . .[^22]
 
 ###### § 31 Aufhebung bisherigen Rechts
 
@@ -293,16 +293,17 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Lehrerbesoldungsgesetz vom 3. Jul
 [^7]: Aufgehoben durch Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 1. Januar 2008 (OS 61, 219).
 [^8]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 1. Januar 2008 (OS 61, 219).
 [^9]: LS 412.311.
-[^10]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 16. August 2006 (OS 61, 219).
-[^11]: SR 220.
-[^12]: LS 177.10.
-[^13]: Eingefügt durch G vom 15. März 2004 (OS 59, 480). In Kraft seit 1. Januar 2005 (OS 59, 482).
-[^14]: Aufgehoben durch G über die Anpassung des Personalrechts bei Lehrpersonen an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft seit 1. Januar 2014.
-[^15]: Eingefügt durch Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 16. August 2006 (OS 61, 219).
-[^16]: Fassung gemäss G vom 15. März 2004 (OS 59, 480). In Kraft seit 1. Januar 2005 (OS 59, 482).
-[^17]: LS 412.100.
-[^18]: Eingefügt durch G vom 15. Januar 2007 (OS 62, 151; ABl 2006, 1117). In Kraft seit 20. August 2007.
-[^19]: Fassung gemäss G über die Administrativmassnahmen bei Lehrpersonen an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
-[^20]: In Kraft seit 1. Februar 2000 (OS 56, 53).
-[^21]: Text siehe OS 56, 39.
-[^22]: Fassung gemäss G vom 15. Januar 2007 (OS 62, 151; ABl 2006, 1117). In Kraft seit 20. August 2007.
+[^10]: Fassung gemäss G über die Anpassung des Personalrechts bei Lehrpersonen an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft seit 1. August 2014.
+[^11]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 16. August 2006 (OS 61, 219).
+[^12]: SR 220.
+[^13]: LS 177.10.
+[^14]: Eingefügt durch G vom 15. März 2004 (OS 59, 480). In Kraft seit 1. Januar 2005 (OS 59, 482).
+[^15]: Aufgehoben durch G über die Anpassung des Personalrechts bei Lehrpersonen an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft seit 1. Januar 2014.
+[^16]: Eingefügt durch Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 16. August 2006 (OS 61, 219).
+[^17]: Fassung gemäss G vom 15. März 2004 (OS 59, 480). In Kraft seit 1. Januar 2005 (OS 59, 482).
+[^18]: LS 412.100.
+[^19]: Eingefügt durch G vom 15. Januar 2007 (OS 62, 151; ABl 2006, 1117). In Kraft seit 20. August 2007.
+[^20]: Fassung gemäss G über die Administrativmassnahmen bei Lehrpersonen an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
+[^21]: In Kraft seit 1. Februar 2000 (OS 56, 53).
+[^22]: Text siehe OS 56, 39.
+[^23]: Fassung gemäss G vom 15. Januar 2007 (OS 62, 151; ABl 2006, 1117). In Kraft seit 20. August 2007.
