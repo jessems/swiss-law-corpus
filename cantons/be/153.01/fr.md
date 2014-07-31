@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/126283/fr"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/126288/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -547,17 +547,22 @@ particulier le maintien de l’assurance de l’ancien traitement avec la partic
 financement des primes, lorsque le nouveau traitement est inférieur à l’ancien.
 Art. 32
 Indemnité de départ
-1 Si les rapports de travail sont résiliés en vertu de l’article 25, alinéa 2, lettre a ou de l’article 30, alinéa 1
+1 Si les rapports de travail sont résiliés en vertu de l'article 25, alinéa 2, lettre a ou de l'article 30, alinéa 1
 
-sans qu’une faute puisse être imputée à la personne concernée et qu’aucun poste acceptable ne puisse
-lui être proposé au sein du canton, une indemnité de départ lui est versée.
-2 Le Conseil-exécutif fixe, par voie d’ordonnance, le montant de l’indemnité en l’échelonnant en fonction
+sans qu'une faute puisse être imputée à la personne concernée et qu'aucun poste acceptable ne puisse lui
+être proposé au sein du canton, une indemnité de départ lui est versée. L'alinéa 4 est réservé. [Teneur du
+9. 9. 2013]
+2 Le Conseil-exécutif fixe, par voie d'ordonnance, le montant de l'indemnité en l'échelonnant en fonction
 
-de l’âge et de l’ancienneté de service. L’indemnité ne doit pas dépasser le montant correspondant à 18
+de l'âge et de l'ancienneté de service. L'indemnité ne doit pas dépasser le montant correspondant à 18
 mois de traitement de la personne concernée.
-3 Si la personne concernée remplit les conditions pour bénéficier d’une rente conformément à l’article 33,
+3 Si la personne concernée remplit les conditions pour bénéficier d'une rente conformément à l'article 33,
 
-le versement d’une indemnité de départ est exclu.
+le versement d'une indemnité de départ est exclu.
+4 Si la personne concernée trouve, dans les 18 mois suivant la résiliation de ses rapports de travail, un
+
+poste acceptable au sein du canton ou chez un autre employeur, l'indemnité de départ est réduite ou
+supprimée. Le Conseil-exécutif règle les modalités de détail par voie d'ordonnance. [Introduit le 9. 9. 2013]
 2.2.4 Conséquences en matière de prévoyance
 Art. 33
 Droits à des rentes particulières
@@ -566,12 +571,12 @@ Droits à des rentes particulières
 d’assurance du corps enseignant bernois (CACEB) dont les rapports de travail sont résiliés sans qu’il y ait
 faute de leur part ont droit, de la part de l’institution de prévoyance compétente, au versement d’une rente
 spéciale à hauteur de la rente d’invalidité et, s’ils en remplissent les conditions, à des rentes pour enfant si,
+
 à la date où les rapports de travail sont résiliés, ils ont atteint l’âge de 56 ans et font état d’au moins 16
 années de cotisation auprès de l’institution de prévoyance.
 2 La rente spéciale est versée jusqu’à ce que le droit réglementaire complet à la rente de vieillesse soit
 
 atteint. [Teneur du 2. 4. 2008]
-
 3 Quiconque a droit à une rente spéciale a également droit à une rente de raccordement de la part de
 
 l’institution de prévoyance.
@@ -629,10 +634,10 @@ Organe de nomination, période de fonction
 
 principal sont établis pour une période de fonction de quatre ans. Si l'élection ou la nomination intervient
 en cours de période, elle est valable jusqu'à la fin de celle-ci.
+
 Art. 38 [Teneur du 5. 4. 2011]
 Autorité de surveillance
 La surveillance des membres d'autorité à titre principal est réglementée comme suit:
-
 a
 
 les membres de la Cour suprême et du Tribunal administratif, ainsi que le procureur général ou la
@@ -773,7 +778,6 @@ Art. 49
 Evaluation de la hiérarchie
 Les Directions et la Chancellerie d’Etat peuvent instaurer des systèmes et instruments d’évaluation des
 supérieurs hiérarchiques afin de garantir la qualité de l’encadrement.
-
 Art. 50
 Certificat de travail
 1 Les agents et les agentes peuvent demander en tout temps un certificat portant sur la nature et la durée
@@ -827,11 +831,11 @@ faute de leur part, l’indemnisation peut être réduite.
 3.2 Devoirs
 Art. 55
 Principe
+
 Les agents et les agentes sont tenus de servir l’intérêt de leur employeur et d’accomplir leurs tâches visà-vis de la population et de leur employeur de manière conforme au droit, consciencieuse, économique et
 en faisant preuve d’initiative.
 Art. 56
 Participation à la formation
-
 Le Conseil-exécutif règle, par voie d’ordonnance, l’éventualité et les modalités d’une obligation des
 agents et des agentes de collaborer à la formation d’apprentis et d’apprenties ainsi que de stagiaires.
 Art. 57
@@ -904,6 +908,7 @@ Propriété intellectuelle
 
 obligations de service et dans l’exercice de leur fonction sont considérés comme ayant été cédés à
 l’employeur sans autre formalité.
+
 2 Les résultats immatériels du travail créés dans l’exercice de la fonction mais en dehors de l’exécution
 
 des obligations de service doivent être communiqués à l’employeur; celui-ci peut les acquérir moyennant
@@ -911,7 +916,6 @@ une indemnisation équitable dans les six mois suivant cette communication.
 3 L’autorité d'engagement [Teneur du 2. 4. 2008] peut, par décision ou par contrat, renoncer totalement ou
 
 partiellement aux droits de l’employeur.
-
 Art. 61
 Interdiction d’accepter des dons
 1 Il est interdit aux agents et aux agentes d’accepter ou de se faire promettre, pour eux-mêmes ou pour
@@ -985,7 +989,6 @@ et la durée des paiements. Le traitement continue d’être versé pendant deux
 Art. 66
 Congé de maternité
 Les agentes ont droit au congé payé de maternité. Le Conseil-exécutif en fixe la durée compte tenu de la
-
 durée des rapports de travail.
 Art. 67
 Poursuite du versement du traitement aux membres de la famille
@@ -1037,6 +1040,7 @@ Progression individuelle du traitement
 1 La progression depuis le traitement de base jusqu’au traitement maximal découle de l’octroi d’échelons
 
 de traitement. Le Conseil-exécutif fixe la valeur de l’échelon par voie d’ordonnance.
+
 2 La progression du traitement se fonde sur l’évaluation des performances et du comportement
 
 conformément à l’article 48. Un perfectionnement professionnel utile à l’exercice de la fonction peut être
@@ -1044,7 +1048,6 @@ pris en compte pour la progression du traitement.
 3 Une progression de traitement peut exceptionnellement être accordée à un agent, à une agente ou à
 
 une catégorie professionnelle lorsque les circonstances particulières l’exigent.
-
 4 Il n’existe pas de droit à la progression du traitement.
 5 Le Conseil-exécutif règle les détails par voie d’ordonnance.
 
@@ -1066,9 +1069,19 @@ Financement de la progression des traitements
 1 Le Conseil-exécutif fixe chaque année la part de la masse salariale qui peut être affectée à la
 
 progression générale et la progression individuelle des traitements.
-2 Il rend périodiquement compte au Grand Conseil de la façon dont elle a été utilisée pour la progression
+2 La part affectée à la progression individuelle des traitements est fixée de sorte que les objectifs du
 
-individuelle et la progression générale des traitements.
+système salarial puissent être atteints. [Teneur du 9. 9. 2013]
+3 En cas de situation financière exceptionnelle, cette part peut être réduite. Les moyens correspondant au
+
+minimum à la progression salariale pouvant être financée dans le cadre de la masse salariale inscrite au
+budget approuvé sont toutefois garantis. [Introduit le 9. 9. 2013]
+4 Le Conseil-exécutif peut en outre réserver des moyens dans le but de combler des retards salariaux.
+
+[Introduit le 9. 9. 2013]
+5 Il rend périodiquement compte au Grand Conseil de la façon dont elle a été utilisée pour la progression
+
+individuelle et la progression générale des traitements. [Ancien alinéa 2]
 4.1.3 Indemnités spéciales
 Art. 76
 Remboursement des frais
@@ -1089,6 +1102,7 @@ supplémentaires.
 Art. 78
 Indemnité de mutation
 Le Conseil-exécutif règle les indemnités de mutation qui sont versées dans les cas de rigueur.
+
 Art. 79
 Traitements dérogatoires [Teneur du 2. 4. 2008]
 1 Le Conseil-exécutif peut fixer des traitements dérogeant aux classes de traitement pour
@@ -1153,6 +1167,7 @@ familiales existantes ou participe à la création d’une nouvelle caisse.
 Art. 85
 ... [Abrogé le 2. 4. 2008]
 4.2.2 Allocation d'entretien
+
 Art. 86 [Teneur du 2. 4. 2008]
 1 Les agents et agentes qui ont droit aux allocations familiales conformément à l’article 83 reçoivent en
 
@@ -1163,23 +1178,20 @@ b
 c
 d
 e
+f
 
 3600 francs
 3000 francs
 2400 francs
 1800 francs
 1200 francs
+600 francs
 
 pour un enfant,
 pour deux enfants,
 pour trois enfants,
 pour quatre enfants,
 pour cinq enfants,
-
-f
-
-600 francs
-
 pour six enfants.
 
 2 Les parents de plus de six enfants remplissant les conditions ne reçoivent pas d’allocation d’entretien.
@@ -1232,6 +1244,7 @@ Primes d’innovation
 1 Des primes uniques peuvent être versées aux agents et aux agentes qui ont émis des propositions
 
 innovatrices; ces primes sont fixées en fonction de l’utilité et de la valeur des idées présentées.
+
 2 Le Conseil-exécutif règle le calcul et la procédure par voie d’ordonnance.
 
 Art. 91
@@ -1242,7 +1255,6 @@ durée maximale d’un mois civil ou d’une indemnité en espèces équivalente
 2 Le Conseil-exécutif fixe, par voie d’ordonnance, le montant de la prime de fidélité en fonction de la durée
 
 des rapports de travail.
-
 Art. 92
 Autres systèmes d’incitation
 Le Conseil-exécutif peut instaurer, par voie d’ordonnance, d’autres systèmes d’incitation dans le but
@@ -1293,6 +1305,7 @@ d’ordonnance.
 Art. 95
 Jours fériés et jours chômés
 Le Conseil-exécutif désigne les jours fériés et les jours chômés par voie d’ordonnance.
+
 Art. 96
 Congés
 1 Sont considérées comme congés toutes les absences autorisées, qu’elles soient payées ou non, qui ne
@@ -1302,7 +1315,6 @@ sont pas des vacances, des jours fériés ou des jours chômés.
 
 4.6 Prescription
 Art. 97
-
 Les prétentions découlant des rapports de travail, y compris les indemnités de départ conformément à
 l’article 32 et les indemnisations conformément aux articles 51 et 54, se prescrivent par cinq ans à compter
 de la date d’exigibilité.
@@ -1364,7 +1376,6 @@ prendra en particulier en considération les circonstances dans lesquelles le do
 comportement dont ont jusque-là fait preuve les personnes responsables ainsi que la situation financière
 de celles-ci si elle est difficile.
 Art. 103
-
 Responsabilité
 1 Les personnes responsables répondent du dommage qu’elles causent intentionnellement ou par
 
@@ -1416,6 +1427,7 @@ officielle de membres du Tribunal administratif.
 4 ... [Abrogé le 11. 6. 2009]
 
 Art. 105
+
 Prescriptions supplétives et parallèles
 Les dispositions du Code suisse des obligations s’appliquent en tant que droit cantonal supplétif.
 7. Voies de droit
@@ -1482,6 +1494,7 @@ suprême ou au Tribunal administratif, à moins que la Constitution cantonale ou
 l’excluent.
 Art. 110
 Convention collective de travail
+
 1 Au lieu d’édicter une ordonnance, le Conseil-exécutif peut conclure une convention collective de travail
 
 de droit public.
@@ -1549,6 +1562,7 @@ supérieur. Le Conseil-exécutif fixe la valeur de l’échelon par voie d’ord
 
 individuelles selon l’article 48. Un perfectionnement professionnel ou une formation continue utile à
 l’exercice de la fonction peut être pris en compte pour la progression du traitement.
+
 3 Une progression de traitement peut exceptionnellement être accordée à un agent, à une agente ou à
 
 une catégorie professionnelle lorsque les circonstances particulières l’exigent.
@@ -1560,7 +1574,6 @@ associations de personnel.
 
 prise en compte de l’expérience et l’évaluation systématique des performances des agents et des agentes.
 2. Si le «Projet populaire pour un système de salaires équitable» déposé le 16 avril 2004 est rejeté et que
-
 la modification de la loi du 5 novembre 1992 sur le statut général de la fonction publique (loi sur le
 personnel, LPers) adoptée le 20 novembre 2003 par le Grand Conseil soit adoptée en votation populaire,
 l’article 72 entre en vigueur avec le libellé suivant (formulation conforme au projet vert, renonciation à la
@@ -1617,7 +1630,6 @@ Abrogation d’actes législatifs
 Les actes législatifs suivants sont abrogés:
 1. loi du 5 novembre 1992 sur le statut général de la fonction publique (loi sur le personnel, LPers;
 RSB 153.01),
-
 2. ordonnance du 12 mai 1993 sur le statut général de la fonction publique (ordonnance sur le
 personnel, OPers) (RSB 153.011.1),
 3. ordonnance du 5 mai 1999 sur le placement du personnel de l’administration cantonale
@@ -1794,12 +1806,12 @@ des décrets ne concernant que la terminologie de la présente modification.
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 19.1.2009 L
+
 ROB 09–86 (II.); L sur le Grand Conseil (LGC); en vigueur dès le 1. 6. 2010
 11.6.2009 L
 ROB 09–147 (art. 99); L sur l'organisation des autorités judiciaires et du Ministère public (LOJM); en
 vigueur dès le 1. 6. 2010 ( art. 19, al. 1) et le 1. 1. 2011 [ACE no 591 du 21. 4. 2010; ROB 10–44]
 5.4.2011 L
-
 ROB 11–95 (II.); L sur les Eglises nationales bernoises (L sur les Eglises, LEgl); en vigueur dès le 1. 1.
 2012
 1.2.2012 L
@@ -1809,3 +1821,5 @@ ROB 13–23; L concernant la mise à jour de la réorganisation de l'administrat
 tribunaux; en vigueur dès le 1. 6. 2013
 4.6.2013 L
 ROB 13–86 (art. 108); L sur le Grand Conseil (LGC); en vigueur dès le 1. 6. 2014
+9.9.2013 L
+ROB 14–24 (II.); L sur le statut du corps enseignant (LSE); en vigueur dès le 1. 8. 2014
