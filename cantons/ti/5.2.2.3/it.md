@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "5.2.2.3"
 title: "Regolamento delle Scuole d’arti e mestieri"
 lang: "it"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/101180/it"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/101182/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19730"
 format: "pdf"
 ---
@@ -15,17 +15,22 @@ delle Scuole d’arti e mestieri
 (del 14 maggio 1997)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visti:
-la Legge sulla formazione professionale del 19 aprile 1978 e la relativa Ordinanza federale del 7
-novembre 1979;
-l'Ordinanza federale concernente l'organizzazione, le condizioni di ammissione, la promozione e
-l'esame finale della scuola media professionale dell'8 febbraio 1983 e la modifica del 18 gennaio
-1993 che istituisce la maturità professionale;
-i programmi-quadro d'insegnamento per la preparazione alle maturità professionali;
-la Legge della Scuola del 1° febbraio 1990;
-la Legge sulle Scuole professionali del 2 ottobre 1996;
-la Legge cantonale sulla formazione professionale del 28 maggio 1984 e il relativo Regolamento
-di applicazione dell'8 gennaio 1985;
+richiamati:
+–
+la legge sulla formazione professionale del 13 dicembre 2002 (LFPr) e la relativa ordinanza del 19
+novembre 2003 (OFPr);
+–
+l’ordinanza sulla maturità professionale federale del 24 giugno 2009 (OMPr);
+–
+i programmi-quadro d’insegnamento per la preparazione alle maturità professionali;
+–
+la legge della scuola del 1° febbraio 1990;
+–
+la legge sulle scuole professionali del 2 ottobre 1996;
+–
+la legge sull’orientamento scolastico e professionale e sulla formazione professionale e continua
+1
+(Lorform) del 4 febbraio 1998 e il relativo regolamento di applicazione del 1° aprile 2008;
 ritenuto che le denominazioni personali e professionali usate nel presente regolamento si intendono al
 maschile e al femminile;
 decreta:
@@ -38,58 +43,66 @@ quadriennale (in seguito SAM):
 a) del disegno tecnico;
 b) dell'elettronica;
 c) dell'elettrotecnica e della meccanica;
-1
-d) dell’informatica;
 2
-e) della sartoria.
-2Le SAM assicurano la formazione di base a tempo pieno nelle professioni dei settori sopraindicati e
+d) dell’informatica;
 3
+e) della sartoria;
+4
+f) della chimica industriale.
+2Le SAM assicurano la formazione di base a tempo pieno nelle professioni dei settori sopraindicati e
+5
 preparano all’ottenimento dell’attestato federale di capacità e dell’attestato di maturità professionale.
 Sedi
-4
+6
 
 Art. 2
 Le SAM si suddividono nelle seguenti sezioni:
-a) disegnatori del genio civile e disegnatori edili con sede a Lugano-Trevano (SAM-Trevano);
+a) disegnatori con indirizzi architettura e ingegneria civile con sede a Lugano-Trevano (SAM7
+Trevano);
 b) progettisti meccanici, elettronici, operatori in automazione, polimeccanici con sede a Bellinzona
-5
+8
 (SAM-Bellinzona);
 c) elettronici multimediali con sede a Lugano-Trevano (SAM-Trevano);
-6
+9
 d) informatici con sede a Lugano-Trevano (SAM-Trevano);
-7
-e) creatori d’abbigliamento con sedi a Biasca (SAM-Biasca) e a Viganello (SAM-Viganello).
-Titoli di studio
-
+10
+e) creatori d’abbigliamento con sedi a Biasca (SAM-Biasca) e a Viganello (SAM-Viganello);
+11
+f) laboratoristi in chimica con sede a Lugano-Trevano (SAM-Trevano).
 1
 
+Ingresso modificato dal R 28.1.2014; in vigore dall’anno scolastico 2014/2015 - BU 2014, 68.
 Lett. modificata dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363.
-Lett. introdotta dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363.
 3
-Cpv. modificato dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363.
+Lett. introdotta dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363.
 4
-Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 381.
+Lett. introdotta dal R 28.1.2014; in vigore dall’anno scolastico 2014/2015 - BU 2014, 68.
 5
-Lett. modificata dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363.
+Cpv. modificato dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363.
 6
-Lett. modificata dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363.
+Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 381.
 7
+Lett. modificata dal R 28.1.2014; in vigore dall’anno scolastico 2014/2015 - BU 2014, 68.
+8
+Lett. modificata dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363.
+9
+Lett. modificata dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363.
+10
 Lett. introdotta dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363.
 2
 
-1
-
+Titoli di studio
 Art. 3
 Al termine del periodo di formazione, a seconda dei piani di studio, lo studente che adempie
 alle condizioni prescritte dal rispettivo regolamento di tirocinio, dal regolamento interno dell'istituto e dal
 presente regolamento ottiene:
 a) l'attestato di capacità professionale,
-8
+12
 b) l’attestato di maturità professionale.
 Titolo II
 Organizzazione
 Direzione generale
-9
+13
 1La sovraintendenza amministrativa e la vigilanza didattica sulle SAM è esercitata dalla
 Art. 4
 Divisione della formazione professionale (in seguito DFP) per il tramite dell’Ufficio della formazione
@@ -99,7 +112,7 @@ pedagogiche e didattiche.
 Regolamento interno
 1Ogni SAM si dota di un regolamento interno che stabilisce le modalità di ammissione, le
 Art. 5
-10
+14
 modalità di promozione e le modalità d’esame.
 2Il regolamento interno è approvato dalla DFP e viene consegnato allo studente all'inizio degli studi.
 Organo cantonale dei direttori
@@ -124,33 +137,29 @@ intellettuale.
 Titolo III
 Vigilanza
 Commissioni di vigilanza
-11
+15
 Art. 10
 La DFP per il tramite dell’UFIAAA, designa una commissione di vigilanza, di al massimo 9
 membri, comprendente rappresentanti delle associazioni professionali o di categoria che vigila
 sull’organizzazione, gli obiettivi e i contenuti della formazione.
-Esperti
-Art. 11
-
-1L’UFIAAA designa, su proposta della direzione dell’istituto, gli esperti di materia.12
-
-8
-
-Lett. modificata dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363.
-Art. modificato dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363; precedente
-modifica: BU 2003, 381.
-10
-Cpv. modificato dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363.
 11
+
+Lett. introdotta dal R 28.1.2014; in vigore dall’anno scolastico 2014/2015 - BU 2014, 68.
+Lett. modificata dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363.
+13
 Art. modificato dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363; precedente
 modifica: BU 2003, 381.
-9
+14
+Cpv. modificato dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363.
+15
+Art. modificato dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363; precedente
+modifica: BU 2003, 381.
+12
 
-2
-
-2Gli
-
-esperti devono avere di regola una formazione accademica o universitaria professionale e
+Esperti
+1L’UFIAAA designa, su proposta della direzione dell’istituto, gli esperti di materia.16
+Art. 11
+2Gli esperti devono avere di regola una formazione accademica o universitaria professionale e
 possedere un'adeguata esperienza professionale nell'ambito specifico.
 Titolo IV
 Ammissione
@@ -173,7 +182,7 @@ Art. 14
 Gli studenti sono tenuti a mantenere un comportamento adeguato ai valori della convivenza
 e alle norme dell'istituto.
 Assenze
-13
+17
 1Le assenze devono essere annunciate il più presto possibile e giustificate per iscritto al
 Art. 15
 rientro alla direzione dell’istituto. La direzione stabilisce un termine entro il quale la giustificazione deve
@@ -189,7 +198,7 @@ maturità professionale, o nel caso di classi intermedie, può imporre la ripeti
 Titolo Vi
 Programmi
 Piani di studio
-14
+18
 1I piani di studio delle SAM (materie, opzioni e programmi d’insegnamento) sono allestiti
 Art. 16
 dalla direzione dell’istituto conformemente ai regolamenti di tirocinio e ai programmi-quadro
@@ -197,38 +206,36 @@ d’insegnamento per la preparazione alle maturità professionali.
 2Essi sono approvati dall’UFIAAA.
 3La direzione dell’istituto può apportare lievi modifiche ai piani di studio nel rispetto del totale delle ore
 settimanali e prevedere corsi facoltativi o speciali nel limite dei crediti di cui dispone.
-Titolo VII
-Provvedimenti disciplinari
 
-12
+16
 
 Cpv. modificato dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363.
 Art. modificato dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363; precedente
 modifica: BU 2003, 381.
-14
+18
 Art. modificato dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363.
-13
+17
 
-3
-
+Titolo VII
+Provvedimenti disciplinari
 Interventi e sanzioni
 1Le mancanze disciplinari danno luogo, quale primo intervento, a un colloquio chiarificatore
 Art. 17
 e a un richiamo.
 2Per mancanze disciplinari ripetute o gravi sono previste le seguenti sanzioni:
 a) l’ammonimento inflitto dal direttore;
-15
+19
 b) la sospensione temporanea fino a dieci giorni effettivi decisa dal direttore;
 c) l’esclusione dagli esami finali per l’attestato di maturità professionale, senza pregiudizio per
-16
+20
 l’esame finale di tirocinio, decisa dalla DFP, su proposta della direzione dell’istituto;
 d) lo scioglimento del contratto di tirocinio deciso dalla DFP, su proposta della direzione dell’istituto,
 con la conseguente esclusione dall’istituto.
 3Le sanzioni disciplinari sono comunicate per iscritto ai rappresentanti legali e vengono indicate nella
-17
+21
 tabella dell’Istituto.
 Contestazioni
-18
+22
 Art. 17a Per le contestazioni in materia di valutazioni finali e promozione è applicabile il
 Regolamento di applicazione della Legge della scuola.
 Titolo VIII
@@ -241,14 +248,12 @@ decorrere dall'anno scolastico 1997/98.
 
 Pubblicato nel BU 1997, 229.
 
-15
+19
 
 Lett. modificata dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363.
 Lett. modificata dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363.
-17
+21
 Cpv. modificato dal R 26.8.2009; in vigore dall’anno scolastico 2009/2010 - BU 2009, 363.
-18
+22
 Art. introdotto dal R 7.7.2009; in vigore dal 7.7.2009 - BU 2009, 311.
-16
-
-4
+20
