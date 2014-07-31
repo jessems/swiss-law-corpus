@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140701-fr-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er juillet 2014)
+du 26 octobre 2011 (Etat le 1er août 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -489,7 +489,9 @@ RS 611.01
 Production agricole
 
 Section 4
+
 Attribution dans l’ordre d’arrivée des demandes
+
 Art. 22
 
 Dépôt des demandes
@@ -532,12 +534,14 @@ des parts de ce contingent peuvent effectuer leurs importations au TC.
 
 O sur les importations agricoles
 
+Chapitre 4
+Section 1
+
 916.01
 
-Chapitre 4
 Dispositions spécifiques à certains marchés
-Section 1
 Importation d’équidés
+
 Art. 27
 1 Les dispositions du présent article s’appliquent aux équidés des numéros tarifaires
 
@@ -992,13 +996,13 @@ Art. 4829
 28
 29
 
-Nouvelle teneur selon l’annexe à l’O du 2 avril 2014, en vigueur depuis le 1er juil. 2014
+Nouvelle teneur selon l’annexe à l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014
 (RO 2014 979).
 RS 631.0
-Nouvelle teneur selon l’annexe à l’O du 2 avril 2014, en vigueur depuis le 1er juil. 2014
+Nouvelle teneur selon l’annexe à l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014
 (RO 2014 979).
 RS 631.0
-Abrogé par l’annexe à l’O du 2 avril 2014, avec effet au 1er juil. 2014 (RO 2014 979).
+Abrogé par l’annexe à l’O du 2 avr. 2014, avec effet au 1er juil. 2014 (RO 2014 979).
 
 15
 
@@ -1007,7 +1011,9 @@ Abrogé par l’annexe à l’O du 2 avril 2014, avec effet au 1er juil. 2014 (R
 Production agricole
 
 Chapitre 6
+
 Relevé des données, émoluments et mesures de sauvegarde
+
 Art. 49
 
 Relevé des données nécessaires
@@ -1064,6 +1070,7 @@ nance.
 2 L’AFD exécute la présente ordonnance à la frontière et met à la disposition de
 
 l’OFAG les données sur les quantités de produits agricoles importées.
+
 16
 
 O sur les importations agricoles
@@ -1167,9 +1174,10 @@ l’élevage (OE; RS 916.310).
 
 18
 
-Mise à jour selon le ch. II al. 1 de l’O du 23 oct. 2013 (RO 2013 3931), le ch. I de l’O de
-l’OFAG du 20 mai 2014 (RO 2014 1203) et l’annexe à l’O du 2 avril 2014, en vigueur
-depuis le 1er juil 2014 (RO 2014 979 1201).
+Mise à jour selon le ch. II al. 1 de l’O du 23 oct. 2013 (RO 2013 3931), l’annexe à l’O du
+2 avr. 2014 (RO 2014 979 1201), le ch. I de l’O de l’OFAG du 20 mai 2014
+(RO 2014 1203) et le ch. I de l’O de l’OFAG du 22 juil. 2014, en vigueur depuis le
+1er août 2014 (RO 2014 2371).
 
 916.01
 
@@ -7584,9 +7592,6 @@ Droit de douane par
 1209.2980
 1209.9100
 
-Nombre de kg brut non soumis au
-régime du PGI
-
 0.10
 0.00
 0.00
@@ -7598,6 +7603,9 @@ régime du PGI
 0.00
 0.50
 0.00
+
+Nombre de kg brut non soumis au
+régime du PGI
 
 Informations
 complémentaires
@@ -7654,24 +7662,24 @@ Numéro tarifaire
 Droit de douane par 100 kg brut
 [1] (CHF)
 
-5.00
-5.00
-5.00
+2.00
+2.00
+2.00
 18.70
 18.70
-5.00
-4.80
-6.40
-13.40
-6.70
-13.40
+2.00
+4.10
+5.50
+11.50
+6.50
+11.50
 0.00
-5.00
+2.00
 0.00
-6.40
+5.50
 18.70
 18.70
-1.50
+0.00
 0.00
 10.00
 10.00
@@ -7907,42 +7915,42 @@ douane par tarifaire
 
 4.70
 3.70
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
+4.00 *
+0.40 *
+3.00 *
+3.00 *
+0.30 *
+3.00 *
+3.00 *
+0.30 *
+4.00 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.10 *
-1.10 *
-1.00 *
-2.55 *
+1.30 *
+1.30 *
+1.20 *
+3.00 *
 42.00
 0.00
-7.00 *
-11.00 *
-11.00 *
-0.20
-11.00 *
-3.00
-0.35 *
-57.00
-11.00 *
-13.00 *
+9.00 *
 15.00 *
-16.00 *
-16.00 *
+15.00 *
+0.20
+15.00 *
+3.00
+0.40 *
+57.00
+15.00 *
+15.00 *
+17.00 *
 18.00 *
-15.70 *
+18.00 *
+20.00 *
+14.70 *
 
 0508.0091
 0708.9010
@@ -7990,16 +7998,16 @@ douane par tarifaire
 [1]
 
 4.70
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
+3.00 *
+0.40 *
+4.00 *
+3.00 *
+0.30 *
+3.00 *
+3.00 *
+0.30 *
+3.00 *
+4.00 *
 0.00
 0.00
 0.00
@@ -8009,23 +8017,23 @@ douane par tarifaire
 40.00
 55.00
 51.50
-11.00 *
+15.00 *
 0.00
 43.00
-0.70 *
+0.90 *
 0.00
 0.00
-11.00 *
+15.00 *
 0.00
 0.10
-11.00 *
-11.00 *
-11.00 *
-22.50 *
+15.00 *
+15.00 *
 13.00 *
-16.00 *
-12.70 *
-16.00 *
+23.20 *
+15.00 *
+18.00 *
+11.70 *
+18.00 *
 20.00
 
 0511.9110
@@ -8074,43 +8082,43 @@ douane par tarifaire
 [1]
 
 0.00
-7.00 *
+9.00 *
+4.00 *
+3.00 *
+0.30 *
+3.00 *
+3.00 *
+0.30 *
+3.00 *
+4.00 *
+0.40 *
 0.00
 0.00
 0.00
 0.00
 0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-11.00 *
-11.00 *
-11.00 *
-5.50 *
-11.00 *
-11.00 *
-1.75 *
-11.00 *
-11.00 *
-11.00 *
+15.00 *
+15.00 *
+15.00 *
+6.50 *
+13.00 *
+15.00 *
+2.25 *
+15.00 *
+15.00 *
+15.00 *
 3.00
 0.00
+15.00 *
+13.00 *
+15.00 *
+0.40 *
 11.00 *
-11.00 *
-11.00 *
-0.35 *
-9.00 *
 1.70
-12.00 *
+14.00 *
 20.00
-16.00 *
-16.00 *
+18.00 *
+18.00 *
 
 0511.9911
 0712.9070
@@ -8158,46 +8166,46 @@ douane par
 [1]
 
 3.70
-7.00 *
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
+9.00 *
+4.00 *
+0.30 *
+3.00 *
+3.00 *
+0.30 *
+3.00 *
+3.00 *
+0.40 *
+4.00 *
 0.00
 0.00
 0.00
 0.00
 3.70
-11.00 *
-11.00 *
-10.00 *
-0.35 *
-1.65 *
+13.00 *
+13.00 *
+12.00 *
+0.40 *
+1.95 *
 0.00
-11.00 *
+15.00 *
 0.00
 0.00
 7.00
 0.10
-11.00 *
-11.00 *
-0.35 *
-1.10 *
-16.00 *
-14.00 *
-16.00 *
-23.50 *
-0.00
+15.00 *
+13.00 *
+0.40 *
+1.50 *
 18.00 *
-19.00 *
+18.00 *
+18.00 *
+24.50 *
+0.00
+20.00 *
+21.00 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 16 juin 2014, en vigueur depuis le
-1er juil. 2014 (RO 2014 1595).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 22 juil. 2014, en vigueur depuis le
+1er août 2014 (RO 2014 2373).
 
 916.01
 
@@ -8267,11 +8275,11 @@ douane par tarifaire
 (CHF)
 [1]
 
-23.65 *
+24.30 *
 0.00
-23.65 *
+24.30 *
 2.70
-1.70 *
+6.70 *
 2.70
 0.00
 3.70
@@ -8383,9 +8391,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-22.00 *
-24.85 *
-19.00 *
+24.00 *
+26.25 *
+21.00 *
 0.00
 0.00
 3.70
@@ -8500,8 +8508,8 @@ douane par tarifaire
 [1]
 
 20.00
-15.00 *
-21.00 *
+17.00 *
+23.00 *
 8.70
 9.70
 4.70
@@ -8615,7 +8623,7 @@ douane par
 (CHF)
 [1]
 
-15.70 *
+14.70 *
 0.70
 2.70
 10.70
@@ -8674,16 +8682,8 @@ douane par
 
 916.01
 
-Production agricole
-
 Numéro
 tarifaire
-
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
-[1]
 
 1513.1991
 1514.1110
@@ -8705,10 +8705,15 @@ douane par tarifaire
 2309.9041
 3505.1010
 3823.1210
+
+Production agricole
+
+Droit de Numéro
+douane par tarifaire
+100 kg brut
+(CHF)
 [1]
 
-62
-
 0.00
 0.00
 0.00
@@ -8720,7 +8725,7 @@ douane par tarifaire
 0.00
 0.00
 0.00
-3.00 *
+3.00
 0.00
 0.00
 0.00
@@ -8774,7 +8779,7 @@ douane par tarifaire
 0.00
 0.00
 0.00
-161.10 *
+161.20 *
 11.70
 0.00
 
@@ -8814,21 +8819,15 @@ douane par tarifaire
 0.00
 0.00
 0.00
-3.00 *
+3.00
 0.00
 0.00
 0.00
 0.00
 2.70
 0.00
-5.65 *
+7.20 *
 17.70
-
-Droit de
-douane par
-100 kg brut
-(CHF)
-[1]
 
 1513.2991
 1514.9910
@@ -8850,8 +8849,11 @@ douane par
 2309.9089
 3823.1110
 
-Les droits de douane peuvent s’écarter du tarif général. Les droits de douane
-modifiés sont signalés par un astérisque («*»).
+Droit de
+douane par
+100 kg brut
+(CHF)
+[1]
 
 0.00
 0.00
@@ -8863,15 +8865,20 @@ modifiés sont signalés par un astérisque («*»).
 1.70
 0.00
 0.00
-7.00 *
+7.00
 5.00
 0.00
 0.00
 0.00
 0.00
-5.65 *
-5.65 *
+7.20 *
+7.20 *
 0.00
+
+[1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
+sont signalés par un astérisque («*»).
+
+62
 
 916.01
 
@@ -9540,7 +9547,7 @@ Annexe 537
 
 37
 
-Abrogée par l’annexe à l’O du 2 avril 2014, avec effet au 1er juil. 2014 (RO 2014 979).
+Abrogée par l’annexe à l’O du 2 avr. 2014, avec effet au 1er juil. 2014 (RO 2014 979).
 
 71
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140701-it-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° luglio 2014)
+del 26 ottobre 2011 (Stato 1° agosto 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -127,7 +127,7 @@ RS 531
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3931).
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Art. 6
 
@@ -264,7 +264,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 (RU 2013 3931).
 RS 916.341
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 916.01
 
@@ -409,7 +409,7 @@ Prezzo d’aggiudicazione e termine di pagamento
 
 6
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 916.01
 
@@ -515,7 +515,7 @@ importazione all’ADC.
 
 8
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 916.01
 
@@ -656,7 +656,7 @@ La designazione dell’unità amministrativa è stata adattata in applicazione d
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 916.01
 
@@ -768,7 +768,7 @@ aver sentito le cerchie interessate.
 
 RS 0.631.256.934.953
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 916.01
 
@@ -915,7 +915,7 @@ Le merci del traffico turistico ai sensi dell’articolo 16 capoverso 2 della le
 Nuovo testo giusta l’all. all’O del 2 apr. 2014, in vigore dal 1° lug. 2014
 (RU 2014 979).
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 916.01
 
@@ -1048,7 +1048,7 @@ Abrogazione e modifica del diritto vigente
 62 4631 4971 6225, 2008 3559 3817, 2009 1265 2585 5871, 2010 727 2323 3565 5539,
 2011 2395 4389 4463 4773 5313 5317].
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Art. 54
 
@@ -1131,14 +1131,13 @@ Contingente doganale
 01
 01
 
-Aggiornato dai n. I delle O del DEFR del 17 set. 2012 (RU 2012 5059), del 31 ott. 2012
-(RU 2012 6229), del 17 set. 2013 (RU 2013 3185), dal n. II cpv. 1 dell’O del 23 ott. 2013
-(RU 2013 3931), dall’all. all’O del 2 apr. 2014 (RU 2014 979 1201) e dal n. I dell’O
-dell’UFAG del 20 mag. 2014, in vigore dal 1° giu. 2014 (RU 2014 1203).
+Aggiornato dal n. II cpv. 1 dell’O del 23 ott. 2013 (RU 2013 3931), dall’all. all’O del 2
+apr. 2014 (RU 2014 979 1201) e dal n. I dell’O dell’UFAG del 22 lug. 2014, in vigore dal
+1° ago. 2014 (RU 2014 2371).
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 2. Disciplinamento del mercato: animali da allevamento e da reddito,
 nonché sperma di bovini
@@ -1376,7 +1375,7 @@ complementari
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Voce di tariffa
 
@@ -1749,7 +1748,7 @@ complementari
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Voce di tariffa
 
@@ -2123,7 +2122,7 @@ complementari
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Voce di tariffa
 
@@ -2470,7 +2469,7 @@ Fontal»): CHF 50.– per 100 kg lordi.
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 [4-3]
 
@@ -2838,7 +2837,7 @@ Informazioni complementari
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Voce di tariffa
 
@@ -3090,7 +3089,7 @@ dal 01.01.2013
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Voce di tariffa
 
@@ -3382,7 +3381,7 @@ Le importazioni nel traffico turistico sono disciplinate all’articolo 47.
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Le prescrizioni specifiche di disciplinamento del mercato sono contenute
 nell’OIEVFF (RS 916.121.10). Le voci di tariffa senza obbligo di PGI non sono
@@ -3738,7 +3737,7 @@ periodo d’auto- approvvigionamento
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Voce di tariffa
 
@@ -4153,7 +4152,7 @@ completo
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Voce di tariffa
 
@@ -4578,7 +4577,7 @@ completo
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 11. Disciplinamento del mercato: ortaggi o legumi congelati
 Per l’importazione dei prodotti di seguito elencati è necessario un PGI. Le deroghe
@@ -4911,7 +4910,7 @@ completo
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Voce di tariffa
 
@@ -5188,7 +5187,7 @@ animali)
 49.00
 59.00
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 916.01
 
@@ -5573,7 +5572,7 @@ PGI non necessario
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Voce di tariffa
 
@@ -6019,7 +6018,7 @@ PGI non necessario
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Voce di tariffa
 
@@ -6431,7 +6430,7 @@ PGI non necessario
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Voce di tariffa
 
@@ -6916,7 +6915,7 @@ Gruppo 10
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Voce di tariffa
 
@@ -7041,6 +7040,7 @@ Aliquota di dazio per 100 kg lordi
 0713.6013
 0713.6092
 0713.9023
+0713.9082
 
 1.25
 4.85
@@ -7065,6 +7065,7 @@ Aliquota di dazio per 100 kg lordi
 0.35
 4.85
 0.35
+4.85
 
 51
 
@@ -7077,7 +7078,6 @@ Voce di tariffa
 Aliquota di dazio per 100 kg lordi
 [1] (CHF)
 
-0713.9082
 1001.1910
 1001.9910
 1002.9010
@@ -7123,7 +7123,6 @@ Aliquota di dazio per 100 kg lordi
 1108.1991
 1108.2010
 
-4.85
 3.35
 28.35
 28.35
@@ -7176,11 +7175,12 @@ un PGI secondo le disposizioni della LAP (RS 531). Le importazioni dalle zone
 franche secondo il regolamento del 22 dicembre 1933 concernente le importazioni in
 Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non sottostanno
 all’obbligo di PGI. Ulteriori deroghe sono indicate nelle colonne 3 e 5.
+
 52
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Le importazioni nel traffico turistico sono disciplinate dall’articolo 47.
 Le prescrizioni specifiche di disciplinamento del mercato sono contenute negli
@@ -7582,7 +7582,7 @@ complementari
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 16. Disciplinamento del mercato: oli e grassi alimentari
 Per l’importazione dei prodotti di seguito elencati è necessario un PGI secondo le
@@ -7644,6 +7644,7 @@ Aliquota di dazio per 100 kg lordi
 1511.9019
 1511.9098
 1511.9099
+1512.1190
 
 83.00
 77.10
@@ -7690,6 +7691,7 @@ Aliquota di dazio per 100 kg lordi
 175.95
 145.50
 156.95
+134.05
 
 Informazioni complementari
 
@@ -7704,7 +7706,6 @@ Voce di tariffa
 Aliquota di dazio per 100 kg lordi
 [1] (CHF)
 
-1512.1190
 1512.1918
 1512.1919
 1512.1998
@@ -7760,8 +7761,8 @@ Aliquota di dazio per 100 kg lordi
 1517.1078
 1517.1083
 1517.1088
+1517.1093
 
-134.05
 164.50
 175.95
 145.50
@@ -7817,6 +7818,7 @@ Aliquota di dazio per 100 kg lordi
 142.15
 103.65
 108.10
+82.65
 
 56
 
@@ -7827,14 +7829,13 @@ PGI non necessario
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Voce di tariffa
 
 Aliquota di dazio per 100 kg lordi
 [1] (CHF)
 
-1517.1093
 1517.1098
 1517.9020
 1517.9063
@@ -7846,7 +7847,6 @@ Aliquota di dazio per 100 kg lordi
 1517.9091
 1517.9099
 
-82.65
 85.45
 1.00
 245.05
@@ -7984,29 +7984,29 @@ Aliquota di dazio
 per 100 kg lordi
 [1] (CHF)
 
-Informazioni complementari
+2.00
+2.00
+2.00
+18.70
+18.70
+2.00
+4.10
+5.50
+11.50
+6.50
+11.50
+0.00
+2.00
+0.00
+5.50
+18.70
+18.70
+0.00
+0.00
+10.00
+10.00
 
-5.00
-5.00
-5.00
-18.70
-18.70
-5.00
-4.80
-6.40
-13.40
-6.70
-13.40
-0.00
-5.00
-0.00
-6.40
-18.70
-18.70
-1.50
-0.00
-10.00
-10.00
+Informazioni complementari
 
 [18-1]
 [18-1]
@@ -8036,17 +8036,18 @@ le importazioni in Svizzera dei prodotti delle zone franche (RS 0.631.256.934.95
 non sottostanno all’obbligo di PGI. Ulteriori deroghe sono indicate nella colonna 3.
 Le importazioni nel traffico turistico sono disciplinate all’articolo 47.
 Le prescrizioni specifiche di disciplinamento del mercato sono contenute nell’ordinanza del 14 novembre 2007 sul vino (RS 916.140).
-[1]
 
 58
+
+916.01
+
+O sulle importazioni agricole
+
+[1]
 
 Sono elencate le aliquote di dazio che divergono dalla tariffa generale.
 Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori
 aliquote di dazio applicabili.
-
-916.01
-
-Importazioni agricole. O
 
 Voce di tariffa
 
@@ -8222,6 +8223,7 @@ tariffa
 1103.1912
 1103.1993
 1104.1220
+1104.1929
 33
 
 60
@@ -8249,54 +8251,55 @@ lordi
 
 4.70
 3.70
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
+4.00 *
+0.40 *
+3.00 *
+3.00 *
+0.30 *
+3.00 *
+3.00 *
+0.30 *
+4.00 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.10 *
-1.10 *
-1.00 *
-2.55 *
+1.30 *
+1.30 *
+1.20 *
+3.00 *
 42.00
 0.00
-7.00 *
-11.00 *
-11.00 *
-0.20
-11.00 *
-3.00
-0.35 *
-57.00
-11.00 *
-13.00 *
+9.00 *
 15.00 *
-16.00 *
-16.00 *
+15.00 *
+0.20
+15.00 *
+3.00
+0.40 *
+57.00
+15.00 *
+15.00 *
+17.00 *
 18.00 *
-15.70 *
+18.00 *
+20.00 *
+14.70 *
+24.30 *
 
 4.70
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
+3.00 *
+0.40 *
+4.00 *
+3.00 *
+0.30 *
+3.00 *
+3.00 *
+0.30 *
+3.00 *
+4.00 *
 0.00
 0.00
 0.00
@@ -8306,63 +8309,65 @@ lordi
 40.00
 55.00
 51.50
-11.00 *
+15.00 *
 0.00
 43.00
-0.70 *
+0.90 *
 0.00
 0.00
-11.00 *
+15.00 *
 0.00
 0.10
-11.00 *
-11.00 *
-11.00 *
-22.50 *
+15.00 *
+15.00 *
 13.00 *
-16.00 *
-12.70 *
-16.00 *
+23.20 *
+15.00 *
+18.00 *
+11.70 *
+18.00 *
 20.00
+24.00 *
 
 0.00
-7.00 *
+9.00 *
+4.00 *
+3.00 *
+0.30 *
+3.00 *
+3.00 *
+0.30 *
+3.00 *
+4.00 *
+0.40 *
 0.00
 0.00
 0.00
 0.00
 0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-11.00 *
-11.00 *
-11.00 *
-5.50 *
-11.00 *
-11.00 *
-1.75 *
-11.00 *
-11.00 *
-11.00 *
+15.00 *
+15.00 *
+15.00 *
+6.50 *
+13.00 *
+15.00 *
+2.25 *
+15.00 *
+15.00 *
+15.00 *
 3.00
 0.00
+15.00 *
+13.00 *
+15.00 *
+0.40 *
 11.00 *
-11.00 *
-11.00 *
-0.35 *
-9.00 *
 1.70
-12.00 *
+14.00 *
 20.00
-16.00 *
-16.00 *
+18.00 *
+18.00 *
+20.00
 
 0508.0091
 0708.9010
@@ -8402,6 +8407,7 @@ lordi
 1103.1922
 1103.2012
 1104.1290
+1104.1993
 
 0511.9110
 0709.9991
@@ -8441,6 +8447,7 @@ lordi
 1103.1929
 1103.2022
 1104.1912
+1104.2220
 
 0511.9911
 0712.9070
@@ -8480,6 +8487,7 @@ lordi
 1103.1932
 1103.2092
 1104.1922
+1104.2230
 
 Aliquota di
 dazio per
@@ -8489,55 +8497,55 @@ lordi
 [1]
 
 3.70
-7.00 *
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
+9.00 *
+4.00 *
+0.30 *
+3.00 *
+3.00 *
+0.30 *
+3.00 *
+3.00 *
+0.40 *
+4.00 *
 0.00
 0.00
 0.00
 0.00
 3.70
-11.00 *
-11.00 *
-10.00 *
-0.35 *
-1.65 *
+13.00 *
+13.00 *
+12.00 *
+0.40 *
+1.95 *
 0.00
-11.00 *
+15.00 *
 0.00
 0.00
 7.00
 0.10
-11.00 *
-11.00 *
-0.35 *
-1.10 *
-16.00 *
-14.00 *
-16.00 *
-23.50 *
-0.00
+15.00 *
+13.00 *
+0.40 *
+1.50 *
 18.00 *
-19.00 *
+18.00 *
+18.00 *
+24.50 *
+0.00
+20.00 *
+21.00 *
+14.70 *
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 16 giu. 2014, in vigore dal 1° lug. 2014
-(RU 2014 1595).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 22 lug. 2014, in vigore dal 1° ago. 2014
+(RU 2014 2373).
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Voce di
 tariffa
 
-1104.1929
 1104.2320
 1104.2932
 1104.3081
@@ -8590,6 +8598,7 @@ tariffa
 1508.1010
 1509.9010
 1511.9091
+1512.2110
 
 Aliquota di Voce di
 dazio per tariffa
@@ -8612,11 +8621,10 @@ lordi
 (CHF)
 [1]
 
-23.65 *
 0.00
-23.65 *
+24.30 *
 2.70
-1.70 *
+6.70 *
 2.70
 0.00
 3.70
@@ -8665,10 +8673,10 @@ lordi
 0.00
 0.00
 0.00
+0.00
 
-22.00 *
-24.85 *
-19.00 *
+26.25 *
+21.00 *
 0.00
 0.00
 3.70
@@ -8719,10 +8727,10 @@ lordi
 0.00
 0.00
 0.00
+0.00
 
-20.00
-15.00 *
-21.00 *
+17.00 *
+23.00 *
 8.70
 9.70
 4.70
@@ -8773,8 +8781,8 @@ lordi
 0.00
 0.00
 0.00
+0.00
 
-1104.1993
 1104.2390
 1104.2933
 1104.3093
@@ -8827,8 +8835,8 @@ lordi
 1508.9011
 1510.0010
 1512.1110
+1512.2910
 
-1104.2220
 1104.2912
 1104.2993
 1105.1021
@@ -8881,8 +8889,8 @@ lordi
 1508.9091
 1511.1010
 1512.1911
+1513.1110
 
-1104.2230
 1104.2923
 1104.3070
 1105.2021
@@ -8935,6 +8943,7 @@ lordi
 1509.1010
 1511.9011
 1512.1991
+1513.1911
 
 Aliquota di
 dazio per
@@ -8943,7 +8952,6 @@ lordi
 (CHF)
 [1]
 
-15.70 *
 0.70
 2.70
 10.70
@@ -8996,6 +9004,7 @@ lordi
 0.00
 0.00
 0.00
+0.00
 
 61
 
@@ -9004,7 +9013,6 @@ lordi
 Voce di
 tariffa
 
-1512.2110
 1513.1991
 1514.1110
 1515.1110
@@ -9046,8 +9054,7 @@ lordi
 0.00
 0.00
 0.00
-0.00
-3.00 *
+3.00
 0.00
 0.00
 0.00
@@ -9057,7 +9064,6 @@ lordi
 0.00
 3.70
 
-1512.2910
 1513.2110
 1514.1910
 1515.1910
@@ -9095,7 +9101,6 @@ lordi
 0.00
 0.00
 0.00
-0.00
 8.70
 0.00
 0.00
@@ -9104,11 +9109,10 @@ lordi
 0.00
 0.00
 0.00
-161.10 *
+161.20 *
 11.70
 0.00
 
-1513.1110
 1513.2911
 1514.9110
 1515.2110
@@ -9146,18 +9150,16 @@ lordi
 0.00
 0.00
 0.00
-0.00
-3.00 *
+3.00
 0.00
 0.00
 0.00
 0.00
 2.70
 0.00
-5.65 *
+7.20 *
 17.70
 
-1513.1911
 1513.2991
 1514.9910
 1515.2910
@@ -9192,18 +9194,17 @@ lordi
 0.00
 0.00
 0.00
-0.00
 1.70
 0.00
 0.00
-7.00 *
+7.00
 5.00
 0.00
 0.00
 0.00
 0.00
-5.65 *
-5.65 *
+7.20 *
+7.20 *
 0.00
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
@@ -9213,7 +9214,7 @@ sono contrassegnate con «*».
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Allegato 334
 (art. 10)
@@ -9412,7 +9413,7 @@ contingente doganale
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Contingente
 doganale n.
@@ -9616,7 +9617,7 @@ Volume del contingente doganale
 4590
 [1]
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 916.01
 
@@ -9803,7 +9804,7 @@ Volume del contingente doganale
 
 916.01
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 Contingente
 doganale n.
@@ -9890,7 +9891,7 @@ del contingente
 Nuovo testo giusta il n. I dell’O dell’UFAG del 3 dic. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4531).
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 916.01
 Allegato 537
@@ -9951,7 +9952,7 @@ imposizione (CHF)
 5.–
 3.–
 
-Importazioni agricole. O
+O sulle importazioni agricole
 
 916.01
 Allegato 7
