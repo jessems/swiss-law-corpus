@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911.6"
 title: "Studienreglement für das Bachelor- und Masterstudium Sekundarstufe I"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/133631/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/133632/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23829"
 format: "pdf"
 ---
@@ -35,3 +35,5 @@ BAG 08–83, in Kraft am 1. 8. 2008
 BAG 12–55, in Kraft am 1. 8. 2012
 11.6.2013 R
 BAG 13–55, in Kraft am 1. 8. 2013
+6.6.2014 R
+BAG 14–57, in Kraft am 1. 8. 2014
