@@ -1,480 +1,491 @@
 ---
 jurisdiction: "GR"
 number: "427.200"
-title: "Gesetz über die Pädagogische Hochschule"
+title: "Gesetz über Hochschulen und Forschung"
 lang: "rm"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/46987/rm"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/46995/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8830"
 format: "pdf"
 ---
 
 427.200
 
-Lescha davart la scola auta da pedagogia (LSAP)
-dals 8 da december 2004
-Il cussegl grond dal chantun Grischun 1),
-sa basond sin l'art. 47 cifra 5 e sin l'art. 89 al. 3 da la constituziun
-chantunala 2),
-suenter avair gì invista da la missiva da la regenza dals 21 da settember
-2004 3),
+Lescha davart las scolas autas e la perscrutaziun (LSAP)
+dals 24-10-2012 (versiun dals 01-08-2014)
+
+Il cussegl grond dal chantun Grischun1),
+sa basond sin l'art. 31 al. 1 e sin l'art. 89 al. 3 da la constituziun chantunala2),
+suenter avair gì invista da la missiva da la regenza dals 26 da zercladur 2012 3),
 concluda:
 
-I.
-
-Disposiziuns generalas
-
+1. Disposiziuns generalas
 Art. 1
-Questa lescha regla la direcziun e la finanziaziun da la scola auta da Object
-pedagogia (scola auta).
-Art. 2
+Object
 1
-La scola auta procura per ina scolaziun qualitativamain buna da persunas Incumbensas
-d'instrucziun, spezialmain er per la part tudestga, rumantscha e taliana dal
+Questa lescha regla – cun resalva da disposiziuns respectivas dal dretg federal sco
+er da cunvegnas interchantunalas – la promoziun da las scolas autas sco er dals
+instituts da perscrutaziun universitars e d'auters instituts da perscrutaziun tras il
 chantun.
 2
-Ella metta a disposiziun purschidas da scolaziun che s'orienteschan a la
-pratica en ils secturs dals studis da diplom e da la furmaziun
-supplementara sco er purschidas en ils secturs da la perscrutaziun e dal
-svilup, da la scolaziun da persunas d'instrucziun da praticum sco er da las
-prestaziuns da servetsch per terzas persunas.
+Ella furma la basa legala per finanziar curs preparatorics per scolaziuns dal sectur
+terziar.
+Art. 2
+Intent
+1
+Scolas autas ed instituts da perscrutaziun èn instituziuns da l'instrucziun, da la
+perscrutaziun, dal servetsch e da la furmaziun supplementara scientifica.
+2
+Els gidan a sviluppar la societad e l'economia dal chantun e da sias regiuns.
 3
-La scola auta metta a disposiziun purschidas da scolaziun che
-qualifitgeschan d'instruir en auters chantuns ed en il principadi da
-Liechtenstein.
-4
-La regenza po surdar ulteriuras incumbensas a la scola auta.
+Il chantun promova la domiciliaziun da scolas autas e d'instituts da perscrutaziun
+che servan als interess dal chantun.
 Art. 3
+Libertad da l'instrucziun e da la perscrutaziun
 1
-L'admissiun als singuls studis premetta ina furmaziun preliminara Premissas
-d'admissiun al
-adattada.
-studi
-1) PCG 2004/2005, 908
-2) DG 110.100
-3) pagina 1115
+L'instrucziun e la perscrutaziun scientifica èn libras.
+1)
+2)
+3)
 
-1-7-2009
+PCG 2012/2013, 255
+DG 110.100
+pagina 445
+
+* tabellas da las modificaziuns a la fin dal relasch
 
 1
 
 427.200
-
-Lescha davart la scola auta da pedagogia (LSAP)
-Sco cumprova servan per regla:
-1. la maturitad gimnasiala per la scolaziun a persuna d'instrucziun da la
-scola primara;
-2. la terminaziun cun success d'ina scola media da diplom u
-professiunala per la scolaziun a persuna d'instrucziun da la scolina.
-3
-La regenza relascha disposiziuns davart l'admissiun d'ulteriuras
-furmaziuns preliminaras, spezialmain dal sectur da la furmaziun
-professiunala.
 2
 
-Studi, diploms
-
-Collavuraziun
-
-Cunvegnas
-
+Il giudicament etic dals meds impundids e la responsabladad per in tractament
+persistent da l'ambient e da las resursas èn parts integralas da l'activitad scientifica.
 Art. 4
-Ils studis per persunas d'instrucziun da la scolina e per persunas
-d'instrucziun da la scola primara duran per regla 3 onns. Els
-intermedieschan enconuschientschas ed abilitads professiunalas, praticas,
-educativas e culturalas e promovan il svilup da la persunalitad.
-2
-En ils studis a norma dals reglaments d'examen intermediescha la scola
-auta diploms renconuschids en Svizra.
+Cooperaziuns
 1
-
+En lur champ d'incumbensas coopereschan las scolas autas ed ils instituts da
+perscrutaziun cun l'economia sco er cun organisaziuns e cun instituziuns naziunalas
+ed estras dal sectur da la furmaziun, da la scienza e da la perscrutaziun.
 Art. 5
-La scola auta collavura en ses champ d'incumbensas cun autras
-instituziuns da scolaziun e da perscrutaziun e po s'associar ad ina
-federaziun da scolas autas.
+Dretgs dals bains immaterials
+1
+Cun excepziun dals dretgs d'autur tutgan a las scolas autas chantunalas tut ils dretgs
+vi dals bains immaterials ch'èn vegnids stgaffids da persunas cun exequir lur
+activitad uffiziala en questas scolas autas.
 Art. 6
-La regenza po far cunvegnas cun auters chantuns u stadis sco er cun autras
-instituziuns ch'èn responsablas per la scola dal dretg public u privat davart
-la collavuraziun concernent la scolaziun u l'acquist d'ina furmaziun
-preliminara adattada per il studi a la scola auta.
-
-II.
-
-Furma giuridica,
-sedia
-
-Incarica da
-prestaziun,
-rapport
-
+Utilisaziun dals resultats da la perscrutaziun
+1
+Las scolas autas ed ils instituts da perscrutaziun sa stentan ch'ils resultats da lur
+perscrutaziun vegnian duvrads.
 2
+En il rom da lur incumbensas tenor lescha e da lur incarica da prestaziun pon ellas
+ed els sa participar a persunas giuridicas dal dretg public e dal dretg privat per
+duvrar ils dretgs dals bains immaterials.
+3
+Il chantun sustegna las scolas autas ed ils instituts da perscrutaziun tar fundaziuns
+d'interpresas tras excorporaziun che han lur domicil en il Grischun; el po pajar
+contribuziuns per quai.
 
-Furma giuridica, furniziun da prestaziuns ed
-organisaziun
-
+2. Scolas autas purtadas dal chantun
 Art. 7
-La scola auta da pedagogia è in institut autonom dal dretg public
-chantunal cun sedia a Cuira.
+Creaziun da novas scolas autas
+1
+Il cussegl grond concluda davart la creaziun da novas scolas autas che vegnan
+purtadas d'instituziuns chantunalas.
+2
+L'integraziun en la cuntrada svizra da scolas autas, la plivalur per il chantun e per
+sia economia sco er la finanziabladad ston vegnir cumprovadas.
+3
+Scolas autas che vegnan purtadas dal chantun vegnan manadas sco instituts
+autonoms da dretg public.
 Art. 8
+Scolas autas existentas
 1
-La regenza regla las prestaziuns che ston vegnir furnidas da la scola auta
-en in contract general ed en in contract annual.
+La scola auta da pedagogia dal Grischun (SAPGR) e la scola auta da tecnica ed
+economia Cuira (SATE) èn scolas autas che vegnan purtadas dal chantun.
+
 2
-Las pretensiuns al rapport vegnan regladas en il contract general. Il
-rapport sto vegnir fatg almain annualmain e sto cuntegnair spezialmain ils
-indicaturs essenzials davart il giudicament da las prestaziuns, dal resultat e
-da la qualitad.
-
-1-7-2009
-
-Lescha davart la scola auta da pedagogia (LSAP)
 
 427.200
-
 Art. 9
+SAPGR
 1
-La scola auta è independenta en sia organisaziun e libra en la gestiun, Organisaziun,
-gestiun e
-uschenavant che quai è cumpatibel cun l'incarica da prestaziuns.
-contabilitad
+La SAPGR procura per la scolaziun da las persunas d'instrucziun. En quest connex
+resguarda ella spezialmain ils basegns dal Grischun e dals chantuns vischins. Ella
+porscha programs da bachelor en pedagogia e po manar tras programs da master.
 2
-Ella ha in'atgna contabilitad. Il champ d'applicaziun da la legislaziun
-davart las finanzas dal chantun Grischun sa restrenscha sin ils princips da
-la legalitad, da la spargnusadad, da la rentabilitad e da l'effizienza sco er
-dal rendaquint ordinari.
+Ella promova la furmaziun supplementara da persunas d'instrucziun da tut ils
+stgalims da la scola populara e la scolaziun da las persunas d'instrucziun da
+praticum, fa perscrutaziun applitgada e svilup applitgà en il sectur da la scola
+populara e porscha servetschs a terzas persunas.
 Art. 10
+SATE Cuira
 1
-Ils organs èn il cussegl da la scola auta, la direcziun da la scola ed il post Organs
-1. geners ed
-da revisiun.
-elecziun
+La SATE Cuira porscha programs da bachelor e da master en tecnica ed en
+economia.
 2
-La regenza elegia il cussegl da la scola auta, nominescha il presidi da
-quel e fixescha ils princips strategics per la gestiun da la scola auta. Ella
-elegia il post da revisiun.
-3
-La durada d'uffizi da las commembras e dals commembers dal cussegl
-da la scola auta importa 4 onns. Duas reelecziuns èn pussaivlas.
+Ella promova la furmaziun supplementara da forzas da cader da l'economia e da
+l'administraziun, fa perscrutaziun applitgada e svilup applitgà e porscha servetschs a
+terzas persunas.
 Art. 11
+Admissiun
 1
-Al cussegl da la scola auta appartegnan maximalmain set commembras e 2. cussegl da la
-scola auta
-commembers. El è l'organ suprem.
+L'admissiun als singuls studis da las scolas autas sa drizza tenor las prescripziuns
+da la confederaziun e da cunvegnas interchantunalas.
 2
-Il cussegl da la scola auta è spezialmain cumpetent per:
-1. fixar ils accents en la scolaziun e furmaziun supplementara, en la
-perscrutaziun ed en il svilup sco er en la purschida da prestaziuns da
-servetsch; deliberar il model directiv ed ils plans d'instrucziun;
-2. far propostas a la regenza davart il relasch da disposiziuns concernent
-las premissas d'admissiun, l'urden da scola e da promoziun sco er
-davart la fixaziun dals daners da studi da las studentas e dals
-students;
-3. eleger e relaschar la rectura u il rectur, las ulteriuras commembras ed
-ils ulteriurs commembers da la direcziun da la scola e las docentas ed
-ils docents en uffizi cumplain; surdar il titel da professuressa u da
-professer;
-4. deliberar il preventiv, il contract general ed il contract annual, il
-rapport annual ed il quint annual per mauns da la regenza;
-5. relaschar disposiziuns cumplementaras davart l'organisaziun e davart
-la gestiun, davart la cooperaziun da las appartegnentas e dals
-appartegnents da la scola auta, davart ulteriuras taxas e davart
-l'indemnisaziun per il diever da localitads, d'indrizs e da material;
-6. survegliar la gestiun, il controlling e la garanzia da qualitad.
+Sin dumonda dal cussegl da la scola auta po la regenza relaschar restricziuns
+d'admissiun per singulas scolas autas u per tscherts studis.
 3
-Il cussegl da la scola auta po nominar giuntas u consultar spezialistas e
-spezialists per incumbensas spezialas.
-
-1-7-2009
-
+En cas da restricziuns d'admissiun decida la qualificaziun da las candidatas e dals
+candidats da studi. La qualificaziun vegn sclerida avant che cumenzar cun il studi
+cun agid d'ina procedura da qualificaziun fixada dal cussegl da la scola auta e
+suenter il cumenzament dal studi cun agid d'examens preliminars.
+Art. 12
+Organs da las scolas autas ed elecziun
+1
+Mintga scola auta ha ses agens organs. Quai èn il cussegl da la scola auta che
+cumpiglia maximalmain set commembras e commembers, la direcziun da la scola
+auta ed il post da revisiun.
+2
+La regenza elegia il cussegl da la scola auta e designescha ses presidi. En quest
+connex resguarda ella ils interess da l'economia e da las instituziuns da scolaziun.
+3
+La regenza elegia il post da revisiun.
+Art. 13
+Cussegl da la scola auta
+1
+Il cussegl da la scola auta sco organ strategic intern è spezialmain cumpetent per:
+a)
+planisar e survegliar che las finamiras fixadas en connex cun l'incarica da
+prestaziun da la regenza vegnian cuntanschidas;
+b)
+deliberar il preventiv per mauns da la regenza e survegliar las finanzas;
+c)
+fixar l'organisaziun directiva sco er las directivas per il reporting e per il
+manaschament da qualitad en furma d'in reglament;
 3
 
 427.200
+d)
 
-3. direcziun da la
-scola
-
-4. post da
-revisiun
-
-Appartegnentas
-ed appartegnents
-da la scola auta
-1. persunal
-a) engaschament 1)
-
-b) retratga da la
-permissiun
-d'instruir
-
-2. studentas e
-students
-
-Lescha davart la scola auta da pedagogia (LSAP)
-
-Art. 12
-A la direcziun da la scola appartegnan la rectura u il rectur sco er las
-manadras ed ils manaders da las partiziuns. La direcziun da la scola è
-responsabla per la direcziun operativa e pedagogica da la scola auta. La
-rectura u il rectur represchenta la scola auta vers anor.
-Art. 13
-Il post da revisiun controlla la contabilitad e fa in rapport per mauns da la
-regenza e dal cussegl da la scola auta.
+eleger e destituir la rectura u il rectur, las commembras ed ils commembers da
+la direcziun da la scola auta sco er las docentas ed ils docents en uffizi
+principal;
+e)
+surdar e retrair il titel da professuressa u da professer;
+f)
+reglar andaments da procedura dal manaschi da scola auta e fixar las taxas da
+studi en il rom da la media svizra;
+g)
+decider davart fundaziuns d'interpresas tras excorporaziun.
+2
+Il cussegl da la scola auta po nominar cumissiuns u consultar spezialistas e
+spezialists per incumbensas spezialas.
 Art. 14
+Direcziun da la scola auta
 1
-Las relaziuns d'engaschament sa drizzan tenor l'ordinaziun davart la
-relaziun da lavur da las collavuraturas e dals collavuraturs 2) dal chantun
-Grischun.
+Da la direcziun da la scola auta fan part – ultra da la rectura u dal rectur – almain
+las persunas ch'èn responsablas per l'instrucziun e per la perscrutaziun.
 2
-Las disposiziuns da quella ordinaziun valan per la scola auta tuttina sco
-per il center da furmaziun per la sanadad ed ils fatgs socials.
-Art. 14a 3)
-1
-Il departament po retrair la permissiun d'instruir e remartgar la retratga
-en il diplom d'instrucziun, sche la qualificaziun per instruir manca. Sche
-las relaziuns sa midan essenzialmain, po il departament revocar la retratga
-ed emetter per la persuna pertutgada in diplom d'instrucziun senza
-remartga.
-2
-Il departament po communitgar la retratga e la reconcessiun da la
-permissiun d'instruir a las autoritads che engaschan persunas d'instrucziun
-entaifer il chantun ed annunziar quai al post ch'è incumbensà da manar ina
-glista naziunala davart persunas d'instrucziun senza permissiun d'instruir.
-3
-… 4)
+Operativamain vegnan las scolas autas manadas da la rectura u dal rectur. Ella u el
+presidiescha la direcziun da la scola auta, ha il dretg da dar directivas a las
+commembras ed als commembers da la direcziun da la scola auta e represchenta la
+scola auta vers anora.
 Art. 15
+Appartegnentas ed appartegnents da la scola auta
 1
-Per l'admissiun ad in studi ston las studentas ed ils students ademplir las
-premissas d'admissiun.
+Las appartegnentas ed ils appartegnents da la scola auta èn:
+a)
+la direcziun da la scola auta;
+b)
+las docentas ed ils docents;
+c)
+las assistentas ed ils assistents, las collavuraturas ed ils collavuraturs
+scientifics sco er las doctorandas ed ils doctorands;
+d)
+las studentas ed ils students sco er las audituras ed ils auditurs;
+e)
+las collavuraturas ed ils collavuraturs administrativs e tecnics.
+Art. 16
+
+Engaschament da las appartegnentas e dals appartegnents da las
+scolas autas
+1
+Las relaziuns d'engaschament sa drizzan tenor la lescha davart la relaziun da lavur
+da las collavuraturas e dals collavuraturs dal chantun Grischun.
+
+3. Scolas autas betg purtadas dal chantun
+Art. 17
+Permissiun da manaschi
+1
+Per installar e per manar instituziuns dal sectur da las scolas autas che na vegnan
+betg purtadas dal chantun basegni ina permissiun da manaschi da la regenza, sch'i
+vegnan concedids grads academics.
 2
-La direcziun da la scola po excluder studentas e students da la scola auta:
-
-1) versiun tenor l'art. 1 da la lescha davart l'adattaziun da relaschs a la cunvegna
-
-interchantunala davart la renconuschientscha da certificats da scolaziun dals 25
-d'avrigl 2006; CUL 2006, FUC 2006_1797; entrà en vigur il 1. da schaner 2007
-2) ussa lescha dal persunal, DG 170.400, e legislaziun executiva
-3) versiun tenor l'art. 1 da la lescha davart l'adattaziun da relaschs a la cunvegna
-interchantunala davart la renconuschientscha da certificats da scolaziun dals 25
-d'avrigl 2006; CUL 2006, FUC 2006_1797; entrà en vigur il 1. da schaner 2007
-4) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
-CUL 2006, FUC 3315; entrà en vigur il 1. da schaner 2007
-
+La permissiun da manaschi po vegnir concedida, sche l'instituziun cumprova sin
+agens custs che:
+a)
+la garanzia per ademplir l'incumbensa per pli ditg è dada;
 4
 
-1-7-2009
-
-Lescha davart la scola auta da pedagogia (LSAP)
-1.
-2.
-III.
-
 427.200
+b)
+c)
 
-en cas da la mancanza da qualificaziun per la professiun da magistra
-u da magister;
-sco la mesira disciplinara la pli severa.
-Finanzas
+il basegn per manar ina tala instituziun sin il stgalim d'ina scola auta è avant
+maun;
+la scolaziun intermediada correspunda a las pretensiuns legalas che vegnan
+fatgas ad ina scolaziun svizra da scola auta.
 
-Art. 16
-Ils meds finanzials ch'èn necessaris per ademplir las incumbensas vegnan Finanziaziun
-procurads oravant tut tras:
-1. daners da studi, taxas da curs ed indemnisaziuns per prestaziuns da
-servetsch;
-2. contribuziuns dal chantun, d'auters chantuns e da la confederaziun;
-3. contribuziuns e donaziuns da terzas persunas;
-4. emprests e credits.
-Art. 17
-1
-Il chantun paja a la scola auta ina contribuziun al deficit da gestiun. El po Contribuziun
-pajar la contribuziun en il rom d'in preventiv global u en furma da chantunala,
-reservas e
-pauschalas che sa drizzan tenor la prestaziun.
-retenziuns
-2
-La regenza regla ils detagls davart il preventiv e la contabilitad, davart
-ils custs ed ils retgavs imputabels, davart ils contracts generals ed ils
-contracts annuals, davart il rapport, davart far e duvrar reservas e
-retenziuns sco er davart prestar pajaments anticipads.
+4. Instituts da perscrutaziun universitars ed auters instituts da
+perscrutaziun
 Art. 18
+Concessiun da l'incarica da prestaziun
 1
-Il preventiv, ils contracts generals ed ils contracts annuals sco er il Surveglianza
-rapport annual ed il quint annual ston vegnir suttamess a la regenza per
-l'approvaziun.
-2
-Il rapport annual ed il quint annual ston vegnir suttamess al cussegl
-grond per prender enconuschientscha.
+Per instituts da perscrutaziun universitars e per auters instituts da perscrutaziun po
+la regenza conceder ina incarica da prestaziun cun contribuziun globala, sche las
+suandantas premissas èn ademplidas cumulativamain:
+a)
+igl exista in interess chantunal suffizient;
+b)
+la qualitad scientifica è cumprovada;
+c)
+l'instituziun purtadra cumprova ina finanziaziun stabila.
+
+5. Organisaziun
 Art. 19
-La responsabladad da la scola auta sa drizza tenor la lescha chantunala da Responsabladad
-responsabladad.
 
-1-7-2009
-
+Incarica da prestaziun
+1. princip
+1
+Las incaricas da prestaziun che duran per regla 4 onns determineschan – en
+enclegientscha cun ils organs strategics cumpetents – las cundiziuns, tenor las qualas
+i vegnan concedidas las contribuziuns globalas.
+2
+Las contribuziuns globalas fixadas en las incaricas da prestaziun vegnan pajadas da
+la regenza, cun la resalva ch'il cussegl grond approveschia mintga onn il preventiv.
+3
+Il champ d'applicaziun da la legislaziun davart las finanzas dal chantun Grischun sa
+restrenscha als princips da la legalitad, da la spargnusadad, da la rentabilitad e da
+l'effizienza sco er dal rendaquint ordinari.
+Art. 20
+2. concessiun
+1
+La regenza conceda a las scolas autas che vegnan purtadas dal chantun ina incarica
+da prestaziun cun contribuziun globala.
+2
+Sch'ina instituziun dal sectur da las scolas autas che na vegn betg purtada dal
+chantun ha ina permissiun da manaschi e sch'igl è avant maun in interess chantunal
+suffizient, po la regenza conceder ina incarica da prestaziun cun contribuziun
+globala.
+Art. 21
+Cumpetenza da la regenza
+1
+La regenza è cumpetenta per:
+a)
+fixar la strategia chantunala da scola auta e da perscrutaziun;
 5
 
 427.200
+b)
+c)
+d)
+e)
 
-Lescha davart la scola auta da pedagogia (LSAP)
-
-IV.
-Via giudiziala
-
-Titel
-
-Art. 20 1)
-1
-Cunter decisiuns da la direcziun da la scola po vegnir fatg recurs tar il
-cussegl da la scola auta; cunter sias decisiuns po vegnir fatg recurs tar il
-departament.
-2
-Il termin per meds legals importa:
-a) 10 dis tar decisiuns concernent l'inadmissiun al studi sco er concernent l'examen final betg reussì;
-b) 30 dis en ils ulteriurs cas.
-3
-… 2)
-Art. 21
-1
-In titel ch'è vegnì acquistà illegalmain vegn retratg da l'instanza che l'ha
-dà.
-2
-Resalvada resta la persecuziun penala pervia dal purtar
-nunautorisadamain in titel protegì.
-
-V.
-Execuziun
-
-Mesiras per
-l'independenza
-
-Assegnaziun da la
-facultad
-
-Giurisdicziun
-
-Disposiziuns finalas
+approvar las incaricas da prestaziun;
+deliberar las contribuziuns globalas annualas sin basa dal credit tenor il
+preventiv ch'è vegnì approvà dal cussegl grond;
+fixar ils criteris per controllar che las finamiras da las incaricas da prestaziun
+sco er da las prescripziuns per la budgetaziun e per il rendaquint sajan
+ademplidas;
+relaschar disposiziuns per scolas autas purtadas dal chantun che reglan la
+cooperaziun, las finanzas e la contabilitad, il manaschament d'immobiglias sco
+er la segiraziun da la proprietad immobigliara.
 
 Art. 22
+Rapportaziun al cussegl grond
 1
-La regenza relascha las disposiziuns executivas necessarias 3).
-2
-Il departament po sustegnair mesiras che servan a la collavuraziun ed a
-la coordinaziun tranter las singulas instituziuns dal sectur da las scolas
-autas e dal sectur da la furmaziun professiunala superiura.
+Il rapport annual ed il quint annual da las scolas autas chantunalas ston vegnir
+suttamess al cussegl grond per laschar prender enconuschientscha.
+
+6. Finanziaziun
 Art. 23
-Per il termin da l'entrada en vigur da questa lescha prenda la regenza tut
-las mesiras necessarias per l'independenza da la scola auta da pedagogia.
-Ella è autorisada da far tut ils acts giuridics che stattan en connex cun
-quai.
-Art. 24
+Pajaments da las contribuziuns
 1
-Bains immobigliars che servan – il mument da l'entrada en vigur da
-questa lescha – al manaschi da la scola auta, restan en proprietad dal
-chantun e vegnan mess a disposiziun a l'institut per contract consensual.
-
-1) integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-
-(LGA); CUL 2006, FUC 3315; entrà en vigur il 1. da schaner 2007
-2) abolì tenor l'art. 19bis cifra 2 da la lescha davart las scolas medias, DG 425.000;
-
-entrà en vigur il 1. da settember 2008
-3) DG 427.205
+Las contribuziuns globalas che vegnan pajadas sin basa da las incaricas da
+prestaziun vegnan fixadas en il rom dal preventiv.
+2
+A la finanziaziun da basa d'instituts da perscrutaziun d'impurtanza naziunala tenor
+la legislaziun federala paja il chantun ina contribuziun che importa maximalmain 80
+pertschient da la contribuziun da la confederaziun.
+3
+Ad ulteriurs instituts da perscrutaziun po il chantun pajar contribuziuns da
+maximalmain 50 pertschient dals custs imputabels. La regenza determinescha ils
+custs imputabels applitgond las disposiziuns correspundentas dal dretg federal.
+Art. 24
+Contribuziuns d'investiziun
+1
+En il rom da las cumpetenzas finanzialas tenor la constituziun chantunala po la
+regenza conceder contribuziuns als custs imputabels per novs edifizis, per
+engrondiments, per midadas, per sanaziuns sco er per ils indrizs e per las
+infrastructuras da perscrutaziun ch'èn colliads cun quai.
+2
+La regenza fixescha ils custs imputabels.
+3
+En il rom da lur pussaivladads sa participeschan las scolas autas ed ils instituts da
+perscrutaziun adequatamain a las investiziuns.
+4
+Contribuziuns da construcziun u contribuziuns a la cumpra d'immobiglias pon er
+vegnir pajadas sco pauschala.
 
 6
 
-1-7-2009
-
-Lescha davart la scola auta da pedagogia (LSAP)
-
 427.200
-
-Il mobigliar e la provisiun da rauba che serva a la scola auta
-professiunala da pedagogia vegnan transferids gratuitamain a l'institut.
-2
-
 Art. 25
+Distincziuns e contribuziuns da promoziun
 1
-La scola auta surpiglia las relaziuns contractualas che pertutgan la scola Cuntinuaziun ed
-adattaziun da
-auta professiunala da pedagogia.
-relaziuns
-2
-Ella cuntinuescha sco patruna las relaziuns da lavur che pertutgan la giuridicas
-scola auta professiunala da pedagogia. Las relaziuns d'engaschament ston
-vegnir stabilidas da nov entaifer in onn dapi l'entrada en vigur da questa
-lescha.
-3
-Per las disposiziuns relaschadas avant l'entrada en vigur da questa lescha
-sco er per proceduras pendentas e per meds legals vegn applitgà il dretg
-vertent confurm al senn.
+La regenza po distinguer prestaziuns scientificas spezialas e pajar contribuziuns da
+promoziun a scienziadas ed a scienziads sco er a doctorandas ed a doctorands
+grischuns extraordinaris. En quest connex resguarda ella er interess linguistics e
+culturals.
 Art. 26
-Midada dal dretg
-Las leschas qua sutvart vegnan midadas sco suonda:
-vertent
-1. Lescha davart las scolinas dal chantun Grischun (lescha da scolina)
-1)
-dals 17 da matg 1992
-
-2.
-
-Art. 11 marginala sco er alineas 1 e 2
+Contribuziuns per la collavuraziun
 1
-Sco persuna d'instrucziun po vegnir engaschà tgi ch'è en possess
-d'in diplom grischun, d'in diplom renconuschì en Svizra u d'ina
-permissiun da dar scola concedida da l'uffizi.
-2
-abolì
-Lescha davart las scolas popularas dal chantun Grischun (lescha da
-scola) dals 26 da november 2000 2) (DG 421.000)
-Art. 32 marginala sco er alineas 1 e 2
-Sco persuna d'instrucziun da la scola primara po vegnir engaschà tgi
-che posseda la patenta grischuna da magistra u da magister, in diplom
-renconuschì en Svizra u ina permissiun da dar scola concedida da
-l'uffizi.
-2
-Sco persuna d'instrucziun da classas pitschnas, da la scola reala, da
-la scola secundara e sco persuna d'instrucziun spezialisada po vegnir
-engaschà tgi che posseda in diplom renconuschì en Svizra u da la
-regenza u ina permissiun da dar scola concedida da l'uffizi.
+Il departament po sustegnair mesiras che promovan la collavuraziun e la
+coordinaziun da las singulas scolas autas e dals singuls instituts da perscrutaziun cun
+la furmaziun professiunala superiura e cun il stgalim secundar II.
+Art. 27
+Contribuziuns a curs preparatorics
 1
-
-Premissas
-d'engaschament
-
-Premissas
-d'engaschament
-
-1) DG 420.500
-2) DG 421.000
-
-1-7-2009
+Il chantun po pajar contribuziuns a curs preparatorics per scolaziuns dal sectur
+terziar. La regenza fixescha las contribuziuns en il rom d'incaricas da prestaziun.
+2
+Il chantun surpiglia quels custs che resultan da cunvegnas dal dretg administrativ
+suenter avair deducì eventualas contribuziuns da las vischnancas.
+Art. 28
+Funtaunas d'entradas
+1
+Las scolas autas ed ils instituts da perscrutaziun che han ina incarica da prestaziun
+han en spezial las suandantas funtaunas d'entradas:
+a)
+taxas da studi e da curs;
+b)
+contribuziun dal chantun;
+c)
+contribuziuns d'autras instituziuns dal maun public e da la confederaziun;
+d)
+contribuziuns e donaziuns da terzas persunas;
+e)
+retgavs da purschidas da servetsch e da furmaziun supplementara.
+Art. 29
+Budgetaziun
+1
+Mintga scola auta chantunala e mintga institut da perscrutaziun che ha ina incarica
+da prestaziun fa mintga onn in preventiv che cuntegna la contribuziun globala dal
+chantun e che mussa il connex cun l'incarica da prestaziun.
+Art. 30
+Reducziun da la contribuziun globala
+1
+Sche las finamiras da l'incarica da prestaziun na vegnan betg cuntanschidas u na
+vegnan betg cuntanschidas cumplainamain, po la regenza retegnair u pretender
+enavos tut la contribuziun globala ubain ina part da quella.
 
 7
 
 427.200
-
-Aboliziun dal
-dretg vertent
-
-Referendum ed
-entrada en vigur
-
-Lescha davart la scola auta da pedagogia (LSAP)
-
-Art. 27
-La lescha davart la scola auta professiunala da pedagogia dals 27 da
-settember 1998 1) vegn abolida.
-Art. 28
+7. Giurisdicziun
+Art. 31
+Via giudiziala
 1
-Questa lescha è suttamessa al referendum facultativ.
+Suenter che la procedura da meds legals entaifer la scola è exaurida, poi vegnir fatg
+recurs cunter las suandantas decisiuns da las scolas autas che vegnan purtadas dal
+chantun entaifer 10 dis tar la dretgira administrativa:
+a)
+decisiuns concernent l'inadmissiun al studi;
+b)
+decisiuns concernent l'extrada durant il studi;
+c)
+decisiuns concernent la nunreussida dal studi.
+
+8. Disposiziuns finalas
+Art. 32
+Aboliziun dal dretg vertent
+1
+Cun l'entrada en vigur da questa lescha vegnan abolids ils suandants relaschs:
+a)
+lescha davart la scola auta da pedagogia dals 8 da december 2004
+(DG 427.200);
+b)
+lescha davart la scola auta da tecnica ed economia dals 8 da december 2004
+(DG 427.500).
 2
-La regenza fixescha il termin da l'entrada en vigur 2) da questa lescha.
+Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa
+lescha, vegnan applitgadas las disposiziuns correspundentas da questa lescha.
+Art. 33
 
-1) CUL 2000, 4627, CUL 2004, FUC 1567 e CUL 2005, FUC 2724
-2) il termin da referendum è scadì ils 23 da mars 2005 senza ch'el saja vegnì
+Midada dal dretg vertent1)
 
-duvrà; messa en vigur cun CR dal 1. da november 2005 per il 1. da schaner
-2006 cun excepziun da l'artitgel 23; l'artitgel 23 entra en vigur il 1. da november
-2005
+Art. 34
+Dretg transitoric
+1
+Proceduras ch'èn pendentas il mument che questa lescha entra en vigur vegnan
+manadas a fin tenor il dretg vegl.
+Art. 35
+Referendum ed entrada en vigur
+1
+Questa lescha è suttamessa al referendum facultativ 2).
+2
+La regenza fixescha il termin da l'entrada en vigur da questa lescha 3).
+
+1)
+2)
+
+3)
 
 8
 
-1-7-2009
+Las midadas dal dretg vertent na vegnan betg inditgadas.
+Il termin da referendum è scadì ils 30 da schaner 2013, senza ch'i saja vegnì fatg in
+referendum.
+mess en vigur cun CR dals 8 da fanadur 2014 per il 1. d'avust 2014
+
+427.200
+
+Tabella da las modificaziuns - tenor conclus
+Conclus
+24-10-2012
+
+Entrada en vigur
+01-08-2014
+
+Element
+relasch
+
+Modificaziun
+emprima versiun
+
+Publicaziun en la CUL
+-
+
+9
+
+427.200
+
+Tabella da las modificaziuns - tenor element
+Element
+relasch
+
+10
+
+Conclus
+24-10-2012
+
+Entrada en vigur
+01-08-2014
+
+Modificaziun
+emprima versiun
+
+Publicaziun en la CUL
+-
