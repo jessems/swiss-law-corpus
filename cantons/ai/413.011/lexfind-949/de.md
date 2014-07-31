@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "413.011"
 title: "Standeskommissionsbeschluss betreffend Brückenangebote"
 lang: "de"
-version: "2010-11-02"
-source: "https://www.lexfind.ch/tolv/2995/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/2996/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/949"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – November 2010
+Gesetzessammlung Appenzell I. Rh. – August 2014
 1
 
 413.011
@@ -35,9 +35,8 @@ Zweck
 
 2
 
-Lernende werden in Brückenangeboten in schulischen, methodischen, lebenspraktischen, persönlichen und sozialen Schlüsselkompetenzen gefördert. Sie werden bei
-der Berufswahl, bei der Lehrstellensuche oder der Vorbereitung auf eine Prüfung
-unterstützt.
+Lernende werden in Brückenangeboten in schulischen, methodischen, lebenspraktischen, persönlichen und sozialen Schlüsselkompetenzen gefördert. Sie werden
+bei der Berufswahl, bei der Lehrstellensuche oder der Vorbereitung auf eine Prüfung unterstützt.
 3
 
 Brückenangebote können rein schulisch, rein praktisch oder kombiniert ausgestaltet sein.
@@ -55,12 +54,12 @@ Art. 3
 
 Ein Brückenangebot dauert höchstens ein Schuljahr.
 
-1 Mit Revisionen vom 28. April 2009 und 2. November 2010
+1 Mit Revisionen vom 28. April 2009, 2. November 2010 und 25. März 2014.
 2 Abgeändert (Abs. 1) durch StKB vom 2. November 2010.
 
 Dauer
 
-Gesetzessammlung Appenzell I. Rh. – November 2010
+Gesetzessammlung Appenzell I. Rh. – August 2014
 
 413.011
 
@@ -119,14 +118,16 @@ Betrag als Schulgeld erhoben wird.
 1 Abgeändert (Abs. 1 lit. a) durch StKB vom 2. November 2010.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – November 2010
+Gesetzessammlung Appenzell I. Rh. – August 2014
 3
 
 413.011
 
 3
 
-Der Kanton kann das gesamte Schulgeld des Brückenangebotes übernehmen, sofern dieses als erstes Lehrjahr einer eidgenössischen beruflichen Grundbildung anerkannt wird.
+Der Kanton kann das gesamte Schulgeld des Brückenangebotes übernehmen,
+sofern dieses als erstes Lehrjahr einer eidgenössischen beruflichen Grundbildung
+anerkannt wird.
 4
 
 In Härtefällen kann die Standeskommission auf Gesuch hin die Übernahme der
@@ -178,7 +179,7 @@ vom 13. Juni 2006 (GS 411.013) sowie über die Berufsbildung vom 27. Juni 2006
 
 Aufhebung bisherigen Rechts
 
-Gesetzessammlung Appenzell I. Rh. – November 2010
+Gesetzessammlung Appenzell I. Rh. – August 2014
 
 413.011
 
@@ -189,8 +190,10 @@ Inkrafttreten
 
 Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
-Gesetzessammlung Appenzell I. Rh. – November 2010
+Gesetzessammlung Appenzell I. Rh. – August 2014
 5
+
+413.011
 
 Anhang1
 
@@ -203,34 +206,28 @@ a)
 b)
 c)
 d)
-e)
-f)
-g)
-h)
 
 2.
 
-Berufsvorbereitungsjahr GBS St. Gallen
-Zehntes Schuljahr SBW Herisau
-Zehntes Schuljahr Kantonsschule Trogen
-Gestalterischer Vorkurs GBS St. Gallen
-Gestalterischer Vorkurs STF Wattwil
-Gestalterischer Vorkurs varwe Wil
-Integrationskurs für Fremdsprachige GBS St. Gallen
-Juniorprogramm Ortega Schule St. Gallen
-
 Sprachaufenthalte
-a) Didac-Schulen
-b) Go2talk (Au-pair)
-c) Profilia (Au-pair)
+a)
+b)
+c)
 
 3.
 
+Berufsvorbereitungsjahr GBS St.Gallen
+Zehntes Schuljahr SBW Herisau
+Gestalterischer Vorkurs varwe Wil
+Integrationskurs für Fremdsprachige GBS St.Gallen
+
+Didac-Schulen
+Go2talk (Au-pair)
+Profilia (Au-pair)
+
 Berufspraktische, einjährige Angebote mit schulischem Anteil
-a) Vorlehre GBS St. Gallen
+a) Vorlehre GBS St.Gallen
 b) Brücke AR
-c) Juniorprogramm Ortega Schule St. Gallen
 
-1 Abgeändert durch StkB vom 28. April 2009 und 2. November 2010.
-
-413.011
+1 Abgeändert durch StkB vom 28. April 2009, 2. November 2010 und 25. März 2014 (Inkrafttreten:
+1. August 2014).
