@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.43"
 title: "Gebührenordnung der Universität St.Gallen"
 lang: "de"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/72534/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/72543/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14352"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 217.43
 
 Gebührenordnung der Universität St.Gallen
-vom 27. Februar 2006 (Stand 10. Juni 2011)
+vom 27. Februar 2006 (Stand 1. August 2014)
 
 Der Universitätsrat der Universität St.Gallen
 erlässt
@@ -29,12 +29,12 @@ Art. 1
 
 Geltungsbereich
 
-1
-
 Dieser Erlass regelt die Erhebung:
-a) von Gebühren bei immatrikulierten Studierenden und Studienbewerbern sowie übrigen Teilnehmern an Lehrveranstaltungen 3 für die Inanspruchnahme
+a) von Gebühren bei immatrikulierten Studierenden und Studienbewerbern sowie übrigen Teilnehmern an Lehrveranstaltungen3 für die Inanspruchnahme
 von Leistungen im universitären Studien- und Prüfungsbetrieb;
 b) von Administrativ-, Benützungs- und übrigen Gebühren.
+1
+
 Art. 2
 1
 
@@ -42,27 +42,26 @@ Festsetzung: Zuständigkeit, Bemessung
 
 Der Universitätsrat setzt die von der HSG erhobenen Gebühren fest.
 
+Mit Ausnahme der Immatrikulationsgebühren und Kolleggelder können die Gebühren im Sinn dieses Erlasses kostendeckend bemessen werden.
 2
 
-Mit Ausnahme der Immatrikulationsgebühren und Kolleggelder können die Gebühren im Sinn dieses Erlasses kostendeckend bemessen werden.
 Art. 3
 
 Gebührenreglement und -tarife
 
-1
-
 Art und Höhe der Gebühren sowie gegebenenfalls deren Zusammensetzung und
 Verteilschlüssel sind im Gebührenreglement als Anhang zu diesem Erlass geregelt.
-2
+1
 
 Die Administrativ- und Benützungsgebühren der HSG sind in besonderen Gebührentarifen festgehalten.
+2
+
 1
 2
 3
 
 sGS 217.11.
-Abgekürzt GebR. nGS 41–41. Vom Universitätsrat erlassen am 27. Februar 2006; von der
-Regierung genehmigt am 2. Mai 2006; in Vollzug ab 3. Mai 2006.
+Abgekürzt GebR. nGS 41–41. Vom Universitätsrat erlassen am 27. Februar 2006; von der Regierung genehmigt am 2. Mai 2006; in Vollzug ab 3. Mai 2006.
 Im Sinn von Art. 78 des Universitätsstatuts, sGS 217.15.
 
 nGS 41-41
@@ -76,25 +75,30 @@ Art. 4
 
 Status der immatrikulierten Studierenden, Urlaubsgründe
 
-1
-
 Bei den immatrikulierten Studierenden werden folgende Status unterschieden:
 a) regulär immatrikulierte Studierende;
 b) immatrikulierte Studierende im Urlaub;
-c) Doktorierende.
+c) Doktorierende;
+d)* regulär immatrikulierte Langzeitstudierende.
+1
+
+Studierende nach Abs. 1 Bst. b dieser Bestimmung erbringen den Nachweis, dass
+sie ordnungsgemäss vom Belegen von Lehrveranstaltungen dispensiert sind. Als
+Dispensationsgründe gelten insbesondere Militärdienst, Krankheit, Unfall, Mutterschaft sowie das Absolvieren von Praktika. Einzelheiten werden in einem speziellen Merkblatt, erlassen von der Verwaltungsdirektion, geregelt.*
 2
 
-Studierende nach Bst. b haben den Nachweis zu erbringen, dass sie ordnungsgemäss vom Belegen von Lehrveranstaltungen dispensiert sind. Als Dispensationsgründe gelten insbesondere Militärdienst, Krankheit, Unfall, Mutterschaft sowie
-das Absolvieren von Praktika. Einzelheiten werden in einem speziellen Merkblatt,
-erlassen von der Verwaltungsdirektion, geregelt.
+Doktorierende vor der Promotion werden wie immatrikulierte Studierende nach
+Abs. 1 Bst. b dieser Bestimmung behandelt.*
 3
 
-Doktorierende vor der Promotion werden wie immatrikulierte Studierende nach
-Bst. b behandelt.
-4
+Studierende nach Abs. 1 Bst. d dieser Bestimmung sind Studierende, für die
+nach Art. 14 der Interkantonalen Universitätsvereinbarung vom 20. Februar 19974
+keine Zahlungspflicht mehr besteht.*
+3bis
 
-Immatrikulierte Studierende nach Bst. b können keine veranstaltungsabhängigen
-Credits erwerben. Der Anspruch auf den Nachholtermin für Prüfungen bleibt vorbehalten.
+Immatrikulierte Studierende nach Abs. 1 Bst. b dieser Bestimmung können keine
+veranstaltungsabhängigen Credits erwerben. Der Anspruch auf den Nachholtermin für Prüfungen bleibt vorbehalten.*
+4
 
 III. Studiengebühren
 1. Anmelde- und Immatrikulationsgebühren
@@ -105,36 +109,40 @@ Art. 5
 
 Anmelde- und Bearbeitungsgebühr
 
+Bei der Anmeldung für die Zulassung an die HSG ist eine Anmelde- und Bearbeitungsgebühr zu entrichten.
 1
 
-Bei der Anmeldung für die Zulassung an die HSG ist eine Anmelde- und Bearbeitungsgebühr zu entrichten.
 Art. 6
 
 Immatrikulationsgebühr
 
-1
-
 Führt die Anmeldung zur Immatrikulation, gilt die Anmelde- und Bearbeitungsgebühr als Immatrikulationsgebühr.
-2
+1
 
 Exmatrikulierte Studierende der HSG sind bei Rückkehr innert zwei Jahren von
 der Immatrikulationsgebühr befreit.
+2
+
+4
+
+2
+
+sGS 217.81.
+
+217.43
 2. Kolleggelder
 Art. 7*
-1
 
 (3.2.)
 
 Grundgebühr
 
 Das Kolleggeld wird von den immatrikulierten Studierenden semesterweise erhoben.
-
-2
-
-217.43
-2
+1
 
 Immatrikulierte Studierende im Urlaub sind von der Entrichtung eines Kolleggeldes befreit.
+2
+
 3. Prüfungsgebühren
 Art. 8
 
@@ -142,14 +150,13 @@ Art. 8
 
 Regulär immatrikulierte Studierende und Doktorierende
 
+Die regulär immatrikulierten Studierenden entrichten eine semesterweise, die
+Doktorierenden eine Gesamtgebühr. Letztere kann im Gebührenreglement in Teilgebühren aufgegliedert werden.
 1
 
-Die regulär immatrikulierten Studierenden entrichten eine semesterweise, die
-Doktorierenden eine Gesamtgebühr. Letztere kann im Gebührenreglement in
-Teilgebühren aufgegliedert werden.
+Immatrikulierte Studierende im Urlaub sind von der Entrichtung einer Prüfungsgebühr befreit.
 2
 
-Immatrikulierte Studierende im Urlaub sind von der Entrichtung einer Prüfungsgebühr befreit.
 4. Semestergebühren
 Art. 9
 
@@ -157,18 +164,18 @@ Art. 9
 
 Immatrikulierte Studierende
 
+Regulär immatrikulierte Studierende entrichten je Semester für die Teilnahme am
+Lehrbetrieb eine Gebühr.
 1
 
-Regulär immatrikulierte Studierende entrichten je Semester für die Teilnahme
-am Lehrbetrieb eine Gebühr.
-2
-
 Für immatrikulierte Studierende im Urlaub wird eine reduzierte Gebühr erhoben. Höhe und Verteilschlüssel werden im Gebührenreglement festgelegt.
-3
+2
 
 Als Semestergebühren im Sinne dieses Artikels gelten einerseits die Abgaben für
 Leistungen der HSG und andererseits die Beiträge an die Studentenschaft und an
 studentische Selbsthilfeorganisationen. Der Universitätsrat legt den Verteilschlüssel im Gebührenreglement fest.
+3
+
 Art. 10
 1
 
@@ -176,14 +183,17 @@ Andere Teilnehmer an Lehrveranstaltungen
 
 Für Hospitanten wird die Gebühr je belegte Wochenstunde festgesetzt.
 
-2
-
 Die Teilnehmer an Lehrveranstaltungen der Weiterbildung bezahlen die vom
 Veranstalter festgelegte Abgeltung.
-3
+2
 
 Die Besucher öffentlicher Lehrveranstaltungen entrichten je Semester eine Pauschalgebühr; im Rahmen der Rechtsanwaltsausbildung an der HSG wird je belegte
 Lehrveranstaltung eine Gebühr erhoben.
+3
+
+3
+
+217.43
 
 IV. Weitere Gebühren
 Art. 11
@@ -192,35 +202,32 @@ Art. 11
 
 Administrativgebühren
 
-1
-
 Die Gebühren für die Erbringung von Verwaltungsleistungen durch die HSG
 sind in einem besonderen Tarif festgesetzt.
-3
+1
 
-217.43
 Art. 12
 
 Benützungsgebühren
 
+Die Benützung der Infrastruktur und die Inanspruchnahme von Dienstleistungen
+der HSG sind gebührenpflichtig.
 1
-
-Die Benützung der Infrastruktur und die Inanspruchnahme von Dienstleistungen der HSG sind gebührenpflichtig.
-2
 
 Art und Höhe der Benützungsgebühren sind in besonderen Tarifen geregelt. Der
 Verwaltungsdirektor legt gestützt darauf die Benützungsgebühren im Einzelfall
 fest.
+2
+
 Art. 13
 
 Entscheidgebühren, übrige Gebühren
 
+Der Universitätsrat legt im Gebührenreglement den Rahmen der von den universitären Rechtspflegeorganen festzusetzenden Entscheidgebühren fest.
 1
 
-Der Universitätsrat legt im Gebührenreglement den Rahmen der von den universitären Rechtspflegeorganen festzusetzenden Entscheidgebühren fest.
-2
-
 Das Gebührenreglement bestimmt die Höhe der übrigen in Erlassen der Universität vorgesehenen Gebühren.
+2
 
 V. Gebührenerlass
 Art. 14
@@ -229,23 +236,26 @@ Art. 14
 
 Studiengebühren: Befreiung, Erlass oder Stundung
 
-1
-
 Keine Studiengebühren nach Abschnitt II dieses Erlasses haben im Rahmen eines
 Austauschprogramms an der HSG immatrikulierte Studierende zu entrichten.
-2
+1
 
 Studierenden, die nicht über ein reguläres HSG-Austauschprogramm an einer
 Gastuniversität ein Austauschsemester absolvieren, wird gegen Vorlage des Zahlungsbeleges für die bei der Gastuniversität bezahlten Studiengebühren die HSGSemestergebühr für das Austauschsemester erlassen bzw. zurückerstattet, sofern
 die bei der Gastuniversität bezahlten Gebühren wenigstens der HSG-Semestergebühr entsprechen.
-3
+2
 
 Der Erlass für Studierende in Double-Degree-Programmen wird im jeweiligen
 Vertrag mit der Partneruniversität geregelt.
-4
+3
 
 Der Studiensekretär kann in besonderen Fällen die Gebühren auf Gesuch hin
 stunden oder ganz oder teilweise erlassen.
+4
+
+4
+
+217.43
 
 VI. Schlussbestimmungen
 Art. 15
@@ -254,23 +264,19 @@ Art. 15
 
 Aufhebung bisherigen Rechts
 
+Die Gebührenordnung der Universität St.Gallen vom 21. Juni 19995 wird aufgehoben.
 1
 
-Die Gebührenordnung der Universität St.Gallen vom 21. Juni 19994 wird aufgehoben.
-4
-
-4
-
-nGS 39–111 (sGS 217.43).
-
-217.43
 Art. 16
+1
+
+5
 
 Vollzugsbeginn
 
-1
-
 Dieser Erlass wird nach Genehmigung der Regierung ab 3. Mai 2006 angewendet.
+
+nGS 39–111 (sGS 217.43).
 
 5
 
@@ -279,40 +285,106 @@ Dieser Erlass wird nach Genehmigung der Regierung ab 3. Mai 2006 angewendet.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 4, Abs. 1, d)
+Art. 4, Abs. 2
+Art. 4, Abs. 3
+Art. 4, Abs. 3bis
+Art. 4, Abs. 4
 Art. 7
+Anhang 1
+
+Änderungstyp
+Grunderlass
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Inhalt geändert
+
+nGS-Fundstelle
+41-41
+2014-050
+2014-050
+2014-050
+2014-050
+2014-050
+47–3
+2014-050
+
+Erlassdatum
+27.02.2006
+29.04.2013
+29.04.2013
+29.04.2013
+29.04.2013
+29.04.2013
+10.06.2011
+29.04.2013
+
+Vollzugsbeginn
+03.05.2006
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+keine Angabe
+01.08.2014
 
 Änderungstyp
 Grunderlass
 geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+Inhalt geändert
 
 nGS-Fundstelle
 41-41
 47–3
-
-Erlassdatum Vollzugsbeginn
-27.02.2006
-03.05.2006
-10.06.2011
-keine Angabe
+2014-050
+2014-050
+2014-050
+2014-050
+2014-050
+2014-050
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 27.02.2006
-03.05.2006
-Erlass
 10.06.2011
-keine Angabe
-Art. 7
+29.04.2013
+29.04.2013
+29.04.2013
+29.04.2013
+29.04.2013
+29.04.2013
 
 6
 
-Änderungstyp
-Grunderlass
-geändert
+Vollzugsbeginn
+03.05.2006
+keine Angabe
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
 
-nGS-Fundstelle
-41-41
-47–3
+Bestimmung
+Erlass
+Art. 7
+Art. 4, Abs. 1, d)
+Art. 4, Abs. 2
+Art. 4, Abs. 3
+Art. 4, Abs. 3bis
+Art. 4, Abs. 4
+Anhang 1
 
 217.43
 Anhang
@@ -323,46 +395,53 @@ Studiengebühren
 1.1. Anmelde- und Immatrikulationsgebühren
 1.1.1. Anmelde- und Bearbeitungsgebühr / Immatrikulationsgebühr 
 1.2.2 Kolleggelder
-Grundgebühr je Semester für:
-a)	immatrikulierte Schweizer
-Studierende
-b)	immatrikulierte ausländische
-Studierende mit gesetzlichem
-Wohnsitz im Zeitpunkt des
-Universitätszulassungsausweises
+1.2.1. Grundgebühr je Semester für Studierende der Bachelor-Stufe:
+a)	immatrikulierte Schweizer Studierende:
+	1. regulär immatrikulierte Studierende
+	2. regulär immatrikulierte Langzeitstudierende
+b)	immatrikulierte ausländische Studierende mit gesetzlichem
+Wohnsitz im Zeitpunkt des Universitätszulassungsausweises
 (Reifezeugnis, Maturitätsausweis):
-	1.	in der Schweiz bzw. im
-Fürstentum Liechtenstein
+	1.	in der Schweiz bzw. im Fürstentum Liechtenstein
+		 1.1. regulär immatrikulierte Studierende
+		 1.2. regulär immatrikulierte Langzeitstudierende
+	2. im Ausland
+		 2.1. regulär immatrikulierte Studierende
+		 2.2. regulär immatrikulierte Langzeitstudierende
+1.2.2. Grundgebühr je Semester für Studierende der Master-Stufe:
+Studierende der Master-Stufe bezahlen die Grundgebühr der
+Bachelor-Stufe nach Ziff. 1.2.1. zuzüglich einen Zuschlag von
+1.2.3. Grundgebühr je Semester für Studierende der Doktorats-Stufe:
+a)	immatrikulierte Schweizer Studierende
+b)	immatrikulierte ausländische Studierende mit gesetzlichem
+Wohnsitz im Zeitpunkt des Universitätszulassungsausweises
+(Reifezeugnis, Maturitätsausweis):
+	1. in der Schweiz bzw. im Fürstentum Liechtenstein
 	2. im Ausland
 
 Fr.
 
 250.–
 
-Regulär
-Fr.
-
-Urlaub
-Fr.
-
-Doktorierende
-Fr.
+1000.—
+1500.—
 
 1000.—
+1500.—
+2900.—
+2900.—
 
-—
-
+200.—
 500.—
-
-1000.—
-1900.—
-
-—
-—
 
 500.—
 950.—
 
+1	Vgl. Art. 3 der Gebührenordnung der Universität St.Gallen vom 27. Februar 2006, sGS 217.43.
+2
+Geändert durch II. Nachtrag vom 29. April 2013, nGS 2014-050.
+
+217.43
 1.3. Prüfungsgebühren
 1.3.1. Regulär immatrikulierte Studierende, je Semester 
 Die Prüfungsgebühr wird semesterweise zusammen
@@ -380,11 +459,6 @@ Fr.
 300.—
 600.—
 
-1	Vgl. Art. 3 der Gebührenordnung der Universität St.Gallen vom 27. Februar 2006, sGS 217.43.
-2
-Geändert durch Nachtrag vom 10. Juni 2011, nGS 47–3.
-
-217.43
 Regulär
 Fr.
 
@@ -452,6 +526,9 @@ Selbsthilfeorganisationen:
 3.—
 1.50
 
+Zwischentotal b) und c)
+(Inkasso durch HSG)
+
 62.50
 
 6.—
@@ -468,46 +545,49 @@ Kommunikation
 übrige universitäre Leistungen
 	Pro Litteris
 
-Zwischentotal b) und c)
-(Inkasso durch HSG)
-
-Fr.
-
 1.4.3. Hospitanten (je Wochenstunde) 
-1.4.4. Besucher öffentlicher Lehrveranstaltungen (Semesterpauschale) 
+1.4.4. Besucher öffentlicher Lehrveranstaltungen
+(Semesterpauschale) 
 1.4.5. Besucher Anwaltsausbildung (je Veranstaltung) 
-2.
-2.1.
+1.4.6.2 Gebühren für die Inanspruchnahme von
+weiteren Leistungen ausserhalb des ordentlichen
+universitären Studien- und Prüfungsbetriebs
 
-2.2.
-
-Weitere Gebühren
-Rekursgebühren
-Rekursinstanz:
-a)	Rekurskommission, Senatsausschuss im Sinn
-von Art. 41 f. UG
-b)	Universitätsrat im Sinn von Art. 44 UG
-Diverse Gebühren
-Habilitationsgebühr nach Art. 5 HO 
-
-1	Fassung gemäss Nachtrag.
+1	Fassung gemäss Nachtrag vom 10. Juni 2011, nGS 47–3.
+2
+Eingefügt durch II. Nachtrag vom 29. April 2013, nGS 2014-050.
 
 30.—
 20.—
 250.—
 
+100.— bis 2000.—
+
+217.43
+2.
+Weitere Gebühren
+1
+2.1. Rekurs- und Disziplinargebühren
+2.1.1. Rekursinstanz:
+a)	Rekurskommission, Senatsausschuss im Sinn
+von Art. 41 f. UG
+b)	Universitätsrat im Sinn von Art. 44 UG
+2.1.2. Disziplinarkommission
+2.2. Diverse Gebühren
+Habilitationsgebühr nach Art. 5 HO 
+
 Fr.
 
-100.— bis 500.—
+150.— bis 1500.—
+300.— bis 3000.—
 300.— bis 3000.—
 1000.—
 
-217.43
 3.
 
 Fälligkeit und Zahlungsmodalitäten
 –	Die Verwaltungsdirektion legt die Fälligkeit der Gebühren im Sinn dieses
-Reglementes sowie die Zahlungsmodalitäten fest.
+Reglements sowie die Zahlungsmodalitäten fest.
 –	Bei verspäteter Zahlung können Verzugszinsen und Bearbeitungsgebühren
 in Rechnung gestellt werden.
 –	Rückerstattungen erfolgen unter Abzug allfälliger Überweisungsspesen.
@@ -518,3 +598,7 @@ Inkrafttreten
 –	Das Gebührenreglement wird als Anhang zur Gebührenordnung vom
 27. Feb­ruar 2006 ab 3. Mai 2006 angewendet.
 –	Es ersetzt das Gebührenreglement vom 12. Mai 2003.
+
+1
+
+Fassung gemäss II. Nachtrag vom 29. April 2013, nGS 2014-050.
