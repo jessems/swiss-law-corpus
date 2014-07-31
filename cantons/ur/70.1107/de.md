@@ -1,238 +1,163 @@
 ---
 jurisdiction: "UR"
 number: "70.1107"
-title: "REGLEMENT über die Rechte und Pflichten der Lernenden an der Berufsfachschule"
+title: "Reglement über die Rechte und Pflichten der Lernenden an der Berufsfachschule"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/90606/de"
+version: "2014-08-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/70.1107/versions/754/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18242"
-format: "pdf"
+format: "lexwork"
 ---
 
 70.1107
-REGLEMENT
-über die Rechte und Pflichten der Lernenden an der Berufsfachschule
+
+Reglement<br>über die Rechte und Pflichten der Lernenden an der Berufsfachschule
+
 (BFSR)
-(vom 1. September 2009 1 ; Stand am 1. September 2009)
 
-Der Regierungsrat des Kantons Uri
-gestützt auf Artikel 20 Absatz 1 der Verordnung vom 20. Dezember 2006
-über die Berufs- und Weiterbildung (BWV) 2
+Vom 01.09.2009 (Stand 01.08.2014)
+
+Der Regierungsrat des Kantons Uri,
+
+gestützt auf Artikel 20 Absatz 1 der Verordnung vom 20. Dezember 2006 über die Berufs- und Weiterbildung (BWV, RB 70.1103),
+
 beschliesst:
-1. Abschnitt:
 
-Allgemeine Bestimmungen
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Gegenstand
 
-Gegenstand
+<sup>1</sup> Dieses Reglement regelt die Rechte und Pflichten der Lernenden, den Urlaub sowie die Absenzen und Disziplinarmassnahmen an der Berufsfachschule.
 
-1 Dieses
+<sup>2</sup> Soweit dieses Reglement keine besonderen Bestimmungen enthält, sind die Vorschriften der Schulgesetzgebung sinngemäss anwendbar.
 
-Reglement regelt die Rechte und Pflichten der Lernenden, den
-Urlaub sowie die Absenzen und Disziplinarmassnahmen an der Berufsfachschule.
-2 Soweit dieses Reglement keine besonderen Bestimmungen enthält, sind
-die Vorschriften der Schulgesetzgebung sinngemäss anwendbar.
-2. Abschnitt:
+# 2 Rechte und Pflichten
 
-Rechte und Pflichten
+###### Artikel 1a \* Ergebnisse des Testsystems «Stellwerk»
 
-Artikel 2
+<sup>1</sup> Lernende haben beim Eintritt in die Berufsfachschule die Detailergebnisse des Testsystems «Stellwerk» vorzuweisen.
 
-Stütz- und Freikurse
+###### Artikel 2 Stütz- und Freikurse
 
-1 Lernende, die im Hinblick auf eine erfolgreiche Absolvierung der Berufs-
+<sup>1</sup> Lernende, die im Hinblick auf eine erfolgreiche Absolvierung der Berufsfachschule auf Stützkurse angewiesen sind, werden einem Stützkursangebot zugewiesen. Das Verfahren richtet sich nach Artikel 22 Absatz 4 des Berufsbildungsgesetzes (SR 412.10) und Artikel 8 Absatz 2 des Reglements über die Berufs- und Weiterbildung (RB 70.1105).
 
-fachschule auf Stützkurse angewiesen sind, werden einem Stützkursangebot zugewiesen. Das Verfahren richtet sich nach Artikel 22 Absatz 4 des
-Berufsbildungsgesetzes 3 und Artikel 8 Absatz 2 des Reglements über die
-Berufs- und Weiterbildung 4 .
-2 Lernende, die im Berufsfachschulunterricht die erforderlichen Leistungen
-der jeweiligen Bildungsverordnungen erbringen, können Freikurse besuchen.
-3 Der Besuch von Stütz- und Freikursen ist unentgeltlich.
-___________
-1
+<sup>2</sup> Lernende, die im Berufsfachschulunterricht die erforderlichen Leistungen der jeweiligen Bildungsverordnungen erbringen, können Freikurse besuchen.
 
-AB vom 18. September 2009
-RB 70.1103
-3
-SR 412.10
-4
-RB 70.1105
-2
+<sup>3</sup> Der Besuch von Stütz- und Freikursen ist unentgeltlich.
 
-1
+###### Artikel 3 Freifachkurse
 
-70.1107
-Artikel 3
+<sup>1</sup> Lernende können Freifachkurse, die von der Berufsfachschule angeboten werden, gegen eine Gebühr von 50 Franken pro Kurs und Semester besuchen.
 
-Freifachkurse
+###### Artikel 4 Hausordnung
 
-Lernende können Freifachkurse, die von der Berufsfachschule angeboten
-werden, gegen eine Gebühr von 50 Franken pro Kurs und Semester besuchen.
-Artikel 4
+<sup>1</sup> Die Rektorin oder der Rektor erlässt eine Hausordnung.
 
-Hausordnung
+# 3 Urlaub
 
-Die Rektorin oder der Rektor erlässt eine Hausordnung.
-3. Abschnitt:
+###### Artikel 5 Urlaub: Anspruch
 
-Urlaub
+<sup>1</sup> Ein Anspruch auf Urlaub besteht für:
 
-Artikel 5
+- a) Militär-, Zivilschutz- und Zivildiensteinsätze
+- b) den Orientierungstag für die Stellungspflichtigen
+- c) den Rekrutierungstag für die Stellungspflichtigen
+- d) die Theorieprüfung für das Erlangen des Motorfahrzeugausweises
 
-Urlaub
-a) Anspruch
+<sup>2</sup> Der Anspruch besteht nur, soweit der Urlaub erforderlich ist, um die entsprechende Tätigkeit auszuüben.
 
-1 Ein Anspruch auf Urlaub besteht für:
+###### Artikel 6 Urlaub: Verfahren
 
-a) Militär-, Zivilschutz- und Zivildiensteinsätze;
-b) den Orientierungstag für die Stellungspflichtigen;
-c) den Rekrutierungstag für die Stellungspflichtigen;
-d) die Theorieprüfung für das Erlangen des Motorfahrzeugausweises.
-2 Der Anspruch besteht nur, soweit der Urlaub erforderlich ist, um die entsprechende Tätigkeit auszuüben.
-Artikel 6
+<sup>1</sup> Die Lernenden melden die Abwesenheit spätestens 14 Tage vor Antritt des Urlaubs dem Sekretariat der Berufsfachschule. Mit der Meldung ist eine Kopie des Aufgebots oder des Marschbefehls einzureichen.
 
-b) Verfahren
+###### Artikel 7 Weitergehender Urlaub: Anspruch
 
-Die Lernenden melden die Abwesenheit spätestens 14 Tage vor Antritt des
-Urlaubs dem Sekretariat der Berufsfachschule. Mit der Meldung ist eine Kopie des Aufgebots oder des Marschbefehls einzureichen.
-Artikel 7
+<sup>1</sup> Weitergehender Urlaub kann in begründeten Fällen gewährt werden. Vorausgesetzt sind:
 
-Weitergehender Urlaub
-a) Anspruch
+- a) gute schulische Leistungen
+- b) tadelloser schulischer Einsatz und
+- c) keine disziplinarischen Schwierigkeiten
 
-1 Weitergehender Urlaub kann in begründeten Fällen gewährt werden. Vor-
+<sup>2</sup> Für Ferien ausserhalb der Schulferienzeit und die praktische Prüfung zur Erlangung des Motorfahrzeugausweises wird kein weitergehender Urlaub gewährt.
 
-ausgesetzt sind:
-a) gute schulische Leistungen;
-b) tadelloser schulischer Einsatz, und
-c) keine disziplinarischen Schwierigkeiten.
-2 Für Ferien ausserhalb der Schulferienzeit und die praktische Prüfung zur
-Erlangung des Motorfahrzeugausweises wird kein weitergehender Urlaub
-gewährt.
-3 Einmal während der Lehrzeit kann ein weitergehender Urlaub von einem
-Tag ohne besondere Begründung gewährt werden.
+<sup>3</sup> Einmal während der Lehrzeit kann ein weitergehender Urlaub von einem Tag ohne besondere Begründung gewährt werden.
 
-2
+<sup>4</sup> Die Lehrperson kann in begründeten Ausnahmefällen einen Kurzurlaub von höchstens einer Lektion pro Semester ohne Eintrag ins Schulzeugnis bewilligen.
 
-70.1107
-4 Die
+###### Artikel 8 Weitergehender Urlaub: Verfahren
 
-Lehrperson kann in begründeten Ausnahmefällen einen Kurzurlaub
-von höchstens einer Lektion pro Semester ohne Eintrag ins Schulzeugnis
-bewilligen.
+<sup>1</sup> Die Lernenden reichen das Gesuch um weitergehenden Urlaub von mehr als einer Lektion mit dem dafür vorgesehenen Formular spätestens 14 Tage vor Antritt des Urlaubs auf dem Sekretariat der Berufsfachschule ein.
 
-Artikel 8
+<sup>2</sup> Dem Gesuch ist die Bewilligung des Lehrbetriebs beizulegen.
 
-b) Verfahren
+<sup>3</sup> Der Rektor oder die Rektorin entscheidet über das Gesuch.
 
-1 Die Lernenden reichen das Gesuch um weitergehenden Urlaub von mehr
+# 4 Absenzen
 
-als einer Lektion mit dem dafür vorgesehenen Formular spätestens 14 Tage
-vor Antritt des Urlaubs auf dem Sekretariat der Berufsfachschule ein.
-2 Dem Gesuch ist die Bewilligung des Lehrbetriebs beizulegen.
-3 Der Rektor oder die Rektorin entscheidet über das Gesuch.
-4. Abschnitt:
+###### Artikel 9 Verfahren
 
-Absenzen
+<sup>1</sup> Die Lernenden melden jede Absenz von mehr als einer Lektion pro Semester mit dem dafür vorgesehenen Formular spätestens 14 Tage nach Wiederaufnahme des Unterrichts auf dem Sekretariat der Berufsfachschule. Das Formular ist von der zuständigen Berufsbildnerin oder vom zuständigen Berufsbildner unterschreiben zu lassen.
 
-Artikel 9
+<sup>2</sup> Die Lehrperson kann in begründeten Ausnahmefällen eine Kurzabsenz von höchstens einer Lektion pro Semester ohne Eintrag ins Schulzeugnis als entschuldigt anerkennen.
 
-Verfahren
+###### Artikel 10 Sportunterricht
 
-1 Die Lernenden melden jede Absenz von mehr als einer Lektion pro Se-
+<sup>1</sup> Lernende, die infolge Unfall oder Krankheit am Sportunterricht nicht aktiv teilnehmen können, melden sich im Falle einer einmaligen Sportunfähigkeit zu Beginn der Sportlektion bei der Sportlehrperson und begründen diese.
 
-mester mit dem dafür vorgesehenen Formular spätestens 14 Tage nach
-Wiederaufnahme des Unterrichts auf dem Sekretariat der Berufsfachschule.
-Das Formular ist von der zuständigen Berufsbildnerin oder vom zuständigen
-Berufsbildner unterschreiben zu lassen.
-2 Die Lehrperson kann in begründeten Ausnahmefällen eine Kurzabsenz
-von höchstens einer Lektion pro Semester ohne Eintrag ins Schulzeugnis
-als entschuldigt anerkennen.
-Artikel 10
+<sup>2</sup> Die Lernenden können bis zu drei Mal pro Schuljahr am Sportunterricht nur passiv teilnehmen. Beim 4. Mal muss die Absenz vom Sportunterricht mit dem dafür vorgesehenen Formular beim Sekretariat der Berufsfachschule entschuldigt werden.
 
-Sportunterricht
+<sup>3</sup> Wer bei einer einmaligen Sportunfähigkeit nicht zum Sportunterricht erscheint, hat sich gemäss Artikel 9 zu entschuldigen. Dauert die Absenz vom Sportunterricht länger als eine Woche, ist zusätzlich zum Formular ein ärztliches Zeugnis einzureichen.
 
-1 Lernende, die infolge Unfall oder Krankheit am Sportunterricht nicht aktiv
+###### Artikel 11 Unentschuldigte Absenz
 
-teilnehmen können, melden sich im Falle einer einmaligen Sportunfähigkeit
-zu Beginn der Sportlektion bei der Sportlehrperson und begründen diese.
-2 Die Lernenden können bis zu drei Mal pro Schuljahr am Sportunterricht
-nur passiv teilnehmen. Beim 4. Mal muss die Absenz vom Sportunterricht
-mit dem dafür vorgesehenen Formular beim Sekretariat der Berufsfachschule entschuldigt werden.
-3 Wer bei einer einmaligen Sportunfähigkeit nicht zum Sportunterricht erscheint, hat sich gemäss Artikel 9 zu entschuldigen. Dauert die Absenz vom
-Sportunterricht länger als eine Woche, ist zusätzlich zum Formular ein ärztliches Zeugnis einzureichen.
-Artikel 11
+<sup>1</sup> Für jede unentschuldigte Absenz ist eine Busse von 10 Franken zu bezahlen.
 
-Unentschuldigte Absenz
+<sup>2</sup> Als unentschuldigte Absenz gilt auch das Fernbleiben vom Unterricht, wenn ein Gesuch um weitergehenden Urlaub nicht bewilligt wurde. Die Busse beträgt in diesem Fall 100 Franken.
 
-1 Für jede unentschuldigte Absenz ist eine Busse von 10 Franken zu bezah-
+# 5 Disziplinarmassnahmen
 
-len.
+###### Artikel 12 Formen
 
-3
+<sup>1</sup> Als Disziplinarmassnahmen können namentlich angeordnet werden:
 
-70.1107
-2 Als
+- a) mündliche oder schriftliche Ermahnung
+- b) Verwarnung
+- c) zusätzliche Hausarbeit oder zusätzliche Arbeit in der schulfreien Zeit
+- d) kurzzeitiger Ausschluss aus dem Unterricht ohne Benachrichtigung des Lehrbetriebs
+- e) kurzzeitiger Ausschluss aus dem Unterricht mit Benachrichtigung des Lehrbetriebs
+- f) schriftlicher Verweis
+- g) zeitweiser oder ganzer Ausschluss aus der Berufsfachschule
 
-unentschuldigte Absenz gilt auch das Fernbleiben vom Unterricht,
-wenn ein Gesuch um weitergehenden Urlaub nicht bewilligt wurde. Die Busse beträgt in diesem Fall 100 Franken.
+<sup>2</sup> Die Rektorin oder der Rektor ordnet die Disziplinarmassnahmen gemäss Absatz 1 Buchstabe f und g in Form einer Verfügung an.
 
-5. Abschnitt:
+<sup>3</sup> Die Lehrperson trifft die übrigen Disziplinarmassnahmen. Sie begründet sie gegenüber der betroffenen Person. Ihre Anordnungen sind endgültig.
 
-Disziplinarmassnahmen
+# 6 Rechtsschutz und Schlussbestimmungen
 
-Artikel 12
+###### Artikel 13 Rechtsschutz
 
-Formen
+<sup>1</sup> Verfügungen und Entscheide der Rektorin oder des Rektors können mit Verwaltungsbeschwerde bei der Schulkommission angefochten werden.
 
-1 Als Disziplinarmassnahmen können namentlich angeordnet werden:
+<sup>2</sup> Gegen die Beschwerdeentscheide der Schulkommission kann beim Obergericht Verwaltungsgerichtsbeschwerde erhoben werden.
 
-a) mündliche oder schriftliche Ermahnung;
-b) Verwarnung;
-c) zusätzliche Hausarbeit oder zusätzliche Arbeit in der schulfreien Zeit;
-d) kurzzeitiger Ausschluss aus dem Unterricht ohne Benachrichtigung des
-Lehrbetriebs;
-e) kurzzeitiger Ausschluss aus dem Unterricht mit Benachrichtigung des
-Lehrbetriebs;
-f) schriftlicher Verweis;
-g) zeitweiser oder ganzer Ausschluss aus der Berufsfachschule.
-2 Die Rektorin oder der Rektor ordnet die Disziplinarmassnahmen gemäss
-Absatz 1 Buchstabe f und g in Form einer Verfügung an.
-3 Die Lehrperson trifft die übrigen Disziplinarmassnahmen. Sie begründet
-sie gegenüber der betroffenen Person. Ihre Anordnungen sind endgültig.
-6. Abschnitt:
+<sup>3</sup> Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-Rechtsschutz und Schlussbestimmungen
+###### Artikel 14 Inkrafttreten
 
-Artikel 13
+<sup>1</sup> Dieses Reglement tritt am 1. September 2009 in Kraft.
 
-Rechtsschutz
+AB 18.09.2009
 
-1 Verfügungen und Entscheide der Rektorin oder des Rektors können mit
+# Änderungstabelle - Nach Beschluss
 
-Verwaltungsbeschwerde bei der Schulkommission angefochten werden.
-2 Gegen die Beschwerdeentscheide der Schulkommission kann beim Ober-
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 01.09.2009 | 01.09.2009 | Erlass | Erstfassung | AB 18.09.2009 |
+| 04.02.2014 | 01.08.2014 | Artikel 1a | eingefügt | AB 14.02.2014 |
 
-gericht Verwaltungsgerichtsbeschwerde erhoben werden.
-Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 5 .
+# Änderungstabelle - Nach Artikel
 
-3 Das
-
-Artikel 14
-
-Inkrafttreten
-
-Dieses Reglement tritt am 1. September 2009 in Kraft.
-
-Im Namen des Regierungsrats
-
-___________
-5
-
-RB 2.2345
-
-4
-
-Der Landammann: Isidor Baumann
-Der Kanzleidirektor: Dr. Peter Huber
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.09.2009 | 01.09.2009 | Erstfassung | AB 18.09.2009 |
+| Artikel 1a | 04.02.2014 | 01.08.2014 | eingefügt | AB 14.02.2014 |
