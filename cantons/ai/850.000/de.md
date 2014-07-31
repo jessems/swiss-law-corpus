@@ -3,427 +3,274 @@ jurisdiction: "AI"
 number: "850.000"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/3197/de"
+version: "2014-08-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/850.000/versions/1390/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/990"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-1
-
 850.000
 
-Gesetz über die öffentliche Sozialhilfe
+Gesetz über die öffentliche Sozialhilfe \*
+
 (Sozialhilfegesetz, ShiG)
-vom 29. April 2001 1
+
+vom 29.04.2001 (Stand 01.08.2014)
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
-gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, 2
+
+gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
+# I. Allgemeine Bestimmungen
 
-Art. 1 3
-Dieses Gesetz regelt:
-a) die öffentliche Sozialhilfe, welche bezweckt, Notlagen von Personen und deren
-Verarmung zu verhüten und zu beheben sowie die Eigenverantwortung und
-Selbstständigkeit der Hilfesuchenden zu stärken.
-b) spezielle Hilfsangebote, insbesondere die Jugend- und Familienhilfe, die Inkassohilfe und Bevorschussung, die Behindertenhilfe sowie die Suchthilfe.
-c) die Beitragsleistungen des Staates zugunsten von Einrichtungen, welche zur
-Erfüllung der in diesem Gesetz umschriebenen Aufgaben beitragen, sofern die
-Hilfe nicht in anderen kantonalen Gesetzen geregelt ist.
+###### Art. 1 \* Gegenstand
 
-Gegenstand
+<sup>1</sup> Dieses Gesetz regelt:
 
-Art. 2
-Der Grosse Rat legt die Zuständigkeiten der Behörden und der Amtsstellen fest und
-umschreibt deren Aufgaben.
+- a) die öffentliche Sozialhilfe, welche bezweckt, Notlagen von Personen und deren Verarmung zu verhüten und zu beheben sowie die Eigenverantwortung und Selbstständigkeit der Hilfesuchenden zu stärken.
+- b) spezielle Hilfsangebote, insbesondere die Jugend- und Familienhilfe, die Inkassohilfe und Bevorschussung, die Behindertenhilfe sowie die Suchthilfe.
+- c) die Beitragsleistungen des Staates zugunsten von Einrichtungen, welche zur Erfüllung der in diesem Gesetz umschriebenen Aufgaben beitragen, sofern die Hilfe nicht in anderen kantonalen Gesetzen geregelt ist.
 
-Zuständigkeit
-und Aufgaben
+###### Art. 2 Zuständigkeit und Aufgaben
 
-Art. 3
-Die öffentliche Sozialhilfe wird tätig, wenn der drohenden oder eingetretenen Notlage der hilfsbedürftigen Person nicht durch andere öffentliche oder private Hilfe wirksam begegnet werden kann.
+<sup>1</sup> Der Grosse Rat legt die Zuständigkeiten der Behörden und der Amtsstellen fest und umschreibt deren Aufgaben.
 
-Subsidiarität
-der öffentlichen
-Sozialhilfe
+###### Art. 3 Subsidiarität der öffentlichen Sozialhilfe
 
-Art. 4
-Die öffentliche Sozialhilfe ist Aufgabe des Kantons.
+<sup>1</sup> Die öffentliche Sozialhilfe wird tätig, wenn der drohenden oder eingetretenen Notlage der hilfsbedürftigen Person nicht durch andere öffentliche oder private Hilfe wirksam begegnet werden kann.
 
-1 Mit Revisionen vom 27. April 2003, 24. April 2005 und 30. April 2006.
-2 Amtliche Abkürzung des Titels und Ingress abgeändert durch LdsgB vom 24. April 2005.
-3 Abgeändert (lit. b) durch Altershilfegesetz vom 27. April 2003. Abgeändert durch LdsgB vom 24. April
-2005.
+###### Art. 4 Träger der Hilfe
 
-Träger der Hilfe
+<sup>1</sup> Die öffentliche Sozialhilfe ist Aufgabe des Kantons.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+###### Art. 5 Unterstützungswohnsitz
 
-850.000
+<sup>1</sup> Die örtliche Zuständigkeit bestimmt sich nach dem Unterstützungswohnsitz des Hilfesuchenden im Sinne des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 1977 (Zuständigkeitsgesetz, ZUG). \*
 
-2
+<sup>2</sup> Ist eine hilfesuchende Person ausserhalb ihres Unterstützungswohnsitzes auf sofortige Hilfe angewiesen oder hat sie keinen sofort feststellbaren Wohnsitz, so muss ihr der Aufenthaltskanton Hilfe leisten. Als Aufenthalt gilt die tatsächliche Anwesenheit im Kanton.
 
-Art. 5 1
-Unterstützungswohnsitz
+###### Art. 6 Schweigepflicht
 
-1
+<sup>1</sup> Wer mit dem Vollzug dieses Gesetzes betraut oder dazu beigezogen wird, hat über die zu seiner Kenntnis gelangten Verhältnisse der Hilfesuchenden und über die Verhandlungen in den Behörden Stillschweigen zu bewahren und unbefugten Dritten den Einblick in amtliche Akten zu verweigern.
 
-Die örtliche Zuständigkeit bestimmt sich nach dem Unterstützungswohnsitz des
-Hilfesuchenden im Sinne des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 1977 (Zuständigkeitsgesetz, ZUG).
-2
+<sup>2</sup> Eine Auskunft gegenüber inländischen Gerichts- und Verwaltungsbehörden ist zulässig, soweit hiefür eine gesetzliche Grundlage im Bundesrecht oder im kantonalen Recht gegeben ist. In den übrigen Fällen können gegenüber inländischen Gerichts- und Verwaltungsbehörden Auskünfte aus den Sozialhilfeakten erteilt werden, sofern der Sozialhilfebewerber dazu die Ermächtigung erteilt oder die Auskunft zur Erfüllung des gesetzlichen Auftrages unentbehrlich ist.
 
-Ist eine hilfesuchende Person ausserhalb ihres Unterstützungswohnsitzes auf sofortige Hilfe angewiesen oder hat sie keinen sofort feststellbaren Wohnsitz, so muss
-ihr der Aufenthaltskanton Hilfe leisten. Als Aufenthalt gilt die tatsächliche Anwesenheit im Kanton.
-Art. 6
-Schweigepflicht
+<sup>3</sup> Eine Schweigepflicht besteht nicht gegenüber staatlichen Sozialhilfebehörden.
 
-1
+###### Art. 7 Beitragsleistungen
 
-Wer mit dem Vollzug dieses Gesetzes betraut oder dazu beigezogen wird, hat über
-die zu seiner Kenntnis gelangten Verhältnisse der Hilfesuchenden und über die
-Verhandlungen in den Behörden Stillschweigen zu bewahren und unbefugten Dritten den Einblick in amtliche Akten zu verweigern.
-2
+<sup>1</sup> Beitragsleistungen im Sinne von Art. 1 lit. c dieses Gesetzes können mit Auflagen und Bedingungen verbunden werden. Sie werden insbesondere bei unzweckmässiger Verwendung nicht mehr ausgerichtet. \*
 
-Eine Auskunft gegenüber inländischen Gerichts- und Verwaltungsbehörden ist zulässig, soweit hiefür eine gesetzliche Grundlage im Bundesrecht oder im kantonalen
-Recht gegeben ist. In den übrigen Fällen können gegenüber inländischen Gerichtsund Verwaltungsbehörden Auskünfte aus den Sozialhilfeakten erteilt werden, sofern
-der Sozialhilfebewerber dazu die Ermächtigung erteilt oder die Auskunft zur Erfüllung des gesetzlichen Auftrages unentbehrlich ist.
-3
+# II. Grundsätze der Sozialhilfe
 
-Eine Schweigepflicht besteht nicht gegenüber staatlichen Sozialhilfebehörden.
-Art. 7 2
+###### Art. 8 Art und Mass der Hilfe
 
-Beitragsleistungen
+<sup>1</sup> Die Sozialhilfe richtet sich in Art und Mass nach den Bedürfnissen des Hilfesuchenden[^1]. Sie besteht aus vorbeugenden Massnahmen und umfasst vor allem Beratung, Betreuung, wirtschaftliche Hilfe sowie die Vermittlung von Dienstleistungen.
 
-Beitragsleistungen im Sinne von Art. 1 lit. c dieses Gesetzes können mit Auflagen
-und Bedingungen verbunden werden. Sie werden insbesondere bei unzweckmässiger Verwendung nicht mehr ausgerichtet.
-II. Grundsätze der Sozialhilfe
+<sup>2</sup> Die Hilfe richtet sich nach den Gegebenheiten des Einzelfalles. Bei der Bemessung der Hilfe ist dem Gesuchsteller ein Mitspracherecht zu gewähren.
 
-Art. 8
-Art und Mass der
-Hilfe
+<sup>3</sup> Der Hilfesuchende hat keinen Anspruch darauf, dass die Hilfe in Art und Mass, wie von ihm beantragt, geleistet wird.
 
-1
+###### Art. 9 Verpfändung, Pfändung, Abtretung und Verrechnung
 
-Die Sozialhilfe richtet sich in Art und Mass nach den Bedürfnissen des Hilfesuchenden * . Sie besteht aus vorbeugenden Massnahmen und umfasst vor allem Beratung, Betreuung, wirtschaftliche Hilfe sowie die Vermittlung von Dienstleistungen.
-2
+<sup>1</sup> Die materielle Hilfe darf weder verpfändet, gepfändet noch abgetreten werden.
 
-Die Hilfe richtet sich nach den Gegebenheiten des Einzelfalles. Bei der Bemessung
-der Hilfe ist dem Gesuchsteller ein Mitspracherecht zu gewähren.
-3
+<sup>2</sup> Sie darf nicht mit geschuldeten Steuern verrechnet werden.
 
-Der Hilfesuchende hat keinen Anspruch darauf, dass die Hilfe in Art und Mass, wie
-von ihm beantragt, geleistet wird.
-1 Ergänzt (Abs. 1) durch LdsgB vom 24. April 2005.
-2 Ergänzt durch LdsgB vom 24. April 2005.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+###### Art. 10 Übergang von Ansprüchen gegenüber Dritten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-3
+<sup>1</sup> Wirtschaftliche Sozialhilfe, die als Vorschuss im Hinblick auf Leistungen einer Sozialversicherung, einer Privatversicherung, haftpflichtiger Dritter und anderer Dritter gewährt wird, für die rückwirkende Leistungen entrichtet werden, ist zurückzuerstatten. Das vorschussleistende Gemeinwesen kann beim Dritten die direkte Auszahlung der Nachzahlung verlangen.
 
-850.000
+<sup>2</sup> Bestehen Ansprüche der hilfesuchenden Person gegenüber Dritten, so kann die Gewährung materieller Hilfe davon abhängig gemacht werden, dass sie im Umfang der Unterstützungsleistungen an die Sozialhilfebehörde abgetreten werden.
 
-Art. 9
-1
+<sup>3</sup> Die Vermögenswerte sind nach Art. 17 dieses Gesetzes sicherzustellen.
 
-Die materielle Hilfe darf weder verpfändet, gepfändet noch abgetreten werden.
+###### Art. 11 Übernahme von Schulden
 
-2
+<sup>1</sup> Zulasten der Sozialhilfe werden in der Regel keine Schulden von unterstützten Personen übernommen.
 
-Sie darf nicht mit geschuldeten Steuern verrechnet werden.
-Art. 10
+<sup>2</sup> Sie können ausnahmsweise vorfinanziert oder übernommen werden, wenn die Notlage dies rechtfertigt, Kosten vermieden und dadurch für die Betroffenen Lösungen gefunden werden können.
 
-1
+<sup>3</sup> Die Übernahme von Schulden ab einer vom Grossen Rat festzusetzenden Höhe bedarf der Zustimmung der Standeskommission.
 
-Wirtschaftliche Sozialhilfe, die als Vorschuss im Hinblick auf Leistungen einer Sozialversicherung, einer Privatversicherung, haftpflichtiger Dritter und anderer Dritter
-gewährt wird, für die rückwirkende Leistungen entrichtet werden, ist zurückzuerstatten. Das vorschussleistende Gemeinwesen kann beim Dritten die direkte Auszahlung der Nachzahlung verlangen.
+# III. Sozialhilfeleistungen
 
-Verpfändung,
-Pfändung, Abtretung und Verrechnung
-Übergang von
-Ansprüchen gegenüber Dritten
+###### Art. 12 Materielle Hilfe
 
-2
+<sup>1</sup> Wer für seinen Lebensunterhalt und den seiner Familienangehörigen mit gleichem Wohnsitz nicht oder nicht hinreichend und rechtzeitig aufkommen kann, hat Anspruch auf materielle Hilfe.
 
-Bestehen Ansprüche der hilfesuchenden Person gegenüber Dritten, so kann die
-Gewährung materieller Hilfe davon abhängig gemacht werden, dass sie im Umfang
-der Unterstützungsleistungen an die Sozialhilfebehörde abgetreten werden.
-3
+###### Art. 13 Auskunftspflicht
 
-Die Vermögenswerte sind nach Art. 17 dieses Gesetzes sicherzustellen.
-Art. 11
+<sup>1</sup> Personen, die um materielle Hilfe nachsuchen, haben den mit dem Vollzug dieses Gesetzes betrauten Instanzen alle zur Bemessung der Hilfe nötigen Auskünfte wahrheitsgetreu und vollständig zu erteilen und Einsicht in ihre Unterlagen, insbesondere ihre Steuerakten, zu gewähren.
 
-1
+<sup>2</sup> Der Sozialhilfeempfänger kann das Sozialamt schriftlich ermächtigen, bei einzelnen aufgeführten Amtsstellen und Dritten die Auskünfte und Daten selbst zu beschaffen
 
-Zulasten der Sozialhilfe werden in der Regel keine Schulden von unterstützten Personen übernommen.
+<sup>3</sup> Änderungen der wirtschaftlichen oder sich auf die materielle Hilfeleistung auswirkenden persönlichen Verhältnisse sind der unterstützenden Stelle unverzüglich anzuzeigen.
 
-Übernahme von
-Schulden
+###### Art. 14 Auflagen
 
-2
+<sup>1</sup> Die materielle Hilfe kann mit Auflagen oder Weisungen verbunden werden, die sich auf die richtige Verwendung der Beiträge beziehen oder geeignet sind, die Lage der unterstützten Person und ihrer Angehörigen zu verbessern.
 
-Sie können ausnahmsweise vorfinanziert oder übernommen werden, wenn die Notlage dies rechtfertigt, Kosten vermieden und dadurch für die Betroffenen Lösungen
-gefunden werden können.
-3
+<sup>2</sup> Dem Hilfesuchenden, der Auflagen oder Weisungen missachtet, die Einsichtnahme in Unterlagen verweigert, Leistungen unzweckmässig verwendet, wird die Unterstützung verweigert oder gekürzt.
 
-Die Übernahme von Schulden ab einer vom Grossen Rat festzusetzenden Höhe
-bedarf der Zustimmung der Standeskommission.
-III. Sozialhilfeleistungen
+###### Art. 15 Verwandtenunterstützung
 
-Art. 12
-Wer für seinen Lebensunterhalt und den seiner Familienangehörigen mit gleichem
-Wohnsitz nicht oder nicht hinreichend und rechtzeitig aufkommen kann, hat Anspruch auf materielle Hilfe.
+<sup>1</sup> Die Unterstützungspflicht der Verwandten von Hilfsbedürftigen richtet sich nach den Bestimmungen des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB). \*
 
-Materielle Hilfe
+<sup>2</sup> Bevor Verwandte, insbesondere im Vorfeld einer gerichtlichen Klage, zur Beitragsleistung aufgefordert werden, sind die möglichen Auswirkungen auf die familiären Beziehungen und den Hilfsprozess zu berücksichtigen.
 
-Art. 13
-1
+###### Art. 16 Entgelte bei Lebens- und Wohngemeinschaften
 
-Personen, die um materielle Hilfe nachsuchen, haben den mit dem Vollzug dieses
-Gesetzes betrauten Instanzen alle zur Bemessung der Hilfe nötigen Auskünfte
-wahrheitsgetreu und vollständig zu erteilen und Einsicht in ihre Unterlagen, insbesondere ihre Steuerakten, zu gewähren.
-2
+<sup>1</sup> Werden Personen unterstützt, die mit nichtunterstützten Personen in nichtehelicher Lebens- oder Wohngemeinschaft leben und für diese Haushalts- und Betreuungsarbeit oder eine andere Arbeit leisten, wird für diese Arbeit ein angemessenes Entgelt angerechnet.
 
-Der Sozialhilfeempfänger kann das Sozialamt schriftlich ermächtigen, bei einzelnen
-aufgeführten Amtsstellen und Dritten die Auskünfte und Daten selbst zu beschaffen
+###### Art. 17 Sicherstellung
 
-Auskunftspflicht
+<sup>1</sup> Hat ein Hilfesuchender Grundeigentum oder andere Vermögenswerte in erheblichem Umfange, deren Realisierung ihm nicht möglich oder nicht zumutbar ist, soll wenn möglich die Unterzeichnung einer Rückerstattungsverpflichtung verlangt werden. Darin hat sich der Hilfesuchende zu verpflichten, die Leistungen ganz oder teilweise zurückzuerstatten, wenn diese Vermögenswerte realisiert werden.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+<sup>2</sup> Über die Zumutbarkeit der Realisierung von Vermögenswerten entscheidet das zuständige Departement.
 
-850.000
+<sup>3</sup> Die Forderung aus der Unterzeichnung einer Rückerstattungsverpflichtung ist wenn möglich pfandrechtlich sicherzustellen.
 
-4
+###### Art. 18 Rückerstattung
 
-3
+<sup>1</sup> Rechtmässig bezogene wirtschaftliche Hilfe ist zurückzuerstatten, wenn sich die finanziellen Verhältnisse der Empfänger so gebessert haben, dass ihnen die Rückerstattung zugemutet werden kann, oder wenn sie beim Tode Vermögen hinterlassen.
 
-Änderungen der wirtschaftlichen oder sich auf die materielle Hilfeleistung auswirkenden persönlichen Verhältnisse sind der unterstützenden Stelle unverzüglich anzuzeigen.
-Art. 14
-Auflagen
+<sup>2</sup> Der Rückerstattungsanspruch erstreckt sich auf empfangene Hilfeleistungen der betreffenden Person selbst, ihres Ehegatten während der Ehe, ihres Partners während der eingetragenen Partnerschaft sowie ihrer Kinder während deren Unmündigkeit. \*
 
-1
+<sup>3</sup> Wirtschaftliche Hilfe, die ein Hilfesuchender für sich selbst während seiner Unmündigkeit oder bis zum Abschluss einer ordentlichen Ausbildung bezogen hat, wird in der Regel von diesem nicht zurückgefordert.
 
-Die materielle Hilfe kann mit Auflagen oder Weisungen verbunden werden, die sich
-auf die richtige Verwendung der Beiträge beziehen oder geeignet sind, die Lage der
-unterstützten Person und ihrer Angehörigen zu verbessern.
-2
+<sup>4</sup> Wer unter unwahren oder unvollständigen Angaben materielle Hilfe erwirkt hat, ist in jedem Falle zur Rückerstattung verpflichtet. Weitere rechtliche Schritte bleiben vorbehalten.
 
-Dem Hilfesuchenden, der Auflagen oder Weisungen missachtet, die Einsichtnahme
-in Unterlagen verweigert, Leistungen unzweckmässig verwendet, wird die Unterstützung verweigert oder gekürzt.
-Art. 15 1
-Verwandtenunterstützung
+<sup>5</sup> Stirbt der Hilfeempfänger, besteht ein Anspruch gegenüber seinem Nachlass. Dieser Anspruch geht bis zur Höhe des erhaltenen Erbteils auf die Erben über.
 
-1
+###### Art. 19 Geltendmachung des Anspruchs/ Verjährung Verzinsung
 
-Die Unterstützungspflicht der Verwandten von Hilfsbedürftigen richtet sich nach den
-Bestimmungen des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907
-(ZGB).
-2
+<sup>1</sup> Der Rückerstattungsanspruch erlischt gegenüber der unterstützten Person und gegenüber den Erben innert zehn Jahren seit dem letzten Bezug der Hilfe. \*
 
-Bevor Verwandte, insbesondere im Vorfeld einer gerichtlichen Klage, zur Beitragsleistung aufgefordert werden, sind die möglichen Auswirkungen auf die familiären
-Beziehungen und den Hilfsprozess zu berücksichtigen.
-Art. 16
-Entgelte bei Lebens- und Wohngemeinschaften
+<sup>2</sup> Keiner Verjährung unterliegen Leistungen für die ein Grundpfand eingetragen ist.
 
-Werden Personen unterstützt, die mit nichtunterstützten Personen in nichtehelicher
-Lebens- oder Wohngemeinschaft leben und für diese Haushalts- und Betreuungsarbeit oder eine andere Arbeit leisten, wird für diese Arbeit ein angemessenes Entgelt angerechnet.
-Art. 17
+<sup>3</sup> Rückerstattungsforderungen sind verzinslich. In besonderen Fällen kann das zuständige Departement darauf verzichten.
 
-Sicherstellung
+# IV. Spezielle Hilfsangebote
 
-1
+## IV.A. Jugend- und Familienhilfe
 
-Hat ein Hilfesuchender Grundeigentum oder andere Vermögenswerte in erheblichem Umfange, deren Realisierung ihm nicht möglich oder nicht zumutbar ist, soll
-wenn möglich die Unterzeichnung einer Rückerstattungsverpflichtung verlangt werden. Darin hat sich der Hilfesuchende zu verpflichten, die Leistungen ganz oder
-teilweise zurückzuerstatten, wenn diese Vermögenswerte realisiert werden.
-2
+###### Art. 20 Grundsatz
 
-Über die Zumutbarkeit der Realisierung von Vermögenswerten entscheidet das
-zuständige Departement.
-3
+<sup>1</sup> Der Kanton fördert und koordiniert die Jugend- und Familienhilfe.
 
-Die Forderung aus der Unterzeichnung einer Rückerstattungsverpflichtung ist wenn
-möglich pfandrechtlich sicherzustellen.
-Art. 18 2
-Rückerstattung
+<sup>2</sup> Die Sozialhilfebehörde des Kantons kann Kindern und Jugendlichen, für deren Unterhalt weder Eltern noch unterstützungspflichtige Verwandte aufzukommen vermögen, eine ihren Bedürfnissen angepasste Pflege und Erziehung sowie eine ihren Fähigkeiten entsprechende Förderung und Ausbildung ermöglichen.
 
-1
+###### Art. 21 \* Kindesschutz
 
-Rechtmässig bezogene wirtschaftliche Hilfe ist zurückzuerstatten, wenn sich die
-finanziellen Verhältnisse der Empfänger so gebessert haben, dass ihnen die Rück1 Ergänzt (Abs. 1) durch LdsgB vom 24. April 2005.
-2 Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+<sup>1</sup> Die Behörden und in der Beratung tätige Institutionen sind berechtigt und verpflichtet, bei Feststellung von Gefährdungen des Kindswohles bei der Kindes- und Erwachsenenschutzbehörde oder bei den Strafverfolgungsbehörden Anzeige zu erstatten.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-5
+###### Art. 22 Finanzierung Kindesschutzmassnahmen
 
-850.000
+<sup>1</sup> Die Kosten aus Massnahmen sowie Defizitbeiträge aus einer Heimversorgung gemäss Heimvereinbarung werden vom Kanton getragen, wenn eine behördliche Anordnung oder Verfügung vorliegt.
 
-erstattung zugemutet werden kann, oder wenn sie beim Tode Vermögen hinterlassen.
-2
+<sup>2</sup> An die Kosten von Aufenthalten Unmündiger in Heimen oder ähnlichen Einrichtungen haben die Eltern nach Massgabe ihrer wirtschaftlichen Verhältnisse mindestens jenen Beitrag zu entrichten, der den Lebenshaltungskosten des Kindes im elterlichen Haushalt entspricht.
 
-Der Rückerstattungsanspruch erstreckt sich auf empfangene Hilfeleistungen der
-betreffenden Person selbst, ihres Ehegatten während der Ehe, ihres Partners während der eingetragenen Partnerschaft sowie ihrer Kinder während deren Unmündigkeit.
-3
+<sup>3</sup> Vorbehalten bleibt die Regelung von Kostenübernahmen gestützt auf andere gesetzliche Bestimmungen.
 
-Wirtschaftliche Hilfe, die ein Hilfesuchender für sich selbst während seiner Unmündigkeit oder bis zum Abschluss einer ordentlichen Ausbildung bezogen hat, wird in
-der Regel von diesem nicht zurückgefordert.
-4
+###### Art. 23 Jugendarbeit, ergänzende Jugend- und Familienhilfe
 
-Wer unter unwahren oder unvollständigen Angaben materielle Hilfe erwirkt hat, ist
-in jedem Falle zur Rückerstattung verpflichtet. Weitere rechtliche Schritte bleiben
-vorbehalten.
-5
+<sup>1</sup> Der Kanton kann die Jugendarbeit sowie die Jugend- und Familienhilfe gemeinnütziger, privater oder öffentlicher Organisationen unterstützen.
 
-Stirbt der Hilfeempfänger, besteht ein Anspruch gegenüber seinem Nachlass. Dieser Anspruch geht bis zur Höhe des erhaltenen Erbteils auf die Erben über.
-Art. 19 1
-1
+<sup>2</sup> Eine Beitragsgewährung setzt voraus, dass die betreffenden Organisationen angemessene Eigenleistungen erbringen und nicht wesentliche anderweitige Unterstützungen erhalten.
 
-Der Rückerstattungsanspruch erlischt gegenüber der unterstützten Person und
-gegenüber den Erben innert zehn Jahren seit dem letzten Bezug der Hilfe.
-2
+## IV.B. Inkassohilfe / Bevorschussung
 
-Keiner Verjährung unterliegen Leistungen für die ein Grundpfand eingetragen ist.
+###### Art. 24 Inkassohilfe / Bevorschussung \*
 
-3
+<sup>1</sup> Der Grosse Rat erlässt eine Verordnung über die Inkassohilfe und Bevorschussung gemäss den Bestimmungen des ZGB.
 
-Rückerstattungsforderungen sind verzinslich. In besonderen Fällen kann das zuständige Departement darauf verzichten.
+## IV.C. Suchthilfe
 
-Geltendmachung
-des Anspruchs/
-Verjährung Verzinsung
+###### Art. 25 Aufgaben des Kantons
 
-IV. Spezielle Hilfsangebote
+<sup>1</sup> Der Kanton fördert eine angemessene und zweckmässige Prävention und Suchthilfe.
 
-A. Jugend- und Familienhilfe
-Art. 20
-1
+## IV.D. Betagten- und Behindertenhilfe
 
-Der Kanton fördert und koordiniert die Jugend- und Familienhilfe.
+###### Art. 26 Koordination
 
-Grundsatz
+<sup>1</sup> Der Kanton koordiniert die Behindertenhilfe. \*
 
-2
+<sup>2</sup> Er kann an solche Institutionen Beiträge gewähren.
 
-Die Sozialhilfebehörde des Kantons kann Kindern und Jugendlichen, für deren Unterhalt weder Eltern noch unterstützungspflichtige Verwandte aufzukommen vermögen, eine ihren Bedürfnissen angepasste Pflege und Erziehung sowie eine ihren
-Fähigkeiten entsprechende Förderung und Ausbildung ermöglichen.
-Art. 21 2
-Die Behörden und in der Beratung tätige Institutionen sind berechtigt und verpflichtet, bei Feststellung von Gefährdungen des Kindswohles bei der Vormundschaftsbehörde oder bei den Strafverfolgungsbehörden Anzeige zu erstatten.
+# V. Heime und Einrichtungen
 
-1 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005.
-2 Abgeändert durch LdsgB vom 24. April 2005.
+###### Art. 27 Bewilligung
 
-Kindesschutz
+<sup>1</sup> Der Betrieb von Behinderteneinrichtungen sowie anderen festen Wohnstätten bedarf einer kantonalen Bewilligung. Die Voraussetzungen und das Verfahren zur Erteilung und zum Entzug der Betriebsbewilligung sowie die Überwachung der Heime werden auf dem Verordnungsweg geregelt. \*
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+<sup>2</sup> Der Kanton kann an solche Institutionen Beiträge gewähren.
 
-850.000
+###### Art. 28 Aufsicht
 
-6
+<sup>1</sup> Der Kanton ist für die Aufsicht über anerkannte Behinderteneinrichtungen, über Heime für Kinder und Jugendliche und weitere stationäre Einrichtungen für Jugendliche und Erwachsene zuständig. \*
 
-Art. 22
-Finanzierung
-Kindesschutzmassnahmen
+<sup>2</sup> Die Aufsicht über Kinder- und Jugendheime richtet sich nach der Eidgenössischen Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom 19. Oktober 1977 (PAVO) und nach dem Schulgesetz. \*
 
-1
+# VI. Schlussbestimmungen
 
-Die Kosten aus Massnahmen sowie Defizitbeiträge aus einer Heimversorgung gemäss Heimvereinbarung werden vom Kanton getragen, wenn eine behördliche Anordnung oder Verfügung vorliegt.
-2
+###### Art. 29 Ausführungsbestimmungen
 
-An die Kosten von Aufenthalten Unmündiger in Heimen oder ähnlichen Einrichtungen haben die Eltern nach Massgabe ihrer wirtschaftlichen Verhältnisse mindestens
-jenen Beitrag zu entrichten, der den Lebenshaltungskosten des Kindes im elterlichen Haushalt entspricht.
-3
+<sup>1</sup> Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen.
 
-Vorbehalten bleibt die Regelung von Kostenübernahmen gestützt auf andere gesetzliche Bestimmungen.
-Art. 23
-Jugendarbeit,
-ergänzende
-Jugend- und
-Familienhilfe
+###### Art. 30 \* Inkrafttreten
 
-1
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
 
-Der Kanton kann die Jugendarbeit sowie die Jugend- und Familienhilfe gemeinnütziger, privater oder öffentlicher Organisationen unterstützen.
-2
+cGS -
 
-Eine Beitragsgewährung setzt voraus, dass die betreffenden Organisationen angemessene Eigenleistungen erbringen und nicht wesentliche anderweitige Unterstützungen erhalten.
-B. Inkassohilfe/Bevorschussung
-Art. 24 1
+# Änderungstabelle – Nach Beschluss
 
-Inkassohilfe/
-Bevorschussung
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 29.04.2001 | 29.04.2001 | Erlass | Erstfassung | - |
+| 27.04.2003 | 27.04.2003 | Art. 1 | geändert | - |
+| 27.04.2003 | 27.04.2003 | Art. 26 Abs. 1 | geändert | - |
+| 27.04.2003 | 27.04.2003 | Art. 27 Abs. 1 | geändert | - |
+| 27.04.2003 | 27.04.2003 | Art. 28 Abs. 1 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Erlasstitel | geändert | - |
+| 24.04.2005 | 24.04.2005 | Ingress | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 1 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 5 Abs. 1 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 7 Abs. 1 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 15 Abs. 1 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 19 Abs. 1 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 21 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 24 | Titel geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 28 Abs. 2 | geändert | - |
+| 24.04.2005 | 24.04.2005 | Art. 30 | geändert | - |
+| 30.04.2006 | 01.01.2007 | Art. 18 Abs. 2 | geändert | - |
+| 27.04.2014 | 01.08.2014 | Art. 21 | geändert | - |
 
-Der Grosse Rat erlässt eine Verordnung über die Inkassohilfe und Bevorschussung
-gemäss den Bestimmungen des ZGB.
-C. Suchthilfe
-Art. 25
+# Änderungstabelle – Nach Artikel
 
-Aufgaben des
-Kantons
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 29.04.2001 | 29.04.2001 | Erstfassung | - |
+| Erlasstitel | 24.04.2005 | 24.04.2005 | geändert | - |
+| Ingress | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 1 | 27.04.2003 | 27.04.2003 | geändert | - |
+| Art. 1 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 5 Abs. 1 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 7 Abs. 1 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 15 Abs. 1 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 18 Abs. 2 | 30.04.2006 | 01.01.2007 | geändert | - |
+| Art. 19 Abs. 1 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 21 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 21 | 27.04.2014 | 01.08.2014 | geändert | - |
+| Art. 24 | 24.04.2005 | 24.04.2005 | Titel geändert | - |
+| Art. 26 Abs. 1 | 27.04.2003 | 27.04.2003 | geändert | - |
+| Art. 27 Abs. 1 | 27.04.2003 | 27.04.2003 | geändert | - |
+| Art. 28 Abs. 1 | 27.04.2003 | 27.04.2003 | geändert | - |
+| Art. 28 Abs. 2 | 24.04.2005 | 24.04.2005 | geändert | - |
+| Art. 30 | 24.04.2005 | 24.04.2005 | geändert | - |
 
-Der Kanton fördert eine angemessene und zweckmässige Prävention und Suchthilfe.
-D. Betagten- und Behindertenhilfe
-Art. 26 2
-
-Koordination
-
-1
-
-Der Kanton koordiniert die Behindertenhilfe.
-
-2
-
-Er kann an solche Institutionen Beiträge gewähren.
-
-1 Abgeändert durch LdsgB vom 24. April 2005.
-2 Abgeändert (Abs. 1) durch Altershilfegesetz vom 27. April 2003.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-7
-
-850.000
-
-V. Heime und Einrichtungen
-
-Art. 27 1
-1
-
-Der Betrieb von Behinderteneinrichtungen sowie anderen festen Wohnstätten bedarf einer kantonalen Bewilligung. Die Voraussetzungen und das Verfahren zur Erteilung und zum Entzug der Betriebsbewilligung sowie die Überwachung der Heime
-werden auf dem Verordnungsweg geregelt.
-
-Bewilligung
-
-2
-
-Der Kanton kann an solche Institutionen Beiträge gewähren.
-Art. 28 2
-
-1
-
-Der Kanton ist für die Aufsicht über anerkannte Behinderteneinrichtungen, über
-Heime für Kinder und Jugendliche und weitere stationäre Einrichtungen für Jugendliche und Erwachsene zuständig.
-
-Aufsicht
-
-2
-
-Die Aufsicht über Kinder- und Jugendheime richtet sich nach der Eidgenössischen
-Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom
-19. Oktober 1977 (PAVO) und nach dem Schulgesetz.
-VI. Schlussbestimmungen
-
-Art. 29
-Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen.
-
-Ausführungsbestimmungen
-
-Art. 30 3
-Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
-
-1 Abgeändert (Abs. 1) durch Altershilfegesetz vom 27. April 2003.
-2 Abgeändert (Abs. 1) durch Altershilfegesetz vom 27. April 2003. Abgeändert (Abs. 2) durch LdsgB
-vom 24. April 2005.
-3 Abgeändert durch LdsgB vom 24. April 2005.
-
-Inkrafttreten
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
