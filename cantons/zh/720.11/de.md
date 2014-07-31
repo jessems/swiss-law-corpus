@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "720.11"
 title: "Submissionsverordnung"
 lang: "de"
-version: "2013-12-01"
-source: "https://www.lexfind.ch/tolv/128942/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/128945/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22971"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ ein Auftrag in mehrere gleichartige Einzelaufträge unterteilt, gilt als Berechn
 geschätzten Gesamtwerts für die Laufzeit des Vertrags; bei Verträgen
 mit unbestimmter Laufzeit berechnet sich der Auftragswert anhand
 der jährlichen Rate multipliziert mit vier.
-1. 1. 14 - 83
+1. 10. 14 - 86
 
 1
 
@@ -131,7 +131,7 @@ angewendet werden kann,
 h. die Vergabestelle beschafft Erstanfertigungen von Gütern (Prototypen) oder neuartige Dienstleistungen, die auf ihr Ersuchen im
 Rahmen eines Forschungs-, Versuchs-, Studien- oder Neuentwicklungsauftrags hergestellt oder entwickelt werden,
 
-1. 1. 14 - 83
+1. 10. 14 - 86
 
 3
 
@@ -220,7 +220,7 @@ lagen die erforderlichen technischen Spezifikationen. Diese werden: Spezifikatio
 a. eher in Bezug auf den Nutzen der Leistung als auf die Konstruktion
 umschrieben,
 
-1. 1. 14 - 83
+1. 10. 14 - 86
 
 5
 
@@ -308,7 +308,7 @@ folgende Angaben:
 a. Aufzählung der geführten Listen,
 b. Aufnahmebedingungen und Prüfungsmethoden,
 c. Dauer der Gültigkeit und Verfahren zur Erneuerung der Listen.
-1. 1. 14 - 83
+1. 10. 14 - 86
 
 7
 
@@ -320,8 +320,8 @@ Submissionsverordnung
 4 Ein Prüfungsverfahren muss jederzeit garantieren, dass die Eignung einer jeden Bewerberin oder eines jeden Bewerbers, die oder der
 ein Gesuch um Aufnahme in die Liste stellt, überprüft werden kann.
 5 Die eingetragenen Anbietenden werden über die Aufhebung einer
-Liste informiert. Der Ausschluss aus der Liste richtet sich nach § 28
-und muss schriftlich begründet werden.
+Liste informiert. Der Ausschluss aus der Liste richtet sich nach § 4 a
+des Beitrittsgesetzes und muss schriftlich begründet werden.9
 
 VI. Angebote
 Einreichung der
@@ -395,7 +395,7 @@ Lehrlingsausbildung, Infrastruktur.
 2 Der Zuschlag für weitgehend standardisierte Güter kann auch
 ausschliesslich nach dem Kriterium des niedrigsten Preises erfolgen.
 
-1. 1. 14 - 83
+1. 10. 14 - 86
 
 9
 
@@ -448,14 +448,15 @@ Verfügungen
 und soweit erforderlich durch Veröffentlichung.
 2 Die Verfügungen werden summarisch begründet und mit einer
 Rechtsmittelbelehrung versehen.
-3 Auf Gesuch hin gibt die Vergabestelle den nicht berücksichtigten
-Anbietenden insbesondere bekannt:
+
 10
 
 Submissionsverordnung
 
 720.11
 
+3 Auf Gesuch hin gibt die Vergabestelle den nicht berücksichtigten
+Anbietenden insbesondere bekannt:
 a. das angewendete Vergabeverfahren,
 b. den Namen der berücksichtigten Anbieterin oder des berücksichtigten Anbieters,
 c. den Preis des berücksichtigten Angebots,
@@ -473,7 +474,9 @@ von Frau und Mann kontrollieren oder kontrollieren lassen, insbesondere durch pa
 2 Aufsichtsbehörde über die Vergabestellen ist die jeweils für den
 Sachbereich zuständige Direktion. Vorbehalten bleibt die Aufsicht des
 Bezirksrates über die Gemeinden. Die Oberaufsicht steht dem Regierungsrat zu.
-§ 40.7
+§ 40.7, 8 Die Baudirektion führt eine Liste der in Kraft stehenden Liste der
+Ausschlüsse
+Ausschlüsse gemäss § 4 b Abs. 3 des Beitrittsgesetzes.
 § 41. 1 Auf Aufforderung des Interkantonalen Organs erstellen Statistik
 die im Staatsvertragsbereich verpflichteten Vergabestellen über die
 meldepflichtigen Aufträge jährlich eine Statistik und teilen sie der
@@ -481,11 +484,8 @@ Direktion der Justiz und des Innern mit. Diese leitet sie dem Interkantonalen Or
 2 Der Regierungsrat kann ergänzende Statistiken verlangen.
 § 42. 1 Soweit nicht weiter gehende Bestimmungen bestehen, Archivierung
 werden die Vergabeakten während dreier Jahre nach dem rechtsgültigen Abschluss des Verfahrens aufbewahrt.
-2 Zu den Vergabeakten gehören:
-a. die Ausschreibung,
-b. die Ausschreibungsunterlagen,
-c. das Offertöffnungsprotokoll,
-1. 1. 14 - 83
+
+1. 10. 14 - 86
 
 11
 
@@ -493,11 +493,12 @@ c. das Offertöffnungsprotokoll,
 
 Submissionsverordnung
 
-d.
-e.
-f.
-g.
+2
 
+Zu den Vergabeakten gehören:
+die Ausschreibung,
+die Ausschreibungsunterlagen,
+das Offertöffnungsprotokoll,
 die Korrespondenz über das Vergabeverfahren,
 Verfügungen im Rahmen des Vergabeverfahrens,
 das berücksichtigte Angebot,
@@ -505,6 +506,14 @@ Berichte über im Staatsvertragsbereich freihändig vergebene Aufträge gemäss 
 3 Die übrigen Akten können bei Rechtskraft des Vergabeentscheids
 vernichtet werden, sofern in den Ausschreibungsunterlagen darauf
 hingewiesen und die Rückgabe nicht verlangt wurde.
+
+a.
+b.
+c.
+d.
+e.
+f.
+g.
 
 IX. Schlussbestimmungen
 Kommission für
@@ -531,6 +540,10 @@ LS 720.1.
 6 In Kraft seit 1. Januar 2004 (OS 58, 364).
 7 Aufgehoben durch RRB vom 14. März 2012 (OS 68, 371; ABl 2012, 506). In
 Kraft seit 1. Dezember 2013.
+8 Eingefügt durch RRB vom 20. November 2013 (OS 69, 331; ABl 2013-11-29).
+In Kraft seit 1. August 2014.
+9 Fassung gemäss RRB vom 20. November 2013 (OS 69, 331; ABl 2013-11-29).
+In Kraft seit 1. August 2014.
 2
 
 12
