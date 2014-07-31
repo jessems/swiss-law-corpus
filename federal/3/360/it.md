@@ -5,33 +5,31 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
 title: "Legge federale del 7 ottobre 1994 sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati (LUC)"
 short: "LUC"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20110101-it-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20140801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20140801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Legge federale
-sugli Uffici centrali di polizia giudiziaria
-della Confederazione
-
 360
-
-(LUC)1
-del 7 ottobre 1994 (Stato 1° gennaio 2011)
+Legge federale
+sugli Uffici centrali di polizia giudiziaria della
+Confederazione e i centri comuni di cooperazione di polizia
+e doganale con altri Stati1
+(LUC)2
+del 7 ottobre 1994 (Stato 1° agosto 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 64bis e 85 numero 7 della Costituzione federale2;3
-visto il messaggio del Consiglio federale del 12 gennaio 19944,
+visti gli articoli 57 capoverso 2, 123 capoverso 1 e 173 capoverso 2
+della Costituzione federale3;4
+visto il messaggio del Consiglio federale del 12 gennaio 19945,
 decreta:
 
 Sezione 1: Disposizioni generali
 Art. 1
 
-Principio
+Uffici centrali6
 
-1 La Confederazione gestisce uffici centrali per la lotta contro la criminalità organiz-
-
-zata e attiva sul piano internazionale.
+1 La Confederazione gestisce uffici centrali per la lotta contro la criminalità organizzata e attiva sul piano internazionale.
 2 Gli uffici centrali lavorano in collaborazione con le autorità preposte al procedi-
 
 mento penale e con i servizi di polizia cantonali ed esteri.
@@ -49,6 +47,29 @@ b.
 
 coordinano le indagini intercantonali e internazionali;
 
+RU 1995 875
+1
+Nuovo testo giusta l’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera,
+l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in
+vigore dal 1° ago. 2014 (RU 2014 2297; FF 2013 663).
+2
+Abbreviazione introdotta dal n. I della LF del 18 giu. 1999, in vigore dal 15 giu. 2000
+(RU 2000 1367 1368; FF 1997 IV 1029).
+3
+RS 101
+4
+Nuovo testo giusta l’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera,
+l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 (RU 2014 2297; FF 2013 663).
+5
+FF 1994 I 953
+6
+Nuovo testo giusta l’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera,
+l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 (RU 2014 2297; FF 2013 663).
+
+360
+
+Coordinamento e prestazioni di servizio della polizia
+
 c.
 
 stendono rapporti di situazione e allestiscono il bilancio della minaccia a
@@ -60,23 +81,6 @@ d.
 garantiscono lo scambio nazionale e internazionale delle informazioni di
 polizia giudiziaria e trattano le domande di assistenza giudiziaria provenienti
 dall’estero;
-
-RU 1995 875
-1
-Abbreviazione introdotta dal n. I della LF del 18 giu. 1999, in vigore dal 15 giu. 2000
-(RU 2000 1367 1368; FF 1997 IV 1029).
-2
-[CS 1 3]. A queste disp. corrispondono ora gli art. 123 e 173 cpv. 1 lett. b della Cost. federale del 18 apr. 1999 (RS 101).
-3
-Nuovo testo giusta il n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze
-procedurali della Confederazione nei settori della criminalità organizzata e della
-criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071; FF 1998 1095).
-4
-FF 1994 I 953
-
-360
-
-Coordinamento e prestazioni di servizio della polizia
 
 e.
 
@@ -150,8 +154,21 @@ altre autorità competenti per il rilascio dei permessi nell’ambito della circ
 2 In merito alle controversie che sorgono nell’Amministrazione federale decide l’au-
 
 torità preposta; in merito alle controversie tra organi della Confederazione e organi
-dei Cantoni, la Corte dei reclami penali del Tribunale penale federale.5
+dei Cantoni, la Corte dei reclami penali del Tribunale penale federale.7
+
+7
+
+2
+
+Nuovo testo giusta il n. 16 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RU 2003 2133; FF 2001 3764).
+
+Uffici centrali di polizia giudiziaria della Confederazione
+e i centri comuni di cooperazione di polizia e doganale con altri Stati. LF
+
 Art. 5
+
+360
 
 Agenti di collegamento
 
@@ -160,18 +177,6 @@ Agenti di collegamento
 all’estero o presso organizzazioni internazionali appoggiano le autorità penali nel
 perseguimento dei reati penali che rientrano nelle competenze degli uffici centrali.
 Essi operano, nel quadro delle disposizioni che seguono, come addetti dell’ufficio
-
-5
-
-2
-
-Nuovo testo giusta il n. 16 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RU 2003 2133; FF 2001 3764).
-
-Uffici centrali di polizia giudiziaria della Confederazione
-
-360
-
 centrale direttamente con le autorità competenti dello Stato ospitante e di determinati
 Stati terzi.
 2 Gli agenti di collegamento possono intervenire anche in caso di ricerche e indagini
@@ -191,6 +196,18 @@ creati sulla base di un trattato internazionale o di un’altra legge federale.
 2 Il Consiglio federale può, per analogia, disciplinare mediante ordinanza le modalità
 
 d’applicazione della legge.
+Art. 6a8
+
+Centri comuni di cooperazione di polizia e doganale con altri Stati
+
+1 La Confederazione può partecipare all’istituzione di centri comuni di cooperazione
+
+di polizia e doganale situati sul territorio di una delle Parti contraenti in prossimità
+della frontiera comune.
+2 Coordina la gestione e l’esercizio della parte svizzera di tali centri.
+3 Il Consiglio federale può convenire con i Cantoni l’organizzazione comune dei
+
+centri, l’esecuzione dei compiti e le modalità di finanziamento.
 
 Sezione 2:
 Ufficio centrale per la lotta contro la criminalità organizzata
@@ -201,35 +218,27 @@ Compiti
 1 L’Ufficio centrale per la lotta contro la criminalità organizzata è segnatamente
 
 incaricato di smascherare le organizzazioni criminali ai sensi dell’articolo 260ter del
-Codice penale6 nonché di lottare contro i reati commessi da dette organizzazioni.
-2 È inoltre incaricato di smascherare e di combattere i reati di ordine economico,
+Codice penale9 nonché di lottare contro i reati commessi da dette organizzazioni.
 
-riguardo ai quali il pubblico ministero della Confederazione può aprire una procedura preliminare (art. 24 del Codice di procedura penale del 5 ott. 20077, CPP).8
-3 Può essere incaricato di raccogliere le prove nell’ambito dei procedimenti d’assistenza giudiziaria; tale raccolta di prove è svolta secondo le disposizioni del CPP.9
-
-6
-7
 8
 
 9
 
+Introdotto dall’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera,
+l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in
+vigore dal 1° ago. 2014 (RU 2014 2297; FF 2013 663).
 RS 311.0
-RS 312.0
-Introdotto dal n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze
-procedurali della Confederazione nei settori della criminalità organizzata e della
-criminalità economica) (RU 2001 3071; FF 1998 1095). Nuovo testo giusta il n.
-II 15 dell'all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore
-dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-Introdotto dal n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze
-procedurali della Confederazione nei settori della criminalità organizzata e della
-criminalità economica (RU 2001 3071; FF 1998 1095). Nuovo testo giusta il
-n. II 15 dell'all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 
 3
 
 360
 
 Coordinamento e prestazioni di servizio della polizia
+
+2 È inoltre incaricato di smascherare e di combattere i reati di ordine economico,
+
+riguardo ai quali il pubblico ministero della Confederazione può aprire una procedura preliminare (art. 24 del Codice di procedura penale del 5 ott. 200710, CPP).11
+3 Può essere incaricato di raccogliere le prove nell’ambito dei procedimenti d’assistenza giudiziaria; tale raccolta di prove è svolta secondo le disposizioni del CPP.12
 
 Art. 8
 
@@ -240,11 +249,11 @@ Obblighi d’informazione
 autorità federali e cantonali preposte al perseguimento penale comunicano
 all’Ufficio centrale le informazioni che permettono di concludere che esiste
 un’organizzazione ai sensi dell’articolo 260ter numero 1 primo comma del Codice
-penale10 o un reato ai sensi dell’articolo 24 CPP11, riguardo al quale il procuratore
-generale della Confederazione può aprire un’inchiesta.12 Esse comunicano segnatamente i motivi concreti di sospetto nonché l’apertura e l’archiviazione di
+penale13 o un reato ai sensi dell’articolo 24 CPP14, riguardo al quale il procuratore
+generale della Confederazione può aprire un’inchiesta.15 Esse comunicano segnatamente i motivi concreti di sospetto nonché l’apertura e l’archiviazione di
 un’inchiesta nell’ambito delle quali è dato un sospetto di partecipazione a organizzazioni criminali o di presenza di un reato ai sensi dell’articolo 340bis del Codice
 penale, riguardo al quale il procuratore generale della Confederazione può aprire
-un’inchiesta. 13
+un’inchiesta. 16
 2 L’Ufficio centrale informa le autorità della Confederazione e dei Cantoni preposte
 
 al perseguimento penale in merito a tutti i fatti che concernono le procedure annunciate.
@@ -259,49 +268,54 @@ Compiti
 
 autorità della Confederazione e dei Cantoni nonché di altri Stati nella prevenzione e
 nella lotta contro il traffico illegale di stupefacenti.
+10
+11
+
+12
+
+13
+14
+15
+16
+
+4
+
+RS 312.0
+Introdotto dal n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze
+procedurali della Confederazione nei settori della criminalità organizzata e della
+criminalità economica) (RU 2001 3071; FF 1998 1095). Nuovo testo giusta il n.
+II 15 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore
+dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+Introdotto dal n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze
+procedurali della Confederazione nei settori della criminalità organizzata e della
+criminalità economica (RU 2001 3071; FF 1998 1095). Nuovo testo giusta il
+n. II 15 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in
+vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+RS 311.0
+RS 312.0
+Nuovo testo giusta il n. II 15 dell’all. 1 del Codice di diritto processuale penale svizzero
+del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+Nuovo testo giusta il n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze
+procedurali della Confederazione nei settori della criminalità organizzata e della
+criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071; FF 1998 1095).
+
+Uffici centrali di polizia giudiziaria della Confederazione
+e i centri comuni di cooperazione di polizia e doganale con altri Stati. LF
+
+360
+
 2 Può essere incaricato di raccogliere le prove nell’ambito dei procedimenti d’assistenza giudiziaria; tale raccolta di prove si svolge secondo le disposizioni del
-CPP14.15
-3 …16
+CPP17.18
+3 …19
 
 Art. 10
 
 Obblighi d’informazione
 
-I Cantoni devono comunicare tempestivamente all’Ufficio centrale tutti i procedimenti penali intentati per infrazioni alla legge federale del 3 ottobre 195117 sugli stupefacenti.
-10
-11
-12
-13
-
-14
-15
-16
-
-17
-
-4
-
-RS 311.0
-RS 312.0
-Nuovo testo giusta il n. II 15 dell'all. 1 del Codice di diritto processuale penale svizzero
-del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-Nuovo testo giusta il n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze
-procedurali della Confederazione nei settori della criminalità organizzata e della
-criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071; FF 1998 1095).
-RS 312.0
-Nuovo testo giusta il n. II 15 dell'all. 1 del Codice di diritto processuale penale svizzero
-del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-Abrogato dal n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze
-procedurali della Confederazione nei settori della criminalità organizzata e della
-criminalità economica) (RU 2001 3071; FF 1998 1095).
-RS 812.121
-
-Uffici centrali di polizia giudiziaria della Confederazione
-
-360
+I Cantoni devono comunicare tempestivamente all’Ufficio centrale tutti i procedimenti penali intentati per infrazioni alla legge federale del 3 ottobre 195120 sugli stupefacenti.
 
 Sezione 4: Trattamento dei dati personali
-Art. 11 e 1218
+Art. 11 e 1221
 Art. 13
 
 Comunicazione di dati personali
@@ -315,6 +329,14 @@ fini di un procedimento.
 
 perseguimento penale ove lo preveda una legge o un trattato internazionale oppure
 se:
+
+17
+18
+19
+
+20
+21
+
 a.
 
 l’informazione è necessaria per impedire o chiarire un reato che rientra nelle
@@ -329,7 +351,23 @@ c.
 la comunicazione avviene nell’interesse della persona in causa e questa l’ha
 approvata o il suo consenso può, secondo le circostanze, essere presunto.
 
-Art. 1419
+RS 312.0
+Nuovo testo giusta il n. II 15 dell’all. 1 del Codice di diritto processuale penale svizzero
+del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+Abrogato dal n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze
+procedurali della Confederazione nei settori della criminalità organizzata e della
+criminalità economica), con effetto dal 1° gen. 2002 (RU 2001 3071; FF 1998 1095).
+RS 812.121
+Abrogati dal n. 8 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia
+della Confederazione, con effetto dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
+
+5
+
+360
+
+Coordinamento e prestazioni di servizio della polizia
+
+Art. 1422
 
 Sezione 5: Disposizioni finali
 Art. 15
@@ -337,10 +375,6 @@ Art. 15
 Disposizioni d’esecuzione
 
 Il Consiglio federale disciplina mediante ordinanza:
-
-18
-19
-
 a.
 
 le modalità del trattamento dei dati da parte degli uffici centrali nonché il
@@ -355,17 +389,6 @@ c.
 
 la durata dell’archiviazione dei dati, il controllo e le modalità della protezione dei dati.
 
-Abrogati dal n. 8 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia
-della Confederazione, con effetto dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
-Abrogato dal n. 8 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia
-della Confederazione, con effetto dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
-
-5
-
-360
-
-Coordinamento e prestazioni di servizio della polizia
-
 Art. 16
 
 Referendum ed entrata in vigore
@@ -373,10 +396,13 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 15 marzo 199520
+Data dell’entrata in vigore: 15 marzo 199523
 
-20
+22
+23
 
 6
 
-DCF del 22 feb. 1995
+Abrogato dal n. 8 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia
+della Confederazione, con effetto dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
+DCF del 22 feb. 1995.
