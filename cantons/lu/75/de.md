@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/59830/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/59832/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11322"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 75
 Besoldungsverordnung
 für die Lehrpersonen und die Fachpersonen
 der schulischen Dienste
-vom 17. Juni 2005* (Stand 1. Januar 2014)
+vom 17. Juni 2005* (Stand 1. August 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1, 31 Absatz 2, 32, 35 und 81 Absatz 1 des Personalgesetzes vom
@@ -144,6 +144,7 @@ Einreihung und Einstufung der Lehrpersonen
 Die Lehrperson wird bei der erstmaligen Einreihung in die Lohnklasse gemäss Funktionsumschreibung eingereiht. Lehrpersonen, die bezüglich der Anforderungen an die
 Fachkompetenz nicht über das entsprechende Lehrdiplom oder die entsprechende Fachausbildung verfügen, werden im Ausmass der Abweichung eine bis drei Lohnklassen
 unterhalb der Lohnklasse gemäss Funktionsumschreibung eingereiht.
+
 2
 
 Innerhalb der Lohnklasse wird die Lehrperson in eine Lohnstufe eingestuft. Dabei
@@ -1302,7 +1303,7 @@ pro Klasse und Jahr
 pro Klasse und Jahr
 
 Fr. 1410.–
-Fr. 705.–
+Fr. 635.– 73
 
 Die Schulleitung ist für die Verwendung dieser Mittel verantwortlich. Es sind darin alle
 schulbezogenen Funktionszulagen für Sonderfunktionen enthalten.
@@ -1315,7 +1316,7 @@ Kurzzeit-Stellvertretungen:
 Bei Stellvertretungen von maximal sieben aufeinanderfolgenden Kalendertagen beträgt
 der Lohn 80 Franken pro Lektion. Dieser Ansatz entspricht dem Stand im Jahr 2012. Er
 erhöht sich im Rahmen der gewährten generellen Lohnanpassungen. Die Dienststelle
-Personal regelt die allfällige Umrechnung in Zeitgutschriften. 73
+Personal regelt die allfällige Umrechnung in Zeitgutschriften. 74
 
 71
 
@@ -1324,6 +1325,8 @@ Bezeichnung «Amt für Volksschulbildung» durch «Dienststelle Personal» erset
 Fassung von Abschnitt B gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar
 2012 (G 2011 329).
 73
+Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. August 2014 (G 2012 382).
+74
 Eingefügt durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 4).
 72
 
@@ -1334,8 +1337,8 @@ Nr. 75
 Stütz- und Freikurse Sekundarstufe II:
 Für Stütz- und Freikurse auf der Sekundarstufe II beträgt der Lohn 80 Franken pro Lektion. Dieser Ansatz entspricht dem Stand im Jahr 2012. Er erhöht sich im Rahmen der
 gewährten generellen Lohnanpassungen. Die Dienststelle Personal regelt die allfällige
-Umrechnung in Zeitgutschriften. 74
+Umrechnung in Zeitgutschriften. 75
 
-74
+75
 
 Eingefügt durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 4).
