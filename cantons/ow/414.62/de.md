@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "414.62"
 title: "Leistungsvereinbarung mit dem Kloster und der Stiftsschule Engelberg über die Aufnahme und Ausbildung von Schülerinnen und Schülern aus dem Kanton Obwalden"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/65557/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/65558/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12695"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ mit dem Kloster und der Stiftsschule Engelberg
 über die Aufnahme und Ausbildung von
 Schülerinnen und Schülern aus dem Kanton
 Obwalden
-vom 26. Juni 2012 (Stand 1. August 2013)
+vom 26. Juni 2012 (Stand 1. August 2014)
 Der Regierungsrat des Kantons Obwalden, und das Kloster sowie die
 Stiftsschule Engelberg,
 gestützt auf Ziffer 3 des Kantonsratsbeschlusses über die Genehmigung
@@ -211,16 +211,14 @@ f.
 er stellt die Verbindung zu den schweizerischen Gremien sicher und
 beantragt je nach Bedarf die schweizerische Anerkennung der Stiftsschule und deren Ausbildungsgänge.
 Art. 8
-
-Inkrafttreten
-
 1
-
-Diese Leistungsvereinbarung gilt für das Schuljahr 2013/14 und tritt auf
-dieses in Kraft. *
 2
 
-Im zweiten Halbjahr 2013 finden zwischen den Vertragsparteien Verhandlungen über die Weiterführung der Leistungsvereinbarung statt. *
+Inkrafttreten und Kündigung *
+
+Diese Leistungsvereinbarung tritt auf das Schuljahr 2014/15 in Kraft. *
+
+Die Vereinbarung kann unter Beachtung einer zweijährigen Kündigungsfrist je auf den 31. Juli von jeder Partei gekündigt werden. *
 
 4
 
@@ -239,6 +237,8 @@ Ursprüngliche Fundstelle: OGS 2012, 56
 geändert durch:
 - Nachtrag vom 9. April 2013, in Kraft seit Schuljahr 2013/2014 (OGS
 2013, 43)
+- Nachtrag vom 11. November 2013, in Kraft seit Schuljahr 2014/2015
+(OGS 2014, 1)
 
 10)
 
@@ -262,22 +262,37 @@ Fundstelle
 26.06.2012
 09.04.2013
 09.04.2013
+19.11.2013
+19.11.2013
+19.11.2013
 
 01.08.2012
 01.08.2013
 01.08.2013
+01.08.2014
+01.08.2014
+01.08.2014
 
 Erlass
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8
 Art. 8 Abs. 1
 Art. 8 Abs. 2
 
 Erstfassung
 geändert
 geändert
+Titel geändert
+geändert
+geändert
 
 OGS 2012, 56
 OGS 2013, 43
 OGS 2013, 43
+OGS 2014, 1
+OGS 2014, 1
+OGS 2014, 1
 
 6
 
@@ -295,24 +310,39 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 8
 Art. 8 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 2
 Art. 8 Abs. 2
 
 26.06.2012
+19.11.2013
 09.04.2013
+19.11.2013
 09.04.2013
+19.11.2013
 
 01.08.2012
+01.08.2014
 01.08.2013
+01.08.2014
 01.08.2013
+01.08.2014
 
 Erstfassung
+Titel geändert
+geändert
+geändert
 geändert
 geändert
 
 OGS 2012, 56
+OGS 2014, 1
 OGS 2013, 43
+OGS 2014, 1
 OGS 2013, 43
+OGS 2014, 1
 
 7
 
