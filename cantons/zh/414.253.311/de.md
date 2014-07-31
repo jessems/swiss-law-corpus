@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.311"
 title: "Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2010-03-01"
-source: "https://zh.odat.ch/cc/414.253.311-068.html"
+version: "2014-08-01"
+source: "https://zh.odat.ch/cc/414.253.311-085.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23742"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -34,9 +34,9 @@ Einzelheiten zu den Studiengängen, insbesondere zu den zu belegenden Modulen, d
 
 <sup>1</sup> Am Departement Life Sciences und Facility Management der ZHAW können in den Bachelorstudiengängen folgende Vertiefungen studiert werden:
 
-- a. Biotechnologie
+- a. [^3] Biotechnologie
   - Biotechnologie,
-  - Pharmazeutische Biotechnologie,
+  - Pharmazeutische Technologie,
 - b. Chemie
   - Chemie,
   - Biologische Chemie,
@@ -165,5 +165,23 @@ Die Abschlussnote setzt sich aus den Modulnoten aller im Studium bewerteten Pfli
 
 <sup>2</sup> Studierende im Vollzeitstudium, die bis Ende Frühjahrssemester 2013 und Studierende im Teilzeitstudium, die bis Ende Frühjahrssemester 2016 ihr Studium nicht abgeschlossen haben, werden für das weitere Studium dieser Studienordnung unterstellt. Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen.
 
+# Anhänge[^4] zur Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften
+
+Die Anhänge zur Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften werden weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Sie können bei der
+
+Zürcher Hochschule für Angewandte Wissenschaften
+
+Ressort Lehre
+
+Gertrudstrasse 15
+
+Postfach
+
+8400 Winterthur
+
+bezogen oder unter www.zhaw.ch eingesehen werden.
+
 [^1]: OS 65, 31. Vom Fachhochschulrat genehmigt am 15. Dezember 2009.
 [^2]: LS 414.252.3.
+[^3]: Fassung gemäss B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft seit 1. August 2014.
+[^4]: Eingefügt durch B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft seit 1. August 2014.
