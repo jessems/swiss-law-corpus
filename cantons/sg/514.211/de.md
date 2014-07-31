@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "514.211"
 title: "Gesamtarbeitsvertrag für die Tankstellen-Shops des Kantons St.Gallen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84098/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/84100/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17027"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesamtarbeitsvertrag
 für die Tankstellen-Shops des Kantons St.Gallen
-vom 1. Januar 20111 (Stand 1. Januar 2014)
+vom 1. Januar 20111 (Stand 1. August 2014)
 
 (Die Wahl der weiblichen und männlichen Form in den einzelnen GAV-Kapiteln
 erfolgt alternierend. Es sind immer sowohl Frauen als auch Männer gemeint.)
@@ -420,23 +420,25 @@ die Tankstellen-Shops des Kantons St.Gallen vom 1. Juli 2004, nGS 2014-019 (sGS 
 10
 
 514.211
-Anhang 1
+Anhang 11
 zum Gesamtarbeitsvertrag für die Tankstellen-Shops des Kantons St.Gallen
 vom 1. Januar 2011
-Mindestlöhne ab 2011
+Mindestlöhne ab 2014
 1.	Alle Mitarbeitenden ohne eine Berufslehre im Detailhandel haben bei einem
-­Arbeitspensum von 100 % Anspruch auf einen Mindestlohn von Fr. 3500.–
-brutto je Monat. Für Mitarbeitende im Stundenlohn beträgt der Mindestlohn
-Fr. 19.20 je Stunde.
+Arbeitspensum von 100 % Anspruch auf einen Mindestlohn von Fr. 3570.–
+brutto pro Monat. Für Mit­arbeitende im Stundenlohn beträgt der Mindestlohn Fr. 19.60 pro Stunde.
 2.	Alle Mitarbeitenden mit einer Berufslehre im Detailhandel (2- oder 3-jährige
-Lehre) haben bei einem Arbeitspensum von 100 % Anspruch auf einen Mindestlohn von Fr. 3700.– brutto je Monat. Für Mitarbeitende im Stundenlohn
-beträgt der Mindestlohn Fr. 20.30 je Stunde.
-3.	Vollzeitbeschäftigte und Teilzeitbeschäftigte, mit einem Pensum von 50 %
-und mehr der Wochenarbeitszeit, werden im Monatslohn angestellt. Mit­
-arbeitende mit einem Pensum von unter 50 % können im Stundenlohn an­
-gestellt werden.
+Lehre) haben bei einem Arbeitspensum von 100 % Anspruch auf einen Mindestlohn von Fr. 3775.– brutto pro Monat. Für Mitarbeitende im Stundenlohn
+­beträgt der Mindestlohn Fr. 20.75 pro Stunde.
+3.	Vollzeitbeschäftigte und Teilzeitbeschäftigte, mit einem Pensum von 50 % und
+mehr der Wochenarbeitszeit, werden im Monatslohn angestellt. Mitarbeitende
+mit einem Pensum von unter 50 % können im Stundenlohn an­gestellt werden.
 4.	Frauen und Männer, die gleichwertige Arbeit leisten, haben Anspruch auf den
 gleichen Lohn.
+
+1	Geändert durch Allgemeinverbindlicherklärung des Anhangs 1 zum Gesamtarbeitsvertrag für
+die Tankstellen-Shops des Kantons St.Gallen vom 1. Januar 2011 (überarbeitete Fassung des
+GAV vom 1. Juli 2004) vom 20. Mai 2014 (nGS 2014-055).
 
 11
 
