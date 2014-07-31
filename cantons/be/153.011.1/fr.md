@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/125921/fr"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/125931/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -1868,11 +1868,11 @@ d'occupation moyen pondéré des cinq années précédentes. [Teneur du 13. 9. 2
 3 Le 13e mois de traitement et les éventuelles allocations familiales et allocation d'entretien [Teneur du 17.
 
 10. 2012] ne sont pas pris en compte dans le calcul de l'indemnité de départ.
-4 Si, au moment du licenciement, un nouvel engagement au canton est concrètement envisagé,
+4 Si, au moment du licenciement, un nouvel engagement [Teneur du 26. 2. 2014] est concrètement
 
-l'indemnité de départ est versée en mensualités, au maximum selon le nombre de mois restant jusqu'à
-l'entrée en fonction au nouveau poste. Les mois entamés sont comptés comme des mois complets.
-[Teneur du 13. 9. 2006]
+envisagé, l'indemnité de départ est versée en mensualités, au maximum selon le nombre de mois restant
+jusqu'à l'entrée en fonction au nouveau poste. Les mois entamés sont comptés comme des mois
+complets. [Teneur du 13. 9. 2006]
 5 Le montant total de l'indemnité de départ est versé si l'engagement concrètement envisagé
 
 conformément à l'alinéa 4 ne se réalise pas ou est résilié durant la période probatoire. [Introduit le 13. 9.
@@ -2231,7 +2231,8 @@ Congé payé de courte durée
 payés de courte durée suivants: [Alinéa 1 selon teneur du 17. 10. 2012]
 a
 
-quatre jours ouvrés au plus en cas de maladie subite et grave ou de décès d'un proche,
+quatre jours ouvrés au plus en cas de maladie subite [Teneur du 26. 2. 2014] ou de décès d'un
+proche,
 
 b
 
@@ -4051,3 +4052,5 @@ janvier 2012.
 19.2.2014 O
 ROB 14–28 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
 CHA); en vigueur dès le 1. 6. 2014
+26.2.2014 O
+ROB 14–31 (II.); O sur le statut du corps enseignant (OSE); en vigueur dès le 1. 8. 2014

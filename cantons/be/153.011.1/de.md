@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/125921/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/125931/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -1834,11 +1834,11 @@ mittleren Beschäftigungsgrads während der vorausgegangenen fünf Jahre ermitte
 3 Der 13. Monatslohn und allfällige Familien- und Betreuungszulagen [Fassung vom 17. 10. 2012] sind in
 
 die Berechnung der Abgangsentschädigung nicht einzubeziehen.
-4 Steht im Zeitpunkt der Entlassung eine neue Anstellung beim Kanton konkret in Aussicht, wird die
+4 Steht im Zeitpunkt der Entlassung eine neue Anstellung [Fassung vom 26. 2. 2014] konkret in Aussicht,
 
-Abgangsentschädigung in Monatsraten höchstens entsprechend der bis zur Neuanstellung verbleibenden
-Anzahl Monate ausbezahlt. Angebrochene Monate werden als volle Monate gezählt. [Fassung vom 13. 9.
-2006]
+wird die Abgangsentschädigung in Monatsraten höchstens entsprechend der bis zur Neuanstellung
+verbleibenden Anzahl Monate ausbezahlt. Angebrochene Monate werden als volle Monate gezählt.
+[Fassung vom 13. 9. 2006]
 5 Die Abgangsentschädigung wird vollumfänglich entrichtet, wenn sich die konkret in Aussicht stehende
 
 Anstellung gemäss Absatz 4 nicht verwirklicht oder in der Probezeit aufgelöst wird. [Eingefügt am 13. 9.
@@ -2111,7 +2111,8 @@ Absatz 3 auf das Langzeitkonto gemäss Artikel 160b Absatz 1 übertragen.
 
 bezogenen freien Tage zu Lasten des Ferienguthabens per Ende des betreffenden Kalenderjahres
 entschädigungslos.
-Soweit der Bezug gemäss Artikel 149 Absatz 3 nicht vollumfänglich erfolgt ist, verfallen die zu wenig
+3 Soweit der Bezug gemäss Artikel 149 Absatz 3 nicht vollumfänglich erfolgt ist, verfallen die zu wenig
+
 bezogenen Ferientage am Ende des betreffenden Kalenderjahres entschädigungslos.
 Art. 150 [Fassung vom 28. 11. 2007]
 Ausgleich des Ferienanspruchs
@@ -2185,8 +2186,8 @@ Bezahlter Kurzurlaub
 Kurzurlaube im Einzelfall wie folgt: [Fassung vom 17. 10. 2012]
 a
 
-bis zu vier Arbeitstagen wegen plötzlicher und schwerer Erkrankung oder Todes einer oder eines
-nahen Familienangehörigen,
+bis zu vier Arbeitstagen wegen plötzlicher und Erkrankung oder Todes einer oder eines nahen
+Familienangehörigen, [Fassung vom 26. 2. 2014]
 
 b
 
@@ -4541,3 +4542,5 @@ Alters- und Behindertenamt, Vorsteher(in) Amt für Kultur und Fachspezialist(in)
 rückwirkend auf den 1. Januar 2012 in Kraft.
 19.2.2014 V
 über die Organisation und die Aufgaben der Staatskanzlei, BAG 14–28 (II.), in Kraft am 1. 6. 2014
+26.2.2014 V
+über die Anstellung der Lehrkräfte, BAG 14–31 (II.), in Kraft am 1. 8. 2014
