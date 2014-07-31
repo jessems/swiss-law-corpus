@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.331"
 title: "Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.331/versions/1806/show_as_json"
+version: "2014-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.331/versions/1994/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/290"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen
 
-Vom 28.06.2000 (Stand 01.08.2013)
+Vom 28.06.2000 (Stand 01.08.2014)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 15 Abs. 6 und 91 Abs. 1 des Schulgesetzes vom 17. März 1981[^1], \*
+gestützt auf die §§ 15 Abs. 6, 15a Abs. 3 und 91 Abs. 1 des Schulgesetzes vom 17. März 1981[^1], \*
 
 beschliesst:
 
@@ -69,13 +69,15 @@ beschliesst:
 
 ###### § 8 Zuteilung von Ressourcen
 
-<sup>1</sup> Die Pensenzuteilung basiert auf einem Richtwert von wöchentlich 0,15 Lektionen pro Schülerin oder Schüler des Kindergartens sowie der Primar-, Real- und Sekundarschule zur Förderung bei Lernschwierigkeiten. \*
+<sup>1</sup> Pro Schülerin oder Schüler des Kindergartens, der Primar-, Real- und Sekundarschule werden zur Förderung bei Lernschwierigkeiten 0,15 Wochenlektionen zugeteilt. \*
 
 - a) \* …
 - b) \* …
 - c) \* …
 - d) \* …
 - e) \* …
+
+<sup>1<sup>bis</sup></sup> Pro Schülerin oder Schüler der Primarschule werden zur Förderung bei Minderleistungen von besonders begabten Schülerinnen und Schülern 0,02 Wochenlektionen zugeteilt. \*
 
 <sup>2</sup> … \*
 
@@ -101,13 +103,15 @@ beschliesst:
 
 ###### § 12 \* Deutsch im Kindergarten
 
-<sup>1</sup> Für Kindergartenschülerinnen und -schüler, deren Erstsprache nicht Deutsch ist, bewilligt das Departement Bildung, Kultur und Sport den Gemeinden für 3 Kinder 3, für 4 bis 6 Kinder 4, für 7 bis 10 Kinder 6, für 11 bis 13 Kinder 8 Lektionen und für jeweils 3 weitere Kinder je eine zusätzliche Lektion. Ausnahmsweise kann es auf Antrag der Schulpflege auch für weniger als 3 Kinder bis 2 zusätzliche Lektionen bewilligen. \*
+<sup>1</sup> Für Kindergartenschülerinnen und -schüler, deren Erstsprache nicht Deutsch ist, bewilligt das Departement Bildung, Kultur und Sport pro Abteilung für 3 Kinder 3, für 4 bis 6 Kinder 4, für 7 bis 10 Kinder 6, für 11 bis 13 Kinder 8 Lektionen und für jeweils 3 weitere Kinder je eine zusätzliche Lektion. Ausnahmsweise kann es auf Antrag der Schulpflege auch für weniger als 3 Kinder bis 2 zusätzliche Lektionen bewilligen. \*
 
 ###### § 13 Stützkurse
 
-<sup>1</sup> Schülerinnen und Schüler, deren Erstsprache nicht Deutsch ist, haben in der 1. und 2. Klasse der Primarschule und in Ausnahmefällen in einer höheren Klasse Anspruch auf den Besuch eines Stützkurses von 2 Lektionen pro Woche. Werden nicht mindestens 2 Schülerinnen oder Schüler gemeinsam unterrichtet, besteht nur ein Anspruch auf eine Lektion. \*
+<sup>1</sup> Schülerinnen und Schüler der 1. und 2. Klasse der Primarschule, deren Erstsprache nicht Deutsch ist, haben während dieser Zeit einen Anspruch auf den Besuch eines Stützkurses. \*
 
-<sup>2</sup> Das Departement Bildung, Kultur und Sport bewilligt die Stützkurse. In der Regel werden in einem Kurs maximal 6 Schülerinnen und Schüler gemeinsam unterrichtet. Bei der Bildung grösserer Kurse können mehr als 2 Lektionen pro Woche bewilligt werden.
+<sup>1<sup>bis</sup></sup> Schülerinnen und Schüler höherer Klassen, die im Anschluss an einen Intensivkurs oder einen Integrationskurs weiterer Förderung zur Beherrschung der deutschen Sprache bedürfen, haben für eine Dauer von bis zu drei Jahren Anspruch auf den Besuch eines Stützkurses. \*
+
+<sup>2</sup> Das Departement Bildung, Kultur und Sport bewilligt die Stützkurse im Umfang von zwei Lektionen pro Woche und kann in Ausnahmefällen eine Verlängerung von maximal einem Semester gewähren. In der Regel werden in einem Kurs maximal sechs Schülerinnen und Schüler gemeinsam unterrichtet. Bei der Bildung grösserer Kurse können mehr als zwei Lektionen pro Woche bewilligt werden. Werden nicht mindestens zwei Schülerinnen oder Schüler unterrichtet, besteht nur Anspruch auf eine Lektion. \*
 
 <sup>3</sup> Die Lektionen sind gleichmässig über die Woche zu verteilen. \*
 
@@ -246,6 +250,38 @@ beschliesst:
 
 ###### § 34 \* …
 
+# 6<sup>bis</sup> Spezialklassen \*
+
+###### § 34a \* Zweck
+
+<sup>1</sup> Schülerinnen und Schüler mit disziplinarischen oder sozialen Auffälligkeiten erhalten in Spezialklassen die Möglichkeit, ihre schulische Situation zu verbessern, damit sie nach rund 20 Wochen wieder in ihre Herkunftsschule oder eine andere Regelklasse zurückkehren und ihre Grundausbildung abschliessen können.
+
+###### § 34b \* Zuweisung
+
+<sup>1</sup> Die Schulpflege am Herkunftsort der betreffenden Schülerin beziehungsweise des betreffenden Schülers entscheidet aufgrund folgender Unterlagen über die Zuweisung:
+
+- a) Gesamtbericht der Schulleitung und der Klassenlehrperson zur aktuellen Lage mit einer Liste der bisher getroffenen Massnahmen, mit den laufenden oder geplanten therapeutischen oder medizinischen Behandlungen, mit den erzielten Wirkungen und mit einer Absichtserklärung zur Wiederaufnahme;
+- b) Bericht des Schulpsychologischen Dienstes zu den Auffälligkeiten, zu den möglichen Ursachen und zum Veränderungspotential;
+- c) schriftliche Erklärung der Eltern zur Kooperationsbereitschaft und Übernahme eines Elternbeitrags für die Verpflegung ihres Kindes im Rahmen der Tagesschule.
+
+<sup>2</sup> Sie hat vorgängig das Inspektorat zu informieren und beim Departement Bildung, Kultur und Sport die Zustimmung zur beabsichtigten Zuweisung einzuholen.
+
+###### § 34c \* Organisation
+
+<sup>1</sup> Spezialklassen werden regional als Tagesschulen geführt, die bei der Gestaltung der Tagesstruktur auf die Mitarbeit und Mitverantwortung der Schülerinnen und Schüler aufbaut.
+
+<sup>2</sup> Zeugnis und Promotionsentscheide bleiben in der Zuständigkeit der betreffenden Lehrpersonen und Instanzen der Herkunftsschule. Basis bildet der Lernbericht der Lehrpersonen der Spezialklasse.
+
+###### § 34d \* Unterricht
+
+<sup>1</sup> Der Unterricht umfasst die Kernfächer gemäss Lehrplan des jeweiligen Schuljahrs der Schülerin oder des Schülers. Erweiterungsfächer werden soweit möglich angeboten.
+
+<sup>2</sup> Für Jugendliche ab vollendetem 14. Altersjahr dürfen Kooperationslösungen mit dem lokalen Gewerbe vereinbart werden.
+
+###### § 34e \* Wiedereingliederung
+
+<sup>1</sup> Die Wiedereingliederung in die Herkunftsschule erfolgt nach rund 20 Wochen auf der Grundlage eines Austrittsgesprächs.
+
 # 7. Übergangs- und Schlussbestimmungen
 
 ###### § 35 Aufhebung bisherigen Rechts
@@ -324,6 +360,19 @@ Pfirter
 | 27.06.2012 | 01.08.2013 | § 13 Abs. 1 | geändert | 2012/7-14 |
 | 27.06.2012 | 01.08.2013 | § 14 Abs. 1 | geändert | 2012/7-14 |
 | 27.06.2012 | 01.08.2013 | § 15 Abs. 1 | geändert | 2012/7-14 |
+| 20.11.2013 | 01.08.2014 | Ingress | geändert | 2014/3-07 |
+| 20.11.2013 | 01.08.2014 | Titel 6<sup>bis</sup> | eingefügt | 2014/3-07 |
+| 20.11.2013 | 01.08.2014 | § 34a | eingefügt | 2014/3-07 |
+| 20.11.2013 | 01.08.2014 | § 34b | eingefügt | 2014/3-07 |
+| 20.11.2013 | 01.08.2014 | § 34c | eingefügt | 2014/3-07 |
+| 20.11.2013 | 01.08.2014 | § 34d | eingefügt | 2014/3-07 |
+| 20.11.2013 | 01.08.2014 | § 34e | eingefügt | 2014/3-07 |
+| 26.03.2014 | 01.08.2014 | § 8 Abs. 1 | geändert | 2014/3-15 |
+| 26.03.2014 | 01.08.2014 | § 8 Abs. 1<sup>bis</sup> | eingefügt | 2014/3-15 |
+| 26.03.2014 | 01.08.2014 | § 12 Abs. 1 | geändert | 2014/3-15 |
+| 26.03.2014 | 01.08.2014 | § 13 Abs. 1 | geändert | 2014/3-15 |
+| 26.03.2014 | 01.08.2014 | § 13 Abs. 1<sup>bis</sup> | eingefügt | 2014/3-15 |
+| 26.03.2014 | 01.08.2014 | § 13 Abs. 2 | geändert | 2014/3-15 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -331,9 +380,11 @@ Pfirter
 |---|---|---|---|---|
 | Erlass | 28.06.2000 | 01.10.2000 | Erstfassung | 2000 S. 112 |
 | Ingress | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
+| Ingress | 20.11.2013 | 01.08.2014 | geändert | 2014/3-07 |
 | § 5 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | Titel 2. | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
 | § 8 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
+| § 8 Abs. 1 | 26.03.2014 | 01.08.2014 | geändert | 2014/3-15 |
 | § 8 Abs. 1, lit. a) | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
 | § 8 Abs. 1, lit. a) | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-14 |
 | § 8 Abs. 1, lit. b) | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
@@ -342,6 +393,7 @@ Pfirter
 | § 8 Abs. 1, lit. c) | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-14 |
 | § 8 Abs. 1, lit. d) | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-14 |
 | § 8 Abs. 1, lit. e) | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-14 |
+| § 8 Abs. 1<sup>bis</sup> | 26.03.2014 | 01.08.2014 | eingefügt | 2014/3-15 |
 | § 8 Abs. 2 | 20.06.2006 | 01.01.2007 | aufgehoben | 2006 S. 137 |
 | § 8 Abs. 3 | 25.11.2009 | 01.08.2010 | geändert | 2010 S. 73 |
 | § 8 Abs. 3 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
@@ -351,8 +403,12 @@ Pfirter
 | § 10 Abs. 1 | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
 | § 12 | 20.06.2006 | 01.01.2007 | totalrevidiert | 2006 S. 137 |
 | § 12 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
+| § 12 Abs. 1 | 26.03.2014 | 01.08.2014 | geändert | 2014/3-15 |
 | § 13 Abs. 1 | 11.03.2009 | 01.08.2010 | geändert | 2010 S. 41 |
 | § 13 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
+| § 13 Abs. 1 | 26.03.2014 | 01.08.2014 | geändert | 2014/3-15 |
+| § 13 Abs. 1<sup>bis</sup> | 26.03.2014 | 01.08.2014 | eingefügt | 2014/3-15 |
+| § 13 Abs. 2 | 26.03.2014 | 01.08.2014 | geändert | 2014/3-15 |
 | § 13 Abs. 3 | 20.06.2006 | 01.01.2007 | eingefügt | 2006 S. 137 |
 | § 14 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | § 14 Abs. 3 | 20.06.2006 | 01.01.2007 | eingefügt | 2006 S. 137 |
@@ -379,6 +435,12 @@ Pfirter
 | § 33 | 19.08.2009 | 01.08.2010 | aufgehoben | 2010 S. 54 |
 | Titel 6.4. | 19.08.2009 | 01.08.2010 | aufgehoben | 2010 S. 54 |
 | § 34 | 19.08.2009 | 01.08.2010 | aufgehoben | 2010 S. 54 |
+| Titel 6<sup>bis</sup> | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
+| § 34a | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
+| § 34b | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
+| § 34c | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
+| § 34d | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
+| § 34e | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
 
 [^1]: SAR 401.100
 [^2]: SAR 401.100
