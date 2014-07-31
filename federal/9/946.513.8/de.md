@@ -5,22 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Verordnung vom 19. Mai 2010 über das Inverkehrbringen von nach ausländischen technischen Vorschriften hergestellten Produkten und über deren Überwachung auf dem Markt (Verordnung über das Inverkehrbringen von Produkten nach ausländischen Vorschriften, VIPaV)"
 short: "VIPaV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20140101-de-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20140801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20140801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
-über das Inverkehrbringen
-von nach ausländischen technischen Vorschriften
-hergestellten Produkten und
-über deren Überwachung auf dem Markt
-
 946.513.8
-
+Verordnung
+über das Inverkehrbringen von nach ausländischen
+technischen Vorschriften hergestellten Produkten und
+über deren Überwachung auf dem Markt
 (Verordnung über das Inverkehrbringen von Produkten
 nach ausländischen Vorschriften, VIPaV)
-vom 19. Mai 2010 (Stand am 1. Januar 2014)
+vom 19. Mai 2010 (Stand am 1. August 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16a Absatz 2 Buchstabe e und 31 Absatz 1
@@ -56,6 +53,10 @@ Art. 2
 Ausnahmekatalog gemäss Artikel 16a Absatz 2 Buchstabe e THG
 
 Vom Grundsatz nach Artikel 16a Absatz 1 THG ausgenommen sind:
+a.
+
+die folgenden mit Chemikalien behandelten oder Chemikalien enthaltenden
+Produkte:
 
 AS 2010 2631
 1
@@ -64,6 +65,35 @@ SR 946.51
 1
 
 946.513.8
+
+Aussenhandel
+
+1.
+
+bleihaltige Anstrichfarben und Lacke sowie damit behandelte Produkte
+(Anhang 2.8 der Chemikalien-Risikoreduktions-Verordnung vom
+18. Mai 20052, ChemRRV),
+Anstrichfarben und Lacke, Dichtungsmassen, Textilien, Kunststoffe
+und Gummi, die verbotene kurzkettige Chlorparaffine nach Anhang 1.2
+ChemRRV enthalten,
+gefährliche Stoffe und Zubereitungen, die auf der Etikette keine Angabe zur Herstellerin nach Artikel 39 Buchstabe b der Chemikalienverordnung vom 18. Mai 20054 (ChemV) enthalten, sowie Stoffe und
+Zubereitungen nach Artikel 52 ChemV, die im Sicherheitsdatenblatt
+nicht alle Angaben nach Artikel 53 Absatz 2 ChemV enthalten,
+in der Luft stabile Stoffe sowie Zubereitungen und Produkte mit solchen Stoffen, welche die Anforderungen nach den Anhängen 1.5, 2.3,
+2.9, 2.10, 2.11 und 2.12 ChemRRV nicht erfüllen,
+Holz und Holzwerkstoffe, welche die Anforderungen nach Anhang 2.4
+Ziffer 1 und Anhang 2.17 ChemRRV nicht erfüllen,
+Wasch- und Reinigungsmittel, die Phosphat oder schwer abbaubare Bestandteile (Komplexbildner) nach Anhang 2.1 Ziffer 2 Absatz 1 Buchstaben a–d sowie Anhang 2.2 Ziffer 2 Absatz 1 Buchstaben a und b
+ChemRRV enthalten;
+
+2.
+3.3
+
+4.
+5.
+6.
+
+b.
 
 2
 3
@@ -75,33 +105,11 @@ SR 946.51
 
 2
 
-Aussenhandel
-
-a.
-
-die folgenden mit Chemikalien behandelten oder Chemikalien enthaltenden
-Produkte:
-1. bleihaltige Anstrichfarben und Lacke sowie damit behandelte Produkte
-(Anhang 2.8 der Chemikalien-Risikoreduktions-Verordnung vom
-18. Mai 20052, ChemRRV),
-2. Anstrichfarben und Lacke, Dichtungsmassen, Textilien, Kunststoffe
-und Gummi, die verbotene kurzkettige Chlorparaffine nach Anhang 1.2
-ChemRRV enthalten,
-3.3 gefährliche Stoffe und Zubereitungen, die auf der Etikette keine Angabe zur Herstellerin nach Artikel 39 Buchstabe b der Chemikalienverordnung vom 18. Mai 20054 (ChemV) enthalten, sowie Stoffe und Zubereitungen nach Artikel 52 ChemV, die im Sicherheitsdatenblatt nicht
-alle Angaben nach Artikel 53 Absatz 2 ChemV enthalten,
-4. in der Luft stabile Stoffe sowie Zubereitungen und Produkte mit solchen Stoffen, welche die Anforderungen nach den Anhängen 1.5, 2.3,
-2.9, 2.10, 2.11 und 2.12 ChemRRV nicht erfüllen,
-5. Holz und Holzwerkstoffe, welche die Anforderungen nach Anhang 2.4
-Ziffer 1 und Anhang 2.17 ChemRRV nicht erfüllen,
-6. Wasch- und Reinigungsmittel, die Phosphat oder schwer abbaubare Bestandteile (Komplexbildner) nach Anhang 2.1 Ziffer 2 Absatz 1 Buchstaben a–d sowie Anhang 2.2 Ziffer 2 Absatz 1 Buchstaben a und b
-ChemRRV enthalten;
-
-b.
-
 die folgenden Lebensmittel:
 1. alkoholische Süssgetränke, welche keinen Hinweis auf den Alkoholgehalt nach Artikel 3 Absatz 2 der Verordnung des EDI vom 23. November 20055 über alkoholische Getränke aufweisen,
-2. gebrannte Wasser zu Trinkzwecken, die auf der Etikette nicht den Namen des schweizerischen Produktionsbetriebs oder des Importeurs nach
-Artikel 46 der Alkoholverordnung vom 12. Mai 19996 enthalten,
+2. gebrannte Wasser zu Trinkzwecken, die auf der Etikette nicht den
+Namen des schweizerischen Produktionsbetriebs oder des Importeurs
+nach Artikel 46 der Alkoholverordnung vom 12. Mai 19996 enthalten,
 3. Tabakfabrikate und Ersatzprodukte, deren Detailverkaufspackung nicht
 mit dem Kleinhandelspreis in Schweizerfranken und der Firmenbezeichnung oder Reversnummer des inländischen Herstellers oder des
 Importeurs nach Artikel 16 Absatz 1 Buchstaben a und b des Tabaksteuergesetzes vom 21. März 19697 in Verbindung mit Artikel 31 der
@@ -138,7 +146,8 @@ tragen, der den Anforderungen nach Artikel 7 Absätze 8 und 9 der Verordnung des
 9. Lebensmittel, die mit Verfahren hergestellt wurden, die nach Artikel 20
 Absatz 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom
 23. November 200514 bewilligungspflichtig sind, sowie Lebensmittel,
-Zusatzstoffe und Verarbeitungshilfsstoffe, die GVO sind, solche enthalten oder daraus gewonnen wurden und die nach Artikel 22 der genannten Verordnung bewilligungspflichtig sind,
+Zusatzstoffe und Verarbeitungshilfsstoffe, die GVO sind, solche enthalten oder daraus gewonnen wurden und die nach Artikel 22 der
+genannten Verordnung bewilligungspflichtig sind,
 10. Ergänzungsnahrung nach Artikel 20 und Nahrungsergänzungsmittel
 nach Artikel 22 der Verordnung des EDI vom 23. November 200515
 über Speziallebensmittel, welche die Vorschriften dieser Verordnung
@@ -159,7 +168,8 @@ c.
 
 die folgenden übrigen Produkte:
 1. Textilien, welche die Anforderungen bezüglich Entflammbarkeit und
-Brennbarkeit textiler Materialien nach den Artikeln 16–20 der Verordnung des EDI vom 23. November 200516 über Gegenstände für den Humankontakt nicht erfüllen,
+Brennbarkeit textiler Materialien nach den Artikeln 16–20 der Verordnung des EDI vom 23. November 200516 über Gegenstände für den
+Humankontakt nicht erfüllen,
 
 SR 817.06
 SR 817.064
@@ -187,8 +197,9 @@ Erlassen entsprechen:
 – Elektrizitätsgesetz vom 24. Juni 190220
 – Verordnung vom 5. Dezember 199421 über elektrische Anlagen
 von Bahnen
-– Ausführungsbestimmungen zu den in dieser Ziffer genannten Erlassen,
-die folgenden Geräte, sofern sie die Anforderungen nach Anhang 4 der
+– Ausführungsbestimmungen zu den in dieser Ziffer genannten
+Erlassen,
+3. die folgenden Geräte, sofern sie die Anforderungen nach Anhang 4 der
 Luftreinhalte-Verordnung vom 16. Dezember 198522 (LRV) nicht erfüllen:
 – Gebläsebrenner für Heizöl extraleicht oder Gas bis 350 kW
 – Heizkessel für Gebläsebrenner für Heizöl extraleicht oder Gas bis
@@ -196,24 +207,20 @@ Luftreinhalte-Verordnung vom 16. Dezember 198522 (LRV) nicht erfüllen:
 – Heizkessel mit atmosphärischen Brennern für Öl und Gas bis
 350 kW
 – Heizkessel für Holz und Kohle bis 350 kW,
-dem Edelmetallkontrollgesetz vom 20. Juni 193323 unterstellte Waren,
+4. dem Edelmetallkontrollgesetz vom 20. Juni 193323 unterstellte Waren,
 welche die Vorschriften betreffend Feingehalte und betreffend die Bezeichnung, Kennzeichnung und materielle Zusammensetzung nach den
 Artikeln 1–3 und 5–21 des Edelmetallkontrollgesetzes nicht erfüllen,
-die folgenden Geräte, welche die Grenzwerte gemäss den Artikeln 7, 10
-und 11 sowie der Anhänge 2.1, 2.2, 2.5, 2.6, 2.7 und 2.9 der Energieverordnung vom 7. Dezember 199824 nicht einhalten:
+5.24 die folgenden Geräte, welche die technischen Vorschriften gemäss den
+Artikeln 7, 10 und 11 sowie den Anhängen 2.1, 2.2, 2.5–2.7, 2.9 und
+3.9 der Energieverordnung vom 7. Dezember 199825 nicht einhalten:
 – Wassererwärmer, Warmwasser- und Wärmespeicher
-– netzbetriebene elektrische Haushaltskühl-, Tiefkühl- und Gefriergeräte sowie deren Kombination
-– netzbetriebene elektrische Haushaltswäschetrockner (Tumbler)
+– netzbetriebene elektrische Kühl-, Tiefkühl- und Gefriergeräte
+sowie deren Kombinationen
+– netzbetriebene elektrische Haushaltswäschetrockner
 – netzbetriebene kombinierte Haushalts-Wasch-Trocken-Automaten
 – netzbetriebene Elektrobacköfen
-– netzbetriebene komplexe Set-Top-Boxen,
-
-3.
-
-4.
-
-5.
-
+– netzbetriebene komplexe Set-Top-Boxen
+– netzbetriebene elektrische Haushaltskaffeemaschinen
 17
 18
 19
@@ -223,6 +230,7 @@ und 11 sowie der Anhänge 2.1, 2.2, 2.5, 2.6, 2.7 und 2.9 der Energieverordnung 
 22
 23
 24
+25
 
 4
 
@@ -235,17 +243,19 @@ SR 734.0
 Anhang 2 Ziff. II]
 SR 814.318.142.1
 SR 941.31
+Fassung gemäss Ziff. III der V vom 25. Juni 2014, in Kraft seit 1. Aug. 2014
+(AS 2014 2193).
 SR 730.01
 
 V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
 946.513.8
 
-6.25 der Verordnung vom 4. Juni 201026 über die Deklaration von Holz und
+6.26 der Verordnung vom 4. Juni 201027 über die Deklaration von Holz und
 Holzprodukten unterstellte Hölzer und Holzprodukte, welche die Vorschriften zur Deklaration nach den Artikeln 2–4 der genannten Verordnung nicht erfüllen,
-7.27 Baumaschinen nach Artikel 19a der LRV, sofern sie die Anforderungen
+7.28 Baumaschinen nach Artikel 19a der LRV, sofern sie die Anforderungen
 nach Anhang 4 Ziffer 3 LRV nicht erfüllen,
-8.28 der Pelzdeklarationsverordnung vom 7. Dezember 201229 unterstellte
+8.29 der Pelzdeklarationsverordnung vom 7. Dezember 201230 unterstellte
 Pelze und Pelzprodukte, welche die Vorschriften zur Deklaration nach
 den Artikeln 3–7 der genannten Verordnung nicht erfüllen.
 Art. 3
@@ -261,7 +271,7 @@ schweizerische technische Vorschrift fällt, wenn die Europäische Union
 
 b.
 
-vom Bundesrat auf Antrag des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)30 alle fünf Jahre.
+vom Bundesrat auf Antrag des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)31 alle fünf Jahre.
 
 3. Abschnitt: Lebensmittel
 Art. 4
@@ -270,12 +280,12 @@ Gesuch
 
 1 Ein Gesuch um Bewilligung nach Artikel 16c THG können einreichen:
 
-25
 26
 27
 28
 29
 30
+31
 
 a.
 
@@ -354,7 +364,7 @@ Vorschriften nach Artikel 16a Absatz 1 Buchstabe a THG entspricht; die entsprech
 4 Das Gesuch muss in einer Amtssprache des Bundes abgefasst sein. Die Daten und
 
 Unterlagen können auf Englisch abgefasst und statt auf Papier auf einem elektronischen Datenträger eingereicht werden. Das Bundesamt für Lebensmittelsicherheit
-und Veterinärwesen (BLV)31 kann von den massgebenden technischen Vorschriften
+und Veterinärwesen (BLV)32 kann von den massgebenden technischen Vorschriften
 eine Übersetzung in eine Amtssprache des Bundes oder in Englisch verlangen.
 Art. 5
 
@@ -369,7 +379,7 @@ Einreichung der Ergänzung steht die Frist nach Artikel 16d Absatz 4 THG still.
 
 auf das Gesuch nicht ein.
 
-31
+32
 
 6
 
@@ -396,12 +406,12 @@ Personen gefährden würde.
 
 a.
 
-die herkunftsrechtlichen Bestimmungen über die Auslobung der schweizerischen Herkunft nach dem Markenschutzgesetz vom 28. August 199232;
+die herkunftsrechtlichen Bestimmungen über die Auslobung der schweizerischen Herkunft nach dem Markenschutzgesetz vom 28. August 199233;
 
 b.
 
 die Bestimmungen zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse nach der GUB/GGA-Verordnung vom 28. Mai
-199733.
+199734.
 
 Art. 7
 
@@ -420,16 +430,16 @@ den Eintritt von deren Rechtskraft.
 mitgeteilt.
 5 Im Übrigen richtet sich das Bewilligungsverfahren nach dem Bundesgesetz vom
 
-20. Dezember 196834 über das Verwaltungsverfahren.
+20. Dezember 196835 über das Verwaltungsverfahren.
 Art. 8
 
 Inhalt von Allgemeinverfügungen
 
 1 Allgemeinverfügungen nach Artikel 16d Absatz 2 THG müssen enthalten:
 
-32
 33
 34
+35
 
 a.
 
@@ -497,7 +507,7 @@ Vorschriften zu entsprechen.
 technischen Vorschriften in einer Weise geändert, dass öffentliche Interessen nach
 Artikel 4 Absatz 4 Buchstaben a–e THG gefährdet sind, so widerruft das BLV die
 Allgemeinverfügung.
-Art. 10a35
+Art. 10a36
 
 Ausschluss von Bewilligungen für bestimmte landwirtschaftliche
 Erzeugnisse
@@ -506,13 +516,13 @@ Herstellern in der Schweiz wird für die folgenden landwirtschaftlichen Erzeugni
 keine Bewilligung nach Artikel 16c THG erteilt:
 a.
 
-35
 36
+37
 
 8
 
 landwirtschaftliche Erzeugnisse und daraus hergestellte Lebensmittel, die
-nach der Berg- und Alp-Verordnung vom 25. Mai 201136 gekennzeichnet
+nach der Berg- und Alp-Verordnung vom 25. Mai 201137 gekennzeichnet
 werden;
 
 Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
@@ -525,12 +535,12 @@ V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
 b.
 
-Wein, der unter die Verordnung des EDI vom 23. November 200537 über
+Wein, der unter die Verordnung des EDI vom 23. November 200538 über
 alkoholische Getränke fällt;
 
 c.
 
-Erzeugnisse und Lebensmittel, die nach der Bio-Verordnung vom 22. September 199738 gekennzeichnet werden.
+Erzeugnisse und Lebensmittel, die nach der Bio-Verordnung vom 22. September 199739 gekennzeichnet werden.
 
 Art. 11
 
@@ -575,8 +585,8 @@ nach den für das betreffende Produkt massgebenden landesrechtlichen Bestimmunge
 
 Vorschriften, so erfolgt die Marktüberwachung nach Massgabe dieser schweizerischen technischen Vorschriften. Für Lebensmittel, deren Inverkehrbringen nicht
 
-37
 38
+39
 
 SR 817.022.110
 SR 910.18
@@ -685,18 +695,18 @@ Art. 19
 1 Gesundheitsbezogene Angaben für nach Artikel 16a Absatz 1 THG in Verkehr
 
 gebrachte Lebensmittel richten sich bis zum 31. Dezember 2010 nach den Anforderungen der Lebensmittelgesetzgebung.
-1bis Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.39
-1ter Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2012 verlängert.40
-1quater Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2013 verlängert.41
+1bis Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.40
+1ter Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2012 verlängert.41
+1quater Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2013 verlängert.42
 1quinquies Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2015 verlän-
 
-gert.42
+gert.43
 2 Energieeffizienzvorschriften
 
 für netzbetriebene, elektrische Normmotoren im
 Leistungsbereich von 0,75 bis 375 kW richten sich bis zum 30. Juni 2011 nach den
 Artikeln 7, 10 und 11 sowie Anhang 2.10 der Energieverordnung vom 7. Dezember
-199843.
+199844.
 
 Art. 20
 
@@ -705,11 +715,11 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juli 2010 in Kraft.
 2 Artikel 2 Buchstabe b Ziffer 11 tritt am 1. Januar 2012 in Kraft.
 
-39
 40
 41
 42
 43
+44
 
 Eingefügt durch Ziff. III der V vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
 (AS 2010 4611).
@@ -732,9 +742,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…44
+…45
 
-44
+45
 
 12
 
