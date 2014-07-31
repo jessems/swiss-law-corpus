@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.23"
 title: "Loi concernant les autorités scolaires"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/53872/fr"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/53873/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10129"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les autorités scolaires (LAS)
 
 Etat au
 er
-1 août 2013
+1 août 2014
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 27 de la Constitution fédérale1);
@@ -101,9 +101,10 @@ autorités communales;
 c) les modalités d'appréciation du travail des élèves;
 d) les conditions de promotion, d'admission, de transfert et de passage au sein
 des écoles;
-e) les mesures collectives d'orientation scolaire destinées à fixer
-l'appartenance des élèves aux sections du cycle 3 de la scolarité
-obligatoire.
+e) les conditions d'entrée au cycle 3;
+f) l'organisation des disciplines communes, à niveau, à choix et à option pour
+les différentes années du cycle 3, ainsi que l'admission et le passage des
+élèves dans les niveaux.
 2
 
 Il nomme le conseil scolaire.
@@ -139,14 +140,12 @@ pédagogiques
 Art. 7 1Le département encourage l'innovation pédagogique sous forme
 d'expériences, dans la mesure où elle est compatible avec les intérêts des
 élèves.
-2
-
-Il fixe les conditions et les limites dans lesquelles des expériences
-pédagogiques peuvent être entreprises dans les écoles.
 9)
 
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 15 août 2005 et L du 25
-janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire 2011-2012
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 15 août 2005, L du 25
+janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire 2011-2012 et L du 18
+er
+février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
 10)
 Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
@@ -159,6 +158,10 @@ Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
 2
 
 410.23
+2
+
+Il fixe les conditions et les limites dans lesquelles des expériences
+pédagogiques peuvent être entreprises dans les écoles.
 Consultations
 
 Art. 813) 1Le département consulte, selon les besoins, les Conseils
@@ -224,12 +227,6 @@ Art. 1316) Les directeurs d’écoles et un ou plusieurs délégués du personne
 enseignant du ressort scolaire assistent, avec voix consultative, aux séances
 du comité scolaire ou du comité scolaire régional.
 
-Compétences du
-Conseil communal
-
-Art. 1417) 1Le Conseil communal assume la responsabilité de la gestion de
-l’école publique communale, dans le cadre de la présente loi.
-
 2
 
 Les compétences du comité scolaire et du comité scolaire régional sont celles
@@ -248,6 +245,11 @@ Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
 3
 
 410.23
+Compétences du
+Conseil communal
+
+Art. 1417) 1Le Conseil communal assume la responsabilité de la gestion de
+l’école publique communale, dans le cadre de la présente loi.
 2
 
 Il a notamment les compétences suivantes:
@@ -308,13 +310,7 @@ propose leur nomination au département désigné par le Conseil d'Etat.
 Les communes et le Conseil d’Etat coordonnent leurs procédures
 d’engagement et de nomination pour assurer la mobilité du personnel
 enseignant.
-2. Réduction ou
-suppression de
-poste
 
-Art. 17a21) Lorsqu’un poste d’enseignement est à repourvoir, les autorités
-scolaires compétentes engagent prioritairement les directeurs et le personnel
-enseignant nommés, dont le poste a été supprimé ou réduit.
 17)
 
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 15 août 2005 et L du 25
@@ -326,13 +322,18 @@ Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
 20)
 Teneur selon L du 25 juin 2008 (FO 2008 N° 33) et L du 25 janvier 2011 (FO 2011 N° 5)
 avec effet au début de l'année scolaire 2011-2012
-21)
-Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
 
 4
 
 410.23
+2. Réduction ou
+suppression de
+poste
+
+Art. 17a21) Lorsqu’un poste d’enseignement est à repourvoir, les autorités
+scolaires compétentes engagent prioritairement les directeurs et le personnel
+enseignant nommés, dont le poste a été supprimé ou réduit.
+
 Compétences du
 comité scolaire et
 du comité scolaire
@@ -382,9 +383,13 @@ présente loi.
 Loi promulguée par arrêté du 13 décembre 1983.
 L'entrée en vigueur est fixée au 1er janvier 1984.
 
-22)
+21)
 
+Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+22)
 Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
+23)
 Teneur selon L du 25 juin 2008 (FO 2008 N° 33) et L du 27 janvier 2010 (FO 2010 N° 5)
 er
 avec effet au 1 janvier 2011
@@ -396,7 +401,6 @@ RSN 410.10; actuellement L du 28 mars 1984
 RSN 410.131
 27)
 RLN I 784
-23)
 
 5
 
