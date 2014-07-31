@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "211.51"
 title: "Stipendienverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/74478/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/74488/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14748"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 211.51
 
 Stipendienverordnung
-vom 13. Mai 2003 (Stand 1. Januar 2013)
+vom 13. Mai 2003 (Stand 1. August 2014)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -56,12 +56,12 @@ Lehrkräfte sowie Art des Abschlusses zweckmässig sind und eine Erst- oder Zwei
 5
 
 sGS 211.5.
-In Vollzug ab 1. August 2003.
+Abgekürzt StipV. In Vollzug ab 1. August 2003.
 Art. 4 StipG, sGS 211.5.
 SR 412.10.
 Art. 4 StipG, sGS 211.5.
 
-nGS 42–63
+nGS 38–41
 
 211.51
 Art. 3
@@ -124,7 +124,8 @@ Vgl. Empfehlungen der Rektorenkonferenz der Schweizer Universitäten für die An
 von ECTS an den universitären Hochschulen der Schweiz vom 7. März 2003 und Richtlinien
 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren für die Umsetzung der
 Erklärung von Bologna an den Fachhochschulen und den Pädagogischen Hochschulen vom
-5. Dezember 2002. Zu beziehen bei: Rektorenkonferenz der Schweizer Universitäten, Generalsekretariat, Sennweg 2, 3012 Bern; Schweizerische Erziehungsdirektorenkonferenz, Zähringerstrasse 25, Postfach 5975, 3001 Bern.
+5. Dezember 2002. Zu beziehen bei: Rektorenkonferenz der Schweizer Universitäten, Generalsekretariat, Sennweg 2, 3012 Bern; Schweizerische Erziehungsdirektorenkonferenz,
+Zähringerstrasse 25, Postfach 5975, 3001 Bern.
 
 211.51
 Art. 8*
@@ -303,16 +304,10 @@ c) ab dem vollendeten zwölften Altersjahr: Fr. 6‘000.--.
 wenn sie gerichtlich verfügt oder genehmigt sind.
 2
 
-Art. 21
+Art. 21*
 
-2. aussergewöhnliche Fälle
+…
 
-Für zusätzliche Lebenshaltungskosten kann in aussergewöhnlichen Fällen ein Zuschlag von höchstens 10 Prozent des Grundbetrages angerechnet werden.
-1
-
-5
-
-211.51
 Art. 22
 
 Eigenleistungen
@@ -322,6 +317,9 @@ a) Einkünfte und Zuwendungen
 Als Eigenleistung werden die gesamten um die steuerlich anerkannten Gewinnungskosten gekürzten Einkünfte und erhaltenen Zuwendungen der gesuchstellenden Person und ihrer Ehegattin bzw. ihres Ehegatten angerechnet.
 1
 
+5
+
+211.51
 Angerechnet werden auch:
 a) die für sie bestimmten Versicherungsleistungen, insbesondere Renten, soweit
 sie nicht im steuerbaren Einkommen der Eltern enthalten sind;
@@ -370,9 +368,6 @@ Erlass angerechnet. Massgebend ist das Reineinkommen nach der Veranlagung für
 die Staats- und Gemeindesteuern der Eltern.
 1
 
-6
-
-211.51
 Bei einem wiederverheirateten Elternteil wird auf die Hälfte des Reineinkommens beider Ehegatten abgestellt.
 2
 
@@ -380,6 +375,9 @@ Das Reineinkommen entspricht wenigstens dem Aufwand der davon lebenden
 Personen.
 3
 
+6
+
+211.51
 Art. 26
 
 b) Zuschläge
@@ -431,9 +429,6 @@ Das Stipendium entspricht dem Fehlbetrag zwischen den anrechenbaren Ausbildungs-
 
 Vorbehalten bleiben die Höchstansätze nach Art. 30 dieses Erlasses.
 
-7
-
-211.51
 Art. 30
 
 Höchstansätze
@@ -443,6 +438,9 @@ a) nicht verheiratete Person: Fr. 13‘000.--;
 b) verheiratete Person: Fr. 22‘000.--.
 1
 
+7
+
+211.51
 Die jährlichen Höchstansätze werden um Fr. 3000.-- je Kind unter elterlicher Obhut der gesuchstellenden Person erhöht.
 2
 
@@ -460,6 +458,11 @@ Das Studiendarlehen entspricht dem Fehlbetrag zwischen den anrechenbaren
 Ausbildungs- und Lebenshaltungskosten der gesuchstellenden Person einerseits
 sowie ihrer angerechneten Eigenleistung anderseits.
 1
+
+Für zusätzliche Lebenshaltungskosten kann in aussergewöhnlichen Fällen ein
+Zuschlag von höchstens 10 Prozent des Grundbetrages nach Art. 19 dieses Erlasses
+angerechnet werden.*
+1bis
 
 2
 
@@ -600,13 +603,22 @@ Vollzug
 
 Dieser Erlass wird ab 1. August 2003 angewendet.
 
+Übergangsbestimmung des II. Nachtrags vom 27. Mai 201417
+II.
+Für zusätzliche Lebenshaltungskosten kann bei der Bemessung der Stipendien in
+aussergewöhnlichen Fällen ein Zuschlag von höchstens 10 Prozent des Grundbetrages nach Art. 19 angerechnet werden, wenn bereits vor dem 1. August 2014 für
+eine andere Ausbildungsperiode der gleichen Ausbildung Stipendien ausgerichtet
+wurden.
+
 15
 16
+17
 
 10
 
 nGS 26–81 (sGS 211.51).
 nGS 28–54 (sGS 211.53).
+nGS 2014-047.
 
 211.51
 
@@ -614,44 +626,65 @@ nGS 28–54 (sGS 211.53).
 Bestimmung
 Erlass
 Art. 8
+Art. 21
 Art. 27
+Art. 31, Abs. 1bis
 Art. 40
+Anhang 1
 
 Änderungstyp
 Grunderlass
 geändert
+aufgehoben
 geändert
+eingefügt
 geändert
+Inhalt geändert
 
 nGS-Fundstelle
-42–63
+38–41
 48–47
+2014-047
 42–63
+2014-047
 42–101
+2014-047
 
 Erlassdatum
 13.05.2003
 11.12.2012
+27.05.2014
 09.01.2007
+27.05.2014
 30.10.2007
+27.05.2014
 
 Vollzugsbeginn
 01.08.2003
 01.01.2013
+01.08.2014
 keine Angabe
+01.08.2014
 keine Angabe
+01.08.2014
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 geändert
+aufgehoben
+eingefügt
+Inhalt geändert
 
 nGS-Fundstelle
-42–63
+38–41
 42–63
 42–101
 48–47
+2014-047
+2014-047
+2014-047
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -659,18 +692,27 @@ Erlassdatum
 09.01.2007
 30.10.2007
 11.12.2012
+27.05.2014
+27.05.2014
+27.05.2014
 
 Vollzugsbeginn
 01.08.2003
 keine Angabe
 keine Angabe
 01.01.2013
+01.08.2014
+01.08.2014
+01.08.2014
 
 Bestimmung
 Erlass
 Art. 27
 Art. 40
 Art. 8
+Art. 21
+Art. 31, Abs. 1bis
+Anhang 1
 
 11
 
@@ -689,16 +731,6 @@ Fr.
 Elternbeitrag
 Fr.
 
-42 000.–
-42 500.–
-43 000.–
-43 500.–
-44 000.–
-44 500.–
-45 000.–
-45 500.–
-46 000.–
-46 500.–
 47 000.–
 47 500.–
 48 000.–
@@ -726,45 +758,6 @@ Fr.
 59 000.–
 59 500.–
 60 000.–
-
-  500.–
-  600.–
-  700.–
-  800.–
-  900.–
-1 000.–
-1 100.–
-1 250.–
-1 400.–
-1 550.–
-1 700.–
-1 850.–
-2 000.–
-2 150.–
-2 300.–
-2 450.–
-2 600.–
-2 750.–
-2 900.–
-3 050.–
-3 200.–
-3 350.–
-3 500.–
-3 650.–
-3 800.–
-3 950.–
-4 100.–
-4 250.–
-4 400.–
-4 600.–
-4 800.–
-5 000.–
-5 200.–
-5 400.–
-5 600.–
-5 800.–
-6 000.–
-
 60 500.–
 61 000.–
 61 500.–
@@ -775,6 +768,45 @@ Fr.
 64 000.–
 64 500.–
 65 000.–
+
+  150.–
+  300.–
+  450.–
+  600.–
+  750.–
+  900.–
+1 050.–
+1 200.–
+1 350.–
+1 500.–
+1 650.–
+1 800.–
+1 950.–
+2 100.–
+2 250.–
+2 400.–
+2 550.–
+2 700.–
+2 850.–
+3 000.–
+3 150.–
+3 300.–
+3 450.–
+3 600.–
+3 750.–
+3 900.–
+4 050.–
+4 200.–
+4 350.–
+4 500.–
+4 800.–
+5 100.–
+5 400.–
+5 700.–
+6 000.–
+6 300.–
+6 600.–
+
 65 500.–
 66 000.–
 66 500.–
@@ -802,10 +834,17 @@ Fr.
 77 500.–
 78 000.–
 78 500.–
+79 000.–
+79 500.–
+80 000.–
+80 500.–
+81 000.–
+81 500.–
+82 000.–
+82 500.–
+83 000.–
+83 500.–
 
-6 200.–
-6 400.–
-6 600.–
 6 900.–
 7 200.–
 7 500.–
@@ -840,10 +879,13 @@ Fr.
 16 200.–
 16 500.–
 16 800.–
+17 100.–
+17 400.–
+17 700.–
 
 1
 
-Geändert durch Nachtrag vom 9. Januar 2007.
+Geändert durch II. Nachtrag vom 27. Mai 2014.
 
 211.51
 Reineinkommen
@@ -858,16 +900,6 @@ Fr.
 Elternbeitrag
 Fr.
 
-79 000.–
-79 500.–
-80 000.–
-80 500.–
-81 000.–
-81 500.–
-82 000.–
-82 500.–
-83 000.–
-83 500.–
 84 000.–
 84 500.–
 85 000.–
@@ -880,10 +912,12 @@ Fr.
 88 500.–
 89 000.–
 89 500.–
+90 000.–
+90 500.–
+91 000.–
+91 500.–
+92 000.–
 
-17 100.–
-17 400.–
-17 700.–
 18 000.–
 18 300.–
 18 600.–
@@ -901,14 +935,7 @@ Fr.
 22 200.–
 22 500.–
 22 800.–
-23 100.–
-23 400.–
 
-90 000.–
-90 500.–
-91 000.–
-91 500.–
-92 000.–
 92 500.–
 93 000.–
 93 500.–
@@ -926,6 +953,8 @@ Fr.
 99 500.–
 100 000.–
 
+23 100.–
+23 400.–
 23 700.–
 24 000.–
 24 300.–
@@ -940,13 +969,6 @@ Fr.
 27 000.–
 27 300.–
 27 600.–
-27 900.–
-28 200.–
-28 500.–
-28 800.–
-29 100.–
-29 400.–
-29 700.–
 
 Bei einem Reineinkommen von über Fr. 100 000.– erhöht sich der Elternbeitrag je
 zusätzlich Fr. 500.– Reineinkommen um Fr. 300.–.
