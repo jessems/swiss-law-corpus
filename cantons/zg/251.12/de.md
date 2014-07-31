@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "251.12"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister"
 lang: "de"
-version: "2013-05-04"
-source: "https://bgs.zg.ch/api/de/texts_of_law/251.12/versions/1149/show_as_json"
+version: "2014-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/251.12/versions/1341/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21205"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Harmonisierung d
 
 (Verordnung zum EG RHG)
 
-Vom 3. März 2009 (Stand 4. Mai 2013)
+Vom 3. März 2009 (Stand 1. August 2014)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -35,7 +35,7 @@ beschliesst:
 - d) das Einbürgerungsregister;
 - e) der Debitoren- und Kreditorenstamm (Finanz- und Rechungswesen der Finanzdirektion);
 - f) die Register beim Strassenverkehrsamt;
-- g) \* die Schulverwaltungsregister des Gewerblich-industriellen Bildungszentrums Zug (GIBZ), des Kaufmännischen Bildungszentrums Zug (KBZ), des Gymnasiums Kantonsschule Zug (KSZ), des Kantonalen Gymnasiums Menzingen (kgm).
+- g) \* die Schulverwaltungsregister des Gewerblich-industriellen Bildungszentrums Zug (GIBZ), des Kaufmännischen Bildungszentrums Zug (KBZ), des Gymnasiums Kantonsschule Zug (KSZ), der Kantonsschule Menzingen (KSM).
 
 ###### § 2 Gemeindliche Register
 
@@ -140,6 +140,7 @@ GS 30, 81
 | 27.11.2012 | 01.01.2013 | § 10 | Titel geändert | GS 31, 687 |
 | 27.11.2012 | 01.01.2013 | § 10 Abs. 1 | geändert | GS 31, 687 |
 | 30.04.2013 | 04.05.2013 | § 1 Abs. 1, g) | geändert | GS 2013/016 |
+| 24.06.2014 | 01.08.2014 | § 1 Abs. 1, g) | geändert | GS 2014/031 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -147,6 +148,7 @@ GS 30, 81
 |---|---|---|---|---|
 | Erlass | 03.03.2009 | 01.01.2009 | Erstfassung | GS 30, 81 |
 | § 1 Abs. 1, g) | 30.04.2013 | 04.05.2013 | geändert | GS 2013/016 |
+| § 1 Abs. 1, g) | 24.06.2014 | 01.08.2014 | geändert | GS 2014/031 |
 | § 9 Abs. 1, d) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 9 Abs. 1, e) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 9 Abs. 1, f) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
