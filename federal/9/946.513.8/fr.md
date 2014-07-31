@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordonnance du 19 mai 2010 réglant la mise sur le marché de produits fabriqués selon des prescriptions techniques étrangères et la surveillance du marché de ceux-ci (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)"
 short: "OPPEtr"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20140101-fr-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20140801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20140801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ selon des prescriptions techniques étrangères
 et la surveillance du marché de ceux-ci
 (Ordonnance sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères, OPPEtr)
-du 19 mai 2010 (Etat le 1er janvier 2014)
+du 19 mai 2010 (Etat le 1er août 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 16a, al. 2, let. e, et 31, al. 1, de la loi fédérale du 6 octobre 1995
@@ -125,9 +125,6 @@ l’imposition du tabac7, en relation avec l’art. 31 de l’ordonnance du
 14 octobre 2009 sur l’imposition du tabac8, le prix de vente au détail en
 francs suisses, ni la raison sociale ou le numéro de revers du fabricant
 en Suisse ou de l’importateur,
-4. les produits du tabac et les produits contenant des succédanés de tabac
-destinés à être fumés dont l’emballage ne comporte pas les illustrations
-complétant les mises en garde, comme le prévoit l’art. 12, al. 5, de
 
 RS 814.81
 Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 7 nov. 2012, en vigueur depuis le
@@ -143,11 +140,15 @@ des prescriptions étrangères
 
 946.513.8
 
+4.
+
+les produits du tabac et les produits contenant des succédanés de tabac
+destinés à être fumés dont l’emballage ne comporte pas les illustrations
+complétant les mises en garde, comme le prévoit l’art. 12, al. 5, de
 l’ordonnance du 27 octobre 2004 sur le tabac9, en relation avec
 l’ordonnance du DFI du 10 décembre 2007 concernant les mises en
 garde combinées sur les produits du tabac10,
-11
-5. …
+5.11 …
 6. les œufs de consommation en coquille, les œufs au plat, les œufs cuits
 ainsi que les œufs cuits écalés (contenus dans des préparations gastronomiques) provenant d’élevages en batteries non admis en Suisse, qui
 ne sont pas assortis d’une déclaration conforme aux art. 2, 4 et 5 de
@@ -171,7 +172,6 @@ de ladite ordonnance,
 provenant de lapins domestiques élevés selon un mode d’élevage non
 admis en Suisse et qui ne sont pas assortis d’une déclaration conforme
 aux art. 2, 3 et 5 OAgrD;
-c.
 
 9
 10
@@ -180,11 +180,6 @@ c.
 13
 14
 15
-16
-
-les autres produits suivants:
-1. les textiles qui ne satisfont pas aux exigences en matière d’inflammabilité et de combustibilité des produits textiles formulées aux art. 16
-à 20 de l’ordonnance du DFI du 23 novembre 2005 sur les objets destinés à entrer en contact avec le corps humain16,
 
 RS 817.06
 RS 817.064
@@ -193,17 +188,30 @@ RS 916.51
 RS 817.022.51
 RS 817.02
 RS 817.022.104
-RS 817.023.41
 
 3
 
 946.513.8
+c.
+
+16
+17
+18
+19
+20
+21
+
+22
+23
+
+4
 
 Commerce extérieur
 
-2.
-
-les infrastructures ferroviaires et les véhicules de chemins de fer non
+les autres produits suivants:
+1. les textiles qui ne satisfont pas aux exigences en matière d’inflammabilité et de combustibilité des produits textiles formulées aux art. 16
+à 20 de l’ordonnance du DFI du 23 novembre 2005 sur les objets destinés à entrer en contact avec le corps humain16,
+2. les infrastructures ferroviaires et les véhicules de chemins de fer non
 conformes aux prescriptions techniques suisses pertinentes en matière
 de sécurité telles qu’elles sont prévues par:
 – la loi fédérale du 20 décembre 1957 sur les chemins de fer17
@@ -215,7 +223,7 @@ les chemins de fer, 6e révision19
 des chemins de fer21
 – les dispositions d’exécution des actes législatifs mentionnés au
 présent chiffre,
-les appareils suivants, dans la mesure où ils ne satisfont pas aux exigences prévues à l’annexe 4 de l’ordonnance du 16 décembre 1985 sur la
+3. les appareils suivants, dans la mesure où ils ne satisfont pas aux exigences prévues à l’annexe 4 de l’ordonnance du 16 décembre 1985 sur la
 protection de l’air (OPair)22:
 – les brûleurs à air pulsé pour huile «extralégère» ou gaz jusqu’à
 350 kW
@@ -223,40 +231,11 @@ protection de l’air (OPair)22:
 – les chaudières équipées de brûleurs atmosphériques pour huile ou
 gaz jusqu’à 350 kW
 – les chaudières à bois ou à charbon jusqu’à 350 kW,
-les ouvrages soumis à la loi du 20 juin 1933 sur le contrôle des métaux
+4. les ouvrages soumis à la loi du 20 juin 1933 sur le contrôle des métaux
 précieux23 qui ne sont pas conformes aux prescriptions concernant les
 titres et à celles concernant la désignation, le marquage et la composition matérielle énumérées aux art. 1 à 3 et 5 à 21 de ladite loi,
-les appareils suivants qui ne respectent pas les valeurs limites prévues
-aux art. 7, 10 et 11 et aux appendices 2.1, 2.2, 2.5, 2.6, 2.7 et 2.9 de
-l’ordonnance du 7 décembre 1998 sur l’énergie24:
-– les chauffe-eau, les réservoirs d’eau chaude et les accumulateurs
-de chaleur
-– les réfrigérateurs et les congélateurs à usage ménager alimentés par
-le secteur et les combinaisons de tels appareils
-– les sèche-linge à tambour alimentés par le secteur
-– les machines lavantes-séchantes domestiques combinées qui sont
-alimentées par le secteur
-– les fours alimentés par le secteur
-– les décodeurs complexes alimentés par secteur (set-top-box),
 
-3.
-
-4.
-
-5.
-
-17
-18
-19
-20
-21
-
-22
-23
-24
-
-4
-
+RS 817.023.41
 RS 742.101
 RS 742.141.1
 RS 742.141.11
@@ -266,20 +245,32 @@ RS 734.0
 ch. I]
 RS 814.318.142.1
 RS 941.31
-RS 730.01
 
 O sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères
 
 946.513.8
 
-6.25 les bois et les produits en bois soumis à l’ordonnance du 4 juin 2010 sur
-la déclaration concernant le bois et les produits en bois26 qui ne satisfont pas aux prescriptions relatives à la déclaration énoncées aux art. 2
+5.24 les appareils suivants qui ne respectent pas les prescriptions techniques
+prévues aux art. 7, 10 et 11 et aux appendices 2.1, 2.2, 2.5 à 2.7, 2.9 et
+3.9 de l’ordonnance du 7 décembre 1998 sur l’énergie25:
+– les chauffe-eau, les réservoirs d’eau chaude et les accumulateurs
+de chaleur
+– les réfrigérateurs et les congélateurs alimentés par le secteur et les
+combinaisons de tels appareils
+– les sèche-linge à tambour alimentés par le secteur
+– les machines lavantes-séchantes domestiques combinées alimentées par le secteur
+– les fours alimentés par le secteur
+– les décodeurs complexes alimentés par le secteur (set-top-box)
+– les machines à café domestiques alimentées par le secteur.
+6.26 les bois et les produits en bois soumis à l’ordonnance du 4 juin 2010 sur
+la déclaration concernant le bois et les produits en bois27 qui ne satisfont pas aux prescriptions relatives à la déclaration énoncées aux art. 2
 à 4 de ladite ordonnance,
-7.27 les machines de chantier visées à l’art. 19a de l’OPair28, si elles ne satisfont pas aux exigences énoncées à l’annexe 4, ch. 3, OPair,
-8.29 les fourrures et les produits de la pelleterie soumis aux dispositions de
+7.28 les machines de chantier visées à l’art. 19a de l’OPair29, si elles ne
+satisfont pas aux exigences énoncées à l’annexe 4, ch. 3, OPair,
+8.30 les fourrures et les produits de la pelleterie soumis aux dispositions de
 l’ordonnance du 7 décembre 2012 sur la déclaration des fourrures et des
-produits de la pelleterie30 qui ne respectent pas les art. 3 à 7 de ladite
+produits de la pelleterie31 qui ne respectent pas les art. 3 à 7 de ladite
 ordonnance.
 Art. 3
 
@@ -288,12 +279,39 @@ Vérification des exceptions énumérées à l’art. 2
 Les exceptions énumérées à l’art. 2 sont vérifiées:
 a.
 
+24
+25
+26
+27
+28
+29
+30
+31
+
 par le département compétent pour la prescription technique suisse pertinente, lorsque l’Union européenne (UE) édicte de nouvelles prescriptions
 harmonisées dans les domaines mentionnés à l’art. 2 ou qu’elle modifie celles en place;
 
+Nouvelle teneur selon le ch. III de l’O du 25 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2193).
+RS 730.01
+Introduit par l’art. 10 de l’O du 4 juin 2010 sur la déclaration concernant le bois et les
+produits en bois, en vigueur depuis le 1er oct. 2010 (RO 2010 2873).
+RS 944.021
+Introduit par le ch. I 4 de l’O du 29 juin 2011 sur des adaptations d’O dans le domaine de
+l’environnement, en vigueur depuis le 1er août 2011 (RO 2011 3379).
+RS 814.318.142.1
+Introduit par l’art. 13 de l’O du 7 déc. 2012 sur la déclaration des fourrures, en vigueur
+depuis le 1er mars 2013 (RO 2013 579).
+RS 944.022
+
+5
+
+946.513.8
 b.
 
-par le Conseil fédéral, tous les cinq ans, sur proposition du Département fédéral de l’économie, de la formation et de la recherche (DEFR)31.
+Commerce extérieur
+
+par le Conseil fédéral, tous les cinq ans, sur proposition du Département fédéral de l’économie, de la formation et de la recherche (DEFR)32.
 
 Section 3
 
@@ -304,14 +322,6 @@ Art. 4
 Demande d’autorisation
 
 1 Peuvent déposer une demande d’autorisation selon l’art. 16c LETC:
-
-25
-26
-27
-28
-29
-30
-31
 
 a.
 
@@ -326,25 +336,8 @@ c.
 
 les producteurs de denrées alimentaires en Suisse qui entendent mettre également sur le marché suisse une denrée alimentaire destinée à l’exportation
 dans l’UE ou dans l’Espace économique européen (EEE);
-Introduit par l’art. 10 de l’O du 4 juin 2010 sur la déclaration concernant le bois et les
-produits en bois, en vigueur depuis le 1er oct. 2010 (RO 2010 2873).
-RS 944.021
-Introduit par le ch. I 4 de l’O du 29 juin 2011 sur des adaptations d’O dans le domaine de
-l’environnement, en vigueur depuis le 1er août 2011 (RO 2011 3379).
-RS 814.318.142.1
-Introduit par l’art. 13 de l’O du 7 déc. 2012 sur la déclaration des fourrures, en vigueur
-depuis le 1er mars 2013 (RO 2013 579).
-RS 944.022
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
 
-5
-
-946.513.8
 d.
-
-Commerce extérieur
 
 les producteurs de denrées alimentaires en Suisse qui produisent uniquement
 pour le marché domestique.
@@ -380,14 +373,27 @@ f.
 les documents ou les explications établissant de manière crédible que la denrée alimentaire est légalement sur le marché du pays aux prescriptions duquel il est fait référence; le requérant selon l’al. 1, let. d, doit établir de manière crédible que la denrée alimentaire correspondante est légalement sur le
 marché du pays aux prescriptions duquel il est fait référence.
 
-3 Est réputée preuve au sens de l’al. 2, let. e, une déclaration de l’auteur de la de-
+3 Est réputée preuve au sens de l’al. 2, let. e, une déclaration de l’auteur de la
 
-mande selon laquelle la denrée alimentaire est conforme aux prescriptions techniques déterminantes en vertu de l’art. 16a, al. 1, let. a, LETC; les actes législatifs
+demande selon laquelle la denrée alimentaire est conforme aux prescriptions techniques déterminantes en vertu de l’art. 16a, al. 1, let. a, LETC; les actes législatifs
 correspondants et leurs références officielles doivent être indiqués.
+32
+
+6
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+O sur la mise sur le marché de produits fabriqués selon
+des prescriptions étrangères
+
+946.513.8
+
 4 La demande doit être rédigée dans une des langues officielles de la Confédération.
 Les données et les documents peuvent être rédigés en anglais et envoyés sur support
 électronique plutôt que sur support papier. L’Office fédéral de la sécurité alimentaire
-et des affaires vétérinaires (OSAV)32 peut exiger que les prescriptions techniques
+et des affaires vétérinaires (OSAV)33 peut exiger que les prescriptions techniques
 déterminantes soient traduites dans une des langues officielles de la Confédération
 ou en anglais.
 
@@ -403,21 +409,7 @@ l’art. 16d, al. 4, LETC est suspendu jusqu’à ce que le dossier soit complet
 3 Si les informations nécessaires ne sont pas communiquées dans le délai indiqué,
 
 l’OSAV n’entre pas en matière sur la demande.
-
-32
-
-6
-
-La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-
-O sur la mise sur le marché de produits fabriqués selon
-des prescriptions étrangères
-
 Art. 6
-
-946.513.8
 
 Information sur le produit
 
@@ -435,12 +427,12 @@ spécifique incluse, que si, à défaut, la denrée alimentaire mettrait en dang
 a.
 
 les dispositions concernant la mise en avant de la provenance suisse selon la
-loi du 28 août 1992 sur la protection des marques33;
+loi du 28 août 1992 sur la protection des marques34;
 
 b.
 
 les dispositions concernant la protection des appellations d’origine et des indications géographiques des produits agricoles et des produits agricoles
-transformés de l’ordonnance du 28 mai 1997 sur les AOP et les IGP34.
+transformés de l’ordonnance du 28 mai 1997 sur les AOP et les IGP35.
 
 Art. 7
 
@@ -454,20 +446,33 @@ la Feuille fédérale.
 
 d’Etat à l’économie (SECO) d’une décision de portée générale et de son entrée en
 force.
+33
+
+34
+35
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+RS 232.11
+RS 910.12
+
+7
+
+946.513.8
+
+Commerce extérieur
+
 4 Le rejet d’une demande est établi sous la forme d’une décision individuelle; le
 SECO en est informé.
 5 Au surplus, la procédure d’autorisation est régie par la loi fédérale du 20 décembre
 
-1968 sur la procédure administrative35.
+1968 sur la procédure administrative36.
 Art. 8
 
 Contenu des décisions de portée générale
 
 1 Les décisions de portée générale visées à l’art. 16d, al. 2, LETC contiennent:
-
-33
-34
-35
 
 a.
 
@@ -487,16 +492,6 @@ d.
 une mention prescrivant que les dispositions suisses relatives à la protection
 des travailleurs et à la protection des animaux doivent être respectées si la
 denrée alimentaire est fabriquée en Suisse.
-
-RS 232.11
-RS 910.12
-RS 172.021
-
-7
-
-946.513.8
-
-Commerce extérieur
 
 2 La description de la denrée alimentaire doit être aussi générique que possible. Elle
 
@@ -534,48 +529,42 @@ Modification des prescriptions techniques
 1 Si les prescriptions techniques applicables à une denrée alimentaire sont modifiées,
 
 celle-ci doit satisfaire aux nouvelles prescriptions.
+36
+
+8
+
+RS 172.021
+
+O sur la mise sur le marché de produits fabriqués selon
+des prescriptions étrangères
+
+946.513.8
+
 2 Si les prescriptions techniques faisant l’objet d’une décision de portée générale sur
 
 des denrées alimentaires sont modifiées de telle sorte que des intérêts publics visés à
 l’art. 4, al. 4, let. a à e, LETC sont menacés, l’OSAV révoque la décision de portée
 générale.
-Art. 10a36
+Art. 10a37
 
 Autorisations exclues pour certains produits agricoles
 
 1 Aucune autorisation prévue à l’art. 16c LETC n’est délivrée aux producteurs en
 
 Suisse pour les produits agricoles suivants:
-
-36
-37
-38
-
-8
-
 a.
 
 les produits agricoles et les denrées alimentaires qui en sont issues désignés
-conformément à l’ordonnance du 25 mai 2011 sur les dénominations «montagne» et «alpage»37;
+conformément à l’ordonnance du 25 mai 2011 sur les dénominations «montagne» et «alpage»38;
 
 b.
 
 le vin soumis à l’ordonnance du DFI du 23 novembre 2005 sur les boissons
-alcooliques38;
-
-Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5821).
-RS 910.19
-RS 817.022.110
-
-O sur la mise sur le marché de produits fabriqués selon
-des prescriptions étrangères
+alcooliques39;
 
 c.
 
-946.513.8
-
-les produits et les denrées alimentaires désignés conformément à l’ordonnance du 22 septembre 1997 sur l’agriculture biologique39.
+les produits et les denrées alimentaires désignés conformément à l’ordonnance du 22 septembre 1997 sur l’agriculture biologique40.
 
 Art. 11
 
@@ -605,7 +594,24 @@ ces prescriptions, elle doit être présentée.
 3 L’organe d’exécution peut exiger que les prescriptions techniques déterminantes
 
 soient traduites dans une des langues officielles de la Confédération ou en anglais.
+
+37
+38
+39
+40
+
+Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5821).
+RS 910.19
+RS 817.022.110
+RS 910.18
+
+9
+
+946.513.8
 Art. 13
+
+Commerce extérieur
 
 Forme et déroulement
 
@@ -622,17 +628,7 @@ dispositions internes déterminantes pour le produit concerné.
 la surveillance du marché se fonde sur ces prescriptions. Pour les denrées alimentaires dont la mise sur le marché n’a pas été autorisée par une décision de portée
 générale, la surveillance du marché s’exerce conformément à la législation sur les
 denrées alimentaires.
-
-39
-
-RS 910.18
-
-9
-
-946.513.8
 Art. 14
-
-Commerce extérieur
 
 Mesures des organes d’exécution cantonaux
 
@@ -674,6 +670,14 @@ décision est publiée dans la Feuille fédérale.
 2 L’entrée en force de la décision de portée générale est publiée dans la Feuille
 
 fédérale.
+
+10
+
+O sur la mise sur le marché de produits fabriqués selon
+des prescriptions étrangères
+
+946.513.8
+
 3 L’autorité fédérale compétente informe sans délai l’organe d’exécution cantonal
 
 concerné, ainsi que le SECO et la Commission de la concurrence, d’une décision de
@@ -690,9 +694,6 @@ Mise à jour des listes visées à l’art. 31, al. 2, LETC
 1 Les autorités fédérales compétentes pour la préparation, l’adoption ou la modifi-
 
 cation de prescriptions techniques signalent au SECO toutes les nouveautés liées:
-
-10
-
 a.
 
 aux produits soumis à homologation;
@@ -708,11 +709,6 @@ aux produits qui requièrent une autorisation d’importation préalable;
 d.
 
 aux produits frappés d’une interdiction d’importer.
-
-O sur la mise sur le marché de produits fabriqués selon
-des prescriptions étrangères
-
-946.513.8
 
 2 Le SECO tient à jour la liste visée à l’art. 31, al. 2, let. a, LETC.
 3 L’OSAV tient à jour la liste visée à l’art. 31, al. 2, let. b, LETC.
@@ -734,26 +730,13 @@ Dispositions transitoires
 1 Les allégations de santé relatives aux denrées alimentaires mises sur le marché
 
 conformément à l’art. 16a, al. 1, LETC sont régies par les prescriptions de la législation sur les denrées alimentaires jusqu’au 31 décembre 2010.
-1bis La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2011.40
-1ter La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2012.41
-1quater La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2013.42
-1quinquies La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2015.43
-2 Jusqu’au 30 juin 2011, les exigences relatives à l’efficacité énergétique des mo-
+1bis La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2011.41
+1ter La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2012.42
+1quater La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2013.43
 
-teurs électriques standard alimentés par le secteur d’une puissance nominale oscillant entre 0,75 kW et 375 kW sont celles fixées aux art. 7, 10 et 11 ainsi qu’à
-l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie44.
-Art. 20
-
-Entrée en vigueur
-
-1 La présente ordonnance entre en vigueur le 1er juillet 2010, sous réserve de l’al. 2.
-2 L’art. 2, let. b, ch. 11, entre en vigueur le 1er janvier 2012.
-
-40
 41
 42
 43
-44
 
 Introduit par le ch. III de l’O du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
 (RO 2010 4611).
@@ -761,9 +744,6 @@ Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 
 (RO 2011 5821).
 Introduit par le ch. II de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6809).
-Introduit par le ch. III de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3669).
-RS 730.01
 
 11
 
@@ -771,14 +751,47 @@ RS 730.01
 
 Commerce extérieur
 
-Annexe
-(art. 18)
+1quinquies La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2015.44
+2 Jusqu’au 30 juin 2011, les exigences relatives à l’efficacité énergétique des mo-
 
-Modification du droit en vigueur
-…45
+teurs électriques standard alimentés par le secteur d’une puissance nominale oscillant entre 0,75 kW et 375 kW sont celles fixées aux art. 7, 10 et 11 ainsi qu’à
+l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie45.
+Art. 20
 
+Entrée en vigueur
+
+1 La présente ordonnance entre en vigueur le 1er juillet 2010, sous réserve de l’al. 2.
+2 L’art. 2, let. b, ch. 11, entre en vigueur le 1er janvier 2012.
+
+44
 45
 
 12
 
+Introduit par le ch. III de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3669).
+RS 730.01
+
+O sur la mise sur le marché de produits fabriqués selon
+des prescriptions étrangères
+
+946.513.8
+
+Annexe
+(art. 18)
+
+Modification du droit en vigueur
+Les ordonnances mentionnées ci-après sont modifiées comme suit:
+…46
+
+46
+
 Les mod. peuvent être consultées au RO 2010 2631.
+
+13
+
+946.513.8
+
+14
+
+Commerce extérieur

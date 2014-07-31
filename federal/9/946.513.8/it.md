@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordinanza del 19 maggio 2010 concernente l'immissione in commercio di prodotti fabbricati conformemente a prescrizioni tecniche estere e la loro sorveglianza sul mercato (Ordinanza sull'immissione in commercio di prodotti conformi a prescrizioni tecniche estere, OIPPE)"
 short: "OIPPE"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20140101-it-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20140801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20140801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ fabbricati conformemente a prescrizioni tecniche estere e
 la loro sorveglianza sul mercato
 (Ordinanza sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere, OIPPE)
-del 19 maggio 2010 (Stato 1° gennaio 2014)
+del 19 maggio 2010 (Stato 1° agosto 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16a capoverso 2 lettera e, nonché 31 capoverso 1 della
@@ -56,6 +56,9 @@ Costituiscono deroghe al principio di cui all’articolo 16a capoverso 1 LOTC:
 a.
 
 i seguenti prodotti trattati con prodotti chimici o contenenti prodotti chimici:
+1. pitture e lacche al piombo nonché prodotti con esse trattati (all. 2.8
+dell’O del 18 mag. 20052 sulla riduzione dei rischi inerenti ai prodotti
+chimici, ORRPChim),
 
 RU 2010 2631
 1
@@ -67,11 +70,8 @@ RS 946.51
 
 Commercio con l’estero
 
-1.
+2.
 
-pitture e lacche al piombo nonché prodotti con esse trattati (all. 2.8
-dell’O del 18 mag. 20052 sulla riduzione dei rischi inerenti ai prodotti
-chimici, ORRPChim),
 pitture e lacche, sigillanti, prodotti tessili, materie plastiche e gomma
 che contengono cloroparaffine a catena breve vietate secondo l’allegato
 1.2 ORRPChim,
@@ -88,7 +88,6 @@ all’allegato 2.4 numero 1 e all’allegato 2.17 ORRPChim,
 detersivi e prodotti di pulizia che contengono fosfati o componenti difficilmente degradabili (complessanti) secondo l’allegato 2.1 numero 2
 capoverso 1 lettere a–d nonché l’allegato 2.2 numero 2 capoverso 1 lettere a e b ORRPChim;
 
-2.
 3.3
 
 4.
@@ -104,6 +103,7 @@ b.
 6
 7
 8
+9
 
 2
 
@@ -121,6 +121,8 @@ tabacco in combinato disposto con l’articolo 31 dell’ordinanza del
 14 ottobre 20098 sull’imposizione del tabacco,
 4. prodotti del tabacco e articoli per fumatori con succedanei del tabacco il
 cui imballaggio non reca le illustrazioni che completano le avvertenze
+secondo l’articolo 12 capoverso 5 dell’ordinanza del 27 ottobre 20049
+sul tabacco in combinato disposto con l’ordinanza del DFI del
 
 RS 814.81
 Nuovo testo giusta il n. 5 dell’all. all’O del 7 nov. 2012, in vigore dal 1° dic. 2012
@@ -130,14 +132,13 @@ RS 817.022.110
 RS 680.11
 RS 641.31
 RS 641.311
+RS 817.06
 
 O sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere
 
 946.513.8
 
-secondo l’articolo 12 capoverso 5 dell’ordinanza del 27 ottobre 20049
-sul tabacco in combinato disposto con l’ordinanza del DFI del
 10 dicembre 200710 concernente le avvertenze combinate sui prodotti
 del tabacco,
 5.11 ...
@@ -166,7 +167,6 @@ allevati secondo forme di tenuta non autorizzate in Svizzera e che sono
 privi di una dichiarazione secondo gli articoli 2, 3 e 5 ODAgr;
 c.
 
-9
 10
 11
 12
@@ -178,8 +178,8 @@ c.
 i seguenti altri prodotti:
 1. tessili che non soddisfano le esigenze in materia di infiammabilità e di
 combustibilità dei materiali tessili di cui agli articoli 16–20 dell’ordinanza del DFI del 23 novembre 200516 sugli oggetti che vengono a contatto con il corpo umano,
-
-RS 817.06
+2. infrastrutture ferroviarie e veicoli ferroviari non conformi alle prescrizioni tecniche svizzere rilevanti in materia di sicurezza previste dai
+seguenti atti normativi:
 RS 817.064
 Abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5821).
 RS 916.51
@@ -194,19 +194,15 @@ RS 817.023.41
 
 Commercio con l’estero
 
-2.
-
-infrastrutture ferroviarie e veicoli ferroviari non conformi alle prescrizioni tecniche svizzere rilevanti in materia di sicurezza previste dai
-seguenti atti normativi:
-– legge federale del 20 dicembre 195717 sulle ferrovie
-– ordinanza del 23 novembre 198318 sulle ferrovie
-– disposizioni d’esecuzione del 22 maggio 200619 dell’ordinanza
+legge federale del 20 dicembre 195717 sulle ferrovie
+ordinanza del 23 novembre 198318 sulle ferrovie
+disposizioni d’esecuzione del 22 maggio 200619 dell’ordinanza
 sulle ferrovie, 6a revisione
 – legge del 24 giugno 190220 sugli impianti elettrici
 – ordinanza del 5 dicembre 199421 sulle installazioni elettriche delle
 ferrovie
 – disposizioni d’esecuzione degli atti normativi menzionati nel presente numero,
-i seguenti apparecchi, nella misura in cui non soddisfano le esigenze di
+3. i seguenti apparecchi, nella misura in cui non soddisfano le esigenze di
 cui all’allegato 4 dell’ordinanza del 16 dicembre 198522 contro l’inquinamento atmosferico (OIAt):
 – bruciatori ad aria soffiata alimentati con olio da riscaldamento
 extra leggero o gas con una potenza termica pari o inferiore a
@@ -215,22 +211,22 @@ extra leggero o gas con una potenza termica pari o inferiore a
 – caldaie con bruciatore atmosferico alimentato con olio e gas con
 una potenza termica pari o inferiore a 350 kW,
 – caldaie a legna e a carbone con una potenza termica pari o inferiore a 350 kW,
-i lavori soggetti alla legge del 20 giugno 193323 sul controllo dei metalli
+4. i lavori soggetti alla legge del 20 giugno 193323 sul controllo dei metalli
 preziosi che non soddisfano le prescrizioni in materia di titoli e di designazione, caratterizzazione e composizione materiale di cui agli articoli 1–3 e 5–21 della suddetta legge,
-i seguenti apparecchi che non rispettano i valori limite secondo gli articoli 7, 10 e 11 e le appendici 2.1, 2.2, 2.5, 2.6, 2.7 e 2.9 dell’ordinanza
-sull’energia del 7 dicembre 199824:
+5.24 i seguenti apparecchi che non rispettano le prescrizioni tecniche di cui
+agli articoli 7, 10 e 11 e alle appendici 2.1, 2.2, 2.5–2.7, 2.9 e 3.9
+dell’ordinanza del 7 dicembre 199825 sull’energia:
 – scaldacqua, serbatoi di accumulo dell’acqua calda e accumulatori
 di calore
-– frigoriferi e congelatori domestici elettrici con raccordo alla rete e
-relative combinazioni
+– frigoriferi e congelatori elettrici con raccordo alla rete e relative
+combinazioni
 – asciugabiancheria domestiche elettriche con raccordo alla rete
 – lavasciugatrici domestiche combinate con raccordo alla rete
-
-3.
-
-4.
-
-5.
+– forni elettrici con raccordo alla rete
+– set top box complessi con raccordo alla rete
+–
+–
+–
 
 17
 18
@@ -240,6 +236,7 @@ relative combinazioni
 22
 23
 24
+25
 
 4
 
@@ -251,6 +248,8 @@ RS 734.0
 762 n. II 5, 2009 6243 all. 3 n. 6. RU 2011 6233 all. 2 n. I]
 RS 814.318.142.1
 RS 941.31
+Nuovo testo giusta il n. III dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014
+(RU 2014 2193).
 RS 730.01
 
 O sull’immissione in commercio di prodotti conformi
@@ -258,15 +257,17 @@ a prescrizioni tecniche estere
 
 946.513.8
 
-– forni elettrici con raccordo alla rete
-– set top box complessi con raccordo alla rete,
-6.25 legno e prodotti del legno soggetti all’ordinanza del 4 giugno 201026
+–
+
+macchine da caffè elettriche per uso domestico con raccordo alla
+rete,
+6.26 legno e prodotti del legno soggetti all’ordinanza del 4 giugno 201027
 sulla dichiarazione concernente il legno e i prodotti del legno, che non
-soddisfano le prescrizioni in materia di dichiarazione di cui agli articoli 2–4 di detta ordinanza;
-7.27 macchine di cantiere secondo l’articolo 19a OIAt28 se non soddisfano i
-requisiti di cui all’allegato 4 numero 3 OIAt;
-8.29 pellicce e prodotti di pellicceria soggetti all’ordinanza del 7 dicembre
-201230 sulla dichiarazione delle pellicce, non conformi alle prescrizioni
+soddisfano le prescrizioni in materia di dichiarazione di cui agli articoli 2–4 di detta ordinanza,
+7.28 macchine di cantiere secondo l’articolo 19a OIAt29 se non soddisfano i
+requisiti di cui all’allegato 4 numero 3 OIAt,
+8.30 pellicce e prodotti di pellicceria soggetti all’ordinanza del 7 dicembre
+201231 sulla dichiarazione delle pellicce, non conformi alle prescrizioni
 di cui agli articoli 3–7 dell’ordinanza suddetta, relative alla dichiarazione.
 Art. 3
 
@@ -282,7 +283,7 @@ nei settori menzionati all’articolo 2 o modifica quelle esistenti;
 b.
 
 dal Consiglio federale su richiesta del Dipartimento federale dell’economia,
-della formazione e della ricerca (DEFR)31, ogni cinque anni.
+della formazione e della ricerca (DEFR)32, ogni cinque anni.
 
 Sezione 3: Derrate alimentari
 Art. 4
@@ -291,13 +292,13 @@ Domanda di autorizzazione
 
 1 Possono presentare una domanda di autorizzazione secondo l’articolo 16c LOTC:
 
-25
 26
 27
 28
 29
 30
 31
+32
 
 a.
 
@@ -378,7 +379,7 @@ dente secondo cui la derrata alimentare è conforme alle prescrizioni tecniche d
 4 La domanda è redatta in una lingua ufficiale della Confederazione. I dati e la
 
 documentazione possono essere redatti in inglese ed essere presentati su supporto
-elettronico invece che su supporto cartaceo. L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)32 può esigere che le prescrizioni tecniche determinanti siano tradotte in una lingua ufficiale della Confederazione o in inglese.
+elettronico invece che su supporto cartaceo. L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)33 può esigere che le prescrizioni tecniche determinanti siano tradotte in una lingua ufficiale della Confederazione o in inglese.
 Art. 5
 
 Verifica della completezza
@@ -390,7 +391,7 @@ conferma senza indugio e per scritto la ricezione della domanda e
 concede, se necessario, un termine supplementare adeguato per completarla. Fino
 alla presentazione dei complementi richiesti, il termine di cui all’articolo 16d capoverso 4 LOTC è sospeso.
 
-32
+33
 
 6
 
@@ -423,12 +424,12 @@ la salute delle persone.
 a.
 
 le disposizioni del diritto in materia di indicazioni di provenienza concernenti la valorizzazione della provenienza svizzera secondo la legge del
-28 agosto 199233 sulla protezione dei marchi;
+28 agosto 199234 sulla protezione dei marchi;
 
 b.
 
 le disposizioni sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e dei prodotti agricoli trasformati
-secondo l’ordinanza DOP/IGP del 28 maggio 199734.
+secondo l’ordinanza DOP/IGP del 28 maggio 199735.
 
 Art. 7
 
@@ -446,7 +447,7 @@ portata generale e al suo passaggio in giudicato.
 SECO viene informata in merito.
 5 Per il resto, la procedura di autorizzazione è disciplinata dalla legge federale del
 
-20 dicembre 196835 sulla procedura amministrativa.
+20 dicembre 196836 sulla procedura amministrativa.
 Art. 8
 
 Contenuto delle decisioni di portata generale
@@ -455,9 +456,9 @@ Contenuto delle decisioni di portata generale
 
 dono:
 
-33
 34
 35
+36
 
 a.
 
@@ -496,7 +497,8 @@ Art. 9
 
 Effetti della decisione di portata generale
 
-La decisione di portata generale è valida per le derrate alimentari dello stesso genere:
+La decisione di portata generale è valida per le derrate alimentari dello stesso
+genere:
 a.
 
 provenienti da uno Stato membro dell’UE o dello SEE, se tali derrate:
@@ -529,37 +531,35 @@ tale derrata deve essere conforme alle nuove prescrizioni.
 nente derrate alimentari sono modificate in modo tale da minacciare un interesse
 pubblico di cui all’articolo 4 capoverso 4 lettere a–e LOTC, l’USAV revoca tale
 decisione.
-Art. 10a36
+
+8
+
+O sull’immissione in commercio di prodotti conformi
+a prescrizioni tecniche estere
+
+Art. 10a37
+
+946.513.8
 
 Esclusione dell’autorizzazione per determinati prodotti agricoli
 
 Ai produttori in Svizzera non è rilasciata un’autorizzazione secondo l’articolo 16c
 LOTC per i seguenti prodotti agricoli:
-
-36
-
-8
-
-Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
-
-O sull’immissione in commercio di prodotti conformi
-a prescrizioni tecniche estere
-
-946.513.8
-
 a.
 
-prodotti agricoli e derrate alimentari da essi ottenute, recanti una designazione conformemente all’ordinanza del 25 maggio 201137 sulle designazioni
+prodotti agricoli e derrate alimentari da essi ottenute, recanti una designazione conformemente all’ordinanza del 25 maggio 201138 sulle designazioni
 «montagna» e «alpe»;
 
 b.
 
-vini sottostanti all’ordinanza del DFI del 23 novembre 200538 sulle bevande
+vini sottostanti all’ordinanza del DFI del 23 novembre 200539 sulle bevande
 alcoliche;
 
 c.
+
 prodotti e derrate alimentari, recanti una designazione conformemente
-all’ordinanza del 22 settembre 199739 sull’agricoltura biologica.
+all’ordinanza del 22 settembre 199740 sull’agricoltura biologica.
+
 Art. 11
 
 Emolumenti
@@ -597,14 +597,12 @@ colo 16a capoverso 1 LOTC sono adottate sotto forma di una decisione di portata
 generale secondo gli articoli 19 capoverso 7 e 20 capoverso 5 LOTC. Se riguarda
 unicamente alcuni esemplari o una serie di un prodotto, una misura può essere
 adottata sotto forma di decisione individuale.
-2 Se un prodotto è immesso in commercio in virtù di un accordo internazionale, la
-
-sorveglianza del mercato avviene conformemente a tale accordo e, a titolo sussidiario, conformemente alle disposizioni di diritto interno determinanti per il relativo
-prodotto.
 37
 38
 39
+40
 
+Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
 RS 910.19
 RS 817.022.110
 RS 910.18
@@ -615,6 +613,10 @@ RS 910.18
 
 Commercio con l’estero
 
+2 Se un prodotto è immesso in commercio in virtù di un accordo internazionale, la
+
+sorveglianza del mercato avviene conformemente a tale accordo e, a titolo sussidiario, conformemente alle disposizioni di diritto interno determinanti per il relativo
+prodotto.
 3 Se un prodotto è immesso in commercio in virtù di prescrizioni tecniche svizzere,
 la sorveglianza del mercato avviene conformemente a tali prescrizioni. Per le derrate
 alimentari la cui immissione in commercio non è stata autorizzata con una decisione
@@ -723,21 +725,19 @@ Disposizioni transitorie
 1 Le indicazioni sulla salute per le derrate alimentari immesse in commercio con-
 
 formemente all’articolo 16a capoverso 1 LOTC sono disciplinate fino al 31 dicembre 2010 secondo le esigenze della legislazione sulle derrate alimentari.
-1bis La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.40
-1ter La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2012.41
-1quater La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2013.42
+1bis La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.41
+1ter La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2012.42
+1quater La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2013.43
 1quinquies La
 
 durata di validità del capoverso 1 è prorogata fino al 31 dicembre
 
-2015.43
-2 Fino al 30 giugno 2011 le esigenze in materia di efficienza energetica dei motori
+2015.44
 
-elettrici normalizzati con raccordo alla rete con una potenza nominale tra 0.75 kW e
-40
 41
 42
 43
+44
 
 Introdotto n. III dell’O del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4611).
 Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
@@ -750,7 +750,10 @@ Introdotto dal n. III dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU
 
 Commercio con l’estero
 
-375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 199844 sull’energia.
+2 Fino al 30 giugno 2011 le esigenze in materia di efficienza energetica dei motori
+
+elettrici normalizzati con raccordo alla rete con una potenza nominale tra 0.75 kW e
+375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 199845 sull’energia.
 Art. 20
 
 Entrata in vigore
@@ -758,7 +761,7 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° luglio 2010.
 2 L’articolo 2 lettera b numero 11 entra in vigore il 1° gennaio 2012.
 
-44
+45
 
 12
 
@@ -774,9 +777,9 @@ Allegato
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…45
+…46
 
-45
+46
 
 Le mod. possono essere consultate alla RU 2010 2631.
 
