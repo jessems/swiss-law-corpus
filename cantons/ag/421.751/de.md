@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.751"
 title: "Verordnung über die Abschlussprüfung an den Bezirksschulen und den ordentlichen Übertritt an die Mittelschulen"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.751/versions/926/show_as_json"
+version: "2014-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.751/versions/1975/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/138"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Abschlussprüfung an den Bezirksschulen und den ordentli
 
 (Verordnung Bezirksschulabschlussprüfung, V BAP)
 
-Vom 13.11.1972 (Stand 01.01.2011)
+Vom 13.11.1972 (Stand 01.08.2014)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 \* Abschlussprüfung
 
-<sup>1</sup> Im letzten Quartal der 4. Klasse der Bezirksschule wird eine Abschlussprüfung durchgeführt. \*
+<sup>1</sup> Im letzten Quartal der 3. Klasse der Bezirksschule wird eine Abschlussprüfung durchgeführt. \*
 
 <sup>2</sup> Die Abschlussprüfung soll Aufschluss darüber geben, wie weit die Bezirksschüler die Lehrziele erreicht haben, eine Grundlage für die Qualifikation zum Eintritt der Schüler in die kantonalen Mittelschulen bilden und der Koordination zwischen Bezirks- und Mittelschulen dienen.
 
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>1</sup> Die Abschlussprüfung ist bestanden, wenn der arithmetisch auf eine Dezimalstelle gerundete Mittelwert aller Erfahrungs- und Prüfungsnoten (Abschlussnote) wenigstens 4 beträgt. \*
 
-<sup>2</sup> Die Erfahrungsnote ist die entsprechende Zeugnisnote der 4. Klasse. Die Zeugnisnoten in den Fächern Musik und Bildnerisches Gestalten werden dabei zu einer Erfahrungsnote zusammengefasst. \*
+<sup>2</sup> Die Erfahrungsnote ist die entsprechende Zeugnisnote der 3. Klasse. Die Zeugnisnoten in den Fächern Musik und Bildnerisches Gestalten werden dabei zu einer Erfahrungsnote zusammengefasst. \*
 
 <sup>3</sup> Die Leistungen an den einzelnen Prüfungen werden in Viertelsnoten bewertet. Die Prüfungsnote im Fach Französisch ist der auf eine Viertelsnote gerundete Mittelwert der Noten der beiden Teilprüfungen.
 
@@ -67,7 +67,7 @@ beschliesst:
 
 ###### § 5 \* Zeugnisse
 
-<sup>1</sup> Die Schülerinnen und Schüler erhalten beim Austritt aus der 4. Klasse neben dem Jahreszeugnis auch ein Abschlusszeugnis, das alle Erfahrungs- und Prüfungsnoten sowie die Abschlussnote enthält.
+<sup>1</sup> Die Schülerinnen und Schüler erhalten beim Austritt aus der 3. Klasse neben dem Jahreszeugnis auch ein Abschlusszeugnis, das alle Erfahrungs- und Prüfungsnoten sowie die Abschlussnote enthält. \*
 
 ###### § 6 Kantonale Prüfungskommission
 
@@ -93,7 +93,7 @@ beschliesst:
 
 <sup>1</sup> Die Kommission ist mit der Gestaltung und der praktischen Durchführung der Abschlussprüfung betraut. Sie trifft alle hierzu erforderlichen Massnahmen und hat insbesondere folgende Aufgaben und Befugnisse: \*
 
-- a) Sie beauftragt aus Fachlehrern beider Schulstufen zu bildende Fachausschüsse, für die Fächer mit schriftlicher Prüfung auf der Grundlage des Unterrichtes der 4. Klasse Prüfungsaufgaben auszuarbeiten und zur Auswahl vorzuschlagen.
+- a) \* Sie beauftragt aus Fachlehrern beider Schulstufen zu bildende Fachausschüsse, für die Fächer mit schriftlicher Prüfung auf der Grundlage des Unterrichts der 3. Klasse Prüfungsaufgaben auszuarbeiten und zur Auswahl vorzuschlagen.
 - b) Sie bestimmt endgültig die Prüfungsaufgaben für die schriftlichen Prüfungen und wacht darüber, dass die Prüfungsanforderungen das durchschnittliche Leistungsvermögen der Schüler gebührend berücksichtigen. Die Anforderungen sollen sich in einem Bereich elementarer Kenntnisse und Fertigkeiten bewegen, die einer weiteren Ausbildung als verlässliche Grundlage dienen können.
 - c) Sie stellt das generelle Prüfungsprogramm auf und regelt im einzelnen das Verfahren für die schriftlichen und mündlichen Prüfungen.
 - d) Sie legt die Richtlinien fest für die Korrektur und Zensur der schriftlichen Prüfungsarbeiten.
@@ -163,6 +163,10 @@ beschliesst:
 
 <sup>1</sup> Alle Funktions-, Berufs- und Personenbezeichnungen in dieser Verordnung beziehen sich auf beide Geschlechter. \*
 
+###### § 13c \* Übergangsregelung
+
+<sup>1</sup> Schülerinnen und Schüler, die noch die vierjährige Bezirksschule durchlaufen, legen die Abschlussprüfung am Ende der 4. Klasse nach bisherigem Recht ab.
+
 ###### § 14 Inkrafttreten und Vollzug
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 1973 in Kraft.
@@ -227,6 +231,11 @@ Bd. 8 S. 341
 | 19.05.2010 | 01.08.2010 | § 5 | totalrevidiert | 2010 S. 111 |
 | 08.09.2010 | 01.01.2011 | § 9 Abs. 5 | geändert | 2010/5-22 |
 | 20.10.2010 | 01.01.2011 | § 4a Abs. 2 | geändert | 2010/5-22 |
+| 27.06.2012 | 01.08.2014 | § 1 Abs. 1 | geändert | 2014/3-03 |
+| 27.06.2012 | 01.08.2014 | § 4a Abs. 2 | geändert | 2014/3-03 |
+| 27.06.2012 | 01.08.2014 | § 5 Abs. 1 | geändert | 2014/3-03 |
+| 27.06.2012 | 01.08.2014 | § 8 Abs. 1, lit. a) | geändert | 2014/3-03 |
+| 27.06.2012 | 01.08.2014 | § 13c | eingefügt | 2014/3-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -237,6 +246,7 @@ Bd. 8 S. 341
 | Ingress | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 111 |
 | § 1 | 16.06.1980 | 01.01.1981 | totalrevidiert | Bd. 10 S. 153 |
 | § 1 Abs. 1 | 21.09.1987 | 01.01.1988 | geändert | Bd. 12 S. 253 |
+| § 1 Abs. 1 | 27.06.2012 | 01.08.2014 | geändert | 2014/3-03 |
 | § 1 Abs. 3 | 10.06.1998 | 01.08.1998 | aufgehoben | 1998 S. 185 |
 | § 1 Abs. 4 | 10.06.1998 | 01.08.1998 | geändert | 1998 S. 185 |
 | § 2 | 10.06.1998 | 01.08.1998 | totalrevidiert | 1998 S. 185 |
@@ -247,14 +257,17 @@ Bd. 8 S. 341
 | § 4a Abs. 1 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 111 |
 | § 4a Abs. 2 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 111 |
 | § 4a Abs. 2 | 20.10.2010 | 01.01.2011 | geändert | 2010/5-22 |
+| § 4a Abs. 2 | 27.06.2012 | 01.08.2014 | geändert | 2014/3-03 |
 | § 4b | 10.06.1998 | 01.08.1998 | eingefügt | 1998 S. 185 |
 | § 4b Abs. 1 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 111 |
 | § 4b Abs. 3 | 13.02.2008 | 01.08.2008 | geändert | 2008 S. 100 |
 | § 5 | 19.05.2010 | 01.08.2010 | totalrevidiert | 2010 S. 111 |
+| § 5 Abs. 1 | 27.06.2012 | 01.08.2014 | geändert | 2014/3-03 |
 | § 6 Abs. 1, lit. b) | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 758 |
 | § 6 Abs. 1, lit. g) | 23.06.1999 | 01.08.1999 | geändert | 1999 S. 127 |
 | § 6 Abs. 3 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 736 |
 | § 8 Abs. 1 | 10.06.1998 | 01.08.1998 | geändert | 1998 S. 185 |
+| § 8 Abs. 1, lit. a) | 27.06.2012 | 01.08.2014 | geändert | 2014/3-03 |
 | § 8 Abs. 1, lit. e) | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 736 |
 | § 8 Abs. 1, lit. f) | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 758 |
 | § 8 Abs. 1, lit. g) | 16.06.1980 | 01.01.1981 | aufgehoben | Bd. 10 S. 153 |
@@ -271,6 +284,7 @@ Bd. 8 S. 341
 | § 12 Abs. 3 | 10.06.1998 | 01.08.1998 | aufgehoben | 1998 S. 185 |
 | § 13a | 10.06.1998 | 01.08.1998 | totalrevidiert | 1998 S. 185 |
 | § 13b Abs. 1 | 10.06.1998 | 01.08.1998 | eingefügt | 1998 S. 185 |
+| § 13c | 27.06.2012 | 01.08.2014 | eingefügt | 2014/3-03 |
 | § 14 Abs. 2 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 759 |
 
 [^1]: SAR 401.100
