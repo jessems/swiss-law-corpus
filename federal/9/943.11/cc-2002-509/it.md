@@ -4,8 +4,8 @@ sr: "943.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/509"
 title: "Ordinanza del 4 settembre 2002 sul commercio ambulante (OCAmb)"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-509-20100701-it-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20140801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-509-20140801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul commercio ambulante
 
 943.11
 
-del 4 settembre 2002 (Stato 1° luglio 2010)
+del 4 settembre 2002 (Stato 1° agosto 2014)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 23 marzo 20011 sul commercio ambulante
@@ -70,14 +70,14 @@ RS 930.11
 3
 RS 946.51
 4
-Nuovo testo giusta il n. II 13 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei
+Nuovo testo giusta il n. II 13 dell’all. 4 all’O del 19 mag. 2010 sulla sicurezza dei
 prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
 
 1
 
 943.11
 
-Commercio
+Esercizio del commercio
 
 f.5
 
@@ -143,10 +143,10 @@ a.
 
 nel Cantone in cui il commerciante ambulante o l’impresa per cui lavora è
 iscritto nel registro di commercio;
+Nuovo testo giusta il n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004
+(RU 2004 753).
 
-Nuovo testo giusta il n. I dell’O del 21 gen. 2004 (RU 2004 753).
-
-Commercio ambulante - O
+Commercio ambulante. O
 
 943.11
 
@@ -218,21 +218,20 @@ può respingerla affinché sia rettificata o completata.
 2 L’autorità cantonale competente chiede un preavviso alla Segreteria di Stato dell’e-
 
 conomia (SECO)6 se, sulla base dell’esame dell’estratto del casellario giudiziale,
-entra in linea di conto un rifiuto dell’autorizzazione in virtù dell’articolo 4 capoverso
-6
+entra in linea di conto un rifiuto dell’autorizzazione in virtù dell’articolo 4 capo6
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
-tenuto conto in tutto il presente testo.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod.
+è tenuto conto in tutto il presente testo.
 
 3
 
 943.11
 
-Commercio
+Esercizio del commercio
 
-1 della legge federale. A tal fine l’autorità cantonale trasmette senza indugio alla
-SECO la domanda di autorizzazione e l’estratto del casellario giudiziale, comunicando la data in cui il richiedente intende iniziare l’attività.
+verso 1 della legge federale. A tal fine l’autorità cantonale trasmette senza indugio
+alla SECO la domanda di autorizzazione e l’estratto del casellario giudiziale, comunicando la data in cui il richiedente intende iniziare l’attività.
 3 Prima di dare il suo preavviso, la SECO può consultare presso le autorità giudizia-
 
 rie competenti i documenti penali del richiedente. Dopo di che comunica immediatamente il suo preavviso motivato all’autorità cantonale.
@@ -285,7 +284,7 @@ federale.
 
 4
 
-Commercio ambulante - O
+Commercio ambulante. O
 
 943.11
 
@@ -373,7 +372,7 @@ una copia della tessera di legittimazione rilasciata o rinnovata.
 943.11
 Art. 16
 
-Commercio
+Esercizio del commercio
 
 Revoca della tessera di legittimazione da parte delle imprese
 e delle associazioni di categoria abilitate
@@ -416,6 +415,7 @@ ultimi.
 2 L’abilitazione è revocata anche all’impresa o all’associazione di categoria che
 
 viene sciolta o le cui attività non hanno più alcun rapporto con il commercio ambulante.
+
 Sezione 4: Autorizzazione per baracconisti e impresari circensi
 Art. 19
 
@@ -429,7 +429,7 @@ a.
 
 nel Cantone in cui il baracconista o l’impresario circense è iscritto nel registro di commercio;
 
-Commercio ambulante - O
+Commercio ambulante. O
 
 943.11
 
@@ -508,7 +508,7 @@ tettoie di altezza inferiore a cinque metri.
 
 943.11
 
-Commercio
+Esercizio del commercio
 
 Art. 22
 
@@ -594,7 +594,7 @@ disposizioni accessorie quali oneri o eccezioni.
 
 RS 946.512
 
-Commercio ambulante - O
+Commercio ambulante. O
 
 Art. 24
 
@@ -665,7 +665,7 @@ condizioni amministrative che essi devono osservare nell’esercizio della loro 
 
 943.11
 
-Commercio
+Esercizio del commercio
 
 5 La SECO sorveglia l’esecuzione della legge federale e della presente ordinanza. È
 
@@ -725,7 +725,7 @@ sicurezza dei dati personali.
 
 10
 
-Commercio ambulante - O
+Commercio ambulante. O
 
 943.11
 
@@ -782,7 +782,6 @@ prova della sicurezza è retta dalle disposizioni cantonali vigenti.11
 3 Per gli impianti che non dispongono di un registro di controllo o di un registro
 
 d’ispezione conforme alle condizioni di cui all’articolo 23 capoverso 3, deve essere
-
 8
 9
 10
@@ -790,14 +789,15 @@ d’ispezione conforme alle condizioni di cui all’articolo 23 capoverso 3, dev
 
 RS 152.1
 RS 0.631.121.1
-Nuovo testo giusta il n. I dell’O del 21 gen. 2004 (RU 2004 753).
-Introdotto dal n. I dell’O del 21 gen. 2004 (RU 2004 753).
+Nuovo testo giusta il n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004
+(RU 2004 753).
+Introdotto dal n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
 
 11
 
 943.11
 
-Commercio
+Esercizio del commercio
 
 allestito da un organismo d’ispezione (art. 22) un registro d’ispezione, entro i termini seguenti:
 a.
@@ -838,16 +838,17 @@ La presente ordinanza entra in vigore il 1° gennaio 2003.
 
 12
 
-Nuovo testo giusta il n. I dell’O del 21 gen. 2004 (RU 2004 753).
-Introdotto dal n. I dell’O del 21 gen. 2004 (RU 2004 753).
-[CS 10 221; RU 1956 1240 Art. 2, 1982 701 n. II, 1997 1311, 2000 187 Art. 22 cpv. 1
+Nuovo testo giusta il n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004
+(RU 2004 753).
+Introdotto dal n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
+[CS 10 221; RU 1956 1240 art. 2, 1982 701 n. II, 1997 1311, 2000 187 art. 22 cpv. 1
 n. 26].
 
 943.11
 
-Commercio ambulante - O
+Commercio ambulante. O
 
-Allegato 1
+Allegato 115
 (art. 3)
 
 Lista delle merci, la cui vendita da parte di commercianti
@@ -861,7 +862,7 @@ apparecchiature mediche la cui utilizzazione comporta rischi per la salute;
 b.
 
 dispositivi medico-diagnostici in vitro ai sensi dell’ordinanza del 17 ottobre
-200115 relativa ai dispositivi medici;
+200116 relativa ai dispositivi medici;
 
 c.
 
@@ -883,34 +884,37 @@ fermentate sul mercato.
 17
 18
 19
-
 20
+
+21
 
 a.
 
 lavori di metalli preziosi, plurimetalli, lavori placcati e imitazioni in virtù
-dell’articolo 23 della legge del 20 giugno 193316 sul controllo dei metalli
+dell’articolo 23 della legge del 20 giugno 193317 sul controllo dei metalli
 preziosi;
 
 b.
 
 biglietti di lotterie in virtù degli articoli 9 e 40 della legge federale
-dell’8 giugno 192317 concernente le lotterie e le scommesse professionalmente organizzate;
+dell’8 giugno 192318 concernente le lotterie e le scommesse professionalmente organizzate;
 
 c.
 
-esplosivi e pezzi pirotecnici in virtù della legge del 25 marzo 197718 sugli
+esplosivi e pezzi pirotecnici in virtù della legge del 25 marzo 197719 sugli
 esplosivi;
 
 d.
 
-veleni in virtù dell’articolo 13 capoverso 1 della legge del 21 marzo 196919
+veleni in virtù dell’articolo 13 capoverso 1 della legge del 21 marzo 196920
 sui veleni;
 
 e.
 
 medicamenti delle categorie di consegna A, B, C e D in virtù dell’articolo 23
-della legge del 15 dicembre 200020 sugli agenti terapeutici;
+della legge del 15 dicembre 200021 sugli agenti terapeutici;
+Aggiornato dal n. 5 dell’all. dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014
+(RU 2014 2243).
 RS 812.213
 RS 941.31
 RS 935.51
@@ -924,26 +928,25 @@ RS 812.21
 
 943.11
 
-21
 22
 23
 24
+25
 
 14
 
-Commercio
+Esercizio del commercio
 
 f.
 
 uova da consumo in virtù dell’articolo 5 dell’ordinanza del 7 dicembre
-199821 sulle uova; carne e uova da consumo in virtù dell’articolo 2 dell’ordinanza del 3 novembre 199922 sulle dichiarazioni agricole e all’occorrenza
+199822 sulle uova; carne e uova da consumo in virtù dell’articolo 2 dell’ordinanza del 3 novembre 199923 sulle dichiarazioni agricole e all’occorrenza
 altri prodotti agricoli soggetti all’obbligo di dichiarazione in virtù
-dell’articolo 11 della legge del 29 aprile 199823 sull’agricoltura;
+dell’articolo 11 della legge del 29 aprile 199824 sull’agricoltura;
 
 g.
 
-animali delle specie equina, bovina, ovina, caprina e suina, nonché volatili e
-conigli in virtù dell’articolo 21 della legge del 1° luglio 196624 sulle epizoozie.
+animali in virtù dellʼarticolo 21 della legge del 1° luglio 196625 sulle epizoozie.
 
 [RU 1999 126, 2001 2513, 2002 2841. RU 2003 4947 art. 11]. Vedi ora: l’art. 4 dell’O
 del 26 nov. 2003 (RS 916.371).
@@ -953,9 +956,9 @@ RS 916.40
 
 943.11
 
-Commercio ambulante - O
+Commercio ambulante. O
 
-Allegato 225
+Allegato 226
 (art. 21)
 
 Periodicità del rinnovo dell’attestato di sicurezza
@@ -984,19 +987,20 @@ Piste di scooter, gallerie degli spettri (treni fantasma),
 giostre per bambini, piste di corsa, piccole giostre, scivoli,
 impianti semplici.
 
-25
+26
 
 4 anni
 
-Nuovo testo giusta il n. II dell’O del 21 gen. 2004 (RU 2004 753).
+Nuovo testo giusta il n. II dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004
+(RU 2004 753).
 
 15
 
 943.11
 
-Commercio
+Esercizio del commercio
 
-Allegato 326
+Allegato 327
 (art. 24 cpv. 2)
 
 Lista delle coperture richieste per l’assicurazione
@@ -1009,28 +1013,16 @@ Copertura minima
 
 Categoria 1
 Tendoni il cui numero di posti
-–
-
-è superiore a 2000
+– è superiore a 2000
+– si situa fra 1001–2000
+– si situa fra
+101–1000
+– si situa fra
+1– 100
 
 20
-
-–
-
-si situa fra 1001 e 2000
-
 15
-
-–
-
-si situa fra 101 e 1000
-
 10
-
-–
-
-si situa fra 1 e 100
-
 5
 
 Categoria 2
@@ -1049,10 +1041,11 @@ Piste di scooter, gallerie degli spettri (treni fantasma),
 giostre per bambini, piste di corsa, piccole giostre, scivoli,
 impianti semplici
 
-26
+27
 
 16
 
-Nuovo testo giusta il n. II dell’O del 21 gen. 2004 (RU 2004 753).
-
 2
+
+Nuovo testo giusta il n. II dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004
+(RU 2004 753).
