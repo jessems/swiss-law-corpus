@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/131633/de"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/131652/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23415"
 format: "pdf"
 ---
@@ -69,23 +69,65 @@ den Prioritäten für die Weiterentwicklung der Mittelschulbildung.
 2.1 Allgemeine Bestimmungen
 Art. 4
 Bildungsangebot
-1 Die gymnasialen Bildungsgänge werden für beide Sprachregionen des Kantons mit allen
+1 Die gymnasialen Bildungsgänge werden für beide Sprachregionen mit folgenden Schwerpunktfächern
 
-Schwerpunktfächern gemäss dem Reglement vom 16. Januar 1995 über die Anerkennung von
-gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsreglement, MAR [BSG 439.181.2]) angeboten
-oder sichergestellt.
-
-2 Das Bildungsangebot umfasst weiter gymnasiale Bildungsgänge, die
-
+angeboten: [Absatz 1 Fassung vom 21. 5. 2014]
 a
 
-zu einer zweisprachigen Maturität führen,
+Latein,
 
 b
 
-besondere Begabungen unterstützen oder
+Italienisch,
 
 c
+
+Englisch,
+
+d
+
+Spanisch,
+
+e
+
+Physik und Anwendungen der Mathematik,
+
+f
+
+Biologie und Chemie,
+
+g
+
+Wirtschaft und Recht,
+
+h
+
+Philosophie/Pädagogik/Psychologie,
+
+i
+
+Bildnerisches Gestalten,
+
+k
+
+Musik.
+
+2 Das Bildungsangebot umfasst weiter gymnasiale Bildungsgänge, die [Absatz 2 Fassung vom 21. 5. 2014]
+
+a
+
+zu einer zweisprachigen Maturität Deutsch–Französisch führen,
+
+b
+
+zu einer zweisprachigen Maturität Deutsch–Englisch führen, falls dafür keine Klassenteilungen
+notwendig sind,
+
+c
+
+besondere Begabungen unterstützen oder
+
+d
 
 spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sind.
 
@@ -154,7 +196,6 @@ Volksschule oder aufgrund einer Prüfung oder einer anerkannten Vorbildung.
 2 Für die Aufnahme in besondere Bildungsgänge kann zusätzlich die entsprechende Eignung abgeklärt
 
 werden.
-
 3 Die Erziehungsdirektion regelt das Verfahren und die Eignungsabklärung durch Verordnung.
 
 Art. 10
@@ -211,6 +252,7 @@ Schulleitungen der Gymnasien nehmen mit beratender Stimme an den Sitzungen der K
 4 Das Mittelschul- und Berufsbildungsamt stellt das Sekretariat sicher.
 
 Art. 14
+
 Aufgaben
 1 Die KMK nimmt die nachfolgenden Aufgaben und Befugnisse für die kantonalen gymnasialen
 
@@ -227,7 +269,6 @@ gymnasialen Bildungsgänge, die Vorbereitung und die Durchführung der Maturitä
 Bedingungen für die Aufnahme an die Hochschulen und die Anerkennung gymnasialer
 Ausbildungsabschlüsse betreffen.
 5 Die KMK kann Anträge an das Mittelschul- und Berufsbildungsamt stellen.
-
 6 Sie entscheidet über das Bestehen oder Nichtbestehen der Maturitätsprüfungen und stellt die
 
 Maturitätsausweise aus.
@@ -279,11 +320,15 @@ geprüft. Eine der beiden Prüfungen kann auch praktisch durchgeführt werden.
 
 durchgeführt. Die Erziehungsdirektion kann durch Verordnung für Bildungsgänge mit besonderen
 Aufgaben angepasste Regelungen treffen.
-3 Es gelten die Bestehensnormen nach Artikel 16 MAR.
+3 Es gelten die Bestehensnormen nach Artikel 16 der Verordnung des Bundesrats/des Reglements der
+
+EDK vom 16. Januar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen (MAR [BSG
+439.181.2]). [Fassung vom 21. 5. 2014]
 4 Die Erziehungsdirektion regelt die Maturitätsprüfungen durch Verordnung.
 5 Alle Bestimmungen über die Maturitätsprüfungen gelten auch für die Bildungsgänge privater Anbieter mit
 
 anerkannten Maturitätsabschlüssen.
+
 3. Fachmittelschulbildungsgänge
 3.1 Allgemeine Bestimmungen
 Art. 18
@@ -300,13 +345,12 @@ Fachmittelschulausweis drei Jahre. [Fassung vom 7. 5. 2008]
 Praktikums zum Abschluss mit Fachmaturität. Das Fachmaturitätsmodul dauert höchstens ein Jahr. Ist das
 Fachmaturitätsmodul in eine tertiäre Ausbildung integriert, richtet sich die Dauer nach dem Studienplan der
 betreffenden tertiären Institution. [Fassung vom 21. 9. 2011]
-
 4 Für besonders Begabte, die einen Fachmittelschulbildungsgang besuchen, kann die Schulleitung die
 
 Dauer individuell bis höchstens sechs Jahre verlängern. [Entspricht dem bisherigen Absatz 3]
 Art. 19
 Stützmassnahmen
-1 n Fachmittelschulbildungsgängen können Stützkurse zur Integration von Fremdsprachigen und
+1 In Fachmittelschulbildungsgängen können Stützkurse zur Integration von Fremdsprachigen und
 
 Stützmassnahmen für behinderte Schülerinnen und Schüler angeboten werden.
 2 Zur Integration können für die Schülerinnen und Schüler in Abweichung zum Lehrplan individuelle
@@ -368,7 +412,6 @@ Art. 24
 Promotionen
 Die Erziehungsdirektion regelt die Promotionen durch Verordnung.
 3.2 Kantonale Prüfungskommission Fachmittelschulen (KPFMS)
-
 Art. 25
 Zusammensetzung, Organisation
 1 Die KPFMS setzt sich zusammen aus [Absatz 1 Fassung vom 21. 9. 2011]
@@ -423,6 +466,7 @@ Prüfungsablauf und Prüfungsumfang.
 
 Art. 27
 Hauptexpertinnen und Hauptexperten
+
 1 Die Hauptexpertinnen und Hauptexperten
 
 a
@@ -452,7 +496,6 @@ können die Fachlehrkräfte zu Besprechungen über die Prüfungen aufbieten.
 
 Anbieter mit anerkannten Abschlüssen wahr.
 3.3 Fachmittelschulausweis- und Fachmaturitätsprüfungen [Fassung vom 7. 5. 2008]
-
 Art. 28
 1 Die Fachmittelschulausweisprüfungen finden in sechs Fächern statt. In Sprachfächern wird schriftlich
 
@@ -501,6 +544,7 @@ werden Vorbereitungskurse angeboten.
 Informationstechnologie, Architektur-, Bau- und Planungswesen sowie Gesundheit können
 Vorbereitungskurse angeboten werden, falls die Arbeitswelt nicht genügend qualifizierende
 Praktikumsplätze zur Verfügung stellen kann.
+
 3 Das Mittelschul- und Berufsbildungsamt entscheidet über die notwendigen Angebote.
 
 Art. 31
@@ -584,7 +628,6 @@ Schulleitung
 Schulleitung ein Mitglied, welches die Schule gegen aussen vertritt.
 Art. 38
 2. Aufgaben
-
 1 Die Schulleitung ist verantwortlich für die Leitung der Schule gemäss Artikel 89 der Verordnung vom 28.
 
 März 2007 über die Anstellung der Lehrkräfte (LAV [BSG 430 251.0])
@@ -680,7 +723,6 @@ Konferenz der Leitungen der Fachmittelschulen (KLFMS)
 
 Leitungen der privaten Fachmittelschulen mit kantonal anerkanntem Fachmittelschulabschluss bilden die
 Konferenz der Leitungen der Fachmittelschulen.
-
 2 Die Konferenz der Leitungen der Fachmittelschulen gibt sich ein Geschäftsreglement, das vom
 
 Mittelschul- und Berufsbildungsamt genehmigt wird.
@@ -748,6 +790,7 @@ Bildungsgangs und zum Schulbetrieb, sofern diese weder Mitglieder der Schulleitu
 Lehrkräfte oder Schülerinnen und Schüler persönlich betreffen.
 
 Art. 45
+
 2. Aufgaben und Befugnisse
 1 Die Schulkommission unterstützt Schulleitung und Lehrerschaft bei der Weiterentwicklung der Schule.
 2 Die Schulkommission
@@ -776,7 +819,6 @@ vermittelt im Falle von Konflikten zwischen Schulleitung und Lehrkräften oder z
 Schulleitung und Schülerinnen und Schülern.
 
 3 Sie nimmt die Aufgaben der Volksschulgesetzgebung für Klassen innerhalb der Schulpflicht wahr.
-
 4 Vor wichtigen Beschlüssen, die den Aufgabenkreis der Lehrerkonferenz betreffen, holt die
 
 Schulkommission deren Stellungnahme ein.
@@ -831,6 +873,7 @@ bei Schwierigkeiten und Unregelmässigkeiten.
 
 sind, zur Erfüllung der genannten Aufgaben andere Lösungen treffen.
 Art. 50
+
 Lehrerkonferenz
 1. Organisation
 1 Die Lehrerkonferenz wird durch die Schulleitung einberufen, so oft es die Geschäfte erfordern. Sie wird
@@ -850,7 +893,6 @@ und Wahlrecht.
 
 Gestaltung des Bildungsgangs und den Schulbetrieb betreffen, mit vollem Stimm- und Wahlrecht teil. Die
 Vertretung nimmt nicht teil bei Geschäften, die Lehrkräfte, Schülerinnen oder Schüler persönlich betreffen.
-
 Art. 51
 2. Aufgaben
 1 Die Lehrerkonferenz befasst sich mit allen grundsätzlichen Fragen, die sich auf die Schule als Ganzes
@@ -911,7 +953,6 @@ Information
 
 die Ausbildung, insbesondere über den Lehrplan, die Schulanlässe, die Promotionen, die Prüfungen und
 die Abschlussbestimmungen.
-
 2 Sie nehmen bei ungenügenden Leistungen oder auffälligem Verhalten der Schülerinnen und Schüler
 
 Kontakt mit den Eltern auf.
@@ -944,11 +985,16 @@ Angaben zur Lektionentafel und zur Organisation des Bildungsgangs,
 
 d
 
-die Qualifikation der Schulleitung und der Lehrkräfte und
+die Qualifikation der Schulleitung und der Lehrkräfte, [Fassung vom 21. 5. 2014]
 
 e
 
-Informationen über das Qualitätsmanagementsystem.
+Informationen über das Qualitätsmanagementsystem und [Fassung vom 21. 5. 2014]
+
+f
+
+die Erfolgsquote der Absolventinnen und Absolventen der Schule an der Schweizerischen
+Maturitätsprüfung während der letzten fünf Jahre. [Eingefügt am 21. 5. 2014]
 
 3 Das Mittelschul- und Berufsbildungsamt kann weitere Unterlagen anfordern.
 4 Die Gesuche werden der für den Ausbildungsabschluss zuständigen Kommission unterbreitet.
@@ -971,6 +1017,7 @@ Art und Umfang der Datenerhebung.
 Art. 60
 Jährlicher Bericht
 Die privaten Anbieter mit anerkannten Abschlüssen erstatten der Abteilung Mittelschulen des Mittelschulund Berufsbildungsamts einen jährlichen Bericht. Dieser beinhaltet
+
 a
 
 eine Evaluation der Abschlüsse,
@@ -1004,7 +1051,6 @@ das Ergebnis der Qualitätsprüfung wiederholt negativ ausgefallen ist.
 
 7. Gewähren von Beiträgen
 Art. 62
-
 Bildungsgänge mit anerkannten Ausbildungsabschlüssen
 1. Grundsatz
 1 Die Beiträge werden pauschal pro Schülerin und Schüler mit stipendienrechtlichem Wohnsitz im Kanton
@@ -1068,7 +1114,7 @@ d
 
 die finanziellen Mittel vorhanden sind.
 
-3 Artikel 62 gilt sinngemäss.
+3 Die Artikel 62 und 63 gelten sinngemäss. [Fassung vom 21. 5. 2014]
 4 Gesuche sind dem Mittelschul- und Berufsbildungsamt einzureichen.
 
 8. Steuerung der Bildungsangebote
@@ -1198,7 +1244,6 @@ orientiert sich dabei an den kantonalen Qualitätsstandards.
 9.1 Allgemeine Bestimmungen
 Art. 70
 Kantonale Anbieterinnen und Anbieter
-
 Der Kanton trägt die Kosten des Leistungsangebots nach Abzug der Beiträge anderer Kantone, der
 Schul- und Kursgebühren sowie weiterer Erlöse.
 Art. 71
@@ -1259,6 +1304,7 @@ Schulpool
 
 Aufgaben und von Spezialaufgaben zur Verfügung gestellt.
 2 Die Grösse des Schulpools berechnet sich in Abhängigkeit des Schulleitungspools.
+
 3 Zur Abgeltung der Klassenleitung wird der Schulpool um die je einer Lektion pro Klasse entsprechenden
 
 Beschäftigungsgradprozente erhöht.
@@ -1278,7 +1324,6 @@ zur Verfügung gestellt.
 2 Das Mittelschul- und Berufsbildungsamt berechnet die Ressourcen des Informatikpools einer Schule
 
 nach der Anzahl unterstützungsberechtigter Informatikgeräte.
-
 3 Mit Bewilligung der Abteilung Mittelschulen des Mittelschul- und Berufsbildungsamts kann die
 
 Schulleitung Ressourcen aus dem Informatikpool für andere Anstellungsformen oder für die Wahrnehmung
@@ -1289,38 +1334,57 @@ Für Aufgaben, die nicht dem Schulleitungspool, dem Schulpool oder dem Informati
 werden können, kann das Mittelschul- und Berufsbildungsamt den Schulen zeitlich befristet einen
 Sonderpool in Beschäftigungsgradprozenten zur Verfügung stellen.
 9.2 Gebühren
-Art. 77
+Art. 77 [Fassung vom 21. 5. 2014]
 Schul- und Kursgebühren
-1 Die Schul- oder Kursgebühren für gymnasiale Bildungsgänge, die spezifisch auf die Bedürfnisse
+1 Die Gebühren für die gymnasialen Bildungsgänge, die besondere Begabungen unterstützen, betragen
 
-Erwachsener ausgerichtet sind, betragen 600 Franken pro Semester.
-2 Die Gebühren für die Vorbereitung auf die Ergänzungsprüfungen im Hinblick auf die Zulassung zu den
+pro Semester
+a
+
+für den Orientierungskurs Gestalten und Kunst 200 Franken,
+
+b
+
+für Gestalten und Kunst an der Berner Fachhochschule 750 Franken,
+
+c
+
+für Musik an der Berner Fachhochschule oder der Swiss Jazz School 750 Franken pro Semester,
+
+d
+
+für Theater 200 Franken.
+
+2 Die Schul- oder Kursgebühren für gymnasiale Bildungsgänge, die spezifisch auf die Bedürfnisse
+
+Erwachsener ausgerichtet sind, betragen 750 Franken pro Semester.
+3 Die Gebühren für die Vorbereitung auf die Ergänzungsprüfungen im Hinblick auf die Zulassung zu den
 
 universitären Hochschulen für Inhaberinnen und Inhaber von Berufsmaturitätsausweisen (Passerelle
 Berufsmaturität–universitäre Hochschule) betragen 1600 Franken [Fassung vom 7. 5. 2008] pro Semester.
-3 Die Gebühren für weitere spezielle Bildungsgänge betragen
+4 Die Gebühren für weitere spezielle Bildungsgänge betragen
 
 a
 
-für Vorbereitungskurse Gestalten 600 Franken pro Semester,
+für Vorbereitungskurse Gestalten 1600 Franken pro Semester,
 
 b
 
 für Vorbereitungskurse Musik 1375 Franken pro Semester, wobei Schülerinnen und Schüler, die
-das 27. Altersjahr erreicht haben, die vollen Kosten tragen,
+das 25. Altersjahr vollendet haben, die vollen Kosten tragen,
 
 c
 
 für Vorbereitungskurse auf Fachhochschulstudiengänge in den Bereichen Technik und
 Informationstechnologie, Architektur, Bau- und Planungswesen 1600 Franken im ersten
-Semester, [Fassung vom 21. 9. 2011]
+Semester,
 
 d
 
 für Vorbereitungskurse auf französischsprachige Fachhochschulstudiengänge im Bereich
-Gesundheit 500 Franken für den ganzen Kurs. [Eingefügt am 21. 9. 2011]
+Gesundheit 500 Franken für den ganzen Kurs.
 
-4 Die Schul- und Kursgebühren werden auf Semesterbeginn fällig. In begründeten Fällen können die
+5 Die Schul- und Kursgebühren werden auf Semesterbeginn fällig. In begründeten Fällen können die
 
 Gebühren zurückerstattet werden.
 Art. 78
@@ -1346,7 +1410,6 @@ Weitere Gebühren
 Für weitere Gebühren gelten die kantonalen Gebührenvorschriften gemäss GebV.
 9.3 Entschädigungen und Spesen
 Art. 81
-
 Kommissionen, Expertinnen und Experten
 1 Die Erziehungsdirektion regelt durch Verordnung die Entschädigungen und Spesen
 
@@ -1384,13 +1447,11 @@ Schülerinnen und Schüler mit stipendien-rechtlichem Wohnsitz ausserhalb des Ka
 Schülerinnen und Schüler mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons im Rahmen der
 verfügbaren Plätze, wenn eine Kostengutsprache der zuständigen öffentlichen Stelle des Wohnsitzkantons
 vorliegt. Für den Besuch von Klassen ausserhalb der Schulpflicht können auch die Schülerinnen und
-Schüler, die gesetzliche Vertretung oder Dritte Kostengutsprache leisten.
-2 Das Schulgeld richtet sich nach den Tarifen des Regionalen Schulabkommens (RSA 2000) der
+Schüler, die Eltern [Fassung vom 21. 5. 2014] oder Dritte Kostengutsprache leisten.
+2 Das Schulgeld richtet sich nach den Tarifen des Regionalen Schulabkommens vom 23. November 2007
 
-Nordwestschweizerischen Erziehungsdirektorenkonferenz [Aufgehoben durch GRB vom 27. 1. 2009
-betreffend den Beitritt zum Regionalen Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und
-Ausrichtung von Beiträgen (RSA 2009); BSG 439.14], wenn
-
+über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009 [ BSG
+439.14]) ,falls [Fassung vom 21. 5. 2014]
 a
 
 mit dem betreffenden Kanton keine Vereinbarung über gegenseitige Schulgeldbeiträge besteht
@@ -1562,6 +1623,7 @@ Maturitätsprüfung und Prüfungswiederholungen nach bisherigem Recht ab.
 2 Wer einen Fachmittelschulbildungsgang nach bisherigem Recht begonnen hat, schliesst diesen samt
 
 Abschlussprüfung und Prüfungswiederholungen nach bisherigem Recht ab.
+
 3 Diese Bestimmung gilt auch für Schülerinnen und Schüler, die Bildungsgänge privater Anbieter mit
 
 anerkanntem Abschluss besuchen.
@@ -1585,7 +1647,6 @@ Berufsberatung (BerV) [BSG 435.111]
 Art. 94
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
-
 1. Maturitätsschulverordnung vom 27. November 1996 (MaSV) (BSG 433.111)
 2. Verordnung vom 5. April 2005 über die kantonalen Fachmittelschulen mit Fachmaturität (FMSV)
 (BSG 433.515)
@@ -1598,10 +1659,11 @@ Bern, 7. November 2007
 Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
-Anhang
+Anhang 1 [Fassung vom 21. 5. 2014]
+zu den Artikeln 32 Absatz 3 und 44 Absatz 2
 1. Kantonale Mittelschulen, geführte Bildungsgänge, Standortgemeinden (Art. 32 Abs. 3)
 Im Kanton besteht folgende regionale Aufteilung der kantonalen Mittelschulen und der angebotenen
-Bildungsgänge
+Bildungsgänge:
 Region
 
 Schulen
@@ -1609,11 +1671,6 @@ Schulen
 Bildungsgänge
 
 Standortgemeinde
-
-BernMittelland
-
-Gymnasium
-Kirchenfeld
 
 Gymnasialer Bildungsgang
 
@@ -1634,54 +1691,41 @@ Gymnasialer Bildungsgang
 
 Münchenbuchsee
 
+Bern-Mittelland Gymnasium
+Kirchenfeld
+
+Filialklassen
+
 Gymnasium
 KönizLerbermatt
 
 Gymnasialer Bildungsgang
 
-Köniz
+Biel-Seeland
 
-Seeland
 Gymnasium
-Biel
+Biel-Seeland
 
 Gymnasialer Bildungsgang
+Biel
 Fachmittelschulbildungsgang
-
-Biel
-
-Gymnasium
-Alpenstrasse
-
-Gymnasialer Bildungsgang
-Biel
 Handelsmittelschulbildungsgang
 gemäss Artikel 63 BerV
-
-Gymnase
-français
-
-Gymnasialer Bildungsgang
-Fachmittelschulbildungsgang
-
-Biel-Seeland
 
 Bienne-Jura
 Bernois
 
-Bienne
+Gymnase
+français
+de Bienne
 
-Filialklassen
-
-Moutier
-
-Gymnase de la Gymnasialer Bildungsgang
-Bienne
-rue des Alpes Handelsmittelschulbildungsgang
+Gymnasialer Bildungsgang
+Biel
+Fachmittelschulbildungsgang
+Handelsmittelschulbildungsgang
 gemäss Artikel 63 BerV
-EmmentalOberaargau
 
-Oberland
+EmmentalOberaargau
 
 Gymnasium
 Burgdorf
@@ -1699,29 +1743,30 @@ Fachmittelschulbildungsgang
 Langenthal
 
 Gymnasium
-Gymnasialer Bildungsgang
 Thun
-Thun-Schadau Handelsmittelschulbildungsgang
-gemäss Artikel 63 BerV
-Gymnasium
-Seefeld
 
 Gymnasialer Bildungsgang
+Thun
 Fachmittelschulbildungsgang
-
-Thun
+Handelsmittelschulbildungsgang
+gemäss Artikel 63 BerV
 
 Gymnasium
 Interlaken
 
 Gymnasialer Bildungsgang
 
+Oberland
+
+Köniz
+
 Interlaken
 
-2. Schulkommissionen (Art. 44 Abs. 2)
+Moutier
 
 Saanen
 
+2. Schulkommissionen (Art. 44 Abs. 2)
 Für die kantonalen Mittelschulen werden die folgenden Schulkommissionen eingesetzt:
 a
 
@@ -1741,15 +1786,17 @@ eine neun Mitglieder zählende Schulkommission für das Gymnasium Köniz-Lerberm
 
 e
 
-eine neun Mitglieder zählende Schulkommission für das Seeland Gymnasium Biel,
+eine neun Mitglieder zählende Schulkommission für das Gymnasium Biel-Seeland, [Fassung vom
+21. 5. 2014]
 
 f
 
-eine sieben Mitglieder zählende Schulkommission für das Gymnasium Alpenstrasse,
+... [Aufgehoben am 21. 5. 2014]
 
 g
 
-eine neun Mitglieder zählende Schulkommission für das Gymnase français,
+eine neun Mitglieder zählende Schulkommission für das Gymnasium français de Bienne,
+[Fassung vom 21. 5. 2014]
 
 h
 
@@ -1763,11 +1810,12 @@ wird,
 
 k
 
-eine sieben Mitglieder zählende Schulkommission für das Gymnasium Thun-Schadau,
+eine sieben Mitglieder zählende Schulkommission für das Gymnasium Thun, [Fassung vom 21. 5.
+2014]
 
 l
 
-eine sieben Mitglieder zählende Schulkommission für das Gymnasium Seefeld,
+... [Aufgehoben am 21. 5. 2014]
 
 m eine sieben Mitglieder zählende Schulkommission für das Gymnasium Interlaken.
 Anhang 2
@@ -1778,6 +1826,7 @@ BAG 08–9, in Kraft am 1. 8. 2008
 BAG 08–57, in Kraft am 1. 8. 2008
 17.6.2009 V
 BAG 09–69, in Kraft am 1. 8. 2009
+
 21.9.2011 V
 BAG 11–108, in Kraft am 1. 1. 2012
 Übergangsbestimmungen
@@ -1788,3 +1837,26 @@ Maturitätskommission und der Kantonalen Prüfungskommission Fachmittelschulen w
 
 Die aufgrund dieser Änderung nötige Ergänzung der Kantonalen Prüfungskommission
 Fachmittelschulen wird auf den 1. Januar 2012 vorgenommen.
+
+21.5.2014 V
+BAG 14–52, in Kraft am 1. 8. 2014
+Übergangsbestimmungen
+1. Die bisherigen Schulkommissionen des Seeland Gymnasiums Biel, des Gymnase français de
+Bienne, des Gymnasiums Alpenstrasse, des Gymnasiums Thun-Schadau und des Gymnasiums
+Seefeld werden auf den 31. Juli 2014 aufgelöst.
+2. Die Schulkommissionen des Gymnasiums Biel-Seeland, des Gymnase français de Bienne und
+des Gymnasiums Thun werden auf den 1. August 2014 erstmals gemäss dieser Änderung
+ernannt. Die erste Amtsdauer beträgt ein Jahr. Die darauf folgende Erneuerung auf den 1.
+August 2015 wird nicht an die Amtszeitbeschränkung gemäss Artikel 2 Absatz 2 angerechnet.
+Hingegen werden die Amtsdauererneuerungen, welche diese Mitglieder in den
+Schulkommissionen der jeweiligen Vorgängerschulen angenommen haben (auch die Erneuerung
+für die letzte, verkürzte Amtsdauer), an die Amtszeitbeschränkung gemäss Artikel 2 Absatz 2 für
+die neuen Schulkommissionen angerechnet.
+3. Die laufenden gymnasialen Bildungsgänge können mit den bisherigen Schwerpunktfächern
+beendet werden. Die laufenden zweisprachigen Bildungsgänge Deutsch–Englisch können nach
+dem bisherigen Recht beendet werden.
+4. Artikel 58 gilt für Anerkennungsgesuche, die ab dem Zeitpunkt des Inkrafttretens dieser
+Änderung eingereicht werden.
+5. Schülerinnen und Schüler, die am 31. Juli 2014 für einen gymnasialen Bildungsgang
+eingeschrieben sind, der spezifisch auf die Bedürfnisse Erwachsener ausgerichtet ist, zahlen für
+das Schuljahr 2014/2015 Schul- oder Kursgebühren gemäss dem bisherigen Recht.
