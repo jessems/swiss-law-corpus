@@ -3,279 +3,110 @@ jurisdiction: "JU"
 number: "521.11"
 title: "Ordonnance sur la protection de la population et la protection civile"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/50754/fr"
+version: "2014-08-01"
+source: "https://www.lexfind.ch/tolv/50757/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9594"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-521.11
+Ordonnance sur la protection de la population et la protection civile (OPCi)
 
-Ordonnance
-sur la protection de la population et la protection civile (OPCi)
-du 21 août 2007
+du 1er juillet 2014
 
 Le Gouvernement de la République et Canton du Jura,
-vu les articles 5, alinéa 3, lettre a, 27, alinéa 2, 30, alinéa 3, et 45 de la loi du
-13 décembre 2006 sur la protection de la population et la protection civile
-(LPCi)1),
+
+vu les articles 5, alinéa 3, lettre a, 27, alinéa 2, 30, alinéa 3, et 45 de la loi du 13 décembre 2006 sur la protection de la population et la protection civile (LPCi)[^1],
+
 arrête :
 
-CHAPITRE PREMIER : Généralités
-Objet
+# CHAPITRE PREMIER : Généralités
 
-Article premier La présente ordonnance règle les modalités d'application de
-la loi sur la protection de la population et la protection civile.
+###### Article premier Objet
 
-Terminologie
+La présente ordonnance règle les modalités d'application de la loi sur la protection de la population et la protection civile.
 
-Art. 2 Les termes utilisés dans la présente ordonnance pour désigner des
-personnes s'appliquent indifféremment aux femmes et aux hommes.
-CHAPITRE II : Protection de la population
+###### Art. 2 Terminologie
 
-Organes de
-conduite
-a) EMCC, ORCA
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Art. 3 L'état-major cantonal de conduite (EMCC) et l'organisation en cas de
-catastrophe (ORCA) sont composés des groupes suivants :
-a) la délégation gouvernementale, composée de trois représentants du
-Gouvernement;
-b) l'état-major;
-c) le groupe opérations;
-d) le groupe protection;
-e) le groupe logistique.
+# CHAPITRE II : Protection de la population
 
-Nomination
+###### Art. 3 Organes de conduite a) EMCC, ORCA
 
-Art. 4 Les membres de l'EMCC et de l'ORCA sont nommés par le
-Gouvernement pour la durée de la législature.
+L'état-major cantonal de conduite (EMCC) et l'organisation en cas de catastrophe (ORCA) sont composés des divisions suivantes :
 
-Instruction et
-exercices
+- a) délégation gouvernementale, composée de trois représentants du Gouvernement;
+- b) état-major;
+- c) opération;
+- d) renseignements;
+- e) sauvetage/assistance;
+- f) santé publique;
+- g) services scientifiques;
+- h) logistique;
+- i) services spéciaux.
 
-Art. 5 Les modalités de l'instruction donnée aux membres des organes de
-conduite et des exercices auxquels ils sont astreints sont au besoin réglées
-par une directive du Gouvernement.
+###### Art. 4 Nomination
 
-1
+Les membres de l'EMCC et de l'ORCA sont nommés par le Gouvernement pour la durée de la législature.
 
-521.11
+###### Art. 5 Instruction et exercices
 
-Indemnisation
-a) EMCC et
-ORCA
+Les modalités de l'instruction donnée aux membres des organes de conduite et des exercices auxquels ils sont astreints sont au besoin réglées par une directive du Gouvernement.
 
-Art. 6 Les membres de l'EMCC et de l'ORCA qui ne font pas partie de
-l'administration cantonale sont indemnisés conformément à l’ordonnance
-concernant la durée des mandats et les indemnités journalières et de
-déplacement des membres de commissions cantonales2).
+###### Art. 6 Indemnisation des membres de l’EMCC et de l’ORCA
 
-b) Organisations
-partenaires
+Les membres de l'EMCC et de l'ORCA qui ne font pas partie de l'administration cantonale sont indemnisés conformément à l’ordonnance concernant la durée des mandats et les indemnités journalières et de déplacement des membres de commissions cantonales[^2].
 
-Art. 7 Les organisations partenaires indemnisent leurs membres et leur
-personnel conformément à la législation qui les régit.
+###### Art. 7 Réquisitions
 
-Réquisitions
+Lorsqu'il est procédé à des réquisitions, l'indemnité à verser est fixée conformément aux règles régissant les organes qui ordonnent les réquisitions. A défaut, la législation fédérale relative aux réquisitions ordonnées par l'armée et la protection civile est applicable par analogie.
 
-Art. 8 Lorsqu'il est procédé à des réquisitions, l'indemnité à verser est fixée
-conformément aux règles régissant les organes qui ordonnent les réquisitions.
-A défaut, la législation fédérale relative aux réquisitions ordonnées par l'armée
-et la protection civile est applicable par analogie.
-CHAPITRE II : Protection civile
+# CHAPITRE III : Protection civile
 
-Office de la
-sécurité et de
-la protection
+###### Art. 8 Commission PCi Jura
 
-Art. 9 Sont rattachées à l'Office de la sécurité et de la protection au moins :
-a) une section sanitaire, et
-b) une section protection des biens culturels.
-2
+<sup>1</sup> La commission de la protection civile (Commission PCi Jura) est composée de huit à dix membres nommés par le Gouvernement, à savoir :
 
-Chaque section est en principe composée de vingt personnes.
+-  le chef du Département des Finances, de la Justice et de la Police;
+-  le chef de la Section de la protection de la population et de la sécurité;
+-  un représentant du Service de la santé publique;
+-  un représentant de l’Etablissement cantonal d’assurance immobilière et de prévention;
+-  trois maires, issus de chaque district, proposés par l'Association des communes jurassiennes;
+-  le commandant de l'organisation de la protection civile (dénommée ci-après : "OPC Jura"), qui siège avec voix consultative.
 
-Autorités
-régionales de
-surveillance
+<sup>2</sup> La commission est présidée par le chef du Département. Le secrétariat est assuré par le commandant de l’OPC Jura.
 
-Art. 10 Il est constitué une autorité de surveillance pour chaque organisation
-régionale de la protection civile (OPC).
+<sup>3</sup> Elle peut au besoin inviter à ses séances, en fonction des objets traités, des représentants d’autres services de l’Etat.
 
-Composition
+<sup>4</sup> Les membres qui ne font pas partie de l'administration cantonale sont indemnisés conformément à l’ordonnance concernant la durée des mandats et les indemnités journalières et de déplacement des membres de commissions cantonales[^2].
 
-Art. 11 1 Les autorités régionales de surveillance sont composées de cinq
-membres choisis en principe parmi les maires et désignés par les
-associations de maires ou par les organismes qui en tiennent lieu.
-2
+###### Art. 9 OPC Jura a) Structure
 
-Les membres sont indemnisés par l'association ou l'organisme qui les
-désigne.
+L’OPC Jura comprend au moins :
 
-OPC
-a) Nombre et
-délimitation
-territoriale
+- a) un état-major;
+- b) une structure « commandement »;
+- c) une conduite opérationnelle;
+- d) une section « protection des biens culturels »;
+- e) une section « maintien de la valeur »;
+- f) des sections « assistance »;
+- g) des sections « sauvetage ».
 
-Art. 12 1 Il est constitué trois OPC pour l'ensemble du territoire cantonal.
+###### Art. 10 b) Equipements et moyens d'intervention
 
-b) Structure
+<sup>1</sup> Les équipements et moyens d'intervention appartenant aux anciens OPC au moment de l'entrée en vigueur de la présente ordonnance et celui distribué par la Section de la protection de la population et de la sécurité deviennent propriété du Canton.
 
-Art. 13 1 Chaque OPC comprend au moins :
+<sup>2</sup> La Section de la protection de la population et de la sécurité décide de leur localisation.
 
-2
+# CHAPITRE IV : Disposition finale
 
-Le rattachement de chaque commune à une OPC est défini dans l'annexe à
-la présente ordonnance.
+###### Art. 11 Entrée en vigueur
 
-a) une section état-major;
-2
+La présente ordonnance entre en vigueur le 1er août 2014.
 
-521.11
-b) une section assistance;
-c) deux sections sauvetage.
-2
+Delémont, le 1er juillet 2014
 
-c) Equipements
-et moyens
-d'intervention
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Charles Juillard Le chancelier : Jean-Christophe Kübler
 
-Chaque section est composée en principe de trente-cinq personnes.
-
-Art. 14 1 Les équipements et moyens d'intervention appartenant aux
-communes au moment de l'entrée en vigueur de la présente ordonnance et
-celui distribué par l'Office de la sécurité et de la protection devient propriété
-des OPC.
-2
-
-L'Office de la sécurité et de la protection décide de leur localisation,
-d'entente avec les OPC.
-Entretien des
-ouvrages de
-protection
-
-Art. 15 1 Chaque commune peut créer un détachement pour l'entretien des
-ouvrages de protection (abris publics et constructions protégées). Elles
-peuvent se regrouper à cet effet.
-2
-
-Les personnes incorporées sont instruites par l'Office de la sécurité et de la
-protection.
-3
-
-Elles sont assimilées à des personnes astreintes à la protection civile.
-
-CHAPITRE III : Disposition finale
-Entrée en
-vigueur
-
-Art. 16 La présente ordonnance entre en vigueur le 1er janvier 2008.
-Delémont, le 21 août 2007
-
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Laurent Schaffter
-Le chancelier : Sigismond Jacquod
-
-1)
-2)
-
-RSJU 521.1
-RSJU 172.356
-
-3
-
-521.11
-
-Annexe : Délimitation territoriale des OPC
-OPC de Delémont
-Bassecourt
-Boécourt
-Bourrignon
-Châtillon
-Corban
-Courchapoix
-Courfaivre
-Courrendlin
-Courroux
-Courtételle
-Delémont
-Develier
-Ederswiler
-Glovelier
-Mervelier
-Mettembert
-Montsevelier
-Movelier
-Pleigne
-Rebeuvelier
-Rossemaison
-Saulcy
-Soulce
-Soyhières
-Undervelier
-Vellerat
-Vermes
-Vicques
-
-OPC des FranchesMontagnes
-Le Bémont (JU)
-Les Bois
-Les Breuleux
-La Chaux-des-Breuleux
-Les Enfers
-Les Genevez (JU)
-Goumois
-Lajoux (JU)
-Montfaucon
-Montfavergier
-Muriaux
-Le Noirmont
-Le Peuchapatte
-Les Pommerats
-Saignelégier
-Saint-Brais
-Soubey
-
-OPC de Porrentruy
-Alle
-Asuel
-Beurnevésin
-Boncourt
-Bonfol
-Bressaucourt
-Buix
-Bure
-Charmoille
-Chevenez
-Coeuve
-Cornol
-Courchavon
-Courgenay
-Courtedoux
-Courtemaîche
-Damphreux
-Damvant
-Epauvillers
-Epiquerez
-Fahy
-Fontenais
-Fregiécourt
-Grandfontaine
-Lugnez
-Miécourt
-Montenol
-Montignez
-Montmelon
-Ocourt
-Pleujouse
-Porrentruy
-Réclère
-Roche-d’Or
-Rocourt
-Saint-Ursanne
-Seleute
-Vendlincourt
-
-4
+[^1]: RSJU 521.1
+[^2]: RSJU 172.356
