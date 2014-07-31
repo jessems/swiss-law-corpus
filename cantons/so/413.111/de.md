@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.111"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/413.111/versions/4231/show_as_json"
+version: "2014-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/413.111/versions/4321/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16242"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Volksschulgesetz
 
-Vom 14.09.1969 (Stand 01.01.2014)
+Vom 14.09.1969 (Stand 01.08.2014)
 
 Der Kantonsrat von Solothurn
 
@@ -230,11 +230,7 @@ beschliesst:
 
 ###### § 20<sup>bis</sup>\* …
 
-###### § 21 Nachobligatorisches Schuljahr\*
-
-<sup>1</sup> Die Schulträger können ein fakultatives zwölftes Schuljahr führen.\*
-
-<sup>2</sup> …\*
+###### § 21\* …\*
 
 ###### § 22\* Absenzen und Dispensationen\*
 
@@ -393,7 +389,7 @@ beschliesst:
 - a) die besondere kognitive Leistungsfähigkeit fördern (Begabungsförderung);
 - b) Schüler mit speziellem Förderbedarf unterstützen (schulische Heilpädagogik);
 - c) die Sprachentwicklung, Kommunikation und Bewegung fördern (Logopädie und Psychomotorik);
-- d) die Integration von fremdsprachigen Schülern unterstützen (Deutsch für Fremdsprachige);
+- d)\* die Integration von fremdsprachigen Schülern unterstützen (Deutsch als Zweitsprache);
 - e) zugezogene Schüler im Bereich der Frühfremdsprachen unterstützen;
 - f) regionale Kleinklassen für Schüler mit besonderen Bedürfnissen anbieten, die vorübergehend nicht im Rahmen der Regelschulklasse geschult werden können.
 
@@ -401,19 +397,37 @@ beschliesst:
 
 ###### § 36<sup>bis</sup>\* Anordnung
 
-<sup>1</sup> Im Kindergarten und in der Primarschule ordnet der Schulleiter die Spezielle Förderung an. Sollen die Förderungsmassnahmen insgesamt länger als zwei Jahre dauern, holt er zuvor bei der durch die kantonale Aufsichtsbehörde bezeichneten Fachstelle einen Abklärungsbericht ein.
+<sup>1</sup> Der Schulleiter ordnet die Spezielle Förderung an. Dauern die Fördermassnahmen insgesamt länger als zwei Jahre, holt er vor einer Verlängerung bei der durch die kantonale Aufsichtsbehörde bezeichneten Fachstelle einen Abklärungsbericht ein.\*
 
-<sup>2</sup> In der Sekundarschule ordnet eine von der kantonalen Aufsichtsbehörde bezeichnete Fachstelle die Spezielle Förderung an.
+<sup>2</sup> …\*
 
-<sup>3</sup> Die Förderungsmassnahmen sind mit den Inhabern der elterlichen Sorge abzusprechen, schriftlich festzuhalten und zu begründen.
+<sup>3</sup> Die Fördermassnahmen sind mit den Inhabern der elterlichen Sorge abzusprechen, schriftlich festzuhalten und zu begründen.\*
 
 ###### § 36<sup>ter</sup>\* Kosten
 
-<sup>1</sup> Der Kanton trägt die Kosten für die Massnahmen nach § 36 Absatz 2 Buchstabe c.
+<sup>1</sup> …\*
 
-<sup>2</sup> Die Kosten der übrigen Förderungsmassnahmen tragen die Einwohnergemeinden.
+<sup>2</sup> Die Schulträger tragen die Kosten der Fördermassnahmen nach § 36 Absatz 2 Buchstaben a–e.\*
 
 <sup>3</sup> Der Kanton subventioniert die Gemeindeleistungen nach der Klassifikation zur Berechnung der Staatsanteile an den Lehrerbesoldungen.
+
+###### § 36<sup>quater</sup>\* Regionale Kleinklassen
+
+<sup>1</sup> Der Kanton führt die regionalen Kleinklassen.
+
+<sup>2</sup> Ziel der Förderung in der regionalen Kleinklasse ist die Reintegration in eine Regelschulklasse.
+
+<sup>3</sup> Der Schulleiter beantragt die Aufnahme in die regionale Kleinklasse bei der kantonalen Aufsichtsbehörde.
+
+<sup>4</sup> Die kantonale Aufsichtsbehörde entscheidet über die Aufnahme nach folgenden Kriterien:
+
+- a) Zielvereinbarung mit den Inhabern der elterlichen Sorge;
+- b) Abklärung durch die von der kantonalen Aufsichtsbehörde bezeichneten Fachstelle;
+- c) Kapazität der regionalen Kleinklasse.
+
+<sup>5</sup> Die Schüler verbleiben administrativ in der Regelschule.
+
+<sup>6</sup> Der Kanton trägt die Kosten.
 
 ## 3.2. Sonderpädagogik\*
 
@@ -1030,6 +1044,12 @@ Im Streitfall entscheidet die kantonale Schätzungskommission über den Wert des
 
 <sup>4</sup> Der Regierungsrat legt den Stichtag und die Zuständigkeit für den Vollzug fest.
 
+## 7.6. Übergangsbestimmung zur Teilrevision vom 27. Februar 2013\*
+
+###### § 102\* Nachobligatorisches Schuljahr
+
+<sup>1</sup> Die Schulträger, welche 2013/2014 ein fakultatives zwölftes Schuljahr geführt haben, dürfen ein solches auch noch in den Schuljahren 2014/2015 und 2015/2016 anbieten.
+
 Inkrafttreten am 15. April 1970.
 
 § 53 Absatz 2 am 16. September 1969.
@@ -1334,6 +1354,16 @@ GS 84, 361
 | 04.09.2012 | 01.01.2014 | § 87<sup>ter</sup> Abs. 2 | geändert | GS 2012, 57 |
 | 04.09.2012 | 01.01.2014 | Titel 7.5. | eingefügt | GS 2012, 57 |
 | 04.09.2012 | 01.01.2014 | § 101 | eingefügt | GS 2012, 57 |
+| 27.02.2013 | 01.08.2014 | § 21 | aufgehoben | GS 2013, 7 |
+| 27.02.2013 | 01.08.2014 | Titel 7.6. | eingefügt | GS 2013, 7 |
+| 27.02.2013 | 01.08.2014 | § 102 | eingefügt | GS 2013, 7 |
+| 25.06.2014 | 01.08.2014 | § 36 Abs. 2, d) | geändert | GS 2014, 27 |
+| 25.06.2014 | 01.08.2014 | § 36<sup>bis</sup> Abs. 1 | geändert | GS 2014, 27 |
+| 25.06.2014 | 01.08.2014 | § 36<sup>bis</sup> Abs. 2 | aufgehoben | GS 2014, 27 |
+| 25.06.2014 | 01.08.2014 | § 36<sup>bis</sup> Abs. 3 | geändert | GS 2014, 27 |
+| 25.06.2014 | 01.08.2014 | § 36<sup>ter</sup> Abs. 1 | aufgehoben | GS 2014, 27 |
+| 25.06.2014 | 01.08.2014 | § 36<sup>ter</sup> Abs. 2 | geändert | GS 2014, 27 |
+| 25.06.2014 | 01.08.2014 | § 36<sup>quater</sup> | eingefügt | GS 2014, 27 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1401,6 +1431,7 @@ GS 84, 361
 | § 20<sup>bis</sup> | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
 | § 20<sup>bis</sup> | 16.05.2007 | 01.08.2011 | aufgehoben | GS 102, 124 |
 | § 21 | 10.03.2010 | 01.08.2012 | Sachüberschrift geändert | GS 105, 49 |
+| § 21 | 27.02.2013 | 01.08.2014 | aufgehoben | GS 2013, 7 |
 | § 21 Abs. 1 | 10.03.2010 | 01.08.2012 | geändert | GS 105, 49 |
 | § 21 Abs. 2 | 10.03.2010 | 01.08.2012 | aufgehoben | GS 105, 49 |
 | § 22 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
@@ -1471,10 +1502,17 @@ GS 84, 361
 | § 36 Abs. 1, b) | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
 | § 36 Abs. 1, c) | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
 | § 36 Abs. 2 | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
+| § 36 Abs. 2, d) | 25.06.2014 | 01.08.2014 | geändert | GS 2014, 27 |
 | § 36 Abs. 3 | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
 | § 36 Abs. 3 | 24.01.2012 | 01.08.2012 | aufgehoben | GS 2012, 5 |
 | § 36<sup>bis</sup> | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
+| § 36<sup>bis</sup> Abs. 1 | 25.06.2014 | 01.08.2014 | geändert | GS 2014, 27 |
+| § 36<sup>bis</sup> Abs. 2 | 25.06.2014 | 01.08.2014 | aufgehoben | GS 2014, 27 |
+| § 36<sup>bis</sup> Abs. 3 | 25.06.2014 | 01.08.2014 | geändert | GS 2014, 27 |
 | § 36<sup>ter</sup> | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
+| § 36<sup>ter</sup> Abs. 1 | 25.06.2014 | 01.08.2014 | aufgehoben | GS 2014, 27 |
+| § 36<sup>ter</sup> Abs. 2 | 25.06.2014 | 01.08.2014 | geändert | GS 2014, 27 |
+| § 36<sup>quater</sup> | 25.06.2014 | 01.08.2014 | eingefügt | GS 2014, 27 |
 | Titel 3.2. | 26.11.2006 | 01.08.2011 | eingefügt | GS 101, 227 |
 | Titel 3.2. | 16.05.2007 | 01.01.2008 | geändert | - |
 | Titel 3.2.1. | 26.11.2006 | 01.08.2011 | geändert | GS 101, 227 |
@@ -1633,6 +1671,8 @@ GS 84, 361
 | § 100 | 24.01.2012 | 01.08.2012 | eingefügt | GS 2012, 5 |
 | Titel 7.5. | 04.09.2012 | 01.01.2014 | eingefügt | GS 2012, 57 |
 | § 101 | 04.09.2012 | 01.01.2014 | eingefügt | GS 2012, 57 |
+| Titel 7.6. | 27.02.2013 | 01.08.2014 | eingefügt | GS 2013, 7 |
+| § 102 | 27.02.2013 | 01.08.2014 | eingefügt | GS 2013, 7 |
 
 [^1]: BGS 126.3.
 [^2]: Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
