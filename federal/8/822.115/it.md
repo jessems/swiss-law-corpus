@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/692"
 title: "Ordinanza 5 del 28 settembre 2007 concernente la legge sul lavoro (Ordinanza sulla protezione dei giovani lavoratori, OLL 5)"
 short: "OLL 5"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/692/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-692-20130101-it-pdf-a.pdf"
+version: "2014-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/692/20140801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-692-20140801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la legge sul lavoro
 822.115
 
 (Ordinanza sulla protezione dei giovani lavoratori, OLL 5)
-del 28 settembre 2007 (Stato 1° gennaio 2013)
+del 28 settembre 2007 (Stato 1° agosto 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 40 della legge del 13 marzo 19641 sul lavoro (LL),
@@ -78,17 +78,52 @@ formazione e la sicurezza dei giovani come anche il loro sviluppo psicofisico.
 stabilisce quali lavori, in base all’esperienza e allo stato della tecnica, sono da considerare pericolosi. In quest’ambito tiene conto del fatto che i giovani, a causa della
 scarsa esperienza o formazione, non hanno una consapevolezza dei pericoli e una
 capacità di proteggersi da essi pari a quelle degli adulti.
-4 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)4 può,
+4 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI) può,
 
-d’intesa con la Segreteria di Stato dell’economia (SECO), prevedere, segnatamente
-con ordinanze sulla formazione, deroghe per i giovani di età superiore ai 16 anni se
-ciò è necessario al raggiungimento degli obiettivi della formazione professionale di
-base o alla frequentazione di corsi riconosciuti dall’autorità. Esso stabilisce le misure necessarie in materia di sicurezza del lavoro e di protezione della salute.
-5 La SECO può inoltre accordare autorizzazioni eccezionali (permessi individuali) se
+d’intesa con la Segreteria di Stato dell’economia (SECO), prevedere, con ordinanze
+in materia di formazione, deroghe per i giovani di età superiore ai 15 anni se ciò è
+necessario al raggiungimento degli obiettivi della formazione professionale di base o
+alla frequentazione di corsi riconosciuti dalle autorità. Le organizzazioni del mondo
+del lavoro definiscono, nell’allegato ai piani di formazione, misure di accompagnamento concernenti la sicurezza sul lavoro e la protezione della salute. A tal fine
+consultano preventivamente uno specialista della sicurezza sul lavoro conformemente all’ordinanza del 25 novembre 19964 sulla qualifica degli specialisti della
+sicurezza sul lavoro.5
+5 L’impiego di giovani per lavori pericolosi ai sensi della legislazione sul lavoro e
 
-ciò è necessario al raggiungimento degli obiettivi della formazione professionale di
-base o di corsi riconosciuti dalle autorità.
+della legislazione sull’assicurazione contro gli infortuni, necessario al raggiungimento degli obiettivi della formazione professionale di base o alla frequentazione di
+corsi riconosciuti dalle autorità, dev’essere parte integrante dell’autorizzazione per
+formare apprendisti di cui all’articolo 20 capoverso 2 LFPr6. Prima di rilasciare
+l’autorizzazione, l’ufficio cantonale della formazione professionale sente l’ispettorato cantonale del lavoro.7
+6 La SECO può accordare autorizzazioni nei singoli casi (permessi individuali) che
+
+esulano dalle deroghe previste nel capoverso 4, se ciò è necessario al raggiungimento degli obiettivi della formazione professionale di base o alla frequentazione di
+corsi riconosciuti dalle autorità.8
+
+3
+
+4
+5
+6
+7
+8
+
+2
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+RS 822.116
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014
+(RU 2014 2241).
+RS 412.10
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014
+(RU 2014 2241).
+Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2241).
+
+O sulla protezione dei giovani lavoratori
+
 Art. 5
+
+822.115
 
 Servizio dei clienti in aziende di divertimenti, alberghi,
 ristoranti e caffè
@@ -103,30 +138,9 @@ alberghi, ristoranti e caffè. L’occupazione può tuttavia essere autorizzata 
 di una formazione professionale di base o di programmi organizzati, a scopo di
 orientamento professionale, dalle imprese, dalle organizzazioni del mondo del
 lavoro con responsabilità in materia di formazione e di esame, da enti incaricati
-dell’orientamento professionale o da enti responsabili di attività giovanili extrascolastiche, conformemente alla legge federale del 6 ottobre 19895 per la promozione
+dell’orientamento professionale o da enti responsabili di attività giovanili extrascolastiche, conformemente alla legge federale del 6 ottobre 19899 per la promozione
 delle attività giovanili extrascolastiche.
-
-3
-
-4
-
-5
-
-2
-
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
-con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
-con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-RS 446.1
-
-O sulla protezione dei giovani lavoratori
-
 Art. 6
-
-822.115
 
 Lavoro nelle sale da cinema, nei circhi e nelle aziende di spettacolo
 (art. 29 cpv. 3 LL)
@@ -161,8 +175,18 @@ sviluppo psicofisico e non ne pregiudichino la frequenza e le prestazioni scolas
 I giovani di età superiore ai 13 anni possono essere impiegati segnatamente nell’ambito di programmi organizzati a scopi di orientamento professionale da parte di
 aziende, di organizzazioni del mondo del lavoro con responsabilità in materia di
 formazione e di esame, di enti incaricati dell’orientamento professionale o di enti
+9
+
+RS 446.1
+
+3
+
+822.115
+
+Tutela dei lavoratori
+
 responsabili di attività giovanili extrascolastiche, conformemente alla legge federale
-del 6 ottobre 19896 per la promozione delle attività giovanili extrascolastiche.
+del 6 ottobre 198910 per la promozione delle attività giovanili extrascolastiche.
 
 Sezione 3:
 Occupazione di giovani di età inferiore ai 15 anni prosciolti
@@ -173,17 +197,7 @@ Art. 9
 1 Se il diritto cantonale prevede il proscioglimento dall’obbligo scolastico prima del
 
 quindicesimo anno d’età o l’esclusione provvisoria dalle lezioni, l’autorità cantonale
-può autorizzare nel singolo caso l’occupazione regolare di giovani che hanno com6
-
-RS 446.1
-
-3
-
-822.115
-
-Tutela dei lavoratori
-
-piuto i 14 anni nell’ambito della formazione professionale di base o di un programma di promozione delle attività giovanili extrascolastiche.
+può autorizzare nel singolo caso l’occupazione regolare di giovani che hanno compiuto i 14 anni nell’ambito della formazione professionale di base o di un programma di promozione delle attività giovanili extrascolastiche.
 2 L’autorità cantonale può accordare un’autorizzazione soltanto se un certificato
 
 medico attesta che lo stato di salute del giovane gli consente di esercitare un’occupazione regolare prima del compimento dei 15 anni e che la prevista attività non
@@ -207,6 +221,11 @@ scolastico
 
 La durata massima del lavoro per i giovani di età superiore ai 13 anni soggetti
 all’obbligo scolastico è la seguente:
+
+10
+
+4
+
 a.
 
 durante il periodo scolastico: tre ore al giorno e nove ore alla settimana;
@@ -218,7 +237,13 @@ pratica di orientamento professionale: otto ore al giorno e 40 ore alla settiman
 dopo cinque ore di lavoro; la durata del periodo di pratica di orientamento
 professionale è di due settimane.
 
+RS 446.1
+
+O sulla protezione dei giovani lavoratori
+
 Art. 12
+
+822.115
 
 Autorizzazione eccezionale del lavoro notturno
 (art. 17 cpv. 5 e 31 cpv. 4 LL)
@@ -242,13 +267,6 @@ l’occupazione notturna non pregiudica la frequenza della scuola professionale.
 
 2 Se nell’azienda l’inizio del lavoro diurno è fissato alle ore 05.00, questo orario vale
 anche per i giovani come lavoro diurno.
-
-4
-
-O sulla protezione dei giovani lavoratori
-
-822.115
-
 3 Le visite e la consulenza mediche sono obbligatorie per i giovani impiegati rego-
 
 larmente o periodicamente durante la notte. I costi sono a carico del datore di lavoro.
@@ -290,14 +308,19 @@ su due.
 lavoro domenicale regolare o periodico è soggetto all’autorizzazione della
 SECO, il lavoro domenicale temporaneo fino a sei domeniche per anno civile, a
 quella dell’autorità cantonale.
+
+5
+
+822.115
 Art. 14
+
+Tutela dei lavoratori
 
 Esenzione dall’obbligo di autorizzazione per il lavoro notturno o
 domenicale nell’ambito della formazione professionale di base
 (art. 31 cpv. 4 LL)
 
-Tenendo conto delle condizioni previste dagli articoli 12 capoverso 1 e 13 capoverso
-1 il DEFR stabilisce, dopo aver consultato le parti sociali:
+Tenendo conto delle condizioni previste dagli articoli 12 capoverso 1 e 13 capoverso 1 il DEFR stabilisce, dopo aver consultato le parti sociali:
 a.
 
 per quali formazioni professionali di base non è necessario richiedere
@@ -313,19 +336,14 @@ Art. 15
 Deroga al divieto del lavoro serale e domenicale
 (art. 30 cpv. 2 lett. b e 31 cpv. 4 LL)
 
-1 I giovani possono essere impiegati eccezionalmente fino alle ore 23.00 e la domenica in caso di eventi culturali, artistici o sportivi che si tengono solo di sera o la
+1 I giovani possono essere impiegati eccezionalmente fino alle ore 23.00 e la dome-
+
+nica in caso di eventi culturali, artistici o sportivi che si tengono solo di sera o la
 domenica.
-
-5
-
-822.115
-
-Tutela dei lavoratori
-
 2 Le
 
 aziende delle regioni turistiche di cui all’articolo 25 dell’ordinanza 2 del
-10 maggio 20007 concernente la legge sul lavoro possono impiegare giovani al di
+10 maggio 200011 concernente la legge sul lavoro possono impiegare giovani al di
 fuori dell’ambito della formazione professionale durante 26 domeniche per anno
 civile. Le domeniche possono essere ripartite in modo irregolare sull’arco dell’anno.
 Art. 16
@@ -352,6 +370,16 @@ ore 22.00.
 
 la formazione professionale di base, fatta eccezione dei casi in cui la loro collaborazione è necessaria per correggere disfunzioni d’esercizio dovute a forza maggiore.
 
+11
+
+6
+
+RS 822.112
+
+O sulla protezione dei giovani lavoratori
+
+822.115
+
 Sezione 5: Certificato medico
 (art. 29 cpv. 4 LL)
 
@@ -363,16 +391,6 @@ riserve, a svolgere il lavoro previsto.
 2 Sono fatte salve le prescrizioni cantonali più rigorose concernenti i certificati e gli
 
 esami medici.
-
-7
-
-6
-
-RS 822.112
-
-O sulla protezione dei giovani lavoratori
-
-822.115
 
 Sezione 6:
 Obbligo del datore di lavoro di informare e istruire i giovani lavoratori
@@ -404,9 +422,18 @@ Collaborazione tra la SECO, la SEFRI e la SUVA
 
 infortuni (SUVA) collaborano per tutte le questioni relative alla protezione della
 salute e della sicurezza dei giovani in formazione.
-2 La SEFRI consulta la SECO per l’elaborazione di ordinanze sulla formazione e di
 
-piani di formazione.
+7
+
+822.115
+
+Tutela dei lavoratori
+
+2 La SEFRI consulta la SECO per l’elaborazione di ordinanze in materia di forma-
+
+zione e prima di approvare i piani di formazione; la SECO chiede un parere alla
+SUVA ed eventualmente ad altre organizzazioni specializzate nell’ambito della
+sicurezza sul lavoro e della protezione della salute.12
 3 La SECO consulta la SEFRI per l’elaborazione delle ordinanze di cui agli articoli 4
 
 capoverso 3 e 14.
@@ -416,21 +443,66 @@ Art. 22
 
 Abrogazione del diritto vigente
 
-...8
+L’ordinanza 1 del 10 maggio 2000136 concernente la legge sul lavoro è modificata
+come segue:
+…14
+Art. 22a15
+
+Disposizioni transitorie della modifica del 25 giugno 2014
+
+1 Le competenti organizzazioni del mondo del lavoro provvedono affinché entro tre
+
+anni dall’entrata in vigore della modifica del 25 giugno 2014 della presente ordinanza siano definite misure di accompagnamento concernenti la sicurezza sul lavoro
+e la protezione della salute ai sensi dell’articolo 4 capoverso 4 e che tali misure siano
+approvate dalla SEFRI. Se alla scadenza di tale termine non sono state definite né
+approvate misure di accompagnamento, non si possono più impiegare giovani ai
+sensi dell’articolo 4 capoverso 4 nella formazione professionale di base interessata.
+2 Gli uffici cantonali della formazione professionale riesaminano, entro due anni
+
+dall’approvazione delle misure di accompagnamento di cui al capoverso 1, le autorizzazioni per formare apprendisti già rilasciate ai sensi dell’articolo 20 capoverso 2
+LFPr16. Fino alla conclusione di questo riesame si applica il diritto previgente. Se,
+alla scadenza del termine di riesame di due anni, un’azienda non dispone di un’autorizzazione per formare apprendisti aggiornata, essa non può più impiegare giovani ai
+sensi dell’articolo 4 capoverso 4 nella formazione professionale di base interessata.
+3 Concludono la formazione professionale di base secondo il diritto previgente i
+
+giovani che soddisfano una delle due condizioni seguenti:
+a.
+
+12
+13
+14
+15
+16
+
+8
+
+hanno iniziato una formazione professionale di base senza che entro il termine di cui al capoverso 1 siano state approvate le misure di accompagnamento di cui all’articolo 4 capoverso 4;
+
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014
+(RU 2014 2241).
+RS 822.111
+Le mod. possono essere consultate alla RU 2007 4959.
+Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2241).
+RS 412.10
+
+O sulla protezione dei giovani lavoratori
+
+b.
+
 Art. 23
 
+822.115
+
+hanno iniziato una formazione professionale di base in un’azienda la cui
+autorizzazione per formare apprendisti non è stata riesaminata entro il termine di cui al capoverso 2.
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-8
-
-Le mod. possono essere consultate alla RU 2007 4959.
-
-7
+9
 
 822.115
 
-8
+10
 
 Tutela dei lavoratori
