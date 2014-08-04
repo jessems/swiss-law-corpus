@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2014-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20140623/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20140623-it-pdf-a.pdf"
+version: "2014-08-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20140805/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20140805-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-dell’8 giugno 2012 (Stato 23 giugno 2014)
+dell’8 giugno 2012 (Stato 5 agosto 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -595,50 +595,44 @@ Allegato 1
 Beni che possono essere utilizzati per la repressione interna
 1
 
-Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del
-25 febbraio 199812 sul materiale bellico (OMB) e nell’allegato 3
-dell’ordinanza del 25 giugno 199713 sul controllo dei beni a duplice impiego
-(OBDI).
+Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25
+febbraio 199812 sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza
+del 25 giugno 199713 sul controllo dei beni a duplice impiego (OBDI).
 
 2
 
-I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per
-la lotta antincendio:
-2.1
-veicoli dotati di cannone ad acqua appositamente progettati o modificati a fini antisommossa;
-2.2
-veicoli appositamente progettati o modificati per essere elettrificati
-al fine di respingere gli assalti;
-2.3
-veicoli appositamente progettati o modificati per rimuovere le barricate;
-2.4
-veicoli appositamente progettati o modificati per il trasporto o il
-trasferimento di prigionieri e/o detenuti;
-2.5
-veicoli e rimorchi appositamente progettati per l’installazione di
-barriere mobili;
-2.6
-componenti di veicoli di cui ai punti 2.1–2.5, appositamente progettate a fini antisommossa.
+I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la
+lotta antincendio:
+2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati
+a fini antisommossa;
+2.2 veicoli appositamente progettati o modificati per essere elettrificati al fine di respingere gli assalti;
+2.3 veicoli appositamente progettati o modificati per rimuovere le barricate;
+2.4 veicoli appositamente progettati o modificati per il trasporto o il trasferimento di prigionieri e/o detenuti;
+2.5 veicoli e rimorchi appositamente progettati per l’installazione di barriere
+mobili;
+2.6 componenti di veicoli di cui ai punti 2.1–2.5, appositamente progettate a
+fini antisommossa.
 
 3
 
 Le seguenti sostanze esplosive e sostanze collegate, non menzionate
 dall’allegato 1 OMB e dall’allegato 3 OBDI:
-3.1
-apparecchi e dispositivi specificamente progettati per provocare
-esplosioni con mezzi elettrici o non elettrici, compresi gli apparecchi
-di innesco, i detonatori, gli ignitori, gli acceleranti di esplosione e le
-corde di detonazione, e le relative componenti appositamente progettate.
-Fanno eccezione quelli impiegati per prodotti industriali, come ad
-esempio i sistemi di innesco degli air bag per autoveicoli.
-3.2
-Le seguenti altre sostanze esplosive e sostanze collegate:
+3.1 Apparecchi e dispositivi specificamente progettati per provocare esplosioni con mezzi elettrici o non elettrici, compresi gli apparecchi di innesco, i detonatori, gli ignitori, gli acceleranti di esplosione e le corde di
+detonazione, e le relative componenti appositamente progettate.
+Fanno eccezione quelli impiegati per prodotti industriali, come ad esempio i sistemi di innesco degli air bag per autoveicoli.
+3.2 Le seguenti altre sostanze esplosive e sostanze collegate:
 a. amatolo;
 b. nitrocellulosa (contenente oltre il 12,5 % di azoto);
 c. nitroglicolo;
 d. tetranitrato di pentaeritrite (PETN);
 e. cloruro di picrile;
 f. 2,4,6 trinitrotoluene (TNT).
+
+4
+
+I seguenti equipaggiamenti di protezione, non menzionati al punto ML 13
+dell’allegato 3 OBDI e non appositamente progettati per discipline sportive o a
+fini di sicurezza e di lavoro:
 
 12
 13
@@ -652,30 +646,24 @@ Prodotti industriali > Leggi ed elenchi dei beni).
 
 Provvedimenti nei confronti della Siria. O
 
+4.1
+4.2
+
 946.231.172.7
 
-4
-
-I seguenti equipaggiamenti di protezione, non menzionati al punto ML 13
-dell’allegato 3 OBDI e non appositamente progettati per discipline sportive o
-a fini di sicurezza e di lavoro:
-4.1
-giubbotti antiproiettile con protezione balistica e/o protezione contro
-gli attacchi all’arma bianca;
-4.2
-elmetti con protezione balistica e/o protezione antischegge, elmetti
-antisommossa, scudi antisommossa e scudi balistici.
+giubbotti antiproiettile con protezione balistica e/o protezione contro gli
+attacchi all’arma bianca;
+elmetti con protezione balistica e/o protezione antischegge, elmetti antisommossa, scudi antisommossa e scudi balistici.
 
 5
 
 Simulatori per l’addestramento all’uso di armi da fuoco diversi da quelli
-menzionati al punto ML 14 dell’allegato 3 OBDI, e relativi programmi
-informatici appositamente progettati.
+menzionati al punto ML 14 dell’allegato 3 OBDI, e relativi programmi informatici appositamente progettati.
 
 6
 
-Apparecchiature per la visione notturna e la registrazione di immagini termiche e amplificatori d’immagine diversi da quelli menzionati dagli allegati 3 e
-5 OBDI.
+Apparecchiature per la visione notturna e la registrazione di immagini termiche e amplificatori d’immagine diversi da quelli menzionati dagli allegati 3 e 5
+OBDI.
 
 7
 
@@ -689,39 +677,43 @@ superiore a 10 cm non menzionati al numero 1 dell’allegato 5 OBDI.
 9
 
 Merci destinate all’esecuzione di esseri umani:
-9.1
-forche e ghigliottine;
-9.2
-sedie elettriche;
-9.3
-camere stagne, ad esempio di acciaio e di vetro, destinate
-all’esecuzione di esseri umani mediante somministrazione di una
-sostanza chimica o di un gas letale;
-9.4
-sistemi automatici per l’iniezione di droghe destinati all’esecuzione
-di esseri umani mediante somministrazione di una sostanza chimica
-letale.
+9.1 forche e ghigliottine;
+9.2 sedie elettriche;
+9.3 camere stagne, ad esempio di acciaio e di vetro, destinate all’esecuzione
+di esseri umani mediante somministrazione di una sostanza chimica o di
+un gas letale;
+9.4 sistemi automatici per l’iniezione di droghe destinati all’esecuzione di
+esseri umani mediante somministrazione di una sostanza chimica letale.
 
 10
 
-Cinture a scarica elettrica destinate alla contenzione degli esseri umani
-mediante somministrazione di scariche elettriche con tensione a vuoto superiore a 10 000 V.
+Cinture a scarica elettrica destinate alla contenzione degli esseri umani mediante somministrazione di scariche elettriche con tensione a vuoto superiore a
+10 000 V.
 
 11
 
 Merci destinate alla contenzione degli esseri umani:
-11.1 sedie e tavoli di contenzione. Sono escluse le sedie di contenzione
-per disabili;
-11.2 ceppi, catene e manette o bracciali individuali. Sono escluse le
-manette aventi una dimensione totale massima in posizione allacciata (catene incluse) compresa tra 150 e 280 mm, misurata dal
-bordo esterno di un bracciale al bordo esterno dell’altro, e che non
-presentano modifiche atte a causare dolore o sofferenze fisiche;
+11.1 sedie e tavoli di contenzione. Sono escluse le sedie di contenzione per
+disabili;
+11.2 ceppi, catene e manette o bracciali individuali. Sono escluse le manette
+aventi una dimensione totale massima in posizione allacciata (catene incluse) compresa tra 150 e 280 mm, misurata dal bordo esterno di un
+bracciale al bordo esterno dell’altro, e che non presentano modifiche atte
+a causare dolore o sofferenze fisiche;
 11.3 serrapollici e viti schiacciapollici, compresi i serrapollici chiodati.
 
 12
 
 Dispositivi portatili per la somministrazione di scariche elettriche tra cui
-manganelli e scudi a scarica elettrica, fucili con proiettili di gomma e storditori elettrici (taser) con tensione a vuoto superiore a 10 000 V, non menzionati al numero 1 dell’allegato 5 OBDI.
+manganelli e scudi a scarica elettrica, fucili con proiettili di gomma e storditori
+elettrici (taser) con tensione a vuoto superiore a 10 000 V, non menzionati al
+numero 1 dell’allegato 5 OBDI.
+Sono esclusi i dispositivi individuali per la somministrazione di scariche
+elettriche che l’utente porta con sé per autodifesa.
+
+13
+
+Sostanze destinate a fini antisommossa o di autodifesa e relativa attrezzatura
+portatile per il loro rilascio:
 
 11
 
@@ -729,19 +721,11 @@ manganelli e scudi a scarica elettrica, fucili con proiettili di gomma e stordit
 
 Commercio con l’estero
 
-Sono esclusi i dispositivi individuali per la somministrazione di scariche
-elettriche che l’utente porta con sé per autodifesa.
-13
-
-Sostanze destinate a fini antisommossa o di autodifesa e relativa attrezzatura
-portatile per il loro rilascio:
-13.1 dispositivi portatili a fini antisommossa o di autodifesa mediante
-somministrazione o rilascio di una sostanza chimica paralizzante,
-non menzionati al numero 1 dell’allegato 5 OBDI.
-Sono esclusi i dispositivi portatili individuali, anche quando contengano una sostanza chimica, che l’utente porta con sé per autodifesa;
+13.1 dispositivi portatili a fini antisommossa o di autodifesa mediante somministrazione o rilascio di una sostanza chimica paralizzante, non menzionati al numero 1 dell’allegato 5 OBDI.
+Sono esclusi i dispositivi portatili individuali, anche quando contengano
+una sostanza chimica, che l’utente porta con sé per autodifesa;
 13.2 vanillilammide dell’acido pelargonico (PAVA) (CAS 2444-46-4);
 13.3 oleoresine di Capsicum (OC) (CAS 8023-77-6).
-
 14
 
 Dispositivi specificamente progettati per la produzione degli articoli di cui al
@@ -839,6 +823,7 @@ adattati per acquisire dati ai fini della prospezione del petrolio e del gas, e 
 2. Sensori appositamente progettati per le operazioni downhole nei pozzi di petrolio
 e di gas, compresi sensori usati per le misurazioni durante la perforazione e attrezzature associate, appositamente progettate per acquisire e conservare i dati rilevati da
 tali sensori.
+
 14
 
 Provvedimenti nei confronti della Siria. O
@@ -895,6 +880,7 @@ Commercio con l’estero
 11. Pompe, solitamente ad alta capacità e/o ad alta pressione (superiore a 0,3 m3
 /min e/o 40 bar), appositamente progettate per pompare fanghi di perforazione e/o
 cemento nei pozzi di petrolio e gas.
+
 1. B. Attrezzature per test ed ispezioni
 1. Attrezzature appositamente progettate per il campionamento, il test e l’analisi
 delle proprietà del fango di perforazione, dei cementi dei pozzi petroliferi e di altri
@@ -905,6 +891,7 @@ proprietà di campioni di roccia, di campioni liquidi e gassosi e di altri mater
 estratti dai pozzi di petrolio e/o gas naturale durante o dopo la perforazione, o provenienti dagli impianti di trattamento iniziale collegati.
 3. Attrezzature appositamente progettate per la raccolta e l’interpretazione di informazioni sullo stato fisico e meccanico di un pozzo di petrolio e/o di gas naturale, e
 per determinare le proprietà locali delle formazioni rocciose e del reservoir.
+
 1. C. Materiali
 1. Fanghi di perforazione, additivi dei fanghi di perforazione e loro componenti
 appositamente formulati per stabilizzare i pozzi di petrolio e gas durante la perforazione, recuperare in superficie i cutting di perforazione e lubrificare e raffreddare le
@@ -919,6 +906,7 @@ appositamente formulati per la cementazione dei pozzi di petrolio e gas naturale
 antischiuma e altri prodotti chimici appositamente formulati per essere utilizzati
 nella perforazione dei pozzi di petrolio e/o gas naturale e per il trattamento iniziale
 del petrolio prodotto.
+
 1. D. Software
 1. «Software» appositamente progettato per la raccolta e l’interpretazione di dati
 acquisiti con rilievi sismici, elettromagnetici, magnetici e gravimetrici allo scopo di
@@ -927,6 +915,7 @@ determinare il potenziale prospettico per il petrolio o il gas naturale.
 valutare le caratteristiche fisiche e il comportamento dei reservoir di petrolio o di
 gas.
 3. «Software» appositamente progettato per l’«utilizzazione» di impianti di produzione e trattamento del petrolio o loro specifiche sotto-unità.
+
 16
 
 Provvedimenti nei confronti della Siria. O
@@ -1035,6 +1024,7 @@ Provvedimenti nei confronti della Siria. O
 1. Attrezzature appositamente progettate per testare ed analizzare le qualità (proprietà) del petrolio greggio e dei combustibili.
 2. Sistemi di controllo d’interfaccia appositamente progettati per controllare e
 ottimizzare il processo di desalinizzazione.
+
 2. C. Materiali
 1. Dietilenglicole (CAS 111-46-6) e Trietilenglicole (CAS 112-27-6).
 2. N-metilpirolidone (CAS 872-50-4) e Sulfolano (CAS 126-33-0).
@@ -1066,10 +1056,12 @@ d’ottano.
 Nota:
 Questa voce include l’etil ter-butil etere (ETBE) (CAS 637-92-3) e il metil ter-butil
 etere (MTBE) (CAS 1634-04-4).
+
 2. D. Software
 1. «Software» appositamente progettato per l’«utilizzazione» di GNL o loro specifiche sotto-unità.
 2. «Software» appositamente progettato per lo «sviluppo», la «produzione» o
 l’«utilizzazione» di impianti di raffinazione del petrolio (e loro sotto-unità).
+
 2. E. Tecnologia
 1. «Tecnologia» di condizionamento e purificazione del gas naturale grezzo (disidratazione, addolcimento, rimozione delle impurità).
 2. «Tecnologia» di liquefazione del gas naturale, compresa la «tecnologia» necessaria per lo «sviluppo», la «produzione» o l’«utilizzazione» di impianti di GNL.
@@ -1145,6 +1137,7 @@ software che sono di pubblico dominio.
 
 Per «apparecchiature, tecnologie e software» impiegati a scopo di sorveglianza si
 intende quanto segue:
+
 A. Elenco delle apparecchiature
 
 22
@@ -1270,10 +1263,10 @@ GTP è la sigla di «GPRS Tunneling Protocol» (protocollo di tunneling per il G
 
 Commercio con l’estero
 
-B. «Software» per lo «sviluppo», la «produzione» o l’«utilizzazione» delle
-apparecchiature specificate sopra in A.
-C. «Tecnologia» per lo «sviluppo», la «produzione» o l’«utilizzazione» delle
-apparecchiature specificate sopra in A.
+B. «Software» per lo «sviluppo», la «produzione» o l’«utilizzazione»
+delle apparecchiature specificate sopra in A.
+C. «Tecnologia» per lo «sviluppo», la «produzione» o l’«utilizzazione»
+delle apparecchiature specificate sopra in A.
 Le apparecchiature, tecnologie e i software di queste categorie rientrano nell’ambito
 di applicazione del presente allegato nella misura in cui rispondono alla descrizione
 generale di «sistemi di intercettazione e controllo di Internet e delle comunicazioni
@@ -1347,8 +1340,7 @@ organizzazioni interessate dalle sanzioni finanziarie
 
 26
 
-Non pubblicato nella RU (vedi RU 2013 255 583 1369 3675, 2014 1891). È possibile
-ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36,
+Non pubblicato nella RU (vedi RU 2013 255 583 1369 3675, 2014 1891 2477). È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36,
 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi
 > Politica economica esterna > Sanzioni / Embarghi.
 

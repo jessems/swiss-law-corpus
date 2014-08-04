@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2014-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20140623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20140623-fr-pdf-a.pdf"
+version: "2014-08-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20140805/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20140805-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 8 juin 2012 (Etat le 23 juin 2014)
+du 8 juin 2012 (Etat le 5 août 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -652,39 +652,27 @@ l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)13.
 
 2
 
-Véhicules autres que ceux spécialement conçus pour la lutte contre
-l’incendie, comme suit:
-2.1
-véhicules équipés d’un canon à eau, spécialement conçus ou modifiés à des fins anti-émeutes;
-2.2
-véhicules spécialement conçus ou modifiés pour être électrifiés en
-vue de repousser des assaillants;
-2.3
-véhicules spécialement conçus ou modifiés pour l’enlèvement de
-barricades;
-2.4
-véhicules spécialement conçus pour le transport ou le transfèrement
-de prisonniers et/ou de détenus;
-2.5
-véhicules et remorques spécialement conçus pour la mise en place de
+Véhicules autres que ceux spécialement conçus pour la lutte contre l’incendie,
+comme suit:
+2.1 véhicules équipés d’un canon à eau, spécialement conçus ou modifiés à
+des fins anti-émeutes;
+2.2 véhicules spécialement conçus ou modifiés pour être électrifiés en vue
+de repousser des assaillants;
+2.3 véhicules spécialement conçus ou modifiés pour l’enlèvement de barricades;
+2.4 véhicules spécialement conçus pour le transport ou le transfèrement de
+prisonniers et/ou de détenus;
+2.5 véhicules et remorques spécialement conçus pour la mise en place de
 barrages mobiles;
-2.6
-composants des véhicules mentionnés aux ch. 2.1 à 2.5 spécialement
+2.6 composants des véhicules mentionnés aux ch. 2.1 à 2.5 spécialement
 conçus pour lutter contre les troubles et les débordements.
 
 3
 
 Explosifs et dispositifs connexes, autres que ceux cités dans l’annexe 1 de
 l’OMG et dans l’annexe 3 de l’OCB, comme suit:
-3.1
-appareils et dispositifs spécialement conçus pour déclencher des
-explosions par des moyens électriques ou non électriques, y compris
-les dispositifs de mise à feu, détonateurs, igniteurs, relais de détonation et cordeaux détonants, et leurs composants spécialement conçus;
-font exception les appareils et dispositifs qui sont utilisés dans les
-produits industriels, par exemple les gonfleurs de coussins d’air de
-voiture;
-3.2
-explosifs et substances connexes, comme suit:
+3.1 appareils et dispositifs spécialement conçus pour déclencher des explosions par des moyens électriques ou non électriques, y compris les dispositifs de mise à feu, détonateurs, igniteurs, relais de détonation et cordeaux détonants, et leurs composants spécialement conçus;
+font exception les appareils et dispositifs qui sont utilisés dans les produits industriels, par exemple les gonfleurs de coussins d’air de voiture;
+3.2 explosifs et substances connexes, comme suit:
 a. amatol,
 b. nitrocellulose (contenant plus de 12,5 % d’azote),
 c. nitroglycol,
@@ -695,12 +683,12 @@ f. 2,4,6-trinitrotoluène (TNT).
 12
 13
 
-10
-
 RS 514.511
 RS 946.202.1. L’annexe 3 peut être consultée sur le site Internet suivant:
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à
 l’exportation > Produits industriels > Bases légales et listes des biens.
+
+10
 
 Mesures à l’encontre de la Syrie. O
 
@@ -710,18 +698,15 @@ Mesures à l’encontre de la Syrie. O
 
 Equipements de protection autres que ceux cités dans la rubrique ML 13 de
 l’annexe 3 de l’OCB ou ceux spécialement conçus pour le sport et la protection au travail, comme suit:
-4.1
-vêtements blindés offrant une protection balistique et/ou une protection contre les armes blanches;
-4.2
-casques offrant une protection balistique et/ou une protection contre
-les éclats, casques anti-émeutes, boucliers anti-émeutes et boucliers
-balistiques.
+4.1 vêtements blindés offrant une protection balistique et/ou une protection
+contre les armes blanches;
+4.2 casques offrant une protection balistique et/ou une protection contre les
+éclats, casques anti-émeutes, boucliers anti-émeutes et boucliers balistiques.
 
 5
 
 Autres simulateurs que ceux cités dans la rubrique ML 14 de l’annexe 3 de
-l’OCB pour l’entraînement à l’utilisation d’armes à feu et leurs logiciels
-spécialement conçus.
+l’OCB pour l’entraînement à l’utilisation d’armes à feu et leurs logiciels spécialement conçus.
 
 6
 
@@ -735,66 +720,58 @@ Barbelé rasoir.
 8
 
 Couteaux militaires, couteaux de combat et baïonnettes munis d’une lame
-d’une longueur supérieure à 10 cm, autres que ceux cités au ch. 1 de
-l’annexe 5 de l’OCB.
+d’une longueur supérieure à 10 cm, autres que ceux cités au ch. 1 de l’annexe
+5 de l’OCB.
 
 9
 
 Biens conçus pour exécuter des êtres humains, comme suit:
-9.1
-potences et guillotines;
-9.2
-chaises électriques;
-9.3
-chambres hermétiques, en acier ou en verre par exemple, conçues
-pour l’exécution d’êtres humains par l’administration d’un gaz ou
-d’un agent mortel;
-9.4
-systèmes d’injection automatique conçus pour l’exécution d’êtres
-humains par l’administration d’un agent chimique mortel.
+9.1 potences et guillotines;
+9.2 chaises électriques;
+9.3 chambres hermétiques, en acier ou en verre par exemple, conçues pour
+l’exécution d’êtres humains par l’administration d’un gaz ou d’un agent
+mortel;
+9.4 systèmes d’injection automatique conçus pour l’exécution d’êtres humains par l’administration d’un agent chimique mortel.
 
 10
 
 Ceinturons à décharge électrique conçus pour immobiliser des êtres humains
-par l’administration de décharges électriques et ayant une tension à vide
-supérieure à 10 000 V.
+par l’administration de décharges électriques et ayant une tension à vide supérieure à 10 000 V.
 
 11
 
 Biens conçus pour immobiliser des êtres humains, comme suit:
-11.1 chaises de contrainte et panneaux équipés de menottes; ne sont pas
-visées les chaises conçues pour les personnes handicapées;
+11.1 chaises de contrainte et panneaux équipés de menottes; ne sont pas visées les chaises conçues pour les personnes handicapées;
 11.2 fers à entraver, chaînes multiples, manilles et menottes ou bracelets à
-manille individuels; ne sont pas visées les menottes dont la dimension totale, chaîne comprise, mesurée depuis le bord extérieur d’une
-menotte jusqu’au bord extérieur de l’autre menotte est comprise
-entre 150 et 280 mm en position verrouillée et qui n’ont pas été
-modifiées de façon à provoquer une douleur physique ou des souffrances;
+manille individuels; ne sont pas visées les menottes dont la dimension
+totale, chaîne comprise, mesurée depuis le bord extérieur d’une menotte
+jusqu’au bord extérieur de l’autre menotte est comprise entre 150 et 280
+mm en position verrouillée et qui n’ont pas été modifiées de façon à
+provoquer une douleur physique ou des souffrances;
 11.3 poucettes et vis pour les pouces, y compris les poucettes dentelées.
 
 11
 
 946.231.172.7
 
-Commerce extérieur
-
 12
 
-Dispositifs portatifs à décharge électrique, notamment les matraques à décharge électrique, les boucliers à décharges électriques, les armes
-d’étourdissement et les armes à fléchettes à décharge électrique et ayant une
-tension à vide supérieure à 10 000 V, autres que ceux cités au ch. 1 de
-l’annexe 5 de l’OCB;
+Commerce extérieur
+
+Dispositifs portatifs à décharge électrique, notamment les matraques à décharge électrique, les boucliers à décharges électriques, les armes d’étourdissement
+et les armes à fléchettes à décharge électrique et ayant une tension à vide supérieure à 10 000 V, autres que ceux cités au ch. 1 de l’annexe 5 de l’OCB;
 ne sont pas visés les dispositifs individuels à décharge électrique lorsqu’ils
-accompagnent leur utilisateur aux fins de la protection personnelle de celuici.
+accompagnent leur utilisateur aux fins de la protection personnelle de celui-ci.
 
 13
 
 Agents utilisés à des fins de lutte contre les émeutes ou d’autoprotection et
 équipement portatif de projection associé, comme suit:
 13.1 dispositifs portatifs conçus à des fins de lutte contre les émeutes ou
-d’autoprotection par l’administration ou la projection d’un agent
-chimique incapacitant autres que ceux cités au ch. 1 de l’annexe 5 de
-l’OCB;
-ce point ne s’applique pas aux dispositifs portatifs individuels lorsqu’ils accompagnent leur utilisateur à des fins de protection de celuici, même s’ils renferment un agent chimique;
+d’autoprotection par l’administration ou la projection d’un agent chimique incapacitant autres que ceux cités au ch. 1 de l’annexe 5 de l’OCB;
+ce point ne s’applique pas aux dispositifs portatifs individuels lorsqu’ils
+accompagnent leur utilisateur à des fins de protection de celui-ci, même
+s’ils renferment un agent chimique;
 13.2 vanillylamide de l’acide pélargonique (PAVA) (CAS 2444-46-4);
 13.3 capsicum oléorésine (OC) (CAS 8023-77-6).
 
@@ -894,6 +871,8 @@ demandes de brevet.
 1. A. Equipements
 1. Equipements, véhicules, navires et aéronefs d’étude géophysique spécialement
 conçus ou adaptés aux fins de l’acquisition de données pour la prospection de pétrole et de gaz, ainsi que leurs composants spécialement conçus.
+2. Capteurs spécialement conçus pour les opérations de fond de puits dans les puits
+de pétrole et de gaz, notamment les capteurs de mesure en cours de forage et les
 
 14
 
@@ -901,8 +880,6 @@ Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
 
-2. Capteurs spécialement conçus pour les opérations de fond de puits dans les puits
-de pétrole et de gaz, notamment les capteurs de mesure en cours de forage et les
 équipements associés spécialement conçus pour l’acquisition et le stockage de
 données provenant de ces capteurs.
 3. Equipements de forage conçus pour la perforation de formations rocheuses à des
@@ -959,6 +936,7 @@ l’Organisation internationale de normalisation concernant les commandes pour
 11. Pompes, généralement à haute capacité et/ou à haute pression (supérieure à
 0,3 m3 par minute et/ou 40 bars), spécialement conçues pour pomper les boues de
 forage et/ou le ciment dans les puits de pétrole et de gaz.
+
 1. B. Equipements d’essai et d’inspection
 1. Equipements spécialement conçus pour le prélèvement d’échantillons, les essais
 et l’analyse des propriétés effectués sur les boues de forage, les ciments pour la
@@ -970,6 +948,7 @@ extraits d’un puits de pétrole et/ou de gaz, soit pendant soit après le fora
 3. Equipements spécialement conçus pour la collecte et l’interprétation d’informations concernant l’état physique et mécanique d’un puits de pétrole et/ou de gaz et
 pour la détermination des propriétés «in situ» de la formation rocheuse et de la
 couche pétrolifère.
+
 1. C. Matériaux
 1. Boues de forage, additifs de boues de forage et leurs composants, spécialement
 formulés pour stabiliser les puits de pétrole et de gaz pendant le forage, pour récupérer les déblais de forage à la surface et pour lubrifier et refroidir les équipements de
@@ -983,6 +962,7 @@ pour la cimentation des puits de pétrole et de gaz.
 3. Agents anticorrosion, désémulsifiants, antimousse et autres produits chimiques
 spécialement formulés pour être utilisés lors du forage de puits de pétrole et/ou de
 gaz et du premier traitement du pétrole extrait.
+
 1. D. Logiciels
 1. «Logiciels» spécialement conçus pour la collecte et l’interprétation de données
 provenant des études sismiques, électromagnétiques, magnétiques ou gravimétriques
@@ -997,6 +977,7 @@ Mesures à l’encontre de la Syrie. O
 2. «Logiciels» spécialement conçus pour le stockage, l’analyse et l’interprétation
 d’informations acquises lors du forage et de la production afin d’évaluer les caractéristiques physiques et le comportement des gisements de pétrole ou de gaz.
 3. «Logiciels» spécialement conçus pour «l’exploitation» d’installations de production et de traitement du pétrole ou de sous-éléments particuliers de telles installations.
+
 1. E. Technologie
 1. «Technologies» «nécessaires» au «développement», à la «production» et à
 «l’exploitation» des équipements visés aux points 1.A.01 à 1.A.11.
@@ -1095,10 +1076,12 @@ Mesures à l’encontre de la Syrie. O
 19. Equipements d’isomérisation spécialement conçus pour la production d’essence
 à haut indice d’octane à partir d’hydrocarbures légers ainsi que leurs composants
 spécialement conçus.
+
 2. B. Equipements d’essai et d’inspection
 1. Equipements spécialement conçus pour les essais et analyses de qualité (propriétés) du pétrole brut et des combustibles.
 2. Systèmes de contrôle d’interface spécialement conçus pour le contrôle et
 l’optimisation du processus de dessalage.
+
 2. C. Matériaux
 1. Diéthylèneglycol (CAS 111-46-6), triéthylèneglycol (CAS 112-27-6).
 2. N-méthyl-pyrrolidone (CAS 872-50-4), sulfolane (CAS 126-33-0).
@@ -1131,6 +1114,7 @@ l’essence.
 Note:
 Cette rubrique comprend l’éthyl-tertio-butyl-éther (ETBE) (CAS 637-92-3) et le
 méthyl-tertio-butyl-éther (MTBE) (CAS 1634-04-4).
+
 2. D. Logiciels
 1. «Logiciels» spécialement conçus pour «l’exploitation» d’installations de GNL ou
 de sous-éléments particuliers de telles installations.
@@ -1213,6 +1197,7 @@ b)
 logiciels qui se trouvent dans le domaine public.
 
 Les «équipements, technologies et logiciels» visés à l’art. 6 sont les suivants:
+
 A. Liste des équipements
 
 22
@@ -1337,10 +1322,10 @@ GTP est le sigle de «GPRS Tunneling Protocol» (protocole tunnel GPRS).
 
 Commerce extérieur
 
-B. «Logiciels» pour le «développement», la «production» ou l’«utilisation» de
-l’équipement spécifié au point A.
-C. «Technologies» pour le «développement», la «production» ou l’«utilisation»
-de l’équipement spécifié au point A.
+B. «Logiciels» pour le «développement», la «production» ou
+l’«utilisation» de l’équipement spécifié au point A.
+C. «Technologies» pour le «développement», la «production» ou
+l’«utilisation» de l’équipement spécifié au point A.
 Les équipements, technologies et logiciels figurant dans ces catégories entrent dans
 le champ d’application de la présente annexe uniquement s’ils sont couverts par la
 description générale des «systèmes d’interception et de surveillance des communications téléphoniques, satellitaires et par Internet».
@@ -1413,8 +1398,9 @@ par les sanctions financières
 26
 
 Cette annexe et ses mod. ne sont pas publiées au RO (voir RO 2013 255 583 1369 3675,
-2014 1891). L’annexe peut être commandée au SECO, secteur Sanctions, Holzikofenweg
-36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique
+2014 1891 2477).
+L’annexe peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36,
+3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique
 extérieure > Sanctions/Embargos.
 
 Mesures à l’encontre de la Syrie. O
@@ -1474,7 +1460,9 @@ ex 7118 90
 7114, ex 7115,
 ex 8214, ex 8215,
 ex 9370
-
+6911 10 00,
+ex 6912 00 30,
+ex 6912 00 50
 29
 
 Cigares et cigarillos dont le prix de vente unitaire est supérieur à
@@ -1491,6 +1479,8 @@ Perles, pierres gemmes précieuses ou fines, ouvrages en perles, bijouterie et j
 Pièces de monnaie et billets n’ayant pas cours légal
 Couverts en métaux précieux ou en plaqué ou doublés de métaux
 précieux
+Articles pour le service de la table en porcelaine, en grès ou en faïence
+ou poterie fine dont le prix de vente unitaire est supérieur à 600 CHF
 
 Nouvelle teneur selon le ch. I al. 2 de l’O du DEFR du 16 juil. 2012, en vigueur depuis le
 18 juil. 2012 (RO 2012 4061).
@@ -1504,13 +1494,6 @@ Commerce extérieur
 No du tarif
 
 Designation
-
-6911 10 00,
-ex 6912 00 30,
-ex 6912 00 50
-
-Articles pour le service de la table en porcelaine, en grès ou en faïence
-ou poterie fine dont le prix de vente unitaire est supérieur à 600 CHF
 
 ex 7009 91 00,
 ex 7009 92 00,
@@ -1550,11 +1533,30 @@ ex 9105, ex 9108,
 ex 9109, ex 9110,
 ex 9111, ex 9112,
 ex 9113, ex 9114
+97
 
 Articles en cristal au plomb dont le prix de vente unitaire est supérieur à
 250 CHF
 
-97
+28
+
+Véhicules de luxe pour le transport aérien, terrestre et maritime, ainsi
+que leurs accessoires et pièces de rechange, dans le cas des véhicules
+neufs, si les prix de vente sont supérieurs à 30 000 CHF; dans le cas des
+véhicules d’occasion, si les prix de vente sont supérieurs à 20 000 CHF
+
+Horloges et montres et leurs parties, dont le prix de vente unitaire
+dépasse 1000 CHF
+
+Objets d’art, de collection ou d’antiquité
+
+Mesures à l’encontre de la Syrie. O
+
+946.231.172.7
+
+No du tarif
+
+Designation
 
 ex 4015 19 00,
 ex 4015 90 00,
@@ -1568,29 +1570,6 @@ ex 6114,
 ex 6210 20 00,
 ex 6210 30 00,
 ex 6210 40 00,
-
-28
-
-Véhicules de luxe pour le transport aérien, terrestre et maritime, ainsi
-que leurs accessoires et pièces de rechange, dans le cas des véhicules
-neufs, si les prix de vente sont supérieurs à 30 000 CHF; dans le cas des
-véhicules d’occasion, si les prix de vente sont supérieurs à 20 000 CHF
-
-Horloges et montres et leurs parties, dont le prix de vente unitaire
-dépasse 1000 CHF
-
-Objets d’art, de collection ou d’antiquité
-Articles et équipements de ski, de golf, et de sports nautiques dont le
-prix de vente unitaire est supérieur à 600 CHF
-
-Mesures à l’encontre de la Syrie. O
-
-946.231.172.7
-
-No du tarif
-
-Designation
-
 ex 6210 50 00,
 ex 6211 11 00,
 ex 6211 12 00,
@@ -1617,6 +1596,10 @@ ex 9506 32 00,
 ex 9506 39,
 ex 9507
 ex 9504 20,
+
+Articles et équipements de ski, de golf, et de sports nautiques dont le
+prix de vente unitaire est supérieur à 600 CHF
+
 ex 9504 30,
 ex 9504 40 00,
 ex 9504 90 80
