@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2014-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20140221/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20140221-de-pdf-a.pdf"
+version: "2014-08-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20140805/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20140805-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.149.82
 
-vom 30. März 2011 (Stand am 21. Februar 2014)
+vom 30. März 2011 (Stand am 5. August 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -139,7 +139,7 @@ Wahrung schweizerischer Interessen.
 
 Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 27. Okt. 2011 (AS 2011 4857).
 
-Massnahmen gegenüber Libyen
+Massnahmen gegenüber Libyen. V
 
 Art. 3
 
@@ -271,7 +271,7 @@ der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
 Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011
 (AS 2011 4857).
 
-Massnahmen gegenüber Libyen
+Massnahmen gegenüber Libyen. V
 
 Art. 9
 
@@ -338,87 +338,77 @@ Anhang 1
 Güter, die zur internen Repression verwendet werden können
 1
 
-Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199811 (KMV) und nicht von Anhang 3 der
-Güterkontrollverordnung vom 25. Juni 199712 (GKV) erfasst werden.
+Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung
+vom 25. Februar 199811 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 199712 (GKV) erfasst werden.
 
 2
 
 Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte
 Fahrzeuge, wie folgt:
-2.1
-mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders
-konstruiert oder geändert für die Bekämpfung von Ausschreitungen
-und Unruhen;
-2.2
-Fahrzeuge, besonders konstruiert oder geändert für die Abgabe von
+2.1 mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders
+konstruiert oder geändert für die Bekämpfung von Ausschreitungen und
+Unruhen;
+2.2 Fahrzeuge, besonders konstruiert oder geändert für die Abgabe von
 Stromstössen zur Abwehr von Angreifern;
-2.3
-Fahrzeuge, besonders konstruiert oder geändert für die Beseitigung
-von Barrikaden;
-2.4
-Fahrzeuge, besonders konstruiert für den Transport oder die
+2.3 Fahrzeuge, besonders konstruiert oder geändert für die Beseitigung von
+Barrikaden;
+2.4 Fahrzeuge, besonders konstruiert für den Transport oder die
 Überstellung von Strafgefangenen und/oder inhaftierten Personen;
-2.5
-Fahrzeuge und Anhänger, besonders konstruiert für die Errichtung
-mobiler Absperrungen;
-2.6
-Bestandteile der in den Ziffern 2.1–2.5 aufgeführten Fahrzeuge,
-besonders konstruiert für die Bekämpfung von Ausschreitungen und
-Unruhen.
+2.5 Fahrzeuge und Anhänger, besonders konstruiert für die Errichtung mobiler Absperrungen;
+2.6 Bestandteile der in den Ziffern 2.1–2.5 aufgeführten Fahrzeuge, besonders konstruiert für die Bekämpfung von Ausschreitungen und Unruhen.
 
 3
 
 Explosivstoffe und dazugehörige Ausrüstung, die nicht von Anhang 1 KMV
 und nicht von Anhang 3 GKV erfasst werden, wie folgt:
-3.1
-Geräte und Ausrüstung, besonders konstruiert zum Auslösen
-von Explosionen durch elektrische oder nicht elektrische Mittel,
-einschliesslich Zündvorrichtungen, Sprengkapseln, Zündern, Zündverstärkern, Sprengschnüren, sowie besonders konstruierte Bestandteile hierfür.
-Ausgenommen sind Geräte und Ausrüstung, die in industriellen
-Produkten zur Anwendung kommen, zum Beispiel Anzünder für
-Airbags.
-3.2
-Andere Explosivstoffe und dazugehörige Stoffe, wie folgt:
-a. Amatol;
-b. Nitrocellulose (mit mehr als 12,5 % Stickstoff)
-c. Nitroglykol;
+3.1 Geräte und Ausrüstung, besonders konstruiert zum Auslösen von Explosionen durch elektrische oder nicht elektrische Mittel, einschliesslich
+Zündvorrichtungen, Sprengkapseln, Zündern, Zündverstärkern, Sprengschnüren, sowie besonders konstruierte Bestandteile hierfür.
+Ausgenommen sind Geräte und Ausrüstung, die in industriellen Produkten zur Anwendung kommen, zum Beispiel Anzünder für Airbags.
+3.2 Andere Explosivstoffe und dazugehörige Stoffe, wie folgt:
+a.
+Amatol;
+b.
+Nitrocellulose (mit mehr als 12,5 % Stickstoff)
+c.
+Nitroglykol;
+d.
+Pentaerythrittetranitrat (PETN);
+e.
+Pikrylchlorid;
+f.
+2,4,6-Trinitrotoluol (TNT).
 
 11
 12
-
-6
 
 SR 514.511
 SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse:
 www.seco.admin.ch > Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte > Rechtliche Grundlagen/Güterlisten.
 
-Massnahmen gegenüber Libyen
+6
+
+Massnahmen gegenüber Libyen. V
 
 946.231.149.82
 
-d. Pentaerythrittetranitrat (PETN);
-e. Pikrylchlorid;
-f. 2,4,6-Trinitrotoluol (TNT).
 4
 
 Schutzausrüstung, die weder von Nummer ML 13 Anhang 3 GKV erfasst
 noch besonders konstruiert ist für den Sport oder als Arbeitsschutz,
 wie folgt:
-4.1
-Körperpanzer mit ballistischem Schutz und/oder Stichschutz;
-4.2
-Helme mit ballistischem Schutz und/oder Splitterschutz, Schutzhelme, Schutzschilde und ballistische Schutzschilde.
+4.1 Körperpanzer mit ballistischem Schutz und/oder Stichschutz;
+4.2 Helme mit ballistischem Schutz und/oder Splitterschutz, Schutzhelme,
+Schutzschilde und ballistische Schutzschilde.
 
 5
 
-Andere Simulatoren als die von Nummer ML 14 Anhang 3 GKV erfassten
-für das Training im Gebrauch von Feuerwaffen und besonders entwickelte
-Software hierfür.
+Andere Simulatoren als die von Nummer ML 14 Anhang 3 GKV erfassten für
+das Training im Gebrauch von Feuerwaffen und besonders entwickelte Software hierfür.
 
 6
 
-Andere Nachtsicht- und Wärmebildausrüstung sowie Bildverstärkerröhren
-als die von den Anhängen 3 und 5 GKV erfassten.
+Andere Nachtsicht- und Wärmebildausrüstung sowie Bildverstärkerröhren als
+die von den Anhängen 3 und 5 GKV erfassten.
 
 7
 
@@ -426,23 +416,17 @@ Bandstacheldraht.
 
 8
 
-Militärmesser, Kampfmesser und Bajonette mit einer Klingenlänge von
-mehr als 10 cm, die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
+Militärmesser, Kampfmesser und Bajonette mit einer Klingenlänge von mehr
+als 10 cm, die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
 
 9
 
 Güter, die für die Hinrichtung von Menschen konstruiert sind, wie folgt:
-9.1
-Galgen und Fallbeile;
-9.2
-elektrische Stühle;
-9.3
-hermetisch verschliessbare Kammern, zum Beispiel hergestellt aus
-Stahl oder Glas, konstruiert zur Hinrichtung von Menschen durch
-Verabreichung von tödlichen Gasen oder Substanzen;
-9.4
-automatische Injektionssysteme, konstruiert zur Hinrichtung von
-Menschen durch Verabreichung einer letalen chemischen Substanz.
+9.1 Galgen und Fallbeile;
+9.2 elektrische Stühle;
+9.3 hermetisch verschliessbare Kammern, zum Beispiel hergestellt aus Stahl
+oder Glas, konstruiert zur Hinrichtung von Menschen durch Verabreichung von tödlichen Gasen oder Substanzen;
+9.4 automatische Injektionssysteme, konstruiert zur Hinrichtung von Menschen durch Verabreichung einer letalen chemischen Substanz.
 
 10
 
@@ -453,40 +437,37 @@ auszuüben.
 11
 
 Güter, konstruiert zur Fesselung von Menschen, wie folgt:
-11.1 Zwangsstühle und Fesselungsbretter. Nicht erfasst sind Stühle, die
-für behinderte Personen konstruiert sind;
-11.2 Fusseisen, Mehrpersonen-Fesseln, Fesseln und Einzelschellen oder
-Fesselarmbänder. Nicht erfasst sind Handschellen, deren Gesamtlänge einschliesslich Kette, gemessen im geschlossenen Zustand
-vom Aussenrand einer Schelle zum Aussenrand der anderen Schelle,
-zwischen 150 und 280 mm beträgt und die nicht verändert wurden,
-um körperliche Schmerzen oder Leiden zu verursachen.
-11.3 Daumenschellen und Daumenschrauben, einschliesslich gezackter
-Daumenschellen.
-
-7
-
-946.231.149.82
-
-Aussenhandel
+11.1 Zwangsstühle und Fesselungsbretter. Nicht erfasst sind Stühle, die für
+behinderte Personen konstruiert sind;
+11.2 Fusseisen, Mehrpersonen-Fesseln, Fesseln und Einzelschellen oder Fesselarmbänder. Nicht erfasst sind Handschellen, deren Gesamtlänge einschliesslich Kette, gemessen im geschlossenen Zustand vom Aussenrand
+einer Schelle zum Aussenrand der anderen Schelle, zwischen 150 und
+280 mm beträgt und die nicht verändert wurden, um körperliche
+Schmerzen oder Leiden zu verursachen.
+11.3 Daumenschellen und Daumenschrauben, einschliesslich gezackter Daumenschellen.
 
 12
 
 Tragbare Elektroschockgeräte, einschliesslich Elektroschock-Schlagstöcken,
 Elektroschock-Schilden, Elektroschockern (Paralysern) und ElektroschockPfeilwaffen, die eine Leerlaufspannung von mehr als 10 000 Volt haben und
 die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
-Nicht erfasst sind einzelne Elektroschockgeräte, wenn diese zum persönlichen Schutz mitgeführt werden.
+Nicht erfasst sind einzelne Elektroschockgeräte, wenn diese zum persönlichen
+Schutz mitgeführt werden.
+7
+
+946.231.149.82
+
+Aussenhandel
 
 13
 
 Substanzen zur Bekämpfung von Ausschreitungen und Unruhen oder zum
 Selbstschutz sowie dazugehörige tragbare Ausbringungsausrüstung,
 wie folgt:
-13.1 tragbare Geräte zur Bekämpfung von Ausschreitungen und Unruhen
-oder zum Selbstschutz durch Verabreichung oder Verbreitung einer
-handlungsunfähig machenden chemischen Substanz, die nicht von
-Ziffer 1 des Anhangs 5 GKV erfasst werden.
-Nicht erfasst sind einzelne tragbare Geräte mit oder ohne chemische
-Substanz, wenn diese zum persönlichen Schutz mitgeführt werden.
+13.1 tragbare Geräte zur Bekämpfung von Ausschreitungen und Unruhen oder
+zum Selbstschutz durch Verabreichung oder Verbreitung einer handlungsunfähig machenden chemischen Substanz, die nicht von Ziffer 1
+des Anhangs 5 GKV erfasst werden.Nicht erfasst sind einzelne tragbare
+Geräte mit oder ohne chemische Substanz, wenn diese zum persönlichen
+Schutz mitgeführt werden.
 13.2 Pelargonsäurevanillylamid (Nonivamid, PAVA)
 (CAS-Nr. 2444-46-4);
 13.3 Oleoresin Capsicum (OC) (CAS-Nr. 8023-77-6).
@@ -503,7 +484,7 @@ in dieser Liste aufgeführten Güter.
 
 8
 
-Massnahmen gegenüber Libyen
+Massnahmen gegenüber Libyen. V
 
 946.231.149.82
 Anhang 213
@@ -514,10 +495,8 @@ gegen die sich die Finanzsanktionen richten
 
 13
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 957 2707 3203). Der Inhalt des
-Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt
-werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft >
-Sanktionen/Embargos eingesehen werden.
+In der AS nicht veröffentlicht (siehe AS 2013 255 957 2707 3203, 2014 2475). Der Inhalt
+des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
 9
 
@@ -540,7 +519,7 @@ Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36,
 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft
 > Sanktionen/Embargos eingesehen werden.
 
-Massnahmen gegenüber Libyen
+Massnahmen gegenüber Libyen. V
 
 946.231.149.82
 Anhang 415
@@ -551,10 +530,8 @@ Durchreiseverbot richtet
 
 15
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 957 2707 3203). Der Inhalt des
-Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt
-werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft >
-Sanktionen/Embargos eingesehen werden.
+In der AS nicht veröffentlicht (siehe AS 2013 255 957 2707 3203, 2014 2475). Der Inhalt
+des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
 11
 

@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordonnance du 30 mars 2011 instituant des mesures à l'encontre de la Libye"
 lang: "fr"
-version: "2014-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20140221/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20140221-fr-pdf-a.pdf"
+version: "2014-08-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20140805/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20140805-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordonnance
 instituant des mesures à l’encontre de la Libye
-du 30 mars 2011 (Etat le 21 février 2014)
+du 30 mars 2011 (Etat le 5 août 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -149,7 +149,7 @@ options, les lettres de gage, les dérivés; les recettes d’intérêts, les di
 ou autres revenus ou plus-values engendrés par des biens en capital; les créNouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 27 oct. 2011
 (RO 2011 4857).
 
-Mesures à l’encontre de la Libye
+Mesures à l’encontre de la Libye. O
 
 946.231.149.82
 
@@ -287,7 +287,7 @@ Abrogé par le ch. I de l’O du 26 oct. 2011, avec effet au 27 oct. 2011 (RO 20
 Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 27 oct. 2011
 (RO 2011 4857).
 
-Mesures à l’encontre de la Libye
+Mesures à l’encontre de la Libye. O
 
 Section 3
 
@@ -344,48 +344,29 @@ Annexe 1
 (art. 1, al. 2 et 4)
 
 Biens susceptibles d’être utilisés à des fins de répression interne
-1
-
-Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance
-du 25 février 1998 sur le matériel de guerre (OMG)11 et dans l’annexe 3 de
+1 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance du
+25 février 1998 sur le matériel de guerre (OMG)11 et dans l’annexe 3 de
 l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)12.
-
-2
-
-Véhicules autres que ceux spécialement conçus pour la lutte contre
-l’incendie, comme suit:
-2.1
-véhicules équipés d’un canon à eau, spécialement conçus ou
+2 Véhicules autres que ceux spécialement conçus pour la lutte contre l’incendie,
+comme suit:
+2.1 véhicules équipés d’un canon à eau, spécialement conçus ou
 modifiés à des fins anti-émeutes;
-2.2
-véhicules spécialement conçus ou modifiés pour être électrifiés
+2.2 véhicules spécialement conçus ou modifiés pour être électrifiés
 en vue de repousser des assaillants;
-2.3
-véhicules spécialement conçus ou modifiés pour l’enlèvement
+2.3 véhicules spécialement conçus ou modifiés pour l’enlèvement
 de barricades;
-2.4
-véhicules spécialement conçus pour le transport ou le transfèrement
-de prisonniers et/ou de détenus;
-2.5
-véhicules et remorques spécialement conçus pour la mise en place
+2.4 véhicules spécialement conçus pour le transport ou le transfèrement de prisonniers et/ou de détenus;
+2.5 véhicules et remorques spécialement conçus pour la mise en place
 de barrages mobiles;
-2.6
-composants des véhicules mentionnés aux ch. 2.1 à 2.5 spécialement
+2.6 composants des véhicules mentionnés aux ch. 2.1 à 2.5 spécialement
 conçus pour lutter contre les troubles et les débordements.
-
-3
-
-Explosifs et dispositifs connexes, autres que ceux cités dans l’annexe 1
+3 Explosifs et dispositifs connexes, autres que ceux cités dans l’annexe 1
 de l’OMG et dans l’annexe 3 de l’OCB, comme suit:
-3.1
-appareils et dispositifs spécialement conçus pour déclencher des
-explosions par des moyens électriques ou non électriques, y compris
-les dispositifs de mise à feu, détonateurs, igniteurs, relais de détonation et cordeaux détonants, et leurs composants spécialement conçus;
-font exception les appareils et dispositifs qui sont utilisés dans les
-produits industriels, par exemple les gonfleurs de coussins d’air de
-voiture;
-3.2
-explosifs et substances connexes, comme suit:
+3.1 appareils et dispositifs spécialement conçus pour déclencher des explosions par des moyens électriques ou non électriques, y compris les dispositifs de mise à feu, détonateurs, igniteurs, relais de détonation et cordeaux
+détonants, et leurs composants spécialement conçus;
+font exception les appareils et dispositifs qui sont utilisés dans les produits
+industriels, par exemple les gonfleurs de coussins d’air de voiture;
+3.2 explosifs et substances connexes, comme suit:
 a. amatol,
 b. nitrocellulose (contenant plus de 12,5 % d’azote),
 c. nitroglycol,
@@ -403,75 +384,42 @@ RS 946.202.1. L’annexe 3 peut être consultée sur le site internet suivant:
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à
 l’exportation > Produits industriels> Bases légales/listes des biens
 
-Mesures à l’encontre de la Libye
+Mesures à l’encontre de la Libye. O
 
 946.231.149.82
 
-4
-
-Equipements de protection autres que ceux cités dans la rubrique ML 13 de
+4 Equipements de protection autres que ceux cités dans la rubrique ML 13 de
 l’annexe 3 de l’OCB ou ceux spécialement conçus pour le sport et la
 protection au travail, comme suit:
-4.1
-vêtements blindés offrant une protection balistique et/ou une
+4.1 vêtements blindés offrant une protection balistique et/ou une
 protection contre les armes blanches;
-4.2
-casques offrant une protection balistique et/ou une protection contre
-les éclats, casques anti-émeutes, boucliers anti-émeutes et boucliers
-balistiques.
-
-5
-
-Autres simulateurs que ceux cités dans la rubrique ML 14 de l’annexe 3
-de l’OCB pour l’entraînement à l’utilisation d’armes à feu et leurs logiciels
-spécialement conçus.
-
-6
-
-Autres appareils de vision nocturne et d’image thermique et autres tubes
-intensificateurs d’image que ceux cités dans les annexes 3 et 5 de l’OCB.
-
-7
-
-Barbelé rasoir.
-
-8
-
-Couteaux militaires, couteaux de combat et baïonnettes munis d’une lame
-d’une longueur supérieure à 10 cm, autres que ceux cités au ch. 1 de
-l’annexe 5 de l’OCB.
-
-9
-
-Biens conçus pour exécuter des êtres humains, comme suit:
-9.1
-potences et guillotines;
-9.2
-chaises électriques;
-9.3
-chambres hermétiques, en acier ou en verre par exemple, conçues
-pour l’exécution d’êtres humains par l’administration d’un gaz ou
-d’un agent mortel;
-9.4
-systèmes d’injection automatique conçus pour l’exécution d’êtres
-humains par l’administration d’un agent chimique mortel.
-
-10
-
-Ceinturons à décharge électrique conçus pour immobiliser des êtres humains
-par l’administration de décharges électriques et ayant une tension à vide
-supérieure à 10 000 V.
-
-11
-
-Biens conçus pour immobiliser des êtres humains, comme suit:
-11.1 chaises de contrainte et panneaux équipés de menottes; ne sont pas
-visées les chaises conçues pour les personnes handicapées;
-11.2 fers à entraver, chaînes multiples, manilles et menottes ou bracelets à
-manille individuels; ne sont pas visées les menottes dont la dimension totale, chaîne comprise, mesurée depuis le bord extérieur d’une
-menotte jusqu’au bord extérieur de l’autre menotte est comprise
-entre 150 et 280 mm en position verrouillée et qui n’ont pas été
-modifiées de façon à provoquer une douleur physique ou des
+4.2 casques offrant une protection balistique et/ou une protection contre les
+éclats, casques anti-émeutes, boucliers anti-émeutes et boucliers balistiques.
+5 Autres simulateurs que ceux cités dans la rubrique ML 14 de l’annexe 3
+de l’OCB pour l’entraînement à l’utilisation d’armes à feu et leurs logiciels spécialement conçus.
+6 Autres appareils de vision nocturne et d’image thermique et autres tubes intensificateurs d’image que ceux cités dans les annexes 3 et 5 de l’OCB.
+7 Barbelé rasoir.
+8 Couteaux militaires, couteaux de combat et baïonnettes munis d’une lame d’une
+longueur supérieure à 10 cm, autres que ceux cités au ch. 1 de l’annexe 5 de
+l’OCB.
+9 Biens conçus pour exécuter des êtres humains, comme suit:
+9.1 potences et guillotines;
+9.2 chaises électriques;
+9.3 chambres hermétiques, en acier ou en verre par exemple, conçues pour
+l’exécution d’êtres humains par l’administration d’un gaz ou d’un agent
+mortel;
+9.4 systèmes d’injection automatique conçus pour l’exécution d’êtres humains
+par l’administration d’un agent chimique mortel.
+10 Ceinturons à décharge électrique conçus pour immobiliser des êtres humains par
+l’administration de décharges électriques et ayant une tension à vide supérieure à
+10 000 V.
+11 Biens conçus pour immobiliser des êtres humains, comme suit:
+11.1 chaises de contrainte et panneaux équipés de menottes; ne sont pas visées
+les chaises conçues pour les personnes handicapées;
+11.2 fers à entraver, chaînes multiples, manilles et menottes ou bracelets à manille individuels; ne sont pas visées les menottes dont la dimension totale,
+chaîne comprise, mesurée depuis le bord extérieur d’une menotte jusqu’au
+bord extérieur de l’autre menotte est comprise entre 150 et 280 mm en position verrouillée et qui n’ont pas été modifiées de façon à provoquer une
+douleur physique ou des
 souffrances;
 11.3 poucettes et vis pour les pouces, y compris les poucettes dentelées.
 
@@ -481,43 +429,30 @@ souffrances;
 
 Commerce extérieur
 
-12
-
-Dispositifs portatifs à décharge électrique, notamment les matraques à
+12 Dispositifs portatifs à décharge électrique, notamment les matraques à
 décharge électrique, les boucliers à décharges électriques, les armes
-d’étourdissement et les armes à fléchettes à décharge électrique et ayant une
-tension à vide supérieure à 10 000 V, autres que ceux cités au ch. 1 de
-l’annexe 5 de l’OCB;
-ne sont pas visés les dispositifs individuels à décharge électrique lorsqu’ils
-accompagnent leur utilisateur aux fins de la protection personnelle de
+d’étourdissement et les armes à fléchettes à décharge électrique et ayant une tension à vide supérieure à 10 000 V, autres que ceux cités au ch. 1 de l’annexe 5 de
+l’OCB;
+ne sont pas visés les dispositifs individuels à décharge électrique lorsqu’ils accompagnent leur utilisateur aux fins de la protection personnelle de
 celui-ci.
-
-13
-
-Agents utilisés à des fins de lutte contre les émeutes ou d’autoprotection et
-équipement portatif de projection associé, comme suit:
+13 Agents utilisés à des fins de lutte contre les émeutes ou d’autoprotection et équipement portatif de projection associé, comme suit:
 13.1 dispositifs portatifs conçus à des fins de lutte contre les émeutes ou
-d’autoprotection par l’administration ou la projection d’un agent
-chimique incapacitant autres que ceux cités au ch. 1 de l’annexe 5
+d’autoprotection par l’administration ou la projection d’un agent chimique
+incapacitant autres que ceux cités au ch. 1 de l’annexe 5
 de l’OCB;
-ce point ne s’applique pas aux dispositifs portatifs individuels lorsqu’ils accompagnent leur utilisateur à des fins de protection
+ce point ne s’applique pas aux dispositifs portatifs individuels lorsqu’ils
+accompagnent leur utilisateur à des fins de protection
 de celui-ci, même s’ils renferment un agent chimique;
 13.2 vanillylamide de l’acide pélargonique (PAVA) (CAS 2444-46-4);
 13.3 capsicum oléorésine (OC) (CAS 8023-77-6).
-
-14
-
-Equipements spécialement conçus pour la production des biens cités dans
+14 Equipements spécialement conçus pour la production des biens cités dans
 la présente liste.
-
-15
-
-Technologies spécifiques requises pour la mise au point, la production ou
+15 Technologies spécifiques requises pour la mise au point, la production ou
 l’utilisation des biens cités dans la présente liste.
 
 8
 
-Mesures à l’encontre de la Libye
+Mesures à l’encontre de la Libye. O
 
 946.231.149.82
 Annexe 213
@@ -528,9 +463,10 @@ par les sanctions financières
 
 13
 
-Non publiée au RO (voir RO 2013 255 957 2707 3203). Le texte de l’annexe peut être
-commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+Non publiée au RO (voir RO 2013 255 957 2707 3203 2014 2475). Le texte de l’annexe
+peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou
+consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure >
+Sanctions/Embargos.
 
 9
 
@@ -552,7 +488,7 @@ Non publiée au RO (voir RO 2013 255 957 2073, 2014 541). Le texte de l’annexe
 être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté
 sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
-Mesures à l’encontre de la Libye
+Mesures à l’encontre de la Libye. O
 
 946.231.149.82
 Annexe 415
@@ -563,9 +499,10 @@ de transit
 
 15
 
-Non publiée au RO (voir RO 2013 255 957 2707 3203). Le texte de l’annexe peut être
-commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+Non publiée au RO (voir RO 2013 255 957 2707 3203 2014 2475). Le texte de l’annexe
+peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou
+consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure >
+Sanctions/Embargos.
 
 11
 
