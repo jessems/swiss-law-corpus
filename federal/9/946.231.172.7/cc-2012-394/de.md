@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2014-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20140623/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20140623-de-pdf-a.pdf"
+version: "2014-08-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20140805/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20140805-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 8. Juni 2012 (Stand am 23. Juni 2014)
+vom 8. Juni 2012 (Stand am 5. August 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -640,50 +640,45 @@ Anhang 1
 Güter, die zur internen Repression verwendet werden können
 1
 
-Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199812 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 199713 (GKV) erfasst werden.
+Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung
+vom 25. Februar 199812 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 199713 (GKV) erfasst werden.
 
 2
 
 Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte
 Fahrzeuge, wie folgt:
-2.1
-mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders
-konstruiert oder geändert für die Bekämpfung von Ausschreitungen
-und Unruhen;
-2.2
-Fahrzeuge, besonders konstruiert oder geändert für die Abgabe von
+2.1 mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders
+konstruiert oder geändert für die Bekämpfung von Ausschreitungen und
+Unruhen;
+2.2 Fahrzeuge, besonders konstruiert oder geändert für die Abgabe von
 Stromstössen zur Abwehr von Angreifern;
-2.3
-Fahrzeuge, besonders konstruiert oder geändert für die Beseitigung
-von Barrikaden;
-2.4
-Fahrzeuge, besonders konstruiert für den Transport oder die
+2.3 Fahrzeuge, besonders konstruiert oder geändert für die Beseitigung von
+Barrikaden;
+2.4 Fahrzeuge, besonders konstruiert für den Transport oder die
 Überstellung von Strafgefangenen und/oder inhaftierten Personen;
-2.5
-Fahrzeuge und Anhänger, besonders konstruiert für die Errichtung
-mobiler Absperrungen;
-2.6
-Bestandteile der in den Ziffern 2.1–2.5 aufgeführten Fahrzeuge,
-besonders konstruiert für die Bekämpfung von Ausschreitungen und
-Unruhen.
+2.5 Fahrzeuge und Anhänger, besonders konstruiert für die Errichtung mobiler Absperrungen;
+2.6 Bestandteile der in den Ziffern 2.1–2.5 aufgeführten Fahrzeuge, besonders konstruiert für die Bekämpfung von Ausschreitungen und Unruhen.
 
 3
 
 Explosivstoffe und dazugehörige Ausrüstung, die nicht von Anhang 1 KMV
 und nicht von Anhang 3 GKV erfasst werden, wie folgt:
-3.1
-Geräte und Ausrüstung, besonders konstruiert zum Auslösen
-von Explosionen durch elektrische oder nicht elektrische Mittel,
-einschliesslich Zündvorrichtungen, Sprengkapseln, Zündern, Zündverstärkern, Sprengschnüren, sowie besonders konstruierte Bestandteile hierfür.
-Ausgenommen sind Geräte und Ausrüstung, die in industriellen
-Produkten zur Anwendung kommen, zum Beispiel Anzünder für
-Airbags.
-3.2
-Andere Explosivstoffe und dazugehörige Stoffe, wie folgt:
-a. Amatol;
-b. Nitrocellulose (mit mehr als 12,5 % Stickstoff)
-c. Nitroglykol;
-d. Pentaerythrittetranitrat (PETN);
+3.1 Geräte und Ausrüstung, besonders konstruiert zum Auslösen
+von Explosionen durch elektrische oder nicht elektrische Mittel, einschliesslich Zündvorrichtungen, Sprengkapseln, Zündern, Zündverstärkern, Sprengschnüren, sowie besonders konstruierte Bestandteile hierfür.
+Ausgenommen sind Geräte und Ausrüstung, die in industriellen Produkten zur Anwendung kommen, zum Beispiel Anzünder für Airbags.
+3.2 Andere Explosivstoffe und dazugehörige Stoffe, wie folgt:
+a.
+Amatol;
+b.
+Nitrocellulose (mit mehr als 12,5 % Stickstoff)
+c.
+Nitroglykol;
+d.
+Pentaerythrittetranitrat (PETN);
+e.
+Pikrylchlorid;
+f.
+2,4,6-Trinitrotoluol (TNT).
 
 12
 13
@@ -698,28 +693,24 @@ www.seco.admin.ch > Themen > Aussenwirtschaft > Exportkontrollen > Industrieprod
 
 Aussenhandel
 
-e. Pikrylchlorid;
-f. 2,4,6-Trinitrotoluol (TNT).
 4
 
 Schutzausrüstung, die weder von Nummer ML 13 Anhang 3 GKV erfasst
 noch besonders konstruiert ist für den Sport oder als Arbeitsschutz,
 wie folgt:
-4.1
-Körperpanzer mit ballistischem Schutz und/oder Stichschutz;
-4.2
-Helme mit ballistischem Schutz und/oder Splitterschutz, Schutzhelme, Schutzschilde und ballistische Schutzschilde.
+4.1 Körperpanzer mit ballistischem Schutz und/oder Stichschutz;
+4.2 Helme mit ballistischem Schutz und/oder Splitterschutz, Schutzhelme,
+Schutzschilde und ballistische Schutzschilde.
 
 5
 
-Andere Simulatoren als die von Nummer ML 14 Anhang 3 GKV erfassten
-für das Training im Gebrauch von Feuerwaffen und besonders entwickelte
-Software hierfür.
+Andere Simulatoren als die von Nummer ML 14 Anhang 3 GKV erfassten für
+das Training im Gebrauch von Feuerwaffen und besonders entwickelte Software hierfür.
 
 6
 
-Andere Nachtsicht- und Wärmebildausrüstung sowie Bildverstärkerröhren
-als die von den Anhängen 3 und 5 GKV erfassten.
+Andere Nachtsicht- und Wärmebildausrüstung sowie Bildverstärkerröhren als
+die von den Anhängen 3 und 5 GKV erfassten.
 
 7
 
@@ -727,23 +718,17 @@ Bandstacheldraht.
 
 8
 
-Militärmesser, Kampfmesser und Bajonette mit einer Klingenlänge von
-mehr als 10 cm, die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
+Militärmesser, Kampfmesser und Bajonette mit einer Klingenlänge von mehr
+als 10 cm, die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
 
 9
 
 Güter, die für die Hinrichtung von Menschen konstruiert sind, wie folgt:
-9.1
-Galgen und Fallbeile;
-9.2
-elektrische Stühle;
-9.3
-hermetisch verschliessbare Kammern, zum Beispiel hergestellt aus
-Stahl oder Glas, konstruiert zur Hinrichtung von Menschen durch
-Verabreichung von tödlichen Gasen oder Substanzen;
-9.4
-automatische Injektionssysteme, konstruiert zur Hinrichtung von
-Menschen durch Verabreichung einer letalen chemischen Substanz.
+9.1 Galgen und Fallbeile;
+9.2 elektrische Stühle;
+9.3 hermetisch verschliessbare Kammern, zum Beispiel hergestellt aus Stahl
+oder Glas, konstruiert zur Hinrichtung von Menschen durch Verabreichung von tödlichen Gasen oder Substanzen;
+9.4 automatische Injektionssysteme, konstruiert zur Hinrichtung von Menschen durch Verabreichung einer letalen chemischen Substanz.
 
 10
 
@@ -754,28 +739,27 @@ auszuüben.
 11
 
 Güter, konstruiert zur Fesselung von Menschen, wie folgt:
-11.1 Zwangsstühle und Fesselungsbretter. Nicht erfasst sind Stühle, die
-für behinderte Personen konstruiert sind;
-11.2 Fusseisen, Mehrpersonen-Fesseln, Fesseln und Einzelschellen oder
-Fesselarmbänder. Nicht erfasst sind Handschellen, deren Gesamtlänge einschliesslich Kette, gemessen im geschlossenen Zustand
-vom Aussenrand einer Schelle zum Aussenrand der anderen Schelle,
-zwischen 150 und 280 mm beträgt und die nicht verändert wurden,
-um körperliche Schmerzen oder Leiden zu verursachen.
-11.3 Daumenschellen und Daumenschrauben, einschliesslich gezackter
-Daumenschellen.
-
-12
-
-Massnahmen gegenüber Syrien. V
-
-946.231.172.7
+11.1 Zwangsstühle und Fesselungsbretter. Nicht erfasst sind Stühle, die für
+behinderte Personen konstruiert sind;
+11.2 Fusseisen, Mehrpersonen-Fesseln, Fesseln und Einzelschellen oder Fesselarmbänder. Nicht erfasst sind Handschellen, deren Gesamtlänge einschliesslich Kette, gemessen im geschlossenen Zustand vom Aussenrand
+einer Schelle zum Aussenrand der anderen Schelle, zwischen 150 und
+280 mm beträgt und die nicht verändert wurden, um körperliche
+Schmerzen oder Leiden zu verursachen.
+11.3 Daumenschellen und Daumenschrauben, einschliesslich gezackter Daumenschellen.
 
 12
 
 Tragbare Elektroschockgeräte, einschliesslich Elektroschock-Schlagstöcken,
 Elektroschock-Schilden, Elektroschockern (Paralysern) und ElektroschockPfeilwaffen, die eine Leerlaufspannung von mehr als 10 000 Volt haben und
 die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
-Nicht erfasst sind einzelne Elektroschockgeräte, wenn diese zum persönlichen Schutz mitgeführt werden.
+Nicht erfasst sind einzelne Elektroschockgeräte, wenn diese zum persönlichen
+Schutz mitgeführt werden.
+
+12
+
+Massnahmen gegenüber Syrien. V
+
+946.231.172.7
 
 13
 
@@ -784,8 +768,8 @@ Selbstschutz sowie dazugehörige tragbare Ausbringungsausrüstung,
 wie folgt:
 13.1 tragbare Geräte zur Bekämpfung von Ausschreitungen und Unruhen
 oder zum Selbstschutz durch Verabreichung oder Verbreitung einer
-handlungsunfähig machenden chemischen Substanz, die nicht von
-Ziffer 1 des Anhangs 5 GKV erfasst werden.
+handlungsunfähig machenden chemischen Substanz, die nicht von Ziffer
+1 des Anhangs 5 GKV erfasst werden.
 Nicht erfasst sind einzelne tragbare Geräte mit oder ohne chemische
 Substanz, wenn diese zum persönlichen Schutz mitgeführt werden.
 13.2 Pelargonsäurevanillylamid (Nonivamid, PAVA)
@@ -887,13 +871,13 @@ noch für die für Patentanmeldungen erforderlichen Mindestinformationen.
 -flugzeuge, besonders konstruiert oder angepasst für die Erhebung von Daten für die
 Erdöl- und Erdgasexploration, sowie besonders konstruierte Bestandteile hierfür.
 2. Sensoren, besonders konstruiert zur Durchführung von Arbeiten in Erdgas- und
-Erdölbohrlöchern, einschliesslich Sensoren für Messungen während des Bohrvor15
+Erdölbohrlöchern, einschliesslich Sensoren für Messungen während des Bohrvorgangs, sowie zugehörige Ausrüstung, besonders konstruiert zur Erhebung und Speicherung der von diesen Sensoren übermittelten Daten.
+15
 
 946.231.172.7
 
 Aussenhandel
 
-gangs, sowie zugehörige Ausrüstung, besonders konstruiert zur Erhebung und Speicherung der von diesen Sensoren übermittelten Daten.
 3. Bohrausrüstung, ausgelegt für Gesteinsbohrungen speziell zur Exploration oder
 zur Förderung von Erdöl, Erdgas und anderen natürlich vorkommenden Kohlenwasserstoffen.
 4. Bohrköpfe, Gestänge, Schwerstangen, Zentrierungsvorrichtungen und andere
@@ -932,6 +916,10 @@ Erstverarbeitung und Beförderung von Erdgas, mit Ausnahme von Gaskompressoren
 für Erdgastankstellen (Tankstellen für komprimiertes Erdgas/CNG), sowie besonders konstruierte Bestandteile hierfür.
 10. Steuerungsausrüstung für die Unterwasserproduktion und deren Bestandteile,
 die den «API- und ISO-Spezifikationen» für die Verwendung in Erdöl- und Erdgasbohrlöchern entsprechen.
+Technische Anmerkung:
+Für die Zwecke dieser Nummer bezieht sich «API- und ISO-Spezifikationen» auf die
+Spezifikation 17 F des American Petroleum Institute und/oder die ISO-Norm 13268
+für Steuersysteme für die Unterwasser-Produktion.
 
 16
 
@@ -939,13 +927,10 @@ Massnahmen gegenüber Syrien. V
 
 946.231.172.7
 
-Technische Anmerkung:
-Für die Zwecke dieser Nummer bezieht sich «API- und ISO-Spezifikationen» auf die
-Spezifikation 17 F des American Petroleum Institute und/oder die ISO-Norm 13268
-für Steuersysteme für die Unterwasser-Produktion.
 11. Pumpen, in der Regel Hochleistungs- und Hochdruckpumpen (mit einer Förderleistung von mehr als 0,3 m 3 /min und/oder mit einem Druck von mehr als 40 bar),
 besonders konstruiert zum Einpumpen von Bohrschlämmen und/oder Zement in
 Erdöl- und Erdgasbohrlöcher.
+
 1. B. Prüf- und Inspektionsgeräte
 1. Ausrüstung, besonders konstruiert zur Probenentnahme, Prüfung und Analyse der
 Eigenschaften von Bohrschlämmen, Bohrlochzementen und anderen speziell zur
@@ -956,6 +941,7 @@ Eigenschaften von Gesteinsproben, Flüssigkeits- und Gasproben und anderen Mater
 oder den damit verbundenen Erstverarbeitungsanlagen entnommen werden.
 3. Ausrüstung, besonders konstruiert zur Erhebung und Auswertung von Daten über
 die physikalischen und mechanischen Bedingungen eines Erdöl- und/oder Erdgasbohrlochs und zur Bestimmung der Eigenschaften der Gesteins- und Lagerstättenformation.
+
 1. C. Materialien
 1. Bohrschlamm, Additive für Bohrschlamm und deren Komponenten, besonders
 formuliert zur Stabilisierung von Erdöl- und Erdgasbohrlöchern während der Bohrung, zur Beförderung von Bohrklein zur Erdoberfläche sowie zur Schmierung und
@@ -969,9 +955,15 @@ Zemente und Materialien für die Zementation von Erdöl- und Erdgasbohrlöchern.
 3. Korrosionshemmer, Mittel zur Emulsionsbehandlung, Entschäumer und andere
 Chemikalien, besonders formuliert zur Verwendung bei Ölbohrungen und bei der
 Erstverarbeitung von aus einem Erdöl- und/oder Erdgasbohrloch gefördertem Rohöl.
+
 1. D. Software
 1. «Software», besonders entwickelt zur Erfassung und Auswertung von Daten aus
 seismischen, elektromagnetischen, magnetischen oder schwerkraftbezogenen Untersuchungen zur Feststellung der Prospektivität in Bezug auf Erdöl- oder Erdgasvorkommen.
+2. «Software», besonders entwickelt zur Speicherung, Analyse und Auswertung von
+Daten aus Bohrung und Förderung zum Zwecke der Bewertung der physischen
+Merkmale und des Verhaltens von Erdöl- und Erdgasvorkommen.
+3. «Software», besonders entwickelt zur «Verwendung» in Rohölförderungs- und
+-verarbeitungsanlagen oder in bestimmten Untereinheiten solcher Anlagen.
 
 17
 
@@ -979,11 +971,6 @@ seismischen, elektromagnetischen, magnetischen oder schwerkraftbezogenen Untersu
 
 Aussenhandel
 
-2. «Software», besonders entwickelt zur Speicherung, Analyse und Auswertung von
-Daten aus Bohrung und Förderung zum Zwecke der Bewertung der physischen
-Merkmale und des Verhaltens von Erdöl- und Erdgasvorkommen.
-3. «Software», besonders entwickelt zur «Verwendung» in Rohölförderungs- und
--verarbeitungsanlagen oder in bestimmten Untereinheiten solcher Anlagen.
 1. E. Technologie
 1. Für die «Entwicklung», «Herstellung» und «Verwendung» der von den Nummern 1.A.01 bis 1.A.11 erfassten Ausrüstung «unverzichtbare» «Technologie».
 
@@ -1019,16 +1006,17 @@ Verunreinigungen wie Salz, Feststoffen und Wasser aus Rohöl, sowie besonders
 konstruierte Bestandteile hierfür.
 8. Sämtliche Crackanlagen, einschliesslich Hydrocrackanlagen, und Kokereien,
 besonders konstruiert zur Umwandlung von Vakuumgasölen oder Vakuumrückständen, sowie besonders konstruierte Bestandteile hierfür.
+9. Wasserstoffbehandler, besonders konstruiert zur Entschwefelung von Benzin,
+Dieselschnitten und Kerosin, sowie besonders konstruierte Bestandteile hierfür.
+10. Katalytische Reformer, besonders konstruiert zur Umwandlung von entschwefeltem Benzin in hochoktaniges Benzin, sowie besonders konstruierte Bestandteile
+hierfür.
+
 18
 
 Massnahmen gegenüber Syrien. V
 
 946.231.172.7
 
-9. Wasserstoffbehandler, besonders konstruiert zur Entschwefelung von Benzin,
-Dieselschnitten und Kerosin, sowie besonders konstruierte Bestandteile hierfür.
-10. Katalytische Reformer, besonders konstruiert zur Umwandlung von entschwefeltem Benzin in hochoktaniges Benzin, sowie besonders konstruierte Bestandteile
-hierfür.
 11. Raffinerien zur C5-C6-Isomerisierung und Raffinerien zur Alkylierung von
 leichten Olefinen zwecks Verbesserung des Oktanindex von Kohlenwasserstoffschnitten.
 12. Pumpen, besonders konstruiert zur Beförderung von Rohöl und Kraftstoffen mit
@@ -1065,17 +1053,18 @@ Schwimmdachtanks.
 17. Flexible Unterwasser-Rohrleitungen mit einem Durchmesser grösser als 50 mm,
 besonders konstruiert zur Beförderung von Kohlenwasserstoffen und Injektionsflüssigkeiten, Wasser oder Gas.
 18. Flexible Hochdruck-Rohrleitungen für Über- und Unterwasseranwendungen.
+19. Isomerisierungsausrüstung, besonders konstruiert zur Herstellung von hochoktanigem Benzin unter Zufuhr leichter Kohlenwasserstoffe, sowie besonders konstruierte Bestandteile hierfür.
 
+2. B. Prüf- und Inspektionsgeräte
+1. Geräte, besonders konstruiert zur Prüfung und Analyse der Qualität (Eigenschaften) von Rohöl und Kraftstoffen.
 19
 
 946.231.172.7
 
 Aussenhandel
 
-19. Isomerisierungsausrüstung, besonders konstruiert zur Herstellung von hochoktanigem Benzin unter Zufuhr leichter Kohlenwasserstoffe, sowie besonders konstruierte Bestandteile hierfür.
-2. B. Prüf- und Inspektionsgeräte
-1. Geräte, besonders konstruiert zur Prüfung und Analyse der Qualität (Eigenschaften) von Rohöl und Kraftstoffen.
 2. Schnittstellen-Kontrollsysteme, besonders konstruiert zur Kontrolle und Optimierung der Entsalzung.
+
 2. C. Materialien
 1. Diethylenglykol (CAS 111-46-6), Triethylenglykol (CAS 112-27-6).
 2. N-Methylpyrrolidon (CAS 872-50-4), Sulfolan (CAS 126-33-0).
@@ -1106,15 +1095,10 @@ Hydrocracking.
 5. Benzinzusätze, besonders formuliert zur Erhöhung der Oktanzahl von Benzin.
 Anmerkung:
 Dazu zählen Ethyl-Tert-Butylether (ETBE) (CAS 637-92-3) und Methyl-Tert-Butylether (MTBE) (CAS 1634-04-4).
+
 2. D. Software
 1. «Software», besonders entwickelt zur «Verwendung» in Erdgasverflüssigungsanlagen oder bestimmten Untereinheiten solcher Anlagen.
 2. «Software», besonders entwickelt zur «Entwicklung», «Herstellung» oder «Verwendung» von Erdölraffinerien (einschliesslich deren Untereinheiten).
-
-20
-
-Massnahmen gegenüber Syrien. V
-
-946.231.172.7
 
 2. E. Technologie
 1. «Technologie» zur Aufbereitung und Reinigung von Roh-Erdgas (Dehydratisierung, Gasaufbereitung, Beseitigung von Verunreinigungen).
@@ -1122,6 +1106,12 @@ Massnahmen gegenüber Syrien. V
 3. «Technologie» zur Verschiffung von verflüssigtem Erdgas.
 4. «Technologie», die zur «Entwicklung», «Herstellung» oder «Verwendung» von
 zum Transport von flüssigem Erdgas besonders konstruierten Seeschiffen «unverzichtbar» ist.
+20
+
+Massnahmen gegenüber Syrien. V
+
+946.231.172.7
+
 5. «Technologie» zur Lagerung von Rohöl und Kraftstoffen.
 6. «Technologie», die zur «Entwicklung», «Herstellung» oder «Verwendung» von
 Raffinerien «unverzichtbar» ist, wie etwa:
@@ -1182,6 +1172,7 @@ b)
 Software, die allgemein zugänglich ist.
 
 «Ausrüstung, Technologie und Software zu Überwachungszwecken» umfasst Folgendes:
+
 A. Liste der Ausrüstungen
 –
 
@@ -1234,10 +1225,10 @@ Entschlüsselungsausrüstung für WEP- und WPA-Schlüssel
 Abhörausrüstung für geschützte und standardisierte Protokolle für die
 Sprachübermittlung über das Internet (VoIP)
 
-B. Software für die Entwicklung, Herstellung oder Verwendung der oben in
-Buchstabe A beschriebenen Ausrüstung.
-C. Technologie für die Entwicklung, Herstellung oder Verwendung der oben in
-Buchstabe A beschriebenen Ausrüstung.
+B. Software für die Entwicklung, Herstellung oder Verwendung der
+oben in Buchstabe A beschriebenen Ausrüstung.
+C. Technologie für die Entwicklung, Herstellung oder Verwendung der
+oben in Buchstabe A beschriebenen Ausrüstung.
 Ausrüstung, Technologie und Software, die unter diese Kategorien fällt, ist nur
 insoweit Gegenstand des vorliegenden Anhangs, als sie von der allgemeinen Beschreibung für «Systeme für das Abhören und die Überwachung des Internets, des
 Telefonverkehrs und der Satellitenkommunikation» erfasst wird.
@@ -1357,8 +1348,9 @@ Finanzsanktionen richten
 
 28
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 583 1369 3675, 2014 1891). Der Inhalt
-des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+In der AS nicht veröffentlicht (siehe AS 2013 255 583 1369 3675, 2014 1891 2477). Der
+Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern
+bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
 27
 
@@ -1515,8 +1507,6 @@ ex 6113 00,
 ex 6114,
 ex 6210 20 00,
 ex 6210 30 00,
-ex 6210 40 00,
-ex 6210 50 00,
 
 Fahrzeuge für Luft-, Strassen- oder Wasserverkehr sowie Teile und
 Zubehör dazu; im Falle neuer Fahrzeuge: mit einem Verkaufspreis von
@@ -1532,6 +1522,8 @@ Fr. 1000.–/Stück
 
 Zolltarif-Nr.
 
+ex 6210 40 00,
+ex 6210 50 00,
 ex 6211 11 00,
 ex 6211 12 00,
 ex 6211 20,
