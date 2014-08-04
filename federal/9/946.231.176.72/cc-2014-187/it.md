@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/187"
 title: "Ordinanza del 2 aprile 2014 che istituisce provvedimenti per impedire l'aggiramento delle sanzioni internazionali in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2014-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/187/20140520/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-187-20140520-it-pdf-a.pdf"
+version: "2014-08-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/187/20140805/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-187-20140805-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,12 @@ Ordinanza
 che istituisce provvedimenti per impedire l’aggiramento
 delle sanzioni internazionali in relazione
 alla situazione in Ucraina
-del 2 aprile 2014 (Stato 20 maggio 2014)
+del 2 aprile 2014 (Stato 5 agosto 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
 ordina:
+
 Art. 1
 
 Divieto di apertura di nuove relazioni d’affari
@@ -67,9 +68,6 @@ all’articolo 9 LEmb.
 viola l’articolo 3 della presente ordinanza è punito conformemente
 all’articolo 10 LEmb.
 
-3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
-
-SECO; essa può ordinare sequestri o confische.
 RU 2014 877
 1
 RS 946.231
@@ -77,9 +75,13 @@ RS 946.231
 1
 
 946.231.176.72
-Art. 5
 
 Commercio con l’estero
+
+3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
+
+SECO; essa può ordinare sequestri o confische.
+Art. 5
 
 Pubblicazione
 
@@ -105,10 +107,10 @@ alle misure finanziarie
 
 2
 
-L'all. e le sue mod. non è pubblicato nella RU (vedi RU 2014 1003 1213). È possibile
-ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg
-36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch >
-Temi > Politica economica esterna > Sanzioni / Embarghi.
+L'all. e le sue mod. non è pubblicato nella RU (vedi RU 2014 1003 1213 e 2479).
+È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO,
+Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni/Embarghi.
 
 3
 
