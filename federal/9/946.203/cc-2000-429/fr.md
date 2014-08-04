@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al-Qaïda» ou aux Taliban"
 lang: "fr"
-version: "2014-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20140626/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20140626-fr-pdf-a.pdf"
+version: "2014-08-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20140805/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20140805-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ au groupe «Al-Qaïda» ou aux Taliban1
 
 946.203
 
-du 2 octobre 2000 (Etat le 26 juin 2014)
+du 2 octobre 2000 (Etat le 5 août 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
 internationales (loi sur les embargos)2,3
 arrête:
+
 Art. 14
 
 Interdiction de fournir de l’équipement militaire et des biens
@@ -44,7 +45,6 @@ et morales, aux groupes ou aux entités cités à l’annexe 2 sont interdits.7
 le contrôle des biens8, la loi fédérale du 13 décembre 1996 sur le matériel de guerre9
 ainsi que leurs ordonnances d’application ne sont pas applicables.
 Art. 1a10
-
 RO 2000 2642
 1
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2002, en vigueur depuis le 2 mai 2002
@@ -302,8 +302,8 @@ de fournir de l’équipement militaire
 6
 
 Non publiée au RO (voir RO 2013 255 465 691 819 1217 1365 2069 2445 2705 3201
-3281 4097 5493, 2014 393 631 933 1407 2149). Le texte de l’annexe peut être commandé
-au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+3281 4097 5493, 2014 393 631 933 1407 2149 2471). Le texte de l’annexe peut être
+commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
 Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
