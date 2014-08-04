@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/187"
 title: "Ordonnance du 2 avril 2014 instituant des mesures visant à empêcher le contournement de sanctions internationales en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2014-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/187/20140520/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-187-20140520-fr-pdf-a.pdf"
+version: "2014-08-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/187/20140805/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-187-20140805-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,12 @@ Ordonnance
 instituant des mesures visant à empêcher le contournement
 de sanctions internationales en lien avec
 la situation en Ukraine
-du 2 avril 2014 (Etat le 20 mai 2014)
+du 2 avril 2014 (Etat le 5 août 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
 arrête:
+
 Art. 1
 
 Interdiction de nouer de nouvelles relations d’affaires
@@ -61,10 +62,6 @@ Dispositions pénales
 1 Quiconque contrevient aux dispositions de l’art. 1 est puni conformément à l’art. 9
 
 LEmb.
-2 Quiconque
-
-contrevient aux dispositions de l’art. 3 est puni conformément à
-l’art. 10 LEmb.
 
 RO 2014 877
 1
@@ -75,6 +72,11 @@ RS 946.231
 946.231.176.72
 
 Commerce extérieur
+
+2 Quiconque
+
+contrevient aux dispositions de l’art. 3 est puni conformément à
+l’art. 10 LEmb.
 
 3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
 
@@ -111,9 +113,10 @@ par les mesures financières
 
 3
 
-Cette annexe et ses mod. ne sont publiées ni au RO ni au RS (voir RO 2014 1003 1213).
-Commande: SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne. Téléchargement:
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+Cette annexe et ses mod. ne sont publiées ni au RO ni au RS (voir RO 2014 1003 1213
+2479). Commande: SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+Téléchargement: www.seco.admin.ch > Thèmes > Politique économique extérieure >
+Sanctions/Embargos.
 
 3
 
