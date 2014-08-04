@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2014-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20140626/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20140626-de-pdf-a.pdf"
+version: "2014-08-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20140805/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20140805-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,13 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 26. Juni 2014)
+vom 2. Oktober 2000 (Stand am 5. August 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
 die Durchsetzung von internationalen Sanktionen (Embargogesetz, EmbG),3
 verordnet:
+
 Art. 14
 
 Verbot der Lieferung von Rüstungsgütern und verwandtem Material
@@ -35,7 +36,6 @@ oder Ausbildung im Zusammenhang mit militärischen Tätigkeiten an die in Anhang
 
 13. Dezember 19968 sowie das Kriegsmaterialgesetz vom 13. Dezember 19969 und
 deren Ausführungsverordnungen anwendbar sind.
-Art. 1a10
 
 AS 2000 1646
 1
@@ -60,9 +60,6 @@ Fassung gemäss Ziff. I der V vom 1. Mai 2002, in Kraft seit 2. Mai 2002 (AS 200
 SR 946.202
 9
 SR 514.51
-10
-Eingefügt durch Ziff. I der V vom 11. April 2001 (AS 2001 1353). Aufgehoben durch
-Ziff. I der V vom 1. Mai 2002, mit Wirkung seit 2. Mai 2002 (AS 2002 1646).
 
 1
 
@@ -70,6 +67,7 @@ Ziff. I der V vom 1. Mai 2002, mit Wirkung seit 2. Mai 2002 (AS 2002 1646).
 
 Aussenhandel
 
+Art. 1a10
 Art. 211
 Art. 2a–2b12
 Art. 313
@@ -108,7 +106,7 @@ fallen, müssen diese dem SECO unverzüglich melden.14
 3 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.15
-
+10
 11
 12
 13
@@ -117,6 +115,8 @@ der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.15
 
 2
 
+Eingefügt durch Ziff. I der V vom 11. April 2001 (AS 2001 1353). Aufgehoben durch
+Ziff. I der V vom 1. Mai 2002, mit Wirkung seit 2. Mai 2002 (AS 2002 1646).
 Aufgehoben durch Ziff. I der V vom 1. Mai 2002, mit Wirkung seit 2. Mai 2002
 (AS 2002 1646).
 Eingefügt durch Ziff. I der V vom 11. April 2001 (AS 2001 1353). Aufgehoben durch
@@ -303,9 +303,9 @@ Lieferung von Rüstungsgütern richten
 29
 
 In der AS nicht veröffentlicht (siehe AS 2013 255 465 691 819 1217 1365 2069 2445
-2705 3201 3281 4097 5493, 2014 393 631 933 1407 2149). Der Inhalt des Anhangs kann
-beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder eingesehen
-werden unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/ Embargos.
+2705 3201 3281 4097 5493, 2014 393 631 933 1407 2149 2471). Der Inhalt des Anhangs
+kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder eingesehen werden unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/
+Embargos.
 
 7
 
