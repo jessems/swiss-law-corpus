@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/202"
 title: "Ordinanza dell&#700;USAV del 9 aprile 2014 che istituisce provvedimenti per prevenire l&#700;introduzione della peste suina africana da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2014-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/202/20140719/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-202-20140719-it-pdf-a.pdf"
+version: "2014-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/202/20140808/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-202-20140808-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dellʼUSAV
 che istituisce provvedimenti per prevenire lʼintroduzione
 della peste suina africana da taluni Stati membri
 dell’Unione europea
-del 9 aprile 2014 (Stato 19 luglio 2014)
+del 9 aprile 2014 (Stato 8 agosto 2014)
 
 LʼUfficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto lʼarticolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -188,36 +188,36 @@ Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
 Produzione agricola
 
 Allegato10
-(art. 2 cpv. 1, 3, 4 cpv. 1 e 2, 5 cpv. 1, 6 cpv. 1, 7 cpv. 1 e 2)
+(art. 2 cpv. 1, art. 3, 4 cpv. 1 e 2, 5 cpv. 1, 6 cpv. 1, 7 cpv. 1 e 2)
 
 Stati membri e zone interessate
 1
+1.1
 
 Rischio riconducibile a un’eventuale prossimità
 alla popolazione di suini selvatici infetta dalla peste suina
 africana
 Lituania
 
-1.1
-
 Le seguenti zone in Lituania:
-a)
+–
 
-nella contea (apskritis) di Vilnius:
-– parte del comune distrettuale di Vilnius [a sud delle strade n. A2
-(E 272) e n. 103],
-– il comune distrettuale di Trakai e il comune di Elektrėnai;
+nella contea (apskritis) di Marijampolė, i comuni distrettuali di Kalvarija,
+Marijampolė, Kazlų Rūda;
 
-b)
+–
 
-nella contea (apskritis) di Marijampolė:
-– il comune di Marijampolė, il comune di Kalvarija e il comune di Kazlų
-Rūda;
+nella contea (apskritis) di Kaunas, i comuni distrettuali di Prienai e Birštonas;
 
-c)
+–
 
-nella contea (apskritis) di Kaunas:
-– il comune distrettuale di Prienai e il comune di Birštonas.
+nella contea (apskritis) di Vilnius, i comuni distrettuali di Trakai, Elektrėnai,
+il comune urbano di Vilnius e i comuni distrettuali di Vilnius e Švenčionys;
+
+–
+
+nella contea (apskritis) di Utena, i comuni distrettuali di Molėtai, Utena,
+Zarasai e Visaginas.
 
 1.2
 
@@ -268,8 +268,9 @@ Tykocin, Zabłudów e Dobrzyniewo Duże nel distretto di Białystok;
 
 i comuni di Bielsk Podlaski, con la città di Bielsk Podlaski, Orla e Wyszki
 nel distretto di Bielsk;
-Aggiornato dal n. I dell’O dellʼUSAV del 17 lug. 2014, in vigore dal 19 lug. 2014
-(RU 2014 2381).
+
+Aggiornato dai n. I delle O dellʼUSAV del 17 lug. 2014 (RU 2014 2381) e del 7 ago.
+2014, in vigore dallʼ8 ago. 2014 (RU 2014 2503).
 
 Provvedimenti per prevenire lʼintroduzione della peste suina africana
 da taluni Stati membri dell’UE. O dellʼUSAV
@@ -288,37 +289,102 @@ Lettonia
 Le seguenti zone in Lettonia:
 –
 
-Nel novads di Rēzeknes i pagasti di Stoļerovas, Griškānu, Čornajas, Lūznavas, Maltas, Feimaņu, Silmalas e Ozolaines;
+l’intero comune (novads) di Mazsalaca;
 
 –
 
-Nel novads di Riebiņi i pagasti di Riebiņu, Rušonas e Silajāņu;
+l’intero comune (novads) di Aloja;
 
 –
 
-Nel novads di Preiļi i pagasti di Pelēču, Preiļu è Aizkalnes;
+l’intero comune (novads) di Kocēni e la città (pilsēta) di Valmiera;
 
 –
 
-Nel novads di Ludza i pagasti of Cirmas, Pureņu, Ņukšu, Isnaudas, Pildas,
-Nirzas e Briģu;
+l’intero comune (novads) di Priekuļi;
 
 –
 
-Nel novads di Zilupe i pagasti di Lauderu e Zaļesjes;
+nel comune (novads) di Rauna, la frazione (pagasts) di Rauna;
 
 –
 
-Nel novads di Daugavpils i pagasti di Dubnas, Višķu, Ambeļu, Biķernieku,
-Naujenes, Salienas, Vecsalienas, Skrudalienas, Demenes, Laucesas, Tabores
-e Maļinovas;
+l’intero comune (novads) di Smiltene;
 
 –
 
-L’insieme dei novadi di Ciblas.
+l’intero comune (novads) di Ape;
+
+–
+
+nel comune (novads) di Ludza, le frazioni (pagasti) di Cirma, Pureņi, Ņukši,
+Isnauda, Pilda, Nirza e Briģi;
+
+–
+
+l’intero comune (novads) di Cibla;
+
+–
+
+nel comune (novads) di Rēzekne, le frazioni (pagasti) di Stoļerova, Griškāni,
+Čornaja, Lūznava, Malta, Feimaņi, Silmala, Ozolaine, Ozolmuiža e Sakstagala;
+
+–
+
+nel comune (novads) di Viļāni, le frazioni (pagasti) di Sokolki e Viļāni;
+
+–
+
+nel comune (novads) di Riebiņi, le frazioni (pagasti) di Riebiņi, Rušona,
+Silajāņi, Galēni e Stabulnieki;
+
+–
+
+l’intero comune (novads) di Preiļi;
+
+–
+
+nel comune (novads) di Līvāni, la frazione (pagasts) di Sutri;
+
+–
+
+l’intero comune (novads) di Vārkava;
+
+–
+
+nel comune (novads) di Daugavpils, le frazioni (pagasti) di Dubna, Višķi,
+Ambeļi, Biķernieku, Naujene, Saliena, Vecsaliena, Skrudaliena, Demene,
+Laucesa, Tabore, Maļinova, Kalupe e Vabole.
+
+1.4
+
+Estonia
+
+Le seguenti zone in Estonia:
+–
+
+nella contea (maakond) di Viljandi, i comuni rurali (vald) di Karski e Abja
+(compreso il comune di Moisakula);
+
+–
+
+nella contea (maakond) di Valga, i comuni rurali (vald) di Põdrala, Helme,
+Puka, Hummuli, Õru, Palupera, Otepää, Tõlliste, Karula, Taheva e Sangaste
+e le città (linn) Valga e Tõrva;
+
+–
+
+nella contea (maakond) di Võru, i comuni rurali (vald) di Urvaste, Antsla,
+Mõniste e Varstu.
+
+5
+
+916.443.107
 
 2
 2.1
+
+Produzione agricola
 
 Rischio riconducibile alla presenza del virus della peste suina
 africana nella popolazione di suini selvatici
@@ -361,50 +427,110 @@ nel distretto di Białystok;
 i comuni di Dąbrowa Białostocka, Janów, Krynki, Kuźnica, Nowy Dwór,
 Sidra, Sokółka e Szudziałowo nel distretto di Sokółka.
 
-5
-
-916.443.107
-
 2.3
-
-Produzione agricola
 
 Lettonia
 
 Le seguenti zone in Lettonia:
 –
 
-Nel novads di Rēzeknes i pagasti di Pušas, Mākoņkalna e Kaunatas;
+l’intero comune (novads) di Rūjiena;
 
 –
 
-L’insieme dei novadi di Dagdas;
+nel comune (novads) di Naukšēni, la frazione (pagasts) di Ķoņi;
 
 –
 
-Nel novads di Aglonas i pagasti di Šķeltovas, Grāveru e Kastuļinas;
+nel comune (novads) di Burtnieki, le frazioni (pagasti) di Vecate, Matīši,
+Burtnieki e Valmiera;
 
 –
 
-L’insieme dei novadi di Krāslavas;
+l’intero comune (novads) di Beverīna;
 
 –
 
-Nel novads di Ludza i pagasti di Rundēnu e Istras;
-
-–
-
-Nel novads di Zilupe il pagasti di Pasienas.
+nel comune (novads) di Valka, le frazioni (pagasti) di Vijciems e Zvārtava.
 
 3
 3.1
 
-Rischio riconducibile alla presenza del virus
-della peste suina africana nelle aziende suinicole e
-nella popolazione di suini selvatici
+Rischio riconducibile alla presenza del virus della peste suina
+africana nelle aziende suinicole e nella popolazione
+di suini selvatici
 Italia
 
 Le seguenti zone in Italia:
 tutto il territorio della Sardegna.
 
 6
+
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
+
+3.2
+
+916.443.107
+
+Lettonia
+
+Le seguenti zone in Lettonia:
+–
+
+l’intero comune (novads) di Zilupe;
+
+–
+
+nel comune (novads) di Ludza, le frazioni (pagasti) di Rundēni e Istra;
+
+–
+
+nel comune (novads) di Rēzekne, le frazioni (pagasti) di Puša, Mākoņkalns e
+Kaunata;
+
+–
+
+l’intero comune (novads) di Dagda;
+
+–
+
+l’intero comune (novads) di Aglona;
+
+–
+
+l’intero comune (novads) di Krāslava;
+
+–
+
+nel comune (novads) di Valka, le frazioni (pagasti) di Kārķi, Ērģeme e
+Valka;
+
+–
+
+l’intero comune (novads) di Strenči;
+
+–
+
+nel comune (novads) di Burtnieki, le frazioni (pagasti) di Ēvele e Rencēni;
+
+–
+
+nel comune (novads) di Naukšēni, la frazione (pagasts) di Naukšēni.
+
+3.3
+
+Lituania
+
+Le seguenti zone in Lituania:
+–
+
+nella contea (apskritis) di Utena, il comune distrettuale di Ignalina.
+
+7
+
+916.443.107
+
+8
+
+Produzione agricola
