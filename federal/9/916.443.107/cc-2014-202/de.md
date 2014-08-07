@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/202"
 title: "Verordnung des BLV vom 9. April 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2014-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/202/20140719/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-202-20140719-de-pdf-a.pdf"
+version: "2014-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/202/20140808/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-202-20140808-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Afrikanischen Schweinepest aus bestimmten
 Mitgliedstaaten der Europäischen Union
-vom 9. April 2014 (Stand am 19. Juli 2014)
+vom 9. April 2014 (Stand am 8. August 2014)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -205,32 +205,31 @@ Anhang10
 
 Betroffene Mitgliedstaaten und Gebiete
 1
+1.1
 
 Risiko hervorgerufen durch eine gewisse Nähe
 zu der mit der Afrikanischen Schweinepest infizierten
 Wildschweinpopulation
 Litauen
 
-1.1
-
 Die folgenden Gebiete in Litauen:
-a)
+–
 
-in der Region Vilnius (Apskritis):
-– ein Teil des Landkreises Vilnius (Südteil ab den Strassen Nr. A2 (E272)
-und Nr. 103),
-– Landkreis Trakai und Gemeinde Elektrėnai;
-
-b)
-
-in der Region Marijampolė (Apskritis):
-– Gemeinde Marijampolė, Gemeinde Kalvarija und Gemeinde Kazlų
+im Bezirk Marijampolė die Gemeinden Kalvarija, Marijampolė und Kazlų
 Rūda;
 
-c)
+–
 
-in der Region Kaunas (Apskritis):
-– Landkreis Prienai und Gemeinde Birštonas.
+im Bezirk Kaunas die Gemeinden Prienai und Birštonas;
+
+–
+
+im Bezirk Vilnius die Gemeinden Trakai und Elektrėnai, die Stadtgemeinde
+Vilnius sowie Vilnius und Švenčionys;
+
+–
+
+im Bezirk Utena die Gemeinden Molėtai, Utena, Zarasai und Visaginas.
 
 1.2
 
@@ -278,14 +277,6 @@ die Gemeinden Suchowola und Korycin im Bezirk Sokólski;
 die Gemeinden Choroszcz, Juchnowiec Kościelny, Suraż, Turośń Kościelna,
 Tykocin, Zabłudów und Dobrzyniewo Duże im Bezirk Białostocki;
 
-Bereinigt gemäss Ziff. I der V des BLV vom 17. Juli 2014, in Kraft seit 19. Juli 2014
-(AS 2014 2381).
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
-916.443.107
-
 –
 
 die Gemeinden Bielsk Podlaski mit der Stadt Bielsk Podlaski, Orla und
@@ -296,44 +287,113 @@ Wyszki im Bezirk Bielski;
 die Gemeinden Narew, Narewka, Białowieża, Czyże, Dubicze Cerkiewne
 und Hajnówka mit der Stadt Hajnówka im Bezirk Hajnowski.
 
+Bereinigt gemäss Ziff. I der V des BLV vom 7. Aug. 2014, in Kraft seit 8. Aug. 2014
+(AS 2014 2503).
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
 1.3
+
+916.443.107
 
 Lettland
 
 Die folgenden Gebiete in Lettland:
 –
 
-Im Bezirk Rēzeknes die Gemeinden Stoļerovas, Griškānu, Čornajas, Lūznavas, Maltas, Feimaņu, Silmalas und Ozolaines;
+der gesamte Bezirk Mazsalaca;
 
 –
 
-Im Bezirk Riebiņi die Gemeinden Riebiņu, Rušonas und Silajāņu;
+der gesamte Bezirk Aloja;
 
 –
 
-Im Bezirk Preiļi die Gemeinden Pelēču, Preiļu und Aizkalnes;
+der gesamte Bezirk Kocēni und die Stadt Valmiera;
 
 –
 
-Im Bezirk Ludza die Gemeinden Cirmas, Pureņu, Ņukšu, Isnaudas, Pildas,
-Nirzas und Briģu;
+der gesamte Bezirk Priekuļi;
 
 –
 
-Im Bezirk Zilupe die Gemeinden Lauderu und Zaļesjes;
+im Bezirk Rauna die Gemeinde Rauna;
 
 –
 
-Im Bezirk Daugavpils die Gemeinden Dubnas, Višķu, Ambeļu, Biķernieku,
-Naujenes, Salienas, Vecsalienas, Skrudalienas, Demenes, Laucesas, Tabores
-und Maļinovas;
+der gesamte Bezirk Smiltene;
 
 –
 
-Der gesamte Bezirk Ciblas.
+der gesamte Bezirk Ape;
+
+–
+
+im Bezirk Ludza die Gemeinden Cirma, Pureņi, Ņukši, Isnauda, Pilda, Nirza
+und Briģi;
+
+–
+
+der gesamte Bezirk Cibla;
+
+–
+
+im Bezirk Rēzekne die Gemeinden Stoļerova, Griškāni, Čornaja, Lūznava,
+Malta, Feimaņi, Silmala, Ozolaine, Ozolmuiža und Sakstagala;
+
+–
+
+im Bezirk Viļāni die Gemeinden Sokolki und Viļāni;
+
+–
+
+im Bezirk Riebiņi die Gemeinden Riebiņi, Rušona, Silajāņi, Galēni und Stabulnieki;
+
+–
+
+der gesamte Bezirk Preiļi;
+
+–
+
+im Bezirk Līvāni die Gemeinde Sutri;
+
+–
+
+der gesamte Bezirk Vārkava;
+
+–
+
+im Bezirk Daugavpils die Gemeinden Dubna, Višķi, Ambeļi, Biķernieki,
+Naujene, Saliena, Vecsaliena, Skrudaliena, Demene, Laucesa, Tabore, Maļinovas, Kalupe und Vabole.
+
+1.4
+
+Estland
+
+Die folgenden Gebiete in Estland:
+–
+
+im Kreis Viljandi die Gemeinden Karksi und Abja (einschliesslich der Stadt
+Moisakula);
+
+–
+
+im Kreis Valga die Gemeinden Põdrala, Helme, Puka, Hummuli, Õru, Palupera, Otepää, Tõlliste, Karula, Taheva und Sangaste sowie die Städte Valga
+und Tõrva;
+
+–
+
+im Kreis Võru die Gemeinden Urvaste, Antsla, Mõniste und Varstu.
+
+5
+
+916.443.107
 
 2
 2.1
+
+Landwirtschaftliche Produktion
 
 Risiko hervorgerufen durch das Vorhandensein des Virus
 der Afrikanischen Schweinepest in der
@@ -366,12 +426,6 @@ die Gemeinden Giby und Sejny mit der Stadt Sejny im Bezirk Sejneński;
 
 die Gemeinden Lipsk und Płaska im Bezirk Augustowski;
 
-5
-
-916.443.107
-
-Landwirtschaftliche Produktion
-
 –
 
 die Gemeinden Czarna Białostocka, Gródek, Supraśl, Wasilków und
@@ -389,27 +443,23 @@ Lettland
 Die folgenden Gebiete in Lettland:
 –
 
-Im Bezirk Rēzeknes die Gemeinden Pušas, Mākoņkalna und Kaunatas;
+der gesamte Bezirk Rūjiena;
 
 –
 
-Der gesamte Bezirk Dagdas;
+im Bezirk Naukšēni die Gemeinde Ķoņi;
 
 –
 
-Im Bezirk Aglonas die Gemeinden Šķeltovas, Grāveru und Kastuļinas;
+im Bezirk Burtnieki die Gemeinden Vecate, Matīši, Burtnieki und Valmiera;
 
 –
 
-Der gesamte Bezirk Krāslavas;
+der gesamte Bezirk Beverīna;
 
 –
 
-Im Bezirk Ludza die Gemeinden Rundēnu und Istras;
-
-–
-
-Im Bezirk Zilupe die Gemeinde Pasienas.
+im Bezirk Valka die Gemeinden Vijciems und Zvārtava.
 
 3
 3.1
@@ -420,6 +470,73 @@ der Wildschweinpopulation
 Italien
 
 Die folgenden Gebiete in Italien:
-Alle Gebiete Sardiniens.
+das gesamte Gebiet Sardiniens.
 
 6
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
+3.2
+
+916.443.107
+
+Lettland
+
+Die folgenden Gebiete in Lettland:
+–
+
+der gesamte Bezirk Zilupe;
+
+–
+
+im Bezirk Ludza die Gemeinden Rundēni und Istra;
+
+–
+
+im Bezirk Rēzekne die Gemeinden Puša, Mākoņkalns und Kaunata;
+
+–
+
+der gesamte Bezirk Dagda;
+
+–
+
+der gesamte Bezirk Aglona;
+
+–
+
+der gesamte Bezirk Krāslava;
+
+–
+
+im Bezirk Valka die Gemeinden Kārķi, Ērģeme und Valka;
+
+–
+
+der gesamte Bezirk Strenči;
+
+–
+
+im Bezirk Burtnieki die Gemeinden Ēvele und Rencēni;
+
+–
+
+im Bezirk Naukšēni die Gemeinde Naukšēni.
+
+3.3
+
+Litauen
+
+Die folgenden Gebiete in Litauen:
+–
+
+im Bezirk Utena die Gemeinde Ignalina.
+
+7
+
+916.443.107
+
+8
+
+Landwirtschaftliche Produktion

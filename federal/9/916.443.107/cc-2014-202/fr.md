@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/202"
 title: "Ordonnance de l'OSAV du 9 avril 2014 instituant des mesures destinées à prévenir l'introduction de la peste porcine africaine présente dans certains Etats membres de l'Union européenne"
 lang: "fr"
-version: "2014-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/202/20140719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-202-20140719-fr-pdf-a.pdf"
+version: "2014-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/202/20140808/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-202-20140808-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de la peste porcine africaine présente dans certains
 Etats membres de l’Union européenne
-du 9 avril 2014 (Etat le 19 juillet 2014)
+du 9 avril 2014 (Etat le 8 août 2014)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -203,31 +203,32 @@ Annexe11
 
 Etats membres et zones concernés
 1
+1.1
 
 Risque découlant d’une proximité relative de
 la population de porcs sauvages contaminés par
 la peste porcine africaine
 Lituanie
 
-1.1
-
 Les zones suivantes en Lituanie:
-a)
+–
 
-dans l’apskritis de Vilnius:
-– une partie de la municipalité du district de Vilnius (au sud des routes
-A2 (E272) et 103),
-– la municipalité du district de Trakai et la municipalité d’Elektrėnai;
+dans l’apskritis de Marijampolė, les municipalités de district de Kalvarija, de
+Marijampolė et de Kazlų Rūda;
 
-b)
+–
 
-dans l’apskritis de Marijampolė:
-– les municipalités de Marijampolė, de Kalvarija et de Kazlų Rūda;
+dans l’apskritis de Kaunas, les municipalités de district de Prienai et de Birštonas;
 
-c)
+–
 
-dans l’apskritis de Kaunas:
-– la municipalité du district de Prienai et la municipalité de Birštonas.
+dans l’apskritis de Vilnius, les municipalités de district de Trakai,
+d’Elektrėnai, de Vilnius et de Švenčionys et la municipalité de Vilnius-ville;
+
+–
+
+dans l’apskritis d’Utena, les municipalités de district de Molėtai, d’Utena, de
+Zarasai et de Visaginas.
 
 1.2
 
@@ -277,8 +278,8 @@ dans le district de Białystok, les communes de Choroszcz, de Juchnowiec
 Kościelny, de Suraż, de Turośń Kościelna, de Tykocin, de Zabłudów et de
 Dobrzyniewo Duże;
 
-Mise à jour selon le ch. I de l’O de l’OSAV du 17 juil. 2014, en vigueur depuis le
-19 juil. 2014 (RO 2014 2381).
+Mise à jour selon le ch. I de l’O de l’OSAV du 7 août 2014, en vigueur depuis le
+8 août 2014 (RO 2014 2503).
 
 Mesures destinées à prévenir l’introduction de la peste porcine africaine
 présente dans certains Etats membre de l’UE. O de l’OSAV
@@ -302,35 +303,97 @@ Lettonie
 Les zones suivantes en Lettonie:
 –
 
-dans l’arrondissement de Rēzeknes, les communes de Stoļerovas, Griškānu,
-Čornajas, Lūznavas, Maltas, Feimaņu, Silmalas et Ozolaines;
+tout l’arrondissement de Mazsalaca;
 
 –
 
-dans l’arrondissement de Riebiņi, les communes de Riebiņu, Rušonas et
-Silajāņu;
+tout l’arrondissement d’Aloja;
 
 –
 
-dans l’arrondissement de Preiļi, les communes de Pelēču, Preiļu et Aizkalnes;
+tout l’arrondissement de Kocēni et la ville de Valmiera;
 
 –
 
-dans l’arrondissement de Ludza, les communes de Cirmas, Pureņu, Ņukšu,
-Isnaudas, Pildas, Nirzas et Briģu;
+tout l’arrondissement de Priekuļi;
 
 –
 
-dans l’arrondissement de Zilupe, les communes de Lauderu et Zaļesjes;
+dans l’arrondissement de Rauna, la commune de Rauna;
 
 –
 
-dans l’arrondissement de Daugavpils, les communes de Dubnas, Višķu,
-Ambeļu, Biķernieku, Naujenes, Salienas, Vecsalienas, Skrudalienas, Demenes, Laucesas, Tabores et Maļinovas;
+tout l’arrondissement de Smiltene;
 
 –
 
-tout l’arrondissement de Ciblas.
+tout l’arrondissement de Ape;
+
+–
+
+dans l’arrondissement de Ludza, les communes de Cirma, Pureņi, Ņukši,
+Isnauda, Pilda, Nirza et Briģi;
+
+–
+
+tout l’arrondissement de Cibla;
+
+–
+
+dans l’arrondissement de Rēzekne, les communes de Stoļerova, Griškāni,
+Čornaja, Lūznava, Malta, Feimaņi, Silmala, Ozolaine, Ozolmuiža et Sakstagala;
+
+–
+
+dans l’arrondissement de Viļāni, les communes de Sokolki et Viļāni;
+
+–
+
+dans l’arrondissement de Riebiņi, les communes de Riebiņi, Rušona, Silajāņi, Galēni et Stabulnieki;
+
+–
+
+tout l’arrondissement de Preiļi;
+
+–
+
+dans l’arrondissement de Līvāni, la commune de Sutri;
+
+–
+
+tout l’arrondissement de Vārkava;
+
+–
+
+dans l’arrondissement de Daugavpils, les communes de Dubna, Višķi,
+Ambeļi, Biķernieku, Naujene, Saliena, Vecsaliena, Skrudaliena, Demenes,
+Laucesa, Tabore, Maļinova, Kalupe et Vabole.
+
+1.4
+
+Estonie
+
+Les zones suivantes en Estonie:
+–
+
+dans le comté de Viljandi, les communes de Karski et Abja (y compris la
+ville de Mõisaküla);
+
+5
+
+916.443.107
+
+Production agricole
+
+–
+
+dans le comté de Valga, les communes de Põdrala, Helme, Puka, Hummuli,
+Õru, Palupera, Otepää, Tõlliste, Karula, Taheva et Sangaste et les villes de
+Valga et Tõrva;
+
+–
+
+dans le conté de Võru, les communes d’Urvaste, Antsla, Mõniste et Varstu.
 
 2
 2.1
@@ -357,13 +420,7 @@ Pologne
 
 Les zones suivantes en Pologne:
 Dans la voïvodie de Podlachie:
-
-5
-
-916.443.107
 –
-
-Production agricole
 
 dans le district de Sejny, les communes de Giby et de Sejny, avec la ville de
 Sejny;
@@ -386,41 +443,104 @@ Szudziałowo.
 Lettonie
 
 Les zones suivantes en Lettonie:
-–
 
-dans l’arrondissement de Rēzeknes, les communes de Pušas, Mākoņkalna et
-Kaunatas;
+6
 
 –
 
-tout l’arrondissement de Dagdas;
+tout l’arrondissement de Rūjiena;
 
 –
 
-dans l’arrondissement d’Aglonas, les communes de Šķeltovas, Grāveru et
-Kastuļinas;
+dans l’arrondissement de Naukšēni, la commune de Ķoņi;
 
 –
 
-tout l’arrondissement de Krāslavas;
+dans l’arrondissement de Burtnieki, les communes de Vecate, Matīši, Burtnieki et Valmiera;
 
 –
 
-dans l’arrondissement de Ludza, les communes de Rundēnu et Istras;
+tout l’arrondissement de Beverīna;
 
 –
 
-dans l’arrondissement de Zilupe, la commune de Pasienas.
+dans l’arrondissement de Valka, les communes de Vijciems et Zvārtava.
+
+Mesures destinées à prévenir l’introduction de la peste porcine africaine
+présente dans certains Etats membre de l’UE. O de l’OSAV
 
 3
 3.1
 
-Risque découlant de la présence du virus de la peste
-porcine africaine à la fois dans les exploitations porcines et dans
-la population de porcs sauvages
+916.443.107
+
+Risque découlant de la présence du virus de la peste porcine
+africaine à la fois dans les exploitations porcines
+et dans la population de porcs sauvages
 Italie
 
 Les zones suivantes en Italie:
-Toutes les zones de la Sardaigne.
+toutes les zones de la Sardaigne.
 
-6
+3.2
+
+Lettonie
+
+Les zones suivantes en Lettonie:
+–
+
+tout l’arrondissement de Zilupe;
+
+–
+
+dans l’arrondissement de Ludza, les communes de Rundēni et Istra;
+
+–
+
+dans l’arrondissement de Rēzekne, les communes de Puša, Mākoņkalns et
+Kaunata;
+
+–
+
+tout l’arrondissement de Dagda;
+
+–
+
+tout l’arrondissement d’Aglona;
+
+–
+
+tout l’arrondissement de Krāslava;
+
+–
+
+dans l’arrondissement de Valka, les communes de Kārķi, Ērģeme et Valka;
+
+–
+
+tout l’arrondissement de Strenči;
+
+–
+
+dans l’arrondissement de Burtnieki, les communes d’Ēvele et de Rencēni;
+
+–
+
+dans l’arrondissement de Naukšēni, la commune de Naukšēni.
+
+3.3
+
+Lituanie
+
+Les zones suivantes en Lituanie:
+–
+
+dans l’apskritis d’Utena, la commune d’Ignalina.
+
+7
+
+916.443.107
+
+8
+
+Production agricole
