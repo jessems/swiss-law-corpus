@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140801-fr-pdf-a.pdf"
+version: "2014-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140809/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140809-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 1er août 2014)
+du 16 mai 2007 (Etat le 9 août 2014)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -155,7 +155,7 @@ sécurité alimentaire et des affaires vétérinaires), en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2012, en vigueur depuis le
 1er mars 2012 (RO 2012 807).
 
-O sur les contrôles OITE
+O du DFI sur les contrôles OITE
 
 916.443.106
 
@@ -277,14 +277,14 @@ ch. I des O de l’OSAV du 29 mars 2012 (RO 2012 1607), du 11 juin 2012 (RO 2012
 (RO 2014 509), du 4 mars 2014 (RO 2014 567), du 13 mars 2014 (RO 2014 705), du
 2 avr. 2014 (RO 2011 873), du 15 mai 2014 (RO 2014 1209), du 26 mai 2014
 (RO 2014 1265), du 12 juin 2014 (RO 2014 1711), du 19 juin 2014 (RO 2014 1887), du
-15 juil. 2014 (RO 2014 2377), du 16 juil. 2014 (RO 2014 2379) et du 30 juil. 2014, en
-vigueur depuis le 1er août 2014 (RO 2014 2469).
+15 juil. 2014 (RO 2014 2377), du 16 juil. 2014 (RO 2014 2379) et du 30 juil. 2014
+(RO 2014 2469) ed du 6 août 2014, en vigueur depuis le 9 août 2014 (RO 2014 2497).
 
-916.443.106
-
-O sur les contrôles OITE
+O du DFI sur les contrôles OITE
 
 Catégorie
+
+916.443.106
 
 Texte législatif de l’UE
 
@@ -438,9 +438,9 @@ modifiée en dernier lieu par la décision d’exécution
 
 6
 
-916.443.106
+O du DFI sur les contrôles OITE
 
-O sur les contrôles OITE
+916.443.106
 
 Catégorie
 
@@ -579,9 +579,9 @@ no 494/2014 , JO L 139 du 14.5.2014, p. 11.
 
 8
 
-916.443.106
+O du DFI sur les contrôles OITE
 
-O sur les contrôles OITE
+916.443.106
 
 2. Entreprises de pays tiers autorisées
 Catégorie
@@ -726,6 +726,17 @@ abrogeant la directive 72/462/CEE, JO L 139 du 30.4.2004,
 p. 321;
 modifiée en dernier lieu par la décision d’exécution
 2012/253/UE, JO L 125 du 12.5.2012, p. 51.
+
+10
+
+O du DFI sur les contrôles OITE
+
+Catégorie
+
+916.443.106
+
+Texte législatif de l’UE
+
 Règlement (UE) no 206/2010 de la Commission du
 12 mars 2010 établissant des listes des pays tiers, territoires ou
 parties de pays tiers ou territoires en provenance desquels
@@ -733,17 +744,6 @@ l’introduction dans l’Union européenne de certains animaux et
 viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73
 du 20.3.2010, p. 1;
-
-10
-
-916.443.106
-
-O sur les contrôles OITE
-
-Catégorie
-
-Texte législatif de l’UE
-
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 1044/2013, JO L 284 du 26.10.2013, p. 12.
 Décision 2005/290/CE de la Commission du 4 avril 2005
@@ -797,15 +797,6 @@ après exportation temporaire, JO L 86 du 6.4.1993, p. 1;
 modifiée en dernier lieu par la décision d’exécution
 2014/86/UE, JO L 45 du 15.2.2014, p. 24.
 
-5. équidés de boucherie
-
-Décision 93/196/CEE de la Commission du 5 février 1993,
-relative aux conditions sanitaires et à la certification sanitaire
-requises pour les importations d’équidés de boucherie, JO L 86
-du 6.4.1993, p. 7;
-modifiée en dernier lieu par la décision d’exécution
-2013/718/UE, JO L 326 du 6.12.2013, p. 49.
-
 11
 
 916.443.106
@@ -815,6 +806,15 @@ Production agricole
 Catégorie
 
 Texte législatif de l’UE
+
+5. équidés de boucherie
+
+Décision 93/196/CEE de la Commission du 5 février 1993,
+relative aux conditions sanitaires et à la certification sanitaire
+requises pour les importations d’équidés de boucherie, JO L 86
+du 6.4.1993, p. 7;
+modifiée en dernier lieu par la décision d’exécution
+2013/718/UE, JO L 326 du 6.12.2013, p. 49.
 
 6. équidés enregistrés;
 équidés d’élevage et
@@ -883,6 +883,16 @@ Décision d’exécution 2012/137/UE de la Commission du
 d’animaux domestiques de l’espèce porcine, version du
 JO L 64 du 3.3.2012, p. 29.
 
+12
+
+O du DFI sur les contrôles OITE
+
+916.443.106
+
+Catégorie
+
+Texte législatif de l’UE
+
 11. sperme, ovules et
 embryons d’équidés
 
@@ -892,16 +902,6 @@ d’équidés dans l’Union en ce qui concerne les listes des stations et des c
 équipes de collecte et de production d’embryons ainsi que les
 conditions de certification, version du JO L 228 du 31.8.2010,
 p. 52.
-
-12
-
-916.443.106
-
-O sur les contrôles OITE
-
-Catégorie
-
-Texte législatif de l’UE
 
 12. échanges et importations
 d’animaux, de spermes,
@@ -963,6 +963,16 @@ JO L 39 du 10.2.2009, p. 12;
 modifié en dernier lieu par le règlement d’exécution
 (UE) no 191/2013, JO L 62 du 6.3.2013, p. 22.
 
+13
+
+916.443.106
+
+Production agricole
+
+Catégorie
+
+Texte législatif de l’UE
+
 16. produits à base de
 viande; estomacs, vessies et
 boyaux traités destinés à la
@@ -974,19 +984,9 @@ de police sanitaire ainsi que les modèles de certificats pour
 l’importation de certains produits à base de viande et
 d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant
 la décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
-
-13
-
-916.443.106
-
-Catégorie
-
-Production agricole
-
-Texte législatif de l’UE
-
 modifiée en dernier lieu par la décision d’exécution
 2014/175/UE, JO L 95 du 29.3.2014, p. 31.
+
 17. préparations de viandes
 
 Décision 2000/572/CE de la Commission du 8 septembre 2000
@@ -1044,23 +1044,23 @@ Décision 2003/779/CE de la Commission du 31 octobre 2003
 provenance de pays tiers, JO L 285 du 1.11.2003, p. 38;
 modifiée en dernier lieu par la décision 2004/414/CE,
 JO L 151 du 30.4.2004, p. 65.
+
+14
+
+O du DFI sur les contrôles OITE
+
+Catégorie
+
+916.443.106
+
+Texte législatif de l’UE
+
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
 modifiée en dernier lieu par la décision d’exécution
 2013/429/UE, JO L 217 du 13.8.2013, p. 37.
-
-14
-
-916.443.106
-
-O sur les contrôles OITE
-
-Catégorie
-
-Texte législatif de l’UE
-
 21. sous-produits animaux
 
 Règlement (CE) no 1069/2009 du Parlement européen et
@@ -1120,21 +1120,21 @@ Conseil et modifiant les règlements (CE) no 853/2004 et (CE)
 no 854/2004, JO L 338 du 22.12.2005, p. 27;
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 1012/2012, JO L 306 du 6.11.2012, p. 1.
-Décision 2006/199/CE de la Commission du 22 février 2006
-fixant les conditions particulières d’importation des produits
-de la pêche originaires des États-Unis d’Amérique, version du
-JO L 71 du 10.3.2006, p. 17.
 
 15
 
 916.443.106
 
-Production agricole
-
 Catégorie
+
+Production agricole
 
 Texte législatif de l’UE
 
+Décision 2006/199/CE de la Commission du 22 février 2006
+fixant les conditions particulières d’importation des produits
+de la pêche originaires des États-Unis d’Amérique, version du
+JO L 71 du 10.3.2006, p. 17.
 24. cuisses de grenouilles et
 escargots
 
@@ -1193,9 +1193,9 @@ no 468/2012, JO L 144 du 5.6.2012, p. 1.
 
 16
 
-916.443.106
+O du DFI sur les contrôles OITE
 
-O sur les contrôles OITE
+916.443.106
 
 4. Pays tiers bénéficiant des certificats vétérinaires officiels simplifiés
 Catégorie
@@ -1248,16 +1248,17 @@ l’Union européenne, version du JO L 203 du 11.7.2014, p. 91.
 vivants
 
 Décision 2008/866/CE de la Commission du
-12 novembre 2008 concernant des mesures d’urgence suspendant l’importation de certains mollusques bivalves destinés à
-la consommation humaine en provenance du Pérou, JO L 307
-du 18.11.2008, p. 9;
+12 novembre 2008 concernant des mesures d’urgence suspendant l’importation de certains mollusques bivalves destinés à la
+consommation humaine en provenance du Pérou, JO L 307 du
+18.11.2008, p. 9;
 modifiée en dernier lieu par la décision d’exécution
 2013/636/UE, JO L 293 du 5.11.2013, p. 42.
-Règlement d’exécution (UE) no 743/2013 de la Commission
-du 31 juillet 2013 concernant des mesures de protection sur
-les importations de mollusques bivalves de Turquie destinés
-à la consommation humaine, version du JO L 205 du 1.8.2013,
-p. 1.
+Règlement d’exécution (UE) no 743/2013 de la Commission du
+31 juillet 2013 concernant des mesures de protection sur les
+importations de mollusques bivalves de Turquie destinés à la
+consommation humaine, JO L 205 du 1.8.2013, p. 1;
+modifié en dernier lieu par le règlement d’exécution (UE)
+no 840/2014, JO L 231 du 2.8.2014, p. 3.
 
 17
 
@@ -1284,8 +1285,8 @@ relative à des mesures d’urgence aux fins de la suspension des
 importations de produits de la pêche destinés à la consommation humaine en provenance de la République de Guinée,
 version du JO L 28 du 3.2.2007, p. 25.
 Décision 2007/642/CE de la Commission du 4 octobre 2007
-relative à des mesures d’urgence applicables aux produits
-de la pêche importés d’Albanie et destinés à la consommation
+relative à des mesures d’urgence applicables aux produits de
+la pêche importés d’Albanie et destinés à la consommation
 humaine, version du JO L 260 du 5.10.2007, p. 21.
 Décision 2008/630/CE de la Commission du 24 juillet 2008
 relative à des mesures d’urgence applicables aux crustacés
@@ -1300,16 +1301,15 @@ du 18.11.2008, p. 9;
 modifiée en dernier lieu par la décision d’exécution
 2013/636/UE, JO L 293 du 5.11.2013, p. 42.
 Décision 2010/381/UE de la Commission du 8 juillet 2010
-relative à des mesures d’urgence applicables aux lots de
-produits de l’aquaculture importés d’Inde et destinés à la
-consommation humaine, JO L 174 du 9.7.2010, p. 51;
+relative à des mesures d’urgence applicables aux lots de produits de l’aquaculture importés d’Inde et destinés à la consommation humaine, JO L 174 du 9.7.2010, p. 51;
 modifiée en dernier lieu par la décision d’exécution
 2012/690/UE, JO L 308 du 8.11.2012, p. 21.
 Règlement d’exécution (UE) no 743/2013 de la Commission
 du 31 juillet 2013 concernant des mesures de protection sur
 les importations de mollusques bivalves de Turquie destinés
-à la consommation humaine, version du JO L 205 du 1.8.2013,
-p. 1.
+à la consommation humaine, JO L 205 du 1.8.2013, p. 1;
+modifié en dernier lieu par le règlement d’exécution (UE)
+no 840/2014, JO L 231 du 2.8.2014, p. 3.
 
 5. poissons vivants et
 produits d’aquaculture
@@ -1322,9 +1322,9 @@ version du JO L 337 du 16.12.2008, p. 76.
 
 18
 
-916.443.106
+O du DFI sur les contrôles OITE
 
-O sur les contrôles OITE
+916.443.106
 
 Catégorie
 
@@ -1409,7 +1409,7 @@ Abrogée par le ch. II de l’O du DFI du 31 oct. 2008, avec effet au 1er janv. 
 
 916.443.106
 
-O sur les contrôles OITE
+O du DFI sur les contrôles OITE
 
 Annexe 322
 (art. 5a)
@@ -1515,7 +1515,7 @@ jusqu’au
 
 916.443.106
 
-O sur les contrôles OITE
+O du DFI sur les contrôles OITE
 
 Annexe 424
 (art. 5b)
@@ -1761,7 +1761,7 @@ capsules en gélatine vides;
 
 916.443.106
 
-O sur les contrôles OITE
+O du DFI sur les contrôles OITE
 
 g.
 

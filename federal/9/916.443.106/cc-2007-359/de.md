@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140801-de-pdf-a.pdf"
+version: "2014-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140809/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140809-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 1. August 2014)
+vom 16. Mai 2007 (Stand am 9. August 2014)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -265,8 +265,8 @@ vom 7. Jan. 2014 (AS 2014 203), vom 24. Jan. 2014 (AS 2014 391), vom 18. Febr. 2
 (AS 2014 509), vom 4. März 2014 (AS 2014 567), vom 13. März 2014 (AS 2014 705),
 vom 2. April 2014 (AS 2014 873), vom 15. Mai 2014 (AS 2014 1209), vom 26. Mai 2014
 (AS 2014 1265), vom 12. Juni 2014 (AS 2014 1711), vom 19. Juni 2014 (AS 2014 1887),
-vom 15. Juli 2014 (AS 2014 2377), vom 16. Juli 2014 (AS 2014 2379) und vom 30. Juli
-2014, in Kraft seit 1. Aug. 2014 (AS 2014 2469).
+vom 15. Juli 2014 (AS 2014 2377), vom 16. Juli 2014 (AS 2014 2379), vom 30. Juli 2014
+(AS 2014 2469) und vom 6. Aug. 2014, in Kraft seit 9. Aug. 2014 (AS 2014 2497).
 
 916.443.106
 
@@ -1225,8 +1225,9 @@ zuletzt geändert durch Durchführungsbeschluss 2013/636/EU,
 ABl. L 293 vom 5.11.2013, S. 42.
 Durchführungsverordnung (EU) Nr. 743/2013 der Kommission vom 31. Juli 2013 mit Schutzmaßnahmen in Bezug auf die
 Einfuhr von zum menschlichen Verzehr bestimmten Muscheln
-aus der Türkei, Fassung gemäss ABl. L 205 vom 1.8.2013,
-S. 1.
+aus der Türkei, ABl. L 205 vom 1.8.2013, S. 1;
+zuletzt geändert durch Durchführungsverordnung
+(EU) Nr. 840/2014, ABl. L 231 vom 2.8.2014, S. 3.
 
 4. Fischerei- und
 Aquakulturerzeugnisse
@@ -1280,8 +1281,9 @@ EU-Erlass
 
 Durchführungsverordnung (EU) Nr. 743/2013 der Kommission vom 31. Juli 2013 mit Schutzmassnahmen in Bezug auf die
 Einfuhr von zum menschlichen Verzehr bestimmten Muscheln
-aus der Türkei, Fassung gemäss ABl. L 205 vom 1.8.2013,
-S. 1.
+aus der Türkei, ABl. L 205 vom 1.8.2013, S. 1;
+zuletzt geändert durch Durchführungsverordnung
+(EU) Nr. 840/2014, ABl. L 231 vom 2.8.2014, S. 3.
 5. lebende Fische und
 Aquakulturerzeugnisse
 

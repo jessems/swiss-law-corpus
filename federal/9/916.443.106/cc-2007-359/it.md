@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140801-it-pdf-a.pdf"
+version: "2014-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140809/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140809-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 1° agosto 2014)
+del 16 maggio 2007 (Stato 9 agosto 2014)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -271,8 +271,8 @@ dell’USAV del 29 mar. 2012 (RU 2012 1607), dell’11 giu. 2012 (RU 2012 3469),
 509), del 4 mar. 2014 (RU 2014 567), del 13 mar. 2014 (RU 2014 705), del 2 apr. 2014
 (RU 2014 873), del 15 mag. 2014 (RU 2014 1209), del 26 mag. 2014 (RU 2014 1265),
 del 12 giu. 2014 (RU 2014 1711), del 19 giu. 2014 (RU 2014 1887), del 15 lug. 2014
-(RU 2014 2377), del 16 lug. 2014 (RU 2014 2379) e del 30 lug. 2014, in vigore dal
-1° ago. 2014 (RU 2014 2469).
+(RU 2014 2377), del 16 lug. 2014 (RU 2014 2379), del 30 lug. 2014 (RU 2014 2469) e
+del 6 ago. 2014, in vigore dal 9 ago. 2014 (RU 2014 2497).
 
 916.443.106
 
@@ -1218,17 +1218,16 @@ GU L 203 dellʼ11.7.2014, pag. 91.
 
 3. molluschi bivalvi vivi
 
-Decisione 2008/866/CE della Commissione, del
-12 novembre 2008, relativa a misure di emergenza che
-sospendono le importazioni dal Perù di determinati molluschi
-bivalvi destinati al consumo umano, GU L 307 del 18.11.2008,
-pag. 9;
+Decisione 2008/866/CE della Commissione, del 12 novembre
+2008, relativa a misure di emergenza che sospendono le importazioni dal Perù di determinati molluschi bivalvi destinati al
+consumo umano, GU L 307 del 18.11.2008, pag. 9;
 modificata in ultimo dalla decisione di esecuzione
 2013/636/UE, GU L 293 del 5.11.2013, pag. 42.
 Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione
 sulle importazioni di molluschi bivalvi originari della Turchia
-destinati al consumo umano, versione della GU L 205
-dell’1.8.2013, pag. 1.
+destinati al consumo umano, GU L 205 dell’1.8.2013, pag. 1;
+modificato in ultimo dal regolamento di esecuzione (UE)
+n. 840/2014, GU L 231 del 2.8.2014, pag. 3.
 
 17
 
@@ -1243,29 +1242,26 @@ Testo normativo dell’UE
 4. prodotti della pesca e
 dell’acquacoltura
 
-Decisione 2002/249/CE della Commissione, del
-27 marzo 2002, recante misure di protezione nei confronti
-di alcuni prodotti della pesca e dell’acquacoltura destinati
-al consumo umano e importati dal Myanmar, versione della
-GU L 84 del 28.3.2002, pag. 73.
+Decisione 2002/249/CE della Commissione, del 27 marzo
+2002, recante misure di protezione nei confronti di alcuni
+prodotti della pesca e dell’acquacoltura destinati al consumo
+umano e importati dal Myanmar, versione della GU L 84 del
+28.3.2002, pag. 73.
 Decisione 2004/225/CE della Commissione, del 2 marzo 2004,
 recante misure di protezione per quanto riguarda alcuni animali
 vivi e prodotti animali originari o provenienti dall’Albania,
 versione della GU L 68 del 6.3.2004, pag. 34.
 Decisione 2007/82/CE della Commissione, del
-2 febbraio 2007, relativa a misure di emergenza che
-sospendono le importazioni di prodotti della pesca destinati
-al consumo umano provenienti dalla Repubblica di Guinea,
-versione della GU L 28 del 3.2.2007, pag. 25.
-Decisione 2007/642/CE della Commissione, del
-4 ottobre 2007, relativa a misure d’emergenza che si applicano
-ai prodotti della pesca importati dall’Albania e destinati al
-consumo umano, versione della GU L 260 del 5.10.2007,
-pag. 21.
-Decisione 2008/630/CE della Commissione, del
-24 luglio 2008, relativa a misure urgenti da applicare ai
-crostacei importati dal Bangladesh destinati al consumo
-umano, GU L 205 dell’1.8.2008, pag. 49;
+2 febbraio 2007, relativa a misure di emergenza che sospendono le importazioni di prodotti della pesca destinati al consumo
+umano provenienti dalla Repubblica di Guinea, versione della
+GU L 28 del 3.2.2007, pag. 25.
+Decisione 2007/642/CE della Commissione, del 4 ottobre
+2007, relativa a misure d’emergenza che si applicano ai prodotti della pesca importati dall’Albania e destinati al consumo
+umano, versione della GU L 260 del 5.10.2007, pag. 21.
+Decisione 2008/630/CE della Commissione, del 24 luglio
+2008, relativa a misure urgenti da applicare ai crostacei
+importati dal Bangladesh destinati al consumo umano,
+GU L 205 dell’1.8.2008, pag. 49;
 modificata in ultimo dalla decisione di esecuzione
 2011/742/UE, GU L 297 del 16.11.2011, pag. 68.
 Decisione 2008/866/CE della Commissione, del
@@ -1283,8 +1279,9 @@ modificata in ultimo dalla decisione di esecuzione
 2012/690/UE, GU L 308 dell’8.11.2012, pag. 21.
 Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione sulle
 importazioni di molluschi bivalvi originari della Turchia
-destinati al consumo umano, versione della GU L 205
-dell’1.8.2013, pag. 1.
+destinati al consumo umano, GU L 205 dell’1.8.2013, pag. 1;
+modificato in ultimo dal regolamento di esecuzione (UE)
+n. 840/2014, GU L 231 del 2.8.2014, pag. 3.
 
 5. pesci vivi e prodotti
 dell’acquacoltura
