@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo"
 lang: "it"
-version: "2013-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20130508/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20130508-it-pdf-a.pdf"
+version: "2014-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20140812/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20140812-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Repubblica democratica del Congo
 
 946.231.12
 
-del 22 giugno 2005 (Stato 8 maggio 2013)
+del 22 giugno 2005 (Stato 12 agosto 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -57,6 +57,11 @@ c.
 la fornitura di beni e servizi per organi statali della Repubblica democratica
 del Congo;
 
+d.
+
+l’esportazione temporanea di indumenti di protezione, inclusi i giubbotti
+antiproiettili e i caschi, per l’uso individuale del personale delle Nazioni Unite
+
 RU 2005 2551
 1
 RS 946.231
@@ -70,14 +75,10 @@ Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008
 1
 
 946.231.12
-d.
 
-Commercio con l'estero
+Commercio con l’estero
 
-l’esportazione temporanea di indumenti di protezione, inclusi i giubbotti
-antiproiettili e i caschi, per l’uso individuale del personale delle Nazioni Unite
 e della Svizzera, dei rappresentanti dei mass media e del personale umanitario.4
-
 3bis La fornitura di beni e servizi di cui al capoverso 3 lettere b e c deve essere noti-
 
 ficata alla Segreteria di Stato dell’economia (SECO) con almeno 30 giorni di anticipo.5
@@ -136,7 +137,7 @@ Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008
 RS 946.202
 RS 514.51
 
-Provvedimenti nei confronti del Congo
+Provvedimenti nei confronti della Repubblica democratica del Congo. O
 
 946.231.12
 
@@ -205,7 +206,7 @@ Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008
 946.231.12
 Art. 7
 
-Commercio con l'estero
+Commercio con l’estero
 
 Disposizioni penali
 
@@ -261,12 +262,13 @@ interessate dalle sanzioni finanziarie
 
 5
 
-Non pubblicato nella RU (vedi RU 2013 255, 467 1367). È possibile ordinare il contenuto
-dell'allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
-consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
+Non pubblicato nella RU (vedi RU 2013 255 467 1367 e 2014 2509). È possibile ordinare il
+contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
+oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
+economica esterna > Sanzioni / Embarghi.
 
 946.231.12
 
 6
 
-Commercio con l'estero
+Commercio con l’estero

@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Verordnung vom 22. Juni 2005 über Massnahmen gegenüber der Demokratischen Republik Kongo"
 lang: "de"
-version: "2013-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20130508/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20130508-de-pdf-a.pdf"
+version: "2014-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20140812/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20140812-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Demokratischen Republik Kongo
 
 946.231.12
 
-vom 22. Juni 2005 (Stand am 8. Mai 2013)
+vom 22. Juni 2005 (Stand am 12. August 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -122,7 +122,7 @@ Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 15. Juli 2008
 Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 15. Juli 2008
 (AS 2008 3185).
 
-Massnahmen gegenüber dem Kongo
+Massnahmen gegenüber der Demokratischen Republik Kongo. V
 
 946.231.12
 
@@ -224,7 +224,7 @@ der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 Eingefügt durch Ziff. I 6 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
 der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 
-Massnahmen gegenüber dem Kongo
+Massnahmen gegenüber der Demokratischen Republik Kongo. V
 
 946.231.12
 
@@ -237,10 +237,10 @@ sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richte
 
 10
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 467 1367). Der Inhalt des Anhangs
-kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
-www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
-werden.
+In der AS nicht veröffentlicht (siehe AS 2013 255 467 1367, 2014 2509). Der Inhalt des
+Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt
+oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos
+eingesehen werden.
 
 5
 
