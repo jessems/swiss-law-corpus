@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convention du 7 décembre 1944 relative à l'aviation civile internationale"
 lang: "fr"
-version: "2010-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20101118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20101118-fr-pdf-a.pdf"
+version: "2014-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20140812/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20140812-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,21 +20,21 @@ Approuvée par l’Assemblée fédérale le 13 décembre 19462
 Instruments de ratification déposés par la Suisse le 6 février 1947
 Entrée en vigueur pour la Suisse le 4 avril 1947
 
-(Etat le 18
+(Etat le 12
 
-novembre 2010)
+août 2014)
 
 Préambule
 Considérant que le développement futur de l’aviation civile internationale peut
 grandement aider à créer et à préserver entre les nations et les peuples du monde
 l’amitié et la compréhension, alors que tout abus qui en serait fait peut devenir une
 menace pour la sécurité générale,
-Considérant qu’il est désirable d’éviter toute mésentente entre les nations et les peuples et de promouvoir entre eux la coopération dont dépend la paix du monde,
-En conséquence, les Gouvernements soussignés étant convenus de certains principes
+considérant qu’il est désirable d’éviter toute mésentente entre les nations et les peuples et de promouvoir entre eux la coopération dont dépend la paix du monde,
+en conséquence, les Gouvernements soussignés étant convenus de certains principes
 et arrangements, afin que l’aviation civile internationale puisse se développer d’une
 manière sûre et ordonnée et que les services internationaux de transport aérien puissent être établis sur la base de l’égalité des chances et exploités d’une manière saine
 et économique,
-Ont conclu la présente Convention à ces fins.
+ont conclu la présente Convention à ces fins.
 
 Première partie: Navigation aérienne
 Chapitre I: Principes généraux et application de la convention
@@ -52,7 +52,7 @@ Aux fins de la présente Convention, il faut entendre par territoire d’un Etat
 
 RO 1971 1300; FF 1946 III 583
 1
-Le présent texte de la Convention remplace celui qui figure au RS 13 619
+Le présent texte de la Convention remplace celui qui figure au RS 13 619.
 2
 RO 63 1377
 
@@ -1465,8 +1465,8 @@ accord avec les autres parties au différend ou à la Cour permanente de Justice
 
 Introduit par le prot. du 6 oct. 1980, approuvé par l’Ass. féd. le 26 nov. 1984 et
 en vigueur pour la Suisse depuis le 20 juin 1997 (RO 2004 3999 3995; FF 1984 I 666).
-Actuellement «Cour internationale de justice» (art. 37 du statut de la Cour internationale
-de justice - RS 0.193.501).
+Actuellement: Cour internationale de justice (art. 37 du statut de la Cour internationale de
+justice, RS 0.193.501).
 
 25
 
@@ -1514,10 +1514,10 @@ L’Assemblée suspend le droit de vote à l’Assemblée et au Conseil de tout 
 
 26
 
-Actuellement «Cour internationale de justice» (art. 37 du statut de la Cour internationale
-de justice - RS 0.193.501).
-Actuellement «Cour internationale de justice» (art. 37 du statut de la Cour internationale
-de justice - RS 0.193.501).
+Actuellement: Cour internationale de justice (art. 37 du statut de la Cour internationale de
+justice, RS 0.193.501).
+Actuellement: Cour internationale de justice (art. 37 du statut de la Cour internationale de
+justice, RS 0.193.501).
 
 Aviation civile internationale. Conv.
 
@@ -1568,30 +1568,26 @@ b)
 Dès que la présente Convention aura réuni les ratifications ou adhésions de
 vingt-six Etats, elle entrera en vigueur entre ces Etats le trentième jour après
 le dépôt du vingt-sixième instrument. Elle entrera en vigueur, à l’égard de
+chaque Etat qui la ratifiera par la suite, le trentième jour après le dépôt de
+son instrument de ratification.
 
 17
 
 Non publiées au RO, ces annexes et leurs modifications ne figurent pas dans le présent
 recueil. La teneur de ces annexes ainsi que leurs modifications peuvent être consultées
 auprès de l’Office fédéral de l’aviation civile ou obtenues auprès de l’Organisation de
-l’aviation civile internationale:
-Organisation de l’aviation civile internationale,
-Groupe de la vente des documents,
-999, rue de l’Université
-Montréal, Québec, Canada H3C 5H7
-(voir RO 1999 2691 2692, 2002 2604 2726, 2006 87, 2008 2941 et 2011 3617).
+l’aviation civile internationale: Organisation de l’aviation civile internationale, Groupe de
+la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7
+(voir RO 1999 2691 2692, 2002 2604 2726, 2006 87, 2008 2941, 2011 3617).
 
 27
 
 0.748.0
-
-Aviation
-
-chaque Etat qui la ratifiera par la suite, le trentième jour après le dépôt de
-son instrument de ratification.
 c)
 
 Art. 92
+
+Aviation
 
 Il incombe au Gouvernement des Etats-Unis d’Amérique de notifier au Gouvernement de chacun des Etats signataires et adhérents la date d’entrée en vigueur de la présente Convention.
 Adhésion à la Convention
@@ -1747,8 +1743,6 @@ Cap-Vert
 Chili
 Chine
 Hong Kong* a
-Macao* b
-Chypre
 
 4 avril
 1er mars
@@ -1788,8 +1782,6 @@ Chypre
 11 mars
 20 février
 3 juin
-6 octobre
-17 janvier
 
 19
 
@@ -1835,8 +1827,6 @@ Entrée en vigueur
 1947
 1946
 1997
-1999
-1961 A
 
 4 mai
 4 avril
@@ -1876,8 +1866,6 @@ Entrée en vigueur
 10 avril
 4 avril
 1er juillet
-20 décembre
-16 février
 
 1947
 1947
@@ -1917,11 +1905,12 @@ Entrée en vigueur
 1947
 1947
 1997
-1999
-1961
 
+RO 1971 1300, 1973 1616, 1975 1551, 1976 496, 1977 1299, 1978 190, 1980 418,
+1981 1438, 1985 771, 1987 1073, 1989 859, 1990 1566, 2004 3999, 2008 1647,
+2014 2613.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.748.0
 
@@ -1932,6 +1921,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Macao* b
+Chypre
 Colombie
 Comores
 Congo (Brazzaville)
@@ -1975,9 +1966,9 @@ Iles Marshall
 Inde
 Indonésie
 Iran
-Iraq
-Irlande
 
+6 octobre
+17 janvier
 31 octobre
 15 janvier
 26 avril
@@ -2021,11 +2012,11 @@ Irlande
 1er mars
 27 avril
 19 avril
-2 juin
-31 octobre
 
 Entrée en vigueur
 
+1999
+1961 A
 1947
 1985 A
 1962 A
@@ -2069,9 +2060,9 @@ Entrée en vigueur
 1947
 1950 A
 1950
-1947
-1946
 
+20 décembre
+16 février
 30 novembre
 14 février
 26 mai
@@ -2115,9 +2106,9 @@ Entrée en vigueur
 4 avril
 27 mai
 19 mai
-2 juillet
-4 avril
 
+1999
+1961
 1947
 1985
 1962
@@ -2161,8 +2152,6 @@ Entrée en vigueur
 1947
 1950
 1950
-1947
-1947
 31
 
 0.748.0
@@ -2174,6 +2163,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Iraq
+Irlande
 Islande
 Israël
 Italie
@@ -2217,8 +2208,9 @@ Népal
 Nicaragua
 Niger
 Nigéria
-Norvège
 
+2 juin
+31 octobre
 21 mars
 24 mai
 31 octobre
@@ -2262,12 +2254,13 @@ Norvège
 28 décembre
 29 mai
 14 novembre
-5 mai
 
 32
 
 Entrée en vigueur
 
+1947
+1946
 1947
 1949 A
 1947 A
@@ -2311,8 +2304,9 @@ Entrée en vigueur
 1945
 1961 A
 1960 A
-1947
 
+2 juillet
+4 avril
 20 avril
 23 juin
 30 novembre
@@ -2356,8 +2350,9 @@ Entrée en vigueur
 4 avril
 28 juin
 14 décembre
-4 juin
 
+1947
+1947
 1947
 1949
 1947
@@ -2401,7 +2396,6 @@ Entrée en vigueur
 1947
 1961
 1960
-1947
 
 0.748.0
 
@@ -2412,6 +2406,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Entrée en vigueur
+
+Norvège
 Nouvelle-Zélande*
 Iles Cook
 Oman
@@ -2424,6 +2421,10 @@ Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Philippines
 Pologne
@@ -2452,12 +2453,8 @@ Slovaquiec
 Slovénie
 Somalie
 Soudan
-Sri Lanka
-Suède
-Suisse*
-Suriname
-Swaziland
 
+5 mai
 7 mars
 20 août
 24 janvier
@@ -2470,6 +2467,55 @@ Swaziland
 21 janvier
 26 mars
 9 janvier
+1er octobre
+
+1947
+1947
+1986 A
+1973 A
+1967 A
+1992 A
+1947 A
+1995 A
+1960 A
+1975 A
+1946
+1947
+1986
+2010
+
+4 juin
+6 avril
+19 septembre
+23 février
+10 mai
+12 novembre
+6 décembre
+3 novembre
+17 février
+14 janvier
+4 avril
+25 avril
+1er janvier
+1er octobre
+
+1947
+1947
+1986
+1973
+1967
+1992
+1947
+1995
+1960
+1976
+1947
+1947
+1986
+2010
+
+1er octobre
+1er octobre
 8 avril
 1er mars
 6 avril
@@ -2498,26 +2544,9 @@ Swaziland
 9 avril
 2 mars
 29 juin
-1er juin
-7 novembre
-6 février
-5 mars
-14 février
 
-Entrée en vigueur
-
-1947
-1986 A
-1973 A
-1967 A
-1992 A
-1947 A
-1995 A
-1960 A
-1975 A
-1946
-1947
-1986
+2010
+2010
 1946
 1947
 1945
@@ -2546,24 +2575,9 @@ Entrée en vigueur
 1992 A
 1964 A
 1956 A
-1948 A
-1946
-1947
-1976 A
-1973 A
 
-6 avril
-19 septembre
-23 février
-10 mai
-12 novembre
-6 décembre
-3 novembre
-17 février
-14 janvier
-4 avril
-25 avril
-1er janvier
+1er octobre
+1er octobre
 4 avril
 4 avril
 4 avril
@@ -2592,24 +2606,9 @@ Entrée en vigueur
 9 mai
 1er avril
 29 juillet
-1er juillet
-4 avril
-4 avril
-4 avril
-16 mars
 
-1947
-1986
-1973
-1967
-1992
-1947
-1995
-1960
-1976
-1947
-1947
-1986
+2010
+2010
 1947
 1947
 1947
@@ -2638,11 +2637,6 @@ Entrée en vigueur
 1992
 1964
 1956
-1948
-1947
-1947
-1976
-1973
 33
 
 0.748.0
@@ -2654,6 +2648,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Soudan du Sud
+Sri Lanka
+Suède
+Suisse*
+Suriname
+Swaziland
 Syrie
 Tadjikistan
 Tanzanie
@@ -2675,6 +2675,12 @@ Yémen
 Zambie
 Zimbabwe
 
+11 octobre
+1er juin
+7 novembre
+6 février
+5 mars
+14 février
 21 décembre
 3 septembre
 23 avril
@@ -2702,8 +2708,16 @@ a
 
 b
 
+34
+
 Entrée en vigueur
 
+2011 A
+1948 A
+1946
+1947
+1976 A
+1973 A
 1949
 1993 A
 1962 A
@@ -2725,6 +2739,12 @@ Entrée en vigueur
 1964 A
 1981 A
 
+10 novembre
+1er juillet
+4 avril
+4 avril
+4 avril
+16 mars
 20 janvier
 3 octobre
 23 mai
@@ -2746,6 +2766,12 @@ Entrée en vigueur
 29 novembre
 13 mars
 
+2011
+1948
+1947
+1947
+1976
+1973
 1950
 1993
 1962
@@ -2769,9 +2795,10 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en anglais pourront être consultés à l’adresse du site Internet des EtatsUnis d’Amérique, dépositaire de cette convention: http://www.state.gov/s/l/c9841.htm ou
-obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet des Etats-Unis
+d’Amérique, dépositaire de cette convention: www.state.gov/s/l/c9841.htm ou obtenus à
+la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne
 Du 4 avril 1947 au 30 juin 1997, la convention était applicable à Hong Kong dû à son
 appartenance au territoire du Royaume-Uni. A partir du 1er juillet 1997, Hong Kong est
 devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
@@ -2781,17 +2808,14 @@ En vertu de la déclaration chinoise du 3 juin 1997, la convention est égalemen
 de Chine du 8 déc. 1999, la Convention est applicable à la Région administrative spéciale
 (RAS) de Macao à partir du 20 déc. 1999.
 
-Réserves et déclarations
-Suisse
-Lors du dépôt de son instrument de ratification, le 6 février 1947, la Suisse a fait la
-déclaration suivante:
-
-34
-
 Aviation civile internationale. Conv.
 
 0.748.0
 
+Réserves et déclarations
+Suisse
+Lors du dépôt de son instrument de ratification, le 6 février 1947, la Suisse a fait la
+déclaration suivante:
 «Mon gouvernement m’a chargé de vous notifier que les autorités suisses ont convenu avec les autorités de la Principauté de Liechtenstein que la convention s’appliquera également à la Principauté de Liechtenstein aussi longtemps que le traité
 du 29 mars 1923 concernant la réunion de la Principauté de Liechtenstein au territoire douanier suisse20 sera en vigueur.»
 

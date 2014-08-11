@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convenzione del 7 dicembre 1944 relativa all'aviazione civile internazionale"
 lang: "it"
-version: "2010-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20101118/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20101118-it-pdf-a.pdf"
+version: "2014-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20140812/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20140812-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 dicembre 1946
 Ratificazione depositata dalla Svizzera il 6 febbraio 1947
 Entrata in vigore per la Svizzera il 4 aprile 1947
 
-(Stato 18 novembre 2010)
+(Stato 12 agosto 2014)
 
 Preambolo
 Considerato che lo sviluppo della navigazione aerea civile internazionale può validamente contribuire a suscitare e mantenere l’amicizia e la comprensione tra le
@@ -61,7 +61,7 @@ Il presente testo della Conv. è sostituito a quello in CS 13 569.
 
 0.748.0
 
-Aviazione civile internazionale
+Aviazione
 
 Art. 3
 
@@ -125,7 +125,7 @@ Introdotto dal Prot. del 10 mag. 1984, approvato dall’AF il 2 dic. 1985 e in v
 Svizzera dal 1° ott. 1998 (RU 2004 4000 3997; FF 1985 II 174).
 RS 0.120
 
-Aviazione civile internazionale
+Aviazione civile internazionale. Conv.
 
 0.748.0
 
@@ -180,7 +180,7 @@ trasportarli, contro rimunerazione o in virtù di un contratto di locazione, in 
 
 0.748.0
 
-Aviazione civile internazionale
+Aviazione
 
 punto del suo territorio. Ogni Stato contraente si impegna a non concludere accordo
 alcuno per la concessione specifica ed esclusiva di qualsiasi privilegio di tale natura
@@ -238,7 +238,7 @@ designato agli stessi fini. Le caratteristiche di tutti gli aeroporti doganali d
 saranno pubblicate dallo Stato e comunicate all’Organizzazione per l’Aviazione
 4
 
-Aviazione civile internazionale
+Aviazione civile internazionale. Conv.
 
 0.748.0
 
@@ -290,7 +290,7 @@ potrebbero far parte.
 0.748.0
 Art. 15
 
-Aviazione civile internazionale
+Aviazione
 
 Tasse d’aeroporto e altre analoghe
 
@@ -341,7 +341,7 @@ Un aeromobile non può essere validamente immatricolato in più di uno Stato, ma
 sua immatricolazione può essere trasferita da uno Stato all’altro.
 6
 
-Aviazione civile internazionale
+Aviazione civile internazionale. Conv.
 
 Art. 19
 
@@ -398,7 +398,7 @@ lubrificanti, i pezzi di ricambio, l’equipaggiamento usuale e le provviste di
 
 0.748.0
 
-Aviazione civile internazionale
+Aviazione
 
 bordo che si trovano nell’aeromobile appartenente ad uno Stato contraente al
 momento in cui giungono sul territorio di un altro Stato contraente e restano
@@ -448,7 +448,7 @@ qualunque debitamente rilasciato o depositato nello Stato sul territorio del
 
 8
 
-Aviazione civile internazionale
+Aviazione civile internazionale. Conv.
 
 0.748.0
 
@@ -510,7 +510,7 @@ RS 0.232.01/.02
 
 0.748.0
 
-Aviazione civile internazionale
+Aviazione
 
 a)
 
@@ -591,7 +591,7 @@ dallo Stato contraente nel quale l’aeromobile è immatricolato, sono riconosci
 validi dagli altri Stati contraenti, purché le condizioni richieste per il rilascio o la
 10
 
-Aviazione civile internazionale
+Aviazione civile internazionale. Conv.
 
 0.748.0
 
@@ -648,7 +648,7 @@ ai servizi ausiliari, laddove tale uniformità faciliterebbe e migliorerebbe la 
 
 0.748.0
 
-Aviazione civile internazionale
+Aviazione
 
 A tale scopo, l’Organizzazione per l’Aviazione civile internazionale adotta e modifica, secondo le necessità, le norme, i metodi raccomandati e i procedimenti internazionali che concernono:
 a)
@@ -725,7 +725,7 @@ del certificato di navigabilità non ha in tutto i requisiti richiesti da detta 
 completa dei punti nei quali i requisiti richiesti non sono completamente
 raggiunti.
 
-Aviazione civile internazionale
+Aviazione civile internazionale. Conv.
 
 b)
 
@@ -784,7 +784,7 @@ nel mondo intero;
 
 0.748.0
 
-Aviazione civile internazionale
+Aviazione
 
 b)
 
@@ -856,7 +856,7 @@ Emendato dal Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956 e entra
 vigore il 16 mag. 1958 (RU 1958 295; FF 1955 II 499 ediz. franc.; BBl 1955 II 495
 ediz. ted.).
 
-Aviazione civile internazionale
+Aviazione civile internazionale. Conv.
 
 0.748.0
 
@@ -937,7 +937,7 @@ Emendato dal Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956 e in vi
 0.748.0
 i)
 
-Aviazione civile internazionale
+Aviazione
 
 far eseguire le disposizioni risultanti dal Capo XIII;
 esaminare tutte le proposte intese a modificare o ad emendare le disposizioni
@@ -996,7 +996,7 @@ agire come rappresentante del Consiglio;
 Emendato dal Prot. del 26 ott. 1990 e in vigore per la Svizzera dal 28 nov. 2002
 (RU 2004 4002).
 
-Aviazione civile internazionale
+Aviazione civile internazionale. Conv.
 
 c)
 Art. 52
@@ -1073,7 +1073,7 @@ nonché di ogni mancanza alle raccomandazioni o alle decisioni del Consiglio;
 
 0.748.0
 
-Aviazione civile internazionale
+Aviazione
 
 k)
 
@@ -1132,7 +1132,7 @@ e)
 indagare, a domanda di qualsiasi altro Stato contraente, su qualsiasi situazione che sembri opporre allo sviluppo della navigazione aerea internazionale ostacoli evitabili e, ultimate queste indagini, pubblicare i rapporti che
 gli sembrassero utili.
 
-Aviazione civile internazionale
+Aviazione civile internazionale. Conv.
 
 0.748.0
 
@@ -1191,7 +1191,7 @@ Emendato dal Prot. del 6 ott. 1989 e in vigore per la Svizzera il 18 apr. 2005
 0.748.0
 Art. 60
 
-Aviazione civile internazionale
+Aviazione
 
 Immunità e privilegi del personale
 
@@ -1242,7 +1242,7 @@ Emendato dal Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956 e entra
 vigore dal 12 dic. 1956 (RU 1957 216; FF 1955 II 499 ediz. franc.; BBl 1955 II 495
 ediz. ted.).
 
-Aviazione civile internazionale
+Aviazione civile internazionale. Conv.
 
 0.748.0
 
@@ -1299,7 +1299,7 @@ RS 0.748.111.2
 
 0.748.0
 
-Aviazione civile internazionale
+Aviazione
 
 Art. 69
 Miglioramento degli impianti e dei servizi di navigazione aerea
@@ -1349,7 +1349,7 @@ per gli Stati che vi consentono.
 
 22
 
-Aviazione civile internazionale
+Aviazione civile internazionale. Conv.
 
 Art. 74
 
@@ -1407,7 +1407,7 @@ regione.
 0.748.0
 Art. 79
 
-Aviazione civile internazionale
+Aviazione
 
 Partecipazione alle organizzazioni d’esercizio
 
@@ -1458,7 +1458,7 @@ Con riserva delle disposizioni dell’articolo precedente, ogni Stato contraente
 diritto di concludere qualsiasi accordo compatibile con le disposizioni della presente
 24
 
-Aviazione civile internazionale
+Aviazione civile internazionale. Conv.
 
 0.748.0
 
@@ -1510,14 +1510,14 @@ della decisione del Consiglio.
 Introdotto dal Prot. del 6 ott. 1980, approvato dall’AF il 26 nov. 1984 e in vigore per la
 Svizzera dal 20 giu. 1997 (RU 2004 3999 3995; FF 1984 I 498).
 Ora: Corte internazionale di giustizia (art. 37 dello Statuto della Corte internazionale di
-giustizia - RS 0.193.501).
+giustizia – RS 0.193.501).
 
 25
 
 0.748.0
 Art. 85
 
-Aviazione civile internazionale
+Aviazione
 
 Procedura d’arbitrato
 
@@ -1565,11 +1565,11 @@ qualsiasi Stato contraente che contravviene alle disposizioni del presente Capo.
 26
 
 Ora: Corte internazionale di giustizia (art. 37 dello Statuto della Corte internazionale di
-giustizia - RS 0.193.501).
+giustizia – RS 0.193.501).
 Ora: Corte internazionale di giustizia (art. 37 dello Statuto della Corte internazionale di
-giustizia - RS 0.193.501).
+giustizia – RS 0.193.501).
 
-Aviazione civile internazionale
+Aviazione civile internazionale. Conv.
 
 0.748.0
 
@@ -1635,7 +1635,7 @@ c)
 
 Art. 92
 
-Aviazione civile internazionale
+Aviazione
 
 Spetterà al Governo degli Stati Uniti d’America di comunicare al Governo di
 ciascuno Stato firmatario e aderente la data dell’entrata in vigore della presente Convenzione.
@@ -1697,7 +1697,7 @@ b)
 Tale denuncia ha effetto un anno dopo il ricevimento della notificazione ed
 ha effetto soltanto per lo Stato che l’ha data.
 
-Aviazione civile internazionale
+Aviazione civile internazionale. Conv.
 
 0.748.0
 
@@ -1744,9 +1744,9 @@ Svizzera dal 17 ago. 1999 (RU 2004 3999 3993; FF 1979 II 1).
 
 0.748.0
 
-Aviazione civile internazionale
+Aviazione
 
-Campo d’applicazione il 14 marzo 200819
+Campo d’applicazione il 12 agosto 201419
 Stati partecipanti
 
 Ratifica
@@ -1788,10 +1788,6 @@ Capo Verde
 Ceca, Repubblica
 Ciad
 Cile
-Cina*
-Hong Konga
-Macaob
-Cipro
 
 4 aprile
 28 marzo
@@ -1829,16 +1825,6 @@ Cipro
 4 marzo
 3 luglio
 11 marzo
-20 febbraio
-3 giugno
-6 ottobre
-17 gennaio
-
-19
-
-30
-
-Entrata in vigore
 
 1947
 1991 A
@@ -1876,10 +1862,6 @@ Entrata in vigore
 1993 A
 1962 A
 1947
-1946
-1997
-1999
-1961 A
 
 4 maggio
 27 aprile
@@ -1917,13 +1899,6 @@ Entrata in vigore
 3 aprile
 2 agosto
 10 aprile
-4 aprile
-1° luglio
-20 dicembre
-16 febbraio
-
-Una versione del campo di applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
 
 1947
 1991
@@ -1961,20 +1936,40 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1993
 1962
 1947
+
+Cina*
+
+20 febbraio
+
+1946
+
+4 aprile
+
 1947
-1997
-1999
-1961
+
+19
+
+30
+
+Entrata in vigore
+
+RU 1971 1299, 1973 1616, 1975 1551, 1976 496, 1977 1299, 1978 190, 1980 418, 1981
+1438, 1985 771, 1987 1073, 1989 859, 1990 1566, 2004 3999, 2008 1647 e 2014 2613.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.748.0
 
-Aviazione civile internazionale
+Aviazione civile internazionale. Conv.
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Hong Konga
+Macaob
+Cipro
 Colombia
 Comore
 Congo (Brazzaville)
@@ -2017,10 +2012,10 @@ Guyana
 Haiti
 Honduras
 India
-Indonesia
-Iran
-Iraq
 
+3 giugno
+6 ottobre
+17 gennaio
 31 ottobre
 15 gennaio
 26 aprile
@@ -2063,12 +2058,12 @@ Iraq
 25 marzo
 7 maggio
 1° marzo
-27 aprile
-19 aprile
-2 giugno
 
 Entrata in vigore
 
+1997
+1999
+1961 A
 1947
 1985 A
 1962 A
@@ -2111,10 +2106,10 @@ Entrata in vigore
 1948
 1953
 1947
-1950 A
-1950
-1947
 
+1° luglio
+20 dicembre
+16 febbraio
 30 novembre
 14 febbraio
 26 maggio
@@ -2157,10 +2152,10 @@ Entrata in vigore
 24 aprile
 6 giugno
 4 aprile
-27 maggio
-19 maggio
-2 luglio
 
+1997
+1999
+1961
 1947
 1985
 1962
@@ -2203,20 +2198,20 @@ Entrata in vigore
 1948
 1953
 1947
-1950
-1950
-1947
 31
 
 0.748.0
 
-Aviazione civile internazionale
+Aviazione
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Indonesia
+Iran
+Iraq
 Irlanda
 Islanda
 Isole Cook
@@ -2259,10 +2254,10 @@ Nauru
 Nepal
 Nicaragua
 Niger
-Nigeria
-Norvegia
-Nuova Zelanda*
 
+27 aprile
+19 aprile
+2 giugno
 31 ottobre
 21 marzo
 29 agosto
@@ -2305,14 +2300,14 @@ Nuova Zelanda*
 29 giugno
 28 dicembre
 29 maggio
-14 novembre
-5 maggio
-7 marzo
 
 32
 
 Entrata in vigore
 
+1950 A
+1950
+1947
 1946
 1947
 2005 A
@@ -2355,10 +2350,10 @@ Entrata in vigore
 1960 A
 1945
 1961 A
-1960 A
-1947
-1947
 
+27 maggio
+19 maggio
+2 luglio
 4 aprile
 20 aprile
 28 settembre
@@ -2401,10 +2396,10 @@ Entrata in vigore
 29 luglio
 4 aprile
 28 giugno
-14 dicembre
-4 giugno
-6 aprile
 
+1950
+1950
+1947
 1947
 1947
 2005
@@ -2447,22 +2442,28 @@ Entrata in vigore
 1960
 1947
 1961
-1960
-1947
-1947
 
 0.748.0
 
-Aviazione civile internazionale
+Aviazione civile internazionale. Conv.
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
+Nigeria
+Norvegia
+Nuova Zelanda*
 Oman
 Paesi Bassi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
 Palau
 Panama*
@@ -2498,17 +2499,41 @@ Sri Lanka
 Stati Uniti
 Sudafrica
 Sudan
-Suriname
-Svezia
-Svizzera*
-Swaziland
-Tagikistan
-Tanzania
-Thailandia
 
+14 novembre
+5 maggio
+7 marzo
 24 gennaio
 26 marzo
-9 gennaio
+1° gennaio
+1° ottobre
+
+1960 A
+1947
+1947
+1973 A
+1947
+1986
+2010
+
+14 dicembre
+4 giugno
+6 aprile
+23 febbraio
+25 aprile
+1° gennaio
+1° ottobre
+
+1960
+1947
+1947
+1973
+1947
+1986
+2010
+
+1° ottobre
+1° ottobre
 6 novembre
 4 ottobre
 18 gennaio
@@ -2544,19 +2569,9 @@ Thailandia
 9 agosto
 1° marzo
 29 giugno
-5 marzo
-7 novembre
-6 febbraio
-14 febbraio
-3 settembre
-23 aprile
-4 aprile
 
-Entrata in vigore
-
-1973 A
-1947
-1986
+2010
+2010
 1947 A
 1995 A
 1960 A
@@ -2592,17 +2607,9 @@ Entrata in vigore
 1946
 1947
 1956 A
-1976 A
-1946
-1947
-1973 A
-1993 A
-1962 A
-1947
 
-23 febbraio
-25 aprile
-1° gennaio
+1° ottobre
+1° ottobre
 6 dicembre
 3 novembre
 17 febbraio
@@ -2638,17 +2645,9 @@ Entrata in vigore
 4 aprile
 4 aprile
 29 luglio
-4 aprile
-4 aprile
-4 aprile
-16 marzo
-3 ottobre
-23 maggio
-4 maggio
 
-1973
-1947
-1986
+2010
+2010
 1947
 1995
 1960
@@ -2684,24 +2683,25 @@ Entrata in vigore
 1947
 1947
 1956
-1976
-1947
-1947
-1973
-1993
-1962
-1947
 33
 
 0.748.0
 
-Aviazione civile internazionale
+Aviazione
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Sudan del Sud
+Suriname
+Svezia
+Svizzera*
+Swaziland
+Tagikistan
+Tanzania
+Thailandia
 Timor-Leste
 Togo
 Tonga
@@ -2721,6 +2721,14 @@ Yemen
 Zambia
 Zimbabwe
 
+11 ottobre
+5 marzo
+7 novembre
+6 febbraio
+14 febbraio
+3 settembre
+23 aprile
+4 aprile
 4 agosto
 18 maggio
 2 novembre
@@ -2746,8 +2754,18 @@ a
 
 b
 
+34
+
 Entrata in vigore
 
+2011 A
+1976 A
+1946
+1947
+1973 A
+1993 A
+1962 A
+1947
 2005 A
 1965 A
 1984 A
@@ -2767,6 +2785,14 @@ Entrata in vigore
 1964 A
 1981 A
 
+10 novembre
+4 aprile
+4 aprile
+4 aprile
+16 marzo
+3 ottobre
+23 maggio
+4 maggio
 3 settembre
 17 giugno
 2 dicembre
@@ -2786,6 +2812,14 @@ Entrata in vigore
 29 novembre
 13 marzo
 
+2011
+1976
+1947
+1947
+1973
+1993
+1962
+1947
 2005
 1965
 1984
@@ -2808,13 +2842,18 @@ Entrata in vigore
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
 RU. Il testo inglese può essere consultato sul sito Internet degli Stati Uniti d’America,
-depositari di questa convenzione, http://www.state.gov/s/l/c9841.htm oppure ottenuto
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+depositari di questa convenzione, www.state.gov/s/l/c9841.htm oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+Berna.
 Dal 4 apr. 1947 al 30 giu. 1997, la Conv. era applicabile a Hong Kong che faceva parte del
 territorio del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione
 cinese del 3 giu. 1997, dal 1° lug. 1997 la Conv. è applicabile anche alla RAS Hong Kong.
 In base a una dichiarazione della Repubblica Popolare Cinese dell’8 dic. 1999, dal
 20 dic. 1999 la Conv. è applicabile alla Regione amministrativa speciale (RAS) di Macao.
+
+Aviazione civile internazionale. Conv.
+
+0.748.0
 
 Riserve e dichiarazioni
 Svizzera
@@ -2824,8 +2863,15 @@ ha fatto la seguente dichiarazione:
 convenuto con le autorità del Principato del Liechtenstein che la convenzione
 s’applicherà parimenti a detto Principato fintanto che vigerà il trattato di unione
 doganale conchiuso il 29 marzo 192320 tra la Confederazione Svizzera e il Principato del Liechtenstein».
+
 20
 
-34
-
 RS 0.631.112.514
+
+35
+
+0.748.0
+
+36
+
+Aviazione
