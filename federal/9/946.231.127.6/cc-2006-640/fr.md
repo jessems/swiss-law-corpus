@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Ordonnance du 25 octobre 2006 instituant des mesures à l'encontre de la République populaire démocratique de Corée"
 lang: "fr"
-version: "2013-07-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20130704/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20130704-fr-pdf-a.pdf"
+version: "2014-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20140812/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20140812-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de la République
 populaire démocratique de Corée
-du 25 octobre 2006 (Etat le 4 juillet 2013)
+du 25 octobre 2006 (Etat le 12 août 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1;
@@ -144,7 +144,7 @@ RS 514.51
 Nouvelle teneur selon le ch. I de l’O du 3 juil. 2013, en vigueur depuis le 4 juil. 2013
 (RO 2013 2357).
 
-Mesures à l’encontre de la République démocratique de Corée (Nord)
+Mesures à l’encontre de la République démocratique de Corée. O
 
 946.231.127.6
 
@@ -289,7 +289,7 @@ Introduit par le ch. I de l’O du 3 juil. 2013, en vigueur depuis le 4 juil. 20
 Introduit par le ch. I de l’O du 3 juil. 2013, en vigueur depuis le 4 juil. 2013
 (RO 2013 2357).
 
-Mesures à l’encontre de la République démocratique de Corée (Nord)
+Mesures à l’encontre de la République démocratique de Corée. O
 
 Section 2
 
@@ -385,7 +385,7 @@ O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 Introduit par le ch. I 11 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
 O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 
-Mesures à l’encontre de la République démocratique de Corée (Nord)
+Mesures à l’encontre de la République démocratique de Corée. O
 
 946.231.127.6
 Annexe 121
@@ -448,7 +448,6 @@ c. pour les blocs: 120 mm x 120 mm x 50 mm.
 12. Vannes pyrotechniques.
 13. Appareils de mesure et de contrôle pour soufflerie (équilibrage, mesure du
 flux thermique, régulation du débit).
-14. Perchlorate de sodium.
 21
 22
 23
@@ -466,13 +465,14 @@ RS 514.511
 
 Commerce extérieur
 
+14. Perchlorate de sodium.
 15. Pompes à vide ayant un débit maximal nominal supérieur à 1 m3/h, carters
 (corps de pompe), revêtements préformés de corps de pompe, roues de compresseur, rotors et buses d’injection conçus pour ces pompes, dont toutes les
 surfaces en contact direct avec les substances chimiques traitées sont fabriquées à partir de matériaux soumis à contrôle.
 
 8
 
-Mesures à l’encontre de la République démocratique de Corée (Nord)
+Mesures à l’encontre de la République démocratique de Corée. O
 
 946.231.127.6
 Annexe 225
@@ -533,8 +533,7 @@ de pâtisserie
 d’équitation et de sports nautiques)
 22. Articles et équipements pour les billards, les jeux de quilles automatiques
 (p. ex. bowlings), les jeux de casino et les jeux fonctionnant par l’introduction d’une pièce de monnaie ou d’un billet de banque
-23. Installations d’infrastructure et biens d’équipement pour des installations
-sportives à caractère de luxe (p. ex. domaines skiables et installations nautiques)
+
 25
 
 Nouvelle teneur selon le ch. II de l’O du 3 juil. 2013, en vigueur depuis le 4 juil. 2013
@@ -546,6 +545,14 @@ Nouvelle teneur selon le ch. II de l’O du 3 juil. 2013, en vigueur depuis le 4
 
 Commerce extérieur
 
+23. Installations d’infrastructure et biens d’équipement pour des installations
+sportives à caractère de luxe (p. ex. domaines skiables et installations nautiques)
+
+10
+
+Mesures à l’encontre de la République démocratique de Corée. O
+
+946.231.127.6
 Annexe 326
 (art. 3, al. 1 et 5, al. 1)
 
@@ -555,26 +562,23 @@ par les sanctions financières
 
 26
 
-10
-
-Non publiée au RO (voir RO 2013 255 469 953). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
-
-Mesures à l’encontre de la République démocratique de Corée (Nord)
-
-946.231.127.6
-Annexe 427
-(art. 5, al. 1)
-
-27
-
-Abrogée par le ch. I 11 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
-O relatives aux embargos, avec effet au 1er fév. 2013 (RO 2013 255).
+Non publiée au RO (voir RO 2013 255 469 953, 2014 2511). Le texte de l’annexe peut
+être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté
+sur www.seco.admin.ch > Thèmes > Politique économique extérieure >
+Sanctions/Embargos.
 
 11
 
 946.231.127.6
 
+Commerce extérieur
+
+Annexe 427
+(art. 5, al. 1)
+
+27
+
 12
 
-Commerce extérieur
+Abrogée par le ch. I 11 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
+O relatives aux embargos, avec effet au 1er fév. 2013 (RO 2013 255).
