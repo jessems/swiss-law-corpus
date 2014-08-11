@@ -4,8 +4,8 @@ sr: "0.748.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296"
 title: "Protocollo del 24 settembre 1968 concernente il testo autentico trilingue della Convenzione relativa all'aviazione civile internazionale (Chicago, 1944)"
 lang: "it"
-version: "2010-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296/20100715/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1301_1296_1296-20100715-it-pdf-a.pdf"
+version: "2014-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296/20140812/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1301_1296_1296-20140812-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,11 +20,11 @@ Conchiuso a Buenos Aires il 24 settembre 1968
 Strumento d’approvazione depositato dalla Svizzera il 22 gennaio 1969
 Entrato in vigore per la Svizzera il 22 gennaio 1969
 
-(Stato 15 luglio 2010)
+(Stato 12 agosto 2014)
 
 I Governi sottoscritti,
 Considerando che l’ultimo paragrafo della Convenzione relativa all’aviazione civile
-internazionale, chiamata d’appresso «Convenzione», stabilisce che un testo della
+internazionale2, chiamata d’appresso «Convenzione», stabilisce che un testo della
 Convenzione redatto nelle lingue francese, inglese e stagnola, ciascuna facente
 parimente fede, è aperto alla firma;
 Considerando che la Convenzione è stata aperta alla firma a Chicago, il sette
@@ -37,18 +37,20 @@ del fatto che i testi nelle lingue francese e spagnola non dovrebbero comportare
 emendamenti poiché ciascuno di questi entra in vigore, giusta l’articolo 94a) della
 Convenzione soltanto per gli Stati che l’hanno ratificato;
 Hanno con venuto quanto segue:
+
 Art. I
 I testi nelle lingue francese e spagnola della Convenzione allegata al presente Protocollo costituiscono, congiuntamente al testo in inglese, il testo della Convenzione
 facente parimente fede nelle tre lingue, come esplicitamente previsto all’ultimo paragrafo della Convenzione.
 Art. II
 Se uno Stato partecipante al presente Protocollo ha ratificato o ratifica successivamente un emendamento alla Convenzione conformemente al suo articolo 94a), si
 considera che il testo nelle lingue francese, inglese e spagnola dell’emendamento si
-riferisce al testo facente parimente fede nelle tre lingue, risultante dal presente Protocollo.
 
 RU 1971 1296
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
+2
+RS 0.748.0
 
 1
 
@@ -56,6 +58,7 @@ Raccolta.
 
 Aviazione civile internazionale
 
+riferisce al testo facente parimente fede nelle tre lingue, risultante dal presente Protocollo.
 Art. III
 1) Gli Stati membri dell’Organizzazione per l’Aviazione civile internazionale possono partecipare al presente Protocollo:
 a)
@@ -90,18 +93,20 @@ Uniti d’America presso l’Organizzazione delle Nazioni Unite e presso l’Org
 Art. VII
 1) Il presente Protocollo rimane in vigore fintanto che è vigente la Convenzione.
 2) Il presente Protocollo cessa d’essere in vigore per uno Stato, soltanto se quest’ultimo non è più partecipe della Convenzione.
+
+2
+
+Testo autentico trilingue della Conv. relativa all’aviazione civile internazionale.
+Prot.
+
+0.748.01
+
 Art. VIII
 Il Governo degli Stati Uniti d’America notifica a tutti gli Stati membri dell’Organizzazione per l’Aviazione civile internazionale e all’Organizzazione stessa:
 a)
 
-2
-
 ogni firma del presente Protocollo con la rispettiva data indicando se è stata
 apposta con o senza riserva d’accettazione;
-
-Aviazione civile internazionale
-
-0.748.01
 
 b)
 
@@ -127,7 +132,7 @@ Fatto a Buenos Aires il ventiquattro settembre millenovecentosessantotto.
 
 Aviazione civile internazionale
 
-Campo d’applicazione il 15 luglio 2010
+Campo d’applicazione il 12 agosto 2014*
 Il Protocollo è in vigore per gli Stati seguenti:
 Albania
 Andorra
@@ -175,6 +180,7 @@ Ecuador
 Egitto
 4
 
+El Salvador
 Eritrea
 Estonia
 Figi
@@ -218,15 +224,22 @@ Mongolia
 Montenegro
 Mozambico
 Namibia
-Nauru
 
+Nauru
 Niger
 Nigeria
 Norvegia
 Nuovo Zelanda
 Isole Cook
 Oman
-Paesi Bassi
+Paesi-Bassi
+Aruba
+Curaçao
+Parte caraibica
+(Bonaire,
+Sant’Eustachio
+e Saba)
+Sint Maarten
 Pakistan
 Panama
 Papua Nuova Guinea
@@ -255,6 +268,11 @@ Slovenia
 Spagna
 Stati Uniti
 Sudafrica
+Sudan del Sud
+
+Testo autentico trilingue della Conv. relativa all’aviazione civile internazionale.
+Prot.
+
 Suriname
 Svezia
 Svizzera
@@ -263,32 +281,31 @@ Tagikistan
 Tanzania
 Timor-Leste
 Togo
+
+*
+
 Tonga
-
-0.748.01
-
-Aviazione civile internazionale
-
 Tunisia
 Turchia
 Turkmenistan
 Ucraina
 Ungheria
-
 Uruguay
 Uzbekistan
+
+0.748.01
+
 Vanuatu
 Venezuela
 Vietnam
-
 Yemen
 Zambia
 Zimbabwe
 
-Completa quelli in RU 1973 1620, 1976 495, 1977 1300, 1978 191, 1981 1439, 1985 772,
-1987 1074, 1990 1567, 2005 1605 e 2010 3495.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+RU 1973 1620, 1976 495, 1977 1300, 1978 191, 1981 1439, 1985 772, 1987 1074, 1990
+1567, 2005 1605, 2010 3495 e 2014 2615.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 5
 
