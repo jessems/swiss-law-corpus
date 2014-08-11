@@ -4,8 +4,8 @@ sr: "0.748.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296"
 title: "Protokoll vom 24. September 1968 betreffend den authentischen dreisprachigen Wortlaut des Übereinkommens über die internationale Zivilluftfahrt (Chicago, 1944)"
 lang: "de"
-version: "2010-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296/20100715/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1301_1296_1296-20100715-de-pdf-a.pdf"
+version: "2014-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296/20140812/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1301_1296_1296-20140812-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Buenos Aires am 24. September 1968
 Schweizerische Annahmeurkunde hinterlegt am 22. Januar 1969
 In Kraft getreten für die Schweiz am 22. Januar 1969
 
-(Stand am 15. Juli 2010)
+(Stand am 12. August 2014)
 
 Die unterzeichneten Regierungen,
 in der Erwägung, dass der letzte Absatz des Übereinkommens über die internationale Zivilluftfahrt2, nachstehend das «Übereinkommen» genannt, vertraglich festsetzt,
@@ -37,12 +37,12 @@ einschliessen sollte, denn jede dieser Änderungen tritt in Übereinstimmung mit
 Bestimmungen des Artikels 94a des Übereinkommens nur in Kraft gegenüber jedem
 Staat, welcher sie ratifiziert hat;
 haben folgendes vereinbart:
+
 Art. I
 Der Wortlaut des Übereinkommens in französischer und spanischer Sprache, welches diesem Protokoll als Anhang beigefügt ist, bildet zusammen mit dem Wortlaut
 des Übereinkommens in englischer Sprache den Wortlaut, welcher in gleicher Weise
 in den drei Sprachen verbindlich ist, so wie es ausdrücklich im letzten Absatz des
 Übereinkommens vorgesehen ist.
-
 AS 1971 1301
 1
 Der französische Originaltext findet sich unter derselben Nummer in der entsprechenden
@@ -100,7 +100,8 @@ bei der Internationalen Zivilluftfahrtorganisation eingetragen.
 
 2
 
-Internationale Zivilluftfahrt. Protokoll
+Authentischer dreisprachiger Wortlaut des Übereink. über die
+internationale Zivilluftfahrt. Prot.
 
 0.748.01
 
@@ -138,7 +139,7 @@ Geschehen zu Buenos Aires am vierundzwanzigsten September tausendneunhundertacht
 
 Luftfahrt
 
-Geltungsbereich am 15. Juli 2010
+Geltungsbereich am 12. August 2014*
 Das Protokoll ist für die folgenden Staaten in Kraft getreten:
 Ägypten
 Albanien
@@ -175,6 +176,7 @@ Dänemark
 Deutschland
 Dschibuti
 Ecuador
+El Salvador
 Eritrea
 Estland
 Fidschi
@@ -182,10 +184,10 @@ Finnland
 Frankreich
 Gabun
 Gambia
-Georgien
 
 4
 
+Georgien
 Grenada
 Griechenland
 Guatemala
@@ -228,11 +230,16 @@ Mongolei
 Montenegro
 Mosambik
 Namibia
-Nauru
 
+Nauru
 Neuseeland
-(Cook-Inseln)
+Cook-Inseln
 Niederlande
+Aruba
+Curaçao
+Karibische Gebiete
+(Bonaire, Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Norwegen
@@ -251,8 +258,7 @@ Russland
 Salomoninseln
 Sambia
 San Marino
-Sao Tomé und
-Principe
+Sao Tomé und Principe
 Saudi-Arabien
 Schweden
 Schweiz
@@ -267,32 +273,35 @@ St. Kitts und Nevis
 St. Lucia
 St. Vincent und
 Grenadinen
+
+Authentischer dreisprachiger Wortlaut des Übereink. über die
+internationale Zivilluftfahrt. Prot.
+
 Südafrika
+Südsudan
 Suriname
 Swasiland
 Syrien
 Tadschikistan
 Tansania
-
-Internationale Zivilluftfahrt. Protokoll
-
 Timor-Leste
 Togo
+
 Tonga
 Tschad
 Tschechische
 Republik
 Tunesien
-
 Türkei
 Turkmenistan
 Ukraine
 Ungarn
+
+0.748.01
+
 Uruguay
 Usbekistan
 Vanuatu
-
-0.748.01
 Venezuela
 Vereinigtes
 Königreich
@@ -300,9 +309,9 @@ Vereinigte Staaten
 Vietnam
 Zypern
 
-AS 1973 1620, 1976 495, 1977 1300, 1978 191, 1981 1439, 1985 772, 1987 1074,
-1990 1567, 2005 1605 und 2010 2395. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+* AS 1973 1620, 1976 495, 1977 1300, 1978 191, 1981 1439, 1985 772, 1987 1074, 1990
+1567, 2005 1605, 2010 3495 und 2014 2615. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 5
 

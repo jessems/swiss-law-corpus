@@ -4,8 +4,8 @@ sr: "0.748.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296"
 title: "Protocole du 24 septembre 1968 concernant le texte authentique trilingue de la Convention relative à l'Aviation civile internationale (Chicago, 1944)"
 lang: "fr"
-version: "2010-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296/20100715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1301_1296_1296-20100715-fr-pdf-a.pdf"
+version: "2014-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1301_1296_1296/20140812/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1301_1296_1296-20140812-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,34 +21,30 @@ Conclu à Buenos Aires le 24 septembre 1968
 Instrument d’approbation déposé par la Suisse le 22 janvier 1969
 Entré en vigueur pour la Suisse le 22 janvier 1969
 
-(Etat le 15 juillet 2010)
+(Etat le 12 août 2014)
 
 Les gouvernements soussignés,
-Considérant que le dernier paragraphe de la Convention relative à l’Aviation civile
+considérant que le dernier paragraphe de la Convention relative à l’Aviation civile
 internationale1, appelée ci-après «la Convention», stipule qu’un texte de la Convention, rédigé en langues française, anglaise et espagnole, chacune faisant également
 foi, sera ouvert à la signature;
-Considérant que la Convention a été ouverte à la signature à Chicago, le sept
+considérant que la Convention a été ouverte à la signature à Chicago, le sept
 décembre mil neuf cent quarante-quatre, dans un texte en langue anglaise;
-Considérant, en conséquence, qu’il convient de prendre les dispositions nécessaires
+considérant, en conséquence, qu’il convient de prendre les dispositions nécessaires
 pour qu’existe le texte en trois langues tel que prévu dans la Convention;
-Considérant qu’il devrait être tenu compte, en prenant ces dispositions, de ce que
-des amendements à la Convention existent en langues française, anglaise et espagnole, et de ce que le texte de la Convention en langues française et espagnole ne
-devrait pas comporter ces amendements, car chacun desdits amendements n’entre en
-vigueur, conformément aux dispositions de l’art. 94a) de la Convention, qu’à l’égard
-de tout Etat qui l’a ratifié;
-Sont convenus de ce qui suit:
+considérant qu’il devrait être tenu compte, en prenant ces dispositions, de ce que des
+amendements à la Convention existent en langues française, anglaise et espagnole, et
+de ce que le texte de la Convention en langues française et espagnole ne devrait pas
+comporter ces amendements, car chacun desdits amendements n’entre en vigueur,
+conformément aux dispositions de l’art. 94a) de la Convention, qu’à l’égard de tout
+Etat qui l’a ratifié;
+sont convenus de ce qui suit:
+
 Art. I
 Le texte en langues française et espagnole de la Convention annexé au présent Protocole constitue, conjointement avec le texte en langue anglaise de la Convention, le
 texte faisant également foi dans les trois langues, tel que prévu expressément au dernier paragraphe de la Convention.
-Art. II
-Lorsqu’un Etat partie au présent Protocole a ratifié ou ratifie ultérieurement un
-amendement apporté à la Convention, conformément aux dispositions de l’art. 94a)
-de celle-ci, le texte en langues française, anglaise et espagnole de cet amendement
-est réputé se référer au texte faisant également foi dans les trois langues qui résulte
-du présent Protocole.
 
+RO 1971 1296
 1
-
 RS 0.748.0
 
 1
@@ -57,6 +53,12 @@ RS 0.748.0
 
 Aviation
 
+Art. II
+Lorsqu’un Etat partie au présent Protocole a ratifié ou ratifie ultérieurement un
+amendement apporté à la Convention, conformément aux dispositions de l’art. 94a)
+de celle-ci, le texte en langues française, anglaise et espagnole de cet amendement
+est réputé se référer au texte faisant également foi dans les trois langues qui résulte
+du présent Protocole.
 Art. III
 1) Les Etats membres de l’Organisation de l’Aviation civile internationale peuvent
 devenir parties au présent Protocole:
@@ -93,18 +95,19 @@ l’Organisation de l’Aviation civile internationale.
 Art. VII
 1) Le présent Protocole reste en vigueur aussi longtemps que la Convention est en
 vigueur.
+
+2
+
+Texte authentique trilingue de la Conv. relative à
+l’aviation civile internationale. Prot
+
+0.748.01
+
 2) Le présent Protocole cesse d’être en vigueur à l’égard d’un Etat seulement lorsque cet Etat cesse d’être partie à la Convention.
 Art. VIII
 Le Gouvernement des Etats-Unis d’Amérique notifie à tous les Etats membres de
 l’Organisation de l’Aviation civile internationale et à l’Organisation elle-même:
-
-2
-
-Aviation civile internationale - prot.
-
 a)
-
-0.748.01
 
 toute signature du présent Protocole et la date de cette signature, en indiquant si la signature a été apposée sans ou sous réserve d’acceptation;
 
@@ -131,7 +134,7 @@ Fait à Buenos Aires le vingt-quatre septembre mil neuf cent soixante-huit.
 
 Aviation
 
-Champ d’application le 15 juillet 2010
+Champ d’application le 12 août 2014*
 Le protocole est en vigueur pour les Etats suivants:
 Afrique du Sud
 Albanie
@@ -180,6 +183,7 @@ Egypte
 4
 
 Equateur
+El Salvador
 Erythrée
 Espagne
 Estonie
@@ -222,8 +226,8 @@ Mexique
 Moldova
 Monaco
 Mongolie
-Monténégro
 
+Monténégro
 Mozambique
 Namibie
 Nauru
@@ -239,6 +243,11 @@ Panama
 Papouasie-NouvelleGuinée
 Paraguay
 Pays-Bas
+Aruba
+Curaçao
+Partie caraïbe
+(Bonaire, Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Pologne
 Portugal
@@ -258,6 +267,13 @@ Seychelles
 Singapour
 Slovaquie
 Slovénie
+Soudan du Sud
+
+0.748.01
+
+Texte authentique trilingue de la Conv. relative à
+l’aviation civile internationale. Prot
+
 Suède
 Suisse
 Surinam
@@ -267,31 +283,28 @@ Tadjikistan
 Tanzanie
 Tchad
 
-0.748.01
-
-Aviation civile internationale - prot.
+*
 
 Timor-Leste
 Togo
 Tonga
 Tunisie
 Turkménistan
-
 Turquie
 Ukraine
 Uruguay
+
 Vanuatu
 Venezuela
-
 Vietnam
 Yémen
 Zambie
 Zimbabwe
 
-RO 1973 1620, 1976 495, 1977 1300, 1978 191, 1981 1439, 1985 772, 1987 1074, 1990 1567,
-2005 1605 et 2010 3495.
+RO 1973 1620, 1976 495, 1977 1300, 1978 191, 1981 1439, 1985 772, 1987 1074,
+1990 1567, 2005 1605, 2010 3495, 2014 2615.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 5
 
