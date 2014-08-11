@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordonnance du 22 juin 2005 instituant des mesures à l'encontre de la République démocratique du Congo"
 lang: "fr"
-version: "2013-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20130508/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20130508-fr-pdf-a.pdf"
+version: "2014-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20140812/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20140812-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de la République
 démocratique du Congo
-du 22 juin 2005 (Etat le 8 mai 2013)
+du 22 juin 2005 (Etat le 12 août 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -56,6 +56,11 @@ c.
 
 à la fourniture de biens et services destinés aux organes étatiques de la République démocratique du Congo;
 
+d.
+
+à l’exportation temporaire de vêtements de protection, y compris les gilets et
+casques pare-balles, par le personnel des Nations Unies et de la Suisse, les
+
 RO 2005 2551
 1
 RS 946.231
@@ -67,14 +72,10 @@ Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 15
 (RO 2008 3185).
 
 946.231.12
-d.
 
 Commerce extérieur
 
-à l’exportation temporaire de vêtements de protection, y compris les gilets et
-casques pare-balles, par le personnel des Nations Unies et de la Suisse, les
 représentants des médias et les agents humanitaires, pour leur usage personnel.4
-
 3bis La fourniture de biens et services prévue à l’al. 3, let. b et c, doit être notifiée au
 Secrétariat d’Etat à l’économie (SECO) au moins 30 jours à l’avance.5
 4 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens6 et de la
@@ -132,7 +133,7 @@ Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 15 juil. 2
 RS 946.202
 RS 514.51
 
-Mesures à l’encontre de la République démocratique du Congo
+Mesures à l’encontre de la République démocratique du Congo. O
 
 946.231.12
 
@@ -242,7 +243,7 @@ relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 Introduit par le ch. I 6 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O
 relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 
-Mesures à l’encontre de la République démocratique du Congo
+Mesures à l’encontre de la République démocratique du Congo. O
 
 946.231.12
 Annexe12
@@ -254,8 +255,10 @@ par les sanctions financières
 
 12
 
-Non publiée au RO (voir RO 2013 255 467 1367). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+Non publiée au RO (voir RO 2013 255 467 1367, 2014 2509). Le texte de l’annexe peut
+être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté
+sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions /
+Embargos.
 
 5
 
