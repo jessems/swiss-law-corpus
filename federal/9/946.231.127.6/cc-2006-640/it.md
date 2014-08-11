@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Ordinanza del 25 ottobre 2006 che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea"
 lang: "it"
-version: "2013-07-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20130704/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20130704-it-pdf-a.pdf"
+version: "2014-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20140812/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20140812-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica popolare democratica di Corea
-del 25 ottobre 2006 (Stato 4 luglio 2013)
+del 25 ottobre 2006 (Stato 12 agosto 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -148,7 +148,7 @@ RS 514.51
 Nuovo testo giusta il n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013
 (RU 2013 2357).
 
-Provvedimenti nei confronti della Corea (Nord)
+Provvedimenti nei confronti della Repubblica popolare democratica di. O
 
 Art. 3a11
 
@@ -298,7 +298,7 @@ Introdotto dal n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013 (RU 2013
 Nuovo testo giusta il n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013
 (RU 2013 2357).
 
-Provvedimenti nei confronti della Corea (Nord)
+Provvedimenti nei confronti della Repubblica popolare democratica di. O
 
 Art. 7
 
@@ -439,7 +439,7 @@ RS 946.202.1
 RS 732.11
 RS 514.511
 
-Provvedimenti nei confronti della Corea (Nord)
+Provvedimenti nei confronti della Repubblica popolare democratica di. O
 
 946.231.127.6
 
@@ -523,9 +523,9 @@ e sport acquatici)
 Nuovo testo giusta il n. II dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013
 (RU 2013 2357).
 
-946.231.127.6
+Provvedimenti nei confronti della Repubblica popolare democratica di. O
 
-Provvedimenti nei confronti della Corea (Nord)
+946.231.127.6
 
 Allegato 326
 (art. 3 cpv. 1 e 5 cpv. 1)
@@ -536,10 +536,10 @@ organizzazioni interessate dal le sanzioni finanziarie
 
 26
 
-Non pubblicato nella RU (vedi RU 2013 255 469 e 953). È possibile ordinare l’all. presso
-il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al
-seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
-Sanzioni / Embarghi.
+Non pubblicato nella RU (vedi RU 2013 255 469 953 e 2014 2511). È possibile ordinare
+il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003
+Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi >
+Politica economica esterna > Sanzioni / Embarghi.
 
 9
 
