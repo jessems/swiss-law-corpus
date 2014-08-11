@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Verordnung vom 25. Oktober 2006 über Massnahmen gegenüber der Demokratischen Volksrepublik Korea"
 lang: "de"
-version: "2013-07-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20130704/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20130704-de-pdf-a.pdf"
+version: "2014-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20140812/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20140812-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Demokratischen Volksrepublik Korea
 
 946.231.127.6
 
-vom 25. Oktober 2006 (Stand am 4. Juli 2013)
+vom 25. Oktober 2006 (Stand am 12. August 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -141,7 +141,7 @@ SR 946.202
 SR 514.51
 Fassung gemäss Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
 
-Massnahmen gegenüber Korea (Nord-)
+Massnahmen gegenüber der Demokratischen Volksrepublik Korea. V
 
 946.231.127.6
 
@@ -284,7 +284,7 @@ Fassung gemäss Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2
 Eingefügt durch Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
 Eingefügt durch Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
 
-Massnahmen gegenüber Korea (Nord-)
+Massnahmen gegenüber der Demokratischen Volksrepublik Korea. V
 
 946.231.127.6
 
@@ -367,7 +367,7 @@ Diese Verordnung tritt am 26. Oktober 2006 in Kraft.
 Eingefügt durch Ziff. I 11 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der
 Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 
-Massnahmen gegenüber Korea (Nord-)
+Massnahmen gegenüber der Demokratischen Volksrepublik Korea. V
 
 946.231.127.6
 Anhang 121
@@ -455,7 +455,7 @@ bestehen.
 
 8
 
-Massnahmen gegenüber Korea (Nord-)
+Massnahmen gegenüber der Demokratischen Volksrepublik Korea. V
 
 946.231.127.6
 Anhang 225
@@ -540,12 +540,12 @@ Finanzsanktionen richten
 
 10
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 469 953). Der Inhalt des Anhangs kann
-beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
-www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
-werden.
+In der AS nicht veröffentlicht (siehe AS 2013 255 469 953, 2014 2511). Der Inhalt des
+Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt
+oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos
+eingesehen werden.
 
-Massnahmen gegenüber Korea (Nord-)
+Massnahmen gegenüber der Demokratischen Volksrepublik Korea. V
 
 946.231.127.6
 Anhang 427
