@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2014-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140809/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140809-fr-pdf-a.pdf"
+version: "2014-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140813/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140813-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 9 août 2014)
+du 16 mai 2007 (Etat le 13 août 2014)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -278,7 +278,8 @@ ch. I des O de l’OSAV du 29 mars 2012 (RO 2012 1607), du 11 juin 2012 (RO 2012
 2 avr. 2014 (RO 2011 873), du 15 mai 2014 (RO 2014 1209), du 26 mai 2014
 (RO 2014 1265), du 12 juin 2014 (RO 2014 1711), du 19 juin 2014 (RO 2014 1887), du
 15 juil. 2014 (RO 2014 2377), du 16 juil. 2014 (RO 2014 2379) et du 30 juil. 2014
-(RO 2014 2469) ed du 6 août 2014, en vigueur depuis le 9 août 2014 (RO 2014 2497).
+(RO 2014 2469), du 6 août 2014 (RO 2014 2497) et du 11 août 2014, en vigueur depuis le
+13 août 2014 (RO 2014 2501).
 
 O du DFI sur les contrôles OITE
 
@@ -312,12 +313,12 @@ les importations d’équidés vivants et de sperme, d’ovules
 et d’embryons de l’espèce équine, et modifiant les décisions
 93/195/CEE et 94/63/CE, JO L 73 du 11.3.2004, p. 1;
 modifiée en dernier lieu par la décision d’exécution
-2014/501/UE, JO L 222 du 26.7.2014, p. 16.
+2014/523/UE, JO L 233 du 6.8.2014, p. 33.
 Décision d’exécution 2014/440/UE de la Commission du
 7 juillet 2014 portant dérogation aux décisions 92/260/CEE et
 2004/211/CE en ce qui concerne lʼadmission temporaire de
-certains chevaux mâles enregistrés participant aux Jeux équestres mondiaux en France en 2014, version du JO L 200 du
-9.7.2014, p. 15.
+certains chevaux mâles enregistrés participant aux Jeux équestres mondiaux en France en 2014, version du JO L 200
+du 9.7.2014, p. 15.
 
 4. volailles; poussins d’un
 jour; œufs à couver; œufs
