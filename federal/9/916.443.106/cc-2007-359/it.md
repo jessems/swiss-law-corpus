@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2014-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140809/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140809-it-pdf-a.pdf"
+version: "2014-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140813/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140813-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 9 agosto 2014)
+del 16 maggio 2007 (Stato 13 agosto 2014)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -271,8 +271,9 @@ dell’USAV del 29 mar. 2012 (RU 2012 1607), dell’11 giu. 2012 (RU 2012 3469),
 509), del 4 mar. 2014 (RU 2014 567), del 13 mar. 2014 (RU 2014 705), del 2 apr. 2014
 (RU 2014 873), del 15 mag. 2014 (RU 2014 1209), del 26 mag. 2014 (RU 2014 1265),
 del 12 giu. 2014 (RU 2014 1711), del 19 giu. 2014 (RU 2014 1887), del 15 lug. 2014
-(RU 2014 2377), del 16 lug. 2014 (RU 2014 2379), del 30 lug. 2014 (RU 2014 2469) e
-del 6 ago. 2014, in vigore dal 9 ago. 2014 (RU 2014 2497).
+(RU 2014 2377), del 16 lug. 2014 (RU 2014 2379), del 30 lug. 2014 (RU 2014 2469), del
+6 ago. 2014 (RU 2014 2497) e dell’11 ago. 2014, in vigore dal 13 ago. 2014 (RU 2014
+2501).
 
 916.443.106
 
@@ -300,13 +301,13 @@ modificata in ultimo dalla decisione di esecuzione
 3. equidi; sperma, ovuli ed
 embrioni della specie equina
 
-Decisione 2004/211/CE della Commissione, del 6 gennaio
-2004, che stabilisce l’elenco dei paesi terzi e delle parti di
-territorio dei paesi terzi da cui gli Stati membri autorizzano le
-importazioni di equidi vivi nonché di sperma, ovuli ed embrioni della specie equina e che modifica le decisioni 93/195/CEE
-e 94/63/CE, GU L 73 dell’11.3.2004, pag. 1;
+Decisione 2004/211/CE della Commissione, del
+6 gennaio 2004, che stabilisce l’elenco dei paesi terzi e delle
+parti di territorio dei paesi terzi da cui gli Stati membri autorizzano le importazioni di equidi vivi nonché di sperma, ovuli ed
+embrioni della specie equina e che modifica le decisioni
+93/195/CEE e 94/63/CE, GU L 73 dell’11.3.2004, pag. 1;
 modificata in ultimo dalla decisione di esecuzione
-2014/501/UE, GU L 222 del 26.7.2014, pag. 16.
+2014/523/UE, GU L 233 del 6.8.2014, pag. 33.
 Decisione di esecuzione 2014/440/UE della Commissione,
 del 7 luglio 2014, che deroga alle decisioni 92/260/CEE e
 2004/211/CE per quanto riguarda lʼammissione temporanea
