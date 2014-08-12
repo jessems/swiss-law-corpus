@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2014-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140809/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140809-de-pdf-a.pdf"
+version: "2014-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140813/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140813-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 9. August 2014)
+vom 16. Mai 2007 (Stand am 13. August 2014)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -266,7 +266,8 @@ vom 7. Jan. 2014 (AS 2014 203), vom 24. Jan. 2014 (AS 2014 391), vom 18. Febr. 2
 vom 2. April 2014 (AS 2014 873), vom 15. Mai 2014 (AS 2014 1209), vom 26. Mai 2014
 (AS 2014 1265), vom 12. Juni 2014 (AS 2014 1711), vom 19. Juni 2014 (AS 2014 1887),
 vom 15. Juli 2014 (AS 2014 2377), vom 16. Juli 2014 (AS 2014 2379), vom 30. Juli 2014
-(AS 2014 2469) und vom 6. Aug. 2014, in Kraft seit 9. Aug. 2014 (AS 2014 2497).
+(AS 2014 2469), vom 6. Aug. 2014 (AS 2014 2497) und vom 11. Aug. 2014, in Kraft seit
+13. Aug. 2014 (AS 2014 2501).
 
 916.443.106
 
@@ -291,6 +292,22 @@ ABl. L 175 vom 14.6.2014, S. 32.
 3. Equiden; Equidensperma, -eizellen und
 -embryonen
 
+Entscheidung 2004/211/EG der Kommission vom
+6. Januar 2004 zur Erstellung der Liste von Drittländern und
+Teilen von Drittländern, aus denen die Mitgliedstaaten die
+Einfuhr von lebenden Equiden sowie von Equidensperma,
+-eizellen und -embryonen zulassen, und zur Änderung der
+Entscheidungen 93/195/EWG und 94/63/EG, ABl. L 73 vom
+11.3.2004, S. 1;
+zuletzt geändert durch Durchführungsbeschluss 2014/523/EU,
+ABl. L 233 vom 6.8.2014, S. 33.
+Durchführungsbeschluss 2014/440/EU der Kommission vom
+7. Juli 2014 über eine Abweichung von den Entscheidungen
+92/260/EWG und 2004/211/EG hinsichtlich der zeitweiligen
+Zulassung bestimmter männlicher registrierter Pferde, die an
+den Weltreiterspielen 2014 in Frankreich teilnehmen, Fassung
+gemäss ABl. L 200 vom 9.7.2014, S. 15.
+
 4. Geflügel; Eintagsküken;
 Bruteier; spezifiziert
 pathogenfreie Eier; Fleisch,
@@ -299,23 +316,6 @@ einschliesslich Laufvögeln
 und Wildgeflügel; Eier und
 Eiprodukte
 
-5. Rinderembryonen
-
-Entscheidung 2004/211/EG der Kommission vom
-6. Januar 2004 zur Erstellung der Liste von Drittländern und
-Teilen von Drittländern, aus denen die Mitgliedstaaten die
-Einfuhr von lebenden Equiden sowie von Equidensperma,
--eizellen und -embryonen zulassen, und zur Änderung der
-Entscheidungen 93/195/EWG und 94/63/EG, ABl. L 73 vom
-11.3.2004, S. 1;
-zuletzt geändert durch Durchführungsbeschluss 2014/501/EU,
-ABl. L 222 vom 26.7.2014, S. 16.
-Durchführungsbeschluss 2014/440/EU der Kommission vom
-7. Juli 2014 über eine Abweichung von den Entscheidungen
-92/260/EWG und 2004/211/EG hinsichtlich der zeitweiligen
-Zulassung bestimmter männlicher registrierter Pferde, die an
-den Weltreiterspielen 2014 in Frankreich teilnehmen, Fassung
-gemäss ABl. L 200 vom 9.7.2014, S. 15.
 Verordnung (EG) Nr. 798/2008 der Kommission vom
 8. August 2008 zur Erstellung einer Liste von Drittländern,
 Gebieten, Zonen und Kompartimenten, aus denen die Einfuhr
@@ -331,6 +331,9 @@ Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
 zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
 ABl. L 175 vom 14.6.2014, S. 32.
+
+5. Rinderembryonen
+
 Entscheidung 2006/168/EG der Kommission vom
 4. Januar 2006 zur Festlegung der Veterinärbedingungen und
 Veterinärbescheinigungen für die Einfuhr von Rinderembryonen in die Gemeinschaft und zur Aufhebung der Entscheidung
