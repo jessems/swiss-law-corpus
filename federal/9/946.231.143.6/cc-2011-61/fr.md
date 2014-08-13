@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Ordonnance du 19 janvier 2011 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2014-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20140130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20140130-fr-pdf-a.pdf"
+version: "2014-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20140814/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20140814-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de la République islamique d’Iran
 
 946.231.143.6
 
-du 19 janvier 2011 (Etat le 30 janvier 2014)
+du 19 janvier 2011 (Etat le 14 août 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -58,7 +58,7 @@ RO 2011 383
 RS 946.231
 2
 Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
-14 août 2014 (RO 2014 433).
+12 déc. 2014 (RO 2014 433 2609).
 
 1
 
@@ -74,10 +74,10 @@ e.
 
 personne ou entité iranienne:
 1. l’Etat iranien ou toute autorité publique de cet Etat,
-2. toute personne physique résidant ou domiciliée en Iran,
-3.3 toute personne physique résidant ou domiciliée en Iran, à l’exception
+2.3 toute personne physique résidant ou domiciliée en Iran, à l’exception
 des membres du personnel diplomatique de la Suisse et d’Etats tiers qui
 exercent une fonction officielle en Iran,
+3. toute personne morale ou toute entité ayant son siège en Iran,
 4. toute personne morale ou toute entité à l’intérieur ou à l’extérieur de
 l’Iran, détenue ou contrôlée directement ou indirectement par une ou
 plusieurs des personnes ou des entités susmentionnées;
@@ -128,7 +128,7 @@ des réacteurs à eau légère dont la construction a débuté avant décembre
 2006;
 
 Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
-14 août 2014 (RO 2014 433).
+12 déc. 2014 (RO 2014 433 2609).
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
@@ -338,9 +338,9 @@ Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 
 Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
-14 août 2014 (RO 2014 433).
+12 déc. 2014 (RO 2014 433 2609).
 Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
-14 août 2014 (RO 2014 433).
+12 déc. 2014 (RO 2014 433 2609).
 
 5
 
@@ -404,15 +404,16 @@ de la pétrochimie14
 1 Il est interdit d’octroyer un prêt ou un crédit à des personnes ou entités iraniennes
 
 se livrant à l’exploration ou à la production de pétrole brut et de gaz naturel, au
-
 12
+
 13
 14
 
 6
 
 Introduit par le ch. I de l’O du 4 juil. 2012 (RO 2012 3869). Nouvelle teneur selon le ch. I
-de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au 14 août 2014 (RO 2014 433).
+de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au 12 déc. 2014
+(RO 2014 433 2609).
 Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
@@ -647,11 +648,11 @@ b.
 de nouer une nouvelle relation bancaire avec une banque iranienne;
 
 Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
-14 août 2014 (RO 2014 433).
+12 déc. 2014 (RO 2014 433 2609).
 RS 946.202
 RS 514.51
 Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
-14 août 2014 (RO 2014 433).
+12 déc. 2014 (RO 2014 433 2609).
 
 9
 
@@ -984,6 +985,7 @@ Annexe 138
 
 Biens, technologies et logiciels visés par les interdictions prévues
 aux art. 2 et 3
+
 A. Biens, technologies et logiciels
 1.
 
@@ -1207,7 +1209,8 @@ caractéristiques suivantes:
 à 17 × 104 m;
 b. «matériaux fibreux ou filamenteux» à base de verre,
 présentant l’une des caractéristiques suivantes:
-1. un «module spécifique» supérieur à 3,18 × 106 m; ou
+1. un «module spécifique» supérieur à 3,18 × 106 m;
+ou
 2. une «résistance spécifique à la traction» supérieure
 à 76,2 × 103 m;
 c. «torons», «nappes», «mèches» ou «bandes» continus
@@ -1234,7 +1237,6 @@ c. les préimprégnés visés sous 1C010a, 1C010b ou
 1C010c, lorsqu’ils sont imprégnés de résines phénoliques ou époxydes ayant une température de transition
 vitreuse (Tg) inférieure à 433 K (160 °C) et une température de cuisson inférieure à la température de transition vitreuse.
 Note: Ce numéro ne couvre pas les «matériaux fibreux
-ou filamenteux» désignés sous 1C010e.
 18
 
 1C010e
@@ -1252,6 +1254,7 @@ OCB
 
 Désignation
 
+ou filamenteux» désignés sous 1C010e.
 II.A1.011 Matériaux composites céramiques au carbure de
 silicium utilisables dans les têtes de rentrée, les
 véhicules de rentrée, les volets de chaleur, utilisables
@@ -1296,7 +1299,6 @@ l’alliage et produire son durcissement par vieillissement.
 II.A1.017 Métaux, poudres métalliques et matériaux suivants:
 a. tungstène et ses alliages, autres que ceux interdits par
 1C117, sous forme de particules sphériques ou atomisées uniformes d’un diamètre inférieur ou égal à 500
-μm, contenant au moins 97 % en poids de tungstène;
 19
 
 946.231.143.6
@@ -1311,6 +1313,7 @@ N° de référence
 dans l’annexe 2
 OCB
 
+μm, contenant au moins 97 % en poids de tungstène;
 b. molybdène et ses alliages, autres que ceux interdits par
 1C117, sous forme de particules sphériques ou atomisées uniformes d’un diamètre inférieur ou égal à 500
 μm, contenant au moins 97 % en poids de molybdène;
@@ -1345,7 +1348,6 @@ numérique, capable d’assurer la vibration d’un système
 à une accélération égale ou supérieure à 0,1g eff. (rms)
 entre 0,1 Hz et 2 kHz et communiquant des forces égales ou supérieures à 50 kN, mesurées «table nue»;
 b. commandes numériques, associées avec les «logiciels»
-d’essais spécialement conçus, avec une bande passante
 20
 
 Mesures à l’encontre de la République islamique d’Iran. O
@@ -1360,12 +1362,13 @@ OCB
 
 Désignation
 
+d’essais spécialement conçus, avec une bande passante
 temps réel supérieure à 5 kHz et conçues pour
 l’utilisation avec les systèmes d’essais aux vibrations
 visés sous a;
 c. pots vibrants, avec ou sans amplificateurs associés,
-capables de communiquer une force égale ou supérieure
-à 50 kN, mesurée «table nue», utilisables dans les systèmes d’essais aux vibrations visés sous a;
+capables de communiquer une force égale ou supérieure à 50 kN, mesurée «table nue», utilisables dans les
+systèmes d’essais aux vibrations visés sous a;
 d. structures support des pièces à tester et équipements
 électroniques conçus pour combiner plusieurs pots
 vibrants en un système vibrant complet capable de
@@ -1404,7 +1407,6 @@ d’une masse supérieure à 3 kg;
 des vitesses supérieures à 12 500 tours/min;
 3. capables d’effectuer des corrections d’équilibrage
 selon deux plans ou plus; et
-4. capables de réaliser l’équilibrage jusqu’à un balourd
 21
 
 946.231.143.6
@@ -1419,17 +1421,19 @@ N° de référence
 dans l’annexe 2
 OCB
 
+4. capables de réaliser l’équilibrage jusqu’à un balourd
 résiduel de 0,2 g × mm par kg de masse du rotor;
 b. têtes indicatrices conçues ou modifiées pour être
 utilisées avec les machines visées sous a. ci-dessus.
 Note technique: Les têtes indicatrices sont parfois connues
 comme instruments d’équilibrage.
-II.A2.004 Manipulateurs à distance pouvant être utilisés pour
 2B225
+II.A2.004 Manipulateurs à distance pouvant être utilisés pour
 agir à distance dans des opérations de séparation radiochimique ou des cellules chaudes, autres que ceux visés
 sous 2B225, présentant l’une des caractéristiques suivantes:
-a. la capacité de pénétrer une paroi de cellule chaude égale
-ou supérieure à 0,3 m (pénétration de la paroi); ou
+a. la capacité de pénétrer une paroi de cellule chaude
+égale ou supérieure à 0,3 m (pénétration de la paroi);
+ou
 b. la capacité de franchir le sommet d’une paroi de cellule
 chaude d’une épaisseur égale ou supérieure à 0,3 m
 (franchissement de la paroi).
@@ -1449,23 +1453,17 @@ II.A2.007 «Capteurs de pression», autres que ceux visés sous
 2B230, capables de mesurer des pressions absolues
 en tout point dans une plage allant de 0 à 200 kPa, et
 présentant les deux caractéristiques suivantes:
-
-2B230
-
 a. éléments sensibles constitués ou revêtus de «matériaux
 résistant à la corrosion par l’hexafluorure d’uranium
 (UF 6 )»; et
 b. présentant l’une des caractéristiques suivantes:
 1. une pleine échelle inférieure à 200 kPa et une
-«précision» meilleure que ± 1 % de la pleine échelle;
-ou
+«précision» meilleure que ± 1 % de la pleine échelle; ou
 2. une pleine échelle égale ou supérieure à 200 kPa
 et une «précision» meilleure que 2 kPa.
-II.A2.011 Séparateurs centrifuges utilisables pour la séparation
-en continu sans propagation d’aérosols et fabriqués à
 22
 
-2B352c
+2B230
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
@@ -1479,7 +1477,12 @@ OCB
 
 Désignation
 
+II.A2.011 Séparateurs centrifuges utilisables pour la séparation
+en continu sans propagation d’aérosols et fabriqués à
 partir de:
+
+2B352c
+
 1. alliages contenant plus de 25 % en poids de nickel et
 20 % en poids de chrome;
 2. fluoropolymères;
@@ -1518,8 +1521,6 @@ N.B. VOIR EGALEMENT ANNEXE 2, CH. III.A2.008.
 a. obtenues à partir de l’un des matériaux suivants:
 1. alliages contenant plus de 25 % en poids de nickel
 et 20 % en poids de chrome;
-2. fluoropolymères;
-3. verre (y compris revêtement vitrifié, émaillé ou en
 23
 
 946.231.143.6
@@ -1534,6 +1535,8 @@ N° de référence
 dans l’annexe 2
 OCB
 
+2. fluoropolymères;
+3. verre (y compris revêtement vitrifié, émaillé ou en
 verre);
 4. graphite ou ‹carbone-graphite›;
 5. nickel ou alliages contenant plus de 40 % en poids
@@ -1569,9 +1572,7 @@ de nickel;
 9. carbure de silicium; ou
 10. carbure de titane; ou
 b. obtenues à partir d’acier inoxydable et d’un ou plusieurs des matériaux visés sous II.A2.015.a.
-Note: Ce numéro ne couvre pas les radiateurs pour véhicules.
-Note technique: Les matériaux utilisés pour les joints et
-24
+Note: Ce numéro ne couvre pas les radiateurs pour véhicu24
 
 2B350d
 
@@ -1587,6 +1588,8 @@ OCB
 
 Désignation
 
+les.
+Note technique: Les matériaux utilisés pour les joints et
 d’autres applications d’étanchéité ne déterminent pas le
 statut de l’échangeur de chaleur au regard du contrôle.
 II.A2.016 Pompes à joints d’étanchéité multiples et pompes totalement étanches, autres que celles visées sous 2B350i,
@@ -1600,8 +1603,8 @@ direct avec les substances chimiques traitées sont obtenues
 de l’une des manières suivantes:
 N.B. VOIR EGALEMENT ANNEXE 2, CH. III.A2.010.
 a. obtenues à partir de l’un des matériaux suivants:
-1. alliages contenant plus de 25 % en poids de nickel et
-20 % en poids de chrome;
+1. alliages contenant plus de 25 % en poids de nickel
+et 20 % en poids de chrome;
 2. céramiques;
 3. ferrosilicium;
 4. fluoropolymères;
@@ -1622,11 +1625,8 @@ statut de l’échangeur de chaleur au regard du contrôle de
 la pompe.
 A3. Electronique
 II.A3.001 Alimentations en courant continu à haute tension,
-présentant les deux caractéristiques suivantes:
 
 3A227
-
-a. capables de produire de façon continue, pendant une
 25
 
 946.231.143.6
@@ -1641,6 +1641,8 @@ N° de référence
 dans l’annexe 2
 OCB
 
+présentant les deux caractéristiques suivantes:
+a. capables de produire de façon continue, pendant une
 période de 8 heures, 10 kV ou plus, avec une puissance
 de sortie supérieure ou égale à 5 kW, avec ou sans
 balayage; et
@@ -1675,8 +1677,6 @@ microfluoration conçue pour les actinides ou les fluorures d’actinide.
 II.A3.003 Changeurs de fréquence ou générateurs, autres que ceux
 interdits en vertu des numéros 0B001 ou 3A225, possédant toutes les caractéristiques suivantes, ainsi que les
 composants et logiciels spécialement conçus à cet effet:
-a. une sortie polyphasée pouvant fournir une puissance
-égale ou supérieure à 40 W;
 26
 
 Mesures à l’encontre de la République islamique d’Iran. O
@@ -1691,6 +1691,8 @@ OCB
 
 Désignation
 
+a. une sortie polyphasée pouvant fournir une puissance
+égale ou supérieure à 40 W;
 b. capables de fonctionner dans la gamme de fréquences
 comprises entre 600 et 2000 Hz; et
 c. une précision de réglage de la fréquence meilleure que
@@ -1737,8 +1739,6 @@ en nombre supérieur à 100;
 b. réseaux de «lasers» à semi-conducteurs ayant une
 puissance de sortie supérieure à 20 W.
 Notes:
-1. Les «lasers» à semi-conducteurs sont communément
-appelés diodes «lasers».
 
 27
 
@@ -1754,6 +1754,8 @@ N° de référence
 dans l’annexe 2
 OCB
 
+1. Les «lasers» à semi-conducteurs sont communément
+appelés diodes «lasers».
 2. Ce numéro ne couvre pas les «lasers» désignés sous
 0B001g5, 0B001h6 et 6A005b.
 3. Ce numéro ne couvre pas les diodes «lasers» dans la
@@ -1793,9 +1795,6 @@ ayant une fréquence de récurrence égale ou supérieure
 b. accessoires pour la fréquence de récurrence;
 c. cellules de Pockels.
 II.A6.010 Caméras résistant aux rayonnements ou objectifs
-correspondants, autres que celles visées sous 6A203c,
-spécialement conçues pour ou pouvant nominalement
-résister à une dose de rayonnement totale de plus de
 28
 
 6A203c
@@ -1812,6 +1811,9 @@ OCB
 
 Désignation
 
+correspondants, autres que celles visées sous 6A203c,
+spécialement conçues pour ou pouvant nominalement
+résister à une dose de rayonnement totale de plus de
 50 × 103 Gy (silicium) (5 × 106 rad [silicium]) sans que
 leur fonctionnement soit altéré.
 Note technique: Le terme Gy (silicium) désigne l’énergie
@@ -1855,8 +1857,6 @@ caractéristiques suivantes:
 
 1. fonctionnant sur une longueur d’onde comprise entre
 500 et 600 nm; et
-2. une puissance de sortie moyenne égale ou supérieure
-à 15 W.
 29
 
 946.231.143.6
@@ -1871,12 +1871,15 @@ N° de référence
 dans l’annexe 2
 OCB
 
+2. une puissance de sortie moyenne égale ou supérieure
+à 15 W.
 II.A6.014 «Lasers» à monoxyde de carbone à impulsions présentant
 toutes les caractéristiques suivantes:
 1. fonctionnant sur une longueur d’onde comprise entre
 5000 et 6000 nm;
 2. une fréquence de répétition supérieure à 250 Hz;
-3. une puissance de sortie moyenne supérieure à 100 W; et
+3. une puissance de sortie moyenne supérieure à 100 W;
+et
 4. une durée d’impulsion inférieure à 200 ns.
 Note: Ce numéro ne couvre pas les lasers à monoxyde de
 carbone industriels de puissance élevée (généralement de
@@ -1892,19 +1895,17 @@ pour une utilisation sur «aéronefs civils» par les autorités civiles d’un 
 Wassenaar et leurs composants spécialement conçus,
 comme suit:
 a. systèmes de navigation à inertie (INS) (à cardan et
-liés) et équipements à inertie conçus pour «aéronefs»,
-véhicules terrestres, navires (de surface ou sousmarins) et «véhicules spatiaux» pour l’assiette, le
-guidage ou le contrôle, présentant l’une des caractéristiques suivantes, et leurs composants spécialement
-conçus:
-1. erreur de navigation (inertielle indépendante) après
-un alignement normal de 0,8 mille nautique par
-heure (mn/h) ‹erreur circulaire probable› (ECP)
+liés) et équipements à inertie conçus pour «aéronefs», véhicules terrestres, navires (de surface ou
+sous-marins) et «véhicules spatiaux» pour l’assiette,
+le guidage ou le contrôle, présentant l’une des caractéristiques suivantes, et leurs composants spécialement conçus:
+1. erreur de navigation (inertielle indépendante)
+après un alignement normal de 0,8 mille nautique
+par heure (mn/h) ‹erreur circulaire probable›
+(ECP)
 ou moins (meilleure); ou
 2. spécifiés pour fonctionner à des niveaux
 d’accélération linéaire supérieurs à 10 g;
-b. systèmes de navigation à inertie hybrides dans lesquels sont intégrés un ou plusieurs systèmes de navigation globale par satellite (GNSS) ou un ou plusieurs «systèmes de navigation référencée par base de
-données» («DBRN») pour l’assiette, le guidage ou le
-contrôle après un alignement normal, ayant une pré30
+b. systèmes de navigation à inertie hybrides dans lesquels sont intégrés un ou plusieurs systèmes de na30
 
 7A003
 7A103
@@ -1921,11 +1922,13 @@ OCB
 
 Désignation
 
-cision de position de navigation INS, après la perte
-du GNSS ou de la «DBRN» pendant une période
-pouvant atteindre jusqu’à 4 minutes, inférieure à
-(meilleure que) 10 mètres ‹erreur circulaire probable›
-(ECP);
+vigation globale par satellite (GNSS) ou un ou plusieurs «systèmes de navigation référencée par base
+de données» («DBRN») pour l’assiette, le guidage
+ou le contrôle après un alignement normal, ayant
+une précision de position de navigation INS, après
+la perte du GNSS ou de la «DBRN» pendant une
+période pouvant atteindre jusqu’à 4 minutes, inférieure à (meilleure que) 10 mètres ‹erreur circulaire
+probable› (ECP);
 c. équipements à inertie pour l’azimut, le cap ou
 l’indication du nord présentant l’une des caractéristiques suivantes, et leurs composants spécialement
 conçus:
@@ -1933,21 +1936,20 @@ conçus:
 d’indication du Nord égale ou inférieure à
 (meilleure que) 6 arcs/minute (valeur efficace)
 à une latitude de 45 degrés; ou
-2. pour présenter un niveau de choc non opérationnel
-d’au moins 900 g pendant une durée d’au moins
-1 milliseconde.
+2. pour présenter un niveau de choc non opérationnel d’au moins 900 g pendant une durée d’au
+moins 1 milliseconde.
 Note: Les paramètres visés aux points I.a et I.b sont applicables dans chacune des conditions environnementales
 suivantes:
-1. vibration aléatoire d’entrée ayant une magnitude globale de 7,7 g (valeur efficace) dans la première demiheure et une durée d’essai totale d’une heure et demie
-par axe dans chacun des trois axes perpendiculaires,
-lorsque la vibration aléatoire répond aux conditions
-suivantes:
-a. une densité spectrale de puissance (DSP) constante
-de 0,04 g2/Hz sur un intervalle de fréquence de
-15 à 1000 Hz; et
-b. la DSP s’atténue avec une fréquence de 0,04 g2/Hz
-à 0,01 g2/Hz sur un intervalle de fréquence de
-1000 à 2000 Hz;
+1. vibration aléatoire d’entrée ayant une magnitude
+globale de 7,7 g (valeur efficace) dans la première
+demi-heure et une durée d’essai totale d’une heure
+et demie par axe dans chacun des trois axes perpendiculaires, lorsque la vibration aléatoire répond aux
+conditions suivantes:
+a. une densité spectrale de puissance (DSP) constante de 0,04 g2/Hz sur un intervalle de fréquence
+de 15 à 1000 Hz; et
+b. la DSP s’atténue avec une fréquence de 0,04
+g2/Hz à 0,01 g2/Hz sur un intervalle de fréquence
+de 1000 à 2000 Hz;
 2. vitesse de roulis et de lacet égale ou supérieure
 à +2,62 radian/seconde (150 degrés/seconde); ou
 3. conformément aux normes nationales équivalant
@@ -1956,8 +1958,6 @@ Notes techniques:
 1. Le point I.b vise des systèmes dans lesquels un INS
 et d’autres aides à la navigation indépendante sont
 intégrés dans un seul élément (embarqué) aux fins
-d’amélioration des performances.
-2. «Erreur circulaire probable» (ECP) – Dans une distribution circulaire normale, le rayon du cercle
 31
 
 946.231.143.6
@@ -1972,13 +1972,14 @@ N° de référence
 dans l’annexe 2
 OCB
 
-contenant 50 % des mesures individuelles effectuées,
-ou le rayon du cercle dans lequel se situe une probabilité de 50 % de présence.
+d’amélioration des performances.
+2. «Erreur circulaire probable» (ECP) – Dans une distribution circulaire normale, le rayon du cercle
+contenant 50 % des mesures individuelles effectuées, ou le rayon du cercle dans lequel se situe une
+probabilité de 50 % de présence.
 II. Théodolites comprenant un équipement inertiel spécialement conçu à des fins géodésiques civiles et pour
 offrir une précision d’azimut, de cap ou d’indication du
-Nord égale ou inférieure à (meilleure que) 6 arcs/minute
-(valeur efficace) à une latitude de 45 degrés, et leurs
-composants spécialement conçus.
+Nord égale ou inférieure à (meilleure que) 6
+arcs/minute (valeur efficace) à une latitude de 45 degrés, et leurs composants spécialement conçus.
 III. Equipement inertiel ou autre contenant des accéléromètres désignés sous 7A001 ou 7A101, lorsque ceux-ci
 sont spécialement conçus et développés comme capteurs MWD (mesure en cours de forage) pour
 l’utilisation dans des opérations d’entretien de puits.
@@ -2015,6 +2016,7 @@ Annexe 241
 
 Biens, technologies et logiciels soumis au régime de l’autorisation
 prévu à l’art. 4
+
 A. Biens
 de l’UE
 
@@ -2340,9 +2342,9 @@ changeurs de fréquence ne peuvent être utilisés à
 d’autres fins s’ils répondent aux caractéristiques de
 performances ci-dessus.
 2. Le numéro III.A3.005 ne couvre pas les changeurs de
-fréquence spécialement conçus pour les véhicules et qui
-fonctionnent selon une séquence de contrôle communiquée mutuellement entre le changeur de fréquence et
-l’unité de contrôle du véhicule.
+fréquence spécialement conçus pour les véhicules et
+qui fonctionnent selon une séquence de contrôle communiquée mutuellement entre le changeur de fréquence
+et l’unité de contrôle du véhicule.
 A6. Capteurs et lasers
 III.A6.012 ‹Manomètres jauges à vide›, alimentés électriquement et
 ayant une précision de mesure égale à 5 % ou moins
@@ -2377,10 +2379,11 @@ c) microscopes électroniques à transmission;
 d) microscopes à force atomique;
 e) microscopes à balayage à force atomique;
 f) matériels et détecteurs, spécialement conçus pour être
-utilisés avec les microscopes visés aux points III.A6.013
-a à e ci-dessus, utilisant l’une des techniques d’analyse
-de matériaux suivantes:
-1. spectroscopie photoélectronique par rayons X (XPS);
+utilisés avec les microscopes visés aux points
+III.A6.013 a à e ci-dessus, utilisant l’une des techniques
+d’analyse de matériaux suivantes:
+1. spectroscopie photoélectronique par rayons X
+(XPS);
 2. spectroscopie X à dispersion d’énergie (EDX, EDS);
 ou
 3. spectroscopie électronique pour analyse chimique
@@ -2411,11 +2414,12 @@ a) turbines à gaz spécialement conçues pour la génération 9A003
 de puissance électrique, ayant une puissance de sortie
 9B001
 supérieure à 200 MW;
-9B003
 b) aubes, stators, chambres de combustion et injecteurs
-de carburant, spécialement conçus pour les turbines à 9B004
+de carburant, spécialement conçus pour les turbines à
 gaz pour la génération de puissance électrique visées
-sous le numéro III.A9.003.a;
+
+9B003
+9B004
 39
 
 946.231.143.6
@@ -2430,6 +2434,7 @@ N° de référence
 dans l’annexe 2
 OCB
 
+sous le numéro III.A9.003.a;
 c) matériel spécialement conçu pour le «développement»
 et la «production» de turbines à gaz pour la génération
 de puissance électrique visées sous le numéro III.
@@ -2641,6 +2646,7 @@ Annexe 3a44
 
 Equipements, technologies et logiciels destinés à être utilisés
 pour la surveillance
+
 Note générale
 Nonobstant son contenu, la présente annexe ne s’applique pas:
 a)
@@ -2808,6 +2814,7 @@ Annexe 459
 
 Biens, technologies et logiciels utilisés dans l’industrie du pétrole
 et du gaz et l’industrie pétrochimique
+
 A. Exploration et production de pétrole brut et de gaz naturel
 1.A Equipements
 1
@@ -2846,11 +2853,11 @@ surface (ou, en cas de forage sous-marin, au fond de la mer) destiné à
 empêcher l’écoulement accidentel de pétrole et/ou de gaz s’échappant
 du puits lors du forage.
 b. L’«arbre de Noël ou arbre de production» est un dispositif normalement utilisé pour réguler l’écoulement des fluides provenant du puits
-lorsqu’il est terminé et que la production de pétrole et/ou de gaz a commencé.FR 27.10.2010 Journal officiel de l’Union européenne L 281/47
+lorsqu’il est terminé et que la production de pétrole et/ou de gaz a
+commencé.FR 27.10.2010 Journal officiel de l’Union européenne L
+281/47
 c. Aux fins de la présente rubrique, les «spécifications API et ISO»
 concernées sont les spécifications 6A, 16A, 17D et 11IW de
-l’American Petroleum Institute et/ou les spécifications 10423 et 13533
-de l’Organisation internationale de normalisation concernant les blocs
 
 59
 
@@ -2863,6 +2870,8 @@ Mise à jour par le ch. II al. 2 de l’O du 4 juil. 2012, en vigueur depuis le 
 
 Commerce extérieur
 
+l’American Petroleum Institute et/ou les spécifications 10423 et 13533
+de l’Organisation internationale de normalisation concernant les blocs
 obturateurs de puits, les têtes de puits et les arbres de Noël destinés à
 équiper les puits de pétrole et/ou de gaz.
 6
@@ -2925,16 +2934,16 @@ rocheuse et de la couche pétrolifère.
 
 1.C Matériaux
 1
-
 48
 
-Boues de forage, additifs de boues de forage et leurs composants, spécialement formulés pour stabiliser les puits de pétrole et de gaz pendant le forage,
-pour récupérer les déblais de forage à la surface et pour lubrifier et refroidir
+Boues de forage, additifs de boues de forage et leurs composants, spéciale-
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
+ment formulés pour stabiliser les puits de pétrole et de gaz pendant le forage,
+pour récupérer les déblais de forage à la surface et pour lubrifier et refroidir
 les équipements de forage dans le puits.
 2
 
@@ -2987,14 +2996,13 @@ b. échangeurs de chaleur à serpentin spécialement conçus pour la liquéfacti
 2
 
 Pompes cryogéniques pour le transport de matières à une température inférieure à –120 °C présentant une capacité de transport supérieure à 500 m3/h,
-ainsi que leurs composants spécialement conçus.
-
 49
 
 946.231.143.6
 
 Commerce extérieur
 
+ainsi que leurs composants spécialement conçus.
 3
 
 «Boîte froide» et équipements de «boîte froide» non compris au point 2.A1.
@@ -3064,7 +3072,7 @@ b. aciers inoxydables et alliages de nickel présentant un «indice PRE de
 résistance à la corrosion par piqûres» supérieur à 33.
 Note technique: L’indice PRE («Pitting Resistance Equivalent») de résistance à la corrosion par piqûres caractérise la résistance des aciers inoxydables
 et des alliages du nickel à la corrosion par piqûration ou à la corrosion
-caverneuse. La résistance à la corrosion des aciers inoxydables et des alliages de nickel est déterminée en premier lieu par leur composition, à savoir:
+caverneuse. La résistance à la corrosion des aciers inoxydables et des allia-
 
 50
 
@@ -3072,6 +3080,7 @@ Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
+ges de nickel est déterminée en premier lieu par leur composition, à savoir:
 chrome, molybdène et azote. La formule mathématique de l’indice PRE est
 la suivante: PRE = Cr + 3.3 % Mo + 30 % N
 14
@@ -3139,19 +3148,20 @@ craquage catalytique sur lit fluide ou pour la purification et/ou la déshydrata
 
 Catalyseurs de craquage et de conversion d’hydrocarbures, comme suit:
 a. métal unique (groupe du platine) sur support de type alumine ou zéolithe, spécialement conçu pour le procédé de reformage catalytique;
-b. espèce métallique mixte (platine combiné à d’autres métaux nobles) sur
-support de type alumine ou zéolithe, spécialement conçue pour le procédé de reformage catalytique; FR L 281/50 Journal officiel de l’Union
-européenne 27.10.2010
-c. catalyseurs au cobalt ou au nickel dopé au molybdène sur support de
+b. espèce métallique mixte (platine combiné à d’autres métaux nobles)
+sur support de type alumine ou zéolithe, spécialement conçue pour le
+procédé de reformage catalytique; FR L 281/50 Journal officiel de
+l’Union européenne 27.10.2010
 51
 
 946.231.143.6
 
 Commerce extérieur
 
+c. catalyseurs au cobalt ou au nickel dopé au molybdène sur support de
 type alumine ou zéolithe, spécialement conçus pour le procédé de désulfuration catalytique;
-d. catalyseurs au palladium, au nickel, au chrome et au tungstène sur support de type alumine ou zéolithe, spécialement conçus pour le procédé
-d’hydrocraquage catalytique.
+d. catalyseurs au palladium, au nickel, au chrome et au tungstène sur
+support de type alumine ou zéolithe, spécialement conçus pour le procédé d’hydrocraquage catalytique.
 5
 
 Additifs pour essence spécialement formulés pour accroître l’indice d’octane
@@ -3220,8 +3230,7 @@ Réacteurs:
 a) spécialement conçus pour la production de phosgène (CAS 506-77-4), et
 leurs composants spécialement conçus;
 b) de phosgénation spécialement conçus pour la production de HDI, TDI et
-MDI, et leurs composants spécialement conçus, à l’exception des réacteurs
-secondaires;
+MDI, et leurs composants spécialement conçus, à l’exception des réacteurs secondaires;
 c) spécialement conçus pour la polymérisation de l’éthylène et du propylène
 à basse pression (maximum de 40 bars), et leurs composants spécialement
 conçus;
@@ -3374,8 +3383,8 @@ Annexe 4b61
 56
 
 Introduite par le ch. II al. 3 de l’O du 4 juil. 2012 (RO 2012 3869). Abrogée par le ch. II
-al. 1 de l’O du 29 janvier 2014, avec effet du 30 janv. 2014 au 14 août 2014
-(RO 2014 433).
+al. 1 de l’O du 29 janvier 2014, avec effet du 30 janv. 2014 au 12 déc. 2014
+(RO 2014 433 2609).
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
@@ -3395,8 +3404,8 @@ Diamants, même travaillés, mais non montés ni sertis
 62
 
 Introduite par le ch. II al. 3 de l’O du 4 juil. 2012 (RO 2012 3869). Nouvelle teneur selon
-le ch. II al. 2 de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au 14 août 2014
-(RO 2014 433).
+le ch. II al. 2 de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au 12 déc. 2014
+(RO 2014 433 2609).
 
 57
 
