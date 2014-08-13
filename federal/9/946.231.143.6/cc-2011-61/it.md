@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Ordinanza del 19 gennaio 2011 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2014-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20140130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20140130-it-pdf-a.pdf"
+version: "2014-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20140814/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20140814-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran
-del 19 gennaio 2011 (Stato 30 gennaio 2014)
+del 19 gennaio 2011 (Stato 14 agosto 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -52,7 +52,7 @@ RU 2011 383
 RS 946.231
 2
 Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
-14 ago. 2014 (RU 2014 433).
+12 dic. 2014 (RU 2014 433 2609).
 
 1
 
@@ -121,7 +121,7 @@ le transazioni commissionate dal programma di Cooperazione tecnica
 dell’Agenzia internazionale per l’energia atomica (AIEA);
 
 Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
-14 ago. 2014 (RU 2014 433).
+12 dic. 2014 (RU 2014 433 2609).
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
@@ -328,9 +328,9 @@ Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
 Introdotto dal n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012 (RU 2012 3869).
 Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
-14 ago. 2014 (RU 2014 433).
+12 dic. 2014 (RU 2014 433 2609).
 Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
-14 ago. 2014 (RU 2014 433).
+12 dic. 2014 (RU 2014 433 2609).
 
 5
 
@@ -398,7 +398,7 @@ di combustibili, alla liquefazione di gas naturale o all’industria petrolchimi
 6
 
 Introdotto dal n. I dell’O del 4 lug. 2012 (RU 2012 3869). Nuovo testo giusta il n. I dell’O
-del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al 14 ago. 2014 (RU 2014 433).
+del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al 12 dic. 2014 (RU 2014 433 2609).
 Introdotto dal n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012 (RU 2012 3869).
 Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
@@ -637,11 +637,11 @@ divieti di cui ai capoversi 1 e 2.
 27
 
 Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
-14 ago. 2014 (RU 2014 433).
+12 dic. 2014 (RU 2014 433 2609).
 RS 946.202
 RS 514.51
 Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
-14 ago. 2014 (RU 2014 433).
+12 dic. 2014 (RU 2014 433 2609).
 
 9
 
@@ -929,6 +929,7 @@ Allegato 139
 
 Beni, tecnologia e software che rientrano nell’ambito
 d’applicazione dei divieti di cui agli articoli 2 e 3
+
 A. Beni, tecnologie e software
 1.
 
@@ -966,7 +967,6 @@ II.A0.004 Fibre ottiche nell’intervallo di lunghezze d’onda
 nell’intervallo di lunghezze d’onda 500 nm–650 nm e con
 un diametro dell’anima superiore a 0,4 mm ma non
 superiore a 2 mm.
-
 39
 40
 
@@ -1141,20 +1141,17 @@ II.A1.009 «Materiali fibrosi o filamentosi» o materiali
 preimpregnati, come segue:
 
 1C010a
+1C010b
 
 SI VEDA ANCHE LA VOCE II.A1.1019.a
 
 1C210a
-
 a) «materiali fibrosi o filamentosi» al carbonio o
-aramidici aventi una delle caratteristiche seguenti:
-1. «modulo specifico» superiore a 10 × 106 m, o
-2. «carico di rottura specifico» superiore a 17 × 104 m;
-
 1C210b
-
-1C010b
-
+aramidici aventi una delle caratteristiche seguenti:
+6
+1. «modulo specifico» superiore a 10 × 10 m, o
+2. «carico di rottura specifico» superiore a 17 × 104 m;
 b) «materiali fibrosi o filamentosi» di vetro aventi una
 delle caratteristiche seguenti:
 1. «modulo specifico» superiore a 3.18 × 106 m, o
@@ -1175,20 +1172,20 @@ fibre rivestite di metallo o di carbonio (preformati) o
 1C010e
 1C210
 
-a) costituiti dai «materiali fibrosi o filamentosi» specificati
-in II.A1.009;
+a) costituiti dai «materiali fibrosi o filamentosi»
+specificati in II.A1.009;
 b) «materiali fibrosi o filamentosi» al carbonio impregnati
 in una «matrice» di resina epossidica (preimpregnati),
 specificati in 1C010a, 1C010b o 1C010c, per la
 riparazione di prodotti laminati o di strutture di
-aeromobili, nei quali la dimensione dei singoli fogli non
-superi 50 cm × 90 cm;
-c) preimpregnati specificati in 1C010a, 1C010b o 1C010c,
-quando impregnati con resine fenoliche o epossidiche
-aventi una temperatura di transizione vetrosa (Tg)
-inferiore a 433 K (160°C) e una temperatura di
-indurimento inferiore alla temperatura di transizione
-vetrosa.
+aeromobili, nei quali la dimensione dei singoli fogli
+non superi 50 cm × 90 cm;
+c) preimpregnati specificati in 1C010a, 1C010b o
+1C010c, quando impregnati con resine fenoliche o
+epossidiche aventi una temperatura di transizione
+vetrosa (Tg) inferiore a 433 K (160°C) e una
+temperatura di indurimento inferiore alla temperatura
+di transizione vetrosa.
 Nota: questa voce con comprende i ‘materiali fibrosi o
 filamentosi’ definiti alla voce 1C010e.
 17
@@ -1242,8 +1239,8 @@ sostitutivi o precipitati per ottenere un aumento di
 resistenza e di durezza per invecchiamento della lega.
 II.A1.017 Metalli, polveri di metalli e materiali, come segue:
 a) tungsteno e sue leghe, diversi da quelli vietati da
-1C117, sotto forma di particelle uniformemente sferiche
-o atomizzate di diametro uguale o inferiore a
+1C117, sotto forma di particelle uniformemente
+sferiche o atomizzate di diametro uguale o inferiore a
 500 micrometri contenenti il 97 % o più in peso di
 tungsteno;
 
@@ -1266,8 +1263,8 @@ OBDI
 Designazione
 
 b) molibdeno e sue leghe, diversi da quelli vietati da
-1C117, sotto forma di particelle uniformemente sferiche
-o atomizzate di diametro uguale o inferiore a
+1C117, sotto forma di particelle uniformemente
+sferiche o atomizzate di diametro uguale o inferiore a
 500 micrometri contenenti il 97 % o più in peso di
 molibdeno;
 c) materiali in tungsteno in forma solida, diversi da quelli
@@ -1301,10 +1298,10 @@ componenti, diversi da quelli specificati in 2B116:
 
 2B116
 
-a) sistemi di collaudo a vibrazione che impiegano tecniche
-a retroazione o ad anello chiuso e incorporano un
-controllore numerico, in grado di vibrare un sistema ad
-un’accelerazione uguale o superiore a 0,1 g in valore
+a) sistemi di collaudo a vibrazione che impiegano
+tecniche a retroazione o ad anello chiuso e incorporano
+un controllore numerico, in grado di vibrare un sistema
+ad un’accelerazione uguale o superiore a 0,1 g in valore
 efficace tra 0,1 Hz e 2 kHz ed in grado di imprimere
 19
 
@@ -1326,14 +1323,14 @@ forze uguali o superiori a 50 kN, misurate a ‹tavola
 vuota›;
 b) controllori numerici, combinati con software di
 collaudo a vibrazione appositamente progettato, con
-«larghezza di banda in tempo reale» superiore a 5 kHz e
-progettati per essere utilizzati con i sistemi di collaudo a
-vibrazione specificati in a;
-c) dispositivi di spinta per vibrazione (unità di vibrazione),
-con o senza amplificatori associati, in grado di
-imprimere una forza uguale o superiore a 50 kN,
-misurata a ‹tavola vuota›, ed utilizzabili nei sistemi di
+«larghezza di banda in tempo reale» superiore a 5 kHz
+e progettati per essere utilizzati con i sistemi di
 collaudo a vibrazione specificati in a;
+c) dispositivi di spinta per vibrazione (unità di
+vibrazione), con o senza amplificatori associati, in
+grado di imprimere una forza uguale o superiore a 50
+kN, misurata a ‹tavola vuota›, ed utilizzabili nei sistemi
+di collaudo a vibrazione specificati in a;
 d) strutture di supporto del pezzo da collaudare ed unità
 elettroniche progettate per combinare più unità di
 vibrazione in un sistema completo in grado di fornire
@@ -1425,8 +1422,8 @@ II.A2.007 «Trasduttori di pressione», diversi da quelli definiti in
 punto della gamma compresa tra 0 e 200 kPa, e aventi
 entrambe le caratteristiche seguenti:
 a) elementi sensibili alla pressione costituiti di o protetti
-da «Materiali resistenti alla corrosione da esafluoruro di
-uranio UF6»; e
+da «Materiali resistenti alla corrosione da esafluoruro
+di uranio UF6»; e
 
 21
 
@@ -1455,8 +1452,8 @@ costruiti con:
 
 2B352c
 
-1. leghe contenenti in peso più del 25 % di nichelio e 20 %
-di cromo;
+1. leghe contenenti in peso più del 25 % di nichelio e
+20 % di cromo;
 2. fluoropolimeri;
 3. vetro (compresi i rivestimenti vetrificati o smaltati o
 rivestiti in vetro);
@@ -1895,18 +1892,18 @@ di Wassenaar, e loro componenti appositamente
 progettati, come segue:
 a) sistemi di navigazione inerziale (cardanici o
 vincolati) ed apparecchiature inerziali progettati per
-«aeromobili», veicoli terrestri, natanti (di superficie o
-sommergibili) o «veicoli spaziali» per l’assetto, la
+«aeromobili», veicoli terrestri, natanti (di superficie
+o sommergibili) o «veicoli spaziali» per l’assetto, la
 guida o il controllo, aventi una delle caratteristiche
-seguenti, e loro componenti appositamente progettati:
+seguenti, e loro componenti appositamente
+progettati:
 1. errore di navigazione (solo inerziale) dopo un
 normale allineamento di 0,8 miglia nautiche per
-ora «errore circolare probabile» (CEP) o inferiore
-(migliore), o
-2. specificati per funzionare a livelli di accelerazione
-lineare superiori a 10 g;
+ora «errore circolare probabile» (CEP) o
+inferiore (migliore), o
+2. specificati per funzionare a livelli di
+accelerazione lineare superiori a 10 g;
 b) sistemi di navigazione inerziale ibridi integrati con
-sistemi globali di navigazione satellitare (GNSS) o
 29
 
 946.231.143.6
@@ -1918,53 +1915,53 @@ Commercio con l'estero
 
 Designazione
 
-Numero di
-riferimento
-nell’allegato 2
-OBDI
-
+sistemi globali di navigazione satellitare (GNSS) o
 con sistemi di «navigazione con riferimenti a basi di
 dati» («DBRN») per l’assetto, la guida o il controllo
-dopo un normale allineamento, aventi una accuratezza di posizione di navigazione inerziale inferiore a
-(migliore di) un «errore circolare probabile» (CEP) di
-10 m dopo la perdita del segnale GNSS o «DBRN»
-per un massimo di quattro minuti;
+dopo un normale allineamento, aventi una accuratezza di posizione di navigazione inerziale inferiore
+a (migliore di) un «errore circolare probabile»
+(CEP) di 10 m dopo la perdita del segnale GNSS o
+«DBRN» per un massimo di quattro minuti;
 c) apparecchiature inerziali per il puntamento azimuth,
 rotta o nord aventi una delle caratteristiche seguenti,
 e loro componenti appositamente progettati:
-1. progettati per avere una accuratezza di puntamento
-azimuth, rotta o nord, uguale o inferiore a
-(migliore di) 6 minuti di arco RMS a 45 gradi di
-latitudine, o
+1. progettati per avere una accuratezza di
+puntamento azimuth, rotta o nord, uguale o
+inferiore a (migliore di) 6 minuti di arco RMS a
+45 gradi di latitudine, o
 2. progettati per avere un livello di shock non
-operativo di almeno 900 g con durata di almeno 1
-millisecondo.
+operativo di almeno 900 g con durata di almeno
+1 millisecondo.
 Nota: i parametri di cui ai punti I.a e I.b sono applicabili in
 presenza di una qualsiasi delle condizioni ambientali
 seguenti:
 1. vibrazione casuale di ingresso con una grandezza
-globale di 7,7 g valore efficace nella prima mezz’ora
-ed una durata di collaudo totale di un’ora e mezzo per
-asse in ciascuno dei tre assi perpendicolari se la
-vibrazione casuale è conforme alle caratteristiche
-seguenti:
+globale di 7,7 g valore efficace nella prima
+mezz’ora ed una durata di collaudo totale di un’ora
+e mezzo per asse in ciascuno dei tre assi
+perpendicolari se la vibrazione casuale è conforme
+alle caratteristiche seguenti:
 a) valore costante di densità spettrale di potenza
 (PSD) di 0,04 g2/Hz in un intervallo di frequenze
 comprese tra 15 e 1000 Hz; e
-b) attenuazione della densità spettrale di potenza con
-frequenze comprese tra 0,04 g2/Hz e 0,01 g2/Hz in
-un intervallo di frequenze comprese tra 1000 e
-2000 Hz
-2. rapporto di rollio e di imbardata uguale o superiore a
-+2,62 radianti/s (150 gradi/s); oppure
-3. conforme alle norme nazionali equivalenti a quelle di
-cui ai precedenti punti 1 o 2.
+b) attenuazione della densità spettrale di potenza
+con frequenze comprese tra 0,04 g2/Hz e 0,01
+g2/Hz in un intervallo di frequenze comprese tra
+1000 e 2000 Hz
+2. rapporto di rollio e di imbardata uguale o superiore
+a +2,62 radianti/s (150 gradi/s); oppure
+3. conforme alle norme nazionali equivalenti a quelle
+di cui ai precedenti punti 1 o 2.
 Note tecniche:
-1. I.b si riferisce a sistemi in cui i sistemi di navigazione
-inerziale ed altri aiuti alla navigazione indipendenti
-sono inseriti (integrati) in un’unità singola per
-assicurare migliori prestazioni.
+1. I.b si riferisce a sistemi in cui i sistemi di
+navigazione inerziale ed altri aiuti alla navigazione
+indipendenti sono inseriti (integrati) in un’unità
 30
+
+Numero di
+riferimento
+nell’allegato 2
+OBDI
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
@@ -1980,6 +1977,7 @@ OBDI
 
 Designazione
 
+singola per assicurare migliori prestazioni.
 2. «Errore circolare probabile» (CEP): in una
 distribuzione circolare normale il raggio del cerchio
 contenente il 50% delle singole misurazioni
@@ -1988,16 +1986,16 @@ il 50% delle probabilità di essere situati.
 II. Sistemi di teodoliti in cui sono incorporate
 apparecchiature inerziali appositamente progettate per
 rilevamenti a uso civile e progettati per avere una
-precisione di puntamento azimuth, rotta o nord uguale o
-inferiore a (migliore di) 6 minuti di arco RMS a
+precisione di puntamento azimuth, rotta o nord uguale
+o inferiore a (migliore di) 6 minuti di arco RMS a
 45 gradi di latitudine, e loro componenti appositamente
 progettati.
 III.Apparecchiature inerziali o altre apparecchiature che
 utilizzano accelerometri specificati in 7A001 o 7A101
 dove tali accelerometri sono appositamente progettati e
 sviluppati come sensori per la misura durante la
-perforazione MWD (Measurement While Drilling) nelle
-operazioni di manutenzione di pozzi con martello.
+perforazione MWD (Measurement While Drilling)
+nelle operazioni di manutenzione di pozzi con martello.
 A9. Materiale aerospaziale e propulsione
 II.A9.001 Bulloni esplosivi.
 
@@ -2045,8 +2043,8 @@ nell’allegato 2
 OBDI
 
 A0. Materiali nucleari, impianti ed apparecchiature
-0B006
 III.A0.015 «Camere a guanti» (glove boxes) appositamente
+0B006
 progettate per isotopi radioattivi, fonti radioattive o radionuclidi.
 Nota tecnica: sono definite «camere a guanti» le apparecchiature che proteggono gli utilizzatori da vapori, particelle o radiazioni pericolose provenienti da materiali
 all’interno dell’apparecchiatura manipolati o trattati da una
@@ -2055,16 +2053,13 @@ manipolatori o guanti integrati nell’apparecchiatura.
 III.A0.016 Sistemi di monitoraggio di gas tossico progettati per un
 funzionamento continuo e il rilevamento del solfuro di
 idrogeno e relativi rilevatori appositamente progettati.
-
-0A001
-
 III.A0.017 Rilevatori di fughe di elio.
 
 0A001
-
+0B001c
+0A001
 0B001c
 
-0B001c
 A1. Materiali, prodotti chimici, «microrganismi» e «tossine»
 III.A1.003 Dispositivi di tenuta e guarnizioni di forma anulare aventi
 un diametro interno uguale o inferiore a 400 mm, costituiti
@@ -2076,6 +2071,7 @@ fluoro combinato;
 c) elastomeri di fosfazene fluorurato, contenenti in peso
 30 % o più di fluoro combinato;
 d) policlorotrifluoroetilene (PCTFE, es. Kel-F ®);
+e) fluoroelastomeri (es. Viton ®, Tecnoflon ®);
 42
 
 32
@@ -2097,7 +2093,6 @@ OBDI
 
 Designazione
 
-e) fluoroelastomeri (es. Viton ®, Tecnoflon ®);
 f) politetrafluoroetilene (PTFE).
 III.A1.004 Attrezzature ad uso personale per la rilevazione di
 radiazioni di origine nucleare, compresi i dosimetri
@@ -2144,7 +2139,8 @@ e) xilidina;
 f) polietere con gruppi terminali ossidrilici (HTPE);
 g) etere caprolattone con gruppi terminali ossidrilici
 (HTCE).
-
+Nota tecnica: questa voce si riferisce alle sostanze pure e a
+qualsiasi miscela composta per almeno il 50 % da una
 33
 
 946.231.143.6
@@ -2161,8 +2157,6 @@ riferimento
 nell’allegato 2
 OBDI
 
-Nota tecnica: questa voce si riferisce alle sostanze pure e a
-qualsiasi miscela composta per almeno il 50 % da una
 delle sostanze chimiche di cui sopra.
 III.A1.025 ‹Sostanze lubrificanti› contenenti come ingredienti
 principali uno dei composti o sostanze seguenti:
@@ -2204,7 +2198,9 @@ unità di condensazione, in cui tutte le superfici a diretto
 contatto con il fluido/i fluidi sono fatte di uno dei materiali
 seguenti:
 1. acciaio inossidabile.
-
+Nota 1: per l’acciaio inossidabile contenente, in peso, più
+del 25 % di nichel e del 20 % di cromo si veda la voce
+II.A2.015a.
 34
 
 2B350d
@@ -2223,9 +2219,6 @@ OBDI
 
 Designazione
 
-Nota 1: per l’acciaio inossidabile contenente, in peso, più
-del 25 % di nichel e del 20 % di cromo si veda la voce
-II.A2.015a.
 Nota 2: questa voce non comprende i radiatori per veicoli.
 Nota tecnica: I materiali utilizzati per guarnizioni,
 dispositivi di tenuta e altre applicazioni di funzioni di
@@ -2263,6 +2256,10 @@ Nota: Le macchine a scarica elettrica sono più conosciute
 come macchine per elettroerosione (EDM) a filo o a tuffo.
 III.A2.018 Macchine di misura a coordinate (CMM) con controllo a 2B006a
 calcolatore o con «controllo numerico», o macchine di
+2B206a
+controllo dimensionale, aventi un errore di indicazione
+massimo tridimensionale (volumetrico) tollerato (MPPE)
+in un punto qualunque della gamma di funzionamento
 35
 
 946.231.143.6
@@ -2279,10 +2276,6 @@ riferimento
 nell’allegato 2
 OBDI
 
-controllo dimensionale, aventi un errore di indicazione
-2B206a
-massimo tridimensionale (volumetrico) tollerato (MPPE)
-in un punto qualunque della gamma di funzionamento
 della macchina (ossia tra la lunghezza degli assi) uguale o
 minore (migliore) di (3 + L/1 000) μm (L rappresenta la
 lunghezza misurata espressa in millimetri), misurata in
@@ -2329,7 +2322,9 @@ a) filtri antiparticolato ad elevata efficienza (HEPA);
 b) filtri dell’aria a bassissima penetrazione (ULPA).
 Nota: III.A2.025 non concerne i filtri dell’aria
 appositamente progettati per le apparecchiature mediche.
-
+A3. Materiali elettronici
+III.A3.004 Spettrometri e diffrattometri, progettati per la prova
+orientativa o l’analisi qualitativa della composizione
 36
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
@@ -2346,9 +2341,6 @@ OBDI
 
 Designazione
 
-A3. Materiali elettronici
-III.A3.004 Spettrometri e diffrattometri, progettati per la prova
-orientativa o l’analisi qualitativa della composizione
 elementare di metalli o leghe senza decomposizione
 chimica del materiale.
 III.A3.005 ‹Variatori di frequenza›, generatori di frequenza e
@@ -2374,9 +2366,9 @@ possono essere utilizzati per altri scopi, pur presentando
 le caratteristiche di prestazione sopra indicate.
 2. la voce III.A3.005 non concerne i variatori di frequenza
 appositamente progettati per i veicoli e che funzionano
-con una sequenza di controllo che viene reciprocamente
-comunicata tra variatore di frequenza e unità di
-controllo del veicolo.
+con una sequenza di controllo che viene
+reciprocamente comunicata tra variatore di frequenza e
+unità di controllo del veicolo.
 A6. Sensori e laser
 III.A6.012 ‹Sensori di vuoto e pressione›, azionati a energia elettrica 0B001b
 e con un’accuratezza di misurazione del 5 % o meno
@@ -2390,6 +2382,9 @@ segue:
 
 a) microscopi elettronici a scansione;
 b) microscopi Auger a scansione;
+c) microscopi elettronici a trasmissione;
+d) microscopi a forza atomica;
+e) microscopi a scansione di forza;
 37
 
 946.231.143.6
@@ -2406,15 +2401,13 @@ riferimento
 nell’allegato 2
 OBDI
 
-c) microscopi elettronici a trasmissione;
-d) microscopi a forza atomica;
-e) microscopi a scansione di forza;
 f) attrezzature e rilevatori, appositamente progettati per
 essere utilizzati con i microscopi indicati alla voce
 III.A6.013 da a) a e), che applicano una qualsiasi delle
 seguenti tecniche di anali dei materiali:
 1. spettroscopia fotoelettronica a raggi X (XPS),
-2. spettroscopia a dispersione a raggi X (EDX, EDS), o
+2. spettroscopia a dispersione a raggi X (EDX, EDS),
+o
 3. spettroscopia elettronica per analisi chimiche
 (ESCA).
 A7. Materiale avionico e di navigazione
@@ -2857,13 +2850,16 @@ croci di produzione» e loro componenti appositamente progettati, rispondenti
 alle ’specifiche API e ISO’ per l’utilizzazione nei pozzi di petrolio e/o gas
 naturale.
 Note tecniche:
-a. Il «blowout preventer» è un dispositivo utilizzato di norma a livello del
-suolo (o, in caso di perforazione sottomarina, sul fondo marino) per
-impedire una fuga incontrollata di petrolio e/o gas dal pozzo durante la
-perforazione.
+a. Il «blowout preventer» è un dispositivo utilizzato di norma a livello
+del suolo (o, in caso di perforazione sottomarina, sul fondo marino)
+per impedire una fuga incontrollata di petrolio e/o gas dal pozzo durante la perforazione.
 b. L’«albero di Natale, o croce di produzione», è un dispositivo utilizzato
-di norma per controllare il flusso di fluidi dal pozzo dopo il completamento e quando comincia la produzione di petrolio e/o di gas naturale.
-IT 27.10.2010 Gazzetta ufficiale dell’Unione europea L 281/47.
+di norma per controllare il flusso di fluidi dal pozzo dopo il completamento e quando comincia la produzione di petrolio e/o di gas naturale. IT 27.10.2010 Gazzetta ufficiale dell’Unione europea L 281/47.
+c. Ai fini della presente voce, le ’specifiche API e ISO’ si riferiscono alle
+specifiche 6A, 16A, 17D e 11IW dell’American Petroleum Institute
+e/o alle specifiche 10423 e 13533 dell’Organizzazione internazionale
+per la standardizzazione (ISO) relative ai blowout preventer, alle teste
+di pozzo e alle croci di produzione per l’utilizzazione nei pozzi di petrolio e/o gas naturale.
 
 60
 
@@ -2876,11 +2872,6 @@ Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
-c. Ai fini della presente voce, le ’specifiche API e ISO’ si riferiscono alle
-specifiche 6A, 16A, 17D e 11IW dell’American Petroleum Institute e/o
-alle specifiche 10423 e 13533 dell’Organizzazione internazionale per la
-standardizzazione (ISO) relative ai blowout preventer, alle teste di pozzo e alle croci di produzione per l’utilizzazione nei pozzi di petrolio e/o
-gas naturale.
 6
 
 Piattaforme di perforazione e di produzione per greggio e gas naturale.
@@ -2942,12 +2933,6 @@ informazioni sullo stato fisico e meccanico di un pozzo di petrolio e/o di gas
 naturale, e per determinare le proprietà locali delle formazioni rocciose e del
 reservoir.
 
-47
-
-946.231.143.6
-
-Commercio con l'estero
-
 1.C Materiali
 1
 
@@ -2956,7 +2941,13 @@ appositamente formulati per stabilizzare i pozzi di petrolio e gas durante la
 perforazione, recuperare in superficie i cutting di perforazione e lubrificare e
 raffreddare le attrezzature di perforazione nel pozzo.
 
+47
+
+946.231.143.6
+
 2
+
+Commercio con l'estero
 
 Cementi e altri materiali rispondenti alle «specifiche API e ISO» per
 l’utilizzazione nei pozzi di petrolio e di gas naturale.
@@ -3002,22 +2993,21 @@ B. Raffinazione di greggio e liquefazione di gas naturale
 2.A Attrezzature
 1
 
-48
-
 Scambiatori di calore quali esposti in appresso e loro componenti appositamente progettati:
 a) Scambiatori di calore a piastre (plate-fin) con un rapporto superficie/volume superiore a 500 m2 /m3 , specialmente concepiti per il preraffreddamento del gas naturale;
+b) Scambiatori di calore a serpentina (coil-wound) specialmente concepiti per la liquefazione o il sottoraffredddamento del gas naturale.
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
-
-946.231.143.6
-
-b) Scambiatori di calore a serpentina (coil-wound) specialmente concepiti
-per la liquefazione o il sottoraffredddamento del gas naturale.
 2
+
+48
 
 Pompe criogeniche per il trasporto delle materie ad una temperatura inferiore ai – 120 °C e con una capacità di trasporto di più di 500 m3 /h, e componenti appositamente progettati a tal fine.
 
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+
 3
+
+946.231.143.6
 
 «Coldbox» ed attrezzature della ’coldbox’ non specificate al punto 2.A.1
 Nota tecnica: Il termine «attrezzature» della «coldbox» indica un sistema
@@ -3078,19 +3068,18 @@ Pompe appositamente progettate per il trasporto del greggio e dei combustibili, 
 
 Tubi di diametro esterno di 0,2 m o più e fatti di uno dei seguenti materiali:
 a) Acciai inossidabili con il 23 % o più di cromo in peso;
-b) Acciai inossidabili e leghe a base di nickel con un indice «PRE (Pitting
-Resistance Equivalent Number)» superiore a 33.
+b) Acciai inossidabili e leghe a base di nickel con un indice «PRE (Pitting Resistance Equivalent Number)» superiore a 33.
+Nota tecnica: Il «Pitting Resistance Equivalent Number» (PRE) è un indice
+che caratterizza la resistenza degli acciai inossidabili e delle leghe di nickel
+alla corrosione per vaiolatura (pitting) o alla corrosione interstiziale (crevice
+corrosion). La resistenza al pitting degli acciai inossidabili e delle leghe di
+nickel è determinata fondamentalmente dalla loro composizione, in primo
 49
 
 946.231.143.6
 
 Commercio con l'estero
 
-Nota tecnica: Il «Pitting Resistance Equivalent Number» (PRE) è un indice
-che caratterizza la resistenza degli acciai inossidabili e delle leghe di nickel
-alla corrosione per vaiolatura (pitting) o alla corrosione interstiziale (crevice
-corrosion). La resistenza al pitting degli acciai inossidabili e delle leghe di
-nickel è determinata fondamentalmente dalla loro composizione, in primo
 luogo: cromo, molibdeno e azoto. La formula per calcolare l’indice PRE è:
 PRE = Cr + 3,3 % Mo + 30 % N
 14
@@ -3156,6 +3145,10 @@ i gas naturali.
 
 Catalizzatori per il cracking e la conversione di idrocarburi, quali esposti in
 appresso:
+a) Metallo singolo (gruppo del platino) su tipo allumina o su zeolite,
+appositamente destinato al processo di reforming catalitico;
+b) Specie metalliche miste (platino in combinazione con altri metalli nobili) su tipo allumina o su zeolite, appositamente destinate al processo
+di reforming catalitico;
 
 50
 
@@ -3163,12 +3156,8 @@ Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
-a) Metallo singolo (gruppo del platino) su tipo allumina o su zeolite,
-appositamente destinato al processo di reforming catalitico;
-b) Specie metalliche miste (platino in combinazione con altri metalli nobili) su tipo allumina o su zeolite, appositamente destinate al processo di
-reforming catalitico;
-c) Catalizzatori di nickel e cobalto drogati con molibdeno su tipo allumina
-o su zeolite, appositamente destinati al processo di desolforazione catalitica;
+c) Catalizzatori di nickel e cobalto drogati con molibdeno su tipo allumina o su zeolite, appositamente destinati al processo di desolforazione
+catalitica;
 d) Catalizzatori di palladio, nickel, cromo e tungsteno su tipo allumina o
 su zeolite, appositamente destinati al processo di idrocracking catalitico.
 5
@@ -3226,12 +3215,6 @@ Tecnologia di reforming catalitico e di isomerizzazione;
 6.3
 Tecnologia di cracking catalitico e termico.
 
-51
-
-946.231.143.6
-
-Commercio con l'estero
-
 C. Industria petrolchimica
 3.A Apparecchiature
 1
@@ -3245,8 +3228,13 @@ appositamente progettati per la produzione di fosgene
 b)
 
 per fosgenazione appositamente progettati per la produzione di HDI,
-TDI, MDI e i relativi componenti appositamente progettati, ad eccezione dei reattori secondari;
+51
 
+946.231.143.6
+
+Commercio con l'estero
+
+TDI, MDI e i relativi componenti appositamente progettati, ad eccezione dei reattori secondari;
 c)
 
 appositamente progettati per la polimerizzazione a bassa pressione
@@ -3305,12 +3293,6 @@ Catalizzatori utilizzati nella produzione di monomeri quali etilene e
 propilene (impianti di cracking con vapore e/o gasieri e petrolchimici), e il
 relativo software appositamente sviluppato.
 
-52
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
-
-946.231.143.6
-
 3.D Software
 1
 
@@ -3324,10 +3306,16 @@ l’«utilizzazione» di attrezzature specificate sub 3.A.
 3.E Tecnologia
 1
 
+52
+
 «Tecnologia» per lo «sviluppo», la «produzione» o l’«utilizzazione» di
 impianti di conversione del gas naturale in prodotti liquidi (GTL) o in
-prodotti petrolchimici (GTP).
 
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+
+946.231.143.6
+
+prodotti petrolchimici (GTP).
 2
 
 «Tecnologia» «necessaria» per lo «sviluppo», la «produzione» o l’«utilizzazione» di attrezzature per la produzione di impianti di ammoniaca e
@@ -3405,8 +3393,8 @@ Allegato 4b62
 62
 
 Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012 (RU 2012 3869). Abrogato dal
-n. II cpv. 1 dell’O del 29 gen. 2014, con effetto dal 30 gen. 2014 sino al 14 ago. 2014
-(RU 2014 433).
+n. II cpv. 1 dell’O del 29 gen. 2014, con effetto dal 30 gen. 2014 sino al 12 dic. 2014
+(RU 2014 433 2609).
 
 55
 
@@ -3432,7 +3420,7 @@ Diamanti, anche lavorati, ma non montati né incastonati
 
 Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012 (RU 2012 3869). Nuovo testo
 giusta il n. II cpv. 2 dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
-14 ago. 2014 (RU 2014 433).
+12 dic. 2014 (RU 2014 433 2609).
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 

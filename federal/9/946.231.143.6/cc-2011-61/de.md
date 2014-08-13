@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Verordnung vom 19. Januar 2011 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2014-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20140130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20140130-de-pdf-a.pdf"
+version: "2014-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20140814/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20140814-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Islamischen Republik Iran
 
 946.231.143.6
 
-vom 19. Januar 2011 (Stand am 30. Januar 2014)
+vom 19. Januar 2011 (Stand am 14. August 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -48,26 +48,22 @@ d.
 
 iranische Bank:
 1. eine Bank mit Sitz in der Islamischen Republik Iran (Iran), einschliesslich der iranischen Zentralbank,
+2. Zweigniederlassungen und Tochtergesellschaften einer Bank mit Sitz in
+Iran,
 
 AS 2011 383
 1
 SR 946.231
 2
 Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum
-14. Aug. 2014 (AS 2014 433).
+12. Dez. 2014 (AS 2014 433 2609).
 
 1
 
 946.231.143.6
+3.
 
 Aussenhandel
-
-2.
-
-Zweigniederlassungen und Tochtergesellschaften einer Bank mit Sitz in
-Iran,
-
-3.
 
 eine Bank, die ihren Sitz nicht in Iran hat, aber von Personen oder
 Organisationen mit Sitz in Iran kontrolliert wird;
@@ -116,18 +112,18 @@ ganz oder teilweise für die Aktivitäten Irans im Bereich der Anreicherung von 
 der Wiederaufarbeitung von Kernbrennstoffen, des Schweren Wassers oder der
 Entwicklung von Trägersystemen für Kernwaffen bestimmt sind oder bestimmt sein
 könnten.
+4 Von den Verboten nach den Absätzen 1–3 sind ausgenommen:
+
 3
 
 2
 
 Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum
-14. Aug. 2014 (AS 2014 433).
+12. Dez. 2014 (AS 2014 433 2609).
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
-
-4 Von den Verboten nach den Absätzen 1–3 sind ausgenommen:
 
 a.
 
@@ -333,7 +329,7 @@ Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2
 Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
 Eingefügt durch Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
 Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum
-14. Aug. 2014 (AS 2014 433).
+12. Dez. 2014 (AS 2014 433 2609).
 
 5
 
@@ -398,10 +394,10 @@ sätzen 1 und 2 ausgenommen sind Lebensmittel, Gesundheitsleistungen und medizin
 6
 
 Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum
-14. Aug. 2014 (AS 2014 433).
+12. Dez. 2014 (AS 2014 433 2609).
 Eingefügt durch Ziff. I der V vom 4. Juli 2012 (AS 2012 3869). Fassung gemäss Ziff. I
-der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum 14. Aug. 2014
-(AS 2014 433).
+der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum
+12. Dez. 2014 (AS 2014 433 2609).
 Eingefügt durch Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
@@ -624,11 +620,11 @@ Verbotene Bankbeziehungen mit Iran
 26
 
 Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum
-14. Aug. 2014 (AS 2014 433).
+12. Dez. 2014 (AS 2014 433 2609).
 SR 946.202
 SR 514.51
 Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum
-14. Aug. 2014 (AS 2014 433).
+12. Dez. 2014 (AS 2014 433 2609).
 
 9
 
@@ -944,6 +940,7 @@ Anhang 138
 
 Güter, Technologie und Software, die unter die Verbote nach
 den Artikeln 2 und 3 fallen
+
 A. Güter, Technologie und Software
 1.
 
@@ -1126,19 +1123,18 @@ folgt:
 ANMERKUNG: SIEHE AUCH ZIFFER II.A1.1019.a.
 
 1C210a
-
 a) «faser- oder fadenförmige Materialien» aus
+1C210b
 Kohlenstoff oder Aramid mit einer der folgenden
 Eigenschaften:
 1. «spezifischer Modul» grösser als 10 × 106 m; oder
 2. «spezifische Zugfestigkeit» grösser als 17 × 104 m;
-
-1C210b
-
 b) «faser- oder fadenförmige Materialien» aus Glas mit
 einer der folgenden Eigenschaften:
-1. «spezifischer Modul» grösser als 3,18 × 106 m, oder
-2. «spezifische Zugfestigkeit» grösser als 76,2 × 103 m;
+1. «spezifischer Modul» grösser als 3,18 × 106 m,
+oder
+2. «spezifische Zugfestigkeit» grösser als 76,2 × 103
+m;
 c) mit warmaushärtendem Harz imprägnierte endlose
 «Garne», «Faserbündel» (rovings), «Seile» oder «Bänder» mit einer Breite kleiner/gleich 15 mm (wenn
 Prepregs) aus «faser- oder fadenförmigen
@@ -1157,13 +1153,11 @@ erfasst in den Unternummern 1C010a, 1C010b und
 1C010c, für die Reparatur von Luftfahrzeug-Strukturen
 oder Laminaten, bei denen die Grösse der
 Einzelmatten nicht grösser ist als 50 cm × 90 cm;
-c) Prepregs, erfasst in Unternummer 1C010a, 1C010b oder
-1C010c, die mit Phenol- oder Epoxydharzen imprägniert sind, mit einer Glasübergangstemperatur (Tg)
+c) Prepregs, erfasst in Unternummer 1C010a, 1C010b
+oder 1C010c, die mit Phenol- oder Epoxydharzen imprägniert sind, mit einer Glasübergangstemperatur (Tg)
 kleiner als 433 K (160 °C) und deren Aushärtungstemperatur kleiner als die Glasübergangstemperatur ist.
 Anmerkung: Diese Nummer erfasst nicht «faser- oder
 fadenförmige Materialien», erfasst in Unternummer
-1C010e.
-
 18
 
 1C010e
@@ -1181,10 +1175,11 @@ in Anhang 2 GKV
 
 Beschreibung
 
+1C010e.
 II.A1.011 Verstärkte Siliziumkarbid-Keramik-Verbundwerkstoffe, 1C107
 geeignet für Bugspitzen, Wiedereintrittskörper, Strahlruder, verwendbar für «Flugkörper», soweit nicht in Nummer 1C107 erfasst.
-1C216
 II.A1.012 Martensitaushärtender Stahl (maraging steel), soweit
+1C216
 nicht in den Nummern 1C116 oder 1C216 erfasst, ‹geeignet für› eine erreichbare Zugfestigkeit grösser/gleich 2050
 MPa bei 293 K (20 °C).
 Technische Anmerkung: Martensitaushärtender Stahl
@@ -1227,14 +1222,15 @@ II.A1.017 Metall, Metallpulver und -material wie folgt:
 a) Wolfram und Wolframlegierungen, soweit nicht nach
 Nummer 1C117 verboten, in Form einheitlich kugelförmiger oder staubförmiger Partikel mit einer Partikelgrösse kleiner/gleich 500 μm und einem Gehalt an
 Wolfram von grösser/gleich 97 Gew.-%;
-b) Molybdän und Molybdänlegierungen, soweit nicht nach
-Nummer 1C117 verboten, in Form einheitlich kugelförmiger oder staubförmiger Partikel mit einer Partikelgrösse kleiner/gleich 500 μm und einem Gehalt an Molybdän von grösser/gleich 97 Gew.-%;
+b) Molybdän und Molybdänlegierungen, soweit nicht
+nach Nummer 1C117 verboten, in Form einheitlich kugelförmiger oder staubförmiger Partikel mit einer Partikelgrösse kleiner/gleich 500 μm und einem Gehalt an
+Molybdän von grösser/gleich 97 Gew.-%;
 c) Wolframmaterialien in fester Form, soweit nicht nach
 den Nummern 1C226 oder II.A1.013 verboten, mit einer Materialzusammensetzung wie folgt:
 1. Wolfram und Legierungen mit einem Gehalt an
 Wolfram von grösser/gleich 97 Gew.-%,
-2. mit Kupfer infiltriertes Wolfram mit einem Gehalt an
-Wolfram von grösser/gleich 80 Gew.-%, oder
+2. mit Kupfer infiltriertes Wolfram mit einem Gehalt
+an Wolfram von grösser/gleich 80 Gew.-%, oder
 3. mit Silber infiltriertes Wolfram mit einem Gehalt an
 Wolfram von grösser/gleich 80 Gew.-%.
 II.A1.018 Weichmagnetische Legierungen mit einer chemischen
@@ -1252,8 +1248,8 @@ Webwaren.
 b) mit warmaushärtendem Harz imprägnierte endlose
 «Garne», «Faserbündel» (rovings), «Seile» oder «Bänder» aus «faser- oder fadenförmigen Materialien» aus
 Kohlenstoff;
-c) endlose «Garne», «Faserbündel» (rovings), «Seile» oder
-«Bänder» aus Polyacrylnitril (PAN).
+c) endlose «Garne», «Faserbündel» (rovings), «Seile»
+oder «Bänder» aus Polyacrylnitril (PAN).
 
 20
 
@@ -1280,10 +1276,10 @@ hierfür, soweit nicht in Nummer 2B116 erfasst:
 
 2B116
 
-a) Vibrationsprüfsysteme mit Rückkopplungs- oder Closed-Loop-Technik mit integrierter digitaler Steuerung,
-geeignet für Vibrationsbeanspruchungen des Prüflings
-mit einer Beschleunigung grösser/gleich 0,1 g rms zwischen 0,1 Hz und 2 kHz und bei Übertragungskräften
-grösser/gleich 50 kN, gemessen am ‹Prüftisch›;
+a) Vibrationsprüfsysteme mit Rückkopplungs- oder
+Closed-Loop-Technik mit integrierter digitaler Steuerung, geeignet für Vibrationsbeanspruchungen des
+Prüflings mit einer Beschleunigung grösser/gleich 0,1 g
+rms zwischen 0,1 Hz und 2 kHz und bei Übertragungskräften grösser/gleich 50 kN, gemessen am ‹Prüftisch›;
 b) digitale Steuerungen in Verbindung mit besonders für
 Vibrationsprüfung entwickelter «Software», mit einer
 Echtzeit-Bandbreite grösser/gleich 5 kHz und konstruiert zum Einsatz in den in Unternummer a erfassten
@@ -1304,12 +1300,13 @@ für Werkzeugmaschinen wie folgt:
 2B001c
 
 a) Werkzeugmaschinen für Schleifbearbeitung mit einer
-Positioniergenauigkeit mit «allen verfügbaren Kompensationen» von kleiner (besser)/gleich 15 μm nach ISO
-230/2 (1988) (1) oder entsprechenden nationalen Normen entlang einer Linearachse;
+Positioniergenauigkeit mit «allen verfügbaren Kompensationen» von kleiner (besser)/gleich 15 μm nach
+ISO 230/2 (1988) (1) oder entsprechenden nationalen
+Normen entlang einer Linearachse;
 Anmerkung: Diese Nummer erfasst nicht Werkzeugmaschinen für Schleifbearbeitung, erfasst in den Unternummern 2B201b und 2B001c.
-b) Bestandteile und Steuerungen, besonders konstruiert für
-Werkzeugmaschinen, erfasst in Nummer 2B001 oder
-2B201 oder in Unternummer a.
+b) Bestandteile und Steuerungen, besonders konstruiert
+für Werkzeugmaschinen, erfasst in Nummer 2B001
+oder 2B201 oder in Unternummer a.
 21
 
 946.231.143.6
@@ -1384,8 +1381,7 @@ Bereich von 0 bis 200 kPa, mit beiden folgenden Eigenschaften:
 a) Drucksensoren, hergestellt aus oder geschützt durch
 «Uranhexafluorid (UF 6 )-resistente Werkstoffe»; und
 b) mit einer der folgenden Eigenschaften:
-1. Messbereich kleiner als 200 kPa und «Messgenauigkeit» kleiner (besser) als ± 1 % vom Skalenendwert,
-oder
+1. Messbereich kleiner als 200 kPa und «Messgenauigkeit» kleiner (besser) als ± 1 % vom Skalenendwert, oder
 2. Messbereich grösser/gleich 200 kPa und «Messgenauigkeit» kleiner (besser) als 2 kPa.
 II.A2.011 Zentrifugalseparatoren, geeignet zur kontinuierlichen
 Trennung ohne Aerosolfreisetzung und hergestellt aus
@@ -1559,8 +1555,8 @@ d) Elektronenstoss-Massenspektrometer mit einer Quellenkammer, hergestellt aus �
 e) Molekularstrahl-Massenspektrometer mit einer der
 folgenden Eigenschaften:
 1. mit einer Quellenkammer, hergestellt aus rostfreiem
-Stahl oder Molybdän, damit ausgekleidet oder plattiert, und mit einer Kühlfalle, die auf 193 K (–80 °C)
-oder weniger kühlen kann, oder
+Stahl oder Molybdän, damit ausgekleidet oder plattiert, und mit einer Kühlfalle, die auf 193 K (–80
+°C) oder weniger kühlen kann, oder
 2. mit einer Quellenkammer, hergestellt aus «Uranhexafluorid (UF6 )-resistenten Werkstoffen»,
 damit ausgekleidet oder plattiert;
 
@@ -1722,8 +1718,7 @@ kleiner/gleich 30 W,
 Anmerkungen:
 1. Diese Nummer erfasst nicht Single-Mode-Oszillatoren.
 2. Diese Nummer erfasst nicht abstimmbare, gepulste
-Farbstoff-(Dye-)Laserverstärker und -Oszillatoren, erfasst in den Unternummern 6A205c und 0B001g5 sowie
-in Nummer 6A005.
+Farbstoff-(Dye-)Laserverstärker und -Oszillatoren, erfasst in den Unternummern 6A205c und 0B001g5 sowie in Nummer 6A005.
 II.A6.012 Gepulste CO2 -«Laser» mit allen folgenden
 Eigenschaften:
 
@@ -1732,8 +1727,7 @@ Eigenschaften:
 1. einer Betriebswellenlänge grösser/gleich 9000 nm und
 kleiner/gleich 11 000 nm,
 2. einer Pulsfrequenz grösser als 250 Hz,
-3. einer mittleren Ausgangsleistung grösser als 100 W und
-kleiner/gleich 500 W und
+3. einer mittleren Ausgangsleistung grösser als 100 W
 29
 
 946.231.143.6
@@ -1741,13 +1735,14 @@ kleiner/gleich 500 W und
 Nummer
 der EU
 
-Beschreibung
-
 Aussenhandel
+
+Beschreibung
 
 Referenznummer
 in Anhang 2 GKV
 
+und kleiner/gleich 500 W und
 4. einer Pulsdauer kleiner als 200 ns.
 Anmerkung: Diese Nummer erfasst nicht gepulste CO2 Laserverstärker und -Oszillatoren, erfasst in den Unternummern 6A205d, 0B001h6 und 6A005d.
 II.A6.013 Kupferdampf-‹Laser› mit allen folgenden Eigenschaften: 6A005b
@@ -1770,14 +1765,12 @@ II.A7.001 Trägheitsnavigationssysteme und besonders konstruierte 7A003
 Bestandteile hierfür wie folgt:
 7A103
 I. Trägheitsnavigationssysteme, die für den Einsatz in
-«zivilen Luftfahrzeugen» von einer Zivilluftfahrtbehörde in einem Mitgliedstaat des Wassenaar-Arrangements
-zugelassen sind, und besonders konstruierte Bestandteile wie folgt:
+«zivilen Luftfahrzeugen» von einer Zivilluftfahrtbehörde in einem Mitgliedstaat des WassenaarArrangements zugelassen sind, und besonders konstruierte Bestandteile wie folgt:
 a) Trägheitsnavigationssysteme (INS) (kardanisch oder
-strapdown) und Trägheitsgeräte, konstruiert für Lageregelung, Lenkung oder Steuerung von «Luftfahrzeugen», (Über- oder Unterwasser-) Schiffen, Landoder «Raumfahrzeugen», mit einer der folgenden Eigenschaften und besonders konstruierte Bestandteile
-hierfür:
-1. Navigationsfehler (trägheitsfrei) kleiner (besser)/gleich 0,8 nautische Meilen/h «Circular Error
-Probable» (CEP) nach normaler Ausrichtung, oder
-2. spezifiziert zum Betrieb bei linearen Beschleunigungswerten grösser als 10 g;
+strapdown) und Trägheitsgeräte, konstruiert für Lageregelung, Lenkung oder Steuerung von «Luftfahrzeugen», (Über- oder Unterwasser-) Schiffen, Landoder «Raumfahrzeugen», mit einer der folgenden
+Eigenschaften und besonders konstruierte Bestandteile hierfür:
+1. Navigationsfehler (trägheitsfrei) kleiner (besser)/gleich 0,8 nautische Meilen/h «Circular Error Probable» (CEP) nach normaler Ausrichtung,
+oder
 30
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
@@ -1792,23 +1785,27 @@ in Anhang 2 GKV
 
 Beschreibung
 
+2. spezifiziert zum Betrieb bei linearen Beschleunigungswerten grösser als 10 g;
 b) hybride Trägheitsnavigationssysteme mit einem integrierten weltweiten Satelliten-Navigationssystem
 (GNSS) oder «Datenbankgestützten Navigationssystem» («DBRN») zur Lageregelung, Lenkung oder
-Steuerung, nach normaler Ausrichtung, mit einer Positionsgenauigkeit des INS, nach Ausfall des GNSS
-oder des «DBRN» von bis zu vier Minuten Dauer,
-von kleiner (besser) als 10 m «Circular Error Probable» (CEP);
+Steuerung, nach normaler Ausrichtung, mit einer
+Positionsgenauigkeit des INS, nach Ausfall des
+GNSS oder des «DBRN» von bis zu vier Minuten
+Dauer, von kleiner (besser) als 10 m «Circular Error
+Probable» (CEP);
 c) Trägheitsgeräte für Azimut, Kurs oder Nordweisung
-mit einer der folgenden Eigenschaften und besonders
-konstruierte Bestandteile hierfür:
-1. konstruiert für eine Azimut-, Kurs- oder Nordweisungsgenauigkeit kleiner (besser)/gleich 6 Bogenminuten (rms) bei 45 Grad geografischer Breite,
-oder
+mit einer der folgenden Eigenschaften und besonders konstruierte Bestandteile hierfür:
+1. konstruiert für eine Azimut-, Kurs- oder Nordweisungsgenauigkeit kleiner (besser)/gleich 6
+Bogenminuten (rms) bei 45 Grad geografischer
+Breite, oder
 2. konstruiert für Nicht-Betriebs-Schockwerte (nonoperating shock level) von grösser/ gleich 900 g
 über eine Zeitdauer von grösser/gleich 1 ms.
 Anmerkung: Die in den Unternummern I.a und I.b genannten Parameter müssen unter einer der folgenden Umgebungsbedingungen eingehalten werden:
 1. zufallsverteilte Vibration (input random vibration)
 mit einer Gesamtstärke von 7,7 g rms in der ersten
 halben Stunde und einer Gesamttestzeit von 1,5
-Stunden in allen drei Achsen mit folgenden Schwingungseigenschaften:
+Stunden in allen drei Achsen mit folgenden
+Schwingungseigenschaften:
 a) konstante spektrale Leistungsdichte (power
 spectral density, PSD) von 0,04 g2/Hz im Frequenzbereich 15 Hz bis 1000 Hz, und
 b) spektrale Leistungsdichte von 0,04 g2/Hz bei
@@ -1820,9 +1817,6 @@ Unternummern 1 und 2 beschriebenen Bedingungen.
 Technische Anmerkungen:
 1. Unternummer I.b bezieht sich auf Systeme, in denen
 ein INS und andere unabhängige Hilfsnavigationseinrichtungen in eine Einheit integriert sind, um eine
-Leistungssteigerung zu erreichen.
-2. ‹Circular Error Probable› (CEP) bezeichnet innerhalb
-einer kreisförmigen Normalverteilung den
 31
 
 946.231.143.6
@@ -1837,12 +1831,14 @@ Beschreibung
 Referenznummer
 in Anhang 2 GKV
 
+Leistungssteigerung zu erreichen.
+2. ‹Circular Error Probable› (CEP) bezeichnet innerhalb einer kreisförmigen Normalverteilung den
 Radius des Kreises, der 50 % der einzelnen durchgeführten Messungen enthält, oder den Radius des
 Kreises, in dem eine 50 %-Wahrscheinlichkeit des
 Vorhandenseins besteht.
 II. Theodolitensysteme mit eingebauten Trägheitsgeräten,
-die besonders konstruiert sind für zivile Überwachungszwecke und konstruiert für eine Azimut-, Kurs- oder
-Nordweisungsgenauigkeit kleiner (besser)/gleich 6
+die besonders konstruiert sind für zivile Überwachungszwecke und konstruiert für eine Azimut-, Kursoder Nordweisungsgenauigkeit kleiner (besser)/gleich
+6
 Bogenminuten (rms) bei 45 Grad geografischer Breite,
 und besonders konstruierte Bestandteile hierfür.
 III.Trägheitsgeräte oder sonstige Geräte, die in Nummer
@@ -1883,6 +1879,7 @@ Anhang 241
 
 Güter, Technologie und Software, die unter
 die Bewilligungspflicht nach Artikel 4 fallen
+
 A. Güter
 Nummer der
 EU
@@ -2241,8 +2238,8 @@ mit einer Leistung von mehr als 200 mW;
 b) Schaufeln, Statoren, Brennkammern und Einspritz9B003
 düsen, besonders konstruiert für von Nummer
 III.A9.003.a erfasste Gasturbinen zur Stromerzeugung; 9B004
-c) Ausrüstung besonders konstruiert für die «Entwicklung» und «Herstellung» von von Nummer III.A9.003.a
-erfassten Gasturbinen zur Stromerzeugung.
+c) Ausrüstung besonders konstruiert für die «Entwicklung» und «Herstellung» von von Nummer
+III.A9.003.a erfassten Gasturbinen zur Stromerzeugung.
 
 B. Technologie und Software
 Nummer der
@@ -2315,7 +2312,6 @@ b) Nitrocellulose (mit mehr als 12,5 % Stickstoff)
 c) Nitroglykol;
 d) Pentaerythrittetranitrat (PETN);
 e) Pikrylchlorid;
-f) 2,4,6-Trinitrotoluol (TNT).
 
 42
 43
@@ -2328,7 +2324,11 @@ www.seco.admin.ch (> Themen > Aussenwirtschaft > Exportkontrollen > Industriepro
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
+f)
+
 946.231.143.6
+
+2,4,6-Trinitrotoluol (TNT).
 
 4
 
@@ -2401,7 +2401,6 @@ Daumenschellen.
 Tragbare Elektroschockgeräte, einschliesslich Elektroschock-Schlagstöcken,
 Elektroschock-Schilden, Elektroschockern (Paralyser) und ElektroschockPfeilwaffen, die eine Leerlaufspannung von mehr als 10 000 Volt haben und
 die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
-
 41
 
 946.231.143.6
@@ -2445,6 +2444,7 @@ Anhang 3a44
 
 Ausrüstungen, Technologie oder Software zu
 Überwachungszwecken
+
 Allgemeiner Hinweis
 Ungeachtet seines Inhalts gilt dieser Anhang nicht für:
 a)
@@ -2605,6 +2605,7 @@ Anhang 459
 
 Güter, Technologie und Software der Öl-, Gas- und
 petrochemischen Industrie
+
 A. Exploration und Förderung von Erdöl und Erdgas
 1.A Ausrüstung
 1
@@ -2637,15 +2638,11 @@ Bohrausrüstung für Erdöl- und Erdgasbohrlöcher.
 Ventilaufbauten, «Blowout-Preventer» und «Eruptionskreuze» und besonders konstruierte Bestandteile hierfür, die den «API- und ISO-Spezifikationen» für den Einsatz in Erdöl- und Erdgasbohrlöchern entsprechen.
 Technische Anmerkungen:
 a) Ein «Blowout-Preventer» ist ein Gerät, das in der Regel während der
-Bohrungen in Bodennähe eingesetzt wird (bzw. bei Unterwasserbohrungen auf dem Meeresboden), um das unkontrollierte Ausströmen von
-Erdöl und/oder Erdgas aus dem Bohrloch zu verhindern.
+Bohrungen in Bodennähe eingesetzt wird (bzw. bei Unterwasserbohrungen auf dem Meeresboden), um das unkontrollierte Ausströmen
+von Erdöl und/oder Erdgas aus dem Bohrloch zu verhindern.
 b) Ein «Eruptionskreuz» ist ein Gerät, das in der Regel eingesetzt wird,
 um den Ausfluss der Flüssigkeiten aus dem Bohrloch nach dessen Fertigstellung und nach dem Beginn der Erdöl- und/oder Erdgasförderung
 zu kontrollieren.
-c) Für die Zwecke dieser Nummer bezieht sich «API- und ISO-Spezifikationen» auf die Spezifikationen 6A, 16A, 17D und 11IW des American
-Petroleum Institute und/oder die ISO-Normen 10423 und 13533 für
-Blowout-Preventer, Bohrlochkopf- und Eruptionskreuz-Ausrüstung zur
-Verwendung in Erdöl- und/oder Erdgasbohrlöchern.
 
 59
 
@@ -2658,6 +2655,9 @@ Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
+c) Für die Zwecke dieser Nummer bezieht sich «API- und ISOSpezifikationen» auf die Spezifikationen 6A, 16A, 17D und 11IW des
+American Petroleum Institute und/oder die ISO-Normen 10423 und
+13533 für Blowout-Preventer, Bohrlochkopf- und EruptionskreuzAusrüstung zur Verwendung in Erdöl- und/oder Erdgasbohrlöchern.
 6
 
 Bohr- und Förderinseln für Erdöl und Erdgas.
@@ -2713,18 +2713,18 @@ oder nach der Bohrung oder den damit verbundenen Erstverarbeitungsanlagen entnom
 Ausrüstung, besonders konstruiert zur Erhebung und Auswertung von Daten
 über die physikalischen und mechanischen Bedingungen eines Erdölund/oder Erdgasbohrlochs und zur Bestimmung der Eigenschaften der
 Gesteins- und Lagerstättenformation.
-
-1.C Materialien
-1
-
-Bohrschlamm, Additive für Bohrschlamm und deren Komponenten, besonders formuliert zur Stabilisierung von Erdöl- und Erdgasbohrlöchern während der Bohrung, zur Beförderung von Bohrklein zur Erdoberfläche sowie
 47
 
 946.231.143.6
 
 Aussenhandel
 
+1.C Materialien
+1
+
+Bohrschlamm, Additive für Bohrschlamm und deren Komponenten, besonders formuliert zur Stabilisierung von Erdöl- und Erdgasbohrlöchern während der Bohrung, zur Beförderung von Bohrklein zur Erdoberfläche sowie
 zur Schmierung und Kühlung der Bohrausrüstung im Bohrloch.
+
 2
 
 Zemente und andere Werkstoffe nach «API- und ISO-Spezifikationen» zur
@@ -2765,22 +2765,23 @@ B. Raffination von Erdöl und Verflüssigung von Erdgas
 2.A Ausrüstung
 1
 
+48
+
 Wärmetauscher wie folgt und besonders konstruierte Bestandteile hierfür:
 a) Plattenwärmetauscher mit einem Verhältnis Oberfläche zu Volumen
 grösser als 500 m2/m3 , besonders konstruiert zur Vorkühlung von
 Erdgas;
-b) Spiralwärmetauscher, besonders konstruiert zur Verflüssigung oder Unterkühlung von Erdgas.
-
-2
-
-Kryopumpen zur Beförderung von Medien bei einer Temperatur unter
-–120 °C mit einer Förderkapazität von 500 m3/h sowie besonders konstruierte Bestandteile hierfür.
-
-48
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
+
+b) Spiralwärmetauscher, besonders konstruiert zur Verflüssigung oder
+Unterkühlung von Erdgas.
+2
+
+Kryopumpen zur Beförderung von Medien bei einer Temperatur unter
+–120 °C mit einer Förderkapazität von 500 m3/h sowie besonders konstruierte Bestandteile hierfür.
 
 3
 
@@ -2843,17 +2844,18 @@ mit einer Förderleistung von 50 m3/h oder mehr sowie besonders konstruierte Bes
 
 Rohrleitungen mit einem Aussendurchmesser von 0,2 m oder mehr aus
 einem der folgenden Materialien:
-a) Edelstahl mit einem Chromgehalt von 23 Gew.-% oder mehr;
-b) Edelstahl und Nickellegierungen mit einem «PREN»-Wert («PittingResistance-Equivalent Number») über 33.
-Technische Anmerkung: Der «PREN»-Wert («Pitting Resistance Equivalent
-Number») ist ein Messwert für die Widerstandsfähigkeit von Edelstählen
-und Nickellegierungen gegen Lochfrass und Spaltkorrosion. Die Widerstandsfähigkeit von Edelstählen und Nickellegierungen hängt hauptsächlich
+
 49
 
 946.231.143.6
 
 Aussenhandel
 
+a) Edelstahl mit einem Chromgehalt von 23 Gew.-% oder mehr;
+b) Edelstahl und Nickellegierungen mit einem «PREN»-Wert («PittingResistance-Equivalent Number») über 33.
+Technische Anmerkung: Der «PREN»-Wert («Pitting Resistance Equivalent
+Number») ist ein Messwert für die Widerstandsfähigkeit von Edelstählen
+und Nickellegierungen gegen Lochfrass und Spaltkorrosion. Die Widerstandsfähigkeit von Edelstählen und Nickellegierungen hängt hauptsächlich
 von deren Zusammensetzung (in erster Linie Chrom, Molybdän und Stickstoff) ab. Die Formel zur Berechnung des PREN-Werts lautet:
 PRE = Cr + 3,3 % Mo + 30 % N
 14
@@ -2913,6 +2915,12 @@ N-Methylpyrrolidon (CAS 872-50-4), Sulfolan (CAS 126-33-0).
 Zeolithe, natürlichen oder synthetischen Ursprungs, besonders ausgelegt
 zum flüssigen katalytischen Cracken oder zur Reinigung und/oder Dehydratisierung von Gasen einschliesslich Erdgasen.
 
+50
+
+Massnahmen gegenüber der Islamischen Republik Iran. V
+
+946.231.143.6
+
 4
 
 Katalysatoren zum Cracken und Umwandeln von Kohlenwasserstoffen wie
@@ -2920,18 +2928,13 @@ folgt:
 a) Einzelmetalle (Platin-Gruppe) auf Trägern aus Aluminiumoxid oder
 Zeolith, besonders ausgelegt zum katalytischen Reformieren;
 b) Metallgemische (Platin in Kombination mit anderen Edelmetallen) auf
-Trägern aus Aluminiumoxid oder Zeolith, besonders ausgelegt zum katalytischen Reformieren;
-
-50
-
-Massnahmen gegenüber der Islamischen Republik Iran. V
-
-946.231.143.6
-
+Trägern aus Aluminiumoxid oder Zeolith, besonders ausgelegt zum
+katalytischen Reformieren;
 c) Kobalt/Molybdän- und Nickel/Molybdän-Katalysatoren auf Trägern
 aus Aluminiumoxid oder Zeolith, besonders ausgelegt zum katalytischen Entschwefeln;
 d) Palladium-, Nickel-, Chrom- oder Wolfram-Katalysatoren auf Trägern
 aus Aluminiumoxid oder Zeolith, besonders ausgelegt zum katalytischen Hydrocracking.
+
 5
 
 Benzinzusätze, besonders formuliert zur Erhöhung der Oktanzahl von Benzin.
@@ -2981,6 +2984,12 @@ Technologie zum katalytischen Reformieren und zur Isomerisierung.
 6.3
 Technologie zum katalytischen und thermischen Cracken.
 
+51
+
+946.231.143.6
+
+Aussenhandel
+
 C. Petrochemische Industrie
 3.A Ausrüstung
 1
@@ -2988,22 +2997,17 @@ C. Petrochemische Industrie
 Reaktoren:
 a) besonders konstruiert zur Herstellung von Phosgen (CAS 506-77-4) und
 besonders konstruierte Bauteile hierfür,
-
-51
-
-946.231.143.6
-
-Aussenhandel
-
 b) für die Phosgenierung, besonders konstruiert zur Herstellung von HDI,
 TDI und MDI und besonders konstruierte Bauteile hierfür, mit Ausnahme
 von Sekundärreaktoren,
 c) besonders konstruiert zur Niedrigdruck-Polymerisierung (bis zu 40 bar)
 von Ethylen und Propylen und besonders konstruierte Bauteile hierfür,
-d) besonders konstruiert zum thermischen Cracken von EDC (Ethylebdichlorid) und besonders konstruierte Bauteile hierfür, mit Ausnahme von Sekundärreaktoren,
+d) besonders konstruiert zum thermischen Cracken von EDC (Ethylebdichlorid) und besonders konstruierte Bauteile hierfür, mit Ausnahme von
+Sekundärreaktoren,
 e) besonders konstruiert zur Chlorinierung und Oxychlorinierung bei der
 Produktion von Vinylchlorid und besonders konstruierte Bauteile hierfür,
 mit Ausnahme von Sekundärreaktoren;
+
 2
 
 Dünnfilmverdampfer und Fallfilmverdampfer bestehend aus gegen heisse
@@ -3047,9 +3051,15 @@ hierfür entwickelte einschlägige Software.
 
 3.D Software
 1
+52
 
-Software, besonders entwickelt zur Entwicklung, Herstellung oder Verwendung von in 3.A genannter Ausrüstung;
+Software, besonders entwickelt zur Entwicklung, Herstellung oder Verwen-
 
+Massnahmen gegenüber der Islamischen Republik Iran. V
+
+946.231.143.6
+
+dung von in 3.A genannter Ausrüstung;
 2
 
 Software, besonders entwickelt zur Verwendung in Methanolanlagen.
@@ -3057,15 +3067,9 @@ Software, besonders entwickelt zur Verwendung in Methanolanlagen.
 3.E Technologie
 1
 
-52
-
 Technologie zur Entwicklung, Herstellung oder Verwendung von GTL(Gasto-Liquid)- oder GTP(Gas-to-petrochemicals)-Prozessen oder für GTL- oder
-
-Massnahmen gegenüber der Islamischen Republik Iran. V
-
-946.231.143.6
-
 GTP-Anlagen;
+
 2
 
 Technologie zur Entwicklung, Herstellung oder «Verwendung» von Ausrüstung zur Herstellung von Ammoniak- und Methanolanlagen «unverzichtbar»
@@ -3139,8 +3143,8 @@ Anhang 4b61
 61
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 4. Juli 2012 (AS 2012 3869). Aufgehoben
-durch Ziff. II der V vom 29. Jan. 2014, mit Wirkung vom 30. Jan. 2014 bis zum
-14. Aug. 2014 (AS 2014 433).
+durch Ziff. II Abs. 1 der V vom 29. Jan. 2014, mit Wirkung vom 30. Jan. 2014 bis zum
+12. Dez. 2014 (AS 2014 433 2609).
 
 55
 
@@ -3164,9 +3168,9 @@ Diamanten, auch bearbeitet, jedoch weder montiert noch gefasst
 
 56
 
-Eingefügt durch Ziff. II Abs. 3 der V vom 4. Juli 2012 (AS 2012 3869). Fassung gemäss
-Ziff. I der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum 14. Aug. 2014
-(AS 2014 433).
+Eingefügt durch Ziff. II Abs. 3 der V vom 4. Juli 2012 (AS 2012 3869). Fassung
+gemäss Ziff. II Abs. 2 der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum
+12. Dez. 2014 (AS 2014 433 2609).
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
