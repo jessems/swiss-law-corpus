@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "921.10"
 title: "Règlement d'exécution de la loi cantonale sur les forêts"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/56600/fr"
+version: "2014-08-15"
+source: "https://www.lexfind.ch/tolv/56601/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10680"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement d'exécution
 de la loi cantonale sur les forêts (RELCFo)
 
 Etat au
-er
-1 août 2013
+15 août 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les forêts (LFo), du 4 octobre 19911), et l'ordonnance sur
@@ -166,14 +165,15 @@ d'arrondissement
 a) composition
 
 Art. 77) 1Les commissions forestières d'arrondissement comprennent un
-représentant de l'Etat, un représentant de chaque commune et de chaque
-corporation de droit public propriétaire de forêts dans l'arrondissement, ainsi
-qu'un à trois représentants des propriétaires des forêts privées de
-l'arrondissement.
+représentant de l'Etat, un à quatre représentants de chaque commune, un
+représentant de chaque corporation de droit public propriétaire de forêts dans
+l'arrondissement, ainsi qu'un à trois représentants des propriétaires des forêts
+privées de l'arrondissement.
 2
 
-La commune de Val-de-Travers est représentée par trois délégués.
-
+La commune de Val-de-Travers est représentée par trois délégués, celle de
+Val-de-Ruz par quatre délégués. Les autres communes sont représentées par
+un délégué.
 3
 
 Le représentant de l'Etat est désigné par le département. Les représentants
@@ -183,12 +183,12 @@ autorités exécutives concernées.
 
 Les représentants des propriétaires des forêts privées sont désignés par le
 département, sur proposition du service, à raison:
-– d'un représentant, lorsque l'arrondissement compte moins de 1000 hectares
+- d'un représentant, lorsque l'arrondissement compte moins de 1000 hectares
 de forêts privées;
-– de deux représentants, lorsque l'arrondissement compte 1000 à 2000
-hectares de forêts privées;
-– de trois représentants, lorsque l'arrondissement compte plus de 2000
-hectares de forêts privées.
+- de deux représentants au maximum, lorsque l'arrondissement compte 1000
+à 2000 hectares de forêts privées;
+- de trois représentants au maximum, lorsque l'arrondissement compte plus
+de 2000 hectares de forêts privées.
 b) organisation
 
 Art. 8 1Les commissions forestières d'arrondissement se constituent au début
@@ -233,19 +233,21 @@ concernées, et avec la participation active des forestiers de cantonnement.
 
 Il veille à favoriser en forêt le goût d'entreprendre et prend toute initiative utile
 visant à développer la conscience forestière des autorités, des propriétaires et
+
+7)
+
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 15 août 2014 (FO 2014 N°
+34) avec effet immédiat
+
+3
+
+921.10
 du public, à promouvoir l'utilisation du bois indigène et à contribuer à la
 sécurité au travail.
 3
 
 De manière générale, l'ingénieur forestier:
 
-7)
-
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-
-3
-
-921.10
 a) pourvoit à l'application de la législation forestière et des décisions qui en
 découlent;
 b) apporte son concours à l'élaboration, l'adaptation et la révision du plan
@@ -306,18 +308,19 @@ ses constatations et de ses expériences et formule toutes propositions utiles.
 Il apporte son concours aux initiatives visant à promouvoir l'utilisation du bois
 indigène, ainsi qu'à celles tendant à développer la conscience forestière du
 public.
-b) dans l'ensemble Art. 14 Dans l'ensemble de
-de l'aire boisée forestier de cantonnement:
+b) dans l'ensemble Art. 14
+de l'aire boisée
 
-l'aire boisée soumise à sa surveillance, le
+Dans l'ensemble de l'aire boisée soumise à sa surveillance, le
+forestier de cantonnement:
 
+4
+
+921.10
 a) veille au respect de la législation forestière et des autres législations
 touchant à l'aire boisée;
 b) veille au bon état des massifs, notamment du point de vue phytosanitaire et
 sylvo-cynégétique;
-4
-
-921.10
 c) participe aux martelages et exécute ceux qui lui sont confiés;
 d) prend toutes mesures utiles contribuant au maintien de la biodiversité et à
 l'accueil du public en forêt;
@@ -367,13 +370,13 @@ a) exercer la fonction de maître d'apprentissage;
 b) assumer diverses tâches en relation avec la formation professionnelle
 forestière en qualité d'enseignant ou d'expert;
 c) assumer des tâches de spécialiste de la sécurité au travail;
+5
+
+921.10
 d) diriger les chantiers de travaux pour tiers;
 e) diriger des activités annexes telles que pépinières, hangars à bois, cours
 d'eau secondaires, surveillance d'espaces verts.
 
-5
-
-921.10
 CHAPITRE 2
 Aménagement et gestion des forêts
 Section 1: Unités d'aménagement
@@ -440,11 +443,11 @@ ponctuels ou linéaires relevant de l'une ou l'autre des fonctions considérées
 Il examine l'adéquation de ces intérêts avec la vocation de l'unité
 d'aménagement, et énonce au besoin les recommandations visant à réaliser
 l'harmonie souhaitée.
+6
 
+921.10
 Section 2: Plan d'aménagement forestier
 Contenu
-
-6
 
 Art. 23
 
@@ -452,7 +455,6 @@ Art. 23
 
 Le plan d'aménagement forestier comprend les chapitres suivants:
 
-921.10
 1. état de l'aire et de la propriété forestières;
 2. vocation des sites forestiers;
 3. documentation scientifique de base;
@@ -517,6 +519,9 @@ publiques
 Art. 26 Toutes les forêts publiques, quelle qu'en soit la surface, sont
 soumises à l'exigence du plan de gestion.
 
+7
+
+921.10
 En forêts privées
 
 Art. 27 1Les massifs de forêts privées dont la surface n'excède pas 20
@@ -526,10 +531,6 @@ surface couverte est déterminante.
 
 Le plan est toutefois nécessaire, au moins sous forme simplifiée, lorsqu'une
 subvention est demandée.
-
-7
-
-921.10
 3
 
 Le plan de gestion doit être établi par un ingénieur forestier EPF ou un
@@ -585,14 +586,6 @@ dimensions de la forêt, ainsi que la situation des immeubles touchés.
 
 La collaboration du service de la géomatique et du registre foncier peut être
 requise.
-Mise à l'enquête
-
-Art. 32 1Le plan est mis à l'enquête publique pendant vingt jours au service et
-dans les communes touchées.
-2
-
-L'avis de mise à l'enquête est publié dans la Feuille officielle. Il est en outre
-envoyé personnellement aux propriétaires touchés dont l'adresse est connue.
 
 8)
 
@@ -605,6 +598,14 @@ Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 8
 
 921.10
+Mise à l'enquête
+
+Art. 32 1Le plan est mis à l'enquête publique pendant vingt jours au service et
+dans les communes touchées.
+2
+
+L'avis de mise à l'enquête est publié dans la Feuille officielle. Il est en outre
+envoyé personnellement aux propriétaires touchés dont l'adresse est connue.
 Opposition
 
 Art. 33 1Pendant le délai d'enquête, les communes et les propriétaires
@@ -669,6 +670,9 @@ prépondérant ne s'y oppose, les plans d'aménagement et les plans spéciaux
 peuvent fixer des limites de construction à moins de 30 mètres de la lisière de
 la forêt.
 
+9
+
+921.10
 Section 4: Accès et circulation en forêt
 Principes
 
@@ -680,10 +684,6 @@ interdite en forêt et sur les chemins forestiers.
 Tout conducteur de véhicule à moteur circulant en forêt ou sur un chemin
 forestier doit être en mesure d'en justifier la raison. S'il est au bénéfice d'une
 autorisation particulière, il doit en être porteur.
-
-9
-
-921.10
 3
 
 Chaque accès à la forêt doit être visiblement signalé comme chemin forestier
@@ -705,7 +705,7 @@ Rôle des agents
 Art. 40 1Dans leur rôle de surveillance du trafic motorisé en forêt et sur les
 du service forestier chemins forestiers, les agents du service forestier doivent être en mesure de
 
-justifier leur qualité s'il en sont requis.
+justifier leur qualité s'ils en sont requis.
 2
 
 Ils veillent à une information convenable du public et à prévenir les infractions.
@@ -746,6 +746,17 @@ quinze membres.
 La commission est présidée par l'ingénieur forestier cantonal. Son secrétariat
 est assuré par le service.
 
+11)
+
+10
+
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52), A du 27 septembre 2010 (FO 2010
+er
+N°39) avec effet rétroactif au 1 janvier 2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec
+er
+effet rétroactif au 1 août 2011
+
+921.10
 b) compétences
 
 Art. 4412)
@@ -758,20 +769,6 @@ a) elle se prononce sur les problèmes relatifs à la formation professionnelle
 forestière;
 b) elle assiste le service dans le domaine des cours interentreprises;
 c) elle participe à la surveillance de la formation professionnelle initiale;
-
-11)
-
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52), A du 27 septembre 2010 (FO 2010
-er
-N°39) avec effet rétroactif au 1 janvier 2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec
-er
-effet rétroactif au 1 août 2011
-12)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-
-10
-
-921.10
 d) elle collabore à la préparation et au déroulement de la procédure de
 qualification;
 e) elle peut organiser le recyclage professionnel et favoriser l'intégration
@@ -840,7 +837,15 @@ Art. 49 Les prestations fournies aux propriétaires de forêts publiques par les
 ingénieurs forestiers d'arrondissement, de manière générale ou en exécution
 de mandats particuliers, sont facturées par le département au terme de chaque
 exercice annuel.
+12)
+13)
 
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+
+11
+
+921.10
 b) tarif
 
 Art. 50
@@ -853,13 +858,6 @@ a) la part des prestations fournies aux propriétaires de forêts publiques par 
 ingénieurs forestiers d'arrondissement;
 b) le coût de ces prestations;
 c) les critères de répartition entre les propriétaires concernés.
-13)
-
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-
-11
-
-921.10
 2
 
 Il fixe également le tarif des prestations fournies par les ingénieurs forestiers
@@ -926,6 +924,18 @@ Art. 55 La retenue obligatoire assurant l'alimentation du fonds s'élève à 5%
 des recettes nettes résultant du produit des ventes après déduction des frais
 directs d'exploitation.
 
+14)
+15)
+
+12
+
+er
+
+Teneur selon A du 2 mai 2012 (FO 2012 N° 18) avec effet rétroactif au 1 janvier 2012
+er
+Teneur selon A du 2 mai 2012 (FO 2012 N° 18) avec effet rétroactif au 1 janvier 2012
+
+921.10
 Fonds cantonal
 pour la
 conservation de la
@@ -941,19 +951,6 @@ Celui-ci est autorisé à engager lui-même des dépenses ne dépassant pas
 
 Toute utilisation du fonds en exécution d'une obligation liée à une autorisation
 de défrichement fait l'objet d'un rapport et d'un devis établis par le service.
-
-14)
-15)
-
-12
-
-er
-
-Teneur selon A du 2 mai 2012 (FO 2012 N° 18) avec effet rétroactif au 1 janvier 2012
-er
-Teneur selon A du 2 mai 2012 (FO 2012 N° 18) avec effet rétroactif au 1 janvier 2012
-
-921.10
 4
 
 Les versements sont effectués par le service sur la base de rapports
@@ -1023,6 +1020,19 @@ Art. 59a19) 1Les projets particuliers peuvent porter sur les diverses prestation
 
 Les demandes de subventions doivent être présentées sur la base du
 catalogue de prestations établi par le département, puis remises au service.
+16)
+
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+18)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+19)
+Introduit par A du 19 décembre 2007 (FO 2007 N° 97)
+17)
+
+13
+
+921.10
 e) constitution des
 dossiers
 
@@ -1032,22 +1042,6 @@ sont constitués par les ingénieurs forestiers d'arrondissement.
 
 En forêts privées, les dossiers sont vérifiés par les ingénieurs forestiers
 d'arrondissement.
-
-16)
-
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-18)
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-19)
-Introduit par A du 19 décembre 2007 (FO 2007 N° 97)
-20)
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-17)
-
-13
-
-921.10
 f) participation à
 des mesures
 d'entraide
@@ -1101,18 +1095,15 @@ Entrée en vigueur
 
 Art. 65
 
+20)
+
 1
 
 Le présent règlement entre en vigueur le 1er janvier 1997.
 
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-21)
-
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
 Introduit par A du 19 décembre 2007 (FO 2007 N° 97)
+22)
 RLN I 414
 23)
 RLN V 796
@@ -1122,9 +1113,17 @@ RLN II 807
 RLN V 352
 26)
 FO 1993 N° 27
-22)
+21)
 
 14
+
+921.10
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+15
 
 921.10
 Définitions
@@ -1204,11 +1203,11 @@ Règlement d'exécution de la loi cantonale sur les forêts (RELCFo)
 
 Tâches de gestion
 
+16
+
 Article 11 Tâches qui constituent les prestations fournies de manière
 générale par les ingénieurs forestiers d'arrondissement et qui sont facturées
 annuellement par le département aux bénéficiaires.
-
-15
 
 921.10
 Fonction
@@ -1267,11 +1266,11 @@ la présence humaine serait source de perturbations.
 
 27)
 
-16
-
 er
 
 Teneur selon A du 1 février 2006 (FO 2006 N° 10)
+
+17
 
 921.10
 Fonction du
@@ -1303,7 +1302,7 @@ Indemnité
 Subvention correspondant à l'accomplissement d'une tâche prescrite par
 l'autorité forestière.
 
-17
+18
 
 921.10
 TABLE DES MATIERES
@@ -1316,8 +1315,6 @@ Département ...................................................................
 Service ...........................................................................................
 a) organisation ...............................................................................
 b) tâches ........................................................................................
-
-18
 
 Article
 
@@ -1402,6 +1399,8 @@ Contenu ........................................................................
 26
 27
 28
+
+19
 
 921.10
 CHAPITRE 3
@@ -1488,6 +1487,7 @@ Fonds cantonal pour la conservation de la forêt .............................
 Subventions aux propriétaires
 a) autorité compétente ...................................................................
 b) tâches du service ......................................................................
+20
 
 48
 49
@@ -1503,12 +1503,8 @@ b) tâches du service ..........................................................
 56
 57
 58
-19
 
 921.10
-
-20
-
 c) accords de prestations ..............................................................
 d) projets particuliers .....................................................................
 e) constitution des dossiers ...........................................................
@@ -1570,3 +1566,5 @@ Indemnité .....................................................................
 20
 57
 57
+
+21
