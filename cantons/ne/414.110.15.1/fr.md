@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15.1"
 title: "Règlement concernant la filière maturité professionnelle CFC/MPC de commerce modèle i (intégré) en école à plein temps"
 lang: "fr"
-version: "2013-12-01"
-source: "https://www.lexfind.ch/tolv/64270/fr"
+version: "2014-08-18"
+source: "https://www.lexfind.ch/tolv/64272/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12304"
 format: "pdf"
 ---
@@ -18,9 +18,8 @@ Règlement
 concernant la filière maturité professionnelle CFC/MPC de
 commerce modèle i (intégré) en école à plein temps
 
-Etat au
-er
-1 décembre 2013
+Etat en
+août 2014
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports,
@@ -280,11 +279,14 @@ deux notes semestrielles. Elle est exprimée en entiers et en demis.
 Combinaisons de
 notes
 
-Art. 17 Quand la note semestrielle ou annuelle est la combinaison des
+Art. 1710 1Quand la note semestrielle ou annuelle est la combinaison des
 moyennes semestrielles ou annuelles de plusieurs disciplines, la pondération
 de la moyenne des disciplines se fait au prorata du nombre de périodes
 enseignées.
+2
 
+Toutefois dans la branche "économie politique, économie d'entreprise et droit"
+(EED), les disciplines sont pondérées à raison d'un tiers chacune.
 Moyenne générale Art. 18
 
 1
@@ -305,7 +307,7 @@ Art. 19 La promotion en filière MPC présuppose la promotion en CFC.
 Branches
 considérées
 
-Art. 2010) Les branches suivantes interviennent dans la promotion:
+Art. 2011) Les branches suivantes interviennent dans la promotion:
 a) branches CFC:
 – partie pratique intégrée:
 – STA: situation de travail d'apprentissage;
@@ -316,31 +318,26 @@ a) branches CFC:
 – français;
 – allemand ou italien;
 – anglais;
+10)
+
+Teneur selon A du 18 septembre 2014 (FO 2014 N° 41) avec effet au début de l'année
+scolaire 2014-2015
+11)
+er
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
+4
+
+414.110.15.1
 – UE: unité d'enseignement.
 b) branches MPC:
 – fondamentales:
 – français;
-10)
-
-4
-
-er
-
-Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
-
-414.110.15.1
-–
-–
-–
-–
-–
-
-allemand ou italien;
-anglais;
-économie politique / économie d'entreprise / droit (EED);
-histoire et institutions politiques;
-mathématiques.
-
+– allemand ou italien;
+– anglais;
+– économie politique / économie d'entreprise / droit (EED);
+– histoire et institutions politiques;
+– mathématiques.
 – spécifiques:
 – gestion financière;
 – géographie socio-économique.
@@ -350,13 +347,13 @@ mathématiques.
 Branche E&S du
 CFC
 
-Art. 2111) La branche E&S correspond à la moyenne arithmétique simple des
+Art. 2112) La branche E&S correspond à la moyenne arithmétique simple des
 notes d'école des branches "gestion financière" et "EED".
 
 Conditions de
 promotion
 
-Art. 2212) 1Pour être promus, les élèves doivent satisfaire aux conditions
+Art. 2213) 1Pour être promus, les élèves doivent satisfaire aux conditions
 cumulatives suivantes:
 a) partie pratique intégrée:
 – moyenne générale de 4.0 au moins;
@@ -392,6 +389,17 @@ de la promotion conditionnelle dans le semestre suivant;
 de la non-promotion impliquant une répétition;
 de la non-promotion impliquant une exclusion de la filière.
 
+12)
+
+Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
+er
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
+13)
+
+5
+
+414.110.15.1
 2
 
 Avant que la situation ne conduise à une exclusion définitive, la direction peut
@@ -401,20 +409,11 @@ conditionnelle
 
 Art. 24 1La promotion conditionnelle ne peut intervenir qu'une seule fois dans
 le cursus de formation à la maturité.
-11)
-12)
 
-Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
-er
-Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
-
-5
-
-414.110.15.1
 Répétition d'une
 année
 
-Art. 2513) 1La répétition d'une année ne peut intervenir qu'une seule fois
+Art. 2514) 1La répétition d'une année ne peut intervenir qu'une seule fois
 durant le cursus de formation, à l'exception de l'année terminale qui peut être
 répétée une fois.
 2
@@ -425,9 +424,10 @@ insuffisants. La direction, sur préavis du conseil de classe, se prononce sur
 chaque cas.
 3
 
-L'année scolaire interrompue avant le 31 décembre n'est pas considérée
-comme un échec. Au cours du cursus, une seule interruption des études avant
-le 31 décembre est possible.
+L'année scolaire interrompue avant le 31 décembre pour les élèves en 1ère et
+2e année et avant le 30 novembre pour les élèves en 3 e année n'est pas
+considérée comme un échec. Au cours du cursus, une seule interruption des
+études est possible.
 4
 
 La répétition porte sur deux semestres au minimum et il n'est tenu compte
@@ -474,7 +474,16 @@ de courte durée
 
 Art. 30 Un contrat de stage de courte durée est signé entre l'entreprise et la
 personne en formation.
+14)
 
+6
+
+er
+
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013 et A
+du 18 septembre 2014 (FO 2014 N° 41) avec effet au début de l'année scolaire 2014-2015.
+
+414.110.15.1
 Rupture de contrat Art. 31
 
 Sauf circonstances particulières, l'élève qui n'a pas effectué son stage
@@ -485,22 +494,13 @@ Directive
 
 Art. 32 Le service fixe par directive les modalités d'organisation du stage.
 
-13)
-
-6
-
-er
-
-Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
-
-414.110.15.1
 CHAPITRE 6
 Conditions d'obtention du CFC de commerce et du certificat de
 maturité commerciale
 Disciplines prises
 en considération
 
-Art. 3314) Pour l'obtention du CFC/MPC de commerce sont pris en compte les
+Art. 3315) Pour l'obtention du CFC/MPC de commerce sont pris en compte les
 résultats suivants:
 a) partie pratique intégrée/CFC:
 - branche 1
@@ -591,7 +591,7 @@ c) branches MPC:
 - allemand
 italien
 
-14)
+15)
 
 examen écrit et oral et note
 d'école
@@ -599,6 +599,16 @@ ou
 
 examen écrit et oral et note
 d'école
+
+er
+
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
+7
+
+414.110.15.1
+
+Note d'école
 
 - anglais
 
@@ -616,15 +626,6 @@ examen oral et note d'école
 - mathématiques
 
 examen écrit et note d'école
-er
-
-Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
-
-7
-
-414.110.15.1
-
-Note d'école
 
 - gestion financière
 
@@ -701,34 +702,29 @@ candidats libres. Ils sont soumis à une finance d'études facturée au prorata 
 cours fréquentés et à une taxe d'examen.
 Fraude
 
+8
+
 Art. 37 En cas d'absence injustifiée, d'indiscipline, de manquements graves
 durant l'examen (tels que fraude ou tentative de fraude), les candidats sont
 exclus de la procédure de qualification. Le renvoi est considéré comme un
 échec. Les candidats ne peuvent se prévaloir d'aucun acquis pour la session
 d'examen en cours.
 
+414.110.15.1
 Note de CFC et
 MPC
 
-Art. 3815) Dans chaque branche, la note finale du certificat est établie comme
+Art. 3816) Dans chaque branche, la note finale du certificat est établie comme
 suit:
 a) partie pratique intégrée/CFC:
 - branche 1
 STA
 
-15)
-
-8
-
 moyenne arrondie au
 dixième de l'évaluation
 de 2e et 3e année de
-er
-
-Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
-
-414.110.15.1
 formation
+
 - branche 2
 
 UF
@@ -830,8 +826,19 @@ allemand ou italien
 
 moyenne arrondie au
 dixième de la note
-d'examen et d'école
 
+c) branches MPC:
+
+16)
+
+er
+
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
+9
+
+414.110.15.1
+d'examen et d'école
 anglais
 
 moyenne arrondie au
@@ -842,18 +849,14 @@ EED
 
 note d'école
 
-c) branches MPC:
-
 histoire et
 politiques
 
 institutions moyenne arrondie au
 dixième de la note
 d'examen et de la note
-9
-
-414.110.15.1
 d'école
+
 mathématiques
 
 moyenne arrondie au
@@ -914,10 +917,19 @@ maturité
 
 La moyenne est calculée sur toutes les branches de maturité.
 
-Art. 4216) 1Pour obtenir la MPC, les candidats doivent remplir les conditions
+Art. 4217) 1Pour obtenir la MPC, les candidats doivent remplir les conditions
 cumulatives suivantes:
 a) remplir les conditions d'obtention du CFC;
 b) et obtenir dans les branches de MPC:
+17)
+
+10
+
+er
+
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
+414.110.15.1
 – une moyenne générale égale ou supérieure à 4.0 et
 – pas plus de deux moyennes de branches inférieures à 4.0 et
 – la somme des écarts entre les moyennes de branche insuffisantes et la
@@ -929,15 +941,6 @@ branches géographie socio-économique ou sciences expérimentales, mais
 supérieure ou égale à 3.0, est admise. La somme des écarts entre les
 moyennes de branche insuffisantes et la note 4.0 doit être inférieure ou égale
 à 2.0.
-16)
-
-10
-
-er
-
-Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
-
-414.110.15.1
 Mention
 
 Art. 43 La mention "Très bien" est décernée aux candidats obtenant la
@@ -1005,21 +1008,13 @@ n'est pas prise en compte.
 
 Lorsque l'examen doit être répété dans les branches du domaine
 complémentaire, un examen doit être passé. Seule la note d'examen compte.
-Art. 46a17) 1En cas de répétition de l'année, les résultats des examens
+Art. 46a18) 1En cas de répétition de l'année, les résultats des examens
 anticipés restent acquis.
 2
 
 En cas de résultat insuffisant, l'élève peut répéter l'examen, mais cela compte
 comme seconde présentation.
-Diplôme
-international de
-langue
-
-Art. 47 Les élèves qui sont titulaires d'un diplôme international de langue
-reconnu et obtenu avant ou durant la formation peuvent être dispensés de
-cours et/ou d'examen final s'ils respectent les directives du département.
-
-17)
+18)
 
 er
 
@@ -1028,13 +1023,21 @@ Introduit par A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2
 11
 
 414.110.15.1
+Diplôme
+international de
+langue
+
+Art. 47 Les élèves qui sont titulaires d'un diplôme international de langue
+reconnu et obtenu avant ou durant la formation peuvent être dispensés de
+cours et/ou d'examen final s'ils respectent les directives du département.
+
 CHAPITRE 7
 Dispositions finales
 Recours
 
 Art. 48 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du département, selon la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197918).
+et la juridiction administratives (LPJA), du 27 juin 197919).
 
 Entrée en vigueur
 
@@ -1048,7 +1051,7 @@ Recueil systématique de la législation neuchâteloise.
 Les élèves ayant débuté leur formation en août 2010 restent soumis à l'ancien
 règlement.
 
-18)
+19)
 
 12
 
