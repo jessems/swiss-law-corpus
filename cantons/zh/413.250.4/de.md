@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.4"
 title: "Reglement für die Aufnahme in die Fachmittelschulen"
 lang: "de"
-version: "2012-08-20"
-source: "https://zh.odat.ch/cc/413.250.4-078.html"
+version: "2014-08-18"
+source: "https://zh.odat.ch/cc/413.250.4-086.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23449"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,11 +22,11 @@ beschliesst:
 
 # A. Allgemeine Bestimmungen
 
-###### § 1 Vorbildung – Zulassung
+###### § 1 Vorbildung
 
 <sup>1</sup> Der Eintritt in die 1. Klasse der Fachmittelschule setzt den Besuch der 3. Klasse (11. Schuljahr) der zürcherischen Sekundarstufe oder eine gleichwertige Ausbildung voraus.
 
-<sup>2</sup> Es werden Schüler zu den Aufnahmeprüfungen zugelassen, die zum Zeitpunkt der Anmeldung die Abteilung A der Sekundarstufe besuchen und, sofern bei einem oder mehreren Prüfungsfächern Anforderungsstufen vorgesehen sind, in den Anforderungsstufen I oder II unterrichtet werden.
+<sup>2</sup> Es werden Schüler zu den Aufnahmeprüfungen zugelassen, die zum Zeitpunkt der Anmeldung die Abteilungen A oder B der Sekundarstufe besuchen.[^4]
 
 ###### § 1a
 
@@ -38,7 +38,7 @@ beschliesst:
 
 ###### § 3 Prüfungstermine
 
-<sup>1</sup> Die ordentlichen Aufnahmeprüfungen finden im 2. Semester des Schuljahres statt.[^4]
+<sup>1</sup> Die ordentlichen Aufnahmeprüfungen finden im 2. Semester des Schuljahres statt.[^5]
 
 <sup>2</sup> Ausserordentliche Prüfungen können auf jedes Semesterende angesetzt werden, wenn besondere Gründe vorliegen (z.B. Wechsel des Wohnortes).
 
@@ -56,7 +56,7 @@ Die Prüfungen sind nicht öffentlich.
 
 # B. Aufnahme in die 1. Klasse
 
-###### § 6[^4] Anforderungen
+###### § 6[^5] Anforderungen
 
 Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das vom Bildungsrat erlassene Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.
 
@@ -64,16 +64,16 @@ Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Le
 
 Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
 
-###### § 8 Schriftliche Prüfung
+###### § 8[^4] Schriftliche Prüfung
 
-<sup>1</sup> Die schriftliche Prüfung verteilt sich auf zwei Tage. Sie umfasst folgende Teile:
+<sup>1</sup> Die schriftliche Prüfung findet verteilt auf zwei Tage statt. Sie umfasst folgende Teile:
 
 | Deutsch: | Verfassen eines Textes Textverständnis und Sprachbetrachtung | 90 Minuten 45 Minuten |
 |---|---|---|
-| Französisch: | Textverständnis, Schreiben, Sprachbetrachtung | 90 Minuten |
+| Französisch: | Textverständnis, Schreiben, Sprachbetrachtung | 60 Minuten |
 | Mathematik: | Arithmetik/Algebra und Geometrie | 90 Minuten |
 
-<sup>2</sup> Die schriftlichen Prüfungsaufgaben werden durch Fachausschüsse von Mittelschullehrern gestellt und mit Sekundarlehrern besprochen. Die mit der Prüfung beauftragten Lehrer stellen gemeinsame Bewertungsrichtlinien auf. Die schriftliche Leistung wird von Mittelschullehrern bewertet; Sekundarlehrer wirken dabei als Experten mit.
+<sup>2</sup> Die Prüfungsaufgaben und die Bewertungsrichtlinien werden durch Fachkommissionen erstellt, die aus Mittelschul- und Sekundarlehrpersonen zusammengesetzt sind. Die Leistung wird von Mittelschullehrpersonen bewertet, Sekundarlehrpersonen wirken als Experten mit.
 
 ###### § 9 Mündliche Prüfung
 
@@ -81,48 +81,21 @@ Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
 
 <sup>2</sup> Die mündliche Prüfung wird in jedem Fach von einem Mittelschullehrer und einem Sekundarlehrer gemeinsam abgenommen.
 
-###### § 10 Prüfungsnote Schriftlich – Mündlich – Allgemein
+###### § 10[^4] Prüfungsnoten
 
-<sup>1</sup> Die Note der schriftlichen Prüfung ist das Mittel aus den Noten in Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Deutsch hat die Note für den verfassten Text doppeltes, die Note für Textverständnis und Sprachbetrachtung einfaches Gewicht.
+<sup>1</sup> Die Noten der einzelnen Prüfungsteile gemäss §§ 8 Abs. 1 und 9 Abs. 1 werden in ganzen, halben oder Viertelnoten ausgedrückt.
 
-<sup>2</sup> Die Note der mündlichen Prüfung ist das Mittel aus den Noten in allen drei Fächern.
+<sup>2</sup> Die Note der schriftlichen Prüfung setzt sich aus den Noten der drei Prüfungsteile zusammen mit folgender Gewichtung: Mathematik 40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen ausgedrückt. Zur Ermittlung der schriftlichen Note im Fach Deutsch haben die Noten für den verfassten Text sowie für Textverständnis und Sprachbetrachtung je hälftiges Gewicht. Die Note im Fach Deutsch wird in zwei Dezimalstellen ausgedrückt.
 
-<sup>3</sup> Die Fachnoten werden in ganzen, halben oder Viertelnoten ausgedrückt. Setzt sich eine Fachnote aus mehreren Teilfachnoten zusammen, so werden diese ebenfalls in ganzen, halben oder Viertelnoten ausgedrückt. Ergeben die Teilfachnoten ein Fachnotenmittel, das zwischen zwei Viertelnoten liegt, so wird zur näherliegenden Viertelnote auf- bzw. abgerundet; liegt das Fachnotenmittel genau in der Mitte, so ist aufzurunden.
+<sup>3</sup> Die Note der mündlichen Prüfung setzt sich aus den Noten in den einzelnen Fächern zusammen mit folgender Gewichtung: Mathematik 40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen ausgedrückt.
 
-###### § 11 Erfahrungsnote
+§§ 11 und 12.[^6]
 
-<sup>1</sup> Für den Entscheid über die Aufnahme werden bei Kandidaten aus einer öffentlichen zürcherischen Sekundarstufe oder einer entsprechenden ausserkantonalen öffentlichen Schule Erfahrungsnoten in den drei Prüfungsfächern berücksichtigt, wenn die Kandidaten im Zeitpunkt der Anmeldung:
+###### § 13[^4] Aufnahmeentscheid
 
-- a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen besuchen,
-- b. die Abteilung A der Sekundarstufe sowie in allen drei Prüfungsfächern Anforderungsstufen und davon mindestens zwei Prüfungsfächer in der Anforderungsstufe I besuchen,
-- c. die Abteilung A der Sekundarstufe und in zwei Prüfungsfächern Anforderungsstufen und davon mindestens in einem Prüfungsfach die Anforderungsstufe I besuchen,
-- d. die Abteilung A der Sekundarstufe und in einem Prüfungsfach die Anforderungsstufe und in diesem Fach die Anforderungsstufe I besuchen.
+<sup>1</sup> Wer in der schriftlichen Prüfung eine Note von mindestens 4 erreicht, wird aufgenommen, wer eine solche von weniger als 3,75 erreicht, wird abgewiesen. Die übrigen Kandidaten müssen die mündliche Prüfung ablegen.
 
-<sup>2</sup> Die Erfahrungsnoten gemäss Abs. 1 werden nur berücksichtigt, wenn die Kandidaten das Fach Geometrie besucht haben.
-
-<sup>3</sup>
-
-*Zeugnis Einreichungsfrist*
-
-Massgebend ist das letzte reguläre Zeugnis.
-
-<sup>4</sup> Die Eltern sorgen dafür, dass die entsprechende Kantonsschule das Zeugnis mit der Anmeldung erhält.
-
-*Berechnung*
-
-<sup>5</sup> Als Erfahrungsnote gilt das Mittel aus den Noten in Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik zählt die Note für Arithmetik/Algebra doppelt, die Note für Geometrie einfach.
-
-###### § 12 Entscheid mit Erfahrungsnote
-
-<sup>1</sup> Die Aufnahmeprüfung gilt als bestanden, wenn der Durchschnitt aus der schriftlichen Prüfungsnote und der Erfahrungsnote mindestens 4,25 beträgt. Wer den Durchschnitt 4 nicht erreicht, wird abgewiesen. Die übrigen Kandidaten haben in allen drei Fächern eine mündliche Prüfung abzulegen.
-
-<sup>2</sup> Nach der mündlichen Prüfung gilt die Aufnahmeprüfung als bestanden, wenn der Durchschnitt aus der Prüfungsnote (Mittel aus der schriftlichen und der mündlichen Prüfungsnote) und der Erfahrungsnote mindestens 4,25 ergibt. Kandidaten, die diesen Durchschnitt nicht erreichen, werden abgewiesen.
-
-###### § 13 Entscheid ohne Erfahrungsnote
-
-<sup>1</sup> Bei Kandidaten, deren Erfahrungsnote gemäss § 11 nicht berücksichtigt werden kann, entscheidet allein das Prüfungsergebnis. Eine schriftliche Prüfungsnote von mindestens 4 berechtigt zur Aufnahme, eine schriftliche Prüfungsnote unter 3,5 führt zur Abweisung. Alle übrigen Kandidaten haben in allen drei Fächern eine mündliche Prüfung abzulegen.
-
-<sup>2</sup> Nach der mündlichen Prüfung werden Kandidaten aufgenommen, bei denen das Mittel aus der schriftlichen und der mündlichen Prüfungsnote mindestens 4 ergibt; die übrigen Kandidaten werden abgewiesen.
+<sup>2</sup> Wer in der mündlichen Prüfung eine Note von mindestens 4 erreicht, wird aufgenommen. Die übrigen Kandidaten werden abgewiesen.
 
 ###### § 13a Berufsmaturitätslehrgänge
 
@@ -140,13 +113,13 @@ Schüler, welche die Aufnahmeprüfung bestanden haben, erfüllen gleichzeitig di
 
 Die übrigen Mittelschüler haben sich den gleichen Bedingungen zu unterziehen wie die Kandidaten gemäss § 13.
 
-###### § 16 Doppelanmeldung und Nachprüfung
+###### § 16[^4] Doppelanmeldung und Nachprüfung
 
-Schüler, welche sich sowohl an eine Maturitätsschule als auch an eine Fachmittelschule anmelden, legen zuerst die Aufnahmeprüfung an der Maturitätsschule ab. Sie werden, wenn das Prüfungsergebnis mindestens 3,75 (ohne Erfahrungsnote 3,25) beträgt, an der Fachmittelschule zu einer Nachprüfung zugelassen.
+Schüler, die sich an eine Maturitätsschule und an eine Fachmittelschule anmelden, legen zuerst die Aufnahmeprüfung an der Maturitätsschule ab. Erreichen sie in der schriftlichen Prüfung eine Note von mindestens 3,25, werden sie an der Fachmittelschule zu einer Nachprüfung zugelassen.
 
 ###### § 17 Probezeit
 
-<sup>1</sup> Die Aufnahme in die 1. Klasse erfolgt für eine Probezeit von einem Semester. Nach Ablauf der Probezeit entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.[^5]
+<sup>1</sup> Die Aufnahme in die 1. Klasse erfolgt für eine Probezeit von einem Semester. Nach Ablauf der Probezeit entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.[^7]
 
 <sup>2</sup> Schüler, welche die Aufnahmeprüfung, nicht aber die Probezeit bestanden haben, werden im darauffolgenden Jahr prüfungsfrei wieder in die Probezeit aufgenommen, sofern sie die Altersgrenze gemäss § 2 nicht überschritten haben.
 
@@ -211,7 +184,7 @@ Die Schulleitung ist berechtigt, Schüler in besonderen Fällen ohne Prüfung f�
 
 ###### § 25 Gültigkeit
 
-Das vorliegende Reglement ersetzt das Reglement für die Aufnahmeprüfungen der kantonalen Diplommittelschulen vom 19. Oktober 1976. Es tritt auf den 1. Januar 1987[^6] in Kraft.
+Das vorliegende Reglement ersetzt das Reglement für die Aufnahmeprüfungen der kantonalen Diplommittelschulen vom 19. Oktober 1976. Es tritt auf den 1. Januar 1987[^8] in Kraft.
 
 ###### § 26 Übergangsbestimmung
 
@@ -220,6 +193,8 @@ Bei Kandidaten, welche die Aufnahmeprüfung für den Eintritt in das Schuljahr 2
 [^1]: OS 65, 93; Begründung siehe ABl 2010, 118.
 [^2]: Inkrafttreten: 1. März 2010.
 [^3]: LS 413.21.
-[^4]: Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 572; ABl 2011, 1952). In Kraft seit 22. August 2011.
-[^5]: Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 146; ABl 2012, 289). In Kraft seit 20. August 2012.
-[^6]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 22. April 1986.
+[^4]: Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 146; ABl 2012, 289). In Kraft seit 18. August 2014.
+[^5]: Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 572; ABl 2011, 1952). In Kraft seit 22. August 2011.
+[^6]: Aufgehoben durch RRB vom 8. Februar 2012 (OS 67, 146; ABl 2012, 289). In Kraft seit 18. August 2014.
+[^7]: Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 146; ABl 2012, 289). In Kraft seit 20. August 2012.
+[^8]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 22. April 1986.
