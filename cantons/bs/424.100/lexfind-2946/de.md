@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "424.100"
 title: "Verordnung über die Berufsmaturität"
 lang: "de"
-version: "2010-08-09"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/424.100/versions/2817/show_as_json"
+version: "2014-08-18"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/424.100/versions/3021/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2946"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Berufsmaturität
 
 (Berufsmaturitätsverordnung)
 
-Vom 1. Februar 2011 (Stand 9. August 2010)
+Vom 1. Februar 2011 (Stand 18. August 2014)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -60,7 +60,7 @@ beschliesst:
 <sup>3</sup> Prüfungsfrei aufgenommen werden Kandidatinnen und Kandidaten, welche
 
 - a) die Bedingungen für einen prüfungsfreien Übertritt in die dritte Klasse eines baselstädtischen Gymnasiums erfüllen;
-- b) im Januarzeugnis vor dem Austritt aus dem E-Zug der Weiterbildungsschule in den Fächern Deutsch und Mathematik und dem ungerundeten Durchschnitt aus den Fächern Französisch und Englisch eine Notensumme von mindestens 16.5 ausweisen;
+- b) \* im Januarzeugnis vor dem Austritt aus dem E-Zug der Weiterbildungsschule in den Fächern Deutsch und Mathematik und dem ungerundeten Durchschnitt aus den Fächern Französisch und Englisch eine Notensumme von mindestens 15 ausweisen;
 - c) über einen Abschluss der FMS verfügen;
 - d) über eine gleichwertige Vorbildung verfügen.
 
@@ -286,12 +286,14 @@ KB 05.02.2011
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 01.02.2011 | 09.08.2010 | Erlass | Erstfassung | KB 05.02.2011 |
+| 24.09.2013 | 18.08.2014 | § 3 Abs. 3, lit. b) | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.02.2011 | 09.08.2010 | Erstfassung | KB 05.02.2011 |
+| § 3 Abs. 3, lit. b) | 24.09.2013 | 18.08.2014 | geändert | - |
 
 [^1]: SG 420.200.
 [^2]: SR 412.103.1.
