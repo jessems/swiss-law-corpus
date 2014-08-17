@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "101.000"
 title: "Verfassung für den Eidgenössischen Stand Appenzell I. Rh."
 lang: "de"
-version: "2014-04-27"
-source: "https://www.lexfind.ch/tolv/4214/de"
+version: "2014-08-18"
+source: "https://www.lexfind.ch/tolv/4222/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1209"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – August 2014
 1
 
 101.000
@@ -19,59 +19,10 @@ für den Eidgenössischen Stand
 Appenzell I. Rh.
 Von der ausserordentlichen Landsgemeinde1 am 24. Wintermonat
 1872 angenommen.2
-1 LdsgB vom 24. November 1872. BBl 1872 III 842; SR 131.224.2.
-2 Mit Revisionen vom
-25. April 1880 (Art. 28 und 33), Gewährleistungsbeschluss vom 21. Dezember 1880 (BBl 1880 III
-640);
-29. April 1883 (Art. 30, 32, 33, 38, 41 und 44), Gewährleistungsbeschluss vom 3. Juli 1883 (BBl
-1883 III 17);
-24. April 1892 (Art. 28), Gewährleistungsbeschluss vom 25. März 1893 (BBl 1893 I 261);
-28. April 1895 (Art. 20bis und 28), Gewährleistungsbeschluss vom 22. Juni 1895 (BBl 1895 III 147);
-25. April 1909 (Art. 41bis), Gewährleistungsbeschluss vom 28. Mai 1909 (BBl 1909 III 694);
-30. April 1911 (Art. 30);
-12. Oktober 1919 (Art. 9)
-27. April 1941 (Art. 27, 38, 39, 40, 41, 42 und 43), Gewährleistungsbeschluss vom 30. September
-1941 (BBl 1941 505);
-28. April 1946 (Art. 18), Gewährleistungsbeschluss vom 28. Juni 1946 (BBl 1946 II 704);
-24. April 1949 (Art. 6, 28, 30, 33, 38, 39, 40, 41, 42, 43, 44 und 45), Gewährleistungsbeschluss vom
-29. September 1949 (BBl 1949 II 587, 353);
-24. April 1960 (Art. 4), Gewährleistungsbeschluss vom 29. Juni 1960 (BBl 1960 II 4, 224);
-24. April 1966 (Art. 1 und 7), Gewährleistungsbeschluss vom 6. Oktober 1966 (BBl 1966 II 471,
-325);
-30. April 1967 (Art. 46), Gewährleistungsbeschluss vom 21. Dezember 1967 (BBl 1967 II 1353; 1968
-I 29);
-25. April 1971 (Art. 16), Gewährleistungsbeschluss vom 16. Dezember 1971 (BBl 1971 II 1227,
-2014);
-30. April 1972 (Art. 33 und 36), Gewährleistungsbeschluss vom 21. Juni 1973 (BBl 1973 I 1728);
-29. April 1973 (Art. 40), Gewährleistungsbeschluss vom 11. Dezember 1973 (BBl 1973 II 601, 1364);
-25. April 1976 (Art. 7), Gewährleistungsbeschluss vom 17. Dezember 1976 (BBl 1976 II 1021, 1547);
-29. April 1979 (Art. 7, 16, 33 und 46), Gewährleistungsbeschluss vom 13. Dezember 1979 (BBl 1979
-III 854, 1153);
-25. April 1982 (Art. 7, 23 und 48), Gewährleistungsbeschluss vom 16. Dezember 1982 (BBl 1982 III
-765, 1150);
-27. April 1986 (Art. 40 und 43), Gewährleistungsbeschluss vom 18. Juni 1987 (BBl 1987 I 1, 1987 II
-964);
-26. April 1992 (Art. 7ter, 16, 30 und 40), Gewährleistungsbeschluss vom 14. Dezember 1993 (BBl
-1993 II 180; 1993 IV 599);
-25. April 1993 (Art. 13, 21 und Üb.), Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1993 IV 465;
-1994 III 319);
-24. April 1994 (Art. 11, 18, 20, 22, 23, 24, 25, 26, 27, 28, 29, 29bis, 30, 32, 33, 36 und 44), Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 I 969; 1995 III 567);
-30. April 1995 (Art. 7ter, 10, 20, 30, 31, 33, 37 und Üb.), Gewährleistungsbeschluss vom 16. September 1996 (BBl 1996 I 1301; 1996 IV 864);
-26. April 1998 (Art. 40, 41 und 42), (Inkrafttreten: 26. April 1999), Gewährleistungsbeschluss vom
-20. März 2001 (BBl 2001 1374);
-30. April 2000 (Art. 2 Abs. 3), Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374);
-29. April 2001 (Art. 37 Ziff. 2), Gewährleistungsbeschluss vom 23. September 2002 (BBl 2002 6596);
-
-Gesetzessammlung Appenzell I. Rh. – April 2014
-
-101.000
-
-2
-
 I. Abschnitt
 
 Allgemeine Bestimmungen
-Art. 11
+Art. 13
 1
 
 Die Verfassung ist diejenige eines Volksstaates und Bundesgliedes der schweizerischen Eidgenossenschaft. Die Staatsgewalt ruht wesentlich im Volke und wird von
@@ -86,7 +37,7 @@ Bei allen Volks- und Ratsabstimmungen entscheidet die absolute Mehrheit der
 Stimmenden. Den Bezirken und Gemeinden steht es frei, die offene Abstimmung
 an der Gemeindeversammlung durch geheime Abstimmung an der Urne zu ersetzen. Der Entscheid über die Einführung der Urnenabstimmung hat im geheimen
 Verfahren zu erfolgen. Der Grosse Rat regelt das Erforderliche durch Verordnung.
-Art. 22
+Art. 24
 1
 
 Durch die Verfassung ist grundsätzlich volle Freiheit anerkannt, und es sind folgende Rechte von selbst gewährleistet: die Gleichheit der Bürger und Gleichberechtigten vor dem Gesetze und die persönliche Freiheit; ferner nach Massgabe der
@@ -96,33 +47,22 @@ des Hausrechtes ausgesprochen.
 2
 
 Die Freiheit des Handels, des Verkehrs und der Gewerbe ist nach Inhalt der einschlagenden Bestimmungen gesichert.
-28. April 2002 (Art. 7ter Abs. 1), Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887);
-27. April 2003 (Art. 11 Abs. 2 und formelle Bereinigung), Gewährleistungsbeschlüsse vom 10. März
-2004 (Art. 11) (BBI 2004 1393) und 14. März 2005 (Bereinigung) (BBl 2005 2355);
-25. April 2004 (Art. 12 Abs. 1, Art. 47 Abs. 2), Gewährleistungsbeschluss vom 14. März 2005 (BBl
-2005 2355);
-24. April 2005 (Art. 29bis, 33, 39 und Üb.), Gewährleistungsbeschluss vom 12 Juni 2006 (BBl 2006
-6127);
-30. April 2006 (Art. 30 Abs. 9), Gewährleistungsbeschluss vom 18. Juni 2007 (BBI 2007 4933);
-29. April 2007 (Art. 19 Abs. 3, Art. 27 Abs. 2, Art. 30 Abs. 9, Art. 33 Abs. 8 und Art. 46 Abs. 3). Gewährleistungsbeschluss vom 6. März 2008 (BBI 2008 2493);
-27. April 2008 (Art. 46 Abs. 6), Gewährleistungsbeschluss vom 28. Mai 2009 (BBI 2009 4801);
-25. April 2010 (Art. 30 Abs. 3), Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617);
-01. Mai 2011 (Art. 22 und Üb.), Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617);
-29. April 2012 (Art. 33 und Üb.), Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619);
-28. April 2013 (Art. 1, 27 und 29).
-27. April 2014 (Art. 7ter).
-1 Abgeändert durch LdsgB vom 24. April 1966 (Abs. 3) und LdsgB vom 28. April 2013 (Abs. 3).
-2 Eingefügt (Abs. 3) durch LdsgB vom 30. April 2000.
-
-Gesetzessammlung Appenzell I. Rh. – April 2014
-3
-
-101.000
-
 3
 
 Das Lotteriemonopol steht, soweit es nicht von Bundesrechts wegen eingeschränkt
 ist, dem Kanton zu.
+
+1 LdsgB vom 24. November 1872. BBl 1872 III 842; SR 131.224.2.
+2 Liste der Revisionen am Schluss des Erlasses.
+3 Abgeändert durch LdsgB vom 24. April 1966 (Abs. 3) und LdsgB vom 28. April 2013 (Abs. 3).
+4 Eingefügt (Abs. 3) durch LdsgB vom 30. April 2000.
+
+Gesetzessammlung Appenzell I. Rh. – August 2014
+
+101.000
+
+2
+
 Art. 31
 Die römisch-katholische und die evangelisch-reformierte Kirche sind als Körperschaften öffentlichen Rechts anerkannt. Sie regeln ihre inneren Angelegenheiten
 selbstständig.
@@ -160,6 +100,7 @@ Es ist den Parteien unbenommen, in beidseitigem Einverständnis für den Entsche
 Art.75
 Alle Kantonseinwohner, sowie Genossenschaften und Ortskreise haben das Recht,
 an die Orts- und Kantonsbehörden ihre Wünsche und Verlangen zu stellen.
+
 1 Neue Fassung durch LdsgB vom 27. April 2003.
 2 Abgeändert durch LdsgB vom 24. April 1960.
 3 Abgeändert (Abs. 2) und aufgehoben (Abs. 3) durch LdsgB vom 27. April 2003.
@@ -167,13 +108,12 @@ an die Orts- und Kantonsbehörden ihre Wünsche und Verlangen zu stellen.
 5 Ergänzt durch LdsgB vom 24. April 1966 (Art. 7ter Abs. 2–5), LdsgB vom 25. April 1976 (Art. 7ter
 Abs. 6) und LdsgB vom 29. April 1979 (Art. 7ter Abs. 1). Revision durch LdsgB vom 25. April 1982;
 Abs. 1 bzw. neu Art. 7 keine Änderung; Abs. 2 aufgehoben, neue Fassung Art. 7bis Abs. 3–8; neue
-Art. Nr. Art. 7ter Abs. 1–6 keine Änderung.
+Art. Nr. Art. 7ter Abs. 1-6 keine Änderung.
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – August 2014
+3
 
 101.000
-
-4
 
 Art. 7bis1
 1
@@ -220,10 +160,11 @@ Grossen Rates geregelt werden.
 
 1 siehe Fussnote zu Art. 7.
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
-5
+Gesetzessammlung Appenzell I. Rh. – August 2014
 
 101.000
+
+4
 
 Art. 7ter1
 1
@@ -273,11 +214,10 @@ Abgeändert (Abs. 1 und 2) durch LdsgB vom 27. April 2014.
 3 Aufgehoben (Abs. 1) und abgeändert (Abs. 2) durch LdsgB vom 30. April 1995 (Inkrafttreten:
 1. Januar 1997).
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – August 2014
+5
 
 101.000
-
-6
 
 4
 
@@ -319,10 +259,11 @@ Appenzell ist der Hauptort des Kantons und als solcher Sitz der Kantonsbehörden
 2 Abgeändert durch LdsgB vom 27. April 2003 und 25. April 2004 (Abs. 1).
 3 Abgeändert durch LdsgB vom 25. April 1993.
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
-7
+Gesetzessammlung Appenzell I. Rh. – August 2014
 
 101.000
+
+6
 
 III. Abschnitt
 
@@ -362,11 +303,10 @@ Rechte im Kanton gestützt auf Art. 16 KV in Verbindung mit den Art. 8 Abs. 3 un
 2 Ergänzt durch LdsgB vom 28. April 1946. Abgeändert (Abs. 2) durch LdsgB vom 24. April 1994 und
 LdsgB vom 27. April 2003 (Abs. 1 und 3).
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – August 2014
+7
 
 101.000
-
-8
 
 IV. Abschnitt
 
@@ -412,10 +352,11 @@ LdsgB vom 30. April 1995 (Inkrafttreten gemäss Art. 2 Abs. 3 Üb.).
 3 Neue Fassung durch LdsgB vom 27. April 2003.
 4 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
-9
+Gesetzessammlung Appenzell I. Rh. – August 2014
 
 101.000
+
+8
 
 V. Abschnitt
 
@@ -463,11 +404,10 @@ LdsgB vom 1. Mai 2011.
 (Inkrafttreten: 30. April 1995).
 3 Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – August 2014
+9
 
 101.000
-
-10
 
 2
 
@@ -520,10 +460,11 @@ vorgesehenen Fällen.
 LdsgB vom 29. April 2007. Abgeändert (Abs. 3) durch LdsgB vom 28. April 2013.
 4 Abgeändert durch LdsgB vom 24. April 1949. Ergänzt durch LdsgB vom 24. April 1892. Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
-11
+Gesetzessammlung Appenzell I. Rh. – August 2014
 
 101.000
+
+10
 
 2
 
@@ -586,11 +527,10 @@ und 7 - 10) durch LdsgB vom 27. April 2003. Neue Fassung (Abs. 9) durch LdsgB vo
 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert durch LdsgB vom 29. April 2007. Abgeändert
 (Abs. 3) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – August 2014
+11
 
 101.000
-
-12
 
 3
 
@@ -639,10 +579,11 @@ Zur gültigen Beschlussfassung ist die Anwesenheit von vier Mitgliedern erforder
 
 1 Abgeändert (Abs. 1) durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
-13
+Gesetzessammlung Appenzell I. Rh. – August 2014
 
 101.000
+
+12
 
 c) Der Landammann
 Art. 321
@@ -698,11 +639,10 @@ mit Abs. 7 durch LdsgB vom 30. April 1995. Abgeändert (Abs. 1) durch LdsgB vom 
 Abgeändert (Abs. 3) durch LdsgB vom 24. April 2005. Eingefügt (Abs. 8) durch LdsgB vom 29. April
 2007. Abgeändert (Abs. 2, 3 und 7) durch LdsgB vom 29. April 2012.
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – August 2014
+13
 
 101.000
-
-14
 
 7
 
@@ -737,10 +677,11 @@ sind die Mitglieder der Standeskommission, der Gerichte, sowie berufsmässige Pa
 2001 (Ziff. 2). Abgeändert durch LdsgB vom 27. April 2003.
 3 Ergänzt durch LdsgB vom 24. April 1949.
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
-15
+Gesetzessammlung Appenzell I. Rh. – August 2014
 
 101.000
+
+14
 
 teivertreter. Das Nähere über Organisation, Geschäftsführung und Funktion des
 Vermittlers als Organ der Rechtspflege wird durch die Gesetzgebung bestimmt.
@@ -793,11 +734,10 @@ können den Gerichten nicht angehören.
 5 Ergänzt durch LdsgB vom 29. April 1949. Neue Fassung (Abs. 2) durch LdsgB vom 24. April 1994
 (Inkrafttreten: 30. April 1995).
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – August 2014
+15
 
 101.000
-
-16
 
 Art. 451
 1
@@ -845,10 +785,11 @@ als vollberechtigte und in allen Rechten und Pflichten stehende Kirchgenossen an
 Aufgehoben (Abs. 4, zweiter Teilsatz) durch LdsgB vom 27. April 2003. Abgeändert (Abs. 3) durch
 LdsgB vom 29. April 2007. Abgeändert (Abs. 6) durch LdsgB vom 27. April 2008.
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
-17
+Gesetzessammlung Appenzell I. Rh. – August 2014
 
 101.000
+
+16
 
 Art. 471
 Den Kirchen- und Schulräten steht die Leitung der ihnen anheimgestellten Verwaltungen zu, besonders die gedeihliche Förderung der in diesen liegenden Zwecke.
@@ -895,11 +836,10 @@ gelten als aufgehoben, sofern sie am 1. Juli 1992 nicht darin enthalten waren.
 3 Abgeändert (Abs. 3) durch LdsgB vom 25. April 1993. Aufgehoben (Abs. 2 und 4) durch LdsgB vom
 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – August 2014
+17
 
 101.000
-
-18
 
 Art. 21
 1
@@ -914,17 +854,74 @@ das Ergebnis der eidgenössischen Volkszählung 2000.
 Die Standeskommission hebt Art. 2 der Übergangsbestimmungen nach Vollzug
 von Abs. 1 auf.
 Art. 32
-1
-
-Mit Annahme der Änderung von Art. 33 endet die Amtsdauer der gewählten Bezirksrichter; ausgenommen ist das amtsälteste Mitglied jedes Bezirks, für welches
-die Amtsdauer bis zur Neuwahl 2012 im betreffenden Bezirk fortdauert.
-2
-
-In den Bezirken wird 2012 im Verfahren nach Art. 33 je ein Mitglied für das Bezirksgericht gewählt. Gewählte Richter treten in allfällig laufende vierjährige Amtsdauern ein.
-3
-
-Die Standeskommission hebt diese Übergangsbestimmung nach erfolgtem Vollzug
-von Abs. 2 auf.
 
 1 Angefügt durch LdsgB vom 1. Mai 2011.
-2 Angefügt durch LdsgB vom 29. April 2012.
+2 Angefügt durch LdsgB vom 29. April 2012. Nach Vollzug aufgehoben durch StKB vom 18. August
+2014.
+
+Gesetzessammlung Appenzell I. Rh. – August 2014
+
+101.000
+
+18
+
+Revisionen der Verfassung für den Eidgenössischen Stand Appenzell I. Rh.
+25. April 1880 (Art. 28 und 33), Gewährleistungsbeschluss vom 21. Dezember 1880 (BBl 1880 III
+640);
+29. April 1883 (Art. 30, 32, 33, 38, 41 und 44), Gewährleistungsbeschluss vom 3. Juli 1883 (BBl 1883
+III 17);
+24. April 1892 (Art. 28), Gewährleistungsbeschluss vom 25. März 1893 (BBl 1893 I 261);
+28. April 1895 (Art. 20bis und 28), Gewährleistungsbeschluss vom 22. Juni 1895 (BBl 1895 III 147);
+25. April 1909 (Art. 41bis), Gewährleistungsbeschluss vom 28. Mai 1909 (BBl 1909 III 694);
+30. April 1911 (Art. 30);
+12. Oktober 1919 (Art. 9)
+27. April 1941 (Art. 27, 38, 39, 40, 41, 42 und 43), Gewährleistungsbeschluss vom 30. September
+1941 (BBl 1941 505);
+28. April 1946 (Art. 18), Gewährleistungsbeschluss vom 28. Juni 1946 (BBl 1946 II 704);
+24. April 1949 (Art. 6, 28, 30, 33, 38, 39, 40, 41, 42, 43, 44 und 45), Gewährleistungsbeschluss vom
+29. September 1949 (BBl 1949 II 587, 353);
+24. April 1960 (Art. 4), Gewährleistungsbeschluss vom 29. Juni 1960 (BBl 1960 II 4, 224);
+24. April 1966 (Art. 1 und 7), Gewährleistungsbeschluss vom 6. Oktober 1966 (BBl 1966 II 471, 325);
+30. April 1967 (Art. 46), Gewährleistungsbeschluss vom 21. Dezember 1967 (BBl 1967 II 1353; 1968 I
+29);
+25. April 1971 (Art. 16), Gewährleistungsbeschluss vom 16. Dezember 1971 (BBl 1971 II 1227, 2014);
+30. April 1972 (Art. 33 und 36), Gewährleistungsbeschluss vom 21. Juni 1973 (BBl 1973 I 1728);
+29. April 1973 (Art. 40), Gewährleistungsbeschluss vom 11. Dezember 1973 (BBl 1973 II 601, 1364);
+25. April 1976 (Art. 7), Gewährleistungsbeschluss vom 17. Dezember 1976 (BBl 1976 II 1021, 1547);
+29. April 1979 (Art. 7, 16, 33 und 46), Gewährleistungsbeschluss vom 13. Dezember 1979 (BBl 1979
+III 854, 1153);
+25. April 1982 (Art. 7, 23 und 48), Gewährleistungsbeschluss vom 16. Dezember 1982 (BBl 1982 III
+765, 1150);
+27. April 1986 (Art. 40 und 43), Gewährleistungsbeschluss vom 18. Juni 1987 (BBl 1987 I 1, 1987 II
+964);
+26. April 1992 (Art. 7ter, 16, 30 und 40), Gewährleistungsbeschluss vom 14. Dezember 1993 (BBl
+1993 II 180; 1993 IV 599);
+25. April 1993 (Art. 13, 21 und Üb.), Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1993 IV 465;
+1994 III 319);
+24. April 1994 (Art. 11, 18, 20, 22, 23, 24, 25, 26, 27, 28, 29, 29bis, 30, 32, 33, 36 und 44), Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 I 969; 1995 III 567);
+30. April 1995 (Art. 7ter, 10, 20, 30, 31, 33, 37 und Üb.), Gewährleistungsbeschluss vom 16. September 1996 (BBl 1996 I 1301; 1996 IV 864);
+26. April 1998 (Art. 40, 41 und 42), (Inkrafttreten: 26. April 1999), Gewährleistungsbeschluss vom
+20. März 2001 (BBl 2001 1374);
+30. April 2000 (Art. 2 Abs. 3), Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374);
+29. April 2001 (Art. 37 Ziff. 2), Gewährleistungsbeschluss vom 23. September 2002 (BBl 2002 6596);
+28. April 2002 (Art. 7ter Abs. 1), Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887);
+27. April 2003 (Art. 11 Abs. 2 und formelle Bereinigung), Gewährleistungsbeschlüsse vom 10. März
+2004 (Art. 11) (BBI 2004 1393) und 14. März 2005 (Bereinigung) (BBl 2005 2355);
+
+Gesetzessammlung Appenzell I. Rh. – August 2014
+19
+
+101.000
+
+25. April 2004 (Art. 12 Abs. 1, Art. 47 Abs. 2), Gewährleistungsbeschluss vom 14. März 2005 (BBl
+2005 2355);
+24. April 2005 (Art. 29bis, 33, 39 und Üb.), Gewährleistungsbeschluss vom 12 Juni 2006 (BBl 2006
+6127);
+30. April 2006 (Art. 30 Abs. 9), Gewährleistungsbeschluss vom 18. Juni 2007 (BBI 2007 4933);
+29. April 2007 (Art. 19 Abs. 3, Art. 27 Abs. 2, Art. 30 Abs. 9, Art. 33 Abs. 8 und Art. 46 Abs. 3). Gewährleistungsbeschluss vom 6. März 2008 (BBI 2008 2493);
+27. April 2008 (Art. 46 Abs. 6), Gewährleistungsbeschluss vom 28. Mai 2009 (BBI 2009 4801);
+25. April 2010 (Art. 30 Abs. 3), Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617);
+01. Mai 2011 (Art. 22 und Üb.), Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617);
+29. April 2012 (Art. 33 und Üb.), Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619);
+28. April 2013 (Art. 1, 27 und 29);
+27. April 2014 (Art. 7ter). Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035)
