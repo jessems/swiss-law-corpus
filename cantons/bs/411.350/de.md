@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "411.350"
 title: "Verordnung für die Schulleitungen der Volksschulen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/20519/de"
+version: "2014-08-18"
+source: "https://www.lexfind.ch/tolv/20521/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4701"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Schulleitungen der Volksschule: Verordnung
 411.350
 
 Verordnung für die Schulleitungen der Volksschulen
-Vom 26. Juni 2012 (Stand 1. Januar 2013)
+Vom 26. Juni 2012 (Stand 18. August 2014)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 74 Abs. 2 lit. o des Schulgesetzes vom 4. April 1929 1),
 auf Antrag des Erziehungsrats,
@@ -28,8 +28,8 @@ Gegenstand und Geltungsbereich
 Diese Verordnung regelt die Aufgaben, die Kompetenzen und die
 Verantwortung der Schulleitungen der Volksschulen des Kantons Basel-Stadt sowie die Anstellung von deren Mitgliedern.
 2
-Für die von den Gemeinden geführten Schulen richten sich die personalrechtlichen Bestimmungen nach dem kommunalen Recht. Die
-§§ 11–15 und 17–21 sind nicht anwendbar.
+Für die von den Gemeinden geführten Schulen richten sich die personalrechtlichen Bestimmungen nach dem kommunalen Recht. Die §§
+11–15 und 17–21 sind nicht anwendbar.
 1
 
 § 2.
@@ -117,6 +117,7 @@ die Lernorganisation für Schülerinnen und Schüler
 mit besonderem Bildungsbedarf,
 dd)
 die Tagesstrukturen,
+ddbis) 2) den Einbezug der Schülerinnen und Schüler,
 de)
 die Kooperation mit den Erziehungsberechtigten,
 df)
@@ -133,38 +134,43 @@ die Gesundheitsförderung und Prävention und
 dj)
 die Schulbibliothek.
 2
-Das Leitbild wird von der Schulleitung und der Schulkonferenz gemeinsam beschlossen.
-3
-Die übrigen Teile des Schulprogramms werden von der Schulleitung
-erlassen. Bei deren Erarbeitung arbeitet die Schulkonferenz mit, bei
-der Hausordnung zusätzlich die Schülerschaft und die Hauswartung.
-4
-Das Schulprogramm wird jeweils für vier Jahre beschlossen.
+Das Leitbild wird von der Schulleitung und der Schulkonferenz
+gemeinsam beschlossen.
 1
 
+2)
+
 2
+
+§ 6 Abs. 1 lit. ddbis eingefügt durch § 20 Ziff. 1 der Schülerinnen- und Schülerverordnung vom 27. 5. 2014 (wirksam seit 18. 8. 2014, SG 410.120).
 
 Schulleitungen der Volksschule: Verordnung
 
 411.350
 
+Die übrigen Teile des Schulprogramms werden von der Schulleitung
+erlassen. Bei der Erarbeitung arbeitet die Schulkonferenz mit, beim
+Konzept für den Einbezug der Schülerinnen und Schüler und der
+Hausordnung zusätzlich die Schülerschaft, bei der Hausordnung zusätzlich die Hauswartung. 3)
+4
+Das Schulprogramm wird jeweils für vier Jahre beschlossen.
+5
 Die Schulleitung gibt der Volksschulleitung und, bei den von den
 Gemeinden geführten Schulen, zusätzlich der zuständigen Stelle der
 Gemeinden das Schulprogramm zur Kenntnis.
 6
 In den vom Kanton geführten Schulen müssen das Leitbild und die
 Hausordnung durch den Schulrat genehmigt werden.
-5
+3
 
 § 7.
 
 Standortbestimmung
 
-Alle vier Jahre nehmen die Schulleitung und die Schulkonferenz
-eine Standortbestimmung vor. Sie prüfen gemeinsam, ob die im
-Schulprogramm festgelegten Ziele erreicht wurden. Basierend auf
-dieser Standortbestimmung wird das Schulprogramm für die nächste
-Periode beschlossen. Das Vorgehen ist mit den Evaluationen zu koordinieren.
+Alle vier Jahre nehmen die Schulleitung und die Schulkonferenz eine
+Standortbestimmung vor. Sie prüfen gemeinsam, ob die im Schulprogramm festgelegten Ziele erreicht wurden. Basierend auf dieser
+Standortbestimmung wird das Schulprogramm für die nächste Periode
+beschlossen. Das Vorgehen ist mit den Evaluationen zu koordinieren.
 1
 
 III. Zuständigkeiten im pädagogischen, organisatorischen und
@@ -175,9 +181,7 @@ Zuständigkeiten im pädagogischen Bereich
 
 Die Schulleitung legt innerhalb der Bildungsziele, des Lehrplans und
 der Stundentafeln sowie des Leitbilds gemäss § 6 Abs. 1 lit. a die
-pädagogischen Schwerpunkte der Schule fest. Diese werden im Schulprogramm dargestellt. Im Rahmen dieser Vorgaben nehmen die
-Lehr- und Fachpersonen ihre pädagogische Verantwortung und ihre
-Handlungsräume in Anspruch.
+pädagogischen Schwerpunkte der Schule fest. Diese werden im Schulprogramm dargestellt. Im Rahmen dieser Vorgaben nehmen die Lehrund Fachpersonen ihre pädagogische Verantwortung und ihre Handlungsräume in Anspruch.
 1
 
 § 9.
@@ -199,13 +203,29 @@ e)
 Qualitätsmanagement;
 f)
 Schulbibliotheken;
+fbis) 4) Einbezug der Schülerinnen und Schüler;
 g)
 Kooperation mit den Erziehungsberechtigten;
-h)
-Kooperation mit anderen Institutionen;
-i)
-Vernetzung mit ausserschulischen Partnerinnen und Partnern.
 1
+
+3)
+
+4)
+
+§ 6 Abs. 3 in der Fassung von § 20 Ziff. 1 der Schülerinnen- und Schülerverordnung vom 27. 5. 2014 (wirksam seit 18. 8. 2014, SG 410.120).
+§ 9 lit. fbis eingefügt durch § 20 Ziff. 1 der Schülerinnen- und Schülerverord nung vom 27. 5. 2014 (wirksam seit 18. 8. 2014, SG 410.120).
+
+3
+
+411.350
+
+Behörden/Personal
+
+h)
+i)
+
+Kooperation mit anderen Institutionen;
+Vernetzung mit ausserschulischen Partnerinnen und Partnern.
 
 § 10.
 
@@ -216,16 +236,7 @@ der Betriebsmittel. Dazu gehören:
 a)
 das von der Volksschulleitung bzw. der zuständigen Stelle der
 Gemeinden zur Verfügung gestellte Lektionenbudget;
-1
-
-3
-
-411.350
-
-Behörden/Personal
-
 b)
-
 das von der Volksschulleitung bzw. der zuständigen Stelle der
 Gemeinden zur Verfügung gestellte Budget für die Entlastung und Entschädigung von Lehrpersonen;
 c)
@@ -246,6 +257,7 @@ i)
 individuelle Ressourcen für verstärkte Massnahmen.
 2
 Die Schulleitung ist gegenüber der Volksschulleitung bzw. der zuständigen Stelle der Gemeinden für die Einhaltung der Budgets verantwortlich.
+1
 
 IV. Zuständigkeiten im personellen Bereich
 § 11.
@@ -261,11 +273,20 @@ Der Führungsstil wahrt die folgenden Prinzipien: Partizipation, Kooperation, Tr
 Die Schulleitung hat insbesondere die folgenden Aufgaben:
 a)
 Sie trifft die Personalauswahl und ist Anstellungsbehörde.
-Eine neu zu besetzende Stelle oder eine Veränderung des
-Beschäftigungsgrads muss vor dem Entscheid von der Volksschulleitung freigegeben werden. Die Anstellung von Lehrund Fachpersonen muss von der Volksschulleitung genehmigt werden.
+Eine neu zu besetzende Stelle oder eine Veränderung des Beschäftigungsgrads muss vor dem Entscheid von der Volksschulleitung freigegeben werden. Die Anstellung von Lehrund Fachpersonen muss von der Volksschulleitung genehmigt
+werden.
 b)
 Sie fördert die Zusammenarbeit zwischen allen Mitarbeitenden der Schule.
+1
+
+4
+
+Schulleitungen der Volksschule: Verordnung
+
+411.350
+
 c)
+
 Sie legt im Rahmen des Anstellungsvertrags den Beschäftigungsumfang der Lehr- und Fachpersonen fest und teilt den
 Lehrpersonen die Lektionen, Fächer und Klassen zu. Sie
 kann die Präsenzzeit der Lehr- und Fachpersonen festlegen
@@ -275,16 +296,7 @@ d)
 Sie bestimmt die Verantwortlichen für die Pensenlegung, die
 Materialverwaltung, das Mentorat und die Schulbibliothek
 sowie Gesundheitsbeauftragte, Qualitätsbeauftragte und weitere besondere Aufgabenträgerinnen und -träger.
-1
-
-4
-
-Schulleitungen der Volksschule: Verordnung
-
-411.350
-
 e)
-
 Sie führt die Mitarbeitendengespräche (§§ 13–14) und besucht in regelmässigen Abständen den Unterricht der Lehrpersonen (§ 12) sowie die Förder- oder Betreuungsangebote
 der Fachpersonen.
 f)
@@ -316,6 +328,7 @@ Schulhauswartinnen und Schulhauswarte vor.
 Für schulbetriebliche und pädagogische Fragen ist die Schulleitung
 die vorgesetzte Stelle der Schulhauswartinnen und Schulhauswarte.
 § 12.
+1
 
 Unterrichtsbesuche bei Lehrpersonen
 
@@ -324,7 +337,15 @@ a)
 bei Stellenbewerberinnen und Stellenbewerbern nach Bedarf;
 b)
 bei Lehrpersonen mit befristeten Arbeitsverträgen mindestens ein Mal jährlich;
+
+5
+
+411.350
+
+Behörden/Personal
+
 c)
+
 bei Lehrpersonen mit unbefristeten Arbeitsverträgen mindestens ein Mal alle drei Jahre;
 d)
 auf Wunsch der Lehrpersonen.
@@ -334,21 +355,12 @@ Schulleitungsmitglied und die Lehrperson können vorgängig Beobachtungskriterie
 3
 Zur Beurteilung des Unterrichts können die Schulleitung oder die
 Lehrperson Unterrichtsexpertinnen und -experten beiziehen. Die Unterrichtsbeurteilung erfolgt aufgrund vorbesprochener Kriterien.
-1
-
-5
-
-411.350
-
-Behörden/Personal
-
+4
 Das Schulleitungsmitglied hält die Eindrücke des Unterrichtsbesuchs
 zuhanden der betreffenden Lehrperson schriftlich fest und bespricht
 diese mit ihr. Die Unterrichtsexpertin oder der Unterrichtsexperte
 hält die Eindrücke des Unterrichtsbesuchs zuhanden der Lehrperson
 und der Schulleitung schriftlich fest.
-4
-
 § 13.
 
 Mitarbeitendengespräche
@@ -361,8 +373,8 @@ Mitarbeitendengespräche verlangen.
 2
 Im Mitarbeitendengespräch werden Ziele vereinbart.
 3
-Vom Mitarbeitendengespräch wird ein Protokoll erstellt. Es wird
-von den Mitarbeitenden und von der Schulleitung unterzeichnet.
+Vom Mitarbeitendengespräch wird ein Protokoll erstellt. Es wird von
+den Mitarbeitenden und von der Schulleitung unterzeichnet.
 1
 
 § 14.
@@ -390,7 +402,13 @@ Die Lehrpersonen beurteilen aus ihrer Sicht die Leistungen der
 Schulleitung und das Verhältnis der Schulleitung zu den Lehrpersonen.
 1
 
+6
+
+Schulleitungen der Volksschule: Verordnung
+
 § 15.
+
+411.350
 
 Bewährungsfrist bei Lehr- und Fachpersonen
 
@@ -399,16 +417,9 @@ liegen einfache Verletzungen von vertraglichen oder gesetzlichen
 Pflichten vor, setzt die Schulleitung schriftlich und begründet eine Bewährungsfrist an und informiert die Volksschulleitung.
 2
 Die Bewährungsfrist beträgt in der Regel sechs Monate. Sie ist mit
-einer Zielsetzung zu versehen und soll der Lehr- oder Fachperson
-aufzeigen, wie diese erreicht werden kann. Die Schulleitung unterstützt die Lehr- oder Fachperson durch Mentorat, Weiterbildung oder
-andere Angebote.
+einer Zielsetzung zu versehen und soll der Lehr- oder Fachperson aufzeigen, wie diese erreicht werden kann. Die Schulleitung unterstützt
+die Lehr- oder Fachperson durch Mentorat, Weiterbildung oder andere Angebote.
 1
-
-6
-
-Schulleitungen der Volksschule: Verordnung
-
-411.350
 
 V. Schulbetrieb
 § 16.
@@ -420,7 +431,8 @@ a)
 Sie entscheidet im Rahmen der gesetzlichen Vorgaben und
 des Lektionenbudgets für den Unterricht über die Klassenund Lerngruppenbildung sowie über die Führung von
 Kursen. Auf der Primarstufe entscheidet sie über die Zuteilung der Kinder auf die zum Standort zugehörigen Kindergärten. Die Überschreitung von Klassengrössen meldet sie
-der Volksschulleitung und, bei den von den Gemeinden geführten Schulen, zusätzlich der zuständigen Stelle der Gemeinden.
+der Volksschulleitung und, bei den von den Gemeinden geführten Schulen, zusätzlich der zuständigen Stelle der
+Gemeinden.
 b)
 Sie legt den Stundenplan der Schülerinnen und Schüler fest,
 teilt die Schülerinnen und Schüler in die Klassen ein und ist
@@ -440,80 +452,73 @@ f)
 Sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten der Schülerinnen und Schüler in Schulfragen
 und sorgt für eine förderliche Kooperation zwischen der
 Schule und den Erziehungsberechtigten (siehe § 91 Schulgesetz).
-g)
-Sie entscheidet, ob besonders leistungsfähige Schülerinnen
-und Schüler ein Schuljahr überspringen oder in Einzelfällen
-während des Schuljahres in eine nächsthöhere Klasse oder
-Schulstufe wechseln können (siehe § 57a Schulgesetz).
-h)
-Sie kann einzelne Schülerinnen und Schüler zu zusätzlichem
-Unterricht oder zur Teilnahme an Förderangeboten verpflichten, wenn es für das schulische Fortkommen notwendig
-ist (§ 66 Schulgesetz).
-i)
-Sie entscheidet auf Antrag des Lehrpersonenteams über
-Massnahmen zum Nachteilsausgleich.
-j)
-Sie ist zuständig für die Beurlaubung und die Dispensation
-von Schülerinnen und Schülern gemäss § 66 des Schulgesetzes und den Bestimmungen der Schulordnung.
 1
 
 7
 
 411.350
+g)
+
+h)
+
+i)
+j)
+k)
+
+l) 5)
+
+m)
+n)
+o)
+p)
+
+q)
+r)
+s)
+t)
+u)
+
+5)
+
+8
 
 Behörden/Personal
 
-k)
-
+Sie entscheidet, ob besonders leistungsfähige Schülerinnen
+und Schüler ein Schuljahr überspringen oder in Einzelfällen
+während des Schuljahres in eine nächsthöhere Klasse oder
+Schulstufe wechseln können (siehe § 57a Schulgesetz).
+Sie kann einzelne Schülerinnen und Schüler zu zusätzlichem
+Unterricht oder zur Teilnahme an Förderangeboten verpflichten, wenn es für das schulische Fortkommen notwendig ist
+(§ 66 Schulgesetz).
+Sie entscheidet auf Antrag des Lehrpersonenteams über
+Massnahmen zum Nachteilsausgleich.
+Sie ist zuständig für die Beurlaubung und die Dispensation
+von Schülerinnen und Schülern gemäss § 66 des Schulgesetzes und den Bestimmungen der Schulordnung.
 Sie ist Disziplinarinstanz für Schülerinnen und Schüler und
 verhängt Sanktionen gemäss § 58 lit. b, c, d und e der Schulordnung. Sie kann zudem Schülerinnen und Schüler von fakultativen Fächern ausschliessen (§ 39 Schulordnung) oder
 nach der Bestimmung von § 60 Schulordnung ein Schulausschlussverfahren einleiten.
-l) 2)
 Sie meldet Gefährdungen der Entwicklung von Schülerinnen
 und Schülern der Kindes- und Erwachsenenschutzbehörde
 (KESB) oder gestützt auf § 8 Abs. 2 der Verordnung zum
 Kindes- und Erwachsenenschutzgesetz dem Kinder- und Jugenddienst (KJD), wenn eine Hilfestellung auf freiwilliger
 Basis erbracht werden kann.
-m)
 Sie übernimmt die in der Schullaufbahnverordnung festgelegten Aufgaben für die Beurteilung und die Laufbahnentscheide der Schülerinnen und Schüler.
-n)
 Sie bewilligt die von Lehrpersonen durchgeführten Anlässe
 wie Ausflüge, Exkursionen, Lager oder Sportveranstaltungen.
-o)
 Sie kann schulinterne Anlässe für obligatorisch erklären.
-p)
-Sie befragt regelmässig, in der Regel ein Mal jährlich, die
-Mitarbeitenden der Schule zu ihrer Leitungsqualität und informiert die Volksschulleitung bzw. die zuständige Stelle der
+Sie befragt regelmässig, in der Regel ein Mal jährlich, die Mitarbeitenden der Schule zu ihrer Leitungsqualität und informiert die Volksschulleitung bzw. die zuständige Stelle der
 Gemeinden über das Ergebnis. Zum Verfahren wird die
 Schulkonferenz angehört.
-q)
 Sie kann Schulkonferenzen (§ 118 Schulgesetz) und Schulsitzungen anordnen.
-r)
 Sie leitet das Sekretariat.
-s)
-Sie ist für die Kommunikation an die Schulöffentlichkeit
-(z.B. Internetauftritt, Elternbriefe) zuständig und pflegt das
-Ansehen der Schule im Umfeld.
-t)
+Sie ist für die Kommunikation an die Schulöffentlichkeit (z.B.
+Internetauftritt, Elternbriefe) zuständig und pflegt das Ansehen der Schule im Umfeld.
 Sie ist verantwortlich für den Aufbau und die Durchführung
 des Qualitätsmanagements nach den kantonalen Vorgaben.
 Sie steuert den Schulentwicklungsprozess.
-u)
 Sie führt regelmässig Schulsitzungen mit den Mitarbeitenden
 der Schule durch.
-3
-Die Schulleitung hat die Volksschulleitung bzw. die zuständige Stelle
-der Gemeinden umgehend über besondere Vorkommnisse an ihrer
-Schule zu informieren. Die Volksschulleitung bzw. die zuständige
-Stelle der Gemeinden legt das weitere Vorgehen in Absprache mit
-der Schulleitung fest. Bei Vorkommnissen in den vom Kanton geführten Schulen übernimmt die Leitung Volksschulen die Federführung
-für die Kommunikation nach aussen. Bei Vorkommnissen in den von
-den Gemeinden geführten Schulen wird zwischen der Leitung Volksschulen und der zuständigen Stelle der Gemeinden vereinbart, wer
-die Kommunikation nach aussen übernimmt.
-
-2)
-
-8
 
 § 16 Abs. 2 lit. l in der Fassung von § 40 Abs. 2 lit. m der Verordnung zum
 kantonalen Kindes- und Erwachsenenschutzgesetz (VoKESG) vom 16. 4.
@@ -522,6 +527,16 @@ kantonalen Kindes- und Erwachsenenschutzgesetz (VoKESG) vom 16. 4.
 Schulleitungen der Volksschule: Verordnung
 
 411.350
+
+Die Schulleitung hat die Volksschulleitung bzw. die zuständige Stelle
+der Gemeinden umgehend über besondere Vorkommnisse an ihrer
+Schule zu informieren. Die Volksschulleitung bzw. die zuständige Stelle der Gemeinden legt das weitere Vorgehen in Absprache mit der
+Schulleitung fest. Bei Vorkommnissen in den vom Kanton geführten
+Schulen übernimmt die Leitung Volksschulen die Federführung für
+die Kommunikation nach aussen. Bei Vorkommnissen in den von den
+Gemeinden geführten Schulen wird zwischen der Leitung Volksschulen und der zuständigen Stelle der Gemeinden vereinbart, wer die
+Kommunikation nach aussen übernimmt.
+3
 
 VI. Anstellung der Mitglieder der Schulleitung
 § 17.
@@ -573,7 +588,12 @@ In dem Umfang, wie aufgrund des Anstellungsverhältnisses neben
 der Leitungszeit noch Arbeitszeit übrig ist, haben die Schulleitungsmitglieder Schulunterricht zu übernehmen.
 1
 
+9
+
+411.350
 § 21.
+
+Behörden/Personal
 
 Weiterbeschäftigung als Lehrperson
 
@@ -587,14 +607,7 @@ Volksschulleitung und zuständige Stelle der Gemeinden
 
 Für die vom Kanton geführten Schulen ist die Volksschulleitung die
 vorgesetzte Stelle der Schulleitung.
-1
-
-9
-
-411.350
-
-Behörden/Personal
-
+2
 Die Volksschulleitung schliesst jährlich mit der Schulleitung einer
 vom Kanton geführten Schule eine Zielvereinbarung ab. Im Rahmen
 dieser Vereinbarung werden die zu erreichenden Ziele und das dafür
@@ -604,7 +617,7 @@ für das Mitarbeitendengespräch und den Abschluss einer neuen Zielvereinbarung.
 Für die von den Gemeinden geführten Schulen wird die vorgesetzte
 Stelle von den Gemeinden bezeichnet. Die Volksschulleitung kann
 den Schulleitungen der Gemeinden fachliche Weisungen erteilen.
-2
+1
 
 § 23.
 
@@ -616,8 +629,7 @@ Die Schulleitungsmitglieder der von den Gemeinden geführten
 Schulen beteiligen sich an den Schulleitungssitzungen der Gemeinden
 und den kantonalen Stufen- und Gesamtkonferenzen.
 3
-Die Schulkreis-, Stufen- und Gesamtkonferenzen werden von der
-zuständigen Person der Volksschulleitung, die Schulleitungssitzungen
+Die Schulkreis-, Stufen- und Gesamtkonferenzen werden von der zuständigen Person der Volksschulleitung, die Schulleitungssitzungen
 der Gemeinden von der zuständigen Stelle der Gemeinden geleitet.
 1
 
@@ -633,15 +645,20 @@ dem Schulrat in der Regel informelle Anfragen mündlich an der
 nächsten Sitzung und Anträge schriftlich innert einer Frist von acht
 Wochen.
 3
-Für die von den Gemeinden geführten Schulen bestimmen die Gemeinden Bettingen und Riehen Zusammensetzung und Aufgaben der
-Schulräte (§ 79a Abs. 3 Schulgesetz).
+Für die von den Gemeinden geführten Schulen bestimmen die
+Gemeinden Bettingen und Riehen Zusammensetzung und Aufgaben
+der Schulräte (§ 79a Abs. 3 Schulgesetz).
 1
 
-Schlussbestimmung
-Diese Verordnung ist zu publizieren. Sie wird, abgesehen von § 16
-Abs. 2 lit. g, auf Beginn des Schuljahres 2012/13 am 13. August 2012
-wirksam. § 16 Abs. 2 lit. g wird auf Beginn des Schuljahres 2013/14 am
-12. August 2013 wirksam. Die Ordnung für die Schulleitungen der
-Volksschule vom 17. November 2008 wird am 12. August 2012 aufgehoben.
-
 10
+
+Schulleitungen der Volksschule: Verordnung
+
+411.350
+
+Schlussbestimmung
+Diese Verordnung ist zu publizieren. Sie wird, abgesehen von § 16 Abs.
+2 lit. g, auf Beginn des Schuljahres 2012/13 am 13. August 2012 wirk sam. § 16 Abs. 2 lit. g wird auf Beginn des Schuljahres 2013/14 am 12.
+August 2013 wirksam. Die Ordnung für die Schulleitungen der Volksschule vom 17. November 2008 wird am 12. August 2012 aufgehoben.
+
+11
