@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.311"
 title: "Verordnung zum EG BBG"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/120650/de"
+version: "2014-08-18"
+source: "https://www.lexfind.ch/tolv/120655/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21838"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ zum EG BBG (VEG BBG)
 Der Regierungsrat beschliesst:
 
 1. Teil: Grundlagen
-§ 1.6 Diese Verordnung regelt den Vollzug des Einführungsgeset- Gegenstand
+§ 1.7 Diese Verordnung regelt den Vollzug des Einführungsgeset- Gegenstand
 zes zum Bundesgesetz über die Berufsbildung vom 14. Januar 2008
 (EG BBG)3 mit Ausnahme der §§ 26 a–26 e (Berufsbildungsfonds), 34–
 34 b (Berufs-, Studien- und Laufbahnberatung), 35–40 EG BBG (Leistungsvereinbarungen und Finanzierung) und 42 EG BBG (Gebühren
@@ -27,7 +27,7 @@ für die Berufs-, Studien- und Laufbahnberatung).
 § 2. 1 Der Vollzug des EG BBG und dieser Verordnung obliegt Vollzug und
 dem Mittelschul- und Berufsbildungsamt (Amt), soweit keine andere Koordination
 Direktion des Regierungsrates zuständig ist und diese Verordnung oder
-eine andere Verordnung des Regierungsrates nichts anderes bestimmt.6
+eine andere Verordnung des Regierungsrates nichts anderes bestimmt.7
 2 Das Amt unterstützt und koordiniert die Leistungserbringung der
 kantonalen und nicht kantonalen Bildungsinstitutionen mit Leistungsvereinbarungen.
 3 Es pflegt die Beziehungen zu den Organisationen der Arbeitswelt
@@ -43,7 +43,7 @@ Versorgung des Arbeitsmarktes gefährdet, kann der Regierungsrat Nachwuchses
 unter Einbezug der Organisationen der Arbeitswelt in Ergänzung zur
 Lehrstellenförderung gemäss § 8 EG BBG weitere Fördermassnahmen ergreifen.
 
-1. 4. 14 - 84
+1. 10. 14 - 86
 
 1
 
@@ -70,26 +70,22 @@ Organisation
 Beruf oder ein Berufsfeld zuständigen Organisationen der Arbeitswelt. Die Bildungsdirektion und das Amt können zusätzlich weitere
 Organisationen anhören.
 
-2. Abschnitt: Berufsvorbereitungsjahr
+2. Abschnitt: Berufsvorbereitungsjahre und Vorlehre10
 Zuständigkeiten
 
 a.
 
 b.
-c.
 a.
 
 b.
 c.
-d.
+Angebot
+a. Typen
 
-2
-
-§ 6. 1 Die Bildungsdirektion
+§ 6.10 1 Die Bildungsdirektion
 legt die Angebote der Berufsvorbereitungsjahre nach Massgabe
-von § 5 Abs. 2 EG BBG einschliesslich der Lerninhalte (Rahmenlehrplan) sowie die maximale Klassengrösse fest,
-regelt das Verfahren, mit dem die Notwendigkeit der Ausbildung
-und die Zulassung zum Berufsvorbereitungsjahr festgestellt wird,
+von § 5 Abs. 2 EG BBG einschliesslich der Lerninhalte (Rahmenlehrplan) fest,
 kann zur Weiterentwicklung der Angebote Pilotversuche bewilligen.
 2 Das Amt
 ermittelt den Bedarf an Angebotstypen und Angebotsprofilen in
@@ -97,54 +93,88 @@ Zusammenarbeit mit den Gemeinden und den Anbietenden der
 Berufsvorbereitungsjahre,
 entscheidet, welche Angebote gemäss Abs. 1 lit. a der Kanton selbst
 anbietet,
-genehmigt die kommunalen Angebote, für die Staatsbeiträge ausgerichtet werden,
-genehmigt die Leistungsvereinbarungen gemäss § 7 Abs. 2.
+schliesst mit den staatsbeitragsberechtigten Anbietenden eine Rahmenvereinbarung ab.
+
+§ 7.10 1 Die Berufsvorbereitungsjahre gemäss § 5 Abs. 2 EG BBG
+sind in folgende Angebotstypen gegliedert:
+a. schulisches Angebot,
+b. praktisches Angebot,
+
+2
 
 VEG BBG
 
 413.311
 
-§ 7. 1 Die Gemeinden, die für die Oberstufe der Schule zuständig Kommunale
-sind, stellen das Angebot an Berufsvorbereitungsjahren sicher. Mass- Angebote
-gebend ist der stipendienrechtliche Wohnsitz der Schulabgängerinnen
-und Schulabgänger.
-2 Sie können Berufsvorbereitungsjahre gemäss § 6 Abs. 1 EG BBG
-selbst anbieten oder durch Dritte mit Leistungsvereinbarung anbieten
-lassen.
-§ 8. 1 Anbietende von Berufsvorbereitungsjahren gemäss § 6 Abs. 1 Bewilligung für
-EG BBG oder einer damit in Zusammenhang stehenden berufsprakti- die berufsprakschen Bildung benötigen eine Bewilligung des Amtes, sofern sie nicht tische Bildung
-schon über eine Bildungsbewilligung gemäss § 11 verfügen.
-2 Die Bewilligung wird erteilt, wenn die betrieblichen und personellen Voraussetzungen Gewähr für eine zweckmässige Ausbildung
-bieten. Im Übrigen gelten §§ 11–16 sinngemäss.
-§ 9. Die anbietende Organisation entscheidet über die Aufnahme Aufnahmeentscheide
-und die Zuteilung zu einem Berufvorbereitungsjahr.
-§ 10. Wird das Berufsvorbereitungsjahr als Vorlehre geführt, ist Vorlehre
-der Vorlehrvertrag mit dem vom Amt bezeichneten Vertragsformular
-abzuschliessen und dem Amt vor Beginn des Schuljahres einzureichen.
-
-3. Abschnitt: Berufliche Praxis
-§ 11. 1 Der Bewilligungspflicht unterstehen:
-Bildungsbewilligung
-a. Lehrbetriebe,
-b. Lehrwerkstätten,
-c. Leitorganisationen oder Leitbetriebe von Lehrbetriebsverbünden,
-d. Anbietende von schulisch organisierten Grundbildungen als Verantwortliche für die Praktika gemäss Art. 15 Abs. 2 der Berufsbildungsverordnung vom 19. November 2003 (BBV)4.
-2 Das Amt erteilt die Bildungsbewilligung, wenn die betrieblichen
-und personellen Voraussetzungen für die betriebliche Bildung von
-Lernenden erfüllt sind.
-§ 12. Das Amt kann die Lehrbetriebe, die über offene Lehrstellen Offene
-Lehrstellen
-verfügen, öffentlich bekannt geben.
-§ 13. Das Amt berät und begleitet die Lehrbetriebe und die Ler- Beratung und
-nenden sowie die übrigen Anbietenden der Bildung in beruflicher Praxis. Begleitung
-
-1. 4. 14 - 84
+c. betriebliches Angebot,
+d. integrationsorientiertes Angebot.
+2 Das Amt kann ein Angebot, das den Anforderungen gemäss Abs. 1
+nicht entspricht, als Berufsvorbereitungsjahr anerkennen, wenn:
+a. die anbietende Organisation nachweist, dass eine entsprechende
+Nachfrage besteht, und
+b. das Angebot einen der Schwerpunkte gemäss § 5 Abs. 2 EG BBG
+aufweist.
+3 Das betriebliche Angebot und die Motivationssemester sind gemäss
+Art. 60 Abs. 5 des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982
+(AVIG)5 zu koordinieren.
+§ 8.10 1 Die anbietenden Organisationen können Lernende mit b. Zusätzliche
+erhöhtem Unterstützungsbedarf bei der Lehrstellensuche mit zusätz- Begleitung
+licher Begleitung unterstützen. Sie reichen dem Amt für die zusätzliche Begleitung ein Konzept zur Genehmigung ein.
+2 Die zusätzliche Begleitung umfasst in der Regel eine zusätzliche
+Lektion pro Woche. Reicht die zusätzliche Begleitung in diesem Umfang aufgrund der Leistungsschwäche der oder des Lernenden nicht
+aus, kann das Amt auf begründetes Gesuch bis zu zwei weitere Begleitlektionen pro Woche bewilligen.
+3 Die anbietende Organisation und die oder der Lernende schliessen eine Lernvereinbarung über die Ziele der zusätzlichen Begleitung
+ab.
+§ 9.10 1 Die anbietende Organisation prüft, ob Bewerberinnen und AufnahmeBewerber die Zulassungsvoraussetzungen erfüllen. Sie berücksichtigt verfahren
+dabei die Ergebnisse der in der Volksschule durchgeführten Standort- a. Entscheid
+bestimmungen.
+2 Sie entscheidet über die Aufnahme in ein Berufsvorbereitungsjahr und die Zuteilung zu einem Angebotstyp.
+§ 9 a.9 Die Gemeinden vereinbaren mit den von ihnen beauftrag- b. Ergänzende
+ten anbietenden Organisationen die Einzelheiten des Aufnahmever- Vereinbarungen
+fahrens.
+§ 9 b.9 1 Die anbietende Organisation teilt der Bewerberin oder Mitteilung
+dem Bewerber den Entscheid über die Aufnahme mit.
+2 Zugelassene Lernende werden informiert über:
+a. ihren Beitrag oder den Beitrag ihrer Eltern,
+b. die Schulordnung,
+c. die Folgen einer vorzeitigen Beendigung des Berufsvorbereitungsjahrs.
+1. 10. 14 - 86
 
 3
 
+Vorlehre
+
 413.311
 
 VEG BBG
+
+§ 10.10
+gemäss.
+
+Für Vorlehren an Berufsfachschulen gelten §§ 26–32 sinn-
+
+3. Abschnitt: Berufliche Praxis
+Bildungsbewilligung
+
+§ 11. 1 Der Bewilligungspflicht unterstehen:
+Lehrbetriebe,
+Lehrwerkstätten,
+Leitorganisationen oder Leitbetriebe von Lehrbetriebsverbünden,
+Anbietende von schulisch organisierten Grundbildungen als Verantwortliche für die Praktika gemäss Art. 15 Abs. 2 der Berufsbildungsverordnung vom 19. November 2003 (BBV)4.
+2 Das Amt erteilt die Bildungsbewilligung, wenn die betrieblichen
+und personellen Voraussetzungen für die betriebliche Bildung von
+Lernenden erfüllt sind.
+
+Offene
+Lehrstellen
+
+§ 12. Das Amt kann die Lehrbetriebe, die über offene Lehrstellen
+verfügen, öffentlich bekannt geben.
+
+Beratung und
+Begleitung
+
+§ 13. Das Amt berät und begleitet die Lehrbetriebe und die Lernenden sowie die übrigen Anbietenden der Bildung in beruflicher Praxis.
 
 Lehrvertrag
 
@@ -170,30 +200,30 @@ tragen, kann das Amt in besonderen Fällen mit Zustimmung der
 Vertragsparteien die Lehrzeit verkürzen oder verlängern.
 2 Das Amt entscheidet unter Einbezug der Berufsfachschule.
 
-4. Abschnitt: Berufsbildungsverantwortliche
-Ausbildung
+a.
+b.
+c.
+d.
 
-§ 17. 1 Das Amt entscheidet über die Anerkennung von eidgenössischen Diplomen und Kursausweisen von Bildungsgängen für Berufsbildungsverantwortliche gemäss Art. 51 Abs. 1 lit. a BBV.
-2 Es legt die kantonalen Bildungsprogramme für die berufspädagogische Qualifikation im Äquivalent von 100 Lernstunden und 40 Kursstunden fest.
-3 Das Amt kann Berufsbildnerinnen und Berufsbildner ganz oder
-teilweise vom Besuch der Bildungsgänge befreien, falls sie die notwendigen Kompetenzen anderweitig erworben haben.
-
-5. Abschnitt: Berufsfachschulunterricht
-A. Schulkommissionen der kantonalen Schulen
-Mitglieder
-und Präsidium
-
-§ 18. 1 Die Schulkommissionen der kantonalen Berufsfachschulen umfassen je sieben bis elf Mitglieder. Ihnen gehören Vertretungen
-der Organisationen der Arbeitswelt, der Arbeitgeber- und der Arbeitnehmerschaft an.
 4
 
 VEG BBG
 
 413.311
 
-2
+4. Abschnitt: Berufsbildungsverantwortliche
+§ 17. 1 Das Amt entscheidet über die Anerkennung von eidgenös- Ausbildung
+sischen Diplomen und Kursausweisen von Bildungsgängen für Berufsbildungsverantwortliche gemäss Art. 51 Abs. 1 lit. a BBV.
+2 Es legt die kantonalen Bildungsprogramme für die berufspädagogische Qualifikation im Äquivalent von 100 Lernstunden und 40 Kursstunden fest.
+3 Das Amt kann Berufsbildnerinnen und Berufsbildner ganz oder
+teilweise vom Besuch der Bildungsgänge befreien, falls sie die notwendigen Kompetenzen anderweitig erworben haben.
 
-Die Schulordnung
+5. Abschnitt: Berufsfachschulunterricht
+A. Schulkommissionen der kantonalen Schulen
+§ 18. 1 Die Schulkommissionen der kantonalen Berufsfachschu- Mitglieder
+len umfassen je sieben bis elf Mitglieder. Ihnen gehören Vertretungen und Präsidium
+der Organisationen der Arbeitswelt, der Arbeitgeber- und der Arbeitnehmerschaft an.
+2 Die Schulordnung
 a. regelt die Vertretung der Lehrpersonen und der Lernenden gemäss
 § 11 Abs. 3 EG BBG, die je eine bis zwei Personen umfasst,
 b. kann vorsehen, dass für Aufsichtsaufgaben oder zur Vorbereitung
@@ -208,6 +238,15 @@ missionsmitglieder einberufen.
 Erledigung der Geschäfte der Schulkommission.
 § 20. 1 Die Mitglieder der Schulkommission haben Antrags- und Sitzungen
 Stimmrecht. Sie sind zur Stimmabgabe verpflichtet.
+
+1. 10. 14 - 86
+
+5
+
+413.311
+
+VEG BBG
+
 2 Die Schulkommission ist beschlussfähig, wenn die Mehrheit der
 Mitglieder anwesend ist. Sie fasst ihre Beschlüsse mit dem einfachen
 Mehr der Stimmen. Bei Stimmengleichheit hat die Präsidentin oder
@@ -220,20 +259,15 @@ Zustimmung der Mehrheit der Mitglieder erforderlich.
 und Präsidialverfügungen informiert wird.
 5 Das Amt ist berechtigt, mit beratender Stimme an den Sitzungen
 teilzunehmen.
-§ 21. Über die Sitzungen wird ein Protokoll geführt, das insbe- Protokoll
-sondere die Beschlüsse enthält. Das Protokoll wird den Teilnehmenden und dem Amt zugestellt.
-§ 22. 1 Die Präsidentinnen und Präsidenten der Schulkommis- Präsidialkonferenz
-sionen bilden die Präsidialkonferenz.
+
+Protokoll
+
+§ 21. Über die Sitzungen wird ein Protokoll geführt, das insbesondere die Beschlüsse enthält. Das Protokoll wird den Teilnehmenden und dem Amt zugestellt.
+
+Präsidialkonferenz
+
+§ 22. 1 Die Präsidentinnen und Präsidenten der Schulkommissionen bilden die Präsidialkonferenz.
 2 Diese wählt aus ihrem Kreis eine Vorsitzende oder einen Vorsitzenden sowie eine Stellvertretung.
-
-1. 4. 14 - 84
-
-5
-
-413.311
-
-VEG BBG
-
 3 Die Präsidialkonferenz sorgt für die Koordination zwischen den
 Schulkommissionen. Die Vorsitzende oder der Vorsitzende vertritt die
 Präsidialkonferenz gegenüber der Bildungsdirektion und dem Amt.
@@ -251,20 +285,21 @@ der Bildungsdirektion zuhanden des Regierungsrates Antrag auf Ernennung der Rekt
 Prorektoren.
 3 Bei Erneuerungswahlen werden die Stellen nicht öffentlich ausgeschrieben. Die Schulkommission holt die Stellungnahme des Gesamtkonvents ein und reicht dem Amt ihre Wahlvorschläge ein.
 
-Rektorin
-oder Rektor
+6
 
-§ 24. 1 Die Rektorin oder der Rektor steht der Schulleitung vor
+VEG BBG
+
+413.311
+
+§ 24. 1 Die Rektorin oder der Rektor steht der Schulleitung vor Rektorin
+oder Rektor
 und trägt die Gesamtverantwortung für die Schule.
 2 Sie oder er bestimmt ihre oder seine Stellvertretung aus dem Kreis
 der Prorektorinnen oder Prorektoren.
-
-Konferenz der
-Rektorinnen
+§ 25. 1 Die Rektorinnen und Rektoren der kantonalen und der Konferenz der
+nicht kantonalen Berufsfachschulen bilden die Konferenz der Rekto- Rektorinnen
 und Rektoren
-
-§ 25. 1 Die Rektorinnen und Rektoren der kantonalen und der
-nicht kantonalen Berufsfachschulen bilden die Konferenz der Rektorinnen und Rektoren.
+rinnen und Rektoren.
 2 Diese wählt aus ihrem Kreis eine Vorsitzende oder einen Vorsitzenden sowie eine Stellvertretung. Die Vorsitzende oder der Vorsitzende vertritt die Konferenz gegenüber der Bildungsdirektion und
 dem Amt.
 3 Der Konferenz obliegt die Koordination zwischen den Schulleitungen. Sie regelt ihre Geschäftstätigkeit in einem Reglement, das
@@ -272,12 +307,6 @@ der Genehmigung durch die Bildungsdirektion bedarf.
 4 Das Reglement kann vorsehen, dass Teilversammlungen durchgeführt werden.
 5 Das Amt und eine Vertretung der Lehrpersonenkonferenz der
 Berufsfachschulen sind berechtigt, mit beratender Stimme an der Konferenz teilzunehmen.
-
-6
-
-VEG BBG
-
-413.311
 
 C. Lernende
 § 26. 1 Lernende besuchen den Unterricht gemäss Stundenplan. Schulpflicht
@@ -294,31 +323,38 @@ parteien und der betroffenen Schulen über Umteilungsgesuche von Umteilungen
 Lernenden und Lehrbetrieben.
 2 Massgebend sind dabei die vorgesehenen Klassenbestände sowie
 die besonderen Umstände, welche die lernende Person oder der Lehrbetrieb geltend macht.
-§ 29. 1 Die Schulleitung stellt die nach der Gesundheitsgesetz- Beratung und
-gebung erforderlichen Beratungsangebote für die Gesundheitsförde- vertrauensärztrung und die Suchtprävention sowie die Beratung bei sexueller Beläs- liche Aufgaben
-tigung und bei Diskriminierung sicher.
-2 Sie kann Ärztinnen oder Ärzte beauftragen, vertrauensärztliche
-Abklärungen vorzunehmen, namentlich wenn Zweifel über gesundheitlich bedingte Absenzen oder die Schulfähigkeit bestehen.
-§ 30. 1 Die Bildungsdirektion legt die Schulferien fest. Sie richtet Schulferien
-sich dabei nach den Schulferien der Mittelschulen.
-2 In Ausnahmefällen kann das Amt auf Antrag der Schulen branchenspezifische Regelungen treffen.
-
-E. Fördermassnahmen
-§ 31. 1 Die Schule organisiert die Förderangebote.
-Stütz- und
-2 Das Amt entscheidet bei Uneinigkeiten hinsichtlich des Besuchs Freikurse
-von Stütz- und Freikursen gemäss Art. 20 Abs. 3 BBV.
-
-1. 4. 14 - 84
+1. 10. 14 - 86
 
 7
 
 413.311
+
+VEG BBG
+
+Beratung und
+vertrauensärztliche Aufgaben
+
+§ 29. 1 Die Schulleitung stellt die nach der Gesundheitsgesetzgebung erforderlichen Beratungsangebote für die Gesundheitsförderung und die Suchtprävention sowie die Beratung bei sexueller Belästigung und bei Diskriminierung sicher.
+2 Sie kann Ärztinnen oder Ärzte beauftragen, vertrauensärztliche
+Abklärungen vorzunehmen, namentlich wenn Zweifel über gesundheitlich bedingte Absenzen oder die Schulfähigkeit bestehen.
+
+Schulferien
+
+§ 30. 1 Die Bildungsdirektion legt die Schulferien fest. Sie richtet
+sich dabei nach den Schulferien der Mittelschulen.
+2 In Ausnahmefällen kann das Amt auf Antrag der Schulen branchenspezifische Regelungen treffen.
+
+E. Fördermassnahmen
+Stütz- und
+Freikurse
+
+§ 31. 1 Die Schule organisiert die Förderangebote.
+2 Das Amt entscheidet bei Uneinigkeiten hinsichtlich des Besuchs
+von Stütz- und Freikursen gemäss Art. 20 Abs. 3 BBV.
+
 Fachkundige
 individuelle
 Begleitung
-
-VEG BBG
 
 § 32. 1 Die Bildungsdirektion erlässt Richtlinien über die fachkundige individuelle Begleitung gemäss Art. 10 Abs. 4 BBV.
 2 Die Richtlinien regeln insbesondere die Feststellung der Anspruchsberechtigung, das Leistungsangebot und die Anforderungen
@@ -330,7 +366,7 @@ Schulleitung
 § 33. 1 Die in der Schulordnung bezeichnete Schulleitung ist für
 die pädagogische, personelle, finanzielle und administrative Führung
 der Schule verantwortlich.
-2 Das gegenüber der Bildungdirektion verantwortliche Mitglied der
+2 Das gegenüber der Bildungsdirektion verantwortliche Mitglied der
 Schulleitung nimmt an der Konferenz der Rektorinnen und Rektoren
 gemäss § 25 teil.
 
@@ -342,24 +378,6 @@ ist von der operativen Führung der Schule unabhängig.
 der Arbeitswelt und der Arbeitgeber- und der Arbeitnehmerschaft an.
 Es bestellt eine Person, die als Mitglied an der Präsidialkonferenz
 gemäss § 22 teilnimmt.
-3 Das Aufsichtsorgan prüft regelmässig die Qualität und die Wirtschaftlichkeit der Auftragserfüllung.
-4 Das Amt ist berechtigt, mit beratender Stimme an den Sitzungen
-teilzunehmen, sofern die Traktanden den Leistungsauftrag betreffen.
-
-6. Abschnitt: Weitere Formen der beruflichen Grundbildung
-und Berufsmaturitätsunterricht
-A. Lehrwerkstätten, Vollzeitschulen und Berufsmaturitätsschulen
-Kantonale
-Schulen
-a. Organisation
-
-§ 35. Die Bestimmungen über die Organisation der kantonalen
-Berufsfachschulen gelten sinngemäss für kantonale Vollzeitschulen
-der beruflichen Grundbildung, Lehrwerkstätten, Berufsmaturitätsschulen und Schulen mit Angeboten der berufsorientierten Weiterbildung.
-
-b. Aufnahme
-
-§ 36. 1 Im Aufnahmeverfahren müssen die Lernenden die besondere Eignung und die schulischen Voraussetzungen nachweisen.
 
 8
 
@@ -367,12 +385,24 @@ VEG BBG
 
 413.311
 
+3 Das Aufsichtsorgan prüft regelmässig die Qualität und die Wirtschaftlichkeit der Auftragserfüllung.
+4 Das Amt ist berechtigt, mit beratender Stimme an den Sitzungen
+teilzunehmen, sofern die Traktanden den Leistungsauftrag betreffen.
+
+6. Abschnitt: Weitere Formen der beruflichen Grundbildung
+und Berufsmaturitätsunterricht
+A. Lehrwerkstätten, Vollzeitschulen und Berufsmaturitätsschulen
+§ 35. Die Bestimmungen über die Organisation der kantonalen Kantonale
+Berufsfachschulen gelten sinngemäss für kantonale Vollzeitschulen Schulen
+der beruflichen Grundbildung, Lehrwerkstätten, Berufsmaturitätsschu- a. Organisation
+len und Schulen mit Angeboten der berufsorientierten Weiterbildung.
+§ 36. 1 Im Aufnahmeverfahren müssen die Lernenden die beson- b. Aufnahme
+dere Eignung und die schulischen Voraussetzungen nachweisen.
 2 Die Schulleitung entscheidet über die Zulassung nach Massgabe
 der von der Bildungsdirektion festgelegten Aufnahmekriterien und
 der verfügbaren Plätze. Es besteht kein Anspruch auf Aufnahme in
 einen Ausbildungsgang einer Vollzeitschule oder eine Lehrwerkstätte
 gemäss § 35.
-
 § 37. 1 Werden Bildungsgänge, die zum Erwerb des eidgenös- Berufliche
 sischen Fähigkeitszeugnisses und der Berufsmaturität führen, an kan- Grundbildung
 tonalen Mittelschulen gemäss § 1 des Mittelschulgesetzes vom 13. Juni an Mittelschulen
@@ -385,6 +415,15 @@ B. Nachholbildung
 für ergänzende Angebote der Nachholbildung, die ausserhalb eines Angebot
 geregelten Bildungsgangs zum Erwerb eines eidgenössischen Fähigkeitszeugnisses oder eines eidgenössischen Berufsattests führen (Art. 31
 und 32 BBV).
+
+1. 10. 14 - 86
+
+9
+
+413.311
+
+VEG BBG
+
 2 Es kann Berufsfachschulen oder Dritte mit der Organisation und
 Durchführung beauftragen.
 3 Die Schulleitung entscheidet über die Zulassung nach Massgabe
@@ -393,21 +432,13 @@ der verfügbaren Plätze. Es besteht kein Anspruch auf Aufnahme in
 einen Ausbildungsgang der Nachholbildung.
 
 C. Private Angebote der Grundbildung
-§ 39. 1 Das Amt erteilt privaten Schulen und vergleichbaren An- Bewilligung
-bietenden gemäss § 23 EG BBG die Bewilligung zur Durchführung
+Bewilligung
+
+§ 39. 1 Das Amt erteilt privaten Schulen und vergleichbaren Anbietenden gemäss § 23 EG BBG die Bewilligung zur Durchführung
 einer schulisch organisierten Grundbildung, wenn
 a. die Bildungsinstitution die schulischen, betrieblichen und personellen Voraussetzungen für die Ausbildung erfüllt,
 b. die erforderlichen Praktikumsplätze nachgewiesen sind,
 c. die Berufsbildungsverantwortlichen über die notwendigen fachlichen und persönlichen Eigenschaften verfügen,
-
-1. 4. 14 - 84
-
-9
-
-413.311
-
-VEG BBG
-
 d. Gewähr besteht, dass die Ziele und Anforderungen der schulischen,
 berufspraktischen und der überbetrieblichen Bildung erfüllt werden sowie
 e. die Mitwirkung im Qualifikationsverfahren gewährleistet ist.
@@ -420,6 +451,7 @@ a. durch Dritte ausgeführt werden oder
 b. durch eine vom Amt anerkannte Fachperson begleitet werden.
 4 Ersatzabgaben gemäss § 23 Abs. 3 EG BBG werden durch das
 Amt erhoben.
+
 Praktika
 
 § 40. 1 Die Bildungsinstitutionen koordinieren und überwachen
@@ -429,10 +461,14 @@ Vertrag ab und verwenden dabei das vom Amt bezeichnete Vertragsformular.
 3 Dauert ein Praktikum länger als sechs Monate, ist der Vertrag vor
 Beginn des Praktikums dem Amt zur Genehmigung einzureichen.
 
-D. Überbetriebliche Kurse und vergleichbare dritte Lernorte
-Allgemeines
+10
 
-§ 41. 1 Das Amt bezeichnet die Organisationen der Arbeitswelt,
+VEG BBG
+
+413.311
+
+D. Überbetriebliche Kurse und vergleichbare dritte Lernorte
+§ 41. 1 Das Amt bezeichnet die Organisationen der Arbeitswelt, Allgemeines
 die für Lernende von Betrieben mit Standort im Kanton obligatorische
 überbetriebliche Kurse und vergleichbare dritte Lernorte durchführen.
 2 Anbietende von überbetrieblichen Kursen mit Standort im Kanton bezeichnen die für die operative Führung zuständige Kurskommission und die unabhängige Aufsichtskommission. Das Amt und die
@@ -440,16 +476,8 @@ Berufsfachschulen sind in der Kurskommission mit beratender Stimme
 vertreten.
 3 Das Amt schliesst mit den Anbietenden über die Durchführung
 der Kurse Leistungsvereinbarungen ab.
-
-10
-
-VEG BBG
-
-413.311
-
 4 In besonderen Fällen kann der Kanton überbetriebliche Kurse
 selbst anbieten, insbesondere wenn ein Angebot weder von einer Organisation der Arbeitswelt noch von einem anderen Kanton geführt wird.
-
 § 42. Zum Besuch der überbetrieblichen Kurse sind Lernende Lernende ohne
 Lehrvertrag
 ohne Lehrvertrag berechtigt, sofern sie
@@ -473,25 +501,30 @@ leisten, wenn mit der Befreiung nicht auf ein Kursangebot verzichtet
 wird, für dessen Bereitstellung der Kanton bereits Beiträge zugesichert
 oder geleistet hat.
 
+1. 10. 14 - 86
+
+11
+
+413.311
+
+VEG BBG
+
 E. Berufsmaturitätsunterricht
-§ 44. 1 Die kantonale Berufsmaturitätskommission überwacht die Kantonale
-Vorbereitung und Durchführung der Abschlussprüfung und erwahrt Berufsdie Prüfungsergebnisse. Die Kommission erlässt die erforderlichen maturitätskommission
+Kantonale
+Berufsmaturitätskommission
+
+§ 44. 1 Die kantonale Berufsmaturitätskommission überwacht die
+Vorbereitung und Durchführung der Abschlussprüfung und erwahrt
+die Prüfungsergebnisse. Die Kommission erlässt die erforderlichen
 fachtechnischen und organisatorischen Anweisungen.
 2 Die Kommission umfasst sieben bis elf Mitglieder. Es gehören ihr
 Vertretungen der Berufsmaturitätsschulen, der Fachhochschulen, der
 Arbeitgeber- und der Arbeitnehmerschaft sowie des Amtes an. Für die
 Amtsdauer gilt § 11 Abs. 2 EG BBG.
 
-1. 4. 14 - 84
-
-11
-
-413.311
 Anforderungen
 an die
 Lernenden
-
-VEG BBG
 
 § 45. Der Besuch des Berufsmaturitätsunterrichts setzt genügende
 Leistungen im Betrieb und in der Berufsfachschule voraus. Besteht
@@ -515,22 +548,18 @@ g. entscheiden über die Anerkennung von nicht formalisiert erworbenen Bildungsl
 Wiederwahl ist möglich.
 3 Als Mitglied einer Prüfungskommission ist wählbar, wer die Anforderungen an Berufsbildungsverantwortliche erfüllt und vorzugsweise über Erfahrungen als Prüfungsexpertin oder Prüfungsexperte
 verfügt. Das Amt kann Ausnahmen gestatten.
-
-Prüfungsexpertinnen
-und -experten
-
-§ 47. 1 Als Prüfungsexpertin oder Prüfungsexperte ist wählbar,
-wer die Anforderungen an Berufsbildungsverantwortliche erfüllt.
-2 Die Prüfungsexpertinnen und Prüfungsexperten sind verpflichtet,
-Schulungs- und Instruktionsveranstaltungen des Bundes, des Amtes
-und der Prüfungskommission zu besuchen.
-
 12
 
 VEG BBG
 
 413.311
 
+§ 47. 1 Als Prüfungsexpertin oder Prüfungsexperte ist wählbar, Prüfungsexpertinnen
+wer die Anforderungen an Berufsbildungsverantwortliche erfüllt.
+und -experten
+2 Die Prüfungsexpertinnen und Prüfungsexperten sind verpflichtet,
+Schulungs- und Instruktionsveranstaltungen des Bundes, des Amtes
+und der Prüfungskommission zu besuchen.
 § 48. Im Qualifikationsverfahren erfüllt das Amt folgende Auf- Amt
 gaben:
 a. Es entscheidet über die Zulassung und die Durchführung von Prüfungen und Validierungsverfahren nach den Weisungen der Bildungsdirektion gemäss § 4 Abs. 2 lit. b EG BBG.
@@ -554,9 +583,9 @@ Reglement, insbesondere
 a. Dispensationen und Prüfungserleichterungen,
 b. die Leistungsbewertung sowie Massnahmen bei Absenzen und
 anderen Unregelmässigkeiten.
-§§ 52 und 53.7
+§§ 52 und 53.8
 
-1. 4. 14 - 84
+1. 10. 14 - 86
 
 13
 
@@ -564,17 +593,23 @@ anderen Unregelmässigkeiten.
 
 VEG BBG
 
-3.6 Teil: Rechtspflege
+3.7 Teil: Rechtspflege
 Einsprache
 
-§ 54. Der Einsprache an das prüfende Organ unterstehen:
+§ 54.10 Der Einsprache unterliegen:
 a. Qualifikationsentscheide der beruflichen Grundbildung und der
 Berufsmaturität sowie der kantonalen höheren Fachschulen und
 der höheren Fachschulen mit Leistungsvereinbarung,
 b. Entscheide betreffend Anerkennung nicht formalisiert erworbener
-Bildung.
+Bildung,
+c. Abschlussbeurteilungen der Berufsvorbereitungsjahre.
 
-4.6 Teil: Schlussbestimmungen
+Rekurs
+
+§ 54 a.9 Entscheide der anbietenden Organisation über die Aufnahme sowie die Kosten- und Gebührenauflagen können mit Rekurs
+bei der Bildungsdirektion angefochten werden.
+
+4.7 Teil: Schlussbestimmungen
 Amtszeitbeschränkung
 
 § 55. Für die im Amt stehenden Schulleitungsmitglieder beginnt
@@ -586,7 +621,7 @@ Inkrafttreten
 § 56. Diese Verordnung tritt auf Beginn des Schuljahres 2009/
 2010 (17. August 2009) in Kraft.
 
-Anhang5
+Anhang6
 
 1
 
@@ -594,12 +629,26 @@ OS 64, 390; Begründung siehe ABl 2009, 1263.
 LS 413.21.
 3 LS 413.31.
 4 SR 412.101.
-5 Aufgehoben durch RRB vom 24. November 2010 (OS 65, 913; ABl 2010, 2650).
-In Kraft seit 1. Januar 2011.
-6 Fassung gemäss RRB vom 27. November 2013 (OS 69, 61; ABl 2013-12-06). In
-Kraft seit 1. März 2014.
-7 Aufgehoben durch RRB vom 27. November 2013 (OS 69, 61; ABl 2013-12-06).
-In Kraft seit 1. März 2014.
+5 SR 837.0.
 2
 
 14
+
+VEG BBG
+
+413.311
+
+6
+
+Aufgehoben durch RRB vom 24. November 2010 (OS 65, 913; ABl 2010,
+2650). In Kraft seit 1. Januar 2011.
+7 Fassung gemäss RRB vom 27. November 2013 (OS 69, 61; ABl 2013-12-06).
+In Kraft seit 1. März 2014.
+8 Aufgehoben durch RRB vom 27. November 2013 (OS 69, 61; ABl 2013-1206). In Kraft seit 1. März 2014.
+9 Eingefügt durch RRB vom 30. April 2014 (OS 69, 311; ABl 2014-05-09). In
+Kraft seit 18. August 2014.
+10 Fassung gemäss RRB vom 30. April 2014 (OS 69, 311; ABl 2014-05-09). In
+Kraft seit 18. August 2014.
+1. 10. 14 - 86
+
+15
