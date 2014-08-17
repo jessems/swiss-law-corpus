@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "411.400"
 title: "Ordnung für die Lehrpersonen"
 lang: "de"
-version: "2009-08-10"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.400/versions/2937/show_as_json"
+version: "2014-08-18"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.400/versions/2996/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3396"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordnung für die Lehrpersonen[^1] \*
 
-Vom 10. November 1930 (Stand 10. August 2009)
+Vom 10. November 1930 (Stand 18. August 2014)
 
 Der Erziehungsrat des Kantons Basel-Stadt,
 
@@ -103,13 +103,7 @@ in Ausführung von § 100 des Schulgesetzes vom 4. April 1929[^2], erlässt folg
 
 <sup>2</sup> Es bleibt den Erziehungsbehörden vorbehalten, die Durchführung von Veranstaltungen, die der Weiterbildung der Lehrerschaft oder den Interessen der Schule dienen, während unterrichtsfreier Stunden oder während der Schulferien anzuordnen. Sind mit dem Besuch einer solchen Veranstaltung erhebliche Mehrleistungen verbunden, so kann die Schulleitung den Lehrpersonen zu Lasten des Budgets der Schule eine angemessene Gegenleistung gewähren.
 
-###### § 18 \*
-
-<sup>1</sup> Den Lehrpersonen der vom Kanton geführten Schulen werden die ihnen bei der Ausführung von Schulausflügen und Exkursionen und sportlichen Veranstaltungen erwachsenden Kosten vergütet und zwar bei halb- oder eintägigen Veranstaltungen die Kosten der Fahrt, bei mehrtägigen die Auslagen für Fahrt, Verpflegung und Unterkunft sowie allfällige weitere besondere Auslagen. Der Schulleitung ist hierüber Rechnung zu stellen.
-
-<sup>2</sup> Die Vergütung der Kosten der Lehrpersonen der von den Gemeinden geführten Schulen richtet sich nach dem kommunalen Recht.
-
-<sup>3</sup> Für die Durchführung der Ausflüge, deren Dauer, Umfang und Kosten gelten die Weisungen der Erziehungsbehörden.
+###### § 18 \* …
 
 ###### § 19 \*
 
@@ -144,8 +138,8 @@ KB 20.12.1930
 | 25.05.2009 | 10.08.2009 | § 15 | aufgehoben | - |
 | 25.05.2009 | 10.08.2009 | § 16 | totalrevidiert | - |
 | 25.05.2009 | 01.01.2009 | § 17 | totalrevidiert | - |
-| 25.05.2009 | 10.08.2009 | § 18 | totalrevidiert | - |
 | 25.05.2009 | 10.08.2009 | § 19 | totalrevidiert | - |
+| 01.07.2014 | 18.08.2014 | § 18 | aufgehoben | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -172,7 +166,7 @@ KB 20.12.1930
 | § 15 | 25.05.2009 | 10.08.2009 | aufgehoben | - |
 | § 16 | 25.05.2009 | 10.08.2009 | totalrevidiert | - |
 | § 17 | 25.05.2009 | 01.01.2009 | totalrevidiert | - |
-| § 18 | 25.05.2009 | 10.08.2009 | totalrevidiert | - |
+| § 18 | 01.07.2014 | 18.08.2014 | aufgehoben | - |
 | § 19 | 25.05.2009 | 10.08.2009 | totalrevidiert | - |
 
 [^1]: Vom Regierungsrat genehmigt am 28. 11. 1930.
