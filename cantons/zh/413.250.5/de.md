@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.5"
 title: "Reglement für die Aufnahme in die kantonalen Handelsmittelschulen"
 lang: "de"
-version: "2012-08-20"
-source: "https://www.lexfind.ch/tolv/131216/de"
+version: "2014-08-18"
+source: "https://www.lexfind.ch/tolv/131223/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23332"
 format: "pdf"
 ---
@@ -24,25 +24,23 @@ beschliesst:
 A. Allgemeine Bestimmungen
 § 1. 1 Der Eintritt in die 1. Klasse setzt den Besuch der 2. Klasse Vorbildung
 (10. Schuljahr) der zürcherischen Sekundarstufe oder eine gleichwertige Ausbildung voraus.
-2 Es werden Schüler zu den Aufnahmeprüfungen zugelassen, die Zulassung
-zum Zeitpunkt der Anmeldung die Abteilung A der Sekundarstufe
-besuchen und, sofern bei einem oder mehreren Prüfungsfächern Anforderungsstufen vorgesehen sind, in den Anforderungsstufen I oder
-II unterrichtet werden.
+2 Es werden Schüler zu den Aufnahmeprüfungen zugelassen, die
+zum Zeitpunkt der Anmeldung die Abteilungen A oder B der Sekundarstufe besuchen.7
 § 1a.
 § 2. 1 In die 1. Klasse werden nur Bewerber zugelassen, die nicht Altersgrenze
-vor dem 1. Mai des Eintrittsjahres das 17. Alterjahr vollenden. Bei
+vor dem 1. Mai des Eintrittsjahres das 17. Altersjahr vollenden. Bei
 einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.
 2 In Ausnahmefällen entscheidet die Schulleitung über die Zulassung.
 § 3. 1 Die ordentlichen Aufnahmeprüfungen finden im 2. Semes- Prüfungstermine
 ter des Schuljahres statt.5
 2 Ausserordentliche Prüfungen können auf jedes Semesterende
-angesetzt werden, wenn besondere Gründe vorliegen (z.B. Wechsel
+angesetzt werden, wenn besondere Gründe vorliegen (z. B. Wechsel
 des Wohnortes).
 § 4. Die Durchführung der Prüfungen obliegt den einzelnen Schu- Durchführung
 len. Für ausserordentliche Prüfungen ist eine Gebühr zu entrichten.
 § 5. Die Prüfungen sind nicht öffentlich.
 
-1. 10. 12 - 78
+1. 10. 14 - 86
 
 Ausschluss der
 Öffentlichkeit
@@ -66,7 +64,8 @@ Prüfungsfächer
 Schriftliche
 Prüfung
 
-§ 8. 1 Die schriftliche Prüfung verteilt sich auf zwei Tage. Sie umfasst folgende Teile:
+§ 8.7 1 Die schriftliche Prüfung findet verteilt auf zwei Tage statt.
+Sie umfasst folgende Teile:
 Deutsch:
 Verfassen eines Textes
 90 Minuten
@@ -76,14 +75,13 @@ Sprachbetrachtung
 Französisch:
 Textverständnis, Schreiben,
 Sprachbetrachtung
-90 Minuten
+60 Minuten
 Mathematik:
 Arithmetik/Algebra
 und Geometrie
 90 Minuten
-2 Die schriftlichen Prüfungsaufgaben werden durch Fachausschüsse
-von Mittelschullehrern gestellt und mit Sekundarlehrern besprochen.
-Die mit der Prüfung beauftragten Lehrer stellen gemeinsame Bewertungsrichtlinien auf. Die schriftliche Leistung wird von Mittelschullehrern bewertet; Sekundarlehrer wirken dabei als Experten mit.
+2 Die Prüfungsaufgaben und die Bewertungsrichtlinien werden
+durch Fachkommissionen erstellt, die aus Mittelschul- und Sekundarlehrpersonen zusammengesetzt sind. Die Leistung wird von Mittelschullehrpersonen bewertet, Sekundarlehrpersonen wirken als Experten mit.
 
 Mündliche
 Prüfung
@@ -92,86 +90,39 @@ Prüfung
 Sie dauert pro Fach und Schüler etwa 15 Minuten.
 2 Die mündliche Prüfung wird in jedem Fach von einem Mittelschullehrer und einem Sekundarlehrer gemeinsam abgenommen.
 
-Prüfungsnote
-Schriftlich
+Prüfungsnoten
 
-§ 10. 1 Die schriftliche Prüfungsnote ist das Mittel aus den Noten
-in Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im
-Fach Deutsch hat die Note für den verfassten Text doppeltes, die Note
-für Textverständnis und Sprachbetrachtung einfaches Gewicht.
-2 Die mündliche Prüfungsnote ist das Mittel aus den Noten in allen
-drei Fächern.
-3 Die Fachnoten werden in ganzen, halben oder Viertelnoten ausgedrückt. Setzt sich eine Fachnote aus mehreren Teilfachnoten zusammen, so werden diese ebenfalls in ganzen, halben oder Viertelnoten
-ausgedrückt. Ergeben die Teilfachnoten ein Fachnotenmittel, das zwischen zwei Viertelnoten liegt, so wird zur näherliegenden Viertelnote
-auf- bzw. abgerundet; liegt das Fachnotenmittel genau in der Mitte, so
-ist aufzurunden.
-
-Mündlich
-Allgemein
-
+§ 10.7 1 Die Noten der einzelnen Prüfungsteile gemäss §§ 8 Abs. 1
+und 9 Abs. 1 werden in ganzen, halben oder Viertelnoten ausgedrückt.
+2 Die Note der schriftlichen Prüfung setzt sich aus den Noten der
+drei Prüfungsteile zusammen mit folgender Gewichtung: Mathematik
+40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen
+ausgedrückt. Zur Ermittlung der schriftlichen Note im Fach Deutsch
+haben die Noten für den verfassten Text sowie für Textverständnis und
+Sprachbetrachtung je hälftiges Gewicht. Die Note im Fach Deutsch
+wird in zwei Dezimalstellen ausgedrückt.
+3 Die Note der mündlichen Prüfung setzt sich aus den Noten in den
+einzelnen Fächern zusammen mit folgender Gewichtung: Mathematik
+40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen
+ausgedrückt.
 2
 
 Aufnahme in die kant. Handelsmittelschulen – Reglement
 
 413.250.5
 
-§ 11. 1 Für den Entscheid über die Aufnahme werden bei Kandi- Erfahrungsnote
-daten aus der 2. oder 3. Klasse einer öffentlichen zürcherischen Sekundarstufe oder einer entsprechenden ausserkantonalen öffentlichen
-Schule Erfahrungsnoten in den drei Prüfungsfächern berücksichtigt,
-wenn die Kandidaten im Zeitpunkt der Anmeldung:
-a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen
-besuchen,
-b. die Abteilung A der Sekundarstufe sowie in allen drei Prüfungsfächern Anforderungsstufen und davon mindestens zwei Prüfungsfächer in der Anforderungsstufe I besuchen,
-c. die Abteilung A der Sekundarstufe und in zwei Prüfungsfächern
-Anforderungsstufen und davon mindestens in einem Prüfungsfach
-die Anforderungsstufe I besuchen,
-d. die Abteilung A der Sekundarstufe und in einem Prüfungsfach die
-Anforderungsstufe und in diesem Fach die Anforderungsstufe I
-besuchen.
-2 Bei Kandidaten aus der 3. Sekundarstufe werden die Erfahrungsnoten gemäss Abs. 1 nur berücksichtigt, wenn sie das Fach Geometrie
-besucht haben.
-3 Massgebend ist das letzte reguläre Zeugnis.
-Zeugnis
-4 Die Eltern sorgen dafür, dass die entsprechende Kantonsschule Einreichungsfrist
-das Zeugnis mit der Anmeldung erhält.
-5 Als Erfahrungsnote gilt das Mittel aus den Noten Deutsch, Fran- Berechnung
-zösisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik
-zählt die Note für Arithmetik/Algebra doppelt, die Note für Geometrie
-einfach.
-§ 12. 1 Die Aufnahmeprüfung gilt als bestanden, wenn das Noten- Entscheid mit
-mittel aus schriftlicher Prüfung und Erfahrung mindestens 4,12 beträgt. Erfahrungsnote
-Wer das Mittel 3,87 nicht erreicht, wird abgewiesen. Wer einen Durchschnitt von mindestens 3,87, aber weniger als 4,12 erreicht, muss sich in
-allen Fächern einer mündlichen Prüfung unterziehen. Für die Aufnahme ist ein Durchschnitt von mindestens 4,12 (Mittel aus der Erfahrungsnote und dem Durchschnitt aller Prüfungsnoten) erforderlich.
-2 Schüler, welche die Aufnahmeprüfung ins Gymnasium nicht bestanden haben, aber die Aufnahmebedingungen der Handelsmittelschule
+§§ 11 und 12.8
+§ 13.7 1 Wer in der schriftlichen Prüfung eine Note von mindes- Aufnahmetens 3,87 erreicht, wird aufgenommen, wer eine solche von weniger als entscheid
+3,37 erreicht, wird abgewiesen. Die übrigen Kandidaten müssen die
+mündliche Prüfung ablegen.
+2 Wer in der mündlichen Prüfung eine Note von mindestens 4
+erreicht, wird aufgenommen. Die übrigen Kandidaten werden abgewiesen.
+3 Schüler, welche die Aufnahmeprüfung ins Gymnasium nicht bestanden haben, aber die Aufnahmebedingungen der Handelsmittelschule
 erfüllen, werden in die Handelsmittelschule aufgenommen, sofern sie
 eine Doppelanmeldung eingereicht haben.
-
-1. 10. 12 - 78
-
-3
-
-413.250.5
-
-Aufnahme in die kant. Handelsmittelschulen – Reglement
-
-Entscheid ohne
-Erfahrungsnote
-
-§ 13. 1 Bei Kandidaten, deren Erfahrungsnote gemäss § 11 nicht
-berücksichtigt werden kann, entscheidet allein das Prüfungsergebnis.
-Ein Mittel der schriftlichen Prüfung von mindestens 3,87 berechtigt zur
-Aufnahme; ein Mittel von weniger als 3,37 bedeutet Abweisung. Prüflinge mit Ergebnissen von mindestens 3,37, aber weniger als 3,87, werden zur mündlichen Prüfung in allen drei Fächern aufgeboten. Für die
-Aufnahme müssen sie einen Gesamtdurchschnitt von mindestens 3,87
-erreichen.
-2 Schüler, welche die Aufnahmeprüfung ins Gymnasium nicht bestanden haben, aber die Aufnahmebedingungen der Handelsmittelschule
-erfüllen, werden in die Handelsmittelschule aufgenommen, sofern sie
-eine Doppelanmeldung eingereicht haben.
-
-Übertritt aus
-Mittelschulen
-
-§ 14. 1 Schüler der 2. Klasse kantonalzürcherischer Gymnasien mit
-Anschluss an die 6. Klasse der Primarschule oder eidgenössisch anerkannter Gymnasien mit eigenem Unterbau werden prüfungsfrei aufgenommen, sofern sie an ihrer angestammten Schulabteilung in die
+§ 14. 1 Schüler der 2. Klasse kantonalzürcherischer Gymnasien mit Übertritt aus
+Anschluss an die 6. Klasse der Primarschule oder eidgenössisch aner- Mittelschulen
+kannter Gymnasien mit eigenem Unterbau werden prüfungsfrei aufgenommen, sofern sie an ihrer angestammten Schulabteilung in die
 folgende Klasse übertreten könnten. Für die Bestimmung des Promotionsstandes wird die Lateinnote nicht berücksichtigt.
 2 Schüler kantonalzürcherischer und eidgenössisch anerkannter
 Maturitätsschulen werden nach dem reglementarischen 9. Schuljahr
@@ -180,10 +131,7 @@ prüfungsfrei aufgenommen, wenn sie an ihrer angestammten Schulabteilung repetie
 eine Aufnahmeprüfung gemäss § 13 ablegen, wenn ein prüfungsfreier
 Übertritt in Frage gestellt ist. Vorbehalten bleibt § 2 (Altersgrenze).
 § 15. Die übrigen Mittelschüler haben sich den gleichen Bedingungen zu unterziehen wie die Kandidaten gemäss § 13.
-
-Probezeit
-
-§ 16. 1 Die Aufnahme in die 1. Klasse erfolgt für eine Probezeit
+§ 16. 1 Die Aufnahme in die 1. Klasse erfolgt für eine Probezeit Probezeit
 von einem Semester. Nach Ablauf der Probezeit entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.6
 2 Schüler, welche die Aufnahmeprüfung, nicht aber die Probezeit
 bestanden haben, werden im darauffolgenden Jahr prüfungsfrei wieder
@@ -192,70 +140,77 @@ nicht überschritten haben.
 3 Die bestandene Aufnahmeprüfung berechtigt zum Eintritt in die
 Probezeit nur im unmittelbar folgenden Schuljahr.
 
+1. 10. 14 - 86
+
+3
+
+413.250.5
+
+Aufnahme in die kant. Handelsmittelschulen – Reglement
+
+C. Aufnahme in höhere Klassen oder in die 1. Klasse im Laufe
+des Schuljahres
+Voraussetzungen
+
+§ 17. 1 Schüler, die in eine höhere Klasse oder nach Beginn des
+Schuljahres in die 1. Klasse eintreten wollen, müssen sich über eine
+entsprechende Vorbildung ausweisen. Der Eintritt kann spätestens ein
+Jahr vor der Abschlussprüfung erfolgen.7
+2 Schülern, die ihre bisherige Schule aus disziplinarischen Gründen
+verlassen mussten, kann ein sofortiger Übertritt an eine zürcherische
+Mittelschule verweigert werden. Der Präsident der Schulkommission
+entscheidet darüber auf Antrag der Schulleitung.
+
+Aufnahmebedingungen
+
+§ 18. 1 Schüler aus eidgenössisch anerkannten Handelsmittelschulen werden mit dem gleichen Promotionsstand prüfungsfrei übernommen, sofern der Schulwechsel durch einen Wohnortswechsel der Eltern
+notwendig wird. Allfällige Repetitionen und Provisorien in den Klassenstufen, die den zürcherischen Handelsmittelschulen entsprechen,
+werden angerechnet.
+2 Alle andern Schüler haben eine Prüfung nach Anordnung der
+Schulleitung abzulegen.
+
+Probezeit
+
+§ 19. Die Aufnahme in höhere Klassen und in die 1. Klasse im
+Laufe des Schuljahres erfolgt auf eine Probezeit von in der Regel
+einem Semester. Nach ihrem Ablauf entscheidet der Klassenkonvent
+gemäss Promotionsreglement über die endgültige Aufnahme. Vorbehalten bleibt § 18 Abs. 1.
+
+Wiedereintritt
+
+§ 20. Schüler, die ausgetreten sind, haben bei ihrem Wiedereintritt
+grundsätzlich eine Aufnahmeprüfung nach Anordnung der Schulleitung
+zu bestehen. Eine allfällige Repetition und allfällige Provisorien werden
+angerechnet.
+
+D. Schulinterner Übertritt
+Prüfungsfreier
+Übertritt Gymnasium Wirtschaftlich-rechtliches Profil/
+Handelsmittelschule
+
+§ 21. Am Ende der Probezeit kann ein prüfungsfreier Übertritt
+vom Gymnasium mit wirtschaftlich-rechtlichem Profil in die Handelsmittelschule erfolgen. Voraussetzung ist die definitive Aufnahme gemäss
+§ 16.
+
 4
 
 Aufnahme in die kant. Handelsmittelschulen – Reglement
 
 413.250.5
 
-C. Aufnahme in höhere Klassen oder in die 1. Klasse im Laufe
-des Schuljahres
-§ 17. 1 Schüler, die in eine höhere Klasse oder nach Beginn des VorausSchuljahres in die 1. Klasse eintreten wollen, müssen sich über eine setzungen
-entsprechende Vorbildung ausweisen. Der Eintritt kann spätestens ein
-Jahr vor dem Diplomabschluss erfolgen.
-2 Schülern, die ihre bisherige Schule aus disziplinarischen Gründen
-verlassen mussten, kann ein sofortiger Übertritt an eine zürcherische
-Mittelschule verweigert werden. Der Präsident der Schulkommission
-entscheidet darüber auf Antrag der Schulleitung.
-§ 18. 1 Schüler aus eidgenössisch anerkannten Handelsmittelschu- Aufnahmelen werden mit dem gleichen Promotionsstand prüfungsfrei übernom- bedingungen
-men, sofern der Schulwechsel durch einen Wohnortswechsel der Eltern
-notwendig wird. Allfällige Repetitionen und Provisorien in den Klassenstufen, die den zürcherischen Handelsmittelschulen entsprechen,
-werden angerechnet.
-2 Alle andern Schüler haben eine Prüfung nach Anordnung der
-Schulleitung abzulegen.
-§ 19. Die Aufnahme in höhere Klassen und in die 1. Klasse im Probezeit
-Laufe des Schuljahres erfolgt auf eine Probezeit von in der Regel
-einem Semester. Nach ihrem Ablauf entscheidet der Klassenkonvent
-gemäss Promotionsreglement über die endgültige Aufnahme. Vorbehalten bleibt § 18 Abs. 1.
-§ 20. Schüler, die ausgetreten sind, haben bei ihrem Wiedereintritt Wiedereintritt
-grundsätzlich eine Aufnahmeprüfung nach Anordnung der Schulleitung
-zu bestehen. Eine allfällige Repetition und allfällige Provisorien werden
-angerechnet.
-
-D. Schulinterner Übertritt
-§ 21. Am Ende der Probezeit kann ein prüfungsfreier Übertritt Prüfungsfreier
-vom Gymnasium mit wirtschaftlich-rechtlichem Profil in die Handels- Übertritt GymWirtmittelschule erfolgen. Voraussetzung ist die definitive Aufnahme gemäss nasium
-schaftlich-recht§ 16.
-liches Profil/
-Handelsmittelschule
-
-1. 10. 12 - 78
-
-5
-
-413.250.5
-
-Aufnahme in die kant. Handelsmittelschulen – Reglement
-
 E. Besondere Bestimmungen
-Freie
-Würdigung
-
-§ 22. Schulleitung oder zuständige Konvente können bei ihren
-Entscheiden über die Aufnahme besonderen Umständen angemessen
+§ 22. Schulleitung oder zuständige Konvente können bei ihren Freie
+Entscheiden über die Aufnahme besonderen Umständen angemessen Würdigung
 Rechnung tragen.
-
-Hospitanten
-
-§ 23. Die Schulleitung ist berechtigt, Schüler in besonderen Fällen ohne Prüfung für eine beschränkte Zeit als Hospitanten aufzunehmen, Hospitanten unterstehen den Promotionsbestimmungen nicht.
+§ 23. Die Schulleitung ist berechtigt, Schüler in besonderen Fäl- Hospitanten
+len ohne Prüfung für eine beschränkte Zeit als Hospitanten aufzunehmen, Hospitanten unterstehen den Promotionsbestimmungen nicht.
 
 F.
 § 24.
 
 G. Schlussbestimmung
-Gültigkeit
-
-§ 25. Dieses Reglement tritt sofort in Kraft3. Es ersetzt das Reglement für die Aufnahme in die Handelsmittelschulen der Kantonsschulen Enge und Hottingen Zürich mit Anschluss an die 2. Klasse der
+§ 25. Dieses Reglement tritt sofort in Kraft3. Es ersetzt das Reg- Gültigkeit
+lement für die Aufnahme in die Handelsmittelschulen der Kantonsschulen Enge und Hottingen Zürich mit Anschluss an die 2. Klasse der
 Sekundarschule vom 22. April 1986 und das Reglement für die Aufnahme in die Handelsmittelschulen der Kantonsschulen Büelrain Winterthur und Zürcher Oberland Wetzikon mit Anschluss an die 3. Klasse
 der Sekundarschule vom 22. April 1986. Es gilt für den Ausbildungsgang mit Berufsmaturität.
 
@@ -271,6 +226,12 @@ vom 10. Januar 1995.
 seit 22. August 2011.
 6 Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 148; ABl 2012, 289). In
 Kraft seit 20. August 2012.
+7 Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 148; ABl 2012, 289). In
+Kraft seit 18. August 2014.
+8 Aufgehoben durch RRB vom 8. Februar 2012 (OS 67, 148; ABl 2012, 289). In
+Kraft seit 18. August 2014.
 2
 
-6
+1. 10. 14 - 86
+
+5
