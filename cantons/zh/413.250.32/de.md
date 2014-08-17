@@ -1,18 +1,18 @@
 ---
 jurisdiction: "ZH"
 number: "413.250.32"
-title: "Reglement für die Aufnahme in die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich"
+title: "Reglement für die Aufnahme in die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich mit Anschluss an die 2. Klasse der Sekundarstufe"
 lang: "de"
-version: "2011-08-22"
-source: "https://zh.odat.ch/cc/413.250.32-075.html"
+version: "2014-08-18"
+source: "https://zh.odat.ch/cc/413.250.32-086.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23328"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Reglement für die Aufnahme in die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich
+Reglement für die Aufnahme in die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich mit Anschluss an die 2. Klasse der Sekundarstufe[^1]
 
-(vom 13. Januar 2010)[^1][^2]
+(vom 13. Januar 2010)<sup>1,</sup>[^2]
 
 Der Regierungsrat,
 
@@ -26,17 +26,17 @@ beschliesst:
 
 Das Aufnahmeverfahren umfasst eine Aufnahmeprüfung ans Gymnasium und eine Eignungsabklärung. An die musikalischen, sportlichen bzw. tänzerischen Fähigkeiten der Kandidatinnen und Kandidaten werden besondere Anforderungen gestellt.
 
-###### § 2 Vorbildung – Zulassung
+###### § 2 Vorbildung
 
 <sup>1</sup> Der Eintritt in die 1. Klasse setzt den Besuch der 2. Klasse (10. Schuljahr) der zürcherischen Sekundarstufe oder eine gleichwertige Ausbildung voraus.
 
-<sup>2</sup> Es werden Schülerinnen und Schüler zu den Aufnahmeprüfungen zugelassen, die im Zeitpunkt der Anmeldung die Abteilung A der Sekundarstufe besuchen und, sofern bei einem oder mehreren Prüfungsfächern Anforderungsstufen vorgesehen sind, in den Anforderungsstufen I oder II unterrichtet werden.
+<sup>2</sup> Es werden Schülerinnen und Schüler zu den Aufnahmeprüfungen zugelassen, die im Zeitpunkt der Anmeldung die Abteilungen A oder B der Sekundarstufe besuchen.[^1]
 
 ###### § 2a
 
-###### § 3 Eignungsabklärung, Anmeldetermin
+###### § 3[^1] Eignungsabklärung, Anmeldetermin
 
-Mit der Anmeldung sind Unterlagen über die besondere musikalische, tänzerische bzw. sportliche Begabung der Bewerberinnen oder Bewerber einzureichen. Anmeldetermin ist der 31. Januar.
+Mit der Anmeldung sind Unterlagen über die besondere musikalische, tänzerische oder sportliche Begabung der Bewerberinnen oder Bewerber einzureichen. Anmeldetermin ist der 15. Januar.
 
 ###### § 4 Altersgrenze
 
@@ -70,16 +70,16 @@ Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Le
 
 Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
 
-###### § 10 Schriftliche Prüfung
+###### § 10[^1] Schriftliche Prüfung
 
-<sup>1</sup> Die schriftliche Prüfung verteilt sich auf zwei Tage. Sie umfasst folgende Teile:
+<sup>1</sup> Die schriftliche Prüfung findet verteilt auf zwei Tage statt. Sie umfasst folgende Teile:
 
 | Deutsch: | Verfassen eines Textes Textverständnis und Sprachbetrachtung | 90 Minuten 45 Minuten |
 |---|---|---|
-| Französisch: | Textverständnis, Schreiben, Sprachbetrachtung | 90 Minuten |
+| Französisch: | Textverständnis, Schreiben, Sprachbetrachtung | 60 Minuten |
 | Mathematik: | Arithmetik/Algebra und Geometrie | 90 Minuten |
 
-<sup>2</sup> Die schriftlichen Prüfungsaufgaben werden durch Fachausschüsse von Mittelschullehrpersonen gestellt und mit Sekundarlehrpersonen besprochen. Die mit der Prüfung beauftragten Lehrpersonen stellen gemeinsame Bewertungsrichtlinien auf. Die schriftliche Leistung wird von Mittelschullehrpersonen bewertet. Sekundarlehrerinnen und -lehrer wirken dabei als Expertinnen und Experten mit.
+<sup>2</sup> Die Prüfungsaufgaben und die Bewertungsrichtlinien werden durch Fachkommissionen erstellt, die aus Mittelschul- und Sekundarlehrpersonen zusammengesetzt sind. Die Leistung wird von Mittelschullehrpersonen bewertet, Sekundarlehrpersonen wirken als Expertinnen und Experten mit.
 
 ###### § 11 Mündliche Prüfung
 
@@ -87,48 +87,21 @@ Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
 
 <sup>2</sup> Die mündliche Prüfung wird in jedem Fach von einer Mittelschullehrperson und einer Sekundarlehrperson gemeinsam abgenommen.
 
-###### § 12 Prüfungsnote Schriftlich – Mündlich – Allgemein
+###### § 12[^1] Prüfungsnoten
 
-<sup>1</sup> Die schriftliche Prüfungsnote ist das Mittel aus den Noten in Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Deutsch hat die Note für den verfassten Text doppeltes, die Note für Textverständnis und Sprachbetrachtung einfaches Gewicht.
+<sup>1</sup> Die Noten der einzelnen Prüfungsteile gemäss §§ 10 Abs. 1 und 11 Abs. 1 werden in ganzen, halben oder Viertelnoten ausgedrückt.
 
-<sup>2</sup> Die mündliche Prüfungsnote ist das Mittel aus den Noten in allen drei Fächern.
+<sup>2</sup> Die Note der schriftlichen Prüfung setzt sich aus den Noten der drei Prüfungsteile zusammen mit folgender Gewichtung: Mathematik 40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen ausgedrückt. Zur Ermittlung der schriftlichen Note im Fach Deutsch haben die Noten für den verfassten Text sowie für Textverständnis und Sprachbetrachtung je hälftiges Gewicht. Die Note im Fach Deutsch wird in zwei Dezimalstellen ausgedrückt.
 
-<sup>3</sup> Die Fachnoten werden in ganzen, halben oder Viertelnoten ausgedrückt. Setzt sich eine Fachnote aus mehreren Teilfachnoten zusammen, so werden diese ebenfalls in ganzen, halben oder Viertelnoten ausgedrückt. Ergeben die Teilfachnoten ein Fachnotenmittel, das zwischen zwei Viertelnoten liegt, so wird zur näherliegenden Viertelnote auf- bzw. abgerundet; liegt das Fachnotenmittel genau in der Mitte, so ist aufzurunden.
+<sup>3</sup> Die Note der mündlichen Prüfung setzt sich aus den Noten in den einzelnen Fächern zusammen mit folgender Gewichtung: Mathematik 40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen ausgedrückt.
 
-###### § 13 Erfahrungsnote
+§§ 13 und 14.[^5]
 
-<sup>1</sup> Für den Entscheid über die Aufnahme werden bei Kandidatinnen und Kandidaten aus der 2. oder 3. Klasse einer öffentlichen zürcherischen Sekundarstufe oder einer entsprechenden ausserkantonalen öffentlichen Schule Erfahrungsnoten in den drei Prüfungsfächern berücksichtigt, wenn die Kandidatinnen und Kandidaten im Zeitpunkt der Anmeldung:
+###### § 15[^1] Voraussetzung zur Aufnahme
 
-- a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen besuchen,
-- b. die Abteilung A der Sekundarstufe sowie in allen drei Prüfungsfächern Anforderungsstufen und davon mindestens zwei Prüfungsfächer in der Anforderungsstufe I besuchen,
-- c. die Abteilung A der Sekundarstufe und in zwei Prüfungsfächern Anforderungsstufen und davon mindestens in einem Prüfungsfach die Anforderungsstufe I besuchen,
-- d. die Abteilung A der Sekundarstufe und in einem Prüfungsfach die Anforderungsstufe und in diesem Fach die Anforderungsstufe I besuchen.
+<sup>1</sup> Wer in der schriftlichen Prüfung eine Note von mindestens 4 erreicht, kann aufgenommen werden. Wer eine solche von weniger als 3,75 erreicht, wird abgewiesen. Die übrigen Kandidatinnen und Kandidaten müssen die mündliche Prüfung ablegen.
 
-<sup>2</sup> Bei Kandidatinnen und Kandidaten aus der 3. Sekundarstufe werden die Erfahrungsnoten gemäss Abs. 1 nur berücksichtigt, wenn sie das Fach Geometrie besucht haben.
-
-<sup>3</sup>
-
-*Zeugnis Einreichungsfrist*
-
-Massgebend ist das letzte reguläre Zeugnis.
-
-<sup>4</sup> Die Eltern sorgen dafür, dass das Mathematisch-Naturwissenschaftliche Gymnasium Rämibühl das Zeugnis bis am 15. März erhält.
-
-*Berechnung*
-
-<sup>5</sup> Als Erfahrungsnote gilt das Mittel aus den Noten Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik zählt die Note für Arithmetik/Algebra doppelt, die Note für Geometrie einfach.
-
-###### § 14 Entscheid mit Erfahrungsnote
-
-<sup>1</sup> Die Aufnahmeprüfung gilt als bestanden, wenn der Durchschnitt aus der schriftlichen Prüfungsnote und der Erfahrungsnote mindestens 4,25 beträgt. Wer den Durchschnitt 4 nicht erreicht, wird abgewiesen. Die übrigen Kandidatinnen und Kandidaten haben die mündliche Prüfung abzulegen.
-
-<sup>2</sup> Nach der mündlichen Prüfung gilt die Aufnahmeprüfung als bestanden, wenn der Durchschnitt aus der Prüfungsnote (Mittel aus der schriftlichen und der mündlichen Prüfungsnote) und der Erfahrungsnote mindestens 4,25 ergibt. Kandidatinnen, und Kandidaten, die diesen Durchschnitt nicht erreichen, werden abgewiesen.
-
-###### § 15 Entscheid ohne Erfahrungsnote
-
-<sup>1</sup> Bei Kandidatinnen und Kandidaten, deren Erfahrungsnote gemäss § 13 nicht berücksichtigt werden kann, entscheidet allein das Prüfungsergebnis. Eine schriftliche Prüfungsnote von mindestens 4 ist Voraussetzung zur Aufnahme, eine schriftliche Prüfungsnote unter 3,5 führt zur Abweisung. Alle übrigen Kandidatinnen und Kandidaten haben die mündliche Prüfung abzulegen.
-
-<sup>2</sup> Nach der mündlichen Prüfung können Kandidatinnen und Kandidaten aufgenommen werden, bei denen das Mittel aus der schriftlichen und der mündlichen Prüfungsnote mindestens 4 ergibt; die übrigen Kandidatinnen und Kandidaten werden abgewiesen.
+<sup>2</sup> Wer in der mündlichen Prüfung eine Note von mindestens 4 erreicht, kann aufgenommen werden. Die übrigen Kandidatinnen und Kandidaten werden abgewiesen.
 
 ## 2. Prüfungsfreier Übertritt
 
@@ -148,7 +121,7 @@ Massgebend ist das letzte reguläre Zeugnis.
 
 <sup>2</sup> Die Bewerbungen werden von Kommissionen geprüft, die aus Vertretungen des Mathematisch-Naturwissenschaftlichen Gymnasiums Rämibühl und externen Fachvertreterinnen und -vertretern aus dem sportlichen, musikalischen bzw. tänzerischen Bereich zusammengesetzt sind.
 
-<sup>3</sup> Das Auswahlverfahren beginnt unmittelbar nach dem Anmeldetermin (31. Januar). Kandidatinnen und Kandidaten, die in die engere Wahl gezogen werden, können zu einem, Gespräch eingeladen werden.
+<sup>3</sup> Das Auswahlverfahren beginnt unmittelbar nach dem Anmeldetermin (15. Januar). Kandidatinnen und Kandidaten, die in die engere Wahl gezogen werden, können zu einem Gespräch eingeladen werden.[^1]
 
 <sup>4</sup> Die Kommissionen beantragen der Schulleitung Aufnahme oder Nichtaufnahme der einzelnen Kandidatinnen und Kandidaten.
 
@@ -158,7 +131,7 @@ Massgebend ist das letzte reguläre Zeugnis.
 
 <sup>1</sup> Die Schulleitung entscheidet über die Aufnahme aufgrund der Aufnahmeprüfung, der Eignungsabklärung im musikalischen, tänzerischen bzw. sportlichen Bereich und nach Massgabe der verfügbaren Plätze.
 
-<sup>2</sup> Für Schülerinnen und Schüler, welche die Anforderungen gemäss §§ 14/17 erfüllen, besteht kein Ansprach auf Aufnahme in eine K+S Klasse. Im Falle einer Abweisung sind sie jedoch berechtigt, in ein anderes kantonales Gymnasium mit Anschluss an die 2. Klasse der Sekundarstufe mit gewünschtem Profil einzutreten.
+<sup>2</sup> Es besteht kein Anspruch auf Aufnahme in eine K+S Klasse. Schülerinnen und Schüler, welche die Aufnahmeprüfung gemäss § 15 bestanden haben, sind im Falle einer Abweisung berechtigt, in ein kantonales Gymnasium mit Anschluss an die 2. Klasse der Sekundarstufe einzutreten.[^1]
 
 ## 5. Probezeit
 
@@ -208,10 +181,12 @@ Schulleitung oder zuständige Konvente können bei ihrem Entscheid über die Auf
 
 ###### § 26 Inkrafttreten
 
-Dieses Reglement tritt am 1. Januar 2000 in Kraft[^5].
+Dieses Reglement tritt am 1. Januar 2000 in Kraft[^6].
 
-[^1]: OS 65, 92; Begründung siehe ABl 2010, 118.
+[^1]: Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 143; ABl 2012, 289). In Kraft seit 18. August 2014.
 [^2]: Inkrafttreten: 1. März 2010.
 [^3]: LS 413.21.
 [^4]: Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 571; ABl 2011, 1952). In Kraft seit 22. August 2011.
-[^5]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Bildungsrates vom 17. November 1999.
+[^5]: Aufgehoben durch RRB vom 8. Februar 2012 (OS 67, 143; ABl 2012, 289). In Kraft seit 18. August 2014.
+[^6]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Bildungsrates vom 17. November 1999.
+[^7]: OS 65, 92; Begründung siehe ABl 2010, 118.
