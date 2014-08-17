@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "411.350"
 title: "Verordnung für die Schulleitungen der Volksschulen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.350/versions/2567/show_as_json"
+version: "2014-08-18"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.350/versions/2994/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4701"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung für die Schulleitungen der Volksschulen
 
-Vom 26. Juni 2012 (Stand 1. Januar 2013)
+Vom 26. Juni 2012 (Stand 18. August 2014)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -67,6 +67,7 @@ beschliesst:
   -  die Berufsorientierung innerhalb der Sekundarschule und die Gewährleistung der Durchlässigkeit innerhalb der Sekundarschule und beim Übergang in die Angebote der Sekundarstufe II,
   -  die Lernorganisation für Schülerinnen und Schüler mit besonderem Bildungsbedarf,
   -  die Tagesstrukturen,
+  -  den Einbezug der Schülerinnen und Schüler,
   -  die Kooperation mit den Erziehungsberechtigten,
   -  die Vernetzung mit ausserschulischen Partnerinnen und Partnern,
   -  das Qualitätsmanagement mit Jahres- und Mehrjahresplanung,
@@ -76,7 +77,7 @@ beschliesst:
 
 <sup>2</sup> Das Leitbild wird von der Schulleitung und der Schulkonferenz gemeinsam beschlossen.
 
-<sup>3</sup> Die übrigen Teile des Schulprogramms werden von der Schulleitung erlassen. Bei deren Erarbeitung arbeitet die Schulkonferenz mit, bei der Hausordnung zusätzlich die Schülerschaft und die Hauswartung.
+<sup>3</sup> Die übrigen Teile des Schulprogramms werden von der Schulleitung erlassen. Bei der Erarbeitung arbeitet die Schulkonferenz mit, beim Konzept für den Einbezug der Schülerinnen und Schüler und der Hausordnung zusätzlich die Schülerschaft, bei der Hausordnung zusätzlich die Hauswartung. \*
 
 <sup>4</sup> Das Schulprogramm wird jeweils für vier Jahre beschlossen.
 
@@ -104,6 +105,7 @@ beschliesst:
 - d) Gesundheitsförderung und Prävention;
 - e) Qualitätsmanagement;
 - f) Schulbibliotheken;
+- f<sup>bis</sup>) \* Einbezug der Schülerinnen und Schüler;
 - g) Kooperation mit den Erziehungsberechtigten;
 - h) Kooperation mit anderen Institutionen;
 - i) Vernetzung mit ausserschulischen Partnerinnen und Partnern.
@@ -293,12 +295,18 @@ KB 30.06.2012
 |---|---|---|---|---|
 | 26.06.2012 | 13.08.2012 | Erlass | Erstfassung | KB 30.06.2012 |
 | 16.04.2013 | 01.01.2013 | § 16 Abs. 2, lit. l) | geändert | - |
+| 27.05.2014 | 18.08.2014 | § 6 Abs. 1, lit. d), dd<sup>bis</sup>) | eingefügt | - |
+| 27.05.2014 | 18.08.2014 | § 6 Abs. 3 | geändert | - |
+| 27.05.2014 | 18.08.2014 | § 9 Abs. 1, lit. f<sup>bis</sup>) | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.06.2012 | 13.08.2012 | Erstfassung | KB 30.06.2012 |
+| § 6 Abs. 1, lit. d), dd<sup>bis</sup>) | 27.05.2014 | 18.08.2014 | eingefügt | - |
+| § 6 Abs. 3 | 27.05.2014 | 18.08.2014 | geändert | - |
+| § 9 Abs. 1, lit. f<sup>bis</sup>) | 27.05.2014 | 18.08.2014 | eingefügt | - |
 | § 16 Abs. 2, lit. l) | 16.04.2013 | 01.01.2013 | geändert | - |
 
 [^1]: SG 410.100.
