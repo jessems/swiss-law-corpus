@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.8"
 title: "Reglement für die Aufnahme ins schweizerisch-italienische Liceo artistico (Kunstgymnasium) Zürich"
 lang: "de"
-version: "2011-08-22"
-source: "https://zh.odat.ch/cc/413.250.8-075.html"
+version: "2014-08-18"
+source: "https://zh.odat.ch/cc/413.250.8-086.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23558"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,11 +22,11 @@ beschliesst:
 
 # A. Allgemeine Bestimmungen
 
-###### § 1 Vorbildung – Zulassung
+###### § 1 Vorbildung
 
 <sup>1</sup> Der Eintritt in die 1. Klasse setzt den Besuch der 2. Klasse (10. Schuljahr) der zürcherischen Sekundarstufe, fünf Jahre Primarschule und drei Jahre scuola media oder eine gleichwertige Ausbildung voraus.
 
-<sup>2</sup> Es werden Schüler zu den Aufnahmeprüfungen zugelassen, die zum Zeitpunkt der Anmeldung die Abteilung A der Sekundarstufe besuchen und, sofern bei einem oder mehreren Prüfungsfächern Anforderungsstufen vorgesehen sind, in den Anforderungsstufen I oder II unterrichtet werden.
+<sup>2</sup> Es werden Schüler zu den Aufnahmeprüfungen zugelassen, die zum Zeitpunkt der Anmeldung die Abteilungen A oder B der Sekundarstufe besuchen.[^4]
 
 ###### § 1a
 
@@ -38,7 +38,7 @@ beschliesst:
 
 ###### § 3 Prüfungstermine
 
-<sup>1</sup> Die ordentlichen Aufnahmeprüfungen finden in der Regel im 2. Semester des Schuljahres statt.[^4]
+<sup>1</sup> Die ordentlichen Aufnahmeprüfungen finden in der Regel im 2. Semester des Schuljahres statt.[^5]
 
 <sup>2</sup> Ausserordentliche Prüfungen können im ersten und zweiten Schuljahr auf das Semesterende angesetzt werden, wenn besondere Gründe vorliegen (z.B. Wechsel des Wohnortes).
 
@@ -54,7 +54,7 @@ Die Prüfungen sind nicht öffentlich.
 
 ###### § 6 Anforderungen
 
-<sup>1</sup> Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das vom Bildungsrat erlassene Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.[^4]
+<sup>1</sup> Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das vom Bildungsrat erlassene Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.[^5]
 
 <sup>2</sup> Bei Schülern, die das italienische Schulsystem durchlaufen haben, werden die Vorkenntnisse angemessen berücksichtigt.
 
@@ -66,18 +66,18 @@ Die Prüfungen sind nicht öffentlich.
 
 <sup>2</sup> Schüler, die das italienische Schulsystem durchlaufen haben und mit der Licenza di scuola media abgeschlossen haben, werden im Fach Italienisch statt in Französisch geprüft.
 
-###### § 8 Schriftliche Prüfung
+###### § 8[^4] Schriftliche Prüfung
 
-<sup>1</sup> Die schriftliche Prüfung verteilt sich auf zwei Tage. Sie umfasst folgende Teile:
+<sup>1</sup> Die schriftliche Prüfung findet verteilt auf zwei Tage statt. Sie umfasst folgende Teile:
 
 | Deutsch: | Verfassen eines Textes Textverständnis und Sprachbetrachtung | 90 Minuten 45 Minuten |
 |---|---|---|
-| Französisch: | Textverständnis, Schreiben, Sprachbetrachtung | 90 Minuten |
+| Französisch: | Textverständnis, Schreiben, Sprachbetrachtung | 60 Minuten |
 | Mathematik: | Arithmetik/Algebra und Geometrie | 90 Minuten |
 
-<sup>2</sup> Von Absolventen der italienischen scuola media wird anstelle der Französischprüfung eine Italienischprüfung von 90 Minuten verlangt.
+<sup>2</sup> Absolventen der italienischen scuola media legen anstelle der Französischprüfung eine Italienischprüfung von 60 Minuten ab.
 
-<sup>3</sup> Die schriftlichen Prüfungsaufgaben werden durch Fachausschüsse von Mittelschullehrern gestellt und mit Sekundarlehrern besprochen. Die mit der Prüfung beauftragten Lehrer stellen gemeinsame Bewertungsrichtlinien auf. Die schriftliche Leistung wird von Mittelschullehrern bewertet. Als Experten wirken Sekundarlehrer mit; bei den Absolventen der scuola media werden Fachpersonen beigezogen, die mit dem italienischen Schulsystem vertraut sind.
+<sup>3</sup> Die schriftlichen Prüfungsaufgaben und die Bewertungsrichtlinien werden durch Fachkommissionen erstellt, die aus Mittelschul- und Sekundarlehrpersonen zusammengesetzt sind. Die Leistung wird von Mittelschullehrpersonen bewertet, Sekundarlehrpersonen wirken als Experten mit. Bei den Absolventen der scuola media werden Fachpersonen beigezogen, die mit dem italienischen Schulsystem vertraut sind.
 
 ###### § 9 Gestalterische Eignungsabklärung
 
@@ -91,62 +91,33 @@ Die Prüfungen sind nicht öffentlich.
 
 <sup>2</sup> Die mündliche Prüfung wird in jedem Fach von einem Mittelschullehrer und einem Sekundarlehrer gemeinsam abgenommen; Kandidaten der italienischen scuola media werden von einem Mittelschullehrer und von einer mit dem italienischen Schulsystem vertrauten Fachperson geprüft.
 
-###### § 11 Prüfungsnote Schriftlich – Mündlich
+###### § 11[^4] Prüfungsnoten
 
-<sup>1</sup> Die schriftliche Prüfungsnote ist das Mittel aus den Noten in Deutsch, Französisch und Mathematik (für Absolventen der italienischen scuola media: Deutsch, Italienisch und Mathematik). Zur Ermittlung der Note im Fach Deutsch hat die Note für den verfassten Text doppeltes, die Note für Textverständnis und Sprachbetrachtung einfaches Gewicht.
+<sup>1</sup> Die Noten der einzelnen Prüfungsteile gemäss §§ 8 Abs. 1 und 10 Abs. 1 werden in ganzen, halben oder Viertelnoten ausgedrückt.
 
-<sup>2</sup> Die mündliche Prüfungsnote ist das Mittel aus den Noten in allen drei Fächern.
+<sup>2</sup> Die Note der schriftlichen Prüfung setzt sich aus den Noten der drei Prüfungsteile zusammen mit folgender Gewichtung: Mathematik 40%, Deutsch 40%, Französisch 20%; für Absolventen der italienischen scuola media: Mathematik 40%, Deutsch 40%, Italienisch 20%. Sie wird in zwei Dezimalstellen ausgedrückt. Zur Ermittlung der schriftlichen Note im Fach Deutsch haben die Noten für den verfassten Text sowie für Textverständnis und Sprachbetrachtung je hälftiges Gewicht. Die Note im Fach Deutsch wird in zwei Dezimalstellen ausgedrückt.
 
-<sup>3</sup>
+<sup>3</sup> Die Note der mündlichen Prüfung setzt sich aus den Noten in den einzelnen Fächern zusammen mit folgender Gewichtung: Mathematik 40%, Deutsch 40%, Französisch 20%; für Absolventen der italienischen scuola media: Mathematik 40%, Deutsch 40%, Italienisch 20%. Sie wird in zwei Dezimalstellen ausgedrückt.
 
-*Allgemein*
-
-Die Fachnoten werden in ganzen, halben oder Viertelnoten ausgedrückt. Setzt sich eine Fachnote aus mehreren Teilfachnoten zusammen, so werden diese ebenfalls in ganzen, halben oder Viertelnoten ausgedrückt. Ergeben die Teilfachnoten ein Fachnotenmittel, das zwischen zwei Viertelnoten liegt, so wird zur näher liegenden Viertelnote auf- bzw. abgerundet; liegt das Fachnotenmittel genau in der Mitte, so ist aufzurunden.
-
-###### § 12 Erfahrungsnote
-
-<sup>1</sup> Für den Entscheid über die Aufnahme werden bei Kandidaten aus der 2. oder 3. Klasse einer öffentlichen zürcherischen Sekundarstufe oder einer entsprechenden ausserkantonalen öffentlichen Schule Erfahrungsnoten in den drei Prüfungsfächern berücksichtigt, wenn die Kandidaten im Zeitpunkt der Anmeldung:
-
-- a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen besuchen,
-- b. die Abteilung A der Sekundarstufe sowie in allen drei Prüfungsfächern Anforderungsstufen und davon mindestens zwei Prüfungsfächer in der Anforderungsstufe I besuchen,
-- c. die Abteilung A der Sekundarstufe und in zwei Prüfungsfächern Anforderungsstufen und davon mindestens in einem Prüfungsfach die Anforderungsstufe I besuchen,
-- d. die Abteilung A der Sekundarstufe und in einem Prüfungsfach die Anforderungsstufe und in diesem Fach die Anforderungsstufe I besuchen.
-
-<sup>2</sup> Bei Kandidaten aus der 3. Sekundarstufe werden die Erfahrungsnoten gemäss Abs. 1 nur berücksichtigt, wenn sie das Fach Geometrie besucht haben.
-
-<sup>3</sup>
-
-*Zeugnis Einreichungsfrist*
-
-Massgebend ist das letzte reguläre Zeugnis.
-
-<sup>4</sup> Die Eltern sorgen dafür, dass das Liceo artistico das Zeugnis mit der Anmeldung erhält.
-
-*Berechnung*
-
-<sup>5</sup> Als Erfahrungsnote gilt das Mittel aus den Noten in Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik zählt die Note für Arithmetik/Algebra doppelt, die Note für Geometrie einfach.
+###### § 12[^6]
 
 ###### § 13
 
-###### § 14 Entscheid mit Erfahrungsnote
+###### § 14[^6]
 
-<sup>1</sup> Die Aufnahmeprüfung gilt als bestanden, wenn der Durchschnitt aus der schriftlichen Prüfungsnote und der Erfahrungsnote mindestens 4,25 beträgt. Wer den Durchschnitt 4 nicht erreicht, wird abgewiesen. Die übrigen Kandidaten haben die mündliche Prüfung abzulegen.
+###### § 15[^4] Voraussetzung zur Aufnahme
 
-<sup>2</sup> Nach der mündlichen Prüfung gilt die Aufnahmeprüfung als bestanden, wenn der Durchschnitt aus der Prüfungsnote (Mittel aus der schriftlichen und der mündlichen Prüfungsnote) und der Erfahrungsnote mindestens 4,25 ergibt. Kandidaten, die diesen Durchschnitt nicht erreichen, werden abgewiesen.
-
-###### § 15 Entscheid ohne Erfahrungsnote
-
-<sup>1</sup> Bei Kandidaten, deren Erfahrungsnote gemäss § 12 nicht berücksichtigt werden kann, entscheidet allein das Prüfungsergebnis. Eine schriftliche Prüfungsnote von mindestens 4 ist Voraussetzung zur Aufnahme, eine schriftliche Prüfungsnote unter 3,5 führt zur Abweisung. Alle übrigen Kandidaten haben die mündliche Prüfung abzulegen.
+<sup>1</sup> Wer in der schriftlichen Prüfung eine Note von mindestens 4 erreicht, kann aufgenommen werden, wer eine solche von weniger als 3,75 erreicht, wird abgewiesen. Die übrigen Kandidaten müssen die mündliche Prüfung ablegen.
 
 <sup>2</sup> Bei Schülern, welche staatlich anerkannte italienische Schulen durchlaufen haben, wird die in Worten ausgedrückte Qualifikation des letzten Zeugnisses angemessen berücksichtigt.
 
-<sup>3</sup> Nach der mündlichen Prüfung können Kandidaten aufgenommen werden, bei denen das Mittel aus der schriftlichen und der mündlichen Prüfungsnote mindestens 4 ergibt; die übrigen Kandidaten werden abgewiesen.
+<sup>3</sup> Wer in der mündlichen Prüfung eine Note von mindestens 4 erreicht, kann aufgenommen werden. Die übrigen Kandidaten werden abgewiesen.
 
 ###### § 16 Übertritt aus Gymnasien
 
 <sup>1</sup> Auf eine Prüfung in den Fächern Deutsch, Französisch und Mathematik wird bei Schülern der 2. Klasse kantonalzürcherischer Gymnasien mit Anschluss an die 6. Klasse der Primarschule verzichtet, sofern sie in ihrem letzten regulären Zeugnis einen Notendurchschnitt von mindestens 4,5 erreichten.
 
-<sup>2</sup> Für Schüler anderer eidgenössisch anerkannter Gymnasien mit eigenem Unterbau gilt diese Regelung sinngemäss. Die übrigen Mittelschüler haben sich den gleichen Bedingungen zu unterziehen wie die Kandidaten gemäss § 15.
+<sup>2</sup> Für Schüler anderer eidgenössisch anerkannter Gymnasien mit eigenem Unterbau gilt diese Regelung sinngemäss, sofern der Schulwechsel wegen eines Wohnortswechsels der Inhaber der elterlichen Sorge notwendig wird. Die übrigen Mittelschüler haben sich den gleichen Bedingungen zu unterziehen wie die Kandidaten gemäss § 15.[^4]
 
 <sup>3</sup> Auch die Kandidaten, denen ein prüfungsfreier Übertritt in den Fächern Deutsch, Französisch und Mathematik gewährt wird, haben sich einer Eignungsabklärung in den gestalterischen Fächern zu unterziehen.
 
@@ -154,7 +125,7 @@ Massgebend ist das letzte reguläre Zeugnis.
 
 <sup>1</sup> Die Schulleitung entscheidet über die Aufnahme aufgrund der Aufnahmeprüfung, der Eignungsabklärung in den gestalterischen Fächern und nach Massgabe der verfügbaren Plätze.
 
-<sup>2</sup> Für Schüler, welche die Anforderungen gemäss § 14, 15 oder 16 erfüllen, besteht kein Anspruch auf Aufnahme. Sie sind jedoch berechtigt, in eine andere kantonale Mittelschule des gestuften Bildungsganges einzutreten.
+<sup>2</sup> Für Schüler, welche die Anforderungen gemäss §§ 15 und 16 erfüllen, besteht kein Anspruch auf Aufnahme. Sie sind jedoch berechtigt, in eine andere kantonale Mittelschule des gestuften Bildungsganges einzutreten.[^4]
 
 <sup>3</sup> Schüler, die keine Aufnahmeprüfung in Französisch abgelegt haben, haben keinen Anspruch auf Eintritt in eine andere kantonale Mittelschule.
 
@@ -206,10 +177,12 @@ Schulleitung oder zuständige Konvente können bei ihren Entscheiden über die A
 
 ###### § 25 Gültigkeit
 
-Das vorliegende Reglement tritt am 1. Januar 1989[^5] in Kraft.
+Das vorliegende Reglement tritt am 1. Januar 1989[^7] in Kraft.
 
 [^1]: OS 65, 96; Begründung siehe ABl 2010, 118.
 [^2]: Inkrafttreten: 1. März 2010.
 [^3]: LS 413.21.
-[^4]: Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 575; ABl 2011, 1952). In Kraft seit 22. August 2011.
-[^5]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 5. Juli 1988.
+[^4]: Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 152; ABl 2012, 289). In Kraft seit 18. August 2014.
+[^5]: Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 575; ABl 2011, 1952). In Kraft seit 22. August 2011.
+[^6]: Aufgehoben durch RRB vom 8. Februar 2012 (OS 67, 152; ABl 2012, 289). In Kraft seit 18. August 2014.
+[^7]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 5. Juli 1988.
