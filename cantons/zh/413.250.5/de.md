@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.5"
 title: "Reglement für die Aufnahme in die kantonalen Handelsmittelschulen"
 lang: "de"
-version: "2012-08-20"
-source: "https://zh.odat.ch/cc/413.250.5-078.html"
+version: "2014-08-18"
+source: "https://zh.odat.ch/cc/413.250.5-086.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23332"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,23 +22,23 @@ beschliesst:
 
 # A. Allgemeine Bestimmungen
 
-###### § 1 Vorbildung – Zulassung
+###### § 1 Vorbildung
 
 <sup>1</sup> Der Eintritt in die 1. Klasse setzt den Besuch der 2. Klasse (10. Schuljahr) der zürcherischen Sekundarstufe oder eine gleichwertige Ausbildung voraus.
 
-<sup>2</sup> Es werden Schüler zu den Aufnahmeprüfungen zugelassen, die zum Zeitpunkt der Anmeldung die Abteilung A der Sekundarstufe besuchen und, sofern bei einem oder mehreren Prüfungsfächern Anforderungsstufen vorgesehen sind, in den Anforderungsstufen I oder II unterrichtet werden.
+<sup>2</sup> Es werden Schüler zu den Aufnahmeprüfungen zugelassen, die zum Zeitpunkt der Anmeldung die Abteilungen A oder B der Sekundarstufe besuchen.[^4]
 
 ###### § 1a
 
 ###### § 2 Altersgrenze
 
-<sup>1</sup> In die 1. Klasse werden nur Bewerber zugelassen, die nicht vor dem 1. Mai des Eintrittsjahres das 17. Alterjahr vollenden. Bei einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.
+<sup>1</sup> In die 1. Klasse werden nur Bewerber zugelassen, die nicht vor dem 1. Mai des Eintrittsjahres das 17. Altersjahr vollenden. Bei einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.
 
 <sup>2</sup> In Ausnahmefällen entscheidet die Schulleitung über die Zulassung.
 
 ###### § 3 Prüfungstermine
 
-<sup>1</sup> Die ordentlichen Aufnahmeprüfungen finden im 2. Semester des Schuljahres statt.[^4]
+<sup>1</sup> Die ordentlichen Aufnahmeprüfungen finden im 2. Semester des Schuljahres statt.[^5]
 
 <sup>2</sup> Ausserordentliche Prüfungen können auf jedes Semesterende angesetzt werden, wenn besondere Gründe vorliegen (z.B. Wechsel des Wohnortes).
 
@@ -52,7 +52,7 @@ Die Prüfungen sind nicht öffentlich.
 
 # B. Aufnahme in die 1. Klasse
 
-###### § 6[^4] Anforderungen
+###### § 6[^5] Anforderungen
 
 Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das vom Bildungsrat erlassene Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.
 
@@ -60,16 +60,16 @@ Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Le
 
 Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
 
-###### § 8 Schriftliche Prüfung
+###### § 8[^4] Schriftliche Prüfung
 
-<sup>1</sup> Die schriftliche Prüfung verteilt sich auf zwei Tage. Sie umfasst folgende Teile:
+<sup>1</sup> Die schriftliche Prüfung findet verteilt auf zwei Tage statt. Sie umfasst folgende Teile:
 
 | Deutsch: | Verfassen eines Textes Textverständnis und Sprachbetrachtung | 90 Minuten 45 Minuten |
 |---|---|---|
-| Französisch: | Textverständnis, Schreiben, Sprachbetrachtung | 90 Minuten |
+| Französisch: | Textverständnis, Schreiben, Sprachbetrachtung | 60 Minuten |
 | Mathematik: | Arithmetik/Algebra und Geometrie | 90 Minuten |
 
-<sup>2</sup> Die schriftlichen Prüfungsaufgaben werden durch Fachausschüsse von Mittelschullehrern gestellt und mit Sekundarlehrern besprochen. Die mit der Prüfung beauftragten Lehrer stellen gemeinsame Bewertungsrichtlinien auf. Die schriftliche Leistung wird von Mittelschullehrern bewertet; Sekundarlehrer wirken dabei als Experten mit.
+<sup>2</sup> Die Prüfungsaufgaben und die Bewertungsrichtlinien werden durch Fachkommissionen erstellt, die aus Mittelschul- und Sekundarlehrpersonen zusammengesetzt sind. Die Leistung wird von Mittelschullehrpersonen bewertet, Sekundarlehrpersonen wirken als Experten mit.
 
 ###### § 9 Mündliche Prüfung
 
@@ -77,48 +77,23 @@ Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
 
 <sup>2</sup> Die mündliche Prüfung wird in jedem Fach von einem Mittelschullehrer und einem Sekundarlehrer gemeinsam abgenommen.
 
-###### § 10 Prüfungsnote Schriftlich – Mündlich – Allgemein
+###### § 10[^4] Prüfungsnoten
 
-<sup>1</sup> Die schriftliche Prüfungsnote ist das Mittel aus den Noten in Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Deutsch hat die Note für den verfassten Text doppeltes, die Note für Textverständnis und Sprachbetrachtung einfaches Gewicht.
+<sup>1</sup> Die Noten der einzelnen Prüfungsteile gemäss §§ 8 Abs. 1 und 9 Abs. 1 werden in ganzen, halben oder Viertelnoten ausgedrückt.
 
-<sup>2</sup> Die mündliche Prüfungsnote ist das Mittel aus den Noten in allen drei Fächern.
+<sup>2</sup> Die Note der schriftlichen Prüfung setzt sich aus den Noten der drei Prüfungsteile zusammen mit folgender Gewichtung: Mathematik 40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen ausgedrückt. Zur Ermittlung der schriftlichen Note im Fach Deutsch haben die Noten für den verfassten Text sowie für Textverständnis und Sprachbetrachtung je hälftiges Gewicht. Die Note im Fach Deutsch wird in zwei Dezimalstellen ausgedrückt.
 
-<sup>3</sup> Die Fachnoten werden in ganzen, halben oder Viertelnoten ausgedrückt. Setzt sich eine Fachnote aus mehreren Teilfachnoten zusammen, so werden diese ebenfalls in ganzen, halben oder Viertelnoten ausgedrückt. Ergeben die Teilfachnoten ein Fachnotenmittel, das zwischen zwei Viertelnoten liegt, so wird zur näherliegenden Viertelnote auf- bzw. abgerundet; liegt das Fachnotenmittel genau in der Mitte, so ist aufzurunden.
+<sup>3</sup> Die Note der mündlichen Prüfung setzt sich aus den Noten in den einzelnen Fächern zusammen mit folgender Gewichtung: Mathematik 40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen ausgedrückt.
 
-###### § 11 Erfahrungsnote
+§§ 11 und 12.[^6]
 
-<sup>1</sup> Für den Entscheid über die Aufnahme werden bei Kandidaten aus der 2. oder 3. Klasse einer öffentlichen zürcherischen Sekundarstufe oder einer entsprechenden ausserkantonalen öffentlichen Schule Erfahrungsnoten in den drei Prüfungsfächern berücksichtigt, wenn die Kandidaten im Zeitpunkt der Anmeldung:
+###### § 13[^4] Aufnahmeentscheid
 
-- a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen besuchen,
-- b. die Abteilung A der Sekundarstufe sowie in allen drei Prüfungsfächern Anforderungsstufen und davon mindestens zwei Prüfungsfächer in der Anforderungsstufe I besuchen,
-- c. die Abteilung A der Sekundarstufe und in zwei Prüfungsfächern Anforderungsstufen und davon mindestens in einem Prüfungsfach die Anforderungsstufe I besuchen,
-- d. die Abteilung A der Sekundarstufe und in einem Prüfungsfach die Anforderungsstufe und in diesem Fach die Anforderungsstufe I besuchen.
+<sup>1</sup> Wer in der schriftlichen Prüfung eine Note von mindestens 3,87 erreicht, wird aufgenommen, wer eine solche von weniger als 3,37 erreicht, wird abgewiesen. Die übrigen Kandidaten müssen die mündliche Prüfung ablegen.
 
-<sup>2</sup> Bei Kandidaten aus der 3. Sekundarstufe werden die Erfahrungsnoten gemäss Abs. 1 nur berücksichtigt, wenn sie das Fach Geometrie besucht haben.
+<sup>2</sup> Wer in der mündlichen Prüfung eine Note von mindestens 4 erreicht, wird aufgenommen. Die übrigen Kandidaten werden abgewiesen.
 
-<sup>3</sup>
-
-*Zeugnis Einreichungsfrist*
-
-Massgebend ist das letzte reguläre Zeugnis.
-
-<sup>4</sup> Die Eltern sorgen dafür, dass die entsprechende Kantonsschule das Zeugnis mit der Anmeldung erhält.
-
-*Berechnung*
-
-<sup>5</sup> Als Erfahrungsnote gilt das Mittel aus den Noten Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik zählt die Note für Arithmetik/Algebra doppelt, die Note für Geometrie einfach.
-
-###### § 12 Entscheid mit Erfahrungsnote
-
-<sup>1</sup> Die Aufnahmeprüfung gilt als bestanden, wenn das Notenmittel aus schriftlicher Prüfung und Erfahrung mindestens 4,12 beträgt. Wer das Mittel 3,87 nicht erreicht, wird abgewiesen. Wer einen Durchschnitt von mindestens 3,87, aber weniger als 4,12 erreicht, muss sich in allen Fächern einer mündlichen Prüfung unterziehen. Für die Aufnahme ist ein Durchschnitt von mindestens 4,12 (Mittel aus der Erfahrungsnote und dem Durchschnitt aller Prüfungsnoten) erforderlich.
-
-<sup>2</sup> Schüler, welche die Aufnahmeprüfung ins Gymnasium nicht bestanden haben, aber die Aufnahmebedingungen der Handelsmittelschule erfüllen, werden in die Handelsmittelschule aufgenommen, sofern sie eine Doppelanmeldung eingereicht haben.
-
-###### § 13 Entscheid ohne Erfahrungsnote
-
-<sup>1</sup> Bei Kandidaten, deren Erfahrungsnote gemäss § 11 nicht berücksichtigt werden kann, entscheidet allein das Prüfungsergebnis. Ein Mittel der schriftlichen Prüfung von mindestens 3,87 berechtigt zur Aufnahme; ein Mittel von weniger als 3,37 bedeutet Abweisung. Prüflinge mit Ergebnissen von mindestens 3,37, aber weniger als 3,87, werden zur mündlichen Prüfung in allen drei Fächern aufgeboten. Für die Aufnahme müssen sie einen Gesamtdurchschnitt von mindestens 3,87 erreichen.
-
-<sup>2</sup> Schüler, welche die Aufnahmeprüfung ins Gymnasium nicht bestanden haben, aber die Aufnahmebedingungen der Handelsmittelschule erfüllen, werden in die Handelsmittelschule aufgenommen, sofern sie eine Doppelanmeldung eingereicht haben.
+<sup>3</sup> Schüler, welche die Aufnahmeprüfung ins Gymnasium nicht bestanden haben, aber die Aufnahmebedingungen der Handelsmittelschule erfüllen, werden in die Handelsmittelschule aufgenommen, sofern sie eine Doppelanmeldung eingereicht haben.
 
 ###### § 14 Übertritt aus Mittelschulen
 
@@ -134,7 +109,7 @@ Die übrigen Mittelschüler haben sich den gleichen Bedingungen zu unterziehen w
 
 ###### § 16 Probezeit
 
-<sup>1</sup> Die Aufnahme in die 1. Klasse erfolgt für eine Probezeit von einem Semester. Nach Ablauf der Probezeit entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.[^5]
+<sup>1</sup> Die Aufnahme in die 1. Klasse erfolgt für eine Probezeit von einem Semester. Nach Ablauf der Probezeit entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.[^7]
 
 <sup>2</sup> Schüler, welche die Aufnahmeprüfung, nicht aber die Probezeit bestanden haben, werden im darauffolgenden Jahr prüfungsfrei wieder in die Probezeit aufgenommen, sofern sie die Altersgrenze gemäss § 2 nicht überschritten haben.
 
@@ -144,7 +119,7 @@ Die übrigen Mittelschüler haben sich den gleichen Bedingungen zu unterziehen w
 
 ###### § 17 Voraussetzungen
 
-<sup>1</sup> Schüler, die in eine höhere Klasse oder nach Beginn des Schuljahres in die 1. Klasse eintreten wollen, müssen sich über eine entsprechende Vorbildung ausweisen. Der Eintritt kann spätestens ein Jahr vor dem Diplomabschluss erfolgen.
+<sup>1</sup> Schüler, die in eine höhere Klasse oder nach Beginn des Schuljahres in die 1. Klasse eintreten wollen, müssen sich über eine entsprechende Vorbildung ausweisen. Der Eintritt kann spätestens ein Jahr vor der Abschlussprüfung erfolgen.[^4]
 
 <sup>2</sup> Schülern, die ihre bisherige Schule aus disziplinarischen Gründen verlassen mussten, kann ein sofortiger Übertritt an eine zürcherische Mittelschule verweigert werden. Der Präsident der Schulkommission entscheidet darüber auf Antrag der Schulleitung.
 
@@ -186,11 +161,13 @@ Die Schulleitung ist berechtigt, Schüler in besonderen Fällen ohne Prüfung f�
 
 ###### § 25 Gültigkeit
 
-Dieses Reglement tritt sofort in Kraft[^6]. Es ersetzt das Reglement für die Aufnahme in die Handelsmittelschulen der Kantonsschulen Enge und Hottingen Zürich mit Anschluss an die 2. Klasse der Sekundarschule vom 22. April 1986 und das Reglement für die Aufnahme in die Handelsmittelschulen der Kantonsschulen Büelrain Winterthur und Zürcher Oberland Wetzikon mit Anschluss an die 3.Klasse der Sekundarschule vom 22. April 1986. Es gilt für den Ausbildungsgang mit Berufsmaturität.
+Dieses Reglement tritt sofort in Kraft[^8]. Es ersetzt das Reglement für die Aufnahme in die Handelsmittelschulen der Kantonsschulen Enge und Hottingen Zürich mit Anschluss an die 2. Klasse der Sekundarschule vom 22. April 1986 und das Reglement für die Aufnahme in die Handelsmittelschulen der Kantonsschulen Büelrain Winterthur und Zürcher Oberland Wetzikon mit Anschluss an die 3.Klasse der Sekundarschule vom 22. April 1986. Es gilt für den Ausbildungsgang mit Berufsmaturität.
 
 [^1]: OS 65, 94; Begründung siehe ABl 2010, 118.
 [^2]: Inkrafttreten: 1. März 2010.
 [^3]: LS 413.21.
-[^4]: Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 573; ABl 2011, 1952). In Kraft seit 22. August 2011.
-[^5]: Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 148; ABl 2012, 289). In Kraft seit 20. August 2012.
-[^6]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 10. Januar 1995.
+[^4]: Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 148; ABl 2012, 289). In Kraft seit 18. August 2014.
+[^5]: Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 573; ABl 2011, 1952). In Kraft seit 22. August 2011.
+[^6]: Aufgehoben durch RRB vom 8. Februar 2012 (OS 67, 148; ABl 2012, 289). In Kraft seit 18. August 2014.
+[^7]: Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 148; ABl 2012, 289). In Kraft seit 20. August 2012.
+[^8]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 10. Januar 1995.
