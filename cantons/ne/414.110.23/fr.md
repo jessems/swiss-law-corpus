@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.23"
 title: "Règlement des études des personnes en formation au CIFOM-ET (admission, promotion, procédure de qualification)"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/63955/fr"
+version: "2014-08-18"
+source: "https://www.lexfind.ch/tolv/63957/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12224"
 format: "pdf"
 ---
@@ -18,9 +18,8 @@ Règlement
 des études des personnes en formation au CIFOM-ET
 (admission, promotion, procédure de qualification)
 
-Etat au
-er
-1 août 2013
+Etat en
+août 2014
 
 Le Département de l'éducation, de la culture et des sports de la République et
 Canton de Neuchâtel,
@@ -249,14 +248,14 @@ Toutes les moyennes sont calculées au dixième et arrondies au dixième
 supérieur, à partir de cinq centièmes.
 Bulletin périodique
 
-Art. 17 1Les résultats sont consignés dans un bulletin périodique qui est
-adressé:
+Art. 178) 1Les résultats sont consignés dans un bulletin périodique qui est
+communiqué:
 – à la personne en formation si elle est majeure;
 – à son représentant légal si elle est mineure.
 2
 
 Si la personne en formation se trouve en formation alternée école-entreprise,
-ses bulletins périodiques sont également adressés à l'entreprise.
+ses bulletins périodiques sont également communiqués à l'entreprise.
 Bulletin semestriel
 
 Art. 18
@@ -312,16 +311,20 @@ b) une moyenne annuelle de travail pratique de 4.0 au moins;
 c) pas plus de trois notes de branches inférieures à 4.0;
 d) aucune note de branches inférieure à 3.0.
 
-Promotion
-conditionnelle
+8)
 
 4
+
+Teneur selon A du 19 juin 2014 (FO 2014 N° 26) avec effet au début de l'année scolaire
+2014-2015
+
+414.110.23
+Promotion
+conditionnelle
 
 Art. 23 1Dans des cas particuliers indépendants de la volonté de la personne
 en formation (maladie, accident ou autres circonstances exceptionnelles), le
 conseil des maîtres peut accorder une promotion conditionnelle à une
-
-414.110.23
 personne en formation qui ne remplit pas les conditions requises à l'article 22
 du présent règlement.
 2
@@ -394,6 +397,9 @@ qualification pour des raisons indépendantes de sa volonté doit fournir une
 excuse valable et dûment motivée. Sur décision de la commission d'examen,
 elle peut se présenter à la prochaine session de la procédure de qualification.
 
+5
+
+414.110.23
 Exclusion de la
 procédure de
 qualification
@@ -401,10 +407,6 @@ qualification
 Art. 29 1La personne en formation qui utilise des moyens non autorisés lors
 du déroulement d'une épreuve est exclue de la session de la procédure de
 qualification sur décision de la commission d'examen.
-
-5
-
-414.110.23
 2
 
 La personne en formation exclue peut se représenter selon les dispositions
@@ -412,7 +414,7 @@ fixées à l'article 28 du présent règlement. Elle ne peut, en revanche, se
 prévaloir d'aucune note finale acquise.
 Diplôme de l'école
 
-Art. 308) 1L'ET peut délivrer un diplôme aux personnes ayant suivi une
+Art. 309) 1L'ET peut délivrer un diplôme aux personnes ayant suivi une
 formation à plein temps amenant au CFC. Le diplôme récompense l'élève
 ayant suivi l'enseignement avec assiduité et obtenu de très bons résultats au
 terme de sa formation. Pour l'obtention du diplôme d'école, l'élève doit
@@ -430,7 +432,7 @@ TITRE VI
 Dispositions finales
 Voies de recours
 
-Art. 319) 1Les décisions prises en application du présent règlement, hormis
+Art. 3110) 1Les décisions prises en application du présent règlement, hormis
 celles relatives à l'examen de fin de formation, peuvent faire l'objet d'un
 recours auprès de la direction générale du CIFOM, Serre 62, 2300 La Chauxde-Fonds.
 2
@@ -441,7 +443,7 @@ faire l'objet d'un recours auprès du Département de l'éducation et de la fami
 
 Le recours doit être adressé par écrit, dans les trente jours dès la réception de
 la décision, selon la loi sur la procédure et la juridiction administratives, du 27
-juin 197910).
+juin 197911).
 Abrogation
 
 Art. 32 Le présent règlement abroge le règlement des études relatif à la
@@ -463,15 +465,15 @@ Le présent règlement entre en vigueur dès l'année scolaire 2009-
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil systématique de la législation neuchâteloise.
 
-8)
+9)
 
 Teneur selon A du 10 décembre 2009 (FO 2009 N°50)
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
 (FO 2013 N° 31), avec effet au 1 août 2013.
-10)
+11)
 RSN 152.130
-9)
+10)
 
 6
