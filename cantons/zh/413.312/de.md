@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.312"
 title: "Verordnung über die Finanzierung von Leistungen der Berufsbildung"
 lang: "de"
-version: "2014-05-16"
-source: "https://zh.odat.ch/cc/413.312-085.html"
+version: "2014-08-18"
+source: "https://zh.odat.ch/cc/413.312-086.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23086"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -107,6 +107,12 @@ Das Amt kann die Ausrichtung von Staatsbeiträgen von Auflagen wie Mindest- oder
 
 <sup>4</sup> Für Angebote der allgemeinen Weiterbildung, die keine Grundkompetenzen im Sinne von Abs. 1 vermitteln, kann die Bildungsdirektion in besonderen Fällen Subventionen von höchstens 75% der anrechenbaren Aufwendungen ausrichten.
 
+###### § 5f[^6] Kostenanteil für Berufsvorbereitungsjahre
+
+<sup>1</sup> Das Amt richtet den Anbietenden von Berufsvorbereitungsjahren die Kostenanteile gemäss § 36 Abs. 2 lit. b EG BBG als Pauschalen aus.
+
+<sup>2</sup> Massgebend ist die Anzahl Lernender mit stipendienrechtlichem Wohnsitz im Kanton Zürich während des Schuljahres. Im Übrigen richtet sich die Höhe der Pauschalen nach Anhang 3.
+
 ###### § 6 Investitionsbeiträge
 
 <sup>1</sup> Einer Bildungseinrichtung kann ausnahmsweise ein Investitionsbeitrag nach § 38 EG BBG geleistet werden, wenn
@@ -155,13 +161,19 @@ Beiträge können durch das Amt gekürzt, verweigert oder zurückgefordert werde
 - b. die Beiträge zweckwidrig verwendet werden,
 - c. Beiträge durch falsche Angaben oder Verschweigen wesentlicher Tatsachen erwirkt worden sind.
 
-# D. Gebühren
+# D. Gemeindebeiträge[^6]
+
+###### § 13a[^6] Berufsvorbereitungsjahr
+
+Die Gemeinden übernehmen für die Lernenden, die in ihrer Gemeinde stipendienrechtlichen Wohnsitz haben, die Kosten, die nach Abzug der Kostenanteile nach § 5 f und der Beiträge der Lernenden oder der Eltern nach § 18 a verbleiben.
+
+# E.[^7] Gebühren
 
 ###### § 14[^4] Gebühren
 
 Das Amt und die Leistungsanbietenden erheben die in § 41 EG BBG vorgesehenen Gebühren nach Anhang 1.
 
-# E. Schul- und Kursgelder
+# F.[^7] Schul- und Kursgelder
 
 ###### § 15 Höhe – a. Grundsatz
 
@@ -187,7 +199,7 @@ Wird eine mit der Bildungseinrichtung vereinbarte Mindestzahl an Teilnehmenden n
 
 ###### § 18 d. Nachholbildung
 
-<sup>1</sup> Personen, die eine Nachholbildung gemäss § 42 lit. b der Verordnung zum EG BBG vom 8. Juli 2009 (VEG BBG)[^6] absolvieren, entrichten
+<sup>1</sup> Personen, die eine Nachholbildung gemäss § 42 lit. b der Verordnung zum EG BBG vom 8. Juli 2009 (VEG BBG)[^8] absolvieren, entrichten
 
 - a. ein Schul- oder Kursgeld,
 - b. die im Zusammenhang mit dem Qualifikationsverfahren stehenden Materialkosten,
@@ -200,6 +212,19 @@ Wird eine mit der Bildungseinrichtung vereinbarte Mindestzahl an Teilnehmenden n
 - c. die Anmeldung zum Qualifikationsverfahren,
 - d. der Entscheid betreffend Zulassung oder Nichtzulassung zum Qualifikationsverfahren,
 - e. das Qualifikationsverfahren (Prüfung).
+
+###### § 18a[^6] e. Berufsvorbereitungsjahr
+
+<sup>1</sup> Der Beitrag einer oder eines Lernenden oder ihrer oder seiner Eltern für ein Berufsvorbereitungsjahr beträgt pro Schuljahr:
+
+- a. für die schulischen, praktischen und integrationsorientierten Angebote: höchstens Fr. 2500,
+- b. für die betrieblichen Angebote: höchstens Fr. 500.
+
+<sup>2</sup> Die Anbietenden können eine Anmeldegebühr von höchstens Fr. 200 erheben. Die Gebühr wird an den Beitrag gemäss Abs. 1 angerechnet.
+
+<sup>3</sup> Für Lernende, die sich nach Zustellung des Aufnahmeentscheids abmelden oder vor Beginn des 2. Semesters das Berufsvorbereitungsjahr abbrechen, wird die Hälfte des Beitrags gemäss Abs. 1 geschuldet. Erfolgt der Abbruch im zweiten Semester, ist der volle Beitrag geschuldet.
+
+<sup>4</sup> Die Gemeinden können in Härtefällen oder bei begründetem Abbruch des Berufsvorbereitungsjahres auf Gesuch hin den Beitrag gemäss Abs. 1 herabsetzen oder darauf verzichten.
 
 ###### § 19 Zahlungstermin
 
@@ -219,7 +244,7 @@ Wird eine mit der Bildungseinrichtung vereinbarte Mindestzahl an Teilnehmenden n
 
 Für Unterrichtsmaterial und von der Bildungseinrichtung abgegebene persönliche Lehrmittel wird eine kostendeckende Pauschale verrechnet.
 
-# F. Schlussbestimmungen
+# G.[^7] Schlussbestimmungen
 
 ###### § 22 Übergangsbestimmung
 
@@ -249,7 +274,7 @@ Erfüllt ein Angebot der berufsorientierten oder der allgemeinen Weiterbildung d
 
 Für Semester der Bildungsgänge an höheren Fachschulen, die vor dem 16. Mai 2014 begonnen haben, gelten die Semesterpauschalen gemäss Anhang 2 dieser Verordnung in der Fassung vom 19. Dezember 2012.
 
-# Anhang 1[^4]
+# Anhang 1[^4][^7]
 
 Gebühren (§ 14)
 
@@ -258,23 +283,20 @@ Gebühren (§ 14)
 | 1. Aufsichtsmassnahmen ausserhalb des üblichen Rahmens, wie Nachkontrollen, Sachverhaltsabklärungen, Durchführung ausserordentlicher Zwischenprüfungen zur Ermittlung der erworbenen Berufskenntnisse, Ersatzvornahmen, Ausfertigung entsprechender Verfügungen (§ 4 Abs. 2 lit. a EG BBG) | nach Aufwand |
 |---|---|
 
-# Berufsvorbereitungsjahr
-
-| 2. Bewilligung für die berufspraktische gebührenfrei Bildung (§ 6 Abs. 1 EG BBG; § 8 Abs. 1 VEG BBG) |  |
-|---|---|
-
 # Weitere Formen der beruflichen Grundbildung
 
-- 3. Bewilligung zur Durchführung schulisch organisierter Grundbildung (§ 23 Abs. 1 EG BBG; § 39 Abs. 1 VEG BBG)
-  - a. erstmalige Bewilligungserteilung Fr. 500
-  - b. Erneuerung einer Bewilligung Fr. 300
-  - c. zusätzliche Aufwendungen wie Nach- nach Aufwand fordern fehlender Unterlagen, ergänzende Sachverhaltsabklärungen, Nachkontrollen
+- 2. Bewilligung zur Durchführung schulisch organisierter Grundbildung (§ 23 Abs. 1 EG BBG; § 39 Abs. 1 VEG BBG)
+
+| a. erstmalige Bewilligungserteilung | Fr. 500 |
+|---|---|
+| b. Erneuerung einer Bewilligung | Fr. 300 |
+| c. zusätzliche Aufwendungen wie Nachfordern fehlender Unterlagen, ergänzende Sachverhaltsabklärungen, Nachkontrollen | nach Aufwand |
 
 # Rechtspflege
 
-- 4. Gebühr für Einspracheentscheide nach Aufwand, (§ 46 EG BBG; § 54 VEG BBG) mindestens Fr. 100
+- 3. Gebühr für Einspracheentscheide nach Aufwand, (§ 46 EG BBG; § 54 VEG BBG) mindestens Fr. 100
 
-# Anhang 2[^5][^7]
+# Anhang 2[^5][^9]
 
 Semesterpauschalen (§ 5 c)
 
@@ -335,10 +357,27 @@ Semesterpauschalen (§ 5 c)
 | c. Sozialpädagogik | 3 000 | 4 000 |
 | d. sozialpädagogische Werkstattleitung | 2 500 | 4 000 |
 
+# Anhang 3[^6]
+
+Pauschale pro Schuljahr und lernende Person (§ 5 f)
+
+| Angebot | Pauschale (in Franken) |
+|---|---|
+| 1. Schulisches Angebot (§ 7 Abs. 1 lit. a VEG BBG) | 5 200 |
+| 2. Praktisches Angebot (§ 7 Abs. 1 lit. b VEG BBG) a. Wirtschaft, Verwaltung, Detailhandel, Verkehr, Logistik, Kultur | 5 200 |
+| b. Informatik, Gesundheit, Soziales, Schönheit, Sport, Natur, Chemie, Physik | 7 200 |
+| c. Nahrung, Gastgewerbe, Textilien, Gestaltung, Bau Holz, Innenausbau, Fahrzeuge, Elektrotechnik, Metall, Maschinen, Druck, Gebäudetechnik, Planung, Konstruktion | 12 000 |
+| d. Andere | 7 200 |
+| 3. Betriebliches Angebot (§ 7 Abs. 1 lit. c VEG BBG) | 5 200 |
+| 4. Integrationsorientiertes Angebot (§ 7 Abs. 1 lit. d VEG BBG) | 7 200 |
+| 5. Zusätzliche Begleitung pro Jahreslektion (§ 8 VEG BBG) | 3 800 |
+
 [^1]: OS 65, 914; Begründung siehe ABl 2010, 2650.
 [^2]: Inkrafttreten: 1. Januar 2011.
 [^3]: LS 413.31.
 [^4]: Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 54; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
 [^5]: Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 54; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
-[^6]: LS 413.311.
-[^7]: Fassung gemäss RRB vom 3. Juli 2013 (OS 69, 15; ABl 2013-07-12). In Kraft seit 16. Mai 2014.
+[^6]: Eingefügt durch RRB vom 30. April 2014 (OS 69, 314; ABl 2014-05-09). In Kraft seit 18. August 2014.
+[^7]: Fassung gemäss RRB vom 30. April 2014 (OS 69, 314; ABl 2014-05-09). In Kraft seit 18. August 2014.
+[^8]: LS 413.311.
+[^9]: Fassung gemäss RRB vom 3. Juli 2013 (OS 69, 15; ABl 2013-07-12). In Kraft seit 16. Mai 2014.
