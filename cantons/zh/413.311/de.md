@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.311"
 title: "Verordnung zum EG BBG"
 lang: "de"
-version: "2014-03-01"
-source: "https://zh.odat.ch/cc/413.311-084.html"
+version: "2014-08-18"
+source: "https://zh.odat.ch/cc/413.311-086.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21838"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -56,42 +56,68 @@ Diese Verordnung regelt den Vollzug des Einführungsgesetzes zum Bundesgesetz ü
 
 Ansprechpartner des Kantons sind die jeweiligen für einen Beruf oder ein Berufsfeld zuständigen Organisationen der Arbeitswelt. Die Bildungsdirektion und das Amt können zusätzlich weitere Organisationen anhören.
 
-## 2. Abschnitt: Berufsvorbereitungsjahr
+## 2. Abschnitt: Berufsvorbereitungsjahre und Vorlehre[^4]
 
-###### § 6 Zuständigkeiten
+###### § 6[^4] Zuständigkeiten
 
 <sup>1</sup> Die Bildungsdirektion
 
-- a. legt die Angebote der Berufsvorbereitungsjahre nach Massgabe von § 5 Abs. 2 EG BBG einschliesslich der Lerninhalte (Rahmenlehrplan) sowie die maximale Klassengrösse fest,
-- b. regelt das Verfahren, mit dem die Notwendigkeit der Ausbildung und die Zulassung zum Berufsvorbereitungsjahr festgestellt wird,
-- c. kann zur Weiterentwicklung der Angebote Pilotversuche bewilligen.
+- a. legt die Angebote der Berufsvorbereitungsjahre nach Massgabe von § 5 Abs. 2 EG BBG einschliesslich der Lerninhalte (Rahmenlehrplan) fest,
+- b. kann zur Weiterentwicklung der Angebote Pilotversuche bewilligen.
 
 <sup>2</sup> Das Amt
 
 - a. ermittelt den Bedarf an Angebotstypen und Angebotsprofilen in Zusammenarbeit mit den Gemeinden und den Anbietenden der Berufsvorbereitungsjahre,
 - b. entscheidet, welche Angebote gemäss Abs. 1 lit. a der Kanton selbst anbietet,
-- c. genehmigt die kommunalen Angebote, für die Staatsbeiträge ausgerichtet werden,
-- d. genehmigt die Leistungsvereinbarungen gemäss § 7 Abs. 2.
+- c. schliesst mit den staatsbeitragsberechtigten Anbietenden eine Rahmenvereinbarung ab.
 
-###### § 7 Kommunale Angebote
+###### § 7[^4] Angebot – a. Typen
 
-<sup>1</sup> Die Gemeinden, die für die Oberstufe der Schule zuständig sind, stellen das Angebot an Berufsvorbereitungsjahren sicher. Massgebend ist der stipendienrechtliche Wohnsitz der Schulabgängerinnen und Schulabgänger.
+<sup>1</sup> Die Berufsvorbereitungsjahre gemäss § 5 Abs. 2 EG BBG sind in folgende Angebotstypen gegliedert:
 
-<sup>2</sup> Sie können Berufsvorbereitungsjahre gemäss § 6 Abs. 1 EG BBG selbst anbieten oder durch Dritte mit Leistungsvereinbarung anbieten lassen.
+- a. schulisches Angebot,
+- b. praktisches Angebot,
+- c. betriebliches Angebot,
+- d. integrationsorientiertes Angebot.
 
-###### § 8 Bewilligung für die berufspraktische Bildung
+<sup>2</sup> Das Amt kann ein Angebot, das den Anforderungen gemäss Abs. 1 nicht entspricht, als Berufsvorbereitungsjahr anerkennen, wenn:
 
-<sup>1</sup> Anbietende von Berufsvorbereitungsjahren gemäss § 6 Abs. 1 EG BBG oder einer damit in Zusammenhang stehenden berufspraktischen Bildung benötigen eine Bewilligung des Amtes, sofern sie nicht schon über eine Bildungsbewilligung gemäss § 11 verfügen.
+- a. die anbietende Organisation nachweist, dass eine entsprechende Nachfrage besteht, und
+- b. das Angebot einen der Schwerpunkte gemäss § 5 Abs. 2 EG BBG aufweist.
 
-<sup>2</sup> Die Bewilligung wird erteilt, wenn die betrieblichen und personellen Voraussetzungen Gewähr für eine zweckmässige Ausbildung bieten. Im Übrigen gelten §§ 11–16 sinngemäss.
+<sup>3</sup> Das betriebliche Angebot und die Motivationssemester sind gemäss Art. 60 Abs. 5 des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982 (AVIG)[^5] zu koordinieren.
 
-###### § 9 Aufnahmeentscheide
+###### § 8[^4] b. Zusätzliche Begleitung
 
-Die anbietende Organisation entscheidet über die Aufnahme und die Zuteilung zu einem Berufvorbereitungsjahr.
+<sup>1</sup> Die anbietenden Organisationen können Lernende mit erhöhtem Unterstützungsbedarf bei der Lehrstellensuche mit zusätzlicher Begleitung unterstützen. Sie reichen dem Amt für die zusätzliche Begleitung ein Konzept zur Genehmigung ein.
 
-###### § 10 Vorlehre
+<sup>2</sup> Die zusätzliche Begleitung umfasst in der Regel eine zusätzliche Lektion pro Woche. Reicht die zusätzliche Begleitung in diesem Umfang aufgrund der Leistungsschwäche der oder des Lernenden nicht aus, kann das Amt auf begründetes Gesuch bis zu zwei weitere Begleitlektionen pro Woche bewilligen.
 
-Wird das Berufsvorbereitungsjahr als Vorlehre geführt, ist der Vorlehrvertrag mit dem vom Amt bezeichneten Vertragsformular abzuschliessen und dem Amt vor Beginn des Schuljahres einzureichen.
+<sup>3</sup> Die anbietende Organisation und die oder der Lernende schliessen eine Lernvereinbarung über die Ziele der zusätzlichen Begleitung ab.
+
+###### § 9[^4] Aufnahmeverfahren – a. Entscheid
+
+<sup>1</sup> Die anbietende Organisation prüft, ob Bewerberinnen und Bewerber die Zulassungsvoraussetzungen erfüllen. Sie berücksichtigt dabei die Ergebnisse der in der Volksschule durchgeführten Standortbestimmungen.
+
+<sup>2</sup> Sie entscheidet über die Aufnahme in ein Berufsvorbereitungsjahr und die Zuteilung zu einem Angebotstyp.
+
+###### § 9a[^6] b. Ergänzende Vereinbarungen
+
+Die Gemeinden vereinbaren mit den von ihnen beauftragten anbietenden Organisationen die Einzelheiten des Aufnahmeverfahrens.
+
+###### § 9b[^6] Mitteilung
+
+<sup>1</sup> Die anbietende Organisation teilt der Bewerberin oder dem Bewerber den Entscheid über die Aufnahme mit.
+
+<sup>2</sup> Zugelassene Lernende werden informiert über:
+
+- a. ihren Beitrag oder den Beitrag ihrer Eltern,
+- b. die Schulordnung,
+- c. die Folgen einer vorzeitigen Beendigung des Berufsvorbereitungsjahrs.
+
+###### § 10[^4] Vorlehre
+
+Für Vorlehren an Berufsfachschulen gelten §§ 26–32 sinngemäss.
 
 ## 3. Abschnitt: Berufliche Praxis
 
@@ -102,7 +128,7 @@ Wird das Berufsvorbereitungsjahr als Vorlehre geführt, ist der Vorlehrvertrag m
 - a. Lehrbetriebe,
 - b. Lehrwerkstätten,
 - c. Leitorganisationen oder Leitbetriebe von Lehrbetriebsverbünden,
-- d. Anbietende von schulisch organisierten Grundbildungen als Verantwortliche für die Praktika gemäss Art. 15 Abs. 2 der Berufsbildungsverordnung vom 19. November 2003 (BBV)[^4].
+- d. Anbietende von schulisch organisierten Grundbildungen als Verantwortliche für die Praktika gemäss Art. 15 Abs. 2 der Berufsbildungsverordnung vom 19. November 2003 (BBV)[^7].
 
 <sup>2</sup> Das Amt erteilt die Bildungsbewilligung, wenn die betrieblichen und personellen Voraussetzungen für die betriebliche Bildung von Lernenden erfüllt sind.
 
@@ -269,7 +295,7 @@ Die Schulleitung kann aus wichtigen Gründen Lernende vom Besuch einzelner Lekti
 
 <sup>1</sup> Die in der Schulordnung bezeichnete Schulleitung ist für die pädagogische, personelle, finanzielle und administrative Führung der Schule verantwortlich.
 
-<sup>2</sup> Das gegenüber der Bildungdirektion verantwortliche Mitglied der Schulleitung nimmt an der Konferenz der Rektorinnen und Rektoren gemäss § 25 teil.
+<sup>2</sup> Das gegenüber der Bildungsdirektion verantwortliche Mitglied der Schulleitung nimmt an der Konferenz der Rektorinnen und Rektoren gemäss § 25 teil.
 
 ###### § 34 Aufsichtsorgan
 
@@ -297,7 +323,7 @@ Die Bestimmungen über die Organisation der kantonalen Berufsfachschulen gelten 
 
 ###### § 37 Berufliche Grundbildung an Mittelschulen
 
-<sup>1</sup> Werden Bildungsgänge, die zum Erwerb des eidgenössischen Fähigkeitszeugnisses und der Berufsmaturität führen, an kantonalen Mittelschulen gemäss § 1 des Mittelschulgesetzes vom 13. Juni 1999[^5] angeboten, ist bei disziplinarischen Verstössen das Disziplinarrecht der Mittelschulen anwendbar.
+<sup>1</sup> Werden Bildungsgänge, die zum Erwerb des eidgenössischen Fähigkeitszeugnisses und der Berufsmaturität führen, an kantonalen Mittelschulen gemäss § 1 des Mittelschulgesetzes vom 13. Juni 1999[^8] angeboten, ist bei disziplinarischen Verstössen das Disziplinarrecht der Mittelschulen anwendbar.
 
 <sup>2</sup> Während der Schulferien der Mittelschulen können die Lernenden zu überbetrieblichen Kursen oder Praktika aufgeboten werden, sofern der Ferienanspruch nach den Bestimmungen des Obligationenrechts gewahrt bleibt.
 
@@ -434,16 +460,21 @@ Für Personen, die weder über ein eidgenössisches Fähigkeitszeugnis oder eidg
 - a. Dispensationen und Prüfungserleichterungen,
 - b. die Leistungsbewertung sowie Massnahmen bei Absenzen und anderen Unregelmässigkeiten.
 
-§§ 52 und 53.[^6]
+§§ 52 und 53.[^9]
 
 # 3.[^2] Teil: Rechtspflege
 
-###### § 54 Einsprache
+###### § 54[^4] Einsprache
 
-Der Einsprache an das prüfende Organ unterstehen:
+Der Einsprache unterliegen:
 
 - a. Qualifikationsentscheide der beruflichen Grundbildung und der Berufsmaturität sowie der kantonalen höheren Fachschulen und der höheren Fachschulen mit Leistungsvereinbarung,
-- b. Entscheide betreffend Anerkennung nicht formalisiert erworbener Bildung.
+- b. Entscheide betreffend Anerkennung nicht formalisiert erworbener Bildung,
+- c. Abschlussbeurteilungen der Berufsvorbereitungsjahre.
+
+###### § 54a[^6] Rekurs
+
+Entscheide der anbietenden Organisation über die Aufnahme sowie die Kosten- und Gebührenauflagen können mit Rekurs bei der Bildungsdirektion angefochten werden.
 
 # 4.[^2] Teil: Schlussbestimmungen
 
@@ -455,12 +486,15 @@ Für die im Amt stehenden Schulleitungsmitglieder beginnt die für die Amtszeitb
 
 Diese Verordnung tritt auf Beginn des Schuljahres 2009/ 2010 (17. August 2009) in Kraft.
 
-# Anhang[^7]
+# Anhang[^10]
 
 [^1]: OS 64, 390; Begründung siehe ABl 2009, 1263.
 [^2]: Fassung gemäss RRB vom 27. November 2013 (OS 69, 61; ABl 2013-12-06). In Kraft seit 1. März 2014.
 [^3]: LS 413.31.
-[^4]: SR 412.101.
-[^5]: LS 413.21.
-[^6]: Aufgehoben durch RRB vom 27. November 2013 (OS 69, 61; ABl 2013-12-06). In Kraft seit 1. März 2014.
-[^7]: Aufgehoben durch RRB vom 24. November 2010 (OS 65, 913; ABl 2010, 2650). In Kraft seit 1. Januar 2011.
+[^4]: Fassung gemäss RRB vom 30. April 2014 (OS 69, 311; ABl 2014-05-09). In Kraft seit 18. August 2014.
+[^5]: SR 837.0.
+[^6]: Eingefügt durch RRB vom 30. April 2014 (OS 69, 311; ABl 2014-05-09). In Kraft seit 18. August 2014.
+[^7]: SR 412.101.
+[^8]: LS 413.21.
+[^9]: Aufgehoben durch RRB vom 27. November 2013 (OS 69, 61; ABl 2013-12-06). In Kraft seit 1. März 2014.
+[^10]: Aufgehoben durch RRB vom 24. November 2010 (OS 65, 913; ABl 2010, 2650). In Kraft seit 1. Januar 2011.
