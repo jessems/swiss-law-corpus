@@ -3,13 +3,14 @@ jurisdiction: "NE"
 number: "414.110.15.2"
 title: "Règlement concernant la filière maturité professionnelle CFC/MPC de commerce modèle 3 + 1 en école à plein temps"
 lang: "fr"
-version: "2013-12-01"
-source: "https://www.lexfind.ch/tolv/64238/fr"
+version: "2014-08-18"
+source: "https://www.lexfind.ch/tolv/64242/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12297"
 format: "pdf"
 ---
 
 414.110.15.2
+
 8
 avril
 2011
@@ -19,8 +20,7 @@ concernant la filière maturité professionnelle CFC/MPC de
 commerce modèle 3 + 1 en école à plein temps
 
 Etat au
-er
-1 décembre 2013
+18 août 2014
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports,
@@ -50,31 +50,30 @@ l'admission des élèves, l'organisation de l'année scolaire, l'évaluation du 
 scolaire, les conditions de promotion, d'examens et de délivrance du CFC
 modèle i, formation élargie, et du certificat de maturité (MPC).
 
+1)
+2)
+3)
+4)
+5)
+6)
+
+RS 412.10
+RS 412.103.1
+RSN 414.110.1
+RSN 411.125
+RSN 414.10
+RSN 414.110
+
+1
+
+414.110.15.2
+
 Déroulement de la
 formation
 
 Art. 2 Cette formation comprend trois ans de cours en école à plein temps et
 une année de stage de longue durée en entreprise.
 
-o
-
-FO 2011 N 15
-1)
-RS 412.10
-2)
-RS 412.103.1
-3)
-RSN 414.110.1
-4)
-RSN 411.125
-5)
-RSN 414.10
-6)
-RSN 414.110
-
-1
-
-414.110.15.2
 CHAPITRE PREMIER
 Admission
 Conditions
@@ -113,6 +112,19 @@ mathématiques, pour autant qu'ils remplissent les conditions de promotion;
 – d'une classe de raccordement qui au terme du premier semestre ne
 remplissent pas les conditions énumérées à l'article 3.
 
+7)
+8)
+
+2
+
+er
+
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
+er
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
+
+414.110.15.2
+
 Admission
 conditionnelle
 
@@ -132,33 +144,17 @@ anglais ou italien et mathématiques;
 – de la section préprofessionnelle qui ont réussi l'examen d'admission, mais
 sont promus en fin de 11e année avec un total de moins de 20 points en
 français, allemand, anglais et mathématiques;
-
-7)
-8)
-9)
-
-2
-
-er
-
-Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
-er
-Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
-er
-Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
-
-414.110.15.2
 – d'une classe de raccordement qui remplissent les conditions de promotion
 au terme du premier semestre avec un total de 18 points en français,
 allemand, anglais et mathématiques, mais qui sont promus en fin d'année
-avec moins de 18 points ;
+avec moins de 18 points;
 – d'une classe de raccordement qui ont réussi l'examen d'admission, mais
 sont promus en fin d'année avec moins de 18 points en français, allemand,
 anglais et mathématiques.
 2
 
-En cas d'admission conditionnelle, les élèves doivent remplir les conditions
-de promotion au terme du premier semestre d'enseignement. Dans le cas
+En cas d'admission conditionnelle, les élèves doivent remplir les conditions de
+promotion au terme du premier semestre d'enseignement. Dans le cas
 contraire, l'admission régulière peut être refusée et l'élève doit quitter la filière.
 Autres
 provenances
@@ -182,6 +178,16 @@ En particulier
 
 Art. 7 L'admission peut être subordonnée aux possibilités d'accueil. Sauf
 circonstances exceptionnelles, l'entrée se fait au début de l'année scolaire.
+
+9)
+
+er
+
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
+
+3
+
+414.110.15.2
 
 Auditeurs
 
@@ -212,20 +218,6 @@ Des passerelles entre les différentes formations sont possibles, pour autant
 qu'elles respectent les directives du Département de l'éducation et de la famille
 (ci-après: le département) et du service des formations postobligatoires et de
 l'orientation (ci-après: le service).
-
-10)
-
-er
-
-Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011.
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-
-3
-
-414.110.15.2
 3
 
 Tout passage doit recevoir l'aval de la direction. La mise à niveau que le
@@ -235,6 +227,7 @@ formation.
 
 Un passage dans le cadre de la formation professionnelle nécessite l'accord
 du service.
+
 CHAPITRE 2
 Droits et obligations des élèves
 Contrat de
@@ -255,6 +248,24 @@ cours
 
 Art. 1211) 1L'élève a l'obligation de suivre tous les cours prévus au plan
 d'études cadre.
+
+10)
+
+er
+
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011.
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+11)
+er
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
+4
+
+414.110.15.2
+
 2
 
 En cas d'absences trop fréquentes ou de manque d'assiduité manifeste, des
@@ -288,9 +299,9 @@ d'école
 
 Art. 14 Les élèves sont en outre soumis aux règlements internes de l'école
 fréquentée.
+
 CHAPITRE 3
 Evaluation du travail scolaire
-
 Evaluations
 
 Art. 15 1Le travail des élèves est évalué de manière continue, pour chaque
@@ -301,15 +312,6 @@ l'entier.
 
 L'échelle s'étend de 1 à 6 (résultat excellent). La note 4 indique un résultat
 satisfaisant aux exigences minimales.
-11)
-
-4
-
-er
-
-Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
-
-414.110.15.2
 3
 
 Toutes les matières font l'objet de notes, sauf l'éducation physique et sportive
@@ -330,6 +332,11 @@ a) les moyennes semestrielles de branche;
 b) les moyennes générales semestrielles;
 c) les observations éventuelles à valeur promotionnelle ou indicative;
 d) la décision de promotion.
+
+5
+
+414.110.15.2
+
 Note semestrielle
 
 Art. 17 1Dans chaque discipline, la note semestrielle est la moyenne établie
@@ -347,11 +354,14 @@ deux notes semestrielles. Elle est exprimée en entiers et en demis.
 Combinaisons de
 notes
 
-Art. 19 Quand la note semestrielle ou annuelle est la combinaison des
+Art. 1912) 1Quand la note semestrielle ou annuelle est la combinaison des
 moyennes semestrielles ou annuelles de plusieurs disciplines, la pondération
 de la moyenne des disciplines se fait au prorata du nombre de périodes
 enseignées.
+2
 
+Toutefois dans la branche "économie politique, économie d'entreprise et droit"
+EED, les disciplines sont pondérées à raison d'un tiers chacune.
 Moyenne générale Art. 20
 
 1
@@ -362,6 +372,7 @@ concernées.
 
 Elle se calcule au centième et est arrondie au dixième supérieur à partir de
 cinq centièmes.
+
 CHAPITRE 4
 Conditions de promotion
 Principe
@@ -371,7 +382,7 @@ Art. 21 La promotion en filière MPC présuppose la promotion en CFC.
 Branches
 considérées
 
-Art. 2212) Les branches suivantes interviennent dans la promotion:
+Art. 2213) Les branches suivantes interviennent dans la promotion:
 a) branches CFC:
 –
 –
@@ -388,29 +399,27 @@ anglais;
 UE: unité d'enseignement.
 
 b) branches MPC:
-– fondamentales:
-– français;
+
 12)
 
+Teneur selon A du 18 septembre 2014 (FO 2014 N° 41) avec effet au début de l'année
+scolaire 2014-2015
+13)
 Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat et A du 20 novembre
 er
 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
 
-5
+6
 
 414.110.15.2
-–
-–
-–
-–
-–
 
-allemand ou italien;
-anglais;
-économie politique / économie d'entreprise / droit (EED);
-histoire et institutions politiques;
-mathématiques.
-
+– fondamentales:
+– français;
+– allemand ou italien;
+– anglais;
+– économie politique / économie d'entreprise / droit (EED);
+– histoire et institutions politiques;
+– mathématiques.
 – spécifiques:
 – gestion financière;
 – géographie socio-économique.
@@ -420,13 +429,13 @@ mathématiques.
 Branche E&S du
 CFC
 
-Art. 2313) La branche E&S correspond à la moyenne arithmétique simple des
+Art. 2314) La branche E&S correspond à la moyenne arithmétique simple des
 notes d'école des branches "gestion financière" et "EED".
 
 Conditions de
 promotion
 
-Art. 2414) 1Pour être promus, les élèves doivent satisfaire aux conditions
+Art. 2415) 1Pour être promus, les élèves doivent satisfaire aux conditions
 cumulatives suivantes:
 a) branches CFC:
 – moyenne générale de 4.0 au moins;
@@ -449,16 +458,22 @@ Décision
 
 Art. 25 Sur la base du bulletin semestriel et du préavis du conseil de classe,
 la direction décide:
-–
-–
-–
-–
+– de la promotion;
+– de la promotion conditionnelle dans le semestre suivant;
 
-de la promotion;
-de la promotion conditionnelle dans le semestre suivant;
-de la non-promotion impliquant une répétition;
-de la non-promotion impliquant une exclusion de la filière.
+14)
+15)
 
+Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
+er
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
+7
+
+414.110.15.2
+
+– de la non-promotion impliquant une répétition;
+– de la non-promotion impliquant une exclusion de la filière.
 Promotion
 conditionnelle
 
@@ -468,22 +483,9 @@ le cursus de formation à la maturité.
 Répétition d'une
 année
 
-Art. 2715) 1La répétition d'une année ne peut intervenir qu'une seule fois
+Art. 2716) 1La répétition d'une année ne peut intervenir qu'une seule fois
 durant le cursus de formation, à l'exception de l'année terminale qui peut être
 répétée une fois.
-13)
-
-Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
-er
-Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
-15)
-er
-Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
-14)
-
-6
-
-414.110.15.2
 2
 
 La répétition d'une classe peut être refusée lorsque l'échec est dû à des
@@ -492,9 +494,10 @@ insuffisants. La direction, sur préavis du conseil de classe, se prononce sur
 chaque cas.
 3
 
-L'année scolaire interrompue avant le 31 décembre n'est pas considérée
-comme un échec. Au cours du cursus, une seule interruption des études avant
-le 31 décembre est possible.
+L'année scolaire interrompue avant le 31 décembre pour les élèves en 1ère et
+2e années et avant le 30 novembre pour les élèves en 3e année n'est pas
+considérée comme un échec. Au cours du cursus une seule interruption des
+études est possible.
 4
 
 La répétition porte sur deux semestres au minimum et il n'est tenu compte
@@ -502,7 +505,7 @@ d'aucun acquis.
 Exclusion de la
 filière
 
-Art. 2816) 1Est exclue de l'enseignement menant à la maturité professionnelle
+Art. 2817) 1Est exclue de l'enseignement menant à la maturité professionnelle
 la personne qui est non promue et qui ne peut bénéficier d'une promotion
 conditionnelle ou répéter l'année.
 2
@@ -515,9 +518,9 @@ Exceptions
 Art. 29 La direction peut accorder une promotion conditionnelle
 supplémentaire lorsque pour cause de maladie, d'accident ou de circonstances
 particulières les résultats ne répondraient pas aux conditions de promotion.
+
 CHAPITRE 5
 Stage de longue durée
-
 Objectifs du stage
 de longue durée
 
@@ -527,59 +530,67 @@ entreprise doit être effectué durant une année.
 
 Le stage de longue durée a pour objectif de permettre d'acquérir les
 compétences pratiques liées à l'obtention du CFC.
-Lieu de stage de
+
+16)
+
+er
+
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013 et A
+du 18 septembre 2014 (FO 2014 N° 41) avec effet au début de l'année scolaire 2014-2015.
+17)
+er
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
+8
+
+414.110.15.2
+
+Lieu de stage de Art. 31
 longue durée
 
-Art. 31 1Le stage de longue durée se déroule dans une entreprise au
+1
+
+Le stage de longue durée se déroule dans une entreprise au
 bénéfice d'une autorisation de former au sens de la loi sur la formation
 professionnelle.
 2
 
 Il peut également se dérouler dans un autre canton, voire à l'étranger, dans le
 cadre des dispositions prévues par l'OFFT.
-Contrat de stage
+Contrat de stage Art. 32
 de longue durée
 
-Art. 32 Un contrat de stage de longue durée est signé entre l'entreprise et la
+Un contrat de stage de longue durée est signé entre l'entreprise et la
 personne en formation.
 
 Evaluations durant Art. 33 Durant le stage de longue durée, l'entreprise doit évaluer les
-le stage de longue prestations de la personne en formation par le biais de deux situations de
+le stage de longue
+prestations de la personne en formation par le biais de deux situations de
 durée
 
 travail et d'apprentissage (STA) et une unité de formation (UF).
-
 Cours
 interentreprises
 
 Art. 34 Durant le stage de longue durée, la personne en formation est tenue
 de participer à un cours interentreprises d'une durée de quatre jours.
 
-Délivrance des
-titres
+Délivrance des titres Art. 35
 
-Art. 35 Les titres CFC et/ou MPC ne sont délivrés qu'au terme du stage de
+Les titres CFC et/ou MPC ne sont délivrés qu'au terme du stage de
 longue durée.
-16)
 
-er
-
-Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
-
-7
-
-414.110.15.2
 Directive
 
 Art. 36 Le service fixe par une directive les modalités d'organisation du stage.
-CHAPITRE 6
-Conditions d'obtention du CFC de commerce et du certificat de maturité
-commerciale
 
+CHAPITRE 6
+Conditions d'obtention du CFC de commerce et du certificat de
+maturité commerciale
 Disciplines prises
 en considération
 
-Art. 3717) Pour l'obtention du CFC/MPC de commerce sont pris en compte les
+Art. 3718) Pour l'obtention du CFC/MPC de commerce sont pris en compte les
 résultats suivants:
 a) partie pratique intégrée/CFC:
 - branche 1
@@ -597,8 +608,10 @@ année de formation et durant le stage
 
 - branche 3
 
-situations et cas examen écrit en fin de stage
+situations et cas
 pratiques
+
+examen écrit en fin de stage
 
 - branche 4
 
@@ -608,6 +621,17 @@ professionnelles
 examen oral en fin de stage
 
 b) partie scolaire/CFC:
+
+18)
+
+er
+
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
+9
+
+414.110.15.2
+
 - branche 1
 
 ICA
@@ -654,14 +678,14 @@ examen écrit et oral et note d'école
 
 - branche 8
 
-UE et travail note d'école et note du TIP
+UE et travail
 autonome
+
+note d'école et note du TIP
 
 c) branches MPC:
 
-17)
-
-8
+Note d'école
 
 - français
 
@@ -703,13 +727,6 @@ note d'école
 
 examen écrit et oral
 
-er
-
-Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
-
-414.110.15.2
-Note d'école
-
 Art. 38 1La note d'école CFC correspond à la moyenne des moyennes
 annuelles des deux dernières années enseignées dans chaque branche.
 2
@@ -728,16 +745,20 @@ Note d'examen
 
 Art. 39
 l'entier.
+2
 
 1
 
 La note d'examen dans les branches CFC est arrondie au demi ou à
 
-2
-
 La note d'examen dans les branches MPC est arrondie pour l'examen oral et
 écrit au demi ou à l'entier. La moyenne d'examen est également arrondie au
 demi ou à l'entier.
+
+10
+
+414.110.15.2
+
 3
 
 Dans les branches suivantes: français, allemand, anglais, l'examen MPC est
@@ -777,12 +798,9 @@ d'examen en cours.
 Note de CFC et
 MPC
 
-Art. 4218) Dans chaque branche, la note finale du certificat est établie comme
+Art. 4219) Dans chaque branche, la note finale du certificat est établie comme
 suit:
 a) partie pratique intégrée/CFC:
-
-18)
-
 - branche 1
 
 STA
@@ -800,8 +818,10 @@ formation et durant le stage
 
 - branche 3
 
-situations et cas note d'examen
+situations et cas
 pratiques
+
+note d'examen
 
 - branche 4
 
@@ -810,14 +830,10 @@ professionnelles
 
 note d'examen
 
-er
-
-Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
-
-9
-
-414.110.15.2
 b) partie scolaire/CFC:
+
+19)
+
 - branche 1
 
 ICA
@@ -830,6 +846,14 @@ d'examen et d'école
 E&S1
 
 note d'examen
+
+er
+
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
+11
+
+414.110.15.2
 
 - branche 3
 
@@ -896,7 +920,7 @@ d'examen et d'école
 
 note d'école
 
-- histoire et institutions
+- Histoire et institutions
 politiques
 
 moyenne arrondie au dixième de la note
@@ -931,18 +955,18 @@ Deux moyennes générales sont calculées:
 
 – pour les branches de la partie pratique intégrée;
 – pour les branches de la partie scolaire.
-
 Conditions de
 réussite du CFC
 
+12
+
 Art. 44 Pour obtenir le CFC de commerce, les candidats doivent remplir les
 conditions cumulatives suivantes:
-a) pour la partie pratique intégrée:
-– avoir une moyenne générale de 4.0 au moins;
-
-10
 
 414.110.15.2
+
+a) pour la partie pratique intégrée:
+– avoir une moyenne générale de 4.0 au moins;
 – avoir une seule insuffisance, mais pas inférieure à 3.0.
 b) pour la partie scolaire:
 – avoir une moyenne générale de 4.0 au moins;
@@ -959,7 +983,7 @@ maturité
 
 La moyenne est calculée sur toutes les branches de maturité.
 
-Art. 4619) 1Pour obtenir la MPC, les candidats doivent remplir les conditions
+Art. 4620) 1Pour obtenir la MPC, les candidats doivent remplir les conditions
 cumulatives suivantes:
 a) remplir les conditions d'obtention du CFC;
 b) et obtenir dans les branches de MPC:
@@ -979,8 +1003,12 @@ Art. 47 La mention "Très bien" est décernée aux candidats obtenant la
 maturité avec une moyenne générale de 5.5 au moins et la mention "Bien" à
 ceux dont la moyenne générale est de 5.0 au moins.
 
-Articulation CFC et Art. 48 1La personne qui échoue à l'examen de MPC reçoit son CFC pour
+Articulation CFC et Art. 48
 MPC
+
+1
+
+La personne qui échoue à l'examen de MPC reçoit son CFC pour
 autant qu'elle remplisse les conditions requises pour l'obtenir.
 2
 
@@ -989,7 +1017,7 @@ maturité n'est remis qu'au moment où le CFC est acquis.
 Répétition de
 l'examen CFC
 
-Art. 4920)
+Art. 4921)
 
 1
 
@@ -998,6 +1026,19 @@ L'examen final ne peut être répété que deux fois.
 2
 
 Seules les branches du CFC insuffisantes doivent être répétées.
+
+20)
+21)
+
+er
+
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+er
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+
+13
+
+414.110.15.2
 
 3
 
@@ -1016,25 +1057,12 @@ examens pour toute la Suisse échelle nationale.
 Répétition de
 l'examen MPC
 
-Art. 5021)
-19)
+Art. 5022)
 
 1
 
 L'examen final MPC ne peut être répété qu'une seule fois.
-er
 
-Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
-er
-Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
-21)
-er
-Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
-20)
-
-11
-
-414.110.15.2
 2
 
 Toutes les branches sont réexaminées à l'exception de celles pour lesquelles
@@ -1056,7 +1084,7 @@ complémentaire seule la note d'examen compte. Lorsque la note d'examen
 TIP est insuffisante, le TIP doit être refait.
 Examen anticipé
 
-Art. 50a22) 1En cas de répétition de l'année, les résultats des examens
+Art. 50a23) 1En cas de répétition de l'année, les résultats des examens
 anticipés restent acquis.
 2
 
@@ -1069,18 +1097,33 @@ langue
 Art. 51 Les élèves qui sont titulaires d'un diplôme international de langue
 reconnu et obtenu avant ou durant la formation peuvent être dispensés de
 cours et/ou d'examen final s'ils respectent les directives du département.
+
 CHAPITRE 7
 Dispositions finales
-
 Recours
 
 Art. 52 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du département, selon la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197923).
+et la juridiction administratives (LPJA), du 27 juin 197924).
+
+22)
+
+er
+
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+er
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+24)
+RSN 152.130
+23)
+
+14
+
+414.110.15.2
 
 Entrée en vigueur
 
-Art. 5324) 1Le présent règlement entre en vigueur dès l'année scolaire 20112012. Il s'applique aux élèves qui entrent en 1ère année à ce moment-là.
+Art. 5325) 1Le présent règlement entre en vigueur dès l'année scolaire 20112012. Il s'applique aux élèves qui entrent en 1ère année à ce moment-là.
 2
 
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
@@ -1095,15 +1138,10 @@ A la rentrée 2011-2012 sont admis les élèves de la section préprofessionnell
 qui ont réussi l'examen d'admission et sont promus en fin de 11e année avec
 un total de 15 points en français, allemand et mathématiques.
 
-22)
+25)
 
 er
 
-Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
-RSN 152.130
-24)
-er
 Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
-23)
 
-12
+15
