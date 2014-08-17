@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2013-03-25"
-source: "https://www.lexfind.ch/tolv/4427/de"
+version: "2014-08-18"
+source: "https://www.lexfind.ch/tolv/4431/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – August 2014
 1
 
 172.111
@@ -20,7 +20,8 @@ Amtsstellen und Kommissionen (StKB Dep)
 vom 3. April 20011
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat 1872,2
+gestützt auf Art. 10 der Verordnung über die Departemente (DepV) vom 26. März
+2001 und Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat 1872,2
 beschliesst:
 Art. 13
 1
@@ -48,11 +49,12 @@ Kommissionsmitglieder am 1. Juni, und es besteht keine Amtsperiode. Rücktritte
 sind spätestens 40 Tage im Voraus auf Ende Mai einzureichen.
 
 1 Mit Revisionen vom 9. Oktober 2001, 24. Juni, 1. Juli 2003, 13. August 2007, 3. Mai 2011, 15. Mai
-2012 und 29. Januar 2013.
-2 Titel und Ingress abgeändert durch StKB vom 1. Juli 2003.
+2012, 29. Januar 2013 und 18. August 2014.
+2 Titel und Ingress abgeändert durch StKB vom 1. Juli 2003. Ingress abgeändert durch StKB vom
+18. August 2014.
 3 Eingefügt (Abs. 5) durch StKB vom 15. Mai 2012 (Inkrafttreten: 1. Juni 2012).
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – August 2014
 
 172.111
 
@@ -94,7 +96,6 @@ Amtsstellen:
 – Amt für Pädagogisch-therapeutische Dienste
 – Amt für Mittel- und Hochschulen
 – Amt für Berufsbildung und Berufsberatung
-– Stipendienamt
 – Kulturamt
 – Sportamt
 – Gymnasium
@@ -102,14 +103,14 @@ Amtsstellen:
 2
 
 Kommissionen:
-
+– Landesschulkommission
 1 Abgeändert (Abs. 1) durch StKB vom 24. Juni 2003. Abgeändert (Abs. 1 und 2) durch StKB vom
 3. Mai 2011. Abgeändert (Abs. 2) durch StKB vom 29. Januar 2013 (Inkrafttreten: 25. März 2013).
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 2 Ergänzt (Abs. 1) durch StKB vom 9. Oktober 2001 und 13. August 2007. Abgeändert durch StKB
-vom 3. Mai 2011.
+vom 3. Mai 2011. Abgeändert (Abs. 1) durch StKB vom 18. August 2014.
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – August 2014
 3
 
 –
@@ -120,9 +121,9 @@ Gesetzessammlung Appenzell I. Rh. – März 2013
 –
 –
 –
-–
 
-Landesschulkommission
+172.111
+
 Herausgabekommission "Innerrhoder Schriften"
 Kommission für Erwachsenenbildung
 Sportkommission
@@ -162,19 +163,18 @@ b) für nichtlandwirtschaftliche Grundstücke
 3
 
 Weitere Aufgaben:
-– Verwaltung Versicherungskasse Appenzell Innerrhoden
+– Geschäftsleitung Versicherungskasse Appenzell Innerrhoden
 Art. 52
 Gesundheits- und Sozialdepartement
 1
 
 Amtsstellen:
 – Departementssekretariat
-1 Abgeändert durch StKB vom 3. Mai 2011.
-2 Abgeändert durch StKB vom 3. Mai 2011.
+1 Abgeändert durch StKB vom 3. Mai 2011. Abgeändert (Abs. 3, Lemma 1) durch StKB vom 18. August 2014.
+2 Abgeändert durch StKB vom 3. Mai 2011. Abgeändert (Abs. 1, 3 und 5) durch StKB vom 18. August
+2014.
 
-172.111
-
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – August 2014
 
 172.111
 
@@ -190,7 +190,7 @@ Gesundheitsamt
 Interkantonales Labor (extern)
 Kantonsarzt
 Sozialamt
-Vormundschaftsamt
+Sekretariat Kindes- und Erwachsenenschutzbehörde
 
 2
 
@@ -204,7 +204,6 @@ Kommissionen:
 3
 
 Weitere Aufgaben:
-– Sekretariat Vormundschaftsbehörde innerer Landesteil
 – Verbindungsstelle IVSE
 – Koordinationsstelle gemäss AHVG
 4
@@ -215,7 +214,7 @@ Administrativ zugeordnet:
 
 Verbindungsdepartement für
 – Ausgleichskassen
-– Vormundschaftsbehörden
+– Kindes- und Erwachsenenschutzbehörde
 – Lungenliga Appenzell I.Rh.
 Art. 61
 Justiz-, Polizei- und Militärdepartement
@@ -230,18 +229,15 @@ Amtsstellen:
 – Kreiskommando
 – Zivilstandsamt
 – Amt für Zivilschutz
-– Eichamt (extern)
+– Eichamt
 – Gerichtskanzlei
 – Jugendanwaltschaft
+– Staatsanwaltschaft
 1 Aufgehoben (Abs. 2) durch StKB vom 1. Juli 2003. Abgeändert durch StKB vom 3. Mai 2011. Abgeändert (Abs. 2) und eingefügt (Abs. 4) durch StKB vom 29. Januar 2013 (Inkrafttreten: 25. März
-2013).
+2013). Abgeändert (Abs. 1, Lemma 9) durch StKB vom 18. August 2014.
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – August 2014
 5
-
-–
-
-Staatsanwaltschaft
 
 2
 
@@ -294,7 +290,7 @@ Weitere Aufgaben:
 
 172.111
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – August 2014
 
 172.111
 
@@ -331,6 +327,7 @@ Amtsstellen:
 – Sekretariat
 – Rechtsdienst
 – Weibeldienst und Materialzentrale
+– Kommunikationsstelle
 – Landesarchiv
 – Kantonsbibliothek
 2
@@ -340,7 +337,7 @@ Kommissionen:
 – Stiftungsrat "Landammann Dr. Albert Broger"
 Art. 103
 Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
-
 1 Abgeändert (Abs. 1) durch StKB vom 3. Mai 2011.
-2 Abgeändert (Abs. 1) durch StKB vom 3. Mai 2011.
+2 Abgeändert (Abs. 1) durch StKB vom 3. Mai 2011. Abgeändert (Abs. 1) durch StKB vom 18. August
+2014.
 3 Abgeändert durch StKB vom 1. Juli 2003.
