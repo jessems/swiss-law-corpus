@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.4"
 title: "Reglement für die Aufnahme in die Fachmittelschulen"
 lang: "de"
-version: "2012-08-20"
-source: "https://www.lexfind.ch/tolv/131783/de"
+version: "2014-08-18"
+source: "https://www.lexfind.ch/tolv/131784/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23449"
 format: "pdf"
 ---
@@ -24,10 +24,8 @@ A. Allgemeine Bestimmungen
 § 1. 1 Der Eintritt in die 1. Klasse der Fachmittelschule setzt den Vorbildung
 Besuch der 3. Klasse (11. Schuljahr) der zürcherischen Sekundarstufe
 oder eine gleichwertige Ausbildung voraus.
-2 Es werden Schüler zu den Aufnahmeprüfungen zugelassen, die Zulassung
-zum Zeitpunkt der Anmeldung die Abteilung A der Sekundarstufe
-besuchen und, sofern bei einem oder mehreren Prüfungsfächern Anforderungsstufen vorgesehen sind, in den Anforderungsstufen I oder
-II unterrichtet werden.
+2 Es werden Schüler zu den Aufnahmeprüfungen zugelassen, die
+zum Zeitpunkt der Anmeldung die Abteilungen A oder B der Sekundarstufe besuchen.7
 § 1a.
 § 2. 1 In die 1. Klasse werden nur Bewerber zugelassen, die nicht Altersgrenze
 vor dem 1. Mai* des Eintrittsjahres das 18. Altersjahr vollenden. Bei
@@ -46,7 +44,7 @@ Ausschluss der
 Öffentlichkeit
 
 * Der Stichtag im Jahr 2000 ist der 1. April.
-1. 10. 12 - 78
+1. 10. 14 - 86
 
 1
 
@@ -67,7 +65,8 @@ Prüfungsfächer
 Schriftliche
 Prüfung
 
-§ 8. 1 Die schriftliche Prüfung verteilt sich auf zwei Tage. Sie umfasst folgende Teile:
+§ 8.7 1 Die schriftliche Prüfung findet verteilt auf zwei Tage statt.
+Sie umfasst folgende Teile:
 Deutsch:
 Verfassen eines Textes
 90 Minuten
@@ -77,14 +76,13 @@ und Sprachbetrachtung
 Französisch:
 Textverständnis, Schreiben,
 Sprachbetrachtung
-90 Minuten
+60 Minuten
 Mathematik:
 Arithmetik/Algebra
 und Geometrie
 90 Minuten
-2 Die schriftlichen Prüfungsaufgaben werden durch Fachausschüsse
-von Mittelschullehrern gestellt und mit Sekundarlehrern besprochen.
-Die mit der Prüfung beauftragten Lehrer stellen gemeinsame Bewertungsrichtlinien auf. Die schriftliche Leistung wird von Mittelschullehrern bewertet; Sekundarlehrer wirken dabei als Experten mit.
+2 Die Prüfungsaufgaben und die Bewertungsrichtlinien werden
+durch Fachkommissionen erstellt, die aus Mittelschul- und Sekundarlehrpersonen zusammengesetzt sind. Die Leistung wird von Mittelschullehrpersonen bewertet, Sekundarlehrpersonen wirken als Experten mit.
 
 Mündliche
 Prüfung
@@ -93,66 +91,55 @@ Prüfung
 Sie dauert pro Fach und Schüler etwa 15 Minuten.
 2 Die mündliche Prüfung wird in jedem Fach von einem Mittelschullehrer und einem Sekundarlehrer gemeinsam abgenommen.
 
-Prüfungsnote
-Schriftlich
+Prüfungsnoten
 
-§ 10. 1 Die Note der schriftlichen Prüfung ist das Mittel aus den
-Noten in Deutsch, Französisch und Mathematik. Zur Ermittlung der
-Note im Fach Deutsch hat die Note für den verfassten Text doppeltes,
-die Note für Textverständnis und Sprachbetrachtung einfaches Gewicht.
-2 Die Note der mündlichen Prüfung ist das Mittel aus den Noten in
-allen drei Fächern.
-3 Die Fachnoten werden in ganzen, halben oder Viertelnoten ausgedrückt. Setzt sich eine Fachnote aus mehreren Teilfachnoten zusammen, so werden diese ebenfalls in ganzen, halben oder Viertelnoten
-ausgedrückt. Ergeben die Teilfachnoten ein Fachnotenmittel, das zwischen zwei Viertelnoten liegt, so wird zur näherliegenden Viertelnote
-auf- bzw. abgerundet; liegt das Fachnotenmittel genau in der Mitte, so
-ist aufzurunden.
-
-Mündlich
-Allgemein
-
+§ 10.7 1 Die Noten der einzelnen Prüfungsteile gemäss §§ 8 Abs. 1
+und 9 Abs. 1 werden in ganzen, halben oder Viertelnoten ausgedrückt.
+2 Die Note der schriftlichen Prüfung setzt sich aus den Noten der
+drei Prüfungsteile zusammen mit folgender Gewichtung: Mathematik
+40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen
+ausgedrückt. Zur Ermittlung der schriftlichen Note im Fach Deutsch
+haben die Noten für den verfassten Text sowie für Textverständnis und
+Sprachbetrachtung je hälftiges Gewicht. Die Note im Fach Deutsch
+wird in zwei Dezimalstellen ausgedrückt.
+3 Die Note der mündlichen Prüfung setzt sich aus den Noten in den
+einzelnen Fächern zusammen mit folgender Gewichtung: Mathematik
+40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen
+ausgedrückt.
 2
 
 Reglement für die Aufnahme in die Fachmittelschulen
 
 413.250.4
 
-§ 11. 1 Für den Entscheid über die Aufnahme werden bei Kandi- Erfahrungsnote
-daten aus einer öffentlichen zürcherischen Sekundarstufe oder einer
-entsprechenden ausserkantonalen öffentlichen Schule Erfahrungsnoten in den drei Prüfungsfächern berücksichtigt, wenn die Kandidaten im Zeitpunkt der Anmeldung:
-a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen
-besuchen,
-b. die Abteilung A der Sekundarstufe sowie in allen drei Prüfungsfächern Anforderungsstufen und davon mindestens zwei Prüfungsfächer in der Anforderungsstufe I besuchen,
-c. die Abteilung A der Sekundarstufe und in zwei Prüfungsfächern
-Anforderungsstufen und davon mindestens in einem Prüfungsfach
-die Anforderungsstufe I besuchen,
-d. die Abteilung A der Sekundarstufe und in einem Prüfungsfach die
-Anforderungsstufe und in diesem Fach die Anforderungsstufe I
-besuchen.
-2 Die Erfahrungsnoten gemäss Abs. 1 werden nur berücksichtigt,
-wenn die Kandidaten das Fach Geometrie besucht haben.
-3 Massgebend ist das letzte reguläre Zeugnis.
-Zeugnis
-4 Die Eltern sorgen dafür, dass die entsprechende Kantonsschule Einreichungsfrist
-das Zeugnis mit der Anmeldung erhält.
-5 Als Erfahrungsnote gilt das Mittel aus den Noten in Deutsch, Fran- Berechnung
-zösisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik
-zählt die Note für Arithmetik/Algebra doppelt, die Note für Geometrie
-einfach.
-§ 12. 1 Die Aufnahmeprüfung gilt als bestanden, wenn der Durch- Entscheid mit
-schnitt aus der schriftlichen Prüfungsnote und der Erfahrungsnote Erfahrungsnote
-mindestens 4,25 beträgt. Wer den Durchschnitt 4 nicht erreicht, wird
-abgewiesen. Die übrigen Kandidaten haben in allen drei Fächern eine
-mündliche Prüfung abzulegen.
-2 Nach der mündlichen Prüfung gilt die Aufnahmeprüfung als
-bestanden, wenn der Durchschnitt aus der Prüfungsnote (Mittel aus
-der schriftlichen und der mündlichen Prüfungsnote) und der Erfahrungsnote mindestens 4,25 ergibt. Kandidaten, die diesen Durchschnitt
-nicht erreichen, werden abgewiesen.
-§ 13. 1 Bei Kandidaten, deren Erfahrungsnote gemäss § 11 nicht Entscheid ohne
-berücksichtigt werden kann, entscheidet allein das Prüfungsergebnis. Erfahrungsnote
-Eine schriftliche Prüfungsnote von mindestens 4 berechtigt zur Aufnahme, eine schriftliche Prüfungsnote unter 3,5 führt zur Abweisung.
-Alle übrigen Kandidaten haben in allen drei Fächern eine mündliche
-Prüfung abzulegen.
-1. 10. 12 - 78
+§§ 11 und 12.8
+§ 13.7 1 Wer in der schriftlichen Prüfung eine Note von mindes- Aufnahmetens 4 erreicht, wird aufgenommen, wer eine solche von weniger als entscheid
+3,75 erreicht, wird abgewiesen. Die übrigen Kandidaten müssen die
+mündliche Prüfung ablegen.
+2 Wer in der mündlichen Prüfung eine Note von mindestens 4
+erreicht, wird aufgenommen. Die übrigen Kandidaten werden abgewiesen.
+§ 13 a. Schüler, welche die Aufnahmeprüfung bestanden haben, Berufserfüllen gleichzeitig die Aufnahmebedingungen für die an Fachmittel- maturitätslehrgänge
+schulen geführten Berufsmaturitätslehrgänge.
+§ 14. 1 Schüler kantonalzürcherischer und eidgenössisch aner- Übertritt aus
+kannter Maturitätsschulen werden nach Abschluss des reglementari- Mittelschulen
+schen 9. Schuljahres prüfungsfrei aufgenommen, sofern sie an ihrer angestammten Schulabteilung in die folgende Klasse übertreten könnten.
+2 Schüler kantonalzürcherischer und eidgenössisch anerkannter
+Maturitätsschulen werden nach dem reglementarischen 10. Schuljahr
+prüfungsfrei aufgenommen, wenn sie an ihrer angestammten Schulabteilung noch repetieren könnten.
+3 Schüler dieser Schulen können im 9. oder 10. Schuljahr vorsorglich eine Aufnahmeprüfung gemäss § 13 ablegen, wenn ein prüfungsfreier Übertritt in Frage gestellt ist. Vorbehalten bleibt § 2 (Altersgrenze).
+§ 15. Die übrigen Mittelschüler haben sich den gleichen Bedingungen zu unterziehen wie die Kandidaten gemäss § 13.
+§ 16.7 Schüler, die sich an eine Maturitätsschule und an eine Fach- Doppelanmelmittelschule anmelden, legen zuerst die Aufnahmeprüfung an der Matu- dung und
+ritätsschule ab. Erreichen sie in der schriftlichen Prüfung eine Note Nachprüfung
+von mindestens 3,25, werden sie an der Fachmittelschule zu einer
+Nachprüfung zugelassen.
+§ 17. 1 Die Aufnahme in die 1. Klasse erfolgt für eine Probezeit Probezeit
+von einem Semester. Nach Ablauf der Probezeit entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.6
+2 Schüler, welche die Aufnahmeprüfung, nicht aber die Probezeit
+bestanden haben, werden im darauffolgenden Jahr prüfungsfrei wieder
+in die Probezeit aufgenommen, sofern sie die Altersgrenze gemäss § 2
+nicht überschritten haben.
+
+1. 10. 14 - 86
 
 3
 
@@ -160,56 +147,23 @@ Prüfung abzulegen.
 
 Reglement für die Aufnahme in die Fachmittelschulen
 
-2 Nach der mündlichen Prüfung werden Kandidaten aufgenommen,
-bei denen das Mittel aus der schriftlichen und der mündlichen Prüfungsnote mindestens 4 ergibt; die übrigen Kandidaten werden abgewiesen.
-
-Berufsmaturitätslehrgänge
-
-§ 13 a. Schüler, welche die Aufnahmeprüfung bestanden haben,
-erfüllen gleichzeitig die Aufnahmebedingungen für die an Fachmittelschulen geführten Berufsmaturitätslehrgänge.
-
-Übertritt aus
-Mittelschulen
-
-§ 14. 1 Schüler kantonalzürcherischer und eidgenössisch anerkannter Maturitätsschulen werden nach Abschluss des reglementarischen 9. Schuljahres prüfungsfrei aufgenommen, sofern sie an ihrer angestammten Schulabteilung in die folgende Klasse übertreten könnten.
-2 Schüler kantonalzürcherischer und eidgenössisch anerkannter
-Maturitätsschulen werden nach dem reglementarischen 10. Schuljahr
-prüfungsfrei aufgenommen, wenn sie an ihrer angestammten Schulabteilung noch repetieren könnten.
-3 Schüler dieser Schulen können im 9. oder 10. Schuljahr vorsorglich eine Aufnahmeprüfung gemäss § 13 ablegen, wenn ein prüfungsfreier Übertritt in Frage gestellt ist. Vorbehalten bleibt § 2 (Altersgrenze).
-§ 15. Die übrigen Mittelschüler haben sich den gleichen Bedingungen zu unterziehen wie die Kandidaten gemäss § 13.
-
-Doppelanmeldung und Nachprüfung
-
-§ 16. Schüler, welche sich sowohl an eine Maturitätsschule als auch
-an eine Fachmittelschule anmelden, legen zuerst die Aufnahmeprüfung
-an der Maturitätsschule ab. Sie werden, wenn das Prüfungsergebnis mindestens 3,75 (ohne Erfahrungsnote 3,25) beträgt, an der Fachmittelschule zu einer Nachprüfung zugelassen.
-
-Probezeit
-
-§ 17. 1 Die Aufnahme in die 1. Klasse erfolgt für eine Probezeit
-von einem Semester. Nach Ablauf der Probezeit entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.6
-2 Schüler, welche die Aufnahmeprüfung, nicht aber die Probezeit
-bestanden haben, werden im darauffolgenden Jahr prüfungsfrei wieder
-in die Probezeit aufgenommen, sofern sie die Altersgrenze gemäss § 2
-nicht überschritten haben.
 3 Die bestandene Aufnahmeprüfung berechtigt zum Eintritt in die
 Probezeit nur im unmittelbar folgenden Schuljahr.
 
-4
-
-Reglement für die Aufnahme in die Fachmittelschulen
-
-413.250.4
-
 C. Aufnahme in besondere Profile nach dem ersten Schuljahr
-§ 17 a. 1 Wer nach dem ersten Schuljahr in die Profile Musik oder Profil Musik
-Theater eintreten will, hat sich einer entsprechenden Eignungsabklä- oder Theater
-rung zu unterziehen.
+Profil Musik
+oder Theater
+
+§ 17 a. 1 Wer nach dem ersten Schuljahr in die Profile Musik oder
+Theater eintreten will, hat sich einer entsprechenden Eignungsabklärung zu unterziehen.
 2 Die Eignungsabklärung wird im ersten Schuljahr durchgeführt.
 3 Die Schulleitung entscheidet aufgrund der Ergebnisse der Eignungsabklärung und der verfügbaren Plätze, wer in das Profil Musik
 oder Theater aufgenommen wird.
-§ 17 b. 1 Voraussetzung für die Aufnahme in das Profil Gesund- Profil
-heit ist die Zusage eines Praktikumsplatzes ausserhalb der Schule. Gesundheit
+
+Profil
+Gesundheit
+
+§ 17 b. 1 Voraussetzung für die Aufnahme in das Profil Gesundheit ist die Zusage eines Praktikumsplatzes ausserhalb der Schule.
 Über die definitive Aufnahme entscheidet die Schulleitung aufgrund
 der Zusage.
 2 In der Zusage muss der Praktikumsbetrieb bestätigen, dass
@@ -220,72 +174,63 @@ Lehrabschlussprüfung im vierten Jahr im Praktikumsbetrieb absolvieren kann.
 
 D. Aufnahme in höhere Klassen oder in die 1. Klasse im Laufe
 des Schuljahres
-§ 18. 1 Schüler, die in eine höhere Klasse oder nach Beginn des VorausSchuljahres in die 1. Klasse eintreten wollen, müssen sich über eine setzungen
+Voraussetzungen
+
+§ 18. 1 Schüler, die in eine höhere Klasse oder nach Beginn des
+Schuljahres in die 1. Klasse eintreten wollen, müssen sich über eine
 entsprechende Vorbildung ausweisen. Dieser Eintritt kann für Schüler
 aus Fachmittelschulen spätestens ein Jahr, für Schüler aus andern Mittelschulen in der Regel spätestens zwei Jahre vor dem Fachmittelschulabschluss erfolgen.
 2 Schülern, die ihre bisherige Schule aus disziplinarischen Gründen
 verlassen mussten, kann ein sofortiger Übertritt an eine zürcherische
 Mittelschule verweigert werden. Der Präsident der Schulkommission
 entscheidet darüber auf Antrag der Schulleitung.
+
+4
+
+Reglement für die Aufnahme in die Fachmittelschulen
+
+413.250.4
+
 § 19. 1 Schüler öffentlicher Mittelschulen werden prüfungsfrei auf- Aufnahmegenommen, sofern sie in ihrem letzten Zeugnis in den für die Fach- bedingungen
 mittelschule massgebenden Fächern und gemäss Promotionsreglement
 für die Fachmittelschulen die Bedingungen der definitiven Promotion
 erfüllt haben. Die Schulleitung kann in schulspezifischen Fächern eine
 Nachprüfung anordnen.
-
-1. 10. 12 - 78
-
-5
-
-413.250.4
-
-Reglement für die Aufnahme in die Fachmittelschulen
-
 2 Alle andern Schüler haben eine Prüfung nach Anordnung der
 Schulleitung abzulegen.
-
-Probezeit
-
-§ 20. Die Aufnahme in höhere Klassen und in die 1. Klasse im
+§ 20. Die Aufnahme in höhere Klassen und in die 1. Klasse im Probezeit
 Laufe des Schuljahres erfolgt auf eine Probezeit von in der Regel
 einem Semester. Nach ihrem Ablauf entscheidet der Klassenkonvent
 gemäss Promotionsreglement über die endgültige Aufnahme.
-
-Wiedereintritt
-
-§ 21. Schüler, die ausgetreten sind, haben bei ihrem Wiedereintritt
+§ 21. Schüler, die ausgetreten sind, haben bei ihrem Wiedereintritt Wiedereintritt
 grundsätzlich eine Aufnahmeprüfung nach Anordnung der Schulleitung
 zu bestehen. Eine allfällige Repetition und allfällige Provisorien werden
 angerechnet.
 
 E. Besondere Bestimmungen
-Freie
-Würdigung
-
-§ 22. Schulleitung oder zuständige Konvente können bei ihren
-Entscheiden über die Aufnahme besonderen Umständen angemessen
+§ 22. Schulleitung oder zuständige Konvente können bei ihren Freie
+Entscheiden über die Aufnahme besonderen Umständen angemessen Würdigung
 Rechnung tragen.
-
-Hospitanten
-
-§ 23. Die Schulleitung ist berechtigt, Schüler in besonderen Fällen ohne Prüfung für eine beschränkte Zeit als Hospitanten aufzunehmen. Hospitanten unterstehen den Promotionsbestimmungen nicht.
+§ 23. Die Schulleitung ist berechtigt, Schüler in besonderen Fäl- Hospitanten
+len ohne Prüfung für eine beschränkte Zeit als Hospitanten aufzunehmen. Hospitanten unterstehen den Promotionsbestimmungen nicht.
 
 F.
 § 24.
 
 G. Schlussbestimmungen
-Gültigkeit
-
-§ 25. Das vorliegende Reglement ersetzt das Reglement für die
+§ 25. Das vorliegende Reglement ersetzt das Reglement für die Gültigkeit
 Aufnahmeprüfungen der kantonalen Diplommittelschulen vom 19. Oktober 1976. Es tritt auf den 1. Januar 19873 in Kraft.
 
-6
+1. 10. 14 - 86
+
+5
+
+413.250.4
+Übergangsbestimmung
 
 Reglement für die Aufnahme in die Fachmittelschulen
 
-413.250.4
-
-§ 26. Bei Kandidaten, welche die Aufnahmeprüfung für den Ein- Übergangstritt in das Schuljahr 2007/08 absolvieren, wird in Abweichung zu § 11 bestimmung
+§ 26. Bei Kandidaten, welche die Aufnahmeprüfung für den Eintritt in das Schuljahr 2007/08 absolvieren, wird in Abweichung zu § 11
 Abs. 5 als Erfahrungsnote das Mittel aus den Noten in Deutsch, Französisch (mündlich und schriftlich) und Mathematik berücksichtigt.
 
 1
@@ -300,8 +245,10 @@ vom 22. April 1986.
 seit 22. August 2011.
 6 Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 146; ABl 2012, 289). In
 Kraft seit 20. August 2012.
+7 Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 146; ABl 2012, 289). In
+Kraft seit 18. August 2014.
+8 Aufgehoben durch RRB vom 8. Februar 2012 (OS 67, 146; ABl 2012, 289). In
+Kraft seit 18. August 2014.
 2
 
-1. 10. 12 - 78
-
-7
+6
