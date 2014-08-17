@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "424.100"
 title: "Verordnung über die Berufsmaturität"
 lang: "de"
-version: "2010-08-09"
-source: "https://www.lexfind.ch/tolv/11278/de"
+version: "2014-08-18"
+source: "https://www.lexfind.ch/tolv/11280/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2946"
 format: "pdf"
 ---
@@ -15,9 +15,9 @@ Berufsmaturitätsverordnung
 
 Verordnung über die Berufsmaturität
 (Berufsmaturitätsverordnung)
-Vom 1. Februar 2011 (Stand 9. August 2010)
+Vom 1. Februar 2011 (Stand 18. August 2014)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 2 lit. a des Kantonalen Gesetzes über die Berufsbildung vom 12. September 2007 1) und in Ausführung der Verordnung
+gestützt auf § 2 lit. a des Kantonalen Gesetzes über die Berufsbil dung vom 12. September 2007 1) und in Ausführung der Verordnung
 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) vom 24. Juni 2009 2), auf Antrag des Erziehungsrates,
 beschliesst:
 
@@ -86,7 +86,8 @@ eine drei- oder vierjährige berufliche Grundbildung besitzen, eine
 Aufnahmeprüfung bestanden haben und die weiteren Aufnahmekriterien erfüllen.
 2
 Ebenfalls zugelassen werden ausserkantonale Kandidatinnen und
-Kandidaten, die in ihrem Wohnsitzkanton die Zulassungsbedingungen erfüllen und das entsprechende Aufnahmeverfahren erfolgreich
+Kandidaten, die in ihrem Wohnsitzkanton die Zulassungsbedingungen
+erfüllen und das entsprechende Aufnahmeverfahren erfolgreich
 durchlaufen haben.
 3
 Prüfungsfrei aufgenommen werden Kandidatinnen und Kandidaten,
@@ -94,9 +95,8 @@ welche
 a)
 die Bedingungen für einen prüfungsfreien Übertritt in die
 dritte Klasse eines baselstädtischen Gymnasiums erfüllen;
-b)
-im Januarzeugnis vor dem Austritt aus dem E-Zug der Weiterbildungsschule in den Fächern Deutsch und Mathematik
-und dem ungerundeten Durchschnitt aus den Fächern Französisch und Englisch eine Notensumme von mindestens 16.5
+b) 3) im Januarzeugnis vor dem Austritt aus dem E-Zug der Weiterbildungsschule in den Fächern Deutsch und Mathematik
+und dem ungerundeten Durchschnitt aus den Fächern Französisch und Englisch eine Notensumme von mindestens 15
 ausweisen;
 c)
 über einen Abschluss der FMS verfügen;
@@ -115,7 +115,7 @@ Für Kandidatinnen und Kandidaten, welche die Bedingungen für
 eine prüfungsfreie Aufnahme nicht erfüllen, findet eine schriftliche
 Aufnahmeprüfung in den Fächern Deutsch, Mathematik und Fremdsprachen (Englisch und Französisch) statt. Zusätzlich müssen sie eine
 richtungsspezifische Prüfung ablegen, die von der Leiterin oder dem
-Leiter der weiterführenden Schulen 3) festgelegt wird. Kandidatinnen
+Leiter der weiterführenden Schulen 4) festgelegt wird. Kandidatinnen
 und Kandidaten, deren richtungsspezifische Vorbildung von der örtlichen Schulleitung anerkannt wird, kann diese von der richtungsspezifischen Prüfung dispensieren.
 2
 Die Prüfungsergebnisse werden auf halbe und ganze Prüfungsnoten
@@ -126,23 +126,28 @@ technische Richtung wird die Mathematiknote doppelt gezählt.
 Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt aller
 Prüfungsnoten mindestens 4,0 beträgt und nicht mehr als eine Note
 ungenügend ist.
-4
-Die Aufnahmeprüfung in der gleichen Richtung kann nur einmal im
-gleichen Kalenderjahr abgelegt werden.
 1
 
 3)
 
+4)
+
 2
 
-§ 4 Abs. 1: Umbenennung "der Leiterin oder dem Leiter der weiterführenden Schulen" in "Leitung Mittelschulen und Berufsbildung" gemäss RRB
+§ 3 Abs. 3 lit. b geändert durch RRB vom 24. 9. 2013 (wirksam seit 18. 8.
+2014).
+§ 4 Abs. 1: Umbenennung "der Leiterin oder dem Leiter der weiterführen den Schulen" in "Leitung Mittelschulen und Berufsbildung" gemäss RRB
 vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
 
 Berufsmaturitätsverordnung
 
-§ 5.
-
 424.100
+
+Die Aufnahmeprüfung in der gleichen Richtung kann nur einmal im
+gleichen Kalenderjahr abgelegt werden.
+4
+
+§ 5.
 
 Aufnahme
 
@@ -159,7 +164,8 @@ Zur Berufsmaturitätsausbildung für die BM 2 werden Kandidatinnen und Kandidate
 die weiteren Aufnahmekriterien erfüllen.
 2
 Ebenfalls zugelassen werden ausserkantonale Kandidatinnen und
-Kandidaten, die in ihrem Wohnsitzkanton die Zulassungsbedingungen erfüllen und das entsprechende Aufnahmeverfahren erfolgreich
+Kandidaten, die in ihrem Wohnsitzkanton die Zulassungsbedingungen
+erfüllen und das entsprechende Aufnahmeverfahren erfolgreich
 durchlaufen haben.
 3
 Prüfungsfrei aufgenommen werden Kandidatinnen und Kandidaten,
@@ -167,8 +173,8 @@ bei welchen das eidgenössische Fähigkeitszeugnis mindestens die Gesamtnote 5,3
 Fall eine gestalterische Prüfung abgelegt werden, sofern keine entsprechende gestalterische Vorbildung nachgewiesen werden kann.
 4
 Ebenfalls prüfungsfrei aufgenommen werden Kandidatinnen und
-Kandidaten, welche die Voraussetzungen für die Aufnahme in die
-BM 1 erfüllen.
+Kandidaten, welche die Voraussetzungen für die Aufnahme in die BM
+1 erfüllen.
 5
 Über eine prüfungsfreie Aufnahme entscheidet in Zweifelsfällen die
 örtliche Schulleitung.
@@ -192,17 +198,19 @@ Noten ausgewiesen und ergeben zusammen die Fremdsprachenprüfungsnote, welche au
 Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt aller
 Prüfungsnoten mindestens 4,0 beträgt und nicht mehr als eine Note
 ungenügend ist.
-4
-Die Aufnahmeprüfung kann nur einmal im gleichen Kalenderjahr
-abgelegt werden.
 1
 
 3
 
 424.100
-§ 8.
 
 Berufsmaturitäten
+
+Die Aufnahmeprüfung kann nur einmal im gleichen Kalenderjahr
+abgelegt werden.
+4
+
+§ 8.
 
 Aufnahme
 
@@ -247,13 +255,19 @@ Lernende, welche die Voraussetzungen gemäss Abs. 1 nicht erfüllen,
 werden provisorisch promoviert, jedoch nur einmal während der gesamten Ausbildung; beim zweiten Mal werden sie vom Bildungsgang
 zur Berufsmaturität ausgeschlossen.
 3
-Für Lernende der BM2, welche die Berufsmaturitätsausbildung in
-einem Jahr absolvieren, ist eine provisorische Promotion nicht möglich. Erfüllen diese die Voraussetzungen für die definitive Promotion
-nicht, werden sie vom Bildungsgang zur Berufsmaturität ausgeschlossen.
+Für Lernende der BM2, welche die Berufsmaturitätsausbildung in einem Jahr absolvieren, ist eine provisorische Promotion nicht möglich.
+Erfüllen diese die Voraussetzungen für die definitive Promotion nicht,
+werden sie vom Bildungsgang zur Berufsmaturität ausgeschlossen.
 4
 Alle im jeweiligen Bildungsgang zur Berufsmaturität unterrichtenden Lehrpersonen bilden die örtliche Promotionskonferenz. Diese
 entscheidet über die Promotion der Lernenden in das folgende Semester.
 1
+
+4
+
+Berufsmaturitätsverordnung
+
+424.100
 
 V. Berufsmaturitätsprüfungen und Berufsmaturitätszeugnis
 § 12.
@@ -263,13 +277,7 @@ Zulassung zu den Prüfungen
 Zu den Berufsmaturitätsprüfungen sind die Kandidatinnen und Kandidaten zugelassen, welche den Unterricht an der örtlichen Berufsfachschule besucht haben.
 1
 
-4
-
-Berufsmaturitätsverordnung
-
 § 13.
-
-424.100
 
 Zeitpunkt der Prüfungen
 
@@ -325,13 +333,20 @@ Für die Organisation, die Durchführung und die Validierung der Berufsmaturitä
 Sie orientiert die Kandidatinnen und Kandidaten im Voraus über
 Form und Inhalt der Prüfungen sowie über Hilfsmittel, Bewertungen
 und Berechnung von Noten.
-3
+1
+
+5
+
+424.100
+
+Berufsmaturitäten
+
 Bei vorgezogenen Prüfungen gibt die örtliche Prüfungsleitung den
 Kandidatinnen und Kandidaten die Prüfungsnote schriftlich mit
 Rechtsmittelbelehrung bekannt.
 4
 Die örtliche Schulleitung ernennt die örtliche Prüfungsleitung.
-1
+3
 
 § 18.
 
@@ -341,12 +356,7 @@ Examinatorinnen und Examinatoren sind diejenigen Lehrpersonen,
 welche Prüfungsfächer vor der Berufsmaturitätsprüfung unterrichten.
 1
 
-5
-
-424.100
 § 19.
-
-Berufsmaturitäten
 
 Expertinnen und Experten
 
@@ -371,8 +381,8 @@ An der Berufsmaturitätskonferenz findet eine Aussprache über all
 jene Kandidatinnen und Kandidaten statt, deren Bestehen der Berufsmaturität in Frage gestellt ist.
 2
 An der Berufsmaturitätskonferenz nehmen unter dem Vorsitz der
-Prüfungsleitung mindestens die an den entsprechenden Prüfungen beteiligten Examinatorinnen und Examinatoren und eine Vertretung
-der Schulkommission teil. Die Expertinnen und Experten sind einzuladen.
+Prüfungsleitung mindestens die an den entsprechenden Prüfungen beteiligten Examinatorinnen und Examinatoren und eine Vertretung der
+Schulkommission teil. Die Expertinnen und Experten sind einzuladen.
 3
 An der Berufsmaturitätskonferenz werden die Prüfungsleistungen
 der gefährdeten Kandidatinnen und Kandidaten noch einmal gewürdigt und die Prüfungsnoten endgültig festgelegt. Der Entscheid über
@@ -392,7 +402,13 @@ Die Note 6 ist die höchste, die Note 1 die tiefste Note.
 Noten unter 4 stehen für ungenügende Leistungen.
 1
 
+6
+
+Berufsmaturitätsverordnung
+
 § 23.
+
+424.100
 
 Notenberechnung
 
@@ -408,17 +424,10 @@ dem auf eine Dezimalstelle gerundeten Durchschnitt der beiden Erfahrungsnoten un
 c)
 in sowohl schriftlich und mündlich geprüften Fächern aus
 dem auf eine Dezimalstelle gerundeten Durchschnitt der beiden Erfahrungsnoten sowie dem auf eine halbe Note gerundeten Prüfungsnote.
-1
-
-6
-
-Berufsmaturitätsverordnung
-
-424.100
-
+3
 Die Benotung der IDPA (Interdisziplinäre Projektarbeit) fliesst gemäss Wegleitung zur IDPA der jeweiligen Berufsmaturität in die
 Fachnoten ein.
-3
+1
 
 § 24.
 
@@ -454,7 +463,12 @@ aber das Qualifikationsverfahren für das eidgenössische Fähigkeitszeugnis nic
 Bescheinigung über die Prüfungsergebnisse.
 1
 
+7
+
+424.100
 § 26.
+
+Berufsmaturitäten
 
 Wiederholen der Berufsmaturitätsprüfung
 
@@ -475,16 +489,7 @@ a)
 Wird zur Vorbereitung der Wiederholungsprüfung der Berufsmaturitätsunterricht während zweier Semester besucht,
 werden die neuen Zeugnisnoten als Erfahrungsnoten für die
 Berechnung der Gesamtnote berücksichtigt.
-1
-
-7
-
-424.100
-
-Berufsmaturitäten
-
 b)
-
 Wird von einem Schulbesuch vor der Wiederholungsprüfung
 abgesehen, muss in allen zu wiederholenden Fächern eine
 Prüfung abgelegt werden.
@@ -495,6 +500,7 @@ Die IDPA kann nicht wiederholt werden. Die Note wird bei
 einer Wiederholung nicht mehr berücksichtigt.
 5
 Für das Bestehen der Wiederholungsprüfung gelten die Voraussetzungen nach § 23 dieser Verordnung.
+1
 
 VI. Gemeinsame Bestimmungen
 § 27.
@@ -509,7 +515,14 @@ Kandidatinnen und Kandidaten, die unentschuldigt oder ohne zwingenden Grund fern
 3
 Unregelmässigkeiten im Ablauf der Aufnahme- oder Berufsmaturitätsprüfung sowie Ungebührlichkeiten, bzw. Unredlichkeiten einer
 Kandidatin oder eines Kandidaten, insbesondere die Benützung, Bereitstellung oder Vermittlung unerlaubter Hilfen, sind der Prüfungsleitung unverzüglich zu melden.
-4
+1
+
+8
+
+Berufsmaturitätsverordnung
+
+424.100
+
 Die Prüfungsleitung kann gegenüber der fehlbaren Person die geeigneten Massnahmen verfügen, insbesondere
 a)
 von der Aufnahme- oder Berufsmaturitätsprüfung ausschliessen;
@@ -522,7 +535,7 @@ nicht bestanden erklären.
 5
 Die Prüfungsleitung entscheidet über das Vorliegen zwingender
 Gründe sowie über den Zeitpunkt von Nachprüfungen.
-1
+4
 
 § 28.
 
@@ -533,12 +546,6 @@ koordinieren untereinander die Zulassungsbestimmungen und die
 Aufnahme- und die Berufsmaturitätsprüfungen.
 1
 
-8
-
-Berufsmaturitätsverordnung
-
-424.100
-
 VII. Rekursverfahren
 § 29.
 Gegen im Rahmen dieser Verordnung erlassene Verfügungen kann
@@ -548,9 +555,10 @@ nach den Bestimmungen des Organisationsgesetzes vom 22. April
 
 VIII. Schlussbestimmung
 
-Diese Verordnung ist zu publizieren. Sie wird rückwirkend auf Beginn des Schuljahres 2010/11 am 9. August 2010 wirksam. 4)
+Diese Verordnung ist zu publizieren. Sie wird rückwirkend auf Beginn
+des Schuljahres 2010/11 am 9. August 2010 wirksam. 5)
 
-4)
+5)
 
 Publiziert am 5. 2. 2011.
 
