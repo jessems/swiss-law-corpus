@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.252.4"
 title: "Prüfungsreglement für die Fachmittelschulen des Kantons Zürich"
 lang: "de"
-version: "2011-08-22"
-source: "https://zh.odat.ch/cc/413.252.4-074.html"
+version: "2014-08-18"
+source: "https://zh.odat.ch/cc/413.252.4-086.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23473"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -138,9 +138,13 @@ Der Fachmittelschulausweis enthält:
 
 # B. Fachmaturität
 
-###### § 18 Voraussetzungen zur Erlangung der Fachmaturität
+## I. Allgemein[^3]
 
-Die Fachmaturität ist bestanden, wenn die Voraussetzungen für die Erteilung des Fachmittelschulausweises gemäss Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 der EDK erfüllt sind und die praktischen Leistungen sowie die Fachmaturitätsarbeit mindestens mit der Note 4 bewertet werden.
+###### § 18[^4] Voraussetzungen zur Erlangung der Fachmaturität
+
+<sup>1</sup> Die Fachmaturität ist bestanden, wenn die Voraussetzungen für die Erteilung des Fachmittelschulausweises gemäss Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 der EDK erfüllt sind und die praktischen Leistungen sowie die Fachmaturitätsarbeit mindestens mit der Note 4 bewertet werden.
+
+<sup>2</sup> Im Berufsfeld Pädagogik ist die Fachmaturität bestanden, wenn die Voraussetzungen für die Erteilung des Fachmittelschulausweises gemäss Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 der EDK sowie die in den Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik vom 11. Mai 2012 der EDK festgelegten Voraussetzungen erfüllt sind und die Fachmaturitätsarbeit mindestens mit der Note 4 bewertet wird.
 
 ###### § 19 Praktische Leistungen und Fachmaturitätsarbeit
 
@@ -175,13 +179,97 @@ Das Fachmaturitätszeugnis umfasst:
 - i. die Unterschrift der zuständigen kantonalen Behörde und der Rektorin oder des Rektors der Schule sowie
 - j. den Ort und das Datum der Ausstellung.
 
-§§ 24–27.[^3]
+§§ 24–27.[^5]
+
+## II. Berufsfeld Pädagogik[^3]
+
+###### § 27a[^3] Dauer des Lehrgangs
+
+Der Lehrgang zur Fachmaturität Pädagogik dauert ein Semester.
+
+###### § 27b[^3] Zulassung zum Lehrgang
+
+Zum Lehrgang der Fachmaturität Pädagogik werden Schülerinnen und Schüler zugelassen, die über den Fachmittelschulausweis im Berufsfeld Pädagogik verfügen.
+
+###### § 27c[^3] Prüfungsfächer
+
+Die Prüfungen umfassen die Fächer:
+
+- a. Deutsch,
+- b. Fremdsprachen, bestehend aus Französisch und Englisch,
+- c. Mathematik,
+- d. Naturwissenschaften, bestehend aus Biologie, Chemie und Physik,
+- e. Geistes- und Sozialwissenschaften, bestehend aus Geschichte und Geografie.
+
+###### § 27d[^3] Zeitpunkt der Prüfungen
+
+Die Prüfungen werden in der Regel im April abgenommen.
+
+###### § 27e[^3] Zulassung zu den Prüfungen
+
+Für eine Zulassung zu den Prüfungen muss die Fachmaturitätsarbeit mindestens mit der Note 4 bewertet sein.
+
+###### § 27f[^3] Prüfungsmodalitäten
+
+<sup>1</sup> Die Prüfungen orientieren sich an einem Kompetenzmodell, das aus Wissen und Kenntnissen, Fähigkeiten und Fertigkeiten sowie Einstellungen besteht. Diese Kompetenzen werden anhand exemplarisch ausgewählter Themen geprüft.
+
+<sup>2</sup> Gegenstand der mündlichen Prüfungen können auch persönliche Arbeits- und Lernportfolios sein.
+
+<sup>3</sup> Für die mündlichen Prüfungen kann eine Vorbereitungszeit von 15 Minuten gewährt werden.
+
+###### § 27g[^3] Prüfungsplan und Aufgaben
+
+<sup>1</sup> Die Prüfungen finden nach einem von der Schulleitung erlassenen Prüfungsplan statt.
+
+<sup>2</sup> Die Aufgaben werden im Einvernehmen mit der Schulleitung von den Fachlehrpersonen gestellt.
+
+###### § 27h[^3] Hilfsmittel
+
+Die Fachlehrpersonen legen im Einvernehmen mit der Schulleitung die Hilfsmittel fest und orientieren die Schülerinnen und Schüler im Voraus.
+
+*Prüfungsdauer*
+
+| § 27 i.<sup>[^3]</sup> Deutsch: Fremdsprachen: Französisch: | 180 Minuten schriftlich und 15 Minuten mündlich 120 Minuten schriftlich und 15 Minuten mündlich |
+|---|---|
+| Englisch: | 120 Minuten schriftlich und 15 Minuten mündlich |
+| Mathematik: 120 Minuten schriftlich und 15 Minuten mündlich Naturwissenschaften: |  |
+| Biologie: | 15 Minuten mündlich oder 60 Minuten schriftlich |
+| Chemie: | 15 Minuten mündlich oder 60 Minuten schriftlich |
+| Physik: | 15 Minuten mündlich oder 60 Minuten schriftlich |
+| Geistes- und | Sozialwissenschaften: |
+| Geschichte: | 15 Minuten mündlich oder 60 Minuten schriftlich |
+| Geografie: | 15 Minuten mündlich oder 60 Minuten schriftlich |
+
+###### § 27j[^3] Bewertung
+
+Die Noten der fünf Prüfungsfächer setzen sich aus den Teilnoten der einzelnen Prüfungen zusammen. Sie werden auf ganze oder halbe Noten gerundet. Die Teilnoten der einzelnen Prüfungen werden ebenfalls in ganzen oder halben Noten ausgedrückt. Die Prüfungsnote ist das Mittel aus den Teilnoten der einzelnen Prüfungen.
+
+###### § 27k[^3] Beurteilung
+
+Die Beurteilung erfolgt gemäss § 11 dieses Reglements. Die Expertin oder der Experte soll vorzugsweise von der Pädagogischen Hochschule Zürich stammen.
+
+###### § 27l[^3] Bedingungen für die Erteilung des Fachmaturitätszeugnisses
+
+Das Fachmaturitätszeugnis wird erteilt, wenn gleichzeitig
+
+- a. der Durchschnitt aller fünf Noten der Prüfungsfächer und der Fachmaturitätsarbeit mindestens 4,0 beträgt,
+- b. höchstens zwei Noten der Prüfungsfächer ungenügend sind,
+- c. in jedem Prüfungsfach mindestens eine Teilnote mindestens 4,0 beträgt und
+- d. die Summe der Notenabweichungen der fünf Prüfungsfächer von 4,0 nach unten nicht mehr als 1,0 Punkte beträgt.
+
+###### § 27m[^3] Entscheid über das Bestehen der Prüfung
+
+Der Entscheid über das Bestehen der Prüfung wird auf Antrag der Rektorin oder des Rektors durch die Schulkommission gefällt.
+
+###### § 27n[^3] Wiederholung
+
+Wer die Fachmaturität nicht bestanden hat, kann die Prüfungen einmal an der nächsten Prüfungssession wiederholen. Die Wiederholung umfasst sämtliche Fächer, in welchen keine genügenden Noten erreicht wurden.
 
 # C. Rechtsmittel[^2]
 
 ###### § 28 Rekurs
 
-Der Rechtsmittelweg richtet sich nach § 39 Abs. 1 des Mittelschulgesetzes vom 13. Juni 1999[^4].
+Der Rechtsmittelweg richtet sich nach § 39 Abs. 1 des Mittelschulgesetzes vom 13. Juni 1999[^6].
 
 # D. Schlussbestimmung[^2]
 
@@ -189,7 +277,13 @@ Der Rechtsmittelweg richtet sich nach § 39 Abs. 1 des Mittelschulgesetzes vom 1
 
 Dieses Reglement tritt auf Schuljahresbeginn 2007/2008 (20. August 2007) in Kraft.
 
+###### § 30[^3] Übergangsbestimmung
+
+In Abweichung von § 27 b dieses Reglements werden auch Schülerinnen und Schüler zum Lehrgang der Fachmaturität Pädagogik zugelassen, die Ende Schuljahr 2013/14 sowie Ende Schuljahr 2014/15 den Fachmittelschulausweis in den Berufsfeldern Kommunikation und Information, Gesundheit und Naturwissenschaften sowie Musik und Theater erhalten.
+
 [^1]: OS 62, 410.
 [^2]: Fassung gemäss B vom 20. Juni 2011 (OS 66, 506; ABl 2011, 1995). In Kraft seit 22. August 2011.
-[^3]: Aufgehoben durch B vom 20. Juni 2011 (OS 66, 506; ABl 2011, 1995). In Kraft seit 22. August 2011.
-[^4]: LS 413.21.
+[^3]: Eingefügt durch B vom 9. Dezember 2013 (OS 69, 246; ABl 2013-12-20). In Kraft seit 18. August 2014.
+[^4]: Fassung gemäss B vom 9. Dezember 2013 (OS 69, 246; ABl 2013-12-20). In Kraft seit 18. August 2014.
+[^5]: Aufgehoben durch B vom 20. Juni 2011 (OS 66, 506; ABl 2011, 1995). In Kraft seit 22. August 2011.
+[^6]: LS 413.21.
