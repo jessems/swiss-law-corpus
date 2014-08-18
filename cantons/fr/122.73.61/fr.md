@@ -3,184 +3,160 @@ jurisdiction: "FR"
 number: "122.73.61"
 title: "Reglement über den Sozialfonds"
 lang: "fr"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/20722/fr"
+version: "2014-08-19"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.73.61/versions/5042/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4746"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.73.61
-Règlement
-du 13 décembre 1988
 
-relatif au Fonds d’entraide sociale
+Règlement relatif au Fonds d'entraide sociale
 
-Le Conseil d’Etat du canton de Fribourg
-Vu l’article 115 de la loi du 17 octobre 2001 sur le personnel de l’Etat
-(LPers) ;
-Vu le décret du 21 novembre 1946 relatif à la création d’un Fonds
-d’entraide sociale en faveur du personnel de l’Etat ;
+du 13.12.1988 (version entrée en vigueur le 19.08.2014)
+
+Le Conseil d'Etat du canton de Fribourg
+
+Vu l'article 115 de la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers);
+
+Vu le décret du 21 novembre 1946 relatif à la création d'un Fonds d'entraide sociale en faveur du personnel de l'Etat;
+
 Sur la proposition de la Direction des finances,
 
-Arrête :
-Art. 1
+Arrête:
 
-Fondation du Fonds d’entraide sociale
+###### Art. 1 Fondation du Fonds d'entraide sociale
 
-Le Fonds d’entraide sociale est une fondation de droit public, bénéficiant
-de la réserve de l’article 59 du code civil suisse.
-Art. 2
+<sup>1</sup> Le Fonds d'entraide sociale est une fondation de droit public, bénéficiant de la réserve de l'article 59 du code civil suisse.
 
-Constitution et alimentation du Fonds
+###### Art. 2 Constitution et alimentation du Fonds
 
-1 Le Fonds est constitué par les avoirs du Fonds d’entraide sociale existant
+<sup>1</sup> Le Fonds est constitué par les avoirs du Fonds d'entraide sociale existant lors de l'entrée en vigueur du présent règlement.
 
-lors de l’entrée en vigueur du présent règlement.
-Il est alimenté par l’Etat au gré des besoins et selon les possibilités
-budgétaires.
-3 Les avoirs du Fonds sont déposés auprès de l’Administration des finances.
-2
+<sup>2</sup> Il est alimenté par l'Etat au gré des besoins et selon les possibilités budgétaires.
 
-Art. 3
+<sup>3</sup> Les avoirs du Fonds sont déposés auprès de l'Administration des finances.
 
-But
+###### Art. 3 But
 
-1 La fondation a pour but de venir matériellement en aide au collaborateur
+<sup>1</sup> La fondation a pour but de venir matériellement en aide au collaborateur qui est dans l'incapacité financière temporaire de faire face aux dépenses nécessaires à son entretien et à celui de sa famille.
 
-qui est dans l’incapacité financière temporaire de faire face aux dépenses
-nécessaires à son entretien et à celui de sa famille.
-2 Les partenaires enregistrés sont assimilés aux conjoints.
-Art. 4
+<sup>2</sup> Les partenaires enregistrés sont assimilés aux conjoints.
 
-Comité de gestion
-a) Composition
-1 L’unique organe de la fondation est le Comité de gestion.
+###### Art. 4 Comité de gestion – Composition
 
-1
+<sup>1</sup> L'unique organe de la fondation est le Comité de gestion.
 
-Fonds d'entraide sociale – R
+<sup>2</sup> Le Comité de gestion est composé de trois membres, dont le conseiller d'Etat-Directeur des finances qui le préside, le chef du Service du personnel et d'organisation et un représentant du personnel.
 
-122.73.61
+<sup>3</sup> Les membres du Comité sont nommés pour la durée de la période administrative par le Conseil d'Etat. Ils sont rééligibles. Le représentant du personnel est nommé sur proposition de la Fédération des associations du personnel de l'Etat.
 
-2 Le Comité de gestion est composé de trois membres, dont le conseiller
+###### Art. 5 Comité de gestion – Tâches
 
-d’Etat-Directeur des finances qui le préside, le chef du Service du
-personnel et d’organisation et un représentant du personnel.
-3 Les membres du Comité sont nommés pour la durée de la période
-administrative par le Conseil d’Etat. Ils sont rééligibles. Le représentant du
-personnel est nommé sur proposition de la Fédération des associations du
-personnel de l’Etat.
-Art. 5
+<sup>1</sup> Le Comité de gestion est chargé de gérer le Fonds d'entraide sociale.
 
-b) Tâches
+<sup>2</sup> Il veille à l'application générale de ce règlement.
 
-1 Le Comité de gestion est chargé de gérer le Fonds d’entraide sociale.
-2 Il veille à l’application générale de ce règlement.
-3 Dans la mesure nécessaire, il fait au Conseil d’Etat des propositions de
+<sup>3</sup> Dans la mesure nécessaire, il fait au Conseil d'Etat des propositions de modifications des montants figurant dans le présent règlement.
 
-modifications des montants figurant dans le présent règlement.
-4 Il se réunit pour examiner toutes les demandes d’aide, mais au moins une
+<sup>4</sup> Il se réunit pour examiner toutes les demandes d'aide, mais au moins une fois par an.
 
-fois par an.
-Art. 6
+###### Art. 6 Modalités de l'aide – Prêts
 
-Modalités de l’aide
-a) Prêts
-1 La fondation apporte son aide sous la forme de prêts.
-2 En principe, les prêts ne peuvent dépasser 10 000 francs. Ils sont octroyés
-sans intérêts.
-3 Exceptionnellement, eu égard à la situation matérielle du collaborateur, la
-fondation peut consentir des prêts allant jusqu’à 25 000 francs. Dans ce cas,
-ils sont remboursables avec un intérêt de 3 %, pour la somme dépassant
-10 000 francs.
-4 Lorsque les circonstances le justifient, le comité peut exiger du débiteur
-des garanties d’usage (caution, police d’assurances, etc.).
-Art. 7
+<sup>1</sup> La fondation apporte son aide sous la forme de prêts.
 
-b) Remboursement
+<sup>2</sup> En principe, les prêts ne peuvent dépasser 10'000 francs. Ils sont octroyés sans intérêts.
 
-1 Le remboursement s’effectue en principe par retenue mensuelle sur le
+<sup>3</sup> Eu égard à la situation matérielle du collaborateur, la fondation peut consentir des prêts allant jusqu'à 25'000 francs. Dans ce cas, pour la somme dépassant 10'000 francs, ils sont remboursables avec un intérêt dont le taux rémunératoire est fixé annuellement par le Comité de gestion.
 
-salaire du collaborateur.
-2 Le délai de remboursement est fixé lors de l’octroi du prêt. Il ne peut en
+<sup>4</sup> Lorsque les circonstances le justifient, le comité peut exiger du débiteur des garanties d'usage (caution, police d'assurances, etc.).
 
-principe pas dépasser quatre ans.
-Art. 8
-c) Dons
-Lorsque le collaborateur se trouve, sans faute de sa part, dans une situation
-financière précaire et que le prêt a déjà été remboursé à raison de 50 % au
-moins, il peut être exceptionnellement renoncé au remboursement du solde.
+<sup>5</sup> Exceptionnellement, des prêts supérieurs à 25'000 francs peuvent être octroyés afin de favoriser l'assainissement de situations, à la condition que la capacité de remboursement soit garantie. Dans ce cas, en sus des conditions de l'alinéa 3, un préavis favorable de l'autorité d'engagement du collaborateur et des garanties d'usage (caution, police d'assurance, etc.) doivent être fournis.
 
-2
+###### Art. 7 Modalités de l'aide – Remboursement
 
-Fonds d'entraide sociale – R
+<sup>1</sup> Le remboursement s'effectue en principe par retenue mensuelle sur le salaire du collaborateur.
 
-Art. 9
+<sup>2</sup> Le délai de remboursement est fixé lors de l'octroi du prêt. Il ne peut en principe pas dépasser quatre ans.
 
-122.73.61
+###### Art. 8 Modalités de l'aide – Dons
 
-Ayants droit
+<sup>1</sup> Lorsque le collaborateur se trouve, sans faute de sa part, dans une situation financière précaire et que le prêt a déjà été remboursé à raison de 50 % au moins, il peut être exceptionnellement renoncé au remboursement du solde.
 
-1 Peuvent bénéficier de l’aide de la fondation les collaborateurs soumis à la
+###### Art. 9 Ayants droit
 
-loi sur le statut du personnel de l’Etat.
-2…
-3
+<sup>1</sup> Peuvent bénéficier de l'aide de la fondation les collaborateurs soumis à la loi sur le statut du personnel de l'Etat.
 
-La fondation peut exceptionnellement apporter son aide aux anciens
-collaborateurs retraités. Dans ce cas, le remboursement s’effectue en accord
-avec le retraité et la Caisse de prévoyance du personnel de l’Etat par
-retenue mensuelle sur la rente.
-Art. 10
+<sup>2</sup> …
 
-Requête
-a) Contenu
-1 Le collaborateur adresse sa requête par écrit au chef du Service du
-personnel et d’organisation.
-2 La requête doit être motivée et contenir tous les éléments nécessaires à la
-prise de décision : dépense à couvrir, montant du prêt demandé, garanties
-éventuelles.
-Art. 11
+<sup>3</sup> La fondation peut exceptionnellement apporter son aide aux anciens collaborateurs retraités. Dans ce cas, le remboursement s'effectue en accord avec le retraité et la Caisse de prévoyance du personnel de l'Etat par retenue mensuelle sur la rente.
 
-b) Examen et préavis
+###### Art. 10 Requête – Contenu
 
-1 Le Comité peut s’adjoindre la collaboration d’un service spécialisé dans
+<sup>1</sup> Le collaborateur adresse sa requête par écrit au chef du Service du personnel et d'organisation.
 
-le désendettement pour l’examen des requêtes. Les frais des analyses
-effectuées par le service sollicité sont facturés au Fonds.
-2 Le chef du Service du personnel et d’organisation donne son préavis au
-Comité sur les demandes d’aide, les remises éventuelles de dettes ainsi que
-pour les prêts ne pouvant pas être remboursés par retenues mensuelles sur
-le salaire ou la rente. Le cas échéant, il se fonde sur l’analyse effectuée par
-le service de désendettement.
-3 La décision est communiquée à l’intéressé dans un délai de trente jours au
-plus dès réception de la requête dûment motivée.
-Art. 12
+<sup>2</sup> La requête doit être motivée et contenir tous les éléments nécessaires à la prise de décision: dépense à couvrir, montant du prêt demandé, garanties éventuelles.
 
-c) Forme de la décision
+###### Art. 11 Requête – Examen et préavis
 
-1 La décision est communiquée à l’intéressé sous la forme écrite.
-2 En cas de refus, la décision est brièvement motivée.
-3…
+<sup>1</sup> Le Comité peut s'adjoindre la collaboration d'un service spécialisé dans le désendettement pour l'examen des requêtes. Les frais des analyses effectuées par le service sollicité sont facturés au Fonds.
 
-Art. 13
-Abrogation
-Le règlement d’exécution du 13 juin 1947 concernant le Fonds d’entraide
-sociale est abrogé.
-Art. 14
+<sup>2</sup> Le chef du Service du personnel et d'organisation donne son préavis au Comité sur les demandes d'aide, les remises éventuelles de dettes ainsi que pour les prêts ne pouvant pas être remboursés par retenues mensuelles sur le salaire ou la rente. Le cas échéant, il se fonde sur l'analyse effectuée par le service de désendettement.
 
-Entrée en vigueur et publication
+<sup>3</sup> La décision est communiquée à l'intéressé dans un délai de trente jours au plus dès réception de la requête dûment motivée.
 
-1 Le présent règlement entre en vigueur le 1er janvier 1989.
+###### Art. 12 Requête – Forme de la décision
 
-3
+<sup>1</sup> La décision est communiquée à l'intéressé sous la forme écrite.
 
-Fonds d'entraide sociale – R
+<sup>2</sup> En cas de refus, la décision est brièvement motivée.
 
-122.73.61
+<sup>3</sup> …
 
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+###### Art. 13 Abrogation
 
-imprimé en livrets.
+<sup>1</sup> Le règlement d'exécution du 13 juin 1947 concernant le Fonds d'entraide sociale est abrogé.
 
-4
+###### Art. 14 Entrée en vigueur et publication
+
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 1989.
+
+<sup>2</sup> Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
+
+BL/AGS 1988 f 397 / d 403
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 13.12.1988 | Acte | acte de base | 01.01.1989 | BL/AGS 1988 f 397 / d 403 |
+| 09.12.1998 | Art. 12 | modifié | 01.01.1999 | BL/AGS 1998 f 623 / d 632 |
+| 14.11.2002 | Art. 2 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 4 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 10 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 11 | modifié | 01.01.2003 | 2002_120 |
+| 28.01.2003 | Préambule | modifié | 01.01.2003 | 2003_027 |
+| 24.01.2006 | Art. 6 | modifié | 01.03.2006 | 2006_007 |
+| 24.01.2006 | Art. 9 | modifié | 01.03.2006 | 2006_007 |
+| 24.01.2006 | Art. 11 | modifié | 01.03.2006 | 2006_007 |
+| 07.11.2006 | Art. 3 | modifié | 01.01.2007 | 2006_140 |
+| 10.03.2009 | Art. 6 | modifié | 01.04.2009 | 2009_026 |
+| 19.08.2014 | Art. 6 | modifié | 19.08.2014 | 2014_066 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 13.12.1988 | 01.01.1989 | BL/AGS 1988 f 397 / d 403 |
+| Préambule | modifié | 28.01.2003 | 01.01.2003 | 2003_027 |
+| Art. 2 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 | modifié | 07.11.2006 | 01.01.2007 | 2006_140 |
+| Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 6 | modifié | 24.01.2006 | 01.03.2006 | 2006_007 |
+| Art. 6 | modifié | 10.03.2009 | 01.04.2009 | 2009_026 |
+| Art. 6 | modifié | 19.08.2014 | 19.08.2014 | 2014_066 |
+| Art. 9 | modifié | 24.01.2006 | 01.03.2006 | 2006_007 |
+| Art. 10 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 11 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 11 | modifié | 24.01.2006 | 01.03.2006 | 2006_007 |
+| Art. 12 | modifié | 09.12.1998 | 01.01.1999 | BL/AGS 1998 f 623 / d 632 |
