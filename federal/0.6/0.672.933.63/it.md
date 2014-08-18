@@ -4,8 +4,8 @@ sr: "0.672.933.63"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/331"
 title: "Accordo del 14 febbraio 2013 di cooperazione tra la Svizzera e gli Stati Uniti d'America per l'applicazione agevolata della normativa FATCA (con all.)"
 lang: "it"
-version: "2014-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/331/20140602/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-331-20140602-it-pdf-a.pdf"
+version: "2014-08-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/331/20140819/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-331-20140819-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Concluso a Berna il 14 febbraio 2013
 Approvato dall’Assemblea federale il 27 settembre 20132
 Entrato in vigore mediante scambio di note il 2 giugno 2014
 
-(Stato 2 giugno 2014)
+(Stato 7 gennaio 2015)
 
 Considerato che la Svizzera e gli Stati Uniti d’America («Stati Uniti») (di seguito
 «Parti») cercano di intensificare le relazioni tra loro esistenti nell’ambito della
@@ -45,10 +45,9 @@ normativa FATCA consentirebbe di affrontare tali questioni e ridurrebbe gli oner
 per gli istituti finanziari svizzeri,
 considerato che le Parti desiderano concludere un accordo di cooperazione per
 l’applicazione agevolata della normativa FATCA, basato sulla notifica diretta da
-RU 2014 1743; FF 2013 229
+parte degli istituti finanziari svizzeri all’autorità fiscale statunitense (Internal ReveRU 2014 1743; FF 2013 229
 1
-Il testo originale tedesco è pubblicato sotto lo stesso numero nell’ediz. ted. della presente
-Raccolta.
+Dal testo originale tedesco.
 2
 RU 2014 2643
 3
@@ -62,7 +61,7 @@ RS 0.672.933.611; FF 2010 229
 
 Doppia imposizione
 
-parte degli istituti finanziari svizzeri all’autorità fiscale statunitense (Internal Revenue Service), integrato da uno scambio d’informazioni su richiesta conformemente
+nue Service), integrato da uno scambio d’informazioni su richiesta conformemente
 alla Convenzione nella versione modificata dal Protocollo,
 le Parti hanno convenuto quanto segue:
 
@@ -115,10 +114,11 @@ statunitense.
 (6) L’espressione «autorità competente» designa:
 a. con riferimento agli Stati Uniti, il Segretario di Stato per il Tesoro
 oppure il suo delegato; e
+
 2
 
 Cooperazione per l’applicazione agevolata della normativa FATCA.
-Acc. con gli Stati Uniti d’America
+Acc. con gli Stati Uniti
 
 b.
 
@@ -196,26 +196,29 @@ finanziario di un’altra giurisdizione partner che non può essere considerato
 (19) L’espressione «nuovo conto» designa un conto finanziario aperto da un istituto finanziario svizzero notificante il o dopo il 1° luglio 20146.
 (20) L’espressione «conto statunitense» designa un conto finanziario gestito da
 un istituto finanziario svizzero notificante e detenuto da uno o più soggetti
-statunitensi specifici o da un’entità non statunitense in cui uno o più controllori della gestione sono soggetti statunitensi specifici. In deroga a quanto
+statunitensi specifici o da un’entità non statunitense in cui uno o più controllori della gestione sono soggetti statunitensi specifici.7 In deroga a quanto
 precede, un conto non può essere considerato conto statunitense se non è
 identificato come tale in seguito all’applicazione degli obblighi di diligenza
 di cui all’allegato I.
 (21) L’espressione «conto statunitense senza dichiarazione di consenso» designa
 un conto preesistente (i) che un istituto finanziario svizzero notificante ha
-stabilito essere un conto statunitense secondo gli obblighi di diligenza di cui
 5
 6
+7
 
 4
 
-Versione secondo lo scambio di note del 6/13 set. 2013.
-Versione secondo lo scambio di note del 6/13 set. 2013.
+Versione secondo lo scambio di note dei 6/13 set. 2013.
+Versione secondo lo scambio di note dei 6/13 set. 2013.
+La correzione dei 25 set. 2014/7 gen. 2015 concerne soltanto il testo tedesco
+(RU 2015 421).
 
 Cooperazione per l’applicazione agevolata della normativa FATCA.
-Acc. con gli Stati Uniti d’America
+Acc. con gli Stati Uniti
 
 0.672.933.63
 
+stabilito essere un conto statunitense secondo gli obblighi di diligenza di cui
 all’allegato I, (ii) in relazione al quale, in assenza del consenso del titolare
 del conto, il diritto svizzero vieta la notifica prevista dall’accordo concernente l’istituto finanziario estero, (iii) per il quale l’istituto finanziario svizzero notificante ha richiesto, senza ottenerlo, il consenso necessario per la
 notifica oppure il TIN statunitense del titolare del conto; e (iv) in relazione al
@@ -246,13 +249,13 @@ assicurativo di rendita» hanno il significato definito nelle disposizioni esecu
 (26) L’espressione «soggetto statunitense» designa una persona fisica con cittadinanza o residenza negli Stati Uniti, una società di persone o una società di
 capitali costituita negli Stati Uniti oppure secondo il diritto statunitense o di
 uno Stato federato, un trust se (i) un tribunale negli Stati Uniti secondo il
-diritto applicabile ha la facoltà di emanare provvedimenti o sentenze concernenti essenzialmente tutte le questioni che riguardano l’amministrazione del
-5
+diritto applicabile ha la facoltà di emanare provvedimenti o sentenze concer5
 
 0.672.933.63
 
 Doppia imposizione
 
+nenti essenzialmente tutte le questioni che riguardano l’amministrazione del
 trust, e (ii) uno o più soggetti hanno la facoltà di controllare tutte le decisioni
 sostanziali del trust oppure l’eredità di un defunto con cittadinanza o residenza statunitense. Il presente numero va interpretato in maniera coerente
 con l’IRC.
@@ -268,10 +271,10 @@ dell’IRC o un piano pensionistico individuale secondo la definizione di cui
 alla sezione 7701(a)(37) dell’IRC; (vi) qualsiasi banca come definita alla
 sezione 581 dell’IRC; (vii) qualsiasi fondo d’investimento immobiliare (real
 estate investment trust) secondo la definizione di cui alla sezione 856
-dell’IRC; (viii) qualsiasi società d’investimento regolamentata (regulated
-investment company) come definita alla sezione 851 dell’IRC o qualsiasi
-ente inscritto nel registro della Securities and Exchange Commission conformemente all’Investment Company Act del 1940 (15 U.S.C. 80a-64); (ix)
-qualsiasi fondo fiduciario ordinario (common trust fund) secondo la definizione di cui alla sezione 584(a) dell’IRC; (x) qualsiasi trust esente da imposizione di cui alla sezione 664(c) dell’IRC o descritto alla sezione 4947(a)(1)
+dell’IRC; (viii) qualsiasi società d’investimento regolamentata (regulated investment company) come definita alla sezione 851 dell’IRC o qualsiasi ente
+inscritto nel registro della Securities and Exchange Commission conformemente all’Investment Company Act del 1940 (15 U.S.C. 80a-64); (ix) qualsiasi fondo fiduciario ordinario (common trust fund) secondo la definizione
+di cui alla sezione 584(a) dell’IRC; (x) qualsiasi trust esente da imposizione
+di cui alla sezione 664(c) dell’IRC o descritto alla sezione 4947(a)(1)
 dell’IRC; (xi) un trader di titoli, materie prime o strumenti finanziari derivati
 (tra cui notional principal contracts, futures, contratti a termine e opzioni)
 registrato come tale secondo il diritto statunitense o di un qualsiasi Stato
@@ -287,18 +290,18 @@ dell’IRC.
 (31) L’espressione «TIN statunitense» (taxpayer identifying number) designa il
 codice fiscale statunitense.
 (32) L’espressione «soggetti controllanti» designa le persone fisiche che esercitano il controllo su un’entità.
-
 6
 
 Cooperazione per l’applicazione agevolata della normativa FATCA.
-Acc. con gli Stati Uniti d’America
+Acc. con gli Stati Uniti
 
 0.672.933.63
 
-Nel caso di un trust, tale espressione designa il disponente, i fiduciari (trustee), l’eventuale organo di sorveglianza (protector), i beneficiari o il gruppo
-di beneficiari e qualsiasi altra persona fisica che esercita il controllo effettivo
-sul trust e, in caso di un accordo giuridico diverso da un trust, l’espressione
-designa soggetti in posizioni simili o equivalenti.
+Nel caso di un trust, tale espressione designa il disponente, i fiduciari
+(trustee), l’eventuale organo di sorveglianza (protector), i beneficiari o il
+gruppo di beneficiari e qualsiasi altra persona fisica che esercita il controllo
+effettivo sul trust e, in caso di un accordo giuridico diverso da un trust,
+l’espressione designa soggetti in posizioni simili o equivalenti.
 L’espressione «soggetti controllanti» va interpretata in maniera coerente con
 le raccomandazioni del Gruppo di azione finanziaria internazionale.
 2. Qualsiasi espressione non definita nel presente Accordo, fatti salvi i casi in cui il
@@ -315,11 +318,11 @@ Art. 3
 Direttiva agli istituti finanziari svizzeri
 
 1. La Svizzera prescrive agli istituti finanziari svizzeri notificanti:
-a.7 di iscriversi nel registro dell’IRS entro il 1° luglio 2014 e acconsentire a
+a.8 di iscriversi nel registro dell’IRS entro il 1° luglio 2014 e acconsentire a
 soddisfare i requisiti dell’accordo FFI, anche in relazione all’obbligo di diligenza e di notifica e all’applicazione delle trattenute alla fonte;
 b.
 
-7
+8
 
 per quanto riguarda i conti preesistenti identificati come conti statunitensi:
 (i) di richiedere a ogni titolare del conto il TIN statunitense e una dichiarazione irrevocabile di consenso alla notifica delle informazioni sul conto
@@ -333,7 +336,7 @@ scambiare queste informazioni con l’IRS conformemente all’articolo 5
 del presente Accordo,
 (ii) di notificare annualmente all’IRS, secondo i tempi e le modalità previste dall’accordo FFI e dalle disposizioni esecutive pertinenti del Dipartimento del Tesoro statunitense, le informazioni aggregate richieste
 
-Versione secondo lo scambio di note del 6/13 set. 2013.
+Versione secondo lo scambio di note dei 6/13 set. 2013.
 
 7
 
@@ -358,7 +361,7 @@ a.
 
 per quanto riguarda i conti degli istituti finanziari non partecipanti o gli
 obblighi nei confronti di tali istituti esistenti al 30 giugno 2014 e in relazione
-ai quali l’istituto finanziario svizzero notificante prevede di pagare un importo estero soggetto a obbligo di notifica:8
+ai quali l’istituto finanziario svizzero notificante prevede di pagare un importo estero soggetto a obbligo di notifica:9
 (i) di richiedere a ognuno di questi istituti finanziari non partecipanti una
 dichiarazione irrevocabile di consenso alla notifica delle informazioni
 sul conto per l’anno civile in corso, che si rinnovi automaticamente
@@ -376,22 +379,22 @@ del presente Accordo,
 quali nel corso dell’anno sono stati pagati importi esteri soggetti a notifica, nonché il valore complessivo di tali pagamenti, entro il 31 gennaio
 dell’anno successivo a quello cui si riferiscono le informazioni; e
 
-b.9 per quanto riguarda i nuovi conti aperti da un istituto finanziario non partecipante o gli obblighi contratti con tale istituto a partire dal 1° luglio 2014 e
+b.10 per quanto riguarda i nuovi conti aperti da un istituto finanziario non partecipante o gli obblighi contratti con tale istituto a partire dal 1° luglio 2014 e
 in relazione ai quali l’istituto finanziario svizzero notificante prevede di pagare un importo estero soggetto a notifica, di ottenere da ogni istituto
 finanziario non partecipante il consenso alla notifica conformemente alle
 disposizioni dell’accordo FFI come condizione per l’apertura del conto o
 della sottoscrizione dell’obbligo.
 
-8
 9
+10
 
 8
 
-Versione secondo lo scambio di note del 6/13 set. 2013.
-Versione secondo lo scambio di note del 6/13 set. 2013.
+Versione secondo lo scambio di note dei 6/13 set. 2013.
+Versione secondo lo scambio di note dei 6/13 set. 2013.
 
 Cooperazione per l’applicazione agevolata della normativa FATCA.
-Acc. con gli Stati Uniti d’America
+Acc. con gli Stati Uniti
 
 Art. 4
 
@@ -402,7 +405,7 @@ Clausola di autorizzazione
 Gli istituti finanziari svizzeri che conformemente alle disposizioni esecutive pertinenti del Dipartimento del Tesoro statunitense concludono un accordo FFI con
 l’IRS, o che s’iscrivono al registro dell’IRS come istituti finanziari esteri ritenuti
 adempienti, vi sono autorizzati e pertanto non sono soggetti alle disposizioni
-dell’articolo 271 del Codice penale svizzero10.
+dell’articolo 271 del Codice penale svizzero11.
 Art. 5
 
 Scambio d’informazioni
@@ -428,7 +431,7 @@ contribuenti interessati dalla domanda raggruppata.
 3. Se l’autorità competente svizzera riceve una simile domanda raggruppata riguardo a conti statunitensi senza dichiarazione di consenso o importi esteri soggetti a
 notifica pagati a istituti finanziari non partecipanti che non hanno dato il consenso:
 
-10
+11
 
 a.
 
@@ -439,8 +442,7 @@ del presente articolo;
 b.
 
 l’AFC emana decisioni finali e le comunica in maniera anonima ai soggetti
-interessati mediante pubblicazione nel Foglio federale e sul proprio sito
-Internet. La decisione finale può essere impugnata entro 30 giorni dalla pubblicazione nel Foglio federale. Il ricorso va presentato presso il Tribunale
+interessati mediante pubblicazione nel Foglio federale e sul proprio sito Internet. La decisione finale può essere impugnata entro 30 giorni dalla pubblicazione nel Foglio federale. Il ricorso va presentato presso il Tribunale
 amministrativo federale svizzero. Una copia del ricorso va trasmessa
 all’AFC. Se considera il ricorso infondato, l’AFC sottopone la propria posizione per decisione al Tribunale amministrativo federale immediatamente e
 
@@ -477,13 +479,34 @@ caso, l’autorità competente svizzera ottiene e include nelle informazioni tra
 Parte C: Obblighi degli Stati Uniti
 Art. 6
 
-Trattamento degli istituti finanziari svizzeri
+Trattamento degli istituti finanziari svizzeri e adattamento delle
+definizioni in funzione delle disposizioni esecutive del Dipartimento
+del Tesoro statunitense12
 
-Fatte salve le disposizioni di cui all’articolo 11 paragrafo 2 del presente Accordo,
+1. Fatte salve le disposizioni di cui all’articolo 11 paragrafo 2 del presente Accordo,
 ogni istituto finanziario svizzero notificante iscritto nel registro dell’IRS e che
 soddisfa le condizioni dell’accordo FFI è considerato adempiente i requisiti di cui
 alla sezione 1471 dell’IRC e non è soggetto alla trattenuta alla fonte.
+2. In deroga all’articolo 2 e alle definizioni secondo gli allegati del presente Accordo, per l’attuazione del presente Accordo la Svizzera può applicare una definizione
+esistente nelle disposizioni esecutive pertinenti del Dipartimento del Tesoro statunitense anziché la rispettiva definizione del presente Accordo e può consentire agli
+istituti finanziari svizzeri di applicare la medesima definizione, purché ciò non
+pregiudichi lo scopo dell’Accordo.13
+12
+13
+
+10
+
+Nuovo testo giusta la notifica degli Stati Uniti del 27 mar. 2015, applicabile dal
+19 ago. 2014 (RU 2016 1013).
+Intrdotto dalla notifica degli Stati Uniti del 27 mar. 2015, applicabile dal
+19 ago. 2014 (RU 2016 1013).
+
+Cooperazione per l’applicazione agevolata della normativa FATCA.
+Acc. con gli Stati Uniti
+
 Art. 7
+
+0.672.933.63
 
 Sospensione delle disposizioni concernenti conti statunitensi senza
 dichiarazione di consenso
@@ -494,17 +517,10 @@ titolare recalcitrante (secondo la definizione di cui alla sezione 1471 dell’I
 oppure di chiudere tale conto, se:
 a.
 
-10
-
 l’istituto finanziario svizzero notificante osserva le istruzioni di cui
 all’articolo 3 concernenti il conto; e
 
-Cooperazione per l’applicazione agevolata della normativa FATCA.
-Acc. con gli Stati Uniti d’America
-
 b.
-
-0.672.933.63
 
 l’autorità competente svizzera trasmette all’IRS le informazioni richieste di
 cui all’articolo 5 paragrafo 1 entro otto mesi dalla data di ricezione della
@@ -519,17 +535,17 @@ del diritto svizzero, l’ammontare dell’imposta trattenuta sui pagamenti a fa
 conto finanziario, compresi il contratto assicurativo con valore di riscatto e il contratto assicurativo di rendita, è a carico del titolare del conto.
 Art. 8
 
-Trattamento di determinati pagamenti passthru e proventi lordi
-della vendita di strumenti finanziari
+Trattamento di determinati pagamenti passthru e proventi lordi della
+vendita di strumenti finanziari
 
 Le Parti si impegnano a collaborare, assieme ad altri partner, per sviluppare un
 approccio alternativo pratico ed efficace, che riduca l’onere al minimo e permetta di
 raggiungere gli obiettivi riguardanti la trattenuta dell’imposta alla fonte sui pagamenti passthru e sui proventi lordi della vendita di strumenti finanziari.
 Art. 9
 
-Trattamento di piani pensionistici svizzeri e identificazione
-di altri istituti finanziari esteri ritenuti adempienti, di beneficiari
-effettivi esonerati e d’istituti finanziari esteri esclusi dal campo
+Trattamento di piani pensionistici svizzeri e identificazione di altri
+istituti finanziari esteri ritenuti adempienti, di beneficiari effettivi
+esonerati e d’istituti finanziari esteri esclusi dal campo
 d’applicazione
 
 1. Gli Stati Uniti considerano beneficiari effettivi esonerati, istituti finanziari esteri
@@ -538,28 +554,31 @@ l’entità istituita o situata in Svizzera e regolamentata dalla Svizzera oppur
 contrattuale o giuridico prestabilito amministrato per fornire pensioni o prestazioni
 previdenziali o per ricavare proventi al fine di fornire tali prestazioni secondo il
 diritto svizzero e disciplinato in relazione a contributi, versamenti, notifiche, sponsorizzazione e imposizione.
-2. Gli Stati Uniti considerano ogni altro istituto finanziario svizzero non notificante
-come istituto finanziario estero ritenuto adempiente, come beneficiario effettivo
-esonerato o come istituto finanziario estero escluso dal campo d’applicazione ai fini
-della sezione 1471 dell’IRC.
-Art. 10
-
-Norme speciali concernenti entità correlate e succursali
-
-Se un istituto finanziario svizzero che altrimenti adempie le condizioni di cui
-all’articolo 6 o 9 del presente Accordo possiede un’entità correlata o una succursale
-operante in una giurisdizione che impedisce a tale entità correlata o succursale di
 11
 
 0.672.933.63
 
 Doppia imposizione
 
-soddisfare i requisiti di un istituto finanziario partecipante o ritenuto adempiente ai
-fini della sezione 1471 dell’IRC, tale istituto finanziario svizzero continua a essere
-considerato istituto finanziario partecipante, istituto finanziario ritenuto adempiente
-o beneficiario effettivo esonerato ai fini della sezione 1471 dell’IRC, a condizione
-che:
+2. Gli Stati Uniti considerano ogni altro istituto finanziario svizzero non notificante
+come istituto finanziario estero ritenuto adempiente, come beneficiario effettivo esonerato o come istituto finanziario estero escluso dal campo d’applicazione ai fini
+della sezione 1471 e 1472 dell’IRC.14
+Art. 10
+
+Norme speciali concernenti entità correlate e succursali
+
+Se un istituto finanziario svizzero che altrimenti adempie le condizioni di cui all’articolo 6 o 9 del presente Accordo possiede un’entità correlata o una succursale operante in una giurisdizione che impedisce a tale entità correlata o succursale di soddisfare i requisiti di un istituto finanziario partecipante o ritenuto adempiente ai fini
+della sezione 1471 dell’IRC, oppure possiede un’entità correlata o succursale che
+soltanto a causa della scadenza delle disposizioni transitorie per gli istituti finanziari
+limitati e le succursali limitate è trattata come istituto finanziario non partecipante
+secondo le disposizioni esecutive pertinenti del Dipartimento del Tesoro statunitense, tale istituto finanziario svizzero continua a essere considerato istituto finanziario
+partecipante, istituto finanziario ritenuto adempiente o beneficiario effettivo esonerato ai fini della sezione 1471 dell’IRC, a condizione che:15
+
+14
+15
+
+12
+
 a.
 
 l’istituto finanziario svizzero consideri ognuna di queste entità correlate o
@@ -580,6 +599,16 @@ dall’istituto finanziario svizzero o da qualsiasi altra entità correlata per
 eludere gli obblighi previsti dal presente Accordo o dalla sezione 1471
 dell’IRC.
 
+Nuovo testo giusta la notifica degli Stati Uniti del 27 mar. 2015, applicabile dal
+19 ago. 2014 (RU 2016 1013).
+Nuovo testo giusta la notifica degli Stati Uniti del 27 mar. 2015, applicabile dal
+19 ago. 2014 (RU 2016 1013).
+
+Cooperazione per l’applicazione agevolata della normativa FATCA.
+Acc. con gli Stati Uniti
+
+0.672.933.63
+
 Parte D: Disposizioni generali
 Art. 11
 
@@ -599,13 +628,6 @@ partecipanti.
 3. Consultazione tra le autorità competenti. Le autorità competenti della Svizzera e
 degli Stati Uniti possono consultarsi sui casi notificati d’inadempienza grave di cui
 al paragrafo 2.
-12
-
-Cooperazione per l’applicazione agevolata della normativa FATCA.
-Acc. con gli Stati Uniti d’America
-
-0.672.933.63
-
 4. Ricorso a fornitori esterni di servizi. Secondo le misure dell’accordo FFI e le
 disposizioni esecutive del Dipartimento del Tesoro statunitense, gli istituti finanziari
 svizzeri notificanti possono ricorrere a fornitori esterni di servizi per adempiere i
@@ -613,8 +635,8 @@ requisiti dell’accordo FFI, ma la responsabilità dell’adempimento di tali r
 rimane degli istituti finanziari svizzeri notificanti.
 Art. 12
 
-Non discriminazione nell’applicazione della normativa FATCA
-nei confronti di giurisdizioni partner
+Non discriminazione nell’applicazione della normativa FATCA nei
+confronti di giurisdizioni partner
 
 1. In relazione all’applicazione della normativa FATCA nei confronti degli istituti
 finanziari svizzeri, alla Svizzera è concesso il beneficio di qualsiasi condizione più
@@ -627,7 +649,13 @@ cui alla Parte B e agli articoli 11, 12, 14, e 15 del presente Accordo.
 applicano automaticamente secondo il presente Accordo, come se fossero specificate
 nell’Accordo e con efficacia a decorrere dalla data di entrata in vigore dell’accordo
 contenente le condizioni più vantaggiose, salvo che la Svizzera non rifiuti di applicarla.
+
+13
+
+0.672.933.63
 Art. 13
+
+Doppia imposizione
 
 Scambio reciproco d’informazioni
 
@@ -650,13 +678,6 @@ Consultazioni e modifiche
 1. In caso sorgano difficoltà nell’applicazione o nell’interpretazione del presente
 Accordo, ciascuna Parte può richiedere consultazioni al fine di elaborare misure atte
 a garantirne l’adempimento.
-
-13
-
-0.672.933.63
-
-Doppia imposizione
-
 2. Il presente Accordo può essere modificato previo accordo scritto delle Parti.
 Salvo diversamente concordato, la modifica entra in vigore attraverso le stesse
 procedure previste dall’articolo 16 paragrafo 1 del presente Accordo.
@@ -679,6 +700,13 @@ In fede di che, i sottoscritti, debitamente autorizzati dai loro Governi, hanno 
 il presente Accordo.
 Fatto a Berna il 14 febbraio 2013 in due esemplari in lingua inglese. È redatta una
 versione in lingua tedesca che, sulla base di uno scambio di note diplomatiche fra le
+14
+
+Cooperazione per l’applicazione agevolata della normativa FATCA.
+Acc. con gli Stati Uniti
+
+0.672.933.63
+
 Parti che ne conferma la conformità con il testo inglese, è considerata facente parimenti fede.
 
 Per la Svizzera:
@@ -689,18 +717,17 @@ Michael Ambühl
 
 Donald S. Beyer, Jr.
 
-14
-
-Cooperazione per l’applicazione agevolata della normativa FATCA.
-Acc. con gli Stati Uniti d’America
+15
 
 0.672.933.63
 
-Allegato I
+Doppia imposizione
 
-Obblighi di diligenza nell’identificazione e nella notifica
-di conti statunitensi e di pagamenti a specifici istituti finanziari
-non partecipanti
+Allegato I16
+
+Obblighi di diligenza nell’identificazione e nella notifica di conti
+statunitensi e di pagamenti a specifici istituti finanziari non
+partecipanti
 I.
 
 Aspetti generali
@@ -716,7 +743,9 @@ tutti gli importi in dollari si riferiscono al loro controvalore in altre valute
 2.
 
 il saldo o il controvalore di un conto corrisponde a quello dell’ultimo giorno
-di un anno civile;
+di un anno civile oppure, nel caso di un contratto assicurativo con valore di
+riscatto o di un contratto assicurativo di rendita, il controvalore corrisponde
+a quello dell’ultimo giorno di un anno civile o dell’ultima data dell’anniversario della conclusione del contratto;
 
 3.
 
@@ -733,30 +762,41 @@ C. In alternativa alla procedura descritta nelle diverse sezioni del presente al
 per determinare se un conto è un conto statunitense o un conto detenuto da un istituto finanziario non partecipante, gli istituti finanziari svizzeri notificanti possono
 basarsi sulla procedura descritta nelle pertinenti disposizioni esecutive del Dipartimento del Tesoro statunitense, salvo nel caso in cui un conto, considerato come
 detenuto da un titolare recalcitrante ai sensi delle pertinenti disposizioni esecutive
-del Dipartimento del Tesoro statunitense, debba essere trattato come conto statunitense ai fini del presente Accordo. L’istituto finanziario svizzero notificante che ha
-optato per la procedura sancita nelle pertinenti disposizioni esecutive del Dipartimento del Tesoro statunitense deve continuare ad applicare questa procedura negli
-anni successivi, salvo che le pertinenti disposizioni esecutive del Dipartimento del
-Tesoro statunitense subiscano modifiche sostanziali.
+del Dipartimento del Tesoro statunitense, debba essere trattato come conto statunitense ai fini del presente Accordo. Gli istituti finanziari svizzeri notificanti possono
+usufruire di questa possibilità di scelta separatamente per ogni sezione del presente
+allegato I per tutti i conti finanziari pertinenti o solo per un gruppo di tali conti
+chiaramente delimitati (p. es. in funzione del ramo d’attività o del luogo in cui è
+gestito il conto). Per quanto un accordo FFI non stabilisca altrimenti, un istituto
+finanziario svizzero notificante che per un gruppo di conti ha optato per la procedura
+sancita nelle pertinenti disposizioni esecutive del Dipartimento del Tesoro statunitense deve continuare ad applicare questa procedura negli anni successivi, salvo che
+le pertinenti disposizioni esecutive del Dipartimento del Tesoro statunitense subiscano modifiche sostanziali.
+16
+
+16
+
+La correzione dei 25 set. 2014/7 gen. 2015 concerne soltanto il testo tedesco
+(RU 2015 421). Aggiornato dalla notifica degli Stati Uniti del 27 mar. 2015, applicabile
+dal 19 ago. 2014 (RU 2016 1013).
+
+Cooperazione per l’applicazione agevolata della normativa FATCA.
+Acc. con gli Stati Uniti
 
 II.
+
+0.672.933.63
 
 Conti privati preesistenti
 
 Le seguenti regole e disposizioni esecutive si applicano all’identificazione di conti
 statunitensi tra i conti preesistenti detenuti da persone fisiche («conti privati preesistenti»).
 
-15
-
-0.672.933.63
-
-Doppia imposizione
-
 A. Conti da non verificare, identificare o notificare.
-Se l’istituto finanziario svizzero notificante non sceglie altrimenti, i seguenti conti
-non devono essere verificati, identificati o notificati come conti statunitensi:
-1.11 conti privati preesistenti che il 30 giugno 2014 registrano un saldo non
+Se l’istituto finanziario svizzero notificante non sceglie altrimenti, per tutti i conti
+privati preesistenti o separatamente per un gruppo di tali conti chiaramente delimitato, i seguenti conti non devono essere verificati, identificati o notificati come conti
+statunitensi:
+1.17 conti privati preesistenti che il 30 giugno 2014 registrano un saldo non
 superiore a 50 000 USD, con riserva della lettera E paragrafo 2 della presente sezione;
-2.12 conti privati preesistenti, sotto forma di contratti assicurativi con valore di
+2.18 conti privati preesistenti, sotto forma di contratti assicurativi con valore di
 riscatto o contratti assicurativi di rendite, che il 30 giugno 2014 registrano un
 saldo o un controvalore non superiore a 250 000 USD, con riserva della lettera E paragrafo 2 della presente sezione;
 3.
@@ -776,42 +816,49 @@ B. Procedura di esame sui conti privati preesistenti con un saldo o un
 controvalore al 30 giugno 2014 superiore a 50 000 USD (250 000 USD
 per i contratti assicurativi con valore di riscatto e i contratti
 assicurativi di rendite), ma inferiore a 1 000 000 USD («conti di valore
-inferiore»)13
+inferiore»)19
 1.
 
-11
-12
-13
-
-16
+17
+18
+19
 
 Ricerca elettronica dei dati. L’istituto finanziario svizzero notificante deve
 verificare se i dati da esso detenuti esaminabili elettronicamente contengono
 uno dei seguenti indizi statunitensi:
 a. identificazione del titolare del conto come cittadino statunitense o residente negli Stati Uniti;
 b. inequivocabile riferimento a un luogo di nascita negli Stati Uniti;
-c. attuale indirizzo postale o del domicilio negli Stati Uniti (includendo
-una casella postale statunitense o un domicilio con indirizzo presso terzi
-(c/o);
-d. attuale numero di telefono negli Stati Uniti;
-e. un ordine permanente per il trasferimento di capitali su un conto tenuto
-negli Stati Uniti;
-f. una procura o un’autorizzazione alla firma attualmente in vigore a favore di una persona con un indirizzo negli Stati Uniti; oppure
-g. un domicilio con indirizzo presso terzi (c/o) o un indirizzo fermobanca
-che sia l’unico indirizzo di cui l’istituto finanziario svizzero notificante
 
-Versione secondo lo scambio di note del 6/13 set. 2013.
-Versione secondo lo scambio di note del 6/13 set. 2013.
-Versione secondo lo scambio di note del 6/13 set. 2013.
+Versione secondo lo scambio di note dei 6/13 set. 2013.
+Versione secondo lo scambio di note dei 6/13 set. 2013.
+Versione secondo lo scambio di note dei 6/13 set. 2013.
 
-Cooperazione per l’applicazione agevolata della normativa FATCA.
-Acc. con gli Stati Uniti d’America
+17
 
 0.672.933.63
+c.
+d.
+e.
+f.
+g.
 
+18
+
+Doppia imposizione
+
+attuale indirizzo postale o del domicilio negli Stati Uniti (includendo
+una casella postale statunitense o un domicilio con indirizzo presso terzi
+(c/o);
+attuale numero di telefono negli Stati Uniti;
+un ordine permanente per il trasferimento di capitali su un conto tenuto
+negli Stati Uniti;
+una procura o un’autorizzazione alla firma attualmente in vigore a favore di una persona con un indirizzo negli Stati Uniti; oppure
+un domicilio con indirizzo presso terzi (c/o) o un indirizzo fermobanca
+che sia l’unico indirizzo di cui l’istituto finanziario svizzero notificante
 dispone per il titolare del conto. Per un conto privato preesistente di
 valore inferiore un domicilio con indirizzo presso terzi (c/o) al di fuori
-degli Stati Uniti non è da considerarsi indizio statunitense.
+degli Stati Uniti o un indirizzo fermobanca non è da considerarsi indizio statunitense.
+
 2.
 
 Se dalla ricerca elettronica dei dati non emerge alcuno degli indizi statunitensi di cui alla lettera B paragrafo 1 della presente sezione, non è necessario
@@ -845,30 +892,28 @@ la nazionalità di uno Stato diverso dagli Stati Uniti, e
 (a) il titolare del conto non possiede tale attestazione nonostante
 la rinuncia alla cittadinanza statunitense; oppure
 (b) il titolare del conto non ha ottenuto la cittadinanza statunitense alla nascita;
-b. se le informazioni sul cliente contengono un indirizzo attuale postale o
-del domicilio negli Stati Uniti oppure uno o più numeri telefonici negli
-Stati Uniti che siano gli unici numeri telefonici associati al conto, a
-condizione che l’istituto finanziario svizzero notificante si procuri i
-seguenti documenti oppure li abbia verificati in precedenza e ne sia in
-possesso:
-(1) un’autodichiarazione in base alla quale risulti che il titolare del
-conto non è né cittadino statunitense né ha il proprio domicilio
-fiscale negli Stati Uniti (su un modulo W-8 dell’IRS o un modulo
-analogo concordato), e
 
-17
+Cooperazione per l’applicazione agevolata della normativa FATCA.
+Acc. con gli Stati Uniti
 
-0.672.933.63
+b.
 
 c.
 
 d.
 
-Doppia imposizione
+0.672.933.63
 
-(2) un passaporto non statunitense o un altro documento d’identità
-ufficiale comprovante che il titolare del conto ha la cittadinanza di
-uno Stato diverso dagli Stati Uniti;
+se le informazioni sul cliente contengono un indirizzo attuale postale o
+del domicilio negli Stati Uniti oppure uno o più numeri telefonici negli
+Stati Uniti che siano gli unici numeri telefonici associati al conto, a
+condizione che l’istituto finanziario svizzero notificante si procuri i seguenti documenti oppure li abbia verificati in precedenza e ne sia in
+possesso:
+(1) un’autodichiarazione in base alla quale risulti che il titolare del
+conto non è né cittadino statunitense né ha il proprio domicilio
+fiscale negli Stati Uniti (su un modulo W-8 dell’IRS o un modulo
+analogo concordato), e
+(2) l’evidenza documentale di cui alla sezione VI lettera D del presente allegato I, comprovante lo status di non statunitense del titolare del conto;
 se le informazioni sul cliente contengono istruzioni permanenti di trasferire i capitali su un conto negli Stati Uniti, a condizione che l’istituto
 finanziario svizzero notificante si procuri i seguenti documenti oppure
 li abbia verificati in precedenza e ne sia in possesso:
@@ -891,12 +936,17 @@ analogo concordato), oppure
 
 C. Ulteriori procedure applicabili ai conti privati preesistenti di valore
 inferiore
-1.14 La verifica della presenza di indizi statunitensi nei conti privati preesistenti
+1.20 La verifica della presenza di indizi statunitensi nei conti privati preesistenti
 di valore inferiore deve essere conclusa entro il 30 giugno 2016.
+20
 
-14
+Versione secondo lo scambio di note dei 6/13 set. 2013.
 
-18
+19
+
+0.672.933.63
+
+Doppia imposizione
 
 2.
 
@@ -912,18 +962,13 @@ conto statunitense in base alla presente sezione, deve essere trattato come
 conto statunitense in tutti gli anni successivi, salvo che il titolare del conto
 abbia cessato di essere un soggetto statunitense specifico.
 
-Versione secondo lo scambio di note del 6/13 set. 2013.
-
-Cooperazione per l’applicazione agevolata della normativa FATCA.
-Acc. con gli Stati Uniti d’America
-
-0.672.933.63
-
 D. Procedura di esame allargata per i conti privati preesistenti con un
 saldo superiore a 1 000 000 USD al 30 giugno 2014 o al 31 dicembre di
-uno degli anni successivi («conti di valore elevato»)15
+uno degli anni successivi («conti di valore elevato»)21
 
-15
+21
+
+20
 
 1.
 
@@ -954,31 +999,35 @@ dati elettronici contengono le seguenti informazioni:
 a. la nazionalità o la residenza del titolare del conto;
 b. l’indirizzo del domicilio e l’indirizzo per la corrispondenza risultanti
 attualmente agli atti presso l’istituto finanziario svizzero notificante;
-c. il o i numeri di telefono eventuali del titolare del conto, attualmente agli
+
+Versione secondo lo scambio di note dei 6/13 set. 2013.
+
+Cooperazione per l’applicazione agevolata della normativa FATCA.
+Acc. con gli Stati Uniti
+
+c.
+d.
+e.
+f.
+
+0.672.933.63
+
+il o i numeri di telefono eventuali del titolare del conto, attualmente agli
 atti presso l’istituto finanziario svizzero notificante;
-d. l’esistenza di un ordine permanente per il trasferimento di capitali su un
+l’esistenza di un ordine permanente per il trasferimento di capitali su un
 altro conto (includendo un conto presso un’altra succursale dell’istituto
 finanziario svizzero notificante o presso un altro istituto finanziario);
-e. l’esistenza per il titolare del conto di un attuale domicilio con indirizzo
+l’esistenza per il titolare del conto di un attuale domicilio con indirizzo
 presso terzi (c/o) o un indirizzo fermobanca; e
-f. l’esistenza per il conto di una procura o un’autorizzazione alla firma.
+l’esistenza per il conto di una procura o un’autorizzazione alla firma.
 
 4.
 
 Richiesta di conoscenze fondate al responsabile della clientela. Oltre alla
 ricerca elettronica dei dati e all’esame dei documenti cartacei, gli istituti
-finanziari svizzeri notificanti devono trattare come conto statunitense qualsi-
-
-Versione secondo lo scambio di note del 6/13 set. 2013.
-
-19
-
-0.672.933.63
-
-Doppia imposizione
-
-asi conto di valore elevato (includendo altri conti addizionati a questo) assegnato al responsabile della clientela, se questi ha conoscenze fondate che il
+finanziari svizzeri notificanti devono trattare come conto statunitense qualsiasi conto di valore elevato (includendo altri conti addizionati a questo) assegnato al responsabile della clientela, se questi ha conoscenze fondate che il
 titolare del conto è un soggetto statunitense specifico.
+
 5.
 
 Conseguenza della scoperta di indizi statunitensi
@@ -999,35 +1048,32 @@ che il titolare del conto abbia cessato di essere un soggetto statunitense
 specifico.
 
 E. Ulteriori procedure applicabili ai conti di valore elevato
-1.16 Se il 30 giugno 2014 un conto privato preesistente è di valore elevato, per esso
+1.22 Se il 30 giugno 2014 un conto privato preesistente è di valore elevato, per esso
 l’istituto finanziario svizzero notificante deve concludere la procedura d’esame
 allargata, descritta alla lettera D della presente sezione, entro il 30 giugno 2015. Se
 da questa verifica il conto viene identificato come conto statunitense entro il 31
-dicembre 2014, l’istituto finanziario svizzero notificante deve includere le informazioni richieste sul conto per il 2014 nella sua prima notifica concernente il conto. Per
+dicembre 2014, l’istituto finanziario svizzero notificante deve includere le informa22
+
+Versione secondo lo scambio di note dei 6/13 set. 2013.
+
+21
+
+0.672.933.63
+
+Doppia imposizione
+
+zioni richieste sul conto per il 2014 nella sua prima notifica concernente il conto. Per
 gli anni successivi le informazioni devono essere notificate ogni anno. Se il conto
 viene identificato come conto statunitense dopo il 31 dicembre 2014 ed entro il 30
 giugno 2015, l’istituto finanziario svizzero notificante non è tenuto a notificare le
 informazioni sul conto per il 2014, ma deve notificare le informazioni sul conto
 negli anni successivi.
-2.17 Se il 30 giugno 2014 un conto privato preesistente non è di valore elevato ma lo
+2.23 Se il 30 giugno 2014 un conto privato preesistente non è di valore elevato ma lo
 diventa l’ultimo giorno dell’anno successivo, per questo conto l’istituto finanziario
 svizzero notificante deve concludere la descritta procedura di esame allargata entro
 sei mesi dall’ultimo giorno dell’anno civile nel quale il conto è diventato di valore
 elevato. Se da questa verifica il conto viene identificato come conto statunitense,
 l’istituto finanziario notificante deve notificare ogni anno le informazioni richieste
-16
-17
-
-20
-
-Versione secondo lo scambio di note del 6/13 set. 2013.
-Versione secondo lo scambio di note del 6/13 set. 2013.
-
-Cooperazione per l’applicazione agevolata della normativa FATCA.
-Acc. con gli Stati Uniti d’America
-
-0.672.933.63
-
 sul conto relativamente all’anno nel quale il conto è stato identificato come conto
 statunitense, e agli anni successivi.
 3. Quando ha svolto la procedura di esame allargata di cui sopra per un conto di
@@ -1044,15 +1090,35 @@ circostanze concernenti un conto. Se, ad esempio, un responsabile della clientel
 informato che il titolare del conto ha un nuovo indirizzo postale negli Stati Uniti,
 l’istituto finanziario svizzero notificante deve considerare il nuovo indirizzo come
 circostanza mutata e procurarsi la necessaria documentazione dal titolare del conto.
+F. Conti privati preesistenti documentati per altri scopi determinati
+Un istituto finanziario svizzero notificante che, per adempiere i suoi obblighi inerenti allo status di intermediario finanziario (qualified intermediary), di società di persona estera con l’obbligo di trattenuta alla fonte (withholding foreign partnership) o
+trust estero con l’obbligo di trattenuta alla fonte (withholding foreign trust) derivanti
+da un accordo oppure i suoi obblighi stabiliti dal Capitolo 61 dell’IRC, ha in precedenza ottenuto dal titolare del conto documenti comprovanti che quest’ultimo non è
+né un cittadino statunitense né residente negli Stati Uniti, non è tenuto a seguire la
+procedura di cui alla lettera B paragrafo 1 della presente sezione per i conti di valore
+inferiore o quella descritta alla lettera D paragrafi da 1 a 3 per i conti di valore
+elevato.
+
+23
+
+22
+
+Versione secondo lo scambio di note dei 6/13 set. 2013.
+
+Cooperazione per l’applicazione agevolata della normativa FATCA.
+Acc. con gli Stati Uniti
 
 III.
+
+0.672.933.63
 
 Nuovi conti privati
 
 Le seguenti regole e procedure si applicano all’identificazione dei conti statunitensi
 tra i conti detenuti da persone fisiche e aperti il o dopo il 1° luglio 2014 («nuovi
-conti privati»)18.
-A. Conti da non verificare, identificare o notificare. Sempre che l’istituto finanziario svizzero non scelga diversamente:
+conti privati»).24
+A. Conti da non verificare, identificare o notificare. Sempre che l’istituto finanziario svizzero non scelga altrimenti per tutti i nuovi conti privati o per un gruppo di
+tali conti chiaramente delimitato:
 1.
 
 un nuovo conto privato che sia un conto deposito non deve essere verificato,
@@ -1068,17 +1134,7 @@ B. Altri nuovi conti privati. Per i nuovi conti privati non descritti al paragra
 della presente sezione, all’apertura del conto (oppure entro 90 giorni dalla scadenza
 dell’anno civile in cui il conto non soddisfa più i requisiti del paragrafo A della
 presente sezione) l’istituto finanziario svizzero notificante deve procurarsi un’autodichiarazione che possa essere parte dei documenti di apertura del conto e che consenta all’istituto finanziario svizzero notificante di determinare se il titolare del
-conto sia fiscalmente residente negli Stati Uniti (per tali scopi un cittadino statunitense è considerato fiscalmente residente negli Stati Uniti, anche se è contemporane18
-
-Versione secondo lo scambio di note del 6/13 set. 2013.
-
-21
-
-0.672.933.63
-
-Doppia imposizione
-
-amente contribuente in un altro Stato). L’istituto finanziario svizzero notificante
+conto sia fiscalmente residente negli Stati Uniti (per tali scopi un cittadino statunitense è considerato fiscalmente residente negli Stati Uniti, anche se è contemporaneamente contribuente in un altro Stato). L’istituto finanziario svizzero notificante
 deve inoltre confermare la plausibilità di tale autodichiarazione, basandosi sulle
 informazioni raccolte nell’ambito dell’apertura del conto, includendo la documentazione ottenuta nell’ambito delle procedure AML/KYC.
 C. Se dall’autodichiarazione risulta che il titolare del conto è fiscalmente residente negli Stati Uniti, l’istituto finanziario svizzero notificante deve trattare il conto
@@ -1091,17 +1147,26 @@ titolare del conto è cittadino statunitense o fiscalmente residente negli Stati
 non è in grado di procurarsi un’autodichiarazione valida di questo tipo, l’istituto
 finanziario notificante deve trattare il conto come conto statunitense senza dichiarazione di consenso.
 
+24
+
+Versione secondo lo scambio di note dei 6/13 set. 2013.
+
+23
+
+0.672.933.63
+
 IV.
+
+Doppia imposizione
 
 Conti commerciali preesistenti
 
 Le seguenti regole e procedure si applicano all’identificazione tra i conti preesistenti
 di conti statunitensi e di conti detenuti da entità presso istituti finanziari non partecipanti.
-A.19 Conti commerciali da non verificare, identificare o notificare. Sempre che
-l’istituto finanziario svizzero notificante non scelga altrimenti, i conti commerciali
-preesistenti con un saldo non superiore a 250 000 USD il 30 giugno 2014 non devono essere verificati, identificati o notificati come conti statunitensi fino a quando il
-saldo del conto non superi 1 000 000 USD.
-B.20 Conti commerciali da verificare. I conti commerciali preesistenti che il
+A. Conti commerciali da non verificare, identificare o notificare. Sempre che l’istituto finanziario svizzero notificante non scelga altrimenti per tutti i conti commerciali preesistenti o per un gruppo di tali conti chiaramente delimitato, i conti commerciali preesistenti con un saldo non superiore a 250 000 USD il 30 giugno 2014
+non devono essere verificati, identificati o notificati come conti statunitensi fino a
+quando il saldo del conto non superi 1 000 000 USD.
+B.25 Conti commerciali da verificare. I conti commerciali preesistenti che il
 30 giugno 2014 registrano un saldo o un valore superiore a 250 000 USD e i conti
 commerciali preesistenti il cui saldo non supera 250 000 USD il 30 giugno 2014, ma
 l'ultimo giorno di un anno successivo registrano un saldo o un valore superiore a
@@ -1115,19 +1180,6 @@ o più soggetti controllanti che siano cittadini statunitensi o residenti negli 
 Inoltre i conti detenuti da istituti finanziari non partecipanti devono essere trattati
 come conti per i quali i pagamenti aggregati devono essere notificati ai sensi di un
 accordo FFI.
-19
-20
-
-22
-
-Versione secondo lo scambio di note del 6/13 set. 2013.
-Versione secondo lo scambio di note del 6/13 set. 2013.
-
-Cooperazione per l’applicazione agevolata della normativa FATCA.
-Acc. con gli Stati Uniti d’America
-
-0.672.933.63
-
 D. Procedure di esame per identificare i conti commerciali soggetti a notifica. Per i
 conti commerciali preesistenti di cui alla lettera B della presente sezione l’istituto
 finanziario svizzero notificante deve svolgere le seguenti verifiche per determinare
@@ -1135,6 +1187,11 @@ se il conto sia detenuto da uno o più soggetti statunitensi specifici, da NFFE 
 con uno o più soggetti controllanti che siano cittadini statunitensi o residenti negli
 Stati Uniti oppure da un istituto finanziario non partecipante:
 1. Determinare se l’entità è un soggetto statunitense specifico.
+
+25
+
+24
+
 a.
 
 Verifica dei documenti posseduti per scopi regolatori o ai fini della relazione
@@ -1146,12 +1203,18 @@ indirizzo statunitense.
 
 b.
 
-Se le informazioni indicano che il titolare del conto commerciale è un soggetto statunitense, l’istituto finanziario svizzero notificante deve trattare il
-conto come conto statunitense, salvo che riceva dal titolare del conto
-un’autodichiarazione (su un modulo W-8 o W-9 dell’IRS o un modulo analogo concordato) oppure determini concretamente, in base alle informazioni
-in suo possesso o alle informazioni di pubblico dominio, che il titolare del
-conto non è un soggetto statunitense specifico.
+Se le informazioni indicano che il titolare del conto commerciale è un istituto finanziario o l’istituto finanziario svizzero notificante verifica il numero
+di identificazione globale per intermediari finanziari del titolare del conto
 
+Versione secondo lo scambio di note dei 6/13 set. 2013.
+
+Cooperazione per l’applicazione agevolata della normativa FATCA.
+Acc. con gli Stati Uniti
+
+0.672.933.63
+
+nella lista degli istituti finanziari esteri pubblicata dall’IRS, il conto non è un
+conto statunitense.
 2. Determinare se un’entità non statunitense è un istituto finanziario.
 a.
 
@@ -1168,29 +1231,22 @@ cui pagamenti a favore devono essere notificati in forma aggregata conformemente
 alle disposizioni di un accordo FFI.
 a.
 
-Se il titolare del conto è un istituto finanziario svizzero o un istituto finanziario di un’altra giurisdizione partner, con riserva della lettera b del presente
-paragrafo non sono necessarie ulteriori verifiche, identificazioni o notifiche
-per il conto in questione.
+Con riserva della lettera b del presente paragrafo, un istituto finanziario
+svizzero notificante può stabilire che il titolare del conto è un istituto finanziario svizzero o un istituto finanziario di un’altra giurisdizione partner se
+l’istituto finanziario svizzero notificante determina concretamente che il titolare del conto possiede tale status sulla base del numero di identificazione
+globale per intermediari finanziari del titolare del conto nella lista degli istituti finanziari esteri pubblicata dall’IRS, di informazioni di pubblico dominio o di informazioni in suo possesso. Per il conto in questione non sono necessarie ulteriori verifiche, identificazioni o notifiche.
 
 b.
 
-Un istituto finanziario svizzero o un istituto finanziario di un’altra giurisdizione partner deve essere trattato come istituto finanziario non partecipante
-se è identificato come tale ai sensi dell’articolo 11 paragrafo 2 dell’Accordo.
+Se il titolare del conto è un istituto finanziario svizzero o un istituto finanziario di un’altra giurisdizione partner che l’IRS tratta come istituto finanziario
+non partecipante, il conto non è un conto statunitense, ma i pagamenti a favore del titolare del conto devono essere notificati conformemente alle disposizioni di un accordo FFI.
 
 c.
 
 Se il titolare del conto non è un istituto finanziario svizzero o un istituto
 finanziario di un’altra giurisdizione partner, l’istituto finanziario svizzero
 notificante deve trattare l’entità come istituto finanziario non partecipante i
-cui pagamenti a favore devono essere notificati in forma aggregata confor-
-
-23
-
-0.672.933.63
-
-Doppia imposizione
-
-memente alle disposizioni di un accordo FFI, salvo che l’istituto finanziario
+cui pagamenti a favore devono essere notificati in forma aggregata conformemente alle disposizioni di un accordo FFI, salvo che l’istituto finanziario
 svizzero notificante:
 (1) si procuri dall’entità un’autodichiarazione (su un modulo W-8 dell’IRS
 o un modulo analogo concordato) dalla quale risulti che si tratta di un
@@ -1200,6 +1256,13 @@ di applicazione in base alle definizioni contenute nelle disposizioni esecutive 
 istituto finanziario estero certificato ritenuto adempiente, il numero di
 identificazione FATCA dell’entità su una lista, pubblicata dall’IRS,
 degli istituti finanziari esteri.
+
+25
+
+0.672.933.63
+
+Doppia imposizione
+
 4. Determinare se un conto detenuto da una NFFE è un conto statunitense.
 In riferimento al titolare di un conto commerciale preesistente, non identificato come
 soggetto statunitense o istituto finanziario, l’istituto finanziario svizzero notificante
@@ -1239,49 +1302,58 @@ statunitense.
 
 E. Tempi per lo svolgimento della verifica e di altre procedure applicabili ai conti
 commerciali preesistenti
-24
-
-Cooperazione per l’applicazione agevolata della normativa FATCA.
-Acc. con gli Stati Uniti d’America
-
-0.672.933.63
-
-1.21 La verifica dei conti commerciali preesistenti con un saldo o un controvalore
+1.26 La verifica dei conti commerciali preesistenti con un saldo o un controvalore
 superiore a 250 000 USD il 30 giugno 2014 deve essere conclusa entro il 30
 giugno 2016.
-2.22 La verifica di conti commerciali preesistenti il cui saldo o controvalore sia
+2.27 La verifica di conti commerciali preesistenti il cui saldo o controvalore sia
 inferiore a 250 000 USD il 30 giugno 2014 ma che il 31 dicembre di un anno
 successivo superi 1 000 000 USD deve essere conclusa entro sei mesi dalla
 scadenza dell’anno civile in cui il saldo del conto supera 1 000 000 USD.
 3.
+26
+27
 
-V.
+26
 
 Se le circostanze concernenti un conto commerciale preesistente cambiano
-in modo tale che l’istituto finanziario svizzero notificante sa o deve presumere che l’autodichiarazione o altri documenti sul conto sono inesatti o inattendibili, l’istituto finanziario svizzero notificante deve determinare nuovamente lo status del conto in base alla procedura di cui alla lettera D della
+in modo tale che l’istituto finanziario svizzero notificante sa o deve presu-
+
+Versione secondo lo scambio di note dei 6/13 set. 2013.
+Versione secondo lo scambio di note dei 6/13 set. 2013.
+
+Cooperazione per l’applicazione agevolata della normativa FATCA.
+Acc. con gli Stati Uniti
+
+0.672.933.63
+
+mere che l’autodichiarazione o altri documenti sul conto sono inesatti o inattendibili, l’istituto finanziario svizzero notificante deve determinare nuovamente lo status del conto in base alla procedura di cui alla lettera D della
 presente sezione.
+
+V.
 
 Nuovi conti commerciali
 
 Le seguenti regole si applicano ai conti detenuti da entità e aperti il o dopo il
-1° luglio 2014 («nuovi conti commerciali»).23
-A. L’istituto finanziario svizzero notificante deve determinare se il titolare del conto
-sia (i) un soggetto statunitense specifico, (ii) un istituto finanziario svizzero o un
-istituto finanziario di un’altra giurisdizione partner, (iii) un istituto finanziario estero
-partecipante, un istituto finanziario estero ritenuto adempiente, un beneficiario
-effettivo esonerato o un istituto finanziario estero escluso dal campo di applicazione
-in base alle definizioni contenute nelle disposizioni esecutive del Dipartimento del
-Tesoro statunitense, o (iv) una NFFE attiva o una NFFE passiva.
-B. Un istituto finanziario svizzero notificante può determinare che il titolare del
-conto è una NFFE attiva, un istituto finanziario svizzero o un istituto finanziario di
-un’altra giurisdizione partner se in base alle informazioni di pubblico dominio o in
-suo possesso giunge concretamente alla conclusione che l’entità possiede tale status.
+1° luglio 2014 («nuovi conti commerciali»).28
+A. Conti commerciali da non verificare, identificare o notificare. Sempre che l’istituto finanziario svizzero notificante non scelga altrimenti, per tutti i nuovi conti
+commerciali o per un gruppo di tali conti chiaramente delimitati, i conti di carte di
+credito o i meccanismi di credito rinnovabile trattati come nuovi conti commerciali
+non devono essere verificati, identificati o notificati come conti statunitensi, a condizione che l’istituto finanziario svizzero notificante che gestisce il conto in questione
+abbia attuato direttive e procedure volte a impedire che il saldo del conto dovuto al
+titolare del conto superi 50 000 USD.
+B. 1. Un istituto finanziario svizzero notificante può determinare che il titolare del
+conto è una NFFE attiva, un istituto finanziario svizzero o un istituto finanziario di un’altra giurisdizione partner se in base al numero di identificazione
+globale per intermediari finanziari o ad altre informazioni di pubblico dominio o in suo possesso giunge concretamente alla conclusione che l’entità
+possiede tale status.
+2.
+
+Se il titolare del conto è un istituto finanziario svizzero o un istituto finanziario di un’altra giurisdizione partner che l’IRS tratta come istituto finanziario
+non partecipante, il conto non è un conto statunitense, ma i pagamenti a favore del titolare del conto devono essere notificati conformemente alle disposizioni di un accordo FFI.
+
 C. In tutti gli altri casi l’istituto finanziario svizzero notificante deve ottenere dal
 titolare del conto un’autodichiarazione sul suo status.
 
-21
-22
-23
+28
 
 1.
 
@@ -1294,19 +1366,17 @@ statunitense.
 Se il titolare del conto commerciale è una NFFE passiva, l’istituto finanziario svizzero notificante deve identificare i soggetti controllanti conformemente alle disposizioni in vigore per le procedure AML/KYC e determinare,
 in base all’autodichiarazione del titolare del conto o di uno di questi soggetti,
 se tale soggetto sia un cittadino statunitense o residente negli Stati Uniti. Se
+tale soggetto è cittadino statunitense o residente negli Stati Uniti, il conto
+deve essere trattato come conto statunitense.
 
-Versione secondo lo scambio di note del 6/13 set. 2013.
-Versione secondo lo scambio di note del 6/13 set. 2013.
-Versione secondo lo scambio di note del 6/13 set. 2013.
+Versione secondo lo scambio di note dei 6/13 set. 2013.
 
-25
+27
 
 0.672.933.63
 
 Doppia imposizione
 
-tale soggetto è cittadino statunitense o residente negli Stati Uniti, il conto
-deve essere trattato come conto statunitense.
 3.
 
 Se il titolare del conto commerciale è (i) un soggetto statunitense, che non
@@ -1336,7 +1406,7 @@ finanziario svizzero notificante non può basarsi su un’autodichiarazione o su
 documentali sono inesatte o inattendibili.
 B. Definizioni. Le seguenti definizioni si applicano ai fini del presente allegato I.
 
-26
+28
 
 1.
 
@@ -1349,73 +1419,91 @@ denaro o di analoghe normative svizzere alle quali l’istituto finanziario sviz
 NFFE. Una «NFFE» (Non-Financial Foreign Entity) indica un’entità non
 statunitense che non sia un istituto finanziario estero in base alla definizione
 contenuta nelle pertinenti disposizioni esecutive del Dipartimento del Tesoro
-statunitense, e comprende qualsiasi entità non statunitense che sia costituita
-ai sensi del diritto svizzero o del diritto di un’altra giurisdizione partner e
-non sia un istituto finanziario.
+statunitense oppure un’entità di cui alla lettera B paragrafo 4 lettera j della
+presente sezione, e comprende qualsiasi entità non statunitense che sia costituita ai sensi del diritto svizzero o del diritto di un’altra giurisdizione partner
+e non sia un istituto finanziario.
 
 3.
 
 NFFE passiva. Una «NFFE passiva» indica qualsiasi NFFE che non sia né
 una NFFE attiva né una società di persone estera né un trust estero con
-
-Cooperazione per l’applicazione agevolata della normativa FATCA.
-Acc. con gli Stati Uniti d’America
-
-0.672.933.63
-
 l’obbligo di trattenuta alla fonte conformemente alle pertinenti disposizioni
 esecutive del Dipartimento del Tesoro statunitense.
+
 4.
 
 NFFE attiva. Una «NFFE attiva» indica qualsiasi NFFE che soddisfi uno dei
 seguenti criteri:
-a. meno del 50 per cento dei redditi lordi della NFFE nel precedente anno
+
+Cooperazione per l’applicazione agevolata della normativa FATCA.
+Acc. con gli Stati Uniti
+
+a.
+
+b.
+c.
+d.
+
+e.
+
+f.
+
+g.
+
+h.
+
+i.
+
+0.672.933.63
+
+meno del 50 per cento dei redditi lordi della NFFE nel precedente anno
 civile o in un altro appropriato periodo di rendiconto è rappresentato da
 redditi passivi e meno del 50 per cento dei valori patrimoniali detenuti
 dalla NFFE nell’anno civile precedente o in un altro appropriato periodo di rendiconto è rappresentato da valori patrimoniali che producono
 redditi passivi o sono detenuti per generare redditi passivi;
-b. le azioni della NFFE sono sistematicamente negoziate su un mercato
+le azioni della NFFE sono sistematicamente negoziate su un mercato
 finanziario regolamentato o la NFFE è un’entità correlata a un’entità le
 cui azioni sono negoziate su un mercato finanziario regolamentato;
-c. la NFFE è organizzata su un territorio statunitense e tutti i proprietari
+la NFFE è organizzata su un territorio statunitense e tutti i proprietari
 del beneficiario dei pagamenti sono effettivamente domiciliati in questo
 territorio;
-d. la NFFE è un ente governativo non statunitense, un ente governativo di
-un territorio statunitense, un’organizzazione internazionale, una banca
-centrale non statunitense o un’entità completamente controllata da uno
-degli organismi di cui sopra;
-e. le attività della NFFE consistono sostanzialmente nella tenuta di tutte o
+la NFFE è un ente governativo non statunitense, una suddivisione politica di tale ente governativo (compresi Cantoni, Province, Distretti e
+Comuni) o un ente pubblico che svolge la funzione di detto ente governativo o di una sua suddivisione politica, un ente governativo di un territorio statunitense, un’organizzazione internazionale, una banca centrale non statunitense o un’entità completamente controllata da uno degli
+organismi di cui sopra;
+le attività della NFFE consistono sostanzialmente nella tenuta di tutte o
 di una parte delle azioni emesse di una o più società affiliate la cui attività operativa non sia quella di un istituto finanziario e nel finanziamento e nell’erogazione di servizi per tali società affiliate. Tuttavia una
 NFFE non soddisfa tali requisiti se opera come (o pretende di essere un)
 fondo d’investimento, ad esempio come fondo di private equity, di
 capitali di rischio o per operazioni di leveraged buyout, o qualsiasi altro veicolo d’investimento il cui scopo sia acquisire o fondare società
 per poi detenerne le partecipazioni come valori patrimoniali a scopo
 d’investimento;
-f. negli ultimi cinque anni la NFFE non era un istituto finanziario ed è in
+negli ultimi cinque anni la NFFE non era un istituto finanziario ed è in
 fase di liquidazione delle proprie attività o di ristrutturazione, con lo
 scopo di proseguire o avviare un’attività diversa da quella di un istituto
 finanziario;
-g. la NFFE si occupa soprattutto del finanziamento e delle operazioni di
+la NFFE si occupa soprattutto del finanziamento e delle operazioni di
 copertura con o per entità correlate che non siano istituti finanziari e
 non eroga tali prestazioni a entità non correlate, a condizione che la
 principale attività operativa del gruppo di queste entità correlate non sia
 quella di un istituto finanziario;
-h. la NFFE non esercita ancora un’attività operativa e non lo ha fatto in
+la NFFE non esercita ancora un’attività operativa e non lo ha fatto in
 passato, ma investe i fondi in valori patrimoniali in vista dell’esercizio
 di un’attività operativa diversa da quella di un istituto finanziario; tuttavia alla scadenza di un termine di 24 mesi dalla sua costituzione la
 NFFE non soddisfa più questa deroga; oppure
-
-27
+la NFFE è una «excepted NFFE» ai sensi delle pertinenti disposizioni
+esecutive del Dipartimento del Tesoro statunitense;
+29
 
 0.672.933.63
-i.
+j.
 
 Doppia imposizione
 
 la NFFE soddisfa tutte le condizioni seguenti:
 (i) la NFFE è stata costituita nello Stato nel quale ha sede esclusivamente per scopi religiosi, di pubblica utilità, scientifici, artistici,
-culturali o educativi,
-(ii) nello Stato in cui ha sede è esonerata dall’imposta sul reddito;
+culturali, sportivi o educativi; oppure, nella giurisdizione in cui ha
+sede, la NFFE è stata costituita e opera quale organizzazione professionale, associazione di imprenditori, camera di commercio, organizzazione sindacale, organizzazione agricola od orticola, associazione di cittadini oppure quale associazione a fine esclusivamente benefico,
+(ii) nello Stato in cui ha sede è esonerata dall’imposta sul reddito,
 (iii) non ha detentori di quote o soci con diritti di proprietà o di utilizzo
 sui suoi proventi o valori patrimoniali,
 (iv) il diritto applicabile dello Stato in cui l’entità ha sede oppure gli atti costitutivi dell’entità escludono l’attribuzione dei proventi o dei
@@ -1431,7 +1519,7 @@ o da uno dei suoi dipartimenti politici.
 
 C. Somma dei conti e regole della conversione valutaria
 
-28
+30
 
 1.
 
@@ -1456,15 +1544,16 @@ identificazione fiscale, e di addizionare i saldi dei conti.
 Regole particolari per la somma dei conti, applicabili ai responsabili della
 clientela. Per il calcolo del saldo complessivo o del controvalore dei conti
 detenuti da una persona, finalizzato a determinare se un conto sia di valore
-elevato, l’istituto finanziario svizzero notificante è inoltre obbligato a sommare tutti questi conti nei casi in cui il responsabile della clientela sappia o
-debba presumere che siano direttamente o indirettamente posseduti, controllati o costituiti (fatta eccezione per il mandato fiduciario) dalla stessa persona.
+elevato, l’istituto finanziario svizzero notificante è inoltre obbligato a som-
 
 Cooperazione per l’applicazione agevolata della normativa FATCA.
-Acc. con gli Stati Uniti d’America
-
-4.
+Acc. con gli Stati Uniti
 
 0.672.933.63
+
+mare tutti questi conti nei casi in cui il responsabile della clientela sappia o
+debba presumere che siano direttamente o indirettamente posseduti, controllati o costituiti (fatta eccezione per il mandato fiduciario) dalla stessa persona.
+4.
 
 Regole della conversione valutaria. Per determinare il saldo o il valore di un
 conto denominato in una valuta diversa dal dollaro statunitense, un istituto
@@ -1506,11 +1595,35 @@ entità;
 un rapporto di gestione, un’informazione sui crediti emessa da terzi, una
 domanda di fallimento o un rapporto della Securities and Exchange Commission degli Stati Uniti.
 
-29
+E. Procedure alternative per conti finanziari detenuti da beneficiari di contratti
+assicurativi con valore di riscatto. Un istituto finanziario svizzero notificante può
+presumere che un beneficiario (diverso dal proprietario) di un contratto assicurativo
+con valore di riscatto che riceve un’indennità di decesso non sia un soggetto statunitense specifico e può considerare tale conto finanziario come diverso da un conto
+statunitense, a meno che l’istituto finanziario svizzero notificante abbia effettiva
+conoscenza o debba presumere che il beneficiario in questione sia un soggetto
+statunitense specifico. Un istituto finanziario svizzero notificante ha motivo di
+31
 
 0.672.933.63
 
 Doppia imposizione
+
+ritenere che un beneficiario di un contratto assicurativo con valore di riscatto sia un
+soggetto statunitense specifico, se le informazioni relative al beneficiario raccolte
+dall’istituto finanziario in questione contengono indizi statunitensi ai sensi della
+lettera B paragrafo 1 della sezione II del presente allegato I. Se un istituto finanziario
+svizzero notificante ha effettiva conoscenza o motivo di ritenere che il beneficiario
+sia un soggetto statunitense specifico è tenuto ad applicare la procedura conformemente alla lettera B paragrafo 3 della sezione II del presente allegato I.
+F. Ricorso a terzi. Indipendentemente dal fatto che si usufruisca della possibilità di
+scelta ai sensi della lettera C della sezione I del presente allegato I, gli istituti finanziari svizzeri notificanti possono appoggiarsi sulle procedure necessarie per l’esercizio degli obblighi di diligenza eseguite da terzi, purché queste siano previste da un
+accordo FFI e le disposizioni esecutive pertinenti del Dipartimento del Tesoro statunitense.
+
+32
+
+Cooperazione per l’applicazione agevolata della normativa FATCA.
+Acc. con gli Stati Uniti
+
+0.672.933.63
 
 Allegato II
 
@@ -1541,11 +1654,9 @@ La Banca nazionale svizzera e ogni istituto interamente di sua proprietà.
 
 C. Organizzazioni internazionali
 
-24
-25
-26
-
+29
 30
+31
 
 1.
 
@@ -1554,26 +1665,27 @@ Le organizzazioni partner di un accordo di sede internazionale con la Confederaz
 2.
 
 le missioni diplomatiche, le missioni permanenti o altre rappresentanze presso organismi internazionali, le rappresentanze consolari o le missioni speciali, con status, privilegi e immunità sanciti nella Convenzione di Vienna del
-196124 sulle relazioni diplomatiche, nella Convenzione di Vienna del 196325
-sulle relazioni consolari o nella Convenzione del 196926 sulle missioni speciali.
+196129 sulle relazioni diplomatiche, nella Convenzione di Vienna del 196330
+sulle relazioni consolari o nella Convenzione del 196931 sulle missioni speciali.
 
 RS 0.191.01
 RS 0.191.02
 RS 0.191.2
 
-Cooperazione per l’applicazione agevolata della normativa FATCA.
-Acc. con gli Stati Uniti d’America
+33
 
 0.672.933.63
 
+Doppia imposizione
+
 D. Istituti di previdenza
-1.27 Ogni istituto di previdenza o altre forme di previdenza costituiti in Svizzera
-ai sensi degli articoli 48 e 49 della legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP)28, dell’articolo 89a
-capoverso 6 del Codice civile svizzero (CC)29 o dell’articolo 331 capoverso 1 del Codice delle obbligazioni svizzero (CO)30;
+1.32 Ogni istituto di previdenza o altre forme di previdenza costituiti in Svizzera
+ai sensi degli articoli 48 e 49 della legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP)33, dell’articolo 89a
+capoverso 6 del Codice civile svizzero (CC)34 o dell’articolo 331 capoverso 1 del Codice delle obbligazioni svizzero (CO)35;
 2.
 
 gli istituti di libero passaggio (art. 4 della legge sul libero passaggio
-[LFLP]31 e art. 10 dell’ordinanza sul libero passaggio [OLP]32);
+[LFLP]36 e art. 10 dell’ordinanza sul libero passaggio [OLP]37);
 
 3.
 
@@ -1588,7 +1700,7 @@ il fondo di garanzia (art. 56–59 LPP);
 istituti di altre forme di previdenza riconosciute ai sensi dell’articolo 82 LPP
 (pilastro 3a);
 
-6.33 Fondi padronali di aiuto sociale nell’ambito della previdenza professionale
+6.38 Fondi padronali di aiuto sociale nell’ambito della previdenza professionale
 per la vecchiaia, i superstiti e l’invalidità (art. 89a cpv. 6 CC);
 7.
 
@@ -1603,13 +1715,15 @@ istituti finanziari svizzeri registrati, ritenuti adempienti ai sensi della sezi
 dell’Internal Revenue Code statunitense:
 1.
 
-27
-28
-29
-30
-31
 32
 33
+34
+35
+36
+37
+38
+
+34
 
 Istituti finanziari con clientela locale. Un istituto finanziario svizzero che
 soddisfa tutte le seguenti condizioni:
@@ -1623,19 +1737,18 @@ che l’istituto finanziario abbia sollecitato titolari di conto al di fuori
 della Svizzera solo perché gestisce un sito Internet, a condizione che
 in esso non sia esplicitamente segnalato che l’istituto finanziario offre
 
-Versione secondo lo scambio di note del 6/13 set. 2013.
+Versione secondo lo scambio di note dei 6/13 set. 2013.
 RS 831.40
 RS 210
 RS 220
 RS 831.42
 RS 831.425
-Versione secondo lo scambio di note del 6/13 set. 2013.
+Versione secondo lo scambio di note dei 6/13 set. 2013.
 
-31
+Cooperazione per l’applicazione agevolata della normativa FATCA.
+Acc. con gli Stati Uniti
 
 0.672.933.63
-
-Doppia imposizione
 
 relazioni di conto o servizi a persone non residenti oppure auspichi o
 cerchi di acquisire in altro modo clienti statunitensi;
@@ -1644,11 +1757,11 @@ a notificare le informazioni in merito ai conti tenuti da persone domiciliate in
 fonte;
 e. almeno il 98 per cento dei valori patrimoniali presso l’istituto finanziario deve riguardare conti detenuti da soggetti (incluse le entità) residenti
 in Svizzera o in uno Stato membro dell’Unione europea;
-f.34 fatta salva la seguente lettera g, dal 1° luglio 2014 l’istituto finanziario
+f.39 fatta salva la seguente lettera g, dal 1° luglio 2014 l’istituto finanziario
 non può tenere conti per (i) uno specifico soggetto statunitense che non
 sia residente in Svizzera (incluso un soggetto statunitense che al momento dell’apertura del conto era domiciliato in Svizzera ma nel frattempo ha cessato di esserlo), (ii) un istituto finanziario non partecipante, oppure (iii) una NFFE passiva con soggetti controllanti che siano
 cittadini statunitensi o residenti negli Stati Uniti;
-g.35 entro il 1° luglio 2014 l’istituto finanziario deve avere attuato direttive e
+g.40 entro il 1° luglio 2014 l’istituto finanziario deve avere attuato direttive e
 procedure per verificare se vi siano conti detenuti da persone di cui alla
 lettera f e, in caso affermativo, deve notificare questi conti come se fosse un istituto finanziario notificante oppure estinguerli;
 h. l’istituto finanziario deve verificare ogni conto non detenuto da una
@@ -1669,21 +1782,20 @@ Conformemente alle pertinenti disposizioni esecutive del Dipartimento del
 Tesoro statunitense l’espressione «consulente svizzero in investimenti»
 designa un’entità, la cui unica attività consiste nell’erogare servizi di consulenza in investimenti e agire per conto di un cliente (che non sia un veicolo
 d’investimento collettivo, a meno che esso non sia trattato secondo le pertinenti disposizioni esecutive del Dipartimento del Tesoro statunitense come
-veicolo qualificato d’investimento collettivo e l’entità in questione non
 
-34
+39
+40
+
+Versione secondo lo scambio di note dei 10 giu. 2013/21 mag. 2014 e dei 6/16 set. 2013.
+Versione secondo lo scambio di note dei 6/13 set. 2013.
+
 35
-
-32
-
-Versione secondo lo scambio di note del 10 giu. 2013/21 mag. 2014 e del 6/16 set. 2013.
-Versione secondo lo scambio di note del 6/13 set. 2013.
-
-Cooperazione per l’applicazione agevolata della normativa FATCA.
-Acc. con gli Stati Uniti d’America
 
 0.672.933.63
 
+Doppia imposizione
+
+veicolo qualificato d’investimento collettivo e l’entità in questione non
 detenga partecipazioni in esso), in base a una procura o uno strumento analogo (p. es. mandato d’investimento), conferito dal titolare di un conto
 finanziario, o in base a facoltà d’investimento nell’ambito di un mandato di
 amministrazione, allo scopo di investire, gestire o amministrare i valori
@@ -1702,7 +1814,7 @@ pubblica utilità, educativi, scientifici, culturali o altre finalità di pubbli
 interesse e che siano esenti dall’imposta sul reddito in Svizzera in virtù della
 loro natura.
 
-2.36 Comunioni di proprietari per piani costituite in base all’articolo 712l capoverso 2 CC37.
+2.41 Comunioni di proprietari per piani costituite in base all’articolo 712l capoverso 2 CC42.
 
 C. Veicoli d’investimento collettivo specifici
 In base alle pertinenti disposizioni esecutive del Dipartimento del Tesoro statunitense si applica quanto segue:
@@ -1728,17 +1840,18 @@ c. una società d’investimenti che funga da veicolo qualificato d’investimen
 Dipartimento del Tesoro statunitense;
 sono considerati adempiuti gli obblighi di notifica di ogni società d’investimenti che sia un istituto finanziario svizzero (ad eccezione di un istituto
 
-36
-37
+41
+42
 
-Versione secondo lo scambio di note del 6/13 set. 2013.
+36
+
+Versione secondo lo scambio di note dei 6/13 set. 2013.
 RS 210
 
-33
+Cooperazione per l’applicazione agevolata della normativa FATCA.
+Acc. con gli Stati Uniti
 
 0.672.933.63
-
-Doppia imposizione
 
 finanziario mediante il quale siano detenute partecipazioni al veicolo
 d’investimento collettivo), includendo quelli di un consulente svizzero in
@@ -1784,36 +1897,28 @@ conti statunitensi soggetti a notifica:
 A. Conti o prodotti previdenziali specifici
 1.
 
-34
-
 Conti o prodotti previdenziali detenuti da uno o più beneficiari effettivi esonerati.
-
-Cooperazione per l’applicazione agevolata della normativa FATCA.
-Acc. con gli Stati Uniti d’America
+37
 
 0.672.933.63
 
+Doppia imposizione
+
 2.
 
-Polizze di libero passaggio ai sensi dell’articolo 10 capoverso 2 dell’ ordinanza sul libero passaggio (OLP)38.
+Polizze di libero passaggio ai sensi dell’articolo 10 capoverso 2 dell’ ordinanza sul libero passaggio (OLP)43.
 
 3.
 
-Forme riconosciute di previdenza (pilastro 3a) ai sensi dell’articolo 1 capoverso 1 dell’ordinanza sulla legittimazione alle deduzioni fiscali per i contributi a forme di previdenza riconosciute (OPP 3)39.
+Forme riconosciute di previdenza (pilastro 3a) ai sensi dell’articolo 1 capoverso 1 dell’ordinanza sulla legittimazione alle deduzioni fiscali per i contributi a forme di previdenza riconosciute (OPP 3)44.
 
 B. Altri conti o prodotti specifici fiscalmente agevolati
 Conti o prodotti detenuti da uno o più beneficiari effettivi esonerati.
 
+43
+44
+
 38
-39
 
 RS 831.425
 RS 831.461.3
-
-35
-
-0.672.933.63
-
-36
-
-Doppia imposizione

@@ -4,8 +4,8 @@ sr: "0.672.933.63"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/331"
 title: "Abkommen vom 14. Februar 2013 zwischen der Schweiz und den Vereinigten Staaten von Amerika über die Zusammenarbeit für eine erleichterte Umsetzung von FATCA (mit Anhängen)"
 lang: "de"
-version: "2014-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/331/20140602/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-331-20140602-de-pdf-a.pdf"
+version: "2014-08-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/331/20140819/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-331-20140819-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Bern am 14. Februar 2013
 Von der Bundesversammlung genehmigt am 27. September 20131
 In Kraft getreten durch Notenaustausch am 2. Juni 2014
 
-(Stand am 2. Juni 2014)
+(Stand am 7. Januar 2015)
 
 In Erwägung, dass die Schweiz und die Vereinigten Staaten von Amerika («Vereinigte Staaten», jede einzeln als «Partei» bezeichnet) bestrebt sind, die zwischen
 ihnen bestehenden Beziehungen im Bereich der gegenseitigen Unterstützung in
@@ -44,8 +44,7 @@ FATCA unterstützt;
 in Erwägung, dass FATCA mehrere Fragen aufgeworfen hat, einschliesslich derjenigen, dass schweizerische Finanzinstitute aufgrund innerstaatlicher rechtlicher
 Beschränkungen nicht in der Lage sein könnten, gewisse Verpflichtungen von
 FATCA zu erfüllen;
-in Erwägung, dass eine zwischenstaatliche Zusammenarbeit zur vereinfachten
-Umsetzung von FATCA solche Fragen lösen und die Belastung für schweizerische
+in Erwägung, dass eine zwischenstaatliche Zusammenarbeit zur vereinfachten Umsetzung von FATCA solche Fragen lösen und die Belastung für schweizerische
 Finanzinstitute herabsetzen würde;
 AS 2014 1743; BBl 2013 3181
 1
@@ -108,13 +107,13 @@ Begriffsbestimmungen
 folgenden Ausdrücke die nachstehenden Bedeutungen:
 (1) Der Ausdruck «Vereinigte Staaten» bedeutet die Vereinigten Staaten von
 Amerika, einschliesslich ihrer Bundesstaaten, aber ohne Einschluss der
-US-Territorien. Jede Bezugnahme auf einen «Bundesstaat» schliesst den
-District of Columbia ein.
+US-Territorien. Jede Bezugnahme auf einen «Bundesstaat» schliesst den District of Columbia ein.
 (2) Der Ausdruck «US-Territorium» bedeutet Amerikanisch Samoa, das Commonwealth der Nördlichen Marianen, Guam, das Commonwealth von Puerto
 Rico und die Amerikanischen Jungferninseln.
 (3) Der Ausdruck «IRS» bedeutet den U.S. Internal Revenue Service.
 (4) Der Ausdruck «Schweiz» bedeutet die Schweizerische Eidgenossenschaft.
-
+(5) Der Ausdruck «Partner-Jurisdiktion» bedeutet eine Jurisdiktion, die mit den
+Vereinigten Staaten ein in Kraft stehendes Abkommen zur erleichterten Umsetzung von FATCA abgeschlossen hat. Der IRS veröffentlicht eine Liste aller solcher Partner-Jurisdiktionen.
 2
 
 Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
@@ -122,8 +121,6 @@ Abk. mit den Vereinigten Staaten
 
 0.672.933.63
 
-(5) Der Ausdruck «Partner-Jurisdiktion» bedeutet eine Jurisdiktion, die mit den
-Vereinigten Staaten ein in Kraft stehendes Abkommen zur erleichterten Umsetzung von FATCA abgeschlossen hat. Der IRS veröffentlicht eine Liste aller solcher Partner-Jurisdiktionen.
 (6) Der Ausdruck «zuständige Behörde» bedeutet:
 a. in den Vereinigten Staaten den Finanzminister oder seinen Vertreter;
 und
@@ -135,8 +132,7 @@ Depotbank, ein Investment-Unternehmen oder eine spezifizierte Versicherungsgesel
 massgebenden Ausführungsbestimmungen des US-Finanzministeriums eine
 Zahlung von festen oder bestimmbaren, jährlichen oder periodischen Einkünften, die eine der Quellensteuer unterliegende Zahlung wäre, wenn sie
 aus US-Quellen stammen würde.
-(9) Der Ausdruck «depotführendes Institut» bedeutet jedes Unternehmen, dessen Geschäftstätigkeit zu einem wesentlichen Teil aus dem Halten von
-Finanzwerten für Dritte besteht. Die Geschäftstätigkeit eines Unternehmens
+(9) Der Ausdruck «depotführendes Institut» bedeutet jedes Unternehmen, dessen Geschäftstätigkeit zu einem wesentlichen Teil aus dem Halten von Finanzwerten für Dritte besteht. Die Geschäftstätigkeit eines Unternehmens
 besteht zu einem wesentlichen Teil aus dem Halten von Finanzwerten für
 Dritte, wenn dessen Bruttoeinkünfte aus dem Halten von Finanzwerten und
 damit verbundenen Finanzdienstleistungen während eines bestimmten Zeitraums mindestens 20 Prozent seiner gesamten Bruttoeinkünfte betragen.
@@ -155,14 +151,15 @@ a. Handel mit Geldmarktinstrumenten (Schecks, Wechseln, Einlagenzertifikaten, De
 b. individuelles und kollektives Portfolio-Management; oder
 c. die sonstige Anlage oder Verwaltung von Vermögenswerten oder Geld
 im Auftrag von Dritten.
+Diese Ziffer 1(11) ist in einer Art und Weise auszulegen, die mit der ähnlichen Umschreibung des Begriffs «Finanzinstitut» in den Empfehlungen der
+Financial Action Task Force übereinstimmt.
+
 3
 
 0.672.933.63
 
 Doppelbesteuerung
 
-Diese Ziffer 1(11) ist in einer Art und Weise auszulegen, die mit der ähnlichen Umschreibung des Begriffs «Finanzinstitut» in den Empfehlungen der
-Financial Action Task Force übereinstimmt.
 (12) Der Ausdruck «spezifizierte Versicherungsgesellschaft» bedeutet jedes Unternehmen, das eine Versicherungsgesellschaft (oder die Holdinggesellschaft
 einer Versicherungsgesellschaft) ist und das rückkaufsfähige Versicherungsverträge oder Rentenversicherungsverträge abschliesst, oder aufgrund solcher Verträge zur Leistung von Zahlungen verpflichtet ist.
 (13) Der Ausdruck «schweizerisches Finanzinstitut» bedeutet (i) die nach
@@ -172,18 +169,16 @@ nach schweizerischem Recht errichteten Finanzinstituten.
 nach dem Recht einer Partner-Jurisdiktion errichteten Finanzinstitute mit
 Ausnahme der ausserhalb dieser Partner-Jurisdiktion gelegenen Filialen oder
 Hauptsitze solcher Finanzinstitute, und (ii) in der Partner-Jurisdiktion gelegene Filialen oder Hauptsitze von nicht nach dem Recht dieser Partner-Jurisdiktion errichteten Finanzinstituten.
-(15) Der Ausdruck «rapportierendes schweizerisches Finanzinstitut» bedeutet
-jedes schweizerische Finanzinstitut, das nicht ein nichtrapportierendes
+(15) Der Ausdruck «rapportierendes schweizerisches Finanzinstitut» bedeutet jedes schweizerische Finanzinstitut, das nicht ein nichtrapportierendes
 schweizerisches Finanzinstitut ist.
-(16) Der Ausdruck «nichtrapportierendes schweizerisches Finanzinstitut» bedeutet jedes schweizerische Finanzinstitut oder ein sonstiges in der Schweiz
-ansässiges Unternehmen, das im Anhang II als nichtrapportierendes schweizerisches Finanzinstitut umschrieben ist oder das gemäss den Ausführungsbestimmungen des US-Finanzministeriums sonst wie als ein als FATCAkonform erachtetes ausländisches Finanzinstitut, als befreiter Nutzungsberechtigter oder als ausgenommenes ausländisches Finanzinstitut gilt.
+(16) Der Ausdruck «nichtrapportierendes schweizerisches Finanzinstitut» bedeutet jedes schweizerische Finanzinstitut oder ein sonstiges in der Schweiz ansässiges Unternehmen, das im Anhang II als nichtrapportierendes schweizerisches Finanzinstitut umschrieben ist oder das gemäss den Ausführungsbestimmungen des US-Finanzministeriums sonst wie als ein als FATCAkonform erachtetes ausländisches Finanzinstitut, als befreiter Nutzungsberechtigter oder als ausgenommenes ausländisches Finanzinstitut gilt.
 (17) Der Ausdruck «nichtteilnehmendes Finanzinstitut» bedeutet ein nichtteilnehmendes ausländisches Finanzinstitut gemäss der Definition in den Ausführungsbestimmungen des US-Finanzministeriums, schliesst aber ein schweizerisches Finanzinstitut oder ein Finanzinstitut einer anderen PartnerJurisdiktion nicht ein, es sei denn, dieses Finanzinstitut gilt als nichtteilnehmendes Finanzinstitut im Sinne von Artikel 11 Absatz 2.
 (18) Der Ausdruck «vorbestehendes Konto» bedeutet ein Finanzkonto, das von
-einem rapportierenden schweizerischen Finanzinstitut am 30. Juni 2014
-geführt wird.4
+einem rapportierenden schweizerischen Finanzinstitut am 30. Juni 2014 geführt wird.4
 (19) Der Ausdruck «neues Konto» bedeutet ein Finanzkonto, das von einem rapportierenden schweizerischen Finanzinstitut am oder nach dem 1. Juli 2014
 eröffnet wird.5
-4
+(20) Der Ausdruck «US-Konto» bedeutet ein von einem rapportierenden schweizerischen Finanzinstitut geführtes Finanzkonto, das von einer oder mehreren
+spezifizierten US-Personen oder von einem nichtamerikanischen Unterneh4
 5
 
 4
@@ -196,8 +191,9 @@ Abk. mit den Vereinigten Staaten
 
 0.672.933.63
 
-(20) Der Ausdruck «US-Konto» bedeutet ein von einem rapportierenden schweizerischen Finanzinstitut geführtes Finanzkonto, das von einer oder mehreren
-spezifizierten US-Personen oder von einem nichtamerikanischen Unternehmen, an dem eine oder mehrere spezifizierte US-Personen massgeblich beteiligt sind, gehalten wird. Dessen ungeachtet wird ein Konto nicht als USKonto behandelt, wenn es bei Anwendung der erforderlichen Sorgfaltspflichten nach Anhang I nicht als US-Konto identifiziert wird.
+men mit einer oder mehreren «beherrschenden Personen», die spezifizierte
+US-Personen sind, gehalten wird.6 Dessen ungeachtet wird ein Konto nicht
+als US-Konto behandelt, wenn es bei Anwendung der erforderlichen Sorgfaltspflichten nach Anhang I nicht als US-Konto identifiziert wird.
 (21) Der Ausdruck «US-Konto ohne Zustimmungserklärung» bedeutet ein vorbestehendes Konto, (i) das von einem rapportierenden schweizerischen Finanzinstitut aufgrund der erforderlichen Sorgfaltspflichten nach Anhang I
 als US-Konto identifiziert worden ist, (ii) für das schweizerische Gesetze die
 unter einem FFI-Vertrag vorgeschriebene Meldung ohne Zustimmungserklärung verbieten, (iii) für das das rapportierende schweizerische Finanzinstitut
@@ -224,6 +220,11 @@ Vertrags zu bestimmen. Stehen diese Rechte keiner Person zu, so gelten als
 Kontoinhaber Personen, die im Vertrag als Eigentümer bezeichnet werden
 und Personen, die nach den Bestimmungen des Vertrags ein unabdingbares
 Anrecht auf Zahlungen aus dem Vertrag haben. Bei Fälligkeit eines rückkaufsfähigen Versicherungsvertrags oder eines Rentenversicherungsvertrags
+6
+
+Berichtigung gemäss Notenaustausch vom 25. Sept. 2014/7. Januar 2015, in Kraft seit
+7. Jan. 2015 (AS 2015 421).
+
 5
 
 0.672.933.63
@@ -234,15 +235,12 @@ gilt jede Person als Kontoinhaber, die nach dem Vertrag einen Anspruch auf
 Zahlungen hat.
 (25) Die Ausdrücke «rückkaufsfähiger Versicherungsvertrag» («Cash Value Insurance Contract») und «Rentenversicherungsvertrag» haben die in den Ausführungsbestimmungen des US-Finanzministeriums festgelegte Bedeutung.
 (26) Der Ausdruck «US-Person» bedeutet eine natürliche Person, die Staatsbürger oder Staatsbürgerin der Vereinigten Staaten oder dort ansässig ist, eine
-in den Vereinigten Staaten oder nach dem Recht der Vereinigten Staaten
-oder eines ihrer Bundesstaaten errichtete Personengesellschaft oder Gesellschaft, einen Trust, wenn (i) ein Gericht in den Vereinigten Staaten nach
-dem anwendbaren Recht die Befugnis hat, in Bezug auf im Wesentlichen
-alle Fragen im Zusammenhang mit der Verwaltung des Trusts Verfügungen
-zu erlassen oder Urteile zu fällen, und (ii) einer oder mehreren US-Personen
-die Befugnis zusteht, alle wesentlichen Entscheide betreffend den Trust zu
-treffen, oder einen Nachlass eines Erblassers, der US-Staatsbürger oder in
-den Vereinigten Staaten ansässig war. Dieser Unterabsatz ist im Sinne des
-U.S. Internal Revenue Code auszulegen.
+in den Vereinigten Staaten oder nach dem Recht der Vereinigten Staaten oder eines ihrer Bundesstaaten errichtete Personengesellschaft oder Gesellschaft, einen Trust, wenn (i) ein Gericht in den Vereinigten Staaten nach
+dem anwendbaren Recht die Befugnis hat, in Bezug auf im Wesentlichen alle Fragen im Zusammenhang mit der Verwaltung des Trusts Verfügungen zu
+erlassen oder Urteile zu fällen, und (ii) einer oder mehreren US-Personen die
+Befugnis zusteht, alle wesentlichen Entscheide betreffend den Trust zu treffen, oder einen Nachlass eines Erblassers, der US-Staatsbürger oder in den
+Vereinigten Staaten ansässig war. Dieser Unterabsatz ist im Sinne des U.S.
+Internal Revenue Code auszulegen.
 (27) Der Ausdruck «spezifizierte US-Person» bedeutet eine US-Person, die nicht
 eine der folgenden Personen ist: (i) eine Gesellschaft, deren Aktien regelmässig an einer oder an mehreren etablierten Wertpapierbörsen gehandelt
 werden; (ii) eine Gesellschaft, die zu demselben erweiterten Konzern im
@@ -251,12 +249,9 @@ oder die vollständig in deren Eigentum stehenden Vertretungen oder Einrichtunge
 US-Territorien sowie deren politische Unterabteilungen oder die vollständig
 im Eigentum einer dieser Einheiten stehenden Vertretungen oder Einrichtungen; (v) die gemäss Section 501(a) des U.S. Internal Revenue Code steuerbefreiten Organisationen oder Einzelvorsorgepläne im Sinne von Section
 7701(a)(37) des U.S. Internal Revenue Code; (vi) eine Bank im Sinne von
-Section 581 des U.S. Internal Revenue Code; (vii) ein Real Estate
-Investment Trust im Sinne von Section 856 des U.S. Internal Revenue Code;
-(viii) eine Regulated Investment Company im Sinne von Section 851 des
-U.S. Internal Revenue Code oder ein aufgrund des Investment Company Act
-von 1940 (15 U.S.C. 80a-64) bei der Securities and Exchange Commission
-registriertes Unternehmen; (ix) ein Treuhandfonds im Sinne von Section
+Section 581 des U.S. Internal Revenue Code; (vii) ein Real Estate Investment Trust im Sinne von Section 856 des U.S. Internal Revenue Code; (viii)
+eine Regulated Investment Company im Sinne von Section 851 des U.S. Internal Revenue Code oder ein aufgrund des Investment Company Act von
+1940 (15 U.S.C. 80a-64) bei der Securities and Exchange Commission registriertes Unternehmen; (ix) ein Treuhandfonds im Sinne von Section
 584(a) des U.S. Internal Revenue Code; (x) ein aufgrund von Section 664(c)
 des U.S. Internal Revenue Code steuerbefreiter oder in Section 4947(a)(1)
 des U.S. Internal Revenue Code umschriebener Trust; (xi) ein nach dem
@@ -273,15 +268,13 @@ Abk. mit den Vereinigten Staaten
 0.672.933.63
 
 (29) Der Ausdruck «nichtamerikanisches Unternehmen» bedeutet ein Unternehmen, das nicht eine US-Person ist.
-(30) Ein Unternehmen ist ein mit einem anderen Unternehmen «verbundenes
-Unternehmen», wenn eines der beiden Unternehmen das andere beherrscht
-oder wenn beide Unternehmen unter gemeinsamer Beherrschung stehen.
-Eine Beherrschung im Sinne dieser Bestimmung umfasst eine unmittelbare
-oder mittelbare Beteiligung von mehr als 50 Prozent der Stimmrechte oder
-des Kapitals eines Unternehmens. Ungeachtet der vorstehenden Bestimmung
+(30) Ein Unternehmen ist ein mit einem anderen Unternehmen «verbundenes Unternehmen», wenn eines der beiden Unternehmen das andere beherrscht oder
+wenn beide Unternehmen unter gemeinsamer Beherrschung stehen. Eine
+Beherrschung im Sinne dieser Bestimmung umfasst eine unmittelbare oder
+mittelbare Beteiligung von mehr als 50 Prozent der Stimmrechte oder des
+Kapitals eines Unternehmens. Ungeachtet der vorstehenden Bestimmung
 kann die Schweiz ein Unternehmen als nicht mit einem anderen Unternehmen verbunden behandeln, wenn die beiden Unternehmen nicht zum selben
-erweiterten Konzern im Sinne von Section 1471(e)(2) des U.S. Internal
-Revenue Code gehören.
+erweiterten Konzern im Sinne von Section 1471(e)(2) des U.S. Internal Revenue Code gehören.
 (31) Der Ausdruck «US-TIN» bedeutet eine amerikanische Bundessteuernummer.
 (32) Der Ausdruck «beherrschende Personen» bedeutet die natürlichen Personen,
 welche die Kontrolle über ein Unternehmen ausüben.
@@ -304,11 +297,11 @@ Art. 3
 Anweisung an schweizerische Finanzinstitute
 
 1. Die Schweiz weist alle rapportierenden schweizerischen Finanzinstitute an:
-a.6 sich bis zum 1. Juli 2014 beim IRS zu registrieren und einzuwilligen, die in
+a.7 sich bis zum 1. Juli 2014 beim IRS zu registrieren und einzuwilligen, die in
 einem FFI-Vertrag enthaltenen Verpflichtungen, einschliesslich derjenigen
 hinsichtlich der Sorgfaltspflicht, der Meldungen und des Quellensteuerabzugs, zu erfüllen;
 
-6
+7
 
 Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
 
@@ -320,8 +313,7 @@ b.
 Doppelbesteuerung
 
 in Bezug auf vorbestehende Konten, die als US-Konten identifiziert werden:
-(i) von jedem Kontoinhaber dessen US-TIN und eine für das laufende
-Kalenderjahr unwiderrufliche Zustimmung zur Meldung seiner Kontodaten einzuholen. Diese Zustimmung verlängert sich automatisch für
+(i) von jedem Kontoinhaber dessen US-TIN und eine für das laufende Kalenderjahr unwiderrufliche Zustimmung zur Meldung seiner Kontodaten einzuholen. Diese Zustimmung verlängert sich automatisch für
 jedes nachfolgende Kalenderjahr, sofern sie nicht bis Ende Januar des
 betreffenden Jahres widerrufen wird. Gleichzeitig mit der Einholung
 dieser Zustimmungserklärung informiert das Finanzinstitut den Kontoinhaber durch ein Schreiben der Eidgenössischen Steuerverwaltung
@@ -333,9 +325,9 @@ diese Informationen nach Artikel 5 dieses Abkommens mit dem IRS
 austauschen kann,
 (ii) dem IRS jährlich nach den in einem FFI-Vertrag und in den Ausführungsbestimmungen des US-Finanzministeriums festgelegten zeitlichen
 und inhaltlichen Vorgaben die in Bezug auf US-Konten ohne Zustimmungserklärung verlangten Informationen zu melden, und
-(iii) ungeachtet von Unterabsatz (ii) die aggregierte Anzahl und das
-Gesamtvermögen aller US-Konten ohne Zustimmungserklärung dem
-IRS bis zum 31. Januar des auf das Jahr, auf das sich diese Informationen beziehen, folgenden Jahres zu melden;
+(iii) ungeachtet von Unterabsatz (ii) die aggregierte Anzahl und das Gesamtvermögen aller US-Konten ohne Zustimmungserklärung dem IRS
+bis zum 31. Januar des auf das Jahr, auf das sich diese Informationen
+beziehen, folgenden Jahres zu melden;
 und
 
 c.
@@ -348,15 +340,14 @@ zur Vornahme von Meldungen gemäss den Bestimmungen eines FFI-Vertrags einzuhole
 Schweiz alle rapportierenden schweizerischen Finanzinstitute auch an:
 a.
 
-7
+8
 
 8
 
 in Bezug auf am 30. Juni 2014 bestehende Konten von oder Verpflichtungen
 gegenüber nichtteilnehmenden Finanzinstituten und im Zusammenhang mit
-denen das rapportierende Finanzinstitut erwartet, einen ausländischen meldepflichtigen Betrag zu zahlen:7
-(i) von jedem dieser nichtteilnehmenden Finanzinstitute eine für das laufende Kalenderjahr unwiderrufliche Zustimmung einzuholen. Diese
-Zustimmung verlängert sich automatisch für jedes nachfolgende Kalenderjahr, sofern sie nicht bis Ende Januar des betreffenden Jahres widerrufen wird. Gleichzeitig mit der Einholung dieser Zustimmungserklärung informiert das Finanzinstitut das nichtteilnehmende Finanzinstitut
+denen das rapportierende Finanzinstitut erwartet, einen ausländischen meldepflichtigen Betrag zu zahlen:8
+(i) von jedem dieser nichtteilnehmenden Finanzinstitute eine für das laufende Kalenderjahr unwiderrufliche Zustimmung einzuholen. Diese Zustimmung verlängert sich automatisch für jedes nachfolgende Kalenderjahr, sofern sie nicht bis Ende Januar des betreffenden Jahres widerrufen wird. Gleichzeitig mit der Einholung dieser Zustimmungserklärung informiert das Finanzinstitut das nichtteilnehmende Finanzinstitut
 durch ein Schreiben der ESTV darüber, dass, wenn die Zustimmung
 nicht erteilt wird, (1) die an das nichtteilnehmende ausländische FiFassung gemäss Notenaustausch vom 6./13. Sept. 2013.
 
@@ -369,11 +360,9 @@ nanzinstitut gezahlten ausländischen meldepflichtigen Beträge dem IRS
 in aggregierter Form gemeldet werden, (2) diese aggregierte Meldung
 ein Grund für den IRS sein kann, mittels eines Gruppenersuchens spezifische Informationen über das Konto oder die Verpflichtung zu verlangen, (3) in diesem Fall die Unterlagen über das Konto oder die Verpflichtung der ESTV übergeben werden, und (4) die ESTV diese Informationen nach Artikel 5 dieses Abkommens mit dem IRS austauschen
 kann,
-(ii) dem IRS die Anzahl der nichtteilnehmenden Finanzinstitute ohne
-Zustimmungserklärung, an die während des Jahres ausländische meldepflichtige Beträge gezahlt wurden, und den Gesamtbetrag aller solcher
-Zahlungen bis zum 31. Januar des auf das Jahr, auf das sich diese
-Informationen beziehen, folgenden Jahres zu melden; und
-b.8 in Bezug auf am oder nach dem 1. Juli 2014 zu eröffnende neue Konten von
+(ii) dem IRS die Anzahl der nichtteilnehmenden Finanzinstitute ohne Zustimmungserklärung, an die während des Jahres ausländische meldepflichtige Beträge gezahlt wurden, und den Gesamtbetrag aller solcher
+Zahlungen bis zum 31. Januar des auf das Jahr, auf das sich diese Informationen beziehen, folgenden Jahres zu melden; und
+b.9 in Bezug auf am oder nach dem 1. Juli 2014 zu eröffnende neue Konten von
 oder einzugehende Verpflichtungen gegenüber einem nichtteilnehmenden
 Finanzinstitut und im Zusammenhang mit denen das rapportierende Finanzinstitut erwartet, einen ausländischen meldepflichtigen Betrag zu zahlen, von
 jedem dieser nichtteilnehmenden Finanzinstitute als Voraussetzung für die
@@ -385,7 +374,7 @@ Ermächtigungsbestimmung
 
 Schweizerische Finanzinstitute, die aufgrund der anwendbaren Ausführungsbestimmungen des US-Finanzministeriums mit dem IRS einen FFI-Vertrag abschliessen
 oder sich beim IRS als ein als FATCA-konform erachtetes ausländisches Finanzinstitut registrieren, haben hierfür eine Bewilligung und unterliegen deshalb nicht den
-Strafbestimmungen von Artikel 271 des Schweizerischen Strafgesetzbuches9.
+Strafbestimmungen von Artikel 271 des Schweizerischen Strafgesetzbuches10.
 Art. 5
 
 Informationsaustausch
@@ -398,8 +387,8 @@ verlangen, die das rapportierende schweizerische Finanzinstitut nach einem FFIVe
 erhalten hätte. Solche Gruppenersuchen werden gestützt auf Artikel 26 des Doppelbesteuerungsabkommens in der durch das Protokoll geänderten Fassung gestellt.
 Solche Ersuchen werden demgemäss nicht gestellt vor dem Inkrafttreten des Proto-
 
-8
 9
+10
 
 Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
 SR 311.0
@@ -419,30 +408,23 @@ dem Doppelbesteuerungsabkommen in der durch das Protokoll geänderten Fassung
 nicht widerspricht, ungeachtet dessen, ob das rapportierende schweizerische Finanzinstitut oder eine Drittperson zur Nichtbefolgung der gesetzlichen Verpflichtungen durch die die Gruppe bildenden steuerpflichtigen Personen beigetragen hat.
 3. Wenn die zuständige schweizerische Behörde ein solches Gruppenersuchen
 betreffend US-Konten ohne Zustimmungserklärung oder betreffend ausländische
-meldepflichtige Beträge erhält, die an nichtteilnehmende Finanzinstitute ohne
-Zustimmungserklärung gezahlt wurden, gilt Folgendes:
+meldepflichtige Beträge erhält, die an nichtteilnehmende Finanzinstitute ohne Zustimmungserklärung gezahlt wurden, gilt Folgendes:
 
 10
 
 a.
 
-Die ESTV fordert das die Informationen haltende Finanzinstitut auf, die
-betroffenen Kontoinhaber oder nichtteilnehmenden Finanzinstitute zu identifizieren und der ESTV innert 10 Tagen die in Absatz 1 dieses Artikels
-umschriebenen Informationen zu übergeben.
+Die ESTV fordert das die Informationen haltende Finanzinstitut auf, die betroffenen Kontoinhaber oder nichtteilnehmenden Finanzinstitute zu identifizieren und der ESTV innert 10 Tagen die in Absatz 1 dieses Artikels umschriebenen Informationen zu übergeben.
 
 b.
 
 Die ESTV erlässt Schlussverfügungen und notifiziert den betroffenen Personen ohne Namensnennung die Schlussverfügungen durch eine Mitteilung im
 Bundesblatt und auf ihrer Internetseite. Gegen die Schlussverfügung kann
-innert 30 Tagen seit der Veröffentlichung der Mitteilung im Bundesblatt
-Beschwerde erhoben werden. Die Beschwerde ist beim Schweizerischen
-Bundesverwaltungsgericht einzureichen. Eine Kopie der Beschwerde ist an
-die ESTV zu senden. Wenn die ESTV die Beschwerde als unbegründet erachtet, unterbreitet sie ihre Stellungnahme unverzüglich und unabhängig von
-durch das Gericht gesetzten Fristen dem Bundesverwaltungsgericht zum
-Entscheid. Der Entscheid des Bundesverwaltungsgerichts ist endgültig.
-Wenn die ESTV die Beschwerde als begründet erachtet, überprüft sie den
-Entscheid nochmals und benachrichtigt das Bundesverwaltungsgericht
-unverzüglich und unabhängig von durch das Gericht gesetzten Fristen.
+innert 30 Tagen seit der Veröffentlichung der Mitteilung im Bundesblatt Beschwerde erhoben werden. Die Beschwerde ist beim Schweizerischen Bundesverwaltungsgericht einzureichen. Eine Kopie der Beschwerde ist an die
+ESTV zu senden. Wenn die ESTV die Beschwerde als unbegründet erachtet,
+unterbreitet sie ihre Stellungnahme unverzüglich und unabhängig von durch
+das Gericht gesetzten Fristen dem Bundesverwaltungsgericht zum Entscheid. Der Entscheid des Bundesverwaltungsgerichts ist endgültig. Wenn
+die ESTV die Beschwerde als begründet erachtet, überprüft sie den Entscheid nochmals und benachrichtigt das Bundesverwaltungsgericht unverzüglich und unabhängig von durch das Gericht gesetzten Fristen.
 
 c.
 
@@ -474,12 +456,18 @@ des rapportierenden schweizerischen Finanzinstituts das Geburtsdatum enthalten.
 Teil C: Verpflichtungen der Vereinigten Staaten
 Art. 6
 
-Behandlung von schweizerischen Finanzinstituten
+Behandlung von schweizerischen Finanzinstituten und Koordination
+der Definitionen mit den Ausführungsbestimmungen des
+US-Finanzministeriums11
 
-Unter Vorbehalt von Artikel 11 Absatz 2 dieses Abkommens wird jedes rapportierende schweizerische Finanzinstitut, das sich beim IRS registriert und die in einem
-FFI-Vertrag enthaltenen Verpflichtungen erfüllt, so behandelt, als befolge es die
-Verpflichtungen von Section 1471 des U.S. Internal Revenue Code, und wird dem
-Quellensteuerabzug gemäss dieser Bestimmung nicht unterworfen.
+1. Unter Vorbehalt von Artikel 11 Absatz 2 dieses Abkommens wird jedes rapportierende schweizerische Finanzinstitut, das sich beim IRS registriert und die in
+einem FFI-Vertrag enthaltenen Verpflichtungen erfüllt, so behandelt, als befolge es
+die Verpflichtungen von Section 1471 des U.S. Internal Revenue Code, und wird
+dem Quellensteuerabzug gemäss dieser Bestimmung nicht unterworfen.
+2. Ungeachtet von Artikel 2 dieses Abkommens und der Definitionen nach den
+Anhängen zu diesem Abkommen kann die Schweiz bei der Umsetzung dieses Abkommens eine Definition der einschlägigen Ausführungsbestimmungen des USFinanzministeriums anstelle einer entsprechenden Definition dieses Abkommens
+anwenden und dies auch schweizerischen Finanzinstituten erlauben, sofern eine
+solche Anwendung den Abkommenszweck nicht vereitelt.12
 Art. 7
 
 Suspendierung der Regeln betreffend US-Konten
@@ -492,10 +480,23 @@ gemäss Section 1471 oder 1472 des U.S. Internal Revenue Code zu erheben oder ei
 solches Konto zu schliessen, wenn:
 a.
 
+11
+12
+
 das rapportierende schweizerische Finanzinstitut in Bezug auf das Konto die
 Anweisungen nach Artikel 3 befolgt; und
 
+Fassung gemäss US-Notifizierung vom 27. März 2015, anwendbar seit 19. Aug. 2014
+(AS 2016 1013).
+Eingefügt durch US-Notifizierung vom 27. März 2015, anwendbar seit 19. Aug. 2014
+(AS 2016 1013).
+
+11
+
+0.672.933.63
 b.
+
+Doppelbesteuerung
 
 die zuständige schweizerische Behörde die in Artikel 5 Absatz 1 umschriebenen verlangten Informationen innert 8 Monaten nach Erhalt eines solchen
 Ersuchens übermittelt.
@@ -511,12 +512,7 @@ verlangten Informationen dem IRS übermittelt. Im Sinne des schweizerischen
 Rechts ist der auf Zahlungen zugunsten eines Finanzkontos, einschliesslich eines
 rückkaufsfähigen Versicherungsvertrags und eines Rentenversicherungsvertrags,
 erhobene Steuerbetrag vom Kontoinhaber zu tragen.
-11
-
-0.672.933.63
 Art. 8
-
-Doppelbesteuerung
 
 Behandlung gewisser Durchlaufzahlungen und von Bruttoerträgen
 
@@ -538,8 +534,20 @@ Einkünfte für die Ausrichtung solcher Leistungen zu erzielen und die in Bezug 
 Beiträge, Ausschüttungen, Meldepflichten, Trägerschaft und Besteuerung reguliert
 ist.
 2. Die Vereinigten Staaten behandeln jedes andere nichtrapportierende schweizerische Finanzinstitut je nachdem als ein als FATCA-konform erachtetes Finanzinstitut, als befreiten Nutzungsberechtigten oder als ausgenommenes Finanzinstitut im
-Sinne von Section 1471 des U.S. Internal Revenue Code.
+Sinne von Section 1471 und 1472 des U.S. Internal Revenue Code.13
+13
+
+12
+
+Fassung gemäss US-Notifizierung vom 27. März 2015, anwendbar seit 19. Aug. 2014
+(AS 2016 1013).
+
+Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
+Abk. mit den Vereinigten Staaten
+
 Art. 10
+
+0.672.933.63
 
 Besondere Bestimmungen betreffend verbundene Unternehmen
 und Filialen
@@ -547,29 +555,26 @@ und Filialen
 Hat ein schweizerisches Finanzinstitut, das die in Artikel 6 oder 9 dieses Abkommens umschriebenen Voraussetzungen erfüllt, ein verbundenes Unternehmen oder
 eine Filiale, die in einer Jurisdiktion betrieben wird, die ein solches Unternehmen
 oder eine solche Filiale davon abhält, die einem teilnehmenden oder einem als
-FATCA-konform erachteten ausländischen Finanzinstitut obliegenden Verpflichtungen nach Section 1471 des U.S. Internal Revenue Code zu erfüllen, so wird es weiterhin je nachdem als teilnehmendes oder als ein als FATCA-konform erachtetes
+FATCA-konform erachteten ausländischen Finanzinstitut obliegenden Verpflichtungen nach Section 1471 des U.S. Internal Revenue Code zu erfüllen, oder hat es ein
+verbundenes Unternehmen oder eine Filiale, das oder die allein aufgrund des Auslaufens der Übergangsbestimmung für eingeschränkte Finanzinstitute und eingeschränkte Filialen nach den einschlägigen Ausführungsbestimmungen des USFinanzministeriums als nichtteilnehmendes Finanzinstitut behandelt wird, so wird es
+weiterhin je nachdem als teilnehmendes oder als ein als FATCA-konform erachtetes
 Finanzinstitut oder als befreiter Nutzungsberechtigter im Sinne von Section 1471 des
-U.S. Internal Revenue Code behandelt, sofern:
-a.
+U.S. Internal Revenue Code behandelt, sofern:14
 
-12
+14
+
+a.
 
 das schweizerische Finanzinstitut jedes dieser verbundenen Unternehmen
 oder jede dieser Filialen als selbstständiges nichtteilnehmendes Finanzinstitut behandelt und jede dieser Filialen oder jedes dieser Unternehmen sich
 den zum Quellensteuerabzug verpflichteten Zahlstellen gegenüber als nichtteilnehmendes Finanzinstitut zu erkennen gibt;
-
-Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
-Abk. mit den Vereinigten Staaten
-
-0.672.933.63
 
 b.
 
 jedes dieser verbundenen Unternehmen oder jede dieser Filialen seine oder
 ihre US-Konten nach den Vorschriften von Section 1471 des U.S. Internal
 Revenue Code ermittelt und Informationen betreffend solcher US-Konten an
-den IRS meldet, soweit dies nach dem für das verbundene Unternehmen
-oder die Filiale anwendbaren Recht zulässig ist; und
+den IRS meldet, soweit dies nach dem für das verbundene Unternehmen oder die Filiale anwendbaren Recht zulässig ist; und
 
 c.
 
@@ -580,13 +585,21 @@ verbundenen Unternehmen nicht dazu verwendet wird, die Verpflichtungen
 nach diesem Abkommen oder nach Section 1471 des U.S. Internal Revenue
 Code zu umgehen.
 
+Fassung gemäss US-Notifizierung vom 27. März 2015, anwendbar seit 19. Aug. 2014
+(AS 2016 1013).
+
+13
+
+0.672.933.63
+
+Doppelbesteuerung
+
 Teil D: Allgemeine Bestimmungen
 Art. 11
 
 Nachprüfung und Durchsetzung
 
-1. Geringfügige und administrative Versehen. In Übereinstimmung mit den
-Bestimmungen eines FFI-Vertrags kann die zuständige amerikanische Behörde eine
+1. Geringfügige und administrative Versehen. In Übereinstimmung mit den Bestimmungen eines FFI-Vertrags kann die zuständige amerikanische Behörde eine
 Rückfrage direkt an das rapportierende schweizerische Finanzinstitut richten, wenn
 sie Grund zur Annahme hat, dass administrative oder andere Versehen eine unrichtige oder unvollständige Informationsübermittlung bewirkt haben könnten, die den
 Anforderungen eines FFI-Vertrags widerspricht.
@@ -605,15 +618,7 @@ erheblicher Nichterfüllung im Sinne von Absatz 2 beraten.
 4. Verlass auf dritte Dienstleistungserbringer. Ein rapportierendes schweizerisches
 Finanzinstitut kann in Übereinstimmung mit den Bestimmungen eines FFI-Vertrags
 und den anwendbaren Ausführungsbestimmungen des US-Finanzministeriums dritte
-Dienstleistungserbringer für die Erfüllung seiner Verpflichtungen aus einem FFI-
-
-13
-
-0.672.933.63
-
-Doppelbesteuerung
-
-Vertrag beiziehen, bleibt jedoch für die Erfüllung dieser Verpflichtungen verantwortlich.
+Dienstleistungserbringer für die Erfüllung seiner Verpflichtungen aus einem FFIVertrag beiziehen, bleibt jedoch für die Erfüllung dieser Verpflichtungen verantwortlich.
 Art. 12
 
 Gleichheit in der Anwendung von FATCA gegenüber PartnerJurisdiktionen
@@ -627,7 +632,15 @@ Artikeln 11, 12, 14 und 15 dieses Abkommens umschrieben sind.
 bekannt und wenden sie unter diesem Abkommen automatisch an, wie wenn sie in
 diesem Abkommen festgelegt und ab dem Datum des Inkrafttretens des die günstigeren Bedingungen beinhaltenden Abkommens wirksam wären, es sei denn, die
 Schweiz lehnt deren Anwendung ab.
+
+14
+
+Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
+Abk. mit den Vereinigten Staaten
+
 Art. 13
+
+0.672.933.63
 
 Gegenseitiger Informationsaustausch
 
@@ -636,13 +649,12 @@ nach dem Änderungen unterliegenden Doppelbesteuerungsabkommen, bei der
 Behandlung von aufgrund des Änderungen unterliegenden Doppelbesteuerungsabkommens gestellten Gesuchen weiterhin mit der Schweiz zusammen, beschaffen
 Informationen über Konten, die von in der Schweiz ansässigen Personen bei amerikanischen Finanzinstituten gehalten werden, und tauschen diese Informationen aus.
 Wenn und soweit die Schweiz mit den Vereinigten Staaten eine Zusammenarbeit bei
-der Umsetzung von FATCA
-auf der Basis von direkten Meldungen von schweizerischen Finanzinstituten an die
-Regierung der Schweiz gefolgt von einer Übermittlung solcher Informationen an die
-Vereinigten Staaten anstrebt, sind die Vereinigten Staaten ausserdem bereit, mit der
-Schweiz ein solches Abkommen unter denselben Bedingungen, wie sie mit anderen
-Partner-Jurisdiktionen vereinbart worden sind, auf der Grundlage der Gegenseitigkeit auszuhandeln, sofern beide Parteien zum Schluss kommen, dass die Anforderungen an die Vertraulichkeit und die sonstigen Vorbedingungen für eine solche
-Zusammenarbeit erfüllt sind.
+der Umsetzung von FATCA auf der Basis von direkten Meldungen von schweizerischen Finanzinstituten an die Regierung der Schweiz gefolgt von einer Übermittlung
+solcher Informationen an die Vereinigten Staaten anstrebt, sind die Vereinigten
+Staaten ausserdem bereit, mit der Schweiz ein solches Abkommen unter denselben
+Bedingungen, wie sie mit anderen Partner-Jurisdiktionen vereinbart worden sind, auf
+der Grundlage der Gegenseitigkeit auszuhandeln, sofern beide Parteien zum Schluss
+kommen, dass die Anforderungen an die Vertraulichkeit und die sonstigen Vorbedingungen für eine solche Zusammenarbeit erfüllt sind.
 
 Teil E: Schlussbestimmungen
 Art. 14
@@ -650,13 +662,6 @@ Art. 14
 Konsultationen und Änderungen
 
 1. Entstehen Schwierigkeiten bei der Umsetzung oder Auslegung dieses Abkommens, so kann jede Partei die Aufnahme von Konsultationen verlangen, um geeignete Massnahmen zur Sicherstellung des Vollzugs dieses Abkommens auszuarbeiten.
-14
-
-Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
-Abk. mit den Vereinigten Staaten
-
-0.672.933.63
-
 2. Dieses Abkommen kann in gegenseitigem schriftlichem Einverständnis geändert
 werden. Soweit nicht anders vereinbart, tritt eine solche Änderung nach dem in
 Artikel 16 Absatz 1 festgelegten Verfahren in Kraft.
@@ -674,6 +679,13 @@ Abschluss des nach ihrem Recht für das Inkrafttreten dieses Abkommens erforderl
 2. Jede Partei kann das Abkommen schriftlich kündigen. Eine solche Kündigung
 wird am ersten Tag des Monats wirksam, der dem Ablauf eines Zeitraums von zwölf
 Monaten nach dem Datum der Kündigung folgt.
+
+15
+
+0.672.933.63
+
+Doppelbesteuerung
+
 Zu Urkund dessen haben die hierzu von ihrer Regierung gehörig bevollmächtigten
 Unterzeichneten dieses Abkommen unterzeichnet.
 Geschehen zu Bern am 14. Februar 2013 im Doppel in englischer Sprache. Es wird
@@ -689,13 +701,14 @@ Michael Ambühl
 
 Donald S. Beyer, Jr.
 
-15
+16
+
+Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
+Abk. mit den Vereinigten Staaten
 
 0.672.933.63
 
-Doppelbesteuerung
-
-Anhang I
+Anhang I15
 
 Sorgfaltspflichten bei der Identifikation und der Meldung von
 US-Konten und von Zahlungen an gewisse nichtteilnehmende
@@ -715,7 +728,8 @@ Alle Dollarbeträge beziehen sich auch auf deren Gegenwert in anderen Währungen
 2.
 
 Der Saldo oder Wert eines Kontos entspricht demjenigen am letzten Tage
-eines Kalenderjahres.
+eines Kalenderjahres oder im Falle eines rückkaufsfähigen Versicherungsvertrags oder eines Rentenversicherungsvertrags dem Wert am letzten Tag
+eines Kalenderjahres oder am letzten Jahrestag des Vertragsabschlusses.
 
 3.
 
@@ -731,9 +745,27 @@ C. Als Alternative zu dem in den einzelnen Abschnitten dieses Anhangs I beschrie
 Ermittlung, ob ein Konto ein US-Konto oder ein von einem nichtteilnehmenden
 Finanzinstitut gehaltenes Konto ist, auf das in den anwendbaren Ausführungsbestimmungen des US-Finanzministeriums beschriebene Verfahren stützen, mit der
 Ausnahme, dass ein Konto, das nach dem in den entsprechenden Ausführungsbestimmungen des US-Finanzministeriums als von einem unkooperativen Kontoinhaber gehalten gilt, für Zwecke dieses Abkommens als US-Konto zu behandeln ist.
-Hat ein rapportierendes schweizerisches Finanzinstitut für die Anwendung des in
-den entsprechenden Ausführungsbestimmungen des US-Finanzministeriums festgelegten Verfahrens optiert, muss es dieses Verfahren auch in den nachfolgenden
-Jahren konsequent anwenden, es sei denn, die einschlägigen Ausführungsbestimmungen des US-Finanzministeriums seien in wesentlichen Punkten geändert worden.
+Rapportierende schweizerische Finanzinstitute können diese Wahlmöglichkeit
+gesondert für jeden Abschnitt dieses Anhangs I entweder für alle massgebenden
+Finanzkonten in Anspruch nehmen oder aber gesondert für eine klar abgegrenzte
+Gruppe solcher Konten (beispielsweise nach einem Geschäftszweig oder dem Ort,
+an dem das Konto geführt wird). Sofern in einem FFI-Vertrag nicht anders bestimmt, muss ein rapportierendes schweizerisches Finanzinstitut, das in Bezug auf
+eine Gruppe von Konten für die Anwendung der in den einschlägigen Ausführungsbestimmungen des US-Finanzministeriums festgelegten Verfahren optiert hat, dieses
+15
+
+Berichtigung gemäss Notenaustausch vom 25. Sept. 2014/7. Januar 2015 (AS 2015 421).
+Bereinigt gemäss US-Notifizierung vom 27. März 2015, anwendbar seit 19. Aug. 2014
+(AS 2016 1013).
+
+17
+
+0.672.933.63
+
+Doppelbesteuerung
+
+Verfahren auch in den nachfolgenden Jahren konsequent anwenden, es sei denn, die
+einschlägigen Ausführungsbestimmungen des US-Finanzministeriums seien in
+wesentlichen Punkten geändert worden.
 
 II.
 
@@ -743,23 +775,24 @@ Die folgenden Regeln und Verfahrensbestimmungen gelten für die Identifikation
 von US-Konten unter den vorbestehenden, von natürlichen Personen gehaltenen
 Konten («vorbestehende Individualkonten»).
 
-16
-
-Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
-Abk. mit den Vereinigten Staaten
-
-0.672.933.63
-
-A. Nicht zu überprüfende, zu identifizierende oder zu meldende Konten
+A. Nicht zu überprüfende, zu identifizierende oder zu meldende
+Konten
 Soweit das rapportierende schweizerische Finanzinstitut nichts anderes vorzieht,
-müssen folgende Konten nicht überprüft, identifiziert oder als US-Konten gemeldet
-werden:
-1.10 Vorbestehende Individualkonten, die am 30. Juni 2014 einen Saldo von
+entweder für alle vorbestehenden Individualkonten oder gesondert für eine klar
+abgegrenzte Gruppe solcher Konten, müssen folgende Konten nicht überprüft,
+identifiziert oder als US-Konten gemeldet werden:
+1.16 Vorbestehende Individualkonten, die am 30. Juni 2014 einen Saldo von
 nicht mehr als USD 50 000 aufweisen. Unterabsatz E (2) dieses Abschnitts
 bleibt vorbehalten.
-2.11 Vorbestehende Individualkonten, die rückkaufsfähige Versicherungsverträge oder Rentenversicherungsverträge sind und die am 30. Juni 2014 einen
+2.17 Vorbestehende Individualkonten, die rückkaufsfähige Versicherungsverträge oder Rentenversicherungsverträge sind und die am 30. Juni 2014 einen
 Saldo oder Wert von USD 250 000 oder weniger aufweisen. Unterabsatz E
 (2) dieses Abschnitts bleibt vorbehalten.
+
+16
+17
+
+18
+
 3.
 
 Vorbestehende Individualkonten, die rückkaufsfähige Versicherungsverträge
@@ -773,18 +806,22 @@ ansässigen Personen gehalten werden, eine Meldung oder einen Quellensteuerabzug
 
 Einlagenkonten mit einem Saldo oder Wert von USD 50 000 oder weniger.
 
-B. Überprüfungsverfahren in Bezug auf vorbestehende Individualkonten mit
-einem Saldo oder Wert per 30. Juni 2014 von mehr als USD 50 000
-(USD 250 000 für rückkaufsfähige Versicherungsverträge und Rentenversicherungsverträge), aber weniger als USD 1 000 000 («Konten mit niedrigerem
-Wert»)12
+Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
+Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
+
+Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
+Abk. mit den Vereinigten Staaten
+
+0.672.933.63
+
+B. Überprüfungsverfahren in Bezug auf vorbestehende
+Individualkonten mit einem Saldo oder Wert per 30. Juni 2014 von
+mehr als USD 50 000 (USD 250 000 für rückkaufsfähige
+Versicherungsverträge und Rentenversicherungsverträge), aber
+weniger als USD 1 000 000 («Konten mit niedrigerem Wert»)18
 1. Elektronischer Datensuchlauf. Das rapportierende schweizerische Finanzinstitut
 muss die von ihm gehaltenen elektronisch durchsuchbaren Daten auf jedes der
 folgenden US-Indizien überprüfen:
-
-10
-11
-12
-
 a.
 
 Identifikation des Kontoinhabers als US-Staatsbürger oder als in den Vereinigten Staaten ansässige Person;
@@ -804,15 +841,6 @@ gegenwärtige US-Telefonnummer;
 e.
 
 ein Dauerauftrag für die Überweisung von Geldern auf ein in den Vereinigten Staaten geführtes Konto;
-Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
-Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
-Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
-
-17
-
-0.672.933.63
-
-Doppelbesteuerung
 
 f.
 
@@ -822,7 +850,7 @@ g.
 
 ein «per-Adresse»-Domizil oder eine Banklagernd-Adresse, welche die einzige Adresse ist, über die das rapportierende schweizerische Finanzinstitut
 für den Kontoinhaber verfügt. Bei einem vorbestehenden Individualkonto
-mit niedrigerem Wert gilt ein «per-Adresse»-Domizil ausserhalb der Vereinigten Staaten nicht als US-Indiz.
+mit niedrigerem Wert gilt ein «per-Adresse»-Domizil ausserhalb der Vereinigten Staaten oder eine Banklagernd-Adresse nicht als US-Indiz.
 
 2. Ergibt der elektronische Datensuchlauf keines der in Unterabsatz B (1) dieses
 Abschnitts genannten US-Indizien, sind bis zum Eintritt von in Unterabsatz C (2)
@@ -836,18 +864,26 @@ genannten Unterabsatz auf das Konto zutrifft.
 4. Auch wenn nach Unterabsatz B (1) dieses Abschnitts US-Indizien gefunden
 werden, muss ein rapportierendes schweizerisches Finanzinstitut ein Konto in den
 nachstehenden Fällen nicht als US-Konto behandeln:
+a.
 
 18
-
-a.
 
 wenn die Kundeninformationen einen unzweideutigen Hinweis auf einen
 Geburtsort in den Vereinigten Staaten enthalten, sofern das rapportierende
 schweizerische Finanzinstitut folgende Unterlagen beschafft oder früher
 überprüft hat und besitzt:
+Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
+
+19
+
+0.672.933.63
+
+Doppelbesteuerung
+
 (1) eine Eigenerklärung, wonach der Kontoinhaber weder US-Staatsbürger
 ist noch seinen steuerlichen Wohnsitz in den Vereinigten Staaten hat
-(auf einem IRS-Formular W-8 oder einem ähnlichen vereinbarten Formular),
+(kann auf einem IRS-Formular W-8 oder einem ähnlichen vereinbarten
+Formular erfolgen),
 (2) einen nichtamerikanischen Pass oder einen anderen behördlich ausgestellten Ausweis, der beweist, dass der Kontoinhaber die Staatsbürgerschaft oder Staatsangehörigkeit eines anderen Staats als der Vereinigten
 Staaten besitzt, und
 (3) eine Kopie der Bescheinigung über den Verlust der Staatsbürgerschaft
@@ -855,19 +891,19 @@ der Vereinigten Staaten oder eine nachvollziehbare Erklärung für:
 (a) den Grund, weshalb der Kontoinhaber trotz Aufgabe der USStaatsbürgerschaft keine solche Bescheinigung besitzt; oder
 (b) den Grund, weshalb der Kontoinhaber bei Geburt die US-Staatsbürgerschaft nicht erhielt;
 
+20
+
 b.
 
-wenn die Kundeninformationen des Kontoinhabers eine gegenwärtige Postoder Wohnadresse in den Vereinigten Staaten oder als einzige Telefonnummer im Zusammenhang mit den Konto eine oder mehrere US-Telefonnummern enthalten, sofern das rapportierende schweizerische Finanzinstitut folgende Unterlagen beschafft oder früher überprüft hat und besitzt:
-
-Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
-Abk. mit den Vereinigten Staaten
-
-0.672.933.63
-
+wenn die Kundeninformationen des Kontoinhabers eine gegenwärtige Postoder Wohnadresse in den Vereinigten Staaten oder als einzige Telefonnummer im Zusammenhang mit den Konto eine oder mehrere US-Telefonnummern enthalten, sofern das rapportierende schweizerische Finanzinstitut
+folgende Unterlagen beschafft oder früher überprüft hat und besitzt:
 (1) eine Eigenerklärung, wonach der Kontoinhaber weder US-Staatsbürger
 ist noch seinen steuerlichen Wohnsitz in den Vereinigten Staaten hat
-(auf einem IRS-Formular W-8 oder einem ähnlichen vereinbarten Formular), und
-(2) einen nichtamerikanischen Pass oder einen anderen behördlich ausgestellten Ausweis, der beweist, dass der Kontoinhaber die Staatsangehörigkeit eines anderen Staats als der Vereinigten Staaten besitzt;
+(kann auf einem IRS-Formular W-8 oder einem ähnlichen vereinbarten
+Formular erfolgen), und
+(2) einen Urkundenbeweis gemäss Absatz VI. D dieses Anhangs I, der den
+Nicht-US-Status des Kontoinhabers belegt;
+
 c.
 
 wenn die Kundeninformationen bestehende Instruktionen, Gelder auf ein in
@@ -875,7 +911,8 @@ den Vereinigten Staaten geführtes Konto zu überweisen, enthalten, sofern
 das rapportierende schweizerische Finanzinstitut folgende Unterlagen beschafft oder früher überprüft hat und besitzt:
 (1) eine Eigenerklärung, wonach der Kontoinhaber weder US-Staatsbürger
 ist noch seinen steuerlichen Wohnsitz in den Vereinigten Staaten hat
-(auf einem IRS-Formular W-8 oder einem ähnlichen vereinbarten Formular), und
+(kann auf einem IRS-Formular W-8 oder einem ähnlichen vereinbarten
+Formular erfolgen), und
 (2) einen urkundlichen Beweis gemäss Absatz VI. D dieses Anhangs I, der
 den nichtamerikanischen Status des Kontoinhabers belegt;
 
@@ -886,39 +923,37 @@ mit US-Adresse, ein «per-Adresse»-Domizil oder eine Banklagernd-Adresse
 als einzige identifizierte Adresse des Kontoinhabers, oder eine oder mehrere
 US-Telefonnummern (neben einer mit dem Konto verbundenen nichtamerikanischen Telefonnummer) enthalten, sofern das rapportierende schweizerische Finanzinstitut folgende Unterlagen erhält oder früher überprüft hat und
 besitzt:
+
+Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
+Abk. mit den Vereinigten Staaten
+
+0.672.933.63
+
 (1) eine Eigenerklärung, wonach der Kontoinhaber weder US-Staatsbürger
 ist noch seinen steuerlichen Wohnsitz in den Vereinigten Staaten hat
-(auf einem IRS-Formular W-8 oder einem ähnlichen vereinbarten Formular), oder
+(kann auf einem IRS-Formular W-8 oder einem ähnlichen vereinbarten
+Formular erfolgen), oder
 (2) einen urkundlichen Beweis gemäss Absatz VI. D dieses Anhangs I, der
 den nichtamerikanischen Status des Kontoinhabers belegt.
 
 C. Zusätzliche Verfahrensbestimmungen betreffend vorbestehende
 Individualkonten mit niedrigerem Wert
-1.13 Die Überprüfung vorbestehender Individualkonten mit niedrigerem Wert auf
+1.19 Die Überprüfung vorbestehender Individualkonten mit niedrigerem Wert auf
 US-Indizien muss bis zum 30. Juni 2016 abgeschlossen sein.
 2. Ändern sich bei einem vorbestehenden Individualkonto mit niedrigerem Wert die
 Umstände in einer Weise, dass ein oder mehrere der in Unterabsatz B (1) dieses
 Abschnitts umschriebenen US-Indizien dem Konto zuzuordnen sind, muss das
 rapportierende schweizerische Finanzinstitut das Konto als US-Konto behandeln,
 ausser wenn Unterabsatz B (4) dieses Abschnitts Anwendung findet.
-
-13
-
-Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
-
-19
-
-0.672.933.63
-
-Doppelbesteuerung
-
 3. Jedes vorbestehende Individualkonto, mit Ausnahme eines Depositenkontos im
 Sinne von Unterabsatz A (4) dieses Abschnitts, das nach diesem Abschnitt als
 US-Konto identifiziert worden ist, gilt in allen nachfolgenden Jahren als US-Konto,
 es sei denn, der Kontoinhaber ist nicht länger eine spezifizierte US-Person.
-D. Erweitertes Überprüfungsverfahren für vorbestehende Individualkonten
-mit einem Saldo von mehr als USD 1 000 000 per 30. Juni 2014 oder per
-31. Dezember eines Folgejahres («Konten mit hohem Wert»)14
+
+D. Erweitertes Überprüfungsverfahren für vorbestehende
+Individualkonten mit einem Saldo von mehr als USD 1 000 000 per 30.
+Juni 2014 oder per 31. Dezember eines Folgejahres («Konten mit
+hohem Wert»)20
 1. Elektronischer Datensuchlauf. Das rapportierende schweizerische Finanzinstitut
 muss die von ihm gehaltenen elektronisch durchsuchbaren Daten auf jedes der in
 Unterabsatz B (1) dieses Abschnitts umschriebenen US-Indizien überprüfen.
@@ -930,8 +965,20 @@ muss das rapportierende schweizerische Finanzinstitut auch die bestehende Kunden
 auf die in Unterabsatz B (1) dieses Abschnitts umschriebenen US-Indizien überprüfen:
 a.
 
+19
+20
+
 die neuesten urkundlichen Belege, die im Zusammenhang mit dem Konto
 erhoben worden sind;
+
+Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
+Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
+
+21
+
+0.672.933.63
+
+Doppelbesteuerung
 
 b.
 
@@ -953,11 +1000,6 @@ jeden gegenwärtig in Kraft stehenden Dauerauftrag betreffend die Überweisung v
 3. Ausnahmen, wenn die Datenbestände genügend Informationen enthalten. Ein
 rapportierendes schweizerisches Finanzinstitut ist nicht verpflichtet, gemäss Unterabsatz D (2) dieses Abschnitts physische Unterlagen zu durchsuchen, wenn ihre
 elektronischen Datenbestände folgende Angaben enthalten:
-
-14
-
-20
-
 a.
 
 die Nationalität oder die Ansässigkeit des Kontoinhabers;
@@ -975,16 +1017,8 @@ d.
 
 ob ein Dauerauftrag für die Überweisung von Geldern auf ein anderes Konto
 (einschliesslich auf ein Konto bei einer anderen Filiale des rapportierenden
+schweizerischen Finanzinstituts oder bei einem anderen Finanzinstitut) besteht;
 
-Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
-
-Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
-Abk. mit den Vereinigten Staaten
-
-0.672.933.63
-
-schweizerischen Finanzinstituts oder bei einem anderen Finanzinstitut)
-besteht;
 e.
 
 ob für den Kontoinhaber gegenwärtig ein «per-Adresse»-Domizil oder eine
@@ -999,9 +1033,11 @@ Zusätzlich zum elektronischen Datensuchlauf und zur Durchsuchung physischer
 Unterlagen müssen rapportierende schweizerische Finanzinstitute ein als Konto mit
 hohem Wert dem Kundenverantwortlichen zugewiesenes Konto (einschliesslich
 weiterer mit einem solchen Konto zusammengerechneter Konten) als US-Konto
-behandeln, wenn der Kundenverantwortliche tatsächliche Kenntnisse darüber
-besitzt, dass der Kontoinhaber eine spezifizierte US-Person ist.
+behandeln, wenn der Kundenverantwortliche tatsächliche Kenntnisse darüber besitzt, dass der Kontoinhaber eine spezifizierte US-Person ist.
 5. Folge der Entdeckung von US-Indizien
+
+22
+
 a.
 
 Ergibt das hiervor beschriebene erweiterte Überprüfungsverfahren für Konten mit hohem Wert keine der in Unterabsatz B (1) dieses Abschnitts aufgeführten US-Indizien und wird das Konto nicht als nach Unterabsatz D (4)
@@ -1012,41 +1048,35 @@ geänderter Umstände keine weiteren Handlungen vorzunehmen.
 b.
 
 Wird im Rahmen des hiervor beschriebenen erweiterten Überprüfungsverfahrens für Konten mit hohem Wert irgend eines der US-Indizien nach Unterabsatz B (1) dieses Abschnitts entdeckt oder hat der Eintritt geänderter
-Umstände zur Folge, dass ein oder mehrere US-Indizien dem Konto zuzuordnen sind, muss das rapportierende schweizerische Finanzinstitut das Konto als US-Konto behandeln, sofern nicht Unterabsatz B (4) dieses Abschnitts
-Anwendung findet.
+Umstände zur Folge, dass ein oder mehrere US-Indizien dem Konto zuzu-
 
+Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
+Abk. mit den Vereinigten Staaten
+
+0.672.933.63
+
+ordnen sind, muss das rapportierende schweizerische Finanzinstitut das Konto als US-Konto behandeln, sofern nicht Unterabsatz B (4) dieses Abschnitts
+Anwendung findet.
 c.
 
 Jedes vorbestehende Individualkonto, mit Ausnahme eines Depositenkontos
-im Sinne von Unterabsatz A (4) dieses Abschnitts, das nach diesem
-Abschnitt als US-Konto identifiziert worden ist, gilt in allen nachfolgenden
-Jahren als US-Konto, es sei denn, der Kontoinhaber ist nicht länger eine spezifizierte US-Person.
+im Sinne von Unterabsatz A (4) dieses Abschnitts, das nach diesem Abschnitt als US-Konto identifiziert worden ist, gilt in allen nachfolgenden Jahren als US-Konto, es sei denn, der Kontoinhaber ist nicht länger eine spezifizierte US-Person.
 
-E. Zusätzliche Verfahrensbestimmungen betreffend Konten mit hohem Wert
-1.15 Ist ein vorbestehendes Individualkonto per 30. Juni 2014 ein Konto mit hohem
+E. Zusätzliche Verfahrensbestimmungen betreffend Konten mit hohem
+Wert
+1.21 Ist ein vorbestehendes Individualkonto per 30. Juni 2014 ein Konto mit hohem
 Wert, muss das rapportierende schweizerische Finanzinstitut das in Absatz D dieses
 Abschnitts beschriebene erweiterte Überprüfungsverfahren für dieses Konto bis zum
 30. Juni 2015 abschliessen. Wird ein solches Konto aufgrund dieser Überprüfung bis
 zum 31. Dezember 2014 als US-Konto identifiziert, muss das rapportierende
 schweizerische Finanzinstitut die geforderten Informationen über das Konto betreffend das Jahr 2014 in seine erste Meldung über das Konto aufnehmen und für die
 Folgejahre jährlich melden. Wird ein solches Konto nach dem 31. Dezember 2014
-15
-
-Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
-
-21
-
-0.672.933.63
-
-Doppelbesteuerung
-
 und bis zum 30. Juni 2015 als US-Konto identifiziert, ist das schweizerische rapportierende Finanzinstitut nicht gehalten, Informationen über das Konto betreffend das
 Jahr 2014 zu melden, muss aber Informationen über das Konto in den Folgejahren
 jährlich melden.
-2.16 Ist ein vorbestehendes Individualkonto per 30. Juni 2014 kein Konto mit hohem
+2.22 Ist ein vorbestehendes Individualkonto per 30. Juni 2014 kein Konto mit hohem
 Wert, wird aber am letzten Tag eines Folgejahres zu einem Konto mit hohem Wert,
-muss das rapportierende schweizerische Finanzinstitut das in Absatz D dieses
-Abschnitts beschriebene erweiterte Überprüfungsverfahren für dieses Konto innert
+muss das rapportierende schweizerische Finanzinstitut das in Absatz D dieses Abschnitts beschriebene erweiterte Überprüfungsverfahren für dieses Konto innert
 sechs Monaten nach dem letzten Tag des Kalenderjahres, in dem das Konto ein
 Konto mit hohem Wert wurde, abschliessen. Wird ein solches Konto aufgrund dieser
 Überprüfung als US-Konto identifiziert, muss das rapportierende schweizerische
@@ -1054,18 +1084,39 @@ Finanzinstitut die geforderten Informationen über das Konto betreffend das Jahr
 dem es als US-Konto identifiziert worden ist, und die Folgejahre jährlich melden.
 3. Sobald ein rapportierendes schweizerisches Finanzinstitut das hiervor festgelegte
 erweiterte Überprüfungsverfahren für ein Konto mit hohem Wert durchführt, ist es
-nicht gehalten, dieses Verfahren erneut durchzuführen, mit Ausnahme der Erkundigung beim Kundenverantwortlichen im Sinne von Unterabsatz D (4) dieses
-Abschnitts, die für das Konto mit hohem Wert in jedem Folgejahr vorzunehmen ist.
+nicht gehalten, dieses Verfahren erneut durchzuführen, mit Ausnahme der Erkundigung beim Kundenverantwortlichen im Sinne von Unterabsatz D (4) dieses Abschnitts, die für das Konto mit hohem Wert in jedem Folgejahr vorzunehmen ist.
 4. Ändern sich bei einem Konto mit hohem Wert die Umstände in einer Weise, dass
 ein oder mehrere der in Unterabsatz B (1) dieses Abschnitts umschriebenen USIndizien dem Konto zuzuordnen sind, muss das rapportierende schweizerische
+
+21
+22
+
+Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
+Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
+
+23
+
+0.672.933.63
+
+Doppelbesteuerung
+
 Finanzinstitut das Konto als US-Konto behandeln, ausser wenn Unterabsatz B (4)
 dieses Abschnitts Anwendung findet.
 5. Ein rapportierendes schweizerisches Finanzinstitut muss Verfahren einsetzen, mit
 denen sichergestellt wird, dass ein Kundenverantwortlicher jede Änderung der
 Umstände bei einem Konto identifiziert. Wird ein Kundenverantwortlicher beispielsweise darauf hingewiesen, dass der Kontoinhaber eine neue Postadresse in den
 Vereinigten Staaten hat, hat das rapportierende schweizerische Finanzinstitut die
-neue Adresse als Änderung der Umstände zu behandeln und die erforderliche
-Dokumentation vom Kontoinhaber zu beschaffen.
+neue Adresse als Änderung der Umstände zu behandeln und die erforderliche Dokumentation vom Kontoinhaber zu beschaffen.
+
+F. Vorbestehende Individualkonten, die für bestimmte andere Zwecke
+dokumentiert wurden
+Ein rapportierendes schweizerisches Finanzinstitut, das – um seine Verpflichtungen
+aus einem Abkommen über den Status als qualifizierter Finanzintermediär («Qualified Intermediary»), ausländische Personengesellschaft mit Quellensteuerabzugsverpflichtung («withholding foreign partnership») oder ausländischer Trust mit Quellensteuerabzugsverpflichtung («withholding foreign trust») einzuhalten oder seine
+Verpflichtungen aus Chapter 61 des Internal Revenue Code zu erfüllen – zu einem
+früheren Zeitpunkt von einem Kontoinhaber Unterlagen eingeholt hat, mit denen
+dokumentiert wird, dass dieser weder US-Staatsbürger noch in den Vereinigten
+Staaten ansässig ist, ist nicht verpflichtet, das in Unterabsatz B (1) dieses Abschnitts
+beschriebene Verfahren für Konten mit niedrigerem Wert oder die in den Unterabsätzen D (1) bis D (3) beschriebenen Verfahren für Konten mit hohem Wert durchzuführen.
 
 III.
 
@@ -1073,43 +1124,42 @@ Neue Individualkonten
 
 Die nachstehenden Regeln gelten für die Identifikation von US-Konten unter den
 von natürlichen Personen gehaltenen und am oder nach dem 1. Juli 2014 eröffneten
-Konten («neue Individualkonten»).17
+Konten («neue Individualkonten»).23
 A. Nicht zu überprüfende, zu identifizierende oder zu meldende Konten. Soweit das
-rapportierende schweizerische Finanzinstitut nichts anderes vorzieht:
+rapportierende schweizerische Finanzinstitut, sei es für alle neuen Individualkonten
+oder für eine klar abgegrenzte Gruppe solcher Konten, nichts anderes vorzieht:
 1.
-
-16
-17
-
-22
 
 muss ein neues Individualkonto, das ein Depositenkonto ist, nicht überprüft,
 identifiziert oder als US-Konto gemeldet werden, es sei denn, der Saldo des
 Kontos übersteigt am Ende eines Kalenderjahres USD 50 000;
 
-Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
-Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
-
-Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
-Abk. mit den Vereinigten Staaten
-
 2.
-
-0.672.933.63
 
 muss ein neues Individualkonto, das ein rückkaufsfähiger Versicherungsvertrag ist, nicht überprüft, identifiziert oder als US-Konto gemeldet werden, es
 sei denn, der Rückkaufswert übersteigt am Ende eines Kalenderjahres USD
 50 000.
 
-B. Andere neue Individualkonten. Bei nicht in Absatz A dieses Abschnitts
-umschriebenen neuen Individualkonten muss das rapportierende schweizerische
-Finanzinstitut bei Kontoeröffnung (oder innert 90 Tagen nach Ablauf des Kalenderjahres, in dem das Konto die Voraussetzungen von Absatz A dieses Abschnitts nicht
-mehr erfüllt) eine Eigenerklärung beschaffen, die Teil der Kontoeröffnungsunterlagen sein kann und die es dem rapportierenden schweizerischen Finanzinstitut erlaubt
-zu bestimmen, ob der Kontoinhaber steuerlich in den Vereinigten Staaten ansässig
-ist (ein US-Staatsbürger gilt für diese Zwecke als steuerlich in den Vereinigten
-Staaten ansässig, selbst wenn er auch in einem anderen Staat steuerlich ansässig ist).
-Das rapportierende schweizerische Finanzinstitut muss ausserdem gestützt auf die
-im Rahmen der Kontoeröffnung beschafften Informationen, einschliesslich der im
+B. Andere neue Individualkonten. Bei nicht in Absatz A dieses Abschnitts umschriebenen neuen Individualkonten muss das rapportierende schweizerische Finan23
+
+24
+
+Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
+
+Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
+Abk. mit den Vereinigten Staaten
+
+0.672.933.63
+
+zinstitut bei Kontoeröffnung (oder innert 90 Tagen nach Ablauf des Kalenderjahres,
+in dem das Konto die Voraussetzungen von Absatz A dieses Abschnitts nicht mehr
+erfüllt) eine Eigenerklärung beschaffen, die Teil der Kontoeröffnungsunterlagen sein
+kann und die es dem rapportierenden schweizerischen Finanzinstitut erlaubt zu
+bestimmen, ob der Kontoinhaber steuerlich in den Vereinigten Staaten ansässig ist
+(ein US-Staatsbürger gilt für diese Zwecke als steuerlich in den Vereinigten Staaten
+ansässig, selbst wenn er auch in einem anderen Staat steuerlich ansässig ist). Das
+rapportierende schweizerische Finanzinstitut muss ausserdem gestützt auf die im
+Rahmen der Kontoeröffnung beschafften Informationen, einschliesslich der im
 Rahmen von AML/KYC-Verfahren beschafften Dokumentation, die Plausibilität
 einer solchen Eigenerklärung bestätigen.
 C. Ergibt die Eigenerklärung, dass der Kontoinhaber steuerlich in den USA ansässig
@@ -1133,35 +1183,30 @@ Die folgenden Regeln und Verfahrensbestimmungen gelten für die Identifikation
 von US-Konten und von Konten, die von nichtteilnehmenden Finanzinstituten
 gehalten werden unter den vorbestehenden, von Unternehmen gehaltenen Konten
 («vorbestehende Geschäftskonten»).
-A.18 Nicht zu überprüfende, zu identifizierende oder zu meldende Geschäftskonten.
-Soweit das rapportierende schweizerische Finanzinstitut nichts anderes vorzieht,
-müssen vorbestehende Geschäftskonten, die am 30. Juni 2014 einen USD 250 000
-
-18
+A. Nicht zu überprüfende, zu identifizierende oder zu meldende Geschäftskonten.
+Soweit das rapportierende schweizerische Finanzinstitut, sei es für alle vorbestehenden Geschäftskonten oder für eine klar abgegrenzte Gruppe solcher Konten, nichts
+anderes vorzieht, müssen vorbestehende Geschäftskonten, die am 30. Juni 2014
+einen USD 250 000 nicht übersteigenden Saldo aufweisen, so lange nicht überprüft,
+identifiziert oder als US-Konten gemeldet werden, bis der Saldo des Kontos USD
+1 000 000 übersteigt.
+B.24 Zu überprüfende Geschäftskonten. Vorbestehende Geschäftskonten, die am
+30. Juni 2014 einen Saldo oder einen Wert von mehr als USD 250 000 aufweisen
+und vorbestehende Geschäftskonten, deren Saldo am 30. Juni 2014 USD 250 000
+24
 
 Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
 
-23
+25
 
 0.672.933.63
 
 Doppelbesteuerung
 
-nicht übersteigenden Saldo aufweisen, so lange nicht überprüft, identifiziert oder als
-US-Konten gemeldet werden, bis der Saldo des Kontos USD 1 000 000 übersteigt.
-B.19 Zu überprüfende Geschäftskonten. Vorbestehende Geschäftskonten, die am
-30. Juni 2014 einen Saldo oder einen Wert von mehr als USD 250 000 aufweisen
-und vorbestehende Geschäftskonten, deren Saldo am 30. Juni 2014 USD 250 000
 nicht übersteigt, die aber am letzten Tag eines Folgejahres einen Saldo oder Wert
 von mehr als USD 1 000 000 aufweisen, müssen nach den Vorschriften von Absatz
 D dieses Abschnitts überprüft werden.
-C. Meldepflichtige Geschäftskonten. Von den in Absatz B dieses Abschnitts
-bezeichneten vorbestehenden Geschäftskonten müssen nur diejenigen Konten als
-US-Konten behandelt werden, die von einem oder mehreren Unternehmen, die
-spezifizierte US-Personen sind, oder von passiven NFFE mit einer oder mehreren
-beherrschenden Personen, die US-Staatsbürger oder in den Vereinigten Staaten
-ansässig sind, gehalten werden. Ausserdem sind Konten, die von nichtteilnehmenden Finanzinstituten gehalten werden, als Konten zu behandeln, für die nach einem
-FFI-Vertrag aggregierte Zahlungen gemeldet werden müssen.
+C. Meldepflichtige Geschäftskonten. Von den in Absatz B dieses Abschnitts bezeichneten vorbestehenden Geschäftskonten müssen nur diejenigen Konten als USKonten behandelt werden, die von einem oder mehreren Unternehmen, die spezifizierte US-Personen sind, oder von passiven NFFE mit einer oder mehreren beherrschenden Personen, die US-Staatsbürger oder in den Vereinigten Staaten ansässig
+sind, gehalten werden. Ausserdem sind Konten, die von nichtteilnehmenden Finanzinstituten gehalten werden, als Konten zu behandeln, für die nach einem FFIVertrag aggregierte Zahlungen gemeldet werden müssen.
 D. Überprüfungsvorschriften für die Identifikation meldepflichtiger Geschäftskonten. Für vorbestehende Geschäftskonten im Sinne von Absatz B dieses Abschnitts
 muss das rapportierende schweizerische Finanzinstitut für die Feststellung, ob das
 Konto von einer oder mehreren spezifizierten US-Personen, von passiven NFFE mit
@@ -1180,59 +1225,56 @@ b.
 
 Weisen die Informationen darauf hin, dass der Inhaber des Geschäftskontos
 eine US-Person ist, muss das rapportierende schweizerische Finanzinstitut
-das Konto als US-Konto behandeln, es sei denn, es erhalte vom Kontoinhaber eine Eigenerklärung (auf einem IRS-Formular W-8 oder W-9 oder einem
-ähnlichen vereinbarten Formular) oder es stelle aufgrund von in seinem
-Besitz befindlichen oder öffentlich zugänglichen Informationen in nachvollziehbarer Weise fest, dass der Kontoinhaber nicht eine spezifizierte
+das Konto als US-Konto behandeln, es sei denn, es erhalte vom Kontoinhaber eine Eigenerklärung (kann auf einem IRS-Formular W-8 oder W-9 oder
+einem ähnlichen vereinbarten Formular erfolgen) oder es stelle aufgrund von
+in seinem Besitz befindlichen oder öffentlich zugänglichen Informationen in
+nachvollziehbarer Weise fest, dass der Kontoinhaber nicht eine spezifizierte
 US-Person ist.
 
 2. Feststellung, ob ein nichtamerikanisches Unternehmen ein Finanzinstitut ist.
 
-19
+26
 
-24
+a.
 
-Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
+Überprüfung der für regulatorische Zwecke oder für Zwecke der Kundenbeziehung gehaltenen Unterlagen (einschliesslich Informationen, die im
+Rahmen von AML/KYC-Verfahren beschafft worden sind) zwecks Feststellung, ob die Informationen darauf hindeuten, dass der Inhaber des Geschäftskontos ein Finanzinstitut ist.
+
+b.
+
+Weisen die Informationen darauf hin, dass der Inhaber des Geschäftskontos
+ein Finanzinstitut ist, oder überprüft das rapportierende schweizerische Finanzinstitut die globale Identifikationsnummer für Finanzintermediäre des
 
 Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
 Abk. mit den Vereinigten Staaten
 
 0.672.933.63
 
-a.
-
-Überprüfung der für regulatorische Zwecke oder für Zwecke der Kundenbeziehung gehaltenen Unterlagen (einschliesslich Informationen, die im
-Rahmen von AML/KYC-Verfahren beschafft worden sind) zwecks Feststellung, ob die Informationen darauf hindeuten, dass der Inhaber des
-Geschäftskontos ein Finanzinstitut ist.
-
-b.
-
-Weisen die Informationen darauf hin, dass der Inhaber des Geschäftskontos
-ein Finanzinstitut ist, ist das Konto kein US-Konto.
-
+Kontoinhabers in der vom IRS veröffentlichten Liste der ausländischen Finanzinstitute, ist das Konto kein US-Konto.
 3. Feststellung, ob ein Finanzinstitut ein nichtteilnehmendes Finanzinstitut ist, an
 das ausgeführte Zahlungen in Übereinstimmung mit den Anforderungen eines FFIVertrags in aggregierter Form zu melden sind.
 a.
 
-Ist der Kontoinhaber ein schweizerisches Finanzinstitut oder ein Finanzinstitut einer anderen Partner-Jurisdiktion, ist unter Vorbehalt von Unterabsatz b
-dieses Absatzes hinsichtlich dieses Kontos keine weitere Überprüfung, Identifikation oder Meldung erforderlich.
+Unter Vorbehalt von Unterabsatz D (3) (b) dieses Abschnitts kann ein rapportierendes schweizerisches Finanzinstitut feststellen, dass der Kontoinhaber ein schweizerisches Finanzinstitut oder ein Finanzinstitut einer anderen
+Partner-Jurisdiktion ist, wenn das rapportierende schweizerische Finanzinstitut anhand der globalen Identifikationsnummer für Finanzintermediäre des
+Kontoinhabers in der vom IRS veröffentlichten Liste der ausländischen Finanzinstitute oder aufgrund von öffentlich verfügbaren oder im Besitz des
+rapportierenden schweizerischen Finanzinstituts befindlichen Informationen
+in nachvollziehbarer Weise feststellt, dass der Kontoinhaber einen solchen
+Status besitzt. In einem solchen Fall ist hinsichtlich dieses Kontos keine weitere Überprüfung, Identifikation oder Meldung erforderlich.
 
 b.
 
-Ein schweizerisches Finanzinstitut oder ein Finanzinstitut einer anderen
-Partner-Jurisdiktion ist als nichtteilnehmendes Finanzinstitut zu behandeln,
-wenn es gemäss Artikel 11 Absatz 2 des Abkommens als solches identifiziert wird.
+Ist der Kontoinhaber ein schweizerisches Finanzinstitut oder ein Finanzinstitut einer anderen Partner-Jurisdiktion, das vom IRS als nichtteilnehmendes
+Finanzinstitut behandelt wird, so ist das Konto kein US-Konto, jedoch müssen Zahlungen an den Kontoinhaber in Übereinstimmung mit den Anforderungen eines FFI-Vertrags gemeldet werden.
 
 c.
 
-Ist der Kontoinhaber nicht ein schweizerisches Finanzinstitut oder ein
-Finanzinstitut einer anderen Partner-Jurisdiktion, muss das rapportierende
-schweizerische Finanzinstitut das Unternehmen als nichtteilnehmendes
-Finanzinstitut, an das ausgeführte Zahlungen in Übereinstimmung mit den
-Anforderungen eines FFI-Vertrags in aggregierter Form zu melden sind,
-behandeln, es sei denn, das rapportierende schweizerische Finanzinstitut:
-(1) beschafft vom Unternehmen eine Eigenerklärung (auf einem IRSFormular W-8 oder einem ähnlichen vereinbarten Formular), wonach es
-ein zertifiziertes, als FATCA-konform erachtetes ausländisches Finanzinstitut, ein befreiter Nutzungsberechtigter oder ein ausgenommenes ausländisches Finanzinstitut nach den Definitionen dieser Begriffe
-in den Ausführungsbestimmungen des US-Finanzministeriums ist; oder
+Ist der Kontoinhaber nicht ein schweizerisches Finanzinstitut oder ein Finanzinstitut einer anderen Partner-Jurisdiktion, muss das rapportierende
+schweizerische Finanzinstitut das Unternehmen als nichtteilnehmendes Finanzinstitut, an das ausgeführte Zahlungen in Übereinstimmung mit den Anforderungen eines FFI-Vertrags in aggregierter Form zu melden sind, behandeln, es sei denn, das rapportierende schweizerische Finanzinstitut:
+(1) beschafft vom Unternehmen eine Eigenerklärung (kann auf einem IRSFormular W-8 oder einem ähnlichen vereinbarten Formular erfolgen),
+wonach es ein zertifiziertes, als FATCA-konform erachtetes ausländisches Finanzinstitut, ein befreiter Nutzungsberechtigter oder ein ausgenommenes ausländisches Finanzinstitut nach den Definitionen dieser
+Begriffe in den Ausführungsbestimmungen des US-Finanzministeriums
+ist; oder
 (2) überprüft im Falle eines teilnehmenden ausländischen Finanzinstituts
 oder eines registrierten, als FATCA-konform erachteten ausländischen
 Finanzinstituts die FATCA-Identifikationsnummer des Unternehmens
@@ -1243,55 +1285,51 @@ In Bezug auf den Inhaber eines vorbestehenden Geschäftskontos, der nicht als
 US-Person oder als Finanzinstitut identifiziert wird, muss das rapportierende
 schweizerische Finanzinstitut abklären, (i) ob das Unternehmen beherrschende
 Personen hat, (ii) ob das Unternehmen ein passiver NFFE ist, und (iii) ob eine der
-das Unternehmen beherrschenden Personen ein US-Staatsbürger ist oder seinen
-Wohnsitz in den Vereinigten Staaten hat. Für diese Bestimmung befolgt das rappor-
-
-25
+27
 
 0.672.933.63
 
 Doppelbesteuerung
 
-tierende schweizerische Finanzinstitut die Anleitung in den Unterabsätzen a bis d
+das Unternehmen beherrschenden Personen ein US-Staatsbürger ist oder seinen
+Wohnsitz in den Vereinigten Staaten hat. Für diese Bestimmung befolgt das rapportierende schweizerische Finanzinstitut die Anleitung in den Unterabsätzen a bis d
 dieses Absatzes in der aufgrund der Umstände zweckmässigsten Reihenfolge.
 a. Für die Ermittlung von das Unternehmen beherrschenden Personen kann
 sich das rapportierende schweizerische Finanzinstitut auf die im Rahmen
 von AML/KYC-Verfahren beschafften und gehaltenen Informationen abstützen.
 b. Für die Feststellung, ob ein Unternehmen ein passiver NFFE ist, muss das
-rapportierende schweizerische Finanzinstitut vom Kontoinhaber eine Eigenerklärung (auf einem IRS-Formular W-8 oder W-9 oder einem ähnlichen
-vereinbarten Formular) über dessen Status beschaffen, es sei denn, es komme aufgrund von in seinem Besitz befindlichen oder öffentlich verfügbaren
-Informationen in nachvollziehbarer Weise zum Schluss, dass das Unternehmen ein aktiver NFFE ist.
+rapportierende schweizerische Finanzinstitut vom Kontoinhaber eine Eigenerklärung (kann auf einem IRS-Formular W-8 oder W-9 oder einem ähnlichen vereinbarten Formular erfolgen) über dessen Status beschaffen, es sei
+denn, es komme aufgrund von in seinem Besitz befindlichen oder öffentlich
+verfügbaren Informationen in nachvollziehbarer Weise zum Schluss, dass
+das Unternehmen ein aktiver NFFE ist.
 c. Für die Feststellung, ob eine beherrschende Person eines passiven NFFE ein
 US-Staatsbürger oder steuerlich in den Vereinigten Staaten ansässig ist,
 kann sich das rapportierende schweizerische Finanzinstitut abstützen auf:
 (1) die im Rahmen von AML/KYC-Verfahren beschafften und gehaltenen
 Informationen im Falle eines von einem oder mehreren NFFE gehaltenen vorbestehenden Geschäftskontos, dessen Saldo USD 1 000 000
 nicht übersteigt; oder
-(2) eine Eigenerklärung (auf einem IRS-Formular W-8 oder W-9 oder
-einem ähnlichen vereinbarten Formular) des Kontoinhabers oder einer
-solchen beherrschenden Person im Falle eines von einem oder mehreren NFFE gehaltenen vorbestehenden Geschäftskontos mit einem USD
-1 000 000 übersteigenden Saldo.
+(2) eine Eigenerklärung (kann auf einem IRS-Formular W-8 oder W-9 oder
+einem ähnlichen vereinbarten Formular erfolgen) des Kontoinhabers
+oder einer solchen beherrschenden Person im Falle eines von einem oder mehreren NFFE gehaltenen vorbestehenden Geschäftskontos mit
+einem USD 1 000 000 übersteigenden Saldo.
 d. Ist eine Person, die einen passiven NFFE beherrscht, ein US-Staatsbürger
 oder in den Vereinigten Staaten ansässig, ist das Konto als US-Konto zu behandeln.
 E. Zeitrahmen für die Durchführung der Überprüfung und zusätzliche Verfahrensbestimmungen betreffend vorbestehende Geschäftskonten
-1.20 Die Überprüfung vorbestehender Geschäftskonten, die per 30. Juni 2014
-einen Saldo oder Wert von mehr als USD 250 000 aufweisen, ist bis zum
+1.25 Die Überprüfung vorbestehender Geschäftskonten, die per 30. Juni 2014 einen Saldo oder Wert von mehr als USD 250 000 aufweisen, ist bis zum
 30. Juni 2016 abzuschliessen.
-2.21 Die Überprüfung vorbestehender Geschäftskonten, deren Saldo oder
+2.26 Die Überprüfung vorbestehender Geschäftskonten, deren Saldo oder
 Wert per 30. Juni 2014 weniger als USD 250 000 beträgt, aber am
 31. Dezember eines Folgejahres USD 1 000 000 übersteigt, ist innert sechs
 Monaten nach Ablauf des Kalenderjahres, in dem der Saldo des Kontos
 USD 1 000 000 übersteigt, abzuschliessen.
 3.
 
-20
-21
-
+25
 26
 
-Ändern sich bei einem vorbestehenden Geschäftskonto die Umstände dergestalt, dass das rapportierende schweizerische Finanzinstitut weiss oder
-annehmen muss, dass die Eigenerklärung oder andere Kontounterlagen
-unrichtig oder unzuverlässig sind, muss das rapportierende schweizerische
+28
+
+Ändern sich bei einem vorbestehenden Geschäftskonto die Umstände dergestalt, dass das rapportierende schweizerische Finanzinstitut weiss oder an-
 
 Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
 Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
@@ -1301,32 +1339,46 @@ Abk. mit den Vereinigten Staaten
 
 0.672.933.63
 
-Finanzinstitut den Status des Kontos nach dem Verfahren gemäss Absatz D
-dieses Abschnitts neu bestimmen.
+nehmen muss, dass die Eigenerklärung oder andere Kontounterlagen unrichtig oder unzuverlässig sind, muss das rapportierende schweizerische Finanzinstitut den Status des Kontos nach dem Verfahren gemäss Absatz D dieses
+Abschnitts neu bestimmen.
 
 V.
 
 Neue Geschäftskonten
 
 Die nachstehenden Regeln gelten für von Unternehmen gehaltene und am oder nach
-dem 1. Juli 2014 eröffnete Konten («neue Geschäftskonten»).22
-A.23 Das rapportierende schweizerische Finanzinstitut muss bestimmen, ob der
-Kontoinhaber (i) eine spezifizierte US-Person, (ii) ein schweizerisches Finanzinstitut
-oder ein Finanzinstitut einer anderen Partner-Jurisdiktion, (iii) ein teilnehmendes
-ausländisches Finanzinstitut, ein als FATCA-konform erachtetes ausländisches
-Finanzinstitut, ein befreiter Nutzungsberechtigter oder ein ausgenommenes ausländisches Finanzinstitut nach den Definitionen dieser Begriffe in den Ausführungsbestimmungen des US-Finanzministeriums oder (iv) ein aktiver NFFE oder ein passiver NFFE ist.
-B. Ein rapportierendes schweizerisches Finanzinstitut kann bestimmen, dass der
-Kontoinhaber ein aktiver NFFE, ein schweizerisches Finanzinstitut oder ein Finanzinstitut einer anderen Partner-Jurisdiktion ist, wenn es aufgrund von öffentlich
-verfügbaren oder in seinem Besitz befindlichen Informationen in nachvollziehbarer
-Weise zum Schluss kommt, dass das Unternehmen einen solchen Status besitzt.
+dem 1. Juli 2014 eröffnete Konten («neue Geschäftskonten»).27
+A. Nicht zu überprüfende, zu identifizierende oder zu meldende Geschäftskonten.
+Soweit das rapportierende schweizerische Finanzinstitut, sei es für alle neuen Geschäftskonten oder für eine klar abgegrenzte Gruppe solcher Konten, keine andere
+Wahl trifft, müssen als neue Geschäftskonten behandelte Kreditkartenkonten oder
+revolvierende Kreditfazilitäten nicht überprüft, identifiziert oder als US-Konten
+gemeldet werden, sofern das rapportierende schweizerische Finanzinstitut, von dem
+das betreffende Konto geführt wird, Richtlinien und Verfahren umgesetzt hat, die
+verhindern, dass der dem Kontoinhaber geschuldete Kontosaldo USD 50 000 überschreitet.
+B. 1.
+
+Ein rapportierendes schweizerisches Finanzinstitut kann bestimmen, dass
+der Kontoinhaber ein aktiver NFFE, ein schweizerisches Finanzinstitut oder
+ein Finanzinstitut einer anderen Partner-Jurisdiktion ist, wenn es aufgrund
+der globalen Identifikationsnummer für Finanzintermediäre oder von anderen öffentlich verfügbaren oder in seinem Besitz befindlichen Informationen
+in nachvollziehbarer Weise zum Schluss kommt, dass das Unternehmen einen solchen Status besitzt.
+
+2.
+
+Ist der Kontoinhaber ein schweizerisches Finanzinstitut oder ein Finanzinstitut einer anderen Partner-Jurisdiktion, das vom IRS als nichtteilnehmendes
+Finanzinstitut behandelt wird, dann ist das Konto kein US-Konto, jedoch
+müssen Zahlungen an den Kontoinhaber in Übereinstimmung mit den Anforderungen eines FFI-Vertrags gemeldet werden.
+
 C. In allen anderen Fällen muss das rapportierende schweizerische Finanzinstitut
 vom Kontoinhaber eine Eigenerklärung über seinen Status einholen.
-1. Ist der Inhaber des Geschäftskontos eine spezifizierte US-Person, muss
+
+27
+
+1.
+
+Ist der Inhaber des Geschäftskontos eine spezifizierte US-Person, muss
 das rapportierende schweizerische Finanzinstitut das Konto als US-Konto
 behandeln.
-
-22
-23
 
 2.
 
@@ -1334,38 +1386,33 @@ Ist der Inhaber des Geschäftskontos ein passiver NFFE, muss das rapportierende 
 für AML/KYC-Verfahren geltenden Bestimmungen identifizieren und muss
 gestützt auf eine Eigenerklärung des Kontoinhabers oder einer solchen Person feststellen, ob eine dieser Personen ein US-Staatsbürger oder in den
 Vereinigten Staaten ansässig ist. Ist eine solche Person ein US-Staatsbürger
-oder in den Vereinigten Staaten ansässig, ist das Konto als US-Konto zu
-behandeln.
-
-3.
-
-Ist der Inhaber des Geschäftskontos (i) eine US-Person, die nicht eine spezifizierte US-Person ist, (ii) vorbehaltlich von Unterabsatz C (4) dieses
-Abschnitts ein schweizerisches Finanzinstitut oder ein Finanzinstitut einer
-anderen Partner-Jurisdiktion, (iii) ein teilnehmendes ausländisches Finanzinstitut, ein als FATCA-konform erachtetes ausländisches Finanzinstitut, ein
-befreiter Nutzungsberechtigter oder ein ausgenommenes ausländisches
-Finanzinstitut nach den Definitionen dieser Begriffe in den Ausführungsbestimmungen des US-Finanzministeriums, (iv) ein aktiver NFFE oder (v) ein
 
 Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
-Fassung gemäss Notenaustausch vom 10. Juni 2013/21. Mai 2014.
 
-27
+29
 
 0.672.933.63
 
 Doppelbesteuerung
 
+oder in den Vereinigten Staaten ansässig, ist das Konto als US-Konto zu behandeln.
+3.
+
+Ist der Inhaber des Geschäftskontos (i) eine US-Person, die nicht eine spezifizierte US-Person ist, (ii) vorbehaltlich von Unterabsatz C (4) dieses Abschnitts ein schweizerisches Finanzinstitut oder ein Finanzinstitut einer anderen Partner-Jurisdiktion, (iii) ein teilnehmendes ausländisches Finanzinstitut, ein als FATCA-konform erachtetes ausländisches Finanzinstitut, ein
+befreiter Nutzungsberechtigter oder ein ausgenommenes ausländisches Finanzinstitut nach den Definitionen dieser Begriffe in den Ausführungsbestimmungen des US-Finanzministeriums, (iv) ein aktiver NFFE oder (v) ein
 passiver NFFE, dessen beherrschende Personen weder US-Staatsbürger noch
 in den Vereinigten Staaten ansässig sind, ist das Konto kein US-Konto und
 besteht in Bezug auf das Konto keine Meldepflicht.
-4.
 
-VI.
+4.
 
 Ist der Inhaber des Geschäftskontos ein nichtteilnehmendes Finanzinstitut
 (einschliesslich eines schweizerischen Finanzinstituts oder eines Finanzinstituts einer anderen Partner-Jurisdiktion, das vom IRS gemäss Artikel 11
 Absatz 2 des Abkommens als nichtteilnehmendes Finanzinstitut identifiziert
 worden ist), ist das Konto kein US-Konto, doch unterliegen Zahlungen an
 den Kontoinhaber der in einem FFI-Vertrag vorgeschriebenen Meldung.
+
+VI.
 
 Besondere Vorschriften und Begriffsbestimmungen
 
@@ -1377,7 +1424,7 @@ oder die Urkundenbeweise unrichtig oder unzuverlässig sind.
 B. Begriffsbestimmungen. Die nachstehenden Begriffsbestimmungen finden für die
 Zwecke dieses Anhangs I Anwendung.
 
-28
+30
 
 1.
 
@@ -1390,9 +1437,14 @@ das rapportierende schweizerische Finanzinstitut unterliegt.
 2.
 
 NFFE. Ein «NFFE» (Non-Financial Foreign Entity) bedeutet ein nichtamerikanisches Unternehmen, das kein ausländisches Finanzinstitut nach der
-Definition in den anwendbaren Ausführungsbestimmungen des US-Finanzministeriums ist und schliesst auch ein nichtamerikanisches Unternehmen
-ein, das nach schweizerischem Recht oder nach dem Recht einer anderen
-Partner-Jurisdiktion errichtet worden ist und kein Finanzinstitut ist.
+Definition in den anwendbaren Ausführungsbestimmungen des US-Finanzministeriums ist oder bei dem es sich um ein Unternehmen gemäss der Beschreibung in Unterabsatz B (4) (j) dieses Abschnitts handelt, und schliesst
+auch ein nichtamerikanisches Unternehmen ein, das nach schweizerischem
+Recht oder nach dem Recht einer anderen Partner-Jurisdiktion errichtet worden ist und kein Finanzinstitut ist.
+
+Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
+Abk. mit den Vereinigten Staaten
+
+0.672.933.63
 
 3.
 
@@ -1405,37 +1457,15 @@ Aktiver NFFE. Ein «aktiver NFFE» bedeutet jeder NFFE, der eines der folgenden 
 a. weniger als 50 Prozent der Bruttoeinkünfte des NFFE im vorangegangenen Kalenderjahr oder einer anderen geeigneten Abrechnungsperiode sind passive Einkünfte und weniger als 50 Prozent der Vermögenswerte, die vom NFFE im vorangegangenen Kalenderjahr oder einer
 anderen geeigneten Abrechnungsperiode gehalten wurden, sind Vermögenswerte, die passive Einkünfte abwerfen oder zur Erzielung passiver
 Einkünfte gehalten werden;
-
-Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
-Abk. mit den Vereinigten Staaten
-
-b.
-
-c.
-d.
-
-e.
-
-f.
-
-g.
-
-h.
-
-i.
-
-0.672.933.63
-
-die Aktien des NFFE werden regelmässig an einer etablierten Wertpapierbörse gehandelt oder der NFFE ist ein mit einem Unternehmen,
+b. die Aktien des NFFE werden regelmässig an einer etablierten Wertpapierbörse gehandelt oder der NFFE ist ein mit einem Unternehmen,
 dessen Aktien an einer etablierten Wertpapierbörse gehandelt werden,
 verbundenes Unternehmen;
-der NFFE ist in einem US-Territorium errichtet und alle Eigentümer
-des Zahlungsempfängers sind tatsächlich in diesem US-Territorium
-ansässig;
-der NFFE ist eine nichtamerikanische Regierung, eine Regierung eines
-US-Territoriums, eine internationale Organisation, eine nichtamerikanische Zentralbank oder ein Unternehmen, das vollständig von einer oder
-mehreren dieser Einrichtungen beherrscht wird;
-die Tätigkeiten des NFFE bestehen im Wesentlichen aus dem Halten
+c. der NFFE ist in einem US-Territorium errichtet und alle Eigentümer
+des Zahlungsempfängers sind tatsächlich in diesem US-Territorium ansässig;
+d. der NFFE ist eine nichtamerikanische Regierung, eine Gebietskörperschaft einer solchen Regierung (wozu auch Kantone, Provinzen, Bezirke oder Gemeinden zählen) oder eine öffentliche Einrichtung, die die
+Funktion einer solchen Regierung oder Gebietskörperschaft wahrnimmt, eine Regierung eines US-Territoriums, eine internationale Organisation, eine nichtamerikanische Zentralbank oder ein Unternehmen,
+das vollständig von einer oder mehreren dieser Einrichtungen beherrscht wird;
+e. die Tätigkeiten des NFFE bestehen im Wesentlichen aus dem Halten
 der ausstehenden Aktien oder eines Teils der ausstehenden Aktien eines
 oder mehrerer Tochterunternehmen, deren Geschäftstätigkeit nicht diejenige eines Finanzinstituts ist, und aus der Finanzierung von und der
 Erbringung von Dienstleistungen für solche Tochterunternehmen. Ein
@@ -1445,8 +1475,23 @@ fremdfinanzierte Übernahmen oder als sonstiges Anlagevehikel, dessen
 Zweck es ist, Gesellschaften zu übernehmen oder zu gründen und dann
 die Beteiligungen an solchen Gesellschaften als Vermögenswerte für
 Anlagezwecke zu halten;
-der NFFE war in den letzten fünf Jahren kein Finanzinstitut und ist daran, seine Aktiven zu veräussern oder sich umzustrukturieren mit dem
+f. der NFFE war in den letzten fünf Jahren kein Finanzinstitut und ist daran, seine Aktiven zu veräussern oder sich umzustrukturieren mit dem
 Ziel, eine Geschäftstätigkeit anderer Art als diejenige eines Finanzinstituts weiterzuführen oder wieder aufzunehmen;
+
+31
+
+0.672.933.63
+g.
+
+h.
+
+i.
+j.
+
+32
+
+Doppelbesteuerung
+
 der NFFE ist hauptsächlich beschäftigt mit der Finanzierung und mit
 Deckungsgeschäften mit oder für verbundene Unternehmen, die nicht
 Finanzinstitute sind, und erbringt keine solchen Leistungen für nicht
@@ -1456,19 +1501,16 @@ Vergangenheit keine Geschäftstätigkeit ausgeübt, investiert aber Mittel
 in Vermögenswerte im Hinblick auf die Ausübung einer Geschäftstätigkeit anderer Art als diejenige eines Finanzinstituts; nach Ablauf einer
 Frist von 24 Monaten seit seiner Errichtung erfüllt der NFFE diese
 Ausnahmebestimmung indessen nicht mehr; oder
+der NFFE ist ein excepted NFFE im Sinne der einschlägigen Ausführungsbestimmungen des US-Finanzministeriums;
 der NFFE erfüllt alle nachstehenden Bedingungen:
 (i) Der NFFE ist im Staat, in dem er ansässig ist, ausschliesslich für
-religiöse, gemeinnützige, wissenschaftliche, künstlerische, kulturelle oder erzieherische Zwecke errichtet worden,
+religiöse, gemeinnützige, wissenschaftliche, künstlerische, kulturelle, sportliche oder erzieherische Zwecke errichtet worden; oder
+der NFFE ist in der Jurisdiktion, in der er ansässig ist, als eine Berufsorganisation, ein Unternehmerverband, eine Handelskammer,
+eine Gewerkschaftsorganisation, eine Landwirtschafts- oder Gartenbauorganisation, ein Bürgerverband oder eine ausschliesslich
+wohltätigen Zwecken gewidmete Organisation errichtet und tätig,
 (ii) er ist im Staat, in dem er ansässig ist, von der Einkommensbesteuerung befreit,
-29
-
-0.672.933.63
-
-Doppelbesteuerung
-
 (iii) er hat keine Anteilsinhaber oder Mitglieder, die Eigentums- oder
-Nutzungsrechte an seinen Einkünften oder Vermögenswerten
-haben,
+Nutzungsrechte an seinen Einkünften oder Vermögenswerten haben,
 (iv) das anwendbare Recht des Staats, in dem das Unternehmen ansässig ist oder die Gründungsdokumente des Unternehmens schliessen eine Zuweisung von Einkünften oder Vermögenswerten des
 Unternehmens an Private oder an nicht gemeinnützige Unternehmen oder eine Verwendung zu deren Gunsten aus, ausser sie stehe
 im Zusammenhang mit der gemeinnützigen Tätigkeit des Unternehmens oder es handle sich um die Zahlung einer angemessenen
@@ -1476,13 +1518,14 @@ Vergütung für geleistete Dienste oder eines marktgerechten Preises für vom Un
 (v) das anwendbare Recht des Staats, in dem das Unternehmen ansässig ist, oder die Gründungsdokumente des Unternehmens verlangen im Falle der Liquidation oder Auflösung des Unternehmens,
 dass die Gesamtheit seiner Vermögenswerte an eine Regierungsstelle oder an eine andere gemeinnützige Organisation verteilt
 werden oder der Regierung des Staats, in dem das Unternehmen
-ansässig ist, oder einer seiner politischen Unterabteilungen
-anheimfallen.
-C. Zusammenrechnung der Saldi von Konten und Regeln
-für die Währungsumrechnung
+ansässig ist, oder einer seiner politischen Unterabteilungen anheimfallen.
 
-30
+Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
+Abk. mit den Vereinigten Staaten
 
+0.672.933.63
+
+C. Zusammenrechnung der Saldi von Konten und Regeln für die Währungsumrechnung
 1.
 
 Zusammenrechnung von Individualkonten. Für die Ermittlung des gesamten
@@ -1507,17 +1550,11 @@ Saldi der Konten zulassen.
 3.
 
 Besondere, für Kundenverantwortliche anzuwendende Zusammenrechnungsregel. Für die Ermittlung des gesamten Saldos oder Wertes der von einer
-
-Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
-Abk. mit den Vereinigten Staaten
-
-0.672.933.63
-
 Person gehaltenen Konten für Zwecke der Feststellung, ob ein Konto ein
-Konto mit hohem Wert ist, ist das rapportierende schweizerische Finanzinstitut überdies verpflichtet, in den Fällen, in denen ein Kundenverantwortlicher weiss oder annehmen muss, dass sie unmittelbar oder mittelbar im
-Besitz derselben Person sind, von derselben Person beherrscht werden oder
+Konto mit hohem Wert ist, ist das rapportierende schweizerische Finanzinstitut überdies verpflichtet, in den Fällen, in denen ein Kundenverantwortlicher weiss oder annehmen muss, dass sie unmittelbar oder mittelbar im Besitz derselben Person sind, von derselben Person beherrscht werden oder
 errichtet (ausser in Fällen einer treuhänderischen Errichtung) worden sind,
 alle diese Konten zusammenzurechnen.
+
 4.
 
 Regel für die Währungsumrechnung. Für die Ermittlung des Saldos oder
@@ -1532,8 +1569,13 @@ D. Urkundenbeweise. Im Sinne dieses Anhangs I schliessen annehmbare Urkundenbewe
 1.
 
 eine von einer zuständigen staatlichen Behörde (beispielsweise einer Regierung oder einer Regierungsstelle oder einer Gemeindebehörde) des Staats, in
-dem der Zahlungsempfänger ansässig zu sein behauptet, ausgestellte Ansässigkeitsbestätigung;
+33
 
+0.672.933.63
+
+Doppelbesteuerung
+
+dem der Zahlungsempfänger ansässig zu sein behauptet, ausgestellte Ansässigkeitsbestätigung;
 2.
 
 in Bezug auf eine natürliche Person, einen von einer zuständigen staatlichen
@@ -1543,8 +1585,7 @@ einer Gemeindebehörde) ausgestellten Ausweis, der den Namen der natürlichen Pe
 3.
 
 in Bezug auf ein Unternehmen, ein von einer zuständigen staatlichen Behörde (beispielsweise einer Regierung oder einer Regierungsstelle oder einer
-Gemeindebehörde) ausgestelltes Dokument, das den Namen des Unternehmens und entweder die Adresse des Hauptsitzes im Staat (oder US-Territorium), in dem das Unternehmen ansässig zu sein behauptet, oder die
-Bezeichnung des Staats (oder des US-Territoriums) enthält, in dem das Unternehmen gegründet oder errichtet worden ist;
+Gemeindebehörde) ausgestelltes Dokument, das den Namen des Unternehmens und entweder die Adresse des Hauptsitzes im Staat (oder US-Territorium), in dem das Unternehmen ansässig zu sein behauptet, oder die Bezeichnung des Staats (oder des US-Territoriums) enthält, in dem das Unternehmen gegründet oder errichtet worden ist;
 
 4.
 
@@ -1558,11 +1599,25 @@ Dokumente für die Identifikation von natürlichen Personen oder Unternehmen;
 einen Geschäftsbericht, eine von dritter Seite erstellte Kreditauskunft, einen
 Konkursantrag oder einen Bericht der U.S. Securities and Exchange Commission.
 
-31
+E. Alternative Verfahren für Finanzkonten, die von begünstigten Personen rückkaufsfähiger Versicherungsverträge gehalten werden. Ein rapportierendes schweizerisches Finanzinstitut kann davon ausgehen, dass eine begünstigte Person (mit
+Ausnahme des Eigentümers) eines rückkaufsfähigen Versicherungsvertrags, die eine
+Todesfallleistung erhält, keine spezifizierte US-Person ist, und das betreffende
+Finanzkonto als Nicht-US-Konto behandeln, sofern das rapportierende schweizerische Finanzinstitut nicht tatsächlich davon Kenntnis hat oder annehmen muss, dass
+es sich bei der betreffenden begünstigten Person um eine spezifizierte US-Person
+handelt. Ein rapportierendes schweizerisches Finanzinstitut hat Grund zur Annahme,
+dass eine begünstigte Person eines rückkaufsfähigen Versicherungsvertrags eine
+spezifizierte US-Person ist, wenn die vom betreffenden Finanzinstitut erhobenen
+Informationen in Bezug auf die begünstigte Person US-Indizien im Sinne von Unterabsatz (B) (1) von Abschnitt II dieses Anhangs I enthalten. Hat ein rapportierendes schweizerisches Finanzinstitut tatsächlich Kenntnis davon oder Grund zur Annahme, dass die begünstigte Person eine spezifizierte US-Person ist, dann hat es das
+Verfahren gemäss Unterabsatz (B) (3) von Abschnitt II dieses Anhangs I anzuwenden.
+F. Abstützung auf Dritte. Unabhängig davon, ob von der Wahlmöglichkeit nach
+Absatz I. C dieses Anhangs I Gebrauch gemacht wird, können sich rapportierende
+schweizerische Finanzinstitute auf von Dritten durchgeführte Verfahren zur Erfüllung der Sorgfaltspflichten stützen, soweit dies in einem FFI-Vertrag und den einschlägigen Ausführungsbestimmungen des US-Finanzministeriums vorgesehen ist.
+34
+
+Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
+Abk. mit den Vereinigten Staaten
 
 0.672.933.63
-
-Doppelbesteuerung
 
 Anhang II
 
@@ -1585,18 +1640,19 @@ Befreite Nutzungsberechtigte
 Die nachstehenden Kategorien von Institutionen beinhalten nichtrapportierende
 schweizerische Finanzinstitute, die im Sinne von Section 1471 des U.S. Internal
 Revenue Code als befreite Nutzungsberechtigte behandelt werden.
+
 A. Staatliche schweizerische Stellen
 Die schweizerische Bundesregierung, die Kantone und Gemeinden sowie die vollständig im Eigentum dieser vorgenannten Einheiten stehenden Einrichtungen und
 Vertretungen, insbesondere unter Einschluss jeglicher Institutionen, Einrichtungen
 oder Fonds des Sozialversicherungssystems auf Bundes-, Kantons- und Gemeindeebene.
+
 B. Zentralbank
 Die Schweizerische Nationalbank und jede vollständig in deren Eigentum stehende
 Einrichtung.
+
 C. Internationale Organisationen
 
-24
-
-32
+28
 
 1.
 
@@ -1605,24 +1661,26 @@ Partnerorganisationen eines internationalen Sitzabkommens mit der Schweizerische
 2.
 
 diplomatische Missionen, ständige Missionen oder andere Vertretungen bei
-internationalen Organisationen, konsularische Vertretungen oder Sondermissionen, deren Status, Privilegien und Immunitäten im Wiener Übereinkommen von 1961 über diplomatische Beziehungen24, im Wiener Übereinkom-
+internationalen Organisationen, konsularische Vertretungen oder Sondermissionen, deren Status, Privilegien und Immunitäten im Wiener Übereinkommen von 1961 über diplomatische Beziehungen28, im Wiener Übereinkom-
 
 SR 0.191.01
 
-Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
-Abk. mit den Vereinigten Staaten
+35
 
 0.672.933.63
 
-men von 1963 über konsularische Beziehungen25 oder im Übereinkommen
-von 1969 über Sondermissionen26 festgelegt werden.
+Doppelbesteuerung
+
+men von 1963 über konsularische Beziehungen29 oder im Übereinkommen
+von 1969 über Sondermissionen30 festgelegt werden.
+
 D. Der Vorsorge dienende Einrichtungen
-1.27 Jede Vorsorgeeinrichtung oder andere Vorsorgeformen, die gestützt auf die
-Artikel 48–49 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)28, Artikel 89a Absatz 6 des Schweizerischen Zivilgesetzbuchs (ZGB)29 oder Artikel 331 Absatz 1 des Schweizerischen Obligationenrechts (OR)30 in der Schweiz errichtet sind;
+1.31 Jede Vorsorgeeinrichtung oder andere Vorsorgeformen, die gestützt auf die
+Artikel 48–49 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)32, Artikel 89a Absatz 6 des Schweizerischen Zivilgesetzbuchs (ZGB)33 oder Artikel 331 Absatz 1 des Schweizerischen Obligationenrechts (OR)34 in der Schweiz errichtet sind;
 2.
 
-Freizügigkeitseinrichtungen (Art. 4 des Freizügigkeitsgesetzes [FZG])31 und
-Art. 10 der Freizügigkeitsverordnung [FZV])32;
+Freizügigkeitseinrichtungen (Art. 4 des Freizügigkeitsgesetzes [FZG])35 und
+Art. 10 der Freizügigkeitsverordnung [FZV])36;
 
 3.
 
@@ -1634,38 +1692,39 @@ der Sicherheitsfonds (Art. 56–59 BVG);
 
 5.
 
-Einrichtungen der anerkannten Vorsorgeformen nach Artikel 82 BVG
-(Säule 3a);
+Einrichtungen der anerkannten Vorsorgeformen nach Artikel 82 BVG (Säule 3a);
 
-6.33 arbeitgeberfinanzierte Wohlfahrtsfonds im Bereich der beruflichen Alters-,
+6.37 arbeitgeberfinanzierte Wohlfahrtsfonds im Bereich der beruflichen Alters-,
 Hinterlassenen- und Invalidenvorsorge (Art. 89a Abs. 6 ZGB);
 7.
-
-II.
 
 Anlagestiftungen (Art. 53g–53k BVG), sofern sämtliche an der Anlagestiftung Beteiligten in diesem Buchstaben D aufgeführte Pensionseinrichtungen
 oder andere Vorsorgeformen sind.
 
+II.
 Als FATCA-konform erachtete Finanzinstitute
-
 A. Als FATCA-konform erachtete, registrierte Finanzinstitute
 Die nachstehenden Kategorien von Institutionen sind nichtrapportierende schweizerische Finanzinstitute, die als FATCA-konform erachtete, registrierte schweizerische
 Finanzinstitute im Sinne von Section 1471 des U.S. Internal Revenue Code behandelt werden:
 1.
 
-25
-26
-27
-28
 29
 30
 31
 32
 33
+34
+35
+36
+37
+
+36
 
 Finanzinstitute mit Lokalkundschaft. Ein schweizerisches Finanzinstitut, das
 alle nachstehenden Bedingungen erfüllt:
 a. Das Finanzinstitut muss in der Schweiz zugelassen und nach schweizerischem Recht reguliert sein;
+b. das Finanzinstitut darf keine feste Geschäftseinrichtung ausserhalb der
+Schweiz haben;
 
 SR 0.191.02
 SR 0.191.2
@@ -1677,17 +1736,14 @@ SR 831.42
 SR 831.425
 Fassung gemäss Notenaustausch vom 10. Juni 2013/21. Mai 2014.
 
-33
+Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
+Abk. mit den Vereinigten Staaten
 
 0.672.933.63
 
-Doppelbesteuerung
+c.
 
-b.
-
-das Finanzinstitut darf keine feste Geschäftseinrichtung ausserhalb der
-Schweiz haben;
-c. das Finanzinstitut darf nicht aktiv Kontoinhaber ausserhalb der Schweiz
+das Finanzinstitut darf nicht aktiv Kontoinhaber ausserhalb der Schweiz
 anwerben; ein Finanzinstitut wird in diesem Sinne nicht bloss deshalb
 so behandelt, als habe es Kontoinhaber ausserhalb der Schweiz angeworben, weil es eine Internetseite betreibt, soweit die Internetseite nicht
 ausdrücklich darauf hinweist, dass das Finanzinstitut Kontobeziehungen oder Dienstleistungen für nicht ansässige Personen anbietet oder
@@ -1697,14 +1753,14 @@ in Bezug auf von in der Schweiz ansässigen Personen gehaltenen Konten entweder 
 vorzunehmen;
 e. mindestens 98 Prozent der beim Finanzinstitut gehaltenen Vermögenswerte müssen zu Konten gehören, die von in der Schweiz oder in einem
 Mitgliedstaat der Europäischen Union ansässigen Personen (einschliesslich Unternehmen) gehalten werden;
-f.34 vorbehaltlich des nachstehenden Unterabsatzes g darf das Finanzinstitut ab 1. Juli 2014 keine Konten führen für (i) eine spezifizierte
+f.38 vorbehaltlich des nachstehenden Unterabsatzes g darf das Finanzinstitut ab 1. Juli 2014 keine Konten führen für (i) eine spezifizierte
 US-Person, die nicht in der Schweiz ansässig ist (einschliesslich einer
 US-Person, die im Zeitpunkt der Eröffnung des Kontos in der Schweiz
 ansässig war, ihren Wohnsitz in der Schweiz aber in der Zwischenzeit
 aufgegeben hat), (ii) ein nichtteilnehmendes Finanzinstitut, oder (iii) ein
 passiver NFFE mit beherrschenden Personen, die US-Staatsangehörige
 oder in den Vereinigten Staaten ansässig sind;
-g.35 bis zum 1. Juli 2014 muss das Finanzinstitut Richtlinien und Verfahren
+g.39 bis zum 1. Juli 2014 muss das Finanzinstitut Richtlinien und Verfahren
 umgesetzt haben für die Überprüfung, ob es Konten führt für Personen,
 die im Unterabsatz f umschrieben sind, und wenn ein solches Konto
 entdeckt wird, muss das Finanzinstitut dieses Konto melden wie wenn
@@ -1717,25 +1773,25 @@ und für vorbestehende Konten anwendbaren Verfahren zwecks Identifizierung von U
 Finanzinstituten gehalten werden, überprüfen und solche identifizierten
 Konten schliessen oder sie melden, wie wenn das Finanzinstitut ein
 rapportierendes Finanzinstitut wäre;
-i. jedes mit dem Finanzinstitut verbundenes Unternehmen muss in der
-Schweiz eingetragen oder errichtet sein und die in diesem Absatz festgehaltenen Bedingungen erfüllen; und
-34
-35
 
-34
+38
+39
 
 Fassung gemäss Notenaustausch vom 10. Juni 2013/21. Mai 2014 und 6./13. Sept. 2013.
 Fassung gemäss Notenaustausch vom 6./13. Sept. 2013.
 
-Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
-Abk. mit den Vereinigten Staaten
+37
 
+0.672.933.63
+i.
 j.
 
 2.
 
-0.672.933.63
+Doppelbesteuerung
 
+jedes mit dem Finanzinstitut verbundenes Unternehmen muss in der
+Schweiz eingetragen oder errichtet sein und die in diesem Absatz festgehaltenen Bedingungen erfüllen; und
 das Finanzinstitut darf keine Richtlinien oder Verfahren haben, die zu
 einer Benachteiligung hinsichtlich der Eröffnung oder Beibehaltung
 von Konten für in der Schweiz ansässige natürliche Personen, die spezifizierte US-Personen sind, führen.
@@ -1759,35 +1815,33 @@ behandelt werden.
 
 Nicht auf Gewinnerzielung gerichtete Einrichtungen, die in der Schweiz zu
 religiösen, gemeinnützigen, erzieherischen, wissenschaftlichen, kulturellen
-oder anderen im öffentlichen Interesse liegenden Zwecken errichtet und
-geführt werden und die aufgrund dieser Zweckbestimmung in der Schweiz
-von der Besteuerung auf dem Einkommen befreit sind.
+oder anderen im öffentlichen Interesse liegenden Zwecken errichtet und geführt werden und die aufgrund dieser Zweckbestimmung in der Schweiz von
+der Besteuerung auf dem Einkommen befreit sind.
 
-2.36 Aufgrund von Artikel 712l Absatz 2 ZGB37 errichtete Stockwerkeigentümergemeinschaften.
+2.40 Aufgrund von Artikel 712l Absatz 2 ZGB41 errichtete Stockwerkeigentümergemeinschaften.
+
+40
+41
+
+38
+
+Fassung gemäss Notenaustausch vom 10. Juni 2013/21. Mai 2014.
+SR 210
+
+Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
+Abk. mit den Vereinigten Staaten
+
+0.672.933.63
+
 C. Gewisse Kollektivanlagevehikel
 Gemäss den anwendbaren Ausführungsbestimmungen des US-Finanzministeriums
 gilt Folgendes:
 1.
 
-36
-37
-
 Ein Investment-Unternehmen, das ein dem schweizerischem Recht über kollektive Kapitalanlagen unterliegendes Kollektivanlagevehikel ist, wird als
 ein als FATCA-konform erachtetes registriertes Finanzinstitut im Sinne von
 Section 1471 des U.S. Internal Revenue Code behandelt, sofern alle Beteiligungen am Kollektivanlagevehikel (einschliesslich Beteiligungen von mehr
-
-Fassung gemäss Notenaustausch vom 10. Juni 2013/21. Mai 2014.
-SR 210
-
-35
-
-0.672.933.63
-
-Doppelbesteuerung
-
 als USD 50 000 an Fremdkapital) von oder über ein oder mehrere Finanzinstitute, die keine nichtteilnehmende Finanzinstitute sind, gehalten werden.
-
-36
 
 2.
 
@@ -1807,34 +1861,36 @@ ist, als erfüllt betrachtet.
 Werden, in Übereinstimmung mit Artikel 11 Absatz 4 des Abkommens, im
 Falle eines Investment-Unternehmens, das ein Kollektivanlagevehikel ist,
 die Informationen, die vom Kollektivanlagevehikel aufgrund der Bestimmungen eines FFI-Vertrags in Bezug auf die Beteiligungen am Kollektivanlagevehikel gemeldet werden müssen, vom Kollektivanlagevehikel oder von
-einem anderen Investment-Unternehmen gemeldet, so werden die Meldepflichten aller anderen Investment-Unternehmen, die schweizerische
-Finanzinstitute sind (einschliesslich eines schweizerischen Anlageberaters
-oder Vermögensverwalters, der ein Investment-Unternehmen und ein
-schweizerisches Finanzinstitut ist), die über Beteiligungen am Kollektivanlagevehikel Meldungen erstatten müssen, hinsichtlich solcher Beteiligungen
-als erfüllt betrachtet.
+einem anderen Investment-Unternehmen gemeldet, so werden die Meldepflichten aller anderen Investment-Unternehmen, die schweizerische Finanzinstitute sind (einschliesslich eines schweizerischen Anlageberaters oder
+Vermögensverwalters, der ein Investment-Unternehmen und ein schweizerisches Finanzinstitut ist), die über Beteiligungen am Kollektivanlagevehikel
+Meldungen erstatten müssen, hinsichtlich solcher Beteiligungen als erfüllt
+betrachtet.
 
 4.
 
 Nach den anwendbaren Ausführungsbestimmungen des US-Finanzministeriums wird einem nach schweizerischem Recht regulierten Kollektivanlagevehikel die Qualifikation als ein unter den Absätzen 1 und 2 hiervor oder als
 ein sonst wie als FATCA-konform erachtetes schweizerisches Finanzinstitut
 nicht bloss deshalb abgesprochen, weil es physische, auf den Inhaber lautende Anteile herausgegeben hat, sofern:
-a. das Kollektivanlagevehikel seit dem 31. Dezember 2012 keine physischen, auf den Inhaber lautenden Anteile ausgeben hat und weiterhin
-keine solchen Anteile ausgibt oder, wenn das Kollektivanlagevehikel
-nach dem 31. Dezember 2012 solche physischen Anteile ausgegeben
-hat, es alle solchen Anteile bis zum Inkrafttreten des Abkommens eingezogen hat;
-b. das Kollektivanlagevehikel (oder ein rapportierendes schweizerisches
-Finanzinstitut) die im Anhang I festgelegte Sorgfaltspflicht übernimmt
-und alle in Bezug auf solche Anteile meldepflichtigen Informationen
+39
 
-Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
-Abk. mit den Vereinigten Staaten
+0.672.933.63
+a.
+
+b.
 
 c.
 
 III.
 
-0.672.933.63
+Doppelbesteuerung
 
+das Kollektivanlagevehikel seit dem 31. Dezember 2012 keine physischen, auf den Inhaber lautenden Anteile ausgeben hat und weiterhin
+keine solchen Anteile ausgibt oder, wenn das Kollektivanlagevehikel
+nach dem 31. Dezember 2012 solche physischen Anteile ausgegeben
+hat, es alle solchen Anteile bis zum Inkrafttreten des Abkommens eingezogen hat;
+das Kollektivanlagevehikel (oder ein rapportierendes schweizerisches
+Finanzinstitut) die im Anhang I festgelegte Sorgfaltspflicht übernimmt
+und alle in Bezug auf solche Anteile meldepflichtigen Informationen
 meldet, wenn diese zum Rückkauf oder im Zusammenhang mit sonstigen Zahlungen vorgelegt werden; und
 das Kollektivanlagevehikel über Richtlinien und Verfahren verfügt, um
 den Rückkauf solcher Anteile sobald als möglich, spätestens aber vor
@@ -1846,6 +1902,7 @@ Die nachstehenden Kategorien von Konten und Produkten, die in der Schweiz errich
 einer schweizerischen Niederlassung eines ausserhalb der Schweiz eingetragenen
 Finanzinstituts geführt werden, werden nicht als Finanzkonten behandelt und gelten
 somit im Sinne dieses Abkommens nicht als meldepflichtige US-Konten:
+
 A. Gewisse Vorsorgekonten oder -produkte
 1.
 
@@ -1853,27 +1910,21 @@ Vorsorgekonten oder -produkte, die von einem oder mehreren befreiten Nutzungsber
 
 2.
 
-Freizügigkeitspolicen im Sinne von Artikel 10 Absatz 2 der Freizügigkeitsverordnung (FZV)38.
+Freizügigkeitspolicen im Sinne von Artikel 10 Absatz 2 der Freizügigkeitsverordnung (FZV)42.
 
 3.
 
 Anerkannte Vorsorgeformen (Säule 3a) im Sinne von Artikel 1 Absatz 1 der
-Verordnung über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen (BVV 3)39.
+Verordnung über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen (BVV 3)43.
 
 B. Gewisse andere steuerlich begünstigte Konten oder Produkte
 Konten oder Produkte, die von einem oder mehreren befreiten Nutzungsberechtigten
 gehalten werden.
 
-38
-39
+42
+43
+
+40
 
 SR 831.425
 SR 831.461.3
-
-37
-
-0.672.933.63
-
-38
-
-Doppelbesteuerung
