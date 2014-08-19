@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.05"
 title: "Règlement d'organisation du Département de l'éducation et de la famille"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/58640/fr"
+version: "2014-08-20"
+source: "https://www.lexfind.ch/tolv/58641/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11085"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d'organisation du Département de l'éducation et de la
 famille (RO-DEF)
 
 Etat au
-er
-1 juin 2014
+20 août 2014
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -355,17 +354,20 @@ formations
 postobligatoires et
 de l'orientation
 
-Art. 15 1Le service des formations postobligatoires et de l'orientation a pour
+Art. 158) 1Le service des formations postobligatoires et de l'orientation a pour
 champ d'activité:
 a) l'organisation et la surveillance des formations professionnelles initiales;
-b) l'organisation des procédures de qualification;
+
 7)
+8)
 
 RSN 451.20
+Teneur selon A du 20 août 2014 (FO 2014 N° 34) avec effet immédiat
 
 5
 
 152.100.05
+b) l'organisation des procédures de qualification;
 c) l'organisation des formations des formateurs en entreprise;
 d) les écoles ou établissements de formation relevant de la législation fédérale
 de la formation professionnelle, de la formation agricole, de la formation
@@ -384,13 +386,13 @@ h) la recherche du niveau tertiaire;
 i) les hautes écoles spécialisées;
 j) la formation initiale et continue du corps enseignant en HEP;
 k) l'information et le conseil des jeunes et des adultes, dans le respect de la loi
-sur l'orientation scolaire et professionnelle, du 4 novembre 20088);
+sur l'orientation scolaire et professionnelle, du 4 novembre 20089);
 l) l'aide à l'insertion en formation professionnelle des jeunes de moins de 30
 ans, dans le respect de la loi sur le fonds pour l'insertion professionnelle
-des personnes de moins de 30 ans, du 5 décembre 20069).
+des personnes de moins de 30 ans, du 5 décembre 200610).
 2Il comprend:
 
-a) l'office des lycées;
+a) l'office des formations professionnelles et académiques;
 b) l'office des apprentissages;
 c) l’office des hautes écoles et de la recherche;
 d) l'office de l'insertion des jeunes de moins de 30 ans en formation
@@ -401,7 +403,7 @@ protection de
 l'adulte et de la
 jeunesse
 
-Art. 1610) 1Le service de protection de l'adulte et de la jeunesse assure la
+Art. 1611) 1Le service de protection de l'adulte et de la jeunesse assure la
 prévention, la promotion et la protection de la jeunesse et prend en charge les
 adultes en difficulté sociale.
 2Il gère et finance le dispositif de prise en charge ambulatoire des enfants et
@@ -414,18 +416,16 @@ Il comprend:
 a) l'office de protection de l'enfant (OPE);
 b) l'office de protection de l'adulte (OPA);
 c) l'office de l'accueil extrafamilial (OAEF).
-4Ses attributions et son organisation font l'objet d'un règlement spécial11).
+4Ses attributions et son organisation font l'objet d'un règlement spécial12).
 
-8)
+9)
 
 RSN 410.810
 RSN 414.112
-10)
+11)
 er
 Teneur selon A du 26 mai 2014 (FO 2014 N° 22) avec effet au 1 juin 2014
-11)
-RSN 213.31
-9)
+10)
 
 6
 
@@ -466,5 +466,9 @@ Art. 20
 dans la Feuille officielle et inséré au Recueil de la législation
 
 neuchâteloise.
+
+12)
+
+RSN 213.31
 
 7
