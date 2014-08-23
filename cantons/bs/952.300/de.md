@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.300"
 title: "Verordnung betreffend die ausnahmsweise Zufahrt in die Innenstad"
 lang: "de"
-version: "2014-05-18"
-source: "https://www.lexfind.ch/tolv/22748/de"
+version: "2014-08-24"
+source: "https://www.lexfind.ch/tolv/22750/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5179"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Zufahrt in die Innenstadt: Verordnung
 
 Verordnung betreffend die ausnahmsweise Zufahrt in die
 Innenstadt
-Vom 13. August 2013 (Stand 18. Mai 2014)
+Vom 13. August 2013 (Stand 24. August 2014)
 Der Regierungsrat des Kantons Basel-Stadt, in Vollziehung des
 Bundesgesetzes über den Strassenverkehr vom 19. Dezember 1958 1)
 und gestützt auf § 2 Abs. 2 und § 14 des Gesetzes über die Inanspruchnahme der Allmend durch die Verwaltung und durch Private vom 24.
@@ -60,7 +60,7 @@ Zufahrt zu den Behindertenparkplätzen.
 
 SR 741.01.
 Dieses Gesetz ist aufgehoben. Massgebend ist des Gesetz über die Nutzung
-des öffentlichen Raumes (NöRG) vom 16. 10. 2013, SG 724.100.
+des öffentlichen Raumes (NöRG) vom 16. 10. 2013, (SG 724.100).
 3)
 § 2 lit. a in der Fassung des RRB vom 13. 5. 2014 (wirksam seit 18. 5. 2014); lit.
 aa und ab aufgehoben durch denselben RRB.
@@ -82,6 +82,9 @@ Die Behörde erteilt auf Antrag für Zufahrten ausserhalb der Güterumschlagzeit
 2
 Kurzbewilligungen werden für dringliche, nicht aufschiebbare und
 nicht während den Güterumschlagzeiten durchführbare Verrichtungen erteilt.
+2bis
+In Notfällen werden Kurzbewilligungen nach vorgängiger Meldung
+an die Behörde ohne Verzug erteilt. 4)
 3
 Dauerbewilligungen werden für die Dauer von höchstens zwölf Monaten erteilt an:
 a)
@@ -90,7 +93,8 @@ und der Sicherheitsdienstleistungen mit regelmässiger Verrichtung in der Kernzo
 b)
 Marktfahrerinnen und Marktfahrer mit Marktbewilligung;
 c)
-Gehbehinderte mit regelmässiger Verrichtung in der Kernzone.
+Gehbehinderte mit regelmässiger Verrichtung in der Kernzone;
+d) 5) Unternehmen für regelmässige Lieferungen von rasch verderblichen Waren in die Kernzone.
 4
 Kurz- und Dauerbewilligungen erlauben den Güterumschlag sowie
 das für die Auftragserledigung unumgängliche Abstellen des Fahrzeuges auf öffentlichem Grund. Sie beinhalten:
@@ -112,19 +116,38 @@ sichtbar anzubringen.
 Gebühren
 
 Die Gebühr für eine Kurzbewilligung beträgt CHF 20.
+1bis
+Personen und Unternehmen, die einen regelmässigen Bedarf an
+Kurzbewilligungen nachweisen, können sich bei der Behörde kostenpflichtig registrieren lassen. Die Gebühr für die Eröffnung eines Kundenkontos für Kurzbewilligungen beträgt CHF 100. Die Gebühr für
+eine Kurzbewilligung für registrierte Personen und Unternehmen beträgt CHF 5. 6)
+2
 Die Gebühr für eine Dauerbewilligung beträgt CHF 100.
 3
 Bewilligungen für Gehbehinderte und gemeinnützige Organisationen im Bereich des Gesundheitswesens sind gebührenfrei.
 1
+
+§ 3 Abs. 2bis eingefügt durch RRB vom 19. 8. 2014 (wirksam seit 24. 8. 2014).
+§ 3 Abs. 3 lit. d beigefügt durch RRB vom 19. 8. 2014 (wirksam seit 24. 8.
+2014).
+6)
+§ 4 Abs. 1bis eingefügt durch RRB vom 19. 8. 2014 (wirksam seit 24. 8. 2014).
+4)
+5)
+
 2
 
+Zufahrt in die Innenstadt: Verordnung
+
+952.300
+
 IV. Anwohnerschaft
-§ 5.
+§ 5. 7)
 
 Begriff
 
-Als Anwohnerschaft gelten natürliche und juristische Personen, die
-in der Kernzone der Innenstadt wohnhaft oder geschäftsansässig sind.
+Als Anwohnerschaft gelten Personen und Unternehmen, die in der
+Kernzone der Innenstadt wohnhaft oder geschäftsansässig sind, oder
+über einen privaten Abstellplatz in der Kernzone verfügen.
 1
 
 § 6.
@@ -135,39 +158,63 @@ Die Anwohnerschaft mit privatem Abstellplatz ist zur jederzeitigen
 Zufahrt in die Kernzone der Innenstadt berechtigt. Die Behörde stellt
 ihr auf Anmeldung eine gebührenfreie Dauerberechtigung für die
 Dauer von höchstens zwölf Monaten aus.
-1
-
 2
-
-Zufahrt in die Innenstadt: Verordnung
-
-952.300
-
 Die Anwohnerschaft kann die mit ihrem Abstellplatz verbundene
 Dauerberechtigung dauerhaft oder nach Zeitfenstern Dritten zur Verfügung stellen. Sie stellt hierfür Berechtigungen nach amtlicher Vorlage aus und ist dafür besorgt, dass zeitgleich nur so viele Berechtigte
 zufahren, wie Abstellplätze verfügbar sind.
-2
+1
 
 § 7.
 
 Ohne privaten Abstellplatz
 
-Für natürliche Personen ohne privaten Abstellplatz gelten folgende
-Ausnahmen vom Fahrverbot zum Güterumschlag sowie zum Ein- und
-Aussteigenlassen von Personen:
-a) 4) Montag bis Freitag: 20.00 bis 11.00 Uhr des folgenden Tages;
-b) 5) Samstag 20.00 bis Montag 11.00 Uhr.
-c) 6) …
+Für Personen ohne privaten Abstellplatz gelten folgende Ausnahmen
+vom Fahrverbot zum Güterumschlag sowie zum Ein- und Aussteigenlassen von Personen: 8)
+a) 9) Montag bis Freitag: 20.00 bis 11.00 Uhr des folgenden Tages;
+b) 10) Samstag 20.00 bis Montag 11.00 Uhr.
+c) 11) …
 2
-Natürliche Personen, die in der Fussgängerzone wohnhaft sind, erhalten für dringliche und nicht aufschiebbare Zufahrten zum Güterumschlag ausserhalb der Zeiten gemäss Abs. 1 auf Anmeldung eine
-gebührenfreie Kurzberechtigung.
+Personen, die in der Fussgängerzone wohnhaft sind, erhalten für
+dringliche und nicht aufschiebbare Zufahrten zum Güterumschlag
+ausserhalb der Zeiten gemäss Abs. 1 auf Anmeldung eine gebührenfreie Kurzberechtigung. 12)
 3
-Natürliche Personen, die in der Tempo-30- und Begegnungszone
-wohnhaft sind, erhalten für Zufahrten zum Güterumschlag ausserhalb
-der Zeiten gemäss Abs. 1 auf Anmeldung eine gebührenfreie Dauerberechtigung für die Dauer von höchstens zwölf Monaten.
+Personen, die in der Tempo-30- und Begegnungszone wohnhaft sind,
+erhalten für Zufahrten zum Güterumschlag ausserhalb der Zeiten gemäss Abs. 1 auf Anmeldung eine gebührenfreie Dauerberechtigung
+für die Dauer von höchstens zwölf Monaten. 13)
+4
+Unternehmen ohne privaten Abstellplatz erhalten für regelmässige
+Zufahrten zum Bringen und Abholen von rasch verderblichen Waren
+eine gebührenfreie Dauerberechtigung für die Dauer von höchstens
+zwölf Monaten. 14)
 1
 
+§ 5 in der Fassung des RRB vom 19. 8. 2014 (wirksam seit 24. 8. 2014).
+§ 7 Abs. 1 Einleitungssatz in der Fassung des RRB vom 19. 8. 2014 (wirksam
+seit 24. 8. 2014).
+9)
+§ 7 Abs. 1 lit. a in der Fassung des RRB vom 13. 5. 2014 (wirksam seit 18. 5.
+2014).
+10)
+§ 7 Abs. 1 lit. b in der Fassung des RRB vom 13. 5. 2014 (wirksam seit 18. 5.
+2014).
+11)
+§ 7 Abs. 1 lit. c aufgehoben durch RRB vom 13. 5. 2014 (wirksam seit 18. 5.
+2014).
+12)
+§ 7 Abs. 2 in der Fassung des RRB vom 19. 8. 2014 (wirksam seit 24. 8. 2014).
+13)
+§ 7 Abs. 3 in der Fassung des RRB vom 19. 8. 2014 (wirksam seit 24. 8. 2014).
+14)
+§ 7 Abs. 4 beigefügt durch RRB vom 19. 8. 2014 (wirksam seit 24. 8. 2014).
+7)
+8)
+
+3
+
+952.300
 § 8.
+
+Strassenverkehr
 
 Berechtigungen
 
@@ -192,23 +239,6 @@ Besucherinnen und Besucher der Anwohnerschaft
 Das Bringen und Abholen von gebrechlichen und behinderten Personen sowie von Kleinkindern zu Besuchszwecken ist in der Tempo30- und Begegnungszone jederzeit gestattet.
 1
 
-§ 7 Abs. 1 lit. a in der Fassung des RRB vom 13. 5. 2014 (wirksam seit 18. 5.
-2014).
-§ 7 Abs. 1 lit. b in der Fassung des RRB vom 13. 5. 2014 (wirksam seit 18. 5.
-2014).
-6)
-§ 7 Abs. 1 lit. c aufgehoben durch RRB vom 13. 5. 2014 (wirksam seit 18. 5.
-2014).
-4)
-
-5)
-
-3
-
-952.300
-
-Strassenverkehr
-
 V. Sanktionen
 § 10.
 
@@ -227,12 +257,12 @@ des kantonalen Übertretungsstrafgesetzes geahndet.
 1
 
 VI. Vollzug
-§ 12.
+§ 12. 15)
+1
 
 Zuständigkeit
 
-Für den Vollzug dieser Verordnung ist das Justiz- und Sicherheitsdepartement zuständig.
-1
+Für den Vollzug dieser Verordnung ist die Kantonspolizei zuständig.
 
 VII. Schlussbestimmungen
 § 13.
@@ -246,12 +276,22 @@ Die Behörde kann in besonderen Fällen temporäre Ausnahmen vom
 Fahrverbot anordnen.
 1
 
+15)
+
+4
+
+§ 12 in der Fassung des RRB vom 19. 8. 2014 (wirksam seit 24. 8. 2014).
+
+Zufahrt in die Innenstadt: Verordnung
+
+952.300
+
 Diese Verordnung ist zu publizieren. Sie wird auf den 1. Januar 2014
 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung betreffend
 die ausnahmsweise Zufahrt in die Innenstadt vom 11. September 2012
 aufgehoben.
 
-4
+5
 
 Zufahrt in die Innenstadt
 
@@ -264,7 +304,8 @@ Anhang 1: Übersichtsplan "Motorfahrzeugfreie Kernzone" 1)
 1)
 
 Dieser Übersichtsplan wird hier nicht abgedruckt. Er kann unter folgendem
-Link eingesehen werden: http://www.mfk.bs.ch/innenstadt/index.html.
+Link eingesehen werden:
+http://www.polizei.bs.ch/dms/polizei/download/formulare/2014-0813_verkehrskonzept_grundkonzept_und_erweiterung.pdf
 1
 
 Zufahrt in die Innenstadt
