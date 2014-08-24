@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.26"
 title: "Règlement du cycle d'orientation"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/179812/fr"
+version: "2014-08-25"
+source: "https://www.lexfind.ch/tolv/179813/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31862"
 format: "pdf"
 ---
@@ -36,7 +36,7 @@ Art. 2 Expérience et innovation pédagogique
 1 Pour prendre en compte les transformations sociales, l'évolution des savoirs et les progrès scientifiques, notamment dans les domaines de la didactique et de la pédagogie, le cycle
 d'orientation encourage l'expérience et l'innovation pédagogique. L'expérience est limitée dans le temps et l'espace. L'innovation est durable et généralisée, à des degrés divers.
 2 Un projet d'expérience ou d'innovation pédagogique doit faire l'objet d'une information aux parents et aux élèves. Il peut être proposé notamment :
-a) par la direction générale du cycle d’orientation (ci-après : la direction générale) en concertation avec les partenaires concernés;
+a) par la direction générale de l'enseignement obligatoire (ci-après : la direction générale) en concertation avec les partenaires concernés; (5)
 b) par la direction d'un collège, en accord avec la direction générale, après concertation en son sein sous forme d'un projet d'établissement et dans les limites des plans d'études.
 3 Toute expérience ou innovation pédagogique fait l'objet d'une évaluation.
 4 Lorsqu'un projet d'expérience ou d'innovation pédagogique déroge aux dispositions réglementaires, l'accord préalable du Conseil d'Etat est requis. Ce dernier fixe par règlement le
@@ -44,8 +44,8 @@ but, le contenu, le champ d'application, la durée ainsi que les modalités et l
 
 Chapitre II Direction du cycle d'orientation
 Art. 3 Direction générale
-1 Le cycle d'orientation est un ensemble d'établissements dont la direction générale est confiée à une directrice ou un directeur général, assisté de directrices ou de directeurs
-responsables des services.
+1 Le cycle d'orientation est un ensemble d'établissements dont la direction générale est confiée à une directrice ou un directeur général de l’enseignement obligatoire, assisté d'une
+directrice ou d'un directeur général adjoint de l'enseignement obligatoire et de directrices ou de directeurs responsables des services.(5)
 2 La direction générale exerce la responsabilité de la coordination et du contrôle, principalement dans les domaines suivants :
 a) politique d'engagement du corps enseignant et du personnel administratif et technique;
 b) formation pédagogique initiale et continue du corps enseignant;
@@ -97,8 +97,8 @@ Art. 10 Groupes d'études
 l'ensemble des maîtresses ou maîtres concernés. La direction générale fixe les critères d'éligibilité.
 2 Dans chaque établissement du cycle d'orientation, les enseignantes et les enseignants d'une même discipline ou d'un groupe de disciplines élisent une représentante ou un
 représentant de discipline du collège. Elle ou il participe aux réunions convoquées par la présidence du groupe et relaie les intentions du groupe auprès de ses collègues. En lien étroit
-avec la direction du collège, elle ou il développe les actions nécessaires à l'évolution de sa discipline. La directrice ou le directeur peut réunir une assemblée des représentantes et des
 
+avec la direction du collège, elle ou il développe les actions nécessaires à l'évolution de sa discipline. La directrice ou le directeur peut réunir une assemblée des représentantes et des
 représentants de discipline du collège.
 3 La présidence de groupe réunit les représentantes et les représentants de discipline du collège ou des commissions désignées dans ce groupe, ou l'ensemble des maîtresses et
 maîtres de la discipline pour discuter des questions qui lui sont soumises par la direction générale ou pour étudier spontanément toute question touchant à la discipline concernée.
@@ -183,8 +183,8 @@ classes ordinaires.
 3 Les classes-atelier reçoivent les élèves en grande difficulté scolaire qui accomplissent la dernière année de leur scolarité obligatoire et ont besoin d’un programme spécifique et d’un
 encadrement approprié pour compléter leur bagage scolaire en lien avec un projet professionnel.
 Art. 23 Elèves à besoins éducatifs particuliers ou handicapés
-1 En présence de besoins particuliers, des élèves en situation de handicap bénéficient de soutiens spécifiques et d’aménagements temporaires ou durables leur permettant de viser les
 
+1 En présence de besoins particuliers, des élèves en situation de handicap bénéficient de soutiens spécifiques et d’aménagements temporaires ou durables leur permettant de viser les
 mêmes objectifs scolaires que leurs camarades. Ces aménagements peuvent selon les cas toucher l’organisation de la semaine scolaire, la mise à disposition de moyens auxiliaires ou
 les modalités de passation de certains examens.
 2 Les parents ou représentants légaux sont associés aux démarches de l’école pour assurer le meilleur encadrement possible et informés par écrit des modalités. Le bulletin scolaire
@@ -309,7 +309,7 @@ et à leurs parents ou représentants légaux.
 Chapitre IX Orientation, soutien, aides et passerelles
 Art. 41 Orientation et parcours scolaire de l'élève au cycle d’orientation
 1 L'enseignement vise d'abord à la progression des élèves plutôt qu'à leur sélection.
-2 L'orientation est à considérer comme un processus continu se développant depuis la fin de l'enseignement primaire jusqu'au début de l'enseignement postobligatoire.
+2 L'orientation est à considérer comme un processus continu se développant depuis la fin de l'enseignement primaire jusqu'au début de l'enseignement secondaire II. (5)
 3 Les décisions d’orientation, y compris les décisions de réorientation, sont notamment établies sur la base de l'observation directe, des moyennes périodiques ou annuelles, et
 d’entretiens avec l'élève et ses parents ou représentants légaux.
 4 Une attention toute particulière, tant dans l'organisation que dans le soutien aux élèves, est accordée à l'orientation promotionnelle. Il s'agit de soutenir et d'accompagner les élèves
@@ -334,7 +334,7 @@ Réorientation au passage d'une année à l'autre
 2 La réorientation s'effectue soit par un changement vers un regroupement ou une section aux attentes immédiatement plus élevées (orientation promotionnelle directe ou redoublement
 promotionnel), soit vers un regroupement ou une section aux attentes immédiatement moins élevées, en cas de non promotion et en l'absence d'un redoublement.
 3 L'orientation promotionnelle directe permet à un élève d'être admis directement l'année suivante dans une section aux attentes immédiatement plus élevées, si, en fin de 9 e ou de 10 e
-année, il est promu avec une moyenne générale d'au moins 4,8 et s'il a obtenu au plus une seule moyenne annuelle insuffisante, à l'exclusion du français et des mathématiques.
+année, il est promu avec une moyenne générale d'au moins 5,0 et s'il a obtenu au plus une seule moyenne annuelle insuffisante, à l'exclusion du français et des mathématiques.(5)
 Réorientation en cours d'année
 
 4 Une réorientation peut intervenir en cours d'année, lorsque l'école et les parents ou les représentants légaux conviennent que cela est utile à l'élève. Dans ces situations, les normes
@@ -358,8 +358,8 @@ Art. 45 Décision d’orientation
 2 La directrice ou le directeur peut statuer, dans des situations exceptionnelles, sur une orientation par dérogation dans un regroupement ou une section dont un élève ne remplit pas
 pleinement les conditions d’admission. La situation scolaire de l’élève est ensuite examinée à l’issue de la première période. En cas d’échec, une réorientation peut alors être imposée
 en cours d’année déjà.
-3 La direction générale précise par directive les conditions dans lesquelles une dérogation peut être examinée.
 
+3 La direction générale précise par directive les conditions dans lesquelles une dérogation peut être examinée.
 4 Dans certains cas exceptionnels, d’autres mesures peuvent être prises par la directrice ou le directeur si elle ou il l’estime nécessaire.
 Art. 46 Soutien pédagogique
 1 Les directionsmettent un soutien pédagogique à disposition des élèves qui rencontrent des difficultés spécifiques dans une discipline, ou sur un plan particulier affectant
@@ -449,8 +449,8 @@ Tolérances
 a) l’élève qui ne remplit pas la norme de base est néanmoins promu selon l'une des 3 tolérances suivantes : l'élève n'a pas plus de 3 moyennes annuelles entre 3,5 et 3,9, ou pas
 plus d'une moyenne annuelle entre 3,0 et 3,4 et une autre entre 3,5 et 3,9, ou enfin une seule moyenne annuelle entre 2,5 et 2,9;
 b) en outre, la moyenne générale ainsi que la moyenne des disciplines principales doivent être au moins égales à 4,0;
-c) dans tous les cas la moyenne annuelle minimale de 3,5 est exigée en français et mathématiques.
 
+c) dans tous les cas la moyenne annuelle minimale de 3,5 est exigée en français et mathématiques.
 3 Sauf dans des situations exceptionnelles, il faut un minimum de 2 périodes pour constituer des moyennes annuelles déterminant la promotion.
 Art. 54 Elèves promus
 1 Les élèves promus des regroupements 1, 2 et 3 de 9 e sont admis respectivement dans les sections communication et technologie (CT), langues vivantes et communication (LC) et
@@ -478,7 +478,7 @@ de l’école qui le connaissent.
 4 En cas d’échec au cours d'un redoublement, la directrice ou le directeur peut imposer une réorientation sans attendre la fin de l’année en cours.
 Art. 57 Certificat
 1 Le certificat est décerné par la direction, sur proposition du conseil de classe, à l’élève qui remplit simultanément les 3 critères suivants :
-a) une moyenne générale de travail au moins égale à 4,8;
+a) une moyenne générale de travail au moins égale à 5,0; (5)
 b) une moyenne annuelle au moins égale à 4,0 dans chaque discipline;
 c) un comportement satisfaisant.
 2 La direction, en particulier sur proposition du conseil de classe, peut accorder un certificat par dérogation, si des circonstances ou si les efforts particuliers fournis par l'élève méritent
@@ -487,14 +487,14 @@ Art. 58 Refus de certificat
 La direction, le cas échéant sur proposition du conseil de classe, peut priver du certificat un élève qui a commis un écart grave de comportement tel qu’une violence verbale ou
 physique envers un élève ou un adulte, une atteinte aux biens d’autrui, l’inobservation d’une consigne touchant à la sécurité.
 
-Chapitre XI Transition entre le cycle d’orientation et l’enseignement secondaire II postobligatoire
+Chapitre XI(5) Transition entre le cycle d’orientation et l’enseignement secondaire II
 Art. 59 Elèves promus de 11 e année
 1 Tout élève qui remplit les conditions de promotion de sa section à la fin de sa dernière année au cycle d’orientation a le droit d’accéder directement à une filière certifiante de
 l’enseignement secondaire II correspondant à sa section.
 2 Pour certaines filières professionnelles, la passation de concours d’entrée spécifiques est demandée en sus de la promotion ordinaire.
 3 Un élève peut accéder directement à une filière de formation plus exigeante de l’enseignement secondaire II que celle à laquelle la promotion ordinaire de sa section donne accès,
 aux conditions suivantes :
-a) il est promu avec une moyenne générale d'au moins 4,8 et a au plus une seule moyenne annuelle insuffisante (à l'exclusion du français et des mathématiques);
+a) il est promu avec une moyenne générale d'au moins 5,0 et a au plus une seule moyenne annuelle insuffisante (à l'exclusion du français et des mathématiques); (5)
 b) il répond aux conditions fixées par les règlements des écoles du degré secondaire II établis en accord avec le cycle d’orientation.
 4 Les élèves de section CT peuvent notamment accéder aux filières de transition de l'enseignement secondaire II conduisant au certificat de culture générale ou du centre de formation
 professionnelle commerciale à plein temps.
@@ -533,8 +533,8 @@ Art. 63(1) Obligation de suivre les cours
 représentants légaux.(1)
 Art. 64(1) Contrôle de la fréquentation scolaire
 Les enseignantes et les enseignants contrôlent la fréquentation scolaire, en conservent la trace et peuvent en rendre compte tout au long de l'année.
-Art. 65(1) Absences des élèves
 
+Art. 65(1) Absences des élèves
 1 Les élèves ne sont autorisés à s'absenter que dans les cas de maladie, d'accident, de deuil ou de force majeure dûment motivés.
 2 Pour toute absence prévisible, les parents ou les représentants légaux sont tenus d'adresser au moins 15 jours auparavant à la direction du collège une demande de congé écrite et
 motivée, le cas échéant avec pièce justificative à l'appui.
@@ -544,15 +544,15 @@ représentants légaux, indiquant le motif précis et la durée de l'absence. En
 5 Si, après 3 jours d'absence, la maîtresse ou le maître de classe n'a pas de nouvelles de l'élève, elle ou il doit prendre contact avec les parents ou les représentants légaux et en
 informer la direction du collège.
 6 Une absence non motivée ou dont le motif n’est pas reconnu valable, peut faire l'objet d'interventions pédagogiques et/ou d'une sanction.
-7 Selon les cas, un rapport d'infraction aux dispositions légales sur l'instruction obligatoire peut être adressé par la direction du collège à la direction générale du cycle d'orientation,
-compétente pour prononcer les amendes selon l'article 13 de la loi sur l'instruction publique.
+7 Selon les cas, un rapport d'infraction aux dispositions légales sur l'instruction obligatoire peut être adressé par la direction du collège à la direction générale, compétente pour
+prononcer les amendes selon l'article 13 de la loi sur l'instruction publique. (5)
 Art. 66(1) Participation à des manifestations ou séjours pendant les heures et les périodes scolaires
 1 Les élèves peuvent exceptionnellement participer à des célébrations, à des manifestations ou à des séjours organisés pendant le temps réservé à l'enseignement s'ils y sont
 expressément autorisés par la direction du collège, la direction générale, ou la conseillère ou le conseiller d’Etat chargé du département de l’instruction publique, de la culture et du
 sport (ci-après : département).
 2 Les demandes, écrites et motivées par les parents ou les représentants légaux, doivent être adressées au moins 15 jours à l'avance :
 a) à la direction du collège, s'il s'agit d'un seul élève ou d'un groupe d'élèves de la même classe ou de la même école;
-b) à la direction générale du cycle d'orientation, s'il s'agit d'un groupe d'élèves répartis dans plusieurs écoles différentes;
+b) à la direction générale, s'il s'agit d'un groupe d'élèves répartis dans plusieurs écoles différentes; (5)
 c) à la conseillère ou au conseiller d’Etat chargé du département, s'il s'agit d'un groupe d'élèves appartenant à plusieurs niveaux d'enseignement. (1)
 Art. 67(1) Arrivées tardives
 1 Les élèves sont tenus de se présenter à l'école aux heures fixées à l'horaire.
@@ -573,8 +573,8 @@ a) l'exécution d’un travail supplémentaire;
 b) l'observation dans le carnet de l'élève;
 c) le renvoi d’une partie du cours ou de tout le cours. L'école assure la surveillance de l'élève renvoyé. Le renvoi est inscrit dans le dossier de l'élève;
 d) la remise en état des lieux, des locaux et du matériel.
-3 Selon les circonstances, les interventions pédagogiques peuvent être cumulées entre elles ou être accompagnées d'une sanction, prise par la direction du collège ou la direction
-générale du cycle d’orientation, ou par le conseil de discipline.
+3 Selon les circonstances, les interventions pédagogiques peuvent être cumulées entre elles ou être accompagnées d'une sanction, prise par la direction du collège, la direction
+générale ou le conseil de discipline. (5)
 4 Les interventions pédagogiques, même cumulées, ne sont pas sujettes à recours.
 Art. 71(1) Sanctions disciplinaires – Dispositions générales
 1 Toute exclusion d'un ou de plusieurs cours ou de l'école est assortie d'un travail scolaire à effectuer par l'élève à l'école ou à domicile sous la responsabilité des parents.
@@ -589,15 +589,14 @@ a) la retenue à l'école hors du temps scolaire, d'une durée maximum de 4 heur
 b) une activité d'intérêt général hors du temps ou de l'année scolaire, d'une durée maximale de 10 jours;
 c) l’exclusion temporaire d'un ou de plusieurs cours, d'une durée maximale d'un trimestre;
 d) l’exclusion temporaire du collège, d'une demi-journée à 10 jours scolaires d'affilée.
-Art. 73(1) Direction générale du cycle d’orientation
-1 Est de la compétence de la direction générale du cycle d’orientation l'exclusion du collège d'une durée de plus de 10 jours jusqu'à 20 jours scolaires d'affilée, au cours de la même
-année scolaire.
+Art. 73(1) Direction générale (5)
+1 Est de la compétence de la direction générale l'exclusion du collège d'une durée de plus de 10 jours jusqu'à 20 jours scolaires d'affilée, au cours de la même année scolaire. (5)
 2 L'exclusion peut être en tout ou partie convertie en activité d'intérêt général qui sera, le cas échéant, effectuée en dehors du temps ou de l'année scolaire.
 Art. 74(1) Conseil de discipline
 1 Est de la compétence du conseil de discipline l'exclusion du collège d'une durée dépassant 20 jours scolaires d'affilée, et jusqu'à 50 jours scolaires d’affilée au maximum, au cours de
 la même année scolaire.
 2 Le conseil de discipline est saisi par la secrétaire générale ou le secrétaire général du département ou par sa représentante ou son représentant, sur proposition de la direction
-générale du cycle d'orientation, au plus tard 5 jours scolaires après la commission des faits ou la prise de connaissance de ceux-ci par la direction du collège.
+générale, au plus tard 5 jours scolaires après la commission des faits ou la prise de connaissance de ceux-ci par la direction du collège.(5)
 3 Le conseil de discipline statue dans les 30 jours dès sa saisine.
 4 Les conditions de la rémunération de l'activité déployée par les membres du conseil de discipline au sein du conseil et de remboursement de leurs frais sont fixées par un arrêté du
 Conseil d'Etat.
@@ -613,10 +612,10 @@ l’enfance et de la jeunesse(4), de l'office médico‑pédagogique ou d'autres
 
 Chapitre XIII Voies de recours
 Art. 76(1) Recours hiérarchique
-1 Toute décision d'une direction de collège peut faire l'objet d'un recours auprès de la direction générale du cycle d’orientation.
+1 Toute décision d'une direction de collège peut faire l'objet d'un recours auprès de la direction générale. (5)
+
 2 Le délai de recours contre les décisions prises en application des articles 62, 71, 72 et 75 est de 10 jours dès la communication de la décision. La direction générale statue dans un
 délai de 10 jours dès réception du recours.
-
 3 Dans les autres cas, le délai de recours est de 30 jours dès la communication de la décision.
 4 Le résultat d'une évaluation scolaire ou d'aptitude, exprimé ou non sous forme de note, ne peut être revu par l’autorité de recours.
 5 Il ne peut pas faire l’objet d’un recours, sauf pour motif d’illégalité ou d’arbitraire et uniquement lorsqu'il constitue le fondement direct :
@@ -625,7 +624,7 @@ b) d'une promotion au degré suivant;
 c) de l'obtention du certificat.
 6 L'autorité qui a pris la décision doit la reconsidérer dans les cas visés par la loi sur la procédure administrative, du 12 septembre 1985.
 Art. 77(1) Recours à la chambre administrative de la Cour de justice (2)
-1 Les décisions de la direction générale du cycle d’orientation et celles du conseil de discipline peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice (2).
+1 Les décisions de la direction générale et celles du conseil de discipline peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice. (5)
 2 Le délai de recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions incidentes.
 3 L'article 76, alinéas 4 et 5, est applicable.
 
@@ -669,6 +668,10 @@ R du cycle d’orientation
 29.12.2011
 01.05.2013
 
+25.06.2014
+
+25.08.2014
+
 Modifications :
 1. n. : (d. : 62-66 >> 63-67) 62, (d. : 70-74 >> 76-80) 70, 71, 72, 73, 74, 75;
 n.t. : 36/4, 61, 63/2, 65, 66/2, 67/2, 68, 69, 76, 77;
@@ -677,3 +680,4 @@ a. : 67
 3. n.t. : 19
 4. n.t. : Remplacement de « office de la jeunesse » et « service de santé de la jeunesse » par « office de l’enfance et de la jeunesse » et « service de santé de l'enfance
 et de la jeunesse » : 50/2b, 52/6, 62/4, 71/3, 75/4
+5. n.t. : 2/2a, 3/1, 41/2, 43/3, 57/1a, chap. XI, 59/3a, 65/7, 66/2b, 70/3, 73 (note), 73/1, 74/2, 76/1, 77/1
