@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.18"
 title: "Règlement relatif aux dispenses d’âge"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/172197/fr"
+version: "2014-08-25"
+source: "https://www.lexfind.ch/tolv/172198/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31120"
 format: "pdf"
 ---
@@ -45,21 +45,23 @@ a) un certificat médical présenté par les représentants légaux de l'élève
 est apte à supporter sans inconvénients pour sa santé l'effort qui lui est demandé;
 b) l'élève a passé avec succès les tests scolaires standardisés organisés par la direction d'établissement, portant sur les connaissances scolaires exigées pour la promotion dans
 l'année de scolarité supérieure;
-c) il a fait l'objet d'une évaluation psychologique effectuée par un ou une psychologue de la direction générale de l'enseignement primaire, portant sur ses aptitudes intellectuelles
-et affectives, dont le résultat est positif pour la promotion dans l'année de scolarité supérieure;
+c) il a fait l'objet d'une évaluation psychologique effectuée par un ou une psychologue de la direction générale de l'enseignement obligatoire, portant sur ses aptitudes
+intellectuelles et affectives, dont le résultat est positif pour la promotion dans l'année de scolarité supérieure; (2)
 Dispense d'âge pour le passage de l'école primaire au cycle d'orientation (de 7 e en 9 e année ou de 8 e en 10 e année)
+
 d) un certificat médical présenté par les représentants légaux de l'élève et établi par un médecin ou par le service de santé de l'enfance et de la jeunesse (1) atteste que l'enfant
 est apte à supporter sans inconvénients pour sa santé l'effort qui lui est demandé;
-e) l'élève a passé les tests psychopédagogiques standardisés organisés par la direction générale du cycle d'orientation pour le passage au degré secondaire I;
+e) l'élève a passé les tests psychopédagogiques standardisés organisés par la direction générale de l’enseignement obligatoire pour le passage au degré secondaire I; (2)
 f) l'élève a passé avec succès les épreuves cantonales avec les élèves de la 8 e année primaire, ou les épreuves d'admission en 10 e année, organisées par la direction générale
-du cycle d'orientation et dont les résultats doivent lui permettre d'entrer respectivement dans le regroupement 3 de 9e année ou la section littéraire-scientifique (LS) de 10 e
-année;
+de l’enseignement obligatoire et dont les résultats doivent lui permettre d'entrer respectivement dans le regroupement 3 de 9e année ou la section littéraire-scientifique (LS) de
+10e année; (2)
 g) l'élève a eu un entretien avec le ou la psychologue de l'établissement scolaire dans lequel il serait admis, portant sur ses aptitudes intellectuelles et affectives ainsi que sur sa
 motivation;
 Dispense d'âge de 9 e année en 11 e année du cycle d'orientation
 h) un certificat médical présenté par les représentants légaux de l'élève et établi par un médecin ou par le service de santé de l'enfance et de la jeunesse (1) atteste que l'élève
 est apte à supporter sans inconvénients pour sa santé l'effort qui lui est demandé;
-i) l'élève a passé avec succès les épreuves pédagogiques organisées par la direction générale du cycle d'orientation et ses résultats lui permettent d'accéder à la section littérairescientifique (LS);
+i) l'élève a passé avec succès les épreuves pédagogiques organisées par la direction générale de l’enseignement obligatoire et ses résultats lui permettent d'accéder à la section
+littéraire-scientifique (LS);(2)
 j) l'élève a eu un entretien avec le ou la psychologue de l'établissement scolaire dans lequel il serait admis, portant sur ses aptitudes intellectuelles et affectives ainsi que sur sa
 motivation et son projet d'orientation.
 3 La direction générale concernée communique sa décision motivée aux représentants légaux de l'élève.
@@ -87,8 +89,11 @@ R relatif aux dispenses d’âge
 Entrée en vigueur
 
 24.04.2013
+25.06.2014
 
 01.05.2013
+25.08.2014
 
 Modifications :
 1. n.t. : Remplacement de « service de santé de la jeunesse » par « service de santé de l'enfance et de la jeunesse » : 5/2a, 5/2d, 5/2h
+2. n.t. : 5/2c, 5/2e, 5/2f, 5/2i
