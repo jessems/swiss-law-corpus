@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.10"
 title: "Règlement relatif au traitement des chargées et chargés d'enseignement, maîtresses et maîtres en formation de l'enseignement secondaire, maîtresses et maîtres stagiaires en responsabilité, suppléantes et suppléants dans l'enseignement primaire, ainsi que suppléantes et suppléants dans l'enseignement secondaire"
 lang: "fr"
-version: "2013-07-03"
-source: "https://www.lexfind.ch/tolv/171988/fr"
+version: "2014-08-25"
+source: "https://www.lexfind.ch/tolv/171989/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31095"
 format: "pdf"
 ---
@@ -102,10 +102,17 @@ Art. 7 Analyse des prestations durant la période probatoire
 1 Durant la période probatoire, la maîtresse ou le maître fait l’objet d’une évaluation qui débouche sur un rapport annuel élaboré sous la responsabilité générale de la direction à
 laquelle l’enseignant est rattaché au plan administratif.
 2 Demeure réservé l’avis de non-renouvellement selon les dispositions du statut des membres du corps enseignant.
-Art. 8 Augmentations annuelles
+Art. 7A (9) Prolongation de la période probatoire
 
+La période probatoire peut être prolongée :
+a) d'un an au maximum en cas d'absence, quels qu'en soient les motifs, dépassant 180 jours civils durant les 2 années scolaires précédentes. La nomination ne sera possible, en
+principe, que si les absences, quels qu'en soient les motifs, ne dépassent pas 60 jours civils en dehors des vacances scolaires pendant la prolongation de la période probatoire.
+Font exception les seuls cas de maternité qui peuvent donner lieu à une prolongation de la période probatoire de 2 ans au maximum;
+b) exceptionnellement, d’un an au maximum en cas de prestations insuffisantes;
+c) exceptionnellement, d'un an au maximum si la procédure de nomination ne peut pas aboutir pour des motifs qui sont imputables au collaborateur.
+Art. 8 Augmentations annuelles
 1 Les maîtresses et maîtres sont mis au bénéfice des augmentations annuelles prévues dans la loi dès leur engagement. Le traitement minimal correspond à la classe de fonction
-position 0 de l’échelle des traitements, le traitement maximal à la classe de fonction, position 12, sous réserve des augmentations dites « supplémentaires ».
+position 0 de l’échelle des traitements, le traitement maximal à la classe de fonction, position 22.(9)
 2 Lorsque le traitement initial se situe en dessous de la classe de fonction, le traitement de la maîtresse ou du maître est coulissé dans sa classe de fonction à l'obtention du titre requis
 pour l'enseignement.
 
@@ -173,13 +180,9 @@ classe 16
 
 b) maîtresses et maîtres en formation dans l'enseignement professionnel :
 1° maîtresses et maîtres d'enseignement professionnel, cheffes et chefs de culture :
-
 classe 18
-
 2° maîtresses et maîtres de métiers, maîtresses et maîtres de culture pratique :
-
 classe 17
-
 c) maîtresses et maîtres stagiaires en responsabilité :
 1° maîtresses et maîtres d'enseignement général :
 
@@ -193,11 +196,8 @@ classe 15
 – autres disciplines (économie familiale, alimentation et textile, ainsi que travaux manuels) : classe 14
 d) suppléantes et suppléants dans l'enseignement secondaire :
 1° maîtresses et maîtres d'enseignement général ou professionnel :
-
 classe 18
-
 2° maîtresses et maîtres de métiers, maîtresses et maîtres de culture pratique :
-
 classe 17
 
 3° maîtresses et maîtres d'enseignement spécial :
@@ -210,15 +210,10 @@ classe 15
 classe 14
 
 e) suppléantes et suppléants auxiliaires :
-
 1° maîtresses et maîtres d'enseignement général ou professionnel :
-
 classe 16
-
 2° maîtresses et maîtres de métiers, maîtresses et maîtres de culture pratique :
-
 classe 15
-
 3° maîtresses et maîtres d'enseignement spécial :
 – éducation physique :
 
@@ -267,6 +262,7 @@ Modifications :
 6. n.t. : intitulé du règlement, 9, 11, 12
 7. n.t. : rectification selon 7C/1, B 2 05 (2°cons., 5/2)
 8. n.t. : 9, 10/a 2°, 10/b 2°
+9. n. : 7A; n.t. : 8/1
 
 22.10.2003 30.10.2003
 29.11.2004 01.09.2003
@@ -276,3 +272,4 @@ Modifications :
 09.06.2010 15.08.2010
 31.08.2010 31.08.2010
 26.06.2013 03.07.2013
+11.06.2014 25.08.2014
