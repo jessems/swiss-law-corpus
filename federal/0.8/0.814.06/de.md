@@ -4,8 +4,8 @@ sr: "0.814.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/610"
 title: "Übereinkommen vom 25. Februar 1991 über die Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen (Übereinkommen von Espoo) (mit Anhängen)"
 lang: "de"
-version: "2013-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20130219/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20130219-de-pdf-a.pdf"
+version: "2014-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20140826/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20140826-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 16. September 1996
 In Kraft getreten für die Schweiz am 10. September 1997
 
-(Stand am 19. Februar 2013)
+(Stand am 26. August 2014)
 
 Die Parteien dieses Übereinkommens,
 in Anbetracht der Wechselbeziehung zwischen wirtschaftlichen Aktivitäten und
@@ -66,6 +66,7 @@ vom Verwaltungsrat des UN-Umweltprogramms (UNEP) verabschiedeten Ziele und
 Grundsätze für die UVP und der Ministererklärung über nachhaltige Entwicklung
 (Mai 1990 in Bergen, Norwegen)
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Begriffsbestimmungen
@@ -104,16 +105,17 @@ ix) «zuständige Behörde» die nationale Behörde bzw. Behörden, die von eine
 Partei für die Wahrnehmung der Aufgaben nach diesem Übereinkommen für
 zuständig erklärt worden ist bzw. sind, und/oder die Behörde bzw. Behörden, der bzw. denen von einer Partei Befugnisse zur Entscheidung über ein
 Vorhaben übertragen worden sind;
-x)
 2
 
-«die Öffentlichkeit» eine oder mehrere natürliche oder juristische Personen.
-
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
-
-Art. 2
+Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
 
 0.814.06
+
+x)4 «die Öffentlichkeit» eine oder mehrere natürliche oder juristische Personen
+und, in Übereinstimmung mit den innerstaatlichen Rechtsvorschriften oder
+der innerstaatlichen Praxis, deren Vereinigungen, Organisationen oder
+Gruppen.
+Art. 2
 
 Allgemeine Bestimmungen
 
@@ -138,6 +140,18 @@ den jeweiligen Verfahren zur UVP mitzuwirken, und stellt sicher, dass die Öffen
 Strategien, Pläne und Programme anzuwenden.
 8. Dieses Übereinkommen berührt nicht das Recht der Parteien, innerstaatliche
 Gesetze, Verordnungen, Verwaltungsvorschriften oder geltende Rechtspraktiken
+4
+
+Fassung gemäss Beschluss II/14 vom 27. Febr. 2001, in Kraft getreten für die Schweiz am
+26. Aug. 2014 (AS 2014 3167). Siehe auch den Geltungsbereich zu dieser Änderung am
+Schluss des vorliegenden Textes.
+
+3
+
+0.814.06
+
+Schutz des ökologischen Gleichgewichts
+
 zum Schutz von Informationen anzuwenden, deren Weitergabe der Wahrung von
 Geschäftsgeheimnissen oder der nationalen Sicherheit abträglich wäre.
 9. Dieses Übereinkommen berührt nicht das Recht einzelner Parteien, strengere als
@@ -145,12 +159,7 @@ die in diesem Übereinkommen festgelegten Massnahmen zu ergreifen, gegebenenfall
 10. Dieses Übereinkommen berührt nicht die völkerrechtlichen Verpflichtungen der
 Parteien in Bezug auf Projekte, die grenzüberschreitende Auswirkungen tatsächlich
 haben oder wahrscheinlich haben werden.
-3
-
-0.814.06
 Art. 3
-
-Schutz des ökologischen Gleichgewichts
 
 Benachrichtigung
 
@@ -183,6 +192,9 @@ zu entscheiden, ob sie eine UVP aufgrund ihrer innerstaatlichen Rechtsvorschrift
 und Praktiken durchführen will, unberührt.
 5. Die Ursprungspartei übermittelt, sofern dies noch nicht geschehen ist, der betroffenen Partei nach Eingang einer Mitteilung derselben, dass sie am Verfahren der
 UVP mitzuwirken wünscht, folgendes:
+
+4
+
 a)
 
 relevante Informationen über das Verfahren der UVP, unter Angabe der Frist
@@ -192,6 +204,10 @@ b)
 
 relevante Informationen über das Vorhaben und dessen möglicherweise erheblichen, grenzüberschreitenden nachteiligen Auswirkungen.
 
+Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
+
+0.814.06
+
 6. Eine betroffene Partei übermittelt der Ursprungspartei auf deren Ersuchen die
 zumutbarerweise zu beschaffenden Informationen über die möglicherweise betroffene Umwelt im Zuständigkeitsbereich der betroffenen Partei, soweit solche Angaben
 für die Ausarbeitung der Dokumentation zur UVP erforderlich sind. Die Informationen sind umgehend, gegebenenfalls über eine gemeinsame Stelle, soweit eine solche
@@ -199,13 +215,7 @@ besteht, zu übermitteln.
 7. Glaubt eine Partei, dass sie von erheblichen nachteiligen grenzüberschreitenden
 Auswirkungen eines in Anhang I aufgeführten Vorhabens betroffen wäre, und ist
 keine Benachrichtigung gemäss Absatz 1 dieses Artikels erfolgt, tauschen die beteiligten Parteien auf Ersuchen der betroffenen Partei ausreichende Informationen aus,
-um die Frage der Wahrscheinlichkeit von erheblichen nachteiligen grenzüberschrei4
-
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
-
-0.814.06
-
-tenden Auswirkungen zu erörtern. Falls diese Parteien übereinstimmend die Wahrscheinlichkeit von erheblichen nachteiligen grenzüberschreitenden Auswirkungen
+um die Frage der Wahrscheinlichkeit von erheblichen nachteiligen grenzüberschreitenden Auswirkungen zu erörtern. Falls diese Parteien übereinstimmend die Wahrscheinlichkeit von erheblichen nachteiligen grenzüberschreitenden Auswirkungen
 bejahen, finden die Bestimmungen dieses Übereinkommens entsprechende Anwendung. Falls sich diese Parteien nicht darüber einigen können, ob erhebliche nachteilige grenzüberschreitende Auswirkungen wahrscheinlich sind, kann jede dieser
 Parteien die Angelegenheit einer Untersuchungskommission entsprechend Anhang IV zwecks Stellungnahme zu der Wahrscheinlichkeit von erheblichen nachteiligen grenzüberschreitenden Auswirkungen vorlegen, sofern sie sich nicht auf ein
 anderes Verfahren zur Regelung dieser Frage einigen.
@@ -238,6 +248,12 @@ Nach Fertigstellung der Dokumentation zur UVP nimmt die Ursprungspartei ohne
 über die möglichen grenzüberschreitenden Auswirkungen des Vorhabens und über
 Massnahmen zu deren Reduzierung oder Beseitigung. Gegenstand der Beratungen
 kann folgendes sein:
+5
+
+0.814.06
+
+Schutz des ökologischen Gleichgewichts
+
 a)
 
 mögliche Alternativen zum Vorhaben, einschliesslich des Verzichts, sowie
@@ -252,12 +268,6 @@ Vorhabens und
 c)
 
 sonstige massgebliche Fragen im Zusammenhang mit dem Vorhaben.
-
-5
-
-0.814.06
-
-Schutz des ökologischen Gleichgewichts
 
 Bei der Aufnahme solcher Beratungen vereinbaren die Parteien eine angemessene
 Beratungsdauer. Die Beratungen können über ein entsprechendes gemeinsames
@@ -285,17 +295,16 @@ Projektes und die Feststellung etwaiger grenzüberschreitender nachteiliger Ausw
 die in Anhang V angegebenen Ziele durchgeführt werden.
 2. Wenn die Ursprungspartei oder die betroffene Partei aufgrund der Beurteilung
 nach der Projektdurchführung ausreichenden Grund zur Annahme hat, dass erhebliche, grenzüberschreitende nachteilige Auswirkungen gegeben sind, oder wenn
+6
+
+Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
+
+0.814.06
+
 Faktoren, die zu solchen Auswirkungen führen können, festgestellt worden sind,
 informiert sie die andere Partei unverzüglich. Die beteiligten Parteien beraten daraufhin über die notwendigen Massnahmen zur Reduzierung oder Beseitigung der
 Auswirkungen.
-
-6
-
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
-
 Art. 8
-
-0.814.06
 
 Bi- und multilaterale Zusammenarbeit
 
@@ -347,7 +356,6 @@ Zeitpunkten oder auf schriftlichen Antrag einer der Parteien unter der Vorausset
 abgehalten, dass der Antrag innerhalb von sechs Monaten nach seiner Übermittlung
 an die Parteien durch das Sekretariat mindestens von einem Drittel der Parteien
 befürwortet wird.
-
 7
 
 0.814.06
@@ -418,7 +426,7 @@ c)
 
 Wahrnehmung sonstiger Aufgaben, die nach diesem Übereinkommen vorgesehen sind oder gegebenenfalls von den Parteien festgelegt werden.
 
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
+Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
 
 Art. 14
 
@@ -435,7 +443,7 @@ neunzig Tage vorher vom Sekretariat an die Parteien verteilt worden sind.
 zu diesem Übereinkommen einen Konsens zu erzielen. Wenn alle Möglichkeiten zur
 Herbeiführung eines Konsenses erschöpft sind und keine Einigung erzielt wurde,
 wird die Änderung notfalls auf dem Abstimmungswege durch eine DreiviertelMehrheit der auf der Konferenz vertretenen und abstimmenden Parteien angenommen.
-4.4 Die entsprechend Absatz 3 dieses Artikels angenommenen Änderungen dieses
+4.5 Die entsprechend Absatz 3 dieses Artikels angenommenen Änderungen dieses
 Übereinkommens werden vom Depositar allen Parteien zur Ratifizierung, Genehmigung oder Annahme vorgelegt. Für die Parteien, die sie ratifiziert, genehmigt oder
 angenommen haben, treten sie am neunzigsten Tage nach dem Zeitpunkt in Kraft, an
 dem von mindestens Dreivierteln der Parteien eine Ratifikations- oder Genehmigungsurkunde oder eine Annahmeerklärung beim Depositar hinterlegt wurde. Danach treten sie für jede andere Vertragspartei am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu dem sie ihre Ratifikations-, Genehmigungsurkunde oder eine
@@ -458,7 +466,7 @@ dem Depositar schriftlich erklären, dass sie im Fall einer Streitigkeit, die ni
 entsprechend dem vorstehenden Absatz 1 beigelegt wird, eines oder beide der folgenden Mittel zur Beilegung von Streitigkeiten als verbindlich gegenüber jeder
 Partei, die dieselbe Verpflichtung eingeht, anerkennt:
 
-4
+5
 
 a)
 
@@ -499,28 +507,46 @@ Ratifikation, Annahme, Genehmigung und Beitritt
 durch die Unterzeichnerstaaten und die Organisationen der regionalen Wirtschaftsintegration.
 2. Dieses Übereinkommen liegt ab dem 3. September 1991 für die in Artikel 16
 genannten Staaten und Organisationen zum Beitritt auf.
-3. Die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden werden
+3.6 Jeder nicht in Absatz 2 genannte Staat, der Mitglied der Vereinten Nationen ist,
+kann dem Übereinkommen mit Genehmigung der Konferenz der Parteien beitreten.
+Die Konferenz der Parteien prüft oder genehmigt kein Beitrittsersuchen eines solchen Staates, solange dieser Absatz nicht für alle Staaten und Organisationen, die
+am 27. Februar 2001 Vertragsparteien dieses Übereinkommens waren, in Kraft
+getreten ist.
+4.7 Die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden werden
 beim Generalsekretär der Vereinten Nationen hinterlegt, der die Aufgaben des
 Depositars wahrnimmt.
-4. Für jede der in Artikel 16 genannten Organisationen, die diesem Übereinkommen
-beitritt, ohne dass einer ihrer Mitgliedstaaten Partei des Übereinkommens ist, sind
-alle Verpflichtungen aus diesem Übereinkommen verbindlich. Sind ein oder mehrere Mitgliedstaaten einer solchen Organisation Parteien des Übereinkommens, so
-entscheiden die Organisationen und ihre Mitgliedstaaten über ihre jeweilige Verantwortlichkeit für die Erfüllung ihrer Verpflichtungen aus diesem Übereinkommen. In
-solchen Fällen sind die Organisationen und ihre Mitgliedstaaten nicht berechtigt,
-ihre Rechte aus diesem Übereinkommen gleichzeitig auszuüben.
-5. In ihren Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden geben
+5.8 Für jede der in Artikel 16 genannten Organisationen, die diesem Übereinkommen beitritt, ohne dass einer ihrer Mitgliedstaaten Partei des Übereinkommens ist,
+sind alle Verpflichtungen aus diesem Übereinkommen verbindlich. Sind ein oder
+mehrere Mitgliedstaaten einer solchen Organisation Parteien des Übereinkommens,
+so entscheiden die Organisationen und ihre Mitgliedstaaten über ihre jeweilige
+Verantwortlichkeit für die Erfüllung ihrer Verpflichtungen aus diesem Überein6
+
+7
+8
+
+10
+
+Eingefügt durch Beschluss II/14 vom 27. Febr. 2001, in Kraft getreten für die Schweiz am
+26. Aug. 2014 (AS 2014 3167). Siehe auch den Geltungsbereich zu dieser Änderung am
+Schluss des vorliegenden Textes.
+Ursprünglich: Abs. 3.
+Ursprünglich: Abs. 4.
+
+Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
+
+0.814.06
+
+kommen. In solchen Fällen sind die Organisationen und ihre Mitgliedstaaten nicht
+berechtigt, ihre Rechte aus diesem Übereinkommen gleichzeitig auszuüben.
+6.9 In ihren Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden geben
 die in Artikel 16 genannten Organisationen der regionalen Wirtschaftsintegration
 den Umfang ihrer Zuständigkeit für die unter dieses Übereinkommen fallenden
 Angelegenheiten an. Sie unterrichten ausserdem den Depositar von jeder relevanten
 Änderung des Umfangs ihrer Zuständigkeit.
-
-10
-
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
-
+7.10 Von jedem Staat oder jeder Organisation, der/die dieses Übereinkommen ratifiziert, annimmt oder genehmigt, wird angenommen, dass er/sie gleichzeitig die
+Änderung des Übereinkommens, die in dem auf der zweiten Konferenz der Parteien
+gefassten Beschluss II/14 enthalten ist, ratifiziert, annimmt oder genehmigt.
 Art. 18
-
-0.814.06
 
 Inkrafttreten
 
@@ -547,9 +573,14 @@ Art. 20
 Verbindlicher Wortlaut
 
 Die Urschrift dieses Übereinkommens, deren englischer, französischer und russischer Wortlaut gleichermassen verbindlich ist, wird beim Generalsekretär der Vereinten Nationen hinterlegt.
-Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterzeichnet.
-Geschehen zu Espoo (Finnland) am fünfundzwanzigsten Februar neunzehnhunderteinundneunzig.
-(Es folgen die Unterschriften)
+
+9
+10
+
+Ursprünglich: Abs. 5.
+Eingefügt durch Beschluss II/14 vom 27. Febr. 2001, in Kraft getreten für die Schweiz am
+26. Aug. 2014 (AS 2014 3167). Siehe auch den Geltungsbereich zu dieser Änderung am
+Schluss des vorliegenden Textes.
 
 11
 
@@ -557,6 +588,15 @@ Geschehen zu Espoo (Finnland) am fünfundzwanzigsten Februar neunzehnhunderteinu
 
 Schutz des ökologischen Gleichgewichts
 
+Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterzeichnet.
+Geschehen zu Espoo (Finnland) am fünfundzwanzigsten Februar neunzehnhunderteinundneunzig.
+(Es folgen die Unterschriften)
+
+12
+
+Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
+
+0.814.06
 Anhang I
 
 Liste der Projekte
@@ -573,7 +613,7 @@ Asbest und asbesthaltigen Erzeugnissen, und zwar mit einer Jahresproduktion von
 mehr als 20 000 t Fertigerzeugnissen im Falle von Asbestzementprodukten, von
 mehr als 50 t Fertigerzeugnissen im Fall von Reibungsbelägen und mit einem Jahreseinsatz von mehr als 200 t Asbest bei anderen Verwendungszwecken.
 6. Integrierte chemische Anlagen.
-7. Bau von Autobahnen5, Autostrassen6 und Eisenbahn-Fernstrecken sowie von
+7. Bau von Autobahnen11, Autostrassen12 und Eisenbahn-Fernstrecken sowie von
 Flugplätzen mit einer Start- und/oder Landebahn-Grundlänge von 2100 m und mehr.
 8. Öl- und Gaspipelines grossen Durchmessers.
 9. Seehäfen sowie Binnenschifffahrtswege und -häfen, die Schiffen mit einer Tragfähigkeit von mehr als 1350 t zugänglich sind.
@@ -581,9 +621,7 @@ Flugplätzen mit einer Start- und/oder Landebahn-Grundlänge von 2100 m und mehr
 Deponielagerung giftiger und gefährlicher Abfälle.
 11. Grosse Talsperren und Stauseen.
 
-5
-
-6
+11
 
 12
 
@@ -597,9 +635,11 @@ c) als Autobahn besonders gekennzeichnet ist.
 Eine Autostrasse ist eine Strasse, die ausschliesslich für die Benützung mit Motorfahrzeugen bestimmt, nur über niveaufreie Kreuzungen zugänglich ist und auf der besonders
 das Anhalten und Parken auf der Fahrbahn verboten ist.
 
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
+13
 
 0.814.06
+
+Schutz des ökologischen Gleichgewichts
 
 12. Massnahmen zur Grundwasserentnahme, soweit die jährliche Wasserabzugsmenge mindestens 10 Millionen m3 beträgt.
 13. Herstellung von Zellstoff und Papier im Umfang von mindestens 200 t (luftgetrocknet) täglich.
@@ -609,19 +649,15 @@ von Erzen öder Kohle.
 16. Grössere Anlagen zur Lagerung von Mineralöl, petrochemischen oder chemischen Erzeugnissen.
 17. Abholzung grosser Flächen.
 
-13
+14
+
+Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
 
 0.814.06
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang II
 
 Inhalt der Dokumentation zur UVP
 Entsprechend Artikel 4 hat die Dokumentation zur UVP mindestens folgende Angaben zu enthalten:
-
-14
-
 a)
 
 eine Beschreibung des Vorhabens und seines Zwecks,
@@ -660,9 +696,12 @@ i)
 
 eine nichttechnische Zusammenfassung, gegebenenfalls mit Anschauungsmaterial (Karten, Diagramme usw.).
 
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
+15
 
 0.814.06
+
+Schutz des ökologischen Gleichgewichts
+
 Anhang III
 
 Allgemeine Kriterien als Anhaltspunkte bei der Ermittlung
@@ -690,12 +729,11 @@ die Tragfähigkeit der Umwelt überfordert.
 einer Landesgrenze durchgeführt werden sollen, sowie weiter entfernte Vorhaben,
 die erhebliche, grenzüberschreitende Wirkungen in grosser Entfernung vom Durchführungsort auslösen könnten.
 
-15
+16
+
+Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
 
 0.814.06
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang IV
 
 Untersuchungsverfahren
@@ -725,9 +763,6 @@ der die Benennung innerhalb der nächsten zwei Monate vornimmt.
 5. Die Untersuchungskommission gibt sich eine Geschäftsordnung.
 6. Die Untersuchungskommission kann alle zur Erfüllung ihrer Aufgaben erforderlichen Massnahmen ergreifen.
 7. Die am Untersuchungsverfahren beteiligten Parteien haben die Arbeit der Untersuchungskommission zu erleichtern und insbesondere unter Nutzung aller verfügbaren Mittel:
-
-16
-
 a)
 
 ihr alle sachdienlichen Unterlagen, Einrichtungen und Informationen zur
@@ -737,9 +772,11 @@ b)
 
 es ihr bei Bedarf zu ermöglichen, Zeugen oder Sachverständige hinzuzuziehen und deren Aussagen entgegenzunehmen.
 
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
+17
 
 0.814.06
+
+Schutz des ökologischen Gleichgewichts
 
 8. Die Parteien und die Sachverständigen haben die Vertraulichkeit aller Informationen zu wahren, die sie während der Tätigkeit der Untersuchungskommission vertraulich erhalten.
 9. Falls eine der am Untersuchungsverfahren beteiligten Parteien nicht vor der
@@ -763,19 +800,15 @@ dieser Frist um höchstens zwei Monate als notwendig erachtet.
 anerkannte wissenschaftliche Grundsätze zu stützen. Die Untersuchungskommission
 übermittelt das abschliessende Gutachten den am Untersuchungsverfahren beteiligten Parteien und dem Sekretariat.
 
-17
+18
+
+Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
 
 0.814.06
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang V
 
 Beurteilung nach Projektdurchführung
 Die Beurteilung hat insbesondere folgenden Zweck:
-
-18
-
 a)
 
 Kontrolle der Einhaltung der in der Projektgenehmigung gestellten Bedingungen sowie der Wirksamkeit von Massnahmen zur Reduzierung der Auswirkungen,
@@ -788,9 +821,11 @@ c)
 
 Überprüfung früherer Prognosen, um die Erfahrungen für künftige gleichartige Projekte weiterzugeben.
 
+19
+
 0.814.06
 
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
+Schutz des ökologischen Gleichgewichts
 
 Anhang VI
 
@@ -800,6 +835,9 @@ Regelungen treffen oder den Bereich bestehender institutioneller Regelungen im
 Rahmen bi- oder multilateraler Vereinbarungen erweitern, um diesem Übereinkommen volle Wirksamkeit zu verleihen.
 2. Bi- und multilaterale Übereinkommen oder sonstige Vereinbarungen können
 folgendes umfassen:
+
+20
+
 a)
 
 zusätzliche Vorschriften für die Durchführung dieses Übereinkommens, wobei die besonderen Gegebenheiten in der betreffenden Teilregion zu berücksichtigen sind,
@@ -839,12 +877,9 @@ g)
 gegebenenfalls gemeinsame Durchführung von Umweltverträglichkeitsprüfungen, Ausarbeitung gemeinsamer Überwachungsprogramme, einheitliche
 Eichung von Überwachungsinstrumenten und Vereinheitlichung der Methoden zur Gewährleistung der Kompatibilität der erhaltenen Daten und Informationen.
 
-19
+Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
 
 0.814.06
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang VII
 
 Schiedsverfahren
@@ -876,16 +911,15 @@ Massnahmen ergreifen.
 insbesondere unter Nutzung aller verfügbaren Mittel:
 a)
 
-20
-
 ihm alle sachdienlichen Unterlagen, Einrichtungen und Informationen zur
 Verfügung zu stellen und
 
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
-
-b)
+21
 
 0.814.06
+b)
+
+Schutz des ökologischen Gleichgewichts
 
 es ihm bei Bedarf zu ermöglichen, Zeugen oder Sachverständige hinzuzuziehen und deren Aussagen entgegenzunehmen.
 
@@ -919,13 +953,13 @@ gefällt hat, oder wenn letzteres nicht damit befasst werden kann, einem anderen
 Gericht vorgelegt werden, das zu diesem Zweck in derselben Weise wie das erste
 gebildet wird.
 
-21
+22
+
+Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
 
 0.814.06
 
-Schutz des ökologischen Gleichgewichts
-
-Geltungsbereich am 20. Mai 20107
+Geltungsbereich des Übereinkommens am 20. Mai 201013
 Vertragsstaaten
 
 Ratifikation
@@ -1102,15 +1136,15 @@ Serbien
 17. März
 2008
 
-7
-
-22
+13
 
 AS 2003 4114, 2006 3443 und 2010 2301. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
+23
+
 0.814.06
 
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
+Schutz des ökologischen Gleichgewichts
 
 Vertragsstaaten
 
@@ -1185,6 +1219,8 @@ a
 b
 c
 
+24
+
 Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
@@ -1194,10 +1230,152 @@ Für das Königreich in Europa.
 28. Mai 1993: Nachfolge zur Unterzeichnung der Tschechoslowakei vom 30. Aug. 1991.
 30. Sept. 1993: Nachfolge zur Unterzeichnung der Tschechoslowakei vom 30. Aug. 1991.
 
-23
+Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
 
 0.814.06
 
-24
+Geltungsbereich der Änderung der Art. 1 Ziff. x) und 17
+am 17. September 201414
+Vertragsstaaten
+
+Ratifikation
+
+Inkrafttreten
+
+Albanien
+Belarus
+Bulgarien
+Deutschland
+Estland
+Europäische Union
+Finnland
+Kroatien
+Litauen
+Luxemburg
+Malta
+Montenegro
+Niederlandea
+Norwegen
+Österreich
+Polen
+Rumänien
+Schweden
+Schweiz
+Slowakei
+Slowenien
+Spanien
+Tschechische Republik
+Ungarn
+
+12. Mai
+2006
+23. März
+2011
+25. Januar
+2007
+8. August
+2002
+12. April
+2010
+18. Januar
+2008
+19. Februar
+2014
+11. Februar
+2009
+22. März
+2011
+5. Mai
+2003
+28. Mai
+2014
+9. Juli
+2009
+14. April
+2009
+24. Februar
+2010
+14. September 2006
+20. Juli
+2004
+16. November 2006
+30. März
+2006
+16. Juni
+2010
+29. Mai
+2008
+25. März
+2014
+16. Juli
+2008
+18. April
+2007
+29. Mai
+2009
+
+26. August
+26. August
+26. August
+26. August
+26. August
+26. August
+26. August
+26. August
+26. August
+26. August
+26. August
+26. August
+26. August
+26. August
+26. August
+26. August
+26. August
+26. August
+26. August
+26. August
+26. August
+26. August
+26. August
+26. August
+
+a
+
+14
+
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+
+Für das Königreich in Europa.
+
+AS 2014 3167
+
+25
+
+0.814.06
+
+26
 
 Schutz des ökologischen Gleichgewichts
