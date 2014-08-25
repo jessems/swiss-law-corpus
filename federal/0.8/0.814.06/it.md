@@ -4,14 +4,14 @@ sr: "0.814.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/610"
 title: "Convenzione del 25 febbraio 1991 sulla valutazione dell'impatto ambientale in un contesto transfrontaliero (Conv. di Espoo) (con appendici)"
 lang: "it"
-version: "2013-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20130219/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20130219-it-pdf-a.pdf"
+version: "2014-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20140826/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20140826-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
-0.814.06
+Erreur ! Source du renvoi introuvable.0.814.06
 
 Convenzione
 sulla valutazione dell’impatto ambientale in un contesto
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 13 giugno 19962
 Ratificata con strumenti depositati dalla Svizzera il 16 settembre 1996
 Entrata in vigore per la Svizzera il 10 settembre 1997
 
-(Stato 20 maggio 2010)
+Erreur ! Source du renvoi introuvable. (Stato 26 agosto 2014)
 
 Le Parti alla presente Convenzione,
 consapevoli delle reciproche incidenze delle attività economiche e delle loro conseguenze sull’ambiente,
@@ -30,8 +30,7 @@ risolute ad intensificare la cooperazione internazionale nel settore della valut
 dell’impatto ambientale soprattutto in un contesto transfrontaliero,
 consapevoli della necessità e dell’importanza di elaborare una politica di natura
 anticipatoria e di prevenire, attenuare e tenere sotto controllo ogni impatto pregiudizievole importante per l’ambiente in generale, soprattutto in un contesto transfrontaliero,
-richiamando le disposizioni pertinenti dello Statuto del 26 giugno 19453 delle
-Nazioni Unite, la Dichiarazione della Conferenza delle Nazioni Unite sull’ambiente
+richiamando le disposizioni pertinenti dello Statuto del 26 giugno 19453 delle Nazioni Unite, la Dichiarazione della Conferenza delle Nazioni Unite sull’ambiente
 (Conferenza di Stoccolma), l’Atto finale della Conferenza sulla sicurezza e la cooperazione in Europa (CSCE) ed i documenti di chiusura delle Riunioni di Madrid e
 Vienna dei delegati degli Stati che hanno partecipato alla CSCE,
 notando con soddisfazione i provvedimenti che gli Stati stanno adottando affinché la
@@ -55,9 +54,9 @@ RS 0.120
 
 1
 
-0.814.06
+Erreur ! Source du renvoi introuvable.0.814.06
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 tenendo presente gli sforzi spiegati dalle organizzazioni internazionali per promuovere la prassi della valutazione dell’impatto ambientale a livello sia nazionale
 che internazionale, tenendo conto dei lavori effettuati a questo proposito sotto gli
@@ -67,6 +66,7 @@ dell’impatto ambientale adottati dal Consiglio di Amministrazione del Programm
 delle Nazioni Unite per l’Ambiente, e della Dichiarazione ministeriale su di uno
 sviluppo durevole (maggio 1990 Bergen, Norvegia),
 hanno convenuto quanto segue:
+
 Art. 1
 
 Definizioni
@@ -91,34 +91,31 @@ v)
 
 l’espressione «attività prevista» indica ogni attività o ogni progetto mirante a
 modificare sensibilmente un’attività, e per la cui esecuzione è richiesta una
-decisione di un’Autorità competente secondo ogni procedura nazionale
-applicabile;
+decisione di un’Autorità competente secondo ogni procedura nazionale applicabile;
 
 vi) l’espressione «valutazione dell’impatto ambientale» indica una procedura
 nazionale finalizzata a valutare il probabile impatto sull’ambiente di un’attività prevista;
 vii) l’espressione «impatto» significa ogni effetto ambientale di un’attività prevista, in particolare sulla salute e la sicurezza, la flora, la fauna, il suolo, l’aria,
-l’acqua, il clima, il paesaggio ed i monumenti storici o altre costruzioni,
-oppure l’interazione tra questi fattori; indica altresì gli effetti sul patrimonio
+l’acqua, il clima, il paesaggio ed i monumenti storici o altre costruzioni, oppure l’interazione tra questi fattori; indica altresì gli effetti sul patrimonio
 culturale e le condizioni socio-economiche che risultano da modifiche di
 questi fattori;
-viii) l’espressione «impatto transfrontaliero» significa ogni impatto, e non esclusivamente un impatto di natura mondiale, derivante, entro i limiti di una
-zona che dipende dalla giurisdizione di una Parte, da una attività prevista la
-cui origine fisica sia situata in tutto o in Parte nella zona dipendente dalla
-giurisdizione di un’altra Parte;
+viii) l’espressione «impatto transfrontaliero» significa ogni impatto, e non esclusivamente un impatto di natura mondiale, derivante, entro i limiti di una zona che dipende dalla giurisdizione di una Parte, da una attività prevista la cui
+
 2
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
-
-0.814.06
-
-ix) l’espressione «Autorità competente» significa l’Autorità (o le Autorità)
-nazionale(i) designata(e) da una Parte per compiere le funzioni di cui nella
-presente Convenzione e/o l’autorità (o le Autorità) abilitata(e) da una Parte
-ad esercitare poteri decisionali concernenti un’attività prevista;
-x)
+Erreur ! transfrontaliero.
+Source du renvoi
+introuvable.0.814.06
+Valutazione dell’impatto ambientale in un contesto
+Conv.
+origine fisica sia situata in tutto o in Parte nella zona dipendente dalla giurisdizione di un’altra Parte;
+ix) l’espressione «Autorità competente» significa l’Autorità (o le Autorità) nazionale(i) designata(e) da una Parte per compiere le funzioni di cui nella presente Convenzione e/o l’autorità (o le Autorità) abilitata(e) da una Parte ad
+esercitare poteri decisionali concernenti un’attività prevista;
+x)4 l’espressione «pubblico» indica una o più persone fisiche o giuridiche e,
+conformemente alla legislazione e alle prassi nazionali, le loro associazioni,
+organizzazioni o gruppi.
 Art. 2
 
-l’espressione «pubblico» indica una o più persone fisiche o giuridiche.
 Disposizioni generali
 
 1. Le Parti adottano, individualmente o insieme, ogni misura appropriata ed efficace
@@ -145,18 +142,22 @@ relative ai criteri applicabili per determinare se un’attività prevista può 
 impatto pregiudizievole importante.
 6. In conformità con le disposizioni della presente Convenzione, la Parte di origine
 offre al pubblico delle zone suscettibili di essere colpite la possibilità di partecipare
+4
+
+Nuovo testo giusta la dec. II/14 del 27 feb. 2001, in vigore per la Svizzera dal 26 ago.
+2014 (RU 2014 3167). Vedi anche il campo d’applicazione di detto emendamento alla fine del presente testo.
+
+3
+
+Erreur ! Source du renvoi introuvable.0.814.06
+
+Protezione dell’equilibrio ecologico
+
 alle procedure pertinenti di valutazione dell’impatto ambientale delle attività previste, e vigila affinché le possibilità offerte al pubblico della Parte colpita siano
 equivalenti a quelle offerte al suo pubblico.
 7. Sono effettuate, almeno nella fase progettuale dell’attività prevista, le valutazioni dell’impatto ambientale prescritte dalla presente Convenzione. Nella misura
 richiesta, le Parti si sforzano di attuare i principi della valutazione dell’impatto
 ambientale nelle politiche, piani e programmi.
-
-3
-
-0.814.06
-
-Protezione dell'equilibrio ecologico
-
 8. Le disposizioni della presente Convenzione non pregiudicano il diritto delle Parti
 di applicare a livello nazionale le leggi, i regolamenti, le disposizioni amministrative
 o le prassi legali ammesse miranti a tutelare le informazioni la cui divulgazione
@@ -187,8 +188,7 @@ informazioni sulla natura della decisione che potrà essere adottata;
 
 c)
 
-l’indicazione di una scadenza ragionevole per la comunicazione di una
-risposta ai sensi del paragrafo 3 del presente articolo, in considerazione della
+l’indicazione di una scadenza ragionevole per la comunicazione di una risposta ai sensi del paragrafo 3 del presente articolo, in considerazione della
 natura dell’attività proposta.
 
 Possono essere incluse le informazioni di cui al paragrafo 5 del presente articolo.
@@ -198,12 +198,16 @@ procedura di valutazione dell’impatto ambientale.
 valutazione dell’impatto ambientale, oppure se non risponde entro il termine specificato nella notifica, le norme dei paragrafi 5 a 8 del presente articolo e quelle degli
 articoli 4 a 7 non si applicano. In tal caso, non è pregiudicato il diritto della Parte di
 origine di determinare se essa deve procedere ad una valutazione dell’impatto ambientale in base alla sua normativa e alla sua prassi nazionale.
+4
+
+Erreur ! transfrontaliero.
+Source du renvoi
+introuvable.0.814.06
+Valutazione dell’impatto ambientale in un contesto
+Conv.
 5. Nel ricevere la risposta della Parte colpita che indica il suo intento di partecipare
 alla procedura di valutazione dell’impatto ambientale, la Parte di origine comunica
 alla Parte colpita, qualora essa non lo abbia ancora fatto:
-
-4
-
 a)
 
 informazioni pertinenti relative alla procedura di valutazione dell’impatto
@@ -214,15 +218,10 @@ b)
 informazioni pertinenti sull’attività prevista e sull’impatto transfrontaliero
 pregiudizievole importante che potrebbe avere.
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
-
-0.814.06
-
 6. La Parte colpita comunica alla Parte di origine, a richiesta di quest’ultima, ogni
 informazione che può ragionevolmente essere ottenuta, concernente l’ambiente
-soggetto alla sua giurisdizione e suscettibile di essere colpito, qualora queste informazioni siano necessarie per costituire il fascicolo di valutazione dell’impatto
-ambientale. Le informazioni sono comunicate rapidamente e, se opportuno, tramite
-un organo comune, qualora esso esista.
+soggetto alla sua giurisdizione e suscettibile di essere colpito, qualora queste informazioni siano necessarie per costituire il fascicolo di valutazione dell’impatto ambientale. Le informazioni sono comunicate rapidamente e, se opportuno, tramite un
+organo comune, qualora esso esista.
 7. Se una Parte ritiene che un’attività proposta figurante nella lista contenuta
 nell’Appendice I avrebbe su di essa un impatto transfrontaliero pregiudizievole
 importante e qualora non ne sia stata data notifica in attuazione delle disposizioni del
@@ -252,7 +251,12 @@ sia distribuita alle Autorità e al pubblico della Parte colpita nelle zone susc
 essere colpite e affinché le osservazioni formulate siano trasmesse all’autorità competente della Parte di origine, sia direttamente, sia, se del caso, tramite la Parte di
 origine, entro un termine ragionevole prima che una decisione definitiva sia adottata
 riguardo all’attività prevista.
+5
+
+Erreur ! Source du renvoi introuvable.0.814.06
 Art. 5
+
+Protezione dell’equilibrio ecologico
 
 Consultazioni in base alla documentazione sulla valutazione
 dell’impatto ambientale
@@ -261,12 +265,6 @@ Dopo aver raccolto la documentazione sulla valutazione dell’impatto ambientale
 Parte di origine inizia senza eccessivo indugio consultazioni con la Parte colpita,
 concernenti in particolar modo l’impatto transfrontaliero che l’attività prevista
 potrebbe avere ed i provvedimenti atti a consentire di ridurre questo impatto o eliminarlo. Le consultazioni possono vertere:
-5
-
-0.814.06
-
-Protezione dell'equilibrio ecologico
-
 a)
 
 su possibili alternative, compresa una «opzione zero», nonché su misure che
@@ -311,15 +309,16 @@ Analisi successiva al progetto
 deve essere effettuata un’analisi successiva al progetto, ed in caso affermativo, quale
 deve esserne la portata, in considerazione dell’impatto transfrontaliero pregiudizievole importante che l’attività che è stata oggetto di una valutazione dell’impatto
 ambientale in conformità con la presente Convenzione può avere. Ogni analisi
+6
+
+Erreur ! transfrontaliero.
+Source du renvoi
+introuvable.0.814.06
+Valutazione dell’impatto ambientale in un contesto
+Conv.
 successiva al progetto dovrà includere, in particolar modo, il monitoraggio dell’attività e la determinazione di ogni impatto transfrontaliero pregiudizievole. Tali funzioni possono essere svolte in vista di conseguire gli obiettivi enumerati all’Appendice V.
 2. Se, dato l’esito dell’analisi successiva al progetto, la Parte di origine o la Parte
 colpita ha ragionevoli motivi di ritenere che l’attività prevista ha un impatto transfrontaliero pregiudizievole importante o se l’esito di tale analisi ha rivelato elementi
-6
-
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
-
-0.814.06
-
 che potrebbero dar luogo a tale impatto, essa ne informa immediatamente l’altra
 Parte. Le Parti interessate intraprendono in tal caso consultazioni sui provvedimenti
 da adottare per diminuire tale impatto o eliminarlo.
@@ -337,8 +336,7 @@ Programmi di ricerca
 Le Parti prevedono in maniera particolare la creazione o l’intensificazione di programmi specifici di ricerca miranti a:
 a)
 
-migliorare i metodi qualitativi e quantitativi di valutazione degli impatti
-delle attività previste;
+migliorare i metodi qualitativi e quantitativi di valutazione degli impatti delle attività previste;
 
 b)
 
@@ -347,13 +345,11 @@ loro ruolo in una gestione integrata dell’ambiente;
 
 c)
 
-analizzare e sorvegliare una corretta attuazione delle decisioni adottate
-riguardo alle attività previste al fine di attenuarne o di prevenirne l’impatto;
+analizzare e sorvegliare una corretta attuazione delle decisioni adottate riguardo alle attività previste al fine di attenuarne o di prevenirne l’impatto;
 
 d)
 
-elaborare metodi che stimolino la creatività nella ricerca di alternative di
-sostituzione e di schemi di produzione e di consumo razionali da un punto di
+elaborare metodi che stimolino la creatività nella ricerca di alternative di sostituzione e di schemi di produzione e di consumo razionali da un punto di
 vista ecologico;
 
 e)
@@ -373,21 +369,19 @@ Riunione delle Parti
 
 1. Le Parti si riuniscono per quanto possibile in occasione delle sessioni annue dei
 Consiglieri dei governi dei Paesi della CEE per i problemi ambientali e dell’acqua.
+7
+
+Erreur ! Source du renvoi introuvable.0.814.06
+
+Protezione dell’equilibrio ecologico
+
 La prima riunione delle Parti è convocata al massimo un anno dopo la data di entrata
 in vigore della presente Convenzione. Successivamente le Parti si riuniscono in ogni
 altro momento che esse ritengono necessario in una delle loro riunioni o qualora una
 di loro ne faccia domanda per iscritto, sotto riserva che tale domanda sia appoggiata
 da almeno un terzo delle Parti entro sei mesi dalla sua comunicazione a tali Parti da
 parte del Segretariato.
-
-7
-
-0.814.06
-
-Protezione dell'equilibrio ecologico
-
-2. Le Parti seguono costantemente l’attuazione della presente Convenzione e,
-tenendo ben presente questo obiettivo:
+2. Le Parti seguono costantemente l’attuazione della presente Convenzione e, tenendo ben presente questo obiettivo:
 a)
 
 verificano le loro politiche e le loro iniziative metodologiche nell’ambito
@@ -397,9 +391,8 @@ le procedure di valutazione dell’impatto ambientale in un contesto transfronta
 b)
 
 si comunicano reciprocamente le informazioni ricavate dalla conclusione e
-dall’attuazione di accordi bilaterali e multilaterali o di altre intese relative
-alla valutazione dell’impatto ambientale in un contesto transfrontaliero, di
-cui una o più di loro sono Parti;
+dall’attuazione di accordi bilaterali e multilaterali o di altre intese relative alla valutazione dell’impatto ambientale in un contesto transfrontaliero, di cui
+una o più di loro sono Parti;
 
 c)
 
@@ -433,8 +426,7 @@ Art. 13
 
 Segretariato
 
-Il Segretario esecutivo della Commissione economica per l’Europa esercita le
-seguenti funzioni di segretariato:
+Il Segretario esecutivo della Commissione economica per l’Europa esercita le seguenti funzioni di segretariato:
 
 8
 
@@ -446,16 +438,16 @@ b)
 
 trasmette alle Parti i rapporti ed altre informazioni ricevute in attuazione delle disposizioni della presente Convenzione;
 
+Erreur ! transfrontaliero.
+Source du renvoi
+introuvable.0.814.06
+Valutazione dell’impatto ambientale in un contesto
+Conv.
 c)
-
-esercita ogni altra funzione che possa esser prevista nella presente Convenzione o che le Parti possano assegnarli.
-
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
 
 Art. 14
 
-0.814.06
-
+esercita ogni altra funzione che possa esser prevista nella presente Convenzione o che le Parti possano assegnarli.
 Emendamenti alla Convenzione
 
 1. Ogni Parte può proporre emendamenti alla presente Convenzione.
@@ -498,16 +490,17 @@ b)
 
 arbitrato, in conformità con la procedura definita all’Appendice VII.
 
+9
+
+Erreur ! Source du renvoi introuvable.0.814.06
+
+Protezione dell’equilibrio ecologico
+
 3. Se le parti alla controversia hanno entrambe accettato i mezzi di composizione
 delle controversie di cui al paragrafo 2 del presente articolo, la controversia può
 essere sottoposta soltanto alla Corte internazionale di giustizia, a meno che le Parti
 non convengano diversamente.
-9
-
-0.814.06
 Art. 16
-
-Protezione dell'equilibrio ecologico
 
 Firma
 
@@ -526,20 +519,47 @@ Ratifica, accettazione, approvazione ed adesione
 1. La presente Convenzione è sottoposta alla ratifica, all’accettazione o all’approvazione degli Stati firmatari e delle Organizzazioni d’integrazione economica regionale firmatarie.
 2. La presente Convenzione è aperta all’adesione degli Stati e delle Organizzazioni
 di cui all’articolo 16 a decorrere dal 3 settembre 1991.
-3. Gli strumenti di ratifica, di accettazione, di approvazione o di adesione sono
+3.5 Ogni altro Stato non menzionato al paragrafo 2 del presente articolo membro
+dell’Organizzazione delle Nazioni Unite può aderire alla Convenzione con l’accordo
+della riunione delle Parti. La riunione delle Parti non esamina né approva la domanda di adesione di detto Stato prima dell’entrata in vigore delle disposizioni del
+presente paragrafo per tutti gli Stati e le Organizzazioni che erano Parti della Convenzione al 27 febbraio 2001.
+4.6 Gli strumenti di ratifica, di accettazione, di approvazione o di adesione sono
 depositati presso il Segretario generale dell’Organizzazione delle Nazioni Unite che
 svolge funzioni di Depositario.
-4. Ogni Organizzazione di cui all’articolo 16 che diviene Parte alla presente Convenzione senza che nessuno dei suoi Stati membri ne sia Parte, è soggetta a tutti gli
+5.7 Ogni Organizzazione di cui all’articolo 16 che diviene Parte alla presente Convenzione senza che nessuno dei suoi Stati membri ne sia Parte, è soggetta a tutti gli
 obblighi che derivano dalla presente Convenzione. Se uno o più Stati membri di tale
 Organizzazione sono Parti alla presente Convenzione, questa Organizzazione ed i
 suoi Stati membri stabiliscono le loro rispettive responsabilità per quanto riguarda
 l’esecuzione degli obblighi stipulati ai sensi della presente Convenzione. In tal caso,
+
+5
+
+6
+7
+
+10
+
+Introdotto dalla dec. II/14 del 27 feb. 2001, in vigore per la Svizzera dal 26 ago. 2014
+(RU 2014 3167). Vedi anche il campo d’applicazione di detto emendamento alla fine del
+presente testo.
+Precedentemente par. 3.
+Precedentemente par. 4.
+
+Erreur ! transfrontaliero.
+Source du renvoi
+introuvable.0.814.06
+Valutazione dell’impatto ambientale in un contesto
+Conv.
 l’Organizzazione e gli Stati membri non sono abilitati ad esercitare contemporaneamente i diritti derivanti dalla presente Convenzione.
-5. Nei loro strumenti di ratifica, di accettazione, di approvazione o di adesione, le
+6.8 Nei loro strumenti di ratifica, di accettazione, di approvazione o di adesione, le
 Organizzazioni d’integrazione economica regionale di cui all’articolo 16 indicano la
 portata delle loro competenze per le materie trattate dalla presente Convenzione.
 Inoltre queste Organizzazioni informano il Depositario di ogni pertinente modifica
 della portata della loro competenza.
+7.9 Si ritiene che ogni Stato o Organizzazione che ratifica, accetta o approva la
+presente Convenzione ratifica, accetta o approva contestualmente l’emendamento
+alla Convenzione di cui alla decisione II/14 adottata dalla seconda riunione delle
+Parti.
 Art. 18
 
 Entrata in vigore
@@ -547,13 +567,6 @@ Entrata in vigore
 1. La presente Convenzione entra in vigore il novantesimo giorno successivo alla
 data del deposito del sedicesimo strumento di ratifica, di accettazione, di approvazione o di adesione.
 2. Ai fini del paragrafo 1 del presente articolo, lo strumento depositato da un’organizzazione d’integrazione economica regionale non sarà considerato come aggiuntivo a quelli depositati dagli Stati membri di tale Organizzazione.
-
-10
-
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
-
-0.814.06
-
 3. Nei confronti di ciascuno Stato o Organizzazione di cui all’articolo 16, che
 ratifica, accetta o approva la presente Convenzione o vi aderisce dopo il deposito del
 sedicesimo strumento di ratifica, di accettazione, di approvazione o di adesione, la
@@ -572,7 +585,21 @@ data del suo ricevimento da parte del Depositario. Tale recesso non ha alcuna in
 prevista che è stata oggetto di una notifica in conformità con il paragrafo 1
 dell’articolo 3 o di una domanda d’inchiesta in base al paragrafo 7 dell’articolo 3
 anteriormente all’entrata in vigore del recesso.
+
+8
+9
+
+Precedentemente par. 5.
+Introdotto dalla dec. II/14 del 27 feb. 2001, in vigore per la Svizzera dal 26 ago. 2014
+(RU 2014 3167). Vedi anche il campo d’applicazione di detto emendamento alla fine del
+presente testo.
+
+11
+
+Erreur ! Source du renvoi introuvable.0.814.06
 Art. 20
+
+Protezione dell’equilibrio ecologico
 
 Testi autentici
 
@@ -583,12 +610,13 @@ presente Convenzione.
 Fatto a Espoo (Finlandia), il venticinque febbraio millenovecentonovantuno.
 (Seguono le firme)
 
-11
+12
 
-0.814.06
-
-Protezione dell'equilibrio ecologico
-
+Erreur ! transfrontaliero.
+Source du renvoi
+introuvable.0.814.06
+Valutazione dell’impatto ambientale in un contesto
+Conv.
 Appendice I
 
 Lista delle attività
@@ -610,20 +638,16 @@ amianto e di prodotti contenenti amianto: per i prodotti in amianto-cemento, imp
 frizione, impianti che producono oltre 50 tonnellate di prodotti finiti l’anno e per
 altre utilizzazioni dell’amianto, impianti che utilizzano oltre 200 tonnellate di amianto l’anno.
 6. Impianti chimici integrati.
-7. Costruzione di autostrade4, di strade espresse5 (superstrade) e di linee ferroviarie
-per il traffico ferroviario a lunga distanza nonché di aeroporti muniti di una pista
+7. Costruzione di autostrade10, di strade espresse11 (superstrade) e di linee ferroviarie per il traffico ferroviario a lunga distanza nonché di aeroporti muniti di una pista
 principale di lunghezza pari o superiore a 2100 metri.
 8. Oleodotti e gasodotti di grande sezione.
 9. Porti commerciali nonché vie d’acqua interne e porti fluviali che consentano il
 passaggio di navi oltre 1350 tonnellate.
 10. Impianti di eliminazione di rifiuti: incenerimento, trattamento chimico o scarico
 di rifiuti tossici e pericolosi.
-11. Grandi dighe e serbatoi.
-4
+10
 
-5
-
-12
+11
 
 Per: «autostrada», si intende una strada specialmente progettata e costruita per la
 circolazione automobilistica, dalla quale l’accesso alle proprietà confinanti non è
@@ -637,10 +661,13 @@ L’espressione: «strada espressa (superstrada)», indica una strada riservata 
 circolazione automobilistica, accessibile unicamente per mezzo di svincoli o incroci
 regolamentati e sulla quale è vietato in particolare sostare e stazionare sulla carreggiata.
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
+13
 
-0.814.06
+Erreur ! Source du renvoi introuvable.0.814.06
 
+Protezione dell’equilibrio ecologico
+
+11. Grandi dighe e serbatoi.
 12. Lavori di incanalamento di acque sotterranee qualora il volume annuo di acqua
 da incanalare raggiunga o superi 10 milioni di metri cubi.
 13. Impianti per la fabbricazione di carta e di pasta da carta che producano almeno
@@ -651,12 +678,13 @@ minerali metallici o di carbone.
 16. Grandi impianti di stoccaggio di prodotti petroliferi, petrolchimici e chimici.
 17. Disboscamento di grandi superfici.
 
-13
+14
 
-0.814.06
-
-Protezione dell'equilibrio ecologico
-
+Erreur ! transfrontaliero.
+Source du renvoi
+introuvable.0.814.06
+Valutazione dell’impatto ambientale in un contesto
+Conv.
 Appendice II
 
 Contenuto della documentazione
@@ -664,9 +692,6 @@ sulla valutazione dell’impatto ambientale
 L’informazione che deve essere contenuta nella documentazione concernente la
 valutazione dell’impatto ambientale deve includere come minimo, in conformità con
 l’articolo 4:
-
-14
-
 a)
 
 una descrizione dell’attività prevista e del suo fine;
@@ -683,8 +708,7 @@ potrebbero avere un impatto importante;
 d)
 
 una descrizione del potenziale impatto ambientale che può essere causato
-dall’attività prevista e dalle sue alternative di sostituzione, e valutazione
-della sua importanza;
+dall’attività prevista e dalle sue alternative di sostituzione, e valutazione della sua importanza;
 
 e)
 
@@ -693,8 +717,7 @@ livello gli impatti ambientali pregiudizievoli;
 
 f)
 
-una indicazione specifica dei metodi di previsione e delle ipotesi di base
-selezionate nonché dei dati ambientali pertinenti utilizzati;
+una indicazione specifica dei metodi di previsione e delle ipotesi di base selezionate nonché dei dati ambientali pertinenti utilizzati;
 
 g)
 
@@ -710,9 +733,12 @@ i)
 un sommario non tecnico accompagnato, se del caso, da una presentazione
 visiva (carte, grafici, ecc.).
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
+15
 
-0.814.06
+Erreur ! Source du renvoi introuvable.0.814.06
+
+Protezione dell’equilibrio ecologico
+
 Appendice III
 
 Criteri generali volti ad agevolare la determinazione dell’impatto
@@ -738,20 +764,20 @@ c)
 effetti: attività previste i cui effetti sono particolarmente complessi e potenzialmente pregiudizievoli, comprese le attività che hanno gravi effetti
 sull’uomo o sulle specie o organismi considerati come aventi un particolare
 valore, attività che pongono a repentaglio il prosieguo dell’utilizzazione o la
-potenziale utilizzazione di una zona colpita e attività che impongono un
-carico supplementare che l’ambiente non ha la capacità di sostenere.
+potenziale utilizzazione di una zona colpita e attività che impongono un carico supplementare che l’ambiente non ha la capacità di sostenere.
 
 2. Le Parti interessate esamineranno sotto questo punto di vista le attività previste
 localizzate in prossimità di una frontiera internazionale nonché le attività previste il
 cui sito è più distante e che potrebbero avere effetti transfrontalieri importanti a
 grande distanza.
 
-15
+16
 
-0.814.06
-
-Protezione dell'equilibrio ecologico
-
+Erreur ! transfrontaliero.
+Source du renvoi
+introuvable.0.814.06
+Valutazione dell’impatto ambientale in un contesto
+Conv.
 Appendice IV
 
 Procedura d’inchiesta
@@ -794,11 +820,11 @@ loro testimonianza.
 8. Le parti e gli esperti proteggono il segreto di ogni informazione che ricevono a
 titolo riservato durante i lavori della Commissione d’inchiesta.
 
-16
+17
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
+Erreur ! Source du renvoi introuvable.0.814.06
 
-0.814.06
+Protezione dell’equilibrio ecologico
 
 9. Se una delle parti alla procedura d’inchiesta non si presenta dinnanzi alla Commissione d’inchiesta o non espone il suo caso, l’altra parte può chiedere alla Commissione d’inchiesta di proseguire la procedura e di terminare i suoi lavori. Il fatto
 che una parte non si presenti dinanzi alla Commissione o non esponga il suo caso
@@ -820,19 +846,17 @@ questo periodo per una durata che non dovrebbe superare due mesi.
 riconosciuti. La Commissione d’inchiesta comunica il suo parere definitivo alle parti
 alla procedura d’inchiesta ed al Segretariato.
 
-17
+18
 
-0.814.06
-
-Protezione dell'equilibrio ecologico
-
+Erreur ! transfrontaliero.
+Source du renvoi
+introuvable.0.814.06
+Valutazione dell’impatto ambientale in un contesto
+Conv.
 Appendice V
 
 Analisi successiva al progetto
 Tale analisi ha come scopo in particolare:
-
-18
-
 a)
 
 di verificare se le condizioni stabilite negli atti di autorizzazione o di approvazione sono rispettate e se i provvedimenti correttivi di attenuazione sono
@@ -848,9 +872,11 @@ c)
 di verificare l’esattezza delle previsioni precedenti al fine di utilizzare
 l’esperienza acquisita per future attività dello stesso tipo.
 
-0.814.06
+19
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
+Erreur ! Source du renvoi introuvable.0.814.06
+
+Protezione dell’equilibrio ecologico
 
 Appendice VI
 
@@ -858,6 +884,9 @@ Elementi della cooperazione bilaterale e multilaterale
 1. Le Parti interessate possono, se del caso, concordare intese istituzionali o ampliare la portata delle intese istituzionali esistenti nell’ambito di accordi bilaterali e
 multilaterali al fine di dare pieno effetto alla presente Convenzione.
 2. Gli accordi bilaterali o multilaterali o altre intese possono prevedere:
+
+20
+
 a)
 
 ogni criterio addizionale per l’attuazione della presente Convenzione, in
@@ -865,45 +894,39 @@ considerazione della specifica situazione della sottoregione interessata;
 
 b)
 
-intese istituzionali, amministrative e di altra natura da concludere su una
-base di reciprocità e di equivalenza;
+intese istituzionali, amministrative e di altra natura da concludere su una base di reciprocità e di equivalenza;
 
 c)
 
-l’armonizzazione delle politiche e delle misure di protezione ambientale
-affinché le norme ed i metodi relativi all’applicazione della valutazione
+l’armonizzazione delle politiche e delle misure di protezione ambientale affinché le norme ed i metodi relativi all’applicazione della valutazione
 dell’impatto ambientale siano il più uniformi possibili;
 
 d)
 
-l’elaborazione di metodi di determinazione, di misura, di previsione e di
-valutazione degli impatti e di metodi di analisi successiva al progetto, nonché il miglioramento e/o l’armonizzazione di questi metodi;
+l’elaborazione di metodi di determinazione, di misura, di previsione e di valutazione degli impatti e di metodi di analisi successiva al progetto, nonché il
+miglioramento e/o l’armonizzazione di questi metodi;
 
 e)
 
-l’elaborazione di metodi e di programmi per la raccolta, l’analisi, lo stoccaggio e la divulgazione in tempo utile di dati raffrontabili sulla qualità ambientale al fine di fornire dati sulla valutazione dell’impatto ambientale e/o il
-miglioramento di questi metodi e programmi;
+l’elaborazione di metodi e di programmi per la raccolta, l’analisi, lo stoccaggio e la divulgazione in tempo utile di dati raffrontabili sulla qualità ambientale al fine di fornire dati sulla valutazione dell’impatto ambientale e/o il miglioramento di questi metodi e programmi;
 
 f)
 
 la fissazione di soglie e di criteri più specifici per definire l’importanza degli
-impatti transfrontalieri in funzione del sito, della natura o dell’ampiezza
-delle attività previste che devono essere oggetto di una valutazione dell’impatto ambientale in conformità con le norme della presente Convenzione e la
-fissazione di carichi critici di inquinamento transfrontaliero;
+impatti transfrontalieri in funzione del sito, della natura o dell’ampiezza delle attività previste che devono essere oggetto di una valutazione dell’impatto
+ambientale in conformità con le norme della presente Convenzione e la fissazione di carichi critici di inquinamento transfrontaliero;
 
 g)
 
-la realizzazione in comune, se del caso, della valutazione dell’impatto
-ambientale, l’elaborazione di programmi comuni di monitoraggio, la taratura
+la realizzazione in comune, se del caso, della valutazione dell’impatto ambientale, l’elaborazione di programmi comuni di monitoraggio, la taratura
 comparata dei dispositivi di monitoraggio e l’armonizzazione dei metodi in
 vista di assicurare la compatibilità dei dati e delle informazioni ottenute.
 
-19
-
-0.814.06
-
-Protezione dell'equilibrio ecologico
-
+Erreur ! transfrontaliero.
+Source du renvoi
+introuvable.0.814.06
+Valutazione dell’impatto ambientale in un contesto
+Conv.
 Appendice VII
 
 Arbitrato
@@ -940,9 +963,6 @@ quanto riguarda il merito, sono adottate alla maggioranza dei suoi membri.
 8. Il Tribunale può adottare ogni provvedimento necessario al fine di stabilire i fatti.
 9. Le parti alla controversia agevolano il compito del Tribunale arbitrale ed in
 particolare, con tutti i mezzi a loro disposizione, esse:
-
-20
-
 a)
 
 forniscono al Tribunale tutti i documenti, le agevolazioni e le informazioni
@@ -951,10 +971,11 @@ pertinenti;
 b)
 
 lo mettono in grado, ove necessario, di citare testimoni o esperti e di raccogliere la loro testimonianza.
+21
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
+Erreur ! Source du renvoi introuvable.0.814.06
 
-0.814.06
+Protezione dell’equilibrio ecologico
 
 10. Le parti e gli arbitri proteggono il segreto di ogni informazione che essi ricevono a titolo riservato durante la procedura di arbitrato.
 11. Il Tribunale arbitrale può, a richiesta di una delle parti, raccomandare ad interim
@@ -982,13 +1003,15 @@ trasmette le informazioni ricevute a tutte le parti alla presente Convenzione.
 sentenza può essere sottoposta da una delle parti al Tribunale arbitrale che ha pronunciato tale sentenza oppure, se quest’ultimo non può esserne investito, ad un altro
 Tribunale a tal fine istituito nella stessa maniera del primo.
 
-21
+22
 
-0.814.06
+Erreur ! transfrontaliero.
+Source du renvoi
+introuvable.0.814.06
+Valutazione dell’impatto ambientale in un contesto
+Conv.
 
-Protezione dell'equilibrio ecologico
-
-Campo di applicazione il 20 maggio 20106
+Campo d’applicazione della Convenzione il 20 maggio 201012
 Stati partecipanti
 
 Ratifica
@@ -1068,9 +1091,7 @@ Portogallo
 12 giugno
 6 aprile
 
-6
-
-22
+12
 
 Entrata in vigore
 
@@ -1148,10 +1169,6 @@ Entrata in vigore
 10 settembre
 5 luglio
 
-Completa quelli in RU 2003 4114, 2006 3443 e 2010 2301.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
-
 1997
 1997
 1997
@@ -1189,7 +1206,13 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1997
 2000
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
+Completa quelli in RU 2003 4114, 2006 3443 e 2010 2301.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+23
+
+Erreur ! Source du renvoi introuvable.0.814.06
 
 Stati partecipanti
 
@@ -1228,7 +1251,7 @@ Unione europea*
 11 luglio
 24 giugno
 
-0.814.06
+Protezione dell’equilibrio ecologico
 
 Entrata in vigore
 
@@ -1283,7 +1306,7 @@ Entrata in vigore
 * Riserve e dichiarazioni.
 ** Obiezioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi originali si possono
-consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE, Sezione trattati
+consultare sotto: http://treaties.un.org/ od ottenere presso il DDIP/DFAE, Sezione trattati
 internazionali, 3003 Berna.
 a
 30.09.1993: successione alla firma della Cecoslovacchia che aveva firmato la Conv.
@@ -1294,10 +1317,155 @@ c
 28.05.1993: successione alla firma della Cecoslovacchia che aveva firmato la Conv.
 il 30.08.1991.
 
-23
-
-0.814.06
-
 24
 
-Protezione dell'equilibrio ecologico
+Erreur ! transfrontaliero.
+Source du renvoi
+introuvable.0.814.06
+Valutazione dell’impatto ambientale in un contesto
+Conv.
+
+Campo d’applicazione dell’emendamento degli art. 1 n. x e 17
+il 17 settembre 2014
+Stati partecipanti
+
+Ratifica
+
+Albania
+Austria
+Belarus
+Bulgaria
+Ceca, Repubblica
+Croazia
+Estonia
+Finlandia
+Germania
+Lituania
+Lussemburgo
+Malta
+Montenegro
+Norvegia
+Paesi Bassia
+Polonia
+Romania
+Slovacchia
+Slovenia
+Spagna
+Svezia
+Svizzera
+Ungheria
+Unione europea
+
+12 maggio
+14 settembre
+23 marzo
+25 gennaio
+18 aprile
+11 febbraio
+12 aprile
+19 febbraio
+8 agosto
+22 marzo
+5 maggio
+28 maggio
+9 luglio
+24 febbraio
+14 aprile
+20 luglio
+16 novembre
+29 maggio
+25 marzo
+16 luglio
+30 marzo
+16 giugno
+29 maggio
+18 gennaio
+
+a
+
+Entrata in vigore
+
+2006
+2006
+2011
+2007
+2007
+2009
+2010
+2014
+2002
+2011
+2003
+2014
+2009
+2010
+2009
+2004
+2006
+2008
+2014
+2008
+2006
+2010
+2009
+2008
+
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+26 agosto
+
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+
+Per il Regno in Europa.
+
+25
+
+Erreur ! Source du renvoi introuvable.0.814.06
+
+26
+
+Protezione dell’equilibrio ecologico

@@ -4,8 +4,8 @@ sr: "0.814.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/610"
 title: "Convention du 25 février 1991 sur l'évaluation de l'impact sur l'environnement dans un contexte transfrontière (Convention d'Espoo) (avec appendices)"
 lang: "fr"
-version: "2013-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20130219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20130219-fr-pdf-a.pdf"
+version: "2014-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20140826/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20140826-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 13 juin 19961
 Instrument de ratification déposé par la Suisse le 16 septembre 1996
 Entrée en vigueur pour la Suisse le 10 septembre 1997
 
-(Etat le 19 février 2013)
+(Etat le 26 août 2014)
 
 Les Parties à la présente Convention,
 conscientes des incidences réciproques des activités économiques et de leurs conséquences sur l’environnement,
@@ -66,6 +66,7 @@ Principes de l’évaluation de l’impact sur l’environnement adoptés par le
 d’administration du Programme des Nations Unies pour l’environnement, et de la
 Déclaration ministérielle sur le développement durable (mai 1990, Bergen, [Norvège]),
 sont convenues de ce qui suit:
+
 Art. 1
 
 Définitions
@@ -106,17 +107,18 @@ juridiction d’une autre Partie;
 
 2
 
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière
+Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
+Conv.
 
 0.814.06
 
 ix) l’expression «autorité compétente» désigne l’autorité (ou les autorités) nationale(s) désignée(s) par une Partie pour accomplir les tâches visées dans la
 présente Convention et/ou l’autorité (ou les autorités) habilitée(s) par une
 Partie à exercer des pouvoirs décisionnels concernant une activité proposée;
-x)
+x)3 le terme «public» désigne une ou plusieurs personnes physiques ou morales,
+et, conformément à la législation ou pratique nationale, les associations, organisations ou groupes constitués par celles-ci.
 Art. 2
 
-le terme «public» désigne une ou plusieurs personnes physiques ou morales.
 Dispositions générales
 
 1. Les Parties prennent, individuellement ou conjointement, toutes mesures appropriées et efficaces pour prévenir, réduire et combattre l’impact transfrontière préjudiciable important que des activités proposées pourraient avoir sur l’environnement.
@@ -141,18 +143,24 @@ pour déterminer si une activité proposée est susceptible d’avoir un impact 
 6. Conformément aux dispositions de la présente Convention, la Partie d’origine
 offre au public des zones susceptibles d’être touchées la possibilité de participer aux
 procédures pertinentes d’évaluation de l’impact sur l’environnement des activités
-proposées, et veille à ce que la possibilité offerte au public de la Partie touchée soit
-équivalente à celle qui est offerte à son propre public.
-7. Les évaluations de l’impact sur l’environnement prescrites par la présente
-Convention sont effectuées, au moins au stade du projet de l’activité proposée. Dans
-la mesure voulue, les Parties s’efforcent d’appliquer les principes de l’évaluation de
-l’impact sur l’environnement aux politiques, plans et programmes.
+3
+
+Nouvelle teneur selon la D II/14 du 27 fév. 2001, en vigueur pour la Suisse depuis le
+26 août 2014 (RO 2014 3167). Voir aussi le champ d’application de l’Am. à la fin du
+texte.
+
 3
 
 0.814.06
 
 Protection de l’équilibre écologique
 
+proposées, et veille à ce que la possibilité offerte au public de la Partie touchée soit
+équivalente à celle qui est offerte à son propre public.
+7. Les évaluations de l’impact sur l’environnement prescrites par la présente
+Convention sont effectuées, au moins au stade du projet de l’activité proposée. Dans
+la mesure voulue, les Parties s’efforcent d’appliquer les principes de l’évaluation de
+l’impact sur l’environnement aux politiques, plans et programmes.
 8. Les dispositions de la présente Convention ne portent pas atteinte au droit des
 Parties d’appliquer, à l’échelon national, les lois, règlements, dispositions administratives ou pratiques juridiques acceptées visant à protéger les renseignements dont
 la divulgation serait préjudiciable au secret industriel et commercial ou à la sécurité
@@ -193,20 +201,21 @@ délai spécifié dans la notification, les dispositions des par. 5 à 8 du pré
 celles des art. 4 à 7 ne s’appliquent pas. En tels cas, il n’est pas porté préjudice au
 droit de la Partie d’origine de déterminer si elle doit procéder à une évaluation de
 l’impact sur l’environnement sur la base de sa législation et de sa pratique nationales.
+4
+
+Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
+Conv.
+
+0.814.06
+
 5. Au reçu d’une réponse de la Partie touchée indiquant son désir de participer à la
 procédure d’évaluation de l’impact sur l’environnement, la Partie d’origine communique à la Partie touchée, si elle ne l’a pas encore fait:
 a)
 
-4
-
 les informations pertinentes relatives à la procédure d’évaluation de l’impact
 sur l’environnement avec un échéancier pour la communication d’observations;
 
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière
-
 b)
-
-0.814.06
 
 les informations pertinentes sur l’activité proposée et sur l’impact transfrontière préjudiciable important qu’elle pourrait avoir.
 
@@ -242,17 +251,17 @@ l’appendice II.
 qu’il convient, d’un organe commun s’il en existe un, le dossier d’évaluation de
 l’impact sur l’environnement. Les Parties concernées prennent des dispositions pour
 que le dossier soit distribué aux autorités et au public de la Partie touchée dans les
+5
+
+0.814.06
+
+Protection de l’équilibre écologique
+
 zones susceptibles d’être touchées et pour que les observations formulées soient
 transmises à l’autorité compétente de la Partie d’origine, soit directement, soit, s’il y
 a lieu, par l’intermédiaire de la Partie d’origine, dans un délai raisonnable avant
 qu’une décision définitive soit prise au sujet de l’activité proposée.
-
-5
-
-0.814.06
 Art. 5
-
-Protection de l’équilibre écologique
 
 Consultations sur la base du dossier d’évaluation de l’impact sur
 l’environnement
@@ -297,7 +306,15 @@ activité proposée, qui n’étaient pas disponibles au moment où une décisio
 prise au sujet de cette activité et qui auraient pu influer sensiblement sur cette décision, viennent à la connaissance d’une Partie concernée avant que les travaux prévus
 au titre de cette activité ne débutent, la Partie en question en informe immédiatement
 l’autre (ou les autres) Partie(s) concernée(s). Si l’une des Parties concernées le demande, des consultations ont lieu pour déterminer si la décision doit être réexaminée.
+
+6
+
+Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
+Conv.
+
 Art. 7
+
+0.814.06
 
 Analyse à posteriori
 
@@ -305,12 +322,6 @@ Analyse à posteriori
 elles, si une analyse à posteriori doit être effectuée et, dans l’affirmative, quelle doit
 en être l’ampleur, compte tenu de l’impact transfrontière préjudiciable important que
 l’activité qui a fait l’objet d’une évaluation de l’impact sur l’environnement conformément à la présente Convention est susceptible d’avoir. Toute analyse à posteriori
-6
-
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière
-
-0.814.06
-
 comporte en particulier la surveillance de l’activité et la détermination de tout
 impact transfrontière préjudiciable. Ces tâches peuvent être entreprises dans le but
 d’atteindre les objectifs énumérés à l’appendice V.
@@ -358,18 +369,18 @@ de l’évaluation de l’impact sur l’environnement au niveau macroéconomiqu
 
 Les résultats des programmes énumérés ci-dessus font l’objet d’un échange entre les
 Parties.
-Art. 10
-
-Statut des appendices
-
-Les Appendices joints à la présente Convention font partie intégrante de la Convention.
 
 7
 
 0.814.06
-Art. 11
+Art. 10
 
 Protection de l’équilibre écologique
+
+Statut des appendices
+
+Les Appendices joints à la présente Convention font partie intégrante de la Convention.
+Art. 11
 
 Réunion des Parties
 
@@ -425,7 +436,8 @@ n’exercent pas leur droit de vote si leurs Etats membres exercent le leur, et 
 
 8
 
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière
+Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
+Conv.
 
 Art. 13
 
@@ -460,7 +472,7 @@ sujet de tout amendement qu’il est proposé d’apporter à la présente Conve
 tous les efforts en ce sens sont demeurés vains et si aucun accord ne s’est dégagé,
 l’amendement est adopté en dernier ressort par un vote à la majorité des trois quarts
 des Parties présentes et votantes.
-4.3 Les amendements à la présente Convention adoptés conformément au par. 3 du
+4.4 Les amendements à la présente Convention adoptés conformément au par. 3 du
 présent article sont soumis par le Dépositaire à toutes les Parties aux fins de ratification, d’approbation ou d’acceptation. Ils entrent en vigueur à l’égard des Parties qui
 les ont ratifiés, approuvés ou acceptés le quatre-vingt-dixième jour suivant la
 réception par le Dépositaire de la notification de leur ratification, approbation ou
@@ -478,9 +490,8 @@ Règlement des différends
 
 1. Si un différend s’élève entre deux ou plusieurs Parties quant à l’interprétation ou
 à l’application de la présente Convention, ces Parties recherchent une solution par
-voie de négociation ou par toute autre méthode de règlement des différends qu’elles
-jugent acceptable.
-3
+
+4
 
 Nouvelle teneur selon l’erratum du 19 fév. 2013 (RO 2013 671).
 
@@ -490,6 +501,8 @@ Nouvelle teneur selon l’erratum du 19 fév. 2013 (RO 2013 671).
 
 Protection de l’équilibre écologique
 
+voie de négociation ou par toute autre méthode de règlement des différends qu’elles
+jugent acceptable.
 2. Lorsqu’elle signe, ratifie, accepte, approuve la présente Convention ou y adhère,
 ou à n’importe quel moment par la suite, une Partie peut signifier par écrit au Dépositaire que, pour les différends qui n’ont pas été réglés conformément au par. 1 du
 présent article, elle accepte de considérer comme obligatoires l’un des deux ou les
@@ -525,22 +538,37 @@ Ratification, acceptation, approbation et adhésion
 1. La présente Convention est soumise à la ratification, l’acceptation ou l’approbation des Etats et des organisations d’intégration économique régionale signataires.
 2. La présente Convention est ouverte à l’adhésion des Etats et organisations visés à
 l’art. 16 à partir du 3 septembre 1991.
-3. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion sont
+3.5 Tout autre Etat non visé au par. 2 du présent article qui est Membre de
+l’Organisation des Nations Unies peut adhérer à la Convention avec l’accord de la
+Réunion des Parties. La Réunion des Parties ne peut examiner ni approuver une
+demande d’adhésion d’un tel Etat avant que les dispositions du présent paragraphe
+aient pris effet pour tous les Etats et organisations qui étaient Parties à la Convention
+le 27 février 2001.
+
+5
+
+10
+
+Introduit par la D II/14 du 27 fév. 2001, en vigueur pour la Suisse depuis le 26 août 2014
+(RO 2014 3167). Voir aussi le champ d’application de l’Am. à la fin du texte.
+
+Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
+Conv.
+
+0.814.06
+
+4.6 Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion sont
 déposés auprès du Secrétaire général de l’Organisation des Nations Unies, qui
 exerce les fonctions de Dépositaire.
-4. Toute organisation visée à l’art. 16 qui devient Partie à la présente Convention
+5.7 Toute organisation visée à l’art. 16 qui devient Partie à la présente Convention
 sans qu’aucun de ses Etats membres n’en soit Partie est liée par toutes les obligations qui découlent de la présente Convention. Lorsqu’un ou plusieurs Etats membres d’une telle organisation sont Parties à la présente Convention, cette organisation
 et ses Etats membres conviennent de leurs responsabilités respectives dans
 l’exécution des obligations contractées en vertu de la présente Convention. En pareil
 cas, l’organisation et les Etats membres ne sont pas habilités à exercer concurremment les droits découlant de la présente Convention.
-5. Dans leurs instruments de ratification, d’acceptation, d’approbation ou d’adhésion, les organisations d’intégration économique régionale visées à l’art. 16 indiquent l’étendue de leur compétence à l’égard des matières dont traite la présente
-10
-
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière
-
-0.814.06
-
+6.8 Dans leurs instruments de ratification, d’acceptation, d’approbation ou d’adhésion, les organisations d’intégration économique régionale visées à l’art. 16 indiquent l’étendue de leur compétence à l’égard des matières dont traite la présente
 Convention. En outre ces organisations informent le Dépositaire de toute modification pertinente de l’étendue de leur compétence.
+7.9 Tout Etat ou organisation qui ratifie, accepte ou approuve la présente Convention
+est réputé ratifier, accepter ou approuver simultanément l’amendement à la Convention énoncé dans la décision II/14 adoptée à la deuxième réunion des Parties.
 Art. 18
 
 Entrée en vigueur
@@ -563,6 +591,24 @@ Dénonciation
 
 A tout moment après l’expiration d’un délai de quatre ans commençant à courir à la
 date à laquelle la présente Convention entre en vigueur à l’égard d’une Partie, cette
+6
+7
+8
+9
+
+Anciennement par. 3.
+Anciennement par. 4.
+Anciennement par. 5.
+Introduit par la D II/14 du 27 fév. 2001, en vigueur pour la Suisse depuis le 26 août 2014
+(RO 2014 3167). Voir aussi le champ d’application de l’Am. à la fin du
+texte.
+
+11
+
+0.814.06
+
+Protection de l’équilibre écologique
+
 Partie peut dénoncer la présente Convention par notification écrite adressée au
 Dépositaire. La dénonciation prend effet le quatre-vingt-dixième jour suivant la date
 de sa réception par le Dépositaire. Cette dénonciation n’a aucune incidence sur
@@ -580,11 +626,12 @@ En foi de quoi les soussignés, à ce dûment autorisés, ont signé la présent
 Fait à Espoo (Finlande), le vingt-cinq février mille neuf cent quatre-vingt-onze.
 (Suivent les signatures)
 
-11
+12
+
+Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
+Conv.
 
 0.814.06
-
-Protection de l’équilibre écologique
 
 Appendice I
 
@@ -604,19 +651,17 @@ les matériaux de friction, installations produisant plus de 50 tonnes de produi
 par an et pour les autres utilisations de l’amiante, installations utilisant plus de
 200 tonnes d’amiante par an.
 6. Installations chimiques intégrées.
-7. Construction d’autoroutes4, de routes express5 et de lignes de chemin de fer pour
-le trafic ferroviaire à longue distance ainsi que d’aéroports dotés d’une piste principale d’une longueur égale ou supérieure à 2100 mètres.
+7. Construction d’autoroutes10, de routes express11 et de lignes de chemin de fer
+pour le trafic ferroviaire à longue distance ainsi que d’aéroports dotés d’une piste
+principale d’une longueur égale ou supérieure à 2100 mètres.
 8. Oléoducs et gazoducs de grande section.
 9. Ports de commerce ainsi que voies d’eau intérieures et ports fluviaux permettant
 le passage de bateaux de plus de 1350 tonnes.
 10. Installations d’élimination des déchets: incinération, traitement chimique ou
 mise en décharge de déchets toxiques et dangereux.
-11. Grands barrages et réservoirs.
-4
+10
 
-5
-
-12
+11
 
 Le terme «autoroute» désigne une route qui est spécialement conçue et construite pour la
 circulation automobile, qui ne dessert pas les propriétés riveraines et qui:
@@ -630,10 +675,13 @@ L’expression «route express» désigne une route réservée à la circulation
 accessible seulement par des échangcurs ou des carrefours réglementés et sur laquelle,
 en particulier, il est interdit de s’arrêter et de stationner sur la chaussée.
 
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière
+13
 
 0.814.06
 
+Protection de l’équilibre écologique
+
+11. Grands barrages et réservoirs.
 12. Travaux de captage d’eaux souterraines si le volume annuel d’eau à capter
 atteint ou dépasse 10 millions de mètres cubes.
 13. Installations pour la fabrication de papier et de pâte à papier produisant au
@@ -644,11 +692,12 @@ minerais métalliques ou de charbon.
 16. Grandes installations de stockage de produits pétroliers, pétrochimiques et chimiques.
 17. Déboisement de grandes superficies.
 
-13
+14
+
+Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
+Conv.
 
 0.814.06
-
-Protection de l’équilibre écologique
 
 Appendice II
 
@@ -656,9 +705,6 @@ Contenu du dossier d’évaluation de l’impact sur
 l’environnement
 Renseignements minimums devant figurer dans le dossier d’évaluation de l’impact
 sur l’environnement, en vertu de l’art. 4:
-
-14
-
 a)
 
 description de l’activité proposée et de son objet;
@@ -700,9 +746,12 @@ i)
 
 résumé non technique avec, au besoin, une présentation visuelle (cartes, graphiques, etc.).
 
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière
+15
 
 0.814.06
+
+Protection de l’équilibre écologique
+
 Appendice III
 
 Critères généraux visant à aider à déterminer l’importance de
@@ -736,11 +785,12 @@ trouve à proximité d’une frontière internationale et pour les activités pr
 le site est plus éloigné et qui pourraient avoir des effets transfrontières importants à
 grande distance.
 
-15
+16
+
+Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
+Conv.
 
 0.814.06
-
-Protection de l’équilibre écologique
 
 Appendice IV
 
@@ -784,11 +834,11 @@ des experts.
 
 8. Les Parties et les experts protègent le secret de tout renseignement qu’ils reçoivent à titre confidentiel pendant les travaux de la commission d’enquête.
 
-16
-
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière
+17
 
 0.814.06
+
+Protection de l’équilibre écologique
 
 9. Si l’une des parties à la procédure d’enquête ne se présente pas devant la commission d’enquête ou s’abstient d’exposer sa position, l’autre partie peut demander à
 la commission d’enquête de poursuivre la procédure et d’achever ses travaux. Le fait
@@ -812,19 +862,17 @@ ce délai d’une durée qui ne devrait pas excéder deux mois.
 14. L’avis définitif de la commission d’enquête est fondé sur des principes scientifiques acceptés. La commission d’enquête communique son avis définitif aux parties
 à la procédure d’enquête et au secrétariat.
 
-17
+18
+
+Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
+Conv.
 
 0.814.06
-
-Protection de l’équilibre écologique
 
 Appendice V
 
 Analyse à posteriori
 Cette analyse a notamment pour objet:
-
-18
-
 a)
 
 de vérifier si les conditions énoncées dans les textes autorisant ou approuvant l’activité sont bien respectées et si les mesures correctives sont efficaces;
@@ -839,14 +887,20 @@ c)
 de vérifier l’exactitude des prévisions antérieures afin d’en tirer des leçons
 pour les activités du même type qui seront entreprises à l’avenir.
 
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière
+19
 
 0.814.06
+
+Protection de l’équilibre écologique
+
 Appendice VI
 
 Eléments de la coopération bilatérale et multilatérale
 1. Les Parties concernées peuvent établir, s’il y a lieu, des arrangements institutionnels ou élargir le champ des arrangements existants dans le cadre d’accords bilatéraux et multilatéraux afin de donner pleinement effet à la présente Convention.
 2. Les accords bilatéraux ou multilatéraux ou autres arrangements peuvent prévoir:
+
+20
+
 a)
 
 toute mesure supplémentaire aux fins de l’application de la présente
@@ -890,11 +944,10 @@ l’environnement, la mise au point de programmes de surveillance communs,
 l’étalonnage comparatif des dispositifs de surveillance et l’harmonisation
 des méthodes en vue d’assurer la compatibilité des données et des informations obtenues.
 
-19
-
 0.814.06
 
-Protection de l’équilibre écologique
+Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
+Conv.
 
 Appendice VII
 
@@ -937,13 +990,13 @@ b)
 lui permettent, si cela est nécessaire, de citer et d’entendre des témoins ou
 des experts.
 
-10. Les parties et les arbitres protègent le secret de tout renseignement qu’ils reçoivent à titre confidentiel pendant la procédure d’arbitrage.
-20
-
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière
+21
 
 0.814.06
 
+Protection de l’équilibre écologique
+
+10. Les parties et les arbitres protègent le secret de tout renseignement qu’ils reçoivent à titre confidentiel pendant la procédure d’arbitrage.
 11. Le tribunal arbitral peut, à la demande de l’une des parties, recommander des
 mesures conservatoires.
 12. Si l’une des parties au différend ne se présente pas devant le tribunal arbitral ou
@@ -969,13 +1022,14 @@ la sentence peut être soumis par l’une des parties au tribunal arbitral qui a
 ladite sentence ou, si ce dernier ne peut en être saisi, à un autre tribunal constitué à
 cet effet de la même manière que le premier.
 
-21
+22
+
+Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
+Conv.
 
 0.814.06
 
-Protection de l’équilibre écologique
-
-Champ d’application le 20 mai 20106
+Champ d’application le 20 mai 201012
 Etats parties
 
 Ratification
@@ -1019,7 +1073,6 @@ Pays-Bas* a
 Pologne
 Portugal
 République tchèqueb
-Roumanie
 
 4 octobre
 8 août
@@ -1059,11 +1112,8 @@ Roumanie
 12 juin
 6 avril
 26 février
-29 mars
 
-6
-
-22
+12
 
 Entrée en vigueur
 
@@ -1105,7 +1155,6 @@ Entrée en vigueur
 1997
 2000
 2001
-2001
 
 10 septembre
 6 novembre
@@ -1145,7 +1194,6 @@ Entrée en vigueur
 10 septembre
 5 juillet
 27 mai
-27 juin
 
 1997
 2002
@@ -1185,19 +1233,23 @@ Entrée en vigueur
 1997
 2000
 2001
-2001
 
 RO 2003 4114, 2006 3443 et 2010 2301.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites
+(www.dfae.admin.ch/traites
 
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière
+23
+
+0.814.06
+
+Protection de l’équilibre écologique
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Roumanie
 Royaume-Uni*
 Gibraltar
 Guernesey
@@ -1211,6 +1263,7 @@ Suisse
 Union européenne*
 Ukraine
 
+29 mars
 10 octobre
 10 octobre
 10 octobre
@@ -1231,10 +1284,11 @@ a
 b
 c
 
-0.814.06
+24
 
 Entrée en vigueur
 
+2001
 1997
 1997
 1997
@@ -1248,6 +1302,7 @@ Entrée en vigueur
 1997
 1999
 
+27 juin
 8 janvier
 8 janvier
 8 janvier
@@ -1261,6 +1316,7 @@ Entrée en vigueur
 10 septembre
 18 octobre
 
+2001
 1998
 1998
 1998
@@ -1277,20 +1333,165 @@ Entrée en vigueur
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais
-pourront être consultés à l’adresse du site Internet de la Commission économique des
-Nations Unies pour l’Europe (UNECE): http://www.unece.org/env/eia/welcome.html
-ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+peuvent être consultés à l’adresse du site Internet de la Commission économique des
+Nations Unies pour l’Europe (UNECE): www.unece.org/env/eia/welcome.html ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 Pour le Royaume en Europe.
 30 septembre 1993: succession à la signature de la Tchécoslovaquie qui avait signé
 la Convention le 30 août 1991.
 28 mai 1993: succession à la signature de la Tchécoslovaquie qui avait signé
 la Convention le 30 août 1991.
 
-23
+Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
+Conv.
 
 0.814.06
 
-24
+Champ d’application de l’amendement des art. 1, al. x et 17
+le 17 septembre 201413
+Etats parties
+
+Ratification
+
+Albanie
+Allemagne
+Autriche
+Bulgarie
+Bélarus
+Croatie
+Espagne
+Estonie
+Finlande
+Hongrie
+Lituanie
+Luxembourg
+Malte
+Monténégro
+Norvège
+Pays-Basa
+Pologne
+Roumanie
+République tchèque
+Slovaquie
+Slovénie
+Suisse
+Suède
+Union européenne
+
+12 mai
+8 août
+14 septembre
+25 janvier
+23 mars
+11 février
+16 juillet
+12 avril
+19 février
+29 mai
+22 mars
+5 mai
+28 mai
+9 juillet
+24 février
+14 avril
+20 juillet
+16 novembre
+18 avril
+29 mai
+25 mars
+16 juin
+30 mars
+18 janvier
+
+a
+
+13
+
+Entrée en vigueur
+
+2006
+2002
+2006
+2007
+2011
+2009
+2008
+2010
+2014
+2009
+2011
+2003
+2014
+2009
+2010
+2009
+2004
+2006
+2007
+2008
+2014
+2010
+2006
+2008
+
+26 août
+26 août
+26 août
+26 août
+26 août
+26 août
+26 août
+26 août
+26 août
+26 août
+26 août
+26 août
+26 août
+26 août
+26 août
+26 août
+26 août
+26 août
+26 août
+26 août
+26 août
+26 août
+26 août
+26 août
+
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+
+Pour le Royaume en Europe.
+
+RO 2014 3167
+
+25
+
+0.814.06
+
+26
 
 Protection de l’équilibre écologique
