@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.12"
 title: "Règlement sur le contentieux pécuniaire de l'administration cantonale"
 lang: "fr"
-version: "2013-04-17"
-source: "https://www.lexfind.ch/tolv/179837/fr"
+version: "2014-08-27"
+source: "https://www.lexfind.ch/tolv/179838/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31866"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 1 er décembre 2010
 
 Le CONSEIL D'ÉTAT de la République et canton de Genève,
 vu la loi sur l'exercice des compétences du Conseil d'Etat et l'organisation de l'administration, du 16 septembre 1993;
-vu la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993,
+vu la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, (2)
 arrête :
 Art. 1 Gestion centralisée du contentieux
 1 La gestion centralisée du contentieux pécuniaire de l'administration cantonale comprend la gestion et le recouvrement :
@@ -34,8 +34,7 @@ c) le contentieux pécuniaire du service cantonal d'avance et de recouvrement de
 d) le contentieux pécuniaire qui n'est pas géré par les outils de la Comptabilité financière intégrée (factures non enregistrées dans le module AR de la CFI);
 e) les tâches visées à l'article 3.
 3 Le périmètre de l'administration cantonale est défini par l'article 1 du règlement sur l'organisation de l'administration cantonale, du 7 décembre 2009.
-4 Le périmètre de la gestion centralisée du contentieux décrit aux alinéas 1 et 2 est valable jusqu'à modification du présent règlement sur ce point, comme le prévoit l'article 71A de la
-loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993.
+4 Le périmètre de la gestion centralisée du contentieux décrit aux alinéas 1 et 2 est valable jusqu’à modification du présent règlement sur ce point. (2)
 Art. 2 Service du contentieux de l'Etat
 1 Le service du contentieux de l'Etat (ci-après : service du contentieux) est chargé :
 a) de la gestion centralisée du contentieux pécuniaire de l'administration cantonale au sens de l'article 1;
@@ -102,8 +101,8 @@ a) le responsable du service du contentieux est compétent dans les cas suivants
 5° pour mandater des tiers pour le recouvrement de créances ou d'actes de défaut de biens pour des débiteurs en Suisse ou à l'étranger,
 6° pour céder à des organismes de recouvrement des actes de défaut de biens n'excédant pas 10 000 F,
 7° pour miser lors d'enchères publiques ou formuler des offres d'achat de gré à gré concernant des actifs ou des droits mobiliers, par compensation de créances ou par
-
 absence d'encaissements à concurrence du montant du gage ou du montant du dividende revenant au service du contentieux, dans le cadre de saisies, de poursuites en
+
 réalisation de gage mobilier, de faillites ou de concordats,
 8° pour fixer les prix et la stratégie de revente des biens et droits mobiliers repris dans le cadre de procédures d'exécution forcée. Ces décisions s’appuient sur les valeurs du
 marché;
@@ -114,9 +113,9 @@ un abandon de créance supérieur à 10 000 F,
 règlement que par compensation de créances, dans le cadre de saisies, de poursuites en réalisation de gage immobilier, de faillites ou de concordats,
 3° pour fixer les prix et la stratégie de revente des biens et droits immobiliers repris dans le cadre de procédures d'exécution forcée. Ces décisions s'appuient sur les valeurs
 du marché.
-2 Pour le traitement des dossiers pour lesquels l'Etat de Genève intervient en qualité de successeur juridique de la Fondation de valorisation, les compétences de décision sont réglées
-comme suit, sous réserve de l'article 71C de la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993, relatif aux compétences du Conseil d'Etat et de la
-commission des finances du Grand Conseil :
+2 Pour le traitement des dossiers pour lesquels l’Etat de Genève intervient en qualité de successeur juridique de la Fondation de valorisation, les compétences de décision sont réglées
+comme suit, sous réserve de l’article 98 de la constitution de la République et canton de Genève, du 14 octobre 2012, et de l’article 60, lettre h, de la loi sur la gestion administrative et
+financière de l’Etat, du 4 octobre 2013, relatifs aux compétences du Conseil d’Etat et de la commission des finances du Grand Conseil :(2)
 a) la direction générale des finances de l'Etat doit avaliser les décisions du responsable du service du contentieux pour conclure de nouvelles conventions de paiement ou
 modifier des conventions existantes. En règle générale, la durée des nouvelles conventions ne peut pas excéder 5 ans. La commission des finances du Grand Conseil en est
 informée; (1)
@@ -124,8 +123,8 @@ b) le Conseil d'Etat doit avaliser les nouvelles conventions prévues à la lett
 finances du Grand Conseil en est informée;(1)
 c) les autres décisions sont du ressort du responsable du service du contentieux. (1)
 Art. 10 Directives
-En application de l'article 71, lettre a, de la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993, le département des finances édicte des directives à
-caractère obligatoire, applicables aux services émetteurs, portant notamment sur :
+En application de l’article 61 de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, le département des finances édicte des directives à caractère obligatoire,
+applicables aux services émetteurs, portant notamment sur :(2)
 a) la procédure de gestion des débiteurs, en particulier les délais de rappels et de sommation, ainsi que les règles relatives à la constitution de provisions;
 b) les modalités générales de la transmission de créances au service du contentieux, en particulier sur le plan comptable;
 c) les modalités de contrôle et d'inventaire des actes de défaut de biens par les services.
@@ -149,8 +148,11 @@ Entrée en vigueur
 09.12.2010
 
 10.04.2013
+20.08.2014
 
 17.04.2013
+27.08.2014
 
 Modifications :
 1. n. : (d. : 9/2b >> 9/2c) 9/2b; n.t. : 9/2a
+2. n.t. : 2°cons., 1/4, 9/2 phr. 1, 10 phr. 1
