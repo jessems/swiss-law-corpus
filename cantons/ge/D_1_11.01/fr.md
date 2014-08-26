@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 11.01"
 title: "Règlement d'application de la loi sur les indemnités et les aides financières"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/178657/fr"
+version: "2014-08-27"
+source: "https://www.lexfind.ch/tolv/178658/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31727"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 20 juin 2012
 (Entrée en vigueur : 27 juin 2012)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu les articles 35 et suivants de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993;
+vu la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013; (4)
 vu la loi sur la surveillance de l'Etat, du 13 mars 2014; (3)
 vu la loi sur les indemnités et les aides financières, du 15 décembre 2005,
 arrête :
@@ -28,10 +28,10 @@ arrête :
 Chapitre I Dispositions générales
 Art. 1 Champ d’application
 1 La loi sur les indemnités et les aides financières, du 15 décembre 2005 (ci‑après : la loi), s'applique aux indemnités et aux aides financières de fonctionnement.
-2 Elle ne s'applique pas :
-a) aux allocations à des tiers soumises à la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993;
-b) aux subventions d’investissement soumises à la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993, et au règlement sur les investissements,
-du 22 novembre 2006.
+2 Elle ne s’applique pas :
+a) aux allocations à des tiers soumises à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013;
+b) aux subventions d’investissement soumises à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, et au règlement sur la planification et la gestion
+financière des investissements, du 20 août 2014.(4)
 Art. 2 Définitions
 Au sens de la loi et du présent règlement, on entend par :
 a) « contrat de droit public », tout acte juridique essentiellement bilatéral, quelle que soit sa dénomination, pouvant comporter des clauses unilatérales, conclu entre l'Etat de
@@ -96,8 +96,8 @@ b) d'un contrat de droit public adopté par le Conseil d'Etat et ratifié par le
 4 Le département concerné justifie, dans l'exposé des motifs accompagnant le projet de loi, son choix d'une décision.
 
 Section 2 Aides financières
-Art. 9 Conditions et modalités d'octroi
 
+Art. 9 Conditions et modalités d'octroi
 1 Les aides financières sont accordées pour une durée limitée qui ne peut excéder 4 ans, quel qu'en soit le montant.
 2 Le montant égal ou inférieur à 200 000 F, prévu à l'article 6, alinéa 2, de la loi, s'entend de la totalité des aides financières de fonctionnement obtenues de l'Etat par une entité, à titre
 unique ou au cours d'une année. N'entrent pas dans le calcul de ce seuil les financements obtenus par l'entité pour des projets ponctuels.
@@ -150,9 +150,9 @@ de gestion financière de l'Etat.
 
 Chapitre IV Référentiel comptable, contrôle des états
 Art. 17 Référentiel comptable
-1 Sous réserve des dispositions du règlement sur l'établissement des états financiers, du 15 décembre 2010, les entités qui reçoivent de l'Etat de Genève une subvention (monétaire et
+1 Sous réserve des dispositions du règlement sur l'établissement des états financiers, du 6 novembre 2013, les entités qui reçoivent de l'Etat de Genève une subvention (monétaire et
 non monétaire) annuelle supérieure à 200 000 F présentent leurs états financiers conformément aux « Swiss GAAP RPC ». Ces entités sont tenues d'appliquer l'intégralité de ces
-recommandations. Elles peuvent choisir de se conformer aux normes IPSAS moyennant l'accord du département concerné.
+recommandations. Elles peuvent choisir de se conformer aux normes IPSAS moyennant l'accord du département concerné. (4)
 2 Les entités qui reçoivent de l'Etat une subvention (monétaire et non monétaire) inférieure ou égale à 200 000 F peuvent être tenues, sur demande du département concerné, de
 présenter leurs comptes en conformité avec les normes « Swiss GAAP RPC ».
 Art. 18 Révision et organe de révision
@@ -180,8 +180,8 @@ applicables.
 Art. 21 Restitution de subvention
 En cas d'abandon total ou partiel d'une prestation ou si les cibles fixées ne sont pas atteintes, la restitution de tout ou partie de la subvention peut être demandée par le département
 concerné, conformément à l'article 23 de la loi.
-Art. 22 Information sur les restitutions
 
+Art. 22 Information sur les restitutions
 1 Le département des finances établit annuellement la liste des restitutions de subventions ou de résultats sur la base des informations communiquées par les départements.
 2 La liste ainsi établie est communiquée par le département des finances à la commission du Grand Conseil chargée des finances lors de l'examen des comptes annuels de l'Etat.
 
@@ -210,12 +210,15 @@ Entrée en vigueur
 12.12.2012
 06.11.2013
 28.05.2014
+20.08.2014
 
 19.12.2012
 01.01.2014
 01.06.2014
+27.08.2014
 
 Modifications :
 1. n.t. : 18/1, 18/2
 2. n. : (d. : 4/1l-m >> 4/1m-n) 4/1l
 3. n.t. : 2°cons.
+4. n.t. : 1°cons., 1/2, 17/1
