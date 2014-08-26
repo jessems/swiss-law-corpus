@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08.01"
 title: "Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/179978/fr"
+version: "2014-08-27"
+source: "https://www.lexfind.ch/tolv/179979/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31889"
 format: "pdf"
 ---
@@ -22,10 +22,10 @@ du 21 décembre 2011
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 101, 116, 118, 119, 122 et 125 de la constitution de la République et canton de Genève, du 24 mai 1847;
-vu les articles 1 et suivants, notamment 3, 4, 10, 11, 19A, 28, alinéa 7, 36, alinéa 2, 39, 41, alinéa 1, lettre f, 50, alinéas 2 et 3, 51, alinéa 1, lettre b, 53, alinéa 2, 54, alinéa 3, 55, alinéa
-4, 59, lettre d, 65 et 69, alinéa 8, de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001;
+vu les articles 1 et suivants, notamment 3, 4, 10, 11, 19A, 28, alinéa 7, 36, alinéa 2, 39, 41, alinéa 1, lettre f, 50, alinéas 2 et 3, 51, alinéa 1, lettre b, 53, alinéa 3 (7), 54, alinéa 3, 55,
+alinéa 4, 59, lettre d, 65 et 69, alinéa 8, de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001;
 vu les articles 1 et suivants, notamment 2, 5, 6, 9, 11, 12, 16 et 21, de la loi sur les archives publiques, du 1 er décembre 2000;
-vu l’article 2A de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993;
+vu l’article 9 de la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993; (8)
 vu l’article 2B de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997;
 vu l’article 120B de la loi sur l’instruction publique, du 6 novembre 1940;
 vu les articles 6 et 19 de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013 (6);
@@ -99,8 +99,8 @@ d) le fichier contenant l’ensemble des données relatives au personnel (systè
 a) entre membres du Conseil d’Etat, de délégations de celui-ci, du collège des secrétaires généraux ou des collèges spécialisés;
 b) entre cadres supérieurs de la fonction publique ou collaborateurs de l’entourage immédiat des conseillers d’Etat et du chancelier d’Etat ainsi qu’entre ces cadres ou proches
 collaborateurs et les membres des collèges visés à la lettre a.
-Art. 8 Anonymisation (art. 27, al. 2, de la loi)
 
+Art. 8 Anonymisation (art. 27, al. 2, de la loi)
 L’éventuelle anonymisation de données soustraites au droit d’accès survenant en application de l’article 27, alinéa 2, de la loi intervient indépendamment du fait que le requérant
 connaisse ou non l’identité de la personne concernée.
 Art. 9 Interpellation de tiers ou d’institutions
@@ -354,7 +354,7 @@ Art. 22 Mesures de substitution (art. 50, al. 3, de la loi)
 Le délai de mise en demeure après lequel le Conseil d’Etat, après préavis du préposé cantonal, peut prescrire des mesures de substitution est adapté à l’ampleur des lacunes à
 combler, à la taille de l’institution concernée et à la complexité du processus décisionnel interne nécessaire à la prise de prescriptions autonomes appropriées; il n’excède en principe
 pas une année.
-Art. 22A(3) Modalités de l'élection du préposé (art. 53, al. 2, de la loi)
+Art. 22A(3) Modalités de l'élection du préposé (art. 53, al. 3 (7), de la loi)
 Appel à candidatures
 
 1 La chancellerie d’Etat fait paraître durant l'année qui précède l'échéance du mandat électif du préposé cantonal et de son suppléant un appel à candidatures en vue de repourvoir ces
@@ -474,6 +474,7 @@ données personnelles
 12.03.2014
 01.04.2014
 15.05.2014
+20.08.2014
 
 03.09.2012
 20.03.2013
@@ -482,6 +483,7 @@ données personnelles
 19.03.2014
 01.04.2014
 15.05.2014
+27.08.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3, 16/1, 16/2)
@@ -490,4 +492,5 @@ Modifications :
 4. n.t. : 13/1a
 5. n.t. : 13/1a 2°
 6. n.t. : rectification selon 7C/1, B 2 05 (7°cons.)
-7. n.t. : rectification selon 7C/1, B 2 05 (3/3, 11/3, 12, 16/1, 16/2)
+7. n.t. : rectification selon 7C/1, B 2 05 (2°cons., 3/3, 11/3, 12, 16/1, 16/2, 22A (note))
+8. n.t. : 4°cons.
