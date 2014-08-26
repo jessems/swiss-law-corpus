@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05.01"
 title: "Règlement d’application de la loi sur l’administration des communes"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/173977/fr"
+version: "2014-08-27"
+source: "https://www.lexfind.ch/tolv/173978/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31291"
 format: "pdf"
 ---
@@ -167,10 +167,9 @@ Définition
 circonstances et l’importance du crédit, une information peut être faite au conseil municipal ou à la commission concernée.
 2 Dans ce cas, une demande de crédit complémentaire est présentée au moment du bouclement du crédit d’engagement.
 Art. 34(2) Amortissement
-1 Tout crédit d’engagement pour des dépenses d’investissement doit prévoir la durée et la période d’amortissement, conformément à l’article 1, alinéa 2, et à l’article 4 de la loi sur la
-gestion administrative et financière de l’Etat de Genève du 7 octobre 1993.(8)
-
+1 Tout crédit d’engagement pour des dépenses d’investissement doit prévoir la durée et la période d’amortissement. (19)
 2 La durée d’amortissement des actifs est fixée en fonction de leur dépréciation effective ou selon leur durée d’utilisation. (8)
+
 3 Un crédit d’engagement en cours doit être amorti selon la méthode linéaire sur la base du crédit net voté, pour autant que les annuités ne dépassent pas le montant total engagé à la
 fin de l’exercice concerné.(8)
 4 L’amortissement doit être réajusté dès que le crédit est bouclé, sur les annuités restant à courir.
@@ -197,8 +196,8 @@ conseil municipal approuvant le budget.(8)
 c) un préfinancement est possible pour un investissement clairement identifié, à condition qu’il figure au budget de fonctionnement et soit expressément mentionné dans la
 délibération du conseil municipal approuvant le budget.(8)
 8 L’amortissement du découvert éventuel au bilan doit être effectué dans le délai de 5 ans au plus. (4)
-9 Les cas particuliers non prévus par le présent règlement sont réglés conformément à la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993 et ses
-dispositions d’exécution.(8)
+9 Les cas particuliers non prévus par le présent règlement sont réglés conformément à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, et ses dispositions
+d’exécution.(19)
 Art. 35(2) Bouclement
 1 Un crédit d’engagement doit être bouclé immédiatement après l’achèvement d’un projet.
 2 Un crédit d’engagement est périmé dès que son but est atteint ou qu’il est devenu sans objet.
@@ -255,8 +254,8 @@ Contenu
 
 Le compte de fonctionnement comprend :
 a) les charges et revenus d’un exercice;
-
 b) l’amortissement économique des investissements;
+
 c) les attributions et les prélèvements aux financements spéciaux;
 d) les imputations internes;
 e) le solde du compte de fonctionnement qui modifie exclusivement la fortune nette ou le découvert.
@@ -334,8 +333,8 @@ Art. 59(2) Remarques de l’organe de contrôle fiduciaire
 1 Si, lors de ses vérifications, l’organe de contrôle fiduciaire constate des irrégularités, il invite le conseil administratif ou le maire à régulariser la situation dans un délai approprié.
 2 Si ce délai n’est pas observé, l’organe de contrôle fiduciaire doit en informer le département.
 Art. 60(2) Opérations délictueuses
-
 Si l’organe de contrôle fiduciaire découvre des opérations délictueuses, au sens du droit pénal, il l’annonce immédiatement et simultanément au conseil administratif ou au maire et au
+
 département.
 Art. 61(2) Contrôle par le département
 Le contrôle effectué par le département, conformément à l’article 73, alinéa 4, de la loi, est facturé annuellement aux communes.
@@ -411,6 +410,7 @@ vigueur
 03.09.2012
 08.05.2013
 15.05.2014
+20.08.2014
 
 03.12.2001
 06.03.2003
@@ -422,6 +422,7 @@ vigueur
 03.09.2012
 15.05.2013
 15.05.2014
+27.08.2014
 
 Modifications :
 1. n.t. : 21/2, 24, 30; a. : 22, 25-26, 29
@@ -447,3 +448,4 @@ n.t. : 34/1-3, 34/6, 34/7b
 16. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 17. n. : 34/6k; a. : 26, 51
 18. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+19. n.t. : 34/1, 34/9
