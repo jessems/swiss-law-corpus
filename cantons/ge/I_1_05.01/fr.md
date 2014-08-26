@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 05.01"
 title: "Règlement d’exécution de la loi sur les heures d’ouverture des magasins"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/169938/fr"
+version: "2014-08-27"
+source: "https://www.lexfind.ch/tolv/169939/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30893"
 format: "pdf"
 ---
@@ -61,32 +61,7 @@ Art. 5A (11) Dispenses
 incidence sur l'application de l'article 25A, alinéa 1, de la loi.(13)
 
 Chapitre III Régimes particuliers
-Art. 6 Boulangeries-pâtisseries, confiseries et commerces analogues
-1 Les magasins qui font usage du droit de fermeture hebdomadaire un autre jour que le dimanche doivent en aviser le service, qui leur donne acte de leur décision. (13)
-Choix du jour de fermeture hebdomadaire
-
-2 Le choix d’un autre jour de fermeture hebdomadaire que le dimanche est valable pour une période d’une année, à moins que l’intéressé ne veuille en revenir au régime légal de
-fermeture du dimanche.(5)
-Suppression de la fermeture hebdomadaire
-
-3 La fermeture hebdomadaire est supprimée pendant les semaines qui précèdent et suivent Pâques et Pentecôte, ainsi que pendant les mois de décembre et de janvier. Toutefois, le
-personnel doit bénéficier du repos hebdomadaire conformément à la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce (ci-après : la loi fédérale sur le travail), du 13
-mars 1964.(4)
-Dépôts de pain, de pâtisserie et de confiserie
-
-4 Les dépôts de pain, de pâtisserie et de confiserie doivent observer le même jour de fermeture que leur principal fournisseur.
-Tea-rooms
-
-5 Les tea-rooms, crémeries, restaurants ou autres établissements analogues autorisés comme tels par le département de la sécurité et de l'économie (18) sont régis par la loi sur la
-restauration, le débit de boissons et l'hébergement, du 17 décembre 1987; ces établissements ne peuvent vendre à l'emporter le soir après 19 h 30 que des préparations offertes
-usuellement à leur clientèle. (13)
-Art. 7 (4) Vacances pour les boulangeries-pâtisseries
-Les boulangeries-pâtisseries, qui ferment au minimum 3 semaines consécutives en juillet et en août pour cause de vacances, peuvent, à titre de compensation, rester ouvertes pendant
-une même période jusqu’au 21 septembre au plus tard sous les réserves suivantes :
-a) un jour de repos hebdomadaire doit être accordé au personnel;
-b) ce jour de repos est laissé au choix du personnel avec l’accord de l’employeur; à défaut d’accord, il est fixé au jour habituel de fermeture;
-c) les périodes de fermeture et d'ouverture choisies doivent être communiquées au service avant le 1 er juillet; (13)
-d) un écriteau annonçant ces périodes doit être apposé sur la porte.
+[Art. 6, 7] (19)
 Art. 8 Fleurs
 1 Lorsque le 14 février (Saint-Valentin), le 1 er mai (fête du muguet), le jour de la Toussaint coïncident avec la demi-journée de fermeture obligatoire du magasin, les commerçants
 intéressés sont dispensés de respecter leur demi-journée de fermeture.
@@ -98,7 +73,6 @@ d) le Vendredi-Saint;
 e) le dimanche de Pâques;
 f) le 1 er mai (fête du muguet) lorsque ce jour coïncide avec un dimanche;
 g) le deuxième dimanche de mai (fête des mères);
-
 h) le dimanche qui précède la Toussaint;
 i) le jour de la Toussaint, lorsque ce jour coïncide avec un dimanche;
 j) le dimanche qui précède Noël;
@@ -117,6 +91,7 @@ Le service est l'autorité compétente pour accorder les dérogations prévues �
 Art. 9B (9) Intérêt commercial ou touristique évident
 1 L’intérêt commercial ou touristique est évident notamment lors des manifestations spéciales suivantes :
 a) Fêtes de Genève;
+
 b) Salon international de l’automobile;
 c) TELECOM;
 d) fêtes de commerçants ou artisans d’un quartier ou d’une commune;
@@ -203,12 +178,14 @@ Entrée en vigueur
 31.08.2010
 12.11.2012
 15.05.2014
+20.08.2014
 
 24.12.2009
 18.05.2010
 31.08.2010
 12.11.2012
 15.05.2014
+27.08.2014
 
 Modifications :
 1. n.t. : 8/2
@@ -231,3 +208,4 @@ a. : 2/5
 16. n.t. : rectification selon 7C/1, B 2 05 (9B/2)
 17. n.t. : rectification selon 7C/1, B 2 05 (9B/2)
 18. n.t. : rectification selon 7C/1, B 2 05 (6/5)
+19. a. : 6, 7
