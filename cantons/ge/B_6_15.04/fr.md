@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 15.04"
 title: "Règlement concernant l’octroi de subventions en faveur de la formation sportive des jeunes"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/173424/fr"
+version: "2014-08-27"
+source: "https://www.lexfind.ch/tolv/173425/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31237"
 format: "pdf"
 ---
@@ -41,8 +41,9 @@ Art. 4 Directives
 présences.
 Art. 5 Contrôle
 Les activités sportives doivent se dérouler conformément aux programmes annoncés. Elles sont contrôlées par le département.
-Art. 6 Financement
-Le département inscrit chaque année à son budget de fonctionnement la somme totale nécessaire pour le versement des subventions prévues à l’article 3.
+Art. 6 (3) Financement
+Le département inscrit chaque année au projet de budget de la politique publique et du programme concernés la somme totale nécessaire pour le versement des subventions prévues
+à l’article 3.
 Art. 7 Rapport d’activité
 Le département présente chaque année un rapport d’activité à la commission cantonale des sports; il en est fait mention dans le rapport annuel sur la gestion du Conseil d’Etat.
 
@@ -64,10 +65,13 @@ Entrée en vigueur
 
 13.06.1994
 18.05.2010
+20.08.2014
 
 01.07.1994
 18.05.2010
+27.08.2014
 
 Modifications :
 1. n.t. : 1
 2. n.t. : rectification selon 7C/1, B 2 05 (2)
+3. n.t. : 6
