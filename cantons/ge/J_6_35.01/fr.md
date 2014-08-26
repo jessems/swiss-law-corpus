@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 35.01"
 title: "Règlement d’application de la loi sur la coordination, le contrôle et l’octroi de subventions aux institutions genevoises d’éducation spécialisée pour mineurs et jeunes adultes"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/177487/fr"
+version: "2014-08-27"
+source: "https://www.lexfind.ch/tolv/177488/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31609"
 format: "pdf"
 ---
@@ -50,8 +50,8 @@ peines et mesures, du 29 octobre 1986.
 Chapitre II Contrôle et subventions
 Section 1 Charges et conditions pour l’octroi de subventions en général
 Art. 4 Charges et conditions
-1 Les institutions qui sollicitent l’aide financière de l’Etat sont tenues de remplir les charges et les conditions fixées par l’article 36 de la loi sur la gestion administrative et financière de
-l’Etat de Genève, du 7 octobre 1993, et par les articles 6 et 7 de la loi.
+1 Les institutions qui sollicitent l’aide financière de l’Etat sont tenues de remplir les charges et les conditions fixées par la loi sur les indemnités et les aides financières, du 15 décembre
+2005, et par les articles 6 et 7 de la loi.(9)
 2 Par ailleurs et plus précisément, elles doivent :
 a) au niveau des conditions :
 1° offrir des prestations qui répondent aux besoins du canton,
@@ -94,8 +94,8 @@ dépôt devant le Grand Conseil. (8)
 Art. 10 Demande de subvention à la construction
 1 A l’appui d’une demande de subvention à la construction, à l’agrandissement ou à la transformation d’un bâtiment, l’institution doit, avant le début des travaux :
 a) requérir le préavis du département;
-b) adresser le programme des travaux envisagés au département et au département des finances; (8)
 
+b) adresser le programme des travaux envisagés au département et au département des finances; (8)
 c) être propriétaire du terrain sur lequel le projet est envisagé ou être au bénéfice soit d’un droit de superficie, soit d’un bail de longue durée ;
 d) s’engager à ne pas céder et à ne pas distraire de leur destination les locaux subventionnés.
 2 Sur rapport des départements visés à l’alinéa 1, le Conseil d’Etat décide s’il entend présenter au Grand Conseil un projet de loi portant sur une demande de crédit.
@@ -112,7 +112,7 @@ travaux, jusqu’à 80% de la somme allouée. Le solde de la subvention est pay�
 
 Section 4 Réduction ou restitution des subventions
 Art. 12 Réduction d’une subvention
-1 L’article 42 de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993, est applicable.
+1 Lorsque l’objectif visé par l’octroi d’une subvention est modifié, l’Etat peut demander la rétrocession de tout ou partie de la subvention versée. (9)
 2 En outre, la subvention prévue doit être réduite, notamment lorsqu’une institution :
 a) ne respecte pas ses engagements;
 b) cesse de remplir les charges fixées et ne se conforme pas aux conditions mises à l’octroi des subventions ;
@@ -188,6 +188,7 @@ Modifications :
 de surveillance des lieux de placement » et « service » : 3 (note), 3/1, 3/2, 3/3, 3/4, 5/2, 7/1, 21/5
 7. n.t. : rectification selon 7C/1, B 2 05 (14)
 8. n.t. : 9/1b, 9/3, 10/1b, 10/3, 10/4
+9. n.t. : 4/1, 12/1
 
 28.02.2006 28.02.2006
 10.03.2010 01.06.2010
@@ -197,3 +198,4 @@ de surveillance des lieux de placement » et « service » : 3 (note), 3/1, 3/2,
 24.04.2013 01.05.2013
 09.09.2013 09.09.2013
 25.06.2014 02.07.2014
+20.08.2014 27.08.2014
