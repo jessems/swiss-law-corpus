@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.18"
 title: "Règlement sur la location de canalisations destinées à la télécommunication, propriété de l'Etat de Genève"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/178952/fr"
+version: "2014-08-27"
+source: "https://www.lexfind.ch/tolv/178953/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31754"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 20 décembre 2006
 (Entrée en vigueur : 30 décembre 2006)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l'article 9 de la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993,
+vu la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, (4)
 arrête :
 
 Chapitre I Introduction
@@ -74,12 +74,15 @@ Entrée en vigueur
 18.05.2010
 03.09.2012
 15.05.2014
+20.08.2014
 
 18.05.2010
 03.09.2012
 15.05.2014
+27.08.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (5, 6/2)
 2. n.t. : rectification selon 7C/1, B 2 05 (5, 6/2)
 3. n.t. : rectification selon 7C/1, B 2 05 (5, 6/2)
+4. n.t. : cons.
