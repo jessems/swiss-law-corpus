@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 20.03"
 title: "Règlement de la centrale commune d'achats"
 lang: "fr"
-version: "2012-02-21"
-source: "https://www.lexfind.ch/tolv/174546/fr"
+version: "2014-08-27"
+source: "https://www.lexfind.ch/tolv/174548/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31337"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 21 janvier 2004
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur l'exercice des compétences du Conseil d'Etat et l'organisation de l'administration, du 16 septembre 1993;
-vu la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993;
+vu la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013; (3)
 vu la loi sur l'action publique en vue d'un développement durable (Agenda 21), du 23 mars 2001,
 arrête :
 
@@ -82,7 +82,7 @@ c) le service administratif;
 d) le service juridique;
 e) le secrétariat.
 Art. 9 Principes de fonctionnement
-1 La centrale est soumise aux règles régissant les marchés publics soit notamment l'accord intercantonal sur les marchés publics et ses dispositions genevoises d'application.
+1 La centrale est soumise aux règles régissant les marchés publics soit notamment l'accord intercantonal sur les marchés publics (AIMP) et ses dispositions genevoises d'application.
 2 La centrale adopte une politique d'achat conforme aux critères du développement durable, en favorisant notamment l'utilisation économe et rationnelle des ressources naturelles. Elle
 s'assure ainsi du rôle exemplaire de l'Etat et en renforce les effets en collaborant avec d'autres centrales d'achats.
 3 Chaque fois que c'est possible, la centrale s'approvisionne auprès des ateliers genevois employant des personnes handicapées.
@@ -218,10 +218,13 @@ Entrée en vigueur
 29.09.2011
 
 21.02.2012
+20.08.2014
 
 21.02.2012
+27.08.2014
 
 Modifications :
 1. n.t. : 11/3;
 a. : 11/4, 22/2 (d. : 22/3-4 >> 22/2-3)
 2. n.t. : rectification selon 7C/1, B 2 05 (16/2)
+3. n.t. : 2°cons.
