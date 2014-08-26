@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.40"
 title: "Règlement concernant les prestations fournies à des tiers, les ventes et l'octroi de dons par les écoles professionnelles"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/174025/fr"
+version: "2014-08-27"
+source: "https://www.lexfind.ch/tolv/174026/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31295"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002;
 vu l’ordonnance sur la formation professionnelle, du 19 novembre 2003;
 vu la loi sur l’instruction publique, du 6 novembre 1940;
 vu la loi sur la formation professionnelle, du 15 juin 2007; (1)
-vu la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993,
+vu la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, (3)
 arrête :
 
 Chapitre I Prestations et ventes
@@ -95,10 +95,13 @@ Entrée en vigueur
 
 17.03.2008
 18.05.2010
+20.08.2014
 
 01.04.2008
 18.05.2010
+27.08.2014
 
 Modifications :
 1. n.t. : 4°cons.
 2. n.t. : rectification selon 7C/1, B 2 05 (1/1, 4/3, 5/3, 6/2)
+3. n.t. : 5°cons.
