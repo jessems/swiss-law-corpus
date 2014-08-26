@@ -1,114 +1,88 @@
 ---
 jurisdiction: "GE"
 number: "B 2 15.03"
-title: "Règlement fixant le tarif des émoluments des Archives d’Etat de Genève"
+title: "Règlement fixant les tarifs des émoluments des Archives d’Etat de Genève"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/172263/fr"
+version: "2014-08-27"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_b2_15p03.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31127"
-format: "pdf"
+format: "portal-html"
 ---
 
-Règlement fixant le tarif des émoluments des
-Archives d’Etat de Genève(3)
-(REmArch)
+**Refonte**
 
-B 2 15.03
+Règlement fixant les tarifs des émoluments des Archives d’Etat de Genève<br>(REmArch)
 
-Tableau historique
-du 25 juillet 2001
-(Entrée en vigueur : 1 er septembre 2001)
+du 20 août 2014
+
+(Entrée en vigueur : 27 août 2014)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l’article 21, alinéa 2, de la loi sur les archives publiques, du 1 er décembre 2000 (ci-après : la loi),
+
+vu l’article 11, alinéa 2, de la loi sur les archives publiques, du 1<sup>er</sup> décembre 2000 (ci-après : la loi),
+
 arrête :
-Art. 1 Champ d’application
-1 Le présent règlement régit les émoluments requis pour les prestations particulières des Archives d’Etat de Genève (3), au sens de l’article 11, alinéa 5, de la loi.
-2 Sont notamment réputées prestations particulières les recherches dans les dossiers, les copies et la reproduction de documents.
-Art. 2 (2) Montant des émoluments
-Recherches
 
-a) recherches diverses, par heure (ou fraction d’heure) 140 F
-Transcriptions
+# Chapitre I Dispositions générales
 
-b) transcription de documents dont la lecture présente des difficultés spéciales, par heure
+###### Art. 1 Champ d'application
 
-140 F
+<sup>1</sup> Le présent règlement régit les émoluments requis pour les prestations particulières des Archives d’Etat de Genève, au sens de l’article 11, alinéa 2, de la loi.
 
-c) transcriptions de documents conservés aux Archives d’Etat de Genève (3), dont la lecture ne présente pas de difficultés paléographiques ou linguistiques, par page
+<sup>2</sup> Sont notamment réputées prestations particulières les recherches dans les dossiers, les copies et la reproduction de documents.
 
-30 F
+###### Art. 2 Montant des émoluments
 
-d) attestation d’authenticité des transcriptions, par page
+*Recherches*
 
-10 F
+| a) | recherches diverses, par heure | 140 francs |
+|---|---|---|
 
-Reproductions
+*Transcriptions*
 
-e) photocopies réalisées par le personnel des Archives d’Etat de Genève (3), par page (ou fraction de page), au-delà de 10 pages, jusqu’à 20 pages,
-puis par page supplémentaire à partir de la 21 e
+| b) | transcription de documents, par heure | 140 francs |
+|---|---|---|
 
-30 F
-1F
+*Reproductions*
 
-f) plans, prix de base, par plan
+| c) | photocopies d'imprimés postérieurs à 1850, exécutées par les utilisateurs dans les locaux des Archives d'Etat de Genève, au moyen de photocopieurs à prépaiement,<br> par photocopie |  |  | 0,20 franc |  |
+|---|---|---|---|---|---|
+| d) | reproductions à partir d’un microfilm effectuées par les utilisateurs, par page |  |  | 1 franc |  |
+| e) | impressions par les utilisateurs dans les locaux des Archives d'Etat de Genève d'une recherche ou d'une image issue de la base de données, par page |  |  | 1 franc |  |
+| f) | photocopies de documents d’archives réalisées par le personnel des Archives d’Etat de Genève, par page |  |  | 1 franc |  |
+| g) | reproductions numériques effectuées par le personnel des Archives d'Etat de Genève, par document : |  |  |  |  |
+|  | – | prises de vue 1 à 10 | forfait 15 francs |  |  |
+|  | – | à partir de la 11<sup>e</sup> prise de vue | 2 francs la prise de vue |  |  |
+| h) | reproductions de plans, prix de base par plan |  |  | 110 francs |  |
+| i) | copie de microfilm, par bobine 35 mm |  |  | 180 francs |  |
+| j) | attestation d'authenticité des copies, par page |  |  | 15 francs |  |
 
-110 F
+*Livraison*
 
-g) copie de microfilms « diazo », par bobine 35 mm
+| k) | frais administratif pour envoi postal | 10 francs |
+|---|---|---|
 
-100 F
+###### Art. 3 Exonérations
 
-h) reproductions à partir d’un microfilm, par page
+L’archiviste d’Etat peut, sur demande motivée, diminuer le montant des émoluments ou exonérer du paiement de ceux-ci les auteurs de recherches à but exclusivement scientifique. La personne requérante fournit toute indication utile à ces fins aux Archives d’Etat de Genève.
 
-1F
+###### Art. 4 Exception
 
-i) photocopies d’imprimés postérieurs à 1850, exécutées par les utilisateurs dans les locaux des Archives d’Etat de Genève (3), au moyens de photocopieurs à pré-paiement, 0,20 F
-par photocopie
-j) reproduction numérique avec tirage papier,
-par reproduction, au-delà de 10 pages
-supplément pour enregistrement sur support numérique
-k) impression par les utilisateurs dans les locaux des Archives d’Etat de Genève (3) d’une recherche ou d’une image issue de la base de données, par page
-Commande par correspondance
+Les recherches, transcriptions et prestations en matière de reproduction sont réalisées sous réserve des ressources disponibles au sein du service.
 
-l) tarif minimum pour l’ensemble de ces prestations, transmises par correspondance 10 F
+# Chapitre II Dispositions finales et transitoires
 
-Art. 3 (2) Exonérations
-1 Les recherches effectuées pour les institutions publiques sont gratuites.
-2 L’archiviste d'Etat peut, sur demande motivée, diminuer le montant des émoluments ou exonérer du paiement de ceux-ci pour les auteurs de recherches à but exclusivement
-scientifique. La personne requérante fournit toute indication utile à ces fins aux Archives d’Etat de Genève(3).
-Art. 4 Entrée en vigueur
-Le présent règlement entre en vigueur le 1 er septembre 2001.
+###### Art. 5 Clause abrogatoire
 
-10 F
-3F
-0,20 F
+Le règlement fixant le tarif des émoluments des Archives d'Etat de Genève, du 25 juillet 2001, est abrogé.
 
-RSG
+###### Art. 6 Entrée en vigueur
 
-Intitulé
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
-B 2 15.03
+# Tableau des modifications
 
-R fixant le tarif des émoluments des Archives d'Etat de Genève
-
-Date d'adoption
-
-Entrée en vigueur
-
-25.07.2001
-
-01.09.2001
-
-31.05.2006
-21.12.2011
-04.03.2013
-
-08.06.2006
-29.12.2011
-04.03.2013
-
-Modifications :
-1. n. : (d. : 2/l >> 2/n) 2/l-m; n.t. : 2/k, 3/2
-2. n.t. : 2, 3
-3. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1/1, 2/c, 2/e, 2/i, 2/k, 3/2)
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| B 2 15.03 R fixant les tarifs des émoluments des Archives d'Etat de Genève | 20.08.2014 | 27.08.2014 |
+| Modification : néant |  |  |
