@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 21.01"
 title: "Règlement d’exécution de la loi sur la restauration, le débit de boissons et l’hébergement"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/171496/fr"
+version: "2014-08-27"
+source: "https://www.lexfind.ch/tolv/171498/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31041"
 format: "pdf"
 ---
@@ -138,9 +138,9 @@ b) les titulaires d'un diplôme de capacité délivré par des écoles professio
 règlement relatifs à la profession (art. 20, al. 1, lettre a, chiffre 1°, du présent règlement);(29)
 c) les titulaires d'un CFC de cuisinier, de boucher-charcutier-traiteur, de boulanger-pâtissier et de confiseur-pâtissier-glacier qui souhaitent exploiter une buvette permanente
 n'assurant qu'un service de petite restauration au sens de l'article 28A du présent règlement (à l'exclusion de tout autre établissement). Les candidats passent uniquement les
-examens suivants : lois et règlements relatifs à la profession, droit des denrées alimentaires, microbiologie alimentaire – contrôle d'hygiène, loi fédérale sur l'alcool, prévention
-des incendies, drogue, prévention des dépendances, alcool au volant, droit du travail – CCNT, salaires (art. 20, al. 1, lettre a, chiffres 1°, 2°, 3°, 5°, 6°, 8°, 9° et 10°, et lettre b,
-chiffres 1° et 2°, du présent règlement).(28)
+examens suivants : lois et règlements relatifs à la profession, loi fédérale sur l'alcool, prévention des incendies, drogue et prévention des dépendances, alcool au volant, aspects
+environnementaux, droit des denrées alimentaires, hygiène et sécurité alimentaire, droit du travail – CCNT, salaires et assurances sociales (art. 20, al. 1, lettre a, chiffres 1, 2, 3,
+5, 6 et 7, lettre b, chiffres 1 et 2, et lettre c, chiffres 2 et 3, du présent règlement).(37)
 2 Les personnes visées à l’alinéa 1 n’ont pas droit au certificat de capacité.
 
 Section 3 Commission d’examen
@@ -148,11 +148,18 @@ Art. 14(30) Composition
 Le Conseil d’Etat nomme, sur proposition du département et des associations professionnelles intéressées, une commission d’examen composée de 10 à 20 membres.
 Art. 15 Organisation
 1 La commission d'examen est présidée par un membre désigné par le département. (28)
-2 Elle se subdivise en sous-commissions composées d’au moins 2 membres, pour apprécier chaque épreuve. (22)
+2 Un membre de la commission d'examen évalue les épreuves portant sur la ou les matières correspondant à son domaine d'expertise. (37)
 3 La commission se réunit en séance plénière, à huis clos, pour statuer sur les résultats d’ensemble. Elle siège valablement lorsque la majorité des membres sont présents.
 4 Le département met un secrétaire à la disposition de la commission.
 Art. 16(30) Rémunération
 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
+Art. 16A(37) Plan d'études
+1 La commission d'examen élabore un plan d'études, déterminant notamment les connaissances exigées des candidats, les bases légales, réglementaires et documentaires servant de
+base aux questions d'examen, ainsi que les supports à la disposition des candidats lors des épreuves.
+2 Le plan d'études comprend également toutes informations utiles relatives à l'organisation et aux résultats des examens.
+3 La commission d'examen actualise le plan d'études si nécessaire, notamment en fonction de l'évolution des matières prévues à l'article 20 du présent règlement.
+4 Le plan d'études est mis à disposition des candidats et des organismes de formation au sens de l'article 11 de la loi, au plus tard au moment de l'ouverture des inscriptions aux
+examens.
 Art. 17 Communication des résultats
 Le président de la commission d’examens délivre aux candidats un procès-verbal signé mentionnant la note obtenue pour chaque épreuve.
 Art. 18(29) Registre
@@ -162,36 +169,36 @@ Section 4 Examens
 Art. 19 Nature des examens
 1 Les examens comprennent uniquement des épreuves écrites. (22)
 2 Ils ne sont pas publics.
-Art. 20(22) Matière des examens
-1 Les examens portent sur les 3 modules suivants : (26)
-a) Module 1 :
-1° Loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987, et son règlement d'exécution, du 31 août 1988;
-2° Droit des denrées alimentaires;
-3° Microbiologie alimentaire – contrôle d'hygiène;
-4° Sécurité au travail;
+Art. 20(37) Matière des examens
+1 Les examens portent sur 3 modules, composés respectivement des matières suivantes :
+a) module 1 :
+1° loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987, et son règlement d'exécution, du 31 août 1988,
+2° loi fédérale sur l'alcool,
+3° prévention des incendies,
 
-5° Loi fédérale sur l'alcool;
-6° Prévention des incendies;
-7° Premiers secours;
-8° Drogue;
-9° Prévention des dépendances;
-10° Alcool au volant.
-b) Module 2 :
-1° Droit du travail – CCNT;
-2° Salaires;
-3° Connaissances de droit.(26)
-c) Module 3 :
-1° Cuisine;
-2° Produits du terroir;
-3° Entretien-Nettoyage.(26)
-2 Chaque module fait l'objet d'une épreuve écrite.
-Art. 21(22) Notes
-1 Les connaissances du candidat sont appréciées selon un barème allant de 0 à 6 points, avec une incrémentation d'un demi-point.
-2 Pour obtenir le certificat, le candidat doit avoir au minimum une note de 4 dans chaque module.
+4° premiers secours,
+5° drogue et prévention des dépendances,
+6° alcool au volant,
+7° aspects environnementaux;
+b) module 2 :
+1° droit des denrées alimentaires,
+2° hygiène et sécurité alimentaire,
+3° cuisine, produits du terroir et entretien – nettoyage;
+c) module 3 :
+1° connaissances de droit,
+2° droit du travail – CCNT,
+3° salaires et assurances sociales,
+4° santé et sécurité au travail.
+2 Chaque module se décompose en autant d'épreuves écrites qu'il existe de matières au sens de l'alinéa 1.
+Art. 21(37) Notes
+1 Les connaissances du candidat sont appréciées selon un barème de notes allant de 0 à 6, avec une incrémentation d'une demi-note.
+2 Pour obtenir le certificat, le candidat doit satisfaire aux conditions cumulatives suivantes :
+a) obtenir à chaque module au minimum un nombre de points équivalent à la note 4;
+b) ne pas obtenir à plus d'une épreuve par module un nombre de points équivalent ou inférieur à la note 2.
 Art. 22 Echecs
-1 Le candidat qui n'obtient pas la note de 4 dans chaque module visé à l'article 20 du présent règlement a l'obligation de s'inscrire et de se présenter à la session suivante, pour subir à
-nouveau les examens du ou des modules dans lesquels il n'a pas obtenu la note minimum de 4.(22)
-2 Il a la même obligation après un deuxième échec.
+1 Le candidat qui ne réussit pas tous les modules a l'obligation de s'inscrire et de se présenter à la session suivante, pour subir à nouveau toutes les épreuves du ou des modules dans
+lesquels il a échoué. Il a la même obligation après un deuxième échec.(37)
+2 En cas d'échec dans un module, les notes égales ou supérieures à 5 dans une ou plusieurs épreuves du module sont acquises et définitives. (37)
 3 Le défaut et le désistement sans motif valable sont assimilés à un échec total.
 4 Le candidat qui a subi 3 échecs totaux ou partiels successifs ne peut plus se réinscrire à une session d’examens pendant une période de 7 ans, à compter de son troisième échec. A
 l’expiration de ce délai, le candidat qui désire se réinscrire est tenu de subir la totalité des examens et dispose à nouveau de 3 tentatives.
@@ -237,7 +244,6 @@ Art. 30 Changement de propriétaire
 L’annonce du changement de propriétaire (art. 20 de la loi) doit être faite par écrit.
 
 Chapitre III Obligations de l’exploitant
-
 Art. 31 Exploitation personnelle et effective
 1 Un exploitant peut être autorisé à exploiter jusqu'à 3 établissements, pour autant que, dans ce cas, il n'exerce aucune autre activité professionnelle. Sur demande motivée de
 l'exploitant, le service peut exceptionnellement l'autoriser à exploiter plus de 3 établissements, s'il prouve qu'il est en mesure d'assurer une exploitation personnelle et effective de
@@ -251,6 +257,7 @@ Art. 32 Remplacement de l’exploitant
 2 Ce mode de remplacement ne peut excéder 3 mois.
 3 Au-delà de ce délai, le service doit être saisi soit d'une requête d'autorisation d'exploiter à titre précaire (art. 7 de la loi), soit d'une nouvelle requête d'autorisation d'exploiter (art. 4 de
 la loi). (29)
+
 Art. 33 Exploitation à titre précaire
 1 Est considéré comme empêchement de longue durée (art. 7, al. 1, de la loi) :
 a) toute maladie ou accident grave entraînant une incapacité de travail de plus de 3 mois, dûment établie par certificat médical;
@@ -313,7 +320,6 @@ L'exploitant est tenu d'annoncer par écrit au service toute modification des st
 
 Titre III Hébergement
 Chapitre I Obligations du propriétaire
-
 Art. 49 Renvoi
 Le propriétaire est soumis aux obligations prévues par les articles 29 et 30 du présent règlement.
 
@@ -328,6 +334,7 @@ départ.
 3 Les livres de police doivent être conservés au moins pendant 5 ans.
 4 Les livres de police peuvent être remplacés par d’autres supports, tels que listings, pour autant qu’ils contiennent les mêmes éléments que les livres de police officiels et qu’ils aient
 été agréés par les services de police.
+
 5 La police est autorisée à vendre les livres et bulletins d’hôtel aux prix fixes par le règlement sur les émoluments et frais des services de police, du 15 décembre 1982.
 
 Titre IV Activités accessoires de divertissement
@@ -503,8 +510,6 @@ G Cabarets-dancings
 
 4 260 F
 
-H Buvettes permanentes
-
 510 F
 
 650 F
@@ -515,7 +520,9 @@ H Buvettes permanentes
 
 1 300 F 1 550 F(34)
 
+H Buvettes permanentes
 b) établissements voués à l'hébergement :
+
 Etablissements dont la capacité d’hébergement est :
 
 inférieure à comprise entre 30 et 99 personnes comprise entre 100 et 300 personnes supérieure à 300 personnes
@@ -561,6 +568,7 @@ Campings
 établissement ou de changement d'exploitant en cours d'année, ils ont la même obligation dans le mois qui suit l'ouverture de l'établissement ou le changement d'exploitant.(29)
 
 Titre VI Dispositions finales et transitoires
+
 Art. 58 Clause abrogatoire
 Sont abrogés :
 a) le règlement sur les hôtels, auberges, logeurs, cafés, cabarets et cercles, du 24 janvier 1893;
@@ -661,6 +669,7 @@ R d’exécution de la loi sur la restauration, le débit de boissons et l’hé
 18.04.2012
 12.12.2012
 15.05.2014
+20.08.2014
 
 01.06.2010
 18.05.2010
@@ -669,6 +678,7 @@ R d’exécution de la loi sur la restauration, le débit de boissons et l’hé
 25.04.2012
 01.01.2013
 15.05.2014
+27.08.2014
 
 Modifications :
 1. n.t. : 43/2
@@ -714,3 +724,5 @@ a. : 1/3
 34. n.t. : 56/a, 56/b, 56/c 1°, 56/d, 56/e, 56/f, 57/1a, 57/1b
 35. n.t. : 5/1a, 33/1b
 36. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+37. n. : 16A;
+n.t. : 13/1c, 15/2, 20, 21, 22/1, 22/2
