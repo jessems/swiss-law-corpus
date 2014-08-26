@@ -3,64 +3,50 @@ jurisdiction: "GE"
 number: "C 3 20.12"
 title: "Règlement relatif aux émoluments pour les travaux spéciaux, perçus par l’observatoire"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175038/fr"
+version: "2014-08-27"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_c3_20p12.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31379"
-format: "pdf"
+format: "portal-html"
 ---
 
-Règlement relatif aux émoluments pour les
-travaux spéciaux, perçus par l’observatoire
-(REmObs)
+**Dernières modifications au 27 août 2014**
 
-C 3 20.12
+Règlement relatif aux émoluments pour les travaux spéciaux, perçus par l’observatoire<br>(REmObs)
 
-Tableau historique
-du 1 er mai 1956
+du 1<sup>er</sup> mai 1956
+
 (Entrée en vigueur : 6 mai 1956)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
+
 considérant que l’observatoire est appelé à faire des recherches et travaux pour le compte de particuliers et d’associations, recherches qui demandent des travaux spéciaux,
+
 arrête :
-Art. 1
+
+###### Art. 1
+
 La direction de l’observatoire est autorisée à percevoir des émoluments pour les travaux spéciaux de recherches demandés par des particuliers, groupements ou associations.
-Art. 2
+
+###### Art. 2
+
 Ces travaux de recherches comportent :
-a) les mesures et moyennes relatives au climat (insolation, brouillard, température) d’une période donnée pour le lieu où est l’observatoire ou pour une autre localité;
-b) les heures de lever ou de coucher du soleil ou de la lune à certaines périodes de l’année, pour Genève ou pour une localité donnée.
-Art. 3
-Les émoluments sont constitués par une taxe de 3 F
-et par heure de travail
 
-8F
+- a) les mesures et moyennes relatives au climat (insolation, brouillard, température) d’une période donnée pour le lieu où est l’observatoire ou pour une autre localité;
+- b) les heures de lever ou de coucher du soleil ou de la lune à certaines périodes de l’année, pour Genève ou pour une localité donnée.
 
-Art. 4
+###### Art. 3[^1]
+
+Le règlement sur les émoluments de l’administration cantonale, du 15 septembre 1975, est applicable.
+
+###### Art. 4
+
 Pour les travaux de longue durée, l’observatoire fournit préalablement un devis aux intéressés.
-Art. 5
-Les recettes sont versées à un compte spécial de la comptabilité générale avec affectation en faveur de l’équipement de l’observatoire. Les prélèvements font l’objet d’un mandat de
-dépenses émis par la direction de l’observatoire et soumis à la signature du chef du département de l’instruction publique, de la culture et du sport(1).
-Art. 6
-Le contrôle financier cantonal procède périodiquement au contrôle de ce compte.
 
-RSG
+# Tableau des modifications
 
-Intitulé
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| C 3 20.12 R relatif aux émoluments pour les travaux spéciaux, perçus par l’observatoire | 01.05.1956 | 06.05.1956 |
 
-C 3 20.12
-
-R relatif aux émoluments pour les travaux spéciaux, perçus par l’observatoire
-
-Date d'adoption
-
-Entrée en vigueur
-
-01.05.1956
-
-06.05.1956
-
-18.05.2010
-
-18.05.2010
-
-Modification :
-1. n.t. : rectification selon 7C/1, B 2 05 (5)
+[^1]: *n.t.* : 3; *a.* : 5, 6 (adopté 20.08.2014, en vigueur 27.08.2014)
+[^2]: *n.t.* : rectification selon 7C/1, B 2 05 (5) (adopté 18.05.2010, en vigueur 18.05.2010)
