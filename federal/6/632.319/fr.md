@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordonnance du 27 juin 1995 sur les droits de douane applicables aux marchandises dans le trafic avec les États partenaires de libre-échange (excepté les États membres de l'UE et de l'AELE) (Ordonnance sur le libre-échange 2)"
 lang: "fr"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20140701-fr-pdf-a.pdf"
+version: "2014-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20140829/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20140829-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les droits de douane applicables aux marchandises
 dans le trafic avec les Etats partenaires de libre-échange
 (excepté les Etats membres de l’UE et de l’AELE)
 (Ordonnance sur le libre-échange 2)1
-du 27 juin 1995 (Etat le 1er juillet 2014)
+du 27 juin 1995 (Etat le 29 août 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi fédérale du 25 juin 1982 sur les mesures économiques
@@ -25,6 +25,7 @@ vu les art. 4 et 10 de la loi du 9 octobre 1986 sur le tarif des douanes4,
 en application des accords et des arrangements sous forme d’un échange de lettres
 mentionnés à l’annexe 1,5
 arrête:
+
 Art. 16
 
 Droits de douane à l’importation
@@ -59,12 +60,12 @@ Nouvelle teneur selon le ch. I de l’O du 11 juin 2010, en vigueur depuis le 1e
 1er nov. 2010 pour l’Albanie (RO 2010 4609) et depuis le 1er juil. 2014 pour les Etats
 membres du CCG (RO 2014 1463).
 7
-Nouvelle teneur selon le ch. I de l’O du 6 juin 2014, en vigueur depuis le 1er juil. 2014
-(RO 2014 1465). La mod. concernant la Bosnie et Herzégovine entrera en vigueur ultérieurement.
+Nouvelle teneur selon le ch. I de l’O du 20 août 2014, en vigueur depuis le 29 août 2014
+(RO 2014 2639).
 8
-Afrique du Sud, Botswana, Lesotho, Namibie, Swaziland.
+Afrique du Sud, Botswana, Lesotho, Namibie, Swaziland
 9
-Arabie saoudite, Bahreïn, Emirats arabes unis, Koweït, Oman, Qatar.
+Arabie saoudite, Bahreïn, Emirats arabes unis, Koweït, Oman, Qatar
 
 1
 
@@ -72,8 +73,9 @@ Arabie saoudite, Bahreïn, Emirats arabes unis, Koweït, Oman, Qatar.
 
 Tarifs douaniers
 
-nie et Herzégovine (BA) et de Chine (CN), les taux des droits de douane
-figurant dans cette annexe sont applicables;
+nie et Herzégovine (BA), de Chine (CN), ainsi que des Etats de l’Amérique
+centrale (CAS; conclu avec le Costa Rica [CR] et le Panama [PA]), les taux
+des droits de douane figurant dans cette annexe sont applicables;
 b.10 pour les marchandises mentionnées à l’annexe 3 provenant de Colombie
 (CO) et du Pérou (PE), les taux additionnels figurant dans cette annexe sont
 applicables;
@@ -316,8 +318,8 @@ de Macédoine40 (art. 3 à 7), et arrangement du 19 juin 2000 sous forme d’un
 
 Nouvelle teneur selon le ch. II de l’O du 10 juin 2011 (RO 2011 2455). Mise à jour selon
 le ch. II al. 1 des l’O du 15 août 2012 (RO 2012 4247), du 14 sept. 2012 (RO 2012 4909),
-du 14 juin 2013 (RO 2013 1877) et du 6 juin 2014, en vigueur depuis le 1er juil. 2014
-(RO 2014 1465).
+du 14 juin 2013 (RO 2013 1877), du 6 juin 2014 (RO 2014 1465) et du 20 août 2014, en
+vigueur depuis le 29 août 2014 (RO 2014 2639).
 RS 0.632.317.631
 RS 0.632.317.631.1
 RS 0.632.314.491
@@ -493,7 +495,7 @@ entre la Confédération suisse et la République du Pérou72,
 
 accord de libre-échange du 24 juin 2010 entre les Etats de l’AELE et la
 République d’Ukraine73 (art. 2.1 à 2.7, 2.10 et 2.11), et accord agricole du
-24 juin 2010 entre la Confédération suisse et la République d’Ukraine74.
+24 juin 2010 entre la Confédération suisse et la République d’Ukraine74,
 
 58
 59
@@ -541,12 +543,12 @@ Tarifs douaniers
 
 accord de libre-échange du 14 novembre 2011 entre les Etats de l’AELE et
 le Monténégro75 (art. 2 à 10), et accord agricole du 14 novembre 2011 entre
-la Confédération suisse et le Monténégro76.
+la Confédération suisse et le Monténégro76,
 
 26.
 
 accord de libre-échange du 21 juin 2011 entre les Etats de l’AELE et Hongkong, Chine77 (art. 1.2 à 2.4), et accord agricole du 21 juin 2011 entre la
-Confédération suisse et Hongkong, Chine78.
+Confédération suisse et Hongkong, Chine78,
 
 27.
 
@@ -557,7 +559,13 @@ entre la Confédération suisse et la Bosnie et Herzégovine,
 28.
 
 accord de libre-échange du 6 juillet 2013 entre la Confédération suisse et la
-République populaire de Chine81 (art. 2.1 à 2.5).
+République populaire de Chine81 (art. 2.1 à 2.5),
+
+29.
+
+accord de libre-échange du 24 juin 2013 entre les Etats de l’AELE et les
+Etats de l’Amérique centrale (conclu avec le Costa Rica et le Panama)82
+(art. 1.3 à 3.2).
 
 75
 76
@@ -566,6 +574,7 @@ République populaire de Chine81 (art. 2.1 à 2.5).
 79
 80
 81
+82
 
 8
 
@@ -576,18 +585,19 @@ RS 0.632.314.161.1
 RS 0.632.311.911; FF 2014 1295
 RS 0.632.311.911.1; FF 2014 1323
 RS 0.946.292.492
+RS 632.312.851; RO 2014 2535
 
 632.319
 
 O sur le libre-échange 2
 
-Annexe 282
-(art. 1, let. a)
+Annexe 283
+(art. 1, al. 1, let. a, 1a, al. 1, 3 et 5)
 
 Droits de douane à l’importation: marchandises, taux et pays bénéficiaires
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
 0101. 21 10
@@ -628,41 +638,44 @@ exempt
 30.—
 31.50
 
-82
+92 10
+
+83
 
 9
 
 exempt
 
-Pays bénéficiaires (code ISO 2 ou sigle)
+exempt
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
-CL, KR, SACU, JP, GCC, CO, PE, CN
-CL, KR, LB, SACU, CO, PE, CN
-CL, KR, LB, SACU, JP, GCC, CO, PE, CN
+CL, KR, SACU, JP, GCC, CO, PE, CR, CN
+CL, KR, LB, SACU, CO, PE, CR, CN
+CL, KR, LB, SACU, JP, GCC, CO, PE, CR, CN
 CN
 CN
 CN
 CN
-CL, KR, SACU, CO, PE, CN
-KR, SACU, JP, GCC, CO, PE, CN
+CL, KR, SACU, CO, PE, CR, CN
+KR, SACU, JP, GCC, CO, PE, CR, CN
 CN
-CL, KR, SACU, CO, PE, CN
-KR, SACU, JP, GCC, CO, PE, CN
-CL, KR, SACU, CO, PE, CN
-KR, SACU, JP, GCC, CO, PE, CN
+CL, KR, SACU, CO, PE, CR, CN
+KR, SACU, JP, GCC, CO, PE, CR, CN
+CL, KR, SACU, CO, PE, CR, CN
+KR, SACU, JP, GCC, CO, PE, CR, CN
 CN
-33.— CL, PE
+33.— CL, PE, CR
 KR, SACU, CO
 6.60 CN
-CL, KR, SACU, CO, PE
+CL, KR, SACU, CO, PE, CR
 CN
+10.— CL, CO, PE, CR
+KR, SACU
 
-Nouvelle teneur selon le ch. II al. 2 de l’O du 6 juin 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1465). La mod. concernant la Bosnie et Herzégovine
-entrera en vigueur ultérieurement.
+Nouvelle teneur selon le ch. II al. 2 de l’O du 20 août 2014, en vigueur depuis le 29 août 2014 (RO 2014 2639).
 
 632.319
 
@@ -670,13 +683,11 @@ Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
-92 10
 92 20
 
-exempt
 30.—
 32.—
 
@@ -706,9 +717,11 @@ exempt
 exempt
 
 12 00
-13 00
 
 exempt
+
+13 00
+
 exempt
 
 14 00
@@ -727,43 +740,46 @@ exempt
 
 exempt
 
-10
+32 00
 
-Pays bénéficiaires (code ISO 2 ou sigle)
+exempt
+
+10
 
 Taux normal moins
 
-10.— CL, CO, PE
-KR, SACU
 2.— CN
-CL, KR, SACU, CO, PE
+CL, KR, SACU, CO, PE, CR
 CN
-5.— CL, KR, SACU, JP, GCC, CO, PE
+5.— CL, KR, SACU, JP, GCC, CO, PE, CR
 1.— CN
-CL, KR, SACU, JP, CO, PE, CN
-3.— KR, LB, SACU, JP, GCC, CO, PE
+CL, KR, SACU, JP, CO, PE, CR, CN
+3.— KR, LB, SACU, JP, GCC, CO, PE, CR
 –.60 CN
-KR, LB, SACU, JP
+KR, LB, SACU, JP, CR
 CN
 SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
 BA, CN
 SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
 CN
 CN
-KR, SACU, JP, GCC, CO, PE, CN
+KR, SACU, JP, GCC, CO, PE, CR, CN
 TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
-HK, ME, BA, CN
-TR, IL, MX, SG, CL, SACU, CO, RS, AL, PE, HK, ME, BA, CN
+HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, SACU, CO, RS, AL, PE, HK, ME, BA,
+CAS, CN
 TR, IL, MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
+ME, BA, CAS, CN
 MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
-BA, CN
+BA, CAS, CN
 TR, IL, MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
+ME, BA, CAS, CN
 TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
-HK, ME, BA, CN
+HK, ME, BA, CAS, CN
 TR, IL, MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
+ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
+HK, ME, BA, CAS, CN
 
 Contingents tarifaires; dispositions particulières
 
@@ -773,12 +789,8 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
-
-32 00
-
-exempt
 
 33 00/39 10
 39 90
@@ -813,27 +825,24 @@ exempt
 20 11
 20 91
 30 11
+30 91
 
 11
 
 85.—
 84.60
 
-Pays bénéficiaires (code ISO 2 ou sigle)
-
 Taux normal moins
 
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
-HK, ME, BA, CN
 CN
 TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
-HK, ME, BA, CN
+HK, ME, BA, CAS, CN
 TR, IL, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
-BA, CN
+BA, CAS, CN
 TR, IL, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
 BA, CN
 TR, IL, MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
+ME, BA, CAS, CN
 CL, KR, SACU, JP, CO, UA, PE
 CN
 9.— CL, KR, SACU, JP, CO, RS, UA, PE, CN
@@ -854,6 +863,8 @@ CN
 56.— SACU
 9.— CL, KR, JP, CO, PE
 38.— SACU
+9.— CL, KR, JP, CO, UA, PE
+56.— SACU
 
 Contingents tarifaires; dispositions particulières
 
@@ -863,10 +874,9 @@ Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
-30 91
 0203. 11 10
 11 91
 12 10
@@ -886,6 +896,8 @@ applicable
 22 10
 
 23 10
+
+30 10
 
 12
 
@@ -915,43 +927,42 @@ exempt
 20.—
 15.—
 18.—
-
-Pays bénéficiaires (code ISO 2 ou sigle)
+20.—
 
 Taux normal moins
 
-9.— CL, KR, JP, CO, UA, PE
-56.— SACU
-CL, KR, SACU, CO, PE, CN
-CL, KR, SACU, CO, PE
+CL, KR, SACU, CO, PE, CR, CN
+CL, KR, SACU, CO, PE, CR
 CN
-CL, KR, SACU, CO, PE, CN
-CL, KR, SACU, CO, PE, CN
-CL, KR, SACU, CO, PE, CN
-CL, KR, SACU, CO, PE, CN
-CL, KR, SACU, CO, PE, CN
-CL, KR, SACU, CO, PE
+CL, KR, SACU, CO, PE, CR, CN
+CL, KR, SACU, CO, PE, CR, CN
+CL, KR, SACU, CO, PE, CR, CN
+CL, KR, SACU, CO, PE, CR, CN
+CL, KR, SACU, CO, PE, CR, CN
+CL, KR, SACU, CO, PE, CR
 CN
-CL, KR, SACU, CO, PE, CN
-CL, KR, SACU, CO, PE, CN
-CL, KR, SACU, CO, PE, CN
-CL, KR, SACU, CO, PE, CN
+CL, KR, SACU, CO, PE, CR, CN
+CL, KR, SACU, CO, PE, CR, CN
+CL, KR, SACU, CO, PE, CR, CN
+CL, KR, SACU, CO, PE, CR, CN
 10.— MK
-CL, KR, JP, CO, UA, PE
+CL, KR, JP, CO, UA, PE, CR
 SACU
 CN
 10.— MK
-CL, KR, JP, CO, UA, PE
+CL, KR, JP, CO, UA, PE, CR
 SACU
 CN
 10.— MK
-CL, KR, JP, CO, PE
+CL, KR, JP, CO, PE, CR
 SACU
 CN
 10.— MK
-CL, KR, JP, CO, PE
+CL, KR, JP, CO, PE, CR
 SACU
 CN
+10.— MK
+CL, KR, LB, JP, CO, UA, PE, CR
 
 Contingents tarifaires; dispositions particulières
 
@@ -961,10 +972,8 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
-
-30 10
 
 41 10
 
@@ -975,14 +984,11 @@ applicable
 50 10
 0205. 00 10
 0206. 10 11
+
 10 21
 
 10 91
-21 10
 
-13
-
-20.—
 15.—
 18.—
 20.—
@@ -997,48 +1003,50 @@ applicable
 40.—
 20.—
 11.—
+
 exempt
 144.—
 100.—
+150.—
 exempt
-exempt
-70.—
 
-Pays bénéficiaires (code ISO 2 ou sigle)
+exempt
+
+13
 
 Taux normal moins
 
-10.— MK
-CL, KR, LB, JP, CO, UA, PE
 SACU
 CN
 10.— MK
-CL, KR, JP, CO, UA, PE
+CL, KR, JP, CO, UA, PE, CR
 SACU
 CN
 10.— MK
-CL, KR, JP, CO, UA, PE
+CL, KR, JP, CO, UA, PE, CAS
 SACU
 CN
 10.— MK
-CL, KR, JP, CO, UA, PE
+CL, KR, JP, CO, UA, PE, CAS
 SACU
 CN
 9.— MK
-CL, KR, JP, CO, UA, PE, CN
+CL, KR, JP, CO, UA, PE, CR, CN
 SACU
-KR, SACU, CA, JP, CO, PE, CN
-9.— CL, KR, CO, PE
+KR, SACU, CA, JP, CO, PE, CR, CN
+9.— CL, KR, CO, PE, CR
 20.— SACU
+6.— PA
 CN
-CL, KR, PE
+CL, KR, PE, CR
 SACU
 9.— CO
+PA
 CN
-9.— CL, KR, CO, PE
+9.— CL, KR, CO, PE, CR
 30.— SACU
+6.— PA
 CN
-CL, KR, CO, PE
 
 Contingents tarifaires; dispositions particulières
 
@@ -1048,10 +1056,13 @@ Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
+21 10
+
 22 10
+
 29 10
 30 10
 30 91
@@ -1061,75 +1072,75 @@ applicable
 49 91
 80 10
 90 10
-0207. 11 10
-12 10
 
-13 21
-14 81
-14 91
+70.—
+50.—
+100.—
+exempt
 
-14
-
+exempt
+100.—
+130.—
+exempt
+exempt
+5.—
+40.—
+45.—
+exempt
+exempt
+30.—
+38.—
 50.—
 exempt
 exempt
-100.—
-exempt
-exempt
-40.—
-exempt
-exempt
+30.—
 38.—
-exempt
-exempt
-38.—
+50.—
 exempt
 exempt
 exempt
 
-Pays bénéficiaires (code ISO 2 ou sigle)
+0207. 11 10
 
-Contingents tarifaires; dispositions particulières
+14
 
 Taux normal moins
 
+CL, KR, CO, PE, CR
 SACU
+PA
 CN
-40.— CL, KR, CO, PE
+40.— CL, KR, CO, PE, CR
 80.— SACU
+30.— PA
 CN
-CL, KR, SACU, CO, PE
-CN
-CL, KR, SACU, CO, PE, CN
-CL, KR, SACU, CO, PE
-CN
-CL, KR, SACU, JP, CO, PE, CN
-CL, KR, SACU, CO, PE
+CL, KR, SACU, CO, PE, CR
+PA
 CN
 CL, KR, SACU, CO, PE, CN
+CAS
 CL, KR, SACU, CO, PE
+CAS
+CN
+CL, KR, SACU, JP, CO, PE, CR, CN
+PA
+CL, KR, SACU, CO, PE, CR
+PA
+CN
+CL, KR, SACU, CO, PE, CR, CN
+PA
+CL, KR, SACU, CO, PE, CR
+PA
 CN
 9.— CL, KR, LB, SACU, JP, CO, PE
 CN
-10.— CL, KR, SACU, JP, CO, PE
+10.— CL, KR, SACU, JP, CO, PE, CR
+3.— PA
 CN
 6.— JO, CL, KR, LB, EG, CO, UA, PE, BA, CN
 15.— SACU
-15.— JO, CL, KR, LB, SACU, CO, PE, BA
-10.— EG
-22.— UA
-6.— CN
-3.— CN
-15.— JO, CL, KR, LB, SACU, CO, PE, BA
-22.— UA
-15.— JO, CL, KR, CO, PE, BA
-15.— TR
-30.— SACU
-15.— SACU
 
-foies
-foies
-autres que les foies
+Contingents tarifaires; dispositions particulières
 
 632.319
 
@@ -1137,8 +1148,14 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
+
+12 10
+
+13 21
+14 81
+14 91
 
 24 10
 25 10
@@ -1150,64 +1167,51 @@ applicable
 42 10
 43 00
 
-44 11
-44 91
-45 10
-
-9.50
-8.—
-
-exempt
-
-45 91
-51 10
-52 10
-53 00
-
 15
 
 9.50
-
-Pays bénéficiaires (code ISO 2 ou sigle)
+8.—
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
+15.— JO, CL, KR, LB, SACU, CO, PE, BA, CR
+10.— EG
 22.— UA
+7.50 PA
 6.— CN
-6.— CL, KR, SACU, JP, CO, UA, PE, CN
-6.— CL, KR, SACU, JP, CO, UA, PE, CN
-3.— CN
-15.— CL, KR, SACU, JP, CO, PE, BA
+3. — CN
+15.— JO, CL, KR, LB, SACU, CO, PE, BA, CR
+22.— UA
+7.50 PA
+15.— JO, CL, KR, CO, PE, BA, CR
+15.— TR
+30.— SACU
+15.— SACU
+22.— UA
+7.50 PA
 6.— CN
+6.— CL, KR, SACU, JP, CO, UA, PE, CR, CN
+6.— CL, KR, SACU, JP, CO, UA, PE, CR, CN
+3. — CN
+15.— CL, KR, SACU, JP, CO, PE, BA, CR
+6. — CN
 15.— TR
 15.— UA
-30.— CL, KR, SACU, JP, CO, PE, BA
-6.— CN
-6.— CL, KR, SACU, JP, CO, UA, PE, CN
-15.— CL, KR, SACU, JP, CO, PE
+30.— CL, KR, SACU, JP, CO, PE, BA, CR
+6. — CN
+6.— CL, KR, SACU, JP, CO, UA, PE, CR, CN
+15.— CL, KR, SACU, JP, CO, PE, CR
 22.— UA
 6.— CN
 22.50 TR, CL
-KR, SACU, JP, CO, PE
+KR, SACU, JP, CO, PE, CR
 UA
-3.20 CN
-3.— CN
-3.— CN
-TR
-36.33 CL, KR, SACU, JP, CO, PE
-3.65 CN
-15.— TR
-15.— KR, JP, CN
-30.— CL, SACU, CO, PE
-6.— CL, KR, SACU, JP, CO, UA, PE, CN
-15.— CL, KR, SACU, CO, UA, PE
-6.— CN
-22.50 TR, CL
-KR, SACU, JP, CO, PE
 
 foies
+foies
+autres que les foies
 
 foies
 
@@ -1217,13 +1221,26 @@ Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
-8.—
+44 11
+44 91
+45 10
+
+exempt
+
+45 91
+51 10
+52 10
+53 00
+
 54 11
 54 91
 55 10
+
+9.50
+8.—
 
 exempt
 
@@ -1234,6 +1251,64 @@ exempt
 60 51
 60 91
 0208. 10 00
+
+16
+
+11.—
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+3.20 CN
+3. — CN
+3. — CN
+TR
+36.33 CL, KR, SACU, JP, CO, PE
+3.65 CN
+15.— TR
+15.— KR, JP, CN
+30.— CL, SACU, CO, PE, CR
+6.— CL, KR, SACU, JP, CO, UA, PE, CR, CN
+15.— CL, KR, SACU, CO, UA, PE, CR
+6.— CN
+22.50 TR, CL
+KR, SACU, JP, CO, PE, CR
+UA
+3.20 CN
+3.— CN
+3.— CN
+TR
+36.33 CL, KR, SACU, JP, CO, PE
+3.65 CN
+15.— TR
+15.— KR, JP, CN
+30.— CL, SACU, CO, PE, CR
+6.— CL, KR, SACU, JP, CO, UA, PE, CR, CN
+15.— CL, KR, SACU, CO, UA, PE, CR
+6.— CN
+3.— CN
+3.— CN
+15.— TR
+15.— KR, JP, CN
+30.— CL, SACU, CO, PE, CR
+KR, SACU, JP, CO, PE
+
+foies
+
+foies
+
+foies
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 30 00
 40 00
 50 00
@@ -1242,9 +1317,17 @@ exempt
 
 90 90
 
-16
+0209. 90 00
+0210. 11 10
+11 91
+12 10
+19 10
+19 91
 
-11.—
+20 10
+
+17
+
 20.80
 exempt
 exempt
@@ -1258,36 +1341,30 @@ exempt
 exempt
 5.40
 exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
+6.—
+exempt
+exempt
+exempt
+20.—
+150.—
+135.—
+exempt
+exempt
+35.—
+187.—
+150.—
+180.—
+135.—
+238.—
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
-UA
-3.20 CN
-3.— CN
-3.— CN
-TR
-36.33 CL, KR, SACU, JP, CO, PE
-3.65 CN
-15.— TR
-15.— KR, JP, CN
-30.— CL, SACU, CO, PE
-6.— CL, KR, SACU, JP, CO, UA, PE, CN
-15.— CL, KR, SACU, CO, UA, PE
-6.— CN
-3.— CN
-3.— CN
-15.— TR
-15.— KR, JP, CN
-30.— CL, SACU, CO, PE
-KR, SACU, JP, CO, PE
 CN
 KR, SACU, JP, GCC, CO, PE, CN
 MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, CA, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA
+AL, UA, PE, HK, ME, BA, CAS
 SACU, CN
 CO, PE, CN
 TN, KR, SACU, GCC, CN
@@ -1298,10 +1375,22 @@ CA
 CO, PE
 CN
 KR, SACU
-
-foies
-
-foies
+15.— TR
+SACU
+GCC, CN
+CN
+CL, KR, SACU, CO, PE, BA, CN
+CR
+CL, KR, SACU, CO, PE, BA, CR
+CN
+CN
+CL, KR, SACU, CO, UA, PE, BA, CN
+CR
+RS, AL
+CL, KR, SACU, CO, PE, BA
+CR
+CN
+RS, AL, BA
 
 de baleines
 
@@ -1310,53 +1399,20 @@ d’autruches; de perdrix
 d’autruches; d’antilopes springbok et oryx
 de wapitis
 autres que les cuisses de grenouilles
+cuisses de grenouilles
+cuisses de grenouilles
 
 632.319
 
-O sur le libre-échange 2
+Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
-0209. 90 00
-0210. 11 10
-11 91
-12 10
-19 10
-19 91
-20 10
-
-6.—
-exempt
-exempt
-exempt
-150.—
-135.—
-exempt
-exempt
-187.—
-150.—
-135.—
-238.—
 exempt
 
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-15.— TR
-SACU
-GCC, CN
-CN
-CL, KR, SACU, CO, PE, BA, CN
-CL, KR, SACU, CO, PE, BA
-CN
-CN
-CL, KR, SACU, CO, UA, PE, BA, CN
-RS, AL
-CL, KR, SACU, CO, PE, BA
-CN
-RS, AL, BA
 SACU
 
 225.—
@@ -1375,8 +1431,8 @@ CN
 exempt
 
 CN
-3.— CN
-3.— CN
+3. — CN
+3. — CN
 SACU
 
 0301. 11 00/
@@ -1390,49 +1446,17 @@ exempt
 91 00
 92 00
 
-17
+29 11
+91 10
+0403. 10 10
+
+18
 
 exempt
 
 16.20
 16.20
 25.—
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-CN
-CN
-KR, SACU, CO, PE, BA
-
-cuisses de grenouilles
-cuisses de grenouilles
-
-contingent tarifaire annuel de 20 t
-(nos du tarif 0210.2010 et ex9990)
-de baleines, de dauphins et de marsouins (mammifères
-de l’ordre des cétacés); de lamantins et de dugongs
-(mammifères de l’ordre des siréniens)
-
-de gibier: contingent tarifaire annuel de 20 t
-(nos du tarif 0210.2010 et ex9990)
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
-
-29 11
-91 10
-0403. 10 10
-
 45.—
 45.—
 em
@@ -1447,6 +1471,48 @@ em
 
 16.20
 em
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+CN
+CN
+KR, SACU, CO, PE, BA
+CN
+CN
+5.— CO, PE
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+10.— CN
+IL, MA, JO, TN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+
+contingent tarifaire annuel de 20 t
+(nos du tarif 0210.2010 et ex9990)
+de baleines, de dauphins et de marsouins (mammifères
+de l’ordre des cétacés); de lamantins et de dugongs
+(mammifères de l’ordre des siréniens)
+
+de gibier: contingent tarifaire annuel de 20 t
+(nos du tarif 0210.2010 et ex9990)
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
 
 90 41
 
@@ -1473,85 +1539,14 @@ em
 em
 
 0404. 90 81
-
-15.—
-
-18
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Taux normal moins
-
-CN
-CN
-5.— CO, PE
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-10.— CN
-IL, MA, JO, TN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-10.— CN
-CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-10.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-10.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-10.— CN
-CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-10.— CN
-CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-10.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-10.— CN
-CN
-
-Contingents tarifaires; dispositions particulières
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 0405. 20 11
-20 19
-20 91
-90 10
-0406. 10 10
-10 20
-10 90
-20 10
-20 90
-30 10
-30 90
-40 10
-40 21
-40 29/90 21
-90 31
-90 39
-90 51
-90 59
 
-19
-
+15. —
 em
-18.—
-18.—
+18. —
+18. —
 em
-27.—
+27. —
 19.50
 exempt
 256.—
@@ -1560,29 +1555,37 @@ exempt
 exempt
 392.—
 exempt
-299.—
-exempt
-exempt
-426.—
-exempt
-exempt
-12.80
-exempt
-51.—
-exempt
-exempt
-57.50
-exempt
-10.50
-exempt
-191.50
-exempt
-144.50
 
-Pays bénéficiaires (code ISO 2 ou sigle)
+20 19
+20 91
+90 10
+0406. 10 10
+10 20
+10 90
+20 10
+
+19
 
 Taux normal moins
 
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+CN
 TR, CA
 CN
 CN
@@ -1596,6 +1599,53 @@ SACU
 CO, RS, PE
 SACU
 CO, PE, BA
+
+Contingents tarifaires; dispositions particulières
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
+20 90
+30 10
+30 90
+40 10
+40 21
+40 29/90 21
+90 31
+90 39
+90 51
+90 59
+90 60
+90 91/90 99
+
+299.—
+exempt
+exempt
+426.—
+exempt
+exempt
+12.80
+exempt
+51. —
+exempt
+exempt
+57.50
+exempt
+10.50
+exempt
+191.50
+exempt
+144.50
+exempt
+25.50
+exempt
+
 SACU
 CO, PE, BA
 CO, PE, BA
@@ -1614,27 +1664,6 @@ CO, RS, PE, BA
 CN
 CO, RS, PE, BA
 CN
-
-Contingents tarifaires; dispositions particulières
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
-
-90 60
-90 91/90 99
-
-exempt
-25.50
-exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
 CO, RS, PE, BA
 CN
 SACU
@@ -1644,12 +1673,6 @@ exempt
 0407. 11 10
 
 19 10
-
-21 10
-
-29 10
-
-90 10
 
 20
 
@@ -1663,58 +1686,19 @@ exempt
 
 CO, RS, PE, BA
 3.— MK, MX
-JO, CL, KR, LB, SACU, CO, UA, PE
-CN
-MX
-
-47.—
-45.—
-exempt
-
-3.— MK, MX
-JO, CL, KR, LB, SACU, CO, UA, PE
-CN
-MX
-
-47.—
-45.—
-exempt
-
-3.— MK, MX
-JO, CL, KR, LB, SACU, CO, UA, PE
-CN
-MX
-
-47.—
-45.—
-exempt
-
-3.— MK, MX
-JO, CL, KR, LB, SACU, CO, UA, PE
+JO, CL, KR, LB, SACU, CO, UA, PE, CR
 CN
 MX
 
 47.—
 
 3.— MK, MX
-JO, CL, KR, LB, SACU, CO, UA, PE
+JO, CL, KR, LB, SACU, CO, UA, PE, CR
 
 destinés à la consommation directe: contingent tarifaire
 annuel de 200 t (nos du tarif 0406.9091 et 9099)
 destinés à la consommation directe: contingent tarifaire
 annuel de 200 t (nos du tarif 0406.9091 et 9099)
-
-œufs indemnes de pathogènes, pour la fabrication de
-produits pharmaceutiques, la recherche et l’utilisation
-dans les laboratoires
-
-œufs indemnes de pathogènes, pour la fabrication de
-produits pharmaceutiques, la recherche et l’utilisation
-dans les laboratoires
-
-œufs indemnes de pathogènes, pour la fabrication de
-produits pharmaceutiques, la recherche et l’utilisation
-dans les laboratoires
 
 œufs indemnes de pathogènes, pour la fabrication de
 produits pharmaceutiques, la recherche et l’utilisation
@@ -1726,14 +1710,53 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
 45.—
 exempt
+21 10
+
+29 10
+
+90 10
+
 0408. 91 10
 
 99 10
+0409. 00 00
+
+21
+
+CN
+MX
+
+47.—
+45.—
+exempt
+
+3.— MK, MX
+JO, CL, KR, LB, SACU, CO, UA, PE, CR
+CN
+MX
+
+47.—
+45.—
+exempt
+
+3.— MK, MX
+JO, CL, KR, LB, SACU, CO, UA, PE, CR
+CN
+MX
+
+47.—
+45.—
+exempt
+
+3.— MK, MX
+JO, CL, KR, LB, SACU, CO, UA, PE, CR
+CN
+MX
 
 239.—
 239.—
@@ -1741,7 +1764,49 @@ exempt
 71.—
 71.—
 
-0409. 00 00
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+16.— MX
+CL, SACU, CO, PE, CR
+KR, UA
+CN
+8.— MX
+CL, SACU, CO, PE, CR, CN
+KR, UA
+5.— TR, IL
+12.— MK
+
+œufs indemnes de pathogènes, pour la fabrication de
+produits pharmaceutiques, la recherche et l’utilisation
+dans les laboratoires
+
+œufs indemnes de pathogènes, pour la fabrication de
+produits pharmaceutiques, la recherche et l’utilisation
+dans les laboratoires
+
+œufs indemnes de pathogènes, pour la fabrication de
+produits pharmaceutiques, la recherche et l’utilisation
+dans les laboratoires
+
+œufs indemnes de pathogènes, pour la fabrication de
+produits pharmaceutiques, la recherche et l’utilisation
+dans les laboratoires
+sans addition de sucre ou d’autres édulcorants
+sans addition de sucre ou d’autres édulcorants
+sans addition de sucre ou d’autres édulcorants
+sans addition de sucre ou d’autres édulcorants
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 19.—
 38.—
 19.—
@@ -1768,68 +1833,9 @@ exempt
 
 exempt
 
-21
-
-exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-CN
-MX
-16.— MX
-CL, SACU, CO, PE
-KR, UA
-CN
-8.— MX
-CL, SACU, CO, PE, CN
-KR, UA
-5.— TR, IL
-12.— MK
-PS
-PS
-MX, CL, KR, LB, SACU, EG, CO, RS, AL, UA, PE, ME, BA,
-CN
-MX, SACU, EG, CA
-CA
-SACU, RS, AL, ME, BA
-MX, SG, CL, KR, SACU, JP, GCC, CO, PE, ME, BA, CN
-TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-CN
-–.50 KR, LB, SACU, JP, GCC, CO, PE
-TR, IL, MX, SG, CL, RS, AL, ME, BA, CN
-
-œufs indemnes de pathogènes, pour la fabrication de
-produits pharmaceutiques, la recherche et l’utilisation
-dans les laboratoires
-sans addition de sucre ou d’autres édulcorants
-sans addition de sucre ou d’autres édulcorants
-sans addition de sucre ou d’autres édulcorants
-sans addition de sucre ou d’autres édulcorants
-en récipients de céramique n’excédant pas 1 kg
-
-pour la mise en œuvre industrielle
-miel d’acacias
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 00 90
 
+exempt
 exempt
 
 0505. 10 10/10 90
@@ -1852,11 +1858,59 @@ exempt
 
 exempt
 
+22
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+PS
+en récipients de céramique n’excédant pas 1 kg
+PS
+MX, CL, KR, LB, SACU, EG, CO, RS, AL, UA, PE, ME, BA,
+CAS, CN
+MX, SACU, EG, CA
+pour la mise en œuvre industrielle
+CA
+SACU, RS, AL, ME, BA
+miel d’acacias
+MX, SG, CL, KR, SACU, JP, GCC, CO, PE, ME, BA, CAS, CN
+TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+CN
+–.50 KR, LB, SACU, JP, GCC, CO, PE
+TR, IL, MX, SG, CL, RS, AL, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, CA, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+TR, IL, SG, KR, LB, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
+AL, MK, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, KR, LB, SACU, EG, CA, PS, CL, JP, GCC, CO,
+RS, AL, MK, UA, PE, HK, ME, BA, CAS, CN
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 0508. 00 10
+00 91
 
 exempt
 
-00 91
 00 99
 
 exempt
@@ -1882,60 +1936,11 @@ exempt
 exempt
 
 0601. 10 10
-
-22
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, CA, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-TR, IL, SG, KR, LB, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, KR, LB, SACU, EG, CA, PS, CL, JP, GCC, CO,
-RS, AL, MK, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-10.— TR, IL, CO
-KR
-TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, CL, KR, SACU, CA, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-TR, IL, MX, CL, KR, SACU, SG, CA, PS, GCC, UA, CN
-JP, CO, RS, AL, MK, PE, HK, ME, BA
-non destinés à l’alimentation des animaux
-2.— CN
-TR, IL, MX, SG, KR, SACU, CL, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-EG, CA, PS
-crin et déchets de crin, éponges naturelles d’origine
-animale
-17.— MK, JO, CL, KR, SACU, EG, JP, CO, RS, AL, PE, BA, CN
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 10 90
 20 10
 20 20
+
+23
 
 exempt
 exempt
@@ -1943,6 +1948,51 @@ exempt
 exempt
 11.—
 exempt
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+10.— TR, IL, CO
+KR
+TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, CL, KR, SACU, CA, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, CL, KR, SACU, SG, CA, PS, GCC, UA, CAS, CN
+JP, CO, RS, AL, MK, PE, HK, ME, BA
+non destinés à l’alimentation des animaux
+2.— CN
+TR, IL, MX, SG, KR, SACU, CL, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+EG, CA, PS
+crin et déchets de crin, éponges naturelles d’origine
+animale
+17.— MK, JO, CL, KR, SACU, EG, JP, CO, RS, AL, PE, BA, CR, CN
+HK
+TR, IL, MK, MX, JO, SG, CL, KR, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, HK, ME, BA, CR
+CN
+1.40 CL, KR, SACU, EG, JP, GCC, CO, RS, AL, PE, ME, BA
+–.70 CN
+HK, CR
+20.— TR, IL
+CN
+MX, CL, KR, SACU, EG, JP, GCC, CO, RS, AL, PE, HK, ME,
+BA, CR
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
 
 20 91
 
@@ -1955,14 +2005,13 @@ exempt
 19.50
 
 0602. 10 00
+
 20 11
 
 exempt
 3.40
 exempt
 exempt
-
-23
 
 20 19
 
@@ -1980,31 +2029,37 @@ exempt
 
 exempt
 
-Pays bénéficiaires (code ISO 2 ou sigle)
+20 39
+
+exempt
+exempt
+
+20 41/20 49
+20 51
+20 59
+20 71/20 72
+
+24
+
+exempt
+exempt
+exempt
+exempt
+exempt
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
-HK
-TR, IL, MK, MX, JO, SG, CL, KR, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA
-CN
-1.40 CL, KR, SACU, EG, JP, GCC, CO, RS, AL, PE, ME, BA
-–.70 CN
-HK
-20.— TR, IL
-CN
-MX, CL, KR, SACU, EG, JP, GCC, CO, RS, AL, PE, HK, ME,
-BA
 TR, IL, MK, CL, KR, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA
+HK, ME, BA, CR
 CN
 TR, IL, MK, MX, CL, KR, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA
+UA, PE, HK, ME, BA, CR
 CN
 –.04 TR, IL
-CL, KR, SACU, EG, JP, GCC, CO, RS, AL, PE, HK, ME, BA
+CL, KR, SACU, EG, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
+CAS
 CN
 SACU
 contingent tarifaire annuel de 30 000 plantes (nos du
@@ -2024,25 +2079,31 @@ bonsaïs pour l’ornement
 JP
 bonsaïs pour l’ornement
 160.— CN
+SACU
+contingent tarifaire annuel de 30 000 plantes (nos du
+tarif 0602.2011, 2039, 2071, 2072, 2081 et 2082)
+JP
+bonsaïs pour l’ornement
+160.— CN
+SACU, JP, CN
+SACU, JP, CO, PE, CR, CN
+5.20 SACU, CO, PE, PA
+JP
+bonsaïs pour l’ornement
+CR, CN
+SACU
+contingent tarifaire annuel de 30 000 plantes (nos du
+tarif 0602.2011, 2039, 2071, 2072, 2081 et 2082)
 
 632.319
 
-Tarifs douaniers
+O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
-20 39
-
-exempt
-exempt
-
-20 41/20 49
-20 51
-20 59
-20 71/20 72
 20 79
 20 81/20 82
 20 89
@@ -2055,13 +2116,6 @@ exempt
 
 90 11
 
-24
-
-exempt
-exempt
-exempt
-exempt
-exempt
 exempt
 exempt
 11.—
@@ -2079,89 +2133,88 @@ exempt
 exempt
 11.90
 
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-SACU
-
-contingent tarifaire annuel de 30 000 plantes (nos du
-tarif 0602.2011, 2039, 2071, 2072, 2081 et 2082)
-bonsaïs pour l’ornement
-
-Taux normal moins
-
-JP
-160.— CN
-SACU, JP, CN
-SACU, JP, CO, PE, CN
-5.20 SACU, CO, PE
-JP
-CN
-SACU
-JP
-SACU, JP, CO, PE
-CN
-SACU
-JP
-SACU, JP, CO, PE
-CN
-SACU, JP, CO, RS, AL, PE, HK, ME, BA, CN
-5.20 SACU, CO, RS, AL, PE, ME, BA
-2.60 CN
-HK
-JP
-20.— MK, JO
-KR, SACU, EG, CO, PE
-JP
-CN
-20.— MK, JO
-KR, SACU, EG, CO, PE
-JP
-CN
-1.40 KR, SACU, JP
-
-bonsaïs pour l’ornement
-contingent tarifaire annuel de 30 000 plantes (nos du
-tarif 0602.2011, 2039, 2071, 2072, 2081 et 2082)
-bonsaïs pour l’ornement
-contingent tarifaire annuel de 30 000 plantes (nos du
-tarif 0602.2011, 2039, 2071, 2072, 2081 et 2082)
-bonsaïs pour l’ornement
-
-bonsaïs pour l’ornement
-bonsaïs pour l’ornement
-
-bonsaïs pour l’ornement
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 90 12
 90 19
 
 exempt
 
 90 91
+2.—
+15.—
+
+25
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+JP
+SACU, JP, CO, PE, CAS
+CN
+SACU
+JP
+SACU, JP, CO, PE, CR
+CN
+SACU, JP, CO, RS, AL, PE, HK, ME, BA, CAS, CN
+5.20 SACU, CO, RS, AL, PE, ME, BA, CR
+2.60 CN
+HK
+JP
+20.— MK, JO
+KR, SACU, EG, CO, PE, CR
+JP
+CN
+20.— MK, JO
+KR, SACU, EG, CO, PE, CAS
+JP
+CN
+1.40 KR, SACU, JP
+–.70 CN
+–.20 KR, SACU, JP, RS, AL, ME, BA, CR
+–.10 CN
+HK
+5.20 KR, SACU, JP, CO, PE, CR
+2.60 CN
+18.— TR, IL, MK
+4.— TR, IL
+CL, SACU, EG, CO, PE
+CL, SACU, EG, CO, PE
+
+bonsaïs pour l’ornement
+contingent tarifaire annuel de 30 000 plantes (nos du
+tarif 0602.2011, 2039, 2071, 2072, 2081 et 2082)
+bonsaïs pour l’ornement
+
+bonsaïs pour l’ornement
+bonsaïs pour l’ornement
+
+bonsaïs pour l’ornement
+
+plantes d’ornement
+autres que les plantes d’ornement
+plantes d’ornement
+autres que les plantes d’ornement
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
 
 90 99
 
-2.—
-15.—
+0603. 11 10
+
 4.—
 18.—
+10.—
+20.—
 18.—
 exempt
 13.20
-
-0603. 11 10
-
 4.60
 exempt
 exempt
@@ -2182,147 +2235,60 @@ exempt
 
 exempt
 20.—
-
-25
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-–.70 CN
-–.20 KR, SACU, JP, RS, AL, ME, BA
-–.10 CN
-HK
-5.20 KR, SACU, JP, CO, PE
-2.60 CN
-18.— TR, IL, MK
-4.— TR, IL
-CL, SACU, EG, CO, PE
-CL, SACU, EG, CO, PE
-LB
-LB
-KR
-JP
-CN
-15.— MK
-3.— TR, IL
-CL, KR, LB, SACU, EG, CO, RS, AL, PE, ME, BA
-JP
-CN
-TR, IL, MA, PS, MK, MX, JO, TN, KR, LB, SACU, EG, JP,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-12.50 CL
-25 % PE
-MX, KR, SACU, EG, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
-CN
-TR, IL, MA, PS, MK, MX, JO, CL, TN, KR, LB, SACU, EG, JP,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-25 % PE
-MX, JO, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
-TR, IL, MA, PS, MK, JO, CL, TN, KR, LB, SACU, EG, JP, CO,
-RS, AL, UA, PE, ME, BA
-
-plantes d’ornement
-autres que les plantes d’ornement
-plantes d’ornement
-autres que les plantes d’ornement
-plantes d’ornement
-autres que les plantes d’ornement
-bonsaïs pour l’ornement
-
-bonsaïs pour l’ornement
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 exempt
+
 13 20
 13 30
-14 10
-
-14 20
-14 30
-15 10
-
-15 20
-15 30
-19 11
-
-19 18
-
-19 21
-19 28
-19 30
-19 31
-19 38
 
 26
 
 exempt
 exempt
-exempt
-20.—
-exempt
-exempt
-20.—
-exempt
-exempt
-20.—
-exempt
-20.—
-exempt
-exempt
-exempt
-exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
-5.— MX
-SG
+LB
+LB
+CR
+CR
+KR
+JP
 CN
-20 % PE
-MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
-SG
-TR, IL, MA, PS, MK, JO, CL, TN, KR, LB, SACU, EG, JP, RS,
-AL, UA, ME, BA
-5.— MX
-CO, PE, CN
+15.— MK
+3.— TR, IL
+CL, KR, LB, SACU, EG, CO, RS, AL, PE, ME, BA, CR
+JP
+CN
+TR, IL, MA, PS, MK, MX, JO, TN, KR, LB, SACU, EG, JP,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+12.50 CL
 25 % PE
-MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
+15 % CR
+MX, KR, SACU, EG, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
+CAS, CN
+TR, IL, MA, PS, MK, MX, JO, CL, TN, KR, LB, SACU, EG, JP,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+25 % PE
+15 % CR
+MX, JO, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CR, CN
 TR, IL, MA, PS, MK, JO, CL, TN, KR, LB, SACU, EG, JP, CO,
-RS, AL, UA, PE, ME, BA
+RS, AL, UA, PE, ME, BA, CAS
 5.— MX
+SG
 CN
 20 % PE
-MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
-TR, IL, MA, PS, MK, JO, CL, TN, KR, LB, SACU, EG, JP, CO,
-RS, AL, UA, PE, ME, BA
-5.— MX
-CN
-TR, IL, MA, PS, MK, JO, CL, TN, KR, LB, SACU, EG, JP, CO,
-RS, AL, UA, PE, ME, BA
-5.— MX
-CN
-20 % PE
-20 % PE
-MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
-MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
-MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
+10 % CR
+MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CR, CN
 
-orchidées spp. Dendrobiums, Mokaras, Aratheas et
-Oncidiums
+plantes d’ornement
+autres que les plantes d’ornement
+plantes d’ornement
+autres que les plantes d’ornement
+bonsaïs pour l’ornement
+
+bonsaïs pour l’ornement
 
 orchidées spp. Dendrobiums, Mokaras, Aratheas et
 Oncidiums
@@ -2333,7 +2299,97 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
+exempt
+14 10
+
+14 20
+14 30
+15 10
+
+15 20
+
+20.—
+exempt
+10.—
+exempt
+20.—
+exempt
+
+15 30
+19 11
+
+exempt
+20.—
+
+19 18
+
+exempt
+20.—
+
+19 21
+
+exempt
+
+19 28
+19 30
+19 31
+19 38
+
+27
+
+exempt
+exempt
+exempt
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+SG
+TR, IL, MA, PS, MK, JO, CL, TN, KR, LB, SACU, EG, JP, RS,
+AL, UA, ME, BA, PA
+5.— MX
+CO, PE, CN
+CR
+25 % PE
+15 % CR
+MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CR, CN
+TR, IL, MA, PS, MK, JO, CL, TN, KR, LB, SACU, EG, JP, CO,
+RS, AL, UA, PE, ME, BA, CAS
+5.— MX
+CN
+20 % PE
+10 % CR
+MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CR, CN
+TR, IL, MA, PS, MK, JO, CL, TN, KR, LB, SACU, EG, JP, CO,
+RS, AL, UA, PE, ME, BA, CAS
+5.— MX
+CN
+TR, IL, MA, PS, MK, JO, CL, TN, KR, LB, SACU, EG, JP, CO,
+RS, AL, UA, PE, ME, BA, CAS
+5.— MX
+CN
+20 % PE
+10 % CR
+20 % PE
+10 % CR
+MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CR, CN
+MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CR, CN
+MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CR, CN
+
+orchidées spp. Dendrobiums, Mokaras, Aratheas et
+Oncidiums
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
 90 10
@@ -2389,37 +2445,36 @@ exempt
 exempt
 3.—
 
-27
-
-Pays bénéficiaires (code ISO 2 ou sigle)
+28
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
 TR, IL, MA, MX, JO, CL, TN, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 50.— TR
 IL, MA, MX, JO, CL, TN, KR, LB, SACU, EG, JP, GCC, CO,
-RS, AL, UA, PE, ME, BA, CN
+RS, AL, UA, PE, ME, BA, CAS, CN
 MX, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
-CN
+CAS, CN
 MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
-CN
+CAS, CN
 MX, CO, PE, HK, CN
-5.— CL, KR, LB, SACU, JP, GCC, RS, AL, ME, BA
+5.— CL, KR, LB, SACU, JP, GCC, RS, AL, ME, BA, CR
 MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
-CN
+CAS, CN
 MX, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
-CN
-MX, KR, SACU, JP, GCC, CO, RS, AL, PE, ME, BA, CN
+CAS, CN
+MX, KR, SACU, JP, GCC, CO, RS, AL, PE, ME, BA, CAS, CN
 MX, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
-CN
+CAS, CN
 IL, MA, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-1.40 CL, KR, LB, SACU, JP, GCC, RS, AL, PE, BA
+ME, BA, CAS, CN
+1.40 CL, KR, LB, SACU, JP, GCC, RS, AL, PE, BA, CAS
 MA, MX, JO, CO, ME, CN
-3.— MA, PS, MK, JO, CL, KR, LB, SACU, CO, RS, AL, PE, ME, BA
+3.— MA, PS, MK, JO, CL, KR, LB, SACU, CO, RS, AL, PE, ME, BA,
+CAS
 TN
 contingent tarifaire annuel de 1500 t
 contingent tarifaire annuel de 2690 t
@@ -2428,17 +2483,17 @@ CN
 TR, IL
 1.11.–31.3.
 MA, PS, MK, MX, JO, CL, TN, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, ME, BA, CN
+CO, RS, AL, UA, PE, ME, BA, CAS, CN
 ME
 CN
 
 632.319
 
-Tarifs douaniers
+O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
 00 20
@@ -2500,48 +2555,46 @@ exempt
 
 exempt
 
-28
-
-Pays bénéficiaires (code ISO 2 ou sigle)
+29
 
 Contingents tarifaires; dispositions particulières
 
+Taux normal moins
+
 TR, IL
 MA, PS, MK, MX, JO, CL, TN, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, ME, BA, CN
+CO, RS, AL, UA, PE, ME, BA, CAS, CN
 ME
 CN
 TR, IL
 MA, PS, MK, MX, JO, CL, TN, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, ME, BA, CN
+CO, RS, AL, UA, PE, ME, BA, CAS, CN
 ME
 CN
 TR, IL
 MA, PS, MK, MX, JO, CL, TN, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, ME, BA, CN
+CO, RS, AL, UA, PE, ME, BA, CAS, CN
 CN
 MA, MK, MX, JO, SG, CL, KR, LB, SACU, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
+AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 MA, MX, JO, SG, CL, TN, KR, LB, SACU, EG, JP, GCC, CO,
-RS, AL, UA, PE, HK, ME, BA, CN
+RS, AL, UA, PE, HK, ME, BA, CAS, CN
 
 1.11.–31.3.
-
-Taux normal moins
 
 1.11.–31.3.
 
@@ -2549,26 +2602,34 @@ Taux normal moins
 
 632.319
 
-O sur le libre-échange 2
+Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
 90 10
-90 11
-90 20
-90 21
-90 90
 
 5.—
+
+90 11
+
 exempt
 5.—
+
+90 20
+
 exempt
 5.—
+
+90 21
+
 exempt
 5.—
+
+90 90
+
 exempt
 
 0704. 10 10/10 11
@@ -2587,9 +2648,11 @@ exempt
 exempt
 
 20 10/20 11
-90 11/90 18
 
 5.—
+
+90 11/90 18
+
 exempt
 exempt
 
@@ -2605,58 +2668,58 @@ exempt
 
 exempt
 
-90 50
-
-exempt
-
-29
-
-Pays bénéficiaires (code ISO 2 ou sigle)
+30
 
 Taux normal moins
 
 TR, MA, MK, JO, CL, KR, LB, SACU, JP, RS, AL, UA, PE, ME,
-BA
+BA, CAS
 EG, CO, CN
-TR, MA, MK, JO, CL, KR, LB, SACU, JP, RS, AL, UA, ME, BA
+TR, MA, MK, JO, CL, KR, LB, SACU, JP, RS, AL, UA, ME, BA,
+CAS
 EG, CO, PE, CN
-TR, MA, MK, JO, KR, LB, SACU, JP, RS, AL, UA, PE, ME, BA
+TR, MA, MK, JO, KR, LB, SACU, JP, RS, AL, UA, PE, ME, BA,
+CAS
 EG, CO, CN
-TR, MA, MK, JO, KR, LB, SACU, JP, RS, AL, UA, ME, BA
+TR, MA, MK, JO, KR, LB, SACU, JP, RS, AL, UA, ME, BA,
+CAS
 EG, CO, PE, CN
 5.— TR, MA, MK
 JO, RS, AL, ME, BA
 KR, SACU, JP
 EG, CO, PE, CN
 MA, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
+UA, PE, ME, BA, CAS, CN
 MA, MX, JO, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
+PE, ME, BA, CAS, CN
 MA, PS, MX, JO, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
+UA, PE, ME, BA, CAS, CN
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CAS
 EG, CN
 MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
+AL, UA, PE, ME, BA, CAS, CN
 MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
+AL, UA, PE, ME, BA, CAS, CN
 MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
+AL, UA, PE, ME, BA, CAS, CN
 MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-TR, IL, MA, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
+AL, UA, PE, ME, BA, CAS, CN
 
 Contingents tarifaires; dispositions particulières
 
 632.319
 
-Tarifs douaniers
+O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
+
+90 50
+
+exempt
 
 90 51
 
@@ -2673,14 +2736,23 @@ exempt
 5.—
 5.—
 
-90 90
+90 63/90 64
 
 exempt
 5.—
+
+90 70/90 71
+
 exempt
 5.—
+
+90 80/90 81
+
 exempt
 5.—
+
+90 90
+
 exempt
 5.—
 
@@ -2689,76 +2761,161 @@ exempt
 exempt
 3.50
 
-90 63/90 64
-90 70/90 71
-90 80/90 81
-
 11 18
 
-11 20
-11 21
-
-30
-
 exempt
 5.00
 3.50
 3.50
 exempt
-5.00
-3.50
-exempt
-3.50
-3.50
-exempt
 
-Pays bénéficiaires (code ISO 2 ou sigle)
+31
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
+TR, IL, MA, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
 TR, MA, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
+AL, UA, PE, ME, BA, CAS, CN
 IL
+1.11.–30.11.
 IL, MA, PS, MK, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA,
-PE, ME, BA
+PE, ME, BA, CAS
 EG, CN
 IL
+1.1.–1.3./10.4.–31.5.
 MA, PS, MK, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE,
-ME, BA
+ME, BA, CAS
 EG, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CAS
 EG, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CAS
 EG, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CAS
 EG, CN
 MA, MK, JO, CL, KR, LB, SACU, EG, JP, CO, RS, AL, UA, PE,
-ME, BA
+ME, BA, CAS
 CN
 IL, MA, PS, JO, CL, KR, LB, SACU, JP, RS, AL, UA, PE, ME,
-BA
+BA, CR
 EG, CN
 CO
 IL
-MA, PS, JO, CL, KR, LB, SACU, JP, RS, AL, UA, PE, ME, BA
+1.3.–31.3./1.11.–31.12.
+MA, PS, JO, CL, KR, LB, SACU, JP, RS, AL, UA, PE, ME, BA,
+CR
 EG, CN
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
+11 20
+
+5.00
+3.50
+
+11 21
+
+exempt
+3.50
+3.50
+
+11 91/11 98
+
+exempt
+5.—
+
+19 10/19 11
+
+exempt
+5.—
+
+19 20/19 21
+
+exempt
+5.—
+
+19 30/19 31
+
+exempt
+5.—
+
+19 40/19 41
+
+exempt
+5.—
+
+19 50/19 51
+
+exempt
+5.—
+
+19 90/19 91
+
+exempt
+5.—
+
+21 10/21 11
+29 10/29 11
+29 20/29 21
+
+32
+
+exempt
+3.50
+exempt
+exempt
+exempt
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
 CO
 IL, MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME,
-BA
+BA, CR
 EG, CN
 IL
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
+1.3.–31.3./1.11.–31.12.
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CR
 EG, CN
-
-1.11.–30.11.
-
-1.1.–1.3./10.4.–31.5.
-
-1.3.–31.3./1.11.–31.12.
-
-1.3.–31.3./1.11.–31.12.
+MA, PS, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME,
+BA, CR
+EG, CN
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CR
+EG, CN
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CR
+EG, CN
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CR
+EG, CN
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CR
+EG, CN
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CR
+EG, CN
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CR
+EG, CN
+MA, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA, CR
+EG, CN
+CN
+CN
 
 632.319
 
@@ -2766,19 +2923,9 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
-11 91/11 98
-19 10/19 11
-19 20/19 21
-19 30/19 31
-19 40/19 41
-19 50/19 51
-19 90/19 91
-21 10/21 11
-29 10/29 11
-29 20/29 21
 29 30/29 31
 29 40/29 41
 29 50/29 51
@@ -2789,61 +2936,50 @@ applicable
 
 10 20/10 21
 
-31
+10 30/10 31
 
-5.—
+90 11/90 18
+90 21/90 28
+90 30/90 31
+90 40/90 41
+90 50/90 51
+90 60/90 61
+90 90
+
+33
+
 exempt
-5.—
 exempt
-5.—
 exempt
-5.—
 exempt
-5.—
 exempt
-5.—
 exempt
-5.—
+1.90
+2.—
+exempt
+1.90
+2.—
+exempt
+1.90
+2.—
+exempt
+2.—
 exempt
 3.50
 exempt
+5.—
 exempt
+5.—
 exempt
+5.—
 exempt
+5.—
 exempt
+5.—
 exempt
-exempt
-exempt
-exempt
-1.90
-2.—
-exempt
-1.90
-2.—
-
-Pays bénéficiaires (code ISO 2 ou sigle)
 
 Taux normal moins
 
-MA, PS, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME,
-BA
-EG, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-MA, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-CN
-CN
 CN
 CN
 CN
@@ -2852,11 +2988,30 @@ CN
 CN
 2.10 MA
 JO, CL
-KR, SACU, JP, CO, RS, AL, PE, ME, BA
+KR, SACU, JP, CO, RS, AL, PE, ME, BA, CR
 EG, CN
 2.10 MA
 JO, CL
-KR, SACU, JP, CO, RS, AL, PE, ME, BA
+KR, SACU, JP, CO, RS, AL, PE, ME, BA, CR
+EG, CN
+2.10 MA
+CL
+KR, SACU, JP, CO, RS, AL, PE, ME, BA, CR
+EG, CN
+MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA, CR
+EG, CN
+MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA, CR
+EG, CN
+MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA, CR
+EG, CN
+MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA, CR
+EG, CN
+MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA, CR
+EG, CN
+MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA, CR
+EG, CN
+MA, JO, CL, KR, SACU, EG, JP, CO, RS, AL, PE, ME, BA, CR
+CN
 
 Contingents tarifaires; dispositions particulières
 
@@ -2866,32 +3021,11 @@ Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
-
-10 30/10 31
-
-exempt
 
 0707. 00 10/00 11
 
-1.90
-2.—
-exempt
-2.—
-exempt
-3.50
-exempt
-5.—
-exempt
-5.—
-exempt
-5.—
-exempt
-5.—
-exempt
-5.—
-exempt
 5.—
 
 00 20/00 21
@@ -2904,84 +3038,30 @@ exempt
 exempt
 5.—
 
-90 11/90 18
-90 21/90 28
-90 30/90 31
-90 40/90 41
-90 50/90 51
-90 60/90 61
-90 90
-
 00 31
+
+exempt
+5.—
+
 00 40
 
 exempt
 5.—
-exempt
-5.—
-exempt
-
-32
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Taux normal moins
-
-EG, CN
-2.10 MA
-CL
-KR, SACU, JP, CO, RS, AL, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, SACU, EG, JP, CO, RS, AL, PE, ME, BA
-CN
-TR, IL, MA, PS, MK, MX, JO, CL, TN, KR, LB, SACU, JP, CO,
-RS, AL, PE, ME, BA
-EG, CN
-TR, IL, MA, PS, MK, MX, JO, CL, TN, KR, LB, SACU, JP, CO,
-RS, AL, PE, ME, BA
-EG, CN
-TR, IL, MA, PS, MK, MX, JO, TN, KR, LB, JP, RS, AL, PE, ME,
-BA
-EG, CO, CN
-TR, IL, MA, PS, MK, MX, JO, TN, KR, LB, JP, RS, AL, ME, BA
-EG, CO, PE, CN
-TR, IL, MA, PS, MK, MX, JO, TN, KR, LB, JP, RS, AL, PE, ME,
-BA
-EG, CO, CN
-
-Contingents tarifaires; dispositions particulières
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 00 41
+
+exempt
+5.—
+
 00 50
 0708. 10 10
 10 11
 10 20
 10 21
+20 10
 
-33
+34
 
-5.—
 exempt
 3.50
 exempt
@@ -2991,14 +3071,60 @@ exempt
 exempt
 exempt
 exempt
-
-20 10
-
 5.—
 exempt
 exempt
-exempt
 
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+TR, IL, MA, PS, MK, MX, JO, CL, TN, KR, LB, SACU, JP, CO,
+RS, AL, PE, ME, BA, CAS
+EG, CN
+TR, IL, MA, PS, MK, MX, JO, CL, TN, KR, LB, SACU, JP, CO,
+RS, AL, PE, ME, BA, CAS
+EG, CN
+TR, IL, MA, PS, MK, MX, JO, TN, KR, LB, JP, RS, AL, PE, ME,
+BA, CAS
+EG, CO, CN
+TR, IL, MA, PS, MK, MX, JO, TN, KR, LB, JP, RS, AL, ME,
+BA, CAS
+EG, CO, PE, CN
+TR, IL, MA, PS, MK, MX, JO, TN, KR, LB, JP, RS, AL, PE, ME,
+BA, CAS
+EG, CO, CN
+TR, IL, MA, PS, MK, MX, JO, TN, KR, LB, JP, RS, AL, ME,
+BA, CAS
+EG, CO, PE, CN
+5.— TR, IL, MA, MK
+JO, KR, LB, JP, RS, AL, PE, ME, BA, CR
+EG, CO, CN
+TR, IL
+1.11.–31.3.
+MA, CL, KR, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, ME,
+BA, CAS, CN
+MA, CL, KR, SACU, JP, RS, AL, ME, BA
+EG, CO, UA, PE, CN
+TR, IL
+1.11.–31.3.
+MA, CL, TN, KR, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
+ME, BA, CAS, CN
+MA, CL, TN, KR, SACU, JP, CO, RS, AL, ME, BA
+EG, UA, PE, CN
+TR, IL
+1.11.–31.3.
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
+exempt
 20 21
 
 exempt
@@ -3022,66 +3148,8 @@ exempt
 20 41
 
 exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-TR, IL, MA, PS, MK, MX, JO, TN, KR, LB, JP, RS, AL, ME, BA
-EG, CO, PE, CN
-5.— TR, IL, MA, MK
-JO, KR, LB, JP, RS, AL, PE, ME, BA
-EG, CO, CN
-TR, IL
-MA, CL, KR, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, ME,
-BA, CN
-MA, CL, KR, SACU, JP, RS, AL, ME, BA
-EG, CO, UA, PE, CN
-TR, IL
-MA, CL, TN, KR, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-ME, BA, CN
-MA, CL, TN, KR, SACU, JP, CO, RS, AL, ME, BA
-EG, UA, PE, CN
-TR, IL
-MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-TR, IL
-MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-TR, IL
-MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-TR, IL
-MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-TR, IL
-MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-TR, IL
-
-1.11.–31.3.
-
-1.11.–31.3.
-
-1.11.–31.3.
-16.11.–31.3.
-1.11.–15.11.
-16.11.–31.3.
-1.11.–15.11.
-16.11.–31.3.
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 exempt
+
 20 48
 
 exempt
@@ -3098,6 +3166,9 @@ exempt
 exempt
 
 90 10
+
+35
+
 90 80
 
 exempt
@@ -3106,92 +3177,88 @@ exempt
 90 81
 
 5.—
-exempt
-exempt
-exempt
-
-90 90
-0709. 20 10/20 11
-20 90
-30 10
-
-30 11
-
-34
-
-exempt
-2.50
-exempt
-exempt
-exempt
-5.—
-5.—
-5.—
-
-Pays bénéficiaires (code ISO 2 ou sigle)
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
 MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
+AL, UA, PE, ME, BA, CAS, CN
 TR, IL
 MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
+AL, UA, PE, ME, BA, CAS, CN
 TR, IL
 MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
+AL, UA, PE, ME, BA, CAS, CN
 TR, IL
 MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
+AL, UA, PE, ME, BA, CAS, CN
+TR, IL
+MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+TR, IL
+MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+TR, IL
+MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+TR, IL
+MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+TR, IL
+MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
 10.— TR, IL
 10.— MA, CO
 TR, IL
 MA, CL, TN, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
+PE, ME, BA, CAS, CN
 MA, CL, TN, KR, LB, SACU, JP, CO, RS, AL, PE, ME, BA
-EG, UA, CN
-TR, IL
-MA, CL, TN, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-MA, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
-3.50 MA
-JO, CL, KR, LB, SACU, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-TR, IL
-MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-TR, IL
-PS
-TR, IL, MA, PS, JO, CL, KR, LB, SACU, CO, RS, AL, UA, PE,
-ME, BA
 
+16.11.–31.3.
+1.11.–15.11.
+16.11.–31.3.
+1.11.–15.11.
+16.11.–31.3.
 1.11.–15.11.
 16.11.–31.3.
 1.11.–15.11.
 1.11.–31.3.
 1.11.–31.3.
 
-1.11.–31.3.
-
-1.11.–31.3.
-16.10.–31.10./1.4.–31.5.
-
 632.319
 
-O sur le libre-échange 2
+Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
+
+90 90
+
+exempt
+exempt
+exempt
+
+0709. 20 10/20 11
+
+exempt
+
+20 90
+30 10
+
+30 11
+40 10/40 11
+
+5.—
+5.—
+5.—
+exempt
+5.—
 
 51 00
 
-exempt
-5.—
 exempt
 5.—
 exempt
@@ -3212,21 +3279,79 @@ exempt
 
 5.—
 
-60 90
-
-exempt
-exempt
-
-70 10/70 11
-
-5.—
-exempt
-
-40 10/40 11
 40 20/40 21
 40 90/40 91
 
+36
+
+2.50
+exempt
+exempt
+exempt
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+EG, UA, CN
+TR, IL
+MA, CL, TN, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+MA, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, ME, BA, CAS, CN
+3.50 MA
+JO, CL, KR, LB, SACU, CO, RS, AL, UA, PE, ME, BA
+EG, CN
+TR, IL
+MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+TR, IL
+PS
+TR, IL, MA, PS, JO, CL, KR, LB, SACU, CO, RS, AL, UA, PE,
+ME, BA, CAS
+EG, CN
+IL, MA, PS, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE,
+CAS
+EG, ME, BA, CN
+IL, MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, CAS
+EG, ME, BA, CN
+IL, MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, CAS
+EG, ME, BA, CN
+MA, MK, MX, JO, SG, CL, KR, LB, SACU, EG, CA, JP, GCC,
+CO, RS, AL, UA, PE, ME, BA, CAS, CN
+MA, MK, MX, JO, SG, CL, KR, LB, EG, CA, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+SACU
+TR, IL, MA, MK, MX, JO, SG, CL, KR, LB, SACU, EG, JP,
+GCC, CO, RS, AL, UA, PE, ME, BA, CAS, CN
+IL, MA, MK, MX, JO, JP, CO, RS, AL, ME, BA, CAS
+8.60 UA
+
+1.11.–31.3.
+
+1.11.–31.3.
+16.10.–31.10./1.4.–31.5.
+
+autres que les truffes
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
+60 90
+70 10/70 11
 70 90
+
+exempt
+exempt
+5.—
+exempt
+
 91 10
 
 3.50
@@ -3240,61 +3365,7 @@ exempt
 
 92 00
 
-35
-
 exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-EG, CN
-IL, MA, PS, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE
-EG, ME, BA, CN
-IL, MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE
-EG, ME, BA, CN
-IL, MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE
-EG, ME, BA, CN
-MA, MK, MX, JO, SG, CL, KR, LB, SACU, EG, CA, JP, GCC,
-CO, RS, AL, UA, PE, ME, BA, CN
-MA, MK, MX, JO, SG, CL, KR, LB, EG, CA, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-SACU
-TR, IL, MA, MK, MX, JO, SG, CL, KR, LB, SACU, EG, JP,
-GCC, CO, RS, AL, UA, PE, ME, BA, CN
-IL, MA, MK, MX, JO, JP, CO, RS, AL, ME, BA
-8.60 UA
-5.— PE
-CN
-TR, IL, MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, ME, BA, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-5.— MA
-JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-TR, IL
-MA, JO, CL, TN, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
-MA, JO, CL, TN, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME,
-BA
-EG, CN
-5.— TR, MA, TN, IL
-
-autres que les truffes
-
-1.11.–31.3.
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 99 11
 99 18
@@ -3319,24 +3390,76 @@ exempt
 
 93 00
 
+exempt
+exempt
+
+37
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+5.— PE
+CN
+TR, IL, MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC,
+CO, RS, AL, UA, PE, ME, BA, CAS, CN
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CAS
+EG, CN
+5.— MA
+JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+EG, CN
+TR, IL
+1.11.–31.3.
+MA, JO, CL, TN, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, ME, BA, CAS, CN
+MA, JO, CL, TN, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME,
+BA, CAS
+EG, CN
+5.— TR, MA, TN, IL
+JO, LB, CL, KR, SACU, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+EG, CN
+LB, CL, KR, SACU, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+EG, CN
+CN
+CO, PE, CN
+CN
+CN
+IL, MA, PS, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE,
+ME, BA, CAS
+EG, CN
+TR, IL, MA, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME,
+BA, CAS
+JO
+de type Baladi
+EG, CN
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 99 60/99 61
 99 70/99 71
 99 80
 
 99 99
 
-0710. 10 10
-21 10
-22 10
-
-36
-
-exempt
-exempt
 exempt
 exempt
 3.50
 exempt
+
+0710. 10 10
+21 10
+22 10
+29 00
+30 90
+40 00
 
 3.50
 3.50
@@ -3347,47 +3470,65 @@ exempt
 49.50
 33.—
 49.50
+42.10
+42.10
+exempt
 
-Pays bénéficiaires (code ISO 2 ou sigle)
+80 11
+80 90
+
+49.50
+27.50
+
+90 11
+90 21
+90 90
+
+38
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
-JO, LB, CL, KR, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-LB, CL, KR, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-CN
-CO, PE, CN
-CN
-CN
-IL, MA, PS, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE,
-ME, BA
-EG, CN
-TR, IL, MA, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME,
-BA
-JO
-EG, CN
 CN
 CN
 5.— IL
 5.— MA
-CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
+CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA, CAS
 EG, CN
 5.— IL
 5.— PS
 JO
 LB
-CL, KR, SACU, JP, CO, RS, AL, UA, PE, ME, BA
+CL, KR, SACU, JP, CO, RS, AL, UA, PE, ME, BA, CAS
 JO
 LB
 EG, CN
 CN
 CN
 CN
+CN
+CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, SACU, EG, CA,
+GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CAS, CN
+CN
+PE
 
-de type Baladi
+exempt
+exempt
+
+ME
+BA
+
+33.—
+33.—
+33.—
+28.20
+
+CN
+CN
+CN
+CN
 
 cresson de fontaine
 
@@ -3399,57 +3540,23 @@ autres que molochia
 okra; molochia
 molochia
 
+asperges, artichauts, piments du genre Capsicum ou du
+genre Pimenta
+champignons; olives
+piments du genre Capsicum ou du genre Pimenta,
+champignons
+
 632.319
 
 O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-29 00
-30 90
-40 00
-
-42.10
-42.10
-exempt
-
-80 11
-80 90
-
-49.50
-27.50
-
-CN
-CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, SACU, EG, CA,
-GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CN
-CN
-PE
-
-exempt
-exempt
-
-ME
-BA
-
-90 11
-90 21
-90 90
 0711. 20 00
 
-33.—
-33.—
-33.—
-28.20
 exempt
 
 40 00
@@ -3477,52 +3584,7 @@ exempt
 
 exempt
 exempt
-
-CN
-CN
-CN
-CN
-TR, IL, MA, PS, JO, SG, CL, TN, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
-MA, MX, JO, KR, LB, EG, JP, CO, RS, AL, UA, PE, HK, ME,
-BA, CN
-TN
-concombres
-TR, KR, LB, SACU, EG, JP, CO, RS, AL, UA, PE, HK, ME, BA,
-CN
-TR, KR, LB, SACU, EG, JP, CO, RS, AL, UA, PE, HK, ME, BA,
-CN
-TR, KR, SACU, EG, SG, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
-TR, IL, MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, PS, JO, RS
-piments du genre Capsicum ou du genre Pimenta
-MA, EG, PE
-piments du genre Capsicum ou du genre Pimenta;
-oignons
-MX, SG, LB
-oignons
-
 exempt
-
-37
-
-asperges, artichauts, piments du genre Capsicum ou du
-genre Pimenta
-champignons; olives
-piments du genre Capsicum ou du genre Pimenta,
-champignons
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 exempt
 
 0712. 20 00
@@ -3542,6 +3604,59 @@ exempt
 33 00
 
 exempt
+
+39
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+TR, IL, MA, PS, JO, SG, CL, TN, KR, LB, SACU, EG, JP, GCC,
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+MA, MX, JO, KR, LB, EG, JP, CO, RS, AL, UA, PE, HK, ME,
+BA, CAS, CN
+TN
+concombres
+TR, KR, LB, SACU, EG, JP, CO, RS, AL, UA, PE, HK, ME, BA,
+CAS, CN
+TR, KR, LB, SACU, EG, JP, CO, RS, AL, UA, PE, HK, ME, BA,
+CAS, CN
+TR, KR, SACU, EG, SG, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC,
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, PS, JO, RS
+piments du genre Capsicum ou du genre Pimenta
+MA, EG, PE
+piments du genre Capsicum ou du genre Pimenta;
+oignons
+MX, SG, LB
+oignons
+KR
+haricots asperges (Vigna ungauiculata spp.), pois,
+mélanges de légumes, ne contenant pas de pommes de
+terre, d’oignons et de piments du genre Capsicum ou
+du genre Pimenta; oignons
+JP
+ignames salées
+CO, CN
+TR, IL, MA, MK, MX, CL, KR, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, HK, BA, CAS, CN
+TR, IL, MA, MX, SG, CL, KR, SACU, EG, CA, JP, GCC, CO,
+RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, MX, SG, CL, KR, SACU, EG, CA, JP, GCC, CO,
+RS, AL, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, MX, SG, CL, KR, SACU, EG, CA, JP, GCC, CO,
+RS, AL, PE, HK, ME, BA, CAS, CN
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
 
 39 00
 
@@ -3563,79 +3678,13 @@ exempt
 exempt
 exempt
 
+0713. 10 12/10 13
+10 19
+
 14.—
 14.—
 14.—
 17.—
-
-38
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-KR
-
-haricots asperges (Vigna ungauiculata spp.), pois,
-mélanges de légumes, ne contenant pas de pommes de
-terre, d’oignons et de piments du genre Capsicum ou
-du genre Pimenta; oignons
-ignames salées
-
-Taux normal moins
-
-JP
-CO, CN
-TR, IL, MA, MK, MX, CL, KR, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, HK, BA, CN
-TR, IL, MA, MX, SG, CL, KR, SACU, EG, CA, JP, GCC, CO,
-RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, MA, MX, SG, CL, KR, SACU, EG, CA, JP, GCC, CO,
-RS, AL, PE, HK, ME, BA, CN
-TR, IL, MA, MX, SG, CL, KR, SACU, EG, CA, JP, GCC, CO,
-RS, AL, PE, HK, ME, BA, CN
-TR, IL, MA, MX, SG, CL, KR, SACU, EG, CA, JP, GCC, CO,
-RS, AL, UA, PE, HK, ME, BA, CN
-MK, CL, KR, SACU, EG, CO, RS, AL, PE, BA, CN
-10.— MA, TN
-15.— MA, MK, RS, AL
-TR, IL, MA, MK, TN, KR, SACU, EG, JP, GCC, CO, RS, AL,
-PE, BA
-CL
-10.— IL
-CN
-TR, IL, MA, TN, SACU, CO, RS, AL, PE, BA
-CL
-20.— IL
-20.— MK
-15.— IL
-KR
-EG
-JP
-CN
-
-aulx et tomates, non mélangés
-tomates
-cerfeuil, roquette, estragon, persil
-aulx et tomates, non mélangés
-tomates
-cerfeuil, roquette, estragon, persil
-maïs doux
-aulx et tomates, non mélangés
-radis du genre Raphanus sativus
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
-
-0713. 10 12/10 13
-10 19
-
 exempt
 exempt
 
@@ -3654,15 +3703,72 @@ exempt
 20 91
 20 92
 20 99
+
+40
+
+exempt
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+TR, IL, MA, MX, SG, CL, KR, SACU, EG, CA, JP, GCC, CO,
+RS, AL, UA, PE, HK, ME, BA, CAS, CN
+MK, CL, KR, SACU, EG, CO, RS, AL, PE, BA, CN
+10.— MA, TN
+15.— MA, MK, RS, AL
+TR, IL, MA, MK, TN, KR, SACU, EG, JP, GCC, CO, RS, AL,
+PE, BA
+CL
+10.— IL
+CN
+TR, IL, MA, TN, SACU, CO, RS, AL, PE, BA
+CL
+20.— IL
+20.— MK
+15.— IL
+KR
+EG
+JP
+CN
+CN
+MA, MX, SG, CL, TN, KR, LB, SACU, EG, CA, JP, GCC, CO,
+RS, AL, UA, PE, ME, BA, CAS, CN
+CN
+MA, CL, TN, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+CN
+MX, JO, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+2.25 TR, IL
+2.25 TR, IL
+CN
+2.25 TR, IL
+
+aulx et tomates, non mélangés
+tomates
+cerfeuil, roquette, estragon, persil
+aulx et tomates, non mélangés
+tomates
+cerfeuil, roquette, estragon, persil
+maïs doux
+aulx et tomates, non mélangés
+radis du genre Raphanus sativus
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
+exempt
 31 12/31 13
 31 19
 31 91
 31 92
-
-exempt
-exempt
-exempt
-
 31 99
 
 exempt
@@ -3682,62 +3788,15 @@ exempt
 
 33 11
 33 12
-
-39
-
-exempt
-
-exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Taux normal moins
-
-CN
-MA, MX, SG, CL, TN, KR, LB, SACU, EG, CA, JP, GCC, CO,
-RS, AL, UA, PE, ME, BA, CN
-CN
-MA, CL, TN, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-CN
-MX, JO, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-2.25 TR, IL
-2.25 TR, IL
-CN
-2.25 TR, IL
-MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-CN
-MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
-4.50 TR, IL
-4.50 TR, IL, UA
-CN
-TR, IL, MA, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-CN
-MA, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
-CN
-MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-–.90 IL
-–.90 IL
-CN
-
-Contingents tarifaires; dispositions particulières
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 33 13
+
+41
+
+exempt
+exempt
+
+exempt
+
 33 19
 
 exempt
@@ -3760,6 +3819,52 @@ exempt
 
 exempt
 exempt
+
+Taux normal moins
+
+MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+CN
+MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, ME, BA, CAS, CN
+4.50 TR, IL
+4.50 TR, IL, UA
+CN
+TR, IL, MA, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+CN
+MA, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, ME, BA, CAS, CN
+CN
+MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+–.90 IL
+–.90 IL
+CN
+–.90 IL
+CN
+IL, MA, MX, JO, CL, KR, LB, SACU, EG, CA, JP, GCC, CO,
+RS, AL, UA, PE, ME, BA, CAS, CN
+CN
+MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+CN
+MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+CN
+MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+
+Contingents tarifaires; dispositions particulières
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
 
 35 12/35 13
 35 19
@@ -3793,61 +3898,13 @@ exempt
 
 40 91
 40 92
+
+42
+
 40 99
 
-40
-
 exempt
 exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Taux normal moins
-
-–.90 IL
-CN
-IL, MA, MX, JO, CL, KR, LB, SACU, EG, CA, JP, GCC, CO,
-RS, AL, UA, PE, ME, BA, CN
-CN
-MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-CN
-MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-CN
-MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-CN
-MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-CN
-MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-CN
-MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-CN
-MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-CN
-JO, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-2.25 TR
-2.25 TR
-CN
-TR, MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO,
-RS, AL, UA, PE, ME, BA, CN
-
-Contingents tarifaires; dispositions particulières
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 50 13/50 14
 50 15
@@ -3874,6 +3931,53 @@ exempt
 
 exempt
 exempt
+
+Taux normal moins
+
+CN
+MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+CN
+MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+CN
+MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+CN
+MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+CN
+JO, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+2.25 TR
+2.25 TR
+CN
+TR, MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO,
+RS, AL, UA, PE, ME, BA, CAS, CN
+CN
+CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, ME,
+BA, CAS, CN
+CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, ME,
+BA, CAS, CN
+JO, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+CN
+MA, JO, CL, TN, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, ME, BA, CAS, CN
+CN
+MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, ME, BA, CAS, CN
+
+Contingents tarifaires; dispositions particulières
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
 
 60 92
 60 99
@@ -3902,57 +4006,7 @@ exempt
 20 10
 20 90
 
-41
-
 exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Taux normal moins
-
-CN
-CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, ME,
-BA, CN
-CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, ME,
-BA, CN
-JO, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-CN
-MA, JO, CL, TN, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
-CN
-MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
-CN
-MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-CN
-MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
-CN
-MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-–.15 TR, IL
-–.75 MA
-TR, IL
-–.75 MA
-CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-–.75 MA
-MX, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-–.75 MA, PS
-
-Contingents tarifaires; dispositions particulières
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 30 10
 30 90
@@ -3967,6 +4021,55 @@ exempt
 exempt
 
 50 10
+
+43
+
+Taux normal moins
+
+CN
+MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+CN
+MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, ME, BA, CAS, CN
+CN
+MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+–.15 TR, IL
+–.75 MA
+TR, IL
+–.75 MA
+CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+–.75 MA
+MX, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+–.75 MA, PS
+–.15 TR, IL
+–.75 MA
+TR, IL
+–.75 MA
+CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+–.15 TR, IL
+–.75 MA
+TR, IL
+–.75 MA
+CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+–.15 TR, IL
+
+Contingents tarifaires; dispositions particulières
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 50 90
 
 –.60
@@ -3994,56 +4097,6 @@ exempt
 
 exempt
 
-42
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Taux normal moins
-
-–.15 TR, IL
-–.75 MA
-TR, IL
-–.75 MA
-CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-–.15 TR, IL
-–.75 MA
-TR, IL
-–.75 MA
-CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-–.15 TR, IL
-–.75 MA
-TR, IL
-–.75 MA
-CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-–.15 TR, IL
-–.75 MA
-TR, IL
-–.75 MA
-CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
-HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
-HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
-HK, ME, BA, CN
-
-Contingents tarifaires; dispositions particulières
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 32 00
 
 exempt
@@ -4065,6 +4118,58 @@ exempt
 exempt
 exempt
 
+44
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+–.75 MA
+TR, IL
+–.75 MA
+CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+–.15 TR, IL
+–.75 MA
+TR, IL
+–.75 MA
+CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
+HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
+HK, ME, BA, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
+HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CAS, CN
+TR, IL, PS, MX, CL, TN, KR, LB, SACU, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+MA
+pour l’alimentation humaine
+TR, IL, PS, MX, CL, TN, KR, LB, SACU, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+MA
+pour l’alimentation humaine
+CN
+CL
+contingent tarifaire annuel de 100 t
+(nos du tarif 0802.2190 et 2290)
+SACU
+contingent tarifaire annuel de 100 t
+(nos du tarif 0802.2190 et 2290)
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 22 10
 22 20
 22 90
@@ -4080,71 +4185,15 @@ exempt
 31 90
 32 10
 32 20
+
+exempt
+exempt
+exempt
+
 32 90
 
-43
-
 exempt
 exempt
-exempt
-exempt
-exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
-TR, IL, PS, MX, CL, TN, KR, LB, SACU, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-MA
-pour l’alimentation humaine
-TR, IL, PS, MX, CL, TN, KR, LB, SACU, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-MA
-pour l’alimentation humaine
-CN
-CL
-contingent tarifaire annuel de 100 t
-(nos du tarif 0802.2190 et 2290)
-SACU
-contingent tarifaire annuel de 100 t
-(nos du tarif 0802.2190 et 2290)
-BA, CN
-12.— TR
-12.— TR
-CN
-TR, CO, PE, BA, CN
-MA, SG
-pour l’alimentation humaine
-CL
-contingent tarifaire annuel de 100 t
-(nos du tarif 0802.2190 et 2290)
-SACU
-contingent tarifaire annuel de 100 t
-(nos du tarif 0802.2190 et 2290)
-CN
-MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-MA, SG
-pour l’alimentation humaine
-4.— TR
-4.— TR
-CN
-TR, MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 41 00/42 00
 
@@ -4169,10 +4218,68 @@ exempt
 exempt
 
 0803. 10 00
+
+exempt
+
+45
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+BA, CN
+12.— TR
+12.— TR
+CN
+TR, CO, PE, BA, CN
+MA, SG
+CL
+SACU
+
+pour l’alimentation humaine
+contingent tarifaire annuel de 100 t
+(nos du tarif 0802.2190 et 2290)
+contingent tarifaire annuel de 100 t
+(nos du tarif 0802.2190 et 2290)
+
+CN
+MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+MA, SG
+pour l’alimentation humaine
+4.— TR
+4.— TR
+CN
+TR, MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+MA, SG
+pour l’alimentation humaine
+MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CAS, CN
+MA
+pour l’alimentation humaine
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CAS, CN
+MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+MX, GCC, CO, PE, CR, CN
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 90 00
 0804. 10 00
 
-exempt
 exempt
 exempt
 
@@ -4198,66 +4305,12 @@ exempt
 
 0805. 10 00
 20 00
-
-44
-
-2.—
-exempt
-2.—
-exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-MA, SG
-pour l’alimentation humaine
-MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
-MA
-pour l’alimentation humaine
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
-MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-MX, GCC, CO, PE, CN
-MX, GCC, CO, PE, CN
-TR, IL, MA, MX, JO, SG, CL, TN, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO,
-RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-TR, IL, MA, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO,
-RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
-5.— TR, IL, MA, PS
-JO, CL, KR, JP
-MX, TN, LB, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
-5.— TR, IL, MA, PS
-JO, CL, KR, JP
-MX, TN, LB, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 40 00
 
+2.—
+exempt
+2.—
+exempt
 exempt
 
 50 00
@@ -4270,15 +4323,68 @@ exempt
 
 0806. 10 11
 
-10 21
-20 00
-
 10.—
 exempt
 exempt
 exempt
 6.—
 15.—
+
+10 12
+
+46
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+MX, GCC, CO, PE, CAS, CN
+TR, IL, MA, MX, JO, SG, CL, TN, KR, LB, SACU, EG, JP, GCC,
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC,
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO,
+RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO,
+RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, HK, ME, BA, CAS, CN
+5.— TR, IL, MA, PS
+JO, CL, KR, JP
+MX, TN, LB, SACU, EG, CO, RS, AL, PE, HK, ME, BA, PA, CN
+5.— TR, IL, MA, PS
+JO, CL, KR, JP
+MX, TN, LB, SACU, EG, CO, RS, AL, PE, HK, ME, BA, PA, CN
+1.50 TR, IL, PS
+MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, MX, JO, SG, CL, TN, KR, LB, SACU, EG, JP, GCC,
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CAS, CN
+PS
+ME
+15.7.–31.8.: contingent tarifaire annuel de 100 t
+JP
+«fruits-cadeaux»: contingent tarifaire annuel de 50 t
+CO
+CN
+PS
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
+10 21
+20 00
+
 exempt
 exempt
 exempt
@@ -4298,31 +4404,41 @@ exempt
 
 exempt
 
-10 12
+20 00
 
-45
+exempt
 
-Pays bénéficiaires (code ISO 2 ou sigle)
+0808. 10 11
+
+exempt
+
+47
+
+10 21/10 22
+
+exempt
+
+10 31/10 32
+
+2.50
+
+30 11
+
+exempt
+exempt
+
+30 21/30 22
+
+exempt
+
+30 31/30 32
+
+2.50
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
-1.50 TR, IL, PS
-MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
-TR, IL, MA, MX, JO, SG, CL, TN, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
-MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
-PS
-ME
-15.7.–31.8.: contingent tarifaire annuel de 100 t
-JP
-«fruits-cadeaux»: contingent tarifaire annuel de 50 t
-CO
-CN
-PS
 MX
 1.5.–14.7.
 JO
@@ -4347,9 +4463,23 @@ contingent tarifaire annuel de 500 t
 CN
 CN
 TR, IL, MA, PS, MX, JO, CL, TN, KR, LB, SACU, EG, CA, JP,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MK, MX, JO, CL, TN, KR, LB, SACU, EG, CA, JP,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+MA, MK, SACU, CO, RS, AL, UA, HK, ME, BA, CN
+2.— CL, KR, LB, PE
+MA, MK, SACU, JP, CO, RS, AL, UA, HK, ME, BA, CN
+2.— CL, KR, LB, PE
+MA, MK
+2.50 CL, KR, LB, SACU, CO, RS, AL, PE, ME, BA
+JP, UA, HK, CN
+MA, MK, SACU, JP, RS, AL, UA, HK, ME, BA, CN
+2.— CL, KR, LB, EG, GCC, CO, PE
+MA, MK, SACU, JP, RS, AL, UA, HK, ME, BA, CN
+2.— CL, KR, LB, EG, GCC, CO, PE
+MA, MK
 
 632.319
 
@@ -4357,37 +4487,8 @@ Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
-
-20 00
-
-exempt
-
-0808. 10 11
-
-exempt
-
-10 21/10 22
-
-exempt
-
-10 31/10 32
-
-2.50
-
-30 11
-
-exempt
-exempt
-
-30 21/30 22
-
-exempt
-
-30 31/30 32
-
-2.50
 
 40 11
 
@@ -4419,56 +4520,6 @@ exempt
 
 exempt
 
-46
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Taux normal moins
-
-TR, IL, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-MA, MK, SACU, CO, RS, AL, UA, HK, ME, BA, CN
-2.— CL, KR, LB, PE
-MA, MK, SACU, JP, CO, RS, AL, UA, HK, ME, BA, CN
-2.— CL, KR, LB, PE
-MA, MK
-2.50 CL, KR, LB, SACU, CO, RS, AL, PE, ME, BA
-JP, UA, HK, CN
-MA, MK, SACU, JP, RS, AL, UA, HK, ME, BA, CN
-2.— CL, KR, LB, EG, GCC, CO, PE
-MA, MK, SACU, JP, RS, AL, UA, HK, ME, BA, CN
-2.— CL, KR, LB, EG, GCC, CO, PE
-MA, MK
-2.50 CL, KR, LB, SACU, EG, CO, RS, AL, PE, ME, BA
-JP, UA, HK, CN
-MA, MK, SACU, JP, RS, AL, UA, HK, ME, BA, CN
-2.— CL, KR, LB, EG, GCC, CO, PE
-MA, MK, SACU, JP, RS, AL, UA, HK, ME, BA, CN
-2.— CL, KR, LB, EG, GCC, CO, PE
-MA, MK
-2.50 CL, KR, LB, SACU, EG, CO, RS, AL, PE, ME, BA
-JP, UA, HK, CN
-TR, MA, PS, MK, MX, SG, CL, TN, SACU, JP, RS, AL, UA,
-HK, ME, BA, CN
-3.— KR, LB, EG, CO, PE
-TR, MA, PS, MK, MX, SG, CL, TN, SACU, JP, RS, AL, UA,
-HK, ME, BA, CN
-5.— KR, LB, EG, CO, PE
-MA, MK, CL, SACU, CA, JP, RS, AL, UA, HK, ME, BA, CN
-3.— KR, LB, EG, CO, PE
-MA, MK, CL, SACU, JP, RS, AL, UA, HK, ME, BA, CN
-
-Contingents tarifaires; dispositions particulières
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 29 10
 
 exempt
@@ -4484,9 +4535,61 @@ exempt
 
 40 12/40 13
 
+48
+
 exempt
 exempt
 exempt
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+2.50 CL, KR, LB, SACU, EG, CO, RS, AL, PE, ME, BA
+JP, UA, HK, CN
+MA, MK, SACU, JP, RS, AL, UA, HK, ME, BA, CN
+2.— CL, KR, LB, EG, GCC, CO, PE
+MA, MK, SACU, JP, RS, AL, UA, HK, ME, BA, CN
+2.— CL, KR, LB, EG, GCC, CO, PE
+MA, MK
+2.50 CL, KR, LB, SACU, EG, CO, RS, AL, PE, ME, BA
+JP, UA, HK, CN
+TR, MA, PS, MK, MX, SG, CL, TN, SACU, JP, RS, AL, UA,
+HK, ME, BA, CAS, CN
+3.— KR, LB, EG, CO, PE
+TR, MA, PS, MK, MX, SG, CL, TN, SACU, JP, RS, AL, UA,
+HK, ME, BA, CAS, CN
+5.— KR, LB, EG, CO, PE
+MA, MK, CL, SACU, CA, JP, RS, AL, UA, HK, ME, BA, CN
+3.— KR, LB, EG, CO, PE
+MA, MK, CL, SACU, JP, RS, AL, UA, HK, ME, BA, CN
+3.— KR, LB, EG, CO, PE
+MA, MK, CL, SACU, CA, JP, RS, AL, UA, HK, ME, BA, CN
+3.— KR, LB, EG, CO, PE
+MA, MK, CL, SACU, JP, RS, AL, UA, HK, ME, BA, CN
+3.— KR, LB, EG, CO, PE
+EG
+ME, BA
+JP
+CN
+TR, IL, MA, PS, MK, MX, JO, CL, SACU, JP, RS, AL, UA, HK,
+ME, BA, CAS, CN
+3.— KR, LB, EG, GCC, CO, PE
+
+contingent tarifaire annuel de 500 t (nos du tarif
+0809.3010 et 3020)
+contingent tarifaire annuel de 200 t (nos du tarif
+0809.3010 et 3020)
+«fruits-cadeaux»: contingent tarifaire annuel de 50 t
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
 
 40 15
 
@@ -4520,60 +4623,6 @@ exempt
 
 exempt
 
-47
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-3.— KR, LB, EG, CO, PE
-MA, MK, CL, SACU, CA, JP, RS, AL, UA, HK, ME, BA, CN
-3.— KR, LB, EG, CO, PE
-MA, MK, CL, SACU, JP, RS, AL, UA, HK, ME, BA, CN
-3.— KR, LB, EG, CO, PE
-EG
-ME, BA
-JP
-CN
-TR, IL, MA, PS, MK, MX, JO, CL, SACU, JP, RS, AL, UA, HK,
-ME, BA, CN
-3.— KR, LB, EG, GCC, CO, PE
-TR, IL, MA, PS, MK, MX, JO, CL, SACU, JP, RS, AL, UA, HK,
-ME, BA, CN
-3.— KR, LB, EG, GCC, CO, PE
-TR, IL, MA, PS, MK, MX, JO, CL, SACU, JP, RS, AL, UA, HK,
-ME, BA, CN
-10.— KR, LB, EG, GCC, CO, PE
-TR, IL, MA, PS, MK, MX, JO, CL, SACU, JP, RS, AL, UA, HK,
-ME, BA, CN
-10.— KR, LB, EG, GCC, CO, PE
-TR, IL, MA, PS, MK, MX, JO, CL, KR, LB, SACU, EG, JP,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-MA, MK, MX, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-MA, MK, MX, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-MA, MK, MX, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-MA, MK, MX, SACU, RS, AL, HK, ME, BA, CN
-
-contingent tarifaire annuel de 500 t (nos du tarif
-0809.3010 et 3020)
-contingent tarifaire annuel de 200 t (nos du tarif
-0809.3010 et 3020)
-«fruits-cadeaux»: contingent tarifaire annuel de 50 t
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 30 21/30 22
 
 5.—
@@ -4596,6 +4645,53 @@ exempt
 
 exempt
 
+49
+
+Taux normal moins
+
+TR, IL, MA, PS, MK, MX, JO, CL, SACU, JP, RS, AL, UA, HK,
+ME, BA, CAS, CN
+3.— KR, LB, EG, GCC, CO, PE
+TR, IL, MA, PS, MK, MX, JO, CL, SACU, JP, RS, AL, UA, HK,
+ME, BA, CAS, CN
+10.— KR, LB, EG, GCC, CO, PE
+TR, IL, MA, PS, MK, MX, JO, CL, SACU, JP, RS, AL, UA, HK,
+ME, BA, CAS, CN
+10.— KR, LB, EG, GCC, CO, PE
+TR, IL, MA, PS, MK, MX, JO, CL, KR, LB, SACU, EG, JP,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+MA, MK, MX, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+MA, MK, MX, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+MA, MK, MX, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+MA, MK, MX, SACU, RS, AL, HK, ME, BA, CN
+5.— KR, LB, GCC, CO, PE
+JP
+MA, MK, MX, SG, CL, SACU, RS, AL, HK, ME, BA, CN
+5.— KR, LB, GCC, CO, PE
+JP
+MA, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CAS, CN
+MA, MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, JP, GCC, CO,
+RS, AL, UA, PE, HK, ME, BA, CAS, CN
+MA, MK, MX, JO, SG, CL, KR, LB, SACU, JP, GCC, CO, RS,
+AL, IL, PE, HK, ME, BA, CAS, CN
+
+Contingents tarifaires; dispositions particulières
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 90 92
 
 exempt
@@ -4610,82 +4706,26 @@ exempt
 20 10
 20 90
 
-48
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-5.— KR, LB, GCC, CO, PE
-JP
-MA, MK, MX, SG, CL, SACU, RS, AL, HK, ME, BA, CN
-5.— KR, LB, GCC, CO, PE
-JP
-MA, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
-MA, MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, JP, GCC, CO,
-RS, AL, UA, PE, HK, ME, BA, CN
-MA, MK, MX, JO, SG, CL, KR, LB, SACU, JP, GCC, CO, RS,
-AL, IL, PE, HK, ME, BA, CN
-TR, IL, MA, MK, MX, SG, CL, TN, KR, LB, SACU, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
-TN, IL
-MA, MK, MX, JO, SG, CL, KR, LB, SACU, JP, GCC, CO, RS,
-AL, PE, HK, ME, BA, CN
-22.50 MA, MX
-
-15.50
-
 CL, RS, BA
 
 15.50
 15.—
 
-KR, SACU, JP, CO, PE
+KR, SACU, JP, CO, PE, CR
 EG
 
 exempt
 
 EG
 
-19.—
 26.—
 27.20
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
 
 CN
 8.— MA, MX
 CL, KR, SACU, JP, CO, RS, PE, BA
 CN
 22.50 MA, MX
-
-grenades
-pour la mise en œuvre industrielle, sans addition de
-sucre ou d’autres édulcorants
-pour la mise en œuvre industrielle, sans addition de
-sucre ou d’autres édulcorants
-non destinées à la mise en œuvre industrielle ou avec
-addition de sucre ou d’autres édulcorants
-pour la mise en œuvre industrielle, sans addition de
-sucre ou d’autres édulcorants
-
-pour la mise en œuvre industrielle, sans addition de
-sucre ou d’autres édulcorants
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
 
 15.50
 
@@ -4710,17 +4750,61 @@ KR, SACU, JP, CO, RS, PE, BA
 RS
 CN
 MA, CL, KR, SACU, EG, CA, JP, GCC, CO, RS, AL, PE, ME,
-BA, CN
+BA, CAS, CN
 TR, IL, MA, MX, SG, CL, KR, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
+AL, UA, PE, HK, ME, BA, CAS, CN
 MA, MK, SG
+
+exempt
+
+50
+
+TR, IL, MA, MK, MX, SG, CL, TN, KR, LB, SACU, JP, GCC,
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TN, IL
+MA, MK, MX, JO, SG, CL, KR, LB, SACU, JP, GCC, CO, RS,
+AL, PE, HK, ME, BA, CAS, CN
+22.50 MA, MX
+
+15.50
+
+19.—
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+MX, CL, KR, SACU, EG, CA, JP, GCC, CO, RS, AL, PE, ME,
+BA, CAS, CN
+
+grenades
+pour la mise en œuvre industrielle, sans addition de
+sucre ou d’autres édulcorants
+pour la mise en œuvre industrielle, sans addition de
+sucre ou d’autres édulcorants
+non destinées à la mise en œuvre industrielle ou avec
+addition de sucre ou d’autres édulcorants
+pour la mise en œuvre industrielle, sans addition de
+sucre ou d’autres édulcorants
+
+pour la mise en œuvre industrielle, sans addition de
+sucre ou d’autres édulcorants
+pour la mise en œuvre industrielle, sans addition de
+sucre ou d’autres édulcorants
+framboises pour la mise en œuvre industrielle
 
 pour la mise en œuvre industrielle, sans addition de
 sucre ou d’autres édulcorants
 
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
-exempt
 0812. 10 00
 90 10
 
@@ -4745,58 +4829,7 @@ exempt
 exempt
 
 30 00
-
-49
-
-29.—
-
-Taux normal moins
-
-MX, CL, KR, SACU, EG, CA, JP, GCC, CO, RS, AL, PE, ME,
-BA, CN
-CN
-TR, IL, MA, MX, SG, CL, KR, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
-2.— MA, MX
-5.— IL, TN
-5.— MA
-5.— MX
-CL, SACU, EG, RS, AL
-CL, KR, SACU, EG, CO, RS, AL, PE
-CN
-TR, IL, MA, MK, MX, SG, CL, TN, LB, SACU, EG, JP, CO, RS,
-AL, UA, PE, ME, BA, CN
-MA, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-MA, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-9.— MK
-CL, LB, SACU, EG, JP, CO, RS, AL, UA, PE, ME, BA
-
-framboises pour la mise en œuvre industrielle
-
-pour la mise en œuvre industrielle, sans addition de
-sucre ou d’autres édulcorants
-
-fraises
-agrumes
-agrumes; framboises, groseilles à grappes
-fraises
-autres que les fraises
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 40 11
-
-30.40
-
 40 19
 
 7.60
@@ -4812,13 +4845,73 @@ exempt
 40 92
 40 99
 
+51
+
+29.—
+30.40
+
+exempt
+2.—
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+CN
+TR, IL, MA, MX, SG, CL, KR, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, HK, ME, BA, CAS, CN
+fraises
+2.— MA, MX
+5.— IL, TN
+agrumes
+5.— MA
+agrumes; framboises, groseilles à grappes
+5.— MX
+CL, SACU, EG, RS, AL
+fraises
+CL, KR, SACU, EG, CO, RS, AL, PE
+autres que les fraises
+CN
+TR, IL, MA, MK, MX, SG, CL, TN, LB, SACU, EG, JP, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+MA, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+MA, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+9.— MK
+CL, LB, SACU, EG, JP, CO, RS, AL, UA, PE, ME, BA
+CN
+2.40 MK
+LB, SACU, EG, JP, CO, RS, AL, UA, PE, ME, BA
+CN
+MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CAS, CN
+CN
+MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CAS, CN
+fruits tropicaux
+8.— TR, IL
+8.— TR, IL, MK
+fruits tropicaux
+KR, JP
+kakis
+KR, LB, SACU, EG, CO, PE
+fruits tropicaux
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 50 19
 
 50 21
 50 29
 
-exempt
-2.—
 exempt
 1.—
 1.—
@@ -4841,31 +4934,24 @@ exempt
 
 exempt
 
-50
+12 00
+21 00
+22 00
+90 11
+90 19
 
-Pays bénéficiaires (code ISO 2 ou sigle)
+52
+
+exempt
+exempt
+exempt
+exempt
+exempt
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
-CN
-2.40 MK
-LB, SACU, EG, JP, CO, RS, AL, UA, PE, ME, BA
-CN
-MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
-CN
-MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
-fruits tropicaux
-8.— TR, IL
-fruits tropicaux
-8.— TR, IL, MK
-KR, JP
-kakis
-KR, LB, SACU, EG, CO, PE
-fruits tropicaux
 CN
 1.20 MK
 KR, LB, SACU, EG, JP, CO
@@ -4874,10 +4960,10 @@ RS, AL
 PE
 contenant des fruits tropicaux
 CN
-contenant des fruits tropicaux
 2.— TR, IL, JP
-2.— TR, IL
 contenant des fruits tropicaux
+contenant des fruits tropicaux
+2.— TR, IL
 2.40 MK
 KR, LB, SACU, EG, JP, CO
 contenant des fruits tropicaux
@@ -4888,9 +4974,21 @@ CN
 CN
 CN
 TR, IL, MA, MX, JO, SG, CL, TN, KR, SACU, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
+AL, UA, PE, HK, ME, BA, CAS, CN
 MX, KR, LB, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO,
-RS, AL, MK, UA, PE, HK, ME, BA, CN
+RS, AL, MK, UA, PE, HK, ME, BA, CAS, CN
+21.— IL
+MX, KR, LB, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO,
+RS, AL, MK, UA, PE, HK, ME, BA, CAS, CN
+35.— IL
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+35.— IL
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, RS, AL
+MX, KR, LB, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO,
+RS, AL, MK, UA, PE, HK, ME, BA, CAS, CN
 
 632.319
 
@@ -4898,22 +4996,8 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
-
-12 00
-21 00
-22 00
-
-exempt
-exempt
-exempt
-
-90 11
-90 19
-
-exempt
-exempt
 
 90 20
 
@@ -4949,53 +5033,6 @@ exempt
 
 exempt
 
-51
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Taux normal moins
-
-21.— IL
-MX, KR, LB, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO,
-RS, AL, MK, UA, PE, HK, ME, BA, CN
-35.— IL
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-35.— IL
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, RS, AL
-MX, KR, LB, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO,
-RS, AL, MK, UA, PE, HK, ME, BA, CN
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-MX, SG, CL, KR, LB, SACU, EG, TR, CA, PS, JP, GCC, CO,
-RS, AL, MK, UA, PE, HK, ME, BA, CN
-MX, SG, CL, TR, KR, LB, SACU, CA, JP, GCC, UA, CN
-TR, IL, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
-TR, IL, MA, MK, MX, JO, SG, CL, KR, LB, SACU, EG, CA, JP,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, CA, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-TR, IL, SG, CL, KR, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-
-Contingents tarifaires; dispositions particulières
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 0908. 11 00
 
 exempt
@@ -5019,6 +5056,51 @@ exempt
 32 00
 
 exempt
+
+53
+
+Taux normal moins
+
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+MX, SG, CL, KR, LB, SACU, EG, TR, CA, PS, JP, GCC, CO,
+RS, AL, MK, UA, PE, HK, ME, BA, CAS, CN
+MX, SG, CL, TR, KR, LB, SACU, CA, JP, GCC, UA, CAS, CN
+TR, IL, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, MK, MX, JO, SG, CL, KR, LB, SACU, EG, CA, JP,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, CA, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+TR, IL, SG, CL, KR, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+TR, IL, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
+BA, CAS, CN
+TR, IL, MX, SG, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
+BA, CAS, CN
+TR, IL, MX, SG, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
+BA, CAS, CN
+
+Contingents tarifaires; dispositions particulières
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
 
 0909. 21 00/22 00
 
@@ -5058,58 +5140,6 @@ exempt
 
 exempt
 
-52
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-TR, IL, MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-TR, IL, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
-BA, CN
-TR, IL, MX, SG, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
-BA, CN
-TR, IL, MX, SG, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
-BA, CN
-TR, IL, MA, MX, SG, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-TR, IL, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-MX, SG
-graines de fenouil; baies de genièvre
-TR, IL, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-TR, IL, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-MX, SG
-graines de fenouil; baies de genièvre
-TR, IL, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-TR, IL, MA, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-ME, BA, CN
-TR, IL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 91 00
 
 exempt
@@ -5124,6 +5154,66 @@ exempt
 19 40/19 90
 99 10
 99 40
+
+54
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+TR, IL, MA, MX, SG, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+TR, IL, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+MX, SG
+graines de fenouil; baies de genièvre
+TR, IL, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+TR, IL, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+MX, SG
+graines de fenouil; baies de genièvre
+TR, IL, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+TR, IL, MA, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
+ME, BA, CAS, CN
+TR, IL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+TR, IL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+CL
+curry
+TR, IL, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+MA, MX, JO, SG, CA
+thym; feuilles de laurier
+CN
+1.— CA
+CN
+CN
+CN
+CN
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 99 90
 1002. 90 10
 90 40
@@ -5141,79 +5231,6 @@ exempt
 10 21/10 29
 10 90
 20 10
-
-53
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-TR, IL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-CL
-curry
-TR, IL, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-MA, MX, JO, SG, CA
-thym; feuilles de laurier
-CN
-1.— CA
-CN
-CN
-CN
-CN
-KR, RS, AL, UA, HK, ME, BA, CN
-CN
-CN
-KR, JP, RS, AL, HK, ME, BA, CN
-CN
-CN
-KR, RS, AL, UA, HK, ME, BA, CN
-CN
-CN
-KR, JP, RS, AL, UA, HK, ME, BA, CN
-CN
-CN
-KR, CO, RS, AL, UA, PE, HK, ME, BA, CN
-–.60 TR, IL
-CN
-–.60 TR, IL
-TR, IL, KR, LB, SACU, EG, RS, AL, HK, ME, BA, CN
-–.60 TR, IL
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 20 21/20 29
 20 90
 30 10
@@ -5221,134 +5238,6 @@ applicable
 30 90
 40 10
 40 21/40 29
-40 90
-1007. 10 00
-90 10
-90 21
-90 40
-90 90
-1008. 10 10
-10 21
-10 40
-10 90
-21 00
-29 10
-29 21
-29 40
-29 90
-30 10
-30 20
-30 40
-30 90
-40 10
-40 40
-40 90
-
-54
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-24.30
-exempt
-exempt
-exempt
-exempt
-exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Taux normal moins
-
-CN
-–.60 TR, IL
-TR, IL, KR, LB, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
-3.— TR, IL, CO, PE
-CN
-3.— TR, IL
-TR, IL, MK, LB, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
-3.— TR, IL, CO, PE
-CN
-3.— TR, IL
-TR, IL, LB, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
-KR, JP, CO, UA, PE, CN
-CN
-1.90 CN
-CN
-KR, JP, CO, UA, PE, CN
-CN
-1.90 CN
-CN
-KR, JP, RS, AL, UA, HK, ME, BA, CN
-KR, JP, RS, AL, UA, HK, ME, BA, CN
-CN
-1.90 CN
-CN
-KR, JP, RS, AL, UA, HK, ME, BA, CN
-CN
-CN
-CN
-MA, KR, EG, JP, RS, AL, UA, HK, ME, BA, CN
-CN
-CN
-MA, KR, JP, CO, RS, AL, UA, PE, HK, ME, BA, CN
-
-Contingents tarifaires; dispositions particulières
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
-
-50 10
-50 29
-50 40
-50 90
-60 20
-60 50
-60 90
-90 10
-90 24
-90 27
-90 40
-90 90
-1101. 00 41
-00 90
-1102. 20 90
-90 18
-90 48
-90 51
-90 59
-90 69
-1103. 11 11
-11 19
-11 91
-13 10
-19 11
-19 21
-19 31
-19 32
-19 39
-19 91
 
 55
 
@@ -5372,19 +5261,142 @@ exempt
 exempt
 exempt
 exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
 
-Pays bénéficiaires (code ISO 2 ou sigle)
+Taux normal moins
+
+KR, RS, AL, UA, HK, ME, BA, CN
+CN
+CN
+KR, JP, RS, AL, HK, ME, BA, CN
+CN
+CN
+KR, RS, AL, UA, HK, ME, BA, CN
+CN
+CN
+KR, JP, RS, AL, UA, HK, ME, BA, CN
+CN
+CN
+KR, CO, RS, AL, UA, PE, HK, ME, BA, CN
+–.60 TR, IL
+CN
+–.60 TR, IL
+TR, IL, KR, LB, SACU, EG, RS, AL, HK, ME, BA, CN
+–.60 TR, IL
+CN
+–.60 TR, IL
+TR, IL, KR, LB, SACU, EG, CO, RS, AL, PE, HK, ME, BA,
+CAS, CN
+3.— TR, IL, CO, PE
+CN
+3.— TR, IL
+TR, IL, MK, LB, SACU, EG, CO, RS, AL, PE, HK, ME, BA,
+CAS, CN
+3.— TR, IL, CO, PE
+CN
+3.— TR, IL
+
+Contingents tarifaires; dispositions particulières
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
+40 90
+1007. 10 00
+90 10
+90 21
+90 40
+90 90
+1008. 10 10
+10 21
+10 40
+10 90
+21 00
+29 10
+29 21
+29 40
+29 90
+30 10
+30 20
+30 40
+30 90
+40 10
+40 40
+40 90
+50 10
+50 29
+50 40
+50 90
+60 20
+60 50
+60 90
+90 10
+90 24
+90 27
+
+56
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+24.30
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
+TR, IL, LB, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CAS, CN
+KR, JP, CO, UA, PE, CR, CN
+CN
+1.90 CN
+CN
+KR, JP, CO, UA, PE, CR, CN
+CN
+1.90 CN
+CN
+KR, JP, RS, AL, UA, HK, ME, BA, CN
+KR, JP, RS, AL, UA, HK, ME, BA, CN
+CN
+1.90 CN
+CN
+KR, JP, RS, AL, UA, HK, ME, BA, CN
+CN
+CN
+CN
+MA, KR, EG, JP, RS, AL, UA, HK, ME, BA, CN
+CN
+CN
+MA, KR, JP, CO, RS, AL, UA, PE, HK, ME, BA, CN
 CN
 PE
 CN
@@ -5395,11 +5407,82 @@ MA, KR, JP, RS, AL, UA, HK, ME, BA, CN
 CN
 KR, RS, AL, UA, HK, CN
 PE
+kiwicha (Amaranthus caudatus L.)
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
+90 40
+90 90
+1101. 00 41
+00 90
+1102. 20 90
+90 18
+90 48
+90 51
+90 59
+90 69
+1103. 11 11
+11 19
+11 91
+13 10
+19 11
+19 21
+19 31
+19 32
+19 39
+19 91
+20 11
+20 21
+20 91
+1104. 12 10
+19 11
+19 21
+19 91
+22 10
+22 90
+
+57
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+Taux normal moins
+
 CN
 MA, KR, JP, CO, RS, AL, UA, PE, HK, ME, BA, CN
 CN
 KR, RS, AL, UA, HK, ME, BA, CN
-KR, CO, RS, AL, UA, PE, HK, ME, BA, CN
+KR, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 KR, RS, AL, UA, HK, ME, BA, CN
 KR, JP, RS, AL, UA, HK, ME, BA, CN
 6.50 CN
@@ -5416,8 +5499,17 @@ CN
 –.50 TR, IL
 6.50 CN
 CN
+CN
+CN
+CN
+CN
+CN
+CN
+CN
+CN
+CN
 
-kiwicha (Amaranthus caudatus L.)
+Contingents tarifaires; dispositions particulières
 
 632.319
 
@@ -5425,18 +5517,9 @@ Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
-20 11
-20 21
-20 91
-1104. 12 10
-19 11
-19 21
-19 91
-22 10
-22 90
 23 10
 29 11
 29 21
@@ -5457,18 +5540,17 @@ applicable
 20 10
 20 90
 30 90
+1107. 10 11
+10 19
+10 91
+10 99/20 11
+20 19
+20 91
+20 99
+1108. 11 10
 
-56
+58
 
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
 exempt
 exempt
 exempt
@@ -5487,22 +5569,19 @@ exempt
 exempt
 exempt
 exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
-CN
-CN
-CN
-CN
-CN
-CN
-CN
-CN
-CN
 CN
 CN
 CN
@@ -5514,17 +5593,26 @@ CN
 7.70 CN
 9.50 CN
 CN
-CO, PE, CN
+CO, PE, CR, CN
 CN
 CN
 CN
 CN
 SACU, CO, PE, CN
 1.— TR, IL
-TR, IL, KR, SACU, CO, RS, AL, PE, HK, ME, BA, CN
+TR, IL, KR, SACU, CO, RS, AL, PE, HK, ME, BA, CAS, CN
 TR
 IL
 KR, LB, SACU, JP, CO, RS, AL, PE, HK, ME, BA, CN
+CN
+CO, PE, CR, CN
+CN
+CN
+CO, PE, CR, CN
+CN
+CN
+5.— TR, IL, CO, UA, PE
+CN
 
 farine de bananes; de noisettes
 farine de bananes
@@ -5535,17 +5623,9 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
-1107. 10 11
-10 19
-10 91
-10 99/20 11
-20 19
-20 91
-20 99
-1108. 11 10
 11 20
 11 90
 12 10
@@ -5560,17 +5640,12 @@ applicable
 19 11
 19 12
 19 19
+19 91
+19 92
+19 99
 
-57
+59
 
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
 exempt
 2.40
 exempt
@@ -5583,42 +5658,44 @@ exempt
 1.60
 exempt
 exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
+1.60
+exempt
+exempt
 
 Taux normal moins
 
-CN
-CO, PE, CN
-CN
-CN
-CO, PE, CN
-CN
-CN
-5.— TR, IL, CO, UA, PE
-CN
 5.— TR, IL
-TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
+BA, CAS
 CN
 5.— TR, IL, CO, UA, PE
 CN
 5.— TR, IL
 TR, IL, KR, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
-BA, CN
+BA, CAS, CN
 3.— TR, IL, CO, UA, PE
 CN
 3.— TR, IL
-TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
+BA, CAS
 CN
 6.— TR, IL, CO, PE
 CN
 6.— TR, IL
-TR, IL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA
+TR, IL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
+CAS
 CN
 3.— TR, IL, CO, PE
 CN
 3.— TR, IL
-TR, IL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA
+TR, IL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
+CAS
+CN
+5.— TR, IL, CO, PE
+CN
+5.— TR, IL
+TR, IL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
+CAS
 
 Contingents tarifaires; dispositions particulières
 
@@ -5628,12 +5705,9 @@ Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
-19 91
-19 92
-19 99
 20 10
 20 20
 20 90
@@ -5644,11 +5718,8 @@ applicable
 90 99
 1202. 30 00
 
-58
+60
 
-1.60
-exempt
-exempt
 2.40
 exempt
 exempt
@@ -5672,45 +5743,50 @@ exempt
 42 23
 42 24
 42 26/42 27
+42 91
 
 exempt
 
-Pays bénéficiaires (code ISO 2 ou sigle)
+42 99
+
+exempt
+
+exempt
 
 Taux normal moins
 
 CN
-5.— TR, IL, CO, PE
-CN
-5.— TR, IL
-TR, IL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA
-CN
 5.— TR, IL, CO, UA, PE
 CN
 5.— TR, IL
-TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
+BA, CAS
 CN
 CN
-–.10 CO, PE
+–.10 CO, PE, CR
 –.05 CN
 –.05 CN
 CN
-–.10 CO, PE
+–.10 CO, PE, CR
 –.05 CN
-TR, IL, SG, EG, CA, RS, AL, UA, ME, BA
+TR, IL, SG, EG, CA, RS, AL, UA, ME, BA, CAS
 –.10 KR, SACU, JP, GCC, CO, PE
 –.05 CN
 5.10 CN
 4.35 CN
 –.05 CN
 TR, IL, MX, SG, KR, SACU, EG, CA, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-TR, IL, SG, EG, CA, RS, AL, UA, ME, BA
+UA, PE, HK, ME, BA, CAS, CN
+TR, IL, SG, EG, CA, RS, AL, UA, ME, BA, CAS
 –.10 KR, SACU, JP, GCC, CO, PE
 –.05 CN
 CN
 5.70 CN
 –.05 CN
+TR, IL, MX, SG, KR, SACU, EG, CA, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+TR, IL, SG, EG, CA, RS, AL, UA, ME, BA, CAS
+–.10 KR, SACU, JP, GCC, CO, PE
 
 Contingents tarifaires; dispositions particulières
 
@@ -5720,16 +5796,8 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
-
-42 91
-
-exempt
-
-42 99
-
-exempt
 
 1203. 00 23
 00 24
@@ -5757,43 +5825,42 @@ exempt
 90 24
 90 26/90 27
 90 31/90 39
+90 56/90 57
+90 61/90 69
 
-59
-
-Pays bénéficiaires (code ISO 2 ou sigle)
+61
 
 Taux normal moins
 
-TR, IL, MX, SG, KR, SACU, EG, CA, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-TR, IL, SG, EG, CA, RS, AL, UA, ME, BA
-–.10 KR, SACU, JP, GCC, CO, PE
 –.05 CN
 8.30 CN
 7.70 CN
 –.05 CN
 TR, IL
-–.10 CO, PE
+–.10 CO, PE, CR
 –.05 CN
 5.05 CN
 4.30 CN
 –.05 CN
-MX, KR, CA, JP, RS, AL, HK, ME, BA, CN
+MX, KR, CA, JP, RS, AL, HK, ME, BA, CR, CN
 CA
-–.10 CO, PE
+–.10 CO, PE, CR
 –.05 CN
 5.30 CN
 4.55 CN
 –.05 CN
-–.10 KR, SACU, JP, CO, PE
+–.10 KR, SACU, JP, CO, PE, CR
 –.05 CN
 –.05 CN
-–.10 KR, SACU, JP, CO, PE
+–.10 KR, SACU, JP, CO, PE, CR
 –.05 CN
 5.30 CN
 4.55 CN
 –.05 CN
-–.10 KR, SACU, JP, CO, PE
+–.10 KR, SACU, JP, CO, PE, CR
+–.05 CN
+–.05 CN
+–.10 KR, SACU, JP, CO, PE, CR
 –.05 CN
 
 Contingents tarifaires; dispositions particulières
@@ -5804,11 +5871,9 @@ Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
-90 56/90 57
-90 61/90 69
 1206. 00 26/00 27
 00 31/00 39
 
@@ -5832,30 +5897,32 @@ exempt
 29 24
 29 26/29 27
 29 91/29 99
+
+62
+
 30 23
 30 24
 30 26/30 27
 30 91/30 99
-40 23
-
-60
 
 exempt
 
-Pays bénéficiaires (code ISO 2 ou sigle)
+40 23
+40 24
+40 26/40 27
+40 91
+
+exempt
 
 Taux normal moins
 
 –.05 CN
-–.10 KR, SACU, JP, CO, PE
+SG, CA
+–.10 KR, SACU, JP, CO, PE, CR
 –.05 CN
 –.05 CN
 SG, CA
-–.10 KR, SACU, JP, CO, PE
-–.05 CN
-–.05 CN
-SG, CA
-–.10 KR, SACU, JP, CO, PE
+–.10 KR, SACU, JP, CO, PE, CR
 –.05 CN
 6.05 CN
 5.30 CN
@@ -5864,12 +5931,12 @@ SG, CA
 TR, IL
 –.10 KR, LB, SACU, JP
 –.05 CN
-–.10 KR, LB, SACU, JP, CO, PE
+–.10 KR, LB, SACU, JP, CO, PE, CR
 –.05 CN
 2.85 CN
 2.15 CN
 –.05 CN
-–.10 KR, LB, SACU, JP, CO, PE
+–.10 KR, LB, SACU, JP, CO, PE, CR
 –.05 CN
 6.40 CN
 5.75 CN
@@ -5878,6 +5945,9 @@ TR, IL
 –.10 KR, LB, SACU, JP
 –.05 CN
 7.10 CN
+6.40 CN
+–.05 CN
+MA, MX, SG, CR
 
 Contingents tarifaires; dispositions particulières
 
@@ -5887,14 +5957,8 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
-
-40 24
-40 26/40 27
-40 91
-
-exempt
 
 40 99
 50 23
@@ -5920,21 +5984,19 @@ exempt
 91 15
 91 16/91 17
 91 18/91 19
+99 23
+99 24
+99 25/99 26
 
-61
+63
 
 exempt
 
-Pays bénéficiaires (code ISO 2 ou sigle)
-
 Taux normal moins
 
-6.40 CN
-–.05 CN
-MA, MX, SG
 –.10 KR, LB, SACU, JP, CO, PE
 –.05 CN
-–.10 KR, LB, SACU, JP, CO, PE
+–.10 KR, LB, SACU, JP, CO, PE, CR
 –.05 CN
 2.85 CN
 2.15 CN
@@ -5961,6 +6023,9 @@ TR, IL
 –.05 CN
 –.10 KR, LB, SACU, JP, CO, PE
 –.05 CN
+5.05 CN
+4.30 CN
+–.05 CN
 
 Contingents tarifaires; dispositions particulières
 
@@ -5970,12 +6035,9 @@ Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
-99 23
-99 24
-99 25/99 26
 99 27/99 29
 
 exempt
@@ -6026,23 +6088,22 @@ exempt
 exempt
 exempt
 
-62
+29 60
 
-Pays bénéficiaires (code ISO 2 ou sigle)
+exempt
+
+64
 
 Taux normal moins
 
-5.05 CN
-4.30 CN
-–.05 CN
 TR, IL
-–.10 KR, LB, SACU, JP, CO, PE
+–.10 KR, LB, SACU, JP, CO, PE, CR
 –.05 CN
 7.15 CN
 6.45 CN
 –.05 CN
 TR, IL
-–.10 KR, LB, SACU, JP, CO, PE
+–.10 KR, LB, SACU, JP, CO, PE, CR
 –.05 CN
 KR, LB, SACU, JP, CO, RS, AL, PE, HK, ME, BA
 CN
@@ -6051,19 +6112,22 @@ CN
 KR, LB, SACU, JP, CO, RS, AL, PE, HK, ME, BA
 CN
 MX, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
+PE, HK, ME, BA, CAS, CN
 TR, IL, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
+PE, ME, BA, CAS, CN
 TR, IL, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, PE,
-ME, BA, CN
+ME, BA, CAS, CN
 TR, IL, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, PE,
-ME, BA, CN
+ME, BA, CAS, CN
 TR, IL, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
+PE, ME, BA, CAS, CN
 TR, IL, KR, SACU, CA, JP, GCC, CO, RS, AL, UA, PE, ME, BA,
+CAS, CN
 CN
-CN
-TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, ME, BA, CN
+TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, ME, BA,
+CAS, CN
+TR, IL, KR, SACU, CA, JP, GCC, CO, RS, AL, UA, PE, ME, BA,
+CAS, CN
 
 Contingents tarifaires; dispositions particulières
 
@@ -6073,12 +6137,8 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
-
-29 60
-
-exempt
 
 29 70
 29 80
@@ -6134,46 +6194,47 @@ exempt
 exempt
 
 29 10
+29 90
 
-63
+exempt
 
-Pays bénéficiaires (code ISO 2 ou sigle)
+65
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
-TR, IL, KR, SACU, CA, JP, GCC, CO, RS, AL, UA, PE, ME, BA,
-CN
 CN
 KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA, PE, ME,
-BA, CN
+BA, CAS, CN
 TR, IL, MX, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
+UA, PE, HK, ME, BA, CAS, CN
 MX, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
+PE, HK, ME, BA, CAS, CN
 MX, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
+PE, HK, ME, BA, CAS, CN
 CN
 MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
+PE, HK, ME, BA, CAS, CN
 MX, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA,
-CN
+CAS, CN
 MX, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA,
-CN
+CAS, CN
 TR, IL, MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
+AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
+AL, UA, PE, HK, ME, BA, CAS, CN
 MA
 autres que les racines de réglisse
 TR, IL, MA, MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC,
-RS, AL, UA, HK, ME, BA, CN
+RS, AL, UA, HK, ME, BA, CAS, CN
 –.50 TR, IL, MA
+TR, IL, MA, MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC,
+RS, AL, UA, HK, ME, BA, CAS, CN
 
 632.319
 
@@ -6181,14 +6242,8 @@ Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
-
-Contingents tarifaires; dispositions particulières
-
-29 90
-
-exempt
 
 91 90
 
@@ -6214,18 +6269,16 @@ exempt
 
 exempt
 
-TR, IL, MA, MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC,
-RS, AL, UA, HK, ME, BA, CN
 MX, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
+HK, ME, BA, CAS, CN
 TR, MA, MX, SG, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
+UA, PE, HK, ME, BA, CAS, CN
 TR, MA, MX, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
+PE, HK, ME, BA, CAS, CN
 MX, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, SG, UA,
-PE, HK, ME, BA, CN
+PE, HK, ME, BA, CAS, CN
 MX, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, SG, UA,
-PE, HK, ME, BA, CN
+PE, HK, ME, BA, CAS, CN
 TR, MA, TN
 
 exempt
@@ -6237,21 +6290,22 @@ SG
 exempt
 
 MX, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
+HK, ME, BA, CAS, CN
 MX, KR, JP, RS, AL, HK, ME, BA, CN
 CN
 MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
+ME, BA, CAS, CN
 MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
+ME, BA, CAS, CN
 MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
-BA, CN
+BA, CAS, CN
 TR, IL, MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
+HK, ME, BA, CAS, CN
 TR, IL, MX, SG, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
+HK, ME, BA, CAS, CN
 CL
 autres que la gomme laque
+TR, IL, MA, MX, SACU, EG, JP, UA, CN
 
 1213. 00 10
 00 91/00 99
@@ -6276,11 +6330,15 @@ exempt
 90 80
 
 exempt
+
+1302. 11 00
+
+exempt
 exempt
 
-64
+66
 
-Pays bénéficiaires (code ISO 2 ou sigle)
+Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
@@ -6296,13 +6354,11 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
-1302. 11 00
 12 00
 
-exempt
 exempt
 
 13 00
@@ -6351,21 +6407,18 @@ exempt
 
 exempt
 
-65
-
-Pays bénéficiaires (code ISO 2 ou sigle)
+67
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
-TR, IL, MA, MX, SACU, EG, JP, UA, CN
 TR, IL, MA, MX, CL, KR, SACU, EG, SG, CA, PS, JP, GCC,
-CO, RS, AL, MK, LB, UA, PE, HK, ME, BA, CN
+CO, RS, AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MX, CL, KR, SACU, EG, SG, CA, PS, JP, GCC,
-CO, RS, AL, MK, LB, UA, PE, HK, ME, BA, CN
+CO, RS, AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
 TR, MX, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
 IL
 
 pour la préparation de boissons; de pyrèthre ou de
@@ -6374,28 +6427,28 @@ de pyrèthre ou de racines de plantes à roténone
 
 MA
 MX, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
 26.— MX
 KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
+LB, UA, PE, HK, ME, BA, CAS, CN
 MX, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
 IL, MA, JO, TN
 modifiés chimiquement
 TR, MX, SG, CL, KR, LB, SACU, EG, CA, PS, JP, GCC, CO,
-RS, AL, MK, UA, PE, HK, ME, BA, CN
+RS, AL, MK, UA, PE, HK, ME, BA, CAS, CN
 IL, MA, JO, TN
 modifiés chimiquement
 TR, MX, SG, CL, KR, LB, SACU, EG, CA, PS, JP, GCC, CO,
-RS, AL, MK, UA, PE, HK, ME, BA, CN
+RS, AL, MK, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
 
 632.319
 
@@ -6403,7 +6456,7 @@ Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
 1404. 20 10/20 90
@@ -6445,45 +6498,43 @@ exempt
 exempt
 exempt
 
-66
-
-Pays bénéficiaires (code ISO 2 ou sigle)
+68
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
 TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 MA
 matières végétales des espèces principalement utilisées
 pour la fabrication des balais ou des brosses (sorgho,
 piassava, chiendent, istle, par exemple)
 TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
 CA
 sous forme de gélules conditionnées pour la vente au
 détail
 6.— CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, pour usages techniques
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 14.55 CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, pour usages techniques
-EG, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+EG, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 CA
 pour usages techniques ou pour l’alimentation
 humaine, sous forme de gélules conditionnées pour
 la vente au détail
 15.70 CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, pour usages techniques
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 14.55 CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, pour usages techniques
-EG, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+EG, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 CA
 pour usages techniques ou pour l’alimentation
 humaine, sous forme de gélules conditionnées pour
@@ -6496,7 +6547,7 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
 30 10
@@ -6540,21 +6591,19 @@ exempt
 exempt
 exempt
 
-67
-
-Pays bénéficiaires (code ISO 2 ou sigle)
+69
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, pour usages techniques
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 14.55 CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, pour usages techniques
-EG, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+EG, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 CA
 pour usages techniques ou pour l’alimentation
 humaine, sous forme de gélules conditionnées pour
@@ -6565,7 +6614,7 @@ TR, IL, KR, SACU, EG, JP, GCC, UA
 CN
 KR, JP, CO, UA, PE
 pour usages techniques
-TR, IL
+TR, IL, CR
 huile de pied de bœuf, graisses d’os et huiles d’os,
 pour usages techniques
 pour usages techniques
@@ -6579,15 +6628,15 @@ pour usages techniques
 158.20 LB, EG
 pour usages techniques
 15.70 CN
-TR, IL, KR, CO, RS, AL, PE, ME, BA
+TR, IL, KR, CO, RS, AL, PE, ME, BA, CR
 pour usages techniques
-TR, IL, KR, CO, RS, AL, PE, HK, ME, BA
+TR, IL, KR, CO, RS, AL, PE, HK, ME, BA, CR
 pour usages techniques
-TR, IL, KR, CO, RS, AL, PE, HK, ME, BA
+TR, IL, KR, CO, RS, AL, PE, HK, ME, BA, CR
 pour usages techniques
-TR, IL, KR, CO, RS, AL, PE, HK, ME, BA
+TR, IL, KR, CO, RS, AL, PE, HK, ME, BA, CR
 pour usages techniques
-TR, IL, KR, CO, RS, AL, PE, HK, ME, BA
+TR, IL, KR, CO, RS, AL, PE, HK, ME, BA, CR
 pour usages techniques
 5.50 TR, IL, MA, PS, JO, JP
 
@@ -6597,16 +6646,15 @@ Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
 
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
+10 91
 
 exempt
 exempt
 
-TR, IL, MA, JO, TN, LB, RS, AL, UA, ME, BA
+TR, IL, MA, JO, TN, LB, RS, AL, UA, ME, BA, CAS
 JO
 
 exempt
@@ -6627,24 +6675,6 @@ exempt
 EG
 ME
 
-pour usages techniques
-pour l’alimentation humaine: contingent tarifaire
-annuel de 200 t
-pour l’alimentation humaine: contingent tarifaire
-annuel de 500 t
-pour l’alimentation humaine: contingent tarifaire
-annuel de 1000 t
-autre que pour usages techniques: contingent tarifaire
-annuel de 500 t
-contingent tarifaire annuel de 500 t
-pour l’alimentation humaine: contingent tarifaire
-annuel de 100 t
-autre que pour usages techniques
-
-applicable
-
-10 91
-
 60.60
 61.—
 10 99
@@ -6658,9 +6688,11 @@ exempt
 90 10
 90 91
 
-68
+70
 
 exempt
+
+Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
@@ -6670,7 +6702,7 @@ CL
 40.60 KR, SACU, JP
 CO, PE
 18.60 CN
-TR, IL, MA, JO, TN, LB, EG, RS, AL, UA, ME, BA
+TR, IL, MA, JO, TN, LB, EG, RS, AL, UA, ME, BA, CAS
 EG
 AL
 5.50 TR, IL, MA, JO, TN, LB
@@ -6680,9 +6712,23 @@ CL
 CO, PE
 28.30 CN
 5.50 TR, IL, MA, PS, JO, JP
-TR, IL, MA, JO, TN, LB, EG, RS, AL, UA, ME, BA
+TR, IL, MA, JO, TN, LB, EG, RS, AL, UA, ME, BA, CAS
 5.50 TR, IL, MA, JO, TN, LB, EG
 5.50 PS
+
+pour usages techniques
+pour l’alimentation humaine: contingent tarifaire
+annuel de 200 t
+pour l’alimentation humaine: contingent tarifaire
+annuel de 500 t
+pour l’alimentation humaine: contingent tarifaire
+annuel de 1000 t
+autre que pour usages techniques: contingent tarifaire
+annuel de 500 t
+contingent tarifaire annuel de 500 t
+pour l’alimentation humaine: contingent tarifaire
+annuel de 100 t
+autre que pour usages techniques
 
 pour usages techniques
 autre que pour usages techniques: contingent tarifaire
@@ -6700,7 +6746,7 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
 60.60
@@ -6732,23 +6778,13 @@ exempt
 exempt
 exempt
 exempt
-exempt
 
 19 18
 19 19
 19 98
 19 99
-21 90
 
-69
-
-exempt
-exempt
-exempt
-exempt
-exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
+71
 
 Contingents tarifaires; dispositions particulières
 
@@ -6757,31 +6793,40 @@ Taux normal moins
 CL, CO, PE
 40.60 KR, SACU, JP
 19.40 CN
-TR, IL, MA, JO, TN, LB, EG, RS, AL, ME, BA
+TR, IL, MA, JO, TN, LB, EG, RS, AL, ME, BA, CAS
 5.50 TR, IL, MA, JO, TN, LB, EG
 5.50 PS
 CL
 57.30 KR, SACU, JP
 CO, PE
 29.10 CN
-TR, IL, MA, TN, KR, LB, JP, CO, RS, AL, UA, PE, ME, BA
+TR, IL, MA, TN, KR, LB, JP, CO, RS, AL, UA, PE, ME, BA,
+CAS
 13.40 CN
-TR, IL, MA, TN, KR, LB, JP, CO, RS, AL, UA, PE, ME, BA
+TR, IL, MA, TN, KR, LB, JP, CO, RS, AL, UA, PE, ME, BA,
+CAS
 14.55 CN
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
 TR, IL, KR, LB, CO, RS, AL, UA, PE, ME, BA
 UA
+
+exempt
+
 UA, BA
+
+exempt
+exempt
+exempt
+exempt
+
 TR, IL, KR, LB, CO, RS, AL, PE, ME, BA
 TR, IL, KR, LB, CO, RS, AL, PE, ME, BA
 TR, IL, KR, LB, CO, RS, AL, PE, ME, BA
 TR, IL, KR, LB, CO, RS, AL, PE, ME, BA
-TR, IL, KR, LB, CO, RS, AL, UA, PE, ME, BA
-13.40 CN
 
 pour usages techniques
 autre que pour usages techniques
@@ -6802,7 +6847,6 @@ pour usages techniques
 pour usages techniques
 pour usages techniques
 pour usages techniques
-pour usages techniques
 
 632.319
 
@@ -6810,8 +6854,12 @@ Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
+
+21 90
+
+exempt
 
 29 91
 
@@ -6869,54 +6917,44 @@ exempt
 exempt
 exempt
 
-30 99
-
-exempt
-
-50 19
-
-exempt
-
-70
-
-Pays bénéficiaires (code ISO 2 ou sigle)
+72
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
-TR, IL, KR, LB, CO, RS, AL, UA, PE, ME, BA
+TR, IL, KR, LB, CO, RS, AL, UA, PE, ME, BA, CAS
+13.40 CN
+TR, IL, KR, LB, CO, RS, AL, UA, PE, ME, BA, CAS
 14.55 CN
-TR, IL, KR, LB, CO, RS, AL, UA, PE, ME, BA
+TR, IL, KR, LB, CO, RS, AL, UA, PE, ME, BA, CAS
 15.70 CN
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, CA, CO, RS, AL, PE, ME, BA
-TR, IL, KR, CA, CO, RS, AL, PE, ME, BA
-TR, IL, KR, CA, CO, RS, AL, PE, ME, BA
-TR, IL, KR, CA, CO, RS, AL, PE, ME, BA
-TR, IL, KR, CA, CO, RS, AL, PE, ME, BA
-TR, IL, KR, CA, CO, RS, AL, PE, ME, BA
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, CA, CO, RS, AL, PE, ME, BA, CR
+TR, IL, KR, CA, CO, RS, AL, PE, ME, BA, CR
+TR, IL, KR, CA, CO, RS, AL, PE, ME, BA, CR
+TR, IL, KR, CA, CO, RS, AL, PE, ME, BA, CR
+TR, IL, KR, CA, CO, RS, AL, PE, ME, BA, CR
+TR, IL, KR, CA, CO, RS, AL, PE, ME, BA, CR
 KR, EG, RS, AL, ME, BA
 13.40 CN
 14.55 CN
 15.70 CN
 TR, IL, KR, LB, EG, CO, RS, AL, PE, ME, BA
-TR, IL, KR, LB, EG, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, LB, EG, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, LB, EG, CA, JP, CO, RS, AL, UA, PE, ME, BA
+TR, IL, KR, LB, EG, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, LB, EG, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, LB, EG, CA, JP, CO, RS, AL, UA, PE, ME, BA,
+CAS
 14.55 CN
-TR, IL, KR, LB, EG, CA, JP, CO, RS, AL, UA, PE, ME, BA
-15.70 CN
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, HK, ME, BA
 
 pour usages techniques
 pour usages techniques
@@ -6937,9 +6975,8 @@ pour usages techniques
 pour usages techniques
 pour usages techniques
 pour usages techniques
+pour usages techniques
 
-pour usages techniques
-pour usages techniques
 pour usages techniques
 pour usages techniques
 pour usages techniques
@@ -6951,8 +6988,18 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
+
+73
+
+30 99
+
+exempt
+
+50 19
+
+exempt
 
 50 91
 
@@ -6998,56 +7045,43 @@ exempt
 90 99
 
 exempt
-exempt
-
-1516. 10 10
-
-exempt
-
-10 91
-
-exempt
-exempt
-
-71
-
-Pays bénéficiaires (code ISO 2 ou sigle)
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
+TR, IL, KR, LB, EG, CA, JP, CO, RS, AL, UA, PE, ME, BA,
+CAS
+15.70 CN
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, HK, ME, BA,
+CAS
 13.40 CN
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, HK, ME, BA
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, HK, ME, BA,
+CAS
 14.55 CN
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, HK, ME, BA
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, HK, ME, BA,
+CAS
 15.70 CN
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA, CAS
 13.10 CN
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA, CAS
 14.55 CN
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA, CAS
 15.70 CN
 12.— IL
-TR, MA, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA
+TR, MA, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA, CAS
 12.— IL
 14.55 CN
-TR, MA, KR, LB, EG, JP, CO, RS, AL, PE, ME, BA
+TR, MA, KR, LB, EG, JP, CO, RS, AL, PE, ME, BA, CAS
 12.— IL
 15.70 CN
 TR, IL, KR, LB, EG, JP, RS, AL, UA, ME, BA
 14.55 CN
 TR, IL, KR, LB, EG, JP, RS, AL, UA, ME, BA
 15.70 CN
-TR, IL, KR, LB, EG, JP, CO, RS, AL, PE, ME, BA
+TR, IL, KR, LB, EG, JP, CO, RS, AL, PE, ME, BA, CAS
 14.55 CN
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA
-KR
-15.70 CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-JP
-TR, IL, FO, RS, AL, ME, BA
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA, CAS
 
 pour usages techniques
 pour usages techniques
@@ -7060,10 +7094,7 @@ pour usages techniques
 pour usages techniques
 pour usages techniques
 pour usages techniques
-huile de périlla, sous forme galénique
-entièrement fabriquées à partir de poissons ou de
-mammifères marins
-entièrement fabriquées à partir de poissons
+pour usages techniques
 pour usages techniques
 
 632.319
@@ -7072,34 +7103,22 @@ Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-exempt
-
-MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG, GCC,
-CO, UA, PE, HK
-CA
-
-exempt
-
-JP
-
-pour usages techniques, entièrement fabriquées à partir
-de poissons ou de mammifères marins
-entièrement fabriquées à partir de poissons ou de
-mammifères marins, pour usages techniques ou pour
-l’alimentation humaine, sous forme de gélules conditionnées pour la vente au détail
-pour usages techniques, entièrement fabriquées à partir
-de poissons
-
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
 exempt
+1516. 10 10
 
+exempt
+
+10 91
+
+exempt
+exempt
+exempt
+exempt
+
+exempt
 10 99
 
 exempt
@@ -7107,6 +7126,9 @@ exempt
 exempt
 
 exempt
+
+74
+
 20 10
 
 exempt
@@ -7122,43 +7144,53 @@ exempt
 exempt
 
 20 98
-1517. 10 62
 
 exempt
-exempt
-em
 
-10 67
-
-em
-
-72
+Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
+KR
+15.70 CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+JP
+TR, IL, FO, RS, AL, ME, BA
+MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG, GCC,
+CO, UA, PE, HK, CAS
+CA
+
+JP
 16.45 CN
 TR, IL, FO, RS, AL, ME, BA
 MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG, GCC,
-CO, UA, PE, HK
+CO, UA, PE, HK, CAS
 CA
 
 JP
 17.60 CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, CAS
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA, CAS
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA
-KR
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-10.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA, CAS
 
+huile de périlla, sous forme galénique
+entièrement fabriquées à partir de poissons ou de
+mammifères marins
+entièrement fabriquées à partir de poissons
+pour usages techniques
+pour usages techniques, entièrement fabriquées à partir
+de poissons ou de mammifères marins
+entièrement fabriquées à partir de poissons ou de
+mammifères marins, pour usages techniques ou pour
+l’alimentation humaine, sous forme de gélules conditionnées pour la vente au détail
+pour usages techniques, entièrement fabriquées à partir
+de poissons
 pour usages techniques
 pour usages techniques, entièrement fabriquées à partir
 de poissons ou de mammifères marins
@@ -7171,7 +7203,6 @@ huile de ricin hydrogénée («opalwax»)
 
 pour usages techniques
 pour usages techniques
-huile de périlla, sous forme galénique
 
 632.319
 
@@ -7179,8 +7210,17 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
+
+1517. 10 62
+
+exempt
+em
+
+10 67
+
+em
 
 10 72
 
@@ -7215,55 +7255,46 @@ exempt
 em
 
 90 63
-90 67
 
-em
+75
 
-90 68
-90 71
-90 79
-90 81
-
-73
-
-Pays bénéficiaires (code ISO 2 ou sigle)
+Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
+KR
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 24.50 CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-10.— CN
-24.45 CN
-22.55 CN
-23.90 CN
-20.40 CN
 
-Contingents tarifaires; dispositions particulières
+huile de périlla, sous forme galénique
 
 632.319
 
@@ -7271,9 +7302,14 @@ Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
+90 67
+90 68
+90 71
+90 79
+90 81
 90 89
 90 91
 90 99
@@ -7284,6 +7320,8 @@ applicable
 00 92
 00 93
 00 97
+
+em
 
 exempt
 9.—
@@ -7313,6 +7351,53 @@ exempt
 
 exempt
 
+76
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+24.45 CN
+22.55 CN
+23.90 CN
+20.40 CN
+21.60 CN
+18.15 CN
+19.15 CN
+2.— TR, IL
+TR, IL, SG, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA, CAS pour usages techniques
+CN
+5.— TR, IL
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA
+CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+40.— TR, IL
+TR, IL
+CN
+TR, IL, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 90 20
 
 exempt
@@ -7326,57 +7411,6 @@ exempt
 00 31
 
 110.—
-
-74
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-21.60 CN
-18.15 CN
-19.15 CN
-2.— TR, IL
-TR, IL, SG, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA
-pour usages techniques
-CN
-5.— TR, IL
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA
-CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-40.— TR, IL
-TR, IL
-CN
-TR, IL, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL
-dégras
-MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-CL, KR, LB, SACU, CO, RS, AL, UA, PE, ME, CN
-15.— CL, CO, RS, UA, PE, CN
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 00 49
 1602. 10 10
@@ -7405,37 +7439,39 @@ exempt
 50 11
 50 91
 90 11
-1603. 00 00
 
-1604. 11 00/
-1605. 69 00
-
-75
+77
 
 90.—
 90.—
 90.—
-exempt
-exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL
+dégras
+MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+CL, KR, LB, SACU, CO, RS, AL, UA, PE, ME, CN
+15.— CL, CO, RS, UA, PE, CN
 KR, LB, SACU, AL, ME
 CL, KR, LB, SACU, CO, RS, AL, UA, PE, ME, CN
 IL
 42.50 KR, LB, SACU, CO, RS, UA, PE, ME, CN
-IL, MX, KR, LB, SACU, JP, GCC, CO, RS, UA, PE, ME, CN
+IL, MX, KR, LB, SACU, JP, GCC, CO, RS, UA, PE, ME, CAS,
+CN
 26.— TR
 CN
 IL
 25.— CL, KR, LB, SACU, CO, RS, UA, PE, ME, CN
-25.— CL, KR, LB, SACU, CO, RS, UA, PE, ME
+25.— CL, KR, LB, SACU, CO, RS, UA, PE, ME, PA
 10.— CN
 IL
+poitrines d’oies, fumées
 25.— CL, KR, LB, SACU, CO, RS, UA, PE, ME
 10.— CN
 52.— KR, LB, SACU, CO, UA, PE, ME
@@ -7443,28 +7479,9 @@ IL
 23.— CN
 CN
 40.— SACU, ME
-UA
+UA, PA
 40.— SACU, UA, ME
 CN
-TR, IL, MX, KR, HK, CN
-FO, MA, PS, MK, JO, SG, CL, TN, LB, SACU, EG, CA, GCC,
-CO, RS, AL, UA, PE, ME, BA
-
-exempt
-
-JP
-
-exempt
-
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-
-poitrines d’oies, fumées
-
-extraits et jus de viande de baleines, de poissons,
-de crustacés, de mollusques ou d’autres invertébrés
-aquatiques
-entièrement fabriqués à partir de poissons
 
 632.319
 
@@ -7472,8 +7489,26 @@ Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
+
+1603. 00 00
+
+1604. 11 00/
+1605. 69 00
+
+exempt
+exempt
+
+TR, IL, MX, KR, HK, CN
+FO, MA, PS, MK, JO, SG, CL, TN, LB, SACU, EG, CA, GCC,
+CO, RS, AL, UA, PE, ME, BA, CAS
+
+exempt
+
+JP
+
+exempt
 
 1701. 12 00
 13 00/14 00
@@ -7504,8 +7539,57 @@ exempt
 90 23
 90 24
 
+78
+
 exempt
 exempt
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+extraits et jus de viande de baleines, de poissons,
+de crustacés, de mollusques ou d’autres invertébrés
+aquatiques
+entièrement fabriqués à partir de poissons
+
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+22.— TR, IL, KR, SACU
+22.— TR, IL, MX, KR, SACU
+CN
+sucre cristallisé, non travaillé
+22.— TR, IL, MX, KR, SACU
+CN
+MX, SG, KR, SACU, CA, CO, RS, AL, UA, PE, HK, ME, BA,
+CAS, CN
+–.40 CN
+TR, IL, MA, PS, MK, JO, SG, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+CL
+non destiné à l’alimentation des animaux
+CN
+CN
+CN
+25.70 KR, SACU
+19.30 GCC, CO, PE
+18.70 KR, SACU
+12.10 GCC, CO, PE
+–.50 CN
+TR, IL, FO, MA, MX, JO, SG, CL, TN, KR, EG, CAS
+SACU, CA, PS, GCC, CO, RS, AL, MK, LB, UA, PE, HK, ME,
+non destiné à l’alimentation des animaux
+BA
+9.35 CN
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
 
 90 28
 1704. 10 10
@@ -7515,64 +7599,6 @@ em
 10 20
 
 em
-
-76
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-22.— TR, IL, KR, SACU
-22.— TR, IL, MX, KR, SACU
-CN
-22.— TR, IL, MX, KR, SACU
-CN
-MX, SG, KR, SACU, CA, CO, RS, AL, UA, PE, HK, ME, BA,
-CN
-–.40 CN
-TR, IL, MA, PS, MK, JO, SG, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-CL
-CN
-CN
-CN
-25.70 KR, SACU
-19.30 GCC, CO, PE
-18.70 KR, SACU
-12.10 GCC, CO, PE
-–.50 CN
-TR, IL, FO, MA, MX, JO, SG, CL, TN, KR, EG
-SACU, CA, PS, GCC, CO, RS, AL, MK, LB, UA, PE, HK, ME,
-BA
-9.35 CN
-18.70 SACU, GCC, CO, PE
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-41.— MX
-49.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-41.— MX
-48.— CN
-
-sucre cristallisé, non travaillé
-
-non destiné à l’alimentation des animaux
-
-non destiné à l’alimentation des animaux
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
-
-77
 
 10 30
 
@@ -7603,6 +7629,54 @@ em
 
 em
 
+79
+
+Taux normal moins
+
+18.70 SACU, GCC, CO, PE, CR
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+41.— MX
+49.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+41.— MX
+48.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+41.— MX
+47.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+53.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+58.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+53.— CN
+TR, IL
+KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+1.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+61.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+60.— CN
+
+Contingents tarifaires; dispositions particulières
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 90 43
 
 em
@@ -7614,54 +7688,6 @@ em
 90 60
 
 em
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Taux normal moins
-
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-41.— MX
-47.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-53.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-58.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-53.— CN
-TR, IL
-KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-1.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-61.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-60.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-58.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-66.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-53.— CN
-
-Contingents tarifaires; dispositions particulières
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 90 91
 
@@ -7699,6 +7725,52 @@ exempt
 
 exempt
 
+80
+
+Taux normal moins
+
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+58.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+66.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+53.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+62.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+53.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+57.— CN
+TR, IL, MX, SG, KR, SACU, CA, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+TR, IL, MX, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, KR, LB, SACU, EG, CA, PS, CL, JP, GCC, CO,
+RS, AL, MK, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+
+Contingents tarifaires; dispositions particulières
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 1806. 10 10/10 20
 
 em
@@ -7710,54 +7782,6 @@ em
 20 71/90 69
 
 em
-
-78
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Taux normal moins
-
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-62.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-53.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-57.— CN
-TR, IL, MX, SG, KR, SACU, CA, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-TR, IL, MX, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, KR, LB, SACU, EG, CA, PS, CL, JP, GCC, CO,
-RS, AL, MK, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-10.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA
-1.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-10.— CN
-
-Contingents tarifaires; dispositions particulières
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 1901. 10 11/10 19
 
@@ -7787,6 +7811,54 @@ em
 
 em
 
+81
+
+Taux normal moins
+
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+10.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS
+1.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+10.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+10.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+20.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+5.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+10.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+10.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+20.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+20.— CN
+
+Contingents tarifaires; dispositions particulières
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
+82
+
 90 11/90 19
 
 em
@@ -7802,56 +7874,6 @@ em
 90 32
 
 em
-
-79
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Taux normal moins
-
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-10.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-20.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-5.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-10.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-10.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-20.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-20.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-5.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-20.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-1.35 CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-
-Contingents tarifaires; dispositions particulières
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 90 33
 
@@ -7881,6 +7903,53 @@ em
 
 em
 
+Taux normal moins
+
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+5.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+20.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+1.35 CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+3.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+25.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+37.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+31.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+41.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+1.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+44.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+10.— CN
+
+Contingents tarifaires; dispositions particulières
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 90 89
 
 em
@@ -7895,58 +7964,7 @@ em
 
 90 99
 
-80
-
 exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Taux normal moins
-
-3.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-25.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-37.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-31.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-41.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-1.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-44.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-10.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-10.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-20.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-20.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-
-Contingents tarifaires; dispositions particulières
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 1902. 11 10/19 10
 
@@ -7973,6 +7991,55 @@ em
 
 em
 
+83
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+10.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+20.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+20.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+3.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+9.— CN
+IL, MA, JO, TN, CAS,
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA
+44.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+55.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+3.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CA
+44.— CN
+
+ne contenant pas plus de 20 % de saucisse, de saucisson, de viande, d’abats, de sang ou d’une combinaison
+de ces produits
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 1903. 00 00
 
 1.80
@@ -7986,56 +8053,6 @@ em
 
 18.—
 em
-
-81
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-3.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-9.— CN
-IL, MA, JO, TN,
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-44.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-55.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-3.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA, CA
-44.— CN
-IL, MA, JO, TN
-TR, KR, SACU, EG, SG, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-44.— CN
-IL, MA, JO, TN
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA
-4.— CN
-
-ne contenant pas plus de 20 % de saucisse, de saucisson, de viande, d’abats, de sang ou d’une combinaison
-de ces produits
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 20 00
 
@@ -8060,14 +8077,64 @@ exempt
 em
 
 1905. 10 10
-
-82
-
-em
-
 10 20/31 94
 
+84
+
 em
+em
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+IL, MA, JO, TN
+TR, KR, SACU, EG, SG, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+44.— CN
+IL, MA, JO, TN
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS
+4.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+44.— CN
+IL, MA, JO, TN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+5.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+50.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS,
+15.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+
+grains de céréales, concassés et préparés pour la fabrication de corn-flakes et produits similaires
+autres que grains de céréales, concassés et préparés
+pour la fabrication de corn-flakes et produits similaires
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
+85
 
 32 10
 
@@ -8080,60 +8147,6 @@ em
 40 10
 
 em
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-44.— CN
-IL, MA, JO, TN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-10.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-5.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-50.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA,
-15.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-60.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-27.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-60.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-27.— CN
-
-grains de céréales, concassés et préparés pour la fabrication de corn-flakes et produits similaires
-autres que grains de céréales, concassés et préparés
-pour la fabrication de corn-flakes et produits similaires
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
-
-83
 
 40 21/40 29
 
@@ -8167,6 +8180,52 @@ em
 
 em
 
+Taux normal moins
+
+60.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+27.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+60.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+27.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+60.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+1.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+15.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+31.— CN
+TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS
+5.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS
+20.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+
+Contingents tarifaires; dispositions particulières
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 90 82
 
 em
@@ -8178,54 +8237,6 @@ em
 90 84
 
 em
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Taux normal moins
-
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-60.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-1.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-15.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-31.— CN
-TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA
-5.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA
-20.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-27.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-47.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-84.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-60.— CN
-
-Contingents tarifaires; dispositions particulières
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 90 85
 
@@ -8263,37 +8274,40 @@ exempt
 exempt
 exempt
 exempt
-exempt
-exempt
 
-17.50
-exempt
-
-84
-
-Pays bénéficiaires (code ISO 2 ou sigle)
+86
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
+27.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-80.— CN
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+47.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+84.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 60.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+80.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+60.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 71.— CN
 TR, IL, MK, MX, JO, SG, CL, KR, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
+AL, UA, PE, HK, ME, BA, CAS, CN
 CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 CN
 CN
-CO, PE, CN
+CO, PE, CAS, CN
 SACU, EG, SG, TR, CA, PS, CL, GCC, RS, AL, MK, LB, UA,
 cœurs de palmier; ignames, patates douces et parties
 HK, ME, BA
@@ -8305,22 +8319,6 @@ IL, PS, JO
 olives
 TR, MA
 olives et câpres
-MK, SACU
-olives et câpres; champignons
-JP
-gingembre et échalotes
-25.— TR
-piments du genre Capsicum ou du genre Pimenta;
-champignons
-25.— MA, MX
-piments du genre Capsicum ou du genre Pimenta
-piments du genre Capsicum
-25.— IL, PS
-KR, RS
-piments du genre Capsicum ou du genre Pimenta
-CO, PE
-piments du genre Capsicum ou du genre Pimenta,
-olives, câpres et artichauts
 
 632.319
 
@@ -8328,31 +8326,96 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
-17.50
 exempt
-2002. 10 10
+exempt
+
 10 20
 90 10
 
 90 21
 90 29
 
-2.50
-exempt
-4.50
-exempt
-2.50
-exempt
-exempt
-4.50
-exempt
-
 2003. 10 00
 
+87
+
+MK, SACU
+JP
+25.— TR
+
+17.50
 exempt
+
+25.— MA, MX
+25.— IL, PS
+KR, RS
+CO, PE
+
+17.50
+
+BA
+
+exempt
+2002. 10 10
+
+2.50
+exempt
+4.50
+exempt
+2.50
+exempt
+exempt
+4.50
+exempt
+exempt
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+CN
+6.50 TR, IL, MA, MK
+JO, SACU, JP, CO, RS, AL, UA, PE, ME, BA
+CN
+11.50 TR, IL, MA, MK
+JO, SACU, JP, CO, RS, AL, UA, PE, ME, BA
+CN
+6.50 IL, MA
+JO
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, MK, MX, JO, SG, CL, KR, SACU, EG, CA, PS, JP,
+GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CAS, CN
+11.50 IL, MA, MX
+JO
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+MA, MK, MX, SG, CL, KR, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, ME, BA, CAS, CN
+
+olives et câpres; champignons
+gingembre et échalotes
+piments du genre Capsicum ou du genre Pimenta;
+champignons
+piments du genre Capsicum ou du genre Pimenta
+piments du genre Capsicum
+piments du genre Capsicum ou du genre Pimenta
+piments du genre Capsicum ou du genre Pimenta,
+olives, câpres et artichauts
+piments du genre Capsicum ou du genre Pimenta,
+champignons et olives
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
 
 90 10
 
@@ -8369,58 +8432,6 @@ em
 10 14
 
 em
-
-85
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-BA
-
-piments du genre Capsicum ou du genre Pimenta,
-champignons et olives
-
-Taux normal moins
-
-CN
-6.50 TR, IL, MA, MK
-JO, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-CN
-11.50 TR, IL, MA, MK
-JO, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-CN
-6.50 IL, MA
-JO
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
-TR, IL, MA, MK, MX, JO, SG, CL, KR, SACU, EG, CA, PS, JP,
-GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CN
-11.50 IL, MA, MX
-JO
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-MA, MK, MX, SG, CL, KR, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
-MX, CL, KR, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-MA, MK, MX, SG, CL, KR, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA
-10.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA
-10.— CN
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 10 92
 
@@ -8447,75 +8458,55 @@ exempt
 90 28
 90 39
 
-90 41
-
-32.50
-25.50
-
-90 42
-
-11.—
-20.60
-10.20
-exempt
-
-90 43
-
-exempt
-
-90 49
-
-86
-
 32.50
 34.—
 45.—
 
-45.50
+32.50
+25.50
 
-Pays bénéficiaires (code ISO 2 ou sigle)
+88
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
+MX, CL, KR, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+MA, MK, MX, SG, CL, KR, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, ME, BA, CAS, CN
 KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA
+MK, LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA
+MK, LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 8.40 MA, MX
 KR, SACU, JP, RS, AL, ME
 CO, PE
 CN
 TR, IL, MA, PS, JO, KR, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, CN
+PE, ME, CAS, CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, SACU, EG, CA,
-GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CN
-pois, haricots et oignons
+GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CAS, CN
 10.— MA, MK
+pois, haricots et oignons
 KR, JP, CO, RS, AL, PE, ME
 CN
 CN
-10.— MA
 pois, haricots et oignons
-pois, haricots et oignons; mélanges de tomates et
+10.— MA
 10.— MK
+pois, haricots et oignons; mélanges de tomates et
 poivrons «Ajvar»
 KR, JP, CO, RS, AL, PE, ME
 CN
-6.— TR, IL, MA, MX
-CL, SACU, JP, CO, RS, AL, PE, ME
-KR
-CN
-TR, IL, MA, PS, JO, KR, SACU, JP, GCC, CO, RS, AL, PE, ME,
-CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, SACU, EG, CA,
-GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CN
-pois, haricots et oignons
-14.— MA, MK
-KR, JP, CO, RS, AL, PE, ME
 
 632.319
 
@@ -8523,9 +8514,14 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
+90 41
+
+90 42
+90 43
+90 49
 90 69
 
 2005. 10 00
@@ -8538,59 +8534,77 @@ applicable
 60 10
 60 90
 
-87
+89
 
-Pays bénéficiaires (code ISO 2 ou sigle)
+Contingents tarifaires; dispositions particulières
 
-35.70
+Taux normal moins
 
+6.— TR, IL, MA, MX
+CL, SACU, JP, CO, RS, AL, PE, ME
+KR
 CN
-14.— MA
-14.— MK
-
-45.50
-35.70
+TR, IL, MA, PS, JO, KR, SACU, JP, GCC, CO, RS, AL, PE, ME,
+CAS, CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, SACU, EG, CA,
 exempt
-44.10
-em
-
+GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CAS, CN
+pois, haricots et oignons
+14.— MA, MK
+45.50
 KR, JP, CO, RS, AL, PE, ME
+35.70
+CN
+pois, haricots et oignons
+14.— MA
+pois, haricots et oignons; mélanges de tomates et
+14.— MK
+poivrons «Ajvar»
+45.50
+KR, JP, CO, RS, AL, PE, ME
+35.70
 CN
 CO
+exempt
+44.10
 CN
+em
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-10.— CN
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 CN
+10.—
+CN
+45.—
+45.—
 CN
 14.— MA, MK
+45.50
 CO, RS, AL, PE, ME, BA
+38.25
 CN
 14.— MA, MK, MX
+45.50
 KR, CO, RS, AL, PE, ME, BA
-CN
-PE
-CN
-6.— TR, IL, MA, MX
-CL, CO, RS, AL, ME, BA
-KR, SACU
-PE
-CN
-TR, IL, MA, PS, JO, CL, KR, LB, SACU, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, MX,
-CA, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-CO, PE
-CN
-
-45.—
-45.—
-45.50
-38.25
-45.50
 35.70
+CN
 15.50
+PE
+CN
 exempt
+6.— TR, IL, MA, MX
+11.—
+20.60
+10.20
+exempt
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
 
 70 10/70 90
 
@@ -8608,121 +8622,75 @@ exempt
 
 17.50
 exempt
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-pois, haricots et oignons
-pois, haricots et oignons; mélanges de tomates et
-poivrons «Ajvar»
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
+24.50
+exempt
 
 91 90
 99 11
 
-24.50
-exempt
-
 17.50
-
+17.50
+17.50
+10.—
 99 21
 99 39
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-CO, PE
-CN
-25.— TR, IL, PS, MK
-25.— MA
-25.— MX
-KR
-
-17.50
-17.50
-
-LB
-CO, BA
-
-10.—
-
-PE
 
 21.25
 45.—
 
-CN
-CN
-25.— TR, IL
-25.— MA
-25.— MK
-
-99 41
-
-17.50
-
-KR
-
 17.50
 17.50
 
-LB
-CO, BA
-
-10.—
-
-PE
-
-exempt
-21.25
-
-BA
-CN
-35.— TR, IL, PS, MK
-35.— MA
-35.— MX
-
-88
+90
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
+CL, CO, RS, AL, ME, BA
+KR, SACU
+PE
+CN
+TR, IL, MA, PS, JO, CL, KR, LB, SACU, JP, GCC, CO, RS, AL,
+UA, PE, ME, BA, CAS, CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, MX,
+CA, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+CO, PE
+CN
+CO, PE
+CN
+25.— TR, IL, PS, MK
 piments du genre Capsicum, câpres et artichauts
 piments du genre Capsicum ou du genre Pimenta,
+25.— MA
 câpres et artichauts (sans autres légumes)
+25.— MX
 piments du genre Capsicum ou du genre Pimenta
 piments du genre Capsicum ou du genre Pimenta,
+KR
 câpres et artichauts (sans autres légumes)
+LB
 piments du genre Capsicum ou du genre Pimenta
 piments du genre Capsicum ou du genre Pimenta,
+CO, BA
 câpres et artichauts
+PE
 piments du genre Capsicum ou du genre Pimenta,
 câpres et artichauts
+CN
+CN
 piments du genre Capsicum, câpres et artichauts
+25.— TR, IL
+25.— MA
 piments du genre Capsicum ou du genre Pimenta,
 câpres et artichauts (sans autres légumes)
+25.— MK
 mélanges de tomates et poivrons «Ajvar»; piments du
 genre Capsicum, câpres et artichauts
+KR
 piments du genre Capsicum ou du genre Pimenta,
 câpres et artichauts (sans autres légumes)
-piments du genre Capsicum ou du genre Pimenta
-piments du genre Capsicum ou du genre Pimenta,
-câpres et artichauts
-piments du genre Capsicum ou du genre Pimenta,
-câpres et artichauts
-mélanges de tomates et poivrons «Ajvar»
-piments du genre Capsicum, câpres et artichauts
-piments du genre Capsicum ou du genre Pimenta,
-câpres et artichauts (sans autres légumes)
+LB
 piments du genre Capsicum ou du genre Pimenta
 
 632.319
@@ -8731,14 +8699,32 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
 
-Pays bénéficiaires (code ISO 2 ou sigle)
+99 41
 
-Contingents tarifaires; dispositions particulières
+17.50
+
+CO, BA
+
+10.—
+
+PE
+
+exempt
+21.25
 
 24.50
 
+99 51
+99 69
+
+BA
+CN
+35.— TR, IL, PS, MK
+35.— MA
+35.— MX
 KR
 
 24.50
@@ -8758,30 +8744,15 @@ CN
 CN
 35.— TR, IL
 35.— MK
-
-piments du genre Capsicum ou du genre Pimenta,
-câpres et artichauts (sans autres légumes)
-piments du genre Capsicum ou du genre Pimenta
-piments du genre Capsicum ou du genre Pimenta,
-câpres et artichauts
-piments du genre Capsicum ou du genre Pimenta,
-câpres et artichauts
-
-applicable
-
-99 51
-99 69
-
-Taux normal moins
-
 35.— MA
+
 24.50
 
-2006. 00 10
-00 20
-00 80
+91
 
-89
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
 
 35.— MX
 KR
@@ -8796,24 +8767,22 @@ CO, BA
 
 PE
 
-exempt
-
-KR
-
-exempt
-29.75
-exempt
-exempt
-
-BA
-CN
-TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, JP, GCC, CO,
-RS, AL, UA, PE, ME, BA, CN
-22.50 MA
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
-9.— TR, IL
-
+piments du genre Capsicum ou du genre Pimenta,
+câpres et artichauts
+piments du genre Capsicum ou du genre Pimenta,
+câpres et artichauts
+mélanges de tomates et poivrons «Ajvar»
+piments du genre Capsicum, câpres et artichauts
+piments du genre Capsicum ou du genre Pimenta,
+câpres et artichauts (sans autres légumes)
+piments du genre Capsicum ou du genre Pimenta
+piments du genre Capsicum ou du genre Pimenta,
+câpres et artichauts (sans autres légumes)
+piments du genre Capsicum ou du genre Pimenta
+piments du genre Capsicum ou du genre Pimenta,
+câpres et artichauts
+piments du genre Capsicum ou du genre Pimenta,
+câpres et artichauts
 piments du genre Capsicum, câpres et artichauts
 mélanges de tomates et poivrons «Ajvar»; piments du
 genre Capsicum, câpres et artichauts
@@ -8827,11 +8796,6 @@ piments du genre Capsicum ou du genre Pimenta,
 câpres et artichauts
 piments du genre Capsicum ou du genre Pimenta,
 câpres et artichauts
-choux ou radis fermentés et assaisonnés («Kimchi»),
-conditionnés pour la vente au détail
-mélanges de tomates et poivrons «Ajvar»
-
-ananas
 
 632.319
 
@@ -8839,8 +8803,20 @@ Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
+
+exempt
+
+2006. 00 10
+00 20
+
+exempt
+29.75
+exempt
+exempt
+
+00 80
 
 2007. 10 00
 
@@ -8855,6 +8831,8 @@ exempt
 em
 em
 
+92
+
 91 10
 
 exempt
@@ -8866,6 +8844,65 @@ em
 99 11
 
 exempt
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+KR
+BA
+CN
+TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, JP, GCC, CO,
+RS, AL, UA, PE, ME, BA, CR, CN
+22.50 MA
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS, CN
+9.— TR, IL
+22.50 IL
+22.50 MA, MK
+JO, KR
+SACU, CO
+RS, AL
+SACU, CO
+PE
+CN
+TR, IL
+EG, CL, LB
+KR, SACU, SG, CA, PS, JP, GCC, CO, RS, AL, MK, UA, PE,
+HK, ME, BA, CAS
+EG, CL, LB
+10.— CN
+KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS, CN
+KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+TR, IL, PS, MK, JO, SG, CL, KR, LB, SACU, EG, CA, JP, GCC,
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+
+choux ou radis fermentés et assaisonnés («Kimchi»),
+conditionnés pour la vente au détail
+mélanges de tomates et poivrons «Ajvar»
+
+ananas
+agrumes
+autres que pommes et poires
+agrumes
+autres que pommes et poires
+ananas
+autres que pommes et poires
+d’ananas ou de fruits tropicaux
+de fruits tropicaux
+autres que de fruits tropicaux
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
 
 99 19
 
@@ -8880,75 +8917,10 @@ em
 99 29
 
 em
-exempt
-
-90
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-22.50 IL
-22.50 MA, MK
-JO, KR
-SACU, CO
-RS, AL
-SACU, CO
-PE
-CN
-TR, IL
-EG, CL, LB
-KR, SACU, SG, CA, PS, JP, GCC, CO, RS, AL, MK, UA, PE,
-HK, ME, BA
-EG, CL, LB
-10.— CN
-KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
-KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-10.— CN
-TR, IL, PS, MK, JO, SG, CL, KR, LB, SACU, EG, CA, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR
-
-agrumes
-autres que pommes et poires
-agrumes
-autres que pommes et poires
-ananas
-autres que pommes et poires
-d’ananas ou de fruits tropicaux
-de fruits tropicaux
-autres que de fruits tropicaux
-
-pâtes de châtaigne et de noisette, fruits de la passion,
-litchis et jackfruits
-
-JO, KR, LB, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, UA, PE, HK, ME, BA, CN
-TR, IL, MK, JO, SG, CL, LB, EG
-KR, SACU, CA, PS, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
-BA
-10.— CN
-IL, PS, KR, LB, SACU, EG, SG, CA, CL, JP, GCC, CO, RS, AL,
-MK, UA, PE, HK, ME, BA
-14.— CN
-TR
-ananas
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 2008. 11 10
 
+exempt
 em
 
 11 90
@@ -8965,15 +8937,8 @@ exempt
 20 00
 
 30 10
-30 90
-40 90
-50 10
-50 90
-70 10/70 90
-80 00
-91 00
 
-91
+93
 
 3.50
 exempt
@@ -8981,6 +8946,74 @@ exempt
 exempt
 5.50
 exempt
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+TR
+
+pâtes de châtaigne et de noisette, fruits de la passion,
+litchis et jackfruits
+
+JO, KR, LB, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MK, JO, SG, CL, LB, EG
+KR, SACU, CA, PS, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
+BA, CAS
+10.— CN
+IL, PS, KR, LB, SACU, EG, SG, CA, CL, JP, GCC, CO, RS, AL,
+MK, UA, PE, HK, ME, BA, CAS
+14.— CN
+TR
+ananas
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+44.— MX
+59.— CN
+TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
+UA, CAS, CN
+CA, PS, CO, RS, AL, PE, HK, ME, BA
+arachides grillées
+TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+noisettes, pistaches
+7.50 TR, IL, MA, MK
+7.50 MX
+CL, KR, LB, SACU, EG, JP, CO, RS, AL, PE, ME, BA
+CN
+10.— TR, IL, MA, MX
+UA
+MK, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, PE,
+ME, BA, CAS, CN
+12.50 IL, MA, MK, MX
+CL, KR, LB, SACU, EG, CO, RS, AL, UA, PE, ME, BA
+CN
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
+30 90
+40 90
+50 10
+50 90
+70 10/70 90
+80 00
+91 00
+93 10
+93 90
+
+97 11
+97 99
+
+99 11
+
 exempt
 22.80
 10.—
@@ -8991,65 +9024,6 @@ exempt
 19.50
 15.30
 exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-44.— MX
-59.— CN
-TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
-UA, CN
-CA, PS, CO, RS, AL, PE, HK, ME, BA
-arachides grillées
-TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
-noisettes, pistaches
-7.50 TR, IL, MA, MK
-7.50 MX
-CL, KR, LB, SACU, EG, JP, CO, RS, AL, PE, ME, BA
-CN
-10.— TR, IL, MA, MX
-UA
-MK, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, PE,
-ME, BA, CN
-12.50 IL, MA, MK, MX
-CL, KR, LB, SACU, EG, CO, RS, AL, UA, PE, ME, BA
-CN
-SACU, CO, PE, CN
-CN
-SACU, CO
-CN
-SACU, CO
-CN
-SACU, CO, PE, CN
-6.— MA, MK, MX
-KR, CO, RS, AL, PE
-CN
-TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
-
-93 10
-93 90
-
-97 11
-97 99
-
-99 11
-
 13.—
 10.80
 20.—
@@ -9061,36 +9035,28 @@ exempt
 exempt
 
 99 19
-
-99 96
-
 13.—
 exempt
 10.80
-exempt
 
-99 97
-
-99 98
-99 99
-2009. 11 10
-
-92
-
-20.—
-15.30
-exempt
-exempt
-69.30
-exempt
-exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
+94
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
+SACU, CO, PE, CN
+CN
+SACU, CO
+CN
+SACU, CO
+CN
+SACU, CO, PE, CN
+6.— MA, MK, MX
+KR, CO, RS, AL, PE
+CN
+TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 5.— MA, MK
 KR, CO, RS, AL, PE, ME, BA
 CN
@@ -9099,40 +9065,25 @@ CN
 KR, SACU, CO, RS, AL, PE, ME, BA
 CN
 TR, IL, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO,
-RS, AL, UA, PE, ME, BA, CN
+RS, AL, UA, PE, ME, BA, CAS, CN
 MA
 20.— TR, IL, MK
 20.— MA
 KR, SACU, CO, RS, AL, PE, ME, BA
 CN
 TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 5.— MA, MK
 6.— TR, IL
 KR, CO, RS, AL, PE, ME, BA
-SACU
+SACU, CR
 CN
-TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, ME, BA, CN
-6.— MA
-5.— MK
-KR, SACU, CO, RS, AL, PE, ME, BA
-CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-HK
-CN
-TR, IL, MA, PS, JO, SG, KR, JP, GCC, RS, AL, UA, ME, BA
-MX, CL, LB, SACU, EG, CO, PE, CN
 
 ne contenant pas de cœurs de palmiers
 ne contenant pas de cœurs de palmiers
 
 de bananes
 de bananes
-
-gingembre
-concentrés
 
 632.319
 
@@ -9140,15 +9091,31 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
+99 96
+
+exempt
+
+99 97
+
+99 98
+99 99
+2009. 11 10
 11 20
 
 12 10
 12 20
 19 30
 
+20.—
+15.30
+exempt
+exempt
+69.30
+exempt
+exempt
 35.—
 35.—
 exempt
@@ -9161,12 +9128,70 @@ exempt
 
 21 10
 21 20
-29 10
+
+95
 
 35.—
 35.—
 exempt
 exempt
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
+CO, RS, AL, UA, PE, ME, BA, CAS, CN
+6.— MA
+5.— MK
+KR, SACU, CO, RS, AL, PE, ME, BA, CR
+CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+HK
+CN
+TR, IL, MA, PS, JO, SG, KR, JP, GCC, RS, AL, UA, ME, BA,
+CAS
+MX, CL, LB, SACU, EG, CO, PE, CN
+14.— IL, MA, PS
+14.— MX
+JO, KR, UA
+LB, SACU, EG, CO, RS, AL, PE, ME, CAS
+BA, CN
+MX, LB, SACU, EG, JP, GCC, CO, RS, AL, PE, ME, BA, CAS,
+CN
+14.— MX
+LB, SACU, EG, CO, RS, AL, PE, ME, CAS
+BA, CN
+TR, IL, MA, PS, MX, JO, SG, CL KR, LB, SACU, EG, JP, GCC,
+CO, RS, AL, UA, PE, ME, BA, CAS, CN
+14.— IL, MA, PS
+14.— MX
+JO, KR
+LB, SACU, EG, CO, RS, AL, PE, ME, CAS
+BA, CN
+BA, CN
+14.— MX
+
+gingembre
+concentrés
+concentrés
+concentrés
+
+concentrés
+concentrés
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
+29 10
+
 35.—
 exempt
 exempt
@@ -9175,69 +9200,6 @@ exempt
 
 31 11
 31 19
-
-93
-
-35.—
-exempt
-exempt
-6.—
-exempt
-exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-14.— IL, MA, PS
-concentrés
-14.— MX
-JO, KR, UA
-concentrés
-LB, SACU, EG, CO, RS, AL, PE, ME
-BA, CN
-MX, LB, SACU, EG, JP, GCC, CO, RS, AL, PE, ME, BA, CN
-14.— MX
-LB, SACU, EG, CO, RS, AL, PE, ME
-BA, CN
-TR, IL, MA, PS, MX, JO, SG, CL KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, ME, BA, CN
-concentrés
-14.— IL, MA, PS
-14.— MX
-JO, KR
-concentrés
-LB, SACU, EG, CO, RS, AL, PE, ME
-BA, CN
-BA, CN
-14.— MX
-JO, KR, LB, SACU, EG, CO, RS, AL, PE, ME
-BA, CN
-TR, IL, MA, MX, JO, SG, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-concentrés
-14.— IL, MA
-14.— MX
-JO, KR, LB, SACU, EG, CO, RS, AL, PE, ME
-BA, CN
-MA, MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-14.— MX
-SACU, CO, RS, AL, ME
-PE
-jus de citron et jus de lime
-BA, CN
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 31 20
 39 11
@@ -9250,15 +9212,14 @@ applicable
 
 49 10
 
-49 20
+96
 
-50 00
-61 11
-61 22
-69 10
-
-94
-
+35.—
+exempt
+exempt
+6.—
+exempt
+exempt
 exempt
 exempt
 6.—
@@ -9270,28 +9231,33 @@ exempt
 7.—
 exempt
 3.—
-exempt
-7.—
-exempt
-4.—
-exempt
-27.—
-20.40
-40.—
-30.—
-50.—
-
-Pays bénéficiaires (code ISO 2 ou sigle)
+5.—
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
+JO, KR, LB, SACU, EG, CO, RS, AL, PE, ME, PA
+BA, CN
+TR, IL, MA, MX, JO, SG, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+concentrés
+14.— IL, MA
+14.— MX
+JO, KR, LB, SACU, EG, CO, RS, AL, PE, ME, PA
+BA, CN
+MA, MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+14.— MX
+SACU, CO, RS, AL, ME
+PE
+jus de citron et jus de lime
+BA, CN
 BA, CN
 TR, IL, MA, MX, CL, KR, LB, SACU, EG, CA, JP, GCC, CO,
-RS, AL, UA, PE, ME, BA, CN
+RS, AL, UA, PE, ME, BA, CAS, CN
 14.— TR, IL, MA, MX
-JO, KR, LB, SACU, EG, CA, CO, RS, AL, UA, ME
+JO, KR, LB, SACU, EG, CA, CO, RS, AL, UA, ME, CAS
 PE
 jus de citron et jus de lime
 BA, CN
@@ -9299,28 +9265,14 @@ BA, CN
 11.— TR, IL, MA
 UA
 MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL,
-PE, ME, BA, CN
+PE, ME, BA, CAS, CN
 28.— TR, IL, MA
 UA
 MX, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, PE,
-ME, BA, CN
+ME, BA, CAS, CN
 11.— TR, IL, MA
 UA
-MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL,
-PE, ME, BA, CN
-28.— TR, IL, MA
-UA
-MX, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, PE,
-ME, BA, CN
-10.— IL, MA, MK
-JO
-MX, KR, LB, SACU, EG, CO, RS, AL, UA, PE, ME, BA, CN
-BA
-CN
-BA
-CN
-TR, IL, MA, PS, MK, CL, KR, LB, SACU, EG, CO, RS, AL, UA,
-PE, ME, CN
+CR
 
 632.319
 
@@ -9328,9 +9280,16 @@ O sur le libre-échange 2
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
+exempt
+49 20
+
+50 00
+61 11
+61 22
+69 10
 71 11
 71 21
 79 10
@@ -9339,6 +9298,18 @@ applicable
 81 20
 89 10
 
+97
+
+7.—
+10.—
+exempt
+4.—
+exempt
+27.—
+20.40
+40.—
+30.—
+50.—
 exempt
 18.—
 30.—
@@ -9349,15 +9320,61 @@ exempt
 10.—
 45.50
 47.60
+10.—
+exempt
+8.40
+
+Taux normal moins
+
+MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL,
+PE, ME, BA, PA, CN
+28.— TR, IL, MA
+UA
+CR
+MX, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, PE,
+ME, BA, PA, CN
+10.— IL, MA, MK
+JO
+MX, KR, LB, SACU, EG, CO, RS, AL, UA, PE, ME, BA, CN
+BA
+CN
+BA
+CN
+TR, IL, MA, PS, MK, CL, KR, LB, SACU, EG, CO, RS, AL, UA,
+PE, ME, CAS, CN
+BA
+CN
+CN
+CN
+5.60 MK, MX
+LB, EG
+CO, PE
+RS, AL, UA, ME, BA
+CN
+14.— MK, MX
+LB, EG, CO, RS, AL, PE, ME, BA
+CN
+4.— MA, MK, MX
+KR, LB, SACU, EG, JP, CO, RS, AL, UA, PE, ME, CAS
+BA
+CN
+
+Contingents tarifaires; dispositions particulières
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
 
 89 21
 89 31
 89 41
 89 81
 
-10.—
-exempt
-8.40
 18.—
 30.—
 50.—
@@ -9378,61 +9395,6 @@ exempt
 89 99
 
 exempt
-45.50
-
-95
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-BA
-CN
-CN
-CN
-5.60 MK, MX
-LB, EG
-CO, PE
-RS, AL, UA, ME, BA
-CN
-14.— MK, MX
-LB, EG, CO, RS, AL, PE, ME, BA
-CN
-4.— MA, MK, MX
-KR, LB, SACU, EG, JP, CO, RS, AL, UA, PE, ME
-BA
-CN
-CN
-CN
-CN
-TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, ME, BA, CN
-TR, IL, MA, SACU
-5.60 MK, MX
-LB, EG
-CO, PE
-RS, AL, UA, ME, BA
-CN
-TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, ME, BA, CN
-TR, IL, MA, SACU
-14.— MK, MX
-LB, EG, CO, RS, AL, PE, ME, BA
-
-de dattes
-
-de dattes
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 90 11
 90 29
@@ -9443,13 +9405,9 @@ applicable
 90 61
 90 69
 
-90 71
-90 81
-90 98
-90 99
+98
 
-2101. 11 00
-
+45.50
 exempt
 47.60
 16.—
@@ -9464,7 +9422,72 @@ exempt
 exempt
 exempt
 exempt
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+CN
+CN
+CN
+TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
+CO, RS, AL, UA, PE, ME, BA, CAS, CN
+TR, IL, MA, SACU
+5.60 MK, MX
+LB, EG
+CO, PE
+RS, AL, UA, ME, BA
+CN
+TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
+CO, RS, AL, UA, PE, ME, BA, CAS, CN
+TR, IL, MA, SACU
+14.— MK, MX
+LB, EG, CO, RS, AL, PE, ME, BA, PA
+RS
+CN
+4.— MA, MK
+KR, LB, SACU, EG, RS, AL, UA, ME, BA, CAS, CN
+CO, PE
+4.— MA, MK, MX
+KR, LB, SACU, EG, JP, CO, RS, AL, PE, ME, CAS
+BA, CN
+CN
+CN
+CN
+CN
+TR, IL, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO,
+RS, AL, UA, PE, ME, BA, CAS, CN
+TR, IL
+MX, KR, LB, CO, RS, AL, ME, EG, BA
+SACU
+
+de dattes
+
+de dattes
+de framboises ou de cerises acides (griottes)
+
+à base d’ananas
+de dattes
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 exempt
+90 71
+90 81
+90 98
+90 99
+
+2101. 11 00
+
+99
+
 5.60
 35.—
 63.—
@@ -9475,71 +9498,10 @@ exempt
 exempt
 14.40
 exempt
-150.—
-
-96
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-RS
-CN
-4.— MA, MK
-KR, LB, SACU, EG, RS, AL, UA, ME, BA, CN
-CO, PE
-4.— MA, MK, MX
-KR, LB, SACU, EG, JP, CO, RS, AL, PE, ME
-BA, CN
-CN
-CN
-CN
-CN
-TR, IL, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO,
-RS, AL, UA, PE, ME, BA, CN
-TR, IL
-MX, KR, LB, CO, RS, AL, ME, EG, BA
-SACU
-PE
-5.60 MK
-CN
-CN
-CN
-TR, IL, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO,
-RS, AL, UA, PE, ME, BA, CN
-TR, IL
-MX, KR, LB, CO, RS, AL, ME, EG, BA
-SACU
-PE
-14.— MK
-CN
-TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-IL
-
-de framboises ou de cerises acides (griottes)
-
-à base d’ananas
-de dattes
-ne contenant pas de jus de raisin ni de jus de fraises
-
-à base d’ananas
-de dattes
-ne contenant pas de jus de raisin ni de jus de fraises
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 12 11
 
+150.—
 150.—
 em
 
@@ -9561,6 +9523,60 @@ exempt
 exempt
 em
 
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+PE
+5.60 MK
+CN
+CN
+CN
+TR, IL, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO,
+RS, AL, UA, PE, ME, BA, CAS, CN
+TR, IL
+MX, KR, LB, CO, RS, AL, ME, EG, BA
+SACU
+PE
+14.— MK
+CN
+TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+IL
+IL
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS
+44.— CN
+TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+IL
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+44.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL
+KR, SACU, EG, CA, PS, JP, GCC, CO, RS, AL, MK, LB, UA,
+PE, HK, ME, BA, CAS
+44.— CN
+
+ne contenant pas de jus de raisin ni de jus de fraises
+
+à base d’ananas
+de dattes
+ne contenant pas de jus de raisin ni de jus de fraises
+
+CL maximum 127.50
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 20 19
 
 exempt
@@ -9580,62 +9596,10 @@ exempt
 
 2102. 10 91
 10 99
-20 11
-
-97
 
 exempt
 
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-IL
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-CL maximum 127.50
-MK, LB, UA, PE, HK, ME, BA
-44.— CN
-TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-IL
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-44.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL
-KR, SACU, EG, CA, PS, JP, GCC, CO, RS, AL, MK, LB, UA,
-PE, HK, ME, BA
-44.— CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-44.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-IL, MA, JO, TN
-autres que chicorée torréfiée et ses extraits, essences et
-concentrés
-10.— TR, IL
-TR, IL, MK, MX, SG, CL, KR, SACU, EG, CA, PS, GCC, CO,
-RS, AL, LB, UA, PE, HK, ME, BA, CN
-levures naturelles, mortes
-6.— TR, IL
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
-
+20 11
 20 19
 
 exempt
@@ -9667,6 +9631,58 @@ exempt
 exempt
 exempt
 
+100
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+44.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+IL, MA, JO, TN
+autres que chicorée torréfiée et ses extraits, essences et
+concentrés
+10.— TR, IL
+TR, IL, MK, MX, SG, CL, KR, SACU, EG, CA, PS, GCC, CO,
+RS, AL, LB, UA, PE, HK, ME, BA, CAS, CN
+levures naturelles, mortes
+6.— TR, IL
+TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+IL, MA, JO, TN
+levures naturelles, mortes
+TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, MX, CL, KR, SACU, EG, SG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+5.— TR, IL, JP
+TR, IL, MK, SG, CL, KR, LB, SACU, EG, CA, PS, JP, GCC, CO,
+RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
+CA, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+JP
+autres que le chutney de mangue liquide
+TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 20 00
 
 exempt
@@ -9688,58 +9704,9 @@ exempt
 
 exempt
 
-98
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-IL, MA, JO, TN
-levures naturelles, mortes
-TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-TR, MX, CL, KR, SACU, EG, SG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-5.— TR, IL, JP
-TR, IL, MK, SG, CL, KR, LB, SACU, EG, CA, PS, JP, GCC, CO,
-RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
-CA, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-JP
-autres que le chutney de mangue liquide
-TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-MX, LB
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, UA, PE, HK, ME, BA
-2.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-10.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-72.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 90 21/90 23
+
+101
 
 em
 em
@@ -9766,6 +9733,53 @@ exempt
 
 em
 
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+MX, LB
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, UA, PE, HK, ME, BA, CAS
+2.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+10.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+72.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+IL, MA, JO, CL, TN, JP, CAS
+KR, SACU, EG, SG, TR, CA, PS, GCC, CO, RS, AL, MK, LB,
+autres que les sirops de sucre additionnés de colorants
+UA, PE, HK, ME, BA
+ou aromatisés
+120.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+IL, MA, JO, TN
+TR, KR, LB, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, UA, PE, HK, ME, BA, CAS, CN
+IL, MA, JO, TN, JP
+TR, MX, KR, LB, SACU, EG, SG, CA, PS, CL, GCC, CO, RS,
+AL, MK, UA, PE, HK, ME, BA, CAS, CN
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS
+44.— CN
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 90 60/90 76
 
 em
@@ -9790,58 +9804,6 @@ exempt
 90 00
 
 exempt
-
-99
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-IL, MA, JO, CL, TN, JP
-KR, SACU, EG, SG, TR, CA, PS, GCC, CO, RS, AL, MK, LB,
-autres que les sirops de sucre additionnés de colorants
-UA, PE, HK, ME, BA
-ou aromatisés
-120.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-IL, MA, JO, TN
-TR, KR, LB, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, UA, PE, HK, ME, BA, CN
-IL, MA, JO, TN, JP
-TR, MX, KR, LB, SACU, EG, SG, CA, PS, CL, GCC, CO, RS,
-AL, MK, UA, PE, HK, ME, BA, CN
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA
-44.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-44.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-44.— CN
-TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, MK, MX, SG, KR, LB, SACU, EG, CA, PS, CL,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, MX, KR, LB, SACU, EG, SG, CA, PS, CL, JP,
-GCC, CO, RS, AL, MK, UA, PE, HK, ME, BA, CN
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 2202. 10 00
 
@@ -9874,8 +9836,55 @@ exempt
 2203. 00 10
 
 6.—
-exempt
 
+102
+
+Taux normal moins
+
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+44.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+44.— CN
+TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, MK, MX, SG, KR, LB, SACU, EG, CA, PS, CL,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, MX, KR, LB, SACU, EG, SG, CA, PS, CL, JP,
+GCC, CO, RS, AL, MK, UA, PE, HK, ME, BA, CAS, CN
+IL, MA, JO, TN
+TR, MX, KR, SACU, EG, SG, CA, PS, CL, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+CN
+CN
+CN
+CN
+CN
+CN
+CN
+CN
+CN
+IL, MA, JO, TN
+TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+IL, MA, TN
+
+Contingents tarifaires; dispositions particulières
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
+exempt
 00 20
 
 3.50
@@ -9894,60 +9903,6 @@ exempt
 2204. 10 00
 21 50
 
-100
-
-65.—
-72.80
-7.50
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Taux normal moins
-
-IL, MA, JO, TN
-TR, MX, KR, SACU, EG, SG, CA, PS, CL, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-CN
-CN
-CN
-CN
-CN
-CN
-CN
-CN
-CN
-IL, MA, JO, TN
-TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-IL, MA, TN
-TR, MX, FO, KR, SACU SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-IL, MA, TN
-TR, MX, FO, KR, SACU SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-IL, MA, TN
-TR, MX, FO, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-IL, MA, TN
-TR, MX, FO, KR, SACU SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-26.— TR, IL, MA, MK
-TN, KR, SACU, CA, JP, CO, RS, AL, PE, ME, BA
-CN
-17.50 IL, MA, MK
-TN, KR, CA, JP, CO, PE, BA
-
-Contingents tarifaires; dispositions particulières
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 29 41/29 42
 29 50
 
@@ -9955,6 +9910,11 @@ applicable
 2205. 10 10/90 20
 2206. 00 20
 
+103
+
+65.—
+72.80
+7.50
 exempt
 20.—
 exempt
@@ -9965,19 +9925,68 @@ exempt
 20.40
 exempt
 exempt
+28.—
+44.80
+
+Taux normal moins
+
+TR, MX, FO, KR, SACU SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+IL, MA, TN
+TR, MX, FO, KR, SACU SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+IL, MA, TN
+TR, MX, FO, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+IL, MA, TN
+TR, MX, FO, KR, SACU SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+26.— TR, IL, MA, MK
+TN, KR, SACU, CA, JP, CO, RS, AL, PE, ME, BA
+CN
+17.50 IL, MA, MK
+TN, KR, CA, JP, CO, PE, BA
+SACU, RS, ME
+CN
+SACU, ME
+15.00 TR, IL
+17.50 MA, MK
+UA
+CO, AL, PE, BA
+TN, KR, CA, JP
+SACU, RS, ME
+CN
+KR, SACU, JP, CO, PE, CN
+TR, IL, MA, PS, MK, MX, SG, CL, TN, KR, LB, SACU, CA, JP,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+JP
+CN
+
+Contingents tarifaires; dispositions particulières
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
 
 00 90
 
-28.—
-44.80
 exempt
+
+KR
 
 2207. 10 00
-20 00
 
 exempt
 exempt
 exempt
+
+20 00
+
 exempt
 
 2208. 20 11
@@ -9995,56 +10004,6 @@ exempt
 20 29
 
 exempt
-
-101
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-SACU, RS, ME
-CN
-SACU, ME
-15.00 TR, IL
-17.50 MA, MK
-UA
-CO, AL, PE, BA
-TN, KR, CA, JP
-SACU, RS, ME
-CN
-KR, SACU, JP, CO, PE, CN
-TR, IL, MA, PS, MK, MX, SG, CL, TN, KR, LB, SACU, CA, JP,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-JP
-CN
-KR
-boissons fermentées à base de riz: «Cheong ju»,
-«Yak ju», «Tak ju», «Makkoli»
-JP
-vin de riz (saké)
-CN
-IL, MA, MX, SG, CL, TR, SACU, CA, JP, RS, AL, UA, BA, CN
-IL, MA, MX, SG, CL, TR, KR, SACU, CA, PS, JP, GCC, CO,
-RS, AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, CL, KR, LB, SACU, SG, CA, PS, JP, GCC, CO, RS, AL,
-MK, UA, PE, HK, ME, BA, CN
-TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
-TR, CL, KR, LB, SACU, SG, CA, PS, JP, GCC, CO, RS, AL,
-MK, UA, PE, HK, ME, BA, CN
-TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 30 10/30 20
 
@@ -10075,6 +10034,57 @@ exempt
 exempt
 exempt
 
+JP
+CN
+IL, MA, MX, SG, CL, TR, SACU, CA, JP, RS, AL, UA, BA,
+CAS, CN
+IL, MA, MX, SG, CL, TR, KR, SACU, CA, PS, JP, GCC, CO,
+RS, AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, CL, KR, LB, SACU, SG, CA, PS, JP, GCC, CO, RS, AL,
+MK, UA, PE, HK, ME, BA, CAS, CN
+TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS, CN
+TR, CL, KR, LB, SACU, SG, CA, PS, JP, GCC, CO, RS, AL,
+MK, UA, PE, HK, ME, BA, CAS, CN
+TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS, CN
+TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS, CN
+TR, MX, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS, CN
+TR, CL, KR, SACU, SG, CA, PS, JP, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS, CN
+TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS, CN
+TR, SG, CL, KR, LB, SACU, CA, PS, JP, GCC, CO, RS, AL,
+MK, UA, PE, HK, ME, BA, CAS, CN
+IL, MA, TN
+TR, MX, CL, KR, SACU, SG, CA, PS, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+
+104
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+boissons fermentées à base de riz: «Cheong ju»,
+«Yak ju», «Tak ju», «Makkoli»
+vin de riz (saké)
+
+sucrées ou contenant des œufs
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 90 10
 
 exempt
@@ -10102,68 +10112,10 @@ exempt
 
 exempt
 exempt
-exempt
-
-102
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
-TR, MX, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
-TR, CL, KR, SACU, SG, CA, PS, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
-TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
-TR, SG, CL, KR, LB, SACU, CA, PS, JP, GCC, CO, RS, AL,
-MK, UA, PE, HK, ME, BA, CN
-IL, MA, TN
-TR, MX, CL, KR, SACU, SG, CA, PS, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-MX, SG, CL, TR, KR, LB, SACU, CA, PS, JP, GCC, CO, RS,
-AL, MK, UA, PE, HK, ME, BA, CN
-TR, MX, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-TR, MX, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-CN
-TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
-IL, MA, SG, TN
-
-sucrées ou contenant des œufs
-
-Taux normal moins
-
-TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, JO, TN, LB, CA, UA
-MX, SG, CL, KR, SACU, GCC, CO, RS, AL, PE, HK, ME, BA,
-CN
-JP
-
-boissons distillées, édulcorées, même aromatisées:
-sucrées ou contenant des œufs
-
-de baleines
-entièrement fabriqués à partir de poissons
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 20 90
 
+exempt
 exempt
 
 2302. 10 90
@@ -10189,6 +10141,58 @@ exempt
 50 90
 
 exempt
+
+105
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+MX, SG, CL, TR, KR, LB, SACU, CA, PS, JP, GCC, CO, RS,
+AL, MK, UA, PE, HK, ME, BA, CAS, CN
+TR, MX, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, MX, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+CN
+TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS, CN
+IL, MA, SG, TN
+TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, JO, TN, LB, CA, UA, CR
+MX, SG, CL, KR, SACU, GCC, CO, RS, AL, PE, HK, ME, BA,
+PA, CN
+JP
+FO, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA, JP,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, KR, SACU, CA, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+CN
+TR, IL, MX, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
+BA, CAS, CN
+CN
+TR, IL, MX, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
+BA, CAS, CN
+TR, IL, MX, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
+BA, CAS, CN
+TR, IL, MX, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
+BA, CAS, CN
+
+boissons distillées, édulcorées, même aromatisées:
+sucrées ou contenant des œufs
+
+de baleines
+entièrement fabriqués à partir de poissons
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
 
 2303. 10 90
 
@@ -10222,54 +10226,6 @@ exempt
 
 exempt
 
-103
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Taux normal moins
-
-FO, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA, JP,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, MX, KR, SACU, CA, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-CN
-TR, IL, MX, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
-BA, CN
-CN
-TR, IL, MX, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
-BA, CN
-TR, IL, MX, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
-BA, CN
-TR, IL, MX, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
-BA, CN
-MX, SG, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
-CN
-MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
-BA, CN
-MX, SG, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
-CN
-TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-
-Contingents tarifaires; dispositions particulières
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 41 90
 
 exempt
@@ -10299,15 +10255,62 @@ exempt
 exempt
 
 2308. 00 90
+
+exempt
+
+106
+
+Taux normal moins
+
+MX, SG, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
+CN
+MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
+BA, CN
+MX, SG, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
+CN
+TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+MX, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
+CN
+MX, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA, CN
+
+Contingents tarifaires; dispositions particulières
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 2309. 10 10
-
-exempt
-exempt
-4.70
-
 10 21
 10 29
 
+exempt
+4.70
 6.40
 10.20
 exempt
@@ -10326,65 +10329,9 @@ exempt
 exempt
 exempt
 
-10 91
-10 99
-
-exempt
-
-104
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-MX, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
-CN
-MX, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA, CN
-CA
-CN
-7.50 TR, IL
-SACU
-CN
-CA
-contingent tarifaire annuel de 1000 t
-7.50 TR, IL
-CN
-CN
-SACU
-CN
-IL, FO, MX, SG, KR, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-MX, SG, KR, JP, CN
-MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-solubles de poissons
-GCC, RS, AL, UA, HK, ME
-JP, CO, PE, BA, CN
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 90 82
 
+exempt
 exempt
 
 90 90
@@ -10412,6 +10359,58 @@ exempt
 
 exempt
 
+10 91
+10 99
+
+107
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+CA
+CN
+7.50 TR, IL
+SACU
+CN
+CA
+contingent tarifaire annuel de 1000 t
+7.50 TR, IL
+CN
+CN
+SACU
+CN
+IL, FO, MX, SG, KR, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CN
+MX, SG, KR, JP, CN
+MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+solubles de poissons
+GCC, RS, AL, UA, HK, ME, CAS
+JP, CO, PE, BA, CN
+CO
+12.— PE
+MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
+BA, CN
+TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CAS, CN
+CN
+TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+CN
+290.— MX
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 20 10
 
 20 20
@@ -10420,8 +10419,9 @@ exempt
 2403. 11 00/19 00
 91 00
 99 10
-
-105
+99 20
+99 30
+99 40
 
 1155.—
 1156.—
@@ -10440,60 +10440,6 @@ exempt
 51.—
 exempt
 884.—
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-CO
-12.— PE
-MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
-BA, CN
-TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-CN
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
-CN
-TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-CN
-290.— MX
-CO
-CN
-PE
-SACU
-beedies
-JP
-CO, PE
-CN
-SACU
-beedies
-JP
-CO, PE
-CN
-CN
-CN
-KR, SACU, JP, GCC, CO, PE
-CN
-KR, SACU, JP, GCC, CO, PE
-CN
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
-
-99 20
-99 30
-99 40
-
 exempt
 exempt
 exempt
@@ -10503,8 +10449,6 @@ exempt
 2904. 90 90
 2905. 11 10/42 00
 
-497.70
-exempt
 exempt
 
 43 00/45 00
@@ -10515,6 +10459,57 @@ exempt
 
 exempt
 
+108
+
+497.70
+exempt
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
+
+CO, CR
+CN
+PE
+SACU
+beedies
+JP
+CO, PE, CR
+CN
+SACU
+beedies
+JP
+CO, PE, CR
+CN
+CN
+CN
+KR, SACU, JP, GCC, CO, PE
+CN
+KR, SACU, JP, GCC, CO, PE
+CN
+KR, SACU, JP, GCC, CO, PE, CN
+SG, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CN
+CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
 2906. 11 10/
 3215. 90 00
 3301. 12 00/
@@ -10522,17 +10517,20 @@ exempt
 3302. 90 00/
 3407. 00 00
 3501. 10 10
-
-exempt
-
 10 90
 90 11
 90 19
 90 91
 90 99
+3502. 11 10
+11 90
+19 10
+19 90
+20 00
 
-106
+109
 
+exempt
 exempt
 exempt
 exempt
@@ -10546,88 +10544,61 @@ em
 15.—
 exempt
 em
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Taux normal moins
-
-KR, SACU, JP, GCC, CO, PE, CN
-SG, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
-CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-SACU, JP
-CN
-JP
-IL, FO, MA, JO
-SACU, JP
-CN
-JP
-CN
-IL, FO, MA, JO
-JP
-JP
+175.—
+exempt
+exempt
+exempt
 
 Contingents tarifaires; dispositions particulières
 
+Taux normal moins
+
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+SACU, JP
+CN
+JP
+IL, FO, MA, JO
+SACU, JP
+CN
+JP
+CN
+IL, FO, MA, JO
+JP
+JP
+80.— IL, FO, MA, JO
+impropre ou rendue impropre à la consommation
+humaine
+SACU
+80.— IL, FO, MA, JO
+impropre ou rendue impropre à la consommation
+humaine
+IL, FO, MA, JO
+impropre ou rendue impropre à la consommation
+humaine
+SACU
+80.— IL, FO, MA, JO
+impropre ou rendue impropre à la consommation
+humaine
+TR, IL, FO, MA, JO
+impropre ou rendue impropre à la consommation
+humaine
+
 632.319
 
-O sur le libre-échange 2
+Tarifs douaniers
 
 No du tarif
 
-Taux préférentiel
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
-3502. 11 10
-11 90
-19 10
-19 90
-20 00
-
+exempt
 90 00
-
-80.— IL, FO, MA, JO
-175.—
-
-SACU
-80.— IL, FO, MA, JO
-
-exempt
-
-IL, FO, MA, JO
-
-exempt
-
-SACU
-80.— IL, FO, MA, JO
-
-exempt
-
-TR, IL, FO, MA, JO
-
-exempt
-
-CL, TN, KR, LB, SACU, SG, CA, PS, JP, GCC, CO, RS, AL,
-MK, UA, PE, HK, ME, BA
-CN
-TR, IL, FO, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-CN
 
 1.60
 exempt
@@ -10656,46 +10627,6 @@ exempt
 
 exempt
 
-107
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-IL, FO, MA, MK, JO, TN, LB, SACU, JP, CO, PE, CN
-TR, IL, FO, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, KR, SACU, EG, SG, CA, CL, JP, GCC, CO,
-RS, AL, MK, LB, UA, PE, HK, ME, MX, BA
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-
-impropre ou rendue impropre à la consommation
-humaine
-impropre ou rendue impropre à la consommation
-humaine
-impropre ou rendue impropre à la consommation
-humaine
-impropre ou rendue impropre à la consommation
-humaine
-impropre ou rendue impropre à la consommation
-humaine
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 3507. 10 10/
 3808. 99 00
 3809. 10 10
@@ -10714,10 +10645,53 @@ exempt
 
 exempt
 
-exempt
+110
 
 exempt
 
+Taux normal moins
+
+CL, TN, KR, LB, SACU, SG, CA, PS, JP, GCC, CO, RS, AL,
+MK, UA, PE, HK, ME, BA, CAS
+CN
+TR, IL, FO, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+IL, FO, MA, MK, JO, TN, LB, SACU, JP, CO, PE, CN
+TR, IL, FO, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, KR, SACU, EG, SG, CA, CL, JP, GCC, CO,
+RS, AL, MK, LB, UA, PE, HK, ME, MX, BA, CAS
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+4.50 IL, FO, MA
+TR, IL, FO, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+1.— IL
+1.— TR, IL
+
+Contingents tarifaires; dispositions particulières
+
+632.319
+
+O sur le libre-échange 2
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
+exempt
 12 10
 12 90
 
@@ -10740,8 +10714,6 @@ exempt
 
 exempt
 
-108
-
 10 90/50 00
 
 exempt
@@ -10753,53 +10725,6 @@ exempt
 71 00/90 19
 
 exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Taux normal moins
-
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-4.50 IL, FO, MA
-TR, IL, FO, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-1.— IL
-1.— TR, IL
-MK, JO, SG, CL, TN, KR, LB, SACU, CA, PS, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
-–.50 IL
-TR, IL, MK, JO, SG, CL, TN, KR, LB, SACU, CA, PS, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, SACU, CA,
-JP, GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CN
-–.50 IL
-TR, IL, MK, JO, SG, CL, TN, KR, LB, SACU, CA, PS, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, MK, JO, SG, CL, TN, KR, LB, SACU, CA, PS, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, KR, SACU, EG, SG, CA, CL, JP, GCC, CO,
-RS, AL, MK, LB, UA, PE, HK, ME, MX, BA
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-
-Contingents tarifaires; dispositions particulières
-
-632.319
-
-O sur le libre-échange 2
-
-No du tarif
-
-Taux préférentiel
-applicable
 
 90 30
 
@@ -10820,6 +10745,52 @@ exempt
 90 10
 
 exempt
+
+111
+
+Taux normal moins
+
+MK, JO, SG, CL, TN, KR, LB, SACU, CA, PS, JP, GCC, CO, RS,
+AL, UA, PE, HK, ME, BA, CAS, CN
+–.50 IL
+TR, IL, MK, JO, SG, CL, TN, KR, LB, SACU, CA, PS, JP, GCC,
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, SACU, CA,
+JP, GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CAS, CN
+–.50 IL
+TR, IL, MK, JO, SG, CL, TN, KR, LB, SACU, CA, PS, JP, GCC,
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MK, JO, SG, CL, TN, KR, LB, SACU, CA, PS, JP, GCC,
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, KR, SACU, EG, SG, CA, CL, JP, GCC, CO,
+RS, AL, MK, LB, UA, PE, HK, ME, MX, BA, CAS
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, KR, SACU, EG, SG, CA, CL, JP, GCC, CO,
+RS, AL, MK, LB, UA, PE, HK, ME, MX, BA, CAS
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, KR, SACU, EG, CA,
+JP, GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CAS
+
+Contingents tarifaires; dispositions particulières
+
+632.319
+
+Tarifs douaniers
+
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
 
 90 90
 
@@ -10844,60 +10815,6 @@ exempt
 4501. 10 00/90 90
 4502. 00 00/
 4911. 99 00
-
-109
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
-
-Taux normal moins
-
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, KR, SACU, EG, SG, CA, CL, JP, GCC, CO,
-RS, AL, MK, LB, UA, PE, HK, ME, MX, BA
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, KR, SACU, EG, CA,
-JP, GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-
-Contingents tarifaires; dispositions particulières
-
-632.319
-
-Tarifs douaniers
-
-No du tarif
-
-Taux préférentiel
-applicable
-
 5001. 00 00/
 5003. 00 00
 5004. 00 10/
@@ -10908,14 +10825,8 @@ applicable
 5113. 00 00
 5201. 00 10/
 5203. 00 00
-5204. 11 00/
-5212. 25 00
-5301. 10 00/
-5302. 90 00
-5303. 10 00/
-9706. 00 00
 
-110
+112
 
 exempt
 exempt
@@ -10925,27 +10836,40 @@ exempt
 exempt
 exempt
 exempt
-
-Pays bénéficiaires (code ISO 2 ou sigle)
+exempt
+exempt
+exempt
 
 Taux normal moins
 
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 
 Contingents tarifaires; dispositions particulières
 
@@ -10953,7 +10877,40 @@ Contingents tarifaires; dispositions particulières
 
 O sur le libre-échange 2
 
-Annexe 383
+No du tarif
+
+Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
+applicable
+
+5204. 11 00/
+5212. 25 00
+5301. 10 00/
+5302. 90 00
+5303. 10 00/
+9706. 00 00
+
+113
+
+exempt
+exempt
+exempt
+
+Taux normal moins
+
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+
+Contingents tarifaires; dispositions particulières
+
+632.319
+
+Tarifs douaniers
+
+Annexe 384
 (art. 1, let. b)
 
 Droits de douane à l’importation additionnels: marchandises, taux et pays bénéficiaires
@@ -10981,9 +10938,10 @@ anwend- Normalanbarer satz minus
 90 99
 0705. 11 11
 11 18
-83
+0802. 21 90
+84
 
-111
+114
 
 exempt
 exempt
@@ -10998,6 +10956,7 @@ exempt
 exempt
 3.50
 3.50
+exempt
 
 3.00 CO, PE
 CO, PE
@@ -11013,6 +10972,7 @@ CO, PE
 CO, PE
 CO
 CO
+CO, PE
 
 miel d’acacias
 
@@ -11021,7 +10981,7 @@ annexé à la loi sur le tarif des douanes et adaptant des actes législatifs su
 
 632.319
 
-Tarifs douaniers
+O sur le libre-échange 2
 
 Tarif-Nr.
 
@@ -11031,7 +10991,6 @@ Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
-0802. 21 90
 0812. 90 80
 0813. 40 99
 50 29
@@ -11056,7 +11015,7 @@ anwend- Normalanbarer satz minus
 1701. 12 00
 13 00/14 00
 
-112
+115
 
 exempt
 exempt
@@ -11078,9 +11037,7 @@ exempt
 exempt
 exempt
 exempt
-exempt
 
-CO, PE
 5.00 CO, PE
 CO, PE
 CO, PE
@@ -11120,7 +11077,7 @@ pour usages techniques
 
 632.319
 
-O sur le libre-échange 2
+Tarifs douaniers
 
 Tarif-Nr.
 
@@ -11191,14 +11148,17 @@ CO, PE
 
 2009. 31 19
 39 19
+81 10/81 20
 
+exempt
 exempt
 exempt
 
 CO, PE
 CO, PE
+CO, PE
 
-113
+116
 
 pour l’alimentation humaine, non destiné au raffinage:
 contingent tarifaire annuel selon le no du tarif
@@ -11223,7 +11183,7 @@ pas à base de fruits à pépins, cerises ou quetsches
 
 632.319
 
-Tarifs douaniers
+O sur le libre-échange 2
 
 Tarif-Nr.
 
@@ -11233,7 +11193,6 @@ Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
-81 10/81 20
 89 89
 89 99
 90 69
@@ -11244,9 +11203,8 @@ anwend- Normalanbarer satz minus
 2309. 10 21
 10 29
 
-114
+117
 
-exempt
 exempt
 exempt
 exempt
@@ -11255,7 +11213,6 @@ em
 exempt
 exempt
 
-CO, PE
 CO, PE
 CO, PE
 PE
@@ -11270,9 +11227,9 @@ pas à base de fruits à pépins
 
 632.319
 
-O sur le libre-échange 2
+Tarifs douaniers
 
-Annexe 484
+Annexe 485
 (art. 1, let. c)
 
 Droits de douane à l’importation pour le Lesotho:
@@ -11309,17 +11266,6 @@ ex2301.10 11/10 90
 
 exempt
 
-84
-
-de otaries et phoques, lions de mer et morses
-(mammifères du sous-ordre des pinnipèdes)
-
-exempt
-
-1516.20 10/
-1602.90 89
-ex1603.00 00
-
 2302.10 10/
 2309.90 30
 2309.90 81/
@@ -11336,6 +11282,21 @@ ex1603.00 00
 4101.20 00/
 4103.90 00
 4301.10 00/90 00
+
+exempt
+
+118
+
+de otaries et phoques, lions de mer et morses
+(mammifères du sous-ordre des pinnipèdes)
+
+exempt
+
+1516.20 10/
+1602.90 89
+ex1603.00 00
+
+85
 
 Dispositions particulières
 
@@ -11364,20 +11325,17 @@ exempt
 exempt
 exempt
 exempt
-exempt
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 11 juin 2010 (RO 2010 2669). Mise à jour
 selon l’annexe 3 ch. 9 à l’O du 22 juin 2011 modifiant le tarif des douanes annexé à la loi
 sur le tarif des douanes et adaptant des actes législatifs suite à cette mod., en vigueur
 depuis le 1er janv. 2012 (RO 2011 3331).
 
-115
-
 632.319
 
-N° du tarif
+O sur le libre-échange 2
 
-Tarifs douaniers
+N° du tarif
 
 Taux préférentiel
 
@@ -11398,29 +11356,23 @@ exempt
 Dispositions particulières
 
 exempt
-
 exempt
 
 Les taux des droits de douane indiqués ne sont applicables que si les preuves de
 l’origine contiennent la mention «LDC/PMA: Art. 2.2 CH-SACU satisfied». A
 défaut, les taux des droits de douane figurant à l’annexe 2 sont applicables.
 
-116
-
-O sur le libre-échange 2
+119
 
 632.319
-Annexe 585
 
-85
+Tarifs douaniers
+
+Annexe 586
+
+86
+
+120
 
 Introduite par le ch. II al. 2 de l’O du 11 juin 2010 (RO 2010 2669). Abrogée par le ch. II
 de l’O du 7 mars 2014, avec effet au 1er avr. 2014 (RO 2014 605).
-
-117
-
-632.319
-
-118
-
-Tarifs douaniers
