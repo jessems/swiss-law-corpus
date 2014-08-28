@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Verordnung vom 27. Juni 1995 über die Zollansätze für Waren im Verkehr mit Freihandelspartnern (ausgenommen EU- und EFTA-Mitgliedstaaten) (Freihandelsverordnung 2)"
 lang: "de"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20140701-de-pdf-a.pdf"
+version: "2014-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20140829/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20140829-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Zollansätze für Waren im Verkehr mit
 Freihandelspartnern (ausgenommen EU- und EFTAMitgliedstaaten)
 (Freihandelsverordnung 2)1
-vom 27. Juni 1995 (Stand am 1. Juli 2014)
+vom 27. Juni 1995 (Stand am 29. August 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 des Bundesgesetzes vom 25. Juni 19822 über
@@ -24,6 +24,7 @@ auf die Artikel 4 und 10 des Zolltarifgesetzes vom 9. Oktober 19864
 sowie in Ausführung der in Anhang 1 aufgeführten Bestimmungen der Abkommen
 und Vereinbarungen in Form von Briefwechseln,5
 verordnet:
+
 Art. 16
 
 Einfuhrzölle
@@ -34,10 +35,11 @@ Vereinbarungen wird wie folgt gewährt:
 a.7 Für die in Anhang 2 genannten Waren aus der Türkei (TR), Israel (IL), den
 Färöern (FO), Marokko (MA), der Westbank und dem Gazastreifen (PS),
 Mazedonien (MK), Mexiko (MX), Jordanien (JO), Singapur (SG), Chile
-(CL), Tunesien (TN), Libanon (LB), der Republik Korea (KR), den Mitgliedstaaten8 der Südafrikanischen Zollunion (SACU), Ägypten (EG), Kanada (CA), Japan (JP), den Mitgliedstaaten9 des Kooperationsrates der Arabischen Golfstaaten (GCC), Kolumbien (CO), Albanien (AL), Serbien (RS),
-Peru (PE), der Ukraine (UA), Montenegro (ME), Hongkong, China (HK),
-
-AS 1995 2695
+(CL), Tunesien (TN), Libanon (LB), der Republik Korea (KR), den Mitgliedstaaten8 der Südafrikanischen Zollunion (SACU), Ägypten (EG),
+Kanada (CA), Japan (JP), den Mitgliedstaaten9 des Kooperationsrates der
+Arabischen Golfstaaten (GCC), Kolumbien (CO), Albanien (AL), Serbien
+(RS), Peru (PE), der Ukraine (UA), Montenegro (ME), Hongkong, China
+(HK), Bosnien und Herzegowina (BA), China (CN) sowie den zentralameriAS 1995 2695
 1
 Fassung gemäss Art. 8 der Freihandelsverordnung 1 vom 18. Juni 2008, in Kraft seit
 1. Aug. 2008 (AS 2008 3519).
@@ -55,21 +57,19 @@ Fassung gemäss Ziff. I der V vom 11. Juni 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2669), seit 1. Okt. 2010 für Serbien (AS 2010 4095), seit 1. Nov. 2010 für Albanien (AS 2010 4609) und seit 1. Juli 2014 für die Mitgliedstaaten des GCC (AS 2014
 1463).
 7
-Fassung gemäss Ziff. I der V vom 6. Juni 2014, in Kraft seit 1. Juli 2014 (AS 2014 1465).
-Das Inkrafttreten der Änd. betreffend Bosnien und Herzegowina wird zu einem späteren
-Zeitpunkt festgelegt.
+Fassung gemäss Ziff. I der V vom 20. Aug. 2014, in Kraft seit 29. Aug. 2014
+(AS 2014 2639).
 8
 Botsuana, Lesotho, Namibia, Südafrika, Swasiland.
 9
 Bahrain, Katar, Kuwait, Oman, Saudi-Arabien, Vereinigte Arabische Emirate.
 
-1
-
 632.319
 
-Zolltarife
+Zollbehandlung EFTA
 
-Bosnien und Herzegowina (BA) sowie China (CN) gelten die dort aufgeführten Zollansätze.
+kanischen Staaten (CAS; abgeschlossen mit Costa Rica [CR] und Panama
+[PA]) gelten die dort aufgeführten Zollansätze.
 b.10 Für die in Anhang 3 genannten Waren aus Kolumbien (CO) und Peru (PE)
 gelten zusätzlich die dort aufgeführten Zollansätze.
 c.
@@ -78,8 +78,9 @@ Für die in Anhang 4 genannten Agrarprodukte und andere Waren zu Futterzwecken a
 
 2 Für Erzeugnisse aus Landwirtschaftsprodukten, die in den Anhängen 2 und 3 mit
 
-dem Vermerk «bT» gekennzeichnet sind, gelten die vom Eidgenössischen Finanzdepartement gestützt auf Artikel 3 der Verordnung vom 23. November 201111 über die
-Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten festgelegten Zollansätze.12
+dem Vermerk «bT» gekennzeichnet sind, gelten die vom Eidgenössischen Finanzdepartement gestützt auf Artikel 3 der Verordnung vom 23. November 201111 über
+die Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr von
+Erzeugnissen aus Landwirtschaftsprodukten festgelegten Zollansätze.12
 Art. 1a13
 
 Zollkontingente
@@ -211,7 +212,7 @@ SR 631.01
 
 632.319
 
-Zolltarife
+Zollbehandlung EFTA
 
 f.
 
@@ -312,9 +313,9 @@ Republik Mazedonien (Art. 3–7) sowie Vereinbarung in Form eines Briefwechsels 
 41
 
 Fassung gemäss Ziff. II der V vom 10. Juni 2011 (AS 2011 2455). Bereinigt gemäss
-Ziff. II Abs. 1 der V vom 15. Aug. 2012 (AS 2012 4247), gemäss Ziff. II Abs. 1 der V
-vom 14. Sept. 2012 (AS 2012 4909), vom 14. Juni 2013 (AS 2013 1877) und vom
-6. Juni 2014, in Kraft seit 1. Juli 2014 (AS 2014 1465).
+Ziff. II Abs. 1 der V vom 15. Aug. 2012 (AS 2012 4247), vom 14. Sept. 2012
+(AS 2012 4909), vom 14. Juni 2013 (AS 2013 1877), vom 6. Juni 2014 (AS 2014 1465)
+und vom 20. Aug. 2014, in Kraft seit 29. Aug. 2014 (AS 2014 2639).
 SR 0.632.317.631
 SR 0.632.317.631.1
 SR 0.632.314.491
@@ -330,10 +331,9 @@ SR 0.632.315.201.11
 5
 
 632.319
-
-Zolltarife
-
 7.
+
+Zollbehandlung EFTA
 
 Freihandelsabkommen vom 27. November 200042 zwischen den EFTAStaaten und den Vereinigten Mexikanischen Staaten (Art. 3–7) sowie Landwirtschaftsabkommen vom 27. November 200043 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Mexikanischen Staaten,
 
@@ -418,8 +418,8 @@ Freihandelsverordnung 2
 15.
 
 Freihandelsabkommen vom 7. August 200656 zwischen den EFTA-Staaten
-und den SACU-Staaten (Art. 2–10) sowie Landwirtschaftsabkommen vom 7.
-August 200657 zwischen der Schweiz und den SACU-Staaten,
+und den SACU-Staaten (Art. 2–10) sowie Landwirtschaftsabkommen vom
+7. August 200657 zwischen der Schweiz und den SACU-Staaten,
 
 16.
 
@@ -496,7 +496,7 @@ SR 0.632.316.821.1
 
 632.319
 
-Zolltarife
+Zollbehandlung EFTA
 
 23.
 
@@ -512,7 +512,7 @@ und der Ukraine (Art. 2.1–2.7 und 2.10–2.11) sowie Landwirtschaftsabkommen v
 
 25.
 
-Freihandelsabkommen vom 14. November 201175 zwischen den EFTA-Staaten und Montenegro (Art. 2–10) sowie Landwirtschaftsabkommen vom
+Freihandelsabkommen vom 14. November 201175 zwischen den EFTAStaaten und Montenegro (Art. 2–10) sowie Landwirtschaftsabkommen vom
 14. November 201176 zwischen der Schweizerischen Eidgenossenschaft und
 Montenegro.
 
@@ -535,6 +535,12 @@ Bosnien und Herzegowina.
 Freihandelsabkommen vom 6. Juli 201381 zwischen der Schweizerischen
 Eidgenossenschaft und der Volksrepublik China (Art. 2.1–2.5).
 
+29.
+
+Freihandelsabkommen vom 24. Juni 201382 zwischen den EFTA-Staaten
+und den zentralamerikanischen Staaten (abgeschlossen mit Costa Rica und
+Panama) (Art. 1.3–3.2).
+
 71
 72
 73
@@ -546,6 +552,7 @@ Eidgenossenschaft und der Volksrepublik China (Art. 2.1–2.5).
 79
 80
 81
+82
 
 8
 
@@ -560,23 +567,19 @@ SR 0.632.314.161.1
 SR 0.632.311.911; BBl 2014 1343
 SR 0.632.311.911.1; BBl 2014 1371
 SR 0.946.292.492
+SR 0.632.312.851; AS 2014 2535
 
 632.319
 
 Freihandelsverordnung 2
 
-Anhang 282
-(Art. 1 Bst. a)
+Anhang 283
+(Art. 1 Abs. 1 Bst. a, 1a Abs. 1, 3 und 5)
 
 Einfuhrzölle: Waren, Zollansätze und begünstigte Länder
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
 
 0101. 21 10
@@ -617,34 +620,42 @@ frei
 30.—
 31.50
 
-82
+92 10
+
+83
 
 9
 
 frei
 
-CL, KR, SACU, JP, GCC, CO, PE, CN
-CL, KR, LB, SACU, CO, PE, CN
-CL, KR, LB, SACU, JP, GCC, CO, PE, CN
+frei
+
+CL, KR, SACU, JP, GCC, CO, PE, CR, CN
+CL, KR, LB, SACU, CO, PE, CR, CN
+CL, KR, LB, SACU, JP, GCC, CO, PE, CR, CN
 CN
 CN
 CN
 CN
-CL, KR, SACU, CO, PE, CN
-KR, SACU, JP, GCC, CO, PE, CN
+CL, KR, SACU, CO, PE, CR, CN
+KR, SACU, JP, GCC, CO, PE, CR, CN
 CN
-CL, KR, SACU, CO, PE, CN
-KR, SACU, JP, GCC, CO, PE, CN
-CL, KR, SACU, CO, PE, CN
-KR, SACU, JP, GCC, CO, PE, CN
+CL, KR, SACU, CO, PE, CR, CN
+KR, SACU, JP, GCC, CO, PE, CR, CN
+CL, KR, SACU, CO, PE, CR, CN
+KR, SACU, JP, GCC, CO, PE, CR, CN
 CN
-33.— CL, PE
+33.— CL, PE, CR
 KR, SACU, CO
 6.60 CN
-CL, KR, SACU, CO, PE
+CL, KR, SACU, CO, PE, CR
 CN
+10.— CL, CO, PE, CR
+KR, SACU
 
-Fassung gemäss Ziff. II Abs. 2 der V vom 6. Juni 2014, in Kraft seit 1. Juli 2014 (AS 2014 1465). Das Inkrafttreten der Änd. betreffend Bosnien und Herzegowina wird zu einem späteren Zeitpunkt festgelegt.
+Fassung gemäss Ziff. II Abs. 2 der V vom 20. Aug. 2014, in Kraft seit 29. Aug. 2014 (AS 2014 2639).
+
+Zollkontingente; besondere Bestimmungen
 
 632.319
 
@@ -652,16 +663,11 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
 
-92 10
 92 20
 
-frei
 30.—
 32.—
 
@@ -691,9 +697,11 @@ frei
 frei
 
 12 00
-13 00
 
 frei
+
+13 00
+
 frei
 
 14 00
@@ -714,37 +722,36 @@ frei
 
 10
 
-10.— CL, CO, PE
-KR, SACU
 2.— CN
-CL, KR, SACU, CO, PE
+CL, KR, SACU, CO, PE, CR
 CN
-5.— CL, KR, SACU, JP, GCC, CO, PE
+5.— CL, KR, SACU, JP, GCC, CO, PE, CR
 1.— CN
-CL, KR, SACU, JP, CO, PE, CN
-3.— KR, LB, SACU, JP, GCC, CO, PE
+CL, KR, SACU, JP, CO, PE, CR, CN
+3.— KR, LB, SACU, JP, GCC, CO, PE, CR
 –.60 CN
-KR, LB, SACU, JP
+KR, LB, SACU, JP, CR
 CN
 SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
 BA, CN
 SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
 CN
 CN
-KR, SACU, JP, GCC, CO, PE, CN
+KR, SACU, JP, GCC, CO, PE, CR, CN
 TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
-HK, ME, BA, CN
-TR, IL, MX, SG, CL, SACU, CO, RS, AL, PE, HK, ME, BA, CN
+HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, SACU, CO, RS, AL, PE, HK, ME, BA,
+CAS, CN
 TR, IL, MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
+ME, BA, CAS, CN
 MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
-BA, CN
+BA, CAS, CN
 TR, IL, MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
+ME, BA, CAS, CN
 TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
-HK, ME, BA, CN
+HK, ME, BA, CAS, CN
 TR, IL, MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
+ME, BA, CAS, CN
 
 Zollkontingente; besondere Bestimmungen
 
@@ -754,10 +761,7 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
 
 32 00
@@ -804,16 +808,16 @@ frei
 84.60
 
 TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
-HK, ME, BA, CN
+HK, ME, BA, CAS, CN
 CN
 TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
-HK, ME, BA, CN
+HK, ME, BA, CAS, CN
 TR, IL, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
-BA, CN
+BA, CAS, CN
 TR, IL, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
 BA, CN
 TR, IL, MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
+ME, BA, CAS, CN
 CL, KR, SACU, JP, CO, UA, PE
 CN
 9.— CL, KR, SACU, JP, CO, RS, UA, PE, CN
@@ -843,10 +847,7 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
 
 30 91
@@ -900,34 +901,34 @@ frei
 
 9.— CL, KR, JP, CO, UA, PE
 56.— SACU
-CL, KR, SACU, CO, PE, CN
-CL, KR, SACU, CO, PE
+CL, KR, SACU, CO, PE, CR, CN
+CL, KR, SACU, CO, PE, CR
 CN
-CL, KR, SACU, CO, PE, CN
-CL, KR, SACU, CO, PE, CN
-CL, KR, SACU, CO, PE, CN
-CL, KR, SACU, CO, PE, CN
-CL, KR, SACU, CO, PE, CN
-CL, KR, SACU, CO, PE
+CL, KR, SACU, CO, PE, CR, CN
+CL, KR, SACU, CO, PE, CR, CN
+CL, KR, SACU, CO, PE, CR, CN
+CL, KR, SACU, CO, PE, CR, CN
+CL, KR, SACU, CO, PE, CR, CN
+CL, KR, SACU, CO, PE, CR
 CN
-CL, KR, SACU, CO, PE, CN
-CL, KR, SACU, CO, PE, CN
-CL, KR, SACU, CO, PE, CN
-CL, KR, SACU, CO, PE, CN
+CL, KR, SACU, CO, PE, CR, CN
+CL, KR, SACU, CO, PE, CR, CN
+CL, KR, SACU, CO, PE, CR, CN
+CL, KR, SACU, CO, PE, CR, CN
 10.— MK
-CL, KR, JP, CO, UA, PE
+CL, KR, JP, CO, UA, PE, CR
 SACU
 CN
 10.— MK
-CL, KR, JP, CO, UA, PE
+CL, KR, JP, CO, UA, PE, CR
 SACU
 CN
 10.— MK
-CL, KR, JP, CO, PE
+CL, KR, JP, CO, PE, CR
 SACU
 CN
 10.— MK
-CL, KR, JP, CO, PE
+CL, KR, JP, CO, PE, CR
 SACU
 
 Zollkontingente; besondere Bestimmungen
@@ -938,10 +939,7 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
 
 30 10
@@ -955,9 +953,12 @@ anwend- Normalanbarer satz minus
 50 10
 0205. 00 10
 0206. 10 11
+
 10 21
 
 10 91
+
+13
 
 18.—
 20.—
@@ -975,45 +976,44 @@ anwend- Normalanbarer satz minus
 40.—
 20.—
 11.—
+
 frei
 144.—
 100.—
+150.—
 frei
-frei
-
-13
 
 CN
 10.— MK
-CL, KR, LB, JP, CO, UA, PE
+CL, KR, LB, JP, CO, UA, PE, CR
 SACU
 CN
 10.— MK
-CL, KR, JP, CO, UA, PE
+CL, KR, JP, CO, UA, PE, CR
 SACU
 CN
 10.— MK
-CL, KR, JP, CO, UA, PE
+CL, KR, JP, CO, UA, PE, CAS
 SACU
 CN
 10.— MK
-CL, KR, JP, CO, UA, PE
+CL, KR, JP, CO, UA, PE, CAS
 SACU
 CN
 9.— MK
-CL, KR, JP, CO, UA, PE, CN
+CL, KR, JP, CO, UA, PE, CR, CN
 SACU
-KR, SACU, CA, JP, CO, PE, CN
-9.— CL, KR, CO, PE
+KR, SACU, CA, JP, CO, PE, CR, CN
+9.— CL, KR, CO, PE, CR
 20.— SACU
+6.— PA
 CN
-CL, KR, PE
+CL, KR, PE, CR
 SACU
 9.— CO
+PA
 CN
-9.— CL, KR, CO, PE
-30.— SACU
-CN
+9.— CL, KR, CO, PE, CR
 
 Zollkontingente; besondere Bestimmungen
 
@@ -1023,16 +1023,13 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
 
 21 10
+
 22 10
+
 29 10
 30 10
 30 91
@@ -1042,67 +1039,70 @@ anwend- Normalanbarer satz minus
 49 91
 80 10
 90 10
-0207. 11 10
-12 10
-
-13 21
-14 81
-14 91
 
 14
 
+frei
 70.—
+50.—
+100.—
+frei
+
+frei
+100.—
+130.—
+frei
+frei
+5.—
+40.—
+45.—
+frei
+frei
+30.—
+38.—
 50.—
 frei
 frei
-100.—
-frei
-frei
-40.—
-frei
-frei
+30.—
 38.—
-frei
-frei
-38.—
-frei
+50.—
 frei
 frei
 
-CL, KR, CO, PE
+30.— SACU
+6.— PA
+CN
+CL, KR, CO, PE, CR
 SACU
+PA
 CN
-40.— CL, KR, CO, PE
+40.— CL, KR, CO, PE, CR
 80.— SACU
+30.— PA
 CN
-CL, KR, SACU, CO, PE
-CN
-CL, KR, SACU, CO, PE, CN
-CL, KR, SACU, CO, PE
-CN
-CL, KR, SACU, JP, CO, PE, CN
-CL, KR, SACU, CO, PE
+CL, KR, SACU, CO, PE, CR
+PA
 CN
 CL, KR, SACU, CO, PE, CN
+CAS
 CL, KR, SACU, CO, PE
+CAS
+CN
+CL, KR, SACU, JP, CO, PE, CR, CN
+PA
+CL, KR, SACU, CO, PE, CR
+PA
+CN
+CL, KR, SACU, CO, PE, CR, CN
+PA
+CL, KR, SACU, CO, PE, CR
+PA
 CN
 9.— CL, KR, LB, SACU, JP, CO, PE
 CN
-10.— CL, KR, SACU, JP, CO, PE
-CN
-6.— JO, CL, KR, LB, EG, CO, UA, PE, BA, CN
-15.— SACU
-15.— JO, CL, KR, LB, SACU, CO, PE, BA
-10.— EG
-22.— UA
-6.— CN
-3.— CN
-15.— JO, CL, KR, LB, SACU, CO, PE, BA
-22.— UA
-15.— JO, CL, KR, CO, PE, BA
-15.— TR
+10.— CL, KR, SACU, JP, CO, PE, CR
 
-Lebern
+Zollkontingente; besondere Bestimmungen
 
 632.319
 
@@ -1110,13 +1110,19 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
+
+frei
+0207. 11 10
+12 10
+
+13 21
+14 81
+14 91
 
 24 10
 25 10
@@ -1126,59 +1132,45 @@ anwend- Normalanbarer satz minus
 
 41 10
 42 10
-43 00
-
-44 11
-44 91
-45 10
-45 91
-51 10
-52 10
 
 15
 
-9.50
-8.—
-
-frei
-
+3.— PA
+CN
+6.— JO, CL, KR, LB, EG, CO, UA, PE, BA, CN
+15.— SACU
+15.— JO, CL, KR, LB, SACU, CO, PE, BA, CR
+10.— EG
+22.— UA
+7.50 PA
+6.— CN
+3. — CN
+15.— JO, CL, KR, LB, SACU, CO, PE, BA, CR
+22.— UA
+7.50 PA
+15.— JO, CL, KR, CO, PE, BA, CR
+15.— TR
 30.— SACU
 15.— SACU
 22.— UA
+7.50 PA
 6.— CN
-6.— CL, KR, SACU, JP, CO, UA, PE, CN
-6.— CL, KR, SACU, JP, CO, UA, PE, CN
-3.— CN
-15.— CL, KR, SACU, JP, CO, PE, BA
-6.— CN
+6.— CL, KR, SACU, JP, CO, UA, PE, CR, CN
+6.— CL, KR, SACU, JP, CO, UA, PE, CR, CN
+3. — CN
+15.— CL, KR, SACU, JP, CO, PE, BA, CR
+6. — CN
 15.— TR
 15.— UA
-30.— CL, KR, SACU, JP, CO, PE, BA
-6.— CN
-6.— CL, KR, SACU, JP, CO, UA, PE, CN
-15.— CL, KR, SACU, JP, CO, PE
+30.— CL, KR, SACU, JP, CO, PE, BA, CR
+6. — CN
+6.— CL, KR, SACU, JP, CO, UA, PE, CR, CN
+15.— CL, KR, SACU, JP, CO, PE, CR
 22.— UA
-6.— CN
-22.50 TR, CL
-KR, SACU, JP, CO, PE
-UA
-3.20 CN
-3.— CN
-3.— CN
-TR
-36.33 CL, KR, SACU, JP, CO, PE
-3.65 CN
-15.— TR
-15.— KR, JP, CN
-30.— CL, SACU, CO, PE
-6.— CL, KR, SACU, JP, CO, UA, PE, CN
-15.— CL, KR, SACU, CO, UA, PE
-6.— CN
 
+Lebern
 Lebern
 andere als Lebern
-
-Lebern
 
 Lebern
 
@@ -1188,29 +1180,92 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
-53 00
+43 00
 
-54 11
-54 91
-55 10
+44 11
+44 91
+45 10
 
 9.50
 8.—
 
 frei
 
+45 91
+51 10
+52 10
+53 00
+
+54 11
+54 91
+55 10
 55 91
 60 11
 60 21
 60 41
+
+16
+
+9.50
+8.—
+
+frei
+
+6.— CN
+22.50 TR, CL
+KR, SACU, JP, CO, PE, CR
+UA
+3.20 CN
+3. — CN
+3. — CN
+TR
+36.33 CL, KR, SACU, JP, CO, PE
+3.65 CN
+15.— TR
+15.— KR, JP, CN
+30.— CL, SACU, CO, PE, CR
+6.— CL, KR, SACU, JP, CO, UA, PE, CR, CN
+15.— CL, KR, SACU, CO, UA, PE, CR
+6.— CN
+22.50 TR, CL
+KR, SACU, JP, CO, PE, CR
+UA
+3.20 CN
+3.— CN
+3.— CN
+TR
+36.33 CL, KR, SACU, JP, CO, PE
+3.65 CN
+15.— TR
+15.— KR, JP, CN
+30.— CL, SACU, CO, PE, CR
+6.— CL, KR, SACU, JP, CO, UA, PE, CR, CN
+15.— CL, KR, SACU, CO, UA, PE, CR
+6.— CN
+3.— CN
+
+Lebern
+
+Lebern
+
+632.319
+
+Freihandelsverordnung 2
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
+
 60 51
 60 91
 0208. 10 00
@@ -1220,7 +1275,16 @@ frei
 60 00
 90 10
 
-16
+90 90
+
+0209. 90 00
+0210. 11 10
+11 91
+12 10
+19 10
+19 91
+
+17
 
 11.—
 20.80
@@ -1233,32 +1297,30 @@ frei
 frei
 frei
 frei
+frei
+5.40
+frei
+6.—
+frei
+frei
+frei
+20.—
+150.—
+135.—
+frei
+frei
+35.—
+187.—
 
-22.50 TR, CL
-KR, SACU, JP, CO, PE
-UA
-3.20 CN
-3.— CN
-3.— CN
-TR
-36.33 CL, KR, SACU, JP, CO, PE
-3.65 CN
-15.— TR
-15.— KR, JP, CN
-30.— CL, SACU, CO, PE
-6.— CL, KR, SACU, JP, CO, UA, PE, CN
-15.— CL, KR, SACU, CO, UA, PE
-6.— CN
-3.— CN
 3.— CN
 15.— TR
 15.— KR, JP, CN
-30.— CL, SACU, CO, PE
+30.— CL, SACU, CO, PE, CR
 KR, SACU, JP, CO, PE
 CN
 KR, SACU, JP, GCC, CO, PE, CN
 MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, CA, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA
+AL, UA, PE, HK, ME, BA, CAS
 SACU, CN
 CO, PE, CN
 TN, KR, SACU, GCC, CN
@@ -1266,8 +1328,21 @@ TN, EG
 LB
 SACU
 CA
-
-Lebern
+CO, PE
+CN
+KR, SACU
+15.— TR
+SACU
+GCC, CN
+CN
+CL, KR, SACU, CO, PE, BA, CN
+CR
+CL, KR, SACU, CO, PE, BA, CR
+CN
+CN
+CL, KR, SACU, CO, UA, PE, BA, CN
+CR
+RS, AL
 
 Lebern
 
@@ -1277,62 +1352,30 @@ von Straussen
 von Straussen; von Rebhühnern
 von Straussen; von Springböcken und Oryxantilopen
 von Wapitis
+andere als Froschschenkel
+Froschschenkel
+Froschschenkel
 
 632.319
 
-Freihandelsverordnung 2
+Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
-90 90
-
-0209. 90 00
-0210. 11 10
-11 91
-12 10
-19 10
-19 91
-20 10
-
-frei
-5.40
-frei
-6.—
-frei
-frei
-frei
 150.—
-135.—
-frei
-frei
-187.—
-150.—
+180.—
 135.—
 238.—
 frei
 
-CO, PE
-CN
-KR, SACU
-15.— TR
-SACU
-GCC, CN
-CN
-CL, KR, SACU, CO, PE, BA, CN
 CL, KR, SACU, CO, PE, BA
-CN
-CN
-CL, KR, SACU, CO, UA, PE, BA, CN
-RS, AL
-CL, KR, SACU, CO, PE, BA
+CR
 CN
 RS, AL, BA
 SACU
@@ -1353,28 +1396,55 @@ CN
 frei
 
 CN
-3.— CN
-3.— CN
+3. — CN
+3. — CN
 SACU
 
 0301. 11 00/
 0308. 90 00
+0401. 10 10
+20 10
+0402. 21 11
 
 frei
+
+20 10
 
 91 00
 92 00
 
-17
+29 11
+91 10
+0403. 10 10
+10 20
+
+18
 
 frei
 
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+16.20
+16.20
+25.—
+45.—
+45.—
+bT
+100.—
+bT
 
-andere als Froschschenkel
-Froschschenkel
-Froschschenkel
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+CN
+CN
+KR, SACU, CO, PE, BA
+CN
+CN
+5.— CO, PE
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+10.— CN
+IL, MA, JO, TN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
 
 jährliches Zollkontingent von 20 t
 (Tarif-Nrn. 0210.2010 und ex9990)
@@ -1387,36 +1457,12 @@ von Wild: jährliches Zollkontingent von 20 t
 
 632.319
 
-Zollbehandlung EFTA
+Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
-
-0401. 10 10
-20 10
-0402. 21 11
-29 11
-91 10
-0403. 10 10
-
-18
-
-16.20
-16.20
-25.—
-45.—
-45.—
-bT
-
-10 20
-
-100.—
-bT
 
 10 91
 90 31
@@ -1444,52 +1490,6 @@ bT
 1211.40
 bT
 
-CN
-CN
-KR, SACU, CO, PE, BA
-CN
-CN
-5.— CO, PE
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-10.— CN
-IL, MA, JO, TN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-10.— CN
-CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-10.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-10.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-10.— CN
-CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-10.— CN
-CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-10.— CN
-
-Zollkontingente; besondere Bestimmungen
-
-632.319
-
-Freihandelsverordnung 2
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-anwend- Normalanbarer satz minus
-
 90 79
 
 bT
@@ -1497,15 +1497,85 @@ bT
 0404. 90 81
 0405. 20 11
 
-15.—
+15. —
 bT
-18.—
-18.—
+18. —
+18. —
 bT
-27.—
+27. —
 19.50
 frei
 256.—
+
+20 19
+20 91
+90 10
+0406. 10 10
+10 20
+
+19
+
+10.— CN
+CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+CN
+TR, CA
+CN
+CN
+TR, CA
+CN
+LB, SACU
+CO, PE
+LB, SACU
+
+Zollkontingente; besondere Bestimmungen
+
+632.319
+
+Zollbehandlung EFTA
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
+
+10 90
+20 10
+20 90
+30 10
+30 90
+40 10
+40 21
+40 29/90 21
+90 31
+90 39
+90 51
+90 59
+90 60
+90 91/90 99
+
 frei
 279.—
 frei
@@ -1519,43 +1589,20 @@ frei
 frei
 12.80
 frei
-51.—
+51. —
 frei
 frei
 57.50
 frei
 10.50
+frei
+191.50
+frei
+144.50
+frei
+25.50
+frei
 
-20 19
-20 91
-90 10
-0406. 10 10
-10 20
-10 90
-20 10
-20 90
-30 10
-30 90
-40 10
-40 21
-40 29/90 21
-90 31
-90 39
-
-19
-
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-10.— CN
-CN
-TR, CA
-CN
-CN
-TR, CA
-CN
-LB, SACU
-CO, PE
-LB, SACU
 CO, PE
 SACU
 CO, RS, PE
@@ -1575,36 +1622,6 @@ CO, RS, PE, BA
 CN
 CO, RS, PE, BA
 CN
-
-Zollkontingente; besondere Bestimmungen
-
-632.319
-
-Zollbehandlung EFTA
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
-
-90 51
-90 59
-90 60
-90 91/90 99
-
-frei
-191.50
-frei
-144.50
-frei
-25.50
-frei
-
 CO, RS, PE, BA
 CN
 CO, RS, PE, BA
@@ -1617,6 +1634,33 @@ SACU
 frei
 0407. 11 10
 
+20
+
+47.—
+
+CO, RS, PE, BA
+3.— MK, MX
+JO, CL, KR, LB, SACU, CO, UA, PE, CR
+
+zum direkten Verzehr: jährliches Zollkontingent von
+200 t (Tarif-Nrn. 0406.9091 und 9099)
+zum direkten Verzehr: jährliches Zollkontingent von
+200 t (Tarif-Nrn. 0406.9091 und 9099)
+
+632.319
+
+Freihandelsverordnung 2
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
+
+45.—
+frei
 19 10
 
 21 10
@@ -1625,83 +1669,51 @@ frei
 
 90 10
 
-20
-
-47.—
-45.—
-frei
-
-CO, RS, PE, BA
-3.— MK, MX
-JO, CL, KR, LB, SACU, CO, UA, PE
-CN
-MX
-
-47.—
-45.—
-frei
-
-3.— MK, MX
-JO, CL, KR, LB, SACU, CO, UA, PE
-CN
-MX
-
-47.—
-45.—
-frei
-
-3.— MK, MX
-JO, CL, KR, LB, SACU, CO, UA, PE
-CN
-MX
-
-47.—
-45.—
-frei
-
-3.— MK, MX
-JO, CL, KR, LB, SACU, CO, UA, PE
-CN
-MX
-3.— MK, MX
-
-zum direkten Verzehr: jährliches Zollkontingent von
-200 t (Tarif-Nrn. 0406.9091 und 9099)
-zum direkten Verzehr: jährliches Zollkontingent von
-200 t (Tarif-Nrn. 0406.9091 und 9099)
-
-spezifiziert pathogenfreie Eier, zur Herstellung von
-Arzneimitteln oder zu Labor- oder Forschungszwecken
-
-spezifiziert pathogenfreie Eier, zur Herstellung von
-Arzneimitteln oder zu Labor- oder Forschungszwecken
-
-spezifiziert pathogenfreie Eier, zur Herstellung von
-Arzneimitteln oder zu Labor- oder Forschungszwecken
-
-spezifiziert pathogenfreie Eier, zur Herstellung von
-Arzneimitteln oder zu Labor- oder Forschungszwecken
-
-632.319
-
-Freihandelsverordnung 2
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
-
-47.—
-45.—
-frei
 0408. 91 10
 
 99 10
+0409. 00 00
+
+21
+
+CN
+MX
+
+47.—
+45.—
+frei
+
+3.— MK, MX
+JO, CL, KR, LB, SACU, CO, UA, PE, CR
+CN
+MX
+
+47.—
+45.—
+frei
+
+3.— MK, MX
+JO, CL, KR, LB, SACU, CO, UA, PE, CR
+CN
+MX
+
+47.—
+45.—
+frei
+
+3.— MK, MX
+JO, CL, KR, LB, SACU, CO, UA, PE, CR
+CN
+MX
+
+47.—
+45.—
+frei
+
+3.— MK, MX
+JO, CL, KR, LB, SACU, CO, UA, PE, CR
+CN
+MX
 
 239.—
 239.—
@@ -1709,7 +1721,46 @@ frei
 71.—
 71.—
 
-0409. 00 00
+16.— MX
+CL, SACU, CO, PE, CR
+KR, UA
+CN
+8.— MX
+CL, SACU, CO, PE, CR, CN
+KR, UA
+5.— TR, IL
+
+spezifiziert pathogenfreie Eier, zur Herstellung von
+Arzneimitteln oder zu Labor- oder Forschungszwecken
+
+spezifiziert pathogenfreie Eier, zur Herstellung von
+Arzneimitteln oder zu Labor- oder Forschungszwecken
+
+spezifiziert pathogenfreie Eier, zur Herstellung von
+Arzneimitteln oder zu Labor- oder Forschungszwecken
+
+spezifiziert pathogenfreie Eier, zur Herstellung von
+Arzneimitteln oder zu Labor- oder Forschungszwecken
+
+spezifiziert pathogenfreie Eier, zur Herstellung von
+Arzneimitteln oder zu Labor- oder Forschungszwecken
+ohne Zusatz von Zucker oder anderen Süssstoffen
+ohne Zusatz von Zucker oder anderen Süssstoffen
+ohne Zusatz von Zucker oder anderen Süssstoffen
+ohne Zusatz von Zucker oder anderen Süssstoffen
+
+632.319
+
+Zollbehandlung EFTA
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
+
 19.—
 38.—
 19.—
@@ -1736,67 +1787,9 @@ frei
 
 frei
 
-21
-
-frei
-
-JO, CL, KR, LB, SACU, CO, UA, PE
-CN
-MX
-16.— MX
-CL, SACU, CO, PE
-KR, UA
-CN
-8.— MX
-CL, SACU, CO, PE, CN
-KR, UA
-5.— TR, IL
-12.— MK
-PS
-PS
-MX, CL, KR, LB, SACU, EG, CO, RS, AL, UA, PE, ME, BA,
-CN
-MX, SACU, EG, CA
-CA
-SACU, RS, AL, ME, BA
-MX, SG, CL, KR, SACU, JP, GCC, CO, PE, ME, BA, CN
-TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-CN
-–.50 KR, LB, SACU, JP, GCC, CO, PE
-TR, IL, MX, SG, CL, RS, AL, ME, BA, CN
-
-spezifiziert pathogenfreie Eier, zur Herstellung von
-Arzneimitteln oder zu Labor- oder Forschungszwecken
-ohne Zusatz von Zucker oder anderen Süssstoffen
-ohne Zusatz von Zucker oder anderen Süssstoffen
-ohne Zusatz von Zucker oder anderen Süssstoffen
-ohne Zusatz von Zucker oder anderen Süssstoffen
-in Behältnissen aus Keramik von nicht mehr als 1 kg
-
-zur industriellen Weiterverarbeitung
-Akazienhonig
-
-632.319
-
-Zollbehandlung EFTA
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
-
 00 90
 
+frei
 frei
 
 0505. 10 10/10 90
@@ -1814,6 +1807,52 @@ frei
 0507. 10 00
 
 frei
+
+22
+
+12.— MK
+PS
+in Behältnissen aus Keramik von nicht mehr als 1 kg
+PS
+MX, CL, KR, LB, SACU, EG, CO, RS, AL, UA, PE, ME, BA,
+CAS, CN
+MX, SACU, EG, CA
+zur industriellen Weiterverarbeitung
+CA
+SACU, RS, AL, ME, BA
+Akazienhonig
+MX, SG, CL, KR, SACU, JP, GCC, CO, PE, ME, BA, CAS, CN
+TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+CN
+–.50 KR, LB, SACU, JP, GCC, CO, PE
+TR, IL, MX, SG, CL, RS, AL, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, CA, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+TR, IL, SG, KR, LB, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
+AL, MK, UA, PE, HK, ME, BA, CAS, CN
+
+632.319
+
+Freihandelsverordnung 2
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
 
 90 00
 
@@ -1849,58 +1888,11 @@ frei
 frei
 
 0601. 10 10
-
-22
-
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, CA, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-TR, IL, SG, KR, LB, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, KR, LB, SACU, EG, CA, PS, CL, JP, GCC, CO,
-RS, AL, MK, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-10.— TR, IL, CO
-KR
-TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, CL, KR, SACU, CA, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-TR, IL, MX, CL, KR, SACU, SG, CA, PS, GCC, UA, CN
-JP, CO, RS, AL, MK, PE, HK, ME, BA
-nicht zu Futterzwecken
-2.— CN
-TR, IL, MX, SG, KR, SACU, CL, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-EG, CA, PS
-Rosshaar und Rosshaarabfälle, Meerschwämme
-17.— MK, JO, CL, KR, SACU, EG, JP, CO, RS, AL, PE, BA, CN
-
-632.319
-
-Freihandelsverordnung 2
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
-
 10 90
 20 10
 20 20
+
+23
 
 frei
 frei
@@ -1908,6 +1900,51 @@ frei
 frei
 11.—
 frei
+
+TR, IL, MX, SG, KR, LB, SACU, EG, CA, PS, CL, JP, GCC, CO,
+RS, AL, MK, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+10.— TR, IL, CO
+KR
+TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, CL, KR, SACU, CA, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, CL, KR, SACU, SG, CA, PS, GCC, UA, CAS, CN
+JP, CO, RS, AL, MK, PE, HK, ME, BA
+nicht zu Futterzwecken
+2.— CN
+TR, IL, MX, SG, KR, SACU, CL, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+EG, CA, PS
+Rosshaar und Rosshaarabfälle, Meerschwämme
+17.— MK, JO, CL, KR, SACU, EG, JP, CO, RS, AL, PE, BA, CR, CN
+HK
+TR, IL, MK, MX, JO, SG, CL, KR, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, HK, ME, BA, CR
+CN
+1.40 CL, KR, SACU, EG, JP, GCC, CO, RS, AL, PE, ME, BA
+–.70 CN
+HK, CR
+20.— TR, IL
+CN
+MX, CL, KR, SACU, EG, JP, GCC, CO, RS, AL, PE, HK, ME,
+BA, CR
+
+632.319
+
+Zollbehandlung EFTA
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
 
 20 91
 
@@ -1920,14 +1957,13 @@ frei
 19.50
 
 0602. 10 00
+
 20 11
 
 frei
 3.40
 frei
 frei
-
-23
 
 20 19
 
@@ -1945,25 +1981,31 @@ frei
 
 frei
 
-HK
-TR, IL, MK, MX, JO, SG, CL, KR, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA
-CN
-1.40 CL, KR, SACU, EG, JP, GCC, CO, RS, AL, PE, ME, BA
-–.70 CN
-HK
-20.— TR, IL
-CN
-MX, CL, KR, SACU, EG, JP, GCC, CO, RS, AL, PE, HK, ME,
-BA
+20 39
+
+frei
+frei
+
+20 41/20 49
+20 51
+20 59
+
+24
+
+frei
+frei
+frei
+frei
+
 TR, IL, MK, CL, KR, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA
+HK, ME, BA, CR
 CN
 TR, IL, MK, MX, CL, KR, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA
+UA, PE, HK, ME, BA, CR
 CN
 –.04 TR, IL
-CL, KR, SACU, EG, JP, GCC, CO, RS, AL, PE, HK, ME, BA
+CL, KR, SACU, EG, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
+CAS
 CN
 jährliches Zollkontingent von 30 000 Pflanzen (TarifSACU
 Nrn. 0602.2011, 2039, 2071, 2072, 2081 und 2082)
@@ -1982,34 +2024,30 @@ Bonsai zu Zierzwecken
 JP
 Bonsai zu Zierzwecken
 160.— CN
+jährliches Zollkontingent von 30 000 Pflanzen (TarifSACU
+Nrn. 0602.2011, 2039, 2071, 2072, 2081 und 2082)
+JP
+Bonsai zu Zierzwecken
+160.— CN
+SACU, JP, CN
+SACU, JP, CO, PE, CR, CN
+5.20 SACU, CO, PE, PA
+JP
+Bonsai zu Zierzwecken
+CR, CN
 
 632.319
 
-Zollbehandlung EFTA
+Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
-SACU
-
-jährliches Zollkontingent von 30 000 Pflanzen (TarifNrn. 0602.2011, 2039, 2071, 2072, 2081 und 2082)
-Bonsai zu Zierzwecken
-
 anwend- Normalanbarer satz minus
 
-20 39
-
-frei
-frei
-
-20 41/20 49
-20 51
-20 59
 20 71/20 72
 20 79
 20 81/20 82
@@ -2021,12 +2059,8 @@ frei
 
 40 99
 
-24
+90 11
 
-frei
-frei
-frei
-frei
 frei
 frei
 frei
@@ -2045,36 +2079,45 @@ frei
 frei
 11.90
 
+90 12
+90 19
+90 91
+
+25
+
+frei
+
+SACU
 JP
-160.— CN
-SACU, JP, CN
-SACU, JP, CO, PE, CN
-5.20 SACU, CO, PE
-JP
+SACU, JP, CO, PE, CAS
 CN
 SACU
 JP
-SACU, JP, CO, PE
+SACU, JP, CO, PE, CR
 CN
-SACU
-JP
-SACU, JP, CO, PE
-CN
-SACU, JP, CO, RS, AL, PE, HK, ME, BA, CN
-5.20 SACU, CO, RS, AL, PE, ME, BA
+SACU, JP, CO, RS, AL, PE, HK, ME, BA, CAS, CN
+5.20 SACU, CO, RS, AL, PE, ME, BA, CR
 2.60 CN
 HK
 JP
 20.— MK, JO
-KR, SACU, EG, CO, PE
+KR, SACU, EG, CO, PE, CR
 JP
 CN
 20.— MK, JO
-KR, SACU, EG, CO, PE
+KR, SACU, EG, CO, PE, CAS
 JP
 CN
+1.40 KR, SACU, JP
+–.70 CN
+–.20 KR, SACU, JP, RS, AL, ME, BA, CR
+–.10 CN
+HK
+5.20 KR, SACU, JP, CO, PE, CR
+2.60 CN
+18.— TR, IL, MK
+4.— TR, IL
 
-Bonsai zu Zierzwecken
 jährliches Zollkontingent von 30 000 Pflanzen (TarifNrn. 0602.2011, 2039, 2071, 2072, 2081 und 2082)
 Bonsai zu Zierzwecken
 jährliches Zollkontingent von 30 000 Pflanzen (TarifNrn. 0602.2011, 2039, 2071, 2072, 2081 und 2082)
@@ -2084,41 +2127,35 @@ Bonsai zu Zierzwecken
 Bonsai zu Zierzwecken
 
 Bonsai zu Zierzwecken
+
+Zierpflanzen
+andere als Zierpflanzen
 
 632.319
 
-Freihandelsverordnung 2
+Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
-90 11
-90 12
-90 19
-
-frei
-
-90 91
-
 90 99
+
+0603. 11 10
 
 2.—
 15.—
 4.—
 18.—
+10.—
+20.—
 18.—
 frei
 13.20
-
-0603. 11 10
-
 4.60
 frei
 frei
@@ -2135,42 +2172,46 @@ frei
 
 12 20
 12 30
+13 10
 
 frei
+20.—
+frei
+frei
 
-25
+26
 
-1.40 KR, SACU, JP
-–.70 CN
-–.20 KR, SACU, JP, RS, AL, ME, BA
-–.10 CN
-HK
-5.20 KR, SACU, JP, CO, PE
-2.60 CN
-18.— TR, IL, MK
-4.— TR, IL
 CL, SACU, EG, CO, PE
 CL, SACU, EG, CO, PE
 LB
 LB
+CR
+CR
 KR
 JP
 CN
 15.— MK
 3.— TR, IL
-CL, KR, LB, SACU, EG, CO, RS, AL, PE, ME, BA
+CL, KR, LB, SACU, EG, CO, RS, AL, PE, ME, BA, CR
 JP
 CN
 TR, IL, MA, PS, MK, MX, JO, TN, KR, LB, SACU, EG, JP,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 12.50 CL
 25 % PE
+15 % CR
 MX, KR, SACU, EG, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
-CN
+CAS, CN
 TR, IL, MA, PS, MK, MX, JO, CL, TN, KR, LB, SACU, EG, JP,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 25 % PE
-MX, JO, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
+15 % CR
+MX, JO, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CR, CN
+TR, IL, MA, PS, MK, JO, CL, TN, KR, LB, SACU, EG, JP, CO,
+RS, AL, UA, PE, ME, BA, CAS
+5.— MX
+SG
+CN
 
 Zierpflanzen
 andere als Zierpflanzen
@@ -2181,43 +2222,42 @@ andere als Zierpflanzen
 Bonsai zu Zierzwecken
 
 Bonsai zu Zierzwecken
+
+Orchideen spp. Dendrobiums, Mokaras, Aratheas und
+Oncidiums
 
 632.319
 
-Zollbehandlung EFTA
+Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
-13 10
-
-20.—
-frei
-
 13 20
 13 30
+
+frei
+frei
+
 14 10
+
+20.—
 
 14 20
 14 30
 15 10
 
-frei
-frei
-20.—
-frei
+15 20
+
 frei
 20.—
 frei
 
-15 20
 15 30
 19 11
 
@@ -2232,58 +2272,55 @@ frei
 19 21
 19 28
 
-26
+27
+
+frei
+10.—
 
 frei
 
-frei
-
-TR, IL, MA, PS, MK, JO, CL, TN, KR, LB, SACU, EG, JP, CO,
-RS, AL, UA, PE, ME, BA
-5.— MX
-SG
-CN
 20 % PE
-MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
+10 % CR
+MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CR, CN
 SG
 TR, IL, MA, PS, MK, JO, CL, TN, KR, LB, SACU, EG, JP, RS,
-AL, UA, ME, BA
+AL, UA, ME, BA, PA
 5.— MX
 CO, PE, CN
+CR
 25 % PE
-MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
+15 % CR
+MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CR, CN
 TR, IL, MA, PS, MK, JO, CL, TN, KR, LB, SACU, EG, JP, CO,
-RS, AL, UA, PE, ME, BA
+RS, AL, UA, PE, ME, BA, CAS
 5.— MX
 CN
 20 % PE
-MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
+10 % CR
+MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CR, CN
 TR, IL, MA, PS, MK, JO, CL, TN, KR, LB, SACU, EG, JP, CO,
-RS, AL, UA, PE, ME, BA
+RS, AL, UA, PE, ME, BA, CAS
 5.— MX
 CN
 TR, IL, MA, PS, MK, JO, CL, TN, KR, LB, SACU, EG, JP, CO,
-RS, AL, UA, PE, ME, BA
+RS, AL, UA, PE, ME, BA, CAS
 5.— MX
 CN
 20 % PE
+10 % CR
 20 % PE
-
-Orchideen spp. Dendrobiums, Mokaras, Aratheas und
-Oncidiums
+10 % CR
 
 Orchideen spp. Dendrobiums, Mokaras, Aratheas und
 Oncidiums
 
 632.319
 
-Freihandelsverordnung 2
+Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
@@ -2334,41 +2371,43 @@ frei
 0701. 10 10
 90 10
 
+frei
+frei
+
 0702. 00 10
 
-27
+28
 
 frei
 frei
-frei
-frei
 
-MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
-MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
-MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
+MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CR, CN
+MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CR, CN
+MX, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CR, CN
 TR, IL, MA, MX, JO, CL, TN, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 50.— TR
 IL, MA, MX, JO, CL, TN, KR, LB, SACU, EG, JP, GCC, CO,
-RS, AL, UA, PE, ME, BA, CN
+RS, AL, UA, PE, ME, BA, CAS, CN
 MX, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
-CN
+CAS, CN
 MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
-CN
+CAS, CN
 MX, CO, PE, HK, CN
-5.— CL, KR, LB, SACU, JP, GCC, RS, AL, ME, BA
+5.— CL, KR, LB, SACU, JP, GCC, RS, AL, ME, BA, CR
 MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
-CN
+CAS, CN
 MX, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
-CN
-MX, KR, SACU, JP, GCC, CO, RS, AL, PE, ME, BA, CN
+CAS, CN
+MX, KR, SACU, JP, GCC, CO, RS, AL, PE, ME, BA, CAS, CN
 MX, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
-CN
+CAS, CN
 IL, MA, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-1.40 CL, KR, LB, SACU, JP, GCC, RS, AL, PE, BA
+ME, BA, CAS, CN
+1.40 CL, KR, LB, SACU, JP, GCC, RS, AL, PE, BA, CAS
 MA, MX, JO, CO, ME, CN
-3.— MA, PS, MK, JO, CL, KR, LB, SACU, CO, RS, AL, PE, ME, BA
+3.— MA, PS, MK, JO, CL, KR, LB, SACU, CO, RS, AL, PE, ME, BA,
+CAS
 TN
 jährliches Zollkontingent von 1500 t
 jährliches Zollkontingent von 2690 t
@@ -2379,13 +2418,11 @@ TR, IL
 
 632.319
 
-Zollbehandlung EFTA
+Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
@@ -2397,18 +2434,16 @@ frei
 00 21
 00 30
 00 31
-
-frei
-3.—
-frei
-frei
-frei
-3.—
-frei
-frei
-
 00 90
 
+frei
+3.—
+frei
+frei
+frei
+3.—
+frei
+frei
 frei
 3.—
 frei
@@ -2444,40 +2479,40 @@ frei
 
 frei
 
-28
+29
 
 MA, PS, MK, MX, JO, CL, TN, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, ME, BA, CN
+CO, RS, AL, UA, PE, ME, BA, CAS, CN
 ME
 CN
 TR, IL
 MA, PS, MK, MX, JO, CL, TN, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, ME, BA, CN
+CO, RS, AL, UA, PE, ME, BA, CAS, CN
 ME
 CN
 TR, IL
 MA, PS, MK, MX, JO, CL, TN, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, ME, BA, CN
+CO, RS, AL, UA, PE, ME, BA, CAS, CN
 ME
 CN
 TR, IL
 MA, PS, MK, MX, JO, CL, TN, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, ME, BA, CN
+CO, RS, AL, UA, PE, ME, BA, CAS, CN
 CN
 MA, MK, MX, JO, SG, CL, KR, LB, SACU, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
+AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 
 1.11.–31.3.
 
@@ -2487,14 +2522,11 @@ CO, RS, AL, UA, PE, HK, ME, BA, CN
 
 632.319
 
-Freihandelsverordnung 2
+Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
 
 10 80
@@ -2510,16 +2542,22 @@ frei
 5.—
 
 90 11
-90 20
-90 21
-90 90
 
 frei
 5.—
+
+90 20
+
 frei
 5.—
+
+90 21
+
 frei
 5.—
+
+90 90
+
 frei
 
 0704. 10 10/10 11
@@ -2538,11 +2576,61 @@ frei
 frei
 
 20 10/20 11
-90 11/90 18
 
 5.—
+
+90 11/90 18
+
 frei
 frei
+
+30
+
+TR, IL, MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC,
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+MA, MX, JO, SG, CL, TN, KR, LB, SACU, EG, JP, GCC, CO,
+RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, MA, MK, JO, CL, KR, LB, SACU, JP, RS, AL, UA, PE, ME,
+BA, CAS
+EG, CO, CN
+TR, MA, MK, JO, CL, KR, LB, SACU, JP, RS, AL, UA, ME, BA,
+CAS
+EG, CO, PE, CN
+TR, MA, MK, JO, KR, LB, SACU, JP, RS, AL, UA, PE, ME, BA,
+CAS
+EG, CO, CN
+TR, MA, MK, JO, KR, LB, SACU, JP, RS, AL, UA, ME, BA,
+CAS
+EG, CO, PE, CN
+5.— TR, MA, MK
+JO, RS, AL, ME, BA
+KR, SACU, JP
+EG, CO, PE, CN
+MA, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, ME, BA, CAS, CN
+MA, MX, JO, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+MA, PS, MX, JO, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, ME, BA, CAS, CN
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CAS
+EG, CN
+MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+
+Zollkontingente; besondere Bestimmungen
+
+632.319
+
+Freihandelsverordnung 2
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
 
 90 20/90 21
 
@@ -2551,56 +2639,6 @@ frei
 90 30/90 31
 
 frei
-
-29
-
-TR, IL, MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
-MA, MX, JO, SG, CL, TN, KR, LB, SACU, EG, JP, GCC, CO,
-RS, AL, UA, PE, HK, ME, BA, CN
-TR, MA, MK, JO, CL, KR, LB, SACU, JP, RS, AL, UA, PE, ME,
-BA
-EG, CO, CN
-TR, MA, MK, JO, CL, KR, LB, SACU, JP, RS, AL, UA, ME, BA
-EG, CO, PE, CN
-TR, MA, MK, JO, KR, LB, SACU, JP, RS, AL, UA, PE, ME, BA
-EG, CO, CN
-TR, MA, MK, JO, KR, LB, SACU, JP, RS, AL, UA, ME, BA
-EG, CO, PE, CN
-5.— TR, MA, MK
-JO, RS, AL, ME, BA
-KR, SACU, JP
-EG, CO, PE, CN
-MA, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
-MA, MX, JO, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-MA, PS, MX, JO, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-
-Zollkontingente; besondere Bestimmungen
-
-632.319
-
-Zollbehandlung EFTA
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
 
 90 40/90 41
 
@@ -2625,14 +2663,23 @@ frei
 5.—
 5.—
 
-90 90
+90 63/90 64
 
 frei
 5.—
+
+90 70/90 71
+
 frei
 5.—
+
+90 80/90 81
+
 frei
 5.—
+
+90 90
+
 frei
 5.—
 
@@ -2641,55 +2688,140 @@ frei
 frei
 3.50
 
-90 63/90 64
-90 70/90 71
-90 80/90 81
-
-11 18
-
-30
-
-frei
-5.00
-3.50
-3.50
-frei
-5.00
+31
 
 MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
+AL, UA, PE, ME, BA, CAS, CN
+MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+MA, MK, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
 TR, IL, MA, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
+AL, UA, PE, ME, BA, CAS, CN
 TR, MA, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
+AL, UA, PE, ME, BA, CAS, CN
 IL
 1.11.–30.11.
 IL, MA, PS, MK, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA,
-PE, ME, BA
+PE, ME, BA, CAS
 EG, CN
 IL
 1.1.–1.3./10.4.–31.5.
 MA, PS, MK, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE,
-ME, BA
+ME, BA, CAS
 EG, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CAS
 EG, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CAS
 EG, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CAS
 EG, CN
 MA, MK, JO, CL, KR, LB, SACU, EG, JP, CO, RS, AL, UA, PE,
-ME, BA
+ME, BA, CAS
 CN
 IL, MA, PS, JO, CL, KR, LB, SACU, JP, RS, AL, UA, PE, ME,
-BA
+BA, CR
+
+632.319
+
+Zollbehandlung EFTA
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
+
+11 18
+
+11 20
+
+frei
+5.00
+3.50
+3.50
+frei
+5.00
+3.50
+
+11 21
+
+frei
+3.50
+3.50
+
+11 91/11 98
+
+frei
+5.—
+
+19 10/19 11
+
+frei
+5.—
+
+19 20/19 21
+
+frei
+5.—
+
+19 30/19 31
+
+frei
+5.—
+
+19 40/19 41
+
+frei
+5.—
+
+19 50/19 51
+
+frei
+5.—
+frei
+
+32
+
 EG, CN
 CO
 IL
 1.3.–31.3./1.11.–31.12.
-MA, PS, JO, CL, KR, LB, SACU, JP, RS, AL, UA, PE, ME, BA
+MA, PS, JO, CL, KR, LB, SACU, JP, RS, AL, UA, PE, ME, BA,
+CR
 EG, CN
 CO
+IL, MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME,
+BA, CR
+EG, CN
+IL
+1.3.–31.3./1.11.–31.12.
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CR
+EG, CN
+MA, PS, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME,
+BA, CR
+EG, CN
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CR
+EG, CN
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CR
+EG, CN
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CR
+EG, CN
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CR
+EG, CN
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CR
+EG, CN
 
 632.319
 
@@ -2697,22 +2829,9 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
 
-11 20
-11 21
-11 91/11 98
-19 10/19 11
-19 20/19 21
-19 30/19 31
-19 40/19 41
-19 50/19 51
 19 90/19 91
 21 10/21 11
 29 10/29 11
@@ -2725,60 +2844,50 @@ anwend- Normalanbarer satz minus
 29 90
 0706. 10 10/10 11
 
-31
+10 20/10 21
 
-3.50
-frei
-3.50
-3.50
-frei
-5.—
-frei
-5.—
-frei
-5.—
-frei
-5.—
-frei
-5.—
-frei
-5.—
-frei
-5.—
-frei
-3.50
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
+10 30/10 31
 
-IL, MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME,
-BA
+90 11/90 18
+90 21/90 28
+90 30/90 31
+90 40/90 41
+
+33
+
+5.—
+frei
+3.50
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+1.90
+2.—
+frei
+1.90
+2.—
+frei
+1.90
+2.—
+frei
+2.—
+frei
+3.50
+frei
+5.—
+frei
+5.—
+
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CR
 EG, CN
-IL
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-MA, PS, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME,
-BA
-EG, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-MA, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
+MA, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA, CR
 EG, CN
 CN
 CN
@@ -2789,8 +2898,26 @@ CN
 CN
 CN
 2.10 MA
+JO, CL
+KR, SACU, JP, CO, RS, AL, PE, ME, BA, CR
+EG, CN
+2.10 MA
+JO, CL
+KR, SACU, JP, CO, RS, AL, PE, ME, BA, CR
+EG, CN
+2.10 MA
+CL
+KR, SACU, JP, CO, RS, AL, PE, ME, BA, CR
+EG, CN
+MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA, CR
+EG, CN
+MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA, CR
+EG, CN
+MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA, CR
+EG, CN
+MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA, CR
 
-1.3.–31.3./1.11.–31.12.
+Zollkontingente; besondere Bestimmungen
 
 632.319
 
@@ -2798,35 +2925,14 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
-10 20/10 21
-
-10 30/10 31
-
-1.90
-2.—
-frei
-1.90
-2.—
-frei
-
 0707. 00 10/00 11
 
-1.90
-2.—
-frei
-2.—
-frei
-3.50
-frei
-5.—
-frei
-5.—
 frei
 5.—
 frei
@@ -2841,51 +2947,73 @@ frei
 frei
 5.—
 
-90 11/90 18
-90 21/90 28
-90 30/90 31
-90 40/90 41
+00 30
+
+frei
+5.—
+
+00 31
+
+frei
+5.—
+
+00 40
+
+frei
+5.—
+
+00 41
+
+frei
+5.—
+
 90 50/90 51
 90 60/90 61
 90 90
 
+00 50
+0708. 10 10
+
+34
+
+frei
+3.50
+frei
+frei
 frei
 
-32
-
-JO, CL
-KR, SACU, JP, CO, RS, AL, PE, ME, BA
 EG, CN
-2.10 MA
-JO, CL
-KR, SACU, JP, CO, RS, AL, PE, ME, BA
+MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA, CR
 EG, CN
-2.10 MA
-CL
-KR, SACU, JP, CO, RS, AL, PE, ME, BA
+MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA, CR
 EG, CN
-MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, SACU, JP, CO, RS, AL, PE, ME, BA
-EG, CN
-MA, JO, CL, KR, SACU, EG, JP, CO, RS, AL, PE, ME, BA
+MA, JO, CL, KR, SACU, EG, JP, CO, RS, AL, PE, ME, BA, CR
 CN
 TR, IL, MA, PS, MK, MX, JO, CL, TN, KR, LB, SACU, JP, CO,
-RS, AL, PE, ME, BA
+RS, AL, PE, ME, BA, CAS
 EG, CN
 TR, IL, MA, PS, MK, MX, JO, CL, TN, KR, LB, SACU, JP, CO,
-RS, AL, PE, ME, BA
+RS, AL, PE, ME, BA, CAS
 EG, CN
-
-Zollkontingente; besondere Bestimmungen
+TR, IL, MA, PS, MK, MX, JO, TN, KR, LB, JP, RS, AL, PE, ME,
+BA, CAS
+EG, CO, CN
+TR, IL, MA, PS, MK, MX, JO, TN, KR, LB, JP, RS, AL, ME,
+BA, CAS
+EG, CO, PE, CN
+TR, IL, MA, PS, MK, MX, JO, TN, KR, LB, JP, RS, AL, PE, ME,
+BA, CAS
+EG, CO, CN
+TR, IL, MA, PS, MK, MX, JO, TN, KR, LB, JP, RS, AL, ME,
+BA, CAS
+EG, CO, PE, CN
+5.— TR, IL, MA, MK
+JO, KR, LB, JP, RS, AL, PE, ME, BA, CR
+EG, CO, CN
+TR, IL
+1.11.–31.3.
+MA, CL, KR, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, ME,
+BA, CAS, CN
 
 632.319
 
@@ -2893,43 +3021,25 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
-00 30
-00 31
-00 40
-00 41
-00 50
-0708. 10 10
 10 11
 10 20
 10 21
+
+35
+
+5.—
+frei
+frei
+frei
+
 20 10
 
-33
-
-5.—
-frei
-5.—
-frei
-5.—
-frei
-5.—
-frei
-3.50
-frei
-frei
-frei
-5.—
-frei
-frei
-frei
 5.—
 frei
 frei
@@ -2944,61 +3054,6 @@ frei
 
 frei
 frei
-
-TR, IL, MA, PS, MK, MX, JO, TN, KR, LB, JP, RS, AL, PE, ME,
-BA
-EG, CO, CN
-TR, IL, MA, PS, MK, MX, JO, TN, KR, LB, JP, RS, AL, ME, BA
-EG, CO, PE, CN
-TR, IL, MA, PS, MK, MX, JO, TN, KR, LB, JP, RS, AL, PE, ME,
-BA
-EG, CO, CN
-TR, IL, MA, PS, MK, MX, JO, TN, KR, LB, JP, RS, AL, ME, BA
-EG, CO, PE, CN
-5.— TR, IL, MA, MK
-JO, KR, LB, JP, RS, AL, PE, ME, BA
-EG, CO, CN
-TR, IL
-MA, CL, KR, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, ME,
-BA, CN
-MA, CL, KR, SACU, JP, RS, AL, ME, BA
-EG, CO, UA, PE, CN
-TR, IL
-MA, CL, TN, KR, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-ME, BA, CN
-MA, CL, TN, KR, SACU, JP, CO, RS, AL, ME, BA
-EG, UA, PE, CN
-TR, IL
-MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-TR, IL
-MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-TR, IL
-MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-
-1.11.–31.3.
-
-1.11.–31.3.
-
-1.11.–31.3.
-16.11.–31.3.
-1.11.–15.11.
-
-632.319
-
-Zollbehandlung EFTA
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
 
 20 31
 
@@ -3028,8 +3083,65 @@ frei
 20 98
 
 frei
-frei
 
+MA, CL, KR, SACU, JP, RS, AL, ME, BA
+EG, CO, UA, PE, CN
+TR, IL
+MA, CL, TN, KR, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
+ME, BA, CAS, CN
+MA, CL, TN, KR, SACU, JP, CO, RS, AL, ME, BA
+EG, UA, PE, CN
+TR, IL
+MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+TR, IL
+MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+TR, IL
+MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+TR, IL
+MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+TR, IL
+MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+TR, IL
+MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+TR, IL
+MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+TR, IL
+MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+TR, IL
+
+1.11.–31.3.
+
+1.11.–31.3.
+16.11.–31.3.
+1.11.–15.11.
+16.11.–31.3.
+1.11.–15.11.
+16.11.–31.3.
+1.11.–15.11.
+16.11.–31.3.
+1.11.–15.11.
+
+632.319
+
+Zollbehandlung EFTA
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
+
+frei
 90 10
 90 80
 
@@ -3037,82 +3149,21 @@ frei
 frei
 
 90 81
-90 90
 
 5.—
 frei
 frei
 frei
 
+90 90
 0709. 20 10/20 11
-
-frei
-
 20 90
-
-34
+30 10
 
 2.50
-
-TR, IL
-MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-TR, IL
-MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-TR, IL
-MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-TR, IL
-MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-TR, IL
-MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-TR, IL
-MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-10.— TR, IL
-10.— MA, CO
-TR, IL
-MA, CL, TN, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-MA, CL, TN, KR, LB, SACU, JP, CO, RS, AL, PE, ME, BA
-EG, UA, CN
-TR, IL
-MA, CL, TN, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-MA, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
-3.50 MA
-JO, CL, KR, LB, SACU, CO, RS, AL, UA, PE, ME, BA
-
-16.11.–31.3.
-1.11.–15.11.
-16.11.–31.3.
-1.11.–15.11.
-16.11.–31.3.
-1.11.–15.11.
-1.11.–31.3.
-1.11.–31.3.
-
-1.11.–31.3.
-
-632.319
-
-Freihandelsverordnung 2
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
-
-30 10
+frei
+frei
+frei
 
 30 11
 
@@ -3120,15 +3171,79 @@ anwend- Normalanbarer satz minus
 5.—
 5.—
 
-51 00
+40 10/40 11
+
+frei
+5.—
+
+40 20/40 21
+40 90/40 91
+
+36
+
+frei
 
 frei
 5.—
 frei
 5.—
 frei
-5.—
-frei
+
+MA, PS, MK, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+10.— TR, IL
+10.— MA, CO
+TR, IL
+MA, CL, TN, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+MA, CL, TN, KR, LB, SACU, JP, CO, RS, AL, PE, ME, BA
+EG, UA, CN
+TR, IL
+MA, CL, TN, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+MA, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, ME, BA, CAS, CN
+3.50 MA
+JO, CL, KR, LB, SACU, CO, RS, AL, UA, PE, ME, BA
+EG, CN
+TR, IL
+MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+TR, IL
+PS
+TR, IL, MA, PS, JO, CL, KR, LB, SACU, CO, RS, AL, UA, PE,
+ME, BA, CAS
+EG, CN
+IL, MA, PS, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE,
+CAS
+EG, ME, BA, CN
+IL, MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, CAS
+EG, ME, BA, CN
+IL, MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, CAS
+EG, ME, BA, CN
+
+1.11.–31.3.
+1.11.–31.3.
+
+1.11.–31.3.
+
+1.11.–31.3.
+16.10.–31.10./1.4.–31.5.
+
+632.319
+
+Freihandelsverordnung 2
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
+
+51 00
+
 frei
 
 59 00
@@ -3152,76 +3267,11 @@ frei
 70 10/70 11
 
 5.—
-frei
-
-40 10/40 11
-40 20/40 21
-40 90/40 91
 
 70 90
-
-35
-
-frei
-frei
-frei
-
-3.50
-
-EG, CN
-TR, IL
-MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-TR, IL
-PS
-TR, IL, MA, PS, JO, CL, KR, LB, SACU, CO, RS, AL, UA, PE,
-ME, BA
-EG, CN
-IL, MA, PS, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE
-EG, ME, BA, CN
-IL, MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE
-EG, ME, BA, CN
-IL, MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE
-EG, ME, BA, CN
-MA, MK, MX, JO, SG, CL, KR, LB, SACU, EG, CA, JP, GCC,
-CO, RS, AL, UA, PE, ME, BA, CN
-MA, MK, MX, JO, SG, CL, KR, LB, EG, CA, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-SACU
-TR, IL, MA, MK, MX, JO, SG, CL, KR, LB, SACU, EG, JP,
-GCC, CO, RS, AL, UA, PE, ME, BA, CN
-IL, MA, MK, MX, JO, JP, CO, RS, AL, ME, BA
-8.60 UA
-5.— PE
-CN
-TR, IL, MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, ME, BA, CN
-MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-5.— MA
-JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-
-1.11.–31.3.
-16.10.–31.10./1.4.–31.5.
-
-andere als Trüffeln
-
-632.319
-
-Zollbehandlung EFTA
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
-
 91 10
 
+3.50
 frei
 frei
 frei
@@ -3231,21 +3281,73 @@ frei
 5.—
 
 92 00
+93 00
+99 11
+99 18
+
+37
 
 frei
 
-99 11
-99 18
+frei
+3.50
+frei
+3.50
+frei
+frei
+frei
+
+MA, MK, MX, JO, SG, CL, KR, LB, SACU, EG, CA, JP, GCC,
+CO, RS, AL, UA, PE, ME, BA, CAS, CN
+MA, MK, MX, JO, SG, CL, KR, LB, EG, CA, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+SACU
+andere als Trüffeln
+TR, IL, MA, MK, MX, JO, SG, CL, KR, LB, SACU, EG, JP,
+GCC, CO, RS, AL, UA, PE, ME, BA, CAS, CN
+IL, MA, MK, MX, JO, JP, CO, RS, AL, ME, BA, CAS
+8.60 UA
+5.— PE
+CN
+TR, IL, MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC,
+CO, RS, AL, UA, PE, ME, BA, CAS, CN
+MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA,
+CAS
+EG, CN
+5.— MA
+JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+EG, CN
+TR, IL
+1.11.–31.3.
+MA, JO, CL, TN, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, ME, BA, CAS, CN
+MA, JO, CL, TN, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME,
+BA, CAS
+EG, CN
+5.— TR, MA, TN, IL
+JO, LB, CL, KR, SACU, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+EG, CN
+LB, CL, KR, SACU, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+EG, CN
+CN
+CO, PE, CN
+
+632.319
+
+Zollbehandlung EFTA
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
+
 99 20/99 21
 99 30/99 31
 99 40/99 41
 
-3.50
-frei
-3.50
-frei
-frei
-frei
 frei
 frei
 5.—
@@ -3254,8 +3356,6 @@ frei
 
 frei
 5.—
-
-93 00
 
 99 60/99 61
 99 70/99 71
@@ -3269,83 +3369,6 @@ frei
 frei
 3.50
 frei
-
-EG, CN
-TR, IL
-MA, JO, CL, TN, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
-MA, JO, CL, TN, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME,
-BA
-EG, CN
-5.— TR, MA, TN, IL
-JO, LB, CL, KR, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-LB, CL, KR, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-CN
-CO, PE, CN
-CN
-CN
-IL, MA, PS, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE,
-ME, BA
-EG, CN
-TR, IL, MA, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME,
-BA
-JO
-EG, CN
-CN
-CN
-5.— IL
-5.— MA
-CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-EG, CN
-5.— IL
-5.— PS
-
-36
-
-1.11.–31.3.
-
-Typ Baladi
-
-Brunnenkresse
-
-Dill, Gartenmajoran, Sauerampfer, Kerbel, Koriander,
-Bohnenkraut, Liebstöckel, Rauke, Estragon
-Zuckermais
-
-632.319
-
-Freihandelsverordnung 2
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-JO
-LB
-CL, KR, SACU, JP, CO, RS, AL, UA, PE, ME, BA
-JO
-LB
-EG, CN
-CN
-CN
-CN
-CN
-CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, SACU, EG, CA,
-GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CN
-CN
-PE
-
-Koriander
-andere als Molochia
-
-anwend- Normalanbarer satz minus
 
 0710. 10 10
 21 10
@@ -3368,10 +3391,72 @@ frei
 frei
 
 80 11
-80 90
 
 49.50
+
+38
+
+CN
+CN
+IL, MA, PS, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE,
+ME, BA, CAS
+EG, CN
+TR, IL, MA, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME,
+BA, CAS
+JO
+EG, CN
+CN
+CN
+5.— IL
+5.— MA
+CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+EG, CN
+5.— IL
+5.— PS
+JO
+LB
+CL, KR, SACU, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+JO
+LB
+EG, CN
+CN
+CN
+CN
+CN
+CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, SACU, EG, CA,
+GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CAS, CN
+CN
+
+Typ Baladi
+
+Brunnenkresse
+
+Dill, Gartenmajoran, Sauerampfer, Kerbel, Koriander,
+Bohnenkraut, Liebstöckel, Rauke, Estragon
+Zuckermais
+Koriander
+andere als Molochia
+Okra; Molochia
+Molochia
+
+632.319
+
+Freihandelsverordnung 2
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
+
+80 90
+
 27.50
+
+PE
 
 90 11
 90 21
@@ -3399,46 +3484,6 @@ frei
 
 frei
 
-37
-
-Okra; Molochia
-Molochia
-
-Spargeln, Artischocken, Früchte der Gattungen Capsicum oder Pimenta
-Pilze; Oliven
-Früchte der Gattungen Capsicum oder Pimenta, Pilze
-
-ME
-BA
-CN
-CN
-CN
-CN
-TR, IL, MA, PS, JO, SG, CL, TN, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
-MA, MX, JO, KR, LB, EG, JP, CO, RS, AL, UA, PE, HK, ME,
-BA, CN
-TN
-Gurken
-TR, KR, LB, SACU, EG, JP, CO, RS, AL, UA, PE, HK, ME, BA,
-CN
-TR, KR, LB, SACU, EG, JP, CO, RS, AL, UA, PE, HK, ME, BA,
-CN
-
-632.319
-
-Zollbehandlung EFTA
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
-
 90 10
 
 frei
@@ -3452,23 +3497,66 @@ frei
 frei
 frei
 
+ME
+BA
+CN
+CN
+CN
+CN
+TR, IL, MA, PS, JO, SG, CL, TN, KR, LB, SACU, EG, JP, GCC,
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+MA, MX, JO, KR, LB, EG, JP, CO, RS, AL, UA, PE, HK, ME,
+BA, CAS, CN
+TN
+Gurken
+TR, KR, LB, SACU, EG, JP, CO, RS, AL, UA, PE, HK, ME, BA,
+CAS, CN
+TR, KR, LB, SACU, EG, JP, CO, RS, AL, UA, PE, HK, ME, BA,
+CAS, CN
 TR, KR, SACU, EG, SG, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
+LB, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, PS, JO, RS
+Früchte der Gattungen Capsicum oder Pimenta
 MA, EG, PE
-
-frei
-frei
-
+Früchte der Gattungen Capsicum oder Pimenta; Speisezwiebeln
 MX, SG, LB
+Speisezwiebeln
 KR
+Spargelbohnen (Vigna ungauiculata spp.), Erbsen,
+Gemüsemischungen, keine Kartoffeln, Zwiebeln und
+Früchte der Gattungen Capsicum oder Pimenta enthaltend; Speisezwiebeln
+JP
+gesalzene Yamswurzeln
+CO, CN
+
+frei
+frei
+
+frei
+frei
+
+39
+
+Spargeln, Artischocken, Früchte der Gattungen Capsicum oder Pimenta
+Pilze; Oliven
+Früchte der Gattungen Capsicum oder Pimenta, Pilze
+
+632.319
+
+Zollbehandlung EFTA
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
 
 0712. 20 00
 
-frei
-frei
 frei
 
 31 00
@@ -3496,59 +3584,10 @@ frei
 
 frei
 frei
-frei
-
-38
-
-JP
-CO, CN
-TR, IL, MA, MK, MX, CL, KR, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, HK, BA, CN
-TR, IL, MA, MX, SG, CL, KR, SACU, EG, CA, JP, GCC, CO,
-RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, MA, MX, SG, CL, KR, SACU, EG, CA, JP, GCC, CO,
-RS, AL, PE, HK, ME, BA, CN
-TR, IL, MA, MX, SG, CL, KR, SACU, EG, CA, JP, GCC, CO,
-RS, AL, PE, HK, ME, BA, CN
-TR, IL, MA, MX, SG, CL, KR, SACU, EG, CA, JP, GCC, CO,
-RS, AL, UA, PE, HK, ME, BA, CN
-MK, CL, KR, SACU, EG, CO, RS, AL, PE, BA, CN
-10.— MA, TN
-15.— MA, MK, RS, AL
-TR, IL, MA, MK, TN, KR, SACU, EG, JP, GCC, CO, RS, AL,
-PE, BA
-CL
-10.— IL
-CN
-
-Früchte der Gattungen Capsicum oder Pimenta
-Früchte der Gattungen Capsicum oder Pimenta; Speisezwiebeln
-Speisezwiebeln
-Spargelbohnen (Vigna ungauiculata spp.), Erbsen,
-Gemüsemischungen, keine Kartoffeln, Zwiebeln und
-Früchte der Gattungen Capsicum oder Pimenta enthaltend; Speisezwiebeln
-gesalzene Yamswurzeln
-
-Knoblauch und Tomaten, unvermischt
-Tomaten
-Kerbel, Rauke, Estragon, Petersilie
-
-632.319
-
-Freihandelsverordnung 2
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
 
 90 89
 
+frei
 frei
 frei
 
@@ -3563,9 +3602,64 @@ frei
 frei
 
 10 92
-10 99
 
 frei
+
+40
+
+TR, IL, MA, MK, MX, CL, KR, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, HK, BA, CAS, CN
+TR, IL, MA, MX, SG, CL, KR, SACU, EG, CA, JP, GCC, CO,
+RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, MX, SG, CL, KR, SACU, EG, CA, JP, GCC, CO,
+RS, AL, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, MX, SG, CL, KR, SACU, EG, CA, JP, GCC, CO,
+RS, AL, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, MX, SG, CL, KR, SACU, EG, CA, JP, GCC, CO,
+RS, AL, UA, PE, HK, ME, BA, CAS, CN
+MK, CL, KR, SACU, EG, CO, RS, AL, PE, BA, CN
+10.— MA, TN
+15.— MA, MK, RS, AL
+TR, IL, MA, MK, TN, KR, SACU, EG, JP, GCC, CO, RS, AL,
+PE, BA
+CL
+10.— IL
+CN
+TR, IL, MA, TN, SACU, CO, RS, AL, PE, BA
+CL
+20.— IL
+20.— MK
+15.— IL
+KR
+EG
+JP
+CN
+CN
+MA, MX, SG, CL, TN, KR, LB, SACU, EG, CA, JP, GCC, CO,
+RS, AL, UA, PE, ME, BA, CAS, CN
+CN
+
+Knoblauch und Tomaten, unvermischt
+Tomaten
+Kerbel, Rauke, Estragon, Petersilie
+Knoblauch und Tomaten, unvermischt
+Tomaten
+Kerbel, Rauke, Estragon, Petersilie
+Zuckermais
+Knoblauch und Tomaten, unvermischt
+Rettiche der Gattung Raphanus sativus
+
+632.319
+
+Freihandelsverordnung 2
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+anwend- Normalanbarer satz minus
+
+10 99
+
 frei
 
 20 12/20 13
@@ -3581,68 +3675,15 @@ frei
 31 19
 31 91
 31 92
+
+frei
+frei
+frei
+
 31 99
 
-39
-
 frei
 frei
-frei
-frei
-
-frei
-frei
-
-TR, IL, MA, TN, SACU, CO, RS, AL, PE, BA
-Knoblauch und Tomaten, unvermischt
-CL
-Tomaten
-20.— IL
-Kerbel, Rauke, Estragon, Petersilie
-20.— MK
-15.— IL
-Zuckermais
-KR
-Knoblauch und Tomaten, unvermischt
-EG
-JP
-Rettiche der Gattung Raphanus sativus
-CN
-CN
-MA, MX, SG, CL, TN, KR, LB, SACU, EG, CA, JP, GCC, CO,
-RS, AL, UA, PE, ME, BA, CN
-CN
-MA, CL, TN, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-CN
-MX, JO, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-2.25 TR, IL
-2.25 TR, IL
-CN
-2.25 TR, IL
-MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-CN
-MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
-4.50 TR, IL
-4.50 TR, IL, UA
-CN
-TR, IL, MA, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-
-632.319
-
-Zollbehandlung EFTA
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-anwend- Normalanbarer satz minus
 
 32 12/32 13
 32 19
@@ -3659,15 +3700,59 @@ frei
 33 11
 33 12
 33 13
-
-40
-
-frei
-
 33 19
 
+41
+
+frei
+
 frei
 frei
+frei
+
+MA, CL, TN, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+CN
+MX, JO, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+2.25 TR, IL
+2.25 TR, IL
+CN
+2.25 TR, IL
+MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+CN
+MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, ME, BA, CAS, CN
+4.50 TR, IL
+4.50 TR, IL, UA
+CN
+TR, IL, MA, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+CN
+MA, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, ME, BA, CAS, CN
+CN
+MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+–.90 IL
+–.90 IL
+CN
+–.90 IL
+CN
+IL, MA, MX, JO, CL, KR, LB, SACU, EG, CA, JP, GCC, CO,
+RS, AL, UA, PE, ME, BA, CAS, CN
+
+Zollkontingente; besondere Bestimmungen
+
+632.319
+
+Zollbehandlung EFTA
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+anwend- Normalanbarer satz minus
 
 33 92
 33 99
@@ -3706,58 +3791,9 @@ frei
 frei
 
 39 92
-
-frei
-
-CN
-MA, MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
-CN
-MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-–.90 IL
-–.90 IL
-CN
-–.90 IL
-CN
-IL, MA, MX, JO, CL, KR, LB, SACU, EG, CA, JP, GCC, CO,
-RS, AL, UA, PE, ME, BA, CN
-CN
-MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-CN
-MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-CN
-MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-CN
-MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-CN
-MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-CN
-MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
-CN
-
-Zollkontingente; besondere Bestimmungen
-
-632.319
-
-Freihandelsverordnung 2
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-anwend- Normalanbarer satz minus
-
 39 99
 
+frei
 frei
 
 40 12/40 13
@@ -3769,7 +3805,7 @@ frei
 40 91
 40 92
 
-41
+42
 
 40 99
 
@@ -3781,6 +3817,50 @@ frei
 
 frei
 frei
+
+CN
+MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+CN
+MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+CN
+MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+CN
+MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+CN
+MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+CN
+MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+CN
+MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+CN
+JO, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+2.25 TR
+2.25 TR
+CN
+TR, MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO,
+RS, AL, UA, PE, ME, BA, CAS, CN
+CN
+CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, ME,
+BA, CAS, CN
+
+Zollkontingente; besondere Bestimmungen
+
+632.319
+
+Freihandelsverordnung 2
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+anwend- Normalanbarer satz minus
 
 50 18
 
@@ -3820,53 +3900,6 @@ frei
 frei
 frei
 
-MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-CN
-JO, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-2.25 TR
-2.25 TR
-CN
-TR, MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO,
-RS, AL, UA, PE, ME, BA, CN
-CN
-CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, ME,
-BA, CN
-CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, ME,
-BA, CN
-JO, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-CN
-MA, JO, CL, TN, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
-CN
-MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
-CN
-MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-CN
-MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
-CN
-MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
-
-Zollkontingente; besondere Bestimmungen
-
-632.319
-
-Zollbehandlung EFTA
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-anwend- Normalanbarer satz minus
-
 0714. 10 10
 10 90
 
@@ -3881,9 +3914,55 @@ frei
 30 10
 30 90
 
-–.60
-frei
+43
 
+–.60
+
+CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, ME,
+BA, CAS, CN
+JO, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+CN
+MA, JO, CL, TN, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, ME, BA, CAS, CN
+CN
+MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, ME, BA, CAS, CN
+CN
+MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+CN
+MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, ME, BA, CAS, CN
+CN
+MA, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, ME, BA, CAS, CN
+–.15 TR, IL
+–.75 MA
+TR, IL
+–.75 MA
+CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+–.75 MA
+MX, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+–.75 MA, PS
+–.15 TR, IL
+–.75 MA
+TR, IL
+
+Zollkontingente; besondere Bestimmungen
+
+632.319
+
+Zollbehandlung EFTA
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+anwend- Normalanbarer satz minus
+
+frei
 40 10
 40 90
 
@@ -3899,60 +3978,9 @@ frei
 90 20
 90 80
 
-42
-
 –.60
-
-–.15 TR, IL
-–.75 MA
-TR, IL
-–.75 MA
-CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-–.75 MA
-MX, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-–.75 MA, PS
-–.15 TR, IL
-–.75 MA
-TR, IL
-–.75 MA
-CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-–.15 TR, IL
-–.75 MA
-TR, IL
-–.75 MA
-CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-–.15 TR, IL
-–.75 MA
-TR, IL
-–.75 MA
-CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-–.15 TR, IL
-–.75 MA
-TR, IL
-–.75 MA
-
-Zollkontingente; besondere Bestimmungen
-
-632.319
-
-Freihandelsverordnung 2
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
-
 frei
+
 0801. 11 00
 
 frei
@@ -3972,6 +4000,54 @@ frei
 32 00
 
 frei
+
+44
+
+–.75 MA
+CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+–.15 TR, IL
+–.75 MA
+TR, IL
+–.75 MA
+CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+–.15 TR, IL
+–.75 MA
+TR, IL
+–.75 MA
+CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+–.15 TR, IL
+–.75 MA
+TR, IL
+–.75 MA
+CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
+HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
+HK, ME, BA, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
+HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CAS, CN
+
+Zollkontingente; besondere Bestimmungen
+
+632.319
+
+Freihandelsverordnung 2
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
 
 0802. 11 00
 
@@ -3994,32 +4070,34 @@ frei
 22 20
 22 90
 
-43
+frei
+frei
+frei
+frei
+frei
+frei
+
+31 20
+31 90
+32 10
+32 20
+32 90
 
 frei
 frei
 frei
 frei
 frei
+frei
 
-CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
-HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
-HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
-HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
+45
+
 TR, IL, PS, MX, CL, TN, KR, LB, SACU, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
+UA, PE, HK, ME, BA, CAS, CN
 MA
 für die menschliche Ernährung
 TR, IL, PS, MX, CL, TN, KR, LB, SACU, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
+UA, PE, HK, ME, BA, CAS, CN
 MA
 für die menschliche Ernährung
 CN
@@ -4039,6 +4117,21 @@ für die menschliche Ernährung
 CL
 jährliches Zollkontingent von 100 t
 (Tarif-Nrn. 0802.2190 und 2290)
+SACU
+jährliches Zollkontingent von 100 t
+(Tarif-Nrn. 0802.2190 und 2290)
+CN
+MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+MA, SG
+für die menschliche Ernährung
+4.— TR
+4.— TR
+CN
+TR, MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+MA, SG
+für die menschliche Ernährung
 
 632.319
 
@@ -4046,37 +4139,14 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
-SACU
-
-jährliches Zollkontingent von 100 t
-(Tarif-Nrn. 0802.2190 und 2290)
-
 anwend- Normalanbarer satz minus
-
-frei
-31 20
-31 90
-32 10
-32 20
-
-frei
-frei
-frei
-
-32 90
-
-frei
-frei
 
 41 00/42 00
 
-frei
 frei
 
 51 00/52 00
@@ -4112,55 +4182,6 @@ frei
 
 frei
 
-44
-
-CN
-MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-MA, SG
-für die menschliche Ernährung
-4.— TR
-4.— TR
-CN
-TR, MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-MA, SG
-für die menschliche Ernährung
-MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
-MA
-für die menschliche Ernährung
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
-MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-MX, GCC, CO, PE, CN
-MX, GCC, CO, PE, CN
-TR, IL, MA, MX, JO, SG, CL, TN, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO,
-RS, AL, UA, PE, HK, ME, BA, CN
-
-632.319
-
-Freihandelsverordnung 2
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
-
 30 00
 
 frei
@@ -4175,12 +4196,61 @@ frei
 
 0805. 10 00
 20 00
-40 00
+
+46
 
 2.—
 frei
 2.—
 frei
+
+MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CAS, CN
+MA
+für die menschliche Ernährung
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CAS, CN
+MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+MX, GCC, CO, PE, CR, CN
+MX, GCC, CO, PE, CAS, CN
+TR, IL, MA, MX, JO, SG, CL, TN, KR, LB, SACU, EG, JP, GCC,
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC,
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO,
+RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO,
+RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, HK, ME, BA, CAS, CN
+5.— TR, IL, MA, PS
+JO, CL, KR, JP
+MX, TN, LB, SACU, EG, CO, RS, AL, PE, HK, ME, BA, PA, CN
+5.— TR, IL, MA, PS
+JO, CL, KR, JP
+MX, TN, LB, SACU, EG, CO, RS, AL, PE, HK, ME, BA, PA, CN
+
+632.319
+
+Freihandelsverordnung 2
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
+
+40 00
+
 frei
 
 50 00
@@ -4192,6 +4262,9 @@ frei
 frei
 
 0806. 10 11
+
+10 21
+20 00
 
 10.—
 frei
@@ -4205,30 +4278,30 @@ frei
 frei
 frei
 frei
+frei
+frei
+frei
+frei
+frei
+9.—
+frei
+frei
+
+0807. 11 00/19 00
+
+frei
 
 10 12
 
-45
+47
 
-TR, IL, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-TR, IL, MA, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO,
-RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
-5.— TR, IL, MA, PS
-JO, CL, KR, JP
-MX, TN, LB, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
-5.— TR, IL, MA, PS
-JO, CL, KR, JP
-MX, TN, LB, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
 1.50 TR, IL, PS
 MA, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
+AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MX, JO, SG, CL, TN, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 MX, JO, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
+PE, HK, ME, BA, CAS, CN
 PS
 ME
 15.7.–31.8.: jährliches Zollkontingent von 100 t
@@ -4249,6 +4322,21 @@ SACU
 1.1.–30.6.: jährliches Zollkontingent von 1500 t
 EG
 1.1.–14.7.: jährliches Zollkontingent von 1200 t
+JP
+«Geschenkfrüchte»: jährliches Zollkontingent von 50 t
+PE
+1.12.–14.7.
+CO
+ME
+1.6.–14.7.: jährliches Zollkontingent von 100 t
+BA
+jährliches Zollkontingent von 500 t
+CN
+CN
+TR, IL, MA, PS, MX, JO, CL, TN, KR, LB, SACU, EG, CA, JP,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, MK, MX, JO, CL, TN, KR, LB, SACU, EG, CA, JP,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 
 632.319
 
@@ -4256,29 +4344,8 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
-
-10 21
-20 00
-
-frei
-frei
-frei
-frei
-frei
-9.—
-frei
-frei
-
-0807. 11 00/19 00
-
-frei
 
 20 00
 
@@ -4287,8 +4354,6 @@ frei
 0808. 10 11
 
 frei
-
-46
 
 10 21/10 22
 
@@ -4320,23 +4385,27 @@ frei
 
 frei
 
-JP
-«Geschenkfrüchte»: jährliches Zollkontingent von 50 t
-PE
-1.12.–14.7.
-CO
-ME
-1.6.–14.7.: jährliches Zollkontingent von 100 t
-jährliches Zollkontingent von 500 t
-BA
-CN
-CN
-TR, IL, MA, PS, MX, JO, CL, TN, KR, LB, SACU, EG, CA, JP,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, MA, MK, MX, JO, CL, TN, KR, LB, SACU, EG, CA, JP,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+40 31/40 32
+
+2.50
+
+0809. 10 11/10 18
+
+frei
+frei
+
+10 91/10 98
+
+frei
+
+21 10
+
+frei
+
+48
+
 TR, IL, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
+UA, PE, HK, ME, BA, CAS, CN
 MA, MK, SACU, CO, RS, AL, UA, HK, ME, BA, CN
 2.— CL, KR, LB, PE
 MA, MK, SACU, JP, CO, RS, AL, UA, HK, ME, BA, CN
@@ -4355,6 +4424,19 @@ MA, MK, SACU, JP, RS, AL, UA, HK, ME, BA, CN
 2.— CL, KR, LB, EG, GCC, CO, PE
 MA, MK, SACU, JP, RS, AL, UA, HK, ME, BA, CN
 2.— CL, KR, LB, EG, GCC, CO, PE
+MA, MK
+2.50 CL, KR, LB, SACU, EG, CO, RS, AL, PE, ME, BA
+JP, UA, HK, CN
+TR, MA, PS, MK, MX, SG, CL, TN, SACU, JP, RS, AL, UA,
+HK, ME, BA, CAS, CN
+3.— KR, LB, EG, CO, PE
+TR, MA, PS, MK, MX, SG, CL, TN, SACU, JP, RS, AL, UA,
+HK, ME, BA, CAS, CN
+5.— KR, LB, EG, CO, PE
+MA, MK, CL, SACU, CA, JP, RS, AL, UA, HK, ME, BA, CN
+3.— KR, LB, EG, CO, PE
+
+Zollkontingente; besondere Bestimmungen
 
 632.319
 
@@ -4362,30 +4444,11 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
-
-40 31/40 32
-
-2.50
-
-0809. 10 11/10 18
-
-frei
-frei
-
-10 91/10 98
-
-frei
-
-21 10
-
-frei
 
 21 11
 
@@ -4404,8 +4467,6 @@ frei
 frei
 frei
 
-47
-
 40 12/40 13
 
 frei
@@ -4419,57 +4480,6 @@ frei
 40 92/40 93
 
 frei
-
-MA, MK
-2.50 CL, KR, LB, SACU, EG, CO, RS, AL, PE, ME, BA
-JP, UA, HK, CN
-TR, MA, PS, MK, MX, SG, CL, TN, SACU, JP, RS, AL, UA,
-HK, ME, BA, CN
-3.— KR, LB, EG, CO, PE
-TR, MA, PS, MK, MX, SG, CL, TN, SACU, JP, RS, AL, UA,
-HK, ME, BA, CN
-5.— KR, LB, EG, CO, PE
-MA, MK, CL, SACU, CA, JP, RS, AL, UA, HK, ME, BA, CN
-3.— KR, LB, EG, CO, PE
-MA, MK, CL, SACU, JP, RS, AL, UA, HK, ME, BA, CN
-3.— KR, LB, EG, CO, PE
-MA, MK, CL, SACU, CA, JP, RS, AL, UA, HK, ME, BA, CN
-3.— KR, LB, EG, CO, PE
-MA, MK, CL, SACU, JP, RS, AL, UA, HK, ME, BA, CN
-3.— KR, LB, EG, CO, PE
-EG
-ME, BA
-JP
-CN
-TR, IL, MA, PS, MK, MX, JO, CL, SACU, JP, RS, AL, UA, HK,
-ME, BA, CN
-3.— KR, LB, EG, GCC, CO, PE
-TR, IL, MA, PS, MK, MX, JO, CL, SACU, JP, RS, AL, UA, HK,
-ME, BA, CN
-3.— KR, LB, EG, GCC, CO, PE
-TR, IL, MA, PS, MK, MX, JO, CL, SACU, JP, RS, AL, UA, HK,
-ME, BA, CN
-10.— KR, LB, EG, GCC, CO, PE
-
-jährliches Zollkontingent von 500 t
-(Tarif-Nrn. 0809.3010 und 3020)
-jährliches Zollkontingent von 200 t
-(Tarif-Nrn. 0809.3010 und 3020)
-«Geschenkfrüchte»: jährliches Zollkontingent von 50 t
-
-632.319
-
-Zollbehandlung EFTA
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
 
 40 95
 
@@ -4490,6 +4500,57 @@ frei
 20 30
 
 frei
+
+49
+
+MA, MK, CL, SACU, JP, RS, AL, UA, HK, ME, BA, CN
+3.— KR, LB, EG, CO, PE
+MA, MK, CL, SACU, CA, JP, RS, AL, UA, HK, ME, BA, CN
+3.— KR, LB, EG, CO, PE
+MA, MK, CL, SACU, JP, RS, AL, UA, HK, ME, BA, CN
+3.— KR, LB, EG, CO, PE
+EG
+ME, BA
+JP
+CN
+TR, IL, MA, PS, MK, MX, JO, CL, SACU, JP, RS, AL, UA, HK,
+ME, BA, CAS, CN
+3.— KR, LB, EG, GCC, CO, PE
+TR, IL, MA, PS, MK, MX, JO, CL, SACU, JP, RS, AL, UA, HK,
+ME, BA, CAS, CN
+3.— KR, LB, EG, GCC, CO, PE
+TR, IL, MA, PS, MK, MX, JO, CL, SACU, JP, RS, AL, UA, HK,
+ME, BA, CAS, CN
+10.— KR, LB, EG, GCC, CO, PE
+TR, IL, MA, PS, MK, MX, JO, CL, SACU, JP, RS, AL, UA, HK,
+ME, BA, CAS, CN
+10.— KR, LB, EG, GCC, CO, PE
+TR, IL, MA, PS, MK, MX, JO, CL, KR, LB, SACU, EG, JP,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+MA, MK, MX, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+MA, MK, MX, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+MA, MK, MX, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+
+jährliches Zollkontingent von 500 t
+(Tarif-Nrn. 0809.3010 und 3020)
+jährliches Zollkontingent von 200 t
+(Tarif-Nrn. 0809.3010 und 3020)
+«Geschenkfrüchte»: jährliches Zollkontingent von 50 t
+
+632.319
+
+Zollbehandlung EFTA
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
 
 30 12
 
@@ -4526,58 +4587,7 @@ frei
 frei
 frei
 
-48
-
-TR, IL, MA, PS, MK, MX, JO, CL, SACU, JP, RS, AL, UA, HK,
-ME, BA, CN
-10.— KR, LB, EG, GCC, CO, PE
-TR, IL, MA, PS, MK, MX, JO, CL, KR, LB, SACU, EG, JP,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-MA, MK, MX, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-MA, MK, MX, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-MA, MK, MX, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-MA, MK, MX, SACU, RS, AL, HK, ME, BA, CN
-5.— KR, LB, GCC, CO, PE
-JP
-MA, MK, MX, SG, CL, SACU, RS, AL, HK, ME, BA, CN
-5.— KR, LB, GCC, CO, PE
-JP
-MA, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
-MA, MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, JP, GCC, CO,
-RS, AL, UA, PE, HK, ME, BA, CN
-MA, MK, MX, JO, SG, CL, KR, LB, SACU, JP, GCC, CO, RS,
-AL, IL, PE, HK, ME, BA, CN
-TR, IL, MA, MK, MX, SG, CL, TN, KR, LB, SACU, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
-TN, IL
-MA, MK, MX, JO, SG, CL, KR, LB, SACU, JP, GCC, CO, RS,
-AL, PE, HK, ME, BA, CN
-
-Granatäpfel
-
-632.319
-
-Freihandelsverordnung 2
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
-
 0811. 10 00
-
-22.50 MA, MX
 15.50
 
 CL, RS, BA
@@ -4585,18 +4595,73 @@ CL, RS, BA
 15.50
 15.—
 
-KR, SACU, JP, CO, PE
+KR, SACU, JP, CO, PE, CR
 EG
 
 frei
 20 10
-20 90
 
-90 10
+50
+
+MA, MK, MX, SACU, RS, AL, HK, ME, BA, CN
+5.— KR, LB, GCC, CO, PE
+JP
+MA, MK, MX, SG, CL, SACU, RS, AL, HK, ME, BA, CN
+5.— KR, LB, GCC, CO, PE
+JP
+MA, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CAS, CN
+MA, MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, JP, GCC, CO,
+RS, AL, UA, PE, HK, ME, BA, CAS, CN
+MA, MK, MX, JO, SG, CL, KR, LB, SACU, JP, GCC, CO, RS,
+AL, IL, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, MK, MX, SG, CL, TN, KR, LB, SACU, JP, GCC,
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TN, IL
+MA, MK, MX, JO, SG, CL, KR, LB, SACU, JP, GCC, CO, RS,
+AL, PE, HK, ME, BA, CAS, CN
+22.50 MA, MX
 
 19.—
 26.—
 27.20
+
+EG
+CN
+8.— MA, MX
+CL, KR, SACU, JP, CO, RS, PE, BA
+CN
+
+Granatäpfel
+für die industrielle Weiterverarbeitung, ohne Zusatz
+von Zucker oder anderen Süssstoffen
+für die industrielle Weiterverarbeitung, ohne Zusatz
+von Zucker oder anderen Süssstoffen
+nicht für die industrielle Weiterverarbeitung oder mit
+Zusatz von Zucker oder anderen Süssstoffen
+für die industrielle Weiterverarbeitung, ohne Zusatz
+von Zucker oder anderen Süssstoffen
+
+632.319
+
+Freihandelsverordnung 2
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
+
+20 90
+
+90 10
+
+22.50 MA, MX
+15.50
 
 CL
 
@@ -4609,10 +4674,12 @@ KR, SACU, JP, CO, RS, PE, BA
 RS
 CN
 MA, CL, KR, SACU, EG, CA, JP, GCC, CO, RS, AL, PE, ME,
-BA, CN
+BA, CAS, CN
 TR, IL, MA, MX, SG, CL, KR, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
+AL, UA, PE, HK, ME, BA, CAS, CN
 MA, MK, SG
+
+90 21/90 29
 
 frei
 
@@ -4621,63 +4688,11 @@ frei
 frei
 frei
 
-49
-
-CN
-8.— MA, MX
-CL, KR, SACU, JP, CO, RS, PE, BA
-CN
-22.50 MA, MX
-
-15.50
-
-90 21/90 29
-
 0812. 10 00
 90 10
 
-EG
-
 frei
 frei
-
-MX, CL, KR, SACU, EG, CA, JP, GCC, CO, RS, AL, PE, ME,
-BA, CN
-CN
-TR, IL, MA, MX, SG, CL, KR, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
-
-für die industrielle Weiterverarbeitung, ohne Zusatz
-von Zucker oder anderen Süssstoffen
-für die industrielle Weiterverarbeitung, ohne Zusatz
-von Zucker oder anderen Süssstoffen
-nicht für die industrielle Weiterverarbeitung oder mit
-Zusatz von Zucker oder anderen Süssstoffen
-für die industrielle Weiterverarbeitung, ohne Zusatz
-von Zucker oder anderen Süssstoffen
-
-für die industrielle Weiterverarbeitung, ohne Zusatz
-von Zucker oder anderen Süssstoffen
-für die industrielle Weiterverarbeitung, ohne Zusatz
-von Zucker oder anderen Süssstoffen
-Himbeeren für die industrielle Weiterverarbeitung
-
-für die industrielle Weiterverarbeitung, ohne Zusatz
-von Zucker oder anderen Süssstoffen
-
-632.319
-
-Zollbehandlung EFTA
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
 
 90 80
 
@@ -4695,6 +4710,54 @@ frei
 20 90
 
 frei
+
+51
+
+MX, CL, KR, SACU, EG, CA, JP, GCC, CO, RS, AL, PE, ME,
+BA, CAS, CN
+CN
+TR, IL, MA, MX, SG, CL, KR, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, HK, ME, BA, CAS, CN
+2.— MA, MX
+5.— IL, TN
+5.— MA
+5.— MX
+CL, SACU, EG, RS, AL
+CL, KR, SACU, EG, CO, RS, AL, PE
+CN
+TR, IL, MA, MK, MX, SG, CL, TN, LB, SACU, EG, JP, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+MA, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+MA, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+
+für die industrielle Weiterverarbeitung, ohne Zusatz
+von Zucker oder anderen Süssstoffen
+für die industrielle Weiterverarbeitung, ohne Zusatz
+von Zucker oder anderen Süssstoffen
+Himbeeren für die industrielle Weiterverarbeitung
+
+für die industrielle Weiterverarbeitung, ohne Zusatz
+von Zucker oder anderen Süssstoffen
+
+Erdbeeren
+Zitrusfrüchte
+Zitrusfrüchte; Himbeeren, Johannisbeeren
+Erdbeeren
+andere als Erdbeeren
+
+632.319
+
+Zollbehandlung EFTA
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
 
 30 00
 40 11
@@ -4715,7 +4778,14 @@ frei
 
 50 19
 
-50
+50 21
+50 29
+
+50 89
+50 99
+0814. 00 00
+
+52
 
 29.—
 30.40
@@ -4725,20 +4795,17 @@ frei
 frei
 1.—
 1.—
+frei
+frei
 
-2.— MA, MX
-5.— IL, TN
-5.— MA
-5.— MX
-CL, SACU, EG, RS, AL
-CL, KR, SACU, EG, CO, RS, AL, PE
-CN
-TR, IL, MA, MK, MX, SG, CL, TN, LB, SACU, EG, JP, CO, RS,
-AL, UA, PE, ME, BA, CN
-MA, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-MA, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
+1.—
+1.—
+frei
+frei
+frei
+frei
+frei
+
 9.— MK
 CL, LB, SACU, EG, JP, CO, RS, AL, UA, PE, ME, BA
 CN
@@ -4746,91 +4813,23 @@ CN
 LB, SACU, EG, JP, CO, RS, AL, UA, PE, ME, BA
 CN
 MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
+PE, HK, ME, BA, CAS, CN
 CN
 MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
+PE, HK, ME, BA, CAS, CN
+tropische Früchte
 8.— TR, IL
 8.— TR, IL, MK
+tropische Früchte
 KR, JP
+Persimonen
 KR, LB, SACU, EG, CO, PE
+tropische Früchte
 CN
 1.20 MK
 KR, LB, SACU, EG, JP, CO
-RS, AL
-
-Erdbeeren
-Zitrusfrüchte
-Zitrusfrüchte; Himbeeren, Johannisbeeren
-Erdbeeren
-andere als Erdbeeren
-
-tropische Früchte
-tropische Früchte
-Persimonen
-tropische Früchte
 tropische Früchte enthaltend
-
-632.319
-
-Freihandelsverordnung 2
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
-
-50 21
-50 29
-
-frei
-frei
-
-50 89
-50 99
-0814. 00 00
-
-1.—
-1.—
-frei
-frei
-frei
-frei
-frei
-
-0901. 11 00
-
-frei
-
-12 00
-21 00
-22 00
-
-frei
-frei
-frei
-
-90 11
-90 19
-
-frei
-frei
-
-90 20
-
-frei
-
-0902. 10 00/40 00
-
-frei
-
-51
-
+RS, AL
 PE
 tropische Früchte enthaltend
 CN
@@ -4848,37 +4847,40 @@ CN
 CN
 CN
 TR, IL, MA, MX, JO, SG, CL, TN, KR, SACU, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
-MX, KR, LB, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO,
-RS, AL, MK, UA, PE, HK, ME, BA, CN
-21.— IL
-MX, KR, LB, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO,
-RS, AL, MK, UA, PE, HK, ME, BA, CN
-35.— IL
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-35.— IL
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, RS, AL
-MX, KR, LB, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO,
-RS, AL, MK, UA, PE, HK, ME, BA, CN
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-MX, SG, CL, KR, LB, SACU, EG, TR, CA, PS, JP, GCC, CO,
-RS, AL, MK, UA, PE, HK, ME, BA, CN
+AL, UA, PE, HK, ME, BA, CAS, CN
 
 632.319
 
-Zollbehandlung EFTA
+Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
+
+0901. 11 00
+12 00
+21 00
+22 00
+
+frei
+frei
+frei
+frei
+
+90 11
+90 19
+
+frei
+frei
+
+90 20
+
+frei
+
+0902. 10 00/40 00
+
+frei
 
 0903. 00 00
 0904. 11 00/12 00
@@ -4901,6 +4903,52 @@ frei
 20 00
 
 frei
+
+53
+
+MX, KR, LB, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO,
+RS, AL, MK, UA, PE, HK, ME, BA, CAS, CN
+21.— IL
+MX, KR, LB, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO,
+RS, AL, MK, UA, PE, HK, ME, BA, CAS, CN
+35.— IL
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+35.— IL
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, RS, AL
+MX, KR, LB, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO,
+RS, AL, MK, UA, PE, HK, ME, BA, CAS, CN
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+MX, SG, CL, KR, LB, SACU, EG, TR, CA, PS, JP, GCC, CO,
+RS, AL, MK, UA, PE, HK, ME, BA, CAS, CN
+MX, SG, CL, TR, KR, LB, SACU, CA, JP, GCC, UA, CAS, CN
+TR, IL, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, MK, MX, JO, SG, CL, KR, LB, SACU, EG, CA, JP,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, CA, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+TR, IL, SG, CL, KR, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+
+Zollkontingente; besondere Bestimmungen
+
+632.319
+
+Zollbehandlung EFTA
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
 
 0907. 10 00/20 00
 
@@ -4938,54 +4986,6 @@ frei
 
 frei
 
-52
-
-MX, SG, CL, TR, KR, LB, SACU, CA, JP, GCC, UA, CN
-TR, IL, MX, JO, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
-TR, IL, MA, MK, MX, JO, SG, CL, KR, LB, SACU, EG, CA, JP,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, CA, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-TR, IL, SG, CL, KR, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-TR, IL, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
-BA, CN
-TR, IL, MX, SG, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
-BA, CN
-TR, IL, MX, SG, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
-BA, CN
-TR, IL, MA, MX, SG, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-
-Zollkontingente; besondere Bestimmungen
-
-632.319
-
-Freihandelsverordnung 2
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
-
 61 10
 
 frei
@@ -5007,6 +5007,53 @@ frei
 
 frei
 frei
+
+54
+
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+TR, IL, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
+BA, CAS, CN
+TR, IL, MX, SG, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
+BA, CAS, CN
+TR, IL, MX, SG, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
+BA, CAS, CN
+TR, IL, MA, MX, SG, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+TR, IL, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+MX, SG
+Fenchelfrüchte; Wacholderbeeren
+TR, IL, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
+UA, PE, HK, ME, BA, CAS, CN
+TR, IL, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+MX, SG
+Fenchelfrüchte; Wacholderbeeren
+TR, IL, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+
+632.319
+
+Freihandelsverordnung 2
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
 
 20 00
 
@@ -5033,67 +5080,6 @@ frei
 99 90
 1002. 90 10
 90 40
-
-53
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-TR, IL, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-TR, IL, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-MX, SG
-Fenchelfrüchte; Wacholderbeeren
-TR, IL, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-TR, IL, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-MX, SG
-Fenchelfrüchte; Wacholderbeeren
-TR, IL, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-TR, IL, MA, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-ME, BA, CN
-TR, IL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-TR, IL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
-CL
-Curry
-TR, IL, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-MA, MX, JO, SG, CA
-Thymian; Lorbeerblätter
-CN
-1.— CA
-CN
-CN
-CN
-CN
-KR, RS, AL, UA, HK, ME, BA, CN
-CN
-CN
-
-632.319
-
-Zollbehandlung EFTA
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-anwend- Normalanbarer satz minus
-
 90 90
 1003. 90 10/90 30
 90 60
@@ -5105,6 +5091,71 @@ anwend- Normalanbarer satz minus
 90 40
 90 90
 1006. 10 10
+
+55
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+TR, IL, MA, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
+ME, BA, CAS, CN
+TR, IL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+TR, IL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
+ME, BA, CAS, CN
+CL
+Curry
+TR, IL, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+MA, MX, JO, SG, CA
+Thymian; Lorbeerblätter
+CN
+1.— CA
+CN
+CN
+CN
+CN
+KR, RS, AL, UA, HK, ME, BA, CN
+CN
+CN
+KR, JP, RS, AL, HK, ME, BA, CN
+CN
+CN
+KR, RS, AL, UA, HK, ME, BA, CN
+CN
+CN
+KR, JP, RS, AL, UA, HK, ME, BA, CN
+CN
+CN
+KR, CO, RS, AL, UA, PE, HK, ME, BA, CN
+–.60 TR, IL
+
+632.319
+
+Zollbehandlung EFTA
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+anwend- Normalanbarer satz minus
+
 10 21/10 29
 10 90
 20 10
@@ -5120,78 +5171,6 @@ anwend- Normalanbarer satz minus
 90 10
 90 21
 90 40
-
-54
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-KR, JP, RS, AL, HK, ME, BA, CN
-CN
-CN
-KR, RS, AL, UA, HK, ME, BA, CN
-CN
-CN
-KR, JP, RS, AL, UA, HK, ME, BA, CN
-CN
-CN
-KR, CO, RS, AL, UA, PE, HK, ME, BA, CN
-–.60 TR, IL
-CN
-–.60 TR, IL
-TR, IL, KR, LB, SACU, EG, RS, AL, HK, ME, BA, CN
-–.60 TR, IL
-CN
-–.60 TR, IL
-TR, IL, KR, LB, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
-3.— TR, IL, CO, PE
-CN
-3.— TR, IL
-TR, IL, MK, LB, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
-3.— TR, IL, CO, PE
-CN
-3.— TR, IL
-TR, IL, LB, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CN
-KR, JP, CO, UA, PE, CN
-CN
-1.90 CN
-CN
-
-Zollkontingente; besondere Bestimmungen
-
-632.319
-
-Freihandelsverordnung 2
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
-
 90 90
 1008. 10 10
 10 21
@@ -5202,136 +5181,6 @@ anwend- Normalanbarer satz minus
 29 21
 29 40
 29 90
-30 10
-30 20
-30 40
-30 90
-40 10
-40 40
-40 90
-50 10
-50 29
-50 40
-50 90
-60 20
-60 50
-60 90
-90 10
-90 24
-90 27
-90 40
-90 90
-1101. 00 41
-00 90
-
-55
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-24.30
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-KR, JP, CO, UA, PE, CN
-CN
-1.90 CN
-CN
-KR, JP, RS, AL, UA, HK, ME, BA, CN
-KR, JP, RS, AL, UA, HK, ME, BA, CN
-CN
-1.90 CN
-CN
-KR, JP, RS, AL, UA, HK, ME, BA, CN
-CN
-CN
-CN
-MA, KR, EG, JP, RS, AL, UA, HK, ME, BA, CN
-CN
-CN
-MA, KR, JP, CO, RS, AL, UA, PE, HK, ME, BA, CN
-CN
-PE
-CN
-MA, KR, JP, CO, RS, AL, UA, PE, HK, ME, BA, CN
-CN
-CN
-MA, KR, JP, RS, AL, UA, HK, ME, BA, CN
-CN
-KR, RS, AL, UA, HK, CN
-PE
-CN
-MA, KR, JP, CO, RS, AL, UA, PE, HK, ME, BA, CN
-CN
-KR, RS, AL, UA, HK, ME, BA, CN
-
-Kiwicha (Amaranthus caudatus L.)
-
-632.319
-
-Zollbehandlung EFTA
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-anwend- Normalanbarer satz minus
-
-1102. 20 90
-90 18
-90 48
-90 51
-90 59
-90 69
-1103. 11 11
-11 19
-11 91
-13 10
-19 11
-19 21
-19 31
-19 32
-19 39
-19 91
-20 11
-20 21
-20 91
-1104. 12 10
-19 11
-19 21
-19 91
-22 10
-22 90
-23 10
-29 11
-29 21
-29 22
-29 29/29 31
 
 56
 
@@ -5354,44 +5203,38 @@ frei
 frei
 frei
 frei
-frei
-frei
-frei
-frei
-frei
-frei
 
-KR, CO, RS, AL, UA, PE, HK, ME, BA, CN
-KR, RS, AL, UA, HK, ME, BA, CN
+CN
+–.60 TR, IL
+TR, IL, KR, LB, SACU, EG, RS, AL, HK, ME, BA, CN
+–.60 TR, IL
+CN
+–.60 TR, IL
+TR, IL, KR, LB, SACU, EG, CO, RS, AL, PE, HK, ME, BA,
+CAS, CN
+3.— TR, IL, CO, PE
+CN
+3.— TR, IL
+TR, IL, MK, LB, SACU, EG, CO, RS, AL, PE, HK, ME, BA,
+CAS, CN
+3.— TR, IL, CO, PE
+CN
+3.— TR, IL
+TR, IL, LB, SACU, EG, CO, RS, AL, PE, HK, ME, BA, CAS, CN
+KR, JP, CO, UA, PE, CR, CN
+CN
+1.90 CN
+CN
+KR, JP, CO, UA, PE, CR, CN
+CN
+1.90 CN
+CN
 KR, JP, RS, AL, UA, HK, ME, BA, CN
-6.50 CN
+KR, JP, RS, AL, UA, HK, ME, BA, CN
 CN
-KR, RS, AL, UA, HK, ME, BA, CN
+1.90 CN
 CN
-6.50 CN
-CN
-CN
-CN
-CN
-–.50 TR, IL
-CN
-–.50 TR, IL
-6.50 CN
-CN
-CN
-CN
-CN
-CN
-CN
-CN
-CN
-CN
-CN
-CN
-CN
-CN
-6.50 CN
-CN
+KR, JP, RS, AL, UA, HK, ME, BA, CN
 
 Zollkontingente; besondere Bestimmungen
 
@@ -5401,14 +5244,139 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
+30 10
+30 20
+30 40
+30 90
+40 10
+40 40
+40 90
+50 10
+50 29
+50 40
+50 90
+60 20
+60 50
+60 90
+90 10
+90 24
+90 27
+90 40
+90 90
+1101. 00 41
+00 90
+1102. 20 90
+90 18
+90 48
+90 51
+90 59
+90 69
+1103. 11 11
+11 19
+11 91
+13 10
+
+57
+
+frei
+24.30
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+CN
+CN
+CN
+MA, KR, EG, JP, RS, AL, UA, HK, ME, BA, CN
+CN
+CN
+MA, KR, JP, CO, RS, AL, UA, PE, HK, ME, BA, CN
+CN
+PE
+CN
+MA, KR, JP, CO, RS, AL, UA, PE, HK, ME, BA, CN
+CN
+CN
+MA, KR, JP, RS, AL, UA, HK, ME, BA, CN
+CN
+KR, RS, AL, UA, HK, CN
+PE
+CN
+MA, KR, JP, CO, RS, AL, UA, PE, HK, ME, BA, CN
+CN
+KR, RS, AL, UA, HK, ME, BA, CN
+KR, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+KR, RS, AL, UA, HK, ME, BA, CN
+KR, JP, RS, AL, UA, HK, ME, BA, CN
+6.50 CN
+CN
+KR, RS, AL, UA, HK, ME, BA, CN
+CN
+6.50 CN
+CN
+CN
+
+Kiwicha (Amaranthus caudatus L.)
+
+632.319
+
+Zollbehandlung EFTA
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+anwend- Normalanbarer satz minus
+
+19 11
+19 21
+19 31
+19 32
+19 39
+19 91
+20 11
+20 21
+20 91
+1104. 12 10
+19 11
+19 21
+19 91
+22 10
+22 90
+23 10
+29 11
+29 21
+29 22
+29 29/29 31
 29 39/29 91
 29 99
 30 11
@@ -5419,6 +5387,81 @@ anwend- Normalanbarer satz minus
 1105. 10 11
 10 90
 20 11
+
+58
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+frei
+frei
+27.—
+45.90
+27.—
+
+CN
+CN
+–.50 TR, IL
+CN
+–.50 TR, IL
+6.50 CN
+CN
+CN
+CN
+CN
+CN
+CN
+CN
+CN
+CN
+CN
+CN
+CN
+CN
+6.50 CN
+CN
+CN
+CN
+8.30 CN
+7.70 CN
+9.50 CN
+CN
+CO, PE, CR, CN
+CN
+CN
+CN
+
+Zollkontingente; besondere Bestimmungen
+
+632.319
+
+Freihandelsverordnung 2
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
+
 20 90
 1106. 10 90
 20 10
@@ -5435,17 +5478,12 @@ anwend- Normalanbarer satz minus
 11 20
 11 90
 12 10
+12 20
+12 90
+13 10
+13 20
+13 90
 
-57
-
-frei
-frei
-
-frei
-frei
-27.—
-45.90
-27.—
 45.90
 frei
 frei
@@ -5462,39 +5500,47 @@ frei
 frei
 frei
 2.40
+frei
+frei
+frei
+frei
+1.60
 
-CN
-CN
-8.30 CN
-7.70 CN
-9.50 CN
-CN
-CO, PE, CN
-CN
-CN
-CN
+59
+
 CN
 SACU, CO, PE, CN
 1.— TR, IL
-TR, IL, KR, SACU, CO, RS, AL, PE, HK, ME, BA, CN
+TR, IL, KR, SACU, CO, RS, AL, PE, HK, ME, BA, CAS, CN
 TR
 Bananenmehl; von Haselnüssen
 IL
 Bananenmehl
 KR, LB, SACU, JP, CO, RS, AL, PE, HK, ME, BA, CN
 CN
-CO, PE, CN
+CO, PE, CR, CN
 CN
 CN
-CO, PE, CN
+CO, PE, CR, CN
 CN
 CN
 5.— TR, IL, CO, UA, PE
 CN
 5.— TR, IL
-TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
+BA, CAS
 CN
 5.— TR, IL, CO, UA, PE
+CN
+5.— TR, IL
+TR, IL, KR, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
+BA, CAS, CN
+3.— TR, IL, CO, UA, PE
+CN
+3.— TR, IL
+TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
+BA, CAS
+CN
 
 632.319
 
@@ -5502,17 +5548,9 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
 
-12 20
-12 90
-13 10
-13 20
-13 90
 14 10
 14 20
 14 90
@@ -5527,14 +5565,12 @@ anwend- Normalanbarer satz minus
 20 90
 1109. 00 00
 1201. 10 00
+90 26/90 27
+90 91
+90 99
 
-58
+60
 
-frei
-frei
-frei
-frei
-1.60
 frei
 frei
 1.60
@@ -5549,37 +5585,39 @@ frei
 2.40
 1.20
 
-CN
-5.— TR, IL
-TR, IL, KR, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
-BA, CN
-3.— TR, IL, CO, UA, PE
-CN
-3.— TR, IL
-TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-CN
+frei
+
 6.— TR, IL, CO, PE
 CN
 6.— TR, IL
-TR, IL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA
+TR, IL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
+CAS
 CN
 3.— TR, IL, CO, PE
 CN
 3.— TR, IL
-TR, IL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA
+TR, IL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
+CAS
 CN
 5.— TR, IL, CO, PE
 CN
 5.— TR, IL
-TR, IL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA
+TR, IL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
+CAS
 CN
 5.— TR, IL, CO, UA, PE
 CN
 5.— TR, IL
-TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
+BA, CAS
 CN
 CN
-–.10 CO, PE
+–.10 CO, PE, CR
+–.05 CN
+–.05 CN
+CN
+–.10 CO, PE, CR
+–.05 CN
 
 Zollkontingente; besondere Bestimmungen
 
@@ -5589,18 +5627,11 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
 
-90 26/90 27
-90 91
-90 99
 1202. 30 00
 
-frei
 frei
 
 41 23
@@ -5620,7 +5651,6 @@ frei
 42 91
 
 frei
-frei
 
 42 99
 
@@ -5634,40 +5664,49 @@ frei
 –.08
 
 1204. 00 23
+00 24
+00 26/00 27
+00 91
+00 99
 
-59
+frei
+frei
 
-–.05 CN
-–.05 CN
-CN
-–.10 CO, PE
-–.05 CN
-TR, IL, SG, EG, CA, RS, AL, UA, ME, BA
+61
+
+frei
+
+TR, IL, SG, EG, CA, RS, AL, UA, ME, BA, CAS
 –.10 KR, SACU, JP, GCC, CO, PE
 –.05 CN
 5.10 CN
 4.35 CN
 –.05 CN
 TR, IL, MX, SG, KR, SACU, EG, CA, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-TR, IL, SG, EG, CA, RS, AL, UA, ME, BA
+UA, PE, HK, ME, BA, CAS, CN
+TR, IL, SG, EG, CA, RS, AL, UA, ME, BA, CAS
 –.10 KR, SACU, JP, GCC, CO, PE
 –.05 CN
 CN
 5.70 CN
 –.05 CN
 TR, IL, MX, SG, KR, SACU, EG, CA, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
-TR, IL, SG, EG, CA, RS, AL, UA, ME, BA
+UA, PE, HK, ME, BA, CAS, CN
+TR, IL, SG, EG, CA, RS, AL, UA, ME, BA, CAS
 –.10 KR, SACU, JP, GCC, CO, PE
 –.05 CN
 8.30 CN
 7.70 CN
 –.05 CN
 TR, IL
-–.10 CO, PE
+–.10 CO, PE, CR
 –.05 CN
 5.05 CN
+4.30 CN
+–.05 CN
+MX, KR, CA, JP, RS, AL, HK, ME, BA, CR, CN
+CA
+–.10 CO, PE, CR
 
 Zollkontingente; besondere Bestimmungen
 
@@ -5677,19 +5716,8 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
-
-00 24
-00 26/00 27
-00 91
-00 99
-
-frei
-frei
 
 1205. 10 23
 10 24
@@ -5714,40 +5742,46 @@ frei
 frei
 
 1207. 10 23
+10 24
+10 26
+10 27
+10 91/10 99
 
-60
+frei
 
-4.30 CN
-–.05 CN
-MX, KR, CA, JP, RS, AL, HK, ME, BA, CN
-CA
-–.10 CO, PE
+62
+
 –.05 CN
 5.30 CN
 4.55 CN
 –.05 CN
-–.10 KR, SACU, JP, CO, PE
+–.10 KR, SACU, JP, CO, PE, CR
 –.05 CN
 –.05 CN
-–.10 KR, SACU, JP, CO, PE
+–.10 KR, SACU, JP, CO, PE, CR
 –.05 CN
 5.30 CN
 4.55 CN
 –.05 CN
-–.10 KR, SACU, JP, CO, PE
+–.10 KR, SACU, JP, CO, PE, CR
 –.05 CN
 –.05 CN
-–.10 KR, SACU, JP, CO, PE
-–.05 CN
-–.05 CN
-SG, CA
-–.10 KR, SACU, JP, CO, PE
+–.10 KR, SACU, JP, CO, PE, CR
 –.05 CN
 –.05 CN
 SG, CA
-–.10 KR, SACU, JP, CO, PE
+–.10 KR, SACU, JP, CO, PE, CR
+–.05 CN
+–.05 CN
+SG, CA
+–.10 KR, SACU, JP, CO, PE, CR
 –.05 CN
 6.05 CN
+5.30 CN
+–.25 CN
+–.30 CN
+TR, IL
+–.10 KR, LB, SACU, JP
 
 Zollkontingente; besondere Bestimmungen
 
@@ -5757,18 +5791,8 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
-
-10 24
-10 26
-10 27
-10 91/10 99
-
-frei
 
 21 00
 29 23
@@ -5795,22 +5819,23 @@ frei
 50 26/50 27
 50 91
 
-61
+frei
+
+50 99
 
 frei
 
-5.30 CN
-–.25 CN
-–.30 CN
-TR, IL
-–.10 KR, LB, SACU, JP
+60 23
+
+63
+
 –.05 CN
-–.10 KR, LB, SACU, JP, CO, PE
+–.10 KR, LB, SACU, JP, CO, PE, CR
 –.05 CN
 2.85 CN
 2.15 CN
 –.05 CN
-–.10 KR, LB, SACU, JP, CO, PE
+–.10 KR, LB, SACU, JP, CO, PE, CR
 –.05 CN
 6.40 CN
 5.75 CN
@@ -5821,16 +5846,21 @@ TR, IL
 7.10 CN
 6.40 CN
 –.05 CN
-MA, MX, SG
+MA, MX, SG, CR
 –.10 KR, LB, SACU, JP, CO, PE
 –.05 CN
-–.10 KR, LB, SACU, JP, CO, PE
+–.10 KR, LB, SACU, JP, CO, PE, CR
 –.05 CN
 2.85 CN
 2.15 CN
 –.05 CN
 TR, IL, CA
 –.10 KR, LB, SACU, JP, CO, PE
+–.05 CN
+TR, IL
+–.10 KR, LB, SACU, JP, CO, PE
+–.05 CN
+3.55 CN
 
 Zollkontingente; besondere Bestimmungen
 
@@ -5840,17 +5870,9 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
 
-50 99
-
-frei
-
-60 23
 60 24
 60 26/60 27
 60 91/60 99
@@ -5865,9 +5887,6 @@ frei
 91 15
 91 16/91 17
 91 18/91 19
-
-62
-
 99 23
 99 24
 99 25/99 26
@@ -5882,11 +5901,16 @@ frei
 
 frei
 
-–.05 CN
-TR, IL
-–.10 KR, LB, SACU, JP, CO, PE
-–.05 CN
-3.55 CN
+1208. 10 90
+90 10
+90 90
+
+64
+
+frei
+–.50
+frei
+
 2.85 CN
 –.05 CN
 –.10 KR, LB, SACU, JP
@@ -5906,14 +5930,19 @@ TR, IL
 4.30 CN
 –.05 CN
 TR, IL
-–.10 KR, LB, SACU, JP, CO, PE
+–.10 KR, LB, SACU, JP, CO, PE, CR
 –.05 CN
 7.15 CN
 6.45 CN
 –.05 CN
 TR, IL
-–.10 KR, LB, SACU, JP, CO, PE
+–.10 KR, LB, SACU, JP, CO, PE, CR
 –.05 CN
+KR, LB, SACU, JP, CO, RS, AL, PE, HK, ME, BA
+CN
+–.50 TR, IL
+–.50 TR, IL
+KR, LB, SACU, JP, CO, RS, AL, PE, HK, ME, BA
 
 Zollkontingente; besondere Bestimmungen
 
@@ -5923,22 +5952,11 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
-
-1208. 10 90
-90 10
-90 90
-
-frei
-–.50
 
 1209. 10 90
 
-frei
 –.50
 frei
 
@@ -5964,10 +5982,12 @@ frei
 
 29 12
 29 19
-29 60
 
 frei
 frei
+
+29 60
+
 frei
 
 29 70
@@ -5988,39 +6008,44 @@ frei
 
 frei
 
-63
+99 12/99 19
+99 99
 
-KR, LB, SACU, JP, CO, RS, AL, PE, HK, ME, BA
-CN
-–.50 TR, IL
-–.50 TR, IL
-KR, LB, SACU, JP, CO, RS, AL, PE, HK, ME, BA
+frei
+frei
+
+65
+
 CN
 MX, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
+PE, HK, ME, BA, CAS, CN
 TR, IL, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
+PE, ME, BA, CAS, CN
 TR, IL, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, PE,
-ME, BA, CN
+ME, BA, CAS, CN
 TR, IL, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, PE,
-ME, BA, CN
+ME, BA, CAS, CN
 TR, IL, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA,
-PE, ME, BA, CN
+PE, ME, BA, CAS, CN
 TR, IL, KR, SACU, CA, JP, GCC, CO, RS, AL, UA, PE, ME, BA,
+CAS, CN
 CN
-CN
-TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, ME, BA, CN
+TR, IL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, ME, BA,
+CAS, CN
 TR, IL, KR, SACU, CA, JP, GCC, CO, RS, AL, UA, PE, ME, BA,
-CN
+CAS, CN
 CN
 KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA, PE, ME,
-BA, CN
+BA, CAS, CN
 TR, IL, MX, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
+UA, PE, HK, ME, BA, CAS, CN
 MX, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
+PE, HK, ME, BA, CAS, CN
 MX, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
+PE, HK, ME, BA, CAS, CN
+CN
+MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CAS, CN
 
 Zollkontingente; besondere Bestimmungen
 
@@ -6030,19 +6055,11 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
-
-99 12/99 19
-99 99
-
-frei
-frei
 
 1210. 10 00
 
@@ -6098,40 +6115,46 @@ frei
 
 frei
 
-64
+99 90
 
-CN
-MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
+frei
+frei
+
+66
+
 MX, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA,
-CN
+CAS, CN
 MX, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA,
-CN
+CAS, CN
 TR, IL, MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
+AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
+AL, UA, PE, HK, ME, BA, CAS, CN
 MA
 andere als Süssholzwurzeln
 TR, IL, MA, MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC,
-RS, AL, UA, HK, ME, BA, CN
+RS, AL, UA, HK, ME, BA, CAS, CN
 –.50 TR, IL, MA
 TR, IL, MA, MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC,
-RS, AL, UA, HK, ME, BA, CN
+RS, AL, UA, HK, ME, BA, CAS, CN
 MX, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
+HK, ME, BA, CAS, CN
 TR, MA, MX, SG, KR, LB, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, HK, ME, BA, CN
+UA, PE, HK, ME, BA, CAS, CN
 TR, MA, MX, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
+PE, HK, ME, BA, CAS, CN
 MX, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, SG, UA,
-PE, HK, ME, BA, CN
+PE, HK, ME, BA, CAS, CN
 MX, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, SG, UA,
-PE, HK, ME, BA, CN
+PE, HK, ME, BA, CAS, CN
+TR, MA, TN
+Steine und Kerne von Aprikosen, Pfirsichen (einschliesslich Brugnolen und Nektarinen) oder Pflaumen
+JO
+frische Weinblätter für die menschliche Ernährung
 
 632.319
 
@@ -6139,60 +6162,48 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
-frei
-
-TR, MA, TN
+anwend- Normalanbarer satz minus
 
 frei
-frei
 
-JO
 SG
 
 frei
 
-Steine und Kerne von Aprikosen, Pfirsichen (einschliesslich Brugnolen und Nektarinen) oder Pflaumen
-frische Weinblätter für die menschliche Ernährung
-andere als Steine und Kerne von Aprikosen, Pfirsichen
-(einschliesslich Brugnolen und Nektarinen) oder
-Pflaumen
-
 MX, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
+HK, ME, BA, CAS, CN
 MX, KR, JP, RS, AL, HK, ME, BA, CN
 CN
 MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
+ME, BA, CAS, CN
 MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
+ME, BA, CAS, CN
 MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
-BA, CN
+BA, CAS, CN
 TR, IL, MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
+HK, ME, BA, CAS, CN
 TR, IL, MX, SG, KR, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
+HK, ME, BA, CAS, CN
 CL
 andere als Schellack
 TR, IL, MA, MX, SACU, EG, JP, UA, CN
 TR, IL, MA, MX, CL, KR, SACU, EG, SG, CA, PS, JP, GCC,
-CO, RS, AL, MK, LB, UA, PE, HK, ME, BA, CN
+CO, RS, AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MX, CL, KR, SACU, EG, SG, CA, PS, JP, GCC,
-CO, RS, AL, MK, LB, UA, PE, HK, ME, BA, CN
+CO, RS, AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
 TR, MX, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
 IL
 für die Zubereitung von Getränken; von Pyrethrum
 oder von rotenonhaltigen Wurzeln
-
-anwend- Normalanbarer satz minus
-
-99 90
+MA
+von Pyrethrum oder von rotenonhaltigen Wurzeln
+MX, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
 
 1213. 00 10
 00 91/00 99
@@ -6234,7 +6245,16 @@ frei
 frei
 frei
 
-65
+20 11
+
+67
+
+frei
+frei
+
+andere als Steine und Kerne von Aprikosen, Pfirsichen
+(einschliesslich Brugnolen und Nektarinen) oder
+Pflaumen
 
 632.319
 
@@ -6242,19 +6262,14 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
-20 11
 20 19
 
-frei
-frei
 frei
 
 20 21/20 29
@@ -6298,50 +6313,48 @@ frei
 
 1504. 10 10
 
-66
+frei
+
+10 91
 
 frei
 
-MA
-MX, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
+68
+
 26.— MX
 KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
+LB, UA, PE, HK, ME, BA, CAS, CN
 MX, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
 IL, MA, JO, TN
+chemisch modifiziert
 TR, MX, SG, CL, KR, LB, SACU, EG, CA, PS, JP, GCC, CO,
-RS, AL, MK, UA, PE, HK, ME, BA, CN
+RS, AL, MK, UA, PE, HK, ME, BA, CAS, CN
 IL, MA, JO, TN
+chemisch modifiziert
 TR, MX, SG, CL, KR, LB, SACU, EG, CA, PS, JP, GCC, CO,
-RS, AL, MK, UA, PE, HK, ME, BA, CN
+RS, AL, MK, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-MA
-
-von Pyrethrum oder von rotenonhaltigen Wurzeln
-
-chemisch modifiziert
-chemisch modifiziert
-
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 pflanzliche Stoffe der hauptsächlich zur Herstellung
+MA
 von Besen oder Bürsten verwendeten Art (z.B. Sorgho,
 Piassava, Reiswurzel, Istel)
-
 TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
 CA
 in Kapselform für den Einzelverkauf aufgemacht
 6.— CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 
 632.319
 
@@ -6349,17 +6362,11 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
-
-10 91
-
-frei
 
 10 98
 
@@ -6396,40 +6403,44 @@ frei
 frei
 frei
 
-67
+1505. 00 19
 
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+69
+
+frei
+
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, zu technischen Zwecken
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 14.55 CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, zu technischen Zwecken
-EG, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+EG, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 CA
 zu technischen Zwecken oder für die menschliche
 Ernährung in Kapselform für den Einzelverkauf aufgemacht
 15.70 CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, zu technischen Zwecken
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 14.55 CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, zu technischen Zwecken
-EG, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+EG, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 CA
 zu technischen Zwecken oder für die menschliche
 Ernährung in Kapselform für den Einzelverkauf aufgemacht
 15.70 CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, zu technischen Zwecken
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 14.55 CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, zu technischen Zwecken
-EG, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+EG, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 CA
 zu technischen Zwecken oder für die menschliche
 Ernährung in Kapselform für den Einzelverkauf aufgemacht
+15.70 CN
+TR, IL, KR, SACU, EG, JP, GCC, UA, CN
 
 632.319
 
@@ -6437,15 +6448,12 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
-1505. 00 19
 00 99
 1506. 00 91
 
@@ -6459,46 +6467,39 @@ anwend- Normalanbarer satz minus
 1509. 10 10
 10 91
 
-68
-
-frei
 frei
 1.50
 frei
 frei
 
-15.70 CN
-TR, IL, KR, SACU, EG, JP, GCC, UA, CN
+frei
+frei
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
 TR, IL, KR, SACU, EG, JP, GCC, UA
 CN
 KR, JP, CO, UA, PE
-TR, IL
-
-frei
-frei
-
+TR, IL, CR
 148.— LB, EG
 14.15 CN
 KR, JP, CO, UA, PE
 TR, IL
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
 158.20 LB, EG
 15.70 CN
-TR, IL, KR, CO, RS, AL, PE, ME, BA
-TR, IL, KR, CO, RS, AL, PE, HK, ME, BA
-TR, IL, KR, CO, RS, AL, PE, HK, ME, BA
-TR, IL, KR, CO, RS, AL, PE, HK, ME, BA
-TR, IL, KR, CO, RS, AL, PE, HK, ME, BA
+TR, IL, KR, CO, RS, AL, PE, ME, BA, CR
+TR, IL, KR, CO, RS, AL, PE, HK, ME, BA, CR
+TR, IL, KR, CO, RS, AL, PE, HK, ME, BA, CR
+TR, IL, KR, CO, RS, AL, PE, HK, ME, BA, CR
+TR, IL, KR, CO, RS, AL, PE, HK, ME, BA, CR
 5.50 TR, IL, MA, PS, JO, JP
-TR, IL, MA, JO, TN, LB, RS, AL, UA, ME, BA
+TR, IL, MA, JO, TN, LB, RS, AL, UA, ME, BA, CAS
 JO
 
 frei
@@ -6514,8 +6515,13 @@ frei
 LB
 
 frei
+frei
 
 EG
+ME
+5.50 TR, IL, MA, JO
+
+70
 
 zu technischen Zwecken
 Klauenöl, Knochenfett und Knochenöl, zu technischen
@@ -6536,6 +6542,8 @@ für die menschliche Ernährung: jährliches Zollkontingent von 500 t
 für die menschliche Ernährung: jährliches Zollkontingent von 1000 t
 nicht zu technischen Zwecken: jährliches Zollkontingent von 500 t
 jährliches Zollkontingent von 500 t
+für die menschliche Ernährung: jährliches Zollkontingent von 100 t
+nicht zu technischen Zwecken
 
 632.319
 
@@ -6543,20 +6551,11 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
-ME
-
-für die menschliche Ernährung: jährliches Zollkontingent von 100 t
-nicht zu technischen Zwecken
-
 anwend- Normalanbarer satz minus
-
-frei
 
 60.60
 61.—
@@ -6580,15 +6579,18 @@ frei
 86.70
 87.—
 
-69
+1510. 00 91
 
-5.50 TR, IL, MA, JO
+71
+
+frei
+
 5.50 PS
 CL
 40.60 KR, SACU, JP
 CO, PE
 18.60 CN
-TR, IL, MA, JO, TN, LB, EG, RS, AL, UA, ME, BA
+TR, IL, MA, JO, TN, LB, EG, RS, AL, UA, ME, BA, CAS
 EG
 AL
 5.50 TR, IL, MA, JO, TN, LB
@@ -6598,18 +6600,21 @@ CL
 CO, PE
 28.30 CN
 5.50 TR, IL, MA, PS, JO, JP
-TR, IL, MA, JO, TN, LB, EG, RS, AL, UA, ME, BA
+TR, IL, MA, JO, TN, LB, EG, RS, AL, UA, ME, BA, CAS
 5.50 TR, IL, MA, JO, TN, LB, EG
 5.50 PS
 CL, CO, PE
 40.60 KR, SACU, JP
 19.40 CN
-TR, IL, MA, JO, TN, LB, EG, RS, AL, ME, BA
+TR, IL, MA, JO, TN, LB, EG, RS, AL, ME, BA, CAS
 5.50 TR, IL, MA, JO, TN, LB, EG
 5.50 PS
 CL
 57.30 KR, SACU, JP
 CO, PE
+29.10 CN
+TR, IL, MA, TN, KR, LB, JP, CO, RS, AL, UA, PE, ME, BA,
+CAS
 
 zu technischen Zwecken
 nicht zu technischen Zwecken: jährliches Zollkontingent von 500 t
@@ -6622,23 +6627,19 @@ nicht zu technischen Zwecken
 zu technischen Zwecken
 nicht zu technischen Zwecken
 
+zu technischen Zwecken
+
 632.319
 
 Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
-
-1510. 00 91
-
-frei
 
 00 99
 
@@ -6684,24 +6685,27 @@ frei
 19 18
 19 19
 19 98
+19 99
+21 90
 
 frei
 frei
 frei
 frei
+frei
+frei
 
-70
+72
 
-29.10 CN
-TR, IL, MA, TN, KR, LB, JP, CO, RS, AL, UA, PE, ME, BA
 13.40 CN
-TR, IL, MA, TN, KR, LB, JP, CO, RS, AL, UA, PE, ME, BA
+TR, IL, MA, TN, KR, LB, JP, CO, RS, AL, UA, PE, ME, BA,
+CAS
 14.55 CN
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
 TR, IL, KR, LB, CO, RS, AL, UA, PE, ME, BA
 UA
 UA, BA
@@ -6709,18 +6713,19 @@ TR, IL, KR, LB, CO, RS, AL, PE, ME, BA
 TR, IL, KR, LB, CO, RS, AL, PE, ME, BA
 TR, IL, KR, LB, CO, RS, AL, PE, ME, BA
 TR, IL, KR, LB, CO, RS, AL, PE, ME, BA
-TR, IL, KR, LB, CO, RS, AL, UA, PE, ME, BA
+TR, IL, KR, LB, CO, RS, AL, UA, PE, ME, BA, CAS
 13.40 CN
-TR, IL, KR, LB, CO, RS, AL, UA, PE, ME, BA
+TR, IL, KR, LB, CO, RS, AL, UA, PE, ME, BA, CAS
 14.55 CN
-TR, IL, KR, LB, CO, RS, AL, UA, PE, ME, BA
+TR, IL, KR, LB, CO, RS, AL, UA, PE, ME, BA, CAS
 15.70 CN
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
 
-zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
@@ -6743,6 +6748,8 @@ zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
+zu technischen Zwecken
+zu technischen Zwecken
 
 632.319
 
@@ -6750,16 +6757,12 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
-19 99
-21 90
 29 18
 29 19
 29 98
@@ -6772,8 +6775,6 @@ anwend- Normalanbarer satz minus
 99 99
 1515. 11 90
 
-frei
-frei
 frei
 frei
 frei
@@ -6814,43 +6815,39 @@ frei
 
 frei
 
-90 13
+73
 
-frei
-
-71
-
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, CA, CO, RS, AL, PE, ME, BA
-TR, IL, KR, CA, CO, RS, AL, PE, ME, BA
-TR, IL, KR, CA, CO, RS, AL, PE, ME, BA
-TR, IL, KR, CA, CO, RS, AL, PE, ME, BA
-TR, IL, KR, CA, CO, RS, AL, PE, ME, BA
-TR, IL, KR, CA, CO, RS, AL, PE, ME, BA
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, CA, CO, RS, AL, PE, ME, BA, CR
+TR, IL, KR, CA, CO, RS, AL, PE, ME, BA, CR
+TR, IL, KR, CA, CO, RS, AL, PE, ME, BA, CR
+TR, IL, KR, CA, CO, RS, AL, PE, ME, BA, CR
+TR, IL, KR, CA, CO, RS, AL, PE, ME, BA, CR
+TR, IL, KR, CA, CO, RS, AL, PE, ME, BA, CR
 KR, EG, RS, AL, ME, BA
 13.40 CN
 14.55 CN
 15.70 CN
 TR, IL, KR, LB, EG, CO, RS, AL, PE, ME, BA
-TR, IL, KR, LB, EG, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, LB, EG, CO, RS, AL, UA, PE, ME, BA
-TR, IL, KR, LB, EG, CA, JP, CO, RS, AL, UA, PE, ME, BA
+TR, IL, KR, LB, EG, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, LB, EG, CO, RS, AL, UA, PE, ME, BA, CAS
+TR, IL, KR, LB, EG, CA, JP, CO, RS, AL, UA, PE, ME, BA,
+CAS
 14.55 CN
-TR, IL, KR, LB, EG, CA, JP, CO, RS, AL, UA, PE, ME, BA
+TR, IL, KR, LB, EG, CA, JP, CO, RS, AL, UA, PE, ME, BA,
+CAS
 15.70 CN
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, HK, ME, BA
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, HK, ME, BA,
+CAS
 13.40 CN
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, HK, ME, BA
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, HK, ME, BA,
+CAS
 14.55 CN
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, HK, ME, BA
-15.70 CN
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA
-13.10 CN
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, HK, ME, BA,
+CAS
 
 zu technischen Zwecken
 zu technischen Zwecken
@@ -6863,10 +6860,7 @@ zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
-zu technischen Zwecken
-zu technischen Zwecken
 
-zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
@@ -6882,13 +6876,15 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
+
+90 13
+
+frei
 
 90 18
 
@@ -6933,42 +6929,40 @@ frei
 frei
 frei
 frei
-frei
 
-frei
+74
 
-72
-
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA
+15.70 CN
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA, CAS
+13.10 CN
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA, CAS
 14.55 CN
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA, CAS
 15.70 CN
 12.— IL
-TR, MA, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA
+TR, MA, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA, CAS
 12.— IL
 14.55 CN
-TR, MA, KR, LB, EG, JP, CO, RS, AL, PE, ME, BA
+TR, MA, KR, LB, EG, JP, CO, RS, AL, PE, ME, BA, CAS
 12.— IL
 15.70 CN
 TR, IL, KR, LB, EG, JP, RS, AL, UA, ME, BA
 14.55 CN
 TR, IL, KR, LB, EG, JP, RS, AL, UA, ME, BA
 15.70 CN
-TR, IL, KR, LB, EG, JP, CO, RS, AL, PE, ME, BA
+TR, IL, KR, LB, EG, JP, CO, RS, AL, PE, ME, BA, CAS
 14.55 CN
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA, CAS
 KR
 15.70 CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+EG, CA, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 JP
 TR, IL, FO, RS, AL, ME, BA
 MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG, GCC,
-CO, UA, PE, HK
-CA
+CO, UA, PE, HK, CAS
 
-JP
-
+zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
@@ -6983,10 +6977,6 @@ vollständig aus Fischen hergestellt
 zu technischen Zwecken
 zu technischen Zwecken, vollständig aus Fischen oder
 Meeressäugetieren hergestellt
-vollständig aus Fischen oder Meeressäugetieren hergestellt, zu technischen Zwecken oder für die menschliche Ernährung in Kapselform für den Einzelverkauf
-aufgemacht
-zu technischen Zwecken, vollständig aus Fischen
-hergestellt
 
 632.319
 
@@ -6994,15 +6984,21 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
 10 99
+
+frei
+
+CA
+
+frei
+
+JP
 
 frei
 frei
@@ -7034,46 +7030,36 @@ bT
 
 bT
 
-10 72
-
-bT
-
-10 77
-
-bT
-
-73
+75
 
 16.45 CN
 TR, IL, FO, RS, AL, ME, BA
 MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG, GCC,
-CO, UA, PE, HK
+CO, UA, PE, HK, CAS
 CA
 
 JP
 17.60 CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, CAS
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA, CAS
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA, CAS
 KR
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-10.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-10.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 
+vollständig aus Fischen oder Meeressäugetieren hergestellt, zu technischen Zwecken oder für die menschliche Ernährung in Kapselform für den Einzelverkauf
+aufgemacht
+zu technischen Zwecken, vollständig aus Fischen
+hergestellt
 zu technischen Zwecken
 zu technischen Zwecken, vollständig aus Fischen oder
 Meeressäugetieren hergestellt
@@ -7093,13 +7079,16 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
+
+10 72
+
+bT
+
+10 77
+
+bT
 
 10 82
 
@@ -7135,51 +7124,43 @@ bT
 90 79
 90 81
 90 89
-90 91
-90 99
-1518. 00 11
-00 19
-00 81
 
-74
-
-frei
-9.—
+76
 
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 24.50 CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 24.45 CN
 22.55 CN
 23.90 CN
 20.40 CN
 21.60 CN
-18.15 CN
-19.15 CN
-2.— TR, IL
-TR, IL, SG, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA
-CN
-5.— TR, IL
 
-zu technischen Zwecken
+Zollkontingente; besondere Bestimmungen
 
 632.319
 
@@ -7187,19 +7168,24 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
+90 91
+90 99
+1518. 00 11
+00 19
+00 81
 00 89
 00 92
 00 93
 00 97
 
+frei
+9.—
 frei
 2.—
 frei
@@ -7240,6 +7226,52 @@ frei
 
 110.—
 
+77
+
+18.15 CN
+19.15 CN
+2.— TR, IL
+TR, IL, SG, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA, CAS zu technischen Zwecken
+CN
+5.— TR, IL
+TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA
+CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+40.— TR, IL
+TR, IL
+CN
+TR, IL, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL
+Gerberfett (Degras)
+MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+CL, KR, LB, SACU, CO, RS, AL, UA, PE, ME, CN
+15.— CL, CO, RS, UA, PE, CN
+
+632.319
+
+Zollbehandlung EFTA
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
+
 00 49
 1602. 10 10
 
@@ -7250,54 +7282,6 @@ frei
 20 10
 
 frei
-
-75
-
-TR, IL, KR, LB, EG, JP, CO, RS, AL, UA, PE, ME, BA
-CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-40.— TR, IL
-TR, IL
-CN
-TR, IL, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL
-Gerberfett (Degras)
-MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-CL, KR, LB, SACU, CO, RS, AL, UA, PE, ME, CN
-15.— CL, CO, RS, UA, PE, CN
-KR, LB, SACU, AL, ME
-CL, KR, LB, SACU, CO, RS, AL, UA, PE, ME, CN
-IL
-42.50 KR, LB, SACU, CO, RS, UA, PE, ME, CN
-IL, MX, KR, LB, SACU, JP, GCC, CO, RS, UA, PE, ME, CN
-26.— TR
-
-632.319
-
-Zollbehandlung EFTA
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
 
 20 89
 31 10
@@ -7317,34 +7301,28 @@ anwend- Normalanbarer satz minus
 90 11
 1603. 00 00
 
-90.—
-90.—
-90.—
-frei
-frei
-frei
-
 1604. 11 00/
 1605. 69 00
 
+78
+
+90.—
+90.—
+90.—
+frei
 frei
 
-1701. 12 00
-13 00/14 00
-91 90
-99 99
-1702. 20 10
-
-76.50
-
-76
-
-16.80
-
+KR, LB, SACU, AL, ME
+CL, KR, LB, SACU, CO, RS, AL, UA, PE, ME, CN
+IL
+42.50 KR, LB, SACU, CO, RS, UA, PE, ME, CN
+IL, MX, KR, LB, SACU, JP, GCC, CO, RS, UA, PE, ME, CAS,
+CN
+26.— TR
 CN
 IL
 25.— CL, KR, LB, SACU, CO, RS, UA, PE, ME, CN
-25.— CL, KR, LB, SACU, CO, RS, UA, PE, ME
+25.— CL, KR, LB, SACU, CO, RS, UA, PE, ME, PA
 10.— CN
 IL
 25.— CL, KR, LB, SACU, CO, RS, UA, PE, ME
@@ -7354,13 +7332,21 @@ IL
 23.— CN
 CN
 40.— SACU, ME
-UA
+UA, PA
 40.— SACU, UA, ME
 CN
 TR, IL, MX, KR, HK, CN
 FO, MA, PS, MK, JO, SG, CL, TN, LB, SACU, EG, CA, GCC,
-CO, RS, AL, UA, PE, ME, BA
+CO, RS, AL, UA, PE, ME, BA, CAS
+
+frei
+
 JP
+
+frei
+
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 
 Gänsebrüste, geräuchert
 
@@ -7369,31 +7355,26 @@ Krebstieren, Weichtieren oder anderen wirbellosen
 Wassertieren
 vollständig aus Fischen hergestellt
 
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-22.— TR, IL, KR, SACU
-22.— TR, IL, MX, KR, SACU
-CN
-22.— TR, IL, MX, KR, SACU
-Kristallzucker, unbearbeitet
-CN
-
 632.319
 
 Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
+1701. 12 00
+13 00/14 00
+91 90
+99 99
+1702. 20 10
 20 20
 
+16.80
 frei
 
 30 29
@@ -7404,6 +7385,8 @@ frei
 60 10
 60 28
 90 22
+
+76.50
 
 frei
 3.40
@@ -7425,17 +7408,18 @@ bT
 
 bT
 
-10 30
+79
 
-bT
-
-77
-
-MX, SG, KR, SACU, CA, CO, RS, AL, UA, PE, HK, ME, BA,
+22.— TR, IL, KR, SACU
+22.— TR, IL, MX, KR, SACU
 CN
+22.— TR, IL, MX, KR, SACU
+CN
+MX, SG, KR, SACU, CA, CO, RS, AL, UA, PE, HK, ME, BA,
+CAS, CN
 –.40 CN
 TR, IL, MA, PS, MK, JO, SG, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 CL
 CN
 CN
@@ -7445,23 +7429,20 @@ CN
 18.70 KR, SACU
 12.10 GCC, CO, PE
 –.50 CN
-TR, IL, FO, MA, MX, JO, SG, CL, TN, KR, EG
+TR, IL, FO, MA, MX, JO, SG, CL, TN, KR, EG, CAS
 SACU, CA, PS, GCC, CO, RS, AL, MK, LB, UA, PE, HK, ME,
 BA
 9.35 CN
-18.70 SACU, GCC, CO, PE
+18.70 SACU, GCC, CO, PE, CR
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 41.— MX
 49.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 41.— MX
-48.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-41.— MX
-47.— CN
+
+Kristallzucker, unbearbeitet
 
 nicht zu Futterzwecken
 
@@ -7473,13 +7454,14 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
 
-78
+80
+
+10 30
+
+bT
 
 90 10
 
@@ -7518,41 +7500,38 @@ bT
 
 bT
 
-90 91
-
-bT
-
+48.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+41.— MX
+47.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 53.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 58.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 53.— CN
 TR, IL
 KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 1.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 61.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 60.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 58.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 66.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-53.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-62.— CN
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 
 Zollkontingente; besondere Bestimmungen
 
@@ -7562,11 +7541,12 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
+
+90 91
+
+bT
 
 90 92
 
@@ -7612,41 +7592,38 @@ bT
 
 bT
 
-1901. 10 11/10 19
+81
 
-bT
-
-79
-
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
 53.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+62.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+53.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 57.— CN
 TR, IL, MX, SG, KR, SACU, CA, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
+HK, ME, BA, CAS, CN
 TR, IL, MX, KR, SACU, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
+ME, BA, CAS, CN
 TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MX, SG, KR, LB, SACU, EG, CA, PS, CL, JP, GCC, CO,
-RS, AL, MK, UA, PE, HK, ME, BA, CN
+RS, AL, MK, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MX, SG, KR, SACU, EG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 10.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA
+MK, LB, UA, PE, HK, ME, BA, CAS
 1.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-10.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 
 Zollkontingente; besondere Bestimmungen
 
@@ -7656,13 +7633,12 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
 
-80
+1901. 10 11/10 19
+
+bT
 
 10 21/10 22
 
@@ -7700,41 +7676,39 @@ bT
 
 bT
 
-90 32
-
-bT
+82
 
 10.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-20.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-5.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 10.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-10.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-20.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 20.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 5.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+10.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+10.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+20.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 20.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
+5.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+20.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
 1.35 CN
-KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
-3.— CN
 
 Zollkontingente; besondere Bestimmungen
 
@@ -7744,13 +7718,14 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
 
-81
+83
+
+90 32
+
+bT
 
 90 33
 
@@ -7792,42 +7767,38 @@ bT
 
 bT
 
-90 99
-
-frei
-
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
+3.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS
 25.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 37.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 31.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 41.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 1.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 44.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 10.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 10.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 20.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
-20.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 
 Zollkontingente; besondere Bestimmungen
 
@@ -7837,13 +7808,15 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
+
+90 99
+
+frei
 
 1902. 11 10/19 10
 
@@ -7884,43 +7857,39 @@ bT
 18.—
 bT
 
-20 00
+84
 
-bT
-
-82
-
+20.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 3.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 9.— CN
-IL, MA, JO, TN,
+IL, MA, JO, TN, CAS,
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
 LB, UA, PE, HK, ME, BA
 44.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 55.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 3.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
 GCC, CO, RS, AL, UA, PE, HK, ME, BA, CA
 44.— CN
 IL, MA, JO, TN
 TR, KR, SACU, EG, SG, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
+LB, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 44.— CN
 IL, MA, JO, TN
 KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA
-4.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
+MK, LB, UA, PE, HK, ME, BA, CAS
 
 nicht mehr als 20 % Wurst, Fleisch, Schlachtnebenprodukte, Blut oder Kombinationen davon enthaltend
 
@@ -7930,13 +7899,15 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
+
+20 00
+
+bT
 
 30 00
 
@@ -7958,7 +7929,7 @@ bT
 
 1905. 10 10
 
-83
+85
 
 bT
 
@@ -7978,42 +7949,38 @@ bT
 
 bT
 
-40 21/40 29
-
-bT
-
+4.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 44.— CN
 IL, MA, JO, TN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 5.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 50.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS,
 15.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 60.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 27.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 60.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-27.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 
 Getreidekörner, gebrochen und zubereitet für die
 Herstellung von Cornflakes und dergleichen
@@ -8026,13 +7993,14 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
 
-84
+86
+
+40 21/40 29
+
+bT
 
 90 25/90 29
 
@@ -8074,42 +8042,38 @@ bT
 
 bT
 
-90 85
-
-bT
-
-60.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-1.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-15.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-31.— CN
-TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA
-5.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA
-20.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
 27.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-47.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-84.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 60.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+1.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+15.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+31.— CN
+TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS
+5.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS
+20.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+27.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+47.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+84.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 
 Zollkontingente; besondere Bestimmungen
 
@@ -8119,13 +8083,15 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
+
+90 85
+
+bT
 
 90 86
 
@@ -8164,26 +8130,27 @@ frei
 
 17.50
 frei
-17.50
-frei
 
-85
+87
 
-80.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
 60.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+80.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+60.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 71.— CN
 TR, IL, MK, MX, JO, SG, CL, KR, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
+AL, UA, PE, HK, ME, BA, CAS, CN
 CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 CN
 CN
-CO, PE, CN
+CO, PE, CAS, CN
 SACU, EG, SG, TR, CA, PS, CL, GCC, RS, AL, MK, LB, UA,
 Palmherzen; Yamswurzeln, Süsskartoffeln und ähnHK, ME, BA
 liche geniessbare Pflanzenteile mit einem Gehalt an
@@ -8209,10 +8176,6 @@ Früchte der Gattungen Capsicum oder Pimenta
 CO, PE
 Früchte der Gattungen Capsicum oder Pimenta, Oliven,
 Kapern und Artischocken
-BA
-Früchte der Gattungen Capsicum oder Pimenta, Pilze
-und Oliven
-CN
 
 632.319
 
@@ -8220,12 +8183,14 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
+17.50
+frei
 2002. 10 10
 10 20
 90 10
@@ -8263,12 +8228,10 @@ bT
 
 bT
 
-10 92
+88
 
-bT
-
-86
-
+BA
+CN
 6.50 TR, IL, MA, MK
 JO, SACU, JP, CO, RS, AL, UA, PE, ME, BA
 CN
@@ -8278,30 +8241,28 @@ CN
 6.50 IL, MA
 JO
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
+LB, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MA, MK, MX, JO, SG, CL, KR, SACU, EG, CA, PS, JP,
-GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CN
+GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CAS, CN
 11.50 IL, MA, MX
 JO
 KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
 MA, MK, MX, SG, CL, KR, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
+UA, PE, ME, BA, CAS, CN
 MX, CL, KR, SACU, EG, JP, GCC, CO, RS, AL, UA, PE, HK,
-ME, BA, CN
+ME, BA, CAS, CN
 MA, MK, MX, SG, CL, KR, SACU, EG, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
+UA, PE, ME, BA, CAS, CN
 KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA
+MK, LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA
-10.— CN
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA
+MK, LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 
-Zollkontingente; besondere Bestimmungen
+Früchte der Gattungen Capsicum oder Pimenta, Pilze
+und Oliven
 
 632.319
 
@@ -8309,15 +8270,20 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
+10 92
+
+bT
+
 10 94
+
+bT
+
 90 11
 
 90 12
@@ -8338,10 +8304,6 @@ frei
 90 41
 
 32.50
-34.—
-45.—
-
-32.50
 25.50
 
 90 42
@@ -8356,26 +8318,27 @@ frei
 frei
 
 90 49
-90 69
 
-87
+89
 
-bT
-
-45.50
-35.70
+32.50
+34.—
+45.—
 
 KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA
+MK, LB, UA, PE, HK, ME, BA, CAS
+10.— CN
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 8.40 MA, MX
 KR, SACU, JP, RS, AL, ME
 CO, PE
 CN
 TR, IL, MA, PS, JO, KR, SACU, EG, JP, GCC, CO, RS, AL, UA,
-PE, ME, CN
+PE, ME, CAS, CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, SACU, EG, CA,
-GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CN
+GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CAS, CN
 Erbsen, Bohnen und Zwiebeln
 10.— MA, MK
 KR, JP, CO, RS, AL, PE, ME
@@ -8393,15 +8356,11 @@ CL, SACU, JP, CO, RS, AL, PE, ME
 KR
 CN
 TR, IL, MA, PS, JO, KR, SACU, JP, GCC, CO, RS, AL, PE, ME,
-CN
+CAS, CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, SACU, EG, CA,
-GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CN
+GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CAS, CN
 Erbsen, Bohnen und Zwiebeln
 14.— MA, MK
-KR, JP, CO, RS, AL, PE, ME
-CN
-Erbsen, Bohnen und Zwiebeln
-14.— MA
 
 632.319
 
@@ -8409,15 +8368,13 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
-14.— MK
+90 69
 
 2005. 10 00
 20 11/20 12
@@ -8429,37 +8386,14 @@ anwend- Normalanbarer satz minus
 60 10
 60 90
 
-45.—
-45.—
-45.50
-38.25
-45.50
-35.70
-15.50
-frei
-
 70 10/70 90
-
-8.—
-9.80
-7.—
-frei
-frei
-
 80 00
-
-frei
-
 91 10
 
-17.50
-frei
-24.50
-frei
+90
 
-91 90
-
-88
+45.50
+35.70
 
 45.50
 35.70
@@ -8469,35 +8403,54 @@ bT
 
 KR, JP, CO, RS, AL, PE, ME
 CN
+14.— MA
+14.— MK
+
+KR, JP, CO, RS, AL, PE, ME
+CN
 CO
 CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-10.— CN
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+CN
+10.—
+45.—
 CN
 CN
+45.—
 14.— MA, MK
+45.50
 CO, RS, AL, PE, ME, BA
+38.25
 CN
 14.— MA, MK, MX
+45.50
 KR, CO, RS, AL, PE, ME, BA
+35.70
 CN
+15.50
 PE
+frei
 CN
 6.— TR, IL, MA, MX
+8.—
 CL, CO, RS, AL, ME, BA
+9.80
 KR, SACU
 PE
+7.—
+frei
 CN
+frei
 TR, IL, MA, PS, JO, CL, KR, LB, SACU, JP, GCC, CO, RS, AL,
-UA, PE, ME, BA, CN
+UA, PE, ME, BA, CAS, CN
+frei
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, MX,
-CA, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+CA, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+17.50
 CO, PE
-CN
-CO, PE
-CN
 
+Erbsen, Bohnen und Zwiebeln
 Erbsen, Bohnen und Zwiebeln; Mischungen aus
 Tomaten und Peperoni «Ajvar»
 
@@ -8507,18 +8460,25 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
+91 90
 99 11
 
+frei
+24.50
+frei
+
+CN
+CO, PE
+CN
 25.— TR, IL, PS, MK
 25.— MA
+
 17.50
 
 99 21
@@ -8546,9 +8506,7 @@ CN
 25.— MA
 25.— MK
 
-99 41
-
-89
+91
 
 17.50
 
@@ -8565,11 +8523,8 @@ CO, BA
 PE
 
 frei
-21.25
 
 BA
-CN
-35.— TR, IL, PS, MK
 
 Früchte der Gattung Capsicum, Kapern und Artischocken
 Früchte der Gattungen Capsicum oder Pimenta, Kapern
@@ -8595,7 +8550,6 @@ und Artischocken
 Früchte der Gattungen Capsicum oder Pimenta, Kapern
 und Artischocken
 Mischungen aus Tomaten und Peperoni «Ajvar»
-Früchte der Gattung Capsicum, Kapern und Artischocken
 
 632.319
 
@@ -8603,15 +8557,20 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
+99 41
+
+21.25
+
+CN
+35.— TR, IL, PS, MK
 35.— MA
+
 24.50
 
 99 51
@@ -8641,7 +8600,7 @@ CN
 
 24.50
 
-90
+92
 
 35.— MX
 KR
@@ -8660,12 +8619,7 @@ frei
 
 KR
 
-frei
-29.75
-
-BA
-CN
-
+Früchte der Gattung Capsicum, Kapern und Artischocken
 Früchte der Gattungen Capsicum oder Pimenta, Kapern
 und Artischocken (ohne andere Gemüse)
 Früchte der Gattungen Capsicum oder Pimenta
@@ -8691,7 +8645,6 @@ Früchte der Gattungen Capsicum oder Pimenta, Kapern
 und Artischocken
 gegorener Kohl oder Rettich, gewürzt (sog. «Kimchi»),
 in Aufmachungen für den Einzelverkauf
-Mischungen aus Tomaten und Peperoni «Ajvar»
 
 632.319
 
@@ -8699,9 +8652,7 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
@@ -8710,6 +8661,8 @@ anwend- Normalanbarer satz minus
 2006. 00 10
 00 20
 
+frei
+29.75
 frei
 frei
 
@@ -8728,6 +8681,8 @@ frei
 bT
 bT
 
+93
+
 91 10
 
 frei
@@ -8743,15 +8698,14 @@ frei
 99 19
 
 frei
-frei
 
-91
-
+BA
+CN
 TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, JP, GCC, CO,
-RS, AL, UA, PE, ME, BA, CN
+RS, AL, UA, PE, ME, BA, CR, CN
 22.50 MA
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
+LB, UA, PE, HK, ME, BA, CAS, CN
 9.— TR, IL
 22.50 IL
 22.50 MA, MK
@@ -8764,19 +8718,19 @@ CN
 TR, IL
 EG, CL, LB
 KR, SACU, SG, CA, PS, JP, GCC, CO, RS, AL, MK, UA, PE,
-HK, ME, BA
+HK, ME, BA, CAS
 EG, CL, LB
 10.— CN
 KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
+LB, UA, PE, HK, ME, BA, CAS, CN
 KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA
+LB, UA, PE, HK, ME, BA, CAS
 10.— CN
 TR, IL, PS, MK, JO, SG, CL, KR, LB, SACU, EG, CA, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR
-JO, KR, LB, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, UA, PE, HK, ME, BA, CN
+
+Mischungen aus Tomaten und Peperoni «Ajvar»
 
 Ananas
 Zitrusfrüchte
@@ -8798,14 +8752,13 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
+frei
 99 21
 
 frei
@@ -8836,9 +8789,8 @@ frei
 30 10
 30 90
 40 90
-50 10
 
-92
+94
 
 3.50
 frei
@@ -8848,26 +8800,29 @@ frei
 frei
 frei
 22.80
-10.—
-18.90
 
+JO, KR, LB, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MK, JO, SG, CL, LB, EG
 KR, SACU, CA, PS, JP, GCC, CO, RS, AL, UA, PE, HK, ME,
-BA
+BA, CAS
 10.— CN
 IL, PS, KR, LB, SACU, EG, SG, CA, CL, JP, GCC, CO, RS, AL,
-MK, UA, PE, HK, ME, BA
+MK, UA, PE, HK, ME, BA, CAS
 14.— CN
 TR
+Ananas
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 44.— MX
 59.— CN
 TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
-UA, CN
+UA, CAS, CN
+geröstete Erdnüsse
 CA, PS, CO, RS, AL, PE, HK, ME, BA
 TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+Haselnüsse, Pistazien
 7.50 TR, IL, MA, MK
 7.50 MX
 CL, KR, LB, SACU, EG, JP, CO, RS, AL, PE, ME, BA
@@ -8875,19 +8830,12 @@ CN
 10.— TR, IL, MA, MX
 UA
 MK, SG, CL, KR, LB, SACU, EG, JP, GCC, CO, RS, AL, PE,
-ME, BA, CN
+ME, BA, CAS, CN
 12.50 IL, MA, MK, MX
 CL, KR, LB, SACU, EG, CO, RS, AL, UA, PE, ME, BA
 CN
 SACU, CO, PE, CN
 CN
-SACU, CO
-CN
-
-Ananas
-
-geröstete Erdnüsse
-Haselnüsse, Pistazien
 
 632.319
 
@@ -8895,14 +8843,13 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
+50 10
 50 90
 70 10/70 90
 80 00
@@ -8915,6 +8862,8 @@ anwend- Normalanbarer satz minus
 
 99 11
 
+10.—
+18.90
 15.—
 20.40
 frei
@@ -8932,17 +8881,14 @@ frei
 frei
 
 99 19
-
-99 96
-99 97
-
-93
-
 13.—
 frei
 10.80
-frei
 
+95
+
+SACU, CO
+CN
 SACU, CO
 CN
 SACU, CO, PE, CN
@@ -8950,7 +8896,7 @@ SACU, CO, PE, CN
 KR, CO, RS, AL, PE
 CN
 TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 5.— MA, MK
 KR, CO, RS, AL, PE, ME, BA
 CN
@@ -8959,22 +8905,19 @@ CN
 KR, SACU, CO, RS, AL, PE, ME, BA
 CN
 TR, IL, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO,
-RS, AL, UA, PE, ME, BA, CN
+RS, AL, UA, PE, ME, BA, CAS, CN
 MA
 20.— TR, IL, MK
 20.— MA
 KR, SACU, CO, RS, AL, PE, ME, BA
 CN
 TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 5.— MA, MK
 6.— TR, IL
 KR, CO, RS, AL, PE, ME, BA
-SACU
+SACU, CR
 CN
-TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, ME, BA, CN
-6.— MA
 
 keine Palmherzen enthaltend
 keine Palmherzen enthaltend
@@ -8988,13 +8931,17 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
+
+99 96
+
+frei
+
+99 97
 
 99 98
 99 99
@@ -9024,58 +8971,54 @@ frei
 
 21 10
 21 20
-29 10
-29 20
 
-94
+96
 
 35.—
 35.—
 frei
 frei
-35.—
-frei
-frei
 
+TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
+CO, RS, AL, UA, PE, ME, BA, CAS, CN
+6.— MA
 5.— MK
-KR, SACU, CO, RS, AL, PE, ME, BA
+KR, SACU, CO, RS, AL, PE, ME, BA, CR
 CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-Ingwer
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 HK
 CN
-TR, IL, MA, PS, JO, SG, KR, JP, GCC, RS, AL, UA, ME, BA
-eingedickt
+TR, IL, MA, PS, JO, SG, KR, JP, GCC, RS, AL, UA, ME, BA,
+CAS
 MX, CL, LB, SACU, EG, CO, PE, CN
-eingedickt
 14.— IL, MA, PS
 14.— MX
 JO, KR, UA
-eingedickt
-LB, SACU, EG, CO, RS, AL, PE, ME
+LB, SACU, EG, CO, RS, AL, PE, ME, CAS
 BA, CN
-MX, LB, SACU, EG, JP, GCC, CO, RS, AL, PE, ME, BA, CN
+MX, LB, SACU, EG, JP, GCC, CO, RS, AL, PE, ME, BA, CAS,
+CN
 14.— MX
-LB, SACU, EG, CO, RS, AL, PE, ME
+LB, SACU, EG, CO, RS, AL, PE, ME, CAS
 BA, CN
 TR, IL, MA, PS, MX, JO, SG, CL KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, ME, BA, CN
-eingedickt
+CO, RS, AL, UA, PE, ME, BA, CAS, CN
 14.— IL, MA, PS
 14.— MX
 JO, KR
-eingedickt
-LB, SACU, EG, CO, RS, AL, PE, ME
+LB, SACU, EG, CO, RS, AL, PE, ME, CAS
 BA, CN
 BA, CN
 14.— MX
-JO, KR, LB, SACU, EG, CO, RS, AL, PE, ME
-BA, CN
-TR, IL, MA, MX, JO, SG, KR, LB, SACU, EG, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
+
+Ingwer
 eingedickt
-14.— IL, MA
+eingedickt
+eingedickt
+
+eingedickt
+eingedickt
 
 632.319
 
@@ -9083,13 +9026,19 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
+
+29 10
+
+35.—
+frei
+frei
+
+29 20
 
 31 11
 31 19
@@ -9105,9 +9054,7 @@ anwend- Normalanbarer satz minus
 
 49 10
 
-49 20
-
-95
+97
 
 35.—
 frei
@@ -9126,44 +9073,42 @@ frei
 7.—
 frei
 3.—
-frei
-7.—
 
+JO, KR, LB, SACU, EG, CO, RS, AL, PE, ME, PA
+BA, CN
+TR, IL, MA, MX, JO, SG, KR, LB, SACU, EG, JP, GCC, CO, RS,
+AL, UA, PE, ME, BA, CAS, CN
+eingedickt
+14.— IL, MA
 14.— MX
-JO, KR, LB, SACU, EG, CO, RS, AL, PE, ME
+JO, KR, LB, SACU, EG, CO, RS, AL, PE, ME, PA
 BA, CN
 MA, MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS,
-AL, UA, PE, ME, BA, CN
+AL, UA, PE, ME, BA, CAS, CN
 14.— MX
 SACU, CO, RS, AL, ME
 PE
+Zitronen- und Limettensaft
 BA, CN
 BA, CN
 TR, IL, MA, MX, CL, KR, LB, SACU, EG, CA, JP, GCC, CO,
-RS, AL, UA, PE, ME, BA, CN
+RS, AL, UA, PE, ME, BA, CAS, CN
 14.— TR, IL, MA, MX
-JO, KR, LB, SACU, EG, CA, CO, RS, AL, UA, ME
+JO, KR, LB, SACU, EG, CA, CO, RS, AL, UA, ME, CAS
 PE
+Zitronen- und Limettensaft
 BA, CN
 BA, CN
 11.— TR, IL, MA
 UA
 MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL,
-PE, ME, BA, CN
+PE, ME, BA, CAS, CN
 28.— TR, IL, MA
 UA
 MX, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, PE,
-ME, BA, CN
+ME, BA, CAS, CN
 11.— TR, IL, MA
 UA
-MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL,
-PE, ME, BA, CN
-28.— TR, IL, MA
-UA
-
-Zitronen- und Limettensaft
-
-Zitronen- und Limettensaft
 
 632.319
 
@@ -9171,13 +9116,13 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
 
+5.—
 frei
+49 20
+
 50 00
 61 11
 61 22
@@ -9190,13 +9135,11 @@ frei
 81 20
 89 10
 
-89 21
-89 31
-89 41
-89 81
+98
 
-96
-
+7.—
+10.—
+frei
 4.—
 frei
 27.—
@@ -9216,14 +9159,15 @@ frei
 47.60
 10.—
 frei
-8.40
-18.—
-30.—
-50.—
-frei
 
+CR
+MX, SG, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL,
+PE, ME, BA, PA, CN
+28.— TR, IL, MA
+UA
+CR
 MX, CL, KR, LB, SACU, EG, CA, JP, GCC, CO, RS, AL, PE,
-ME, BA, CN
+ME, BA, PA, CN
 10.— IL, MA, MK
 JO
 MX, KR, LB, SACU, EG, CO, RS, AL, UA, PE, ME, BA, CN
@@ -9232,7 +9176,7 @@ CN
 BA
 CN
 TR, IL, MA, PS, MK, CL, KR, LB, SACU, EG, CO, RS, AL, UA,
-PE, ME, CN
+PE, ME, CAS, CN
 BA
 CN
 CN
@@ -9246,14 +9190,8 @@ CN
 LB, EG, CO, RS, AL, PE, ME, BA
 CN
 4.— MA, MK, MX
-KR, LB, SACU, EG, JP, CO, RS, AL, UA, PE, ME
+KR, LB, SACU, EG, JP, CO, RS, AL, UA, PE, ME, CAS
 BA
-CN
-CN
-CN
-CN
-TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, ME, BA, CN
 
 Zollkontingente; besondere Bestimmungen
 
@@ -9263,13 +9201,22 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
+
+89 21
+89 31
+89 41
+89 81
+
+8.40
+18.—
+30.—
+50.—
+frei
 
 89 89
 
@@ -9289,22 +9236,21 @@ frei
 
 90 11
 90 29
-90 30
-90 31
-90 41
-90 51
-90 61
-90 69
 
-90 71
-
-97
+99
 
 45.50
 frei
 47.60
 16.—
 6.—
+
+90 30
+90 31
+90 41
+90 51
+90 61
+
 13.—
 frei
 469.20
@@ -9312,13 +9258,17 @@ frei
 14.—
 25.20
 frei
-frei
-frei
-frei
-frei
-5.60
-35.—
 
+90 69
+
+frei
+
+CN
+CN
+CN
+CN
+TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
+CO, RS, AL, UA, PE, ME, BA, CAS, CN
 TR, IL, MA, SACU
 5.60 MK, MX
 LB, EG
@@ -9326,31 +9276,25 @@ CO, PE
 RS, AL, UA, ME, BA
 CN
 TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC,
-CO, RS, AL, UA, PE, ME, BA, CN
+CO, RS, AL, UA, PE, ME, BA, CAS, CN
 TR, IL, MA, SACU
 14.— MK, MX
-LB, EG, CO, RS, AL, PE, ME, BA
+LB, EG, CO, RS, AL, PE, ME, BA, PA
 RS
 CN
 4.— MA, MK
-KR, LB, SACU, EG, RS, AL, UA, ME, BA, CN
+KR, LB, SACU, EG, RS, AL, UA, ME, BA, CAS, CN
 CO, PE
 4.— MA, MK, MX
-KR, LB, SACU, EG, JP, CO, RS, AL, PE, ME
+KR, LB, SACU, EG, JP, CO, RS, AL, PE, ME, CAS
 BA, CN
 CN
 CN
 CN
 CN
 TR, IL, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO,
-RS, AL, UA, PE, ME, BA, CN
+RS, AL, UA, PE, ME, BA, CAS, CN
 TR, IL
-MX, KR, LB, CO, RS, AL, ME, EG, BA
-SACU
-PE
-5.60 MK
-CN
-CN
 
 von Datteln
 
@@ -9358,8 +9302,6 @@ von Datteln
 von Himbeeren oder Sauerkirschen
 
 auf der Grundlage von Ananas
-von Datteln
-keinen Trauben- oder Erdbeersaft enthaltend
 
 632.319
 
@@ -9367,31 +9309,32 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
+frei
+frei
+frei
+90 71
 90 81
 90 98
-
-63.—
-frei
-
 90 99
-
-frei
-frei
-frei
-frei
 
 2101. 11 00
 
-98
+100
 
+5.60
+35.—
+63.—
+frei
+frei
+frei
+frei
+frei
 14.40
 frei
 
@@ -9417,19 +9360,16 @@ frei
 20 11
 
 frei
-bT
 
-20 19
-
-frei
-
-20 91
-
-bT
-
+MX, KR, LB, CO, RS, AL, ME, EG, BA
+SACU
+PE
+5.60 MK
+CN
+CN
 CN
 TR, IL, MK, MX, SG, CL, KR, LB, SACU, EG, JP, GCC, CO,
-RS, AL, UA, PE, ME, BA, CN
+RS, AL, UA, PE, ME, BA, CAS, CN
 TR, IL
 MX, KR, LB, CO, RS, AL, ME, EG, BA
 SACU
@@ -9437,28 +9377,24 @@ PE
 14.— MK
 CN
 TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
 IL
 IL
 KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA
+MK, LB, UA, PE, HK, ME, BA, CAS
 44.— CN
 TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
 IL
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 44.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, MX, SG, CL
-KR, SACU, EG, CA, PS, JP, GCC, CO, RS, AL, MK, LB, UA,
-PE, HK, ME, BA
-44.— CN
-TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+
+von Datteln
+keinen Trauben- oder Erdbeersaft enthaltend
 
 auf der Grundlage von Ananas
 von Datteln
@@ -9472,13 +9408,20 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
+
+bT
+20 19
+
+frei
+
+20 91
+
+bT
 
 20 99
 
@@ -9517,6 +9460,53 @@ frei
 
 frei
 
+101
+
+KR, SACU, EG, CA, PS, JP, GCC, CO, RS, AL, MK, LB, UA,
+PE, HK, ME, BA, CAS
+44.— CN
+TR, IL, MX, SG, CL, KR, SACU, EG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+44.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+IL, MA, JO, TN
+andere als geröstete Zichorie und ihre Auszüge, Essenzen und Konzentrate
+10.— TR, IL
+TR, IL, MK, MX, SG, CL, KR, SACU, EG, CA, PS, GCC, CO,
+RS, AL, LB, UA, PE, HK, ME, BA, CAS, CN
+Hefen, natürliche, abgestorben
+6.— TR, IL
+TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+IL, MA, JO, TN
+Hefen, natürliche, abgestorben
+TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, MX, CL, KR, SACU, EG, SG, CA, PS, JP, GCC, CO, RS,
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+5.— TR, IL, JP
+TR, IL, MK, SG, CL, KR, LB, SACU, EG, CA, PS, JP, GCC, CO,
+RS, AL, UA, PE, HK, ME, BA, CAS, CN
+
+632.319
+
+Zollbehandlung EFTA
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
+
 90 00
 
 frei
@@ -9528,61 +9518,8 @@ frei
 
 20 00
 
-99
-
 frei
 bT
-
-44.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-IL, MA, JO, TN
-
-andere als geröstete Zichorie und ihre Auszüge, Essenzen und Konzentrate
-
-10.— TR, IL
-TR, IL, MK, MX, SG, CL, KR, SACU, EG, CA, PS, GCC, CO,
-RS, AL, LB, UA, PE, HK, ME, BA, CN
-Hefen, natürliche, abgestorben
-6.— TR, IL
-TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-IL, MA, JO, TN
-Hefen, natürliche, abgestorben
-TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-TR, MX, CL, KR, SACU, EG, SG, CA, PS, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-5.— TR, IL, JP
-TR, IL, MK, SG, CL, KR, LB, SACU, EG, CA, PS, JP, GCC, CO,
-RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
-CA, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-JP
-andere als flüssiges Mango-Chutney
-TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-MX, LB
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, UA, PE, HK, ME, BA
-
-632.319
-
-Zollbehandlung EFTA
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
 
 2105. 00 10/00 53
 
@@ -9621,50 +9558,42 @@ frei
 90 40
 
 bT
-frei
 
-90 50
+102
 
-bT
-
-90 60/90 76
-
-bT
-
-100
-
+TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
+CA, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+JP
+andere als flüssiges Mango-Chutney
+TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+MX, LB
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, UA, PE, HK, ME, BA, CAS
 2.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 10.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
 72.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-IL, MA, JO, CL, TN, JP
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+IL, MA, JO, CL, TN, JP, CAS
 KR, SACU, EG, SG, TR, CA, PS, GCC, CO, RS, AL, MK, LB,
 andere als gefärbte oder aromatisierte Zuckersirupe
 UA, PE, HK, ME, BA
 120.— CN
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
 IL, MA, JO, TN
 TR, KR, LB, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, UA, PE, HK, ME, BA, CN
+MK, UA, PE, HK, ME, BA, CAS, CN
 IL, MA, JO, TN, JP
-TR, MX, KR, LB, SACU, EG, SG, CA, PS, CL, GCC, CO, RS,
-AL, MK, UA, PE, HK, ME, BA, CN
-KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA
-44.— CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-44.— CN
 
 632.319
 
@@ -9672,11 +9601,17 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
+
+frei
+90 50
+
+bT
+
+90 60/90 76
+
+bT
 
 90 94
 
@@ -9712,8 +9647,6 @@ frei
 90 51
 90 69
 90 71
-90 89
-90 90
 
 frei
 45.—
@@ -9723,6 +9656,55 @@ frei
 25.20
 21.40
 18.—
+
+103
+
+TR, MX, KR, LB, SACU, EG, SG, CA, PS, CL, GCC, CO, RS,
+AL, MK, UA, PE, HK, ME, BA, CAS, CN
+KR, SACU, EG, SG, TR, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS
+44.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+44.— CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+CN
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+44.— CN
+TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, MK, MX, SG, KR, LB, SACU, EG, CA, PS, CL,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, MX, KR, LB, SACU, EG, SG, CA, PS, CL, JP,
+GCC, CO, RS, AL, MK, UA, PE, HK, ME, BA, CAS, CN
+IL, MA, JO, TN
+TR, MX, KR, SACU, EG, SG, CA, PS, CL, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+CN
+CN
+CN
+CN
+CN
+CN
+CN
+CN
+
+Zollkontingente; besondere Bestimmungen
+
+632.319
+
+Zollbehandlung EFTA
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+anwend- Normalanbarer satz minus
+
+90 89
+90 90
+
 15.30
 2.—
 frei
@@ -9735,58 +9717,8 @@ frei
 00 20
 
 3.50
-
-101
-
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-CN
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-44.— CN
-TR, IL, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, MK, MX, SG, KR, LB, SACU, EG, CA, PS, CL,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, MX, KR, LB, SACU, EG, SG, CA, PS, CL, JP,
-GCC, CO, RS, AL, MK, UA, PE, HK, ME, BA, CN
-IL, MA, JO, TN
-TR, MX, KR, SACU, EG, SG, CA, PS, CL, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-CN
-CN
-CN
-CN
-CN
-CN
-CN
-CN
-CN
-IL, MA, JO, TN
-TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-IL, MA, TN
-TR, MX, FO, KR, SACU SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-IL, MA, TN
-
-Zollkontingente; besondere Bestimmungen
-
-632.319
-
-Zollbehandlung EFTA
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
-
 frei
+
 00 31
 
 6.—
@@ -9803,11 +9735,6 @@ frei
 29 41/29 42
 29 50
 
-30 00
-2205. 10 10/90 20
-2206. 00 20
-00 90
-
 65.—
 72.80
 7.50
@@ -9819,23 +9746,25 @@ frei
 8.—
 frei
 20.40
-frei
-frei
-28.—
-44.80
-frei
-frei
 
-102
+104
 
+CN
+IL, MA, JO, TN
+TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+IL, MA, TN
 TR, MX, FO, KR, SACU SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+IL, MA, TN
+TR, MX, FO, KR, SACU SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
 IL, MA, TN
 TR, MX, FO, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS,
-AL, MK, LB, UA, PE, HK, ME, BA, CN
+AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
 IL, MA, TN
 TR, MX, FO, KR, SACU SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
 26.— TR, IL, MA, MK
 TN, KR, SACU, CA, JP, CO, RS, AL, PE, ME, BA
 CN
@@ -9851,16 +9780,8 @@ CO, AL, PE, BA
 TN, KR, CA, JP
 SACU, RS, ME
 CN
-KR, SACU, JP, CO, PE, CN
-TR, IL, MA, PS, MK, MX, SG, CL, TN, KR, LB, SACU, CA, JP,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-JP
-CN
-KR
-gegorene, aus Reis hergestellte Getränke: «Cheong ju»,
-«Yak ju», «Tak ju», «Makkoli»
-JP
-Reiswein (Sake)
+
+Zollkontingente; besondere Bestimmungen
 
 632.319
 
@@ -9868,19 +9789,33 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
 Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
-2207. 10 00
-20 00
+30 00
+2205. 10 10/90 20
+2206. 00 20
 
 frei
 frei
+
+00 90
+
+28.—
+44.80
+frei
+
+2207. 10 00
+
+frei
+frei
+frei
+
+20 00
+
 frei
 
 2208. 20 11
@@ -9915,6 +9850,52 @@ frei
 
 frei
 
+105
+
+KR, SACU, JP, CO, PE, CN
+TR, IL, MA, PS, MK, MX, SG, CL, TN, KR, LB, SACU, CA, JP,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+JP
+CN
+KR
+gegorene, aus Reis hergestellte Getränke: «Cheong ju»,
+«Yak ju», «Tak ju», «Makkoli»
+JP
+Reiswein (Sake)
+CN
+IL, MA, MX, SG, CL, TR, SACU, CA, JP, RS, AL, UA, BA,
+CAS, CN
+IL, MA, MX, SG, CL, TR, KR, SACU, CA, PS, JP, GCC, CO,
+RS, AL, MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, CL, KR, LB, SACU, SG, CA, PS, JP, GCC, CO, RS, AL,
+MK, UA, PE, HK, ME, BA, CAS, CN
+TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS, CN
+TR, CL, KR, LB, SACU, SG, CA, PS, JP, GCC, CO, RS, AL,
+MK, UA, PE, HK, ME, BA, CAS, CN
+TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS, CN
+TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS, CN
+TR, MX, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS, CN
+TR, CL, KR, SACU, SG, CA, PS, JP, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS, CN
+
+632.319
+
+Zollbehandlung EFTA
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
+
 50 21/50 29
 
 frei
@@ -9935,56 +9916,6 @@ frei
 90 21
 
 frei
-
-103
-
-CN
-IL, MA, MX, SG, CL, TR, SACU, CA, JP, RS, AL, UA, BA, CN
-IL, MA, MX, SG, CL, TR, KR, SACU, CA, PS, JP, GCC, CO,
-RS, AL, MK, LB, UA, PE, HK, ME, BA, CN
-TR, CL, KR, LB, SACU, SG, CA, PS, JP, GCC, CO, RS, AL,
-MK, UA, PE, HK, ME, BA, CN
-TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
-TR, CL, KR, LB, SACU, SG, CA, PS, JP, GCC, CO, RS, AL,
-MK, UA, PE, HK, ME, BA, CN
-TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
-TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
-TR, MX, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
-TR, CL, KR, SACU, SG, CA, PS, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
-TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
-TR, SG, CL, KR, LB, SACU, CA, PS, JP, GCC, CO, RS, AL,
-MK, UA, PE, HK, ME, BA, CN
-IL, MA, TN
-TR, MX, CL, KR, SACU, SG, CA, PS, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-MX, SG, CL, TR, KR, LB, SACU, CA, PS, JP, GCC, CO, RS,
-AL, MK, UA, PE, HK, ME, BA, CN
-TR, MX, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-
-gezuckert oder Eier enthaltend
-
-632.319
-
-Zollbehandlung EFTA
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
 
 90 22
 
@@ -10021,6 +9952,56 @@ frei
 81.—
 frei
 
+106
+
+TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS, CN
+TR, SG, CL, KR, LB, SACU, CA, PS, JP, GCC, CO, RS, AL,
+MK, UA, PE, HK, ME, BA, CAS, CN
+IL, MA, TN
+TR, MX, CL, KR, SACU, SG, CA, PS, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+MX, SG, CL, TR, KR, LB, SACU, CA, PS, JP, GCC, CO, RS,
+AL, MK, UA, PE, HK, ME, BA, CAS, CN
+TR, MX, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, MX, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+CN
+TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
+LB, UA, PE, HK, ME, BA, CAS, CN
+IL, MA, SG, TN
+TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
+MK, LB, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, JO, TN, LB, CA, UA, CR
+MX, SG, CL, KR, SACU, GCC, CO, RS, AL, PE, HK, ME, BA,
+PA, CN
+JP
+FO, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA, JP,
+GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MX, KR, SACU, CA, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+CN
+TR, IL, MX, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
+BA, CAS, CN
+
+gezuckert oder Eier enthaltend
+
+gesüsste, auch aromatisierte gebrannte Wasser:
+gezuckert oder Eier enthaltend
+
+von Walen
+vollständig aus Fischen hergestellt
+
+632.319
+
+Freihandelsverordnung 2
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+anwend- Normalanbarer satz minus
+
 40 10
 40 80
 
@@ -10038,55 +10019,6 @@ frei
 2303. 10 90
 
 frei
-
-104
-
-TR, MX, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-CN
-TR, KR, SACU, SG, CA, PS, CL, JP, GCC, CO, RS, AL, MK,
-LB, UA, PE, HK, ME, BA, CN
-IL, MA, SG, TN
-TR, KR, SACU, EG, SG, CA, PS, CL, JP, GCC, CO, RS, AL,
-MK, LB, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, JO, TN, LB, CA, UA
-MX, SG, CL, KR, SACU, GCC, CO, RS, AL, PE, HK, ME, BA,
-CN
-JP
-FO, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, EG, CA, JP,
-GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, MX, KR, SACU, CA, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-CN
-TR, IL, MX, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
-BA, CN
-CN
-TR, IL, MX, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
-BA, CN
-TR, IL, MX, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
-BA, CN
-TR, IL, MX, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
-BA, CN
-MX, SG, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
-CN
-
-gesüsste, auch aromatisierte gebrannte Wasser:
-gezuckert oder Eier enthaltend
-
-von Walen
-vollständig aus Fischen hergestellt
-
-632.319
-
-Freihandelsverordnung 2
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-anwend- Normalanbarer satz minus
 
 20 90
 
@@ -10128,6 +10060,52 @@ frei
 
 frei
 
+107
+
+CN
+TR, IL, MX, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
+BA, CAS, CN
+TR, IL, MX, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
+BA, CAS, CN
+TR, IL, MX, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
+BA, CAS, CN
+MX, SG, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
+CN
+MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
+BA, CN
+MX, SG, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
+CN
+TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+
+Zollkontingente; besondere Bestimmungen
+
+632.319
+
+Zollbehandlung EFTA
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
+
 60 90
 
 frei
@@ -10149,63 +10127,10 @@ frei
 
 frei
 frei
-
-105
-
-MX, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
-BA, CN
-MX, SG, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
-CN
-TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-MX, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
-CN
-MX, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA, CN
-CA
-
-Zollkontingente; besondere Bestimmungen
-
-632.319
-
-Zollbehandlung EFTA
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
+4.70
 
 10 21
 10 29
-
-4.70
-6.40
-10.20
-frei
 
 90 20
 
@@ -10230,6 +10155,60 @@ frei
 
 frei
 
+10 91
+10 99
+
+108
+
+6.40
+10.20
+frei
+
+TR, IL, MX, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CAS, CN
+MX, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA,
+CN
+MX, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA, CN
+CA
+CN
+7.50 TR, IL
+SACU
+CN
+jährliches Zollkontingent von 1000 t
+CA
+7.50 TR, IL
+CN
+CN
+SACU
+CN
+IL, FO, MX, SG, KR, SACU, JP, GCC, CO, RS, AL, PE, HK,
+ME, BA, CN
+MX, SG, KR, JP, CN
+MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
+Solubles von Fischen
+GCC, RS, AL, UA, HK, ME, CAS
+JP, CO, PE, BA, CN
+CO
+12.— PE
+MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
+BA, CN
+
+632.319
+
+Freihandelsverordnung 2
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
+
 2401. 10 10
 
 frei
@@ -10251,61 +10230,6 @@ frei
 
 frei
 
-10 91
-10 99
-
-106
-
-1155.—
-
-CN
-7.50 TR, IL
-SACU
-CN
-jährliches Zollkontingent von 1000 t
-CA
-7.50 TR, IL
-CN
-CN
-SACU
-CN
-IL, FO, MX, SG, KR, SACU, JP, GCC, CO, RS, AL, PE, HK,
-ME, BA, CN
-MX, SG, KR, JP, CN
-MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG, CA,
-Solubles von Fischen
-GCC, RS, AL, UA, HK, ME
-JP, CO, PE, BA, CN
-CO
-12.— PE
-MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME,
-BA, CN
-TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-CN
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
-CN
-TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
-HK, ME, BA, CN
-CN
-290.— MX
-CO
-
-632.319
-
-Freihandelsverordnung 2
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
-
 20 10
 
 20 20
@@ -10318,6 +10242,9 @@ anwend- Normalanbarer satz minus
 99 30
 99 40
 
+109
+
+1155.—
 1156.—
 frei
 frei
@@ -10338,6 +10265,52 @@ frei
 frei
 frei
 
+TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CAS, CN
+CN
+TR, IL, MX, SG, KR, LB, SACU, JP, GCC, CO, RS, AL, UA, PE,
+HK, ME, BA, CAS, CN
+CN
+290.— MX
+CO, CR
+CN
+PE
+SACU
+Beedies
+JP
+CO, PE, CR
+CN
+SACU
+Beedies
+JP
+CO, PE, CR
+CN
+CN
+CN
+KR, SACU, JP, GCC, CO, PE
+CN
+KR, SACU, JP, GCC, CO, PE
+CN
+KR, SACU, JP, GCC, CO, PE, CN
+SG, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA, CN
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
+PE, HK, ME, BA, CN
+
+632.319
+
+Zollbehandlung EFTA
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
+anwend- Normalanbarer satz minus
+
 99 90
 2501. 00 10/
 2904. 90 90
@@ -10354,56 +10327,6 @@ frei
 
 frei
 
-107
-
-frei
-
-CN
-PE
-SACU
-Beedies
-JP
-CO, PE
-CN
-SACU
-Beedies
-JP
-CO, PE
-CN
-CN
-CN
-KR, SACU, JP, GCC, CO, PE
-CN
-KR, SACU, JP, GCC, CO, PE
-CN
-KR, SACU, JP, GCC, CO, PE, CN
-SG, KR, SACU, JP, GCC, CO, RS, AL, PE, HK, ME, BA, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, UA,
-PE, HK, ME, BA, CN
-CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-
-632.319
-
-Zollbehandlung EFTA
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-Zollkontingente; besondere Bestimmungen
-
-anwend- Normalanbarer satz minus
-
 2906. 11 10/
 3215. 90 00
 3301. 12 00/
@@ -10411,6 +10334,9 @@ anwend- Normalanbarer satz minus
 3302. 90 00/
 3407. 00 00
 3501. 10 10
+
+frei
+
 10 90
 90 11
 90 19
@@ -10418,13 +10344,11 @@ anwend- Normalanbarer satz minus
 90 99
 3502. 11 10
 11 90
-19 10
-19 90
-20 00
 
-90 00
+110
 
 frei
+
 frei
 frei
 frei
@@ -10439,22 +10363,22 @@ bT
 frei
 bT
 175.—
-frei
-frei
-frei
-frei
-1.60
-frei
-1.60
 
-108
-
+CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 SACU, JP
 CN
 JP
@@ -10467,24 +10391,10 @@ IL, FO, MA, JO
 JP
 JP
 80.— IL, FO, MA, JO
+ungeniessbar oder ungeniessbar gemacht
 SACU
+ungeniessbar oder ungeniessbar gemacht
 80.— IL, FO, MA, JO
-IL, FO, MA, JO
-SACU
-80.— IL, FO, MA, JO
-TR, IL, FO, MA, JO
-CL, TN, KR, LB, SACU, SG, CA, PS, JP, GCC, CO, RS, AL,
-MK, UA, PE, HK, ME, BA
-CN
-TR, IL, FO, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA
-CN
-
-ungeniessbar oder ungeniessbar gemacht
-ungeniessbar oder ungeniessbar gemacht
-ungeniessbar oder ungeniessbar gemacht
-ungeniessbar oder ungeniessbar gemacht
-ungeniessbar oder ungeniessbar gemacht
 
 632.319
 
@@ -10492,76 +10402,96 @@ Freihandelsverordnung 2
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+Zollkontingente; besondere Bestimmungen
 
 anwend- Normalanbarer satz minus
 
+19 10
+19 90
+20 00
+
+90 00
+
+frei
+frei
+frei
+frei
+1.60
+frei
+1.60
+
 3503. 00 00/
 3504. 00 00
+
+frei
+
 3505. 10 90
 20 90
+
+frei
+frei
+
 3506. 10 00/91 90
+
+frei
+
 99 10
+
+frei
+
 99 90
+
+frei
+
 3507. 10 10/
 3808. 99 00
 3809. 10 10
 10 90
+
+frei
+
 91 00/93 00
-3810. 10 00/
-3822. 00 00
-3823. 11 10
-11 90
-12 10
-12 90
-
-109
 
 frei
 
+111
+
+frei
+
+IL, FO, MA, JO
+SACU
+80.— IL, FO, MA, JO
+TR, IL, FO, MA, JO
+CL, TN, KR, LB, SACU, SG, CA, PS, JP, GCC, CO, RS, AL,
+MK, UA, PE, HK, ME, BA, CAS
+CN
+TR, IL, FO, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS
+CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-frei
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 IL, FO, MA, MK, JO, TN, LB, SACU, JP, CO, PE, CN
 TR, IL, FO, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, CA,
-frei
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-frei
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-frei
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, FO, MA, PS, KR, SACU, EG, SG, CA, CL, JP, GCC, CO,
-RS, AL, MK, LB, UA, PE, HK, ME, MX, BA
-frei
+RS, AL, MK, LB, UA, PE, HK, ME, MX, BA, CAS
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-frei
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-4.50
-IL, FO, MA
-frei
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+4.50 IL, FO, MA
 TR, IL, FO, MA, PS, MK, JO, SG, CL, TN, KR, LB, SACU, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-frei
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-frei
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-1.— IL
-1.— TR, IL
-frei
-MK, JO, SG, CL, TN, KR, LB, SACU, CA, PS, JP, GCC, CO, RS,
-AL, UA, PE, HK, ME, BA, CN
-–.50 IL
-frei
-TR, IL, MK, JO, SG, CL, TN, KR, LB, SACU, CA, PS, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 
-Zollkontingente; besondere Bestimmungen
+ungeniessbar oder ungeniessbar gemacht
+ungeniessbar oder ungeniessbar gemacht
+ungeniessbar oder ungeniessbar gemacht
 
 632.319
 
@@ -10569,11 +10499,22 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
+
+3810. 10 00/
+3822. 00 00
+3823. 11 10
+11 90
+
+frei
+
+frei
+
+12 10
+12 90
+
+frei
 
 13 00
 
@@ -10591,6 +10532,8 @@ frei
 3824. 10 10
 
 frei
+
+112
 
 10 90/50 00
 
@@ -10616,6 +10559,48 @@ frei
 
 frei
 
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+1.— IL
+1.— TR, IL
+MK, JO, SG, CL, TN, KR, LB, SACU, CA, PS, JP, GCC, CO, RS,
+AL, UA, PE, HK, ME, BA, CAS, CN
+–.50 IL
+TR, IL, MK, JO, SG, CL, TN, KR, LB, SACU, CA, PS, JP, GCC,
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, SACU, CA,
+JP, GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CAS, CN
+–.50 IL
+TR, IL, MK, JO, SG, CL, TN, KR, LB, SACU, CA, PS, JP, GCC,
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, MK, JO, SG, CL, TN, KR, LB, SACU, CA, PS, JP, GCC,
+CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, KR, SACU, EG, SG, CA, CL, JP, GCC, CO,
+RS, AL, MK, LB, UA, PE, HK, ME, MX, BA, CAS
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, KR, SACU, EG, SG, CA, CL, JP, GCC, CO,
+RS, AL, MK, LB, UA, PE, HK, ME, MX, BA, CAS
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+
+Zollkontingente; besondere Bestimmungen
+
+632.319
+
+Freihandelsverordnung 2
+
+Tarif-Nr.
+
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+anwend- Normalanbarer satz minus
+
 3825. 10 00/69 00
 
 frei
@@ -10631,52 +10616,6 @@ frei
 3826. 00 10/00 90
 
 frei
-
-110
-
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, SACU, CA,
-JP, GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CN
-–.50 IL
-TR, IL, MK, JO, SG, CL, TN, KR, LB, SACU, CA, PS, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, MK, JO, SG, CL, TN, KR, LB, SACU, CA, PS, JP, GCC,
-CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, KR, SACU, EG, SG, CA, CL, JP, GCC, CO,
-RS, AL, MK, LB, UA, PE, HK, ME, MX, BA
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, KR, SACU, EG, SG, CA, CL, JP, GCC, CO,
-RS, AL, MK, LB, UA, PE, HK, ME, MX, BA
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, KR, SACU, EG, CA,
-JP, GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-
-Zollkontingente; besondere Bestimmungen
-
-632.319
-
-Freihandelsverordnung 2
-
-Tarif-Nr.
-
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
-anwend- Normalanbarer satz minus
 
 3901. 10 00/
 4017. 00 90
@@ -10703,54 +10642,42 @@ frei
 5003. 00 00
 5004. 00 10/
 5007. 90 30
-5101. 11 00/
-5103. 30 00
-5104. 00 00/
-5113. 00 00
-5201. 00 10/
-5203. 00 00
-5204. 11 00/
-5212. 25 00
 
 frei
 
-111
+113
 
 frei
 
 frei
 frei
-frei
-frei
-frei
-frei
 
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, KR, SACU, EG, CA,
+JP, GCC, CO, RS, AL, LB, UA, PE, HK, ME, BA, CAS
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, EG,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
-TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 
 Zollkontingente; besondere Bestimmungen
 
@@ -10760,33 +10687,51 @@ Zollbehandlung EFTA
 
 Tarif-Nr.
 
-Präferenz-Zollansatz
-
-Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
-
+Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
 
+5101. 11 00/
+5103. 30 00
+5104. 00 00/
+5113. 00 00
+5201. 00 10/
+5203. 00 00
+5204. 11 00/
+5212. 25 00
 5301. 10 00/
 5302. 90 00
 5303. 10 00/
 9706. 00 00
 
-112
+114
 
 frei
 frei
+frei
+frei
+frei
+frei
 
-IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, CA,
-JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
-EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CN
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU, CA,
+JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
+TR, IL, FO, MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, SACU,
+EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME, BA, CAS, CN
 
 Zollkontingente; besondere Bestimmungen
 
+632.319
+
 Freihandelsverordnung 2
 
-632.319
-Anhang 383
+Anhang 384
 (Art. 1 Bst. b)
 
 Zusätzliche Einfuhrzölle: Waren, Zollansätze und begünstigte Länder
@@ -10813,9 +10758,9 @@ anwend- Normalanbarer satz minus
 90 99
 0705. 11 11
 11 18
-83
+84
 
-113
+115
 
 frei
 frei
@@ -10852,7 +10797,7 @@ Fassung gemäss Ziff. II der V vom 10. Juni 2011 (AS 2011 2455). Bereinigt gemä
 
 632.319
 
-Freihandelsverordnung 2
+Zollbehandlung EFTA
 
 Tarif-Nr.
 
@@ -10887,7 +10832,7 @@ anwend- Normalanbarer satz minus
 1701. 12 00
 13 00/14 00
 
-114
+116
 
 frei
 frei
@@ -10949,11 +10894,11 @@ zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
 
+632.319
+
 Freihandelsverordnung 2
 
 Tarif-Nr.
-
-632.319
 
 Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 
@@ -11035,7 +10980,7 @@ CO, PE
 CO, PE
 CO, PE
 
-115
+117
 
 zu Speisezwecken, nicht zur Raffination: jährliches
 Zollkontingent gemäss Tarif-Nrn. 1701.1300/1400 der
@@ -11057,7 +11002,7 @@ Zwetschgen
 
 632.319
 
-Freihandelsverordnung 2
+Zollbehandlung EFTA
 
 Tarif-Nr.
 
@@ -11076,7 +11021,7 @@ anwend- Normalanbarer satz minus
 2309. 10 21
 10 29
 
-116
+118
 
 frei
 frei
@@ -11100,7 +11045,7 @@ nicht auf der Grundlage von Kernobst
 
 Freihandelsverordnung 2
 
-Anhang 484
+Anhang 485
 (Art. 1 Bst. c)
 
 Einfuhrzölle für Lesotho: Waren und Zollansätze
@@ -11138,8 +11083,7 @@ ex2301.10 11/10 90
 4101.20 00/
 4103.90 00
 4301.10 00/90 00
-5001.00 00/
-84
+85
 
 Präferenz-Zollansatz
 
@@ -11183,33 +11127,37 @@ frei
 frei
 frei
 frei
-frei
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 11. Juni 2010 (AS 2010 2669). Bereinigt
 gemäss Anhang 3 Ziff. 9 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, in
 Kraft seit 1. Jan. 2012 (AS 2011 3331).
 
-117
+119
 
 632.319
 
 Tarif-Nr.
 
+Zollbehandlung EFTA
+
+Präferenz-Zollansatz
+
+5001.00 00/
 5003.00 00
 5101.11 00/
 5103.30 00
 5201.00 10/
 5203.00 00
+
+frei
+
 5301.10 00/
 5302.90 00
 
-Zollbehandlung EFTA
-
-Präferenz-Zollansatz
+frei
 
 Besondere Bestimmungen
 
-frei
 frei
 frei
 
@@ -11217,22 +11165,22 @@ Die erwähnten Zollansätze sind nur anwendbar, wenn die Ursprungsnachweise den
 Vermerk «LDC/PMA: Art. 2.2 CH-SACU satisfied» enthalten. Andernfalls gelten
 die Zollansätze nach Anhang 2.
 
-118
+120
 
 Freihandelsverordnung 2
 
 632.319
-Anhang 585
+Anhang 586
 
-85
+86
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 11. Juni 2010 (AS 2010 2669). Aufgehoben
 durch Ziff. II der V vom 7. März 2014, mit Wirkung seit 1. April 2014 (AS 2014 605).
 
-119
+121
 
 632.319
 
-120
+122
 
 Zollbehandlung EFTA
