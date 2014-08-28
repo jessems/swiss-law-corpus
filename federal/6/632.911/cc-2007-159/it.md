@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20140701-it-pdf-a.pdf"
+version: "2014-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20140829/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20140829-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 16 marzo 2007 (Stato 1° luglio 2014)
+del 16 marzo 2007 (Stato 29 agosto 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 1 capoverso 1 della legge del 9 ottobre 19811 sulle preferenze
 tariffali,
 ordina:
+
 Art. 1
 
 Oggetto
@@ -54,7 +55,6 @@ Contingenti doganali
 1 Le merci il cui quantitativo annuo importato con trattamento preferenziale è limi-
 
 tato (contingenti doganali) sono indicate nell’allegato 2.5
-
 RU 2007 875
 1
 RS 632.91
@@ -295,16 +295,11 @@ X
 BT
 BY
 BZ
-CD
 
 Bhutan
 Bielorussia
 Belize
-Repubblica Democratica
-del Congo
-Repubblica centrafricana
 
-CF
 13
 
 D E
@@ -321,67 +316,33 @@ puro, allo stato solido) della tariffa
 doganale svizzera non sono applicabili
 alle merci originarie di questo Paese.
 X
-X
-X
 
 Nuovo testo giusta il n. I dell’O del 15 ago. 2012 (RU 2012 4331). Aggiornato dal n. I
-dell’O del 17 set. 2010, in vigore dal 1° lug. 2014 (RU 2010 4097, 2014 1463) e dal n. I
-cpv. 1 dell’O del 6 giu. 2014, in vigore dal 1° lug. 2014 (RU 2014 1573).
+dell’O del 17 set. 2010 (RU 2010 4097, 2014 1463), dal n. I cpv. 1 dell’O del 6 giu. 2014
+(RU 2014 1573) e dal n. I dell’O del 20 ago. 2014, in vigore dal 29 ago. 2014 (RU 2014
+2749).
 
 5
 
 632.911
 
+Tariffe doganali
+
 A
 
 B
 
-CG
-CI
-CK
-CM
-CR
-CU
-CV
-DJ
-DM
-DO
-DZ
-EC
-ER
-ET
-FJ
-FM
-GA
-GD
-GE
-GH
-GM
-GN
-GQ
-GT
-GW
-GY
-HN
-HT
-ID
-IN
-IQ
-IR
-JM
-KE
-KG
-KH
-KI
-KM
-KN
-KP
+C
 
+CD
+
+Repubblica Democratica
+del Congo
+Repubblica centrafricana
 Repubblica del Congo
 Costa d’Avorio
 Isole Cook
 Camerun
-Costa Rica
 Cuba
 Capo Verde
 Gibuti
@@ -419,14 +380,54 @@ Saint Kitts e Nevis
 Repubblica popolare
 democratica di Corea
 
+X
+
+CF
+CG
+CI
+CK
+CM
+CU
+CV
+DJ
+DM
+DO
+DZ
+EC
+ER
+ET
+FJ
+FM
+GA
+GD
+GE
+GH
+GM
+GN
+GQ
+GT
+GW
+GY
+HN
+HT
+ID
+IN
+IQ
+IR
+JM
+KE
+KG
+KH
+KI
+KM
+KN
+KP
+
 6
-
-Tariffe doganali
-
-C
 
 D E
 
+X
 X
 
 X
@@ -455,7 +456,6 @@ capitoli 50–64 della tariffa doganale
 svizzera (materie tessili, articoli di
 dette materie e calzature), della voce di
 tariffa 9405.9912 (paralumi) e della
-voce ex 9619.0000 (assorbenti e tamponi igienici, pannolini per bambini
 
 632.911
 
@@ -469,6 +469,7 @@ C
 
 D E
 
+voce ex 9619.0000 (assorbenti e tamponi igienici, pannolini per bambini
 piccoli e articoli simili di materie
 tessili) non sono applicabili alle merci
 originarie di questo Paese, eccettuate
@@ -509,12 +510,10 @@ NI
 NP
 NR
 NU
-PA
 PG
 PH
 PK
 PW
-PY
 
 Kazakistan
 Laos
@@ -541,12 +540,10 @@ Nicaragua
 Nepal
 Nauru
 Niue
-Panama
 Papua Nuova Guinea
 Filippine
 Pakistan
 Palau
-Paraguay
 
 X
 X
@@ -564,14 +561,11 @@ X
 
 632.911
 
-Tariffe doganali
-
 A
 
 B
 
-C
-
+PY
 RW
 SB
 SC
@@ -609,6 +603,7 @@ YE
 ZM
 ZW
 
+Paraguay
 Ruanda
 Isole Salomone
 Seicelle
@@ -646,13 +641,16 @@ Yemen
 Zambia
 Zimbabwe
 
-X
-X
-
 8
+
+Tariffe doganali
+
+C
 
 D E
 
+X
+X
 X
 
 X
