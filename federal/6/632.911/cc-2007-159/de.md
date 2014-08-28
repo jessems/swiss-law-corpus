@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20140701-de-pdf-a.pdf"
+version: "2014-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20140829/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20140829-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,12 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 16. März 2007 (Stand am 1. Juli 2014)
+vom 16. März 2007 (Stand am 29. August 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 1 Absatz 1 des Zollpräferenzengesetzes vom 9. Oktober 19811,
 verordnet:
+
 Art. 1
 
 Gegenstand
@@ -292,7 +293,6 @@ Bhutan
 Belarus
 Belize
 Demokratische Republik
-Kongo
 
 13
 
@@ -315,73 +315,30 @@ X
 X
 
 Fassung gemäss Ziff. I der V vom 15. Aug. 2012 (AS 2012 4331). Bereinigt gemäss
-Ziff. I der V vom 17. Sept. 2010 (AS 2010 4097, 2014 1463) und Ziff. I Abs. 1 der V
-vom 6. Juni 2014, in Kraft seit 1. Juli 2014 (AS 2014 1573).
+Ziff. I der V vom 17. Sept. 2010 (AS 2010 4097, 2014 1463), Ziff. I Abs. 1 der V vom
+6. Juni 2014 (AS 2014 1573) und Ziff. I der V vom 20. Aug. 2014, in Kraft seit
+29. Aug. 2014 (AS 2014 2749).
 
 5
 
 632.911
 
-Zolltarife
-
 A
 
 B
 
+Zolltarife
+
 C
 
+D E
+
+Kongo
 CF
-
-Zentralafrikanische
-Republik
-Republik Kongo
-Côte d’Ivoire
-Cookinseln
-Kamerun
-Costa Rica
-Kuba
-Kap Verde
-Dschibuti
-Dominica
-Dominikanische Republik
-Algerien
-Ecuador
-Eritrea
-Äthiopien
-Fidschi
-Mikronesien
-Gabun
-Grenada
-Georgien
-Ghana
-Gambia
-Guinea
-Äquatorialguinea
-Guatemala
-Guinea-Bissau
-Guyana
-Honduras
-Haiti
-Indonesien
-Indien
-Irak
-Iran
-Jamaika
-Kenia
-Kirgisistan
-Kambodscha
-Kiribati
-Komoren
-St. Kitts und Nevis
-Demokratische Volksrepublik Korea
-
-X
-
 CG
 CI
 CK
 CM
-CR
 CU
 CV
 DJ
@@ -420,8 +377,49 @@ KP
 
 6
 
-D E
+Zentralafrikanische
+Republik
+Republik Kongo
+Côte d’Ivoire
+Cookinseln
+Kamerun
+Kuba
+Kap Verde
+Dschibuti
+Dominica
+Dominikanische Republik
+Algerien
+Ecuador
+Eritrea
+Äthiopien
+Fidschi
+Mikronesien
+Gabun
+Grenada
+Georgien
+Ghana
+Gambia
+Guinea
+Äquatorialguinea
+Guatemala
+Guinea-Bissau
+Guyana
+Honduras
+Haiti
+Indonesien
+Indien
+Irak
+Iran
+Jamaika
+Kenia
+Kirgisistan
+Kambodscha
+Kiribati
+Komoren
+St. Kitts und Nevis
+Demokratische Volksrepublik Korea
 
+X
 X
 
 X
@@ -449,7 +447,6 @@ Die Präferenzansätze der
 Kapitel 50–64 des schweizerischen
 Zolltarifs (Spinnstoffe, Waren daraus
 und Schuhe) sowie der Nrn. 9405.9912
-(Lampenschirme) und ex 9619.0000
 
 632.911
 
@@ -463,6 +460,7 @@ C
 
 D E
 
+(Lampenschirme) und ex 9619.0000
 (hygienische Binden und Tampons,
 Windeln für Kleinkinder und ähnliche
 Waren aus Spinnstoffen) sind auf
@@ -503,7 +501,6 @@ NI
 NP
 NR
 NU
-PA
 PG
 PH
 PK
@@ -533,7 +530,6 @@ Nicaragua
 Nepal
 Nauru
 Niue
-Panama
 Papua-Neuguinea
 Philippinen
 Pakistan

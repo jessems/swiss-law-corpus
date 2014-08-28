@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordonnance du 16 mars 2007 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20140701-fr-pdf-a.pdf"
+version: "2014-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20140829/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20140829-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,12 @@ en faveur des pays en développement
 632.911
 
 (Ordonnance sur les préférences tarifaires)
-du 16 mars 2007 (Etat le 1er juillet 2014)
+du 16 mars 2007 (Etat le 29 août 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 1, al. 1, de la loi du 9 octobre 1981 sur les préférences tarifaires1,
 arrête:
+
 Art. 1
 
 Objet
@@ -296,10 +297,8 @@ Belize
 République démocratique
 du Congo
 République centrafricaine
-République du Congo
 
 CF
-CG
 13
 
 D E
@@ -322,8 +321,9 @@ X
 X
 
 Nouvelle teneur selon le ch. I de l’O du 15 août 2012 (RO 2012 4331). Mise à jour selon
-le ch. I de l’O du 17 sept. 2010 (RO 2010 4097, 2014 1463) et le ch. I al. 1 de l’O du 6
-juin 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1573).
+le ch. I de l’O du 17 sept. 2010 (RO 2010 4097, 2014 1463), le ch. I al. 1 de l’O du 6 juin
+2014 (RO 2014 1573) et le ch. I de l’O du 20 août 2014, en vigueur depuis le 29 août
+2014 (RO 2014 2749).
 
 5
 
@@ -333,10 +333,10 @@ A
 
 B
 
+CG
 CI
 CK
 CM
-CR
 CU
 CV
 DJ
@@ -371,12 +371,11 @@ KH
 KI
 KM
 KN
-KP
 
+République du Congo
 Côte d’Ivoire
 Iles Cook
 Cameroun
-Costa Rica
 Cuba
 Cap-Vert
 Djibouti
@@ -411,8 +410,6 @@ Cambodge
 Kiribati
 Comores
 Saint-Kitts-et-Nevis
-République populaire
-démocratique de Corée
 
 6
 
@@ -445,14 +442,6 @@ X
 X
 
 X
-Les droits de douane préférentiels des
-chap. 50 à 64 du tarif des douanes
-suisses (matières textiles et ouvrages
-en ces matières, chaussures) ainsi que
-des numéros 9405.9912 (abat-jour) et
-ex 9619.0000 (serviettes et tampons
-hygiéniques, couches et langes pour
-bébés et articles similaires, en matières
 
 632.911
 
@@ -462,24 +451,11 @@ A
 
 B
 
-C
+KP
 
-D E
+République populaire
+démocratique de Corée
 
-textiles) ne sont pas applicables aux
-marchandises originaires de ce pays ou
-territoire, à l’exclusion des marchandises des numéros ex 5007.2010
-(tissus de pongée, habutaï, honan,
-shantung, corah et tissus similaires
-d’Extrême-Orient, de soie pure, non
-mélangés de bourre de soie, de déchets
-de bourre de soie ou d’autres textiles),
-5101.1100/1900, 5307.2000,
-5310.1000/9000, 5607.9020,
-ex 5608.9000 (produits en jute et en
-coco), 5701.1000/5703.9000,
-5705.0000, 5805.0000, 6305.1000,
-ex 6305.9000 (produits en coco).
 KZ
 LA
 LC
@@ -503,56 +479,68 @@ NE
 NG
 NI
 NP
-NR
-NU
-PA
-PG
-PH
-PK
-PW
-PY
 
 Kazakhstan
 Laos
-X
 Sainte-Lucie
 Sri Lanka
 Libéria
-X
 Libye
 Moldova
 Madagascar
-X
 Iles Marshall
 Mali
-X
 Myanmar
-X
 Mongolie
 Mauritanie
-X
 Montserrat
 Maurice
 Maldives
 Malawi
-X
 Malaisie
 Mozambique
-X
 Niger
-X
 Nigéria
 Nicaragua
 Népal
+
+C
+
+D E
+
+Les droits de douane préférentiels des
+chap. 50 à 64 du tarif des douanes
+suisses (matières textiles et ouvrages
+en ces matières, chaussures) ainsi que
+des numéros 9405.9912 (abat-jour) et
+ex 9619.0000 (serviettes et tampons
+hygiéniques, couches et langes pour
+bébés et articles similaires, en matières
+textiles) ne sont pas applicables aux
+marchandises originaires de ce pays ou
+territoire, à l’exclusion des marchandises des numéros ex 5007.2010
+(tissus de pongée, habutaï, honan,
+shantung, corah et tissus similaires
+d’Extrême-Orient, de soie pure, non
+mélangés de bourre de soie, de déchets
+de bourre de soie ou d’autres textiles),
+5101.1100/1900, 5307.2000,
+5310.1000/9000, 5607.9020,
+ex 5608.9000 (produits en jute et en
+coco), 5701.1000/5703.9000,
+5705.0000, 5805.0000, 6305.1000,
+ex 6305.9000 (produits en coco).
 X
-Nauru
-Nioué
-Panama
-Papouasie-Nouvelle-Guinée
-Philippines
-Pakistan
-Palaos
-Paraguay
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
 7
 
 632.911
@@ -563,8 +551,13 @@ A
 
 B
 
-C
-
+NR
+NU
+PG
+PH
+PK
+PW
+PY
 RW
 SB
 SC
@@ -593,45 +586,66 @@ UY
 UZ
 VC
 
+Nauru
+Nioué
+Papouasie-Nouvelle-Guinée
+Philippines
+Pakistan
+Palaos
+Paraguay
 Rwanda
+X
 Iles Salomon
+X
 Seychelles
 Soudan
+X
 Sainte-Hélène
 Sierra Leone
+X
 Sénégal
+X
 Somalie
+X
 Suriname
 Soudan du Sud
 Sao Tomé-et-Principe
+X
 El Salvador
 Syrie
 Tchad
+X
 Togo
+X
 Thaïlande
 Tadjikistan
 Tokelau
 Timor-Leste
+X
 Turkménistan
 Tonga
 Tuvalu
+X
 Tanzanie
+X
 Ouganda
+X
 Uruguay
 Ouzbékistan
 Saint-Vincent-et-lesGrenadines
 Venezuela
 Vietnam
 Vanuatu
+X
 Wallis-et-Futuna
 Samoa
+X
 Kosovo
 Yémen
+X
 Zambie
+X
 Zimbabwe
-
-X
-X
 
 VE
 VN
@@ -645,30 +659,12 @@ ZW
 
 8
 
+C
+
 D E
 
 X
 
-X
-
-X
-X
-X
-
-X
-
-X
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-X
 X
 
 X
