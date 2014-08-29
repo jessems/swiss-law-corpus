@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.711-A1"
 title: "Verordnung über Geoinformation im Kanton Zug (Anhang 1: Kantonale Ergänzungen des Katalogs der Geobasisdaten des Bundesrecht, § 9 Abs. 1)"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/118458/de"
+version: "2014-08-30"
+source: "https://www.lexfind.ch/tolv/118465/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21504"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Verordnung
 (Anhang 1: Kantonale Ergänzungen des Katalogs der
 Geobasisdaten des Bundesrecht, § 9 Abs. 1)
 (Geoinformationsverordnung, GeoIV-ZG)
-Vom 18. Dezember 2012 (Stand 1. Januar 2013)
+Vom 18. Dezember 2012 (Stand 30. August 2014)
 
 Identifikator
 
@@ -149,7 +149,7 @@ GVA
 Gemeinden
 
 67A BGS 751.14 § 2 Abs. 1 Bst. c, Abs. 3, §§ 5, 7, 8,
-11 Abs. 1 Bst. c, § 43, Anhang II
+43, Anhang II
 
 ARP
 
@@ -157,7 +157,7 @@ ARP
 
 [ARP]
 
-68
+68 BGS 711.31 L 1.1
 
 ARP
 
@@ -186,12 +186,11 @@ Gemeinden
 
 ARP
 
-76B BGS 721.11 § 7 Abs. 2 Bst. d, §§ 17, 35
+76B BGS 721.11 § 7 Abs. 2 Bst. e, §§ 17, 35
 
 [ARP]
 
-79A BGS 751.14 § 1 Abs. 3, §§ 2, 5, 7, 11 Abs. 1 Bst.
-d, § 43, Anhang III
+79A BGS 751.14 § 1 Abs. 3, §§ 2, 5, 7, 43, Anhang III
 
 ARP
 
@@ -199,7 +198,7 @@ ARP
 
 [ARP]
 
-81A BGS 731.1 §§ 1-3, 12 Abs. 3, §§ 15-16
+81A BGS 731.1 §§ 1-3, 16
 
 TBA
 
@@ -229,7 +228,7 @@ BGS 811.11 § 5
 AFU
 
 114 BGS 711.3 §§ 1, 2 Bst. d
-BGS 721.11 § 8 Abs. 3, § 9 Bst. b
+BGS 721.11 § 9 Bst. b
 BGS 811.1 §§ 16, 17
 BGS 811.11 §§ 15-17
 
@@ -244,7 +243,6 @@ AFU
 116 BGS 811.1 §§ 1, 2, 5 Abs. 2
 BGS 811.11 § 21
 BGS 711.3 §§ 1, 2 Bst. b
-BGS 153.741 Ziff. 6 Bst. d
 
 AFU
 
@@ -309,9 +307,7 @@ BGS 541.1 § 13bis Abs. 1
 
 AFU
 
-Gemeinden
-
-144A BGS 811.1 §§ 1, 2, 5 Abs. 2, § 14
+144A BGS 811.1 §§ 1, 2, 5 Abs. 2
 BGS 811.11 § 8
 
 AFU
@@ -322,9 +318,15 @@ AFU
 
 Gemeinden
 
-145 BGS 811.1 §§ 1, 2, 14 Bst. a, b
+145 BGS 811.1 §§ 1, 2, 14 Bst. a
 
 [AFU]
+
+Gemeinden
+
+151 BGS 921.1 § 1
+
+LWA
 
 Gemeinden
 
@@ -333,10 +335,6 @@ Gemeinden
 215.711-A1
 
 4
-
-151 BGS 921.1 § 1
-
-LWA
 
 152 BGS 921.1 § 6
 
@@ -388,12 +386,10 @@ AFW
 
 172 BGS 932.1 §§ 1, 17, 22-24, 28, 34
 BGS 932.11 §§ 8, 9, 25
-BGS 153.714 § 1
 
 AFW
 
 174 BGS 933.21 §§ 1, 3, 18
-BGS 933.211 § 3
 
 AFW
 
@@ -418,11 +414,11 @@ AFW
 
 ARP
 
-188 BGS 423.11 § 9, § 14 Abs. 1 lit. i, § 19 Abs. 1
+188 BGS 423.11 § 9, § 14 Abs. 1 Bst. i, § 19 Abs. 1
 
 ADA
 
-189 BGS 432.1 §§ 1-3, § 12 lit. a, § 20 Abs. 2
+189 BGS 432.1 §§ 1-3, § 12 Bst. a, § 20 Abs. 2
 
 ARP
 
@@ -447,3 +443,169 @@ TBA
 AFW
 
 Gemeinden
+
+215.711-A1
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+18.12.2012
+26.08.2014
+26.08.2014
+26.08.2014
+26.08.2014
+26.08.2014
+26.08.2014
+26.08.2014
+26.08.2014
+26.08.2014
+26.08.2014
+26.08.2014
+26.08.2014
+26.08.2014
+
+Inkrafttreten
+01.01.2013
+30.08.2014
+30.08.2014
+30.08.2014
+30.08.2014
+30.08.2014
+30.08.2014
+30.08.2014
+30.08.2014
+30.08.2014
+30.08.2014
+30.08.2014
+30.08.2014
+30.08.2014
+
+Element
+Erlass
+Identifikator 67A
+Identifikator 68
+Identifikator 76B
+Identifikator 79A
+Identifikator 81A
+Identifikator 114
+Identifikator 116
+Identifikator 144A
+Identifikator 145
+Identifikator 172
+Identifikator 174
+Identifikator 188
+Identifikator 189
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 31, 719
+GS 2014/046
+GS 2014/046
+GS 2014/046
+GS 2014/046
+GS 2014/046
+GS 2014/046
+GS 2014/046
+GS 2014/046
+GS 2014/046
+GS 2014/046
+GS 2014/046
+GS 2014/046
+GS 2014/046
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 31, 719
+GS 2014/046
+GS 2014/046
+GS 2014/046
+GS 2014/046
+GS 2014/046
+GS 2014/046
+GS 2014/046
+GS 2014/046
+GS 2014/046
+GS 2014/046
+GS 2014/046
+GS 2014/046
+GS 2014/046
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+Identifikator 67A
+Identifikator 68
+Identifikator 76B
+Identifikator 79A
+Identifikator 81A
+Identifikator 114
+Identifikator 116
+Identifikator 144A
+Identifikator 145
+Identifikator 172
+Identifikator 174
+Identifikator 188
+Identifikator 189
+
+Beschluss
+18.12.2012
+26.08.2014
+26.08.2014
+26.08.2014
+26.08.2014
+26.08.2014
+26.08.2014
+26.08.2014
+26.08.2014
+26.08.2014
+26.08.2014
+26.08.2014
+26.08.2014
+26.08.2014
+
+Inkrafttreten
+01.01.2013
+30.08.2014
+30.08.2014
+30.08.2014
+30.08.2014
+30.08.2014
+30.08.2014
+30.08.2014
+30.08.2014
+30.08.2014
+30.08.2014
+30.08.2014
+30.08.2014
+30.08.2014
+
+5
