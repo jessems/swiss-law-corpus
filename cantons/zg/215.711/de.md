@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.711"
 title: "Verordnung über Geoinformation im Kanton Zug"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/215.711/versions/1129/show_as_json"
+version: "2014-08-30"
+source: "https://bgs.zg.ch/api/de/texts_of_law/215.711/versions/1363/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21500"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Geoinformation im Kanton Zug
 
 (Geoinformationsverordnung, GeoIV-ZG)
 
-Vom 18. Dezember 2012 (Stand 1. Januar 2013)
+Vom 18. Dezember 2012 (Stand 30. August 2014)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -43,7 +43,7 @@ beschliesst:
 
 ###### § 3 Amt für Informatik und Organisation
 
-<sup>1</sup> Das Amt für Informatik und Organisation ist zuständig für die Betreuung der Infrastrukuren der kantonalen Fachstellen und für die Datensicherung.
+<sup>1</sup> Das Amt für Informatik und Organisation ist zuständig für die Betreuung der Infrastrukturen der kantonalen Fachstellen und für die Datensicherung. \*
 
 <sup>2</sup> Die Informatikverordnung (ITV) vom 29. Juni 2004[^2] bleibt vorbehalten.
 
@@ -115,7 +115,7 @@ beschliesst:
 - h) Historisierungspflicht und
 - i) eineindeutiger alphanumerischer Identifikator.
 
-<sup>3</sup> Die Fachstelle teilt dem Grundbuch- und Vermessungsamt vor In-Kraft-Treten der entsprechenden Rechtsgrundlage die neuen oder aufzuhebenden Geobasisdaten sowie Änderungen der Angaben zu bestehenden Geobasisdaten mit, die Auswirkungen auf die Anhänge 1 oder 2 haben.
+<sup>3</sup> Die Fachstelle teilt dem Grundbuch- und Vermessungsamt vor Inkrafttreten der entsprechenden Rechtsgrundlage die neuen oder aufzuhebenden Geobasisdaten sowie Änderungen der Angaben zu bestehenden Geobasisdaten mit, die Auswirkungen auf die Anhänge 1 oder 2 haben. \*
 
 <sup>4</sup> Die Gemeinden führen einen Katalog der Geobasisdaten des kommunalen Rechts. Sie teilen die Erstellung und die Änderungen dem Grundbuch- und Vermessungsamt mit.
 
@@ -131,17 +131,17 @@ beschliesst:
 
 <sup>1</sup> Die Fachstelle beschreibt unter Mitwirkung des Grundbuch- und Vermessungsamts die Datenmodelle und die Darstellungsmodelle sowie die Geometadaten der Geobasisdaten.
 
-<sup>2</sup> Die Bestimmungen der Geoinformationsverordnung betreffend die Geodatenmodelle[^4] und die Darstellungsmodelle[^5] sowie die Geometadaten[^6] finden sinngemäss Anwendung.
+<sup>2</sup> Die Bestimmungen der Geoinformationsverordnung betreffend die Geodatenmodelle[^4] und die Darstellungsmodelle[^5] sowie die Geometadaten[^6] finden sinngemäss Anwendung. \*
 
 <sup>3</sup> Die minimalen Geodatenmodelle und Darstellungsmodelle des Bundes sind zu beachten.
 
 <sup>4</sup> Eineindeutige Identifikatoren des Bundes sind bei der Beschreibung der Datenmodelle verbindlich.
 
-<sup>5</sup> Die Abgrenzung eigentümerverbindlicher Geobasisdaten, deren Flächenabgrenzung sich mit den Grundstücksgrenzen deckt, efolgt auf der Grundlage der Informationsebene Liegenschaften der amtlichen Vermessung.
+<sup>5</sup> Die Abgrenzung eigentümerverbindlicher Geobasisdaten, deren Flächenabgrenzung sich mit den Grundstücksgrenzen deckt, erfolgt auf der Grundlage der Informationsebene Liegenschaften der amtlichen Vermessung. \*
 
 ###### § 12 Geodatenmodelle und Darstellungsmodelle für kommunale Geobasisdaten
 
-<sup>1</sup> Die zuständige kantonale Fachstelle legt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten des kommunalen Rechts so fest, dass der Datentransfer in das GIS Zug hergestellt werden kann. Das Grundbuch- und Vermessungamt ist beratend beizuziehen.
+<sup>1</sup> Die zuständige kantonale Fachstelle legt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten des kommunalen Rechts so fest, dass der Datentransfer in das GIS Zug hergestellt werden kann. Das Grundbuch- und Vermessungsamt ist beratend beizuziehen. \*
 
 ## 2.3. Nachführung und Verfügbarkeit
 
@@ -311,7 +311,7 @@ beschliesst:
 
 ## 5.1. Zuständigkeiten
 
-###### § 34 Grundbuch- und Vemessungsamt
+###### § 34 Grundbuch- und Vermessungsamt \*
 
 <sup>1</sup> Das Grundbuch- und Vermessungsamt
 
@@ -507,7 +507,7 @@ beschliesst:
 <sup>2</sup> Mit Ausnahme von Daten der amtlichen Vermessung sind gebührenfrei die Nutzung:
 
 - a) von Geodiensten in der Form von WMS und WFS,
-- b) bei Bestellungen ab dem online Datenshop.
+- b) \* bei Bestellungen ab dem Onlinedatenshop.
 
 ###### § 56 Bearbeitungsgebühr
 
@@ -524,7 +524,7 @@ beschliesst:
 - a) Fr. 200.– für den Entscheid über die Verweigerung der Einwilligung;
 - b) Fr. 200.– für den Entscheid im nachträglichen Einwilligungsverfahren;
 
-<sup>3</sup>
+<sup>3</sup> … \*
 
 ###### § 58 Gebühren für die Nutzung von Geobasisdaten
 
@@ -632,9 +632,9 @@ beschliesst:
 
 <sup>2</sup> Solange die Daten in Papierform bewirtschaftet werden, erfolgt die Historisierung nach den Vorgaben der Geschäftsablage. Erfolgt die Datenhaltung in digitaler Form, muss der Rückgriff auf die Papierform innert nützlicher Frist gewährleistet sein.
 
-<sup>3</sup> Die kantonale Koordinationsstelle nach § 46 PBG[^24] benachrichtigt die Fachstellen, wenn bei einem Grundstück eine bewilligungspflichtige Änderung statt findet. Die Fachstelle hat die Abklärungen und Anmeldung nach § 44 Abs. 5 GeoIG-ZG vorzunehmen.
+<sup>3</sup> Die kantonale Koordinationsstelle nach § 46 PBG[^24] benachrichtigt die Fachstellen, wenn bei einem Grundstück eine bewilligungspflichtige Änderung stattfindet. Die Fachstelle hat die Abklärungen und Anmeldung nach § 44 Abs. 5 GeoIG-ZG vorzunehmen. \*
 
-###### § 72 In-Kraft-Treten
+###### § 72 Inkrafttreten \*
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
@@ -645,17 +645,37 @@ GS 31, 719
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 18.12.2012 | 01.01.2013 | Erlass | Erstfassung | GS 31, 719 |
+| 26.08.2014 | 30.08.2014 | § 3 Abs. 1 | geändert | GS 2014/046 |
+| 26.08.2014 | 30.08.2014 | § 9 Abs. 3 | geändert | GS 2014/046 |
+| 26.08.2014 | 30.08.2014 | § 11 Abs. 2 | geändert | GS 2014/046 |
+| 26.08.2014 | 30.08.2014 | § 11 Abs. 5 | geändert | GS 2014/046 |
+| 26.08.2014 | 30.08.2014 | § 12 Abs. 1 | geändert | GS 2014/046 |
+| 26.08.2014 | 30.08.2014 | § 34 | Titel geändert | GS 2014/046 |
+| 26.08.2014 | 30.08.2014 | § 55 Abs. 2, b) | geändert | GS 2014/046 |
+| 26.08.2014 | 30.08.2014 | § 57 Abs. 3 | aufgehoben | GS 2014/046 |
+| 26.08.2014 | 30.08.2014 | § 71 Abs. 3 | geändert | GS 2014/046 |
+| 26.08.2014 | 30.08.2014 | § 72 | Titel geändert | GS 2014/046 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.12.2012 | 01.01.2013 | Erstfassung | GS 31, 719 |
+| § 3 Abs. 1 | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
+| § 9 Abs. 3 | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
+| § 11 Abs. 2 | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
+| § 11 Abs. 5 | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
+| § 12 Abs. 1 | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
+| § 34 | 26.08.2014 | 30.08.2014 | Titel geändert | GS 2014/046 |
+| § 55 Abs. 2, b) | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
+| § 57 Abs. 3 | 26.08.2014 | 30.08.2014 | aufgehoben | GS 2014/046 |
+| § 71 Abs. 3 | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
+| § 72 | 26.08.2014 | 30.08.2014 | Titel geändert | GS 2014/046 |
 
 [^1]: BGS 215.71
 [^2]: BGS 153.53
 [^3]: SR 510.620
-[^4]: SR 510.620, Art. 8, 9
+[^4]: SR 510.620, Art. 8, 9, 10
 [^5]: SR 510.620, Art. 11
 [^6]: SR 510.620, Art. 17, 18, 19
 [^7]: SR 510.620
