@@ -1,544 +1,369 @@
 ---
 jurisdiction: "GL"
 number: "IX D/7/1"
-title: "Normalarbeitsvertrag für männliche und weibliche Arbeitnehmer in der Landwirtschaft"
+title: "Normalarbeitsvertrag Landwirtschaft"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/32764/de"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/7/1/versions/1530/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6716"
-format: "pdf"
+format: "lexwork"
 ---
 
 IX D/7/1
-Normalarbeitsvertrag für männliche und weibliche
-Arbeitnehmer in der Landwirtschaft1)
-Vom 4. Dezember 1972 (Stand 1. Januar 2011)
+
+Normalarbeitsvertrag Landwirtschaft \*
+
+Vom 04.12.1972 (Stand 01.09.2014)
 
 Der Regierungsrat des Kantons Glarus,
-gestützt auf die Artikel 359, 359a und 360 des Schweizerischen Obligationenrechts,
-beschliesst:
-Art. 1
 
-Örtlicher Geltungsbereich
+gestützt auf die Artikel 359, 359a und 360 des Schweizerischen Obligationenrechts (OR), \*
 
-1
+verordnet:
 
-Der Normalarbeitsvertrag gilt für alle landwirtschaftlichen Betriebe im
-Kanton Glarus. Er gilt als Vertragswille, soweit nicht für einzelne Bestimmungen schriftlich etwas anderes vereinbart wurde. Bei schriftlich vereinbarten
-Abweichungen sind die Artikel 361 und 362 des Schweizerischen Obligationenrechtes zu beachten.
-Art. 2
+###### Art. 1 Örtlicher Geltungsbereich und Wirkung \*
 
-Persönlicher Geltungsbereich
+<sup>1</sup> Der Normalarbeitsvertrag gilt für alle landwirtschaftlichen Betriebe im Kanton Glarus. \*
 
-1
+<sup>2</sup> Er gilt als Vertragswille, soweit nicht schriftlich etwas anderes vereinbart wurde. Bei schriftlich vereinbarten Abweichungen ist das zwingende Recht, insbesondere die Artikel 361 und 362 des Schweizerischen Obligationenrechtes (OR) zu beachten. \*
 
-Dieser Normalarbeitsvertrag findet Anwendung auf alle Arbeitsverhältnisse
-zwischen männlichen und weiblichen Arbeitnehmern, die vorwiegend in einem landwirtschaftlichen Betrieb oder landwirtschaftlichen Haushalt des
-Kantons Glarus beschäftigt sind, und ihren Arbeitgebern.
-2
-Ausgenommen sind Personen, die einem Lehrvertrag unterstehen, sowie
-Taglöhner und das nur saisonmässig beschäftigte Personal. Als saisonmässig beschäftigt gilt, wer von Vornherein für eine Dauer von nicht mehr als
-acht Monaten angestellt wurde.
-Art. 3
+###### Art. 2 Persönlicher Geltungsbereich
 
-Allgemeine Pflichten
+<sup>1</sup> Der Normalarbeitsvertrag gilt für alle Arbeitsverhältnisse von Arbeitnehmenden, die vorwiegend in einem landwirtschaftlichen Betrieb oder landwirtschaftlichen Haushalt beschäftigt sind. Ausgenommen sind Lernende. \*
 
-1
+<sup>2</sup> … \*
 
-Der Arbeitnehmer hat seine Arbeit sorgfältig und nach besten Kräften auszuführen. Er hat sich der in landesüblicher Weise geführten Hausordnung zu
-unterziehen und einen soliden Lebenswandel zu führen. Er ist für den Schaden verantwortlich, den er absichtlich oder fahrlässig dem Arbeitgeber zufügt (Art. 321e Abs. 1 OR). Für leichte Fahrlässigkeit ist er nur im Wiederholungsfalle ersatzpflichtig.
-2
-Das Mass der Sorgfalt bestimmt sich nach dem Vertragsverhältnis, unter
-Berücksichtigung des Bildungsgrades oder der Fachkenntnisse, die zu der
-Arbeit verlangt werden, sowie der Fähigkeiten und Eigenschaften des Arbeitnehmers, die der Arbeitgeber gekannt hat oder hätte kennen sollen
-(Art. 321e Abs. 2 OR).
+###### Art. 3 Allgemeine Pflichten
 
-1)
+<sup>1</sup> Die Pflichten der Parteien richten sich nach Artikel 321 ff. OR, soweit der Normalarbeitsvertrag nicht etwas anderes bestimmt. Die Arbeitnehmenden haben sich der in landesüblicher Weise geführten Hausordnung zu unterziehen und einen soliden Lebenswandel zu führen. Sie haben Anspruch auf gute Behandlung durch den Arbeitgeber und dessen Angehörige. Die Hausordnung hat auf berechtigte Interessen der Arbeitnehmenden angemessen Rücksicht zu nehmen (Art. 332 ZGB). Den ledigen Arbeitnehmenden ist Familienanschluss zu gewähren. \*
 
-Bei Anwendung dieses Erlasses ist zu prüfen, inwieweit Widersprüche zum Bundesrecht bestehen.
+<sup>2</sup> Die Haftung der Arbeitnehmenden richtet sich nach Artikel 321e OR, soweit der Normalarbeitsvertrag nichts anderes bestimmt. Für leichte Fahrlässigkeit sind sie nur im Wiederholungsfalle ersatzpflichtig. \*
+
+<sup>3</sup> … \*
+
+###### Art. 4 Arbeitszeit
+
+<sup>1</sup> Die tägliche Arbeitszeit darf normalerweise in den Monaten Mai bis September elf Stunden, in den übrigen Monaten zehn Stunden nicht überschreiten. Angestellten, die das 18. Altersjahr noch nicht zurückgelegt haben, ist eine zusammenhängende Ruhezeit von mindestens zwölf Stunden zu gewähren. \*
+
+<sup>2</sup> Die Voraussetzung für Überstunden und deren Abgeltung richtet sich nach Artikel 321c OR. Der Arbeitgeber hat eine einwandfreie Kontrolle der Überstunden zu führen. Die Überstunden sind am Ende jedes Monats abzurechnen. \*
+
+###### Art. 5 Sonntagsruhe
+
+<sup>1</sup> Am Sonntag ist die Arbeit auf das unbedingt Nötige zu beschränken. \*
+
+<sup>2</sup> Den Arbeitnehmenden ist die Gelegenheit zur Ausübung ihrer religiösen Pflichten zu geben. \*
+
+###### Art. 6 Freizeit
+
+<sup>1</sup> Arbeitnehmende haben Anspruch auf einen freien Tag pro Arbeitswoche; dieser muss mindestens einmal pro Monat auf einen Sonntag fallen. \*
+
+###### Art. 7 Zeitpunkt der Überstunden \*
+
+<sup>1</sup> In dringenden Fällen, namentlich zur Sicherung der Ernten und für ausserordentliche Tierwartung (Geburten und Krankheiten) sowie bei Elementarereignissen sind die Arbeitnehmenden verpflichtet, sich dem Arbeitgeber auch ausserhalb der normalen Arbeitszeit zur Verfügung zu stellen, soweit dies ohne Gefährdung der Gesundheit zumutbar ist. \*
+
+<sup>2</sup> Die Arbeitnehmenden sind verpflichtet, während der Ferien und Feiertage anderer Angestellten zusätzlich die zur Aufrechterhaltung des Betriebes notwendigen Arbeiten zu übernehmen. Überschreitet diese Mehrarbeit ein angemessenes Ausmass, so ist sie durch zusätzliche Freizeit zu kompensieren. \*
+
+###### Art. 8 Weiterbildung
+
+<sup>1</sup> Arbeitnehmenden soll ermöglicht werden, berufliche Vorträge und Kurse in angemessenem Rahmen zu besuchen. Die durch den Besuch von nichtberuflichen Vorträgen und Kursen ausfallende Arbeitszeit kann als Freizeit angerechnet werden. \*
+
+<sup>2</sup> Arbeitnehmenden soll Gelegenheit geboten werden, in der Freizeit die Zeitungen und Fachschriften des Arbeitgebers zu lesen. \*
+
+###### Art. 9 \* …
+
+###### Art. 10 Ferien
+
+<sup>1</sup> Der Anspruch auf bezahlte Ferien richtet sich nach Artikel 329a OR. \*
+
+<sup>2–3</sup> … \*
+
+<sup>4</sup> Während der Ferien besteht Anspruch auf den Barlohn sowie auf eine Entschädigung für den ausfallenden Naturallohn nach den Ansätzen der AHV oder gemäss Vereinbarung. \*
+
+<sup>5</sup> Feiertage und Abwesenheit, für welche der Arbeitgeber nach Artikel 11 zur Lohnzahlung verpflichtet ist, dürfen nicht mit den Ferien verrechnet werden.
+
+<sup>6</sup> Zeitpunkt und ununterbrochene Mindestdauer der Ferien richten sich nach Artikel 329c OR. \*
+
+###### Art. 11 Urlaub
+
+<sup>1</sup> Der Arbeitnehmer hat bei folgenden Ereignissen Anrecht auf einen Urlaub, ohne dass ihm deswegen der Lohn gekürzt wird oder diese Tage an die Ferien oder Ruhetage angerechnet werden:
+
+- a. \* von drei Tagen: eigene Heirat; Tod des Ehegatten oder der Ehegattin, von Blutsverwandten in auf- und absteigender Linie, von Stief- und Adoptivkindern;
+- b. von zwei Tagen: Niederkunft der Ehegattin, eigener Wohnungswechsel;
+- c. von einem Tag: Taufe eines Kindes; Hochzeit eines eigenen, Stief- oder Adoptivkindes; Tod von Geschwistern, Schwiegereltern oder Schwager.
+
+###### Art. 12 Verwirkung des Ferienenlohns \*
+
+<sup>1</sup> Körperliche Erwerbsarbeit während der Ferien ist nicht gestattet. Bei Verstössen gegen diese Vorschrift verwirkt die arbeitnehmende Person jeden Anspruch auf Ferienentschädigung. \*
+
+###### Art. 13 Lohn
+
+<sup>1</sup> Der Arbeitgeber hat Arbeitnehmenden den Lohn zu entrichten, der verabredet oder üblich ist. Der Lohn soll dem Aufgabenbereich, dem Ausbildungsstand und den Fähigkeiten der Arbeitnehmenden entsprechen. Er ist jährlich einmal zu überprüfen und den Leistungen und Dienstjahren der Arbeitnehmenden sowie der Teuerung anzupassen. \*
+
+<sup>2</sup> Lebt die arbeitnehmende Person in Hausgemeinschaft mit dem Arbeitgeber, so bilden Verpflegung, Unterhalt und Unterkunft als Naturallohn einen Teil des Lohnes. \*
+
+<sup>3</sup> Familien- und Kinderzulagen dürfen bei der Festsetzung des Lohnes nicht berücksichtigt werden und sind ohne Abzüge auszurichten.
+
+###### Art. 14 Festsetzung von Richtlöhnen
+
+<sup>1</sup> Als Richtlöhne gelten die Vorgaben der Sozialpartner der Landwirtschaftsbranche. \*
+
+###### Art. 15 Barlohn
+
+<sup>1</sup> Der Termin für die Zahlung des Barlohnes samt Sozialzulagen und dem Lohn für Überstundenarbeit richtet sich nach Artikel 323 Absatz 1 OR. Mit der Auszahlung des Lohnes ist eine schriftliche Lohnabrechnung zu übergeben. \*
+
+<sup>2</sup> Vom ersten Monatslohn kann ein Viertel des Gesamtlohnes (Bar- und Naturallohn) zurückbehalten werden. In den Fällen, in denen der Arbeitgeber eine Vermittlungsgebühr oder Reisekosten entrichten musste, darf der Lohnrückbehalt die Hälfte des Monatslohnes ausmachen. \*
+
+###### Art. 16 Verpflegung \*
+
+<sup>1</sup> Arbeitnehmende haben Anrecht auf gute und ausreichende Verpflegung. \*
+
+###### Art. 17 Wohnung \*
+
+<sup>1</sup> Die Dienstbotenzimmer müssen angemessenen gesundheitlichen Anforderungen entsprechen*;* sie sollen abschliessbar sein und ein Fenster ins Freie besitzen. Arbeitnehmende haben Anspruch auf ein Bett für sich allein und auf ein abschliessbares Möbelstück. \*
+
+<sup>2</sup> In der freien Zeit ist den Arbeitnehmenden der Aufenthalt in der Wohnstube oder in einem andern wohnlichen und im Winter geheizten Raum gestattet. \*
+
+###### Art. 18 Unfallversicherung \*
+
+<sup>1</sup> Der Arbeitgeber hat die Arbeitnehmenden gemäss Bundesgesetz über die Unfallversicherung gegen Berufs- und Nichtberufsunfälle sowie Berufskrankheiten zu versichern. \*
+
+###### Art. 19 Krankenversicherung
+
+<sup>1</sup> Der Arbeitgeber hat dafür zu sorgen, dass Arbeitnehmende gegen die wirtschaftlichen Folgen von Krankheit versichert sind. Der Arbeitgeber bestimmt in Absprache mit der arbeitnehmenden Person den Versicherungsträger. Hat der Arbeitgeber keine oder eine ungenügende Krankenversicherung abgeschlossen, so hat er die nachfolgend aufgeführten Leistungen selbst zu erbringen. \*
+
+<sup>2</sup> Es sind folgende Leistungen zu versichern:
+
+- a. ärztliche Behandlung und Arznei;
+- b. \* Kosten der allgemeinen Abteilung öffentlicher Spitäler;
+- c. \* ein Krankengeld in der Höhe von 80 Prozent des bei Versicherungsbeginn vereinbarten Bar- und Naturallohnes ab 31. Krankheitstag. Das Krankengeld ist mindestens alle zwei Jahre der Lohnentwicklung anzupassen.
+
+<sup>3</sup> Die Prämien der Krankenversicherung gehen je zur Hälfte zu Lasten beider Parteien. Im Krankheitsfall der arbeitnehmenden Person ist der Arbeitgeber berechtigt, das von der Versicherung bezahlte Krankengeld vom geschuldeten Lohn abzuziehen. \*
+
+###### Art. 20 Ansprüche bei Verhinderung von Arbeitsleistung \*
+
+<sup>1</sup> Die Voraussetzungen der Lohnfortzahlungspflicht richten sich nach den Artikeln 324a und 328a Absatz 2 OR. Der Arbeitgeber hat innerhalb eines Jahres während folgender Dauer den Bruttolohn zu bezahlen: Im ersten Dienstjahr für die Dauer von einem Monat, in jedem folgenden Dienstjahr eine weitere Woche bis zur Höchstdauer von drei Monaten. \*
+
+###### Art. 20a \* Treueprämien
+
+<sup>1</sup> Arbeitnehmende haben Anspruch auf eine Treueprämie von \*
+
+- a. einem Fünftel des Monatslohnes: nach 5 Dienstjahren,
+- b. einem Drittel des Monatslohnes: nach 10 Dienstjahren,
+- c. einem halben Monatslohn: nach 15 Dienstjahren,
+- d. drei Vierteln des Monatslohnes: nach 20 Dienstjahren,
+- e. einem Monatslohn: nach 25 Dienstjahren.
+
+###### Art. 21 Abgangsentschädigung
+
+<sup>1</sup> Die Voraussetzungen für eine Abgangsentschädigung richten sich nach Artikel 339b OR. Der Arbeitgeber hat bei Auflösung des Arbeitsverhältnisses folgende Abgangsentschädigung auszurichten: \*
+
+- 1. 20–25 Dienstjahre: zwei Monatslöhne,
+- 2. 25–30 Dienstjahre: drei Monatslöhne,
+- 3. 30–35 Dienstjahre: vier Monatslöhne,
+- 4. 35–40 Dienstjahre: fünf Monatslöhne,
+- 5. über 40 Dienstjahre: sechs Monatslöhne.
+
+<sup>2</sup> Die Anrechenbarkeit von Personalfürsorgeleistungen richten sich nach Artikel 339d OR. \*
+
+###### Art. 22 Probezeit
+
+<sup>1</sup> Die ersten zwei Wochen des Arbeitsverhältnisses gelten als Probezeit.
+
+###### Art. 23 Kündigung
+
+<sup>1</sup> Das Arbeitsverhältnis kann von beiden Parteien wie folgt gekündigt werden: \*
+
+- a. während der Probezeit auf Ende des der Kündigung folgenden dritten Arbeitstages;
+- b. nach Ablauf der Probezeit auf Ende des zweiten der Kündigung folgenden Monats.
+
+###### Art. 24 Freizeit nach der Kündigung
+
+<sup>1</sup> Der Arbeitgeber hat den Arbeitnehmenden nach erfolgter Kündigung für das Aufsuchen einer andern Stellung die angemessene Zeit einzuräumen, wobei auf die Interessen des Dienstgebers möglichst Rücksicht zu nehmen ist. \*
+
+###### Art. 25 Fristlose Auflösung \*
+
+<sup>1</sup> Die fristlose Auflösung des Arbeitsverhältnisses richtet sich nach den Artikeln 337 ff. OR. \*
+
+<sup>2–3</sup> … \*
+
+###### Art. 26 \* …
+
+###### Art. 27 Zeugnis
+
+<sup>1</sup> Für das Arbeitszeugnis gelten die Artikel 330a und 346a OR. \*
+
+###### Art. 28 \* Rechtsschutz \*
+
+<sup>1</sup> Der Rechtsschutz richtet sich nach der Schweizerischen Zivilprozessordnung. \*
+
+###### Art. 29 Bestehende günstigere Verträge
+
+<sup>1</sup> Bei Inkrafttreten dieses Normalarbeitsvertrages bereits bestehende Arbeitsverträge werden, soweit sie den Arbeitnehmenden günstigere Ansprüche sichern, durch diesen nicht berührt. \*
+
+###### Art. 30 \* …
+
+###### Art. 31 Aushändigung des Normalarbeitsvertrages
+
+<sup>1</sup> Der Arbeitgeber hat den Arbeitnehmenden ein Exemplar dieses Normalarbeitsvertrages samt Auszug aus dem OR auszuhändigen. Auf Wunsch der Parteien stellt die zuständige Behörde diese und weitere erforderliche Informationen zur Verfügung. \*
+
+<sup>2</sup> … \*
+
+###### Art. 32 Inkrafttreten
+
+<sup>1</sup> Dieser Normalarbeitsvertrag tritt nach seiner Veröffentlichung im Amtsblatt des Kantons Glarus auf den 1. Januar 1973 in Kraft und ersetzt den Normalarbeitsvertrag für männliche und weibliche Arbeitnehmer in der Landwirtschaft, erlassen vom Regierungsrat am 2. November 1955[^1].
 
 N 37 2771
 
-1
-
-IX D/7/1
-3
-
-Der Arbeitnehmer hat Anspruch auf gute Behandlung durch den Arbeitgeber und dessen Angehörige. Die Hausordnung hat auf berechtigte Interessen des Arbeitnehmers angemessen Rücksicht zu nehmen (Art. 332 ZGB).
-Den ledigen Arbeitnehmern ist im Besonderen Familienanschluss zu gewähren.
-Art. 4
-
-Arbeitszeit
-
-1
-
-Die tägliche Arbeitszeit darf normalerweise in den Monaten Mai bis September elf Stunden, in den übrigen Monaten zehn Stunden nicht überschreiten.
-2
-Der Arbeitnehmer hat bei Bedarf die ihm zumutbare Überzeitarbeit zu leisten. Sie wird mit vermehrter Freizeit, längeren Ferien oder entsprechender
-Lohnzahlung mit 25 Prozent Zuschlag kompensiert. Der Arbeitgeber hat eine
-einwandfreie Kontrolle der Überstunden zu führen. Die Überstunden sind am
-Ende jedes Monats abzurechnen. Angestellten, die das 18. Altersjahr noch
-nicht zurückgelegt haben, ist eine zusammenhängende Ruhezeit von mindestens zwölf Stunden zu gewähren.
-Art. 5
-
-Sonntagsruhe
-
-1
-
-Am Sonntag ist die Arbeit auf das unbedingt Notwendigste zu beschränken.
-2
-Jedem Arbeitnehmer ist die Gelegenheit zur Ausübung seiner religiösen
-Pflichten zu geben.
-Art. 6
-
-Freizeit
-
-1
-
-Der freie Tag pro Arbeitswoche, auf den der Arbeitnehmer Anspruch hat,
-muss mindestens einmal pro Monat auf einen Sonntag fallen.
-Art. 7
-1
-
-Mehrarbeit
-
-In dringenden Fällen, namentlich zur Sicherung der Ernten und für ausserordentliche Tierwartung (Geburten und Krankheiten) sowie bei Elementarereignissen ist der Arbeitnehmer verpflichtet, auch ausserhalb der normalen
-Arbeitszeit sich dem Arbeitgeber zur Verfügung zu stellen, soweit ihm das
-ohne Gefährdung seiner Gesundheit zuzumuten ist.
-2
-Der Arbeitnehmer ist auch verpflichtet, während der Ferien und Feiertage
-anderer Arbeitnehmer die zur Aufrechterhaltung des Betriebes notwendigen
-zusätzlichen Arbeiten zu übernehmen. Überschreitet die Mehrarbeit eine
-gewisse Stundenzahl pro Monat, so ist sie durch zusätzliche Freizeit zu
-kompensieren.
-
-2
-
-IX D/7/1
-Art. 8
-
-Weiterbildung
-
-1
-
-Dem Arbeitnehmer soll ermöglicht werden, berufliche Vorträge und Kurse
-in angemessenem Rahmen zu besuchen. Die durch den Besuch von nicht beruflichen Vorträgen und Kursen ausfallende Arbeitszeit kann dem Arbeitnehmer als Freizeit angerechnet werden.
-2
-Dem Arbeitnehmer soll Gelegenheit geboten werden, in der Freizeit die
-Zeitungen und Fachschriften des Arbeitgebers zu lesen.
-Art. 9
-
-Teilnahme am Vereinsleben
-
-1
-
-Der Arbeitnehmer kann am Vereinsleben teilnehmen, soweit dadurch seine
-Pflichten gegenüber dem Arbeitgeber nicht beeinträchtigt werden.
-Art. 10
-
-Ferien
-
-1
-
-Der Arbeitnehmer hat folgenden Ferienanspruch:
-1.
-bis zum 10. Dienstjahr: drei Wochen;
-2.
-ab 11. Dienstjahr: vier Wochen;
-3.
-über 45-Jährige ab 4. Dienstjahr: vier Wochen.
-2
-Dauert das Arbeitsverhältnis weniger als acht Monate, so hat der Arbeitnehmer nur Anspruch auf Ferien pro rata temporis, entsprechend zwei Wochen pro Jahr.
-3
-Jugendliche haben bis zum vollendeten 19. Altersjahr Anspruch auf vier
-Wochen Ferien.
-4
-Während der Ferien sind der Barlohn und, soweit freie Verpflegung
-gewährt wird, eine Kostgeldentschädigung zu entrichten. Letztere richtet
-sich nach der Naturallohnbewertung in der AHV oder nach dem im Einzelarbeitsvertrag vereinbarten Ansatz. Für ein angebrochenes Jahr beim Ein- und
-Austritt wird der Ferienanspruch im Verhältnis zur Dauer des Arbeitsverhältnisses im betreffenden Jahr berechnet.
-5
-Feiertage und Abwesenheit, für welche der Arbeitgeber nach Artikel 11 zur
-Lohnzahlung verpflichtet ist, dürfen nicht mit den Ferien verrechnet werden.
-6
-Der Arbeitgeber bestimmt den Zeitpunkt der Ferien und nimmt dabei auf
-die Wünsche des Arbeitnehmers soweit Rücksicht, als dies mit den Interessen seines Betriebes oder Haushaltes vereinbar ist.
-Art. 11
-
-Urlaub
-
-1
-
-Der Arbeitnehmer hat bei folgenden Ereignissen Anrecht auf einen Urlaub,
-ohne dass ihm deswegen der Lohn gekürzt wird oder diese Tage an die Ferien oder Ruhetage angerechnet werden:
-a.
-von drei Tagen: eigene Heirat; Tod des Ehegatten, von Blutsverwandten in auf- und absteigender Linie, von Stief- und Adoptivkindern;
-b.
-von zwei Tagen: Niederkunft der Ehegattin, eigener Wohnungswechsel;
-3
-
-IX D/7/1
-c.
-
-von einem Tag: Taufe eines Kindes; Hochzeit eines eigenen, Stiefoder Adoptivkindes; Tod von Geschwistern, Schwiegereltern oder
-Schwager.
-
-Art. 12
-
-Verwirkung der Ferienentschädigung
-
-1
-
-Die Ferien sollen der Erholung dienen. Körperliche Erwerbsarbeit während
-der Ferien ist nicht gestattet. Bei Verstössen gegen diese Vorschrift verwirkt
-der Arbeitnehmer jeden Anspruch auf Ferienentschädigung.
-Art. 13
-
-Lohn
-
-1
-
-Der Arbeitgeber hat dem Arbeitnehmer den Lohn zu entrichten, der verabredet oder üblich ist. Der Lohn soll dem Aufgabenbereich, dem Ausbildungsstand und den Fähigkeiten des Arbeitnehmers entsprechen. Er ist
-jährlich wenigstens einmal neu zu überprüfen und den Leistungen und
-Dienstjahren des Arbeitnehmers sowie einer allfälligen Teuerung anzupassen.
-2
-Lebt der Arbeitnehmer in Hausgemeinschaft mit dem Arbeitgeber, so bildet
-der Unterhalt im Hause mit Unterkunft und Verpflegung einen Teil des Lohnes.
-3
-Familien- und Kinderzulagen dürfen bei der Festsetzung des Lohnes nicht
-berücksichtigt werden und sind ohne Abzüge auszurichten.
-Art. 14
-
-Festsetzung von Richtlöhnen
-
-1
-
-Eine Kommission, bestehend aus vier Vertretern des Glarner Bauernbundes, unter Vorsitz des Departements für Volkswirtschaft und Inneres, setzt
-Richtlöhne fest. Dabei ist auf die Löhne anderer ungelernter Berufe, auf die
-Lebenshaltungskosten und die landwirtschaftlichen Einkommensverhältnisse angemessen Rücksicht zu nehmen.
-Art. 15
-
-Barlohn
-
-1
-
-Der Barlohn samt Sozialzulagen und der allfällige Lohnzuschlag für Überstundenarbeit sind spätestens am Ende jeden Monats auszuzahlen. Vom
-ersten Monatslohn kann ein Viertel des Gesamtlohnes (Bar- und Naturallohn)
-zurückbehalten werden. In den Fällen, in denen der Arbeitgeber eine Vermittlungsgebühr oder Reisekosten entrichten musste, darf der Lohnrückbehalt die Hälfte des Monatslohnes ausmachen.
-Art. 16
-1
-
-Naturallohn, Verpflegung
-
-Der Arbeitnehmer hat Anrecht auf gute und ausreichende Verpflegung.
-
-4
-
-IX D/7/1
-Art. 17
-
-Naturallohn, Wohnung
-
-1
-
-Die Dienstbotenzimmer müssen den gesundheitlichen Anforderungen entsprechen; sie sollen abschliessbar sein und ein Fenster ins Freie besitzen.
-Der Arbeitnehmer hat Anspruch auf ein Bett für sich allein und auf ein
-abschliessbares Möbelstück.
-2
-In der freien Zeit ist dem Arbeitnehmer der Aufenthalt in der Wohnstube
-oder in einem andern wohnlichen und im Winter geheizten Raum gestattet.
-Art. 18
-
-Unfall- und Haftpflichtversicherung
-
-1
-
-Für die Versicherung der Arbeitnehmer gegen Betriebsunfälle gelten jeweils die in der Kantonalen Verordnung über die Unfallversicherung und Unfallverhütung in der Landwirtschaft1) festgelegten Bestimmungen.
-Art. 19
-
-Krankenversicherung
-
-1
-
-Der Arbeitgeber hat dafür zu sorgen, dass der Arbeitnehmer gegen die
-wirtschaftlichen Folgen von Krankheit versichert ist. Die Wahl des Versicherungsträgers ist Sache der direkten Verständigung zwischen Arbeitgeber
-und Arbeitnehmer. Ist eine solche nicht möglich, so bestimmt der Arbeitgeber die Kasse.
-2
-Es sind folgende Leistungen zu versichern:
-a.
-ärztliche Behandlung und Arznei;
-b.
-Spitalkosten in der allgemeinen Abteilung öffentlicher Krankenanstalten;
-c.
-ein Krankengeld in der Höhe von 80 Prozent des bei Versicherungsbeginn vereinbarten Bar- und Naturallohnes ab 31. Krankheitstag. Das
-Krankengeld ist mindestens alle zwei Jahre der eingetretenen Lohnentwicklung anzupassen.
-3
-Die Prämien der Krankenversicherung gehen je zur Hälfte zu Lasten des
-Arbeitgebers und des Arbeitnehmers. Im Krankheitsfall des Arbeitnehmers
-ist der Arbeitgeber berechtigt, das von der Versicherung bezahlte Krankengeld vom geschuldeten Lohn abzuziehen.
-Art. 20
-
-Lohnzahlung bei Krankheit, Unfall, Militärdienst usw.
-
-1
-
-Wird der Arbeitnehmer aus Gründen, die in seiner Person liegen, wie
-Krankheit, Unfall, Schwangerschaft, Niederkunft, Erfüllung gesetzlicher
-Pflichten (z.B. Militärdienst) oder Ausübung eines öffentlichen Amtes, ohne
-sein Verschulden an der Arbeitsleistung verhindert, so hat der Arbeitnehmer
-innerhalb von zwölf Monaten Anspruch auf den vollen Lohn während eines
-Monats im ersten Dienstjahr und für jedes weitere Dienstjahr um eine Woche
-mehr bis zum Maximum von drei Monaten.
-
-1)
-
-GS IX D/7/2; inzwischen aufgehoben
-
-5
-
-IX D/7/1
-Art. 20a * Treueprämien
-1
-
-Der Arbeitnehmer hat Anspruch auf eine Treueprämie von
-a.
-einem Fünftel des Monatslohnes: nach 5 Dienstjahren,
-b.
-einem Drittel des Monatslohnes: nach 10 Dienstjahren,
-c.
-einem halben Monatslohn: nach 15 Dienstjahren,
-d.
-drei Vierteln des Monatslohnes: nach 20 Dienstjahren,
-e.
-einem Monatslohn: nach 25 Dienstjahren.
-Art. 21
-
-Abgangsentschädigung
-
-1
-
-Besteht keine mindestens gleichwertige zusätzliche Alters- und Invalidenversicherung, so hat der Arbeitgeber bei Auflösung des Arbeitsverhältnisses
-eines mindestens fünfzigjährigen Angestellten mit zwanzig oder mehr
-Dienstjahren auf dem gleichen Betrieb folgende Abgangsentschädigung
-auszurichten:
-1.
-20–25 Dienstjahre: zwei Monatslöhne,
-2.
-25–30 Dienstjahre: drei Monatslöhne,
-3.
-30–35 Dienstjahre: vier Monatslöhne,
-4.
-35–40 Dienstjahre: fünf Monatslöhne,
-5.
-über 40 Dienstjahre: sechs Monatslöhne.
-Art. 22
-1
-
-Probezeit
-
-Die ersten zwei Wochen des Arbeitsverhältnisses gelten als Probezeit.
-
-Art. 23
-
-Kündigung
-
-1
-
-Das Arbeitsverhältnis kann von Arbeitgeber und Arbeitnehmer wie folgt gekündigt werden:
-a.
-während der Probezeit auf Ende des der Kündigung folgenden dritten
-Arbeitstages;
-b.
-nach Ablauf der Probezeit auf Ende des zweiten der Kündigung folgenden Monats.
-Art. 24
-
-Freizeit nach der Kündigung
-
-1
-
-Der Arbeitgeber hat dem Arbeitnehmer nach erfolgter Kündigung für das
-Aufsuchen einer andern Stellung die angemessene Zeit einzuräumen, wobei
-auf die Interessen des Dienstgebers möglichst Rücksicht zu nehmen ist.
-Art. 25
-1
-
-Sofortige Auflösung aus wichtigen Gründen
-
-Aus wichtigen Gründen kann sowohl der Arbeitgeber als auch der Arbeitnehmer das Arbeitsverhältnis sofort auflösen (Art. 337 Abs. 1 OR).
-
-6
-
-IX D/7/1
-2
-
-Als wichtiger Grund ist namentlich jeder Umstand anzusehen, bei dessen
-Vorhandensein dem Kündigenden aus Gründen der Sittlichkeit oder nach
-Treu und Glauben die Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden darf (Art. 337 Abs. 2 OR).
-3
-Unverschuldete Verhinderung des Arbeitnehmers an der Arbeitsleistung
-darf in keinem Fall als wichtiger Grund angesehen werden (Art. 337 Abs. 3
-OR).
-Art. 26
-
-Schadenersatz
-
-1
-
-Liegt der wichtige Grund für die sofortige Auflösung des Arbeitsverhältnisses im vertragswidrigen Verhalten einer Vertragspartei, so hat diese vollen
-Schadenersatz zu leisten, unter Berücksichtigung aller aus dem Arbeitsverhältnis entstehenden Forderungen (Art. 337b Abs. 1 OR).
-2
-In den andern Fällen bestimmt der Richter die vermögensrechtlichen Folgen der fristlosen Auflösung unter Würdigung aller Umstände nach seinem
-Ermessen (Art. 337b Abs. 2 OR).
-Art. 27
-
-Zeugnis
-
-1
-
-Der Arbeitnehmer kann jederzeit vom Arbeitgeber ein Zeugnis verlangen,
-das sich über die Art und Dauer des Arbeitsverhältnisses sowie über seine
-Leistungen und sein Verhalten ausspricht (Art. 330a und 346a OR).
-Art. 28 *
-
-Streitigkeiten
-
-1
-
-Über Forderungsstreitigkeiten aus Arbeitsverhältnissen entscheidet bis zu
-einem Streitwert von 5000 Franken der Zivilgerichtspräsident.
-Art. 29
-
-Bestehende günstigere Verträge
-
-1
-
-Bei Inkrafttreten dieses Normalarbeitsvertrages bereits bestehende Arbeitsverträge werden, soweit sie dem Arbeitnehmer günstigere Ansprüche
-sichern, durch diesen nicht berührt.
-Art. 30 *
-
-Vorbehalt des Zivilrechts
-
-1
-
-Im Übrigen gelten die Bestimmungen des Schweizerischen Obligationenrechts, des Schweizerischen Zivilgesetzbuches, des Schweizerischen Landwirtschaftsgesetzes.
-Art. 31
-
-Aushändigung des Normalarbeitsvertrages
-
-1
-
-Der Arbeitgeber hat jedem Arbeitnehmer ein Exemplar dieses Normalarbeitsvertrages samt Anhang auszuhändigen. Dieselbe Pflicht besteht mit
-Bezug auf Änderungen dieses Normalarbeitsvertrages oder wichtiger, das
-landwirtschaftliche Arbeitsverhältnis tangierender Bestimmungen des
-Schweizerischen Obligationenrechts.
-7
-
-IX D/7/1
-2
-
-Normalarbeitsverträge, einschliesslich der ihnen als Anhang beigefügten
-arbeitsrechtlichen Bestimmungen des Schweizerischen Obligationenrechts,
-können bei der Drucksachen- und Materialzentrale der kantonalen Verwaltung bezogen werden.
-Art. 32
-1
-
-Inkrafttreten
-
-Dieser Normalarbeitsvertrag tritt nach seiner Veröffentlichung im Amtsblatt
-des Kantons Glarus auf den 1. Januar 1973 in Kraft und ersetzt den Normalarbeitsvertrag für männliche und weibliche Arbeitnehmer in der Landwirtschaft, erlassen vom Regierungsrat am 2. November 19551).
-
-1)
-
-8
-
-N 21 1247
-
-IX D/7/1
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-SBE Fundstelle
-
-18.12.1979
-
-01.01.1980
-
-Art. 20a
-
-eingefügt
-
-SBE I/10 330
-
-30.11.2010
-
-01.01.2011
-
-Art. 28
-
-totalrevidiert
-
-SBE XI/8 522
-
-30.11.2010
-
-01.01.2011
-
-Art. 30
-
-totalrevidiert
-
-SBE XI/8 522
-
-9
-
-IX D/7/1
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
-Art. 20a
-
-18.12.1979
-
-01.01.1980
-
-eingefügt
-
-SBE I/10 330
-
-Art. 28
-
-30.11.2010
-
-01.01.2011
-
-totalrevidiert
-
-SBE XI/8 522
-
-Art. 30
-
-30.11.2010
-
-01.01.2011
-
-totalrevidiert
-
-SBE XI/8 522
-
-10
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 04.12.1972 | 01.01.1973 | Erlass | Erstfassung | N 37 2771 |
+| 18.12.1979 | 01.01.1980 | Art. 20a | eingefügt | SBE I/10 330 |
+| 30.11.2010 | 01.01.2011 | Art. 28 | totalrevidiert | SBE XI/8 522 |
+| 30.11.2010 | 01.01.2011 | Art. 30 | totalrevidiert | SBE XI/8 522 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 1 | Sachüberschrift geänd. | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 1 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 1 Abs. 2 | eingefügt | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 2 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 2 Abs. 2 | aufgehoben | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 3 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 3 Abs. 2 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 3 Abs. 3 | aufgehoben | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 2 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 2 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 6 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 7 | Sachüberschrift geänd. | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 7 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 7 Abs. 2 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 8 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 8 Abs. 2 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 9 | aufgehoben | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 10 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 10 Abs. 1, 1. | aufgehoben | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 10 Abs. 1, 2. | aufgehoben | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 10 Abs. 1, 3. | aufgehoben | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 10 Abs. 2 | aufgehoben | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 10 Abs. 3 | aufgehoben | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 10 Abs. 4 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 10 Abs. 6 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 11 Abs. 1, a. | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 12 | Sachüberschrift geänd. | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 12 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 13 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 13 Abs. 2 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 14 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 15 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 15 Abs. 2 | eingefügt | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 16 | Sachüberschrift geänd. | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 16 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 17 | Sachüberschrift geänd. | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 17 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 17 Abs. 2 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 18 | Sachüberschrift geänd. | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 18 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 19 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 19 Abs. 2, b. | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 19 Abs. 2, c. | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 19 Abs. 3 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 20 | Sachüberschrift geänd. | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 20 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 20a Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 21 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 21 Abs. 2 | eingefügt | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 23 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 24 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 25 | Sachüberschrift geänd. | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 25 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 25 Abs. 2 | aufgehoben | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 25 Abs. 3 | aufgehoben | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 26 | aufgehoben | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 27 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 28 | Sachüberschrift geänd. | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 28 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 29 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 30 | aufgehoben | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 31 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 31 Abs. 2 | aufgehoben | SBE 2014 26 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.12.1972 | 01.01.1973 | Erstfassung | N 37 2771 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Ingress | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 1 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 26 |
+| Art. 1 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 1 Abs. 2 | 22.04.2014 | 01.09.2014 | eingefügt | SBE 2014 26 |
+| Art. 2 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 2 Abs. 2 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
+| Art. 3 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 3 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 3 Abs. 3 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
+| Art. 4 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 4 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 5 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 5 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 6 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 7 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 26 |
+| Art. 7 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 7 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 8 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 8 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 9 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
+| Art. 10 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 10 Abs. 1, 1. | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
+| Art. 10 Abs. 1, 2. | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
+| Art. 10 Abs. 1, 3. | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
+| Art. 10 Abs. 2 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
+| Art. 10 Abs. 3 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
+| Art. 10 Abs. 4 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 10 Abs. 6 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 11 Abs. 1, a. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 12 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 26 |
+| Art. 12 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 13 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 13 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 14 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 15 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 15 Abs. 2 | 22.04.2014 | 01.09.2014 | eingefügt | SBE 2014 26 |
+| Art. 16 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 26 |
+| Art. 16 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 17 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 26 |
+| Art. 17 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 17 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 18 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 26 |
+| Art. 18 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 19 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 19 Abs. 2, b. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 19 Abs. 2, c. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 19 Abs. 3 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 20 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 26 |
+| Art. 20 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 20a | 18.12.1979 | 01.01.1980 | eingefügt | SBE I/10 330 |
+| Art. 20a Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 21 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 21 Abs. 2 | 22.04.2014 | 01.09.2014 | eingefügt | SBE 2014 26 |
+| Art. 23 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 24 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 25 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 26 |
+| Art. 25 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 25 Abs. 2 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
+| Art. 25 Abs. 3 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
+| Art. 26 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
+| Art. 27 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 28 | 30.11.2010 | 01.01.2011 | totalrevidiert | SBE XI/8 522 |
+| Art. 28 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 26 |
+| Art. 28 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 29 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 30 | 30.11.2010 | 01.01.2011 | totalrevidiert | SBE XI/8 522 |
+| Art. 30 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
+| Art. 31 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 31 Abs. 2 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
+
+[^1]: N 21 1247
