@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05.01"
 title: "Règlement d’application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/174501/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/174502/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
@@ -215,8 +215,8 @@ Art. 35A(8) Décisions rendues par l'office
 L'office rend les décisions qui relèvent de sa compétence en application :
 a) de la loi fédérale sur les étrangers, du 16 décembre 2005, de l'ordonnance relative à l'admission, au séjour et à l'exercice d'une activité lucrative, du 24 octobre 2007, et de
 leurs textes cantonaux d'application;
-b) de l'ordonnance du Conseil fédéral sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et, d'autre part, la Communauté
-européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange, du 22 mai 2002, et de son texte cantonal d'application.
+b) de l'ordonnance du Conseil fédéral sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et, d'autre part, l’Union
+européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange, du 22 mai 2002 (18), et de son texte cantonal d'application.
 
 Chapitre IV Relations du travail
 Section 1 Observation du marché du travail
@@ -771,6 +771,7 @@ Entrée en vigueur
 03.09.2012
 24.07.2013
 15.05.2014
+01.09.2014
 
 11.11.2008
 30.07.2009
@@ -781,6 +782,7 @@ Entrée en vigueur
 03.09.2012
 31.07.2013
 15.05.2014
+01.09.2014
 
 Modifications :
 1. n.t. : 38/1a, 39
@@ -802,3 +804,4 @@ a. : 23, 24, 25, 67/4
 15. n.t. : rectification selon 7C/1, B 2 05 (12/1, 12/2, 14/1a, 14/2, 52/b)
 16. a. : 21/5
 17. n.t. : rectification selon 7C/1, B 2 05 (6/c, 12/1, 12/2, 14/1a, 14/2, 52/b)
+18. n.t. : rectification selon 7C/1, B 2 05 (35A/b)
