@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "411.251"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/77339/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/77340/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15516"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 411.251
 Interkantonale Vereinbarung über die
 Anerkennung von Ausbildungsabschlüssen
-vom 18. Februar 1993 (Stand 1. Januar 2013)
+vom 18. Februar 1993 (Stand 1. September 2014)
 
 Art. 1
 Zweck
@@ -333,39 +333,48 @@ ________________
 Änderung vom 16. Juni 2005.
 Inkrafttreten der Änderungen vom:
 - 16. Juni 2006 am 1. Januar 2007;
-- 8. März 2012 am 1. Januar 2013 (Anhang).
+- 8. März 2012 am 1. Januar 2013 (Anhang);
+- 26. Juni 2014 am 1. September 2014 (Anhang).
 
 411.251
 Anhang1)
 Anhang gemäss Art. 12ter Abs. 1
 Osteopathin und Osteopath mit interkantonalem Diplom GDK
 Diplomierte Logopädin und diplomierter Logopäde (EDK)
-Ernährungsberaterin und Ernährungsberater FH *
-Ergotherapeutin und Ergotherapeut FH*
-Hebamme FH*
-Physiotherapeutin und Physiotherapeut FH*
-Pflegefachfrau und Pflegefachmann (HF/FH*)
+Bachelor of Science FH in Ernährung und Diätetik
+Bachelor/Master of Science FH in Ergotherapie
+Bachelor of Science FH in Hebamme
+Bachelor/Master of Science FH in Physiotherapie
+Bachelor/Master of Science FH in Pflege/Master of Science in Nursing2)
+Bachelor of Science FH in Optometrie
+Augenoptikerin und Augenoptiker HFP
 Aktivierungsfachfrau und Aktivierungsfachmann HF
 Biomedizinische Analytikerin und biomedizinischer Analytiker HF
 Dentalhygienikerin und Deantalhygieniker HF
 Drogistin und Drogist HF
 Fachfrau und Fachmann für medizinisch-technische Radiologie HF/Bachelor
-of Science HES-SO en Technique en radiologie médicale**
+of Science HES-SO en technique en radiologie médicale3)
 Fachfrau und Fachmann Operationstechnik HF
 Orthoptistin und Orthoptist HF
+Pflegefachfrau und Pflegefachmann HF
 Podologin und Podologe HF
 Rettungssanitäterin und Rettungssanitäter HF
-Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
 Augenoptikerin und Augenoptiker EFZ
-Gesundheitsschwester und Gesundheitspfleger* ***
+Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
 
 ________________
 
 1
 
-) Anhang Fassung vom 8. März 2012.
-* Erfassung aktuell nur im Register des Schweizerischen Roten Kreuzes (SRK).
-** Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt. ausschliesslich an der Fachhochschule Westschweiz (HES-SO) angebotener Studiengang.
-*** Erteilung von Diplomen läuft Ende 2013 aus.
+)
+)
+)
+
+2
+3
+
+Anhang Fassung vom 26. Juni 2014.
+Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
+Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt. ausschliesslich an der Fachhochschule Westschweiz (HES-SO) angebotener Studiengang.
 
 7
