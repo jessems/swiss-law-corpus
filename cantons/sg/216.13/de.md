@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.13"
 title: "Gebührentarif der Pädagogischen Hochschule des Kantons St.Gallen"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/78760/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/78764/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15825"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gebührentarif
 der Pädagogischen Hochschule des Kantons St.Gallen
-vom 16. August 2007 (Stand 1. September 2007)
+vom 16. August 2007 (Stand 1. September 2014)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 erlässt
@@ -134,9 +134,9 @@ Primarstufe wird bei der Anmeldung erhoben.
 
 Art. 10
 
-Zwischen- und Diplomprüfungen
+Zwischenprüfung und Studienabschluss*
 
-Die Gebühr für die Zwischenprüfung und die Diplomprüfung wird bei der Anmeldung erhoben.
+Es wird eine Gebühr für die Zwischenprüfung und eine Gebühr für den Studien abschluss erhoben.*
 1
 
 Die einzelnen Modulabschlüsse für immatrikulierte Studierende sowie die Korrektur der Semester- und Diplomarbeiten sind gebührenfrei.
@@ -144,9 +144,10 @@ Die einzelnen Modulabschlüsse für immatrikulierte Studierende sowie die Korrek
 
 Art. 11
 
-Wiederholung von Prüfungen
+Wiederholung der Zwischenprüfung*
 
-Muss die Zwischen- oder Diplomprüfung wiederholt werden, ist die volle Prüfungsgebühr zu entrichten.
+Muss die Zwischenprüfung wiederholt werden, ist die volle Prüfungsgebühr zu
+entrichten.*
 1
 
 Art. 12
@@ -242,29 +243,83 @@ nGS 38–71 (sGS 216.13).
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 10
 
 Änderungstyp
 Grunderlass
+Artikeltitel geändert
+geändert
+Artikeltitel geändert
+geändert
+
+Art. 10, Abs. 1
+Art. 11
+Art. 11, Abs. 1
 
 nGS-Fundstelle
 42–111
+2014-063
 
 Erlassdatum Vollzugsbeginn
 16.08.2007
 01.09.2007
+18.06.2014
+01.09.2014
+
+2014-063
+2014-063
+
+18.06.2014
+18.06.2014
+
+01.09.2014
+01.09.2014
+
+2014-063
+
+18.06.2014
+
+01.09.2014
+
+Änderungstyp
+Grunderlass
+Artikeltitel geändert
+geändert
+Artikeltitel geändert
+geändert
+
+nGS-Fundstelle
+42–111
+2014-063
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn
 16.08.2007
 01.09.2007
+18.06.2014
+01.09.2014
 
 Bestimmung
 Erlass
+Art. 10
 
-Änderungstyp
-Grunderlass
+18.06.2014
+18.06.2014
 
-nGS-Fundstelle
-42–111
+01.09.2014
+01.09.2014
+
+Art. 10, Abs. 1
+Art. 11
+
+18.06.2014
+
+01.09.2014
+
+Art. 11, Abs. 1
+
+2014-063
+2014-063
+2014-063
 
 5
