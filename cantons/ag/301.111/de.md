@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.111"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.111/versions/1917/show_as_json"
+version: "2014-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.111/versions/2002/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1454"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesundheitsgesetz
 
 (GesV)
 
-Vom 11.11.2009 (Stand 01.01.2014)
+Vom 11.11.2009 (Stand 01.09.2014)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -275,7 +275,7 @@ beschliesst:
 
 <sup>8</sup> Werden die vereinbarten Leistungen nicht oder mangelhaft erfüllt, sind bereits geleistete Zahlungen ganz oder teilweise zurückzuerstatten.
 
-###### § 28 Koordination in der Notfallversorgung; sanitätsdienstliche Transporte
+###### § 28 Koordination in der Notfallversorgung \*
 
 <sup>1</sup> Bis zur Inbetriebnahme einer kantonalen Notrufzentrale werden die sanitätsdienstlichen Transporte durch die Einsatzleitstelle (ELS 144) am Kantonsspital Aarau koordiniert.
 
@@ -284,6 +284,8 @@ beschliesst:
 <sup>3</sup> Aufgebote für rettungsdienstliche Einsätze erfolgen zentral über die ELS 144. Das Aufgebot geht in der Regel an jenen Transport- und Rettungsdienst, dem der betreffende Einsatzort zugewiesen ist.
 
 <sup>4</sup> Die ELS 144 ist gegenüber den zugelassenen Transport- und Rettungsdiensten weisungsbefugt.
+
+<sup>5</sup> Das Departement Gesundheit und Soziales kann Richtlinien für Aufbau und Betrieb sowie Aufgebot und Einsatz von Laienhilfeorganisationen, insbesondere First Responder Gruppen, erlassen. \*
 
 ###### § 29 Förderung der ärztlichen Grundversorgung
 
@@ -323,6 +325,8 @@ Dr. Grünenfelder
 | 11.11.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 194 |
 | 06.11.2013 | 01.01.2014 | § 2 Abs. 1, lit. m) | aufgehoben | 2013/7-21 |
 | 06.11.2013 | 01.01.2014 | § 14 | aufgehoben | 2013/7-21 |
+| 25.06.2014 | 01.09.2014 | § 28 | Titel geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 28 Abs. 5 | eingefügt | 2014/4-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -331,6 +335,8 @@ Dr. Grünenfelder
 | Erlass | 11.11.2009 | 01.01.2010 | Erstfassung | 2009 S. 194 |
 | § 2 Abs. 1, lit. m) | 06.11.2013 | 01.01.2014 | aufgehoben | 2013/7-21 |
 | § 14 | 06.11.2013 | 01.01.2014 | aufgehoben | 2013/7-21 |
+| § 28 | 25.06.2014 | 01.09.2014 | Titel geändert | 2014/4-07 |
+| § 28 Abs. 5 | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
 
 [^1]: SAR 301.100
 [^2]: SAR 361.111
