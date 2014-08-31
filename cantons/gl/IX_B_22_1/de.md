@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX B/22/1"
 title: "Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/22/1/versions/681/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/22/1/versions/1658/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6738"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern
 
 (Gastgewerbegesetz)
 
-Vom 03.05.1998 (Stand 01.01.2013)
+Vom 03.05.1998 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 3. Mai 1998)
 
@@ -72,7 +72,7 @@ Vom 03.05.1998 (Stand 01.01.2013)
 
 <sup>1</sup> Der Gemeinderat ist für die Erteilung und den Entzug der Bewilligung zuständig.
 
-<sup>2</sup> Er holt vor der Erteilung die Stellungnahmen der glarnerischen Fachstelle für Brandschutz und Feuerwehr (KSV) sowie der für die Lebensmittelkontrolle und der für Gesundheitsförderung und Prävention zuständigen Verwaltungsbehörde ein. \*
+<sup>2</sup> Er holt vor der Erteilung die Stellungnahmen der Glarnersach sowie der für die Lebensmittelkontrolle und der Gesundheitsförderung und Prävention zuständigen Verwaltungsbehörde ein. \*
 
 ###### Art. 8 Bewilligung
 
@@ -261,6 +261,7 @@ SBE VII/1 42
 | 02.05.2010 | 02.05.2010 | Art. 10 Abs. 1, a. | geändert | SBE XI/5 324 |
 | 02.05.2010 | 01.07.2011 | Art. 25 Abs. 3 | eingefügt | SBE XI/5 382 |
 | 06.05.2012 | 01.01.2013 | Art. 9 Abs. 1, a. | geändert | SBE XII/4 282 |
+| 04.05.2014 | 01.09.2014 | Art. 7 Abs. 2 | geändert | SBE 2014 41 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -269,6 +270,7 @@ SBE VII/1 42
 | Erlass | 03.05.1998 | 01.01.1999 | Erstfassung | SBE VII/1 42 |
 | Art. 6 Abs. 1 | 02.05.2010 | 02.05.2010 | geändert | SBE XI/5 324 |
 | Art. 7 Abs. 2 | 02.05.2010 | 02.05.2010 | geändert | SBE XI/5 324 |
+| Art. 7 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 9 Abs. 1, a. | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
 | Art. 10 Abs. 1, a. | 02.05.2010 | 02.05.2010 | geändert | SBE XI/5 324 |
 | Art. 17 Abs. 1 | 04.05.2008 | 01.07.2008 | geändert | SBE X/7 479 |
