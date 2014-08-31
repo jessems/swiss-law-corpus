@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Verordnung vom 30. September 1991 über die eidgenössischen Jagdbanngebiete (VEJ)"
 short: "VEJ"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20140101-de-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20140901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 922.31
 
 (VEJ)
-vom 30. September 1991 (Stand am 1. Januar 2014)
+vom 30. September 1991 (Stand am 1. September 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 11 des Bundesgesetzes vom 20. Juni 19861
@@ -153,11 +153,10 @@ e.
 
 Das freie Zelten und Campieren ist verboten. Vorbehalten bleibt die Benutzung offizieller Zeltplätze. Die Kantone können Ausnahmen bewilligen.
 
-f.
+f.7
 
-Die zuständige kantonale Behörde kann mit Zustimmung des Grundbesitzers
-ein Verbot des Betretens des Banngebietes mit Hängegleitern (Deltas und
-Gleitschirme) erlassen.
+Das Abfliegen und Landen mit zivilen, bemannten Luftfahrzeugen ist verboten, ausser nach den Bestimmungen der Artikel 19 Absatz 3 Buchstaben a
+und b sowie 28 Absatz 1 der Aussenlandeverordnung vom 14. Mai 20148.
 
 g.
 
@@ -190,19 +189,20 @@ Schutz der Lebensräume
 
 ziele der Banngebiete nicht durch andere Nutzungen beeinträchtigt werden. Liegen
 im Einzelfall andere Interessen vor, ist anhand einer Interessenabwägung zu entscheiden.
-1bis Sind beim Vollzug durch den Bund andere Bundesbehörden als das BAFU7
+1bis Sind beim Vollzug durch den Bund andere Bundesbehörden als das BAFU9
 zuständig, so wirkt dieses nach den Artikeln 62a und 62b des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 19978 mit.9
+Verwaltungsorganisationsgesetzes vom 21. März 199710 mit.11
 2 Die Banngebiete sind bei der Richt- und Nutzungsplanung zu berücksichtigen.
-3 In den Banngebieten ist der Erhaltung von Biotopen im Sinne von Artikel 18 Ab-
 
-satz 1bis NHG, insbesondere als Lebensräume der einheimischen und ziehenden
-wildlebenden Säugetiere und Vögel, besondere Beachtung zu schenken. Die Kantone
-sorgen insbesondere dafür, dass solche Lebensräume:
 7
 8
 9
+10
+11
 
+Fassung gemäss Anhang Ziff. 6 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft
+seit 1. Sept. 2014 (AS 2014 1339).
+SR 748.132.3
 Ausdruck gemäss Ziff. I der V vom 20. Nov. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4537). Die Änd. wurde im ganzen Erlass vorgenommen.
 SR 172.010
@@ -216,6 +216,11 @@ Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 20
 
 Jagd
 
+3 In den Banngebieten ist der Erhaltung von Biotopen im Sinne von Artikel 18 Ab-
+
+satz 1bis NHG, insbesondere als Lebensräume der einheimischen und ziehenden
+wildlebenden Säugetiere und Vögel, besondere Beachtung zu schenken. Die Kantone
+sorgen insbesondere dafür, dass solche Lebensräume:
 a.
 
 land- und forstwirtschaftlich angepasst genutzt werden;
@@ -249,7 +254,7 @@ Schutzgebiet, zum Schutzziel und zu den wichtigsten Schutzmassnahmen anzubringen
 4 Das Bundesamt für Landestopografie bezeichnet in den Landeskarten mit Schnee-
 
 sportthematik die eidgenössischen Jagdbanngebiete sowie die darin zur Benutzung
-erlaubten Routen.10
+erlaubten Routen.12
 
 3. Abschnitt: Verhütung von Wildschaden
 Art. 8
@@ -266,8 +271,7 @@ richtet oder betrieben werden. Ausgenommen sind Ablenkfütterungen für Wildschw
 4 Im Übrigen gelten die kantonalen Bestimmungen über die Verhütung von Wild-
 
 schäden.
-
-10
+12
 
 4
 
@@ -417,7 +421,7 @@ Eidgenössische Jagdbanngebiete. V
 
 922.31
 
-6. Abschnitt:11 Abgeltungen
+6. Abschnitt:13 Abgeltungen
 Art. 14
 
 Aufsicht
@@ -484,7 +488,7 @@ Zuständigkeit und Verfahren
 
 Behörde ab.
 
-11
+13
 
 Fassung gemäss Ziff. I 22 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
 (AS 2007 5823).
@@ -501,14 +505,14 @@ die Angaben und Unterlagen zu den Gegenständen der Programmvereinbarung.
 3 Für die Auszahlung, die Berichterstattung und Kontrolle sowie die mangelhafte
 
 Erfüllung der Pflicht zur Berichterstattung und zur Leistungserbringung gelten die
-Artikel 10–11 der Verordnung vom 16. Januar 199112 über den Natur- und Heimatschutz sinngemäss.
+Artikel 10–11 der Verordnung vom 16. Januar 199114 über den Natur- und Heimatschutz sinngemäss.
 
 7. Abschnitt: Schlussbestimmungen
 Art. 18
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. August 198113 über die eidgenössischen Banngebiete wird
+Die Verordnung vom 19. August 198115 über die eidgenössischen Banngebiete wird
 aufgehoben.
 Art. 19
 
@@ -516,8 +520,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1992 in Kraft.
 
-12
-13
+14
+15
 
 8
 
@@ -527,7 +531,7 @@ SR 451.1
 Eidgenössische Jagdbanngebiete. V
 
 922.31
-Anhang 114
+Anhang 116
 (Art. 2 Abs. 1)
 
 Eidgenössische Jagdbanngebiete
@@ -559,8 +563,7 @@ Eidgenössische Jagdbanngebiete
 26. Hochmatt-Motélon Kanton FR
 27. Creux-du-Van Kanton NE
 28. Grand Muveran Kanton VD
-
-14
+16
 
 Bereinigt gemäss Ziff. I der V vom 18. Febr. 2004 (AS 2004 1265) und Ziff. II 1 der V
 vom 20. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4537).
@@ -591,9 +594,9 @@ Jagd
 
 Eidgenössische Jagdbanngebiete. V
 
-Anhang 215
+Anhang 217
 
-15
+17
 
 Aufgehoben durch Ziff. I der V vom 20. Nov. 2013, mit Wirkung seit 1. Jan. 2014
 (AS 2013 4537).
