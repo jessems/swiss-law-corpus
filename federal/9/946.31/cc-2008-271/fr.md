@@ -5,1090 +5,500 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/271"
 title: "Ordonnance du 9 avril 2008 sur l'attestation de l'origine non préférentielle des marchandises (OOr)"
 short: "OOr"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/271/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-271-20130101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/271/20140901/fr/xml/fedlex-data-admin-ch-eli-cc-2008-271-20140901-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur l’attestation de l’origine non préférentielle
-des marchandises
-
 946.31
+
+Ordonnance<br>sur l’attestation de l’origine non préférentielle des marchandises
 
 (OOr)
-du 9 avril 2008 (Etat le 1er janvier 2013)
+
+du 9 avril 2008 (Etat le 1<sup>er</sup> septembre 2014)
 
 Le Conseil fédéral suisse,
-vu les art. 3, al. 2, 4, al. 1, 5 et 7, al. 5, de la loi fédérale du 25 juin 1982
-sur les mesures économiques extérieures1,
-en application de l’Accord du 15 avril 1994 sur les règles d’origine (annexe 1A.11
-de l’Accord instituant l’Organisation mondiale du commerce)2, de l’art. 11 de la
-Convention internationale du 3 novembre 1923 pour la simplification des formalités
-douanières3 et de l’art. 2 de la Convention internationale du 18 mai 1973 pour la
-simplification et l’harmonisation des régimes douaniers4,
+
+vu les art. 3, al. 2, 4, al. 1, 5 et 7, al. 5, de la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures[^1], <br>en application de l’Accord du 15 avril 1994 sur les règles d’origine (annexe 1A.11 de l’Accord instituant l’Organisation mondiale du commerce)[^2], de l’art. 11 de la Convention internationale du 3 novembre 1923 pour la simplification des formalités douanières[^3] et de l’art. 2 de la Convention internationale du 18 mai 1973 pour la simplification et l’harmonisation des régimes douaniers[^4],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet et champ d’application
 
-Art. 1
+<sup>1</sup> La présente ordonnance règle la délivrance et l’utilisation des preuves documentaires de l’origine et des déclarations d’origine utilisées dans le commerce extérieur.
 
-Objet et champ d’application
+<sup>2</sup> Elle s’applique à l’ensemble de la Suisse et à ses enclaves douanières étrangères (territoire).
 
-1 La présente ordonnance règle la délivrance et l’utilisation des preuves documentai-
-
-res de l’origine et des déclarations d’origine utilisées dans le commerce extérieur.
-2 Elle s’applique à l’ensemble de la Suisse et à ses enclaves douanières étrangères
-
-(territoire).
-Art. 2
-
-Définitions
+###### Art. 2 Définitions
 
 Au sens de la présente ordonnance, on entend par:
-a.
 
-fabrication: toute ouvraison ou transformation de marchandise, y compris
-l’assemblage ou les opérations spécifiques;
+- a. *fabrication:*toute ouvraison ou transformation de marchandise, y compris l’assemblage ou les opérations spécifiques;
+- b. *produit:*la marchandise obtenue, même si elle est destinée à être utilisée ultérieurement dans une autre opération de fabrication;
+- c. *matières:*tout ingrédient, toute matière première, tout composant ou toute partie utilisés pour la fabrication d’un produit;
+- d. *marchandises:*les produits et les matières;
+- e. *valeur en douane:*la valeur déterminée conformément à l’Accord du 15 avril 1994 sur la mise en œuvre de l’art. VII de l’Accord général sur les tarifs douaniers et le commerce de 1994 (Accord OMC sur l’évaluation en douane)[^5];
+- f. *prix départ usine:*le prix payé pour la marchandise au départ de l’usine, déduction faite de toutes les taxes intérieures qui peuvent être restituées lorsque le produit est exporté;
+- g. *valeur des matières:*la valeur en douane au moment de l’importation des matières utilisées ou, si cette valeur ne peut être établie, le premier prix vérifiable payé pour ces matières sur le territoire;
+- h. *chapitres et positions du Système harmonisé:*les chapitres et les positions (à quatre chiffres) figurant dans la nomenclature de la Convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises[^6].
 
-b.
+###### Art. 3 Preuves documentaires de l’origine
 
-produit: la marchandise obtenue, même si elle est destinée à être utilisée
-ultérieurement dans une autre opération de fabrication;
+<sup>1</sup> Les preuves documentaires de l’origine (preuves documentaires) attestent l’origine, la valeur ou le prix d’une marchandise; elles peuvent contenir d’autres indications nécessaires à l’identification de la marchandise.
 
-c.
+<sup>2</sup>
 
-matières: tout ingrédient, toute matière première, tout composant ou toute
-partie utilisés pour la fabrication d’un produit;
+Sont réputés preuves documentaires:
 
-RO 2008 1833
-1
-RS 946.201
-2
-RS 0.632.20 annexe 1A.11
-3
-RS 0.631.121.1
-4
-Nouvelle teneur selon le Protocole d’amendement du 26 juin 1999 à la Convention;
-RS 0.631.21
+- a. le *certificat d’origine*, qui est établi sur le formulaire prévu à cet effet;
+- b. l’*attestation d’origine*, qui est établie sur une facture commerciale ou un autre document commercial établi par le fournisseur;
+- c. l’*attestation interne*, qui est établie sur une facture commerciale ou un autre document commercial établi par le fournisseur et qui sert uniquement de document de référence sur le territoire.
 
-1
+###### Art. 4 Autres attestations en matière d’origine
 
-946.31
+Les bureaux de l’origine peuvent attester des faits dûment prouvés en matière d’origine, notamment:
 
-Commerce extérieur
+- a. les ouvraisons ou les transformations qui ont été effectuées sur des marchandises sur le territoire, mais ne confèrent pas le caractère originaire;
+- b. l’expédition de marchandises.
 
-d.
+###### Art. 5 Déclaration d’origine
 
-marchandises: les produits et les matières;
+<sup>1</sup> La déclaration d’origine atteste l’origine suisse d’une marchandise. Elle peut être établie sur la facture commerciale ou tout autre document commercial par un fournisseur dont le domicile ou le siège se situe sur le territoire.
 
-e.
+<sup>2</sup> Elle sert uniquement de document de référence sur le territoire.
 
-valeur en douane: la valeur déterminée conformément à l’Accord du 15 avril
-1994 sur la mise en œuvre de l’art. VII de l’Accord général sur les tarifs
-douaniers et le commerce de 1994 (Accord OMC sur l’évaluation en douane)5;
+###### Art. 6 Bureaux de l’origine
 
-f.
+<sup>1</sup> Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^7] désigne les bureaux de l’origine et fixe leur zone de compétence.
 
-prix départ usine: le prix payé pour la marchandise au départ de l’usine,
-déduction faite de toutes les taxes intérieures qui peuvent être restituées
-lorsque le produit est exporté;
+<sup>2</sup>
 
-g.
+Les bureaux de l’origine délivrent des preuves documentaires aux personnes et aux entreprises:
 
-valeur des matières: la valeur en douane au moment de l’importation des
-matières utilisées ou, si cette valeur ne peut être établie, le premier prix vérifiable payé pour ces matières sur le territoire;
+- a. qui produisent des marchandises ou en font le commerce; et
+- b. dont le domicile ou le siège se situe dans leur zone de compétence.
 
-h.
+<sup>3</sup>
 
-chapitres et positions du Système harmonisé: les chapitres et les positions (à
-quatre chiffres) figurant dans la nomenclature de la Convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises6.
+Les bureaux de l’origine peuvent délivrer des preuves documentaires aux personnes et aux entreprises dont le domicile ou le siège se situe hors de leur zone de compétence:
 
-Art. 3
+- a. lorsque la marchandise concernée a été produite dans leur zone de compétence; et
+- b. que le bureau de l’origine compétent a donné son aval.
 
-Preuves documentaires de l’origine
+<sup>4</sup> L’Administration fédérale des douanes (administration des douanes) peut autoriser d’autres dérogations.
 
-1 Les preuves documentaires de l’origine (preuves documentaires) attestent l’origine,
+###### Art. 7 Renseignements en matière d’origine
 
-la valeur ou le prix d’une marchandise; elles peuvent contenir d’autres indications
-nécessaires à l’identification de la marchandise.
-2 Sont réputés preuves documentaires:
+<sup>1</sup> Sur demande écrite, l’administration des douanes fournit par écrit des renseignements sur l’origine non préférentielle de marchandises; l’art. 20, al. 2 à 5, de la loi du 18 mars 2005 sur les douanes (LD)[^8] est applicable.
 
-a.
+<sup>2</sup> Elle fournit les renseignements au plus tard 40 jours après réception de l’intégralité des pièces justificatives nécessaires pour répondre à la demande.[^9]
 
-le certificat d’origine, qui est établi sur le formulaire prévu à cet effet;
+###### Art. 8 Emoluments
 
-b.
+<sup>1</sup> Les bureaux de l’origine perçoivent des émoluments pour la délivrance de preuves documentaires et pour d’autres prestations fournies au titre de la présente ordonnance.
 
-l’attestation d’origine, qui est établie sur une facture commerciale ou un
-autre document commercial établi par le fournisseur;
+<sup>2</sup> <sup></sup>Les tarifs des émoluments perçus par les bureaux de l’origine doivent être approuvés par le DEFR.
 
-c.
+<sup>3</sup> L’administration des douanes perçoit des émoluments conformément à l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration fédérale des douanes[^10].
 
-l’attestation interne, qui est établie sur une facture commerciale ou un autre
-document commercial établi par le fournisseur et qui sert uniquement de
-document de référence sur le territoire.
+<sup>4</sup> Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^11] sont également applicables.
 
-Art. 4
+# Section 2 Critères d’origine
 
-Autres attestations en matière d’origine
-
-Les bureaux de l’origine peuvent attester des faits dûment prouvés en matière
-d’origine, notamment:
-
-5
-6
-
-2
-
-a.
-
-les ouvraisons ou les transformations qui ont été effectuées sur des marchandises sur le territoire, mais ne confèrent pas le caractère originaire;
-
-b.
-
-l’expédition de marchandises.
-
-RS 0.632.20 annexe 1A.9
-RS 0.632.11
-
-Attestation de l’origine non préférentielle des marchandises. O
-
-Art. 5
-
-946.31
-
-Déclaration d’origine
-
-1 La déclaration d’origine atteste l’origine suisse d’une marchandise. Elle peut être
-
-établie sur la facture commerciale ou tout autre document commercial par un fournisseur dont le domicile ou le siège se situe sur le territoire.
-2 Elle sert uniquement de document de référence sur le territoire.
-
-Art. 6
-
-Bureaux de l’origine
-
-1 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)7
-
-désigne les bureaux de l’origine et fixe leur zone de compétence.
-2 Les bureaux de l’origine délivrent des preuves documentaires aux personnes et aux
-
-entreprises:
-a.
-
-qui produisent des marchandises ou en font le commerce; et
-
-b.
-
-dont le domicile ou le siège se situe dans leur zone de compétence.
-
-3 Les bureaux de l’origine peuvent délivrer des preuves documentaires aux person-
-
-nes et aux entreprises dont le domicile ou le siège se situe hors de leur zone de
-compétence:
-a.
-
-lorsque la marchandise concernée a été produite dans leur zone de compétence, et
-
-b.
-
-que le bureau de l’origine compétent a donné son aval.
-
-4 L’Administration fédérale des douanes (administration des douanes) peut autoriser
-
-d’autres dérogations.
-Art. 7
-
-Renseignements en matière d’origine
-
-Sur demande écrite, l’administration des douanes fournit par écrit des renseignements sur l’origine non préférentielle de marchandises; l’art. 20, al. 2 à 5, de la loi
-du 18 mars 2005 sur les douanes (LD)8 est applicable.
-Art. 8
-
-Emoluments
-
-1 Les bureaux de l’origine perçoivent des émoluments pour la délivrance de preuves
-
-documentaires et pour d’autres prestations fournies au titre de la présente ordonnance.
-2 Les tarifs des émoluments perçus par les bureaux de l’origine doivent être approuvés par le DEFR.
-3 L’administration des douanes perçoit des émoluments conformément à l’ordon-
-
-nance du 4 avril 2007 sur les émoluments de l’Administration fédérale des douanes9.
-7
-
-8
-9
-
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-RS 631.0
-RS 631.035
-
-3
-
-946.31
-
-Commerce extérieur
-
-4 Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émolu-
-
-ments10 sont également applicables.
-
-Section 2
-
-Critères d’origine
-
-Art. 9
-
-Origine suisse
+###### Art. 9 Origine suisse
 
 Un produit est réputé d’origine suisse lorsqu’il a été entièrement obtenu sur le territoire ou y a fait l’objet d’une ouvraison ou d’une transformation suffisantes.
-Art. 10
 
-Produits entièrement obtenus
+###### Art. 10 Produits entièrement obtenus
 
 Sont réputés entièrement obtenus sur le territoire:
-a.
 
-les produits minéraux extraits de son sol;
+- a. les produits minéraux extraits de son sol;
+- b. les produits du règne végétal qui y sont récoltés ou y sont issus de cultures de cellules végétales;
+- c. les animaux vivants qui y sont nés et y ont été élevés;
+- d. les produits provenant d’animaux vivants qui y sont élevés ou y sont issus de cultures de cellules animales;
+- e. les produits de la chasse et de la pêche qui y sont pratiquées;
+- f. les produits de la pêche en haute mer et autres produits tirés de la mer par des bateaux suisses;
+- g. les produits fabriqués à bord de navires-usines suisses, exclusivement à partir des produits visés à la let. f;
+- h. les articles usagés qui y sont collectés en vue de la récupération des matières premières;
+- i. les résidus et déchets provenant d’opérations manufacturières qui y sont effectuées;
+- j. les produits qui y sont fabriqués exclusivement à partir des produits visés aux let. a à i.
 
-b.
+###### Art. 11 Ouvraison ou transformation suffisantes
 
-les produits du règne végétal qui y sont récoltés ou y sont issus de cultures
-de cellules végétales;
+<sup>1</sup>
 
-c.
+Un produit est réputé avoir fait l’objet d’une ouvraison ou d’une transformation suffisantes lorsque:
 
-les animaux vivants qui y sont nés et y ont été élevés;
+- a. la valeur de toutes les matières d’origine étrangère entrant dans sa fabrication ne dépasse pas 50 % de son prix départ usine;
+- b. l’ouvraison ou la transformation a pour effet de classer le produit dans une position du Système harmonisé différente de celle des produits d’origine étrangère entrant dans sa fabrication, ou que
+- c. d’éventuelles opérations d’ouvraison ou de transformation spécifiques conférant le caractère originaire ont été effectuées selon l’al. 2.
 
-d.
+<sup>2</sup> Pour des produits donnés, le DEFR peut fixer des opérations d’ouvraison ou de transformation spécifiques conférant le caractère originaire. Il peut exclure l’application de l’al. 1, let. a et b, pour certains de ces produits.
 
-les produits provenant d’animaux vivants qui y sont élevés ou y sont issus de
-cultures de cellules animales;
+<sup>3</sup> Il peut fixer des règles de tolérance pour les produits visés aux al. 1, let. b, et 2.
 
-e.
+###### Art. 12 Matières indigènes
 
-les produits de la chasse et de la pêche qui y sont pratiquées;
+<sup>1</sup> Un produit qui a fait l’objet d’une ouvraison ou d’une transformation suffisantes sur le territoire et qui est utilisé pour la fabrication d’un autre produit est réputé matière d’origine suisse. La matière peut avoir été fabriquée dans la même entreprise ou dans une autre entreprise.
 
-f.
+<sup>2</sup> Les matières d’origine étrangère utilisées pour la fabrication d’une matière indigène au sens de l’al. 1 ne sont pas prises en compte dans la détermination de l’origine de l’autre produit.
 
-les produits de la pêche en haute mer et autres produits tirés de la mer par
-des bateaux suisses;
-
-g.
-
-les produits fabriqués à bord de navires-usines suisses, exclusivement à partir des produits visés à la let. f;
-
-h.
-
-les articles usagés qui y sont collectés en vue de la récupération des matières
-premières;
-
-i.
-
-les résidus et déchets provenant d’opérations manufacturières qui y sont
-effectuées;
-
-j.
-
-les produits qui y sont fabriqués exclusivement à partir des produits visés
-aux let. a à i.
-
-Art. 11
-
-Ouvraison ou transformation suffisantes
-
-1 Un produit est réputé avoir fait l’objet d’une ouvraison ou d’une transformation
-
-suffisantes lorsque:
-
-10
-
-4
-
-a.
-
-la valeur de toutes les matières d’origine étrangère entrant dans sa fabrication ne dépasse pas 50 % de son prix départ usine;
-
-b.
-
-l’ouvraison ou la transformation a pour effet de classer le produit dans une
-position du Système harmonisé différente de celle des produits d’origine
-étrangère entrant dans sa fabrication, ou que
-
-RS 172.041.1
-
-Attestation de l’origine non préférentielle des marchandises. O
-
-c.
-
-946.31
-
-d’éventuelles opérations d’ouvraison ou de transformation spécifiques conférant le caractère originaire ont été effectuées selon l’al. 2.
-
-2 Pour des produits donnés, le DEFR peut fixer des opérations d’ouvraison ou de
-
-transformation spécifiques conférant le caractère originaire. Il peut exclure l’application de l’al. 1, let. a et b, pour certains de ces produits.
-3 Il peut fixer des règles de tolérance pour les produits visés aux al. 1, let. b, et 2.
-
-Art. 12
-
-Matières indigènes
-
-1 Un produit qui a fait l’objet d’une ouvraison ou d’une transformation suffisantes
-
-sur le territoire et qui est utilisé pour la fabrication d’un autre produit est réputé
-matière d’origine suisse. La matière peut avoir été fabriquée dans la même entreprise
-ou dans une autre entreprise.
-2 Les matières d’origine étrangère utilisées pour la fabrication d’une matière indigè-
-
-ne au sens de l’al. 1 ne sont pas prises en compte dans la détermination de l’origine
-de l’autre produit.
-Art. 13
-
-Ouvraison ou transformation insuffisantes
+###### Art. 13 Ouvraison ou transformation insuffisantes
 
 Sont considérés comme insuffisants pour conférer le caractère originaire:
-a.
 
-les manipulations destinées à assurer la conservation en l’état des produits
-pendant leur transport ou leur stockage (aération, étendage, séchage, réfrigération, congélation, mise dans l’eau salée, soufrée ou additionnée d’autres
-substances, élimination de parties avariées et opérations similaires);
+- a. les manipulations destinées à assurer la conservation en l’état des produits pendant leur transport ou leur stockage (aération, étendage, séchage, réfrigération, congélation, mise dans l’eau salée, soufrée ou additionnée d’autres substances, élimination de parties avariées et opérations similaires);
+- b. les opérations simples de dépoussiérage, de criblage, de triage, de classement, d’assortiment (y compris la composition de jeux de marchandises), de lavage, de peinture, de découpage;
+- c.
+  les opérations simples d’emballage, notamment:
+  - 1. le changement d’emballage, et la division et réunion de colis,
+  - 2. la simple mise en bouteilles, en flacons, en sacs, en étuis, en boîtes, sur planchettes, le conditionnement sous vide ou sous atmosphère contrôlée;
+- d. l’apposition sur les produits eux-mêmes ou sur leurs emballages de marques, d’étiquettes ou d’autres signes distinctifs similaires;
+- e. le simple mélange de produits, même d’espèces différentes, dès lors qu’un ou plusieurs composants du mélange ne remplissent pas les conditions pour être réputés produits originaires;
+- f. la simple réunion de parties en vue de constituer un produit complet;
+- g. la combinaison de deux au moins des manipulations visées aux let. a à f;
+- h. l’abattage des animaux et la réduction en morceaux (découpe, éminçage, hachage) de la viande.
 
-b.
+###### Art. 14 Unité à prendre en considération pour la détermination de l’origine
 
-les opérations simples de dépoussiérage, de criblage, de triage, de classement, d’assortiment (y compris la composition de jeux de marchandises), de
-lavage, de peinture, de découpage;
+<sup>1</sup> Un produit composé de plusieurs parties est considéré comme une unité s’il est classé dans une seule position du Système harmonisé.
 
-c.
+<sup>2</sup> Tout groupe ou assemblage de divers produits classés dans une même position du Système harmonisé constitue, dans son ensemble, l’unité à prendre en considération.
 
-les opérations simples d’emballage, notamment:
-1. le changement d’emballage, et la division et réunion de colis,
-2. la simple mise en bouteilles, en flacons, en sacs, en étuis, en boîtes, sur
-planchettes, le conditionnement sous vide ou sous atmosphère contrôlée;
+<sup>3</sup> Lorsqu’un envoi se compose de produits identiques, classés dans une même position du Système harmonisé, il faut, pour déterminer l’origine, considérer chaque produit individuellement.
 
-d.
+###### Art. 15 Eléments neutres
 
-l’apposition sur les produits eux-mêmes ou sur leurs emballages de marques,
-d’étiquettes ou d’autres signes distinctifs similaires;
+Pour déterminer l’origine, il n’y a pas lieu de tenir compte des produits suivants utilisés pour sa fabrication:
 
-e.
+- a. l’énergie et les combustibles;
+- b. les installations et les équipements;
+- c. les machines et les outils;
+- d. les produits qui n’entrent pas ou ne devraient pas entrer dans la composition finale du produit.
 
-le simple mélange de produits, même d’espèces différentes, dès lors qu’un
-ou plusieurs composants du mélange ne remplissent pas les conditions pour
-être réputés produits originaires;
+###### Art. 16 Trafic de perfectionnement
 
-f.
+Un produit du territoire qui est exporté temporairement pour être ouvré, transformé ou réparé conserve l’origine suisse si la valeur ajoutée acquise à l’étranger ne dépasse pas 50 % du prix départ usine du produit pour lequel le caractère originaire est allégué.
 
-la simple réunion de parties en vue de constituer un produit complet;
+###### Art. 17 Origine étrangère
 
-g.
+<sup>1</sup> En vue de l’attestation de l’origine étrangère de marchandises, une preuve documentaire (certificat de base ou de transit) ayant été délivrée par une autorité compétente du pays d’origine ou de transit doit être présentée au bureau de l’origine.
 
-la combinaison de deux au moins des manipulations visées aux let. a à f;
+<sup>2</sup>
 
-h.
+Sur le territoire, la preuve de l’origine étrangère des marchandises est apportée:
 
-l’abattage des animaux et la réduction en morceaux (découpe, éminçage,
-hachage) de la viande.
+- a. par le certificat de base ou de transit libellé au nom du fournisseur indigène; ou
+- b. par une attestation interne.
 
-5
+# Section 3 Délivrance des preuves documentaires et établissement des déclarations d’origine
 
-946.31
-Art. 14
+###### Art. 18 Délivrance des preuves documentaires
 
-Commerce extérieur
+<sup>1</sup> Les preuves documentaires sont délivrées sur demande.
 
-Unité à prendre en considération pour la détermination de l’origine
+<sup>2</sup> Si le requérant est une entreprise, il doit être inscrit au registre du commerce.
 
-1 Un produit composé de plusieurs parties est considéré comme une unité s’il est
+<sup>3</sup> La preuve documentaire n’est pas délivrée lorsque le requérant ne s’acquitte pas de l’émolument fixé ou ne fournit aucune garantie.
 
-classé dans une seule position du Système harmonisé.
-2 Tout groupe ou assemblage de divers produits classés dans une même position du
+###### Art. 19 Dépôt des demandes
 
-Système harmonisé constitue, dans son ensemble, l’unité à prendre en considération.
-3 Lorsqu’un envoi se compose de produits identiques, classés dans une même posi-
+<sup>1</sup> Les demandes de délivrance de preuves documentaires doivent être remises au bureau de l’origine compétent sous forme imprimée ou électronique.
 
-tion du Système harmonisé, il faut, pour déterminer l’origine, considérer chaque
-produit individuellement.
-Art. 15
+<sup>2</sup> Le requérant doit fournir au bureau de l’origine et, le cas échéant, à l’administration des douanes les renseignements nécessaires, les autoriser à consulter les documents et leur accorder l’accès aux locaux commerciaux.
 
-Eléments neutres
+<sup>3</sup>
 
-Pour déterminer l’origine, il n’y a pas lieu de tenir compte des produits suivants
-utilisés pour sa fabrication:
-a.
+Le DEFR règle:
 
-l’énergie et les combustibles;
+- a. la procédure;
+- b. les exigences quant au contenu des demandes et aux documents à remettre.
 
-b.
+###### Art. 20 Conventions sur la simplification de la procédure
 
-les installations et les équipements;
+<sup>1</sup> Les bureaux de l’origine peuvent conclure, avec des personnes et des entreprises, des conventions sur la simplification de la procédure de délivrance des preuves documentaires. Le DEFR règle les modalités.
 
-c.
+<sup>2</sup> Les conventions sur la simplification de la procédure sont soumises à l’approbation de l’administration des douanes.
 
-les machines et les outils;
+###### Art. 21 Procédure d’attestation électronique
 
-d.
+<sup>1</sup> Les bureaux de l’origine peuvent prévoir la délivrance de preuves documentaires par voie électronique.
 
-les produits qui n’entrent pas ou ne devraient pas entrer dans la composition
-finale du produit.
+<sup>2</sup> La procédure doit offrir des garanties quant à son bon déroulement et à la sécurité des données.
 
-Art. 16
+<sup>3</sup> Les bureaux de l’origine concluent avec les personnes et les entreprises admises à recourir à la procédure d’attestation électronique une convention au titre de l’art. 20.
 
-Trafic de perfectionnement
+###### Art. 22 Examen de la demande
 
-Un produit du territoire qui est exporté temporairement pour être ouvré, transformé
-ou réparé conserve l’origine suisse si la valeur ajoutée acquise à l’étranger ne
-dépasse pas 50 % du prix départ usine du produit pour lequel le caractère originaire
-est allégué.
-Art. 17
+<sup>1</sup> Le bureau de l’origine vérifie l’exactitude des données du requérant qui sont attestées par la preuve documentaire.
 
-Origine étrangère
+<sup>2</sup> En cas de soupçon fondé ou de violation avérée des dispositions de la présente ordonnance, le bureau de l’origine le signale à l’administration des douanes et lui transmet les moyens de preuve.
 
-1 En vue de l’attestation de l’origine étrangère de marchandises, une preuve docu-
+<sup>3</sup> Les organes, les employés et les mandataires du bureau de l’origine sont soumis à la loi du 14 mars 1958 sur la responsabilité[^12] et au devoir de discrétion conformément à l’art. 320 du code pénal[^13].
 
-mentaire (certificat de base ou de transit) ayant été délivrée par une autorité compétente du pays d’origine ou de transit doit être présentée au bureau de l’origine.
-2 Sur le territoire, la preuve de l’origine étrangère des marchandises est apportée:
+###### Art. 23 Contrôles a posteriori effectués par le bureau de l’origine et l’administration des douanes
 
-6
+<sup>1</sup> Le bureau de l’origine peut en tout temps contrôler a posteriori les données figurant sur une demande d’attestation ou sur une preuve documentaire et exiger des échantillons de la marchandise ainsi que des informations sur l’endroit où elle se trouve et sur son expédition.
 
-a.
+<sup>2</sup> L’administration des douanes peut en tout temps ordonner au bureau de l’origine d’effectuer des contrôles a posteriori et procéder elle-même à des contrôles a posteriori.
 
-par le certificat de base ou de transit libellé au nom du fournisseur indigène,
-ou
+<sup>3</sup> Le requérant supporte les frais des contrôles a posteriori.
 
-b.
+###### Art. 24 Certificats d’origine et attestations d’origine destinés aux offres de marchés publics
 
-par une attestation interne.
+<sup>1</sup> Si l’origine suisse des marchandises à fournir est un critère d’adjudication pour un marché public, le bureau de l’origine délivre les certificats d’origine et les attestations d’origine nécessaires. Ces preuves documentaires doivent porter une mention correspondante et servent uniquement à la soumission de l’offre.
 
-Attestation de l’origine non préférentielle des marchandises. O
+<sup>2</sup> Le DEFR règle la procédure.
 
-946.31
+###### Art. 25 Etablissement des déclarations d’origine
 
-Section 3
-Délivrance des preuves documentaires et établissement des
-déclarations d’origine
-Art. 18
+<sup>1</sup> Le DEFR règle la forme et le contenu des déclarations d’origine.
 
-Délivrance des preuves documentaires
+<sup>2</sup> Les art. 19, al. 2, 22, al. 2 et 3, et 23 s’appliquent par analogie aux fournisseurs qui établissent des déclarations d’origine.
 
-1 Les preuves documentaires sont délivrées sur demande.
-2 Si le requérant est une entreprise, il doit être inscrit au registre du commerce.
-3 La preuve documentaire n’est pas délivrée lorsque le requérant ne s’acquitte pas de
+###### Art. 26 Obligation de conserver les documents
 
-l’émolument fixé ou ne fournit aucune garantie.
-Art. 19
+<sup>1</sup> Le requérant est tenu de conserver les justificatifs relatifs aux demandes d’attestation ainsi que les copies des déclarations d’origine et les justificatifs y afférents pendant au moins cinq ans.
 
-Dépôt des demandes
+<sup>2</sup> Les bureaux de l’origine sont tenus de conserver les demandes d’attestation pendant au moins cinq ans.
 
-1 Les demandes de délivrance de preuves documentaires doivent être remises au
+<sup>3</sup> Les formes de conservation ainsi que les mesures organisationnelles et les mesures de sécurité sont régies par les art. 97 et 98 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^14].
 
-bureau de l’origine compétent sous forme imprimée ou électronique.
-2 Le requérant doit fournir au bureau de l’origine et, le cas échéant, à l’administra-
+# Section 4 Surveillance et contrôles
 
-tion des douanes les renseignements nécessaires, les autoriser à consulter les documents et leur accorder l’accès aux locaux commerciaux.
-3 Le DEFR règle:
-
-a.
-
-la procédure;
-
-b.
-
-les exigences quant au contenu des demandes et aux documents à remettre.
-
-Art. 20
-
-Conventions sur la simplification de la procédure
-
-1 Les bureaux de l’origine peuvent conclure, avec des personnes et des entreprises,
-
-des conventions sur la simplification de la procédure de délivrance des preuves
-documentaires. Le DEFR règle les modalités.
-2 Les conventions sur la simplification de la procédure sont soumises à l’approbation
-
-de l’administration des douanes.
-Art. 21
-
-Procédure d’attestation électronique
-
-1 Les bureaux de l’origine peuvent prévoir la délivrance de preuves documentaires
-
-par voie électronique.
-2 La procédure doit offrir des garanties quant à son bon déroulement et à la sécurité
-
-des données.
-3 Les bureaux de l’origine concluent avec les personnes et les entreprises admises à
-
-recourir à la procédure d’attestation électronique une convention au titre de l’art. 20.
-Art. 22
-
-Examen de la demande
-
-1 Le bureau de l’origine vérifie l’exactitude des données du requérant qui sont attes-
-
-tées par la preuve documentaire.
-
-7
-
-946.31
-
-Commerce extérieur
-
-2 En cas de soupçon fondé ou de violation avérée des dispositions de la présente
-
-ordonnance, le bureau de l’origine le signale à l’administration des douanes et lui
-transmet les moyens de preuve.
-3 Les organes, les employés et les mandataires du bureau de l’origine sont soumis à
-
-la loi du 14 mars 1958 sur la responsabilité11 et au devoir de discrétion conformément à l’art. 320 du code pénal12.
-Art. 23
-
-Contrôles a posteriori effectués par le bureau de l’origine et
-l’administration des douanes
-
-1 Le bureau de l’origine peut en tout temps contrôler a posteriori les données figu-
-
-rant sur une demande d’attestation ou sur une preuve documentaire et exiger des
-échantillons de la marchandise ainsi que des informations sur l’endroit où elle se
-trouve et sur son expédition.
-2 L’administration des douanes peut en tout temps ordonner au bureau de l’origine
-
-d’effectuer des contrôles a posteriori et procéder elle-même à des contrôles a posteriori.
-3 Le requérant supporte les frais des contrôles a posteriori.
-
-Art. 24
-
-Certificats d’origine et attestations d’origine destinés aux offres de
-marchés publics
-
-1 Si l’origine suisse des marchandises à fournir est un critère d’adjudication pour un
-
-marché public, le bureau de l’origine délivre les certificats d’origine et les attestations d’origine nécessaires. Ces preuves documentaires doivent porter une mention
-correspondante et servent uniquement à la soumission de l’offre.
-2 Le DEFR règle la procédure.
-
-Art. 25
-
-Etablissement des déclarations d’origine
-
-1 Le DEFR règle la forme et le contenu des déclarations d’origine.
-2 Les art. 19, al. 2, 22, al. 2 et 3, et 23 s’appliquent par analogie aux fournisseurs qui
-
-établissent des déclarations d’origine.
-Art. 26
-
-Obligation de conserver les documents
-
-1 Le requérant est tenu de conserver les justificatifs relatifs aux demandes d’attesta-
-
-tion ainsi que les copies des déclarations d’origine et les justificatifs y afférents
-pendant au moins cinq ans.
-2 Les bureaux de l’origine sont tenus de conserver les demandes d’attestation pen-
-
-dant au moins cinq ans.
-
-11
-12
-
-8
-
-RS 170.32
-RS 311.0
-
-Attestation de l’origine non préférentielle des marchandises. O
-
-946.31
-
-3 Les formes de conservation ainsi que les mesures organisationnelles et les mesures
-
-de sécurité sont régies par les art. 97 et 98 de l’ordonnance du 1er novembre 2006
-sur les douanes13.
-
-Section 4
-
-Surveillance et contrôles
-
-Art. 27
-
-Compétence de l’administration des douanes
+###### Art. 27 Compétence de l’administration des douanes
 
 L’administration des douanes exerce la surveillance sur les bureaux de l’origine.
-Art. 28
 
-Rappel et révocation de preuves documentaires
+###### Art. 28 Rappel et révocation de preuves documentaires
 
-1 Si un bureau de l’origine a délivré à tort une preuve documentaire, il en ordonne le
+<sup>1</sup> Si un bureau de l’origine a délivré à tort une preuve documentaire, il en ordonne le rappel.
 
-rappel.
-2 Si le rappel reste sans effet ou que la preuve documentaire délivrée à tort a déjà
+<sup>2</sup> Si le rappel reste sans effet ou que la preuve documentaire délivrée à tort a déjà quitté le territoire, l’administration des douanes révoque par voie de décision.
 
-quitté le territoire, l’administration des douanes révoque par voie de décision.
-3 Lorsque la révocation est entrée en force, l’administration des douanes peut la
+<sup>3</sup> Lorsque la révocation est entrée en force, l’administration des douanes peut la notifier au destinataire de la marchandise et aux autorités compétentes du pays destinataire.
 
-notifier au destinataire de la marchandise et aux autorités compétentes du pays
-destinataire.
-Art. 29
+###### Art. 29 Mesures administratives concernant les déclarations d’origine
 
-Mesures administratives concernant les déclarations d’origine
+Sans préjudice de l’ouverture d’une procédure pénale, l’administration des douanes peut interdire par voie de décision, de manière temporaire ou permanente, à des personnes ou à des entreprises d’établir des déclarations d’origine s’il s’avère qu’elles en ont établi illégalement.
 
-Sans préjudice de l’ouverture d’une procédure pénale, l’administration des douanes
-peut interdire par voie de décision, de manière temporaire ou permanente, à des
-personnes ou à des entreprises d’établir des déclarations d’origine s’il s’avère
-qu’elles en ont établi illégalement.
-Art. 30
+###### Art. 30 Mesures de surveillance des bureaux de l’origine
 
-Mesures de surveillance des bureaux de l’origine
+<sup>1</sup>
 
-1 Le bureau de l’origine démet de ses fonctions toute personne:
+Le bureau de l’origine démet de ses fonctions toute personne:
 
-a.
+- a. qui ne respecte pas ses obligations en dépit d’un avertissement;
+- b. qui a été condamnée pour infraction intentionnelle à la présente ordonnance.
 
-qui ne respecte pas ses obligations en dépit d’un avertissement;
+<sup>2</sup> Les personnes chargées de délivrer des preuves documentaires qui font l’objet d’une procédure pénale pour infraction intentionnelle à la présente ordonnance sont suspendues de leurs fonctions par le bureau de l’origine pour toute la durée de la procédure.
 
-b.
+<sup>3</sup> Si un bureau de l’origine a délivré à plusieurs reprises des preuves documentaires inexactes ou a contrevenu de quelqu’autre façon à la présente ordonnance, le DEFR peut lui retirer ses attributions en matière d’attestation de l’origine.
 
-qui a été condamnée pour infraction intentionnelle à la présente ordonnance.
+# Section 5 Protection des données et assistance administrative
 
-2 Les personnes chargées de délivrer des preuves documentaires qui font l’objet
+###### Art. 31 Systèmes d’information des bureaux de l’origine
 
-d’une procédure pénale pour infraction intentionnelle à la présente ordonnance sont
-suspendues de leurs fonctions par le bureau de l’origine pour toute la durée de la
-procédure.
-3 Si un bureau de l’origine a délivré à plusieurs reprises des preuves documentaires
+<sup>1</sup> Chaque bureau de l’origine peut gérer un système d’information et y traiter des données personnelles pour autant que l’exécution de la présente ordonnance l’exige.
 
-inexactes ou a contrevenu de quelqu’autre façon à la présente ordonnance, le DEFR
-peut lui retirer ses attributions en matière d’attestation de l’origine.
+<sup>2</sup>
 
-13
+Le système d’information d’un bureau de l’origine peut contenir les données suivantes:
 
-RS 631.01
+- a. l’identité et l’adresse des personnes et des entreprises (personnes physiques, personnes morales et associations de personnes) qui ont déposé une demande d’attestation, qui ont obtenu une preuve documentaire ou qui ont fait l’objet d’un contrôle a posteriori;
+- b. des indications sur le domaine d’activité des personnes et entreprises visées à la let. a;
+- c. le contenu des demandes d’attestation et des preuves à produire, ainsi que le contenu et les numéros d’enregistrement des preuves documentaires;
+- d. des indications sur les motifs, ainsi que la date et le résultat des contrôles a posteriori de l’origine;
+- e. les conventions visées aux art. 20 et 21 sur la simplification de la procédure et sur l’attestation électronique;
+- f. des données sur les mouvements financiers en relation avec la perception et l’utilisation des émoluments et des garanties fournies.
 
-9
+###### Art. 32 Accès aux systèmes d’information des bureaux de l’origine et traitement des données
 
-946.31
+Les collaborateurs compétents du bureau de l’origine concerné ont accès aux données du système d’information de ce dernier et peuvent traiter ces données dans le cadre de leurs tâches.
 
-Commerce extérieur
+###### Art. 33 Communication des données issues des systèmes d’information des bureaux de l’origine
 
-Section 5
+<sup>1</sup> Les bureaux de l’origine peuvent communiquer des données issues de leur système d’information à d’autres bureaux de l’origine pour les contrôles a posteriori effectués sur le territoire.
 
-Protection des données et assistance administrative
+<sup>2</sup> Sur demande, les bureaux de l’origine communiquent des données issues de leur système d’information à la section Origine et textiles de la Direction générale des douanes, à la division Affaires pénales de la Direction générale des douanes, ainsi qu’aux sections Enquêtes des directions d’arrondissement des douanes.
 
-Art. 31
+<sup>3</sup> La communication de données aux autorités suisses ou étrangères par l’administration des douanes est régie par les art. 112 et 113 LD[^15].
 
-Systèmes d’information des bureaux de l’origine
+###### Art. 34 Conservation et suppression des données figurant dans les systèmes d’information des bureaux de l’origine
 
-1 Chaque bureau de l’origine peut gérer un système d’information et y traiter des
+Les données contenues dans les systèmes d’information des bureaux de l’origine sont conservées pendant au moins cinq ans et doivent être supprimées ou détruites au plus tard à l’issue d’une période de dix ans.
 
-données personnelles pour autant que l’exécution de la présente ordonnance l’exige.
-2 Le
+###### Art. 35 Protection des données au sein de l’administration des douanes et communication de données aux bureaux de l’origine
 
-système d’information d’un bureau de l’origine peut contenir les données
-suivantes:
-a.
+<sup>1</sup> Les art. 110 à 113 LD[^16] s’appliquent par analogie à la protection des données.
 
-l’identité et l’adresse des personnes et des entreprises (personnes physiques,
-personnes morales et associations de personnes) qui ont déposé une
-demande d’attestation, qui ont obtenu une preuve documentaire ou qui ont
-fait l’objet d’un contrôle a posteriori;
+<sup>2</sup> Dans l’accomplissement de ses tâches, l’administration des douanes peut traiter des données issues des systèmes d’information des bureaux de l’origine. Elle peut les communiquer conformément à l’art. 112 LD.
 
-b.
+###### Art. 36 Assistance administrative internationale
 
-des indications sur le domaine d’activité des personnes et entreprises visées
-à la let. a;
+<sup>1</sup> L’administration des douanes peut accorder à des autorités étrangères, à leur demande, l’assistance administrative nécessaire à l’exécution de leurs tâches relatives aux preuves documentaires, notamment pour assurer l’application correcte de la législation sur le commerce extérieur et de la législation douanière, et pour prévenir, découvrir et poursuivre les infractions, pour autant qu’un traité international le prévoie.
 
-c.
+<sup>2</sup> En l’absence de traité international, l’administration des douanes peut confirmer à l’intention d’une autorité étrangère, qui en fait la demande, l’authenticité et la véracité des preuves documentaires délivrées sur le territoire.
 
-le contenu des demandes d’attestation et des preuves à produire, ainsi que le
-contenu et les numéros d’enregistrement des preuves documentaires;
+<sup>3</sup> Elle peut demander l’assistance administrative à des autorités étrangères en matière de preuve documentaire.
 
-d.
+<sup>4</sup> L’art. 115, al. 2 à 4 LD[^17] s’applique par analogie.
 
-des indications sur les motifs, ainsi que la date et le résultat des contrôles
-a posteriori de l’origine;
+<sup>5</sup> Le bureau de l’origine concerné peut être sollicité par l’administration des douanes pour le contrôle a posteriori. Il lui transmet les moyens de preuve.
 
-e.
+###### Art. 37 Contrôle a posteriori des déclarations d’origine
 
-les conventions visées aux art. 20 et 21 sur la simplification de la procédure
-et sur l’attestation électronique;
+<sup>1</sup> Les bureaux de l’origine peuvent demander au bureau de l’origine compétent ou à l’administration des douanes de contrôler a posteriori des déclarations d’origine établies par des personnes ou des entreprises dont le domicile ou le siège se situe hors de leur zone de compétence lorsque ces déclarations d’origine servent de documents de référence pour la délivrance d’un certificat d’origine ou d’une attestation d’origine.
 
-f.
+<sup>2</sup> L’art. 115, al. 2 à 4 LD[^18] s’applique par analogie.
 
-des données sur les mouvements financiers en relation avec la perception et
-l’utilisation des émoluments et des garanties fournies.
+# Section 6 Voies de droit
 
-Art. 32
+###### Art. 38
 
-Accès aux systèmes d’information des bureaux de l’origine et
-traitement des données
+<sup>1</sup> Les décisions entrant dans le champ d’application de la présente ordonnance sont rendues par l’administration des douanes.
 
-Les collaborateurs compétents du bureau de l’origine concerné ont accès aux données du système d’information de ce dernier et peuvent traiter ces données dans le
-cadre de leurs tâches.
-Art. 33
+<sup>2</sup> Les voies de droit sont régies par l’art. 116 LD[^19].
 
-Communication des données issues des systèmes d’information des
-bureaux de l’origine
+# Section 7 Dispositions pénales
 
-1 Les bureaux de l’origine peuvent communiquer des données issues de leur système
+###### Art. 39 Infractions commises par des collaborateurs ou mandataires de bureaux de l’origine
 
-d’information à d’autres bureaux de l’origine pour les contrôles a posteriori effectués sur le territoire.
-2 Sur demande, les bureaux de l’origine communiquent des données issues de leur
+<sup>1</sup>
 
-système d’information à la section Origine et textiles de la Direction générale des
-douanes, à la division Affaires pénales de la Direction générale des douanes, ainsi
-qu’aux sections Enquêtes des directions d’arrondissement des douanes.
-3 La communication de données aux autorités suisses ou étrangères par l’adminis-
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, dans le dessein de porter atteinte aux intérêts pécuniaires ou aux droits d’autrui, ou de se procurer ou de procurer à un tiers un avantage illicite:
 
-tration des douanes est régie par les art. 112 et 113 LD14.
-14
+- a. en sa qualité de personne chargée de délivrer des preuves documentaires dans un bureau de l’origine, atteste de manière inexacte l’origine, la valeur ou le prix d’une marchandise ou l’identité d’un requérant;
+- b. en sa qualité de personne chargée d’effectuer des contrôles a posteriori dans un bureau de l’origine ou en sa qualité d’expert chargé par un bureau de l’origine de réaliser des enquêtes, fournit un constat ou un rapport faux sur des faits attestés ou devant être attestés par une preuve documentaire ou une déclaration d’origine.
 
-10
+<sup>2</sup> Si l’auteur de l’infraction a agi par négligence, la peine est une amende de 20 000 francs au plus.
 
-RS 631.0
+<sup>3</sup> Si l’auteur de l’infraction rectifie le constat ou le rapport faux de sa propre initiative avant que la preuve documentaire ou la déclaration d’origine ne soit utilisée, il peut être exempté de toute peine.
 
-Attestation de l’origine non préférentielle des marchandises. O
+###### Art. 40 Infractions commises par des personnes qui délivrent les déclarations d’origine
 
-Art. 34
+<sup>1</sup> Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, dans le dessein de porter atteinte aux intérêts pécuniaires ou aux droits d’autrui, ou de se procurer ou de procurer à un tiers un avantage illicite, indique de manière inexacte l’origine, la valeur ou le prix d’une marchandise dans une déclaration d’origine.
 
-946.31
+<sup>2</sup> Si l’auteur de l’infraction a agi par négligence, la peine est une amende de 20 000 francs au plus.
 
-Conservation et suppression des données figurant dans les systèmes
-d’information des bureaux de l’origine
+###### Art. 41 Falsification de preuves documentaires et de déclarations d’origine
 
-Les données contenues dans les systèmes d’information des bureaux de l’origine
-sont conservées pendant au moins cinq ans et doivent être supprimées ou détruites
-au plus tard à l’issue d’une période de dix ans.
-Art. 35
-
-Protection des données au sein de l’administration des douanes et
-communication de données aux bureaux de l’origine
-
-1 Les art. 110 à 113 LD15 s’appliquent par analogie à la protection des données.
-2 Dans l’accomplissement de ses tâches, l’administration des douanes peut traiter des
-
-données issues des systèmes d’information des bureaux de l’origine. Elle peut les
-communiquer conformément à l’art. 112 LD.
-Art. 36
-
-Assistance administrative internationale
-
-1 L’administration des douanes peut accorder à des autorités étrangères, à leur de-
-
-mande, l’assistance administrative nécessaire à l’exécution de leurs tâches relatives
-aux preuves documentaires, notamment pour assurer l’application correcte de la
-législation sur le commerce extérieur et de la législation douanière, et pour prévenir,
-découvrir et poursuivre les infractions, pour autant qu’un traité international le
-prévoie.
-2 En l’absence de traité international, l’administration des douanes peut confirmer à
-
-l’intention d’une autorité étrangère, qui en fait la demande, l’authenticité et la véracité des preuves documentaires délivrées sur le territoire.
-3 Elle peut demander l’assistance administrative à des autorités étrangères en matière
-
-de preuve documentaire.
-4 L’art. 115, al. 2 à 4 LD16 s’applique par analogie.
-5 Le bureau de l’origine concerné peut être sollicité par l’administration des douanes
-
-pour le contrôle a posteriori. Il lui transmet les moyens de preuve.
-Art. 37
-
-Contrôle a posteriori des déclarations d’origine
-
-1 Les bureaux de l’origine peuvent demander au bureau de l’origine compétent ou à
-
-l’administration des douanes de contrôler a posteriori des déclarations d’origine
-établies par des personnes ou des entreprises dont le domicile ou le siège se situe
-hors de leur zone de compétence lorsque ces déclarations d’origine servent de
-documents de référence pour la délivrance d’un certificat d’origine ou d’une attestation d’origine.
-2 L’art. 115, al. 2 à 4 LD17 s’applique par analogie.
-
-15
-16
-17
-
-RS 631.0
-RS 631.0
-RS 631.0
-
-11
-
-946.31
-
-Commerce extérieur
-
-Section 6
-
-Voies de droit
-
-Art. 38
-1 Les décisions entrant dans le champ d’application de la présente ordonnance sont
-rendues par l’administration des douanes.
-2 Les voies de droit sont régies par l’art. 116 LD18.
-
-Section 7
-
-Dispositions pénales
-
-Art. 39
-
-Infractions commises par des collaborateurs ou mandataires de
-bureaux de l’origine
-
-1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
-
-niaire quiconque, dans le dessein de porter atteinte aux intérêts pécuniaires ou aux
-droits d’autrui, ou de se procurer ou de procurer à un tiers un avantage illicite:
-a.
-
-en sa qualité de personne chargée de délivrer des preuves documentaires
-dans un bureau de l’origine, atteste de manière inexacte l’origine, la valeur
-ou le prix d’une marchandise ou l’identité d’un requérant;
-
-b.
-
-en sa qualité de personne chargée d’effectuer des contrôles a posteriori dans
-un bureau de l’origine ou en sa qualité d’expert chargé par un bureau de
-l’origine de réaliser des enquêtes, fournit un constat ou un rapport faux sur
-des faits attestés ou devant être attestés par une preuve documentaire ou une
-déclaration d’origine.
-
-2 Si
-
-l’auteur de l’infraction a agi par négligence, la peine est une amende de
-20 000 francs au plus.
-
-3 Si l’auteur de l’infraction rectifie le constat ou le rapport faux de sa propre initiati-
-
-ve avant que la preuve documentaire ou la déclaration d’origine ne soit utilisée, il
-peut être exempté de toute peine.
-Art. 40
-
-Infractions commises par des personnes qui délivrent les déclarations
-d’origine
-
-1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
-
-niaire quiconque, dans le dessein de porter atteinte aux intérêts pécuniaires ou aux
-droits d’autrui, ou de se procurer ou de procurer à un tiers un avantage illicite, indique de manière inexacte l’origine, la valeur ou le prix d’une marchandise dans une
-déclaration d’origine.
-2 Si
-
-l’auteur de l’infraction a agi par négligence, la peine est une amende de
-20 000 francs au plus.
-
-18
-
-12
-
-RS 631.0
-
-Attestation de l’origine non préférentielle des marchandises. O
-
-Art. 41
-
-946.31
-
-Falsification de preuves documentaires et de déclarations d’origine
-
-1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
-
-niaire quiconque:
-a.
-
-contrefait ou falsifie une preuve documentaire ou une déclaration d’origine
-dans le dessein de l’utiliser, ou se sert de la signature réelle d’un bureau de
-l’origine ou de l’auteur d’une déclaration d’origine pour établir une fausse
-preuve documentaire ou une fausse déclaration d’origine;
-
-b.
-
-contrefait ou falsifie le constat ou l’expertise d’une personne chargée du
-contrôle a posteriori ou, en qualité d’expert, de l’enquête sur l’origine, la
-valeur ou le prix d’une marchandise ou se sert de la signature réelle d’une
-telle personne pour établir un faux constat ou une fausse expertise.
-
-2 Si
-
-l’auteur de l’infraction a agi par négligence, la peine est une amende de
-20 000 francs au plus.
-Art. 42
-
-Obtention et utilisation de fausses preuves documentaires et de
-fausses déclarations d’origine; simulation de l’origine
-
-1 Sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine
-
-pécuniaire quiconque:
-a.
-
-amène une personne chargée d’attester des preuves documentaires dans un
-bureau de l’origine à délivrer une fausse preuve documentaire, un fournisseur à établir une fausse déclaration d’origine, ou une personne chargée du
-contrôle a posteriori ou, en qualité d’expert, de l’enquête sur l’origine, la
-valeur ou le prix d’une marchandise à fournir un faux constat ou une fausse
-expertise;
-
-b.
-
-utilise ou fait utiliser, sur le territoire ou à l’étranger, une preuve documentaire ou une déclaration d’origine pour des marchandises auxquelles elle ne
-se rapporte pas;
-
-c.
-
-utilise ou fait utiliser, sur le territoire ou à l’étranger, une preuve documentaire ou une déclaration d’origine contrefaite, falsifiée, fausse ou révoquée;
-
-d.
-
-de toute autre manière, simule ou fait simuler l’origine d’une marchandise.
-
-2 Si
-
-l’auteur de l’infraction a agi par négligence, la peine est une amende de
-20 000 francs au plus.
-Art. 43
-
-Utilisation illicite d’appareils
+<sup>1</sup>
 
 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque:
-a.
 
-fabrique ou se procure des appareils destinés à la contrefaçon ou à la falsification d’une preuve documentaire pour en faire un usage illicite;
+- a. contrefait ou falsifie une preuve documentaire ou une déclaration d’origine dans le dessein de l’utiliser, ou se sert de la signature réelle d’un bureau de l’origine ou de l’auteur d’une déclaration d’origine pour établir une fausse preuve documentaire ou une fausse déclaration d’origine;
+- b. contrefait ou falsifie le constat ou l’expertise d’une personne chargée du contrôle a posteriori ou, en qualité d’expert, de l’enquête sur l’origine, la valeur ou le prix d’une marchandise ou se sert de la signature réelle d’une telle personne pour établir un faux constat ou une fausse expertise.
 
-b.
+<sup>2</sup> Si l’auteur de l’infraction a agi par négligence, la peine est une amende de 20 000 francs au plus.
 
-fait un usage illicite des appareils servant à produire les preuves documentaires.
+###### Art. 42 Obtention et utilisation de fausses preuves documentaires et de fausses déclarations d’origine; simulation de l’origine
 
-13
+<sup>1</sup>
 
-946.31
+Sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque:
 
-Commerce extérieur
+- a. amène une personne chargée d’attester des preuves documentaires dans un bureau de l’origine à délivrer une fausse preuve documentaire, un fournisseur à établir une fausse déclaration d’origine, ou une personne chargée du contrôle a posteriori ou, en qualité d’expert, de l’enquête sur l’origine, la valeur ou le prix d’une marchandise à fournir un faux constat ou une fausse expertise;
+- b. utilise ou fait utiliser, sur le territoire ou à l’étranger, une preuve documentaire ou une déclaration d’origine pour des marchandises auxquelles elle ne se rapporte pas;
+- c. utilise ou fait utiliser, sur le territoire ou à l’étranger, une preuve documentaire ou une déclaration d’origine contrefaite, falsifiée, fausse ou révoquée;
+- d. de toute autre manière, simule ou fait simuler l’origine d’une marchandise.
 
-Art. 44
+<sup>2</sup> Si l’auteur de l’infraction a agi par négligence, la peine est une amende de 20 000 francs au plus.
 
-Preuves documentaires étrangères
+###### Art. 43 Utilisation illicite d’appareils
 
-1 L’art. 41, al. 1, let. a, s’applique également aux preuves documentaires étrangères.
-2 Les art. 42, al. 1, let. b et c, et 43 s’appliquent également aux preuves documentai-
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque:
 
-res étrangères dans la mesure où l’auteur les utilise ou les fait utiliser sur le territoire.
-Art. 45
+- a. fabrique ou se procure des appareils destinés à la contrefaçon ou à la falsification d’une preuve documentaire pour en faire un usage illicite;
+- b. fait un usage illicite des appareils servant à produire les preuves documentaires.
 
-Contraventions
+###### Art. 44 Preuves documentaires étrangères
 
-1 Est puni d’une amende de 10 000 francs au plus quiconque:
+<sup>1</sup> L’art. 41, al. 1, let. a, s’applique également aux preuves documentaires étrangères.
 
-a.
+<sup>2</sup> Les art. 42, al. 1, let. b et c, et 43 s’appliquent également aux preuves documentaires étrangères dans la mesure où l’auteur les utilise ou les fait utiliser sur le territoire.
 
-entrave, empêche ou rend impossible l’exécution d’un contrôle a posteriori
-ou d’une enquête concernant des faits attestés ou devant être attestés par une
-preuve documentaire, ou figurant ou devant figurer sur une déclaration
-d’origine;
+###### Art. 45 Contraventions
 
-b.
+<sup>1</sup>
 
-contrevient à une disposition de la présente ordonnance ou d’une convention
-internationale, à une autre disposition relevant du droit sur l’origine ou à une
-décision prise à son endroit sous la menace de la peine prévue au présent article;
+Est puni d’une amende de 10 000 francs au plus quiconque:
 
-c.
+- a. entrave, empêche ou rend impossible l’exécution d’un contrôle a posteriori ou d’une enquête concernant des faits attestés ou devant être attestés par une preuve documentaire, ou figurant ou devant figurer sur une déclaration d’origine;
+- b. contrevient à une disposition de la présente ordonnance ou d’une convention internationale, à une autre disposition relevant du droit sur l’origine ou à une décision prise à son endroit sous la menace de la peine prévue au présent article;
+- c. obtient frauduleusement une preuve documentaire auprès d’un bureau de l’origine non compétent.
 
-obtient frauduleusement une preuve documentaire auprès d’un bureau de
-l’origine non compétent.
+<sup>2</sup> Si l’auteur de l’infraction a agi par négligence, la peine est une amende de 5000 francs au plus.
 
-2 Si
+<sup>3</sup> Le renvoi devant le juge de l’auteur d’une infraction à l’art. 285 ou 286 du code pénal[^20] est réservé.
 
-l’auteur de l’infraction a agi par négligence, la peine est une amende de
-5000 francs au plus.
+###### Art. 46 Poursuite pénale
 
-3 Le renvoi devant le juge de l’auteur d’une infraction à l’art. 285 ou 286 du code
+<sup>1</sup> Les infractions sont poursuivies et jugées conformément à la présente ordonnance et à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^21].
 
-pénal19 est réservé.
-Art. 46
+<sup>2</sup> L’autorité de poursuite et de jugement est l’administration des douanes.
 
-Poursuite pénale
+<sup>3</sup> Elle peut faire appel aux bureaux de l’origine pour l’enquête.
 
-1 Les infractions sont poursuivies et jugées conformément à la présente ordonnance
+###### Art. 47 Prescription de l’action pénale
 
-et à la loi fédérale du 22 mars 1974 sur le droit pénal administratif20.
-2 L’autorité de poursuite et de jugement est l’administration des douanes.
-3 Elle peut faire appel aux bureaux de l’origine pour l’enquête.
+L’action pénale se prescrit conformément à l’art. 7, al. 3, de la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures.
 
-Art. 47
+# Section 8 Dispositions finales
 
-Prescription de l’action pénale
+###### Art. 48 Exécution
 
-L’action pénale se prescrit conformément à l’art. 7, al. 3, de la loi fédérale du 25 juin
-1982 sur les mesures économiques extérieures.
+L’administration des douanes et les bureaux de l’origine sont chargés de l’exécution de la présente ordonnance.
 
-19
-20
+###### Art. 49 Abrogation du droit en vigueur
 
-14
+L’ordonnance du 4 juillet 1984 sur l’origine[^22] est abrogée.
 
-RS 311.0
-RS 313.0
-
-Attestation de l’origine non préférentielle des marchandises. O
-
-Section 8
-
-Dispositions finales
-
-Art. 48
-
-Exécution
-
-946.31
-
-L’administration des douanes et les bureaux de l’origine sont chargés de l’exécution
-de la présente ordonnance.
-Art. 49
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 4 juillet 1984 sur l’origine21 est abrogée.
-Art. 50
-
-Modification du droit en vigueur
+###### Art. 50 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
-Art. 51
 
-Disposition transitoire
+###### Art. 51 Disposition transitoire
 
-Les conventions visées à l’art. 20 qui ont été conclues en vertu de l’art. 12a de
-l’ordonnance du 4 juillet 1984 sur l’origine22 restent valables.
-Art. 52
+Les conventions visées à l’art. 20 qui ont été conclues en vertu de l’art. 12*a* de l’ordonnance du 4 juillet 1984 sur l’origine[^23] restent valables.
 
-Entrée en vigueur
+###### Art. 52 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er mai 2008.
-
-21
-22
-
-[RO 1984 913, 1987 2675, 1993 2429, 2000 187 art. 21 ch. 20, 2006 2995 annexe 4
-ch. II 16 4705 ch. II 110]
-[RO 1984 913, 1987 2675, 1993 2429, 2000 187 art. 21 ch. 20, 2006 2995 annexe 4
-ch. II 16 4705 ch. II 110]
-
-15
-
-946.31
-
-Commerce extérieur
+La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2008.
 
 Annexe
+
 (art. 50)
 
-Modification du droit en vigueur
-…23
+# Modification du droit en vigueur
 
-23
+…[^24]
 
-16
-
-Les mod. peuvent être consultées au RO 2008 1833.
+[^1]: RS 946.201
+[^2]: RS 0.632.20 annexe 1A.11
+[^3]: RS 0.631.121.1
+[^4]: Nouvelle teneur selon le Prot. d’am. du 26 juin 1999 à la Conv.; RS 0.631.21
+[^5]: RS 0.632.20 annexe 1A.9
+[^6]: RS 0.632.11
+[^7]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: RS 631.0
+[^9]: Introduit par le ch. I 7 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’Administration fédérale des douanes, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
+[^10]: RS 631.035
+[^11]: RS 172.041.1
+[^12]: RS 170.32
+[^13]: RS 311.0
+[^14]: RS 631.01
+[^15]: RS 631.0
+[^16]: RS 631.0
+[^17]: RS 631.0
+[^18]: RS 631.0
+[^19]: RS 631.0
+[^20]: RS 311.0
+[^21]: RS 313.0
+[^22]: [RO 1984 913, 1987 2675, 1993 2429, 2000 187 art. 21 ch. 20, 2006 2995 annexe 4 ch. II 16 4705 ch. II 110]
+[^23]: [RO 1984 913, 1987 2675, 1993 2429, 2000 187 art. 21 ch. 20, 2006 2995 annexe 4 ch. II 16 4705 ch. II 110]
+[^24]: Les mod. peuvent être consultées au RO 2008 1833.
