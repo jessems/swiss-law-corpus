@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I C/21/2"
 title: "Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister"
 lang: "de"
-version: "2009-05-03"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20C/21/2/versions/762/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20C/21/2/versions/1643/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6734"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregist
 
 (Einführungsgesetz zum Registerharmonisierungsgesetz, EG RHG)
 
-Vom 03.05.2009 (Stand 03.05.2009)
+Vom 03.05.2009 (Stand 01.09.2014)
 
 Die Landsgemeinde
 
@@ -61,7 +61,7 @@ beschliesst:
 
 <sup>2</sup> Ebenfalls innerhalb von 14 Tagen haben Beherberger alle meldepflichtigen Gäste zu melden.
 
-<sup>3</sup> Die Leiter von Kollektivhaushalten haben jeweils per Monatsende alle meldepflichtigen Bewohner zu erheben und bis am 15. Tag des Folgemonats zu melden.
+<sup>3</sup> … \*
 
 <sup>4</sup> Die Meldepflicht Dritter ersetzt nicht die persönliche Meldepflicht nach Artikel 4.
 
@@ -115,11 +115,11 @@ beschliesst:
 
 ###### Art. 14 Lieferung von Daten an Kanton
 
-<sup>1</sup> Die Daten der Einwohnerregister werden durch die Einwohnerkontrollen dem Kanton unentgeltlich und elektronisch zur Verfügung gestellt.
+<sup>1</sup> Die Daten der Einwohnerregister werden durch die Einwohnerkontrollen dem Kanton ohne Anfrage unentgeltlich und elektronisch zur Verfügung gestellt. \*
 
 <sup>2</sup> Der Kanton kann die Personendaten sowie die Daten anderer amtlicher Personenregister für die Erfüllung seiner Verwaltungsaufgaben nutzen und hierzu eine zentrale elektronische Datenplattform errichten. Er kann auch Datenplattformen für bestimmte Register in Zusammenarbeit mit anderen Kantonen oder durch Dritte errichten und betreiben lassen.
 
-<sup>3</sup> Der Regierungsrat regelt die Einzelheiten, insbesondere welche Verwaltungsstellen den Zugriff auf die Daten der zentralen Datenplattform erhalten und regelt die Auswirkungen auf die Meldepflichten. Er kann auch den Gemeinden entsprechend Zugriff für die Erfüllung ihrer Verwaltungsaufgaben gewähren.
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten, insbesondere welche Verwaltungsstellen einen Online-Zugriff auf die Daten der zentralen Datenplattform erhalten, und regelt die Auswirkungen auf die Meldepflichten. Er kann auch den Gemeinden entsprechend Zugriff für die Erfüllung ihrer Verwaltungsaufgaben gewähren. \*
 
 ###### Art. 15 Bekanntgabe von Daten
 
@@ -155,13 +155,11 @@ beschliesst:
 
 ###### Art. 20
 
-<sup>1</sup> Der Regierungsrat bezeichnet die gebührenpflichtigen Tätigkeiten und legt den Gebührentarif fest.
+<sup>1</sup> Die Gemeinden bezeichnen die gebührenpflichtigen Tätigkeiten und legen die Tarifordnung fest. \*
 
 # 6. Rechtsschutz und Sanktionen
 
-###### Art. 21 Rechtsschutz
-
-<sup>1</sup> Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz[^3].
+###### Art. 21 \* …
 
 ###### Art. 22 Strafbestimmung
 
@@ -173,7 +171,7 @@ beschliesst:
 
 # 7. Schlussbestimmungen
 
-###### Art. 24 Änderung bisherigen Rechts[^4]
+###### Art. 24 Änderung bisherigen Rechts[^3]
 
 ###### Art. 25 Inkraftsetzung
 
@@ -186,14 +184,23 @@ SBE XI/2 159
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 03.05.2009 | 03.05.2009 | Erlass | Erstfassung | SBE XI/2 159 |
+| 04.05.2014 | 01.09.2014 | Art. 5 Abs. 3 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 14 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 14 Abs. 3 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 20 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 21 | aufgehoben | SBE 2014 41 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.05.2009 | 03.05.2009 | Erstfassung | SBE XI/2 159 |
+| Art. 5 Abs. 3 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
+| Art. 14 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 14 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 20 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 21 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
 
 [^1]: GS I A/1/1
 [^2]: GS I F/1
-[^3]: GS III G/1
-[^4]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+[^3]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
