@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "414.110"
 title: "Regolamento della Legge sulle scuole medie superiori"
 lang: "it"
-version: "2009-07-07"
-source: "https://www.lexfind.ch/tolv/124749/it"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/124751/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22386"
 format: "pdf"
 ---
@@ -69,8 +69,6 @@ Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
 Lett. modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
 2
 
-1
-
 Presidente e segretario
 Art. 4
 All’inizio di ogni anno scolastico il Collegio designa un presidente e un segretario ai quali
@@ -130,8 +128,6 @@ h) partecipano agli esami finali secondo le modalità stabilite nel presente reg
 5
 
 Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
-
-2
 
 i)
 l)
@@ -207,8 +203,6 @@ Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
 Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
 7
 
-3
-
 Art. 20
 Lo studente è tenuto all’osservanza delle leggi, dei regolamenti e delle disposizioni
 dell’autorità scolastica. Egli è inoltre tenuto ad una condotta e a un comportamento corretti nei
@@ -218,9 +212,9 @@ Art. 21
 Un allievo è ammesso in qualità di studente regolare quando è in possesso dei requisiti e
 dei titoli di studio previsti dalla legge e dai regolamenti o quando, in mancanza dei titoli di studio, ha
 superato gli esami di ammissione prescritti dai regolamenti dei singoli istituti.
+Uditore:
 11
-
-Uditore a) statuto di uditore
+a) statuto di uditore
 12
 1Il Dipartimento, sentita la direzione dell’istituto, può concedere lo statuto di uditore,
 Art. 22
@@ -228,10 +222,10 @@ limitatamente ai primi tre anni delle scuole medie superiori, a studenti in poss
 previsti per l’accesso agli esami di ammissione, ma che per il precedente curricolo scolastico non sono
 13
 in grado di affrontarli o superarli.
-2Lo statuto di uditore può essere concesso dal Dipartimento anche a giovani con un curricolo
-scolastico particolare, non previsto dai Regolamenti degli studi liceali e della Scuola cantonale di
+2Lo statuto di uditore può essere concesso dall’Ufficio dell’insegnamento medio superiore anche a
+giovani con un curricolo scolastico particolare, non previsto dai regolamenti degli studi liceali e della
 14
-commercio.
+Scuola cantonale di commercio.
 3Lo studente in possesso dei requisiti previsti dai regolamenti per l’iscrizione agli esami di ammissione
 può essere ammesso dalla direzione dell’istituto, in qualità di uditore, alla classe che precede quella
 alla quale sarebbe iscritto se superasse gli esami di ammissione.
@@ -261,18 +255,17 @@ Ospite
 Art. 23
 lo studente proveniente da un altro Cantone della Svizzera o da un’altra nazione intenzionato:
 a) a fare un’esperienza di studio nel Ticino;
-b) a presentarsi agli esami di ammissione previsti dai regolamenti.
-
 11
 
-Nota marginale modificata dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992,
-277.
+Nota marginale modificata dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014,
+330; precedente modifica: BU 1992, 227.
 12
 Art. modificato dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
 13
 Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
 14
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
+Cpv. modificato dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 330;
+precedente modifica: BU 2003, 382.
 15
 Art. introdotto dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
 16
@@ -280,10 +273,8 @@ Art. introdotto dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992
 17
 Art. introdotto dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
 
-4
-
+b) a presentarsi agli esami di ammissione previsti dai regolamenti.
 2Lo studente ospite può essere accettato anche nel corso dell’anno. La direzione concorderà con lui il
-
 piano degli studi, il periodo di frequenza e gli obblighi ivi connessi. Allo studente ospite non viene
 rilasciato un attestato, ma soltanto una dichiarazione di frequenza con l’indicazione dei risultati
 registrati nelle materie del suo piano di studi.
@@ -352,11 +343,7 @@ Lett. modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382; prec
 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
 23
 Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
-24
-Lett. modificata dal R 23.5.2000; in vigore dal 26.5.2000 - BU 2000, 205.
 19
-
-5
 
 c)
 d)
@@ -414,21 +401,22 @@ Art. 39
 fino a un massimo complessivo di 5 giorni di scuola per classe.
 2…27
 b) programma
-Art. 40
-Il programma delle uscite culturali o sportive viene presentato per approvazione dal docente
-responsabile al Consiglio di direzione con un congruo anticipo, corredato delle necessarie indicazioni
-culturali e delle informazioni organizzative.
-25
 
+24
+
+Lett. modificata dal R 23.5.2000; in vigore dal 26.5.2000 - BU 2000, 205.
 Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
+26
 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382; precedente modifica: BU 1992,
 277.
 27
 Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
-26
+25
 
-6
-
+Art. 40
+Il programma delle uscite culturali o sportive viene presentato per approvazione dal docente
+responsabile al Consiglio di direzione con un congruo anticipo, corredato delle necessarie indicazioni
+culturali e delle informazioni organizzative.
 c) autorizzazione e regolamento
 1Il Consiglio di direzione autorizza le uscite culturali o sportive sulla base della loro
 Art. 41
@@ -483,11 +471,6 @@ dall’istituto cui è chiesta l’ammissione in conformità con le disposizioni
 studi.
 2La domanda d’iscrizione all’esame di ammissione dev’essere presentata, entro il 30 giugno, alla
 direzione dell’istituto che lo studente intende frequentare.
-3Le modalità d’esame sono quelle previste all’art. 43, cpv. 4-6.
-Esami integrativi per cambiamenti di curricolo liceale
-
-35
-
 28
 
 Art. introdotto dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
@@ -505,8 +488,10 @@ Art. modificato dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992
 Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
 29
 
-7
+3Le modalità d’esame sono quelle previste all’art. 43, cpv. 4-6.
+35
 
+Esami integrativi per cambiamenti di curricolo liceale
 1Gli esami integrativi per cambiamenti di curricolo liceale sono organizzati dall’istituto nel
 Art. 46
 36
@@ -514,23 +499,22 @@ quale viene chiesto il cambiamento.
 2Gli esami sono scritti e orali.
 3Gli esami vengono valutati da due docenti esaminatori che giudicano l’idoneità dello studente a
 seguire il nuovo tipo o curricolo.
-
 Esami di maturità liceale:
-a) organizzazione;
+a) organizzazione
 Art. 47
 Gli esami di maturità vengono organizzati annualmente nei singoli istituti, in conformità con
 le disposizioni del regolamento degli studi liceali, sotto la responsabilità della direzione e con la
 sovraintendenza, nelle singole materie, dei rispettivi esperti.
-b) esame scritto;
+b) esame scritto
 Art. 48
 I temi degli esami scritti e i sussidi ausiliari vengono proposti dai singoli docenti, discussi
 nell’ambito del gruppo disciplinare dell’istituto con i colleghi che insegnano nelle classi terminali,
 approvati dall’esperto e quindi trasmessi alla direzione.
-c) esame orale;
+c) esame orale
 Art. 49
 L’esame orale è condotto dal docente della classe e dall’esperto di materia o da un suo
 sostituto, designato dal dipartimento su proposta della direzione.
-d) durata degli esami;
+d) durata degli esami
 Art. 50
 La durata dell’esame scritto è la seguente:
 italiano e matematica
@@ -542,46 +526,62 @@ e) note
 Art. 51
 Le note dell’esame scritto e orale sono concordate tra gli esaminatori; in caso di disaccordo
 decide l’esperto.
-Esami di maturità commerciale:
-a) organizzazione;
+Esami di attestato federale di capacità
+e di maturità commerciale:
+37
+a) organizzazione
+38
+1Gli esami di attestato federale di capacità si svolgono sulla base delle vigenti disposizioni
 Art. 52
-Gli esami di maturità commerciale vengono organizzati annualmente in conformità con le
-disposizioni del Regolamento degli studi della Scuola cantonale di commercio, sotto la responsabilità
-della direzione e con la sovraintendenza, nelle singole materie, dei rispettivi esperti.
-b) materie d’esame;
+federali e di specifiche decisioni della Divisione della formazione professionale, in particolare per la
+definizione di equivalenze tra alcune note di maturità commerciale e le corrispondenti note di attestato
+federale di capacità; tali norme specifiche vengono riprese nel regolamento della Scuola cantonale di
+commercio del 30 agosto 2000.
+2Gli esami di maturità commerciale vengono organizzati annualmente, in base agli articoli seguenti, in
+conformità con le disposizioni del regolamento della Scuola cantonale di commercio, sotto la
+responsabilità della direzione e con la sovrintendenza, nelle singole materie, dei rispettivi esperti.
+b) ...
 Art. 53
-Il candidato è tenuto a comunicare al Consiglio di direzione, all’inizio del secondo semestre,
-la scelta delle materie nelle quali sosterrà l’esame.
-c) esame scritto;
+
+39
+
+…
+
+c) esame scritto
+35
+
+Nota marginale modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
+Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
+37
+Nota marginale modificata dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014,
+330.
+38
+Art. modificato dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 330.
+39
+Art. abrogato dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 330.
+36
+
 Art. 54
 I temi degli esami scritti e i sussidi ausiliari vengono proposti dai singoli docenti e discussi
 nell’ambito del gruppo disciplinare con i colleghi che insegnano nelle classi terminali, approvati
 dall’esperto e trasmessi alla direzione.
-d) esame orale;
+d) esame orale
 Art. 55
 L’esame orale è condotto dal docente della classe e dall’esperto di materia o da un suo
 sostituto designato dal Dipartimento su proposta della direzione.
-e) durata degli esami;
+e) durata degli esami
 Art. 56
 La durata dell’esame scritto è la seguente:
 italiano ed economia aziendale
 4 ore
 altre materie
 3 ore
-35
-36
-
-Nota marginale modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
-
-8
-
 La durata dell’esame orale è di circa quindici minuti.
 f) note d’esame
 Art. 57
 Le note dell’esame scritto, dell’esame orale e la nota finale sono concordate tra gli
 esaminatori. In caso di disaccordo decide l’esperto.
-37
+40
 
 Art. 58-59 …
 
@@ -592,7 +592,7 @@ sull’organizzazione, lo svolgimento e i risultati degli esami.
 Capitolo III
 Organizzazione dell’attività didattica
 Programmazione dell’attività didattica
-38
+41
 1Ogni docente ha l’obbligo di programmare il proprio insegnamento e di esporre il proprio
 Art. 61
 piano alla classe all’inizio dell’anno scolastico.
@@ -601,7 +601,7 @@ all’esperto e alla direzione della scuola.
 3In qualsiasi momento dell’anno scolastico, il docente dev’essere in grado di documentare lo stato
 raggiunto nello svolgimento del programma, nonché gli elementi di valutazione di cui dispone.
 Coordinamento dell’attività didattica
-39
+42
 1Allo scopo di coordinare l’attività didattica fra i docenti della stessa materia, il gruppo
 Art. 62
 disciplinare esamina e discute periodicamente tutti i problemi relativi all’interpretazione dei contenuti
@@ -620,7 +620,16 @@ si terrà anche conto dei progressi dell’allievo.
 4Ogni valutazione deve essere comunicata con chiarezza all’allievo. In particolare la valutazione degli
 elaborati scritti deve essere espressa sotto forma di nota. Lo studente deve conoscere i motivi della
 valutazione e ricevere indicazioni utili per migliorare il proprio profitto.
+40
+
+Art. abrogati dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
+Art. modificato dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
+42
+Art. modificato dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
+41
+
 5La correzione degli elaborati scritti deve avvenire a breve termine dal loro svolgimento, e comunque
+
 in tempo utile perché gli allievi possano tenerne conto prima delle successive prove di verifica. Il testo
 dell’elaborato scritto resta in consegna dello studente.
 6Le prove scritte e le interrogazioni orali che comportano il riesame di interi capitoli del programma
@@ -632,20 +641,10 @@ Note
 1Le note vengono assegnate alla fine di ogni semestre (note semestrali) e al termine
 Art. 64
 dell’anno scolastico (nota finale).
-37
-
-Art. abrogati dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
-Art. modificato dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
-39
-Art. modificato dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
-38
-
-9
-
 2Le note vanno dall’1 al 6; la nota 6 rappresenta il meglio, la nota 4 la sufficienza. È concesso l’uso dei
-
 mezzi punti.
-3...40
+3...43
+
 Scrutini
 1Alla metà e alla fine di ogni semestre il Consiglio di classe esamina la situazione della
 Art. 65
@@ -660,7 +659,7 @@ singoli allievi.
 2La pagella dev’essere firmata dai detentori dell’autorità parentale.
 3Il registro della scuola è conservato nell’archivio dell’istituto.
 Diplomi finali
-41
+44
 Art. 67
 Ai licenziati delle scuole medie superiori il Dipartimento rilascia i rispettivi certificati finali
 previsti dalla legge.
@@ -671,7 +670,7 @@ direzione e dietro pagamento di una tassa di fr. 30.-.
 TITOLO VI
 Sanzioni disciplinari
 Sanzioni
-42
+45
 1Un comportamento riprovevole da parte di uno studente è oggetto di un colloquio
 Art. 69
 chiarificatore con gli insegnanti, i quali, considerata la natura e la gravità del caso, richiedono
@@ -685,7 +684,17 @@ sospensione dalla scuola fino a 10 giorni, con comunicazione scritta ai detentor
 parentale e all’UIMS. Durante le giornate di sospensione l’allievo deve svolgere attività di carattere
 educativo secondo le disposizioni della direzione.
 4Le sanzioni disciplinari sono annotate sul registro della scuola e sulla pagella dell’allievo.
-5In casi ripetuti di grave indisciplina, e dopo aver fatto ricorso a quanto stabilito dai capoversi
+43
+
+Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
+Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
+45
+Art. modificato dal R 7.7.2009; in vigore dal 7.7.2009 - BU 2009, 310; precedente modifica: BU 2007, 703.
+44
+
+5In
+
+casi ripetuti di grave indisciplina, e dopo aver fatto ricorso a quanto stabilito dai capoversi
 precedenti, la direzione, sentito il parere del Consiglio di classe, può proporre l’esclusione definitiva
 dall’istituto che è di competenza dell’UIMS con facoltà di reclamo. Lo studente escluso non può essere
 iscritto in nessun altro istituto scolastico cantonale senza il consenso del Dipartimento.
@@ -697,19 +706,9 @@ illecite durante le prove.
 entro l’inizio dell’anno scolastico successivo.
 3Nei casi particolarmente gravi il Dipartimento può decretare l’espulsione definitiva da tutti gli esami. In
 questo caso gli esami sono considerati non superati.
-40
-
-Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
-Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
-42
-Art. modificato dal R 7.7.2009; in vigore dal 7.7.2009 - BU 2009, 310; precedente modifica: BU 2007, 703.
-41
-
-10
-
 TITOLO VII
 Procedura di ricorso in materia di promozione
-43
+46
 
 Art. 71
 La procedura di ricorso in materia di promozione e di ottenimento del certificato finale è
@@ -718,7 +717,7 @@ TITOLO VIII
 Disposizioni finali
 Art. 72
 
-44
+47
 
 ...
 
@@ -729,11 +728,9 @@ ed entra in vigore a partire dall’anno scolastico 1987/88.
 
 Pubblicato nel BU 1987, 275.
 
-43
+46
 
 Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382; precedente modifica: BU 1988,
 57.
-44
-
-11
+47
