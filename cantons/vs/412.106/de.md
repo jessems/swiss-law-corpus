@@ -1,467 +1,271 @@
 ---
 jurisdiction: "VS"
 number: "412.106"
-title: "Reglement über die Organisation der Berufsmaturität"
+title: "Verordnung über die Organisation der Berufsmaturität"
 lang: "de"
-version: "2001-05-01"
-source: "https://www.lexfind.ch/tolv/95579/de"
+version: "2014-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.106/versions/1253/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18897"
-format: "pdf"
+format: "lexwork"
 ---
 
 412.106
--1-
 
-Reglement
-über die Organisation der Berufsmaturität
-vom 30. Juni 1999
+Verordnung<br>über die Organisation der Berufsmaturität
+
+vom 10.09.2014 (Stand 01.09.2014)
+
 Der Staatsrat des Kantons Wallis
-eingesehen die Artikel 27 und 29 des Bundesgesetzes über die Berufsbildung
-vom 19. April 1978;
-eingesehen die Artikel 25 und 27 der Verordnung vom 7. November 1979
-zum Bundesgesetz über die Berufsbildung;
-eingesehen die Bestimmungen der Verordnung des Bundes über die
-Berufsmaturität vom 30. November 1998;
-eingesehen den Artikel 64 des Gesetz vom 14. November 1984, welches das
-Bundesgesetz über die Berufsbildung vom 19. April 1978 vollzieht;
-eingesehen die Artikel 18 bis 21 des Vollziehungsreglements vom 20. Februar
-1985 zum kantonalen Gesetz vom 14. November 1984 über die
-Berufsbildung;
-auf Antrag des Departements für Erziehung, Kultur und Sport,
-beschliesst :
 
-1. Abschnitt:
-Art. 1
+eingesehen die Artikel 17, 25, 39, 41 und 71 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002;
 
-1
+eingesehen die Artikel 22 und 46 der Verordnung über die Berufsbildung vom 19. November 2003;
 
-Allgemeine Bestimmungen
+eingesehen die Bestimmungen der Verordnung über die eidgenössische Berufsmaturität vom 24. Juni 2009;
 
-Ziel
+eingesehen den Rahmenlehrplan für die Berufsmaturität vom 18. Dezember 2012;
 
-1
+eingesehen die Artikel 75 und 76 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 13. Juni 2008 (EGBBG);
 
-Die Berufsmaturität umfasst eine berufliche Grundausbildung und eine
-erweiterte Allgemeinbildung. Sie erhöht die Fach-, Selbst- und
-Sozialkompetenz ihrer Inhaberinnen und Inhaber und fördert deren berufliche
-und persönliche Mobilität und Flexibilität.
-2
-Die Berufsmaturität ist der direkte Weg für den prüfungsfreien Zugang zu
-den vom Bund anerkannten Fachhochschulen (FHS).
-3
-Die Berufsmaturität kann in einer der folgenden Richtungen erworben
-werden:
-a) technische Richtung
-b) kaufmännische Richtung
-c) gewerbliche Richtung
-d) gestalterische Richtung
-Art. 2
-Definition
-1
-Das Berufs-Maturitätszeugnis wird durch das Departement für Erziehung,
-Kultur und Sport ausgestellt (nachfolgend Departement). Es ist vom Bund
-anerkannt.
-2
-Die Berufsmaturität schafft namentlich die Voraussetzungen für ein Studium
-an
-einer
-Fachhochschule
-und
-erleichtert
-den
-Besuch
-von
-Ausbildungslehrgängen an höheren Fachschulen sowie die Weiterbildung im
-Beruf selber.
+auf Antrag des Departements für Bildung und Sicherheit,
 
-412.106
--2Wer die Berufsmaturität erworben hat, erfüllt die Bedingungen für den
-Eintritt in eine komplexere und anspruchsvollere berufliche Tätigkeit und ist
-in der Lage, in einer solchen Tätigkeit Verantwortung gegenüber sich selbst,
-Mitmenschen, Gesellschaft und Umwelt zu übernehmen und zur Förderung
-der Wettbewerbsfähigkeit der schweizerischen Wirtschaft beizutragen.
-3
+verordnet:
 
-Art. 3
-Beratende Behörden
-1
-Das Departement setzt eine kantonale Berufsmaturitätskommission von 9 bis
-15 Mitgliedern ein. In ihr sind vertreten:
-- Direktoren der Berufsschulen
-- Direktoren der Höheren Berufsschulen
-- Vertreter der Studien- und Berufsberatungsstellen
-- Vertreter der Wirtschaft
-- Vertreter der Dienststelle für Berufsbildung
-2
-Die Kommission wird durch den Chef der Dienststelle für Berufsbildung
-präsidiert.
-3
-Die Kommission ist beauftragt, das Departement in Fragen der
-Berufsmaturität und namentlich in der Festlegung der Rahmenlehrpläne zu
-beraten.
-4
-Sie setzt für beide Berufsmaturitäten Unterkommissionen ein und kann
-weitere Mitglieder herbeiziehen.
+# 1 Allgemeine Bestimmungen
 
-2. Abschnitt:
+###### Art. 1 Definition und Zielsetzung
 
-Organisation, Schulgeld
+<sup>1</sup> Die Berufsmaturität umfasst eine berufliche Grundbildung, zertifiziert durch ein eidgenössisches Fähigkeitszeugnis (nachstehend: EFZ), und eine erweiterte Allgemeinbildung. Sie fördert das selbstständige Lernen und eine offene Haltung für den Erwerb von neuem Wissen und die Verknüpfung von erworbenen Wissen und allgemeinen und beruflichen Erfahrungen. Sie hat so zum Ziel, die Fach-, Selbst- und Sozialkompetenz der Absolvierenden zu steigern und deren berufliche Mobilität und Flexibilität zu fördern.
 
-Art. 4
-Organisation
-1
-Die Berufsmaturität kann über folgende Ausbildungsformen erworben
-werden:
-a) im Rahmen der beruflichen Grundausbildung in lehrbegleitenden
-Berufsmittelschulen
-(BMS),
-deren
-Unterricht
-nach
-zwei
-Organisationsmodellen vermittelt wird.
-aa) integriert in den Pflichtunterricht (integratives Modell)
-bb) ergänzend zum Pflichtunterricht (additives Modell)
-b) nach
-einer
-beruflichen
-Grundausbildung
-(Inhaber
-eines
-Fähigkeitszeugnisses) in Ausbildungslehrgängen an Vollzeit- oder
-Teilzeitschulen.
-2
-Im integrativen und additiven Modell wird der Unterricht der
-Berufsmittelschule grundsätzlich während der Lehre vermittelt.
-3
-Pflichtunterricht und BMS-Unterricht des integrativen und additiven Modells
-dürfen zusammen zwei Tage pro Woche mit höchstens neun Lektionen pro
-Tag nicht überschreiten.
-4
-Für gelernte Berufsleute (Inhaber eines Fähigkeitszeugnisses), die sich nach
-der beruflichen Grundausbildung an Vollzeitschulen auf die Berufsmaturität
-vorbereiten, dauert die Ausbildung zwei Semester.
-5
-Schüler, die sich nach dem integrativen oder additiven Modell auf die
-Berufsmaturität vorbereiten, sind vom Besuch der allgemeinbildenden Fächer
-im
-Rahmen
-des
-Pflichtunterrichtes
-und
-der
-entsprechenden
-Lehrabschlussprüfung befreit.
+<sup>2</sup> Wer eine eidgenössische Berufsmaturität erworben hat, erfüllt die Voraussetzungen für die Ausübung einer komplexen Tätigkeit, die erhöhte Anforderungen stellt, und ist imstande, seine Verantwortung gegenüber sich selbst, den Mitmenschen, der Gesellschaft, der Wirtschaft und der Natur wahrzunehmen.
 
-412.106
--3Art. 5
-Schulgeld
-1
-Der Unterricht nach dem integrativen und additiven Modell ist für Lehrlinge
-kostenlos.
-2
-Gelernte Berufsleute (Inhaber eines Fähigkeitszeugnisses), welche den
-Unterricht der Berufsmaturität besuchen, zahlen ein jährliches Schulgeld, das
-vom Departement festgelegt wird.
+<sup>3</sup> Wer eine eidgenössische Berufsmaturität erworben hat, ist insbesondere befähigt, ein Fachhochschulstudium aufzunehmen und sich dabei auf anspruchsvolle Aufgaben in Wirtschaft und Gesellschaft vorzubereiten.
 
-3. Abschnitt:
+<sup>4</sup> Der eidgenössische Berufsmaturitätsausweis ist ein Diplom, das nach einer Ausbildung verliehen wird, deren Bildungsgang vom zuständigen Departement des Staates Wallis (nachstehend: das Departement) bewilligt und vom Bund anerkannt wurde.
 
-Zulassung, Promotion und Ausschluss
+###### Art. 2 Fachrichtungen der Berufsmaturität
 
-Art. 6
-Zulassung nach integrativem und additivem Modell, ohne Prüfung
-1
-Die Kandidaten müssen folgende Bedingungen erfüllen, um in eine
-integrative oder additive Berufsmaturitätsklasse aufgenommen zu werden:
-- von der obligatorischen Schulpflicht befreit sein
-- einen Lehrvertrag unterzeichnet haben
-- die folgenden schulischen Bedingungen erfüllen:
-Nach der zweiten Klasse der Orientierungsschule
-2
-Sekundarabteilung
-- Durchschnitt der ersten Gruppe: 4.0 und keine ungenügende Note
-- Gesamtdurchschnitt: 4.0
-3
-Integrierte Klassen (Schüler, die in zwei Fächern das Niveau I besucht
-haben)
-- die Note 4.0 in jedem der beiden Fächer des Niveaus I
-- die Note 5.0 im Fach des Niveaus II
-- einen Gesamtdurchschnitt von 4.0
-Nach Abschluss der dritten oder der vierten Klasse der Orientierungsschule
-4
-Schüler der Sekundarabteilung:
-- eine Note 4.0 im Durchschnitt der ersten Gruppe, keine ungenügende Note
-- eine Note 4.0 im Gesamtdurchschnitt
-5
-Schüler der Orientierungsklassen (die zwei Niveaus I und ein Niveau II
-besucht haben)
-- eine Note 4.0 in beiden Niveaus I
-- eine Note 5.0 im Niveau II
-- einen Gesamtdurchschnitt von 4.0
-6
-Schüler der Realabteilung
-- eine Note 5.0 im Durchschnitt der ersten Gruppe, keine ungenügende Note
-- eine Note 4.0 im Gesamtdurchschnitt
-7
-Schüler der Orientierungsklassen (die ein Niveau I und zwei Niveaus II
-besucht haben)
-- eine Note 4.0 im Niveau I
-- eine Note 5.0 in den zwei Niveaus II
-- ein Gesamtdurchschnitt von 4.0
-8
-Schüler der Orientierungsklassen (die drei Niveaus II besucht haben)
-- eine Note 5.0 in den drei Niveaus II
-- einen Gesamtdurchschnitt von 4.0
+<sup>1</sup> Der Berufsmaturitätsunterricht berücksichtigt die besonderen Anforderungen, die nötig sind, um mit Erfolg ein Fachhochschulstudium in einem verwandten Bereich aufzunehmen.
 
-412.106
--4Art. 7
+<sup>2</sup> Die verschiedenen Fachrichtungen der Berufsmaturität werden im eidgenössischen Rahmenlehrplan ausführlich dargestellt.
 
-1
+###### Art. 3 Beratende Organe
 
-Zulassung nach integrativem oder additivem Modell, mit
-Aufnahmeprüfung
-1
-Schüler, welche die vorgenannten Bedingungen nicht erfüllen, werden nach
-Bestehen einer schriftlichen Aufnahmeprüfung in den Fächern
-- Deutsch
-- Französisch
-- Mathematik
-zugelassen.
-2
-Die Berufsschulen können ein viertes Fach einführen.
-3
-Die Aufnahmeprüfung ist bestanden, wenn der Gesamtdurchschnitt aller
-geprüften Fächer mindestens 4.0 beträgt und nicht mehr als eine Fachnote
-ungenügend ist. Die Gesamtnote wird auf eine Dezimalstelle gerundet.
-4
-Die Berufsschulen sind für die Durchführung der Aufnahmeprüfungen
-zuständig.
-5
-Der Schüler der Walliser Schule für Gestaltung, der die vorgenannten
-Bedingungen nicht erfüllt, kann provisorisch aufgenommen werden. Seine
-definitive Zulassung bedingt das Bestehen einer schriftlichen Prüfung am
-Ende des ersten Semesters in den Fächern Französisch, Deutsch und
-Mathematik.
-Art. 8
-Zulassung für gelernte Berufsleute
-1
-Die Aufnahme in die Berufsmittelschule für gelernte Berufsleute (Inhaber
-eines Fähigkeitszeugnisses) hängt von folgenden Bedingungen ab:
-1.1 Inhaber eines eidgenössischen Fähigkeitszeugnisses sein (FZ)
-1.2 Eine Anmeldung mit folgenden Unterlagen einreichen:
-- Kopie des Fähigkeitszeugnisses und des Notenausweises (Bewerber
-des letzten Lehrjahres legen eine Kopie der Noten der beiden letzten
-Semester bei)
-- Kopie der Noten des letzten Orientierungsschuljahres bzw. einer
-anderen Schule.
-1.3 Einen Aufnahmetest in mindestens zwei Fächern ablegen.
-1.4 Die Kommission der kaufmännischen Berufsmaturität kann für Inhaber
-eines Fähigkeitszeugnisses weitere Aufnahmebedingungen beschliessen,
-namentlich eine Durchschnittsnote von 4.8 bei der Lehrabschlussprüfung.
-2
-Über die Aufnahme wird aufgrund einer Gesamtbeurteilung, unter Einbezug
-aller vorhandenen Unterlagen durch die Schuldirektion entschieden.
-Art. 9
-Zeugnis
-Am Ende jedes Semesters wird ein Zeugnis ausgestellt, indem die Beurteilung
-der Leistung für jedes Fach eingetragen ist.
-Art. 10
-Promotion
-1
-Die Promotion in das nächste Semester erfolgt, wenn:
-a) der Durchschnitt der Fachnote mindestens 4.0 beträgt;
-b) höchstens zwei Fachnoten ungenügend sind;
-c) die Differenz der ungenügenden Fachnoten zur Note 4.0 gesamthaft den
-Wert 2.0 nicht übersteigt.
+<sup>1</sup> Das Departement ernennt eine kantonale Berufsmaturitätskommission mit 7 bis 13 Mitgliedern. Sie setzt sich zusammen aus Vertretern:
 
-412.106
--5Wer die Voraussetzungen nach Absatz 1 nicht erfüllt, wird provisorisch
-promoviert, jedoch nur ein Mal während der ganzen Ausbildung.
-3
-Das Ergebnis wird als Durchschnitt aller Fachnoten ermittelt und auf eine
-Dezimalstelle gerundet.
-4
-Die Schuldirektion kann einen Schüler promovieren, der infolge Krankheit
-oder aus andern höheren Gründen eine der vorgenannten Bedingungen nicht
-erfüllt. Dieser Entscheid muss gut begründet sein.
-2
+- a) der betreffenden Schuldirektionen;
+- b) der Fachhochschulen;
+- c) der Dienststelle für Berufsbildung und der Dienststelle für Unterrichtswesen.
 
-Art. 11
-Ausnahmen
-Die Bedingungen von Artikel 10 sind auch auf die Berufsmaturität für
-gelernte Berufsleute (Inhaber eines Fähigkeitszeugnisses) anwendbar. Hat der
-Schüler jedoch im ersten Semester nicht eine Durchschnittsnote von 3.5
-erreicht, wird er nach einer Aussprache mit der Schuldirektion von der
-Berufsmaturität ausgeschlossen.
+<sup>2</sup> Der Chef der Dienststelle für Berufsbildung oder sein Delegierter führt den Vorsitz.
 
-4. Abschnitt:
+<sup>3</sup> Die Kommission wird beauftragt, dem Departement Stellungnahmen zur Organisation und zur Entwicklung der Berufsmaturität abzugeben.
 
-Unterricht
+<sup>4</sup> Sie kann die Hilfe weiterer Mitglieder in Anspruch nehmen und wenn nötig Arbeitsgruppen bilden.
 
-Art. 12
-Allgemeines
-1
-Der Unterricht gliedert sich in:
-a) Grundlagenfächer
-b) Schwerpunktfächer
-c) Ergänzungsfächer
-2
-Die Grundlagenfächer sind für alle Richtungen der Berufsmaturität die
-gleichen.
-3
-Die Schwerpunktfächer charakterisieren die verschiedenen Richtungen der
-Berufsmaturität.
-4
-Die Ergänzungsfächer garantieren den Berufsmaturandinnen und
--ma-turanden eine angemessene Wahlfreiheit. Sie dienen auch der
-Durchführung von interdisziplinärem Unterricht.
-5
-Die Grundlagen- und die Schwerpunktfächer sind obligatorisch. Zusätzlich
-ist mindestens ein Ergänzungsfach zu belegen.
-Art. 13
-Verhalten
-Abgesehen von Aufnahmebedingungen, Schulbesuch und Promotion, wie sie
-in diesem Reglement umschrieben sind, unterliegen die Schüler dem
-allgemeinen Reglement der Schule, welche sie besuchen.
+###### Art. 4 Gleichstellung
 
-5. Abschnitt:
+<sup>1</sup> In dieser Verordnung gilt jede Beziehung der Person, des Statuts oder der Funktion in gleicher Weise für Mann und Frau.
 
-Abschlussprüfung, Durchführung,
-Beschwerde
+# 2 Organisation
 
-Art. 14
-Session
-1
-Die Maturitätsprüfungen finden ein Mal jährlich im Verlaufe einer einzigen
-Session statt; die Daten werden durch das Departement festgelegt.
-2
-Für die Fächer, die vorzeitig abgeschlossen werden, wird das
-Prüfungsprogramm vom Departement genehmigt.
-3
-Die Prüfungen werden durch das Departement in den Berufsschulen
-durchgeführt.
+###### Art. 5 Organisation
 
-412.106
--6Art. 15
-Abschlussprüfung
-1
-Prüfungsfächer sind mindestens fünf Grundlagenfächer und zusätzlich
-mindestens ein Schwerpunktfach. Das Bundesamt kann die Prüfungsfächer in
-den Rahmenlehrplänen festlegen. Das Departement bestimmt die
-Schwerpunktfächer, welche geprüft werden, sofern in den Rahmenlehrplänen
-nichts bestimmt ist.
-2
-Die Fachnote in den Prüfungsfächern ist der Mittelwert aus dem
-Prüfungsergebnis und der Erfahrungsnote. Sie wird auf eine Dezimalstelle
-gerundet.
-3
-Die Fachnote in den Fächern ohne Abschlussprüfung ist die Erfahrungsnote.
-Die Erfahrungsnote ist der Durchschnitt aus den letzten zwei
-Semesterzeugnisnoten; sie wird auf eine Dezimalstelle gerundet.
-4
-Die Gesamtnote des Berufsmaturitätsabschlusses ist der Durchschnitt aus
-allen Fachnoten der Prüfungsfächer und der Fächer ohne Abschlussprüfung;
-sie wird auf eine Dezimalstelle gerundet.
-5
-Der Berufsmaturitätsabschluss ist bestanden wenn:
-a) die Gesamtnote mindestens 4.0 beträgt;
-b) höchstens zwei Fachnoten ungenügend sind;
-c) die Differenz der ungenügenden Fachnoten zur Note 4.0 gesamthaft den
-Wert 2.0 nicht übersteigt.
-6
-Ein
-eidgenössisches
-Berufsmaturitätszeugnis
-erhält,
-wer
-den
-Berufsmaturitätsabschluss bestanden hat und ein eidgenössisches
-Fähigkeitszeugnis besitzt.
-Art. 16
-Wiederholung der Prüfung
-1
-Wer nicht bestanden hat, kann den Berufsmaturitätsabschluss ein Mal
-wiederholen. Dabei werden nur jene Fächer geprüft, bei denen beim ersten
-Versuch eine ungenügende Fachnote erreicht wurde.
-2
-Die Noten der Maturitätsprüfung werden bei der Lehrabschlussprüfung nicht
-angerechnet.
-3
-In Prüfungsfächern gilt bei der Wiederholung der Mittelwert aus dem
-Prüfungsergebnis als Fachnote, ohne Berücksichtigung von Erfahrungsnoten.
-4
-An die Stelle ungenügender Erfahrungsnoten in Fächern, die nicht geprüft
-werden, tritt bei der Wiederholung eine Prüfung.
-5
-Wird zur Vorbereitung der Prüfungswiederholung der ordentliche
-Berufsmaturitätsunterricht besucht, so werden die neuen Zeugnisnoten als
-Erfahrungsnote für die Berechnung der Fachnote berücksichtigt.
-6
-In Fächern, in denen der Berufsmaturitätsabschluss nicht wiederholt werden
-muss, wird die Fachnote des ersten Abschlusses übernommen.
-7
-Auf Gesuch hin können alle Fächer wiederholt werden.
-Art. 17
-Schriftliche und mündliche Prüfung
-1
-Die schriftlichen Prüfungsaufgaben werden unter der Verantwortung des
-Departements durch die Berufsschulen bereitgestellt.
-2
-Die Korrektur und die Bewertung der Aufgaben werden durch einen
-schul-internen Examinator und durch einen externen Experten vorgenommen,
+<sup>1</sup> Der Berufsmaturitätsunterricht kann wie folgt besucht werden:
 
-412.106
--7die vom Departement ernannt werden.
-3
-Andere als halbe Zwischennoten sind nicht zulässig.
-4
-Die mündliche Prüfung wird durch eine Lehrkraft abgenommen, die durch
-einen vom Departement bestimmten Experten unterstützt wird. Sie erstellen
-einen Prüfungsbericht und erteilen die Note.
-5
-Wird in einem Fach schriftlich und mündlich geprüft, gilt als Prüfungsnote
-der Durchschnitt der beiden Noten.
-Art. 18
-Beschwerde
-1
-Im Falle von Überschreitungen gesetzlicher Vorschriften darf beim Staatsrat
-innert 30 Tagen nach Eingang des Prüfungsergebnisses nach den
-Formvorschriften des Gesetzes über das Verwaltungsverfahren und die
-Verwaltungsrechtspflege Beschwerde eingereicht werden.
-2
-Gegen die Semesternoten der Schule, die in das Ergebnis der
-Maturitätsprüfung einbezogen werden, darf innert 30 Tagen ab Erhalt des
-Zeugnisses nach den Formvorschriften des Gesetzes über das
-Verwaltungsverfahren und die Verwaltungsrechtspflege beim Departement
-Beschwerde geführt werden.
+- a) während der beruflichen Grundbildung, wenn mindestens sechs Semester für die Maturität parallel zur Grundbildung besucht werden;
+- b) vollzeitlich während mindestens zwei Semestern;
+- c) berufsbegleitend nach einer erfolgreich abgeschlossenen beruflichen Grundbildung.
 
-6. Abschnitt:
+<sup>2</sup> Die Eröffnung eines Bildungsgangs, der zur Berufsmaturität führt, hängt von einem Entscheid des Departements ab.
 
-Schlussbestimmungen
+<sup>3</sup> Solange die Lernenden den Berufsmaturitätsunterricht parallel zur beruflichen Grundbildung besuchen, sind sie von den allgemeinbildenden Fächern im obligatorischen Unterricht dispensiert. Wenn eine Lernende oder ein Lernender den Berufsmaturitätsunterricht nicht mehr besucht, gelten die Bestimmungen über den allgemeinbildenden Unterricht. Besondere Fälle werden in einer Weisung des Departements geregelt.
 
-Art. 19
-Inkrafttreten
-Das vorliegende Reglement wird im Amtsblatt veröffentlicht und tritt am
-1. August 1999 in Kraft.
-So angenommen im Staatsrat zu Sitten, den 30. Juni 1999.
-Der Präsident des Staatsrates: Jean-Jacques Rey-Bellet
-Der Staatskanzler: Henri v. Roten
-Titel und Änderungen
-R über die Organisation der
-Berufsmaturität vom 30. Juni 1999
-1
-Änderung vom 11. April 2001: n. W.: Art. 1,
-7
-a.: aufgehoben; n.: neu; n. W.: neuer Wortlaut
+# 3 Aufnahme - Promotion - Ausschluss
 
-Powered by TCPDF (www.tcpdf.org)
+###### Art. 6 Aufnahme in den Unterricht neben der beruflichen Grundbildung
 
-Veröffentlichung
-GS/VS 1999, 235
+<sup>1</sup> Damit Kandidaten in eine Berufsmaturitätsklasse parallel zur Berufslehre aufgenommen werden, müssen sie folgende Voraussetzungen kumulativ erfüllen. Sie:
 
-Inkrafftreten
-1.8.1999
+- a) haben die Schulpflicht erfüllt;
+- b) haben einen Lehrvertrag unterschrieben;
+- c) haben sich bei der betreffenden Schule in der vorgeschriebenen Form und innert der gegebenen Fristen angemeldet;
+- d) erfüllen die folgenden schulischen Voraussetzungen:
+  -  für Schüler, welche die dritte Klasse der Orientierungsschule absolviert haben, gilt: Diplom der Orientierungsschule sowie:
+  -  4 Niveaus I, davon 3 mit Note 4.0 oder höher, oder
+  -  3 Niveaus I, davon 2 mit Note 4.0 oder höher, und 1 Niveau II mit Note 4.5 oder höher, oder
+  -  2 Niveaus I mit Note 4.0 oder höher und 2 Niveaus II, davon eines mit Note 5.0 oder höher und das andere mit Note 4.5 oder höher, oder
+  -  1 Niveau I mit Note 4.0 oder höher und 3 Niveaus II, davon mindestens 2 mit Note 5.0 oder höher und das letzte mit Note 4.5 oder höher, oder
+  -  4 Niveaus II, davon mindestens 3 mit Note 5.0 oder höher und das letzte mit Note 4.5 oder höher,
+  -  Schülerinnen und Schüler, welche diese Anforderungen in den vier Niveaufächern oder in einem einzigen Niveau nicht erfüllen, können eine Prüfung in diesem Fach ablegen. Die Prüfung wird vom Departement organisiert;
+  -  für Schüler, die nach der zweiten Orientierungsschulklasse in die gymnasiale Ausbildung eingetreten sind, gilt:
+  -  erfolgreicher Abschluss des ersten Gymnasialjahres,
+  -  im Fall eines nicht bestandenen ersten Gymnasialjahres: die Jahresdurchschnitte in den Fächern Französisch, Deutsch und Mathematik entsprechen der Note 4.0 oder höher. Schüler, die diese Anforderungen nicht erfüllen, können in allen ungenügenden Fächern eine Prüfung ablegen. Die Prüfung wird vom Departement organisiert,
+  -  für Schüler, die den Ausweis der Schule für Berufsvorbereitung (SfB) im allgemeinen Bildungsgang erhalten haben, gilt: Schlussdurchschnitt von mindestens 4.8 in der ersten Gruppe und allgemeiner Durchschnitt von mindestens 4.5.
 
-GS/VS 2001, 195
+###### Art. 7 Aufnahme für qualifizierte Berufsleute
 
-1.5.2001
+<sup>1</sup> Damit sie in einer Berufsmaturitätsklasse für qualifizierte Berufsleute aufgenommen werden, müssen die Kandidaten folgende Voraussetzungen kumulativ erfüllen. Sie:
+
+- a) verfügen über ein EFZ;
+- b) haben die dritte Klasse der Orientierungsschule mit Diplom abgeschlossen und ausserdem 4 Niveaus I, davon 3 mit Note 4.0 oder höher, oder 3 Niveaus I, davon 2 mit Note 4.0 oder höher, und 1 Niveau II mit Note 4.5 oder höher erhalten oder erfüllen die Bestimmungen von Artikel 6 Absatz 2;
+- c) haben die vollständigen Bewerbungsunterlagen gemäss den Weisungen der Schule in den von den betreffenden Schulen vorgeschriebenen Fristen eingereicht.
+
+<sup>2</sup> Kandidaten, welche die Voraussetzungen nach Absatz 1 Buchstabe b nicht erfüllen, müssen eine Aufnahmeprüfung, die vom Departement festgelegt wird, ablegen. Die Schule kann eine Kandidatin oder einen Kandidaten ganz oder teilweise von der Aufnahmeprüfung befreien, wenn sie aufgrund der Bewerbungsunterlagen glaubt, dass diese oder dieser ein mindestens gleichwertiges Niveau aufweist.
+
+<sup>3</sup> Damit die Kandidaten in die Fachrichtung Wirtschaft und Dienstleistungen, Typ "Wirtschaft" der Berufsmaturität, aufgenommen werden, müssen sie ausserdem ein EFZ der erweiterten Ausbildung Kauffrau/Kaufmann haben oder ein gleichwertiges Niveau nachweisen. Die Schule kann eine Kandidatin oder einen Kandidaten ganz oder teilweise von der Aufnahmeprüfung befreien, wenn sie aufgrund der Bewerbungsunterlagen glaubt, dass diese oder dieser ein mindestens gleichwertiges Niveau aufweist.
+
+<sup>4</sup> Das Departement bietet Vorbereitungskurse für qualifizierte Berufsleute an.
+
+###### Art. 8 Zeugnis und Dispens vom Unterricht
+
+<sup>1</sup> Nach jedem Semester erhalten die Schülerinnen und Schüler ein Zeugnis, in dem die erbrachten Leistungen in den Unterrichtsfächern und allenfalls in der interdisziplinären Arbeit festgehalten werden.
+
+<sup>2</sup> Die Fachnoten im Semesterzeugnis werden auf ganze oder halbe Noten gerundet. Die Gesamtnote entspricht dem auf die erste Dezimalstelle gerundeten Durchschnitt aller berücksichtigten Noten.
+
+<sup>3</sup> Die Person, die in einem bestimmten Fach bereits über die verlangten Kenntnisse und Fähigkeiten verfügt, kann von der Schule vom entsprechenden Unterricht dispensiert werden. Im Semesterzeugnis wird der Vermerk "dispensiert" eingetragen.
+
+###### Art. 9 Promotion
+
+<sup>1</sup> Die Schülerinnen und Schüler werden ins folgende Semester befördert, wenn die folgenden Voraussetzungen erfüllt sind:
+
+- a) die Gesamtnote beträgt 4.0 oder mehr;
+- b) Höchstens zwei Noten sind unter 4.0;
+- c) die Summe der Abweichungen zwischen den Noten der ungenügenden Fächer und der Note 4.0 beträgt 2.0 oder weniger.
+
+<sup>2</sup> Die Note der interdisziplinären Arbeit wird für die Berechnung der Promotion ins folgende Semester nicht berücksichtigt.
+
+<sup>3</sup> Die Person, welche die Promotionsvoraussetzungen nicht erfüllt, wird:
+
+- a) provisorisch promoviert, wenn sie den Berufsmaturitätsunterricht neben der beruflichen Grundbildung besucht; wenn sie die Promotionsvoraussetzungen ein zweites Mal nicht erfüllt, wird sie vom Berufsmaturitätsunterricht neben der beruflichen Grundbildung ausgeschlossen;
+- b) für das laufende Jahr vom Berufsmaturitätsunterricht ausgeschlossen, wenn sie diesen nach der beruflichen Grundbildung besucht.
+
+<sup>4</sup> In den Maturitätsbildungsgängen nach der beruflichen Grundbildung darf ein Schuljahr nur einmal wiederholt werden. Ein Schuljahr, das nach der Ausstellung des Zeugnisses des 1. Semesters durch Fernbleiben vom Unterricht unterbrochen wird, zählt in diesem Sinn wie ein Schuljahr.
+
+# 4 Unterricht
+
+###### Art. 10 Aufbau
+
+<sup>1</sup> Der Berufsmaturitätsunterricht umfasst:
+
+- a) einen Grundlagenbereich;
+- b) einen Schwerpunktbereich;
+- c) einen Ergänzungsbereich.
+
+<sup>2</sup> Er umfasst auch Stunden für den Aufbau methodischer Kompetenzen des fächerübergreifenden Denkens und Problemlösens. Dieses interdisziplinäre Arbeiten ergibt eine Note, die sich aus den fächerübergreifenden Arbeiten im Rahmen der Fächer und einer interdisziplinären Projektarbeit zusammensetzt.
+
+###### Art. 11 Ziele, Inhalte und Formen
+
+<sup>1</sup> Die Fächer der verschiedenen Bereiche und ihre Ziele werden im eidgenössischen Rahmenlehrplan festgelegt.
+
+<sup>2</sup> Die Lehrpläne der anerkannten Bildungsgänge, die auf regionaler Ebene oder pro Schule verfasst und vom Departement genehmigt werden, ergänzen den eidgenössischen Rahmenlehrplan, dürfen aber von den Elementen, die dieser vorschreibt, nicht abweichen.
+
+<sup>3</sup> Im Grundlagenbereich sind die erste und die zweite Landessprache Französisch und Deutsch. Die erste Sprache, die sogenannte "Standardsprache", ist diejenige, die in der Region, in der sich die Schule befindet, gesprochen wird. Die dritte Sprache ist Englisch.
+
+<sup>4</sup> Die Schule organisiert die interdisziplinäre Arbeit in den Fächern und die interdisziplinäre Projektarbeit gemäss der Verordnung über die Berufsmaturität vom 24. Juni 2009 und den Angaben im eidgenössischen Rahmenlehrplan. Sie legt diese Organisation in ihrem Lehrplan fest.
+
+###### Art. 12 Schülerführung
+
+<sup>1</sup> Mit Ausnahme der Elemente, die streng vom Vorhandensein eines Lehrvertrags abhängen, unterstehen die Berufsmaturitätsschülerinnen und -schüler einschliesslich diejenigen der Bildungsgänge nach dem Erhalt des EFZ sinngemäss der Verordnung über den Betrieb der kantonalen Berufsfachschulen der Sekundarstufe II vom 18. September 2013 sowie den internen Weisungen jeder Schule.
+
+<sup>2</sup> Die internen Weisungen jeder Schule geben namentlich an, wie die Absenzen behandelt werden. Die Schule kann ein besonderes Absenzenreglement für die Maturitätsbildungsgänge nach der Berufslehre vorsehen.
+
+<sup>3</sup> Die eingeschriebenen Schülerinnen und Schüler sind verpflichtet, den Unterricht zu besuchen. In den vollzeitlichen oder berufsbegleitenden Studiengängen werden Schülerinnen und Schüler, die während mehr als 20 Prozent der Unterrichtszeit eines Fachs oder aller Stunden aller Fächer abwesend sind, für das laufende Jahr von der Ausbildung ausgeschlossen. Sonderfälle werden von der Schulleitung behandelt. Die Weisungen des Departements zu besonders talentierten Schülerinnen und Schülern in den Bereichen Sport und Kunst bleiben vorbehalten.
+
+# 5 Berufsmaturitätsprüfung
+
+###### Art. 13 Session
+
+<sup>1</sup> Die Schlussprüfung für die Berufsmaturität findet einmal pro Jahr in einer einzigen Session statt; die Termine werden vom Departement festgelegt.
+
+<sup>2</sup> Für die Fächer, für die eine vorzeitige Prüfung organisiert werden kann, wird das Programm vom Departement genehmigt. Höchstens drei Fächer können vorzeitig geprüft werden.
+
+<sup>3</sup> Die Prüfungen werden vom Departement in den Schulen organisiert; die Fachhochschulen werden in geeigneter Weise in die Vorbereitung miteinbezogen.
+
+<sup>4</sup> Die Prüfungssession wird von einer Chefexpertin oder einem Chefexperten, die oder der vom Departement ernannt wird, organisiert und geleitet; die Direktion der betreffenden Schule wirkt dabei mit.
+
+<sup>5</sup> Die Chefexpertin oder der Chefexperte sorgt namentlich dafür, dass die Prüfungsvorschriften im ganzen Kanton harmonisiert werden und die Bundesgesetzgebung einhalten.
+
+###### Art. 14 Berufsmaturitätsprüfung
+
+<sup>1</sup> Die Berufsmaturitätsprüfung umfasst das ganze Qualifikationsverfahren über die vertiefte Allgemeinbildung.
+
+<sup>2</sup> Die vier Fächer des Grundlagenbereichs und die beiden Fächer des Schwerpunktbereichs werden je in einer Schlussprüfung, die zum Qualifikationsverfahren gehört, beurteilt.
+
+<sup>3</sup> Die Person, welche die erforderlichen Kenntnisse und Fähigkeiten in einem bestimmten Fach bereits nachweisen kann, kann vom Departement von den entsprechenden Schlussprüfungen dispensiert werden. Der Vermerk "bestanden" wird im Berufsmaturitätszeugnis eingetragen.
+
+<sup>4</sup> Die Form und die Dauer der Schlussprüfungen sind im eidgenössischen Rahmenlehrplan festgehalten.
+
+<sup>5</sup> Die Themen der schriftlichen Prüfung werden gemäss den Richtlinien des Departements und unter der Verantwortung des von diesem ernannten Chefexperten vorbereitet.
+
+<sup>6</sup> Die Korrektur und die Bewertung der schriftlichen Prüfungen werden von einem schulinternen Experten und einem externen Experten, die vom Departement ernannt werden, sichergestellt.
+
+<sup>7</sup> Die mündliche Prüfung wird von einer Lehrperson, der ein vom Departement ernannter Experte zur Seite steht, beurteilt. Sie führen ein Protokoll und legen die Note fest.
+
+<sup>8</sup> Die Prüfungsnoten beim Qualifikationsverfahren werden nur in ganzen oder halben Noten ausgedrückt.
+
+###### Art. 15 Berechnung der Noten bei der Berufsmaturitätsprüfung
+
+<sup>1</sup> Die Methode für die Berechnung der Noten beim Qualifikationsverfahren, die namentlich die Schlussnoten der in einer Schlussprüfung beurteilten Fächer berücksichtigt, wird in Artikel 24 der Verordnung über die eidgenössische Berufsmaturität vom 24. Juni 2009 festgehalten.
+
+<sup>2</sup> Das Qualifikationsverfahren ist bestanden, wenn bei den Schlussnoten folgende Voraussetzungen erfüllt werden:
+
+- a) die Gesamtnote, welche die Schlussnoten der Fächer des Grundlagen-, des Schwerpunkt- und des Ergänzungsbereichs sowie die Schlussnote der interdisziplinären Arbeit berücksichtigt, beträgt 4.0 oder mehr;
+- b) höchstens zwei Schlussnoten sind unter 4.0;
+- c) die Summe der Abweichungen zwischen den Noten der ungenügenden Fächer und der Note 4.0 beträgt 2.0 oder weniger.
+
+<sup>3</sup> Die Schülerin oder der Schüler, die oder der das Qualifikationsverfahren erfolgreich abgeschlossen hat und über ein eidgenössisches Fähigkeitszeugnis verfügt, erhält ein eidgenössisches Berufsmaturitätszeugnis.
+
+###### Art. 16 Wiederholung
+
+<sup>1</sup> Wer die Berufsmaturitätsprüfung nicht besteht, kann sie bei einer nächsten Session noch einmal ablegen.
+
+<sup>2</sup> In diesem Fall werden nur die Fächer, in denen die Kandidatin oder der Kandidat beim ersten Qualifikationsverfahren eine ungenügende Note erhielt, erneut geprüft.
+
+<sup>3</sup> Für die Fächer des Grundlagen- und des Schwerpunktbereichs zählt beieiner Wiederholung die Prüfungsnote ohne Berücksichtigung der bisherigen Erfahrungsnote.
+
+<sup>4</sup> Für die Fächer des Ergänzungsbereichs ist bei der Wiederholung eine Prüfung zu absolvieren. Es zählt nur die Prüfungsnote.
+
+<sup>5</sup> Ist die Note der interdisziplinären Arbeit ungenügend, so gelten für die Wiederholung folgende Regeln:
+
+- a) die interdisziplinäre Projektarbeit muss überarbeitet werden, wenn sie als ungenügend beurteilt wird;
+- b) die interdisziplinäre Arbeit muss mündlich geprüft werden, wenn die Schulnote ungenügend ist;
+- c) die Schulnote wird berücksichtigt, wenn sie genügend ist.
+
+<sup>6</sup> Besucht eine Person den Unterricht in einem ungenügenden Fach während mindestens zwei Semestern, so werden nur die neuen Zeugnisnoten als Schulnoten betrachtet und bei der Berechnung der Schlussnoten in den betreffenden Fächern berücksichtigt.
+
+<sup>7</sup> Wer erneut den Unterricht besuchen will, muss sich in den Fristen, die von der Schule vorgeschrieben werden, einschreiben. Verlässt eine repetierende Schülerin oder ein repetierender Schüler nach dem ersten Semesterzeugnis die Schule, so wird auch ihre oder seine Anmeldung zur Prüfungssession des laufenden Schuljahrs annulliert, und sie oder er darf den Unterricht nicht erneut besuchen.
+
+<sup>8</sup> In den mit Erfolg abgeschlossenen Fächern bleibt die einmal erhaltene Fachnote gültig.
+
+###### Art. 17 Beschwerde
+
+<sup>1</sup> Gegen die Semesternoten der Schule, die für die Berufsmaturitätsprüfung übernommen werden, kann innert dreissig Tagen nach Abgabe des Zeugnisses beim Departement Beschwerde eingereicht werden. Der Entscheid des Vorstehers des Departements ist definitiv im Sinne von Artikel 74 EGBBG.
+
+<sup>2</sup> Die Entscheide des Departements betreffend den Erhalt der Berufsmaturität können mittels Beschwerde an den Staatsrat innert dreissig Tagen nach Eingang der Ergebnisse angefochten werden.
+
+<sup>3</sup> Der Beschwerdeablauf wird im Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976 (VVRG) geregelt.
+
+# 6 Schlussbestimmungen
+
+###### Art. 18 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Reglement über die Organisation der Berufsmaturität vom 30. Juni 1999 wird aufgehoben.
+
+###### Art. 19 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und tritt am 1. September 2014 in Kraft.
+
+CSW BO/Abl. 38/2014
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 10.09.2014 | 01.09.2014 | Erlass | Erstfassung | BO/Abl. 38/2014 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 10.09.2014 | 01.09.2014 | Erstfassung | BO/Abl. 38/2014 |

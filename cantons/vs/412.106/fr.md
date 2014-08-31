@@ -1,433 +1,271 @@
 ---
 jurisdiction: "VS"
 number: "412.106"
-title: "Reglement über die Organisation der Berufsmaturität"
+title: "Verordnung über die Organisation der Berufsmaturität"
 lang: "fr"
-version: "2001-05-01"
-source: "https://www.lexfind.ch/tolv/95579/fr"
+version: "2014-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.106/versions/1253/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18897"
-format: "pdf"
+format: "lexwork"
 ---
 
 412.106
--1-
 
-Règlement
-sur l'organisation de la maturité professionnelle
-du 30 juin 1999
+Ordonnance<br>sur l'organisation de la maturité professionnelle
+
+du 10.09.2014 (état 01.09.2014)
+
 Le Conseil d'Etat du canton du Valais
-vu les articles 27 et 29 de la loi fédérale sur la formation professionnelle du 19
-avril 1978;
-vu les articles 25 et 27 de l'ordonnance fédérale sur la formation
-professionnelle du 7 novembre 1979;
-vu les dispositions de l'ordonnance fédérale sur la maturité professionnelle du
-30 novembre 1998;
-vu l'article 64 de la loi du 4 novembre 1964 concernant l'exécution de la loi
-fédérale du 19 avril 1978 sur la formation professionnelle;
-vu les articles 18 à 21 du règlement d'exécution du 20 février 1985 de la loi du
-14 novembre 1984 concernant l'exécution de la loi fédérale du 19 avril 1978
-sur la formation professionnelle,
-sur la proposition du Département de l'éducation, de la culture et du sport,
-décide :
 
-Section 1:
-Art. 1
+vu les articles 17, 25, 39, 41 et 71 de la loi fédérale sur la formation professionnelle du 13 décembre 2002;
 
-1
+vu les articles 22 et 46 de l'ordonnance fédérale sur la formation professionnelle du 19 novembre 2003;
 
-Dispositions générales
-Buts
+vu les dispositions de l'ordonnance sur la maturité professionnelle fédérale du 24 juin 2009;
 
-1
+vu le plan d'études cadre pour la maturité professionnelle du 18 décembre 2012;
 
-La maturité professionnelle se compose d'une formation professionnelle de
-base et d'une formation approfondie en culture générale. Elle vise à augmenter
-les compétences professionnelles, personnelles et sociales des titulaires et à
-promouvoir leur mobilité et leur flexibilité professionnelles et personnelles.
-2
-La maturité professionnelle est la voie privilégiée permettant d'accéder sans
-examen aux hautes écoles spécialisées (HES) reconnues par la Confédération.
-3
-La maturité professionnelle peut être obtenue dans une des orientations
-suivantes:
-a) technique
-b) commerciale
-c) artisanale
-d) artistique
-Art. 2
-Définition
-1
-La maturité professionnelle est un titre délivré par le Département de
-l'éducation, de la culture et du sport (ci-après Département). Il est reconnu par
-la Confédération.
-2
-La maturité professionnelle atteste notamment l'aptitude des titulaires à
-suivre des études dans une haute école spécialisée; elle facilite la
-fréquentation d'une école supérieure et la formation continue dans la
-profession apprise.
+vu les articles 75 et 76 de la loi d'application de la loi fédérale sur la formation professionnelle du 13 juin 2008 (LAFPr);
 
-412.106
--2Les titulaires de la maturité professionnelle remplissent les conditions
-nécessaires à l'exercice d'une activité complexe posant des exigences élevées,
-dans laquelle ils seront en mesure d'assumer leur responsabilité à l'égard de
-soi, des autres, de la société et de l'environnement et sauront contribuer à
-améliorer la compétitivité de l'économie suisse.
-3
+sur la proposition du Département de la formation et de la sécurité,
 
-Art. 3
-Organes de consultation
-1
-Le Département désigne une commission cantonale de maturité
-professionnelle comprenant 9 à 15 membres. Elle est composée de
-représentants:
-- des directeurs des écoles professionnelles,
-- des directeurs des écoles professionnelles supérieures,
-- des offices d'orientation scolaire et professionnelle,
-- des milieux économiques et
-- du Service de la formation professionnelle.
-2
-Elle est présidée par le chef du Service de la formation professionnelle.
-3
-La Commission est chargée de donner au Département des avis concernant
-l'organisation de la maturité professionnelle et en particulier sur la définition
-des plans d'étude-cadre.
-4
-Elle s'organise en sous-commissions pour chacune des orientations de
-maturité professionnelle et peut faire appel à d'autres membres.
+ordonne:
 
-Section 2:
+# 1 Dispositions générales
 
-Organisation, écolage
+###### Art. 1 Définition et buts
 
-Art. 4
-Organisation
-1
-La maturité professionnelle peut être préparée:
-a) pendant la formation professionnelle de base dans les écoles
-professionnelles supérieures (EPS) fréquentées, parallèlement à
-l'apprentissage dont l'enseignement peut être organisé selon deux modèles;
-elle peut:
-aa) être intégrée à l'enseignement obligatoire (modèle homogène),
-bb) compléter l'enseignement obligatoire (modèle additif),
-b) après la formation professionnelle de base, dans le cadre de filières de
-formation à plein temps ou à temps partiel.
-2
-Selon les modèles homogène et additif, les cours de maturité professionnelle
-sont organisés, en principe, pendant la période d'apprentissage.
-3
-La durée de l'enseignement obligatoire et celle de l'enseignement dispensé
-dans les classes de maturité selon le modèle homogène ou additif ne peuvent
-dépasser deux jours par semaine au total, à raison de neuf périodes au plus par
-jour.
-4
-Pour les professionnels qualifiés (titulaires d'un CFC), les cours sont
-organisés à plein temps, pendant deux semestres.
-5
-Les élèves qui se préparent à la maturité professionnelle selon les modèles
-homogène ou additif sont dispensés des branches de culture générale dans le
-cadre de l'enseignement obligatoire et de l'examen de fin d'apprentissage.
+<sup>1</sup> La maturité professionnelle se compose d'une formation professionnelle initiale sanctionnée par un certificat fédéral de capacité (ci-après: CFC) et d'une formation générale approfondie. Elle favorise l'apprentissage autonome, l'ouverture à l'acquisition de nouveaux savoirs et à la création de liens entre le savoir acquis et les expériences générales et professionnelles. Elle vise, ainsi, à augmenter les compétences professionnelles, personnelles et sociales des titulaires et à promouvoir leur mobilité et leur flexibilité.
 
-412.106
--3Art. 5
-Ecolage
-1
-Les cours dispensés aux apprentis selon le modèle homogène ou additif sont
-gratuits.
-2
-Les professionnels qualifiés, porteurs d'un CFC, qui suivent les cours de la
-maturité professionnelle, s'acquittent d'un écolage annuel fixé par le
-Département.
+<sup>2</sup> Les titulaires de la maturité professionnelle remplissent les conditions nécessaires à l'exercice d'une activité complexe posant des exigences élevées, dans laquelle ils seront en mesure d'assumer leur responsabilité à l'égard de soi, des autres, de la société et de l'environnement.
 
-Section 3:
+<sup>3</sup> Les titulaires de la maturité professionnelle sont, en particulier, aptes à entreprendre des études dans une haute école spécialisée et, ce faisant, à se préparer à assumer des tâches exigeantes dans l'économie et la société.
 
-Admission, promotion, exclusion
+<sup>4</sup> Le certificat fédéral de maturité professionnelle est un titre délivré au terme d'une formation dont la filière a été autorisée par le département concerné au sein de l'Etat du Valais (ci-après: le département) et qui a fait l'objet d'une reconnaissance par la Confédération.
 
-Art. 6
-Admission selon les modèles homogène ou additif sans examen
-1
-Pour être admis dans une classe de maturité professionnelle selon les
-modèles homogène ou additif, les candidats doivent remplir les conditions
-ci-après:
-- être libéré de la scolarité obligatoire,
-- avoir signé un contrat d'apprentissage,
-- remplir les conditions scolaires suivantes:
-Après la deuxième année du cycle d'orientation
-2
-Section secondaire
-- moyenne du premier groupe de 4,0 sans note insuffisante
-- moyenne générale de 4,0
-3
-Classe intégrée (élève ayant suivi au moins deux niveaux I)
-- note de 4,0 dans les deux niveaux I
-- note de 5,0 dans le niveau II
-- moyenne générale de 4,0
-Après la troisième ou la quatrième année du cycle d'orientation
-4
-Section secondaire :
-- moyenne du premier groupe de 4,0 sans note insuffisante
-- moyenne générale de 4,0
-5
-Classe d'orientation (élève ayant suivi au moins deux niveaux I) :
-- note de 4,0 dans les deux niveaux I
-- note de 5,0 dans le niveau II
-- moyenne générale de 4,0
-6
-Section générale :
-- moyenne du premier groupe de 5,0 sans note insuffisante
-- moyenne générale de 4,0
-7
-Classe d'orientation (élève ayant suivi un niveau I et deux niveaux II) :
-- note de 4,0 dans le niveau I
-- note de 5,0 dans les deux niveaux II
-- moyenne générale de 4,0
-8
-Classe d'orientation (élève ayant suivi trois niveaux II) :
-- note de 5,0 dans chaque niveau II
-- moyenne générale de 4,0
-Art. 7 1
-1
+###### Art. 2 Orientations de la maturité professionnelle
 
-Admission selon les modèles homogène et additif avec examen
+<sup>1</sup> L'enseignement menant à la maturité professionnelle tient compte des exigences spécifiques requises pour entamer avec succès des études dans un domaine apparenté d'une haute école spécialisée.
 
-Pour les élèves qui ne remplissent pas les conditions ci-devant, l'admission
-est subordonnée à la réussite d'un examen écrit dans les trois branches
-suivantes:
-- français,
+<sup>2</sup> Les différentes orientations de la maturité professionnelle sont présentées de manière détaillée dans le plan d'études cadre fédéral.
 
-412.106
--4- allemand,
-- mathématiques.
-2
-Les écoles professionnelles peuvent introduire une quatrième branche.
-3
-L'examen est réussi lorsque la moyenne de toutes les notes de branches est
-d'au moins 4,0 et qu'il n'y a pas plus d'une note insuffisante. La moyenne est
-arrondie à une décimale près.
-4
-Les écoles professionnelles sont compétentes pour organiser les examens
-d'admission.
-5
-L'élève de l'école cantonale d'art qui ne remplit pas les conditions ci-devant
-peut être admis provisoirement. Son admission définitive est subordonnée à la
-réussite d'un examen écrit de français, d'allemand et de mathématique, subi au
-terme du premier semestre.
-Art. 8
-Admission pour professionnels qualifiés
-1
-Pour être admis dans une classe de maturité professionnelle pour
-professionnels qualifiés (titulaires d'un CFC), les candidats doivent remplir les
-conditions ci-après:
-1. Etre titulaire d'un certificat fédéral de capacité (CFC)
-2. Présenter un dossier de candidature comprenant:
-- une photocopie du CFC et des notes obtenues (pour ceux qui
-accomplissent leur dernière année d'apprentissage, une photocopie des
-notes des deux derniers semestres d'apprentissage),
-- une photocopie des notes obtenues en dernière année du cycle
-d'orientation, cas échéant d'autres écoles.
-3. Se présenter à un test d'admission dans deux branches au moins.
-4. Pour l'admission à la maturité professionnelle commerciale, la commission
-peut décider des conditions d'admission plus exigeantes.
-2
-L'admission sera décidée par la direction de l'école sur la base d'une
-évaluation globale de ces éléments.
-Art. 9
-Bulletin de notes
-A la fin de chaque semestre, l'élève reçoit un bulletin de notes dans lequel est
-consignée l'appréciation des prestations dans chacune des branches suivies.
-Art. 10
-Promotion
-1
-L'élève est admis dans le semestre suivant, si les conditions ci-après sont
-réunies:
-a) la moyenne des notes de branches est de 4,0 au minimum,
-b) pas plus de deux notes de branches sont insuffisantes,
-c) la somme des écarts entre les notes de branches insuffisantes et la note de
-4,0 est inférieure ou égale à 2,0.
-2
-L'élève qui ne remplit pas les conditions fixées à l'alinéa 1 est promu
-provisoirement; il ne peut être promu qu'une seule fois au cours de sa
-formation.
-3
-Le résultat s'obtient en prenant la moyenne de toutes les notes de branches,
-arrondie à une décimale près.
+###### Art. 3 Organes de consultation
 
-412.106
--5La direction de l'école peut accorder la promotion lorsque, pour cause de
-maladie ou de circonstances indépendantes de la volonté de l'élève, les
-résultats ne répondraient pas à une des conditions de promotion ci-devant.
-Cette décision doit être dûment motivée.
-4
+<sup>1</sup> Le département désigne une commission cantonale de maturité professionnelle comprenant 7 à 13 membres. Elle est composée de représentants:
 
-Art. 11
-Exception
-L'article 10 est également applicable à la maturité professionnelle pour les
-professionnels qualifiés (titulaires d'un CFC). Toutefois, l'élève qui n'a pas
-obtenu une moyenne de 3,5 au premier semestre est exclu de la maturité
-professionnelle après un entretien avec la direction de l'école.
+- a) des directions des écoles concernées;
+- b) des hautes écoles spécialisées;
+- c) du Service de la formation professionnelle et du Service de l'enseignement.
 
-Section 4:
+<sup>2</sup> Elle est présidée par le chef du Service de la formation professionnelle ou son délégué.
 
-Enseignement
+<sup>3</sup> La Commission est chargée de donner au département des avis concernant l'organisation et le développement de la maturité professionnelle.
 
-Art. 12
-But
-1
-L'enseignement comprend:
-a) les branches fondamentales,
-b) les branches spécifiques,
-c) les branches complémentaires.
-2
-Les branches fondamentales sont les mêmes pour toutes les orientations de la
-maturité professionnelle.
-3
-Les branches spécifiques caractérisent les orientations.
-4
-Les branches complémentaires donnent à l'élève une liberté de choix
-adéquat. Elles offrent par ailleurs la possibilité d'organiser l'enseignement de
-manière interdisciplinaire.
-5
-Les branches fondamentales et les branches spécifiques ont un caractère
-obligatoire. L'élève doit, en outre, suivre au moins une branche
-complémentaire.
-Art. 13
-Comportement
-A l'exception des conditions d'admission, de fréquentation et de promotion
-définies par le présent règlement, les élèves sont soumis au règlement général
-régissant l'école dans laquelle ils sont en formation.
+<sup>4</sup> Elle peut faire appel à d'autres membres et créer, au besoin, des groupes de travail.
 
-Section 5:
+###### Art. 4 Egalité des sexes
 
-Examen final, organisation, recours
+<sup>1</sup> Dans la présente ordonnance, toute désignation de personne, de statut, de fonction vise indifféremment l'homme ou la femme.
 
-Art. 14
-Session
-1
-L'examen final de maturité professionnelle a lieu une fois par année, lors
-d'une session unique; les dates sont arrêtées par le Département.
-2
-Pour les branches pouvant faire l'objet d'un examen avant terme, le
-programme sera approuvé par le Département.
-3
-Les examens sont organisés dans les écoles professionnelles par le
-Département.
-Art. 15
-Examen final
-1
-L'examen porte sur au moins cinq branches fondamentales et au moins une
-branche spécifique. L'Office fédéral peut définir les branches d'examen dans
-les programmes-cadres d'enseignement. Le Département décide des branches
+# 2 Organisation
 
-412.106
--6spécifiques soumises à examen, pour autant que le programme-cadre
-d'enseignement n'en dispose pas autrement.
-2
-Dans les branches soumises à l'examen, la note de branche correspond à la
-moyenne de la note d'examen et de la note d'école. Elle est arrondie à la
-première décimale.
-3
-Pour les branches qui ne font pas l'objet d'un examen, la note d'école tient
-lieu de note de branche. La note d'école correspond à la moyenne des notes
-des deux derniers bulletins semestriels; elle est arrondie à la première
-décimale.
-4
-La note globale de l'examen de maturité professionnelle est égale à la
-moyenne arithmétique de toutes les notes de branches d'examen et des notes
-des branches non soumises à l'examen; elle est arrondie à la première
-décimale.
-5
-L'examen de maturité professionnelle est réussi lorsque:
-a) la note globale est de 4,0 au minimum,
-b) pas plus de deux notes de branches sont insuffisantes,
-c) la somme des écarts entre les notes de branches insuffisantes et la note 4,0
-est inférieure ou égale à 2,0.
-6
-L'élève qui a subi avec succès l'examen de maturité professionnelle et qui
-possède un certificat fédéral de capacité reçoit un certificat fédéral de maturité
-professionnelle.
-Art. 16
-Répétition de l'examen
-1
-L'élève qui a échoué à l'examen de maturité professionnelle peut le repasser
-une fois. En pareil cas, seules les branches dans lesquelles il avait obtenu une
-note insuffisante lors du premier essai font l'objet d'un examen.
-2
-Les notes de l'examen final de maturité professionnelle ne comptent pas pour
-l'examen de fin d'apprentissage.
-3
-Dans les branches soumises à l'examen qui doivent être repassées, la note de
-branche correspond à la note d'examen, sans la note d'école.
-4
-Dans les branches non soumises à l'examen qui doivent être repassées, la
-note d'école est remplacée par un examen.
-5
-Si l'élève se prépare à l'examen en suivant l'enseignement régulier menant à
-la maturité professionnelle, les nouvelles notes du bulletin sont considérées
-comme notes d'école pour le calcul de la note de branche à l'examen.
-6
-Dans les branches qui ne doivent pas être repassées, la note de branche
-obtenue lors du premier essai reste acquise.
-7
-Sur demande, l'examen peut être repassé dans toutes les branches.
-Art. 17
-Examen écrit et oral
-1
-Les thèmes de l'examen écrit sont préparés par les écoles concernées, sous la
-responsabilité du Département.
-2
-La correction et la notation des épreuves sont assurées par un examinateur
-interne à l'école et un expert extérieur, désignés par le Département.
-3
-Hormis les demi-notes, les notes intermédiaires ne sont pas admises.
+###### Art. 5 Organisation
 
-412.106
--7L'examen oral est évalué par un enseignant assisté d'un expert désigné par le
-Département. Ils tiennent un procès-verbal et attribuent la note.
-5
-Dans le cas où une branche fait l'objet d'un examen écrit et oral, la moyenne
-des deux notes détermine la note de l'examen.
-4
+<sup>1</sup> L'enseignement menant à la maturité professionnelle peut être suivi:
 
-Art. 18
-Recours
-1
-En cas de violation des dispositions légales, un recours peut être interjeté
-auprès du Conseil d'Etat dans les trente jours dès l'avis communiquant les
-résultats de l'examen et dans les formes prévues par la loi sur la procédure et
-la juridiction administratives.
-2
-Les notes semestrielles de l'école, reprises pour l'examen de maturité
-professionnelle, sont susceptibles de recours auprès du Département de
-l'éducation, de la culture et du sport dans les trente jours dès réception du
-bulletin et dans les formes prévues par la loi sur la procédure et la juridiction
-administratives.
+- a) pendant la formation professionnelle initiale, si au moins six semestres relatifs à la maturité sont suivis en parallèle à la formation initiale;
+- b) à temps complet, sur un minimum de deux semestres;
+- c) en cours d'emploi, dans le prolongement d'une formation professionnelle initiale terminée avec succès.
 
-Section 6:
+<sup>2</sup> L'ouverture d'une filière d'enseignement menant à la maturité professionnelle dépend d'une décision du département.
 
-Dispositions finales
+<sup>3</sup> Tant qu'ils suivent l'enseignement de la maturité professionnelle en parallèle à la formation professionnelle initiale, les élèves sont dispensés des branches de culture générale dans le cadre de l'enseignement obligatoire. Lorsqu'un élève ne suit plus les cours de la maturité professionnelle, les dispositions relatives à l'enseignement de la culture générale sont applicables. Les cas particuliers sont réglés par une directive du département.
 
-Art. 19
-Entrée en vigueur
-Le présent règlement sera publié au Bulletin officiel et entre en vigueur le
-1er août 1999.
-Ainsi adopté en séance du Conseil d'Etat, à Sion, le 30 juin 1999.
-Le président du Conseil d'Etat: Jean-Jacques Rey-Bellet
-Le chancelier d'Etat: Henri v. Roten
-Intitulé et modifications
-R sur l'organisation de la maturité
-professionnelle du 30 juin 1999
-1
-modification du 11 avril 2001: n.t.: art. 1, 7
-a.: abrogé, n.: nouveau, n.t.: nouvelle teneur
+# 3 Admission - Promotion - Exclusion
 
-Powered by TCPDF (www.tcpdf.org)
+###### Art. 6 Admission à l'enseignement suivi pendant la formation professionnelle initiale
 
-Publication
-RO/VS 1999, 227
+<sup>1</sup> Pour être admis dans une classe de maturité professionnelle en parallèle à l'apprentissage, les candidats doivent remplir les conditions cumulatives suivantes:
 
-Entrée en
-vigueur
-1.8.1999
+- a) être libéré de la scolarité obligatoire;
+- b) avoir signé un contrat d'apprentissage;
+- c) s'être inscrit auprès de l'école concernée, sous la forme prescrite par celle-ci et dans les délais impartis;
+- d) remplir les conditions scolaires suivantes:
+  -  pour les élèves qui ont terminé la troisième année du cycle d'orientation: avoir obtenu le diplôme du cycle d'orientation et, de plus:
+  -  4 niveaux I, dont 3 supérieurs ou égaux à 4,
+  -  3 niveaux I, dont 2 supérieurs ou égaux à 4.0, et 1 niveau II supérieur ou égal à 4.5,
+  -  2 niveaux I supérieurs ou égaux à 4.0 et 2 niveaux II, dont un au moins est supérieur ou égal à 5.0 et l'autre est supérieur ou égal à 4.5,
+  -  1 niveau I supérieur ou égal à 4.0 et 3 niveaux II, dont 2 au moins sont supérieurs ou égaux à 5.0 et le dernier est supérieur ou égal à 4.5,
+  -  4 niveaux II, dont 3 au moins sont supérieurs ou égaux à 5.0 et le dernier est supérieur ou égal à 4.5,
+  -  Les élèves qui ne satisfont pas à ces exigences dans une des quatre branches à niveaux, respectivement dans un seul niveau, peuvent se présenter à un examen dans cette discipline. Cet examen est organisé par le département;
+  -  pour les élèves qui ont rejoint la voie gymnasiale au terme de leur deuxième année de cycle d'orientation:
+  -  avoir terminé la 1<sup>re</sup> année de collège avec succès,
+  -  en cas d'échec en 1<sup>re</sup> année de collège, chacune des branches français, allemand et mathématiques présente une moyenne annuelle supérieure ou égale à 4.0. Les élèves qui ne remplissent pas cette exigence peuvent se présenter à un examen dans toutes les branches insuffisantes. Cet examen est organisé par le département;
+  -  pour les élèves qui ont obtenu le certificat de l'école préprofessionnelle (EPP) en voie générale: moyenne finale d'au moins 4.8 dans le premier groupe et moyenne générale d'au moins 4.5.
 
-RO/VS 2001, 191
+###### Art. 7 Admission pour professionnels qualifiés
 
-1.5.2001
+<sup>1</sup> Pour être admis dans une classe de maturité professionnelle pour professionnels qualifiés, les candidats doivent remplir les conditions cumulatives suivantes:
+
+- a) être titulaire d'un CFC;
+- b) avoir obtenu le diplôme du cycle d'orientation et, de plus: 4 niveaux I, dont 3 supérieurs ou égaux à 4; ou 3 niveaux I, dont 2 supérieurs ou égaux à 4.0, et 1 niveau II supérieur ou égal à 4.5 ou remplir les conditions prévues à l'article 6 alinéa 2;
+- c) présenter, dans les délais impartis par les écoles concernées, un dossier de candidature complet selon les directives de l'école.
+
+<sup>2</sup> Les candidats qui ne remplissent pas les conditions de l'alinéa 1 lettre b doivent se présenter à un examen d'admission fixé par le département. L'école peut dispenser un candidat de tout ou partie de l'examen d'admission si elle estime, sur la base du dossier de candidature, que ce dernier peut attester d'un niveau au moins équivalent.
+
+<sup>3</sup> Pour être admis dans l'orientation Economie et services, Type "économie" de la maturité professionnelle, les candidats doivent, de plus, être titulaires d'un CFC de la formation élargie d'employé-e de commerce ou justifier d'un niveau équivalent. L'école peut dispenser un candidat de tout ou partie de l'examen d'admission si elle estime, sur la base du dossier de candidature, que ce dernier peut attester d'un niveau au moins équivalent.
+
+<sup>4</sup> Le département propose des cours préparatoires pour les professionnels qualifiés.
+
+###### Art. 8 Bulletin de notes et dispense de l'enseignement
+
+<sup>1</sup> A la fin de chaque semestre, l'élève reçoit un bulletin de notes dans lequel l'école consigne les prestations fournies dans les branches enseignées et, le cas échéant, dans le travail interdisciplinaire.
+
+<sup>2</sup> Les notes de branche figurant au bulletin semestriel sont arrondies à des notes entières ou à des demi-notes. La note globale correspond à la moyenne, arrondie à la première décimale, de toutes les notes prises en compte.
+
+<sup>3</sup> La personne qui dispose des connaissances et des aptitudes requises dans une branche donnée peut être dispensé de l'enseignement correspondant par l'école. La mention "dispensé" est inscrite dans le bulletin semestriel.
+
+###### Art. 9 Promotion
+
+<sup>1</sup> L'élève est promu au semestre suivant, si toutes les conditions ci-après sont réunies:
+
+- a) la note globale est égale ou supérieure à 4.0;
+- b) deux notes au maximum sont inférieures à 4.0;
+- c) la somme des écarts entre les notes de branches insuffisantes et la note de 4.0 est inférieure ou égale à 2.0.
+
+<sup>2</sup> La note du travail interdisciplinaire n'entre pas dans le calcul de la promotion d'un semestre à l'autre.
+
+<sup>3</sup> La personne qui ne remplit pas les conditions de promotion est:
+
+- a) promue provisoirement si l'enseignement menant à la maturité professionnelle est suivi pendant la formation professionnelle initiale; si elle ne remplit pas une seconde fois les conditions de promotion, elle est exclue de l'enseignement menant à la maturité professionnelle en parallèle à l'apprentissage;
+- b) exclue, pour l'année en cours, de l'enseignement menant à la maturité professionnelle si celui-ci est suivi après la formation professionnelle initiale.
+
+<sup>4</sup> Dans les filières de maturité après la formation professionnelle initiale, l'année d'enseignement ne peut être répétée qu'une fois. Une année scolaire interrompue par un abandon des cours après l'établissement du bulletin de notes du 1<sup>er</sup> semestre vaut, dans ce sens, comme une année d'enseignement.
+
+# 4 Enseignement
+
+###### Art. 10 Structure
+
+<sup>1</sup> L'enseignement menant à la maturité professionnelle comprend:
+
+- a) un domaine fondamental;
+- b) un domaine spécifique;
+- c) un domaine complémentaire.
+
+<sup>2</sup> Il comprend également des heures consacrées au développement de compétences méthodologiques d'approche interdisciplinaire et de résolution de problèmes. Ce travail interdisciplinaire donne lieu à une note finale qui se compose des travaux à caractère interdisciplinaire réalisés dans le cadre des branches ainsi que d'un travail interdisciplinaire centré sur un projet.
+
+###### Art. 11 Objectifs, contenus et forme
+
+<sup>1</sup> Les branches des différents domaines ainsi que leurs objectifs et contenus sont définis par le plan d'études cadre fédéral.
+
+<sup>2</sup> Les plans d'études des filières de formation reconnues rédigés au niveau régional et/ou par établissement et avalisés par le département complètent le plan d'étude cadre fédéral mais ne peuvent déroger aux éléments édictés par ce dernier.
+
+<sup>3</sup> Dans le domaine fondamental, la première et la deuxième langue nationale sont le français et l'allemand. La première langue, dite "langue standard", est celle parlée dans la région où se situe l'école. La troisième langue est l'anglais.
+
+<sup>4</sup> L'école organise le travail interdisciplinaire dans les branches et le travail interdisciplinaire centré sur un projet conformément à l'ordonnance sur la maturité professionnelle fédérale du 24 juin 2009 et aux indications du plan d'études cadre fédéral. Elle précise cette organisation dans son plan d'études.
+
+###### Art. 12 Conduite des élèves
+
+<sup>1</sup> A l'exception des éléments dépendant strictement de l'existence d'un contrat d'apprentissage, les élèves de maturité professionnelle, y compris ceux des filières après obtention du CFC, sont soumis, par analogie, à l'ordonnance concernant le fonctionnement des écoles cantonales du secondaire du deuxième degré professionnel du 18 septembre 2013 ainsi qu'aux directives internes propres à chaque école.
+
+<sup>2</sup> Les directives internes propres à chaque école indiquent, notamment, la manière de traiter les absences. L'école peut prévoir un règlement spécifique des absences pour les filières de maturité après l'apprentissage.
+
+<sup>3</sup> L'élève inscrit a l'obligation de suivre les cours. Dans les filières à temps complet ou en emploi, l'élève qui, au cours d'un semestre, est absent durant plus de 20 pour cent du temps d'enseignement d'une branche ou de l'ensemble des heures effectives toutes branches confondues, sera exclu de la formation pour l'année en cours. Les cas particuliers sont traités par la direction de l'établissement. Demeurent réservées les directives du département relatives aux élèves particulièrement talentueux dans les domaines du sport ou des arts.
+
+# 5 Examen de maturité professionnelle
+
+###### Art. 13 Session
+
+<sup>1</sup> L'examen final de maturité professionnelle a lieu une fois par année, lors d'une session unique; les dates sont arrêtées par le département.
+
+<sup>2</sup> Pour les branches pouvant faire l'objet d'un examen avant terme, le programme est approuvé par le département. Trois branches au maximum peuvent faire l'objet d'un examen avant terme.
+
+<sup>3</sup> Les examens sont organisés dans les écoles par le département, en associant de manière appropriée les hautes écoles spécialisées à leur préparation.
+
+<sup>4</sup> L'organisation et la conduite de la session d'examen est placée sous la direction d'un chef-expert désigné par le département, en collaboration avec la direction de l'école concernée.
+
+<sup>5</sup> Le chef-expert veille notamment à ce que les prescriptions d'examen soient harmonisées dans l'ensemble du canton et respectent la législation fédérale.
+
+###### Art. 14 Examen de maturité professionnelle
+
+<sup>1</sup> L'examen de maturité professionnelle englobe toute la procédure de qualification portant sur la formation générale approfondie.
+
+<sup>2</sup> Les quatre branches du domaine fondamental et les deux branches du domaine spécifique font chacune l'objet d'un examen final qui fait partie de la procédure de qualification.
+
+<sup>3</sup> La personne qui justifie des connaissances et des aptitudes requises dans une branche donnée peut être dispensée des examens finaux correspondants par le département. La mention "acquis" est inscrite sur le certificat de maturité professionnelle.
+
+<sup>4</sup> Le plan d'études cadre fédéral pour la maturité professionnelle fixe la forme et la durée des examens finaux.
+
+<sup>5</sup> Les thèmes de l'examen écrit sont préparés selon les directives du département et sous la responsabilité du chef-expert désigné par ce dernier.
+
+<sup>6</sup> La correction et la notation des épreuves écrites sont assurées par un examinateur interne à l'école et un expert extérieur, désignés par le département.
+
+<sup>7</sup> L'examen oral est évalué par un enseignant assisté d'un expert désigné par le département. Ils tiennent un procès-verbal et attribuent la note.
+
+<sup>8</sup> Les notes des examens lors de la procédure de qualification sont exprimées par des notes entières ou par des demi notes uniquement.
+
+###### Art. 15 Calcul des notes lors l'examen de maturité professionnelle
+
+<sup>1</sup> La méthode de calcul des notes lors de la procédure de qualification, prenant notamment en compte les notes d'examens finaux dans les branches qui en font l'objet, est fixée à l'article 24 de l'ordonnance sur la maturité professionnelle fédérale du 24 juin 2009.
+
+<sup>2</sup> La procédure de qualification est réussie lorsque toutes les conditions suivantes sont réunies par les notes finales:
+
+- a) la note globale, moyenne prenant en compte les notes finales des branches du domaine fondamental, spécifique et complémentaire ainsi que la note finale du travail interdisciplinaire, est égale ou supérieure à 4.0;
+- b) deux notes finales au maximum sont inférieures à 4.0;
+- c) la somme des écarts entre les notes finales de branches insuffisantes et la note de 4.0 est inférieure ou égale à 2.0.
+
+<sup>3</sup> L'élève qui a subi avec succès la procédure de qualification de la maturité professionnelle et qui possède un certificat fédéral de capacité reçoit un certificat fédéral de maturité professionnelle.
+
+###### Art. 16 Répétition
+
+<sup>1</sup> L'élève qui échoue à l'examen de maturité professionnelle peut se représenter une fois, lors d'une prochaine session.
+
+<sup>2</sup> En pareil cas, seules les branches dans lesquelles il avait obtenu une note insuffisante lors de la première procédure de qualification font l'objet d'un nouvel examen.
+
+<sup>3</sup> Lorsque l'examen doit être répété dans des branches des domaines fondamental et spécifique, seule compte la note d'examen; la note d'école n'est pas prise en compte.
+
+<sup>4</sup> Lorsque l'examen doit être répété dans des branches du domaine complémentaire, un examen doit être passé. Seule la note d'examen compte.
+
+<sup>5</sup> Si la note du travail interdisciplinaire est insuffisante, les règles suivantes s'appliquent à la répétition:
+
+- a) le travail interdisciplinaire centré sur un projet doit être remanié s'il est jugé insuffisant;
+- b) le travail interdisciplinaire doit faire l'objet d'un examen oral si la note d'école est insuffisante;
+- c) la note d'école est prise en compte si elle est suffisante.
+
+<sup>6</sup> Si une personne suit l'enseignement pendant au moins deux semestres dans l'une ou l'autre des branches insuffisantes, seules les nouvelles notes du bulletin sont considérées comme notes d'école et prises en compte pour le calcul des notes finales des branches concernées.
+
+<sup>7</sup> L'élève qui désire suivre à nouveau l'enseignement doit s'inscrire dans les délais prescrits par l'école. L'abandon des cours par un élève répétant, après l'établissement du premier bulletin semestriel, entraine également l'annulation de son inscription à la session d'examen de l'année scolaire en cours et ne permet plus de suivre une nouvelle fois l'enseignement.
+
+<sup>8</sup> Dans les branches réussies lors de la première session, la note de branche alors obtenue reste acquise.
+
+###### Art. 17 Recours
+
+<sup>1</sup> Les décisions de l'école concernant les notes semestrielles, reprises pour l'examen de maturité professionnelle, sont susceptibles de recours auprès du département dans les trente jours dès la remise du bulletin. La décision du chef de département est définitive au sens de l'article 74 LAFPr.
+
+<sup>2</sup> Les décisions de département concernant l'obtention de la maturité professionnelle peuvent faire l'objet d'un recours auprès du Conseil d'Etat dans les trente jours dès leur notification.
+
+<sup>3</sup> La procédure de recours est régie par la loi sur la procédure et la juridiction administratives du 6 octobre 1976 (LPJA).
+
+# 6 Disposition finales
+
+###### Art. 18 Abrogation
+
+<sup>1</sup> Le règlement sur l'organisation de la maturité professionnelle du 30 juin 1999 est abrogé.
+
+###### Art. 19 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance sera publiée au Bulletin officiel et entrera en vigueur le 1<sup>er</sup> septembre 2014.
+
+RCV BO/Abl. 38/2014
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 10.09.2014 | 01.09.2014 | Acte législatif | première version | BO/Abl. 38/2014 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 10.09.2014 | 01.09.2014 | première version | BO/Abl. 38/2014 |
