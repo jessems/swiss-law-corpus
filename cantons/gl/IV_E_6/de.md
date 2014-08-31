@@ -1,25 +1,25 @@
 ---
 jurisdiction: "GL"
 number: "IV E/6"
-title: "Reglement über den Stipendienfonds Friedrich Streiff-Thiriet"
+title: "Verordnung über den Stipendienfonds Friedrich Streiff-Thiriet"
 lang: "de"
-version: "1974-10-14"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20E/6/versions/1142/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20E/6/versions/1510/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6917"
 format: "lexwork"
 ---
 
 IV E/6
 
-Reglement über den Stipendienfonds Friedrich Streiff-Thiriet
+Verordnung über den Stipendienfonds Friedrich Streiff-Thiriet \*
 
-Vom 14.10.1974 (Stand 14.10.1974)
+Vom 14.10.1974 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
 gestützt auf den Schenkungsvertrag vom 15. August 1974 über die Errichtung eines «Stipendienfonds Friedrich Streiff-Thiriet»,
 
-beschliesst:
+verordnet:
 
 ###### Art. 1
 
@@ -27,11 +27,11 @@ beschliesst:
 
 ###### Art. 2
 
-<sup>1</sup> Die Ausschreibung zur Einreichung der Gesuche erfolgt jeweils im Frühjahr im Amtsblatt des Kantons Glarus.
+<sup>1</sup> Die Ausschreibung zur Einreichung der Gesuche erfolgt jeweils im Sommer im Amtsblatt des Kantons Glarus. \*
 
 ###### Art. 3
 
-<sup>1</sup> Stipendiengesuche können frühestens nach Absolvierung des ersten Semesters an einer Eidgenössischen Technischen Hochschule eingereicht werden und sind alljährlich zu erneuern.
+<sup>1</sup> Stipendiengesuche sind jährlich einzureichen und alljährlich zu erneuern. \*
 
 ###### Art. 4
 
@@ -43,7 +43,7 @@ beschliesst:
 
 ###### Art. 6
 
-<sup>1</sup> Die Auszahlung der Stipendien erfolgt grundsätzlich für die Dauer eines Jahres, und zwar für ein Semester rückwirkend und für ein Semester im Voraus.
+<sup>1</sup> Die Auszahlung der Stipendien erfolgt grundsätzlich für die Dauer eines Jahres. \*
 
 ###### Art. 7
 
@@ -71,7 +71,7 @@ beschliesst:
 
 ###### Art. 13
 
-<sup>1</sup> Das vorliegende Reglement tritt mit seiner Annahme durch den Regierungsrat in Kraft.
+<sup>1</sup> Die vorliegende Verordnung tritt mit ihrer Annahme durch den Regierungsrat in Kraft. \*
 
 <sup>2</sup> Die Ausschreibung gemäss Ziffer 2 erfolgt erstmals im Frühjahr 1975.
 
@@ -82,9 +82,19 @@ N 39 2908
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 14.10.1974 | 14.10.1974 | Erlass | Erstfassung | N 39 2908 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 24 |
+| 22.04.2014 | 01.09.2014 | Art. 2 Abs. 1 | geändert | SBE 2014 24 |
+| 22.04.2014 | 01.09.2014 | Art. 3 Abs. 1 | geändert | SBE 2014 24 |
+| 22.04.2014 | 01.09.2014 | Art. 6 Abs. 1 | geändert | SBE 2014 24 |
+| 22.04.2014 | 01.09.2014 | Art. 13 Abs. 1 | geändert | SBE 2014 24 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.10.1974 | 14.10.1974 | Erstfassung | N 39 2908 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 24 |
+| Art. 2 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 24 |
+| Art. 3 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 24 |
+| Art. 6 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 24 |
+| Art. 13 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 24 |
