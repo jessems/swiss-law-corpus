@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III G/1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/36948/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/36951/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7339"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 III G/1
 Gesetz über die Verwaltungsrechtspflege
 (Verwaltungsrechtspflegegesetz)
-Vom 4. Mai 1986 (Stand 1. Januar 2013)
+Vom 4. Mai 1986 (Stand 1. September 2014)
 
 Die Landsgemeinde,
 gestützt auf die Artikel 54a und 59a der Kantonsverfassung1),
@@ -95,7 +95,8 @@ Anwendung auf Kirchen und Kirchgemeinden
 Auf Verfahren der öffentlich-rechtlich anerkannten Landeskirchen und ihrer
 Kirchgemeinden findet dieses Gesetz nur Anwendung, wenn:
 a.
-gesetzlich eine Beschwerde oder Klage an eine rechtsprechende Behörde des Kantons vorgesehen ist;
+gesetzlich eine Beschwerde oder Klage an eine rechtsprechende
+Behörde des Kantons vorgesehen ist;
 b.
 in öffentlich-rechtlichen Sachen eine Streitigkeit mit einer nichtkirchlichen Behörde besteht, oder
 c.
@@ -161,10 +162,10 @@ Anwendung des Rechts
 1
 
 Die Behörde wendet das Recht von Amtes wegen an.
+2
 Der Regierungsrat und die verwaltungsgerichtlichen Behörden überprüfen
 von Amtes wegen oder auf Antrag vorfrageweise die Geltung und Rechtmässigkeit der im hängigen Fall anwendbaren Vorschriften. Sie wenden keine Vorschrift an, die dem Bundesrecht oder höherstehendem kantonalen
 Recht widerspricht.
-2
 
 3. Allgemeine Verfahrensbestimmungen und Bestimmungen für
 das Verfahren von Behörden, die als erste oder einzige Instanz
@@ -188,9 +189,9 @@ Prüfung; Überweisung
 1
 
 Jede Behörde prüft ihre Zuständigkeit von Amtes wegen.
-2
 Erachtet sie eine andere Behörde für zuständig, so überweist sie ihr die
 Sache unverzüglich, unter Mitteilung an die Beteiligten.
+2
 
 3
 
@@ -231,7 +232,8 @@ Seitenlinie bis zum zweiten Grad verwandt oder verschwägert oder
 durch Ehe, faktische Lebensgemeinschaft, eingetragene Partnerschaft
 oder Pflegekindschaft verbunden sind;
 c.
-Vertreter eines Beteiligten oder sonst für ihn in der gleichen Sache tä tig sind oder waren;
+Vertreter eines Beteiligten oder sonst für ihn in der gleichen Sache
+tätig sind oder waren;
 d.
 in der Sache als Zeuge oder Sachverständiger einvernommen worden
 sind oder sonst bei einer Vorinstanz am Verfahren beteiligt waren, oder
@@ -333,6 +335,7 @@ Vorbereitung des Entscheides
 1
 
 Jede Behörde bereitet in der Regel selbst den Entscheid vor.
+2
 Eine Kollegialbehörde kann die Vorbereitung dem Vorsitzenden, einem
 Ausschuss, einem Mitglied, einer unterstellten Amtsstelle oder einem einzelnen Angestellten übertragen. Ein Departementsvorsteher kann damit eine
 unterstellte Amtsstelle oder einen einzelnen Angestellten betrauen. *
@@ -340,8 +343,6 @@ unterstellte Amtsstelle oder einen einzelnen Angestellten betrauen. *
 Die mit der Vorbereitung beauftragte Person oder Amtsstelle darf den
 Sachverhalt und die Rechtslage abklären und das Verfahren bis zum Entscheid leiten. Sie ist befugt, stellvertretend verfahrensleitende Verfügungen
 zu treffen sowie Beweise abzunehmen und zu sichern. *
-2
-
 Art. 21
 1
 
@@ -366,7 +367,7 @@ Vorsorgliche Massnahmen
 
 1
 
-Die den Entscheid vorbereitende Person oder Amtsstelle oder die entscheidende Behörde kann durch Zwischenentscheid vorsorgliche Massnahmen treffen, um den bestehenden Zustand zu erhalten oder bedrohte rechtliche Interessen einstweilen zu schützen.
+Die den Entscheid vorbereitende Person oder Amtsstelle oder die entscheidende Behörde kann durch Zwischenentscheid vorsorgliche Massnahmen treffen, um den bestehenden Zustand zu erhalten oder bedrohte recht liche Interessen einstweilen zu schützen.
 2
 Die allgemeinen Verfahrensbestimmungen, insbesondere diejenigen über
 das Anhören der Parteien und über die Eröffnung des Entscheides, kommen
@@ -382,8 +383,8 @@ wesentlich beeinflusst wird, ausgenommen, dies würde zu einer für die Parteien
 2
 Wenn getrennt eingereichte Anträge, Beschwerden oder Klagen den gleichen Gegenstand betreffen, können die Verfahren im Interesse einer zweckmässigen Erledigung vereinigt werden.
 3
-Wenn hingegen Anträge, Beschwerden oder Klagen verschiedene Gegenstände betreffen oder von verschiedenen Parteien gemeinsam eingereicht
-wurden, können sie aus Gründen der Zweckmässigkeit auch getrennt erledigt werden.
+Wenn hingegen Anträge, Beschwerden oder Klagen verschiedene Gegenstände betreffen oder von verschiedenen Parteien gemeinsam eingereicht wurden, können sie aus Gründen der Zweckmässigkeit auch getrennt
+erledigt werden.
 3.3.3. Amts- und Rechtshilfe
 Art. 24
 
@@ -396,7 +397,8 @@ selbst vornehmen kann, in einem einzelnen Verfahren ergänzende Hilfe
 (Amtshilfe), namentlich indem sie ihr Urkunden und Akten vermittelt oder
 Auskünfte erteilt.
 2
-Amts- und Rechtshilfe sind gebührenfrei; die Auslagen der ersuchten Behörde sind ihr zu ersetzen.
+Amts- und Rechtshilfe sind gebührenfrei; die Auslagen der ersuchten
+Behörde sind ihr zu ersetzen.
 7
 
 III G/1
@@ -425,8 +427,8 @@ c.
 trotz gehöriger Vorladung ohne ausreichende Entschuldigung zu einer
 Verhandlung nicht oder verspätet erscheinen.
 2
-Vorbehalten bleibt die Anordnung einer Strafe wegen Ungehorsams nach
-Artikel 292 des Strafgesetzbuches.
+Vorbehalten bleibt die Androhung einer Strafe wegen Ungehorsams nach
+Artikel 292 des Strafgesetzbuches. *
 Art. 27 *
 
 Polizeiliche Zuführung
@@ -466,7 +468,8 @@ Vorladungen
 
 1
 
-Die Vorladung muss schriftlich und, dringliche Fälle ausgenommen, spätestens 14 Tage vor dem angesetzten Termin erfolgen.
+Die Vorladung muss schriftlich und, dringliche Fälle ausgenommen,
+spätestens 14 Tage vor dem angesetzten Termin erfolgen.
 2
 Die Vorladung enthält Angaben über:
 a.
@@ -493,7 +496,12 @@ Wenn der Empfänger ausserhalb des Kantons seinen Wohnsitz, Sitz oder
 regelmässigen Aufenthalt hat, kann die Behörde die am Ort zuständige Instanz ersuchen, die Zustellung vorzunehmen.
 3
 Parteien mit Wohnsitz, Sitz oder regelmässigem Aufenthalt im Ausland
-müssen auf Verlangen der Behörde im Kanton ein Zustelldomizil bezeichnen. Leistet eine Partei dieser Aufforderung nicht Folge, können die Zustellungen unterbleiben oder durch öffentliche Bekanntmachung erfolgen.
+müssen auf Verlangen der Behörde in der Schweiz ein Zustelldomizil bezeichnen. Leistet eine Partei dieser Aufforderung nicht Folge, können die
+Zustellungen unterbleiben oder durch öffentliche Bekanntmachung erfolgen. *
+3a
+Sind an einem Verfahren mehrere Parteien beteiligt, die eine gemeinsame
+Eingabe oder inhaltlich gleiche Eingaben eingereicht haben, kann die Behörde sie verpflichten, ein gemeinsames Zustelldomizil oder einen gemeinsamen Vertreter zu bezeichnen. Leisten die Beteiligten dieser Aufforderung
+nicht Folge, kann die Verwaltungsbehörde entweder ein Zustelldomizil bezeichnen oder einen Vertreter bestimmen. *
 4
 Der Empfänger muss auf Verlangen den Empfang bestätigen.
 Art. 31
@@ -506,6 +514,10 @@ Kann eine Zustellung an eine Partei wegen unbekannten Aufenthaltes oder
 aus einem anderen Grunde nicht erfolgen, so kann die Behörde ihre Vorladung, ihren Entscheid oder eine andere Mitteilung im Amtsblatt und bei Bedarf in Zeitungen veröffentlichen.
 2
 Eine öffentliche Bekanntmachung kann auch erfolgen, wenn in einer Angelegenheit eine Vielzahl von Parteien vorhanden ist, die sich nur mit unverhältnismässigem Aufwand ermitteln lässt.
+
+9
+
+III G/1
 3.4.2. Fristen und Termine; Säumnisfolgen; Wiederherstellung
 Art. 32
 
@@ -518,10 +530,6 @@ eines Ereignisses ausgelöst wird, beginnt am folgenden Tag zu laufen.
 2
 Fällt der letzte Tag einer Frist auf einen Samstag, Sonntag oder staatlich
 anerkannten Feiertag, so endigt sie am nächsten Werktag.
-
-9
-
-III G/1
 Art. 33
 
 Erstreckung von Fristen
@@ -559,10 +567,9 @@ auf das Begehren nicht eingetreten werde, ausser es bestehe ein gesetzlicher Ans
 b.
 ohne weiteres Anhören aufgrund der vorhandenen Sachlage entschieden werde.
 Art. 36
+1
 
 Wiederherstellung einer versäumten Frist
-
-1
 
 Die Behörde kann eine Frist oder einen Termin wiederherstellen, wenn eine
 Partei oder ihr Vertreter unverschuldet abgehalten worden ist, rechtzeitig zu
@@ -571,28 +578,30 @@ handeln, und innert zehn Tagen nach Wegfall des Hindernisses ein begründetes Be
 Unter diesen Voraussetzungen kann eine Wiederherstellung auch nach der
 Eröffnung des Entscheides bewilligt werden, der in diesem Fall aufgehoben
 wird.
+
+10
+
+III G/1
 3
+
 Wird die Wiederherstellung gewährt, so läuft die Frist für die versäumte
 Rechtshandlung von der Zustellung dieser Entscheidung an.
 
 3.5. Feststellung des Sachverhalts
 3.5.1. Allgemeine Beweisregeln
 Art. 37
-1
 
 Abklärung von Amtes wegen
 
+1
+
 Die Behörde stellt den Sachverhalt von Amtes wegen fest.
-
-10
-
-III G/1
-2
-
 Sie entscheidet nach pflichtgemässem Ermessen, ob und wie weit eine
 Tatsache, die von einer Partei zugestanden wurde, noch beweisbedürftig ist.
 3
 Niemandem darf wegen Unbeholfenheit ein Nachteil erwachsen.
+2
+
 Art. 38
 
 Beweismittel
@@ -641,6 +650,9 @@ auf Begehren einer Partei die notwendigen Vorkehrungen zur Sicherung gefährdete
 2
 Für ein künftiges Verfahren kann sie von Amtes wegen oder auf Begehren
 einer Partei vorsorglich Beweise erheben oder sichern, soweit diese bei längerem Zuwarten als gefährdet erscheinen.
+11
+
+III G/1
 Art. 41
 
 Beweiswürdigung
@@ -649,10 +661,6 @@ Beweiswürdigung
 
 Die entscheidende Behörde würdigt die Beweismittel und den Wert der
 Beweise nach eigenem, pflichtgemässem Ermessen.
-
-11
-
-III G/1
 3.5.2. Beweis durch Urkunden
 Art. 42
 
@@ -676,23 +684,22 @@ Auf Verlangen der Behörden müssen die Parteien oder Dritte in ihrem Besitz bef
 Die Parteien müssen die Urkunden, die sie besitzen, von sich aus vorlegen,
 wenn sie sie als Beweismittel angeben.
 3
-Bestreitet eine Partei oder ein Dritter, eine angeforderte Urkunde zu besitzen, so können sie in einer Partei- oder Zeugeneinvernahme über deren Verbleib und Inhalt befragt werden.
+Bestreitet eine Partei oder ein Dritter, eine angeforderte Urkunde zu besit zen, so können sie in einer Partei- oder Zeugeneinvernahme über deren Verbleib und Inhalt befragt werden.
 Art. 44
 
 Recht zur Verweigerung der Vorlage
 
 1
 
-Parteien oder Dritte können die Vorlage verweigern, soweit sich die Urkunden auf Tatsachen beziehen, über die der Besitzer bei der Partei- oder Zeugeneinvernahme die Aussage verweigern könnte (Art. 48 und 56).
+Parteien oder Dritte können die Vorlage verweigern, soweit sich die Urkun den auf Tatsachen beziehen, über die der Besitzer bei der Partei- oder Zeugeneinvernahme die Aussage verweigern könnte (Art. 48 und 56).
 2
 Ist die Verweigerung nur für Teile der Urkunden begründet, besteht eine
 Vorlagepflicht nur, wenn die Behörde eine geeignete Massnahme anordnet,
 um die Einsicht zu beschränken.
 Art. 45
+1
 
 Behandlung von Kopien und besonderen Urkunden
-
-1
 
 Wird eine Urkunde in Abschrift oder Kopie eingereicht, kann die Behörde
 eine amtliche Beglaubigung oder die Vorlage des Originals verlangen.
@@ -700,19 +707,19 @@ eine amtliche Beglaubigung oder die Vorlage des Originals verlangen.
 Wenn es wegen der Beschaffenheit einer Urkunde nicht tunlich oder nicht
 möglich ist, sie einzureichen, oder wenn durch das Einreichen berechtigte
 Interessen verletzt würden, kann die Behörde beim Besitzer einen Augenschein (Art. 58 und 59) nehmen.
-Art. 46
-1
-
-Beweiswert
-
-Öffentliche Urkunden erbringen für die durch sie bezeugten Tatsachen den
-vollen Beweis, solange nicht ihre Unechtheit oder die Unrichtigkeit ihres Inhaltes nachgewiesen ist.
 
 12
 
 III G/1
-2
+Art. 46
 
+Beweiswert
+
+1
+
+Öffentliche Urkunden erbringen für die durch sie bezeugten Tatsachen den
+vollen Beweis, solange nicht ihre Unechtheit oder die Unrichtigkeit ihres Inhaltes nachgewiesen ist.
+2
 Im Übrigen würdigt die Behörde den Beweiswert von Urkunden nach eigenem, pflichtgemässem Ermessen; das gilt auch, wenn eine öffentliche oder
 private Urkunde Einschaltungen, Durchstreichungen oder andere Veränderungen aufweist.
 3.5.3. Befragung der Parteien
@@ -766,8 +773,9 @@ III G/1
 Art. 50
 1
 
-Die Behörde kann von anderen Behörden, die aufgrund ihrer amtlichen Tätigkeit Auskunft geben können, nach den Bestimmungen über die Amts- und
-Rechtshilfe (Art. 24 - 25) einen schriftlichen Bericht zum Nachweis von Tatsachen einholen.
+Die Behörde kann von anderen Behörden, die aufgrund ihrer amtlichen
+Tätigkeit Auskunft geben können, nach den Bestimmungen über die Amtsund Rechtshilfe (Art. 24 - 25) einen schriftlichen Bericht zum Nachweis von
+Tatsachen einholen.
 3.5.5. Auskünfte von Drittpersonen
 Art. 51
 1
@@ -798,8 +806,9 @@ Zeugnispflicht
 1
 
 Jedermann ist grundsätzlich zur Ablegung des Zeugnisses verpflichtet.
-2
 Wer als Zeuge einvernommen werden kann, hat auch an der Erhebung anderer Beweise mitzuwirken; er muss insbesondere die in seinen Händen befindlichen Urkunden vorlegen (Art. 43 Abs. 1).
+2
+
 Art. 54
 1
 
@@ -1000,7 +1009,8 @@ e.
 Vollstreckungsentscheiden, ausgenommen, wenn sich die Parteien
 zum vorgesehenen Zwangsmittel selbst äussern wollen.
 2
-In den Fällen von Absatz 1 Buchstabe b vermerkt und begründet die Behörde im Entscheid die Verweigerung; sie nimmt die Anhörung sobald als
+In den Fällen von Absatz 1 Buchstabe b vermerkt und begründet die
+Behörde im Entscheid die Verweigerung; sie nimmt die Anhörung sobald als
 möglich vor und verfügt allenfalls neu.
 d.
 
@@ -1013,7 +1023,7 @@ Vorbringen der Parteien
 Die Parteien können Tatsachen vorbringen, Beweismittel anbieten und sich
 zur Rechtslage äussern.
 2
-Die Behörde muss alle erheblichen und rechtzeitigen Vorbringen der Parteien zum Sachverhalt und zur Rechtslage würdigen sowie die ihr angebotenen Beweise annehmen, wenn diese zur Abklärung des Sachverhalts tauglich und erheblich sind. Verspätete Vorbringen, die ausschlaggebend erscheinen, sind soweit möglich noch zu berücksichtigen.
+Die Behörde muss alle erheblichen und rechtzeitigen Vorbringen der Parteien zum Sachverhalt und zur Rechtslage würdigen sowie die ihr angebotenen Beweise annehmen, wenn diese zur Abklärung des Sachverhalts tauglich und erheblich sind. *
 3
 Haben die Parteien Anträge und Erklärungen versehentlich oder aus Unkenntnis unrichtig vorgebracht oder unterlassen, so gibt ihnen die Behörde
 Gelegenheit zur Verbesserung.
@@ -1051,13 +1061,11 @@ die bereits kundgemachten Entscheide.
 Die Partei kann gegen Entgelt Fotokopien erhalten.
 3
 Anwälten werden die Akten auf Antrag zugestellt.
-
+4
+Für die Einsicht in die Akten einer erledigten Sache kann eine Gebühr erhoben werden.
 18
 
 III G/1
-4
-
-Für die Einsicht in die Akten einer erledigten Sache kann eine Gebühr erhoben werden.
 Art. 68
 
 Beschränkung der Akteneinsicht
@@ -1082,7 +1090,8 @@ Massgeblichkeit von geheimgehaltenen Akten
 
 1
 
-Wird einer Partei die Einsicht in ein Aktenstück verweigert, so darf die Behörde auf dieses zum Nachteil der Partei nur abstellen, wenn sie ihr von
+Wird einer Partei die Einsicht in ein Aktenstück verweigert, so darf die
+Behörde auf dieses zum Nachteil der Partei nur abstellen, wenn sie ihr von
 dem für die Sache wesentlichen Inhalt mündlich oder schriftlich Kenntnis
 gegeben hat und die Partei ausserdem Gelegenheit hat, sich zu äussern und
 Gegenbeweismittel zu bezeichnen.
@@ -1109,10 +1118,6 @@ die Parteien zur Einsprache oder Beschwerde befugt sind und ob diese zulässig s
 2
 Ist eine dieser Voraussetzungen nicht erfüllt, entscheidet die Behörde auf
 Nichteintreten.
-
-19
-
-III G/1
 Art. 71
 
 Sachentscheid
@@ -1121,6 +1126,9 @@ Sachentscheid
 
 Sind alle Voraussetzungen zum Eintreten erfüllt, entscheidet die Behörde in
 der Sache selbst.
+19
+
+III G/1
 Art. 72
 
 Abschreibung
@@ -1175,17 +1183,17 @@ f.
 die Kosten- und Entschädigungsfolge;
 g.
 das Datum der Entscheidung und das Datum der Zustellung oder öffentlichen Bekanntmachung, und
-20
-
-III G/1
-die Unterschriften, ausser, wenn der Entscheid in einem automatisier ten Verfahren ergeht.
+h.
+die Unterschriften, ausser, wenn der Entscheid in einem automatisierten Verfahren ergeht.
 2
 Bei Entscheiden, die der Beschwerde an das Bundesgericht unterliegen,
 bestimmt sich der erforderliche Inhalt nach Artikel 112 Absatz 1 des Bundesgesetzes vom 17. Juni 2005 über das Bundesgericht. *
-3
-Wird ein Entscheid in Briefform ausgefertigt, ist er als solcher zu bezeichnen. *
-h.
+20
 
+III G/1
+3
+
+Wird ein Entscheid in Briefform ausgefertigt, ist er als solcher zu bezeichnen. *
 Art. 75
 
 Ausnahmen
@@ -1236,6 +1244,7 @@ Ein Entscheid ist nichtig, wenn er einen besonders schwerwiegenden Fehler hat un
 2
 Ein nichtiger Entscheid ist unwirksam und unbeachtlich. Die Nichtigkeit ist
 von Amtes wegen zu beachten, und sie kann von betroffenen Personen jederzeit geltend gemacht werden.
+
 21
 
 III G/1
@@ -1284,7 +1293,7 @@ Begriff und Zulässigkeit
 
 Die Einsprache verpflichtet die erstinstanzlich tätige Behörde, ihren angefochtenen Entscheid umfassend zu überprüfen und über die Sache nochmals zu entscheiden.
 2
-Die Einsprache ist dort zulässig, wo sie durch kantonales Recht vorgesehen ist.
+Die Einsprache ist dort zulässig, wo sie nach besonderer gesetzlicher Vorschrift vorgesehen ist. *
 3
 In diesem Fall muss der Entscheid auf das Recht zur Einsprache hinweisen
 sowie darauf, dass die Einsprache Voraussetzung für das Beschwerdeverfahren ist.
@@ -1337,7 +1346,8 @@ Die folgenden Bestimmungen sind auf die Verwaltungsbeschwerde und die
 Verwaltungsgerichtsbeschwerde anwendbar.
 2
 Für die Beschwerden in staatsrechtlichen Streitigkeiten, für die Revision
-und für die öffentlich-rechtliche Klage gelten diese Bestimmungen sinngemäss.
+und für die öffentlich-rechtliche Klage gelten diese Bestimmungen
+sinngemäss.
 Art. 86
 
 Anfechtung von End- und Zwischenentscheiden
@@ -1345,7 +1355,6 @@ Anfechtung von End- und Zwischenentscheiden
 1
 
 Mit einer Verwaltungsbeschwerde oder einer Verwaltungsgerichtsbeschwerde können grundsätzlich nur Endentscheide angefochten werden.
-
 23
 
 III G/1
@@ -1421,7 +1430,7 @@ Stillstand der Fristen
 1
 
 Im Beschwerdeverfahren vor dem Regierungsrat und vor den Departementen sowie in den Verfahren vor Verwaltungsgericht und den verwaltungsunabhängigen Rekurskommissionen stehen die durch Gesetz bestimmten oder
-durch die Behördenangesetzten Fristen still: *
+durch die Behörden angesetzten Fristen still: *
 a.
 vom siebten Tag vor Ostern bis und mit dem siebten Tag nach Ostern;
 b.
@@ -1450,8 +1459,8 @@ eine Begründung der Beschwerde und die Beweisanträge;
 c.
 die Unterschrift der Partei oder ihres Vertreters.
 2
-Der angefochtene Entscheid ist genau zu bezeichnen oder beizulegen.
-Ebenso müssen die Beweismittel bezeichnet und soweit möglich schon beigelegt werden.
+Der angefochtene Entscheid ist genau zu bezeichnen und beizulegen.
+Ebenso müssen die Beweismittel bezeichnet und soweit möglich schon beigelegt werden. *
 3
 Genügt die Beschwerdeschrift den gesetzlichen Anforderungen nicht oder
 fehlt dem Rechtsbegehren oder der Begründung die notwendige Klarheit, so
@@ -1522,7 +1531,8 @@ Rechte und Pflichten von Privaten gegenüber einer Gemeinde, anderen Körperscha
 b.
 gegenseitige öffentliche Rechte und Pflichten von Privaten.
 3
-Eine Beiladung muss auch erfolgen, wenn der Regierungsrat oder das zuständige Departement den Entscheid einer Rekurskommission oder einer
+Eine Beiladung muss auch erfolgen, wenn der Regierungsrat oder das
+zuständige Departement den Entscheid einer Rekurskommission oder einer
 selbstständigen kantonalen Anstalt anficht. *
 Art. 96
 
@@ -1724,15 +1734,15 @@ b.
 bei disziplinarischen Massnahmen über die Entlassung oder Einstellung im Amt während der Amtsdauer, die Versetzung ins Provisorium
 oder die Kürzung der Besoldung;
 c.
-in Streitigkeiten über die Pension oder eine andere Vorsorge von Behördenmitgliedern oder öffentlichen Bediensteten;
+in Streitigkeiten über die Pension oder eine andere Vorsorge von
+Behördenmitgliedern oder öffentlichen Bediensteten;
 d. * in sozialversicherungsrechtlichen Streitigkeiten;
 e. * in anderen, bei einer Bundesinstanz anfechtbaren Streitigkeiten, wenn
 dieser eine unbeschränkte Prüfungsbefugnis zusteht;
 f. * in Streitigkeiten in Belangen des Kindes- und Erwachsenenschutzes,
 oder
-g. * wenn es besondere Vorschriften in einem Gesetz oder, im Zusammenhang mit Abweichungen von der Regelung dieses Gesetzes über die
-Beschwerdeinstanzen, besondere Vorschriften in einer landrätlichen
-Verordnung vorsehen.
+g. * wenn es besondere Vorschriften in einem Gesetz oder, im Zusammenhang mit Abweichungen von der Regelung dieses Gesetzes über
+die Beschwerdeinstanzen, besondere Vorschriften in einer landrätlichen Verordnung vorsehen.
 Art. 108
 1
 
@@ -1758,7 +1768,8 @@ Zulässigkeit
 Das Verwaltungsgericht beurteilt auf Klage als einzige Instanz insbesondere öffentlich-rechtliche Streitigkeiten:
 a.
 zwischen Kantons- und Gemeindebehörden oder zwischen einer von
-diesen und einer anderen selbstständigen öffentlich-rechtlichen Behörde;
+diesen und einer anderen selbstständigen öffentlich-rechtlichen
+Behörde;
 b.
 aus öffentlich-rechtlichen Verträgen;
 c. * ……
@@ -1798,7 +1809,8 @@ Urteil
 
 Das Verwaltungsgericht würdigt die Vorbringen der Parteien in tatsächlicher und rechtlicher Hinsicht nach eigenem, pflichtgemässem Ermessen.
 2
-Es darf über die zur Sache gestellten Anträge der Parteien weder zugunsten noch zuungunsten einer Partei hinausgehen. Das gilt nicht in sozialversicherungsrechtlichen Streitigkeiten, doch ist der betroffenen Partei vorgängig Gelegenheit zur Klageänderung zu geben.
+Es darf über die zur Sache gestellten Anträge der Parteien weder zugunsten noch zuungunsten einer Partei hinausgehen. Das gilt nicht in sozialversicherungsrechtlichen Streitigkeiten, doch ist der betroffenen Partei vorgängig
+Gelegenheit zur Klageänderung zu geben.
 
 31
 
@@ -1858,7 +1870,8 @@ nach der Veröffentlichung der Ergebnisse, einzureichen. In kommunalen Angelegen
 einzureichen, bzw. bei Urnengängen binnen zehn Tagen seit der Entdeckung des Beschwerdegrundes, spätestens jedoch am zehnten Tag nach
 der Veröffentlichung der Ergebnisse. *
 2
-Die Frist für den Weiterzug regierungsrätlicher Beschwerdeentscheide beträgt in kantonalen Angelegenheiten fünf und in kommunalen Angelegenheiten zehn Tage. *
+Die Frist für den Weiterzug regierungsrätlicher Beschwerdeentscheide
+beträgt in kantonalen Angelegenheiten fünf und in kommunalen Angelegenheiten zehn Tage. *
 3
 Die Beschwerdeschrift muss zur Begründung eine kurze Darstellung des
 Sachverhaltes enthalten. Werden Unregelmässigkeiten gerügt, muss glaubhaft gemacht werden, dass diese nach Art und Umfang dazu geeignet waren, das Resultat der Abstimmung wesentlich zu beeinflussen. *
@@ -1903,7 +1916,7 @@ vorhergehenden Verfahren nicht geltend machen konnte; ausgenommen
 sind Tatsachen oder Beweismittel, die nach dem angefochtenen Entscheid
 entstanden sind.
 3
-Die Revision ist schliesslich zulässig, wenn auf dem Wege eines Strafverfahrens erwiesen wird, dass durch ein Verbrechen oder Vergehen zum
+Die Revision ist schliesslich zulässig, wenn auf dem Wege eines Strafver fahrens erwiesen wird, dass durch ein Verbrechen oder Vergehen zum
 Nachteil des Antragstellers auf den Entscheid eingewirkt wurde. Die Verurteilung durch das Strafgericht ist nicht erforderlich. Ist das Strafverfahren
 nicht durchführbar, kann der Beweis auf andere Weise erbracht werden.
 4
@@ -1949,7 +1962,8 @@ Art. 121
 Revisionsentscheid
 
 Findet die Revisionsbehörde, dass der Revisionsgrund zutrifft, so hebt sie
-den früheren Entscheid auf und entscheidet neu. Sie entscheidet gleichzeitig über die Wirkungen der Revision bezüglich der Hauptsache wie der Kosten.
+den früheren Entscheid auf und entscheidet neu. Sie entscheidet gleichzeitig über die Wirkungen der Revision bezüglich der Hauptsache wie der
+Kosten.
 34
 
 III G/1
@@ -1963,7 +1977,8 @@ Art. 122
 
 Ist ein Entscheid unklar, unvollständig oder zweideutig oder stehen seine
 Bestimmungen untereinander oder mit den Entscheidungsgründen im Widerspruch oder enthält er Redaktions- oder Rechnungsfehler, so nimmt die
-entscheidende Behörde auf Antrag einer Partei die Erläuterung oder Berichtigung vor. Die anderen Parteien müssen nicht angehört werden.
+entscheidende Behörde von Amtes wegen oder auf Antrag einer Partei die
+Erläuterung oder Berichtigung vor. Die anderen Parteien müssen nicht angehört werden. *
 2
 Das Begehren um Erläuterung oder Berichtigung ist binnen 30 Tagen seit
 Eröffnung des Entscheides zu stellen.
@@ -2017,8 +2032,8 @@ Zustimmung von Dritten und Behörden
 Ein öffentlich-rechtlicher Vertrag, der in die Rechte eines Dritten eingreift,
 wird erst wirksam, wenn der Dritte schriftlich zugestimmt hat.
 2
-Wird ein öffentlich-rechtlicher Vertrag anstelle eines Entscheides abgeschlossen, der der Genehmigung oder der Zustimmung einer anderen Behörde bedürfte, so wird der Vertrag erst wirksam, wenn die andere Behörde
-vorschriftsgemäss mitgewirkt hat.
+Wird ein öffentlich-rechtlicher Vertrag anstelle eines Entscheides abgeschlossen, der der Genehmigung oder der Zustimmung einer anderen
+Behörde bedürfte, so wird der Vertrag erst wirksam, wenn die andere Behörde vorschriftsgemäss mitgewirkt hat.
 Art. 126
 
 Nichtigkeit eines Vertrages
@@ -2060,7 +2075,6 @@ Die zuständige Behörde kann einen Entscheid vollstrecken, wenn:
 a.
 dieser nicht mehr durch Einsprache oder Beschwerde angefochten
 werden kann, oder
-
 36
 
 III G/1
@@ -2152,7 +2166,8 @@ besonderer Gründe kann auf die Erhebung des Kostenvorschusses ganz
 oder teilweise verzichtet werden.
 2
 Überdies kann jede Behörde von einer Partei, die ein Verfahren einleitet,
-einen Vorschuss für die ihr möglicherweise aufzuerlegenden amtlichen Kosten erheben, wenn:
+einen Vorschuss für die ihr möglicherweise aufzuerlegenden amtlichen
+Kosten erheben, wenn:
 a.
 die Partei mit der Bezahlung von Gebühren aus einem vorhergehenden
 Verfahren in Verzug ist, oder
@@ -2201,15 +2216,14 @@ Kostenpflicht von Behörden
 
 1
 
-Bund und Kanton sind für ihre Behörden nicht kostenpflichtig, es sei denn,
-besondere Umstände rechtfertigen dies.
+Der Kanton ist für seine Behörden nicht kostenpflichtig, es sei denn, besondere Umstände rechtfertigen dies. *
 2
 Gemeinden und weitere öffentlich-rechtliche Körperschaften sowie Anstalten der Gemeinden sind gegenüber den kantonalen Behörden dann kostenpflichtig, wenn sie im Verfahren als Partei beteiligt und an der Angelegenheit
 wirtschaftlich interessiert sind.
 3
 Im Übrigen können die Rechtsmittelinstanzen den Gemeinden und anderen
 dem Kanton nachgeordneten Behörden amtliche Kosten auferlegen, wenn
-diesen grobe Verfahrensfehler und offensichtliche Rechtsverletzungen unterlaufen sind.
+diesen grobe Verfahrensfehler oder offensichtliche Rechtsverletzungen unterlaufen sind. *
 Art. 135a * Kostenlose Verfahren
 1
 
@@ -2219,9 +2233,7 @@ staatsrechtliche Streitigkeiten;
 b.
 Streitigkeiten aus öffentlich-rechtlichem Arbeitsverhältnis bis zu einem
 Streitwert von 30 000 Franken;
-c.
-Sozialversicherungssachen, soweit die Bundesgesetzgebung nichts
-anderes vorsieht;
+c. * ……
 d.
 Sozialhilfe und Gewährung der unentgeltlichen Rechtspflege und
 Rechtsvertretung;
@@ -2231,6 +2243,7 @@ Erläuterung oder Berichtigung von Entscheiden.
 Vorbehalten bleibt, dass ein solches Verfahren von der Partei mutwillig und
 missbräuchlich eingeleitet wurde oder dass eine Beweiserhebung einen
 ausserordentlichen Aufwand verursacht.
+
 39
 
 III G/1
@@ -2291,7 +2304,8 @@ Rechtsbeistand
 Die Behörde befreit eine Partei, der die Mittel fehlen, um neben dem
 Lebensunterhalt für sich und ihre Familie die Verfahrenskosten aufzubringen, auf Gesuch hin ganz oder teilweise von der Kosten- und Vorschusspflicht, sofern das Verfahren nicht aussichtslos ist.
 2
-Unter den Voraussetzungen gemäss Absatz 1 weisen die kantonalen Behörden der Partei auf Gesuch hin oder von Amtes wegen einen Anwalt als
+Unter den Voraussetzungen gemäss Absatz 1 weisen die kantonalen
+Behörden der Partei auf Gesuch hin oder von Amtes wegen einen Anwalt als
 Rechtsbeistand zu, sofern ein solcher für die gehörige Interessenwahrung
 erforderlich ist. In diesem Fall legt die Behörde oder stellvertretend der Vorsitzende oder das mit der Vorbereitung des Entscheides beauftragte Behördenmitglied nach Abschluss des Verfahrens die Entschädigung des Rechtsbeistandes unter Berücksichtigung seiner Angaben fest. Die Entschädigung
 geht zu Lasten des Staates, soweit keine Gegenpartei oder Vorinstanz dafür
@@ -2321,20 +2335,23 @@ Art. 140
 
 Dieses Gesetz ist nicht anwendbar auf Verfahren, die im Zeitpunkt seines
 Inkrafttretens hängig sind; in allen diesen Fällen gilt das bisherige Recht einschliesslich der früheren Zuständigkeiten.
-2
-Die Bestimmungen über die Zuständigkeit und den Ausstand (Art. 10-14)
-und über die Revision und Erläuterung (Art. 117-122) sind mit Inkrafttreten
-auf alle Verfahren anwendbar.
+
 41
 
 III G/1
+2
+
+Die Bestimmungen über die Zuständigkeit und den Ausstand (Art. 10-14)
+und über die Revision und Erläuterung (Art. 117-122) sind mit Inkrafttreten
+auf alle Verfahren anwendbar.
 Art. 141
 
 Änderungen des bisherigen Rechts
 
 1
 
-Geltende Gesetzesbestimmungen werden gemäss besonderer Vorlage geändert.
+Geltende Gesetzesbestimmungen werden gemäss besonderer Vorlage
+geändert.
 2
 …… *
 Art. 142
@@ -3068,7 +3085,120 @@ geändert
 
 SBE XII/4 282
 
+04.05.2014
+
+01.09.2014
+
+Art. 26 Abs. 2
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 30 Abs. 3
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 30 Abs. 3a
+
+eingefügt
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 65 Abs. 2
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 81 Abs. 2
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 91 Abs. 2
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 122 Abs. 1
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 135 Abs. 1
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 135 Abs. 3
+
+geändert
+
+SBE 2014 41
+
 44
+
+III G/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+04.05.2014
+
+01.09.2014
+
+Art. 135a Abs. 1, c.
+
+aufgehoben
+
+SBE 2014 41
+
+45
 
 III G/1
 
@@ -3223,6 +3353,16 @@ geändert
 
 SBE XI/6 403
 
+Art. 26 Abs. 2
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
 Art. 27
 
 07.05.2006
@@ -3232,6 +3372,26 @@ Art. 27
 totalrevidiert
 
 SBE X/1 40
+
+Art. 30 Abs. 3
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
+Art. 30 Abs. 3a
+
+04.05.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 41
 
 Art. 42 Abs. 2
 
@@ -3313,6 +3473,16 @@ geändert
 
 SBE VIII/4 256
 
+Art. 65 Abs. 2
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
 Art. 73 Abs. 2
 
 04.05.2008
@@ -3342,6 +3512,16 @@ Art. 74 Abs. 3
 eingefügt
 
 SBE X/7 511
+
+Art. 81 Abs. 2
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
 
 Art. 88 Abs. 1, c.
 
@@ -3392,6 +3572,29 @@ Art. 90 Abs. 3
 geändert
 
 SBE IX/2 126
+
+Art. 91 Abs. 2
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
+46
+
+III G/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 95 Abs. 3
 
@@ -3452,19 +3655,6 @@ Art. 103 Abs. 3
 geändert
 
 SBE IX/2 126
-
-45
-
-III G/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 103 Abs. 4
 
@@ -3656,6 +3846,16 @@ eingefügt
 
 SBE V/5 274
 
+Art. 122 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
 Art. 127 Abs. 3
 
 07.05.2006
@@ -3726,6 +3926,26 @@ aufgehoben
 
 SBE X/7 511
 
+Art. 135 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
+Art. 135 Abs. 3
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
 Art. 135a
 
 04.05.2008
@@ -3735,6 +3955,16 @@ Art. 135a
 eingefügt
 
 SBE X/7 511
+
+Art. 135a Abs. 1, c.
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 41
 
 Art. 139
 
@@ -3776,6 +4006,19 @@ totalrevidiert
 
 SBE XI/6 421
 
+47
+
+III G/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 141 Abs. 2
 
 02.05.2004
@@ -3786,4 +4029,4 @@ aufgehoben
 
 SBE IX/2 126
 
-46
+48
