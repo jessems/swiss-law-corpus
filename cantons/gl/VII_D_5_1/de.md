@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "VII D/5/1"
-title: "Kantonale Zuständigkeitsordnung zur Luftfahrtgesetzgebung des Bundes"
+title: "Verordnung über den Vollzug der Luftfahrtgesetzgebung des Bundes"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/5/1/versions/1237/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/5/1/versions/1535/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6793"
 format: "lexwork"
 ---
 
 VII D/5/1
 
-Kantonale Zuständigkeitsordnung zur Luftfahrtgesetzgebung des Bundes \*
+Verordnung über den Vollzug der Luftfahrtgesetzgebung des Bundes \*
 
-Vom 14.12.1950 (Stand 01.01.2011)
+Vom 14.12.1950 (Stand 01.09.2014)
 
 (Erlassen vom Regierungsrat am 14. Dezember 1950)
 
@@ -31,17 +31,17 @@ Vom 14.12.1950 (Stand 01.01.2011)
 
 ###### Art. 3a \* Publikation von Gesuchen und Koordination
 
-<sup>1</sup> Das Departement für Bau und Umwelt veranlasst die Publikation von Gesuchen für die Betriebs- und Baubewilligungen von Flugplätzen und sorgt für die Koordination der Stellungnahmen der kantonalen Fachstellen.
+<sup>1</sup> Das Departement für Bau und Umwelt veranlasst die Publikation von Gesuchen für die Betriebs- und Plangenehmigungen von Flugplätzen und sorgt für die Koordination der Stellungnahmen der kantonalen Fachstellen. \*
 
 ###### Art. 4 \* Flughindernisse
 
-<sup>1</sup> Zuständig zur Entgegennahme und Weiterleitung von Meldungen über Luftfahrthindernisse an die zuständige Bundesstelle ist die Abteilung Wald.
+<sup>1</sup> Zuständig zur Entgegennahme und Weiterleitung von Meldungen über Luftfahrthindernisse an die zuständige Bundesstelle ist die Abteilung Wald und Naturgefahren. \*
 
 ###### Art. 5–6 \* …
 
 ###### Art. 7 Schlussbestimmung
 
-<sup>1</sup> Diese Zuständigkeitsordnung tritt nach Genehmigung durch den Bundesrat in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Bundesrat in Kraft. \*
 
 N 15 837
 
@@ -59,6 +59,10 @@ N 15 837
 | 21.03.2006 | 07.05.2006 | Art. 5 | aufgehoben | SBE IX/7 379 |
 | 21.03.2006 | 07.05.2006 | Art. 6 | aufgehoben | SBE IX/7 379 |
 | 30.11.2010 | 01.01.2011 | Art. 3 | totalrevidiert | SBE XI/8 521 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Art. 3a Abs. 1 | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Art. 7 Abs. 1 | geändert | SBE 2014 25 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -66,11 +70,15 @@ N 15 837
 |---|---|---|---|---|
 | Erlass | 14.12.1950 | 19.02.1951 | Erstfassung | N 15 837 |
 | Erlasstitel | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 379 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
 | Art. 1 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 379 |
 | Art. 2 | 21.03.2006 | 07.05.2006 | aufgehoben | SBE IX/7 379 |
 | Art. 3 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 379 |
 | Art. 3 | 30.11.2010 | 01.01.2011 | totalrevidiert | SBE XI/8 521 |
 | Art. 3a | 21.03.2006 | 07.05.2006 | eingefügt | SBE IX/7 379 |
+| Art. 3a Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
 | Art. 4 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 379 |
+| Art. 4 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
 | Art. 5 | 21.03.2006 | 07.05.2006 | aufgehoben | SBE IX/7 379 |
 | Art. 6 | 21.03.2006 | 07.05.2006 | aufgehoben | SBE IX/7 379 |
+| Art. 7 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
