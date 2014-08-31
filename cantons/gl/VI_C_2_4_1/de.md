@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "VI C/2/4/1"
-title: "Vollzugsverordnung zur Wehrpflichtersatzabgabe"
+title: "Verordnung über den Vollzug der Vorschiften zur Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/2/4/1/versions/893/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/2/4/1/versions/1583/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7432"
 format: "lexwork"
 ---
 
 VI C/2/4/1
 
-Vollzugsverordnung zur Wehrpflichtersatzabgabe
+Verordnung über den Vollzug der Vorschiften zur Wehrpflichtersatzabgabe \*
 
-Vom 21.03.2006 (Stand 07.05.2006)
+Vom 21.03.2006 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -70,12 +70,14 @@ SBE IX/7 364
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 364 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 27 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.03.2006 | 07.05.2006 | Erstfassung | SBE IX/7 364 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
 
 [^1]: GS I A/1/1
 [^2]: GS VI C/2/4
