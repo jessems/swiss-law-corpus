@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII C/11/3"
 title: "Verordnung über das Plakat- und Reklamewesen an öffentlichen Strassen"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/35661/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/35665/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7153"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VII C/11/3
 Verordnung über das Plakat- und Reklamewesen an
 öffentlichen Strassen
 (Reklameverordnung)
-Vom 22. April 1981 (Stand 7. Mai 2006)
+Vom 22. April 1981 (Stand 1. September 2014)
 
 Der Landrat,
 gestützt auf Artikel 100 der Verordnung vom 5. September 1979 über die
@@ -24,16 +24,14 @@ Art. 1
 
 Ausführung der Strassenreklamen
 
-1
-
 Zulässige Strassenreklamen müssen sich in Form, Farbe und Werkstoff
 dem Orts- und Landschaftsbild sowie den bestehenden Bauten und Anlagen
 ein- bzw. unterordnen.
+1
+
 Art. 2
 
 Reklamen für Touristik-Regionen
-
-1
 
 Reklamen für innerkantonale Touristik-Regionen gelten als Eigenreklamen;
 die Anzahl dieser Reklamen pro Region kann durch das zuständige Departement beschränkt werden. *
@@ -41,42 +39,41 @@ die Anzahl dieser Reklamen pro Region kann durch das zuständige Departement bes
 Gesuche für solche Reklamen müssen von den regionalen Trägerschaften
 wie Regionalplanungsgruppen oder regionalen Verkehrsvereinen eingereicht
 werden.
+1
+
 Art. 3
 
 Plakatanschlagstellen
-
-1
 
 Für das Anbringen von Plakatanschlagstellen gelten die Vorschriften über
 die Fremdreklamen.
 2
 Der Plakatanschlag an bewilligten Plakatanschlagstellen, Reklamen und
 Auslagen in Schaufenstern sowie Reklamen auf den Anschlagstellen der Behörden und der konzessionierten Verkehrsbetriebe gelten nicht als Strassenreklamen im Sinne dieser Verordnung.
+1
+
 Art. 4
 
 Bewilligungen
 
-1
-
 Die zulässigen Reklamen sind bewilligungspflichtig. Die Bewilligung erteilt
 der zuständige Gemeinderat; von jeder erteilten Bewilligung ist der zuständigen kantonalen Verwaltungsbehörde Kenntnis zu geben. *
+1
 
 1)
 
-GS VII B/1/1. Heute gilt das Raumplanungs- und Baugesetz vom 1. Mai 1988, welches keine separate Bestimmungen über das Plakat- und Reklamewesen an öffentlichen Strassen mehr enthält.
+GS VII B/1/1. Heute gilt das Raumplanungs- und Baugesetz vom 1. Mai 1988, welches keine separate Bestimmungen über das Plakat- und Reklamewesen an öf fentlichen Strassen mehr enthält.
 
 SBE II/1 27
 
 1
 
 VII C/11/3
-2
-
 Für Reklamen an Kantonsstrassen ist zusätzlich eine Bewilligung der zuständigen kantonalen Verwaltungsbehörde und für Reklamen in oder an geschützten und schützenswerten Objekten bzw. in deren Umgebung die Bewilligung einer mit dem Heimatschutz befassten kantonalen Verwaltungsbehörde erforderlich. *
 3
-Bewilligungen für Reklamen an Motorfahrzeugen erteilt die zuständige
-kantonale Verwaltungsbehörde; sie sind nur gültig, solange das Fahrzeug für
-den Verkehr zugelassen und gelöst ist. *
+Bewilligungen für Reklamen an Motorfahrzeugen und Anhängern erteilt die
+zuständige kantonale Verwaltungsbehörde; sie sind nur gültig, solange das
+Fahrzeug für den Verkehr zugelassen und gelöst ist. *
 4
 Für die Ausstellung von Bewilligungen können Gebühren bis höchstens
 500 Franken erhoben werden. *
@@ -84,6 +81,8 @@ Für die Ausstellung von Bewilligungen können Gebühren bis höchstens
 Verstösst eine vom zuständigen Gemeinderat erteilte Bewilligung gegen
 diese Verordnung oder das Bundesrecht, so ist sie durch das zuständige
 Departement aufzuheben. *
+2
+
 Art. 5 *
 
 ……
@@ -92,38 +91,38 @@ Art. 6
 
 Unterhalt der Reklamen
 
-1
-
 Die bewilligten Reklamen sind ordnungsgemäss zu unterhalten; baufällige
 Reklamen sind zu erneuern oder zu entfernen.
 2
 Bewilligungen für Reklamen, die durch irgendwelche Umstände im Laufe
 der Zeit dieser Verordnung nicht mehr entsprechen, können zurückgezogen
 werden.
+1
+
 Art. 7 *
 
 Rechtsschutz
 
-1
-
 Der Rechtsschutz gegen Verfügungen, die gestützt auf diese Verordnung
 und deren Ausführungsbestimmungen ergehen, richtet sich nach dem Verwaltungsrechtspflegegesetz 1).
+1
+
 Art. 8
 
 Strafbestimmung
 
-1
-
 Übertretungen dieser Verordnung oder von Entscheiden, die aufgrund dieser Verordnung getroffen wurden, werden vom zuständigen Richter mit Haft
 oder Busse bestraft; vorbehalten bleiben die bundesrechtlichen Bestimmungen.
 2
-Die Strafe enthebt nicht von einer allfälligen Verpflichtung, eine vorschriftswidrige Reklame zu beseitigen oder abzuändern.
-Art. 9 *
+Die Strafe enthebt nicht von einer allfälligen Verpflichtung, eine vorschrifts widrige Reklame zu beseitigen oder abzuändern.
 1
+
+Art. 9 *
 
 Vollzug
 
 Mit dem Vollzug dieser Verordnung wird das zuständige Departement beauftragt, soweit nicht der Gemeinderat zuständig ist.
+1
 
 1)
 
@@ -136,10 +135,9 @@ Art. 10
 
 Inkrafttreten
 
-1
-
 Diese Verordnung tritt am 1. Juli 1981 in Kraft und ersetzt die Verordnung
 vom 23. Dezember 1964.
+1
 
 3
 
@@ -266,6 +264,16 @@ totalrevidiert
 
 SBE IX/6 304
 
+25.06.2014
+
+01.09.2014
+
+Art. 4 Abs. 3
+
+geändert
+
+SBE 2014 53
+
 4
 
 VII C/11/3
@@ -320,6 +328,16 @@ Art. 4 Abs. 3
 geändert
 
 SBE IX/6 304
+
+Art. 4 Abs. 3
+
+25.06.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 53
 
 Art. 4 Abs. 4
 
