@@ -1,21 +1,22 @@
 ---
 jurisdiction: "GL"
 number: "II A/6/7"
-title: "Arbeitszeitreglement"
+title: "Verordnung über die Arbeitszeit der Kantonsangestellten"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/33665/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/33666/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6853"
 format: "pdf"
 ---
 
 II A/6/7
-Arbeitszeitreglement
-Vom 28. September 2004 (Stand 1. Januar 2005)
+Verordnung über die Arbeitszeit der
+Kantonsangestellten *
+Vom 28. September 2004 (Stand 1. September 2014)
 
 Der Regierungsrat,
-gestützt auf Artikel 29 des Gesetzes über das Personalwesen1),
-beschliesst:
+gestützt auf Artikel 29 des Gesetzes über das Personalwesen 1),
+verordnet:
 
 1. Allgemeine Bestimmungen
 Art. 1
@@ -24,7 +25,8 @@ Grundsatz
 
 1
 
-Im Rahmen dieses Arbeitszeitreglements können die Angestellten den Beginn und das Ende ihrer Arbeitszeit selbst bestimmen.
+Im Rahmen dieser Verordnung können die Angestellten den Beginn und
+das Ende ihrer Arbeitszeit selbst bestimmen. *
 2
 Bei der Einteilung der Arbeitszeiten ist auf die betrieblichen Bedürfnisse
 Rücksicht zu nehmen.
@@ -34,8 +36,8 @@ Geltungsbereich
 
 1
 
-Dieses Reglement gilt für alle Angestellten der kantonalen Verwaltung, sofern nicht feste Arbeitszeiten vereinbart sind oder aus betrieblichen Gründen
-Sonderregelungen getroffen werden müssen.
+Diese Verordnung gilt für alle Angestellten der kantonalen Verwaltung, sofern nicht feste Arbeitszeiten vereinbart sind oder aus betrieblichen Gründen
+Sonderregelungen getroffen werden müssen. *
 2
 Sonderregelungen hat das zuständige Departement dem Regierungsrat zur
 Genehmigung zu unterbreiten.
@@ -172,8 +174,8 @@ Art. 14
 1
 
 Sofern es die betriebliche Situation erlaubt, können mit Zustimmung des
-Departements die Normalarbeitszeit, die Lohnzahlung sowie die zusätzlichen Ausgleichs- bzw. Ferientage im Rahmen dieses Reglements gemäss
-den nachstehenden Varianten vereinbart werden:
+Departements die Normalarbeitszeit, die Lohnzahlung sowie die zusätzlichen Ausgleichs- bzw. Ferientage im Rahmen dieser Verordnung gemäss
+den nachstehenden Varianten vereinbart werden: *
 Variante
 1
 2
@@ -254,7 +256,7 @@ Ein positiver Saldo darf höchstens im Ausmass von 40 Stunden auf die
 neue Abrechnungsperiode (Folgejahr) übertragen werden. Zeitguthaben, die
 den Saldo von 40 Arbeitsstunden übersteigen, verfallen.
 2
-Ein negativer Saldo ist auf die Jahresarbeitszeit des Folgejahres zu übertragen.
+Ein negativer Saldo ist auf die Jahresarbeitszeit des Folgejahres zu über tragen.
 
 5. Übrige Bestimmungen
 Art. 17
@@ -290,9 +292,9 @@ Art. 19
 
 Sanktionen
 
-Die Nichteinhaltung der Bestimmungen dieses Reglements kann mit dem
+Die Nichteinhaltung der Bestimmungen dieser Verordnung kann mit dem
 Entzug des Rechts auf eines der flexiblen Arbeitszeitmodelle geahndet werden, wobei die Zeiterfassung in jedem Fall weiterhin gemäss Artikel 17 zu
-erfolgen hat.
+erfolgen hat. *
 
 4
 
@@ -307,13 +309,183 @@ Aufhebung bisherigen Rechts
 
 1
 
-Mit Inkrafttreten dieses Reglements wird das Reglement vom 11. Januar
-1999 über die gleitende Arbeitszeit aufgehoben.
+Mit Inkrafttreten dieser Verordnung wird das Reglement vom 11. Januar
+1999 über die gleitende Arbeitszeit aufgehoben. *
 Art. 21
 1
 
 Inkrafttreten
 
-Dieses Reglement tritt auf den 1. Januar 2005 in Kraft.
+Diese Verordnung tritt auf den 1. Januar 2005 in Kraft. *
 
 5
+
+II A/6/7
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 23
+
+22.04.2014
+
+01.09.2014
+
+Art. 1 Abs. 1
+
+geändert
+
+SBE 2014 23
+
+22.04.2014
+
+01.09.2014
+
+Art. 2 Abs. 1
+
+geändert
+
+SBE 2014 23
+
+22.04.2014
+
+01.09.2014
+
+Art. 14 Abs. 1
+
+geändert
+
+SBE 2014 23
+
+22.04.2014
+
+01.09.2014
+
+Art. 19 Abs. 1
+
+geändert
+
+SBE 2014 23
+
+22.04.2014
+
+01.09.2014
+
+Art. 20 Abs. 1
+
+geändert
+
+SBE 2014 23
+
+22.04.2014
+
+01.09.2014
+
+Art. 21 Abs. 1
+
+geändert
+
+SBE 2014 23
+
+6
+
+II A/6/7
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 23
+
+Art. 1 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 23
+
+Art. 2 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 23
+
+Art. 14 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 23
+
+Art. 19 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 23
+
+Art. 20 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 23
+
+Art. 21 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 23
+
+7
