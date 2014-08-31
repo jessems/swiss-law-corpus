@@ -3,215 +3,1418 @@ jurisdiction: "GL"
 number: "III F/5"
 title: "Verordnung über die Bewährungshilfe"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/34640/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/193961/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6993"
 format: "pdf"
 ---
 
 III F/5
-Verordnung über den Bewährungsdienst
-Vom 6. Februar 2007 (Stand 1. Januar 2007)
+Verordnung über die Bewährungshilfe *
+(Bewährungshilfeverordnung)
+Vom 6. Februar 2007 (Stand 1. September 2014)
 
 Der Regierungsrat,
-gestützt auf Artikel 99 Buchstabe b Kantonsverfassung1), Artikel 93 und 376
-Strafgesetzbuch (StGB), Artikel 31 Einführungsgesetz zum Schweizerischen
-Strafgesetzbuch (EG StGB)2) sowie Artikel 13 Gesetz über die öffentliche Sozialhilfe3),
-beschliesst:
+gestützt auf Artikel 99 Buchstabe b Kantonsverfassung1), Artikel 93 ff. und
+376 Strafgesetzbuch (StGB) sowie Artikel 31 Einführungsgesetz zum
+Schweizerischen Strafgesetzbuch (EG StGB)2), *
+verordnet:
 
-1. Organisation
+1. …… *
 Art. 1
 
-Zuständigkeit
+Zweck *
 
+Die Fachstelle Bewährungshilfe (Fachstelle) gewährleistet und vollzieht die
+Bewährungshilfe sowie die Kontrolle von Weisungen und von ambulanten
+Massnahmen. *
+2
+Ziel und Inhalt orientieren sich am StGB und an den Richtlinien der Ost schweizer Strafvollzugskommission. Die Fachstelle arbeitet nach den neuesten Erkenntnissen in der Rückfallprävention. *
 1
 
-Der Bewährungsdienst wird vom kantonalen Sozialdienst ausgeübt.
-2
-Fallen die Leitung des Sozialdienstes und des Bewährungsdienstes personell zusammen, so übernimmt die Leitung der Hauptabteilung Soziales dessen Funktion im Sinne dieser Verordnung.
 Art. 2
 
-Fallführung
+Geltungsbereich *
 
+Die Fachstelle besorgt ihre Aufgaben gegenüber Personen mit Wohnsitz im
+Kanton Glarus, insbesondere auch die von ausserkantonalen Behörden
+angeordneten und den Glarner Behörden übertragenen bewährungsdienstlichen Aufgaben. *
+2–3
+…… *
 1
 
-Die Leitung des kantonalen Sozialdienstes teilt die zu betreuende Person
-einem Mitarbeiter zur selbstständigen Beratung und Betreuung zu.
-2
-Der Mitarbeiter kann für die Beratung und Betreuung freiwillige Helfer beiziehen. Sie haben die gleichen Rechte und Pflichten wie die amtlichen Bewährungshelfer.
-3
-Dem freiwilligen Helfer werden die Spesen entschädigt.
-
-2. Aufgaben
+2. …… *
 Art. 3
+
+Aufgaben *
+
+Die Fachstelle hat namentlich folgende Aufgaben: *
+a. *
+Überwachung der Einhaltung von Weisungen im Sinne des Artikels 94 StGB sowie der ambulanten Massnahmen im Sinne von
+Artikel 4 Absatz 2 der Vollzugsverordnung zum Strafprozess, zum
+Straf- und Massnahmenvollzug und zur Opferhilfe 3);
+b. *
+Bewährungshilfe im Sinne von Artikel 93 sowie soziale Betreuung
+gemäss Artikel 96 StGB;
 1
 
-Der Bewährungsdienst übt insbesondere folgende Aufgaben aus:
-a.
-Überwachung der Einhaltung der ambulanten Massnahmen im Rahmen des Bewährungsdienstes und gestützt auf einen Vollzugsauftrag
-sowie von Weisungen;
-b.
-soziale Betreuung der erwachsenen Insassen im Gefängnis Glarus auf
-Ansuchen des Betroffenen oder der zuständigen Behörde;
-c.
-Erstberatung nach häuslicher Gewalt auf Ansuchen der betroffenen
-Person;
-d.
-Durchführung spezieller Trainingskurse bei Bedarf;
 1)
 2)
 3)
 
 GS I A/1/1
 GS III E/1
-GS VIII E/21/3
+GS III F/7
 
 SBE X/4 195
 
 1
 
 III F/5
-freiwillige soziale Betreuung für die Dauer des Strafverfahrens und des
-Strafvollzugs.
-2
-Der Bewährungsdienst arbeitet mit Untersuchungs-, Gerichts- und Strafvollzugsbehörden sowie mit anderen Sozialdiensten zusammen.
-e.
+c. *
 
-3. Bewährungsdienst
+Erstberatung nach häuslicher Gewalt im Sinne von Artikel 16a Absatz 2 Polizeigesetz4);
+Durchführung von Kursen bei Bedarf.
+
+d. *
+e. *
+2
+Die Fachstelle hilft insbesondere bei der Suche nach Unterkunft und Arbeit
+sowie bei der Sanierung der finanziellen Verhältnisse. *
+
+3. …… *
 Art. 4
 
-Allgemeines
+Art und Umfang der Betreuung *
 
+Eigenständigkeit und Eigenverantwortung der verurteilten Person sowie die
+Eingliederung in die Gesellschaft werden gezielt gefördert. *
+2
+Die Betreuung ist so rasch als möglich aufzunehmen. In Fällen, in denen
+die Anordnung der Bewährungshilfe als wahrscheinlich erscheint, kann die
+Betreuung bereits vor der rechtskräftigen Anordnung aufgenommen werden. *
+3–5
+…… *
 1
 
-Der Bewährungsdienst richtet sich nach dem Schweizerischen Strafgesetzbuch.
-2
-Er besteht für die von den zuständigen Glarner Behörden in Urteilen und
-Entscheiden angeordneten Bewährungsdienste sowie für von auswärtigen
-kantonalen oder eidgenössischen Behörden angeordnete Bewährungsdienste gegenüber Personen, die im Kanton Glarus Wohnsitz haben und den
-Bewährungsdienst den Glarner Behörden übertragen haben.
-3
-Eigenständigkeit und Eigenverantwortung der verurteilten Person sowie
-die Eingliederung in die Gesellschaft werden gezielt gefördert. Die Betreuung ist so rasch als möglich aufzunehmen. Der Bewährungsdienst hilft insbesondere bei der Suche nach Unterkunft und Arbeit sowie bei der Sanierung der finanziellen Verhältnisse. Er stimmt die Entlassungsvorbereitung
-mit den Einrichtungen des Straf- und Massnahmenvollzugs ab.
-4
-Die Betreuung kann nach Ablauf der Probezeit ausnahmsweise fortgesetzt
-werden, wenn die verurteilte Person es wünscht und die Leitung des Sozialdienstes zustimmt.
-5
-Die Strafverfolgungs-, Untersuchungs- und Vollzugsbehörden sowie die
-Gerichte weisen die verurteilte Person wo nötig auf die Möglichkeiten der
-sozialen Betreuung hin.
 Art. 5
+
+Dauer der Bewährungshilfe *
+
+Die Bewährungshilfe dauert bis zum Ende der vom Gericht oder von der
+zuständigen Vollzugsbehörde festgesetzten Probezeit, einschliesslich allfälliger Verlängerung. *
+2
+Der Widerruf des bedingten Strafvollzuges oder der bedingten Entlassung
+zieht die Beendigung der Bewährungshilfe nach sich. *
+3
+Erachtet die Fachstelle aufgrund des guten Betreuungsverlaufs eine Weiterführung als unnötig, so kann sie bei der zuständigen Behörde die Aufhebung der Bewährungshilfe beantragen. *
 1
 
-Weitergehende Betreuung
-
-In Fällen, in denen die Anordnung des Bewährungsdienstes als wahrscheinlich erscheint, kann die Betreuung bereits vor der förmlichen Anordnung aufgenommen werden.
-2
-Untersuchungs- und Strafgefangene können sich jederzeit an den Kantonalen Sozialdienst wenden.
-3
-Der Bewährungsdienst sowie die mit der vorzeitigen Betreuung beauftragten Personen haben jederzeit Zutritt zu Untersuchungs- und Strafgefangenen, wobei der Besuch vorgängig dem Verhörrichter bzw. dem Gefangenenwart zu melden ist.
-
-2
-
-III F/5
 Art. 6
 
 Materielle Hilfe
 
+Zur Überbrückung von Notfällen kann die Fachstelle der verurteilten Person nach Ermessen Beiträge bis zum Betrag von 3000 Franken ausrichten.
+Die Beiträge unterliegen der Rückerstattungspflicht. *
+2
+Die Abteilung Soziale Dienste entscheidet über zu leistende Sicherheiten
+und über die Ausrichtung höherer Beiträge. *
 1
 
-Zur Überbrückung von Notfällen kann die Leitung des Sozialdienstes der
-verurteilten Person nach freien Ermessen Beiträge bis zum Betrag von
-3000 Franken ausrichten; sie entscheidet über zu leistende Sicherheiten.
-Höhere Beiträge sind von der Hauptabteilung Soziales zu bewilligen. Alle
-Beiträge unterliegen der Rückerstattungspflicht.
-2
-Gewöhnliche materielle Sozialhilfe ist bei der Sozialbehörde der Wohnsitzgemeinde der verurteilten Person geltend zu machen.
 Art. 7
 
-Kontrolle von ambulanten Massnahmen und Weisungen
+Abklärungen für Behörden *
 
+Die Fachstelle klärt auf Verlangen von Gerichten und Behörden die soziale
+Situation der verurteilten Person ab und erstattet Bericht. *
+2–3
+…… *
 1
 
-Der Bewährungsdienst klärt in regelmässigen Abständen ab, ob die verurteilte Person die ambulante Massnahme oder die Weisung einhält.
+4)
+
 2
-Hält sie die ambulante Massnahme oder die Weisung nicht ein, verwarnt
-sie der Bewährungsdienst und macht dem Gericht oder der Vollzugsbehörde Mitteilung.
-3
-Der Bewährungsdienst berichtet der Vollzugsbehörde über den Verlauf der
-ambulanten Massnahme und stellt Antrag, wenn die unter Bewährungsdienst stehende Person ihre Zuwiderhandlungen fortsetzt.
+
+GS V A/11/1
+
+III F/5
 Art. 8
 
-Abklärungen für Behörden
+Aufenthaltsnachforschung und Zuführung *
 
+Entzieht sich die verurteilte Person der Bewährungshilfe oder ist ihr Aufenthalt unbekannt oder beides, kann die Fachstelle sie zur Aufenthaltserforschung polizeilich ausschreiben lassen und ihre polizeiliche Zuführung verlangen. *
 1
 
-Der Bewährungsdienst klärt auf Verlangen von Gerichten und Behörden die
-soziale Situation der verurteilten Person ab und erstattet Bericht.
 Art. 9
 
-Aufenthaltsnachforschung und Zuführung
+Kontrolle von ambulanten Massnahmen und Weisungen *
 
+Die Fachstelle überwacht die Einhaltung von ambulanten Massnahmen und
+Weisungen gestützt auf den Vollzugsauftrag. *
+2
+Hält die verurteilte Person die ambulante Massnahme oder die Weisung
+nicht ein, verwarnt die Fachstelle sie und macht dem Gericht oder der
+Vollzugsbehörde Mitteilung. *
+3
+Die Fachstelle berichtet der Vollzugsbehörde über den Verlauf der ambulanten Massnahme und die Weisungsbefolgung und empfiehlt das weitere
+Vorgehen, wenn die unter Bewährungshilfe stehende Person ihre Widerhandlungen fortsetzt. *
 1
 
-Entzieht sich die verurteilte Person dem Bewährungsdienst und ist ihr Aufenthalt unbekannt, kann sie die Leitung des Sozialdienstes zur Aufenthaltserforschung polizeilich ausschreiben lassen und/oder ihre polizeiliche Zuführung verlangen.
 Art. 10
 
-Dauer des Bewährungsdienstes
+Bewährungshilfe bei bedingter Entlassung *
 
+Die Fachstelle stimmt ihre Entlassungsvorbereitung mit den zuständigen
+Behörden des Straf- und Massnahmenvollzugs ab. *
+2–3
+…… *
 1
 
-Der Bewährungsdienst dauert bis zum Ende der vom Gericht oder von der
-zuständigen Vollzugsbehörde festgesetzten Probezeit.
+Art. 11
+
+Zutritt zum Gefängnis *
+
+Die Fachstelle hat zu den Gefangenen gemäss den Vorschriften der
+Schweizerischen Strafprozessordnung und den Vorschriften der Vollzugsanstalten Zutritt, wobei der Besuch vorgängig der Staatsanwaltschaft und dem
+Gefängnispersonal zu melden ist. *
+1
+
+Art. 12
+
+Zuständigkeit *
+
+Die Fachstelle ist Teil der Sozialen Dienste und untersteht der oder dem
+Fachstellenverantwortlichen. *
 2
-Der Widerruf des bedingten Strafvollzuges oder der bedingten Entlassung
-zieht die Beendigung des Bewährungsdienstes nach sich.
+…… *
 3
-Erachtet der Bewährungsdienst aufgrund des guten Betreuungsverlaufs
-eine Weiterführung als unnötig, so zeigt er dies der Leitung des Sozialdiens tes an, welche ihrerseits der zuständigen Behörde die Aufhebung des Bewährungsdienstes beantragen kann.
+Die Fachstelle arbeitet mit Untersuchungs-, Gerichts- und Strafvollzugsbehörden sowie mit anderen Sozialbehörden zusammen. *
+1
+
+Art. 13
+
+Fallführung *
+
+Die Fallführung der zu betreuenden Personen wird von der Fachstelle selb ständig organisiert. *
+1
 
 3
 
 III F/5
-Art. 11
+4. Schlussbestimmung
+Art. 14 *
 
-Bewährungsdienst bei bedingter Entlassung
+……
 
-1
-
-Der Bewährungsdienst bei bedingter Entlassung ist nach Massgabe der
-entsprechenden Richtlinien der Ostschweizer Strafvollzugskommission
-durchzuführen.
-Art. 12
+Art. 15 *
 
 Aufsicht
 
-1
-
-Die Leitung des Sozialdienstes überwacht die Mandatsführung des Bewährungsdienstes. Diese hat der Leitung des Sozialdienstes alljährlich über ihre
-Tätigkeit im Vorjahr schriftlich Bericht zu erstatten. Die Leitung des Sozial dienstes erstattet alljährlich im Februar schriftlich Bericht über alle durchgeführten Bewährungsdienste an die Leitung der Hauptabteilung Soziales.
+Die Fachstelle erstattet der Hauptabteilung Soziales jährlich über ihre Tätigkeit schriftlich Bericht.
 2
-Die Leitung des Sozialdienstes unterstützt den Bewährungsdienst in fachtechnischen Fragen.
-3
 Die Hauptabteilung Soziales erstattet dem Departementsvorsteher oder
-der Departementsvorsteherin alljährlich Bericht.
-Art. 13
-
-Rechtsschutz
-
+der Departementsvorsteherin jährlich Bericht.
 1
 
-Der Rechtsschutz gegen Handlungen oder Unterlassungen der Bewährungshelfer richtet sich nach dem Verwaltungsrechtspflegegesetz 1).
-
-4. Schlussbestimmung
-Art. 14
+Art. 16 *
 1
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-1)
-
 4
 
-GS III G/1
+III F/5
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Ingress
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Titel 1.
+
+aufgehoben
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 1
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 1 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 1 Abs. 2
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 2
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 2 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 2 Abs. 2
+
+aufgehoben
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 2 Abs. 3
+
+aufgehoben
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Titel 2.
+
+aufgehoben
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 3
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 3 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 3 Abs. 1, a.
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 3 Abs. 1, b.
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 3 Abs. 1, c.
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 3 Abs. 1, d.
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 3 Abs. 1, e.
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 3 Abs. 2
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Titel 3.
+
+aufgehoben
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 4
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 4 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 4 Abs. 2
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 4 Abs. 3
+
+aufgehoben
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 4 Abs. 4
+
+aufgehoben
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 4 Abs. 5
+
+aufgehoben
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 5
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 5 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 5 Abs. 2
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 5 Abs. 3
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 6 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 6 Abs. 2
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 7
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 7 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 7 Abs. 2
+
+aufgehoben
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 7 Abs. 3
+
+aufgehoben
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 8
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+5
+
+III F/5
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+22.04.2014
+
+01.09.2014
+
+Art. 8 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 9
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 9 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 9 Abs. 2
+
+eingefügt
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 9 Abs. 3
+
+eingefügt
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 10
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 10 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 10 Abs. 2
+
+aufgehoben
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 10 Abs. 3
+
+aufgehoben
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 11
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 11 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 12
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 12 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 12 Abs. 2
+
+aufgehoben
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 12 Abs. 3
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 13
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 13 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 14
+
+aufgehoben
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 15
+
+eingefügt
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 16
+
+eingefügt
+
+SBE 2014 26
+
+6
+
+III F/5
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Ingress
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Titel 1.
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 26
+
+Art. 1
+
+22.04.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+Art. 1 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 1 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 2
+
+22.04.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+Art. 2 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 2 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 26
+
+Art. 2 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 26
+
+Titel 2.
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 26
+
+Art. 3
+
+22.04.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+Art. 3 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 3 Abs. 1, a.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 3 Abs. 1, b.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 3 Abs. 1, c.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 3 Abs. 1, d.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 3 Abs. 1, e.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 3 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Titel 3.
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 26
+
+Art. 4
+
+22.04.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+Art. 4 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 4 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 4 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 26
+
+Art. 4 Abs. 4
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 26
+
+Art. 4 Abs. 5
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 26
+
+Art. 5
+
+22.04.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+Art. 5 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 5 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 5 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 6 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 6 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 7
+
+22.04.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+Art. 7 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 7 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 26
+
+Art. 7 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 26
+
+Art. 8
+
+22.04.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+7
+
+III F/5
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 8 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 9
+
+22.04.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+Art. 9 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 9 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 26
+
+Art. 9 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 26
+
+Art. 10
+
+22.04.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+Art. 10 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 10 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 26
+
+Art. 10 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 26
+
+Art. 11
+
+22.04.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+Art. 11 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 12
+
+22.04.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+Art. 12 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 12 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 26
+
+Art. 12 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 13
+
+22.04.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 26
+
+Art. 13 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 14
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 26
+
+Art. 15
+
+22.04.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 26
+
+Art. 16
+
+22.04.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 26
+
+8
