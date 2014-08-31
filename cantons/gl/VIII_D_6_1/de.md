@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/6/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/6/1/versions/1213/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/6/1/versions/1639/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7204"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VIII D/6/1
 
 Einführungsgesetz zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih
 
-Vom 07.05.1995 (Stand 07.05.2006)
+Vom 07.05.1995 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1995)
 
@@ -95,9 +95,9 @@ Vom 07.05.1995 (Stand 07.05.2006)
 
 ###### Art. 14 Kaution
 
-<sup>1</sup> Die Kaution für die Bewilligung zum Personalverleih ist bei der Staatskasse zu hinterlegen.
+<sup>1</sup> Die Kaution für die Bewilligung zum Personalverleih ist bei einer Bank oder Versicherung zu hinterlegen. \*
 
-<sup>2</sup> Die Staatskasse darf die Kaution nur mit Zustimmung des Arbeitsamtes herausgeben. \*
+<sup>2</sup> Die Bank oder Versicherung darf die Kaution nur mit Zustimmung des Arbeitsamtes herausgeben. \*
 
 <sup>3</sup> Die Zustimmung für die Herausgabe der Kaution wird vom Arbeitsamt erteilt, sofern keine Einsprachen erhoben werden und die Voraussetzungen nach Artikel 38 AVV erfüllt sind. \*
 
@@ -156,6 +156,8 @@ SBE VI/1 38
 | 07.05.2006 | 07.05.2006 | Art. 2 Abs. 3 | aufgehoben | SBE X/1 77 |
 | 07.05.2006 | 07.05.2006 | Art. 13 | totalrevidiert | SBE X/1 77 |
 | 07.05.2006 | 07.05.2006 | Art. 15 | totalrevidiert | SBE X/1 77 |
+| 04.05.2014 | 01.09.2014 | Art. 14 Abs. 1 | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 14 Abs. 2 | geändert | SBE 2014 40 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -174,7 +176,9 @@ SBE VI/1 38
 | Art. 11 Abs. 1 | 02.05.2004 | 01.01.2005 | geändert | SBE IX/2 94 |
 | Art. 12 | 02.05.2004 | 01.01.2005 | totalrevidiert | SBE IX/2 94 |
 | Art. 13 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 77 |
+| Art. 14 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 40 |
 | Art. 14 Abs. 2 | 02.05.2004 | 01.01.2005 | geändert | SBE IX/2 94 |
+| Art. 14 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 40 |
 | Art. 14 Abs. 3 | 02.05.2004 | 01.01.2005 | geändert | SBE IX/2 94 |
 | Art. 15 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 77 |
 | Art. 16 | 02.05.2004 | 01.01.2005 | totalrevidiert | SBE IX/2 94 |
