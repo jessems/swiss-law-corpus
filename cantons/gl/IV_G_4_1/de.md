@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV G/4/1"
 title: "Verordnung über Ausgrabungen und Funde"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/4/1/versions/1030/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/4/1/versions/1511/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7479"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV G/4/1
 
 Verordnung über Ausgrabungen und Funde \*
 
-Vom 17.11.1986 (Stand 07.05.2006)
+Vom 17.11.1986 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -50,7 +50,7 @@ verordnet:
 
 ###### Art. 4 \* Funde
 
-<sup>1</sup> Werden herrenlose Naturkörper oder Altertümer aufgefunden, so sind diese unverzüglich der Hauptabteilung anzuzeigen. Diese orientiert hierüber den Landesarchivar. Falls es sich um Funde von erheblichem wissenschaftlichem oder historischem Wert handelt, so gelangen diese in das Eigentum des Kantons.
+<sup>1</sup> Werden herrenlose Naturkörper oder Altertümer aufgefunden, so sind diese unverzüglich der Hauptabteilung anzuzeigen. \*
 
 ###### Art. 5 \* Kantonsbeiträge
 
@@ -60,9 +60,7 @@ verordnet:
 
 <sup>1</sup> Wird der Kanton gemäss Artikel 724 des Schweizerischen Zivilgesetzbuches entschädigungspflichtig, so wird die Entschädigung durch das Departement festgelegt. Dieses kann Fachgutachten einholen. Solche Entschädigungen werden dem Natur- und Heimatschutzfonds gemäss Artikel 16 des Gesetzes über den Natur- und Heimatschutz belastet.
 
-###### Art. 7 \* Rechtsschutz
-
-<sup>1</sup> Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz[^3].
+###### Art. 7 \* …
 
 ###### Art. 8 \* Strafbestimmung
 
@@ -98,6 +96,8 @@ SBE III/2 109
 | 21.03.2006 | 07.05.2006 | Art. 7 | totalrevidiert | SBE IX/7 355 |
 | 21.03.2006 | 07.05.2006 | Art. 8 | totalrevidiert | SBE IX/7 355 |
 | 21.03.2006 | 07.05.2006 | Art. 10 | totalrevidiert | SBE IX/7 355 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 24 |
+| 22.04.2014 | 01.09.2014 | Art. 7 | aufgehoben | SBE 2014 24 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -114,12 +114,13 @@ SBE III/2 109
 | Art. 2 Abs. 5 | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 355 |
 | Art. 3 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 355 |
 | Art. 4 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 355 |
+| Art. 4 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 24 |
 | Art. 5 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 355 |
 | Art. 6 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 355 |
 | Art. 7 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 355 |
+| Art. 7 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 24 |
 | Art. 8 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 355 |
 | Art. 10 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 355 |
 
 [^1]: GS IV G/1/1
 [^2]: GS IV G/1/2
-[^3]: GS III G/1
