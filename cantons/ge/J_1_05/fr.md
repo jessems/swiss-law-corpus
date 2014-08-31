@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/175303/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/175305/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31408"
 format: "pdf"
 ---
@@ -193,9 +193,9 @@ L’office est l’autorité compétente pour l’exécution de la loi fédéral
 Chapitre III(6) Main-d'œuvre étrangère
 Art. 17A(4) Compétences de l'office
 1 L'office traite, en collaboration avec les autres autorités et organismes compétents en matière de main-d'œuvre étrangère, les demandes d'autorisation de travail en application de la
-loi sur les étrangers, de l'ordonnance relative à l’admission, au séjour et à l’exercice d’une activité lucrative, du 24 octobre 2007, et de l'ordonnance du Conseil fédéral sur l'introduction
-progressive de la libre circulation entre, d'une part, la Confédération suisse et, d'autre part, la Communauté européenne et ses Etats membres, ainsi qu'entre les Etats membres de
-l'Association européenne de libre-échange, du 22 mai 2002.
+loi sur les étrangers, de l'ordonnance relative à l’admission, au séjour et à l’exercice d’une activité lucrative, du 24 octobre 2007, et de l'ordonnance fédérale sur l'introduction
+progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et, d'autre part, l’Union européenne et ses Etats membres, ainsi qu'entre les Etats membres
+de l'Association européenne de libre-échange, du 22 mai 2002(14).
 2 Le Conseil d'Etat précise les compétences respectives des différentes autorités concernées.
 3 Les compétences de la commission tripartite pour l'économie, dépendant du conseil de surveillance du marché de l'emploi, instituée par la loi sur le service de l'emploi et la location
 de services, du 18 septembre 1992, sont réservées.
@@ -517,6 +517,7 @@ n.t. : 12°cons.
 n.t. : 8°cons., 11°cons., 4/2, section 2 du chap. II, 6, 12/2, 14, 15/3, 18 (note), 25, 30, 35/2, 37/2, 38B, chap. VI, 45, 46 (note), 46/1, 48/1b;
 a. : 37/3, 39F/2, 46/3
 13. n.t. : rectification selon 7C/1, B 2 05 (1/1 phr. 1)
+14. n.t. : rectification selon 7C/1, B 2 05 (17A/1)
 
 30.05.2006
 17.11.2006
@@ -547,3 +548,4 @@ a. : 37/3, 39F/2, 46/3
 16.11.2013
 
 15.02.2014 15.02.2014
+01.09.2014 01.09.2014
