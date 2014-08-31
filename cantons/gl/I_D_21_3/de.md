@@ -3,17 +3,17 @@ jurisdiction: "GL"
 number: "I D/21/3"
 title: "Verordnung über den Stimmberechtigungsausweis für die Landsgemeinde"
 lang: "de"
-version: "2005-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20D/21/3/versions/1018/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20D/21/3/versions/1503/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6848"
 format: "lexwork"
 ---
 
 I D/21/3
 
-Reglement über den Stimmberechtigungsausweis für die Landsgemeinde
+Verordnung über den Stimmberechtigungsausweis für die Landsgemeinde \*
 
-Vom 21.12.2004 (Stand 01.01.2005)
+Vom 21.12.2004 (Stand 01.09.2014)
 
 (Erlassen vom Regierungsrat am 21. Dezember 2004)
 
@@ -61,9 +61,9 @@ Vom 21.12.2004 (Stand 01.01.2005)
 
 ###### Art. 9 Inkrafttreten; Aufhebung bisherigen Rechts
 
-<sup>1</sup> Dieses Reglement tritt per 1. Januar 2005 in Kraft.
+<sup>1</sup> Diese Verordnung tritt per 1. Januar 2005 in Kraft. \*
 
-<sup>2</sup> Das gleichlautende Reglement vom 22. März 1922 wird aufgehoben.
+<sup>2</sup> Das Reglement betreffend den Stimmberechtigungsausweis für die Landsgemeinde vom 22. März 1922 wird aufgehoben. \*
 
 SBE IX/3 186
 
@@ -72,12 +72,18 @@ SBE IX/3 186
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.12.2004 | 01.01.2005 | Erlass | Erstfassung | SBE IX/3 186 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. 9 Abs. 2 | geändert | SBE 2014 22 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.12.2004 | 01.01.2005 | Erstfassung | SBE IX/3 186 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. 9 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. 9 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 
 [^1]: GS I D/22/2
 [^2]: GS III G/1
