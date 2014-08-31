@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII E/21/3"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/36722/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/36726/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7309"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VIII E/21/3
 Gesetz über die öffentliche Sozialhilfe
 (Sozialhilfegesetz)
-Vom 7. Mai 1995 (Stand 1. Juli 2014)
+Vom 7. Mai 1995 (Stand 1. September 2014)
 
 Die Landsgemeinde,
 gestützt auf Artikel 29 der Kantonsverfassung1),
@@ -27,7 +27,8 @@ Gegenstand
 
 Das Gesetz regelt die öffentliche Sozialhilfe zugunsten von Personen und
 Personengruppen aller Altersstufen, die sich im Kantonsgebiet aufhalten
-oder für die der Kanton oder die Gemeinden aufgrund anderer Erlasse zuständig sind.
+oder für die der Kanton oder die Gemeinden aufgrund anderer Erlasse
+zuständig sind.
 2
 Es regelt spezielle Hilfsangebote für besondere Bevölkerungsgruppen, insbesondere für Jugendliche, Betagte, Behinderte, Suchtgefährdete und
 Suchtkranke.
@@ -195,7 +196,8 @@ Zuständiges Departement
 Das zuständige Departement übt die Aufsicht über Heime und heimähnliche Einrichtungen aus, insbesondere über Alters-, Pflege- und Behindertenheime. Vorbehalten bleiben die Zuständigkeiten gemäss der Bildungs- und
 der Gesundheitsgesetzgebung.
 2
-Es beaufsichtigt den Vollzug der Sozialhilfe und ist Beschwerdeinstanz gemäss Artikel 54.
+Es beaufsichtigt den Vollzug der Sozialhilfe und ist Beschwerdeinstanz
+gemäss Artikel 54.
 Art. 12 *
 
 Stützpunkte, Vollzugsorgane
@@ -268,12 +270,9 @@ durch allgemeine Öffentlichkeitsarbeit sowie durch Beiträge.
 3
 Der Kanton koordiniert die vorbeugende Hilfe der öffentlichen und privaten
 Organisationen.
-Art. 18
-1
+Art. 18 *
 
-Selbsthilfe
-
-Die Sozialhilfeorgane fördern die Selbsthilfe von Einzelnen oder Gruppen.
+……
 
 3.2. Persönliche Hilfe
 Art. 19
@@ -353,7 +352,8 @@ Sie hat die notwendige medizinische Pflege zu Hause, in einem Heim oder
 im Spital zu gewährleisten.
 3
 Für die Bemessung sind in der Regel die Richtlinien der Schweizerischen
-Konferenz für öffentliche Fürsorge massgebend; über Ausnahmen entscheidet das Departement.
+Konferenz für Sozialhilfe massgebend; über Ausnahmen entscheidet das
+Departement. *
 Art. 24
 1
 
@@ -465,7 +465,7 @@ oder über die Aufnahme einer Arbeit;
 e.
 andere Verhaltensregeln, die durch die Umstände geboten sind.
 3
-Bei Missachtung von Auflagen oder Weisungen können unter vorhergehender schriftlicher Androhung Unterstützungsleistungen gekürzt werden.
+Bei Missachtung von Auflagen oder Weisungen können unter vorhergehender schriftlicher Androhung Unterstützungsleistungen gekürzt oder verweigert bzw. eingestellt werden. *
 Art. 29
 
 Nicht realisierbare Vermögenswerte
@@ -490,7 +490,7 @@ ihre Steuerakten, zu gewähren.
 Änderungen der wirtschaftlichen oder sich auf die materielle Hilfeleistung
 auswirkenden persönlichen Verhältnisse sind der unterstützenden Stelle unverzüglich mitzuteilen.
 3
-Hilfesuchenden, die ihre Mitwirkungspflichten verletzen, kann nach erfolgloser Mahnung die wirtschaftliche Hilfe gekürzt oder verweigert werden.
+Hilfesuchenden, die ihre Mitwirkungspflichten verletzen, kann nach erfolgloser Mahnung die wirtschaftliche Hilfe gekürzt oder verweigert bzw. einge stellt werden. *
 Art. 30a * Sozialinspektion
 1
 
@@ -498,21 +498,21 @@ Der Kanton kann Sozialinspektionen durchführen oder durchführen lassen,
 wenn begründeter Verdacht auf unrechtmässigen Sozialhilfebezug besteht
 und die betreffenden Abklärungen mit den Mitteln der Vollzugsorgane nicht
 getätigt werden können.
-2
-Das zuständige Departement kann entsprechende Leistungsvereinbarungen mit Dritten abschliessen.
 8
 
 VIII E/21/3
-3
+2
 
+Das zuständige Departement kann entsprechende Leistungsvereinbarungen mit Dritten abschliessen.
+3
 Sozialinspektionen sind Abklärungen namentlich durch Überwachung der
 betroffenen Person ohne ihr Wissen (Beobachtungen im Alltag, Bildaufnahmen im öffentlichen Raum usw.) sowie durch unangemeldete Besuche am
 Arbeitsort und am Wohnort. Wohnung und Arbeitsort dürfen nur mit Zustimmung der Berechtigten betreten werden.
 4
 Die Abklärung muss verhältnismässig sein, dem Zweck entsprechen und
-von einer fachlich qualifizierten Person durchgeführt werden. In die Abklärung miteinbezogen werden Personen, die im gleichen Haushalt leben wie
-die Person, die Sozialhilfeleistungen bezieht, oder die ihr gegenüber eine
-Unterhaltspflicht haben. Abgeklärt werden insbesondere folgende Einzelheiten:
+von einer fachlich qualifizierten Person durchgeführt werden. In die Abklärung miteinbezogen werden Personen, die im gleichen Haushalt leben
+wie die Person, die Sozialhilfeleistungen bezieht, oder die ihr gegenüber
+eine Unterhaltspflicht haben. Abgeklärt werden insbesondere folgende Einzelheiten:
 a.
 finanzielle Mittel, Einkünfte, Vermögen oder Naturaleinkommen in der
 Schweiz und im Ausland sowie Erwerbs- und Arbeitsfähigkeit;
@@ -553,7 +553,6 @@ Rechtmässig bezogene wirtschaftliche Hilfe ist zurückzuerstatten, wenn
 sich die finanziellen Verhältnisse der Empfänger so gebessert haben, dass
 ihnen Rückerstattung zugemutet werden kann, oder wenn sie beim Tode
 Vermögen hinterlassen.
-
 9
 
 VIII E/21/3
@@ -655,9 +654,12 @@ Aufgaben des Kantons; Kantonsbeiträge an Behinderteneinrichtungen
 
 Der Kanton koordiniert die kommunale Aufgabenerfüllung in der Betagtenund in der Behindertenhilfe.
 2
-Der Regierungsrat gewährt anerkannten öffentlichen oder privaten Institutionen mit gemeinnützigem Charakter an Neubauten, wesentliche Erweiterungsbauten und Umbauten von Behinderteneinrichtungen, die nach früherem Recht von der eidgenössischen Invalidenversicherung als beitragsberechtigt anerkannt waren, Beiträge oder zinslose Darlehen. Sie betragen
-30 Prozent der anerkannten Kosten, die nach Abzug der vom Kanton zu
-übernehmenden bisherigen Bundessubventionen (Art. 59 Abs. 4) und allfälligen anderen kantonalen Subventionen verbleiben. *
+Der Regierungsrat gewährt anerkannten öffentlichen oder privaten Institutionen mit gemeinnützigem Charakter an Neubauten, wesentliche Erweiterungsbauten und Umbauten von Behinderteneinrichtungen Beiträge oder
+zinslose Darlehen. Sie betragen 55 Prozent der anerkannten Kosten, die
+nach Abzug allfälliger Drittleistungen verbleiben. *
+3
+Der Regierungsrat gewährt im Weiteren an wesentliche Betriebseinrichtungen, die nicht im Rahmen von grösseren Neubau-, Erweiterungs- oder Umbauprojekten gemäss Absatz 2 dieses Artikels beschafft werden, Beiträge
+von 20 Prozent der anerkannten Kosten. *
 1)
 
 GS VIII E/21/10
@@ -665,12 +667,9 @@ GS VIII E/21/10
 11
 
 VIII E/21/3
-3
-
-Der Regierungsrat gewährt im Weiteren an wesentliche Betriebseinrichtungen, die nicht im Rahmen von grösseren Neubau-, Erweiterungs- oder Umbauprojekten gemäss Absatz 2 dieses Artikels beschafft werden, Beiträge
-von 20 Prozent der anerkannten Kosten. *
 4
-Der Regierungsrat kann Beiträge gemäss den Absätzen 2 und 3 auch ausser kantonalen gemeinnützigen Institutionen gewähren. *
+
+Der Regierungsrat kann Beiträge gemäss den Absätzen 2 und 3 auch ausserkantonalen gemeinnützigen Institutionen gewähren. *
 5
 Die Beitragszusicherungen können mit Auflagen und Bedingungen verbunden werden. Die Einzelheiten regelt eine regierungsrätliche Verordnung.
 Art. 39a * Konzept zur Förderung der Eingliederung von erwachsenen
@@ -684,16 +683,17 @@ Personen.
 Dieses definiert zudem den Begriff der Invalidität und der Behinderung,
 legt die Grundsätze der Behindertenpolitik fest, gilt für Wohn- und Tagesstrukturen sowie die ambulanten Dienstleistungen und regelt Verfahren und
 Zuständigkeiten.
-Art. 39b * Beiträge
+Art. 39b * Beiträge und Kostenbeteiligungen *
 1
 
 Eine kantonale Betriebsbewilligung nach Artikel 44 bildet Voraussetzung
 der Beitragsgewährung.
 2
 Soweit nicht die erwachsenen Menschen mit Behinderung oder Dritte die
-Kosten tragen, leistet der Kanton Beiträge im Rahmen der Vereinbarungen
-mit anerkannten Einrichtungen und ambulanten Dienstleistungserbringern
-und trägt die Kosten der bewilligten Leistungen von ausserkantonalen Einrichtungen.
+Kosten tragen, beteiligt sich der Kanton im Rahmen der Vereinbarungen mit
+anerkannten Einrichtungen und ambulanten Dienstleistungserbringern. An
+den Kosten einer ausserkantonalen Unterbringung beteiligt sich der Kanton,
+soweit diese notwendig ist und er dem Eintritt vorgängig zustimmt. *
 Art. 39c * Leistungsvereinbarungen
 1
 
@@ -708,6 +708,7 @@ Von Kanton oder Gemeinde mit stationärer Betagten- oder Behindertenhilfe beauft
 Behandlung und Pflege ausgeschlossen.
 2
 Der Regierungsrat regelt das Verfahren betreffend Haftung von beauftragten Organisationen des Privatrechts.
+
 12
 
 VIII E/21/3
@@ -761,8 +762,8 @@ Grundsatz
 Der Kanton ist für die Aufsicht über Alters- und Pflegeheime, über anerkannte Behinderteneinrichtungen, über Heime für Kinder und Jugendliche
 und weitere stationäre Einrichtungen für Erwachsene zuständig.
 2
-Die Aufsicht über Kinder- und Jugendheime richtet sich nach der eidgenössischen Verordnung über die Aufnahme von Kindern zur Pflege und zur
-Adoption, der kantonalen Gesundheitsgesetzgebung und Artikel 45.
+Die Aufsicht über Kinder- und Jugendheime richtet sich nach der eidgenössischen Verordnung über die Aufnahme von Kindern zur Pflege und
+zur Adoption, der kantonalen Gesundheitsgesetzgebung und Artikel 45.
 13
 
 VIII E/21/3
@@ -920,9 +921,7 @@ sich nach bisherigem Recht.
 Eine Betriebsbewilligung gemäss Artikel 44 Absatz 1 wird ohne formelles
 Bewilligungsverfahren allen Heimen erteilt, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes bestehen, unter den Geltungsbereich der Heimaufsicht fallen und noch über keine Bewilligung verfügen.
 4
-Der Kanton übernimmt die bisherigen Leistungen der Invalidenversicherung an Anstalten, Werkstätten und Wohnheime, bis ein genehmigtes Behindertenkonzept vorliegt, welches auch die Gewährung kantonaler Beiträge an
-Bau und Betrieb überregionaler Institutionen beinhaltet, mindestens jedoch
-während dreier Jahre. *
+…… *
 5
 Der Kanton richtet die bisherigen Leistungen gemäss Artikel 101bis AHVG
 an die Hilfe und Pflege zu Hause für Betagte und Behinderte weiter aus, bis
@@ -935,23 +934,23 @@ Art. 60 *
 1
 
 Auf den 1. Januar 2008 fallen die Fürsorgevermögen der Fürsorgegemeinden nach Massgabe von Artikel 151 Kantonsverfassung im Sinne einer Universalrechtsnachfolge an den Kanton. Für die Überschreibung von Grundstücken im Grundbuch werden lediglich Schreibgebühren erhoben. Der Regierungsrat regelt die Einzelheiten.
-
-1)
-
-16
-
-GS III B/1/1
-
-VIII E/21/3
 2
-
 Der Kanton tritt auf den 1. Januar 2008 anstelle der Fürsorgegemeinden in
 alle Rechte und Pflichten ein, soweit diese nicht einem Dritten zustehen
 oder von einem Dritten zu erfüllen sind. Insbesondere bleiben die Verpflichtungen der Orts- und Schulgemeinden aus der gegenseitigen Unterstützungspflicht und aus der Pflicht zur teilweisen Übernahme eines Defizits der
 Fürsorgegemeinde für das Amtsjahr 2007 vorbehalten.
 3
-Die Bestimmungen des Gemeindegesetzes 1) über die Vereinigung von
+Die Bestimmungen des Gemeindegesetzes 2) über die Vereinigung von
 Gemeinden sind sinngemäss anwendbar.
+1)
+2)
+
+16
+
+GS III B/1/1
+GS II E/2
+
+VIII E/21/3
 Art. 61 *
 
 ……
@@ -990,10 +989,6 @@ Art. 66 *
 Art. 67 *
 
 ……
-
-1)
-
-GS II E/2
 
 17
 
@@ -2106,6 +2101,96 @@ eingefügt
 
 SBE 2014 29
 
+04.05.2014
+
+01.09.2014
+
+Art. 18
+
+aufgehoben
+
+SBE 2014 40
+
+04.05.2014
+
+01.09.2014
+
+Art. 23 Abs. 3
+
+geändert
+
+SBE 2014 40
+
+04.05.2014
+
+01.09.2014
+
+Art. 28 Abs. 3
+
+geändert
+
+SBE 2014 40
+
+04.05.2014
+
+01.09.2014
+
+Art. 30 Abs. 3
+
+geändert
+
+SBE 2014 40
+
+04.05.2014
+
+01.09.2014
+
+Art. 39 Abs. 2
+
+geändert
+
+SBE 2014 40
+
+04.05.2014
+
+01.09.2014
+
+Art. 39 Abs. 4
+
+geändert
+
+SBE 2014 40
+
+04.05.2014
+
+01.09.2014
+
+Art. 39b
+
+Sachüberschrift geänd.
+
+SBE 2014 40
+
+04.05.2014
+
+01.09.2014
+
+Art. 39b Abs. 2
+
+geändert
+
+SBE 2014 40
+
+04.05.2014
+
+01.09.2014
+
+Art. 59 Abs. 4
+
+aufgehoben
+
+SBE 2014 40
+
 20
 
 VIII E/21/3
@@ -2401,6 +2486,16 @@ aufgehoben
 
 SBE X/5 294
 
+Art. 18
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 40
+
 Art. 19 Abs. 1
 
 06.05.2007
@@ -2441,6 +2536,16 @@ geändert
 
 SBE XII/4 283
 
+Art. 23 Abs. 3
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 40
+
 Art. 24a
 
 04.05.2008
@@ -2471,26 +2576,6 @@ geändert
 
 SBE XII/4 283
 
-Art. 27 Abs. 2
-
-06.05.2012
-
-01.01.2013
-
-geändert
-
-SBE XII/4 283
-
-Art. 30a
-
-06.05.2012
-
-01.01.2013
-
-eingefügt
-
-SBE XII/4 283
-
 21
 
 VIII E/21/3
@@ -2503,6 +2588,46 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 27 Abs. 2
+
+06.05.2012
+
+01.01.2013
+
+geändert
+
+SBE XII/4 283
+
+Art. 28 Abs. 3
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 40
+
+Art. 30 Abs. 3
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 40
+
+Art. 30a
+
+06.05.2012
+
+01.01.2013
+
+eingefügt
+
+SBE XII/4 283
 
 Art. 31 Abs. 2
 
@@ -2784,6 +2909,16 @@ geändert
 
 SBE IX/2 90
 
+Art. 39 Abs. 2
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 40
+
 Art. 39 Abs. 3
 
 02.05.2004
@@ -2803,6 +2938,16 @@ Art. 39 Abs. 4
 geändert
 
 SBE IX/2 90
+
+Art. 39 Abs. 4
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 40
 
 Art. 39a
 
@@ -2824,6 +2969,26 @@ eingefügt
 
 SBE XI/5 326
 
+Art. 39b
+
+04.05.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 40
+
+Art. 39b Abs. 2
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 40
+
 Art. 39c
 
 02.05.2010
@@ -2833,6 +2998,19 @@ Art. 39c
 eingefügt
 
 SBE XI/5 326
+
+22
+
+VIII E/21/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 39d
 
@@ -2913,19 +3091,6 @@ Art. 47 Abs. 2
 aufgehoben
 
 SBE X/5 294
-
-22
-
-VIII E/21/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 48
 
@@ -3066,6 +3231,16 @@ Art. 59 Abs. 4
 eingefügt
 
 SBE X/5 332
+
+Art. 59 Abs. 4
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 40
 
 Art. 59 Abs. 5
 
