@@ -1,135 +1,118 @@
 ---
 jurisdiction: "GL"
 number: "VIII C/21/1/1"
-title: "Vollzugsverordnung zu den bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Sicherheit von technischen Einrichtungen und Geräten"
+title: "Verordnung über den Vollzug der bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Produktesicherheit"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/37986/de"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20C/21/1/1/versions/1516/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7482"
-format: "pdf"
+format: "lexwork"
 ---
 
 VIII C/21/1/1
-Vollzugsverordnung zu den bundesrechtlichen
-Bestimmungen in den Bereichen Arbeit,
-Unfallverhütung und Sicherheit von technischen
-Einrichtungen und Geräten
-Vom 21. März 2006 (Stand 7. Mai 2006)
+
+Verordnung über den Vollzug der bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Produktesicherheit \*
+
+Vom 21.03.2006 (Stand 01.09.2014)
 
 Der Regierungsrat,
-gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1), das Einführungsgesetz vom 3.Mai 1992 zu den bundesrechtlichen Bestimmungen in
-den Bereichen Arbeit, Unfallverhütung und Sicherheit von technischen Einrichtungen und Geräten2) und das Einführungsgesetz vom 5. Mai 1996 über
-die Unfallversicherung3),
+
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^1], das Einführungsgesetz vom 3. Mai 1992 zu den bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Sicherheit von technischen Einrichtungen und Geräten[^2] und das Einführungsgesetz vom 5. Mai 1996 über die Unfallversicherung[^3], \*
+
 verordnet:
-Art. 1
 
-Departement für Volkswirtschaft und Inneres
+###### Art. 1 Aufsicht \*
 
-1
+<sup>1</sup> Dem Departement für Volkswirtschaft und Inneres obliegt die Aufsicht über den kantonalen Vollzug der bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Produktesicherheit. \*
 
-Dem Departement für Volkswirtschaft und Inneres obliegt die Aufsicht über
-den kantonalen Vollzug der bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Sicherheit von technischen Einrichtungen
-und Geräten.
-Art. 2
+###### Art. 2 Gesundheitsvorsorge und Berufsunfallverhütung \*
 
-Gesundheitsvorsorge und Unfallverhütung
+<sup>1</sup> Das Arbeitsinspektorat ist für die Gesundheitsvorsorge für Arbeitnehmende und für die Berufsunfallverhütung zuständig, soweit dies Sache des Kantons ist. \*
 
-1
+###### Art. 3 Plangenehmigung
 
-Mit der Gesundheitsvorsorge für Arbeitnehmer und der Berufsunfallverhütung im Allgemeinen befasst sich, soweit dies Sache des Kantons ist, das
-Arbeitsinspektorat.
-Art. 3
+<sup>1</sup> Gesuche um Genehmigungen gemäss Artikel 7 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (ArG) sind dem Arbeitsinspektorat einzureichen. \*
 
-Plangenehmigung
+###### Art. 4 Betriebsbewilligung
 
-1
+<sup>1</sup> Betriebsbewilligungen für industrielle Betriebe werden vom Arbeitsinspektorat erteilt. Dieses kann vor Beendigung der Bauarbeiten provisorische Bewilligungen zur Eröffnung eines Betriebes oder einzelner Betriebsteile erteilen. \*
 
-Gesuche um Erteilung der in Artikel 7 des Arbeitsgesetzes vorgesehenen
-Genehmigung zur Errichtung oder Umgestaltung eines industriellen Betriebes sind dem Arbeitsinspektorat einzureichen.
-Art. 4
+###### Art. 5 Planbegutachtung
 
-Betriebsbewilligung
+<sup>1</sup> Die Begutachtung im Sinne der Gesundheitsvorsorge nach Artikel 6 des Arbeitsgesetzes und der Unfallverhütung nach Artikel 82 des Bundesgesetzes über die Unfallversicherung erfolgt durch das Arbeitsinspektorat.
 
-1
+###### Art. 6 Druckgeräte \*
 
-Betriebsbewilligungen für industrielle Betriebe werden vom Arbeitsinspektorat erteilt. Dieses kann auch vor Beendigung der Bauarbeiten provisorische Bewilligungen zur Eröffnung eines Betriebes oder einzelner Betriebsteile ausstellen.
+<sup>1</sup> Geräte, für welche die eidgenössische Druckgeräteverwendungsverordnung (DGVV) gilt, unterliegen der Zuständigkeit der Schweizerischen Unfallversicherungsanstalt. \*
 
-1)
-2)
-3)
+<sup>2</sup> Druckgeräte, welche der Wärmeerzeugung dienen und die nicht unter die DGVV fallen, sind von der kantonalen Sachversicherung zu bewilligen. \*
 
-GS I A/1/1
-GS VIII C/21/1
-GS VIII D/22/1
+###### Art. 7 Sicherheit von Produkten \*
+
+<sup>1</sup> Das Arbeitsinspektorat vollzieht die dem Kanton obliegenden Aufgaben gemäss Bundesgesetz vom 12. Juni 2009 über die Produktesicherheit. \*
+
+###### Art. 8 Arbeits- und Ruhezeiten
+
+<sup>1</sup> Das Arbeitsinspektorat ist zuständig für Gesuche um Arbeitszeitbewilligungen in Abweichung von ordentlichen Arbeits- und Ruhezeiten gemäss ArG. Die Gesuche sind zu begründen. \*
+
+###### Art. 9 Beschäftigung Jugendlicher unter 15 Jahren
+
+<sup>1</sup> Die Beschäftigung Jugendlicher unter 15 Jahren bedarf einer Bewilligung des Arbeitsinspektorates. Ausgenommen sind Schnupperlehren sowie gelegentliche Ferienbeschäftigungen im Rahmen der Bundesvorschriften.
+
+###### Art. 10 Stundenpläne, Betriebsordnung
+
+<sup>1</sup> Industrielle Betriebe haben die Stundenpläne und die Betriebsordnung in drei Exemplaren dem Arbeitsinspektorat einzureichen, das sie auf ihre Übereinstimmung mit den gesetzlichen Vorschriften zu überprüfen hat.
+
+###### Art. 11 Verwaltungszwang
+
+<sup>1</sup> Zuständige Behörde zur Gewährung von Rechtshilfe bei der Vollstreckung und zur Anordnung vorsorglicher Massnahmen im Sinne von Artikel 86 des Bundesgesetzes über die Unfallversicherung und Artikel 68 der eidgenössischen Verordnung über die Verhütung von Unfällen und Berufskrankheiten ist das Arbeitsinspektorat.
+
+###### Art. 12 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
 
 SBE IX/7 391
 
-1
+# Änderungstabelle - Nach Beschluss
 
-VIII C/21/1/1
-Art. 5
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 391 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 1 | Sachüberschrift geänd. | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 1 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 2 | Sachüberschrift geänd. | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 2 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 3 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 6 | Sachüberschrift geänd. | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 6 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 6 Abs. 2 | eingefügt | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 7 | Sachüberschrift geänd. | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 7 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 8 Abs. 1 | geändert | SBE 2014 26 |
 
-Planbegutachtung
+# Änderungstabelle - Nach Artikel
 
-1
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.03.2006 | 07.05.2006 | Erstfassung | SBE IX/7 391 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Ingress | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 1 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 26 |
+| Art. 1 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 2 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 26 |
+| Art. 2 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 3 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 4 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 6 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 26 |
+| Art. 6 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 6 Abs. 2 | 22.04.2014 | 01.09.2014 | eingefügt | SBE 2014 26 |
+| Art. 7 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 26 |
+| Art. 7 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 8 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 
-Die Begutachtung im Sinne der Gesundheitsvorsorge nach Artikel 6 des
-Arbeitsgesetzes und der Unfallverhütung nach Artikel 82 des Bundesgesetzes über die Unfallversicherung erfolgt durch das Arbeitsinspektorat.
-Art. 6
-
-Druckbehälter, Dampfkessel
-
-1
-
-Soweit der Kanton zuständig ist, erteilt das Arbeitsinspektorat die Bewilligungen für Aufstellung und Betrieb von Druckbehältern (bundesrätliche Verordnung vom 19. März 1938) sowie von Dampfkesseln und Dampfgefässen
-(bundesrätliche Verordnung vom 9. April 1925).
-Art. 7
-
-Sicherheit von technischen Einrichtungen und Geräten
-
-1
-
-Die dem Kanton obliegenden Vollzugsaufgaben gemäss der Bundesgesetzgebung über die Sicherheit von technischen Einrichtungen und Geräten
-werden vom Arbeitsinspektorat wahrgenommen.
-Art. 8
-
-Arbeits- und Ruhezeiten
-
-1
-
-Gesuche um Arbeitszeitbewilligungen in Abweichung von ordentlichen Arbeits- und Ruhezeiten nach Arbeitsgesetz sind vom Arbeitgeber begründet
-und rechtzeitig einzureichen. Bewilligungsinstanz für den Zuständigkeitsbereich des Kantons ist das Arbeitsinspektorat.
-Art. 9
-
-Beschäftigung Jugendlicher unter 15 Jahren
-
-1
-
-Die Beschäftigung Jugendlicher unter 15 Jahren bedarf einer Bewilligung
-des Arbeitsinspektorates. Ausgenommen sind Schnupperlehren sowie gelegentliche Ferienbeschäftigungen im Rahmen der Bundesvorschriften.
-Art. 10
-
-Stundenpläne, Betriebsordnung
-
-1
-
-Industrielle Betriebe haben die Stundenpläne und die Betriebsordnung in
-drei Exemplaren dem Arbeitsinspektorat einzureichen, das sie auf ihre Übereinstimmung mit den gesetzlichen Vorschriften zu überprüfen hat.
-Art. 11
-
-Verwaltungszwang
-
-1
-
-Zuständige Behörde zur Gewährung von Rechtshilfe bei der Vollstreckung
-und zur Anordnung vorsorglicher Massnahmen im Sinne von Artikel 86 des
-Bundesgesetzes über die Unfallversicherung und Artikel 68 der eidgenössischen Verordnung über die Verhütung von Unfällen und Berufskrankheiten
-ist das Arbeitsinspektorat.
-Art. 12
-1
-
-Inkrafttreten
-
-Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
-
-2
+[^1]: GS I A/1/1
+[^2]: GS VIII C/21/1
+[^3]: GS VIII D/22/1
