@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/1"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/35525/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/35528/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7130"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Einführungsgesetz zur Schweizerischen
 Strafprozessordnung und zur Schweizerischen
 Jugendstrafprozessordnung
 (EG StPO)
-Vom 2. Mai 2010 (Stand 1. Januar 2013)
+Vom 2. Mai 2010 (Stand 1. September 2014)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
@@ -117,6 +117,14 @@ Die Zuständigkeit für das gleiche Verfahren bleibt bestehen, wenn sich ergibt,
 4
 Der Regierungsrat kann der Staats- und Jugendanwaltschaft weitere Aufgaben, die mit ihrer Tätigkeit oder ihren besonderen Sachkenntnissen in
 Verbindung stehen, übertragen.
+
+1)
+
+2
+
+GS V A /11/1
+
+III F/1
 Art. 8
 
 Übertretungsstrafbehörde (Art. 17 StPO)
@@ -125,13 +133,6 @@ Art. 8
 
 Die Staats- und Jugendanwaltschaft ist zuständig für die Verfolgung und
 Beurteilung von Übertretungen.
-1)
-
-2
-
-GS V A /11/1
-
-III F/1
 Art. 9
 
 Stellung
@@ -181,9 +182,6 @@ g.
 kann jederzeit Verfahren an sich ziehen oder umteilen;
 h.
 regelt die Orientierung der Öffentlichkeit zu hängigen Verfahren.
-2
-Sodann nimmt der Erste Staatsanwalt diejenigen Aufgaben wahr, die nicht
-einer anderen Stelle zukommen. Er führt zudem eigene Fälle.
 
 1)
 
@@ -192,6 +190,10 @@ GS II A /2/3
 3
 
 III F/1
+2
+
+Sodann nimmt der Erste Staatsanwalt diejenigen Aufgaben wahr, die nicht
+einer anderen Stelle zukommen. Er führt zudem eigene Fälle.
 Art. 12
 
 Staatsanwälte
@@ -202,7 +204,8 @@ Die gewählten oder vom Regierungsrat ernannten ausserordentlichen
 Staatsanwälte und Jugendanwälte führen die ihnen zugewiesenen Fälle bis
 zum rechtskräftigen Abschluss selber und sind befugt, in diesem Zusammenhang sämtliche dafür erforderlichen Handlungen vorzunehmen.
 2
-Ist ihnen zusätzlich die Leitung einer Abteilung übertragen, haben sie, neben der Führung eigener Fälle, die Befugnisse gemäss Artikel 11 Absatz 1 Buchstaben f und g.
+Ist ihnen zusätzlich die Leitung einer Abteilung übertragen, haben sie,
+neben der Führung eigener Fälle, die Befugnisse gemäss Artikel 11 Absatz 1 Buchstaben f und g.
 Art. 13
 
 Delegation von Untersuchungsbefugnissen (Art. 311 Abs. 1
@@ -243,16 +246,16 @@ Verfahrenssprache (Art. 67 Abs. 1 StPO)
 
 Die Verfahrenssprache ist Deutsch.
 
-Art. 16
-1
-
-Nationale Rechtshilfe (Art. 44 StPO)
-
-Die Strafbehörden können anderen Kantonen in Strafsachen des kantonalen Rechts Rechtshilfe gewähren.
-
 4
 
 III F/1
+Art. 16
+
+Nationale Rechtshilfe (Art. 44 StPO)
+
+1
+
+Die Strafbehörden können anderen Kantonen in Strafsachen des kantonalen Rechts Rechtshilfe gewähren.
 Art. 17
 
 Internationale Rechtshilfe (Art. 54 StPO)
@@ -269,9 +272,10 @@ Anzeigepflicht (Art. 302 Abs. 2 StPO)
 1
 
 Die Anzeigepflicht der Strafbehörden richtet sich nach Artikel 302 StPO.
-2
 Die Anzeigepflicht anderer Behörden und von Privaten richtet sich nach
 den entsprechenden Sonderbestimmungen.
+2
+
 Art. 19
 
 Mitteilungsrechte, Mitteilungspflichten und Zusammenarbeit
@@ -314,6 +318,9 @@ Vollstreckung finanzieller Leistungen (Art. 442 StPO)
 
 Der Regierungsrat bestimmt die zuständigen Behörden für das Inkasso der
 im Zusammenhang mit der Tätigkeit der Strafverfolgungsbehörden aufzuerlegenden Kosten.
+5
+
+III F/1
 Art. 23
 
 Verwendung von Bussen
@@ -322,12 +329,9 @@ Verwendung von Bussen
 
 Die verhängten Geldstrafen, Bussen und Einziehungen fallen dem Kanton
 zu (Art. 374 StGB).
-5
-
-III F/1
 2
-
-Ordnungsbussen, die eine Gemeinde ausfällt, fallen der betreffenden Gemeinde zu.
+Ordnungsbussen, die eine Gemeinde ausfällt, fallen der betreffenden
+Gemeinde zu.
 Art. 24
 
 Massnahmen zum Schutz von Personen ausserhalb eines Verfahrens (Art. 156 StPO)
@@ -367,7 +371,7 @@ Ermächtigung (Art. 7 Abs. 2 Bst. b StPO)
 
 Die Strafverfolgung gegen Mitglieder des Regierungsrates, der vom Landrat gewählten Kommissionen und der Gerichte sowie der Staatsanwälte und
 Jugendanwälte wegen im Amt begangener Verbrechen oder Vergehen kann
-nur eingeleitet werden, wenn der Landrat in geheimer Abstimmung mit absoluter Mehrheit die Ermächtigung dazu erteilt.
+nur eingeleitet werden, wenn der Landrat in geheimer Abstimmung mit absoluter Mehrheit der anwesenden Mitglieder die Ermächtigung dazu erteilt. *
 Art. 28
 1
 
@@ -378,13 +382,15 @@ kantonalen Übertretungstatbestände ermächtigen, einer fehlbaren Person
 eine angemessene Kaution abzunehmen oder bei bestimmten Übertretungen im Einverständnis mit der fehlbaren Person auf der Stelle eine Ordnungsbusse zu erheben.
 2
 Die Höchstgrenze der Ordnungsbussen beträgt 1000 Franken.
-3
-Der Regierungsrat erlässt zu den Übertretungen des kantonalen Rechts,
-die durch Ordnungsbussen zu ahnden sind, eine Verordnung, bestimmt darin den Bussenbetrag und regelt das Verfahren.
 
 6
 
 III F/1
+3
+
+Der Regierungsrat erlässt zu den Übertretungen des kantonalen Rechts,
+die durch Ordnungsbussen zu ahnden sind, eine Verordnung, bestimmt darin den Bussenbetrag und regelt das Verfahren.
+
 4.2. Verfahren bei Jugendlichen im Besonderen
 Art. 29
 
@@ -434,6 +440,10 @@ Zivilforderungen
 1
 
 Die Zivilforderungen können gestützt auf die Artikel 32 Absatz 3 und 34 Absatz 6 JStPO auf den Zivilweg verwiesen werden.
+
+7
+
+III F/1
 Art. 34
 
 Mediationsverfahren
@@ -446,11 +456,7 @@ Sie erteilen den schriftlichen Auftrag zur Durchführung der Mediation nach
 vorheriger Anhörung der Beteiligten. Die Durchführungsfrist beträgt in der
 Regel sechs Monate und kann auf begründeten Antrag der beauftragten
 Stelle verlängert werden.
-7
-
-III F/1
 3
-
 Nimmt die jugendliche Person unentschuldigt nicht an der Mediation teil,
 verweigert sie trotz Mahnung auf andere Weise die Mitarbeit oder begeht sie
 während der Dauer der Mediation weitere Straftaten, wird der Mediations versuch abgebrochen und das Verfahren auf Mitteilung der beauftragten
@@ -498,7 +504,6 @@ Aufhebung bisherigen Rechts
 
 Die Strafprozessordnung vom 2. Mai 1965 des Kantons Glarus wird mit
 dem Inkrafttreten dieses Gesetzes aufgehoben.
-
 8
 
 III F/1
@@ -534,6 +539,16 @@ geändert
 
 SBE XII/4 282
 
+04.05.2014
+
+01.09.2014
+
+Art. 27 Abs. 1
+
+geändert
+
+SBE 2014 41
+
 9
 
 III F/1
@@ -548,6 +563,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 27 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
 
 Art. 32 Abs. 1
 
