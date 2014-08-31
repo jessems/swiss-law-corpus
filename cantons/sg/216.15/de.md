@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.15"
 title: "Statut der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/76181/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/76190/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15231"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Statut
 der Pädagogischen Hochschule St.Gallen*
-vom 16. August 2007 (Stand 1. September 2013)
+vom 16. August 2007 (Stand 1. September 2014)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 erlässt
@@ -111,6 +111,13 @@ Austausch unter den Dozierenden zu fördern sowie die wissenschaftlichen Fachdis
 Die Einrichtung und Benennung der Studienbereiche werden vom Rektorat vorgenommen und dem Hochschulrat zur Kenntnis gebracht.
 3
 
+4
+
+2
+
+sGS 951.1.
+
+216.15
 Art. 6
 
 Institute
@@ -120,13 +127,6 @@ Der Hochschule können Institute ohne eigene Rechtspersönlichkeit angegliedert
 sein.
 1
 
-4
-
-2
-
-sGS 951.1.
-
-216.15
 2
 
 Die Institute sind dem Prorektorat Forschung und Weiterbildung unterstellt.*
@@ -178,6 +178,15 @@ c)* …
 d)* …
 1
 
+5
+
+Art. 1 ff. und 7 f. GPHSG, sGS 216.0. Der allgemeine Leistungsauftrag, soweit er sich nicht
+aus dem Gesetz ergibt, wird vom Kantonsrat erteilt. Der besondere Leistungsauftrag wird
+von der Regierung erteilt und vom Kantonsrat zur Kenntnis genommen.
+
+3
+
+216.15
 2
 
 …*
@@ -188,19 +197,10 @@ Weiterbildungsangebot
 
 Die Hochschule bietet Weiterbildungsveranstaltungen an, insbesondere:
 a) zur Erweiterung der Unterrichtsberechtigung;
-1
-
-5
-
-Art. 1 ff. und 7 f. GPHSG, sGS 216.0. Der allgemeine Leistungsauftrag, soweit er sich nicht
-aus dem Gesetz ergibt, wird vom Kantonsrat erteilt. Der besondere Leistungsauftrag wird
-von der Regierung erteilt und vom Kantonsrat zur Kenntnis genommen.
-
-3
-
-216.15
 b) zur Übernahme von Spezialfunktionen in Bildungsinstitutionen;
 c) zur Sicherung, Vertiefung, Aktualisierung und Ausweitung beruflicher Kompetenzen in Lehr- und anderen Berufen.
+1
+
 Das für die Weiterbildung zuständige Prorektorat koordiniert die Weiterbildungsveranstaltungen insbesondere mit der kantonalen Lehrerinnen- und Lehrerweiterbildung.
 2
 
@@ -242,17 +242,16 @@ Das Qualitätsmanagement umfasst die Qualitätsentwicklung und -sicherung mittel
 Innerhalb der Verwaltungsdirektion wird das Qualitätsmanagement grundsätzlich mit den zur Verfügung stehenden Prozessen und Instrumenten der Staatsverwaltung umgesetzt.
 2
 
+4
+
+216.15
 Bei Meinungsverschiedenheiten entscheidet die Rektorin oder der Rektor nach
 Rücksprache mit den Betroffenen und der vorgesetzten Person.
 3
 
 4
 
-4
-
 Der Hochschulrat kann periodisch die Leistungen überprüfen.
-
-216.15
 
 III. Angehörige der Hochschule
 A. Allgemeines
@@ -306,11 +305,6 @@ Die Hochschule anerkennt und wertschätzt die Diversität ihrer Angehörigen und
 fördert deren Chancengleichheit.*
 1
 
-Sie setzt sich insbesondere für die Gleichstellung von Mann und Frau ein und
-strebt eine ausgewogene Vertretung beider Geschlechter in allen Funktionen und
-Gremien an.*
-2
-
 6
 
 GPHSG, sGS 216.0.
@@ -318,6 +312,11 @@ GPHSG, sGS 216.0.
 5
 
 216.15
+Sie setzt sich insbesondere für die Gleichstellung von Mann und Frau ein und
+strebt eine ausgewogene Vertretung beider Geschlechter in allen Funktionen und
+Gremien an.*
+2
+
 Art. 20
 
 Mitwirkungsrecht
@@ -379,12 +378,12 @@ Titel können durch den Hochschulrat aberkannt werden, wenn die Inhaberin
 oder der Inhaber des Titels Interessen oder Ansehen der Hochschule in schwerwiegender Weise gefährdet.
 2
 
-Titel werden für die Dauer der Anstellung geführt. Der Hochschulrat regelt Ausnahmen.
-3
-
 6
 
 216.15
+Titel werden für die Dauer der Anstellung geführt. Der Hochschulrat regelt Ausnahmen.
+3
+
 C. Teilnehmende an Lehr- und Weiterbildungsveranstaltungen
 1. Allgemein
 Art. 26
@@ -445,6 +444,9 @@ Das zuständige Prorektorat kann die Zulassung zu Übungen, Seminaren und
 Praktika weitergehend regeln.
 2
 
+7
+
+216.15
 Art. 30
 1
 
@@ -452,11 +454,9 @@ Prüfungen
 
 Prüfungen an der Hochschule kann absolvieren, wer immatrikuliert ist.*
 
-7
-
-216.15
-Ergebnisse der Aufnahme-, Zwischen- und Diplomprüfung werden von den die
-Prüfung durchführenden Dozierenden festgesetzt, von der Prüfungskonferenz erwahrt und vom zuständigen Prorektorat eröffnet.*
+Ergebnisse der Aufnahme- und Zwischenprüfung werden von den die Prüfung
+durchführenden Dozierenden festgesetzt, von der Prüfungskonferenz erwahrt und
+vom zuständigen Prorektorat eröffnet.*
 2
 
 Disziplinarische Entscheide an schriftlichen Prüfungen trifft das zuständige Prorektorat, an mündlichen Prüfungen die durchführenden Dozierenden.*
@@ -1203,6 +1203,7 @@ Art. 19, Abs. 2
 Art. 28, Abs. 1, a)
 Art. 30, Abs. 1
 Art. 30, Abs. 2
+Art. 30, Abs. 2
 Art. 30, Abs. 3
 Art. 31
 Art. 39
@@ -1215,7 +1216,6 @@ Art. 47a
 Art. 49, Abs. 2, h)
 Art. 56a
 Art. 56a
-Art. 58, Abs. 1, a)
 
 Änderungstyp
 Grunderlass
@@ -1243,6 +1243,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 Artikeltitel geändert
 geändert
@@ -1254,7 +1255,6 @@ eingefügt
 geändert
 eingefügt
 aufgehoben
-geändert
 
 nGS-Fundstelle
 42–112
@@ -1324,6 +1324,7 @@ Vollzugsbeginn
 2013-012
 2013-012
 2013-012
+2014-065
 2013-012
 2013-012
 2013-012
@@ -1333,6 +1334,7 @@ Vollzugsbeginn
 19.06.2013
 19.06.2013
 19.06.2013
+18.06.2014
 19.06.2013
 19.06.2013
 19.06.2013
@@ -1342,6 +1344,7 @@ Vollzugsbeginn
 01.09.2013
 01.09.2013
 01.09.2013
+01.09.2014
 01.09.2013
 01.09.2013
 01.09.2013
@@ -1355,7 +1358,6 @@ Vollzugsbeginn
 2013-012
 47–40
 2013-012
-2013-012
 
 19.06.2013
 19.06.2013
@@ -1365,7 +1367,6 @@ Vollzugsbeginn
 19.06.2013
 19.06.2013
 08.12.2011
-19.06.2013
 19.06.2013
 
 01.09.2013
@@ -1377,21 +1378,25 @@ Vollzugsbeginn
 01.09.2013
 keine Angabe
 01.09.2013
-01.09.2013
 
 21
 
 216.15
 Bestimmung
+Art. 58, Abs. 1, a)
 Art. 72, Abs. 1
 
 Änderungstyp
 geändert
+geändert
 
 nGS-Fundstelle
 2013-012
+2013-012
 
 Erlassdatum Vollzugsbeginn
+19.06.2013
+01.09.2013
 19.06.2013
 01.09.2013
 
@@ -1495,9 +1500,7 @@ Art. 39
 19.06.2013
 19.06.2013
 19.06.2013
-19.06.2013
 
-01.09.2013
 01.09.2013
 01.09.2013
 01.09.2013
@@ -1511,7 +1514,6 @@ Art. 39, Abs. 4
 Art. 46
 Art. 47
 Art. 47a
-Art. 49, Abs. 2, h)
 
 22
 
@@ -1550,12 +1552,10 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
-geändert
 
 nGS-Fundstelle
 42–112
 47–40
-2013-012
 2013-012
 2013-012
 2013-012
@@ -1594,19 +1594,27 @@ Erlassdatum
 19.06.2013
 19.06.2013
 19.06.2013
+19.06.2013
+18.06.2014
 
 Vollzugsbeginn
 01.09.2013
 01.09.2013
 01.09.2013
+01.09.2013
+01.09.2014
 
 Bestimmung
+Art. 49, Abs. 2, h)
 Art. 56a
 Art. 58, Abs. 1, a)
 Art. 72, Abs. 1
+Art. 30, Abs. 2
 
 Änderungstyp
+geändert
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -1614,5 +1622,7 @@ nGS-Fundstelle
 2013-012
 2013-012
 2013-012
+2013-012
+2014-065
 
 23
