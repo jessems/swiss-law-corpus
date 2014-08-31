@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I A/2/1"
 title: "Beschluss über die Landesfarben und das Landeswappen"
 lang: "de"
-version: "1972-04-04"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20A/2/1/versions/802/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20A/2/1/versions/1504/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7033"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ I A/2/1
 
 Beschluss über die Landesfarben und das Landeswappen
 
-Vom 02.02.1959 (Stand 04.04.1972)
+Vom 02.02.1959 (Stand 01.09.2014)
 
 (Erlassen vom Regierungsrat am 2. Februar 1959)
 
@@ -25,9 +25,7 @@ Vom 02.02.1959 (Stand 04.04.1972)
 
 <sup>1</sup> Das Kantonswappen zeigt in Rot den nach rechts ausschreitenden schwarzgewandeten Glaubensboten Fridolin mit dem dem Beschauer zugewandten barhäuptigen Kopf im Nimbus, in der Rechten den Stab, in der Linken das Buch haltend. Nimbus, Buch, Stab sind golden (gelb), das Gesicht und die Hände sind silbern (weiss).
 
-###### Ziff. 3
-
-<sup>1</sup> Das Kantonswappen darf auf amtlichen Schriftstücken, auf Drucksachen, an Gebäuden, in Fahnen, auf Motorfahrzeugschildern usw. nur in Übereinstimmung mit der im Landesarchiv Glarus aufbewahrten amtlichen Vorlage verwendet werden.
+###### Ziff. 3 \* …
 
 N 23 1331
 
@@ -36,9 +34,11 @@ N 23 1331
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 02.02.1959 | 02.02.1959 | Erlass | Erstfassung | N 23 1331 |
+| 22.04.2014 | 01.09.2014 | Ziff. 3 | aufgehoben | SBE 2014 22 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.02.1959 | 02.02.1959 | Erstfassung | N 23 1331 |
+| Ziff. 3 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 22 |
