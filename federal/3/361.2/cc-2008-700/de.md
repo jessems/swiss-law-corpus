@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Verordnung vom 15. Oktober 2008 über das informatisierte Personennachweis, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei (IPAS-Verordnung)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-700-20130101-de-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-700-20140901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ im Bundesamt für Polizei
 361.2
 
 (IPAS-Verordnung)
-vom 15. Oktober 2008 (Stand am 1. Januar 2013)
+vom 15. Oktober 2008 (Stand am 1. September 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf den Artikel 19 des Bundesgesetzes vom 13. Juni 20081
@@ -287,34 +287,45 @@ den für die Erteilung von Visa zuständigen schweizerischen Vertretungen im
 Ausland;
 
 g.5 dem Nachrichtendienst des Bundes, im Rahmen seiner Tätigkeiten nach dem
-BWIS.
-2 Vorbehalten bleiben die gesetzlichen Bestimmungen über die Behandlung von
-
-erkennungsdienstlichen Daten, Daten aus Interpol, Europol, N-SIS sowie Daten über
-die Nachforschung nach vermissten Personen und Ausweisen.6
+BWIS;
+h.6 dem für das Strafregister zuständigen Dienst des Bundesamtes für Justiz für
+die Personenidentifikation im Strafregister-Informationssystem VOSTRA
+beim Verdacht auf falsch verknüpfte Daten;
+i.7
 
 2
 3
 4
 5
 6
+7
 
 4
 
+den zentralen Koordinationsstellen der Kantone für die Abklärung der gesetzlichen Voraussetzungen für die Löschung von Profilen nach den Artikeln
+
 Fassung gemäss Anhang 4 Ziff. II 16 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 SR 142.20
 SR 141.0
 Eingefügt durch Anhang 4 Ziff. II 16 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
-Eingefügt durch Anhang 4 Ziff. II 16 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
 
 IPAS-Verordnung
 
-Art. 8
-
 361.2
+
+16–19 des DNA-Profil-Gesetzes vom 20. Juni 20038 sowie für die Löschung
+der biometrischen erkennungsdienstlichen Daten nach den Artikeln 17–21
+der Verordnung vom 6. Dezember 20139 über die Bearbeitung biometrischer
+erkennungsdienstlicher Daten.
+2 Vorbehalten bleiben die gesetzlichen Bestimmungen über die Behandlung von
+
+erkennungsdienstlichen Daten, Daten aus Interpol, Europol, N-SIS sowie Daten über
+die Nachforschung nach vermissten Personen und Ausweisen.10
+Art. 8
 
 Weitere Bestimmungen zur Weitergabe von Daten
 
@@ -346,7 +357,38 @@ Aufbewahrungsdauer
 
 1 Die im IPAS gespeicherten Daten, die einen Bezug aufweisen zu den im Automa-
 
-tischen Fingerabdruck-Identifizierungssystem (V vom 21. Nov. 20017 über die Bearbeitung erkennungsdienstlicher Daten) gespeicherten Daten oder zu den im DNAProfil-Informationssystem (DNA-Profil-Verordnung vom 3. Dez. 20048) gespeicherten DNA-Profilen, werden gleichzeitig mit den entsprechenden, in diesen Informationssystemen abgelegten Daten gelöscht.
+tischen Fingerabdruck-Identifizierungssystem (V vom 6. Dez. 201311 über die
+Bearbeitung biometrischer erkennungsdienstlicher Daten) gespeicherten Daten oder
+zu den im DNA-Profil-Informationssystem (DNA-Profil-Verordnung vom 3. Dez.
+200412) gespeicherten DNA-Profilen, werden gleichzeitig mit den entsprechenden,
+in diesen Informationssystemen abgelegten Daten gelöscht.13
+
+8
+9
+10
+11
+12
+13
+
+SR 363
+SR 361.3
+Eingefügt durch Anhang 4 Ziff. II 16 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+SR 361.3
+SR 363.1
+Fassung gemäss Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+
+5
+
+361.2
+
+Polizeikoordination und Dienstleistungen
+
+1bis Ausgenommen von der Löschung nach Absatz 1 sind die «Hit»-Geschäfte nach
+Anhang 1. Sie bleiben gespeichert, solange mindestens ein Geschäft mit einer Prozesskontrollnummer der Kategorie AFIS oder DNA im IPAS verbleibt. Nach der
+Löschung der letzten noch verbliebenen Daten der Kategorien AFIS oder DNA
+bleibt das «Hit»-Geschäft noch während einer Dauer von höchstens 5 Jahren im
+IPAS gespeichert.14
 2 Bei der Löschung der DNA-Profile werden auch alle anderen, im IPAS aufbe-
 
 wahrten Daten der betroffenen Person gelöscht, wenn sich kein weiteres erkennungsdienstliches Material auf dieselbe Person bezieht. Können die weiteren im
@@ -360,38 +402,48 @@ erkennungsdienstlichen Daten mehr aufbewahrt werden.
 ausweise gespeicherten Daten werden 50 Jahre nach der ersten Erfassung gelöscht.
 Die in der Kategorie Nachforschung nach vermissten Personen gespeicherten Daten
 können so lange aufbewahrt werden, als die Betroffenen nicht gefunden sind, höchstens aber, bis diese das 99. Lebensjahr erreicht hätten.
-
-7
-8
-
-SR 361.3. Heute: V über die Bearbeitung biometrischer erkennungsdienstlicher Daten.
-SR 363.1
-
-5
-
-361.2
-
-Polizeikoordination und Dienstleistungen
-
 5 Die in der Kategorie Interpol gespeicherten Daten werden nach zehn Jahren ge-
 
 löscht.
 6 Die in der Kategorie Europol gespeicherten Daten werden entsprechend Artikel 9
 
-Ziffer 8 des Abkommen vom 24. September 20049 zwischen der Schweiz und dem
+Ziffer 8 des Abkommen vom 24. September 200415 zwischen der Schweiz und dem
 Europäischen Polizeiamt gelöscht.
 7 Die in der Kategorie N-SIS gespeicherten Daten, die als Zusatzinformation im
 Rahmen der Zusammenarbeit mit anderen Schengen-Staaten übermittelt wurden,
-werden gemäss Artikel 45 der N-SIS Verordnung vom 7. Mai 200810 gelöscht.
+werden gemäss Artikel 45 der N-SIS Verordnung vom 7. Mai 200816 gelöscht.
 8 Die im Geschäfts- und Aktenverwaltungssystem, gespeicherten Daten, die keinen
 
 Bezug aufweisen zu anderen Kategorien werden nach drei Jahren gelöscht.
+Art. 9a17
+
+Protokollierung der Löschmutationen
+
+Die Löschmutationen werden ab dem Zeitpunkt der Löschung der Daten während
+eines Jahres aufbewahrt. Sie sind ausschliesslich dem oder der Datenschutzbeauftragten des Amtes zugänglich und dürfen nur zur Überwachung der Datenschutzvorschriften verwendet werden.
+
+14
+15
+16
+17
+
+6
+
+Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+SR 0.362.2
+SR 362.0
+Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+
+IPAS-Verordnung
+
 Art. 10
+
+361.2
 
 Archivierung
 
 Die Ablieferung von Daten aus dem Informationssystem an das Bundesarchiv richtet
-sich gemäss Artikel 21 des Bundesgesetzes vom 19. Juni 199211 über den Datenschutz (DSG) und nach dem Archivierungsgesetz vom 26. Juni 199812.
+sich gemäss Artikel 21 des Bundesgesetzes vom 19. Juni 199218 über den Datenschutz (DSG) und nach dem Archivierungsgesetz vom 26. Juni 199819.
 
 4. Abschnitt: Datenschutz und Datensicherheit
 Art. 11
@@ -399,45 +451,20 @@ Art. 11
 Rechte der Betroffenen
 
 Das Recht auf Auskunft, Berichtigung oder Löschung von Daten richtet sich nach
-den Bestimmungen des DSG13. Für Daten, die durch Interpol vermittelt wurden,
-bleibt Artikel 13 der Verordnung vom 1. Dezember 198614 über das Nationale
+den Bestimmungen des DSG20. Für Daten, die durch Interpol vermittelt wurden,
+bleibt Artikel 13 der Verordnung vom 1. Dezember 198621 über das Nationale
 Zentralbüro Interpol Bern vorbehalten. Für Daten, die durch Europol vermittelt
-wurden, bleibt Artikel 7 Ziffer 5 des Abkommens vom 24. September 200415 zwischen der Schweiz und dem Europäischen Polizeiamt vorbehalten. Für Daten, die
-einen Bezug aufweisen zu einer Ausschreibung im N-SIS, bleibt Artikel 49 der NSIS-Verordnung vom 7. Mai 200816 vorbehalten. Für den Eintrag von Daten ins
+wurden, bleibt Artikel 7 Ziffer 5 des Abkommens vom 24. September 200422 zwischen der Schweiz und dem Europäischen Polizeiamt vorbehalten. Für Daten, die
+einen Bezug aufweisen zu einer Ausschreibung im N-SIS, bleibt Artikel 49 der NSIS-Verordnung vom 7. Mai 200823 vorbehalten. Für den Eintrag von Daten ins
 Geschäfts- und Aktenverwaltungssystem von fedpol, die in die Zuständigkeit der
 BKP fallen, bleibt Artikel 8 BPI vorbehalten.
-
-9
-10
-11
-12
-13
-14
-15
-16
-
-6
-
-SR 0.362.2
-SR 362.0
-SR 235.1
-SR 152.1
-SR 235.1
-SR 351.21
-SR 0.362.2
-SR 362.0
-
-IPAS-Verordnung
-
 Art. 12
-
-361.2
 
 Datensicherheit
 
 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
-199317 zum Bundesgesetz über den Datenschutz, die Bundesinformatikverordnung
-vom 26. September 200318 sowie die Weisungen des Informatikrates Bund vom
+199324 zum Bundesgesetz über den Datenschutz, die Bundesinformatikverordnung
+vom 26. September 200325 sowie die Weisungen des Informatikrates Bund vom
 27. September 2004 über die Informatiksicherheit in der Bundesverwaltung.
 Art. 13
 
@@ -450,17 +477,23 @@ Art. 14
 
 Aufhebung bisherigen Rechts
 
-Die IPAS-Verordnung vom 21. November 200119 wird aufgehoben.
-Art. 15
-
-Inkrafttreten
-
-Diese Verordnung tritt am 5. Dezember 2008 in Kraft.
-
-17
+Die IPAS-Verordnung vom 21. November 200126 wird aufgehoben.
 18
 19
+20
+21
+22
+23
+24
+25
+26
 
+SR 235.1
+SR 152.1
+SR 235.1
+SR 351.21
+SR 0.362.2
+SR 362.0
 SR 235.11
 SR 172.010.58
 [AS 2002 111, 2004 4813 Anhang Ziff. 10, 2006 945]
@@ -468,13 +501,25 @@ SR 172.010.58
 7
 
 361.2
+Art. 15
 
 Polizeikoordination und Dienstleistungen
+
+Inkrafttreten
+
+Diese Verordnung tritt am 5. Dezember 2008 in Kraft.
+
+8
+
+361.2
+
+IPAS-Verordnung
 
 Anhang 1
 (Art. 4 Abs. 3)
 
 Datenkatalog
+
 IPAS
 (Kategorien AFIS-DNA, Interpol, EUROPOL, NSIS, Nachforschung
 nach vermissten Personen und Identitätsausweise)
@@ -527,9 +572,6 @@ Heimatort
 18. Identisch oder nicht identisch mit einer gleichnamigen, im System verzeichneten Person
 19. Person(en) im selben Haushalt wie die physische Person
 Stämme juristischer Personen
-
-8
-
 1.
 
 Nummer
@@ -541,12 +583,15 @@ Name
 3.
 
 Sitz
+9
+
+361.2
+
+Polizeikoordination und Dienstleistungen
 
 4.
 
 Staatsangehörigkeit
-
-IPAS-Verordnung
 
 5.
 
@@ -567,8 +612,6 @@ Adresse
 9.
 
 Andere Namen und Kennzeichen
-
-361.2
 
 10. Identisch oder nicht identisch mit einer gleichnamigen, im System verzeichneten Person
 Stämme von Objekten
@@ -638,6 +681,9 @@ Datum und Aktennummer
 Bemerkungen
 
 Geschäfte der natürlichen und juristischen Personen und der Objekte
+
+10
+
 1.
 
 Nummer
@@ -662,14 +708,11 @@ Für die erkennungsdienstliche Behandlung zuständige Behörde
 
 Grund der Meldung/Grund der erkennungsdienstlichen Behandlung
 
+IPAS-Verordnung
+
 7.
 
 Datum der Meldung/Datum der erkennungsdienstlichen Behandlung
-9
-
-361.2
-
-Polizeikoordination und Dienstleistungen
 
 8.
 
@@ -678,6 +721,8 @@ Ort der Meldung/Ort der erkennungsdienstlichen Behandlung
 9.
 
 Priorität
+
+361.2
 
 10. Frist
 11. Referenz
@@ -710,11 +755,11 @@ Anmerkungen (Fragen und Antworten in Bezug auf das Geschäft)
 
 6.
 
-Massnahmen20
+Massnahmen27
 
 7.
 
-Anmerkungen (Text bestehend aus 600 Zeichen über Vorgänge und Tatbestände, die die Person oder das Objekt betreffen.)21
+Anmerkungen (Text bestehend aus 600 Zeichen über Vorgänge und Tatbestände, die die Person oder das Objekt betreffen.)28
 
 8.
 
@@ -722,10 +767,8 @@ Besondere Bemerkungen
 
 Geschäfts- und Aktenverwaltungssystem von fedpol
 
-20
-21
-
-10
+27
+28
 
 1.
 
@@ -749,9 +792,11 @@ AFIS-DNA verwendet.
 Das unter Punkt 7 aufgeführte Datenfeld wird nur für die Kategorien Interpol,
 Nachforschung nach vermissten Personen und Identitätsausweise verwendet.
 
-IPAS-Verordnung
+11
 
 361.2
+
+Polizeikoordination und Dienstleistungen
 
 5.
 
@@ -776,13 +821,13 @@ Angaben zur Person, auf die das Fahrzeug zugelassen ist)
 
 Objekte (Nummer, Typ, Anmerkungen)
 
-11
+12
 
 361.2
 
-Polizeikoordination und Dienstleistungen
+IPAS-Verordnung
 
-Anhang 222
+Anhang 229
 (Art. 6 Abs. 2)
 
 IPAS Zugriffsrechte
@@ -799,9 +844,9 @@ Zentralstellen Sprengstoff, Pyrotechnik und
 Waffen
 Fachbereich Hooliganismus
 
-22
+29
 
-12
+13
 
 INTERPOL
 
@@ -965,7 +1010,7 @@ Fassung gemäss Anhang 4 Ziff. II 16 der V vom 4. Dez. 2009 über den Nachrichte
 
 361.2
 
-IPAS-Verordnung
+Polizeikoordination und Dienstleistungen
 
 Bundeskriminalpolizei
 AFIS-DNA
@@ -976,8 +1021,8 @@ G
 Zeugenschutzstelle
 G
 Abteilung Koordination:
-G
 Kommissariat PP, BM, MM und AOK
+G
 Abteilung EFI:
 Kommissariat Kontrolle JANUS&IPAS
 G
@@ -1211,7 +1256,7 @@ Kommissariat CCPD/Europol
 Kommissariat Polizeiattachés
 Kommissariat Internat. Identifizierungen
 
-13
+14
 
 INTERPOL
 
@@ -1415,7 +1460,7 @@ A
 
 361.2
 
-Polizeikoordination und Dienstleistungen
+IPAS-Verordnung
 
 Stab
 AFIS-DNA
@@ -1537,7 +1582,7 @@ ausländische Vertretungen (SMAV)
 Kommissariat Sicherheit ausländische
 Besucher (SAB)
 
-14
+15
 
 DO GS
 
@@ -1609,7 +1654,7 @@ G
 
 361.2
 
-IPAS-Verordnung
+Polizeikoordination und Dienstleistungen
 
 Informatik-Leistungserbringer
 AFIS-DNA
@@ -1722,7 +1767,7 @@ Datenerfassung / Triage
 OSINT
 Ausländerdienst
 
-15
+16
 
 G
 G
@@ -1843,7 +1888,7 @@ GI
 
 361.2
 
-Polizeikoordination und Dienstleistungen
+IPAS-Verordnung
 
 AFIS-DNA
 ST
@@ -1863,7 +1908,7 @@ GS
 GI
 GAV
 
-16
+17
 
 G
 G
@@ -1930,3 +1975,9 @@ GI
 
 –
 –
+
+361.2
+
+18
+
+Polizeikoordination und Dienstleistungen
