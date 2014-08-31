@@ -3,23 +3,23 @@ jurisdiction: "GL"
 number: "II C/1/2"
 title: "Verordnung über den Vollzug der Lohnverordnung"
 lang: "de"
-version: "2013-03-19"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20C/1/2/versions/999/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20C/1/2/versions/1563/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7203"
 format: "lexwork"
 ---
 
 II C/1/2
 
-Vollzugsverordnung zur Lohnverordnung
+Verordnung über den Vollzug der Lohnverordnung \*
 
-Vom 02.07.2009 (Stand 19.03.2013)
+Vom 02.07.2009 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
 gestützt auf die Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals[^1],
 
-beschliesst:
+verordnet:
 
 ###### Art. 1 \* Abrechnungskreise
 
@@ -83,7 +83,7 @@ beschliesst:
 
 ###### Art. 8 Inkrafttreten
 
-<sup>1</sup> Diese Vollzugsverordnung tritt am 1. Januar 2010 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2010 in Kraft. \*
 
 SBE XI/4 259
 
@@ -102,12 +102,15 @@ SBE XI/4 259
 | 19.03.2013 | 19.03.2013 | Art. 3 Abs. 5 | geändert | SBE 2013 11 |
 | 19.03.2013 | 19.03.2013 | Art. 3 Abs. 6 | eingefügt | SBE 2013 11 |
 | 19.03.2013 | 19.03.2013 | Art. 3 Abs. 7 | eingefügt | SBE 2013 11 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 8 Abs. 1 | geändert | SBE 2014 23 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.07.2009 | 01.01.2010 | Erstfassung | SBE XI/4 259 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
 | Art. 1 | 10.05.2011 | 01.06.2011 | totalrevidiert | SBE XII/2 122 |
 | Art. 3 Abs. 3 | 10.05.2011 | 01.06.2011 | geändert | SBE XII/2 122 |
 | Art. 3 Abs. 3 | 19.03.2013 | 19.03.2013 | geändert | SBE 2013 11 |
@@ -118,5 +121,6 @@ SBE XI/4 259
 | Art. 4 Abs. 3 | 10.05.2011 | 01.06.2011 | geändert | SBE XII/2 122 |
 | Art. 5 Abs. 3 | 10.05.2011 | 01.06.2011 | geändert | SBE XII/2 122 |
 | Art. 6 Abs. 2 | 10.05.2011 | 01.06.2011 | geändert | SBE XII/2 122 |
+| Art. 8 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
 
 [^1]: GS II C/1/1
