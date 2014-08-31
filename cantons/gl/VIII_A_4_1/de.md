@@ -1,24 +1,23 @@
 ---
 jurisdiction: "GL"
 number: "VIII A/4/1"
-title: "Vollzugsverordnung zur eidgenössischen Heil- und Betäubungsmittelgesetzgebung"
+title: "Verordnung über den Vollzug der eidgenössischen Heil- und Betäubungsmittelgesetzgebung"
 lang: "de"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/38391/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/38393/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7540"
 format: "pdf"
 ---
 
 VIII A/4/1
-Vollzugsverordnung zur eidgenössischen Heil- und
-Betäubungsmittelgesetzgebung
+Verordnung über den Vollzug der eidgenössischen Heilund Betäubungsmittelgesetzgebung *
 (Vollzugsverordnung zu HMG und BetmG)
-Vom 24. März 2009 (Stand 1. Mai 2009)
+Vom 24. März 2009 (Stand 1. September 2014)
 
 Der Regierungsrat,
 gestützt auf die Artikel 53, 56 und 57 des Gesetzes vom 6. Mai 2007 über
 das Gesundheitswesen (Gesundheitsgesetz) 1),
-beschliesst:
+verordnet:
 
 1. Allgemeine Bestimmungen
 Art. 1
@@ -228,7 +227,8 @@ Räumlichkeiten und Einrichtungen
 Die Detailhandelsbetriebe müssen über die erforderlichen Räumlichkeiten
 und Einrichtungen verfügen.
 2
-Die Räumlichkeiten und Einrichtungen dürfen keinen betriebsfremden Zwecken dienen.
+Die Räumlichkeiten und Einrichtungen dürfen keinen betriebsfremden
+Zwecken dienen.
 3
 Die Räume dürfen für Unbefugte nicht zugänglich sein.
 4
@@ -921,7 +921,7 @@ Aufhebung bisherigen Rechts
 1
 
 Gestützt auf Artikel 64 Absatz 2 des Gesundheitsgesetzes vom 6. Mai 2007
-werden mit dem Inkrafttreten dieser Vollzugsverordnung aufgehoben:
+werden mit dem Inkrafttreten dieser Verordnung aufgehoben: *
 a.
 das Vollziehungsgesetz vom 5. Mai 1957 zum Vollziehungsgesetz zum
 Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel;
@@ -943,3 +943,73 @@ von Artikel 40 gelten die bisher im Kanton bestehenden Abgabeermächtigungen von
 weiter.
 
 16
+
+VIII A/4/1
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 23
+
+22.04.2014
+
+01.09.2014
+
+Art. 59 Abs. 1
+
+geändert
+
+SBE 2014 23
+
+17
+
+VIII A/4/1
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 23
+
+Art. 59 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 23
+
+18
