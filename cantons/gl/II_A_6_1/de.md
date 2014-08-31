@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/1"
 title: "Gesetz über das Personalwesen"
 lang: "de"
-version: "2014-06-25"
-source: "https://www.lexfind.ch/tolv/36779/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/36781/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7320"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 II A/6/1
 Gesetz über das Personalwesen
 (Personalgesetz)
-Vom 5. Mai 2002 (Stand 25. Juni 2014)
+Vom 5. Mai 2002 (Stand 1. September 2014)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -60,8 +60,7 @@ im Rahmen ihrer Kompetenzen die Mitarbeiterinteressen wahr. Sie ist Mittlerin zw
 3
 Der Regierungsrat lädt die Personalvertretung zur Stellungnahme ein, bevor er Vorschriften erlässt oder ändert, welche die Rechtsstellung des Personals betreffen.
 4
-Der Regierungsrat regelt die Einzelheiten wie Wahl, Konstituierung und
-Zusammenarbeit.
+Der Regierungsrat regelt die Einzelheiten wie Wahl, Konstituierung und Zusammenarbeit.
 2
 
 SBE VIII/4 238
@@ -84,9 +83,11 @@ Rechtsnatur der Arbeitsverhältnisse
 1
 
 Die Arbeitsverhältnisse beruhen grundsätzlich auf einem im Rahmen der
-gesetzlichen Bestimmungen abgeschlossenen öffentlich-rechtlichen Arbeitsvertrag.
+gesetzlichen Bestimmungen abgeschlossenen öffentlich-rechtlichen
+Arbeitsvertrag.
 2
-Privatrechtliche Arbeitsverhältnisse sind zulässig, soweit die Spezialgesetzgebung solche vorsieht. Im Übrigen kann in besonderen Fällen ein privatrechtlicher Arbeitsvertrag abgeschlossen werden, namentlich bei Aushilfspersonal, Lehr- und Praktikumsverhältnissen und befristeten Arbeitsverhältnissen.
+Privatrechtliche Arbeitsverhältnisse sind zulässig, soweit die Spezialgesetzgebung solche vorsieht. Im Übrigen kann in besonderen Fällen ein
+privatrechtlicher Arbeitsvertrag abgeschlossen werden, namentlich bei Aushilfspersonal, Lehr- und Praktikumsverhältnissen und befristeten Arbeitsverhältnissen.
 Art. 7 *
 
 Zuständigkeit für personalrechtliche Entscheide
@@ -162,7 +163,8 @@ Begründung der Arbeitsverhältnisse
 Das Arbeitsverhältnis wird grundsätzlich durch einen schriftlichen Vertrag
 begründet.
 2
-Bei dem vom Landrat gewählten Personal erfolgt die Begründung des Arbeitsverhältnisses durch die Wahl; die Anstellungsbedingungen werden
+Bei dem vom Landrat gewählten Personal erfolgt die Begründung des
+Arbeitsverhältnisses durch die Wahl; die Anstellungsbedingungen werden
 durch eine Anstellungsverfügung des Regierungsrates geregelt. *
 Art. 12
 
@@ -331,6 +333,11 @@ Amtsgeheimnis
 Wer im Staatsdienst steht, unterliegt dem Amtsgeheimnis. Artikel 27 des
 Regierungs- und Verwaltungsorganisationsgesetzes 1) bzw. Artikel 3b des
 Gerichtsorganisationsgesetzes gilt sinngemäss
+2
+Der Regierungsrat kann die Entbindung der zur Verwaltung gehörenden
+Angestellten vom Amtsgeheimnis im Sinne von Artikel 320 Absatz 2 StGB an
+eine andere als die für personalrechtliche Entscheide zuständige Behörde
+übertragen. *
 Art. 27
 
 Nebenberuf, Nebenbeschäftigung und öffentliches Amt
@@ -359,8 +366,6 @@ b. * der Leiter oder die Leiterin der Finanzkontrolle;
 c. * Angestellte, die direkt einer Departementsvorsteherin oder einem Departementsvorsteher unterstellt sind;
 d. * Angestellte, die direkt einer Person gemäss Buchstabe c unterstellt
 sind und eine Verwaltungseinheit leiten;
-e. * die Mitglieder der Leitungen von ausgegliederten Verwaltungseinheiten und von selbstständigen Aufgabenträgern des kantonalen öffentlichen Rechts;
-f. * die Mitglieder der Schulleitungen kantonaler Schulen;
 1)
 
 6
@@ -368,6 +373,8 @@ f. * die Mitglieder der Schulleitungen kantonaler Schulen;
 GS II A/3/2
 
 II A/6/1
+e. * die Mitglieder der Leitungen von ausgegliederten Verwaltungseinheiten und von selbstständigen Aufgabenträgern des kantonalen öffentlichen Rechts;
+f. * die Mitglieder der Schulleitungen kantonaler Schulen;
 g. * die ordentlichen Staats- und Jugendanwältinnen und -anwälte;
 h. * die ordentlichen Gerichtsschreiberinnen und -schreiber.
 Art. 29
@@ -421,13 +428,6 @@ a.
 den Wohnsitz an einem bestimmten Ort oder in einem bestimmten Gebiet zu nehmen oder
 b.
 eine Dienstwohnung zu beziehen.
-Art. 35
-
-Administrativuntersuchung
-
-1
-
-Bestehen Anhaltspunkte, dass Pflichten verletzt worden sind, kann die zuständige Behörde zur Klärung des Sachverhalts eine Administrativuntersuchung einleiten.
 
 1)
 2)
@@ -438,6 +438,13 @@ GS I A/1/1
 7
 
 II A/6/1
+Art. 35
+
+Administrativuntersuchung
+
+1
+
+Bestehen Anhaltspunkte, dass Pflichten verletzt worden sind, kann die zuständige Behörde zur Klärung des Sachverhalts eine Administrativuntersuchung einleiten.
 Art. 36
 
 Vorsorgliche Massnahmen
@@ -447,8 +454,8 @@ Vorsorgliche Massnahmen
 Die zuständige Behörde trifft die notwendigen vorsorglichen Massnahmen,
 wenn der geordnete Vollzug der Aufgaben gefährdet ist.
 2
-Ist der Vollzug von Aufgaben durch Gründe gefährdet, die in der angestellten Person liegen, so kann die zuständige Behörde insbesondere das Arbeitsverhältnis mit der Person vorläufig einstellen oder sie versetzen sowie
-den Lohn und weitere Leistungen kürzen oder streichen.
+Ist der Vollzug von Aufgaben durch Gründe gefährdet, die in der angestell ten Person liegen, so kann die zuständige Behörde insbesondere das
+Arbeitsverhältnis mit der Person vorläufig einstellen oder sie versetzen sowie den Lohn und weitere Leistungen kürzen oder streichen.
 3
 Erweisen sich vorsorgliche Massnahmen als ungerechtfertigt, so werden
 die betroffenen Angestellten wieder in ihre Rechte eingesetzt. Zurückbehaltene Beträge auf Lohn oder auf weitere Leistungen werden ausbezahlt.
@@ -486,27 +493,28 @@ Beendigung infolge Erreichen des AHV-Alters;
 l.
 Tod.
 Art. 38
+1
 
 Form
 
-1
-
 Das Arbeitsverhältnis endet formlos durch Ablauf der befristeten Anstellung und durch Tod. Für die übrigen Beendigungen bedarf es einer schriftlichen Mitteilung oder Vereinbarung.
-2
-Beendigungen seitens des Kantons sind zu begründen. Beendigungen seitens der Angestellten müssen begründet werden, wenn es um die Auflösung
-des Arbeitsverhältnisses aus wichtigen Gründen (Art. 42) geht sowie wenn
-der Kanton für eine anderweitige Beendigung eine Begründung verlangt.
-Art. 39
-1
 
-Ordentliche Kündigung
-
-Die Arbeitsverhältnisse können beidseitig unter Einhaltung der gesetzlichen oder vereinbarten Fristen und Termine aufgelöst werden.
 8
 
 II A/6/1
 2
 
+Beendigungen seitens des Kantons sind zu begründen. Beendigungen seitens der Angestellten müssen begründet werden, wenn es um die Auflösung
+des Arbeitsverhältnisses aus wichtigen Gründen (Art. 42) geht sowie wenn
+der Kanton für eine anderweitige Beendigung eine Begründung verlangt.
+Art. 39
+
+Ordentliche Kündigung
+
+1
+
+Die Arbeitsverhältnisse können beidseitig unter Einhaltung der gesetzlichen oder vereinbarten Fristen und Termine aufgelöst werden.
+2
 Kündigungen seitens des Kantons müssen durch einen sachlichen Grund
 gerechtfertigt sein.
 3
@@ -556,6 +564,10 @@ Einhaltung von Fristen jederzeit aufgelöst werden.
 Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein die
 Fortsetzung des Arbeitsverhältnisses bis zum nächstmöglichen ordentlichen
 Beendigungstermin nicht zumutbar ist.
+
+9
+
+II A/6/1
 Art. 43
 
 Altersrücktritt
@@ -568,11 +580,7 @@ Erreichen des 63. Altersjahres ordentlich, unter Einhaltung einer sechsmonatigen
 Während der Zeitdauer des vorzeitigen Altersrücktritts haben sie nach Erreichen von mindestens 20 Dienstjahren beim Kanton Anspruch auf eine
 Rente im Umfang von 90 Prozent der maximalen einfachen AHV-Altersrente.
 Bei Teilzeitbeschäftigung vermindert sich die Rente anteilsmässig.
-9
-
-II A/6/1
 3
-
 In finanziellen Härtefällen kann, zusätzlich zur Rente, wie sie gemäss Absatz 2 zur Auszahlung gelangt, die während der Zeitdauer des vorzeitigen
 Altersrücktritts entstehende Schmälerung der Vorsorgeleistung im Rahmen
 der entgangenen Prämienzahlungen durch eine Einlage des Kantons in die
@@ -613,17 +621,16 @@ Erfolgt weder die Fortsetzung des bisherigen noch die Begründung eines
 andern Arbeitsverhältnisses beim Kanton, ohne dass dies von der betroffenen Person zu vertreten ist, so hat diese Anspruch auf Entschädigung. Die
 Entschädigung bemisst sich nach den besonderen Umständen und beträgt
 höchstens ein Jahresgehalt.
+10
+
+II A/6/1
 3
+
 Bei ungerechtfertigter fristloser Entlassung besteht überdies Anspruch auf
 Ersatz dessen, was Angestellte verdient hätten, wenn das Arbeitsverhältnis
 unter Einhaltung der Kündigungsfrist oder durch Ablauf der bestimmten Vertragszeit beendigt worden wäre. Die Angestellten müssen sich dabei anrechnen lassen, was sie infolge Beendigung des Arbeitsverhältnisses
 erspart haben und was sie durch anderweitige Arbeit verdient oder zu verdienen absichtlich unterlassen haben.
-
-10
-
-II A/6/1
 4
-
 Bei ungerechtfertigter Versetzung in den Ruhestand wird anstelle einer
 Entschädigung gemäss Absatz 2 zusätzlich zur allfälligen Rente gemäss Artikel 43 Absatz 2 die während der Zeitdauer des vorzeitigen und ordentlichen Altersrücktritts entstehende Schmälerung der Vorsorgeleistung im
 Rahmen der entgangenen Prämienzahlungen durch eine Einlage des
@@ -666,13 +673,9 @@ Massnahmen bei Verletzung der Pflichten
 
 1
 
-Die vorsätzliche oder fahrlässige Verletzung von Pflichten kann disziplina risch geahndet werden. Als Disziplinarmassnahmen fallen Verweis, Kürzung
+Die vorsätzliche oder fahrlässige Verletzung von Pflichten kann disziplinarisch geahndet werden. Als Disziplinarmassnahmen fallen Verweis, Kürzung
 oder Aufhebung der ordentlichen Besoldungserhöhung, vorübergehende
 Einstellung der Tätigkeit, Versetzung ins provisorische Arbeitsverhältnis, Androhung der Entlassung und Entlassung in Betracht.
-2
-Disziplinarbehörden sind die jeweiligen zuständigen Behörden gemäss Artikel 7. Sie erstatten dem Landrat Bericht über Versetzungen ins provisorische Arbeitsverhältnis und Entlassungen von durch die Landsgemeinde
-oder dem Landrat gewähltem Personal. *
-
 1)
 
 GS II A/2/3
@@ -680,6 +683,10 @@ GS II A/2/3
 11
 
 II A/6/1
+2
+
+Disziplinarbehörden sind die jeweiligen zuständigen Behörden gemäss Artikel 7. Sie erstatten dem Landrat Bericht über Versetzungen ins provisorische Arbeitsverhältnis und Entlassungen von durch die Landsgemeinde
+oder dem Landrat gewähltem Personal. *
 Art. 51
 
 Übrige Bestimmungen
@@ -729,19 +736,18 @@ verfügt werden.
 3
 Beschwerden gegen vorsorgliche Massnahmen gemäss Artikel 36 und gegen Beendigungen von Arbeitsverhältnissen aus wichtigen Gründen gemäss
 Artikel 42 kommt nur aufschiebende Wirkung zu, sofern dies die Beschwerdeinstanz anordnet.
-4
-Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen und Entscheide gestützt auf dieses Gesetz und seine Ausführungsbestimmungen
-nach dem Verwaltungsrechtspflegegesetz. 2)
 
 1)
-2)
 
 12
 
 GS I F
-GS III G/1
 
 II A/6/1
+4
+
+Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen und Entscheide gestützt auf dieses Gesetz und seine Ausführungsbestimmungen
+nach dem Verwaltungsrechtspflegegesetz. 2)
 Art. 56
 
 Ausführungsbestimmungen und -vereinbarungen
@@ -784,6 +790,14 @@ nicht gemäss den Regelbestimmungen dieses Gesetzes in ein unbefristetes
 Arbeitsverhältnis übernommen werden, so ist dies wie eine ordentliche Kündigung zu eröffnen und zu begründen.
 4
 Für Arbeitsverhältnisse, die beim Inkrafttreten des Personalgesetzes bereits gekündigt, aber noch nicht aufgelöst sind, gilt bisheriges Recht.
+
+2)
+
+GS III G/1
+
+13
+
+II A/6/1
 Art. 59
 
 Vollzug
@@ -792,10 +806,6 @@ Vollzug
 
 Der Regierungsrat bzw. die Verwaltungskommission der Gerichte ist mit
 dem Vollzug beauftragt.
-
-13
-
-II A/6/1
 Art. 60
 
 Aufhebung bisherigen Rechts
@@ -1067,6 +1077,16 @@ eingefügt
 
 SBE 2013 19
 
+04.05.2014
+
+01.09.2014
+
+Art. 26 Abs. 2
+
+eingefügt
+
+SBE 2014 41
+
 15
 
 II A/6/1
@@ -1191,6 +1211,16 @@ Art. 26
 totalrevidiert
 
 SBE IX/2 122
+
+Art. 26 Abs. 2
+
+04.05.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 41
 
 Art. 28 Abs. 1
 
