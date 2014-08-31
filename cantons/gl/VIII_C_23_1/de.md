@@ -1,105 +1,90 @@
 ---
 jurisdiction: "GL"
 number: "VIII C/23/1"
-title: "Vollzugsverordnung zum Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit"
+title: "Verordnung über den Vollzug des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/38456/de"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20C/23/1/versions/1514/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7548"
-format: "pdf"
+format: "lexwork"
 ---
 
 VIII C/23/1
-Vollzugsverordnung zum Bundesgesetz über
-Massnahmen zur Bekämpfung der Schwarzarbeit
-Vom 9. Oktober 2007 (Stand 1. Januar 2008)
+
+Verordnung über den Vollzug des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit \*
+
+Vom 09.10.2007 (Stand 01.09.2014)
 
 Der Regierungsrat,
-gestützt auf das Bundesgesetz vom 17. Juni 2005 über Massnahmen zur
-Bekämpfung der Schwarzarbeit (BGSA) und die Verordnung vom 6. September 2006 über Massnahmen zur Bekämpfung der Schwarzarbeit (VOSA),
+
+gestützt auf das Bundesgesetz vom 17. Juni 2005 über Massnahmen zur Bekämpfung der Schwarzarbeit (BGSA) und die Verordnung vom 6. September 2006 über Massnahmen zur Bekämpfung der Schwarzarbeit (VOSA),
+
 verordnet:
-Art. 1
 
-Zweck
+###### Art. 1 Zweck
 
-1
+<sup>1</sup> Diese Verordnung regelt den Vollzug des BGSA sowie der VOSA. \*
 
-Die Vollzugsverordnung regelt den Vollzug des Bundesgesetzes über
-Massnahmen zur Bekämpfung der Schwarzarbeit sowie der Verordnung
-über Massnahmen zur Bekämpfung der Schwarzarbeit.
-Art. 2
+###### Art. 2 Kontrollorgan
 
-Kontrollorgan
+<sup>1</sup> Die Abteilung Arbeit (Abteilung) wird als Kontrollorgan im Sinne von Artikel 4 Absatz 1 BGSA eingesetzt.
 
-1
+###### Art. 3 Aufgaben
 
-Die Abteilung Arbeit (Abteilung) wird als Kontrollorgan im Sinne von Artikel 4 Absatz 1 BGSA eingesetzt.
-Art. 3
+<sup>1</sup> Die Abteilung erfüllt die ihr vom Bundesrecht zugewiesenen Aufgaben. Für die Erfüllung der Aufgaben kann sie externe Fachleute beiziehen.
 
-Aufgaben
+###### Art. 4 Delegation von Kontrolltätigkeiten
 
-1
+<sup>1</sup> Die Abteilung kann die vom Bundesrecht zugewiesenen Kontrollaufgaben an Dritte übertragen.
 
-Die Abteilung erfüllt die ihr vom Bundesrecht zugewiesenen Aufgaben. Für
-die Erfüllung der Aufgaben kann sie externe Fachleute beiziehen.
-Art. 4
+<sup>2</sup> Umfang des Kontrollauftrages, insbesondere das Ausmass der Kontrolltätigkeit sowie die Entschädigung, sind in einer Leistungsvereinbarung zu regeln. \*
 
-Delegation von Kontrolltätigkeiten
+<sup>3</sup> Ein paritätisches Organ eines Gesamtarbeitsvertrages kann ausschliesslich Betriebe kontrollieren, welche dem betreffenden Gesamtarbeitsvertrag unterstehen. \*
 
-1
+<sup>4</sup> Personen, die in einem kantonalen Kontrollorgan oder für ein solches Organ oder als Fachleute tätig sind, dürfen auf keinen Fall in einem direkten wirtschaftlichen Konkurrenzverhältnis zu den kontrollierten Personen stehen.
 
-Die Abteilung kann die vom Bundesrecht zugewiesenen Kontrollaufgaben
-an Dritte übertragen.
-2
-In einer Leistungsvereinbarung ist der Delegationsumfang, die Dichte der
-Kontrolltätigkeit in Bezug auf das BGSA und die Entschädigung zu bezeichnen.
-3
-Ein paritätisches Organ, an das Kontrolltätigkeiten delegiert werden, kann
-lediglich Betriebe kontrollieren, die dem betreffenden Gesamtarbeitsvertrag
-unterstehen.
-4
-Personen, die in einem kantonalen Kontrollorgan oder für ein solches Organ oder als Fachleute tätig sind, dürfen auf keinen Fall in einem direkten
-wirtschaftlichen Konkurrenzverhältnis zu den kontrollierten Personen stehen.
-Art. 5
+###### Art. 5 Sanktionen
 
-Sanktionen
+<sup>1</sup> Die Abteilung verfügt Sanktionen gemäss Artikel 13 Absatz 1 BGSA.
 
-1
+<sup>2</sup> Sie stellt dem SECO eine Kopie des Entscheides zu, nachdem dieser in Rechtskraft erwachsen ist. \*
 
-Die Abteilung verfügt Sanktionen gemäss Artikel 13 Absatz 1 BGSA.
-Sie stellt dem seco eine Kopie des Entscheides zu, nachdem dieser in
-Rechtskraft erwachsen ist.
-2
+###### Art. 6 Mitteilungspflicht
+
+<sup>1</sup> Die Organe im Sinne von Artikel 4 BGSA melden der Abteilung die Höhe der entstandenen Kontrollkosten wie auch die erhobenen Gebühren für aufgedeckte Verstösse. \*
+
+<sup>2</sup> Verwaltungs- und Gerichtsbehörden melden der Abteilung die Höhe der im Rahmen von Artikel 10 Absatz 1 BGSA rechtskräftig verfügten Bussen und erhobenen Gebühren.
+
+###### Art. 7 Beschwerdeverfahren
+
+<sup>1</sup> Gegen Verfügungen der Abteilung kann innert zehn Tagen beim Departement Volkswirtschaft und Inneres Beschwerde erhoben werden.
+
+###### Art. 8 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 SBE X/6 364
 
-1
+# Änderungstabelle - Nach Beschluss
 
-VIII C/23/1
-Art. 6
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 09.10.2007 | 01.01.2008 | Erlass | Erstfassung | SBE X/6 364 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 1 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 2 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 3 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 2 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 6 Abs. 1 | geändert | SBE 2014 26 |
 
-Mitteilungspflicht
+# Änderungstabelle - Nach Artikel
 
-1
-
-Die mit Kontrollaufgaben nach Artikel 6 BGSA betrauten Organe melden
-der Abteilung die Höhe der entstandenen Kontrollkosten wie auch die erhobenen Gebühren für aufgedeckte Verstösse.
-2
-Verwaltungs- und Gerichtsbehörden melden der Abteilung die Höhe der im
-Rahmen von Artikel 10 Absatz 1 BGSA rechtskräftig verfügten Bussen und
-erhobenen Gebühren.
-Art. 7
-
-Beschwerdeverfahren
-
-1
-
-Gegen Verfügungen der Abteilung kann innert zehn Tagen beim Departement Volkswirtschaft und Inneres Beschwerde erhoben werden.
-Art. 8
-1
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2008 in Kraft.
-
-2
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 09.10.2007 | 01.01.2008 | Erstfassung | SBE X/6 364 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 1 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 4 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 4 Abs. 3 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 5 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 6 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
