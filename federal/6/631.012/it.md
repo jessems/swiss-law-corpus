@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140801-it-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° agosto 2014)
+del 4 aprile 2007 (Stato 1° settembre 2014)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -759,8 +759,8 @@ della DGD dei 19 nov. 2012 (RU 2013 25), del 25 gen. 2013 (RU 2013 393), del 25 
 27 set. 2013 (RU 2013 3259), del 28 ott. 2013 (RU 2013 3547), del 21 nov. 2013 (RU
 2013 4127), del 24 dic. 2013 (RU 2014 65), del 28 gen. 2014 (RU 2014 367), del
 26 feb. 2014 (RU 2014 563), del 23 apr. 2014 (RU 2014 985), del 23 mag. 2014
-(RU 2014 1331), del 23 giu. 2014 (RU 2014 2071) e del 28 lug. 2014, in vigore dal
-1° ago. 2014 (RU 2014 2397).
+(RU 2014 1331), del 23 giu. 2014 (RU 2014 2071), del 28 lug. 2014 (RU 2014 2397) e
+del 21 ago. 2014, in vigore dal 1° set. 2014 (RU 2014 2637).
 RS 632.10 all.
 
 11
@@ -1402,13 +1402,13 @@ peso lordo
 
 1.50
 
-6.50
-
-6.50
+7.50
 
 7.50
 
-6.50
+7.50
+
+7.50
 
 20.—
 20.—
@@ -3773,8 +3773,6 @@ per m2
 5212.
 Tessuti batista, calicò, cambrì musso11 00 lina, nansooc, percalle e velo di cotone,
 greggi, di un peso tra 60 e 120 g per m2
-5212.
-Tessuti di cotone, greggi o cremati su
 
 38
 
@@ -3843,10 +3841,6 @@ ricami industriali
 
 10.—
 
-ricami industriali
-
-20.—
-
 631.012
 
 O sulle agevolazioni doganali
@@ -3855,6 +3849,9 @@ Voce di tariffa
 
 Designazione della merce
 
+5212.
+
+Tessuti di cotone, greggi o cremati su
 11 00 greggio, di peso eccedente 120 g per m2
 21 00
 5402.
@@ -3913,6 +3910,15 @@ Monofili sintetici, della lunghezza di
 
 Impiego
 
+Dazio di
+favore
+Fr. / 100 kg
+peso lordo
+
+ricami industriali
+
+20.—
+
 per la fabbricazione di
 corde, cordoncini,
 nastri
@@ -3920,19 +3926,14 @@ e cinghie
 per l’avvolgimento a
 spirale
 
+––.50
+
 per la fabbricazione di
 corde, cordoncini,
 nastri
 e cinghie
 per la torcitura o la
 tessitura
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-––.50
 
 10.––
 

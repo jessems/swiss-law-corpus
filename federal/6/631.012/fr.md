@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140801-fr-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er août 2014)
+du 4 avril 2007 (Etat le 1er septembre 2014)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -64,10 +64,6 @@ c.
 engagement d’emploi: engagement de validité générale à n’utiliser une marchandise que pour un emploi déterminé, sans restriction quant à la quantité
 ou à la provenance de la marchandise ni quant à la durée;
 
-d.
-
-bénéficiaire: personne:
-
 RO 2007 1633
 1
 RS 631.0
@@ -79,14 +75,14 @@ RS 632.10
 1
 
 631.012
-1.
-2.
+d.
 
 Régime général douanier
 
-qui a déposé, pour des marchandises bénéficiant d’allégements douaniers, un engagement d’emploi accepté par la Direction générale des
+bénéficiaire: personne:
+1. qui a déposé, pour des marchandises bénéficiant d’allégements douaniers, un engagement d’emploi accepté par la Direction générale des
 douanes (DGD), ou
-qui prend en charge sur le territoire douanier, en l’état, une marchandise
+2. qui prend en charge sur le territoire douanier, en l’état, une marchandise
 bénéficiant d’un allégement douanier et assortie d’une réserve d’emploi.
 
 Chapitre 2
@@ -142,10 +138,6 @@ d.
 les quantités importées, en kg de masse nette, pour les deux dernières années
 ainsi que les quantités dont l’importation est prévue pour l’année en cours;
 
-e.
-
-les possibilités d’acquisition dans des pays avec lesquels la Suisse a conclu
-des accords de libre-échange;
 Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
 agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 RS 916.01
@@ -153,6 +145,11 @@ RS 916.01
 O sur les allégements douaniers
 
 631.012
+
+e.
+
+les possibilités d’acquisition dans des pays avec lesquels la Suisse a conclu
+des accords de libre-échange;
 
 f.
 
@@ -219,7 +216,13 @@ utilisé les marchandises conformément à l’engagement d’emploi.
 2 S’il utilise les marchandises dans sa propre entreprise, il doit tenir des contrôles de
 
 fabrication ou apporter la preuve d’une autre manière appropriée.
+
+3
+
+631.012
 Art. 8
+
+Régime général douanier
 
 Remise en l’état de marchandises bénéficiant
 d’allégements douaniers
@@ -228,12 +231,6 @@ d’allégements douaniers
 
 sur le territoire douanier, les documents de vente et de livraison doivent être munis
 de la réserve d’emploi figurant dans l’annexe 2.
-3
-
-631.012
-
-Régime général douanier
-
 2 Quiconque utilise des marchandises bénéficiant d’allégements douaniers qui lui ont
 
 été remises en l’état d’une façon qui n’est pas conforme à l’engagement d’emploi
@@ -282,6 +279,12 @@ Refus ou demande de restitution du remboursement
 Si les conditions du remboursement ne sont pas remplies ou ne le sont que partiellement, la DGD refuse ou réduit le remboursement ou réclame la restitution du
 montant versé à tort.
 
+4
+
+O sur les allégements douaniers
+
+631.012
+
 Section 2
 Remboursements pour les fourrages pour animaux de jardins
 zoologiques, de laboratoire et autres
@@ -290,12 +293,6 @@ Art. 13
 Marchandises exonérées des droits de douane
 
 1 Sont exonérées des droits de douane les marchandises visées dans:
-
-4
-
-O sur les allégements douaniers
-
-631.012
 
 a.6 l’annexe 2 de l’ordonnance du 26 octobre 2011 sur les importations agricoles7, si elles ont été taxées d’après les taux de droits de douane des lignes tarifaires assorties de la mention «pour l’alimentation des animaux»;
 b.8 l’annexe 2, ch. 1, de l’ordonnance du DEFR9 du 7 décembre 1998 sur les
@@ -336,10 +333,6 @@ Demande de remboursement
 1 La demande de remboursement doit porter sur un mois civil ou un trimestre civil, à
 
 moins que la DGD n’ait autorisé une période de décompte différente.
-2 Elle doit être présentée à la DGD au cours du mois civil ou du trimestre civil
-
-suivant la période de décompte visée à l’al. 1, par écrit et accompagnée des documents suivants:
-a.
 
 6
 7
@@ -347,10 +340,6 @@ a.
 9
 10
 
-les décisions de taxation originales pour les diverses matières premières et
-une copie de ces décisions ou, si l’achat a eu lieu auprès d’un importateur, la
-facture de vente complétée par les indications concernant la taxation (numéro de la décision de taxation, date, bureau de douane et taux des droits de
-douane);
 Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
 agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 RS 916.01
@@ -365,6 +354,16 @@ RS 916.112.231
 631.012
 
 Régime général douanier
+
+2 Elle doit être présentée à la DGD au cours du mois civil ou du trimestre civil
+
+suivant la période de décompte visée à l’al. 1, par écrit et accompagnée des documents suivants:
+a.
+
+les décisions de taxation originales pour les diverses matières premières et
+une copie de ces décisions ou, si l’achat a eu lieu auprès d’un importateur, la
+facture de vente complétée par les indications concernant la taxation (numéro de la décision de taxation, date, bureau de douane et taux des droits de
+douane);
 
 b.
 
@@ -419,6 +418,8 @@ Preuve de l’emploi
 remboursement ont été utilisées ou vendues conformément à l’art. 13, al. 2.
 2 Sont réputés preuve de l’emploi:
 
+6
+
 a.
 
 les contrôles des stocks, les contrôles de fabrication et les statistiques des
@@ -434,23 +435,15 @@ c.
 
 les documents de vente et de livraison.
 
+O sur les allégements douaniers
+
+631.012
+
 3 Les documents de vente et de livraison des marchandises remises pour lesquelles
 
 un remboursement a été accordé ou sera accordé doivent être munis de la réserve
 d’emploi figurant dans l’annexe 2.11
-
-11
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du DFF du 17 juil. 2009, en vigueur depuis le
-1er juil. 2009 (RO 2009 3731).
-
-O sur les allégements douaniers
-
 Art. 18
-
-631.012
 
 Contrôle de fabrication et statistique des ventes
 
@@ -514,7 +507,17 @@ Demande de remboursement
 chandise ne fasse l’objet d’un emploi différent et dans un délai de trois ans à compter de l’établissement de la décision de taxation.
 2 Le requérant doit prouver le droit au remboursement au sens de l’art. 19.
 
+11
+
+Nouvelle teneur selon le ch. I de l’O du DFF du 17 juil. 2009, en vigueur depuis le
+1er juil. 2009 (RO 2009 3731).
+
+7
+
+631.012
 Art. 21
+
+Régime général douanier
 
 Contrôle
 
@@ -527,13 +530,6 @@ Assentiment préalable pour un autre emploi
 1 La marchandise ne peut être utilisée différemment ou remise en vue d’un autre
 
 emploi qu’avec l’assentiment de la DGD.
-
-7
-
-631.012
-
-Régime général douanier
-
 2 Si une marchandise est utilisée différemment ou remise en vue d’un autre emploi
 
 sans l’assentiment de la DGD, le droit à un remboursement est périmé.
@@ -582,6 +578,10 @@ raison sociale dans le Registre suisse du commerce, notamment ceux portant sur l
 désignation de l’entreprise ou sur son siège social, ou une éventuelle liquidation de
 l’entreprise.
 
+8
+
+O sur les allégements douaniers
+
 Section 2
 
 Evénements spéciaux
@@ -590,10 +590,9 @@ Art. 25
 
 Obligation d’annoncer
 
+631.012
+
 Le bénéficiaire est tenu d’annoncer par écrit à la DGD:
-
-8
-
 a.
 
 les marchandises bénéficiant d’allégements douaniers détruites par hasard ou
@@ -603,11 +602,7 @@ b.
 
 les manquants;
 
-O sur les allégements douaniers
-
 c.
-
-631.012
 
 toute irrégularité en rapport avec les marchandises bénéficiant d’allégements
 douaniers.
@@ -654,6 +649,12 @@ b.
 pour les autres marchandises: jusqu’à la fin février de l’année suivant
 l’année de transformation.
 
+9
+
+631.012
+
+Régime général douanier
+
 Chapitre 5
 
 Dispositions finales
@@ -664,35 +665,31 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 1.
-12
 
 l’ordonnance du 20 septembre 1999 sur les allégements douaniers12;
 
-[RO 1999 2474, 2001 129 1070, 2004 81 453 1841 2351 2965 3381 4127 4349 4563
-4969, 2005 501 727 1247 1827 2125 2509 4237 4567 4729 4955 5731 5733, 2006 75 217
-1073 1257 1431 2405 2407 2859 3245 3923 4129 4543 5349 5705, 2007 223 279 485
-731 1301]
-
-9
-
-631.012
 2.
-
-Art. 29
-
-Régime général douanier
 
 l’ordonnance du 20 mai 1996 concernant le remboursement de droits de
 douane sur les fourrages pour animaux de jardins zoologiques, de laboratoire
 et autres13.
+
+Art. 29
+
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2007.
+
+12
 
 13
 
 10
 
+[RO 1999 2474, 2001 129 1070, 2004 81 453 1841 2351 2965 3381 4127 4349 4563
+4969, 2005 501 727 1247 1827 2125 2509 4237 4567 4729 4955 5731 5733, 2006 75 217
+1073 1257 1431 2405 2407 2859 3245 3923 4129 4543 5349 5705, 2007 223 279 485
+731 1301]
 [RO 1996 2122, 1997 1476, 1999 1068]
 
 631.012
@@ -703,7 +700,7 @@ Annexe 114
 (art. 3)
 
 Allégements douaniers accordés selon l’emploi
-No du tarif15
+No du tarif
 
 Désignation de la marchandise
 
@@ -713,10 +710,13 @@ Emploi
 
 Animaux de l’espèce porcine, vivants
 
-pour la recherche ou des
-buts médicaux
+pour la recherche ou
+des buts médicaux
 
 10.—
+
+Morceaux parés de la cuisse de boeuf,
+30 99 désossés, frais ou réfrigérés
 
 pour la fabrication de
 viande séchée
@@ -728,11 +728,6 @@ viande séchée
 0201.
 
 14
-
-15
-
-Morceaux parés de la cuisse de boeuf,
-30 99 désossés, frais ou réfrigérés
 
 Taux du droit
 Fr. par 100 kg
@@ -777,9 +772,9 @@ du 26 sept. 2012 (RO 2012 5419), du 28 nov. 2012 (RO 2012 6799), du DFF du
 (RO 2013 3169), de la DGD du 27 sept. 2013 (RO 2013 3259), du 28 oct. 2013
 (RO 2013 3547), du 21 nov. 2013 (RO 2013 4127), du 24 déc. 2013 (RO 2014 65), du
 28 janv. 2014 (RO 2014 367), du 26 fév. 2014 (RO 2014 563), du 23 avril 2014
-(RO 2014 985), du 23 mai 2014 (RO 2014 1331), du 23 juin 2014 (RO 2014 2071) et du
-28 juil. 2014, en vigueur depuis le 1er août. 2014 (RO 2014 2397).
-RS 632.10 annexe
+(RO 2014 985), du 23 mai 2014 (RO 2014 1331), du 23 juin 2014 (RO 2014 2071), du
+28 juil. 2014 (RO 2014 2397) et du 21 août 2014, en vigueur depuis le 1er sept. 2014
+(RO 2014 2637).
 
 11
 
@@ -1422,13 +1417,13 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-6.50
-
-6.50
+7.50
 
 7.50
 
-6.50
+7.50
+
+7.50
 
 20.—
 20.—
@@ -2990,7 +2985,7 @@ l’ordonnance du 27 juin 1995 sur les
 droits de douane applicables aux
 marchandises dans le trafic avec les
 Etats ayant conclu des accords de
-libre-échange16: Fr. 4.80.
+libre-échange15: Fr. 4.80.
 2001.
 Cornichons, en récipients excédant
 10 10 50 kg
@@ -3021,7 +3016,7 @@ Légumes à cosse, écossés, précuits ou
 Peperoncini (capsicum annuum L.),
 9911 en récipients de plus de 50 kg
 
-16
+15
 
 32
 
@@ -3610,8 +3605,6 @@ cartons d’emballages
 ou de présentoirs
 
 ––.10
-––.10
-––.10
 
 pour la fabrication de
 cartons d’emballages
@@ -3634,6 +3627,9 @@ pour la fabrication
 d’emballages
 
 6.—
+
+––.10
+––.10
 
 6.—
 
@@ -4527,7 +4523,7 @@ Annexe 2
 
 Texte de la réserve d’emploi (art. 8, al. 1)
 La marchandise livrée a été importée à un taux de droits de douane réduit. Elle ne
-peut être utilisée que pour [17]. Toute modification de l’emploi doit être annoncée
+peut être utilisée que pour [16]. Toute modification de l’emploi doit être annoncée
 préalablement à la Direction générale des douanes, et la différence de droits de
 douane doit être acquittée a posteriori (art. 14 et 26 LD).
 
@@ -4541,7 +4537,7 @@ rente. Toute modification de l’emploi doit être annoncée préalablement à l
 Sont réputés animaux de rente les animaux des espèces chevaline, bovine, ovine,
 caprine et porcine, ainsi que les lapins et la volaille domestique.
 
-17
+16
 
 44
 
