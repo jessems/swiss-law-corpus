@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821"
 title: "Ordinanza del 26 aprile 1993 sul diritto d'autore e sui diritti di protezione affini (Ordinanza sul diritto d'autore, ODAu)"
 short: "ODAu"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20080701-it-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20140901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20140901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul diritto d’autore e sui diritti di protezione affini
 231.11
 
 (Ordinanza sul diritto d’autore, ODAu1)
-del 26 aprile 1993 (Stato 1° luglio 2008)
+del 26 aprile 1993 (Stato 1° settembre 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 39b, 55 capoverso 2 e 78 della legge del 9 ottobre 19922 sul diritto
@@ -41,7 +41,6 @@ Consiglio federale assicurare una composizione equilibrata, che rappresenti in m
 equo gli ambienti interessati, le quattro comunità linguistiche, le regioni del Paese,
 nonché entrambi i sessi.
 2 Il Consiglio federale designa il presidente, gli assessori, i relativi supplenti, nonché
-
 gli altri membri. Il vicepresidente è scelto tra gli assessori.
 3 Il Dipartimento federale di giustizia e polizia (dipartimento) provvede alla pubbli-
 
@@ -69,7 +68,7 @@ Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 200
 
 231.11
 
-Proprietà intellettuale
+Diritto d’autore
 
 Art. 2
 
@@ -122,7 +121,30 @@ rielaborazione redazionale delle decisioni destinate alla pubblicazione.
 4 Il segretario-giurista ha voto consultivo nei dibattiti in cui gli è stata affidata la ste-
 
 sura del verbale.
+
+6
+
+7
+8
+9
+
+2
+
+[RU 1996 1651, 2000 1157, 2008 5949 n.II. RU 2009 6137 n. II 1]. Vedi ora art. 8a ss
+dell’O del 25 nov. 1998 sull’organizzazione del Governo e dell’Amministrazione
+(RS 172.010.1).
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2427).
+Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5152).
+Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5152). Nuovo testo giusta il n. I
+dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
+
+Diritto d’autore. O
+
 Art. 510
+
+231.11
 
 Informazione
 
@@ -130,29 +152,8 @@ Informazione
 
 non ufficiali che diffondono informazioni relative alla giurisdizione amministrativa.
 2 Essa può pubblicare le sue decisioni in una banca dati o sul suo sito Internet.
-6
-7
-8
-9
-10
-
-2
-
-RS 172.31
-Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
-(RU 2008 2427).
-Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5152).
-Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5152). Nuovo testo giusta il n. I
-dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
-Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
-(RU 2008 2427).
-
-Diritto d’autore – O
 
 Art. 6
-
-231.11
 
 Sede
 
@@ -180,8 +181,8 @@ LDA).
 sione arbitrale almeno sette mesi prima dell’entrata in vigore prevista. Il presidente
 può derogare a tale termine in casi motivati.
 3 Se le trattative non si sono svolte con la dovuta accuratezza, il presidente può
-
 respingere i documenti fissando un altro termine.
+
 Art. 10
 
 Avvio della procedura
@@ -190,6 +191,23 @@ Avvio della procedura
 
 ra arbitrale conformemente all’articolo 57 LDA e facendo circolare tra di loro gli
 esemplari delle domande con relativi annessi e eventuali altri documenti.
+
+10
+11
+12
+
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2427).
+Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5152).
+Abrogato dal n. I dell’O del 25 ott. 1995, con effetto dal 1° gen. 1996 (RU 1995 5152).
+
+3
+
+231.11
+
+Diritto d’autore
+
 2 Il presidente fa pervenire la domanda di approvazione di una tariffa alle associa-
 
 zioni di utenti che partecipano alle trattative con le società di gestione, fissando loro
@@ -197,20 +215,7 @@ un termine congruo per comunicargli le osservazioni in forma scritta.
 3 Se dalla domanda di approvazione risulta evidente che le trattative con le associa-
 
 zioni che rappresentano gli utenti (art. 46 cpv. 2 LDA) hanno dato luogo a un accordo, si può omettere di richiedere le osservazioni.
-
-11
-12
-
-Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5152).
-Abrogato dal n. I dell’O del 25 ott. 1995 (RU 1995 5152).
-
-3
-
-231.11
 Art. 1113
-
-Proprietà intellettuale
 
 Decisione per circolazione degli atti
 
@@ -253,33 +258,26 @@ rendere possibile l’approvazione.
 2 Qualora la società di gestione non si avvalesse di tale possibilità, la Camera arbi-
 
 trale può operare le necessarie modifiche di moto proprio (art. 59 cpv. 2 LDA).
+
+13
+
+4
+
+Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5152).
+
+Diritto d’autore. O
+
 Art. 16
+
+231.11
 
 Notifica della decisione
 
 1 La decisione è notificata dal presidente, verbalmente o per scritto nel dispositivo, a
 
 deliberazioni concluse.14
-2 Il presidente esamina e approva autonomamente la motivazione scritta; se la reda-
-
-zione presentasse punti controversi, questi possono essere sottoposti agli altri membri della Camera arbitrale mediante circolazione degli atti.15
-13
-14
-15
-
-4
-
-Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5152).
-Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5152).
-Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5152).
-
-Diritto d’autore – O
-
-231.11
-
+2 Il presidente esamina e approva autonomamente la motivazione scritta; se la redazione presentasse punti controversi, questi possono essere sottoposti agli altri membri della Camera arbitrale mediante circolazione degli atti.15
 3 Per l’inizio del termine d’impugnazione è determinante la notificazione della deci-
 
 sione motivata per scritto.16
@@ -293,10 +291,11 @@ Art. 16a
 
 Tasse ed esborsi
 
-1 Le tasse per l’esame e l’approvazione delle tariffe delle società di gestione (art. 55–
+1 Le
 
-60 LDA) si fondano per analogia sugli articoli 1 lettera a, 2 e 14–18 dell’ordinanza
-del 10 settembre 196918 sulle tasse e spese nella procedura amministrativa.
+tasse per l’esame e l’approvazione delle tariffe delle società di gestione
+(art. 55–60 LDA) si fondano per analogia sugli articoli 1 lettera a, 2 e 14–18
+dell’ordinanza del 10 settembre 196918 sulle tasse e spese nella procedura amministrativa.
 2 Per gli esborsi della Commissione arbitrale è allestito un conteggio separato. Sono
 
 esborsi segnatamente:
@@ -326,6 +325,28 @@ tariffa per approvazione.
 2 Se più società di gestione sono tenute a pagare i medesimi costi, esse rispondono
 
 solidalmente.
+
+14
+15
+16
+17
+18
+
+Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5152).
+Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5152).
+Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5152).
+Introdotta dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
+RS 172.041.0
+
+5
+
+231.11
+
+Diritto d’autore
+
 3 In casi motivati, la Commissione arbitrale può porre una parte dei costi a carico di
 
 un’associazione di utenti che è parte alla procedura.
@@ -338,22 +359,6 @@ per scritto.
 Art. 16d
 Applicabilità dell’ordinanza generale sugli emolumenti
 Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 200419 sugli emolumenti.
-16
-17
-18
-19
-
-Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5152).
-Introdotta dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
-RS 172.041.0
-RS 172.041.1
-
-5
-
-231.11
-
-Proprietà intellettuale
 
 Capitolo 1a:20 Osservatorio dei provvedimenti tecnici
 Art. 16e
@@ -379,6 +384,7 @@ Adempimento dei compiti
 ricevute (art. 16g), il servizio verifica la presenza di indizi di un utilizzo abusivo dei
 provvedimenti tecnici.
 2 Qualora rilevi tali indizi, nella sua funzione di organismo di collegamento (art. 39b
+
 cpv. 1 lett. b LDA) tra gli interessati, il servizio si adopera affinché le parti giungano
 a una soluzione concertata.
 3 Esso riferisce periodicamente al Consiglio federale e informa l’opinione pubblica
@@ -387,7 +393,20 @@ in modo adeguato sulla propria attività; non dispone della facoltà di prendere
 4 Per esercitare le sue funzioni, può far capo a persone esterne all’Amministrazione
 
 federale; esse sono tenute al segreto.
+
+19
+20
+
+6
+
+RS 172.041.1
+Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
+
+Diritto d’autore. O
+
 Art. 16g
+
+231.11
 
 Notifiche
 
@@ -404,17 +423,6 @@ Art. 17
 1 L’uso di un programma per computer, ammesso giusta l’articolo 12 capoverso 2
 
 LDA, comprende:
-
-20
-
-6
-
-Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2427).
-
-Diritto d’autore – O
-
-231.11
-
 a.
 
 l’osservanza delle pertinenti disposizioni, in particolare di quelle concernenti
@@ -436,8 +444,18 @@ colo 21 capoverso 2 LDA sussiste in particolare qualora le informazioni riguarda
 le interfacce, ottenute mediante decodificazione, siano utilizzate per lo sviluppo,
 l’elaborazione o la commercializzazione di un programma la cui espressione è fondamentalmente analoga.
 
-Capitolo 2a:21 …
-Art. 17a
+Capitolo 2a: …
+Art. 17a21
+
+21
+
+Introdotto dal n. 3 dell’all. 2 all’O del 19 nov. 2003 sui disabili (RU 2003 4501). Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2427).
+
+7
+
+231.11
+
+Diritto d’autore
 
 Capitolo 3: Intervento dell’Amministrazione delle dogane
 Art. 1822
@@ -455,27 +473,10 @@ Domanda d’intervento
 
 legittimati ad agire (richiedenti) devono presentare la domanda d’intervento alla
 Direzione generale delle dogane.23
+1bis La Direzione generale delle dogane decide in merito alla domanda al più tardi
+entro 40 giorni dalla ricezione della documentazione completa.24
+2 La domanda ha effetto per due anni a meno che, all’atto del deposito, sia stata fissata una durata inferiore. La domanda è rinnovabile.
 
-21
-22
-23
-
-Introdotto dal n. 3 dell’all. 2 all’O del 19 nov. 2003 sui disabili (RS 151.31). Abrogato dal
-n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2427).
-Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
-(RU 2008 2541).
-Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
-(RU 2008 2541).
-
-7
-
-231.11
-
-Proprietà intellettuale
-
-2 La domanda ha effetto per due anni a meno che, all’atto del deposito, sia stata fis-
-
-sata una durata inferiore. La domanda è rinnovabile.
 Art. 20
 
 Ritenzione di prodotti
@@ -486,23 +487,53 @@ una tassa oppure li affida a terzi, a spese del richiedente.
 2 L’Ufficio doganale comunica al richiedente il nome e l’indirizzo del depositante,
 
 del detentore o del proprietario, una descrizione precisa, la quantità e il nome del
-mittente in Svizzera o all’estero della merce ritenuta.24
+mittente in Svizzera o all’estero della merce ritenuta.25
 3 Qualora fosse stabilito già prima della scadenza del termine previsto all’articolo 77
 
-capoversi 2 e 2bis LDA che al richiedente non è concesso ottenere provvedimenti
-cautelari, i prodotti sono sbloccati immediatamente.25
-Art. 20a26
+capoversi 2 e 2bis 26 LDA che al richiedente non è concesso ottenere provvedimenti
+cautelari, i prodotti sono sbloccati immediatamente.27
+Art. 20a28
 
 Campioni
 
 1 Il richiedente può chiedere la consegna o l’invio di campioni a scopo di esame
 
-oppure può chiedere di ispezionare la merce ritenuta. Invece dei campioni l’Amministrazione delle dogane può trasmettere al richiedente fotografie della merce ritenuta, se queste ne consentono l’esame.
-2 La richiesta può essere presentata insieme alla domanda d’intervento alla Direzione
+oppure può chiedere di ispezionare la merce ritenuta. Invece dei campioni l’Ammi-
 
-generale delle dogane o, durante la ritenzione della merce, direttamente all’ufficio
+22
+23
+24
+
+25
+26
+27
+28
+
+8
+
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2541).
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2541).
+Introdotto dal n. I 1 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014
+2051).
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2541).
+Ora: cpv. 2 e 3
+Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
+(RU 1995 1778).
+Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2541).
+
+Diritto d’autore. O
+
+231.11
+
+nistrazione delle dogane può trasmettere al richiedente fotografie della merce ritenuta, se queste ne consentono l’esame.
+2 La richiesta può essere presentata insieme alla domanda d’intervento alla Direzio-
+
+ne generale delle dogane o, durante la ritenzione della merce, direttamente all’ufficio
 doganale che trattiene la merce.
-Art. 20b27
+Art. 20b29
 
 Tutela dei segreti di fabbricazione e di affari
 
@@ -514,49 +545,49 @@ prelievo di campioni. Per l’inoltro della richiesta essa stabilisce un termine
 
 merce ritenuta, per stabilire il momento dell’esame tiene conto in maniera adeguata
 degli interessi del richiedente e del depositante, del detentore o del proprietario.
-Art. 20c28
+Art. 20c30
 
 Conservazione dei mezzi di prova in caso di distruzione della merce
 
 1 L’Amministrazione delle dogane trattiene i campioni prelevati per un periodo di un
 
-anno dalla notifica del depositante, del detentore o del proprietario in virtù dell’articolo 77 capoverso 1 LDA. Allo scadere di tale termine l’Amministrazione delle dogane invita il depositante, il detentore o il proprietario a prendere in custodia i campioni, oppure ad assumere i costi per la conservazione ulteriore. Qualora il depo24
-25
-26
-27
-28
-
-8
-
-Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
-(RU 2008 2541).
-Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
-(RU 1995 1778).
-Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2541).
-Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2541).
-Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2541).
-
-Diritto d’autore – O
-
-231.11
-
-sitante, il detentore o il proprietario non sia disposto a prendere in custodia i campioni oppure ad assumere i costi per la conservazione ulteriore, o se non si esprime
+anno dalla notifica del depositante, del detentore o del proprietario in virtù dell’articolo 77 capoverso 1 LDA. Allo scadere di tale termine l’Amministrazione delle dogane invita il depositante, il detentore o il proprietario a prendere in custodia i campioni, oppure ad assumere i costi per la conservazione ulteriore. Qualora il depositante, il detentore o il proprietario non sia disposto a prendere in custodia i campioni oppure ad assumere i costi per la conservazione ulteriore, o se non si esprime
 entro 30 giorni, l’Amministrazione delle dogane distrugge i campioni.
 2 Invece di prelevare campioni essa può fotografare la merce distrutta, a condizione
 
 che ciò consenta di garantire la conservazione dei mezzi di prova.
-Art. 2129
+Art. 2131
 
 Emolumenti
 
 Gli emolumenti per l’intervento dell’Amministrazione delle dogane sono retti
-dall’ordinanza del 4 aprile 200730 sugli emolumenti dell’Amministrazione federale
+dall’ordinanza del 4 aprile 200732 sugli emolumenti dell’Amministrazione federale
 delle dogane.
 
-Capitolo 4:31 …
-Art. 21a a 21f
+Capitolo 4: …
+Art. 21a a 21f33
 
-Capitolo 5:32 Disposizioni finali
+29
+30
+31
+32
+33
+
+Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2541).
+Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2541).
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2541).
+RS 631.035
+Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5152). Abrogato dal n. I dell’O del
+21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2427).
+
+9
+
+231.11
+
+Diritto d’autore
+
+Capitolo 5:34 Disposizioni finali
 Art. 22
 
 Diritto previgente: abrogazione
@@ -564,16 +595,16 @@ Diritto previgente: abrogazione
 Sono abrogati:
 a.
 
-il regolamento d’esecuzione del 7 febbraio 194133 della legge federale concernente la riscossione dei diritti d’autore;
+il regolamento d’esecuzione del 7 febbraio 194135 della legge federale concernente la riscossione dei diritti d’autore;
 
 b.
 
-l’ordinanza del DFGP dell’8 aprile 198234 concernente la concessione di
+l’ordinanza del DFGP dell’8 aprile 198236 concernente la concessione di
 autorizzazioni per la riscossione di diritti d’autore;
 
 c.
 
-il regolamento del 22 maggio 195835 concernente la Commissione arbitrale
+il regolamento del 22 maggio 195837 concernente la Commissione arbitrale
 federale per la riscossione di diritti d’autore.
 
 Art. 23
@@ -582,28 +613,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1993.
 
-29
-30
-31
-32
-33
 34
 35
+36
+37
 
-Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
-(RU 2008 2541).
-RS 631.035
-Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5152). Abrogato dal n. I dell’O del
-21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2427).
+10
+
 Originario Cap. 4.
 [CS 2 820; RU 1956 1813, 1978 1692, 1982 523]
 [RU 1982 525]
 [RU 1958 285]
-
-9
-
-231.11
-
-10
-
-Proprietà intellettuale
