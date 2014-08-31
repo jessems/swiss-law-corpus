@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII E/22/1"
 title: "Beschluss über die Ausrichtung von Beiträgen an die Kinderkrippen"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/22/1/versions/1233/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/22/1/versions/1642/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7049"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VIII E/22/1
 
 Beschluss über die Ausrichtung von Beiträgen an die Kinderkrippen
 
-Vom 05.05.1946 (Stand 07.05.2006)
+Vom 05.05.1946 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 5. Mai 1946)
 
@@ -27,13 +27,13 @@ Vom 05.05.1946 (Stand 07.05.2006)
 
 ###### Art. 3 \*
 
-<sup>1</sup> Der Kanton gewährt pro ausgebildete Pflegekraft einen Kantonsbeitrag von 10 Prozent der Besoldungskosten des Vorjahres.
+<sup>1</sup> Der Kanton gewährt pro ausgebildete Betreuungsperson einen Kantonsbeitrag von 10 Prozent der Besoldungskosten des Vorjahres. \*
 
-<sup>2</sup> Der Beitrag wird ausgerichtet, wenn die Finanzierung der Krippe durch den Kantonsbeitrag und die in Artikel 2 erwähnten anderen Subventienten gesichert sowie durch die Zahl der Pflegekinder begründet ist.
+<sup>2</sup> Der Beitrag wird ausgerichtet, wenn die Finanzierung der Krippe durch den Kantonsbeitrag und die in Artikel 2 erwähnten anderen Subventienten gesichert sowie durch die Zahl der betreuten Kinder begründet ist. \*
 
 ###### Art. 4 \*
 
-<sup>1</sup> Der Beitrag kann davon abhängig gemacht werden, ob die Krippen nach den Richtlinien des Schweizerischen Krippenverbandes geführt werden.
+<sup>1</sup> Der Beitrag kann davon abhängig gemacht werden, ob die Krippen nach den Richtlinien des Verbandes Kindertagesstätten der Schweiz (KiTaS) geführt werden. \*
 
 ###### Art. 4a \*
 
@@ -57,6 +57,9 @@ N 10 567
 | 02.05.1993 | 01.01.1994 | Art. 3 | totalrevidiert | SBE V/5 294 |
 | 02.05.1993 | 01.01.1994 | Art. 4 | totalrevidiert | SBE V/5 294 |
 | 07.05.2006 | 07.05.2006 | Art. 4a | eingefügt | SBE X/1 79 |
+| 04.05.2014 | 01.09.2014 | Art. 3 Abs. 1 | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 3 Abs. 2 | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 40 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -64,7 +67,10 @@ N 10 567
 |---|---|---|---|---|
 | Erlass | 05.05.1946 | 05.05.1946 | Erstfassung | N 10 567 |
 | Art. 3 | 02.05.1993 | 01.01.1994 | totalrevidiert | SBE V/5 294 |
+| Art. 3 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 40 |
+| Art. 3 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 40 |
 | Art. 4 | 02.05.1993 | 01.01.1994 | totalrevidiert | SBE V/5 294 |
+| Art. 4 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 40 |
 | Art. 4a | 07.05.2006 | 07.05.2006 | eingefügt | SBE X/1 79 |
 
 [^1]: GS VI A/1/2
