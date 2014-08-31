@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027"
 title: "Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV)"
 short: "PatV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20140101-de-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20140901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 232.141
 
 (Patentverordnung, PatV1)
-vom 19. Oktober 1977 (Stand am 1. Januar 2014)
+vom 19. Oktober 1977 (Stand am 1. September 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 35b, 40d Absatz 5, 40e Absatz 5, 50a Absatz 4, 56 Absatz 3,
@@ -33,10 +33,10 @@ Zuständigkeit
 
 1 Der Vollzug der Verwaltungsaufgaben, die sich aus dem Gesetz ergeben, ist Sache
 
-des Eidgenössischen Instituts für Geistiges Eigentum (Institut).
+des Eidgenössischen Instituts für Geistiges Eigentum (IGE)7.
 2 Der Vollzug der Artikel 86a–86k des Gesetzes und der Artikel 112–112f dieser
 
-Verordnung ist Sache der Eidgenössischen Zollverwaltung.7
+Verordnung ist Sache der Eidgenössischen Zollverwaltung.8
 Art. 2
 
 Einreichungsdatum bei Postsendungen
@@ -46,8 +46,7 @@ Einreichungsdatum bei Postsendungen
 aufgabe. Er wird durch den Datumsstempel der Aufgabepoststelle nachgewiesen;
 fehlt der Stempel oder ist er unleserlich, so gilt der Stempel der Empfangspoststelle;
 fehlt auch dieser oder ist er unleserlich, so gilt der Tag des Eingangs der Sendung
-beim Institut8 als Einreichungsdatum. Der Absender kann ein früheres Datum der
-Postaufgabe nachweisen.
+
 AS 1977 2027
 1
 Abkürzung eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
@@ -66,11 +65,12 @@ Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
 Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 5164).
 7
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
+wurde im ganzen Text vorgenommen.
+8
 Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
-8
-Ausdruck gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5164). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 1
 
@@ -78,12 +78,13 @@ Ausdruck gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
 
 Gewerblicher Rechtsschutz
 
+beim IGE9 als Einreichungsdatum. Der Absender kann ein früheres Datum der Postaufgabe nachweisen.
 2 Als Einreichungsdatum gilt bei Postsendungen aus dem Ausland das Datum des
 
 ersten Stempels einer schweizerischen Poststelle; fehlt dieser oder ist er unleserlich,
-so gilt der Tag des Eingangs der Sendung beim Institut als Einreichungsdatum. Der
+so gilt der Tag des Eingangs der Sendung beim IGE als Einreichungsdatum. Der
 Absender kann ein früheres Datum des Eingangs bei einer schweizerischen Poststelle nachweisen.
-Art. 39
+Art. 310
 
 Unterschrift
 
@@ -91,20 +92,20 @@ Unterschrift
 2 Fehlt auf einer Eingabe die rechtsgültige Unterschrift, so wird das ursprüngliche
 
 Einreichungsdatum anerkannt, wenn eine inhaltlich identische und unterzeichnete
-Eingabe innerhalb eines Monats nach Aufforderung durch das Institut nachgereicht
+Eingabe innerhalb eines Monats nach Aufforderung durch das IGE nachgereicht
 wird.
 3 Der Antrag auf Erteilung des Patents (Art. 24) oder des Zertifikats (Art. 127c)
 
-muss nicht unterzeichnet sein. Das Institut kann weitere Dokumente bestimmen, für
+muss nicht unterzeichnet sein. Das IGE kann weitere Dokumente bestimmen, für
 welche die Unterschrift nicht nötig ist.
 Art. 4
 
 Sprache
 
-1 Die Eingaben an das Institut müssen in deutscher, französischer oder italienischer
+1 Die Eingaben an das IGE müssen in deutscher, französischer oder italienischer
 
 Sprache (Amtssprachen) abgefasst werden.
-2 Die vom Anmelder10 bei der Anmeldung11 gewählte Amtssprache ist die Verfah-
+2 Die vom Anmelder11 bei der Anmeldung12 gewählte Amtssprache ist die Verfah-
 
 renssprache.
 3 Die für die technischen Unterlagen einmal gewählte Sprache ist beizubehalten.
@@ -117,13 +118,11 @@ renssprache.
 
 die nicht in einer Amtssprache abgefasst sind, brauchen nur
 berücksichtigt zu werden, wenn eine Übersetzung in eine Amtssprache vorliegt;
-vorbehalten bleiben die Artikel 40 Absatz 2, 45 Absatz 3 und 75 Absatz 4.12
+vorbehalten bleiben die Artikel 40 Absatz 2, 45 Absatz 3 und 75 Absatz 4.13
 
 6 Ist die Übersetzung eines Dokuments einzureichen und bestehen Zweifel an ihrer
 
-Richtigkeit, so kann verlangt werden, dass die Richtigkeit innerhalb der dafür angesetzten Frist bescheinigt wird. Das Institut teilt die Gründe für seine Zweifel mit.
-Wird die Bescheinigung nicht eingereicht, so gilt das Dokument als nicht eingegangen.13
-9
+Richtigkeit, so kann verlangt werden, dass die Richtigkeit innerhalb der dafür ange9
 10
 11
 12
@@ -131,6 +130,8 @@ Wird die Bescheinigung nicht eingereicht, so gilt das Dokument als nicht eingega
 
 2
 
+Ausdruck gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5164). Diese Änd. ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 5025).
 Ausdruck gemäss V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
@@ -139,32 +140,33 @@ Ausdruck gemäss V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
 Diese Änd. ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
-Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2585).
 
 Patentverordnung
 
 232.141
 
+setzten Frist bescheinigt wird. Das IGE teilt die Gründe für seine Zweifel mit. Wird
+die Bescheinigung nicht eingereicht, so gilt das Dokument als nicht eingegangen.14
 7 Sind die Unterlagen einer Teilanmeldung (Art. 57 des Gesetzes), eines Antrags auf
 
 Errichtung eines neuen Patents (Art. 25, 27 und 30 des Gesetzes) oder einer Anmeldung, die ein Prioritätsrecht aufgrund einer schweizerischen Erstanmeldung beansprucht (innere Priorität, Art. 17 Abs. 1ter des Gesetzes), nicht in der Amtssprache
-der früheren Anmeldung oder des ursprünglichen Patents abgefasst, so setzt das
-Institut dem Anmelder oder Patentinhaber eine Frist, innerhalb deren er eine Übersetzung in diese Sprache einreichen kann.14
-Art. 4a15
+der früheren Anmeldung oder des ursprünglichen Patents abgefasst, so setzt das IGE
+dem Anmelder oder Patentinhaber eine Frist, innerhalb deren er eine Übersetzung in
+diese Sprache einreichen kann.15
+Art. 4a16
 
 Elektronische Kommunikation
 
-1 Das Institut kann die elektronische Kommunikation zulassen.
+1 Das IGE kann die elektronische Kommunikation zulassen.
 2 Es legt die technischen Einzelheiten fest und veröffentlicht sie in geeigneter Weise.
 
-Art. 4b16
+Art. 4b17
 
 Nachweise
 
-1 Das Institut kann verlangen, dass ihm Nachweise zu einer Eingabe eingereicht
+1 Das IGE kann verlangen, dass ihm Nachweise zu einer Eingabe eingereicht wer-
 
-werden, wenn es begründete Zweifel an deren Richtigkeit hat.
+den, wenn es begründete Zweifel an deren Richtigkeit hat.
 2 Es teilt die Gründe für seine Zweifel mit, gibt Gelegenheit zur Stellungnahme und
 
 setzt für die Einreichung der Nachweise eine Frist an.
@@ -174,14 +176,13 @@ Mehrere Anmelder
 
 1 Sind an einer Anmeldung mehrere Personen beteiligt, so haben sie entweder eine
 
-von ihnen zu bezeichnen, der das Institut alle Mitteilungen mit Wirkung für alle
-zustellen kann, oder einen gemeinsamen Vertreter zu bestellen.
+von ihnen zu bezeichnen, der das IGE alle Mitteilungen mit Wirkung für alle zustellen kann, oder einen gemeinsamen Vertreter zu bestellen.
 2 Solange weder das eine noch das andere geschehen ist, gilt die im Antrag zuerst
 
 genannte Person als Zustellungsempfänger im Sinne von Absatz 1. Widerspricht
-eine der anderen Personen, so fordert das Institut alle Beteiligen auf, nach Absatz 1
-zu handeln.
-Art. 617
+eine der anderen Personen, so fordert das IGE alle Beteiligen auf, nach Absatz 1 zu
+handeln.
+Art. 618
 
 Unmöglichkeit der Zustellung
 
@@ -191,7 +192,10 @@ Kann eine amtliche Verfügung dem Anmelder, dem Patentinhaber oder dem Vertreter
 15
 16
 17
+18
 
+Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2585).
 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
 Eingefügt durch Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
@@ -210,49 +214,49 @@ Gewerblicher Rechtsschutz
 
 Erbfolge
 
-Ist der Anmelder verstorben, so setzt das Institut den ihm bekannten Erben eine Frist
+Ist der Anmelder verstorben, so setzt das IGE den ihm bekannten Erben eine Frist
 zur Regelung der Erbfolge in die Anmeldung; es kann diese Frist angemessen erstrecken.
 
 Zweites Kapitel: Vertretung
-Art. 818
+Art. 819
 
-Verhältnis zwischen dem Institut und dem Vertreter
+Verhältnis zwischen dem IGE und dem Vertreter
 
 1 Solange der Anmelder oder Patentinhaber einen Vertreter bestellt hat, sendet das
 
-Institut seine Mitteilungen ausschliesslich an diesen.
+IGE seine Mitteilungen ausschliesslich an diesen.
 2 Es nimmt Mitteilungen eines vertretenen Anmelders oder Patentinhabers entgegen.
 
-Art. 8a19
+Art. 8a20
 
 Vertretungsvollmacht
 
-Lässt sich ein Anmelder oder Patentinhaber vor dem Institut vertreten oder muss er
-sich von Gesetzes wegen vertreten lassen, so kann das Institut eine schriftliche
-Vollmacht verlangen.
-Art. 920
+Lässt sich ein Anmelder oder Patentinhaber vor dem IGE vertreten oder muss er sich
+von Gesetzes wegen vertreten lassen, so kann das IGE eine schriftliche Vollmacht
+verlangen.
+Art. 921
 
 Drittes Kapitel: Fristen
-Art. 1021
+Art. 1022
 
 Berechnung
 
 1 Die Fristenberechnung richtet sich nach dem Verwaltungsverfahrensgesetz vom
 
-20. Dezember 196822.
+20. Dezember 196823.
 2 Berechnet sich eine Frist nach Monaten oder Jahren, so ist der Tag, an dem die
 
 Frist abläuft, der Tag des letzten Monats oder des letzten Jahres, der nach seiner
-Zahl dem Tag entspricht, an dem die Frist zu laufen beginnt. Fehlt ein entsprechender Tag, so ist der Tag, an dem die Frist abläuft, der letzte Tag des letzten Monats.23
+Zahl dem Tag entspricht, an dem die Frist zu laufen beginnt. Fehlt ein entsprechender Tag, so ist der Tag, an dem die Frist abläuft, der letzte Tag des letzten Monats.24
 3 Wird eine Frist vom Prioritätsdatum an berechnet und werden mehrere Prioritäten
 beansprucht, so ist das früheste Prioritätsdatum massgebend.
 
-18
 19
 20
 21
 22
 23
+24
 
 4
 
@@ -282,7 +286,7 @@ im Prüfungsverfahren anzusetzenden Fristen sollen dem voraussichtlichen
 Arbeitsaufwand des Anmelders angemessen sein. Sie betragen nicht weniger als
 zwei und nicht mehr als fünf Monate.
 
-2 …24
+2 …25
 
 Art. 12
 
@@ -293,11 +297,11 @@ Fristerstreckung
 erstreckt werden.
 2 Andere Fristen werden erstreckt, wenn der Gesuchsteller vor Fristablauf zurei-
 
-chende Gründe geltend macht.25
+chende Gründe geltend macht.26
 3 Der Fristenlauf wird durch Rückfragen nicht gehemmt, sofern sich aus der Antwort
 
-des Instituts nichts Gegenteiliges ergibt.
-4 …26
+des IGE nichts Gegenteiliges ergibt.
+4 …27
 
 Art. 13
 
@@ -305,22 +309,22 @@ Säumnisfolge
 
 1 Ist im Gesetz oder in dieser Verordnung keine andere Folge vorgesehen, so hat die
 
-Fristversäumnis die Zurückweisung des Antrags durch das Institut zur Folge.
+Fristversäumnis die Zurückweisung des Antrags durch das IGE zur Folge.
 2 In der Mitteilung, in der eine Frist angesetzt wird, sind die Folgen der Versäumnis
 
 anzugeben.
 3 Im Versäumnisfalle treten nur die angedrohten Folgen ein.
 
-Art. 1427
+Art. 1428
 
 Weiterbehandlung
 
 1 Die Weiterbehandlung (Art. 46a des Gesetzes) ist ausgeschlossen bei den Fristen:
 
-24
 25
 26
 27
+28
 
 a.
 
@@ -382,7 +386,7 @@ für den Antrag auf Rückerstattung von Jahresgebühren (Art. 127m Abs. 6);
 k.
 
 für die Mitteilung des Zahlungszwecks (Art. 5 Abs. 2 Gebührenordnung des
-Eidgenössischen Instituts für Geistiges Eigentum vom 28. April 199728,
+Eidgenössischen Instituts für Geistiges Eigentum vom 28. April 199729,
 IGE-GebO);
 
 l.
@@ -404,7 +408,7 @@ a. Form und Inhalt des Gesuchs
 
 die Tatsachen zu bezeichnen, auf die sich das Gesuch stützt. Innert der Frist für die
 Einreichung des Wiedereinsetzungsgesuchs ist die versäumte Handlung vollständig
-nachzuholen. Ist eine dieser Bedingungen nicht erfüllt, so wird das Wiedereinsetzungsgesuch zurückgewiesen.29
+nachzuholen. Ist eine dieser Bedingungen nicht erfüllt, so wird das Wiedereinsetzungsgesuch zurückgewiesen.30
 2 Es ist die Wiedereinsetzungsgebühr zu zahlen.
 
 Art. 16
@@ -413,19 +417,20 @@ b. Prüfung des Gesuchs
 
 1 Ist die Wiedereinsetzungsgebühr nicht bei der Einreichung des Gesuchs gezahlt
 
-worden, so setzt das Institut dem Gesuchsteller eine Nachfrist.30
+worden, so setzt das IGE dem Gesuchsteller eine Nachfrist.31
 2 Sind die zur Begründung des Gesuchs bezeichneten Tatsachen nicht glaubhaft
 
-gemacht, so setzt das Institut dem Gesuchsteller eine Frist zur Behebung des Mangels. Genügen die geltend gemachten Gründe nicht, so weist es das Gesuch zurück.
-Zuvor ist dem Gesuchsteller Gelegenheit zu geben, innerhalb einer angemessenen
-Frist zur beabsichtigten Zurückweisung Stellung zu nehmen.31
+gemacht, so setzt das IGE dem Gesuchsteller eine Frist zur Behebung des Mangels.
+Genügen die geltend gemachten Gründe nicht, so weist es das Gesuch zurück. Zuvor
+ist dem Gesuchsteller Gelegenheit zu geben, innerhalb einer angemessenen Frist zur
+beabsichtigten Zurückweisung Stellung zu nehmen.32
 3 Wird das Gesuch gutgeheissen, so kann dem Gesuchsteller die Gebühr ganz oder
 
 teilweise zurückerstattet werden.
-28
 29
 30
 31
+32
 
 6
 
@@ -442,13 +447,13 @@ Patentverordnung
 232.141
 
 Viertes Kapitel: Gebühren
-Art. 1732
+Art. 1733
 
 Gebührenordnung
 
 Die Höhe der nach dem Gesetz und dieser Verordnung zu zahlenden Gebühren
-sowie die Zahlungsmodalitäten sind in der IGE-GebO33 festgelegt.
-Art. 17a34
+sowie die Zahlungsmodalitäten sind in der IGE-GebO34 festgelegt.
+Art. 17a35
 
 Gebührenarten
 
@@ -467,33 +472,32 @@ c.
 
 die Prüfungsgebühr;
 
-d.
+d.36
 
-…35
+…
 
 e.
 
 die Jahresgebühren.
 
-2 …36
+2 …37
 
-Art. 1837
+Art. 1838
 
 Jahresgebühren
 a. Fälligkeit im Allgemeinen
 
 1 Die Jahresgebühren sind für jede Anmeldung und jedes Patent ab Beginn des
 
-vierten Jahres nach der Anmeldung alljährlich im Voraus zu bezahlen.38
+vierten Jahres nach der Anmeldung alljährlich im Voraus zu bezahlen.39
 2 Sie werden jedes Jahr am letzten Tag des Monats fällig, in dem das der Anmeldung
 
-zuerkannte Anmeldedatum liegt.39
+zuerkannte Anmeldedatum liegt.40
 3 Sie sind spätestens am letzten Tag des sechsten Monats ab der Fälligkeit zu zahlen;
 
 erfolgt die Zahlung nach dem letzten Tag des dritten Monats ab der Fälligkeit, so ist
-ein Zuschlag zu entrichten.40
+ein Zuschlag zu entrichten.41
 
-32
 33
 34
 35
@@ -502,6 +506,7 @@ ein Zuschlag zu entrichten.40
 38
 39
 40
+41
 
 Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
 (AS 1999 1443).
@@ -524,7 +529,7 @@ Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 7
 
 232.141
-Art. 18a41
+Art. 18a42
 
 Gewerblicher Rechtsschutz
 
@@ -543,41 +548,40 @@ nach Einreichung der Teilanmeldung oder des Antrages auf Errichtung des neuen
 Patentes zu bezahlen; erfolgt die Zahlung in den letzten drei Monaten, so ist ein
 Zuschlag zu entrichten.
 
-Art. 18b42
+Art. 18b43
 
 c. Nicht rechtzeitige Zahlung
 
 1 Eine Anmeldung, für das eine fällige Jahresgebühr nicht rechtzeitig gezahlt worden
 
 ist, wird zurückgewiesen; ein Patent, für das eine fällige Jahresgebühr nicht rechtzeitig gezahlt worden ist, wird im Register gelöscht.
-2 Das Institut löscht das Patent mit Wirkung vom Datum der Fälligkeit der nicht
+2 Das IGE löscht das Patent mit Wirkung vom Datum der Fälligkeit der nicht gezahl-
 
-gezahlten Jahresgebühr; wird das Patent erst nach diesem Datum erteilt, so wird es
-mit Wirkung vom Erteilungsdatum gelöscht. Die Löschung wird dem Patentinhaber
-angezeigt.
-Art. 18c43
+ten Jahresgebühr; wird das Patent erst nach diesem Datum erteilt, so wird es mit
+Wirkung vom Erteilungsdatum gelöscht. Die Löschung wird dem Patentinhaber angezeigt.
+Art. 18c44
 
 d. Vorauszahlung
 
 1 Jahresgebühren können frühestens zwei Monate vor ihrer Fälligkeit gezahlt wer-
 
 den.
-2 Löscht das Institut ein Patent, so erstattet es die noch nicht fällige Jahresgebühr
+2 Löscht das IGE ein Patent, so erstattet es die noch nicht fällige Jahresgebühr zu-
 
-zurück.
-Art. 18d44
+rück.
+Art. 18d45
 
 e. Zahlungserinnerung
 
-Das Institut macht den Anmelder oder Patentinhaber auf die Fälligkeit einer Jahresgebühr aufmerksam und weist ihn auf das Ende der Zahlungsfrist und die Folgen der
-nicht rechtzeitigen Zahlung der Gebühr hin.45 Es kann auf Verlangen des Anmelders
+Das IGE macht den Anmelder oder Patentinhaber auf die Fälligkeit einer Jahresgebühr aufmerksam und weist ihn auf das Ende der Zahlungsfrist und die Folgen der
+nicht rechtzeitigen Zahlung der Gebühr hin.46 Es kann auf Verlangen des Anmelders
 oder Patentinhabers Anzeigen auch an Dritte versenden, die für ihn regelmässig
 Zahlungen leisten. Ins Ausland werden keine Anzeigen versandt.
-41
 42
 43
 44
 45
+46
 
 8
 
@@ -596,31 +600,27 @@ Patentverordnung
 
 232.141
 
-Art. 1946
-Art. 19a47
+Art. 1947
+Art. 19a48
 Art. 20
 
 Rückerstattung
 
 Wird eine Anmeldung vollständig zurückgezogen oder zurückgewiesen, so erstattet
-das Institut zurück:48
-a.49 eine im Voraus gezahlte, noch nicht fällige Jahresgebühr;
-b.
-
-…50
-
-c.51 die Recherchengebühr unter den in Artikel 54 Absatz 4 vorgesehenen Bedingungen;
-d.52 die Prüfungsgebühr, sofern das Institut die Sachprüfung noch nicht aufgenommen hat.
+das IGE zurück:49
+a.50 eine im Voraus gezahlte, noch nicht fällige Jahresgebühr;
+b.51 …
+c.52 die Recherchengebühr unter den in Artikel 54 Absatz 4 vorgesehenen Bedingungen;
+d.53 die Prüfungsgebühr, sofern das IGE die Sachprüfung noch nicht aufgenommen hat.
 
 Zweiter Titel: Die Anmeldung
 Erstes Kapitel: Allgemeines
-Art. 2153
+Art. 2154
 
 Einzureichende Unterlagen
 
 Wer ein Patent erlangen will, muss folgende Unterlagen einreichen:
 
-46
 47
 48
 49
@@ -628,6 +628,7 @@ Wer ein Patent erlangen will, muss folgende Unterlagen einreichen:
 51
 52
 53
+54
 
 a.
 
@@ -686,18 +687,18 @@ Berichtigung von Fehlern
 
 1 Sprachliche Fehler, Schreibfehler und Unrichtigkeiten in den Unterlagen können
 
-auf Antrag oder von Amtes wegen berichtigt werden; vorbehalten bleiben die Artikel 37 und 52.54
+auf Antrag oder von Amtes wegen berichtigt werden; vorbehalten bleiben die Artikel 37 und 52.55
 2 Die Berichtigung der Beschreibung, der Patentansprüche oder der Zeichnungen ist
 
 nur zulässig, wenn offensichtlich ist, dass schon die fehlerhafte Stelle nichts anderes
 aussagen wollte.
 
 Zweites Kapitel: Der Antrag auf Erteilung des Patentes
-Art. 2355
+Art. 2356
 
 Form
 
-Für den Antrag ist ein vom Institut zugelassenes Formular zu benützen.
+Für den Antrag ist ein vom IGE zugelassenes Formular zu benützen.
 Art. 24
 
 Inhalt
@@ -717,23 +718,20 @@ c.
 Namen und Vornamen oder Firma, Wohnsitz oder Sitz sowie Adresse des
 Anmelders;
 
-d.56 ein Verzeichnis der eingereichten Akten;
-e.
-
-…57
-
+d.57 ein Verzeichnis der eingereichten Akten;
+e.58 …
 2 Der Antrag muss ausserdem enthalten:
 
-a.58 wenn der Anmelder nicht in der Schweiz wohnhaft ist oder nicht Sitz in der
+a.59 wenn der Anmelder nicht in der Schweiz wohnhaft ist oder nicht Sitz in der
 Schweiz hat, sein Zustellungsdomizil in der Schweiz;
-abis.59 wenn der Anmelder einen Vertreter bestellt hat, dessen Namen, Adresse
+abis.60 wenn der Anmelder einen Vertreter bestellt hat, dessen Namen, Adresse
 sowie gegebenenfalls dessen Zustellungsdomizil in der Schweiz;
-54
 55
 56
 57
 58
 59
+60
 
 10
 
@@ -758,7 +756,7 @@ b.
 
 im Falle mehrerer Anmelder die Bezeichnung des Zustellungsempfängers;
 
-c.60 wenn es sich um eine Teilanmeldung handelt, die Bezeichnung als solche
+c.61 wenn es sich um eine Teilanmeldung handelt, die Bezeichnung als solche
 sowie die Nummer der früheren Anmeldung und das beanspruchte Anmeldedatum;
 d.
 
@@ -781,7 +779,7 @@ muss auf einem neuen Blatt beginnen.
 2 Sie sind in drei Exemplaren einzureichen.
 3 Sie müssen eine unmittelbare sowie eine elektronische Vervielfältigung, insbeson-
 
-dere durch Scanning, gestatten.61 Die Blätter dürfen nicht gefaltet sein und sind
+dere durch Scanning, gestatten.62 Die Blätter dürfen nicht gefaltet sein und sind
 einseitig zu beschriften.
 4 Sie sind auf biegsamem, weissem, glattem, mattem und widerstandsfähigem Papier
 
@@ -799,12 +797,12 @@ Zeichnungen enthalten.
 9 Masseinheiten
 
 sind nach den Vorschriften der Einheitenverordnung vom
-23. November 199462 anzugeben; zusätzliche Angaben in anderen Masseinheiten
-sind zulässig. Für mathematische und chemische Formeln sind die auf dem Fachgebiet üblichen Schreibweisen und Symbole zu verwenden.63
-60
+23. November 199463 anzugeben; zusätzliche Angaben in anderen Masseinheiten
+sind zulässig. Für mathematische und chemische Formeln sind die auf dem Fachgebiet üblichen Schreibweisen und Symbole zu verwenden.64
 61
 62
 63
+64
 
 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
@@ -823,9 +821,9 @@ Gewerblicher Rechtsschutz
 10 Grundsätzlich sind nur solche technischen Bezeichnungen, Zeichen und Symbole
 zu verwenden, die auf dem Fachgebiet allgemein anerkannt sind. Terminologie und
 Zeichen sollen in der Anmeldung einheitlich sein.
-11 Soweit das Institut die technischen Unterlagen elektronisch entgegennimmt
-(Art. 4a), kann es von diesem Kapitel abweichende Anforderungen festlegen; es
-veröffentlicht diese in geeigneter Weise.64
+11 Soweit das IGE die technischen Unterlagen elektronisch entgegennimmt (Art. 4a),
+kann es von diesem Kapitel abweichende Anforderungen festlegen; es veröffentlicht
+diese in geeigneter Weise.65
 
 Art. 26
 
@@ -834,11 +832,11 @@ Beschreibung
 1 Die Beschreibung beginnt mit dem Titel, der eine kurze und genaue technische
 
 Bezeichnung der Erfindung wiedergibt. Der Titel darf keine Fantasiebezeichnung
-enthalten. Der endgültige Titel wird von Amtes wegen festgelegt.65
-2 …66
+enthalten. Der endgültige Titel wird von Amtes wegen festgelegt.66
+2 …67
 3 In der Einleitung ist die Erfindung in den Grundzügen so zu umreissen, dass da-
 
-nach die technische Aufgabe und ihre Lösung verstanden werden können.67
+nach die technische Aufgabe und ihre Lösung verstanden werden können.68
 4 Die Beschreibung soll eine Aufzählung der Figuren der Zeichnungen enthalten, mit
 
 einer kurzen Angabe, was jede Figur darstellt.
@@ -848,18 +846,17 @@ die Erfindung sei auf andere Weise genügend offenbart.
 6 Sofern es nicht offensichtlich ist, muss die Beschreibung angeben, wie der Gegen-
 
 stand der Erfindung gewerblich anwendbar ist.
-7 …68
-8 …69
+7 …69
+8 …70
 
-Art. 2770
+Art. 2771
 
 Sequenzprotokoll
 
 1 Sind in der Anmeldung Nukleotid- oder Aminosäuresequenzen offenbart, so muss
 
-die Beschreibung ein Sequenzprotokoll enthalten, das dem Anhang C der Verwaltungsvorschriften zum Vertrag vom 19. Juni 197071 über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (PCT) entspricht.
+die Beschreibung ein Sequenzprotokoll enthalten, das dem Anhang C der Verwaltungsvorschriften zum Vertrag vom 19. Juni 197072 über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (PCT) entspricht.
 
-64
 65
 66
 67
@@ -867,6 +864,7 @@ die Beschreibung ein Sequenzprotokoll enthalten, das dem Anhang C der Verwaltung
 69
 70
 71
+72
 
 12
 
@@ -903,17 +901,17 @@ schreiten und keine Umrahmungen aufweisen.
 2 Die Zeichnungen sind in unverwischbaren, gleichmässig starken und klaren Linien
 
 und Strichen ohne Farben oder Tönungen auszuführen; sie müssen sich unmittelbar
-für die Veröffentlichung sowie für die elektronische Vervielfältigung eignen.72
+für die Veröffentlichung sowie für die elektronische Vervielfältigung eignen.73
 3 Schnitte sind durch Schraffierungen zu kennzeichnen, welche die Erkennbarkeit
 
 der Bezugszeichen und Führungslinien nicht beeinträchtigen dürfen.
 4 Der Massstab der Zeichnungen und die zeichnerische Ausführung müssen gewähr-
 
 leisten, dass die fotografische oder die elektronische Wiedergabe alle Einzelheiten
-mühelos erkennen lässt.73 Wird der Massstab auf der Zeichnung angegeben, so ist er
+mühelos erkennen lässt.74 Wird der Massstab auf der Zeichnung angegeben, so ist er
 zeichnerisch darzustellen; andere Massangaben sind in der Regel nicht zulässig.
 5 Zahlen, Buchstaben und Bezugszeichen in den Zeichnungen müssen einfach und
-eindeutig sein.74
+eindeutig sein.75
 6 Die Bezugszeichen in den Zeichnungen und in der Beschreibung oder den Patent-
 
 ansprüchen müssen miteinander übereinstimmen.
@@ -925,19 +923,19 @@ den, wenn die Figur durch Nebeneinanderreihen der Blätter mühelos zusammengese
 ordnen. Sie sind durch arabische Zahlen fortlaufend und unabhängig von den Zeichnungsblättern zu nummerieren.
 9 Die Zeichnungen dürfen keine Erläuterungen enthalten. Zugelassen sind lediglich
 
-kurze Bezeichnungen oder Stichworte, die die Zeichnung besser verständlich machen; sie sind in der Sprache der Anmeldung abzufassen.75
+kurze Bezeichnungen oder Stichworte, die die Zeichnung besser verständlich machen; sie sind in der Sprache der Anmeldung abzufassen.76
 Art. 29
 
 Patentansprüche
 
 1 In den Patentansprüchen sind die technischen Merkmale der Erfindung anzugeben.
-2 Die Patentansprüche müssen klar und möglichst knapp gefasst sein.76
+2 Die Patentansprüche müssen klar und möglichst knapp gefasst sein.77
 3 Sie sind systematisch, klar und übersichtlich zu gliedern.
-72
 73
 74
 75
 76
+77
 
 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
@@ -965,7 +963,7 @@ dung hinweisen, sind in Klammern in den Patentansprüchen anzugeben, wenn diese
 dadurch leichter verständlich werden. Sie bewirken keine Einschränkung der Patentansprüche.
 6 Die Patentansprüche sind fortlaufend mit arabischen Zahlen zu nummerieren.
 
-Art. 3077
+Art. 3078
 
 Unabhängige Patentansprüche
 
@@ -974,20 +972,17 @@ Unabhängige Patentansprüche
 schiedener Kategorie (Art. 52 des Gesetzes), so muss der technische Zusammenhang, der die allgemeine erfinderische Idee zum Ausdruck bringt, aus diesen Ansprüchen selbst hervorgehen.
 2 Diese Bedingung gilt insbesondere dann als erfüllt, wenn die Anmeldung eine der
 
-folgenden Kombinationen von unabhängigen Patentansprüchen aufweist:78
+folgenden Kombinationen von unabhängigen Patentansprüchen aufweist:79
 a.
 
 neben einem ersten Patentanspruch für ein Verfahren: je einen Patentanspruch für ein Mittel zu dessen Ausführung, für das Erzeugnis des Verfahrens und entweder für eine Anwendung des Verfahrens oder für eine Verwendung dieses Erzeugnisses;
 
-b.79 neben einem ersten Patentanspruch für ein Erzeugnis oder eine Vorrichtung:
+b.80 neben einem ersten Patentanspruch für ein Erzeugnis oder eine Vorrichtung:
 je einen Patentanspruch für ein Verfahren zur Herstellung des Erzeugnisses
 oder der Vorrichtung, für ein Mittel zur Ausführung des Verfahrens und für
 eine Verwendung des Erzeugnisses oder der Vorrichtung.
-c.
-
-…80
-
-Art. 3181
+c.81 …
+Art. 3182
 
 Abhängige Patentansprüche
 
@@ -999,11 +994,11 @@ Patentanspruch beziehen und die Merkmale enthalten, welche die besondere Ausfüh
 ansprüche beziehen, sofern er sie eindeutig und abschliessend aufzählt.
 3 Alle abhängigen Patentansprüche sind übersichtlich zu gruppieren.
 
-77
 78
 79
 80
 81
+82
 
 14
 
@@ -1020,7 +1015,7 @@ Fassung gemäss Ziff. I der V vom 12. Aug. 1986, in Kraft seit 1. Jan. 1987
 
 Patentverordnung
 
-Art. 31a82
+Art. 31a83
 
 232.141
 
@@ -1035,22 +1030,22 @@ Form und Inhalt der Zusammenfassung
 1 Die Zusammenfassung soll die technische Information enthalten, die es ermöglicht
 
 zu beurteilen, ob die Offenlegungs- oder die Patentschrift selbst eingesehen werden
-muss.83
+muss.84
 2 Sie muss eine Kurzfassung des Offenbarten enthalten und die hauptsächlichen Ver-
 
-wendungsmöglichkeiten der Erfindung angeben.84
+wendungsmöglichkeiten der Erfindung angeben.85
 3 Weisen die technischen Unterlagen chemische Formeln auf, die zur Charakterisie-
 
-rung der Erfindung geeignet sind, so muss mindestens eine davon in der Zusammenfassung enthalten sein; ihre Symbole sind zu erläutern.85
+rung der Erfindung geeignet sind, so muss mindestens eine davon in der Zusammenfassung enthalten sein; ihre Symbole sind zu erläutern.86
 4 Enthalten die technischen Unterlagen Zeichnungen, die zur Charakterisierung der
 
 Erfindung geeignet sind, so ist mindestens eine davon für die Aufnahme in die
 Zusammenfassung zu bezeichnen; die wichtigsten Bezugszeichen dieser Zeichnung
-sind in der Zusammenfassung anzugeben.86
+sind in der Zusammenfassung anzugeben.87
 5 Jede ausgewählte Figur muss sich für eine fotografische oder elektronische Wie-
 
 dergabe, welche auch bei Verkleinerungen alle Einzelheiten noch erkennen lässt,
-eignen.87
+eignen.88
 6 Die Zusammenfassung soll aus nicht mehr als 150 Wörtern bestehen.
 
 Art. 33
@@ -1058,15 +1053,15 @@ Art. 33
 Bereinigte Zusammenfassung
 
 1 Der endgültige Inhalt der Zusammenfassung wird von Amtes wegen festgelegt.
-2 …88
+2 …89
 
-82
 83
 84
 85
 86
 87
 88
+89
 
 Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
@@ -1090,7 +1085,7 @@ Aufgehoben durch Ziff. I der V vom 12. Aug. 1986, mit Wirkung seit 1. Jan. 1987
 Gewerblicher Rechtsschutz
 
 Viertes Kapitel: Die Erfindernennung
-Art. 3489
+Art. 3490
 
 Form
 
@@ -1113,14 +1108,14 @@ Frist
 
 Ablauf von 16 Monaten seit dem Anmelde- oder dem Prioritätsdatum nachgereicht
 werden.
-2 Das Institut setzt dem Anmelder, der eine Teilanmeldung einreicht (Art. 57 des
+2 Das IGE setzt dem Anmelder, der eine Teilanmeldung einreicht (Art. 57 des Geset-
 
-Gesetzes), eine Frist von zwei Monaten für die Einreichung der Erfindernennung,
-wenn die Frist nach Absatz 1 nicht später endigt.
-3 Wird die Erfindernennung nicht rechtzeitig nachgereicht, so weist das Institut die
+zes), eine Frist von zwei Monaten für die Einreichung der Erfindernennung, wenn
+die Frist nach Absatz 1 nicht später endigt.
+3 Wird die Erfindernennung nicht rechtzeitig nachgereicht, so weist das IGE die
 
 Anmeldung zurück.
-Art. 3690
+Art. 3691
 Art. 37
 
 Berichtigung
@@ -1128,17 +1123,17 @@ Berichtigung
 1 Der
 
 Anmelder oder Patentinhaber kann die Berichtigung der Erfindernennung
-beantragen. Mit dem Antrag ist die Zustimmungserklärung der zu Unrecht als Erfinder genannten Person einzureichen.91
+beantragen. Mit dem Antrag ist die Zustimmungserklärung der zu Unrecht als Erfinder genannten Person einzureichen.92
 
 2 Ist die zu Unrecht als Erfinder genannte Person bereits in den Veröffentlichungen
 
-des Instituts genannt oder im Patentregister eingetragen worden, so wird die Berichtigung ebenfalls eingetragen und veröffentlicht.92
+des IGE genannt oder im Patentregister eingetragen worden, so wird die Berichtigung ebenfalls eingetragen und veröffentlicht.93
 3 Die einmal eingereichte Erfindernennung wird nicht zurückgegeben.
 
-89
 90
 91
 92
+93
 
 16
 
@@ -1161,22 +1156,23 @@ Verzicht auf Nennung
 
 1 Ein Verzicht des Erfinders auf Nennung im Patentregister und in den Veröffent-
 
-lichungen des Instituts wird nur berücksichtigt, wenn der Anmelder dem Institut
-spätestens 16 Monate ab dem Anmelde- oder dem Prioritätsdatum eine Verzichtserklärung des Erfinders einreicht.93
+lichungen des IGE wird nur berücksichtigt, wenn der Anmelder dem IGE spätestens
+16 Monate ab dem Anmelde- oder dem Prioritätsdatum eine Verzichtserklärung des
+Erfinders einreicht.94
 2 Die Verzichtserklärung muss das Aktenzeichen der Anmeldung enthalten; sie muss
 
-datiert und mit der Unterschrift des Erfinders versehen sein.94
+datiert und mit der Unterschrift des Erfinders versehen sein.95
 3 Ist die Verzichtserklärung weder in einer Amtssprache noch in englischer Sprache
 
-abgefasst worden, so ist eine Übersetzung in eine dieser Sprachen beizufügen.95
+abgefasst worden, so ist eine Übersetzung in eine dieser Sprachen beizufügen.96
 4 Entspricht die Verzichtserklärung den Vorschriften, so wird sie und die Erfinder-
 
 nennung aus dem Aktenheft ausgesondert; auf das Vorhandensein dieser Urkunden
-wird im Aktenheft hingewiesen.96
+wird im Aktenheft hingewiesen.97
 
 Fünftes Kapitel: Priorität und Ausstellungsimmunität
 1. Abschnitt: Priorität
-Art. 3997
+Art. 3998
 
 Prioritätserklärung
 
@@ -1205,11 +1201,11 @@ zur Verschiebung dieses Datums führt, innerhalb von 16 Monaten ab dem berichtig
 die Berichtigung kann bis zum Ablauf von vier Monaten ab dem Anmeldedatum
 eingereicht werden.
 
-93
 94
 95
 96
 97
+98
 
 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
@@ -1225,7 +1221,7 @@ Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 17
 
 232.141
-Art. 39a98
+Art. 39a99
 
 Gewerblicher Rechtsschutz
 
@@ -1264,30 +1260,29 @@ für eine Anmeldung eingereicht und für die übrigen rechtzeitig auf ihn Bezug 
 die Einreichung.
 4 Der Prioritätsbeleg ist innert 16 Monaten seit dem Prioritätsdatum einzureichen.
 
-Wird die Frist nicht eingehalten, so ist das Prioritätsrecht verwirkt.99
+Wird die Frist nicht eingehalten, so ist das Prioritätsrecht verwirkt.100
 5 Die Bescheinigung nach Absatz 1 Buchstabe a ist nicht erforderlich, wenn die
 
 Erstanmeldung in einem oder mit Wirkung für ein Land eingereicht worden ist, das
-der Schweiz Gegenrecht hält; die Befugnis des Instituts, die Bescheinigung zum
-Zwecke der Sachprüfung einzufordern, bleibt vorbehalten.
+der Schweiz Gegenrecht hält; die Befugnis des IGE, die Bescheinigung zum Zwecke
+der Sachprüfung einzufordern, bleibt vorbehalten.
 5bis Die Einreichung eines Prioritätsbelegs und gegebenenfalls einer Übersetzung in
 eine Amtssprache nach den Absätzen 1 und 2 ist nicht erforderlich, wenn diese
-Unterlagen für das Institut in einer elektronischen, von ihm zu diesem Zweck akzeptierten Datensammlung verfügbar sind.100
+Unterlagen für das IGE in einer elektronischen, von ihm zu diesem Zweck akzeptierten Datensammlung verfügbar sind.101
 6 Wird für eine Patentanmeldung die innere Priorität beansprucht, so hat die Angabe
 
 des Aktenzeichens der Erstanmeldung die gleiche Wirkung wie die Einreichung des
-Prioritätsbelegs.101
+Prioritätsbelegs.102
 
-98
+99
 
 Eingefügt durch Ziff. I der V vom 17. Mai 1995 (AS 1995 3660). Fassung gemäss Ziff. I
 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-99
-Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
+100 Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
 (AS 1995 3660).
-100 Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+101 Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
-101 Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
+102 Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
 (AS 1995 3660).
 
 18
@@ -1302,9 +1297,8 @@ Ergänzende Prioritätsunterlagen
 
 Ergibt sich aus dem Prioritätsbeleg, dass die Anmeldung, deren Priorität beansprucht
 wird, nur teilweise eine Erstanmeldung im Sinne der Pariser Verbandsübereinkunft
-vom 20. März 1883102 zum Schutz des gewerblichen Eigentums ist, so kann das
-Institut verlangen, dass die zur Abklärung des Sachverhalts notwendigen Unterlagen
-vorangehender Anmeldungen eingereicht werden.
+vom 20. März 1883103 zum Schutz des gewerblichen Eigentums ist, so kann das IGE
+verlangen, dass die zur Abklärung des Sachverhalts notwendigen Unterlagen vorangehender Anmeldungen eingereicht werden.
 Art. 42
 
 Mehrfache Priorität
@@ -1313,7 +1307,7 @@ Mehrfache Priorität
 
 schweizerischen Anmeldung vereinigt, so können unter den Voraussetzungen von
 Artikel 17 des Gesetzes ebenso viele Prioritätserklärungen abgegeben werden.
-2 Absatz 1 ist auch im Fall der Beanspruchung der inneren Priorität anwendbar.103
+2 Absatz 1 ist auch im Fall der Beanspruchung der inneren Priorität anwendbar.104
 
 Art. 43
 
@@ -1322,36 +1316,36 @@ Priorität bei Teilanmeldungen
 1 Wird eine Anmeldung geteilt (Art. 57 des Gesetzes), so gilt eine für die frühere
 
 Anmeldung ordnungsgemäss beanspruchte Priorität auch für eine Teilanmeldung,
-sofern der Anmelder nicht auf das Prioritätsrecht verzichtet.104 Vorbehalten bleibt
-Artikel 57 Absatz 2 des Gesetzes.105
+sofern der Anmelder nicht auf das Prioritätsrecht verzichtet.105 Vorbehalten bleibt
+Artikel 57 Absatz 2 des Gesetzes.106
 2 Wurden mehrere Prioritäten beansprucht (Art. 42), so muss der Anmelder angeben,
 
 welche von ihnen für die Teilanmeldung gelten sollen.
-3 Das Institut setzt dem Anmelder eine Frist von zwei Monaten für die Einreichung
+3 Das IGE setzt dem Anmelder eine Frist von zwei Monaten für die Einreichung des
 
-des Prioritätsbelegs (Art. 40), wenn die Frist nach Artikel 40 Absatz 4 nicht später
+Prioritätsbelegs (Art. 40), wenn die Frist nach Artikel 40 Absatz 4 nicht später
 endigt.
 4 Die Absätze 1 und 2 sind auch bei der Beanspruchung der inneren Priorität an-
 
-wendbar.106
-Art. 43a107
+wendbar.107
+Art. 43a108
 
 Prioritätsbeleg für schweizerische Erstanmeldungen
 
-1 Das Institut erstellt auf Antrag einen Prioritätsbeleg für eine schweizerische Erst-
+1 Das IGE erstellt auf Antrag einen Prioritätsbeleg für eine schweizerische Erst-
 
 anmeldung. Massgeblich sind die ursprünglich eingereichten technischen Unterlagen
 (Art. 46d).
-2 Das Institut erstellt den Prioritätsbeleg frühestens ab dem Zeitpunkt, an dem das
+2 Das IGE erstellt den Prioritätsbeleg frühestens ab dem Zeitpunkt, an dem das
 
 Anmeldedatum feststeht und nicht mehr nach Artikel 46c Absätze 2 und 5 neu
 festgesetzt werden kann.
-102
 103
 104
 105
 106
 107
+108
 
 SR 0.232.01/.04
 Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
@@ -1424,7 +1418,7 @@ eine von der genannten Stelle bescheinigte Darstellung der Erfindung.
 so ist eine Übersetzung in eine dieser Sprachen einzureichen.
 4 Bei Teilanmeldungen gilt Artikel 43 Absatz 3 sinngemäss.
 
-Sechstes Kapitel: 108
+Sechstes Kapitel: 109
 Angaben über die Quelle genetischer Ressourcen und traditionellen
 Wissens
 Art. 45a
@@ -1435,7 +1429,7 @@ Artikel 49a des Gesetzes ist in der Beschreibung der Erfindung zu nennen.
 
 2 Als Quelle nach Absatz 1 gelten insbesondere:
 
-108
+109
 
 20
 
@@ -1448,12 +1442,12 @@ Patentverordnung
 
 a.
 
-das genetische Ressourcen zur Verfügung stellende Land im Sinne der Artikel 2 und 15 des Übereinkommens vom 5. Juni 1992109 über die Biologische
+das genetische Ressourcen zur Verfügung stellende Land im Sinne der Artikel 2 und 15 des Übereinkommens vom 5. Juni 1992110 über die Biologische
 Vielfalt;
 
 b.
 
-das multilaterale System im Sinne von Artikel 10 Absatz 2 des Internationalen Vertrags vom 3. November 2001110 über pflanzengenetische Ressourcen
+das multilaterale System im Sinne von Artikel 10 Absatz 2 des Internationalen Vertrags vom 3. November 2001111 über pflanzengenetische Ressourcen
 für Ernährung und Landwirtschaft;
 
 c.
@@ -1475,7 +1469,7 @@ f.
 
 wissenschaftliche Literatur.
 
-Siebtes Kapitel111: Hinterlegung von biologischem Material
+Siebtes Kapitel112: Hinterlegung von biologischem Material
 Art. 45b
 
 Hinterlegungspflicht
@@ -1505,18 +1499,18 @@ Anerkannte Hinterlegungsstellen
 
 1 Als Hinterlegungsstellen anerkannt sind die internationalen Hinterlegungsstellen,
 
-die diesen Status nach Artikel 7 des Budapester Vertrags vom 28. April 1977112 über
+die diesen Status nach Artikel 7 des Budapester Vertrags vom 28. April 1977113 über
 die internationale Anerkennung der Hinterlegung von Mikroorganismen für die
 Zwecke von Patentverfahren (Budapester Vertrag) erworben haben.
-109
 110
 111
+112
 
 SR 0.451.43
 SR 0.910.6
 Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
-112 SR 0.232.145.1
+113 SR 0.232.145.1
 
 21
 
@@ -1524,7 +1518,7 @@ Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 
 Gewerblicher Rechtsschutz
 
-2 Das Institut kann weitere Einrichtungen als Hinterlegungsstelle anerkennen, sofern
+2 Das IGE kann weitere Einrichtungen als Hinterlegungsstelle anerkennen, sofern
 
 diese Gewähr für eine ordnungsgemässe Aufbewahrung und Herausgabe von Proben
 nach dieser Verordnung bieten, wissenschaftlich anerkannt und rechtlich, wirtschaftlich und organisatorisch vom Anmelder und vom Hinterleger unabhängig sind.
@@ -1564,12 +1558,8 @@ Zugang zu biologischem Material
 Hinterlegungsstelle macht das hinterlegte biologische Material auf Antrag
 durch Herausgabe von Proben zugänglich.
 
-2 Der
-
-Zugang zu biologischem Material ist beim Institut zu beantragen. Dieses
-übermittelt der Hinterlegungsstelle und dem Anmelder oder Patentinhaber und im
-Fall der Dritthinterlegung auch dem Hinterleger eine Kopie des Antrags.
-
+2 Der Zugang zu biologischem Material ist beim IGE zu beantragen. Dieses übermittelt der Hinterlegungsstelle und dem Anmelder oder Patentinhaber und im Fall der
+Dritthinterlegung auch dem Hinterleger eine Kopie des Antrags.
 3 Vor der Veröffentlichung der Offenlegungsschrift (Art. 60) werden Proben heraus-
 
 gegeben an:
@@ -1604,14 +1594,14 @@ an einen vom Antragsteller benannten unabhängigen Sachverständigen gewährt.
 ben worden ist, zurückgewiesen oder zurückgezogen, so wird der in den Absätzen 3
 und 4 geregelte Zugang zum hinterlegten biologischen Material auf Antrag des
 Hinterlegers für die Dauer von 20 Jahren ab dem Anmeldedatum nur durch Herausgabe einer Probe an einen vom Antragsteller benannten unabhängigen Sachverständigen gewährt.
-6 Der Hinterleger muss Anträge nach den Absätzen 4 und 5 an das Institut richten
+6 Der Hinterleger muss Anträge nach den Absätzen 4 und 5 an das IGE richten und
 
-und spätestens 17 Monate ab dem Anmelde- oder Prioritätsdatum stellen.
+spätestens 17 Monate ab dem Anmelde- oder Prioritätsdatum stellen.
 7 Als Sachverständiger kann jede natürliche Person benannt werden:
 
 a.
 
-die vom Institut als Sachverständiger anerkannt ist;
+die vom IGE als Sachverständiger anerkannt ist;
 
 b.
 
@@ -1658,7 +1648,7 @@ zugänglich, so ist eine erneute Hinterlegung unter denselben Bedingungen wie
 
 Gewerblicher Rechtsschutz
 
-denen des Budapester Vertrags113 zulässig und auf Anforderung der Hinterlegungsstelle vorzunehmen.
+denen des Budapester Vertrags114 zulässig und auf Anforderung der Hinterlegungsstelle vorzunehmen.
 2 Das biologische Material ist innerhalb von drei Monaten ab der Anforderung der
 
 Hinterlegungsstelle erneut zu hinterlegen.
@@ -1673,13 +1663,13 @@ Art. 45j
 
 Hinterlegung nach dem Budapester Vertrag
 
-Im Fall einer Hinterlegung nach dem Budapester Vertrag114 richten sich die Freigabe, die Verpflichtungserklärung und die Aufbewahrungsdauer ausschliesslich
-nach diesem Vertrag sowie nach der Ausführungsordnung vom 28. April 1977115
+Im Fall einer Hinterlegung nach dem Budapester Vertrag115 richten sich die Freigabe, die Verpflichtungserklärung und die Aufbewahrungsdauer ausschliesslich
+nach diesem Vertrag sowie nach der Ausführungsordnung vom 28. April 1977116
 zum Budapester Vertrag über die internationale Anerkennung der Hinterlegung von
 Mikroorganismen für die Zwecke von Patentverfahren.
 
 Dritter Titel: Prüfung der Anmeldung
-Erstes Kapitel:116 Eingangs- und Formalprüfung
+Erstes Kapitel:117 Eingangs- und Formalprüfung
 Art. 46
 
 Anmeldedatum
@@ -1707,10 +1697,10 @@ Angaben nach Absatz 1 Buchstabe b müssen in einer Amtssprache oder in englische
 
 stabe c muss:
 
-113
 114
 115
 116
+117
 
 24
 
@@ -1739,9 +1729,9 @@ zum Ausdruck bringen, dass sie die Beschreibung der Erfindung und gegebenenfalls
 4 Enthalten die eingereichten Unterlagen eine Bezugnahme auf eine früher eingereichte Anmeldung, so ist eine Kopie dieser Anmeldung einzureichen und, wenn
 diese nicht in einer Amtssprache abgefasst ist, eine Übersetzung in eine Amtssprache. Artikel 50 Absatz 4 bleibt vorbehalten. Eine Kopie der früheren Anmeldung
 und gegebenenfalls eine Übersetzung in eine Amtssprache müssen nicht eingereicht
-werden, wenn sie für das Institut in einer elektronischen, von ihm zu diesem Zweck
+werden, wenn sie für das IGE in einer elektronischen, von ihm zu diesem Zweck
 akzeptierten Datensammlung verfügbar sind oder wenn die frühere Anmeldung beim
-Institut in einer Amtssprache eingereicht worden ist.
+IGE in einer Amtssprache eingereicht worden ist.
 
 Art. 46a
 
@@ -1750,17 +1740,16 @@ Eingangsprüfung
 1 Ergibt die Prüfung der eingereichten Unterlagen, dass diese nicht mindestens die
 
 Voraussetzungen nach Artikel 46 Absatz 1 Buchstaben a und c, gegebenenfalls in
-Verbindung mit Artikel 46 Absatz 3, erfüllen, so behandelt das Institut die Eingabe
+Verbindung mit Artikel 46 Absatz 3, erfüllen, so behandelt das IGE die Eingabe
 nicht als Anmeldung.
 2 Genügen die eingereichten Unterlagen den übrigen Voraussetzungen nach Artikel
 
-46 nicht, so teilt das Institut dem Anmelder die festgestellten Mängel mit, sofern
-Angaben vorhanden sind, die es erlauben, mit ihm in Kontakt zu treten. Der Anmelder kann die Mängel innerhalb von drei Monaten ab Einreichung der Unterlagen
-beheben. Sind die Unterlagen in mehreren Teilen eingereicht worden, so läuft die
-Frist ab dem Zeitpunkt, in dem der erste Teil eingereicht worden ist.
+46 nicht, so teilt das IGE dem Anmelder die festgestellten Mängel mit, sofern Angaben vorhanden sind, die es erlauben, mit ihm in Kontakt zu treten. Der Anmelder
+kann die Mängel innerhalb von drei Monaten ab Einreichung der Unterlagen beheben. Sind die Unterlagen in mehreren Teilen eingereicht worden, so läuft die Frist ab
+dem Zeitpunkt, in dem der erste Teil eingereicht worden ist.
 3 Sind die Voraussetzungen von Artikel 46 nach Ablauf der Frist nach Absatz 2
 
-nicht erfüllt, so behandelt das Institut die Eingabe nicht als Anmeldung. Es teilt dies
+nicht erfüllt, so behandelt das IGE die Eingabe nicht als Anmeldung. Es teilt dies
 dem Anmelder unter Angabe der Gründe mit und sendet ihm die eingereichten
 Unterlagen zurück, sofern Angaben vorhanden sind, die es erlauben, mit ihm in
 Kontakt zu treten.
@@ -1768,12 +1757,12 @@ Art. 46b
 
 Hinterlegungsbescheinigung
 
-1 Steht das Anmeldedatum fest, so stellt das Institut dem Anmelder eine Hinter-
+1 Steht
 
-legungsbescheinigung aus.
-2 Wird das Anmeldedatum nach Artikel 46c Absätze 2 und 5 nachträglich neu fest-
+das Anmeldedatum fest, so stellt das IGE dem Anmelder eine Hinterlegungsbescheinigung aus.
 
-gesetzt, so teilt das Institut dies dem Anmelder mit.
+2 Wird das Anmeldedatum nach Artikel 46c Absätze 2 und 5 nachträglich neu festgesetzt, so teilt das IGE dies dem Anmelder mit.
+
 Art. 46c
 
 Fehlende Teile der Beschreibung oder fehlende Zeichnungen
@@ -1816,12 +1805,11 @@ Anmeldung einbezogen ist.
 stellen und darin angeben, an welcher Stelle in der früheren Anmeldung die fehlenden Teile der Beschreibung oder die fehlenden Zeichnungen vorhanden sind. Innerhalb der Frist nach Absatz 1 ist auch eine Kopie der früheren Anmeldung einzureichen und, wenn diese nicht in einer Amtssprache abgefasst ist, eine Übersetzung in
 eine Amtssprache. Eine Kopie der früheren Anmeldung und gegebenenfalls eine
 Übersetzung in eine Amtssprache müssen nicht eingereicht werden, wenn diese
-Unterlagen für das Institut in einer elektronischen, von ihm zu diesem Zweck akzeptierten Datensammlung verfügbar sind oder wenn die frühere Anmeldung beim
-Institut in einer Amtssprache eingereicht worden ist.
+Unterlagen für das IGE in einer elektronischen, von ihm zu diesem Zweck akzeptierten Datensammlung verfügbar sind oder wenn die frühere Anmeldung beim IGE in
+einer Amtssprache eingereicht worden ist.
 5 Der Anmelder kann innerhalb eines Monats ab Ausstellung der Hinterlegungs-
 
-bescheinigung durch das Institut (Art. 46b) beantragen, dass die nach Absatz 2
-eingereichten fehlenden Teile der Beschreibung oder fehlenden Zeichnungen zwecks
+bescheinigung durch das IGE (Art. 46b) beantragen, dass die nach Absatz 2 eingereichten fehlenden Teile der Beschreibung oder fehlenden Zeichnungen zwecks
 Wahrung des Anmeldedatums als nicht vorhanden gelten.
 Art. 46d
 
@@ -1834,14 +1822,14 @@ Art. 46e
 Teilanmeldung
 
 Entspricht eine Teilanmeldung dem Artikel 57 Absatz 1 Buchstaben a und b des
-Gesetzes, so geht das Institut davon aus, dass das beanspruchte Anmeldedatum zu
+Gesetzes, so geht das IGE davon aus, dass das beanspruchte Anmeldedatum zu
 Recht besteht, solange sich aus der Sachprüfung nichts anderes ergibt.
 Art. 47
 
 Formalprüfung
 
 Zusammen mit den Voraussetzungen für die Zuerkennung des Anmeldedatums prüft
-das Institut, ob:
+das IGE, ob:
 
 26
 
@@ -1849,7 +1837,7 @@ Patentverordnung
 
 232.141
 
-a.117 ein Zustellungsdomizil in der Schweiz zu bezeichnen ist (Art. 48);
+a.118 ein Zustellungsdomizil in der Schweiz zu bezeichnen ist (Art. 48);
 b.
 
 ein Antrag auf Erteilung eines Patents, mindestens ein Patentanspruch sowie
@@ -1868,13 +1856,13 @@ e.
 die technischen Unterlagen den nicht ihren Inhalt betreffenden Vorschriften
 entsprechen (Art. 50).
 
-Art. 48118
+Art. 48119
 
 Zustellungsdomizil in der Schweiz
 
 1 Hat der Anmelder ohne Wohnsitz oder Sitz in der Schweiz kein Zustellungs-
 
-domizil in der Schweiz bezeichnet (Art. 13 des Gesetzes), so fordert ihn das Institut
+domizil in der Schweiz bezeichnet (Art. 13 des Gesetzes), so fordert ihn das IGE
 auf, innerhalb von drei Monaten ab Einreichung der Unterlagen dies nachzuholen
 oder den Namen eines Vertreters mit Zustellungsdomizil in der Schweiz anzugeben
 (Art. 48a Abs. 2 des Gesetzes).
@@ -1888,9 +1876,9 @@ Antrag auf Erteilung eines Patents
 1 Ist für den Antrag auf Erteilung des Patents nicht das vorgeschriebene Formular
 
 (Art. 23) benützt worden oder entspricht der Antrag nicht den Vorschriften (Art. 24),
-so fordert das Institut den Anmelder auf, den Mangel innerhalb der Frist nach Absatz
-2 zu beheben, sofern Angaben vorhanden sind, die es erlauben, mit ihm in Kontakt
-zu treten.
+so fordert das IGE den Anmelder auf, den Mangel innerhalb der Frist nach Absatz 2
+zu beheben, sofern Angaben vorhanden sind, die es erlauben, mit ihm in Kontakt zu
+treten.
 2 Der Anmelder kann innerhalb von drei Monaten ab Einreichung der Unterlagen
 
 den Mangel beheben. Sind die Unterlagen in mehreren Teilen eingereicht worden, so
@@ -1903,15 +1891,15 @@ Patentansprüche
 
 auch keine Bezugnahme auf eine früher eingereichte Anmeldung nach Artikel 46
 Absatz 3, die zum Ausdruck bringt, dass sie auch die Patentansprüche ersetzt, so
-fordert ihn das Institut auf, einen oder mehrere Patentansprüche innerhalb der Frist
+fordert ihn das IGE auf, einen oder mehrere Patentansprüche innerhalb der Frist
 nach Absatz 2 einzureichen, sofern Angaben vorhanden sind, die es erlauben, mit
 ihm in Kontakt zu treten.
 
-117
+118
 
 Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011
 (AS 2011 2247).
-118 Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011
+119 Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011
 (AS 2011 2247).
 
 27
@@ -1929,18 +1917,16 @@ Art. 48c
 
 Zusammenfassung
 
-1 Hat der Anmelder keine Zusammenfassung eingereicht, so fordert ihn das Institut
+1 Hat der Anmelder keine Zusammenfassung eingereicht, so fordert ihn das IGE auf,
 
-auf, eine solche innerhalb der Frist nach Absatz 2 einzureichen, sofern Angaben
-vorhanden sind, die es erlauben, mit ihm in Kontakt zu treten.
+eine solche innerhalb der Frist nach Absatz 2 einzureichen, sofern Angaben vorhanden sind, die es erlauben, mit ihm in Kontakt zu treten.
 2 Der Anmelder kann die Zusammenfassung innerhalb von drei Monaten ab Einrei-
 
 chung der Unterlagen einreichen. Sind die Unterlagen in mehreren Teilen eingereicht worden, so läuft die Frist ab dem Zeitpunkt, in dem der erste Teil eingereicht
 worden ist.
 3 Wird die Frist nach Absatz 2 nicht eingehalten und die Anmeldung nicht aus einem
 
-anderen Grund zurückgewiesen, so erstellt das Institut gegen Kostenersatz eine
-Zusammenfassung.
+anderen Grund zurückgewiesen, so erstellt das IGE gegen Kostenersatz eine Zusammenfassung.
 4 Es legt den Inhalt der Zusammenfassung für die Veröffentlichung der Anmeldung
 
 von Amtes wegen fest.
@@ -1948,13 +1934,13 @@ Art. 48d
 
 Erfindernennung
 
-Hat der Anmelder keinen Erfinder genannt, so fordert das Institut den Anmelder auf,
+Hat der Anmelder keinen Erfinder genannt, so fordert das IGE den Anmelder auf,
 die Erfindernennung innerhalb der Frist nach Artikel 35 einzureichen.
 Art. 49
 
 Anmeldegebühr
 
-1 Hat der Anmelder die Anmeldegebühr nicht gezahlt, so fordert ihn das Institut auf,
+1 Hat der Anmelder die Anmeldegebühr nicht gezahlt, so fordert ihn das IGE auf,
 
 diese innerhalb der Frist nach Absatz 2 zu zahlen, sofern Angaben vorhanden sind,
 die es erlauben, mit ihm in Kontakt zu treten.
@@ -1967,7 +1953,7 @@ Art. 50
 
 Formmängel der technischen Unterlagen
 
-1 Das Institut prüft bei den technischen Unterlagen, ob:
+1 Das IGE prüft bei den technischen Unterlagen, ob:
 
 a.
 
@@ -1981,9 +1967,9 @@ c.
 
 die geforderte äussere Form (Art. 25 Abs. 1 und 3–7, 28 Abs. 1 und 2) eingehalten ist.
 
-2 Entsprechen die technischen Unterlagen nicht den Vorschriften, so fordert das
+2 Entsprechen die technischen Unterlagen nicht den Vorschriften, so fordert das IGE
 
-Institut den Anmelder auf, die festgestellten Mängel innerhalb der Frist nach Ab-
+den Anmelder auf, die festgestellten Mängel innerhalb der Frist nach Absatz 3 zu
 
 28
 
@@ -1991,15 +1977,15 @@ Patentverordnung
 
 232.141
 
-satz 3 zu beheben, sofern Angaben vorhanden sind, die es erlauben, mit ihm in
-Kontakt zu treten.
+beheben, sofern Angaben vorhanden sind, die es erlauben, mit ihm in Kontakt zu
+treten.
 3 Der Anmelder kann innerhalb von drei Monaten ab Einreichung der Unterlagen die
 
 Mängel beheben. Sind die Unterlagen in mehreren Teilen eingereicht worden, so
 läuft die Frist ab dem Zeitpunkt, in dem der erste Teil eingereicht worden ist.
 4 Sind die technischen Unterlagen einer Erstanmeldung für die Schweiz in englischer
 Sprache abgefasst, entsprechen sie aber im Übrigen den Vorschriften, so kann das
-Institut für die Einreichung einer Übersetzung in eine Amtssprache eine Frist von
+IGE für die Einreichung einer Übersetzung in eine Amtssprache eine Frist von
 16 Monaten ab dem Anmelde- oder Prioritätsdatum festsetzen.
 
 Art. 51
@@ -2009,29 +1995,31 @@ Art. 51
 1 Steht das Anmeldedatum fest, so werden noch bis zum Beginn der Sachprüfung
 
 nur solche Änderungen der technischen Unterlagen entgegengenommen, zu denen
-der Anmelder vom Institut aufgefordert worden ist oder zu denen diese Verordnung
-ihn ermächtigt.
+der Anmelder vom IGE aufgefordert worden ist oder zu denen diese Verordnung ihn
+ermächtigt.
 2 Vor Ablauf von 16 Monaten ab dem Anmelde- oder Prioritätsdatum kann der
 
 Anmelder die Patentansprüche von sich aus einmal ändern. Dazu muss er innerhalb
 dieser Frist eine Neufassung der geänderten Patentansprüche einreichen.
-3 Das Institut sendet dem Anmelder Änderungen der technischen Unterlagen, die er
+3 Das IGE sendet dem Anmelder Änderungen der technischen Unterlagen, die er
 
 entgegen den Absätzen 1 und 2 eingereicht hat, zurück.
 Art. 52
 
 Prüfung anderer Unterlagen
 
-1 Das Institut fordert den Anmelder auf, heilbare Mängel rechtzeitig abgegebener
+1 Das
 
+IGE fordert den Anmelder auf, heilbare Mängel rechtzeitig abgegebener
 Prioritätserklärungen oder rechtzeitig eingereichter Prioritätsbelege zu beheben und
 nötigenfalls die Übersetzung des Prioritätsbelegs (Art. 40 Abs. 2) und der Unterlagen einer früheren Anmeldung (Art. 41) einzureichen. Kommt der Anmelder der
 Aufforderung nicht nach, so ist das Prioritätsrecht verwirkt.
+
 2 Absatz 1 gilt sinngemäss für die Erklärung und den Ausweis über die Ausstel-
 
 lungsimmunität (Art. 44 und 45).
 
-Zweites Kapitel:119 Bericht über den Stand der Technik
+Zweites Kapitel:120 Bericht über den Stand der Technik
 1. Abschnitt: Auf Antrag des Anmelders
 Art. 53
 
@@ -2040,9 +2028,9 @@ Antrag und Zahlung der Recherchengebühr
 1 Der Anmelder kann gegen Zahlung der Recherchengebühr innerhalb von 14 Mo-
 
 naten ab dem Anmeldedatum oder, wenn eine Priorität beansprucht worden ist, ab
-dem Prioritätsdatum beantragen, dass das Institut einen Bericht über den Stand der
+dem Prioritätsdatum beantragen, dass das IGE einen Bericht über den Stand der
 Technik erstellt. Wird diese Frist nicht eingehalten, so ist das Antragsrecht verwirkt.
-119
+120
 
 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
@@ -2056,8 +2044,8 @@ Gewerblicher Rechtsschutz
 2 Ist die Recherchengebühr nicht mit dem Antrag gezahlt worden, so muss sie der
 
 Anmelder innerhalb von zwei Monaten nach entsprechender Aufforderung durch das
-Institut zahlen oder innerhalb von 14 Monaten ab dem Anmelde- oder Prioritätsdatum, falls diese Frist früher abläuft. Der Antrag gilt erst als gestellt, wenn die
-Recherchengebühr gezahlt ist.
+IGE zahlen oder innerhalb von 14 Monaten ab dem Anmelde- oder Prioritätsdatum,
+falls diese Frist früher abläuft. Der Antrag gilt erst als gestellt, wenn die Recherchengebühr gezahlt ist.
 Art. 53a
 
 Zahlung der Anspruchsgebühren
@@ -2065,42 +2053,43 @@ Zahlung der Anspruchsgebühren
 1 Enthalten die technischen Unterlagen mehr als zehn Patentansprüche, so muss der
 
 Anmelder die Anspruchsgebühren für die überzähligen Patentansprüche (Art. 31a)
-innerhalb von zwei Monaten nach entsprechender Aufforderung durch das Institut
+innerhalb von zwei Monaten nach entsprechender Aufforderung durch das IGE
 zahlen oder innerhalb von 14 Monaten ab dem Anmelde- oder Prioritätsdatum, falls
 diese Frist früher abläuft.
 2 Zahlt er die Anspruchsgebühren nicht oder nur teilweise, so werden die überzäh-
 
-ligen Patentansprüche vom letzten an von der Recherche ausgenommen. Das Institut
+ligen Patentansprüche vom letzten an von der Recherche ausgenommen. Das IGE
 erstellt den Bericht über den Stand der Technik auf der Grundlage der verbleibenden
 Patentansprüche.
 Art. 54
 
 Grundlage des Berichts über den Stand der Technik
 
-1 Das Institut erstellt den Bericht über den Stand der Technik auf der Grundlage der
+1 Das IGE erstellt den Bericht über den Stand der Technik auf der Grundlage der
 
 technischen Unterlagen in der gestützt auf die Artikel 46–50 gegebenenfalls geänderten Fassung. Artikel 53a Absatz 2 bleibt vorbehalten.
-2 Das Institut kann zulassen, dass der Bericht auf Antrag hin auf der Grundlage
+2 Das IGE kann zulassen, dass der Bericht auf Antrag hin auf der Grundlage techni-
 
-technischer Unterlagen in englischer Sprache verfasst wird, sofern diese den übrigen
-Anforderungen der Artikel 46–50 genügen. Das Institut verkehrt mit dem Anmelder
-in der von diesem gewählten Amtssprache.
+scher Unterlagen in englischer Sprache verfasst wird, sofern diese den übrigen
+Anforderungen der Artikel 46–50 genügen. Das IGE verkehrt mit dem Anmelder in
+der von diesem gewählten Amtssprache.
 3 Wird eine Priorität nach dem Zeitpunkt beansprucht oder berichtigt, in dem ein
 
 Antrag nach Artikel 53 gestellt worden ist, so wird sie für die Ermittlungen über den
 Stand der Technik nicht berücksichtigt.
-4 Das Institut erstellt den Bericht über den Stand der Technik, wenn die Anmeldung
-im Zeitpunkt, in dem ein Antrag nach Artikel 53 gestellt worden ist, weder zurückgezogen noch zurückgewiesen worden ist. Wird die Anmeldung nach diesem Zeitpunkt zurückgezogen oder zurückgewiesen und ist die Recherche noch nicht begonnen worden, so erstellt das Institut keinen Bericht und erstattet die Recherchengebühr zurück.
+4 Das IGE erstellt den Bericht über den Stand der Technik, wenn die Anmeldung im
 
+Zeitpunkt, in dem ein Antrag nach Artikel 53 gestellt worden ist, weder zurückgezogen noch zurückgewiesen worden ist. Wird die Anmeldung nach diesem Zeitpunkt zurückgezogen oder zurückgewiesen und ist die Recherche noch nicht begonnen worden, so erstellt das IGE keinen Bericht und erstattet die Recherchengebühr
+zurück.
 Art. 54a
 
 Sequenzprotokoll
 
 Betrifft die zu recherchierende Erfindung Nukleotid- oder Aminosäuresequenzen, so
-kann das Institut verlangen, dass der Anmelder für die Durchführung der Recherche
-ein Sequenzprotokoll in elektronischer Form einreicht, das dem Anhang C der Verwaltungsvorschriften zum PCT120 entspricht.
+kann das IGE verlangen, dass der Anmelder für die Durchführung der Recherche ein
+Sequenzprotokoll in elektronischer Form einreicht, das dem Anhang C der Verwaltungsvorschriften zum PCT121 entspricht.
 
-120
+121
 
 30
 
@@ -2114,7 +2103,7 @@ Art. 55
 
 Inhalt des Berichts über den Stand der Technik
 
-1 Im Bericht über den Stand der Technik werden die für das Institut im Zeitpunkt der
+1 Im Bericht über den Stand der Technik werden die für das IGE im Zeitpunkt der
 
 Erstellung des Berichts recherchierbaren Schriftstücke genannt, die zur Beurteilung
 in Betracht gezogen werden können, ob die Erfindung, die Gegenstand der Anmeldung ist, neu ist und sich nicht in naheliegender Weise aus dem Stand der Technik
@@ -2141,35 +2130,35 @@ am oder nach dem Anmeldedatum.
 4 Der Bericht wird in der Verfahrenssprache abgefasst.
 5 Im Bericht ist die Klassifikation des Gegenstands der Anmeldung nach der Inter-
 
-nationalen Patentklassifikation des Strassburger Abkommens vom 24. März 1971121
+nationalen Patentklassifikation des Strassburger Abkommens vom 24. März 1971122
 anzugeben.
 Art. 56
 
 Unvollständige Ermittlungen über den Stand der Technik
 
-Ist das Institut der Auffassung, dass es unmöglich ist, auf der Grundlage des gesamten beanspruchten Gegenstands oder eines Teils desselben sinnvolle Ermittlungen
-über den Stand der Technik durchzuführen, so stellt es dies in einer begründeten
-Erklärung fest oder erstellt, soweit dies durchführbar ist, einen eingeschränkten
-Bericht über den Stand der Technik. Die Erklärung oder der eingeschränkte Bericht
-wird anstelle des Berichts über den Stand der Technik veröffentlicht.
+Ist das IGE der Auffassung, dass es unmöglich ist, auf der Grundlage des gesamten
+beanspruchten Gegenstands oder eines Teils desselben sinnvolle Ermittlungen über
+den Stand der Technik durchzuführen, so stellt es dies in einer begründeten Erklärung fest oder erstellt, soweit dies durchführbar ist, einen eingeschränkten Bericht
+über den Stand der Technik. Die Erklärung oder der eingeschränkte Bericht wird
+anstelle des Berichts über den Stand der Technik veröffentlicht.
 Art. 57
 
 Mangelnde Einheitlichkeit
 
-1 Entspricht die Anmeldung nach Auffassung des Instituts nicht den Anforderungen
+1 Entspricht die Anmeldung nach Auffassung des IGE nicht den Anforderungen an
 
-an die Einheitlichkeit der Erfindung, so erstellt es einen Bericht über den Stand der
+die Einheitlichkeit der Erfindung, so erstellt es einen Bericht über den Stand der
 Technik für diejenigen Teile der Anmeldung, die sich auf die in den Patentansprüchen zuerst erwähnte Erfindung oder Gruppe von Erfindungen im Sinne von Artikel 52 Absatz 2 des Gesetzes beziehen.
-2 Das Institut teilt dem Anmelder mit, dass er für jede weitere Erfindung innerhalb
+2 Das IGE teilt dem Anmelder mit, dass er für jede weitere Erfindung innerhalb einer
 
-einer vom Institut angesetzten Frist eine weitere Recherchengebühr zahlen muss,
-wenn der Bericht diese Erfindung erfassen soll. Die Frist, die das Institut ansetzt,
-darf nicht kürzer als zwei Wochen und nicht länger als sechs Wochen sein.
+vom IGE angesetzten Frist eine weitere Recherchengebühr zahlen muss, wenn der
+Bericht diese Erfindung erfassen soll. Die Frist, die das IGE ansetzt, darf nicht
+kürzer als zwei Wochen und nicht länger als sechs Wochen sein.
 3 Der Bericht wird für diejenigen Teile der Anmeldung erstellt, die sich auf die
 
 Erfindungen beziehen, für die Recherchengebühren gezahlt worden sind.
 
-121
+122
 
 SR 0.232.143.1
 
@@ -2182,9 +2171,7 @@ Gewerblicher Rechtsschutz
 
 Übermittlung des Berichts über den Stand der Technik
 
-Das Institut übermittelt dem Anmelder den Bericht über den Stand der Technik
-unmittelbar nach dessen Erstellung zusammen mit einer Kopie aller angeführten
-Schriftstücke.
+Das IGE übermittelt dem Anmelder den Bericht über den Stand der Technik unmittelbar nach dessen Erstellung zusammen mit einer Kopie aller angeführten Schriftstücke.
 
 2. Abschnitt: Auf Antrag Dritter
 Art. 59
@@ -2195,8 +2182,8 @@ Antrag und Zahlung der Recherchengebühr
 
 eine Recherche internationaler Art nach den Artikeln 126 und 127 beantragt und
 erstellt worden, so kann jede Person, die nach Artikel 90 Akteneinsicht verlangen
-kann, gegen Zahlung einer Gebühr beantragen, dass das Institut einen Bericht über
-den Stand der Technik erstellt.
+kann, gegen Zahlung einer Gebühr beantragen, dass das IGE einen Bericht über den
+Stand der Technik erstellt.
 2 Der Antrag gilt erst als gestellt, wenn die Recherchengebühr bezahlt ist.
 
 Art. 59a
@@ -2238,7 +2225,7 @@ Art. 59c
 
 Übermittlung des Berichts über den Stand der Technik
 
-1 Das Institut übermittelt dem Antragsteller den Bericht über den Stand der Technik
+1 Das IGE übermittelt dem Antragsteller den Bericht über den Stand der Technik
 
 unmittelbar nach dessen Erstellung zusammen mit einer Kopie aller angeführten
 Schriftstücke.
@@ -2253,14 +2240,14 @@ Patentverordnung
 Patentinhaber darüber.
 3 Der Bericht wird nicht veröffentlicht.
 
-Drittes Kapitel:122 Veröffentlichung der Anmeldung
+Drittes Kapitel:123 Veröffentlichung der Anmeldung
 Art. 60
 
 Gegenstand und Form
 
 1 Die Anmeldung wird als Offenlegungsschrift veröffentlicht. Diese umfasst:
 
-a.123 die Angaben des Antrags (Art. 24), die ins Patentregister eingetragen werden
+a.124 die Angaben des Antrags (Art. 24), die ins Patentregister eingetragen werden
 (Art. 60 Abs. 1bis des Gesetzes), die Beschreibung, die Patentansprüche und
 die vorhandenen Zeichnungen in der gestützt auf die Artikel 46–50 und 52
 gegebenenfalls geänderten Fassung;
@@ -2302,11 +2289,11 @@ Vorzeitige Veröffentlichung
 Steht das Anmeldedatum fest und genügt die Anmeldung sämtlichen Anforderungen
 dieser Verordnung, so kann der Anmelder die vorzeitige Veröffentlichung verlangen.
 
-122
+123
 
 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
-123 Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011
+124 Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011
 (AS 2011 2247).
 
 33
@@ -2318,7 +2305,7 @@ Gewerblicher Rechtsschutz
 
 Keine Veröffentlichung
 
-Das Institut veröffentlicht keine Offenlegungsschrift:
+Das IGE veröffentlicht keine Offenlegungsschrift:
 a.
 
 wenn die Anmeldung vor Ablauf von 17 Monaten nach dem Anmelde- oder
@@ -2339,37 +2326,37 @@ d.
 zu einer Anmeldung, die aus der Umwandlung einer europäischen Patentanmeldung oder eines europäischen Patents hervorgegangen ist, wenn die
 europäische Patentanmeldung oder das europäische Patent bereits veröffentlicht worden ist.
 
-Art. 61124
+Art. 61125
 
-Viertes Kapitel: Die Sachprüfung125
-1. Abschnitt: Allgemeine Bestimmungen126
-Art. 61a127
+Viertes Kapitel: Die Sachprüfung126
+1. Abschnitt: Allgemeine Bestimmungen127
+Art. 61a128
 
 Prüfungsgebühr und Anspruchsgebühren
 
-1 Der Anmelder muss vor Beginn der Sachprüfung auf Aufforderung des Instituts
+1 Der Anmelder muss vor Beginn der Sachprüfung auf Aufforderung des IGE und
 
-und innerhalb der von diesem angesetzten Frist die Prüfungsgebühr zahlen.
+innerhalb der von diesem angesetzten Frist die Prüfungsgebühr zahlen.
 2 Enthalten die technischen Unterlagen mehr als zehn Patentansprüche und hat der
 
 Anmelder die Anspruchsgebühren für die überzähligen Patentansprüche (Art. 31a)
 nicht oder nur teilweise gezahlt (Art. 53a), so muss er innerhalb von zwei Monaten
-nach entsprechender Aufforderung durch das Institut die ausstehenden Anspruchsgebühren zahlen.
+nach entsprechender Aufforderung durch das IGE die ausstehenden Anspruchsgebühren zahlen.
 3 Zahlt er die Anspruchsgebühren nicht oder nur teilweise, so werden die überzäh-
 
 ligen Patentansprüche vom letzten an gestrichen.
-Art. 62128
+Art. 62129
 
 Aussetzung der Sachprüfung
 
 1 Solange die Sachprüfung nicht abgeschlossen ist, kann der Anmelder beantragen,
 
 dass diese ausgesetzt wird, wenn er nachweist, dass:
-124
 125
 126
 127
 128
+129
 
 34
 
@@ -2442,13 +2429,13 @@ rechtskräftig entschieden worden ist; oder
 d.
 
 für eine europäische Patentanmeldung aus der internationalen Anmeldung
-die Frist nach Regel 159 der Ausführungsordnung vom 7. Dezember 2006129
+die Frist nach Regel 159 der Ausführungsordnung vom 7. Dezember 2006130
 zum Europäischen Patentübereinkommen abgelaufen ist.
 
 5 Bereits angesetzte Fristen werden durch Anträge nach den Absätzen 1–4 nicht
 
 gehemmt.
-Art. 62a130
+Art. 62a131
 
 Aussetzung der Sachprüfung im Fall der Beanspruchung
 der inneren Priorität
@@ -2457,8 +2444,8 @@ der inneren Priorität
 
 und ist die Sachprüfung noch nicht abgeschlossen, so kann der Anmelder beantra-
 
-129
 130
+131
 
 SR 0.232.142.21
 Eingefügt durch Ziff. I der V vom 17. Mai 1995 (AS 1995 3660). Fassung gemäss Ziff. I
@@ -2476,18 +2463,18 @@ gen, dass die Sachprüfung bis zur Erteilung des aus der jüngeren Anmeldung her
 wird die Sachprüfung wiederaufgenommen.
 3 Bereits angesetzte Fristen werden durch Anträge nach Absatz 1 nicht gehemmt.
 
-Art. 63131
+Art. 63132
 
 Beschleunigung der Prüfung
 
 1 Der Anmelder kann die beschleunigte Durchführung der Sachprüfung beantragen.
 
 Bis zum Ablauf von 18 Monaten ab dem Anmelde- oder Prioritätsdatum kann ein
-solcher Antrag nur gestellt werden, wenn die technischen Unterlagen den Anforderungen der Artikel 46–52 genügen.132
-2 Der Antrag gilt erst als gestellt, wenn die vom Institut dafür in Rechnung gestellte
+solcher Antrag nur gestellt werden, wenn die technischen Unterlagen den Anforderungen der Artikel 46–52 genügen.133
+2 Der Antrag gilt erst als gestellt, wenn die vom IGE dafür in Rechnung gestellte
 
-Gebühr bezahlt ist.133
-Art. 64134
+Gebühr bezahlt ist.134
+Art. 64135
 
 Änderung der technischen Unterlagen
 
@@ -2498,21 +2485,20 @@ Unterlagen ändern.
 
 schen Unterlagen ein weiteres Mal ändern, sofern die Änderung gleichzeitig mit der
 Erwiderung auf die Beanstandung eingereicht wird. Weitere Änderungen können nur
-mit Zustimmung des Instituts vorgenommen werden.
+mit Zustimmung des IGE vorgenommen werden.
 3 Die technischen Unterlagen dürfen nicht so geändert werden, dass der Gegenstand
 
 der geänderten Anmeldung über den Inhalt der ursprünglich eingereichten technischen Unterlagen (Art. 46d) hinausgeht.
 4 Wird ein Patentanspruch inhaltlich geändert oder neu aufgestellt, so muss der
 
-Anmelder auf Verlangen des Instituts angeben, wo der neu definierte Gegenstand in
-den ursprünglich eingereichten technischen Unterlagen (Art. 46d) offenbart worden
-ist.
+Anmelder auf Verlangen des IGE angeben, wo der neu definierte Gegenstand in den
+ursprünglich eingereichten technischen Unterlagen (Art. 46d) offenbart worden ist.
 5 Ergibt die Sachprüfung, dass der Gegenstand der geänderten Anmeldung über den
 
 Inhalt der ursprünglich eingereichten technischen Unterlagen (Art. 46d) hinausgeht,
 so wird dem Anmelder eine Frist zur Stellungnahme angesetzt, innerhalb deren er:
 
-131
+132
 
 a.
 
@@ -2525,11 +2511,11 @@ den Nachweis erbringen kann, dass die Erfindung in den ursprünglich eingereicht
 
 Fassung gemäss Ziff. I der V vom 12. Aug. 1986, in Kraft seit 1. Jan. 1987
 (AS 1986 1448).
-132 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+133 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
-133 Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005
+134 Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 5025).
-134 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+135 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
 
 36
@@ -2540,19 +2526,19 @@ Patentverordnung
 
 6 Verzichtet der Anmelder nicht auf die Änderung oder kann er die Einwendungen
 
-des Instituts nicht entkräften, so weist dieses die Anmeldung zurück.
-7 Verzichtet der Anmelder gegenüber dem Institut bis zum Eintritt der Rechtskraft
+des IGE nicht entkräften, so weist dieses die Anmeldung zurück.
+7 Verzichtet der Anmelder gegenüber dem IGE bis zum Eintritt der Rechtskraft der
 
-der Zurückweisung auf die Änderung, so bewirkt dies die Wiederaufnahme der
-Sachprüfung auf der Grundlage des Verzichts.
-Art. 65135
+Zurückweisung auf die Änderung, so bewirkt dies die Wiederaufnahme der Sachprüfung auf der Grundlage des Verzichts.
+Art. 65136
 
 Anmeldedatum der Teilanmeldung
 
-1 Auf Verlangen des Instituts muss der Anmelder angeben, wo der in einer Teil-
+1 Auf
 
-anmeldung definierte Gegenstand in den ursprünglich eingereichten technischen
+Verlangen des IGE muss der Anmelder angeben, wo der in einer Teilanmeldung definierte Gegenstand in den ursprünglich eingereichten technischen
 Unterlagen (Art. 46d) der früheren Anmeldung offenbart worden ist.
+
 2 Stellt sich heraus, dass das einer Teilanmeldung bei der Eingangsprüfung zuer-
 
 kannte Anmeldedatum (Art. 46e) zu Unrecht beansprucht wird, so gilt Artikel 64
@@ -2563,34 +2549,32 @@ Klassierung
 
 1 Jede Anmeldung wird nach der Internationalen Patentklassifikation des Strassbur-
 
-ger Abkommens vom 24. März 1971136 klassiert. Der Anmelder muss die notwendigen Angaben liefern.
-2 Bis zur Erteilung des Patents kann das Institut die Klassierung ändern.137
+ger Abkommens vom 24. März 1971137 klassiert. Der Anmelder muss die notwendigen Angaben liefern.
+2 Bis zur Erteilung des Patents kann das IGE die Klassierung ändern.138
 
 2. Abschnitt: Prüfungsgegenstand und -abschluss
-Art. 67138
+Art. 67139
 
 Verfahren
 
-1 Das Institut prüft die Anmeldung zunächst daraufhin, ob sie nach Artikel 59 Ab-
+1 Das IGE prüft die Anmeldung zunächst daraufhin, ob sie nach Artikel 59 Absatz 1
 
-satz 1 des Gesetzes zu beanstanden ist. Trifft dies zu, so weist es die Anmeldung
-zurück, wenn der Anmelder die erhobenen Einwände nicht durch Änderung der
-technischen Unterlagen oder auf anderem Weg entkräften kann.
+des Gesetzes zu beanstanden ist. Trifft dies zu, so weist es die Anmeldung zurück,
+wenn der Anmelder die erhobenen Einwände nicht durch Änderung der technischen
+Unterlagen oder auf anderem Weg entkräften kann.
 2 Entspricht die Anmeldung den Artikeln 49a, 50, 50a, 51, 52, 55 und 57 des Geset-
 
-zes sowie den Bestimmungen dieser Verordnung nicht, so setzt das Institut dem
-Anmelder eine Frist zur Behebung der Mängel. Werden diese nur teilweise behoben,
-so kann das Institut, wenn es dies für zweckmässig hält, weitere Beanstandungen
-erlassen.
+zes sowie den Bestimmungen dieser Verordnung nicht, so setzt das IGE dem Anmelder eine Frist zur Behebung der Mängel. Werden diese nur teilweise behoben, so
+kann das IGE, wenn es dies für zweckmässig hält, weitere Beanstandungen erlassen.
 
-135
+136
 
 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
-136 SR 0.232.143.1
-137 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2585).
+137 SR 0.232.143.1
 138 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2585).
+139 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
 
 37
@@ -2599,34 +2583,34 @@ Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 
 Gewerblicher Rechtsschutz
 
-Art. 68139
-Art. 69140
+Art. 68140
+Art. 69141
 
 Prüfungsabschluss
 
-1 Sind die Voraussetzungen für die Patenterteilung erfüllt, so kündigt das Institut
+1 Sind die Voraussetzungen für die Patenterteilung erfüllt, so kündigt das IGE dem
 
-dem Anmelder das vorgesehene Datum des Prüfungsabschlusses mindestens einen
-Monat im Voraus an. Mit der Ankündigung teilt es ihm auch allfällige Änderungen
-in der Zusammenfassung sowie im Titel und Berichtigungen nach Artikel 22 mit.
+Anmelder das vorgesehene Datum des Prüfungsabschlusses mindestens einen Monat
+im Voraus an. Mit der Ankündigung teilt es ihm auch allfällige Änderungen in der
+Zusammenfassung sowie im Titel und Berichtigungen nach Artikel 22 mit.
 2 Genügen die technischen Unterlagen von vornherein oder mit den nach Absatz 1
 
 mitgeteilten Änderungen dem Gesetz und dieser Verordnung, so wird vermutet, dass
 der Anmelder der Fassung zustimmt, in der das Patent erteilt werden soll.
 
-Fünftes Kapitel: Vorbereitung der Patenterteilung141
-Art. 70142
-Art. 71143
-Art. 72144
+Fünftes Kapitel: Vorbereitung der Patenterteilung142
+Art. 70143
+Art. 71144
+Art. 72145
 
 Sperrfrist
 
 Anträge für Änderungen, die im Patentregister vorzumerken oder einzutragen sind,
-sowie der Rückzug der Anmeldung, die dem Institut nach dem mitgeteilten Datum
-des Prüfungsabschlusses eingereicht werden, gelten als erst nach der Patenterteilung
+sowie der Rückzug der Anmeldung, die dem IGE nach dem mitgeteilten Datum des
+Prüfungsabschlusses eingereicht werden, gelten als erst nach der Patenterteilung
 gestellt beziehungsweise eingereicht.
 
-Sechstes Kapitel:145 Einspruchsverfahren
+Sechstes Kapitel:146 Einspruchsverfahren
 Art. 73
 
 Form und Inhalt
@@ -2635,13 +2619,13 @@ Form und Inhalt
 
 tragung ins Patentregister schriftlich in zwei Exemplaren einzureichen und muss
 enthalten:
-139
 140
 141
 142
 143
 144
 145
+146
 
 38
 
@@ -2664,7 +2648,7 @@ Patentverordnung
 
 232.141
 
-a.146 Name und Vorname oder Firma sowie Adresse des Einsprechers und gegebenenfalls sein Zustellungsdomizil in der Schweiz;
+a.147 Name und Vorname oder Firma sowie Adresse des Einsprechers und gegebenenfalls sein Zustellungsdomizil in der Schweiz;
 b.
 
 Nummer und Titel des angefochtenen Patents;
@@ -2694,15 +2678,16 @@ Prüfung des Einspruchs
 1 Genügt der Einspruch nicht den Anforderungen nach Artikel 73 Absätze 1 und 2
 
 und werden die Mängel nicht bis zum Ablauf der Einspruchsfrist (Art. 59c des
-Gesetzes) behoben, so tritt das Institut nicht auf den Einspruch ein.
+Gesetzes) behoben, so tritt das IGE nicht auf den Einspruch ein.
 2 Genügt der Einspruch den Anforderungen nach Absatz 1, aber anderen Vorschrif-
 
-ten des Gesetzes oder dieser Verordnung nicht, so räumt das Institut dem Einsprecher nach Ablauf der Einspruchsfrist eine angemessene Nachfrist zur Verbesserung
-ein. Es verbindet die Nachfrist mit der Androhung, dass auf den Einspruch sonst
-nicht eingetreten wird.
+ten des Gesetzes oder dieser Verordnung nicht, so räumt das IGE dem Einsprecher
+nach Ablauf der Einspruchsfrist eine angemessene Nachfrist zur Verbesserung ein.
+Es verbindet die Nachfrist mit der Androhung, dass auf den Einspruch sonst nicht
+eingetreten wird.
 3 Reicht der Einsprecher Urkunden, die er als Beweismittel anführt, auch auf Auf-
 
-forderung hin nicht ein, so braucht das Institut die Beweismittel nicht zu berücksichtigen.
+forderung hin nicht ein, so braucht das IGE die Beweismittel nicht zu berücksichtigen.
 Art. 75
 
 Sprache
@@ -2718,10 +2703,10 @@ Amtssprache (Art. 4 Abs. 1) eingereicht werden.
 eingereicht werden.
 4 Ist ein Beweismittel weder in einer Amtssprache noch in englischer Sprache abge-
 
-fasst worden, so kann das Institut anordnen, dass eine Übersetzung in die Verfahrenssprache einzureichen ist. Wird die Übersetzung nicht eingereicht, so braucht das
-Institut das Beweismittel nicht zu berücksichtigen.
+fasst worden, so kann das IGE anordnen, dass eine Übersetzung in die Verfahrenssprache einzureichen ist. Wird die Übersetzung nicht eingereicht, so braucht das
+IGE das Beweismittel nicht zu berücksichtigen.
 
-146
+147
 
 Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011
 (AS 2011 2247).
@@ -2741,51 +2726,49 @@ Parteien
 gemäss.
 Art. 77
 
-Zustellungsdomizil der Parteien147
+Zustellungsdomizil der Parteien148
 
 1 Der
 
 Einsprecher, der ein Zustellungsdomizil in der Schweiz bezeichnen muss
-(Art. 13 des Gesetzes), hat dies innerhalb der Einspruchsfrist oder einer vom Institut
-angesetzten Nachfrist nachzuholen.148 Das Institut verbindet die Nachfrist mit der
+(Art. 13 des Gesetzes), hat dies innerhalb der Einspruchsfrist oder einer vom IGE
+angesetzten Nachfrist nachzuholen.149 Das IGE verbindet die Nachfrist mit der
 Androhung, dass auf den Einspruch sonst nicht eingetreten wird.
 
 2 Muss der Patentinhaber ein Zustellungsdomizil in der Schweiz bezeichnen, so hat
 
-er dieses innerhalb der vom Institut angesetzten Frist anzugeben.149 Kommt er dieser
+er dieses innerhalb der vom IGE angesetzten Frist anzugeben.150 Kommt er dieser
 Verpflichtung nicht nach, so wird er vom Verfahren ausgeschlossen.
-3 …150
+3 …151
 
 Art. 78
 
 Mehrere Einsprüche
 
 Sind gegen dasselbe Patent mehrere Einsprüche eingereicht worden, so vereinigt das
-Institut die Behandlung der Einsprüche in einem Verfahren.
+IGE die Behandlung der Einsprüche in einem Verfahren.
 Art. 79
 
 Anzahl Eingaben und Beilagen
 
 Vorbehältlich des Artikels 73 Absatz 1 sind Eingaben und Beilagen zum Einspruch
-in je einem Exemplar für das Institut und für jede Partei einzureichen; fehlen Exemplare, so kann das Institut eine Nachfrist für deren Einreichung ansetzen oder die
-notwendigen Kopien auf Kosten der einreichenden Partei erstellen.
+in je einem Exemplar für das IGE und für jede Partei einzureichen; fehlen Exemplare, so kann das IGE eine Nachfrist für deren Einreichung ansetzen oder die notwendigen Kopien auf Kosten der einreichenden Partei erstellen.
 Art. 80
 
 Beantwortung des Einspruchs
 
-Das Institut stellt den Einspruch dem Patentinhaber zu und fordert ihn auf, dazu
-Stellung zu nehmen und gegebenenfalls geänderte Unterlagen einzureichen. Es
-räumt ihm eine angemessene Frist ein.
+Das IGE stellt den Einspruch dem Patentinhaber zu und fordert ihn auf, dazu Stellung zu nehmen und gegebenenfalls geänderte Unterlagen einzureichen. Es räumt
+ihm eine angemessene Frist ein.
 
-147
+148
 
 Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011
 (AS 2011 2247).
-148 Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2247).
 149 Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011
 (AS 2011 2247).
-150 Aufgehoben durch Ziff. I der V vom 11. Mai 2011, mit Wirkung seit 1. Juli 2011
+150 Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2247).
+151 Aufgehoben durch Ziff. I der V vom 11. Mai 2011, mit Wirkung seit 1. Juli 2011
 (AS 2011 2247).
 
 40
@@ -2816,11 +2799,11 @@ Art. 82
 
 Weiterer Schriftenwechsel
 
-1 Das Institut teilt dem Einsprecher die Stellungnahme des Patentinhabers und gege-
+1 Das IGE teilt dem Einsprecher die Stellungnahme des Patentinhabers und gege-
 
 benenfalls die Änderungen der technischen Unterlagen mit. Falls mehrere Einsprüche eingereicht worden sind, bringt es dem Einsprecher auch die übrigen Einsprüche
 zur Kenntnis.
-2 Hat der Patentinhaber die technischen Unterlagen geändert oder hält es das Institut
+2 Hat der Patentinhaber die technischen Unterlagen geändert oder hält es das IGE
 
 aus anderen Gründen für zweckmässig, so fordert es den Einsprecher zur Stellungnahme auf. Es räumt ihm eine angemessene Frist ein.
 3 Es kann die Parteien zu einem weiteren Schriftenwechsel einladen.
@@ -2829,7 +2812,7 @@ Art. 83
 
 Stellungnahme der Ethikkommission
 
-1 Das Institut kann auf begründeten Antrag einer Partei oder von Amtes wegen eine
+1 Das IGE kann auf begründeten Antrag einer Partei oder von Amtes wegen eine
 
 Stellungnahme der Eidgenössischen Ethikkommission für Biotechnologie im Ausserhumanbereich einholen.
 2 Es bringt den Parteien die Stellungnahme der Ethikkommission zur Kenntnis und
@@ -2841,11 +2824,11 @@ Mündliche Verhandlung
 
 1
 
-Das Institut kann auf begründeten Antrag einer Partei oder von Amtes wegen die
+Das IGE kann auf begründeten Antrag einer Partei oder von Amtes wegen die
 Parteien zu einer mündlichen Verhandlung einladen, wenn dies zur Abklärung des
 Sachverhalts zweckmässig erscheint.
 
-2 Die Verhandlung ist nicht öffentlich. Ausnahmsweise kann das Institut auf begrün-
+2 Die Verhandlung ist nicht öffentlich. Ausnahmsweise kann das IGE auf begrün-
 
 deten Antrag einer Partei oder von Amtes wegen eine öffentliche Verhandlung
 anordnen, wenn gewichtige öffentliche Interessen es rechtfertigen. Über die Verhandlung wird ein summarisches Protokoll geführt.
@@ -2860,7 +2843,7 @@ Gewerblicher Rechtsschutz
 
 Endverfügung
 
-1 Sind die Akten spruchreif, so verfügt das Institut, dass das Patent:
+1 Sind die Akten spruchreif, so verfügt das IGE, dass das Patent:
 
 a.
 
@@ -2876,16 +2859,16 @@ c.
 aufgrund der ausgelegten oder der im Einspruchsverfahren geänderten technischen Unterlagen in geändertem Umfang aufrechterhalten werden kann
 und der Einspruch, soweit ihm nicht entsprochen worden ist, zurückgewiesen wird.
 
-2 Wird das Patent in geändertem Umfang aufrechterhalten, so fordert das Institut
+2 Wird das Patent in geändertem Umfang aufrechterhalten, so fordert das IGE gege-
 
-gegebenenfalls den Patentinhaber nach Eintritt der Rechtskraft der Verfügung auf,
-die technischen Unterlagen anzupassen. Kommt er der Aufforderung nicht nach oder
-entsprechen die geänderten technischen Unterlagen nicht der Verfügung des Instituts, so wird das Patent widerrufen.
+benenfalls den Patentinhaber nach Eintritt der Rechtskraft der Verfügung auf, die
+technischen Unterlagen anzupassen. Kommt er der Aufforderung nicht nach oder
+entsprechen die geänderten technischen Unterlagen nicht der Verfügung des IGE, so
+wird das Patent widerrufen.
 3 Genügen
 
 die im Einspruchsverfahren geänderten technischen Unterlagen von
-vorneherein der Verfügung des Instituts, so wird vermutet, dass der Anmelder der
-Fassung zustimmt.
+vorneherein der Verfügung des IGE, so wird vermutet, dass der Anmelder der Fassung zustimmt.
 Art. 86
 
 Einspruchsgebühr und Parteientschädigung
@@ -2893,7 +2876,7 @@ Einspruchsgebühr und Parteientschädigung
 1 Wird der Einspruch gutgeheissen, so wird dem Einsprecher in der Regel die Ein-
 
 spruchsgebühr zurückerstattet; bei teilweiser Gutheissung erfolgt die anteilsmässige
-Rückerstattung. Rechtfertigen es besondere Umstände, so kann das Institut von der
+Rückerstattung. Rechtfertigen es besondere Umstände, so kann das IGE von der
 Rückerstattung der Einspruchsgebühr absehen, insbesondere wenn der Einsprecher
 das Verfahren mutwillig verzögert hat.
 2 Es wird keine Parteientschädigung zugesprochen.
@@ -2903,16 +2886,16 @@ Art. 87
 Eintragung und Veröffentlichung
 
 Der Widerruf, die unveränderte Aufrechterhaltung oder die Aufrechterhaltung des
-Patents in geändertem Umfang wird im Patentregister eingetragen und vom Institut
-veröffentlicht. Das Institut stellt dem Patentinhaber eine neue Patenturkunde zu.
+Patents in geändertem Umfang wird im Patentregister eingetragen und vom IGE
+veröffentlicht. Das IGE stellt dem Patentinhaber eine neue Patenturkunde zu.
 Art. 88
 
 Anwendbares Recht
 
-Das Bundesgesetz vom 20. Dezember 1968151 über das Verwaltungsverfahren ist auf
+Das Bundesgesetz vom 20. Dezember 1968152 über das Verwaltungsverfahren ist auf
 das Einspruchsverfahren anwendbar, soweit diese Verordnung keine Regelung enthält.
 
-151
+152
 
 42
 
@@ -2923,21 +2906,21 @@ Patentverordnung
 232.141
 
 Vierter Titel:
-Aktenheft, Patentregister und Veröffentlichungen des Instituts152
+Aktenheft, Patentregister und Veröffentlichungen des IGE153
 Erstes Kapitel: Das Aktenheft
 Art. 89
 
 Inhalt
 
-1 Das Institut führt für jede Anmeldung und jedes Patent ein Aktenheft, das über den
+1 Das IGE führt für jede Anmeldung und jedes Patent ein Aktenheft, das über den
 
 Verlauf des Prüfungsverfahrens und über die Änderungen im Bestand und im Recht
-Auskunft gibt.153
+Auskunft gibt.154
 2 Wer eine Beweisurkunde zu den Akten gibt und erklärt, dass sie Fabrikations- oder
 
 Geschäftsgeheimnisse offenbart, kann beantragen, dass die Urkunde ausgesondert
 wird. Auf das Vorhandensein solcher Urkunden wird im Aktenheft hingewiesen.
-3 …154
+3 …155
 
 Art. 90
 
@@ -2945,7 +2928,7 @@ Akteneinsicht
 
 1 Vor der Veröffentlichung der Offenlegungsschrift oder der Erteilung des Patents,
 
-falls diese früher erfolgt, dürfen in das Aktenheft Einsicht nehmen:155
+falls diese früher erfolgt, dürfen in das Aktenheft Einsicht nehmen:156
 a.
 
 der Anmelder und sein Vertreter;
@@ -2966,17 +2949,17 @@ ausweisen können.
 gen Einsicht nehmen.
 3 Nach dem in Absatz 1 genannten Zeitpunkt steht das Aktenheft jedermann zur Ein-
 
-sichtnahme offen.156
-4 Wer nach Absatz 1 oder 2 Einsicht in das Aktenheft nehmen will, soll dem Institut
+sichtnahme offen.157
+4 Wer nach Absatz 1 oder 2 Einsicht in das Aktenheft nehmen will, soll dem IGE im
 
-im Voraus den Zeitpunkt nennen, den er dafür in Aussicht nimmt.157
+Voraus den Zeitpunkt nennen, den er dafür in Aussicht nimmt.158
 
-152
 153
 154
 155
 156
 157
+158
 
 Ursprünglich fünfter Tit. Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit
 1. Juli 2008 (AS 2008 2585).
@@ -2999,39 +2982,38 @@ Gewerblicher Rechtsschutz
 
 5 Wird Einsicht in ausgesonderte Beweisurkunden (Art. 89 Abs. 2) beantragt, so ent-
 
-scheidet das Institut darüber nach Anhörung des Anmelders oder Patentinhabers.158
+scheidet das IGE darüber nach Anhörung des Anmelders oder Patentinhabers.159
 6 Wenn es das öffentliche Interesse verlangt, kann das Eidgenössische Justiz- und
 
-Polizeidepartement das Institut ermächtigen, Dienststellen der Bundesverwaltung die
-Einsichtnahme in das Aktenheft zu gestatten.159
-7 Auf Antrag wird die Einsichtnahme durch Abgabe von Kopien gewährt.160
+Polizeidepartement das IGE ermächtigen, Dienststellen der Bundesverwaltung die
+Einsichtnahme in das Aktenheft zu gestatten.160
+7 Auf Antrag wird die Einsichtnahme durch Abgabe von Kopien gewährt.161
 8 Vorbehalten bleiben die allgemeinen Vorschriften über die Rechtshilfe.
 
-Art. 91161
-Art. 92162
+Art. 91162
+Art. 92163
 
 Aktenaufbewahrung
 
-1 Das Institut bewahrt die Akten vollständig gelöschter Patente im Original oder in
+1 Das IGE bewahrt die Akten vollständig gelöschter Patente im Original oder in
 
 Kopie während fünf Jahren nach der Löschung auf.
 2 Es bewahrt die Akten von Anmeldungen, die zurückgezogen oder zurückgewiesen
 
 worden sind, im Original oder in Kopie während fünf Jahren nach dem Rückzug
-oder der Zurückweisung, mindestens aber während zehn Jahren nach dem Anmeldedatum auf.163
+oder der Zurückweisung, mindestens aber während zehn Jahren nach dem Anmeldedatum auf.164
 
 Zweites Kapitel: Das Patentregister
 Art. 93
 
 Registerführung
 
-1 Das Institut führt ein Register der erteilten Patente.
+1 Das IGE führt ein Register der erteilten Patente.
 2 Veröffentlichte Anmeldungen werden im Register vorgemerkt. Mit der Patentertei-
 
-lung gelten die vorgemerkten Angaben als eingetragen.164
-3 …165
+lung gelten die vorgemerkten Angaben als eingetragen.165
+3 …166
 
-158
 159
 160
 161
@@ -3039,6 +3021,7 @@ lung gelten die vorgemerkten Angaben als eingetragen.164
 163
 164
 165
+166
 
 44
 
@@ -3073,7 +3056,7 @@ a.
 
 Patentnummer;
 
-b.166 Klassierung;
+b.167 Klassierung;
 c.
 
 Titel der Erfindung;
@@ -3082,11 +3065,8 @@ d.
 
 Anmeldedatum;
 
-e.167 Aktenzeichen der Anmeldung;
-f.
-
-…168
-
+e.168 Aktenzeichen der Anmeldung;
+f.169 …
 g.
 
 Datum der Patenterteilung.
@@ -3099,7 +3079,7 @@ i.
 
 Name und Vorname oder Firma, Wohnsitz oder Sitz sowie Adresse des Patentinhabers;
 
-k.169 Name und Adresse eines allfälligen Vertreters;
+k.170 Name und Adresse eines allfälligen Vertreters;
 l.
 
 Name und Wohnsitz des Erfinders, sofern er nicht auf Nennung verzichtet
@@ -3115,24 +3095,24 @@ o.
 
 Änderungen des Wohnsitzes oder Sitzes des Patentinhabers;
 
-p.170 Änderungen in der Person des Vertreters oder seiner Adresse;
-q.171 hängige Einspruchsverfahren sowie das Dispositiv der Endverfügung.
+p.171 Änderungen in der Person des Vertreters oder seiner Adresse;
+q.172 hängige Einspruchsverfahren sowie das Dispositiv der Endverfügung.
 2 Die
 
 veröffentlichten Anmeldungen werden mit den entsprechenden Angaben
-vorgemerkt.172
+vorgemerkt.173
 
-3 Das Institut kann noch andere als nützlich erachtete Angaben eintragen oder vor-
+3 Das IGE kann noch andere als nützlich erachtete Angaben eintragen oder vormer-
 
-merken.
+ken.
 
-166
 167
 168
 169
 170
 171
 172
+173
 
 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
@@ -3152,14 +3132,14 @@ Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 45
 
 232.141
-Art. 95173
+Art. 95174
 
 Gewerblicher Rechtsschutz
 
 Einsichtnahme und Registerauszüge
 
 1 Das Patentregister steht jedermann zur Einsichtnahme offen.
-2 Das Institut erstellt auf Antrag Auszüge aus dem Patentregister.
+2 Das IGE erstellt auf Antrag Auszüge aus dem Patentregister.
 
 Drittes Kapitel: Änderungen
 1. Abschnitt: Änderungen im Bestand des Patentes
@@ -3170,9 +3150,9 @@ a. Form
 
 1 Die Erklärung des teilweisen Verzichts auf das Patent (Art. 24 des Gesetzes) ist in
 
-zwei Exemplaren einzureichen.174
+zwei Exemplaren einzureichen.175
 2 Sie darf an keine Bedingung geknüpft sein.
-3 Sie ist gebührenpflichtig.175
+3 Sie ist gebührenpflichtig.176
 
 Art. 97
 
@@ -3189,10 +3169,8 @@ Soweit Teile der Beschreibung und der Zeichnungen mit der Neuordnung
 der Patentansprüche nicht vereinbar sind, sollen sie als nicht vorhanden gelten.
 3 Entspricht die Erklärung des teilweisen Verzichts nicht den Vorschriften, so setzt
 
-das Institut dem Patentinhaber eine Frist zur Behebung des Mangels. Wird er nur
-teilweise behoben, so kann das Institut, wenn es dies für zweckdienlich hält, weitere
-Beanstandungen erlassen.
-4 …176
+das IGE dem Patentinhaber eine Frist zur Behebung des Mangels. Wird er nur teilweise behoben, so kann das IGE, wenn es dies für zweckdienlich hält, weitere Beanstandungen erlassen.
+4 …177
 
 Art. 98
 
@@ -3201,15 +3179,15 @@ c. Eintragung und Veröffentlichung
 1 Entspricht die Erklärung des teilweisen Verzichts den Vorschriften, so wird sie im
 
 Patentregister eingetragen.
-173
+174
 
 Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4483).
-174 Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 5025).
 175 Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 5025).
-176 Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008
+176 Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5025).
+177 Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008
 (AS 2008 2585).
 
 46
@@ -3218,13 +3196,13 @@ Patentverordnung
 
 232.141
 
-2 Sie wird vom Institut veröffentlicht und der Patentschrift beigelegt; dem Patent-
+2 Sie wird vom IGE veröffentlicht und der Patentschrift beigelegt; dem Patentinha-
 
-inhaber wird eine neue Patenturkunde zugestellt.
-3 Gleichzeitig setzt das Institut dem Patentinhaber eine Frist von drei Monaten,
+ber wird eine neue Patenturkunde zugestellt.
+3 Gleichzeitig setzt das IGE dem Patentinhaber eine Frist von drei Monaten, innert
 
-innert der er die Errichtung neuer Patente (Art. 25 des Gesetzes) beantragen kann.
-Art. 98a177
+der er die Errichtung neuer Patente (Art. 25 des Gesetzes) beantragen kann.
+Art. 98a178
 
 d. Beschränkung des Teilverzichts
 
@@ -3253,7 +3231,7 @@ b. Patentansprüche
 
 ursprünglichen Patent ausgeschiedenen Patentansprüche und unter Berücksichtigung
 von Artikel 24 des Gesetzes mindestens ein neuer Patentanspruch aufzustellen.
-2 …178
+2 …179
 
 Art. 102
 
@@ -3270,11 +3248,11 @@ vorhanden gelten.
 des Patentes, so sind die Teile der Patentschrift des ursprünglichen Patentes, die zum
 Verständnis der Patentansprüche nötig sind, in angepasster Form wiederzugeben.
 
-177
+178
 
 Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
-178 Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008
+179 Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008
 (AS 2008 2585).
 
 47
@@ -3298,15 +3276,15 @@ werden im Übrigen wie Teilanmeldungen (Art. 57 des Gesetzes) behandelt.
 2 Hat der Richter die Abtretung eines Patentes unter Streichung einzelner Patentansprüche verfügt (Art. 30 des Gesetzes), so kann der unterlegene Patentinhaber für
 die gestrichenen Patentansprüche die Errichtung eines oder mehrerer neuer Patente
 (Art. 100–102) beantragen.
-3 Nach Eingang des rechtskräftigen Abtretungsurteils setzt das Institut dem unter-
+3 Nach
 
-legenen Anmelder oder Patentinhaber eine Frist, innert der er neue Anmeldungen
-einreichen oder die Errichtung neuer Patente beantragen kann.179
+Eingang des rechtskräftigen Abtretungsurteils setzt das IGE dem unterlegenen Anmelder oder Patentinhaber eine Frist, innert der er neue Anmeldungen
+einreichen oder die Errichtung neuer Patente beantragen kann.180
 Art. 104
 
 Vermerk im Aktenheft
 
-1 Vor der Patenterteilung werden im Aktenheft vermerkt:180
+1 Vor der Patenterteilung werden im Aktenheft vermerkt:181
 
 a.
 
@@ -3316,18 +3294,18 @@ b.
 
 Firmenänderungen;
 
-c.181 andere Änderungen, wie Änderungen des Zustellungsdomizils in der
+c.182 andere Änderungen, wie Änderungen des Zustellungsdomizils in der
 Schweiz oder in der Person des Vertreters, die Einräumung von Rechten sowie Verfügungsbeschränkungen von Gerichten oder Zwangsvollstreckungsbehörden.
-2 Artikel 105 Absätze 2–6 gelten sinngemäss.182
+2 Artikel 105 Absätze 2–6 gelten sinngemäss.183
 3 Der Erwerber einer Anmeldung übernimmt diese in dem Stand, in dem sie sich zur
 
-Zeit des Eingangs der Beweisurkunde beim Institut befindet.183
+Zeit des Eingangs der Beweisurkunde beim IGE befindet.184
 
-179
 180
 181
 182
 183
+184
 
 48
 
@@ -3352,10 +3330,7 @@ Vormerkung und Eintragung im Patentregister
 
 1 Im Patentregister werden vorgemerkt oder eingetragen:
 
-a.
-
-…184
-
+a.185 …
 b.
 
 Änderungen im Recht am Patent;
@@ -3369,8 +3344,8 @@ d.
 andere Änderungen, wie Änderungen in der Person des Vertreters, die Einräumung von Rechten sowie Verfügungsbeschränkungen von Gerichten oder
 Zwangsvollstreckungsbehörden.
 
-2 Alle Änderungen müssen durch eine schriftliche Erklärung des bisherigen Patentinhabers oder Anmelders oder durch eine andere genügende Beweisurkunde nachgewiesen werden; vorbehalten bleiben die Artikel 106 und 107. Die Beweisurkunden gehören zu den Akten.185
-2bis …186
+2 Alle Änderungen müssen durch eine schriftliche Erklärung des bisherigen Patentinhabers oder Anmelders oder durch eine andere genügende Beweisurkunde nachgewiesen werden; vorbehalten bleiben die Artikel 106 und 107. Die Beweisurkunden gehören zu den Akten.186
+2bis …187
 3 Solange eine ausschliessliche Lizenz im Register vorgemerkt oder eingetragen ist,
 
 werden für das gleiche Patent keine weiteren Lizenzen vorgemerkt oder eingetragen,
@@ -3380,24 +3355,23 @@ die mit der ausschliesslichen Lizenz nicht vereinbar sind.
 eine schriftliche Erklärung des vorgemerkten oder eingetragenen Lizenznehmers
 oder durch eine andere genügende Beweisurkunde nachgewiesen wird. Zudem muss
 das Recht des Lizenznehmers zur Einräumung von Unterlizenzen nachgewiesen
-sein.187
-56 …188
+sein.188
+56 …189
 
-Art. 106189
+Art. 106190
 
 Löschung von Drittrechten
 
-Das Institut löscht auf Antrag des Anmelders oder Patentinhabers das zugunsten
-eines Dritten im Aktenheft vermerkte oder im Patentregister vorgemerkte oder
-eingetragene Recht, wenn gleichzeitig eine ausdrückliche Verzichtserklärung des
-Dritten oder ein anderes gleichwertiges Dokument vorgelegt wird.
+Das IGE löscht auf Antrag des Anmelders oder Patentinhabers das zugunsten eines
+Dritten im Aktenheft vermerkte oder im Patentregister vorgemerkte oder eingetragene Recht, wenn gleichzeitig eine ausdrückliche Verzichtserklärung des Dritten oder
+ein anderes gleichwertiges Dokument vorgelegt wird.
 
-184
 185
 186
 187
 188
 189
+190
 
 Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008
 (AS 2008 2585).
@@ -3425,32 +3399,31 @@ Vertreteränderungen
 
 Patentregister vorgemerkt oder eingetragen, sobald die Vollmacht für den neuen
 Vertreter vorliegt.
-2 Die Bestellung eines neuen Vertreters gilt gegenüber dem Institut als Widerruf der
+2 Die Bestellung eines neuen Vertreters gilt gegenüber dem IGE als Widerruf der
 
 Vollmacht des früheren Vertreters.
-3 …190
+3 …191
 
-Viertes Kapitel: Veröffentlichungen des Instituts191
-Art. 108192
+Viertes Kapitel: Veröffentlichungen des IGE192
+Art. 108193
 
 Publikationsorgan
 
-1 Das Institut bestimmt das Publikationsorgan.
+1 Das IGE bestimmt das Publikationsorgan.
 2 Auf Antrag und gegen Kostenersatz erstellt es Papierkopien von ausschliesslich
 
 elektronisch veröffentlichten Daten.
-Art. 109193
+Art. 109194
 
 Patentschriften
 
 Die Patentschriften werden am Tag der Patenterteilung veröffentlicht.
 
-Fünfter Titel: Beschränkungen im Recht aus dem Patent194
-Erstes Kapitel: Landwirteprivileg195
-Art. 110196
-Die vom Landwirteprivileg erfassten Pflanzenarten sind in Anhang 1 der Sortenschutzverordnung vom 25. Juni 2008197 festgelegt.
+Fünfter Titel: Beschränkungen im Recht aus dem Patent195
+Erstes Kapitel: Landwirteprivileg196
+Art. 110197
+Die vom Landwirteprivileg erfassten Pflanzenarten sind in Anhang 1 der Sortenschutzverordnung vom 25. Juni 2008198 festgelegt.
 
-190
 191
 192
 193
@@ -3458,6 +3431,7 @@ Die vom Landwirteprivileg erfassten Pflanzenarten sind in Anhang 1 der Sortensch
 195
 196
 197
+198
 
 50
 
@@ -3481,7 +3455,7 @@ Patentverordnung
 232.141
 
 Zweites Kapitel:
-Zwangslizenzen für die Ausfuhr pharmazeutischer Produkte198
+Zwangslizenzen für die Ausfuhr pharmazeutischer Produkte199
 Art. 111
 
 Inhalt der Klage
@@ -3505,7 +3479,7 @@ c.
 dass es eine Zwangslizenz für die Einfuhr des pharmazeutischen Produkts
 gewährt, sofern dieses im begünstigten Land patentgeschützt ist.
 
-2 Ist das begünstigte Land nicht Mitglied der WTO, so muss der Kläger dem Institut
+2 Ist das begünstigte Land nicht Mitglied der WTO, so muss der Kläger dem IGE
 
 eine der Benachrichtigung nach Absatz 1 entsprechende Erklärung einreichen.
 3 Die Benachrichtigung nach Absatz 1 und die Erklärung nach Absatz 2 erbringen
@@ -3544,7 +3518,7 @@ und auf den Trägern des Produkts, wie Ampullen, Blisterstreifen und Behältern,
 sowie auf allen dazugehörigen Unterlagen angebracht werden und die angeben, dass
 das Produkt Gegenstand einer Zwangslizenz für die Ausfuhr pharmazeutischer
 Produkte ist und ausschliesslich zur Ausfuhr in das benannte Land bestimmt ist.
-198
+199
 
 Ursprünglich fünfter Tit. Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit
 1. Juli 2008 (AS 2008 2585).
@@ -3584,11 +3558,11 @@ Massnahmen zur Unterscheidung der unter der Lizenz hergestellten Produkte von pa
 
 Art. 111c
 
-Informations- und Notifikationspflicht des Instituts
+Informations- und Notifikationspflicht des IGE
 
-1 Ist das begünstigte Land Mitglied der WTO, so teilt das Institut dem TRIPS-Rat
+1 Ist das begünstigte Land Mitglied der WTO, so teilt das IGE dem TRIPS-Rat die
 
-die Erteilung einer Lizenz nach Artikel 40d des Gesetzes mit. Die Mitteilung muss
+Erteilung einer Lizenz nach Artikel 40d des Gesetzes mit. Die Mitteilung muss
 folgende Angaben enthalten:
 a.
 
@@ -3615,14 +3589,14 @@ f.
 
 Internetadresse (Art. 111b).
 
-2 Ist das begünstigte Land nicht Mitglied der WTO, so publiziert das Institut die
+2 Ist das begünstigte Land nicht Mitglied der WTO, so publiziert das IGE die Anga-
 
-Angaben nach Absatz 1 auf seiner Internetsite.
-3 Die Gerichte stellen dem Institut die zur Erfüllung dieser Informations- und Notifi-
+ben nach Absatz 1 auf seiner Internetsite.
+3 Die Gerichte stellen dem IGE die zur Erfüllung dieser Informations- und Notifi-
 
 kationspflicht notwendigen Angaben zu.
 
-Sechster Titel:199 Hilfeleistung der Zollverwaltung
+Sechster Titel:200 Hilfeleistung der Zollverwaltung
 Art. 112
 
 Bereich
@@ -3630,7 +3604,7 @@ Bereich
 Die Hilfeleistung der Eidgenössischen Zollverwaltung erstreckt sich auf das Verbringen von Waren, die ein in der Schweiz gültiges Patent verletzen, ins oder aus
 dem Zollgebiet.
 
-199
+200
 
 52
 
@@ -3648,6 +3622,9 @@ Antrag auf Hilfeleistung
 1 Der Patentinhaber oder der klageberechtigte Lizenznehmer (Antragsteller) muss
 
 den Antrag auf Hilfeleistung bei der Oberzolldirektion stellen.
+1bis Die Oberzolldirektion entscheidet spätestens 40 Tage nach Erhalt der vollständi-
+
+gen Unterlagen über den Antrag.201
 2 Der Antrag gilt während zwei Jahren, wenn er nicht für eine kürzere Geltungsdauer
 
 gestellt wird. Er kann erneuert werden.
@@ -3692,7 +3669,18 @@ angemessene Frist.
 2 Gestattet die Zollverwaltung dem Antragsteller die Besichtigung der zurückbehaltenen Ware, so nimmt sie bei der Festlegung des Zeitpunkts auf die Interessen des
 Antragstellers und des Anmelders, Besitzers oder Eigentümers angemessen Rücksicht.
 
+201
+
+Eingefügt durch Ziff. I 5 der V vom 6. Juni 2014 über die Ordnungsfristen im
+Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
+(AS 2014 2051).
+
+53
+
+232.141
 Art. 112e
+
+Gewerblicher Rechtsschutz
 
 Aufbewahrung von Beweismitteln bei Vernichtung der Ware
 
@@ -3702,12 +3690,6 @@ Jahres ab der Benachrichtigung des Anmelders, Besitzers oder Eigentümers nach
 Artikel 86c Absatz 1 des Gesetzes auf. Nach Ablauf dieser Frist fordert sie den
 Anmelder, Besitzer oder Eigentümer auf, die Proben oder Muster in seinen Besitz zu
 nehmen oder die Kosten der weiteren Aufbewahrung zu tragen. Ist der Anmelder,
-53
-
-232.141
-
-Gewerblicher Rechtsschutz
-
 Besitzer oder Eigentümer dazu nicht bereit oder lässt er sich innerhalb von 30 Tagen
 nicht vernehmen, so vernichtet die Zollverwaltung die Proben oder Muster.
 2 Die Zollverwaltung kann anstelle der Entnahme von Proben oder Mustern Fotogra-
@@ -3718,8 +3700,8 @@ Art. 112f
 
 Gebühren
 
-Die Gebühren für die Hilfeleistung der Zollverwaltung richten sich nach der Verordnung vom 4. April 2007200 über die Gebühren der Zollverwaltung.
-Art. 113201
+Die Gebühren für die Hilfeleistung der Zollverwaltung richten sich nach der Verordnung vom 4. April 2007202 über die Gebühren der Zollverwaltung.
+Art. 113203
 
 Siebenter Titel:
 Europäische Patentanmeldungen und europäische Patente
@@ -3735,38 +3717,36 @@ für die Schweiz wirksam sind.
 des Gesetzes und diesem Titel nichts anderes ergibt.
 Art. 115
 
-Einreichung beim Institut
+Einreichung beim IGE
 
 1 Personen mit Wohnsitz oder Sitz in der Schweiz können als Anmelder oder als
 
 Vertreter europäische Patentanmeldungen, mit Ausnahme von Teilanmeldungen,
-beim Institut einreichen.
-2 Das Institut vermerkt auf den Unterlagen der Anmeldung den Tag, an dem sie bei
-ihm eingegangen sind.
-3 Die nach dem Europäischen Patentübereinkommen vom 5. Oktober 1973202 zu
+beim IGE einreichen.
+2 Das IGE vermerkt auf den Unterlagen der Anmeldung den Tag, an dem sie bei ihm
+
+eingegangen sind.
+3 Die nach dem Europäischen Patentübereinkommen vom 5. Oktober 1973204 zu
 
 entrichtenden Gebühren sind unmittelbar an das Europäische Patentamt zu zahlen.
-Art. 116203
-
-200
-201
+202
+203
 
 SR 631.035
 Aufgehoben durch Ziff. I der V vom 25. Okt. 1995, mit Wirkung seit 1. Jan. 1996
 (AS 1995 5164).
-202 [AS 1977 1711, 1979 621 Art. 1, 1995 4187, 1996 793, 1997 1647 Art. 1, 2007 3673
+204 [AS 1977 1711, 1979 621 Art. 1, 1995 4187, 1996 793, 1997 1647 Art. 1, 2007 3673
 Art. 1 3674 Art. 1]. Siehe heute: Europäisches Patentübereinkommen vom 29. Nov. 2000
 (RS 0.232.142.2)
-203 Aufgehoben durch Ziff. I der V vom 14. März 2008, mit Wirkung seit 1. Mai 2008
-(AS 2008 1659).
 
 54
 
 Patentverordnung
 
-Art. 117
-
 232.141
+
+Art. 116205
+Art. 117
 
 Register und Aktenheft
 
@@ -3777,32 +3757,33 @@ a.
 
 die bei Erteilung im europäischen Patentregister vermerkten Angaben;
 
-b.204 Angaben, die über das Einspruchs-, Beschränkungs- oder Widerrufsverfahren im europäischen Patentregister vermerkt werden;
+b.206 Angaben, die über das Einspruchs-, Beschränkungs- oder Widerrufsverfahren im europäischen Patentregister vermerkt werden;
 c.
 
 im Übrigen die für schweizerische Patente vorgesehenen Angaben.
 
-2 Das Institut trägt die Angaben in der Verfahrenssprache des Europäischen Patent-
+2 Das IGE trägt die Angaben in der Verfahrenssprache des Europäischen Patentamts
 
-amts ein; ist diese Englisch, so trägt es die Angaben in deutscher Sprache ein, solange der Patentinhaber nicht die Eintragung in französischer Sprache verlangt.205
+ein; ist diese Englisch, so trägt es die Angaben in deutscher Sprache ein, solange der
+Patentinhaber nicht die Eintragung in französischer Sprache verlangt.207
 3 Die Sprache nach Absatz 2 wird Verfahrenssprache (Art. 4).
-4 Das Institut führt für jedes europäische Patent ein Aktenheft.
+4 Das IGE führt für jedes europäische Patent ein Aktenheft.
 
-Art. 117a206
+Art. 117a208
 
 Patentzeichen
 
 Bei europäischen Patenten mit Wirkung für die Schweiz besteht das Patentzeichen
 (Art. 11 des Gesetzes) aus dem Vermerk «EP/CH», gefolgt von der Patentnummer.
-Art. 118207
+Art. 118209
 
 Umwandlung
 
 1 Wird
 
 eine europäische Patentanmeldung oder ein europäisches Patent in eine
-schweizerische Anmeldung umgewandelt, so setzt das Institut dem Anmelder eine
-Frist von zwei Monaten, innerhalb deren folgende Handlungen vorzunehmen sind:
+schweizerische Anmeldung umgewandelt, so setzt das IGE dem Anmelder eine Frist
+von zwei Monaten, innerhalb deren folgende Handlungen vorzunehmen sind:
 a.
 
 Zahlung der Anmeldegebühr (Art. 17a Abs. 1 Bst. a);
@@ -3811,18 +3792,20 @@ b.
 
 Einreichung der Übersetzung (Art. 123 des Gesetzes);
 
-c.208 Bezeichnung eines Zustellungsdomizils in der Schweiz (Art. 13 des Gesetzes).
+c.210 Bezeichnung eines Zustellungsdomizils in der Schweiz (Art. 13 des Gesetzes).
 2 Bereits fällige Jahresgebühren sind innerhalb von sechs Monaten nach entspre-
 
-chender Aufforderung durch das Institut zu zahlen; erfolgt die Zahlung in den letzten
+chender Aufforderung durch das IGE zu zahlen; erfolgt die Zahlung in den letzten
 drei Monaten, so ist ein Zuschlag zu entrichten.
-
-204
 205
 206
 207
 208
+209
+210
 
+Aufgehoben durch Ziff. I der V vom 14. März 2008, mit Wirkung seit 1. Mai 2008
+(AS 2008 1659).
 Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 13. Dez. 2007
 (AS 2007 6085).
 Fassung gemäss Ziff. I del V vom 14. März 2008, in Kraft seit 1. Mai 2008
@@ -3837,35 +3820,35 @@ Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011
 55
 
 232.141
-Art. 118a209
+Art. 118a211
 
 Gewerblicher Rechtsschutz
 
 Jahresgebühren
 
-Für das europäische Patent sind alljährlich im Voraus Jahresgebühren an das Institut
-zu zahlen, erstmals für das Patentjahr, das dem Hinweis auf die Erteilung des europäischen Patentes im Europäischen Patentblatt folgt, frühestens jedoch ab Beginn
-des vierten Jahres nach der Anmeldung.
+Für das europäische Patent sind alljährlich im Voraus Jahresgebühren an das IGE zu
+zahlen, erstmals für das Patentjahr, das dem Hinweis auf die Erteilung des europäischen Patentes im Europäischen Patentblatt folgt, frühestens jedoch ab Beginn des
+vierten Jahres nach der Anmeldung.
 
 Achter Titel: Internationale Patentanmeldungen
 Erstes Kapitel: Geltungsbereich der Verordnung
 Art. 119
-1 Dieser Titel gilt für internationale Anmeldungen, für die das Institut Anmeldeamt,
+1 Dieser Titel gilt für internationale Anmeldungen, für die das IGE Anmeldeamt,
 
-Bestimmungsamt oder ausgewähltes Institut ist.210
+Bestimmungsamt oder ausgewähltes Institut ist.212
 2 Die übrigen Bestimmungen dieser Verordnung gelten, soweit sich aus Artikel 131
 
 des Gesetzes und diesem Titel nichts anderes ergibt.
 
-Zweites Kapitel: Das Institut als Anmeldeamt
-Art. 120211
+Zweites Kapitel: Das IGE als Anmeldeamt
+Art. 120213
 
 Einreichung der internationalen Anmeldung
 
-1 Die beim Institut eingereichte internationale Anmeldung muss in deutscher, fran-
+1 Die beim IGE eingereichte internationale Anmeldung muss in deutscher, fran-
 
 zösischer oder englischer Sprache abgefasst sein.
-2 Das Institut verkehrt mit dem Anmelder in deutscher oder französischer Sprache.
+2 Das IGE verkehrt mit dem Anmelder in deutscher oder französischer Sprache.
 
 Art. 121
 
@@ -3873,17 +3856,17 @@ Art. 121
 
 1 Die Übermittlungsgebühr (Art. 133 Abs. 2 des Gesetzes) ist innert einem Monat
 
-seit dem Eingang der internationalen Anmeldung beim Institut zu zahlen.212
+seit dem Eingang der internationalen Anmeldung beim IGE zu zahlen.214
 2 Absatz 1 gilt sinngemäss für die Recherchengebühr, deren Betrag sich nach der
 
-Vereinbarung mit der für die Schweiz zuständigen internationalen Recherchenbehörde richtet. Das Institut veröffentlicht im Publikationsorgan den Betrag der von
-der internationalen Behörde festgesetzten Recherchengebühr.213
+Vereinbarung mit der für die Schweiz zuständigen internationalen Recherchenbehörde richtet. Das IGE veröffentlicht im Publikationsorgan den Betrag der von der
+internationalen Behörde festgesetzten Recherchengebühr.215
 
-209
-210
 211
 212
 213
+214
+215
 
 56
 
@@ -3900,7 +3883,7 @@ Fassung des zweiten Satzes gemäss Anhang Ziff. 2 der Designverordnung vom
 
 Patentverordnung
 
-Art. 122214
+Art. 122216
 
 232.141
 
@@ -3908,25 +3891,25 @@ Weitere Gebühren
 
 1 Die Entrichtung weiterer Gebühren richtet sich nach der Ausführungsordnung vom
 
-19. Juni 1970215 zum Vertrag über die internationale Zusammenarbeit auf dem
+19. Juni 1970217 zum Vertrag über die internationale Zusammenarbeit auf dem
 Gebiet des Patentwesens (Ausführungsordnung zum Zusammenarbeitsvertrag).
 2 Es gelten die im Gebührenverzeichnis der Ausführungsordnung zum Zusammen-
 
 arbeitsvertrag angegebenen Gebührenbeträge.
-Art. 122a216
-Art. 122b217
+Art. 122a218
+Art. 122b219
 
 Wiederherstellung des Prioritätsrechts
 
-1 Das Institut setzt den Anmelder nach Massgabe der Regel 26bis.3 der Ausfüh-
+1 Das
 
-rungsordnung zum Zusammenarbeitsvertrag218 gegen Bezahlung einer Gebühr in die
+IGE setzt den Anmelder nach Massgabe der Regel 26bis.3 der Ausführungsordnung zum Zusammenarbeitsvertrag220 gegen Bezahlung einer Gebühr in die
 Prioritätsfrist ein, wenn der Anmelder trotz Beachtung aller nach den gegebenen
 Umständen gebotenen Sorgfalt an der Einhaltung dieser Frist verhindert worden ist.
-2 Die Entscheidung des Instituts ist endgültig.
+2 Die Entscheidung des IGE ist endgültig.
 
-Drittes Kapitel: Das Institut als Bestimmungsamt
-Art. 123219
+Drittes Kapitel: Das IGE als Bestimmungsamt
+Art. 123221
 
 Vorläufiger Schutz
 
@@ -3939,23 +3922,21 @@ dem Beklagten zugestellt hat; oder
 
 b.
 
-der Öffentlichkeit durch Vermittlung des Instituts zugänglich gemacht hat.
+der Öffentlichkeit durch Vermittlung des IGE zugänglich gemacht hat.
 
-2 Wer
+2 Wer beim IGE eine Übersetzung der Patentansprüche der veröffentlichten interna-
 
-beim Institut eine Übersetzung der Patentansprüche der veröffentlichten
-internationalen Anmeldung einreicht, muss die Nummer dieser Anmeldung angeben.
+tionalen Anmeldung einreicht, muss die Nummer dieser Anmeldung angeben.
+3 Das IGE hält den Tag des Eingangs der Übersetzung fest. Es überprüft sie nur auf
 
-3 Das Institut hält den Tag des Eingangs der Übersetzung fest. Es überprüft sie nur
+Vollständigkeit.
 
-auf Vollständigkeit.
-
-214
-215
 216
 217
 218
 219
+220
+221
 
 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
@@ -3981,11 +3962,11 @@ wann dies geschehen ist.
 
 5 Wird die Übersetzung berichtigt, so gelten die Absätze 1–4 sinngemäss.
 
-Art. 124220
+Art. 124222
 
 Voraussetzungen für den Eintritt in die nationale Phase
 
-1 Der Anmelder muss dem Institut innerhalb von 30 Monaten ab dem Anmelde- oder
+1 Der Anmelder muss dem IGE innerhalb von 30 Monaten ab dem Anmelde- oder
 
 Prioritätsdatum:
 a.
@@ -4012,8 +3993,8 @@ erfüllt, so gilt die internationale Anmeldung mit Wirkung für die Schweiz als 
 
 der Frist nach Absatz 1 ein Zustellungsdomizil in der Schweiz bezeichnen (Art. 13
 des Gesetzes). Hat er innerhalb dieser Frist kein Zustellungsdomizil in der Schweiz
-bezeichnet, so setzt ihm das Institut hierzu eine Frist von zwei Monaten.221 Wird
-diese Frist nicht eingehalten, so weist das Institut die Anmeldung zurück.
+bezeichnet, so setzt ihm das IGE hierzu eine Frist von zwei Monaten.223 Wird diese
+Frist nicht eingehalten, so weist das IGE die Anmeldung zurück.
 4 Ist der Prioritätsbeleg nicht innerhalb von 16 Monaten ab dem Prioritätsdatum
 
 beim Anmeldeamt oder beim internationalen Büro eingereicht worden, so ist das
@@ -4021,23 +4002,23 @@ Prioritätsrecht verwirkt.
 5 Ist der Prioritätsbeleg nicht in einer schweizerischen Amtssprache oder in engli-
 
 scher Sprache abgefasst, so gilt Artikel 52 Absatz 1 sinngemäss.
-Art. 125222
+Art. 125224
 
 Wiederherstellung des Prioritätsrechts
 
-Das Institut setzt den Anmelder nach Massgabe der Regel 49ter.2 der Ausführungsordnung zum Zusammenarbeitsvertrag223 gegen Bezahlung einer Gebühr in die
+Das IGE setzt den Anmelder nach Massgabe der Regel 49ter.2 der Ausführungsordnung zum Zusammenarbeitsvertrag225 gegen Bezahlung einer Gebühr in die
 Prioritätsfrist ein, wenn der Anmelder trotz Beachtung aller nach den gegebenen
 Umständen gebotenen Sorgfalt an der Einhaltung dieser Frist verhindert worden ist.
 
-220
+222
 
 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
-221 Fassung des ersten und zweiten Satzes gemäss Ziff. I der V vom 11. Mai 2011, in Kraft
+223 Fassung des ersten und zweiten Satzes gemäss Ziff. I der V vom 11. Mai 2011, in Kraft
 seit 1. Juli 2011 (AS 2011 2247).
-222 Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+224 Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4483).
-223 SR 0.232.141.11
+225 SR 0.232.141.11
 
 58
 
@@ -4045,7 +4026,7 @@ Patentverordnung
 
 232.141
 
-Viertes Kapitel:224 Das Institut als ausgewähltes Amt225
+Viertes Kapitel:226 Das IGE als ausgewähltes Amt227
 Art. 125a
 
 Übersetzung der Anlagen zum internationalen vorläufigen Prüfungsbericht
@@ -4053,11 +4034,11 @@ Art. 125a
 1 Ist nach Artikel 138 Absatz 1 Buchstabe d des Gesetzes eine Übersetzung einzurei-
 
 chen, so sind die Anlagen zum internationalen vorläufigen Prüfungsbericht innerhalb
-von 30 Monaten ab dem Anmelde- oder Prioritätsdatum in die gleiche schweizerische Amtssprache wie die der internationalen Anmeldung zu übersetzen.226
-2 Wird die Frist nach Absatz 1 nicht eingehalten, so räumt das Institut dem Anmel-
+von 30 Monaten ab dem Anmelde- oder Prioritätsdatum in die gleiche schweizerische Amtssprache wie die der internationalen Anmeldung zu übersetzen.228
+2 Wird die Frist nach Absatz 1 nicht eingehalten, so räumt das IGE dem Anmelder
 
-der eine Nachfrist von zwei Monaten ein. Wird diese Nachfrist nicht eingehalten, so
-weist das Institut die Anmeldung zurück.
+eine Nachfrist von zwei Monaten ein. Wird diese Nachfrist nicht eingehalten, so
+weist das IGE die Anmeldung zurück.
 Art. 125b
 
 Inhalt des Aktenhefts und Akteneinsicht
@@ -4068,11 +4049,11 @@ Artikel 89 den internationalen vorläufigen Prüfungsbericht.
 2 Sobald die internationale Anmeldung in die nationale Phase eingetreten ist, steht
 
 das Aktenheft jedermann zur Einsichtnahme offen.
-Art. 125c227
+Art. 125c229
 
 Wiederherstellung des Prioritätsrechts
 
-Das Institut setzt den Anmelder nach Massgabe der Regel 49ter.2 der Ausführungsordnung zum Zusammenarbeitsvertrag228 gegen Bezahlung einer Gebühr in die
+Das IGE setzt den Anmelder nach Massgabe der Regel 49ter.2 der Ausführungsordnung zum Zusammenarbeitsvertrag230 gegen Bezahlung einer Gebühr in die
 Prioritätsfrist ein, wenn der Anmelder trotz Beachtung aller nach den gegebenen
 Umständen gebotenen Sorgfalt an der Einhaltung dieser Frist verhindert worden ist.
 
@@ -4083,15 +4064,15 @@ Voraussetzungen
 
 1 Für eine schweizerische Erstanmeldung kann eine Recherche internationaler Art
 
-im Sinne von Artikel 15 Absatz 5 des PCT229 beantragt werden.230
+im Sinne von Artikel 15 Absatz 5 des PCT231 beantragt werden.232
 
-224
-225
 226
 227
 228
 229
 230
+231
+232
 
 Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
 (AS 1995 3660).
@@ -4112,46 +4093,47 @@ Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
 
 Gewerblicher Rechtsschutz
 
-2 Der Antrag ist innert sechs Monaten seit dem Anmeldedatum beim Institut zu stellen. Gleichzeitig ist die Gebühr für eine Recherche internationaler Art zu zahlen.
-Deren Betrag wird, sofern die IGE-GebO231 nichts anderes vorsieht, von der für die
-Schweiz zuständigen internationalen Recherchenbehörde festgesetzt.232
+2 Der Antrag ist innert sechs Monaten seit dem Anmeldedatum beim IGE zu stellen.
+
+Gleichzeitig ist die Gebühr für eine Recherche internationaler Art zu zahlen. Deren
+Betrag wird, sofern die IGE-GebO233 nichts anderes vorsieht, von der für die
+Schweiz zuständigen internationalen Recherchenbehörde festgesetzt.234
 3 Ist die Sprache der Anmeldung nicht eine Arbeitssprache der für die Schweiz
 
 zuständigen internationalen Recherchenbehörde, so ist gleichzeitig eine Übersetzung
 in eine Arbeitssprache einzureichen.
-4 Das Institut prüft nicht, ob die Anmeldung und die Übersetzung den übrigen Vor-
+4 Das IGE prüft nicht, ob die Anmeldung und die Übersetzung den übrigen Voraus-
 
-aussetzungen des Zusammenarbeitsvertrages, insbesondere den für internationale
-Anmeldungen geltenden Formvorschriften entspricht.
+setzungen des Zusammenarbeitsvertrages, insbesondere den für internationale Anmeldungen geltenden Formvorschriften entspricht.
 5 Die Recherche internationaler Art wird auf der Grundlage der technischen Unter-
 
 lagen in der nach der Eingangs- und Formalprüfung (Art. 46–50) gegebenenfalls
-geänderten Fassung durchgeführt.233
+geänderten Fassung durchgeführt.235
 6 Die Recherche internationaler Art wird auf Antrag auf der Grundlage der in engli-
 
-scher Sprache eingereichten technischen Unterlagen durchgeführt, wenn die technischen Unterlagen den übrigen Anforderungen der Artikel 46–50 genügen.234
-Art. 127235
+scher Sprache eingereichten technischen Unterlagen durchgeführt, wenn die technischen Unterlagen den übrigen Anforderungen der Artikel 46–50 genügen.236
+Art. 127237
 
 Verfahren
 
-1 Sind die Voraussetzungen nach Artikel 126 erfüllt, so leitet das Institut die erfor-
+1 Sind die Voraussetzungen nach Artikel 126 erfüllt, so leitet das IGE die erfor-
 
 derlichen Akten der zuständigen internationalen Recherchenbehörde zu.
 2 Es stellt den Recherchenbericht zusammen mit einer Kopie der darin erwähnten
 
 Schriftstücke dem Anmelder zu; eine Kopie bleibt bei den Akten.
 
-231
-232
+233
+234
 
 SR 232.148
 Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
 (AS 1999 1443).
-233 Eingefügt durch Ziff. I der V vom 17. Mai 1995 (AS 1995 3660). Fassung gemäss Ziff. I
+235 Eingefügt durch Ziff. I der V vom 17. Mai 1995 (AS 1995 3660). Fassung gemäss Ziff. I
 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-234 Eingefügt durch Ziff. I der V vom 17. Mai 1995 (AS 1995 3660). Fassung gemäss Ziff. I
+236 Eingefügt durch Ziff. I der V vom 17. Mai 1995 (AS 1995 3660). Fassung gemäss Ziff. I
 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-235 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+237 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
 
 60
@@ -4160,13 +4142,13 @@ Patentverordnung
 
 232.141
 
-Zehnter Titel:236
-Ergänzende Schutzzertifikate für Arznei- und Pflanzenschutzmittel237
+Zehnter Titel:238
+Ergänzende Schutzzertifikate für Arznei- und Pflanzenschutzmittel239
 Erstes Kapitel: Geltungsbereich
 Art. 127a
 1 Dieser Titel gilt für ergänzende Schutzzertifikate für Arznei- und Pflanzenschutz-
 
-mittel.238
+mittel.240
 2 Die übrigen Bestimmungen dieser Verordnung gelten, soweit im siebenten Titel
 
 des Gesetzes oder in diesem Titel nichts anderes bestimmt ist.
@@ -4182,26 +4164,25 @@ a.
 
 den Antrag auf Erteilung des Zertifikats;
 
-b.239 eine Kopie der ersten behördlichen Genehmigung für das Inverkehrbringen
+b.241 eine Kopie der ersten behördlichen Genehmigung für das Inverkehrbringen
 in der Schweiz;
-c.240 eine Kopie der Arzneimittelinformation beziehungsweise der Gebrauchsanweisung für Pflanzenschutzmittel, die von der zuständigen Behörde genehmigt worden ist.
-2 Innert der vom Institut angesetzten Frist muss die Anmeldegebühr gezahlt wer-
+c.242 eine Kopie der Arzneimittelinformation beziehungsweise der Gebrauchsanweisung für Pflanzenschutzmittel, die von der zuständigen Behörde genehmigt worden ist.
+2 Innert der vom IGE angesetzten Frist muss die Anmeldegebühr gezahlt werden.243
 
-den.241
 Art. 127c
 
 Inhalt des Antrags
 
 Der Antrag auf Erteilung des Zertifikats muss folgende Angaben enthalten:
-a.242 den Namen oder die Firma sowie die Adresse des Gesuchstellers und gegebenenfalls dessen Zustellungsdomizil in der Schweiz;
+a.244 den Namen oder die Firma sowie die Adresse des Gesuchstellers und gegebenenfalls dessen Zustellungsdomizil in der Schweiz;
 
-236
-237
 238
 239
 240
 241
 242
+243
+244
 
 Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
 (AS 1995 3660).
@@ -4224,7 +4205,7 @@ Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011
 
 Gewerblicher Rechtsschutz
 
-b.243 wenn der Anmelder einen Vertreter bestellt hat, dessen Namen, Adresse sowie gegebenenfalls dessen Zustellungsdomizil in der Schweiz;
+b.245 wenn der Anmelder einen Vertreter bestellt hat, dessen Namen, Adresse sowie gegebenenfalls dessen Zustellungsdomizil in der Schweiz;
 c.
 
 die Nummer des Patents, auf welchem das Gesuch beruht (Grundpatent);
@@ -4243,10 +4224,7 @@ f.
 eine Identifikation des von der Genehmigung bezeichneten Erzeugnisses und
 seine Registrierungsnummer;
 
-g.
-
-…244
-
+g.246 …
 Art. 127d
 
 Veröffentlichung eines Hinweises auf das Gesuch
@@ -4290,21 +4268,21 @@ Art. 127e
 
 Prüfung anlässlich der Einreichung des Gesuchs
 
-1 Nach Eingang des Gesuchs prüft das Institut, ob die Frist für dessen Einreichung
+1 Nach Eingang des Gesuchs prüft das IGE, ob die Frist für dessen Einreichung
 
 eingehalten ist und ob die Voraussetzungen nach den Artikeln 127b und 127c erfüllt
 sind.
 2 Genügt das Gesuch den in Absatz 1 genannten Voraussetzungen nicht, so setzt das
 
-Institut dem Gesuchsteller eine Frist von zwei Monaten für die Vervollständigung
-des Gesuchs.
-3 Wird diese Frist nicht eingehalten, so weist das Institut das Gesuch zurück.
+IGE dem Gesuchsteller eine Frist von zwei Monaten für die Vervollständigung des
+Gesuchs.
+3 Wird diese Frist nicht eingehalten, so weist das IGE das Gesuch zurück.
 
-243
+245
 
 Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011
 (AS 2011 2247).
-244 Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005
+246 Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005
 (AS 2004 5025).
 
 62
@@ -4317,12 +4295,10 @@ Art. 127f
 
 Prüfung der Voraussetzungen für die Erteilung des Zertifikats
 
-1 Das
+1 Das IGE prüft, ob die Voraussetzungen für die Erteilung des Zertifikats (Art. 140b
 
-Institut prüft, ob die Voraussetzungen für die Erteilung des Zertifikats
-(Art. 140b und 140c Abs. 2 und 3 des Gesetzes) erfüllt sind.245
-
-2 Sind diese Voraussetzungen nicht erfüllt, so weist das Institut das Gesuch ab.
+und 140c Abs. 2 und 3 des Gesetzes) erfüllt sind.247
+2 Sind diese Voraussetzungen nicht erfüllt, so weist das IGE das Gesuch ab.
 
 Viertes Kapitel: Erteilung des Zertifikats
 Art. 127g
@@ -4381,7 +4357,7 @@ keit und die Sistierung des Zertifikats werden veröffentlicht.
 
 a.
 
-245
+247
 
 die mit einem Zusatz versehene Nummer des Grundpatents; ausgenommen
 ist der Fall der Abweisung des Gesuchs um Erteilung des Zertifikats;
@@ -4498,14 +4474,14 @@ o.
 
 Änderungen in der Person des Vertreters oder seines Wohnsitzes oder Sitzes.
 
-3 Das Institut kann weitere als nützlich erachtete Angaben eintragen oder vormerken.
+3 Das IGE kann weitere als nützlich erachtete Angaben eintragen oder vormerken.
 4 Eintragungen, welche die Einräumung von Rechten am Grundpatent betreffen,
 
 sowie Verfügungsbeschränkungen, welche von Gerichten oder Zwangsvollstreckungsbehörden für das Grundpatent angeordnet werden, gelten vermutungsweise
 für das Zertifikat in gleichem Mass wie für das Grundpatent.
 
 Siebentes Kapitel: Gebühren
-Art. 127l246
+Art. 127l248
 
 Jahresgebühren
 
@@ -4548,7 +4524,7 @@ sistiert, so werden Jahresgebühren zurückerstattet für den Zeitraum, während
 die Genehmigung sistiert ist.
 5 Zurückerstattet werden in all diesen Fällen nur Jahresgebühren für volle Jahre.
 
-246
+248
 
 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2585).
@@ -4578,10 +4554,10 @@ d.
 
 dem Ende der Sistierung der behördlichen Genehmigung nach Absatz 4.
 
-Elfter Titel: Schlussbestimmungen247
+Elfter Titel: Schlussbestimmungen249
 Erstes Kapitel: Aufhebung bisherigen Rechts
 Art. 128
-Die Verordnung (1) vom 14. Dezember 1959248 und die Verordnung (2) vom 8. September 1959249 zum Bundesgesetz über die Erfindungspatente werden aufgehoben.
+Die Verordnung (1) vom 14. Dezember 1959250 und die Verordnung (2) vom 8. September 1959251 zum Bundesgesetz über die Erfindungspatente werden aufgehoben.
 
 Zweites Kapitel: Übergangsbestimmungen
 Art. 129
@@ -4599,7 +4575,7 @@ des neuen Rechts, auch wenn sie vorher gezahlt wurden.
 2 Für Anmeldungen, deren Anmeldedatum dem 1. Januar 1978 um mehr als zwei
 
 Jahre vorausgeht, sind Jahresgebühren nach Massgabe des neuen Rechts innert sechs
-Monaten seit Aufforderung des Instituts zu zahlen.
+Monaten seit Aufforderung des IGE zu zahlen.
 3 Absatz 2 gilt sinngemäss für Zusatzanmeldungen zu Hauptpatenten, die nach dem
 
 1. Januar 1978 umgewandelt werden.
@@ -4609,12 +4585,12 @@ Zusatzanmeldungen
 
 Am 1. Januar 1978 hängige Zusatzanmeldungen zu ebenfalls noch hängigen Anmeldungen gelten von diesem Zeitpunkt an als selbständige Gesuche.
 
-247
+249
 
 Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
 (AS 1995 3660).
-248 [AS 1959 1979 2097, 1972 2449]
-249 [AS 1959 728 2097, 1972 2452]
+250 [AS 1959 1979 2097, 1972 2449]
+251 [AS 1959 728 2097, 1972 2452]
 
 66
 
@@ -4627,8 +4603,8 @@ Art. 132
 Erfindernennung
 
 Ist der Erfinder einer am 1. Januar 1978 hängigen Anmeldung noch nicht genannt,
-so ist er auf Aufforderung des Instituts innert dreier Monate oder, wenn die Frist
-nach Artikel 35 Absatz 1 später endigt, innert dieser Frist zu nennen.
+so ist er auf Aufforderung des IGE innert dreier Monate oder, wenn die Frist nach
+Artikel 35 Absatz 1 später endigt, innert dieser Frist zu nennen.
 Art. 133
 
 Priorität
@@ -4638,8 +4614,9 @@ Priorität
 zum 31. März 1978 eingereicht werden.
 2 Prioritätsbelege und fehlende Angaben über das Aktenzeichen der Erstanmeldung
 
-sind für die am 1. Januar 1978 hängigen Anmeldungen auf Aufforderung des Instituts innert dreier Monate oder, wenn die Frist nach Artikel 140 Absatz 4 später
-endigt, innert dieser Frist einzureichen.
+sind für die am 1. Januar 1978 hängigen Anmeldungen auf Aufforderung des IGE
+innert dreier Monate oder, wenn die Frist nach Artikel 140 Absatz 4 später endigt,
+innert dieser Frist einzureichen.
 3 Die Absätze 1 und 2 gelten nicht, wenn die Frist zur Abgabe einer Prioritätserklä-
 
 rung oder zur Einreichung des Prioritätsbelegs nach altem Recht vor dem 1. Januar
@@ -4659,9 +4636,9 @@ Art. 135
 2 Der siebente Titel tritt am 1. Juni 1978 in Kraft.
 3 Der achte und der neunte Titel treten gleichzeitig mit dem sechsten Titel des Ge-
 
-setzes250 (Internationale Patentanmeldungen) in Kraft.
+setzes252 (Internationale Patentanmeldungen) in Kraft.
 
-250
+252
 
 Der sechste Titel ist am 1. Juni 1978 in Kraft getreten (AS 1978 550).
 
@@ -4671,39 +4648,39 @@ Der sechste Titel ist am 1. Juni 1978 in Kraft getreten (AS 1978 550).
 
 Gewerblicher Rechtsschutz
 
-Schlussbestimmungen der Änderung vom 12. August 1986251
+Schlussbestimmungen der Änderung vom 12. August 1986253
 1 Das neue Recht gilt grundsätzlich auch für Anmeldungen, die am Tage des Inkraft-
 
 tretens bereits hängig waren.
-2 Das Institut darf jedoch Eingaben, die am Tag des Inkrafttretens bereits eingereicht
+2 Das IGE darf jedoch Eingaben, die am Tag des Inkrafttretens bereits eingereicht
 
 waren, nicht beanstanden, wenn sie den Vorschriften des alten Rechts genügen; es
 kann aber die Auskünfte nach den Artikeln 64 Absatz 1 und 65 Absatz 1 verlangen.
-3 Mitteilungen des Instituts nach altem Recht, die am Tage des Inkrafttretens bereits
+3 Mitteilungen des IGE nach altem Recht, die am Tage des Inkrafttretens bereits
 
 versandt sind, und die darin angekündigten Rechtsfolgen bleiben bestehen.
-4 Vom Institut angesetzte Fristen, die am Tage des Inkrafttretens bereits laufen, blei-
+4 Vom IGE angesetzte Fristen, die am Tage des Inkrafttretens bereits laufen, bleiben
 
-ben unverändert.
+unverändert.
 5 Ist am Tage des Inkrafttretens die Prüfung der Anmeldung bereits abgeschlossen,
 
 so richtet sich das weitere Verfahren bis zur Bekanntmachung oder Patenterteilung
 nach altem Recht.
 
-Übergangsbestimmungen der Änderung vom 21. Mai 2008252
+Übergangsbestimmungen der Änderung vom 21. Mai 2008254
 1 Das neue Recht gilt grundsätzlich auch für Anmeldungen, die am Tage des Inkraft-
 
 tretens der Änderung vom 21. Mai 2008 dieser Verordnung bereits eingereicht
 waren.
-2 Das Institut darf jedoch Eingaben, die am Tage des Inkrafttretens bereits einge-
+2 Das IGE darf jedoch Eingaben, die am Tage des Inkrafttretens bereits eingereicht
 
-reicht waren, nicht beanstanden, wenn sie den Vorschriften des alten Rechts genügen.
-3 Mitteilungen des Instituts nach altem Recht, die am Tage des Inkrafttretens bereits
+waren, nicht beanstanden, wenn sie den Vorschriften des alten Rechts genügen.
+3 Mitteilungen des IGE nach altem Recht, die am Tage des Inkrafttretens bereits
 
 versandt sind, und die darin angekündigten Rechtsfolgen bleiben bestehen.
-4 Vom Institut angesetzte Fristen, die am Tage des Inkrafttretens bereits laufen, blei-
+4 Vom IGE angesetzte Fristen, die am Tage des Inkrafttretens bereits laufen, bleiben
 
-ben unverändert.
+unverändert.
 5 Ein Bericht zum Stand der Technik (Art. 53–58) kann nur zu Anmeldungen bean-
 
 tragt werden, die am oder nach dem Tag des Inkrafttretens eingereicht werden.
@@ -4718,8 +4695,8 @@ neuem Recht.
 gilt als Zeitpunkt der Einreichung der Tag, an dem der erste Teil eingereicht worden
 ist.
 
-251
-252
+253
+254
 
 68
 
