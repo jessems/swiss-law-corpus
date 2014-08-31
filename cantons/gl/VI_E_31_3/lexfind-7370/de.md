@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "VI E/31/3"
-title: "Vollzugsverordnung zur Fischereigesetzgebung"
+title: "Verordnung über den Vollzug der Fischereigesetzgebung"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/31/3/versions/693/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/31/3/versions/1558/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7370"
 format: "lexwork"
 ---
 
 VI E/31/3
 
-Vollzugsverordnung zur Fischereigesetzgebung \*
+Verordnung über den Vollzug der Fischereigesetzgebung \*
 
-Vom 09.12.1997 (Stand 01.01.2012)
+Vom 09.12.1997 (Stand 01.09.2014)
 
 (Erlassen vom Regierungsrat am 9. Dezember 1997)
 
@@ -329,6 +329,7 @@ SBE VI/6 479
 | 25.10.2011 | 01.01.2012 | Art. 19 Abs. 6 | geändert | SBE XII/3 187 |
 | 25.11.2011 | 01.01.2012 | Art. 14 Abs. 1, e. | eingefügt | SBE XII/3 187 |
 | 25.11.2011 | 01.01.2012 | Art. 14 Abs. 1, f. | eingefügt | SBE XII/3 187 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -336,6 +337,7 @@ SBE VI/6 479
 |---|---|---|---|---|
 | Erlass | 09.12.1997 | 01.04.1998 | Erstfassung | SBE VI/6 479 |
 | Erlasstitel | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 371 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
 | Art. 1 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 371 |
 | Art. 1 Abs. 2 | 30.09.2008 | 01.01.2009 | eingefügt | SBE XI/1 33 |
 | Art. 1 Abs. 2 | 17.11.2009 | 01.04.2010 | geändert | SBE XI/4 273 |
