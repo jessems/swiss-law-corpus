@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordinanza del 25 giugno 1997 sull'esportazione, l'importazione e il transito dei beni utilizzabili a fini civili e militari e dei beni militari speciali (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20130101-it-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20140901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20140901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e dei beni militari speciali
 946.202.1
 
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
-del 25 giugno 1997 (Stato 1° gennaio 2013)
+del 25 giugno 1997 (Stato 1° settembre 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 11 e 22 capoverso 1 della legge del
@@ -68,7 +68,7 @@ dal 1° mag. 2007 (RU 2007 1469).
 946.202.1
 Art. 2
 
-Commercio
+Commercio con l’estero
 
 Definizioni
 
@@ -134,7 +134,8 @@ destinazione, di un permesso d’esportazione della Segreteria di Stato dell’e
 
 2
 
-RS 632.14
+[RU 1988 2047, 2000 611, 2007 1469 all. 4 n. 19, 2008 1833 all. n. 1.
+RU 2011 4731 art. 19]. Vedi ora l’O del 12 ott. 2011 (RS 632.14).
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con
 effetto dal 1° gen. 2013.
@@ -216,7 +217,7 @@ Nuovo testo giusta il n. I dell’O del 24 ago. 2011, in vigore dal 15 set. 2011
 
 946.202.1
 
-Commercio
+Commercio con l’estero
 
 dalla linea doganale svizzera. In casi motivati l’autorità competente può prevedere
 eccezioni.12
@@ -377,7 +378,7 @@ Nuovo testo giusta il n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 199
 946.202.1
 b.
 
-Commercio
+Commercio con l’estero
 
 la persona fisica o giuridica o i suoi organi sono stati condannati con sentenza
 passata in giudicato, nei due anni precedenti la presentazione della domanda,
@@ -387,7 +388,8 @@ per infrazioni:
 della legge federale del 13 dicembre 199623 sul materiale bellico, della
 legge federale del 25 giugno 198224 sulle misure economiche esterne o
 della legge federale del 21 marzo 200325 sull’energia nucleare; o
-3. …26
+26
+3. …
 
 2 Se del caso, il PGO o il PGS è rifiutato per un anno. In casi motivati tale durata può
 
@@ -529,7 +531,7 @@ Nuovo testo giusta il n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 199
 946.202.1
 Art. 1533
 
-Commercio
+Commercio con l’estero
 
 Forniture a depositi doganali aperti o a depositi franchi doganali
 
@@ -553,7 +555,7 @@ Confederazione (SIC).34
 
 2 Se non è possibile giungere a un accordo, decide il Consiglio federale su proposta
 
-del Dipartimento federale dell’economia, della formazione e della ricerca35.
+del Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)35.
 Art. 17
 
 Consulenza tecnica di periti
@@ -663,7 +665,7 @@ Nuovo testo giusta il n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 199
 946.202.1
 a.
 
-Commercio
+Commercio con l’estero
 
 lo Stato che fornisce i beni lo richiede espressamente, e
 
@@ -791,7 +793,7 @@ in vigore dal 1° gen. 2010 (RU 2009 6937).
 
 946.202.1
 
-Commercio
+Commercio con l’estero
 
 o le prescrizioni e le disposizioni emanate in virtù della legge del 13 dicembre 1996
 sul controllo dei beni a duplice impiego.
@@ -860,18 +862,17 @@ Allegati 1 – 358
 
 58
 
-I testi di questi all. non sono pubblicati né nella RU né nella RS (vedi RU 2012 1773 4353).
-Sono disponibili su Internet all’indirizzo www.seco.admin.ch>Temi>Politica economica
-esterna>Controlli delle esportazioni>Prodotti industriali (dual use) e beni militari speciali
-(Licensing)> Legge e elenchi dei beni. Possono anche essere chiesti alla SECO, settore
-Controlli all’esportazione/Prodotti industriali, Holzikofenweg 36, 3003 Berna o consultati
-presso tale sede durante gli orari d’ufficio usuali.
+I testi di questi all. non sono pubblicati né nella RU né nella RS (vedi RU 2012 1773 4353 e
+2014 2507). Il testo degli all. 1–3 può essere ordinato presso la SECO,
+Controlli all’esportazione, Holzikofenweg 36, 3003 Berna, oppure consultato al sito
+www.seco.admin.ch > Temi > Politica economica esterna > Controlli delle esportazioni >
+Prodotti industriali.
 
 13
 
 946.202.1
 
-Commercio
+Commercio con l’estero
 
 Allegato 459
 (art. 8 e 13)
@@ -911,7 +912,7 @@ Ungheria
 
 14
 
-Nuovo testo giusta il n. I dell’O del DFE del 1° lug. 2005, in vigore dal 1° ago. 2005
+Nuovo testo giusta il n. I dell’O del DEFR del 1° lug. 2005, in vigore dal 1° ago. 2005
 (RU 2005 3537).
 
 O sul controllo dei beni a duplice impiego
@@ -956,7 +957,7 @@ RS 941.41
 
 946.202.1
 
-Commercio
+Commercio con l’estero
 
 Allegato 663
 (art. 13 cpv. 4)

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Verordnung vom 25. Juni 1997 über die Aus-, Ein- und Durchfuhr zivil und militärisch verwendbarer Güter sowie besonderer militärischer Güter (Güterkontrollverordnung, GKV)"
 short: "GKV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20130101-de-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20140901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ militärischer Güter
 946.202.1
 
 (Güterkontrollverordnung, GKV)
-vom 25. Juni 1997 (Stand am 1. Januar 2013)
+vom 25. Juni 1997 (Stand am 1. September 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 2, 11 und 22 Absatz 1 des Güterkontrollgesetzes
@@ -122,13 +122,13 @@ land eine Ausfuhrbewilligung des Staatssekretariats für Wirtschaft (SECO).7
 oder 0C002 ausführen will, braucht für jedes Bestimmungsland eine Ausfuhrbewilligung des Bundesamtes für Energie (BFE). Dies gilt auch für Güter mit der EKN
 0D001 oder 0E001, sofern es sich um Software oder Technologie handelt, die Güter
 mit der EKN 0C001 oder 0C002 betrifft. In diesen Fällen tritt das BFE für die Anwendung der übrigen Bestimmungen dieser Verordnung an die Stelle des SECO. Die
-
 6
 7
 
 2
 
-SR 632.14
+[AS 1988 2047, 2000 611, 2007 1469 Anhang 4 Ziff. 19, 2008 1833 Anhang Ziff. 1.
+AS 2011 4731 Art. 19]. Siehe heute: die V vom 12. Okt. 2011 (SR 632.14).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
 
@@ -525,7 +525,7 @@ Nachrichtendienstes des Bundes (NDB).33
 2 Kommt
 
 keine Einigung zustande, entscheidet auf Antrag des Eidgenössischen
-Departements für Wirtschaft, Bildung und Forschung34 der Bundesrat.
+Departements für Wirtschaft, Bildung und Forschung (WBF)34 der Bundesrat.
 
 Art. 17
 
@@ -556,7 +556,7 @@ Fassung gemäss Anhang 4 Ziff. 63 der Zollverordnung vom 1. Nov. 2006, in Kraft 
 Fassung gemäss Anhang 4 Ziff. 22 der V vom 4. Dez. 2009 über den Nachrichtendienst
 des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
 SR 311.0
@@ -845,10 +845,9 @@ Anhänge 1–357
 14
 
 Der Text der Anhänge 1–3 wird weder in der AS noch in der SR publiziert (siehe
-AS 2012 1773 4353). Er kann unter der Internetadresse www.seco.admin.ch > Themen >
-Aussenwirtschaft > Exportkontrollen > Industrieprodukte (Dual-Use) und besondere militärische Güter (Licensing) > Rechtliche Grundlagen und Güterlisten abgerufen oder beim
-Staatssekretariat für Wirtschaft, Ressort Exportkontrolen/Industrieprodukte, Holzikofenweg 36, 3003 Bern bezogen oder zu den üblichen Büroöffnungszeiten an der genannten
-Adresse eingesehen werden.
+AS 2012 1773 4353, 2014 2507). Er kann beim SECO, Ressort Exportkontrollen,
+Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch >Themen
+> Aussenwirtschaft > Exportkontrollen > Industrieprodukte eingesehen werden.
 
 Güterkontrollverordnung
 
@@ -889,7 +888,7 @@ Vereinigte Staaten von Amerika
 
 58
 
-Fassung gemäss Ziff. I der V des EVD vom 1. Juli 2005, in Kraft seit 1. Aug. 2005
+Fassung gemäss Ziff. I der V des WBF vom 1. Juli 2005, in Kraft seit 1. Aug. 2005
 (AS 2005 3537).
 
 15
