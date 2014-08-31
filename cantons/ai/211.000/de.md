@@ -3,25 +3,24 @@ jurisdiction: "AI"
 number: "211.000"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2014-03-11"
-source: "https://www.lexfind.ch/tolv/4936/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/4941/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1349"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 1
 
 211.000
 
 Einführungsgesetz zum
 Schweizerischen Zivilgesetzbuch (EG ZGB)
-vom 29. April 2012
+vom 29. April 20121
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
 gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
-
-beschliesst
+beschliesst:
 A. Allgemeine Bestimmungen
 I.
 
@@ -61,11 +60,12 @@ Bestellung des Sachverständigen.
 
 Der Präsident der Erbschaftsbehörde oder ein beauftragtes Mitglied leitet die Verfahren, trifft von Amtes wegen oder auf Parteibegehren hin die notwendigen vorsorglichen Massnahmen und ist zuständige Behörde für:
 ZGB Art. 490 Abs. 1 Aufnahme des Inventars bei Nacherbeneinsetzung;
+1 Mit Revision vom 27. April 2014.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Erbschaftsbehörde
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 211.000
 
@@ -164,7 +164,7 @@ Art. 287 Abs. 1 Genehmigung von Unterhaltsverträgen;
 Art. 298a Abs. 1 Neuregelung der elterlichen Sorge;
 Art. 309 Abs. 1 Ernennung des Beistandes;
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 3
 
 ZGB
@@ -250,7 +250,7 @@ diesem Titel die zuständige Behörde, Amtsstelle oder Ersatzpersonen in den Fä
 
 Standeskommission
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 211.000
 
@@ -308,7 +308,7 @@ Veröffentlichung
 Die durch das Zivilgesetzbuch vorgeschriebenen Veröffentlichungen erfolgen auf
 Kosten der Interessenten durch das von den zuständigen Behörden bezeichnete
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 5
 
 211.000
@@ -377,7 +377,7 @@ vom Grossen Rat zu Körperschaften des öffentlichen Rechts erklärt werden.
 Entstehen der
 Körperschaft
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 211.000
 
@@ -439,7 +439,7 @@ Wohn- und Pflegeeinrichtungen
 Wohn- und Pflegeeinrichtungen, in denen urteilsunfähige Personen betreut werden,
 unterstehen der Aufsicht des Gesundheits- und Sozialdepartements, soweit die Aufsicht nicht bereits anderweitig gewährleistet ist.
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 7
 
 211.000
@@ -501,7 +501,7 @@ Erwachsenenschutzbehörde zuzustellen.
 
 Ärztliche Einweisung
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 211.000
 
@@ -555,7 +555,7 @@ und die Befolgung der ambulanten Massnahmen zu kontrollieren.
 
 Ambulante Massnahmen können Teil der Nachbetreuung sein.
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 9
 
 211.000
@@ -629,7 +629,7 @@ sie mit dem Grundstück verbunden bleiben, Bestandteile desselben (Art. 642 ZGB)
 Bestandteile und
 Zugehör
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 211.000
 
@@ -690,7 +690,7 @@ Ein gesetzliches Grundpfandrecht, und zwar ohne Eintragung ins Grundbuch, besteh
 a) allen anderen Pfandrechten vorangehend zugunsten der Grundstückgewinnund Handänderungssteuern, ferner für die Perimeterbeiträge an die durch den
 Staat ausgeführten Flusskorrektionen sowie für die durch den Bezirksrat ersatzweise veranlassten Wegreparaturen;
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 11
 
 b)
@@ -759,7 +759,7 @@ werden muss.
 Ablagerungen
 und Fahrnisbauten
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 211.000
 
@@ -819,14 +819,12 @@ Brunnen Anwendung.
 Art. 47
 Allgemein
 
-Wenn durch Aufhebung einer öffentlichen Strasse einem Grundstück der Weg entzogen wird, so behält dasselbe das nötige Wegrecht über die verlassene Wegstre-
-
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 13
 
 211.000
 
-cke bis an deren nächste Einmündung in die öffentliche Strasse, so lange ihm nicht
+Wenn durch Aufhebung einer öffentlichen Strasse einem Grundstück der Weg entzogen wird, so behält dasselbe das nötige Wegrecht über die verlassene Wegstrecke bis an deren nächste Einmündung in die öffentliche Strasse, so lange ihm nicht
 ein ausreichender Weg unentgeltlich angewiesen wird.
 Art. 48
 1
@@ -885,7 +883,7 @@ Das Winterfahrrecht erstreckt sich bei Abgang besonderer Verträge vom 23. Oktob
 Winterfahrrecht:
 a. Allgemein
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 211.000
 
@@ -955,7 +953,7 @@ nötigenfalls auf Kosten derselben die erforderlichen Anordnungen zu treffen.
 Der Besitzer einer im Winter bewohnten Liegenschaft ist pflichtig, unter normalen
 Witterungsverhältnissen für die Offenhaltung der Kirchen- und Schulwege zu sorgen. Diesbezügliche Klagen sind beim Bezirksrat anzubringen.
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 15
 
 211.000
@@ -1031,7 +1029,7 @@ zwei Meter sind, an die Grenze gestellt werden.
 
 Abstandsvorschriften
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 211.000
 
@@ -1094,7 +1092,7 @@ dass die Besitzer unterhalb liegender Grundstücke dadurch nicht geschädigt wer
 
 Für Grenzgewässer bleiben die Rechte der angrenzenden Kantone vorbehalten.
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 17
 
 211.000
@@ -1156,7 +1154,7 @@ Ufer Einfluss haben, bedürfen der Bewilligung der Standeskommission.
 Anlagen und
 Konzessionen
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 211.000
 
@@ -1221,7 +1219,7 @@ Die Standeskommission kann die Erlaubnis zum Beginn der Bauarbeiten von der
 Vorlage und Genehmigung technischer Detailpläne und eines Finanzausweises
 abhängig machen.
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 19
 
 211.000
@@ -1285,7 +1283,7 @@ Die Zahlungsfrist beginnt mit der Inbetriebsetzung des Werks.
 
 Wasserzins
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 211.000
 
@@ -1335,21 +1333,17 @@ Grundbuchführung
 
 1
 
+Anstellung der
+Grundbuchverwalter
+
+1
+
 Der innere und der äussere Landesteil bilden je einen Grundbuchkreis.
 
 2
 
 Die Kosten der Grundbuchführung trägt der Kanton.
 Art. 88
-
-Anstellung der
-Grundbuchverwalter
-
-1
-
-Gebühren
-
-1
 
 Die Anstellung der Grundbuchverwalter und ihrer Stellvertreter erfolgt durch die
 Standeskommission.
@@ -1358,11 +1352,15 @@ Standeskommission.
 Im äusseren Landesteil hat der Bezirksrat Oberegg das Vorschlagsrecht.
 Art. 89
 
+Gebühren
+
+1
+
 Die Gebühren für Beurkundungen und für Eintragungen in das Grundbuch werden
 nach Aufwand oder im Verhältnis zum Handänderungswert bzw. zur Pfandsumme
 des zu Grunde liegenden Rechtsgeschäftes erhoben.
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 21
 
 211.000
@@ -1431,7 +1429,7 @@ Die Animierung der Käuferschaft durch die unentgeltliche Abgabe alkoholischer G
 
 Animierung
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 211.000
 
@@ -1471,25 +1469,33 @@ Kraft gemäss den Bestimmungen des Gesetzes über Verpfändung von Liegenschafte
 
 Die Kosten der Umwandlung und Neuausfertigung von Pfandtiteln tragen Gläubiger
 und Schuldner gemeinsam und zu gleichen Teilen.
-Art. 97
+Art. 971
 Grundbuchrecht
 
 1
 
-Bis zum Inkrafttreten des Eidgenössischen Grundbuches wird die dingliche Wirkung auf den Zeitpunkt der Tagebucheintragung zurückbezogen (Art. 48 Schlusstitel
-ZGB).
+Bis zum Inkrafttreten des Eidgenössischen Grundbuchs kommt mit Bezug auf die
+Entstehung, die Übertragung, die Änderung und den Untergang der dinglichen
+Rechte der Eintragung oder dem Eintrag in das kantonale Grundbuch, das aus Servituten-, Handänderungs- und Pfandprotokoll besteht, die Grundbuchwirkung gemäss ZGB zu. Davon ausgenommen ist die Grundbuchwirkung zugunsten des gutgläubigen Dritten (Art. 48 SchlT ZGB).
 2
 
-Der Grosse Rat ist ermächtigt, auch vor Einführung des Grundbuches die Eintragung der Grunddienstbarkeiten sukzessive für die einzelnen Bezirke oder Teile derselben anzuordnen.
-3
+Anstelle der Servituten-, Handänderungs- und Pfandprotokolle kann das kantonale
+Grundbuch auch mittels elektronischer Datenverarbeitung geführt werden. Für die
+Ausgestaltung gelten die Vorschriften für das eidgenössische Grundbuch sinngemäss.
+1 Abgeändert durch LdsgB vom 27. April 2014 (Inkrafttreten: 1. September 2014).
 
-Der Grosse Rat kann anordnen, dass das Grundbuch über die elektronische Datenverarbeitung geführt wird. Die technischen Einzelheiten regelt er in einer Verordnung und legt im Rahmen der bundesrechtlichen Vorschriften die Zugriffsberechtigung fest.
-
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 23
 
 211.000
 
+3
+
+Der Grosse Rat ist ermächtigt, auch vor Einführung des Eidgenössischen Grundbuchs die Eintragung der Grunddienstbarkeiten sukzessive für die einzelnen Bezirke
+oder Teile derselben anzuordnen.
+4
+
+Der Grosse Rat kann anordnen, dass das Grundbuch über die elektronische Datenverarbeitung geführt wird. Die technischen Einzelheiten regelt er in einer Verordnung und legt im Rahmen der bundesrechtlichen Vorschriften die Zugriffsberechtigung fest.
 Art. 98
 1
 
@@ -1529,8 +1535,14 @@ Art. 102
 Dieses Gesetz tritt, unter Vorbehalt der Genehmigung von Art. 6 Abs. 1 al. 11 und
 Art. 97 Abs. 1 durch das Eidgenössische Justiz- und Polizeidepartement, nach Annahme durch die Landsgemeinde am 1. Januar 2013 in Kraft.
 
-Vom Eidg. Justiz- und Polizeidepartement am 11. Juli 2012 genehmigt.
-
 1 Aufgehoben durch StKB vom 11. März 2014.
 
 Inkrafttreten
+
+Gesetzessammlung Appenzell I. Rh. – September 2014
+
+211.000
+
+24
+
+Vom Eidg. Justiz- und Polizeidepartement am 11. Juli 2012 genehmigt.
