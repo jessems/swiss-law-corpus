@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Ordonnance du 30 septembre 1991 concernant les districts francs fédéraux (ODF)"
 short: "ODF"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20140101-fr-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20140901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20140901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant les districts francs fédéraux
 922.31
 
 (ODF)
-du 30 septembre 1991 (Etat le 1er janvier 2014)
+du 30 septembre 1991 (Etat le 1er septembre 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 11 de la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammifères et oiseaux sauvages (loi sur la chasse)1,
@@ -61,9 +61,9 @@ d.
 éventuellement un périmètre à l’extérieur du district franc, dans lequel les
 dégâts causés par la faune sauvage sont indemnisés.
 
-3
+3 L’Inventaire, qui fait partie intégrante de la présente ordonnance est publié uni-
 
-L’Inventaire, qui fait partie intégrante de la présente ordonnance est publié uniquement sous forme électronique sur la page Internet de l’Office fédéral de
+quement sous forme électronique sur la page Internet de l’Office fédéral de
 
 RO 1991 2304
 1
@@ -166,11 +166,11 @@ e.
 
 il est interdit de camper librement. L’utilisation de places de camping officielles est réservée. Les cantons peuvent accorder des dérogations;
 
-f.
+f.7
 
-l’autorité cantonale compétente peut, d’entente avec le propriétaire foncier,
-promulguer une interdiction de pénétrer dans le district franc avec des ailes
-delta et des parapentes;
+le décollage et l’atterrissage d’aéronefs civils avec occupants est interdit sauf
+en application des dispositions des art. 19, al. 3, let. a et b, et 28, al. 1, de
+l’ordonnance du 14 mai 2014 sur les atterrissages en campagne8;
 
 g.
 
@@ -186,7 +186,8 @@ surveillance de la faune. Les cantons peuvent prévoir des exceptions;
 i.
 
 les exercices militaires avec de la munition pour tir réel ou à blanc sont interdits. L’utilisation de places de tir et d’installations militaires particulières, selon des dispositions contractuelles, est réservée. Le service de garde de la
-troupe avec arme chargée ainsi que le port d’armes lors des tâches de contrôle du corps de gardes-fortifications et du corps de gardes-frontière sont autorisés.
+troupe avec arme chargée ainsi que le port d’armes lors des tâches de contrôle du corps de gardes-fortifications et du corps de gardes-frontière sont
+autorisés.
 
 2 L’organisation de réunions sportives et d’autres manifestations collectives n’est
 
@@ -205,22 +206,22 @@ par d’autres exploitations. S’il y a d’autres intérêts en présence, une
 intérêts permettra de trancher.
 1bis Lorsque
 
-des autorités fédérales autres que l’OFEV7, sont compétentes pour
+des autorités fédérales autres que l’OFEV9, sont compétentes pour
 l’exécution, la collaboration de ce dernier est régie par les art. 62a et 62b de la loi
 fédérale du 21 mars 1997 sur l’organisation du gouvernement et de
-l’administration8.9
+l’administration10.11
 
 7
-
 8
 9
+10
 
+Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 14 mai 2014 sur les atterrissages en
+campagne, en vigueur depuis le 1er sept. 2014 (RO 2014 1339).
+RS 748.132.3
 Nouvelle expression selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 4537). Il a été tenu compte de cette mod. dans tout le présent texte.
+1er janv. 2014 (RO 2013 4537). Il a été tenu compte de cette mod. dans tout le texte.
 RS 172.010
-Introduit par le ch. II 20 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
-et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000
-(RO 2000 703).
 
 3
 
@@ -268,7 +269,7 @@ placer des panneaux comportant des indications sur la zone protégée, sur le bu
 par la protection et sur les principales mesures de protection.
 4 L’Office fédéral de topographie indique les districts francs fédéraux ainsi que les
 
-itinéraires autorisés sur les cartes nationales avec activités sportives de neige.10
+itinéraires autorisés sur les cartes nationales avec activités sportives de neige.12
 
 Section 3
 
@@ -282,14 +283,16 @@ lérables dans les districts francs. Le rajeunissement naturel des forêts doit 
 
 compétent, prendre en tout temps des mesures contre certains animaux pouvant être
 chassés, lorsqu’ils causent des dégâts importants.
-3 Dans les districts francs, l’affouragement constant de la faune et les saunières per-
 
-manentes sont interdits. Le nourrissage dissuasif des sangliers est réservé.
+11
 
-10
+12
 
 4
 
+Introduit par le ch. II 20 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
+et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000
+(RO 2000 703).
 Introduit par le ch. II 1 de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
 
@@ -297,6 +300,9 @@ Districts francs fédéraux. O
 
 922.31
 
+3 Dans les districts francs, l’affouragement constant de la faune et les saunières per-
+
+manentes sont interdits. Le nourrissage dissuasif des sangliers est réservé.
 4 Pour le reste, les dispositions cantonales concernant la prévention des dommages
 
 causés par la faune sauvage sont applicables.
@@ -455,7 +461,7 @@ Formation
 
 districts francs.
 
-Section 611
+Section 613
 
 Indemnités
 
@@ -511,7 +517,7 @@ b.
 la prévention de tels dégâts.
 
 2 Le montant des indemnités est fonction de la surface des districts francs.
-11
+13
 
 Nouvelle teneur selon le ch. I 22 de l’O du 7 nov. 2007 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
@@ -539,7 +545,7 @@ Compétence et procédure
 programmes et sur les informations et documents relatifs aux objets de celles-ci.
 3 Les art. 10 à 11 de l’ordonnance du 16 janvier 1991 sur la protection de la nature et
 
-du paysage12 s’appliquent par analogie au versement, au compte rendu et au contrôle, ainsi qu’aux mesures à prendre en cas d’exécution imparfaite de l’obligation de
+du paysage14 s’appliquent par analogie au versement, au compte rendu et au contrôle, ainsi qu’aux mesures à prendre en cas d’exécution imparfaite de l’obligation de
 présenter un compte rendu et de fournir une prestation.
 
 Section 7
@@ -550,15 +556,15 @@ Art. 18
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 19 août 1981 concernant les districts francs fédéraux13 est abrogée.
+L’ordonnance du 19 août 1981 concernant les districts francs fédéraux15 est abrogée.
 Art. 19
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1992.
 
-12
-13
+14
+15
 
 8
 
@@ -568,7 +574,7 @@ RS 451.1
 Districts francs fédéraux. O
 
 922.31
-Annexe 114
+Annexe 116
 (art. 2, al. 1)
 
 Districts francs fédéraux
@@ -680,7 +686,7 @@ Hochmatt-Motélon, canton de Fribourg
 
 Creux-du-Van, canton de Neuchâtel
 
-14
+16
 
 Mise à jour selon le ch. I de l’O du 18 fév. 2004 (RO 2004 1265), et selon le ch. II 1 de
 l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4537).
@@ -756,9 +762,9 @@ Bannalp-Walenstöcke, cantons d’Obwald/Nidwald
 Districts francs fédéraux. O
 
 922.31
-Annexe 215
+Annexe 217
 
-15
+17
 
 Abrogée par le ch. I de l’O du 20 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 4537).
 
