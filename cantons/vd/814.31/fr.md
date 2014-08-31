@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "814.31"
 title: "LOI sur la protection des eaux contre la pollution"
 lang: "fr"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/119968/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/119991/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21716"
 format: "pdf"
 ---
 
-Adopté le 17.09.1974, entrée en vigueur le 02.12.1974 - Etat au 01.05.2014 (en vigueur)
+Adopté le 17.09.1974, entrée en vigueur le 02.12.1974 - Etat au 01.09.2014 (en vigueur)
 
 LOI
 sur la protection des eaux contre la pollution
@@ -46,20 +46,13 @@ Conseil d'Etat 4, 5, 13
 1
 Le Conseil d'Etat surveille l'application de la législation fédérale sur la protection des eaux.
 2
-
 Il a notamment les attributions suivantes :
-a.
-
-b.
-c.
-
-il arrête les règlements d'application de la loi et édicte au besoin les dispositions complémentaires que pourrait
+a. il arrête les règlements d'application de la loi et édicte au besoin les dispositions complémentaires que pourrait
 nécessiter l'exécution des prescriptions fédérales, à l'exception des prescriptions techniques relevant de la
 compétence du département en charge de l'environnement ;
-il prend les mesures prévues à l'article 56, alinéa 1 de la loi fédérale A ;
-il tranche en dernier ressort les conflits de compétence soulevés par l'application des dispositions légales ou
+b. il prend les mesures prévues à l'article 56, alinéa 1 de la loi fédérale A ;
+c. il tranche en dernier ressort les conflits de compétence soulevés par l'application des dispositions légales ou
 réglementaires relatives à la protection des eaux et aux domaines qui lui sont connexes.
-
 Art. 3
 Département en charge de l'environnement 3, 4, 7, 13
 1
@@ -68,15 +61,12 @@ matière de protection des eaux contre la pollution. Il coordonne notamment l'ac
 réalisation des tâches que leur attribue la présente loi. Il édicte les prescriptions techniques complémentaires que pourrait
 nécessiter l'exécution des prescriptions fédérales.
 2
-
 Il surveille la construction et l'exploitation par les communes ou associations de communes des réseaux de canalisations et
 des installations d'épuration.
 3
-
 Le département prescrit les mesures nécessaires à la préservation de la qualité et à la conservation des eaux utilisées ou
 utilisables pour l'alimentation et en contrôle la qualité.
 4
-
 Le service en charge du domaine de la consommation Bprête son concours aux recherches et études concernant la
 protection des eaux. Il définit en particulier les exigences générales relatives à la préservation de la qualité et à la
 conservation des eaux utilisées ou utilisables pour l'alimentation.
@@ -86,21 +76,17 @@ Service en charge de la protection des eaux 1, 4, 13
 Le service technique responsable selon l'article 49, alinéa 1 de la loi fédérale Aest le service en charge de la protection des
 eaux (ci-après : le service) B. Il est rattaché au département.
 2
-
 Il coordonne notamment l'activité des autres services en ce qui concerne la protection des eaux contre la pollution. Il
 procède en particulier aux analyses des eaux usées et des prélèvements lors de pollution.
+3
+Il est l'autorité compétente pour délivrer l'autorisation de l'article 19, alinéa 2 de la loi fédérale. Il tient compte des
+prescriptions relatives à la prévention et à la défense contre l'incendie et les explosions.
+4
+Les articles 120 et suivants LATC Cdemeurent en outre réservés.
 
 814.31
 
 L. protection des eaux contre la pollution
-
-3
-
-Il est l'autorité compétente pour délivrer l'autorisation de l'article 19, alinéa 2 de la loi fédérale. Il tient compte des
-prescriptions relatives à la prévention et à la défense contre l'incendie et les explosions.
-4
-
-Les articles 120 et suivants LATC Cdemeurent en outre réservés.
 
 Art. 5
 Département en charge des communes 1, 4, 7, 13
@@ -108,13 +94,9 @@ Département en charge des communes 1, 4, 7, 13
 Le département en charge des communes A, par son service en charge de la surveillance des finances communales B, émet
 son préavis sur les dispositions des règlements communaux, en matière d'épuration, portant taxes.
 2
-
 …
-
 3
-
 …
-
 Art. 6 7
 
 …
@@ -124,68 +106,27 @@ Communes
 1
 Les communes veillent à prévenir les cas de pollution et prennent toutes mesures utiles à cet effet.
 2
-
 Lorsqu'un cas de pollution s'est produit, elles prennent en première urgence, les mesures nécessaires pour en combattre les
 effets, informent la gendarmerie et le département et coopèrent avec eux.
 3
-
 Elles veillent à l'exécution des mesures ordonnées par le département et lui font rapport.
 
 TITRE II
 
 POLICE DE LA PROTECTION DES EAUX
-Art. 8
-Organisation 4
-1
-Les centres de renfort désignés par le département sont chargés, au sens de l'article 5, alinéa 3, de la loi fédérale de
-prendre toutes les mesures nécessaires pour prévenir ou combattre les cas accidentels de pollution. Leur organisation est
-définie par voie réglementaire. Le département avec le concours du Laboratoire cantonal édicte les prescriptions relatives à
-l'équipement, au matériel et aux véhicules de ces centres de renfort, ainsi qu'à la formation de leur personnel.
-2
+
+Art. 8 4, 15
 
 …
 
-3
+Art. 9 4, 5, 15
 
 …
 
-4
+Art. 10 15
 
 …
 
-5
-
-…
-
-Art. 9
-Frais 4, 5
-1
-Les frais de formation du personnel des centres de renfort, les frais d'équipement et de fonctionnement de ces centres sont
-pris en charge par l'Etat.
-2
-
-Les frais d'intervention, d'assainissement et des autres mesures font l'objet d'un recouvrement auprès de ceux qui en sont
-la cause, ainsi que les frais liés à la prévention d'un danger de pollution.
-3
-
-Les avances de frais faites par l'Etat lui sont remboursées. Il en va de même des dépenses occasionnées par l'intervention
-des services publics qui sont facturées sur la base d'un tarif établi par le Conseil d'Etat.
-4
-
-…
-
-5
-
-Une fois devenue définitive, cette décision vaut titre exécutoire au sens de l'article 80 de la loi sur la poursuite pour dettes
-et la faillite.
-Art. 10
-Droit de pénétrer sur les fonds privés
-1
-Toute personne chargée d'intervenir au titre de l'article 8 ci-dessus a le droit de pénétrer à cette fin sur les fonds privés.
-2
-
-A moins qu'elles n'aient causé elles-mêmes cette intervention, les personnes qui, de ce chef, subissent un dommage
-peuvent en réclamer réparation par l'Etat, l'article 9 ci-dessus, alinéas 2 à 5, s'appliquant au demeurant par analogie.
 Art. 11
 Mesures de prévention 4, 13
 1
@@ -193,13 +134,7 @@ Le département peut, en tout temps, imposer les mesures spéciales de préventi
 particuliers. Le département en charge de l'économie est consulté lorsque des mesures spéciales de prévention sont
 imposées à une entreprise.
 2
-
 Il en contrôle la bonne exécution.
-
-814.31
-
-Protection des eaux
-
 Art. 12
 Obligation d'informer
 1
@@ -209,18 +144,15 @@ immédiatement.
 TITRE III
 
 DÉVERSEMENTS ET DÉPOTS
-
 Art. 13
 Règlements communaux 4, 9
 1
 Les communes sont tenues d'avoir un règlement sur les canalisations d'eaux claires et d'eaux usées (ci-après : les
 canalisations) et l'épuration des eaux, qui n'entre en vigueur qu'après son approbation par le chef de département concerné.
 2
-
 Elles réglementent notamment l'évacuation des eaux pluviales, ainsi que, sous réserve des prescriptions fédérales et
 cantonales, l'évacuation et le traitement des eaux usées raccordées à leur réseau de canalisations publiques.
 3
-
 Sauf convention contraire, les canalisations pour l'évacuation des eaux pluviales intéressant les routes nationales ainsi que
 les routes cantonales hors des traversées des localités ne sont pas soumises à la réglementation communale.
 Art. 14
@@ -228,11 +160,9 @@ Demandes d'autorisations 4
 1
 Tout projet d'évacuation d'eaux usées ou de modification du système existant est soumis à la municipalité.
 2
-
 Lorsque l'évacuation des eaux usées ne peut se faire dans le réseau des canalisations publiques créées à cet effet, la
 municipalité transmet la demande d'autorisation au département avec son préavis éventuel.
 3
-
 Hors des zones à bâtir, le service statue sur le système d'évacuation et d'épuration des eaux, lorsque l'autorité cantonale
 compétente entre en matière sur l'octroi de l'autorisation spéciale selon les articles 81 et 120, lettre a, LATC A.
 Art. 15
@@ -245,19 +175,19 @@ Autorisations du département 4
 1
 Le département détermine le mode de traitement et d'évacuation des eaux usées.
 2
-
 Dans les cas prévus par la législation fédérale, le département est également compétent pour autoriser:
 a. le déversement d'eaux usées épurées dans les eaux publiques ou privées;
 b. le déversement d'eaux usées dans les fosses sans écoulement.
-
 3
-
 Le département est également compétent pour autoriser le déversement d'eaux usées, prétraitées ou non, provenant
 d'installations artisanales ou industrielles dans le réseau des canalisations publiques ou dans les eaux du domaine public.
 L'article 50 est applicable par analogie.
 4
-
 Le département statue sur les exceptions à l'interdiction d'introduire des eaux usées dans le sous-sol.
+
+814.31
+
+Protection des eaux
 
 Art. 17 4
 1
@@ -270,9 +200,7 @@ Plan cantonal d'assainissement 13
 1
 Le département établit le plan cantonal d'assainissement.
 2
-
 …
-
 Art. 19
 Matières solides 13
 1
@@ -280,7 +208,6 @@ Le département est l'autorité compétente pour délivrer les autorisations pr�
 A
 .
 2
-
 Les articles 14 et 15 ci-dessus sont applicables par analogie.
 
 TITRE IV
@@ -291,13 +218,7 @@ Art. 20
 Obligation des communes 4
 1
 Les communes ont l'obligation d'organiser la collecte et l'évacuation des eaux usées provenant de leur territoire.
-
-814.31
-
-L. protection des eaux contre la pollution
-
 2
-
 Elles ont également l'obligation d'organiser la réinfiltration, la rétention ou la collecte et l'évacuation des eaux claires
 provenant de leur territoire. Elles doivent pour ce faire se conformer aux dispositions de la loi vaudoise du 3 décembre
 1957 sur la police des eaux dépendant du domaine public A.
@@ -307,7 +228,6 @@ Plan général d'évacuation des eaux
 Les communes ou associations de communes établissent un plan général d’évacuation des eaux (ci-après : PGEE) soumis
 à l'approbation du département.
 2
-
 Le département peut refuser son approbation, notamment lorsqu'un plan proposé ne s'inscrit pas dans le cadre de la
 planification projetée de l'utilisation du sol, ou qu'il ne respecte pas les conditions posées à l'article 20, alinéa 2.
 Art. 22 4, 10
@@ -326,7 +246,6 @@ Les communes et les associations de communes dont les PGEE ne sont pas conformes
 articles 21 et 22a seront invitées par le département à revoir ceux-ci dans un délai convenable. Passé ce délai, le
 département pourra procéder d'office à cette adaptation.
 2
-
 Tant que les PGEE n'ont pas été remaniés, les constructions sises en dehors des zones à bâtir légalisées ne peuvent être
 autorisées qu'aux conditions des articles 81 et 104, alinéa 3 LATC A.
 Art. 24
@@ -340,65 +259,52 @@ Lorsqu'une commune ou une association de communes veut créer, modifier ou compl
 en fait établir les plans d'exécution qui doivent être conformes aux PGEE. Sont réservées les adaptations imposées par les
 conditions topographiques, géologiques et techniques.
 2
-
 Les plans et toutes pièces annexes demeurent déposés pendant trente jours au greffe municipal où le public peut en
 prendre connaissance.
 3
-
 Il est donné avis de ce dépôt par une insertion dans la "Feuille des avis officiels" et une dans un journal local au moins et
 par affichage au pilier public.
 4
-
 Moyennant accord préalable du service, les communes peuvent dispenser d'enquête les objets de minime importance.
-
 5
-
 Les oppositions motivées et les observations auxquelles donne lieu le projet sont déposées par écrit au greffe municipal
 durant le délai d'enquête.
 6
-
 S'il n'est pas formé d'opposition dans le délai d'enquête, les plans deviennent définitifs, après leur approbation par le
 département.
 7
-
 En cas d'opposition, la municipalité entend les opposants, puis transmet le dossier, avec son préavis sur chacune des
 oppositions maintenues, au département qui statue.
 8
-
 A l'issue de chaque étape des travaux, la commune ou association de communes tient à jour le plan des canalisations telles
 qu'elles ont été construites.
+
+814.31
+
+L. protection des eaux contre la pollution
+
 Art. 26 4
 1
 
 Le Conseil d'Etat peut obliger les communes:
 a. à recevoir dans leurs canalisations publiques les eaux provenant d'une autre commune;
 b. à déverser à leurs frais leurs eaux dans les canalisations publiques d'une autre commune.
-
 2
-
 La commune raccordée contribue aux frais de canalisations de la commune réceptrice dont les installations sont utilisées
 en commun. Cette contribution ne pourra dépasser le montant maximum calculé au prorata des débits de saturation.
 Toutefois, l'économie générale d'un projet de concentration des eaux peut justifier un autre mode de calcul.
 3
-
 Le département arrête, en cas de conflit, le montant de la contribution de la commune raccordée. Pour le surplus, l'article
 9 ci-dessus, alinéas 3 et 5, est applicable par analogie.
-
-814.31
-
-Protection des eaux
-
 Art. 27
 Entretien des installations 4
 1
 La commune pourvoit à l'entretien et au fonctionnement régulier des canalisations publiques.
 2
-
 Sauf disposition contraire du règlement communal, les embranchements reliant directement ou indirectement les
 bâtiments aux canalisations publiques appartiennent aux propriétaires intéressés; ils sont construits et entretenus à leurs
 frais, sous la surveillance de la municipalité.
 3
-
 La municipalité peut obliger le ou les propriétaires d'une canalisation privée à recevoir les eaux d'autres immeubles,
 contre une juste indemnité qui, en cas de litige, est fixée par le juge (art. 4, ch. 32, loi d'introduction CCS A).
 Art. 28
@@ -419,17 +325,13 @@ Obligation des communes 4
 1
 Les communes ont l'obligation d'organiser l'épuration des eaux usées provenant de leur territoire.
 2
-
 L'épuration est réalisée par des installations collectives, sauf cas spéciaux prévus par la législation fédérale et moyennant
 autorisation du département.
 3
-
 Les installations collectives sont construites et entretenues par la commune sous sa responsabilité et, dans tous les cas,
 sous la surveillance de l'Etat.
 4
-
 …
-
 Art. 30
 Installations collectives 4
 1
@@ -442,11 +344,9 @@ Les propriétaires des immeubles dont les eaux usées ne peuvent ou ne doivent p
 collectives d'épuration (art. 12, al. 2 et 13, al. 1 de la loi fédérale A), sont tenus d'avoir une installation particulière
 construite selon les prescriptions du département.
 2
-
 Il peut être exigé que les eaux usées de plusieurs immeubles soient épurées dans une même installation. L'article 27
 ci-dessus, alinéa 3, est applicable par analogie.
 3
-
 Sauf disposition contraire du règlement communal sur les canalisations, les frais de construction, d'entretien et de vidange
 des installations sont à la charge des propriétaires.
 Art. 32
@@ -455,11 +355,9 @@ Vidange des installations particulières 4
 Les communes contrôlent la construction, le bon fonctionnement et la vidange régulière des installations particulières
 d'épuration d'eaux usées ménagères.
 2
-
 Elles signalent au département tous les cas de construction ou de fonctionnement défectueux d'installations de ce genre.
 Le Conseil d'Etat peut arrêter les dispositions nécessaires à ce sujet A.
 3
-
 Elles organisent un service de vidange obligatoire aux frais des propriétaires intéressés. Le département exerce la
 surveillance générale de ces vidanges.
 Art. 33
@@ -469,17 +367,16 @@ Les matières liquides qui, par leur nature, leur température ou leur concentra
 conservation des ouvrages ou entravent le bon fonctionnement de l'installation d'épuration, sont préalablement soumises à
 un traitement approprié, approuvé par le département.
 2
-3
-
 Les ouvrages et mesures nécessaires sont à la charge du propriétaire.
-
-Le service, avec l'aide des communes, procède au contrôle du fonctionnement et de l'entretien des installations de
-prétraitement industriel et s'assure que les déchets spéciaux sont éliminés dans des centres de traitement autorisés.
 
 814.31
 
-L. protection des eaux contre la pollution
+Protection des eaux
 
+3
+
+Le service, avec l'aide des communes, procède au contrôle du fonctionnement et de l'entretien des installations de
+prétraitement industriel et s'assure que les déchets spéciaux sont éliminés dans des centres de traitement autorisés.
 Art. 34
 Contributions spéciales
 1
@@ -497,24 +394,24 @@ Projet 4
 La municipalité fait établir le projet d'exécution et le plan financier des installations collectives d'évacuation et
 d'épuration. Elle les soumet pour approbation au département.
 2
-
 La procédure est réglée par l'article 25.
-
 Art. 36 4, 8
 
 …
 
-4, 8
+Art. 37 4, 8
 
 …
 
-Art. 37
+Art. 38
 
-Art. 38 8
+8
 
 …
 
-Art. 39 8
+Art. 39
+
+8
 
 …
 
@@ -522,7 +419,28 @@ Art. 40
 Part des communes 8
 1
 Les dépenses sont supportées par les communes, dans la mesure où elles ne sont pas couvertes par les mesures
-d'encouragement de la Confédération.
+d'encouragement de la Confédération et par la subvention cantonale prévue à l'article 40a.
+Art. 40a
+Subvention cantonale
+1
+L'Etat participe par une indemnité aux frais d'étude et de construction des installations collectives communales et
+intercommunales, à savoir :
+a. les installations et équipements servant à traiter l'azote (nitrification et dénitrification) dans les stations centrales
+d'épuration des eaux usées, dans la mesure où ce traitement est nécessaire pour assurer un traitement optimal des
+micropolluants organiques ;
+b. les installations de raccordement des eaux usées aux stations d'épuration soumises aux exigences de traitement des
+micropolluants organiques.
+2
+Les indemnités sont allouées dans un délai de 20 ans à compter de l'entrée en vigueur de la modification de la présente loi.
+3
+Les installations et équipements qui répondent aux exigences de l'alinéa 1, lettres a) et b) et dont la mise en place a débuté
+après le 1er janvier 2014 font l'objet d'une subvention rétroactive.
+4
+Les indemnités se montent à 35% des coûts imputables.
+5
+Le département est compétent pour décider de l'octroi de la subvention.
+6
+Le Conseil d'Etat fixe les modalités d'octroi de la subvention par règlement.
 Art. 41
 Etudes, recherches et mesures d'intérêt général 4, 13
 1
@@ -531,15 +449,11 @@ groupements de communes, à titre d'indemnités ou d'aides financières, sous fo
 économiques, afin de participer au financement des études, des recherches et des mesures d'intérêt général entreprises dans
 le but de protéger les eaux contre la pollution.
 2
-
 Le taux de la subvention est déterminé par le service.
-
 3
-
 La demande motivée de subvention est adressée par écrit au service, accompagnée de tous les documents utiles ou requis,
 notamment un devis.
 4
-
 La subvention est octroyée pour une durée maximale de 5 ans par une décision ou une convention qui en arrête le montant
 maximum. Sont fixées, notamment, les activités concernées ainsi que les conditions et les charges auxquelles la subvention
 est subordonnée. Elle peut être renouvelée.
@@ -548,18 +462,20 @@ Suivi et contrôle 13
 1
 Le service effectue le suivi et le contrôle des subventions qu'il octroie.
 2
-
 Il s'assure que leur utilisation est conforme à l'affectation prévue et que les conditions et les charges auxquelles elles sont
 soumises sont respectées par les bénéficiaires. A cette fin, il peut requérir tout document utile.
 3
-
 Le Conseil d'Etat définit les règles applicables au suivi et au contrôle des subventions.
-
 Art. 41b
 Obligation de renseigner 13
 1
 Le bénéficiaire de la subvention est soumis à l'obligation de renseigner, conformément à l'article 19 de la loi sur les
 subventions A.
+
+814.31
+
+L. protection des eaux contre la pollution
+
 Art. 41c
 Suppression ou réduction 13
 1
@@ -577,13 +493,7 @@ Les exploitants d'installations publiques et d'installations de l'artisanat et d
 l'épuration des eaux usées communiquent au département les noms des personnes chargées de l'exploitation et de l'entretien
 de ces installations, en donnant toute précision sur la formation qu'elles ont reçue. Ils communiquent sans retard tout
 changement survenant dans la composition de ce personnel.
-
-814.31
-
-Protection des eaux
-
 2
-
 Si le département constate que ces personnes ne possèdent pas une formation technique suffisante, il peut exiger leur
 formation ou leur remplacement dans un délai convenable.
 Art. 43
@@ -594,15 +504,11 @@ chargées de l'exploitation et de l'entretien des installations d'épuration. A 
 et aux groupements de communes concernés, à titre d'indemnités, sous forme de prestations pécuniaires, afin de participer
 au financement de la formation des exploitants de stations d'épuration.
 2
-
 Il peut astreindre les exploitants d'installations de ce genre à faire suivre ces cours par leur personnel chargé de
 l'exploitation et de l'entretien.
 3
-
 Le taux de la subvention est de 50 % du montant total des dépenses.
-
 4
-
 Les articles 41, alinéas 3 et 4, et 41a à 41c sont applicables par analogie.
 
 TITRE VI
@@ -631,9 +537,7 @@ Autorisation d'exploiter 1, 4, 13
 Les communes procèdent au contrôle des installations contenant des liquides de nature à polluer les eaux d'une capacité
 supérieure à 450 litres soumises à l'autorisation de l'article 19, alinéa 2 de la loi fédérale A.
 2
-
 Elles contrôlent l'exécution des prescriptions émises par le service.
-
 Art. 47
 Contrôles périodiques 4, 13
 1
@@ -652,15 +556,15 @@ Art. 49 3
 
 …
 
-Art. 50 3
-
-…
-
 3
 
 …
 
-Art. 51
+Art. 51 3
+
+…
+
+Art. 50
 
 Art. 52
 Elimination de liquides pouvant altérer les eaux
@@ -668,12 +572,11 @@ Elimination de liquides pouvant altérer les eaux
 Les communes créent des centres de ramassage des liquides qui ne peuvent être déversés dans les canalisations.
 Quiconque produit ou recueille de tels liquides est tenu de les conduire, à ses frais, dans ces centres.
 2
-
 Le département organise et surveille le transport de ces centres et l'élimination de ces liquides.
 
 814.31
 
-L. protection des eaux contre la pollution
+Protection des eaux
 
 Art. 53 3
 
@@ -723,7 +626,6 @@ Art. 61 6
 La loi cantonale sur l'expropriation pour cause d'intérêt public Aest seule applicable aux expropriations nécessitées par
 l'application de la présente loi.
 2
-
 …
 
 TITRE X
@@ -736,25 +638,17 @@ Cartes des secteurs de protection des eaux 2, 4, 13
 Le département établit un projet de délimitation des secteurs de protection des eaux défini par des cartes à
 l'échelle 1 :25'000, conformément à l'article 19 de la loi fédérale.
 2
-
 Il recueille, à cet effet, les données hydrogéologiques nécessaires et les déterminations de l'autorité communale
 compétente.
 3
-
 Les cartes des secteurs de protection des eaux sont adoptées par le Conseil d'Etat. Elles lient les autorités.
-
 4
-
 Elles sont déposées après leur adoption dans chaque commune.
-
 5
-
 La même procédure doit être suivie pour toute modification découlant de nouvelles observations hydrogéologiques ou
 sanitaires.
 6
-
 Tout intéressé peut attaquer une décision d'application à son encontre et fondée sur la carte des secteurs.
-
 Art. 62a
 Coordination 4, 13
 1
@@ -763,12 +657,10 @@ application de la LATC Aet de son règlement Bavec les objectifs de protection d
 compte des exigences de protection spécifiques à chaque secteur de protection des eaux en élaborant leurs plans directeurs
 et d'affectation ou lorsqu'elles statuent sur une demande d'autorisation de construire.
 2
-
 Lorsque le permis de construire est refusé dans un secteur S de protection des eaux en application de l'article 19,
 alinéa 2 de la loi fédérale C, le propriétaire du captage entreprend sans délai les études hydrogéologiques nécessaires pour
 délimiter les zones de protection S1, S2 et S3, l'article 63, alinéa 3, de la loi étant applicable.
 3
-
 Le plan des zones de protection S1, S2 et S3 est soumis à l'enquête publique dans un délai de vingt-quatre mois dès le
 refus du permis. Ce délai peut être prolongé par le Conseil d'Etat notamment lorsque les conditions techniques,
 météorologiques ou géologiques le requièrent.
@@ -778,66 +670,49 @@ Zones de protection SI, SII, SIII 2, 4, 7, 13
 Le propriétaire d'un captage doit effectuer les études hydrogéologiques nécessaires pour délimiter les zones de protection
 S1, S2 et S3, conformément à l'article 20 de la loi fédérale A.
 2
-
 A cet effet, il mandate, à ses frais, un bureau technique qui établira un projet de plan à l'échelle 1:5 000, avec mention des
 limites de propriété, ainsi qu'une liste des restrictions jugées nécessaires à la protection du captage.
 3
-
 En cas de carence du propriétaire du captage, le département lui impartit un délai, en tenant compte de l'urgence que
 présente dans chaque cas la protection des eaux souterraines. Passé ce délai, les études hydrogéologiques sont effectuées
 par le département aux frais du propriétaire du captage. Si le captage ne présente pas un intérêt général, sa mise hors
 service peut être ordonnée.
-
-814.31
-
-Protection des eaux
-
 4
-
 Le service Bexamine avec le propriétaire du bien-fonds les études hydrogéologiques présentées par le propriétaire du
 captage ; il recueille le préavis de l'autorité compétente de la commune territoriale et du service en charge du domaine de la
 consommation.
 5
-
 Le service fait établir un plan de délimitation des zones de protection S1, S2 et S3 composé :
-a.
-b.
-c.
+a. d'un plan précisant les limites de propriété, le numéro des parcelles et mentionnant le nom des propriétaires
 
-6
+814.31
 
-d'un plan précisant les limites de propriété, le numéro des parcelles et mentionnant le nom des propriétaires
+L. protection des eaux contre la pollution
+
 intéressés, à l'échelle du plan cadastral ;
-de la liste des restrictions d'utilisation des biens-fonds situés en zones S1, S2 et S3 ;
-d'une réglementation sur les installations existantes (mises en état ou mises hors service), dans le respect des
-buts fixés par la loi fédérale et du principe de la proportionnalité.
-
+b. de la liste des restrictions d'utilisation des biens-fonds situés en zones S1, S2 et S3 ;
+c. d'une réglementation sur les installations existantes (mises en état ou mises hors service), dans le respect des buts
+fixés par la loi fédérale et du principe de la proportionnalité.
+6
 Le plan de délimitation des zones de protection S1, S2 et S3 est soumis à l'enquête publique. Les articles 73 et 74 LATC
-sont applicables.
-
 C
-
+sont applicables.
 Art. 64
 Périmètre de protection des eaux souterraines 2, 4, 7, 13
 1
 Le service délimite le périmètre de protection des eaux souterraines (ci-après : le périmètre) conformément à
 l'article 21 de la loi fédérale A.
 2
-
 Il recueille l'avis du propriétaire du bien-fonds, de l'autorité compétente de la commune territoriale et du service en charge
 du domaine de la consommation B.
 3
-
 Le plan délimitant le périmètre est composé:
-a. d'un plan à l'échelle du plan cadastral précisant les limites de propriété, le numéro des parcelles et mentionnant
-le nom des propriétaires intéressés, ou d'une carte si le périmètre porte sur une partie trop importante du
-territoire;
+a. d'un plan à l'échelle du plan cadastral précisant les limites de propriété, le numéro des parcelles et mentionnant le
+nom des propriétaires intéressés, ou d'une carte si le périmètre porte sur une partie trop importante du territoire;
 b. de la liste des restrictions d'utilisation des biens-fonds situés dans le périmètre;
-c. d'une réglementation sur les installations existantes (mises en état ou mises hors service), dans le respect des
-buts fixés par la loi fédérale et du principe de la proportionnalité.
-
+c. d'une réglementation sur les installations existantes (mises en état ou mises hors service), dans le respect des buts
+fixés par la loi fédérale et du principe de la proportionnalité.
 4
-
 Le plan délimitant le périmètre est soumis à l'enquête publique. Les articles 73 et 74 LATC Csont applicables.
 
 TITRE XI
@@ -855,7 +730,6 @@ Impôt spécial et taxes communales 3, 4
 Les communes peuvent percevoir, conformément à la loi sur les impôts communaux A, un impôt spécial et des taxes pour
 couvrir les frais d'aménagement et d'exploitation du réseau des canalisations publiques et des installations d'épuration.
 2
-
 Elles peuvent également percevoir une taxe d'introduction et une redevance annuelle pour l'évacuation des eaux claires
 dans le réseau des canalisations publiques. La redevance annuelle est proportionnelle au débit théorique évacué dans les
 canalisations.
@@ -865,12 +739,13 @@ Taxes spéciales
 Les communes perçoivent, pour le compte du canton, auprès des personnes visées par l'article 52 ci-dessus, alinéa 2, une
 taxe pour couvrir les frais de transport et d'élimination des liquides qui ne peuvent être déversés dans les canalisations.
 2
-
 Le montant de cette taxe est fixé en fonction de la nature et du volume des liquides, ainsi que de la distance au lieu
 d'élimination et conformément à un tarif arrêté par le Conseil d'Etat A.
 
 TITRE XII
-Art. 68 5
+Art. 68
+
+5
 
 VOIES DE RECOURS
 …
@@ -880,11 +755,6 @@ Impôt spécial et taxes 5
 1
 Les contestations en matière d'impôt spécial et de taxes cantonales ou communales sont réglées conformément aux
 dispositions des lois sur les impôts directs cantonaux Aet sur les impôts communaux B.
-
-814.31
-
-L. protection des eaux contre la pollution
-
 Art. 70 10
 
 …
@@ -898,23 +768,25 @@ Art. 71
 TITRE XIII
 
 DISPOSITIONS FINALES ET TRANSITOIRES
+
 Art. 72
 Exécution d'office 5
 1
 Lorsque les mesures ordonnées en application de la présente loi ou des règlements tant cantonaux que communaux ne sont
 pas appliquées, l'autorité compétente peut y pourvoir d'office aux frais du responsable.
 2
-
 Ces frais font l'objet d'un recouvrement auprès du responsable; l'autorité compétente en fixe dans chaque cas le montant et
 le communique au responsable, avec indication des motifs et des possibilités de recours.
 3
-
 …
-
 4
-
 Une fois définitive, cette décision vaut titre exécutoire au sens de l'article 80 de la loi sur la poursuite pour dettes et la
 faillite A.
+
+814.31
+
+Protection des eaux
+
 Art. 73
 Pénalités 11, 13
 1
@@ -924,7 +796,6 @@ règlements communaux ou aux décisions fondées sur ces lois et règlements est
 l'article 71 de la loi fédérale. La poursuite a lieu conformément à la loi sur les contraventions C, et, dans les cas visés par les
 articles 70 et 72 de la loi fédérale, conformément aux dispositions du Code de procédure pénale D.
 2
-
 Elle est sans préjudice du droit de l'Etat ou de la commune d'exiger la réparation du dommage causé par l'auteur de
 l'infraction.
 Art. 74
@@ -934,11 +805,8 @@ Les créances de l'Etat et des communes résultant de la présente loi, ainsi qu
 ou les communes pour l'exécution des décisions par substitution, sont garantis par une hypothèque légale privilégiée
 conformément au code de droit privé judiciaire vaudoisA.
 2
-
 Dans le cas des articles 34 et 72 ci-dessus, la durée de l'hypothèque légale est de dix ans.
-
 3
-
 L'hypothèque d'un montant supérieur à mille francs est inscrite au registre foncier sur la réquisition du département ou de
 la municipalité indiquant le nom du débiteur, les immeubles grevés et la durée de la garantie. La réquisition est
 accompagnée d'une copie de l'avis de perception certifiée conforme à l'original, ainsi que, le cas échéant, des décisions
@@ -951,14 +819,14 @@ Art. 76
 Loi d'introduction du CCS
 1
 La loi d'introduction dans le Canton de Vaud du Code civil suisse, du 30 novembre 1910, est modifiée comme il suit:
-– Art. 188. - 4. La contribution citée par l'article 74 de la loi du 17 septembre 1974 sur la protection des eaux
-contre la pollution.
+– Art. 188. - 4. La contribution citée par l'article 74 de la loi du 17 septembre 1974 sur la protection des eaux contre la
+pollution.
 Art. 77
 Loi sur l'expropriation
 1
 La loi du 22 novembre 1917 sur l'expropriation pour cause d'intérêt public est complétée comme il suit:
-– Art. 7. Celles fondées sur le titre IX de la loi cantonale du 17 septembre 1974 sur la protection des eaux contre
-la pollution.
+– Art. 7. Celles fondées sur le titre IX de la loi cantonale du 17 septembre 1974 sur la protection des eaux contre la
+pollution.
 Art. 78
 1
 
@@ -975,10 +843,6 @@ Art. 80
 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi, qui entrera en vigueur dès son
 approbation par le Conseil fédéral.
 
-814.31
-
-Protection des eaux
-
 TITRE XIV
 
 DISPOSITIONS TRANSITOIRES DE LA LOI DU 11 FEVRIER 2003
@@ -993,7 +857,7 @@ Approbation du Conseil fédéral : 02.12.1974 ; 28.02.1977 pour la modification 
 modification du 18.12.1989.
 
 en vigueur
-Etat au 01.05.2014
+Etat au 01.09.2014
 
 Tableau des modifications ( LPEP )
 
@@ -1016,18 +880,10 @@ EMPL :
 814.31-01
 
 modif. en
-
-(RA/FAO 1976 108)
-
-ev le 02.12.1974
-
-(RA/FAO 1974 180)
-
-ev le 08.03.1977
-
-(RA/FAO 1976 108)
-
 bloc le 19.05.1976
+
+(RA/FAO 1976 108)
+
 EMPL :
 11.05.1976 am 344
 
@@ -1067,9 +923,18 @@ historique
 
 Alinéa(s)
 
+ev le 02.12.1974
+
+(RA/FAO 1974 180)
+
+ev le 08.03.1977
+
+(RA/FAO 1976 108)
+
 814.31-02
 
 modif. en
+bloc le 05.06.1979
 
 (RA/FAO 1979 220)
 
@@ -1109,23 +974,15 @@ Modification
 
 historique
 
-(RA/FAO 1979 220)
-
-bloc le 05.06.1979
-
 Alinéa(s)
 
 814.31-03
 
 modif. en
-
-(RA/FAO 1989 565)
-
-ev le 01.04.1990
-
-(RA/FAO 1989 565)
-
 bloc le 13.12.1989
+
+(RA/FAO 1989 565)
+
 EMPL :
 15.11.1989 am 223
 
@@ -1134,6 +991,12 @@ EMPL :
 
 2ème débat :
 13.12.1989 am 1997, 2005
+
+ev le 01.04.1990
+
+(RA/FAO 1979 220)
+
+(RA/FAO 1989 565)
 
 Les articles 53 à 60 ont été abrogés suite à l'entrée en vigueur au 01.04.1990 de la loi du 13.12.1989 sur la gestion des déchets (RSV 814.11) qui
 regroupe toutes les dispositions concernant les déchets
@@ -1234,10 +1097,17 @@ En vigueur le
 814.31-04
 
 modif. en
+bloc le 18.12.1989
 
 (RA/FAO 1989 659)
 
 ev le 01.04.1990
+
+EMPL :
+15.11.1989 pm 298
+
+1er débat :
+15.11.1989 pm 353, 368
 
 2ème débat :
 13.12.1989 am 2009, pm
@@ -1247,24 +1117,19 @@ ev le 01.04.1990
 18.12.1989 pm 2073, 2085,
 2087
 
-bloc le 18.12.1989
-EMPL :
-15.11.1989 pm 298
-
-1er débat :
-15.11.1989 pm 353, 368
-
-(RA/FAO 1989 659)
-
 Art.
 
+En vigueur le
+
+Etat
+
 Alinéa(s)
+
+(RA/FAO 1989 659)
 
 2
 
 2a
-
-En vigueur le
 
 Modification
 
@@ -1283,9 +1148,6 @@ Modification
 historique
 
 4
-
-Etat
-
 5
 
 2,3
@@ -1547,6 +1409,9 @@ historique
 814.31-05
 
 modif. en
+bloc le 18.12.1989
+
+(RA/FAO 1989 670)
 
 EMPL :
 21.11.1989 am 514, 633
@@ -1601,29 +1466,23 @@ Abrogation
 
 historique
 
-(RA/FAO 1989 670)
-
-ev le 01.07.1991
-
-(RA/FAO 1991 162)
-
-bloc le 18.12.1989
-
 72
 
 3
 
-814.31-06
-
-modif. en
-
-(RA/FAO 1996 29)
+ev le 01.07.1991
 
 ev le 30.04.1996
 
+(RA/FAO 1991 162)
+
+814.31-06
+
+modif. en
+bloc le 20.02.1996
+
 (RA/FAO 1996 29)
 
-bloc le 20.02.1996
 EMPL :
 06.11.1995 pm 2542
 
@@ -1636,13 +1495,13 @@ EMPL :
 Art.
 61
 
+Alinéa(s)
+1
+
 En vigueur le
 
 Etat
 Modification
-
-Alinéa(s)
-1
 
 historique
 
@@ -1650,21 +1509,19 @@ historique
 
 2
 
-814.31-07
-
 Abrogation
-
-modif. en
-
-(RA/FAO 2003 104)
 
 historique
 
-ev le 01.01.2004
+(RA/FAO 1996 29)
+
+814.31-07
+
+modif. en
+bloc le 11.02.2003
 
 (RA/FAO 2003 104)
 
-bloc le 11.02.2003
 EMPL :
 04.02.2003 pm 6535
 
@@ -1708,6 +1565,11 @@ Abrogation
 historique
 
 6
+
+ev le 01.01.2004
+
+(RA/FAO 2003 104)
+
 63
 
 4,5
@@ -1727,14 +1589,10 @@ historique
 814.31-08
 
 modif. en
-
-(RA/FAO 2003 532)
-
-ev le 01.11.2003
-
-(RA/FAO 2003 532)
-
 bloc le 26.08.2003
+
+(RA/FAO 2003 532)
+
 EMPL :
 02.07.2003 pm 1522
 
@@ -1780,19 +1638,17 @@ historique
 
 Alinéa(s)
 
+ev le 01.11.2003
+
 814.31-09
 
 modif. en
+bloc le 03.05.2005
 
 (RA/FAO 24.05.2005)
 
 ev le 01.07.2005
-3ème débat :
-03.05.2005 pm 75
 
-(RA/FAO 08.07.2005)
-
-bloc le 03.05.2005
 EMPL :
 19.04.2005 pm 9071
 
@@ -1801,6 +1657,9 @@ EMPL :
 26.04.2005 pm 9502
 
 2ème débat :
+03.05.2005 pm 75
+
+3ème débat :
 03.05.2005 pm 75
 
 Art.
@@ -1817,17 +1676,21 @@ Alinéa(s)
 814.31-10
 
 modif. en
+bloc le 06.05.2008
 
 (RA/FAO 20.05.2008)
+
+(RA/FAO 2003 532)
+
+(RA/FAO 08.07.2005)
 
 historique
 
 ev le 01.01.2009
 
 (RA/FAO 12.09.2008)
-
-bloc le 06.05.2008
 Actes liés
+
 Art.
 21
 
@@ -1876,21 +1739,21 @@ En vigueur le
 814.31-11
 
 modif. en
+bloc le 19.05.2009
 
 (RA/FAO 16.06.2009)
 
 ev le 31.12.2010
 
 (RA/FAO 27.04.2010)
-
-bloc le 19.05.2009
 Actes liés
+
 Art.
 73
 
-814.31-12
-
 Alinéa(s)
+
+814.31-12
 
 En vigueur le
 01.01.2011
@@ -1899,6 +1762,7 @@ Etat
 Modification
 
 modif. en
+bloc le 16.12.2009
 
 (RA/FAO 26.01.2010)
 
@@ -1907,8 +1771,6 @@ historique
 ev le 01.01.2011
 
 (RA/FAO 27.04.2010)
-
-bloc le 16.12.2009
 Actes liés
 
 Les modiﬁcations 11 et 12 entrent en vigueur au 1er janvier 2011. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur
@@ -1919,32 +1781,42 @@ Art.
 Alinéa(s)
 1
 
-814.31-13
-
 En vigueur le
-
-modif. en
 
 Etat
 Modification
 
-(RA/FAO 11.09.2012)
-
 historique
 
-ev le 01.11.2012
+814.31-13
 
-(RA/FAO 06.11.2012)
-
+modif. en
 bloc le 28.08.2012
+
+EMPL :
+Législature 2012-2017,
+TOME 1 Conseil d'Etat. 127
+
+1er débat :
+2ème débat :
+Législature 2012-2017,
+Législature 2012-2017,
+TOME 1 Grand Conseil. 152 TOME 1 Grand Conseil. 157
+
 Art.
 T7
 
 Alinéa(s)
 
+En vigueur le
+
 2
 
-En vigueur le
+(RA/FAO 11.09.2012)
+
+ev le 01.11.2012
+
+(RA/FAO 06.11.2012)
 
 Etat
 Modification
@@ -2143,44 +2015,57 @@ historique
 814.31-14
 
 modif. en
+bloc le 04.02.2014
 
 (RA/FAO 18.02.2014)
 
-ev le 01.05.2014
+EMPL :
+Législature 2012-2017,
+TOME 8 Conseil d'Etat 292
 
-(RA/FAO 02/06.05.2014)
+1er débat :
+TOME 8 Grand Conseil 324
 
-bloc le 04.02.2014
-Actes liés
+2ème débat :
+TOME 8 Grand Conseil 328
+
 Art.
 74
 
-Alinéa(s)
-1
-
-814.31-15
-
 En vigueur le
-
-modif. en
 
 Etat
 Modification
 
-(RA/FAO 20.05.2014)
+Alinéa(s)
+1
+
+ev le 01.05.2014
+
+(RA/FAO 02/06.05.2014)
+Actes liés
 
 historique
 
-ev le 01.09.2014
+814.31-15
 
-(RA/FAO 26.08.2014)
-
+modif. en
 bloc le 06.05.2014
-Actes liés
+
+(RA/FAO 20.05.2014)
+
+EMPL :
+Législature 2012-2017,
+TOME 9 Conseil d'Etat 240
+
+1er débat :
+TOME 9 Grand Conseil 571
+
+2ème débat :
+TOME 9 Grand Conseil 575
+
 Art.
 8
-
-Alinéa(s)
 
 En vigueur le
 
@@ -2198,6 +2083,43 @@ historique
 10
 
 Abrogation
+
+historique
+
+Alinéa(s)
+
+814.31-16
+
+modif. en
+bloc le 19.01.2016
+
+(RA/FAO 02.02.2016)
+
+ev le 01.09.2014
+
+(RA/FAO 26.08.2014)
+Actes liés
+
+ev le 01.05.2016
+
+(RA/FAO 26.04.2016)
+Actes liés
+
+Art.
+40
+40a
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+Introduction
 
 historique
 
