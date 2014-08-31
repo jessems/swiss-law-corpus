@@ -1,51 +1,55 @@
 ---
 jurisdiction: "GL"
 number: "VIII E/25/3"
-title: "Reglement über den Fonds zur ergänzenden Unterstützung von Familien"
+title: "Verordnung über den Fonds zur ergänzenden Unterstützung von Familien"
 lang: "de"
-version: "2009-10-13"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/25/3/versions/1085/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/25/3/versions/1710/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7182"
 format: "lexwork"
 ---
 
 VIII E/25/3
 
-Reglement über den Fonds zur ergänzenden Unterstützung von Familien
+Verordnung über den Fonds zur ergänzenden Unterstützung von Familien \*
 
-Vom 13.10.2009 (Stand 13.10.2009)
+Vom 13.10.2009 (Stand 01.09.2014)
 
-(Erlassen vom Regierungsrat am 13. Oktober 2009)
+Der Regierungsrat,
+
+gestützt auf Artikel 99 Absatz 1 Buchstabe b der Kantonsverfassung[^1], \*
+
+verordnet:
 
 ###### Art. 1 Grundlage
 
 <sup>1</sup> Unter der Bezeichnung «Fonds zur ergänzenden Unterstützung von Familien» besteht ein Fonds, der auf ein Vermächtnis von Joachim Dürst, Niederurnen, zurückgeht.
 
-<sup>2</sup> In den Fonds fliessen Gelder aus Erbschaften, sofern Erblasser keine erbberechtigte Personen hinterlassen (Art. 103 EG ZGB).
+<sup>2</sup> In den Fonds fliessen Gelder aufgrund des Erbrechts des Gemeinwesens gemäss Art. 103 EG ZGB. \*
 
 ###### Art. 2 Zweck
 
-<sup>1</sup> Aus diesem Fonds können Beiträge für soziale Zwecke zur einmaligen Entlastung von Familienbudgets (z. B. Ferienlager für Kinder, Urlaubs-, Erholungs- und Entlastungsaufenthalte) und für Aktivitäten für oder mit Personengruppen (Selbsthilfegruppen) gewährt werden.
+<sup>1</sup> Aus diesem Fonds können Beiträge für soziale Zwecke in Form von einmaligen Entlastungen von Familienbudgets gewährt werden, namentlich Ferienlager für Kinder, Urlaubs-, Erholungs- und Entlastungsaufenthalte. Weiter können Beiträge für Aktivitäten von Personengruppen, insbesondere Selbsthilfegruppen, gewährt werden. \*
 
-<sup>2</sup> Beiträge werden nur Kantonseinwohnern gewährt.
+<sup>2</sup> Der Wohnsitz im Kanton ist Voraussetzung. \*
 
-<sup>3</sup> Dieser Fonds dient nicht der Entlastung der öffentlichen Sozialhilfe für Einzelpersonen oder einzelne Unterstützungssysteme und als Entlastung der laufenden Staatsrechnung.
+<sup>3</sup> Der Fonds dient nicht der Entlastung der öffentlichen Sozialhilfe für Einzelpersonen, anderer Unterstützungssysteme oder als Entlastung der Jahresrechnung. \*
 
 ###### Art. 3 Zuständigkeit und Umfang
 
-<sup>1</sup> Das Kantonale Sozialamt entscheidet über Beitragsgesuche.
+<sup>1</sup> Die Hauptabteilung Soziales entscheidet über Beitragsgesuche. \*
 
 <sup>2</sup> Es steht das ganze Kapital zur Verfügung.
 
-<sup>3</sup> Die Verwaltung der Fondsgelder obliegt der Staatskasse.
+<sup>3</sup> Die Verwaltung obliegt der Staatskasse. \*
 
 ###### Art. 4 Kontrolle
 
-<sup>1</sup> Die Berichterstattung und Rechnungslegung erfolgt im Rahmen des Amtsberichts.
+<sup>1</sup> Berichterstattung und Rechnungslegung erfolgen im Rahmen des Amtsberichts. \*
 
 ###### Art. 5 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt sofort in Kraft. Es ersetzt das Reglement vom 5. November 1991 über den Fonds zur Unterstützung armer Kinder.
+<sup>1</sup> Diese Verordnung tritt sofort in Kraft. Sie ersetzt das Reglement vom 5. November 1991 über den Fonds zur Unterstützung armer Kinder. \*
 
 SBE XI/4 272
 
@@ -54,9 +58,31 @@ SBE XI/4 272
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 13.10.2009 | 13.10.2009 | Erlass | Erstfassung | SBE XI/4 272 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 1 Abs. 2 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 2 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 2 Abs. 2 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 2 Abs. 3 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 3 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 3 Abs. 3 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 26 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.10.2009 | 13.10.2009 | Erstfassung | SBE XI/4 272 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Ingress | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 1 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 2 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 2 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 2 Abs. 3 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 3 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 3 Abs. 3 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 4 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 5 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+
+[^1]: GS I A/1/1
