@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 23.03"
 title: "Règlement sur l'organisation et la gouvernance des systèmes d'information et de communication"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/179939/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/179941/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31883"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ Le présent règlement a pour but de définir l’organisation et la gouvernance
 de la sécurité de l’information.
 Art. 2 Champ d’application
 1 Le présent règlement s’applique à tous les offices, directions et services des départements et de la chancellerie d’Etat, tels que définis par le règlement sur l’organisation de
-l’administration cantonale, du 7 décembre 2009, à l’exception des organismes placés sous la surveillance des départements.
+l’administration cantonale, du 11 décembre 2013(2), à l’exception des organismes placés sous la surveillance des départements.
 2 Le cas échéant, sont réglées par des conventions spéciales les relations entre la direction générale des systèmes d’information (ci-après : la direction générale) et :
 a) le pouvoir judiciaire;
 b) le Grand Conseil.
@@ -66,7 +66,9 @@ de l’administration cantonale, à savoir notamment de l’ensemble :
 h) sécurité de l’information : la protection de la confidentialité, de l’intégrité et de la disponibilité de l’information – en outre, d’autres propriétés, telles que l’authenticité,
 l’imputabilité, la non-répudiation et la fiabilité, peuvent également être concernées;
 i) politique de sécurité de l’information : les intentions et dispositions générales relatives à la sécurité de l’information formellement exprimées par l’Etat de Genève;
-j) maître de fichiers : l’office qui décide du but et du contenu de fichiers.
+j) maître de fichiers : l’office qui décide du but et du contenu de fichiers;
+k) plan directeur d’un système d’information et de communication (ci‑après : plan directeur) : document décrivant comment le système d’information et de communication devrait
+évoluer, dans un laps de temps défini, pour répondre aux objectifs et besoins de ses parties prenantes, et fournir les services attendus. (3)
 
 Chapitre II Organisation
 Section 1 Conseil d’Etat
@@ -101,10 +103,10 @@ d) d’élaborer et de piloter le système de contrôle interne :
 e) d’élaborer les règlements et directives en matière de systèmes d’information et de communication, en particulier dans le domaine de la sécurité de l’information;
 f) de préaviser tout projet de loi ou de règlement ayant des conséquences sur les systèmes d’information et de communication;
 g) de conduire les projets relatifs aux systèmes d’information et de communication, et d’en gérer le portefeuille;
-h) de veiller à la mise à jour de la cartographie des systèmes d’information et de communication;
+
+h) de l’élaboration, puis du suivi des plans directeurs; (3)
 i) d’assurer le bon fonctionnement, le cycle de vie technique, la cohérence, l’efficience, la compatibilité et l’interopérabilité des systèmes d’information et de communication;
 j) d’inventorier les actifs de l’administration cantonale dans le domaine des systèmes d’information et de communication;
-
 k) de formaliser le niveau de ses services, pour répondre aux besoins des offices, mais dans la limite des ressources à disposition, puis d’en suivre les modalités d’exécution;
 l) de veiller à l’utilisation de normes et standards reconnus;
 m) d’organiser le support et de participer à la formation des utilisatrices et des utilisateurs relativement au socle des systèmes d’information et de communication;
@@ -161,8 +163,8 @@ c) de l’application et du contrôle au sein de leur organisation :
 3° de la politique de la sécurité de l’information et des directives y relatives,
 4° des conventions et des contrats;
 d) de l’expression de leurs besoins, en évitant toute marque de produit ou considération technique, sauf lorsqu’aucun autre moyen de description suffisamment précis n’existe;
-e) de la rédaction de l’exposé des motifs des projets de loi pour les crédits d’ouvrage, conjointement avec la direction générale et l’office départemental responsable de
-l’organisation de l’information;
+e) de la rédaction de l’exposé des motifs des projets de loi pour les crédits d’ouvrage, conjointement avec la direction générale et la direction départementale chargée de
+l’organisation et de la sécurité de l’information;(3)
 f) dans le cadre des projets :
 1° de la documentation de leurs objectifs, de leur organisation, de leurs processus, de leurs activités et des services attendus, ainsi que de tout autre élément de formalisation
 « métier » requis par la direction générale pour mener à bien ses travaux,
@@ -178,30 +180,36 @@ b) définissent :
 c) veillent à l’application de la loi sur l’information;
 d) peuvent édicter des règles et mesures de sécurité spécifiques, conformément à la politique de sécurité de l’information ainsi que des directives y relatives, et après validation
 par le responsable LIPAD du département et la direction générale.
-Art. 11 Office départemental responsable de l’organisation de l’information
-1 Chaque département désigne un office responsable de l’organisation de l’information (ci-après : l’office départemental responsable de l’organisation de l’information).
-2 En matière de systèmes d’information et de communication, l’office départemental responsable de l’organisation de l’information a pour mission :
-a) d’appréhender les conséquences des objectifs de politique publique ainsi que des missions et prestations des offices sur l’organisation, la circulation et le traitement de
-l’information au sein du département;
+3 La direction générale formalise, d’entente avec chaque office, une convention de niveau de service. (3)
+Art. 11(3) Direction départementale chargée de l’organisation et de la sécurité de l’information
+1 Chaque département désigne une direction départementale chargée de l’organisation et de la sécurité de l’information (ci-après : la direction départementale).
+2 En matière de systèmes d’information et de communication, la direction départementale a pour missions :
+a) de prendre en compte les objectifs de politique publique sur l’organisation, la circulation et le traitement de l’information au sein du département;
 b) d’élaborer, puis de concrétiser des stratégies « métier » ou départementales :
 1° selon les règles et l’organisation de son département,
 2° en partenariat avec les offices et la direction générale,
 3° dans le cadre de la stratégie des systèmes d’information et de communication de l’administration cantonale;
-c) avec les différents offices de son département et en collaboration avec la direction générale, de tenir à jour la cartographie des systèmes d’information et de communication de
-l’administration cantonale, pour les couches « métier » et « fonctionnelles »;
-d) de communiquer à la direction générale :
+c) de coordonner et de promouvoir au sein du département :
+1° le processus de gouvernance relatif à la priorisation des besoins, tel que spécifié à l’article 28,
+2° les projets conduits par la direction générale,
+3° les services fournis par la direction générale;
+d) de tenir à jour ses plans directeurs, avec les différents offices de son département et la direction générale;
+e) de communiquer à la direction générale :
 1° de manière anticipée, l’évolution des besoins de son département et en particulier les modifications légales ainsi que les décisions des autorités politiques qui nécessiteront
 une intervention de la direction générale,
 2° les problèmes majeurs ou récurrents rencontrés par les différents offices de son département;
-e) de conseiller et d’aider les différents offices de son département dans les activités décrites à l’article 10.
-3 Si nécessaire, la direction générale pallie l’absence des prestations énumérées dans le présent article, dans la limite toutefois de ses ressources humaines et financières.
+f) de conseiller et d’aider les différents offices de son département dans les activités décrites à l’article 10, en particulier, pour l'expression des besoins et l'accompagnement aux
+changements;
+
+g) de porter les intérêts du département au collège spécialisé, en référence aux articles 20 et suivants;
+h) de promouvoir et de mettre en application au sein de son département les recommandations du collège spécialisé.
 Art. 12 Responsable départemental de la sécurité de l’information
-1 Chaque département désigne une personne responsable de la sécurité de l’information au sein du département (ci-après : responsable départemental de la sécurité de l’information).
-2 Le responsable départemental de la sécurité de l’information a pour mission :
+1 Chaque département désigne, au sein de la direction départementale, une personne responsable de la sécurité de l’information au sein du département (ci-après : responsable
+départemental de la sécurité de l’information).(3)
+2 Le responsable départemental de la sécurité de l’information a pour missions : (3)
 a) au sein de son département :
 1° de conduire la mise en œuvre de la politique de sécurité de l’information et des directives y relatives,
 2° le cas échéant, d’édicter des directives en matière de sécurité de l’information propres aux activités du département, conformément à la politique de sécurité de
-
 l’information ainsi que des directives y relatives, et après validation par le responsable LIPAD du département et la direction générale,
 3° de veiller et de contrôler l’application des lois et des normes en matière de sécurité de l’information,
 4° de contribuer avec la direction générale à la sensibilisation du personnel à la sécurité de l’information et à la protection des données,
@@ -211,12 +219,9 @@ l’application de la loi sur l’information,
 collaboration avec la direction générale;
 b) de communiquer à la direction générale :
 1° la définition des besoins du département en matière de sécurité de l’information, sur la base d’une analyse des risques,
-2° les failles et faiblesses en matière de sécurité de l’information constatées dans son département, en particulier lors des audits du service d'audit interne de l'Etat de
-Genève;(1)
+2° les failles et faiblesses en matière de sécurité de l’information constatées dans son département, en particulier lors d'audits; (3)
 c) de collaborer avec la direction générale et l’ensemble des parties prenantes pour que les mesures correctrices soient apportées, en tenant compte des risques encourus;
 d) de contribuer à l’organisation des audits en matière de sécurité de l’information menés par la direction générale.
-3 Le responsable départemental de la sécurité de l’information est en principe rattaché à l’office départemental responsable de l’organisation de l’information.
-4 Si nécessaire, la direction générale pallie l’absence des prestations énumérées dans le présent article, dans la limite toutefois de ses ressources humaines et financières.
 Art. 13 Centres de compétence
 1 Un centre de compétence a pour mission d’assurer – en collaboration avec la direction générale – la constitution, la disponibilité et la valorisation des données et des savoirs relatifs à
 un système d’information spécifique, mais utilisé par plusieurs offices.
@@ -234,7 +239,7 @@ f) d’élaborer les tableaux de bord et autres statistiques nécessaires au pil
 g) de qualifier les incidents, puis de les signaler à la direction générale et de contribuer à leur résolution;
 h) de recueillir, d’analyser et d’exprimer les besoins d’évolution, puis de participer aux projets résultants;
 i) de conduire les « tests utilisateurs » ou d’acceptation;
-j) de tenir à jour les couches de la cartographie du système d’information placées sous sa compétence.
+j) de tenir à jour son plan directeur, avec les offices concernés et la direction générale. (3)
 5 Les départements s’organisent pour désigner leurs propres centres de compétence.
 6 En revanche, les demandes pour la création d’un centre de compétence interdépartemental sont adressées par le département à la commission.
 7 La liste des centres de compétence interdépartementaux, avec la définition de leur domaine fonctionnel et de leur périmètre organisationnel, est consignée dans une directive validée
@@ -286,28 +291,30 @@ a) s’abstient systématiquement lors des votes;
 b) dispose toutefois d’un droit de veto lorsqu’une décision :
 1° ne peut pas être concrétisée, faute de ressources financières ou humaines en suffisance, ou
 2° si le risque est objectivement jugé comme trop important.
-5 La commission a toute latitude pour convier des représentants des offices, des offices départementaux responsables de l’organisation de l’information, du collège spécialisé, du
-comité et de la direction générale pour fournir toute information nécessaire à l’avancement de ses travaux et à la prise de décisions.
+5 La commission a toute latitude pour convier des représentants des offices, des directions départementales, du collège spécialisé, du comité et de la direction générale pour fournir
+toute information nécessaire à l’avancement de ses travaux et à la prise de décisions.(3)
+
 6 Les décisions font l’objet d’un procès-verbal communiqué au conseiller d’Etat chargé des systèmes d’information et de communication.
-Art. 19 Rapport annuel d’activité
-La commission établit chaque année un rapport d’activité à l’attention du Conseil d’Etat.
+Art. 19(3)
 
 Section 5 Collège spécialisé des systèmes d’information
-
-Art. 20 Mission
-Le collège spécialisé a pour mission :
+Art. 20(3) Missions
+Le collège spécialisé a pour missions :
 a) d’être la principale plate-forme d’échange de concertation, d’information et de collaboration entre la direction générale et les départements, afin notamment de contribuer à :
-1° la cohérence des systèmes d’information et de communication de l’administration cantonale,
-2° l’anticipation de l’évolution des besoins de l’administration cantonale;
-b) de contribuer avec la direction générale à :
-1° la formalisation de la stratégie des systèmes d’information et de communication de l’administration cantonale,
+1° la cohérence des systèmes d’information et de communication de l’ensemble de l’administration cantonale,
+2° l’anticipation de l’évolution des besoins de l’administration cantonale,
+3° l'analyse des impacts des initiatives de changements transversaux concernant les systèmes d'information et de communication de l'administration cantonale;
+b) d'être le garant de la cohérence et de l'harmonisation des processus des offices ainsi que de la promotion de l'information et de référentiels communs, en se basant sur les
+meilleures pratiques et sur une démarche d'innovation;
+c) de contribuer avec la direction générale à :
+1° la formalisation de la stratégie des systèmes d’information et de communication de l’administration cantonale, et à sa mise en œuvre, en particulier au sein des
+départements,
 2° l’expression de besoins généraux, puis à leur mise en place,
 3° l’élaboration des règlements et directives en matière de systèmes d’information et de communication,
-4° la cartographie des systèmes d’information et de communication,
-5° la gestion du système de contrôle interne des systèmes d’information et de communication.
+4° l’élaboration, puis au suivi des plans directeurs.
 Art. 21 Composition
 1 Le collège spécialisé est composé :
-a) pour chaque département, du responsable de l’office départemental responsable de l’organisation de l’information;
+a) pour chaque département, du responsable de la direction départementale; (3)
 b) d’un représentant pour chacun des pouvoirs spécifiés à l’article 2, alinéa 2, si la convention spéciale le prévoit;
 c) d’un représentant de la direction générale, désigné par le directeur général des systèmes d’information;
 d) du directeur général adjoint de la direction générale;
@@ -323,8 +330,7 @@ Art. 22 Groupe de travail
 d’information et de communication, en évitant néanmoins toute considération technique, sauf lorsqu’aucun autre moyen de description suffisamment précis n’existe.
 2 Le résultat de ces travaux fait l’objet d’expressions des besoins, transmises à la direction générale dans le cadre du processus de gouvernance relatif à la priorisation des besoins, tel
 que spécifié à l’article 28.
-Art. 23 Rapport annuel d’activité
-Le collège spécialisé établit chaque année un rapport d’activité à l’attention du conseiller d’Etat chargé des systèmes d’information et de communication.
+Art. 23(3)
 
 Section 6 Comité de sécurité de l’information
 Art. 24 Mission
@@ -357,8 +363,7 @@ Art. 26 Groupe de travail
 d’information et de communication, en évitant néanmoins toute considération technique, sauf lorsqu’aucun autre moyen de description suffisamment précis n’existe.
 2 Le résultat de ces travaux fait l’objet d’expressions des besoins, transmises à la direction générale dans le cadre du processus de gouvernance relatif à la priorisation des besoins, tel
 que spécifié à l’article 28.
-Art. 27 Rapport annuel d’activité
-Le comité établit chaque année un rapport d’activité à l’attention du conseiller d’Etat chargé des systèmes d’information et de communication.
+Art. 27(3)
 
 Chapitre III Gouvernance
 Section 1 Priorisation des besoins
@@ -374,7 +379,7 @@ a) la concrétisation des besoins :
 1° correspondant à une demande de service déjà industrialisée,
 2° relatifs aux services de soutien,
 3° dont le coût est en dessous d’une valeur-seuil précisée dans la directive validée par la commission, sur proposition du directeur général des systèmes d’information;
-b) la maintenance corrective des systèmes d’information et de communication.
+b) la maintenance des systèmes d’information et de communication. (3)
 4 Dans tous les cas, la direction générale prend sans délai les mesures adéquates pour remédier aux urgences avérées (catastrophe naturelle, incendie, dégâts d’eau, faille de sécurité
 majeure, etc.) et informe immédiatement le conseiller d’Etat chargé des systèmes d’information et de communication.
 
@@ -385,7 +390,6 @@ a) met à jour le portefeuille de ses services;
 b) planifie la réalisation des projets pour répondre aux demandes selon les disponibilités des ressources humaines et financières à sa disposition, et d’entente avec les offices
 demandeurs;
 c) communique aux offices demandeurs et aux offices responsables de l’organisation de l’information au sein des départements le statut de leurs expressions de besoins.
-
 2 Il est toutefois admis qu’un projet peut s’intercaler entre 2 projets plus importants pour maximiser l’efficience du plan de charge de la direction générale.
 Art. 30 Réalisation des projets
 1 Le projet pour concrétiser une expression de besoins ne débute que lorsque toutes les ressources humaines et financières nécessaires sont assurées, pour toute la durée du cycle
@@ -408,8 +412,7 @@ b) d’une personne désignée par le directeur général des systèmes d’info
 matérielles en matière de systèmes d’information et de communication mises à disposition du projet.
 3 Le comité de pilotage est complété par :
 a) le chef de projet;
-b) un représentant de l’office départemental responsable de l’organisation de l’information, qui assume le rôle de gestionnaire de la qualité et des risques, et conduit les « tests
-utilisateurs » ou d’acceptation des services.
+b) un représentant de la direction départementale, qui assume le rôle de gestionnaire de la qualité et des risques. (3)
 4 La composition du reste du comité de pilotage est fixée d’entente entre le mandant et le sponsor, en veillant à respecter la méthode de gestion de projet.
 5 Le comité de pilotage est présidé par le mandant.
 6 Aussi bien le mandant que le sponsor disposent d’un droit de veto en cours de projet, en particulier s’ils ne disposent plus de ressources humaines, financières ou matérielles en
@@ -417,8 +420,9 @@ suffisance pour réaliser le projet ou si les risques ne sont pas suffisamment m
 Art. 33 Conduite des projets
 1 Le chef de projet est désigné par la direction générale, en principe dans son organisation.
 2 Le choix est validé par le mandant.
-3 Lorsque le périmètre d’un projet dépasse substantiellement la mise en place d’un système d’information et de communication, il est subdivisé de manière à créer des sous-projets de
-système d’information et de communication ad hoc, organisés selon les dispositions de la présente section.
+3 Lorsque le périmètre d’un projet dépasse substantiellement la mise en place d’un système d’information et de communication :
+a) il est transformé en programme et les grands domaines qui le composent deviennent des projets à part entière, et
+b) les projets correspondant au système d'information et de communication sont organisés selon les dispositions de la présente section. (3)
 
 Section 4 Sécurité de l’information
 Art. 34 Principes
@@ -452,11 +456,6 @@ b) le règlement du centre des technologies de l’information, du 22 décembre 
 c) le règlement sur l’organisation de la gestion des systèmes d’information, du 6 avril 2011.
 Art. 37 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
-Art. 38 Conventions spéciales
-En l’absence de convention spéciale, telle que référencée à l’article 2, alinéa 2, les relations du pouvoir concerné avec la direction générale sont réglées selon les pratiques actuelles,
-dans la limite des moyens à disposition de celle-ci.
-Art. 39 Evaluation
-Compte tenu des changements introduits par le présent règlement, la commission est chargée d’évaluer la qualité du dispositif dans un délai de 18 mois après son entrée en vigueur.
 
 RSG
 
@@ -475,8 +474,11 @@ Entrée en vigueur
 03.07.2013
 
 28.05.2014
+01.09.2014
 
 01.06.2014
+01.09.2014
 
 Modifications :
 1. n.t. : 8/2, 12/2b 2°
+2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
