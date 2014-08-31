@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.31"
 title: "LOI sur le personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2011-02-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/54e32a45-6a61-42ae-9263-e5b4c45f8900/html"
+version: "2014-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/67219715-aea0-44ff-9951-10842926ba6e/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23321"
 format: "portal-html"
 ---
@@ -181,6 +181,8 @@ décrète
 <sup>9</sup> La valeur litigieuse se détermine conformément aux articles 91 à 94 du CPC.
 
 <sup>10</sup> L'Etat est représenté par l'autorité dont la décision est contestée ou par celle qu'il désigne.
+
+<sup>11</sup> Les jugements du Tribunal rendus dès le 1er janvier 2007, anonymisés, font l'objet d'une publication sur internet.
 
 # Chapitre III Engagements et transferts
 
