@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "V A/11/1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/36127/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/36129/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7223"
 format: "pdf"
 ---
 
 V A/11/1
 Polizeigesetz des Kantons Glarus
-Vom 6. Mai 2007 (Stand 1. Januar 2013)
+Vom 6. Mai 2007 (Stand 1. September 2014)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -100,10 +100,12 @@ Die Genehmigung von mit dem Bund, den Kantonen oder dem Ausland
 ausgehandelten Konkordaten und Verträgen über die polizeiliche Zusammenarbeit und den grenzüberschreitenden Polizeieinsatz erfolgt nach Massgabe der Kantonsverfassung.
 3
 Der Regierungsrat kann in besonderen Lagen andere Kantone, den Bund
-oder das Ausland um Unterstützung ersuchen oder den Einsatz der
-Kantonspolizei in anderen Kantonen, dem Bund oder dem Ausland anordnen.
+oder das Ausland um Unterstützung ersuchen oder dort den Einsatz der
+Kantonspolizei anordnen. Wiederkehrende Einsätze für Sport- oder Kulturveranstaltungen oder für internationale Anlässe und dergleichen können
+vom Regierungsrat über einen längeren Zeitraum bewilligt werden. *
 4
-Bei hoher zeitlicher und sachlicher Dringlichkeit kann das Polizeikommando die notwendigen Anordnungen treffen; davon ausgenommen ist die Anordnung eines Einsatzes in das Ausland. Es hat das zuständige Departement hiervon sofort in Kenntnis zu setzen.
+In dringenden Fällen entscheidet das Polizeikommando. Das Departement
+ist sobald als möglich in Kenntnis zu setzen. *
 
 2. Grundsätze polizeilichen Handelns
 Art. 6
@@ -238,7 +240,7 @@ Befragung, Vorladung, Vorführung
 Die Kantonspolizei darf Personen im Rahmen der polizeilichen Aufgabenerfüllung befragen. Sie hat die Personen über den Grund dieser Massnahme in
 Kenntnis zu setzen und sie über ihre Rechte zu belehren.
 2
-Sie darf eine Person unter Hinweis auf den Gegenstand für Identitätsfeststellungen, erkennungsdienstliche Massnahmen und Befragungen schriftlich
+Sie darf eine Person unter Hinweis auf den Gegenstand für Identitätsfest stellungen, erkennungsdienstliche Massnahmen und Befragungen schriftlich
 oder mündlich vorladen.
 
 4
@@ -490,17 +492,36 @@ Werden die sichergestellten Gegenstände trotz Aufforderung mit Fristansetzung n
 mit erheblichen Kosten oder Schwierigkeiten verbunden, dürfen sie verwertet oder, wenn eine Verwertung nicht möglich ist, vernichtet werden.
 Art. 25
 
-Überwachung
+Überwachung im Allgemeinen *
 
 1
 
-Die Kantonspolizei darf zur Erfüllung ihrer Aufgaben allgemein zugängliche
-Orte mit technischen Geräten offen oder verdeckt überwachen und soweit
-notwendig Bild- und Tonaufnahmen machen.
+Zur Erfüllung ihres Auftrages darf die Kantonspolizei den öffentlich zugänglichen Raum in der Weise mit Audio- und Videogeräten überwachen, dass
+Personen nicht identifiziert werden können. *
 
 9
 
 V A/11/1
+2
+
+Die weitergehende Auswertung von Aufzeichnungen durch die Staatsanwaltschaft zur Verfolgung von Verbrechen und Vergehen bleibt vorbehalten. *
+Art. 25a * Überwachung mit der Möglichkeit zur Personenidentifikation
+1
+
+Zur Wahrung der öffentlichen Sicherheit und Ordnung sowie zur Verhinderung und Erkennung strafbarer Handlungen, insbesondere zum Schutz von
+Personen, darf die Polizei den öffentlich zugänglichen Raum in der Weise
+mit Audio- und Videogeräten überwachen, dass Personen identifiziert werden können.
+2
+Die Überwachung muss vom Polizeikommandanten angeordnet sowie örtlich und zeitlich begrenzt werden. Sie setzt voraus, dass:
+a.
+am überwachten Ort Straftaten bereits begangen worden sind oder mit
+solchen zu rechnen ist und
+b.
+keine weniger eingreifenden Mittel zur Verfügung stehen.
+3
+Die Öffentlichkeit ist durch Hinweistafeln, Anzeigen auf Bildschirmen oder
+in anderer geeigneter Weise auf den Einsatz der Audio- und Videogeräte
+aufmerksam zu machen.
 Art. 26
 
 Polizeiliche Berichte
@@ -529,7 +550,12 @@ Art. 26a * Observation
 
 Die Observation dient der Erkennung der Vorbereitung und der Verhinderung von Verbrechen und Vergehen durch die Kantonspolizei mittels verdeckter Beobachtung von Personen und Sachen an allgemein zugänglichen
 Orten sowie der Erstellung von Bild- oder Tonaufzeichnungen in diesem Zusammenhang.
+
+10
+
+V A/11/1
 2
+
 Die Kantonspolizei darf eine Observation durchführen, wenn:
 a.
 hinreichende Anzeichen dafür bestehen, dass es zu strafbaren Handlungen kommen könnte, und
@@ -552,12 +578,7 @@ hinreichende Anzeichen dafür bestehen, dass es zu strafbaren Handlungen kommen 
 b.
 die Ermittlungen sonst aussichtslos wären oder unverhältnismässig
 erschwert würden.
-
-10
-
-V A/11/1
 3
-
 Die Bestimmungen gemäss den Artikeln 287 (Anforderung an eingesetzte
 Personen), 291–294 (Aufgaben der verdeckten Fahnder und Führungspersonen) sowie 297 Absatz 1 Buchstaben a und c und Absatz 3 StPO (Beendigung des Einsatzes) sind sinngemäss anwendbar.
 4
@@ -580,7 +601,12 @@ sonst aussichtslos wären oder unverhältnismässig erschwert würden.
 3
 Die Bestimmungen gemäss den Artikeln 287 (Anforderung an eingesetzte
 Personen), 291–294 (Aufgaben der verdeckten Ermittler und Führungspersonen) sowie 297 Absatz 1 Buchstaben a und c und Absatz 3 StPO (Beendigung des Einsatzes) sind sinngemäss anwendbar.
+
+11
+
+V A/11/1
 4
+
 Der Einsatz eines verdeckten Ermittlers bedarf der Genehmigung durch
 das Zwangsmassnahmengericht. Die Kantonspolizei stellt den Antrag innert
 24 Stunden seit der Anordnung der verdeckten Ermittlung.
@@ -611,17 +637,12 @@ b.
 flieht, andere Personen befreit oder selbst befreit wird;
 c.
 sich tötet oder verletzt.
-11
-
-V A/11/1
 2
-
 Bei Transporten dürfen Personen aus Sicherheitsgründen gefesselt werden.
 Art. 29
+1
 
 Einsatz von Waffen
-
-1
 
 Wenn andere verfügbare Mittel nicht ausreichen, darf die Kantonspolizei
 zur Erfüllung ihrer Aufgaben in einer den Umständen angemessenen Weise
@@ -642,7 +663,9 @@ andere eine unmittelbar drohende Gefahr für Leib und Leben
 darstellen und sich diese der Festnahme oder einer bereits vollzogenen Verhaftung durch Flucht zu entziehen versuchen;
 3.
 zur Befreiung von Geiseln;
-4.
+12
+
+V A/11/1
 zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder schweren Vergehens an Einrichtungen, die der Allgemeinheit dienen oder die für die Allgemeinheit wegen ihrer Verletzlichkeit eine besondere Gefahr darstellen.
 2
 Dem Schusswaffengebrauch muss eine deutliche Warnung vorausgehen,
@@ -653,24 +676,17 @@ Der durch den Gebrauch der Waffe verletzten Person ist die nötige Hilfe zu
 leisten.
 4
 Über den Gebrauch der Waffe ist dem Polizeikommando unverzüglich Meldung zu erstatten.
+4.
 
 5. Polizeiliche Daten
 Art. 30
-1
 
 Grundsatz
 
+1
+
 Soweit dieses Gesetz und seine Ausführungsbestimmungen nichts anderes regeln, gelten die Bestimmungen des Datenschutzgesetzes 1).
-
-1)
-
-12
-
-GS I F/1
-
-V A/11/1
 2
-
 Die Kantonspolizei darf zur Erfüllung ihrer Aufgaben und zur Führung ihrer
 Geschäftskontrolle Daten bearbeiten und dazu geeignete Datenbearbeitungssysteme betreiben.
 3
@@ -702,7 +718,15 @@ Die betroffene Person hat das Recht auf Auskunft über die Bearbeitung ih rer pe
 2
 Die Auskunft darf nur verweigert werden, wenn dies aufgrund eines überwiegenden öffentlichen oder privaten Interesses erforderlich ist und eine
 eingeschränkte Bekanntgabe nicht möglich oder nicht zumutbar ist.
+1)
+
+GS I F/1
+
+13
+
+V A/11/1
 3
+
 Die betroffene Person hat das Recht zu verlangen, dass unrichtige Daten
 über die eigene Person berichtigt oder ergänzt werden.
 Art. 32a * ViCLAS-Konkordat
@@ -722,16 +746,7 @@ Einzelheiten
 
 Der Regierungsrat regelt in der Verordnung 1) die Einzelheiten der polizeilichen Datenbearbeitung, insbesondere bezüglich Art, Umfang, Zugriffsberechtigung, Aufbewahrungsdauer und Weitergabe der registrierten Daten
 sowie deren Löschung.
-
-1)
-
-GS V A/11/2
-
-13
-
-V A/11/1
 2
-
 Er bestimmt die Behörden, die gemäss Artikel 13 Absatz 3 ViCLAS-Konkordat für die Meldung der löschungspflichtigen Daten bzw. des Fristenstillstands während des Vollzugs einer Freiheitsstrafe oder einer Massnahme
 zuständig sind. *
 
@@ -755,9 +770,17 @@ kantonale Personalrecht, wobei das Schweizer Bürgerrecht für die Aufnahme in d
 Für Angehörige der Kantonspolizei besteht eine Wohnsitz- und Versetzungspflicht. Der Regierungsrat regelt die Einzelheiten, namentlich die Zuständigkeiten und Ausnahmen in der Verordnung.
 3
 Bei Pflichtverletzungen können gegen Angehörige der Kantonspolizei Disziplinarmassnahmen angeordnet werden. Als Disziplinarmassnahmen fallen
-die in Artikel 50 Absatz 1 Personalgesetz1) aufgeführten Sanktionen in
+die in Artikel 50 Absatz 1 Personalgesetz2) aufgeführten Sanktionen in
 Betracht. Der Regierungsrat regelt die Einzelheiten, namentlich die Zuständigkeiten und das Verfahren.
+1)
+2)
 
+14
+
+GS V A/11/2
+GS II A/6/1
+
+V A/11/1
 7. Ortsgemeinden
 Art. 36
 
@@ -773,19 +796,10 @@ Kontrolle und Überwachung des ruhenden Verkehrs
 
 1
 
-Den Ortsgemeinden kann gemäss Artikel 4 Einführungsgesetz zum Bundesgesetz über den Strassenverkehr 2) durch das zuständige Departement
+Den Ortsgemeinden kann gemäss Artikel 4 Einführungsgesetz zum Bundesgesetz über den Strassenverkehr 1) durch das zuständige Departement
 die Bewilligung zur Kontrolle und Überwachung des ruhenden Verkehrs auf
 ihrem Gemeindegebiet erteilt werden.
 
-1)
-2)
-
-14
-
-GS II A/6/1
-GS VII D/11/1
-
-V A/11/1
 8. Kosten-, Schadenersatz
 Art. 38
 
@@ -808,84 +822,91 @@ Schadenersatz
 1
 
 Der Kanton haftet nach den Grundsätzen des Gesetzes über die Haftung
-der Gemeinwesen und ihrer Amtsträger 1) für Schäden, die von der Kantonspolizei in Ausübung ihres Amtes verursacht werden.
+der Gemeinwesen und ihrer Amtsträger 2) für Schäden, die von der Kantonspolizei in Ausübung ihres Amtes verursacht werden.
 2
 Personen, die der Kantonspolizei bei der Erfüllung ihrer Aufgaben Hilfe
-leisten, haben Anspruch auf Ersatz des Schadens, den sie in Ausübung die ser Tätigkeit erleiden, sofern sie diesen Schaden nicht vorsätzlich oder
+leisten, haben Anspruch auf Ersatz des Schadens, den sie in Ausübung dieser Tätigkeit erleiden, sofern sie diesen Schaden nicht vorsätzlich oder
 grobfahrlässig verursachen.
 3
 Der Kanton nimmt im Umfang seiner Schadenersatzleistung Rückgriff auf
 Dritte, die für den Schaden haften.
 
-9. Private Ordnungs-, Sicherheits-, Detekteidienste
+1)
+2)
+
+GS VII D/11/1
+GS II F/2
+
+15
+
+V A/11/1
+9. Private Sicherheitsdienstleistungen *
 Art. 40
 
 Pflichten
 
 1
 
-Private Ordnungs-, Sicherheits- und Detekteidienste oder in diesem Bereich gewerbsmässig tätige Privatpersonen haben
-a.
-der Kantonspolizei Auskunft über getroffene und geplante Massnahmen zu erteilen und alle besonderen Vorkommnisse zu melden, sofern
-dies für die polizeiliche Aufgabenerfüllung relevant ist;
-b.
-über ihre Wahrnehmungen aus dem Bereich der Tätigkeit der Polizei
+Private Erbringer von Sicherheitsdienstleistungen beachten das staatliche
+Gewaltmonopol und stehen im Kontakt mit der Polizei. Insbesondere haben
+sie: *
+a. * der Polizei die Gefährdung oder Verletzung bedeutsamer Rechtsgüter
+zu melden, sofern dies ein Einschreiten der Polizei erfordert;
+b. * der Polizei auf Verlangen Auskunft über getroffene und geplante Einsatzmassnahmen zu erteilen;
+c. * über ihre Wahrnehmungen aus den Tätigkeitsbereichen der Polizei
 Stillschweigen zu bewahren;
-c.
-alles zu unterlassen, was zu ihrer Verwechslung mit Polizeiorganen
-führen oder die Erfüllung der Aufgabe der Kantonspolizei beeinträchtigen könnte.
+d. * Handlungen der Polizei und anderer Behörden nicht zu behindern und
+bei gemeinsamen Einsätzen mit ihnen zusammenzuarbeiten.
 2
-Wer die Verhaltenspflichten gemäss Absatz 1 verletzt, wird mit Busse bestraft.
-
-1)
-
-GS II F/2
-
-15
-
-V A/11/1
+Die Erscheinung der privaten Sicherheitsdienstleister in der Öffentlichkeit
+darf zu keiner Verwechslung mit staatlichen Behörden und Institutionen Anlass geben. Das Sicherheitsgefühl der Bevölkerung beeinträchtigende Werbung ist untersagt. *
 Art. 41
 
 Bewilligung
 
 1
 
-Der Regierungsrat kann die Tätigkeiten von privaten Ordnungs-, Sicherheits- und Detekteidiensten oder in diesem Bereich gewerbsmässig tätigen
-Privatpersonen einer Bewilligungspflicht unterstellen und für diese spezielle
-Regelungen erlassen.
+Der Regierungsrat kann die Tätigkeit privater Erbringer von Sicherheitsdienstleistungen einer Bewilligungspflicht unterstellen und hierfür besondere zusätzliche Regelungen erlassen. *
 Art. 42
-
-Verbot
-
 1
 
-Das zuständige Departement kann die Tätigkeiten von privaten Ordnungs-,
-Sicherheits- und Detekteidiensten oder in diesem Bereich gewerbsmässig
-tätigen Privatpersonen verbieten bzw. eine erteilte Bewilligung entziehen,
-wenn
-a.
-sie wiederholt gegen die Verhaltenspflichten gemäss Artikel 40 verstossen;
-b.
-sie wegen eines Verbrechens oder Vergehens verurteilt worden sind;
-c.
-die öffentliche Sicherheit und Ordnung dies erfordert;
-d.
-sie Auflagen und Bedingungen der Bewilligung wiederholt verletzt haben.
+Sanktionen *
+
+Die zuständige Verwaltungsbehörde sistiert oder verbietet die Tätigkeit eines privaten Sicherheitsdienstleisters, insbesondere wenn dieser: *
+a. * in schwerwiegender Weise gegen die Pflichten gemäss Artikel 40 verstossen hat;
+b. * wegen eines Verbrechens oder Vergehens im Strafregister verzeichnet
+ist.
+c. * ……
+d. * ……
 2
-Vor dem Entzug der Bewilligung ergeht in der Regel eine Verwarnung.
+Eine Bewilligung wird durch die zuständige Verwaltungsbehörde entzogen,
+insbesondere wenn: *
+a. * die Voraussetzungen für die Erteilung einer Bewilligung nicht mehr gegeben sind;
+b. * gegen die mit einer Bewilligung verbundenen Pflichten verstossen
+wird.
+2a
+In leichteren Fällen kann ein Verweis ausgesprochen werden. *
 3
-Gerichts- und Verwaltungsbehörden melden dem zuständigen Departement den Eintritt von Verbotsgründen.
+Gerichts- und Verwaltungsbehörden melden der zuständigen Verwaltungsbehörde den Eintritt von Verbotsgründen. *
+16
+
+V A/11/1
 Art. 43
 
-Verhältnis zur Kantonspolizei
+Aufsicht *
 
 1
 
-Die privaten Ordnungs-, Sicherheits- und Detekteidienste oder die in diesem Bereich gewerbsmässig tätigen Privatpersonen unterliegen der Aufsicht
-der Kantonspolizei.
+Die privaten Erbringer von Sicherheitsdienstleistungen unterliegen der Aufsicht der Kantonspolizei. Sie kann in Räumlichkeiten des privaten Sicherheitsdienstleisters oder an den Einsatzorten Kontrollen durchführen oder
+durchführen lassen. *
 2
-Sie verfügen über keine hoheitlichen Befugnisse und sind bei gemeinsamen Einsätzen im Rahmen des Zumutbaren zur Zusammenarbeit mit der
-Kantonspolizei verpflichtet.
+…… *
+Art. 43a * Strafbestimmung
+1
+
+Wer in schwerwiegender Weise gegen die Pflichten gemäss Artikel 40 oder
+die mit einer Bewilligung verbundenen Pflichten verstösst, wird mit Busse
+bestraft. Fahrlässigkeit, Versuch und Gehilfenschaft sind strafbar.
 
 10. Rechtsschutz
 Art. 44
@@ -900,12 +921,7 @@ die widerrechtlichen Handlungen zu unterlassen bzw. einzustellen
 oder
 c.
 die Folgen widerrechtlicher Handlungen zu beseitigen seien.
-
-16
-
-V A/11/1
 2
-
 Gegen Verfügungen der Polizei über Rayonverbote, Meldeauflagen und
 den Polizeigewahrsam gemäss Konkordat über Massnahmen gegen Gewalt
 anlässlich von Sportveranstaltungen kann binnen zehn Tagen seit deren Mitteilung schriftlich beim Verwaltungsgericht Beschwerde erhoben werden. *
@@ -915,17 +931,20 @@ Wirkung zu, wenn dadurch der Zweck der Massnahme nicht gefährdet wird
 und wenn das Verwaltungsgericht diese in einem Zwischenentscheid ausdrücklich gewährt. Im Übrigen richten sich das Verfahren und der Rechtsschutz nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege1). *
 
 11. Schlussbestimmungen
-Art. 45
+Art. 45 *
 
-Vollzugsbestimmungen
+1)
 
-1
+……
 
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen
-Verordnungen.
+GS III G/1
+
+17
+
+V A/11/1
 Art. 46
 
-Änderung bisherigen Rechts2)
+Änderung bisherigen Rechts1)
 
 Art. 47
 
@@ -935,17 +954,15 @@ Inkrafttreten
 
 Der Regierungsrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 20083)
+Datum des Inkrafttretens: 1. Mai 20082)
 
 1)
 2)
-3)
 
-GS III G/1
+18
+
 Die Änderungen wurden in den betroffenen Erlassen eingefügt.
 B des RR vom 29. April 2008
-
-17
 
 V A/11/1
 
@@ -1110,7 +1127,320 @@ geändert
 
 SBE XII/4 282
 
-18
+04.05.2014
+
+01.09.2014
+
+Art. 5 Abs. 3
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 5 Abs. 4
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 25
+
+Sachüberschrift geänd.
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 25 Abs. 1
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 25 Abs. 2
+
+eingefügt
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 25a
+
+eingefügt
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Titel 9.
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 40 Abs. 1
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 40 Abs. 1, a.
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 40 Abs. 1, b.
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 40 Abs. 1, c.
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 40 Abs. 1, d.
+
+eingefügt
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 40 Abs. 2
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 41 Abs. 1
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 42
+
+Sachüberschrift geänd.
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 42 Abs. 1
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 42 Abs. 1, a.
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 42 Abs. 1, b.
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 42 Abs. 1, c.
+
+aufgehoben
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 42 Abs. 1, d.
+
+aufgehoben
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 42 Abs. 2
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 42 Abs. 2, a.
+
+eingefügt
+
+SBE 2014 41
+
+19
+
+V A/11/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+04.05.2014
+
+01.09.2014
+
+Art. 42 Abs. 2, b.
+
+eingefügt
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 42 Abs. 2a
+
+eingefügt
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 42 Abs. 3
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 43
+
+Sachüberschrift geänd.
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 43 Abs. 1
+
+geändert
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 43 Abs. 2
+
+aufgehoben
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 43a
+
+eingefügt
+
+SBE 2014 41
+
+04.05.2014
+
+01.09.2014
+
+Art. 45
+
+aufgehoben
+
+SBE 2014 41
+
+20
 
 V A/11/1
 
@@ -1124,6 +1454,26 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 5 Abs. 3
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
+Art. 5 Abs. 4
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
 
 Art. 16 Abs. 4
 
@@ -1195,6 +1545,46 @@ geändert
 
 SBE XII/4 282
 
+Art. 25
+
+04.05.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 41
+
+Art. 25 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
+Art. 25 Abs. 2
+
+04.05.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 41
+
+Art. 25a
+
+04.05.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 41
+
 Art. 26a
 
 06.05.2012
@@ -1245,6 +1635,249 @@ eingefügt
 
 SBE XII/2 96
 
+Titel 9.
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
+Art. 40 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
+Art. 40 Abs. 1, a.
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
+Art. 40 Abs. 1, b.
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
+Art. 40 Abs. 1, c.
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
+Art. 40 Abs. 1, d.
+
+04.05.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 41
+
+Art. 40 Abs. 2
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
+Art. 41 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
+Art. 42
+
+04.05.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 41
+
+Art. 42 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
+Art. 42 Abs. 1, a.
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
+Art. 42 Abs. 1, b.
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
+Art. 42 Abs. 1, c.
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 41
+
+Art. 42 Abs. 1, d.
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 41
+
+Art. 42 Abs. 2
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
+Art. 42 Abs. 2, a.
+
+04.05.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 41
+
+Art. 42 Abs. 2, b.
+
+04.05.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 41
+
+Art. 42 Abs. 2a
+
+04.05.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 41
+
+Art. 42 Abs. 3
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
+21
+
+V A/11/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 43
+
+04.05.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 41
+
+Art. 43 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
+
+Art. 43 Abs. 2
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 41
+
+Art. 43a
+
+04.05.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 41
+
 Art. 44 Abs. 1
 
 04.05.2008
@@ -1275,4 +1908,14 @@ eingefügt
 
 SBE XI/2 143
 
-19
+Art. 45
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 41
+
+22
