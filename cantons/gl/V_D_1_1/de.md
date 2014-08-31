@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V D/1/1"
 title: "Gesetz über die Kantonale Sachversicherung Glarus"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20D/1/1/versions/1351/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20D/1/1/versions/1653/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7587"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Kantonale Sachversicherung Glarus
 
 (Sachversicherungsgesetz, SachVG)
 
-Vom 02.05.2010 (Stand 01.01.2011)
+Vom 02.05.2010 (Stand 01.09.2014)
 
 Die Landsgemeinde,
 
@@ -36,7 +36,7 @@ beschliesst:
 - a. Versicherung von Gebäuden im Monopol gegen Feuer- und Elementarschäden nach den Vorschriften dieses Gesetzes;
 - b. Versicherung von Sachen und nicht vom Monopol erfassten Gebäuden im Wettbewerb gegen Feuer- und Elementarschäden sowie andere Gefahren nach den Vorschriften dieses Gesetzes;
 - c. Führung des Kulturschadenfonds nach den Vorschriften dieses Gesetzes;
-- d. Führung der Fachstelle für Brandschutz und Feuerwehr nach den Vorschriften des Brandschutzgesetzes[^2] sowie Einzug der Brandschutzabgabe;
+- d. \* Führung des Bereichs Prävention (Schadenverhütung) und Intervention (Schadenbekämpfung);
 - e. Förderung und Unterstützung von präventiven Massnahmen gegen Feuer- und Elementarschäden sowie andere Gefahren.
 
 <sup>2</sup> Die Versicherungsbereiche erfüllen ihre Aufgaben jeweils selbsttragend und beachten die anerkannten versicherungstechnischen Grundsätze und Regeln des Risikomanagements; sie betreiben eine der Grösse angepasste Risikopolitik.
@@ -113,11 +113,11 @@ beschliesst:
 
 <sup>1</sup> Die Mitglieder des Verwaltungsrats dürfen nicht als Angestellte, Beauftragte oder Organe eines die Glarnersach in ihrem Kerngeschäft und in ihrem Hauptgeschäftskreis konkurrenzierenden Unternehmens tätig sein.
 
-<sup>2</sup> Nebenberufe, Nebenbeschäftigungen und öffentliche Ämter der Geschäftsleitung richten sich nach Artikel 27 des Personalgesetzes[^3] und unterliegen der Bewilligung des Verwaltungsrates.
+<sup>2</sup> Nebenberufe, Nebenbeschäftigungen und öffentliche Ämter der Geschäftsleitung richten sich nach Artikel 27 des Personalgesetzes[^2] und unterliegen der Bewilligung des Verwaltungsrates.
 
 <sup>3</sup> Bei Interessenkonflikten haben die Mitglieder der Leitungsorgane in den Ausstand zu treten.
 
-<sup>4</sup> Der Verwandtenausschluss im Verwaltungsrat richtet sich nach Artikel 76 Absatz 1 der Kantonsverfassung[^4].
+<sup>4</sup> Der Verwandtenausschluss im Verwaltungsrat richtet sich nach Artikel 76 Absatz 1 der Kantonsverfassung[^3].
 
 ## 2.4. Revision
 
@@ -131,7 +131,7 @@ beschliesst:
 
 ###### Art. 12 Haftung
 
-<sup>1</sup> Die Haftung der Mitglieder der Organe der Glarnersach sowie aller weiterer Angestellten richtet sich nach dem Staatshaftungsgesetz[^5].
+<sup>1</sup> Die Haftung der Mitglieder der Organe der Glarnersach sowie aller weiterer Angestellten richtet sich nach dem Staatshaftungsgesetz[^4].
 
 ###### Art. 13 Personal
 
@@ -139,7 +139,7 @@ beschliesst:
 
 <sup>2</sup> Der Verwaltungsrat kann für Mitarbeitende des Aussendienstes privatrechtliche Anstellungsverhältnisse beschliessen.
 
-<sup>3</sup> Es gelten im Übrigen die Bestimmungen des Personalgesetzes[^6].
+<sup>3</sup> Es gelten im Übrigen die Bestimmungen des Personalgesetzes[^5].
 
 # 4. Aufsicht
 
@@ -364,7 +364,7 @@ beschliesst:
 
 <sup>1</sup> Die rechtskräftigen Prämienrechnungen sind im Betreibungsverfahren vollstreckbaren Gerichtsurteilen gleichgestellt.
 
-<sup>2</sup> Für die Prämien besteht für die Glarnersach ohne Eintrag im Grundbuch ein gesetzliches Pfandrecht mit Vorrang vor allen anderen Pfandrechten nach Massgabe von Artikel 227 Ziffer 1 des Einführungsgesetzes zum Zivilgesetzbuch (EG ZGB)[^7].
+<sup>2</sup> Für die Prämien besteht für die Glarnersach ohne Eintrag im Grundbuch ein gesetzliches Pfandrecht mit Vorrang vor allen anderen Pfandrechten nach Massgabe von Artikel 227 Ziffer 1 des Einführungsgesetzes zum Zivilgesetzbuch (EG ZGB)[^6].
 
 ###### Art. 41 Verjährung der Prämien
 
@@ -574,7 +574,7 @@ beschliesst:
 
 ###### Art. 68 Einsprache
 
-<sup>1</sup> Gegen Verfügungen der Glarnersach, die gestützt auf dieses Gesetz ergehen, kann bei dieser innert 30 Tagen nach Zustellung Einsprache erhoben werden. Diese muss schriftlich erfolgen und einen Antrag mit kurzer Begründung enthalten. Allfällige Beweismittel sind beizulegen oder zu bezeichnen. Im Übrigen richtet sich das Verfahren nach Artikel 82 des Verwaltungsrechtspflegegesetzes[^8].
+<sup>1</sup> Gegen Verfügungen der Glarnersach, die gestützt auf dieses Gesetz ergehen, kann bei dieser innert 30 Tagen nach Zustellung Einsprache erhoben werden. Diese muss schriftlich erfolgen und einen Antrag mit kurzer Begründung enthalten. Allfällige Beweismittel sind beizulegen oder zu bezeichnen. Im Übrigen richtet sich das Verfahren nach Artikel 82 des Verwaltungsrechtspflegegesetzes[^7].
 
 ###### Art. 69 Beschwerde
 
@@ -594,7 +594,7 @@ beschliesst:
 
 ###### Art. 72 Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz vom 7. Mai 1995 über den Brandschutz und die Feuerwehr wie folgt geändert:[^9]
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz vom 7. Mai 1995 über den Brandschutz und die Feuerwehr wie folgt geändert:[^8]
 
 ###### Art. 73 Übergangsbestimmungen
 
@@ -617,19 +617,20 @@ SBE XI/7 441
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 02.05.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XI/7 441 |
+| 04.05.2014 | 01.09.2014 | Art. 2 Abs. 1, d. | geändert | SBE 2014 41 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.2010 | 01.01.2011 | Erstfassung | SBE XI/7 441 |
+| Art. 2 Abs. 1, d. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 
 [^1]: GS I A/1/1
-[^2]: GS V C/1/1
-[^3]: GS II A/6/1
-[^4]: GS I A/1/1
-[^5]: GS II F/2
-[^6]: GS II A/6/1
-[^7]: GS III B/1/1
-[^8]: GS III G/1
-[^9]: Die Änderungen wurden im betroffenen Erlass eingefügt.
+[^2]: GS II A/6/1
+[^3]: GS I A/1/1
+[^4]: GS II F/2
+[^5]: GS II A/6/1
+[^6]: GS III B/1/1
+[^7]: GS III G/1
+[^8]: Die Änderungen wurden im betroffenen Erlass eingefügt.
