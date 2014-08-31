@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.15"
 title: "Statut der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.15/versions/1743/show_as_json"
+version: "2014-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.15/versions/1762/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15231"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Statut<br>der Pädagogischen Hochschule St.Gallen\*
 
-vom 16.08.2007 (Stand 01.09.2013)
+vom 16.08.2007 (Stand 01.09.2014)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 
@@ -262,7 +262,7 @@ als Statut:[^2]
 
 <sup>1</sup> Prüfungen an der Hochschule kann absolvieren, wer immatrikuliert ist.\*
 
-<sup>2</sup> Ergebnisse der Aufnahme-, Zwischen- und Diplomprüfung werden von den die Prüfung durchführenden Dozierenden festgesetzt, von der Prüfungskonferenz erwahrt und vom zuständigen Prorektorat eröffnet.\*
+<sup>2</sup> Ergebnisse der Aufnahme- und Zwischenprüfung werden von den die Prüfung durchführenden Dozierenden festgesetzt, von der Prüfungskonferenz erwahrt und vom zuständigen Prorektorat eröffnet.\*
 
 <sup>3</sup> Disziplinarische Entscheide an schriftlichen Prüfungen trifft das zuständige Prorektorat, an mündlichen Prüfungen die durchführenden Dozierenden.\*
 
@@ -705,6 +705,7 @@ nGS 42–112
 | Art. 28, Abs. 1, a) | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 30, Abs. 1 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 30, Abs. 2 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 30, Abs. 2 | geändert | 2014-065 | 18.06.2014 | 01.09.2014 |
 | Art. 30, Abs. 3 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 31 | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 39 | Artikeltitel geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
@@ -762,6 +763,7 @@ nGS 42–112
 | 19.06.2013 | 01.09.2013 | Art. 56a | aufgehoben | 2013-012 |
 | 19.06.2013 | 01.09.2013 | Art. 58, Abs. 1, a) | geändert | 2013-012 |
 | 19.06.2013 | 01.09.2013 | Art. 72, Abs. 1 | geändert | 2013-012 |
+| 18.06.2014 | 01.09.2014 | Art. 30, Abs. 2 | geändert | 2014-065 |
 
 [^1]: sGS 216.0.
 [^2]: Von der Regierung genehmigt am 18. September 2007; im Amtsblatt veröffentlicht am 1. Oktober 2007, ABl 2007, 2805 ff.; in Vollzug ab 1. September 2007.
