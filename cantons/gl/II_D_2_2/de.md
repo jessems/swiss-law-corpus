@@ -3,17 +3,17 @@ jurisdiction: "GL"
 number: "II D/2/2"
 title: "Verordnung über die Teuerungszulagen für die Rentner und Sparmitglieder der Pensionskasse"
 lang: "de"
-version: "2001-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20D/2/2/versions/844/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20D/2/2/versions/1570/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7585"
 format: "lexwork"
 ---
 
 II D/2/2
 
-Beschluss über die Teuerungszulagen für die Rentner und Sparmitglieder der Pensionskasse
+Verordnung über die Teuerungszulagen für die Rentner und Sparmitglieder der Pensionskasse \*
 
-Vom 14.11.2000 (Stand 01.01.2001)
+Vom 14.11.2000 (Stand 01.09.2014)
 
 (Erlassen vom Regierungsrat am 14. November 2000)
 
@@ -83,9 +83,9 @@ Vom 14.11.2000 (Stand 01.01.2001)
 
 ###### Art. 4
 
-<sup>1</sup> Dieser Beschluss tritt auf den 1. Januar 2001 in Kraft.
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2001 in Kraft. \*
 
-<sup>2</sup> Der entsprechende Beschluss vom 2. Dezember 1996 wird damit aufgehoben.
+<sup>2</sup> Der Beschluss über die Teuerungszulagen für die Rentner und Sparmitglieder der Beamten- und Lehrerversicherungskasse vom 2. Dezember 1996 wird damit aufgehoben. \*
 
 SBE VIII/8 481
 
@@ -94,9 +94,15 @@ SBE VIII/8 481
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 14.11.2000 | 01.01.2001 | Erlass | Erstfassung | SBE VIII/8 481 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 2 | geändert | SBE 2014 23 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.11.2000 | 01.01.2001 | Erstfassung | SBE VIII/8 481 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+| Art. 4 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+| Art. 4 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
