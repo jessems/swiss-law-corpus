@@ -4,8 +4,8 @@ sr: "531.215.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004"
 title: "Verordnung vom 6. Juli 1983 über die Pflichtlagerhaltung von Arzneimitteln"
 lang: "de"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004/20130901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1004_1004_1004-20130901-de-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1004_1004_1004-20140901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,13 @@ Verordnung
 
 531.215.31
 
-vom 6. Juli 1983 (Stand am 1. September 2013)
+vom 6. Juli 1983 (Stand am 1. September 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 27, 52, 55 und 57 des Landesversorgungsgesetzes
 vom 8. Oktober 19822 (LVG),3
 verordnet:
+
 Art. 14
 
 Obligatorische Lagerpflicht
@@ -145,7 +146,7 @@ Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. April 2004
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
-Pflichtlagerhaltung von Arzneimitteln
+Pflichtlagerhaltung von Arzneimitteln. V
 
 531.215.31
 
@@ -211,60 +212,51 @@ Anhang20
 (Art. 1)
 
 Warenliste
-1. Antibiotika
-Zolltarifnummer21 bzw. Code gemäss
-Anatomical Therapeutic Chemical
-Classification System (ATC-Code)22
+1. Antiinfektiva
+ATC-Code21
 
 Warenbezeichnung
 
-ex
+A07A
 
-2309.9089, 9090
+Intestinale Antiinfektiva
 
-Antibiotika und antibiotisch wirkende Zubereitungen
-für die Tierfütterung
+J01
 
-ex
+Antibiotika zur systemischen Anwendung
 
-2933.4900
+J02
 
-antibiotisch wirkende Substanzen
-
-ex
-
-2933.5920, 9910
-
-antibiotisch wirkende Substanzen
-
-ex
-
-2934.9920
-
-antibiotisch wirkende Substanzen
-
-2941.1000/9000
-
-Antibiotika
-
-ex
-
-3003.1000/2000
-
-Antibiotikahaltige und antibiotisch wirkende
-Arzneiwaren, auch für die Veterinärmedizin (rein)
-
-ex
-
-3004.1000/2000
-
-Antibiotikahaltige und antibiotisch wirkende
-Arzneiwaren, auch für die Veterinärmedizin (mit
-anderen Arzneistoffen gemischt)
+Antimykotika zur systemischen Anwendung
 
 J04A
 
 Medikamente zur Behandlung der Tuberkulose
+
+ATCvet-Code22
+
+Warenbezeichnung
+
+QA07A
+
+Intestinale Antiinfektiva
+
+QG51
+
+Antiinfektiva und Antiseptika zum intrauterinen
+Gebrauch
+
+QJ01
+
+Antibakterielle Mittel zum systemischen Gebrauch
+
+QJ51
+
+Antibakterielle Mittel zur intramammären Anwendung
+
+QP51
+
+Antiprotozoika
 
 2. Virostatika
 ATC-Code
@@ -274,6 +266,30 @@ Warenbezeichnung
 J05AH
 
 Neuraminidase-Hemmer
+
+20
+
+21
+
+22
+
+4
+
+Eingefügt durch Ziff. II 3 der V vom 17. Okt. 2001 (AS 2001 3294). Fassung gemäss
+Ziff. I der V des WBF vom 22. Mai 2013 (AS 2013 1633). Bereinigt gemäss Ziff. I der V
+des WBF vom 25. Juni 2014, in Kraft seit 1. Sept. 2014 (AS 2014 2305).
+Der ATC-Code (Anatomical Therapeutic Chemical Classification System) kann auf
+Englisch (offizielle Fassung) auf der Webseite des WHO Collaborating Centre for Drug
+Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no >
+ATC/DDD Index.
+Der ATCvet-Code (Anatomical Therapeutic Chemical Classification system for veterinary
+medicinal products) kann auf Englisch (offizielle Fassung) auf der Webseite des WHO
+Collaborating Centre for Drug Statistics Methodology unter folgender
+Adresse abgerufen werden: www.whocc.no/ATCvet > ATCvet Index.
+
+Pflichtlagerhaltung von Arzneimitteln. V
+
+531.215.31
 
 3. Starke Analgetika und Opiate
 ATC-Code
@@ -288,25 +304,6 @@ N02AA03
 
 Hydromorphon
 
-20
-21
-22
-
-4
-
-Eingefügt durch Ziff. II 3 der V vom 17. Okt. 2001 (AS 2001 3294). Fassung gemäss
-Ziff. I der V des WBF vom 22. Mai 2013, in Kraft seit 1. Sept. 2013 (AS 2013 1633).
-SR 632.10 Anhang
-Das Anatomical Therapeutic Chemical Classification System (ATC-Code)
-kann in der offiziellen englischen Fassung unter folgender Adresse abgerufen werden:
-www.whocc.no > ATC/DDD Index
-
-Pflichtlagerhaltung von Arzneimitteln
-
-ATC-Code
-
-Warenbezeichnung
-
 N02AA04
 
 Nicomorphin
@@ -318,8 +315,6 @@ Oxycodon
 N02AA51
 
 Morphin, Kombinationen
-
-531.215.31
 
 N02AA55
 

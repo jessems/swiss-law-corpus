@@ -4,8 +4,8 @@ sr: "531.215.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004"
 title: "Ordinanza del 6 luglio 1983 concernente la costituzione di scorte obbligatorie di medicamenti"
 lang: "it"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004/20130901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1004_1004_1004-20130901-it-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004/20140901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1004_1004_1004-20140901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,13 @@ obbligatorie di medicamenti1
 
 531.215.31
 
-del 6 luglio 1983 (Stato 1° settembre 2013)
+del 6 luglio 1983 (Stato 1° settembre 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 27, 52, 55 e 57 della legge dell’8 ottobre 19822
 sull’approvvigionamento del Paese (LAP),3
 ordina:
+
 Art. 14
 
 Obbligo di costituire scorte
@@ -50,7 +51,6 @@ merci secondo il capoverso 1.
 4 Sono considerati territorio nazionale svizzero, oltre al territorio nazionale svizzero
 
 in senso stretto, le enclave doganali, ma non i territori extradoganali.
-
 RU 1983 1004
 1
 Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
@@ -139,7 +139,7 @@ Oggi: Helvecura
 Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
 (RU 2004 1361).
 
-Scorte obbligatorie di medicamenti
+Costituzione di scorte obbligatorie di medicamenti. O
 
 Art. 613
 
@@ -218,48 +218,50 @@ Allegato20
 (art. 1)
 
 Elenco delle merci
-1. Antibiotici
+1. Antinfettivi
+Codice ATC21
+
 Designazione della merce
-Voce di tariffa21 o sistema di
-Classificazione Anatomico Terapeutico
-e Chimico (codice ATC22)
 
-ex 2309.9089, 9090
+A07A
 
-antibiotici e preparati con effetti antibiotici
-per l’alimentazione degli animali
+antinfettivi intestinali
 
-ex 2933.4900
+J01
 
-sostanze con effetti antibiotici
+antibiotici per uso sistemico
 
-ex 2933.5920, 9910
+J02
 
-sostanze con effetti antibiotici
-
-ex 2934.9920
-
-sostanze con effetti antibiotici
-
-2941.1000/9000
-
-antibiotici
-
-ex 3003.1000/2000
-
-medicamenti contenenti antibiotici e medicamenti con
-effetti antibiotici, anche per la medicina veterinaria
-(puri)
-
-ex 3004.1000/2000
-
-medicamenti contenenti antibiotici e medicamenti con
-effetti antibiotici, anche per la medicina veterinaria
-(mescolati con altre sostanze medicinali)
+antimicotici per uso sistemico
 
 J04A
 
 medicamenti per il trattamento della tubercolosi
+
+Codice ATCvet22
+
+Designazione della merce
+
+QA07A
+
+antinfettivi intestinali
+
+QG51
+
+antinfettivi e antisettici per uso intrauterino
+
+QJ01
+
+antibatterici per uso sistemico
+
+QJ51
+
+antibatterici per uso intramammario
+
+QP51
+
+antiprotozoari
 
 2. Virostatici
 Codice ATC
@@ -271,18 +273,25 @@ J05AH
 inibitori della neuramidasi
 
 20
+
 21
+
 22
 
 4
 
 Introdotto dal n. II 3 dell’O del 17 ott. 2001 (RU 2001 3294). Nuovo testo giusta il n. I
-dell’O del DEFR del 22 mag. 2013, in vigore dal 1° set. 2013 (RU 2013 1633).
-RS 632.10, allegato
-Il sistema di Classificazione Anatomico Terapeutico e Chimico (codice ATC) può essere
-consultato, nella sua versione inglese, all’indirizzo www.whocc.no > ATC/DDD Index.
+dell’O del DEFR del 22 mag. 2013 (RU 2013 1633). Aggiornato dal n. I dell’O del DEFR
+del 25 giu. 2014, in vigore dal 1° set. 2014 (RU 2014 2305).
+Il codice ATC (Sistema di Classificazione Anatomico Terapeutico e Chimico) può essere
+consultato in inglese (versione ufficiale) sul sito dell’OMS (WHO Collaborating Centre
+for Drug Statistics Methodology), all’indirizzo: www.whocc.no > ATC/DDD Index.
+Il codice ATCvet (Sistema di Classificazione Anatomico Terapeutico e Chimico per
+prodotti di medicina veterinaria) può essere consultato in inglese (versione ufficiale) sul
+sito dell’OMS (WHO Collaborating Centre for Drug Statistics Methodology),
+all’indirizzo: www.whocc.no/ATCvet > ATCvet Index.
 
-Scorte obbligatorie di medicamenti
+Costituzione di scorte obbligatorie di medicamenti. O
 
 531.215.31
 
