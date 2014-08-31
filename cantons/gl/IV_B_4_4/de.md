@@ -1,21 +1,21 @@
 ---
 jurisdiction: "GL"
 number: "IV B/4/4"
-title: "Aufnahmereglement der Kantonsschule"
+title: "Verordnung über die Aufnahme in die Kantonsschule"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/34248/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/34250/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6932"
 format: "pdf"
 ---
 
 IV B/4/4
-Aufnahmereglement der Kantonsschule
-Vom 6. Juni 1995 (Stand 1. August 2013)
+Verordnung über die Aufnahme in die Kantonsschule *
+Vom 6. Juni 1995 (Stand 1. September 2014)
 
 Der Regierungsrat,
 gestützt auf Artikel 8 Absatz 2 der Schulordnung der Kantonsschule1),
-erlässt folgendes Reglement:
+verordnet:
 
 1. Allgemeine Bestimmungen
 Art. 1
@@ -33,13 +33,13 @@ Aufnahmeberechtigung
 
 Anspruch auf Aufnahme in die Kantonsschule haben Schülerinnen und
 Schüler mit Wohnsitz im Kanton Glarus, welche die Aufnahmebedingungen
-gemäss diesem Reglement erfüllen.
+gemäss dieser Verordnung erfüllen. *
 2
 Auswärtige Schülerinnen und Schüler, welche die Aufnahmebedingungen
 erfüllen, können aufgenommen werden, soweit dies die Klassengrössen erlauben. Sind weniger Plätze als auswärtige Bewerberinnen und Bewerber
 vorhanden, erfolgt die Auswahl aufgrund der Eignung.
 3
-Vorbehalten bleiben anderslautende kantonale Vereinbarungen.
+Vorbehalten bleiben anderslautende interkantonale Vereinbarungen. *
 
 2. Aufnahmebedingungen und Aufnahmeverfahren
 2.1. Ordentliche Aufnahme
@@ -228,38 +228,25 @@ Die ordentliche Aufnahme in die 1. und 3. Klasse sowie in die FMS erfolgt
 definitiv.
 
 4. Schlussbestimmungen
-Art. 14
+Art. 14 *
 
-Ausführungsvorschriften
+……
 
-1
+Art. 15 *
 
-Der Kantonsschulrat erlässt die zum Vollzug dieses Reglements notwendigen Vorschriften, insbesondere betreffend die Durchführung der Aufnahmeprüfung.
-Art. 15
+……
 
-Rechtsschutz
-
-1
-
-Gegen Aufnahmeentscheide, gestützt auf dieses Reglement, kann binnen
-zehn Tagen beim Kantonsschulrat Beschwerde erhoben werden.
-2
-Im Übrigen richtet sich der Rechtsschutz nach der Schulordnung und dem
-Verwaltungsrechtspflegegesetz 1).
 Art. 16
-1
 
 Inkrafttreten; Aufhebung bisherigen Rechts
 
-Das vorliegende Reglement tritt am 1. August 1995 in Kraft. Es ersetzt alle
-bisher gültigen Vorschriften, insbesondere das Aufnahmereglement der
-Kantonsschule vom 21. November 1989.
+1
 
-1)
+Die vorliegende Verordung tritt am 1. August 1995 in Kraft. Sie ersetzt alle
+bisher gültigen Vorschriften, insbesondere das Aufnahmereglement der
+Kantonsschule vom 21. November 1989. *
 
 4
-
-GS III G/1
 
 IV B/4/4
 
@@ -544,6 +531,66 @@ aufgehoben
 
 SBE 2013 30
 
+03.07.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 55
+
+03.07.2014
+
+01.09.2014
+
+Art. 2 Abs. 1
+
+geändert
+
+SBE 2014 55
+
+03.07.2014
+
+01.09.2014
+
+Art. 2 Abs. 3
+
+geändert
+
+SBE 2014 55
+
+03.07.2014
+
+01.09.2014
+
+Art. 14
+
+aufgehoben
+
+SBE 2014 55
+
+03.07.2014
+
+01.09.2014
+
+Art. 15
+
+aufgehoben
+
+SBE 2014 55
+
+03.07.2014
+
+01.09.2014
+
+Art. 16 Abs. 1
+
+geändert
+
+SBE 2014 55
+
 5
 
 IV B/4/4
@@ -558,6 +605,36 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Erlasstitel
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 55
+
+Art. 2 Abs. 1
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 55
+
+Art. 2 Abs. 3
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 55
 
 Art. 3 Abs. 1
 
@@ -828,5 +905,35 @@ Art. 13
 totalrevidiert
 
 SBE IX/2 133
+
+Art. 14
+
+03.07.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 55
+
+Art. 15
+
+03.07.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 55
+
+Art. 16 Abs. 1
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 55
 
 6
