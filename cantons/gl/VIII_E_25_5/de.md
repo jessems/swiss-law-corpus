@@ -1,33 +1,37 @@
 ---
 jurisdiction: "GL"
 number: "VIII E/25/5"
-title: "Reglement über die Beitragsleistungen aus dem Fonds für Psychischkranke"
+title: "Verordnung über die Beiträge aus dem Fonds für psychisch Kranke"
 lang: "de"
-version: "2011-08-09"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/25/5/versions/627/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/25/5/versions/1527/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7486"
 format: "lexwork"
 ---
 
 VIII E/25/5
 
-Reglement über die Beitragsleistungen aus dem Fonds für Psychischkranke
+Verordnung über die Beiträge aus dem Fonds für psychisch Kranke \*
 
-Vom 08.06.1999 (Stand 09.08.2011)
+Vom 08.06.1999 (Stand 01.09.2014)
 
-(Erlassen vom Regierungsrat am 8. Juni 1999)
+Der Regierungsrat,
+
+gestützt auf Artikel 99 Absatz 1 Buchstabe b der Kantonsverfassung[^1], \*
+
+verordnet:
 
 ###### Art. 1 Grundlage
 
-<sup>1</sup> Aus dem bestehenden Irrenhausfonds ist durch Beschluss der Landsgemeinde 1957 ein Betrag von 2,5 Millionen Franken ausgeschieden und als Fonds für Psychischkranke unter besondere Verwaltung gestellt worden.
+<sup>1</sup> Aus dem damaligen Irrenhausfonds ist durch Beschluss der Landsgemeinde 1957 ein Betrag von 2,5 Millionen Franken ausgeschieden und als Fonds für psychisch Kranke unter besondere Verwaltung gestellt worden. \*
 
 ###### Art. 2 Geltungsbereich
 
-<sup>1</sup> Dieses Reglement legt die Voraussetzungen und das Verfahren zur Geltendmachung von Beiträgen für zu Hause gepflegte und in Tagesstrukturen betreute Psychischkranke, Bildungsunfähige und Epileptiker fest. \*
+<sup>1</sup> Diese Verordnung legt die Voraussetzungen und das Antragsverfahren für Beiträge des Fonds fest. \*
 
 ###### Art. 3 Zweck
 
-<sup>1</sup> Der Fonds fördert die Pflege von Psychischkranken, Bildungsunfähigen und Epileptikern zu Hause sowie die Teilnahme der Betreuten an Angeboten mit Tagesstrukturen. \*
+<sup>1</sup> Der Fonds fördert die Pflege von psychisch Kranken, Bildungsunfähigen, Epileptikern und Epileptikerinnnen zu Hause sowie deren Teilnahme an Angeboten vonTagesstrukturen. \*
 
 <sup>2</sup> Der Fonds gewährt Beiträge für die Pflege zu Hause, für Aufwendungen im Zusammenhang mit dem Besuch der Tagesstruktur, für Entlastungs- und Ferienaufenthalte und für ambulante Unterstützungen. \*
 
@@ -39,7 +43,7 @@ Vom 08.06.1999 (Stand 09.08.2011)
 
 ###### Art. 5 Leistungen
 
-<sup>1</sup> Ein jährlich festzulegender Betrag, der sich nach dem zur Verfügung stehenden Zinsertrag des Fonds richtet, kann den Psychischkranken, Bildungsunfähigen oder Epileptikern, die zu Hause gepflegt werden, oder den Betreuenden sowie Psychischkranken, Bildungsunfähigen oder Epileptikern für ihre Auslagen im Zusammenhang mit dem Besuch einer Tagesstruktur ausgerichtet werden. \*
+<sup>1</sup> Den gemäss Artikel 3 zu unterstützenden Personen kann ein jährlich festzulegender Betrag, der sich nach dem zur Verfügung stehenden Zinsertrag richtet, ausgerichtet werden. \*
 
 ###### Art. 6 Gesuche
 
@@ -47,7 +51,7 @@ Vom 08.06.1999 (Stand 09.08.2011)
 
 <sup>2</sup> Es werden nur vollständig und wahrheitsgetreu ausgefüllte Gesuche bearbeitet.
 
-<sup>3</sup> Die Aufforderung für die Einreichung der Gesuche erfolgt jeweils Ende November im Amtsblatt des Kantons Glarus. \*
+<sup>3</sup> Die Aufforderung für die Einreichung der Gesuche erfolgt jeweils Ende November im Amtsblatt. \*
 
 <sup>4</sup> Die Auszahlungen erfolgen jeweils anfangs Jahr, rückwirkend für das abgelaufene Jahr. \*
 
@@ -61,7 +65,7 @@ Vom 08.06.1999 (Stand 09.08.2011)
 
 ###### Art. 8 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt sofort in Kraft.
+<sup>1</sup> Diese Verordnung tritt sofort in Kraft. \*
 
 SBE VII/3 130
 
@@ -82,21 +86,39 @@ SBE VII/3 130
 | 09.08.2011 | 09.08.2011 | Art. 7 Abs. 1 | geändert | SBE XII/3 165 |
 | 09.08.2011 | 09.08.2011 | Art. 7 Abs. 2 | geändert | SBE XII/3 165 |
 | 09.08.2011 | 09.08.2011 | Art. 7 Abs. 3 | aufgehoben | SBE XII/3 165 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 1 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 2 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 3 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 6 Abs. 3 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 8 Abs. 1 | geändert | SBE 2014 26 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.06.1999 | 08.06.1999 | Erstfassung | SBE VII/3 130 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Ingress | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 1 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 2 Abs. 1 | 09.08.2011 | 09.08.2011 | geändert | SBE XII/3 165 |
+| Art. 2 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 3 Abs. 1 | 09.08.2011 | 09.08.2011 | geändert | SBE XII/3 165 |
+| Art. 3 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 3 Abs. 2 | 09.08.2011 | 09.08.2011 | geändert | SBE XII/3 165 |
 | Art. 3 Abs. 3 | 09.08.2011 | 09.08.2011 | aufgehoben | SBE XII/3 165 |
 | Art. 5 Abs. 1 | 09.08.2011 | 09.08.2011 | geändert | SBE XII/3 165 |
+| Art. 5 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 6 Abs. 1 | 09.08.2011 | 09.08.2011 | geändert | SBE XII/3 165 |
 | Art. 6 Abs. 3 | 09.08.2011 | 09.08.2011 | geändert | SBE XII/3 165 |
+| Art. 6 Abs. 3 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 6 Abs. 4 | 09.08.2011 | 09.08.2011 | geändert | SBE XII/3 165 |
 | Art. 7 | 09.08.2011 | 09.08.2011 | Sachüberschrift geänd. | SBE XII/3 165 |
 | Art. 7 Abs. 1 | 09.08.2011 | 09.08.2011 | geändert | SBE XII/3 165 |
 | Art. 7 Abs. 2 | 09.08.2011 | 09.08.2011 | geändert | SBE XII/3 165 |
 | Art. 7 Abs. 3 | 09.08.2011 | 09.08.2011 | aufgehoben | SBE XII/3 165 |
+| Art. 8 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+
+[^1]: GS I A/1/1
