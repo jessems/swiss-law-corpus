@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I E/1/2"
 title: "Verordnung zum kantonalen Gleichstellungsgesetz"
 lang: "de"
-version: "2014-06-25"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20E/1/2/versions/1666/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20E/1/2/versions/1667/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6945"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ I E/1/2
 
 Verordnung zum kantonalen Gleichstellungsgesetz
 
-Vom 26.06.1996 (Stand 25.06.2014)
+Vom 26.06.1996 (Stand 01.09.2014)
 
 Der Landrat,
 
@@ -23,7 +23,7 @@ verordnet:
 
 # 1. Gleichstellungskommission
 
-###### Art. 1 Aufgaben
+###### Art. 1 Beratungstätigkeit; Berichterstattung \*
 
 <sup>1</sup> Im Rahmen ihrer beratenden Tätigkeit obliegen der Gleichstellungskommission namentlich:
 
@@ -31,7 +31,7 @@ verordnet:
 - b. die Unterbreitung von Vorschlägen für die angemessene Frauenvertretung in ausserparlamentarischen, verwaltungsexternen Kommissionen sowie
 - c. die selbstständige Ausarbeitung von Vorschlägen zur tatsächlichen Gleichstellung von Frau und Mann.
 
-<sup>2</sup> Vorbehalten bleiben spezielle Aufgaben gemäss Artikel 3 Absatz 2 des Gesetzes.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Gleichstellungskommission erstattet dem Landrat jeweils auf das Ende einer Amtsperiode Bericht über ihre Tätigkeit.
 
@@ -51,9 +51,9 @@ verordnet:
 
 ###### Art. 4 Entschädigung; Budget
 
-<sup>1</sup> Die Entschädigung der Gleichstellungskommission richtet sich nach dem Beschluss über die Taggelder und Reiseentschädigungen für Behörden und Kommissionsmitglieder[^2].
+<sup>1</sup> Die Entschädigung der Gleichstellungskommission richtet sich nach der Lohnverordnung. \*
 
-<sup>2</sup> Die Gleichstellungskommission kann bei besonders aufwändigen Vorhaben spezielle Entschädigungen beantragen. Darüber entscheidet der Regierungsrat im Rahmen seiner verfassungsmässigen Ausgabenkompetenz.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Gleichstellungskommission unterbreitet dem Regierungsrat aufgrund jährlicher Tätigkeitsprogramme rechtzeitig ein Jahresbudget für die voraussichtlichen Entschädigungskosten.
 
@@ -71,11 +71,11 @@ verordnet:
 
 ###### Art. 7 Entschädigung
 
-<sup>1</sup> Die Entschädigung der Schlichtungsstelle richtet sich nach dem Beschluss über die Taggelder und Reiseentschädigungen für Behörden- und Kommissionsmitglieder.
+<sup>1</sup> Die Entschädigung der Schlichtungsstelle richtet sich nach der Lohnverordnung. \*
 
 # 3. Schlussbestimmungen
 
-###### Art. 8 Änderung bisherigen Rechts[^3]
+###### Art. 8 Änderung bisherigen Rechts[^2]
 
 ###### Art. 9 Inkrafttreten
 
@@ -90,15 +90,24 @@ SBE VI/3 290
 | 26.06.1996 | 01.07.1996 | Erlass | Erstfassung | SBE VI/3 290 |
 | 28.09.2005 | 28.09.2005 | Art. 5 Abs. 1 | geändert | SBE IX/5 257 |
 | 25.06.2014 | 25.06.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 46 |
+| 25.06.2014 | 01.09.2014 | Art. 1 | Sachüberschrift geänd. | SBE 2014 47 |
+| 25.06.2014 | 01.09.2014 | Art. 1 Abs. 2 | aufgehoben | SBE 2014 47 |
+| 25.06.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 47 |
+| 25.06.2014 | 01.09.2014 | Art. 4 Abs. 2 | aufgehoben | SBE 2014 47 |
+| 25.06.2014 | 01.09.2014 | Art. 7 Abs. 1 | geändert | SBE 2014 47 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.06.1996 | 01.07.1996 | Erstfassung | SBE VI/3 290 |
+| Art. 1 | 25.06.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 47 |
+| Art. 1 Abs. 2 | 25.06.2014 | 01.09.2014 | aufgehoben | SBE 2014 47 |
+| Art. 4 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 47 |
+| Art. 4 Abs. 2 | 25.06.2014 | 01.09.2014 | aufgehoben | SBE 2014 47 |
 | Art. 5 Abs. 1 | 28.09.2005 | 28.09.2005 | geändert | SBE IX/5 257 |
 | Art. 5 Abs. 1 | 25.06.2014 | 25.06.2014 | geändert | SBE 2014 46 |
+| Art. 7 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 47 |
 
 [^1]: GS I E/1/1
-[^2]: GS II C/1/2 (nun Vollzugsverordnung zur Lohnverordnung)
-[^3]: Die Änderungen wurden im betroffenen Erlass eingefügt.
+[^2]: Die Änderungen wurden im betroffenen Erlass eingefügt.
