@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/77968/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/77971/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. August 2014)
+vom 25. Oktober 2004 (Stand 1. September 2014)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -5995,7 +5995,7 @@ Bestehen der Polizeischule.
 a) 4 Dienstjahre;
 b) gute Qualifikationen;
 c) Bestehen eines Weiterbildungskurses I;
-d) 4 bestandene Fitnesstests.
+d) 3 bestandene Fitnesstests.2)
 - Korporal
 a) 5 Dienstjahre als Gefreiter;
 b) gute Qualifikationen;
@@ -6029,10 +6029,14 @@ Auflagen und Bedingungen werden in der Kommandierung festgelegt.
 1
 
 )
+)
+
+2
 
 90
 
 Abschnitt d mit §§ 292bis-292quater eingefügt am 26. September 2006.
+§ 292bis Buchstabe d Fassung vom 12. August 2014.
 
 126.3
 3
@@ -8834,3 +8838,4 @@ Bst. d);
 - 29. Oktober 2013 am 1. Januar 2014;
 - 22. April 2014 am 1. August 2013;
 - 12. August 2014 am 1. August 2014.
+- 12. August 2014 am 1. September 2014.
