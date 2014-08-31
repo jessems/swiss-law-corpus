@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX B/24/1"
 title: "Einführungsgesetz zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/24/1/versions/1300/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/24/1/versions/1657/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6868"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz betreffend die Lotterien und die gewerbsmäs
 
 (Kantonales Lotteriegesetz, KLG)
 
-Vom 06.05.2012 (Stand 01.01.2014)
+Vom 06.05.2012 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2012)
 
@@ -222,7 +222,7 @@ Vom 06.05.2012 (Stand 01.01.2014)
 
 ###### Art. 28 Sportfonds
 
-<sup>1</sup> Der Sportfonds wird von der Kommission Jugend und Sport betreut; diese stellt dem Regierungsrat Antrag über die Verwendung der Fondsmittel.
+<sup>1</sup> Der Sportfonds wird von der Sportkommission betreut; diese stellt dem Regierungsrat Antrag über die Verwendung der Fondsmittel. \*
 
 <sup>2</sup> Er wird verwendet für sportliche Zwecke, insbesondere:
 
@@ -232,7 +232,7 @@ Vom 06.05.2012 (Stand 01.01.2014)
 - d. Veranstaltungen und Wettkämpfe;
 - e. besondere Massnahmen zur Förderung des Sports.
 
-<sup>3</sup> Für das Verfahren der Beitragsgewährung und die Beitragsverwendung kommen die Bestimmungen im Gesetz über die Förderung von Turnen und Sport zur Anwendung.
+<sup>3</sup> Für das Verfahren der Beitragsgewährung und die Beitragsverwendung kommen die Bestimmungen im Gesetz über die Förderung von Turnen und Sport ergänzend zur Anwendung. \*
 
 ###### Art. 29 Sozialfonds
 
@@ -305,12 +305,16 @@ SBE XII/4 259
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 06.05.2012 | 01.01.2014 | Erlass | Erstfassung | SBE XII/4 259 |
+| 04.05.2014 | 01.09.2014 | Art. 28 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 28 Abs. 3 | geändert | SBE 2014 41 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.05.2012 | 01.01.2014 | Erstfassung | SBE XII/4 259 |
+| Art. 28 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 28 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 
 [^1]: Die Änderung wurde im betroffenen Erlass eingefügt.
 [^2]: B RR 3. Dezember 2013
