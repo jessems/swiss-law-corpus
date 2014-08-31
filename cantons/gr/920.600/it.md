@@ -1,336 +1,190 @@
 ---
 jurisdiction: "GR"
 number: "920.600"
-title: "Ausführungsbestimmungen betreffend forstliche Planung"
+title: "Verordnung über die forstliche Planung"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/39932/it"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/263468/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7765"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-920.600
-
-Disposizioni di attuazione concernenti la
-pianificazione forestale
-emanate dal Governo il 16 aprile 1996
-ai sensi dell'art. 20 della legge federale sulle foreste (Lfo), 1) art. 18 della
-relativa ordinanza sulle foreste (Ofo), 2) art. 25-28 della legge cantonale
-forestale (LCFo) 3) e dell'art. 21 della relativa ordinanza d'esecuzione della
-legge cantonale forestale (OCFo) 4)
-
-I.
-
-Disposizioni generali
-
-Art. 1
-Le norme pianificatorie disciplinano le procedure e i contenuti della piani- Oggetto
-ficazione nonché le competenze nel processo pianificatorio.
-
-II.
-
-Piano di sviluppo del bosco
-
-Art. 2
-Il piano di sviluppo del bosco disciplina a titolo di copertura planimetrica Scopo
-totale e extraziendale gli aspetti d'interesse pubblico della gestione del
-bosco, assicurando lo sfruttamento opportuno del bosco.
-Art. 3
-Il piano di sviluppo del bosco è diretto dal Servizio forestale cantonale e Gestione
-allestito unitamente ai comuni.
-Art.
-
-4 5)
-
-1) RS 921.0
-2) RS 921.01
-3) CSC 920.100
-4) CSC 920.110
-5) Abrogazione giusta DG del 27 ott. 1998
-
-1.1.2011
-
-1
-
-920.600
-
-DA della legge forestale: pianificazione forestale
-
-Informazione
-
-Art. 5 1)
-I proprietari del bosco e l'opinione pubblica devono essere informati ad
-opera dell'Ufficio forestale circa l'inizio della pianificazione, gli obiettivi
-della pianificazione e il suo decorso.
-
-Basi
-
-Diritti pubblici
-
-Allestimento del
-piano
-
-Art. 6
-1
-Devono in particolar modo essere rilevate le seguenti basi:
-a) le basi naturali, in primo luogo le condizioni di ubicazione e lo stato
-del bosco;
-b) le basi legali, segnatamente le condizioni di proprietà nonché le
-pianificazioni e gli inventari approvati e passati in giudicato.
-2 2)
-L'Ufficio forestale disciplina il rilevamento, l'amministrazione,
-l'utilizzazione e l'aggiornamento delle basi necessarie.
-Art. 7
-Vanno segnatamente rilevati i seguenti diritti:
-a) protezione da pericoli naturali;
-b) produzione e approvvigionamento di legno;
-c) protezione della natura e del paesaggio, in particolar modo di riserve
-boschive;
-d) riposo e turismo;
-e) agricoltura;
-f) selvaggina e caccia.
-Art. 8
-1 3)
-Il Servizio forestale cantonale elabora, includendo i comuni interessati,
-i proprietari di bosco e l'opinione pubblica, un disegno degli oneri. Questo
-è composto da una parte inerente alle basi e una relativa al piano. Il contenuto e la strutturazione si basano, per quanto ragionevole, sul modello del
-piano di sviluppo del bosco dell'Ufficio forestale.
-2
-La parte inerente al piano comprende:
-a) gli obiettivi a lungo termine (funzioni del bosco);
-b) i provvedimenti generali di tipo selvicolturale, tecnico e infrastrutturale;
-c) il fabbisogno inerente alla coordinazione;
-d) i conflitti aperti;
-e) le direttive di controllo;
-1) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4305; entrato in vigore il
-
-1° gen. 2007
-2) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4305; entrato in vigore il
-
-1° gen. 2007
-3) Testo giusta giusta DG del 12 set. 2000
-
-2
-
-1.1.2011
-
-DA della legge forestale: pianificazione forestale
-f)
-
-920.600
-
-le determinazioni.
-
-Art. 9
-1 1)
-Il piano di sviluppo del bosco (parte di piano) viene esposto pubblica- Esposizione
-mente durante 30 giorni presso l'Ufficio forestale e i comuni interessati.
-2 2)
-Durante l'esposizione possono essere inoltrate obiezioni e proposte all'Ufficio forestale. I comuni interessati decidono in merito a tali istanze.
-Art. 10
-La parte di piano del piano di sviluppo del bosco viene sottoposta ai co- Approvazione
-muni interessati per la deliberazione. Entra in vigore con l'approvazione
-da parte del Governo.
-Art. 11 3)
-1 4)
-L'Ufficio forestale è competente dei controlli inerenti all'attuazione e Controllo,
-rielaborazione
-alle prestazioni.
-2 5)
-Su richiesta dei comuni interessati e dell'ufficio forestale di circondario
-all'indirizzo dell'Ufficio forestale, il piano può essere controllato e, se
-necessario, rielaborato.
-3
-A modifiche di poco conto, quali adeguamenti a pianificazioni ed inventari approvati e cresciuti in giudicato, provvede l'Ufficio forestale dopo
-aver sentito i comuni interessati.
-
-III.
-
-Piano d'intervento
-
-Art. 12
-Il piano aziendale forestale serve alla gestione aziendale e garantisce la Scopo
-trasposizione in pratica del piano di sviluppo del bosco.
-
-1) Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge
-
-sulla giustizia amministrativa; AGS 2006, FUC 2006_5035; entrato in vigore il
-1° gen. 2007
-2) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4305; entrato in vigore il
-1° gen. 2007
-3) Testo giusta DG del 12 set. 2000
-4) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4305 risp. giusta ordinanza
-sull'adeguamento di ordinanze governative alla legge sulla giustizia
-amministrativa; entrato in vigore il 1° gen. 2007
-5) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4305; entrato in vigore il
-1° gen. 2007
-1.1.2011
-
-3
-
-920.600
-
-Onere,
-esecuzione
-
-DA della legge forestale: pianificazione forestale
-
-Art. 13
-1
-La pianificazione aziendale è compito del proprietario del bosco. Il Servizio forestale cantonale accompagna l'elaborazione.
-2
-Deve essere elaborato un piano di gestione da tutti i proprietari di bosco
-la cui superficie boschiva compatta supera i 40 ettari e per tutti i boschi
-con particolare funzione protettiva.
-3 1)
-Più proprietari di bosco possono elaborare un piano aziendale comune.
-In seguito alla consultazione dei proprietari del bosco l'Ufficio forestale
-decide circa l'ammissibilità del piano aziendale comune.
-Art.
-
-Introduzione
-della procedura
-
-Basi
-
-14 2)
-
-Art. 15
-1
-L'ufficio forestale di circondario informa i proprietari di boschi circa la
-necessità di una pianificazione aziendale nonché i loro diritti e oneri ad
-essa connessa.
-2 3)
-Il proprietario di bosco stabilisce i dettagli del decorso della pianificazione unitamente all'ufficio forestale di circondario e decide se chiamare a
-consulto un ufficio di pianificazione. L'Ufficio forestale deve essere
-informato circa il procedimento della pianificazione.
-Art. 16
-1
-Costituiscono la base della pianificazione aziendale:
-a) il piano di sviluppo del bosco;
-b) la superficie boschiva e la suddivisione del bosco in classi economiche;
-c) la considerazione della condizione e dello sviluppo del bosco a seconda degli effettivi;
-d) i risultati del controllo dell'esecuzione e dell'esito;
-e) le osservazioni sulla continuità da parte del forestale di circondario;
-f) lo stato dell'infrastruttura aziendale.
-2 4)
-L'Ufficio forestale disciplina i dettagli relativi alla raccolta delle basi.
-
-1) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4305; entrato in vigore il
-
-1° gen. 2007
-2) Abrogazione giusta DG del 27 ott. 1998
-3) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4306; entrato in vigore il
-
-1° gen. 2007
-4) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4306; entrato in vigore il
-
-1° gen. 2007
-
-4
-
-1.1.2011
-
-DA della legge forestale: pianificazione forestale
-
-920.600
-
-Art. 17
-1 1)
-Il proprietario del bosco è competente dell'allestimento del piano. Per Allestimento del
-quanto ciò sia ragionevole, il contenuto e la struttura si basano sul piano piano
-aziendale modello dell'Ufficio forestale.
-2
-Il piano aziendale è composto almeno da:
-a) l'analisi inerente allo stato e allo sviluppo del bosco;
-b) gli obiettivi aziendali conformi alle disposizioni del piano di sviluppo
-del bosco;
-c) una pianificazione selvicolturale, una pianificazione sulle prestazioni
-e sullo sfruttamento del legno. In esse sono stabilite le misure necessarie ed adeguate per l'adempimento degli obiettivi nonché determinata l'urgenza;
-d) le direttive sul controllo.
-Art. 18
-Il piano aziendale deve essere:
-a) 2)sottoposto all'Ufficio forestale per l'esame preliminare;
-b) deciso da parte del proprietario del bosco;
-c) 3)approvato dall'Ufficio forestale.
-
-Esame,
-approvazione
-
-Art. 19
-1
-Revisione
-Il piano aziendale deve essere rivisto:
-a) una volta scaduto il periodo di pianificazione, al più tardi dopo 20
-anni;
-b) se si verificano importanti cambiamenti;
-c) 4)se l'interesse pubblico lo richiede e l'Ufficio forestale lo dispone.
-2
-Il proprietario del bosco decide d'intesa con il forestale di circondario
-circa il genere e le dimensioni della revisione.
-Art. 20 5)
-Per ogni piano aziendale deve essere redatto annualmente un rapporto. Controllo
-L'Ufficio forestale ne stabilisce la forma, il contenuto e le dimensioni.
-
-1) Testo giusta DG del 12 set. 2000
-2) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4306; entrato in vigore il
-
-1° gen. 2007
-3) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4306; entrato in vigore il
-
-1° gen. 2007
-4) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4306; entrato in vigore il
-
-1° gen. 2007
-5) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4306; entrato in vigore il
-
-1° gen. 2007
-1.1.2011
-
-5
-
-920.600
-
-Finanziamento
-
-DA della legge forestale: pianificazione forestale
-
-Art. 21
-1
-I sussidi finanziari a favore della pianificazione aziendale si regolano
-sulla base della legge forestale. Le prestazioni del forestale di circondario
-che vanno oltre la consulenza vengono messe in conto.
-2 1)
-Le domande per sussidi finanziari da parte della Confederazione e del
-Cantone devono essere indirizzati all'Ufficio forestale prima dell'inizio dei
-lavori.
-
-IV.
-Istruzione
-
-Art. 22 2)
-L'Ufficio forestale emana rispettive istruzioni per le presenti prescrizioni
-sulla pianificazione.
-
-V.
-Entrata in vigore
-
-Istruzioni
-
-Disposizioni finali
-
-Art. 23
-Le presenti prescrizioni sulla Panificazione entrano in vigore con l'approvazione da parte del Governo 3) al momento in cui l'istruzione del 19 giugno 1978 4) viene abrogata.
-
-1) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4306; entrato in vigore il
-
-1° gen. 2007
-2) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4306; entrato in vigore il
-
-1° gen. 2007
-3) Approvate dal DFI il 5 febbraio 1996. Pubblicate sul FUC del 3 maggio 1996
-4) RC 1979, 593
-
-6
-
-1.1.2011
+Ordinanza sulla pianificazione forestale (OPiF)
+
+del 13 maggio 2014 (stato 1 settembre 2014)
+
+emanata dal Governo il 13 maggio 2014
+
+visto l'art. 36 cpv. 3 della legge cantonale sulle foreste[^1]
+
+# 1. Piano di sviluppo forestale
+
+###### Art. 1 Scopo
+
+<sup>1</sup> Il piano di sviluppo forestale disciplina la gestione della foresta in modo sovraziendale e valido per tutto il territorio.
+
+###### Art. 2 Svolgimento della pianificazione
+
+<sup>1</sup> Il piano di sviluppo forestale viene allestito sotto la direzione dell'Ufficio.
+
+<sup>2</sup> I comuni e la popolazione possono partecipare alla pianificazione. Prima dell'inizio della pianificazione, vengono informati dall'Ufficio in merito agli obiettivi e allo svolgimento della pianificazione.
+
+###### Art. 3 Basi di pianificazione
+
+<sup>1</sup> Per la pianificazione sono determinanti in particolare le seguenti basi:
+
+- a) le condizioni locali e lo stato della foresta;
+- b) i rapporti di proprietà e di utilizzazione;
+- c) le pianificazioni direttrici e le pianificazioni delle utilizzazioni approvate e passate in giudicato;
+- d) gli inventari federali e l'inventario cantonale dei biotopi protetti;
+- e) le pianificazioni approvate in materia di diritto sulla protezione delle acque nel settore delle infrastrutture forestali previste.
+
+###### Art. 4 Contenuto della pianificazione
+
+<sup>1</sup> Nel quadro della pianificazione vanno considerati in particolare i seguenti interessi:
+
+- a) protezione dai pericoli naturali;
+- b) produzione di legname e approvvigionamento di legname;
+- c) protezione della natura e del paesaggio, in modo particolare di riserve forestali e di associazioni forestali rare;
+- d) svago e turismo;
+- e) agricoltura;
+- f) habitat per la selvaggina;
+- g) infrastruttura.
+
+###### Art. 5 Progetto di pianificazione per l'esposizione pubblica
+
+<sup>1</sup> Il servizio forestale cantonale, coinvolgendo i servizi cantonali, i comuni e la popolazione che ne sono interessati, elabora il progetto di pianificazione per l'esposizione pubblica. Quest'ultimo comprende:
+
+- a) gli obiettivi a lungo termine (funzioni della foresta);
+- b) le misure selvicolturali e infrastrutturali generali;
+- c) la necessità di coordinamento;
+- d) le direttive di controllo;
+- e) le disposizioni vincolanti.
+
+###### Art. 6 Esposizione pubblica e approvazione
+
+<sup>1</sup> La pubblicazione e l'esposizione pubblica del piano, la partecipazione della popolazione, la decisione dei comuni, nonché l'approvazione del piano da parte del Governo si conformano all'articolo 37 capoverso 3 e all'articolo 38 della legge cantonale sulle foreste del'11 giugno 2012.
+
+<sup>2</sup> Le proposte e le obiezioni nel quadro dell'esposizione pubblica vanno inviate all'Ufficio.
+
+###### Art. 7 Controllo
+
+<sup>1</sup> Il controllo dell'esecuzione e dei risultati compete all'Ufficio.
+
+###### Art. 8 Rielaborazione
+
+<sup>1</sup> Le richieste di rielaborazione del piano di sviluppo forestale vanno indirizzate all'Ufficio. Esso esamina la richiesta e, se del caso, avvia la procedura per la rielaborazione del piano.
+
+<sup>2</sup> L'Ufficio può provvedere a modifiche di poco conto. Va previamente sentito il comune interessato.
+
+# 2. Piano di gestione
+
+###### Art. 9 Scopo
+
+<sup>1</sup> Il piano di gestione disciplina la gestione forestale attraverso le aziende forestali e garantisce l'attuazione del piano di sviluppo forestale.
+
+###### Art. 10 Competenza
+
+<sup>1</sup> La pianificazione della gestione è compito dei proprietari di foreste. L'Ufficio li sostiene nell'elaborazione del piano.
+
+<sup>2</sup> Con il consenso dell'Ufficio, più proprietari di foreste possono elaborare un piano di gestione comune.
+
+<sup>3</sup> Per le foreste di protezione non assoggettate all'obbligo di disporre di un piano di gestione, la direzione dell'ufficio forestale di circolo elabora una pianificazione selvicolturale in collaborazione con l'Ufficio.
+
+###### Art. 11 Svolgimento della pianificazione
+
+<sup>1</sup> Lo svolgimento della pianificazione viene stabilito dal proprietario di foreste, dalla direzione della gestione e dall'Ufficio. Vi rientrano in particolare:
+
+- a) la determinazione delle superfici forestali che devono essere considerate nella ripresa aerea e sul campo o solo nella ripresa aerea;
+- b) la collaborazione della direzione della gestione nella pianificazione;
+- c) l'elaborazione del preventivo;
+- d) lo scadenzario.
+
+<sup>2</sup> L'Ufficio deve essere informato annualmente sui progressi della pianificazione.
+
+###### Art. 12 Basi
+
+<sup>1</sup> Le basi per la pianificazione della gestione sono:
+
+- a) il piano di sviluppo forestale;
+- b) la superficie forestale e la suddivisione della foresta in classi economiche;
+- c) la considerazione dello stato e dello sviluppo della foresta a seconda dei popolamenti;
+- d) lo stato dell'infrastruttura di gestione.
+- e) l'esito del controllo dell'esecuzione e dei risultati.
+
+<sup>2</sup> L'Ufficio disciplina gli ulteriori dettagli dell'acquisizione delle basi.
+
+###### Art. 13 Elaborazione del piano
+
+<sup>1</sup> I proprietari di foreste sono competenti e responsabili per l'elaborazione del piano.
+
+<sup>2</sup> Lo stato della foresta e la pianificazione selvicolturale nelle foreste di protezione e nelle foreste con importanti funzioni per la biodiversità devono di norma essere rilevati dalla direzione dell'ufficio forestale di circolo.
+
+###### Art. 14 Contenuto della pianificazione
+
+<sup>1</sup> Il piano di gestione comprende in particolare:
+
+- a) l'analisi dello stato e dello sviluppo della foresta;
+- b) le esperienze selvicolturali e i parametri della produzione del periodo precedente;
+- c) la valutazione della sostenibilità effettuata dall'Ufficio;
+- d) gli obiettivi di gestione e il loro coordinamento con il piano di sviluppo forestale;
+- e) la pianificazione selvicolturale e l'estrapolazione della ripresa;
+- f) le direttive di controllo.
+
+<sup>2</sup> L'Ufficio disciplina gli ulteriori dettagli.
+
+###### Art. 15 Esame e approvazione
+
+<sup>1</sup> Il piano di gestione deve essere:
+
+- a) inoltrato all'Ufficio per l'esame preliminare;
+- b) deciso dai proprietari di foreste;
+- c) approvato dall'Ufficio.
+
+###### Art. 16 Controllo della sostenibilità
+
+<sup>1</sup> Le misure indicate devono essere registrate nella banca dati cantonale (LeiNa). L'Ufficio stabilisce forma, contenuto ed entità del rilevamento dati.
+
+<sup>2</sup> L'Ufficio verifica il rispetto delle direttive sulla sostenibilità e deve informare tempestivamente i proprietari di foreste in merito a sviluppi indesiderati.
+
+###### Art. 17 Revisione
+
+<sup>1</sup> Il piano di gestione deve essere riesaminato al termine del periodo di pianificazione, tuttavia al più tardi dopo dodici anni o quando l'Ufficio ordina una revisione in seguito a grandi cambiamenti.
+
+<sup>2</sup> Il proprietario della foresta decide d'intesa con l'Ufficio circa il tipo e l'entità della revisione.
+
+###### Art. 18 Finanziamento
+
+<sup>1</sup> L'Ufficio mette gratuitamente a disposizione dei proprietari di foreste le seguenti basi di pianificazione:
+
+- a) una delimitazione dei popolamenti e la loro interpretazione sulla base di dati del rilevamento a distanza;
+- b) il piano forestale con i confini di proprietà e la delimitazione della foresta vincolante per il piano di gestione;
+- c) una banca dati con i dati del rilevamento dei popolamenti;
+- d) la carta dello stato e delle misure per le principali caratteristiche dei popolamenti.
+
+<sup>2</sup> Se i rilevamenti dei popolamenti vengono registrati in un sistema digitale ammesso dall'Ufficio, il proprietario di foreste riceve un indennizzo forfetario pari ad al massimo il 50 per cento dei costi riconosciuti.
+
+# 3. Disposizioni finali
+
+###### Art. 19 Abrogazione del diritto previgente
+
+<sup>1</sup> Le disposizioni di attuazione concernenti la pianificazione forestale del 16 aprile 1996 sono abrogate.
+
+###### Art. 20 Entrata in vigore
+
+<sup>1</sup> Il Governo fissa la data dell'entrata in vigore[^2] della presente ordinanza dopo l'approvazione da parte della Confederazione.
+
+Tabella modifiche - Secondo decisione
+
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 13.05.2014 | 01.09.2014 | atto normativo | prima versione | - |
+
+Tabella modifiche - Secondo articolo
+
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 13.05.2014 | 01.09.2014 | prima versione | - |
+
+[^1]: CSC 920.100
+[^2]: Posta in vigore il 1° settembre 2014 con DG del 12 agosto 2014
