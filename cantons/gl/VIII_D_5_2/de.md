@@ -1,20 +1,25 @@
 ---
 jurisdiction: "GL"
 number: "VIII D/5/2"
-title: "Vollziehungsverordnung zum Einführungsgesetz zum Bundesgesetz über Familienzulagen"
+title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/33333/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/33334/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6802"
 format: "pdf"
 ---
 
 VIII D/5/2
-Vollziehungsverordnung zum Einführungsgesetz zum
-Bundesgesetz über Familienzulagen
-Vom 11. November 2008 (Stand 1. Januar 2013)
+Verordnung über den Vollzug des Einführungsgesetzes
+zum Bundesgesetz über Familienzulagen *
+(VVO EG FamZG)
+Vom 11. November 2008 (Stand 1. September 2014)
 
-(Vom Regierungsrat erlassen am 11. November 2008)
+Der Regierungsrat,
+gestützt auf Artikel 99 Absatz 1 Buchstabe b der Kantonsverfassung 1) und
+Artikel 20 des Einführungsgesetzes zum Bundesgesetz über Familienzulagen (EG FamZG)2),
+*
+verordnet:
 Art. 1
 
 Unterstellte Arbeitgeber
@@ -22,21 +27,22 @@ Unterstellte Arbeitgeber
 1
 
 Zweigniederlassungen und Betriebsstätten eines Arbeitgebers, dessen
-Hauptbetrieb in einem andern Kanton liegt, können auf Begehren des Arbeitgebers der kantonalen Kasse des Hauptbetriebes angeschlossen werden. Über das Begehren entscheidet die Familienausgleichskasse Glarus. *
+Hauptbetrieb in einem andern Kanton liegt, können auf Begehren des
+Arbeitgebers der kantonalen Kasse des Hauptbetriebes angeschlossen werden. Über das Begehren entscheidet die Familienausgleichskasse Glarus. *
 Art. 2
 
 Geltendmachung des Anspruchs
 
 1
 
-Der Arbeitnehmer hat den Anspruch auf Familienzulagen durch Einreichen
-eines ausgefüllten Anmeldeformulars beim Arbeitgeber geltend zu machen.
+Arbeitnehmende haben den Anspruch auf Familienzulagen durch Einreichen eines ausgefüllten Anmeldeformulars beim Arbeitgeber geltend zu machen. *
 2
-Selbstständigerwerbende, Arbeitnehmer eines nicht beitragspflichtigen Arbeitgebers und Nichterwerbstätige haben den Anspruch auf Familienzulagen durch Einreichen eines ausgefüllten Anmeldeformulars bei der Familienausgleichskasse geltend zu machen.
+Selbstständigerwerbende, Arbeitnehmende eines nicht beitragspflichtigen
+Arbeitgebers und Nichterwerbstätige haben den Anspruch auf Familienzulagen durch Einreichen eines ausgefüllten Anmeldeformulars bei der Familienausgleichskasse geltend zu machen. *
 3
-Macht der Anspruchsberechtigte seinen Anspruch nicht selbst geltend, so
-kann die Anmeldung durch den andern Elternteil, den gesetzlichen Vertreter
-sowie die Person oder Amtsstelle, die für das Kind sorgt, erfolgen.
+Machen Anspruchsberechtigte ihren Anspruch nicht selbst geltend, so
+kann die Anmeldung durch den andern Elternteil, die gesetzliche Vertretung
+sowie die Person oder Amtsstelle, die für das Kind sorgt, erfolgen. *
 Art. 3
 
 Auszahlung der Familienzulagen
@@ -44,17 +50,26 @@ Auszahlung der Familienzulagen
 1
 
 Die Familienzulagen sind in der Regel durch den Arbeitgeber auszuzahlen.
-Werden die Familienzulagen gleichzeitig mit dem Lohn bezahlt, so sind sie
-ziffernmässig auszuscheiden und als solche zu bezeichnen.
+Werden sie gleichzeitig mit dem Lohn bezahlt, sind die Beträge genau beziffert separat aufzuführen und als Familienzulagen zu bezeichnen. *
 2
 Der Arbeitgeber hat über die ausbezahlten Familienzulagen periodisch mit
 der Familienausgleichskasse abzurechnen.
 3
 …… *
 Art. 4 *
+1)
+2)
 
 ……
 
+GS I A/1/1
+GS VIII D/5/1
+
+SBE XI/1 46
+
+1
+
+VIII D/5/2
 Art. 5
 
 Anerkennung von Familienausgleichskassen
@@ -65,26 +80,27 @@ Familienausgleichskassen im Sinne des Bundesgesetzes über die Familienzulagen k
 Das Gesuch um Anerkennung ist bis zum 31. August des vorangehenden
 Jahres dem Departement Volkswirtschaft und Inneres (Departement) einzureichen.
 2
-Aus dem Anerkennungsgesuch müssen Organisation und Sitz der Kasse
-ersichtlich sein. Dem Gesuch sind die Statuten und Reglemente sowie die
-Liste der im Kanton Glarus tätigen Mitglieder im Doppel beizulegen.
-SBE XI/1 46
+Im Anerkennungsgesuch müssen Organisation und Sitz der Kasse bezeichnet werden. Dem Gesuch sind die Statuten und Reglemente sowie die Liste
+der im Kanton Glarus tätigen Mitglieder im Doppel beizulegen. *
+3
+Über das Gesuch entscheidet das Departement. *
+Art. 5a *
+
+Anmeldung von Familienausgleichskassen, die von den AHVAusgleichskassen geführt werden
 
 1
 
-VIII D/5/2
-3
-
-Die Anerkennung wird vom Departement ausgesprochen.
-
+Anmeldungen im Sinne von Artikel 9a EG FamZG haben beim Departement
+zu erfolgen.
 Art. 6
 
 Zusammenschluss
 
 1
 
-Die Bewilligung um Zusammenschluss von Familienausgleichskassen wird
-vom Departement erteilt, wenn die zusammengeschlossene Familienausgleichskasse die Voraussetzungen für die Anerkennung gemäss Einführungsgesetz erfüllt.
+Die Bewilligung zum Zusammenschluss von Familienausgleichskassen
+wird vom Departement erteilt, wenn die dabei entstehende Familienausgleichskasse die Voraussetzungen für die Anerkennung gemäss EG FamZG
+erfüllt. *
 Art. 7
 
 Jahresrechnung und Berichterstattung
@@ -106,25 +122,27 @@ Die Familienausgleichskassen rechnen bis 31. Januar des nachfolgenden
 Jahres die Familienzulagen für Nichterwerbstätige mit der Staatskasse des
 Kantons Glarus ab. *
 Art. 9
+1
 
 Meldepflicht
 
-1
-
 Die Familienausgleichskassen haben Änderungen ihrer Statuten und Reglemente unverzüglich dem Departement anzuzeigen. *
 2
-Änderungen im Mitgliederregister sind jeweils der Familienausgleichskasse
-Glarus unverzüglich im Doppel zu melden. *
+Änderungen im Mitgliederregister sind der Familienausgleichskasse Glarus
+unverzüglich zu melden. *
+
+2
+
+VIII D/5/2
 Art. 10
 
 Auflösung
 
 1
 
-Die Kasse hat im Falle ihrer Auflösung der Familienausgleichskasse Glarus
-eine Liste ihrer Mitglieder zuzustellen und zuhanden des Departements eine
-Schlussabrechnung mit Revisions- und Kassenbericht spätestens binnen
-sechs Monaten nach Rechnungsabschluss einzureichen. *
+Die Familienausgleichskassen haben im Falle ihrer Auflösung der Familienausgleichskasse Glarus eine Liste ihrer Mitglieder zuzustellen und zuhanden
+des Departements binnen sechs Monaten nach Rechnungsabschluss eine
+Schlussabrechnung mit Revisions- und Kassenbericht einzureichen. *
 Art. 11 *
 
 ……
@@ -135,13 +153,8 @@ Verwaltungskosten
 
 1
 
-Die Familienausgleichskasse Glarus leistet der Ausgleichskasse Glarus
-eine Vergütung nach Massgabe der Beanspruchung für die Besorgung ihrer
-Geschäfte. *
-
-2
-
-VIII D/5/2
+Die Familienausgleichskasse Glarus vergütet der Ausgleichskasse Glarus
+die Besorgung ihrer Geschäfte entsprechend dem Arbeitsaufwand. *
 Art. 13
 
 Steuerfreiheit
@@ -289,6 +302,146 @@ geändert
 
 SBE XII/5
 
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Ingress
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 2 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 2 Abs. 2
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 2 Abs. 3
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 3 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 5 Abs. 2
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 5 Abs. 3
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 5a
+
+eingefügt
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 6 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 7 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 9 Abs. 2
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 10 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 12 Abs. 1
+
+geändert
+
+SBE 2014 26
+
 4
 
 VIII D/5/2
@@ -304,6 +457,26 @@ Inkrafttreten
 
 SBE Fundstelle
 
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Ingress
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
 Art. 1 Abs. 1
 
 20.11.2012
@@ -313,6 +486,46 @@ Art. 1 Abs. 1
 geändert
 
 SBE XII/5
+
+Art. 2 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 2 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 2 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 3 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
 
 Art. 3 Abs. 3
 
@@ -334,6 +547,46 @@ aufgehoben
 
 SBE XII/5
 
+Art. 5 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 5 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 5a
+
+22.04.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 26
+
+Art. 6 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
 Art. 7 Abs. 1
 
 20.11.2012
@@ -343,6 +596,16 @@ Art. 7 Abs. 1
 geändert
 
 SBE XII/5
+
+Art. 7 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
 
 Art. 7 Abs. 2
 
@@ -384,6 +647,16 @@ geändert
 
 SBE XII/5
 
+Art. 9 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
 Art. 10 Abs. 1
 
 20.11.2012
@@ -393,6 +666,16 @@ Art. 10 Abs. 1
 geändert
 
 SBE XII/5
+
+Art. 10 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
 
 Art. 11
 
@@ -413,5 +696,15 @@ Art. 12 Abs. 1
 geändert
 
 SBE XII/5
+
+Art. 12 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
 
 5
