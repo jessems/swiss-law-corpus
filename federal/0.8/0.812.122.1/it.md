@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convenzione del 16 novembre 1989 contro il doping (con all.)"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20140101-it-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20140901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20140901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 22 settembre 19922
 Ratificata con strumento depositato dalla Svizzera il 5 novembre 1992
 Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 1° gennaio 2014)
+(Stato 1° settembre 2014)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, gli altri Stati Parte della Convenzione
@@ -43,7 +43,6 @@ particolare, nel garantire un corretto e leale svolgimento delle manifestazioni 
 riconoscendo che detti poteri e organizzazioni devono collaborare a tutti i livelli;
 ricordando le risoluzioni sul doping adottate dalla Conferenza dei ministri europei
 responsabili dello sport ed in particolare la Risoluzione n. 1 adottata alla 6a Conferenza a Reykjavik nel 1989;
-
 RU 1993 1238; FF 1992 II 1137
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -68,6 +67,7 @@ decisi, tuttavia, a proseguire e a rafforzare la loro cooperazione nell’intent
 ridurre e, in seguito, eliminare il doping nello sport tenendo conto dei valori etici e
 delle misure pratiche previste da questi strumenti,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Scopo della Convenzione
@@ -104,11 +104,11 @@ presente Convenzione è applicabile.
 
 2
 
-0.812.122.1
-
-Doping. Conv.
+Conv. contro il doping
 
 Art. 3
+
+0.812.122.1
 
 Coordinazione interna
 
@@ -224,7 +224,7 @@ loro diritti, obblighi e rispettivi doveri, in particolare mediante l’armonizz
 
 4
 
-Doping. Conv.
+Conv. contro il doping
 
 0.812.122.1
 
@@ -352,9 +352,9 @@ Convenzione. In seguito, si riunisce ogni qual volta ciò sia necessario, su ini
 del Segretario generale o di una Parte.
 6
 
-0.812.122.1
+Conv. contro il doping
 
-Doping. Conv.
+0.812.122.1
 
 (6) La maggioranza delle Parti costituisce il quorum necessario per la tenuta di una
 seduta del gruppo.
@@ -459,7 +459,7 @@ mese che segue lo scadere del periodo di un mese dopo la data della firma o del 
 
 8
 
-Doping. Conv.
+Conv. contro il doping
 
 0.812.122.1
 
@@ -553,7 +553,7 @@ aderirvi.
 
 10
 
-Doping. Conv.
+Conv. contro il doping
 
 0.812.122.1
 Allegato5
@@ -564,9 +564,9 @@ competizione)
 
 5
 
-L’all. non è pubblicato nella RU; l’«elenco dei divieti 2014/Codice mondiale contro il
-doping: agenti dopanti e metodi di doping vietati in permanenza (in e fuori competizione)» è ottenibile pressol’Ufficio federale dello sport, 2532 Macolin (vedi RU 2013 841,
-2014 895).
+L’all. non è pubblicato nella RU; l’«Elenco dei divieti 2014/Codice mondiale contro il
+doping: agenti dopanti e metodi di doping vietati in permanenza (in e fuori competizione)» è ottenibile presso l’Ufficio federale dello sport, 2532 Macolin (vedi RU 2013 841,
+2014 895 2945).
 
 11
 
@@ -769,7 +769,7 @@ DFAE (www.dfae.admin.ch/trattati).
 
 0.812.122.1
 
-Doping. Conv.
+Conv. contro il doping
 
 Stati partecipanti
 
