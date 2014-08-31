@@ -3,20 +3,20 @@ jurisdiction: "AI"
 number: "211.620"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/2710/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/2713/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/885"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. –Januar 2007
+Gesetzessammlung Appenzell I. Rh. –September 2014
 1
 
 211.620
 
 Verordnung
 über das Grundbuch (VGB)
-vom 31. Oktober 2005 1
+vom 31. Oktober 20051
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 953 Abs. 1 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB) sowie Art. 183c und Art. 202 des Einführungsgesetzes zum
@@ -48,15 +48,16 @@ Grundsatz
 
 2
 
-Hierzu haben sie eine umfassende Bereinigung der Rechtsverhältnisse an den einbezogenen Grundstücken vorzunehmen.
+Hierzu haben sie eine umfassende Bereinigung der Rechtsverhältnisse an den
+einbezogenen Grundstücken vorzunehmen.
 Art. 3
 Die Bereinigung bezweckt:
 
-1 Mit Revision vom 20. November 2006.
+1 Mit Revisionen vom 20. November 2006 und 2. Dezember 2013.
 
 Zweck der Bereinigung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 211.620
 
@@ -78,10 +79,10 @@ Art. 4
 
 Durchführung
 
-Die Bereinigung wird unter der Leitung des Grundbuchverwalters * oder einer seiner
-Stellvertreter durchgeführt.
 1
 
+Die Bereinigung wird unter der Leitung des Grundbuchverwalters* oder einer seiner
+Stellvertreter durchgeführt.
 2
 
 Die Standeskommission kann kantonale Bereinigungsbeamte, welchen Stellvertreterfunktion zukommt, ernennen. Sie unterstützen den mit der Leitung der Bereinigung betrauten Grundbuchverwalter oder Grundbuchverwalter-Stellvertreter.
@@ -108,12 +109,12 @@ Art. 6
 Aufsicht
 
 Die Standeskommission erlässt die erforderlichen Weisungen.
-Art. 7
 
 Gebühren
 
 1
 
+Art. 7
 Die Kosten des Bereinigungsverfahrens trägt der Staat.
 
 2
@@ -123,7 +124,7 @@ Grundbuch dürfen keine Gebühren erhoben werden.
 
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – September 2014
 3
 
 211.620
@@ -152,8 +153,9 @@ Dabei ist ihre Bereitschaft zur Erledigung der Bereinigungsfälle abzuklären un
 gleichzeitig die Bereinigung nach Möglichkeit durchzuführen.
 3
 
-Bedürfen eingetragene Rechtsverhältnisse einer vertraglichen Erneuerung, Änderung oder Ergänzung und können sich die Beteiligten hierüber nicht einigen, so verweist das Grundbuchamt den Fall zur gerichtlichen Erledigung nach Art. 17 Abs. 1
-dieser Verordnung.
+Bedürfen eingetragene Rechtsverhältnisse einer vertraglichen Erneuerung, Änderung oder Ergänzung und können sich die Beteiligten hierüber nicht einigen, so
+verweist das Grundbuchamt den Fall zur gerichtlichen Erledigung nach Art. 17 Abs.
+1 dieser Verordnung.
 2. Behandlung der eingetragenen und angemeldeten Rechte und Lasten
 Art. 10
 Eingetragene altrechtliche Zeddel, die nicht nach Art. 13 dieser Verordnung gelöscht oder umgewandelt werden können, sind im Grundbuch in der Kolumne der
@@ -181,7 +183,7 @@ nachzuweisen.
 
 Eigentum
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 211.620
 
@@ -228,8 +230,8 @@ darauf hin, dass altrechtliche Pfandrechte gelöscht und durch die Neuerrichtung
 eines Pfandrechtes nach den Vorschriften des ZGB ersetzt werden.
 2
 
-Das Grundbuchamt verlangt alle Pfandtitel ein, soweit sie zu entkräften, nachzuführen oder zu kontrollieren sind. Wird dieser Aufforderung nicht nachgekommen, so ist
-das Grundbuchamt von der Verantwortung entlastet, die sich aus der Nichteintragung der Änderung ergeben könnte.
+Das Grundbuchamt verlangt alle Pfandtitel ein, soweit sie zu entkräften, nachzuführen oder zu kontrollieren sind. Wird dieser Aufforderung nicht nachgekommen,
+so ist das Grundbuchamt von der Verantwortung entlastet, die sich aus der Nichteintragung der Änderung ergeben könnte.
 3
 
 Werden Pfandtitel vermisst, so sind die dazu Berechtigten zur Einleitung des Verfahrens auf Kraftloserklärung gemäss Art. 870 f. ZGB aufzufordern.
@@ -246,7 +248,7 @@ Anlegung der vorgeschriebenen Hauptbuchblätter.
 Die Hauptbuchblattnummern müssen mit den im Vermessungswerk zugeteilten
 Grundstücknummern übereinstimmen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – September 2014
 5
 
 211.620
@@ -261,7 +263,8 @@ Hinweis auf Art. 44 des Schlusstitels zum Schweizerischen Zivilgesetzbuch vom
 10. Dezember 1907 (SchlT ZGB) einen öffentlichen Aufruf im amtlichen Publikationsorgan.
 
 Publikation des
-Aufrufes zur Anmeldung von
+Aufrufes zur
+Anmeldung von
 Rechten
 
 2
@@ -304,18 +307,19 @@ Die Bereinigungsorgane erledigen zusammen mit den Beteiligten die eingegangenen 
 Art. 17
 1
 
-Kann im Bereinigungsverfahren zwischen den Beteiligten über Bestand, Inhalt, Umfang oder Rang eines Rechtes keine gütliche Einigung erzielt werden, so setzen die
-Bereinigungsorgane den Beteiligten eine Frist von 60 Tagen an, um die Sache ge-
+Kann im Bereinigungsverfahren zwischen den Beteiligten über Bestand, Inhalt,
+Umfang oder Rang eines Rechtes keine gütliche Einigung erzielt werden, so setzen
+die Bereinigungsorgane den Beteiligten eine Frist von 60 Tagen an, um die Sache
 
 Klagefristansetzung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 211.620
 
 6
 
-richtlich anhängig zu machen. Für das Verfahren gilt das Gesetz über die Zivilprozessordnung vom 24. April 1949 (ZPO).
+gerichtlich anhängig zu machen. Für das Verfahren gilt das Gesetz über die Zivilprozessordnung vom 24. April 1949 (ZPO).
 2
 
 In der Klagefristansetzung ist darauf hinzuweisen, dass nach unbenütztem Fristablauf der geltend gemachte Anspruch im Bereinigungsverfahren nicht mehr berücksichtigt wird.
@@ -331,20 +335,14 @@ c) dem Berechtigten, wenn beide Parteien oder die Bereinigungsorgane im Bereinig
 wenn über den Gesamtwert einer Grundlast, welcher für deren Eintragung Voraussetzung ist, keine Verständigung erzielt werden kann.
 5. Bereinigungsabschluss und Inkraftsetzung
 Art. 19
-1
 
 Publikation des
 Abschlusses der
 Bereinigungsarbeiten
 
-Der Abschluss der Bereinigungsarbeiten ist durch die Bereinigungsorgane im amtlichen Publikationsorgan anzuzeigen.
-
-Behandlung der
-Einwendungen
-und der angemeldeten Rechte
-
 1
 
+Der Abschluss der Bereinigungsarbeiten ist durch die Bereinigungsorgane im amtlichen Publikationsorgan anzuzeigen.
 2
 
 In der Publikation ist darauf hinzuweisen, dass:
@@ -355,29 +353,34 @@ Mängeln und Unrichtigkeiten erhoben werden können;
 c) eintragungsbedürftige, noch nicht eingetragene Rechte anzumelden sind, andernfalls sie vom Zeitpunkt der Inkraftsetzung des Grundbuches an gegenüber
 gutgläubigen Dritten nicht mehr geltend gemacht werden können.
 Art. 20
+
+Behandlung der
+Einwendungen
+und der angemeldeten Rechte
+
+1
+
+Offene Rechtsverhältnisse
+
+1
+
 Die Bereinigungsorgane erledigen zusammen mit den Beteiligten die neuen Ansprüche nach den Bestimmungen dieser Verordnung.
 2
 
 Auf bereits behandelte Begehren tritt das Grundbuchamt nicht mehr ein und erlässt
 eine anfechtbare Verfügung.
 Art. 21
-
-Offene Rechtsverhältnisse
-
-1
-
 Die noch streitigen dinglichen Rechte bleiben bzw. werden von Amtes wegen durch
 eine vorläufige Eintragung (Art. 961 ZGB) gesichert.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – September 2014
 7
 
 211.620
 
 2
 
-Nach rechtskräftiger Erledigung des Streites wird die vorläufige Eintragung gelöscht
-und gegebenenfalls durch die definitive ersetzt (Art. 76 GBV).
+Nach rechtskräftiger Erledigung des Streites wird die vorläufige Eintragung gelöscht und gegebenenfalls durch die definitive ersetzt (Art. 76 GBV).
 Art. 22
 1
 
@@ -413,33 +416,48 @@ die kantonalen Grundbucheinrichtungen sinngemäss.
 
 Grundsatz
 
+Art. 24a1
+1
+
+Wird das kantonale Grundbuch mittels elektronischer Datenverarbeitung geführt,
+werden die Einträge für ein Grundstück aus dem Servituten-, Handänderungs- und
+Pfandprotokoll auf ein Hauptbuchblatt übertragen. Die entsprechenden Protokolleinträge werden geschlossen.
+2
+
+Das Hauptbuchblatt wird mit dem Hinweis versehen, dass es sich um das kantonale Grundbuch handelt.
+
+1 Eingefügt durch GrRB vom 2. Dezember 2013 (Inkrafttreten: 1. September 2014; StKB vom
+18. August 2014).
+
+Elektronische
+Führung
+
+Gesetzessammlung Appenzell I. Rh. – September 2014
+
+211.620
+
+8
+
 Art. 25
+Servitutenprotokoll
+
 1
 
 Die Eintragung und Änderung der Dienstbarkeiten und Grundlasten erfolgt mittels
 Wiedergabe des wesentlichen Inhalts des Rechtsgrundausweises im Servitutenprotokoll.
-
-Servitutenprotokoll
-
 2
 
 Die Löschung erfolgt unter Angabe von Datum und Beleg der Löschungsbewilligung.
 D. Laufende Grundbuchführung
 
 Art. 26
-Für die Grundbuchführung gelten insbesondere die Vorschriften des ZGB und der
-GBV sowie die nachfolgenden Bestimmungen.
-
 Rechtliche
 Grundlagen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-
-211.620
-
-8
-
+Für die Grundbuchführung gelten insbesondere die Vorschriften des ZGB und der
+GBV sowie die nachfolgenden Bestimmungen.
 Art. 27
+
 Grundstücksnummern
 
 Die Nummer für selbständige und dauernde Rechte ist mit dem Geometer festzulegen und darf im Vermessungswerk für Liegenschaften nicht mehr verwendet werden.
@@ -448,12 +466,12 @@ Art. 28
 Belege
 
 Sämtliche Belege sind in chronologischer Reihenfolge aufzubewahren und entsprechend der Ordnungsnummer des Tagebuches zu nummerieren.
+Art. 29
 
 Grundpfandrechte
 
 1
 
-Art. 29
 Anlässlich der Errichtung sind Schuldbriefen, Gülten und Grundpfandverschreibungen fortlaufend zu nummerieren und in ein Verzeichnis einzutragen.
 2
 
@@ -467,9 +485,13 @@ e) der Name des Gläubigers.
 
 Die Einwilligung des Schuldners und des Eigentümers des belasteten Grundstückes zur Aushändigung von Schuldbriefen, Gülten und Grundpfandverschreibungen
 sowie die Bescheinigung über deren Aushändigung sind bei den Belegen aufzubewahren.
-Art. 30
-Pfandhaftverteilung und Hinterlegung
 
+Gesetzessammlung Appenzell I. Rh. – September 2014
+9
+
+211.620
+
+Art. 30
 1
 
 Die Verteilung der Pfandhaft gemäss Art. 833 und Art. 852 ZGB erfolgt durch den
@@ -479,13 +501,14 @@ Grundbuchverwalter.
 Ebenso kann, wo der Wohnsitz eines Gläubigers unbekannt ist oder zum Nachteil
 eines Schuldners verlegt wird, die Hinterlegung einer Zahlung am Wohnsitz des
 Schuldners beim Grundbuchverwalter erfolgen.
+
+Pfandhaftverteilung und Hinterlegung
+
 3
 
 Werden mehrere Grundstücke für die nämliche Forderung verpfändet, ohne dass
 ein Gesamtpfandrecht errichtet werden soll, und haben die Parteien über die Verteilung nichts bestimmt, so weist der Grundbuchverwalter die Anmeldung ab.
 Art. 31
-Aktenaufbewahrung
-
 1
 
 Sämtliche Akten sind dauernd und geeignet aufzubewahren.
@@ -495,10 +518,7 @@ Sämtliche Akten sind dauernd und geeignet aufzubewahren.
 Die Hauptbuchblätter und Belege müssen mindestens alle fünf Jahre mikroverfilmt
 oder mit elektronischen Mitteln gesichert werden. Die Mikrofilme oder die elektronische Datensicherung sind dem Landesarchiv abzuliefern.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-9
-
-211.620
+Aktenaufbewahrung
 
 E. Führung des Grundbuches mit elektronischer Datenverarbeitung
 
@@ -520,15 +540,25 @@ Personendaten
 2
 
 Weitere Personendaten können elektronisch erfasst werden, wenn sie für die Identifikation der berechtigten Person oder für die Erfüllung der Aufgaben des Grundbuchamtes nötig sind.
-Art. 34 1
-Miteigentumsanteile im Eigentum von Ehegatten oder eingetragenen Partnern sowie
-Miteigentumsanteile bei Autoabstellplätzen und dergleichen müssen nicht als eigene Grundstücke im Grundbuch aufgenommen werden.
+Art. 341
+Miteigentumsanteile im Eigentum von Ehegatten oder eingetragenen Partnern sowie Miteigentumsanteile bei Autoabstellplätzen und dergleichen müssen nicht als
+eigene Grundstücke im Grundbuch aufgenommen werden.
+
+1 Ergänzt durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
 
 Aufnahme von
 Grundstücken
 
+Gesetzessammlung Appenzell I. Rh. – September 2014
+
+211.620
+
+10
+
 II. Datensicherheit
 Art. 35
+Grundsatz
+
 1
 
 Die Datensicherung umfasst alle technischen und organisatorischen Massnahmen,
@@ -547,33 +577,21 @@ direkten Zugriff auf die Grundbuchsoftware haben,
 – des Zugriffs auf Grundbuchdaten durch nicht autorisierte Personen und
 – von Viren und dergleichen bei den Grundbuchdaten
 verantwortlich.
-
-1 Ergänzt durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
-
-Grundsatz
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-
-211.620
-
-10
-
 4
 
-Das Grundbuchamt ist für den Datenverlust durch unsachgemässe Bearbeitung am
-Systemarbeitsplatz, die Entwendung von Daten und die unbefugte Kenntnisgabe an
-Dritte verantwortlich.
+Das Grundbuchamt ist für den Datenverlust durch unsachgemässe Bearbeitung
+am Systemarbeitsplatz, die Entwendung von Daten und die unbefugte Kenntnisgabe an Dritte verantwortlich.
 Art. 36
 Datensicherung
 
 Sämtliche Daten sind täglich, wöchentlich, monatlich und jährlich nach den Weisungen der Standeskommission zu sichern. Die Monats- und Jahressicherung ist vom
 Amt für Informatik ausserhalb der Gebäulichkeiten des Grundbuchamtes aufzubewahren.
+Art. 37
 
 Zugriff im Abrufverfahren
 
 1
 
-Art. 37
 Der Nachführungsgeometer und das Schatzungsamt dürfen direkt oder mittelbar
 auf die Daten des Hauptbuches (Grundstücksbeschrieb, Anmerkungen, Vormerkungen, Dienstbarkeiten, Grundlasten, Personendaten) greifen, die sie zur Erfüllung
 ihrer Aufgaben benötigen.
@@ -587,31 +605,32 @@ Grundsatz
 1
 
 Der Datenschutz beinhaltet den Schutz von Personen vor der widerrechtlichen Bearbeitung und Bekanntgabe von Grundbuchdaten.
+
+Gesetzessammlung Appenzell I. Rh. – September 2014
+11
+
+211.620
+
 2
 
 Der Datenschutz obliegt dem Grundbuchamt.
 Art. 39
 
+Für alle Organe der Grundbuchführung gelten für die Bearbeitung von Personendaten die Bestimmungen des ZGB und der GBV.
+
 Richtlinien
 
-Für alle Organe der Grundbuchführung gelten für die Bearbeitung von Personendaten die Bestimmungen des ZGB und der GBV.
 Art. 40
+Der Zugriff der Mitarbeiter des Grundbuchamtes auf EDV-Grundbuchdaten ist mittels eines persönlichen Passwortes zu regeln, wobei die entsprechenden Richtlinien
+des Amtes für Informatik massgebend und verbindlich sind.
 
 Zugriffschutz
 
-Der Zugriff der Mitarbeiter des Grundbuchamtes auf EDV-Grundbuchdaten ist mittels eines persönlichen Passwortes zu regeln, wobei die entsprechenden Richtlinien
-des Amtes für Informatik massgebend und verbindlich sind.
 Art. 41
-
-Aufsichtstätigkeit
-
 Die Aufsichtstätigkeit der Standeskommission und die Inspektion durch den beauftragten Grundbuchfachmann findet mittels Überprüfung auf den EDV-Geräten des
 Grundbuchamtes statt.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-11
-
-211.620
+Aufsichtstätigkeit
 
 Art. 42
 1
@@ -646,16 +665,23 @@ Der Kanton versichert die Angestellten der Grundbuchämter gegen Schadenersatzan
 
 Haftpflichtversicherung
 
+Gesetzessammlung Appenzell I. Rh. – September 2014
+
+211.620
+
+12
+
 Art. 45
+Aufsicht
+
 Die Standeskommission unterstellt die Geschäftsführung der Grundbuchämter einer
 regelmässigen Aufsicht und Inspektion, trifft die geeigneten Massnahmen zur Verhinderung und Beseitigung von unzweckmässigen oder ordnungswidrigen Zuständen und ahndet Amtspflichtsverletzungen der Beamten und Angestellten des
 Grundbuchamtes gemäss Art. 957 ZGB.
-
-Aufsicht
-
 G. Veröffentlichung des Erwerbs des Eigentums an Grundstücken
 
 Art. 46
+Grundsatz
+
 1
 
 Das Grundbuchamt Appenzell und das Grundbuchamt Oberegg veröffentlichen
@@ -663,15 +689,6 @@ innert angemessener Frist den Erwerb des Eigentums an Grundstücken.
 2
 
 Die Veröffentlichung erfolgt mittels Publikation im Internet und im amtlichen Publikationsorgan. Die Dauer der Veröffentlichung beträgt im Internet 20 Tage.
-
-Grundsatz
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-
-211.620
-
-12
-
 Art. 47
 Inhalt
 
@@ -690,19 +707,23 @@ a) die Gegenleistung;
 b) der Erwerb kleiner Flächen sowie geringfügiger Anteile oder Wertquoten.
 H. Schluss- und Übergangsbestimmungen
 
-Art. 48 1
+Art. 481
 Art. 49
 Grundbucheinführung
 
-In Bearbeitung stehende Grundbuchanlagen sind ab Inkrafttreten dieser Verordnung
-nach neuem Recht fortzuführen.
+In Bearbeitung stehende Grundbuchanlagen sind ab Inkrafttreten dieser Verordnung nach neuem Recht fortzuführen.
+
+1 Aufgehoben durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
+
+Gesetzessammlung Appenzell I. Rh. – September 2014
+13
+
+211.620
+
 Art. 50
-
-Inkrafttreten
-
 Diese Verordnung tritt nach Annahme durch den Grossen Rat unter Vorbehalt der
 Genehmigung des Bundes in Kraft. Die Art. 32 - 42 bedürfen zusätzlich der Ermächtigung des Eidg. Justiz- und Polizeidepartementes.
 
 Vom Eidg. Justiz- und Polizeidepartement genehmigt am 30. November 2005.
 
-1 Aufgehoben durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
+Inkrafttreten
