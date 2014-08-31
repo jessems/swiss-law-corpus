@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/112/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/112/1/versions/638/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/112/1/versions/1635/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6893"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VIII D/112/1
 
 Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung
 
-Vom 01.05.2011 (Stand 01.01.2012)
+Vom 01.05.2011 (Stand 01.09.2014)
 
 # 1. Ausgleichskasse Glarus
 
@@ -70,7 +70,7 @@ Vom 01.05.2011 (Stand 01.01.2012)
 - i. die Genehmigung von Jahresrechnung und Jahresbericht;
 - k. die Genehmigung von Verträgen von strategischer Bedeutung.
 
-###### Art. 7 Direktion
+###### Art. 7 Direktion und Geschäftsleitung \*
 
 <sup>1</sup> Die Direktion ist das oberste geschäftsführende Organ der Ausgleichskasse Glarus.
 
@@ -151,11 +151,13 @@ SBE XII/2 108
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 01.05.2011 | 01.01.2012 | Erlass | Erstfassung | SBE XII/2 108 |
+| 04.05.2014 | 01.09.2014 | Art. 7 | Sachüberschrift geänd. | SBE 2014 40 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.05.2011 | 01.01.2012 | Erstfassung | SBE XII/2 108 |
+| Art. 7 | 04.05.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 40 |
 
 [^1]: EDI 25.08.2011
