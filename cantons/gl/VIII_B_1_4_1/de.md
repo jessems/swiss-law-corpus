@@ -1,22 +1,22 @@
 ---
 jurisdiction: "GL"
 number: "VIII B/1/4/1"
-title: "Vollzugsverordnung zur Umweltschutz- und zur Gewässerschutzgesetzgebung"
+title: "Verordnung über den Vollzug der Umweltschutz- und der Gewässerschutzgesetzgebung"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/37559/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/37561/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7427"
 format: "pdf"
 ---
 
 VIII B/1/4/1
-Vollzugsverordnung zur Umweltschutz- und zur
-Gewässerschutzgesetzgebung
-Vom 21. März 2006 (Stand 7. Mai 2006)
+Verordnung über den Vollzug der Umweltschutz- und
+der Gewässerschutzgesetzgebung *
+Vom 21. März 2006 (Stand 1. September 2014)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung 1), das Einführungsgesetz vom 7. Mai 1989 zum Bundesgesetz über den Umweltschutz
-(kantonales Umweltschutzgesetz) 2), das Einführungsgesetz vom 7. Mai 1995
+(kantonales Umweltschutzgesetz)2), das Einführungsgesetz vom 7. Mai 1995
 zum Bundesgesetz über den Schutz der Gewässer (Einführungsgesetz zum
 Gewässerschutzgesetz)3), die Verordnung vom 26. Juni 1991 zum kantonalen
 Umweltschutzgesetz4) und die Verordnung vom 20. Dezember 1995 zum Einführungsgesetz zum Gewässerschutzgesetz (kantonale Gewässerschutzverordnung)5),
@@ -70,7 +70,10 @@ Hauptabteilung Tiefbau
 
 1
 
-Die Hauptabteilung Tiefbau ist die zuständige kantonale Behörde zur Erstellung von Lärmsanierungsprogrammen und Mehrjahresplänen bei National- und Kantonsstrassen und zur Abstimmung des Vorgehens mit den Gemeinden bei allen Lärm- und Schallschutzmassnahmen an Strassen im Rahmen von Lärmsanierungsprogrammen gemäss Artikel 8 Absatz 3 der Verordnung zum kantonalen Umweltschutzgesetz.
+Die Hauptabteilung Tiefbau ist die zuständige kantonale Behörde zur Erstellung von Lärmsanierungsprogrammen und Mehrjahresplänen bei National- und Kantonsstrassen und zur Abstimmung des Vorgehens mit den
+Gemeinden bei allen Lärm- und Schallschutzmassnahmen an Strassen im
+Rahmen von Lärmsanierungsprogrammen gemäss Artikel 8 Absatz 3 der
+Verordnung zum kantonalen Umweltschutzgesetz.
 Art. 4
 
 Arbeitsinspektorat
@@ -96,7 +99,7 @@ Düngerberatung
 
 Die Düngerberatung gemäss Artikel 8 Absatz 3 des Einführungsgesetzes
 zum Gewässerschutzgesetz wird im Rahmen der landwirtschaftlichen Beratung gemäss dem kantonalen Landwirtschaftsgesetz 1) und der Verordnung
-über die landwirtschaftliche Ausbildung und Beratung2) gewährleistet.
+über die landwirtschaftliche Ausbildung und Beratung 2) gewährleistet.
 Art. 7
 
 Zuständigkeiten im Chemikalienrecht
@@ -168,3 +171,53 @@ Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
 Genehmigung Bundeskanzlei: 3. Nov. 2006 Art. 1, 2 Abs. 1, 3
 
 3
+
+VIII B/1/4/1
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 25
+
+4
+
+VIII B/1/4/1
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 25
+
+5
