@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI A/1/2"
 title: "Gesetz über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/1/2/versions/1136/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/1/2/versions/1698/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7242"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VI A/1/2
 
 Gesetz über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden
 
-Vom 03.05.2009 (Stand 01.01.2012)
+Vom 03.05.2009 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 3. Mai 2009)
 
@@ -30,7 +30,7 @@ Vom 03.05.2009 (Stand 01.01.2012)
 
 <sup>2</sup> Mit diesem Gesetz sollen die Finanzpolitik und die Verwaltungsführung nach betriebswirtschaftlichen Grundsätzen unterstützt, der wirtschaftliche und wirksame Einsatz der öffentlichen Mittel gefördert und das Haushaltgleichgewicht gewahrt werden.
 
-<sup>3</sup> Dieses Gesetz regelt die Gesamtsteuerung des Haushalts, die Ausgabenbewilligung, die Rechnungslegung, die finanzielle Führung auf Verwaltungsebene, die Finanzstatistik und die Organisation des Finanzwesens.
+<sup>3</sup> … \*
 
 ###### Art. 2 Geltungsbereich
 
@@ -98,8 +98,8 @@ Vom 03.05.2009 (Stand 01.01.2012)
 - p. die Entnahmen aus Fonds und Spezialfinanzierungen;
 - q. den Transferertrag;
 - r. die durchlaufenden Beiträge;
-- s. die ausserordentlichen Erträge;
-- t. die Erträge aufgrund der internen Verrechnungen.
+- s. \* den ausserordentlichen Ertrag;
+- t. \* den Ertrag aufgrund der internen Verrechnungen.
 
 <sup>3</sup> Der Saldo der Erfolgsrechnung verändert den Bilanzüberschuss/-fehlbetrag.
 
@@ -395,20 +395,17 @@ Vom 03.05.2009 (Stand 01.01.2012)
 - b. Selbstfinanzierungsgrad;
 - c. Zinsbelastungsanteil.
 
-<sup>2</sup> Finanzkennzahlen zweiter Priorität sind: Nettoschuld in Franken je Einwohnerin/Einwohner, Selbstfinanzierungsanteil, Kapitaldienstanteil, Bruttoverschuldungsanteil, Investitionsanteil.
+<sup>2</sup> Finanzkennzahlen zweiter Priorität sind: \*
 
-<sup>3</sup> Für die Berechnung dieser Finanzkennzahlen gelten folgende Definitionen:
+- a. \* Nettoschuld in Franken je Einwohnerin/Einwohner;
+- b. \* Selbstfinanzierungsanteil;
+- c. \* Kapitaldienstanteil;
+- d. \* Bruttoverschuldungsanteil;
+- e. \* Investitionsanteil.
 
-- a. Nettoverschuldungsquotient: Differenz zwischen Fremdkapital und Finanzvermögen in Prozent des Fiskalertrags;
-- b. Selbstfinanzierungsgrad: Selbstfinanzierung in Prozent der Nettoinvestition;
-- c. Zinsbelastungsanteil: Differenz zwischen Zinsaufwand und Zinsertrag in Prozent des laufenden Ertrags (betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Fonds und Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen);
-- d. Nettoschuld in Franken je Einwohnerin/Einwohner: Fremdkapital abzüglich das Finanzvermögen oder alternativ berechnet das Verwaltungsvermögen abzüglich das Eigenkapital; die Kennzahl kann berechnet werden mit oder ohne Darlehen und Beteiligungen/Grundkapitalien; sie wird durch die Anzahl Einwohnerinnen/Einwohner geteilt;
-- e. Selbstfinanzierungsanteil: Selbstfinanzierung in Prozent des laufenden Ertrags (betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Fonds und Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen);
-- f. Kapitaldienstanteil: Nettozinsaufwand und die ordentlichen Abschreibungen in Prozent des laufenden Ertrags (betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Fonds und Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen);
-- g. Bruttoverschuldungsanteil: Bruttoschulden in Prozent des laufenden Ertrags (betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Fonds und Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen);
-- h. Investitionsanteil: Bruttoinvestitionen (ohne ausserordentliche Investitionen und durchlaufende Beiträge) in Prozent des konsolidierten Gesamtaufwands (laufender Aufwand ohne Abschreibungen auf dem Verwaltungsvermögen, ohne durchlaufende Beiträge, ohne Einlagen in Fonds und Spezialfinanzierungen, ohne ausserordentlicher Aufwand, ohne interne Verrechnungen; zuzüglich der Bruttoinvestitionen ohne ausserordentliche Investitionen und ohne durchlaufende Beiträge).
+<sup>3</sup> Der Regierungsrat legt die Berechnung dieser Finanzkennzahlen fest und setzt für jede eine Limite, bis zu welcher eine gesunde Entwicklung des Finanzhaushalts gegeben ist. Er hört vorgängig die Gemeinden an. \*
 
-<sup>4</sup> Der Regierungsrat legt eine Limite für jede Kennzahl nach den Absätzen 1 und 2 fest, bis zu welcher eine gesunde Entwicklung des Finanzhaushalts gegeben ist, wobei die Gemeinden vorher anzuhören sind. Diese Limite gilt sowohl für den Kanton wie für die Gemeinden.
+<sup>4</sup> … \*
 
 # 3. Kreditrecht
 
@@ -552,7 +549,7 @@ Vom 03.05.2009 (Stand 01.01.2012)
 
 <sup>1</sup> Nicht beanspruchte Budget- und Nachtragskredite verfallen unter Vorbehalt nachfolgender Bestimmungen am Ende des Rechnungsjahrs.
 
-<sup>2</sup> Im Falle von zeitlichen Verzögerungen bei der Realisierung von Investitionsvorhaben, Einzelmassnahmen oder Projekten sowohl in der Investitionsrechnung wie auch in der Laufenden Rechnung in Form von Verpflichtungskrediten kann der Regierungsrat bzw. der Gemeinderat nicht vollständig beanspruchte Budget- und Nachtragskredite, die bereits bewilligt wurden, auf das Folgejahr übertragen.
+<sup>2</sup> Im Falle von zeitlichen Verzögerungen bei der Realisierung von Investitionsvorhaben, Einzelmassnahmen oder Projekten sowohl in der Investitionsrechnung wie auch in der Erfolgsrechnung in Form von Verpflichtungskrediten kann der Regierungsrat bzw. der Gemeinderat nicht vollständig beanspruchte Budget- und Nachtragskredite, die bereits bewilligt wurden, auf das Folgejahr übertragen. \*
 
 <sup>3</sup> Verwaltungseinheiten mit Leistungsauftrag und Globalbudget können Rücklagen bilden, wenn Globalkredite wegen projektbedingter Verzögerungen nicht oder nicht vollständig beansprucht werden oder wenn bei Einhaltung der festgelegten Leistungsziele durch die Erbringung zusätzlicher nicht budgetierter Erträge oder durch Unterschreitung des budgetierten Aufwandes eine Nettoverbesserung erzielt wird.
 
@@ -562,7 +559,7 @@ Vom 03.05.2009 (Stand 01.01.2012)
 
 ###### Art. 54
 
-<sup>1</sup> Zuständige Behörde zum Abschluss von Programmvereinbarungen mit dem Bund im Sinne von Artikel 2a des eidgenössischen Subventionsgesetzes ist der Regierungsrat. Er kann diese Kompetenz für bestimmte Aufgabenbereiche durch Verordnung an das zuständige Departement delegieren.
+<sup>1</sup> Zuständige Behörde zum Abschluss von Programmvereinbarungen mit dem Bund im Sinne von Artikel 20a des eidgenössischen Subventionsgesetzes ist der Regierungsrat. Er kann diese Kompetenz für bestimmte Aufgabenbereiche durch Verordnung an das zuständige Departement delegieren.
 
 <sup>2</sup> Vorbehalten bleiben die verfassungsmässigen Ausgabenkompetenzen für frei bestimmbare Ausgaben.
 
@@ -588,7 +585,7 @@ Vom 03.05.2009 (Stand 01.01.2012)
 
 ###### Art. 57 Rechnungslegungsstandards
 
-<sup>1</sup> Die Rechnungslegung richtet sich nach allgemein anerkannten Standards und den Vorschriften des Harmonisierten Rechnungsmodells 2.
+<sup>1</sup> Die Rechnungslegung richtet sich nach allgemein anerkannten Standards und den Vorschriften des Harmonisierten Rechnungslegungsmodells 2. \*
 
 <sup>2</sup> Es kann in einzelnen Punkten und in begründeten Ausnahmefällen vom Regelwerk abgewichen werden. Jede Abweichung ist im Anhang zur Jahresrechnung zu begründen.
 
@@ -629,7 +626,7 @@ Vom 03.05.2009 (Stand 01.01.2012)
 
 <sup>1</sup> Anlagen im Verwaltungsvermögen werden zu Anschaffungs- bzw. Herstellkosten bilanziert. Entstehen keine Kosten bzw. wurde kein Preis bezahlt, wird der Verkehrswert als Anschaffungskosten bilanziert.
 
-<sup>2</sup> Anlagen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr unterliegen, werden ordentlich je Anlagekategorie nach der angenommenen Nutzungsdauer nach der degressiven Abschreibungsmethode abgeschrieben. Es ist eine Anlagebuchhaltung zu führen. Die landrätliche Verordnung regelt das Nähere, insbesondere die Höhe der Abschreibungssätze.
+<sup>2</sup> Anlagen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr unterliegen, werden planmässig je Anlagekategorie nach der angenommenen Nutzungsdauer degressiv abgeschrieben. Es ist eine Anlagebuchhaltung zu führen. Die landrätliche Verordnung regelt das Nähere, insbesondere die Höhe der Abschreibungssätze. \*
 
 <sup>3</sup> Zusätzliche Abschreibungen sind zulässig. Die landrätliche Verordnung regelt die Voraussetzungen. Sie müssen als ausserordentlicher Aufwand gebucht werden. Voneinander abweichende finanzbuchhalterische und betriebswirtschaftliche Werte des Verwaltungsvermögens sind auszuweisen.
 
@@ -994,13 +991,57 @@ SBE XI/3 211
 | 01.05.2011 | 01.01.2012 | Art. 100 | eingefügt | SBE XII/2 83 |
 | 01.05.2011 | 01.01.2012 | Art. 101 | eingefügt | SBE XII/2 83 |
 | 01.05.2011 | 01.01.2012 | Art. 102 | eingefügt | SBE XII/2 83 |
+| 04.05.2014 | 01.09.2014 | Art. 1 Abs. 3 | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 6 Abs. 2, s. | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 6 Abs. 2, t. | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 36 Abs. 2 | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 36 Abs. 2, a. | eingefügt | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 36 Abs. 2, b. | eingefügt | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 36 Abs. 2, c. | eingefügt | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 36 Abs. 2, d. | eingefügt | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 36 Abs. 2, e. | eingefügt | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 36 Abs. 3 | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 36 Abs. 3, a. | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 36 Abs. 3, b. | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 36 Abs. 3, c. | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 36 Abs. 3, d. | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 36 Abs. 3, e. | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 36 Abs. 3, f. | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 36 Abs. 3, g. | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 36 Abs. 3, h. | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 36 Abs. 4 | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 53 Abs. 2 | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 57 Abs. 1 | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.09.2014 | Art. 61 Abs. 2 | geändert | SBE 2014 37 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.05.2009 | 01.01.2011 | Erstfassung | SBE XI/3 211 |
+| Art. 1 Abs. 3 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 37 |
+| Art. 6 Abs. 2, s. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 37 |
+| Art. 6 Abs. 2, t. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 37 |
 | Art. 11 Abs. 2 | 01.05.2011 | 01.01.2012 | geändert | SBE XII/2 83 |
+| Art. 36 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 37 |
+| Art. 36 Abs. 2, a. | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 37 |
+| Art. 36 Abs. 2, b. | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 37 |
+| Art. 36 Abs. 2, c. | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 37 |
+| Art. 36 Abs. 2, d. | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 37 |
+| Art. 36 Abs. 2, e. | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 37 |
+| Art. 36 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 37 |
+| Art. 36 Abs. 3, a. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 37 |
+| Art. 36 Abs. 3, b. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 37 |
+| Art. 36 Abs. 3, c. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 37 |
+| Art. 36 Abs. 3, d. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 37 |
+| Art. 36 Abs. 3, e. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 37 |
+| Art. 36 Abs. 3, f. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 37 |
+| Art. 36 Abs. 3, g. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 37 |
+| Art. 36 Abs. 3, h. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 37 |
+| Art. 36 Abs. 4 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 37 |
+| Art. 53 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 37 |
+| Art. 57 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 37 |
+| Art. 61 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 37 |
 | Art. 79 Abs. 1, d. | 01.05.2011 | 01.01.2012 | geändert | SBE XII/2 83 |
 | Titel 8.1. | 01.05.2011 | 01.01.2012 | eingefügt | SBE XII/2 83 |
 | Art. 82 | 01.05.2011 | 01.01.2012 | totalrevidiert | SBE XII/2 83 |
