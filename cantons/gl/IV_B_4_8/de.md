@@ -3,19 +3,20 @@ jurisdiction: "GL"
 number: "IV B/4/8"
 title: "Verordnung über die Promotion an der Fachmittelschule"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/34459/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/34461/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6965"
 format: "pdf"
 ---
 
 IV B/4/8
-Promotionsreglement für die Fachmittelschule Glarus *
-Vom 7. Mai 2002 (Stand 1. August 2004)
+Verordnung über die Promotion an der
+Fachmittelschule *
+Vom 7. Mai 2002 (Stand 1. September 2014)
 
 Der Regierungsrat,
-gestützt auf Artikel 8 Absatz 2 der Schulordnung der Kantonsschule,1)
-erlässt folgendes Reglement:
+gestützt auf Artikel 8 Absatz 2 der Schulordnung der Kantonsschule1), *
+verordnet:
 
 1. Allgemeines
 Art. 1 *
@@ -37,7 +38,7 @@ Die Lernenden erhalten auf Ende des ersten Semesters ein Semesterzeugnis und auf
 Die Leistungen werden in ganzen oder halben Noten mit folgender Bedeutung bewertet: 6 = sehr gut, 5 = gut, 4 = genügend, 3 = ungenügend,
 2 = schwach, 1 = sehr schwach.
 3
-Bei den Freifächern kann an Stelle einer Note im Zeugnis «besucht» einge tragen werden.
+Bei den Freifächern kann an Stelle einer Note im Zeugnis «besucht» eingetragen werden.
 Art. 3
 
 Beurteilungsblätter
@@ -165,29 +166,21 @@ Weitere Fälle
 In allen übrigen Fällen entscheidet die Schulleitung.
 
 4. Schlussbestimmungen
-Art. 13
+Art. 13 *
 
-Berichterstattung
+……
 
-1
+Art. 14 *
 
-Dem Kantonsschulrat ist über die Promotionsentscheide und über die
-Wechsel der Berufsfelder schriftlich Bericht zu erstatten.
-Art. 14
+……
 
-Beschwerderecht
-
-1
-
-Gegen Promotionsentscheide kann innerhalb von zehn Tagen gemäss Artikel 32 der Schulordnung beim Kantonsschulrat Beschwerde geführt werden.
 Art. 15
 
 Inkrafttreten
 
 1
 
-Dieses Reglement tritt am 1. August 2002 in Kraft und ersetzt dasjenige
-vom 14. November 1989.
+Diese Verordnungt tritt am 1. August 2002 in Kraft und ersetzt das Promotionsreglement für die Diplommittelschule vom 14. November 1989. *
 2
 Die Klasse 5u (Schuljahr 2002/03) wird noch nach dem früheren Reglement
 promoviert.
@@ -257,6 +250,56 @@ totalrevidiert
 
 SBE IX/2 134
 
+03.07.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 55
+
+03.07.2014
+
+01.09.2014
+
+Ingress
+
+geändert
+
+SBE 2014 55
+
+03.07.2014
+
+01.09.2014
+
+Art. 13
+
+aufgehoben
+
+SBE 2014 55
+
+03.07.2014
+
+01.09.2014
+
+Art. 14
+
+aufgehoben
+
+SBE 2014 55
+
+03.07.2014
+
+01.09.2014
+
+Art. 15 Abs. 1
+
+geändert
+
+SBE 2014 55
+
 4
 
 IV B/4/8
@@ -281,6 +324,26 @@ Erlasstitel
 geändert
 
 SBE IX/2 134
+
+Erlasstitel
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 55
+
+Ingress
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 55
 
 Art. 1
 
@@ -321,5 +384,35 @@ Art. 11
 totalrevidiert
 
 SBE IX/2 134
+
+Art. 13
+
+03.07.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 55
+
+Art. 14
+
+03.07.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 55
+
+Art. 15 Abs. 1
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 55
 
 5
