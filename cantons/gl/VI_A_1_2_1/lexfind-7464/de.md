@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI A/1/2/1"
 title: "Verordnung über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/1/2/1/versions/906/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/1/2/1/versions/1668/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7464"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden
 
 (Finanzhaushaltverordnung; FHV)
 
-Vom 21.04.2010 (Stand 01.01.2011)
+Vom 21.04.2010 (Stand 01.09.2014)
 
 Der Landrat,
 
@@ -27,14 +27,14 @@ beschliesst:
 
 ###### Art. 1 Grenzbeträge
 
-<sup>1</sup> Ausgaben des Verwaltungsvermögens von Kanton und Gemeinden mit einer mehrjährigen Nutzungsdauer sind über die Investitionsrechnungen zu buchen, wenn der Bruttobetrag folgende Aktivierungsgrenzen überschreitet:
+<sup>1</sup> Ausgaben des Verwaltungsvermögens von Kanton und Gemeinden mit einer mehrjährigen Nutzungsdauer sind über die Investitionsrechnung zu buchen, wenn der Bruttobetrag folgende Aktivierungsgrenzen überschreitet: \*
 
 - a. Kanton: 300 000 Franken;
 - b. Gemeinden: 100 000 Franken.
 
 ###### Art. 2 Investitionen unterhalb der Aktivierungsgrenzen
 
-<sup>1</sup> Unter den Aktivierungsgrenzen liegende Ausgaben mit Investitionscharakter können über die Laufenden Rechnungen gebucht werden.
+<sup>1</sup> Unter den Aktivierungsgrenzen liegende Ausgaben mit Investitionscharakter können über die Erfolgsrechnung gebucht werden. \*
 
 # 2. Verzinsung der Spezialfinanzierungen (Art. 55 Abs. 4 FHG)
 
@@ -46,7 +46,7 @@ beschliesst:
 
 # 3. Abschreibung des Verwaltungsvermögens (Art. 61 Abs. 2 und 3 FHG)
 
-###### Art. 4 Ordentliche Abschreibung
+###### Art. 4 Planmässige Abschreibung \*
 
 <sup>1</sup> Für das Verwaltungsvermögen gelten je Anlagekategorie die folgenden angenommenen Nutzungsdauern und Abschreibungssätze (degressiv):
 
@@ -77,7 +77,7 @@ beschliesst:
 
 ###### Art. 5 Ablauf der Abschreibungsdauer
 
-<sup>1</sup> Der nach Ablauf der angenommenen Nutzungsdauer verbleibende Restbetrag der ursprünglichen Investition wird zusammen mit der letzten Abschreibungstranche auf den Erinnerungsfranken abgeschrieben. Die abgeschriebenen Investitionen sind aus den Minus-Aktivkonten auszubuchen.
+<sup>1</sup> Der nach Ablauf der angenommenen Nutzungsdauer verbleibende Restbetrag der ursprünglichen Investition wird zusammen mit der letzten Abschreibungstranche auf den Erinnerungsfranken oder auf Null abgeschrieben. Die abgeschriebenen Investitionen sind aus den Minus-Aktivkonten auszubuchen. \*
 
 ###### Art. 6 Zusätzliche Abschreibung
 
@@ -89,7 +89,7 @@ beschliesst:
 
 <sup>1</sup> Bei durch die kantonale Bausteuer finanzierten Objekten gelten die spezialrechtlichen Bestimmungen.
 
-<sup>2</sup> Die unter die Strassenverkehrsgesetzgebung fallenden Anlagen, wie Kantonsstrassen, Lärmschutzvorrichtungen und Radrouten, werden gemäss Strassenverkehrsgesetz abgeschrieben. Die Differenzen zwischen effektiven und ordentlichen Abschreibungen müssen als zusätzliche Abschreibungen ausgewiesen und verbucht werden.
+<sup>2</sup> Die unter die Strassenverkehrsgesetzgebung fallenden Anlagen, wie Kantonsstrassen, Lärmschutzvorrichtungen und Radrouten, werden gemäss Strassenverkehrsgesetz abgeschrieben. Die Differenzen zwischen effektiven und planmässigen Abschreibungen müssen als zusätzliche Abschreibungen ausgewiesen und verbucht werden. \*
 
 # 4. Konsolidierung (Art. 62 FHG)
 
@@ -101,12 +101,7 @@ beschliesst:
   -  Landrat, Regierungsrat, kantonale Kommissionen, kantonale Verwaltung, unselbstständige Anstalten,
   -  Gemeindeversammlung, Gemeindeparlament, Gemeinderäte, Gemeindekommissionen, Gemeindeverwaltungen, unselbstständige Anstalten der Gemeinden inkl. der Vorsteherschaften und der Delegiertenversammlungen der Zweckverbände;
 - b. Konsolidierungskreis 2: gerichtliche Behörden, Gerichtsverwaltung;
-- c. Konsolidierungskreis 3: juristische Personen des öffentlichen Rechts sowie weitere Behörden und Organisationen, auf die mindestens eines der folgenden Merkmale zutrifft:
-  -  das öffentliche Gemeinwesen ist Träger dieser Organisationen,
-  -  das öffentliche Gemeinwesen ist in massgeblicher Weise an diesen Organisationen beteiligt,
-  -  das öffentliche Gemeinwesen leistet in massgeblicher Weise Betriebsbeiträge an diese Organisationen,
-  -  das öffentliche Gemeinwesen kann diese Organisationen in massgeblicher Weise beeinflussen,
-  -  das öffentliche Gemeinwesen weist Verpflichtungen gegenüber diesen Organisationen auf.
+- c. \* Konsolidierungskreis 3: juristische Personen des öffentlichen Rechts sowie weitere Behörden und Organisationen, auf die mindestens eines der in Artikel 62 Absatz 2 FHG aufgeführten Merkmale zutrifft.
 
 <sup>2</sup> Die Konsolidierungskreise 1 und 2 sind zwingend zu konsolidieren (Vollkonsolidierung).
 
@@ -132,7 +127,7 @@ beschliesst:
 
 <sup>1</sup> Einlagen in und Entnahmen aus Vorfinanzierungskonten müssen in der Erfolgsrechnung als ausserordentliche Ausgaben und Einnahmen verbucht werden.
 
-<sup>2</sup> Die Vorfinanzierung ist analog der Nutzungsdauer in jährlichen Tranchen im Betrag der ordentlichen Abschreibungen zu Gunsten der Erfolgsrechnung aufzulösen, und zwar ab Nutzungsbeginn.
+<sup>2</sup> Die Vorfinanzierung ist analog der Nutzungsdauer in jährlichen Tranchen im Betrag der planmässigen Abschreibungen zu Gunsten der Erfolgsrechnung aufzulösen, und zwar ab Nutzungsbeginn. \*
 
 ###### Art. 12 Auflösung
 
@@ -152,15 +147,15 @@ beschliesst:
 
 # 7. Handbuch und Musterkontoplan
 
-###### Art. 14 Handbuch des Harmonisierten Rechnungswesens 2
+###### Art. 14 Handbuch Harmonisiertes Rechnungslegungsmodell 2 \*
 
-<sup>1</sup> Das Handbuch des Harmonisierten Rechnungswesens 2 (HRM2) ist für den Kanton und die Glarner Gemeinden sowie für die weiteren dem Finanzhaushaltgesetz unterstellten Organisationen verbindlich; es enthält die Vorschriften zum Finanzhaushaltgesetz und zur Finanzhaushaltverordnung.
+<sup>1</sup> Das Handbuch Harmonisiertes Rechnungslegungsmodell 2 (HRM2) ist für den Kanton und die Glarner Gemeinden sowie für die weiteren dem Finanzhaushaltgesetz unterstellten Organisationen verbindlich; es enthält die Vorschriften zum Finanzhaushaltgesetz und zur Finanzhaushaltverordnung. \*
 
 <sup>2</sup> Der Regierungsrat erlässt die Vorschriften des Handbuchs.
 
 ###### Art. 15 Musterkontoplan
 
-<sup>1</sup> Der Musterkontoplan bildet die Verbuchungsvorschriften des HRM2 ab. Er ist für den Kanton, die Gemeinden und die weiteren dem Finanzhaushaltgesetz unterstellten Organisationen (Art. 2 FHG) verbindlich.
+<sup>1</sup> Der Musterkontoplan bildet die Verbuchungsvorschriften des HRM2 ab. Er ist für den Kanton, die Gemeinden und die weiteren dem Finanzhaushaltgesetz unterstellten Organisationen verbindlich. \*
 
 <sup>2</sup> Der Regierungsrat erstellt den Musterkontoplan.
 
@@ -183,11 +178,41 @@ SBE XI/5 318
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.04.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XI/5 318 |
+| 25.06.2014 | 01.09.2014 | Art. 1 Abs. 1 | geändert | SBE 2014 48 |
+| 25.06.2014 | 01.09.2014 | Art. 2 Abs. 1 | geändert | SBE 2014 48 |
+| 25.06.2014 | 01.09.2014 | Art. 4 | Sachüberschrift geänd. | SBE 2014 48 |
+| 25.06.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 48 |
+| 25.06.2014 | 01.09.2014 | Art. 7 Abs. 2 | geändert | SBE 2014 48 |
+| 25.06.2014 | 01.09.2014 | Art. 8 Abs. 1, c. | geändert | SBE 2014 48 |
+| 25.06.2014 | 01.09.2014 | Art. 8 Abs. 1, c., 1. | aufgehoben | SBE 2014 48 |
+| 25.06.2014 | 01.09.2014 | Art. 8 Abs. 1, c., 2. | aufgehoben | SBE 2014 48 |
+| 25.06.2014 | 01.09.2014 | Art. 8 Abs. 1, c., 3. | aufgehoben | SBE 2014 48 |
+| 25.06.2014 | 01.09.2014 | Art. 8 Abs. 1, c., 4. | aufgehoben | SBE 2014 48 |
+| 25.06.2014 | 01.09.2014 | Art. 8 Abs. 1, c., 5. | aufgehoben | SBE 2014 48 |
+| 25.06.2014 | 01.09.2014 | Art. 11 Abs. 2 | geändert | SBE 2014 48 |
+| 25.06.2014 | 01.09.2014 | Art. 14 | Sachüberschrift geänd. | SBE 2014 48 |
+| 25.06.2014 | 01.09.2014 | Art. 14 Abs. 1 | geändert | SBE 2014 48 |
+| 25.06.2014 | 01.09.2014 | Art. 15 Abs. 1 | geändert | SBE 2014 48 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.04.2010 | 01.01.2011 | Erstfassung | SBE XI/5 318 |
+| Art. 1 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 48 |
+| Art. 2 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 48 |
+| Art. 4 | 25.06.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 48 |
+| Art. 5 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 48 |
+| Art. 7 Abs. 2 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 48 |
+| Art. 8 Abs. 1, c. | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 48 |
+| Art. 8 Abs. 1, c., 1. | 25.06.2014 | 01.09.2014 | aufgehoben | SBE 2014 48 |
+| Art. 8 Abs. 1, c., 2. | 25.06.2014 | 01.09.2014 | aufgehoben | SBE 2014 48 |
+| Art. 8 Abs. 1, c., 3. | 25.06.2014 | 01.09.2014 | aufgehoben | SBE 2014 48 |
+| Art. 8 Abs. 1, c., 4. | 25.06.2014 | 01.09.2014 | aufgehoben | SBE 2014 48 |
+| Art. 8 Abs. 1, c., 5. | 25.06.2014 | 01.09.2014 | aufgehoben | SBE 2014 48 |
+| Art. 11 Abs. 2 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 48 |
+| Art. 14 | 25.06.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 48 |
+| Art. 14 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 48 |
+| Art. 15 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 48 |
 
 [^1]: GS VI A /1/2
