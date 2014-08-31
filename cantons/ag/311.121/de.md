@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "311.121"
 title: "Verordnung über die Berufe, Organisationen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/311.121/versions/1629/show_as_json"
+version: "2014-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/311.121/versions/2004/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1461"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Berufe, Organisationen und Betriebe im Gesundheitswesen
 
 (VBOB)
 
-Vom 11.11.2009 (Stand 01.01.2013)
+Vom 11.11.2009 (Stand 01.09.2014)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -40,7 +40,7 @@ beschliesst:
 
 <sup>2</sup> Insbesondere ist es für das Bewilligungswesen gemäss den §§ 4–21 und 25–27, für Aufsicht, Verbot und Disziplinarmassnahmen gemäss den §§ 22–24 sowie für Aufsicht und Massnahmen gemäss den §§ 48 und 49 GesG zuständig.
 
-<sup>3</sup> Das Departement ist die gemäss Art. 41 des Bundesgesetzes über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni 2006[^2] zuständige Behörde.
+<sup>3</sup> Das Departement ist die gemäss Art. 41 des Bundesgesetzes über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni 2006[^2] und Art. 28 des Bundesgesetzes über die Psychologieberufe (Psychologieberufegesetz, PsyG) vom 18. März 2011[^3] zuständige Behörde. \*
 
 # 2. Gemeinsame Bestimmungen zum Bewilligungs- und Meldeverfahren
 
@@ -82,17 +82,17 @@ beschliesst:
 
 ###### § 7 Meldeverfahren
 
-<sup>1</sup> Meldungen für 90-Tage Dienstleistungserbringende sind dem Departement rechtzeitig schriftlich unter Beilage der erforderlichen Unterlagen und Angaben einzureichen. Der Meldung sind in Kopie insbesondere beizulegen
+<sup>1</sup> Meldungen für 90-Tage Dienstleistungserbringende mit Berufsausübungsbewilligung in einem anderen Kanton sind dem Departement rechtzeitig schriftlich unter Beilage der erforderlichen Unterlagen und Angaben einzureichen. Der Meldung sind in Kopie insbesondere beizulegen: \*
 
 - a) Diplom beziehungsweise Ausbildungsabschluss,
 - b) Angaben zu Beginn und Dauer der Tätigkeit sowie Ort der Ausübung,
-- c) gültige Berufsausübungsbewilligung des anderen Kantons beziehungsweise Staates,
+- c) \* gültige Berufsausübungsbewilligung des anderen Kantons,
 - d) aktuelle Unbedenklichkeitsbestätigung der zuständigen Gesundheitsbehörde und
 - e) tabellarischer Lebenslauf.
 
-<sup>2</sup> Ausländische Dienstleistungserbringende haben auf Verlangen zusätzlich insbesondere folgende Unterlagen einzureichen
+<sup>2</sup> Bei ausländischen Dienstleistungserbringenden finden die Bestimmungen des BGMD[^4] sowie Art. 10 Abs. 2, Art. 11 und Art. 12 Abs. 1, 3 und 4 der VMD[^5] analoge Anwendung. Weiter sind auf Verlangen insbesondere einzureichen: \*
 
-- a) Nachweis über gute Kenntnisse der deutschen Sprache,
+- a) \* Nachweis über gute Kenntnisse der deutschen Sprache, wobei dieser in der Regel in Form eines offiziellen Sprachdiploms mit Sprachniveau mindestens B2 gemäss dem Gemeinsamen Europäischen Referenzrahmen für Sprachen (GER) zu erbringen ist,
 - b) beglaubigte Übersetzung der Dokumente, falls sie nicht in einer schweizerischen Amtssprache abgefasst sind.
 
 <sup>3</sup> Das Departement kann zusätzliche Unterlagen einfordern.
@@ -107,7 +107,7 @@ beschliesst:
 
 ###### § 8 Bestätigung
 
-<sup>1</sup> Das Departement teilt der meldepflichtigen Person schriftlich mit, ob sie die Tätigkeit aufnehmen kann.
+<sup>1</sup> Das Departement teilt der gemäss § 7 Abs. 1 meldepflichtigen Person schriftlich mit, ob sie die Tätigkeit aufnehmen kann. \*
 
 <sup>2</sup> Die Tätigkeit darf erst aufgenommen werden, wenn die Bestätigung vorliegt.
 
@@ -128,12 +128,17 @@ beschliesst:
 
 <sup>2</sup> Inhaberinnen und Inhaber eines ausländischen Diploms oder Ausbildungsabschlusses haben auf Verlangen zusätzlich folgende Unterlagen einzureichen:
 
-- a) Nachweis über gute Kenntnisse der deutschen Sprache,
+- a) \* Nachweis über gute Kenntnisse der deutschen Sprache, wobei dieser in der Regel in Form eines offiziellen Sprachdiploms mit Sprachniveau mindestens B2 gemäss dem Gemeinsamen Europäischen Referenzrahmen für Sprachen (GER) zu erbringen ist,
 - b) beglaubigte Übersetzung der Dokumente, falls sie nicht in einer schweizerischen Landessprache abgefasst sind.
+
+<sup>2 <sup>bis</sup></sup> Bei Gesuchen um Erteilung einer Bewilligung gemäss § 4 GesG sind zusätzlich folgende Nachweise zu erbringen: \*
+
+- a) Vorliegen einer ausreichenden Haftpflichtversicherung oder andere, gleichwertige Sicherheiten und
+- b) Angaben zu zweckmässigen Räumen, erforderlichen Geräten und Hilfsmitteln.
 
 <sup>3</sup> Die Bewilligungsbehörde kann bei Bedarf weitere Unterlagen und Angaben verlangen, insbesondere ein Arztzeugnis, das sich über den Gesundheitszustand der gesuchstellenden Person im Hinblick auf die Berufsausübung ausspricht.
 
-<sup>4</sup> Personen, welche die beantragte Tätigkeit bereits in einem andern Kanton oder Staat selbstständig ausgeübt haben, haben neben einer gültigen Berufsausübungsbewilligung eine Bescheinigung der zuständigen Aufsichtsbehörde über die Rechtmässigkeit und Unbedenklichkeit der dortigen Tätigkeit beizubringen.
+<sup>4</sup> Personen, welche die beantragte Tätigkeit bereits in einem andern Kanton oder Staat selbstständig ausgeübt haben, haben neben einer gültigen Berufsausübungsbewilligung eine aktuelle Bescheinigung der zuständigen Aufsichtsbehörde über die Rechtmässigkeit und Unbedenklichkeit der dortigen Tätigkeit beizubringen. \*
 
 <sup>5</sup> Bei Gesuchen, die diesen Anforderungen nicht genügen, ist eine angemessene Nachfrist zur Verbesserung anzusetzen, unter Androhung des Nichteintretens.
 
@@ -162,7 +167,9 @@ beschliesst:
 
 <sup>2</sup> Die Berufsausübungsbewilligung ist für das ganze Kantonsgebiet gültig.
 
-<sup>3</sup> Sie berechtigt zur fachlich selbstständigen Tätigkeit unabhängig davon, ob der Beruf wirtschaftlich selbstständig ausgeübt wird. Die Bewilligungsinhaberin oder der Bewilligungsinhaber ist gegenüber der Aufsichtsbehörde für ihr oder sein Handeln verantwortlich.
+<sup>3</sup> Sie berechtigt zur fachlich selbstständigen Ausübung unabhängig davon, ob der Beruf wirtschaftlich selbstständig ausgeübt wird. Die Bewilligungsinhaberin oder der Bewilligungsinhaber ist gegenüber der Aufsichtsbehörde für ihr oder sein Handeln verantwortlich. \*
+
+<sup>4</sup> Als selbstständige Ausübung gilt sowohl die privatwirtschaftliche Berufsausübung in eigener fachlicher Verantwortung als auch die Berufsausübung in eigener fachlicher Verantwortung im öffentlichen Dienst von Kanton und Gemeinden, soweit nicht andere Bestimmungen vorgehen. \*
 
 ###### § 11 Befreiung von der Bewilligungspflicht
 
@@ -185,7 +192,7 @@ beschliesst:
 
 ###### § 15 Ergotherapie
 
-<sup>1</sup> Die Bewilligung zur selbstständigen Tätigkeit als Ergotherapeutin oder Ergotherapeut setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über die Erfüllung der in Art. 48 der Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^3] genannten Anforderungen ausweist.
+<sup>1</sup> Die Bewilligung zur selbstständigen Tätigkeit als Ergotherapeutin oder Ergotherapeut setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über die Erfüllung der in Art. 48 der Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^6] genannten Anforderungen ausweist.
 
 <sup>2</sup> Die Beschäftigung von Mitarbeitenden löst die Bewilligungspflicht als Organisation gemäss § 37 aus.
 
@@ -203,7 +210,7 @@ beschliesst:
 
 ###### § 19 Medizinische Massage
 
-<sup>1</sup> Die Bewilligung zur selbstständigen Tätigkeit als medizinische Masseurin oder medizinischer Masseur setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über ein eidgenössisches Diplom mit höherer Fachprüfung ausweist.
+<sup>1</sup> Die Bewilligung zur selbstständigen Tätigkeit als medizinische Masseurin oder medizinischer Masseur setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über einen eidgenössischen Fachausweis oder einen als gleichwertig anerkannten Ausbildungsabschluss ausweist. \*
 
 ###### § 20 Osteopathie
 
@@ -231,19 +238,17 @@ beschliesst:
 
 ###### § 25 Psychotherapie
 
-<sup>1</sup> Die Bewilligung zur selbstständigen Tätigkeit als Psychotherapeutin oder Psychotherapeut setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller ausweist über
+<sup>1</sup> Die Bewilligung zur selbstständigen Tätigkeit als Psychotherapeutin oder Psychotherapeut richtet sich nach Bundesrecht. \*
 
-- a) einen anerkannten Hochschulabschluss (Master) in Psychologie einschliesslich Psychopathologie,
-- b) eine abgeschlossene psychotherapeutische Spezialausbildung, in mindestens einer bei der Behandlung von psychischen und psychosomatischen Störungen anerkannten und bewährten Psychotherapiemethode, umfassend Theorie, Selbsterfahrung und Supervision, und
-- c) eine im Anschluss an die Spezialausbildung einjährige psychotherapeutische Tätigkeit in unselbstständiger Stellung entweder
-  -  an einer Institution unter der Verantwortung einer Fachärztin oder eines Facharztes Psychiatrie und Psychotherapie oder einer psychologischen Psychotherapeutin oder eines psychologischen Psychotherapeuten mit einer Ausbildung gemäss lit. a und b, oder
-  -  in der Praxis einer psychotherapeutischen Fachperson mit Berufsausübungsbewilligung.
+- a) \* …
+- b) \* …
+- c) \* …
 
 ## 3.3. Unselbstständige Tätigkeit
 
 ###### § 26 Qualifikation
 
-<sup>1</sup> Universitäre Medizinalpersonen werden gemäss § 8 GesG zur Assistenz bewilligt, wenn sie in fachlicher Hinsicht die Bewilligungsvoraussetzungen nach Art. 15 und 36 Abs. 1 MedBG erfüllen.
+<sup>1</sup> Universitäre Medizinalpersonen werden gemäss § 8 GesG zur Assistenz bewilligt, wenn sie in fachlicher Hinsicht die Bewilligungsvoraussetzungen gemäss Art. 15 und 36 Abs. 1 MedBG erfüllen. Des Weiteren haben sie die Voraussetzungen gemäss § 5 Abs. 1 lit. b und c GesG zu erfüllen. \*
 
 ###### § 27 Assistentenbewilligung
 
@@ -261,15 +266,13 @@ beschliesst:
 
 <sup>2</sup> Die fachlich unselbstständig tätige Person darf nur in der Praxis beziehungsweise dem Geschäft der Bewilligungsinhaberin oder des Bewilligungsinhabers eingesetzt werden.
 
-###### § 29 Registereintrag
-
-<sup>1</sup> Das Departement nimmt bei Assistenztätigkeiten gemäss § 8 GesG nach erfolgter Bewilligungserteilung einen Registereintrag gemäss Art. 7 Abs. 2 Verordnung über das Register der universitären Medizinalberufe (Registerverordnung MedBG) vom 15. Oktober 2008[^4] vor.
+###### § 29 \* …
 
 ## 3.4. Stellvertretungen gemäss den §§ 9 und 27 GesG
 
 ###### § 30 Qualifikation
 
-<sup>1</sup> Die Stellvertretung gemäss den §§ 9 und 27 GesG hat in fachlicher Hinsicht grundsätzlich über sämtliche Voraussetzungen, welche für die Erteilung einer Berufsausübungsbewilligung nötig sind, zu verfügen.
+<sup>1</sup> Die Stellvertretung gemäss den §§ 9 und 27 GesG hat in fachlicher Hinsicht grundsätzlich über sämtliche Voraussetzungen, welche für die Erteilung einer Berufsausübungsbewilligung nötig sind, zu verfügen. Des Weiteren hat sie die Voraussetzungen gemäss § 5 Abs. 1 lit. b und c GesG zu erfüllen. \*
 
 <sup>2</sup> Bei Ärztinnen und Ärzten kann bei genügender fachlicher Qualifikation der Stellvertretung sowie bei Aufsicht durch eine räumlich nahe tätige Bewilligungsinhaberin oder einen Bewilligungsinhaber oder bei Aufsicht durch ein nahe gelegenes Spital auf den Weiterbildungstitel verzichtet werden.
 
@@ -283,9 +286,9 @@ beschliesst:
 
 <sup>3</sup> Die Bewilligung kann auf zwei Personen aufgeteilt werden. Das Pensum darf gesamthaft nicht mehr als 100 Stellenprozent betragen.
 
-<sup>4</sup> Erfolgt die Stellvertretung durch eine Medizinalperson, die im Kanton bereits eine entsprechende Berufsausübungsbewilligung besitzt, genügt eine Meldung mit den Angaben über die Personalien, den Umfang und die Zeitdauer der Stellvertretung.
+<sup>4</sup> Erfolgt die Stellvertretung durch eine Medizinalperson, die im Kanton Aargau bereits eine entsprechende Berufsausübungsbewilligung besitzt, genügt eine Meldung mit den Angaben über die Personalien, den Umfang und die Zeitdauer der Stellvertretung. \*
 
-<sup>5</sup> Erfolgt die Stellvertretung durch eine Medizinalperson, die in einem anderen Kanton eine gültige entsprechende Berufsausübungsbewilligung besitzt, sind zusätzlich jene Berufsausübungsbewilligung sowie eine Unbedenklichkeitsbestätigung einzureichen.
+<sup>5</sup> Erfolgt die Stellvertretung durch eine Medizinalperson, die in einem anderen Kanton eine gültige entsprechende Berufsausübungsbewilligung besitzt, sind zusätzlich zu den üblichen Unterlagen jene Berufsausübungsbewilligung sowie eine aktuelle Unbedenklichkeitsbestätigung einzureichen. \*
 
 <sup>6</sup> Stellvertreterinnen und Stellvertreter dürfen keine eigenen Assistentinnen oder Assistenten beschäftigen.
 
@@ -293,7 +296,7 @@ beschliesst:
 
 ###### § 32 Registereintrag
 
-<sup>1</sup> Das Departement nimmt bei Stellvertretertätigkeiten von Medizinalpersonen gemäss den §§ 9 und 27 GesG nach erfolgter Bewilligungserteilung einen Registereintrag gemäss Art. 7 Abs. 2 Registerverordnung MedBG vor.
+<sup>1</sup> … \*
 
 # 4. Bewilligungen an Organisationen und Betriebe im Gesundheitswesen
 
@@ -309,7 +312,8 @@ beschliesst:
 - d) Nachweis über eine zweckmässige Führungsorganisation, welche die Verantwortlichkeiten und Kompetenzen der gesamtverantwortlichen Leitungsperson aufzeigt,
 - e) Angaben zur Personalsituation (Stellenplan) inklusive Angaben zur Ausbildung,
 - f) Regelung der Stellvertretung und Angaben zu deren Qualifikationen,
-- g) Angaben zu Öffnungs- und Geschäftszeiten.
+- g) \* Angaben zu Öffnungs- und Geschäftszeiten und
+- h) \* Nachweis über eine ausreichende Haftpflichtversicherung oder über andere, gleichwertige Sicherheiten.
 
 <sup>2</sup> Die fachverantwortliche Leitungsperson hat den Nachweis zu erbringen,
 
@@ -329,7 +333,7 @@ dass sie
 
 ###### § 34 Bewilligung
 
-<sup>1</sup> Die Betriebsbewilligung wird auf die gesamtverantwortliche Leitungsperson und auf den bezeichneten Betrieb oder die Organisation ausgestellt.
+<sup>1</sup> Die Betriebsbewilligung wird auf die gesamtverantwortliche Leitungsperson und auf den bezeichneten Betrieb oder die Organisation ausgestellt. Bei verschiedenen Betriebsstandorten sind separate Bewilligungen notwendig. \*
 
 <sup>2</sup> Veränderte räumliche und betriebliche Verhältnisse wie örtliche Verlegung, Neu- oder Umbau und Wechsel der gesamtverantwortlichen Leitungsperson erfordern eine neue Bewilligung.
 
@@ -344,10 +348,12 @@ dass sie
 - c) Organisationen der Ergotherapie,
 - d) Organisationen der Krankenpflege und Hilfe zu Hause,
 - e) Laboratorien,
-- f) Abgabestellen für Mittel und Gegenstände gemäss Art. 35 Abs. 2 lit. g des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^5],
+- f) Abgabestellen für Mittel und Gegenstände gemäss Art. 35 Abs. 2 lit. g des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^7],
 - g) Transport- und Rettungsunternehmen,
 - h) ambulante ärztliche Einrichtungen gemäss Art. 35 Abs. 2 lit. n KVG,
-- i) Institutionen, die medizinische Forschung an Menschen betreiben.
+- i) \* Institutionen, die medizinische Forschung an Menschen betreiben,
+- j) \* Organisationen der Physiotherapie,
+- k) \* Organisationen der Ernährungsberatung.
 
 <sup>2</sup> Das Departement kann insbesondere bei Neubauten und Umbauten von Apotheken oder Drogerien eine provisorische Betriebsbewilligung erteilen, auch wenn noch nicht alle Bewilligungsvoraussetzungen vollständig erfüllt sind, der Aufnahme der Geschäftstätigkeit jedoch keine wesentlichen Gründe entgegenstehen. Nach vollständiger Erfüllung der Bewilligungsvoraussetzungen wird die definitive Betriebsbewilligung erteilt.
 
@@ -355,7 +361,7 @@ dass sie
 
 <sup>1</sup> Die Betriebsbewilligung setzt voraus, dass der Nachweis einer geeigneten Qualitätssicherung vorliegt und die Inspektion positiv verlaufen ist.
 
-<sup>2</sup> Die gesamtverantwortliche Leitungsperson der Apotheke hat die in Art. 40 KVV genannten Anforderungen zu erfüllen.
+<sup>2</sup> Die gesamtverantwortliche Leitungsperson der Apotheke hat die in Art. 40 KVV genannten Anforderungen zu erfüllen. Mindestens ein Jahr der verlangten zweijährigen praktischen Weiterbildung hat in einer öffentlichen Apotheke in der Schweiz zu erfolgen. \*
 
 <sup>3</sup> Wird zusammen mit der Apotheke eine Drogerie betrieben, lautet die Betriebsbewilligung auf beide Betriebe.
 
@@ -370,9 +376,9 @@ dass sie
 <sup>1</sup> Die Betriebsbewilligung setzt voraus, dass die Organisation die in Art. 51 lit. b–e KVV genannten Anforderungen erfüllt. Dabei hat sie sich auszuweisen
 
 - a) im Bereich der Krankenpflege über eine fachlich qualifizierte Leitung und
-- b) über eine Anlaufstelle und Koordinationsstelle für ihre Dienste im Einzugsgebiet.
+- b) \* über eine Anlaufstelle und Koordinationsstelle für ihre Dienste.
 
-<sup>2</sup> Das erforderliche Fachpersonal im Bereich der Krankenpflege gemäss Litera a–h hat sich über einen vom Bundesamt für Berufsbildung und Technologie (BBT) beziehungsweise vom Schweizerischen Roten Kreuz (SRK) anerkannten Abschluss wie folgt auszuweisen:
+<sup>2</sup> Das erforderliche Fachpersonal im Bereich der Krankenpflege gemäss Litera a–h hat sich über einen vom Bundesamt für Berufsbildung und Technologie (BBT), vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI) oder vom Schweizerischen Roten Kreuz (SRK) anerkannten Abschluss wie folgt auszuweisen: \*
 
 - a) Höhere Berufsbildung Pflege,
 - b) Ausbildung Diplomniveau I,
@@ -384,11 +390,13 @@ dass sie
 - h) Ausbildung Pflegeassistentin oder Pflegeassistent oder
 - i) Kurs Pflegehelferin oder Pflegehelfer SRK (im Minimum 120 Stunden Theorie und 10 Tage Praktikum).
 
+<sup>3</sup> Bei Bedarf kann das Departement Richtlinien insbesondere zu den notwendigen Stellenprozenten und deren Abdeckung durch Fachpersonal erlassen. \*
+
 ###### § 39 Laboratorien
 
 <sup>1</sup> Die Betriebsbewilligung setzt voraus, dass das Laboratorium die in Art. 53 lit. a und c–g sowie Art. 54 KVV genannten Anforderungen erfüllt. Dabei hat es sich über eine fachkundige Leitung und das erforderliche Fachpersonal auszuweisen.
 
-<sup>2</sup> Die Leitung muss die Voraussetzungen gemäss Art. 54 Abs. 3 KVV und Art. 42 der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995[^6] erfüllen.
+<sup>2</sup> Die Leitung muss die Voraussetzungen gemäss Art. 54 Abs. 3 KVV und Art. 42 der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995[^8] erfüllen.
 
 <sup>3</sup> Auf das Erfordernis der Berufsausübungsbewilligung gemäss § 26 Abs. 1 lit. c GesG wird verzichtet.
 
@@ -400,18 +408,18 @@ dass sie
 
 ###### § 41 Transport- und Rettungsunternehmen
 
-<sup>1</sup> Die Betriebsbewilligung setzt voraus, dass das Transport- und Rettungsunternehmen vom Interverband für Rettungswesen anerkannt ist.
+<sup>1</sup> Die Betriebsbewilligung mit Berechtigung zu Primärtransporten (Notfalltransporten) setzt voraus, dass das Transport- und Rettungsunternehmen vom Interverband für Rettungswesen (IVR) anerkannt und der Einsatzleitstelle (ELS 144) angeschlossen ist. \*
 
-<sup>2</sup> Auf die Anerkennung durch den Interverband für Rettungswesen kann bei Unternehmen, die keine Notfalltransporte durchführen, verzichtet werden. In diesem Fall hat das Transport- und Rettungsunternehmen den Nachweis zu erbringen, dass es
+<sup>2</sup> Die Betriebsbewilligung mit Berechtigung zu Sekundärtransporten setzt voraus, dass anhand eines Expertenberichts des IVR der Nachweis erbracht ist, dass das Transport- und Rettungsunternehmen insbesondere \*
 
 - a) über qualifiziertes Personal in genügender Anzahl und die zum Betrieb notwendigen Transportmittel und Ausrüstungen verfügt und
-- b) der kantonalen Einsatzleitstelle (ELS) angeschlossen ist.
+- b) \* seine Koordinaten bei der ELS 144 hinterlegt hat.
 
-<sup>3</sup> Die in Absatz 2 lit. a genannten Kriterien orientieren sich an den vom Interverband für Rettungswesen herausgegebenen Richtlinien zur Anerkennung von Rettungsdiensten.
+<sup>3</sup> Gemäss Absatz 2 bewilligte Transport- und Rettungsunternehmen können bei Geeignetheit in Ausnahmefällen auf Anordnung der ELS 144 zu Primärtransporten aufgeboten werden. \*
 
 <sup>4</sup> Auf das Erfordernis der Berufsausübungsbewilligung gemäss § 26 Abs. 1 lit. c GesG wird verzichtet.
 
-<sup>5</sup> Das Departement kann zu den Richtlinien des Interverbandes Rettungswesen vollzugserläuternde Ausführungen erlassen.
+<sup>5</sup> Das Departement kann zu den Richtlinien des IVR vollzugserläuternde Ausführungen erlassen. \*
 
 <sup>6</sup> Es kann Transportunternehmen von der Bewilligungspflicht befreien, wenn sie generell keine vital gefährdeten Personen und keine Personen transportieren, bei denen während des Transports eine vitale Gefährdung eintreten kann.
 
@@ -419,11 +427,25 @@ dass sie
 
 <sup>1</sup> Die Betriebsbewilligung setzt voraus, dass die Einrichtung über ein medizinisches Versorgungskonzept unter Angabe der verschiedenen Fachdisziplinen und das erforderliche Fachpersonal verfügt.
 
+<sup>2</sup> Zusätzlich wird vorausgesetzt, dass mindestens zwei Ärztinnen beziehungsweise Ärzte mit Berufsausübungsbewilligung, welche die nötigen fachlichen Voraussetzungen mitbringen, in der Einrichtung tätig sind. \*
+
 ###### § 43 Institution, die medizinische Forschung an Menschen betreiben
 
 <sup>1</sup> Die Betriebsbewilligung setzt voraus, dass die Institution über eine fachkundige Leitung und genügend Personal verfügt, welche Gewähr für eine korrekte Tätigkeit bieten.
 
 <sup>2</sup> Auf das Erfordernis der Berufsausübungsbewilligung gemäss § 26 Abs. 1 lit. c GesG wird verzichtet.
+
+###### § 43a \* Organisationen der Physiotherapie
+
+<sup>1</sup> Die Betriebsbewilligung setzt voraus, dass die Organisation die in Art. 52a lit. b–e KVV genannten Anforderungen erfüllt.
+
+<sup>2</sup> Das erforderliche Fachpersonal muss über eine Ausbildung gemäss Art. 47 Abs. 1 lit. a KVV verfügen.
+
+###### § 43b \* Organisationen der Ernährungsberatung
+
+<sup>1</sup> Die Betriebsbewilligung setzt voraus, dass die Organisation die in Art. 52b lit. b–e KVV genannten Anforderungen erfüllt.
+
+<sup>2</sup> Das erforderliche Fachpersonal muss über eine Ausbildung gemäss Art. 50a Abs. 1 lit. a KVV verfügen.
 
 ## 4.3. Stellvertretungen gemäss § 27 GesG
 
@@ -451,7 +473,7 @@ dass sie
 
 <sup>2</sup> Für die maximal 40%ige Abwesenheit innerhalb dieser Normalöffnungszeit kann sie eine Stellvertretung bezeichnen. Diese hat die Voraussetzungen gemäss § 30 zu erfüllen.
 
-<sup>3</sup> Für eine Öffnungszeit von über 44–60 Stunden pro Woche kann sich die gesamtverantwortliche Leitungsperson durch eine Drogistin oder einen Drogisten mit eidgenössischem Fähigkeitszeugnis und dem zusätzlichen Nachweis von zwei Jahren praktischer Tätigkeit vertreten lassen.
+<sup>3</sup> Für eine Öffnungszeit von über 44–60 Stunden pro Woche kann sich die gesamtverantwortliche Leitungsperson durch eine Drogistin oder einen Drogisten mit eidgenössischem Fähigkeitszeugnis und dem zusätzlichen Nachweis von zwei Jahren praktischer Tätigkeit oder dem zusätzlichen Nachweis über die erfolgreiche Absolvierung des Stellvertreterkurses des Schweizerischen Drogistenverbands vertreten lassen. \*
 
 <sup>4</sup> Ab einer Öffnungszeit von über 60 Stunden pro Woche hat die Stellvertretung die Voraussetzungen gemäss § 30 zu erfüllen.
 
@@ -559,7 +581,7 @@ dass sie
 
 <sup>1</sup> Zuständige Behörden gemäss § 21 Abs. 3 GesG sind für
 
-- a) \* den Schutz des Kindeswohls die Kindes- und Erwachsenenschutzbehörde, die Abklärungsstellen gemäss § 63 Abs. 1 und 2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^7], die Anlaufstelle gegen häusliche Gewalt oder die Kinderschutzgruppen an den Kantonsspitälern Aarau und Baden,
+- a) \* den Schutz des Kindeswohls die Kindes- und Erwachsenenschutzbehörde, die Abklärungsstellen gemäss § 63 Abs. 1 und 2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^9], die Anlaufstelle gegen häusliche Gewalt oder die Kinderschutzgruppen an den Kantonsspitälern Aarau und Baden,
 - b) \* den Erwachsenenschutz die Kindes- und Erwachsenenschutzbehörde, die Abklärungsstellen gemäss § 63 Abs. 1 und 2 EG ZGB oder die Anlaufstelle gegen häusliche Gewalt,
 - c) \* die Prüfung einer fürsorgerischen Unterbringung die im Rahmen der Gesetzgebung über die fürsorgerische Unterbringung zur Unterbringung Berechtigten,
 - d) die Anzeigeerstattung für Wahrnehmungen, die auf Verbrechen oder Vergehen schliessen lassen, die Strafverfolgungsbehörden,
@@ -571,10 +593,7 @@ dass sie
 
 ###### § 62 Übergangsrecht
 
-<sup>1</sup> Während einer Übergangsfrist von fünf Jahren ab Inkrafttreten dieser Verordnung genügt in fachlicher Hinsicht für die Bewilligung zur selbstständigen Tätigkeit als medizinische Masseurin oder medizinischer Masseur der Nachweis über
-
-- a) einen eidgenössischen Fachausweis oder einen als gleichwertig anerkannten Ausbildungsabschluss und
-- b) eine im Anschluss an die Ausbildung zweijährige praktische Tätigkeit in unselbstständiger Stellung in der Schweiz.
+<sup>1</sup> … \*
 
 <sup>2</sup> Während einer Übergangsfrist von drei Jahren ab Inkrafttreten dieser Verordnung genügt in fachlicher Hinsicht für die Bewilligung zur selbstständigen Tätigkeit als Pflegefachfrau oder Pflegefachmann auch der Nachweis einer abgeschlossenen Ausbildung Diplomniveau I.
 
@@ -583,11 +602,15 @@ dass sie
 - a) ein eidgenössisches Fähigkeitszeugnis oder einen als gleichwertig anerkannten Ausbildungsabschluss und
 - b) eine im Anschluss an die Ausbildung zweijährige praktische Tätigkeit in unselbstständiger Stellung in der Schweiz.
 
-<sup>4</sup> Während einer Übergangsfrist von drei Jahren ab Inkrafttreten dieser Verordnung genügt in fachlicher Hinsicht für die Bewilligung zur selbstständigen Tätigkeit als Psychotherapeutin oder Psychotherapeut der Nachweis der Anforderungen gemäss § 25 lit. a und b.
+<sup>4</sup> … \*
 
 <sup>5</sup> Bereits tätige Transport- und Rettungsunternehmen haben innert zwei Jahren seit Inkrafttreten dieser Verordnung ein Gesuch um Erteilung einer Bewilligung einzureichen.
 
 <sup>6</sup> Bereits tätige ambulante ärztliche Einrichtungen gemäss Art. 35 Abs. 2 lit. n KVG und Institutionen gemäss § 25 Abs. 1 lit. d GesG, haben innert einem Jahr seit Inkrafttreten dieser Verordnung ein Gesuch um Erteilung einer Bewilligung einzureichen.
+
+###### § 62a \* Übergangsrecht zur Änderung vom 25. Juni 2014
+
+<sup>1</sup> Bereits tätige Organisationen der Physiotherapie und der Ernährungsberatung gemäss Art. 52a und Art. 52b KVV haben innert zwei Jahren seit Inkrafttreten der Änderung vom 25. Juni 2014 ein Gesuch um Erteilung einer Bewilligung einzureichen.
 
 ###### § 63 Publikation und Inkrafttreten
 
@@ -615,20 +638,110 @@ Dr. Grünenfelder
 | 30.05.2012 | 01.01.2013 | § 61 Abs. 1, lit. a) | geändert | 2012/6-07 |
 | 30.05.2012 | 01.01.2013 | § 61 Abs. 1, lit. b) | geändert | 2012/6-07 |
 | 30.05.2012 | 01.01.2013 | § 61 Abs. 1, lit. c) | geändert | 2012/6-07 |
+| 25.06.2014 | 01.09.2014 | § 2 Abs. 3 | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 7 Abs. 1 | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 7 Abs. 1, lit. c) | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 7 Abs. 2 | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 7 Abs. 2, lit. a) | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 8 Abs. 1 | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 9 Abs. 2, lit. a) | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 9 Abs. 2 <sup>bis</sup> | eingefügt | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 9 Abs. 4 | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 10 Abs. 3 | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 10 Abs. 4 | eingefügt | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 19 Abs. 1 | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 25 Abs. 1 | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 25 Abs. 1, lit. a) | aufgehoben | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 25 Abs. 1, lit. b) | aufgehoben | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 25 Abs. 1, lit. c) | aufgehoben | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 26 Abs. 1 | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 29 | aufgehoben | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 30 Abs. 1 | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 31 Abs. 4 | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 31 Abs. 5 | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 32 Abs. 1 | aufgehoben | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 33 Abs. 1, lit. g) | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 33 Abs. 1, lit. h) | eingefügt | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 34 Abs. 1 | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 35 Abs. 1, lit. i) | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 35 Abs. 1, lit. j) | eingefügt | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 35 Abs. 1, lit. k) | eingefügt | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 36 Abs. 2 | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 38 Abs. 1, lit. b) | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 38 Abs. 2 | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 38 Abs. 3 | eingefügt | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 41 Abs. 1 | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 41 Abs. 2 | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 41 Abs. 2, lit. b) | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 41 Abs. 3 | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 41 Abs. 5 | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 42 Abs. 2 | eingefügt | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 43a | eingefügt | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 43b | eingefügt | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 47 Abs. 3 | geändert | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 62 Abs. 1 | aufgehoben | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 62 Abs. 4 | aufgehoben | 2014/4-07 |
+| 25.06.2014 | 01.09.2014 | § 62a | eingefügt | 2014/4-07 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.11.2009 | 01.01.2010 | Erstfassung | 2009 S. 421 |
+| § 2 Abs. 3 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 7 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 7 Abs. 1, lit. c) | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 7 Abs. 2 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 7 Abs. 2, lit. a) | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 8 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 9 Abs. 2, lit. a) | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 9 Abs. 2 <sup>bis</sup> | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
+| § 9 Abs. 4 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 10 Abs. 3 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 10 Abs. 4 | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
+| § 19 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 25 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 25 Abs. 1, lit. a) | 25.06.2014 | 01.09.2014 | aufgehoben | 2014/4-07 |
+| § 25 Abs. 1, lit. b) | 25.06.2014 | 01.09.2014 | aufgehoben | 2014/4-07 |
+| § 25 Abs. 1, lit. c) | 25.06.2014 | 01.09.2014 | aufgehoben | 2014/4-07 |
+| § 26 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 29 | 25.06.2014 | 01.09.2014 | aufgehoben | 2014/4-07 |
+| § 30 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 31 Abs. 4 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 31 Abs. 5 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 32 Abs. 1 | 25.06.2014 | 01.09.2014 | aufgehoben | 2014/4-07 |
+| § 33 Abs. 1, lit. g) | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 33 Abs. 1, lit. h) | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
+| § 34 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 35 Abs. 1, lit. i) | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 35 Abs. 1, lit. j) | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
+| § 35 Abs. 1, lit. k) | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
+| § 36 Abs. 2 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 38 Abs. 1, lit. b) | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 38 Abs. 2 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 38 Abs. 3 | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
+| § 41 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 41 Abs. 2 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 41 Abs. 2, lit. b) | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 41 Abs. 3 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 41 Abs. 5 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 42 Abs. 2 | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
+| § 43a | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
+| § 43b | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
+| § 47 Abs. 3 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 61 Abs. 1, lit. a) | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 61 Abs. 1, lit. b) | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 61 Abs. 1, lit. c) | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| § 62 Abs. 1 | 25.06.2014 | 01.09.2014 | aufgehoben | 2014/4-07 |
+| § 62 Abs. 4 | 25.06.2014 | 01.09.2014 | aufgehoben | 2014/4-07 |
+| § 62a | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
 
 [^1]: SAR 301.100
 [^2]: SR 811.11
-[^3]: SR 832.102
-[^4]: SR 811.117.3
-[^5]: SR 832.10
-[^6]: SR 832.112.31
-[^7]: SAR 210.100
+[^3]: SR 935.81
+[^4]: Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen (BGMD) vom 14. Dezember 2012 (SR 935.01)
+[^5]: Verordnung über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen (VMD) vom 26. Juni 2013 (SR 935.011)
+[^6]: SR 832.102
+[^7]: SR 832.10
+[^8]: SR 832.112.31
+[^9]: SAR 210.100
