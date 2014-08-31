@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 10"
 title: "Loi d'application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2014-05-24"
-source: "https://www.lexfind.ch/tolv/175513/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/175514/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31431"
 format: "pdf"
 ---
@@ -25,24 +25,23 @@ décrète ce qui suit :
 
 Chapitre I Dispositions générales
 Art. 1 (3) Compétences(6)
-1 Le département de la sécurité (22) (ci-après : département) est l’autorité cantonale de police des étrangers.
+1 Le département de la sécurité et de l’économie (24) (ci-après : département) est l’autorité cantonale de police des étrangers.
 2 Il exerce à ce titre toutes les fonctions relatives à la police des étrangers qui ne sont pas dévolues à une autorité fédérale ou que la législation cantonale n'attribue pas à une autre
 autorité (art. 97 et 98 de la loi fédérale). (13)
-3 Sont réservées les compétences du département de la solidarité et de l'emploi :
+3 Le département exerce en outre les compétences : (24)
 a) en matière de marché du travail;
 b) relatives au contrôle du respect de la loi fédérale et de ses ordonnances d'exécution en matière d'exercice d'une activité économique;
 c) relatives à l'application de la loi fédérale sur les conditions minimales de travail et de salaires applicables aux travailleurs détachés en Suisse et sur les mesures
 d'accompagnement, du 8 octobre 1999. (13)
 Art. 2 (3) Délégation de compétence
-1 Dans les limites fixées à l'article 1, alinéa 2, le département peut déléguer à l'office cantonal de la population la compétence de prendre toutes les mesures de police des étrangers, à
-l'exception des décisions de révocation de permis d'établissement.(13)
-2 Le département de la solidarité et de l’emploi peut déléguer tout ou partie de ses compétences à l'office cantonal de l'inspection et des relations du travail. (11)
+1 Dans les limites fixées à l'article 1, alinéa 2, le département peut déléguer à l'office cantonal de la population et des migrations (24) la compétence de prendre toutes les mesures de
+police des étrangers, à l'exception des décisions de révocation de permis d'établissement. (13)
+2 Le département (24) peut déléguer tout ou partie de ses compétences prévues à l’article 1, alinéa 3, (24) à l'office cantonal de l'inspection et des relations du travail. (11)
 Art. 3 (14) Recours
-1 Les décisions que le département ou l'office cantonal de la population prennent en matière de police des étrangers peuvent faire l'objet d'un recours auprès du Tribunal administratif
-de première instance(19).
-2 Les décisions du département de la solidarité et de l'emploi en matière de marché du travail, peuvent faire l'objet d'un recours auprès du Tribunal administratif de première
-instance(19) pour contrôle de la légalité de la décision attaquée. Le Conseil d'Etat reçoit copie du recours et, le cas échéant, peut inviter l'autorité de première instance à reconsidérer la
-décision entreprise.
+1 Les décisions que le département ou l'office cantonal de la population et des migrations (24) prennent en matière de police des étrangers peuvent faire l'objet d'un recours auprès du
+Tribunal administratif de première instance (19).
+2 Les décisions du département (24) en matière de marché du travail peuvent faire l'objet d'un recours auprès du Tribunal administratif de première instance (19) pour contrôle de la
+légalité de la décision attaquée. Le Conseil d'Etat reçoit copie du recours et, le cas échéant, peut inviter l'autorité de première instance à reconsidérer la décision entreprise.
 Art. 4 (23)
 
 Chapitre II(4) Dispositions particulières
@@ -50,8 +49,8 @@ Art. 5 (13) Mesures d’éloignement
 1 L'étranger peut être renvoyé ou expulsé aux conditions prévues à l'article 69, alinéa 1, de la loi fédérale.
 2 S'il a la possibilité de se rendre légalement dans plusieurs Etats, il peut être renvoyé ou expulsé dans le pays de son choix (art. 69, al. 2, de la loi fédérale).
 3 Exception faite des mesures d'éloignement sans décision formelle (art. 64, al. 1, et art. 65, al. 1, de la loi fédérale) ou relevant de la compétence directe des autorités fédérales (art.
-65, al. 2 et 3, et 68 de la loi fédérale), le renvoi est ordonné par l'office cantonal de la population (art. 66, al. 1, de la loi fédérale). Sur demande immédiate, l'office cantonal de la
-population rend une décision formelle de renvoi (art. 64, al. 2, de la loi fédérale).
+65, al. 2 et 3, et 68 de la loi fédérale), le renvoi est ordonné par l'office cantonal de la population et des migrations(24) (art. 66, al. 1, de la loi fédérale). Sur demande immédiate, l'office
+cantonal de la population et des migrations (24) rend une décision formelle de renvoi (art. 64, al. 2, de la loi fédérale).
 4 La police est l'autorité compétente pour procéder à l'exécution du renvoi ou de l'expulsion.
 Art. 6 (4) Mise en détention, assignation territoriale et mise en rétention (13)
 1 Afin d'assurer l'exécution d'une procédure de renvoi ou d'expulsion, l'étranger peut être mis en détention pendant la préparation de la décision sur son droit de séjour, aux conditions
@@ -70,7 +69,7 @@ Art. 6A (4) Fouille et perquisition
 2 La perquisition d'un appartement ou d'autres locaux peut être ordonnée lorsqu'il est présumé qu'un étranger faisant l'objet d'une décision de renvoi ou d'expulsion de première
 instance s'y trouve caché (art. 70, al. 2, de la loi fédérale).(13)
 Art. 7 (4) Autorités compétentes
-1 L'office cantonal de la population est compétent pour :
+1 L'office cantonal de la population et des migrations (24) est compétent pour :
 a) proposer à l’officier de police d’ordonner l’interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée (art. 74 de la loi fédérale); (21)
 b) demander au Tribunal administratif de première instance (20) de prolonger à chaque fois de 6 mois au plus l'interdiction de quitter un territoire assigné ou de pénétrer dans une
 région déterminée;
@@ -102,7 +101,7 @@ f) contrôler sur requête, a posteriori, la légalité de la rétention (art. 7
 g) statuer sur les demandes de levée de détention que l'étranger peut déposer en tout temps. (13)
 Art. 7A (4) Procédure devant l’officier de police
 1 Dès son interpellation, l'étranger est conduit devant un officier de police qui lui donne connaissance de la proposition de mise en rétention, d'assignation territoriale ou de mise en
-détention émanant de l'office cantonal de la population et lui donne l'occasion de s'exprimer à ce sujet.(13)
+détention émanant de l'office cantonal de la population et des migrations (24) et lui donne l'occasion de s'exprimer à ce sujet. (13)
 2 Si l'audition ne conduit pas à la remise en liberté, la décision motivée de mise en rétention, d'assignation territoriale ou de mise en détention est communiquée séance tenante à
 l'intéressé.(13)
 3 En cas de décision de mise en rétention ou d'assignation territoriale, un formulaire d'opposition est remis à l'étranger, dans une langue qu'il comprend, au moment de la notification.
@@ -121,8 +120,8 @@ Art. 8 (4) Saisine du Tribunal administratif de première instance (20)
 1 Les interdictions de quitter un territoire assigné ou de pénétrer dans une région déterminée peuvent faire l'objet d'une opposition auprès du Tribunal administratif de première
 instance(20), dans un délai de 10 jours à compter de leur notification, pour contrôle de leur légalité et de leur adéquation. L'opposition n'a pas d'effet suspensif. Les requêtes de contrôle
 de la légalité de la mise en rétention sont déposées dans un délai de 10 jours dès la notification de la décision.(13)
-2 S’il entend demander la prolongation de l’interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée, l’office cantonal de la population doit saisir le Tribunal
-administratif de première instance(20) d’une requête écrite et motivée, au plus tard 96 heures avant l’expiration des 6 mois d’interdiction.
+2 S’il entend demander la prolongation de l’interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée, l'office cantonal de la population et des migrations (24)
+doit saisir le Tribunal administratif de première instance(20) d’une requête écrite et motivée, au plus tard 96 heures avant l’expiration des 6 mois d’interdiction.
 3 Les ordres de mise ou de maintien en détention de l’officier de police sont transmis sans délai au Tribunal administratif de première instance (20) pour contrôle de la légalité et de
 l’adéquation de la détention.
 4 S’il entend demander la prolongation de la détention en vue de renvoi ou d’expulsion, pour insoumission ou pour non collaboration à l’obtention des documents de voyage, l’office
@@ -137,7 +136,8 @@ b) dans les 20 jours au plus après sa saisine en cas d'interdiction de pénétr
 une langue qu'il comprend et assortie d'un bon de transport.
 Le Tribunal administratif de première instance (20) peut confirmer, réformer ou annuler la décision de l'officier de police. (8)
 2 Il statue dans les 96 heures au plus qui suivent sa saisine sur les requêtes de prolongation de l'interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée
-par l'office cantonal de la population, sur les demandes de levée d'interdiction déposées par l'étranger et sur les requêtes du contrôle, a posteriori, de la légalité de la rétention. (13)
+par l'office cantonal de la population et des migrations (24), sur les demandes de levée d'interdiction déposées par l'étranger et sur les requêtes du contrôle, a posteriori, de la légalité de
+la rétention.(13)
 3 Il dispose de 96 heures au plus après la mise en détention pour examiner la légalité et l'adéquation de la détention. Il peut confirmer, réformer ou annuler la décision de l'officier de
 police; le cas échéant, il ordonne la mise en liberté de l'étranger.(13)
 4 Il statue dans les 8 jours ouvrables qui suivent sa saisine sur les requêtes de prolongation de détention de l’office cantonal de la population et des migrations ou sur les demandes de
@@ -164,17 +164,16 @@ Art. 12A(4) Exécution de la rétention et de la détention (13)
 structure communautaire.(13)
 2 Les conditions d’exécution de la détention sont régies par le chapitre troisième du Concordat sur l’exécution de la détention administrative à l’égard des étrangers, du 4 juillet 1996.
 Art. 12B(13) Renvoi ou expulsion impossible et remise en liberté
-Lorsqu'un étranger est remis en liberté, l'office cantonal de la population lui délivre une attestation de séjour provisoire et prend, si nécessaire, les dispositions voulues pour régler ses
-conditions de séjour jusqu'à l'exécution de son renvoi ou de son expulsion.
+Lorsqu'un étranger est remis en liberté, l'office cantonal de la population et des migrations (24) lui délivre une attestation de séjour provisoire et prend, si nécessaire, les dispositions
+voulues pour régler ses conditions de séjour jusqu'à l'exécution de son renvoi ou de son expulsion.
 
 Chapitre IIA(11) Dispositions pénales
 Art. 12C(13)
-Art. 12D(11) Compétences
 
-1 Le département (17) et le département de la solidarité et de l'emploi prononcent, dans leurs domaines de compétences respectifs, les sanctions pénales prévues par l'article 120 de la
-loi fédérale et ses ordonnances d'exécution.(13)
+Art. 12D(11) Compétences
+1 Le département (24) prononce les sanctions pénales prévues par l'article 120 de la loi fédérale et ses ordonnances d'exécution. (13)
 2 (13)
-3 Ils peuvent déléguer ces compétences à l'un de leurs services.
+3 Il peut déléguer cette compétence à l'un de ses services. (24)
 4 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (15)
 
 Chapitre III(4) Dispositions finales et transitoires
@@ -258,6 +257,7 @@ vigueur
 10.05.2012
 03.09.2012
 28.03.2014
+01.09.2014
 
 01.01.2009
 01.01.2011
@@ -269,6 +269,7 @@ vigueur
 28.07.2012
 03.09.2012
 24.05.2014
+01.09.2014
 
 Modifications :
 1. n.t. : 6/2
@@ -301,3 +302,4 @@ a. : 12C, 12D/2
 21. n.t. : 6/3, 7/1a, 7/2a
 22. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 23. n.t. : 7/2d, 7/3, 7B, 8/4, 9/4; a. : 4
+24. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3 phr. 1, 2/1, 2/2, 3/1, 3/2, 5/3, 7/1 phr. 1, 7A/1, 8/2, 9/2, 12B, 12D/1, 12D/3)
