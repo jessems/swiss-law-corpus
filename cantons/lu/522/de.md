@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "522"
 title: "Studienordnung für die Weiterbildung an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/52860/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/52861/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9938"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 522
 Studienordnung
 für die Weiterbildung an der Hochschule Luzern,
 FH Zentralschweiz
-vom 4. September 2013* (Stand 1. September 2013)
+vom 4. September 2013* (Stand 1. September 2014)
 
 Der Fachhochschulrat der Hochschule Luzern,
 gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011 1,
@@ -61,11 +61,10 @@ d. Weiterbildungskurse.
 
 Die Weiterbildungsangebote sind in der Regel berufsbegleitende Bildungsangebote.
 
-Art. 3
+Art. 3 2
 
-Anerkennung von Studienleistungen und ausländischen Abschlüssen
-Die Departemente regeln in Studienreglementen die Anerkennung und die Anrechnung
-bereits erbrachter Studienleistungen an in- und ausländischen Hochschulen und ausländischer Abschlüsse unter Berücksichtigung nationalen und internationalen Rechts sowie
+Anerkennung von Leistungen und ausländischen Abschlüssen
+Die Departemente regeln in den Studienreglementen die Anerkennung und die Anrechnung bereits erbrachter Leistungen an in- und ausländischen Hochschulen und ausländischer Abschlüsse unter Berücksichtigung nationalen und internationalen Rechts sowie
 die Anerkennung und die Anrechnung von Modulen, die in anderen Departementen der
 Hochschule Luzern besucht wurden.
 
@@ -100,6 +99,9 @@ erforderlich) und «F» (nicht bestanden) oder
 c. mit den numerischen Noten, wobei die Note 6 die beste und die Note 1 die schlechteste Benotung darstellt und ein zu benotender Leistungsnachweis als bestanden gilt,
 wenn mindestens die Note 4 erreicht wird, oder
 d. mit der Qualifikation «bestanden» oder «nicht bestanden».
+2
+
+Fassung gemäss Änderung vom 4. April 2014, in Kraft seit dem 1. September 2014 (G 2014 285).
 
 Nr. 522
 
@@ -148,7 +150,6 @@ b. Genehmigung von CAS- und DAS-Programmen sowie Abschluss von Kooperationsverei
 c. Entscheid über die Erteilung der Diplome,
 d. Sicherstellung einer hochstehenden Qualität der Weiterbildung.
 2
-
 Sie oder er beschliesst die Studienreglemente und legt die operativen Zuständigkeiten
 innerhalb der Departemente entsprechend der jeweiligen Organisationsstruktur, namentlich der Leitung Weiterbildung sowie der Studiengangleitung, fest.
 
@@ -274,7 +275,6 @@ Studierende, die ein Pflichtmodul auch im Rahmen der Wiederholung nicht bestehen
 können das Studium nicht weiterführen und sind vom Besuch aller weiteren Module und
 von Modulwiederholungen per sofort ausgeschlossen.
 3
-
 Ist ein Modul bestanden, können für das gleiche oder ein inhaltlich ähnliches Modul
 keine weiteren ECTS-Credits erworben werden. Zudem ist es nicht möglich, durch erneutes Absolvieren eines Moduls eine bessere Bewertung zu erreichen.
 
@@ -296,7 +296,6 @@ Struktur der Weiterbildungsangebote
 MAS-, DAS- und CAS-Programme sind in Module gegliedert. Für jedes dieser Weiterbildungsangebote besteht ein Modulkatalog mit entsprechenden Modulbeschrieben.
 
 2
-
 Weiterbildungskurse bestehen aus einzelnen Kurstagen. Sie sind in Form, Umfang und
 Ausgestaltung unterschiedlich. Das ECTS kann hierfür angewendet werden. Eine Teilnahmebestätigung kann ausgestellt werden.
 
@@ -308,7 +307,6 @@ Zulassungsvoraussetzungen
 
 Die Aufnahme in ein MAS-Programm setzt einen Hochschulabschluss oder eine
 gleichwertige Qualifikation voraus.
-
 2
 
 Die Aufnahme in ein DAS- oder ein CAS-Programm setzt einen Tertiärabschluss oder
@@ -419,7 +417,6 @@ Unredlichkeiten
 
 Die für das Erbringen der Studienleistungen und Leistungsnachweise vorgesehenen
 Hilfsmittel werden im Voraus schriftlich bekannt gegeben.
-
 2
 
 Werden anlässlich der Erbringung eines Leistungsnachweises unerlaubte Hilfsmittel
@@ -460,6 +457,9 @@ Die Einsprache ist gegen einen Notenentscheid zulässig, sofern sie sich gegen e
 2
 
 Die Einsprache im Sinne dieser Ordnung verpflichtet die zuständige Instanz, den angefochtenen Entscheid zu überprüfen und nochmals über die Sache zu entscheiden.
+3
+
+Das Einspracheverfahren findet auf Weiterbildungskurse keine Anwendung. 3
 
 Art. 29
 
@@ -488,6 +488,7 @@ Die Einsprache hat einen Antrag und eine Begründung zu enthalten.
 Art. 31
 
 Einsicht
+
 Die zur Einsprache berechtigten Studierenden können Einsicht in die Bewertungsunterlagen nehmen.
 
 Art. 32
@@ -502,12 +503,13 @@ Der Einsprache kommt keine aufschiebende Wirkung zu.
 Die Einspracheinstanz entscheidet über die Fortsetzung der Weiterbildung nach freiem
 Ermessen und kann vorsorgliche Massnahmen anordnen.
 
-Art. 33
-
-Vernehmlassungen
-
+Art. 33 Vernehmlassungen
 Wenn sich die Einsprache nicht sofort als unzulässig oder als unbegründet erweist, gibt
 die Einspracheinstanz involvierten Personen Gelegenheit zur Stellungnahme.
+
+3
+
+Eingefügt durch Änderung vom 4. April 2014, in Kraft seit dem 1. September 2014 (G 2014 285).
 
 10
 
@@ -548,15 +550,21 @@ Für das Einspracheverfahren werden keine amtlichen Kosten (Spruch- bzw. Schreib
 1
 
 2
-Eine Parteientschädigung sowie ein unentgeltlicher Rechtsbeistand werden im Einspracheverfahren nicht zugesprochen.
+
+Eine Parteientschädigung wird im Einspracheverfahren nicht zugesprochen. 4
 
 VI. Schlussbestimmungen
-Art. 38 Aufhebung bisherigen Rechts
+Art. 38
+
+Aufhebung bisherigen Rechts
+
 Die Aufnahme- und Prüfungsordnung für die Weiterbildung an der Hochschule Luzern
-(FH-Zentralschweiz) vom 2. September 2011 2 wird aufgehoben.
+(FH-Zentralschweiz) vom 2. September 2011 5 wird aufgehoben.
 
-2
+4
+5
 
+Fassung gemäss Änderung vom 4. April 2014, in Kraft seit dem 1. September 2014 (G 2014 285).
 G 2011 256 (SRL Nr. 521b)
 
 Nr. 522
