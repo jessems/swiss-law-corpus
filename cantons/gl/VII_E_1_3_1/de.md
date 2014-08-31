@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "VII E/1/3/1"
-title: "Vollzugsverordnung über den Energiefonds"
+title: "Verordnung über den Vollzug der Verordnung über den Energiefonds"
 lang: "de"
-version: "2014-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20E/1/3/1/versions/1589/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20E/1/3/1/versions/1602/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7592"
 format: "lexwork"
 ---
 
 VII E/1/3/1
 
-Vollzugsverordnung über den Energiefonds
+Verordnung über den Vollzug der Verordnung über den Energiefonds \*
 
-Vom 21.12.2010 (Stand 01.08.2014)
+Vom 21.12.2010 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -185,6 +185,7 @@ SBE XI/8 527
 | 23.12.2013 | 01.01.2014 | Art. 3b \* | eingefügt | SBE 2014 02 |
 | 23.12.2013 | 01.01.2014 | Art. 6 Abs. 2 | eingefügt | SBE 2014 02 |
 | 23.12.2013 | 01.01.2014 | Art. 7b \* | eingefügt | SBE 2014 02 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
 | 03.07.2014 | 01.08.2014 | Art. 1a | eingefügt | SBE 2014 31 |
 
 # Änderungstabelle - Nach Artikel
@@ -192,6 +193,7 @@ SBE XI/8 527
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.12.2010 | 01.01.2011 | Erstfassung | SBE XI/8 527 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
 | Art. 1 Abs. 1 | 08.05.2012 | 27.04.2012 | geändert | SBE XII/4 301 |
 | Art. 1 Abs. 2 | 05.04.2011 | 05.04.2011 | eingefügt | SBE XII/1 80 |
 | Art. 1 Abs. 2 | 29.11.2011 | 01.01.2012 | geändert | SBE XII/3 216 |
