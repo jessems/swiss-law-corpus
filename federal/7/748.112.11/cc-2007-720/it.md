@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/720"
 title: "Ordinanza del 28 settembre 2007 sugli emolumenti dell'Ufficio federale dell'aviazione civile (OEm-UFAC)"
 short: "OEm-UFAC"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/720/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-720-20110101-it-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/720/20140901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-720-20140901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sugli emolumenti dell’Ufficio federale dell’aviazione civile
 (OEm-UFAC)
-del 28 settembre 2007 (Stato 1° gennaio 2011)
+del 28 settembre 2007 (Stato 1° settembre 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 capoverso 3 della legge federale del 21 dicembre 19481
@@ -66,10 +66,10 @@ versione vincolante per la Svizzera conformemente al n. 3 dell’all. all’Acc.
 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo
 (RS 0.748.127.192.68).
 4
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
 5
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
 
 1
@@ -137,9 +137,9 @@ al 50 per cento dell’emolumento.
 2
 
 RS 172.041.1
-Introdotto dal n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
+Introdotto dal n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
 
-Emolumenti dell’Ufficio federale dell’aviazione civile
+Emolumenti dell’UFAC. O
 
 Art. 7
 
@@ -213,9 +213,9 @@ h.
 
 i costi per l’allestimento e il rilascio di riproduzioni, in particolare fotocopie.
 
-[RU 1997 167. RU 2009 6137 n. II 2]. Vedi ora l'O del 25 nov. 1998 sull’organizzazione
-del Governo e dell’Amministrazione (RS 172.010.1).
-RS 172.311
+RS 172.041.1
+[RU 1997 167. RU 2009 6137 II n. 2]. Vedi ora gli art. Art. 8l-8t dell’O del 25 nov. 1998
+sull’organizzazione del Governo e dell’Amministrazione (RS 172.010.1).
 
 3
 
@@ -288,7 +288,7 @@ gli emolumenti per gli esami di omologazione in vista del rilascio di certificat
 
 748.112.11
 
-Emolumenti dell’Ufficio federale dell’aviazione civile
+Emolumenti dell’UFAC. O
 
 omologazione supplementari ai sensi del regolamento (CE) n. 1702/200310
 11;
@@ -379,16 +379,16 @@ secondo il tempo impiegato da 1000 a 150 000 franchi al massimo.
 14
 
 Vedi la nota all’art. 1 cpv. 1 lett. a.
-Nuovo rimando giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo rimando giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413). Di detta mod. è tenuto conto in tutto il presente testo.
 R (CE) n. 1592/2002 del Parlamento europeo e del Consiglio del 15 lug. 2002 recante
 regole comuni nel settore dell’aviazione civile e che istituisce un’Agenzia europea per la
 sicurezza aerea, nella versione vincolante per la Svizzera conformemente al n. 3 dell’all.
 all’Acc. del 21 giu.1999 tra la Confederazione Svizzera e la Comunità europea sul
 trasporto aereo (RS 0.748.127.192.68).
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
 
 5
@@ -493,14 +493,14 @@ a 5700 kg o di un elicottero monomotore
 
 400.–
 
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
 
 748.112.11
 
-Emolumenti dell’Ufficio federale dell’aviazione civile
+Emolumenti dell’UFAC. O
 
 Fr.
 
@@ -585,9 +585,9 @@ dell’emolumento fissato nel capoverso 7. 19
 19
 
 RS 748.01
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
-Introdotto dal n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
+Introdotto dal n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
 
 7
 
@@ -683,21 +683,21 @@ tariffario seguente: 27
 
 Vedi la nota all’art. 1 cpv. 1 lett. a.
 Vedi la nota all’art. 1 cpv. 1 lett. a.
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
 Vedi la nota all’art. 1 cpv. 1 lett. b.
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
 
 748.112.11
 
-Emolumenti dell’Ufficio federale dell’aviazione civile
+Emolumenti dell’UFAC. O
 
 a.
 
@@ -804,20 +804,20 @@ Emolumento
 minimo
 Fr.
 
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
 Vedi la nota all’art. 1 cpv. 1 lett. b.
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
 
 9
@@ -893,12 +893,12 @@ mille per l’importo eccedente. Si applica un quadro tariffario da 385 a 17 200
 
 10
 
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
 
-Emolumenti dell’Ufficio federale dell’aviazione civile
+Emolumenti dell’UFAC. O
 
 Art. 25
 
@@ -1059,7 +1059,7 @@ pluripilota
 
 300.–
 
-Emolumenti dell’Ufficio federale dell’aviazione civile
+Emolumenti dell’UFAC. O
 
 748.112.11
 
@@ -1242,7 +1242,7 @@ per il trattamento di una domanda di primo rilascio
 100.–
 100.–
 
-Emolumenti dell’Ufficio federale dell’aviazione civile
+Emolumenti dell’UFAC. O
 
 748.112.11
 
@@ -1331,7 +1331,7 @@ tempo impiegato. L’importo massimo ammonta a 120 franchi.
 
 38
 
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
 
 15
@@ -1376,7 +1376,8 @@ Licenze del personale di certificazione
 
 1 Per le licenze del personale di certificazione secondo l’allegato III del regolamento
 
-(CE) n. 2042/200341 o la legislazione svizzera, sono riscossi gli emolumenti seguenti:
+(CE) n. 2042/200341 o la legislazione svizzera, sono riscossi gli emolumenti
+seguenti:
 Fr.
 
 a.
@@ -1440,11 +1441,11 @@ per il rilascio di un duplicato
 50.–
 
 Vedi la nota all’art. 1 cpv. 1 lett. b.
-Nuovo rimando giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo rimando giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413). Di detta mod. è tenuto conto in tutto il presente testo.
 Vedi la nota all’art. 1 cpv. 1 lett. b.
 
-Emolumenti dell’Ufficio federale dell’aviazione civile
+Emolumenti dell’UFAC. O
 
 748.112.11
 
@@ -1520,7 +1521,7 @@ norme di circolazione per aeromobili; ONCA)
 
 300.–
 
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5413).
 RS 748.941
 RS 748.121.11
@@ -1538,38 +1539,79 @@ d.
 autorizzazione all’impiego o al lancio di corpi volanti
 (art. 23 cpv. 3 ONA45)
 
-400.–
-
 e.46 autorizzazione di volo sotto le quote minime (art. 44 cpv. 2 lett.
 f ONCA)
 1. per voli commerciali
 2. per voli non commerciali
+f.47 autorizzazione per atterraggi esterni
+1. di aeroplani, eliplani, dirigibili, aeromobili a motore che non
+sono iscritti nella matricola svizzera degli aeromobili (art. 6
+cpv. 1 dell’O del 14 mag. 201448 sugli atterraggi esterni,
+OAEs)
+2. su distese d’acqua pubbliche (art. 6 cpv. 2 OAEs)
+3. a più di 2000 m di altitudine nell’ambito di voli d’istruzione
+per le persone al servizio di organizzazioni di salvataggio o di
+polizia (art. 36 OAEs)
+
+400.–
 
 400.–
 250.–
 
-f.47 autorizzazione a eseguire atterraggi esterni (art. 8 cpv. 2 LNA)
-1. per voli commerciali
-2. per voli non commerciali
+500.–
+500.–
+0.–
 
-400.–
-250.–
+g.49 autorizzazioni per atterraggi esterni a più di 1100 m di altitudine
+e al di fuori delle aree d’atterraggio in montagna nell’ambito di
+trasporti di persone a scopo turistico o sportivo (art. 26 OAEs)
+secondo il tempo impiegato nei limiti di un quadro tariffario:
 
-g.
+da 100.–
+a 5 000.–
 
-autorizzazione a eseguire atterraggi esterni a un’altitudine
-superiore a 1100 m s.l.m., fuori dalle aeree di atterraggio in
-montagna (art. 8 cpv. 5 LNA)
+h.50 autorizzazione
+1. per grandi eventi d’importanza internazionale della durata di
+più giorni (art. 16 cpv. 3, 29 e 39 cpv. 4 OAEs)
+2. per deroghe alle condizioni di cui all’articolo 8 capoverso 1 e
+alle restrizioni temporali e geografiche di cui agli articoli 25,
+27 capoverso 1 lettere a e c, 32 e 34 OAEs (art. 10 cpv. 1
+OAEs)
+3. per atterraggi esterni a scopo di lavoro in zone protette di cui
+all’articolo 19 capoversi 1 e 2 OAEs (art. 28 cpv. 1 OAEs)
+secondo il tempo impiegato nei limiti di un quadro tariffario:
 
-800.–
+45
+46
+47
+48
+49
+50
 
-h.
+18
 
-autorizzazione eccezionale di cui all’articolo 3 dell’ordinanza
-del 23 febbraio 199448 sulle restrizioni di esercizio degli aerei a
-reazione al fine di limitare l’inquinamento fonico
+da 100.–
+a
+50 000.–
 
-300.–
+RS 748.01
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Nuovo testo giusta il n. 4 dell’all. all’O del 14 mag. 2014 sugli atterraggi esterni, in
+vigore dal 1° set. 2014 (RU 2014 1339).
+RS 748.132.3
+Nuovo testo giusta il n. 4 dell’all. all’O del 14 mag. 2014 sugli atterraggi esterni, in
+vigore dal 1° set. 2014 (RU 2014 1339).
+Nuovo testo giusta il n. 4 dell’all. all’O del 14 mag. 2014 sugli atterraggi esterni, in
+vigore dal 1° set. 2014 (RU 2014 1339).
+
+748.112.11
+
+Emolumenti dell’UFAC. O
+
+Fr.
+
+i.
 
 autorizzazione eccezionale per voli di collaudo ed altri casi
 speciali (art. 2b cpv. 2 ONA)
@@ -1588,36 +1630,13 @@ k.
 
 autorizzazione per la designazione come agente regolamentato o
 impresa postale regolamentata (art. 2 lett. h o j dell’O del
-DATEC del 31 mar. 199349 sulle misure di sicurezza
-nell’aviazione)
+DATEC del 31 mar. 199351 sulle misure di sicurezza
 150.–
-
-i.
+nell’aviazione)
 
 2 Per altre autorizzazioni di polizia aerea, gli emolumenti sono riscossi secondo il
 
 tempo impiegato nei limiti di un quadro tariffario da 50 a 600 franchi.
-
-45
-46
-47
-48
-49
-
-18
-
-RS 748.01
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5413).
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5413).
-[RU 1994 377. RU 2009 3511]
-[RU 1993 1382, 1999 2458, 2005 663. RU 2009 3699 art. 14. Vedi ora l'O del DATEC
-del 20 lug. 2009 (RS 748.122)
-
-748.112.11
-
-Emolumenti dell’Ufficio federale dell’aviazione civile
 
 Sezione 6: Imprese aeree commerciali
 Art. 39
@@ -1668,6 +1687,9 @@ Autorizzazione supplementare
 
 Per le autorizzazioni supplementari gli emolumenti sono calcolati secondo il tipo di
 aeromobile e secondo il tempo impiegato nei limiti del quadro tariffario seguente:
+
+51
+
 Emolumento
 minimo
 Fr.
@@ -1692,7 +1714,15 @@ per la modifica o la proroga
 
 20 000.–
 
+[RU 1993 1382, 1999 2458, 2005 663. RU 2009 3699 art. 14]. Vedi ora l’O del DATEC
+del 20 lug. 2009 (RS 748.122).
+
+19
+
+748.112.11
 Art. 41
+
+Aviazione
 
 Altre autorizzazioni commerciali ed esami
 
@@ -1744,12 +1774,6 @@ per le ispezioni straordinarie
 300.–
 
 10 000.–
-
-19
-
-748.112.11
-
-Aviazione
 
 2 Per il trattamento di una domanda per il rilascio di un’approvazione di un manuale
 
@@ -1809,8 +1833,18 @@ Art. 43
 
 Autorizzazioni eccezionali e autorizzazioni speciali
 
-Per tutte le altre autorizzazioni ai sensi degli articoli 103 capoverso 3 e 4, 104 capoverso 1 e 105 ONA50, gli emolumenti sono calcolati secondo il tempo impiegato nei
+Per tutte le altre autorizzazioni ai sensi degli articoli 103 capoverso 3 e 4, 104 capoverso 1 e 105 ONA52, gli emolumenti sono calcolati secondo il tempo impiegato nei
 limiti di un quadro tariffario da 600 a 6000 franchi.
+52
+
+20
+
+RS 748.01
+
+748.112.11
+
+Emolumenti dell’UFAC. O
+
 Art. 44
 
 Concessione di rotte
@@ -1828,16 +1862,6 @@ Autorizzazione
 
 secondo il tempo impiegato nei limiti del quadro tariffario da 500 a 10 000 franchi.
 2 Per la vigilanza operativa, un emolumento è riscosso secondo il tempo impiegato.
-
-50
-
-20
-
-RS 748.01
-
-748.112.11
-
-Emolumenti dell’Ufficio federale dell’aviazione civile
 
 Sezione 8: Organismi di formazione
 Art. 46
@@ -1929,6 +1953,12 @@ per le ispezioni straordinarie
 
 10 000.–
 
+21
+
+748.112.11
+
+Aviazione
+
 4 Per
 
 le approvazioni speciali e le autorizzazioni eccezionali, un emolumento è
@@ -1939,29 +1969,14 @@ Personale di manutenzione
 
 1 Per l’approvazione di un organismo di formazione per il personale di manuten-
 
-zione ai sensi dell’allegato IV del regolamento (CE) n. 2042/200351, compresa la
+zione ai sensi dell’allegato IV del regolamento (CE) n. 2042/200353, compresa la
 domanda per l’approvazione dell’organismo, del programma di formazione e del
 regolamento della scuola, gli emolumenti sono calcolati secondo il tempo impiegato
-nei limiti del quadro tariffario seguente:52
-
-51
-52
-
-Vedi la nota all’art. 1 cpv. 1 lett. b.
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5413).
-
-21
-
-748.112.11
-
-Aviazione
+nei limiti del quadro tariffario seguente:54
 
 a.
 
 per il rilascio
-
-b.53
 
 Emolumento
 minimo
@@ -1975,25 +1990,25 @@ Fr.
 
 100 000.–
 
-per l’estensione, la modifica o il rinnovo
+b.55 per l’estensione, la modifica o il rinnovo
 
 200.–
 
 50 000.–
 
-c.54 per la vigilanza corrente (per prestazione)
+per la vigilanza corrente (per prestazione)
 
 200.–
 
 50 000.–
 
-d.55
-
 200.–
 
 50 000.–
 
-per le ispezioni straordinarie
+c.56
+
+d.57 per le ispezioni straordinarie
 
 2 Il trattamento della domanda per l’approvazione del manuale di esercizio e l’esame
 
@@ -2015,6 +2030,15 @@ Definizione
 
 Gli impianti seguenti sono considerati infrastrutture aeronautiche ai sensi della
 presente ordinanza:
+
+53
+54
+55
+56
+57
+
+22
+
 a.
 
 gli aeroporti;
@@ -2027,10 +2051,24 @@ c.
 
 gli eliporti;
 
+Vedi la nota all’art. 1 cpv. 1 lett. b.
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+
+748.112.11
+
+Emolumenti dell’UFAC. O
+
 d.
 
 gli aerodromi militari, purché siano aperti a una coutenza a fini civili ai sensi
-dell’articolo 30 dell’ordinanza del 23 novembre 199456 sull’infrastruttura
+dell’articolo 30 dell’ordinanza del 23 novembre 199458 sull’infrastruttura
 aeronautica (OSIA);
 
 e.
@@ -2044,26 +2082,6 @@ Emolumenti per gli impianti
 1 Per gli impianti dell’infrastruttura aeronautica, gli emolumenti sono riscossi secon-
 
 do il tempo impiegato nei limiti del quadro tariffario seguente:
-
-53
-54
-55
-56
-
-22
-
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5413).
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5413).
-Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5413).
-RS 748.131.1
-
-748.112.11
-
-Emolumenti dell’Ufficio federale dell’aviazione civile
-
 Emolumento
 minimo
 Fr.
@@ -2131,7 +2149,7 @@ h.
 
 per le costruzioni non sottoposte alla
 procedura di approvazione dei piani ai sensi
-dell’art. 28 OSIA57
+dell’art. 28 OSIA59
 
 200.–
 
@@ -2157,29 +2175,30 @@ tempo impiegato.
 2 Il richiedente deve essere anticipatamente informato sulla riscossione dell’emo-
 
 lumento.
+58
+59
+
+RS 748.131.1
+RS 748.131.1
+
+23
+
+748.112.11
 Art. 51
+
+Aviazione
 
 Vigilanza
 
 Per le decisioni e le prestazioni relative alla vigilanza degli impianti dell’infrastruttura aeronautica e delle altre aree di atterraggio, gli emolumenti sono riscossi
 secondo il tempo impiegato.
 
-57
-
-RS 748.131.1
-
-23
-
-748.112.11
-
-Aviazione
-
 Sezione 10: Disposizioni finali
 Art. 52
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 25 settembre 198958 sulle tasse dell’Ufficio federale dell’aviazione
+L’ordinanza del 25 settembre 198960 sulle tasse dell’Ufficio federale dell’aviazione
 civile è abrogata.
 Art. 53
 
@@ -2193,7 +2212,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-58
+60
 
 24
 
