@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII B/531/1"
 title: "Beschluss über Verwertung von Wasserkräften im Kanton Glarus"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/531/1/versions/1115/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/531/1/versions/1627/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7276"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VII B/531/1
 
 Beschluss über Verwertung von Wasserkräften im Kanton Glarus
 
-Vom 05.05.1918 (Stand 01.01.2009)
+Vom 05.05.1918 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 5. Mai 1918)
 
@@ -35,9 +35,7 @@ Vom 05.05.1918 (Stand 01.01.2009)
 
 <sup>1</sup> Dieser Beschluss tritt sofort mit seiner Annahme durch die Landsgemeinde in Kraft.
 
-###### Art. 4a \*
-
-<sup>1</sup> Die Entscheide des Landrates nach diesem Beschluss sind endgültig.
+###### Art. 4a \* …
 
 ###### Art. 5
 
@@ -51,6 +49,7 @@ LB 2 202
 |---|---|---|---|---|
 | 05.05.1918 | 05.05.1918 | Erlass | Erstfassung | LB 2 202 |
 | 04.05.2008 | 01.01.2009 | Art. 4a | eingefügt | SBE X/7 518 |
+| 04.05.2014 | 01.09.2014 | Art. 4a | aufgehoben | SBE 2014 39 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -58,5 +57,6 @@ LB 2 202
 |---|---|---|---|---|
 | Erlass | 05.05.1918 | 05.05.1918 | Erstfassung | LB 2 202 |
 | Art. 4a | 04.05.2008 | 01.01.2009 | eingefügt | SBE X/7 518 |
+| Art. 4a | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 39 |
 
 [^1]: GS III B/1/1
