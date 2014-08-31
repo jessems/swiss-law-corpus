@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/181094/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/181095/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Pflegeheimliste
-vom 20. Dezember 2011 (Stand 1. März 2014)
+vom 20. Dezember 2011 (Stand 1. September 2014)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -95,30 +95,34 @@ SR 832.10.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Anhang 1
 
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 47–55
+Inhalt geändert 2015-013
 
 Erlassdatum Vollzugsbeginn
 20.12.2011
 01.01.2012
+09.09.2014
+01.09.2014
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn
 20.12.2011
 01.01.2012
+09.09.2014
+01.09.2014
 
 Bestimmung
 Erlass
+Anhang 1
 
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 47–55
+Inhalt geändert 2015-013
 
 3
 
@@ -144,7 +148,7 @@ Altersheim Espel
 Betagtenzentrum Schwalbe
 1.06 2
 VitaTertia
-1.07
+1.073
 Altersheim Rotmonten
 1.08
 Altersheim Singenberg
@@ -187,6 +191,7 @@ Alterszentrum Kappelhof
 
 1
 2
+3
 
 Standort
 
@@ -219,7 +224,7 @@ St.Gallen
 49
 68
 50
-55
+66
 60
 131
 18
@@ -250,6 +255,7 @@ Wittenbach
 
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 
 381.181
 Nr.
@@ -395,12 +401,39 @@ Pflegeheim Werdenberg
 Altersheim Forstegg
 4.07
 Altersheim Gärbi
+4.081
+Wiitsicht-Pflegewohngruppe
+
+Standort
+
+Plätze
+
+Azmoos
+
+44
+
+Buchs
+Gams
+Grabs
+Grabs
+Sennwald
+Sevelen
+Trübbach
+
+100
+31
+76
+70
+35
+27
+10
+
 5 Wahlkreis Sarganserland
 5.01
 Altersheim Allmend
 5.02
 Alters- und Pflegeheim Kirchbünte
-5.031
+5.032
 Reha Kliniken Valens
 5.04
 Altersheim Melibündte
@@ -417,48 +450,6 @@ Haus am Bach, Alters- und Pflegeheim
 Vilters-Wangs
 5.10
 Wohn- und Pflegeheim Quodera
-6 Wahlkreis See-Gaster
-6.01
-Alters- und Pflegeheim Aeschen
-6.02
-Altersheim Tschächli
-6.03 2
-Pension Mürtschen
-6.04
-Alters- und Pflegeheim Haldrain
-6.05
-Alters- und Pflegeheim Schönau
-6.06
-Altersheim Bürgerspital Rapperswil
-6.07
-RaJoVita Pflegewohnung Porthof
-6.08
-RaJoVita Pflegewohnung Spinnerei­
-strasse
-1
-2
-
-Standort
-
-Plätze
-
-Azmoos
-
-44
-
-Buchs
-Gams
-Grabs
-Grabs
-Sennwald
-Sevelen
-
-100
-31
-76
-70
-35
-27
 
 Bad Ragaz
 Flums
@@ -484,6 +475,22 @@ Wangs
 31
 13
 
+6 Wahlkreis See-Gaster
+6.01
+Alters- und Pflegeheim Aeschen
+6.02
+Altersheim Tschächli
+6.03 3
+Pension Mürtschen
+6.04
+Alters- und Pflegeheim Haldrain
+6.05
+Alters- und Pflegeheim Schönau
+6.06
+Altersheim Bürgerspital Rapperswil
+6.07
+RaJoVita Pflegewohnung Porthof
+
 Amden
 Benken
 Eschenbach
@@ -500,10 +507,11 @@ Rapperswil-Jona
 41
 8
 
-Rapperswil-Jona
+1
+2
+3
 
-8
-
+Eingefügt durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 
@@ -511,10 +519,7 @@ Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 Nr.
 (nach Pflege­heim-Versorgungsgebiet)
 
-Name der Einrichtung
-
-Standort
-
+6.08
 6.09
 6.10
 6.11
@@ -527,6 +532,10 @@ Standort
 6.181
 6.19
 
+Standort
+
+RaJoVita Pflegewohnung Spinnerei­
+strasse
 RaJoVita Pflegezentrum Bühl
 RaJoVita Pflegezentrum Meienberg
 Alters- und Pflegeheim Bellevue AG
@@ -541,6 +550,7 @@ Alters- und Pflegeheim St.Josef
 
 Rapperswil-Jona
 Rapperswil-Jona
+Rapperswil-Jona
 Rieden
 Rieden
 Schänis
@@ -551,6 +561,7 @@ Uznach
 Weesen
 Weesen
 
+8
 70
 69
 22
@@ -573,7 +584,7 @@ Lichtensteig
 …
 Mosnang
 NesslauKrummenau
-NesslauKrummenau
+…
 Oberhelfenschwil
 Unterwasser
 Wattwil
@@ -608,34 +619,38 @@ Pflegeheim Rosengarten
 …
 7.09 2
 Alters- und Pflegeheim Hofwis
-7.10
+7.10 4
 Alterszentrum Churfirsten
-7.11
-
-Wohn- und Pflegeheim Heimetli
-
+7.115
 7.12
 7.13
 7.14
 7.15
 
+1
+2
+3
+4
+5
+
+Plätze
+
+Name der Einrichtung
+
+…
 Dorfplatz Pflege und Kur für Betagte
 Wohn- und Pflegeheim Sunnehalb
 Alters- und Pflegeheim Risi
 Wohn- und Pflegeheim Kronenwiese
 
-1
-2
-3
-
 Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 Aufgehoben durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
+Aufgehoben durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 
-Plätze
-
-59
-24
+66
+…
 31
 10
 103
