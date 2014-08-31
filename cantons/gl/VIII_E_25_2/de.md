@@ -1,21 +1,25 @@
 ---
 jurisdiction: "GL"
 number: "VIII E/25/2"
-title: "Reglement über den A.-Bremicker-Fonds"
+title: "Verordnung über den A.-Bremicker-Fonds"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/25/2/versions/1107/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/25/2/versions/1524/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6862"
 format: "lexwork"
 ---
 
 VIII E/25/2
 
-Reglement über den A.-Bremicker-Fonds
+Verordnung über den A.-Bremicker-Fonds \*
 
-Vom 05.11.1991 (Stand 07.05.2006)
+Vom 05.11.1991 (Stand 01.09.2014)
 
-(Erlassen vom Regierungsrat am 5. November 1991)
+Der Regierungsrat,
+
+gestützt auf Artikel 99 Absatz 1 Buchstabe b der Kantonsverfassung[^1], \*
+
+verordnet:
 
 ###### Art. 1 \* Grundlage
 
@@ -39,7 +43,7 @@ Vom 05.11.1991 (Stand 07.05.2006)
 
 ###### Art. 5 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt sofort in Kraft.
+<sup>1</sup> Diese Verordnung tritt sofort in Kraft. \*
 
 SBE V/2 83
 
@@ -50,11 +54,19 @@ SBE V/2 83
 | 05.11.1991 | 05.11.1991 | Erlass | Erstfassung | SBE V/2 83 |
 | 21.03.2006 | 07.05.2006 | Art. 1 | totalrevidiert | SBE IX/7 400 |
 | 21.03.2006 | 07.05.2006 | Art. 4 Abs. 1 | geändert | SBE IX/7 400 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 26 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.11.1991 | 05.11.1991 | Erstfassung | SBE V/2 83 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Ingress | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 1 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 400 |
 | Art. 4 Abs. 1 | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 400 |
+| Art. 5 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+
+[^1]: GS I A/1/1
