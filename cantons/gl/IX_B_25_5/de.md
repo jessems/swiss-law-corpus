@@ -1,21 +1,21 @@
 ---
 jurisdiction: "GL"
 number: "IX B/25/5"
-title: "Vollzugsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition"
+title: "Verordnung über den Vollzug des Bundesgesetzes über Waffen, Waffenzubehör und Munition"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/25/5/versions/1271/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/25/5/versions/1578/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7190"
 format: "lexwork"
 ---
 
 IX B/25/5
 
-Vollzugsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition \*
+Verordnung über den Vollzug des Bundesgesetzes über Waffen, Waffenzubehör und Munition \*
 
 (Vollzugsverordnung zum Waffengesetz)
 
-Vom 08.06.1999 (Stand 01.01.2011)
+Vom 08.06.1999 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -34,16 +34,16 @@ verordnet:
 - a. die Erteilung von Waffenhandelsbewilligungen gemäss Artikel 17 Waffengesetz;
 - b. den Entzug von Bewilligungen gemäss Artikel 30 Waffengesetz.
 
-<sup>2</sup> Sie orientiert die Kantonspolizei über erteilte Waffenhandelsbewilligungen und Entzüge von Bewilligungen aller Art (Art. 30 WG).
+<sup>2</sup> Sie orientiert die Kantonspolizei über erteilte Waffenhandelsbewilligungen und Entzüge von Bewilligungen aller Art. \*
 
 ###### Art. 3 Kantonspolizei
 
 <sup>1</sup> Die Kantonspolizei erteilt die Waffenerwerbsscheine an:
 
 - a. Schweizer Staatsangehörige mit Wohnsitz im Kanton;
-- b. Schweizer Staatsangehörige mit Wohnsitz im Ausland (Art. 8 WG);
+- b. \* Schweizer Staatsangehörige mit Wohnsitz im Ausland;
 - c. ausländische Staatsangehörige mit Niederlassungsbewilligung und Wohnsitz im Kanton;
-- d. ausländische Staatsangehörige ohne Niederlassungsbewilligung (Art. 12 WG).
+- d. \* ausländische Staatsangehörige ohne Niederlassungsbewilligung.
 
 <sup>2</sup> Sie führt Prüfungen durch für die Gesuchsteller von:
 
@@ -76,31 +76,29 @@ verordnet:
 
 <sup>4</sup> … \*
 
-<sup>5</sup> Entsprechende Formulare können bei den Polizeistützpunkten, den Inhabern von Waffenhandelsbewilligungen oder direkt bei der Kantonspolizei bezogen werden.
+<sup>5</sup> Entsprechende Formulare können bei der Kantonspolizei oder bei Inhabern von Waffenhandelsbewilligungen bezogen werden. \*
 
 ###### Art. 5 Meldung an Zentralstelle
 
-<sup>1</sup> Die Kantonspolizei erstattet die gemäss Artikel 13 Waffengesetz und Artikel 47 der Verordnung über Waffen, Waffenzubehör und Munition (WV) vorgesehenen Meldungen an die Bundespolizei, Zentralstelle Waffen, Bern.
+<sup>1</sup> Die Kantonspolizei erstattet die nach einschlägigem Bundesrecht vorgesehenen Meldungen an die Bundespolizei. \*
 
 ###### Art. 6 Bewilligungsregister
 
 <sup>1</sup> Die Kantonspolizei ist befugt, über erteilte Bewilligungen ein Register zu führen.
 
-<sup>2</sup> Die Register enthalten diejenigen Daten, welche gemäss den vom Bund verfassten Formularen (Art. 32 Abs. 2 WV) erhoben werden, soweit sie für die Bewirtschaftung der Bewilligung notwendig und geeignet sind. Unrichtig gewordene Daten sind auf begründetes Gesuch einer eingetragenen Person hin oder von Amtes wegen zu aktualisieren.
+<sup>2</sup> Die Register enthalten diejenigen Daten, welche gemäss den vom Bund verfassten Formularen erhoben werden, soweit sie für die Bewirtschaftung der Bewilligung notwendig und geeignet sind. Unrichtig gewordene Daten sind auf begründetes Gesuch einer eingetragenen Person hin oder von Amtes wegen zu aktualisieren. \*
 
 <sup>3</sup> Die Ansprüche der registrierten Personen, insbesondere auf Auskunft und Berichtigung, richten sich nach dem allgemeinen Datenschutzrecht.
 
 ###### Art. 7 Bekanntgabe von Daten
 
-<sup>1</sup> Daten des kantonalen Registers können interessierten eidgenössischen und kantonalen Behörden im Einzelfall auf Gesuch hin bekannt gegeben werden, wenn die Daten zur Erfüllung einer gesetzlichen Aufgabe unbedingt benötigt werden und eine andere Beschaffung nicht zumutbar ist.
+<sup>1</sup> Daten des kantonalen Registers können eidgenössischen und kantonalen Behörden im Abrufverfahren bekanntgegeben werden, wenn die Daten zur Erfüllung einer gesetzlichen Aufgabe benötigt werden und eine andere Beschaffung nicht zumutbar ist. \*
 
 ###### Art. 8 \* Rechtsschutz
 
-<sup>1</sup> Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz[^2].
-
 ###### Art. 9 \* Inkrafttreten
 
-<sup>1</sup> Diese Vollzugsverordnung tritt auf den 1. Juli 1999 in Kraft.
+<sup>1</sup> Diese Verordnung tritt auf den 1. Juli 1999 in Kraft. \*
 
 SBE VII/3 120
 
@@ -120,6 +118,16 @@ SBE VII/3 120
 | 21.03.2006 | 07.05.2006 | Art. 8 | totalrevidiert | SBE IX/7 402 |
 | 21.03.2006 | 07.05.2006 | Art. 9 | totalrevidiert | SBE IX/7 402 |
 | 30.11.2010 | 01.01.2011 | Art. 3 Abs. 5 | geändert | SBE XI/8 522 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 2 Abs. 2 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 3 Abs. 1, b. | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 3 Abs. 1, d. | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 5 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 6 Abs. 2 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 7 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 8 Abs. 1 | aufgehoben | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 27 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -127,16 +135,25 @@ SBE VII/3 120
 |---|---|---|---|---|
 | Erlass | 08.06.1999 | 01.07.1999 | Erstfassung | SBE VII/3 120 |
 | Erlasstitel | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 402 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
 | Art. 1 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 402 |
 | Art. 2 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 402 |
+| Art. 2 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
+| Art. 3 Abs. 1, b. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
+| Art. 3 Abs. 1, d. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
 | Art. 3 Abs. 3, b. | 21.03.2006 | 07.05.2006 | aufgehoben | SBE IX/7 402 |
 | Art. 3 Abs. 4 | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 402 |
 | Art. 3 Abs. 5 | 30.11.2010 | 01.01.2011 | geändert | SBE XI/8 522 |
 | Art. 3 Abs. 7 | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 402 |
 | Art. 4 Abs. 3 | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 402 |
 | Art. 4 Abs. 4 | 21.03.2006 | 07.05.2006 | aufgehoben | SBE IX/7 402 |
+| Art. 4 Abs. 5 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
+| Art. 5 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
+| Art. 6 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
+| Art. 7 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
 | Art. 8 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 402 |
+| Art. 8 Abs. 1 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 27 |
 | Art. 9 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 402 |
+| Art. 9 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
 
 [^1]: GS I A/1/1
-[^2]: GS III G/1
