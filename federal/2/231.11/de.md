@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821"
 title: "Verordnung vom 26. April 1993 über das Urheberrecht und verwandte Schutzrechte (Urheberrechtsverordnung, URV)"
 short: "URV"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20080701-de-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20140901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Schutzrechte
 231.11
 
 (Urheberrechtsverordnung, URV)
-vom 26. April 1993 (Stand am 1. Juli 2008)
+vom 26. April 1993 (Stand am 1. September 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 39b, 55 Absatz 2 und 78 des Urheberrechtsgesetzes vom
@@ -25,7 +25,7 @@ gestützt auf die Artikel 39b, 55 Absatz 2 und 78 des Urheberrechtsgesetzes vom
 auf Artikel 2 Absatz 2 des Bundesgesetzes vom 24. März 19952 über Statut und
 Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum (IGEG)
 und auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes vom
-21. März 19973,4
+21. März 19973 (RVOV),4
 verordnet:
 
 1. Kapitel:
@@ -49,7 +49,9 @@ bestimmt.
 3 Das Eidgenössische Justiz- und Polizeidepartement (Departement) lässt Namen,
 
 Vornamen und Wohnort der erstmals gewählten Mitglieder im Bundesblatt veröffentlichen.
+4 Soweit für Wahlen und administrative Geschäfte der Bundesrat zuständig ist, stellt
 
+ihm das Departement Antrag.
 AS 1993 1821
 1
 SR 231.1
@@ -67,12 +69,9 @@ Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 
 Urheberrecht
 
-4 Soweit für Wahlen und administrative Geschäfte der Bundesrat zuständig ist, stellt
-
-ihm das Departement Antrag.
-Art. 25
-
 Rechtsstellung
+
+Art. 25
 
 1 Die Amtsdauer, das Ausscheiden aus der Schiedskommission und die Entschädi-
 
@@ -106,14 +105,6 @@ gebunden.
 3 Der juristische Sekretär oder die juristische Sekretärin erfüllt insbesondere folgen-
 
 de Aufgaben:
-
-5
-6
-7
-8
-
-2
-
 a.
 
 Redaktion von Verfügungen, Vernehmlassungen und Mitteilungen an Parteien und Behörden;
@@ -126,23 +117,34 @@ c.
 
 Führung der Dokumentation, Information der Schiedskommission und
 redaktionelle Bearbeitung der für die Veröffentlichung geeigneten Entscheide.
+
+4 Der juristische Sekretär oder die juristische Sekretärin hat in Verhandlungen, in
+
+denen er oder sie das Protokoll führt, beratende Stimme.
+5
+6
+
+7
+8
+
+2
+
 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2427).
-SR 172.31
+[AS 1996 1651, 2000 1157, 2008 5949 Ziff. II. AS 2009 6137 Ziff. II 1]. Siehe heute:
+Art. 8a ff. der Regierungs- und Verwaltungsorganisationsverordnung vom 25. Nov. 1998
+(SR 172.010.1).
 Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 5152).
 Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 5152). Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit
 1. Juli 2008 (AS 2008 2427).
 
-231.11
+Urheberrechtsverordnung
 
-Verordnung
-
-4 Der juristische Sekretär oder die juristische Sekretärin hat in Verhandlungen, in
-
-denen er oder sie das Protokoll führt, beratende Stimme.
 Art. 59
+
+231.11
 
 Information
 
@@ -183,6 +185,13 @@ begründeten Fällen kann der Präsident oder die Präsidentin von dieser Frist 
 
 kann der Präsident oder die Präsidentin die Akten unter Ansetzung einer Frist
 zurückweisen.
+Art. 10
+
+Einleitung des Verfahrens
+
+1 Der Präsident oder die Präsidentin leitet das Genehmigungsverfahren ein, indem er
+
+oder sie gestützt auf Artikel 57 URG die Spruchkammer einsetzt und unter deren
 
 9
 10
@@ -192,20 +201,15 @@ Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2427).
 Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 5152).
-Aufgehoben durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5152).
+Aufgehoben durch Ziff. I der V vom 25. Okt. 1995, mit Wirkung seit 1. Jan. 1996
+(AS 1995 5152).
 
 3
 
 231.11
-Art. 10
 
 Urheberrecht
 
-Einleitung des Verfahrens
-
-1 Der Präsident oder die Präsidentin leitet das Genehmigungsverfahren ein, indem er
-
-oder sie gestützt auf Artikel 57 URG die Spruchkammer einsetzt und unter deren
 Mitgliedern Ausfertigungen der Eingaben samt Beilagen und allenfalls weitere
 Akten in Umlauf setzt.
 2 Der Präsident oder die Präsidentin stellt den Antrag auf Genehmigung eines Tarifs
@@ -249,17 +253,6 @@ Spruchkammer unmittelbar zur Beratung.
 Parteien statt.
 3 Bei Stimmengleichheit gibt der Präsident oder die Präsidentin den Stichentscheid.
 
-12
-
-4
-
-Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5152).
-
-231.11
-
-Verordnung
-
 Art. 15
 
 Anpassung der Tarifvorlage
@@ -268,6 +261,18 @@ Anpassung der Tarifvorlage
 
 nicht für genehmigungsfähig, so gibt sie vor ihrem Entscheid der Verwertungsgesellschaft Gelegenheit, ihre Tarifvorlage so zu ändern, dass eine Genehmigung
 möglich ist.
+
+12
+
+4
+
+Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5152).
+
+Urheberrechtsverordnung
+
+231.11
+
 2 Macht die Verwertungsgesellschaft von dieser Möglichkeit keinen Gebrauch, so
 
 kann die Spruchkammer die notwendigen Änderungen selbst vornehmen (Art. 59
@@ -300,6 +305,9 @@ Gebühren und Auslagen
 
 sellschaften (Art. 55–60 URG) richten sich sinngemäss nach den Artikeln 1 Buchstabe a, 2 und 14–18 der Verordnung vom 10. September 196917 über Kosten und
 Entschädigungen im Verwaltungsverfahren.
+2 Für die Auslagen der Schiedskommission wird gesondert Rechnung gestellt. Als
+
+Auslagen gelten namentlich:
 
 13
 14
@@ -307,25 +315,6 @@ Entschädigungen im Verwaltungsverfahren.
 16
 17
 
-Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5152).
-Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5152).
-Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5152).
-Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2427).
-SR 172.041.0
-
-5
-
-231.11
-
-Urheberrecht
-
-2 Für die Auslagen der Schiedskommission wird gesondert Rechnung gestellt. Als
-
-Auslagen gelten namentlich:
 a.
 
 Taggelder und Entschädigungen;
@@ -339,8 +328,22 @@ c.
 
 Kosten für Arbeiten, welche die Schiedskommission durch Dritte ausführen
 lässt;
+Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5152).
+Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5152).
+Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5152).
+Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2427).
+SR 172.041.0
 
+5
+
+231.11
 d.
+
+Urheberrecht
 
 Übermittlungs- und Kommunikationskosten.
 
@@ -385,20 +388,6 @@ die Beobachterin oder den Beobachter.
 2 Die Beobachterin oder der Beobachter erfüllt ihre oder seine Aufgaben unabhängig
 
 und ist dem Eidgenössischen Institut für Geistiges Eigentum administrativ zugeordnet.
-
-18
-19
-
-6
-
-SR 172.041.1
-Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2427).
-
-231.11
-
-Verordnung
-
 3 Die Beobachterin oder der Beobachter verfügt über ein Sekretariat, das vom Eid-
 
 genössischen Institut für Geistiges Eigentum geführt wird. Dieses trägt die Kosten
@@ -412,6 +401,19 @@ Wahrnehmung der Aufgaben
 1 Die Fachstelle klärt aufgrund ihrer eigenen Beobachtungen (Art. 39b Abs. 1 Bst. a
 
 URG) oder gestützt auf Meldungen (Art. 16g) ab, ob Anhaltspunkte für eine missbräuchliche Anwendung technischer Massnahmen vorliegen.
+18
+19
+
+6
+
+SR 172.041.1
+Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2427).
+
+Urheberrechtsverordnung
+
+231.11
+
 2 Stellt sie solche Anhaltspunkte fest, so strebt sie als Verbindungsstelle (Art. 39b
 Abs. 1 Bst. b URG) mit den Betroffenen eine einvernehmliche Regelung an.
 3 Sie erstattet dem Bundesrat periodisch Bericht und informiert die Öffentlichkeit in
@@ -449,12 +451,6 @@ das Beobachten des Funktionierens des Programms, das Untersuchen oder
 Testen desselben zum Zweck der Ermittlung der einem Programmelement
 zugrundeliegenden Ideen und Grundsätze, wenn dies im Rahmen der Handlungen zur bestimmungsgemässen Verwendung erfolgt.
 
-7
-
-231.11
-
-Urheberrecht
-
 2 Nach Artikel 21 Absatz 1 URG erforderliche Informationen über Schnittstellen
 
 sind solche, die zur Herstellung der Interoperabilität eines unabhängig geschaffenen
@@ -467,8 +463,14 @@ der Entschlüsselung gewonnenen Schnittstelleninformationen für die Entwicklung
 Herstellung oder Vermarktung eines Programms mit im wesentlichen ähnlicher
 Ausdrucksform verwendet werden.
 
-Kapitel 2a:20 …
-Art. 17a
+7
+
+231.11
+
+Urheberrecht
+
+Kapitel 2a: …
+Art. 17a20
 
 3. Kapitel: Hilfeleistung der Zollverwaltung
 Art. 1821
@@ -487,29 +489,10 @@ Antrag auf Hilfeleistung
 
 oder die klageberechtigten Lizenznehmer und Lizenznehmerinnen (Antragsteller
 und Antragstellerinnen) müssen den Antrag auf Hilfeleistung bei der Oberzolldirektion stellen.22
+1bis Die Oberzolldirektion entscheidet spätestens 40 Tage nach Erhalt der vollständigen Unterlagen über den Antrag.23
 2 Der Antrag gilt während zwei Jahren, wenn er nicht für eine kürzere Geltungsdauer
 
 gestellt wird. Er kann erneuert werden.
-
-20
-
-21
-22
-
-8
-
-Eingefügt durch Anhang 2 Ziff. 3 der Behindertengleichstellungsverordnung vom
-19. Nov. 2003. Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit
-1. Juli 2008 (AS 2008 2427).
-Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2541).
-Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2541).
-
-231.11
-
-Verordnung
-
 Art. 20
 
 Zurückbehalten von Waren
@@ -517,18 +500,49 @@ Zurückbehalten von Waren
 1 Behält die Zollstelle Waren zurück, so verwahrt sie diese gegen Gebühr selbst oder
 
 gibt sie auf Kosten der Antragsteller oder der Antragstellerinnen einer Drittperson in
-Verwahrung.23
+Verwahrung.24
 2 Sie teilt dem Antragsteller oder der Antragstellerin Name und Adresse der Anmel-
 
 derin, Besitzerin oder Eigentümerin beziehungsweise des Anmelders, Besitzers oder
 Eigentümers, eine genaue Beschreibung, die Menge sowie den Absender im In- oder
-Ausland der zurückbehaltenen Ware mit.24
-3 Seht
+Ausland der zurückbehaltenen Ware mit.25
+20
+
+21
+22
+23
+
+24
+25
+
+8
+
+Eingefügt durch Anhang 2 Ziff. 3 der Behindertengleichstellungsverordnung vom
+19. Nov. 2003 (AS 2003 4501). Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit
+Wirkung seit 1. Juli 2008 (AS 2008 2427).
+Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2541).
+Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2541).
+Eingefügt durch Ziff. I 1 der V vom 6. Juni 2014 über die Ordnungsfristen im
+Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
+(AS 2014 2051).
+Fassung gemäss Anhang 4 Ziff. 1 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2541).
+
+Urheberrechtsverordnung
+
+231.11
+
+3 Steht
 
 schon vor Ablauf der Frist nach Artikel 77 Absatz 2 beziehungsweise
-Absatz 2bis URG fest, dass die Antragsteller oder Antragstellerinnen vorsorgliche
-Massnahmen nicht erwirken können, so werden die Waren sogleich freigegeben.25
-Art. 20a26
+Absatz 2bis 26 URG fest, dass die Antragsteller oder Antragstellerinnen vorsorgliche
+Massnahmen nicht erwirken können, so werden die Waren sogleich freigegeben.27
+
+Art. 20a28
 
 Proben oder Muster
 
@@ -542,7 +556,7 @@ diese eine Prüfung durch den Antragsteller oder die Antragstellerin ermögliche
 
 direktion oder während des Zurückbehaltens der Ware direkt bei der Zollstelle
 gestellt werden, welche die Ware zurückbehält.
-Art. 20b27
+Art. 20b29
 
 Wahrung von Fabrikations- und Geschäftsgeheimnissen
 
@@ -557,19 +571,30 @@ die Zollverwaltung dem Antragsteller oder der Antragstellerin die
 Besichtigung der zurückbehaltenen Ware, so nimmt sie bei der Festlegung des
 Zeitpunkts auf die Interessen des Antragstellers oder der Antragstellerin und der
 Anmelderin, Besitzerin oder Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers angemessen Rücksicht.
+Art. 20c30
 
-23
-24
-25
+Aufbewahrung von Beweismitteln bei Vernichtung der Ware
+
+1 Die Zollverwaltung bewahrt die entnommenen Proben oder Muster während eines
+
+Jahres ab der Benachrichtigung der Anmelderin, Besitzerin oder Eigentümerin
+beziehungsweise des Anmelders, Besitzers oder Eigentümers nach Artikel 77 Absatz 1 URG auf. Nach Ablauf dieser Frist fordert sie die Anmelderin, Besitzerin oder
+Eigentümerin beziehungsweise den Anmelder, Besitzer oder Eigentümer auf, die
+Proben oder Muster in ihren beziehungsweise seinen Besitz zu nehmen oder die
+Kosten der weiteren Aufbewahrung zu tragen. Ist die Anmelderin, Besitzerin oder
+Eigentümerin beziehungsweise der Anmelder, Besitzer oder Eigentümer dazu nicht
+
 26
 27
+28
+29
+30
 
-Fassung gemäss Anhang 4 Ziff. 1 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2541).
+Heute: Abs. 2 und 3
 Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
 (AS 1995 1778).
+Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2541).
 Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2541).
 Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
@@ -581,62 +606,59 @@ Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 
 Urheberrecht
 
-Art. 20c28
-
-Aufbewahrung von Beweismitteln bei Vernichtung der Ware
-
-1 Die Zollverwaltung bewahrt die entnommenen Proben oder Muster während eines
-
-Jahres ab der Benachrichtigung der Anmelderin, Besitzerin oder Eigentümerin
-beziehungsweise des Anmelders, Besitzers oder Eigentümers nach Artikel 77
-Absatz 1 URG auf. Nach Ablauf dieser Frist fordert sie die Anmelderin, Besitzerin
-oder Eigentümerin beziehungsweise den Anmelder, Besitzer oder Eigentümer auf,
-die Proben oder Muster in ihren beziehungsweise seinen Besitz zu nehmen oder die
-Kosten der weiteren Aufbewahrung zu tragen. Ist die Anmelderin, Besitzerin oder
-Eigentümerin beziehungsweise der Anmelder, Besitzer oder Eigentümer dazu nicht
 bereit oder lässt sie beziehungsweise er sich innerhalb von 30 Tagen nicht vernehmen, so vernichtet die Zollverwaltung die Proben oder Muster.
 2 Die Zollverwaltung kann anstelle der Entnahme von Proben oder Mustern Fotogra-
 
 fien der vernichteten Ware erstellen, soweit damit der Zweck der Sicherung von
 Beweismitteln gewährleistet ist.
-Art. 2129
+Art. 2131
 
 Gebühren
 
-Die Gebühren für die Hilfeleistung der Zollverwaltung richten sich nach der Verordnung vom 4. April 200730 über die Gebühren der Zollverwaltung
+Die Gebühren für die Hilfeleistung der Zollverwaltung richten sich nach der Verordnung vom 4. April 200732 über die Gebühren der Zollverwaltung
 
-4. Kapitel:31 …
-Art. 21a-21f
+4. Kapitel:
 
-5. Kapitel:32 Schlussbestimmungen
+…
+
+Art. 21a-21f33
+
+5. Kapitel:34 Schlussbestimmungen
 Art. 22
 
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-
-28
-29
-30
-31
-32
-33
-34
-
-10
-
 a.
 
-die Vollziehungsverordnung vom 7. Februar 194133 zum Bundesgesetz
+die Vollziehungsverordnung vom 7. Februar 194135 zum Bundesgesetz
 betreffend die Verwertung von Urheberrechten;
 
 b.
 
-die Verordnung des EJPD vom 8. April 198234 über die Erteilung von
+die Verordnung des EJPD vom 8. April 198236 über die Erteilung von
 Bewilligungen zur Verwertung von Urheberrechten;
 
-Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2541).
+c.
+
+das Reglement vom 22. Mai 195837 der Eidgenössischen Schiedskommission betreffend Verwertung von Urheberrechten.
+
+Art. 23
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Juli 1993 in Kraft.
+
+31
+32
+33
+34
+35
+36
+37
+
+10
+
 Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2541).
 SR 631.035
@@ -645,29 +667,4 @@ Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2427).
 Ursprünglich 4. Kapitel
 [BS 2 836; AS 1956 1692, 1978 1692, 1982 523]
 [AS 1982 525]
-
-231.11
-
-Verordnung
-
-das Reglement vom 22. Mai 195835 der Eidgenössischen Schiedskommission betreffend Verwertung von Urheberrechten.
-
-c.
-
-Art. 23
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Juli 1993 in Kraft.
-
-35
-
 [AS 1958 273]
-
-11
-
-231.11
-
-12
-
-Urheberrecht

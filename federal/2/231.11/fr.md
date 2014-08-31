@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821"
 title: "Ordonnance du 26 avril 1993 sur le droit d'auteur et les droits voisins (Ordonnance sur le droit d'auteur, ODAu)"
 short: "ODAu"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20080701-fr-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20140901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20140901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le droit d’auteur et les droits voisins
 231.11
 
 (Ordonnance sur le droit d’auteur, ODAu)
-du 26 avril 1993 (Etat le 1er juillet 2008)
+du 26 avril 1993 (Etat le 1er septembre 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 39b, 55, al. 2, et 78 de la loi du 9 octobre 1992 sur le droit d’auteur
@@ -24,7 +24,7 @@ vu les art. 39b, 55, al. 2, et 78 de la loi du 9 octobre 1992 sur le droit d’a
 vu l’art. 2, al. 2, de la loi fédérale du 24 mars 1995 sur le statut et les tâches de
 l’Institut Fédéral de la Propriété Intellectuelle2,
 vu l’art. 46a de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement
-et de l’administration3,4
+et de l’administration (LOGA)3,4
 arrête:
 
 Chapitre 1
@@ -62,7 +62,7 @@ RS 172.010.31
 3
 RS 172.010
 4
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2427).
 
 1
@@ -123,21 +123,24 @@ gestion de la documentation, information de la Commission arbitrale et mise
 bal.
 
 5
+
 6
 7
 8
 
 2
 
-RS 172.31
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+[RO 1996 1651, 2000 1157, 2008 5949 ch. II. RO 2009 6137 ch. II 1]. Voir actuellement
+l’art. 8a ss de l’O du 25 nov. 1998 sur l’organisation du gouvernement et de
+l’administration (RS 172.010.1).
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2427).
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5152).
 Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5152). Nouvelle teneur selon le
-ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2427).
+ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2427).
 
-Droit d’auteur – O
+O sur le droit d’auteur
 
 Art. 59
 
@@ -199,11 +202,11 @@ les exemplaires des demandes avec les annexes et autres documents éventuels.
 10
 11
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2427).
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5152).
-Abrogé par le ch. I de l’O du 25 oct. 1995 (RO 1995 5152).
+Abrogé par le ch. I de l’O du 25 oct. 1995, avec effet au 1er janv. 1996 (RO 1995 5152).
 
 3
 
@@ -224,8 +227,9 @@ Art. 1112
 Décision par voie de circulation
 
 Les décisions sont rendues par voie de circulation pour autant que les associations
-représentatives des utilisateurs aient accepté le tarif et qu’aucune demande de convocation de séance n’ait été présentée par un membre de la Chambre arbitrale; les
-décisions incidentes sont rendues par voie de circulation.
+représentatives des utilisateurs aient accepté le tarif et qu’aucune demande de
+convocation de séance n’ait été présentée par un membre de la Chambre arbitrale;
+les décisions incidentes sont rendues par voie de circulation.
 Art. 12
 
 Convocation d’une séance
@@ -270,7 +274,7 @@ peut alors apporter elle-même les modifications nécessaires (art. 59, al. 2, L
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5152).
 
-Droit d’auteur – O
+O sur le droit d’auteur
 
 Art. 16
 
@@ -345,7 +349,7 @@ Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1e
 (RO 1995 5152).
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5152).
-Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2427).
 RS 172.041.0
 
@@ -415,14 +419,14 @@ pas partie de l’Administration fédérale; ces personnes sont tenues au secret
 6
 
 RS 172.041.1
-Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2427).
 
-231.11
-
-Droit d’auteur – O
+O sur le droit d’auteur
 
 Art. 16g
+
+231.11
 
 Annonces
 
@@ -462,16 +466,13 @@ librement accessibles à l’utilisateur du programme.
 LDA, notamment lorsque les informations des interfaces obtenues lors du décryptage sont utilisées pour le développement, l’élaboration et la commercialisation d’un
 programme dont l’expression est fondamentalement similaire.
 
-Chapitre 2a20
-
-…
-
-Art. 17a
+Chapitre 2a …
+Art. 17a20
 
 20
 
 Introduit par le ch. 3 de l’annexe 2 à l’O du 19 nov. 2003 sur l’égalité pour les handicapés
-(RS 151.31). Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juillet 2008
+(RO 2003 4501). Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008
 (RO 2008 2427).
 
 7
@@ -500,6 +501,8 @@ Demande d’intervention
 
 qualité pour agir (requérant) doit présenter la demande d’intervention à la Direction
 générale des douanes.22
+1bis La Direction générale des douanes rend sa décision sur la demande au plus tard
+40 jours après réception de l’intégralité des pièces justificatives.23
 2 La demande est valable deux ans à moins qu’elle ait été déposée pour une période
 
 plus courte. Elle peut être renouvelée.
@@ -513,12 +516,12 @@ le paiement d’une taxe ou confie cette tâche à un tiers aux frais du requér
 2 Il transmet au requérant le nom et l’adresse du déclarant, du possesseur ou du
 
 propriétaire, une description précise et la quantité des produits retenus ainsi que le
-nom de l’expéditeur en Suisse ou à l’étranger desdits produits.23
-3 Lorsqu’il est établi, avant l’échéance des délais prévus à l’art. 77, al. 2 et 2bis,
-
+nom de l’expéditeur en Suisse ou à l’étranger desdits produits.24
+3 Lorsqu’il est établi, avant l’échéance des délais prévus à l’art. 77, al. 2 et 2bis 25,
 LDA, que le requérant n’est pas à même d’obtenir des mesures provisionnelles, les
-produits sont immédiatement libérés.24
-Art. 20a25
+produits sont immédiatement libérés.26
+
+Art. 20a27
 
 Echantillons
 
@@ -526,36 +529,43 @@ Echantillons
 
 requérant peut présenter une demande pour solliciter la remise ou l’envoi
 d’échantillons à des fins d’examen ou l’inspection des produits retenus. Au lieu
-d’échantillons, l’Administration des douanes peut aussi lui remettre des photographies desdits produits si elles lui permettent d’effectuer cet examen.
 
+21
+22
+23
+
+24
+25
+26
+27
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
+(RO 2008 2541).
+Nouvelle teneur selon le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
+(RO 2008 2541).
+Introduit par le ch. I 1 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le
+domaine de l’Administration fédérale des douanes, en vigueur depuis le 1er sept. 2014
+(RO 2014 2051).
+Nouvelle teneur selon le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
+(RO 2008 2541).
+Actuellement «al.2 et 3»
+Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juil. 1995
+(RO 1995 1778).
+Introduit par le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
+(RO 2008 2541).
+
+O sur le droit d’auteur
+
+231.11
+
+d’échantillons, l’Administration des douanes peut aussi lui remettre des photographies desdits produits si elles lui permettent d’effectuer cet examen.
 2 Le requérant peut présenter cette demande à la Direction générale des douanes en
 
 même temps que la demande d’intervention ou, pendant la rétention des produits,
 directement au bureau de douane qui retient les produits.
-21
-22
-23
-24
-25
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
-(RO 2008 2541).
-Nouvelle teneur selon le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
-(RO 2008 2541).
-Nouvelle teneur selon le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
-(RO 2008 2541).
-Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
-(RO 1995 1778).
-Introduit par le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
-(RO 2008 2541).
-
-Droit d’auteur – O
-
-Art. 20b26
-
-231.11
+Art. 20b28
 
 Protection des secrets de fabrication et d’affaires
 
@@ -568,7 +578,7 @@ cette demande.
 l’Administration des douanes autorise le requérant à inspecter les produits
 retenus, elle tient compte, pour fixer le moment de l’inspection, de manière appropriée des intérêts du requérant, d’une part, et de ceux du déclarant, du possesseur ou
 du propriétaire, d’autre part.
-Art. 20c27
+Art. 20c29
 
 Conservation des moyens de preuve en cas de destruction
 des produits
@@ -582,32 +592,26 @@ déclarant, le possesseur ou le propriétaire à reprendre possession des échan
 2 Au lieu de prélever des échantillons, l’Administration des douanes peut faire des
 
 photographies des produits détruits pour autant que cette mesure permette de garantir la conservation des moyens de preuve.
-Art. 2128
+Art. 2130
 
 Emoluments
 
 Les émoluments perçus pour l’intervention de l’Administration des douanes sont
 fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration
-fédérale des douanes29.
+fédérale des douanes31.
 
-Chapitre 430 …
-Art. 21a à 21f
-
-26
-27
 28
 29
 30
+31
 
-Introduit par le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2541).
-Introduit par le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2541).
-Nouvelle teneur selon le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2541).
 RS 631.035
-Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5152). Abrogé par le ch. I de l’O du
-21 mai 2008, avec effet au 1er juillet 2008 (RO 2008 2427).
 
 9
 
@@ -615,7 +619,13 @@ Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5152). Abrogé par le c
 
 Droit d’auteur
 
-Chapitre 531 Dispositions finales
+Chapitre 4
+
+…
+
+Art. 21a à 21f32
+
+Chapitre 533 Dispositions finales
 Art. 22
 
 Abrogation du droit en vigueur
@@ -624,17 +634,17 @@ Sont abrogés:
 a.
 
 le règlement d’exécution du 7 février 1941 de la loi fédérale concernant la
-perception de droits d’auteur32;
+perception de droits d’auteur34;
 
 b.
 
 l’ordonnance du DFJP du 8 avril 1982 concernant l’octroi d’autorisations
-pour la perception de droits d’auteur33;
+pour la perception de droits d’auteur35;
 
 c.
 
 le règlement du 22 mai 1958 de la Commission arbitrale fédérale en matière
-de perception de droits d’auteur34.
+de perception de droits d’auteur36.
 
 Art. 23
 
@@ -642,13 +652,16 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1993.
 
-31
 32
 33
 34
+35
+36
 
 10
 
+Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5152). Abrogé par le ch. I de l’O du
+21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2427).
 Anciennement chap. 4.
 [RS 2 827; RO 1956 1802, 1978 1692, 1982 523]
 [RO 1982 525]
