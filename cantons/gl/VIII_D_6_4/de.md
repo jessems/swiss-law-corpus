@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/6/4"
 title: "Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung"
 lang: "de"
-version: "2009-05-03"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/6/4/versions/1113/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/6/4/versions/1640/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6929"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VIII D/6/4
 
 Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung
 
-Vom 06.05.1984 (Stand 03.05.2009)
+Vom 06.05.1984 (Stand 01.09.2014)
 
 Die Landsgemeinde,
 
@@ -45,7 +45,7 @@ beschliesst:
 
 ###### Art. 3b \* Tripartite Kommission
 
-<sup>1</sup> Die tripartite Kommission berät das regionale Arbeitsvermittlungszentrum im Sinne von Artikel 85c des Arbeitslosenversicherungsgesetzes. Ihre Tätigkeit hat insbesondere zum Ziel, das Arbeitsvermittlungszentrum in seiner Tätigkeit zu unterstützen.
+<sup>1</sup> Die tripartite Kommission berät das regionale Arbeitsvermittlungszentrum im Sinne von Artikel 85d des Arbeitslosenversicherungsgesetzes. Ihre Tätigkeit hat insbesondere zum Ziel, das Arbeitsvermittlungszentrum in seiner Tätigkeit zu unterstützen. \*
 
 <sup>2</sup> Die tripartite Kommission setzt sich aus gleich vielen Vertretern der Arbeitgeber, der Arbeitnehmer und der kantonalen Amtsstelle zusammen. Ihr können auch Personen angehören, die nicht im Kanton stimmberechtigt sind. \*
 
@@ -165,6 +165,7 @@ SBE II/7 323
 | 07.05.2006 | 07.05.2006 | Art. 10 Abs. 2 | geändert | SBE X/1 78 |
 | 07.05.2006 | 07.05.2006 | Art. 12 | totalrevidiert | SBE X/1 78 |
 | 03.05.2009 | 03.05.2009 | Art. 12 Abs. 2 | geändert | SBE XI/3 184 |
+| 04.05.2014 | 01.09.2014 | Art. 3b Abs. 1 | geändert | SBE 2014 40 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -182,6 +183,7 @@ SBE II/7 323
 | Art. 3a | 04.05.1997 | 01.07.1997 | eingefügt | SBE VI/5 450 |
 | Art. 3a Abs. 2 | 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 78 |
 | Art. 3b | 04.05.1997 | 01.07.1997 | eingefügt | SBE VI/5 450 |
+| Art. 3b Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 40 |
 | Art. 3b Abs. 2 | 01.05.2005 | 01.05.2005 | geändert | SBE IX/4 222 |
 | Art. 4 | 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 230 |
 | Art. 5 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 78 |
