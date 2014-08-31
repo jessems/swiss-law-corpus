@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "VII C/11/3/1"
-title: "Vollzugsverordnung zur Reklameverordnung"
+title: "Verordnung über den Vollzug der Reklameverordnung"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20C/11/3/1/versions/1120/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20C/11/3/1/versions/1584/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7429"
 format: "lexwork"
 ---
 
 VII C/11/3/1
 
-Vollzugsverordnung zur Reklameverordnung
+Verordnung über den Vollzug der Reklameverordnung \*
 
-Vom 21.03.2006 (Stand 07.05.2006)
+Vom 21.03.2006 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -27,7 +27,7 @@ verordnet:
 
 ###### Art. 2 Reklamen an Kantonsstrassen und an Motorfahrzeugen
 
-<sup>1</sup> Zuständige Behörde zur Erteilung von Bewilligungen für Reklamen an Kantonsstrassen und an Motorfahrzeugen ist die Kantonspolizei.
+<sup>1</sup> Zuständige Behörde zur Erteilung von Bewilligungen für Reklamen an Kantonsstrassen und an Motorfahrzeugen ist die Kantonspolizei. Bewilligungen für Reklamen an eingelösten Motorfahrzeugen und Anhängern erteilt das Strassenverkehrsamt. \*
 
 ###### Art. 3 Reklamen an Standorten mit Schutzbedarf
 
@@ -48,12 +48,16 @@ SBE IX/7 374
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 374 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 2 Abs. 1 | geändert | SBE 2014 27 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.03.2006 | 07.05.2006 | Erstfassung | SBE IX/7 374 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
+| Art. 2 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
 
 [^1]: GS I A/1/1
 [^2]: GS VII C/11/3
