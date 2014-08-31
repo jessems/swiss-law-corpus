@@ -1,27 +1,27 @@
 ---
 jurisdiction: "GL"
 number: "VIII A/4/1"
-title: "Vollzugsverordnung zur eidgenössischen Heil- und Betäubungsmittelgesetzgebung"
+title: "Verordnung über den Vollzug der eidgenössischen Heil- und Betäubungsmittelgesetzgebung"
 lang: "de"
-version: "2009-05-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/4/1/versions/1074/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/4/1/versions/1541/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7540"
 format: "lexwork"
 ---
 
 VIII A/4/1
 
-Vollzugsverordnung zur eidgenössischen Heil- und Betäubungsmittelgesetzgebung
+Verordnung über den Vollzug der eidgenössischen Heil- und Betäubungsmittelgesetzgebung \*
 
 (Vollzugsverordnung zu HMG und BetmG)
 
-Vom 24.03.2009 (Stand 01.05.2009)
+Vom 24.03.2009 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
 gestützt auf die Artikel 53, 56 und 57 des Gesetzes vom 6. Mai 2007 über das Gesundheitswesen (Gesundheitsgesetz)[^1],
 
-beschliesst:
+verordnet:
 
 # 1. Allgemeine Bestimmungen
 
@@ -518,7 +518,7 @@ beschliesst:
 
 ###### Art. 59 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Gestützt auf Artikel 64 Absatz 2 des Gesundheitsgesetzes vom 6. Mai 2007 werden mit dem Inkrafttreten dieser Vollzugsverordnung aufgehoben:
+<sup>1</sup> Gestützt auf Artikel 64 Absatz 2 des Gesundheitsgesetzes vom 6. Mai 2007 werden mit dem Inkrafttreten dieser Verordnung aufgehoben: \*
 
 - a. das Vollziehungsgesetz vom 5. Mai 1957 zum Vollziehungsgesetz zum Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel;
 - b. die Verordnung vom 30. Januar 1957 über die Eröffnung und Führung von Apotheken und Drogerien sowie über den Verkehr mit Heilmitteln.
@@ -536,11 +536,15 @@ SBE XI/2 116
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 24.03.2009 | 01.05.2009 | Erlass | Erstfassung | SBE XI/2 116 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 59 Abs. 1 | geändert | SBE 2014 23 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.03.2009 | 01.05.2009 | Erstfassung | SBE XI/2 116 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+| Art. 59 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
 
 [^1]: GS VIII A/1/1
