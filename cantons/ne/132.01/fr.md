@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.01"
 title: "Règlement d'exécution de la loi sur l'harmonisation des registres officiels de personnes et le contrôle des habitants"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/61142/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/61144/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11560"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ officiels de personnes et le contrôle des habitants
 
 Etat au
 er
-1 août 2013
+1 septembre 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'harmonisation des registres des habitants et d'autres
@@ -216,23 +216,32 @@ Il en est l'autorité de surveillance.
 
 Service et office
 
-Art. 17 1Le DJSC exerce ses tâches par l'intermédiaire du service de la
-justice dont l'organe d'exécution est l'office cantonal de la population (désigné
-ci-après: OCPO).
-2
-
-Outre les attributions qui sont conférées par la loi et le DJSC, l'OCPO:
+Art. 176)
+justice.
 
 5)
+
+6)
+
+1
+
+Le DJSC exerce ses tâches par l'intermédiaire du service de la
 
 Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
 er
 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013
+er
+Teneur selon A du 19 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 septembre
+2014
 
 3
 
 132.01
+2
+
+Outre les attributions qui sont conférées par la loi et le DJSC, le service de la
+justice:
 a) veille à ce que les dispositions sur le contrôle des habitants soient
 appliquées de façon uniforme par les personnes préposées au contrôle des
 habitants;
@@ -273,6 +282,10 @@ o) l’établissement ou le séjour dans la commune;
 p) la commune d’établissement ou la commune de séjour;
 q) la date, la commune ou l’Etat de provenance;
 r) le droit de vote et l'éligibilité aux niveaux fédéral, cantonal et communal.
+
+4
+
+132.01
 2
 
 En outre, elle peut contenir les renseignements suivants:
@@ -280,9 +293,6 @@ En outre, elle peut contenir les renseignements suivants:
 a) la langue maternelle;
 b) la filiation complète;
 c) la profession;
-4
-
-132.01
 d) le nom et l'adresse de l'employeur et, pour les personnes indépendantes, le
 lieu de travail;
 e) les autres nationalités;
@@ -365,15 +375,15 @@ la gratuité peut être accordée pour des utilisations non commerciales.
 Les émoluments sont perçus et encaissés par les personnes préposées au
 contrôle des habitants; ils restent acquis à la commune.
 
+5
+
+132.01
 Section 3: registre communal des habitants
 Contenu
 
 Art. 22 1En plus des renseignements figurant dans la déclaration d'arrivée, le
 registre communal des habitants doit contenir les informations à caractère
 technique suivantes:
-5
-
-132.01
 a) les numéros d'identification individuels (numéro de personnes, NAVS13);
 b) le genre de papiers déposés;
 c) le type d'autorisation de séjour (pour les personnes de nationalité
@@ -424,8 +434,15 @@ Dispositions finales
 Abrogation
 
 Art. 25 Le règlement d'exécution de la loi sur le contrôle des habitants
-(RLCdH), du 23 décembre 19986), est abrogé.
+(RLCdH), du 23 décembre 19987), est abrogé.
 
+7)
+
+6
+
+FO 1999 N° 1
+
+132.01
 Entrée en vigueur
 et publication
 
@@ -440,8 +457,4 @@ Le présent règlement entre en vigueur le 15 juin 2010.
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-6)
-
-6
-
-FO 1999 N° 1
+7
