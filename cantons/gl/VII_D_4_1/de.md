@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII D/4/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/4/1/versions/1257/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/4/1/versions/1648/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7229"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt
 
 (Kantonales Schifffahrtsgesetz)
 
-Vom 04.05.1980 (Stand 07.05.2006)
+Vom 04.05.1980 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 4. Mai 1980)
 
@@ -68,11 +68,13 @@ Vom 04.05.1980 (Stand 07.05.2006)
 
 ###### Art. 9 Strafbestimmung
 
-<sup>1</sup> Zuwiderhandlungen gegen dieses Gesetz und die gestützt darauf erlassenen Beschlüsse und Verfügungen werden vom Richter mit Haft oder Busse bestraft, soweit nicht die Strafbestimmungen des Bundes oder interkantonales Recht zur Anwendung kommen.
+<sup>1</sup> Zuwiderhandlungen gegen dieses Gesetz und die gestützt darauf erlassenen Verordnungen, Beschlüsse und Verfügungen werden mit Busse bestraft, soweit nicht die Strafbestimmungen des Bundes oder interkantonales Recht zur Anwendung gelangen. \*
 
 ###### Art. 10 \* Rechtsschutz
 
-<sup>1</sup> Der Rechtsschutz gegen Verfügungen im Anwendungsbereich dieses Gesetzes richtet sich unter Vorbehalt der nachfolgenden Abweichung nach dem Verwaltungsrechtspflegegesetz[^3].
+<sup>1</sup> Der Rechtsschutz gegen Verfügungen im Anwendungsbereich dieses Gesetzes richtet sich unter Vorbehalt der nachfolgenden Abweichungen nach dem Verwaltungsrechtspflegegesetz[^3]. \*
+
+<sup>1a</sup> Gegen Verfügungen über die Beschränkung oder das Verbot der freien Schiffbarkeit von Gewässern kann innert 30 Tagen Einsprache bei der verfügenden Behörde erhoben werden. \*
 
 <sup>2</sup> Verfügungen betreffend des Entzugs und der Wiedererteilung von Ausweisen sowie Verwarnungen unterliegen unmittelbar der Beschwerde an das Verwaltungsgericht; es kann auch die Angemessenheit dieser Verfügungen überprüfen.
 
@@ -100,6 +102,9 @@ SBE I/11 365
 | 07.05.2006 | 07.05.2006 | Art. 5a | aufgehoben | SBE X/1 61 |
 | 07.05.2006 | 07.05.2006 | Art. 6 | aufgehoben | SBE X/1 61 |
 | 07.05.2006 | 07.05.2006 | Art. 10 | totalrevidiert | SBE X/1 61 |
+| 04.05.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 10 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 10 Abs. 1a | eingefügt | SBE 2014 41 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -114,9 +119,12 @@ SBE I/11 365
 | Art. 5a | 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 61 |
 | Art. 6 | 01.05.2005 | 01.05.2005 | totalrevidiert | SBE IX/4 217 |
 | Art. 6 | 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 61 |
+| Art. 9 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 10 | 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 220 |
 | Art. 10 | 01.05.2005 | 01.05.2005 | totalrevidiert | SBE IX/4 217 |
 | Art. 10 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 61 |
+| Art. 10 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 10 Abs. 1a | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 41 |
 
 [^1]: GS VII D/41/1
 [^2]: GS VII B/55, GS VII D/41/4
