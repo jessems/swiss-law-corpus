@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III E/1"
 title: "Gesetz über die Einführung des Schweizerischen Strafgesetzbuches im Kanton Glarus"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20E/1/versions/855/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20E/1/versions/1661/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6962"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Einführung des Schweizerischen Strafgesetzbuches im Kanton Gla
 
 (Einführungsgesetz zum Schweizerischen Strafgesetzbuch; EG StGB)
 
-Vom 02.05.1965 (Stand 01.01.2011)
+Vom 02.05.1965 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 2. Mai 1965)
 
@@ -25,7 +25,7 @@ Vom 02.05.1965 (Stand 01.01.2011)
 
 ###### Art. 1 Grundsatz
 
-<sup>1</sup> Auf die noch dem kantonalen Strafrecht verbleibenden Übertretungstatbestände finden die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches Anwendung, wobei die besonderen Strafbestimmungen des kantonalen Rechtes vorbehalten bleiben.
+<sup>1</sup> Auf die noch dem kantonalen Strafrecht verbleibenden Übertretungstatbestände finden die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches und des Bundesgesetzes über das Jugendstrafrecht Anwendung, wobei die besonderen Strafbestimmungen des kantonalen Rechts vorbehalten bleiben. \*
 
 ###### Art. 2 \* Busse statt Haft
 
@@ -142,7 +142,7 @@ Vom 02.05.1965 (Stand 01.01.2011)
 
 ###### Art. 26 \* Meldepflicht und Vollzugsbeginn
 
-<sup>1</sup> Sind Vollzugsvorkehrungen zu treffen, gehen die Strafakten samt den rechtskräftigen Urteilen und Beschlüssen an die für den Vollzug zuständige Verwaltungsbehörde, welche nach dem Vollzugsabschluss für deren Ablieferung im Landesarchiv sorgt.
+<sup>1</sup> Sind Vollzugsvorkehren zu treffen, gehen die für den Vollzug massgeblichen Strafakten samt den rechtskräftigen Urteilen, Verfügungen und Beschlüssen an die für den Vollzug zuständige Verwaltungsbehörde. \*
 
 <sup>2</sup> Der Vollzug von freiheitsbeschränkenden Strafen und Mass nahmen in einer geeigneten Anstalt ist nach Eintritt der Rechtskraft so rasch als möglich einzuleiten.
 
@@ -150,9 +150,9 @@ Vom 02.05.1965 (Stand 01.01.2011)
 
 ###### Art. 26a \* Vorzeitiger Straf- und Massnahmenvollzug
 
-<sup>1</sup> Die mit dem Strafverfahren befasste Gerichtsbehörde kann der beschuldigten Person bewilligen, Freiheitsstrafen und freiheitsentziehende Massnahmen vorzeitig anzutreten (Art. 58 und 75 StGB), sofern der Stand des Verfahrens es erlaubt und der Staatsanwaltschaft Gelegenheit zur Stellungnahme gegeben worden ist.
+<sup>1</sup> Die Strafbehörde kann der beschuldigten Person bewilligen, Freiheitsstrafen und freiheitsentziehende Massnahmen vorzeitig anzutreten (Art. 58 und 75 StGB), sofern der Stand des Verfahrens es erlaubt. \*
 
-<sup>2</sup> Die Strafgerichtsbehörde erteilt der zuständigen Vollzugseinrichtung die nötigen Anweisungen für den vorzeitigen Vollzug.
+<sup>2</sup> Die Strafbehörde erteilt der zuständigen Vollzugsbehörde die nötigen Anweisungen für den vorzeitigen Vollzug. \*
 
 ###### Art. 27 \* Aufschub
 
@@ -164,7 +164,7 @@ Vom 02.05.1965 (Stand 01.01.2011)
 
 ###### Art. 28 \* Einstellung des Vollzugs
 
-<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde stellt den Vollzug ein, wenn sich seit dem rechtskräftigen Urteil Beweise der Unschuld einer verurteilten Person ergeben. Vorbehalten bleibt Artikel 168 StPO sowie die Unterbrechung des Vollzugs aus wichtigen Gründen.
+<sup>1</sup> Die Vollzugsbehörde stellt den Vollzug auf Geheiss der Strafbehörde ein. Bei Vorliegen wichtiger Gründe kann die zuständige Verwaltungsbehörde den Vollzug unterbrechen, soweit keine Flucht- oder Wiederholungsgefahr droht. \*
 
 <sup>2</sup> Nachträgliche Gesuche an das Gericht im Sinne der Artikel 36 Absatz 3 und 106 StGB entfalten während laufendem Vollzug einer Ersatzfreiheitsstrafe keine aufschiebende Wirkung.
 
@@ -172,7 +172,7 @@ Vom 02.05.1965 (Stand 01.01.2011)
 
 <sup>1</sup> Die zuständige kantonale Verwaltungsbehörde bestimmt im Rahmen des Ostschweizerischen Strafvollzugskonkordates[^1] den Vollzugsort für die Durchführung von Strafen und Massnahmen.
 
-<sup>2</sup> Der Regierungsrat trifft, soweit keine Anstalten auf kantonalem Boden zur Verfügung stehen, die nötigen Vereinbarungen mit anderen Kantonen und Anstalten, damit deren vom Strafgesetzbuch vorgesehenen Anstalten des Straf- und Massnahmenvollzugs mitbenützt werden können (Art. 377–379 StGB).
+<sup>2</sup> Der Regierungsrat kann, soweit keine geeigneten Vollzugsmöglichkeiten auf kantonalem Boden zur Verfügung stehen, die nötigen Vereinbarungen mit andern Kantonen und Einrichtungen zur Mitbenützung von Vollzugseinrichtungen treffen. \*
 
 ###### Art. 29a \* Disziplinarwesen
 
@@ -194,11 +194,11 @@ Vom 02.05.1965 (Stand 01.01.2011)
 - 4. Missbrauch des Urlaubs-, Ausgangs- oder Besuchsrechts;
 - 5. unerlaubter Verkehr mit Personen ausserhalb der Anstalt;
 - 6. Ein- und Ausführen, Herstellen, Besitz und Weitergabe von verbotenen oder gefährlichen Gegenständen, insbesondere von Waffen oder Schriftstücken, und nicht bewilligtem Geld unter Umgehung der Kontrolle;
-- 7. mutwillige Beschädigung oder Verunreinigung von Gebäuden und Gegenständen, Verschleuderung von Material oder mangelnde Sorgfalt im Umgang mit Tieren;
+- 7. \* mutwillige Beschädigung oder Verunreinigung von Gebäuden und Gegenständen, Verschleuderung von Material;
 - 8. Einführen, Besitz, Herstellung, Konsum oder Handel mit Drogen oder Alkohol sowie Missbrauch von Medikamenten;
 - 9. ungebührliches Verhalten gegenüber dem Personal der Vollzugseinrichtung, Mitgefangenen, Amts- oder Drittpersonen;
 - 10. hartnäckiges Vortäuschen von Krankheiten und absichtliche Selbstverletzung;
-- 11. Verheimlichen von schweren ansteckenden Krankheiten;
+- 11. \* …
 - 12. Missachtung von ausdrücklichen Anordnungen.
 
 <sup>2</sup> Die Anstiftung und Gehilfenschaft zur Begehung von Disziplinartatbeständen gilt als disziplinarische Verfehlung.
@@ -213,7 +213,7 @@ Vom 02.05.1965 (Stand 01.01.2011)
 - 4. zeitweiser Entzug oder Beschränkung der Aussenkontakte, insbesondere Besuchs-, Ausgangs- und Urlaubssperre; vorbehalten bleibt der Verkehr mit Behörden und dem Rechtsvertreter;
 - 5. Busse bis zu 200 Franken;
 - 6. Zellen- oder Zimmereinschluss bis zu 14 Tagen;
-- 7. Arrest bis zu 20 Tagen.
+- 7. \* Arrest bis zu 14 Tagen.
 
 <sup>2</sup> Es dürfen mehrere Disziplinarmassnahmen miteinander verbunden werden.
 
@@ -237,6 +237,10 @@ Vom 02.05.1965 (Stand 01.01.2011)
 
 <sup>3</sup> Die von einer Disziplinarmassnahme betroffene Person kann gegen Disziplinarverfügungen innert 48 Stunden seit der Eröffnung entsprechend den Bestimmungen des Verwaltungsrechtspflegegesetzes[^2] Beschwerde erheben.
 
+###### Art. 29f \*
+
+<sup>1</sup> Die Eingewiesenen sind verpflichtet, dem Gefängnisarzt oder der Leitung des Gefängnisses schwere und ansteckende Krankheiten wahrheitsgemäss bekannt zu geben.
+
 ###### Art. 30 \* Kostgelder
 
 <sup>1</sup> Die für die Unterbringung im Kantonsgefängnis zu leistenden Kostgelder, namentlich für besondere Vollzugsformen, werden vom zuständigen Departement festgesetzt, unter Beachtung von verbindlichen Beschlüssen der Organe des Ostschweizerischen Strafvollzugskonkordats.
@@ -259,6 +263,10 @@ Vom 02.05.1965 (Stand 01.01.2011)
 
 <sup>1</sup> Für die Behandlung von Gesuchen, namentlich für die Gewährung von besonderen Vollzugsformen (z.B. tageweiser Vollzug, Halbgefangenschaft usw.), für den Widerruf von Verfügungen und die Anordnung von Disziplinarmassnahmen kann die zuständige Verwaltungsbehörde nach Aufwand Gebühren erheben.
 
+###### Art. 30d \*
+
+<sup>1</sup> Ersatzforderungen des Kantons für Kosten aus dem Straf- und Massnahmenvollzug verjähren innerhalb von 10 Jahren.
+
 ###### Art. 31 \* Verordnungen
 
 <sup>1</sup> Der Regierungsrat erlässt im Rahmen des Bundesrechts und des Ostschweizerischen Strafvollzugskonkordates die erforderlichen Vollzugsbestimmungen über den Straf- und Massnahmenvollzug.
@@ -267,7 +275,7 @@ Vom 02.05.1965 (Stand 01.01.2011)
 
 <sup>1</sup> Der Rechtsschutz richtet sich unter Vorbehalt von Artikel 29e Absatz 3 und der nachfolgenden Absätze nach dem Verwaltungsrechtspflegegesetz.
 
-<sup>2</sup> Die Frist zur Beschwerdeerhebung gegen erstinstanzliche Verfügungen betreffend den Vollzug des Strafurteils beträgt zehn Tage.
+<sup>2</sup> Die Frist zur Beschwerdeerhebung gegen Verfügungen und Entscheide betreffend den Vollzug eines Strafurteils oder Strafmandates beträgt zehn Tage. \*
 
 <sup>3</sup> Beschwerden haben keine aufschiebende Wirkung, es sei denn, diese werden von der Beschwerdeinstanz angeordnet.
 
@@ -350,12 +358,25 @@ N 29 2001
 | 02.05.2010 | 01.01.2011 | Art. 24 | totalrevidiert | SBE XI/6 400 |
 | 02.05.2010 | 01.01.2011 | Art. 25 | totalrevidiert | SBE XI/6 400 |
 | 02.05.2010 | 01.01.2011 | Art. 25a | aufgehoben | SBE XI/6 400 |
+| 04.05.2014 | 01.09.2014 | Art. 1 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 26 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 26a Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 26a Abs. 2 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 28 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 29 Abs. 2 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 29b Abs. 1, 7. | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 29b Abs. 1, 11. | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 29c Abs. 1, 7. | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 29f | eingefügt | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 30d | eingefügt | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 32 Abs. 2 | geändert | SBE 2014 41 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.1965 | 01.01.1966 | Erstfassung | N 29 2001 |
+| Art. 1 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 2 | 06.05.2007 | 06.05.2007 | totalrevidiert | SBE X/4 253 |
 | Art. 5 | 05.05.2002 | 01.07.2002 | totalrevidiert | SBE VIII/4 255 |
 | Art. 5 | 02.05.2010 | 01.01.2011 | totalrevidiert | SBE XI/6 400 |
@@ -401,23 +422,34 @@ N 29 2001
 | Titel 4. | 06.05.2007 | 06.05.2007 | geändert | SBE X/4 253 |
 | Art. 26 | 02.05.1976 | 01.07.1976 | aufgehoben | N 40 3018 |
 | Art. 26 | 06.05.2007 | 06.05.2007 | eingefügt | SBE X/4 253 |
+| Art. 26 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 26a | 06.05.2007 | 06.05.2007 | eingefügt | SBE X/4 253 |
+| Art. 26a Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 26a Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 27 | 06.05.2007 | 06.05.2007 | totalrevidiert | SBE X/4 253 |
 | Art. 28 | 06.05.2007 | 06.05.2007 | totalrevidiert | SBE X/4 253 |
+| Art. 28 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 29 | 06.05.2007 | 06.05.2007 | totalrevidiert | SBE X/4 253 |
+| Art. 29 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 29a | 06.05.2007 | 06.05.2007 | eingefügt | SBE X/4 253 |
 | Art. 29b | 06.05.2007 | 06.05.2007 | eingefügt | SBE X/4 253 |
+| Art. 29b Abs. 1, 7. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 29b Abs. 1, 11. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
 | Art. 29c | 06.05.2007 | 06.05.2007 | eingefügt | SBE X/4 253 |
+| Art. 29c Abs. 1, 7. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 29d | 06.05.2007 | 06.05.2007 | eingefügt | SBE X/4 253 |
 | Art. 29e | 06.05.2007 | 06.05.2007 | eingefügt | SBE X/4 253 |
+| Art. 29f | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 41 |
 | Art. 30 | 06.05.2007 | 06.05.2007 | totalrevidiert | SBE X/4 253 |
 | Art. 30a | 06.05.2007 | 06.05.2007 | eingefügt | SBE X/4 253 |
 | Art. 30b | 06.05.2007 | 06.05.2007 | eingefügt | SBE X/4 253 |
 | Art. 30c | 06.05.2007 | 06.05.2007 | eingefügt | SBE X/4 253 |
+| Art. 30d | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 41 |
 | Art. 31 | 06.05.2007 | 06.05.2007 | totalrevidiert | SBE X/4 253 |
 | Art. 32 | 02.05.1993 | 01.07.1994 | totalrevidiert | SBE V/5 270 |
 | Art. 32 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 36 |
 | Art. 32 | 06.05.2007 | 06.05.2007 | totalrevidiert | SBE X/4 253 |
+| Art. 32 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 
 [^1]: GS III F/4/1
 [^2]: GS III G/1
