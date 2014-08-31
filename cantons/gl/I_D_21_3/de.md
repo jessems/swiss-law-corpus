@@ -3,16 +3,16 @@ jurisdiction: "GL"
 number: "I D/21/3"
 title: "Verordnung über den Stimmberechtigungsausweis für die Landsgemeinde"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/33648/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/33649/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6848"
 format: "pdf"
 ---
 
 I D/21/3
-Reglement über den Stimmberechtigungsausweis für
-die Landsgemeinde
-Vom 21. Dezember 2004 (Stand 1. Januar 2005)
+Verordnung über den Stimmberechtigungsausweis für
+die Landsgemeinde *
+Vom 21. Dezember 2004 (Stand 1. September 2014)
 
 (Erlassen vom Regierungsrat am 21. Dezember 2004)
 Art. 1
@@ -97,13 +97,14 @@ Kosten für die Zustellung tragen die Gemeinden.
 Für den Ersatz eines verlorengegangenen Stimmrechtsausweises kann die
 Gemeinde eine Gebühr von maximal 10 Franken erheben.
 Art. 9
-1
-2
 
 Inkrafttreten; Aufhebung bisherigen Rechts
 
-Dieses Reglement tritt per 1. Januar 2005 in Kraft.
-Das gleichlautende Reglement vom 22. März 1922 wird aufgehoben.
+1
+
+Diese Verordnung tritt per 1. Januar 2005 in Kraft. *
+Das Reglement betreffend den Stimmberechtigungsausweis für die Landsgemeinde vom 22. März 1922 wird aufgehoben. *
+2
 
 1)
 2)
@@ -112,3 +113,93 @@ Das gleichlautende Reglement vom 22. März 1922 wird aufgehoben.
 
 GS I D/22/2
 GS III G/1
+
+I D/21/3
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 9 Abs. 1
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 9 Abs. 2
+
+geändert
+
+SBE 2014 22
+
+3
+
+I D/21/3
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+Art. 9 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+Art. 9 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+4
