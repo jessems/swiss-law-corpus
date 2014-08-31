@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordonnance du 14 juin 2004 sur la formation menant au bachelor et au master de l'École polytechnique fédérale de Lausanne (Ordonnance sur la formation à l'EPFL)"
 lang: "fr"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20110901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20110901-fr-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20140901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20140901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de l’Ecole polytechnique fédérale de Lausanne
 414.132.3
 
 (Ordonnance sur la formation à l’EPFL)
-du 14 juin 2004 (Etat le 1er septembre 2011)
+du 14 juin 2004 (Etat le 1er septembre 2014)
 
 La Direction de l’Ecole polytechnique fédérale de Lausanne (EPFL),
 vu l’art. 3, al. 1, let. b, de l’ordonnance du 13 novembre 2003 sur l’EPFZ
@@ -139,7 +139,7 @@ RS 414.132.2
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 12 juin 2006,
 en vigueur depuis le 23 oct. 2006 (RO 2006 3307).
 
-Ordonnance sur la formation à l’EPFL
+O sur la formation à l’EPFL
 
 Section 2
 
@@ -201,9 +201,6 @@ Etapes de formation
 
 1 Le master est composé de deux étapes successives de formation:
 
-7
-8
-
 a.
 
 le cycle master;
@@ -211,6 +208,11 @@ le cycle master;
 b.
 
 le projet de master.
+
+2 Ces deux étapes doivent être réussies en l’espace de:
+
+7
+8
 
 RS 414.132.2
 Phrase introduite par le ch. III de l’O de la direction de l’EPFL du 2 juin 2008, en vigueur
@@ -221,8 +223,6 @@ depuis le 1er sept. 2008 (RO 2008 3721).
 414.132.3
 
 Haute école
-
-2 Ces deux étapes doivent être réussies en l’espace de:
 
 a.
 
@@ -274,6 +274,17 @@ deux cycles à un étudiant qui fait valoir un motif valable, notamment une long
 maladie, une maternité, une période de service militaire, dès qu’il en a connaissance
 et avant l’échéance de la durée maximale.
 
+Section 5
+
+Autres modalités
+
+Art. 13
+
+Mobilité
+
+1 Au titre de la mobilité, l’EPFL peut autoriser les étudiants à étudier un semestre ou
+
+un an dans une autre haute école, ou à faire le projet de master dans une autre haute
 9
 10
 
@@ -283,21 +294,10 @@ RS 414.132.2
 Nouvelle teneur selon le ch. III de l’O de la direction de l’EPFL du 2 juin 2008,
 en vigueur depuis le 1er sept. 2008 (RO 2008 3721).
 
-Ordonnance sur la formation à l’EPFL
-
-Section 5
-
-Autres modalités
-
-Art. 13
-
-Mobilité
+O sur la formation à l’EPFL
 
 414.132.3
 
-1 Au titre de la mobilité, l’EPFL peut autoriser les étudiants à étudier un semestre ou
-
-un an dans une autre haute école, ou à faire le projet de master dans une autre haute
 école, dans le secteur public ou dans l’industrie, en restant immatriculés à l’EPFL.
 Les contrôles des acquis passés avec succès dans une autre haute école sont pris en
 compte pour autant que le programme d’études ait été préalablement fixé avec le
@@ -339,12 +339,12 @@ Annexe I11
 Titres et désignations professionnelles
 Bachelor et master
 
-Sections/Domaines
+Sections / Domaines
 
 Désignation professionnelle
 accompagnant le master
 
-Bachelor of Science BSc
+Bachelor of Science BS
 Master* of Science MSc
 
 Génie civil
@@ -415,8 +415,8 @@ Ingénieur physicien
 (ing. phys. dipl. EPF)
 
 Master* of Science MSc
-EPF Lausanne –
-ETH Zürich***
+EPF Lausanne – ETH
+Zürich***
 
 Génie nucléaire
 Nuclear Engineering
@@ -444,16 +444,16 @@ Chemistry
 Chimiste
 (chim. dipl. EPF)
 
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 27 juin 2011, en
-vigueur depuis le 1er sept. 2011 (RO 2011 3793).
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 19 mai 2014, en
+vigueur depuis le 1er sept. 2014 (RO 2014 2181).
 
 414.132.3
 
-Ordonnance sur la formation à l’EPFL
+O sur la formation à l’EPFL
 
 Bachelor et master
 
-Sections/Domaines
+Sections / Domaines
 
 Désignation professionnelle
 accompagnant le master
@@ -473,13 +473,13 @@ Bachelor of Science BSc
 Mathématiques
 Mathematics
 
-Mathématicien
-(math. dipl. EPF)
-
 Master of Science MSc
 
 Mathématiques
 Mathematics
+
+Mathématicien
+(math. dipl. EPF)
 
 Master* of Science MSc
 
@@ -488,6 +488,16 @@ Applied Mathematics
 
 Ingénieur mathématicien
 (ing. math. dipl. EPF)
+
+Master* of Science MSc
+EPF Lausanne – HEP
+Vaud****
+
+Mathématiques pour
+Mathématicien pour
+l’enseignement
+l’enseignement
+Mathematics for education (math. ens. dipl. EPF-HEP)
 
 Master* of Science MSc
 
@@ -501,16 +511,12 @@ computationnelles
 (ing. sc. comput. dipl. EPF)
 
 Bachelor of Science BSc
-Master of Science MSc
 
 Informatique
 Computer Science
 
 Ingénieur informaticien
 (ing. info. dipl. EPF)
-
-Bachelor of Science BSc
-Master of Science MSc
 
 Science et génie
 des matériaux
@@ -521,17 +527,11 @@ Ingénieur en science
 des matériaux
 (ing. sc. mat. dipl. EPF)
 
-Bachelor of Science BSc
-Master* of Science MSc
-
 Architecture
 Architecture
 
 Architecte
 (arch. dipl. EPF)
-
-Bachelor of Science BSc
-Master* of Science MSc
 
 Sciences et technologies
 du vivant
@@ -562,15 +562,25 @@ financières
 
 Master* of Science MSc
 
-Management de la technologie et entrepreneuriat
-Management of
+Management, technologie
+et entrepreneuriat
+Management,
 Technology and
 Entrepreneurship
 
-Ingénieur en management
-de la technologie et entrepreneuriat
+Ingénieur en management,
+technologie et
+entrepreneuriat
 (ing. manag. techn. entrepr.
 dipl. EPF)
+
+Master of Science MSc
+Bachelor of Science BSc
+Master of Science MSc
+Bachelor of Science BSc
+Master* of Science MSc
+Bachelor of Science BSc
+Master* of Science MSc
 
 7
 
@@ -580,7 +590,7 @@ Haute école
 
 Bachelor et master
 
-Sections/Domaines
+Sections / Domaines
 
 Désignation professionnelle
 accompagnant le master
@@ -588,17 +598,13 @@ accompagnant le master
 Master* of Science MSc
 
 Gestion de l’énergie et
-construction durable
-
-Ingénieur en gestion de
-l’énergie et construction
-durable
-
+durabilité
 Energy management and
 Sustainability
 
-Engineer in Energy Management and Sustainability
-(eng. ener. manag. sust. dipl.
+Ingénieur en gestion de
+l’énergie et durabilité
+(ing. ener. manag. sust. dipl.
 EPF)
 
 *
@@ -608,10 +614,11 @@ master à 120 crédits ECTS (cycle master à 90 crédits)
 master offrant également une voie de formation spécialisée en Micro- and Nanotechnologies in Integrated Systems, de 120 crédits, aboutissant à un master of science en Génie
 électrique et électronique décerné en commun avec deux autres institutions universitaires
 *** master décerné en commun avec l’EPFZ
+**** master décerné en commun avec la Haute école pédagogique du canton de Vaud
 
 8
 
-Ordonnance sur la formation à l’EPFL
+O sur la formation à l’EPFL
 
 414.132.3
 Annexe II
@@ -623,7 +630,7 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
 12
 
-Les modifications peuvent être consultées au RO 2004 4335.
+Les mod. peuvent être consultées au RO 2004 4335.
 
 9
 
