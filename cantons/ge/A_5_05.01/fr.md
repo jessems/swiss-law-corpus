@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/172974/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/172975/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -579,68 +579,85 @@ ANNEXE 3
 
 Modèle de compte de fonctionnement pour les groupements
 
-ANNEXE 4(16)
+ANNEXE 4(19)
 Liste des communes ayant délégué le contrôle des signatures au service des votations et élections
 Aire-la-Ville
 
-Pregny-Chambésy
+Hermance
 
 Anières
 
-Presinge
+Jussy
 
 Avully
 
-Puplinge
+Lancy
 
 Avusy
 
-Satigny
+Meinier
 
 Bardonnex
 
-Soral
+Meyrin
 
 Bellevue
 
-Thônex
+Onex
 
 Carouge
 
-Troinex
+Perly-Certoux
 
 Céligny
 
-Vandœuvres
+Plan-les-Ouates
 
 Chêne-Bougeries
 
-Vernier
+Pregny-Chambésy
 
 Chêne-Bourg
 
-Versoix
+Presinge
 
 Choulex
 
-Veyrier
+Puplinge
 
 Collex-Bossy
+
+Satigny
+
+Collonge-Bellerive
+
+Soral
+
 Cologny
+
+Thônex
+
 Confignon
+
+Troinex
+
 Dardagny
+
+Vandœuvres
+
 Ville de Genève
+
+Vernier
+
 Genthod
+
+Versoix
+
 Grand-Saconnex
+
+Veyrier
+
 Gy
-Hermance
-Jussy
-Lancy
-Meinier
-Meyrin
-Onex
-Perly-Certoux
-Plan-les-Ouates
 
 ANNEXE 5(17)
 Nombre de signatures pour une initiative populaire ou un référendum (art. 3C)
@@ -648,20 +665,19 @@ Nombre de signatures pour une initiative populaire ou un référendum (art. 3C)
 (art. 56, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
 Le nombre des électeurs et électrices au 31 décembre 2013 et le nombre de signatures pour l'aboutissement d'une initiative populaire constitutionnelle sont les
 suivants :
-
 Nombre d’électeurs Pourcentage
 
 243 140
 
-Nombre de
-signatures
-
 4%
 
+Nombre de
+signatures
 9 726
 
 2. Initiative populaire législative cantonale
 (art. 57, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
+
 Le nombre des électeurs et électrices au 31 décembre 2013 et le nombre de signatures pour l'aboutissement d'une initiative populaire législative sont les
 suivants :
 Nombre d’électeurs Pourcentage
@@ -858,19 +874,22 @@ Dardagny
 Choulex
 
 Genève
-Genthod
 
 Pourcentage
 
 117 598 5%, mais au minimum 3 000 et au maximum 4 000
-1 664
-
-20%
 
 Nombre de
 signatures
 
 4 000
+
+Genthod
+
+1 664
+
+20%
+
 333
 
 Grand-Saconnex
@@ -1660,6 +1679,12 @@ a. : 10/c, 10/d, 10/e, 10/f
 15.05.2014
 
 15.05.2014
+
+19. n.t. : annexe 4
+
+11.06.2014
+
+01.09.2014
 
 Modifications :
 
