@@ -1,25 +1,25 @@
 ---
 jurisdiction: "GL"
 number: "VI E/31/4"
-title: "Beschluss über die Patenttaxen für die Fischerei im Walensee"
+title: "Verordnung über die Patenttaxen für die Fischerei im Walensee"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/31/4/versions/966/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/31/4/versions/1554/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7099"
 format: "lexwork"
 ---
 
 VI E/31/4
 
-Beschluss über die Patenttaxen für die Fischerei im Walensee
+Verordnung über die Patenttaxen für die Fischerei im Walensee \*
 
-Vom 30.11.2010 (Stand 01.01.2011)
+Vom 30.11.2010 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 3 Absatz 1 der Verordnung vom 12. November 1997 über die Fischerei,[^1]
+gestützt auf Artikel 3 Absatz 1 der Verordnung vom 12. November 1997 über die Fischerei[^1], \*
 
-beschliesst:
+verordnet:
 
 ###### Art. 1
 
@@ -49,9 +49,9 @@ beschliesst:
 
 ###### Art. 4
 
-<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2011 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft. \*
 
-<sup>2</sup> Der gleichlautende Beschluss vom 10. Januar 1984 wird damit aufgehoben.
+<sup>2</sup> Der Beschluss über die Patenttaxen für die Fischerei im Walensee vom 10. Januar 1984 wird damit aufgehoben. \*
 
 SBE XI/8 510
 
@@ -60,11 +60,19 @@ SBE XI/8 510
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 30.11.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XI/8 510 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 2 | geändert | SBE 2014 25 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.11.2010 | 01.01.2011 | Erstfassung | SBE XI/8 510 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
+| Ingress | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
+| Art. 4 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
+| Art. 4 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
 
 [^1]: GS VI E/31/2
