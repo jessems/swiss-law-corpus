@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/37802/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/37804/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/3
 Verordnung über die Organisation des Regierungsrates
 und der Verwaltung
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
-Vom 21. März 2006 (Stand 1. April 2014)
+Vom 21. März 2006 (Stand 1. September 2014)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
@@ -75,8 +75,7 @@ Berechtigung zur Antragstellung
 
 1
 
-Antragsberechtigt sind die Mitglieder des Regierungsrates sowie, für die
-Geschäfte der Staatskanzlei, der Ratsschreiber oder die Ratsschreiberin.
+Antragsberechtigt sind die Mitglieder des Regierungsrates, der Ratsschreiber oder die Ratsschreiberin für die Geschäfte der Staatskanzlei und die Finanzkontrolle nach Massgabe des Finanzhaushaltgesetzes. *
 2
 Der Regierungsrat kann weitere Antragsberechtigungen erteilen. Er kann
 namentlich interdepartementale Arbeitsgruppen beauftragen, Anträge direkt
@@ -94,30 +93,30 @@ Rahmen dieser Konsultation so weit wie möglich bereinigt.
 Bei Geschäften von grösserer finanzieller Tragweite und bei Wahlgeschäften reichen das Departement Finanzen und Gesundheit bzw. der Personaldienst Mitberichte ein. Die antragstellende Verwaltungseinheit stellt der mitberichterstattenden Verwaltungseinheit den Antrag rechtzeitig vor der Regierungssitzung, an welcher das Geschäft behandelt werden soll, zur Erstellung des Mitberichtes zu. Der Regierungsrat kann das Mitberichtverfahren
 auf weitere Geschäfte ausdehnen.
 3
-Der Regierungsrat entscheidet über die Durchführung von externen Vernehmlassungen und deren Modalitäten.
+Der Regierungsrat entscheidet über die Durchführung von externen Vernehmlassungen und deren Modalitäten. Er kann anordnen, dass die verwaltungsinterne Konsultation und die externe Vernehmlassung miteinander verbunden werden. *
 Art. 6
+1
 
 Vorprüfung von Erlassen; Gesetzgebungstechnik
-
-1
 
 Neue Erlasse oder grössere Änderungen von Erlassen sind der Staatskanzlei rechtzeitig vor dem vorgesehenen Einreichungstermin zur Prüfung in
 rechtlicher und gesetzgeberischer Hinsicht zu übermitteln.
 2
 Die Staatskanzlei kann zur Gestaltung der kantonalen Gesetzgebung Weisungen erlassen.
+
+2
+
+II A/3/3
 Art. 7
-1
 
 Eingaben Dritter
+
+1
 
 Eingaben Dritter an den Regierungsrat werden grundsätzlich vom Ratsschreiber oder von der Ratsschreiberin direkt dem zuständigen Departement oder der Staatskanzlei zur Antragstellung an den Regierungsrat oder
 zur selbstständigen Erledigung überwiesen. Die Überweisung wird auf der
 Traktandenliste der nächstmöglichen ordentlichen Regierungssitzung aufgeführt; sie kann von jedem Regierungsmitglied zur Diskussion gestellt werden.
 2
-
-II A/3/3
-2
-
 Aussergewöhnliche Eingaben und solche von besonderer Tragweite werden ohne Überweisung zu Handen der nächsten ordentlichen Regierungssitzung zur Besprechung des Vorgehens traktandiert. Ebenfalls ohne Überweisung traktandiert werden Eingaben, deren Behandlung keines Antrages bedarf.
 3
 Eingaben gemäss Absatz 2 können auch nach Zusendung der Traktandenliste an die Regierungsmitglieder in die Aktenauflage aufgenommen und an
@@ -152,6 +151,10 @@ Traktandenliste
 Die Staatskanzlei erstellt aufgrund der fristgerecht eingegangenen Anträge
 sowie der weiteren anstehenden Sitzungsthemen die Traktandenliste und
 übermittelt sie den Regierungsmitgliedern.
+
+3
+
+II A/3/3
 Art. 10
 
 Aktenauflage
@@ -166,9 +169,6 @@ Ferner werden Unterlagen zur Information und Kenntnisnahme des Regierungsrates a
 4
 Die Aktenauflage erfolgt in der Regel im Rathaus.
 
-3
-
-II A/3/3
 1.2. Sitzungen
 Art. 11
 
@@ -203,10 +203,9 @@ Ratsschreiber oder die Ratsschreiberin mit beratender Stimme teil.
 Der Regierungsrat kann fallweise Angestellte des Kantons und ausserhalb
 der Verwaltung stehende Sachkundige beiziehen.
 Art. 14
+1
 
 Handhabung des Ausstands
-
-1
 
 Muss ein Regierungsmitglied in den Ausstand treten, so verlässt es für das
 betreffende Geschäft die Sitzung.
@@ -214,15 +213,6 @@ betreffende Geschäft die Sitzung.
 Vorbehalten bleibt die spezielle Ausstandsregelung gemäss Artikel 13 Absatz 2 des Verwaltungsrechtspflegegesetzes 1) betreffend Beschwerden gegen Departementsentscheide.
 3
 Die Beachtung des Ausstands wird im Beschluss festgehalten.
-Art. 15
-1
-
-Vertretung der Geschäfte
-
-Die Regierungsmitglieder vertreten die Geschäfte aus dem Aufgabenbereich des Departements, dem sie vorstehen, der Ratsschreiber oder die
-Ratsschreiberin die Geschäfte aus dem Aufgabenbereich der Staatskanzlei.
-Vorbehalten bleibt die Antragstellung in den Beschwerdeverfahren gemäss
-Artikel 8.
 
 1)
 
@@ -231,6 +221,16 @@ Artikel 8.
 GS III G/1
 
 II A/3/3
+Art. 15
+
+Vertretung der Geschäfte
+
+1
+
+Die Regierungsmitglieder vertreten die Geschäfte aus dem Aufgabenbereich des Departements, dem sie vorstehen, der Ratsschreiber oder die
+Ratsschreiberin die Geschäfte aus dem Aufgabenbereich der Staatskanzlei.
+Vorbehalten bleibt die Antragstellung in den Beschwerdeverfahren gemäss
+Artikel 8.
 Art. 16
 
 Beschlussverfahren
@@ -270,6 +270,10 @@ antragstellenden Departements in Anspruch nehmen.
 Bei den ablehnenden oder rückweisenden Beschlüssen werden auch allfällige Handlungsanweisungen festgehalten.
 4
 Die Originalprotokolle werden bis zu ihrer Archivierung mit den zugehörigen Akten in der Staatskanzlei aufbewahrt.
+
+5
+
+II A/3/3
 Art. 18
 
 Zeichnungsberechtigung für den Regierungsrat
@@ -286,10 +290,7 @@ Frau Landammann und des Ratsschreibers oder der Ratsschreiberin.
 3
 Im Übrigen werden Verlautbarungen des Regierungsrates vom Ratsschreiber oder der Ratsschreiberin unterzeichnet.
 4
-In Verhinderungs- oder Ausstandsfällen unterzeichnet für den Landammann oder die Frau Landammann und den Ratsschreiber oder die Rats schreiberin die jeweilige Stellvertretung.
-5
-
-II A/3/3
+In Verhinderungs- oder Ausstandsfällen unterzeichnet für den Landammann oder die Frau Landammann und den Ratsschreiber oder die Ratsschreiberin die jeweilige Stellvertretung.
 Art. 19
 
 Eröffnung von Beschlüssen
@@ -315,10 +316,9 @@ oder der Ratsschreiberin im Amtsblatt des Kantons Glarus veröffentlicht.
 2
 Der Regierungsrat kann die Staatskanzlei ermächtigen, bedeutsame Entscheide aus seiner Rechtsprechung in anonymisierter Form zu veröffentlichen.
 Art. 21
+1
 
 Vertretung des Regierungsrates in Rechtsstreitigkeiten
-
-1
 
 Die Regierungsmitglieder, der Ratsschreiber oder die Ratsschreiberin, die
 Departementssekretäre, die Leiter einer Hauptabteilung, Abteilung oder
@@ -326,6 +326,10 @@ Fachstelle und die Mitarbeitenden des Rechtsdienstes der Staatskanzlei
 können vom Regierungsrat ermächtigt werden, ihn in Rechtsstreitigkeiten zu
 vertreten, namentlich in seinem Namen an Verhandlungen teilzunehmen und
 Rechtsschriften einzureichen. Ein entsprechender Auftrag gilt als Ermächtigung.
+
+6
+
+II A/3/3
 Art. 22
 
 Aufbereitung von Landratsvorlagen
@@ -336,9 +340,10 @@ Die Aufbereitung von Landratsvorlagen aufgrund von Beschlüssen landrätlicher K
 
 2. Organisation der Verwaltung
 Art. 23
-1
 
 Departemente; Zuordnung der Aufgabenbereiche
+
+1
 
 Es bestehen folgende Departemente
 a.
@@ -351,12 +356,7 @@ d.
 Volkswirtschaft und Inneres;
 e.
 Sicherheit und Justiz.
-
-6
-
-II A/3/3
 2
-
 Die Aufgabenbereiche der Departemente und der Staatskanzlei sind im Anhang I umschrieben, welcher integrierender Bestandteil dieser Verordnung
 ist.
 Art. 24
@@ -376,6 +376,11 @@ Fachstellen.
 Die den Departementen und der Staatskanzlei zugehörigen Verwaltungseinheiten sind im Anhang II aufgeführt, welcher integrierender Bestandteil
 dieser Verordnung ist. Er nennt auch die den Departementen und der
 Staatskanzlei administrativ zugewiesenen Verwaltungseinheiten, Verwaltungskommissionen und Aufgabenträger ausserhalb der Verwaltung mit juristischer Persönlichkeit des öffentlichen Rechts.
+Art. 24a * Anpassung der Anhänge
+1
+
+Werden dem Regierungsrat Rechtsänderungen unterbreitet, welche die
+Zuordnung von Aufgabenbereichen oder die Detailorganisation der Verwaltung unmittelbar betreffen, muss die Vorlage auch die entsprechenden Anpassungen der Anhänge zu dieser Verordnung beinhalten.
 Art. 25
 
 Zuständigkeiten der Verwaltungseinheiten
@@ -383,7 +388,11 @@ Zuständigkeiten der Verwaltungseinheiten
 1
 
 Die einzelnen Zuständigkeiten der Verwaltungseinheiten zur abschliessenden Erledigung von Geschäften ergeben sich aus der Spezialgesetzgebung.
+7
+
+II A/3/3
 2
+
 Soweit diese Zuständigkeiten durch regierungsrätliches Verordnungsrecht
 zuzuweisen sind, werden insbesondere folgende Kriterien berücksichtigt:
 a.
@@ -406,11 +415,7 @@ Staatskanzlei ist der Ratsschreiber oder die Ratsschreiberin bzw. die Stellvertr
 2
 Der Departementsvorsteher oder die Departementsvorsteherin bzw. der
 Ratsschreiber oder die Ratsschreiberin kann für bestimmte Aufgabenbereiche des Departements bzw. der Staatskanzlei anderweitige Zeichnungsberechtigungen einräumen. Solche Berechtigungen sind zu Handen der Interessierten in angemessener Weise bekannt zu machen.
-7
-
-II A/3/3
 3
-
 Zeichnungsberechtigt für die Hauptabteilungen, Abteilungen und Fachstellen sind die Leiter oder die Leiterinnen bzw. die Stellvertretungen. Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreiber oder die Ratsschreiberin kann für bestimmte Aufgabenbereiche
 anderweitige Zeichnungsberechtigungen einräumen. Solche Berechtigungen
 sind zu Handen der Interessierten in angemessener Weise bekannt zu machen.
@@ -422,13 +427,16 @@ Eröffnungen und Veröffentlichungen
 
 Für die Eröffnung und die Veröffentlichung von Entscheiden und Verlautbarungen der Verwaltungseinheiten gelten die Artikel 19 und 20 sinngemäss.
 Art. 28
+1
 
 Vertretung der Verwaltungseinheiten in Rechtsstreitigkeiten
 
-1
-
 Die Vorsteher oder Vorsteherinnen der Departemente und die Leiter oder
 Leiterinnen der übrigen Verwaltungseinheiten können Mitarbeitende ermächtigen, die Verwaltungseinheit in Rechtsstreitigkeiten zu vertreten, namentlich in deren Namen an Verhandlungen teilzunehmen und Rechtsschriften einzureichen.
+
+8
+
+II A/3/3
 Art. 29
 
 Zusammenarbeit zwischen Verwaltungseinheiten
@@ -453,18 +461,16 @@ Zu den Sitzungen werden neben den Departementssekretären und -sekretärinnen na
 
 3. Planung und Überprüfung der Zielerreichung
 Art. 31
-1
 
 Jahresziele
+
+1
 
 Der Regierungsrat legt gestützt auf sein Legislaturprogramm Jahresziele
 fest. Sie bezeichnen die Massnahmen zur Zielerreichung und die dem Landrat und der Landsgemeinde vorzulegenden Geschäfte. Sie sind Grundlage
 für die Geschäftsplanung gemäss Artikel 1.
 2
 Die Departemente und die Staatskanzlei bestimmen ihre Jahresziele in Abstimmung mit denjenigen des Regierungsrates.
-8
-
-II A/3/3
 Art. 32
 
 Controlling
@@ -489,7 +495,6 @@ hierzu in Absprache mit dem Landesarchiv und der Fachstelle Informatik
 Weisungen erlassen.
 2
 Die Aufbewahrung und Archivierung der Akten richten sich nach der Archivgesetzgebung1).
-
 1)
 
 GS II A/7
@@ -588,10 +593,8 @@ m. Beglaubigungen und Apostillen,
 n. * ……
 o.
 Nutzung des Rathauses und des Rathausplatzes zu privaten Zwecken,
-p.
-Weibeldienst und Postdienst,
-q.
-Telefonie, Beschaffung und Verwaltung Büromaterial sowie Vervielfältigungsgeräte,
+p. * Weibeldienst, Beschaffung und Verwaltung Büromaterial sowie Vervielfältigungsgeräte, Postdienst,
+q. * Telefonie (Budget/Rechnung), Telefonzentrale,
 r.
 Protokollarisches, Verbindung mit den diplomatischen und konsularischen Korps.
 
@@ -623,6 +626,7 @@ i.
 Personalwesen,
 k.
 Informatik,
+k1. * Telefonie (Beschaffung und technischer Support),
 l.
 Steuerwesen (ohne Motorfahrzeug- und Wasserfahrzeugsteuer),
 m. Gesundheitsförderung und Prävention,
@@ -671,7 +675,6 @@ o.
 Ortsbildschutz und Denkmalpflege,
 p.
 Archäologie und naturwissenschaftliche Sammlung.
-
 12
 
 II A/3/3
@@ -780,8 +783,7 @@ c.
 Binnenschifffahrt und Besteuerung Wasserfahrzeuge,
 d.
 Militärverwaltung,
-e.
-Bevölkerungs- und Zivilschutz,
+e. * Aufsicht Bevölkerungsschutz, Zivilschutz,
 f.
 Brandschutz und Feuerwehr,
 g.
@@ -834,8 +836,10 @@ Rechtsdienst
 Gesetzessammlung
 Weibeldienst
 Datenschutz (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
-0.10. Gleichstellungskommission und Schlichtungsstelle gemäss
-Gleichstellungsgesetz (administrativ zugewiesen)
+0.10. *
+Gleichstellungskommission und Schlichtungsstelle gemäss
+Gleichstellungsgesetz (gemäss Art. 25 Abs. 2 RVOG administrativ
+zugewiesen)
 0.11. Finanzkontrolle (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
 0.5.
 0.6.
@@ -861,18 +865,15 @@ Hauptabteilung Personal und Organisation
 Abteilung Informatik
 c.
 Hauptabteilung Steuern
-1.
-Abteilung Einschätzung natürliche Personen
-2.
-Abteilung Einschätzung juristische Personen
+1. * Abteilung natürliche Personen
+2. * Abteilung juristische Personen
 3.
 Abteilung Verrechnungssteuer
 4.
 Abteilung Spezialsteuern
-5.
-Abteilung Sekretariat und Steuerbezug
+5. * Abteilung Zentrale Dienste
 5.1. Quellensteuer
-5.2. * Durchführungsstelle Prämienverbilligung
+5.2. * Prämienverbilligung
 d.
 Hauptabteilung Gesundheit
 0.1. Gesundheitspolizei
@@ -881,8 +882,7 @@ Hauptabteilung Gesundheit
 0.4. * ……
 0.5. Lebensmittelkontrolle
 0.6. * Kantonstierärztlicher Dienst
-e.
-Kantonsspital (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+e. * ……
 Art. A2-3 * Departement Bildung und Kultur
 1
 
@@ -890,7 +890,6 @@ Das Departement Bildung und Kultur ist wie folgt gegliedert:
 a.
 Departementssekretariat
 0.1. Beschwerdewesen
-0.2. Ausbildungsbeiträge
 15
 
 II A/3/3
@@ -900,6 +899,7 @@ c.
 
 d.
 
+0.2. Ausbildungsbeiträge
 Hauptabteilung Volksschule und Sport
 0.1. Sport
 0.2. Sonderpädagogik
@@ -924,9 +924,8 @@ Kantonsschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 2.
 Berufsmaturitätskommission (gemäss Art. 25 Abs. 2 RVOG
 administrativ zugewiesen)
-3.
-Gewerbliche Berufsschule (gemäss Art. 25 Abs. 2 RVOG
-administrativ zugewiesen)
+3. * Gewerblich-industrielle Berufsfachschule (gemäss Art. 25 Abs. 2
+RVOG administrativ zugewiesen)
 4.
 Pflegeschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 5.
@@ -951,7 +950,6 @@ a.
 Departementssekretariat
 0.1. Beschwerdewesen
 0.2. Submissionswesen
-
 16
 
 II A/3/3
@@ -1030,8 +1028,9 @@ Kommission für Strukturverbesserungen und Betriebshilfe
 3.4. Kantonale Alpkommission
 4.
 Abteilung Grundbuchamt
+c.
 Hauptabteilung Soziales
-0.1. Kantonales Sozialamt
+0.1. * Zentrale Dienste
 0.2. Heimfragen
 0.3. Asylwesen
 0.4. Kommission für Behindertenbauten
@@ -1047,25 +1046,18 @@ Abteilung Soziale Dienste
 2.4. strafrechtliche Mandate
 2.5. zivilrechtliche Mandate
 2.6. Pflegekinder
-Ausgleichkasse (administrativ zugewiesen)
-1.
-Abteilung Invalidenversicherung
-2.
-Abteilung Beiträge/FAK
-3.
-Abteilung Leistungen
-4.
-Abteilung zentrale Dienste
+d. * Sozialversicherungen Glarus (gemäss Art. 25 Abs. 3 RVOG
+administrativ zugewiesen)
+1. * Ausgleichskasse/Familienausgleichskasse
+2. * IV-Stelle
+3. * ……
+4. * Zentrale Dienste
 1.2.
 1.3.
 1.4.
 2.
 3.
 3.1.
-
-c.
-
-d.
 
 Art. A2-6 * Departement Sicherheit und Justiz
 1
@@ -1082,12 +1074,11 @@ Abteilung Spezialdienste
 Abteilung Regionalpolizei
 3.
 Abteilung Kriminalpolizei
-c.
-Hauptabteilung Militär und Zivilschutz
-0.1. Militärverwaltung und Kreiskommando
+
 18
 
 II A/3/3
+c.
 
 d.
 
@@ -1095,6 +1086,8 @@ e.
 
 f.
 
+Hauptabteilung Militär und Zivilschutz
+0.1. Militärverwaltung und Kreiskommando
 0.2. Zivilschutz
 1.
 Abteilung Militärbetriebe
@@ -1409,7 +1402,221 @@ eingefügt
 
 SBE 2014 08
 
+22.04.2014
+
+01.09.2014
+
+Art. 4 Abs. 1
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 5 Abs. 3
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 24a
+
+eingefügt
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. A1-1 Abs. 1, p.
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. A1-1 Abs. 1, q.
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. A1-2 Abs. 1, k1.
+
+eingefügt
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. A1-6 Abs. 1, e.
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. A2-1 Abs. 1, a.,
+
+geändert
+
+SBE 2014 22
+
+0.10.
+22.04.2014
+
+01.09.2014
+
+Art. A2-2 Abs. 1, c., 1.
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. A2-2 Abs. 1, c., 2.
+
+geändert
+
+SBE 2014 22
+
 20
+
+II A/3/3
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+22.04.2014
+
+01.09.2014
+
+Art. A2-2 Abs. 1, c., 5.
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. A2-2 Abs. 1, c., 5.2.
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. A2-2 Abs. 1, e.
+
+aufgehoben
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. A2-3 Abs. 1, c., 3.
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. A2-5 Abs. 1, c., 0.1.
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. A2-5 Abs. 1, d.
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. A2-5 Abs. 1, d., 1.
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. A2-5 Abs. 1, d., 2.
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. A2-5 Abs. 1, d., 3.
+
+aufgehoben
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. A2-5 Abs. 1, d., 4.
+
+geändert
+
+SBE 2014 22
+
+21
 
 II A/3/3
 
@@ -1424,6 +1631,36 @@ Inkrafttreten
 
 SBE Fundstelle
 
+Art. 4 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+Art. 5 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+Art. 24a
+
+22.04.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 22
+
 Art. A1-1 Abs. 1, n.
 
 25.01.2011
@@ -1433,6 +1670,36 @@ Art. A1-1 Abs. 1, n.
 aufgehoben
 
 SBE XII/1 8
+
+Art. A1-1 Abs. 1, p.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+Art. A1-1 Abs. 1, q.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+Art. A1-2 Abs. 1, k1.
+
+22.04.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 22
 
 Art. A1-2 Abs. 1, u.
 
@@ -1484,6 +1751,16 @@ aufgehoben
 
 SBE 2013 35
 
+Art. A1-6 Abs. 1, e.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
 Art. A1-6 Abs. 1, q.
 
 25.01.2011
@@ -1493,6 +1770,16 @@ Art. A1-6 Abs. 1, q.
 geändert
 
 SBE XII/1 8
+
+Art. A2-1 Abs. 1, a.,
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
 
 Art. A2-2
 
@@ -1534,6 +1821,36 @@ eingefügt
 
 SBE 2013 34
 
+Art. A2-2 Abs. 1, c., 1.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+Art. A2-2 Abs. 1, c., 2.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+Art. A2-2 Abs. 1, c., 5.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
 Art. A2-2 Abs. 1, c., 5.2.
 
 23.12.2013
@@ -1543,6 +1860,16 @@ Art. A2-2 Abs. 1, c., 5.2.
 eingefügt
 
 SBE 2014 01
+
+Art. A2-2 Abs. 1, c., 5.2.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
 
 Art. A2-2 Abs. 1, d., 0.4.
 
@@ -1564,6 +1891,16 @@ geändert
 
 SBE 2013 35
 
+Art. A2-2 Abs. 1, e.
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 22
+
 Art. A2-3
 
 25.01.2011
@@ -1573,6 +1910,16 @@ Art. A2-3
 totalrevidiert
 
 SBE XII/1 8
+
+Art. A2-3 Abs. 1, c., 3.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
 
 Art. A2-4
 
@@ -1644,6 +1991,81 @@ totalrevidiert
 
 SBE 2013 01
 
+0.10.
+
+22
+
+II A/3/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. A2-5 Abs. 1, c., 0.1.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+Art. A2-5 Abs. 1, d.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+Art. A2-5 Abs. 1, d., 1.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+Art. A2-5 Abs. 1, d., 2.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+Art. A2-5 Abs. 1, d., 3.
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 22
+
+Art. A2-5 Abs. 1, d., 4.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
 Art. A2-6
 
 25.01.2011
@@ -1684,4 +2106,4 @@ geändert
 
 SBE 2013 42
 
-21
+23
