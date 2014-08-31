@@ -3,16 +3,16 @@ jurisdiction: "GL"
 number: "VIII A/215/1"
 title: "Verordnung über den Spitalfonds Brigitta-Kundert/ Schmid-Lütschg"
 lang: "de"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/34550/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/34551/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6980"
 format: "pdf"
 ---
 
 VIII A/215/1
-Reglement über den Spitalfonds Brigitta-Kundert/
-Schmid-Lütschg
-Vom 28. April 1998 (Stand 1. Juni 2010)
+Verordnung über den Spitalfonds Brigitta-Kundert/
+Schmid-Lütschg *
+Vom 28. April 1998 (Stand 1. September 2014)
 
 (Erlassen vom Regierungsrat am 28. April 1998)
 Art. 1
@@ -104,7 +104,7 @@ Art. 6
 
 Inkrafttreten
 
-Dieses Reglement tritt sofort in Kraft.
+Diese Verordnung tritt sofort in Kraft. *
 Das Reglement vom 5. November 1991 über den Brigitta-Kundert-Freibettenfonds und das Reglement vom 5. November 1991 über den Apparatefonds des Kantonsspitals werden damit aufgehoben.
 2
 
@@ -233,6 +233,26 @@ totalrevidiert
 
 SBE XI/6 436
 
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 23
+
+22.04.2014
+
+01.09.2014
+
+Art. 6 Abs. 1
+
+geändert
+
+SBE 2014 23
+
 3
 
 VIII A/215/1
@@ -247,6 +267,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 23
 
 Art. 2 Abs. 4
 
@@ -357,5 +387,15 @@ Art. 5
 totalrevidiert
 
 SBE XI/6 436
+
+Art. 6 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 23
 
 4
