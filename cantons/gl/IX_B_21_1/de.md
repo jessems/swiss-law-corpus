@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX B/21/1"
 title: "Gesetz über die öffentlichen Ruhetage"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/33313/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/33315/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6801"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IX B/21/1
 Gesetz über die öffentlichen Ruhetage
 (Ruhetagsgesetz)
-Vom 6. Mai 2012 (Stand 1. Januar 2014)
+Vom 6. Mai 2012 (Stand 1. September 2014)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2012)
 
@@ -212,12 +212,9 @@ Strafbestimmung
 
 Wer die Vorschriften dieses Gesetzes oder die Ausführungsbestimmungen
 verletzt, wird mit Busse bestraft.
-Art. 11
-2
+Art. 11 *
 
-Rechtsschutz
-
-Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz.
+……
 
 4. Schluss- und Übergangsbestimmung
 Art. 12
@@ -256,6 +253,16 @@ geändert
 
 SBE 2014 06
 
+04.05.2014
+
+01.09.2014
+
+Art. 11
+
+aufgehoben
+
+SBE 2014 40
+
 5
 
 IX B/21/1
@@ -280,5 +287,15 @@ Art. 6 Abs. 2, d.
 geändert
 
 SBE 2014 06
+
+Art. 11
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 40
 
 6
