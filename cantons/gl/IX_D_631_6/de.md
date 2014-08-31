@@ -1,25 +1,25 @@
 ---
 jurisdiction: "GL"
 number: "IX D/631/6"
-title: "Vorschriften über die Bienenzucht und die Bienenhaltung"
+title: "Verordnung über die Bienenzucht und die Bienenhaltung"
 lang: "de"
-version: "1989-06-28"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/631/6/versions/1060/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/631/6/versions/1571/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7109"
 format: "lexwork"
 ---
 
 IX D/631/6
 
-Vorschriften über die Bienenzucht und die Bienenhaltung
+Verordnung über die Bienenzucht und die Bienenhaltung \*
 
-Vom 23.05.1978 (Stand 28.06.1989)
+Vom 23.05.1978 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
-gestützt auf das Gesetz vom 1. Mai 1977 über die Bienenzucht und Bienenhaltung,
+gestützt auf das Gesetz vom 1. Mai 1977 über die Bienenzucht und Bienenhaltung[^1], \*
 
-beschliesst:
+verordnet:
 
 ###### Art. 1 Rasse
 
@@ -67,21 +67,17 @@ beschliesst:
 
 ###### Art. 9 Zuwiderhandlungen
 
-<sup>1</sup> Der Wanderobmann kann bei Verstössen gegen diese Vorschriften die Wanderbewilligung entziehen. Der Wanderstandplatz ist in einem solchen Falle unverzüglich zu räumen.
+<sup>1</sup> Der Wanderobmann kann bei Verstössen gegen diese Verordnung die Wanderbewilligung entziehen. Der Wanderstandplatz ist in einem solchen Falle unverzüglich zu räumen. \*
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Im Übrigen wird, wer diesen Vorschriften zuwiderhandelt, vom Richter mit Busse bestraft.
+<sup>3</sup> Im Übrigen wird, wer dieser Verordnung zuwiderhandelt, vom Richter mit Busse bestraft. \*
 
-###### Art. 9a \* Rechtsschutz
-
-<sup>1</sup> Gegen Verfügungen des Wanderobmanns kann binnen 30 Tagen beim Departement Beschwerde erhoben werden.
-
-<sup>2</sup> Die Beschwerdeentscheide des Departements unterliegen unmittelbar der Beschwerde an das Verwaltungsgericht.
+###### Art. 9a \* …
 
 ###### Art. 10 Inkrafttreten
 
-<sup>1</sup> Diese Vorschriften treten auf den 1. Juli 1978 in Kraft.
+<sup>1</sup> Diese Verordnung tritt auf den 1. Juli 1978 in Kraft. \*
 
 SBE I/5 149
 
@@ -92,11 +88,25 @@ SBE I/5 149
 | 23.05.1978 | 01.07.1978 | Erlass | Erstfassung | SBE I/5 149 |
 | 28.03.1989 | 28.06.1989 | Art. 9 Abs. 2 | aufgehoben | SBE IV/1 30 |
 | 28.03.1989 | 28.06.1989 | Art. 9a | eingefügt | SBE IV/1 30 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 9 Abs. 3 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 9a | aufgehoben | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 10 Abs. 1 | geändert | SBE 2014 23 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.05.1978 | 01.07.1978 | Erstfassung | SBE I/5 149 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+| Ingress | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+| Art. 9 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
 | Art. 9 Abs. 2 | 28.03.1989 | 28.06.1989 | aufgehoben | SBE IV/1 30 |
+| Art. 9 Abs. 3 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
 | Art. 9a | 28.03.1989 | 28.06.1989 | eingefügt | SBE IV/1 30 |
+| Art. 9a | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 23 |
+| Art. 10 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+
+[^1]: GS IX D/631/5
