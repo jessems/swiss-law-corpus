@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 15"
 title: "Accord intercantonal sur la reconnaissance des diplômes de fin d’études"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/176981/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/176983/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31558"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ directeurs cantonaux de l’instruction publique, le 16 juin 2005. (b)
 Art. 1 But
 1 L'accord règle la reconnaissance des diplômes cantonaux de fin d'études, ainsi que la tenue d’une liste des enseignants auxquels a été retiré le droit d’enseigner et celle d’un registre
 des professionnels de la santé.
-2 Il règle également, en application du droit national et international, la reconnaissance des diplômes de fin d’études étrangers.
+2 Il règle également, en application du droit national et international, la reconnaissance des diplômes de fin d’études étrangers .
 3 Il favorise le libre accès aux cycles de formation supérieure et à l'exercice de la profession. Il contribue à assurer des formations de qualité dans toute la Suisse.
 4 Il sert de base aux conventions passées entre la Confédération et les cantons, telles que stipulées à l’article 16, alinéa 2, de la loi fédérale sur les hautes écoles spécialisées.
 Art. 2 Champ d'application
@@ -140,30 +140,32 @@ Modifications du 16 juin 2005
 2 Le comité de la Conférence suisse des directeurs cantonaux de l'instruction publique décide l'entrée en vigueur du nouvel accord lorsque tous les cantons signataires de l’accord de
 1993 l’ont approuvé. Le nouvel accord est porté à la connaissance de la Confédération.
 
-Annexe(c)
+Annexe(d)
 Annexe conformément à l’article 12ter, alinéa 1
-– ostéopathe diplômé CDS
-– logopédiste diplômé (CDIP)
-– diététicienne et diététicien HES*
-– ergothérapeute HES*
-– sage-femme HES*
-– physiothérapeute HES*
-– infirmière et infirmier (ES/HES*)
+– ostéopathe diplômé(e) CDS
+– logopédiste diplômé(e) CDIP
+– Bachelor of Science HES en nutrition et diététique
+– Bachelor/Master of Science HES en ergothérapie
+– Bachelor of Science HES en sage-femme
+– Bachelor/Master of Science HES en physiothérapie
+– Bachelor/Master of Science HES en soins infirmiers / Master of Science in Nursing*
+– Bachelor of Science HES en optométrie
+– opticienne et opticien diplômé(e)
 – spécialiste en activation ES
 – technicienne et technicien en analyses biomédicales ES
 – hygiéniste dentaire ES
 – droguiste ES
-– technicienne et technicien en radiologie médicale ES/Bachelor of Science HES-SO en technique en radiologie médicale* **
+– technicienne et technicien en radiologie médicale ES / Bachelor of Science HES-SO en technique en radiologie médicale**
 – technicienne et technicien en salle d’opération ES
 – orthoptiste ES
+– infirmière et infirmier ES
 – podologue ES
 – ambulancière et ambulancier ES
-– masseuse et masseur médical (brevet fédéral)
 – opticienne et opticien CFC
-– infirmière et infirmier de santé publique* ***
-* Inscription actuellement uniquement dans le Registre de la Croix-Rouge suisse (CRS).
-** Filière d'études autorisée jusqu’au début du semestre d'hiver 2014/15, actuellement offerte exclusivement par la Haute école spécialisée de Suisse occidentale (HES-SO).
-*** La délivrance de diplômes cesse fin 2013.
+– masseuse et masseur médical (brevet fédéral)
+
+* Institut des sciences infirmières de la Faculté de médecine de l'Université de Bâle.
+** Filière d'études autorisée jusqu’au début du semestre d'hiver 2014/2015, actuellement offerte exclusivement par la Haute école spécialisée de Suisse occidentale (HES-SO).
 
 RSG
 
@@ -193,14 +195,17 @@ Modifications :
 b. modifications adoptées par la Conférence suisse des directrices et directeurs cantonaux de la santé, le 19 mai 2005, et par la Conférence des directeurs cantonaux
 de l’instruction publique, le 16 juin 2005
 c. décision de la Conférence suisse des directrices et directeurs cantonaux de la santé
+d. décision de la Conférence suisse des directrices et directeurs cantonaux de la santé
 
 —
 
 01.01.2008
 
 08.03.2012
+26.06.2014
 
 01.01.2013
+01.09.2014
 
 1. Neuchâtel
 2. Bâle-Ville
