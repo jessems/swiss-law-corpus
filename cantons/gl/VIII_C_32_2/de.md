@@ -1,23 +1,23 @@
 ---
 jurisdiction: "GL"
 number: "VIII C/32/2"
-title: "Vollzugsverordnung zur Bundesgesetzgebung über die Begrenzung der Zahl der Ausländer"
+title: "Verordnung über den Vollzug der Bundesgesetzgebung über die Begrenzung der Zahl der Ausländer"
 lang: "de"
-version: "1990-07-01"
-source: "https://www.lexfind.ch/tolv/35873/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/35875/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7187"
 format: "pdf"
 ---
 
 VIII C/32/2
-Vollzugsverordnung zur Bundesgesetzgebung über die
-Begrenzung der Zahl der Ausländer
-Vom 26. Juni 1990 (Stand 1. Juli 1990)
+Verordnung über den Vollzug der Bundesgesetzgebung
+über die Begrenzung der Zahl der Ausländer *
+Vom 26. Juni 1990 (Stand 1. September 2014)
 
 Der Regierungsrat,
 gestützt auf die Verordnung des Bundesrates vom 6. Oktober 1986 über die
 Begrenzung der Zahl der Ausländer (BVO),
-beschliesst:
+verordnet:
 
 1. Allgemeine Bestimmungen
 Art. 1
@@ -27,7 +27,8 @@ Geltungsbereich
 1
 
 Die nachfolgenden Vorschriften regeln den Vollzug der eidgenössischen
-Gesetzgebung betreffend die Zulassung ausländischer Arbeitskräfte zur Arbeit in öffentlichen und privaten Betrieben und Verwaltungen sowie zur
+Gesetzgebung betreffend die Zulassung ausländischer Arbeitskräfte zur
+Arbeit in öffentlichen und privaten Betrieben und Verwaltungen sowie zur
 selbstständigen Erwerbstätigkeit.
 Art. 2
 
@@ -92,10 +93,12 @@ Vorprüfung von Gesuchen zuhanden des Bundesamtes für Industrie,
 Gewerbe und Arbeit (BIGA)1);
 5.
 Bewilligung zum Stellenantritt, zum Kantons-, Stellen-, Berufswechsel
-sowie zur Verlängerung des Aufenthaltes in wirtschaftlicher und arbeitsmarktlicher Hinsicht;
+sowie zur Verlängerung des Aufenthaltes in wirtschaftlicher und
+arbeitsmarktlicher Hinsicht;
 6.
 Bewilligung zur ausnahmsweisen selbstständigen Erwerbstätigkeit
-oder zur regelmässigen unselbstständigen oder selbstständigen Nebenerwerbstätigkeit;
+oder zur regelmässigen unselbstständigen oder selbstständigen
+Nebenerwerbstätigkeit;
 7.
 Androhung oder Verfügung einer ganzen oder teilweisen Sperre eines
 Kontingentes gegenüber dem Arbeitgeber;
@@ -268,9 +271,9 @@ Aufhebung bisherigen Rechts
 
 1
 
-Mit dem Inkrafttreten dieser Vollzugsverordnung werden die Richtlinien
-vom 14. Juni 1971 für die Begutachtung der Gesuche um Erteilung von Bewilligungen für ausländische Jahresaufenthalter gemäss Bundesratsbeschluss vom 21. April 1971 über die Begrenzung der Zahl der erwerbstätigen
-Ausländer aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung werden die Richtlinien vom
+14. Juni 1971 für die Begutachtung der Gesuche um Erteilung von Bewilligungen für ausländische Jahresaufenthalter gemäss Bundesratsbeschluss
+vom 21. April 1971 über die Begrenzung der Zahl der erwerbstätigen Ausländer aufgehoben. *
 Art. 17
 1
 
@@ -278,8 +281,98 @@ Art. 17
 
 Inkrafttreten
 
-Diese Vollzugsverordnung tritt am 1. Juli 1990 in Kraft.
+Diese Verordnung tritt am 1. Juli 1990 in Kraft. *
 
 Gemäss Landratsbeschluss vom 26. 6. 1989, SBE 4. Bd. Heft 1 S. 117f., GS III G/4
 
 5
+
+VIII C/32/2
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 16 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 17 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+6
+
+VIII C/32/2
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 16 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 17 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+7
