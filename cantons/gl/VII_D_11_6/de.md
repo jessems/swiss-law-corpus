@@ -3,17 +3,17 @@ jurisdiction: "GL"
 number: "VII D/11/6"
 title: "Verordnung über den kantonalen Lawinenwarndienst"
 lang: "de"
-version: "2005-03-29"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/11/6/versions/1123/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/11/6/versions/1711/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7462"
 format: "lexwork"
 ---
 
 VII D/11/6
 
-Reglement für den kantonalen Lawinenwarndienst
+Verordnung über den kantonalen Lawinenwarndienst \*
 
-Vom 29.03.2005 (Stand 29.03.2005)
+Vom 29.03.2005 (Stand 01.09.2014)
 
 (Erlassen vom Regierungsrat am 29. März 2005)
 
@@ -53,7 +53,7 @@ Vom 29.03.2005 (Stand 29.03.2005)
 
 ###### Art. 5 Kosten
 
-<sup>1</sup> Die aus der Tätigkeit des Lawinenwarndienstes erwachsenen Kosten gehen zu Lasten der Staatsrechnung. Die jährlich voraussehbaren Aufwendungen sind jeweils ins Budget aufzunehmen.
+<sup>1</sup> Die aus der Tätigkeit des Lawinenwarndienstes erwachsenen Kosten gehen zu Lasten der Jahresrechnung. Die jährlich voraussehbaren Aufwendungen sind jeweils ins Budget aufzunehmen. \*
 
 ###### Art. 6 Lawinendienstkommission
 
@@ -122,7 +122,7 @@ Vom 29.03.2005 (Stand 29.03.2005)
 
 ###### Art. 13 Inkrafttreten
 
-<sup>1</sup> Das Reglement tritt mit der Genehmigung durch den Regierungsrat in Kraft und ersetzt das gleichlautende Reglement vom 14. Dezember 1990.
+<sup>1</sup> Diese Verordnung tritt mit der Genehmigung durch den Regierungsrat in Kraft und ersetzt das gleichlautende Reglement vom 14. Dezember 1990. \*
 
 SBE IX/4 204
 
@@ -131,11 +131,17 @@ SBE IX/4 204
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 29.03.2005 | 29.03.2005 | Erlass | Erstfassung | SBE IX/4 204 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Art. 13 Abs. 1 | geändert | SBE 2014 25 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.03.2005 | 29.03.2005 | Erstfassung | SBE IX/4 204 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
+| Art. 5 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
+| Art. 13 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
 
 [^1]: GS II F/2
