@@ -3,17 +3,17 @@ jurisdiction: "GL"
 number: "VIII D/13/2"
 title: "Vollziehungsverordnung zum kantonalen Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/13/2/versions/1590/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/13/2/versions/1591/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7365"
 format: "lexwork"
 ---
 
 VIII D/13/2
 
-Vollziehungsverordnung zum kantonalen Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
+Verordnung über den Vollzug des kantonalen Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung \*
 
-Vom 27.11.2007 (Stand 01.01.2014)
+Vom 27.11.2007 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -340,6 +340,7 @@ SBE X/6 414
 | 29.10.2013 | 01.01.2014 | Art. 14 Abs. 2a | eingefügt | SBE 2013 39 |
 | 29.10.2013 | 01.01.2014 | Art. 14 Abs. 3 | geändert | SBE 2013 39 |
 | 29.10.2013 | 01.01.2014 | Art. 15 | aufgehoben | SBE 2013 39 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
 | 03.07.2014 | 01.01.2014 | Art. 16 Abs. 4 | geändert | SBE 2014 32 |
 
 # Änderungstabelle - Nach Artikel
@@ -347,6 +348,7 @@ SBE X/6 414
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.11.2007 | 01.01.2008 | Erstfassung | SBE X/6 414 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 1 | 27.05.2008 | 01.07.2008 | totalrevidiert | SBE X/7 524 |
 | Art. 2 Abs. 1 | 23.10.2012 | 01.01.2013 | geändert | SBE XII/5 |
 | Art. 2 Abs. 1, a. | 24.11.2009 | 01.01.2010 | geändert | SBE XI/4 286 |
