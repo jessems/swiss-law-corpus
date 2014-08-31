@@ -1,123 +1,77 @@
 ---
 jurisdiction: "GL"
 number: "VIII D/6/2/1"
-title: "Kantonaler Gebührentarif zum Arbeitsvermittlungsgesetz"
+title: "Verordnung über die Gebühren zum Arbeitsvermittlungsgesetz"
 lang: "de"
-version: "2003-04-01"
-source: "https://www.lexfind.ch/tolv/37284/de"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/6/2/1/versions/1519/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7389"
-format: "pdf"
+format: "lexwork"
 ---
 
 VIII D/6/2/1
-Kantonaler Gebührentarif zum
-Arbeitsvermittlungsgesetz
-Vom 23. Dezember 1991 (Stand 1. April 2003)
 
-(Erlassen vom Regierungsrat am 23. Dezember 1991)
-Art. 1 *
-1
+Verordnung über die Gebühren zum Arbeitsvermittlungsgesetz \*
 
-Für Verfügungen, welche vom Kantonalen Arbeitsamt aufgrund des Bundesgesetzes über die Arbeitsvermittlung und den Personalverleih erlassen
-werden, werden gemäss bundesrätlicher Verordnung vom 16. Januar 1991
-über Gebühren, Provisionen und Kautionen im Bereich des Arbeitsvermittlungsgesetzes folgende Gebühren erhoben:
-a.
-Bewilligung Vermittler (neue Betriebe)
-850 Franken
-b.
-Bewilligung Vermittler (bestehende Betriebe)
-500 Franken
-c.
-Bewilligung Vermittler (Zweigbetriebe)
-400 Franken
-d.
-Bewilligung Verleih
-1050 Franken
-e.
-Bewilligung Verleih (Zweigbetriebe)
-600 Franken
-f.
-Bewilligung für Vermittler und Verleih
-1500 Franken
-g.
-Bewilligung für Vermittler und Verleih (Zweigbetriebe)
-900 Franken
-h.
-Änderung einer Bewilligung
-200 bis 500 Franken
-Art. 2
-1
+Vom 23.12.1991 (Stand 01.09.2014)
 
-Für gemeinnützige Organisationen werden die in der bundesrätlichen Verordnung festgesetzten Minimalgebühren angewendet.
-Art. 3
-1
+Der Regierungsrat,
 
-Die Gebühren fliessen in die Staatskasse.
+gestützt auf Artikel 99 Absatz 1 Buchstabe b der Kantonsverfassung[^1], \*
 
-Art. 4
-1
+verordnet:
 
-Erhebt das Bundesamt für Industrie, Gewerbe und Arbeit 1) eine Gebühr, so
-entfällt die kantonale Gebühr.
-Art. 5
-1
+###### Art. 1 \*
 
-1)
+<sup>1</sup> Das Arbeitsamt erhebt für Verfügungen, welche aufgrund des Bundesgesetzes über die Arbeitsvermittlung und den Personalverleih erlassen werden, Gebühren gemäss der bundesrätlichen Verordnung vom 16. Januar 1991 über Gebühren, Provisionen und Kautionen im Bereich des Arbeitsvermittlungsgesetzes: \*
 
-Dieser Gebührentarif tritt am 1. Januar 1992 in Kraft.
+- a. Bewilligung Vermittler (neue Betriebe)
+- b. Bewilligung Vermittler (bestehende Betriebe)
+- c. Bewilligung Vermittler (Zweigbetriebe)
+- d. Bewilligung Verleih
+- e. Bewilligung Verleih (Zweigbetriebe)
+- f. Bewilligung für Vermittler und Verleih
+- g. Bewilligung für Vermittler und Verleih (Zweigbetriebe)
+- h. Änderung einer Bewilligung
 
-Nun Staatssekretariat für Wirtschaft (Seco)
+###### Art. 2
+
+<sup>1</sup> Für gemeinnützige Organisationen werden die in der bundesrätlichen Verordnung festgesetzten Minimalgebühren angewendet.
+
+###### Art. 3
+
+###### Art. 4
+
+###### Art. 5
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1992 in Kraft. \*
 
 SBE V/2 97
 
-1
+# Änderungstabelle - Nach Beschluss
 
-VIII D/6/2/1
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 23.12.1991 | 01.01.1992 | Erlass | Erstfassung | SBE V/2 97 |
+| 01.04.2003 | 01.04.2003 | Art. 1 | totalrevidiert | SBE VIII/7 402 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 1 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 3 Abs. 1 | aufgehoben | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 1 | aufgehoben | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 26 |
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+# Änderungstabelle - Nach Artikel
 
-Inkrafttreten
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.12.1991 | 01.01.1992 | Erstfassung | SBE V/2 97 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Ingress | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 1 | 01.04.2003 | 01.04.2003 | totalrevidiert | SBE VIII/7 402 |
+| Art. 1 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 3 Abs. 1 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
+| Art. 4 Abs. 1 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
+| Art. 5 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 
-Element
-
-Änderung
-
-SBE Fundstelle
-
-01.04.2003
-
-01.04.2003
-
-Art. 1
-
-totalrevidiert
-
-SBE VIII/7 402
-
-2
-
-VIII D/6/2/1
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
-Art. 1
-
-01.04.2003
-
-01.04.2003
-
-totalrevidiert
-
-SBE VIII/7 402
-
-3
+[^1]: GS I A/1/1
