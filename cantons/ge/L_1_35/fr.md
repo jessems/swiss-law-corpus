@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35"
 title: "Loi générale sur les zones de développement"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/176548/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/176549/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31521"
 format: "pdf"
 ---
@@ -185,7 +185,8 @@ Garanties
 
 d) les garanties appropriées, assurant le respect des restrictions dont l’autorisation de construire est assortie, soient dûment fournies.
 2 Les plans techniques et financiers, notamment les normes applicables à l’état locatif ou au plan de vente et aux réserves pour entretien, doivent être préalablement agréés par le
-département des finances(15). Toute modification qui intervient en cours de construction doit être signalée et faire, le cas échéant, l’objet d’un nouvel agrément.
+département de l’aménagement, du logement et de l’énergie(39). Toute modification qui intervient en cours de construction doit être signalée et faire, le cas échéant, l’objet d’un nouvel
+agrément.
 3 Les prix et les loyers des bâtiments visés sous alinéa 1, lettres a et b, sont soumis au contrôle de l’Etat pendant une durée de 10 ans dès la date d’entrée moyenne dans les
 logements ou locaux, selon les modalités prévues au chapitre VI (art. 42 à 48) de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977.
 Art. 5A (14) Elaboration du projet de plan localisé de quartier par le département de l’aménagement, du logement et de l’énergie (38)
@@ -202,8 +203,8 @@ Proposition du Grand Conseil
 
 3 Lorsque le Grand Conseil le demande par voie de motion, le département de l’aménagement, du logement et de l’énergie (38) met au point un projet de plan localisé de quartier,
 conformément à l’alinéa 1 et en liaison avec les propriétaires concernés. Dans un délai de 12 mois dès l’adoption de la motion et après en avoir informé la commission d’aménagement
-du canton, le département de l’aménagement, du logement et de l’énergie (38) est tenu d’engager la procédure d’adoption prévue à l’article 6. (21)
 
+du canton, le département de l’aménagement, du logement et de l’énergie (38) est tenu d’engager la procédure d’adoption prévue à l’article 6. (21)
 Art. 6 (16) Procédure d’adoption
 Enquête publique
 
@@ -400,8 +401,10 @@ Entrée en vigueur
 14.03.2014
 
 15.05.2014
+01.09.2014
 
 15.05.2014
+01.09.2014
 
 Modifications :
 1. n.t. : 1, 7
@@ -448,3 +451,4 @@ n.t. : 3/3, 3/11-12
 37. n. : 9/2, 9/3, 9/4, 12/4;
 n.t. : 5/1b, 9 (note), 12 (note)
 38. n.t. : rectification selon 7C/1, B 2 05 (3/4, 3/7, 3/8, 3/10, 4A/5, 5A (note) 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12, 7)
+39. n.t. : rectification selon 7C/1, B 2 05 (5/2)
