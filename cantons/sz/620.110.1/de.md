@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "620.110.1"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/83916/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/83918/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16994"
 format: "pdf"
 ---
@@ -41,7 +41,6 @@ Art. 3 4
 
 Zusammenarbeit mit dem Bund
 
-1
 In den Bereichen, in denen sowohl der Bund wie die Kantone zuständig sind,
 sind gemeinsame Lösungen anzustreben.
 2
@@ -58,23 +57,23 @@ Die Zuständigkeit für den Abschluss von Vereinbarungen gemäss Art. 1 Abs. 4
 liegt bei der Plenarversammlung der Erziehungsdirektorenkonferenz (EDK). Im
 Bereich der Gesundheitsberufe ist die Gesundheitsdirektorenkonferenz (GDK) in
 die Verhandlungen zum Abschluss einer Vereinbarung einzubeziehen.
+1
 
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 1
 
 620.110.1
-
 Art. 4 5
 
 Anerkennungsbehörde
 
-1
 Anerkennungsbehörde ist die EDK. Die GDK anerkennt Ausbildungsabschlüsse
 in ihrem Zuständigkeitsbereich, sofern nicht der Bund zuständig ist.
 2
 Jeder Kanton, der der Vereinbarung beitritt, hat eine Stimme. Die übrigen
 Kantone haben beratende Stimme.
+1
 
 Art. 5 6
 
@@ -93,7 +92,6 @@ Art. 6
 
 Anerkennungsreglemente
 
-1
 Anerkennungsreglemente legen für einzelne Ausbildungsabschlüsse oder für
 Gruppen verwandter Ausbildungsabschlüsse insbesondere fest:
 a) die Voraussetzungen der Anerkennung (Art. 7),
@@ -105,6 +103,7 @@ einer Delegation des Vollzugs gemäss Art. 5 Abs. 3 obliegt ihr die Genehmigung
 des Anerkennungsreglements.
 3
 Das Anerkennungsreglement, bzw. dessen Genehmigung, bedarf der Zustimmung von zwei Dritteln der stimmberechtigten Mitglieder der zuständigen Anerkennungsbehörde.
+1
 
 Art. 7
 
@@ -149,17 +148,16 @@ Art. 9
 
 Dokumentation, Publikation
 
+1
 Die Erziehungsdirektorenkonferenz führt eine Dokumentation über die anerkannten Ausbildungsabschlüsse.
 2
 Die Vereinbarungskantone verpflichten sich, die Anerkennungsreglemente in
 den amtlichen Publikationsorganen zu veröffentlichen.
-1
 
 Art. 10 7
 
 Rechtsschutz
 
-1
 Über die Anfechtung von Reglementen und Entscheiden der Anerkennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen
 den Kantonen entscheidet auf staatsrechtliche Klagen hin das Bundesgericht
 gemäss Art. 83 litera b des Bundesgesetzes über die Bundesrechtspflege vom
@@ -176,6 +174,7 @@ Bundesgericht mit staatsrechtlicher Beschwerde angefochten werden.
 3
 Der Vorstand der jeweiligen Konferenz regelt die Zusammensetzung und die
 Organisation der Rekurskommission in einem Reglement.
+1
 
 Art. 11
 
@@ -184,12 +183,11 @@ Strafbestimmung
 Wer einen im Sinne von Art. 8 Abs. 4 geschützten Titel führt, ohne über einen
 anerkannten Ausbildungsabschluss zu verfügen, oder wer einen Titel verwendet,
 der den Eindruck erweckt, er habe einen anerkannten Ausbildungsabschluss erworben, wird mit Haft oder Busse bestraft. Fahrlässigkeit ist strafbar. Die Strafverfolgung obliegt den Kantonen.
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 3
 
 620.110.1
-
 Art. 12 8
 
 Kosten
@@ -302,9 +300,9 @@ Art. 14
 Inkrafttreten
 
 Der Vorstand der Erziehungsdirektorenkonferenz setzt die Vereinbarung in
-Kraft,11 wenn ihr mindestens 17 Kantone beigetreten sind und wenn sie vom
+Kraft, 11 wenn ihr mindestens 17 Kantone beigetreten sind und wenn sie vom
 Bund genehmigt worden ist.
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 5
 
@@ -314,35 +312,34 @@ SRSZ 1.2.2008
 Die Änderungen wurden von der Schweizerischen Konferenz der kantonalen
 Erziehungsdirektoren und der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren im Einvernehmen mit der Konferenz der
 kantonalen Sozialdirektoren beschlossen.
-Der Vorstand der Erziehungsdirektorenkonferenz setzt die Änderung der Vereinbarung in Kraft,13 wenn ihr sämtliche Vereinbarungskantone beigetreten sind.
+Der Vorstand der Erziehungsdirektorenkonferenz setzt die Änderung der Vereinbarung in Kraft, 13 wenn ihr sämtliche Vereinbarungskantone beigetreten sind.
 Sie ist dem Bund zur Kenntnis zu geben.
 
 Anhang 14
 
 Anhang gemäss Art. 12ter Abs. 1
-Chiropraktorinnen und Chiropraktoren
-Osteopathinnen und Osteopathen
-Pflegefachfrauen und -fachmänner
-Krankenschwestern und -pfleger in allgemeiner Krankenpflege
-Krankenschwestern und -pfleger in psychiatrischer Krankenpflege
-Krankenschwestern und -pfleger in Kinderkrankenpflege, Wochen- und Säuglingspflege
-Krankenschwestern und -pfleger in integrierter Krankenpflege
-Pflegefachfrauen und -fachmänner DNI
-Krankenpflegerinnen und -pfleger FA SRK
-Gesundheitsschwestern und -pfleger
-Technische Operationsfachfrauen und -fachmänner
-Rettungssanitäterinnen und Rettungssanitäter
-Hebammen
-Medizinische Laborantinnen und Laboranten
-Podologinnen und Podologen
-Medizinische Masseurinnen und Masseure
-Fachleute in medizinisch-technischer Radiologie
-Orthoptistinnen und Orthoptisten
-Ernährungsberaterinnen und -berater
-Ergotherapeutinnen und Ergotherapeuten
-Physiotherapeutinnen und Physiotherapeuten
-Dentalhygienikerinnen und Dentalhygieniker
-Fachangestellte Gesundheit
+Osteopathin und Osteopath mit interkantonalem Diplom GDK
+Diplomierte Logopädin und diplomierter Logopäde (EDK)
+Bachelor of Science FH in Ernährung und Diätetik
+Bachelor/Master of Science FH in Ergotherapie
+Bachelor of Science FH in Hebamme
+Bachelor/Master of Science FH in Physiotherapie
+Bachelor/Master of Science FH in Pflege/Master of Science in Nursing 15
+Bachelor of Science FH in Optometrie
+Augenoptikerin und Augenoptiker HFP
+Aktivierungsfachfrau und Aktivierungsfachmann HF
+Biomedizinische Analytikerin und biomedizinischer Analytiker HF
+Dentalhygienikerin und Deantalhygieniker HF
+Drogistin und Drogist HF
+Fachfrau und Fachmann für medizinisch-technische Radiologie HF/Bachelor of
+Science HES-SO en technique en radiologie médicale 16
+Fachfrau und Fachmann Operationstechnik HF
+Orthoptistin und Orthoptist HF
+Pflegefachfrau und Pflegefachmann HF
+Podologin und Podologe HF
+Rettungssanitäterin und Rettungssanitäter HF
+Augenoptikerin und Augenoptiker EFZ
+Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
 
 1
 
@@ -356,15 +353,16 @@ Fassung vom 16. Juni 2005.
 Abs. 1 in der Fassung vom 16. Juni 2005.
 6
 Abs. 2 und 3 in der Fassung vom 16. Juni 2005.
-6
+7
+Fassung vom 16. Juni 2005.
 2
 
+6
+
 620.110.1
-7
+8
 
 Fassung vom 16. Juni 2005.
-Fassung vom 16. Juni 2005.
-9
 Neu eingefügt am 16. Juni 2005.
 10
 Neu eingefügt am 16. Juni 2005.
@@ -376,9 +374,15 @@ Neu eingefügt am 16. Juni 2005.
 Änderungen vom 16. Juni 2005 sind durch die EDK-Organe auf den 1. Januar 2008 in Kraft
 gesetzt worden.
 14
-Neu eingefügt am 16. Juni 2005.
-8
+Beschluss der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und
+-direktoren vom 26. Juni 2014; Inkrafttreten per 1. September 2014.
+15
+Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
+16
+Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt. ausschliesslich an der
+Fachhochschule Westschweiz (HES-SO) angebotener Studiengang.
+9
 
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 7
