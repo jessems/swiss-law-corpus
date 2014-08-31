@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.615"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/89689/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/89693/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18095"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Interkantonale Vereinbarung über die Anerkennung von
 Ausbildungsabschlüssen
-vom 18. Februar 1993 (Stand 1. Januar 2008)
+vom 18. Februar 1993 (Stand 1. September 2014)
 
 Art. 1
 Zweck
@@ -132,10 +132,9 @@ amtlichen Publikationsorganen zu veröffentlichen 1).
 1)
 
 Hochschuldiplome für Lehrkräfte der Vorschulstufe und der Primarstufe, ABl. 1999, Seite
-2284 ff; kantonale Fachhochschuldiplome, ABl. 1999, Seite 2290 ff.; Hochschuldiplome für
-Lehrkräfte der Sekundarstufe I, ABl. 1999, Seite 2294 ff; Lehrdiplome in Schulischer
-Heilpädagogik, ABl. 1999, Seite 2300 ff; Diplome im Bereich der Sonderpädagogik, ABl.
-2008, Seite 1658 ff.; Anerkennung und Nachprüfung von ausländischen Berufsqualifikationen in Osteopathie, ABl. 2012, Seite 3099 f.
+2284 ff; Hochschuldiplome für Lehrkräfte der Sekundarstufe I, ABl. 1999, Seite
+2294 ff; Lehrdiplome für Maturitätsschulen, ABl. 2008, Seite 1651 ff.; Diplome im Bereich
+der Sonderpädagogik, ABl. 2008, Seite 1658 ff.; Anerkennung und Nachprüfung von ausländischen Berufsqualifikationen in Osteopathie, ABl. 2012, Seite 3099 f.
 
 3
 
@@ -238,8 +237,6 @@ Art. 14 Inkrafttreten
 1 Der Vorstand der Erziehungsdirektorenkonferenz setzt die Vereinbarung in Kraft 1),
 wenn ihr mindestens 17 Kantone beigetreten sind und wenn sie vom Bund genehmigt worden ist.
 
-Anhang zur Vereinbarung: www.edk.ch
-
 1)
 
 6
@@ -264,6 +261,7 @@ Art. 10
 Art. 12
 Art. 12bis
 Art. 12ter
+Anhang 1
 
 Beschluss
 18.02.1993
@@ -278,6 +276,7 @@ Beschluss
 16.06.2005
 16.06.2005
 16.06.2005
+26.04.2014
 
 Inkrafttreten
 01.01.1995
@@ -292,6 +291,7 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.09.2014
 
 Änderung
 Erstfassung
@@ -306,6 +306,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 Amtsblatt
 11/2006
@@ -319,5 +320,42 @@ Amtsblatt
 11/2006
 11/2006
 11/2006
+43/2014
 
 7
+
+412.615
+Anhang1)
+Anhang gemäss Artikel 12ter Absatz 1 IKV
+Osteopathin und Osteopath mit interkantonalem Diplom GDK
+Diplomierte Logopädin und diplomierter Logopäde (EDK)
+Bachelor of Science FH in Ernährung und Diätetik
+Bachelor/Master of Science FH in Ergotherapie
+Bachelor of Science FH in Hebamme
+Bachelor/Master of Science FH in Physiotherapie
+Bachelor/Master of Science FH in Pflege/Master of Science in Nursing2)
+Bachelor of Science FH in Optometrie
+Augenoptikerin und Augenoptiker HFP
+Aktivierungsfachfrau und Aktivierungsfachmann HF
+Biomedizinische Analytikerin und biomedizinischer Analytiker HF
+Dentalhygienikerin und Deantalhygieniker HF
+Drogistin und Drogist HF
+Fachfrau und Fachmann für medizinisch-technische Radiologie HF/Bachelor of
+Science HES-SO en technique en radiologie médicale3)
+Fachfrau und Fachmann Operationstechnik HF
+Orthoptistin und Orthoptist HF
+Pflegefachfrau und Pflegefachmann HF
+Podologin und Podologe HF
+Rettungssanitäterin und Rettungssanitäter HF
+Augenoptikerin und Augenoptiker EFZ
+Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
+
+1)
+
+Beschluss der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen
+und -direktoren vom 26. Juni 2014; Inkrafttreten per 1. September 2014.
+2) Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
+3) Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt. ausschliesslich an
+der Fachhochschule Westschweiz (HES-SO) angebotener Studiengang.
+
+1
