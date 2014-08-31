@@ -4,8 +4,8 @@ sr: "531.215.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004"
 title: "Ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de médicaments"
 lang: "fr"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004/20130901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1004_1004_1004-20130901-fr-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004/20140901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1004_1004_1004-20140901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,13 @@ de médicaments1
 
 531.215.31
 
-du 6 juillet 1983 (Etat le 1er septembre 2013)
+du 6 juillet 1983 (Etat le 1er septembre 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 27, 52, 55 et 57 de la loi du 8 octobre 1982
 sur l’approvisionnement du pays (LAP)2,3
 arrête:
+
 Art. 14
 
 Obligation de constituer une réserve
@@ -53,18 +54,18 @@ mais pas les enclaves douanières suisses.
 
 RO 1983 1004
 1
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
+Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avr. 2004
 (RO 2004 1361).
 2
 RS 531
 3
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
+Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avr. 2004
 (RO 2004 1361).
 4
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
+Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avr. 2004
 (RO 2004 1361).
 5
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
+Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avr. 2004
 (RO 2004 1361).
 
 1
@@ -133,23 +134,23 @@ l’économie, de la formation et de la recherche (DEFR)14 détermine:
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
+Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avr. 2004
 (RO 2004 1361).
 Actuellement «Helvecura société coopérative (Helvecura)»
 Actuellement «Helvecura»
 Actuellement «Helvecura»
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
+Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avr. 2004
 (RO 2004 1361).
 Actuellement «Helvecura»
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
+Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avr. 2004
 (RO 2004 1361).
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
+Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avr. 2004
 (RO 2004 1361).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
 été tenu compte de cette mod. dans tout le texte.
 
-Réserves obligatoires de médicaments
+Constitution de réserves obligatoires de médicaments. O
 
 531.215.31
 
@@ -197,12 +198,12 @@ d’antibiotiques est abrogé.
 18
 19
 
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
+Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avr. 2004
 (RO 2004 1361).
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
+Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avr. 2004
 (RO 2004 1361).
 Actuellement «Helvecura»
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
+Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avr. 2004
 (RO 2004 1361).
 [RO 1970 1676, 1975 1035 2300]
 
@@ -216,48 +217,50 @@ Annexe20
 (art. 1)
 
 Liste de marchandises
-1. Antibiotiques
-No du tarif douanier21 ou classification
-Anatomique, Thérapeutique et
-Chimique (code ATC)22
+1. Anti-infectieux
+Code ATC21
 
 Désignation de la marchandise
 
-ex 2309.9089, 9090
+A07A
 
-antibiotiques et préparations à activité antibiotique
-utilisées dans l’alimentation des animaux
+anti-infectieux intestinaux
 
-ex 2933.4900
+J01
 
-substances à activité antibiotique
+antibiotiques à usage systémique
 
-ex 2933.5920, 9910
+J02
 
-substances à activité antibiotique
-
-ex 2934.9920
-
-substances à activité antibiotique
-
-2941.1000/9000
-
-antibiotiques
-
-ex 3003.1000/2000
-
-médicaments contenant des antibiotiques et à activité
-antibiotique (purs) , aussi pour la médecine vétérinaire
-
-ex 3004.1000/2000
-
-médicaments contenant des antibiotiques et à activité
-antibiotique (mélangés avec d’autres substances
-médicamenteuses), aussi pour la médecine vétérinaire
+antifongiques à usage systémique
 
 J04A
 
-médicaments pour traiter la tuberculose.
+médicaments pour traiter la tuberculose
+
+Code ATCvet22
+
+Désignation de la marchandise
+
+QA07A
+
+anti-infectieux intestinaux
+
+QG51
+
+anti-infectieux et antiseptiques à usage intra-utérin
+
+QJ01
+
+agents antibactériens à usage systémique
+
+QJ51
+
+agents antibactériens à usage intramammaire
+
+QP51
+
+antiprotozoaires
 
 2. Virostatiques
 Code ATC
@@ -267,6 +270,29 @@ Désignation de la marchandise
 J05AH
 
 inhibiteurs de la neuraminidase
+
+20
+
+21
+
+22
+
+4
+
+Introduite par le ch. II 3 de l’O du 17 oct. 2001 (RO 2001 3294). Nouvelle teneur selon
+le ch. I de l’O du DEFR du 22 mai 2013 (RO 2013 1633). Mise à jour selon le ch. I de
+l’O du DEFR du 25 juin 2014, en vigueur depuis le 1er sept. 2014 (RO 2014 2305).
+Les codes ATC (Anatomical Therapeutic Chemical Classification System) peuvent être
+consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour
+la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante:
+www.whocc.no > ATC/DDD Index.
+Les codes ATCvet (Anatomical Therapeutic Chemical Classification system for
+veterinary medicinal products) peuvent être consultés en anglais (version officielle) sur le
+site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no/ATCvet > ATCvet Index.
+
+Constitution de réserves obligatoires de médicaments. O
+
+531.215.31
 
 3. Analgésiques et opiacés puissants
 Code ATC
@@ -280,26 +306,6 @@ morphine
 N02AA03
 
 hydromorphone
-
-20
-
-21
-22
-
-4
-
-Introduite par le ch. II 3 de l’O du 17 oct. 2001 (RO 2001 3294). Nouvelle teneur selon
-le ch. I de l’O du DEFR du 22 mai 2013, en vigueur depuis le 1er sept. 2013
-(RO 2013 1633).
-RS 632.10 Annexe
-Vous pouvez retrouver les codes ATC dans la version anglaise officielle Anatomical
-Therapeutic Chemical Classification System sous www.whocc.no > ATC/DDD Index
-
-Réserves obligatoires de médicaments
-
-Code ATC
-
-Désignation de la marchandise
 
 N02AA04
 
@@ -320,8 +326,6 @@ oxycodone, associations
 N02AB02
 
 péthidine
-
-531.215.31
 
 N02AB03
 
