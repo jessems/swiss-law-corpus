@@ -1,25 +1,25 @@
 ---
 jurisdiction: "GL"
 number: "VI E/211/6"
-title: "Vollzugsverordnung zur Regulierung von Steinwildbeständen"
+title: "Verordnung über den Vollzug der Gesetzgebung zur Regulierung von Steinwildbeständen"
 lang: "de"
-version: "2011-04-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/211/6/versions/819/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/211/6/versions/1559/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7468"
 format: "lexwork"
 ---
 
 VI E/211/6
 
-Vollzugsverordnung zur Regulierung von Steinwildbeständen \*
+Verordnung über den Vollzug der Gesetzgebung zur Regulierung von Steinwildbeständen \*
 
-Vom 09.03.1992 (Stand 01.04.2011)
+Vom 09.03.1992 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 7 Absatz 3 des Bundesgesetzes vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (JSG), Artikel 5 der Verordnung vom 30. April 1990 über die Regulierung von Steinbockbeständen (VRS), Artikel 3 und 4 des Kantonalen Jagdgesetzes[^1] vom 6. Mai 1979 sowie Artikel 14 der Jagdverordnung[^2] vom 27. Juni 1990,
+gestützt auf Artikel 7 Absatz 3 des Bundesgesetzes vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (JSG), Artikel 5 der Verordnung vom 30. April 1990 über die Regulierung von Steinbockbeständen (VRS), Artikel 3 und 4 des Kantonalen Jagdgesetzes vom 6. Mai 1979[^1] sowie Artikel 14 der Jagdverordnung vom 27. Juni 1990[^2], \*
 
-beschliesst:
+verordnet:
 
 ###### Art. 1 \* Festlegung der zu tätigenden Abschüsse
 
@@ -263,6 +263,8 @@ SBE V/3 109
 | 22.03.2011 | 01.04.2011 | Art. 23 | Sachüberschrift geänd. | SBE XII/1 76 |
 | 22.03.2011 | 01.04.2011 | Art. 23 Abs. 1 | geändert | SBE XII/1 76 |
 | 22.03.2011 | 01.04.2011 | Art. 23 Abs. 2 | geändert | SBE XII/1 76 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 25 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -271,6 +273,8 @@ SBE V/3 109
 | Erlass | 09.03.1992 | 01.04.1992 | Erstfassung | SBE V/3 109 |
 | Erlasstitel | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 367 |
 | Erlasstitel | 22.03.2011 | 01.04.2011 | geändert | SBE XII/1 76 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
+| Ingress | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
 | Art. 1 | 31.03.1998 | 01.04.1998 | totalrevidiert | SBE VII/1 13 |
 | Art. 1 | 25.03.2003 | 01.04.2003 | totalrevidiert | SBE VIII/7 390 |
 | Art. 1 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 367 |
