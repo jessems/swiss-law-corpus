@@ -3,15 +3,17 @@ jurisdiction: "GL"
 number: "IV B/31/2"
 title: "Verordnung über den Vollzug der Gesetzgebung zur Volksschule"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/36299/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/36300/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7246"
 format: "pdf"
 ---
 
 IV B/31/2
-Volksschulvollzugsverordnung
-Vom 9. Februar 2010 (Stand 1. August 2011)
+Verordnung über den Vollzug der Gesetzgebung zur
+Volksschule *
+(Volksschulvollzugsverordnung)
+Vom 9. Februar 2010 (Stand 1. September 2014)
 
 Der Regierungsrat,
 gestützt auf die Artikel 49 Absatz 2, 50 Absatz 2, 51 Absatz 2, 54 Absatz 4,
@@ -62,14 +64,7 @@ b.
 c.
 3. Klasse: 34 Lektionen
 Die Fächer Textiles Gestalten, Werken, Hauswirtschaft und Informatik werden auf der Sekundarstufe I in der Regel in Halbklassen unterrichtet.
-Art. 3
 
-Altersentlastung der Lehrpersonen bei Teilpensen
-
-1
-
-Die Entlastung (Art. 94 Abs. 3 BiG) beträgt bei einem Pensum von 1020 Lektionen eine Jahreswochenlektion. Grössere Pensen werden mit zwei
-Lektionen entlastet, Pensen unter zehn Lektionen erhalten keine Entlastung.
 1)
 2)
 
@@ -81,6 +76,14 @@ SBE XI/5 305
 1
 
 IV B/31/2
+Art. 3
+
+Altersentlastung der Lehrpersonen bei Teilpensen
+
+1
+
+Die Entlastung (Art. 94 Abs. 3 BiG) beträgt bei einem Pensum von 1020 Lektionen eine Jahreswochenlektion. Grössere Pensen werden mit zwei
+Lektionen entlastet, Pensen unter zehn Lektionen erhalten keine Entlastung.
 Art. 4
 
 Schulweg
@@ -118,28 +121,28 @@ während zweier Jahre erarbeitet.
 3
 In Kleinklassen können Lernende aufgenommen werden, welche den Anforderungen einer Regelklasse nicht zu genügen vermögen.
 Art. 7
+1
 
 Logopädie und Psychomotorik
-
-1
 
 Die Logopädie unterstützt und fördert Lernende mit Sprach-, Sprech-,
 Stimm- und Kommunikationsstörungen und mit Schwierigkeiten beim
 Schriftspracherwerb.
 2
 Die Psychomotorik unterstützt Kinder mit fein- und grobmotorischen Bewegungsstörungen.
-Art. 8
-1
-
-Deutsch als Zweitsprache
-
-Für Lernende ohne oder mit nur geringen Deutschkenntnissen führen die
-Gemeinden das Angebot DaZ, namentlich DaZ-Unterricht, Intensivunterricht
-und Intensivklassen, falls dafür ein Bedarf ausgewiesen ist.
 
 2
 
 IV B/31/2
+Art. 8
+
+Deutsch als Zweitsprache
+
+1
+
+Für Lernende ohne oder mit nur geringen Deutschkenntnissen führen die
+Gemeinden das Angebot DaZ, namentlich DaZ-Unterricht, Intensivunterricht
+und Intensivklassen, falls dafür ein Bedarf ausgewiesen ist.
 Art. 9
 
 Kurse in heimatlicher Sprache und Kultur (HSK-Kurse)
@@ -191,6 +194,10 @@ Trägerschaft
 
 Die Gemeinden können Angebote für Tagesstrukturen selber führen oder
 Dritte damit beauftragen.
+
+3
+
+IV B/31/2
 Art. 14
 
 Organisation
@@ -198,13 +205,10 @@ Organisation
 1
 
 Die Angebote sind zeitlich und örtlich auf den Schulbetrieb abzustimmen.
-2
 An jedem Standort ist eine hauptverantwortliche Person tätig, welche über
 eine spezifische Ausbildung verfügt oder eine langjährige, erfolgreiche Berufspraxis ausweist.
+2
 
-3
-
-IV B/31/2
 Art. 15
 
 Benutzungsordnung
@@ -256,13 +260,14 @@ Ungerechtfertigte Absenzen können von der zuständigen Instanz disziplinarisch 
 Die Gemeinden erlassen für ihre Schulen ein Absenzenreglement, regeln
 insbesondere das Bewilligungsverfahren und die Zuständigkeiten und können für Zuwiderhandlungen eine Bestrafung der Erziehungsberechtigten mit
 Busse vorsehen.
-3
-Für das Absenzenwesen an kantonalen Schulen richtet sich das Weitere
-nach deren eigenen Vorschriften.
-
 4
 
 IV B/31/2
+3
+
+Für das Absenzenwesen an kantonalen Schulen richtet sich das Weitere
+nach deren eigenen Vorschriften.
+
 5. Schulleitungen
 Art. 20
 
@@ -293,9 +298,7 @@ Qualitätsmanagement
 Im Rahmen der pädagogischen Führung ist die Schulleitung verantwortlich
 für das Qualitätsmanagement in ihrer Schule.
 2
-Insbesondere ist sie zur internen Evaluation ihrer Schule sowie zur
-Zusammenarbeit mit der evaluationsbasierten Schulaufsicht des Kantons
-verpflichtet.
+Insbesondere ist sie zur internen Evaluation ihrer Schule sowie zur Zusammenarbeit mit der evaluationsbasierten Schulaufsicht des Kantons verpflichtet.
 
 6. Schlussbestimmungen
 Art. 23
@@ -320,20 +323,20 @@ f.
 Vorschriften vom 9. Juni 1981 für den Verkehrsunterricht in der Schule;
 g.
 Richtlinien vom 31. Juli 2002 über das Erheben von Beiträgen der Erziehungsberechtigten während der obligatorischen Schulzeit.
+
+5
+
+IV B/31/2
 2
+
 Über den Zeitpunkt der Aufhebung folgender Erlasse befindet der Regierungsrat nach der Neuregelung des innerkantonalen Finanzausgleichs:
 a.
 Verordnung vom 14. Mai 2002 über familienergänzende Betreuungsangebote;
 b.
 Verordnung vom 25. Juni 2002 über Kantonsbeiträge an Bildungskosten und über die Entschädigung der auswärtigen Schulbesuche;
-5
-
-IV B/31/2
 c.
-
 Reglement vom 20. März 1990 über die Berechnung des beitragsberechtigten Schuldefizits sowie die Zusicherung und Auszahlung von
 Ausgleichsbeiträgen.
-
 Art. 24
 
 Inkrafttreten
@@ -436,6 +439,16 @@ geändert
 
 SBE XII/1 75
 
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 24
+
 7
 
 IV B/31/2
@@ -450,6 +463,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 24
 
 Art. 2 Abs. 3, a.
 
