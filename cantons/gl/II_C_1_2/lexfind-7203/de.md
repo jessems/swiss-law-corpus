@@ -3,20 +3,20 @@ jurisdiction: "GL"
 number: "II C/1/2"
 title: "Verordnung über den Vollzug der Lohnverordnung"
 lang: "de"
-version: "2013-03-19"
-source: "https://www.lexfind.ch/tolv/35979/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/35981/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7203"
 format: "pdf"
 ---
 
 II C/1/2
-Vollzugsverordnung zur Lohnverordnung
-Vom 2. Juli 2009 (Stand 19. März 2013)
+Verordnung über den Vollzug der Lohnverordnung *
+Vom 2. Juli 2009 (Stand 1. September 2014)
 
 Der Regierungsrat,
 gestützt auf die Verordnung über die Entlöhnung der Behördenmitglieder
 sowie des Staats- und Lehrpersonals 1),
-beschliesst:
+verordnet:
 Art. 1 *
 
 Abrechnungskreise
@@ -114,7 +114,8 @@ In Ergänzung zur Lohnzahlung können Leistungsprämien gewährt werden.
 Davon ausgenommen sind Lehrpersonen, solange keine individuelle Leistungsbeurteilung erfolgt.
 2
 Die Departemente, die Staatskanzlei sowie die Verwaltungskommission der
-Gerichte entscheiden im Rahmen der zur Verfügung stehenden Mittel in eigener Kompetenz über die Gewährung von Leistungsprämien. *
+Gerichte entscheiden im Rahmen der zur Verfügung stehenden Mittel in
+eigener Kompetenz über die Gewährung von Leistungsprämien. *
 3
 Spontanprämien gelangen unmittelbar nach der erbrachten Leistung oder
 Belastung zur Ausrichtung und dürfen den Betrag (Wert) von 200 Franken
@@ -137,7 +138,7 @@ Art. 8
 
 Inkrafttreten
 
-Diese Vollzugsverordnung tritt am 1. Januar 2010 in Kraft.
+Diese Verordnung tritt am 1. Januar 2010 in Kraft. *
 
 3
 
@@ -254,6 +255,26 @@ eingefügt
 
 SBE 2013 11
 
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 23
+
+22.04.2014
+
+01.09.2014
+
+Art. 8 Abs. 1
+
+geändert
+
+SBE 2014 23
+
 4
 
 II C/1/2
@@ -268,6 +289,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 23
 
 Art. 1
 
@@ -368,5 +399,15 @@ Art. 6 Abs. 2
 geändert
 
 SBE XII/2 122
+
+Art. 8 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 23
 
 5
