@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I C/23/3"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer sowie zum Asylgesetz"
 lang: "de"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/38103/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/38104/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7502"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ I C/23/3
 Verordnung zum Einführungsgesetz zum Bundesgesetz
 über die Ausländerinnen und Ausländer sowie zum
 Asylgesetz
-Vom 3. Juli 2008 (Stand 1. Februar 2011)
+Vom 3. Juli 2008 (Stand 1. September 2014)
 
 Der Regierungsrat,
-gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) sowie Artikel 17
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung 1) sowie Artikel 17
 des Einführungsgesetzes vom 4. Mai 2008 zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (kantonales Ausländergesetz)2),
 verordnet:
 
@@ -43,8 +43,16 @@ Fachstelle Migration
 
 1
 
-Die Fachstelle Migration ist zuständige kantonale Ausländerbehörde
-(Fremdenpolizei) im Sinne des kantonalen Ausländergesetzes.
+Die Abteilung Migration ist die zuständige kantonale Ausländerbehörde im
+Sinne des kantonalen Ausländergesetzes. *
+Art. 3a *
+
+Anmeldefrist
+
+1
+
+Die Anmeldefrist bei Orts- oder Wohnungswechsel innerhalb des Kantons
+oder der Gemeinde beträgt 14 Tage.
 Art. 4
 
 Arbeitsmarktbehörde
@@ -61,7 +69,6 @@ Fachstelle für Integration
 
 Die Fachstelle für Integration im Departement Bildung und Kultur ist die
 kantonale Ansprechstelle für Integrationsfragen.
-
 1)
 2)
 
@@ -103,7 +110,8 @@ m. * die Registrierung einer An- bzw. Abmeldung oder Zivilstandsänderung:
 21 (4) Franken;
 n. * alle übrigen Änderungen des Ausländerausweises: 40 Franken;
 o. * den Ersatz eines Ausländerausweises: 40 Franken;
-p. * das Einholen eines Strafregisterauszugs (abhängig vom befassten Gemeinwesen): 25 Franken;
+p. * das Einholen eines Strafregisterauszugs (abhängig vom befassten
+Gemeinwesen): 25 Franken;
 q. * eine Verwarnung oder Androhung der Wegweisung: 100 bis 300 Franken;
 r. * die Erstreckung einer Ausreisefrist: 50 Franken;
 s. * die Visumverlängerung oder das Rückreisevisum: Gegenwert in Franken von 60 Euro;
@@ -410,6 +418,26 @@ eingefügt
 
 SBE XII/1 16
 
+03.07.2014
+
+01.09.2014
+
+Art. 3 Abs. 1
+
+geändert
+
+SBE 2014 57
+
+03.07.2014
+
+01.09.2014
+
+Art. 3a
+
+eingefügt
+
+SBE 2014 57
+
 4
 
 I C/23/3
@@ -424,6 +452,26 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 3 Abs. 1
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 57
+
+Art. 3a
+
+03.07.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 57
 
 Art. 6 Abs. 1, c.
 
