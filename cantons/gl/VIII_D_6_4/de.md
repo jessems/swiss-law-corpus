@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/6/4"
 title: "Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung"
 lang: "de"
-version: "2009-05-03"
-source: "https://www.lexfind.ch/tolv/34229/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/194206/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6929"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VIII D/6/4
 Einführungsgesetz zum Bundesgesetz über die
 obligatorische Arbeitslosenversicherung und die
 Insolvenzentschädigung
-Vom 6. Mai 1984 (Stand 3. Mai 2009)
+Vom 6. Mai 1984 (Stand 1. September 2014)
 
 Die Landsgemeinde,
 gestützt auf das Bundesgesetz vom 25. Juni 1982 über die obligatorische
@@ -25,22 +25,21 @@ Art. 1 *
 
 Ausführung der Bundesgesetzgebung
 
-1
-
 Der Vollzug des Arbeitslosenversicherungsgesetzes und seiner Ausführungsbestimmungen ist Sache des Kantons.
 2
 Der Regierungsrat bezeichnet die zuständigen Vollzugsorgane, soweit sie
 nicht durch dieses Gesetz bestimmt sind.
+1
+
 Art. 2 *
 
 Amtsstelle im Sinne des Arbeitslosenversicherungsgesetzes
 
+Die kantonale Verwaltungsbehörde, welche die Aufgaben nach Artikel 85
+des Arbeitslosenversicherungsgesetzes erfüllt, sorgt für eine wirksame Zusammenarbeit der für die Versicherung und der für die Arbeitsvermittlung
+zuständigen Stellen.
 1
 
-Die kantonale Verwaltungsbehörde, welche die Aufgaben nach Artikel 85
-des Arbeitslosenversicherungsgesetzes erfüllt, sorgt für eine wirksame
-Zusammenarbeit der für die Versicherung und der für die Arbeitsvermittlung
-zuständigen Stellen.
 Art. 3 *
 
 ……
@@ -49,49 +48,45 @@ Art. 3a *
 
 Regionales Arbeitsvermittlungszentrum
 
-1
-
 Der Kanton richtet gemäss Artikel 85b des Arbeitslosenversicherungsgesetzes mindestens ein regionales Arbeitsvermittlungszentrum ein.
 2
 …… *
 3
 Der Regierungsrat erlässt die notwendigen Richtlinien für einen effizienten
 Betrieb.
+1
+
 Art. 3b *
 
 Tripartite Kommission
 
-1
-
 Die tripartite Kommission berät das regionale Arbeitsvermittlungszentrum
-im Sinne von Artikel 85c des Arbeitslosenversicherungsgesetzes. Ihre Tätigkeit hat insbesondere zum Ziel, das Arbeitsvermittlungszentrum in seiner
-Tätigkeit zu unterstützen.
+im Sinne von Artikel 85d des Arbeitslosenversicherungsgesetzes. Ihre Tätigkeit hat insbesondere zum Ziel, das Arbeitsvermittlungszentrum in seiner
+Tätigkeit zu unterstützen. *
+1
 
 SBE II/7 323
 
 1
 
 VIII D/6/4
-2
-
-Die tripartite Kommission setzt sich aus gleich vielen Vertretern der Arbeitgeber, der Arbeitnehmer und der kantonalen Amtsstelle zusammen. Ihr können auch Personen angehören, die nicht im Kanton stimmberechtigt sind. *
+Die tripartite Kommission setzt sich aus gleich vielen Vertretern der Arbeit geber, der Arbeitnehmer und der kantonalen Amtsstelle zusammen. Ihr können auch Personen angehören, die nicht im Kanton stimmberechtigt sind. *
 3
 Der Regierungsrat erlässt ein Geschäftsreglement und wählt die Mitglieder
 der Kommission.
+2
+
 Art. 4 *
 
 Beschwerdeinstanz
 
-1
-
 Beschwerdeinstanz im Sinne von Artikel 101 Buchstabe b des Bundesgesetzes ist das Verwaltungsgericht.
+1
 
 2. Durchführung
 Art. 5
 
 Arbeitslosenkasse
-
-1
 
 Der Kanton betreibt unter dem Namen «Arbeitslosenkasse des Kantons
 Glarus» eine öffentliche Arbeitslosenkasse im Sinne von Artikel 77 Absätze 1
@@ -102,16 +97,18 @@ Für den Kanton als Träger gemäss Artikel 79 des Arbeitslosenversicherungsgese
 …… *
 4
 Der Regierungsrat erlässt die Kassenvorschriften.
+1
+
 Art. 6
 
 Arbeitslosenentschädigung
-
-1
 
 Der Anspruch auf Arbeitslosenentschädigung und deren Höhe richten sich
 nach den bundesrechtlichen Vorschriften.
 2
 …… *
+1
+
 Art. 7 *
 
 ……
@@ -121,8 +118,6 @@ Art. 8
 
 Verwaltung
 
-1
-
 Der Kanton unterhält einen Fonds für Arbeitslosenfürsorge, der von der
 Staatskasse verwaltet wird.
 2
@@ -131,50 +126,51 @@ a.
 aus seinen Zinserträgnissen;
 b.
 durch allfällige Vermächtnisse und Zuwendungen.
-Art. 9 *
 1
+
+Art. 9 *
 
 Verwendung
 
 Der Fonds findet Verwendung:
 a.
-für die Finanzierung von Massnahmen der Krisenbekämpfung und der
-Verhütung von Arbeitslosigkeit;
+für die Finanzierung von Massnahmen der Krisenbekämpfung und
+der Verhütung von Arbeitslosigkeit;
+1
+
 2
 
 VIII D/6/4
+für arbeitsmarktliche Massnahmen, wie die Weiterbildung und Umschulung von Arbeitslosigkeit bedrohter oder arbeitsloser oder
+ausgesteuerter Versicherter zum Zwecke der Hebung ihrer beruflichen Vermittlungsfähigkeit;
+für die Ausrichtung von Beiträgen gemäss dem Gesetz über Erwerbsersatzleistungen für einkommensschwache Eltern 1).
+
 b.
 
 c.
-
-für arbeitsmarktliche Massnahmen, wie die Weiterbildung und Umschulung von Arbeitslosigkeit bedrohter oder arbeitsloser oder ausgesteuerter Versicherter zum Zwecke der Hebung ihrer beruflichen Vermittlungsfähigkeit;
-für die Ausrichtung von Beiträgen gemäss dem Gesetz über Erwerbsersatzleistungen für einkommensschwache Eltern 1).
-
 Art. 10 *
 
 Zuständigkeit
 
-1
-
-Über die Ausrichtung von Leistungen aus dem Fonds für Arbeitslosenfürsorge gemäss Artikel 9 Buchstabe a entscheidet der Regierungsrat endgültig und orientiert darüber die Kommission zur Förderung der wirtschaftlichen Entwicklung.
+Über die Ausrichtung von Leistungen aus dem Fonds für Arbeitslosenfürsorge gemäss Artikel 9 Buchstabe a entscheidet der Regierungsrat endgültig und orientiert darüber die Kommission zur Förderung der wirtschaftlichen
+Entwicklung.
 2
 Der Regierungsrat bezeichnet die kantonale Verwaltungsbehörde, welche
 Verfügungen gemäss Artikel 9 Buchstabe b erlässt. Der Rechtsschutz richtet
 sich nach Artikel 12. *
+1
 
 4. Verfahrensrecht
 Art. 11 *
 
 Anwendbares Recht
 
+Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen Vorschriften nach dem Gesetz über die Verwaltungsrechtspflege 2).
 1
 
-Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen Vorschriften nach dem Gesetz über die Verwaltungsrechtspflege 2).
 Art. 12 *
 
 Rechtsschutz
-
-1
 
 Gegen Entscheide gestützt auf dieses Gesetz und seine Ausführungsbestimmungen kann binnen 30 Tagen bei der verfügenden Stelle Einsprache
 erhoben werden.
@@ -185,6 +181,8 @@ Vorbehalten bleibt Artikel 10 Absatz 1.
 4
 Soweit das Bundesrecht nichts anderes bestimmt, gelten im Übrigen die
 Bestimmungen des Verwaltungsrechtspflegegesetzes.
+1
+
 Art. 13 *
 
 ……
@@ -206,13 +204,13 @@ GS III G/1
 
 VIII D/6/4
 Art. 15
-1
 
 Aufhebung des geltenden Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes sind alle mit ihm in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere die Artikel 8, 14, 20–28
 des Einführungsgesetzes vom 3. Mai 1953 zu den Bundesgesetzen vom
 22. Juni 1951 über die Arbeitslosenversicherung und die Arbeitsvermittlung.
+1
 
 4
 
@@ -529,6 +527,16 @@ geändert
 
 SBE XI/3 184
 
+04.05.2014
+
+01.09.2014
+
+Art. 3b Abs. 1
+
+geändert
+
+SBE 2014 40
+
 5
 
 VIII D/6/4
@@ -653,6 +661,16 @@ Art. 3b
 eingefügt
 
 SBE VI/5 450
+
+Art. 3b Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 40
 
 Art. 3b Abs. 2
 
