@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 20"
 title: "Loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi)"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/177023/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/177024/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31561"
 format: "pdf"
 ---
@@ -334,7 +334,7 @@ les dispositions du présent chapitre et l’invite à indiquer par écrit dans 
 Art. 31 Sommation
 1 Lorsqu’à l’expiration du délai de l’article 30, deuxième phrase, le propriétaire ne rapporte pas la preuve d’un motif légitime quant au maintien d’un appartement vide, ou lorsqu’il ne
 donne pas suite à la demande de renseignements, le département peut lui adresser une sommation. Il l’invite à relouer dans le délai de 2 mois l’appartement vide, à un loyer
-raisonnable, soit au locataire de son choix, soit à une personne proposée par l’office du logement social.
+raisonnable, soit au locataire de son choix, soit à une personne proposée par l’office cantonal du logement et de la planification foncière(19).
 2 La sommation mentionne que le refus d’y donner suite est passible, conformément à l’article 44, de l’amende administrative prévue à l’article 137 de la loi sur les constructions et les
 installations diverses, du 14 avril 1988, et qu’il ouvre la faculté à l’Etat de prendre des mesures prévues par l’article 32.
 Art. 32 Exercice du droit d’expropriation
@@ -352,9 +352,9 @@ Art. 34 Indemnité
 10, alinéa 1, s’il s’agit d’un appartement ayant subi une transformation autorisée.
 2 L’indemnité peut être modifiée par le département, après chaque période annuelle, dans la mesure admise par le droit fédéral.
 Art. 35 Conditions de mise à disposition
-1 L’appartement exproprié est mis à disposition d’une personne régulièrement inscrite à l’office du logement social et désignée par ce dernier. L’attribution est faite en priorité aux
-familles et aux personnes à revenus modestes. Le propriétaire de l’appartement est consulté au préalable. Il est invité, à nouveau, à conclure un bail avec la personne retenue, pour une
-durée suffisante moyennant un loyer abordable.
+1 L’appartement exproprié est mis à disposition d’une personne régulièrement inscrite à l’office cantonal du logement et de la planification foncière (19) et désignée par ce dernier.
+L’attribution est faite en priorité aux familles et aux personnes à revenus modestes. Le propriétaire de l’appartement est consulté au préalable. Il est invité, à nouveau, à conclure un bail
+avec la personne retenue, pour une durée suffisante moyennant un loyer abordable.
 2 Le bénéficiaire de l’appartement est redevable envers l’Etat d’une indemnité d’occupation des locaux, fixée par le département.
 Art. 36 Travaux et autres frais d’expropriation
 1 L’Etat peut entreprendre, dans l’appartement exproprié ou dans l’immeuble où il est situé, les travaux nécessaires pour rendre cet appartement habitable. Le département fait
@@ -418,8 +418,8 @@ des dispositions des alinéas 4 et 5 du présent article.
 3 L’autorisation de transformer ou de changer d’affectation stipule si les travaux imposent le départ ou non de tout ou partie des locataires. Le cas échéant, le département informe
 individuellement les locataires des dispositions des alinéas 4 et 5 du présent article.
 4 L’ouverture du chantier est subordonnée au relogement des locataires touchés par l’autorisation définitive.
-5 Lorsque le revenu des locataires est modeste, l’office du logement social assiste le propriétaire, afin que les locataires soient relogés à des conditions économiques et sociales
-satisfaisantes.
+5 Lorsque le revenu des locataires est modeste, l’office cantonal du logement et de la planification foncière (19) assiste le propriétaire, afin que les locataires soient relogés à des
+conditions économiques et sociales satisfaisantes.
 Art. 42A(2) Travaux ordonnés par le département
 En cas de défaut d’entretien mettant en péril une structure ou l’habitabilité d’un immeuble, le département, notamment sur demande d’un locataire, peut ordonner l’exécution des
 travaux nécessaires, le cas échéant les faire exécuter aux frais du propriétaire selon la procédure des travaux d’office prévus aux articles 133 et suivants et 140 et suivants de la loi sur
@@ -534,12 +534,14 @@ faveur des locataires et de l’emploi)
 15.11.2011
 03.09.2012
 15.05.2014
+01.09.2014
 
 01.01.2011
 01.01.2011
 15.11.2011
 03.09.2012
 15.05.2014
+01.09.2014
 
 Modifications :
 1. n. : (d. : 17/5-7 >> 17/6-8) 17/5
@@ -564,3 +566,4 @@ a. : 9/5b, 9/5c
 16. n.t. : rectification selon 7C/1, B 2 05 (38)
 17. n.t. : rectification selon 7C/1, B 2 05 (4)
 18. n.t. : rectification selon 7C/1, B 2 05 (4, 17/8, 29)
+19. n.t. : rectification selon 7C/1, B 2 05 (31/1, 35/1, 42/5)
