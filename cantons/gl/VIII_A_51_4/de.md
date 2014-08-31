@@ -3,23 +3,23 @@ jurisdiction: "GL"
 number: "VIII A/51/4"
 title: "Verordnung über die Gebühren des Kantonschemikers"
 lang: "de"
-version: "1997-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/51/4/versions/1212/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/51/4/versions/1543/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7378"
 format: "lexwork"
 ---
 
 VIII A/51/4
 
-Gebührentarif des Kantonschemikers
+Verordnung über die Gebühren des Kantonschemikers \*
 
-Vom 21.10.1996 (Stand 01.01.1997)
+Vom 21.10.1996 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
 gestützt auf Artikel 45 des Bundesgesetzes vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (LMG), auf Artikel 15 der Verordnung vom 1. März 1995 über die Gebühren für die Lebensmittelkontrolle (VGLek) und auf Artikel 9 der kantonalen Verordnung vom 20. Dezember 1995 zum Vollzug des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände und des Bundesgesetzes über den Verkehr mit Giften[^1],
 
-beschliesst:
+verordnet:
 
 ###### Art. 1
 
@@ -58,7 +58,7 @@ beschliesst:
 
 ###### Art. 5
 
-<sup>1</sup> Für Aufwendungen auf dem Gebiet des Vollzugs der Giftgesetzgebung gilt dieser Tarif sinngemäss.
+<sup>1</sup> Für Aufwendungen auf dem Gebiet des Vollzugs der Giftgesetzgebung gilt diese Verordnung sinngemäss. \*
 
 ###### Art. 6
 
@@ -66,7 +66,7 @@ beschliesst:
 
 ###### Art. 7
 
-<sup>1</sup> Dieser Gebührentarif tritt am 1. Januar 1997 in Kraft. Er ersetzt den Gebührentarif vom 20. August 1990 für Untersuchungen des kantonalen Lebensmittelinspektorates.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1997 in Kraft. Sie ersetzt den Gebührentarif vom 20. August 1990 für Untersuchungen des kantonalen Lebensmittelinspektorates. \*
 
 SBE VI/4 342
 
@@ -75,11 +75,17 @@ SBE VI/4 342
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.10.1996 | 01.01.1997 | Erlass | Erstfassung | SBE VI/4 342 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 7 Abs. 1 | geändert | SBE 2014 23 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.10.1996 | 01.01.1997 | Erstfassung | SBE VI/4 342 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+| Art. 5 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+| Art. 7 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
 
 [^1]: GS VIII A/51/1
