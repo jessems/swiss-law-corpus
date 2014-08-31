@@ -1,18 +1,18 @@
 ---
 jurisdiction: "GL"
 number: "VII C/11/9/1"
-title: "Vollzugsverordnung zur Verordnung über Fuss- und Wanderwege"
+title: "Verordnung über den Vollzug der Verordnung über Fuss- und Wanderwege"
 lang: "de"
-version: "2009-03-24"
-source: "https://www.lexfind.ch/tolv/38027/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/243447/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7490"
 format: "pdf"
 ---
 
 VII C/11/9/1
-Vollzugsverordnung zur Verordnung über Fuss- und
-Wanderwege
-Vom 21. März 2006 (Stand 24. März 2009)
+Verordnung über den Vollzug der Verordnung über
+Fuss- und Wanderwege *
+Vom 21. März 2006 (Stand 1. September 2014)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) und die Verordnung vom 15. Februar 2006 über Fuss- und Wanderwege (Fuss- und Wanderwegverordnung)2),
@@ -21,21 +21,19 @@ Art. 1
 
 Departement Bau und Umwelt
 
+Das Departement Bau und Umwelt ist das zuständige Departement im Sinne der Fuss- und Wanderwegverordnung.
 1
 
-Das Departement Bau und Umwelt ist das zuständige Departement im Sinne der Fuss- und Wanderwegverordnung.
 Art. 2 *
 
 Fachstelle
 
+Die Aufgabe der Fachstelle wird von der Hauptabteilung Tiefbau wahrgenommen.
 1
 
-Die Aufgabe der Fachstelle wird von der Hauptabteilung Tiefbau wahrgenommen.
 Art. 3
 
 Übertragung von Aufgaben
-
-1
 
 Folgende Aufgaben können von der Fachstelle im Rahmen der vorhandenen Budgetmittel durch Leistungsaufträge geeigneten Fachorganisationen
 übertragen werden:
@@ -44,16 +42,17 @@ Fachberatung bei der Wanderwegnetzplanung;
 b.
 Fachberatung im Zusammenhang mit Beitragsgesuchen;
 c.
-Unterstützung des Departements Bau und Umwelt bei der kantonalen
-Aufsicht über die in den Netzplänen enthaltenen Wanderwege.
+Unterstützung des Departements Bau und Umwelt bei der kantonalen Aufsicht über die in den Netzplänen enthaltenen Wanderwege.
+1
+
 Art. 4
 
 Aufhebung bisherigen Rechts
 
-1
-
 Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 25. April
 1989 über die Fuss- und Wanderwege aufgehoben.
+1
+
 Art. 5
 1
 
@@ -94,6 +93,16 @@ totalrevidiert
 
 SBE XI/2 133
 
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 25
+
 2
 
 VII C/11/9/1
@@ -108,6 +117,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 25
 
 Art. 2
 
