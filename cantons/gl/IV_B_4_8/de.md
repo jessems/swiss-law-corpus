@@ -3,23 +3,23 @@ jurisdiction: "GL"
 number: "IV B/4/8"
 title: "Verordnung über die Promotion an der Fachmittelschule"
 lang: "de"
-version: "2004-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/8/versions/854/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/8/versions/1697/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6965"
 format: "lexwork"
 ---
 
 IV B/4/8
 
-Promotionsreglement für die Fachmittelschule Glarus \*
+Verordnung über die Promotion an der Fachmittelschule \*
 
-Vom 07.05.2002 (Stand 01.08.2004)
+Vom 07.05.2002 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 8 Absatz 2 der Schulordnung der Kantonsschule,[^1]
+gestützt auf Artikel 8 Absatz 2 der Schulordnung der Kantonsschule[^1], \*
 
-erlässt folgendes Reglement:
+verordnet:
 
 # 1. Allgemeines
 
@@ -102,17 +102,11 @@ erlässt folgendes Reglement:
 
 # 4. Schlussbestimmungen
 
-###### Art. 13 Berichterstattung
-
-<sup>1</sup> Dem Kantonsschulrat ist über die Promotionsentscheide und über die Wechsel der Berufsfelder schriftlich Bericht zu erstatten.
-
-###### Art. 14 Beschwerderecht
-
-<sup>1</sup> Gegen Promotionsentscheide kann innerhalb von zehn Tagen gemäss Artikel 32 der Schulordnung beim Kantonsschulrat Beschwerde geführt werden.
+###### Art. 13–14 \* …
 
 ###### Art. 15 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt am 1. August 2002 in Kraft und ersetzt dasjenige vom 14. November 1989.
+<sup>1</sup> Diese Verordnungt tritt am 1. August 2002 in Kraft und ersetzt das Promotionsreglement für die Diplommittelschule vom 14. November 1989. \*
 
 <sup>2</sup> Die Klasse 5u (Schuljahr 2002/03) wird noch nach dem früheren Reglement promoviert.
 
@@ -128,6 +122,11 @@ SBE VIII/5 265
 | 22.06.2004 | 01.08.2004 | Art. 4 | totalrevidiert | SBE IX/2 134 |
 | 22.06.2004 | 01.08.2004 | Art. 7 Abs. 3 | geändert | SBE IX/2 134 |
 | 22.06.2004 | 01.08.2004 | Art. 11 | totalrevidiert | SBE IX/2 134 |
+| 03.07.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Art. 13 | aufgehoben | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Art. 14 | aufgehoben | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Art. 15 Abs. 1 | geändert | SBE 2014 55 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -135,9 +134,14 @@ SBE VIII/5 265
 |---|---|---|---|---|
 | Erlass | 07.05.2002 | 01.08.2002 | Erstfassung | SBE VIII/5 265 |
 | Erlasstitel | 22.06.2004 | 01.08.2004 | geändert | SBE IX/2 134 |
+| Erlasstitel | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 55 |
+| Ingress | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 55 |
 | Art. 1 | 22.06.2004 | 01.08.2004 | totalrevidiert | SBE IX/2 134 |
 | Art. 4 | 22.06.2004 | 01.08.2004 | totalrevidiert | SBE IX/2 134 |
 | Art. 7 Abs. 3 | 22.06.2004 | 01.08.2004 | geändert | SBE IX/2 134 |
 | Art. 11 | 22.06.2004 | 01.08.2004 | totalrevidiert | SBE IX/2 134 |
+| Art. 13 | 03.07.2014 | 01.09.2014 | aufgehoben | SBE 2014 55 |
+| Art. 14 | 03.07.2014 | 01.09.2014 | aufgehoben | SBE 2014 55 |
+| Art. 15 Abs. 1 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 55 |
 
 [^1]: GS IV B/4/2
