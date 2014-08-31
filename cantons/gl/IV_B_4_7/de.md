@@ -1,25 +1,25 @@
 ---
 jurisdiction: "GL"
 number: "IV B/4/7"
-title: "Reglement über die Behandlung der Schulversäumnisse an der Kantonsschule"
+title: "Verordnung über die Behandlung der Schulversäumnisse an der Kantonsschule"
 lang: "de"
-version: "2003-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/7/versions/782/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/7/versions/1568/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7396"
 format: "lexwork"
 ---
 
 IV B/4/7
 
-Reglement über die Behandlung der Schulversäumnisse an der Kantonsschule
+Verordnung über die Behandlung der Schulversäumnisse an der Kantonsschule \*
 
-Vom 06.06.2000 (Stand 01.08.2003)
+Vom 06.06.2000 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
 gestützt auf Artikel 93 Absatz 2 des Bildungsgesetzes vom 6. Mai 2001[^1], \*
 
-beschliesst:
+verordnet:
 
 # 1. Grundsätze
 
@@ -105,7 +105,7 @@ beschliesst:
 
 ###### Art. 10
 
-<sup>1</sup> Dieses Reglement tritt auf Beginn des Schuljahres 2000/2001 in Kraft.
+<sup>1</sup> Diese Verordnung tritt auf Beginn des Schuljahres 2000/2001 in Kraft. \*
 
 <sup>2</sup> Das Reglement vom 19. Mai 1998 über die Behandlung der Schulversäumnisse an der Kantonsschule wird damit aufgehoben.
 
@@ -130,12 +130,15 @@ SBE VII/5 188
 | 17.06.2003 | 01.08.2003 | Art. 7 | totalrevidiert | SBE VIII/8 478 |
 | 17.06.2003 | 01.08.2003 | Art. 8 | totalrevidiert | SBE VIII/8 478 |
 | 17.06.2003 | 01.08.2003 | Art. 9 | totalrevidiert | SBE VIII/8 478 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 24 |
+| 22.04.2014 | 01.09.2014 | Art. 10 Abs. 1 | geändert | SBE 2014 24 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.06.2000 | 01.08.2000 | Erstfassung | SBE VII/5 188 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 24 |
 | Ingress | 17.06.2003 | 01.08.2003 | geändert | SBE VIII/8 478 |
 | Art. 2 Abs. 1 | 17.06.2003 | 01.08.2003 | geändert | SBE VIII/8 478 |
 | Art. 2 Abs. 2 | 17.06.2003 | 01.08.2003 | geändert | SBE VIII/8 478 |
@@ -150,5 +153,6 @@ SBE VII/5 188
 | Art. 7 | 17.06.2003 | 01.08.2003 | totalrevidiert | SBE VIII/8 478 |
 | Art. 8 | 17.06.2003 | 01.08.2003 | totalrevidiert | SBE VIII/8 478 |
 | Art. 9 | 17.06.2003 | 01.08.2003 | totalrevidiert | SBE VIII/8 478 |
+| Art. 10 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 24 |
 
 [^1]: GS IV B/1/3
