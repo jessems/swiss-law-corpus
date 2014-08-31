@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/743"
 title: "Ordonnance du 7 novembre 2007 sur les parcs d'importance nationale (Ordonnance sur les parcs, OParcs)"
 short: "OParcs"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/743/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-743-20080101-fr-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/743/20140901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-743-20140901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les parcs d’importance nationale
 451.36
 
 (Ordonnance sur les parcs, OParcs)
-du 7 novembre 2007 (Etat le 1er janvier 2008)
+du 7 novembre 2007 (Etat le 1er septembre 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 23l et 26 de la loi fédérale du 1er juillet 1966 sur la protection de la nature
@@ -149,7 +149,9 @@ financière et de la répartition des tâches entre la Confédération et les ca
 depuis le 1er janv. 2008 (RO 2007 5823).
 RS 451.1
 
-Ordonnance sur les parcs
+451.36
+
+O sur les parcs
 
 Section 2
 
@@ -158,8 +160,6 @@ Label «Parc»
 Art. 7
 
 Conditions
-
-451.36
 
 Le label «Parc» est attribué lorsque les exigences à remplir par le parc sont respectées.
 Art. 8
@@ -289,7 +289,9 @@ et culturel.
 
 RS 946.512
 
-Ordonnance sur les parcs
+451.36
+
+O sur les parcs
 
 Section 2
 
@@ -298,8 +300,6 @@ Parc national
 Art. 16
 
 Superficie
-
-451.36
 
 1 La superficie de la zone centrale d’un parc national couvre au moins:
 
@@ -345,11 +345,8 @@ b.
 
 d’accéder avec un véhicule quel qu’il soit;
 
-c.
-
-de décoller et d’atterrir avec un aéronef quel qu’il soit, même un planeur de
-pente (Delta ou parapente);
-
+c.5 de décoller et d’atterrir avec un aéronef civil avec occupants, sauf autorisation de l’Office fédéral de l’aviation civile délivrée conformément aux art.
+19, al. 3, let. a, ou 28, al. 1, de l’ordonnance du 14 mai 2014 sur les atterrissages en campagne6.
 d.
 
 de construire des bâtiments ou des installations et de procéder à des modifications de terrain;
@@ -371,12 +368,13 @@ des champignons et de capturer des animaux.
 2 Des dérogations minimes aux prescriptions de l’al. 1 sont admises pour des raisons
 
 importantes.
-3 Le parc des constructions et installations existantes est garanti. Les constructions et
 
-installations existantes qui ne sont pas dans l’intérêt public doivent être éliminées
-lorsque l’occasion s’en présente. Il existe un intérêt public en particulier lorsque les
-constructions ou installations existantes ont été placées sous protection par l’autorité
-compétente.
+5
+6
+
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 14 mai 2014 sur les atterrissages en
+campagne, en vigueur depuis le 1er sept. 2014 (RO 2014 1339).
+RS 748.132.3
 
 5
 
@@ -384,9 +382,15 @@ compétente.
 
 Protection de la nature et du paysage
 
+3 Le parc des constructions et installations existantes est garanti. Les constructions et
+
+installations existantes qui ne sont pas dans l’intérêt public doivent être éliminées
+lorsque l’occasion s’en présente. Il existe un intérêt public en particulier lorsque les
+constructions ou installations existantes ont été placées sous protection par l’autorité
+compétente.
 4 La zone centrale est inscrite sur la carte aéronautique visée à l’art. 61, let. a, de
 
-l’ordonnance du 23 novembre 1994 sur l’infrastructure aéronautique5 avec mention
+l’ordonnance du 23 novembre 1994 sur l’infrastructure aéronautique7 avec mention
 de l’obligation de vigilance en cas de survol.
 Art. 18
 
@@ -422,7 +426,8 @@ en cas de nouvelles constructions, installations ou utilisations;
 f.
 
 limiter ou supprimer, lorsque l’occasion s’en présente, les atteintes à l’aspect
-caractéristique du paysage et des localités en raison de constructions, d’installations ou d’utilisations.
+caractéristique du paysage et des localités en raison de constructions,
+d’installations ou d’utilisations.
 
 2 Il faut favoriser l’utilisation durable des ressources naturelles dans la zone péri-
 
@@ -441,7 +446,7 @@ Superficie
 
 ce principe si:
 
-5
+7
 
 6
 
@@ -457,11 +462,11 @@ agglomération contribue à arrondir la surface d’un parc naturel régional.
 
 RS 748.131.1
 
-Ordonnance sur les parcs
+451.36
+
+O sur les parcs
 
 Art. 20
-
-451.36
 
 Préservation et valorisation de la nature et du paysage
 
@@ -486,7 +491,8 @@ en cas de nouvelles constructions, installations ou utilisations;
 d.
 
 limiter ou supprimer, lorsque l’occasion s’en présente, les atteintes à l’aspect
-caractéristique du paysage et des localités en raison de constructions, d’installations ou d’utilisations.
+caractéristique du paysage et des localités en raison de constructions,
+d’installations ou d’utilisations.
 
 Art. 21
 
@@ -566,7 +572,7 @@ b.
 
 d’accéder avec un véhicule quel qu’il soit, à l’exception des véhicules non
 motorisés sur les itinéraires signalés selon l’art. 54a de l’ordonnance du
-5 septembre 1979 sur la signalisation routière6;
+5 septembre 1979 sur la signalisation routière8;
 
 c.
 
@@ -602,7 +608,7 @@ Zone de transition
 Pour permettre des activités de découverte de la nature et pour garantir la fonction
 tampon par rapport à la zone centrale, il faut dans la zone de transition:
 
-6
+8
 
 8
 
@@ -629,7 +635,9 @@ lorsque la protection des espèces animales et végétales indigènes l’exige.
 
 RS 741.21
 
-Ordonnance sur les parcs
+451.36
+
+O sur les parcs
 
 Section 5
 
@@ -638,8 +646,6 @@ Garantie à long terme
 Art. 25
 
 Organe responsable du parc
-
-451.36
 
 1 La forme juridique, l’organisation et les ressources financières de l’organe responsa-
 
@@ -693,12 +699,12 @@ Garantie territoriale et activités ayant un effet sur l’organisation
 du territoire
 
 1 Le parc doit être inscrit au plan directeur approuvé conformément à l’art. 11, al. 1,
-de la loi du 22 juin 1979 sur l’aménagement du territoire7.
+de la loi du 22 juin 1979 sur l’aménagement du territoire9.
 2 Les autorités chargées de l’aménagement du territoire conformément à la loi sur
 
 l’aménagement du territoire doivent:
 
-7
+9
 
 a.
 
@@ -754,7 +760,7 @@ politique régionale, les infrastructures, la défense nationale, le sport, la p
 patrimoine culturel et des monuments historiques, ainsi qu’avec les cantons.
 4 Il veille à la protection du label «Parc» et du label «Produit» conformément à la loi
 
-du 28 août 1992 sur la protection des marques8, au contrôle de leur utilisation et à
+du 28 août 1992 sur la protection des marques10, au contrôle de leur utilisation et à
 leur promotion.
 5 Il édicte, après avoir pris l’avis des cantons, des directives sur les conditions
 
@@ -774,7 +780,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er décembre 2007.
 
-8
+10
 
 10
 

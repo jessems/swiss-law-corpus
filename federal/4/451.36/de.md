@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/743"
 title: "Verordnung vom 7. November 2007 über die Pärke von nationaler Bedeutung (Pärkeverordnung, PäV)"
 short: "PäV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/743/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-743-20080101-de-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/743/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-743-20140901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 451.36
 
 (Pärkeverordnung, PäV)
-vom 7. November 2007 (Stand am 1. Januar 2008)
+vom 7. November 2007 (Stand am 1. September 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 23l und 26 des Bundesgesetzes vom 1. Juli 19661
@@ -317,10 +317,11 @@ b.
 
 das Befahren mit Fahrzeugen jeglicher Art;
 
-c.
+c.5
 
-das Starten und das Landen mit Luftfahrzeugen aller Art einschliesslich
-Hängegleitern wie Deltas und Gleitschirmen;
+das Abfliegen und Landen mit zivilen, bemannten Luftfahrzeugen, es sei
+denn, es liege eine Bewilligung nach Artikel 19 Absatz 3 Buchstabe a oder
+28 Absatz 1 der Aussenlandeverordnung vom 14. Mai 20146 vor;
 
 d.
 
@@ -346,9 +347,12 @@ fügig sind und wichtige Gründe dafür bestehen.
 3 Der Bestand bestehender Bauten und Anlagen ist gewährleistet. Liegt eine beste-
 
 hende Baute oder Anlage nicht im öffentlichen Interesse, so ist sie bei sich bietender
-Gelegenheit zu beseitigen. Ein öffentliches Interesse liegt insbesondere vor, wenn
-die bestehende Baute oder Anlage von der zuständigen Behörde unter Schutz gestellt
-worden ist.
+5
+6
+
+Fassung gemäss Anhang Ziff. 1 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft
+seit 1. Sept. 2014 (AS 2014 1339).
+SR 748.132.3
 
 5
 
@@ -356,9 +360,12 @@ worden ist.
 
 Natur- und Heimatschutz
 
+Gelegenheit zu beseitigen. Ein öffentliches Interesse liegt insbesondere vor, wenn
+die bestehende Baute oder Anlage von der zuständigen Behörde unter Schutz gestellt
+worden ist.
 4 Die Kernzone wird in der Luftfahrtkarte nach Artikel 61 Buchstabe a der Verord-
 
-nung vom 23. November 19945 über die Infrastruktur der Luftfahrt eingetragen,
+nung vom 23. November 19947 über die Infrastruktur der Luftfahrt eingetragen,
 versehen mit einem Hinweis auf die beim Überflug erforderliche Rücksichtnahme.
 Art. 18
 
@@ -407,7 +414,7 @@ Flächen
 
 werden, wenn:
 
-5
+7
 
 6
 
@@ -517,7 +524,7 @@ b.
 
 das Befahren mit Fahrzeugen jeglicher Art ausgenommen mit Fahrzeugen
 ohne Motor auf Routen, die nach Artikel 54a der Signalisationsverordnung
-vom 5. September 19796 signalisiert sind;
+vom 5. September 19798 signalisiert sind;
 
 c.
 
@@ -552,7 +559,7 @@ Art. 24
 Zur Ermöglichung von Naturerlebnissen und zur Gewährleistung der Pufferfunktion
 zugunsten der Kernzone sind in der Übergangszone:
 
-6
+8
 
 8
 
@@ -641,13 +648,13 @@ Räumliche Sicherung und Abstimmung raumwirksamer Tätigkeiten
 
 1 Der Park muss im gemäss Artikel 11 Absatz 1 des Raumplanungsgesetzes vom
 
-22. Juni 19797 genehmigten Richtplan bezeichnet sein.
+22. Juni 19799 genehmigten Richtplan bezeichnet sein.
 2 Die
 
 nach dem Raumplanungsgesetz vom 22. Juni 1979 mit Planungsaufgaben
 betrauten Behörden müssen:
 
-7
+9
 
 a.
 
@@ -690,7 +697,7 @@ schaft, Raumentwicklung, Regionalpolitik, Infrastrukturanlagen, Landesverteidigu
 den Kantonen eng zusammen.
 4 Es sorgt für den markenrechtlichen Schutz der Park- und Produktelabel im Sinne
 
-des Markenschutzgesetzes vom 28. August 19928, für die Kontrolle von deren Verwendung sowie für deren Bekanntmachung.
+des Markenschutzgesetzes vom 28. August 199210, für die Kontrolle von deren Verwendung sowie für deren Bekanntmachung.
 5 Es erlässt nach Anhörung der Kantone Richtlinien zur Verleihung und Verwen-
 
 dung der Park- und Produktelabel sowie zur Gewährung von globalen Finanzhilfen.
@@ -710,7 +717,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Dezember 2007 in Kraft.
 
-8
+10
 
 10
 

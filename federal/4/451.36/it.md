@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/743"
 title: "Ordinanza del 7 novembre 2007 sui parchi d'importanza nazionale (Ordinanza sui parchi, OPar)"
 short: "OPar"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/743/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-743-20080101-it-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/743/20140901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-743-20140901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui parchi d’importanza nazionale
 451.36
 
 (Ordinanza sui parchi, OPar)
-del 7 novembre 2007 (Stato 1° gennaio 2008)
+del 7 novembre 2007 (Stato 1° settembre 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 23l e 26 della legge federale del 1º luglio 19661 sulla protezione
@@ -339,10 +339,11 @@ b.
 
 accedere con veicoli di qualsiasi tipo;
 
-c.
+c.5 il decollo e l’atterraggio di aeromobili civili con occupanti, salvo se vi è
+un’autorizzazione secondo l’articolo 19 capoverso 3 lettera a o 28 capoverso 1 dell’ordinanza del 14 maggio 20146 sugli atterraggi esterni;
 
-decollare e atterrare con aeromobili di tutti i tipi, inclusi gli alianti da pendio
-quali deltaplani e parapendii;
+5
+6
 
 d.
 
@@ -351,6 +352,16 @@ realizzare costruzioni e impianti e procedere a modifiche della configurazione d
 e.
 
 utilizzare il terreno a scopi agricoli e forestali, ad eccezione dei pascoli tradizionali su superfici chiaramente delimitate;
+
+Nuovo testo giusta il n. 1 dell’all all’O del 14 mag. 2014 sugli atterraggi esterni,
+in vigore dal 1° set. 2014 (RU 2014 1339).
+RS 748.132.3
+
+5
+
+451.36
+
+Protezione della natura e del paesaggio
 
 f.
 
@@ -364,12 +375,6 @@ raccogliere pietre, minerali, fossili, piante e funghi e catturare animali.
 2 Sono consentite deroghe alle prescrizioni di cui al capoverso 1 qualora siano di
 
 lieve entità e giustificate da motivi importanti.
-5
-
-451.36
-
-Protezione della natura e del paesaggio
-
 3 L’effettivo esistente delle costruzioni e degli impianti è garantito. Qualora una
 
 costruzione o un impianto esistente non sia di pubblico interesse, va rimosso quando
@@ -377,7 +382,7 @@ se ne presenta l’occasione. Le costruzioni e gli impianti esistenti sono di pu
 interesse in particolare quando sono stati messi sotto tutela dall’autorità competente.
 4 La zona centrale è inserita nella carta aeronautica secondo l’articolo 61 lettera a
 
-dell’ordinanza del 23 novembre 19945 sull’infrastruttura aeronautica con un richiamo alla necessaria attenzione in caso di sorvolo.
+dell’ordinanza del 23 novembre 19947 sull’infrastruttura aeronautica con un richiamo alla necessaria attenzione in caso di sorvolo.
 Art. 18
 
 Zona periferica
@@ -424,27 +429,25 @@ Superficie
 2 Comprende interi territori comunali. Deroghe a questo principio possono essere
 
 previste quando:
+a.
 
-5
+7
 
 6
 
-a.
-
 un territorio più vasto, delimitato naturalmente, viene incluso per intero nella
 superficie di un parco naturale regionale;
+RS 748.131.1
+
+451.36
+
+O sui parchi
 
 b.
 
 la parte rurale di un vasto Comune a carattere urbano che fa parte di un
 agglomerato contribuisce a completare la superficie di un parco naturale
 regionale.
-
-RS 748.131.1
-
-451.36
-
-O sui parchi
 
 Art. 20
 
@@ -517,16 +520,15 @@ b.
 
 sia garantito il libero sviluppo della natura.
 
-3 La zona di transizione circonda, per quanto possibile, tutta la zona centrale e pre-
-
-senta una superficie proporzionalmente adeguata a quella della zona centrale.
-
 7
 
 451.36
 
 Protezione della natura e del paesaggio
 
+3 La zona di transizione circonda, per quanto possibile, tutta la zona centrale e pre-
+
+senta una superficie proporzionalmente adeguata a quella della zona centrale.
 4 Un parco naturale periurbano è situato in un raggio di al massimo 20 chilometri dal
 
 centro di un agglomerato urbano e a un’altitudine simile dal punto di vista topografico.
@@ -546,7 +548,7 @@ al guinzaglio;
 
 b.
 
-accedere con veicoli di qualsiasi tipo, ad eccezione dei veicoli non motorizzati su percorsi segnalati secondo l’articolo 54a dell’ordinanza del 5 settembre 19796 sulla segnaletica stradale;
+accedere con veicoli di qualsiasi tipo, ad eccezione dei veicoli non motorizzati su percorsi segnalati secondo l’articolo 54a dell’ordinanza del 5 settembre 19798 sulla segnaletica stradale;
 
 c.
 
@@ -580,7 +582,7 @@ Zona di transizione
 Al fine di rendere possibili le esperienze nella natura e di garantire la funzione di
 cuscinetto a favore della zona centrale, nella zona di transizione:
 
-6
+8
 
 8
 
@@ -593,16 +595,16 @@ b.
 non è ammesso né utilizzare il terreno a scopi agricoli e forestali né realizzare costruzioni e impianti nuovi che pregiudichino lo sviluppo di spazi
 vitali incontaminati delle specie animali e vegetali indigene;
 
+c.
+
+occorre valorizzare e collegare tra loro gli spazi vitali degni di protezione di
+specie animali e vegetali indigene;
+
 RS 741.21
 
 451.36
 
 O sui parchi
-
-c.
-
-occorre valorizzare e collegare tra loro gli spazi vitali degni di protezione di
-specie animali e vegetali indigene;
 
 d.
 
@@ -671,8 +673,11 @@ territoriale
 
 1 Il parco deve essere indicato nel piano direttore approvato secondo l’articolo 11
 
-capoverso 1 della legge del 22 giugno 19797 sulla pianificazione del territorio.
-7
+capoverso 1 della legge del 22 giugno 19799 sulla pianificazione del territorio.
+2 Le autorità incaricate di compiti pianificatori secondo la legge sulla pianificazione
+
+del territorio devono:
+9
 
 RS 700
 
@@ -682,9 +687,6 @@ RS 700
 
 Protezione della natura e del paesaggio
 
-2 Le autorità incaricate di compiti pianificatori secondo la legge sulla pianificazione
-
-del territorio devono:
 a.
 
 adattare i piani di utilizzazione secondo la legge del 22 giugno 1979 sulla
@@ -725,14 +727,14 @@ protezione del paesaggio e della conservazione dei monumenti storici nonché con
 Cantoni.
 4 Nell’ambito del diritto dei marchi, assicura la protezione dei marchi Parco e Pro-
 
-dotto ai sensi della legge del 28 agosto 19928 sulla protezione dei marchi, il controllo del loro impiego e la loro divulgazione.
+dotto ai sensi della legge del 28 agosto 199210 sulla protezione dei marchi, il controllo del loro impiego e la loro divulgazione.
 5 Previa consultazione dei Cantoni, emana direttive per il conferimento e l’impiego
 
 dei marchi Parco e Prodotto nonché per la concessione di aiuti finanziari globali.
 Emana le direttive per il conferimento e l’impiego del marchio Prodotto d’intesa con
 l’Ufficio federale dell’agricoltura e con la Segreteria di Stato dell’economia.
 
-8
+10
 
 10
 
