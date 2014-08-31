@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I D/22/5"
 title: "Instruktion über die Durchführung des Verhältniswahlverfahrens (Proporz) bei der Wahl des Landrates"
 lang: "de"
-version: "1998-05-11"
-source: "https://www.lexfind.ch/tolv/36233/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/36234/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7237"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ I D/22/5
 Instruktion über die Durchführung des
 Verhältniswahlverfahrens (Proporz) bei der Wahl des
 Landrates
-Vom 1. Mai 1990 (Stand 11. Mai 1998)
+Vom 1. Mai 1990 (Stand 1. September 2014)
 
 Der Regierungsrat,
 gestützt auf das Abstimmungsgesetz vom 7. Mai 19891),
@@ -32,14 +32,10 @@ Merkblatt (rote Karte) für die Bereinigung der Wahlzettel;
 c.
 Merkblatt (weisse Karte) mit der Zusammenfassung der Tätigkeit des
 Wahlbüros;
-d.
-Formular I, Wahlzettel-Rapport;
-e.
-Formular II, Zusammenstellbogen;
-f.
-Formular III, Zählbogen;
-g.
-Formular IV, Wahlprotokoll;
+d. * ……
+e. * ……
+f. * ……
+g. * ……
 h.
 die Instruktion über die Durchführung des Verhältniswahlverfahrens
 (Proporz) bei der Wahl des Landrates.
@@ -78,29 +74,14 @@ SBE VI/3 290
 I D/22/5
 Art. 3
 
-Vorbereitung der Formulare I, II, III, und IV
+Vorbereitung der Formulare *
 
 1
 
-Vor dem Wahltag sind auf allen Formularen der Name des Wahlkreises und
-das Datum des Wahltages einzusetzen.
+Die für die elektronische Auswertung verwendeten Formulare sind nach
+den Weisungen der Staatskanzlei vorzubereiten. *
 2
-Die Formulare I–IV sind im Weitern wie folgt vorzubereiten:
-a.
-Für jede an der Wahl beteiligte Partei ist ein Exemplar des Formulars II
-(Zusammenstellbogen) vorzubereiten. Es sind am Kopf des Formulars
-die Ordnungsnummer («Listen Nr. ........») und die Bezeichnung der Liste (Name der Partei) einzutragen und in der Tabelle nebeneinander die
-Namen der betreffenden Kandidaten aufzuführen.
-b.
-Auf dem Formular III (Zählbogen) sind untereinander die Wahlvorschlä ge (Listen) aller beteiligten Parteien mit Ordnungsnummer, Listenbezeichnung und den Namen der Kandidaten einzutragen. Zwischen jeder Liste ist eine Zeile für die Zusatzstimmen offen zu lassen. Am Fusse jedes Zählbogens ist eine besondere Zeile für die leeren Stimmen
-vorzusehen.
-c.
-Es sind genügend Zählbogen vorzubereiten, damit die zu erwartenden
-veränderten Wahlzettel verarbeitet werden können (ein Zählbogen
-reicht für 50 Wahlzettel).
-d.
-Auf dem Formular IV (Wahlprotokoll) ist zum Voraus auf Seite 1 die
-Zahl der Wahlberechtigten einzusetzen.
+…… *
 Art. 4 *
 
 Stimmabgabe, Kontrollstempel
@@ -116,11 +97,12 @@ Zahl der abgegebenen Stimmrechtsausweise
 
 1
 
-Nach Schliessung der Urnen ist die Zahl der abgegebenen Stimmrechtsausweise festzustellen.
+Nach Schliessung der Urnen ist die Zahl der abgegebenen Stimmrechts ausweise festzustellen.
 Art. 6
-1
 
 Sortieren und Ausscheiden der Wahlzettel
+
+1
 
 Nach Öffnung der Wahlurnen sind die Wahlzettel in
 1.
@@ -135,14 +117,9 @@ sind zum vornherein auszuscheiden.
 3
 Auf den ungültig erklärten Stimm- und Wahlzetteln ist der Ungültigkeitsgrund zu vermerken und von einem Mitglied des Wahlbüros zu unterzeich nen.
 4
-Die Zahlen der ungültigen, der völlig leeren und der gültigen Wahlzettel
-sind in Formular I einzutragen.
-2
-
-I D/22/5
+Es sind die Zahlen der ungültigen, der völlig leeren und der gültigen Wahlzettel zu ermitteln und in das dafür vorgesehene Formular zur elektronischen Auswertung einzutragen. *
 5
-
-Die ungültigen und völlig leeren Wahlzettel sind damit verarbeitet und können weggelegt werden.
+Die ungültigen und völlig leeren Wahlzettel sind damit verarbeitet und werden weggelegt. *
 Art. 7
 
 Sortieren der gültigen Wahlzettel
@@ -155,21 +132,23 @@ unveränderte und
 2.
 veränderte zu trennen.
 Art. 8
+1
 
 Unveränderte Wahlzettel
 
-1
-
-Als unveränderte Wahlzettel gelten jene Wahlzettel, die eine Listenbezeichnung (auch wenn diese gestrichen ist) oder die betreffende Ordnungsnummer tragen und die ganz (gedruckt oder handschriftlich) dem betreffenden
+Als unveränderte Wahlzettel gelten jene Wahlzettel, die eine Listenbezeich nung (auch wenn diese gestrichen ist) oder die betreffende Ordnungsnummer tragen und die ganz (gedruckt oder handschriftlich) dem betreffenden
 offiziellen Wahlvorschlag entsprechend ausgefüllt, also weder ergänzt noch
 abgeändert worden sind.
+
 2
+
+I D/22/5
+2
+
 Die unveränderten Wahlzettel werden nach Listenbezeichnungen (Parteien)
-sortiert und gezählt. Die ermittelten Zahlen sind in Formular I einzutragen
-und schliesslich auf das Formular II zu übertragen.
+sortiert und gezählt. *
 3
-Nach Eintragung der Zahlen für die unveränderten Wahlzettel in Formular I
-sind auch sie wegzulegen.
+Nach Eintragung der ermittelten Zahlen in die dafür vorgesehenen Formulare zur elektronischen Auswertung sind auch die unveränderten Wahlzettel wegzulegen. *
 Art. 9
 
 Veränderte Wahlzettel
@@ -197,27 +176,25 @@ zu markieren.
 c.
 Trägt ein Wahlzettel keine Listenbezeichnung und keine Ordnungsnummer, so sind leere Zeilen (gestrichen oder unbenützt) als leere
 Stimmen zu zählen. Zeilen, die als «leere Stimmen» gelten, sind mit einem roten «L» zu markieren.
-3
-
-I D/22/5
 d.
-
-e.
-f.
-
 Zu streichen ist auf dem Wahlzettel jeder Kandidatenname, der zum
 dritten Male oder noch häufiger aufgeführt ist. Ferner sind unleserlich
 geschriebene Namen, nicht eindeutig bezeichnete Kandidaten, mit
 Wiederholungszeichen kumulierte Namen und Namen von Personen
 zu streichen, die in dem betreffenden Wahlkreis nicht offizielle Kandidaten sind.
+e.
 Enthält ein Wahlzettel mehr Namen, als Mandate zu vergeben sind, so
 sind die überzähligen Namen vom Wahlbüro zu streichen, und zwar
 immer von unten nach oben und von rechts nach links.
+f.
 Streichungen und Markierungen, die das Wahlbüro vornimmt, sollen
 als solche erkennbar sein und sind mit rotem Farbstift auszuführen;
 das Büromitglied, das eine Streichung oder Markierung vornimmt, hat
 auf dem Wahlzettel sein Visum anzubringen.
 
+3
+
+I D/22/5
 Art. 10
 
 Nummerieren der veränderten Wahlzettel
@@ -227,131 +204,60 @@ Nummerieren der veränderten Wahlzettel
 Nachdem die veränderten Wahlzettel bereinigt sind, sind sie in Serien von
 50 Zetteln von 1 bis 50 zu nummerieren.
 Art. 11
-1
 
-Auswerten der veränderten Wahlzettel
-
-Die bereinigten und nummerierten veränderten Wahlzettel werden nach
-Kandidaten-, Zusatz- und leeren Stimmen ausgewertet und im Zählbogen
-(Formular III) wie folgt protokolliert:
-a.
-Die jedem einzelnen Kandidaten zukommende Stimme bzw. die ihm
-allenfalls zukommenden beiden Stimmen (Kandidatenstimmen) sind in
-jene Kolonne des Zählbogens einzutragen, deren Zahl der Wahlzettel
-trägt; für jeden einmal aufgeführten Namen ist in die entsprechende
-Kolonne die Zahl 1, für jeden doppelt aufgeführten (kumulierten) Namen die Zahl 2 einzusetzen.
-b.
-Zusatzstimmen (siehe Ziffer 9b) sind am Fusse derjenigen Liste, deren
-Listenbezeichnung der Wahlzettel trägt, in die entsprechende Kolonne
-des Zählbogens einzutragen.
-c.
-Die leeren Stimmen (siehe Ziffer 9c) sind am Fusse des Zählbogens
-auf der dafür vorgesehenen Zeile einzutragen.
-d.
-Nach Abschluss der Zählarbeit sind die veränderten Wahlzettel in der
-Ordnung der Nummerierung serienweise zu verpacken und wegzulegen. Jedes Paket soll die Nummer des Zählbogens tragen, auf welchem die betreffenden Wahlzettel protokolliert sind.
-e.
-Auf dem Zählbogen muss die Addition jeder Kolonne (senkrecht)
-zusammen so viele Kandidaten-, Zusatz- und leere Stimmen ergeben,
-als Landräte zu wählen sind. (Hat also beispielsweise ein Wahlkreis
-zehn Vertreter in den Landrat zu wählen, so muss die Addition in jeder
-Kolonne die Zahl 10 ergeben.)
-
-4
-
-I D/22/5
-f.
-
-Die Addition jeder Zeile des Zählbogens (waagrecht) ergibt für die darauf ausgewerteten Wahlzettel die Zahl der Stimmen für jeden einzelnen Kandidaten, die Zahl der Zusatzstimmen für jede Liste und die
-Zahl der leeren Stimmen für den ganzen Zählbogen. (Probe: Die Addition der Kandidaten-, der Zusatz- und der leeren Stimmen ergibt je
-Zählbogen eine Zahl, die dem Produkt aus Zahl der Mandate mal Zahl
-der ausgewerteten Wahlzettel entspricht.)
-
-Art. 12
-
-Ermittlung der Parteistimmenzahlen
+Auswertung der Wahlzettel *
 
 1
 
-Die Zahl der Kandidaten- und Zusatzstimmen für jede Liste und die Gesamtzahl der leeren Stimmen wird nach Übertragung der Ergebnisse der
-einzelnen Zählbogen auf das Formular II (Zusammenstellbogen), auf dem
-bereits die Kandidatenstimmen der unveränderten Wahlzettel (siehe Ziffer 8)
-vorgetragen sind, ermittelt.
-2
-Aus der Summe der Kandidaten- und der Zusatzstimmen ergibt sich für
-jede Liste die Parteistimmenzahl.
-Art. 13
+Die elektronische Auswertung der Wahlzettel erfolgt nach den Weisungen
+der Staatskanzlei. *
+a. * ……
+b. * ……
+c. * ……
+d. * ……
+e. * ……
+f. * ……
+Art. 12 *
 
-Ermittlung der Zahl der gültigen Parteistimmen aller Listen (Gesamtstimmenzahl)
+……
 
-1
+Art. 13 *
 
-Die mit Hilfe der Formulare I, II und III ermittelten Ergebnisse sind schliesslich auf das eigentliche Wahlprotokoll (Formular IV) zu übertragen. Die Summe aller Parteistimmenzahlen ergibt die Gesamtstimmenzahl. (Die Summe
-der Gesamtstimmenzahl und der Gesamtzahl der leeren Stimmen, geteilt
-durch die Zahl der zu wählenden Landräte, entspricht der Zahl der gültigen
-Wahlzettel.)
-Art. 14
+……
 
-Ermittlung der Verteilungszahl
+Art. 14 *
 
-1
+……
 
-Die Gesamtstimmenzahl wird durch die um 1 vergrösserte Zahl der im
-Wahlkreis zu vergebenden Mandate geteilt. Die nächstgrössere ganze Zahl,
-die auf den so erhaltenen Quotienten folgt, ist die Verteilungszahl (zum Beispiel drei zu wählende Landräte, Gesamtstimmenzahl von 1770:4 (3+1) =
-442,5 [Quotient], Verteilungszahl = 443; oder Gesamtstimmenzahl von
-1768:4 = 442 [Quotient], Verteilungszahl = 443).
-Art. 15
+Art. 15 *
 
-Erste Verteilung der Sitze
+……
 
-1
-
-Jeder Liste werden so viele Sitze zugeteilt, als die Verteilungszahl in ihrer
-Stimmenzahl enthalten ist.
 Art. 16 *
 
-Zweite und folgende Verteilung der Sitze
+……
 
-1
+Art. 17 *
 
-Die Verteilung der verbleibenden Sitze richtet sich nach Artikel 39a des Abstimmungsgesetzes.
+……
 
-5
+Art. 18 *
 
-I D/22/5
-Art. 17
+……
 
-Sitzverteilung bei Listenverbindung
-
-1
-
-Bei Listenverbindung wird jede Listengruppe zunächst als eine einzige Liste behandelt. Es wird also zuerst berechnet, wie viele Sitze der ganzen Listengruppe zukommen. Nachher wird die Verteilung der Sitze innerhalb der
-verbundenen Listen nach dem gleichen Verfahren vorgenommen, wie es in
-den Ziffern 15 und 16 beschrieben ist.
-Art. 18
-
-Ermittlung der Gewählten
-
-1
-
-Den zugefallenen Sitzen entsprechend sind jene Kandidaten jeder Liste
-gewählt, die am meisten Stimmen erhalten haben. Bei Stimmengleichheit
-entscheidet die Reihenfolge auf der Liste.
-2
-Die gewählten und die nicht gewählten Kandidaten jeder Liste sind mit
-Name, Vorname, Geburtsjahr und Wohnort in der Reihenfolge der Stimmenzahl aufzuführen.
 Art. 19
 
 Deponieren und Archivieren des Wahlprotokolls
 
 1
 
-Das Wahlprotokoll (Formular IV) ist im Doppel auszufertigen und vorschriftsgemäss zu unterzeichnen.
+Das Wahlprotokoll ist im Doppel auszufertigen und vorschriftsgemäss zu
+unterzeichnen. *
 2
 Ein Exemplar des Protokolls ist im Gemeindearchiv aufzubewahren. Das
-zweite Exemplar ist zusammen mit den Hilfsformularen (Formulare I, II und
-III) und den Wahlzetteln, einschliesslich der ungestempelten, leeren und ungültigen, anderntags der Staatskanzlei zuzustellen.
+zweite Exemplar ist zusammen mit den Hilfsformularen und den Wahlzetteln,
+einschliesslich der ungestempelten, leeren und ungültigen, anderntags der
+Staatskanzlei zuzustellen. *
 Art. 20
 1
 
@@ -360,7 +266,7 @@ Inkrafttreten
 Diese Instruktion tritt sofort in Kraft und ersetzt die Instruktion vom
 30. April 1985.
 
-6
+4
 
 I D/22/5
 
@@ -395,7 +301,287 @@ totalrevidiert
 
 SBE VII/1 49
 
-7
+22.04.2014
+
+01.09.2014
+
+Art. 1 Abs. 1, d.
+
+aufgehoben
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 1 Abs. 1, e.
+
+aufgehoben
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 1 Abs. 1, f.
+
+aufgehoben
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 1 Abs. 1, g.
+
+aufgehoben
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 3
+
+Sachüberschrift geänd.
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 3 Abs. 1
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 3 Abs. 2
+
+aufgehoben
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 6 Abs. 4
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 6 Abs. 5
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 8 Abs. 2
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 8 Abs. 3
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 11
+
+Sachüberschrift geänd.
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 11 Abs. 1
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 11 Abs. 1, a.
+
+aufgehoben
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 11 Abs. 1, b.
+
+aufgehoben
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 11 Abs. 1, c.
+
+aufgehoben
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 11 Abs. 1, d.
+
+aufgehoben
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 11 Abs. 1, e.
+
+aufgehoben
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 11 Abs. 1, f.
+
+aufgehoben
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 12
+
+aufgehoben
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 13
+
+aufgehoben
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 14
+
+aufgehoben
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 15
+
+aufgehoben
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 16
+
+aufgehoben
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 17
+
+aufgehoben
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 18
+
+aufgehoben
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 19 Abs. 1
+
+geändert
+
+SBE 2014 22
+
+22.04.2014
+
+01.09.2014
+
+Art. 19 Abs. 2
+
+geändert
+
+SBE 2014 22
+
+5
 
 I D/22/5
 
@@ -410,6 +596,76 @@ Inkrafttreten
 
 SBE Fundstelle
 
+Art. 1 Abs. 1, d.
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 22
+
+Art. 1 Abs. 1, e.
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 22
+
+Art. 1 Abs. 1, f.
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 22
+
+Art. 1 Abs. 1, g.
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 22
+
+Art. 3
+
+22.04.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 22
+
+Art. 3 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+Art. 3 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 22
+
 Art. 4
 
 11.05.1998
@@ -419,6 +675,166 @@ Art. 4
 totalrevidiert
 
 SBE VII/1 49
+
+Art. 6 Abs. 4
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+Art. 6 Abs. 5
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+Art. 8 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+Art. 8 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+Art. 11
+
+22.04.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 22
+
+Art. 11 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+Art. 11 Abs. 1, a.
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 22
+
+Art. 11 Abs. 1, b.
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 22
+
+Art. 11 Abs. 1, c.
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 22
+
+Art. 11 Abs. 1, d.
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 22
+
+Art. 11 Abs. 1, e.
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 22
+
+Art. 11 Abs. 1, f.
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 22
+
+Art. 12
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 22
+
+Art. 13
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 22
+
+Art. 14
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 22
+
+Art. 15
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 22
 
 Art. 16
 
@@ -430,4 +846,54 @@ totalrevidiert
 
 SBE VII/1 49
 
-8
+Art. 16
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 22
+
+Art. 17
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 22
+
+Art. 18
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 22
+
+Art. 19 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+Art. 19 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
+
+6
