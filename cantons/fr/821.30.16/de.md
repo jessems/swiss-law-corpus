@@ -1,50 +1,194 @@
 ---
 jurisdiction: "FR"
 number: "821.30.16"
-title: "Beschluss über die Gebühren des Kantonalen Laboratoriums"
+title: "Verordnung über den Tarif der Kosten des Amts für Lebensmittelsicherheit und Veterinärwesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/22634/de"
+version: "2014-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.30.16/versions/7438/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5162"
-format: "pdf"
+format: "lexwork"
 ---
 
 821.30.16
-Beschluss
-vom 28. November 1995
 
-über die Gebühren des Amts für Lebensmittelsicherheit
-und Veterinärwesen / Kantonschemikerin oder
-Kantonschemiker
+Verordnung über den Tarif der Kosten des Amts für Lebensmittelsicherheit und Veterinärwesen
+
+(KLSVWV)
+
+vom 19.08.2014 (Fassung in Kraft getreten am 01.09.2014)
+
 Der Staatsrat des Kantons Freiburg
-gestützt auf den Artikel 45 Abs. 2 Bst. c und d des Bundesgesetzes vom
-9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände;
-gestützt auf den Artikel 15 der Verordnung des Bundes vom 1. März 1995
-über die Gebühren für die Lebensmittelkontrolle;
-gestützt auf den Artikel 2 Abs. 4 des Ausführungsgesetzes vom 9. Mai
-1995 zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände;
-gestützt auf den Artikel 23 des Gesetzes vom 30. November 1979 über das
-Trinkwasser;
-auf Antrag der Gesundheits- und Sozialfürsorgedirektion,
+
+gestützt auf die eidgenössische und kantonale Gesetzgebung im Bereich Lebensmittelsicherheit und Veterinärwesen;
+
+gestützt auf das Gesetz vom 23. Mai 1991 über die Verwaltungsrechtspflege;
+
+in Erwägung:
+
+Die Tätigkeit des Amts für Lebensmittelsicherheit und Veterinärwesen (LSVW) basiert auf zahlreichen Gesetzen und Verordnungen, in denen die Erhebung der Kosten zulasten der betroffenen Personen, Gemeinden oder Unternehmen vorgeschrieben wird. In bestimmten Fällen werden die Tarife im Bundesrecht festgelegt. Dieser Tarif legt die Kosten für alle vom LSVW erbrachten Leistungen fest.
+
+Auf Antrag der Direktion der Institutionen und der Land- und Forstwirtschaft,
 
 beschliesst:
-Art. 1
-Die Gebühren des Amts für Lebensmittelsicherheit und Veterinärwesen /
-Kantonschemikerin oder Kantonschemiker werden nach dem Gebührentarif
-für die amtliche Lebensmittelkontrolle, herausgegeben vom Verband der
-Kantonschemiker der Schweiz, berechnet (Punktesystem nach
-Zeitaufwand).
-Art. 2
-Die übrigen Verwaltungsgebühren richten sich nach dem geltenden
-Gebührentarif.
-Art. 3
-1 Dieser Beschluss tritt am 1. Januar 1996 in Kraft.
-2 Er wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
 
-aufgenommen und im Sonderdruck herausgegeben.
+###### Art. 1 Gegenstand
 
-1
+<sup>1</sup> Diese Verordnung legt die Gebühren und Auslagen fest, die das Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW) namentlich für Entscheide sowie für folgende Leistungen in Rechnung stellt:
 
-821.30.16
+- a) Stellungnahmen;
+- b) Gutachten;
+- c) Probenahmen;
+- d) Analysen;
+- e) technische Massnahmen;
+- f) Inspektionen und Kontrollen;
+- g) schriftliche Auskünfte und vergleichbare Dokumente, die kein hängiges Verfahren betreffen;
+- h) Kanzleiarbeiten.
 
-2
+###### Art. 2 Ausnahmen
+
+<sup>1</sup> Diese Verordnung gilt nicht für Bereiche, die in der Spezialgesetzgebung, insbesondere über die Gebühren und Auslagen für die Schlachttier- und Fleischuntersuchungen, geregelt werden.
+
+<sup>2</sup> Die Bestimmungen zu Kosten und Gebühren nach dem Gesetz über die Verwaltungsrechtspflege, der Gesetzgebung über die Information und den Zugang zu amtlichen Dokumenten und der Gesetzgebung über die Archivierung bleiben vorbehalten.
+
+###### Art. 3 Gebühren – Grundsatz
+
+<sup>1</sup> Die für die Leistungen des LSVW erhobenen Gebühren umfassen:
+
+- a) die Personalkosten;
+- b) die Analyse- und Inspektionskosten;
+- c) die Kanzleigebühren.
+
+<sup>2</sup> Die Gebühren werden gemäss dem Kostendeckungs- und dem Äquivalenzprinzip sowie gegebenenfalls im Tarifrahmen gemäss Bundesrecht festgelegt.
+
+###### Art. 4 Gebühren – Personalkosten
+
+<sup>1</sup> Für das Personal werden berechnet (pro Stunde):
+
+- a) Kantonstierarzt/-ärztin, Kantonschemiker/in und ihr/e Stellvertreter/in:
+- b) Sektions-, Sektor- oder Laborchef/in:
+- c) amtliche Tierärztin/amtlicher Tierarzt, Chemiker/in, Inspektor/in, Kontrolleur/in, amtliche Fachexpertin/amtlicher Fachexperte:
+- d) technische Sachbearbeiterin/technischer Sachbearbeiter, Fachlaborant/in, amtliche Fachassistentin/ amtlicher Fachassistent:
+- e) Verwaltungssachbearbeiter/in und Sekretär/in:
+
+<sup>2</sup> Sie werden auf der Grundlage der tatsächlich aufgewendeten Zeit, auf die halbe Stunde aufgerundet, berechnet.
+
+###### Art. 5 Gebühren – Analyse- und Inspektionskosten
+
+<sup>1</sup> Die Analyse- und Inspektionskosten werden grundsätzlich nach dem Gebührentarif für die amtliche Lebensmittelkontrolle des Verbandes der Kantonschemiker der Schweiz (VKCS) festgelegt.
+
+<sup>2</sup> Die Gebühr in Franken berechnet sich durch Multiplikation der Gesamtzahl der Aufwandpunkte pro Grundoperation mit dem Kostenfaktor, der jedes Jahr vom VKCS ermittelt wird.
+
+###### Art. 6 Gebühren – Kanzleigebühren
+
+<sup>1</sup> Für die Kanzleigebühren gilt folgender Tarif:
+
+- a) Fotokopie, pro Seite, je nach Format und Farbe:
+- b) Portokosten, Telefontaxen, Faxkosten oder Inkassokosten:
+- c) Bescheinigungen, pro Urkunde (Prüfung der Unterlagen nicht inbegriffen):
+- d) Erstellung von Inspektions- oder Analyseberichten (bei Mängeln):
+- e) Beglaubigung von Unterlagen, pro Urkunde:
+- f) verschiedene Erklärungen und Bescheinigungen, pro Urkunde:
+- g) Material:
+
+###### Art. 7 Gebühren – Besondere oder gleichartige Fälle
+
+<sup>1</sup> Für Entscheide und Leistungen von aussergewöhnlichem Umfang, besonderer Schwierigkeit oder Dringlichkeit kann eine Gebühr erhoben werden, die höchstens dem doppelten ordentlichen Gebührentarif entspricht.
+
+<sup>2</sup> Wird in einem Arbeitsgang eine Vielzahl gleichartiger Entscheide oder Leistungen erbracht oder wird für eine Vielzahl von Empfängern der gleiche Entscheid oder die gleiche Leistung erbracht, so kann die Gebühr, die für die einzelne Leistung ordentlicherweise geschuldet wird, maximal um einen Viertel reduziert werden.
+
+<sup>3</sup> Eine Leistung, die infolge einer Einsprache erneut erbracht werden muss, wird grundsätzlich ebenfalls in Rechnung gestellt.
+
+###### Art. 8 Auslagen
+
+<sup>1</sup> Folgende Kosten gelten als Auslagen:
+
+- a) Kosten für Aufgaben, die von Dritten ausgeführt werden;
+- b) Kosten für die Beschaffung von Unterlagen;
+- c) Übermittlungs-, Kommunikations-, Porto- und Versandkosten;
+- d) Reisekosten.
+
+<sup>2</sup> Die Auslagen werden zum Selbstkostenpreis verrechnet. Für Reisen gilt ein Pauschalbetrag von 50 Franken pro Ereignis.
+
+###### Art. 9 Detaillierte Tabelle
+
+<sup>1</sup> Das LSVW erstellt eine Tabelle mit der detaillierten Aufstellung der Kosten und veröffentlicht sie auf seiner Website.
+
+<sup>2</sup> Bei neuen Leistungen oder neuer Indexierung passt es sie an (Art. 13).
+
+###### Art. 10 Erhebung
+
+<sup>1</sup> Das LSVW stellt die Verfahrenskosten grundsätzlich in Rechnung, sobald der Entscheid rechtskräftig ist.
+
+<sup>2</sup> Werden in einem Analyse- oder Inspektionsbericht Mängel festgestellt, so werden die Verfahrenskosten jedoch gleichzeitig mit der Eröffnung des besagten Berichts in Rechnung gestellt.
+
+###### Art. 11 Stundung
+
+<sup>1</sup> Das LSVW kann aus wichtigen Gründen und auf ein entsprechendes Gesuch hin die Stundung der Bezahlung gewähren.
+
+<sup>2</sup> Der Kantonale Finanzdienst wird unverzüglich über die Modalitäten der Übereinkunft informiert.
+
+###### Art. 12 Rechtsmittel
+
+<sup>1</sup> Das Verfahren wird im Gesetz über die Verwaltungsrechtspflege geregelt.
+
+###### Art. 13 Indexierung
+
+<sup>1</sup> Die Direktion der Institutionen und der Land- und Forstwirtschaft kann diesen Tarif an die Entwicklung des Landesindex der Konsumentenpreise anpassen, wenn dieser eine Änderung von mindestens 5 % erfahren hat (Referenzindex: April 2014 = 99,2 Pkt.).
+
+###### Art. 14 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Der Beschluss vom 28. November 1995 über die Gebühren des Amts für Lebensmittelsicherheit und Veterinärwesen – Kantonschemikerin oder Kantonschemiker (SGF 821.30.16) wird aufgehoben.
+
+###### Art. 15 Änderung bisherigen Rechts – Tierschutz
+
+<sup>1</sup> Das Tierschutzreglement vom 3. Dezember 2012 (SGF 725.11) wird wie folgt geändert:
+
+...
+
+###### Art. 16 Änderung bisherigen Rechts – Hundehaltung
+
+<sup>1</sup> Das Reglement vom 11. März 2008 über die Hundehaltung (SGF 725.31) wird wie folgt geändert:
+
+...
+
+###### Art. 17 Änderung bisherigen Rechts – Lebensmittelsicherheit
+
+<sup>1</sup> Das Reglement vom 8. April 2014 über die Lebensmittelsicherheit (SGF 821.30.11) wird wie folgt geändert:
+
+...
+
+###### Art. 18 Änderung bisherigen Rechts – Trinkwasser
+
+<sup>1</sup> Das Reglement vom 18. Dezember 2012 über das Trinkwasser (SGF 821.32.11) wird wie folgt geändert:
+
+...
+
+###### Art. 19 Änderung bisherigen Rechts – Hygiene in öffentlichen Schwimm- und Strandbädern
+
+<sup>1</sup> Die Verordnung vom 29. Juni 2004 über die Hygiene in öffentlichen Schwimm- und Strandbädern (SGF 821.41.24) wird wie folgt geändert:
+
+...
+
+###### Art. 20 Änderung bisherigen Rechts – Tierseuchen
+
+<sup>1</sup> Die Tierseuchenverordnung vom 8. April 2014 (SGF 914.10.11) wird wie folgt geändert:
+
+...
+
+###### Art. 21 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. September 2014 in Kraft.
+
+2014_064
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 19.08.2014 | Erlass | Grunderlass | 01.09.2014 | 2014_064 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 19.08.2014 | 01.09.2014 | 2014_064 |
