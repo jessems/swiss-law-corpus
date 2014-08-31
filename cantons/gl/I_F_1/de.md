@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I F/1"
 title: "Gesetz über den Schutz von Personendaten"
 lang: "de"
-version: "2008-05-04"
-source: "https://www.lexfind.ch/tolv/33123/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/33126/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6770"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 I F/1
 Gesetz über den Schutz von Personendaten
 (Datenschutzgesetz)
-Vom 5. Mai 2002 (Stand 4. Mai 2008)
+Vom 5. Mai 2002 (Stand 1. September 2014)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -121,8 +121,7 @@ Besonders schützenswerte Personendaten
 
 Besonders schützenswerte Personendaten dürfen unter Vorbehalt einer
 ausdrücklichen Zustimmung der betroffenen Person nur bearbeitet werden,
-wenn es in einem formellen Gesetz vorgesehen oder zur Erfüllung einer in
-einem formellen Gesetz vorgesehenen Aufgabe unentbehrlich ist.
+wenn es in einem formellen Gesetz vorgesehen oder zur Erfüllung einer in einem formellen Gesetz vorgesehenen Aufgabe unentbehrlich ist.
 2
 Sie dürfen nicht für Zwecke bearbeitet werden, die sich mit dem ursprünglichen Beschaffungszweck nicht vereinbaren lassen, die für die betroffene
 Person aus den Umständen nicht erkennbar waren oder mit denen die
@@ -168,7 +167,9 @@ Bei systematischen Erhebungen, namentlich mit Fragebogen, gibt das öffentliche 
 allfällige weitere Empfänger der Daten an. Es weist darauf hin, ob eine Auskunftspflicht besteht und welche Folgen eine Verweigerung der Auskunft haben kann.
 3
 Im Übrigen können Personendaten bei Dritten beschafft werden, wenn eine
-direkte Erhebung bei der betroffenen Person insbesondere unverhältnismässig oder nicht möglich ist und die Grundsätze der Bearbeitung von Personendaten gemäss Artikel 4 beachtet werden.
+direkte Erhebung bei der betroffenen Person unverhältnismässig oder nicht
+möglich ist und die Grundsätze der Bearbeitung von Personendaten gemäss
+Artikel 4 beachtet werden. *
 Art. 8
 
 Datensicherheit
@@ -178,8 +179,7 @@ Datensicherheit
 Wer Personendaten bearbeitet, sorgt durch angemessene organisatorische
 und technische Vorkehren für ihre Sicherung vor Verlust sowie vor unbefugter Bearbeitung oder Kenntnisnahme.
 2
-Der Regierungsrat erlässt hinsichtlich einzuhaltender Mindestanforderungen nach Anhörung insbesondere der Fachstelle Informatik/EDV sowie des
-Landesarchivs ausführende Vorschriften.
+Der Regierungsrat erlässt hinsichtlich einzuhaltender Mindestanforderungen nach Anhörung insbesondere der mit der Informatik befassten Facheinheit sowie des Landesarchivs ausführende Vorschriften. *
 3
 
 I F/1
@@ -310,8 +310,8 @@ Register
 
 1
 
-Die öffentlichen Organe im Sinne von Artikel 2 führen, soweit sie dem Gesetz unterstehen, über ihre Datensammlungen ein Register. Wesentliche Änderungen haben sie der Aufsichtsstelle innert 30 Tagen zu melden. Die Aufsichtsstelle kann den öffentlichen Organen über die Führung der Register
-Weisungen erteilen.
+Die öffentlichen Organe im Sinne von Artikel 2 führen, soweit sie dem Gesetz unterstehen, über ihre Datensammlungen ein Register. Die Aufsichtsstelle holt periodisch Angaben über wesentliche Änderungen ein. Sie kann
+den öffentlichen Organen über die Führung der Register Weisungen erteilen. *
 2
 Die Aufsichtsstelle führt ein zentrales öffentliches Register, das auf den
 Registern nach Absatz 1 beruht.
@@ -455,9 +455,9 @@ I F/1
 Die Aufsichtsstelle ist unabhängig und bei der Erfüllung ihrer Aufgaben an
 keine Weisungen gebunden. Administrativ ist sie der Staatskanzlei oder einem Departement zugeordnet. *
 1b
-Die Aufsichtsstelle erstellt ihren eigenen Voranschlag zuhanden des Regierungsrates und des Landrates. *
+Die Aufsichtsstelle erstellt ihr eigenes Budget zuhanden des Regierungsrates und des Landrates. *
 2
-Die dem Datenschutzgesetz unterstehenden öffentlichen Organe sind verpflichtet, die Aufsichtsstelle bei der Erfüllung ihrer Aufgaben sowie der Fest stellung des Sachverhalts zu unterstützen. In Aussicht genommene Erlasse
+Die dem Datenschutzgesetz unterstehenden öffentlichen Organe sind verpflichtet, die Aufsichtsstelle bei der Erfüllung ihrer Aufgaben sowie der Feststellung des Sachverhalts zu unterstützen. In Aussicht genommene Erlasse
 und Projekte, die Aspekte des Datenschutzes berühren können, sind der
 Aufsichtsstelle unaufgefordert zur allfälligen Stellungnahme zu unterbreiten.
 3
@@ -475,9 +475,8 @@ die Anwendung des Datenschutzgesetzes;
 b. * bringt dem öffentlichen Organ oder dessen Aufsichtsbehörden Mängel
 bei der Bearbeitung von Personendaten zur Kenntnis und empfiehlt
 nötigenfalls Massnahmen;
-c.
-berät in Zusammenarbeit mit den zuständigen Fachstellen der Verwaltung, insbesondere mit der Fachstelle Informatik/EDV und dem Landesarchiv, die öffentlichen Organe in Fragen des Datenschutzes und
-der Datensicherheit;
+c. * berät in Zusammenarbeit mit den zuständigen Facheinheiten der Verwaltung, insbesondere mit der die Informatik betreuenden Einheit und
+dem Landesarchiv, die öffentlichen Organe in Fragen des Datenschutzes und der Datensicherheit
 d.
 erteilt den betroffenen Personen Auskunft über ihre Rechte;
 e.
@@ -830,6 +829,56 @@ geändert
 
 SBE X/7 471
 
+04.05.2014
+
+01.09.2014
+
+Art. 7 Abs. 3
+
+geändert
+
+SBE 2014 36
+
+04.05.2014
+
+01.09.2014
+
+Art. 8 Abs. 2
+
+geändert
+
+SBE 2014 36
+
+04.05.2014
+
+01.09.2014
+
+Art. 13 Abs. 1
+
+geändert
+
+SBE 2014 36
+
+04.05.2014
+
+01.09.2014
+
+Art. 20 Abs. 1b
+
+geändert
+
+SBE 2014 36
+
+04.05.2014
+
+01.09.2014
+
+Art. 21 Abs. 1, c.
+
+geändert
+
+SBE 2014 36
+
 12
 
 I F/1
@@ -895,6 +944,26 @@ eingefügt
 
 SBE X/7 471
 
+Art. 7 Abs. 3
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 36
+
+Art. 8 Abs. 2
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 36
+
 Art. 9 Abs. 3
 
 04.05.2008
@@ -934,6 +1003,16 @@ Art. 10a
 eingefügt
 
 SBE X/7 471
+
+Art. 13 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 36
 
 Art. 18 Abs. 2
 
@@ -995,6 +1074,16 @@ eingefügt
 
 SBE X/7 471
 
+Art. 20 Abs. 1b
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 36
+
 Art. 21
 
 04.05.2008
@@ -1034,6 +1123,16 @@ Art. 21 Abs. 1, b.
 geändert
 
 SBE X/7 471
+
+Art. 21 Abs. 1, c.
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 36
 
 Art. 21 Abs. 1, k.
 
