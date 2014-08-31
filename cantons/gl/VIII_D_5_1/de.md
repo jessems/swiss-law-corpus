@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/5/1"
 title: "Einführungsgesetz zum Bundesgesetz über Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/5/1/versions/635/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/5/1/versions/1638/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7113"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VIII D/5/1
 
 Einführungsgesetz zum Bundesgesetz über Familienzulagen
 
-Vom 04.05.2008 (Stand 01.01.2013)
+Vom 04.05.2008 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 4. Mai 2008)
 
@@ -59,9 +59,7 @@ Vom 04.05.2008 (Stand 01.01.2013)
 
 <sup>6</sup> Bietet der Arbeitgeber keine Gewähr für die Auszahlung der Familienzulagen oder ist ein solcher nicht vorhanden, so kann die Familienausgleichskasse Glarus die Zulagen direkt jener Person, Behörde oder Institution, die für das Kind sorgt, ausrichten.
 
-###### Art. 7 Weitere Aufgabe
-
-<sup>1</sup> Die Familienausgleichskasse Glarus ist für die Durchführung des Gesetzes über Erwerbsersatzleistungen für einkommensschwache Eltern)[^1] zuständig. \*
+###### Art. 7 \* …
 
 ###### Art. 8 Andere Familienausgleichskassen
 
@@ -128,11 +126,7 @@ Vom 04.05.2008 (Stand 01.01.2013)
 
 <sup>1</sup> Die Beiträge sowie die Erträge aus Anlagen dürfen nur zur Finanzierung der Familienzulagen, zur Deckung der daraus entstehenden Verwaltungskosten und zur Äufnung von Schwankungsreserven verwendet werden.
 
-###### Art. 16 \* …
-
-###### Art. 17 Mitwirkungspflicht
-
-<sup>1</sup> Die Mitwirkungspflicht richtet sich nach dem Bundesgesetz über die Familienzulagen.
+###### Art. 16–17 \* …
 
 ###### Art. 18 Rechtspflege und Strafbestimmungen
 
@@ -177,6 +171,8 @@ SBE X/7 484
 | 06.05.2012 | 01.01.2013 | Art. 10 Abs. 1 | geändert | SBE XII/4 258 |
 | 06.05.2012 | 01.01.2013 | Art. 13 Abs. 2 | geändert | SBE XII/4 258 |
 | 06.05.2012 | 01.01.2013 | Art. 16 | aufgehoben | SBE XII/4 258 |
+| 04.05.2014 | 01.09.2014 | Art. 7 | aufgehoben | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 17 | aufgehoben | SBE 2014 40 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -188,6 +184,7 @@ SBE X/7 484
 | Art. 4 Abs. 2 | 06.05.2012 | 01.01.2013 | aufgehoben | SBE XII/4 258 |
 | Art. 6 | 01.05.2011 | 01.01.2012 | totalrevidiert | SBE XII/2 117 |
 | Art. 6 Abs. 4 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 258 |
+| Art. 7 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 40 |
 | Art. 7 Abs. 1 | 01.05.2011 | 01.01.2012 | geändert | SBE XII/2 117 |
 | Art. 8 Abs. 2 | 01.05.2011 | 01.01.2012 | geändert | SBE XII/2 117 |
 | Art. 9 Abs. 1 | 01.05.2011 | 01.01.2012 | geändert | SBE XII/2 117 |
@@ -199,5 +196,4 @@ SBE X/7 484
 | Art. 11 Abs. 1 | 01.05.2011 | 01.01.2012 | geändert | SBE XII/2 117 |
 | Art. 13 Abs. 2 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 258 |
 | Art. 16 | 06.05.2012 | 01.01.2013 | aufgehoben | SBE XII/4 258 |
-
-[^1]: GS VIII D/7/1
+| Art. 17 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 40 |
