@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "VII B/1/2"
 title: "Bauverordnung"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/33187/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/33188/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6778"
 format: "pdf"
 ---
 
 VII B/1/2
 Bauverordnung
-Vom 23. Februar 2011 (Stand 1. Juli 2011)
+Vom 23. Februar 2011 (Stand 1. September 2014)
 
 Der Landrat,
 gestützt auf das Raumentwicklungs- und Baugesetz vom 2. Mai 2010
@@ -109,7 +109,8 @@ Funktionale Räume können insbesondere Wirtschaftsräume, Agglomerationen, län
 3
 Die Abgrenzung des funktionalen Raumes wird grundsätzlich von der zu lösenden Aufgabe und den betroffenen Gemeinwesen bestimmt.
 4
-Wo es das Kantonsinteresse erfordert, bestimmt das zuständige Departement die Abgrenzung des funktionalen Raumes in Absprache mit den Gemeinden.
+Wo es das Kantonsinteresse erfordert, bestimmt das zuständige Departement die Abgrenzung des funktionalen Raumes in Absprache mit den
+Gemeinden.
 
 2
 
@@ -468,7 +469,7 @@ Klein- und Nebenbauten
 
 1
 
-Klein- und Nebenbauten sind freistehende Gebäude, die in ihren Dimensionen die zulässigen Masse nicht überschreiten und die nur Nebennutzflächen
+Klein- und Nebenbauten sind freistehende Gebäude, die in ihren Dimensio nen die zulässigen Masse nicht überschreiten und die nur Nebennutzflächen
 enthalten.
 Art. 34
 
@@ -525,10 +526,10 @@ Vorspringende Gebäudeteile
 
 1
 
-Vorspringende Gebäudeteile ragen höchstens bis zum zulässigen Mass
-(für die Tiefe) über die Fassadenflucht hinaus und dürfen - mit Ausnahme
-der Dachvorsprünge - das zulässige Mass (für die Breite), beziehungsweise
-den zulässigen Anteil bezüglich des zugehörigen Fassadenabschnitts, nicht
+Vorspringende Gebäudeteile ragen höchstens bis zum zulässigen Mass (für
+die Tiefe) über die Fassadenflucht hinaus und dürfen - mit Ausnahme der
+Dachvorsprünge - das zulässige Mass (für die Breite), beziehungsweise den
+zulässigen Anteil bezüglich des zugehörigen Fassadenabschnitts, nicht
 überschreiten.
 Art. 41
 
@@ -837,8 +838,8 @@ zusammensetzt.
 2
 Die Kommission unterbreitet ihre Beurteilungen der für das Bewilligungsverfahren zuständigen Gemeindebehörde.
 3
-Für die Beurteilung von Vorhaben nach Artikel 47 Absatz 2 RBG ist die
-kantonale Natur- und Heimatschutzkommission zuständig.
+Für die Beurteilung von Gestaltung und Einordnung im Anwendungsbereich von Artikel 47 Absatz 2 RBG ist die kantonale Natur- und Heimatschutzkommission (KNHK) zuständig. Stellungnahmen der KNHK werden
+nach Massgabe der Natur- und Heimatschutzgesetzgebung durch die zuständige kantonale Fachstelle eingeholt. *
 Art. 69
 
 Energetische Massnahmen
@@ -870,16 +871,16 @@ Das minimal zu erstellende (Pflichtzahl) und das maximal zulässige Abstellplatz
 2
 Die Gemeinde kann für geeignete Gebiete Reduktionen und entsprechende
 Ersatzabgaben festlegen.
-3
-Für Behinderte sind speziell signalisierte und rollstuhlgängige Abstellplätze
-vorzusehen. Die Anzahl und Anordnung mit den nötigen Zugängen richtet
-sich nach den Normen für hindernisfreies Bauen.
 
 14
 
 VII B/1/2
-4
+3
 
+Für Behinderte sind speziell signalisierte und rollstuhlgängige Abstellplätze
+vorzusehen. Die Anzahl und Anordnung mit den nötigen Zugängen richtet
+sich nach den Normen für hindernisfreies Bauen.
+4
 Bei publikumsorientierten Nutzungen ist für Motor- und Fahrräder eine
 ausreichende Anzahl Abstellplätze zu erstellen. Als Richtwert gelten je
 5 Prozent der Parkfelder für Kunden und Besucher.
@@ -930,12 +931,11 @@ l.
 Nutzungsänderungen innerhalb der Bauzonen, welche Auswirkungen
 auf die Umgebung, die Einhaltung der Brandschutzvorschriften oder
 eine wesentliche Vergrösserung des Benutzendenkreises haben;
-m. Nutzungsänderungen ausserhalb der Bauzonen;
-n.
-Bauten, einschliesslich Um- und Innenumbauten, die dem Eidgenössischen Lebensmittelgesetz unterstellt sind;
 15
 
 VII B/1/2
+Nutzungsänderungen ausserhalb der Bauzonen;
+Bauten, einschliesslich Um- und Innenumbauten, die dem Eidgenössischen Lebensmittelgesetz unterstellt sind;
 o.
 Abbruch von Bauten und Anlagen.
 2
@@ -943,6 +943,9 @@ Betreffen Vorhaben nur Teile einer bestehenden Baute oder Anlage, sind
 sie ebenfalls bewilligungspflichtig, sofern sie baupolizeilich oder in ihren
 Auswirkungen auf die Umwelt oder auf geschützte und schützenswerte Objekte und Ortsbilder oder deren Umgebung erheblich sind. Die Bewilligungspflicht erstreckt sich grundsätzlich auch auf provisorische oder mit dem
 Baugrund nicht fest verbundene Bauten und Anlagen.
+m.
+n.
+
 Art. 74
 
 Anwendungsfälle Meldeverfahren
@@ -986,7 +989,6 @@ ortsübliche offene Einfriedungen wie Häge, Zäune und dergleichen;
 c.
 Mauern und geschlossene Einfriedungen, welche eine Höhe von 1,2 m
 nicht überschreiten;
-
 16
 
 VII B/1/2
@@ -1222,6 +1224,56 @@ In Kraft ab 1. Juli 20111)
 B RR vom 7. Juni 2011
 
 21
+
+VII B/1/2
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+25.06.2014
+
+01.09.2014
+
+Art. 68 Abs. 3
+
+geändert
+
+SBE 2014 51
+
+22
+
+VII B/1/2
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 68 Abs. 3
+
+25.06.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 51
+
+23
 
 VII B/1/2
 Anhang: Erläuterungen und Skizzen zu den
