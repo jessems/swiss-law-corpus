@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/5/1"
 title: "Einführungsgesetz zum Bundesgesetz über Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/35392/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/35393/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7113"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VIII D/5/1
 Einführungsgesetz zum Bundesgesetz über
 Familienzulagen
-Vom 4. Mai 2008 (Stand 1. Januar 2013)
+Vom 4. Mai 2008 (Stand 1. September 2014)
 
 (Erlassen von der Landsgemeinde am 4. Mai 2008)
 
@@ -43,7 +43,9 @@ Anspruch auf Familienzulagen
 
 1
 
-Die Anspruchsberechtigung für Kinder sowie der Anspruch auf Familienzulagen für Arbeitnehmende und Arbeitnehmende nicht beitragspflichtiger Arbeitgeber sowie für Nichterwerbstätige und Selbstständigerwerbende richten sich nach dem Bundesgesetz über die Familienzulagen.
+Die Anspruchsberechtigung für Kinder sowie der Anspruch auf Familienzulagen für Arbeitnehmende und Arbeitnehmende nicht beitragspflichtiger
+Arbeitgeber sowie für Nichterwerbstätige und Selbstständigerwerbende
+richten sich nach dem Bundesgesetz über die Familienzulagen.
 2
 …… *
 Art. 5
@@ -68,7 +70,6 @@ Familienausgleichskasse Glarus
 Die Familienausgleichskasse Glarus besteht in der Rechtsform einer
 selbstständigen öffentlich-rechtlichen Anstalt mit Sitz in Glarus. Sie richtet
 die Familienzulagen aus und erhebt die Beiträge.
-
 SBE X/7 484
 
 1
@@ -88,14 +89,10 @@ und die ausbezahlten Familienzulagen mit der Familienausgleichskasse Glarus peri
 6
 Bietet der Arbeitgeber keine Gewähr für die Auszahlung der Familienzulagen oder ist ein solcher nicht vorhanden, so kann die Familienausgleichskasse Glarus die Zulagen direkt jener Person, Behörde oder Institution, die
 für das Kind sorgt, ausrichten.
-Art. 7
+Art. 7 *
 
-Weitere Aufgabe
+……
 
-1
-
-Die Familienausgleichskasse Glarus ist für die Durchführung des Gesetzes
-über Erwerbsersatzleistungen für einkommensschwache Eltern) 1) zuständig. *
 Art. 8
 
 Andere Familienausgleichskassen
@@ -110,19 +107,10 @@ Sinne der Artikel 53 ff. des Bundesgesetzes über die Alters- und Hinterlassenen
 Beiträge übertragen. *
 3
 Der Regierungsrat ist ermächtigt, zur Vermeidung von Zuständigkeitsstreitigkeiten mit andern Kantonen Vereinbarungen auf Gegenseitigkeit abzuschliessen, die von den Vorschriften dieses Gesetzes abweichen können.
-
-1)
-
-2
-
-GS VIII D/7/1
-
-VIII D/5/1
 Art. 9
+1
 
 Anerkennung von Familienausgleichskassen
-
-1
 
 Die Anerkennung wird von dem durch den Regierungsrat bezeichneten Departement ausgesprochen, wenn eine bestehende berufliche oder zwischenberufliche Familienausgleichskasse nach Massgabe dieses Gesetzes
 Zulagen ausrichtet und Beiträge erhebt, alle Arbeitnehmenden ihrer Mitglieder erfasst sowie die angeschlossenen Selbstständigerwerbenden ausweist
@@ -130,6 +118,10 @@ und für eine geordnete Geschäftsführung Gewähr bietet. *
 2
 Die Anerkennung ist zu widerrufen, wenn die Voraussetzungen nicht mehr
 erfüllt sind.
+
+2
+
+VIII D/5/1
 Art. 9a *
 
 Anmeldung von Familienausgleichskassen
@@ -171,9 +163,6 @@ von Familienausgleichskassen.
 2
 Bei Auflösung oder Entzug der Anerkennung einer Familienausgleichskasse fällt das Vermögen nach Massgabe der Beitragsleistungen nach diesem
 Gesetz anteilsmässig an die Familienausgleichskassen, welche die Mitglieder übernehmen.
-3
-
-VIII D/5/1
 Art. 13
 
 Kassenrevision und Arbeitgeberkontrolle
@@ -187,6 +176,9 @@ prüfen. *
 Die Bestimmungen des Bundesgesetzes über die Alters- und Hinterlassenenversicherung über die Kassenrevisionen und über die Arbeitgeberkontrollen sind anwendbar.
 2
 
+3
+
+VIII D/5/1
 4. Finanzierung
 Art. 14
 
@@ -225,23 +217,17 @@ Art. 16 *
 
 ……
 
-Art. 17
+Art. 17 *
 
-Mitwirkungspflicht
+……
 
-1
-
-Die Mitwirkungspflicht richtet sich nach dem Bundesgesetz über die Familienzulagen.
 Art. 18
-1
 
 Rechtspflege und Strafbestimmungen
 
+1
+
 Die Rechtspflege und die Strafbestimmungen richten sich nach dem Bundesgesetz über die Familienzulagen.
-
-4
-
-VIII D/5/1
 Art. 19
 
 Ergänzendes Recht
@@ -260,6 +246,9 @@ Vollzug
 
 Der Regierungsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
 
+4
+
+VIII D/5/1
 Art. 21
 
 Inkrafttreten; Aufhebung bisherigen Rechts
@@ -446,6 +435,26 @@ aufgehoben
 
 SBE XII/4 258
 
+04.05.2014
+
+01.09.2014
+
+Art. 7
+
+aufgehoben
+
+SBE 2014 40
+
+04.05.2014
+
+01.09.2014
+
+Art. 17
+
+aufgehoben
+
+SBE 2014 40
+
 6
 
 VIII D/5/1
@@ -510,6 +519,16 @@ Art. 6 Abs. 4
 geändert
 
 SBE XII/4 258
+
+Art. 7
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 40
 
 Art. 7 Abs. 1
 
@@ -620,5 +639,15 @@ Art. 16
 aufgehoben
 
 SBE XII/4 258
+
+Art. 17
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 40
 
 7
