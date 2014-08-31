@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/393"
 title: "Verordnung vom 23. Mai 2012 über das Ausstellen von Ursprungsnachweisen (VAU)"
 short: "VAU"
 lang: "de"
-version: "2014-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/393/20140401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-393-20140401-de-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/393/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-393-20140901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 946.32
 
 (VAU)
-vom 23. Mai 2012 (Stand am 1. April 2014)
+vom 23. Mai 2012 (Stand am 1. September 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2, Artikel 4, 5 und 7 Absatz 5 des Bundesgesetzes
@@ -122,6 +122,7 @@ können; und
 
 b.9 Belege zu den Angaben auf Ursprungsnachweisen während dreier Jahre aufbewahren; vorbehalten bleiben längere Aufbewahrungsfristen nach den
 rechtlichen Grundlagen nach Artikel 1.
+
 5
 
 6
@@ -132,20 +133,19 @@ rechtlichen Grundlagen nach Artikel 1.
 
 2
 
-Ursprungsregeln und Zusammenarbeit der Verwaltungen: In der AS nicht veröffentlicht;
-Anhang C kann auf den Internetseiten des EFTA-Sekretariats unter
-http://secretariat.efta.int in französischer und englischer Sprache oder auf der Internetseite
-der Zollverwaltung unter www.ezv.admin.ch > Dokumentation > Vorschriften > D.30
-abgerufen werden.
+Ursprungsregeln und Zusammenarbeit der Verwaltungen: in der AS nicht veröffentlicht;
+Anhang C kann in französischer und englischer Sprache auf den Internetseiten des EFTASekretariats (http://secretariat.efta.int) oder der Zollverwaltung (www.ezv.admin.ch >
+Dokumentation > Vorschriften > D.30) abgerufen werden.
 SR 0.632.312.32
-Protokoll B über die Bestimmungen des Begriffs Erzeugnisse mit Ursprung oder Ursprungserzeugnisse und über Methoden der Zusammenarbeit der Verwaltungen:
-In der AS nicht veröffentlicht; das Protokoll kann auf den Internetseiten des EFTA-Sekretariats unter http://secretariat.efta.int in französischer und englischer Sprache oder auf der
-Internetseite der Zollverwaltung unter www.ezv.admin.ch > Dokumentation > Vorschriften > D.30 abgerufen werden.
+Protokoll B über die Bestimmungen des Begriffs Erzeugnisse mit Ursprung oder Ursprungserzeugnisse und über Methoden der Zusammenarbeit der Verwaltungen: in der
+AS nicht veröffentlicht; das Prot. kann in französischer und englischer Sprache auf den
+Internetseiten des EFTA-Sekretariats (http://secretariat.efta.int) oder der Zollverwaltung
+(www.ezv.admin.ch > Dokumentation > Vorschriften > D.30) abgerufen werden.
 SR 0.632.317.581
 Fassung gemäss Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014
 (AS 2014 713).
 
-Ausstellen von Ursprungsnachweisen
+Das Ausstellen von Ursprungsnachweisen. V
 
 946.32
 
@@ -275,7 +275,7 @@ Voraussetzungen erfüllen:
 
 SR 631.035
 
-Ausstellen von Ursprungsnachweisen
+Das Ausstellen von Ursprungsnachweisen. V
 
 946.32
 
@@ -347,19 +347,28 @@ b.
 
 auf einzelne Niederlassungen des ermächtigten Ausführers beschränken.
 
+7 Sie entscheidet spätestens 60 Tage nach Erhalt der vollständigen Unterlagen über
+
+die Bewilligung.12
+
+12
+
+Fassung gemäss Ziff. I 8 der V vom 6. Juni 2014 über die Ordnungsfristen im
+Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
+(AS 2014 2051).
+
+5
+
+946.32
 Art. 15
+
+Aussenhandel
 
 Verweigerung der Bewilligung
 
 Erfüllt der Ausführer die Voraussetzungen für die Erteilung einer Bewilligung nicht,
 so eröffnet die Zollkreisdirektion ihm dies auf Verlangen mit einer Verfügung.
-
-5
-
-946.32
 Art. 16
-
-Aussenhandel
 
 Rechte des ermächtigten Ausführers
 
@@ -413,6 +422,9 @@ Entzug der Bewilligung
 1 Die Zollkreisdirektion entzieht dem ermächtigten Ausführer die Bewilligung, wenn
 
 dieser:
+
+6
+
 a.
 
 die Voraussetzungen nach Artikel 13 nicht mehr erfüllt;
@@ -425,17 +437,14 @@ c.
 
 Bedingungen und Auflagen der EZV nicht einhält.
 
+Das Ausstellen von Ursprungsnachweisen. V
+
+946.32
+
 2 Vor dem beabsichtigten Entzug der Bewilligung kann dem ermächtigten Ausführer
 
 eine angemessene Frist gewährt werden, damit er erforderliche Massnahmen treffen
 kann, um die Voraussetzungen nach Artikel 13 wieder zu erfüllen sowie die Pflichten, Bedingungen und Auflagen einhalten zu können.
-
-6
-
-Ausstellen von Ursprungsnachweisen
-
-946.32
-
 3 Die Zollkreisdirektion kann die Bewilligung entziehen, wenn der ermächtigte
 Ausführer wiederholt Widerhandlungen gegen Bundesrecht begeht, soweit dessen
 Vollzug der EZV obliegt.
@@ -454,7 +463,7 @@ b.
 unrichtige Ursprungsnachweise beantragt, ausfertigt oder den Auftrag dazu
 gibt oder solche verwendet;
 
-c.12 der Pflicht nach Artikel 5 Absätze 1 Buchstabe b und 1bis nicht nachkommt;
+c.13 der Pflicht nach Artikel 5 Absätze 1 Buchstabe b und 1bis nicht nachkommt;
 d.
 
 der EZV die Rechte nach Artikel 8 verweigert;
@@ -474,7 +483,7 @@ visiert.
 beträgt die Busse bis zu 20 000 Franken.
 3 Widerhandlungen werden von der EZV nach dem Bundesgesetz vom 22. März
 
-197413 über das Verwaltungsstrafrecht verfolgt und beurteilt.
+197414 über das Verwaltungsstrafrecht verfolgt und beurteilt.
 4 Die Verfolgungsverjährung richtet sich nach Artikel 11 Absatz 2 des Bundesgeset-
 
 zes vom 22. März 1974 über das Verwaltungsstrafrecht.
@@ -485,9 +494,8 @@ Art. 20
 Vollzug
 
 Die EZV ist mit dem Vollzug beauftragt.
-
-12
 13
+14
 
 Fassung gemäss Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014
 (AS 2014 713).
@@ -502,7 +510,7 @@ Aussenhandel
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Verordnung vom 28. Mai 199714 über die Ausstellung von Ursprungsnachwei-
+1 Die Verordnung vom 28. Mai 199715 über die Ausstellung von Ursprungsnachwei-
 
 sen wird aufgehoben.
 2 Die Änderung bisherigen Rechts wird im Anhang geregelt.
@@ -522,14 +530,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2012 in Kraft.
 
-14
+15
 
 8
 
 [AS 1997 1382, 2005 2289 Ziff. II, 2006 1079, 2007 1469 Anhang 4 Ziff. 21, 2008 1833
 Anhang Ziff. 2]
 
-Ausstellen von Ursprungsnachweisen
+Das Ausstellen von Ursprungsnachweisen. V
 
 946.32
 Anhang
@@ -537,9 +545,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…15
+…16
 
-15
+16
 
 Die Änderungen können unter AS 2012 3477 konsultiert werden.
 
