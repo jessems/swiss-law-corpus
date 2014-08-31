@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV G/1/1"
 title: "Gesetz über den Natur- und Heimatschutz"
 lang: "de"
-version: "2011-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/1/1/versions/752/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/1/1/versions/1714/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7476"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV G/1/1
 
 Gesetz über den Natur- und Heimatschutz
 
-Vom 02.05.1971 (Stand 01.07.2011)
+Vom 02.05.1971 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 2. Mai 1971)
 
@@ -23,9 +23,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>1</sup> Im Sinne des Umweltschutzes sind die Landschaft des Kantons Glarus, die Ortsbilder, geschichtlichen Stätten, Natur- und Kulturdenkmäler und Erholungsgebiete sowie die freilebenden Tiere und wildwachsenden Pflanzen zu schützen. Zur Erhaltung des ökologischen Gleichgewichtes ist dem gemeinsamen Lebensraum von Mensch, Tier und Pflanze Sorge zu tragen.
 
-###### Art. 2 Vorbehalt von Bundes- und kantonalem Recht
-
-<sup>1</sup> Weitergehende Vorschriften in Gesetzen und Verordnungen des Bundes und des Kantons, insbesondere des Bundesgesetzes über den Natur- und Heimatschutz, bleiben vorbehalten.
+###### Art. 2 \* …
 
 ###### Art. 3 \* Ausführung der Natur- und Heimatschutzgesetzgebung
 
@@ -125,7 +123,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>1</sup> Zur Finanzierung der Massnahmen des Natur- und Heimatschutzes unterhält der Kanton einen Fonds für Ortsbildschutz und Denkmalpflege sowie einen Fonds für Natur- und Landschaftsschutz. Die Fonds werden gebildet:
 
-- a. aus jährlichen, im Voranschlag festzusetzenden Zuwendungen zu Lasten der Laufenden Rechnung;
+- a. \* aus jährlichen, im Budget festzusetzenden Zuwendungen zu Lasten der Erfolgsrechnung;
 - b. aus dem Erlös von Veräusserungen gemäss Artikel 11 Absatz 3;
 - c. \* aus den vom Bund gewährten globalen Abgeltungen und Finanzhilfen;
 - d. \* aus allfälligen Zuwendungen Dritter;
@@ -179,9 +177,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>3</sup> Die Beschwerdeinstanz gegenüber Verfügungen, die in koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungs- und Baugesetz.
 
-###### Art. 25a \* Sparmassnahme zu Artikel 13
-
-<sup>1</sup> Bis Ende des Jahres 2007 werden keine Gesuche für Beiträge an Ortsbildschutz und Denkmalpflege gemäss Artikel 13 behandelt, die nach dem 31. Dezember 2004 eingereicht worden sind. Bis am 31. Dezember 2004 eingereichte Gesuche werden behandelt, wenn sie die formellen Anforderungen erfüllen.
+###### Art. 25a \* …
 
 ###### Art. 26
 
@@ -234,12 +230,16 @@ N 35 2504
 | 02.05.2010 | 01.01.2011 | Art. 14 Abs. 2 | geändert | SBE XI/5 340 |
 | 02.05.2010 | 01.07.2011 | Art. 24 | totalrevidiert | SBE XI/5 378 |
 | 02.05.2010 | 01.07.2011 | Art. 25 | totalrevidiert | SBE XI/5 378 |
+| 04.05.2014 | 01.09.2014 | Art. 25a | aufgehoben | SBE 2014 38 |
+| 04.05.2014 | 01.09.2014 | Art. 2 | aufgehoben | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 16 Abs. 1, a. | geändert | SBE 2014 39 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.1971 | 01.01.1972 | Erstfassung | N 35 2504 |
+| Art. 2 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 39 |
 | Art. 3 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 42 |
 | Art. 8 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 42 |
 | Art. 9 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 42 |
@@ -247,6 +247,7 @@ N 35 2504
 | Art. 13 Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/5 340 |
 | Art. 14 Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/5 340 |
 | Art. 15 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 42 |
+| Art. 16 Abs. 1, a. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
 | Art. 16 Abs. 1, c. | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 323 |
 | Art. 16 Abs. 1, d. | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 323 |
 | Art. 16 Abs. 1, e. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 323 |
@@ -260,6 +261,7 @@ N 35 2504
 | Art. 24 | 02.05.2010 | 01.07.2011 | totalrevidiert | SBE XI/5 378 |
 | Art. 25 | 02.05.2010 | 01.07.2011 | totalrevidiert | SBE XI/5 378 |
 | Art. 25a | 01.05.2005 | 01.01.2005 | eingefügt | SBE IX/4 227 |
+| Art. 25a | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 38 |
 
 [^1]: GS IV G/1/2
 [^2]: Bestimmungen über den Arten- und Biotopschutz (GS IV G/3)
