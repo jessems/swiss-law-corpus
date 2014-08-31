@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V C/1/1"
 title: "Gesetz über den Brandschutz und die Feuerwehr"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/35738/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/194079/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7162"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 V C/1/1
 Gesetz über den Brandschutz und die Feuerwehr
 (Brandschutzgesetz)
-Vom 7. Mai 1995 (Stand 1. Januar 2014)
+Vom 7. Mai 1995 (Stand 1. September 2014)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1995)
 
@@ -21,39 +21,38 @@ Art. 1
 
 Zweck
 
+Dieses Gesetz bezweckt, Menschen, Tiere, Sachen und Umwelt vor Feuer-,
+Elementar- und anderen Schadenereignissen zu schützen sowie das Feuerwehrwesen zu regeln. *
 1
 
-Dieses Gesetz bezweckt, Menschen, Tiere, Sachen und Umwelt vor Feuer-,
-Elementar- und anderen Schadenereignissen zu schützen sowie das
-Feuerwehrwesen zu regeln. *
 Art. 2
 
 Funktionsbezeichnung
 
-1
-
 Die in diesem Gesetz genannten Funktionen (Eigentümer, Vertreter, Verursacher, Kaminfeger, Feuerwehrinspektor, Feuerwehrinstruktor, Einsatzleiter
 usw.) beziehen sich stets auf beide Geschlechter.
+1
+
 Art. 3 *
 
 Übertragung der Aufgaben des Kantons an die Kantonale Sachversicherung (Glarnersach) *
-
-1
 
 Für die Erfüllung der Aufgaben des Kantons gemäss diesem Gesetz ist die
 Glarnersach zuständig. *
 2
 …… *
+1
+
 Art. 4
 
 Grundsatz
-
-1
 
 Die Glarnersach sorgt zusammen mit den Gemeinden dafür, dass eine
 wirksame Schadenverhütung und -bekämpfung gewährleistet ist. *
 2
 Sie sorgt für die entsprechende Ausbildung der zuständigen Organe.
+1
+
 Art. 5 *
 
 ……
@@ -62,10 +61,9 @@ Art. 6
 
 Zuständigkeit der Gemeinden
 
-1
-
 Im Rahmen dieses Gesetzes obliegen den Gemeinden alle Massnahmen,
 die nicht vom Kanton wahrgenommen werden.
+1
 
 SBE VI/1 48
 
@@ -76,15 +74,13 @@ Art. 7
 
 Sorgfaltspflicht
 
-1
-
 Jedermann hat im Umgang mit Wärme, Licht und anderen Energiearten,
 ganz besonders im Umgang mit Feuer, offenen Flammen und Raucherwaren
 sowie mit feuergefährlichen Stoffen und Waren und deren Lagerung die notwendige Sorgfalt walten zu lassen. Die Sorgfaltspflicht umfasst auch den
 Unterhalt von Gebäuden, Anlagen und Geräten, um sie vor Schaden zu bewahren.
 2
-Allen kantonalen und kommunalen Organen der Schadenverhütung und
--bekämpfung ist die Ausübung ihrer Tätigkeiten zu ermöglichen.
+Allen kantonalen und kommunalen Organen der Schadenverhütung und bekämpfung ist die Ausübung ihrer Tätigkeiten zu ermöglichen.
+1
 
 2. Schadenverhütung
 2.1. Schutzmassnahmen
@@ -92,44 +88,46 @@ Art. 8
 
 Brandschutzvorschriften *
 
-1
-
 Gebäude, Anlagen und Betriebseinrichtungen sind so zu erstellen, zu betreiben und zu unterhalten, dass Feuer-, Elementar- und andere Schadenereignisse verhütet werden, wobei die Sicherheit von Mensch und Tier in erster Linie zu gewährleisten ist. *
 2
 Es gelten die Vorschriften, die durch das Interkantonale Organ zum Abbau
 technischer Handelshemmnisse für verbindlich erklärt worden sind. *
 3
 Der Regierungsrat kann weitere allgemein anerkannte technische Richtlinien auf dem Gebiet der Verhütung von Feuer-, Elementar- und anderen Schadenereignissen für verbindlich erklären und zusätzliche Regelungen erlassen. *
-Art. 9
 1
+
+Art. 9
 
 Zuständigkeit der Glarnersach *
 
 Im Rahmen der Schadenverhütung nimmt die Glarnersach insbesondere
 folgende Aufgaben wahr: *
 a.
-Festlegung brandschutztechnischer Auflagen im Rahmen von Baubewilligungs-, Plangenehmigungs- sowie Betriebs- und Gewerbebewilligungsverfahren unter Berücksichtigung der wirtschaftlichen Verhältnismässigkeit;
+Festlegung brandschutztechnischer Auflagen im Rahmen von
+Baubewilligungs-, Plangenehmigungs- sowie Betriebs- und
+Gewerbebewilligungsverfahren unter Berücksichtigung der
+wirtschaftlichen Verhältnismässigkeit;
 b.
 Brandschutzkontrollen von Gebäuden, Anlagen und Einrichtungen;
 c.
 Ausbildung der Vollzugsorgane;
-d. * Beratung von Bauherrschaft und Baufachleuten in Belangen der Verhütung von Feuer-, Elementar- und anderen Schadenereignissen sowie die Erteilung von Empfehlungen;
+d. *
+Beratung von Bauherrschaft und Baufachleuten in Belangen der
+Verhütung von Feuer-, Elementar- und anderen Schadenereignissen sowie die Erteilung von Empfehlungen;
 e.
 Information der Öffentlichkeit über die Schadenverhütung.
-f. * Erteilung der Zulassung für die Kaminfeger und deren Beaufsichtigung.
+f. *
+Erteilung der Zulassung für die Kaminfeger und deren Beaufsichtigung.
+1
 
 2
 
 V C/1/1
-2
-
 Besteht bei Trockenheit oder Wasserknappheit bzw. bei Veranstaltungen
 die Möglichkeit erhöhter Brandgefahr, ordnet die Glarnersach die erforderlichen Massnahmen an; sie kann Verbote aussprechen. *
-Art. 10 *
+2
 
-……
-
-Art. 11 *
+Art. 10–11 *
 
 ……
 
@@ -138,37 +136,34 @@ Art. 12
 
 Grundsatz
 
+Zur Gewährleistung der Feuersicherheit werden bei neuen und bestehenden Gebäuden, Anlagen und Einrichtungen Kontrollen durchgeführt. *
 1
 
-Zur Gewährleistung der Feuersicherheit werden bei neuen und bestehen den Gebäuden, Anlagen und Einrichtungen Kontrollen durchgeführt. *
 Art. 13
 
 Kontrollen
-
-1
 
 Mit Bau- und Abnahmekontrollen sowie periodischen Kontrollen wird überprüft, ob die angeordneten Auflagen und Massnahmen eingehalten sind.
 2
 Bei den periodischen Kontrollen sind die Intervalle so festzulegen, dass
 den Feuerrisiken unter Berücksichtigung des Kontrollaufwandes angemessen Rechnung getragen wird.
+1
+
 Art. 14
 
 Durchführung
-
-1
 
 Die Glarnersach ist für die Brandschutzkontrolle zuständig. *
 Für die Durchführung bestimmter Aufgaben kann sie geeignete Fachkräfte
 beiziehen.
 3
 Die Brandschutzkontrolle ist im Beisein des Gebäudeeigentümers oder eines Vertreters vorzunehmen.
+1
 2
 
 Art. 15
 
 Mängel
-
-1
 
 Festgestellte Mängel sind dem Eigentümer unverzüglich schriftlich zu melden.
 2
@@ -179,46 +174,49 @@ zu treffen.
 4
 Bei nicht fristgerecht behobenen Mängeln trifft die Glarnersach zulasten
 des Eigentümers die notwendigen Massnahmen. *
+1
 
-3
-
-V C/1/1
 2.3. Kaminfegerdienst
 Art. 16 *
 
 Grundsatz *
 
+Die Eigentümer von wärmetechnischen Anlagen sorgen periodisch für deren fachgerechte und vorschriftsgemässe Kontrolle und Reinigung. Sie haben festgestellte Brandschutzmängel beheben zu lassen. *
 1
 
-Die Eigentümer von wärmetechnischen Anlagen sorgen periodisch für deren fachgerechte und vorschriftsgemässe Kontrolle und Reinigung. Sie haben festgestellte Brandschutzmängel beheben zu lassen. *
-2
+3
+
+V C/1/1
 Der Regierungsrat erlässt die für die Kontrolle und Reinigung erforderlichen Regelungen, insbesondere legt er die Kontroll- und Reinigungsintervalle fest. *
-a. * ……
-b. * ……
 3
 …… *
+2
+
 Art. 17 *
 
 Zulassung *
 
-1
-
 Die Ausübung der Kaminfegertätigkeit bedarf der Zulassung (Bewilligung)
-durch die Glarnersach; diese führt eine öffentliche Liste über die zugelassenen Kaminfeger. *
+durch die Glarnersach; diese führt eine öffentliche Liste über die zugelasse nen Kaminfeger. *
 2
 Für die Erteilung sind folgende Bedingungen zu erfüllen: *
-a. * höhere Fachprüfung;
-b. * ausreichende Berufshaftpflichtversicherung;
-c. * Kenntnisse der Brandschutzvorschriften;
-d. * Gegenrecht des betreffenden Kantons bei ausserkantonalen Gesuchstellenden.
+a. *
+höhere Fachprüfung;
+b. *
+ausreichende Berufshaftpflichtversicherung;
+c. *
+Kenntnisse der Brandschutzvorschriften;
+d. *
+Gegenrecht des betreffenden Kantons bei ausserkantonalen Gesuchstellenden.
 3
 Die Zulassung kann mit Auflagen verbunden werden, insbesondere mit der
 Pflicht, die Kontroll- und Reinigungsarbeiten im ganzen Kanton, auch in abgelegenen Gebieten, zu verhältnismässigen Kosten auszuführen. *
 4
 Der Regierungsrat legt die für die Zulassungserteilung erforderlichen Voraussetzungen im Einzelnen fest und regelt die Anerkennung von ausserkantonalen Fähigkeitsausweisen bzw. Berufszulassungen. Er kann Richttarife
 für die Kaminfegertätigkeit festlegen. *
-Art. 18
 1
+
+Art. 18
 
 Dokumentations-, Melde- und Mitwirkungspflichten *
 
@@ -233,22 +231,26 @@ wärmetechnischen Anlagen erfolgt ist. *
 4
 Die Eigentümer bzw. Nutzer von wärmetechnischen Anlagen haben für die
 Kontrolle Zutritt zu gewähren. *
+1
 
-4
-
-V C/1/1
 Art. 19
 
 Entzug der Zulassung *
 
-1
-
 Die Zulassung für die Ausübung der Kaminfegertätigkeit kann entzogen
 werden, wenn deren Inhaber *
-a. * gegen Berufspflichten verstösst oder brandschutzrechtliche Bestimmungen verletzt;
-b. * die berufliche Stellung missbräuchlich ausnützt oder Handlungen vornimmt, die mit dem Kaminfegerdienst unvereinbar sind.
+a. *
+gegen Berufspflichten verstösst oder brandschutzrechtliche Bestimmungen verletzt;
+b. *
+die berufliche Stellung missbräuchlich ausnützt oder Handlungen
+vornimmt, die mit dem Kaminfegerdienst unvereinbar sind.
 2
 …… *
+1
+
+4
+
+V C/1/1
 Art. 20 *
 
 ……
@@ -258,8 +260,6 @@ Art. 20 *
 Art. 21 *
 
 Pflichten der Gemeinde
-
-1
 
 Die Gemeinden haben in Absprache mit dem Feuerwehrinspektorat die
 Feuerwehren zu organisieren und zu betreiben.
@@ -271,11 +271,11 @@ Der Regierungsrat kann die Zusammenarbeit oder die Zusammenlegung
 von Feuerwehren anordnen.
 4
 Die Gemeinden stellen für die wirksame Schadenbekämpfung eine ausreichende Löschwasserversorgung sicher.
+1
+
 Art. 22 *
 
 Aufgaben der Feuerwehren
-
-1
 
 Die Feuerwehren bekämpfen als Ersteinsatzelement Feuer-, Elementarund andere Schadenereignisse.
 2
@@ -285,43 +285,43 @@ Menschen und Tiere zu retten;
 b.
 Sach- und Umweltschäden zu begrenzen;
 c.
-unmittelbar drohende Schäden mit geeigneten Massnahmen abzuwenden;
+unmittelbar drohende Schäden mit geeigneten Massnahmen
+abzuwenden;
 d.
 Schadenereignisse zu bekämpfen;
 e.
-nach Bränden und Elementarereignissen jene Arbeiten zu besorgen,
-die erforderlich sind, um unmittelbare Gefahren zu mindern und soweit
-möglich zu beseitigen.
+nach Bränden und Elementarereignissen jene Arbeiten zu besorgen, die erforderlich sind, um unmittelbare Gefahren zu mindern
+und soweit möglich zu beseitigen.
 3
 Sie arbeiten in geeigneter Weise mit anderen Feuerwehren, den Einsatzdiensten des Bevölkerungsschutzes, weiteren Einsatzdiensten sowie kantonalen Verwaltungsstellen zusammen. *
-5
-
-V C/1/1
 4
-
 Die Feuerwehren leisten auch in andern Notfällen Hilfe, insbesondere wenn
 Personen gefährdet sind.
+1
+
 Art. 23 *
 
 Betriebsfeuerwehr
-
-1
 
 Die Glarnersach kann öffentlichen und privaten Betrieben gestatten oder
 sie bei erheblicher Brandgefahr auch verpflichten, auf eigene Kosten eine
 Feuerwehr zu unterhalten. *
 2
 Die Organisation und die Pflichten der Betriebsfeuerwehr sind in einem Reglement festzuhalten.
-3
+1
+
+5
+
+V C/1/1
 Bei gemeinsamen Einsätzen unterstehen die Betriebsfeuerwehren dem
 Kommando der zuständigen Feuerwehr.
 4
 Mitglieder einer Betriebsfeuerwehr sind feuerwehrpflichtig.
+3
+
 Art. 24 *
 
 Betrieb und Organisation *
-
-1
 
 Der Regierungsrat erlässt in Zusammenarbeit mit den Gemeinden nähere
 Vorschriften über den Betrieb und die Organisation der Feuerwehren, insbesondere regelt er *
@@ -335,66 +335,67 @@ d.
 die Alarmierung;
 e.
 die Aus- und Weiterbildung.
+1
+
 Art. 25 *
 
 Nachbarliche Hilfeleistung
 
-1
-
 Auf Verlangen unterstützt jede Feuerwehr andere Feuerwehren, welche ein
 Schadenereignis nicht allein bewältigen können. Diese Hilfeleistungen sind
 unentgeltlich.
-Art. 26 *
 1
+
+Art. 26 *
 
 Inanspruchnahme fremder Sachen
 
-Die Feuerwehren sind berechtigt, private Gebäude, Grundstücke, Fahrzeuge und Geräte für ihre Einsätze in Anspruch zu nehmen. Die Entschädi gungspflicht der Gemeinde bleibt vorbehalten.
+Die Feuerwehren sind berechtigt, private Gebäude, Grundstücke, Fahrzeuge und Geräte für ihre Einsätze in Anspruch zu nehmen. Die Entschädigungspflicht der Gemeinde bleibt vorbehalten.
 2
 Die Inanspruchnahme fremder Sachen für Übungen ist mit den betreffenden Eigentümern vorgängig abzusprechen.
+1
 
-6
-
-V C/1/1
 3.2. Feuerwehrpflicht *
 Art. 27 *
 
 Feuerwehrpflicht
-
-1
 
 Die Feuerwehrpflicht besteht für Frauen und Männer am Wohnsitz. Sie beginnt am 1. Januar des Jahres, in welchem das 18. Altersjahr vollendet wird
 und dauert bis zum 31. Dezember des Jahres, in welchem das 50. Altersjahr
 vollendet wird. *
 2
 Von der Feuerwehrpflicht im Sinne von Absatz 1 sind befreit: *
-a. * Personen, die mit jemandem in ungetrennter Ehe oder in ungetrennter
-eingetragener Partnerschaft leben, der Feuerwehr- oder Samariterdienst in einer Feuerwehr leistet;
-b. * Alleinerziehende mit Kindern bis zum erfüllten 14. Altersjahr.
-3
+a. *
+Personen, die mit jemandem in ungetrennter Ehe oder in ungetrennter eingetragener Partnerschaft leben, der Feuerwehr- oder
+Samariterdienst in einer Feuerwehr leistet;
+b. *
+Alleinerziehende mit Kindern bis zum erfüllten 14. Altersjahr.
+1
+
+6
+
+V C/1/1
 Das Feuerwehrinspektorat befreit in begründeten Ausnahmefällen von der
 Feuerwehrpflicht im Sinne von Absatz 1 sodann weitere Personen, insbesondere solche: *
 a.
-die bei Feuerwehreinsätzen eine amtliche Tätigkeit auszuführen haben;
+die bei Feuerwehreinsätzen eine amtliche Tätigkeit auszuführen
+haben;
 b.
 behinderungsbedingt dienstuntauglich sind.
+3
+
 Art. 28 *
 
 Erfüllung der Feuerwehrpflicht
 
-1
-
 Die Feuerwehrpflicht wird erfüllt durch die Leistung von Feuerwehr- oder
 Samariterdienst in einer Gemeinde-, Regional- oder Stützpunktfeuerwehr
 oder durch die Entrichtung einer jährlichen Ersatzabgabe. *
-a. * ……
-b. * ……
-c. * ……
+1
+
 Art. 29 *
 
 Feuerwehrdienst
-
-1
 
 Die Gemeinden bestimmen, wer Feuerwehrdienst zu leisten hat. Dabei sind
 der Bedarf, die beruflichen und persönlichen Fähigkeiten und Verhältnisse
@@ -403,60 +404,59 @@ zu berücksichtigen.
 Der Feuerwehrdienst wird erfüllt durch Übungen, Aus- und Weiterbildungskurse und Ernstfalleinsätze.
 3
 Die Gemeinden sorgen für den Versicherungsschutz der Feuerwehrdienstleistenden.
+1
+
 Art. 30 *
 
 Feuerwehrersatzabgabe
 
-1
-
-Die Feuerwehrersatzabgabe beträgt mindestens 80 Franken und höchstens 400 Franken pro pflichtige Person und Jahr; befreite Personen haben
-keine Feuerwehrersatzabgabe zu entrichten. *
+Die Feuerwehrersatzabgabe beträgt mindestens 80 Franken und höchstens
+400 Franken pro pflichtige Person und Jahr; befreite Personen haben keine
+Feuerwehrersatzabgabe zu entrichten. *
 2
 Der Regierungsrat erlässt einen nach Massgabe des steuerbaren Einkommens gestaffelten Tarif. *
-
-7
-
-V C/1/1
 3
-
 Bei in ungetrennter Ehe oder in ungetrennter Partnerschaft lebenden Personen wird die Abgabe aufgrund des gemeinsamen steuerbaren Einkommens zusammen erhoben. *
 4
-Vollendet die ältere der in ungetrennter Ehe oder in ungetrennter Partnerschaft lebenden Personen das 50. Altersjahr, fällt die Abgabe für beide Personen weg. *
+Vollendet die ältere der in ungetrennter Ehe oder in ungetrennter Partner schaft lebenden Personen das 50. Altersjahr, fällt die Abgabe für beide Personen weg. *
 5
 Der Regierungsrat regelt den Bezug der Abgabe und deren Überweisung
 an die Gemeinden und die Glarnersach gemäss dem nach Artikel 39 festzulegenden Schlüssel. Er bezeichnet insbesondere die hierfür zuständigen
 Verwaltungsbehörden. *
+1
+
 Art. 31 *
 
 Hilfeleistungspflicht von Privatpersonen
 
-1
-
 In besonderen Fällen können Privatpersonen, welche keinen Feuerwehrdienst leisten, von der Gemeinde zur Hilfeleistung verpflichtet werden.
 2
 Die Gemeinden sorgen für deren Versicherungsschutz.
+1
+
+7
+
+V C/1/1
 Art. 32 *
 
 Entschädigungen
-
-1
 
 Der Regierungsrat regelt die Entschädigung von:
 a.
 Feuerwehrdienstleistenden;
 b.
 Arbeitgebern, die Feuerwehrdienstleistende freistellen.
+1
+
 Art. 33 *
 
 Disziplinarordnung
 
-1
-
 Disziplinarvergehen von Feuerwehrdienstleistenden werden durch die zuständige Gemeinde mit Verweis, Busse oder Ausschluss geahndet. Der Regierungsrat regelt die Einzelheiten.
+1
 
 3.3. Feuerwehrinspektorat
 Art. 34 *
-1
 
 Aufgaben
 
@@ -468,8 +468,7 @@ Koordination und Aufsicht der Feuerwehren;
 b.
 Durchführung von Kontrollen und Inspektionen bei den Feuerwehren;
 c.
-regelmässige Information der Gemeinden über die Einsatzbereitschaft
-ihrer Feuerwehr;
+regelmässige Information der Gemeinden über die Einsatzbereitschaft ihrer Feuerwehr;
 d.
 Beratung von Gemeinden und Feuerwehren;
 e.
@@ -481,34 +480,30 @@ Durchführung von koordinierten Beschaffungen;
 h.
 Organisation und Durchführung von kantonalen und regionalen
 Feuerwehrkursen;
-
-8
-
-V C/1/1
 i.
-k.
-l.
-m.
-n.
-
 Unterstützung der Feuerwehren und deren Einsatzleiter bei Ernstfalleinsätzen;
+k.
 Rekrutierung, Ausbildung und Einsatz von Feuerwehrinstruktoren;
+l.
 Verbindung zum Schweizerischen und Kantonalen Feuerwehrverband;
-laufende Überprüfung, Anpassung und Optimierung der kantonalen
-Feuerwehrstrukturen in Zusammenarbeit mit den Gemeinden;
+m.
+laufende Überprüfung, Anpassung und Optimierung der kantonalen Feuerwehrstrukturen in Zusammenarbeit mit den Gemeinden;
+n.
 Unterstützung von Jugendfeuerwehrorganisationen.
+1
 
 Art. 35 *
 
 Kompetenzen
 
-1
-
 Für die Erfüllung seiner Aufgaben stehen dem Feuerwehrinspektorat folgende Kompetenzen zu:
 a.
-Kontroll- und Einsichtsrecht (Organisation, Administration, Finanzen
-usw.) der Feuerwehren;
-b.
+Kontroll- und Einsichtsrecht (Organisation, Administration, Finanzen usw.) der Feuerwehren;
+1
+
+8
+
+V C/1/1
 Anordnung von Massnahmen, wenn die Einsatzbereitschaft einer
 Feuerwehr erheblich gefährdet ist und die zuständigen Gemeinden
 nicht für eine rechtzeitige Behebung des Missstandes sorgen;
@@ -516,27 +511,26 @@ c.
 Anordnung von dringenden Massnahmen bei Ernstfalleinsätzen.
 2
 Allfällige Kosten von angeordneten Massnahmen sind durch die zuständigen Gemeinden zu tragen.
+b.
+
 Art. 36 *
 
 Feuerwehrinstruktoren
 
-1
-
 Dem Feuerwehrinspektor stehen zur Erfüllung seiner Aufgaben nebenamtliche Feuerwehrinstruktoren zur Verfügung.
+1
 
 4. Finanzierung
 Art. 37
 
 Grundsatz
 
+Für die Erfüllung ihrer Aufgaben gemäss diesem Gesetz führt die Glarnersach je eine separate Rechnung für den Bereich Schadenverhütung (Prävention) und Schadenbekämpfung (Intervention/Feuerwehr). *
 1
 
-Für die Erfüllung ihrer Aufgaben gemäss diesem Gesetz führt die Glarnersach je eine separate Rechnung für den Bereich Schadenverhütung (Prävention) und Schadenbekämpfung (Intervention/Feuerwehr). *
 Art. 38 *
 
 Herkunft der Mittel
-
-1
 
 Zur Finanzierung der Aufgaben dieses Gesetzes dienen folgende Mittel:
 a.
@@ -551,37 +545,41 @@ e.
 Feuerwehrbussen;
 f.
 weitere Einnahmen.
+1
 
-9
-
-V C/1/1
 Art. 39 *
 
 Verwendung der Feuerwehrersatzabgabe
 
-1
-
 Die Feuerwehrersatzabgabe wird auf die Feuerwehren und die Glarnersach
 aufgeteilt. *
 2
-Der Regierungsrat legt aufgrund der jeweiligen Finanzsituation im
-Feuerwehrwesen die Aufteilung der Feuerwehrersatzabgabe jährlich fest.
-Der Anteil für die Glarnersach beträgt zwischen 25 und 50 Prozent. *
+Der Regierungsrat legt aufgrund der jeweiligen Finanzsituation im Feuerwehrwesen die Aufteilung der Feuerwehrersatzabgabe jährlich fest. Der Anteil für die Glarnersach beträgt zwischen 25 und 50 Prozent. *
+1
+
 Art. 40 *
 
 Brandschutzabgabe
 
-1
-
 Jeder Gebäudeeigentümer hat eine zweckgebundene Brandschutzabgabe
 zu entrichten. Diese beträgt: *
-a. * 10 Rappen je 1000 Franken Versicherungssumme für Hotels und industrielle Gebäude;
-b. * 15 Rappen je 1000 Franken Versicherungssumme für alle übrigen Gebäude.
-2
+a. *
+10 Rappen je 1000 Franken Versicherungssumme für Hotels und
+industrielle Gebäude;
+b. *
+15 Rappen je 1000 Franken Versicherungssumme für alle übrigen
+Gebäude.
+1
+
+9
+
+V C/1/1
 Für Betriebe, welche eine Betriebsfeuerwehr oder eine Betriebslöschgruppe nach den geltenden Brandschutzvorschriften betreiben, gelten folgende
 Ermässigungen: *
-a. * 25 Prozent für Betriebslöschgruppen;
-b. * 50 Prozent für Betriebsfeuerwehren.
+a. *
+25 Prozent für Betriebslöschgruppen;
+b. *
+50 Prozent für Betriebsfeuerwehren.
 3
 Als Industrie- und Hotelbauten gelten Gebäude gemäss Artikel 21 des
 Sachversicherungsgesetzes. *
@@ -590,60 +588,58 @@ Der Einzug der Brandschutzabgabe erfolgt durch die Glarnersach und
 fliesst dieser für die Erfüllung ihrer Aufgaben gemäss diesem Gesetz zu. Der
 Verwaltungsrat bestimmt über die Aufteilung in die Bereiche Prävention und
 Intervention. *
+2
+
 Art. 41 *
 
 Versicherungsbeiträge
 
+Beiträge der Privatversicherungen gemäss den Bestimmungen des Bundesgesetzes betreffend die Aufsicht über die privaten Versicherungseinrichtungen fliessen der Glarnersach zu. *
 1
 
-Beiträge der Privatversicherungen gemäss den Bestimmungen des Bundesgesetzes betreffend die Aufsicht über die privaten Versicherungseinrichtungen fliessen der Glarnersach zu. *
 Art. 42 *
-1
 
 Einsatzkosten
 
 Soweit nicht vorsätzlich oder grobfahrlässig herbeigeführt, sind folgende
 Hilfeleistungen der Feuerwehr unentgeltlich: *
 a.
-Einsätze bei Feuer- und Elementarschäden an Gebäuden, für welche
-die Brandschutzabgabe gemäss Artikel 40 entrichtet wird;
+Einsätze bei Feuer- und Elementarschäden an Gebäuden, für welche die Brandschutzabgabe gemäss Artikel 40 entrichtet wird;
 b.
 Einsätze bei Elementarereignissen.
 1a
-In den übrigen Fällen ist der Verursacher, und, wenn kein solcher feststell bar ist, derjenige, dem die Sachherrschaft zukommt, für die Feuerwehreinsätze kostenpflichtig. *
+In den übrigen Fällen ist der Verursacher, und, wenn kein solcher feststellbar ist, derjenige, dem die Sachherrschaft zukommt, für die Feuerwehreinsätze kostenpflichtig. *
 2
 Die Grundsätze des Schadenersatzrechts des Obligationenrechts gelten
 sinngemäss. In Härtefällen kann die Kostenpflicht ermässigt oder von ihr
 gänzlich entbunden werden. *
-10
-
-V C/1/1
 3
-
 Einsätze für Fehl- und Falschalarme können den Verursachern verrechnet
 werden.
 4
 Die verrechneten Einsatzkosten fliessen den Feuerwehren zu.
+1
+
 Art. 43 *
 
 Feuerwehrbussen
 
+Die durch die Gemeinden ausgefällten Feuerwehrbussen fliessen den Feuerwehren zu.
 1
 
-Die durch die Gemeinden ausgefällten Feuerwehrbussen fliessen den
-Feuerwehren zu.
 Art. 44 *
 
 Weitere Einnahmen
 
+Kapitalerträge und Einnahmen aus der Verrechnung von besonderen Leistungen fliessen der entsprechenden Rechnung zu.
 1
 
-Kapitalerträge und Einnahmen aus der Verrechnung von besonderen Leistungen fliessen der entsprechenden Rechnung zu.
+10
+
+V C/1/1
 Art. 45 *
 
 Mittelverwendung durch die Glarnersach *
-
-1
 
 Die Glarnersach verwendet ihre Mittel für: *
 a.
@@ -655,7 +651,7 @@ die zentrale Aus- und Weiterbildung von Feuerwehrdienstleistenden;
 d.
 den Solidaritätsausgleich;
 e.
-besondere Aufwendungen, die der Schadenverhütung und -bekämpfung dienen.
+besondere Aufwendungen, die der Schadenverhütung und bekämpfung dienen.
 2
 Betriebs- und Unterhaltskosten von kantonalen Feuerwehrmitteln können
 den Feuerwehren nach Verursacherprinzip in Rechnung gestellt werden.
@@ -672,29 +668,25 @@ den Ausbau und die Verbesserung von Löschwasserversorgungen;
 d.
 die freiwillige Verbesserung des Brandschutzes in Gebäuden;
 e.
-Institutionen und Personen, die auf dem Gebiet der Schadenverhütung
-und -bekämpfung tätig sind.
+Institutionen und Personen, die auf dem Gebiet der Schadenverhütung und -bekämpfung tätig sind.
 4
-Die für die Aufsicht über die Glarnersach zuständige Behörde regelt die
-Anspruchsberechtigung. *
+Der Verwaltungsrat der Glarnersach regelt die Anspruchsberechtigung. *
+1
+
 Art. 46 *
 
 Mittelverwendung durch die Feuerwehr
-
-1
 
 Die Gemeinden betreiben mit ihren Mitteln die Feuerwehren. Sie führen
 dazu eine Spezialfinanzierung.
 2
 Finanzierungsüberschüsse sind für die Verzinsung und Rückzahlung von
-getätigten Investitionen zu verwenden oder der Reserve Verpflichtung Spezialfinanzierung Feuerwehr zuzuführen.
+getätigten Investitionen zu verwenden oder der Reserve Verpflichtung
+Spezialfinanzierung Feuerwehr zuzuführen.
 3
 Finanzierungsdefizite werden gemäss folgender Reihenfolge ausgeglichen:
 a.
 durch die Reserve Verpflichtung Spezialfinanzierung Feuerwehr;
-11
-
-V C/1/1
 b.
 durch den Solidaritätsausgleich;
 c.
@@ -705,13 +697,19 @@ Die Reserve Verpflichtung Spezialfinanzierung Feuerwehr darf nur für Finanzieru
 Die Gemeinden erstellen Budget und Rechnung für die Feuerwehr nach
 Massgabe der Vorschriften des Gemeindehaushaltgesetzes 1) sowie nach
 den Vorgaben des Feuerwehrinspektorates.
+1
 
+1)
+
+GS VI A/1/3
+
+11
+
+V C/1/1
 5. Rechtsschutz, Strafbestimmungen
 Art. 47 *
 
 Rechtsschutz
-
-1
 
 Gegen Verfügungen der Kantonalen Sachversicherung bzw. der Glarnersach oder des Feuerwehrinspektorates, die gestützt auf dieses Gesetz ergehen, kann bei dieser innert 30 Tagen nach Zustellung Einsprache erhoben
 werden. Die Einsprache muss schriftlich erfolgen und einen Antrag mit kurzer Begründung enthalten. Allfällige Beweismittel sind beizulegen oder zu
@@ -721,63 +719,60 @@ Gegen den Einspracheentscheid kann innert 30 Tagen nach Zustellung Beschwerde be
 3
 Die Einspracheentscheide betreffend Beiträge gemäss Artikel 45 Absatz 3
 sind nicht an das Verwaltungsgericht weiterziehbar. *
+1
+
 Art. 48 *
 
 Strafbestimmungen
-
-1
 
 Widerhandlungen gegen die Vorschriften dieses Gesetzes und der dazugehörenden Ausführungsbestimmungen sowie gegen Einzelverfügungen werden durch den zuständigen Richter mit Busse oder Haft bestraft, soweit
 nicht andere Strafbestimmungen anwendbar sind.
 2
 Disziplinarische Massnahmen der zuständigen Behörde bleiben vorbehalten.
+1
 
 6. Übergangs- und Schlussbestimmungen
 Art. 49 *
 
 Vollzugsbestimmungen *
 
-1
-
 Der Regierungsrat kann dem Verwaltungsrat der Glarnersach in Ergänzung
 zu den von ihm erlassenen Vollzugsbestimmungen die Regelung fachtechnischer Bereiche übertragen, wie Brandschutzkontrollen, Kaminfegerwesen,
 Anforderungen an Aus- und Weiterbildung der Feuerwehren sowie deren Organisation. *
-2
+2–3
 …… *
-3
-…… *
-1)
-
-12
-
-GS VI A/1/3
-
-V C/1/1
-Art. 49a * Übergangsbestimmungen
 1
 
+Art. 49a * Übergangsbestimmungen
 Werden Bauten, Anlagen und Einrichtungen erweitert, geändert oder einem
 neuen Zweck zugeführt, müssen sie, soweit zumutbar, den neuen Vorschriften angepasst werden.
 2
-Bauten, Anlagen und Einrichtungen, die vor dem Inkrafttreten dieser Gesetzesrevision erstellt wurden, sind den neuen Bestimmungen innert nützlicher Frist anzupassen, wenn die Schadengefahr besonders gross ist.
+Bauten, Anlagen und Einrichtungen, die vor dem Inkrafttreten dieser Gesetzesrevision erstellt wurden, sind den neuen Bestimmungen innert nützlicher
+Frist anzupassen, wenn die Schadengefahr besonders gross ist.
 3
 Von der Feuerwehrpflicht befreit sind diejenigen Personen, die aufgrund
 des bisherigen Rechts aus der Feuerwehrpflicht entlassen wurden.
-4
+1
+
+12
+
+V C/1/1
 Im Zeitpunkt des Inkrafttretens dieser Gesetzesrevision hängige Verfahren
 oder Geschäfte werden nach dem alten Recht behandelt.
 5
 Die nach bisherigem Recht im Kanton zugelassenen Kaminfeger erhalten
 ohne Gesuch eine Zulassung, vorbehältlich des Gegenrechts gemäss Artikel 17 Absatz 2 Buchstabe d. Im Übrigen gelten für sie die Bestimmungen
 dieser Gesetzesrevision mit deren Inkrafttreten.
+4
+
 Art. 50 *
 
 Aufhebung bisherigen Rechts
 
-1
-
 Das Gesetz vom 6. Mai 1979 über den Brandschutz und die Feuerwehr
 wird aufgehoben.
+1
+
 Art. 51 *
 1
 
@@ -2239,6 +2234,16 @@ eingefügt
 
 SBE 2013 22
 
+04.05.2014
+
+01.09.2014
+
+Art. 45 Abs. 4
+
+geändert
+
+SBE 2014 41
+
 17
 
 V C/1/1
@@ -3522,6 +3527,16 @@ Art. 45 Abs. 4
 geändert
 
 SBE 2013 22
+
+Art. 45 Abs. 4
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 41
 
 Art. 46
 
