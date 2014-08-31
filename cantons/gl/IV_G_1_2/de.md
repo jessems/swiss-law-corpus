@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV G/1/2"
 title: "Kantonale Natur- und Heimatschutzverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/1/2/versions/949/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/1/2/versions/1672/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7444"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV G/1/2
 
 Kantonale Natur- und Heimatschutzverordnung
 
-Vom 02.10.1991 (Stand 01.01.2011)
+Vom 02.10.1991 (Stand 01.09.2014)
 
 Der Landrat,
 
@@ -225,7 +225,7 @@ beschliesst:
 
 <sup>1</sup> Ausgrabungen von bzw. Untersuchungen an geschichtlichen Stätten oder naturwissenschaftlich besonders bedeutsamen Objekten bedürfen der Bewilligung der zuständigen kantonalen Verwaltungsbehörde.
 
-<sup>2</sup> Funde von herrenlosen Naturkörpern oder von Altertümern, die von erheblichem wissenschaftlichem Wert sein könnten (Art. 724 ZGB), sind der zuständigen kantonalen Verwaltungsbehörde sofort anzuzeigen.
+<sup>2</sup> Funde von herrenlosen Naturkörpern oder von Altertümern, die von wissenschaftlichem Wert sein könnten (Art. 724 ZGB), sind der zuständigen kantonalen Verwaltungsbehörde sofort anzuzeigen. \*
 
 # 5. Beiträge und Abgeltungen
 
@@ -405,6 +405,7 @@ SBE V/2 59
 | 23.01.2008 | 01.01.2008 | Art. 36 Abs. 4 | geändert | SBE X/7 440 |
 | 24.11.2010 | 01.01.2011 | Art. 31 Abs. 2 | geändert | SBE XI/7 490 |
 | 24.11.2010 | 01.01.2011 | Art. 34 Abs. 2 | geändert | SBE XI/7 490 |
+| 25.06.2014 | 01.09.2014 | Art. 25 Abs. 2 | geändert | SBE 2014 49 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -434,6 +435,7 @@ SBE V/2 59
 | Art. 23a | 15.02.2006 | 07.05.2006 | eingefügt | SBE IX/6 289 |
 | Art. 24 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 289 |
 | Art. 25 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 289 |
+| Art. 25 Abs. 2 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 49 |
 | Art. 26 Abs. 1 | 23.01.2008 | 01.01.2008 | geändert | SBE X/7 440 |
 | Art. 26 Abs. 2 | 23.01.2008 | 01.01.2008 | geändert | SBE X/7 440 |
 | Art. 26 Abs. 3 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 289 |
