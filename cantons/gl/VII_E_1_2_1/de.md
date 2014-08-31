@@ -1,17 +1,18 @@
 ---
 jurisdiction: "GL"
 number: "VII E/1/2/1"
-title: "Vollzugsverordnung zur Energiegesetzgebung"
+title: "Verordnung über den Vollzug der Energiegesetzgebung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/38619/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/194262/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7581"
 format: "pdf"
 ---
 
 VII E/1/2/1
-Vollzugsverordnung zur Energiegesetzgebung *
-Vom 4. September 2001 (Stand 1. Januar 2010)
+Verordnung über den Vollzug der
+Energiegesetzgebung *
+Vom 4. September 2001 (Stand 1. September 2014)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung, das Energiegesetz vom 7. Mai 2000 und die Verordnung vom 27. Juni 2001 zum Energiegesetz1), *
@@ -22,8 +23,6 @@ Art. 1a *
 
 Departement für Bau und Umwelt
 
-1
-
 Das Departement für Bau und Umwelt (Departement) ist das zuständige
 Departement im Sinne des Energiegesetzes und der Verordnung zum Energiegesetz.
 2
@@ -33,39 +32,40 @@ und in dieser Verordnung zugewiesenen Aufgaben wahr.
 Es ist zudem zuständige Behörde nach der Bundesgesetzgebung über die
 Energie und für alle Fragen zuständig, soweit in den kantonalen Erlassen
 über das Energiewesen keine andere Behörde bezeichnet ist.
+1
+
 Art. 1b *
 
 Abteilung Umweltschutz und Energie
-
-1
 
 Die Abteilung Umweltschutz und Energie nimmt alle Aufgaben wahr, die im
 Energiegesetz und der Verordnung zum Energiegesetz der zuständigen
 kantonalen Verwaltungsbehörde zugewiesen sind, soweit nicht ausdrücklich
 etwas anderes vorgesehen ist.
+1
+
 Art. 1c *
 
 Energiefachstelle; Energieberatung
-
-1
 
 Die Abteilung Umweltschutz und Energie führt die Energiefachstelle.
 Die Energiefachstelle sorgt für die Information und Beratung über den
 sparsamen, rationellen und umweltschonenden Einsatz von Energie sowie
 die Nutzung erneuerbarer Energien. Das Departement kann diese Aufgabe
 durch Leistungsvereinbarung auf Dritte übertragen.
+1
 2
 
 Art. 1d *
 
 Energieversorgung
 
-1
-
 Das Departement Bau und Umwelt ist zuständig für die Bewilligung der
 Neuerstellung oder Erweiterung einer Anlage zur Gewinnung von Energie mit
 einer elektrischen Leistung von mehr als 200 kW bis 1 MW (Art. 3 Abs. 1
 Energiegesetz).
+1
+
 1)
 
 GS I A/1/1; VII E/1/1; VII E/1/2
@@ -80,8 +80,6 @@ Art. 1
 
 Begriffe
 
-1
-
 Die Begriffsdefinitionen in Artikel 1 der Energieverordnung des Bundes
 (EnV) sowie in Ziffer 1 («Verständigung») der SIA Norm 380/1 (Ausgabe
 2009), gelten, soweit sie in der vorliegenden Verordnung vorkommen, analog. *
@@ -89,38 +87,37 @@ Die Begriffsdefinitionen in Artikel 1 der Energieverordnung des Bundes
 Darüber hinaus bedeuten in dieser Verordnung:
 a.
 Baute/Gebäude: im Erdboden eingelassene oder darauf stehende,
-künstlich geschaffene, auf Dauer angelegte bauliche Einrichtung, die
-einen Raum zum Schutz von Menschen und Sachen gegen äussere,
-namentlich atmosphärische Einflüsse mehr oder weniger vollständig
-abschliesst; darunter fallen auch Fahrnisbauten, sofern sie über einen
-längeren Zeitraum ortsfest verwendet werden;
+künstlich geschaffene, auf Dauer angelegte bauliche Einrichtung,
+die einen Raum zum Schutz von Menschen und Sachen gegen
+äussere, namentlich atmosphärische Einflüsse mehr oder weniger
+vollständig abschliesst; darunter fallen auch Fahrnisbauten, sofern
+sie über einen längeren Zeitraum ortsfest verwendet werden;
 b.
-Anlage: künstlich geschaffene und auf Dauer angelegte Einrichtung,
-die in fester Beziehung zum Erdboden steht und keine Baute darstellt,
-wie beispielsweise Rampen, Parkplätze, Sportplätze, Schiessplätze,
-Seilbahnen usw.;
+Anlage: künstlich geschaffene und auf Dauer angelegte Einrichtung, die in fester Beziehung zum Erdboden steht und keine Baute
+darstellt, wie beispielsweise Rampen, Parkplätze, Sportplätze,
+Schiessplätze, Seilbahnen usw.;
 c.
-Ausstattungen und Ausrüstungen/haustechnische Anlagen: energierelevante Installationen, die im Zusammenhang mit einer Baute oder Anlage stehen;
+Ausstattungen und Ausrüstungen/haustechnische Anlagen: energierelevante Installationen, die im Zusammenhang mit einer Baute
+oder Anlage stehen;
 d.
 vom Umbau betroffen: ein Bauteil gilt als «vom Umbau betroffen»,
 wenn an ihm mehr als blosse Oberflächen-Auffrischungs- oder Reparaturarbeiten vorgenommen werden;
 e.
-von der Umnutzung betroffen: ein Bauteil gilt als «von der Umnutzung
-betroffen», wenn daran durch die Umnutzung die Temperaturdifferenz
-aufgrund der Standardnutzung verändert wird.
+von der Umnutzung betroffen: ein Bauteil gilt als «von der Umnutzung betroffen», wenn daran durch die Umnutzung die Temperaturdifferenz aufgrund der Standardnutzung verändert wird.
+1
+
 Art. 2 *
 
 Stand der Technik
 
-1
-
 Die gemäss dieser Verordnung notwendigen energetischen und raumlufthygienischen Massnahmen sind nach dem Stand der Technik zu planen und
 auszuführen. Soweit Gesetz und Verordnung nichts anderes bestimmen,
 gelten als Stand der Technik die Anforderungen und Rechenmethoden der
-geltenden Normen und Empfehlungen der Fachorganisationen und der Konferenz
-Kantonaler
-Energiedirektoren/Energiefachstellenkonferenz
-(EnDK/EnFK). Diese werden regelmässig von der zuständigen Behörde bezeichnet und öffentlich publiziert.
+geltenden Normen und Empfehlungen der Fachorganisationen und der Konferenz Kantonaler Energiedirektoren/Energiefachstellenkonferenz (EnDK/
+EnFK). Diese werden regelmässig von der zuständigen Behörde bezeichnet
+und öffentlich publiziert.
+1
+
 Art. 2a *
 
 2
@@ -133,21 +130,25 @@ Art. 3 *
 
 Anforderungen und Nachweis winterlicher Wärmeschutz
 
-1
-
 Die Anforderungen an den Wärmeschutz von Gebäuden richten sich – ausser bei Kühlräumen, Gewächshäusern und Traglufthallen – nach den Absätzen 2–4.
 2
 Für den Nachweis eines ausreichenden Wärmeschutzes sind in der Norm
 SIA 380/1 «Thermische Energie im Hochbau», Ausgabe 2009, zwei Verfahren
 definiert. Diese sind mit folgenden Einschränkungen anzuwenden:
 a.
-Einhaltung von Einzelanforderungen an die Wärmedämmung der einzelnen Teile der Gebäudehülle:
+Einhaltung von Einzelanforderungen an die Wärmedämmung der
+einzelnen Teile der Gebäudehülle:
 1.
-für Neubauten und für neue Bauteile bei Umbauten und Umnutzungen gelten die Anforderungen gemäss Anhang 2;
+für Neubauten und für neue Bauteile bei Umbauten und
+Umnutzungen gelten die Anforderungen gemäss Anhang
+2;
 2.
-für alle vom Umbau oder von der Umnutzung betroffenen Bauteile gelten die Anforderungen gemäss Anhang 3;
+für alle vom Umbau oder von der Umnutzung betroffenen Bauteile gelten die Anforderungen gemäss Anhang
+3;
 b.
-Einhaltung einer Systemanforderung in Form eines spezifischen Heizwärmebedarfs: die Berechnung der Anforderung erfolgt mit den Werten gemäss Anhang 4.
+Einhaltung einer Systemanforderung in Form eines spezifischen
+Heizwärmebedarfs: die Berechnung der Anforderung erfolgt mit
+den Werten gemäss Anhang 4.
 3
 Beim Systemnachweis sind für den ganzen Kanton die Daten der Klimastation Glarus zu verwenden (Anhang 1). Auf eine Klimakorrektur der Grenzwerte bei den Einzelanforderungen wird verzichtet. Beim Systemnachweis gilt
 der mit den Werten von Anhang 4 errechnete Grenzwert für eine Jahresmitteltemperatur von 8,5° C. Er wird um 8 Prozent pro K höhere oder tiefere
@@ -159,19 +160,20 @@ betroffen werden. Die vom Umbau oder der Umnutzung nicht betroffenen
 Räume können ebenfalls in den Systemnachweis einbezogen werden. Der
 Heizwärmebedarf darf den in früher erteilten Baubewilligungen, direkt oder
 indirekt über Einzelanforderungen, geforderten Grenzwert nicht überschreiten.
+1
+
 Art. 3a *
 
 Anforderungen und Nachweis sommerlicher Wärmeschutz
 
-1
-
 Der sommerliche Wärmeschutz von Gebäuden ist nachzuweisen.
-2
 Bei gekühlten Räumen oder bei Räumen, bei welchen eine Kühlung notwendig oder erwünscht ist, sind die Anforderungen an den g-Wert, die
 Steuerung und die Windfestigkeit des Sonnenschutzes nach dem Stand der
 Technik einzuhalten.
 3
 Bei den anderen Räumen sind die Anforderungen an den g-Wert des Sonnenschutzes nach dem Stand der Technik einzuhalten.
+1
+2
 
 3
 
@@ -180,8 +182,6 @@ Art. 3b *
 
 Befreiung / Erleichterungen
 
-1
-
 Erleichterungen von den Anforderungen an den winterlichen Wärmeschutz
 der Gebäudehülle gemäss Artikel 3 sind möglich bei:
 a.
@@ -189,27 +189,32 @@ Gebäuden, die auf weniger als 10° C aktiv beheizt werden, ausgenommen Kühlrä
 b.
 Kühlräumen, die nicht auf unter 8° C aktiv gekühlt werden;
 c.
-Bauten, deren Baubewilligung auf maximal drei Jahre befristet ist (provisorische Bauten).
+Bauten, deren Baubewilligung auf maximal drei Jahre befristet ist
+(provisorische Bauten).
 2
 Von den Anforderungen an den winterlichen Wärmeschutz der Gebäudehülle (Art. 3) sind befreit: Umnutzungen, wenn damit keine Erhöhung oder
-Absenkung der Raumlufttemperaturen verbunden ist und somit keine höhere Temperaturdifferenz bei der thermischen Gebäudehülle entsteht.
+Absenkung der Raumlufttemperaturen verbunden ist und somit keine höhere
+Temperaturdifferenz bei der thermischen Gebäudehülle entsteht.
 3
 Von den Anforderungen an den sommerlichen Wärmeschutz der Gebäudehülle gemäss Artikel 3a sind befreit:
 a.
-Bauten, deren Baubewilligung auf maximal drei Jahre befristet ist (provisorische Bauten);
+Bauten, deren Baubewilligung auf maximal drei Jahre befristet ist
+(provisorische Bauten);
 b.
 Umnutzungen, wenn damit keine Räume neu unter Artikel 3a fallen;
 c.
-Vorhaben, für die mit einem anerkannten Rechenverfahren nachgewiesen wird, dass kein erhöhter Energieverbrauch auftreten wird.
+Vorhaben, für die mit einem anerkannten Rechenverfahren nachgewiesen wird, dass kein erhöhter Energieverbrauch auftreten
+wird.
+1
+
 Art. 4
 
 Kühlräume
 
-1
-
 Bei Kühlräumen, die auf weniger als 8° C gekühlt werden, darf der mittlere
 Wärmezufluss durch die umschliessenden Bauteile 5 W/m² nicht überschreiten. Für die entsprechende Berechnung ist von der Auslegungstemperatur
-des Kühlraumes einerseits und den folgenden Umgebungstemperaturen andererseits auszugehen: *
+des Kühlraumes einerseits und den folgenden Umgebungstemperaturen
+andererseits auszugehen: *
 a.
 in beheizten Räumen: Auslegungstemperatur für die Beheizung;
 b.
@@ -219,8 +224,9 @@ gegen Erdreich oder ungeheizte Räume: 10° C.
 2
 Für Kühl- und Tiefkühlräume mit weniger als 30 m³ Nutzvolumen sind die
 Anforderungen auch erfüllt, wenn die umschliessenden Bauteile einen mittleren U-Wert von U ≤ 0,15 W/m²K einhalten.
-Art. 5 *
 1
+
+Art. 5 *
 
 Gewächshäuser und beheizte Traglufthallen
 
@@ -228,6 +234,7 @@ Gewerbliche und landwirtschaftliche Gewächshäuser, in denen für die Aufzucht,
 2
 Für beheizte Traglufthallen gelten die Anforderungen gemäss Empfehlung
 EnFK «Beheizte Traglufthallen».
+1
 
 4
 
@@ -237,26 +244,24 @@ Art. 6 *
 
 Wassererwärmer und Wärmespeicher
 
-1
-
 Wassererwärmer sind für eine Betriebstemperatur von maximal 60° C auszulegen. Ausgenommen sind Wassererwärmer, deren Temperatur aus
 betrieblichen oder aus hygienischen Gründen höher sein muss.
+1
+
 Art. 6a *
 
 Wärmedämmung von lüftungstechnischen Anlagen
-
-1
 
 Luftkanäle, Rohre und Geräte von Lüftungs- und Klimaanlagen müssen je
 nach Temperaturdifferenz im Auslegungsfall und λ-Wert des Dämmmaterials
 gemäss Anhang 5 gegen Wärmeübertragung (Wärmeverlust und Wärmeaufnahme) geschützt werden. In begründeten Fällen wie z. B. bei Kreuzungen,
 Wand- und Deckendurchbrüchen, wenig benutzten Leitungen mit Klappen
 im Bereich der thermischen Hülle sowie bei Platzproblemen bei Erneuerungen und Sanierungen können die Dämmstärken reduziert werden.
+1
+
 Art. 6b *
 
 Kühlen, Be- und Entfeuchten
-
-1
 
 Die Installation neuer Anlagen sowie der Ersatz bestehender Anlagen für
 Kühlung, Be- und Entfeuchtung ist immer zulässig, wenn der elektrische
@@ -268,11 +273,11 @@ nach dem Stand der Technik auszulegen und zu betreiben.
 3
 Bei Anlagen, welche nicht unter Absatz 1 fallen, müssen die Auslegung und
 der Betrieb einer allfälligen Befeuchtung nach dem Stand der Technik erfolgen.
+1
+
 Art. 7
 
 Wärmeverteilung und -abgabe
-
-1
 
 Die Vorlauftemperaturen für neue oder ersetzte Wärmeabgabesysteme
 dürfen bei der massgebenden Auslegetemperatur höchstens 50° C betragen. Ausgenommen sind Hallenheizungen mittels Bandstrahler sowie Heizungssysteme für Gewächshäuser und Ähnliches, sofern diese nachgewiesenermassen eine höhere Vorlauftemperatur benötigen.
@@ -284,16 +289,19 @@ inklusive Armaturen und Pumpen sind durchgehend mindestens mit den
 Dämmstärken gemäss Anhang 6 gegen Wärmeverluste zu dämmen: *
 a.
 Verteilleitungen der Heizung in unbeheizten Räumen;
+1
+
 5
 
 VII E/1/2/1
-Warmwasserleitungen in unbeheizten Räumen, ausgenommen Stichleitungen ohne Begleitheizungen zu einzelnen Zapfstellen;
+Warmwasserleitungen in unbeheizten Räumen, ausgenommen
+Stichleitungen ohne Begleitheizungen zu einzelnen Zapfstellen;
 c.
 Warmwasserleitungen von Zirkulationssystemen oder Warmwasserleitungen mit Begleitheizungen in beheizten Räumen;
 d.
 Warmwasserleitungen vom Speicher bis zum Verteiler (inkl. Verteiler).
 4
-In begründeten Fällen wie z. B. bei Kreuzungen, Wand- und Deckendurch brüchen, bei maximalen Vorlauftemperaturen von 30° C und bei Armaturen,
+In begründeten Fällen wie z. B. bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen Vorlauftemperaturen von 30° C und bei Armaturen,
 Pumpen usw. können die Dämmstärken reduziert werden. Die angegebenen
 Dämmstärken gelten für Betriebstemperaturen bis 90° C, bei höheren
 Betriebstemperaturen sind die Dämmstärken angemessen zu erhöhen.
@@ -308,7 +316,6 @@ Ausgenommen sind Räume, die überwiegend mittels träger Flächenheizungen mit 
 b.
 
 Art. 8
-1
 
 Lüftungstechnische Anlagen
 
@@ -335,25 +342,24 @@ e.
 Grössere Luftgeschwindigkeiten sind zulässig, wenn mit einer fachgerechten Energieverbrauchsrechnung nachgewiesen wird, dass kein erhöhter
 Energieverbrauch auftritt, ebenso bei weniger als 1000 Jahresbetriebsstunden und wenn sie wegen einzelner räumlicher Hindernisse nicht vermeidbar
 sind.
+1
 
 6
 
 VII E/1/2/1
+Lufttechnische Anlagen für Räume oder Raumgruppen mit wesentlich abweichenden Nutzungen oder Betriebszeiten sind mit Einrichtungen auszurüsten, die einen individuellen Betrieb ermöglichen. *
 4
 
-Lufttechnische Anlagen für Räume oder Raumgruppen mit wesentlich abweichenden Nutzungen oder Betriebszeiten sind mit Einrichtungen auszurüsten, die einen individuellen Betrieb ermöglichen. *
 Art. 9 *
 
 Elektrische Energie in öffentlichen Hochbauten
 
+In öffentlichen Gebäuden, welche wesentlich durch den Kanton mitfinanziert werden, sind bei Neu- und Umbauten die Anforderungen der SIA Empfehlung 380/4 (Ausgabe 2006) einzuhalten.
 1
 
-In öffentlichen Gebäuden, welche wesentlich durch den Kanton mitfinanziert werden, sind bei Neu- und Umbauten die Anforderungen der SIA Empfehlung 380/4 (Ausgabe 2006) einzuhalten.
 Art. 9a *
 
 Grenzwerte für den Elektrizitätsbedarf
-
-1
 
 Für Neubauten, Umbauten und Umnutzungen mit einer Energiebezugsfläche von mehr als 1000 m² muss die Einhaltung der Grenzwerte für den jährlichen Elektrizitätsbedarf gemäss SIA 380/4 «Elektrische Energie im
 Hochbau» (Ausgabe 2006) für Beleuchtung und entweder Lüftung oder Lüftung/Klimatisierung nachgewiesen werden. Davon ausgenommen sind
@@ -371,14 +377,15 @@ Leistungsbedarf für Lüftung/Klimatisierung für eine neue Anlage 7 W/m²
 oder für eine bestehende und sanierte Anlage 12 W/m² oder kleiner ist (vgl.
 Art. 6b), kann auf den Nachweis der Einhaltung des Grenzwertes für den
 jährlichen Elektrizitätsbedarf Lüftung/Klimatisierung verzichtet werden.
+1
+
 Art. 10
 
 Minergie-Standard in kantonalen Hochbauten
 
-1
-
 Neubauten des Kantons sind nach dem Minergie-Standard auszuführen.
 Bei Umbauten ist der Minergie-Standard anzustreben, sofern dies technisch und betrieblich möglich und der Aufwand verhältnismässig ist.
+1
 2
 
 7
@@ -389,14 +396,12 @@ Art. 11 *
 
 Beizug von Privaten zur Kontrolle *
 
-1
-
 Für den Beizug von Privaten zur Kontrolle der baulichen Anforderungen an
 eine sparsame und rationelle Energienutzung gilt die Interkantonale Vereinbarung vom 8. November 2005 über den Vollzug der privaten Kontrolle im
 Energiebereich1). Das Departement für Bau und Umwelt bestellt die Vertretung des Kantons in der Steuerungskommission und nimmt alle innerkantonalen Aufgaben im Zusammenhang mit dieser Vereinbarung wahr.
-Art. 11a * Berechnungsregeln
 1
 
+Art. 11a * Berechnungsregeln
 Der zulässige Wärmebedarf für Neubauten ergibt sich aus dem Grenzwert
 für den Heizwärmebedarf gemäss Artikel 3 und dem Wärmebedarf für
 Warmwasser entsprechend der Standardnutzung gemäss SIA Norm 380/1
@@ -407,27 +412,28 @@ Elektrizität wird mit dem Faktor 2 gewichtet.
 Bei Bauten mit mechanischen Lüftungsanlagen kann bei der Berechnung
 des Heizwärmebedarfs der effektive Energiebedarf für Lüftung inkl. Energiebedarf für Luftförderung eingesetzt werden. Der hygienisch notwendige
 Aussenluftvolumenstrom ist dabei zu gewährleisten.
-Art. 11b * Nachweis mittels Standardlösung
 1
 
+Art. 11b * Nachweis mittels Standardlösung
 Die Anforderung gemäss Artikel 13a des Gesetzes gilt als erbracht, wenn
 eine der folgenden Standardlösungen fachgerecht ausgeführt wird:
 1.
-verbesserte Wärmedämmung: U-Wert opake Bauteile gegen aussen ≤
-0,12 W/m²K und U-Wert Fenster ≤ 1,0 W/m²K;
+verbesserte Wärmedämmung: U-Wert opake Bauteile gegen aussen ≤ 0,12 W/m²K und U-Wert Fenster ≤ 1,0 W/m²K;
 2.
-verbesserte Wärmedämmung, Komfortlüftung: U-Wert opake Bauteile
-gegen aussen ≤ 0,15 W/m²K und U-Wert Fenster ≤ 1,0 W/m²K; Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung;
+verbesserte Wärmedämmung, Komfortlüftung: U-Wert opake Bauteile gegen aussen ≤ 0,15 W/m²K und U-Wert Fenster ≤ 1,0 W/
+m²K; Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung;
 3.
-verbesserte Wärmedämmung, Solaranlage: U-Wert opake Bauteile gegen aussen ≤ 0,15 W/m²K und U-Wert Fenster ≤ 1,0 W/m²K; Sonnenkollektoren für Wassererwärmung mindestens 2 Prozent der EBF; als
-Mass der Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv
-beschichteten Absorbern;
+verbesserte Wärmedämmung, Solaranlage: U-Wert opake Bauteile
+gegen aussen ≤ 0,15 W/m²K und U-Wert Fenster ≤ 1,0 W/m²K;
+Sonnenkollektoren für Wassererwärmung mindestens 2 Prozent
+der EBF; als Mass der Sonnenkollektorfläche gilt die Fläche von
+verglasten, selektiv beschichteten Absorbern;
 4.
-Holzfeuerung, Solaranlage: Holzfeuerung für Heizung; Sonnenkollektoren für Wassererwärmung mindestens 2 Prozent der EBF; als Mass der
-Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern;
+Holzfeuerung, Solaranlage: Holzfeuerung für Heizung; Sonnenkollektoren für Wassererwärmung mindestens 2 Prozent der EBF; als
+Mass der Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern;
 5.
-automatische Holzfeuerung: automatische Holzfeuerung für Heizung
-und Wassererwärmung ganzjährig (z.B. Pelletheizung);
+automatische Holzfeuerung: automatische Holzfeuerung für Heizung und Wassererwärmung ganzjährig (z.B. Pelletheizung);
+1
 
 1)
 
@@ -443,54 +449,57 @@ VII E/1/2/1
 8.
 
 9.
+
 10.
 11.
 
-Wärmepumpe mit Erdsonde oder Wasser: elektrisch angetriebene Sole-Wasser-Wärmepumpe mit Erdwärmesonde oder Wasser-Wasser-Wärmepumpe mit Grund- oder Oberflächenwasser als Wärmequelle, für Heizung und Wassererwärmung ganzjährig;
-Wärmepumpe mit Aussenluft: elektrisch angetriebene AussenluftWasser-Wärmepumpe für Heizung und Wassererwärmung ganzjährig;
-die Luft-Wasser-Wärmepumpe ist so auszulegen, dass der Wärmeleistungsbedarf für das ganze Gebäude und für die Wassererwärmung
-ohne zusätzliche elektrische Nachwärmung erbracht werden kann;
-maximale Vorlauftemperatur von 35° C für die Heizung;
-Komfortlüftung und Solaranlage: Komfortlüftung mit Zuluft, Abluft und
-Wärmerückgewinnung; Sonnenkollektoren für Heizung und Wassererwärmung mindestens 5 Prozent der EBF; als Mass der Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern;
-Solaranlage: Sonnenkollektoren für Heizung und Wassererwärmung
-mindestens 7 Prozent der EBF; als Mass der Sonnenkollektorfläche
-gilt die Fläche von verglasten, selektiv beschichteten Absorbern;
-Abwärme: Nutzung von Abwärme, z.B. Fernwärme aus KVA, warme
-Fernwärme aus ARA oder Abwärme aus Industrie; für Heizung und
-Wassererwärmung ganzjährig;
-Wärmekraftkopplung: Wärmekraftkopplungsanlage mit einem elektrischen Wirkungsgrad von mindestens 30 Prozent für mindestens
-70 Prozent des Wärmebedarfs für Heizung und Warmwasser.
+Wärmepumpe mit Erdsonde oder Wasser: elektrisch angetriebene
+Sole-Wasser-Wärmepumpe mit Erdwärmesonde oder WasserWasser-Wärmepumpe mit Grund- oder Oberflächenwasser als
+Wärmequelle, für Heizung und Wassererwärmung ganzjährig;
+Wärmepumpe mit Aussenluft: elektrisch angetriebene AussenluftWasser-Wärmepumpe für Heizung und Wassererwärmung ganzjährig; die Luft-Wasser-Wärmepumpe ist so auszulegen, dass der
+Wärmeleistungsbedarf für das ganze Gebäude und für die Wassererwärmung ohne zusätzliche elektrische Nachwärmung erbracht
+werden kann; maximale Vorlauftemperatur von 35° C für die Heizung;
+Komfortlüftung und Solaranlage: Komfortlüftung mit Zuluft, Abluft
+und Wärmerückgewinnung; Sonnenkollektoren für Heizung und
+Wassererwärmung mindestens 5 Prozent der EBF; als Mass der
+Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern;
+Solaranlage: Sonnenkollektoren für Heizung und Wassererwärmung mindestens 7 Prozent der EBF; als Mass der Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern;
+Abwärme: Nutzung von Abwärme, z.B. Fernwärme aus KVA, warme Fernwärme aus ARA oder Abwärme aus Industrie; für Heizung
+und Wassererwärmung ganzjährig;
+Wärmekraftkopplung: Wärmekraftkopplungsanlage mit einem
+elektrischen Wirkungsgrad von mindestens 30 Prozent für mindestens 70 Prozent des Wärmebedarfs für Heizung und Warmwasser.
 
 Art. 11c * Zumutbare Massnahmen
-1
-
 Die aufgrund einer Verbrauchsanalyse zu realisierenden Massnahmen sind
 für Grossverbraucher zumutbar, wenn sie dem Stand der Technik entsprechen sowie über die Nutzungsdauer der Investition wirtschaftlich und nicht
 mit wesentlichen betrieblichen Nachteilen verbunden sind.
+1
 
 6 Schlussbestimmungen *
 Art. 12
 
 Aufhebung bisherigen Rechts
 
-1
-
 Es werden folgende Vorschriften bzw. Erlasse aufgehoben:
 a.
 Vorschriften zum Energiegesetz vom 8. November 1988;
 b.
-Beschluss vom 14. Mai 1991 über den Vollzug des Bundesbeschlusses
-für eine sparsame und rationelle Energienutzung;
+Beschluss vom 14. Mai 1991 über den Vollzug des Bundesbeschlusses für eine sparsame und rationelle Energienutzung;
 c.
 Weisung vom 8. Dezember 1977 bezüglich Raumtemperaturen.
+1
+
+9
+
+VII E/1/2/1
 Art. 13 *
 1
 
 Inkrafttreten
 
 Diese Verordnung tritt auf den 1. Oktober 2001 in Kraft.
-9
+
+10
 
 VII E/1/2/1
 
@@ -875,7 +884,7 @@ geändert
 
 SBE XI/4 278
 
-10
+11
 
 VII E/1/2/1
 Beschluss
@@ -958,7 +967,17 @@ geändert
 
 SBE XI/4 278
 
-11
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 25
+
+12
 
 VII E/1/2/1
 
@@ -982,6 +1001,16 @@ Erlasstitel
 geändert
 
 SBE IX/7 380
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 25
 
 Ingress
 
@@ -1333,17 +1362,7 @@ geändert
 
 SBE XI/4 278
 
-Art. 11
-
-21.03.2006
-
-07.05.2006
-
-totalrevidiert
-
-SBE IX/7 380
-
-12
+13
 
 VII E/1/2/1
 Element
@@ -1355,6 +1374,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 11
+
+21.03.2006
+
+07.05.2006
+
+totalrevidiert
+
+SBE IX/7 380
 
 Art. 11
 
@@ -1426,7 +1455,7 @@ totalrevidiert
 
 SBE IX/7 380
 
-13
+14
 
 VII E/1/2/1
 Anhang 1: Daten der Klimastation Glarus
