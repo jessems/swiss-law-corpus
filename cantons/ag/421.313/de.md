@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.313"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/6256/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/6267/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1651"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Volksschule
-Vom 27. Juni 2012 (Stand 1. August 2014)
+Vom 27. Juni 2012 (Stand 1. September 2014)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 7 Abs. 5, 13 Abs. 2 und 3, 16 Abs. 3, 38 Abs. 3, 38e
@@ -24,23 +24,21 @@ beschliesst:
 1. Allgemeine Bestimmungen
 § 1
 Meldung
+1
 Die für die Einwohnerkontrolle zuständige Behörde meldet bis Ende Januar den
-Schulleitungen die Personalien der Kinder, die im laufenden Jahr schulpflichtig
-werden, sowie laufend die Zu- und Wegzüge von schulpflichtigen Kindern und deren Personalien.
+Schulleitungen die Personalien der Kinder, die im laufenden Jahr schulpflichtig wer den, sowie laufend die Zu- und Wegzüge von schulpflichtigen Kindern und deren
+Personalien.
 2
 Die Eltern sind verpflichtet, ihre schulpflichtigen Kinder am Wohn- beziehungsweise Aufenthaltsort bei der Schulpflege einschreiben zu lassen.
 3
 Eintritte in eine Privatschule und Austritte sowie Aufnahme und Beendigung einer
 privaten Schulung vor Beendigung der Schulpflicht sind der Schulpflege mindestens
 14 Tage im Voraus zu melden.
-1
-
 § 2
 Hinausschieben der Schulpflicht
+1
 Spätere Eintritte in den Kindergarten sind in der Regel auf den Beginn eines neuen
 Schuljahrs zu legen.
-
-1
 
 1)
 
@@ -54,15 +52,14 @@ AGS 2013/2-1
 421.313
 § 3
 Schulortswechsel
-Bei einem Schulortswechsel sind der Schulleitung des neuen Schulorts die Unterlagen der Schülerin beziehungsweise des Schülers zuzustellen, für welche die Schulen zur Führung und Aufbewahrung verpflichtet sind.
+1
+Bei einem Schulortswechsel sind der Schulleitung des neuen Schulorts die Unterlagen der Schülerin beziehungsweise des Schülers zuzustellen, für welche die Schulen
+zur Führung und Aufbewahrung verpflichtet sind.
 2
-Mit dem Aufnahmeentscheid der Schulpflege am neuen Schulort gehen alle Laufbahnentscheidkompetenzen auf diese über. Vorbehalten bleiben die besonderen
-Regelungen der Sonderschulgesetzgebung.
+Mit dem Aufnahmeentscheid der Schulpflege am neuen Schulort gehen alle Lauf bahnentscheidkompetenzen auf diese über. Vorbehalten bleiben die besonderen Regelungen der Sonderschulgesetzgebung.
 3
 Schülerinnen und Schüler dürfen nach disziplinarischen Umteilungen nur dann
 wieder ihrer angestammten Schule zugeteilt werden, wenn die beteiligten Schulpflegen dazu vorgängig eine schriftliche Vereinbarung abgeschlossen haben.
-1
-
 § 4
 Lehrpläne und Lehrmittel *
 1
@@ -75,7 +72,7 @@ b) * …
 § 5
 Schülerinnen- und Schülerausweis
 1
-Die Schulleitung stellt den Schülerinnen und Schülern nach Bedarf den vom öffentlichen Verkehr anerkannten Schülerinnen- und Schülerausweis aus.
+Die Schulleitung stellt den Schülerinnen und Schülern nach Bedarf den vom öf fentlichen Verkehr anerkannten Schülerinnen- und Schülerausweis aus.
 
 2. Öffentliche Schulen
 2.1. Organisatorische Bestimmungen
@@ -88,7 +85,8 @@ um 18.00 Uhr, beim freiwilligen Schulsport ausnahmsweise spätestens um
 des öffentlichen Verkehrs eine Abweichung von diesen Zeiten um bis zu 20 Minuten
 beschliessen.
 2
-Lektionen dauern 45 Minuten. Sie können zu Unterrichtseinheiten zusammengelegt oder in kürzere Sequenzen aufgeteilt werden.
+Lektionen dauern 45 Minuten. Sie können zu Unterrichtseinheiten zusammengelegt
+oder in kürzere Sequenzen aufgeteilt werden.
 3
 Die Schulleitung legt Lektionen, Pausen und Mittagspausen innerhalb dieser Unterrichtszeiten so fest, dass dem Bildungsauftrag und den Bedürfnissen der Schülerinnen, Schüler, Eltern und Lehrpersonen angemessen Rechnung getragen wird.
 4
@@ -99,15 +97,13 @@ der freiwillige Schulsport.
 421.313
 § 7
 Schulanlässe
-Schulreisen und Lagerwochen, Jugendfeste, Sport- und Exkursionstage, Projektwochen und weitere Schulanlässe gelten als Schultage. Ihre Durchführung ist von
-der Schulpflege oder Schulleitung zu bewilligen und gegenüber den Schülerinnen,
-Schülern und Eltern rechtzeitig zu kommunizieren.
+1
+Schulreisen und Lagerwochen, Jugendfeste, Sport- und Exkursionstage, Projektwochen und weitere Schulanlässe gelten als Schultage. Ihre Durchführung ist von der
+Schulpflege oder Schulleitung zu bewilligen und gegenüber den Schülerinnen, Schülern und Eltern rechtzeitig zu kommunizieren.
 2
 Schulanlässe können an Samstagen durchgeführt werden, insbesondere wenn die
 Eltern oder die Öffentlichkeit mit einbezogen werden oder zur Durchführung von
 Projektwochen und Klassenlagern.
-1
-
 § 8
 Schulferien
 1
@@ -120,17 +116,16 @@ Die gemäss Bundesgesetzgebung und kantonaler Ausführungsgesetzgebung zum
 Arbeitsgesetz festgelegten Feiertage sind am betreffenden Schulort schulfrei.
 2
 Darüber hinaus können die Schulpflegen maximal drei einzelne Tage pro Schuljahr
-an lokalen Feiertagen, zum Semesterwechsel oder an Brückentagen für schulfrei
-erklären. Die Tage dürfen entsprechend auf Halbtage aufgeteilt werden.
+an lokalen Feiertagen, zum Semesterwechsel oder an Brückentagen für schulfrei erklären. Die Tage dürfen entsprechend auf Halbtage aufgeteilt werden.
 3
 Die Schulpflege kann überdies für die schulinterne Weiterbildung im Rahmen der
-Vorgaben durch das BKS bis zu zwei Tage pro Schuljahr als schulfrei erklären,
-soweit der Zweck der Weiterbildung die Teilnahme eines Grossteils der Lehrpersonen erfordert und die Stellvertretung nicht gewährleistet ist. Den Eltern sind die
-betreffenden Daten bis spätestens zu Beginn des Schulhalbjahrs mitzuteilen.
+Vorgaben durch das BKS bis zu zwei Tage pro Schuljahr als schulfrei erklären, so weit der Zweck der Weiterbildung die Teilnahme eines Grossteils der Lehrpersonen
+erfordert und die Stellvertretung nicht gewährleistet ist. Den Eltern sind die betreffenden Daten bis spätestens zu Beginn des Schulhalbjahrs mitzuteilen.
 
 2.2. Schülerinnen und Schüler
 § 10
 Anhörung und Mitsprache
+1
 Schülerinnen und Schüler haben das Recht, in schulischen Sachfragen, vor schulischen Entscheidungen, die sie persönlich betreffen, sowie in persönlichen Anliegen
 und Problemen angehört zu werden. Sie werden auf ihr Recht aufmerksam gemacht
 und eingeladen, ihre Meinung frei zu äussern.
@@ -138,8 +133,6 @@ und eingeladen, ihre Meinung frei zu äussern.
 Sie erhalten die Möglichkeit, gegenüber den zuständigen Personen, Behörden und
 Instanzen stufengerechte und konstruktive Rückmeldungen zum Schulbetrieb abzugeben und an den Evaluationen über die Qualität ihrer Schulen teilzunehmen. Die
 entsprechenden Beiträge sind angemessen zu berücksichtigen.
-1
-
 § 11
 Schulbesuch
 1
@@ -203,13 +196,11 @@ Lernstoffs oder die anderweitige Erreichung des Lernziels, sind schriftlich zu v
 421.313
 § 14
 Dispensationen, Spezialfälle
+1
 Über eine Dispensation einzelner Schülerinnen und Schüler ausserhalb der in § 13
-Abs. 2 festgelegten Gründe, namentlich bei länger dauernder gänzlicher Abwahl
-eines Pflichtfachs, entscheidet das BKS.
+Abs. 2 festgelegten Gründe, namentlich bei länger dauernder gänzlicher Abwahl eines Pflichtfachs, entscheidet das BKS.
 2
 Die Schulpflege kann auf Gesuch der Eltern deren Kind während des ersten Kindergartenjahrs für maximal einen Unterrichtshalbtag pro Woche dispensieren.
-1
-
 § 15
 Absenzen
 1
@@ -253,16 +244,15 @@ Regelung hinsichtlich des Lernens.
 421.313
 § 18
 Statistische Erhebungen
+1
 Statistik Aargau kann im Rahmen der als Individualerhebung konzipierten Schulstatistik sowie darüber hinaus im Auftrag des BKS Befragungen in den Schulen
 durchführen, namentlich bei jährlichen Schulabgängerbefragungen mit dem Zweck,
-zeitgerecht über die nötigen Grundlagen für die Beantwortung wichtiger bildungspolitischer Fragen im Übergang von der Sekundarstufe I in die Sekundarstufe II zu
-verfügen.
+zeitgerecht über die nötigen Grundlagen für die Beantwortung wichtiger bildungspolitischer Fragen im Übergang von der Sekundarstufe I in die Sekundarstufe II zu verfügen.
 2
 Die Schulen sind verpflichtet, Statistik Aargau die verlangten Angaben zu machen.
 3
 Statistik Aargau trifft die geeigneten und notwendigen Sicherungsmassnahmen zur
 Vermeidung eines unbefugten Zugriffs auf Daten durch Dritte.
-1
 
 2.3. Lehrpersonen
 § 19
@@ -284,24 +274,23 @@ Klassenlehrpersonen und Fachlehrpersonen haben sich über Umfang und Verteilung 
 2.4. Eltern
 § 21
 Orientierung und Information
+1
 Die Schulleitung orientiert die Eltern rechtzeitig über die Schulorganisation, insbesondere über die Zuteilung zu einer Schule und Abteilung sowie über den Stundenplan, das Verhalten in der Schule sowie auf dem Schulweg und die Versicherungsbestimmungen.
 2
 Lehrpersonen und Eltern informieren sich gegenseitig bei erkannten Schwierigkeiten einer Schülerin oder eines Schülers, bei besonderen Ereignissen oder aussergewöhnlichen Entwicklungen von Leistungen und Verhalten, insbesondere wenn eine
 wesentlich schlechtere Qualifikation im Zeugnis zu erwarten ist.
-1
 
 6
 
 421.313
 § 22
 Anhörung, Begründung und Akteneinsicht
+1
 Die Eltern haben das Recht, Schulprobleme ihrer Kinder mit den Lehrpersonen zu
 besprechen. Kommt keine Verständigung zustande, können sie sich an die Schulleitung wenden.
 2
 Sie haben Anspruch auf eine sachliche Begründung der Entscheide, die ihr Kind
 betreffen, sowie das Recht auf Einsichtnahme in die betreffenden Akten.
-1
-
 § 23
 Bundesrecht
 1
@@ -353,14 +342,13 @@ SR 210
 421.313
 § 27
 
-Information der Lehrperson, der Schülerin oder des Schülers und der
-Eltern
+Information der Lehrperson, der Schülerin oder des Schülers und der Eltern
 1
 Die Lehrperson erhält die individuellen Testergebnisse der einzelnen Schülerinnen
 und Schüler ihrer Klasse, die Testergebnisse ihrer Klasse sowie die anonymisierten
 Testergebnisse aller anderen teilnehmenden Klassen desselben Schuljahrs.
 2
-Die Lehrperson teilt den Schülerinnen und Schülern und deren Eltern die individuellen Testergebnisse in geeigneter Form mit.
+Die Lehrperson teilt den Schülerinnen und Schülern und deren Eltern die individu ellen Testergebnisse in geeigneter Form mit.
 § 28
 Information der Schulleitung
 1
@@ -379,21 +367,20 @@ ihr beaufsichtigten Schule sowie die anonymisierten Gesamtergebnisse aller teiln
 § 30
 Information des zuständigen Departements
 1
-Das BKS erhält die anonymisierten Testergebnisse aller teilnehmenden Klassen
-sowie aller teilnehmenden Schulen und informiert die Öffentlichkeit in angemessener Weise.
+Das BKS erhält die anonymisierten Testergebnisse aller teilnehmenden Klassen sowie aller teilnehmenden Schulen und informiert die Öffentlichkeit in angemessener
+Weise.
 § 31
 Sicherungsmassnahmen und Veröffentlichung von Testergebnissen
 1
-Das BKS trifft die geeigneten und notwendigen Sicherungsmassnahmen zur Vermeidung eines unbefugten Zugriffs durch Dritte auf Daten, die bei den Leistungstests anfallen.
+Das BKS trifft die geeigneten und notwendigen Sicherungsmassnahmen zur Vermeidung eines unbefugten Zugriffs durch Dritte auf Daten, die bei den Leistungs tests anfallen.
 2
 Die Veröffentlichung von Testergebnissen, die Rückschlüsse auf einzelne Schülerinnen und Schüler, Lehrpersonen und Schulen ermöglichen, ist unzulässig.
 § 32
 Erhebung der sozioökonomischen Herkunft
+1
 Über einen Schülerfragebogen können Daten erhoben werden, die der Darstellung
 der Testergebnisse nach der sozioökonomischen Herkunft der Schülerinnen und
 Schüler dienen. Die Daten werden ausschliesslich anonymisiert ausgewertet.
-
-1
 
 8
 
@@ -439,8 +426,7 @@ f)
 sich die auf der Oberstufe unterrichtende Person über ausreichende Fähigkeiten für das Erteilen der obligatorischen Fächer ausweisen kann.
 2
 Ausnahmsweise kann auf die Voraussetzungen von Absatz 1 lit. e und f verzichtet
-werden, wenn der Unterricht mittels geeignetem Fernstudium erfolgt, wobei ein
-entsprechender Vertragsabschluss vorzulegen ist.
+werden, wenn der Unterricht mittels geeignetem Fernstudium erfolgt, wobei ein entsprechender Vertragsabschluss vorzulegen ist.
 3
 Eine vom BKS beauftragte Person überprüft mindestens einmal jährlich den Entwicklungsstand des Kinds in Bezug auf dessen Sach-, Selbst- und Sozialkompetenzen. Erweist sich der Unterricht als ungenügend, beantragt sie der zuständigen
 Schulpflege die Zuweisung des Kinds in die öffentliche Schule.
@@ -479,8 +465,7 @@ geregelt.
 § 37
 Beitragsgesuche
 1
-Gemeinden und Kirchgemeinden können pro Kalenderjahr ein Beitragsgesuch
-einreichen.
+Gemeinden und Kirchgemeinden können pro Kalenderjahr ein Beitragsgesuch einreichen.
 2
 Nach der Beitragszusicherung kann ein neuerliches Beitragsgesuch für dasselbe
 Leitbild frühestens nach acht Jahren, für dasselbe Konzept oder dieselbe Infrastruktur einer Jugendeinrichtung frühestens nach vier Jahren eingereicht werden.
@@ -524,9 +509,8 @@ Bei ausgewiesenem Bedarf können Akontozahlungen geleistet werden.
 6. Schlussbestimmung
 § 40
 Inkrafttreten
-Diese Verordnung tritt am 1. August 2013 in Kraft.
-
 1
+Diese Verordnung tritt am 1. August 2013 in Kraft.
 
 Aarau, 27. Juni 2012
 
@@ -550,6 +534,11 @@ Beschluss
 26.03.2014
 26.03.2014
 26.03.2014
+26.03.2014
+26.03.2014
+26.03.2014
+26.03.2014
+25.06.2014
 
 12
 
@@ -562,6 +551,11 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.09.2014
 
 Element
 §4
@@ -572,6 +566,11 @@ Element
 § 26 Abs. 1
 § 35 Abs. 1
 § 35 Abs. 2
+Anhang 2
+Anhang 3
+Anhang 4
+Anhang 5
+Anhang 2
 
 Änderung
 Titel geändert
@@ -582,6 +581,11 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2014/3-13
@@ -592,6 +596,11 @@ AGS 2014/3-13
 AGS 2014/3-13
 AGS 2014/3-13
 AGS 2014/3-13
+AGS 2014/3-13
+AGS 2014/3-13
+AGS 2014/3-13
+AGS 2014/3-13
+AGS 2014/4-9
 
 421.313
 
@@ -605,6 +614,11 @@ Element
 § 26 Abs. 1
 § 35 Abs. 1
 § 35 Abs. 2
+Anhang 2
+Anhang 2
+Anhang 3
+Anhang 4
+Anhang 5
 
 Beschluss
 26.03.2014
@@ -612,6 +626,11 @@ Beschluss
 26.03.2014
 26.03.2014
 26.03.2014
+26.03.2014
+26.03.2014
+26.03.2014
+26.03.2014
+25.06.2014
 26.03.2014
 26.03.2014
 26.03.2014
@@ -625,6 +644,11 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2014
+01.09.2014
+01.08.2014
+01.08.2014
+01.08.2014
 
 Änderung
 Titel geändert
@@ -635,6 +659,11 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+eingefügt
+Inhalt geändert
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 AGS 2014/3-13
@@ -642,6 +671,11 @@ AGS 2014/3-13
 AGS 2014/3-13
 AGS 2014/3-13
 AGS 2014/3-13
+AGS 2014/3-13
+AGS 2014/3-13
+AGS 2014/3-13
+AGS 2014/3-13
+AGS 2014/4-9
 AGS 2014/3-13
 AGS 2014/3-13
 AGS 2014/3-13
@@ -748,16 +782,21 @@ Nutzen und Wirkungszielen
 
 Anhang 2
 
-SAR 421.313
-AGS 2014/3-13
-
 DEPARTEMENT
 BILDUNG, KULTUR UND SPORT
 Abteilung Volksschule
 
-Lehrplan Volksschule (Stand 1. August 2014)
+Lehrplan Volksschule
 
 Kindergarten
+
+Inkrafttreten: 1. September 2014 1
+
+1
+
+AGS 2014/4-9
+
+SAR 421.313
 
 Herausgeber
 
@@ -1070,25 +1109,6 @@ Für jedes Richtziel und die ihm zugeordneten Grobziele skizziert der Lehrplan k
 soll die Lehrperson anregen, geeignete Mittel und Weg für die Kindergruppe
 und für einzelne Kinder zu suchen und zu finden. Die Anregungen sind als
 Impulse zu verstehen, das eigene Repertoire zu überprüfen und Einseitigkeiten zu vermeiden.
-
-Die Kinder werden in ihrer
-Bereitschaft zum Erlernen
-der deutschen Standardsprache durch regelmässige Verwendung der
-Standardsprache unterstützt.
-
-Mit der regelmässigen Begegnung mit der Standardsprache im Kindergarten
-werden wesentliche Grundlagen für ein vertieftes Hör- und Sprachverständnis gelegt und eine Sensibilisierung für das Erlernen weiterer Sprachen
-erreicht. Zusammen mit der Pflege der Mundart wird den Kindern die Möglichkeit geboten, durch Vergleiche der beiden Sprachen ihre Spracherfahrungen zu vertiefen.
-Die Verwendung der Standardsprache (Hochdeutsch) in allen Bereichen des
-Kindergartenunterrichts ermöglicht den Kindern einen frühen und ungezwungenen Zugang zur späteren Schulsprache. Damit leistet der Kindergarten einen Beitrag zur sprachlichen Förderung aller Kinder. Insbesondere
-Kindern aus bildungsfernerem Elternhaus als auch Kindern mit Migrationshintergrund wird damit mehr Chancengerechtigkeit geboten.
-Damit den Kindern eine optimale Förderung geboten werden kann, sollen
-die Kindergarten-Lehrpersonen während mindestens einem Drittel der Unterrichtszeit im Kindergarten Standardsprache sprechen. In der übrigen Zeit
-sollen sie in der Mundart unterrichten. Während der Sequenzen, in denen
-Standardsprache gesprochen wird, soll von willkürlichen Wechseln in die
-Mundart abgesehen werden, da diese erfahrungsgemäss zu Sprachverwirrung und Verunsicherung führen.
-Diese Regelung gilt gleichermassen für die Förderung in allen Kompetenzen: der Selbst-, der Sozial- und der Sachkompetenz. Die Lehrpersonen
-berücksichtigen eine angemessene Verwendung von Mundart und Standardsprache, daher umfassen die im Lehrplan verwendeten Begriffe Sprache bzw. Umgangssprache jeweils sowohl Mundart als auch Standardsprache.
 
 10 von 56
 
