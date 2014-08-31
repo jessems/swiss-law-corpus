@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "IV E/5"
-title: "Verordnung über den Marty'schen Stipendienfonds"
+title: "Verordnung über den Marty’schen Stipendienfonds"
 lang: "de"
-version: "1992-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20E/5/versions/806/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20E/5/versions/1509/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7299"
 format: "lexwork"
 ---
 
 IV E/5
 
-Reglement über den Marty’schen Stipendienfonds
+Verordnung über den Marty’schen Stipendienfonds \*
 
-Vom 05.11.1991 (Stand 01.01.1992)
+Vom 05.11.1991 (Stand 01.09.2014)
 
 (Erlassen vom Regierungsrat am 5. November 1991)
 
@@ -23,13 +23,13 @@ Vom 05.11.1991 (Stand 01.01.1992)
 
 ###### Art. 2 Zweck
 
-<sup>1</sup> Der Fonds bezweckt, in Ergänzung zum staatlichen Stipendienwesen, die Förderung der beruflichen Ausbildung.
+<sup>1</sup> Der Fonds bezweckt, in Ergänzung zum staatlichen Stipendienwesen, die berufliche Ausbildung zu fördern, wo dies auf Grund der wirtschaftlichen Verhältnisse als nötig erscheint. \*
 
 ###### Art. 3 Beiträge
 
-<sup>1</sup> Beiträge werden im Rahmen der verfügbaren Mittel an die Absolventen Höherer Technischer Lehranstalten ausgerichtet. Ausnahmsweise können Beiträge auch für anderweitige berufliche Ausbildungen gewährt werden.
+<sup>1</sup> Beiträge werden im Rahmen der verfügbaren Mittel an die Absolventen von Bildungsgängen im Tertiärbereich ausgerichtet, wenn für diese ungewöhnlich hohe Kosten anfallen. \*
 
-<sup>2</sup> Beiträge werden nur an Vollzeitstudenten ausgerichtet, die nach Stipendienverordnung[^1] und Stipendienreglement[^2] zum Bezug staatlicher Beiträge berechtigt sind.
+<sup>2</sup> Beiträge werden nur ausgerichtet, wenn eine Beitragsberechtigung nach Stipendienrecht besteht. \*
 
 <sup>3</sup> Die Beiträge aus diesem Fonds werden zusätzlich zu den staatlichen Beiträgen ausgerichtet.
 
@@ -53,7 +53,7 @@ Vom 05.11.1991 (Stand 01.01.1992)
 
 ###### Art. 7 Veröffentlichung
 
-<sup>1</sup> Das Departement weist anlässlich der Ausschreibung der staatlichen Stipendien auf die Möglichkeit zum Bezug zusätzlicher Stipendien aus diesem Fonds hin.
+<sup>1</sup> Das Departement weist im Rahmen der Bearbeitung der staatlichen Stipendien auf die Möglichkeit zum Bezug zusätzlicher Stipendien aus diesem Fonds hin. \*
 
 ###### Art. 8 Aufhebung bisherigen Rechts
 
@@ -61,7 +61,7 @@ Vom 05.11.1991 (Stand 01.01.1992)
 
 ###### Art. 9 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt auf den 1. Januar 1992 in Kraft.
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 1992 in Kraft. \*
 
 SBE V/2 79
 
@@ -70,12 +70,21 @@ SBE V/2 79
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 05.11.1991 | 01.01.1992 | Erlass | Erstfassung | SBE V/2 79 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 24 |
+| 22.04.2014 | 01.09.2014 | Art. 2 Abs. 1 | geändert | SBE 2014 24 |
+| 22.04.2014 | 01.09.2014 | Art. 3 Abs. 1 | geändert | SBE 2014 24 |
+| 22.04.2014 | 01.09.2014 | Art. 3 Abs. 2 | geändert | SBE 2014 24 |
+| 22.04.2014 | 01.09.2014 | Art. 7 Abs. 1 | geändert | SBE 2014 24 |
+| 22.04.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 24 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.11.1991 | 01.01.1992 | Erstfassung | SBE V/2 79 |
-
-[^1]: GS IV E/2
-[^2]: GS IV E/7
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 24 |
+| Art. 2 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 24 |
+| Art. 3 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 24 |
+| Art. 3 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 24 |
+| Art. 7 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 24 |
+| Art. 9 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 24 |
