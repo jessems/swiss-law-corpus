@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordonnance du 25 juin 1997 sur l'exportation, l'importation et le transit des biens utilisables à des fins civiles et militaires et des biens militaires spécifiques (Ordonnance sur le contrôle des biens, OCB)"
 short: "OCB"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20130101-fr-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20140901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20140901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ et des biens militaires spécifiques
 946.202.1
 
 (Ordonnance sur le contrôle des biens, OCB)
-du 25 juin 1997 (Etat le 1er janvier 2013)
+du 25 juin 1997 (Etat le 1er septembre 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 2, 11 et 22, al. 1, de la loi du 13 décembre 1996 sur le contrôle
@@ -140,17 +140,17 @@ d’Etat à l’économie (SECO).7
 1bis Quiconque veut exporter des biens mentionnés dans l’annexe 2, partie 1, portant
 le numéro de liste 0C001, 0C002, 0D001 , doit être titulaire, pour chaque Etat de
 destination, d’un permis d’exportation de l’office de l’énergie (OFEN). Cela
-
 6
 7
 
 2
 
-RS 632.14
+[RO 1988 2047, 2000 611, 2007 1469 annexe 4 ch. 19, 2008 1833 annexe ch. 1.
+RO 2011 4731 art. 19]. Voir actuellement l’O du oct. 2011 (RS 632.14).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 
-Ordonnance sur le contrôle des biens
+O sur le contrôle des biens
 
 946.202.1
 
@@ -306,7 +306,7 @@ mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 
-Ordonnance sur le contrôle des biens
+O sur le contrôle des biens
 
 946.202.1
 
@@ -403,7 +403,7 @@ cours des deux années ayant précédé la présentation de la demande, pour inf
 1. à la loi du 13 décembre 1996 sur le contrôle des biens;
 2.20 aux dispositions concernant l’exportation, l’importation et le transit figurant dans la loi du 13 décembre 1996 sur le matériel de guerre21, de
 la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures22 ou de la loi du 21 mars 2003 sur l’énergie nucléaire23;
-3. ...24
+3.24 ...
 
 2 La LGO et la LGE peuvent le cas échéant être refusées pendant un an. Ce délai
 
@@ -455,7 +455,7 @@ Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 
-Ordonnance sur le contrôle des biens
+O sur le contrôle des biens
 
 946.202.1
 
@@ -600,7 +600,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 (RO 2002 349).
 RS 311.0
 
-Ordonnance sur le contrôle des biens
+O sur le contrôle des biens
 
 Section 5
 
@@ -733,7 +733,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
-Ordonnance sur le contrôle des biens
+O sur le contrôle des biens
 
 Section 2
 
@@ -880,7 +880,7 @@ cette mod. dans tout le texte.
 [RO 1992 213, 1997 17 art. 38 ch. 1]
 [RO 1993 2268]
 
-Ordonnance sur le contrôle des biens
+O sur le contrôle des biens
 
 Art. 29
 
@@ -912,12 +912,14 @@ Annexes 1 à 358
 
 14
 
-Ces annexes et leurs mod. ne sont publiées ni au RO ni au RS (voir RO 2012 1773 4353).
-Les annexes sont disponibles sous www.seco.admin.ch > Thèmes > Politique économique
-extérieure > Contrôles à l’exportation Produits industriels. Des tirés à part peuvent être
-obtenus au SECO, secteur contrôles à l’exportation/produits industriels.
+Ces annexes et leurs mod. ne sont publiées ni au RO ni au RS (voir RO 2012 1773 4353
+et 2014 2507). Les annexes sont disponibles sur Internet à l’adresse
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à
+l’exportation > Produits industriels. Des tirés à part des annexes peuvent être obtenus au
+SECO, secteur contrôles à l’exportation/produits industriels. Le texte publié sur Internet
+fait foi.
 
-Ordonnance sur le contrôle des biens
+O sur le contrôle des biens
 
 946.202.1
 Annexe 459
@@ -1006,7 +1008,7 @@ RS 941.41
 
 946.202.1
 
-Ordonnance sur le contrôle des biens
+O sur le contrôle des biens
 
 Annexe 663
 (art. 13, al. 4)
