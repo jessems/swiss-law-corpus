@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX C/1/2"
 title: "Verordnung zum Tourismusentwicklungsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20C/1/2/versions/1110/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20C/1/2/versions/1529/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7105"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IX C/1/2
 
 Verordnung zum Tourismusentwicklungsgesetz
 
-Vom 20.11.2007 (Stand 01.01.2008)
+Vom 20.11.2007 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -29,7 +29,7 @@ verordnet:
 
 <sup>2</sup> Der Beirat setzt sich aus fünf bis sieben fachlich ausgewiesenen Mitgliedern zusammen, die innerhalb oder ausserhalb des Kantons tätig und wohnhaft sein können. Der Vorsteher oder die Vorsteherin des zuständigen Departements führt von Amtes wegen den Vorsitz.
 
-<sup>3</sup> Der Beirat berät den Regierungsrat in Tourismusfragen, unterbreitet seine Empfehlungen zu beantragten Mitteln aus dem Tourismusfonds und stellt Projektinitianten fallweise seine Fachkompetenz zur Verfügung.
+<sup>3</sup> Der Beirat berät den Regierungsrat in Tourismusfragen, unterbreitet seine Empfehlungen zu beantragten Mitteln aus dem Tourismusfonds und stellt Projektinitiativen fallweise seine Fachkompetenz zur Verfügung. \*
 
 ###### Art. 2 Kantonale Verwaltungsbehörde
 
@@ -49,7 +49,7 @@ verordnet:
 
 ###### Art. 5 Prüfung und Entscheid
 
-<sup>1</sup> Das Departement prüft die Gesuche, holt Mitberichte ein und unterbreitet sie dem Beirat zur Entwicklung des Tourismus.
+<sup>1</sup> Das Departement prüft die Gesuche, holt Mitberichte ein und unterbreitet sie dem Beirat. \*
 
 <sup>2</sup> Der Beirat tagt in der Regel einmal pro Quartal. Er stellt Antrag an den Regierungsrat.
 
@@ -69,15 +69,15 @@ verordnet:
 
 ###### Art. 8 Kurtaxen
 
-<sup>1</sup> Die Höchstpauschale, die von Eigentümern und Dauermietern von Ferienhäusern und Ferienwohnungen, Wohnzelten, Mobilhomes und dergleichen erhoben werden darf, beträgt pro Jahr 360 Franken.
+<sup>1</sup> Die Höchstpauschale, die von Eigentümern und Eigentümerinnen und Dauermietenden von Ferienhäusern und Ferienwohnungen, Wohnzelten, Mobilhomes und dergleichen erhoben werden darf, beträgt pro Jahr 360 Franken. \*
 
 <sup>2</sup> Die Tageshöchsttaxe für Gäste darf 4 Franken nicht übersteigen.
 
-###### Art. 9 Dauermieter
+###### Art. 9 Dauermietende \*
 
-<sup>1</sup> Als Dauermieter gilt, wer mit dem Vermieter einen Vertrag über mindestens drei aufeinander folgende Monate abgeschlossen hat.
+<sup>1</sup> Als dauermietend gilt, wer einen Mietvertrag über mindestens drei aufeinander folgende Monate abgeschlossen hat. \*
 
-<sup>2</sup> Falls mehrere Dauermieter innerhalb eines Jahres für jeweils mehr als drei Monate dasselbe Objekt mieten, sind alle verpflichtet Pauschalen zu bezahlen.
+<sup>2</sup> Falls mehrere Dauermietende innerhalb eines Jahres für jeweils mehr als drei Monate dasselbe Objekt mieten, sind alle verpflichtet, Pauschalen zu bezahlen. \*
 
 <sup>3</sup> Soweit das Überlassen länger als einen Monat dauert, können die kommunalen Regelungen Pauschalen vorsehen (Art. 12 Abs. 1 und 15 Abs. 4 TEG).
 
@@ -87,7 +87,7 @@ verordnet:
 
 ###### Art. 11 Veranlagung und Bezug
 
-<sup>1</sup> Die Gemeinden werden im Sinne von Artikel 12 des Tourismusentwicklungsgesetzes mit dem Vollzug beauftragt.
+<sup>1</sup> Die Gemeinden werden im Sinne von Artikel 12 TEG mit dem Vollzug beauftragt. \*
 
 <sup>2</sup> Als Grundlage für die Veranlagung dienen die vom Kanton abgegebenen Meldeformulare oder entsprechende Formulare der Gemeinden.
 
@@ -103,7 +103,7 @@ verordnet:
 
 ###### Art. 14 Amtliche Veranlagung
 
-<sup>1</sup> Wird die Meldepflicht trotz schriftlicher Mahnung nicht oder nur unvollständig erfüllt, setzt die Gemeinde oder die von ihr beauftragte Tourismusorganisation die Abgabe fest. Im Übrigen bleibt die Strafbestimmung gemäss Artikel 18 des Tourismusentwicklungsgesetzes vorbehalten.
+<sup>1</sup> Wird die Meldepflicht trotz schriftlicher Mahnung nicht oder nur unvollständig erfüllt, setzt die Gemeinde oder die von ihr beauftragte Tourismusorganisation die Abgabe fest. Im Übrigen bleibt die Strafbestimmung gemäss Artikel 18 TEG vorbehalten. \*
 
 # 4. Inkrafttreten
 
@@ -120,11 +120,27 @@ SBE X/6 385
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 20.11.2007 | 01.01.2008 | Erlass | Erstfassung | SBE X/6 385 |
+| 22.04.2014 | 01.09.2014 | Art. 1 Abs. 3 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 8 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 9 | Sachüberschrift geänd. | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 9 Abs. 2 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 11 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 14 Abs. 1 | geändert | SBE 2014 26 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.11.2007 | 01.01.2008 | Erstfassung | SBE X/6 385 |
+| Art. 1 Abs. 3 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 5 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 8 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 9 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 26 |
+| Art. 9 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 9 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 11 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 14 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 
 [^1]: GS IX C/1/1
