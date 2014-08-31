@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.31"
 title: "Verordnung über das Mitberichtsverfahren und das Vernehmlassungsverfahren"
 lang: "de"
-version: "2013-11-01"
-source: "https://www.lexfind.ch/tolv/12911/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/12922/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3188"
 format: "pdf"
 ---
@@ -16,150 +16,162 @@ format: "pdf"
 Verordnung
 über das Mitberichtsverfahren und das
 Vernehmlassungsverfahren
-Vom 16. Mai 2006
-GS 35.0929
+Vom 16. Mai 2006 (Stand 1. September 2014)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 1 , beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841),
+beschliesst:
 
-A.
-
-Allgemeine Bestimmungen
-
-§1
+1 Allgemeine Bestimmungen
+§ 1
 Gegenstand
 1
 Diese Verordnung regelt die Durchführung
-a. des Mitberichtsverfahrens zur Einholung verwaltungsinterner Stellungnahmen;
-b. des Vernehmlassungsverfahrens im Sinne von § 34 Absatz 2 der Kantonsverfassung zur Einholung verwaltungsexterner Stellungnahmen.
+a.
+des Mitberichtsverfahrens zur Einholung verwaltungsinterner Stellungnahmen;
+b.
+des Vernehmlassungsverfahrens im Sinne von § 34 Absatz 2 der
+Kantonsverfassung zur Einholung verwaltungsexterner Stellungnahmen.
 2
-
-Das Mitberichtsverfahren und das Vernehmlassungsverfahren dienen dazu, die
-Meinungsbildung und Beschlussfassung durch den Regierungsrat und den
+Das Mitberichtsverfahren und das Vernehmlassungsverfahren dienen dazu,
+die Meinungsbildung und Beschlussfassung durch den Regierungsrat und den
 Landrat zu erleichtern.
 3
-Vorbehalten bleibt die Verordnung über die Anhörung der Gemeinden2 .
+Vorbehalten bleibt die Verordnung über die Anhörung der Gemeinden 2).
 
-B.
-
-Mitberichtsverfahren
-
-§2
+2 Mitberichtsverfahren
+§ 2
 Geltungsbereich
+1
 Mitberichte sind einzuholen:
 a.
-für alle Entwürfe zu Erlassen aller Rechtsetzungsstufen (Verfassung,
-Gesetze, Dekrete, Verordnungen):
-- beim Rechtsdienst des Regierungsrates (rechtliche Prüfung) und
-- bei der Landeskanzlei (gesetzestechnische und redaktionelle Prüfung)
-Auf die rechtliche Prüfung kann bei unproblematischen Erlassen und Erlassänderungen verzichtet werden.
+für alle Entwürfe zu Erlassen aller Rechtsetzungsstufen (Verfassung, Gesetze, Dekrete, Verordnungen):
+1.
+beim Rechtsdienst des Regierungsrates (rechtliche Prüfung) und
 
-1
+1) SGS 100, GS 29.276
+2) SGS 140.32, GS 34.1111
 
-1
-2
+* Änderungstabellen am Schluss des Erlasses
 
-GS 29.276, SGS 100
-GS 34.1111, SGS 140.32
-
-92 - 1.1.2014
-
-2
+GS 35.0929
 
 140.31
 
-b.
-
-für Entwürfe öffentlichrechtlicher Verträge (Staatsverträge, Verwaltungsvereinbarungen und verwaltungsrechtliche Verträge):
-- beim Rechtsdienst des Regierungsrates
-Für verwaltungsrechtliche Standardverträge ist nur vor dem erstmaligen
-Abschluss oder bei wesentlichen Abweichungen ein Mitbericht einzuholen.
-c.
-für besonders wichtige oder umstrittene Rechtsfragen in den übrigen Geschäften:
-- beim Rechtsdienst des Regierungsrates
-d.
-für alle Entwürfe zu Vorlagen an den Landrat:
-- bei der Landeskanzlei (formelle Überprüfung)
-e.
-für alle Geschäfte mit einmaligen oder wiederkehrenden finanziellen Auswirkungen:
-- bei der Finanz- und Kirchendirektion
-f.
-für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen in Personalangelegenheiten:
-- bei der Finanz- und Kirchendirektion
-g.
-für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen im EDV-Bereich:
-- bei der Finanz- und Kirchendirektion
-g bis 1 für Geschäfte mit grundsätzlicher Bedeutung für oder erheblichen Auswirkungen auf die kleinen und mittleren Unternehmen (KMU)
-- bei der Volkswirtschafts- und Sanitätsdirektion
-h.
-für Geschäfte, die den Aufgabenbereich von anderen Direktionen berühren:
-- bei den betroffenen Direktionen
 2
+2.
 
-W eitere Geschäfte können von der Landeskanzlei im Einzelfall nach Rücksprache mit der Antrag stellenden Direktion dem Mitberichtsverfahren unterstellt
-werden.
+bei der Landeskanzlei (gesetzestechnische und redaktionelle Prüfung)
+3.
+Auf die rechtliche Prüfung kann bei unproblematischen Erlassen und
+Erlassänderungen verzichtet werden.
+b.
+für Entwürfe öffentlichrechtlicher Verträge (Staatsverträge, Verwaltungsvereinbarungen und verwaltungsrechtliche Verträge):
+1.
+beim Rechtsdienst des Regierungsrates
+2.
+Für verwaltungsrechtliche Standardverträge ist nur vor dem erstmaligen Abschluss oder bei wesentlichen Abweichungen ein Mitbericht
+einzuholen.
+c.
+für besonders wichtige oder umstrittene Rechtsfragen in den übrigen Geschäften: beim Rechtsdienst des Regierungsrates
+d.
+für alle Entwürfe zu Vorlagen an den Landrat: bei der Landeskanzlei (formelle Überprüfung)
+e.
+für alle Geschäfte mit einmaligen oder wiederkehrenden finanziellen Auswirkungen: bei der Finanz- und Kirchendirektion
+f.
+für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen in Personalangelegenheiten: bei der Finanz- und Kirchendirektion
+g.
+für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen im EDV-Bereich: bei der Finanz- und Kirchendirektion
+gbis * für Geschäfte mit grundsätzlicher Bedeutung für oder erheblichen Auswirkungen auf die kleinen und mittleren Unternehmen (KMU): bei der Volkswirtschafts- und Sanitätsdirektion
+h.
+für Geschäfte, die den Aufgabenbereich von anderen Direktionen
+berühren: bei den betroffenen Direktionen
+2
+Weitere Geschäfte können von der Landeskanzlei im Einzelfall nach Rücksprache mit der Antrag stellenden Direktion dem Mitberichtsverfahren unterstellt werden.
 3
 In Beschwerdeverfahren kann auf die Einholung eines Mitberichts bei den
 betroffenen Direktionen verzichtet werden, wenn sich diese bereits im Rahmen
 des Vernehmlassungsverfahrens gemäss den Bestimmungen des Verwaltungsverfahrensrechtes geäussert haben.
 4
 Vorbehalten bleibt die Anordnung des Mitberichtsverfahrens durch den Regierungsrat bei der Behandlung eines Geschäfts.
-§3
+§ 3
 Durchführung des Mitberichtsverfahrens
 1
 Verantwortlich für die Durchführung des Verfahrens ist die Antrag stellende
 Direktion. Sie holt die Mitberichte bei den Stellen gemäss § 2 Absatz 1 ein.
-2
-Der Mitberichtsvorlage sind Erläuterungen beizulegen, die eine fundierte Beurteilung des Vorhabens ermöglichen; sie enthalten insbesondere einen kurzen
-Überblick über die Ziele, die Grundzüge und die finanziellen Auswirkungen des
-Vorhabens.
-1
 
-Ergänzung vom 26. September 2006 (GS 35.1000), in Kraft seit 1. Oktober 2006.
+* Änderungstabellen am Schluss des Erlasses
 
-92 - 1.1.2014
+GS 35.0929
 
 3
 
 140.31
 
-3
+2
 
+Der Mitberichtsvorlage sind Erläuterungen beizulegen, die eine fundierte Beurteilung des Vorhabens ermöglichen; sie enthalten insbesondere einen kurzen
+Überblick über die Ziele, die Grundzüge und die finanziellen Auswirkungen des
+Vorhabens.
+3
 Der Mitbericht ist in der Regel innert 10 Arbeitstagen der Antrag stellenden
 Direktion zu erstatten. Bei umfangreichen oder komplexen Geschäften setzt die
-Antrag stellende Direktion eine angemessene verlängerte Frist.1
+Antrag stellende Direktion eine angemessene verlängerte Frist. *
 4
-Der Mitbericht kann auch im Vernehmlassungsverfahren abschliessend erfolgen, wenn der Vernehmlassungsentwurf Zustimmung findet und nicht verändert
-wird oder wenn er im Sinne des Mitberichts verändert wird.
-§4
+Der Mitbericht kann auch im Vernehmlassungsverfahren abschliessend erfolgen, wenn der Vernehmlassungsentwurf Zustimmung findet und nicht verändert wird oder wenn er im Sinne des Mitberichts verändert wird.
+§ 4
 Erstattung des Mitberichts
 1
 Der Mitbericht ist kurz und klar zu fassen.
 1.1
-Fragen und Meinungsverschiedenheiten zwischen den teilnehmenden Stellen
-und der Antrag stellenden Direktion werden vor Verfassen eines schriftlichen
-Mitberichts im direkten Kontakt geklärt.2
+Fragen und Meinungsverschiedenheiten zwischen den teilnehmenden Stellen und der Antrag stellenden Direktion werden vor Verfassen eines schriftlichen Mitberichts im direkten Kontakt geklärt. *
 2
-W ird der Antrag abgelehnt, ist anzugeben, in welcher modifizierten Form er
+Wird der Antrag abgelehnt, ist anzugeben, in welcher modifizierten Form er
 allenfalls gutgeheissen werden kann.
 3
 Anstelle des schriftlichen Mitberichts können Arbeitsgruppen eingesetzt werden. Es ist ein Protokoll anzufertigen, das in seinen Schlussfolgerungen den
 Absätzen 1 und 2 entsprechen muss.
-§5
-Auswertung des Mitberichtsverfahrens
+§ 4a *
+Auswertung des Mitberichtsverfahren
 1
 Lautet der Mitbericht auf gänzliche oder teilweise Ablehnung des Geschäfts,
-entscheidet die Antrag stellende Direktion, ob sie an ihrem ursprünglichen
-Antrag festhalten, ihn zurück ziehen oder im Sinne des Mitberichtes modifiziert
-unterbreiten will.
+entscheidet die Antrag stellende Direktion, ob sie an ihrem ursprünglichen Antrag festhalten, ihn zurückziehen oder im Sinne des Mitberichtes modifiziert unterbreiten will.
 2
-Das Ergebnis des Mitberichtsverfahrens ist in knapper Form auf dem Aktendeckel des Antrags an den Regierungsrat festzuhalten.
+Allfällige Differenzen zwischen der Antrag stellenden Direktion und der teilnehmenden Stelle sind bilateral zu bereinigen, bevor der Antrag an den Regierungsrat gestellt wird. Bleiben Differenzen bestehen bzw. lassen sich diese bilateral nicht bereinigen, so sind diese in der Vorlage zu begründen und auf das
+durchgeführte Bereinigungsverfahren hinzuweisen.
 3
+Nach der Auswertung des Mitberichtsverfahrens unterbreitet die Antrag stellende Direktion definitive Vorlagen mit finanziellen Auswirkungen, zu welchen
+ein Vernehmlassungsverfahren durchgeführt werden soll oder welche an den
+Landrat überwiesen werden, der Finanz- und Kirchendirektion zur abschliessenden finanzrechtlichen Prüfung.
+4
+Die Finanz- und Kirchendirektion hält das Ergebnis der finanzrechtlichen Prüfung in einem Formular schriftlich fest und erstattet dieses der Antrag stellenden Direktion innert 5 Arbeitstagen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0929
+
+4
+
+140.31
+
+5
+
+Die Antrag stellende Direktion fügt das Ergebnis der finanzrechtlichen Prüfung am Schluss des Kapitels zu den finanziellen Auswirkungen in die Landratsvorlage ein.
+§ 5*
+Antrag an den Regierungsrat
+1
+Das Ergebnis des Mitberichtsverfahrens ist in knapper Form auf dem Akten deckel des Antrags an den Regierungsrat festzuhalten.
+2
 Dem Antrag an den Regierungsrat sind beizulegen:
-a. die Mitberichte und allfällige Unterlagen im W ortlaut;
-b. eine kurze schriftliche Begründung, warum im Mitberichtsverfahren gestellte
-Anträge nicht berücksichtigt worden sind.
-§6
+a.
+die Mitberichte und allfällige Unterlagen im Wortlaut;
+b.
+eine kurze schriftliche Begründung, warum im Mitberichtsverfahren gestellte Anträge nicht berücksichtigt worden sind;
+c.
+bei Landratsvorlagen mit finanziellen Auswirkungen: das Formular mit
+dem Ergebnis der finanzrechtlichen Prüfung der Finanz- und Kirchendirektion.
+§ 6
 Kontrolle
 1
 Die Landeskanzlei prüft die Anträge auf Vollständigkeit der Akten und ordnungsgemässe Durchführung des Mitberichtsverfahrens.
@@ -171,125 +183,230 @@ Sie weist Anträge, bei denen das Mitberichtsverfahren gemäss § 2 Absatz 1
 nicht durchgeführt worden ist, unter Mitteilung an die Antrag stellende Direktion
 direkt an die betreffende Stelle zum Mitbericht.
 
-1
-2
-
-Fassung vom 24. September 2013 (GS 38.260), in Kraft seit 1. November 2013.
-Ergänzung vom 24. September 2013 (GS 38.260), in Kraft seit 1. November 2013.
-
-92 - 1.1.2014
-
-4
-C.
-
-140.31
-Vernehmlassungsverfahren
-
-§7
+3 Vernehmlassungsverfahren
+§ 7
 Geltungsbereich
 1
-Ein Vernehmlassungsverfahren gemäss § 34 Absatz 2 der Kantonsverfassung
-wird durchgeführt zu:
-a. Verfassungsänderungen,
-b. Gesetzen,
-c. Staatsverträgen mit verfassungsänderndem oder gesetzeswesentlichem
+Ein Vernehmlassungsverfahren gemäss § 34 Absatz 2 der Kantonsverfassung wird durchgeführt zu:
+a.
+Verfassungsänderungen,
+b.
+Gesetzen,
+c.
+Staatsverträgen mit verfassungsänderndem oder gesetzeswesentlichem
 Inhalt.
 2
-
 Der Regierungsrat kann zu weiteren Vorlagen ein Vernehmlassungsverfahren
 durchführen lassen.
-§8
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0929
+
+5
+
+140.31
+
+§ 8
 Durchführung des Vernehmlassungsverfahrens
 1
 Nach Kenntnisnahme des Entwurfs der Vernehmlassungsvorlage beauftragt
-der Regierungsrat die Antrag stellende Direktion mit der Durchführung des
-Vernehmlassungsverfahrens.
+der Regierungsrat die Antrag stellende Direktion mit der Durchführung des Vernehmlassungsverfahrens.
 2
-Die Vernehmlassungsfrist beträgt in der Regel drei Monate.
+Die Vernehmlassungsfrist beträgt in der Regel 3 Monate.
 3
 Eine kürzere Frist kann insbesondere bei Dringlichkeit oder wenn sich nur
 einzelne Grundsatzfragen stellen, angesetzt werden.
 4
 Die Stellungnahme erfolgt schriftlich.
 5
-Aus wichtigen Gründen, namentlich bei dringenden Vorlagen, kann der Regierungsrat ausnahmsweise statt des schriftlichen Verfahrens eine konferenzielle
-Anhörung anordnen.
-§9
+Aus wichtigen Gründen, namentlich bei dringenden Vorlagen, kann der Regierungsrat ausnahmsweise statt des schriftlichen Verfahrens eine konferenzielle Anhörung anordnen.
+§ 9
 Auswertung des Vernehmlassungsverfahrens
+1
 Die zuständige Direktion oder die Landeskanzlei wertet die eingegangenen
 Stellungnahmen aus und bereinigt die Vorlage.
 2
-Die Vorlage an den Landrat stellt das Ergebnis des Vernehmlassungsverfahrens anschaulich dar und begründet, welche wesentlichen Anträge berücksichtigt
-worden sind und welche nicht.
+Die Vorlage an den Landrat stellt das Ergebnis des Vernehmlassungsverfahrens anschaulich dar und begründet, welche wesentlichen Anträge berücksichtigt worden sind und welche nicht.
 
-1
-
-D.
-
-Schlussbestimmungen
-
+4 Schlussbestimmungen
 § 10
 Änderung bisherigen Rechts
-Die Verordnung vom 15. Juli 2003 1 über die Anhörung der Gemeinden wird wie
-folgt geändert: ...2
-
 1
-2
-
-GS 34.1111, SGS 140.32
-GS 35.932
-
-92 - 1.1.2014
-
-5
-
-140.31
-
+Die Verordnung vom 15. Juli 20031) über die Anhörung der Gemeinden wird
+wie folgt geändert: ...2)
 § 11
 Aufhebung bisherigen Rechts
-Die Verordnung vom 15. August 1995 1 über das Mitberichtsverfahren wird
+1
+Die Verordnung vom 15. August 19953) über das Mitberichtsverfahren wird
 aufgehoben.
 § 12
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. Juli 2006 in Kraft.
 
-1
+1) SGS 140.32, GS 34.1111
+2) GS 35.932
+3) GS 32.235, SGS 140.31
 
-GS 32.235, SGS 140.31
+* Änderungstabellen am Schluss des Erlasses
 
-92 - 1.1.2014
+GS 35.0929
+
+140.31
 
 6
 
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+16.05.2006
+
+01.07.2006
+
+Erlass
+
+Erstfassung
+
+GS 35.0929
+
+26.09.2006
+
+01.10.2006
+
+§ 2 Abs. 1, lit. gbis
+
+eingefügt
+
+GS 35.1000
+
+24.09.2013
+
+01.11.2013
+
+§ 3 Abs. 3
+
+geändert
+
+GS 38.260
+
+24.09.2013
+
+01.11.2013
+
+§ 4 Abs. 1.1
+
+eingefügt
+
+GS 38.260
+
+19.08.2014
+
+01.09.2014
+
+§ 4a
+
+eingefügt
+
+GS 2014.086
+
+19.08.2014
+
+01.09.2014
+
+§5
+
+totalrevidiert
+
+GS 2014.086
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0929
+
 140.31
 
-Vademekum
-Erlasstitel
+7
 
-Verordnung
-über das Mitberichtsverfahren und das Vernehmlassungsverfahren
+Änderungstabelle - Nach Artikel
+Element
 
-SGS-Nr.
+Beschluss
 
-140.31
+Inkraft seit
 
-GS-Nr.
+Wirkung
 
-35.0929
+Publiziert mit
 
-Erlass-Datum
+Erlass
 
-16. Mai 2006
+16.05.2006
 
-In Kraft seit
+01.07.2006
 
-1. Juli 2006
+Erstfassung
 
-Inkrafttreten der
-letzten Änderung
+GS 35.0929
 
-1. November 2013
+§ 2 Abs. 1, lit. gbis
 
-> Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
+26.09.2006
 
-92 - 1.1.2014
+01.10.2006
+
+eingefügt
+
+GS 35.1000
+
+§ 3 Abs. 3
+
+24.09.2013
+
+01.11.2013
+
+geändert
+
+GS 38.260
+
+§ 4 Abs. 1.1
+
+24.09.2013
+
+01.11.2013
+
+eingefügt
+
+GS 38.260
+
+§ 4a
+
+19.08.2014
+
+01.09.2014
+
+eingefügt
+
+GS 2014.086
+
+§5
+
+19.08.2014
+
+01.09.2014
+
+totalrevidiert
+
+GS 2014.086
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0929
