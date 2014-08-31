@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.13"
 title: "Gebührentarif der Pädagogischen Hochschule des Kantons St.Gallen"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.13/versions/1741/show_as_json"
+version: "2014-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.13/versions/1760/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15825"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gebührentarif<br>der Pädagogischen Hochschule des Kantons St.Gallen
 
-vom 16.08.2007 (Stand 01.09.2007)
+vom 16.08.2007 (Stand 01.09.2014)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 
@@ -74,15 +74,15 @@ als Gebührentarif:[^2]
 
 <sup>1</sup> Die Gebühr für die Aufnahmeprüfung für den Studiengang Kindergarten- und Primarstufe wird bei der Anmeldung erhoben.
 
-###### Art. 10 Zwischen- und Diplomprüfungen
+###### Art. 10 Zwischenprüfung und Studienabschluss\*
 
-<sup>1</sup> Die Gebühr für die Zwischenprüfung und die Diplomprüfung wird bei der Anmeldung erhoben.
+<sup>1</sup> Es wird eine Gebühr für die Zwischenprüfung und eine Gebühr für den Studienabschluss erhoben.\*
 
 <sup>2</sup> Die einzelnen Modulabschlüsse für immatrikulierte Studierende sowie die Korrektur der Semester- und Diplomarbeiten sind gebührenfrei.
 
-###### Art. 11 Wiederholung von Prüfungen
+###### Art. 11 Wiederholung der Zwischenprüfung\*
 
-<sup>1</sup> Muss die Zwischen- oder Diplomprüfung wiederholt werden, ist die volle Prüfungsgebühr zu entrichten.
+<sup>1</sup> Muss die Zwischenprüfung wiederholt werden, ist die volle Prüfungsgebühr zu entrichten.\*
 
 ###### Art. 12 Abmeldung und Nichterscheinen zur Prüfung
 
@@ -131,12 +131,20 @@ nGS 42–111
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 42–111 | 16.08.2007 | 01.09.2007 |
+| Art. 10 | Artikeltitel geändert | 2014-063 | 18.06.2014 | 01.09.2014 |
+| Art. 10, Abs. 1 | geändert | 2014-063 | 18.06.2014 | 01.09.2014 |
+| Art. 11 | Artikeltitel geändert | 2014-063 | 18.06.2014 | 01.09.2014 |
+| Art. 11, Abs. 1 | geändert | 2014-063 | 18.06.2014 | 01.09.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 16.08.2007 | 01.09.2007 | Erlass | Grunderlass | 42–111 |
+| 18.06.2014 | 01.09.2014 | Art. 10 | Artikeltitel geändert | 2014-063 |
+| 18.06.2014 | 01.09.2014 | Art. 10, Abs. 1 | geändert | 2014-063 |
+| 18.06.2014 | 01.09.2014 | Art. 11 | Artikeltitel geändert | 2014-063 |
+| 18.06.2014 | 01.09.2014 | Art. 11, Abs. 1 | geändert | 2014-063 |
 
 [^1]: sGS 216.0.
 [^2]: Von der Regierung genehmigt am 18. September 2007; im Amtsblatt veröffentlicht am 1. Oktober 2007, ABl 2007, 2821 ff.; in Vollzug ab 1. September 2007.
