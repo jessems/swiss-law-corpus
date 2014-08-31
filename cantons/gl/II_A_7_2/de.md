@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/7/2"
 title: "Verordnung zum Archivgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/7/2/versions/704/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/7/2/versions/1694/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7501"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ II A/7/2
 
 Verordnung zum Archivgesetz
 
-Vom 25.10.2005 (Stand 01.01.2006)
+Vom 25.10.2005 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -21,20 +21,9 @@ gestützt auf Artikel 18 des Archivgesetzes[^1],
 
 verordnet:
 
-# 1. Allgemeines
+# 1. … \*
 
-###### Art. 1 Begriffe
-
-<sup>1</sup> Öffentliche Organe sind die Behörden und Amtsstellen des Kantons und der Gemeinden, andere öffentliche Einrichtungen sowie natürliche und juristische Personen des Zivilrechts, soweit sie mit öffentlichen Aufgaben betraut sind.
-
-<sup>2</sup> Elektronische und andere Aufzeichnungen sind insbesondere digital und analog gespeicherte Informationen auf magnetischen, optischen oder anderweitigen Speichermedien.
-
-<sup>3</sup> Ergänzende Unterlagen sind namentlich:
-
-- a. Steuerungs- und Findmittel wie Verzeichnisse, Registraturpläne, Geschäftskontrollen, Karteien, Listen in jeglicher Aufzeichnungsform;
-- b. technische Hilfsmittel und Daten, die notwendig sind, um Informationen verständlich zu machen und zu nutzen.
-
-<sup>4</sup> Sind weder Todes- noch Geburtsdatum einer Person feststellbar, endet die Schutzfrist 80 Jahre nach der Anlage.
+###### Art. 1 \* …
 
 ###### Art. 2 Archivgut
 
@@ -52,7 +41,7 @@ verordnet:
 
 <sup>1</sup> Das öffentliche Organ bezeichnet eine für die Aktenablage verantwortliche Instanz als Verbindungsstelle zum Landesarchiv.
 
-# 2. Aufbewahrung und Ablieferung von Akten
+# 2. … \*
 
 ###### Art. 4 Aufbewahrung
 
@@ -80,17 +69,22 @@ verordnet:
 
 <sup>3</sup> Die öffentlichen Organe sorgen selber für den Transport ins Landesarchiv.
 
-# 3. Einsichtnahme
+# 3. … \*
 
-###### Art. 7
+###### Art. 7 \* …
 
-<sup>1</sup> Die Archivbestände des Landesarchivs stehen der Öffentlichkeit nach Ablauf der Schutzfrist im Rahmen der Benützungsordnung grundsätzlich unentgeltlich zur Einsichtnahme zur Verfügung. Teile von archivierten Akten können vom Landesarchiv vor Ablauf der Schutzfrist öffentlich zugänglich gemacht werden, wenn dadurch keine schützenswerten öffentlichen und privaten Interessen beeinträchtigt werden und die Aufteilung nur geringen betrieblichen Aufwand erfordert.
+###### Art. 7a \* Weitere Aufgaben des Landesarchivs
 
-<sup>2</sup> Über die Einsichtnahme entscheidet innerhalb der Schutzfrist die abliefernde Stelle, dann das Landesarchiv.
+<sup>1</sup> Das Landesarchiv versieht namentlich folgende Aufgaben:
 
-# 4. Inkrafttreten
+- a. es unterstützt die kantonalen öffentlichen Organe bei der Organisation ihrer Aktenablage;
+- b. es berät die anbietepflichtigen Stellen in Bezug auf die Archivwürdigkeit der Akten und deren Ablieferung;
+- c. es begleitet Projekte der elektronischen Aktenverwaltung der kantonalen öffentlichen Organe;
+- d. es berät die Gemeinden auf Anfrage in Archivfragen.
 
-###### Art. 8
+# 4. … \*
+
+###### Art. 8 Inkrafttreten \*
 
 <sup>1</sup> Die Verordnung tritt auf den 1. Januar 2006 in Kraft.
 
@@ -101,11 +95,27 @@ SBE IX/5 262
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 25.10.2005 | 01.01.2006 | Erlass | Erstfassung | SBE IX/5 262 |
+| 03.07.2014 | 01.09.2014 | Titel 1. | aufgehoben | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Art. 1 | aufgehoben | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Titel 2. | aufgehoben | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Titel 3. | aufgehoben | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Art. 7 | aufgehoben | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Art. 7a | eingefügt | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Titel 4. | aufgehoben | SBE 2014 55 |
+| 03.07.2014 | 01.09.2014 | Art. 8 | Sachüberschrift geänd. | SBE 2014 55 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.10.2005 | 01.01.2006 | Erstfassung | SBE IX/5 262 |
+| Titel 1. | 03.07.2014 | 01.09.2014 | aufgehoben | SBE 2014 55 |
+| Art. 1 | 03.07.2014 | 01.09.2014 | aufgehoben | SBE 2014 55 |
+| Titel 2. | 03.07.2014 | 01.09.2014 | aufgehoben | SBE 2014 55 |
+| Titel 3. | 03.07.2014 | 01.09.2014 | aufgehoben | SBE 2014 55 |
+| Art. 7 | 03.07.2014 | 01.09.2014 | aufgehoben | SBE 2014 55 |
+| Art. 7a | 03.07.2014 | 01.09.2014 | eingefügt | SBE 2014 55 |
+| Titel 4. | 03.07.2014 | 01.09.2014 | aufgehoben | SBE 2014 55 |
+| Art. 8 | 03.07.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 55 |
 
 [^1]: GS II A/7/1
