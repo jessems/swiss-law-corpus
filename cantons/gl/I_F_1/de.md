@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I F/1"
 title: "Gesetz über den Schutz von Personendaten"
 lang: "de"
-version: "2008-05-04"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20F/1/versions/803/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20F/1/versions/1721/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6770"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Schutz von Personendaten
 
 (Datenschutzgesetz)
 
-Vom 05.05.2002 (Stand 04.05.2008)
+Vom 05.05.2002 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -97,13 +97,13 @@ Vom 05.05.2002 (Stand 04.05.2008)
 
 <sup>2</sup> Bei systematischen Erhebungen, namentlich mit Fragebogen, gibt das öffentliche Organ den Zweck, die Rechtsgrundlage der Datenbeschaffung und allfällige weitere Empfänger der Daten an. Es weist darauf hin, ob eine Auskunftspflicht besteht und welche Folgen eine Verweigerung der Auskunft haben kann.
 
-<sup>3</sup> Im Übrigen können Personendaten bei Dritten beschafft werden, wenn eine direkte Erhebung bei der betroffenen Person insbesondere unverhältnismässig oder nicht möglich ist und die Grundsätze der Bearbeitung von Personendaten gemäss Artikel 4 beachtet werden.
+<sup>3</sup> Im Übrigen können Personendaten bei Dritten beschafft werden, wenn eine direkte Erhebung bei der betroffenen Person unverhältnismässig oder nicht möglich ist und die Grundsätze der Bearbeitung von Personendaten gemäss Artikel 4 beachtet werden. \*
 
 ###### Art. 8 Datensicherheit
 
 <sup>1</sup> Wer Personendaten bearbeitet, sorgt durch angemessene organisatorische und technische Vorkehren für ihre Sicherung vor Verlust sowie vor unbefugter Bearbeitung oder Kenntnisnahme.
 
-<sup>2</sup> Der Regierungsrat erlässt hinsichtlich einzuhaltender Mindestanforderungen nach Anhörung insbesondere der Fachstelle Informatik/EDV sowie des Landesarchivs ausführende Vorschriften.
+<sup>2</sup> Der Regierungsrat erlässt hinsichtlich einzuhaltender Mindestanforderungen nach Anhörung insbesondere der mit der Informatik befassten Facheinheit sowie des Landesarchivs ausführende Vorschriften. \*
 
 ###### Art. 9 Allgemeine Einschränkung der Bekanntgabe von Personendaten
 
@@ -170,7 +170,7 @@ Vom 05.05.2002 (Stand 04.05.2008)
 
 ###### Art. 13 Register
 
-<sup>1</sup> Die öffentlichen Organe im Sinne von Artikel 2 führen, soweit sie dem Gesetz unterstehen, über ihre Datensammlungen ein Register. Wesentliche Änderungen haben sie der Aufsichtsstelle innert 30 Tagen zu melden. Die Aufsichtsstelle kann den öffentlichen Organen über die Führung der Register Weisungen erteilen.
+<sup>1</sup> Die öffentlichen Organe im Sinne von Artikel 2 führen, soweit sie dem Gesetz unterstehen, über ihre Datensammlungen ein Register. Die Aufsichtsstelle holt periodisch Angaben über wesentliche Änderungen ein. Sie kann den öffentlichen Organen über die Führung der Register Weisungen erteilen. \*
 
 <sup>2</sup> Die Aufsichtsstelle führt ein zentrales öffentliches Register, das auf den Registern nach Absatz 1 beruht.
 
@@ -237,7 +237,7 @@ Vom 05.05.2002 (Stand 04.05.2008)
 
 <sup>1a</sup> Die Aufsichtsstelle ist unabhängig und bei der Erfüllung ihrer Aufgaben an keine Weisungen gebunden. Administrativ ist sie der Staatskanzlei oder einem Departement zugeordnet. \*
 
-<sup>1b</sup> Die Aufsichtsstelle erstellt ihren eigenen Voranschlag zuhanden des Regierungsrates und des Landrates. \*
+<sup>1b</sup> Die Aufsichtsstelle erstellt ihr eigenes Budget zuhanden des Regierungsrates und des Landrates. \*
 
 <sup>2</sup> Die dem Datenschutzgesetz unterstehenden öffentlichen Organe sind verpflichtet, die Aufsichtsstelle bei der Erfüllung ihrer Aufgaben sowie der Feststellung des Sachverhalts zu unterstützen. In Aussicht genommene Erlasse und Projekte, die Aspekte des Datenschutzes berühren können, sind der Aufsichtsstelle unaufgefordert zur allfälligen Stellungnahme zu unterbreiten.
 
@@ -249,7 +249,7 @@ Vom 05.05.2002 (Stand 04.05.2008)
 
 - a. \* kontrolliert nach einem von ihr autonom aufgestellten Prüfprogramm die Anwendung des Datenschutzgesetzes;
 - b. \* bringt dem öffentlichen Organ oder dessen Aufsichtsbehörden Mängel bei der Bearbeitung von Personendaten zur Kenntnis und empfiehlt nötigenfalls Massnahmen;
-- c. berät in Zusammenarbeit mit den zuständigen Fachstellen der Verwaltung, insbesondere mit der Fachstelle Informatik/EDV und dem Landesarchiv, die öffentlichen Organe in Fragen des Datenschutzes und der Datensicherheit;
+- c. \* berät in Zusammenarbeit mit den zuständigen Facheinheiten der Verwaltung, insbesondere mit der die Informatik betreuenden Einheit und dem Landesarchiv, die öffentlichen Organe in Fragen des Datenschutzes und der Datensicherheit
 - d. erteilt den betroffenen Personen Auskunft über ihre Rechte;
 - e. vermittelt zwischen betroffenen Personen und öffentlichen Organen und führt auf Verlangen das Schlichtungsverfahren gemäss Artikel 19 durch;
 - f. führt nach eigenem Ermessen Beschwerde gegen Verfügungen der öffentlichen Organe;
@@ -324,6 +324,11 @@ SBE VIII/4 203
 | 04.05.2008 | 04.05.2008 | Art. 21 Abs. 2 | geändert | SBE X/7 471 |
 | 04.05.2008 | 04.05.2008 | Art. 21 Abs. 3 | geändert | SBE X/7 471 |
 | 04.05.2008 | 04.05.2008 | Art. 22 Abs. 1 | geändert | SBE X/7 471 |
+| 04.05.2014 | 01.09.2014 | Art. 7 Abs. 3 | geändert | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 8 Abs. 2 | geändert | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 13 Abs. 1 | geändert | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 20 Abs. 1b | geändert | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 21 Abs. 1, c. | geändert | SBE 2014 36 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -335,20 +340,25 @@ SBE VIII/4 203
 | Art. 6 | 04.05.2008 | 04.05.2008 | Sachüberschrift geänd. | SBE X/7 471 |
 | Art. 6 Abs. 2, a. | 01.05.2005 | 01.05.2005 | aufgehoben | SBE IX/4 211 |
 | Art. 6 Abs. 4 | 04.05.2008 | 04.05.2008 | eingefügt | SBE X/7 471 |
+| Art. 7 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 36 |
+| Art. 8 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 36 |
 | Art. 9 Abs. 3 | 04.05.2008 | 04.05.2008 | aufgehoben | SBE X/7 471 |
 | Art. 10 Abs. 1, b. | 04.05.2008 | 04.05.2008 | geändert | SBE X/7 471 |
 | Art. 10 Abs. 1, c. | 04.05.2008 | 04.05.2008 | geändert | SBE X/7 471 |
 | Art. 10a | 04.05.2008 | 04.05.2008 | eingefügt | SBE X/7 471 |
+| Art. 13 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 36 |
 | Art. 18 Abs. 2 | 04.05.2008 | 04.05.2008 | geändert | SBE X/7 471 |
 | Art. 19 Abs. 1 | 04.05.2008 | 04.05.2008 | geändert | SBE X/7 471 |
 | Art. 20 | 04.05.2008 | 04.05.2008 | Sachüberschrift geänd. | SBE X/7 471 |
 | Art. 20 Abs. 1 | 04.05.2008 | 04.05.2008 | geändert | SBE X/7 471 |
 | Art. 20 Abs. 1a | 04.05.2008 | 04.05.2008 | eingefügt | SBE X/7 471 |
 | Art. 20 Abs. 1b | 04.05.2008 | 04.05.2008 | eingefügt | SBE X/7 471 |
+| Art. 20 Abs. 1b | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 36 |
 | Art. 21 | 04.05.2008 | 04.05.2008 | Sachüberschrift geänd. | SBE X/7 471 |
 | Art. 21 Abs. 1 | 04.05.2008 | 04.05.2008 | geändert | SBE X/7 471 |
 | Art. 21 Abs. 1, a. | 04.05.2008 | 04.05.2008 | geändert | SBE X/7 471 |
 | Art. 21 Abs. 1, b. | 04.05.2008 | 04.05.2008 | geändert | SBE X/7 471 |
+| Art. 21 Abs. 1, c. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 36 |
 | Art. 21 Abs. 1, k. | 04.05.2008 | 04.05.2008 | geändert | SBE X/7 471 |
 | Art. 21 Abs. 1, l. | 04.05.2008 | 04.05.2008 | geändert | SBE X/7 471 |
 | Art. 21 Abs. 1a | 04.05.2008 | 04.05.2008 | eingefügt | SBE X/7 471 |
