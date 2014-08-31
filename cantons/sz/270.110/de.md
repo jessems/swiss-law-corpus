@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "270.110"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82293/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/82298/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16695"
 format: "pdf"
 ---
@@ -16,15 +16,15 @@ Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs
 
 Der Kantonsrat des Kantons Schwyz, 2
 in Ausführung des Bundesgesetzes über Schuldbetreibung und Konkurs vom
-11. April 1889,3
+11. April 1889, 3
 in Ausführung von Art. 4 Abs. 1 des Bundesgesetzes über die Schuldbetreibung
 gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen
-Rechts vom 4. Dezember 1947,4
+Rechts vom 4. Dezember 1947, 4
 in Ausführung der Art. 166 ff. des Bundesgesetzes über das Internationale
-Privatrecht vom 18. Dezember 1987,5
+Privatrecht vom 18. Dezember 1987, 5
 in Ausführung der Art. 31 ff. des Lugano-Übereinkommens über die gerichtliche
 Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und
-Handelssachen vom 16. September 1988,6
+Handelssachen vom 16. September 1988, 6
 
 beschliesst:
 I. Betreibungs- und Konkursorgane
@@ -32,64 +32,63 @@ I. Betreibungs- und Konkursorgane
 
 Betreibungskreise
 
-1
-
 Jede Gemeinde bildet einen Betreibungskreis. Der Gemeinderat wählt den
 Betreibungsbeamten und den Stellvertreter.
 2
-Mehrere Gemeinden können sich zu einem Betreibungskreis vereinigen. Die
-von den Gemeinderäten getroffene Vereinbarung bedarf der Genehmigung des
-Regierungsrates.
+Mehrere Gemeinden können sich zu einem Betreibungskreis vereinigen oder
+die Aufgaben des Betreibungsamtes an einen Bezirk übertragen. Die von den
+Gemeinde- und Bezirksräten getroffenen Vereinbarungen bedürfen der Genehmigung des Regierungsrates.
 3
 Der Regierungsrat vereinigt, wenn es die Verhältnisse erfordern, Gemeinden in
-einem Betreibungskreis. Er bezeichnet die Wahlbehörde nach Anhören der
-beteiligten Gemeinden sowie die untere Aufsichtsbehörde und regelt die Besoldung des Betreibungsbeamten.
+einen Betreibungskreis. Er bezeichnet die Wahlbehörde nach Anhörung der
+beteiligten Gemeinden und regelt die Besoldung des Betreibungsamtes.
+1
+
 §28
 
 Konkurskreise
-
-1
 
 Jeder Notariatskreis bildet einen Konkurskreis.
 Mehrere Notariatskreise können sich zu einem gemeinsamen Konkurskreis
 zusammenschliessen. Die von den Bezirksräten getroffene Vereinbarung bedarf
 der Genehmigung des Regierungsrates.
 3
-Der Regierungsrat vereinigt, wenn es die Verhältnisse erfordern, Notariatskreise in einem gemeinsamen Konkurskreis. Er bezeichnet die Wahlbehörde nach
-Anhören der beteiligten Bezirke sowie die untere Aufsichtsbehörde und regelt
-die Besoldung der Konkursbeamten.
+Der Regierungsrat vereinigt, wenn es die Verhältnisse erfordern, Notariatskreise
+in einem gemeinsamen Konkurskreis. Er bezeichnet die Wahlbehörde nach Anhören der beteiligten Bezirke sowie die untere Aufsichtsbehörde und regelt die
+Besoldung der Konkursbeamten.
+1
 2
 
 §39
 
 Betreibungs- und Konkursbeamte
 
-1
-
 Jeder Betreibungsbeamte ist verpflichtet, die Wahl als Stellvertreter für einen
 benachbarten Betreibungskreis anzunehmen.
-SRSZ 1.2.2014
+1
+
+SRSZ 1.1.2015
 
 1
 
 270.110
-2
-
 Die Notare oder deren Stellvertreter sind für ihren Kreis zugleich Konkursbeamte, sofern der Bezirksrat nicht besondere Konkursbeamte bezeichnet.
 3
 Das Kantonsgericht kann Notare und Betreibungsbeamte auf vier Jahre zu
 Konkursbeamten mit Amtsbefugnis für einzelne Fälle im ganzen Kantonsgebiet
 ernennen.
+2
+
 § 4 10
 
 Ausserordentliche Konkursbeamte
-
-1
 
 Mit Zustimmung der unteren Aufsichtsbehörde kann das Konkursamt für einzelne Fälle von Konkursen, deren Durchführung voraussichtlich besonders
 schwierig oder besonders zeitraubend ist, dazu befähigte Personen als ausserordentliche Konkursbeamte einsetzen.
 2
 Die Entschädigung der ausserordentlichen Konkursbeamten wird vom Bezirksrat in einem Tarif festgelegt.
+1
+
 § 5 11
 
 Ausserordentliche Stellvertretung
@@ -100,25 +99,28 @@ Bei Ausstand des Betreibungsbeamten, des Konkursbeamten und ihrer Stellvertreter
 Wahlfähigkeit
 
 1
-
-Als Betreibungs- und Konkursbeamter ist jeder nach kantonalem Recht stimmfähige Schweizer Bürger mit Wohnsitz im Kanton Schwyz, der einen Fähigkeitsausweis erworben hat, wählbar.
+Als Betreibungs- und Konkursbeamter ist wählbar, wer in eidgenössischen
+Angelegenheiten stimmberechtigt ist und einen Fähigkeitsausweis erworben hat.
+Die Wahlbehörde kann eine Wohnsitzpflicht vereinbaren.
 2
 Den Ausweis erteilt das Kantonsgericht nach erfolgreicher Prüfung. Diesem
 Ausweis gleichgestellt sind das schwyzerische Anwaltspatent und das schwyzerische Wahlfähigkeitszeugnis als Notar. Das Kantonsgericht kann auch weitere
-Ausweise als ausreichend bezeichnen sowie weiteren Personen die Wahlfähigkeit zusprechen.
+Ausweise als ausreichend bezeichnen sowie weiteren Personen die Wahlfähigkeit
+zusprechen.
 3
 Ein Betreibungs- und Konkursbeamter kann nicht gleichzeitig Kantonsrichter,
 Bezirksgerichtspräsident oder Einzelrichter sein.
+
 § 7 13
 
 Besoldung
-
-1
 
 Die Betreibungs- und Konkursbeamten beziehen die tarifgemässen Gebühren.
 Die Gemeinwesen können den Betreibungs- und Konkursbeamten eine feste
 Besoldung ausrichten. In diesem Fall werden die Gebühren zuhanden der Kasse
 des Gemeinwesens bezogen.
+
+1
 2
 
 § 8 14
@@ -143,18 +145,21 @@ II. Aufsicht und Beratung 16
 
 Aufsichtsbehörden
 
-1
-
-Der Bezirksgerichtspräsident ist untere Aufsichtsbehörde.
+Der Bezirksgerichtspräsident ist untere Aufsichtsbehörde. Der Regierungsrat
+bezeichnet die untere Aufsichtsbehörde, sofern:
+a) er gestützt auf § 1 Abs. 3 mehrere Gemeinden aus unterschiedlichen Bezirken zu einem gemeinsamen Betreibungskreis vereinigt;
+b) sich mehrere Gemeinden aus unterschiedlichen Bezirken freiwillig zu einem
+gemeinsamen Betreibungskreis zusammenschliessen;
+c) eine Gemeinde die Aufgabe des Betreibungsamtes an einen Bezirk überträgt,
+zu dessen Territorium sie nicht gehört.
+2
 Das Kantonsgericht ist obere Aufsichtsbehörde. Es führt den Amtsuntersuch
 durch.
-2
+1
 
 § 11 18
 
 Betreibungs- und Konkursinspektor
-
-1
 
 Der Regierungsrat ernennt einen Betreibungs- und Konkursinspektor, welcher
 unter seiner Aufsicht steht.
@@ -164,6 +169,7 @@ Kontrolltätigkeit.
 3
 Der Betreibungs- und Konkursinspektor kann einzelne Fälle, nach Anhörung
 der betreffenden Ämter, einem andern Kreis zuweisen.
+1
 
 III. Gerichtsbehörden
 § 12 19
@@ -179,17 +185,17 @@ Ordentliches und vereinfachtes Verfahren
 
 Das Bezirksgericht beurteilt einzelrichterlich ohne Rücksicht auf den Streitwert
 die folgenden Betreibungs- und Konkursstreitigkeiten:
+SRSZ 1.1.2015
+
+3
+
+270.110
 a) Klagen auf Anfechtung der Ansprüche Dritter an Arrestgegenständen;
 b) Klagen auf Rückschaffung von Retentionsgegenständen (Art. 284 SchKG)
 und Klagen Dritter, welche aufgrund von Art. 268a OR die Herausgabe von
 Retentionsgegenständen verlangen;
 c) Widerspruchsklagen (Art. 107, 108 SchKG) sowie Klagen über die Lasten
 auf einer zu versteigernden Liegenschaft (Art. 140 SchKG);
-SRSZ 1.2.2014
-
-3
-
-270.110
 d) Klagen über den Anschluss von Ehegatten, Kindern, Personen unter einer
 Massnahme des Kindes- und Erwachsenenschutzes und Pfründern an einer
 Pfändung (Art. 111 SchKG, Art. 334 ZGB, Art. 529 OR) sowie Einsprachen
@@ -210,32 +216,29 @@ a) Anerkennung eines ausländischen Konkursdekretes sowie Anordnung sichernder M
 b) einseitige Vollstreckbarerklärung im Sinne von Art. 31 LugÜ, sofern diese
 ausserhalb des Betreibungsverfahrens beantragt wird; der Rekurs bleibt vorbehalten.
 § 15 22
-
-Nachlassverfahren
-
-Nachlassbehörde nach Art. 293-350 SchKG ist das Kantonsgericht.
 § 15a 23
 § 16 24
 
 Betreibung gegen öffentlich-rechtliche Körperschaften
 
-Das Sicherheitsdepartement besorgt die Verrichtungen des Betreibungsamtes
-bei Betreibungen gegen Körperschaften des kantonalen öffentlichen Rechts.
+Das Sicherheitsdepartement besorgt die Verrichtungen des Betreibungsamtes bei
+Betreibungen gegen Körperschaften des kantonalen öffentlichen Rechts.
 § 17 25
 
 Formulare
 
 Der Betreibungs- und Konkursinspektor beschafft die Formulare für häufige
 Vorkehren in Schuldbetreibungs- und Konkurssachen für alle Stellen des Kantons.
-§ 18 26
 
-Vorbehalt des Justizgesetzes und der Schweizerischen Zivilprozessordnung
-
-Im Übrigen gelten die Bestimmungen des Justizgesetzes und der Schweizerischen Zivilprozessordnung.
 4
 
 270.110
+§ 18 26
+
+Vorbehalt des Justizgesetzes und der Schweizerischen Zivilprozessordnung
+Im Übrigen gelten die Bestimmungen des Justizgesetzes und der Schweizerischen Zivilprozessordnung.
 IV. Schlussbestimmungen
+
 § 19 27
 
 Aufhebung bisherigen Rechts
@@ -245,151 +248,120 @@ a) das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs, v
 b) der Beschluss vom 11. August 1894 betreffend die kostenfreie Abgabe der
 Protokolle und Formulare für die Betreibungs- und Konkursämter; 29
 c) die kantonale Vollzugsverordnung vom 10. Mai 1971 zum Bundesgesetz
-über die Schuldbetreibung gegen Gemeinden und andere Körperschaften
-des kantonalen öffentlichen Rechts. 30
+über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des
+kantonalen öffentlichen Rechts. 30
 § 20 31
 
 Referendum, Publikation, Inkrafttreten
-
-1
 
 Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens.32
-§ 21 33
-
+des Inkrafttretens. 32
 1
 
+§ 21 33
+1
 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
-16-545 mit Änderungen vom 27. Oktober 1993 (GS 18-361), vom 12. Dezember 1996 (GS 19165), vom 27. Oktober 1999 (GS 19-448) vom 18. November 2009 (Justizverordnung, GS 2282x), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 2314f) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+16-545 mit Änderungen vom 27. Oktober 1993 (GS 18-361), vom 12. Dezember 1996 (GS 19165), vom 27. Oktober 1999 (GS 19-448) vom 18. November 2009 (Justizverordnung, GS 2282x), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 2314f), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom
+21. Mai 2014 (GS 24-9).
 2
 Ingress in der Fassung vom 27. Oktober 1993.
 3
-
 SR 281.1.
-
 4
-
-SR 282.11.
-
 5
-
-SR 291.
-
 6
 
+SR 282.11.
+SR 291.
 SR 0.275.11.
 
 7
 
-Randtitel, Abs. 1, 2 und 3 in der Fassung vom 12. Dezember 1996. Abs. 4 aufgehoben am 12.
-Dezember 1996.
+Randtitel und Abs. 1 in der Fassung vom 12. Dezember 1996; Abs. 4 aufgehoben am 12.
+Dezember 1996; Abs. 2 und 3 in der Fassung vom 21. Mai 2014.
 8
 § 2 neu eingefügt am 12. Dezember 1996.
 9
-
 Bisheriger § 2 wurde zu § 3, Fassung (Abs. 2 neu) vom 12. Dezember 1996.
-
 10
 
 § 4 neu eingefügt am 12. Dezember 1996.
+Bisheriger § 3 wurde zu § 5, Fassung (neu) vom 12. Dezember 1996, Abs. 2 aufgehoben am
+12. Dezember 1996.
 
 11
 
-Bisheriger § 3 wurde zu § 5, Fassung (neu) vom 12. Dezember 1996, Abs. 2 aufgehoben am
-12. Dezember 1996.
-12
-Bisheriger § 4 wurde zu § 6, Fassung (Abs. 1 und 2 neu) vom 12. Dezember 1996.
-13
-
-Bisheriger § 5 wurde zu § 7, Fassung vom 12. Dezember 1996.
-
-14
-
-Bisheriger § 6 wurde zu § 8, Fassung (neu und Randtitel) vom 12. Dezember 1996.
-
-15
-
-Bisheriger § 7 wurde zu § 9, Fassung (neu) vom 12. Dezember 1996.
-
-16
-
-Gliederungstitel in der Fassung vom 12. Dezember 1996.
-
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 5
 
 270.110
+12
+
+Bisheriger § 4 wurde zu § 6, Abs. 2 neu eingefügt am 12. Dezember 1996; Abs. 1 in der
+Fassung vom 21. Mai 2014.
+13
+Bisheriger § 5 wurde zu § 7, Fassung vom 12. Dezember 1996.
+14
+Bisheriger § 6 wurde zu § 8, Fassung (neu und Randtitel) vom 12. Dezember 1996.
+15
+16
+
+Bisheriger § 7 wurde zu § 9, Fassung (neu) vom 12. Dezember 1996.
+Gliederungstitel in der Fassung vom 12. Dezember 1996.
 
 17
-
-Bisheriger § 8 wurde zu § 10, Fassung (Abs. 1 und 2 und Randtitel neu) vom 12. Dezember
-1996.
+Bisheriger § 8 wurde zu § 10, Fassung, Randtitel und Abs. 2 neu eingefügt am 12. Dezember
+1996; Abs. 1 in der Fassung vom 21. Mai 2014.
 18
 § 11 neu eingefügt am 12. Dezember 1996, in Kraft getreten am 1. Januar 1998 (Abl 1997
 1828).
 19
 Fassung vom 18. November 2009.
 20
-
 Fassung vom 18. November 2009; Abs. 1 Bst. d in der Fassung vom 14. September 2011.
-
 21
 
 Fassung vom 18. November 2009.
-
+Aufgehoben am 21. Mai 2014.
+23
+Aufgehoben am 18. November 2009.
 22
 
-Bisheriger § 13 wurde zu § 15, Fassung (neu) vom 12. Dezember 1996.
-
-23
-
-Aufgehoben am 18. November 2009.
-
 24
-
-Fassung vom 18. November 2009.
-
 25
 
+Fassung vom 18. November 2009.
 Fassung vom 12. Dezember 1996.
 
 26
 
 Fassung vom 18. November 2009.
-
+Bisherige §§ 17-19 wurden zu §§ 19-21, Fassung vom 12. Dezember 1996.
+28
+GS 8-47, 9-204, 13-77, 162, 14-82.
 27
 
-Bisherige §§ 17-19 wurden zu §§ 19-21, Fassung vom 12. Dezember 1996.
-
-28
-
-GS 8-47, 9-204, 13-77, 162, 14-82.
-
 29
-
-GS 2-291.
-
 30
-
-GS 16-56.
-
 31
 
+GS 2-291.
+GS 16-56.
+
 Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
-
-32
-
 Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 27. Oktober 1993 am
 1. Januar 1994 (GS 18-362), vom 12. Dezember 1996 am 1. April 1997 (Abl 1997 391), vom
 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 18. November 2009 am 1. Januar
-2011 (Abl 2010 1508), vom 14. November 2011 am 1. Januar 2013 (Abl 2012 2962) und vom
-17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+2011 (Abl 2010 1508), vom 14. November 2011 am 1. Januar 2013 (Abl 2012 2962), vom 17.
+Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 21. Mai 2014 am 1. September
+2014 (Abl 2014 1907) in Kraft getreten.
 33
 Aufgehoben am 17. Dezember 2013.
+32
 
 6
