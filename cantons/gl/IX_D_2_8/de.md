@@ -1,23 +1,25 @@
 ---
 jurisdiction: "GL"
 number: "IX D/2/8"
-title: "Vollzugsverordnung zum bäuerlichen Bodenrecht und zur landwirtschaftlichen Pacht"
+title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über das bäuerlichen Bodenrecht und des Einführungsgesetzes zum Bundesgesetz über die landwirtschaftlichen Pacht"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/37899/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/37900/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7469"
 format: "pdf"
 ---
 
 IX D/2/8
-Vollzugsverordnung zum bäuerlichen Bodenrecht und
-zur landwirtschaftlichen Pacht
-Vom 21. März 2006 (Stand 7. Mai 2006)
+Verordnung über den Vollzug des Einführungsgesetzes
+zum Bundesgesetz über das bäuerlichen Bodenrecht
+und des Einführungsgesetzes zum Bundesgesetz über
+die landwirtschaftlichen Pacht *
+Vom 21. März 2006 (Stand 1. September 2014)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1)sowie das Einführungsgesetz vom 1. Mai 1994 zum Bundesgesetz über das bäuerliche
 Bodenrecht (EG BGBB)2) und das Einführungsgesetz vom 3. Mai 1987 zum
-Bundesgesetz über die landwirtschaftliche Pacht (EG LPG) 3),
+Bundesgesetz über die landwirtschaftliche Pacht (EG LPG)3),
 verordnet:
 Art. 1
 
@@ -85,3 +87,53 @@ Inkrafttreten
 Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
 
 2
+
+IX D/2/8
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 26
+
+3
+
+IX D/2/8
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+4
