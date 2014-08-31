@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.31"
 title: "Reglement über die Hundehaltung"
 lang: "fr"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/30139/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/30141/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6278"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ Règlement
 du 11 mars 2008
 
 sur la détention des chiens (RDCh)
+
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 2 novembre 2006 sur la détention des chiens (LDCh) ;
 Vu la loi fédérale du 9 mars 1978 sur la protection des animaux (LPA) et
@@ -36,7 +37,6 @@ Art. 2
 
 Identification
 a) Données
-
 L’identification du chien doit comprendre les données suivantes :
 a) son nom ;
 b) son sexe ;
@@ -61,14 +61,12 @@ b) Procédure
 
 1 L’identification du chien doit être effectuée par un ou une vétérinaire.
 2 Les données relevées lors de l’identification doivent être notifiées à la
-
 banque de données par le ou la vétérinaire dans les dix jours.
 
 Art. 4
 
 Enregistrement
 a) Banque de données
-
 Les chiens sont enregistrés dans la banque de données ANIS.
 Art. 5
 
@@ -111,12 +109,19 @@ d) Accès et utilisation des données
 
 1 Ont accès à la banque de données :
 
-a) l’Administration des finances ;
-b) les préfectures ;
-c) le Service ;
-d) la Police cantonale ;
-e) les communes ;
-f) la fourrière cantonale ainsi que la ou les institutions chargées par l’Etat
+a)
+b)
+c)
+d)
+e)
+f)
+
+l’Administration des finances ;
+les préfectures ;
+le Service ;
+la Police cantonale ;
+les communes ;
+la fourrière cantonale ainsi que la ou les institutions chargées par l’Etat
 de recueillir les chiens errants et les chiens trouvés.
 2 L’Administration des finances ne peut utiliser les données qu’aux fins de
 percevoir l’impôt sur les chiens. Les communes et les autres autorités ne
@@ -150,11 +155,8 @@ l) rottweiler ;
 m) staffordshire bull terrier ;
 n) tosa.
 Art. 9
-
 Demande d’autorisation (art. 19 al. 3 LDCh)
-
 1 La personne qui souhaite obtenir une autorisation de détention au sens de
-
 l’article 19 al. 1 et 2 LDCh dépose une demande auprès du Service au
 moyen de la formule officielle.
 2 La formule officielle de demande doit être adressée au Service datée et
@@ -166,9 +168,7 @@ b) un extrait du casier judiciaire datant de moins de six mois ;
 c) une copie de la carte d’identité du détenteur ou de la détentrice ;
 d) l’avis de la commune de domicile du requérant ou de la requérante.
 3 Le Service n’entre pas en matière sur la demande d’autorisation aussi
-
 longtemps que l’ensemble des documents ne lui a pas été transmis.
-
 Art. 10
 
 Conditions de délivrance de l’autorisation
@@ -196,28 +196,31 @@ Détention des chiens – R
 2 Les prescriptions de l’OPAn, en particulier l’article 30a, sont applicables
 
 au règlement d’élevage des clubs qui déposent une demande d’agrément.
-
 Art. 12
+
 c) Détention de plusieurs chiens (art. 19 al. 2 LDCh)
-1 Pour s’assurer que la personne dispose des connaissances nécessaires
+
+1
+
+Pour s’assurer que la personne dispose des connaissances nécessaires
 concernant la détention de chiens en groupe et la manière de les traiter, le
 Service l’invite à répondre à un questionnaire détaillé. Il peut également se
 rendre au domicile du requérant ou de la requérante.
 2 La preuve de la bonne réputation est apportée par la production d’un
 certificat de bonnes mœurs.
 Art. 13
+
 Charges et exigences (art. 19 al. 5 LDCh)
+
+1
+
 L’autorisation délivrée par le Service peut être assortie de charges et
 d’exigences. Le Service peut notamment imposer :
 a) que toute naissance issue de chiens dont la détention est autorisée lui
 soit annoncée ;
-
-1
-
 b) que les chiens disposent d’une surface minimale ;
 c) que les chiens soient promenés quotidiennement.
 2 Le non-respect des charges et des exigences peut entraîner le retrait de
-
 l’autorisation. Les mesures prévues à l’article 27 LDCh demeurent
 réservées.
 3 En outre, le Service ne délivre pas l’autorisation aussi longtemps que
@@ -233,17 +236,17 @@ sa délivrance, puis tous les deux ans dès chaque confirmation. Elle produira
 à cette fin une attestation établie par un éducateur ou une éducatrice
 reconnu-e à cet effet.
 2 Sur le vu de l’attestation, le Service peut :
-
 a) confirmer l’autorisation ;
 b) demander à ce que la personne se présente à nouveau à un test de
 conductibilité ;
 c) assortir la confirmation de l’autorisation de charges ou d’exigences ;
 d) révoquer l’autorisation après avoir entendu la personne.
+
 5
 
-725.31
-
 Détention des chiens – R
+
+725.31
 
 Art. 15
 
@@ -263,18 +266,17 @@ Art. 15a
 
 c) Autorisation au sens de l’article 19 al. 2 LDCh
 
+1
+
 La personne au bénéfice d’une autorisation de détention au sens de
 l’article 19 al. 2 LDCh doit, en s’adressant au Service :
 a) solliciter son renouvellement au plus tard dans les dix ans suivant sa
 délivrance ;
-1
-
 b) annoncer toute modification de l’effectif ;
 c) annoncer toute modification des conditions de détention.
 2 Les charges et exigences éventuellement posées lors de la délivrance de
 l’autorisation demeurent réservées.
 3 Le Service peut effectuer des contrôles par sondage.
-
 Art. 16
 
 Emoluments
@@ -298,11 +300,8 @@ Détention des chiens – R
 
 3. Signalement et mesures de protection
 Art. 17
-
 Chiens trouvés et chiens errants (art. 21 à 23 LDCh)
-
 1 La ou les institutions chargées par l’Etat de recueillir les chiens trouvés ou
-
 les chiens errants tentent de rechercher le détenteur ou la détentrice de
 l’animal qui y est conduit.
 2 Lorsqu’un chien trouvé ou un chien errant est signalé à la Police
@@ -314,12 +313,10 @@ a) Compétence de prendre les mesures de prévention
 (art. 24 LDCh)
 La compétence de prendre les mesures prévues à l’article 24 LDCh
 appartient au conseil communal.
+
 Art. 19
-
 b) Définition du chien dangereux (art. 24 et 25 LDCh)
-
 1 Un chien dangereux est défini comme un chien qui, dans une situation
-
 donnée, a porté atteinte ou dont on doit, à dire d’expert, redouter qu’il porte
 atteinte à l’intégrité physique d’une personne.
 2 Sont considérés comme présentant un comportement d’agression
@@ -340,10 +337,15 @@ Consultation de la liste des chiens dangereux (art. 28 LDCh)
 
 1 Sont autorisés à consulter la liste des chiens dangereux :
 
-a) le Service ;
-b) les préfectures ;
-c) la Police cantonale ;
-d) les communes.
+a)
+b)
+c)
+d)
+
+le Service ;
+les préfectures ;
+la Police cantonale ;
+les communes.
 
 7
 
@@ -366,7 +368,6 @@ Service. Aucun cours ne peut être dispensé sans l’autorisation du Service.
 2 Le Service sélectionne ou fait sélectionner les chiens engagés (test
 d’intervention) en vue des cours et prononce leur éventuel retrait.
 3 Il peut vérifier chaque année si ces chiens demeurent qualifiés.
-
 Art. 23
 
 Espaces interdits aux chiens et tenue en laisse (art. 30 LDCh)
@@ -408,11 +409,11 @@ Détention des chiens – R
 
 725.31
 
+4
+
 Lorsque la patente est octroyée, le Service communique d’office à
 l’Administration des finances et à la commune sur laquelle le commerce de
 chiens est situé :
-4
-
 a) une copie de la patente ;
 b) le nombre de transactions portées par les requérants ou requérantes sur
 leur demande de patente.
@@ -426,11 +427,8 @@ peut être doublé.
 LDCh)
 A. …
 Art. 27
-
 Demande d’agrément
-
 1 La personne qui souhaite être reconnue en qualité d’éducateur canin ou
-
 d’éducatrice canine (ci-après : l’éducateur ou l’éducatrice ») adresse au
 Service une demande d’agrément au moyen de la formule officielle.
 2 La formule officielle, datée et signée, doit être accompagnée des
@@ -473,7 +471,6 @@ Agrément provisoire
 que l’éducateur ou l’éducatrice dispose des connaissances nécessaires, le
 Service peut lui délivrer un agrément provisoire.
 2 Il peut assortir cet agrément provisoire des conditions suivantes :
-
 a) suivre des cours ;
 b) pratiquer sous la responsabilité d’un éducateur ou d’une éducatrice
 agréé-e.
@@ -519,18 +516,17 @@ vétérinaire cantonal-e.
 
 D. …
 Art. 44
-
 c) Contrôles
-
 1 Le Service peut en tout temps vérifier la qualité de l’éducation dispensée
-
 par les personnes agréées, de même que l’accomplissement de formations
 continues ; il peut faire appel à des experts.
 2 Pour ses évaluations, il applique les standards cantonaux en la matière.
-
 Art. 45
+
 Emoluments
+
 1 Le Service perçoit un émolument allant de 200 à 500 francs au maximum
+
 pour chaque décision en lien avec l’octroi, le retrait ou la suspension de
 l’agrément.
 2 Pour les décisions en lien avec l’agrément provisoire, l’émolument perçu
@@ -540,11 +536,8 @@ Art. 46
 Le Service règle, par voie de directive, la gestion du mordant sportif.
 8. Autres obligations des détenteurs et détentrices
 Art. 47
-
 Souillures (art. 37 LDCh)
-
 1 Toute personne ayant la responsabilité d’un chien veille à ce que celui-ci
-
 ne souille pas le domaine public et privé d’autrui.
 2 A défaut, elle prendra toutes les mesures utiles pour rendre l’endroit
 propre.
@@ -604,19 +597,18 @@ CHAPITRE IV
 Redevances (art. 45ss LDCh)
 1. Impôt cantonal
 Art. 52
-
 Montant de l’impôt (art. 45 al. 1 LDCh)
-
-Le détenteur ou la détentrice habituel-le de chien domicilié-e sur le
+1 Le détenteur ou la détentrice habituel-le de chien domicilié-e sur le
 territoire du canton s’acquitte d’un impôt annuel de 100 francs par animal.
 Ce montant est payable dans les trente jours à compter de la facturation.
 2 L’impôt dû par les commerçants et commerçantes au bénéfice d’une
 patente est calculé conformément à l’article 59.
-1
-
 Art. 53
+
 Justificatif d’imposition (art. 48 LDCh)
+
 1 Un justificatif d’imposition est adressé au détenteur ou à la détentrice de
+
 chien simultanément à l’envoi de la facture.
 2 Ce justificatif ne déploie ses effets qu’à partir du moment où la facture de
 l’impôt est entièrement acquittée.
@@ -640,11 +632,8 @@ chargés de sauver des personnes dans des décombres, des avalanches ou en
 surface, ainsi que les chiens utilisés dans le cadre du projet de prévention
 d’accidents par morsure.
 Art. 56
-
 b) Modalités, portée et preuve de l’exonération
-
 1 L’exonération des chiens d’aide se fait sur présentation d’une attestation.
-
 Celle-ci est délivrée par :
 a) le Service pour les chiens d’aide et les chiens de prévention des
 accidents par morsure ;
@@ -669,19 +658,17 @@ Si le règlement communal prévoit la perception d’un impôt communal sur
 les chiens, celui qui est dû par les commerçants et commerçantes au
 bénéfice d’une patente est calculé conformément à l’article 59.
 Art. 58
+
 Exonération
+
 Les cas d’exonération prévus à l’article 55 sont également applicables à
 l’impôt communal.
 3. Impôt dû par les commerçants et commerçantes au bénéfice d’une
 patente
 Art. 59
-
 Mode de calcul de l’impôt
-
-L’impôt dû annuellement par les commerçants et commerçantes au
+1 L’impôt dû annuellement par les commerçants et commerçantes au
 bénéfice d’une patente se compose des éléments suivants :
-1
-
 a) une redevance fixe de 150 francs ;
 b) une redevance proportionnelle de 10 francs pour tout chien ayant fait
 l’objet d’une transaction.
@@ -701,35 +688,34 @@ Détention des chiens – R
 
 4. Perception et soustraction
 Art. 60
-
 Chiens nés ou acquis durant l’année
-
-La détention de chiens nés ou acquis durant l’année donne lieu à la
+1 La détention de chiens nés ou acquis durant l’année donne lieu à la
 perception d’un impôt annuel complet.
 2 L’impôt est facturé dans le délai de trois mois à dater de la naissance ou
 de l’acquisition du chien.
-1
-
 Art. 61
 Autorités de perception
-1 L’imposition des chiens relève de l’Administration des finances. Les
+L’imposition des chiens relève de l’Administration des finances. Les
 préfectures collaborent à l’exécution de certaines tâches.
 2 Le service financier cantonal peut être chargé de la perception de l’impôt
 communal sur les chiens. La provision d’encaissement est fixée à 5 %.
+1
+
 Art. 62
+
 Soustraction à l’imposition des chiens (art. 49 LDCh)
-1 Toute soustraction à l’imposition des chiens constatée par l’autorité
+
+1
+
+Toute soustraction à l’imposition des chiens constatée par l’autorité
 cantonale ou communale est dénoncée à la préfecture, qui statue sur
 l’infraction commise.
 2 L’amende prononcée est acquise à l’Etat. Elle s’élève à 140 francs au
 moins et ne peut excéder 400 francs.
 CHAPITRE V
-Frais de procédure et voies de droit
-Art. 62a
-
-Frais de procédure
-
-Les frais de procédure du Service font l’objet d’une ordonnance spécifique.
+Frais et voies de droit
+Art. 62a Frais
+Le tarif des frais du Service fait l’objet d’une ordonnance spécifique.
 Art. 63
 
 Voies de droit
@@ -738,7 +724,6 @@ Voies de droit
 
 matière de patente de commerce de chiens sont directement sujettes à
 recours au Tribunal cantonal, section administrative.
-
 2…
 3 Le code de procédure et de juridiction administrative est applicable pour
 le surplus.
@@ -753,17 +738,13 @@ CHAPITRE VI
 Protection des données personnelles collectées pour le traitement des
 demandes d’autorisation ou de reconnaissance
 Art. 64
-
 Exploitation et droit d’accès
-
-Les données personnelles collectées par le Service en application des
+1 Les données personnelles collectées par le Service en application des
 articles 9, 12, 27 et 28 al. 2 ne peuvent être exploitées que pour le
 traitement des demandes d’autorisation ou de reconnaissance.
 2 Seul le personnel du Service a accès à ces données personnelles. Les
 procédures civiles, pénales et de juridiction administrative demeurent
 réservées.
-1
-
 Art. 65
 
 Sécurité
@@ -784,7 +765,6 @@ Disposition transitoire
 1 Pour l’année 2008, les demandes de patentes au sens de l’article 24 du
 présent règlement peuvent être adressées au Service jusqu’au 30 juin 2008.
 2 L’article 26 est applicable par analogie pour les demandes tardives.
-
 Art. 68
 Modification
 Le règlement du 20 juin 2000 sur la chasse et la protection des
@@ -807,7 +787,9 @@ Détention des chiens – R
 b) l’ordonnance du 26 juin 2007 sur la détention des chiens (ODCh) (RSF
 725.31).
 Art. 70
+
 Entrée en vigueur
+
 Le présent règlement entre en vigueur avec effet rétroactif au 1er janvier
 2008.
 
