@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "VII B/1/4"
-title: "Vollzugsverordnung zur Bauverordnung"
+title: "Verordnung über den Vollzug der Raumentwicklungs- und Baugesetzgebung"
 lang: "de"
-version: "2014-05-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/1/4/versions/1405/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/1/4/versions/1682/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6830"
 format: "lexwork"
 ---
 
 VII B/1/4
 
-Vollzugsverordnung zur Bauverordnung
+Verordnung über den Vollzug der Raumentwicklungs- und Baugesetzgebung \*
 
-Vom 07.06.2011 (Stand 01.05.2014)
+Vom 07.06.2011 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -39,7 +39,7 @@ verordnet:
 
 ###### Art. 4 Waldabstand und Gewässerabstand
 
-<sup>1</sup> Zuständig für die Genehmigung von Baulinien betreffend besonderer Wald- und Gewässerabstände gemäss den Artikeln 53 Absatz 2 und 54 Absatz 3 RBG und für die Zustimmung für Ausnahmen zum Waldabstand bzw. Gewässerabstand gemäss Artikel 60 Absatz 3 RBG ist das Departement.
+<sup>1</sup> Zuständig für die Genehmigung von Baulinien betreffend besonderer Wald- und Gewässerabstände gemäss den Artikeln 53 Absatz 2 und 54 Absatz 3 RBG und für die Zustimmung für Ausnahmen zum Waldabstand gemäss Artikel 60 Absatz 3 RBG sowie für die Zustimmung für Bauten und Anlagen im Gewässerraum nach Artikel 54 Absatz 3 RBG ist das Departement. \*
 
 # 2. Baugesuchsunterlagen
 
@@ -151,12 +151,16 @@ SBE XII/2 140
 |---|---|---|---|---|
 | 07.06.2011 | 01.07.2011 | Erlass | Erstfassung | SBE XII/2 140 |
 | 29.04.2014 | 01.05.2014 | Art. 12 Abs. 2 | eingefügt | SBE 2014 14 |
+| 03.07.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 56 |
+| 03.07.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 56 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.06.2011 | 01.07.2011 | Erstfassung | SBE XII/2 140 |
+| Erlasstitel | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 56 |
+| Art. 4 Abs. 1 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 56 |
 | Art. 12 Abs. 2 | 29.04.2014 | 01.05.2014 | eingefügt | SBE 2014 14 |
 
 [^1]: GS VII B/1/1
