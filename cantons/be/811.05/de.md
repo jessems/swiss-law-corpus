@@ -1,322 +1,199 @@
 ---
 jurisdiction: "BE"
 number: "811.05"
-title: "Verordnung über Forschungsuntersuchungen am Menschen"
+title: "Verordnung über die Kantonale Ethikkommission für die Forschung"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/105802/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/105816/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20179"
 format: "pdf"
 ---
 
+1
+
 811.05
-17. Juni 1998
 
 Verordnung
-über Forschungsuntersuchungen am Menschen
-(Forschungsverordnung, FoV)
+über die Kantonale Ethikkommission für die Forschung (KEKV)
+vom 20.08.2014 (Stand 01.09.2014)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 53 bis 57 und 83 des Bundesgesetzes vom 15. Dezember 2000 über Arzneimittel und
-Medizinprodukte [SR 812.21] (Heilmittelgesetz, HMG), Artikel 29 ff. der Verordnung vom 17. Oktober 2001
-über klinische Versuche mit Heilmitteln [SR 812.214.2] (VKlin) sowie Artikel 34 Absatz 4 des
-Gesundheitsgesetzes vom 2. Dezember 1984 [BSG 811.01] (GesG)
-auf Antrag der Gesundheits- und Fürsorgedirektion und der Erziehungsdirektion, [Ingress Fassung vom 28.
-5. 2003]
-
+gestützt auf Artikel 54 des Bundesgesetzes vom 30. September 2011 über die
+Forschung am Menschen (Humanforschungsgesetz, HFG1)),
+auf Antrag der Gesundheits- und Fürsorgedirektion,
 beschliesst:
-I. Allgemeine Bestimmungen
 Art. 1
-Zweck
-Diese Verordnung bezweckt, den Schutz der Versuchspersonen und die Qualität der
-Forschungsuntersuchungen am Menschen zu gewährleisten.
+Zweck, Stellung und Funktion
+1
+Die Kantonale Ethikkommission für die Forschung (KEK Bern) ist die zuständige Ethikkommission für den Vollzug der eidgenössischen Humanforschungsgesetzgebung im Kanton Bern.
+2
+
+Sie verfügt über ein wissenschaftliches Sekretariat.
+
+3
+
+Sie steht unter der Aufsicht der Gesundheits- und Fürsorgedirektion und ist
+dem Kantonsapothekeramt administrativ zugeordnet.
+4
+
+Die Gesundheits- und Fürsorgedirektion und die KEK Bern schliessen in Absprache mit der Erziehungsdirektion eine Leistungsvereinbarung im Sinne von
+Artikel 22 des Gesetzes vom 20. Juni 1995 über die Organisation des Regie rungsrates und der Verwaltung (Organisationsgesetz, OrG 2)) ab.
+5
+
+Organisation und Geschäftsgang der KEK Bern werden in einem Geschäftsreglement geregelt, das durch die Gesundheits- und Fürsorgedirektorin oder den
+Gesundheits- und Fürsorgedirektor nach Konsultation der Erziehungsdirektion
+zu genehmigen ist.
 Art. 2
-Geltungsbereich
-1 Die Verordnung gilt für alle im Kanton Bern durchgeführten
-
-a
-
-medizinischen Forschungsuntersuchungen am Menschen mit oder ohne therapeutischen Nutzen,
-
-b
-
-klinisch-psychologische Forschungsuntersuchungen am Menschen, soweit eine therapeutische
-Beeinflussung stattfindet und die Therapiedurchführung sowohl von klinisch-therapeutischen
-Gesichtspunkten als auch von den Erkenntniszielen der Forschungsuntersuchung bestimmt ist.
-
-2 Sie gilt ebenfalls für Obduktionen sowie für die Entnahme von Organen und Gewebebestandteilen bei
-
-Toten zu Forschungszwecken.
-Art. 3
-Genehmigungspflicht
-Eine Forschungsuntersuchung darf nur durchgeführt werden, wenn die Ethikkommission die
-Genehmigung erteilt hat.
-Art. 4
-Internationale Richtlinien [Fassung vom 28. 5. 2003]
-1 Klinische Versuche mit Heilmitteln und der somatischen Gentherapie müssen nach den Vorschriften von
-
-Artikel 4 VKlin durchgeführt werden. [Fassung vom 28. 5. 2003]
-2 Für andere medizinische und klinisch-psychologische Forschungsuntersuchungen am Menschen ist die
-
-Leitlinie der Guten Klinischen Praxis der Internationalen Harmonisierungskonferenz (ICH-Leitlinie) in der
-Fassung vom 1. Mai 1996 [Der Text dieser Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern,
-eingesehen werden. Eine englische Originalausgabe kann beim ICH-Sekretariat, c/o IFPMA, 30 rue de St-Jean,
-Postfach 758, 1211 Genf 13, bezogen oder unter der Internetadresse http://www.ich.org/pdflCH/e6.pdf abgerufen
-werden. Eine deutsche nicht autorisierte Übersetzung kann beim Heilmittelinstitut eingesehen oder unter der
-Internetadresse http://www.amgen.de/apotheker/arbeit/gcp/gcp5.pdf abgerufen werden.] sinngemäss
-anwendbar. [Fassung vom 28. 5. 2003]
-3 Die bundesrechtlichen Vorschriften betreffend Forschungsuntersuchungen am Menschen bleiben
-
-vorbehalten.
-II. Ethikkommission
-
-Art. 5
-Kantonale Kommission
-Die Ethikkommission ist eine kantonale Kommission, die für die Genehmigung und Überwachung von
-Forschungsuntersuchungen zuständig ist.
-Art. 6
 Zusammensetzung
-1 Die Ethikkommission setzt sich zusammen aus
+1
+Die KEK Bern besteht aus einer Präsidentin oder einem Präsidenten, zwei Vizepräsidentinnen und Vizepräsidenten sowie höchstens weiteren 27 Mitgliedern, die den Anforderungen nach Artikel 2 der Organisationsverordnung des
+Bundesrates vom 20. September 2013 zum Humanforschungsgesetz (Organisationsverordnung HFG, OV-HFG) zu genügen haben.
+1)
 
-a
+SR 810.30
+SR 810.308
+* Änderungstabellen am Schluss des Erlasses
+14-75
+2)
 
-sechs Ärztinnen und Ärzten verschiedener Fachrichtungen mit vertiefter Erfahrung in
-medizinischen Forschungsuntersuchungen, [Fassung vom 28. 5. 2003]
+2
 
-b
+811.05
 
-einer Apothekerin oder einem Apotheker mit vertiefter Erfahrung in der Beurteilung der
-Wirksamkeit und Sicherheit von Heilmitteln im klinischen Versuch, [Fassung vom 28. 5. 2003]
+2
 
-c
+Im Übrigen richtet sich die Zusammensetzung der KEK Bern nach Artikel 1
+OV-HFG.
+Art. 3
+Wahl, Amtsdauer
+1
+Der Regierungsrat wählt die Mitglieder der KEK Bern auf Antrag der Gesundheits- und Fürsorgedirektion nach Konsultation der Erziehungsdirektion für eine
+Amtsdauer von vier Jahren.
+2
 
-zwei Psychologinnen oder Psychologen mit vertiefter Erfahrung in klinisch-psychologischen
-Forschungsuntersuchungen,
-
-d
-
-je einer Person mit Ausbildung und Erfahrung auf ethischem, pflegerischem, sozialem und
-juristischem Gebiet. [Fassung vom 28. 5. 2003]
-
-2 Die Präsidentin oder der Präsident muss über die nötige Erfahrung und Qualifikation für die Beurteilung
-
-von Forschungsuntersuchungen nach Artikel 2 verfügen. [Fassung vom 28. 5. 2003]
-3 Ein Mitglied der Kommission bringt Ausbildung und vertiefte Erfahrung in Biometrie mit.
-4 Die angemessene Vertretung beider Geschlechter und von Personen, die keinen Beruf im
-
-Gesundheitswesen ausüben, sowie die Behandlung der Gesuche in beiden Amtssprachen müssen
-sichergestellt sein. [Fassung vom 28. 5. 2003]
-5 Die Zahl der Mitglieder kann auf maximal 26 erhöht werden. Dabei ist das Verhältnis zwischen den
-
-Mitgliederkategorien nach Absatz 1 möglichst beizubehalten. [Eingefügt am 28. 5. 2003]
-Art. 7
-Wahl
-1 Der Regierungsrat wählt die Präsidentin oder den Präsidenten sowie die übrigen Mitglieder der
-
-Ethikkommission auf Antrag der Gesundheits- und Fürsorgedirektion mit Mitbericht der
-Erziehungsdirektion für vier Jahre. Wiederwahl ist möglich.
-2 Der Medizinischen Fakultät der Universität Bern steht ein Vorschlagsrecht für vier Ärztinnen oder Ärzte,
-
-der Philosophisch-historischen Fakultät ein Antragsrecht für eine Psychologin oder einen Psychologen zu.
-Art. 8
+Der Medizinischen Fakultät der Universität Bern steht ein Vorschlagsrecht für
+vier Ärztinnen und Ärzte, der Philosophisch-humanwissenschaftlichen Fakultät
+eines für eine Psychologin oder einen Psychologen zu.
+Art. 4
 Aufgaben
-1 Die Ethikkommission überprüft, ob der Schutz der Versuchspersonen und die wissenschaftliche Qualität
-
-der Forschungsuntersuchung nach den Grundsätzen dieser Verordnung gewährleistet sind.
-2 Sie kann Fachleute beiziehen. Wenn notwendige Fachkenntnisse fehlen, ist sie zum Beizug von
-
-Fachleuten verpflichtet. Diese sind nicht stimmberechtigt. [Fassung vom 28. 5. 2003]
-3 ... [Aufgehoben am 28. 5. 2003]
-
-Art. 9
-Genehmigung
-1 Die Ethikkommission entscheidet über die Genehmigung der Forschungsuntersuchung in der Regel
-
-innerhalb von höchstens 30 Tagen, nachdem die vollständigen Gesuchsunterlagen eingegangen sind.
-2 Falls Zusatzinformationen oder Expertenberichte notwendig sind, beginnt die Frist ab Erhalt der
-
-weitergehenden Information. Die Forscherin oder der Forscher wird über die längere Dauer informiert.
-3 ... [Aufgehoben am 28. 5. 2003]
-
-Art. 10
-Entzug und Sistierung der Genehmigung
-Die Ethikkommission kann die Genehmigung entziehen oder sistieren und einer neuen Beurteilung
-
-unterziehen, wenn neue wissenschaftliche Erkenntnisse, das Auftreten von schwerwiegenden
-unerwünschten Ereignissen oder Änderungen des Versuchsplans diese Massnahme rechtfertigen.
-Art. 11 [Fassung vom 28. 5. 2003]
-Ordentliches Verfahren
-1 Im ordentlichen Verfahren entscheidet die Ethikkommission in der Besetzung mit höchstens 13
-
-Mitgliedern mit einfachem Stimmenmehr, wobei die Präsidentin oder der Präsident bei Stimmengleichheit
-den Stichentscheid fällt.
-2 Die Ethikkommission ist beschlussfähig, wenn bei der Beurteilung von Forschungsgesuchen nach VKlin
-
-mindestens fünf, bei der Beurteilung anderer Forschungsgesuche mindestens sieben ihrer Mitglieder
-anwesend sind und die Zusammensetzung im Sinne von Artikel 6 ausgewogen ist.
-Art. 11a [Eingefügt am 28. 5. 2003]
-Besondere Verfahren
-1. Vereinfachtes Verfahren
-1 Sofern sich Einstimmigkeit ergibt, kann die Ethikkommission in der Besetzung mit fünf Mitgliedern
-
-entscheiden über
-a
-
-Forschungsgesuche, die bereits durch eine andere zuständige Ethikkommission in einem
-ordentlichen Verfahren genehmigt worden sind,
-
-b
-
-Nichteintreten auf offensichtlich unzulässige Forschungsgesuche,
-
-c
-
-Genehmigung von offensichtlich gutzuheissenden Forschungsgesuchen,
-
-d
-
-Nichtgenehmigung von offensichtlich abzulehnenden Forschungsgesuchen.
-
-2 Sie begründet ihren Entscheid summarisch.
-3 Sie legt in ihrem Reglement im Einzelnen fest, welche Mitglieder am vereinfachten Verfahren mitwirken,
-
-und achtet dabei auf eine ausgewogene Zusammensetzung im Sinne von Artikel 6.
-4 Absatz 1 Buchstaben b, c und d finden keine Anwendung, wenn es sich um Forschungsgesuche nach
-
-VKlin handelt.
-Art. 11b [Fassung vom 28. 5. 2003]
-2. Zirkulationsverfahren
-Die Ethikkommission kann auf dem Weg der Aktenzirkulation entscheiden, wenn sich Einstimmigkeit
-ergibt und kein Mitglied eine mündliche Beratung verlangt.
-Art. 12
-Ausstand
-Ein Mitglied der Ethikkommission hat in den Ausstand zu treten, wenn es oder eine seiner
-Mitarbeiterinnen oder einer seiner Mitarbeiter die Forschungsuntersuchung durchführt oder wenn es aus
-anderen Gründen in der Sache befangen sein könnte.
-Art. 13
-Verzeichnis
-Die Ethikkommission führt ein Verzeichnis über alle Forschungsgesuche und weist den genehmigten
-Forschungsuntersuchungen eine Referenznummer zu.
-Art. 14
-Überwachung
-1 Die Ethikkommission sorgt für die Prüfung, ob die Forschungsuntersuchungen nach den Vorschriften
-
-dieser Verordnung durchgeführt werden.
-2 Sie kann zu diesem Zweck Einsicht in sämtliche Unterlagen nehmen, die im Zusammenhang mit der
-
-Forschungsuntersuchung erstellt werden oder die dieser zugrunde liegen.
-Art. 15
-Information, Berichterstattung
-
-1 Die Ethikkommission informiert die Gesundheits- und Fürsorgedirektion über alle Forschungsvorhaben.
-
-Sie übermittelt ihr zu diesem Zweck [Absatz 1 Fassung vom 28. 5. 2003]
-a
-
-monatlich eine Übersicht über die hängigen Forschungsgesuche,
-
-b
-
-laufend Kopien der Verfügungen betreffend Genehmigung oder Abweisung der
-Forschungsgesuche und betreffend Sistierung oder Entzug der Genehmigung,
-
-c
-
-unverzüglich Informationen über festgestellte Unregelmässigkeiten bei der Durchführung von
-Forschungsuntersuchungen.
-
-2 Das Kantonsapothekeramt ist zuständig für die Entgegennahme von Informationen von Swissmedic,
-
-Schweizerisches Heilmittelinstitut nach Artikel 28 VKlin und übermittelt die Informationen unverzüglich der
-Ethikkommission, soweit deren Zuständigkeit betroffen ist. [Fassung vom 28. 5. 2003]
-3 Die Ethikkommission unterbreitet der Gesundheits- und Fürsorgedirektion und der Erziehungsdirektion
-
-jährlich einen Bericht über ihre Tätigkeit.
-Art. 16
-Aufbewahrungspflicht
-1 Die Ethikkommission hat alle Unterlagen über die Forschungsgesuche während mindestens 20 Jahren
-
-aufzubewahren.
-2 Das Kantonsarztamt und das Kantonsapothekeramt können im Bereich ihrer Zuständigkeit in diese
-
-Dokumente Einsicht nehmen. Übrige Einsichtsrechte bleiben vorbehalten.
-Art. 17
-Sekretariat
-Die Sekretärin oder der Sekretär wird von der Kommission bestimmt.
-Art. 18
-Geschäftsreglement
-1 Die Ethikkommission erlässt ein Reglement, das ihre Arbeitsweise näher regelt.
-2 Das Reglement ist von der Gesundheits- und Fürsorgedirektion mit Mitbericht der Erziehungsdirektion
-
-zu genehmigen.
-Art. 19
+1
+Die KEK Bern nimmt die Aufgaben nach Artikel 51 HFG wahr und erlässt das
+Geschäftsreglement.
+Art. 5
 Entschädigung
-Der Regierungsrat regelt durch Beschluss die Entschädigungen für
-a
+1
+Der Regierungsrat regelt die Entschädigungen für die Mitglieder der KEK Bern
+durch Beschluss.
+Art. 6
+Wissenschaftliches Sekretariat
+1
+Das wissenschaftliche Sekretariat der KEK Bern besteht aus einer Leiterin
+oder einem Leiter und weiteren wissenschaftlichen Mitarbeiterinnen und Mitarbeitern, die den Anforderungen nach Artikel 3 Absatz 1 OV-HFG zu genügen
+haben, sowie administrativen Mitarbeiterinnen und Mitarbeitern.
+2
 
-die Präsidentin oder den Präsidenten der Ethikkommission,
+Die Mitarbeiterinnen und Mitarbeiter des wissenschaftlichen Sekretariats werden nach den Bestimmungen der kantonalen Personalgesetzgebung durch die
+Gesundheits- und Fürsorgedirektion angestellt.
+3
 
-b
+Die Präsidentin oder der Präsident der KEK Bern führt das periodische Mitarbeitergespräch mit der Leiterin oder dem Leiter des wissenschaftlichen Sekretariats durch, wobei sie oder er vorgängig die Kantonsapothekerin oder den
+Kantonsapotheker bezüglich Anliegen organisatorischer Art konsultiert.
+4
 
-die übrigen Mitglieder der Ethikkommission,
+Die Leiterin oder der Leiter des wissenschaftlichen Sekretariats führt das periodische Mitarbeitergespräch mit den übrigen Mitarbeiterinnen und Mitarbeitern
+des wissenschaftlichen Sekretariats durch.
 
-c
+3
 
-die Sekretariatsführung.
+811.05
 
-III. Gebühren, Aufsicht, Rechtspflege und Strafbestimmung
-Art. 20
+Art. 7
 Gebühren
-Die Gebühren richten sich nach der Verordnung über die Gebühren der Kantonsverwaltung [BSG 154.21].
-Art. 21
-Aufsichtsbehörde
-1 Die Ethikkommission untersteht der Aufsicht der Gesundheits- und Fürsorgedirektion.
-2 Sie ist dem Kantonsapothekeramt administrativ beigeordnet.
-
-Art. 22
+1
+Für ihre Tätigkeiten erhebt die KEK Bern Gebühren nach den Bestimmungen
+der Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV1)).
+Art. 8
 Rechtspflege
-Verfügungen der Ethikkommission können nach den Bestimmungen des Gesetzes über die
+1
+Verfügungen der KEK Bern können mit Beschwerde bei der Gesundheits- und
+Fürsorgedirektion angefochten werden.
+2
 
-Verwaltungsrechtspflege bei der Gesundheits- und Fürsorgedirektion angefochten werden.
-Art. 23
-Verantwortlichkeit [Fassung vom 28. 5. 2003]
-1 Nach Artikel 48 des Gesundheitsgesetzes [BSG 811.01] wird bestraft, wer Forschungsuntersuchungen
+Das Verfahren richtet sich nach den Bestimmungen des Gesetzes vom 23.
+Mai 1989 über die Verwaltungsrechtspflege (VRPG2)).
+3
 
-am Menschen vorsätzlich oder fahrlässig nicht nach den Bestimmungen dieser Verordnung durchführt.
-2 Die Verantwortlichkeit der Mitglieder der Ethikkommission richtet sich nach dem Gesetz vom 5.
-
-November 1992 über das öffentliche Dienstrecht [Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG
-153.01] (Personalgesetz, PG). [Eingefügt am 28. 5. 2003]
-IV. Übergangs- und Schlussbestimmungen
-Art. 24
-Übergangsbestimmung
-1 Die Einsetzung der Ethikkommission und die Verabschiedung des Geschäftsreglements erfolgen bis
-
-zum 31. Dezember 1998.
-2 Forschungsuntersuchungen, die nach dem 1. Januar 1999 begonnen werden, unterliegen der
-
-Genehmigungspflicht nach Artikel 3.
-Art. 25
-Änderung von Erlassen
-Folgende Erlasse werden geändert:
-1. Verordnung über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV [BSG
-154.21]):
-2. Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion
-(Organisationsverordnung GEF, OrV GEF): [BSG 152.221.121]
-Art. 26
+Die beschwerdeführende Person kann die Rüge der Unangemessenheit nicht
+erheben.
+Art. 9
+Änderung eines Erlasses
+1
+Die Verordnung vom 29. November 2000 über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion (Organisationsverordnung GEF,
+OrV GEF3)) wird wie folgt geändert:
+Art. 10
 Aufhebung eines Erlasses
-Die Verordnung vom 14. November 1989 über Forschungsuntersuchungen am Menschen wird
-aufgehoben.
-Art. 27
+1
+Die Verordnung vom 17. Juni 1998 über Forschungsuntersuchungen am Menschen (Forschungsverordnung, FoV)(BSG 811.05) wird aufgehoben.
+Art. 11
 Inkrafttreten
-Diese Verordnung tritt am 1. September 1998 in Kraft.
-Bern, 17. Juni 1998
+1
+Diese Verordnung tritt am 1. September 2014 in Kraft.
+2
+
+Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PuG4)) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+
+Bern, 20. August 2014
+
+1)
+2)
+3)
+4)
+
+BSG 154.21
+BSG 155.21
+BSG 152.221.121
+BSG 103.1
+
 Im Namen des Regierungsrates
-Der Präsident: Annoni
-Der Staatsschreiber: Nuspliger
-Anhang I [Aufgehoben am 28. 5. 2003]
-Anhang II
-17.6.1998 V
-BAG 98–44, in Kraft am 1. 9. 1998
+Die Präsidentin: Egger-Jenzer
+Der Staatsschreiber: Auer
+
+4
+
+811.05
+
+Änderungstabelle - nach Beschluss
+Beschluss
+20.08.2014
+
+Inkrafttreten
+01.09.2014
+
+Element
+Erlass
+
 Änderung
-28.5.2003 V
-BAG 03–62, in Kraft am 1. 8. 2003
+Erstfassung
+
+BAG-Fundstelle
+14-75
+
+5
+
+811.05
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+20.08.2014
+
+Inkrafttreten
+01.09.2014
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+14-75
