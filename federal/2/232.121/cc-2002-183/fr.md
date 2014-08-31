@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Ordonnance du 8 mars 2002 sur la protection des designs (Ordonnance sur les designs, ODes)"
 short: "ODes"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20110701-fr-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20140901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20140901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des designs
 232.121
 
 (Ordonnance sur les designs, ODes)
-du 8 mars 2002 (Etat le 1er juillet 2011)
+du 8 mars 2002 (Etat le 1er septembre 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 2, 23, al. 2, 24, al. 2 et 4, et 27, al. 2 et 3, de la loi fédérale
@@ -33,13 +33,11 @@ Art. 1
 
 Compétence
 
-1 L’Institut fédéral de la Propriété intellectuelle (Institut) exécute les travaux admi-
+1 L’Institut fédéral de la Propriété intellectuelle (IPI)3 exécute les travaux admi-
 
 nistratifs découlant de la loi sur les designs et de la présente ordonnance.
-2 L’exécution des art. 46 à 49 de la loi sur les designs et des art. 36 à 39 de la pré-
+2 L’exécution des art. 46 à 49 de la loi sur les designs et des art. 36 à 39 de la présente ordonnance n’incombe pas à l’IPI mais à l’Administration fédérale des douanes.
 
-sente ordonnance n’incombe pas à l’Institut mais à l’Administration fédérale des
-douanes.
 Art. 2
 
 Délais
@@ -51,8 +49,8 @@ Art. 3
 
 Langue
 
-1 Les écrits adressés à l’Institut doivent être rédigés dans une langue officielle suisse.
-2 L’Institut peut exiger qu’une traduction des documents justificatifs qui ne sont pas
+1 Les écrits adressés à l’IPI doivent être rédigés dans une langue officielle suisse.
+2 L’IPI peut exiger qu’une traduction des documents justificatifs qui ne sont pas
 
 rédigés dans une langue officielle lui soit remise, ainsi qu’une attestation de la
 conformité de celle-ci. Si, après sommation, il ne se voit remettre ni traduction d’un
@@ -64,6 +62,10 @@ RO 2002 1122
 RS 232.12
 2
 RS 172.010.31
+3
+La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3, de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette mod. dans tout le texte.
 
 1
 
@@ -77,16 +79,16 @@ d’un design
 
 1 Si plusieurs personnes déposent un design (ci-après déposants) ou en sont les titu-
 
-laires, l’Institut les invite à constituer un mandataire commun.
+laires, l’IPI les invite à constituer un mandataire commun.
 2 Tant que les déposants ou les titulaires n’ont pas constitué de mandataire, ils doi-
 
-vent intervenir conjointement auprès de l’Institut.
+vent intervenir conjointement auprès de l’IPI.
 Art. 5
 
 Procuration
 
-Si un déposant ou un titulaire se fait représenter devant l’Institut ou s’il doit le faire
-de par la loi, l’Institut peut exiger une procuration écrite.
+Si un déposant ou un titulaire se fait représenter devant l’IPI ou s’il doit le faire de
+par la loi, l’IPI peut exiger une procuration écrite.
 Art. 6
 
 Signature
@@ -94,15 +96,15 @@ Signature
 1 Les documents doivent être signés.
 2 Lorsqu’un document n’est pas valablement signé, la date à laquelle celui-ci a été
 présenté est reconnue à condition qu’un document au contenu identique et signé soit
-fourni dans le délai d’un mois suivant l’injonction de l’Institut.3
-3 Il n’est pas obligatoire de signer la demande d’enregistrement. L’Institut peut dési-
+fourni dans le délai d’un mois suivant l’injonction de l’IPI.4
+3 Il n’est pas obligatoire de signer la demande d’enregistrement. L’IPI peut désigner
 
-gner d’autres documents qui ne doivent pas obligatoirement être signés.4
+d’autres documents qui ne doivent pas obligatoirement être signés.5
 Communication électronique
 
-Art. 75
+Art. 76
 
-1 L’Institut peut autoriser la communication électronique.
+1 L’IPI peut autoriser la communication électronique.
 2 Il détermine les modalités techniques et les publie de façon appropriée.
 
 Chapitre 2
@@ -116,22 +118,31 @@ Art. 8
 Dépôt
 
 Le dépôt doit être présenté au moyen du formulaire officiel ou d’un formulaire agréé
-par l’Institut.
+par l’IPI.
 Art. 9
 
 Demande d’enregistrement
 
 1 La demande d’enregistrement doit contenir:
 
-3
+a.
 4
 5
+6
 
 2
 
-a.
-
 la requête d’enregistrement du design;
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5023).
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5023).
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5023).
+
+232.121
+
+O sur les designs
 
 b.
 
@@ -140,13 +151,6 @@ le nom et le prénom ou la raison sociale du déposant ainsi que son adresse;
 c.
 
 le nombre de designs déposés;
-Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
-Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
-Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
-
-232.121
-
-Designs – O
 
 d.
 
@@ -166,8 +170,8 @@ les noms et adresses des personnes qui ont créé les designs.
 
 2 Le cas échéant, elle doit être complétée par:
 
-a.6 le domicile de notification en Suisse du déposant;
-abis.7 le nom et l’adresse du mandataire, éventuellement son domicile de notification en Suisse;
+a.7 le domicile de notification en Suisse du déposant;
+abis.8 le nom et l’adresse du mandataire, éventuellement son domicile de notification en Suisse;
 b.
 
 la déclaration de priorité visée à l’art. 23 de la loi sur les designs;
@@ -187,10 +191,10 @@ d’un système de lecture optique.
 
 requis conformément à l’art. 26 de la loi sur les designs, un exemplaire du design
 peut être remis à la place de sa représentation (art. 19, al. 3, de la loi sur les designs).
-4 L’Institut autorise la publication des représentations cinq jours après réception de
+4 L’IPI autorise la publication des représentations cinq jours après réception de la
 
-la demande d’enregistrement, si aucune requête d’ajournement de la publication n’a
-été présentée à l’Institut dans ce délai.
+demande d’enregistrement, si aucune requête d’ajournement de la publication n’a été
+présentée à l’IPI dans ce délai.
 Art. 10
 
 Exigences quant aux représentations du design et à la taille d’un
@@ -206,7 +210,12 @@ Déclaration et document de priorité
 
 1 La déclaration de priorité au sens de la Convention d’Union de Paris du 20 mars
 
-1883 pour la protection de la propriété industrielle8 doit indiquer:
+1883 pour la protection de la propriété industrielle9 doit indiquer:
+
+7
+8
+9
+
 a.
 
 la date du premier dépôt;
@@ -215,28 +224,22 @@ b.
 
 le pays dans lequel le premier dépôt a été effectué;
 
-c.
-
-les pays pour lesquels le premier dépôt a été effectué.
-
-2 La déclaration de priorité peut porter sur plusieurs premiers dépôts.
-
-6
-7
-8
-
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2245).
-Introduite par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+Introduite par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2245).
 RS 0.232.01/.04
 
 3
 
 232.121
+c.
 
 Propriété industrielle
 
+les pays pour lesquels le premier dépôt a été effectué.
+
+2 La déclaration de priorité peut porter sur plusieurs premiers dépôts.
 3 Le document de priorité délivré par l’autorité compétente atteste le premier dépôt
 
 et indique le numéro de dépôt ou le numéro d’enregistrement du design. Il peut être
@@ -252,13 +255,13 @@ si la déclaration de priorité n’est pas remise au moment du dépôt du desig
 
 b.
 
-si le document de priorité n’est pas présenté dans le délai imparti par l’Institut.
+si le document de priorité n’est pas présenté dans le délai imparti par l’IPI.
 
-Art. 139
+Art. 1310
 
 Document de priorité pour le premier dépôt suisse
 
-Sur requête, l’Institut établit un document de priorité pour le premier dépôt suisse.
+Sur requête, l’IPI établit un document de priorité pour le premier dépôt suisse.
 Art. 14
 
 Date du dépôt et date de la remise
@@ -268,7 +271,7 @@ Date du dépôt et date de la remise
 al. 1, de la loi sur les designs sont remis.
 2 Pour les envois postaux, est réputée date de la remise le jour auquel l’envoi a été
 
-remis à la Poste suisse à l’adresse de l’Institut.
+remis à la Poste suisse à l’adresse de l’IPI.
 Art. 15
 
 Examen formel
@@ -276,31 +279,29 @@ Examen formel
 1 Si la demande d’enregistrement ne remplit pas les conditions formelles visées aux
 
 art. 19, al. 1, et 20, de la loi sur les designs, ainsi qu’aux art. 9 et 10 de la présente
-ordonnance, l’Institut impartit un délai au déposant afin qu’il complète sa demande
-ou qu’il la corrige.
-2 Si l’irrégularité n’est pas corrigée dans le délai imparti, l’Institut juge tout ou partie
+ordonnance, l’IPI impartit un délai au déposant afin qu’il complète sa demande ou
+qu’il la corrige.
+2 Si l’irrégularité n’est pas corrigée dans le délai imparti, l’IPI juge tout ou partie de
 
-de la demande d’enregistrement irrecevable.
+la demande d’enregistrement irrecevable.
 Art. 16
 
 Examen matériel
 
 1 S’il existe un motif d’exclusion en vertu de l’art. 4, let. a, d ou e, de la loi sur les
 
-designs, l’Institut impartit un délai au déposant afin qu’il corrige l’irrégularité.
-2 Si l’irrégularité n’est pas corrigée dans le délai imparti, l’Institut rejette tout ou
+designs, l’IPI impartit un délai au déposant afin qu’il corrige l’irrégularité.
+2 Si l’irrégularité n’est pas corrigée dans le délai imparti, l’IPI rejette tout ou partie
 
-partie de la demande d’enregistrement.
+de la demande d’enregistrement.
 Art. 17
 
 Taxe d’enregistrement
 
-1 La taxe d’enregistrement doit être payée dans le délai imparti par l’Institut (art. 19,
+1 La taxe d’enregistrement doit être payée dans le délai imparti par l’IPI (art. 19, al.
 
-al. 2, de la loi sur les designs).
-2 Elle comprend les taxes suivantes:
-
-9
+2, de la loi sur les designs).
+10
 
 4
 
@@ -309,7 +310,9 @@ Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1e
 
 232.121
 
-Designs – O
+O sur les designs
+
+2 Elle comprend les taxes suivantes:
 
 a.
 
@@ -319,34 +322,34 @@ b.
 
 la taxe de publication, si le design est publié;
 
-c. et d …10.
-3 …11
+c. et d.11 …
+3 …12
 4 Si l’enregistrement doit être publié à l’expiration de l’ajournement, le déposant
 
-doit payer en plus la taxe de publication avant que le design ne soit publié.12
+doit payer en plus la taxe de publication avant que le design ne soit publié.13
 Art. 18
 
 Enregistrement et publication
 
 1 S’il n’existe aucun motif d’irrecevabilité ou de rejet et si les taxes requises ont été
 
-payées, l’Institut enregistre le design dans le registre et publie l’enregistrement, à
-moins que l’ajournement de la publication n’ait été demandé.
+payées, l’IPI enregistre le design dans le registre et publie l’enregistrement, à moins
+que l’ajournement de la publication n’ait été demandé.
 2 Il délivre un certificat d’enregistrement au titulaire du design.
 
 Art. 19
 
 Publication au terme de l’ajournement
 
-1 Avant l’expiration de l’ajournement de la publication, l’Institut peut rappeler au
+1 Avant l’expiration de l’ajournement de la publication, l’IPI peut rappeler au titulai-
 
-titulaire inscrit au registre ou à son mandataire qu’il doit payer la taxe de publication.13
+re inscrit au registre ou à son mandataire qu’il doit payer la taxe de publication.14
 2 Si l’ajournement de la publication d’un design à deux dimensions (dessin) a été
 
 requis conformément à l’art. 26 de la loi sur les designs et si un exemplaire du
-design a été remis à la place d’une représentation, l’Institut peut, avant l’expiration
-de l’ajournement, rappeler au titulaire inscrit au registre ou à son mandataire qu’il
-doit remettre une représentation du design.14
+design a été remis à la place d’une représentation, l’IPI peut, avant l’expiration de
+l’ajournement, rappeler au titulaire inscrit au registre ou à son mandataire qu’il doit
+remettre une représentation du design.15
 3 Dans le cas d’un dépôt multiple (art. 20 de la loi sur les designs), la protection
 
 peut, après l’expiration de l’ajournement, être maintenue sur requête pour certains
@@ -355,11 +358,11 @@ designs.
 
 doit payer la taxe de publication avant que le design ne soit publié.
 
-10
 11
 12
 13
 14
+15
 
 Abrogées par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
 Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
@@ -380,17 +383,18 @@ Section 2
 
 Prolongation de la protection
 
-Art. 2015
+Art. 2016
 
 Communication de l’échéance de la période de protection
 
-Avant l’échéance de la période de protection, l’Institut peut rappeler la date de
-l’échéance au titulaire inscrit au registre ou à son mandataire et lui signaler la possibilité de prolonger la protection. L’Institut peut également envoyer des communications à l’étranger.
+Avant l’échéance de la période de protection, l’IPI peut rappeler la date de
+l’échéance au titulaire inscrit au registre ou à son mandataire et lui signaler la possibilité de prolonger la protection. L’IPI peut également envoyer des communications
+à l’étranger.
 Art. 21
 
 Procédure
 
-1 La requête de prolongation de la protection doit être présentée à l’Institut dans les
+1 La requête de prolongation de la protection doit être présentée à l’IPI dans les
 
 douze derniers mois précédant l’expiration de la période de protection, mais au plus
 tard dans les six mois qui la suivent.
@@ -401,7 +405,7 @@ limiter la prolongation de la protection à certains designs. Il convient alors 
 
 taxe additionnelle est perçue.
 4 La prolongation prend effet dès la fin de la période de protection.
-5 L’Institut établit un certificat attestant la prolongation de la protection au titulaire.
+5 L’IPI établit un certificat attestant la prolongation de la protection au titulaire.
 
 Chapitre 3
 Section 1
@@ -413,13 +417,13 @@ Art. 22
 
 Contenu
 
-1 L’Institut tient un dossier, duquel ressortent les étapes de la procédure d’enregis-
+1 L’IPI tient un dossier, duquel ressortent les étapes de la procédure d’enregis-
 
 trement et toutes les inscriptions dans le registre.
 2 Les titres probants contenant des secrets de fabrication ou d’affaires ainsi que
 
-d’autres informations, à la non-divulgation desquels le déposant a un intérêt légitime, sont classés à part sur requête. Ce classement à part est mentionné dans le dossier.16
-3 …17
+d’autres informations, à la non-divulgation desquels le déposant a un intérêt légitime, sont classés à part sur requête. Ce classement à part est mentionné dans le dossier.17
+3 …18
 
 Art. 23
 
@@ -428,9 +432,9 @@ Consultation des pièces
 1 Avant l’enregistrement du design dans le registre et aussi longtemps que la publi-
 
 cation est ajournée, sont autorisés à consulter le dossier:
-15
 16
 17
+18
 
 6
 
@@ -438,11 +442,11 @@ Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1e
 (RO 2006 4481).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4481).
-Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5023).
 
 232.121
 
-Designs – O
+O sur les designs
 
 a.
 
@@ -460,32 +464,32 @@ mandataire.
 
 2 Les personnes mentionnées à l’al. 1 peuvent aussi consulter les pièces des deman-
 
-des d’enregistrement qui ont été retirées ou que l’Institut a rejetées ou jugées irrecevables.
+des d’enregistrement qui ont été retirées ou que l’IPI a rejetées ou jugées irrecevables.
 3 Après l’enregistrement du design dans le registre, toute personne peut consulter le
 
 dossier, à moins que l’ajournement de la publication n’ait été requis.
 4 La consultation des documents justificatifs classés à part (art. 21, al. 2) relève de la
 
-compétence de l’Institut, qui se prononce après avoir consulté le titulaire.
-5 …18
+compétence de l’IPI, qui se prononce après avoir consulté le titulaire.
+5 …19
 
 Art. 24
 
 Conservation des pièces
 
-1 Lorsqu’un enregistrement a été radié du registre, l’Institut conserve l’original ou
+1 Lorsqu’un enregistrement a été radié du registre, l’IPI conserve l’original ou une
 
-une copie des pièces relatives à cet enregistrement pendant cinq ans à compter de la
+copie des pièces relatives à cet enregistrement pendant cinq ans à compter de la
 radiation.
-2 Lorsque une demande d’enregistrement a été retirée ou lorsque l’Institut l’a rejetée
+2 Lorsque une demande d’enregistrement a été retirée ou lorsque l’IPI l’a rejetée ou
 
-ou jugée irrecevable, ce dernier conserve les pièces originales ou une copie de ces
+jugée irrecevable, ce dernier conserve les pièces originales ou une copie de ces
 pièces pendant cinq ans à compter du retrait, du rejet ou de l’irrecevabilité.
-3 …19
-4 Sur requête, l’Institut rend au titulaire les représentations et les exemplaires des
+3 …20
+4 Sur requête, l’IPI rend au titulaire les représentations et les exemplaires des designs
 
-designs déposés après l’expiration du délai de conservation. La requête doit être
-présentée au plus tard deux mois après l’expiration du délai de conservation.20
+déposés après l’expiration du délai de conservation. La requête doit être présentée au
+plus tard deux mois après l’expiration du délai de conservation.21
 
 Section 2
 
@@ -497,9 +501,9 @@ Contenu
 
 1 L’inscription du design dans le registre doit mentionner:
 
-18
 19
 20
+21
 
 a.
 
@@ -518,7 +522,7 @@ d.
 le nom et l’adresse du mandataire, s’il a été constitué;
 
 Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
-Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5023).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4481).
 
@@ -603,8 +607,8 @@ g.
 
 les modifications des inscriptions figurant dans le registre.
 
-4 L’Institut peut inscrire d’autres indications d’intérêt public.
-5 …21
+4 L’IPI peut inscrire d’autres indications d’intérêt public.
+5 …22
 
 Art. 26
 
@@ -613,22 +617,22 @@ Consultation du registre et extraits
 1 Toute personne peut consulter le registre, à l’exception des enregistrements dont la
 
 publication a été ajournée.
-2 Sur requête, l’Institut fournit les informations figurant dans le registre et établit des
+2 Sur requête, l’IPI fournit les informations figurant dans le registre et établit des
 
 extraits.
-3 …22
+3 …23
 
-21
 22
+23
 
 8
 
-Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5023).
 Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
 
 232.121
 
-Designs – O
+O sur les designs
 
 Section 3
 
@@ -648,7 +652,7 @@ a.
 une déclaration expresse de l’ancien titulaire ou toute autre pièce jugée suffisante de laquelle ressort le transfert de tout ou partie du droit sur le design à
 l’acquéreur;
 
-b. 23 le nom et le prénom ou la raison de commerce, l’adresse de l’acquéreur et, le
+b. 24 le nom et le prénom ou la raison de commerce, l’adresse de l’acquéreur et, le
 cas échéant, son domicile de notification en Suisse.
 Art. 28
 
@@ -688,9 +692,9 @@ Art. 29
 Autres modifications inscrites dans le registre
 
 Sur la base d’une déclaration du titulaire ou de toute autre pièce jugée suffisante,
-l’Institut procède aux inscriptions suivantes:
+l’IPI procède aux inscriptions suivantes:
 
-23
+24
 
 a.
 
@@ -706,7 +710,7 @@ c.
 
 les modifications des inscriptions figurant dans le registre.
 
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2245).
 
 9
@@ -718,32 +722,31 @@ Propriété industrielle
 
 Radiation de droits de tiers
 
-Sur requête, l’Institut radie les droits inscrits en faveur de tiers à condition qu’une
-déclaration expresse de renonciation du titulaire de ces droits ou toute autre pièce
-jugée suffisante lui soit présentée.
+Sur requête, l’IPI radie les droits inscrits en faveur de tiers à condition qu’une déclaration expresse de renonciation du titulaire de ces droits ou toute autre pièce jugée
+suffisante lui soit présentée.
 Art. 31
 
 Rectifications
 
 1 Les inscriptions erronées sont rectifiées sur requête.
-2 S’il commet une erreur par inadvertance, l’Institut rectifie l’inscription d’office.
+2 S’il commet une erreur par inadvertance, l’IPI rectifie l’inscription d’office.
 
 Art. 32
-1 …24
-2 et 3 …25
+1 …25
+2 et 3 …26
 
-Art. 3326
+Art. 3327
 
 Section 4
 
 Radiation du design
 
 Art. 34
-1 …27
+1 …28
 2 Si la requête de radiation du design se fonde sur un jugement, il faut y annexer une
 
-copie dudit jugement et un document attestant son entrée en force.28
-3 L’Institut radie le design:
+copie dudit jugement et un document attestant son entrée en force.29
+3 L’IPI radie le design:
 
 a.
 
@@ -759,36 +762,37 @@ c.
 si aucune représentation du design dont la publication a été ajournée n’a été
 remise.
 
-4 En cas de radiation en vertu de l’al. 3, l’Institut informe le titulaire.
+4 En cas de radiation en vertu de l’al. 3, l’IPI informe le titulaire.
 5 La radiation d’un design est gratuite.
 
-24
 25
 26
 27
 28
+29
 
 10
 
-Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5023).
 Abrogés par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
 Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
-Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
-Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5023).
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005
+(RO 2004 5023).
 
 232.121
 
-Designs – O
+O sur les designs
 
 Chapitre 4
 
-Publications de l’Institut
+Publications de l’IPI
 
 Art. 35
 
 Objet de la publication
 
-A moins que l’ajournement de la publication n’ait été requis, l’Institut publie:
+A moins que l’ajournement de la publication n’ait été requis, l’IPI publie:
 a.
 
 l’enregistrement du design et les indications énumérées à l’art. 25, al. 1, let a
@@ -799,26 +803,26 @@ b.
 les indications énumérées à l’art. 25, al. 3 et 4, si leur publication paraît
 appropriée.
 
-Art. 3629
+Art. 3630
 
 Organe de publication
 
-1 L’Institut détermine l’organe de publication.
-2 Sur demande et contre indemnisation des frais, l’Institut établit des copies sur
+1 L’IPI détermine l’organe de publication.
+2 Sur demande et contre indemnisation des frais, l’IPI établit des copies sur papier de
 
-papier de données publiées exclusivement sous forme électronique.
+données publiées exclusivement sous forme électronique.
 
 Chapitre 5
 
 Intervention de l’Administration des douanes
 
-Art. 3730
+Art. 3731
 
 Domaine d’application
 
 L’Administration des douanes est habilitée à intervenir en cas d’introduction sur le
 territoire douanier suisse et de sortie dudit territoire d’objets fabriqués illicitement.
-Art. 3831
+Art. 3832
 
 Demande d’intervention
 
@@ -827,6 +831,8 @@ Demande d’intervention
 titulaire ou le preneur de licence (requérant) doit présenter la demande
 d’intervention à la Direction générale des douanes.
 
+1bis La Direction générale des douanes rend sa décision sur la demande au plus tard
+40 jours après réception de l’intégralité des pièces justificatives.33
 2 La demande est valable deux ans, à moins qu’elle ne spécifie une durée de validité
 
 plus courte. Elle peut être renouvelée.
@@ -837,23 +843,21 @@ Rétention des objets
 1 Si le bureau de douane retient des objets, il les garde en dépôt contre perception
 
 d’une taxe ou il les entrepose chez un tiers aux frais du requérant.
-2 Il transmet au requérant le nom et l’adresse du déclarant, du possesseur ou du
 
-propriétaire, une description précise et la quantité des objets retenus ainsi que le nom
-de l’expéditeur en Suisse ou à l’étranger desdits objets.32
-
-29
 30
 31
 32
+33
 
-Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5023).
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2549).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2549).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
-(RO 2008 2549).
+Introduit par le ch. I 4 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le
+domaine de l’Administration fédérale des douanes, en vigueur depuis le 1er sept. 2014
+(RO 2014 2051).
 
 11
 
@@ -861,11 +865,15 @@ Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er
 
 Propriété industrielle
 
+2 Il transmet au requérant le nom et l’adresse du déclarant, du possesseur ou du
+
+propriétaire, une description précise et la quantité des objets retenus ainsi que le nom
+de l’expéditeur en Suisse ou à l’étranger desdits objets.34
 3 S’il s’avère, avant l’échéance des délais visés à l’art. 48, al. 2 ou 3, de la loi sur les
 
 designs, que le requérant ne pourra pas obtenir des mesures provisionnelles, les
 objets doivent être restitués sans délai.
-Art. 39a33
+Art. 39a35
 
 Echantillons
 
@@ -879,7 +887,7 @@ d’échantillons, l’Administration des douanes peut aussi lui remettre des ph
 
 même temps que la demande d’intervention ou, pendant la rétention des objets,
 directement au bureau de douane qui retient les objets.
-Art. 39b34
+Art. 39b36
 
 Protection des secrets de fabrication et d’affaires
 
@@ -893,7 +901,7 @@ demande.
 elle tient compte, pour fixer le moment de l’inspection, de manière appropriée des
 intérêts du requérant, d’une part, et de ceux du déclarant, du possesseur ou du
 propriétaire, d’autre part.
-Art. 39c35
+Art. 39c37
 
 Conservation des moyens de preuve en cas de destruction des objets
 
@@ -906,35 +914,38 @@ elle invite le déclarant, le possesseur ou le propriétaire à reprendre posses
 déclarant, le possesseur ou le propriétaire ne donne pas suite à cette invitation ou s’il
 ne fait pas connaître sa décision dans les 30 jours, l’Administration des douanes
 détruit les échantillons.
-2 Au lieu de prélever des échantillons, l’Administration des douanes peut faire des
 
-photographies des objets détruits pour autant que cette mesure permette de garantir
-la conservation des moyens de preuve.
-
-33
 34
 35
+36
+37
 
 12
 
-Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2549).
-Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2549).
-Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
+(RO 2008 2549).
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2549).
 
 232.121
 
-Designs – O
+O sur les designs
 
-Art. 4036
+2 Au lieu de prélever des échantillons, l’Administration des douanes peut faire des
+
+photographies des objets détruits pour autant que cette mesure permette de garantir
+la conservation des moyens de preuve.
+Art. 4038
 
 Emoluments
 
 Les émoluments perçus pour l’intervention de l’Administration des douanes sont
 fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration
-fédérale des douanes37.
+fédérale des douanes39.
 
 Chapitre 6
 
@@ -944,7 +955,7 @@ Art. 41
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 27 juillet 1900 sur les dessins et modèles industriels38 est abrogée.
+L’ordonnance du 27 juillet 1900 sur les dessins et modèles industriels40 est abrogée.
 Art. 42
 
 Modification du droit en vigueur
@@ -954,27 +965,27 @@ Art. 43
 
 Disposition transitoire pour les délais en cours
 
-Les délais impartis par l’Institut qui courent au moment de l’entrée en vigueur de la
+Les délais impartis par l’IPI qui courent au moment de l’entrée en vigueur de la
 présente ordonnance restent inchangés.
-Art. 43a39
+Art. 43a41
 Art. 44
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2002.
 
-36
-37
 38
 39
+40
+41
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2549).
 RS 631.035
 [RS 2 874; RO 1956 863, 1962 467, 1968 627, 1970 256, 1972 2501, 1977 1994,
 1978 20, 1995 1789 5161]
-Introduit par le le ch. I de l’O du 18 oct. 2006 (RO 2006 4481). Abrogé par le ch. I de l’O
-du 14 mars 2008, avec effet au 1er juillet 2008 (RO 2008 1895).
+Introduit par le le ch. I de l’O du 18 oct. 2006 (RO 2006 4481). Abrogé par le ch. I de
+l’O du 14 mars 2008, avec effet au 1er juil. 2008 (RO 2008 1895).
 
 13
 
@@ -987,10 +998,10 @@ Annexe
 
 Modifications du droit en vigueur
 Les actes mentionnés ci-après sont modifiés comme suit:
-…40
+…42
 
-40
+42
 
 14
 
-Les modifications peuvent être consultées au RO 2002 1122.
+Les mod. peuvent être consultées au RO 2002 1122.
