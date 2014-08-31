@@ -3,19 +3,19 @@ jurisdiction: "GL"
 number: "I F/2"
 title: "Datenschutzverordnung"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/36916/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/36917/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7334"
 format: "pdf"
 ---
 
 I F/2
 Datenschutzverordnung
-Vom 20. Mai 2003 (Stand 7. Mai 2006)
+Vom 20. Mai 2003 (Stand 1. September 2014)
 
 Der Regierungsrat,
 gestützt auf die Artikel 8, 22 und 24 des Gesetzes vom 5. Mai 2002 über den
-Schutz von Personendaten (Datenschutzgesetz) 1),
+Schutz von Personendaten (Datenschutzgesetz)1),
 beschliesst:
 
 1. Datensicherheit
@@ -46,8 +46,8 @@ Die öffentlichen Organe sind für die Einhaltung der Vorschriften über die
 Datensicherheit selber verantwortlich.
 2
 Sie beurteilen die Risiken, ermitteln die Schutzziele und realisieren die
-Schutzmassnahmen. Die kantonalen öffentlichen Organe sprechen sich dabei in Bezug auf elektronisch geführte Datensammlungen mit der Fachstelle
-Informatik/EDV ab.
+Schutzmassnahmen. Die kantonalen öffentlichen Organe sprechen sich dabei in Bezug auf elektronisch geführte Datensammlungen mit der Abteilung
+Informatik ab. *
 3
 Wird eine Datensammlung von mehreren öffentlichen Organen gemeinsam
 angelegt oder genutzt, haben sie vorgängig die Verantwortlichkeiten mittels
@@ -182,9 +182,11 @@ Instruktion des Personals
 
 1
 
-Die öffentlichen Organe beziehungsweise die Verwaltungsstellen instruieren ihr Personal über die für sie geltenden Vorschriften betreffend die Datensicherheit und über die möglichen Konsequenzen bei deren Missachtung.
+Die Abteilung Informatik instruiert das Personal über die Regeln betreffend
+die Datensicherheit und über die möglichen Konsequenzen bei deren Missachtung. *
 2
-Das Personal hat dem Leiter oder der Leiterin der Verwaltungsstelle unterschriftlich zu bestätigen, dass es ein Benützungsreglement ausgehändigt erhalten hat.
+Das Personal hat der Abteilung Informatik unterschriftlich zu bestätigen,
+dass es von den Benützungsregeln Kenntnis genommen hat. *
 Art. 11
 
 Kontrollaufgaben
@@ -197,9 +199,10 @@ Die kantonale Aufsichtsstelle sowie die Abteilung Informatik können in die
 Prüfungsberichte von kantonalen öffentlichen Organen Einsicht nehmen und
 die Durchführung von Überprüfungen anregen oder auf Gesuch hin vornehmen.
 3
-Die Fachstelle Informatik/EDV ist verpflichtet, die technischen Veränderungen im Bereich der Datensicherheit zu verfolgen sowie die kantonalen öffentlichen Organe über Neuerungen zu orientieren und Verbesserungen der
-Schutzmassnahmen vorzuschlagen. Sie kann dem Regierungsrat oder der
-Verwaltungskommission der Gerichte den Erlass von Richtlinien oder Weisungen beantragen.
+Die Abteilung Informatik ist verpflichtet, die technischen Veränderungen im
+Bereich der Datensicherheit zu verfolgen sowie die kantonalen öffentlichen
+Organe über Neuerungen zu orientieren und Verbesserungen der Schutzmassnahmen vorzuschlagen. Sie kann dem Regierungsrat oder der Verwaltungskommission der Gerichte den Erlass von Richtlinien oder Weisungen
+beantragen. *
 Art. 12
 
 Gemeinden
@@ -210,23 +213,28 @@ Ist eine Gemeinde an das Informatiknetz der kantonalen Verwaltung angeschlossen,
 
 2. Ausführende Bestimmungen zur Bearbeitung von
 Personendaten
+Art. 12a * Register
+1
+
+Die Aufsichtsstelle holt mindestens ein Mal pro Jahr Angaben über wesentliche Änderungen bei den von den öffentlichen Organen geführten Registern
+ein und führt das zentrale öffentliche Register nach.
 Art. 13
 1
 
 Videoüberwachung
 
 Die durch öffentliche Organe veranlasste präventiv-beobachtende Videoüberwachung ist zulässig zur Erreichung eines in einem erheblichen öffentlichen Interesse begründeten Zweckes, namentlich zum Schutz von Polizeigütern, sowie unter Beachtung der allgemein für die Bearbeitung von Personendaten geltenden Grundsätze.
+4
+
+I F/2
 2
+
 Die aufgenommenen Bilder sind innert Wochenfrist zu vernichten, soweit
 sie nicht für den Überwachungszweck ausgewertet und aufbewahrt werden
 müssen.
 3
 Die polizeiliche Videoüberwachung zur Beschattung einer tatverdächtigen
 Person richtet sich nach den strafprozessualen Vorschriften.
-
-4
-
-I F/2
 Art. 14
 
 Aufbewahrungsfristen
@@ -250,9 +258,8 @@ Aufsichtsstelle
 Die kantonale Aufsichtsstelle (Datenschutzbeauftragte oder Datenschutzbeauftragter) ist administrativ der Staatskanzlei angegliedert; in fachlicher
 Hinsicht erfüllt sie ihre Aufgaben unabhängig und selbstständig.
 2
-Liegt ein Ausstandsgrund vor, so bezeichnet der Regierungsrat auf Antrag
-der befangenen Aufsichtsstelle im Einzelfall einen Stellvertreter oder eine
-Stellvertreterin.
+Der Regierungsrat bezeichnet nach Rücksprache mit der Aufsichtsstelle deren Stellvertretung für Ausstandsfälle und längere Abwesenheiten. Vorbehalten bleibt eine anderweitige Stellvertetungs-Regelung für eine
+kantonsübergreifende Aufsichtsstelle. *
 Art. 16
 
 Gebühren
@@ -276,3 +283,153 @@ allem solche organisatorischer Natur, sind möglichst schon vorher zu realisiere
 Diese Verordnung tritt auf den 1. Juli 2003 in Kraft.
 
 5
+
+I F/2
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+03.07.2014
+
+01.09.2014
+
+Art. 2 Abs. 2
+
+geändert
+
+SBE 2014 54
+
+03.07.2014
+
+01.09.2014
+
+Art. 10 Abs. 1
+
+geändert
+
+SBE 2014 54
+
+03.07.2014
+
+01.09.2014
+
+Art. 10 Abs. 2
+
+geändert
+
+SBE 2014 54
+
+03.07.2014
+
+01.09.2014
+
+Art. 11 Abs. 3
+
+geändert
+
+SBE 2014 54
+
+03.07.2014
+
+01.09.2014
+
+Art. 12a
+
+eingefügt
+
+SBE 2014 54
+
+03.07.2014
+
+01.09.2014
+
+Art. 15 Abs. 2
+
+geändert
+
+SBE 2014 54
+
+6
+
+I F/2
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 2 Abs. 2
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 54
+
+Art. 10 Abs. 1
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 54
+
+Art. 10 Abs. 2
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 54
+
+Art. 11 Abs. 3
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 54
+
+Art. 12a
+
+03.07.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 54
+
+Art. 15 Abs. 2
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 54
+
+7
