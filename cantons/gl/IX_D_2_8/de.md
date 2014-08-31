@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "IX D/2/8"
-title: "Vollzugsverordnung zum bäuerlichen Bodenrecht und zur landwirtschaftlichen Pacht"
+title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über das bäuerlichen Bodenrecht und des Einführungsgesetzes zum Bundesgesetz über die landwirtschaftlichen Pacht"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/2/8/versions/1046/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/2/8/versions/1566/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7469"
 format: "lexwork"
 ---
 
 IX D/2/8
 
-Vollzugsverordnung zum bäuerlichen Bodenrecht und zur landwirtschaftlichen Pacht
+Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über das bäuerlichen Bodenrecht und des Einführungsgesetzes zum Bundesgesetz über die landwirtschaftlichen Pacht \*
 
-Vom 21.03.2006 (Stand 07.05.2006)
+Vom 21.03.2006 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -54,12 +54,14 @@ SBE IX/7 411
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 411 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.03.2006 | 07.05.2006 | Erstfassung | SBE IX/7 411 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 
 [^1]: GS I A/1/1
 [^2]: GS IX D/2/1
