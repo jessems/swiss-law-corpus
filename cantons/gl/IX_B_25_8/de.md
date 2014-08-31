@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "IX B/25/8"
-title: "Vollzugsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe"
+title: "Verordnung über den Vollzug des Bundesgesetzes über explosionsgefährliche Stoffe"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/25/8/versions/1387/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/25/8/versions/1579/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7424"
 format: "lexwork"
 ---
 
 IX B/25/8
 
-Vollzugsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe
+Verordnung über den Vollzug des Bundesgesetzes über explosionsgefährliche Stoffe \*
 
-Vom 21.03.2006 (Stand 01.01.2014)
+Vom 21.03.2006 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -52,9 +52,9 @@ verordnet:
 
 <sup>3</sup> Gesuche um Abgabe einer Zuverlässigkeitsbescheinigung für den Besuch von Sprengkursen und -prüfungen sind frühzeitig mittels amtlichen Formulars an die Kantonspolizei zu richten, bei der die Formulare bezogen werden können.
 
-###### Art. 5 Fachstelle für Brandschutz und Feuerwehr
+###### Art. 5 Glarnersach \*
 
-<sup>1</sup> Die Glarnersach ist nach Massgabe der Verordnung zum Gesetz über den Brandschutz und die Feuerwehr [^3] zuständig zur Bewilligung und Überwachung von Verkauf und Lagerung von pyrotechnischen Gegenständen zu Vergnügungszwecken im Sinne von Artikel 44 des Bundesgesetzes über explosionsgefährliche Stoffe. Sie informiert über die erteilten Bewilligungen die betroffenen Gemeinden. \*
+<sup>1</sup> Die Glarnersach ist zuständig zur Bewilligung und Überwachung von Verkauf und Lagerung von pyrotechnischen Gegenständen zu Vergnügungszwecken im Sinne von Artikel 44 des Sprengstoffgesetzes. Sie informiert über die erteilten Bewilligungen die betroffenen Gemeinden. \*
 
 ###### Art. 6 Inkrafttreten
 
@@ -68,14 +68,19 @@ SBE IX/7 403
 |---|---|---|---|---|
 | 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 403 |
 | 05.11.2013 | 01.01.2014 | Art. 5 Abs. 1 | geändert | SBE 2013 42 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 5 | Sachüberschrift geänd. | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 27 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.03.2006 | 07.05.2006 | Erstfassung | SBE IX/7 403 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
+| Art. 5 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 27 |
 | Art. 5 Abs. 1 | 05.11.2013 | 01.01.2014 | geändert | SBE 2013 42 |
+| Art. 5 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
 
 [^1]: GS I A/1/1
 [^2]: GS IX B/25/7
-[^3]: GS V C/1/3
