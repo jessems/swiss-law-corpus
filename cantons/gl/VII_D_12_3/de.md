@@ -1,18 +1,18 @@
 ---
 jurisdiction: "GL"
 number: "VII D/12/3"
-title: "Gebührentarif für den Strassenverkehr und die Schifffahrt"
+title: "Verordnung über die Gebühren im Strassenverkehr und in der Schifffahrt"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/36494/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/36496/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7272"
 format: "pdf"
 ---
 
 VII D/12/3
-Gebührentarif für den Strassenverkehr und die
-Schifffahrt
-Vom 8. Juli 2004 (Stand 1. Januar 2008)
+Verordnung über die Gebühren im Strassenverkehr und
+in der Schifffahrt *
+Vom 8. Juli 2004 (Stand 1. September 2014)
 
 (Erlassen vom Regierungsrat am 8. Juli 2004)
 
@@ -1166,7 +1166,7 @@ Art. 24
 
 Inkrafttreten
 
-Dieser Gebührentarif tritt am 1. Juli 2004 in Kraft.
+Diese Verordnung tritt am 1. Juli 2004 in Kraft. *
 
 12
 
@@ -1263,6 +1263,26 @@ totalrevidiert
 
 SBE X/6 432
 
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 24 Abs. 1
+
+geändert
+
+SBE 2014 27
+
 13
 
 VII D/12/3
@@ -1277,6 +1297,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Art. 6
 
@@ -1357,5 +1387,15 @@ Art. 21
 totalrevidiert
 
 SBE X/6 432
+
+Art. 24 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 14
