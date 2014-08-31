@@ -1,68 +1,307 @@
 ---
 jurisdiction: "GL"
 number: "VIII E/25/3"
-title: "Reglement über den Fonds zur ergänzenden Unterstützung von Familien"
+title: "Verordnung über den Fonds zur ergänzenden Unterstützung von Familien"
 lang: "de"
-version: "2009-10-13"
-source: "https://www.lexfind.ch/tolv/35841/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/35846/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7182"
 format: "pdf"
 ---
 
 VIII E/25/3
-Reglement über den Fonds zur ergänzenden
-Unterstützung von Familien
-Vom 13. Oktober 2009 (Stand 13. Oktober 2009)
+Verordnung über den Fonds zur ergänzenden
+Unterstützung von Familien *
+Vom 13. Oktober 2009 (Stand 1. September 2014)
 
-(Erlassen vom Regierungsrat am 13. Oktober 2009)
+Der Regierungsrat,
+gestützt auf Artikel 99 Absatz 1 Buchstabe b der Kantonsverfassung1), *
+verordnet:
 Art. 1
 
 Grundlage
 
-1
-
 Unter der Bezeichnung «Fonds zur ergänzenden Unterstützung von Familien» besteht ein Fonds, der auf ein Vermächtnis von Joachim Dürst, Niederurnen, zurückgeht.
 2
-In den Fonds fliessen Gelder aus Erbschaften, sofern Erblasser keine erbberechtigte Personen hinterlassen (Art. 103 EG ZGB).
+In den Fonds fliessen Gelder aufgrund des Erbrechts des Gemeinwesens
+gemäss Art. 103 EG ZGB. *
+1
+
 Art. 2
 
 Zweck
 
+Aus diesem Fonds können Beiträge für soziale Zwecke in Form von einmaligen Entlastungen von Familienbudgets gewährt werden, namentlich Ferienlager für Kinder, Urlaubs-, Erholungs- und Entlastungsaufenthalte. Weiter
+können Beiträge für Aktivitäten von Personengruppen, insbesondere Selbsthilfegruppen, gewährt werden. *
+2
+Der Wohnsitz im Kanton ist Voraussetzung. *
+3
+Der Fonds dient nicht der Entlastung der öffentlichen Sozialhilfe für Einzelpersonen, anderer Unterstützungssysteme oder als Entlastung der Jahresrechnung. *
 1
 
-Aus diesem Fonds können Beiträge für soziale Zwecke zur einmaligen Entlastung von Familienbudgets (z. B. Ferienlager für Kinder, Urlaubs-, Erholungs- und Entlastungsaufenthalte) und für Aktivitäten für oder mit Personengruppen (Selbsthilfegruppen) gewährt werden.
-2
-Beiträge werden nur Kantonseinwohnern gewährt.
-3
-Dieser Fonds dient nicht der Entlastung der öffentlichen Sozialhilfe für Einzelpersonen oder einzelne Unterstützungssysteme und als Entlastung der
-laufenden Staatsrechnung.
 Art. 3
 
 Zuständigkeit und Umfang
 
-1
-
-Das Kantonale Sozialamt entscheidet über Beitragsgesuche.
+Die Hauptabteilung Soziales entscheidet über Beitragsgesuche. *
 Es steht das ganze Kapital zur Verfügung.
 3
-Die Verwaltung der Fondsgelder obliegt der Staatskasse.
+Die Verwaltung obliegt der Staatskasse. *
+1
 2
 
 Art. 4
 
 Kontrolle
 
+Berichterstattung und Rechnungslegung erfolgen im Rahmen des Amtsberichts. *
 1
 
-Die Berichterstattung und Rechnungslegung erfolgt im Rahmen des Amtsberichts.
 Art. 5
 
 Inkrafttreten
 
+Diese Verordnung tritt sofort in Kraft. Sie ersetzt das Reglement vom 5. November 1991 über den Fonds zur Unterstützung armer Kinder. *
 1
 
-Dieses Reglement tritt sofort in Kraft. Es ersetzt das Reglement vom 5. November 1991 über den Fonds zur Unterstützung armer Kinder.
+1)
+
+GS I A/1/1
 
 SBE XI/4 272
 
 1
+
+VIII E/25/3
+
+Verordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Ingress
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 1 Abs. 2
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 2 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 2 Abs. 2
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 2 Abs. 3
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 3 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 3 Abs. 3
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 4 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 5 Abs. 1
+
+geändert
+
+SBE 2014 26
+
+2
+
+VIII E/25/3
+
+Verordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Ingress
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 1 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 2 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 2 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 2 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 3 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 3 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 4 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Art. 5 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+3
