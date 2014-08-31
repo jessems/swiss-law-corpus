@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "IV G/1/2"
 title: "Kantonale Natur- und Heimatschutzverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/37674/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/37675/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7444"
 format: "pdf"
 ---
 
 IV G/1/2
 Kantonale Natur- und Heimatschutzverordnung
-Vom 2. Oktober 1991 (Stand 1. Januar 2011)
+Vom 2. Oktober 1991 (Stand 1. September 2014)
 
 Der Landrat,
 gestützt auf die Artikel 3 Absatz 2, 8 Absatz 3, 15 Absatz 4 und 23 des Gesetzes vom 2. Mai 1971 über den Natur- und Heimatschutz 1) (Gesetz) sowie
@@ -89,7 +89,8 @@ Kantonale Natur- und Heimatschutzkommission
 
 1
 
-Die kantonale Natur- und Heimatschutzkommission (KNHK) dient den zuständigen kantonalen Behörden als beratendes Organ. Sie steht auch Gemeinden, Korporationen und Privaten beratend zur Verfügung.
+Die kantonale Natur- und Heimatschutzkommission (KNHK) dient den zuständigen kantonalen Behörden als beratendes Organ. Sie steht auch
+Gemeinden, Korporationen und Privaten beratend zur Verfügung.
 2
 Die zuständigen kantonalen Behörden holen bei wichtigen, den Natur- und
 Heimatschutz betreffenden Geschäften die Stellungnahme der KNHK ein.
@@ -176,7 +177,7 @@ bei Planungen jeder Art (Verkehrs-, Richt-, Nutzungs-, Quartier-, Meliorationspl
 b.
 bei der Erteilung von Baubewilligungen und Plangenehmigungen;
 c.
-bei Erstellung, Unterhalt und Renovation von kantonalen und kommunalen Gebäuden, Anlagen und Werken;
+bei Erstellung, Unterhalt und Renovation von kantonalen und kommu nalen Gebäuden, Anlagen und Werken;
 d.
 bei der Ausrichtung von Subventionen aller Art;
 e.
@@ -268,7 +269,7 @@ dem zuständigen Departement Anträge auf Unterschutzstellung unterbreiten. *
 Der Beschluss über die Unterschutzstellung eines Objektes hat den sachlichen und örtlichen Bereich des Schutzes zu umschreiben.
 4
 Die Unterschutzstellung eines einzelnen Objektes ist im Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung durch das zuständige Departement zur Anmerkung auf dem betroffenen Grundstück anzumelden, sofern
-sie nicht als Dienstbarkeit eingetragen wird. 1) *
+sie nicht als Dienstbarkeit eingetragen wird.1) *
 
 3.3. Geschützte Objekte
 Art. 15 *
@@ -414,7 +415,8 @@ Art. 25 *
 Ausgrabungen von bzw. Untersuchungen an geschichtlichen Stätten oder
 naturwissenschaftlich besonders bedeutsamen Objekten bedürfen der Bewilligung der zuständigen kantonalen Verwaltungsbehörde.
 2
-Funde von herrenlosen Naturkörpern oder von Altertümern, die von erheblichem wissenschaftlichem Wert sein könnten (Art. 724 ZGB), sind der zuständigen kantonalen Verwaltungsbehörde sofort anzuzeigen.
+Funde von herrenlosen Naturkörpern oder von Altertümern, die von wissenschaftlichem Wert sein könnten (Art. 724 ZGB), sind der zuständigen
+kantonalen Verwaltungsbehörde sofort anzuzeigen. *
 
 5. Beiträge und Abgeltungen
 5.1. Allgemeines
@@ -1156,6 +1158,16 @@ geändert
 
 SBE XI/7 490
 
+25.06.2014
+
+01.09.2014
+
+Art. 25 Abs. 2
+
+geändert
+
+SBE 2014 49
+
 15
 
 IV G/1/2
@@ -1401,6 +1413,16 @@ totalrevidiert
 
 SBE IX/6 289
 
+Art. 25 Abs. 2
+
+25.06.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 49
+
 Art. 26 Abs. 1
 
 23.01.2008
@@ -1531,16 +1553,6 @@ geändert
 
 SBE X/7 440
 
-Art. 32 Abs. 3
-
-15.02.2006
-
-07.05.2006
-
-aufgehoben
-
-SBE IX/6 289
-
 16
 
 IV G/1/2
@@ -1553,6 +1565,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 32 Abs. 3
+
+15.02.2006
+
+07.05.2006
+
+aufgehoben
+
+SBE IX/6 289
 
 Art. 33
 
