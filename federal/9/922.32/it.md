@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/298_298_298"
 title: "Ordinanza del 21 gennaio 1991 sulle riserve d'importanza internazionale e nazionale d'uccelli acquatici e migratori (ORUAM)"
 short: "ORUAM"
 lang: "it"
-version: "2010-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20100420/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20100420-it-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20140901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20140901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e nazionale d’uccelli acquatici e migratori
 922.32
 
 (ORUAM)
-del 21 gennaio 1991 (Stato 1° luglio 2009)
+del 21 gennaio 1991 (Stato 1° settembre 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 11 della legge federale del 20 giugno 19861 su la caccia e la protezione dei mammiferi e degli uccelli selvatici (Legge sulla caccia) e l’articolo 26
@@ -35,8 +35,7 @@ Art. 1
 Scopo
 
 Le riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori
-hanno per scopo la protezione e la conservazione degli uccelli migratori e degli
-uccelli acquatici che vivono tutto l’anno in Svizzera.
+hanno per scopo la protezione e la conservazione degli uccelli migratori e degli uccelli acquatici che vivono tutto l’anno in Svizzera.
 Art. 2
 
 Designazione
@@ -65,7 +64,7 @@ RS 451
 3
 RS 0.451.45
 4
-Nuovo testo giusta il n. I dell'O del 13 mag. 2009, in vigore dal 1° lug. 2009
+Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009
 (RU 2009 2525).
 
 1
@@ -143,9 +142,10 @@ www.bafu.admin.ch/jagd_wildtiere/00483/00789/index.html?lang=it
 RS 170.512
 Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009
 (RU 2009 2525).
-Nuovo testo giusta il n. II dell’O del 18 feb. 2004 (RU 2004 1265).
+Nuovo testo giusta il n. II dell’O del 18 feb. 2004, in vigore dal 1° mar. 2004
+(RU 2004 1265).
 
-Riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori
+Riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori. O
 
 d.
 
@@ -159,11 +159,13 @@ muniti di armi scariche;
 e.9 gli esercizi militari con munizioni di guerra o d’esercizio come pure il decollo e l’atterraggio di aeromobili militari per scopi d’istruzione e addestramento sono vietati. Sono fatte salve l’utilizzazione vincolata da contratto di
 speciali poligoni di tiro e impianti militari nonché le regolamentazioni derogatorie per gli aeromobili militari stabilite dalle Forze aeree d’intesa con
 l’Ufficio federale;
-f.10 il decollo e l’atterraggio di aeromobili civili di ogni tipo come pure la pratica
-dell’aeromodellismo sono vietati; sono fatti salvi l’esercizio degli aerodromi
-già esistenti e le disposizioni particolari di cui all’articolo 2 capoverso 2;
-g.11 la pratica del kitesurf o l’impiego di attrezzature analoghe come pure la pratica del modellismo navale sono vietati; sono fatte salve le disposizioni particolari di cui all’articolo 2 capoverso 2;
-h.12 i Cantoni possono autorizzare misure speciali di promozione e protezione del
+f.10 sono vietati il decollo e l’atterraggio di aeromobili civili con occupanti, fatte
+salve le disposizioni degli articoli 19 capoverso 3 lettera a nonché 28
+capoverso 1 dell’ordinanza del 14 maggio 201411 sugli atterraggi esterni;
+fbis.12 la pratica dell’aeromodellismo è vietata, fatto salvo l’articolo 2 capoverso
+2;
+g.13 la pratica del kitesurf o l’impiego di attrezzature analoghe come pure la pratica del modellismo navale sono vietati; sono fatte salve le disposizioni particolari di cui all’articolo 2 capoverso 2;
+h.14 i Cantoni possono autorizzare misure speciali di promozione e protezione del
 patrimonio ittico (misure di gestione alieutica), nella misura in cui ciò non
 comprometta l’obiettivo delle riserve d’uccelli acquatici e migratori.
 2 L’organizzazione di gare sportive o altre manifestazioni collettive è ammessa sol-
@@ -172,7 +174,7 @@ tanto se non compromette lo scopo della protezione. Gli organizzatori necessitan
 un’autorizzazione cantonale.
 3 Sono fatte salve le disposizioni per la protezione delle specie più severe o di altro
 
-tenore di cui all’articolo 2 capoverso 2.13
+tenore di cui all’articolo 2 capoverso 2.15
 Art. 6
 
 Protezione dei biotopi
@@ -182,26 +184,25 @@ Protezione dei biotopi
 affinché sia tenuto conto degli obiettivi della protezione delle riserve di uccelli
 acquatici e migratori. Se, nel caso concreto, vi sono altri interessi, la decisione è
 presa ponderando i diversi interessi in causa.
-1bis Se l’esecuzione compete ad autorità federali diverse dall’Ufficio federale, la
-collaborazione di quest’ultimo è retta dagli articoli 62a e 62b della legge federale del
-21 marzo 199714 sull’organizzazione del Governo e dell’Amministrazione.15
-
 9
 10
 11
 12
 13
 14
+15
 
 Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009
 (RU 2009 2525).
-Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2525).
+Nuovo testo giusta il n. 7 dell’all. all’O del 14 mag. 204 sugli atterraggi esterni, in vigore
+dal 1° set. 2014 (RU 2014 1339).
+RS 748.132.3
+Introdotta dal n. 7 dell’all. all’O del 14 mag. 204 sugli atterraggi esterni, in vigore dal
+1° set. 2014 (RU 2014 1339).
 Introdotta dal n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
 Introdotta dal n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
 Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009
 (RU 2009 2525).
-RS 172.010
 
 3
 
@@ -209,14 +210,17 @@ RS 172.010
 
 Caccia
 
+1bis Se l’esecuzione compete ad autorità federali diverse dall’Ufficio federale, la
+collaborazione di quest’ultimo è retta dagli articoli 62a e 62b della legge federale del
+21 marzo 199716 sull’organizzazione del Governo e dell’Amministrazione.17
 2 Le riserve di uccelli acquatici e migratori devono essere prese in considerazione
 
 durante l’elaborazione dei piani direttori e dei piani di utilizzazione.
 3 Sono fatte salve le disposizioni più severe o di altro tenore per la protezione dei
 
 biotopi di cui all’articolo 2 capoverso 2 della presente ordinanza o agli articoli 18 e
-seguenti della legge federale del 1° luglio 196616 sulla protezione della natura e del
-paesaggio.17
+seguenti della legge federale del 1° luglio 196618 sulla protezione della natura e del
+paesaggio.19
 Art. 7
 
 Segnaletica e informazione
@@ -249,19 +253,17 @@ Provvedimenti particolari
 dimenti particolari per la regolazione delle popolazioni animali appartenenti a specie
 cacciabili, qualora ciò sia necessario per la prevenzione di danni intollerabili e non
 comprometta la realizzazione degli scopi della protezione. Questi provvedimenti
-devono essere previamente autorizzati dall’Ufficio federale.18
-2 Il servizio cantonale competente provvede a coordinare siffatti provvedimenti con
-
-il servizio della protezione della natura e il servizio forestale.
-
-15
-
+devono essere previamente autorizzati dall’Ufficio federale.20
 16
 17
+
 18
+19
+20
 
 4
 
+RS 172.010
 Introdotto dal II 21 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e
 la semplificazione delle procedure d’approvazione dei piani (RU 2000 703). Nuovo testo
 giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
@@ -271,14 +273,17 @@ Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 200
 Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009
 (RU 2009 2525).
 
-Riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori
+Riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori. O
 
 922.32
 
+2 Il servizio cantonale competente provvede a coordinare siffatti provvedimenti con
+
+il servizio della protezione della natura e il servizio forestale.
 3 Per l’esecuzione di questi provvedimenti i Cantoni possono far capo, oltre che ai
+
 sorveglianti delle riserve, anche ai guardiani della selvaggina, ai guardiacaccia e ai
 cacciatori autorizzati.
-
 Art. 10
 
 Abbattimenti selettivi
@@ -343,16 +348,17 @@ g.
 
 organizzazione ed esecuzione della ricerca di animali feriti nella riserva;
 
-h.
-
-allacciamento di contatti, informazione e collaborazione con i rappresentanti
-dei Comuni, dell’agricoltura e della selvicoltura, della protezione della natura
-e del paesaggio, nonché della caccia;
 5
 
 922.32
 
 Caccia
+
+h.
+
+allacciamento di contatti, informazione e collaborazione con i rappresentanti
+dei Comuni, dell’agricoltura e della selvicoltura, della protezione della natura
+e del paesaggio, nonché della caccia;
 
 i.
 
@@ -384,7 +390,7 @@ Formazione
 1 I Cantoni si occupano della formazione di base dei sorveglianti delle riserve.
 2 L’Ufficio federale organizza corsi di perfezionamento sui problemi particolari relativi alle riserve degli uccelli acquatici e migratori.
 
-Sezione 5:19 Indennità
+Sezione 5:21 Indennità
 Art. 14
 
 Sorveglianza
@@ -393,6 +399,11 @@ Sorveglianza
 
 acquatici e migratori è negoziato tra l’Ufficio federale e il Cantone interessato. È
 stabilito in base:
+
+21
+
+6
+
 a.
 
 all’importanza internazionale o nazionale delle riserve;
@@ -413,11 +424,15 @@ d.
 ai piani di utilizzazione allestiti con la partecipazione dell’Ufficio federale e
 volti a prevenire disturbi rilevanti.
 
+Nuovo testo giusta il n. I 23 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
+
+Riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori. O
+
+922.32
+
 2 Il sussidio di base annuo è fissato come segue:
-
-19
-
-6
 
 a.
 
@@ -427,15 +442,7 @@ b.
 
 per tutte le riserve d’importanza nazionale: 14 000 franchi.
 
-Nuovo testo giusta il n. I 23 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-
-Riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori
-
 Art. 15
-
-922.32
 
 Danni arrecati dalla selvaggina
 
@@ -483,13 +490,12 @@ dell’accordo programmatico.
 
 il pagamento del sussidio, la rendicontazione e il controllo, nonché per
 l’adempimento parziale dell’obbligo di rendicontazione e di fornitura delle prestazioni si applicano per analogia gli articoli 10–11 dell’ordinanza del 16 gennaio
-199120 sulla protezione della natura e del paesaggio.
+199122 sulla protezione della natura e del paesaggio.
 
 Sezione 6: Entrata in vigore
 Art. 17
 La presente ordinanza entra in vigore il 1° febbraio 1991.
-
-20
+22
 
 RS 451.1
 
@@ -499,7 +505,7 @@ RS 451.1
 
 Caccia
 
-Allegato 121
+Allegato 123
 (art. 2 cpv. 1)
 
 Riserve d’importanza internazionale
@@ -665,7 +671,7 @@ VD, GE
 114
 115
 116
-21
+23
 
 8
 
@@ -674,7 +680,7 @@ VD, GE
 Nuovo testo giusta il n. II cpv. 1 dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009
 (RU 2009 2525).
 
-Riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori
+Riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori. O
 
 922.32
 
@@ -744,9 +750,9 @@ SG
 
 Caccia
 
-Allegato 222
+Allegato 224
 
-22
+24
 
 10
 
