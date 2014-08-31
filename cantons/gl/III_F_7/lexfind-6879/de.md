@@ -1,18 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "III F/7"
-title: "Vollzugsverordnung zum Strafprozess, zum Straf- und Massnahmenvollzug und zur Opferhilfe"
+title: "Verordnung über den Vollzug in den Bereichen Strafprozess, Straf- und Massnahmenvollzug und Opferhilfe"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/33863/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/33864/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6879"
 format: "pdf"
 ---
 
 III F/7
-Vollzugsverordnung zum Strafprozess, zum Straf- und
-Massnahmenvollzug und zur Opferhilfe
-Vom 21. März 2006 (Stand 1. Januar 2011)
+Verordnung über den Vollzug in den Bereichen
+Strafprozess, Straf- und Massnahmenvollzug und
+Opferhilfe *
+Vom 21. März 2006 (Stand 1. September 2014)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1), das Einführungsgesetz vom 2. Mai 1965 zum Schweizerischen Strafgesetzbuch (EG
@@ -100,13 +101,14 @@ Fachstelle Justizvollzug
 Die Fachstelle Justizvollzug ist für den Vollzug der rechtskräftigen Entscheide und Beschlüsse im Erwachsenenstrafrecht besorgt, soweit nicht
 eine andere Verwaltungsstelle zuständig ist. *
 2
-Sie ist insbesondere zuständig für Anordnungen und Verfügungen im
-Zusammenhang mit der ambulanten Behandlung nach den Artikeln 63–63b
+Sie ist insbesondere zuständig für Anordnungen und Verfügungen im Zusammenhang mit der ambulanten Behandlung nach den Artikeln 63–63b
 StGB, soweit sie nicht dem Gericht vorbehalten sind. Sie kann für einzelne
-Aufgaben sowie für die fachliche Beratung und Begleitung sowie die Kontrolle den kantonalen Sozialdienst beiziehen und diesem Vollzugsaufträge
-erteilen.
+Aufgaben sowie für die fachliche Beratung und Begleitung sowie die
+Kontrolle den kantonalen Sozialdienst beiziehen und diesem Vollzugsaufträge erteilen.
 3
-Sie übt die Aufsicht über die Haftlokalitäten aus und erteilt dem Gefängnispersonal die nötigen Weisungen (Art. 18 Abs. 2 EG StGB).
+Sie leitet das Kantonsgefängnis Glarus, übt die Aufsicht über das Personal
+sowie die Haftlokalitäten aus und erteilt den Gefangenenbetreuern die nötigen Anweisungen. Sie kann generelle Weisungen über den Gefängnisbetrieb
+erlassen. *
 4
 Sie bereitet die Entscheide der Abteilung Verwaltungspolizei gemäss Artikel 3 vor. Namentlich holt sie zu diesem Zweck die notwendigen Stellungnahmen ein und gewährt das rechtliche Gehör.
 Art. 4a *
@@ -137,11 +139,12 @@ Departement Volkswirtschaft und Inneres
 Das Departement Volkswirtschaft und Inneres ist das zuständige Departement im Sinne der Kantonalen Opferhilfeverordnung.
 Art. 6
 
-Hauptabteilung Soziales
+Opferberatung *
 
 1
 
-Die Hauptabteilung Soziales ist die zuständige kantonale Verwaltungsbehörde im Sinne der Kantonalen Opferhilfeverordnung.
+Die Sozialen Dienste sind die zuständige kantonale Verwaltungsbehörde im
+Sinne der Kantonalen Opferhilfeverordnung. *
 Art. 7 *
 
 Soziale Dienste des Kantons Glarus *
@@ -199,9 +202,11 @@ Der Vollzug von kurzen unbedingten Freiheitsstrafen (Art. 41 StGB) bis zu
 sechs Monaten, von Ersatzfreiheitsstrafen (Art. 36 StGB), von Umwandlungsstrafen (Art. 39 StGB), des Arbeitsexternats (Art. 77a Abs. 1 und 2
 StGB), der Halbgefangenschaft (Art. 77b StGB) und des tageweisen Vollzugs
 (Art. 79 Abs. 2 StGB) erfolgt in der Regel im Kantonsgefängnis Glarus, soweit sich dieses dafür eignet. *
+2a
+Der Vollzug kann auch in geeigneten, anerkannten privaten Einrichtungen
+vollzogen werden, namentlich in Bezug auf das Wohn- und Arbeitsexternat. *
 3
-Die Vollzugseinrichtung erstellt den Vollzugsplan namentlich unter Berücksichtigung der allfälligen Vollzugsplanung und des Vollzugsauftrags der
-Fachstelle Justizvollzug. *
+…… *
 Art. 10 *
 
 Strafunterbrechung, Verlegung
@@ -226,14 +231,15 @@ Ausgang, Urlaub
 Die Fachstelle Justizvollzug gewährt im Rahmen von Artikel 84 Absatz 6,
 Artikel 75a StGB und der entsprechenden Richtlinien der Ostschweizerischen Strafvollzugskommission Ausgang sowie Sach-, Beziehungs- und
 Sonderurlaub. Die Ablehnung eines Gesuchs wird der eingewiesenen Person kurz begründet.
-2
-Die Fachstelle Justizvollzug kann sich die Befugnis zur Bewilligung von
-Ausgang und Urlaub bei Einweisungen in ausserkantonale Vollzugseinrichtungen vorbehalten. *
+
 4
 
 III F/7
-3
+2
 
+Die Fachstelle Justizvollzug kann sich die Befugnis zur Bewilligung von
+Ausgang und Urlaub bei Einweisungen in ausserkantonale Vollzugseinrichtungen vorbehalten. *
+3
 Bei Personen, die ihre Strafe oder Massnahme vorzeitig angetreten haben,
 kann Ausgang oder Urlaub nur bewilligt werden, wenn die zuständige Strafverfolgungsbehörde zustimmt bzw. keinen Einspruch erhebt.
 Art. 12 *
@@ -242,10 +248,11 @@ Arbeitsentgelt
 
 1
 
-Die eingewiesene Person erhält für ihre Arbeit im offenen und geschlossenen Vollzug einer Freiheitsstrafe ein von den Anforderungen des Arbeitsplatzes und ihrer Leistung abhängiges Entgelt. Es soll ihr ermöglichen, ihre persönlichen Auslagen während des Vollzugs zu decken, ihren sozialen Verpflichtungen nachzukommen, Wiedergutmachungsleistungen zu erbringen
-und sich ein Startkapital für die Zeit nach der Entlassung zu ersparen.
+Die eingewiesene Person erhält für ihre Arbeit im Gefängnis ein von den
+Anforderungen des Arbeitsplatzes und ihrer Leistung abhängiges Entgelt. *
 2
-Für die Ansätze, Bemessung, Verwendung und Auszahlung des Arbeitsentgelts gelten die Richtlinien der Ostschweizerischen Strafvollzugskommission über das Arbeitsentgelt in Strafvollzugsanstalten.
+Für die Ansätze, Bemessung, Verwendung und Auszahlung des Arbeitsentgelts gelten die Richtlinien der Ostschweizerischen Strafvollzugskommission
+über das Arbeitsentgelt in Strafvollzugsanstalten.
 3
 Bei verurteilten Personen, die der Vollzugseinrichtung nur während eines
 Teils der Arbeitszeit zur Verfügung stehen, wird das Arbeitsentgelt angemessen reduziert.
@@ -282,13 +289,14 @@ III F/7
 
 Die Fachstelle Justizvollzug bestimmt den Zeitraum, innert welchem die
 verurteilte Person die gemeinnützige Arbeit zu leisten hat. Pro Woche sind in
-der Regel mindestens acht Stunden gemeinnützige Arbeit zu leisten. Die gemeinnützige Arbeit ist innerhalb einer Frist von längstens zwei Jahren bzw.
-bei Übertretungen innert einem Jahr zu leisten. Die gemeinnützige Arbeit
-kann neben der normalen Arbeitszeit geleistet werden, z. B. am Wochenen de, am Abend oder während der Ferien, wobei die gesetzlich bestimmte
-Höchstarbeitszeit auch überschritten werden darf.
+der Regel mindestens acht Stunden gemeinnützige Arbeit zu leisten. Die
+gemeinnützige Arbeit ist innerhalb einer Frist von längstens zwei Jahren
+bzw. bei Übertretungen innert einem Jahr zu leisten. Die gemeinnützige
+Arbeit kann neben der normalen Arbeitszeit geleistet werden, z. B. am Wochenende, am Abend oder während der Ferien, wobei die gesetzlich bestimmte Höchstarbeitszeit auch überschritten werden darf.
 3
 Die verurteilte Person hat die persönlichen Aufwendungen zur Erbringung
-der gemeinnützigen Arbeit selbst zu tragen, namentlich die Kosten für Arbeitsweg und Verpflegung.
+der gemeinnützigen Arbeit selbst zu tragen, namentlich die Kosten für
+Arbeitsweg und Verpflegung.
 4
 Die Fachstelle Justizvollzug weist die verurteilte Person auf das soziale
 Betreuungsangebot des Bewährungsdienstes hin.
@@ -302,10 +310,9 @@ Die Fachstelle Justizvollzug fordert die verurteilte Person auf, sich innert
 Frist mit einer geeigneten Institution über die Modalitäten der Ableistung der
 gemeinnützigen Arbeit zu einigen. Die Fachstelle stellt der verurteilten Person eine Liste mit geeigneten Institutionen zur Verfügung. *
 2
-Sobald sich die Parteien über die Modalitäten geeinigt haben, wird das
-Verhältnis zwischen verurteilter Person und Arbeit gebender Institution in
-der Regel mittels einer Vereinbarung bestimmt. Die Fachstelle bewilligt gestützt darauf den Einsatz. Können sich die Parteien nicht einigen, erlässt die
-Fachstelle Justizvollzug eine Verfügung. *
+Die Fachstelle Justizvollzug erlässt eine Verfügung über die Ableistung der
+gemeinnützigen Arbeit, nötigenfalls auch ohne vorgängige Einigung der Vertragspartner, wenn die Arbeit gebende Institution mit der Beschäftigung der
+verurteilten Person einverstanden ist. *
 3
 Die Fachstelle Justizvollzug kann den Einsatz unter Auflagen und Bedingungen sowie im Einzelfall ausnahmsweise zugunsten einer hilfsbedürftigen
 Person bewilligen, sofern die Kontrolle der Tätigkeit gewährleistet ist.
@@ -315,9 +322,12 @@ Versicherung
 
 1
 
-Der Kanton versichert die Verurteilten gegen Unfall bei und Haftpflicht aus
+Der Kanton versichert die Verurteilten gegen Unfall und Haftpflicht aus
 gemeinnütziger Arbeit, soweit diese Risiken nicht durch die arbeitgebende
-Institution getragen oder versichert werden.
+Institution getragen oder versichert werden. *
+2
+Der Kanton versichert die Verurteilten gegen Unfall und Haftpflicht aus
+gemeinnütziger Arbeit, soweit diese Risiken nicht durch die verurteilte Person oder die Arbeit gebende Einrichtung getragen oder versichert werden. *
 Art. 17 *
 1
 
@@ -331,15 +341,15 @@ b.
 den Einsatzplan mit der Institution trotz Mahnung nicht einhält;
 c.
 die gemeinnützige Arbeit trotz Mahnung nicht entsprechend den Abmachungen, Anweisungen, Bedingungen und Auflagen leistet.
-2
-Die Fachstelle Justizvollzug beantragt dem Richter diesfalls umgehend die
-Umwandlung in Geld- oder Freiheitsstrafe bzw. die Vollstreckung der Busse.
 
 6
 
 III F/7
-3
+2
 
+Die Fachstelle Justizvollzug beantragt dem Richter diesfalls umgehend die
+Umwandlung in Geld- oder Freiheitsstrafe bzw. die Vollstreckung der Busse.
+3
 In Fällen leichten Verschuldens der verurteilten Person kann an die Stelle
 des Abbruchs zunächst die förmliche Verwarnung durch die Fachstelle treten.
 
@@ -379,17 +389,18 @@ Die verurteilte Person hat grundsätzlich innert 20 Tagen nach Rechtskraft
 des Urteils bei der Fachstelle Justizvollzug ein Gesuch um Bewilligung der
 Halbgefangenschaft zu stellen; bei Vorliegen wichtiger Gründe tritt die Fachstelle auch auf später eingereichte Gesuche ein. Die verurteilte Person hat
 mit dem Gesuch eine Bestätigung des Arbeitgebers, einen Ausweis für eine
-selbstständige Erwerbstätigkeit oder eine Ausbildungsbescheinigung jeweils mit Angabe von Arbeitsort oder Ausbildungsstätte und mit Arbeitsbzw. Unterrichtszeiten einzureichen.
-2
-Die Fachstelle Justizvollzug entscheidet über das Gesuch. Die Bewilligung
-bzw. die Vollzugsvereinbarung kann mit Auflagen oder Bedingungen versehen werden. Die Fachstelle Justizvollzug kann diese Vollzugsform auch von
-Amtes wegen anordnen.
+selbstständige Erwerbstätigkeit oder eine Ausbildungsbescheinigung jeweils
+mit Angabe von Arbeitsort oder Ausbildungsstätte und mit Arbeits- bzw. Unterrichtszeiten einzureichen.
 
 7
 
 III F/7
-3
+2
 
+Die Fachstelle Justizvollzug entscheidet über das Gesuch. Die Bewilligung
+bzw. die Vollzugsvereinbarung kann mit Auflagen oder Bedingungen versehen werden. Die Fachstelle Justizvollzug kann diese Vollzugsform auch von
+Amtes wegen anordnen.
+3
 Die Fachstelle Justizvollzug legt den Termin des Strafantritts fest und bestimmt unter Berücksichtigung des Wohn- und Arbeits- oder Ausbildungsortes den Vollzugsort.
 Art. 20 *
 
@@ -423,17 +434,11 @@ Urlaube, Besuche
 
 Besuche sind während der Halbgefangenschaft grundsätzlich nicht gestattet.
 2
-Urlaube während der Halbgefangenschaft werden nur ausnahmsweise
-gewährt, insbesondere wenn
-a.
-nicht aufschiebbare berufliche Angelegenheiten das Verlassen des Gefängnisses ausserhalb der ordentlichen Arbeitszeit erfordern,
-b.
-Besuche bei schwer erkrankten, nahen Angehörigen nur ausserhalb
-der ordentlichen Arbeitszeit möglich sind oder
-c.
-eine Taufe, Konfirmation, Firmung, Hochzeitsfeier, Beerdigung in der
-engeren Familie oder ein Anlass von vergleichbarer Wichtigkeit in die
-Strafzeit fällt.
+Die Bewilligung von Urlauben während der Halbgefangenschaft richtet sich
+nach den Richtlinien der Ostschweizer Strafvollzugskommission. *
+a. * ……
+b. * ……
+c. * ……
 Art. 22 *
 1
 
@@ -520,7 +525,8 @@ Bewilligungszuständigkeiten
 
 1
 
-Die Fachstelle Justizvollzug entscheidet über die Bewilligung und den Abbruch des Arbeitsexternats und des Wohnexternats und bestimmt den Vollzugsort. Sie kann diese Kompetenz an die Vollzugseinrichtung delegieren.
+Die Fachstelle Justizvollzug entscheidet über die Bewilligung und den Abbruch des Arbeitsexternats und des Wohnexternats und bestimmt den
+Vollzugsort. Sie kann diese Kompetenz an die Vollzugseinrichtung delegieren.
 2
 Die Vollzugseinrichtung entscheidet über den Einsatz der eingewiesenen
 Person bei einem privaten oder öffentlichen Arbeitgeber. Die Fachstelle Justizvollzug kann sich diese Kompetenz vorbehalten.
@@ -547,7 +553,9 @@ Disziplinarwesen beim Arbeits- oder Wohnexternat
 1
 
 Die Vollzugseinrichtung meldet der Fachstelle Justizvollzug unverzüglich
-Unregelmässigkeiten, insbesondere wenn die eingewiesene Person der Arbeit unberechtigterweise fernbleibt oder gegen den Vollzugsplan, die Hausordnung oder besondere Anordnungen und Weisungen schwerwiegend
+Unregelmässigkeiten, insbesondere wenn die eingewiesene Person der
+Arbeit unberechtigterweise fernbleibt oder gegen den Vollzugsplan, die
+Hausordnung oder besondere Anordnungen und Weisungen schwerwiegend
 oder wiederholt verstösst. Die Fachstelle Justizvollzug entscheidet über die
 Rückversetzung in den Normalvollzug.
 
@@ -1131,6 +1139,146 @@ geändert
 
 SBE XI/8 519
 
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 4 Abs. 3
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 6
+
+Sachüberschrift geänd.
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 6 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 9 Abs. 2a
+
+eingefügt
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 9 Abs. 3
+
+aufgehoben
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 12 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 15 Abs. 2
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 16 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 16 Abs. 2
+
+eingefügt
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 21 Abs. 2
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 21 Abs. 2, a.
+
+aufgehoben
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 21 Abs. 2, b.
+
+aufgehoben
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 21 Abs. 2, c.
+
+aufgehoben
+
+SBE 2014 27
+
 13
 
 III F/7
@@ -1145,6 +1293,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Ingress
 
@@ -1256,6 +1414,16 @@ geändert
 
 SBE XI/8 519
 
+Art. 4 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Art. 4a
 
 06.02.2007
@@ -1285,6 +1453,26 @@ Art. 4b
 totalrevidiert
 
 SBE XI/8 519
+
+Art. 6
+
+22.04.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 27
+
+Art. 6 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Art. 7
 
@@ -1366,6 +1554,16 @@ geändert
 
 SBE XI/8 519
 
+Art. 9 Abs. 2a
+
+22.04.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 27
+
 Art. 9 Abs. 3
 
 30.11.2010
@@ -1375,6 +1573,16 @@ Art. 9 Abs. 3
 geändert
 
 SBE XI/8 519
+
+Art. 9 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 27
 
 Art. 10
 
@@ -1416,6 +1624,16 @@ eingefügt
 
 SBE X/4 175
 
+Art. 12 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Art. 13
 
 06.02.2007
@@ -1445,6 +1663,19 @@ Titel 2.2.
 eingefügt
 
 SBE X/4 175
+
+14
+
+III F/7
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 14
 
@@ -1486,6 +1717,16 @@ geändert
 
 SBE XI/8 519
 
+Art. 15 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Art. 16
 
 06.02.2007
@@ -1495,6 +1736,26 @@ Art. 16
 eingefügt
 
 SBE X/4 175
+
+Art. 16 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 16 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 27
 
 Art. 17
 
@@ -1515,19 +1776,6 @@ Titel 2.3.
 eingefügt
 
 SBE X/4 175
-
-14
-
-III F/7
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 18
 
@@ -1568,6 +1816,46 @@ Art. 21
 eingefügt
 
 SBE X/4 175
+
+Art. 21 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 21 Abs. 2, a.
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 27
+
+Art. 21 Abs. 2, b.
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 27
+
+Art. 21 Abs. 2, c.
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 27
 
 Art. 22
 
