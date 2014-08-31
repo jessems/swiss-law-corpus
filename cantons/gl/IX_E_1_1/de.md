@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX E/1/1"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2011-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20E/1/1/versions/1348/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20E/1/1/versions/1623/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6842"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IX E/1/1
 
 Einführungsgesetz zum Bundesgesetz über den Wald
 
-Vom 07.05.1995 (Stand 01.07.2011)
+Vom 07.05.1995 (Stand 01.09.2014)
 
 Die Landsgemeinde,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### Art. 1 \* Zweck
 
-<sup>1</sup> Dieses Gesetz regelt den Vollzug des Bundesgesetzes vom 4. Oktober 1991 über den Wald (WaG), der eidgenössischen Verordnung vom 30. November 1992 über den Wald (WaV) und der eidgenössischen Verordnung vom 28. Februar 2001 über Pflanzenschutz im Zusammenhang mit dem grenzüberschreitenden Warenverkehr.
+<sup>1</sup> Dieses Gesetz ergänzt die Waldgesetzgebung des Bundes und regelt deren Vollzug. \*
 
 ###### Art. 2 \* Vollzugsorgane
 
@@ -65,23 +65,23 @@ beschliesst:
 
 ###### Art. 7 Waldfeststellung (Art. 10 WaG)
 
-<sup>1</sup> Wer ein schutzwürdiges Interesse nachweist, kann von der zuständigen kantonalen Verwaltungsbehörde feststellen lassen, ob eine Fläche Wald ist. \*
+<sup>1</sup> … \*
 
 <sup>2</sup> Besteht an der Waldfeststellung ein öffentliches Interesse, ist sie von Amtes wegen vorzunehmen.
 
 <sup>3</sup> Die zuständige kantonale Verwaltungsbehörde erlässt eine Waldfeststellungsverfügung. Sie wird während 30 Tagen öffentlich aufgelegt und die Auflage im Amtsblatt ausgeschrieben. \*
 
-<sup>4</sup> Wer ein schutzwürdiges Interesse nachweist, kann innerhalb der Auflagefrist bei der zuständigen kantonalen Verwaltungsbehörde Einsprache erheben, welche darüber entscheidet. Das Beschwerdeverfahren gemäss Artikel 39 bleibt vorbehalten. \*
+<sup>4</sup> Wer ein schutzwürdiges Interesse nachweist, kann innerhalb der Auflagefrist bei der zuständigen kantonalen Verwaltungsbehörde Einsprache erheben, welche darüber entscheidet. \*
 
 ## 2.2. Wald und Raumplanung
 
 ###### Art. 8 \* Bauten und Anlagen im Wald (Art. 11 WaG)
 
-<sup>1</sup> Für die Erteilung der Baubewilligung für Bauten und Anlagen im Wald ist die Zustimmung des zuständigen Departements im Rahmen des Baubewilligungsverfahrens bzw. des Leitverfahrens gemäss der Raumentwicklungs- und Baugesetzgebung erforderlich.
+<sup>1</sup> Für die Erteilung der Baubewilligung für Bauten und Anlagen im Wald ist die Bewilligung der zuständigen Verwaltungsbehörde erforderlich. \*
 
 ###### Art. 9 Wald und Bauzone (Art. 13 WaG)
 
-<sup>1</sup> Bei der Revision von Nutzungsplänen gemäss kantonalem Raumplanungs- und Baugesetz[^1] ist ein Waldfeststellungsverfahren durchzuführen, wo Bauzonen an den Wald grenzen oder in Zukunft daran grenzen sollen.
+<sup>1</sup> Bei der Revision von Nutzungsplänen gemäss kantonalem Raumentwicklungs- und Baugesetz[^1] ist ein Waldfeststellungsverfahren durchzuführen, wo Bauzonen an den Wald grenzen oder in Zukunft daran grenzen sollen. \*
 
 <sup>2</sup> Die festgestellten Waldgrenzen sind planerisch festzuhalten und zusammen mit dem Nutzungsplan in der Gemeinde während 30 Tagen öffentlich aufzulegen.
 
@@ -199,6 +199,10 @@ beschliesst:
 <sup>2</sup> Die Gewinnung von forstlichem Vermehrungsgut wie Saatgut, Wildlinge, Stecklinge und dergleichen zu gewerblichen Zwecken bedarf des Einverständnisses der Waldeigentümer und der Bewilligung der zuständigen kantonalen Verwaltungsbehörde.
 
 <sup>3</sup> Die zuständige kantonale Verwaltungsbehörde kontrolliert die gewerbliche Gewinnung von Saatgut und Pflanzenteilen und stellt Herkunftszeugnisse aus.
+
+###### Art. 23a \* Veräusserung und Teilung von Wald
+
+<sup>1</sup> Die Veräusserung von Wald im Eigentum von Gemeinden und Korporationen und die Teilung von Wald bedürfen der Bewilligung der zuständigen kantonalen Verwaltungsbehörde.
 
 ## 4.2. Verhütung und Behebung von Waldschäden
 
@@ -326,7 +330,7 @@ beschliesst:
 
 ###### Art. 37 Strafbestimmung (Art. 43 WaG)
 
-<sup>1</sup> Mit Haft oder Busse wird bestraft, wer vorsätzlich:
+<sup>1</sup> Mit Busse bis zu 20'000 Franken wird bestraft, wer vorsätzlich: \*
 
 - a. ohne die erforderliche Grundausbildung im Wald gewerbsmässig Holzernte- und Motorsägearbeiten ausführt oder ausführen lässt (Art. 27);
 - b. unrechtmässig im Wald Feuer entfacht (Art. 26);
@@ -357,7 +361,7 @@ beschliesst:
 - a. dem Kantonsoberförster oder der Kantonsoberförsterin;
 - b. Kreisforstingenieuren oder Kreisforstingenieurinnen.
 
-<sup>2</sup> Der Regierungsrat ordnet das Waldgebiet geographisch zusammenhängenden Forstkreisen zu. Dem Kantonsoberförster oder der Kantonsoberförsterin kann ebenfalls ein Forstkreis zugeteilt werden.
+<sup>2</sup> Der Regierungsrat ordnet das Waldgebiet geographisch zusammenhängenden Forstkreisen zu; er kann auch für das gesamte Waldgebiet einen einzigen Forstkreis vorsehen. \*
 
 <sup>3</sup> Der Regierungsrat unterteilt im Einvernehmen mit den Gemeinden die Forstkreise in Forstreviere nach Massgabe der Waldfläche, der Eigentumsstruktur und der forstlichen Verhältnisse. \*
 
@@ -455,6 +459,14 @@ SBE VI/1 84
 | 02.05.2010 | 01.07.2011 | Art. 16 Abs. 3 | geändert | SBE XI/5 383 |
 | 02.05.2010 | 01.07.2011 | Art. 38a | eingefügt | SBE XI/5 383 |
 | 02.05.2010 | 01.07.2011 | Art. 39 Abs. 2 | eingefügt | SBE XI/5 383 |
+| 04.05.2014 | 01.09.2014 | Art. 1 Abs. 1 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 7 Abs. 1 | aufgehoben | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 7 Abs. 4 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 8 Abs. 1 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 23a | eingefügt | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 37 Abs. 1 | geändert | SBE 2014 39 |
+| 04.05.2014 | 01.09.2014 | Art. 40 Abs. 2 | geändert | SBE 2014 39 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -462,16 +474,21 @@ SBE VI/1 84
 |---|---|---|---|---|
 | Erlass | 07.05.1995 | 01.07.1995 | Erstfassung | SBE VI/1 84 |
 | Art. 1 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 85 |
+| Art. 1 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
 | Art. 2 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 85 |
 | Art. 4 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 85 |
 | Art. 4 | 02.05.2010 | 01.07.2011 | totalrevidiert | SBE XI/5 383 |
 | Art. 6 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 85 |
 | Art. 7 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 85 |
+| Art. 7 Abs. 1 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 39 |
 | Art. 7 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 85 |
 | Art. 7 Abs. 3 | 02.05.2010 | 01.07.2011 | geändert | SBE XI/5 383 |
 | Art. 7 Abs. 4 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 85 |
+| Art. 7 Abs. 4 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
 | Art. 8 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 85 |
 | Art. 8 | 02.05.2010 | 01.07.2011 | totalrevidiert | SBE XI/5 383 |
+| Art. 8 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
+| Art. 9 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
 | Art. 10 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 85 |
 | Art. 11 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 85 |
 | Art. 11 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 85 |
@@ -491,6 +508,7 @@ SBE VI/1 84
 | Art. 21 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 85 |
 | Art. 22 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 85 |
 | Art. 23 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 85 |
+| Art. 23a | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 39 |
 | Art. 24 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 85 |
 | Art. 25 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 85 |
 | Art. 26 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 85 |
@@ -508,11 +526,13 @@ SBE VI/1 84
 | Art. 33 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 85 |
 | Art. 33 Abs. 2 | 03.05.2009 | 01.01.2011 | geändert | SBE XI/3 209 |
 | Art. 36 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 85 |
+| Art. 37 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
 | Art. 38a | 02.05.2010 | 01.07.2011 | eingefügt | SBE XI/5 383 |
 | Art. 39 Abs. 2 | 02.05.2010 | 01.07.2011 | eingefügt | SBE XI/5 383 |
 | Titel 7. | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 85 |
 | Art. 40 Abs. 1 | 01.05.2005 | 01.05.2005 | geändert | SBE IX/4 213 |
 | Art. 40 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 85 |
+| Art. 40 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
 | Art. 40 Abs. 3 | 04.05.2008 | 01.01.2011 | geändert | SBE X/7 510 |
 | Art. 40 Abs. 4 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 85 |
 | Art. 40 Abs. 4 | 04.05.2008 | 01.01.2011 | geändert | SBE X/7 510 |
@@ -520,7 +540,7 @@ SBE VI/1 84
 | Art. 41 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 85 |
 | Art. 42 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 85 |
 
-[^1]: GS VII B/1/1; nun Raumentwicklungs- und Baugesetz
+[^1]: GS VII B/1/1
 [^2]: GS III B/1/1
 [^3]: GS III G/1
 [^4]: Genehm. Eidg. Departement des Innern, 4. Juli 1995
