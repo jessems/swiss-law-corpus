@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "VIII C/32/1"
-title: "Vollzugsverordnung zum Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen"
+title: "Verordnung über den Vollzug des Bundesgesetzes über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20C/32/1/versions/1132/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20C/32/1/versions/1548/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7070"
 format: "lexwork"
 ---
 
 VIII C/32/1
 
-Vollzugsverordnung zum Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen \*
+Verordnung über den Vollzug des Bundesgesetzes über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen \*
 
-Vom 16.12.2003 (Stand 07.05.2006)
+Vom 16.12.2003 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -58,6 +58,7 @@ SBE IX/1 42
 | 21.03.2006 | 07.05.2006 | Art. 1 | totalrevidiert | SBE IX/7 395 |
 | 21.03.2006 | 07.05.2006 | Art. 2 Abs. 2 | geändert | SBE IX/7 395 |
 | 21.03.2006 | 07.05.2006 | Art. 4 | totalrevidiert | SBE IX/7 395 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -65,6 +66,7 @@ SBE IX/1 42
 |---|---|---|---|---|
 | Erlass | 16.12.2003 | 01.06.2004 | Erstfassung | SBE IX/1 42 |
 | Erlasstitel | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 395 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 1 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 395 |
 | Art. 2 Abs. 2 | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 395 |
 | Art. 4 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 395 |
