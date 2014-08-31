@@ -1,25 +1,25 @@
 ---
 jurisdiction: "GL"
 number: "VIII C/32/2"
-title: "Vollzugsverordnung zur Bundesgesetzgebung über die Begrenzung der Zahl der Ausländer"
+title: "Verordnung über den Vollzug der Bundesgesetzgebung über die Begrenzung der Zahl der Ausländer"
 lang: "de"
-version: "1990-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20C/32/2/versions/781/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20C/32/2/versions/1546/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7187"
 format: "lexwork"
 ---
 
 VIII C/32/2
 
-Vollzugsverordnung zur Bundesgesetzgebung über die Begrenzung der Zahl der Ausländer
+Verordnung über den Vollzug der Bundesgesetzgebung über die Begrenzung der Zahl der Ausländer \*
 
-Vom 26.06.1990 (Stand 01.07.1990)
+Vom 26.06.1990 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
 gestützt auf die Verordnung des Bundesrates vom 6. Oktober 1986 über die Begrenzung der Zahl der Ausländer (BVO),
 
-beschliesst:
+verordnet:
 
 # 1. Allgemeine Bestimmungen
 
@@ -143,11 +143,11 @@ beschliesst:
 
 ###### Art. 16 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Vollzugsverordnung werden die Richtlinien vom 14. Juni 1971 für die Begutachtung der Gesuche um Erteilung von Bewilligungen für ausländische Jahresaufenthalter gemäss Bundesratsbeschluss vom 21. April 1971 über die Begrenzung der Zahl der erwerbstätigen Ausländer aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden die Richtlinien vom 14. Juni 1971 für die Begutachtung der Gesuche um Erteilung von Bewilligungen für ausländische Jahresaufenthalter gemäss Bundesratsbeschluss vom 21. April 1971 über die Begrenzung der Zahl der erwerbstätigen Ausländer aufgehoben. \*
 
 ###### Art. 17 Inkrafttreten
 
-<sup>1</sup> Diese Vollzugsverordnung tritt am 1. Juli 1990 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 1990 in Kraft. \*
 
 SBE IV/4 290
 
@@ -156,12 +156,18 @@ SBE IV/4 290
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 26.06.1990 | 01.07.1990 | Erlass | Erstfassung | SBE IV/4 290 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 16 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 17 Abs. 1 | geändert | SBE 2014 26 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.06.1990 | 01.07.1990 | Erstfassung | SBE IV/4 290 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 16 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 17 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 
 [^1]: Nun Staatssekretariat für Wirtschaft (Seco)
 [^2]: GS VI C/4/7, nun Gebührentarif für Verfügungen des kantonalen Arbeitsamtes
