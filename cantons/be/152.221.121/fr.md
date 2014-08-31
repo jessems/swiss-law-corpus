@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/127535/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/127549/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -101,12 +101,15 @@ c
 
 Centre de pédagogie spécialisée Landorf Köniz – Schlössli Kehrsatz (CPSKK).
 
+3 L'est également la Commission cantonale d'éthique de la recherche (CCER Berne) instituée par l'ordonnance du 20 août 2014
+
+Commission cantonale d'éthique de la recherche (OCCER) [RSB 811.05]. [Introduit le 20. 8. 2014]
 Art. 4
 Commissions
 
-1 Les commissions permanentes suivantes instituées par la législation spéciale sont attribuées à la Direction de la santé publique
+1 Les commissions permanentes suivantes instituées par la législation spéciale sont rattachées à la Direction de la santé publiqu
 
-prévoyance sociale:
+la prévoyance sociale: [Teneur du 20. 8. 2014]
 a
 
 ... [Abrogée le 19. 12. 2007]
@@ -130,7 +133,7 @@ Comités des institutions pédagogiques et socio-pédagogiques de la Direction d
 
 f
 
-Commission cantonale d'éthique,
+... [Abrogée le 20. 8. 2014]
 
 g
 
@@ -209,6 +212,7 @@ les autres questions d'organisation au sein de la Direction.
 général ou de la secrétaire générale, des secrétaires généraux adjoints ou des secrétaires générales adjointes, des chefs ou che
 d'offices et des directeurs ou directrices des unités administratives assimilées. [Teneur du 22. 11. 2006]
 Art. 6
+
 Secrétaire général ou secrétaire générale, chefs ou cheffes d'office
 
 1 Le secrétaire général ou la secrétaire générale et les chefs ou cheffes d'office veillent à l'accomplissement des tâches attribuée
@@ -339,7 +343,8 @@ c
 d
 
 est compétent pour la préparation et la mise en œuvre de la stratégie de propriétaire selon les articles 94 et 95 de l'ordonnan
-du 30 novembre 2005 sur les soins hospitaliers (OSH) [RSB 812.112]; [Teneur du 30. 11. 2005]
+du 30 novembre 2005 sur les soins hospitaliers (OSH) [Abrogée par O du 23. 10. 2013 sur les soins hospitaliers (OSH); RSB
+812.112]; [Teneur du 30. 11. 2005]
 
 e
 
@@ -534,6 +539,7 @@ les conseils et l'information, dans son domaine, aux organes et au personnel des
 spécialisées, notamment en matière de formation continue et de perfectionnement. [Ancienne lettre p]
 
 Art. 13
+
 Office des hôpitaux (ODH)
 1 L'Office des hôpitaux exécute les tâches incombant au canton en vertu de la législation sur les hôpitaux et de la législation sur
 
@@ -853,7 +859,6 @@ Abrogation d'un acte législatif
 L'ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction de la santé publique et de la prévoyance sociale
 abrogée.
 Art. 22
-
 Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er février 2001, à l'exception de l'alinéa 2.
 2 L'article 16, alinéa 2, lettre h entre en vigueur le 1er janvier 2002.
@@ -877,11 +882,11 @@ ROB 02–49; en vigueur dès le 1. 8. 2002
 ROB 02–75; en vigueur dès le 1. 1. 2003
 3.12.2003 O
 ROB 04–01; en vigueur dès le 1. 1. 2004
+
 3.8.2005 O
 ROB 05–71; en vigueur dès le 1. 7. 2005
 26.10.2005 O
 ROB 05–123; en vigueur dès le 1. 1. 2006
-
 30.11.2005 O
 ROB 06–10 (art. 123); O sur les soins hospitaliers (OSH); en vigueur dès le 1. 1. 2006
 22.11.2006 O
@@ -900,3 +905,5 @@ ROB 11–111 (art. 17); O cantonale sur les médicaments vétérinaires (OCMédV
 ROB 12–97 (art. 15); O sur la protection de l'enfant et de l'adulte (OPEA); en vigueur dès le 1. 1. 2013
 18.12.2013 O
 ROB 14–16 (art. 6); O sur le conseil transitoire des Services psychiatriques universitaires de Berne; en vigueur dès le 1. 1. 2014
+20.8.2014 O
+ROB 14–75 (art. 9); O sur la Commission cantonale d'éthique de la recherche (OCCER); en vigueur dès le 1. 9. 2014

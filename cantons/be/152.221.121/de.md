@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/127535/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/127549/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -101,6 +101,9 @@ c
 
 Zentrum für Sozial- und Heilpädagogik Landorf Köniz–Schlössli Kehrsatz (ZSHKK).
 
+3 Unterstellt ist ihr ferner die Kantonale Ethikkommission für die Forschung (KEK Bern) nach den Bestimmungen der Verordnung
+
+vom 20. August 2014 über die Kantonale Ethikkommission für die Forschung (KEKV [BSG 811.05]). [Eingefügt am 20. 8. 2014]
 Art. 4
 Kommissionen
 1 Der Gesundheits- und Fürsorgedirektion sind folgende, durch besondere Gesetzgebung eingesetzte ständige Kommissionen
@@ -129,7 +132,7 @@ Fürsorgedirektion, [Fassung vom 1. 6. 2011]
 
 f
 
-Kantonale Ethikkommission,
+... [Aufgehoben am 20. 8. 2014]
 
 g
 
@@ -208,8 +211,8 @@ weitere, die Organisation der Direktion betreffende Fragen.
 
 Generalsekretärin oder des Generalsekretärs, der stellvertretenden Generalsekretärinnen und Generalsekretäre, der
 Amtsvorsteherinnen und Amtsvorsteher und der Leitungen der gleichgestellten Organisationseinheiten. [Fassung vom 22. 11. 2006
-Art. 6
 
+Art. 6
 Generalsekretärin oder Generalsekretär,
 Vorsteherinnen und Vorsteher
 1 Die Generalsekretärin oder der Generalsekretär und die Vorsteherinnen und Vorsteher der Ämter sorgen für die Erfüllung der
@@ -638,6 +641,7 @@ Bewilligungen und Zulassungen in seinem Bereich.
 
 Art. 15
 Kantonsarztamt (KAZA)
+
 1 Das Kantonsarztamt bearbeitet alle Geschäfte, die ihm die Gesetzgebung zuweist oder deren Natur seine Mitwirkung als
 
 Fachinstanz erfordert.
@@ -872,9 +876,9 @@ Anhang II
 29.11.2000 V
 BAG 01–1, in Kraft am 1. 2. 2001 bzw. am 1. 1. 2002 (Artikel 16 Absatz 2 Buchstabe h)
 Änderungen
+
 24.10.2001 V
 BAG 01–76, in Kraft am 1. 1. 2002
-
 3.7.2002 V
 BAG 02–49, in Kraft am 1. 8. 2002
 23.10.2002 V
@@ -903,3 +907,5 @@ Kantonale Verordnung über die Tierarzneimittel, BAG 11–111 (Art. 17), in Kraf
 über den Kindes- und Erwachsenenschutz , BAG 12–97 (Art. 15), in Kraft am 1. 1. 2013
 18.12.2013 V
 über den Übergangsrat der Universitären Psychiatrischen Dienste Bern, BAG 14–16 (Art. 6), in Kraft am 1. 1. 2014
+20.8.2014 V
+über die Kantonale Ethikkommission für die Forschung, BAG 14–75 (Art. 9), in Kraft am 1. 9. 2014
