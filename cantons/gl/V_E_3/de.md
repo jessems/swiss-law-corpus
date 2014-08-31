@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "V E/3"
-title: "Reglement über den Militärunterstützungsfonds"
+title: "Verordnung über den Militärunterstützungsfonds"
 lang: "de"
-version: "2008-04-08"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20E/3/versions/909/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20E/3/versions/1582/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6911"
 format: "lexwork"
 ---
 
 V E/3
 
-Reglement über den Militärunterstützungsfonds
+Verordnung über den Militärunterstützungsfonds \*
 
-Vom 15.02.1994 (Stand 08.04.2008)
+Vom 15.02.1994 (Stand 01.09.2014)
 
 (Erlassen vom Regierungsrat am 15. Februar 1994)
 
@@ -47,7 +47,7 @@ Vom 15.02.1994 (Stand 08.04.2008)
 
 ###### Art. 6 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt sofort in Kraft.
+<sup>1</sup> Diese Verordnung tritt sofort in Kraft. \*
 
 SBE V/7 347
 
@@ -60,13 +60,17 @@ SBE V/7 347
 | 08.04.2008 | 08.04.2008 | Art. 2 Abs. 1, c. | geändert | SBE X/7 456 |
 | 08.04.2008 | 08.04.2008 | Art. 3 Abs. 2 | geändert | SBE X/7 456 |
 | 08.04.2008 | 08.04.2008 | Art. 4 Abs. 1 | geändert | SBE X/7 456 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 6 Abs. 1 | geändert | SBE 2014 27 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.02.1994 | 15.02.1994 | Erstfassung | SBE V/7 347 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
 | Art. 2 Abs. 1, b. | 08.04.2008 | 08.04.2008 | geändert | SBE X/7 456 |
 | Art. 2 Abs. 1, c. | 08.04.2008 | 08.04.2008 | geändert | SBE X/7 456 |
 | Art. 3 Abs. 2 | 08.04.2008 | 08.04.2008 | geändert | SBE X/7 456 |
 | Art. 4 Abs. 1 | 08.04.2008 | 08.04.2008 | geändert | SBE X/7 456 |
+| Art. 6 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
