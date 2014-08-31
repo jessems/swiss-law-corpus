@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/1"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/1/versions/679/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/1/versions/1660/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7130"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerisch
 
 (EG StPO)
 
-Vom 02.05.2010 (Stand 01.01.2013)
+Vom 02.05.2010 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
@@ -198,7 +198,7 @@ Vom 02.05.2010 (Stand 01.01.2013)
 
 ###### Art. 27 Ermächtigung (Art. 7 Abs. 2 Bst. b StPO)
 
-<sup>1</sup> Die Strafverfolgung gegen Mitglieder des Regierungsrates, der vom Landrat gewählten Kommissionen und der Gerichte sowie der Staatsanwälte und Jugendanwälte wegen im Amt begangener Verbrechen oder Vergehen kann nur eingeleitet werden, wenn der Landrat in geheimer Abstimmung mit absoluter Mehrheit die Ermächtigung dazu erteilt.
+<sup>1</sup> Die Strafverfolgung gegen Mitglieder des Regierungsrates, der vom Landrat gewählten Kommissionen und der Gerichte sowie der Staatsanwälte und Jugendanwälte wegen im Amt begangener Verbrechen oder Vergehen kann nur eingeleitet werden, wenn der Landrat in geheimer Abstimmung mit absoluter Mehrheit der anwesenden Mitglieder die Ermächtigung dazu erteilt. \*
 
 ###### Art. 28 Kaution und Ordnungsbussen
 
@@ -276,12 +276,14 @@ SBE XI/6 387
 | 02.05.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XI/6 387 |
 | 06.05.2012 | 01.01.2013 | Art. 32 Abs. 1 | geändert | SBE XII/4 282 |
 | 06.05.2012 | 01.01.2013 | Art. 35 Abs. 2 | geändert | SBE XII/4 282 |
+| 04.05.2014 | 01.09.2014 | Art. 27 Abs. 1 | geändert | SBE 2014 41 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.2010 | 01.01.2011 | Erstfassung | SBE XI/6 387 |
+| Art. 27 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 32 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
 | Art. 35 Abs. 2 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
 
