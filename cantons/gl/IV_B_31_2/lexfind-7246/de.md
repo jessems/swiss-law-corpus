@@ -3,17 +3,19 @@ jurisdiction: "GL"
 number: "IV B/31/2"
 title: "Verordnung über den Vollzug der Gesetzgebung zur Volksschule"
 lang: "de"
-version: "2011-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/31/2/versions/778/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/31/2/versions/1569/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7246"
 format: "lexwork"
 ---
 
 IV B/31/2
 
-Volksschulvollzugsverordnung
+Verordnung über den Vollzug der Gesetzgebung zur Volksschule \*
 
-Vom 09.02.2010 (Stand 01.08.2011)
+(Volksschulvollzugsverordnung)
+
+Vom 09.02.2010 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -222,12 +224,14 @@ SBE XI/5 305
 |---|---|---|---|---|
 | 09.02.2010 | 01.08.2011 | Erlass | Erstfassung | SBE XI/5 305 |
 | 08.03.2011 | 01.08.2011 | Art. 2 Abs. 3, a. | geändert | SBE XII/1 75 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 24 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.02.2010 | 01.08.2011 | Erstfassung | SBE XI/5 305 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 24 |
 | Art. 2 Abs. 3, a. | 08.03.2011 | 01.08.2011 | geändert | SBE XII/1 75 |
 
 [^1]: GS IV B/1/3
