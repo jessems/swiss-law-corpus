@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.4"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/67405/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/67410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13140"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Interkantonale Vereinbarung
 über die Anerkennung von
 Ausbildungsabschlüssen
-vom 18. Februar 1993 (Stand 1. Januar 2013)
+vom 18. Februar 1993 (Stand 1. September 2014)
 Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (Erziehungsdirektorenkonferenz) und die Schweizerischen Konferenz der
 kantonalen Gesundheitsdirektorinnen und -direktoren (Gesundheitsdirektorenkonferenz),
 im Einvernehmen mit der Konferenz der kantonalen Sozialdirektoren, *
@@ -197,15 +197,15 @@ Rechtsschutz
 
 1
 
-Über die Anfechtung von Reglementen und Entscheiden der Aner-kennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den Kantonen entscheidet auf Klage 1) hin das Bundesgericht gemäss Art. 120 des Bundesgerichtsgesetzes 2).
+Über die Anfechtung von Reglementen und Entscheiden der Aner-kennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den Kantonen entscheidet auf Klage 1) hin das Bundesgericht gemäss Art. 120 des Bundesgerichtsgesetzes2).
 2
 
 Gegen Entscheide der Anerkennungsbehörden kann von betroffenen
 Privaten binnen 30 Tagen seit Eröffnung bei einer vom Vorstand der jeweiligen Konferenz eingesetzten Rekurskommission schriftlich und begründet Beschwerde erhoben werden. Die Vorschriften des Verwaltungsgerichtsgesetzes3) finden sinngemäss Anwendung. Entscheide der Rekurskommissionen können gemäss Artikel 82 des Bundesgerichtsgesetztes4) beim Bundesgericht mit Beschwerde angefochten werden. 5)
 3
 
-Der Vorstand der jeweiligen Konferenz regelt die Zusammensetzung
-und die Organisation der Rekurskommission in einem Reglement.
+Der Vorstand der jeweiligen Konferenz regelt die Zusammensetzung und
+die Organisation der Rekurskommission in einem Reglement.
 
 1)
 2)
@@ -229,7 +229,7 @@ Strafbestimmung
 1
 
 Wer einen im Sinne von Art. 8 Abs. 4 geschützten Titel führt, ohne über
-einen anerkannten Ausbildungsabschluss zu verfügen, oder wer einen Titel verwendet, der den Eindruck erweckt, er habe einen anerkannten Ausbildungsabschluss erworben, wird mit Haft oder Busse bestraft. Fahrlässigkeit ist strafbar. Die Strafverfolgung obliegt den Kantonen.
+einen anerkannten Ausbildungsabschluss zu verfügen, oder wer einen Titel verwendet, der den Eindruck erweckt, er habe einen anerkannten Aus bildungsabschluss erworben, wird mit Haft oder Busse bestraft. Fahrlässigkeit ist strafbar. Die Strafverfolgung obliegt den Kantonen.
 Art. 12 *
 
 Kosten
@@ -296,7 +296,8 @@ Vereinbarung aufgeführten Gesundheitsberufen. Sie kann diese Aufgabe
 an Dritte delegieren.
 2
 
-Das Zentralsekretariat der GDK passt den Anhang jeweils dem neuesten Stand an.
+Das Zentralsekretariat der GDK passt den Anhang jeweils dem neuesten
+Stand an.
 3
 
 Das Register dient dem Schutz und der Information von Patientinnen
@@ -304,7 +305,8 @@ und Patienten, der Information von in- und ausländischen Stellen, der
 Qualitätssicherung sowie zu statistischen Zwecken.
 4
 
-Das Register enthält die Personendaten (Name, Mädchenname, Geburtsdatum und Geburtsort, Nationalität) der Diplominhaberinnen und -inhaber. Es enthält ausserdem die Diplomart, das Datum und den Ort der
+Das Register enthält die Personendaten (Name, Mädchenname, Geburtsdatum und Geburtsort, Nationalität) der Diplominhaberinnen und
+-inhaber. Es enthält ausserdem die Diplomart, das Datum und den Ort der
 Diplomausstellung sowie Angaben zu allfälligen von den zuständigen Behörden erteilten Berufsausübungsbewilligungen einschliesslich deren Erlöschen. Entzug, Verweigerung und Änderungen der Bewilligungen sowie
 andere rechtskräftige aufsichtsrechtliche Massnahmen werden unter Nennung der verfügenden Behörde und Angabe des Verfügungsdatums im
 Register eingetragen.
@@ -381,8 +383,11 @@ Ursprüngliche Fundstelle: OGS 1995, 38
 geändert durch
 - Nachtrag vom 16. Juni 2005, vom Vorstand der EDK am 6. Dezember
 2007 auf 1. Januar 2008 in Kraft gesetzt (OGS 2006, 21 und 22),
-Anhang geändert (Art. 12ter) durch Beschluss der GDK vom 8. März
-2012, in Kraft seit 1. Januar 2013 (OGS 2013, 37)
+Anhang geändert (Art. 12ter) durch
+- Beschluss der GDK vom 8. März 2012, in Kraft seit 1. Januar 2013
+(OGS 2013, 37)
+- Beschluss der GDK vom 26. Juni 2014, in Kraft seit 1. September 2014
+(OGS 2014, 34)
 
 8
 
@@ -414,6 +419,7 @@ Fundstelle
 16.06.2005
 16.06.2005
 16.06.2005
+26.06.2014
 
 01.01.1995
 01.01.2008
@@ -430,6 +436,7 @@ Fundstelle
 01.01.2008
 01.01.2008
 01.01.2008
+01.09.2014
 
 Erlass
 Ingress
@@ -446,6 +453,7 @@ Art. 10
 Art. 12
 Art. 12bis
 Art. 12ter
+Anhang 1
 
 Erstfassung
 geändert
@@ -462,6 +470,7 @@ totalrevidiert
 totalrevidiert
 eingefügt
 eingefügt
+Inhalt geändert
 
 OGS 1995, 38
 OGS 2006, 22
@@ -478,6 +487,7 @@ OGS 2006, 22
 OGS 2006, 22
 OGS 2006, 22
 OGS 2006, 22
+OGS 2014, 34
 
 9
 
@@ -509,6 +519,7 @@ Art. 10
 Art. 12
 Art. 12bis
 Art. 12ter
+Anhang 1
 
 18.02.1993
 16.06.2005
@@ -525,6 +536,7 @@ Art. 12ter
 16.06.2005
 16.06.2005
 16.06.2005
+26.06.2014
 
 01.01.1995
 01.01.2008
@@ -541,6 +553,7 @@ Art. 12ter
 01.01.2008
 01.01.2008
 01.01.2008
+01.09.2014
 
 Erstfassung
 geändert
@@ -557,6 +570,7 @@ totalrevidiert
 totalrevidiert
 eingefügt
 eingefügt
+Inhalt geändert
 
 OGS 1995, 38
 OGS 2006, 22
@@ -573,45 +587,70 @@ OGS 2006, 22
 OGS 2006, 22
 OGS 2006, 22
 OGS 2006, 22
+OGS 2014, 34
 
 10
 
 410.4
 Anhang 1
 Anhang gemäss Artikel 12ter Absatz 1 IKV:
+
 Osteopathin und Osteopath mit interkantonalem Diplom GDK
 Diplomierte Logopädin und diplomierter Logopäde (EDK)
-Ernährungsberaterin und Ernährungsberater FH*
-Ergotherapeutin und Ergotherapeut FH*
-Hebamme FH*
-Physiotherapeutin und Physiotherapeut FH*
-Pflegefachfrau und Pflegefachmann (HF/FH*)
+Bachelor of Science FH in Ernährung und Diätetik
+Bachelor/Master of Science FH in Ergotherapie
+Bachelor of Science FH in Hebamme
+Bachelor/Master of Science FH in Physiotherapie
+Bachelor/Master of Science FH in Pflege/Master of Science in Nursing 2
+Bachelor of Science FH in Optometrie
+Augenoptikerin und Augenoptiker HFP
 Aktivierungsfachfrau und Aktivierungsfachmann HF
 Biomedizinische Analytikerin und biomedizinischer Analytiker HF
 Dentalhygienikerin und Deantalhygieniker HF
 Drogistin und Drogist HF
 Fachfrau und Fachmann für medizinisch-technische Radiologie
-HF/Bachelor of Science HES-SO en Technique en radiologie médicale* **
+HF/Bachelor of Science HES-SO en technique en radiologie médicale 3
 Fachfrau und Fachmann Operationstechnik HF
 Orthoptistin und Orthoptist HF
-Podologin und Podologe HF
-Rettungssanitäterin und Rettungssanitäter HF
-Medizinische Masseurin und medizinischer Masseur mit eidg.
-Fachausweis
-Augenoptikerin und Augenoptiker EFZ
-Gesundheitsschwester und Gesundheitspfleger* ***
-
 1
 
+2
+
+3
+
 Anhang geändert durch Nachtrag vom 16. Juni 2005, in Kraft seit 1. Januar 2008
-(OGS 2006, 22), und Beschluss der Schweizerischen Konferenz der kantonalen
+(OGS 2006, 22), Beschluss der Schweizerischen Konferenz der kantonalen
 Gesundheitsdirektorinnen und -direktoren vom 8. März 2012, in Kraft seit 1. Januar
-2013 (OGS 2013, 37)
-* Erfassung aktuell nur im Register des Schweizerischen Roten Kreuzes (SRK)
-** Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt.
+2013 (OGS 2013, 37), Beschluss der Schizerischen Konferenz der kantonalen
+Gesundheitsdirektorinnen und -direktoren vom 26. Juni 2014, in Kraft seit
+1. September 2014 (OGS 2014, 34)
+Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
+Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt.
 ausschliesslich an der Fachhochschule Westschweiz (HES-SO) angebotener
 Studiengang.
-*** Erteilung von Diplomen läuft Ende 2013 aus
+
+113.123
+
+Pflegefachfrau und Pflegefachmann HF
+Podologin und Podologe HF
+Rettungssanitäterin und Rettungssanitäter HF
+Augenoptikerin und Augenoptiker EFZ
+Medizinische
+Fachausweis
+
+2
+
+Masseurin
+
+und
+
+medizinischer
+
+Masseur
+
+mit
+
+eidg.
 
 410.4
 Kantonsratsbeschluss
