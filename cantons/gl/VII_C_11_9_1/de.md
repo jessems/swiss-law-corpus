@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "VII C/11/9/1"
-title: "Vollzugsverordnung zur Verordnung über Fuss- und Wanderwege"
+title: "Verordnung über den Vollzug der Verordnung über Fuss- und Wanderwege"
 lang: "de"
-version: "2009-03-24"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20C/11/9/1/versions/1121/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20C/11/9/1/versions/1555/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7490"
 format: "lexwork"
 ---
 
 VII C/11/9/1
 
-Vollzugsverordnung zur Verordnung über Fuss- und Wanderwege
+Verordnung über den Vollzug der Verordnung über Fuss- und Wanderwege \*
 
-Vom 21.03.2006 (Stand 24.03.2009)
+Vom 21.03.2006 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -53,12 +53,14 @@ SBE IX/7 375
 |---|---|---|---|---|
 | 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 375 |
 | 24.03.2009 | 24.03.2009 | Art. 2 | totalrevidiert | SBE XI/2 133 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.03.2006 | 07.05.2006 | Erstfassung | SBE IX/7 375 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
 | Art. 2 | 24.03.2009 | 24.03.2009 | totalrevidiert | SBE XI/2 133 |
 
 [^1]: GS I A/1/1
