@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V C/1/1"
 title: "Gesetz über den Brandschutz und die Feuerwehr"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20C/1/1/versions/1013/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20C/1/1/versions/1654/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7162"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Brandschutz und die Feuerwehr
 
 (Brandschutzgesetz)
 
-Vom 07.05.1995 (Stand 01.01.2014)
+Vom 07.05.1995 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1995)
 
@@ -395,7 +395,7 @@ Vom 07.05.1995 (Stand 01.01.2014)
 - d. die freiwillige Verbesserung des Brandschutzes in Gebäuden;
 - e. Institutionen und Personen, die auf dem Gebiet der Schadenverhütung und -bekämpfung tätig sind.
 
-<sup>4</sup> Die für die Aufsicht über die Glarnersach zuständige Behörde regelt die Anspruchsberechtigung. \*
+<sup>4</sup> Der Verwaltungsrat der Glarnersach regelt die Anspruchsberechtigung. \*
 
 ###### Art. 46 \* Mittelverwendung durch die Feuerwehr
 
@@ -604,6 +604,7 @@ SBE VI/1 48
 | 05.05.2013 | 01.01.2014 | Art. 49 Abs. 2 | aufgehoben | SBE 2013 22 |
 | 05.05.2013 | 01.01.2014 | Art. 49 Abs. 3 | aufgehoben | SBE 2013 22 |
 | 05.05.2013 | 01.01.2014 | Art. 49a | eingefügt | SBE 2013 22 |
+| 04.05.2014 | 01.09.2014 | Art. 45 Abs. 4 | geändert | SBE 2014 41 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -733,6 +734,7 @@ SBE VI/1 48
 | Art. 45 Abs. 3 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
 | Art. 45 Abs. 4 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 44 |
 | Art. 45 Abs. 4 | 05.05.2013 | 01.01.2014 | geändert | SBE 2013 22 |
+| Art. 45 Abs. 4 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 46 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 | Art. 47 | 04.05.2003 | 01.01.2004 | totalrevidiert | SBE VIII/8 437 |
 | Art. 47 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 44 |
