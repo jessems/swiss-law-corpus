@@ -1,31 +1,31 @@
 ---
 jurisdiction: "GL"
 number: "VII D/6/3"
-title: "Verordnung über das Bewilligungsverfahren nach Verordnung über die Personenbeförderungskonzession"
+title: "Verordnung über das Bewilligungsverfahren nach Verordnung über die Personenbeförderung"
 lang: "de"
-version: "2009-02-24"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/6/3/versions/1226/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/6/3/versions/1536/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6886"
 format: "lexwork"
 ---
 
 VII D/6/3
 
-Verordnung über das Bewilligungsverfahren nach Verordnung über die Personenbeförderungskonzession \*
+Verordnung über das Bewilligungsverfahren nach Verordnung über die Personenbeförderung \*
 
-Vom 11.08.1998 (Stand 24.02.2009)
+Vom 11.08.1998 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
-gestützt auf die Artikel 6, 32–36 und 53 der Verordnung vom 25. November 1998 über die Personenbeförderungskonzession (VPK), \*
+gestützt auf die Artikel 7, 30–36 der Verordnung vom 4. November 2009 über die Personenbeförderung (VPB), \*
 
-beschliesst:
+verordnet:
 
 ###### Art. 1 \* Zuständigkeit
 
-<sup>1</sup> Das Departement Bau und Umwelt (Departement) entscheidet über Bewilligungen gemäss Artikel 6 sowie den Artikeln 32–36 VPK.
+<sup>1</sup> Das Departement Bau und Umwelt (Departement) entscheidet über Bewilligungen gemäss Artikel 7 sowie den Artikeln 30–36 VPB. Es nimmt zu Gesuchen für eidgenössische Konzessionen gemäss Art. 6 Abs. 1 des Bundesgsetzes vom 20. März 2009 über die Personenbeförderung Stellung. \*
 
-<sup>2</sup> Es ist auch zuständige Aufsichtsbehörde im Sinne von Artikel 36 VPK.
+<sup>2</sup> Es ist auch zuständige Aufsichtsbehörde im Sinne von Artikel 36 VPB. \*
 
 ###### Art. 2 Gesuche
 
@@ -73,13 +73,11 @@ beschliesst:
 
 <sup>1</sup> Bestehende Bewilligungen bzw. Konzessionen bleiben in Kraft. Änderungen gemäss Artikel 4 Absatz 2 sind dem Departement zu melden.
 
-<sup>2</sup> Gesuche, die vor dem Inkrafttreten dieser Verordnung eingereicht wurden, werden nach den Übergangsbestimmungen gemäss Artikel 53 VPK behandelt. \*
+<sup>2</sup> … \*
 
 <sup>3</sup> Für bestehende, bisher nicht konzessionspflichtige Fahrbetriebe, die neu eine kantonale Bewilligung benötigen, ist das Gesuch spätestens drei Monate nach Inkrafttreten der Verordnung einzureichen. Der Fahrbetrieb darf einstweilen weitergeführt werden, sofern die im Betrieb eingesetzten Fahrzeuge den gesetzlichen Anforderungen entsprechen.
 
-###### Art. 8 Beschwerde
-
-<sup>1</sup> Gegen Verfügungen des Departements kann nach den Bestimmungen des Verwaltungsrechtspflegegesetzes[^2] beim Regierungsrat Beschwerde erhoben werden.
+###### Art. 8 \* …
 
 ###### Art. 9 Inkrafttreten
 
@@ -96,6 +94,12 @@ SBE VII/2 63
 | 24.02.2009 | 24.02.2009 | Ingress | geändert | SBE XI/2 104 |
 | 24.02.2009 | 24.02.2009 | Art. 1 | totalrevidiert | SBE XI/2 104 |
 | 24.02.2009 | 24.02.2009 | Art. 7 Abs. 2 | geändert | SBE XI/2 104 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Art. 1 Abs. 1 | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Art. 1 Abs. 2 | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Art. 7 Abs. 2 | aufgehoben | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Art. 8 | aufgehoben | SBE 2014 25 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -103,9 +107,14 @@ SBE VII/2 63
 |---|---|---|---|---|
 | Erlass | 11.08.1998 | 11.08.1998 | Erstfassung | SBE VII/2 63 |
 | Erlasstitel | 24.02.2009 | 24.02.2009 | geändert | SBE XI/2 104 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
 | Ingress | 24.02.2009 | 24.02.2009 | geändert | SBE XI/2 104 |
+| Ingress | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
 | Art. 1 | 24.02.2009 | 24.02.2009 | totalrevidiert | SBE XI/2 104 |
+| Art. 1 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
+| Art. 1 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
 | Art. 7 Abs. 2 | 24.02.2009 | 24.02.2009 | geändert | SBE XI/2 104 |
+| Art. 7 Abs. 2 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 25 |
+| Art. 8 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 25 |
 
 [^1]: GS III G/2
-[^2]: GS III G/1
