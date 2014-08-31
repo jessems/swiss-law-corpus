@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08.01"
 title: "Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2014-08-27"
-source: "https://www.lexfind.ch/tolv/179979/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/179980/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31889"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ Art. 3 Liste des entités soumises à la loi
 1 Les différentes institutions publiques auxquelles s’applique la loi selon l’article 3, alinéa 1, font l’objet d’une liste établie par le pouvoir dont elles dépendent ou sous la surveillance
 duquel elles sont placées. Cette liste est régulièrement mise à jour et rendue publique.
 2 En ce qui concerne l’administration et les commissions dépendant du pouvoir exécutif, tiennent lieu de liste faisant foi :
-a) pour l’administration, le règlement sur l'organisation de l'administration cantonale, du 7 décembre 2009;
+a) pour l’administration, le règlement sur l'organisation de l'administration cantonale, du 11 décembre 2013 (9);
 b) pour les commissions dépendant du Conseil d'Etat, de la chancellerie d'Etat ou d'un département, le règlement sur les commissions officielles, du 10 mars 2010.
 3 S’agissant des administrations communales et des commissions qui en dépendent, le service de surveillance des communes du département présidentiel (7) dresse, après
 consultation de l’Association des communes genevoises, au début de chaque législature municipale un inventaire des subdivisions administratives des communes genevoises et des
@@ -112,7 +112,7 @@ c) le délégataire d’une tâche publique;
 d) la personne physique agissant comme organe de fait de l’institution.
 2 Il n’y a pas lieu à consultation d’une autre institution au sens de l’article 28, alinéa 4, de la loi, lorsque le document concerne les membres d’une même unité organisationnelle
 (secrétariat général, services généraux, office, service, direction générale, direction) et pour autant que celle-ci soit définie dans le règlement sur l'organisation de l'administration
-cantonale, du 7 décembre 2009.
+cantonale, du 11 décembre 2013(9).
 3 Les institutions et les tiers détenteurs d’un document dont ils ne sont ni les auteurs, ni les destinataires directs, doivent transmettre à ceux-ci, pour avis, en application de l’article 28,
 alinéa 4, toute requête relative à ce document.
 Acceptation tacite
@@ -202,14 +202,14 @@ a) est interdit pour toutes les données personnelles sensibles, quel que le soi
 b) n’est possible pour les autres données que pour autant que l’intégralité du traitement survienne sur territoire suisse et que les institutions soumises au présent règlement
 concluent un contrat de droit public ou de droit privé tendant au traitement de données placées sous leur responsabilité. Il incombe alors à l’institution de veiller au respect de
 toutes les prescriptions visées aux alinéas 1 à 6.
-Art. 14 Communication de données personnelles (art. 39 de la loi)
 
+Art. 14 Communication de données personnelles (art. 39 de la loi)
 1 Aux fins du présent règlement, et en exécution de l’article 39, alinéa 1, de la loi :
 a) doit être considérée comme une « instance hiérarchique supérieure » au bénéfice du droit d’être renseignée toute personne exerçant un pouvoir hiérarchique sur l’organe
 requis au sein du département dont il fait partie (chef de service, directeur, directeur général, secrétaire général, conseiller d’Etat chargé d’un département);
 b) doit être considérée comme intervenant « au sein » d’une même institution publique la communication entre membres d’une même unité organisationnelle (secrétariat général,
 services généraux, office, service, direction générale, direction), pour autant que celle-ci soit définie dans le règlement sur l'organisation de l'administration cantonale, du
-7 décembre 2009;
+11 décembre 2013(9);
 c) doit être considérée comme émanant d’une « autre institution publique soumise à la loi » la requête formée par une personne ou un organe non membre de la même unité
 organisationnelle, ne revêtant pas la qualité d’instance hiérarchique supérieure, mais faisant partie d’une institution entrant dans le champ d’application de la loi et du présent
 règlement.
@@ -309,8 +309,8 @@ d’actualiser la liste de ceux-ci; une déclaration subséquente ou parallèle 
 4 La publicité du catalogue des fichiers n’implique pas celle des fichiers eux-mêmes ni des documents d’annonce de ceux-ci.
 5 La compétence de mettre à jour et de dresser le catalogue des fichiers incombant au préposé cantonal en vertu de l’article 43, alinéa 1, de la loi doit être exercée au moyen des
 ressources budgétaires propres allouées en vertu de la loi.
-6 Cette compétence n’implique pas le pouvoir de donner des instructions ou d’impartir des délais aux membres des institutions, y compris les responsables LIPAD chargés de
 
+6 Cette compétence n’implique pas le pouvoir de donner des instructions ou d’impartir des délais aux membres des institutions, y compris les responsables LIPAD chargés de
 l’annonce des fichiers, ou de réquisitionner tout ou partie des moyens de celles-ci.
 7 Le catalogue des fichiers ne constitue qu’une source d’information générique pour le public; aucune requête individuelle d’accès à un document ou requête de communication de
 données personnelles ne peut survenir au travers de celui-ci. Le catalogue doit indiquer les coordonnées d’une personne de contact désignée par l’institution pour répondre à des
@@ -411,8 +411,9 @@ Remise de copies de documents (art. 28, al. 7, de la loi)
 1 La remise d’une copie d'un document dont l'accès a été octroyé intervient contre le paiement d'un émolument qui est calculé de la manière suivante :
 a) par photocopie, télécopie ou impression de page (ou fraction de page), au-delà de 10 pages et jusqu’à 20 pages, il est perçu un montant forfaitaire de 30 F, puis 1 F
 supplémentaire par page à partir de la 21e page;
-b) lorsque la requête implique un traitement informatique, des recherches ou des opérations dont le temps consacré excède la demi-heure, il est perçu en sus 50 F par demiheure supplémentaire;
+b) lorsque la requête implique un traitement informatique, des recherches ou des opérations dont le temps consacré excède la demi-heure, il est perçu en sus 50 F par demi-
 
+heure supplémentaire;
 c) la remise de copies de documents par voie électronique demeure gratuite, sous réserve de la lettre b du présent alinéa;
 d) la remise d'une copie ou d'un tirage d'un document se prêtant à une commercialisation intervient au prix du marché, moyennant accord préalable portant sur le prix convenu
 entre le requérant et l'institution, à défaut d’un tarif spécifique prévu par règlement du Conseil d’Etat pour l'institution ou la prestation concernée.
@@ -475,6 +476,7 @@ données personnelles
 01.04.2014
 15.05.2014
 20.08.2014
+01.09.2014
 
 03.09.2012
 20.03.2013
@@ -484,6 +486,7 @@ données personnelles
 01.04.2014
 15.05.2014
 27.08.2014
+01.09.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3, 16/1, 16/2)
@@ -494,3 +497,4 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (7°cons.)
 7. n.t. : rectification selon 7C/1, B 2 05 (2°cons., 3/3, 11/3, 12, 16/1, 16/2, 22A (note))
 8. n.t. : 4°cons.
+9. n.t. : rectification selon 7C/1, B 2 05 (3/2a, 9/2, 14/1b)
