@@ -3,34 +3,34 @@ jurisdiction: "BS"
 number: "419.900"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/17439/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/17441/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4022"
 format: "pdf"
 ---
 
-Anerkennung von Ausbildungsabschlüssen: interkant. Vereinbarung
+Anerk. von Ausbildungsabschlüssen: Interkant. Vereinbarung
 
 419.900
 
 Interkantonale Vereinbarung über die Anerkennung von
 Ausbildungsabschlüssen 1)
-Vom 18. Februar 1993 (Stand 1. Januar 2013)
+Vom 18. Februar 1993 (Stand 1. September 2014)
 Art. 1.
 
 Zweck
 
-DieVereinbarung regelt die Anerkennung kantonalerAusbildungsabschlüsse, die Führung einer Liste über Lehrpersonen ohne Unterrichtsberechtigung sowie eines Registers über Gesundheitsfachpersonen. 2)
+Die Vereinbarung regelt die Anerkennung kantonaler Ausbildungsabschlüsse, die Führung einer Liste über Lehrpersonen ohne Unterrichtsberechtigung sowie eines Registers über Gesundheitsfachpersonen.
 2
 Sie regelt in Anwendung nationalen und internationalen Rechts die
-Anerkennung ausländischer Ausbildungsabschlüsse. 3)
+Anerkennung ausländischer Ausbildungsabschlüsse.
 3
 Sie fördert den freien Zugang zu weiterführenden Schulen und zur
 Berufsausübung. Sie hilft mit, die Qualität der Ausbildungen für die
 gesamte Schweiz sicherzustellen.
 4
 Sie bildet die Grundlage für Vereinbarungen zwischen Bund und
-Kantonen gemäss Art. 16 Abs. 2 des Fachhochschulgesetzes des Bundes. 4)
+Kantonen gemäss Art. 16 Abs. 2 des Fachhochschulgesetzes des Bundes.
 1
 
 Art. 2.
@@ -42,7 +42,7 @@ Die Vereinbarung gilt für alle Ausbildungen und Berufe, deren Regelung in die Z
 
 Art. 3.
 
-Zusammenarbeit mit dem Bund 5)
+Zusammenarbeit mit dem Bund 2)
 
 In den Bereichen, in denen sowohl der Bund wie die Kantone zuständig sind, sind gemeinsame Lösungen anzustreben.
 2
@@ -66,16 +66,9 @@ Art. 1 Abs. 4 liegt bei der Plenarversammlung der Erziehungsdirektorenkonferenz 
 
 Beitritt vom Regierungsrat des Kantons Basel-Stadt zugestimmt am 24. 8.
 1993.
-Änderung vom 16. 06. 2005.
-3)
-Änderung vom 16. 06. 2005.
-4)
-Änderung vom 16. 06. 2005.
-5)
-Änderung vom 16. 06. 2005
-1)
-
 2)
+Änderung vom 16. 6. 2005.
+1)
 
 1
 
@@ -87,7 +80,7 @@ Schulgeld / Schulabkommen / Anerkennungsabkommen
 Anerkennungsbehörde
 
 Anerkennungsbehörde ist die EDK. Die GDK anerkennt Ausbildungsabschlüsse in ihrem Zuständigkeitsbereich, sofern nicht der
-Bund zuständig ist. 6)
+Bund zuständig ist.
 2
 Jeder Kanton, der der Vereinbarung beitritt, hat eine Stimme. Die
 übrigen Kantone haben beratende Stimme.
@@ -99,10 +92,10 @@ Vollzug der Vereinbarung
 
 Die Erziehungsdirektorenkonferenz vollzieht die Vereinbarung.
 2
-Sie arbeitet dabei zusammen mit dem Bund und mit der Schweizerischen Universitätskonferenz in allen Fragen der universitären Ausbildungsabschlüsse. 7)
+Sie arbeitet dabei zusammen mit dem Bund und mit der Schweizerischen Universitätskonferenz in allen Fragen der universitären Ausbildungsabschlüsse.
 3
 Die Gesundheitsdirektorenkonferenz vollzieht die Vereinbarung in
-ihrem Zuständigkeitsbereich. Sie kann den Vollzug an Dritte übertragen; in jedem Fall obliegt ihr die Oberaufsicht. 8)
+ihrem Zuständigkeitsbereich. Sie kann den Vollzug an Dritte übertragen; in jedem Fall obliegt ihr die Oberaufsicht.
 1
 
 Art. 6.
@@ -117,8 +110,7 @@ die Voraussetzungen der Anerkennung (Artikel 7),
 d)
 das Anerkennungsverfahren und
 c)
-die Voraussetzungen für die Anerkennung ausländischer
-Ausbildungsabschlüsse.
+die Voraussetzungen für die Anerkennung ausländischer Ausbildungsabschlüsse.
 2
 Die Anerkennungsbehörde erlässt nach Anhören der unmittelbar
 beteiligten Berufsorganisationen und Berufsverbände das Anerkennungsreglement. Im Fall einer Delegation des Vollzugs gemäss Art. 5
@@ -149,28 +141,19 @@ b)
 die Zulassungsvoraussetzungen zur Ausbildung,
 c)
 die Lehrgegenstände und
+d)
+die Qualifikation des Lehrpersonals.
 1
-
-Änderung vom 16. 06. 2005.
-Änderung vom 16. 06. 2005.
-8)
-Änderung vom 16. 06. 2005.
-6)
-7)
 
 2
 
-Anerkennung von Ausbildungsabschlüssen: interkant. Vereinbarung
-
-d)
-
-die Qualifikation des Lehrpersonals.
+Anerk. von Ausbildungsabschlüssen: Interkant. Vereinbarung
 
 Art. 8.
 
-Wirkungen der Anerkennung
-
 419.900
+
+Wirkungen der Anerkennung
 
 Die Anerkennung weist aus, dass der Ausbildungsabschluss den in
 dieser Vereinbarung und im betreffenden Anerkennungsreglement
@@ -199,28 +182,27 @@ Die Vereinbarungskantone verpflichten sich, die Anerkennungsreglemente in den am
 
 Art. 10.
 
-Rechtsschutz 9)
+Rechtsschutz
 
-Über die Anfechtung von Reglementen und Entscheiden der Anerkennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den Kantonen entscheidet auf Klage hin das Bundesgericht gemäss Art. 120 des Bundesgerichtsgesetzes 10).
+Über die Anfechtung von Reglementen und Entscheiden der Anerkennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den Kantonen entscheidet auf Klage hin das Bundesgericht gemäss Art. 120 des Bundesgerichtsgesetzes 3).
 2
 Gegen Entscheide der Anerkennungsbehörden kann von betroffenen Privaten binnen 30 Tagen seit Eröffnung bei einer vom Vorstand
 der jeweiligen Konferenz eingesetzten Rekurskommission schriftlich
 und begründet Beschwerde erhoben werden. Die Vorschriften des
-Verwaltungsgerichtsgesetzes 11) finden sinngemäss Anwendung. Entscheide der Rekurskommissionen können gemäss Art. 82 des Bundesgerichtsgesetzes 12) beim Bundesgericht mit Beschwerde angefochten
+Verwaltungsgerichtsgesetzes 4) finden sinngemäss Anwendung. Entscheide der Rekurskommissionen können gemäss Art. 82 des Bundesgerichtsgesetzes 5) beim Bundesgericht mit Beschwerde angefochten
 werden.
 3
-Der Vorstand der jeweiligen Konferenz regelt die Zusammensetzung und die Organisation der Rekurskommission in einem Reglement.
+Der Vorstand der jeweiligen Konferenz regelt die Zusammensetzung
+und die Organisation der Rekurskommission in einem Reglement.
 1
 
-Änderung vom 16. 06. 2005.
 Bundesgesetz über das Bundesgericht vom 17. Juni 2005 (Bundesgerichtsgesetz, BGG); SR 173.110.
-11)
 Bundesgesetz über das Bundesverwaltungsgericht vom 17. Juni 2005 (Verwaltungsgerichtsgesetz, VGG); SR 173.32.
-12)
+5)
 Bundesgesetz über das Bundesgericht vom 17. Juni 2005 (Bundesgerichtsgesetz, BGG); SR 173.110.
-9)
+3)
 
-10)
+4)
 
 3
 
@@ -240,7 +222,7 @@ Kantonen.
 
 Art. 12.
 
-Kosten 13)
+Kosten
 
 Die Kosten, die sich aus dieser Vereinbarung ergeben, werden unter
 Vorbehalt von Abs. 2 und 3 von den Vereinbarungskantonen nach
@@ -251,43 +233,39 @@ oder die Anerkennung ausländischer Berufsdiplome können Entscheidgebühren in 
 CHF 2'000 erhoben werden. Die Entscheidgebühr bemisst sich nach
 dem Zeit- und Arbeitsaufwand für die Bearbeitung des Anerkennungsgesuchs.
 3
-Der Vorstand der jeweiligen Konferenz legt die einzelnen Entscheidgebühren in einem Gebührenreglement 14) fest.
+Der Vorstand der jeweiligen Konferenz legt die einzelnen Entscheidgebühren in einem Gebührenreglement 6) fest.
 1
 
 Art. 12bis.
 
-Liste über Lehrpersonen ohne Unterrichtsberechtigung 15)
+Liste über Lehrpersonen ohne Unterrichtsberechtigung 7)
 
 Die EDK führt eine Liste über Lehrpersonen, denen im Rahmen eines kantonalen Entscheides die Unterrichtsberechtigung oder die Berufsausübungsbewilligung entzogen wurde. Die Kantone sind verpflichtet, die Personendaten gemäss Abs. 2 dem Generalsekretariat
 der EDK nach Rechtskraft des entsprechenden Entscheides mitzuteilen.
 2
-Die Liste enthält den Namen der Lehrperson, das Datum des Di ploms oder der Berufsausübungsbewilligung, das Datum der Entzugsverfügung, die Entzugsbehörde und die Dauer des Entzugs gegebenenfalls das Datum des Entzugs des Lehrdiploms. Kantonale und
+Die Liste enthält den Namen der Lehrperson, das Datum des Diploms oder der Berufsausübungsbewilligung, das Datum der Entzugsverfügung, die Entzugsbehörde und die Dauer des Entzugs gegebenenfalls das Datum des Entzugs des Lehrdiploms. Kantonale und
 kommunale Behörden im Bildungsbereich erhalten auf schriftliche
-Anfrage hin Auskunft über eine allfällige Eintragung, wenn sie ein
-berechtigtes Interesse nachweisen und sich die Anfrage auf eine bestimmte Person bezieht.
+Anfrage hin Auskunft über eine allfällige Eintragung, wenn sie ein berechtigtes Interesse nachweisen und sich die Anfrage auf eine bestimmte Person bezieht.
 3
 Den betroffenen Lehrpersonen wird vom Eintrag und von der Löschung des Eintrags Kenntnis gegeben. Das Einsichtsrecht der betroffenen Lehrperson ist jederzeit gewährleistet.
 1
 
-Änderung vom 16. 06. 2005.
 Gebühren im Bereich Gesundheitsberufe: Siehe die Gebührenverordnung
 der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen
 und -direktoren (GDK) und das Reglement der Schweizerischen Konferenz
 der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) über die
 Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen (einzusehen unter http://www.gdk-cds.ch).
-15)
-Änderung vom 16. 06. 2005.
-13)
-14)
+7)
+Änderung vom 16. 6. 2005.
+6)
 
 4
 
-Anerkennung von Ausbildungsabschlüssen: interkant. Vereinbarung
+Anerk. von Ausbildungsabschlüssen: Interkant. Vereinbarung
 
 419.900
 
-Nach Ablauf der Entzugsdauer, bei Wiedererteilung der Unterrichtsberechtigung oder nach Vollendung des 70. Altersjahrs wird der
-Eintrag gelöscht.
+Nach Ablauf der Entzugsdauer, bei Wiedererteilung der Unterrichtsberechtigung oder nach Vollendung des 70. Altersjahrs wird der Eintrag gelöscht.
 5
 Betroffene Lehrpersonen können sich gegen den Listeneintrag innert 30 Tagen seit Zustellung des Eintragungsbescheides bei der Rekurskommission gemäss Art. 10 Abs. 2 schriftlich und begründet beschweren.
 6
@@ -297,11 +275,12 @@ Kantons Bern sinngemäss Anwendung.
 
 Art. 12ter.
 
-Register über Gesundheitsfachpersonen 16)
+Register über Gesundheitsfachpersonen
 
 Die GDK führt ein Register über die Inhaberinnen und Inhaber von
 in- und ausländischen Ausbildungsabschlüssen in den im Anhang zu
-dieser Vereinbarung aufgeführten Gesundheitsberufen. Sie kann diese Aufgabe an Dritte delegieren.
+dieser Vereinbarung aufgeführten Gesundheitsberufen. Sie kann diese
+Aufgabe an Dritte delegieren.
 2
 Das Zentralsekretariat der GDK passt den Anhang jeweils dem
 neuesten Stand an.
@@ -332,13 +311,11 @@ Alle Eintragungen zu einer Person werden mit Vollendung des 70.
 Lebensjahres oder wenn eine Behörde deren Ableben meldet aus
 dem Register entfernt. Verwarnungen, Verweise und Bussen werden
 fünf Jahre nach deren Anordnung, der Eintrag von Einschränkungen
-der Berufsausübung fünf Jahre nach deren Aufhebung im Register
-mit dem Vermerk «gelöscht» versehen. Beim Eintrag eines befristeten Berufsausübungsverbotes wird zehn Jahre nach dessen Aufhebung der Vermerk «gelöscht» angebracht.
+der Berufsausübung fünf Jahre nach deren Aufhebung im Register mit
+dem Vermerk «gelöscht» versehen. Beim Eintrag eines befristeten
+Berufsausübungsverbotes wird zehn Jahre nach dessen Aufhebung der
+Vermerk «gelöscht» angebracht.
 1
-
-16)
-
-Änderung vom 16. Juni 2005.
 
 5
 
@@ -375,43 +352,34 @@ Im Namen der Schweizerischen Konferenz
 der kantonalen Erziehungsdirektoren
 Der Präsident: Peter Schmid
 Der Generalsekretär: Moritz Arnet
-Von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren im Einvernehmen mit der Schweizerischen Konferenz der
-kantonalen Gesundheitsdirektorinnen und -direktoren 17) und der
-Konferenz der kantonalen Sozialdirektoren 18) beschlossen.
 Die Genehmigung des Bundes (Eidgenössisches Departement des Innern) erfolgte am 24. November 1994.
 Die Vereinbarung ist am 1. Januar 1995 in Kraft getreten.
 Der Vereinbarung gehören alle Kantone an (Stand August 1997).
 
 Änderungen vom 16. Juni 2005
-
-17)
-18)
-
-6
-
-Änderung vom 16. Juni 2005.
-Änderung vom 16. Juni 2005.
-
-Anerkennung von Ausbildungsabschlüssen: interkant. Vereinbarung
-
-419.900
-
 Die Änderungen wurden von der Schweizerischen Konferenz der
-kantonalen Erziehungsdirektoren und der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren im
-Einvernehmen mit der Konferenz der kantonalen Sozialdirektoren
-beschlossen.
+kantonalen Erziehungsdirektoren und der Schweizerischen Konferenz
+der kantonalen Gesundheitsdirektorinnen und -direktoren im Einvernehmen mit der Konferenz der kantonalen Sozialdirektoren beschlossen.
 Der Vorstand der Erziehungsdirektorenkonferenz setzt die Änderung
 der Vereinbarung in Kraft, wenn ihr sämtlicheVereinbarungskantone
 beigetreten sind. Sie ist dem Bund zur Kenntnis zu geben.
 Bern, 16. Juni 2005
 Im Namen der Schweizerischen Konferenz
+
+6
+
+Anerk. von Ausbildungsabschlüssen: Interkant. Vereinbarung
+
+419.900
+
 der kantonalen Erziehungsdirektoren
 Der Präsident: Hans Ulrich Stöckling
 Der Generalsekretär: Hans Ambühl
+Die Änderungen vom 16. Juni 2005 sind am 1. Januar 2008 in Kraft getreten.
 
 7
 
-Anerkennung von Ausbildungsabschlüssen: interkant. Vereinbarung
+Anerk. von Ausbildungsabschlüssen: Interkant. Vereinbarung
 
 Anhang
 
@@ -423,34 +391,39 @@ Anhang gemäss Artikel 12ter Absatz 1 IKV:
 
 Osteopathin und Osteopath mit interkantonalem Diplom GDK
 Diplomierte Logopädin und diplomierter Logopäde (EDK)
-Ernährungsberaterin und Ernährungsberater FH ∗
-Ergotherapeutin und Ergotherapeut FH∗
-Hebamme FH∗
-Physiotherapeutin und Physiotherapeut FH∗
-Pflegefachfrau und Pflegefachmann (HF/FH∗)
+Bachelor of Science FH in Ernährung und Diätetik
+Bachelor/Master of Science FH in Ergotherapie
+Bachelor of Science FH in Hebamme
+Bachelor/Master of Science FH in Physiotherapie
+Bachelor/Master of Science FH in Pflege/Master of Science in
+Nursing 2)
+Bachelor of Science FH in Optometrie
+Augenoptikerin und Augenoptiker HFP
 Aktivierungsfachfrau und Aktivierungsfachmann HF
-Biomedizinische Analytikerin und biomedizinischer Analytiker HF
+Biomedizinische Analytikerin und biomedizinischer Analytiker
+HF
 Dentalhygienikerin und Deantalhygieniker HF
 Drogistin und Drogist HF
 Fachfrau und Fachmann für medizinisch-technische Radiologie
-HF/Bachelor of Science HES-SO en Technique en radiologie médicale∗ ∗∗
+HF/Bachelor of Science HES-SO en technique en radiologie
+médicale 3)
 Fachfrau und Fachmann Operationstechnik HF
 Orthoptistin und Orthoptist HF
+Pflegefachfrau und Pflegefachmann HF
 Podologin und Podologe HF
 Rettungssanitäterin und Rettungssanitäter HF
-Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
 Augenoptikerin und Augenoptiker EFZ
-Gesundheitsschwester und Gesundheitspfleger∗ ∗∗∗
+Medizinische Masseurin und medizinischer Masseur mit eidg.
+Fachausweis
 
 1)
 
-Beschluss der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren vom 8. März 2012; Inkrafttreten per 1. Januar 2013
-∗
-Erfassung aktuell nur im Register des Schweizerischen Roten Kreuzes (SRK)
-∗∗
+Beschluss der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren vom 26. Juni 2014; Inkrafttreten per 1. September
+2014.
+2)
+Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
+3)
 Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z. Zt.
 ausschliesslich an der Fachhochschule Westschweiz (HES-SO) angebotener
 Studiengang.
-∗∗∗
-Erteilung von Diplomen läuft Ende 2013 aus.
 1
