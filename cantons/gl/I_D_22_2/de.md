@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I D/22/2"
 title: "Gesetz über die Wahlen und Abstimmungen an der Urne"
 lang: "de"
-version: "2011-05-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20D/22/2/versions/805/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20D/22/2/versions/1607/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7265"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Wahlen und Abstimmungen an der Urne
 
 (Abstimmungsgesetz)
 
-Vom 07.05.1989 (Stand 01.05.2011)
+Vom 07.05.1989 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1989)
 
@@ -300,11 +300,11 @@ Vom 07.05.1989 (Stand 01.05.2011)
 
 ###### Art. 25 \* Verteilung der Mandate auf die Wahlkreise
 
-<sup>1</sup> Für die Verteilung der Landratsmandate ist der amtlich veröffentlichte aktuellste Stand der mittleren Wohnbevölkerung des Kantons massgebend.
+<sup>1</sup> Für die Verteilung der Landratsmandate auf die Wahlkreise ist der amtlich veröffentlichte aktuellste Stand der ständigen Wohnbevölkerung im Kanton massgebend. \*
 
 <sup>2</sup> Die 60 Sitze des Landrates werden nach folgendem Verfahren auf die Wahlkreise verteilt:
 
-- a. Erste Verteilung: Die Wohnbevölkerung des Kantons wird durch 60 geteilt; das auf die nächste ganze Zahl aufgerundete Ergebnis ist für die erste Verteilung massgebend. Jeder Wahlkreis erhält so viele Sitze, als die Verteilungszahl in seiner Bevölkerungszahl enthalten ist.
+- a. \* Erste Verteilung: Die ständige Wohnbevölkerung des Kantons wird durch 60 geteilt; das auf die nächste ganze Zahl aufgerundete Ergebnis ist für die erste Verteilung massgebend. Jeder Wahlkreis erhält so viele Sitze, als die Verteilungszahl in seiner Bevölkerungszahl enthalten ist.
 - b. Restverteilung: Die restlichen Sitze werden auf die Wahlkreise mit den grössten Restzahlen verteilt. Erreichen zwei oder mehrere Wahlkreise die gleiche Restzahl, so wird der letzte Sitz dem Wahlkreis zugeteilt, der die grössere Bevölkerungszahl aufweist.
 
 <sup>3</sup> Der Regierungsrat stellt vor jeder Gesamterneuerungswahl fest, wie viele Sitze den einzelnen Wahlkreisen zukommen. Er veröffentlicht das Ergebnis im Amtsblatt.
@@ -450,7 +450,7 @@ Vom 07.05.1989 (Stand 01.05.2011)
 
 ###### Art. 45 Nachrücken, Ergänzungswahlen
 
-<sup>1</sup> Die Wiederbesetzung von Sitzen bei mehrfacher Wahl oder bei Freiwerden eines Sitzes während der Amtsdauer erfolgt, indem die zuständige Wahlbehörde von der Liste, auf der das ausscheidende Mitglied gewählt wurde, denjenigen der nichtgewählten Kandidaten als gewählt erklärt, der am meisten Stimmen erhalten hat. Bei gleicher Stimmenzahl entscheidet die Reihenfolge auf der Liste. Kann oder will der so gewählte Kandidat das Amt nicht antreten, so wird der Nachfolgende als gewählt erklärt.
+<sup>1</sup> Die Wiederbesetzung von Sitzen bei mehrfacher Wahl oder bei Freiwerden eines Sitzes während der Amtsdauer erfolgt, indem die zuständige Wahlbehörde von der Liste, auf der das ausscheidende Mitglied gewählt wurde, denjenigen der nichtgewählten Kandidaten als gewählt erklärt, der am meisten Stimmen erhalten hat. Bei gleicher Stimmenzahl entscheidet die Reihenfolge auf der Liste. Kann oder will der so gewählte Kandidat das Amt nicht antreten, so wird der Nachfolgende als gewählt erklärt; der Verzicht auf das Nachrücken gilt für die ganze Amtsdauer. \*
 
 <sup>2</sup> Ist auf der betreffenden Liste oder bei verbundenen Listen auf der betreffenden Einzelliste keine Ersatzperson vorhanden, so findet eine Ergänzungswahl nach dem Mehrheitswahlverfahren (Art. 19) statt.
 
@@ -643,6 +643,9 @@ SBE IV/1 39
 | 01.05.2011 | 01.05.2011 | Art. 17 Abs. 2, f. | geändert | SBE XII/2 101 |
 | 01.05.2011 | 01.05.2011 | Art. 17 Abs. 2, g. | eingefügt | SBE XII/2 101 |
 | 01.05.2011 | 01.05.2011 | Art. 17 Abs. 2, h. | eingefügt | SBE XII/2 101 |
+| 04.05.2014 | 01.09.2014 | Art. 25 Abs. 1 | geändert | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 25 Abs. 2, a. | geändert | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 45 Abs. 1 | geändert | SBE 2014 36 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -710,6 +713,8 @@ SBE IV/1 39
 | Art. 23 | 04.05.2008 | 01.01.2010 | totalrevidiert | SBE X/7 522 |
 | Art. 24 | 04.05.2008 | 01.01.2010 | totalrevidiert | SBE X72 522 |
 | Art. 25 | 04.05.2008 | 01.01.2010 | totalrevidiert | SBE X/7 522 |
+| Art. 25 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 36 |
+| Art. 25 Abs. 2, a. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 36 |
 | Art. 26 | 02.05.2004 | 01.07.2006 | totalrevidiert | SBE IX/2 129 |
 | Art. 27 Abs. 1 | 02.05.2004 | 01.07.2006 | geändert | SBE IX/2 129 |
 | Art. 34 Abs. 1 | 07.05.1995 | 01.07.1995 | geändert | SBE VI/1 32 |
@@ -720,6 +725,7 @@ SBE IV/1 39
 | Art. 39a | 07.05.1995 | 01.07.1995 | eingefügt | SBE VI/1 32 |
 | Art. 41 | 07.05.1995 | 01.07.1995 | totalrevidiert | SBE VI/1 32 |
 | Art. 43 | 04.05.2008 | 01.01.2010 | totalrevidiert | SBE X/7 522 |
+| Art. 45 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 36 |
 | Art. 46 | 05.05.2002 | 01.07.2002 | totalrevidiert | SBE VIII/4 251 |
 | Art. 46 | 02.05.2004 | 01.07.2006 | totalrevidiert | SBE IX/2 129 |
 | Art. 47 Abs. 1 | 02.05.2004 | 01.07.2006 | geändert | SBE IX/2 129 |
