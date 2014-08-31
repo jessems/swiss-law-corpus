@@ -1,25 +1,25 @@
 ---
 jurisdiction: "GL"
 number: "VIII C/22/1"
-title: "Vollzugsverordnung zum Bundesgesetz über die Heimarbeit"
+title: "Verordnung über den Vollzug des Bundesgesetzes über die Heimarbeit"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20C/22/1/versions/1083/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20C/22/1/versions/1547/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7395"
 format: "lexwork"
 ---
 
 VIII C/22/1
 
-Vollzugsverordnung zum Bundesgesetz über die Heimarbeit \*
+Verordnung über den Vollzug des Bundesgesetzes über die Heimarbeit \*
 
-Vom 14.03.1983 (Stand 07.05.2006)
+Vom 14.03.1983 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
 gestützt auf Artikel 15 des Bundesgesetzes vom 20. März 1981 über die Heimarbeit und Artikel 11 Absatz 2 der bundesrätlichen Vollzugsverordnung vom 20. Dezember 1982,
 
-beschliesst:
+verordnet:
 
 ###### Art. 1 \*
 
@@ -49,7 +49,7 @@ beschliesst:
 
 ###### Art. 5
 
-<sup>1</sup> Widerhandlungen gegen das Bundesgesetz und die sich darauf stützenden Verordnungen werden vom zuständigen Richter bestraft.
+<sup>1</sup> Widerhandlungen gegen das Bundesgesetz und die sich darauf stützenden Verordnungen werden vom zuständigen Gericht bestraft. \*
 
 ###### Art. 6
 
@@ -72,6 +72,8 @@ SBE II/5 189
 | 21.03.2006 | 07.05.2006 | Art. 2 | aufgehoben | SBE IX/7 394 |
 | 21.03.2006 | 07.05.2006 | Art. 3 | totalrevidiert | SBE IX/7 394 |
 | 21.03.2006 | 07.05.2006 | Art. 4 Abs. 2 | geändert | SBE IX/7 394 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 26 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -79,6 +81,7 @@ SBE II/5 189
 |---|---|---|---|---|
 | Erlass | 14.03.1983 | 01.04.1983 | Erstfassung | SBE II/5 189 |
 | Erlasstitel | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 394 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 1 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 394 |
 | Art. 1a | 21.03.2006 | 07.05.2006 | eingefügt | SBE IX/7 394 |
 | Art. 2 | 21.03.2006 | 07.05.2006 | aufgehoben | SBE IX/7 394 |
@@ -86,5 +89,6 @@ SBE II/5 189
 | Art. 4 Abs. 1 | 28.03.1989 | 28.03.1989 | geändert | SBE IV/1 26 |
 | Art. 4 Abs. 2 | 28.03.1989 | 28.03.1989 | eingefügt | SBE IV/1 26 |
 | Art. 4 Abs. 2 | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 394 |
+| Art. 5 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 
 [^1]: GS III G/1
