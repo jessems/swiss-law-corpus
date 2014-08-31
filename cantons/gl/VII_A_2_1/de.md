@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII A/2/1"
 title: "Einführungsgesetz zum Geoinformationsgesetz"
 lang: "de"
-version: "2012-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20A/2/1/versions/632/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20A/2/1/versions/1625/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7562"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Geoinformationsgesetz
 
 (EG Geoinformationsgesetz; EG GeoIG)
 
-Vom 02.05.2010 (Stand 01.09.2012)
+Vom 02.05.2010 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
@@ -164,7 +164,7 @@ soweit solche durch den Regierungsrat oder die Gemeinden gemäss den Artikeln 4 
 
 - a. die Festlegung der mehrjährigen Programmvereinbarungen;
 - b. die Genehmigung und Rechtskräftigerklärung der Bestandteile der amtlichen Vermessung;
-- c. die Genehmigung von Bereinigung und Festlegung von Kantons- und Gemeindegrenzen;
+- c. \* die Genehmigung von Bereinigung und technischen Festlegung von Kantons- und Gemeindegrenzen;
 - d. die Wahl der Nomenklaturkommission und die Festlegung ihrer Aufgaben;
 - e. das Abschliessen von öffentlich-rechtlichen Verträgen auf dem Gebiet der amtlichen Vermessung mit dem Bund, anderen Kantonen und Dritten sowie von Werk- und Nachführungsverträgen;
 - f. die Bezeichnung der kantonalen Fachstelle für Vermessung und ihrer Aufgaben;
@@ -300,12 +300,14 @@ SBE XI/5 342
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 02.05.2010 | 01.09.2012 | Erlass | Erstfassung | SBE XI/5 342 |
+| 04.05.2014 | 01.09.2014 | Art. 16 Abs. 1, c. | geändert | SBE 2014 39 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.2010 | 01.09.2012 | Erstfassung | SBE XI/5 342 |
+| Art. 16 Abs. 1, c. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
 
 [^1]: GS I F
 [^2]: GS III G/1
