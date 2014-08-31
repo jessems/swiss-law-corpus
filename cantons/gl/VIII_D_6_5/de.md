@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "VIII D/6/5"
-title: "Vollzugsverordnung zur Arbeitsvermittlung und zum Personalverleih sowie zur obligatorischen Arbeitslosenversicherung und zur Insolvenzentschädigung"
+title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih sowie des Einführungsgesetzes zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/6/5/versions/1250/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/6/5/versions/1549/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7485"
 format: "lexwork"
 ---
 
 VIII D/6/5
 
-Vollzugsverordnung zur Arbeitsvermittlung und zum Personalverleih sowie zur obligatorischen Arbeitslosenversicherung und zur Insolvenzentschädigung
+Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih sowie des Einführungsgesetzes zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung \*
 
-Vom 21.03.2006 (Stand 07.05.2006)
+Vom 21.03.2006 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -50,12 +50,14 @@ SBE IX/7 398
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 398 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.03.2006 | 07.05.2006 | Erstfassung | SBE IX/7 398 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 
 [^1]: GS I A/1/1
 [^2]: GS VIII D/6/1
