@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.2"
 title: "Arrêté concernant les impressions par les unités de l’administration cantonale"
 lang: "fr"
-version: "2013-11-27"
-source: "https://www.lexfind.ch/tolv/64066/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/226004/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12246"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les impressions par les unités de
 l’administration cantonale
 
 Etat au
-27 novembre 2013
+1er septembre 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -39,18 +39,17 @@ d’application
 
 Art. 2
 
-1
-
 Il s’applique:
+
+1
 
 a) aux unités de l’administration cantonale, y compris celles du pouvoir
 judiciaire;
 b) au secondaire 2 (écoles professionnelles et lycées).
-2
-
 Le Conseil d’Etat établit la liste des unités de l’administration cantonale qui
 peuvent bénéficier de l’impression couleur. Cette liste est annexée au présent
 arrêté.
+2
 
 CHAPITRE 2
 Politique d’impression et règles de gestion
@@ -70,11 +69,8 @@ achat;
 b) pour les appareils multifonctions, l’impression noire en mode recto/verso est
 standardisée et l’impression couleur n’est acceptée qu’à titre exceptionnel
 
-o
-
-FO 2010 N 12
-1)
-RSN 152.100
+FO 2010 No 12
+1) RSN 152.100
 
 1
 
@@ -101,10 +97,9 @@ central acheteur pour cette prestation.
 
 Le SIEN a la responsabilité technique de la prestation.
 
-3
-
 En cas d’avis divergents sur le plan organisationnel, l’office d’organisation
 peut être appelé à faire une évaluation de la situation.
+3
 
 CHAPITRE 4
 Information et outils de gestion
@@ -146,7 +141,7 @@ Liste des unités de l’administration cantonale qui peuvent bénéficier de
 l'impression couleur
 Département de la justice, de la sécurité et des finances
 Secrétariat général
-Office de la population
+Service de la justice
 Tribunal cantonal
 Service de la gérance des immeubles
 Service informatique de l'Entité neuchâteloise
@@ -192,11 +187,8 @@ Service du Grand Conseil
 
 3)
 
-er
-
-Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 1 janvier 2011, A
-er
-du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011 et A du 27
-novembre 2013 (FO 2013 N° 48) avec effet immédiat
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011, A
+du 27 novembre 2013 (FO 2013 N° 48) avec effet immédiat et A du 19 novembre 2014 (FO
+2014 N° 47) avec effet rétroactif au 1er septembre 2014
 
 3
