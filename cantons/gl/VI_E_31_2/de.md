@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/31/2"
 title: "Verordnung über die Fischerei"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/31/2/versions/1076/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/31/2/versions/1674/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6988"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VI E/31/2
 
 Verordnung über die Fischerei
 
-Vom 12.11.1997 (Stand 01.01.2011)
+Vom 12.11.1997 (Stand 01.09.2014)
 
 Der Landrat,
 
@@ -23,9 +23,9 @@ beschliesst:
 
 ###### Art. 1 Freiangelrecht
 
-<sup>1</sup> Das Freiangelrecht im Walensee und im Klöntalersee darf vom Ufer aus durch jedermann ohne Patent ausgeübt werden.
+<sup>1</sup> … \*
 
-<sup>2</sup> Die Ausübung ist gestattet mit einer Angelrute und einer einfachen Angel ohne Widerhaken mit natürlichem Köder oder einer künstlichen Fliege. Die Verwendung von Köderfischen ist nicht gestattet.
+<sup>2</sup> Die Ausübung des Freiangelrechts ist gestattet mit einer Angelrute und einer einfachen Angel ohne Widerhaken mit natürlichem Köder oder einer künstlichen Fliege. Die Verwendung von Köderfischen ist nicht gestattet. \*
 
 ###### Art. 2 \* Patentfischerei und Patenttaxen
 
@@ -37,7 +37,7 @@ beschliesst:
   -  Tageskarte 30 Franken;
   -  Wochenkarte 120 Franken;
   -  Monatskarte 200 Franken;
-- 4. Motorkraft: Die Taxe beträgt 35 Franken pro Boot; sie berechtigt zur Ausübung der Fischerei mit einem motorisierten Boot.
+- 4. \* Zusatzpatent Schleppangelfischerei: Die Taxe beträgt 35 Franken; das Zusatzpatent berechtigt zur Schleppangelfischerei auf dem Klöntalersee.
 
 ###### Art. 3 Walensee
 
@@ -55,7 +55,7 @@ beschliesst:
 
 <sup>1</sup> Alle Patente laufen jeweils am 31. Dezember ab. Für ein im Laufe des Jahres gelöstes Patent ist die volle Taxe zu bezahlen.
 
-<sup>2</sup> Die Patente gelten nur für diejenige Person, auf welche sie ausgestellt sind; vorbehalten bleibt das Zusatzpatent für die Motorkraft gemäss Artikel 2 Ziffer 4.
+<sup>2</sup> Die Patente gelten nur für diejenige Person, auf welche sie ausgestellt sind. \*
 
 ###### Art. 6 Patentvoraussetzungen
 
@@ -67,7 +67,7 @@ beschliesst:
 
 <sup>2</sup> Bewerber für eine Monatskarte oder eines Jugend- oder Jahrespatents müssen nachweisen, dass sie einen Fischereikurs besucht und sich die nötigen Kenntnisse über Fische und Krebse und den tierschutzgerechten Umgang mit diesen Tieren erworben haben (Sachkundenachweis). Im Ausland wohnhafte Personen müssen eine vergleichbare Ausbildung nachweisen. \*
 
-<sup>3</sup> Fischereiberechtigte, die einen Sachkundenachweis besitzen oder eine vergleichbare Ausbildung nachweisen, können Kinder und Jugendliche bis zum vollendeten 12. Altersjahr (Kalenderjahr) an ihrer Stelle mit ihren Gerätschaften und unter ihrer Aufsicht fischen lassen. Gefangene Fische werden der Fangzahl der fischereiberechtigten Person zugerechnet und müssen in deren Fangstatistik eingetragen werden. \*
+<sup>3</sup> Fischereiberechtigte, die einen Sachkundenachweis besitzen oder eine vergleichbare Ausbildung nachweisen, können zusammen mit Kindern und Jugendlichen bis zum vollendeten 12. Altersjahr (Kalenderjahr) ohne eigenes Patent fischen. Gefangene Fische werden der Fangzahl der fischereiberechtigten Person zugerechnet und müssen in deren Fangstatistik eingetragen werden. \*
 
 ###### Art. 7 Verweigerungsgründe
 
@@ -75,9 +75,7 @@ beschliesst:
 
 <sup>2</sup> Tritt ein Verweigerungsgrund erst nach der Patenterteilung ein oder wird er erst nachträglich bekannt oder ist ein Verfahren hängig, das zum Entzug oder zu einer Verweigerung führen könnte, ist das Patent vor der richterlichen Erledigung der Strafsache zu verweigern oder sofort zu entziehen.
 
-###### Art. 8 \* Ausbildung
-
-<sup>1</sup> Die Aufsicht über die Ausbildung der Bewerber für den Sachkundenachweis obliegt dem zuständigen Departement. Es bestimmt die ausbildenden Organe.
+###### Art. 8 \* …
 
 ###### Art. 9 \* Bezug der Patente
 
@@ -91,7 +89,7 @@ beschliesst:
 
 <sup>1</sup> Die Fischer haben die Patente beim Fischen stets auf sich zu tragen und den mit der Aufsicht über die Fischerei betrauten Personen und den Eigentümern der betretenen Grundstücke auf Verlangen vorzuweisen.
 
-<sup>2</sup> Jedem Fischer werden Gesetze und Vorschriften beim erstmaligen Patentbezug abgegeben.
+<sup>2</sup> … \*
 
 ###### Art. 11 \* Fangstatistik
 
@@ -158,22 +156,36 @@ SBE VI/6 471
 | 26.11.2008 | 01.01.2009 | Art. 14a | eingefügt | SBE XI/1 60 |
 | 08.12.2010 | 01.01.2011 | Art. 6 Abs. 3 | eingefügt | SBE XI/8 527 |
 | 08.12.2010 | 01.01.2011 | Art. 9 Abs. 1 | aufgehoben | SBE XI/8 527 |
+| 25.06.2014 | 01.09.2014 | Art. 1 Abs. 1 | aufgehoben | SBE 2014 50 |
+| 25.06.2014 | 01.09.2014 | Art. 1 Abs. 2 | geändert | SBE 2014 50 |
+| 25.06.2014 | 01.09.2014 | Art. 2 Abs. 1, 4. | geändert | SBE 2014 50 |
+| 25.06.2014 | 01.09.2014 | Art. 5 Abs. 2 | geändert | SBE 2014 50 |
+| 25.06.2014 | 01.09.2014 | Art. 6 Abs. 3 | geändert | SBE 2014 50 |
+| 25.06.2014 | 01.09.2014 | Art. 8 | aufgehoben | SBE 2014 50 |
+| 25.06.2014 | 01.09.2014 | Art. 10 Abs. 2 | aufgehoben | SBE 2014 50 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.11.1997 | 01.04.1998 | Erstfassung | SBE VI/6 471 |
+| Art. 1 Abs. 1 | 25.06.2014 | 01.09.2014 | aufgehoben | SBE 2014 50 |
+| Art. 1 Abs. 2 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 50 |
 | Art. 2 | 25.06.2003 | 01.07.2003 | totalrevidiert | SBE VIII/8 486 |
 | Art. 2 Abs. 1, 3. | 26.11.2008 | 01.01.2009 | geändert | SBE XI/1 60 |
+| Art. 2 Abs. 1, 4. | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 50 |
+| Art. 5 Abs. 2 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 50 |
 | Art. 6 Abs. 1, c. | 26.11.2008 | 01.01.2009 | geändert | SBE XI/1 60 |
 | Art. 6 Abs. 2 | 26.11.2008 | 01.01.2009 | eingefügt | SBE XI/1 60 |
 | Art. 6 Abs. 3 | 08.12.2010 | 01.01.2011 | eingefügt | SBE XI/8 527 |
+| Art. 6 Abs. 3 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 50 |
 | Art. 7 Abs. 1 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 303 |
 | Art. 8 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 303 |
 | Art. 8 | 26.11.2008 | 01.01.2009 | totalrevidiert | SBE XI/1 60 |
+| Art. 8 | 25.06.2014 | 01.09.2014 | aufgehoben | SBE 2014 50 |
 | Art. 9 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 303 |
 | Art. 9 Abs. 1 | 08.12.2010 | 01.01.2011 | aufgehoben | SBE XI/8 527 |
+| Art. 10 Abs. 2 | 25.06.2014 | 01.09.2014 | aufgehoben | SBE 2014 50 |
 | Art. 11 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 303 |
 | Art. 12 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 303 |
 | Art. 13 Abs. 1 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 303 |
