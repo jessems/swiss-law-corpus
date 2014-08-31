@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "III F/7"
-title: "Vollzugsverordnung zum Strafprozess, zum Straf- und Massnahmenvollzug und zur Opferhilfe"
+title: "Verordnung über den Vollzug in den Bereichen Strafprozess, Straf- und Massnahmenvollzug und Opferhilfe"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/7/versions/768/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/7/versions/1577/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6879"
 format: "lexwork"
 ---
 
 III F/7
 
-Vollzugsverordnung zum Strafprozess, zum Straf- und Massnahmenvollzug und zur Opferhilfe
+Verordnung über den Vollzug in den Bereichen Strafprozess, Straf- und Massnahmenvollzug und Opferhilfe \*
 
-Vom 21.03.2006 (Stand 01.01.2011)
+Vom 21.03.2006 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -57,7 +57,7 @@ verordnet:
 
 <sup>2</sup> Sie ist insbesondere zuständig für Anordnungen und Verfügungen im Zusammenhang mit der ambulanten Behandlung nach den Artikeln 63–63b StGB, soweit sie nicht dem Gericht vorbehalten sind. Sie kann für einzelne Aufgaben sowie für die fachliche Beratung und Begleitung sowie die Kontrolle den kantonalen Sozialdienst beiziehen und diesem Vollzugsaufträge erteilen.
 
-<sup>3</sup> Sie übt die Aufsicht über die Haftlokalitäten aus und erteilt dem Gefängnispersonal die nötigen Weisungen (Art. 18 Abs. 2 EG StGB).
+<sup>3</sup> Sie leitet das Kantonsgefängnis Glarus, übt die Aufsicht über das Personal sowie die Haftlokalitäten aus und erteilt den Gefangenenbetreuern die nötigen Anweisungen. Sie kann generelle Weisungen über den Gefängnisbetrieb erlassen. \*
 
 <sup>4</sup> Sie bereitet die Entscheide der Abteilung Verwaltungspolizei gemäss Artikel 3 vor. Namentlich holt sie zu diesem Zweck die notwendigen Stellungnahmen ein und gewährt das rechtliche Gehör.
 
@@ -73,9 +73,9 @@ verordnet:
 
 <sup>1</sup> Das Departement Volkswirtschaft und Inneres ist das zuständige Departement im Sinne der Kantonalen Opferhilfeverordnung.
 
-###### Art. 6 Hauptabteilung Soziales
+###### Art. 6 Opferberatung \*
 
-<sup>1</sup> Die Hauptabteilung Soziales ist die zuständige kantonale Verwaltungsbehörde im Sinne der Kantonalen Opferhilfeverordnung.
+<sup>1</sup> Die Sozialen Dienste sind die zuständige kantonale Verwaltungsbehörde im Sinne der Kantonalen Opferhilfeverordnung. \*
 
 ###### Art. 7 \* Soziale Dienste des Kantons Glarus \*
 
@@ -104,7 +104,9 @@ verordnet:
 
 <sup>2</sup> Der Vollzug von kurzen unbedingten Freiheitsstrafen (Art. 41 StGB) bis zu sechs Monaten, von Ersatzfreiheitsstrafen (Art. 36 StGB), von Umwandlungsstrafen (Art. 39 StGB), des Arbeitsexternats (Art. 77a Abs. 1 und 2 StGB), der Halbgefangenschaft (Art. 77b StGB) und des tageweisen Vollzugs (Art. 79 Abs. 2 StGB) erfolgt in der Regel im Kantonsgefängnis Glarus, soweit sich dieses dafür eignet. \*
 
-<sup>3</sup> Die Vollzugseinrichtung erstellt den Vollzugsplan namentlich unter Berücksichtigung der allfälligen Vollzugsplanung und des Vollzugsauftrags der Fachstelle Justizvollzug. \*
+<sup>2a</sup> Der Vollzug kann auch in geeigneten, anerkannten privaten Einrichtungen vollzogen werden, namentlich in Bezug auf das Wohn- und Arbeitsexternat. \*
+
+<sup>3</sup> … \*
 
 ###### Art. 10 \* Strafunterbrechung, Verlegung
 
@@ -126,7 +128,7 @@ verordnet:
 
 ###### Art. 12 \* Arbeitsentgelt
 
-<sup>1</sup> Die eingewiesene Person erhält für ihre Arbeit im offenen und geschlossenen Vollzug einer Freiheitsstrafe ein von den Anforderungen des Arbeitsplatzes und ihrer Leistung abhängiges Entgelt. Es soll ihr ermöglichen, ihre persönlichen Auslagen während des Vollzugs zu decken, ihren sozialen Verpflichtungen nachzukommen, Wiedergutmachungsleistungen zu erbringen und sich ein Startkapital für die Zeit nach der Entlassung zu ersparen.
+<sup>1</sup> Die eingewiesene Person erhält für ihre Arbeit im Gefängnis ein von den Anforderungen des Arbeitsplatzes und ihrer Leistung abhängiges Entgelt. \*
 
 <sup>2</sup> Für die Ansätze, Bemessung, Verwendung und Auszahlung des Arbeitsentgelts gelten die Richtlinien der Ostschweizerischen Strafvollzugskommission über das Arbeitsentgelt in Strafvollzugsanstalten.
 
@@ -156,13 +158,15 @@ verordnet:
 
 <sup>1</sup> Die Fachstelle Justizvollzug fordert die verurteilte Person auf, sich innert Frist mit einer geeigneten Institution über die Modalitäten der Ableistung der gemeinnützigen Arbeit zu einigen. Die Fachstelle stellt der verurteilten Person eine Liste mit geeigneten Institutionen zur Verfügung. \*
 
-<sup>2</sup> Sobald sich die Parteien über die Modalitäten geeinigt haben, wird das Verhältnis zwischen verurteilter Person und Arbeit gebender Institution in der Regel mittels einer Vereinbarung bestimmt. Die Fachstelle bewilligt gestützt darauf den Einsatz. Können sich die Parteien nicht einigen, erlässt die Fachstelle Justizvollzug eine Verfügung. \*
+<sup>2</sup> Die Fachstelle Justizvollzug erlässt eine Verfügung über die Ableistung der gemeinnützigen Arbeit, nötigenfalls auch ohne vorgängige Einigung der Vertragspartner, wenn die Arbeit gebende Institution mit der Beschäftigung der verurteilten Person einverstanden ist. \*
 
 <sup>3</sup> Die Fachstelle Justizvollzug kann den Einsatz unter Auflagen und Bedingungen sowie im Einzelfall ausnahmsweise zugunsten einer hilfsbedürftigen Person bewilligen, sofern die Kontrolle der Tätigkeit gewährleistet ist.
 
 ###### Art. 16 \* Versicherung
 
-<sup>1</sup> Der Kanton versichert die Verurteilten gegen Unfall bei und Haftpflicht aus gemeinnütziger Arbeit, soweit diese Risiken nicht durch die arbeitgebende Institution getragen oder versichert werden.
+<sup>1</sup> Der Kanton versichert die Verurteilten gegen Unfall und Haftpflicht aus gemeinnütziger Arbeit, soweit diese Risiken nicht durch die arbeitgebende Institution getragen oder versichert werden. \*
+
+<sup>2</sup> Der Kanton versichert die Verurteilten gegen Unfall und Haftpflicht aus gemeinnütziger Arbeit, soweit diese Risiken nicht durch die verurteilte Person oder die Arbeit gebende Einrichtung getragen oder versichert werden. \*
 
 ###### Art. 17 \* Abbruch
 
@@ -215,11 +219,7 @@ verordnet:
 
 <sup>1</sup> Besuche sind während der Halbgefangenschaft grundsätzlich nicht gestattet.
 
-<sup>2</sup> Urlaube während der Halbgefangenschaft werden nur ausnahmsweise gewährt, insbesondere wenn
-
-- a. nicht aufschiebbare berufliche Angelegenheiten das Verlassen des Gefängnisses ausserhalb der ordentlichen Arbeitszeit erfordern,
-- b. Besuche bei schwer erkrankten, nahen Angehörigen nur ausserhalb der ordentlichen Arbeitszeit möglich sind oder
-- c. eine Taufe, Konfirmation, Firmung, Hochzeitsfeier, Beerdigung in der engeren Familie oder ein Anlass von vergleichbarer Wichtigkeit in die Strafzeit fällt.
+<sup>2</sup> Die Bewilligung von Urlauben während der Halbgefangenschaft richtet sich nach den Richtlinien der Ostschweizer Strafvollzugskommission. \*
 
 ###### Art. 22 \* Briefverkehr, Arztbesuch, Betreuung
 
@@ -351,12 +351,27 @@ SBE IX/7 346
 | 30.11.2010 | 01.01.2011 | Art. 13 Abs. 2 | geändert | SBE XI/8 519 |
 | 30.11.2010 | 01.01.2011 | Art. 15 Abs. 1 | geändert | SBE XI/8 519 |
 | 30.11.2010 | 01.01.2011 | Art. 15 Abs. 2 | geändert | SBE XI/8 519 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 3 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 6 | Sachüberschrift geänd. | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 6 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 9 Abs. 2a | eingefügt | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 9 Abs. 3 | aufgehoben | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 12 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 15 Abs. 2 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 16 Abs. 1 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 16 Abs. 2 | eingefügt | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 21 Abs. 2 | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 21 Abs. 2, a. | aufgehoben | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 21 Abs. 2, b. | aufgehoben | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 21 Abs. 2, c. | aufgehoben | SBE 2014 27 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.03.2006 | 07.05.2006 | Erstfassung | SBE IX/7 346 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
 | Ingress | 30.11.2010 | 01.01.2011 | geändert | SBE XI/8 519 |
 | Titel 1. | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 1 | 06.02.2007 | 01.01.2007 | totalrevidiert | SBE X/4 175 |
@@ -368,9 +383,12 @@ SBE IX/7 346
 | Art. 3 Abs. 2 | 30.11.2010 | 01.01.2011 | aufgehoben | SBE XI/8 519 |
 | Art. 4 | 06.02.2007 | 01.01.2007 | totalrevidiert | SBE X/4 175 |
 | Art. 4 Abs. 1 | 30.11.2010 | 01.01.2011 | geändert | SBE XI/8 519 |
+| Art. 4 Abs. 3 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
 | Art. 4a | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 4b | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 4b | 30.11.2010 | 01.01.2011 | totalrevidiert | SBE XI/8 519 |
+| Art. 6 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 27 |
+| Art. 6 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
 | Art. 7 | 06.02.2007 | 01.01.2007 | totalrevidiert | SBE X/4 175 |
 | Art. 7 | 30.11.2010 | 01.01.2011 | Sachüberschrift geänd. | SBE XI/8 519 |
 | Art. 7 Abs. 2 | 30.11.2010 | 01.01.2011 | geändert | SBE XI/8 519 |
@@ -379,11 +397,14 @@ SBE IX/7 346
 | Art. 8 | 06.02.2007 | 01.01.2007 | totalrevidiert | SBE X/4 175 |
 | Art. 9 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 9 Abs. 2 | 30.11.2010 | 01.01.2011 | geändert | SBE XI/8 519 |
+| Art. 9 Abs. 2a | 22.04.2014 | 01.09.2014 | eingefügt | SBE 2014 27 |
 | Art. 9 Abs. 3 | 30.11.2010 | 01.01.2011 | geändert | SBE XI/8 519 |
+| Art. 9 Abs. 3 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 27 |
 | Art. 10 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 11 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 11 Abs. 2 | 30.11.2010 | 01.01.2011 | geändert | SBE XI/8 519 |
 | Art. 12 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
+| Art. 12 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
 | Art. 13 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 13 Abs. 2 | 30.11.2010 | 01.01.2011 | geändert | SBE XI/8 519 |
 | Titel 2.2. | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
@@ -391,13 +412,20 @@ SBE IX/7 346
 | Art. 15 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 15 Abs. 1 | 30.11.2010 | 01.01.2011 | geändert | SBE XI/8 519 |
 | Art. 15 Abs. 2 | 30.11.2010 | 01.01.2011 | geändert | SBE XI/8 519 |
+| Art. 15 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
 | Art. 16 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
+| Art. 16 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
+| Art. 16 Abs. 2 | 22.04.2014 | 01.09.2014 | eingefügt | SBE 2014 27 |
 | Art. 17 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Titel 2.3. | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 18 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 19 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 20 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 21 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
+| Art. 21 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
+| Art. 21 Abs. 2, a. | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 27 |
+| Art. 21 Abs. 2, b. | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 27 |
+| Art. 21 Abs. 2, c. | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 27 |
 | Art. 22 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 23 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Titel 2.4. | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
