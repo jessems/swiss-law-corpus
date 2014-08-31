@@ -1,22 +1,22 @@
 ---
 jurisdiction: "GL"
 number: "IV B/4/7"
-title: "Reglement über die Behandlung der Schulversäumnisse an der Kantonsschule"
+title: "Verordnung über die Behandlung der Schulversäumnisse an der Kantonsschule"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/37340/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/37341/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7396"
 format: "pdf"
 ---
 
 IV B/4/7
-Reglement über die Behandlung der Schulversäumnisse
-an der Kantonsschule
-Vom 6. Juni 2000 (Stand 1. August 2003)
+Verordnung über die Behandlung der
+Schulversäumnisse an der Kantonsschule *
+Vom 6. Juni 2000 (Stand 1. September 2014)
 
 Der Regierungsrat,
 gestützt auf Artikel 93 Absatz 2 des Bildungsgesetzes vom 6. Mai 20011), *
-beschliesst:
+verordnet:
 
 1. Grundsätze
 Art. 1
@@ -160,7 +160,7 @@ oder Unfall haben keine Sanktionen zur Folge.
 Art. 10
 1
 
-Dieses Reglement tritt auf Beginn des Schuljahres 2000/2001 in Kraft.
+Diese Verordnung tritt auf Beginn des Schuljahres 2000/2001 in Kraft. *
 Das Reglement vom 19. Mai 1998 über die Behandlung der Schulversäumnisse an der Kantonsschule wird damit aufgehoben.
 2
 
@@ -319,6 +319,26 @@ totalrevidiert
 
 SBE VIII/8 478
 
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 24
+
+22.04.2014
+
+01.09.2014
+
+Art. 10 Abs. 1
+
+geändert
+
+SBE 2014 24
+
 4
 
 IV B/4/7
@@ -333,6 +353,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 24
 
 Ingress
 
@@ -473,5 +503,15 @@ Art. 9
 totalrevidiert
 
 SBE VIII/8 478
+
+Art. 10 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 24
 
 5
