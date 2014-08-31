@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/31/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Fischerei"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/36594/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/36595/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7288"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VI E/31/1
 Einführungsgesetz zum Bundesgesetz über die
 Fischerei
 (Kantonales Fischereigesetz)
-Vom 4. Mai 1997 (Stand 1. Juli 2010)
+Vom 4. Mai 1997 (Stand 1. September 2014)
 
 (Erlassen von der Landsgemeinde am 4. Mai 1997)
 (Genehmigt vom Eidgenössischen Departement des Innern am 31. Juli
@@ -26,36 +26,23 @@ Zweck
 
 1
 
-Dieses Gesetz regelt den Vollzug des Bundesgesetzes über die Fischerei
-und der dazugehörenden Verordnung und bezweckt:
-a.
-die natürliche Artenvielfalt und den Bestand einheimischer Fische,
-Krebse und Fischnährtiere sowie deren Lebensräume zu erhalten, zu
-verbessern oder nach Möglichkeit wiederherzustellen;
-b.
-bedrohte Arten und Rassen von Fischen und Krebsen zu schützen;
-c.
-eine nachhaltige Nutzung der Fisch- und Krebsbestände zu gewährleisten;
-d.
-die Fischereiforschung zu fördern;
-e.
-die Bewirtschaftung der kantonalen Fischgewässer zu regeln.
+Dieses Gesetz regelt den Vollzug der Fischereigesetzgebung des Bundes
+und die Bewirtschaftung der kantonalen Fischgewässer. *
+a. * ……
+b. * ……
+c. * ……
+d. * ……
+e. * ……
 Art. 2
 
-Rechtsgrundlagen
+Rechtsgrundlagen und Geltungsbereich *
 
 1
 
-Die Fischerei im Kanton Glarus ist ein Regal des Staates.
+…… *
 Dieses Gesetz gilt für öffentliche und private Gewässer.
 3
-Für die Ausübung der Fischerei gelten im Weiteren: *
-a.
-die vom Landrat erlassene Verordnung2)
-b.
-die vom Regierungsrat erlassenen Vorschriften 3); Beschlüsse und Verfügungen;
-c.
-Übereinkünfte, Vereinbarungen und Verträge im Sinne dieses Gesetzes.
+…… *
 2
 
 Art. 3
@@ -65,21 +52,6 @@ Funktionsbezeichnung
 1
 
 Die in diesem Gesetz sowie den nachfolgenden Erlassen genannten Funktionen beziehen sich stets auf beide Geschlechter.
-
-1)
-2)
-3)
-
-Die Genehmigung bezieht sich auf: Art. 2 Abs. 2, 4 Abs. 1 und 2 Bst. a und b,
-5 Abs. 1 Bst. a–d, Abs. 2 und 3, 6 Bst. a, 9, 11–16, 18–20, 29.
-GS VI E/31/2
-GS VI E/31/3
-
-SBE VI/5 422
-
-1
-
-VI E/31/1
 Art. 4 *
 
 Zuständigkeit des Landrates
@@ -92,18 +64,27 @@ a.
 Patenttaxen und Patentarten sowie deren Gültigkeit, Dauer und Bezug;
 b.
 die Voraussetzungen für die Erteilung, die Verweigerung und den Entzug der Patente;
-c.
-die Fischereiausbildung.
+c. * ……
 2
 
 Art. 5 *
+1
+
+1)
 
 Zuständigkeit des Regierungsrates
 
+Der Regierungsrat bezeichnet die zuständigen Vollzugsorgane.
+Die Genehmigung bezieht sich auf: Art. 2 Abs. 2, 4 Abs. 1 und 2 Bst. a und b,
+5 Abs. 1 Bst. a–d, Abs. 2 und 3, 6 Bst. a, 9, 11–16, 18–20, 29.
+
+SBE VI/5 422
+
 1
 
-Der Regierungsrat bezeichnet die zuständigen Vollzugsorgane.
+VI E/31/1
 2
+
 Er regelt zudem insbesondere:
 a.
 die erlaubten Fanggeräte und Hilfsgeräte sowie ihre Verwendung;
@@ -123,9 +104,10 @@ und Tier weitere einschränkende Bestimmungen oder Verfügungen erlassen.
 Der Regierungsrat kann Massnahmen zur Erhaltung der Lebensräume von
 Fischen, Krebsen und Fischnährtieren, zur Verbesserung der Lebensbedingungen der Wassertiere sowie zur Wiederherstellung zerstörter Lebensräume treffen. Er ist nach Anhören der Fischereikommission ermächtigt, Schongebiete aufzuheben oder neu zu schaffen.
 Art. 6 *
-1
 
 Aufgaben des zuständigen Departements
+
+1
 
 Dem zuständigen Departement obliegt insbesondere:
 a.
@@ -136,12 +118,9 @@ der Erlass der nötigen Bestimmungen über deren Aufgaben und Rechte;
 c.
 die Anordnung von speziellen Massnahmen, insbesondere nach
 Fischsterben, Hochwasserkatastrophen oder Abtrocknung;
-d.
-die Anordnung zur Grundlagenbeschaffung über die Zusammensetzung der Fisch- und Krebsbestände.
-
-2
-
-VI E/31/1
+d. * die Anordnung zur Grundlagenbeschaffung über die Zusammensetzung der Fisch- und Krebsbestände;
+e. * die Regelung von Besatzmassnahmen;
+f. * die Fischereiausbildung.
 Art. 6a *
 
 Kantonale Fischereibehörde
@@ -156,16 +135,15 @@ technische Eingriffe im Sinne von Artikel 8 des Bundesgesetzes;
 b.
 die Anordnung von Massnahmen für technische Anlagen im Sinne der
 Artikel 9 und 10 des Bundesgesetzes;
-c.
-die Information der Bevölkerung über Pflanzen- und Tierwelt in
-Gewässern.
-Art. 7
+c. * die Information der Bevölkerung über Fische und Krebse sowie ihrer
+Lebensräume.
+Art. 7 *
 
-Zuständigkeit des Gemeinderates
+2
 
-1
+……
 
-Dem Gemeinderat obliegt der Vollzug von baulichen Auflagen gemäss Artikel 22 Absatz 2.
+VI E/31/1
 Art. 8 *
 
 Fischereikommission
@@ -199,9 +177,6 @@ die Polizei;
 d.
 die freiwilligen Fischereiaufseher.
 
-3
-
-VI E/31/1
 2. Fischereiausübung
 Art. 11
 
@@ -217,8 +192,7 @@ Patentpflicht
 
 1
 
-Das Recht zur Ausübung der Fischerei in allen übrigen öffentlichen Gewässern wird mit dem Bezug eines Fischereipatentes erworben. Die landrätliche
-Verordnung über die Fischerei legt die Voraussetzungen fest.
+Das Recht zur Ausübung der Fischerei in allen übrigen öffentlichen Gewässern wird mit dem Bezug eines Fischereipatentes erworben. *
 Art. 13
 
 Uferbegehungsrecht
@@ -226,11 +200,16 @@ Uferbegehungsrecht
 1
 
 Die Grundeigentümer haben die Begehung durch die Fischereiberechtigten
-zu dulden, soweit dies für die Ausübung der Fischerei notwendig ist; sie
-sind indessen berechtigt, von den Fischern für daraus entstehende nennenswerte Schäden Ersatz zu fordern.
+zu dulden, soweit dies für die Ausübung der Fischerei notwendig ist; sie sind
+indessen berechtigt, von den Fischern für daraus entstehende nennenswerte Schäden Ersatz zu fordern.
 2
 Hofräume und eingefriedete Gärten dürfen nur mit Einwilligung des Grundeigentümers betreten werden.
+
 3
+
+VI E/31/1
+3
+
 Das zuständige Departement kann zudem auf begründetes Gesuch hin in
 besonderen Fällen dauernde oder zeitlich beschränkte Uferbegehungsverbote erlassen. *
 Art. 14
@@ -252,18 +231,10 @@ Bewirtschaftung
 
 Die Bewirtschaftung der Fischgewässer ist auf einen nachhaltigen Ertrag
 unter Berücksichtigung von Tierschutz und ökologischen Interessen auszurichten.
-Art. 16
-1
+Art. 16 *
 
-Freilaufende Enten und Gänse
+……
 
-Das freie Laufenlassen von Enten und Gänsen in öffentlichen Gewässern
-ist jeweils vom 1. Oktober bis 31. März verboten. Ausgenommen hievon sind
-Gehege, die von der Fischereiverwaltung als zweckmässig beurteilt und entsprechend bewilligt wurden.
-
-4
-
-VI E/31/1
 Art. 17
 
 Grundlagenbeschaffung
@@ -271,12 +242,12 @@ Grundlagenbeschaffung
 1
 
 Wer den Fisch- oder Krebsfang ausübt, hat seine Fangergebnisse nach
-den Angaben der Fischereiverwaltung festzuhalten; ausgenommen hievon
-ist lediglich die Freiangelfischerei.
+den Angaben der Fischereibehörde festzuhalten; ausgenommen hievon ist
+lediglich die Freiangelfischerei. *
 2
 Das zuständige Departement kann das Markieren von Fischen und Krebsen anordnen oder bewilligen. *
 3
-Der Fang markierter Fische und Krebse ist der Fischereiverwaltung umgehend zu melden.
+…… *
 Art. 18
 
 Fischzucht
@@ -290,16 +261,21 @@ Der Betrieb privater Fischbrut- und Aufzuchtanlagen an öffentlichen
 Gewässern kann auf Gesuch hin durch das zuständige Departement unter
 Berücksichtigung entsprechender Auflagen bewilligt werden. *
 Art. 19
+1
 
 Besatzmassnahmen
 
-1
-
 Besatzmassnahmen dürfen im Interesse der natürlichen Artenvielfalt und
 des Bestandes einheimischer Fische, Krebse und Fischnährtiere nur mit der
-Einwilligung der Fischereiverwaltung vorgenommen werden. Vorbehalten
-bleibt die Bewilligung des Bundes für das Einsetzen landes- oder standortfremder Fische und Krebse.
+Einwilligung der Fischereibehörde vorgenommen werden. Vorbehalten bleibt
+die Bewilligung des Bundes für das Einsetzen landes- oder standortfremder
+Fische und Krebse. *
+
+4
+
+VI E/31/1
 2
+
 Standortfremde Fisch- und Krebsarten und -rassen dürfen nicht lebend
 mitgeführt oder in die Gewässer eingesetzt werden.
 Art. 20
@@ -310,11 +286,9 @@ Sonderfänge
 
 Die kantonale Fischereibehörde ist ermächtigt, Sonderfänge in öffentlichen
 Gewässern auch ohne Einhaltung von Schonbestimmungen anzuordnen
-oder zu bewilligen, insbesondere für die Laichgewinnung zur Förderung der
-künstlichen Fischzucht, zum Abfischen von Aufzuchtsgewässern, zum Abfischen vor technischen Eingriffen, zur Bestandesregulierung, zur Bekämpfung von Krankheiten, zur Grundlagenbeschaffung, für fischereibiologische
-Untersuchungen und Expertisen sowie für Ausbildungs- oder für wissenschaftliche Zwecke. *
+oder zu bewilligen. *
 2
-Sie bestimmt die im einzelnen Falle geeigneten Fanggeräte.
+…… *
 Art. 21
 
 Technische Eingriffe
@@ -322,12 +296,7 @@ Technische Eingriffe
 1
 
 Die Bewilligungspflicht für technische Eingriffe richtet sich nach den Artikeln 8, 9 und 10 des Bundesgesetzes.
-
-5
-
-VI E/31/1
 2
-
 Manuelle und maschinelle Arbeiten in und an Fischgewässern bedürfen einer Bewilligung der kantonalen Fischereibehörde. Ihr Beginn ist der kantonalen Fischereibehörde mindestens 14 Tage im Voraus anzuzeigen. *
 3
 Fischgewässer mit Lebensraumdefiziten sind nach Möglichkeit zu verbessern und wieder herzustellen (Revitalisierungspflicht).
@@ -359,6 +328,10 @@ Auskunfts- und Vorzeigepflicht
 
 Den Aufsichtsorganen sind alle für die Fischereiaufsicht sachdienlichen
 Auskünfte zu erteilen sowie die notwendigen Ausweise, Behältnisse und Gerätschaften auf Verlangen vorzuweisen.
+
+5
+
+VI E/31/1
 Art. 25
 
 Haftpflichtrechtliche Bestimmungen
@@ -375,20 +348,16 @@ die aus der Feststellung und Bearbeitung des Schadens erwachsenden Kosten.
 2
 Im Übrigen sind die haftpflichtrechtlichen Bestimmungen der Bundesgesetzgebung anwendbar.
 Art. 26
-1
 
 Strafbestimmungen
 
+1
+
 Übertretungen dieses Gesetzes und der gestützt darauf erlassenen Verordnung, Vorschriften, Beschlüsse und Verfügungen werden, soweit nicht die
-Strafbestimmungen des Bundes zur Anwendung kommen, mit Haft oder
-Busse bestraft.
-6
-
-VI E/31/1
+Strafbestimmungen des Bundes zur Anwendung kommen, mit Busse bestraft. *
 2
-
 Jede Verurteilung wegen Verletzung fischereirechtlicher Vorschriften ist der
-Fischereiverwaltung zu melden.
+Fischereibehörde zu melden. *
 Art. 27 *
 
 Rechtsschutz
@@ -416,15 +385,20 @@ Inkrafttreten
 
 Der Regierungsrat bestimmt nach der Genehmigung des Bundes das Inkrafttreten dieses Gesetzes.
 
-Datum des Inkrafttretens: 1. April 19983)
-(Art. 1, 12, 13 Abs. 3, 20 Abs. 1 genehm. Bundeskanzlei 3. November 2006)
-
 1)
 2)
-3)
+
+6
 
 GS III G/1
 GS VII B/1/1
+
+VI E/31/1
+Datum des Inkrafttretens: 1. April 19981)
+(Art. 1, 12, 13 Abs. 3, 20 Abs. 1 genehm. Bundeskanzlei 3. November 2006)
+
+1)
+
 B des RR vom 24. Februar 1998
 
 7
@@ -612,7 +586,260 @@ totalrevidiert
 
 SBE XI/5 379
 
+04.05.2014
+
+01.09.2014
+
+Art. 1 Abs. 1
+
+geändert
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 1 Abs. 1, a.
+
+aufgehoben
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 1 Abs. 1, b.
+
+aufgehoben
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 1 Abs. 1, c.
+
+aufgehoben
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 1 Abs. 1, d.
+
+aufgehoben
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 1 Abs. 1, e.
+
+aufgehoben
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 2
+
+Sachüberschrift geänd.
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 2 Abs. 1
+
+aufgehoben
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 2 Abs. 3
+
+aufgehoben
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 4 Abs. 2, c.
+
+aufgehoben
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 6 Abs. 1, d.
+
+geändert
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 6 Abs. 1, e.
+
+eingefügt
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 6 Abs. 1, f.
+
+eingefügt
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 6a Abs. 1, c.
+
+geändert
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 7
+
+aufgehoben
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 12 Abs. 1
+
+geändert
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 16
+
+aufgehoben
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 17 Abs. 1
+
+geändert
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 17 Abs. 3
+
+aufgehoben
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 19 Abs. 1
+
+geändert
+
+SBE 2014 39
+
 8
+
+VI E/31/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+04.05.2014
+
+01.09.2014
+
+Art. 20 Abs. 1
+
+geändert
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 20 Abs. 2
+
+aufgehoben
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 26 Abs. 1
+
+geändert
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 26 Abs. 2
+
+geändert
+
+SBE 2014 39
+
+9
 
 VI E/31/1
 
@@ -627,6 +854,86 @@ Inkrafttreten
 
 SBE Fundstelle
 
+Art. 1 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 39
+
+Art. 1 Abs. 1, a.
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 39
+
+Art. 1 Abs. 1, b.
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 39
+
+Art. 1 Abs. 1, c.
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 39
+
+Art. 1 Abs. 1, d.
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 39
+
+Art. 1 Abs. 1, e.
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 39
+
+Art. 2
+
+04.05.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 39
+
+Art. 2 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 39
+
 Art. 2 Abs. 3
 
 07.05.2006
@@ -637,6 +944,16 @@ geändert
 
 SBE X/1 51
 
+Art. 2 Abs. 3
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 39
+
 Art. 4
 
 07.05.2006
@@ -646,6 +963,16 @@ Art. 4
 totalrevidiert
 
 SBE X/1 51
+
+Art. 4 Abs. 2, c.
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 39
 
 Art. 5
 
@@ -667,6 +994,36 @@ totalrevidiert
 
 SBE X/1 51
 
+Art. 6 Abs. 1, d.
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 39
+
+Art. 6 Abs. 1, e.
+
+04.05.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 39
+
+Art. 6 Abs. 1, f.
+
+04.05.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 39
+
 Art. 6a
 
 07.05.2006
@@ -676,6 +1033,26 @@ Art. 6a
 eingefügt
 
 SBE X/1 51
+
+Art. 6a Abs. 1, c.
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 39
+
+Art. 7
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 39
 
 Art. 8
 
@@ -707,6 +1084,16 @@ totalrevidiert
 
 SBE X/1 51
 
+Art. 12 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 39
+
 Art. 13 Abs. 3
 
 07.05.2006
@@ -716,6 +1103,26 @@ Art. 13 Abs. 3
 geändert
 
 SBE X/1 51
+
+Art. 16
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 39
+
+Art. 17 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 39
 
 Art. 17 Abs. 2
 
@@ -727,7 +1134,37 @@ geändert
 
 SBE X/1 51
 
+Art. 17 Abs. 3
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 39
+
 Art. 18 Abs. 2
+
+07.05.2006
+
+07.05.2006
+
+geändert
+
+SBE X/1 51
+
+Art. 19 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 39
+
+Art. 20 Abs. 1
 
 07.05.2006
 
@@ -739,13 +1176,23 @@ SBE X/1 51
 
 Art. 20 Abs. 1
 
-07.05.2006
+04.05.2014
 
-07.05.2006
+01.09.2014
 
 geändert
 
-SBE X/1 51
+SBE 2014 39
+
+Art. 20 Abs. 2
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 39
 
 Art. 21 Abs. 2
 
@@ -777,6 +1224,39 @@ totalrevidiert
 
 SBE XI/5 379
 
+10
+
+VI E/31/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 26 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 39
+
+Art. 26 Abs. 2
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 39
+
 Art. 27
 
 07.05.2006
@@ -797,4 +1277,4 @@ totalrevidiert
 
 SBE XI/5 379
 
-9
+11
