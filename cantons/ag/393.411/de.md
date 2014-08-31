@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "393.411"
 title: "Verordnung zum Hundegesetz"
 lang: "de"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/5971/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/5974/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1567"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Hundegesetz (Hundeverordnung, HuV)
-Vom 7. März 2012 (Stand 1. Mai 2014)
+Vom 7. März 2012 (Stand 1. September 2014)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 5 Abs. 2, 7 Abs. 3, 10 Abs. 4, 11 Abs. 2, 12 Abs. 3, 15 Abs. 3, 16
@@ -77,7 +77,7 @@ deren Polizeiorgane.
 § 4
 Registrierung
 1
-Melde- und Registrierungsstelle im Sinne der TSV für im Kanton Aargau gehaltene Hunde ist die Animal Identity Service AG (ANIS) mit Sitz in Bern.
+Melde- und Registrierungsstelle im Sinne der TSV für im Kanton Aargau gehaltene Hunde ist die Hundedatenbank Amicus 1) 2) mit Sitz in Bern.
 2
 Polizeiorgane und amtliche Tierärztinnen und Tierärzte haben mittels automatisiertem Abrufverfahren Zugang zu den Daten der in Absatz 1 genannten Melde- und
 Registrierungsstelle.
@@ -100,15 +100,23 @@ Es ist verboten, Hunde unbeaufsichtigt frei laufen zu lassen.
 2
 Die mit der Aufsicht über einen Hund betraute Person hat mit allen möglichen
 Mitteln einzugreifen, wenn dieser einen Menschen oder ein Tier angreift.
-§ 7
-Beseitigung des Hundekots
-1
-In Siedlungs- und Landwirtschaftsgebieten sowie auf Strassen und Wegen muss
-der Hundekot aufgenommen und in Abfallbehältern entsorgt werden.
+1)
+
+2)
 
 2
 
+Basiert auf einer Vereinbarung zwischen der Identitas AG (Betreiberin der neuen Hundedatenbank) und der ANIS AG (Betreiberin der bisherigen Hundedatenbank) vom 30. September 2015
+Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+
 393.411
+§ 7
+Beseitigung des Hundekots
+In Siedlungs- und Landwirtschaftsgebieten sowie auf Strassen und Wegen muss
+der Hundekot aufgenommen und in Abfallbehältern entsorgt werden.
+
+1
+
 § 8
 Lärm- und Geruchsbelästigung
 Hunde sind so zu halten, dass Dritte nicht durch übermässigen Lärm oder Gerüche
@@ -156,18 +164,18 @@ b)
 aktueller Strafregisterauszug,
 c)
 Nachweis einer Haftpflichtversicherung mit einer Deckungssumme von mindestens Fr. 1 Mio.,
-d)
-Nachweis einer früheren Hundehaltung,
-e)
-Bestätigung der ausbildenden Person gemäss § 17 über die Eignung als Halterin oder Halter eines Hundes mit erhöhtem Gefährdungspotenzial,
-f)
-aktuelle Belege über die Finanzierung des Lebensunterhalts.
 
 3
 
 393.411
-2
+d)
+e)
 
+Nachweis einer früheren Hundehaltung,
+Bestätigung der ausbildenden Person gemäss § 17 über die Eignung als Halterin oder Halter eines Hundes mit erhöhtem Gefährdungspotenzial,
+f)
+aktuelle Belege über die Finanzierung des Lebensunterhalts.
+2
 Die gesuchstellende Person hat Auskunft zu geben über
 a)
 die Haltebedingungen und die mit der Aufsicht über den Hund hauptsächlich
@@ -358,15 +366,14 @@ Diensthunde: Bescheinigung der vorgesetzten Amtsstelle.
 § 23
 Abgabe an den Kanton
 1
-Die von den Gemeinden an den Kanton zu leistende Abgabe beträgt Fr. 10.– pro
-Hund.
+Die von den Gemeinden an den Kanton zu leistende Abgabe beträgt Fr. 15.– pro
+Hund. *
 2
 Die Gemeinden teilen dem kantonalen Veterinärdienst per 30. September die Anzahl taxpflichtiger Hunde mit. Gestützt darauf wird im November die Abgabe erhoben.
 
 6. Übergangs- und Schlussbestimmungen
 § 24
 Übergangsrecht
-1
 Wer zum Zeitpunkt des Inkrafttretens einen Hund mit erhöhtem Gefährdungspotenzial seit zwei Jahren ohne Beanstandung hält, ist von der Ausbildungspflicht
 gemäss § 12 Abs. 1 lit. a HuG befreit. Die Haltung ist unbeanstandet, wenn keine
 Massnahmen zum Schutz von Menschen und Tieren oder zur Verbesserung der
@@ -375,6 +382,8 @@ Tierhaltung verfügt wurden.
 Wird ein Hund mit erhöhtem Gefährdungspotenzial im Zeitpunkt des Inkrafttretens
 gehalten, kann der kantonale Veterinärdienst die Fristen gemäss § 16 Abs. 2 und 3
 verlängern, wenn der Einzelfall dies gebietet.
+1
+
 7
 
 393.411
@@ -413,6 +422,7 @@ Beschluss
 19.02.2014
 19.02.2014
 19.02.2014
+25.06.2014
 
 Inkrafttreten
 01.05.2014
@@ -424,6 +434,7 @@ Inkrafttreten
 01.05.2014
 01.05.2014
 01.05.2014
+01.09.2014
 
 Element
 § 4 Abs. 3
@@ -435,6 +446,7 @@ Element
 § 22 Abs. 2, lit. a)
 § 22 Abs. 2, lit. b)
 § 22 Abs. 2, lit. c)
+§ 23 Abs. 1
 
 Änderung
 aufgehoben
@@ -443,6 +455,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -457,6 +470,7 @@ AGS 2014/2-3
 AGS 2014/2-3
 AGS 2014/2-3
 AGS 2014/2-3
+AGS 2014/4-8
 
 9
 
@@ -473,6 +487,7 @@ Element
 § 22 Abs. 2, lit. a)
 § 22 Abs. 2, lit. b)
 § 22 Abs. 2, lit. c)
+§ 23 Abs. 1
 
 10
 
@@ -486,6 +501,7 @@ Beschluss
 19.02.2014
 19.02.2014
 19.02.2014
+25.06.2014
 
 Inkrafttreten
 01.05.2014
@@ -497,6 +513,7 @@ Inkrafttreten
 01.05.2014
 01.05.2014
 01.05.2014
+01.09.2014
 
 Änderung
 aufgehoben
@@ -505,6 +522,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -519,6 +537,7 @@ AGS 2014/2-3
 AGS 2014/2-3
 AGS 2014/2-3
 AGS 2014/2-3
+AGS 2014/4-8
 
 SAR 393.411
 Anhang 1
