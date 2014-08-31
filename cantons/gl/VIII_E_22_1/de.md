@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII E/22/1"
 title: "Beschluss über die Ausrichtung von Beiträgen an die Kinderkrippen"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/35024/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/35026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7049"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VIII E/22/1
 Beschluss über die Ausrichtung von Beiträgen an die
 Kinderkrippen
-Vom 5. Mai 1946 (Stand 7. Mai 2006)
+Vom 5. Mai 1946 (Stand 1. September 2014)
 
 (Erlassen von der Landsgemeinde am 5. Mai 1946)
 Art. 1
@@ -30,16 +30,15 @@ ausserhalb ihres Heims nachgehen.
 Art. 3 *
 1
 
-Der Kanton gewährt pro ausgebildete Pflegekraft einen Kantonsbeitrag von
-10 Prozent der Besoldungskosten des Vorjahres.
+Der Kanton gewährt pro ausgebildete Betreuungsperson einen Kantonsbeitrag von 10 Prozent der Besoldungskosten des Vorjahres. *
 2
 Der Beitrag wird ausgerichtet, wenn die Finanzierung der Krippe durch den
-Kantonsbeitrag und die in Artikel 2 erwähnten anderen Subventienten gesichert sowie durch die Zahl der Pflegekinder begründet ist.
+Kantonsbeitrag und die in Artikel 2 erwähnten anderen Subventienten gesichert sowie durch die Zahl der betreuten Kinder begründet ist. *
 Art. 4 *
 1
 
 Der Beitrag kann davon abhängig gemacht werden, ob die Krippen nach
-den Richtlinien des Schweizerischen Krippenverbandes geführt werden.
+den Richtlinien des Verbandes Kindertagesstätten der Schweiz (KiTaS) geführt werden. *
 Art. 4a *
 1
 
@@ -47,20 +46,24 @@ Die Zusicherung der Beiträge erfolgt nach Massgabe des Finanzhaushaltgesetzes1)
 Art. 5
 1
 
-Das Gesetz tritt sofort in Kraft.
-
-Art. 6
-1
-
-Der Regierungsrat erlässt die notwendigen Verordnungen und ist mit dem
-Vollzug beauftragt.
 1)
+
+Das Gesetz tritt sofort in Kraft.
 
 GS VI A/1/2
 
 N 10 567
 
 1
+
+VIII E/22/1
+Art. 6
+1
+
+Der Regierungsrat erlässt die notwendigen Verordnungen und ist mit dem
+Vollzug beauftragt.
+
+2
 
 VIII E/22/1
 
@@ -105,7 +108,37 @@ eingefügt
 
 SBE X/1 79
 
-2
+04.05.2014
+
+01.09.2014
+
+Art. 3 Abs. 1
+
+geändert
+
+SBE 2014 40
+
+04.05.2014
+
+01.09.2014
+
+Art. 3 Abs. 2
+
+geändert
+
+SBE 2014 40
+
+04.05.2014
+
+01.09.2014
+
+Art. 4 Abs. 1
+
+geändert
+
+SBE 2014 40
+
+3
 
 VIII E/22/1
 
@@ -130,6 +163,26 @@ totalrevidiert
 
 SBE V/5 294
 
+Art. 3 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 40
+
+Art. 3 Abs. 2
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 40
+
 Art. 4
 
 02.05.1993
@@ -139,6 +192,16 @@ Art. 4
 totalrevidiert
 
 SBE V/5 294
+
+Art. 4 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 40
 
 Art. 4a
 
@@ -150,4 +213,4 @@ eingefügt
 
 SBE X/1 79
 
-3
+4
