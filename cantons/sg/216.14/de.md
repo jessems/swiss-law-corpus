@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.14"
 title: "Studienordnung der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/82861/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/82869/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16787"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 216.14
 
 Studienordnung der Pädagogischen Hochschule St.Gallen*
-vom 11. April 2008 (Stand 1. September 2012)
+vom 11. April 2008 (Stand 1. September 2014)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 erlässt
@@ -241,8 +241,7 @@ Art. 13
 
 Prüfungsreglemente
 
-Der Rat der Hochschule regelt die Zwischen- und die Diplomprüfungen durch
-Reglement.
+Der Rat der Hochschule regelt die Erbringung von Leistungsnachweisen und Prüfungen durch Reglement.*
 1
 
 Das Reglement regelt insbesondere:
@@ -296,7 +295,7 @@ b) Bachelorabschluss Studiengänge Kindergarten und Primarschule
 
 Der Bachelorabschluss setzt voraus, dass:
 a) die vorgeschriebene Anzahl ECTS-Punkte erworben ist;
-b) die Bachelorprüfung bestanden ist;
+b)* …
 c) die Bachelorarbeit angenommen ist.
 1
 
@@ -321,7 +320,7 @@ b) das Schlusspraktikum bestanden ist;
 5
 
 216.14
-c) die Masterprüfung bestanden ist;
+c)* …
 d) die Masterarbeit angenommen ist.
 Art. 19
 
@@ -490,9 +489,12 @@ Art. 6
 Art. 9
 Gliederungstitel 2.3.
 Art. 12
+Art. 13, Abs. 1
 Art. 14
 Gliederungstitel 2.4.
 Art. 15
+Art. 16, Abs. 1, b)
+Art. 18, Abs. 1, c)
 Art. 20bis
 Art. 20ter
 Gliederungstitel 4.
@@ -523,6 +525,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -550,9 +555,12 @@ nGS-Fundstelle
 47–120
 47–120
 45–87
+2014-064
 47–120
 47–120
 47–120
+2014-064
+2014-064
 47–120
 47–120
 47–120
@@ -580,9 +588,12 @@ Erlassdatum
 14.06.2012
 14.06.2012
 29.04.2010
+18.06.2014
 14.06.2012
 14.06.2012
 14.06.2012
+18.06.2014
+18.06.2014
 14.06.2012
 14.06.2012
 14.06.2012
@@ -610,9 +621,12 @@ keine Angabe
 01.09.2012
 01.09.2012
 keine Angabe
+01.09.2014
 01.09.2012
 01.09.2012
 01.09.2012
+01.09.2014
+01.09.2014
 01.09.2012
 01.09.2012
 01.09.2012
@@ -626,47 +640,33 @@ keine Angabe
 Grunderlass
 geändert
 geändert
-eingefügt
-geändert
-geändert
 
 nGS-Fundstelle
 43–113
 45–87
 45–87
-45–87
-47–120
-47–120
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 11.04.2008
 29.04.2010
 29.04.2010
-29.04.2010
-14.06.2012
-14.06.2012
 
 Vollzugsbeginn
 01.09.2007
 keine Angabe
 keine Angabe
-keine Angabe
-01.09.2012
-01.09.2012
 
 Bestimmung
 Erlass
 Art. 2
 Art. 12
-Art. 23bis
-Erlasstitel
-Art. 1
 
 9
 
 216.14
 Erlassdatum
+29.04.2010
 14.06.2012
 14.06.2012
 14.06.2012
@@ -689,10 +689,16 @@ Erlassdatum
 14.06.2012
 14.06.2012
 14.06.2012
+14.06.2012
+14.06.2012
+18.06.2014
+18.06.2014
+18.06.2014
 
 10
 
 Vollzugsbeginn
+keine Angabe
 01.09.2012
 01.09.2012
 01.09.2012
@@ -715,8 +721,16 @@ Vollzugsbeginn
 01.09.2012
 01.09.2012
 01.09.2012
+01.09.2012
+01.09.2012
+01.09.2014
+01.09.2014
+01.09.2014
 
 Bestimmung
+Art. 23bis
+Erlasstitel
+Art. 1
 Art. 2
 Art. 2bis
 Art. 2ter
@@ -739,19 +753,11 @@ Art. 21
 Art. 23bis
 Gliederungstitel 5.
 Art. 24
+Art. 13, Abs. 1
+Art. 16, Abs. 1, b)
+Art. 18, Abs. 1, c)
 
 Änderungstyp
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
 eingefügt
 geändert
 geändert
@@ -760,11 +766,29 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 
 nGS-Fundstelle
+45–87
 47–120
 47–120
 47–120
@@ -787,3 +811,8 @@ nGS-Fundstelle
 47–120
 47–120
 47–120
+47–120
+47–120
+2014-064
+2014-064
+2014-064
