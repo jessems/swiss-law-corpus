@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.14"
 title: "Studienordnung der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.14/versions/1742/show_as_json"
+version: "2014-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.14/versions/1761/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16787"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studienordnung der Pädagogischen Hochschule St.Gallen\*
 
-vom 11.04.2008 (Stand 01.09.2012)
+vom 11.04.2008 (Stand 01.09.2014)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 
@@ -146,7 +146,7 @@ als Studienordnung:[^2]
 
 ###### Art. 13 Prüfungsreglemente
 
-<sup>1</sup> Der Rat der Hochschule regelt die Zwischen- und die Diplomprüfungen durch Reglement.
+<sup>1</sup> Der Rat der Hochschule regelt die Erbringung von Leistungsnachweisen und Prüfungen durch Reglement.\*
 
 <sup>2</sup> Das Reglement regelt insbesondere:
 
@@ -179,7 +179,7 @@ als Studienordnung:[^2]
 <sup>1</sup> Der Bachelorabschluss setzt voraus, dass:
 
 - a) die vorgeschriebene Anzahl ECTS-Punkte erworben ist;
-- b) die Bachelorprüfung bestanden ist;
+- b)\* …
 - c) die Bachelorarbeit angenommen ist.
 
 ###### Art. 17 c) Bachelorabschluss Studiengänge Sekundarstufe I
@@ -195,7 +195,7 @@ als Studienordnung:[^2]
 
 - a) die vorgeschriebene Anzahl ECTS-Punkte erworben ist;
 - b) das Schlusspraktikum bestanden ist;
-- c) die Masterprüfung bestanden ist;
+- c)\* …
 - d) die Masterarbeit angenommen ist.
 
 ###### Art. 19 e) Teildiplome
@@ -293,9 +293,12 @@ nGS 43–113
 | Art. 9 | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
 | Gliederungstitel 2.3. | eingefügt | 47–120 | 14.06.2012 | 01.09.2012 |
 | Art. 12 | geändert | 45–87 | 29.04.2010 | *keine Angabe* |
+| Art. 13, Abs. 1 | geändert | 2014-064 | 18.06.2014 | 01.09.2014 |
 | Art. 14 | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
 | Gliederungstitel 2.4. | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
 | Art. 15 | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
+| Art. 16, Abs. 1, b) | aufgehoben | 2014-064 | 18.06.2014 | 01.09.2014 |
+| Art. 18, Abs. 1, c) | aufgehoben | 2014-064 | 18.06.2014 | 01.09.2014 |
 | Art. 20<sup>bis</sup> | eingefügt | 47–120 | 14.06.2012 | 01.09.2012 |
 | Art. 20<sup>ter</sup> | eingefügt | 47–120 | 14.06.2012 | 01.09.2012 |
 | Gliederungstitel 4. | eingefügt | 47–120 | 14.06.2012 | 01.09.2012 |
@@ -337,6 +340,9 @@ nGS 43–113
 | 14.06.2012 | 01.09.2012 | Art. 23<sup>bis</sup> | geändert | 47–120 |
 | 14.06.2012 | 01.09.2012 | Gliederungstitel 5. | geändert | 47–120 |
 | 14.06.2012 | 01.09.2012 | Art. 24 | geändert | 47–120 |
+| 18.06.2014 | 01.09.2014 | Art. 13, Abs. 1 | geändert | 2014-064 |
+| 18.06.2014 | 01.09.2014 | Art. 16, Abs. 1, b) | aufgehoben | 2014-064 |
+| 18.06.2014 | 01.09.2014 | Art. 18, Abs. 1, c) | aufgehoben | 2014-064 |
 
 [^1]: sGS 216.0.
 [^2]: nGS 43–113. Von der Regierung genehmigt am 14. Mai 2008, im Amtsblatt veröffentlicht am 26. Mai 2008, ABl 2008, 2019 ff.; in Vollzug ab 1. September 2007.
