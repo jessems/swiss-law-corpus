@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/1"
 title: "Gesetz über das Personalwesen"
 lang: "de"
-version: "2014-06-25"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/1/versions/1010/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/1/versions/1645/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7320"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Personalwesen
 
 (Personalgesetz)
 
-Vom 05.05.2002 (Stand 25.06.2014)
+Vom 05.05.2002 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -175,6 +175,8 @@ Vom 05.05.2002 (Stand 25.06.2014)
 ###### Art. 26 \* Amtsgeheimnis
 
 <sup>1</sup> Wer im Staatsdienst steht, unterliegt dem Amtsgeheimnis. Artikel 27 des Regierungs- und Verwaltungsorganisationsgesetzes[^4] bzw. Artikel 3b des Gerichtsorganisationsgesetzes gilt sinngemäss
+
+<sup>2</sup> Der Regierungsrat kann die Entbindung der zur Verwaltung gehörenden Angestellten vom Amtsgeheimnis im Sinne von Artikel 320 Absatz 2 StGB an eine andere als die für personalrechtliche Entscheide zuständige Behörde übertragen. \*
 
 ###### Art. 27 Nebenberuf, Nebenbeschäftigung und öffentliches Amt
 
@@ -452,6 +454,7 @@ SBE VIII/4 238
 | 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, f. | eingefügt | SBE 2013 19 |
 | 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, g. | eingefügt | SBE 2013 19 |
 | 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, h. | eingefügt | SBE 2013 19 |
+| 04.05.2014 | 01.09.2014 | Art. 26 Abs. 2 | eingefügt | SBE 2014 41 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -469,6 +472,7 @@ SBE VIII/4 238
 | Art. 19 | 01.05.2005 | 01.07.2005 | totalrevidiert | SBE IX/4 215 |
 | Art. 23 | 01.05.2005 | 01.05.2005 | totalrevidiert | SBE IX/4 215 |
 | Art. 26 | 02.05.2004 | 07.05.2006 | totalrevidiert | SBE IX/2 122 |
+| Art. 26 Abs. 2 | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 41 |
 | Art. 28 Abs. 1 | 05.05.2013 | 25.06.2014 | geändert | SBE 2013 19 |
 | Art. 28 Abs. 1, a. | 05.05.2013 | 25.06.2014 | geändert | SBE 2013 19 |
 | Art. 28 Abs. 1, b. | 05.05.2013 | 25.06.2014 | geändert | SBE 2013 19 |
