@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 55"
 title: "Loi sur l’intégration des étrangers"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/173415/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/173416/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31236"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ c) la commission consultative de l’intégration.
 
 Chapitre II Bureau de l’intégration des étrangers(1) et délégué à l’intégration
 Art. 3 Organisation et rattachement administratif
-1 Le bureau est un service rattaché administrativement au secrétariat général du département chargé de l’intégration (ci-après : département).
+1 Le bureau est un service rattaché administrativement à l’office cantonal de la population et des migrations (3).
 2 Il dispose, sous la direction du délégué nommé par le Conseil d’Etat, du personnel adéquat, formé à l’interculturalité, ainsi que des moyens budgétaires et matériels nécessaires à
 l’accomplissement de ses diverses tâches.
 Art. 4 Missions du bureau
@@ -96,7 +96,7 @@ Art. 10 Commission consultative
 1 Il est constitué une commission consultative de 11 à 19 membres.
 
 2 Ses membres sont nommés par le Conseil d’Etat pour une législature.
-3 Elle est présidée par le chef du département.
+3 Elle est présidée par le chef du département chargé de l’intégration (ci‑après : département).
 Art. 11 Composition
 1 La commission est composée de représentants des communes, des partenaires sociaux, d’associations d’étrangers et d’associations ayant pour but l’intégration des étrangers.
 2 Les représentants des associations d’étrangers sont désignés par les Assises de l’intégration.
@@ -150,10 +150,13 @@ Entrée en vigueur
 
 11.11.2008
 04.03.2013
+01.09.2014
 
 11.11.2008
 04.03.2013
+01.09.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2/a, chap. II)
 2. n.t. : rectification selon 7C/1, B 2 05 (4/2e)
+3. n.t. : rectification selon 7C/1, B 2 05 (3/1)
