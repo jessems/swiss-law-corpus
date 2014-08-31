@@ -3,22 +3,22 @@ jurisdiction: "GL"
 number: "VIII A/51/4"
 title: "Verordnung über die Gebühren des Kantonschemikers"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/37222/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/37224/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7378"
 format: "pdf"
 ---
 
 VIII A/51/4
-Gebührentarif des Kantonschemikers
-Vom 21. Oktober 1996 (Stand 1. Januar 1997)
+Verordnung über die Gebühren des Kantonschemikers *
+Vom 21. Oktober 1996 (Stand 1. September 2014)
 
 Der Regierungsrat,
 gestützt auf Artikel 45 des Bundesgesetzes vom 9. Oktober 1992 über
 Lebensmittel und Gebrauchsgegenstände (LMG), auf Artikel 15 der Verordnung vom 1. März 1995 über die Gebühren für die Lebensmittelkontrolle
 (VGLek) und auf Artikel 9 der kantonalen Verordnung vom 20. Dezember
 1995 zum Vollzug des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände und des Bundesgesetzes über den Verkehr mit Giften 1),
-beschliesst:
+verordnet:
 Art. 1
 1
 
@@ -96,7 +96,7 @@ Art. 5
 1
 
 Für Aufwendungen auf dem Gebiet des Vollzugs der Giftgesetzgebung gilt
-dieser Tarif sinngemäss.
+diese Verordnung sinngemäss. *
 Art. 6
 1
 
@@ -105,6 +105,96 @@ Der Tarif kann beim Kantonschemiker eingesehen werden.
 Art. 7
 1
 
-Dieser Gebührentarif tritt am 1. Januar 1997 in Kraft. Er ersetzt den Gebührentarif vom 20. August 1990 für Untersuchungen des kantonalen Lebensmittelinspektorates.
+Diese Verordnung tritt am 1. Januar 1997 in Kraft. Sie ersetzt den Gebührentarif vom 20. August 1990 für Untersuchungen des kantonalen Lebensmittelinspektorates. *
 
 2
+
+VIII A/51/4
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 23
+
+22.04.2014
+
+01.09.2014
+
+Art. 5 Abs. 1
+
+geändert
+
+SBE 2014 23
+
+22.04.2014
+
+01.09.2014
+
+Art. 7 Abs. 1
+
+geändert
+
+SBE 2014 23
+
+3
+
+VIII A/51/4
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 23
+
+Art. 5 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 23
+
+Art. 7 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 23
+
+4
