@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V F/1"
 title: "Gesetz über den Zivilschutz"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20F/1/versions/1015/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20F/1/versions/1652/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7129"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ V F/1
 
 Gesetz über den Zivilschutz
 
-Vom 05.05.2013 (Stand 01.01.2014)
+Vom 05.05.2013 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2013)
 
@@ -21,30 +21,21 @@ Vom 05.05.2013 (Stand 01.01.2014)
 
 ###### Art. 1 Gegenstand
 
-<sup>1</sup> Dieses Gesetz regelt in Vollziehung des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz (BZG) die dem Zivilschutz übertragenen Aufgaben.
+<sup>1</sup> Dieses Gesetz regelt in Vollziehung des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz (BZG) die dem Zivilschutz übertragenen Aufgaben und die Schutzbauten. \*
 
 <sup>2</sup> Es enthält insbesondere Bestimmungen über die Zuständigkeiten, die Organisation, die Führung, die Ausbildung, die Ausrüstung, den Einsatz sowie die Kostentragung.
 
 ###### Art. 2 Kanton, Gemeinden
 
-<sup>1</sup> Der Vollzug der Aufgaben im Bereich des Zivilschutzes erfolgt grundsätzlich durch den Kanton.
+<sup>1</sup> Der Vollzug der Aufgaben im Bereich des Zivilschutzes und der Schutzbauten erfolgt grundsätzlich durch den Kanton. \*
 
 <sup>2</sup> Die Gemeinden unterstützen den Kanton und erfüllen die Aufgaben, die ihnen das Gesetz überträgt.
 
-<sup>3</sup> Der Kanton berücksichtigt beim Vollzug seiner Aufgaben im Bereich des Zivilschutzes die Bedürfnisse der Gemeinden.
+<sup>3</sup> Der Kanton berücksichtigt beim Vollzug seiner Aufgaben die Bedürfnisse der Gemeinden. \*
 
-###### Art. 3 Aufgaben
+<sup>4</sup> Der Regierungsrat kann dem Zivilschutz nach Anhörung der Gemeinden weitere Aufgaben übertragen. \*
 
-<sup>1</sup> Dem Zivilschutz obliegen gemäss Bundesrecht insbesondere folgende Aufgaben:
-
-- a. Schutz der Bevölkerung,
-- b. Betreuung der schutzsuchenden Personen,
-- c. Schutz von Kulturgütern,
-- d. Unterstützung der Führungsorgane und der anderen Partnerorganisationen,
-- e. Instandstellungsarbeiten,
-- f. Einsätze zu Gunsten der Gemeinschaft.
-
-<sup>2</sup> Der Regierungsrat kann dem Zivilschutz nach Anhörung der Gemeinden weitere Aufgaben übertragen.
+###### Art. 3 \* …
 
 # 2. Zivilschutzorganisation
 
@@ -57,7 +48,7 @@ Vom 05.05.2013 (Stand 01.01.2014)
 - c. Ausbildung,
 - d. Zusammenarbeit mit den anderen Partnerorganisationen.
 
-<sup>2</sup> Das zuständige Departement ernennt den Zivilschutzkommandanten und die weiteren Offiziere.
+<sup>2</sup> Das zuständige Departement ernennt den Zivilschutzkommandanten und seine Stellvertreter. \*
 
 ###### Art. 5 Aufnahme, Einteilung
 
@@ -87,7 +78,7 @@ Vom 05.05.2013 (Stand 01.01.2014)
 
 ###### Art. 9 Kontrollführung
 
-<sup>1</sup> Die für die Kontrollführung zuständigen Behörden können zur Erfüllung ihrer gesetzlichen Aufgaben zivilschutzrelevante Daten bearbeiten.
+<sup>1</sup> Die für die Kontrollführung zuständige kantonale Verwaltungsbehörde kann zur Erfüllung ihrer gesetzlichen Aufgaben zivilschutzrelevante Daten bearbeiten. \*
 
 <sup>2</sup> Die Gemeinden stellen die für die Kontrollführung erforderlichen Daten dem Kanton kostenlos zur Verfügung. Die Bekanntgabe kann auch im elektronischen Abrufverfahren erfolgen.
 
@@ -101,7 +92,7 @@ Vom 05.05.2013 (Stand 01.01.2014)
 
 ###### Art. 11 Schutzräume
 
-<sup>1</sup> Das zuständige Departement steuert nach den Vorgaben des Bundes den Schutzraumbau und legt die Ersatzbeiträge fest. Der weitere Vollzug der Aufgaben im Schutzraumbau erfolgt durch die zuständige Behörde.
+<sup>1</sup> Das zuständige Departement steuert nach den Vorgaben des Bundes den Schutzraumbau und legt die Ersatzbeiträge fest. Der weitere Vollzug der Aufgaben im Schutzraumbau erfolgt durch die zuständige kantonale Verwaltungsbehörde. \*
 
 <sup>2</sup> Die Gemeinden sorgen im Falle von zu wenigen Schutzräumen auf ihrem Gebiet dafür, dass öffentliche Schutzräume erstellt werden.
 
@@ -113,7 +104,7 @@ Vom 05.05.2013 (Stand 01.01.2014)
 
 <sup>2</sup> Den Gemeinden obliegen die Erstellung, der Unterhalt und die Sicherstellung der Betriebsbereitschaft der Schutzanlagen.
 
-<sup>3</sup> Bei Kommandoposten der kantonalen Führungsorganisation, geschützten Spitälern und geschützten Sanitätsstellen sowie baulichen Massnahmen zum Schutze der Kulturgüter fallen diese Aufgaben in die Zuständigkeit des Kantons bzw. der Spitalträgerschaft.
+<sup>3</sup> Bei Kommandoposten der kantonalen Führungsorganisation, geschützten Spitälern und geschützten Sanitätsstellen sowie kantonalen Bauten für den Kulturgüterschutz fallen diese Aufgaben in die Zuständigkeit des Kantons bzw. der Spitalträgerschaft. \*
 
 # 4. Finanzierung
 
@@ -161,9 +152,9 @@ Vom 05.05.2013 (Stand 01.01.2014)
 
 <sup>1</sup> Unter Vorbehalt der Bestimmungen in den Artikeln 16 ff. richtet sich das Verfahren in der Rechtspflege nach dem Verwaltungsrechtspflegegesetz.
 
-###### Art. 20 Ausführungsbestimmungen
+###### Art. 20 Weitere Zuständigkeiten \*
 
-<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen, insbesondere legt er die Zuständigkeiten fest, sofern das Gesetz nicht selber eine Stelle ausdrücklich für zuständig erklärt.
+<sup>1</sup> Der Regierungsrat legt die Zuständigkeiten fest, sofern das Gesetz nicht selber eine Stelle ausdrücklich für zuständig erklärt. \*
 
 # 6. Strafen, Massnahmen
 
@@ -171,11 +162,7 @@ Vom 05.05.2013 (Stand 01.01.2014)
 
 <sup>1</sup> Die Strafbarkeit von Widerhandlungen gegen die gesetzlichen Bestimmungen im Bereich des Zivilschutzes richtet sich nach den Artikeln 68 ff. BZG.
 
-###### Art. 22 Störung von Diensten
-
-<sup>1</sup> Bei schwerwiegender Störung der Dienstleistung können Schutzdienstpflichtige vom zuständigen Offizier der Zivilschutzformation weggewiesen werden.
-
-<sup>2</sup> Weggewiesene Schutzdienstpflichtige werden zur Nachholung der Dienstleistung aufgeboten.
+###### Art. 22 \* …
 
 SBE 2013 23
 
@@ -184,9 +171,33 @@ SBE 2013 23
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 05.05.2013 | 01.01.2014 | Erlass | Erstfassung | SBE 2013 23 |
+| 04.05.2014 | 01.09.2014 | Art. 1 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 2 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 2 Abs. 3 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 2 Abs. 4 | eingefügt | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 3 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 4 Abs. 2 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 11 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 12 Abs. 3 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 20 | Sachüberschrift geänd. | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 20 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 22 | aufgehoben | SBE 2014 41 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.05.2013 | 01.01.2014 | Erstfassung | SBE 2013 23 |
+| Art. 1 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 2 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 2 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 2 Abs. 4 | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 41 |
+| Art. 3 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
+| Art. 4 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 9 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 11 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 12 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 20 | 04.05.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 41 |
+| Art. 20 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 22 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
