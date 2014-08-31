@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/393"
 title: "Ordonnance du 23 mai 2012 sur la délivrance des preuves d'origine (ODPO)"
 short: "ODPO"
 lang: "fr"
-version: "2014-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/393/20140401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-393-20140401-fr-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/393/20140901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-393-20140901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la délivrance des preuves d’origine
 946.32
 
 (ODPO)
-du 23 mai 2012 (Etat le 1er avril 2014)
+du 23 mai 2012 (Etat le 1er septembre 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 2, 4, 5 et 7, al. 5, de la loi fédérale du 25 juin 1982
@@ -150,12 +150,13 @@ longues prévues dans les bases juridiques visées à l’art. 1.
 http://secretariat.efta.int, ou sur le site Internet de l’administration des douanes
 www.ezv.admin.ch > Documentation > Prescriptions > D. 30.
 RS 0.632.312.32
-Protocole B relatif à la définition de la notion de produits originaires et aux méthodes de
-coopération administrative: non publié dans le RO; le protocole peut être consulté en
-français et en anglais sur le site Internet du secrétariat de l’AELE http://secretariat.efta.int
-ou sur le site Internet de l’administration des douanes www.ezv.admin.ch > Documentation > Prescriptions > D. 30.
+Prot. B relatif à la définition de la notion de produits originaires et aux méthodes de
+coopération administrative: non publié dans le RO; le Prot. peut être consulté en français
+et en anglais sur le site Internet du secrétariat de l’AELE http://secretariat.efta.int ou sur
+le site Internet de l’administration des douanes www.ezv.admin.ch > Documentation >
+Prescriptions > D. 30.
 RS 0.632.317.581
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avril 2014
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avr. 2014
 (RO 2014 713).
 
 Délivrance des preuves d’origine. O
@@ -225,7 +226,7 @@ c.
 
 à procéder en tout temps et sans préavis à des inspections.
 
-Introduit par le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avril 2014
+Introduit par le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avr. 2014
 (RO 2014 713).
 
 3
@@ -380,18 +381,22 @@ b.
 
 limiter l’autorisation à certains établissements de l’exportateur agréé.
 
+5
+
+946.32
+
+Commerce extérieur
+
+7 Elle rend sa décision sur l’autorisation au plus tard 60 jours après réception de
+
+l’intégralité des documents.12
 Art. 15
 
 Refus de l’autorisation
 
 Si l’exportateur ne remplit pas les conditions d’octroi d’une autorisation, la direction
 d’arrondissement des douanes le lui notifie sur demande par voie de décision.
-5
-
-946.32
 Art. 16
-
-Commerce extérieur
 
 Droits de l’exportateur agréé
 
@@ -446,6 +451,17 @@ Retrait de l’autorisation
 
 direction d’arrondissement des douanes retire l’autorisation à l’exportateur
 agréé lorsque celui-ci:
+
+12
+
+6
+
+Introduit par le ch. I 8 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le
+domaine de l’Administration fédérale des douanes, en vigueur depuis le 1er sept. 2014
+(RO 2014 2051).
+
+Délivrance des preuves d’origine. O
+
 a.
 
 ne remplit plus les conditions énoncées à l’art. 13;
@@ -458,6 +474,8 @@ c.
 
 n’observe pas les conditions et les charges fixées par l’AFD.
 
+946.32
+
 2 Lorsqu’elle envisage de retirer l’autorisation à un exportateur agréé, l’AFD peut lui
 
 accorder un délai approprié afin qu’il puisse prendre les mesures nécessaires pour
@@ -466,13 +484,8 @@ remplir de nouveau les conditions énoncées à l’art. 13 et pouvoir remplir s
 
 teur agréé commet des infractions répétées au droit fédéral, dans la mesure où son
 exécution incombe à l’AFD.
-6
-
-Délivrance des preuves d’origine. O
 
 Section 4
-
-946.32
 
 Infractions
 
@@ -490,7 +503,7 @@ b.
 demande ou établit des preuves d’origine inexactes, charge un tiers de le
 faire ou en utilise;
 
-c.12 ne se conforme pas à l’obligation énoncée à l’art. 5, al. 1, let. b, et 1bis;
+c.13 ne se conforme pas à l’obligation énoncée à l’art. 5, al. 1, let. b, et 1bis;
 d.
 
 refuse à l’AFD les droits énoncés à l’art. 8;
@@ -510,9 +523,23 @@ l’examen préalable.
 négligence, l’amende se monte à 20 000 francs au plus.
 3 Les infractions sont poursuivies et jugées par l’AFD conformément à la loi fédé-
 
-rale du 22 mars 1974 sur le droit pénal administratif13.
+rale du 22 mars 1974 sur le droit pénal administratif14.
 4 La prescription de la poursuite est régie par l’art. 11, al. 2, de la loi fédérale du
+
 22 mars 1974 sur le droit pénal administratif.
+
+13
+14
+
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avr. 2014
+(RO 2014 713).
+RS 313.0
+
+7
+
+946.32
+
+Commerce extérieur
 
 Section 5
 
@@ -529,27 +556,12 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance
 
-du 28 mai 1997 sur l’établissement des preuves d’origine14 est
+du 28 mai 1997 sur l’établissement des preuves d’origine15 est
 
 abrogée.
 2 La modification du droit en vigueur est réglée en annexe.
 
-12
-13
-14
-
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avril 2014
-(RO 2014 713).
-RS 313.0
-[RO 1997 1382, 2005 2289 ch. II, 2006 1079, 2007 1469 annexe 4 ch. 21, 2008 1833
-annexe ch. 2]
-
-7
-
-946.32
 Art. 22
-
-Commerce extérieur
 
 Disposition transitoire
 
@@ -565,7 +577,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2012.
 
+15
+
 8
+
+[RO 1997 1382, 2005 2289 ch. II, 2006 1079, 2007 1469 annexe 4 ch. 21, 2008 1833
+annexe ch. 2]
 
 Délivrance des preuves d’origine. O
 
@@ -574,9 +591,9 @@ Annexe
 (art. 21, al. 2)
 
 Modification du droit en vigueur
-…15
+…16
 
-15
+16
 
 Les mod. peuvent être consultées au RO 2012 3477.
 
