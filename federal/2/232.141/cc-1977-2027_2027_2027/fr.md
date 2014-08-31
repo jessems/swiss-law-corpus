@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027"
 title: "Ordonnance du 19 octobre 1977 relative aux brevets d'invention (Ordonnance sur les brevets, OBI)"
 short: "OBI"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20140101-fr-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20140901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20140901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative aux brevets d’invention
 232.141
 
 (Ordonnance sur les brevets, OBI1)
-du 19 octobre 1977 (Etat le 1er janvier 2014)
+du 19 octobre 1977 (Etat le 1er septembre 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 35b, 40d, al. 5, 40e, al. 5, 50a, al. 4, 56, al. 3, 59c, al. 4, 65, 140l et 141
@@ -33,12 +33,12 @@ Art. 16
 
 Compétence
 
-1 L’Institut fédéral de la propriété intellectuelle (l’Institut) exécute les tâches admi-
+1 L’Institut fédéral de la propriété intellectuelle (IPI)7 exécute les tâches adminis-
 
-nistratives découlant de la loi.
+tratives découlant de la loi.
 2 L’Administration fédérale des douanes est chargée de l’exécution des art. 86a à
 
-86k de la loi et des art. 112 à 112f de la présente ordonnance.7
+86k de la loi et des art. 112 à 112f de la présente ordonnance.8
 Art. 2
 
 Date de présentation des envois postaux
@@ -48,8 +48,6 @@ Date de présentation des envois postaux
 est considéré comme date de présentation. La preuve en est apportée par le timbre à
 date de l’office postal expéditeur, ou par le timbre de l’office postal récepteur, si
 celui de l’office postal expéditeur fait défaut ou est illisible; si le timbre de l’office
-postal récepteur manque également ou s’il est illisible, le jour de la réception de
-
 RO 1977 2027
 1
 Abréviation introduite par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le
@@ -68,6 +66,10 @@ Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5164).
 7
+La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3, de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette mod. dans tout le texte.
+8
 Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
@@ -77,13 +79,16 @@ Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2
 
 Propriété industrielle
 
-l’envoi à l’Institut8 est considéré comme date de présentation. L’expéditeur est
-admis à prouver une date de consignation antérieure.
+postal récepteur manque également ou s’il est illisible, le jour de la réception de
+l’envoi à l’IPI9 est considéré comme date de présentation. L’expéditeur est admis à
+prouver une date de consignation antérieure.
 2 Pour les envois postaux en provenance de l’étranger, la date prise en considération
 
 est celle du premier timbre apposé par un office postal suisse; si le timbre manque
-ou s’il est illisible, c’est le jour de la réception de l’envoi à l’Institut qui est considéré comme date de présentation. L’expéditeur est admis à prouver une date antérieure de réception par un office postal suisse.
-Art. 39
+ou s’il est illisible, c’est le jour de la réception de l’envoi à l’IPI qui est considéré
+comme date de présentation. L’expéditeur est admis à prouver une date antérieure de
+réception par un office postal suisse.
+Art. 310
 
 Signature
 
@@ -91,19 +96,19 @@ Signature
 2 Lorsqu’un document n’est pas valablement signé, la date à laquelle celui-ci a été
 
 présenté est reconnue à condition qu’un document au contenu identique et signé soit
-fourni dans le délai d’un mois suivant l’injonction de l’Institut.
+fourni dans le délai d’un mois suivant l’injonction de l’IPI.
 3 Il n’est pas obligatoire de signer la requête en délivrance du brevet (art. 24) ou du
 
-certificat (art. 127c). L’Institut peut désigner d’autres documents qui ne doivent pas
+certificat (art. 127c). L’IPI peut désigner d’autres documents qui ne doivent pas
 obligatoirement être signés.
 Art. 4
 
 Langue
 
-1 Les écrits adressés à l’Institut doivent être rédigés en allemand, en français ou en
+1 Les écrits adressés à l’IPI doivent être rédigés en allemand, en français ou en
 
 italien (langues officielles).
-2 La langue officielle choisie par le demandeur10 au moment du dépôt constitue la
+2 La langue officielle choisie par le demandeur11 au moment du dépôt constitue la
 
 langue dans laquelle se déroulera la procédure.
 3 La langue choisie initialement pour la rédaction des pièces techniques sera main-
@@ -116,20 +121,19 @@ loi).
 cédure, une traduction dans cette langue peut être exigée.
 5 Les documents remis à titre de preuve, qui ne sont pas rédigés dans une langue
 
-officielle, ne seront pris en considération que s’ils sont accompagnés d’une traduction dans une langue officielle. Les art. 40, al. 2, 45, al. 3, et 75, al. 4, sont réservés.11
+officielle, ne seront pris en considération que s’ils sont accompagnés d’une traduction dans une langue officielle. Les art. 40, al. 2, 45, al. 3, et 75, al. 4, sont réservés.12
 6 Lorsque la traduction d’un document doit être produite et qu’il existe des doutes
 
-quant à son exactitude, l’Institut peut exiger que son exactitude soit attestée dans le
-
-8
+quant à son exactitude, l’IPI peut exiger que son exactitude soit attestée dans le délai
 9
 10
 11
+12
 
 2
 
 Nouvelle expression selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 5164). Il a été tenu compte de cette mod. dans tout le texte.
+1er janv. 1996 (RO 1995 5164). Il a été tenu compte de cette mod. dans tout le texte
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5025).
 Nouvelle expression selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le
@@ -137,34 +141,34 @@ Nouvelle expression selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
-Brevets d’invention. O
-
 232.141
 
-délai imparti à cet effet. Il communique le motif de ses doutes. Si l’attestation n’est
-pas présentée, le document est réputé n’avoir pas été produit.12
+O sur les brevets
+
+imparti à cet effet. Il communique le motif de ses doutes. Si l’attestation n’est pas
+présentée, le document est réputé n’avoir pas été produit.13
 7 Lorsque les pièces d’une demande scindée (art. 57 de la loi), d’une requête en
 
 constitution d’un nouveau brevet (art. 25, 27 et 30 de la loi) ou d’une demande de
 brevet revendiquant un droit de priorité fondé sur un premier dépôt suisse (priorité
 interne, art. 17, al. 1ter, de la loi) ne sont pas rédigées dans la même langue officielle
-que la demande antérieure ou le brevet initial, l’Institut impartit au demandeur ou au
+que la demande antérieure ou le brevet initial, l’IPI impartit au demandeur ou au
 titulaire du brevet un délai jusqu’à l’expiration duquel il peut produire une traduction
-dans cette langue.13
-Art. 4a14
+dans cette langue.14
+Art. 4a15
 
 Communication électronique
 
-1 L’Institut peut autoriser la communication électronique.
+1 L’IPI peut autoriser la communication électronique.
 2 Il détermine les modalités techniques et les publie de façon appropriée.
 
-Art. 4b15
+Art. 4b16
 
 Preuves
 
-1 En cas de doutes fondés quant à l’exactitude d’un écrit, l’Institut peut exiger que
+1 En cas de doutes fondés quant à l’exactitude d’un écrit, l’IPI peut exiger que des
 
-des preuves soient produites.
+preuves soient produites.
 2 Il communique le motif de ses doutes au demandeur, lui donne l’occasion d’y
 
 répondre et lui impartit un délai pour produire les preuves exigées.
@@ -174,24 +178,25 @@ Pluralité de demandeurs
 
 1 Lorsque plusieurs personnes sont cotitulaires d’une demande de brevet, elles doi-
 
-vent soit désigner celle d’entre elles à qui l’Institut peut envoyer chaque communication, ayant effet pour toutes, soit désigner un mandataire commun.
+vent soit désigner celle d’entre elles à qui l’IPI peut envoyer chaque communication,
+ayant effet pour toutes, soit désigner un mandataire commun.
 2 Tant que l’une ou l’autre de ces conditions n’est pas remplie, la personne nommée
 
 la première dans la requête est réputée destinataire des communications au sens de
-l’al. 1. Si l’une des autres personnes soulève une objection, l’Institut invite tous les
+l’al. 1. Si l’une des autres personnes soulève une objection, l’IPI invite tous les
 intéressés à agir conformément à l’al. 1.
-Art. 616
+Art. 617
 
 Impossibilité de notification
 
 Lorsqu’une décision officielle ne peut pas être notifiée au demandeur, au titulaire ou
 au mandataire, elle est publiée.
 
-12
 13
 14
 15
 16
+17
 
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
@@ -221,50 +226,50 @@ Chapitre 2
 
 Représentation
 
-Art. 817
+Art. 818
 
-Relations entre l’Institut et le mandataire
+Relations entre l’IPI et le mandataire
 
-1 Tant que le demandeur ou le titulaire du brevet a un mandataire, l’Institut envoie
+1 Tant que le demandeur ou le titulaire du brevet a un mandataire, l’IPI envoie ses
 
-ses communications exclusivement à ce dernier.
+communications exclusivement à ce dernier.
 2 Il accepte les communications d’un demandeur ou d’un titulaire de brevet repré-
 
 senté.
-Art. 8a18
+Art. 8a19
 
 Procuration
 
-Si le demandeur ou le titulaire du brevet se fait représenter devant l’Institut ou s’il
-doit se faire représenter aux termes de la loi, l’Institut peut exiger une procuration
-écrite.
-Art. 919
+Si le demandeur ou le titulaire du brevet se fait représenter devant l’IPI ou s’il doit
+se faire représenter aux termes de la loi, l’IPI peut exiger une procuration écrite.
+Art. 920
 
 Chapitre 3
 
 Délais
 
-Art. 1020
+Art. 1021
 
 Calcul
 
 1 Les délais se calculent selon la loi fédérale du 20 décembre 1968 sur la procédure
 
-administrative21.
+administrative22.
 2 Lorsqu’un délai est exprimé en mois ou en années, il prend fin le jour du dernier
 
 mois ou de la dernière année dont la date correspond au jour à partir duquel il a
 commencé à courir. Faute d’une date correspondante, le délai prend fin le dernier
-jour du dernier mois.22
+jour du dernier mois.23
 3 Lorsqu’un délai court à partir de la date de priorité et que plusieurs priorités sont
 
 revendiquées, la date de priorité antérieure est déterminante.
-17
+
 18
 19
 20
 21
 22
+23
 
 4
 
@@ -279,11 +284,11 @@ RS 172.021
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
-Brevets d’invention. O
+232.141
+
+O sur les brevets
 
 Art. 11
-
-232.141
 
 Durée
 
@@ -291,7 +296,7 @@ Durée
 
 volume probable de travail du demandeur. Ils seront de deux mois au moins et de
 cinq mois au plus.
-2 …23
+2 …24
 
 Art. 12
 
@@ -302,26 +307,26 @@ Prolongation des délais
 prolongés.
 2 Les autres délais sont prolongés, lorsque la personne qui en demande la prolonga-
 
-tion fait valoir des motifs suffisants avant l’expiration du délai.24
+tion fait valoir des motifs suffisants avant l’expiration du délai.25
 3 Un délai n’est pas suspendu par des demandes de précisions, à moins que la
 
-réponse de l’Institut n’implique le contraire.
-4 …25
+réponse de l’IPI n’implique le contraire.
+4 …26
 
 Art. 13
 
 Conséquences de l’inobservation d’un délai
 
-1 L’inobservation du délai entraîne le rejet de la requête par l’Institut, à moins que la
+1 L’inobservation du délai entraîne le rejet de la requête par l’IPI, à moins que la loi
 
-loi ou la présente ordonnance ne prévoie d’autre conséquence.
+ou la présente ordonnance ne prévoie d’autre conséquence.
 2 Toute communication qui fixe un délai doit indiquer les conséquences qu’entraîne
 
 l’inobservation de celui-ci.
 3 L’inobservation d’un délai ne peut entraîner que les conséquences qui ont été indi-
 
 quées.
-Art. 1426
+Art. 1427
 
 Poursuite de la procédure
 
@@ -329,10 +334,10 @@ Poursuite de la procédure
 
 vants n’ont pas été observés:
 
-23
 24
 25
 26
+27
 
 a.
 
@@ -352,6 +357,9 @@ d.
 les délais à respecter dans le cadre de l’examen lors du dépôt et de l’examen
 quant à la forme (art. 46 à 52);
 
+e.
+
+le délai pour payer la taxe de recherche (art. 53);
 Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5025).
@@ -364,10 +372,6 @@ Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er
 232.141
 
 Propriété industrielle
-
-e.
-
-le délai pour payer la taxe de recherche (art. 53);
 
 f.
 
@@ -394,7 +398,7 @@ le délai pour demander le remboursement des annuités (art. 127m, al. 6);
 k.
 
 le délai pour communiquer le motif du paiement (art. 5, al. 2, du R du
-28 avril 1997 sur les taxes de l’Institut Fédéral de la Propriété Intellectuelle27, ci-après IPI-RT);
+28 avril 1997 sur les taxes de l’IPI28, ci-après IPI-RT);
 
 l.
 
@@ -402,8 +406,7 @@ le délai pour rétablir la couverture du compte courant (art. 7, al. 3, IPI-RT)
 
 2 Si l’une de ces conditions n’est pas remplie, la demande de poursuite de la procé-
 
-dure est rejetée. Avant de rejeter la demande, l’Institut doit donner l’occasion au
-requérant de se prononcer, dans un délai raisonnable, sur le rejet envisagé.
+dure est rejetée. Avant de rejeter la demande, l’IPI doit donner l’occasion au requérant de se prononcer, dans un délai raisonnable, sur le rejet envisagé.
 Art. 15
 
 Réintégration en l’état antérieur
@@ -412,7 +415,7 @@ a. Forme et contenu de la demande
 1 La demande de réintégration en l’état antérieur (art. 47 de la loi) contiendra un
 exposé des faits sur lesquels elle repose. Dans le délai requis pour présenter la
 demande, l’acte omis sera intégralement exécuté. Si l’une de ces conditions n’est pas
-remplie, la demande de réintégration sera déclarée irrecevable.28
+remplie, la demande de réintégration sera déclarée irrecevable.29
 2 La taxe de réintégration doit être payée.
 
 Art. 16
@@ -421,21 +424,21 @@ b. Examen de la demande
 
 1 Si la taxe de réintégration n’a pas été payée au moment où la demande a été intro-
 
-duite, l’Institut impartit au demandeur un délai supplémentaire pour effectuer le
-paiement.29
+duite, l’IPI impartit au demandeur un délai supplémentaire pour effectuer le paiement.30
 2 Si les faits exposés à l’appui de la demande ne sont pas rendus vraisemblables,
 
-l’Institut impartit un délai au demandeur pour remédier au défaut. Si les motifs
-invoqués sont insuffisants, il rejette la demande. Avant de rejeter la demande, il doit
-donner l’occasion au requérant de se prononcer, dans un délai raisonnable, sur le
-rejet envisagé.30
+l’IPI impartit un délai au demandeur pour remédier au défaut. Si les motifs invoqués
+sont insuffisants, il rejette la demande. Avant de rejeter la demande, il doit donner
+l’occasion au requérant de se prononcer, dans un délai raisonnable, sur le rejet
+envisagé.31
 3 Si la demande est acceptée, la taxe de réintégration peut être restituée au deman-
 
 deur en tout ou en partie.
-27
+
 28
 29
 30
+31
 
 6
 
@@ -447,21 +450,21 @@ Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
-Brevets d’invention. O
+232.141
+
+O sur les brevets
 
 Chapitre 4
 
 Taxes
 
-Art. 1731
+Art. 1732
 
 Règlement sur les taxes
 
-232.141
-
 Le montant des taxes prévues par la loi et la présente ordonnance ainsi que les
-modalités de paiement sont fixés dans l’IPI-RT32.
-Art. 17a33
+modalités de paiement sont fixés dans l’IPI-RT33.
+Art. 17a34
 
 Genres de taxes
 
@@ -479,17 +482,14 @@ c.
 
 la taxe d’examen;
 
-d.
-
-…34
-
+d.35 …
 e.
 
 les annuités.
 
-2 …35
+2 …36
 
-Art. 1836
+Art. 1837
 
 Annuités
 a. Echéance en général
@@ -497,16 +497,15 @@ a. Echéance en général
 1 Pour toute demande de brevet et pour tout brevet, les annuités sont payables
 
 d’avance chaque année dès le début de la quatrième année qui suit le dépôt de la
-demande.37
+demande.38
 2 Les annuités échoient le dernier jour du mois au cours duquel la date de dépôt a été
 
-attribuée à la demande de brevet.38
+attribuée à la demande de brevet.39
 3 Elles sont payables au plus tard le dernier jour des six mois qui suivent l’échéance;
 
 une surtaxe est perçue si le paiement intervient après le dernier jour du troisième
-mois suivant l’échéance.39
+mois suivant l’échéance.40
 
-31
 32
 33
 34
@@ -515,6 +514,7 @@ mois suivant l’échéance.39
 37
 38
 39
+40
 
 Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
 (RO 1999 1443).
@@ -535,7 +535,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er
 7
 
 232.141
-Art. 18a40
+Art. 18a41
 
 Propriété industrielle
 
@@ -552,7 +552,7 @@ tant et l’échéance des annuités sont établis d’après la date du dépôt
 
 licitant la constitution du nouveau brevet seront payées dans les six mois à compter
 de cette date; une surtaxe sera perçue lorsque le paiement a lieu durant les trois derniers mois.
-Art. 18b41
+Art. 18b42
 
 c. Délai de paiement non respecté
 
@@ -560,32 +560,32 @@ c. Délai de paiement non respecté
 
 est rejetée; un brevet pour lequel une annuité échue n’a pas été payée à temps est
 radié du registre.
-2 L’Institut radie le brevet avec effet à la date d’échéance de l’annuité non payée;
+2 L’IPI radie le brevet avec effet à la date d’échéance de l’annuité non payée; lorsque
 
-lorsque le brevet n’est délivré qu’après cette date, il est radié avec effet à la date de
-sa délivrance. Le titulaire est avisé de la radiation.
-Art. 18c42
+le brevet n’est délivré qu’après cette date, il est radié avec effet à la date de sa délivrance. Le titulaire est avisé de la radiation.
+Art. 18c43
 
 d. Paiement anticipé
 
 1 Les annuités ne peuvent être payées plus de deux mois avant leur échéance.
-2 Si l’Institut radie un brevet, il restitue l’annuité non encore échue.
+2 Si l’IPI radie un brevet, il restitue l’annuité non encore échue.
 
-Art. 18d43
+Art. 18d44
 
 e. Rappel du paiement
 
-L’Institut attire l’attention du demandeur ou du titulaire du brevet sur l’échéance
-d’une annuité et lui indique le terme du délai de paiement ainsi que les conséquences
-de l’inobservation de ce délai.44 A la demande du demandeur ou du titulaire du
-brevet, l’Institut peut également adresser des avis aux tiers qui effectuent régulièrement les paiements pour le compte du demandeur ou du titulaire du brevet. Aucun
-avis n’est expédié à l’étranger.
+L’IPI attire l’attention du demandeur ou du titulaire du brevet sur l’échéance d’une
+annuité et lui indique le terme du délai de paiement ainsi que les conséquences de
+l’inobservation de ce délai.45 A la demande du demandeur ou du titulaire du brevet,
+l’IPI peut également adresser des avis aux tiers qui effectuent régulièrement les
+paiements pour le compte du demandeur ou du titulaire du brevet. Aucun avis n’est
+expédié à l’étranger.
 
-40
 41
 42
 43
 44
+45
 
 8
 
@@ -600,48 +600,49 @@ Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5025).
 
-Brevets d’invention. O
-
 232.141
 
-Art. 1945
-Art. 19a46
+O sur les brevets
+
+Art. 1946
+Art. 19a47
 Art. 20
 
 Restitution
 
-Lorsqu’une demande de brevet est retirée ou rejetée dans sa totalité, l’Institut restitue les taxes suivantes:
+Lorsqu’une demande de brevet est retirée ou rejetée dans sa totalité, l’IPI restitue les
+taxes suivantes:
 a.
 
 toute annuité payée d’avance, non encore échue;
 
-b.47
+b.48
 
 …
 
-c.48 la taxe de recherche aux conditions énoncées à l’art. 54, al. 4;
-d.49 la taxe d’examen, pour autant que l’Institut n’ait pas encore commencé
-l’examen quant au fond.
+c.49 la taxe de recherche aux conditions énoncées à l’art. 54, al. 4;
+d.50 la taxe d’examen, pour autant que l’IPI n’ait pas encore commencé l’examen
+quant au fond.
 
 Titre 2
 Chapitre 1
 
-La demande50
+La demande51
 Généralités
 
-Art. 2151
+Art. 2152
 
 Pièces requises
 
 Toute personne qui veut obtenir un brevet doit déposer les pièces suivantes:
 
-45
 46
 47
 48
 49
 50
 51
+52
 
 a.
 
@@ -696,7 +697,7 @@ Correction d’erreurs
 1 Les fautes d’expression ou de transcription et les erreurs contenues dans les pièces
 
 de la demande peuvent être corrigées sur requête ou d’office; les art. 37 et 52 sont
-réservés.52
+réservés.53
 2 La correction de la description, des revendications ou des dessins n’est autorisée
 
 que s’il est manifeste que la partie erronée ne signifiait point autre chose.
@@ -705,11 +706,11 @@ Chapitre 2
 
 Requête en délivrance du brevet
 
-Art. 2353
+Art. 2354
 
 Forme
 
-La requête doit être présentée au moyen d’un formulaire agréé par l’Institut.
+La requête doit être présentée au moyen d’un formulaire agréé par l’IPI.
 Art. 24
 
 Contenu
@@ -729,21 +730,21 @@ c.
 les nom et prénom ou la raison sociale ou de commerce, le domicile ou le
 siège et l’adresse du demandeur;
 
-d.54 un bordereau des pièces présentées;
-e.55 …
+d.55 un bordereau des pièces présentées;
+e.56 …
 2 La requête doit en outre contenir:
 
-a.56 lorsque le demandeur n’a ni domicile ni siège en Suisse, son domicile de
+a.57 lorsque le demandeur n’a ni domicile ni siège en Suisse, son domicile de
 notification en Suisse;
-abis.57 lorsque le demandeur a constitué un mandataire, son nom, son adresse, ainsi que, le cas échéant, son domicile de notification en Suisse;
+abis.58 lorsque le demandeur a constitué un mandataire, son nom, son adresse, ainsi que, le cas échéant, son domicile de notification en Suisse;
 
-52
 53
 54
 55
 56
 57
 58
+59
 
 10
 
@@ -751,7 +752,7 @@ b.
 
 lorsqu’il y a pluralité de demandeurs, la désignation du destinataire;
 
-c.58
+c.59
 
 lorsqu’il s’agit d’une demande scindée, sa désignation comme telle ainsi que
 le numéro de la demande antérieure et la date de dépôt revendiquée;
@@ -770,9 +771,9 @@ Introduite par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
-Brevets d’invention. O
-
 232.141
+
+O sur les brevets
 
 d.
 
@@ -797,7 +798,7 @@ les pièces techniques. Le début de chacune de ces parties doit figurer sur une
 2 Les pièces techniques doivent être produites en trois exemplaires.
 3 Elles doivent se prêter à une reproduction directe ainsi qu’électronique, en particu-
 
-lier par scannage.59 Les feuilles ne doivent pas être pliées et ne doivent être utilisées
+lier par scannage.60 Les feuilles ne doivent pas être pliées et ne doivent être utilisées
 que d’un seul côté.
 4 Elles doivent être remises sur papier souple, blanc, lisse, mat et durable, de format
 
@@ -815,15 +816,15 @@ indélébile.
 8 La description, les revendications et l’abrégé ne doivent pas comporter de dessins.
 9 Les unités de mesure doivent être exprimées selon les prescriptions de l’ordon-
 
-nance du 23 novembre 1994 sur les unités60; d’autres unités de mesure peuvent être
+nance du 23 novembre 1994 sur les unités61; d’autres unités de mesure peuvent être
 utilisées pour des indications supplémentaires. Pour les formules mathématiques et
-chimiques, il y a lieu d’utiliser les symboles en usage dans le domaine considéré.61
+chimiques, il y a lieu d’utiliser les symboles en usage dans le domaine considéré.62
 10 En règle générale, seuls doivent être utilisés les termes, signes et symboles techniques communément admis dans le domaine considéré. La terminologie et les
 signes utilisés dans la demande de brevet doivent être uniformes.
 
-59
 60
 61
+62
 
 Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
 (RO 1999 1443).
@@ -837,10 +838,10 @@ Nouvelle teneur selon le ch. II de l’O du 7 déc. 2012, en vigueur depuis le 1
 
 Propriété industrielle
 
-11 Dans la mesure où l’Institut accepte que les pièces techniques lui soient remises
+11 Dans la mesure où l’IPI accepte que les pièces techniques lui soient remises par
+voie électronique (art. 4a), il peut définir des exigences qui s’écartent de celles
+énoncées dans le présent chapitre; il publie celles-ci de façon appropriée.63
 
-par voie électronique (art. 4a), il peut définir des exigences qui s’écartent de celles
-énoncées dans le présent chapitre; il publie celles-ci de façon appropriée.62
 Art. 26
 
 Description
@@ -848,11 +849,11 @@ Description
 1 La description commence par un titre qui consiste en une désignation technique
 
 claire et concise de l’invention. Le titre ne contient aucune dénomination fantaisiste.
-Le titre définitif est fixé d’office.63
-2 …64
+Le titre définitif est fixé d’office.64
+2 …65
 3 L’introduction décrit l’invention en des termes permettant de comprendre le pro-
 
-blème technique et sa solution.65
+blème technique et sa solution.66
 4 La description comprendra une énumération des figures représentées dans les des-
 
 sins et indiquera brièvement le contenu de chaque figure.
@@ -862,16 +863,16 @@ celle-ci ne soit suffisamment exposée d’une autre manière.
 6 Dans la mesure où cela n’est pas évident, la description doit expliquer comment
 
 l’objet de l’invention peut être utilisé industriellement.
-7 et 8 …66
+7 et 8 …67
 
-Art. 2767
+Art. 2768
 
 Liste de séquences
 
 1 Lorsque des séquences de nucléotides ou d’acides aminés sont exposées dans la
 
 demande de brevet, la description doit contenir une liste de séquences établie selon
-la norme prescrite à l’annexe C des instructions administratives du Traité de coopération du 19 juin 1970 en matière de brevets (PCT)68.
+la norme prescrite à l’annexe C des instructions administratives du Traité de coopération du 19 juin 1970 en matière de brevets (PCT)69.
 2 Une liste de séquences déposée après la date de dépôt ne fait pas partie de la des-
 
 cription.
@@ -883,13 +884,13 @@ Dessins
 
 ni être encadrée.
 
-62
 63
 64
 65
 66
 67
 68
+69
 
 12
 
@@ -905,24 +906,24 @@ Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er
 (RO 2008 2585).
 RS 0.232.141.1
 
-Brevets d’invention. O
-
 232.141
+
+O sur les brevets
 
 2 Les dessins doivent être exécutés en lignes et traits indélébiles, uniformément épais
 et bien délimités, sans couleurs ni lavis; ils doivent se prêter immédiatement à la
-publication ou à la reproduction électronique.69
+publication ou à la reproduction électronique.70
 3 Les coupes sont indiquées par des hachures qui ne doivent pas entraver la lecture
 
 des signes de référence et des lignes directrices.
 4 L’échelle des dessins et leur exécution graphique doivent être telles que la repro-
 
 duction photographique ou électronique permette d’en distinguer sans peine tous les
-détails.70 Si l’échelle figure sur un dessin, elle doit être représentée graphiquement;
+détails.71 Si l’échelle figure sur un dessin, elle doit être représentée graphiquement;
 d’autres indications de grandeur ne sont généralement pas admises.
 5 Les chiffres, lettres et signes de référence figurant dans les dessins doivent être
 
-simples et clairs.71
+simples et clairs.72
 6 Les signes de référence utilisés dans les dessins doivent correspondre à ceux qui
 
 sont utilisés dans la description ou les revendications.
@@ -936,13 +937,13 @@ posées sans perte de place. Elles doivent être numérotées consécutivement e
 9 Les dessins ne doivent pas contenir de texte; sont seulement admis de courtes indi-
 
 cations ou des mots-clés qui rendent le dessin plus compréhensible et sont exprimés
-dans la même langue que la demande.72
+dans la même langue que la demande.73
 Art. 29
 
 Revendications
 
 1 Les revendications doivent indiquer les caractéristiques techniques de l’invention.
-2 Les revendications doivent être rédigées de manière claire et aussi concise que possible.73
+2 Les revendications doivent être rédigées de manière claire et aussi concise que possible.74
 3 Elles doivent être ordonnées de manière systématique, claire et logique.
 4 Elles ne doivent, en règle générale, pas contenir de renvois à la description ou aux
 
@@ -951,11 +952,11 @@ la description» ou «comme illustré dans la figure … des dessins».
 5 Les signes de référence qui, dans les dessins, renvoient aux caractéristiques tech-
 
 niques de l’invention, seront reportés, entre parenthèses, dans les revendications, si
-69
 70
 71
 72
 73
+74
 
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
@@ -978,7 +979,7 @@ la compréhension de celles-ci s’en trouve facilitée. Ils n’ont pas pour ef
 les revendications.
 6 Les revendications doivent être numérotées consécutivement en chiffres arabes.
 
-Art. 3074
+Art. 3075
 
 Revendications indépendantes
 
@@ -996,11 +997,11 @@ un moyen de mise en œuvre de ce procédé, une revendication pour le produit
 en résultant, et une revendication, soit pour une application de ce procédé,
 soit une utilisation de ce produit;
 
-b.75 outre une première revendication pour un produit ou un dispositif: une
+b.76 outre une première revendication pour un produit ou un dispositif: une
 revendication pour un procédé de fabrication de ce produit ou de ce dispositif, une revendication pour un moyen de mise en œuvre de ce procédé et une
 revendication pour une utilisation de ce produit ou de ce dispositif.
-c.76 …
-Art. 3177
+c.77 …
+Art. 3178
 
 Revendications dépendantes
 
@@ -1013,7 +1014,7 @@ qu’elle a pour objet.
 tes, pour autant qu’elle les énumère de façon claire et exhaustive.
 3 Toutes les revendications dépendantes doivent être groupées de façon claire.
 
-Art. 31a78
+Art. 31a79
 
 Taxe de revendication
 
@@ -1021,11 +1022,11 @@ Les dix premières revendications formulées dans une demande de brevet sont
 exemptes de taxes; une taxe de revendication est due pour chaque revendication
 supplémentaire.
 
-74
 75
 76
 77
 78
+79
 
 14
 
@@ -1039,31 +1040,31 @@ Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1
 Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
-Brevets d’invention. O
+232.141
+
+O sur les brevets
 
 Art. 32
-
-232.141
 
 Forme et contenu de l’abrégé
 
 1 L’abrégé contient l’information technique permettant d’apprécier s’il y a lieu de
 
-consulter le fascicule de la demande ou le fascicule de brevet.79
+consulter le fascicule de la demande ou le fascicule de brevet.80
 2 L’abrégé doit comprendre un résumé de ce qui est exposé et indiquer les princi-
 
-paux usages de l’invention.80
+paux usages de l’invention.81
 3 Lorsque les pièces techniques contiennent des formules chimiques propres à carac-
 
 tériser l’invention, l’une de ces dernières au moins doit figurer dans l’abrégé; ses
-symboles seront expliqués.81
+symboles seront expliqués.82
 4 Lorsque
 
 les pièces techniques comportent des dessins propres à caractériser
 l’invention, l’un de ceux-ci au moins est désigné pour être repris dans l’abrégé; les
-signes de référence les plus importants de ce dessin figurent dans l’abrégé.82
+signes de référence les plus importants de ce dessin figurent dans l’abrégé.83
 
-5 Toute figure choisie doit se prêter à la reproduction photographique ou électronique permettant d’en distinguer tous les détails même en cas de réduction.83
+5 Toute figure choisie doit se prêter à la reproduction photographique ou électronique permettant d’en distinguer tous les détails même en cas de réduction.84
 6 L’abrégé ne comportera pas plus de cent cinquante mots.
 
 Art. 33
@@ -1071,13 +1072,13 @@ Art. 33
 Abrégé définitif
 
 1 La teneur définitive de l’abrégé est arrêtée d’office.
-2 …84
+2 …85
 
 Chapitre 4
 
 La mention de l’inventeur
 
-Art. 3485
+Art. 3486
 
 Forme
 
@@ -1088,13 +1089,13 @@ nom et prénom ainsi que son adresse.
 
 déjà dans la requête.
 
-79
 80
 81
 82
 83
 84
 85
+86
 
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
@@ -1123,14 +1124,14 @@ Délai
 
 elle peut encore l’être dans un délai de seize mois à compter de la date de dépôt ou
 de la date de priorité.
-2 L’Institut impartit au demandeur qui présente une demande scindée (art. 57 de la
+2 L’IPI impartit au demandeur qui présente une demande scindée (art. 57 de la loi)
 
-loi) un délai de deux mois pour produire la mention de l’inventeur, lorsque le délai
-prévu à l’al. 1 n’expire pas plus tard.
-3 Si la mention de l’inventeur n’est pas produite en temps utile, l’Institut rejette la
+un délai de deux mois pour produire la mention de l’inventeur, lorsque le délai prévu
+à l’al. 1 n’expire pas plus tard.
+3 Si la mention de l’inventeur n’est pas produite en temps utile, l’IPI rejette la de-
 
-demande de brevet.
-Art. 3686
+mande de brevet.
+Art. 3687
 Art. 37
 
 Rectification
@@ -1138,10 +1139,10 @@ Rectification
 1 Le demandeur ou le titulaire du brevet peut demander la rectification de la mention
 
 de l’inventeur. A cette demande sera jointe la déclaration de consentement de la
-personne mentionnée à tort comme inventeur.87
+personne mentionnée à tort comme inventeur.88
 2 Si la personne mentionnée à tort comme inventeur figure déjà dans les publications
-de l’Institut ou est déjà inscrite au registre des brevets, la rectification est également
-inscrite au registre et publiée.88
+de l’IPI ou est déjà inscrite au registre des brevets, la rectification est également
+inscrite au registre et publiée.89
 3 Une fois produite, la mention de l’inventeur n’est pas restituée.
 
 Art. 38
@@ -1150,21 +1151,22 @@ Renonciation à être mentionné
 
 1 La renonciation de l’inventeur à être mentionné dans le registre des brevets et dans
 
-les publications de l’Institut n’est prise en considération que si le demandeur présente à l’Institut une déclaration de renonciation de l’inventeur au plus tard dans les
-seize mois à compter de la date de dépôt ou de priorité.89
+les publications de l’IPI n’est prise en considération que si le demandeur présente à
+l’IPI une déclaration de renonciation de l’inventeur au plus tard dans les seize mois à
+compter de la date de dépôt ou de priorité.90
 2 La déclaration de renonciation doit contenir le numéro de référence de la demande
 
-de brevet, être datée et munie de la signature de l’inventeur.90
+de brevet, être datée et munie de la signature de l’inventeur.91
 3 Lorsque la déclaration de renonciation n’est rédigée ni dans une langue officielle ni
 
-en anglais, une traduction dans l’une de ces langues doit être jointe.91
+en anglais, une traduction dans l’une de ces langues doit être jointe.92
 
-86
 87
 88
 89
 90
 91
+92
 
 16
 
@@ -1180,13 +1182,13 @@ Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
-Brevets d’invention. O
-
 232.141
+
+O sur les brevets
 
 4 La déclaration de renonciation qui satisfait aux prescriptions ainsi que la mention
 de l’inventeur sont classées à part; l’existence de ces titres est mentionnée dans le
-dossier.92
+dossier.93
 
 Chapitre 5
 Section 1
@@ -1194,7 +1196,7 @@ Section 1
 Priorité et immunité dérivée d’une exposition
 Priorité
 
-Art. 3993
+Art. 3994
 
 Déclaration de priorité
 
@@ -1223,7 +1225,7 @@ correction entraîne une modification de cette date, dans les seize mois à comp
 la date de priorité la plus ancienne corrigée si ce délai expire avant; la correction
 peut être déposée au plus tard à l’expiration du quatrième mois à compter de la date
 de dépôt.
-Art. 39a94
+Art. 39a95
 
 Déclaration de priorité en cas de priorité interne
 
@@ -1242,9 +1244,9 @@ Document de priorité
 
 1 Le document de priorité comprend:
 
-92
 93
 94
+95
 
 Introduit par le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987
 (RO 1986 1448).
@@ -1277,25 +1279,26 @@ tion en sera produite dans l’une de ces langues.
 présenter pour une demande de brevet et de s’y référer à temps pour les autres. La
 référence au document de priorité a les mêmes effets que la production de celui-ci.
 4 Le document de priorité doit être produit dans le délai de seize mois à compter de
-la date de priorité. Si le délai n’est pas observé, le droit de priorité s’éteint.95
+la date de priorité. Si le délai n’est pas observé, le droit de priorité s’éteint.96
 5 L’attestation mentionnée à l’al. 1, let. a, n’est pas nécessaire lorsque le premier
 
 dépôt a eu lieu ou a produit ses effets dans l’un des pays qui accorde la réciprocité à
-la Suisse; le droit de l’Institut d’exiger l’attestation aux fins de l’examen quant au
-fond est réservé.
+la Suisse; le droit de l’IPI d’exiger l’attestation aux fins de l’examen quant au fond
+est réservé.
 5bis Il n’est pas nécessaire de produire un document de priorité et, le cas échéant, une
-traduction dans une langue officielle au sens des al. 1 et 2 si l’Institut a accès à ces
-documents dans une base de données électronique qu’il accepte à cet effet.96
+traduction dans une langue officielle au sens des al. 1 et 2 si l’IPI a accès à ces
+documents dans une base de données électronique qu’il accepte à cet effet.97
 6 Lorsque la demande de brevet revendique une priorité interne, l’indication du
 
 numéro de la première demande de brevet a les mêmes effets que la production du
-document de priorité.97
+document de priorité.98
 Art. 41
 
 Pièces de priorité complémentaires
 
 S’il ressort du document de priorité que le dépôt sur lequel se fonde la priorité
-revendiquée ne constitue que partiellement un premier dépôt au sens de la Convention de Paris du 20 mars 1883 pour la protection de la propriété industrielle98, l’Institut peut exiger la remise de pièces de dépôts antérieurs, nécessaires pour élucider les
+revendiquée ne constitue que partiellement un premier dépôt au sens de la Convention de Paris du 20 mars 1883 pour la protection de la propriété industrielle99, l’IPI
+peut exiger la remise de pièces de dépôts antérieurs, nécessaires pour élucider les
 faits.
 Art. 42
 
@@ -1307,10 +1310,10 @@ et qu’elles sont groupées en Suisse dans une seule demande de brevet, il peut
 remis, aux conditions prévues à l’art. 17 de la loi, autant de déclarations de priorité
 qu’il y a eu de dépôts.
 
-95
 96
 97
 98
+99
 
 18
 
@@ -1322,11 +1325,11 @@ Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1
 (RO 1995 3660).
 RS 0.232.01/.04
 
-Brevets d’invention. O
-
 232.141
 
-2 L’al. 1 s’applique également lorsqu’une priorité interne est revendiquée.99
+O sur les brevets
+
+2 L’al. 1 s’applique également lorsqu’une priorité interne est revendiquée.100
 
 Art. 43
 
@@ -1335,23 +1338,23 @@ Priorité en cas de demandes scindées
 1 En cas de scission de la demande (art. 57 de la loi), la priorité revendiquée vala-
 
 blement pour la demande antérieure vaut également pour une demande scindée, pour
-autant que le demandeur ne renonce pas au droit de priorité.100 L’art. 57, al. 2, de la
-loi est réservé.101
+autant que le demandeur ne renonce pas au droit de priorité.101 L’art. 57, al. 2, de la
+loi est réservé.102
 2 Lorsque plusieurs priorités ont été revendiquées (art. 42), le demandeur doit spéci-
 
 fier celles qui ont trait à la demande scindée.
-3 L’Institut impartit au demandeur un délai de deux mois pour produire le document
+3 L’IPI impartit au demandeur un délai de deux mois pour produire le document de
 
-de priorité (art. 40), lorsque le délai prévu à l’art. 40, al. 4, n’expire pas plus tard.
-4 Les al. 1 et 2 s’appliquent également lorsqu’une priorité interne est revendiquée.102
+priorité (art. 40), lorsque le délai prévu à l’art. 40, al. 4, n’expire pas plus tard.
+4 Les al. 1 et 2 s’appliquent également lorsqu’une priorité interne est revendiquée.103
 
-Art. 43a103
+Art. 43a104
 
 Document de priorité pour le premier dépôt en Suisse
 
-1 L’Institut établit sur requête un document de priorité pour le premier dépôt suisse.
+1 L’IPI établit sur requête un document de priorité pour le premier dépôt suisse. Sont
 
-Sont déterminantes les pièces techniques déposées initialement (art. 46d).
+déterminantes les pièces techniques déposées initialement (art. 46d).
 2 Il établit un document de priorité au plus tôt à compter du moment où la date de
 
 dépôt a été attribuée définitivement et n’est plus susceptible d’être modifiée en vertu
@@ -1381,11 +1384,11 @@ une déclaration relative à la présentation effective de l’invention.
 munité dérivée de l’exposition s’éteint.
 3 L’art. 43, al. 1 et 2, s’applique par analogie aux demandes scindées.
 
-99
 100
 101
 102
 103
+104
 
 Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
 (RO 1995 3660).
@@ -1436,7 +1439,7 @@ l’invention.
 duction dans l’une de ces langues doit être produite.
 4 L’art. 43, al. 3, s’applique par analogie aux demandes scindées.
 
-Chapitre 6104
+Chapitre 6105
 Indications de la source des ressources génétiques et
 des savoirs traditionnels
 Art. 45a
@@ -1445,18 +1448,18 @@ Art. 45a
 savoirs traditionnels au sens de l’art. 49a de la loi.
 2 Par source au sens de l’al. 1 on entend notamment:
 
-104
+105
 
 a.
 
 le pays fournisseur des ressources génétiques au sens des art. 2 et 15 de la
-Convention du 5 juin 1992 sur la diversité biologique105;
+Convention du 5 juin 1992 sur la diversité biologique106;
 
 b.
 
 le système multilatéral au sens de l’art. 10, al. 2, du Traité international du
 3 novembre 2001 sur les ressources phytogénétiques pour l’alimentation et
-l’agriculture106;
+l’agriculture107;
 
 c.
 
@@ -1477,16 +1480,16 @@ la littérature scientifique.
 
 Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-105 RS 0.451.43
-106 RS 0.910.6
+106 RS 0.451.43
+107 RS 0.910.6
 
 20
 
-Brevets d’invention. O
-
 232.141
 
-Chapitre 7107 Dépôt de matière biologique
+O sur les brevets
+
+Chapitre 7108 Dépôt de matière biologique
 Art. 45b
 
 Obligation de dépôt
@@ -1519,11 +1522,13 @@ Institutions de dépôt reconnues
 
 les qui ont acquis ce statut conformément à l’art. 7 du Traité de Budapest du 28 avril
 1977 sur la reconnaissance internationale du dépôt des micro-organismes aux fins de
-la procédure en matière de brevets (Traité de Budapest)108.
-2 L’Institut peut reconnaître d’autres établissements comme institutions de dépôt à
+la procédure en matière de brevets (Traité de Budapest)109.
+2 L’IPI
 
+peut reconnaître d’autres établissements comme institutions de dépôt à
 condition qu’ils garantissent une conservation et une remise des échantillons
 conformes à la présente ordonnance, qu’ils jouissent d’une reconnaissance scientifique et qu’ils soient indépendants du demandeur et du déposant sur les plans juridique, économique et organisationnel.
+
 3 Il tient une liste des institutions de dépôt reconnues.
 
 Art. 45d
@@ -1540,11 +1545,11 @@ la date de priorité.
 déposant a communiqué qu’il existe un droit de consultation du dossier ou qu’il a
 demandé la publication anticipée de la demande de brevet.
 
-107
+108
 
 Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-108 RS 0.232.145.1
+109 RS 0.232.145.1
 
 21
 
@@ -1573,10 +1578,10 @@ Accès à la matière biologique
 1 L’institution de dépôt rend la matière biologique déposée accessible à toute per-
 
 sonne qui en fait la requête par la remise d’un échantillon.
-2 L’accès à la matière biologique doit être requis auprès de l’Institut. Celui-ci trans-
+2 L’accès à la matière biologique doit être requis auprès de l’IPI. Celui-ci transmet
 
-met une copie de la requête à l’institution de dépôt et au demandeur ou au titulaire
-du brevet ainsi qu’au déposant lorsque le dépôt a été effectué par un tiers.
+une copie de la requête à l’institution de dépôt et au demandeur ou au titulaire du
+brevet ainsi qu’au déposant lorsque le dépôt a été effectué par un tiers.
 3 Avant la publication du fascicule de la demande (art. 60), sont autorisés à obtenir
 
 des échantillons:
@@ -1605,26 +1610,26 @@ déposée a été rendue accessible conformément à l’art. 45e, l’accès à
 réglé aux al. 3 et 4 est limité, sur demande du déposant et pendant 20 ans à compter
 de la date de dépôt de la demande de brevet, à la remise d’un échantillon à un expert
 indépendant désigné par le requérant.
-6 Le déposant présente les requêtes mentionnées aux al. 4 et 5 à l’Institut au plus tard
+6 Le déposant présente les requêtes mentionnées aux al. 4 et 5 à l’IPI au plus tard 17
 
-17 mois après la date de dépôt ou de priorité.
+mois après la date de dépôt ou de priorité.
 7 Peut être désignée comme expert toute personne physique:
 
 22
 
 a.
 
-reconnue comme tel par l’Institut;
+reconnue comme tel par l’IPI;
 
 b.
 
 sur laquelle le requérant et le déposant sont tombés d’accord.
 
-Brevets d’invention. O
+232.141
+
+O sur les brevets
 
 Art. 45g
-
-232.141
 
 Déclaration d’engagement
 
@@ -1660,7 +1665,7 @@ Nouveau dépôt de matière biologique
 1 Si de la matière biologique déposée cesse d’être accessible auprès de l’institution
 
 de dépôt, il est licite de procéder, à la demande de cette dernière, à un nouveau dépôt
-selon des conditions identiques à celles prévues par le Traité de Budapest109.
+selon des conditions identiques à celles prévues par le Traité de Budapest110.
 2 La
 
 matière biologique doit être déposée dans les trois mois à compter de la
@@ -1676,12 +1681,12 @@ Art. 45j
 
 Dépôt selon le Traité de Budapest
 
-En cas de dépôt selon le Traité de Budapest110, la déclaration de mise à disposition,
+En cas de dépôt selon le Traité de Budapest111, la déclaration de mise à disposition,
 la déclaration d’engagement et la durée de conservation sont régies exclusivement
 par ce traité et par le règlement d’exécution du 28 avril 1977 du Traité de Budapest
 
-109
 110
+111
 
 RS 0.232.145.1
 RS 0.232.145.1
@@ -1693,11 +1698,11 @@ RS 0.232.145.1
 Propriété industrielle
 
 sur la reconnaissance internationale du dépôt des micro-organismes aux fins de la
-procédure en matière de brevets111.
+procédure en matière de brevets112.
 
 Titre 3
 Examen de la demande de brevet
-112
+113
 Chapitre 1
 Examen lors du dépôt et examen quant à la forme
 Art. 46
@@ -1745,8 +1750,8 @@ rieure, une copie de cette demande doit être produite, de même qu’une traduc
 dans une langue officielle dans les cas où elle n’est pas rédigée dans une langue
 officielle. L’art. 50, al. 4, est réservé. Il n’est pas nécessaire de produire une copie de
 la demande antérieure et, le cas échéant, une traduction dans une langue officielle si
-l’Institut peut les consulter dans une base de données électronique qu’il accepte à cet
-effet ou si la demande antérieure a été déposée auprès de l’Institut dans une langue
+l’IPI peut les consulter dans une base de données électronique qu’il accepte à cet
+effet ou si la demande antérieure a été déposée auprès de l’IPI dans une langue
 officielle.
 Art. 46a
 
@@ -1755,12 +1760,11 @@ Examen lors du dépôt
 1 S’il ressort de l’examen des pièces déposées qu’elles ne remplissent pas les condi-
 
 tions minimales énoncées à l’art. 46, al. 1, let. a et c, le cas échéant en relation avec
-l’art. 46, al. 3, l’Institut ne les considère pas comme une demande.
+l’art. 46, al. 3, l’IPI ne les considère pas comme une demande.
 2 Si les pièces déposées ne remplissent pas les autres conditions énoncées à l’art. 46,
 
-l’Institut notifie les défauts constatés au demandeur à condition de disposer des
-111
-112
+l’IPI notifie les défauts constatés au demandeur à condition de disposer des informa112
+113
 
 24
 
@@ -1768,28 +1772,25 @@ RS 0.232.145.11
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
-Brevets d’invention. O
-
 232.141
 
-informations pour le joindre. Le demandeur peut remédier aux défauts dans les trois
-mois à compter du dépôt des pièces. Si les pièces ont été déposées en plusieurs
-parties, le délai court à partir du moment où la première partie a été déposée.
+O sur les brevets
+
+tions pour le joindre. Le demandeur peut remédier aux défauts dans les trois mois à
+compter du dépôt des pièces. Si les pièces ont été déposées en plusieurs parties, le
+délai court à partir du moment où la première partie a été déposée.
 3 Lorsque les conditions énoncées à l’art. 46 ne sont pas remplies après l’expiration
 
-du délai prévu à l’al. 2, l’Institut ne considère pas les pièces déposées comme une
-demande. Il le notifie au demandeur en lui indiquant les raisons et lui renvoie les
+du délai prévu à l’al. 2, l’IPI ne considère pas les pièces déposées comme une demande. Il le notifie au demandeur en lui indiquant les raisons et lui renvoie les
 pièces déposées à condition de disposer des informations pour le joindre.
 Art. 46b
 
 Certificat de dépôt
 
-1 Une fois la date de dépôt fixée, l’Institut délivre un certificat de dépôt au deman-
-
-deur.
+1 Une fois la date de dépôt fixée, l’IPI délivre un certificat de dépôt au demandeur.
 2 Lorsque la date de dépôt visée à l’art. 46c, al. 2 et 5, est modifiée ultérieurement,
+l’IPI le notifie au demandeur.
 
-l’Institut le notifie au demandeur.
 Art. 46c
 
 Parties manquantes de la description ou dessins manquants
@@ -1813,7 +1814,7 @@ en totalité dans la demande antérieure dont la priorité est revendiquée;
 
 b.
 
-si les pièces déposées contiennent un renvoi à la demande antérieure, et
+si les pièces déposées contiennent un renvoi à la demande antérieure; et
 
 c.
 
@@ -1826,14 +1827,15 @@ y préciser à quel endroit dans la demande antérieure se trouvent les parties 
 délai prévu à l’al. 1, une copie de la demande antérieure et une traduction dans une
 langue officielle si elle n’est pas rédigée dans une langue officielle. Il n’est pas
 nécessaire de produire une copie de la demande antérieure et, le cas échéant, une
-traduction dans une langue officielle si l’Institut peut les consulter dans une base de
+traduction dans une langue officielle si l’IPI peut les consulter dans une base de
 données électronique qu’il accepte à cet effet ou si la demande antérieure a été
-déposée auprès de l’Institut dans une langue officielle.
-5 Le demandeur peut requérir dans un délai d’un mois après que l’Institut a délivré le
+déposée auprès de l’IPI dans une langue officielle.
+5 Le demandeur peut requérir dans un délai d’un mois après que l’IPI a délivré le
 
 certificat de dépôt (art. 46b) que les parties manquantes de la description ou les
 dessins manquants qu’il a déposés conformément à l’al. 2 soient considérés comme
 non existants en vue de maintenir la date de dépôt.
+
 25
 
 232.141
@@ -1849,15 +1851,16 @@ Art. 46e
 
 Demande scindée
 
-Lorsqu’une demande scindée est conforme à l’art. 57, al. 1, let. a et b, de la loi,
-l’Institut admet que la date de dépôt revendiquée subsiste à bon droit aussi longtemps que l’examen quant au fond n’aboutit pas à une autre conclusion.
+Lorsqu’une demande scindée est conforme à l’art. 57, al. 1, let. a et b, de la loi, l’IPI
+admet que la date de dépôt revendiquée subsiste à bon droit aussi longtemps que
+l’examen quant au fond n’aboutit pas à une autre conclusion.
 Art. 47
 
 Examen quant à la forme
 
-Parallèlement à l’examen des conditions pour l’attribution de la date de dépôt,
-l’Institut vérifie:
-a.113 si un domicile de notification en Suisse doit être indiqué (art. 48);
+Parallèlement à l’examen des conditions pour l’attribution de la date de dépôt, l’IPI
+vérifie:
+a.114 si un domicile de notification en Suisse doit être indiqué (art. 48);
 b.
 
 si une requête en délivrance d’un brevet, si au moins une revendication et un
@@ -1876,13 +1879,13 @@ e.
 si les pièces techniques satisfont aux prescriptions qui ne concernent pas leur
 contenu (art. 50).
 
-Art. 48114
+Art. 48115
 
 Domicile de notification en Suisse
 
 1 Lorsque le demandeur non domicilié ou sans siège en Suisse n’a pas indiqué de
 
-domicile de notification en Suisse (art. 13 de la loi), l’Institut l’invite à le faire ou à
+domicile de notification en Suisse (art. 13 de la loi), l’IPI l’invite à le faire ou à
 indiquer le nom d’un mandataire ayant un domicile de notification en Suisse
 (art. 48a, al. 2, de la loi) dans un délai de trois mois à compter du dépôt des pièces.
 2 Si les pièces ont été déposées en plusieurs parties, le délai prévu à l’al. 1 court à
@@ -1895,35 +1898,35 @@ Requête en délivrance d’un brevet
 1 Lorsque le formulaire prévu à cet effet (art. 23) n’a pas été utilisé pour la requête
 
 en délivrance du brevet ou que la requête ne satisfait pas aux prescriptions (art. 24),
-l’Institut invite le demandeur à remédier aux défauts dans le délai prévu à l’al. 2, à
+l’IPI invite le demandeur à remédier aux défauts dans le délai prévu à l’al. 2, à
 condition de disposer des informations pour le joindre.
 2 Le demandeur peut remédier aux défauts dans les trois mois à compter du dépôt
 
 des pièces. Si les pièces ont été déposées en plusieurs parties, le délai court à partir
 du moment où la première partie a été déposée.
-113
+114
 
 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
-114 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
+115 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
 
 26
 
-Brevets d’invention. O
+232.141
+
+O sur les brevets
 
 Art. 48b
-
-232.141
 
 Revendications
 
 1 Lorsque le demandeur n’a pas déposé de revendications et que la demande de
 
 brevet ne comporte aucun renvoi à une demande antérieure au sens de l’art. 46, al. 3,
-indiquant qu’elle remplace également les revendications, l’Institut l’invite à déposer
-une ou plusieurs revendications dans le délai prévu à l’al. 2, à condition de disposer
-des informations pour le joindre.
+indiquant qu’elle remplace également les revendications, l’IPI l’invite à déposer une
+ou plusieurs revendications dans le délai prévu à l’al. 2, à condition de disposer des
+informations pour le joindre.
 2 Le demandeur peut déposer une ou plusieurs revendications dans les trois mois à
 
 compter du dépôt des pièces. Si les pièces ont été déposées en plusieurs parties, le
@@ -1932,31 +1935,32 @@ Art. 48c
 
 Abrégé
 
-1 Lorsque le demandeur n’a pas déposé d’abrégé, l’Institut l’invite à le faire dans le
+1 Lorsque le demandeur n’a pas déposé d’abrégé, l’IPI l’invite à le faire dans le délai
 
-délai prévu à l’al. 2, à condition de disposer des informations pour le joindre.
+prévu à l’al. 2, à condition de disposer des informations pour le joindre.
 2 Le demandeur peut déposer l’abrégé dans les trois mois à compter du dépôt des
 
 pièces. Si les pièces ont été déposées en plusieurs parties, le délai court à partir du
 moment où la première partie a été déposée.
 3 Si le délai prévu à l’al. 2 n’est pas observé et si la demande de brevet ne fait pas
 
-l’objet d’un rejet pour un autre motif, l’Institut rédige un abrégé contre indemnisation des frais.
+l’objet d’un rejet pour un autre motif, l’IPI rédige un abrégé contre indemnisation
+des frais.
 4 Il arrête d’office la teneur de l’abrégé aux fins de publier la demande de brevet.
 
 Art. 48d
 
 Mention de l’inventeur
 
-Lorsque le demandeur n’a pas mentionné d’inventeur, l’Institut l’invite à produire la
+Lorsque le demandeur n’a pas mentionné d’inventeur, l’IPI l’invite à produire la
 mention de l’inventeur dans le délai applicable en vertu de l’art. 35.
 Art. 49
 
 Taxe de dépôt
 
-1Lorsque le demandeur n’a pas payé la taxe de dépôt, l’Institut l’invite à le faire dans
+1Lorsque le demandeur n’a pas payé la taxe de dépôt, l’IPI l’invite à le faire dans le
 
-le délai prévu à l’al. 2, à condition de disposer des informations pour le joindre.
+délai prévu à l’al. 2, à condition de disposer des informations pour le joindre.
 2 Le demandeur peut payer la taxe de dépôt dans les trois mois à compter du dépôt
 
 des pièces. Si les pièces ont été déposées en plusieurs parties, le délai court à partir
@@ -1965,7 +1969,7 @@ Art. 50
 
 Vices de forme des pièces techniques
 
-1 Dans l’examen des pièces techniques, l’Institut vérifie:
+1 Dans l’examen des pièces techniques, l’IPI vérifie:
 
 a.
 
@@ -1986,7 +1990,7 @@ et 2).
 
 Propriété industrielle
 
-2 Lorsque les pièces techniques ne satisfont pas aux prescriptions, l’Institut invite le
+2 Lorsque les pièces techniques ne satisfont pas aux prescriptions, l’IPI invite le
 
 demandeur à remédier aux défauts constatés dans le délai prévu à l’al. 3, à condition
 de disposer des informations pour le joindre.
@@ -1996,8 +2000,8 @@ des pièces. Si les pièces ont été déposées en plusieurs parties, le délai
 du moment où la première partie a été déposée.
 4 Lorsque les pièces techniques d’un premier dépôt suisse sont rédigées en anglais,
 
-mais qu’elles satisfont par ailleurs aux prescriptions, l’Institut peut impartir un délai
-de seize mois à compter de la date de dépôt ou de priorité pour le dépôt d’une traduction dans une langue officielle.
+mais qu’elles satisfont par ailleurs aux prescriptions, l’IPI peut impartir un délai de
+seize mois à compter de la date de dépôt ou de priorité pour le dépôt d’une traduction dans une langue officielle.
 Art. 51
 
 Modifications des pièces techniques
@@ -2005,29 +2009,29 @@ Modifications des pièces techniques
 1 Une fois la date de dépôt attribuée, les seules modifications pouvant encore être
 
 apportées aux pièces techniques jusqu’au début de l’examen quant au fond sont
-celles requises par l’Institut ou celles auxquelles le demandeur est autorisé en vertu
-de la présente ordonnance.
+celles requises par l’IPI ou celles auxquelles le demandeur est autorisé en vertu de la
+présente ordonnance.
 2 Le demandeur peut modifier une fois les revendications de sa propre initiative dans
 
 les seize mois à compter de la date de dépôt ou de priorité. A cet effet, il doit déposer, dans ledit délai, une version corrigée des revendications modifiées.
-3 L’Institut renvoie au demandeur les modifications des pièces techniques présentées
-par dérogation aux al. 1 et 2.
+3 L’IPI renvoie au demandeur les modifications des pièces techniques présentées par
 
+dérogation aux al. 1 et 2.
 Art. 52
 
 Examen d’autres pièces
 
-1 L’Institut invite le demandeur à corriger les défauts auxquels il est possible de
+1 L’IPI invite le demandeur à corriger les défauts auxquels il est possible de remé-
 
-remédier que présentent des déclarations de priorité ou des documents de priorité
-remis en temps voulu et, s’il le faut, à produire la traduction du document de priorité
-(art. 40, al. 2) et des pièces concernant une demande antérieure (art. 41). Si le
-demandeur ne donne pas suite à l’invitation, le droit de priorité s’éteint.
+dier que présentent des déclarations de priorité ou des documents de priorité remis
+en temps voulu et, s’il le faut, à produire la traduction du document de priorité (art.
+40, al. 2) et des pièces concernant une demande antérieure (art. 41). Si le demandeur
+ne donne pas suite à l’invitation, le droit de priorité s’éteint.
 2 L’al. 1 s’applique par analogie à la déclaration et aux pièces concernant l’immunité
 
 dérivée d’une exposition (art. 44 et 45).
 
-Chapitre 2115 Rapport sur l’état de la technique
+Chapitre 2116 Rapport sur l’état de la technique
 Section 1
 A la requête du demandeur
 Art. 53
@@ -2036,23 +2040,23 @@ Requête et paiement de la taxe de recherche
 
 1 Contre paiement de la taxe de recherche, le demandeur peut requérir, dans les
 
-quatorze mois à compter de la date de dépôt ou, s’il a revendiqué une priorité, suivant la date de priorité, que l’Institut établisse un rapport sur l’état de la technique.
+quatorze mois à compter de la date de dépôt ou, s’il a revendiqué une priorité, suivant la date de priorité, que l’IPI établisse un rapport sur l’état de la technique.
 L’inobservation de ce délai entraîne l’extinction de son droit.
-115
+116
 
 28
 
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
-Brevets d’invention. O
-
 232.141
+
+O sur les brevets
 
 2 Si la taxe de recherche n’a pas été versée au moment où la requête a été présentée,
 
-le demandeur doit la payer dans les deux mois suivant l’invitation de l’Institut ou
-dans les quatorze mois à compter de la date de dépôt ou de priorité si ce délai expire
+le demandeur doit la payer dans les deux mois suivant l’invitation de l’IPI ou dans
+les quatorze mois à compter de la date de dépôt ou de priorité si ce délai expire
 avant. La requête est réputée présentée seulement lorsque la taxe de recherche a été
 payée.
 Art. 53a
@@ -2062,48 +2066,49 @@ Paiement des taxes de revendication
 1 Si les pièces techniques contiennent plus de dix revendications, le demandeur doit
 
 payer les taxes de revendication pour les revendications surnuméraires (art. 31a)
-dans les deux mois suivant l’invitation de l’Institut ou dans les quatorze mois à
-compter de la date de dépôt ou de priorité si ce délai expire avant.
-2 En cas de non-paiement ou de paiement partiel, l’Institut ne prend pas en considération, pour la recherche, les revendications surnuméraires en partant de la dernière.
-Il établit le rapport sur l’état de la technique sur la base des revendications restantes.
+dans les deux mois suivant l’invitation de l’IPI ou dans les quatorze mois à compter
+de la date de dépôt ou de priorité si ce délai expire avant.
+2 En cas de non-paiement ou de paiement partiel, l’IPI ne prend pas en considéra-
 
+tion, pour la recherche, les revendications surnuméraires en partant de la dernière. Il
+établit le rapport sur l’état de la technique sur la base des revendications restantes.
 Art. 54
 
 Base du rapport sur l’état de la technique
 
-1 L’Institut établit le rapport sur l’état de la technique en se fondant sur les pièces
+1 L’IPI établit le rapport sur l’état de la technique en se fondant sur les pièces tech-
 
-techniques, modifiées le cas échéant en vertu des art. 46 à 50. L’art. 53a, al. 2, est
-réservé.
-2 Sur requête, l’Institut peut accepter d’établir le rapport sur la base de pièces techni-
+niques, modifiées le cas échéant en vertu des art. 46 à 50. L’art. 53a, al. 2, est réservé.
+2 Sur requête, l’IPI peut accepter d’établir le rapport sur la base de pièces techniques
 
-ques rédigées en anglais, à condition qu’elles satisfassent aux autres exigences
-énoncées aux art. 46 à 50. Il communique avec le demandeur dans la langue officielle choisie par celui-ci.
+rédigées en anglais, à condition qu’elles satisfassent aux autres exigences énoncées
+aux art. 46 à 50. Il communique avec le demandeur dans la langue officielle choisie
+par celui-ci.
 3 Lorsqu’une priorité est revendiquée ou corrigée après la présentation de la requête
 
 visée à l’art. 53, elle n’est pas prise en considération pour les recherches sur l’état de
 la technique.
-4 L’Institut établit le rapport sur l’état de la technique à condition que la demande de
+4 L’IPI établit le rapport sur l’état de la technique à condition que la demande de
 
 brevet n’ait été ni retirée ni rejetée au moment de la présentation de la requête visée
-à l’art. 53. Si la demande de brevet est retirée ou rejetée ultérieurement et si l’Institut
-n’a pas encore commencé les recherches, il n’établit pas de rapport et restitue la taxe
-de recherche.
+à l’art. 53. Si la demande de brevet est retirée ou rejetée ultérieurement et si l’IPI n’a
+pas encore commencé les recherches, il n’établit pas de rapport et restitue la taxe de
+recherche.
 Art. 54a
 
 Liste de séquences
 
-Si l’invention qui doit faire l’objet des recherches concerne des séquences de nucléotides ou d’acides aminés, l’Institut peut exiger du demandeur qu’il lui fournisse sous
-une forme électronique une liste des séquences établie selon la norme prescrite à
-l’annexe C des instructions administratives du PCT116.
+Si l’invention qui doit faire l’objet des recherches concerne des séquences de nucléotides ou d’acides aminés, l’IPI peut exiger du demandeur qu’il lui fournisse sous une
+forme électronique une liste des séquences établie selon la norme prescrite à
+l’annexe C des instructions administratives du PCT117.
 Art. 55
 
 Contenu du rapport sur l’état de la technique
 
-1 Le rapport sur l’état de la technique énumère les documents que l’Institut a réussi à
+1 Le rapport sur l’état de la technique énumère les documents que l’IPI a réussi à
 
 déterminer au terme de ses recherches au moment de l’établissement du rapport et
-116
+117
 
 RS 0.232.141.1
 
@@ -2116,8 +2121,8 @@ Propriété industrielle
 qui peuvent aider à apprécier si l’invention objet de la demande de brevet est nouvelle et si elle ne découle pas d’une manière évidente de l’état de la technique.
 2 Les documents sont énumérés en relation avec les revendications auxquelles ils se
 
-rapportent. Si nécessaire, l’Institut met en évidence les parties déterminantes de
-chaque document.
+rapportent. Si nécessaire, l’IPI met en évidence les parties déterminantes de chaque
+document.
 3 Le rapport sur l’état de la technique fait la distinction entre:
 
 a.
@@ -2136,15 +2141,15 @@ les documents qui ont été publiés après la date de dépôt.
 5 Il indique le code de classement de l’invention objet de la demande de brevet selon
 
 la Classification internationale des brevets instituée par l’Arrangement de Strasbourg
-du 24 mars 1971117.
+du 24 mars 1971118.
 Art. 56
 
 Recherches incomplètes sur l’état de la technique
 
 Lorsqu’il estime qu’il n’est pas en mesure d’effectuer une recherche significative sur
 l’état de la technique sur la base de l’objet revendiqué considéré entièrement ou en
-partie, l’Institut le consigne dans une déclaration motivée ou établit, dans la mesure
-où c’est possible, un rapport partiel sur l’état de la technique. La déclaration ou le
+partie, l’IPI le consigne dans une déclaration motivée ou établit, dans la mesure où
+c’est possible, un rapport partiel sur l’état de la technique. La déclaration ou le
 rapport partiel sont publiés à la place du rapport sur l’état de la technique.
 Art. 57
 
@@ -2152,14 +2157,14 @@ Absence d’unité
 
 1 Lorsqu’il estime que la demande de brevet ne remplit pas les conditions d’unité de
 
-l’invention, l’Institut établit un rapport sur l’état de la technique pour les parties de
-la demande de brevet qui se rapportent à l’invention ou à la pluralité d’inventions au
+l’invention, l’IPI établit un rapport sur l’état de la technique pour les parties de la
+demande de brevet qui se rapportent à l’invention ou à la pluralité d’inventions au
 sens de l’art. 52, al. 2, de la loi mentionnées en premier lieu dans les revendications.
 2 Il informe le demandeur qu’il doit payer, dans le délai imparti, une taxe de recher-
 
 che pour chaque invention supplémentaire s’il souhaite que le rapport de recherche
-porte sur une ou plusieurs inventions supplémentaires. Le délai imparti par l’Institut
-va de deux semaines au moins à six semaines au plus.
+porte sur une ou plusieurs inventions supplémentaires. Le délai imparti par l’IPI va
+de deux semaines au moins à six semaines au plus.
 3 Le rapport est établi pour les parties de la demande qui se rapportent aux inven-
 
 tions pour lesquelles le demandeur a payé les taxes de recherche.
@@ -2167,16 +2172,18 @@ Art. 58
 
 Transmission du rapport sur l’état de la technique
 
-Une fois le rapport sur l’état de la technique établi, l’Institut le transmet sans délai au
+Une fois le rapport sur l’état de la technique établi, l’IPI le transmet sans délai au
 demandeur en y joignant une copie de tous les documents mentionnés dans le rapport.
 
-117
+118
 
 30
 
 RS 0.232.143.1
 
-Brevets d’invention. O
+232.141
+
+O sur les brevets
 
 Section 2
 
@@ -2186,14 +2193,11 @@ Art. 59
 
 Requête et paiement de la taxe de recherche
 
-232.141
-
 1 Si aucun rapport sur l’état de la technique au sens des art. 53 à 58 ni aucune
 
 recherche de type international au sens des art. 126 et 127 n’ont été requis, toute
 personne habilitée à requérir la consultation du dossier en vertu de l’art. 90 peut
-demander à l’Institut d’établir un rapport sur l’état de la technique moyennant le
-paiement d’une taxe.
+demander à l’IPI d’établir un rapport sur l’état de la technique moyennant le paiement d’une taxe.
 2 La requête n’est réputée présentée que lorsque la taxe de recherche a été payée.
 
 Art. 59a
@@ -2231,10 +2235,9 @@ Art. 59c
 
 Transmission du rapport sur l’état de la technique
 
-1 Une fois le rapport sur l’état de la technique établi, l’Institut le transmet sans délai
+1 Une fois le rapport sur l’état de la technique établi, l’IPI le transmet sans délai au
 
-au requérant en y joignant une copie de tous les documents mentionnés dans le
-rapport.
+requérant en y joignant une copie de tous les documents mentionnés dans le rapport.
 2 Il verse une copie du rapport au dossier et en informe le demandeur ou le titulaire
 
 du brevet.
@@ -2246,14 +2249,14 @@ du brevet.
 
 Propriété industrielle
 
-Chapitre 3118 Publication de la demande de brevet
+Chapitre 3119 Publication de la demande de brevet
 Art. 60
 
 Objet et forme
 
 1 La demande de brevet est publiée sous la forme d’un fascicule. Celui-ci contient:
 
-a.119 les indications de la requête (art. 24) qui seront inscrites dans le registre des
+a.120 les indications de la requête (art. 24) qui seront inscrites dans le registre des
 brevets (art. 60, al. 1bis, de la loi), la description, les revendications et les
 dessins, modifiés le cas échéant en vertu des art. 46 à 50 et 52;
 b.
@@ -2299,7 +2302,7 @@ Aucune publication
 
 L’Institue ne publie pas le fascicule de la demande:
 
-118
+119
 
 a.
 
@@ -2314,14 +2317,14 @@ demande (art. 58a de la loi);
 
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-119 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
+120 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
 
 32
 
-Brevets d’invention. O
-
 232.141
+
+O sur les brevets
 
 c.
 
@@ -2334,29 +2337,29 @@ lorsque la demande de brevet est issue de la transformation d’une demande
 de brevet européen ou d’un brevet européen et que la demande de brevet
 européen ou le brevet européen sont déjà publiés.
 
-Art. 61120
+Art. 61121
 
 Chapitre 4
 Section 1
 
-Examen quant au fond121
-Dispositions générales122
+Examen quant au fond122
+Dispositions générales123
 
-Art. 61a123
+Art. 61a124
 
 Taxe d’examen et taxes de revendication
 
 1 Avant le début de l’examen quant au fond, le demandeur doit, sur l’invitation de
 
-l’Institut, payer la taxe d’examen dans le délai imparti.
+l’IPI, payer la taxe d’examen dans le délai imparti.
 2 Si les pièces techniques contiennent plus de dix revendications et si le demandeur
 
 n’a pas versé les taxes de revendication pour les revendications surnuméraires
-(art. 31a) ou ne les a versées qu’en partie (art. 53a, il doit payer les taxes de revendication dues dans les deux mois suivant l’invitation de l’Institut.
+(art. 31a) ou ne les a versées qu’en partie (art. 53a, il doit payer les taxes de revendication dues dans les deux mois suivant l’invitation de l’IPI.
 3 En cas de non-paiement ou de paiement partiel, les revendications surnuméraires
 
 sont biffées à partir de la dernière.
-Art. 62124
+Art. 62125
 
 Suspension de l’examen quant au fond
 
@@ -2384,17 +2387,17 @@ b.
 le délai d’opposition contre le brevet européen a expiré sans avoir été utilisé;
 ou
 
-120
 121
 122
 123
+124
 
 Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
 Anciennement avant l’art. 62.
 Anciennement avant l’art. 62.
 Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Nouvelle teneur selon le
 ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-124 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
+125 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 33
@@ -2438,11 +2441,11 @@ internationale est devenue exécutoire; ou
 d.
 
 dans le cas d’une demande de brevet européen issue d’une demande internationale, le délai prévu à la règle 159 du règlement d’exécution du
-7 décembre 2006 de la Convention sur le brevet européen125 a expiré.
+7 décembre 2006 de la Convention sur le brevet européen126 a expiré.
 
 5 Les requêtes visées aux al. 1 à 4 n’ont pas d’effet suspensif sur les délais déjà fixés.
 
-Art. 62a126
+Art. 62a127
 
 Suspension de l’examen quant au fond en cas de revendication de
 la priorité interne
@@ -2456,36 +2459,36 @@ issu de la demande ultérieure.
 quant au fond reprend.
 3 Les requêtes visées à l’al 1 n’ont pas d’effet suspensif sur les délais déjà fixés.
 
-Art. 63127
+Art. 63128
 
 Procédure accélérée
 
 1 Le demandeur peut requérir que l’examen quant au fond soit entrepris selon une
 
 procédure accélérée. Jusqu’à l’expiration de 18 mois à compter de la date de dépôt
-ou de priorité, cette requête ne peut être présentée que si les pièces techniques satisfont aux exigences énoncées aux art. 46 à 52.128
+ou de priorité, cette requête ne peut être présentée que si les pièces techniques satisfont aux exigences énoncées aux art. 46 à 52.129
 
-125
 126
+127
 
 RS 0.232.142.21
 Introduit par le ch. I de l’O du 17 mai 1995 (RO 1995 3660). Nouvelle teneur selon le
 ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-127 Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987
+128 Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987
 (RO 1986 1448).
-128 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
+129 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 34
 
-Brevets d’invention. O
-
 232.141
 
-2 La demande n’est réputée présentée que lorsque la taxe facturée à cet effet par
+O sur les brevets
 
-l’Institut a été payée.129
-Art. 64130
+2 La demande n’est réputée présentée que lorsque la taxe facturée à cet effet par l’IPI
+
+a été payée.130
+Art. 64131
 
 Modification des pièces techniques
 
@@ -2495,7 +2498,7 @@ niques de sa propre initiative.
 2 Après réception de la première notification, le demandeur peut modifier une nou-
 
 velle fois les pièces techniques de sa propre initiative, à condition que les modifications soient envoyées en même temps que la réponse à la notification. Toute autre
-modification n’est admise qu’avec l’approbation de l’Institut.
+modification n’est admise qu’avec l’approbation de l’IPI.
 3 Les
 
 modifications des pièces techniques ne doivent pas étendre l’objet de la
@@ -2504,12 +2507,12 @@ initialement (art. 46d).
 
 4 Lorsqu’une revendication est modifiée ou reformulée quant au fond, le demandeur
 
-doit indiquer, sur requête de l’Institut, dans quelle partie des pièces techniques
-déposées initialement (art. 46d) l’objet redéfini a été exposé pour la première fois.
+doit indiquer, sur requête de l’IPI, dans quelle partie des pièces techniques déposées
+initialement (art. 46d) l’objet redéfini a été exposé pour la première fois.
 5 S’il ressort de l’examen quant au fond que l’objet de la demande de brevet modi-
 
 fiée a été étendu au-delà du contenu des pièces techniques déposées initialement
-(art. 46d), l’Institut impartit un délai au demandeur pour répondre. Ce dernier peut:
+(art. 46d), l’IPI impartit un délai au demandeur pour répondre. Ce dernier peut:
 a.
 
 renoncer à la modification dans la mesure où l’exposé de l’invention n’est
@@ -2520,16 +2523,16 @@ b.
 apporter la preuve que l’invention était déjà exposée dans les pièces techniques déposées initialement.
 
 6 Si le demandeur ne renonce pas à la modification ou s’il ne parvient pas à infirmer
-les objections de l’Institut, celui-ci rejette la demande de brevet.
-7 Si le demandeur communique à l’Institut qu’il renonce à la modification avant que
+les objections de l’IPI, celui-ci rejette la demande de brevet.
+7 Si le demandeur communique à l’IPI qu’il renonce à la modification avant que la
 
-la décision de rejet ne devienne exécutoire, l’examen quant au fond reprend sur la
-base de cette renonciation.
-Art. 65131
+décision de rejet ne devienne exécutoire, l’examen quant au fond reprend sur la base
+de cette renonciation.
+Art. 65132
 
 Date de dépôt d’une demande scindée
 
-1 Sur requête de l’Institut, le demandeur doit indiquer dans quelle partie des pièces
+1 Sur requête de l’IPI, le demandeur doit indiquer dans quelle partie des pièces
 
 techniques déposées initialement (art. 46d) l’objet défini dans la demande scindée a
 été exposé pour la première fois.
@@ -2537,13 +2540,13 @@ techniques déposées initialement (art. 46d) l’objet défini dans la demande 
 
 l’examen lors du dépôt (art. 46e) est revendiquée à tort, l’art. 64, al. 4 à 7, s’applique
 par analogie.
-129
+130
 
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5025).
-130 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
-(RO 2008 2585).
 131 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
+(RO 2008 2585).
+132 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 35
@@ -2557,38 +2560,38 @@ Classement
 
 1 Chaque demande de brevet est classée selon la classification internationale des
 
-brevets instituée par l’arrangement de Strasbourg du 24 mars 1971132. Le demandeur
+brevets instituée par l’arrangement de Strasbourg du 24 mars 1971133. Le demandeur
 doit fournir les indications nécessaires à cet effet.
-2 L’Institut peut modifier le classement jusqu’à la délivrance du brevet.133
+2 L’IPI peut modifier le classement jusqu’à la délivrance du brevet.134
 
 Section 2
 
 Objet et fin de l’examen
 
-Art. 67134
+Art. 67135
 
 Procédure
 
-1 L’Institut examine d’abord si la demande de brevet doit faire l’objet d’une notifica-
+1 L’IPI examine d’abord si la demande de brevet doit faire l’objet d’une notification
 
-tion en vertu de l’art. 59, al. 1, de la loi. Si tel est le cas, il rejette la demande de
-brevet lorsque le demandeur ne parvient pas à infirmer les objections soulevées soit
-en modifiant les pièces techniques, soit d’une autre manière.
+en vertu de l’art. 59, al. 1, de la loi. Si tel est le cas, il rejette la demande de brevet
+lorsque le demandeur ne parvient pas à infirmer les objections soulevées soit en
+modifiant les pièces techniques, soit d’une autre manière.
 2 Si la demande de brevet ne satisfait pas aux dispositions des art. 49a, 50, 50a, 51,
-52, 55 et 57 de la loi, ni à celles de la présente ordonnance, l’Institut impartit un
-délai au demandeur pour remédier aux défauts. Si les défauts ne sont que partiellement corrigés, il peut, s’il le juge opportun, faire d’autres notifications.
+52, 55 et 57 de la loi, ni à celles de la présente ordonnance, l’IPI impartit un délai au
+demandeur pour remédier aux défauts. Si les défauts ne sont que partiellement
+corrigés, il peut, s’il le juge opportun, faire d’autres notifications.
 
-Art. 68135
-Art. 69136
+Art. 68136
+Art. 69137
 
 Fin de l’examen
 
-1 Si les conditions requises pour la délivrance du brevet sont remplies, l’Institut
+1 Si les conditions requises pour la délivrance du brevet sont remplies, l’IPI informe
 
-informe le demandeur de la date prévue pour la fin de la procédure d’examen au
-moins un mois à l’avance. Avec cette annonce, il lui communique également les
-éventuelles modifications de l’abrégé et du titre ainsi que les corrections au sens de
-l’art. 22.
+le demandeur de la date prévue pour la fin de la procédure d’examen au moins un
+mois à l’avance. Avec cette annonce, il lui communique également les éventuelles
+modifications de l’abrégé et du titre ainsi que les corrections au sens de l’art. 22.
 2 Si
 
 les pièces techniques initiales ou munies des modifications communiquées
@@ -2596,40 +2599,40 @@ conformément à l’al. 1 satisfont aux dispositions de la loi ainsi qu’à ce
 présente ordonnance, le demandeur est réputé approuver la version dans laquelle le
 brevet sera délivré.
 
-132
 133
+134
 
 RS 0.232.143.1
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-134 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
+135 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-135 Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
-136 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
+136 Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
+137 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 36
 
-Brevets d’invention. O
+232.141
+
+O sur les brevets
 
 Chapitre 5
 
-232.141
+Préparation de la délivrance du brevet138
 
-Préparation de la délivrance du brevet137
-
-Art. 70138
-Art. 71139
-Art. 72140
+Art. 70139
+Art. 71140
+Art. 72141
 
 Délai suspensif
 
 Les demandes sollicitant l’inscription provisoire ou définitive des modifications au
 registre des brevets, ainsi que le retrait de la demande de brevet, qui parviennent à
-l’Institut après la date prévue pour la fin de la procédure d’examen sont réputés
-n’avoir été présentés qu’après la délivrance du brevet.
+l’IPI après la date prévue pour la fin de la procédure d’examen sont réputés n’avoir
+été présentés qu’après la délivrance du brevet.
 
-Chapitre 6141 Procédure d’opposition
+Chapitre 6142 Procédure d’opposition
 Art. 73
 
 Forme et contenu
@@ -2638,7 +2641,7 @@ Forme et contenu
 
 neuf mois qui suivent la publication de l’inscription au registre des brevets; elle
 contient:
-a.142 les nom et prénom, ou la raison de commerce, ainsi que l’adresse de
+a.143 les nom et prénom, ou la raison de commerce, ainsi que l’adresse de
 l’opposant et, le cas échéant, son domicile de notification en Suisse;
 b.
 
@@ -2664,12 +2667,12 @@ la loi.
 
 dossier.
 
-137
 138
 139
 140
 141
 142
+143
 
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
@@ -2694,16 +2697,15 @@ Examen de l’opposition
 1 Si l’opposition ne satisfait pas aux exigences énoncées à l’art. 73, al. 1, let. a à e, et
 
 2, et si les défauts ne sont pas corrigés avant l’expiration du délai d’opposition
-(art. 59c de la loi), l’Institut n’entre pas en matière.
+(art. 59c de la loi), l’IPI n’entre pas en matière.
 2 Si l’opposition remplit les conditions énoncées à l’al. 1, mais ne satisfait pas à
 
-d’autres prescriptions de la loi ou de la présente ordonnance, l’Institut impartit un
-délai supplémentaire raisonnable à l’opposant pour qu’il puisse la régulariser. Il
-l’avise en même temps qu’il déclarera l’opposition irrecevable si ce délai reste
-inutilisé.
+d’autres prescriptions de la loi ou de la présente ordonnance, l’IPI impartit un délai
+supplémentaire raisonnable à l’opposant pour qu’il puisse la régulariser. Il l’avise en
+même temps qu’il déclarera l’opposition irrecevable si ce délai reste inutilisé.
 3 Lorsque l’opposant ne produit pas, même sur invitation, des écrits qu’il invoque
 
-comme moyens de preuve, l’Institut n’est pas tenu de les prendre en considération.
+comme moyens de preuve, l’IPI n’est pas tenu de les prendre en considération.
 Art. 75
 
 Langue
@@ -2719,7 +2721,7 @@ duits dans une autre langue officielle (art. 4, al. 1).
 de la procédure.
 4 Lorsqu’une pièce invoquée comme moyen de preuve n’est rédigée ni dans une
 
-langue officielle ni en anglais, l’Institut peut exiger qu’une traduction dans la langue
+langue officielle ni en anglais, l’IPI peut exiger qu’une traduction dans la langue
 adoptée pour la procédure soit produite. Si la traduction n’est pas produite, il n’est
 pas tenu de prendre ce moyen de preuve en considération.
 Art. 76
@@ -2731,53 +2733,54 @@ Parties
 
 Art. 77
 
-Domicile de notification des parties143
+Domicile de notification des parties144
 
 1 L’opposant qui doit indiquer un domicile de notification en Suisse (art. 13 de la
 
 loi) est tenu de communiquer celui-ci dans le délai d’opposition ou dans le délai
-supplémentaire imparti par l’Institut.144 L’Institut avise en même temps l’opposant
-qu’il déclarera l’opposition irrecevable si le délai supplémentaire reste inutilisé.
+supplémentaire imparti par l’IPI.145 L’IPI avise en même temps l’opposant qu’il
+déclarera l’opposition irrecevable si le délai supplémentaire reste inutilisé.
 2 Le titulaire du brevet qui doit indiquer un domicile de notification en Suisse est
 
-tenu de communiquer celui-ci dans le délai imparti par l’Institut.145 S’il ne satisfait
-pas à cette obligation, il est exclu de la procédure.
-143
+tenu de communiquer celui-ci dans le délai imparti par l’IPI.146 S’il ne satisfait pas à
+cette obligation, il est exclu de la procédure.
+
+144
 
 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
-144 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2247).
 145 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2247).
+146 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
 
 38
 
-Brevets d’invention. O
-
 232.141
 
-3 …146
+O sur les brevets
+
+3 …147
 
 Art. 78
 
 Pluralité d’oppositions
 
-Lorsque plusieurs oppositions sont formées contre le même brevet, l’Institut les
-réunit dans une seule procédure.
+Lorsque plusieurs oppositions sont formées contre le même brevet, l’IPI les réunit
+dans une seule procédure.
 Art. 79
 
 Nombre d’exemplaires et de pièces annexées
 
 Sous réserve de l’art. 73, al. 1, un exemplaire des actes écrits et des pièces annexées
-est remis pour l’Institut et un exemplaire pour chaque partie adverse; à défaut,
-l’Institut peut accorder un délai supplémentaire à la partie requérante ou faire les
-copies utiles aux frais de cette dernière.
+est remis pour l’IPI et un exemplaire pour chaque partie adverse; à défaut, l’IPI peut
+accorder un délai supplémentaire à la partie requérante ou faire les copies utiles aux
+frais de cette dernière.
 Art. 80
 
 Réponse à l’opposition
 
-L’Institut adresse l’opposition au titulaire du brevet; il l’invite à y répondre et, le cas
+L’IPI adresse l’opposition au titulaire du brevet; il l’invite à y répondre et, le cas
 échéant, à produire des pièces modifiées. Il lui impartit un délai raisonnable à cet
 effet.
 Art. 81
@@ -2802,24 +2805,25 @@ Art. 82
 
 Echange de mémoires
 
-1 L’Institut communique la réponse du titulaire du brevet et, le cas échéant, les
+1 L’IPI communique la réponse du titulaire du brevet et, le cas échéant, les modifica-
 
-modifications des pièces techniques à l’opposant. Lorsque plusieurs oppositions ont
-été formées, il porte aussi à sa connaissance les autres oppositions.
-2 L’Institut invite l’opposant à se prononcer si le titulaire du brevet a modifié les
-pièces techniques ou s’il le juge opportun pour d’autres motifs. Il lui impartit un
-délai raisonnable.
+tions des pièces techniques à l’opposant. Lorsque plusieurs oppositions ont été
+formées, il porte aussi à sa connaissance les autres oppositions.
+2 L’IPI invite l’opposant à se prononcer si le titulaire du brevet a modifié les pièces
+
+techniques ou s’il le juge opportun pour d’autres motifs. Il lui impartit un délai
+raisonnable.
 3 Il peut inviter les parties à un nouvel échange de mémoires.
 
 Art. 83
 
 Avis de la commission d’éthique
 
-1 L’Institut peut demander, sur requête motivée de l’une des parties ou d’office, un
+1 L’IPI peut demander, sur requête motivée de l’une des parties ou d’office, un avis à
 
-avis à la Commission fédérale d’éthique pour la biotechnologie dans le domaine non
+la Commission fédérale d’éthique pour la biotechnologie dans le domaine non
 humain.
-146
+147
 
 Abrogé par le ch. I de l’O du 11 mai 2011, avec effet au 1er juil. 2011 (RO 2011 2247).
 
@@ -2837,22 +2841,20 @@ Art. 84
 
 Procédure orale
 
-1 L’Institut peut, sur requête motivée de l’une des parties ou d’office, inviter les
+1 L’IPI peut, sur requête motivée de l’une des parties ou d’office, inviter les parties à
 
-parties à participer à une procédure orale s’il apparaît qu’elle est propre à élucider
-les faits.
-2 La procédure n’est pas publique. A titre exceptionnel, l’Institut peut, sur requête
+participer à une procédure orale s’il apparaît qu’elle est propre à élucider les faits.
+2 La procédure n’est pas publique. A titre exceptionnel, l’IPI peut, sur requête moti-
 
-motivée de l’une des parties ou d’office, prévoir une procédure publique si des
-intérêts publics majeurs le justifient. Un procès-verbal sommaire de la procédure est
-dressé.
+vée de l’une des parties ou d’office, prévoir une procédure publique si des intérêts
+publics majeurs le justifient. Un procès-verbal sommaire de la procédure est dressé.
 3 Les délibérations se déroulent à huis clos.
 
 Art. 85
 
 Décision finale
 
-1 Lorsque les pièces sont en état d’être jugées, l’Institut décide:
+1 Lorsque les pièces sont en état d’être jugées, l’IPI décide:
 
 a.
 
@@ -2870,64 +2872,64 @@ l’opposition est rejetée pour le surplus.
 
 2 Si le brevet est maintenu dans sa forme modifiée et si la décision est devenue
 
-exécutoire, l’Institut invite, le cas échéant, le titulaire du brevet à adapter les pièces
+exécutoire, l’IPI invite, le cas échéant, le titulaire du brevet à adapter les pièces
 techniques. Si celui-ci ne donne pas suite à l’invitation ou si les pièces techniques
-modifiées ne sont pas conformes à la décision de l’Institut, le brevet est révoqué.
+modifiées ne sont pas conformes à la décision de l’IPI, le brevet est révoqué.
 3 Si les pièces techniques modifiées pendant la procédure d’opposition répondent
 
-d’emblée à la décision de l’Institut, le demandeur est réputé approuver la version
-dans laquelle le brevet est maintenu.
+d’emblée à la décision de l’IPI, le demandeur est réputé approuver la version dans
+laquelle le brevet est maintenu.
 Art. 86
 
 Taxe d’opposition et dépens
 
 1 Si l’opposition est admise, la taxe d’opposition est en général restituée à l’oppo-
 
-sant; si elle admise partiellement, la taxe est restituée proportionnellement. L’Institut
-ne restitue pas la taxe d’opposition si des circonstances particulières le justifient,
-notamment lorsque l’opposant a retardé délibérément la procédure.
+sant; si elle admise partiellement, la taxe est restituée proportionnellement. L’IPI ne
+restitue pas la taxe d’opposition si des circonstances particulières le justifient, notamment lorsque l’opposant a retardé délibérément la procédure.
 2 Aucuns dépens ne sont alloués.
 
 Art. 87
 
 Enregistrement et publication
 
-L’Institut inscrit au registre des brevets et publie la révocation, le maintien du brevet
-ou le maintien du brevet sous une forme modifiée. Il remet un nouveau document de
+L’IPI inscrit au registre des brevets et publie la révocation, le maintien du brevet ou
+le maintien du brevet sous une forme modifiée. Il remet un nouveau document de
 brevet au titulaire du brevet.
 
 40
 
-Brevets d’invention. O
+232.141
+
+O sur les brevets
 
 Art. 88
 
-232.141
-
 Droit applicable
 
-La loi fédérale du 20 décembre 1968 sur la procédure administrative147 s’applique à
+La loi fédérale du 20 décembre 1968 sur la procédure administrative148 s’applique à
 la procédure d’opposition dans la mesure où la présente ordonnance n’en dispose pas
 autrement.
 
 Titre 4
 Chapitre 1
 
-Dossier, registre des brevets et publications de l’Institut148
+Dossier, registre des brevets et publications de l’IPI149
 Dossier
 
 Art. 89
 
 Contenu
 
-1 L’Institut tient pour chaque demande de brevet et chaque brevet un dossier rensei-
+1 L’IPI tient pour chaque demande de brevet et chaque brevet un dossier renseignant
 
-gnant sur le cours suivi par la procédure d’examen et sur les modifications concernant l’existence du brevet et le droit au brevet.
+sur le cours suivi par la procédure d’examen et sur les modifications concernant
+l’existence du brevet et le droit au brevet.
 2 Celui qui joint aux pièces un titre probant et déclare que celui-ci divulgue des
 
 secrets de fabrication ou d’affaires peut demander qu’il soit classé à part.
 L’existence de tels titres est mentionnée dans le dossier.
-3 …149
+3 …150
 
 Art. 90
 
@@ -2935,7 +2937,7 @@ Consultation des pièces
 
 1 Avant la publication du fascicule de la demande ou avant la délivrance du brevet,
 
-si celle-ci intervient avant, sont autorisés à consulter le dossier:150
+si celle-ci intervient avant, sont autorisés à consulter le dossier:151
 a.
 
 le demandeur et son mandataire;
@@ -2953,18 +2955,18 @@ les tiers en mesure de prouver que le demandeur ou son mandataire y consent.
 2 Ces personnes sont aussi autorisées à consulter des demandes de brevet rejetées ou
 
 retirées.
-3 Après la phase visée à l’al. 1, toute personne peut consulter le dossier.151
+3 Après la phase visée à l’al. 1, toute personne peut consulter le dossier.152
 4 Celui
 
 qui, en vertu de l’al. 1 ou 2, entend consulter le dossier doit indiquer
-d’avance à l’Institut la date à laquelle il envisage de le faire.152
+d’avance à l’IPI la date à laquelle il envisage de le faire.153
 
-147
 148
 149
 150
 151
 152
+153
 
 RS 172.021
 Anciennement tit. 5. Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur
@@ -2984,28 +2986,25 @@ Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1e
 
 Propriété industrielle
 
-5 Si la consultation de titres probants classés à part (art. 89, al. 2) est requise,
-
-l’Institut se prononce après avoir entendu le demandeur ou le titulaire du brevet.153
+5 Si la consultation de titres probants classés à part (art. 89, al. 2) est requise, l’IPI se
+prononce après avoir entendu le demandeur ou le titulaire du brevet.154
 6 Lorsque l’intérêt public l’exige, le Département fédéral de justice et police peut
-
-autoriser l’Institut à laisser les services de l’administration fédérale consulter le
-dossier.154
-7 Sur demande, les pièces à consulter seront délivrées sous forme de copies.155
+autoriser l’IPI à laisser les services de l’administration fédérale consulter le dossier.155
+7 Sur demande, les pièces à consulter seront délivrées sous forme de copies.156
 8 Les prescriptions générales en matière d’entraide judiciaire sont réservées.
 
-Art. 91156
-Art. 92157
+Art. 91157
+Art. 92158
 
 Conservation des documents
 
-1 L’Institut conserve l’original ou la copie des documents relatifs à des brevets radiés
+1 L’IPI conserve l’original ou la copie des documents relatifs à des brevets radiés
 
 totalement pendant cinq ans à compter de la radiation.
 2 Il conserve l’original ou la copie des documents relatifs à des demandes de brevet
 
 retirées ou rejetées pendant cinq ans à compter du retrait ou du rejet, mais pendant
-dix ans au moins à compter de la date du dépôt.158
+dix ans au moins à compter de la date du dépôt.159
 
 Chapitre 2
 
@@ -3015,11 +3014,11 @@ Art. 93
 
 Tenue du registre
 
-1 L’Institut tient un registre des brevets délivrés.
+1 L’IPI tient un registre des brevets délivrés.
 2 Les demandes de brevet publiées y sont inscrites provisoirement. Une fois le brevet
 
 délivré, les inscriptions provisoires sont tenues pour définitives.
-3 …159
+3 …160
 
 Art. 94
 
@@ -3029,17 +3028,18 @@ Contenu du registre
 
 a.
 
-153
+numéro du brevet;
+
+b.161 le classement;
 154
 155
 156
 157
 158
 159
+160
 
 42
-
-numéro du brevet;
 
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
@@ -3055,11 +3055,10 @@ Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er
 Introduit par le ch. I de l’O du 31 mars 1999 (RO 1999 1443). Abrogé par le ch. I de l’O
 du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5025).
 
-Brevets d’invention. O
-
 232.141
 
-b.160 le classement;
+O sur les brevets
+
 c.
 
 titre de l’invention;
@@ -3068,8 +3067,8 @@ d.
 
 date de dépôt;
 
-e.161 le numéro de référence de la demande de brevet;
-f.162 …
+e.162 le numéro de référence de la demande de brevet;
+f.163 …
 g.
 
 date de délivrance du brevet;
@@ -3083,7 +3082,7 @@ i.
 nom et prénom ou raison sociale ou de commerce, domicile ou siège et
 adresse du titulaire du brevet;
 
-k.163 le nom et l’adresse du mandataire, s’il a été constitué;
+k.164 le nom et l’adresse du mandataire, s’il a été constitué;
 l.
 
 nom et domicile de l’inventeur, si celui-ci n’a pas renoncé à être mentionné;
@@ -3098,22 +3097,21 @@ o.
 
 changements de domicile ou de siège social du titulaire du brevet;
 
-p.164 changements de mandataire ou de son adresse;
-q.165 les procédures d’opposition en cours et le dispositif de la décision finale.
+p.165 changements de mandataire ou de son adresse;
+q.166 les procédures d’opposition en cours et le dispositif de la décision finale.
 2 Les demandes de brevet publiées sont inscrites provisoirement avec les indications
 
-correspondantes.166
-3 L’Institut peut encore inscrire provisoirement ou définitivement d’autres indica-
+correspondantes.167
+3 L’IPI peut encore inscrire provisoirement ou définitivement d’autres indications
 
-tions jugées utiles.
-Art. 95167
+jugées utiles.
+Art. 95168
 
 Consultation et extraits du registre
 
 1 Le registre des brevets peut être consulté librement.
-2 Sur requête, l’Institut établit des extraits du registre des brevets.
+2 Sur requête, l’IPI établit des extraits du registre des brevets.
 
-160
 161
 162
 163
@@ -3121,6 +3119,7 @@ Consultation et extraits du registre
 165
 166
 167
+168
 
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
@@ -3157,9 +3156,9 @@ a. Forme
 
 1 La déclaration de renonciation partielle à un brevet (art. 24 de la loi) doit être pré-
 
-sentée en deux exemplaires.168
+sentée en deux exemplaires.169
 2 Elle sera inconditionnelle.
-3 Elle est soumise à une taxe.169
+3 Elle est soumise à une taxe.170
 
 Art. 97
 
@@ -3176,9 +3175,10 @@ Les parties de la description et des dessins qui seraient incompatibles avec le 
 agencement des revendications doivent être considérées comme éliminées.
 3 Si la déclaration de renonciation partielle n’est pas conforme aux prescriptions,
 
-l’Institut impartit au titulaire du brevet un délai pour remédier au défaut. Lorsque le
-défaut n’a été que partiellement corrigé, l’Institut peut, s’il le juge utile, faire d’autres notifications.
-4 …170
+l’IPI impartit au titulaire du brevet un délai pour remédier au défaut. Lorsque le
+défaut n’a été que partiellement corrigé, l’IPI peut, s’il le juge utile, faire d’autres
+notifications.
+4 …171
 
 Art. 98
 
@@ -3187,28 +3187,28 @@ c. Enregistrement et publication
 1 Si la déclaration de renonciation partielle est conforme aux prescriptions, elle est
 
 enregistrée.
-2 L’Institut la publie et la joint au fascicule du brevet; un nouveau document de bre-
+2 L’IPI la publie et la joint au fascicule du brevet; un nouveau document de brevet
 
-vet est remis au titulaire du brevet.
-3 Simultanément, l’Institut impartit au titulaire du brevet un délai de trois mois pour
+est remis au titulaire du brevet.
+3 Simultanément, l’IPI impartit au titulaire du brevet un délai de trois mois pour
 
 requérir la constitution de nouveaux brevets (art. 25 de la loi).
 
-168
+169
 
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5025).
-169 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
+170 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5025).
-170 Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
+171 Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
 
 44
 
-Brevets d’invention. O
-
-Art. 98a171
-
 232.141
+
+O sur les brevets
+
+Art. 98a172
 
 d. Limitation de la renonciation partielle
 
@@ -3236,7 +3236,7 @@ b. Revendications
 
 tion au moins sera formulée dans les limites des revendications éliminées du brevet
 initial et compte tenu de l’art. 24 de la loi.
-2 …172
+2 …173
 
 Art. 102
 
@@ -3252,11 +3252,11 @@ considérées comme éliminées.
 
 les parties du fascicule du brevet initial nécessaires à l’intelligence des revendications du nouveau brevet seront reproduites sous une forme appropriée.
 
-171
+172
 
 Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-172 Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
+173 Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
 
 45
 
@@ -3281,15 +3281,15 @@ traitées comme des demandes scindées (art. 57 de la loi).
 
 (art. 30 de la loi), le titulaire du brevet qui succombe pourra, au moyen des revendications éliminées, requérir la constitution d’un ou de plusieurs nouveaux brevets
 (art. 100 à 102).
-3 Une fois en possession du jugement définitif de cession, l’Institut impartit au
+3 Une fois en possession du jugement définitif de cession, l’IPI impartit au deman-
 
-demandeur ou au titulaire du brevet qui a succombé un délai pour présenter de
-nouvelles demandes de brevet ou une requête en constitution de nouveaux brevets.173
+deur ou au titulaire du brevet qui a succombé un délai pour présenter de nouvelles
+demandes de brevet ou une requête en constitution de nouveaux brevets.174
 Art. 104
 
 Mention dans le dossier
 
-1 Avant la délivrance d’un brevet, sont mentionnés dans le dossier:174
+1 Avant la délivrance d’un brevet, sont mentionnés dans le dossier:175
 
 a.
 
@@ -3299,23 +3299,19 @@ b.
 
 les changements de raison sociale ou de commerce;
 
-c.175 les autres modifications, telles que les changements de domicile de notification en Suisse ou de mandataire, la concession de droits et les restrictions au
+c.176 les autres modifications, telles que les changements de domicile de notification en Suisse ou de mandataire, la concession de droits et les restrictions au
 droit de disposer ordonnées par des tribunaux ou des autorités chargées de
 l’exécution forcée.
-2 L’art. 105, al. 2 à 4, s’applique par analogie.176
+2 L’art. 105, al. 2 à 4, s’applique par analogie.177
 3 L’acquéreur d’une demande de brevet reprend celle-ci en l’état où elle se trouve au
 
-moment où le titre probant parvient à l’Institut.177
-Art. 105
+moment où le titre probant parvient à l’IPI.178
 
-Inscription provisoire ou définitive au registre des brevets
-
-1 Sont inscrits provisoirement ou définitivement dans le registre des brevets:
-173
 174
 175
 176
 177
+178
 
 46
 
@@ -3330,11 +3326,17 @@ Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
-Brevets d’invention. O
-
 232.141
 
-a.178 …
+O sur les brevets
+
+Art. 105
+
+Inscription provisoire ou définitive au registre des brevets
+
+1 Sont inscrits provisoirement ou définitivement dans le registre des brevets:
+
+a.179 …
 b.
 
 les modifications concernant le droit au brevet;
@@ -3350,8 +3352,8 @@ les autres modifications, telles que le changement de mandataire, la concession 
 2 Toutes les modifications doivent être attestées au moyen d’une déclaration écrite
 
 du titulaire ou du demandeur précédent ou au moyen d’un autre titre probant; les
-art. 106 et 107 sont réservés. Les titres probants font partie du dossier.179
-2bis …180
+art. 106 et 107 sont réservés. Les titres probants font partie du dossier.180
+2bis …181
 3 Tant qu’une licence exclusive est provisoirement ou définitivement inscrite au
 
 registre, aucune autre licence incompatible avec elle ne sera provisoirement ou
@@ -3360,14 +3362,14 @@ définitivement inscrite pour le même brevet.
 
 tée par une déclaration écrite du licencié provisoirement ou définitivement inscrit, ou
 par un autre titre probant suffisant. Au surplus, le droit de licencié de concéder des
-sous-licences doit être établi.181
-5 et 6 …182
+sous-licences doit être établi.182
+5 et 6 …183
 
-Art. 106183
+Art. 106184
 
 Radiation de droits de tiers
 
-Sur requête du demandeur ou du titulaire du brevet, l’Institut radie le droit en faveur
+Sur requête du demandeur ou du titulaire du brevet, l’IPI radie le droit en faveur
 d’un tiers mentionné dans le dossier ou inscrit provisoirement ou définitivement au
 registre des brevets si une déclaration expresse de renonciation du tiers ou un autre
 document jugé équivalent est présenté.
@@ -3378,11 +3380,7 @@ Changements de mandataire
 1 Les changements de mandataire sont mentionnés dans le dossier ou inscrits provi-
 
 soirement ou définitivement au registre des brevets dès présentation de la procuration en faveur du nouveau mandataire.
-2 Pour l’Institut, la désignation d’un nouveau mandataire tient lieu de révocation de
 
-la procuration en faveur du précédent.
-3 …184
-178
 179
 180
 181
@@ -3400,7 +3398,6 @@ Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1e
 Abrogés par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4483).
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4483).
 
 47
 
@@ -3408,19 +3405,24 @@ Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 
 
 Propriété industrielle
 
+2 Pour l’IPI, la désignation d’un nouveau mandataire tient lieu de révocation de la
+
+procuration en faveur du précédent.
+3 …185
+
 Chapitre 4
 
-Publications de l’Institut185
+Publications de l’IPI186
 
-Art. 108186
+Art. 108187
 
 Organe de publication
 
-1 L’Institut détermine l’organe de publication.
-2 Sur demande et contre indemnisation des frais, l’Institut établit des copies sur
-papier de données publiées exclusivement sous forme électronique.
+1 L’IPI détermine l’organe de publication.
+2 Sur demande et contre indemnisation des frais, l’IPI établit des copies sur papier de
 
-Art. 109187
+données publiées exclusivement sous forme électronique.
+Art. 109188
 
 Fascicule du brevet
 
@@ -3429,29 +3431,16 @@ Le fascicule du brevet est publié le jour de la délivrance du brevet.
 Titre 5
 Chapitre 1
 
-Restrictions aux droits découlant du brevet188
-Privilège de l’agriculteur189
+Restrictions aux droits découlant du brevet189
+Privilège de l’agriculteur190
 
-Art. 110190
+Art. 110191
 
 Liste des espèces végétales
 
 Les espèces végétales auxquelles s’applique le privilège de l’agriculteur correspondent à celles de l’annexe 1 de l’ordonnance du 25 juin 2008 sur la protection des
-variétés191.
+variétés192.
 
-Chapitre 2
-Licences obligatoires pour l’exportation de produits
-pharmaceutiques192
-Art. 111
-
-Teneur de l’action en justice
-
-1 Lorsque le pays bénéficiaire est membre de l’Organisation mondiale du commerce
-
-(OMC), la partie demanderesse doit joindre à l’action en délivrance d’une licence
-obligatoire pour l’exportation de produits pharmaceutiques la notification au Conseil
-sur les aspects des droits de propriété intellectuelle qui touchent au commerce
-(Conseil des ADPIC) dans laquelle le pays bénéficiaire:
 185
 186
 187
@@ -3463,6 +3452,7 @@ sur les aspects des droits de propriété intellectuelle qui touchent au commerc
 
 48
 
+Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4483).
 Anciennement Tit. 6.
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5025).
@@ -3475,13 +3465,24 @@ depuis le 1er sept. 2008 (RO 2008 3595).
 Nouvelle teneur selon l’art. 19 de l’O du 25 juin 2008 sur la protection des variétés,
 en vigueur depuis le 1er sept. 2008 (RO 2008 3595).
 RS 232.161
-Anciennement tit. 5. Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur
-depuis le 1er juil. 2008 (RO 2008 2585).
-
-Brevets d’invention. O
 
 232.141
 
+O sur les brevets
+
+Chapitre 2
+Licences obligatoires pour l’exportation de produits
+pharmaceutiques193
+Art. 111
+
+Teneur de l’action en justice
+
+1 Lorsque le pays bénéficiaire est membre de l’Organisation mondiale du commerce
+
+(OMC), la partie demanderesse doit joindre à l’action en délivrance d’une licence
+obligatoire pour l’exportation de produits pharmaceutiques la notification au Conseil
+sur les aspects des droits de propriété intellectuelle qui touchent au commerce
+(Conseil des ADPIC) dans laquelle le pays bénéficiaire:
 a.
 
 définit la quantité du produit pharmaceutique nécessaire pour couvrir ses
@@ -3498,7 +3499,7 @@ pharmaceutique visé, dans la mesure où ce dernier est breveté sur son territo
 
 2 Si le pays bénéficiaire n’est pas membre de l’OMC, la partie demanderesse doit
 
-présenter une déclaration à l’Institut qui a valeur d’une notification au sens de l’al. 1.
+présenter une déclaration à l’IPI qui a valeur d’une notification au sens de l’al. 1.
 3 La notification mentionnée à l’al. 1 et la déclaration mentionnée à l’al. 2 fournis-
 
 sent la preuve complète des informations qui y sont contenues, tant que
@@ -3535,9 +3536,20 @@ fabriqués sous licence au moyen de mesures appropriées.
 
 considérées comme des mesures appropriées notamment les indications
 apposées sur les emballages ou sur les supports du produit, comme les ampoules, les
+
+193
+
+Anciennement tit. 5. Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur
+depuis le 1er juil. 2008 (RO 2008 2585).
+
+49
+
+232.141
+
+Propriété industrielle
+
 plaquettes alvéolées et les conteneurs, et sur tous les documents y relatifs qui précisent que le produit fait l’objet d’une licence obligatoire pour l’exportation de produits pharmaceutiques et qu’il est exclusivement destiné à l’exportation dans le pays
 indiqué.
-
 3 Les mesures doivent être proportionnées et ne doivent pas avoir une incidence
 
 importante sur le prix des produits.
@@ -3553,11 +3565,6 @@ le nom des produits pharmaceutiques pour lesquels la licence a été octroyée;
 b.
 
 la quantité de production;
-49
-
-232.141
-
-Propriété industrielle
 
 c.
 
@@ -3570,11 +3577,11 @@ produits brevetés (art. 40d, al. 4, de la loi).
 
 Art. 111c
 
-Obligation de l’Institut d’informer et de notifier
+Obligation de l’IPI d’informer et de notifier
 
-1 Si le pays bénéficiaire est membre de l’OMC, l’Institut communique au Conseil
+1 Si le pays bénéficiaire est membre de l’OMC, l’IPI communique au Conseil des
 
-des ADPIC l’octroi d’une licence au sens de l’art. 40d de la loi. La communication
+ADPIC l’octroi d’une licence au sens de l’art. 40d de la loi. La communication
 contient les indications suivantes:
 a.
 
@@ -3600,14 +3607,20 @@ f.
 
 l’adresse Internet (art. 111b).
 
-2 Si le pays bénéficiaire n’est pas membre de l’OMC, l’Institut publie les données
+2 Si le pays bénéficiaire n’est pas membre de l’OMC, l’IPI publie les données men-
 
-mentionnées à l’al. 1 sur son site Internet.
-3 Les tribunaux communiquent à l’Institut les renseignements nécessaires pour qu’il
+tionnées à l’al. 1 sur son site Internet.
+3 Les tribunaux communiquent à l’IPI les renseignements nécessaires pour qu’il
 
 puisse s’acquitter de son obligation d’informer et de notifier.
 
-Titre 6193
+50
+
+232.141
+
+O sur les brevets
+
+Titre 6194
 
 Intervention de l’Administration des douanes
 
@@ -3625,6 +3638,9 @@ Demande d’intervention
 1 Le titulaire du brevet ou le preneur de licence ayant qualité pour agir (requérant)
 
 doit présenter la demande d’intervention à la Direction générale des douanes.
+1bis La Direction générale des douanes rend sa décision sur la demande au plus tard
+
+40 jours après réception de l’intégralité des pièces justificatives.195
 2 La demande est valable deux ans, à moins qu’elle ne spécifie une durée de validité
 
 plus courte. Elle peut être renouvelée.
@@ -3635,18 +3651,6 @@ Rétention des marchandises
 1 Lorsque le bureau de douane retient des marchandises, il les garde en dépôt contre
 
 perception d’un émolument ou il les entrepose chez un tiers aux frais du requérant.
-
-193
-
-50
-
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
-(RO 2008 2585).
-
-Brevets d’invention. O
-
-232.141
-
 2 Il transmet au requérant le nom et l’adresse du déclarant, du possesseur ou du
 
 propriétaire, une description précise et la quantité des marchandises retenues ainsi
@@ -3668,7 +3672,21 @@ lieu d’échantillons, l’Administration des douanes peut aussi lui remettre d
 2 Le requérant peut présenter cette demande à la Direction générale des douanes en
 
 même temps que la demande d’intervention ou, pendant la rétention des marchandises, directement au bureau de douane qui retient les marchandises.
+
+194
+
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
+(RO 2008 2585).
+195 Introduit par le ch. I 5 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le
+domaine de l’Administration fédérale des douanes, en vigueur depuis le 1er sept. 2014
+(RO 2014 2051).
+
+51
+
+232.141
 Art. 112d
+
+Propriété industrielle
 
 Protection des secrets de fabrication et d’affaires
 
@@ -3696,20 +3714,14 @@ déclarant, le possesseur ou le propriétaire à reprendre possession des échan
 
 photographies des marchandises détruites pour autant que cette mesure permette de
 garantir la conservation des moyens de preuve.
-
-51
-
-232.141
 Art. 112f
-
-Propriété industrielle
 
 Emoluments
 
 Les émoluments perçus pour l’intervention de l’Administration des douanes sont
 fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration
-fédérale des douanes194.
-Art. 113195
+fédérale des douanes196.
+Art. 113197
 
 Titre 7
 
@@ -3725,80 +3737,99 @@ péens, qui produisent effet en Suisse.
 2 Les autres dispositions de la présente ordonnance sont également applicables, à
 
 moins que l’art. 109 de la loi et le présent titre n’en disposent autrement
+
+196
+197
+
+52
+
+RS 631.035
+Abrogé par le ch. I de l’O du 25 oct. 1995, avec effet au 1er janv. 1996 (RO 1995 5164).
+
+232.141
+
+O sur les brevets
+
 Art. 115
 
-Dépôt auprès de l’Institut
+Dépôt auprès de l’IPI
 
 1 Les personnes qui ont leur domicile ou leur siège en Suisse sont habilitées, à titre
 
-de déposant ou de mandataire, à déposer auprès de l’Institut des demandes de brevet
+de déposant ou de mandataire, à déposer auprès de l’IPI des demandes de brevet
 européen, à l’exclusion de demandes divisionnaires.
-2 L’Institut mentionne sur les pièces de la demande le jour où elles lui sont parve-
-
-nues.
+2 L’IPI mentionne sur les pièces de la demande le jour où elles lui sont parvenues.
 3 Les taxes perçues en vertu de la convention du 5 octobre 1973 sur le brevet euro-
 
-péen196 doivent être payées directement à l’Office européen des brevets.
-Art. 116197
+péen198 doivent être payées directement à l’Office européen des brevets.
+Art. 116199
 Art. 117
 
 Registre et dossier
 
-1 Dans le registre suisse des brevets européens (art. 117 de la loi) sont inscrites:198
+1 Dans le registre suisse des brevets européens (art. 117 de la loi) sont inscrites:200
 
 a.
-
-194
-195
-196
 
 les indications mentionnées dans le registre européen des brevets lors de la
 délivrance;
 
-RS 631.035
-Abrogé par le ch. I de l’O du 25 oct. 1995, avec effet au 1er janv. 1996 (RO 1995 5164).
-[RO 1977 1711, 1979 621 art. 1, 1995 4187, 1996 793, 1997 1647 art. 1, 2007 3673
-art. 1 3674 art. 1]. Voir actuellement la conv. sur le brevet européen revisée à Munich le
-29 nov. 2000 (RS 0.232.142.2)
-197 Abrogé par le ch. I de l’O du 14 mars 2008, avec effet au 1er mai 2008 (RO 2008 1659).
-198 Nouvelle teneur selon le le ch. I de l’O du 14 mars 2008, en vigueur depuis le
-1er mai 2008 (RO 2008 1659).
-
-52
-
-Brevets d’invention. O
-
-232.141
-
-b.199 les indications mentionnées dans le registre européen des brevets au sujet de
+b.201 les indications mentionnées dans le registre européen des brevets au sujet de
 la procédure d’opposition, de limitation ou de révocation;
 c.
 
 en sus, les indications prévues pour les brevets suisses.
 
-2 L’Institut inscrit les indications dans la langue de la procédure utilisée par l’Office
+2 L’IPI inscrit les indications dans la langue de la procédure utilisée par l’Office
 
 européen des brevets; si cette langue est l’anglais, l’inscription se fait en allemand,
 le titulaire du brevet pouvant toutefois demander à tout moment que l’inscription soit
-faite en français.200
+faite en français.202
 3 La langue adoptée selon l’al. 2 devient la langue dans laquelle se déroulera la pro-
 
 cédure (art. 4).
-4 L’Institut tient un dossier de chaque brevet européen.
+4 L’IPI tient un dossier de chaque brevet européen.
 
-Art. 117a201
+Art. 117a203
 
 Signe du brevet
 
 Pour les brevets européens produisant effet en Suisse, le signe du brevet (art. 11 de
 la loi) se compose de l’indication «EP/CH» suivie du numéro du brevet.
-Art. 118202
+
+198
+
+199
+200
+201
+202
+203
+
+[RO 1977 1711, 1979 621 art. 1, 1995 4187, 1996 793, 1997 1647 art. 1, 2007 3673
+art. 1 3674 art. 1]. Voir actuellement la conv. sur le brevet européen revisée à Munich le
+29 nov. 2000 (RS 0.232.142.2)
+Abrogé par le ch. I de l’O du 14 mars 2008, avec effet au 1er mai 2008 (RO 2008 1659).
+Nouvelle teneur selon le le ch. I de l’O du 14 mars 2008, en vigueur depuis le
+1er mai 2008 (RO 2008 1659).
+Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 13 déc. 2007
+(RO 2007 6085).
+Nouvelle teneur selon le le ch. I de l’O du 14 mars 2008, en vigueur depuis le
+1er mai 2008 (RO 2008 1659).
+Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
+(RO 1995 3660).
+
+53
+
+232.141
+Art. 118204
+
+Propriété industrielle
 
 Transformation
 
 1 Lorsqu’une demande de brevet européen ou un brevet européen sont transformés
 
-en demande de brevet suisse, l’Institut impartit un délai de deux mois au demandeur
+en demande de brevet suisse, l’IPI impartit un délai de deux mois au demandeur
 pour:
 a.
 
@@ -3808,41 +3839,20 @@ b.
 
 produire la traduction (art. 123 de la loi);
 
-c.203 indiquer un domicile de notification en Suisse (art. 13 de la loi).
+c.205 indiquer un domicile de notification en Suisse (art. 13 de la loi).
 2 Les annuités déjà échues sont payables dans les six mois qui suivent l’invitation de
 
-l’Institut; une surtaxe est perçue lorsque le paiement intervient durant les trois derniers mois.
-
-199
-200
-201
-202
-203
-
-Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 13 déc. 2007
-(RO 2007 6085).
-Nouvelle teneur selon le le ch. I de l’O du 14 mars 2008, en vigueur depuis le
-1er mai 2008 (RO 2008 1659).
-Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
-(RO 1995 3660).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
-(RO 2008 2585).
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2247).
-
-53
-
-232.141
-Art. 118a204
-
-Propriété industrielle
+l’IPI; une surtaxe est perçue lorsque le paiement intervient durant les trois derniers
+mois.
+Art. 118a206
 
 Annuités
 
 Le brevet européen donne lieu chaque année au paiement par avance d’annuités
-perçues par l’Institut; le premier paiement est dû pour l’année qui suit celle au cours
-de laquelle la délivrance du brevet européen a été mentionnée dans le Bulletin européen des brevets, mais au plus tôt dès le début de la quatrième année qui suit le
-dépôt de la demande.
+perçues par l’IPI; le premier paiement est dû pour l’année qui suit celle au cours de
+laquelle la délivrance du brevet européen a été mentionnée dans le Bulletin européen
+des brevets, mais au plus tôt dès le début de la quatrième année qui suit le dépôt de
+la demande.
 
 Titre 8
 Chapitre 1
@@ -3853,87 +3863,109 @@ Champ d’application de l’ordonnance
 Art. 119
 1 Le présent titre s’applique aux demandes internationales de brevet pour lesquelles
 
-l’Institut agit en tant qu’Institut récepteur, Institut désigné ou Institut élu.205
+l’IPI agit en tant qu’office récepteur, office désigné ou office élu.207
 2 Les autres dispositions de la présente ordonnance sont également applicables, à
 
 moins que l’art. 131 de la loi ou le présent titre n’en disposent autrement.
 
+204
+
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
+(RO 2008 2585).
+205 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2247).
+206 Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Nouvelle teneur selon le
+ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1305).
+207 Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
+(RO 1995 3660).
+
+54
+
+232.141
+
+O sur les brevets
+
 Chapitre 2
 
-L’Institut en tant qu’Institut récepteur
+L’IPI en tant qu’office récepteur
 
-Art. 120206
+Art. 120208
 
 Dépôt de la demande internationale
 
-1 La demande internationale déposée auprès de l’Institut doit être rédigée en langue
+1 La demande internationale déposée auprès de l’IPI doit être rédigée en langue
 
 française, allemande ou anglaise.
-2 L’Institut correspond avec le demandeur en français ou en allemand.
+2 L’IPI correspond avec le demandeur en français ou en allemand.
 
 Art. 121
 
 Taxe de transmission et taxe de recherche
 
-1 La taxe de transmission (art. 133, al. 2, de la loi) doit être payée à l’Institut dans le
+1 La taxe de transmission (art. 133, al. 2, de la loi) doit être payée à l’IPI dans le
 
-mois qui suit la réception de la demande internationale.207
+mois qui suit la réception de la demande internationale.209
 2 L’al. 1 s’applique par analogie à la taxe de recherche, dont le montant est fixé
 
 d’après l’accord conclu avec l’administration chargée de la recherche internationale,
-compétente pour la Suisse. L’Institut publie dans l’organe de publication le montant
-de la taxe de recherche fixé par l’autorité internationale.208
-
-204
-205
-206
-207
-208
-
-54
-
-Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Nouvelle teneur selon le
-ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1305).
-Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
-(RO 1995 3660).
-Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
-(RO 1999 1443).
-Nouvelle teneur selon le ch. I de l’O du 2 déc. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1991 2565).
-Nouvelle teneur de la phrase selon le ch. 2 de l’annexe à l’O du 8 mars 2002 sur les
-designs, en vigueur depuis le 1er juil. 2002 (RO 2002 1122).
-
-Brevets d’invention. O
-
-Art. 122209
-
-232.141
+compétente pour la Suisse. L’IPI publie dans l’organe de publication le montant de
+la taxe de recherche fixé par l’autorité internationale.210
+Art. 122211
 
 Autres taxes
 
 1 Le paiement des autres taxes se fonde sur le règlement d’exécution du 19 juin 1970
 
 du Traité de coopération en matière de brevets (règlement d’exécution du Traité de
-coopération)210.
+coopération)212.
 2 Les montants des taxes figurent au barème des taxes du règlement d’exécution du
 
 Traité de coopération.
-Art. 122a211
-Art. 122b212
+Art. 122a213
+Art. 122b214
 
 Restauration du droit de priorité
 
-1 Contre paiement d’une taxe, l’Institut restaure le délai de priorité conformément à
+1 Contre paiement d’une taxe, l’IPI restaure le délai de priorité conformément à la
 
-la règle 26bis.3 du règlement d’exécution du traité de coopération213, si le demandeur
+règle 26bis.3 du règlement d’exécution du traité de coopération215, si le demandeur
 n’a pas été en mesure d’observer le délai bien qu’il ait fait preuve de toute la vigilance nécessitée par les circonstances.
-2 La décision de l’Institut est définitive.
+2 La décision de l’IPI est définitive.
+208
+209
+210
+211
+212
+213
+214
+215
+
+Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
+(RO 1999 1443).
+Nouvelle teneur selon le ch. I de l’O du 2 déc. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1991 2565).
+Nouvelle teneur de la phrase selon le ch. 2 de l’annexe à l’O du 8 mars 2002 sur les
+designs, en vigueur depuis le 1er juil. 2002 (RO 2002 1122).
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
+(RO 2008 2585).
+RS 0.232.141.11
+Introduit par le ch. I de l’O du 2 déc. 1991 (RO 1991 2565). Abrogé par le ch. I de l’O du
+21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
+Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4483).
+RS 0.232.141.11
+
+55
+
+232.141
+
+Propriété industrielle
 
 Chapitre 3
 
-L’Institut en tant qu’Institut désigné
+L’IPI en tant qu’office désigné
 
-Art. 123214
+Art. 123216
 
 Protection provisoire
 
@@ -3947,53 +3979,28 @@ a remis au défendeur une traduction des revendications dans une langue officiel
 
 b.
 
-l’a rendu accessible au public par le biais de l’Institut.
+l’a rendu accessible au public par le biais de l’IPI.
 
-2 Toute
+2 Toute personne qui remet à l’IPI une traduction des revendications d’une demande
 
-personne qui remet à l’Institut une traduction des revendications d’une
-demande internationale publiée doit indiquer le numéro de cette demande.
+internationale publiée doit indiquer le numéro de cette demande.
+3 L’IPI
 
-3 L’Institut enregistre la date où la traduction est produite. Il en vérifie uniquement
-
+enregistre la date où la traduction est produite. Il en vérifie uniquement
 l’exhaustivité.
-
-209
-210
-211
-212
-213
-214
-
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
-(RO 2008 2585).
-RS 0.232.141.11
-Introduit par le ch. I de l’O du 2 déc. 1991 (RO 1991 2565). Abrogé par le ch. I de l’O du
-21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
-Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4483).
-RS 0.232.141.11
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
-(RO 2008 2585).
-
-55
-
-232.141
-
-Propriété industrielle
 
 4 Il rend la traduction accessible sans délai et consigne le jour où il a rendu la consul-
 
 tation possible.
 5 Si la traduction est rectifiée, les al. 1 à 4 s’appliquent par analogie.
 
-Art. 124215
+Art. 124217
 
 Conditions pour l’ouverture de la phase nationale
 
 1 Dans les 30 mois à compter de la date de dépôt ou de priorité, le demandeur doit
 
-accomplir les actes suivants auprès de l’Institut:
+accomplir les actes suivants auprès de l’IPI:
 a.
 
 mentionner l’inventeur par écrit;
@@ -4017,43 +4024,42 @@ nationale est réputée retirée pour la Suisse.
 3 Lorsque le demandeur n’a ni son domicile ni son siège en Suisse, il doit indiquer
 
 un domicile de notification en Suisse (art. 13 de la loi) dans le délai prévu à l’al. 1.
-S’il n’a pas indiqué de domicile de notification dans ce délai, l’Institut lui impartit
-un délai de deux mois pour le faire.216 Il rejette la demande en cas d’inobservation
-de ce délai.
-4 Si le document de priorité n’est pas présenté à l’Institut récepteur ou au Bureau
-international dans les seize mois suivant la date de priorité, le droit de priorité
-s’éteint.
-5 L’art. 52, al. 1, s’applique par analogie lorsque le document de priorité n’est pas
+S’il n’a pas indiqué de domicile de notification dans ce délai, l’IPI lui impartit un
+délai de deux mois pour le faire.218 Il rejette la demande en cas d’inobservation de ce
+délai.
+4 Si le document de priorité n’est pas présenté à l’IPI récepteur ou au Bureau interna-
 
-rédigé dans une langue officielle suisse ou en anglais.
-Art. 125217
-
-Restauration du droit de priorité
-
-Contre paiement d’une taxe, l’Institut restaure le délai de priorité conformément à la
-règle 49ter.2 du règlement d’exécution du traité de coopération218, si le demandeur
-n’a pas été en mesure d’observer le délai bien qu’il ait fait preuve de toute la vigilance nécessitée par les circonstances.
-
-215
+tional dans les seize mois suivant la date de priorité, le droit de priorité s’éteint.
+216
 
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-216 Nouvelle teneur des 1re et 2e phrases selon le ch. I de l’O du 11 mai 2011, en vigueur
+217 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
+(RO 2008 2585).
+218 Nouvelle teneur des 1re et 2e phrases selon le ch. I de l’O du 11 mai 2011, en vigueur
 depuis le 1er juil. 2011 (RO 2011 2247).
-217 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4483).
-218 RS 0.232.141.11
 
 56
 
-Brevets d’invention. O
-
-Chapitre 4219
-Art. 125a
-
 232.141
 
-L’Institut en tant qu’office élu220
+O sur les brevets
+
+5 L’art. 52, al. 1, s’applique par analogie lorsque le document de priorité n’est pas
+
+rédigé dans une langue officielle suisse ou en anglais.
+Art. 125219
+
+Restauration du droit de priorité
+
+Contre paiement d’une taxe, l’IPI restaure le délai de priorité conformément à la
+règle 49ter.2 du règlement d’exécution du traité de coopération220, si le demandeur
+n’a pas été en mesure d’observer le délai bien qu’il ait fait preuve de toute la vigilance nécessitée par les circonstances.
+
+Chapitre 4221
+Art. 125a
+
+L’IPI en tant qu’office élu222
 Traduction des annexes du rapport d’examen préliminaire
 international
 
@@ -4061,10 +4067,10 @@ international
 
 de la loi, les annexes du rapport d’examen préliminaire international doivent être
 traduites dans la même langue officielle suisse que celle de la demande de brevet
-internationale dans les 30 mois suivant la date de dépôt ou de priorité.221
-2 Si le délai fixé à l’al. 1 n’est pas observé, l’Institut impartit au demandeur un délai
+internationale dans les 30 mois suivant la date de dépôt ou de priorité.223
+2 Si le délai fixé à l’al. 1 n’est pas observé, l’IPI impartit au demandeur un délai
 
-supplémentaire de deux mois. Si ce délai supplémentaire n’est pas observé, l’Institut
+supplémentaire de deux mois. Si ce délai supplémentaire n’est pas observé, l’IPI
 déclare la demande irrecevable.
 Art. 125b
 
@@ -4078,12 +4084,40 @@ l’art. 89, le rapport d’examen préliminaire international.
 2 Dès que la demande internationale est entrée en phase nationale, le dossier peut
 
 être consulté librement.
-Art. 125c222
+Art. 125c224
 
 Restauration du droit de priorité
 
-Contre paiement d’une taxe, l’Institut restaure le délai de priorité conformément à la
-règle 49ter.2 du règlement d’exécution du traité de coopération223, si le demandeur
+Contre paiement d’une taxe, l’IPI restaure le délai de priorité conformément à la
+règle 49ter.2 du règlement d’exécution du traité de coopération225, si le demandeur
+
+219
+220
+221
+222
+223
+224
+225
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4483).
+RS 0.232.141.11
+Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
+(RO 1995 3660).
+Nouvelle teneur du titre selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le
+1er mai 1999 (RO 1999 1443).
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
+(RO 2008 2585).
+Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4483).
+RS 0.232.141.11
+
+57
+
+232.141
+
+Propriété industrielle
+
 n’a pas été en mesure d’observer le délai bien qu’il ait fait preuve de toute la vigilance nécessitée par les circonstances.
 
 Titre 9
@@ -4094,96 +4128,73 @@ Art. 126
 
 Conditions
 
-1 Une recherche de type international au sens de l’art. 15, al. 5, PCT224 peut être
+1 Une recherche de type international au sens de l’art. 15, al. 5, PCT226 peut être
 
-requise pour une première demande de brevet suisse.225
+requise pour une première demande de brevet suisse.227
+2 La requête doit être présentée à l’IPI dans les six mois qui suivent la date de dépôt.
 
-219
-220
-221
-222
-223
-224
-225
-
-Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
-(RO 1995 3660).
-Nouvelle teneur du titre selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le
-1er mai 1999 (RO 1999 1443).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
-(RO 2008 2585).
-Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4483).
-RS 0.232.141.11
-RS 0.232.141.1
-Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
-(RO 1999 1443).
-
-57
-
-232.141
-
-Propriété industrielle
-
-2 La requête doit être présentée à l’Institut dans les six mois qui suivent la date de
-
-dépôt. La taxe pour une recherche de type international doit être payée en même
-temps. Le montant de la taxe est fixé par l’administration chargée de la recherche
-internationale compétente pour la Suisse, à moins que l’IPI-RT226 n’en dispose
-autrement.227
+La taxe pour une recherche de type international doit être payée en même temps. Le
+montant de la taxe est fixé par l’administration chargée de la recherche internationale compétente pour la Suisse, à moins que l’IPI-RT228 n’en dispose autrement.229
 3 Si la langue dans laquelle est rédigée la demande de brevet n’est pas une langue de
 
 travail de l’administration chargée de la recherche internationale, compétente pour la
 Suisse, une traduction dans une langue de travail doit être présentée simultanément.
-4 L’Institut n’examine pas si la demande de brevet et la traduction satisfont aux
+4 L’IPI n’examine pas si la demande de brevet et la traduction satisfont aux autres
 
-autres conditions fixées dans le traité de coopération, notamment aux prescriptions
-de forme valables pour les demandes internationales.
+conditions fixées dans le traité de coopération, notamment aux prescriptions de
+forme valables pour les demandes internationales.
 5 La recherche de type international est effectuée sur la base des pièces techniques,
 
 modifiées le cas échéant au terme de l’examen lors du dépôt et de l’examen quant à
-la forme (art. 46 à 50).228
+la forme (art. 46 à 50).230
 6 La recherche de type international est effectuée sur requête sur la base des pièces
 
-techniques produites en anglais, si les pièces techniques remplissent les autres exigences énoncées aux art. 46 à 50.229
-Art. 127230
+techniques produites en anglais, si les pièces techniques remplissent les autres exigences énoncées aux art. 46 à 50.231
+Art. 127232
 
 Procédure
 
-1 Si les conditions énoncées à l’art. 126 sont remplies, l’Institut transmet les docu-
+1 Si les conditions énoncées à l’art. 126 sont remplies, l’IPI transmet les documents
 
-ments requis à l’administration chargée de la recherche internationale.
-2 L’Institut adresse au demandeur le rapport de recherche avec une copie des docu-
+requis à l’administration chargée de la recherche internationale.
+2 L’IPI adresse au demandeur le rapport de recherche avec une copie des documents
 
-ments qui y sont mentionnés; une copie est versée au dossier de la demande de
-brevet.
+qui y sont mentionnés; une copie est versée au dossier de la demande de brevet.
 
 226
 227
-
-RS 232.148
-Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
-(RO 1999 1443).
-228 Introduit par le ch. I de l’O du 17 mai 1995 (RO 1995 3660). Nouvelle teneur selon le
-ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-229 Introduit par le ch. I de l’O du 17 mai 1995 (RO 1995 3660). Nouvelle teneur selon le
-ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
-230 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
-(RO 2008 2585).
+228
+229
+230
+231
+232
 
 58
 
-Brevets d’invention. O
+RS 0.232.141.1
+Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
+(RO 1999 1443).
+RS 232.148
+Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
+(RO 1999 1443).
+Introduit par le ch. I de l’O du 17 mai 1995 (RO 1995 3660). Nouvelle teneur selon le
+ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+Introduit par le ch. I de l’O du 17 mai 1995 (RO 1995 3660). Nouvelle teneur selon le
+ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
+(RO 2008 2585).
 
 232.141
 
-Titre 10231
+O sur les brevets
+
+Titre 10233
 Certificats complémentaires de protection pour les médicaments
-et les produits phytosanitaires232
+et les produits phytosanitaires234
 Chapitre 1 Champ d’application
 Art. 127a
 1 Le présent titre s’applique aux certificats complémentaires de protection pour les
-médicaments et les produits phytosanitaires.233
+médicaments et les produits phytosanitaires.235
 2 Les autres dispositions de la présente ordonnance sont applicables à moins que le
 
 titre septième de la loi ou le présent titre n’en disposent autrement.
@@ -4202,27 +4213,27 @@ a.
 
 une requête en délivrance du certificat;
 
-b.234 une copie de la première autorisation officielle de mise sur le marché en
+b.236 une copie de la première autorisation officielle de mise sur le marché en
 Suisse;
-c.235 une copie de l’information concernant le médicament ou du mode d’emploi
+c.237 une copie de l’information concernant le médicament ou du mode d’emploi
 du produit phytosanitaire tels qu’ils ont été autorisés par l’autorité compétente.
-2 La taxe de dépôt doit être payée dans le délai fixé par l’Institut.236
+2 La taxe de dépôt doit être payée dans le délai fixé par l’IPI.238
 
 Art. 127c
 
 Contenu de la requête
 
 La requête en délivrance du certificat doit contenir les indications suivantes:
-a.237 le nom ou la raison sociale du demandeur ainsi que son adresse et, le cas
+a.239 le nom ou la raison sociale du demandeur ainsi que son adresse et, le cas
 échéant, son domicile de notification en Suisse;
 
-231
-232
 233
 234
 235
 236
 237
+238
+239
 
 Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
 (RO 1995 3660).
@@ -4245,7 +4256,7 @@ Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er
 
 Propriété industrielle
 
-b.238 lorsque le demandeur a constitué un mandataire, son nom, son adresse, ainsi
+b.240 lorsque le demandeur a constitué un mandataire, son nom, son adresse, ainsi
 que, le cas échéant, son domicile de notification en Suisse;
 c.
 
@@ -4265,7 +4276,7 @@ f.
 une identification du produit désigné par l’autorisation de mise sur le marché
 ainsi que son numéro d’enregistrement;
 
-g.239 …
+g.241 …
 Art. 127d
 
 Publication d’une mention de la demande
@@ -4313,45 +4324,43 @@ Art. 127e
 
 Examen lors du dépôt de la demande
 
-1 Lorsqu’il reçoit la demande, l’Institut examine si elle a été déposée dans le délai
+1 Lorsqu’il reçoit la demande, l’IPI examine si elle a été déposée dans le délai requis
 
-requis et si elle remplit les conditions fixées aux art. 127b et 127c.
-2 Si la demande ne remplit pas les conditions fixées à l’al. 1, l’Institut impartit au
+et si elle remplit les conditions fixées aux art. 127b et 127c.
+2 Si la demande ne remplit pas les conditions fixées à l’al. 1, l’IPI impartit au de-
 
-demandeur un délai de deux mois pour la compléter.
-3 Si ce délai n’est pas observé, l’Institut déclare la demande irrecevable.
+mandeur un délai de deux mois pour la compléter.
+3 Si ce délai n’est pas observé, l’IPI déclare la demande irrecevable.
 
-238
+240
 
 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
-239 Abrogée par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5025).
+241 Abrogée par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5025).
 
 60
 
-Brevets d’invention. O
+232.141
+
+O sur les brevets
 
 Art. 127f
 
-232.141
-
 Examen des conditions de délivrance du certificat
 
-1 L’Institut
+1 L’IPI examine si les conditions requises pour la délivrance du certificat (art. 140b
 
-examine si les conditions requises pour la délivrance du certificat
-(art. 140b et 140c, al. 2 et 3, de la loi) sont remplies.240
-
-2 Si ces conditions ne sont pas remplies, l’Institut rejette la demande.
+et 140c, al. 2 et 3, de la loi) sont remplies.242
+2 Si ces conditions ne sont pas remplies, l’IPI rejette la demande.
 
 Chapitre 4
 
 Délivrance du certificat
 
 Art. 127g
-1 Si les conditions requises pour la délivrance du certificat sont remplies, l’Institut
+1 Si les conditions requises pour la délivrance du certificat sont remplies, l’IPI déli-
 
-délivre le certificat en l’inscrivant au registre des brevets.
+vre le certificat en l’inscrivant au registre des brevets.
 2 La délivrance du certificat est publiée avec les indications suivantes:
 
 a.
@@ -4400,7 +4409,7 @@ Art. 127h
 et sa suspension sont publiés.
 2 Les indications suivantes sont publiées:
 
-240
+242
 
 a.
 
@@ -4518,19 +4527,17 @@ n.
 
 les changements de domicile ou de siège social du titulaire du certificat;
 
-Brevets d’invention. O
+232.141
+
+O sur les brevets
 
 o.
 
-232.141
-
 les changements de mandataire ou de son domicile ou siège.
 
-3 L’Institut
+3 L’IPI peut inscrire provisoirement ou définitivement d’autres indications jugées
 
-peut inscrire provisoirement ou définitivement d’autres indications
-jugées utiles.
-
+utiles.
 4 Les inscriptions concernant des droits concédés sur le brevet de base, de même que
 
 les restrictions au droit de disposer du brevet ordonnées par des tribunaux ou des
@@ -4541,7 +4548,7 @@ Chapitre 7
 
 Taxes
 
-Art. 127l241
+Art. 127l243
 
 Annuités
 
@@ -4586,7 +4593,7 @@ est suspendue.
 6 Le remboursement n’est effectué que sur demande; celle-ci doit être présentée dans
 
 les deux mois à compter de:
-241
+243
 
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
@@ -4616,12 +4623,12 @@ la fin de la suspension de l’autorisation officielle selon l’al. 4.
 Titre 11
 Chapitre 1
 
-Dispositions finales242
+Dispositions finales244
 Abrogation du droit en vigueur
 
 Art. 128
-L’ordonnance (1) du 14 décembre 1959243 et l’ordonnance (2) du 8 septembre
-1959244 relatives à la loi fédérale sur les brevets d’invention sont abrogées.
+L’ordonnance (1) du 14 décembre 1959245 et l’ordonnance (2) du 8 septembre
+1959246 relatives à la loi fédérale sur les brevets d’invention sont abrogées.
 
 Chapitre 2
 
@@ -4639,7 +4646,7 @@ Taxes
 1 Le montant des annuités exigibles à partir du 1er janvier 1978 est déterminé par le
 
 nouveau droit, même si ces annuités ont été payées avant cette date.
-2 Pour les demandes de brevet dont la date de dépôt est de plus de deux ans antérieure au 1er janvier 1978, les annuités doivent être payées, conformément au nouveau droit, dans les six mois suivant l’invitation de l’Institut.
+2 Pour les demandes de brevet dont la date de dépôt est de plus de deux ans antérieure au 1er janvier 1978, les annuités doivent être payées, conformément au nouveau droit, dans les six mois suivant l’invitation de l’IPI.
 3 L’al. 2 s’applique par analogie aux demandes de brevet additionnel à un brevet
 
 principal, dont la transformation est requise après le 1er janvier 1978.
@@ -4650,26 +4657,26 @@ Demandes de brevet additionnel
 Les demandes de brevet additionnel pendantes le 1er janvier 1978, subordonnées à
 des demandes de brevet également pendantes sont, à compter de cette date, considérées comme des demandes indépendantes.
 
-242
+244
 
 Anciennement Titre final. Nouvelle teneur selon le ch. I de l’O du 17 mai 1995,
 en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
-243 [RO 1959 2041 2161, 1972 2503]
-244 [RO 1959 758 1032 2161, 1972 2505]
+245 [RO 1959 2041 2161, 1972 2503]
+246 [RO 1959 758 1032 2161, 1972 2505]
 
 64
 
-Brevets d’invention. O
+232.141
+
+O sur les brevets
 
 Art. 132
-
-232.141
 
 Mention de l’inventeur
 
 Si, pour une demande de brevet pendante le 1er janvier 1978, l’inventeur n’est pas
 encore mentionné, il doit l’être dans un délai de trois mois à compter de l’invitation
-de l’Institut ou, si le délai prévu à l’art. 35, al. 1, expire plus tard, dans ce délai.
+de l’IPI ou, si le délai prévu à l’art. 35, al. 1, expire plus tard, dans ce délai.
 Art. 133
 
 Priorité
@@ -4680,8 +4687,8 @@ Priorité
 2 Pour les demandes de brevet pendantes le 1er janvier 1978, les documents de prio-
 
 rité ainsi que les indications manquantes concernant le numéro du premier dépôt
-doivent, sur invitation de l’Institut, être produits dans les trois mois ou, si le délai
-prévu à l’art. 40, al. 4, expire plus tard, dans ce délai.
+doivent, sur invitation de l’IPI, être produits dans les trois mois ou, si le délai prévu
+à l’art. 40, al. 4, expire plus tard, dans ce délai.
 3 Les al. 1 et 2 ne s’appliquent pas lorsque, selon le droit antérieur, le délai pour la
 
 remise de la déclaration de priorité ou pour la production du document de priorité est
@@ -4704,19 +4711,21 @@ septième, huitième et neuvième.
 2 Le titre septième entre en vigueur le 1er juin 1978.
 3 Les titres huitième et neuvième entrent en vigueur en même temps que le titre
 
-sixième de la loi245 (demandes internationales de brevet).
+sixième de la loi247 (demandes internationales de brevet).
 
-Dispositions finales de la modification du 12 août 1986246
+Dispositions finales de la modification du 12 août 1986248
 1 Les demandes de brevet pendantes le jour de l’entrée en vigueur du nouveau droit
 sont régies par ce dernier.
 2 Toutefois, les requêtes déposées avant le jour de l’entrée en vigueur, ne pourront
 
-faire l’objet de notifications de la part de l’Institut lorsqu’elles satisfont aux prescriptions de l’ancien droit; l’Institut peut cependant demander les renseignements au
-sens des art. 64, al. 1, et 65, al. 1.
-245
-246
+faire l’objet de notifications de la part de l’IPI lorsqu’elles satisfont aux prescriptions
+de l’ancien droit; l’IPI peut cependant demander les renseignements au sens des art.
+64, al. 1, et 65, al. 1.
 
-Le titre sixième de la loi est entré en vigueur le 1er juin 1978 (RO 1978 550).
+247
+248
+
+Le titre sixième de la LF est entré en vigueur le 1er juin 1978 (RO 1978 550).
 RO 1986 1448
 
 65
@@ -4725,30 +4734,34 @@ RO 1986 1448
 
 Propriété industrielle
 
-3 Les communications de l’Institut selon l’ancien droit, expédiées avant le jour de
+3 Les
 
+communications de l’IPI selon l’ancien droit, expédiées avant le jour de
 l’entrée en vigueur, restent valables, avec les conséquences qu’elles indiquent.
-4 Les délais impartis par l’Institut qui ont commencé à courir avant le jour de l’en-
 
-trée en vigueur ne sont pas modifiés.
+4 Les délais impartis par l’IPI qui ont commencé à courir avant le jour de l’entrée en
+
+vigueur ne sont pas modifiés.
 5 Si l’examen de la demande de brevet a pris fin avant le jour de l’entrée en vigueur,
 
 la procédure se poursuit selon l’ancien droit jusqu’à la publication de la demande de
 brevet ou la délivrance du brevet.
 
-Dispositions transitoires de la modification du 21 mai 2008247
+Dispositions transitoires de la modification du 21 mai 2008249
 1 Les demandes de brevet déposées le jour de l’entrée en vigueur de la modification
 
 du 21 mai 2008 de la présente ordonnance sont régies par le nouveau droit.
 2 Les écrits remis avant l’entrée en vigueur ne peuvent pas faire l’objet de notifica-
 
 tions s’ils satisfont aux prescriptions de l’ancien droit.
-3 Les communications de l’Institut selon l’ancien droit expédiées avant l’entrée en
+3 Les
 
+communications de l’IPI selon l’ancien droit expédiées avant l’entrée en
 vigueur restent valables, avec les conséquences juridiques qu’elles indiquent.
-4 Les délais impartis par l’Institut qui ont commencé à courir avant l’entrée en
 
-vigueur demeurent inchangés.
+4 Les délais impartis par l’IPI qui ont commencé à courir avant l’entrée en vigueur
+
+demeurent inchangés.
 5 Un rapport sur l’état de la technique (art. 53 à 58) peut être requis uniquement pour
 
 les demandes de brevet qui ont été déposées le jour de l’entrée en vigueur ou ultérieurement.
@@ -4762,7 +4775,7 @@ d’une opposition (art. 73 à 88).
 
 est réputé jour de dépôt celui où la première partie a été déposée.
 
-247
+249
 
 66
 
