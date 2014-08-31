@@ -1,0 +1,589 @@
+---
+jurisdiction: "GL"
+number: "I C/21/3"
+title: "Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz"
+lang: "de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/36874/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/7328"
+format: "pdf"
+---
+
+I C/21/3
+Verordnung zum Betrieb einer kantonalen
+Datenplattform gemäss dem Einführungsgesetz zum
+Registerharmonisierungsgesetz
+Vom 12. August 2014 (Stand 1. September 2014)
+
+Der Regierungsrat,
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) und Artikel 14
+Absatz 3 des Einführungsgesetzes zum Registerharmonisierungsgesetz 2),
+verordnet:
+Art. 1
+
+Gegenstand
+
+1
+
+Diese Verordnung regelt den Betrieb und die Nutzung einer kantonalen Datenplattform.
+Art. 2
+
+Zuständigkeit
+
+1
+
+Die Abteilung Informatik ist für die Sicherstellung des Betriebs der kantonalen Datenplattform zuständig.
+Art. 3
+
+Datenlieferung an Datenplattform
+
+1
+
+Die Einwohnerkontrollen der Gemeinden übermitteln von jeder in ihrem
+Einwohnerregister verzeichneten Personen die Personendaten (Identifikatoren und Merkmale) gemäss Artikel 6 des Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister
+(RHG) auf die Datenplattform.
+2
+Sie haben jegliche Änderungen der Personendaten gemäss Artikel 6 RHG
+fortlaufend und unmittelbar der Datenplattform zu übermitteln.
+3
+Die in elektronischer Form zu liefernden Personendaten haben die gleichen
+technischen Qualitätsanforderungen aufzuweisen, wie sie die eidgenössische Registerharmonisierungsgesetzgebung für die Lieferung der in Artikel 6
+RHG aufgeführten Personendaten an das Bundesamt für Statistik vorschreibt.
+Art. 4
+
+Datenhoheit
+
+1
+
+Die Hoheit über die der Datenplattform gelieferten Daten bleibt bei den
+Gemeinden. Nur sie sind berechtigt, Daten zu ändern und Dritten über die in
+die Datenplattform aufgenommenen Personendaten Auskunft zu erteilen.
+
+1)
+2)
+
+GS I A/1/1
+GS I C/21/2
+
+SBE 2014 42
+
+1
+
+I C/21/3
+Art. 5
+
+Zugriff auf Datenplattform
+
+1
+
+Die zugriffsberechtigten Verwaltungsstellen, der Gegenstand und die Modalitäten der Zugriffsberechtigung auf die Datenplattform werden im Anhang
+bezeichnet.
+2
+Zugriff auf die Datenplattform innerhalb der berechtigten Verwaltungsstelle
+haben die Personen, die mit der Erfüllung der entsprechenden Verwaltungsaufgabe betraut sind. Die Leitung der Verwaltungsstelle bestimmt diese Personen.
+3
+Es werden folgende Zugriffsberechtigungen unterschieden:
+a.
+Einfach-Abfrage: Berechtigung für den einfachen Lese-Zugriff auf aktuelle Personendaten;
+b.
+Historie: Berechtigung für den Zugriff auf nicht mehr aktuelle Personendaten um Abläufe nachvollziehbar zu machen;
+c.
+Export: Berechtigung für den elektronischen Datenexport;
+d.
+Automatisiert: Berechtigung zum automatischen Bezug von Personendaten via Schnittstelle mit Fachapplikationen.
+Art. 6
+
+Wegzug; Todesfall
+
+1
+
+Nach Ablauf von 3 Jahren seit dem Wegzug aus dem Kanton oder dem Todestag sind keine Zugriffe auf die Personendaten der Weggezogenen oder
+Verstorbenen mehr zu gewähren.
+Art. 7
+
+Kontrolle
+
+1
+
+Datenzugriffe werden protokolliert.
+Die Abteilung Informatik kontrolliert stichprobenweise die erfolgten Zugriffe
+auf die Einhaltung dieser Verordnung.
+2
+
+Art. 8
+1
+
+Verantwortung
+
+Die Abteilung Informatik sorgt in technischer Hinsicht dafür, dass nur die
+nach Massgabe von Artikel 5 Absatz 2 bestimmten Zugriffsberechtigungen
+verfügbar sind.
+2
+Die Leitung der zum Datenbezug berechtigten Verwaltungsstelle überwacht die korrekte Handhabung der gewährten Zugriffsrechte.
+
+2
+
+Anhang
+1. Merkmalsgruppen der Personendaten nach Artikel 6 RHG
+und Artikel 5b BPRAS1 sowie Artikel 4a Abstimmungsgesetz2
+Merkmalsgruppe
+Personendaten 1
+
+Personendaten 2
+Personendaten 3
+
+Personendaten 4
+
+Personendaten 5
+
+Personendaten 6
+
+Personendaten 7
+Personendaten 8
+AuslandschweizerStimmregister
+
+1
+2
+
+Merkmale und Identifikatoren
+Amtlicher Name
+Lediger Name
+Allianzname
+Name im ausländischen Pass
+Aliasname
+Anderer Name
+Vorname
+Rufname
+Geburtsdatum
+Geschlecht
+Meldungsgemeinde
+Haupt- bzw. Nebenwohnsitz
+Zustell- und Wohnadresse
+Versicherungsnummer (AHVN13)
+AHV-Nummer
+Staatsangehörigkeit
+Heimatort
+Ausländerkategorie (Ausweis gültig bis)
+Geburtsort
+Zivilstand
+Datum der Zivilstandsänderung
+Datum der Trennung
+Auflösungsgrund
+Herkunftsgemeinde bzw. Herkunftsstaat
+Datum des Zuzugs/Wegzugs
+Datum des Umzugs in Meldungsgemeinde
+Zielgemeinde und Zieladresse bzw. Zielstaat
+Eidgenössischer Gebäudeidentifikator (EGID)
+Eidgenössischer Wohnungsidentifikator (EWID)
+Haushaltszugehörigkeit
+Haushaltsart
+Amtlicher Name Vater
+Amtlicher Name Mutter
+Todesdatum
+Konfession
+Zemis-Nr.
+Name
+Vorname
+Strasse
+Zusatzadresse
+PLZ/Ort
+Staat
+Stimmrecht gültig ab/bis
+Sprache
+Geschlecht
+
+Bundesgesetz über die politischen Rechte der Auslandschweizer (SR 161.5)
+Gesetz über die Wahlen und Abstimmungen an der Urne (GS I D/22/2)
+
+3
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Automatisiert
+
+x
+
+Export
+
+x
+
+x
+
+x
+
+x
+x
+x
+
+Historie
+
+x
+
+Einfach-Abfrage
+
+x
+
+AuslandschweizerStimmregister
+
+x
+x
+
+Personendaten 8
+
+x
+x
+
+Personendaten 7
+
+Personendaten 4
+
+x
+x
+
+Personendaten 6
+
+Personendaten 3
+
+x
+x
+x
+
+Personendaten 5
+
+Personendaten 2
+
+Verwaltungsstellen
+Zivil- und Strafgericht
+Verwaltungsgericht
+Staatskanzlei
+Finanzen und Gesundheit
+Hauptabteilung Gesundheit
+Finanzen und Gesundheit
+Hauptabteilung Steuern
+Finanzen und Gesundheit
+Staatskasse
+Bildung und Kultur
+Abteilung Landesbibliothek
+Bildung und Kultur
+Sonderpädagogik
+Bildung und Kultur
+Beratung für
+Fremdsprachige/Integration
+Bildung und Kultur
+Hauptabteilung Höheres
+Schulwesen und Berufsbildung
+Bildung und Kultur
+Stipendienwesen
+Bau und Umwelt
+Abteilung Tiefbau
+Bau und Umwelt
+Abteilung Umweltschutz und
+Energie
+Bau und Umwelt
+Geoinformation
+Volkswirtschaft und Inneres
+Departementssekretariat
+Volkswirtschaft und Inneres
+Amtsstelle Arbeit
+Volkswirtschaft und Inneres
+Abteilung Arbeitsvermittlung
+(RAV)
+Volkswirtschaft und Inneres
+Arbeitslosenkasse
+Volkswirtschaft und Inneres
+Abteilung Kindes- und
+Erwachsenenschutz
+Volkswirtschaft und Inneres
+Abteilung Soziale Dienste
+Sicherheit und Justiz
+Justizvollzug
+
+Personendaten 1
+
+2. Zugriffsberechtigte Verwaltungsstellen, Zugriffsberechtigungen
+
+3
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Exportberechtigung gilt nur für die Daten des Auslandschweizer-Stimmregisters
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+
+x
+
+Automatisiert
+
+Export
+
+Historie
+
+Einfach-Abfrage
+
+AuslandschweizerStimmregister
+
+Personendaten 8
+
+Personendaten 7
+
+Personendaten 6
+
+Personendaten 5
+
+Personendaten 4
+
+Personendaten 3
+
+Personendaten 2
+
+Personendaten 1
+
+Verwaltungsstellen
+Sicherheit und Justiz
+Abteilung Verwaltungspolizei
+Sicherheit und Justiz
+Betreibungs- und Konkursamt
+Sicherheit und Justiz
+Zivilstandsamt und Zivilstandsund Bürgerrechtsdienst
+Sicherheit und Justiz
+Abteilung Migration und
+Passbüro
+Sicherheit und Justiz
+Hauptabteilung Kantonspolizei
+Sicherheit und Justiz
+Strassenverkehrs- und
+Schifffahrtsamt
+Sicherheit und Justiz
+Zivilschutz
+Sicherheit und Justiz
+Staatsanwaltschaft
