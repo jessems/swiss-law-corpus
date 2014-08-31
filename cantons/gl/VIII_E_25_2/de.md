@@ -1,19 +1,21 @@
 ---
 jurisdiction: "GL"
 number: "VIII E/25/2"
-title: "Reglement über den A.-Bremicker-Fonds"
+title: "Verordnung über den A.-Bremicker-Fonds"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/33732/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/33733/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6862"
 format: "pdf"
 ---
 
 VIII E/25/2
-Reglement über den A.-Bremicker-Fonds
-Vom 5. November 1991 (Stand 7. Mai 2006)
+Verordnung über den A.-Bremicker-Fonds *
+Vom 5. November 1991 (Stand 1. September 2014)
 
-(Erlassen vom Regierungsrat am 5. November 1991)
+Der Regierungsrat,
+gestützt auf Artikel 99 Absatz 1 Buchstabe b der Kantonsverfassung1), *
+verordnet:
 Art. 1 *
 
 Grundlage
@@ -38,10 +40,9 @@ Verfügbare Mittel
 1
 
 Es kann der gesamte jährliche Zinsertrag verwendet werden.
+2
 Allfällige Zuwendungen sind je nach Bedürfnis zu den verfügbaren Mitteln
 oder zum Kapital zu schlagen.
-2
-
 Art. 4
 1
 2
@@ -52,11 +53,15 @@ Die Verwaltung obliegt der Staatskasse.
 Art. 5
 1
 
+1)
+
 Verfügung und Verwaltung
 
 Inkrafttreten
 
-Dieses Reglement tritt sofort in Kraft.
+Diese Verordnung tritt sofort in Kraft. *
+
+GS I A/1/1
 
 SBE V/2 83
 
@@ -95,6 +100,36 @@ geändert
 
 SBE IX/7 400
 
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Ingress
+
+geändert
+
+SBE 2014 26
+
+22.04.2014
+
+01.09.2014
+
+Art. 5 Abs. 1
+
+geändert
+
+SBE 2014 26
+
 2
 
 VIII E/25/2
@@ -109,6 +144,26 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
+
+Ingress
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
 
 Art. 1
 
@@ -129,5 +184,15 @@ Art. 4 Abs. 1
 geändert
 
 SBE IX/7 400
+
+Art. 5 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
 
 3
