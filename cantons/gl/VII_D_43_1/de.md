@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII D/43/1"
 title: "Gesetz über die Besteuerung der Wasserfahrzeuge"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/43/1/versions/1253/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/43/1/versions/1647/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7079"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VII D/43/1
 
 Gesetz über die Besteuerung der Wasserfahrzeuge
 
-Vom 01.05.1977 (Stand 07.05.2006)
+Vom 01.05.1977 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 1. Mai 1977)
 
@@ -23,11 +23,11 @@ Vom 01.05.1977 (Stand 07.05.2006)
 
 ###### Art. 2 Besteuerte Fahrzeuge
 
-<sup>1</sup> Der Steuer unterliegen die Wasserfahrzeuge:
+<sup>1</sup> Der Steuer unterliegen Fahrzeuge, für deren Inverkehrsetzung eine Betriebsbewilligung (Schiffsausweis) des Kantons Glarus erforderlich ist, und die \*
 
-- a. für deren Inverkehrsetzung eine Betriebsbewilligung des Kantons Glarus erforderlich ist;
-- b. die im Kanton Glarus ihren Standort haben;
-- c. die ihren Standort in einem anderen Kanton haben und länger als einen Monat auf den schiffbaren Gewässern des Kantons Glarus in Verkehr gesetzt werden (Wanderboote).
+- a. \* im Kanton Glarus ihren Standort haben, oder
+- b. \* die ihren Standort in einem anderen Kanton haben und länger als einen Monat auf den schiffbaren Gewässern des Kantons Glarus in Verkehr gesetzt werden (Wanderboote).
+- c. \* …
 
 ###### Art. 3 Ausnahmen von der Besteuerung
 
@@ -89,11 +89,9 @@ Vom 01.05.1977 (Stand 07.05.2006)
 
 ###### Art. 11 Strafbestimmung
 
-<sup>1</sup> Widerhandlungen gegen Bestimmungen dieses Gesetzes oder der Vollzugsvorschriften werden mit Haft oder Busse bestraft.
+<sup>1</sup> Widerhandlungen gegen Bestimmungen dieses Gesetzes oder der Vollzugsbestimmungen werden mit Busse bestraft. \*
 
-###### Art. 12 \* Vollzugsvorschriften
-
-<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften. Er bestimmt die zuständigen Verwaltungsbehörden.
+###### Art. 12 \* …
 
 ###### Art. 13 Inkrafttreten
 
@@ -118,12 +116,22 @@ SBE I/2 54
 | 07.05.2006 | 07.05.2006 | Art. 9a | aufgehoben | SBE X/1 62 |
 | 07.05.2006 | 07.05.2006 | Art. 9b | totalrevidiert | SBE X/1 62 |
 | 07.05.2006 | 07.05.2006 | Art. 12 | totalrevidiert | SBE X/1 62 |
+| 04.05.2014 | 01.09.2014 | Art. 2 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 2 Abs. 1, a. | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 2 Abs. 1, b. | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 2 Abs. 1, c. | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 11 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 12 | aufgehoben | SBE 2014 41 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.05.1977 | 01.01.1978 | Erstfassung | SBE I/2 54 |
+| Art. 2 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 2 Abs. 1, a. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 2 Abs. 1, b. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 2 Abs. 1, c. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
 | Art. 8a | 01.05.2005 | 01.05.2005 | eingefügt | SBE IX/4 219 |
 | Art. 8a | 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 62 |
 | Art. 9 | 01.05.2005 | 01.05.2005 | totalrevidiert | SBE IX/4 219 |
@@ -135,7 +143,9 @@ SBE I/2 54
 | Art. 9b | 01.05.2005 | 01.05.2005 | totalrevidiert | SBE IX/4 219 |
 | Art. 9b | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 62 |
 | Art. 10 | 04.05.1980 | 01.07.1980 | totalrevidiert | SBE I/11 367 |
+| Art. 11 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 12 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 62 |
+| Art. 12 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
 
 [^1]: GS VII D/43/2
 [^2]: GS III G/1
