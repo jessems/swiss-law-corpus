@@ -3,17 +3,16 @@ jurisdiction: "GL"
 number: "VIII D/13/2"
 title: "Vollziehungsverordnung zum kantonalen Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/37111/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/37112/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7365"
 format: "pdf"
 ---
 
 VIII D/13/2
-Vollziehungsverordnung zum kantonalen Gesetz über
-Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung
-Vom 27. November 2007 (Stand 1. Januar 2014)
+Verordnung über den Vollzug des kantonalen Gesetzes
+über Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung *
+Vom 27. November 2007 (Stand 1. September 2014)
 
 Der Regierungsrat,
 gestützt auf die Artikel 2, 4, 6 und 7 des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung 1),
@@ -1020,6 +1019,16 @@ aufgehoben
 
 SBE 2013 39
 
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 26
+
 03.07.2014
 
 01.01.2014
@@ -1044,6 +1053,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 26
 
 Art. 1
 
@@ -1405,16 +1424,6 @@ eingefügt
 
 SBE XII/3 207
 
-Art. 16 Abs. 4
-
-15.11.2011
-
-01.01.2012
-
-eingefügt
-
-SBE XII/3 207
-
 13
 
 VIII D/13/2
@@ -1427,6 +1436,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 16 Abs. 4
+
+15.11.2011
+
+01.01.2012
+
+eingefügt
+
+SBE XII/3 207
 
 Art. 16 Abs. 4
 
