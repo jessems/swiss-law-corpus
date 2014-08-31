@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII C/11/3"
 title: "Verordnung über das Plakat- und Reklamewesen an öffentlichen Strassen"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20C/11/3/versions/1119/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20C/11/3/versions/1679/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7153"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Plakat- und Reklamewesen an öffentlichen Strassen
 
 (Reklameverordnung)
 
-Vom 22.04.1981 (Stand 07.05.2006)
+Vom 22.04.1981 (Stand 01.09.2014)
 
 Der Landrat,
 
@@ -45,7 +45,7 @@ verordnet:
 
 <sup>2</sup> Für Reklamen an Kantonsstrassen ist zusätzlich eine Bewilligung der zuständigen kantonalen Verwaltungsbehörde und für Reklamen in oder an geschützten und schützenswerten Objekten bzw. in deren Umgebung die Bewilligung einer mit dem Heimatschutz befassten kantonalen Verwaltungsbehörde erforderlich. \*
 
-<sup>3</sup> Bewilligungen für Reklamen an Motorfahrzeugen erteilt die zuständige kantonale Verwaltungsbehörde; sie sind nur gültig, solange das Fahrzeug für den Verkehr zugelassen und gelöst ist. \*
+<sup>3</sup> Bewilligungen für Reklamen an Motorfahrzeugen und Anhängern erteilt die zuständige kantonale Verwaltungsbehörde; sie sind nur gültig, solange das Fahrzeug für den Verkehr zugelassen und gelöst ist. \*
 
 <sup>4</sup> Für die Ausstellung von Bewilligungen können Gebühren bis höchstens 500 Franken erhoben werden. \*
 
@@ -95,6 +95,7 @@ SBE II/1 27
 | 15.02.2006 | 07.05.2006 | Art. 5 | aufgehoben | SBE IX/6 304 |
 | 15.02.2006 | 07.05.2006 | Art. 7 | totalrevidiert | SBE IX/6 304 |
 | 15.02.2006 | 07.05.2006 | Art. 9 | totalrevidiert | SBE IX/6 304 |
+| 25.06.2014 | 01.09.2014 | Art. 4 Abs. 3 | geändert | SBE 2014 53 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -105,6 +106,7 @@ SBE II/1 27
 | Art. 4 Abs. 1 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 304 |
 | Art. 4 Abs. 2 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 304 |
 | Art. 4 Abs. 3 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 304 |
+| Art. 4 Abs. 3 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 53 |
 | Art. 4 Abs. 4 | 02.12.1987 | 01.01.1988 | geändert | SBE III/4 332 |
 | Art. 4 Abs. 4 | 25.06.2003 | 01.07.2003 | geändert | SBE VIII/8 487 |
 | Art. 4 Abs. 5 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 304 |
