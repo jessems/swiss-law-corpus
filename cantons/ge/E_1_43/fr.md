@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 43"
 title: "Loi d’application de la loi fédérale sur l’acquisition d’immeubles par des personnes à l’étranger"
 lang: "fr"
-version: "2012-09-15"
-source: "https://www.lexfind.ch/tolv/176959/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/176960/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31556"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Section 1 Logements d’utilité publique
 Art. 3 Conditions
 L’acquisition par une personne à l’étranger d’un immeuble comprenant des logements d’utilité publique au sens de la loi générale sur le logement et la protection des locataires, du 4
 décembre 1977, en particulier de l’article 16, peut être autorisée aux conditions suivantes :
-a) existence d’une situation de pénurie de logements dans le canton de Genève, reconnue par l’office du logement social;
+a) existence d’une situation de pénurie de logements dans le canton de Genève, reconnue par l’office cantonal du logement et de la planification foncière (9);
 b) l’acquisition ne peut porter que sur :
 1° un terrain destiné à la construction de logements d’utilité publique;
 2° un immeuble en construction; (2)
@@ -77,7 +77,7 @@ Section 1 Dispositions générales
 Art. 11 Principe
 1 Toute personne dont l’assujettissement au régime de l’autorisation n’est pas d’emblée exclu au sens de l’article 17 de la loi fédérale, doit requérir l’autorisation d’acquérir l’immeuble
 ou faire constater qu’elle n’est pas assujettie.
-2 Sous réserve des articles 18 a et 18b de l’ordonnance sur l’acquisition d’immeubles par des personnes à l’étranger, du 1 er octobre 1984, l’absence d’assujettissement au régime de
+2 Sous réserve des articles 18a et 18b de l’ordonnance sur l’acquisition d’immeubles par des personnes à l’étranger, du 1 er octobre 1984, l’absence d’assujettissement au régime de
 l’autorisation peut également être constatée par les autorités cantonales en matière de registre foncier et de registre du commerce, ainsi que par l’autorité chargée des enchères, sur la
 base d’attestations notariales.(3)
 3 En cas de doute sur l’assujettissement au régime de l’autorisation, les autorités cantonales en matière de registre foncier et de registre du commerce, refusent de procéder à
@@ -198,12 +198,14 @@ Entrée en vigueur
 26.09.2010
 01.01.2011
 29.06.2012
+01.09.2014
 
 27.01.2007
 01.01.2009
 01.01.2011
 01.01.2011
 15.09.2012
+01.09.2014
 
 Modifications :
 1. n.t. : 27
@@ -217,3 +219,4 @@ a. : 2/b, section 2 du chap. II, 5-7
 6. n.t. : 9
 7. n.t. : rectification selon 7C/1, B 2 05 (10/1)
 8. n.t. : 15/1b, 15/1f
+9. n.t. : rectification selon 7C/1, B 2 05 (3/a)
