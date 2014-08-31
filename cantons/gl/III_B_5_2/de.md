@@ -1,21 +1,21 @@
 ---
 jurisdiction: "GL"
 number: "III B/5/2"
-title: "Vollzugsverordnung zur eidgenössischen Zivilstandsverordnung"
+title: "Verordnung über den Vollzug der eidgenössischen Zivilstandsverordnung"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/5/2/versions/698/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/5/2/versions/1684/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7087"
 format: "lexwork"
 ---
 
 III B/5/2
 
-Vollzugsverordnung zur eidgenössischen Zivilstandsverordnung
+Verordnung über den Vollzug der eidgenössischen Zivilstandsverordnung \*
 
 (Kantonale Zivilstandsverordnung)
 
-Vom 10.01.2006 (Stand 07.05.2006)
+Vom 10.01.2006 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -33,7 +33,7 @@ verordnet:
 
 ###### Art. 2 Departement Sicherheit und Justiz
 
-<sup>1</sup> Dem Departement Sicherheit und Justiz obliegt die Aufsicht über das kantonale Zivilstandswesen gemäss Artikel 32 EG ZGB.
+<sup>1</sup> Das Departement Sicherheit und Justiz ist das für das Zivilstandswesen zuständige Departement im Sinne von Artikel 32 EG ZGB. \*
 
 ###### Art. 3 Zivilstandsamt
 
@@ -51,7 +51,7 @@ verordnet:
 
 <sup>1</sup> Zuständig für die Entgegennahme von Anzeigen betreffend eines Kindes unbekannter Abstammung sind die Stützpunkte der Kantonspolizei. Deren Angestellte benachrichtigen ohne Verzug die Vormundschaftsbehörde und das Zivilstandsamt.
 
-<sup>2</sup> Die Kantonspolizei gibt dem Kind den Familiennamen und einen oder mehrere Vornamen und erstattet die Anzeige an das Zivilstandsamt.
+<sup>2</sup> Das Zivilstandsamt gibt dem Kind den Familiennamen sowie einen oder mehrere Vornamen und trägt diese im Zivilstandsregister ein. \*
 
 ###### Art. 6 Anzeige des Todes bei der Wohnsitzgemeinde
 
@@ -63,13 +63,11 @@ verordnet:
 
 <sup>1</sup> Geburten (mit Ausnahme der Totgeburten) und Todesfälle, welche Kantonseinwohner betreffen, werden regelmässig im Amtsblatt veröffentlicht.
 
-<sup>2</sup> Nicht veröffentlicht werden auf Verlangen eines Elternteils die Geburten und auf Verlangen eines nächsten Angehörigen die Todesfälle.
+<sup>2</sup> Die Veröffentlichung hat bei Geburten auf Verlangen eines Elternteils bzw. bei Todesfällen auf Verlangen eines Hinterbliebenen zu unterbleiben. \*
 
 <sup>3</sup> Die Gemeindeverwaltungen melden zu veröffentlichende Ereignisse regelmässig der Staatskanzlei.
 
-###### Art. 8 Amtssprache
-
-<sup>1</sup> Die Amtssprache ist Deutsch.
+###### Art. 8 \* …
 
 # 4. Schlussbestimmungen
 
@@ -88,11 +86,21 @@ SBE IX/6 276
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 10.01.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/6 276 |
+| 03.07.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 57 |
+| 03.07.2014 | 01.09.2014 | Art. 2 Abs. 1 | geändert | SBE 2014 57 |
+| 03.07.2014 | 01.09.2014 | Art. 5 Abs. 2 | geändert | SBE 2014 57 |
+| 03.07.2014 | 01.09.2014 | Art. 7 Abs. 2 | geändert | SBE 2014 57 |
+| 03.07.2014 | 01.09.2014 | Art. 8 | aufgehoben | SBE 2014 57 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.01.2006 | 07.05.2006 | Erstfassung | SBE IX/6 276 |
+| Erlasstitel | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 57 |
+| Art. 2 Abs. 1 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 57 |
+| Art. 5 Abs. 2 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 57 |
+| Art. 7 Abs. 2 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 57 |
+| Art. 8 | 03.07.2014 | 01.09.2014 | aufgehoben | SBE 2014 57 |
 
 [^1]: GS III B/1/1
