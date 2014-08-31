@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "5.2.2.9"
 title: "Regolamento del Centro scolastico per le industrie artistiche di Lugano"
 lang: "it"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/105935/it"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/105937/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20189"
 format: "pdf"
 ---
@@ -49,8 +49,12 @@ apprendisti assunti da aziende in professioni nel campo delle arti applicate;
 c) corsi di Maturità professionale artistica per professionisti qualificati o paralleli all’esercizio di
 una professione o in collaborazione con le Scuole d’arti e mestieri della sartoria (in seguito
 SAMS) di Biasca e Viganello per le creatrici di abbigliamento;
-d) Liceo artistico (in seguito LA) per il conseguimento della maturità artistica di diritto cantonale,
-per un massimo di una sezione di 22 allievi all’anno;
+d) la Scuola cantonale d’arte (in seguito SCA), per un numero massimo di 22 iscritti, organizzata
+in un triennio di cultura generale, secondo il modello di una scuola specializzata (SS), seguito
+da un quarto anno per il conseguimento di una maturità specializzata (MS) nel campo delle
+arti visive; al termine della SCA viene contemporaneamente rilasciato un titolo di maturità
+1
+artistica di diritto cantonale;
 e) Scuola Specializzata Superiore di Arte Applicata (in seguito SSSAA) per il conseguimento di
 un titolo nell’ambito dell’Industrial Design, del Web Design e della Computer Animation;
 f) corso propedeutico per l’ammissione agli esami della Scuola universitaria professionale (in
@@ -58,14 +62,15 @@ seguito SUP), Arte visiva.
 Capitolo terzo
 Vigilanza, coordinamento, innovazioni
 Vigilanza sull’insegnamento
+1
+
+Lett. modificata dal R 10.6.2014; in vigore dal 1.9.2014 - BU 2014, 302.
+
 Art. 3
 La vigilanza didattica sull’insegnamento è esercitata dalla direzione dell’istituto in
 collaborazione con l’Ufficio della formazione industriale, artigianale, artistica e agraria (in seguito
 UFIAAA).
 Coordinamento e innovazione
-
-1
-
 Art. 4
 L’UFIAAA promuove, in collaborazione con la direzione dell’istituto e l’Istituto
 universitario federale per la formazione professionale (IUFFP), innovazioni pedagogiche e
@@ -94,15 +99,18 @@ le supplenze.
 Capitolo quarto
 Ammissione
 Numero di posti disponibili
-1Il numero dei posti disponibili per l’ammissione al primo anno, di regola, è 90, inclusi
+1Il numero dei posti disponibili per l’ammissione al primo anno, di regola, è 98, inclusi
 Art. 7
-quelli del liceo.
+2
+quelli della SCA.
 2In primavera si svolge un esame di graduatoria per tutti i postulanti in forma di prova attitudinale
 per le arti applicate. In base alla graduatoria e alle condizioni definite nel regolamento interno (art.
 8) i candidati accedono all’area e alla formazione professionale.
 3La DFP può autorizzare ogni anno un’escursione massima del 20% del numero dei posti
 disponibili.
-Ammissione alla SAA, ai corsi MPA, al LA
+3
+
+Ammissione alla SAA, i corsi MPA e alla SCA
 Art. 8
 Le condizioni di ammissione sono definite nel regolamento interno.
 Capitolo quinto
@@ -118,19 +126,26 @@ rappresentante legale e dal maestro di tirocinio.
 decimo.
 Capitolo sesto
 Programmi e piani di studio
+2
+3
+
+Cpv. modificato dal R 10.6.2014; in vigore dal 1.9.2014 - BU 2014, 302.
+Nota marginale modificata dal R 10.6.2014; in vigore dal 1.9.2014 - BU 2014, 302.
+
 Scuola d’arte applicata e Corsi di SMP
 1I piani di studio della SAA (materie, opzioni e programmi d’insegnamento) sono
 Art. 10
 allestiti dalla direzione dell’istituto conformemente ai regolamenti e le ordinanze di tirocinio e al
 programma-quadro d’insegnamento per la preparazione alla maturità professionale artistica.
 2Essi sono approvati dall’UFIAAA.
+4
 
-2
-
-LA
+Ciclo di studio alla SCA
+5
 Art. 11
-Per il LA i piani di studio sono allestiti dalla direzione dell’istituto conformemente alle
-esigenze per il riconoscimento cantonale e approvati dalla DFP.
+Per il percorso quadriennale della SCA i piani di studio sono allestiti dalla direzione
+dell’istituto conformemente alle esigenze per il riconoscimento intercantonale e cantonale e
+approvati dalla DFP.
 Capitolo settimo
 Promozione e passaggio all’anno successivo
 SPAI
@@ -139,7 +154,9 @@ Nei casi segnalati dalla scuola, la decisione sulla continuazione o sul prolunga
 del tirocinio con conseguente ripetizione dell’anno scolastico compete alla DFP, la quale, oltre al
 rapporto scolastico, tiene conto dei pareri del maestro di tirocinio e del rappresentante legale della
 persona in formazione.
-Scuola d’arte applicata, Corsi di SMP, Liceo artistico
+6
+
+Scuola d’arte applicata, Corsi di SMP, SCA
 Art. 13
 La promozione all’anno successivo è disciplinata dal regolamento interno.
 Assegnazione delle note
@@ -168,11 +185,23 @@ normative in vigore l’attestato federale di capacità.
 2Gli studenti e gli apprendisti che seguono i corsi di Scuola media professionale ricevono, a
 esame finale superato, l’attestato federale di maturità professionale artistica ai sensi dell’ordinanza
 federale di maturità.
-3Gli studenti del Liceo artistico che superano l’esame finale ricevono l’attestato di maturità artistica
-di diritto cantonale.
+3Gli studenti della SCA che superano gli esami finali ricevono, alla fine del terzo anno, il diploma di
+scuola specializzata e, alla fine del quarto anno, la maturità specializzata nel campo delle arti
+7
+visive nonché il titolo di maturità artistica di diritto cantonale.
 4Gli studenti della SSSAA ricevono l’attestato cantonale di Scuola Superiore Specializzata.
 
 Capitolo decimo
+4
+
+Nota marginale modificata dal R 10.6.2014; in vigore dal 1.9.2014 - BU 2014, 302.
+Art. modificato dal R 10.6.2014; in vigore dal 1.9.2014 - BU 2014, 302.
+6
+Nota marginale modificata dal R 10.6.2014; in vigore dal 1.9.2014 - BU 2014, 302.
+7
+Cpv. modificato dal R 10.6.2014; in vigore dal 1.9.2014 - BU 2014, 302.
+5
+
 Assenze e sanzioni disciplinari
 Assenze
 1Le ore di assenza non possono superare, nelle singole materie, il 15% del totale delle
@@ -185,11 +214,7 @@ Sanzioni
 1Un comportamento riprovevole da parte di uno studente è oggetto di un colloquio
 Art. 19
 chiarificatore con gli insegnanti.
-
-3
-
 2Se del caso, gli insegnanti, a dipendenza della natura e della gravità dell’accaduto, possono
-
 richiedere l’intervento, del docente di classe, della direzione, dei detentori dell’autorità parentale o
 del datore di lavoro.
 3In casi gravi d’indisciplina la direzione, sentiti gli insegnanti interessati, può adottare, secondo la
@@ -221,11 +246,13 @@ Art. 22
 Il regolamento del Centro scolastico per le industrie artistiche del 30 settembre 2008 è
 abrogato.
 Disposizioni transitorie
+8
 Art. 23
-Per le persone che hanno iniziato la formazione negli anni scolastici 2007/2008, 2008/2009
-e 2009/2010 rimangono in vigore le disposizioni previste dal regolamento del Centro scolastico per
-le industrie artistiche del 30 settembre 2008.
+Per le persone che hanno iniziato la formazione nel Liceo artistico quadriennale prima
+dell’anno scolastico 2014/15 rimangono in vigore le precedenti disposizioni.
 
 Pubblicato nel BU 2010, 148.
 
-4
+8
+
+Art. modificato dal R 10.6.2014; in vigore dal 1.9.2014 - BU 2014, 302.
