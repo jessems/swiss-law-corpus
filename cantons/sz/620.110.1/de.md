@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "620.110.1"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/83916/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/83918/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16994"
 format: "pdf-layout"
 ---
@@ -177,7 +177,7 @@ Der Vorstand der Erziehungsdirektorenkonferenz setzt die Änderung der Vereinbar
 
 Anhang gemäss Art. 12<sup>ter</sup> Abs. 1
 
-Chiropraktorinnen und Chiropraktoren Osteopathinnen und Osteopathen Pflegefachfrauen und -fachmänner Krankenschwestern und -pfleger in allgemeiner Krankenpflege Krankenschwestern und -pfleger in psychiatrischer Krankenpflege Krankenschwestern und -pfleger in Kinderkrankenpflege, Wochen- und Säuglingspflege Krankenschwestern und -pfleger in integrierter Krankenpflege Pflegefachfrauen und -fachmänner DNI Krankenpflegerinnen und -pfleger FA SRK Gesundheitsschwestern und -pfleger Technische Operationsfachfrauen und -fachmänner Rettungssanitäterinnen und Rettungssanitäter Hebammen Medizinische Laborantinnen und Laboranten Podologinnen und Podologen Medizinische Masseurinnen und Masseure Fachleute in medizinisch-technischer Radiologie Orthoptistinnen und Orthoptisten Ernährungsberaterinnen und -berater Ergotherapeutinnen und Ergotherapeuten Physiotherapeutinnen und Physiotherapeuten Dentalhygienikerinnen und Dentalhygieniker Fachangestellte Gesundheit
+Osteopathin und Osteopath mit interkantonalem Diplom GDK Diplomierte Logopädin und diplomierter Logopäde (EDK) Bachelor of Science FH in Ernährung und Diätetik Bachelor/Master of Science FH in Ergotherapie Bachelor of Science FH in Hebamme Bachelor/Master of Science FH in Physiotherapie Bachelor/Master of Science FH in Pflege/Master of Science in Nursing[^15] Bachelor of Science FH in Optometrie Augenoptikerin und Augenoptiker HFP Aktivierungsfachfrau und Aktivierungsfachmann HF Biomedizinische Analytikerin und biomedizinischer Analytiker HF Dentalhygienikerin und Deantalhygieniker HF Drogistin und Drogist HF Fachfrau und Fachmann für medizinisch-technische Radiologie HF/Bachelor of Science HES-SO en technique en radiologie médicale[^16] Fachfrau und Fachmann Operationstechnik HF Orthoptistin und Orthoptist HF Pflegefachfrau und Pflegefachmann HF Podologin und Podologe HF Rettungssanitäterin und Rettungssanitäter HF Augenoptikerin und Augenoptiker EFZ Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
 
 [^1]: GS 18-493 mit Änderungen vom 16. Juni 2005.
 [^2]: Ingress in der Fassung vom 16. Juni 2005.
@@ -192,4 +192,6 @@ Chiropraktorinnen und Chiropraktoren Osteopathinnen und Osteopathen Pflegefachfr
 [^11]: Inkrafttreten: 27. Oktober 1994.
 [^12]: Neu eingefügt am 16. Juni 2005.
 [^13]: Änderungen vom 16. Juni 2005 sind durch die EDK-Organe auf den 1. Januar 2008 in Kraft gesetzt worden.
-[^14]: Neu eingefügt am 16. Juni 2005.
+[^14]: Beschluss der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren vom 26. Juni 2014; Inkrafttreten per 1. September 2014.
+[^15]: Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
+[^16]: Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt. ausschliesslich an der Fachhochschule Westschweiz (HES-SO) angebotener Studiengang.
