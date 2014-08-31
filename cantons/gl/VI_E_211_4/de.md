@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "VI E/211/4"
-title: "Vollzugsverordnung zur Jagdgesetzgebung"
+title: "Verordnung über den Vollzug der Jagdgesetzgebung"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/211/4/versions/948/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/211/4/versions/1561/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7433"
 format: "lexwork"
 ---
 
 VI E/211/4
 
-Vollzugsverordnung zur Jagdgesetzgebung
+Verordnung über den Vollzug der Jagdgesetzgebung \*
 
-Vom 21.03.2006 (Stand 07.05.2006)
+Vom 21.03.2006 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -46,12 +46,14 @@ SBE IX/7 366
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 366 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.03.2006 | 07.05.2006 | Erstfassung | SBE IX/7 366 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
 
 [^1]: GS I A/1/1
 [^2]: GS VI E/211/1
