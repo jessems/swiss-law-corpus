@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2013-11-27"
-source: "https://www.lexfind.ch/tolv/60452/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/60454/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ fixant les attributions et l'organisation des départements
 et de la chancellerie d'Etat
 
 Etat au
-27 novembre 2013
+er
+1 septembre 2014
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -302,10 +303,12 @@ Office du logement
 Service informatique de l'Entité neuchâteloise
 Service des communes
 
-Département de la justice, de la sécurité et de la culture (DJSC)
+Département de la justice, de la sécurité et de la culture (DJSC)19)
 Secrétariat général
 Service de la justice
-Office cantonal de la population
+Secteur administration, contrôle et gestion, Secteur créances judiciaires, Secteur frais
+de justice, Secteur documents d'identité, Secteur naturalisations, Secteur surveillance
+état civil et contrôle de l'habitant
 Service pénitentiaire
 Office d'application des peines et mesures
 Etablissement d'exécution des peines de Bellevue
@@ -316,16 +319,20 @@ Service des poursuites et faillites
 Office des poursuites
 Office des faillites
 Police neuchâteloise
-Service de la sécurité civile et militaire
-Service de la culture
-Office du patrimoine et de l'archéologie
 18)
+19)
 
 Teneur selon A du 27 novembre 2013 (FO 2013 N° 48) avec effet immédiat
+er
+Teneur selon A du 19 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 septembre
+2014
 
 5
 
 152.100.0
+Service de la sécurité civile et militaire
+Service de la culture
+Office du patrimoine et de l'archéologie
 Office des archives de l'Etat
 Service des sports
 Service des ressources humaines
@@ -378,11 +385,12 @@ Station viticole et encavage de l'Etat
 Service de la consommation et des affaires vétérinaires
 Service de la géomatique et du registre foncier
 Office du registre foncier du Littoral et du Val-de-Travers
-Office du registre foncier des Montagnes et du Val-de-Ruz
 
 6
 
 152.100.0
+Office du registre foncier des Montagnes et du Val-de-Ruz
+
 Département de l'économie et de l'action sociale (DEAS)
 Secrétariat général
 Office de conciliation en matière du travail
