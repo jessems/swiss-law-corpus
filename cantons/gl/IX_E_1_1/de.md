@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "IX E/1/1"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/33608/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/33609/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6842"
 format: "pdf"
 ---
 
 IX E/1/1
 Einführungsgesetz zum Bundesgesetz über den Wald
-Vom 7. Mai 1995 (Stand 1. Juli 2011)
+Vom 7. Mai 1995 (Stand 1. September 2014)
 
 Die Landsgemeinde,
 gestützt auf Artikel 50 des Bundesgesetzes vom 4. Oktober 1991 über den
@@ -25,10 +25,7 @@ Zweck
 
 1
 
-Dieses Gesetz regelt den Vollzug des Bundesgesetzes vom 4. Oktober
-1991 über den Wald (WaG), der eidgenössischen Verordnung vom 30. November 1992 über den Wald (WaV) und der eidgenössischen Verordnung
-vom 28. Februar 2001 über Pflanzenschutz im Zusammenhang mit dem
-grenzüberschreitenden Warenverkehr.
+Dieses Gesetz ergänzt die Waldgesetzgebung des Bundes und regelt deren Vollzug. *
 Art. 2 *
 
 Vollzugsorgane
@@ -64,12 +61,6 @@ Das zuständige Departement entscheidet über Rodungsgesuche.
 Rodungsgesuche werden während 30 Tagen öffentlich aufgelegt; die Auflage wird im Amtsblatt ausgeschrieben.
 3
 Wer ein schutzwürdiges Interesse geltend macht, kann innerhalb der Auflagefrist beim zuständigen Departement Einsprache gegen das Rodungsgesuch erheben.
-
-SBE VI/1 84
-
-1
-
-IX E/1/1
 Art. 5
 
 Ersatzabgaben (Art. 8 WaG)
@@ -78,6 +69,11 @@ Ersatzabgaben (Art. 8 WaG)
 
 Ersatzabgaben gemäss Artikel 8 WaG sind dem kantonalen Fonds für
 Walderhaltung zuzuweisen.
+SBE VI/1 84
+
+1
+
+IX E/1/1
 Art. 6
 
 Ausgleich (Art. 9 WaG)
@@ -99,17 +95,14 @@ Waldfeststellung (Art. 10 WaG)
 
 1
 
-Wer ein schutzwürdiges Interesse nachweist, kann von der zuständigen
-kantonalen Verwaltungsbehörde feststellen lassen, ob eine Fläche Wald
-ist. *
+…… *
 2
 Besteht an der Waldfeststellung ein öffentliches Interesse, ist sie von Amtes wegen vorzunehmen.
 3
 Die zuständige kantonale Verwaltungsbehörde erlässt eine Waldfeststellungsverfügung. Sie wird während 30 Tagen öffentlich aufgelegt und die
 Auflage im Amtsblatt ausgeschrieben. *
 4
-Wer ein schutzwürdiges Interesse nachweist, kann innerhalb der Auflagefrist bei der zuständigen kantonalen Verwaltungsbehörde Einsprache erheben, welche darüber entscheidet. Das Beschwerdeverfahren gemäss Artikel
-39 bleibt vorbehalten. *
+Wer ein schutzwürdiges Interesse nachweist, kann innerhalb der Auflagefrist bei der zuständigen kantonalen Verwaltungsbehörde Einsprache erheben, welche darüber entscheidet. *
 
 2.2. Wald und Raumplanung
 Art. 8 *
@@ -119,28 +112,28 @@ Bauten und Anlagen im Wald (Art. 11 WaG)
 1
 
 Für die Erteilung der Baubewilligung für Bauten und Anlagen im Wald ist
-die Zustimmung des zuständigen Departements im Rahmen des Baubewilligungsverfahrens bzw. des Leitverfahrens gemäss der Raumentwicklungsund Baugesetzgebung erforderlich.
+die Bewilligung der zuständigen Verwaltungsbehörde erforderlich. *
 Art. 9
 
 Wald und Bauzone (Art. 13 WaG)
 
 1
 
-Bei der Revision von Nutzungsplänen gemäss kantonalem Raumplanungsund Baugesetz1) ist ein Waldfeststellungsverfahren durchzuführen, wo Bauzonen an den Wald grenzen oder in Zukunft daran grenzen sollen.
-1)
-
+Bei der Revision von Nutzungsplänen gemäss kantonalem Raumentwicklungs- und Baugesetz 1) ist ein Waldfeststellungsverfahren durchzuführen,
+wo Bauzonen an den Wald grenzen oder in Zukunft daran grenzen sollen. *
 2
-
-GS VII B/1/1; nun Raumentwicklungs- und Baugesetz
-
-IX E/1/1
-2
-
 Die festgestellten Waldgrenzen sind planerisch festzuhalten und zusammen mit dem Nutzungsplan in der Gemeinde während 30 Tagen öffentlich
 aufzulegen.
 3
 Für das Einspracheverfahren gilt Artikel 7 Absatz 4 sinngemäss.
 
+1)
+
+2
+
+GS VII B/1/1
+
+IX E/1/1
 2.3. Betreten und Befahren des Waldes
 Art. 10
 
@@ -149,6 +142,7 @@ Zugänglichkeit (Art. 14 WaG)
 1
 
 Der Wald ist grundsätzlich der Allgemeinheit zugänglich.
+2
 Vorrichtungen, die die Zugänglichkeit des Waldes einschränken, sind verboten. Ausgenommen sind Vorrichtungen, die im Interesse der Walderhaltung erstellt werden.
 3
 Die zuständige kantonale Verwaltungsbehörde entscheidet nach Anhören
@@ -158,8 +152,6 @@ Verwaltungsbehörden über Einschränkungen der Zugänglichkeit und Bewilligunge
 Einer Bewilligung bedarf es für diejenigen Veranstaltungen, bei welchen die
 Zahl der zu erwartenden Personen 200 überschreitet. Sind Waldreservate
 betroffen, ist jede Veranstaltung bewilligungspflichtig.
-2
-
 Art. 11
 
 Motorfahrzeugverkehr (Art. 15 WaG)
@@ -361,6 +353,12 @@ aus.
 6
 
 IX E/1/1
+Art. 23a * Veräusserung und Teilung von Wald
+1
+
+Die Veräusserung von Wald im Eigentum von Gemeinden und Korporationen und die Teilung von Wald bedürfen der Bewilligung der zuständigen
+kantonalen Verwaltungsbehörde.
+
 4.2. Verhütung und Behebung von Waldschäden
 Art. 24 *
 
@@ -393,7 +391,6 @@ Schäden durch Feuer
 1
 
 Das Feuern im Wald ist verboten.
-2
 Sofern keine Gefährdungen des Waldes oder übermässigen Immissionen
 entstehen, sind Ausnahmen zulässig:
 a.
@@ -405,7 +402,11 @@ bei Feuerstellen, die die Waldeigentümer gestattet haben.
 Das zuständige Departement beschliesst ein Konzept zur Verhütung und
 Bekämpfung von Waldbränden und ordnet die zu treffenden Massnahmen
 an. *
+2
 
+7
+
+IX E/1/1
 5. Förderungsmassnahmen
 5.1. Ausbildung, Beratung, Forschung und Grundlagenbeschaffung
 Art. 27
@@ -419,13 +420,8 @@ Ausbildung obligatorisch. Für Personen mit beruflicher Erfahrung kann die
 zuständige kantonale Verwaltungsbehörde Ausnahmen bewilligen. *
 2
 Für die Ausbildung der Waldarbeiter gemäss Artikel 30 WaG sorgt die zuständige kantonale Verwaltungsbehörde. *
-7
-
-IX E/1/1
 3
-
 …… *
-
 Art. 28 *
 
 Beratung und Information (Art. 30 und 34 WaG)
@@ -437,10 +433,9 @@ Informationspflicht gemäss den Artikeln 30 und 34 WaG wahr.
 
 5.2. Finanzierung
 Art. 29 *
+1
 
 Grundsätze (Art. 35 WaG)
-
-1
 
 Der Kanton fördert Massnahmen in den Bereichen Schutzwald, Biodiversität des Waldes, Waldwirtschaft, Schutz vor Naturereignissen sowie Forschung und Grundlagenbeschaffung.
 2
@@ -465,10 +460,15 @@ die Gewinnung und Lagerung des forstlichen Vermehrungsgutes;
 d.
 die Wildschadenverhütungsmassnahmen, soweit diese nicht durch die
 Mittel des kantonalen Wildschadenfonds abgedeckt werden können.
+
+8
+
+IX E/1/1
 Art. 30 *
-1
 
 Beiträge (Art. 36–39 WaG)
+
+1
 
 Der Kanton leistet im Rahmen der bewilligten Budgetkredite Beiträge
 a.
@@ -483,11 +483,7 @@ von höchstens 70 Prozent an die anerkannten Leistungen für Massnahmen zur Verb
 Wald-Weide-Ausscheidungen, sowie für Jungwaldpflege im Nutzwald.
 2
 Bei Einzelprojekten gelten die Höchstansätze gemäss Absatz 1 unter Einbezug von allfälligen Förderungsbeiträgen des Bundes.
-8
-
-IX E/1/1
 3
-
 Die Bemessung der Beiträge richtet sich nach den Kriterien des Bundesgesetzes für die Gewährung der Förderungsbeiträge des Bundes im jeweiligen
 Massnahmenbereich.
 
@@ -530,10 +526,14 @@ Entnahmen
 Die Forstreservefonds sind für folgende Zwecke bestimmt:
 a.
 für Zuschüsse an Ertragsausfälle, wenn aus forstlichen oder wirtschaftlichen Gründen nicht der volle Hiebsatz genutzt wird;
-b.
+
+9
+
+IX E/1/1
 für Beiträge an die Restkosten forstlicher Verbesserungen und Investitionen.
 2
 Die Entnahmen unterliegen der Genehmigung des zuständigen Gemeinderates. *
+b.
 
 5.4. Fonds für Walderhaltung
 Art. 34
@@ -553,9 +553,6 @@ Ablösung von nachteiligen Nutzungen im Sinne von Artikel 16 WaG;
 d.
 Massnahmen zugunsten des Natur- und Landschaftsschutzes im Wald
 und am Waldrand.
-9
-
-IX E/1/1
 Art. 35
 
 Einlagen
@@ -584,7 +581,7 @@ Art. 37
 
 Strafbestimmung (Art. 43 WaG)
 
-Mit Haft oder Busse wird bestraft, wer vorsätzlich:
+Mit Busse bis zu 20'000 Franken wird bestraft, wer vorsätzlich: *
 a.
 ohne die erforderliche Grundausbildung im Wald gewerbsmässig Holzernte- und Motorsägearbeiten ausführt oder ausführen lässt (Art. 27);
 b.
@@ -637,7 +634,8 @@ dem Kantonsoberförster oder der Kantonsoberförsterin;
 b.
 Kreisforstingenieuren oder Kreisforstingenieurinnen.
 2
-Der Regierungsrat ordnet das Waldgebiet geographisch zusammenhängenden Forstkreisen zu. Dem Kantonsoberförster oder der Kantonsoberförsterin kann ebenfalls ein Forstkreis zugeteilt werden.
+Der Regierungsrat ordnet das Waldgebiet geographisch zusammenhängenden Forstkreisen zu; er kann auch für das gesamte Waldgebiet einen
+einzigen Forstkreis vorsehen. *
 3
 Der Regierungsrat unterteilt im Einvernehmen mit den Gemeinden die
 Forstkreise in Forstreviere nach Massgabe der Waldfläche, der Eigentumsstruktur und der forstlichen Verhältnisse. *
@@ -1314,6 +1312,86 @@ eingefügt
 
 SBE XI/5 383
 
+04.05.2014
+
+01.09.2014
+
+Art. 1 Abs. 1
+
+geändert
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 7 Abs. 1
+
+aufgehoben
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 7 Abs. 4
+
+geändert
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 8 Abs. 1
+
+geändert
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 9 Abs. 1
+
+geändert
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 23a
+
+eingefügt
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 37 Abs. 1
+
+geändert
+
+SBE 2014 39
+
+04.05.2014
+
+01.09.2014
+
+Art. 40 Abs. 2
+
+geändert
+
+SBE 2014 39
+
 14
 
 IX E/1/1
@@ -1338,6 +1416,16 @@ Art. 1
 totalrevidiert
 
 SBE X/1 85
+
+Art. 1 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 39
 
 Art. 2
 
@@ -1389,6 +1477,16 @@ geändert
 
 SBE X/1 85
 
+Art. 7 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 39
+
 Art. 7 Abs. 3
 
 07.05.2006
@@ -1419,6 +1517,16 @@ geändert
 
 SBE X/1 85
 
+Art. 7 Abs. 4
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 39
+
 Art. 8
 
 07.05.2006
@@ -1438,6 +1546,26 @@ Art. 8
 totalrevidiert
 
 SBE XI/5 383
+
+Art. 8 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 39
+
+Art. 9 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 39
 
 Art. 10 Abs. 3
 
@@ -1629,6 +1757,16 @@ totalrevidiert
 
 SBE X/1 85
 
+Art. 23a
+
+04.05.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 39
+
 Art. 24
 
 07.05.2006
@@ -1638,6 +1776,19 @@ Art. 24
 totalrevidiert
 
 SBE X/1 85
+
+15
+
+IX E/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 25
 
@@ -1698,19 +1849,6 @@ Art. 27 Abs. 3
 aufgehoben
 
 SBE X/5 327
-
-15
-
-IX E/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 28
 
@@ -1812,6 +1950,16 @@ totalrevidiert
 
 SBE X/1 85
 
+Art. 37 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 39
+
 Art. 38a
 
 02.05.2010
@@ -1861,6 +2009,16 @@ Art. 40 Abs. 1
 geändert
 
 SBE X/1 85
+
+Art. 40 Abs. 2
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 39
 
 Art. 40 Abs. 3
 
