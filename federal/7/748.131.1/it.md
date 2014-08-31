@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050"
 title: "Ordinanza del 23 novembre 1994 sull'infrastruttura aeronautica (OSIA)"
 short: "OSIA"
 lang: "it"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20120601-it-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20140901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20140901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’infrastruttura aeronautica
 748.131.1
 
 (OSIA)
-del 23 novembre 1994 (Stato 1° giugno 2012)
+del 23 novembre 1994 (Stato 1° settembre 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 3, 6a, 8 capoversi 2 e 6, 12 capoversi 1 e 2,
@@ -65,10 +65,10 @@ RU 1994 3050
 1
 RS 748.0
 2
-Nuovo testo giusta il n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011
+Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1139).
 3
-Nuovo testo giusta il n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011
+Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1139).
 
 1
@@ -116,12 +116,6 @@ del suolo, lo spazio aereo che deve restare libero da ostacoli affinché la sicu
 m. catasto delle superfici di limitazione degli ostacoli: accertamento ufficiale
 delle superfici di limitazione degli ostacoli conformemente all’allegato 14
 della Convenzione del 7 dicembre 19445 relativa all’aviazione civile internazionale per un aerodromo, un impianto della navigazione aerea o una traiettoria di volo;
-
-4
-5
-
-2
-
 n.
 
 catasto delle superfici soggette a misurazione: accertamento ufficiale delle
@@ -133,61 +127,63 @@ o.
 
 aerodromo IFR: aerodromo nel quale è possibile atterrare e decollare secondo le regole del volo strumentale (Instrument Flight Rules);
 
-p.
-
-area d’atterraggio: terreno utilizzato per effettuare atterraggi esterni;
-
-q.
-
-atterraggi esterni: atterraggi e decolli fuori degli aerodromi;
-
+p. e q.6 ...
 r.
 
 area d’atterraggio in montagna: area d’atterraggio, appositamente designata, situata a un’altitudine superiore a 1100 m.
 
-RS 700
-RS 0.748.0
-
-Infrastruttura aeronautica
-
 Art. 3
-
-748.131.1
 
 Esigenze specifiche della navigazione aerea
 
 1 Gli aerodromi devono essere configurati, organizzati e diretti in modo che l’eser-
 
-cizio sia disciplinato e che la sicurezza delle persone e delle cose sia sempre garantita durante le operazioni di preparazione degli aeromobili, d’imbarco, di sbarco, di
+cizio sia disciplinato e che la sicurezza delle persone e delle cose sia sempre garan4
+5
+6
+
+2
+
+RS 700
+RS 0.748.0
+Abrogate dal n. 5 dell’all. all’O del 14 mag. 2014 sugli atterraggi esterni, con effetto dal
+1° set. 2014 (RU 2014 1339).
+
+Infrastruttura aeronautica. O
+
+748.131.1
+
+tita durante le operazioni di preparazione degli aeromobili, d’imbarco, di sbarco, di
 carico e di scarico, di circolazione degli aeromobili e dei veicoli a terra, dei decolli e
-degli atterraggi come pure degli arrivi e delle partenze.6
+degli atterraggi come pure degli arrivi e delle partenze.7
 1bis Le norme e raccomandazioni dell’Organizzazione dell’aviazione civile internazionale (OACI) che figurano negli allegati 3, 4, 10, 11, 14 e 15 (allegati OACI)
-della Convenzione del 7 dicembre 19447 relativa all’aviazione civile internazionale,
+della Convenzione del 7 dicembre 19448 relativa all’aviazione civile internazionale,
 comprese le relative prescrizioni tecniche, sono direttamente applicabili agli aerodromi, agli ostacoli alla navigazione aerea, alla misurazione del terreno e alla costruzione degli impianti della navigazione aerea. Sono fatte salve le deroghe notificate
-dalla Svizzera in virtù dell’articolo 38 della Convenzione.8
+dalla Svizzera in virtù dell’articolo 38 della Convenzione.9
 2 Le norme e raccomandazioni dell’Organizzazione europea per la sicurezza della
 
 navigazione aerea (EUROCONTROL) sono applicabili alla costruzione degli impianti della navigazione aerea.
 3 Per concretizzare le norme e le raccomandazioni internazionali di cui ai capo-
 
-versi 1bis e 2, l’UFAC9 può emanare prescrizioni (direttive e istruzioni) per un elevato standard di sicurezza. Se queste prescrizioni sono attuate, si presuppone che i
+versi 1bis e 2, l’UFAC10 può emanare prescrizioni (direttive e istruzioni) per un
+elevato standard di sicurezza. Se queste prescrizioni sono attuate, si presuppone che i
 requisiti fissati dalle norme e raccomandazioni internazionali siano soddisfatti. Se si
-deroga alle prescrizioni, si deve fornire all’UFAC la prova che i requisiti sono soddisfatti in altro modo.10
+deroga alle prescrizioni, si deve fornire all’UFAC la prova che i requisiti sono soddisfatti in altro modo.11
 4 Le norme e le raccomandazioni dell’OACI e dell’EUROCONTROL, nonché le re-
 
 lative prescrizioni tecniche non sono pubblicate nella Raccolta ufficiale. Possono
-essere consultate presso l’UFAC in francese ed inglese; non sono tradotte né in italiano né in tedesco11.
+essere consultate presso l’UFAC in francese ed inglese; non sono tradotte né in italiano né in tedesco12.
 5 Le modifiche delle norme, raccomandazioni e prescrizioni tecniche sono segnalate
-nella Pubblicazione di informazioni aeronautiche (AIP)12.
-
-6
+nella Pubblicazione di informazioni aeronautiche (AIP)13.
 
 7
+
 8
 9
 10
 11
 12
+13
 
 Introdotta dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
 e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
@@ -195,7 +191,7 @@ e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1
 RS 0.748.0
 Originario cpv. 1. Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar.
 2008 (RU 2008 595).
-Nuova espressione giusta il n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011
+Nuova espressione giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1139). Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008
 (RU 2008 595).
@@ -203,13 +199,13 @@ Questi documenti si possono ordinare o ottenere tramite abbonamento presso libre
 presso l’OACI.
 AIP: è edito da Skyguide e può essere ottenuto in abbonamento: Skyguide AIP-Services,
 8602 Wangen b. Dübendorf/www.skyguide.ch/de/AIMServices/Shop.*
-* Nuovo testo della nota giusta il n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011
+* Nuovo testo della nota giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1139).
 
 3
 
 748.131.1
-Art. 3a13
+Art. 3a14
 
 Aviazione
 
@@ -224,7 +220,7 @@ civile svizzera.
 di aeromobili, in particolare l’obiettivo, l’area richiesta, le grandi linee di utilizzo, le
 infrastrutture e le condizioni d’esercizio generali. Descrive inoltre i suoi effetti sulla
 pianificazione del territorio e sull’ambiente.
-Art. 3b14
+Art. 3b15
 
 Sorveglianza da parte dell’UFAC
 
@@ -239,14 +235,14 @@ mantenere o ristabilire la situazione conforme al diritto.
 
 per Skyguide SA hanno il diritto di accedere in qualsiasi momento agli impianti
 dell’infrastruttura aeronautica. I diritti di accesso eventualmente necessari devono
-essere rilasciati gratuitamente a queste persone.15
+essere rilasciati gratuitamente a queste persone.16
 3 Per le prestazioni e le decisioni relative alla sorveglianza, l’esercente dell’aero-
 
-dromo paga le tasse fissate nell’ordinanza del 25 settembre 198916 sulle tasse
+dromo paga le tasse fissate nell’ordinanza del 25 settembre 198917 sulle tasse
 dell’Ufficio federale dell’aviazione civile (OTA) .
 
 Titolo secondo: Aerodromi
-Capitolo 1:17 Gestione e costruzione
+Capitolo 1:18 Gestione e costruzione
 Sezione 1: Disposizioni comuni
 Art. 4
 
@@ -255,14 +251,14 @@ Pubblicazione della domanda e coordinamento
 1 I Cantoni dispongono la pubblicazione della domanda negli organi ufficiali dei
 
 Cantoni e dei Comuni interessati.
-13
-
 14
 
 15
-16
 
+16
 17
+
+18
 
 4
 
@@ -279,7 +275,7 @@ dell’Ufficio federale dell’aviazione civile (RS 748.112.11).
 Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1°
 mar. 2000 (RU 2000 703).
 
-Infrastruttura aeronautica
+Infrastruttura aeronautica. O
 
 748.131.1
 
@@ -313,7 +309,7 @@ Conclusione della procedura d’istruzione
 
 L’autorità che prende la decisione comunica alle parti la conclusione della procedura
 d’istruzione.
-Art. 818
+Art. 819
 
 Stazione per la preparazione del volo
 
@@ -335,7 +331,7 @@ L’importo forfettario fissato come contropartita deve essere approvato dall’
 
 immediatamente comunicazione all’incaricato dell’UFAC.
 
-18
+19
 
 Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008
 (RU 2008 595).
@@ -351,13 +347,13 @@ Esame specifico della navigazione aerea
 
 1 Per ciascuna modifica edilizia e d’esercizio dell’aerodromo l’UFAC può esaminare
 
-il progetto dal profilo specifico della navigazione aerea. Può verificare anche progetti e impianti accessori non soggetti ad approvazione.19
+il progetto dal profilo specifico della navigazione aerea. Può verificare anche progetti e impianti accessori non soggetti ad approvazione.20
 2 L’UFAC verifica se sono soddisfatte le esigenze specifiche della navigazione aerea
 
 ai sensi dell’articolo 3 e se sono garantite procedure d’esercizio razionali. Esso controlla segnatamente le distanze di sicurezza dalle piste, le vie di rullaggio e le aree di
 stazionamento nonché l’assenza di ostacoli, gli effetti relativi alle misure di sicurezza nella navigazione aerea e la necessità di inserire i dati nella Pubblicazione di
 informazioni aeronautiche (AIP).
-Art. 9a20
+Art. 9a21
 
 Obbligo di rilevazione e di fornitura dei dati
 
@@ -386,24 +382,24 @@ Domanda
 
 1 Chiunque voglia ottenere una concessione per l’esercizio deve presentare una do-
 
-manda al Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC)21 nel numero di esemplari richiesto. La domanda deve:
+manda al Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC)22 nel numero di esemplari richiesto. La domanda deve:
 a.
 
-19
 20
 21
+22
 
 6
 
 indicare chi è responsabile degli impianti e dell’esercizio dell’aeroporto;
 
-Nuovo testo giusta il n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011
+Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1139).
 Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
-Nuova espressione giusta il n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011
+Nuova espressione giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1139). Di detta mod. è tenuto conto in tutto il presente testo.
 
-Infrastruttura aeronautica
+Infrastruttura aeronautica. O
 
 748.131.1
 
@@ -503,7 +499,7 @@ il concessionario, quando trasferisce singoli compiti, non si garantisce di pote
 
 2 Se non si pronuncia in merito al trasferimento entro 30 giorni, l’UFAC perde il
 
-diritto di sollevare obiezioni.22
+diritto di sollevare obiezioni.23
 Art. 16
 
 Revoca
@@ -549,7 +545,7 @@ Chiunque voglia ottenere un’autorizzazione d’esercizio o una sua modifica de
 presentare una domanda all’UFAC nel numero di esemplari richiesto. La domanda
 deve:
 
-22
+23
 
 8
 
@@ -562,21 +558,23 @@ b.
 giustificare che il richiedente dispone delle conoscenze e delle capacità necessarie per esercitare un aeroporto nel rispetto degli obblighi derivanti
 dall’autorizzazione, dal regolamento d’esercizio e dalla legge;
 
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
+
+Infrastruttura aeronautica. O
+
 c.
 
 dare indicazioni sui progetti di costruzione previsti;
 
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008
-(RU 2008 595).
-
-Infrastruttura aeronautica
-
 d.
+
+includere un progetto del regolamento d’esercizio.
+
 Art. 19
 
 748.131.1
 
-includere un progetto del regolamento d’esercizio.
 Condizioni per il rilascio dell’autorizzazione
 
 L’autorizzazione d’esercizio è rilasciata, o la sua modifica autorizzata, a condizione
@@ -669,20 +667,20 @@ d.
 l’utilizzazione degli impianti dell’aerodromo da parte dei passeggeri, degli
 aeromobili e dei veicoli terrestri nonché di altri utenti;
 
-e.23 i servizi di assistenza a terra.
-Art. 23a24
+e.24 i servizi di assistenza a terra.
+Art. 23a25
 
 Manuale dell’aerodromo e gestione della sicurezza
 
 1 Gli aeroporti e l’aerodromo di San Gallo-Altenrhein devono presentare all’UFAC,
 
 per approvazione, un manuale dell’aerodromo corrispondente al documento OACI n.
-9774 «Manual on Certification of Aerodromes»25 e dimostrare di essere in grado di
+9774 «Manual on Certification of Aerodromes»26 e dimostrare di essere in grado di
 gestire l’aerodromo secondo quanto riportato nel manuale stesso.
 2 Essi devono dimostrare all’UFAC di essere in grado di esercitare un sistema di
 
 gestione della sicurezza funzionante, conformemente al documento OACI n. 9859
-«Safety Management Manual»26.
+«Safety Management Manual»27.
 3 L’esercente dell’aerodromo aggiorna regolarmente il manuale dell’aerodromo e il
 
 sistema di gestione della sicurezza. Negli aerodromi con traffico internazionale di
@@ -697,10 +695,10 @@ Domanda
 La domanda per ottenere l’approvazione iniziale o la modifica di un regolamento
 d’esercizio deve comprendere:
 
-23
 24
 25
 26
+27
 
 10
 
@@ -721,17 +719,17 @@ Può anche essere ordinato o richiesto in abbonamento nelle librerie o presso l�
 Questo documento può essere consultato in lingua francese o inglese presso l’UFAC.
 Può anche essere ordinato o richiesto in abbonamento nelle librerie o presso l’OACI.
 
-Infrastruttura aeronautica
+Infrastruttura aeronautica. O
 
 748.131.1
 
 relativo all’impatto ambientale e, per gli altri progetti, la prova che le prescrizioni sulla protezione dell’ambiente sono rispettate;
-c.27 se vi sono effetti sull’esercizio dell’aerodromo: la prova che i requisiti della
+c.28 se vi sono effetti sull’esercizio dell’aerodromo: la prova che i requisiti della
 sicurezza della navigazione aerea sono soddisfatti e tutti i dati necessari ad
 adeguare o determinare il catasto di limitazione degli ostacoli;
-d.28 se vi sono effetti sull’esposizione al rumore: tutti i dati necessari a definire le
-immissioni foniche consentite, conformemente all’articolo 37a dell’ordinanza del 15 dicembre 198629 contro l’inquinamento fonico;
-e.30 se del caso, i progetti delle zone di sicurezza dell’aeroporto da modificare.
+d.29 se vi sono effetti sull’esposizione al rumore: tutti i dati necessari a definire le
+immissioni foniche consentite, conformemente all’articolo 37a dell’ordinanza del 15 dicembre 198630 contro l’inquinamento fonico;
+e.31 se del caso, i progetti delle zone di sicurezza dell’aeroporto da modificare.
 Art. 25
 
 Condizioni d’approvazione
@@ -755,11 +753,11 @@ d.
 
 il catasto d’esposizione al rumore può essere stabilito;
 
-e.31 nel caso degli aeroporti, i piani delle zone di sicurezza sono esposti al pubblico o, nel caso dei campi d’aviazione, il catasto delle superfici di limitazione degli ostacoli è stato allestito;
-f.32 sono soddisfatti i presupposti per garantire la sicurezza di cui all’articolo 23a.
-2 Una volta approvato, il regolamento d’esercizio diventa vincolante.33
+e.32 nel caso degli aeroporti, i piani delle zone di sicurezza sono esposti al pubblico o, nel caso dei campi d’aviazione, il catasto delle superfici di limitazione degli ostacoli è stato allestito;
+f.33 sono soddisfatti i presupposti per garantire la sicurezza di cui all’articolo 23a.
+2 Una volta approvato, il regolamento d’esercizio diventa vincolante.34
 
-Art. 25a34
+Art. 25a35
 
 Pubblicazione
 
@@ -767,7 +765,6 @@ Le principali prescrizioni concernenti l’uso dell’aerodromo sono pubblicate
 nell’AIP. Fra esse figurano, in particolare, le prescrizioni di cui all’articolo 23 lettere
 b, c, d, nella misura in cui riguardano gli aeromobili.
 
-27
 28
 29
 30
@@ -775,6 +772,7 @@ b, c, d, nella misura in cui riguardano gli aeromobili.
 32
 33
 34
+35
 
 Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008
 (RU 2008 595).
@@ -800,7 +798,7 @@ Adattamento da parte dell’UFAC
 
 Se i cambiamenti della situazione di diritto o di fatto lo esigono, l’UFAC dispone le
 modifiche del regolamento d’esercizio per adeguarlo alla situazione legale.
-Art. 2735
+Art. 2736
 
 Deroghe temporanee al regolamento d’esercizio
 
@@ -808,7 +806,7 @@ Il servizio del controllo della circolazione aerea o il capo dell’aerodromo pu
 circostanze particolari lo esigano, segnatamente la situazione del traffico o la sicurezza dell’aviazione.
 
 Sezione 5: Procedura d’approvazione dei piani
-Art. 27a36
+Art. 27a37
 
 Ammissibilità delle modifiche costruttive
 
@@ -818,7 +816,7 @@ aerea, nonché le modifiche dell’utilizzazione, sono ammissibili soltanto se v
 un’approvazione dei piani.
 2 È fatto salvo l’articolo 28.
 
-Art. 27abis37
+Art. 27abis38
 
 Domanda
 
@@ -827,9 +825,9 @@ Domanda
 sentati all’autorità competente nel numero di esemplari richiesto. La domanda deve
 contenere segnatamente:
 
-35
 36
 37
+38
 
 12
 
@@ -861,16 +859,16 @@ i dati indicanti il modo in cui le esigenze derivanti da altre disposizioni fede
 f.
 
 i dati relativi agli effetti del progetto sull’esercizio dell’aerodromo;
-Nuovo testo giusta il n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011
+Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1139).
-Introdotto dal n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
+Introdotto dal n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
 Originario art. 27a
 
-Infrastruttura aeronautica
+Infrastruttura aeronautica. O
 
 748.131.1
 
-fbis.38la prova che le esigenze della sicurezza aerea sono adempite;
+fbis.39la prova che le esigenze della sicurezza aerea sono adempite;
 g.
 
 eventuali modifiche del regolamento d’esercizio che sono in relazione al
@@ -902,7 +900,7 @@ eventuali richieste relative a procedure di raggruppamento di terreni previste;
 
 d.
 
-un piano d’espropriazione secondo l’articolo 27 capoverso 2 della legge federale del 20 giugno 193039 sull’espropriazione.
+un piano d’espropriazione secondo l’articolo 27 capoverso 2 della legge federale del 20 giugno 193040 sull’espropriazione.
 
 3 Le
 
@@ -933,12 +931,12 @@ Condizioni per l’approvazione dei piani
 
 a.
 
-38
 39
+40
 
 è conforme agli obiettivi e alle esigenze del PSIA;
 
-Introdotta dal n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
+Introdotta dal n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
 RS 711
 
 13
@@ -1017,7 +1015,7 @@ scrizioni edili, condizioni e oneri, l’UFAC ordina il ripristino della situazi
 
 14
 
-Infrastruttura aeronautica
+Infrastruttura aeronautica. O
 
 Art. 27h
 
@@ -1110,24 +1108,24 @@ b.
 Aviazione
 
 per i quali l’UFAC effettua un esame specifico dal profilo della navigazione
-aerea secondo l’articolo 9.40
+aerea secondo l’articolo 9.41
 
 3 Tutti
 
 i progetti di costruzione devono essere portati a conoscenza dell’UFAC
-almeno dieci giorni lavorativi prima dell’inizio dei relativi lavori.41
+almeno dieci giorni lavorativi prima dell’inizio dei relativi lavori.42
 
 4 L’UFAC comunica all’esercente dell’aerodromo, entro dieci giorni lavorativi, se
 
 intende sottoporre il progetto a un esame specifico dal profilo della navigazione
 aerea. Se tale esame viene effettuato, si applicano le disposizioni sulla procedura
-semplificata di approvazione dei piani (art. 37i LNA).42
+semplificata di approvazione dei piani (art. 37i LNA).43
 5 Per il resto l’esercente dell’aerodromo è responsabile del rispetto delle disposizioni
-del diritto federale.43
+del diritto federale.44
 6 Non sono necessarie autorizzazioni e piani cantonali. L’esercente dell’aerodromo
 
-tiene conto del diritto cantonale nella misura in cui esso non limita in maniera sproporzionata la costruzione e l’esercizio dell’aerodromo.44
-Art. 2945
+tiene conto del diritto cantonale nella misura in cui esso non limita in maniera sproporzionata la costruzione e l’esercizio dell’aerodromo.45
+Art. 2946
 
 Impianti accessori
 
@@ -1146,28 +1144,28 @@ ricevuto la documentazione completa, se intende sottoporre il progetto a un esam
 specifico della navigazione aerea. In questo caso, la licenza edilizia può essere
 rilasciata solo dopo la conclusione di tale esame da parte dell’UFAC.
 
-Sezione 7:46 Servizi di assistenza a terra
+Sezione 7:47 Servizi di assistenza a terra
 Art. 29a
 
 Disposizioni applicabili
 
 Per l’organizzazione e l’esercizio dei servizi di assistenza a terra sono validi la
-Direttiva 96/67/CE del Consiglio del 15 ottobre 199647 relativa all’accesso al mercato dei servizi di assistenza a terra negli aeroporti della Comunità e le relative modifi40
-41
+Direttiva 96/67/CE del Consiglio del 15 ottobre 199648 relativa all’accesso al mercato dei servizi di assistenza a terra negli aeroporti della Comunità e le relative modifi41
 42
 43
 44
 45
 46
 47
+48
 
 16
 
-Nuovo testo giusta il n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011
+Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1139).
 Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
 Introdotto dal n. I dell’O del 13 feb. 2008 2008 (RU 2008 595). Nuovo testo giusta il
-n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
+n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
 Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
 Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
 Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008
@@ -1176,12 +1174,12 @@ Introdotta dal n. I dell’O del 30 gen. 2002, in vigore dal 1° giu. 2002 (RU 2
 JO L 272 del 25 ott. 1996, p. 36; la Direttiva può essere richiesta presso l’UFAC, 3003
 Berna (www.bazl.admin.ch).
 
-Infrastruttura aeronautica
+Infrastruttura aeronautica. O
 
 748.131.1
 
 che stabilite dal comitato misto secondo l’articolo 23 dell’Accordo del 21 giugno
-199948 tra la Comunità europea e la Confederazione svizzera sul trasporto aereo.
+199949 tra la Comunità europea e la Confederazione svizzera sul trasporto aereo.
 Art. 29b
 
 Regolamentazione dell’accesso al mercato
@@ -1201,7 +1199,7 @@ inoltre essere comunicate eventuali modifiche dei rapporti.
 pratica l’autoassistenza all’obbligo di autorizzazione ai sensi dell’articolo 14 della
 Direttiva 96/67/CE del Consiglio del 15 ottobre 1996.
 
-Sezione 8:49 Capo d’aerodromo
+Sezione 8:50 Capo d’aerodromo
 Art. 29c
 
 Nomina, autorizzazione e revoca
@@ -1235,8 +1233,8 @@ ambito di responsabilità.
 
 consentire un allineamento alle norme internazionali.
 
-48
 49
+50
 
 RS 0.748.127.192.68
 Introdotta dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
@@ -1309,7 +1307,7 @@ aeromobile presenta una carenza tecnica.
 3 Il capo d’aerodromo segnala senza indugio all’UFAC i casi di cui al capoverso 2.
 18
 
-Infrastruttura aeronautica
+Infrastruttura aeronautica. O
 
 748.131.1
 
@@ -1319,11 +1317,11 @@ Licenze e tasse
 di volo e di terra e ne attesta la correttezza sulla base delle direttive dell’UFAC.
 2 Riscuote
 
-le tasse conformemente all’ordinanza del 28 settembre 200750 sugli
+le tasse conformemente all’ordinanza del 28 settembre 200751 sugli
 emolumenti dell’Ufficio federale dell’aviazione civile.
 
-Capitolo 2:51 Uso civile di aerodromi militari
-Art. 3052
+Capitolo 2:52 Uso civile di aerodromi militari
+Art. 3053
 
 Coutenza di un aerodromo militare a fini civili
 
@@ -1337,7 +1335,7 @@ del servizio competente del DDPS.
 3 Le disposizioni sui regolamenti d’esercizio per gli aerodromi civili si applicano per
 
 analogia.
-Art. 3153
+Art. 3154
 
 Cambiamento d’uso di aerodromi militari in aerodromi civili
 
@@ -1353,19 +1351,19 @@ DDPS confermi che non vi sono conflitti d’interesse tra la difesa nazionale e 
 dalla portata e dalle conseguenze del cambiamento d’uso,
 l’UFAC esegue le procedure di cui agli articoli 36d e 37d LNA.
 
-50
 51
-
 52
+
 53
+54
 
 RS 748.112.11
 Originariamente avanti l’art. 29. Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000
 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione
 dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-Nuovo testo giusta il n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011
+Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1139).
-Nuovo testo giusta il n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011
+Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1139).
 
 19
@@ -1375,7 +1373,7 @@ Nuovo testo giusta il n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011
 Aviazione
 
 Capitolo 3: ...
-Art. 32 a 3554
+Art. 32 a 3555
 
 Capitolo 4: Lotta contro il rumore
 Sezione 1: Disposizioni generali
@@ -1403,7 +1401,7 @@ Voli di diporto
 dell’aerodromo. Esse vanno utilizzate alternativamente.
 
 Sezione 2: Regolamentazione applicabile ai voli notturni
-Art. 3955
+Art. 3956
 
 Principi
 
@@ -1418,24 +1416,24 @@ zione dei voli fra le ore 22 e le ore 6.
 
 aeromobili impiegati, devono figurare nella statistica degli aerodromi.
 
-54
 55
+56
 
 20
 
-Abrogati dall'art 50 dell'O del 25 apr. 2012 sulle tasse aeroportuali, con effetto
+Abrogati dall’art 50 dell’O del 25 apr. 2012 sulle tasse aeroportuali, con effetto
 dal 1° giu. 2012 (RU 2012 2753).
 Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008
 (RU 2008 595).
 
-Infrastruttura aeronautica
+Infrastruttura aeronautica. O
 
 748.131.1
 
 Limitazioni relative ai voli commerciali sugli aeroporti nazionali
 di Ginevra e Zurigo
 
-Art. 39a56
+Art. 39a57
 
 1 I decolli dagli aeroporti nazionali di Ginevra e Zurigo sono:
 
@@ -1466,7 +1464,7 @@ vietati fra le ore 24 e le ore 5.
 3 I decolli o gli atterraggi in ritardo rispetto al piano di volo sono consentiti al mas-
 
 simo sino alle ore 00.30.
-Art. 39b57
+Art. 39b58
 
 Limitazioni relative ai voli commerciali sugli altri aerodromi
 
@@ -1484,19 +1482,19 @@ vietati fra le ore 23 e le ore 6.
 2 I decolli e gli atterraggi di voli commerciali sui campi d’aviazione sono vietati fra
 
 le ore 22 e le ore 6.
-Art. 39c58
+Art. 39c59
 
 Emissione fonica determinante
 
 L’indice di rumore determinante è la media aritmetica dei due valori d’ammissione
 misurati lateralmente e flyover di un tipo di aeromobile, calcolata secondo la norma
 dell’Organizzazione dell’aviazione civile internazionale ICAO, allegato 16, volume
-1, capitolo 359.
+1, capitolo 360.
 
-56
 57
 58
 59
+60
 
 Introdotto dal n. 2 dell’annesso dell’O del 12 apr. 2000, in vigore dal 1° mag. 2000
 (RU 2000 1388).
@@ -1509,7 +1507,7 @@ Ottenibile presso l’UFAC, 3003 Berna (www.bazl.admin.ch).
 21
 
 748.131.1
-Art. 39d60
+Art. 39d61
 
 Aviazione
 
@@ -1548,111 +1546,54 @@ per salvaguardare interessi pubblici significativi, per esempio in caso di catas
 b.
 
 per voli di misurazione sugli aeroporti di Ginevra e Zurigo, nella misura in
-cui non possano essere svolti regolarmente durante le ore di esercizio diurno.61
+cui non possano essere svolti regolarmente durante le ore di esercizio diurno.62
 
 4 L’UFAC informa il pubblico e l’Ufficio federale dell'ambiente in merito ai voli
 
-notturni autorizzati conformemente al capoverso 3.62
+notturni autorizzati conformemente al capoverso 3.63
 
 Sezione 3: ...
-Art. 40 a 4763
+Art. 40 a 4764
 
 Titolo terzo:...
-Art. 48 e 4964
+Art. 48 e 4965
 
-60
 61
 62
 63
 64
+65
 
 22
 
 Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
-Nuovo testo giusta il n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011
+Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1139).
-Introdotto dal n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
+Introdotto dal n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
 Abrogati dal n. 2 dell’annesso dell’O del 12 apr. 2000, con effetto dal 1° mag. 2000
 (RU 2000 1388).
 Abrogati dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e
 la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° mar. 2000
 (RU 2000 703).
 
-Infrastruttura aeronautica
+Infrastruttura aeronautica. O
 
 748.131.1
 
 Titolo quarto: Atterraggi esterni
-Capitolo 1: Disposizioni generali
-Art. 50
+Art. 5066
 
-Autorizzazione per effettuare atterraggi esterni
+Applicabilità dell’ordinanza sugli atterraggi esterni
 
-1 Fatti salvi gli articoli 54–57, gli atterraggi esterni di aeromobili richiedono un’au-
-
-torizzazione, che è concessa caso per caso o per una durata determinata. L’autorizzazione è rilasciata dall’UFAC.
-2 L’autorizzazione
-
-per effettuare atterraggi esterni d’istruzione è concessa unicamente caso per caso. L’autorizzazione è rilasciata dall’istruttore di volo.
-
-3 L’UFAC non è tenuto a verificare se il terreno previsto per gli atterraggi esterni sia
-
-utilizzabile. È riservata l’autorizzazione per manifestazioni aeronautiche pubbliche
-al di fuori degli aerodromi.
-4 L’UFAC può emanare direttive sull’utilizzazione delle aree d’atterraggio esterno.
-
-Art. 51
-
-Casi particolari
-
-1 Gli atterraggi su distese d’acqua pubbliche sono autorizzati solo se il richiedente
-
-può fornire la prova che l’autorità cantonale competente non solleva nessuna obiezione.
-2 Gli atterraggi esterni su aree escluse dalla linea doganale sono autorizzati unicamente dopo aver consultato la Direzione generale delle dogane.
-
-Art. 52
-
-Protezione delle zone residenziali
-
-L’autorizzazione contempla le istruzioni necessarie a garantire la sicurezza
-dell’aviazione e a proteggere le zone residenziali. Le traiettorie e le quote di volo
-vanno fissate in modo tale da non creare inconvenienti troppo gravi per le zone residenziali, gli ospedali, le scuole e gli stabilimenti analoghi.
-Art. 53
-
-Protezione della natura
-
-1 In
-
-collaborazione con l’Ufficio federale dell’ambiente65, l’UFAC partecipa
-all’elaborazione di norme d’esercizio facoltative, intese a proteggere la natura ed
-applicabili a determinate categorie di aeromobili.
-2 Allo scopo di proteggere la natura, il DATEC può prescrivere, per determinate
-
-categorie di aeromobili, restrizioni d’atterraggio, di decollo e di sorvolo in zone definite con precisione.66
-
-65
-66
-
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore
-dal 1° mar. 2000 (RU 2000 703).
-
-23
-
-748.131.1
-
-Aviazione
-
-Capitolo 2: Aree d’atterraggio in montagna
+Agli atterraggi esterni si applica l’ordinanza del 14 maggio 201467 sugli atterraggi
+esterni.
+Art. 51 a 5368
 Art. 54
 
-Designazione
+Aree d’atterraggio in montagna69
 
 1 Le aree d’atterraggio situate a un’altitudine superiore a 1100 metri, impiegate a
-
-scopo d’istruzione, d’esercizio o di sport o per il trasporto di persone a scopi turistici, sono designate come tali dal DATEC, d’intesa con il DDPS e le autorità cantonali competenti.67
+scopo d’istruzione, d’esercizio o di sport o per il trasporto di persone a scopi turistici, sono designate come tali dal DATEC, d’intesa con il DDPS e le autorità cantonali competenti.70
 2 Prima di designare tali aree, occorre consultare la Commissione federale per la
 
 protezione della natura e del paesaggio, il Club alpino svizzero e gli enti turistici
@@ -1660,85 +1601,52 @@ interessati.
 3 Il numero massimo delle aree di atterraggio in montagna è fissato a 48. Gli aero-
 
 dromi situati ad un’altitudine superiore a 1100 m e autorizzati dopo l’entrata in vigore della presente ordinanza sono compresi in questo numero, a meno che non servano esclusivamente al servizio di rifornimento o ritiro di merci.
-Art. 55
+Art. 5571
+Art. 5672
 
-Atterraggi fuori delle aeree di atterraggio in montagna
+Aree d’atterraggio degli ospedali
 
-1 Atterraggi esterni a scopo d’istruzione sono autorizzati anche fuori delle aeree di
+Le aree d’atterraggio in prossimità degli ospedali nonché le altre aree d’atterraggio
+destinate esclusivamente alle operazioni di soccorso, segnatamente di salvataggio e
+ricerca, possono essere sistemate ed utilizzate senza autorizzazione dell’Ufficio
+federale.
 
-atterraggio in montagna:
-a.
-
-fino ad un’altitudine di 2000 m;
-
-b.
-
-ad un’altitudine superiore a 2000 m, per l’istruzione di piloti d’elicotteri,
-nelle aree che sono state designate dal DATEC.
-
-2 Tali atterraggi possono essere eseguiti unicamente da allievi piloti che adempiono
-
-le condizioni fissate dal DATEC nel regolamento del 25 marzo 197568 concernente
-le licenze del personale aeronavigante (RPA). Non è permesso trasportare passeggeri
-a pagamento.
-3 Per perfezionare l’istruzione di persone al servizio di organizzazioni di salvataggio,
-
-l’UFAC può autorizzare atterraggi al di fuori delle suddette aree per un periodo determinato. A questi voli sono ammesse solo persone istruite per partecipare a operazioni di soccorso.
-
-Capitolo 3: Eccezioni e legislazione fatta salva
-Art. 56
-
-Operazioni di soccorso
-
-1 Gli atterraggi esterni per operazioni di soccorso, segnatamente di salvataggio e ri-
-
-cerca, possono essere effettuati senza autorizzazione dell’UFAC.
-2 Gli eliporti in prossimità degli ospedali sono aree di atterraggio esterne destinate
-
-alle operazioni di soccorso. Possono essere sistemate ed utilizzate senza autorizza67
-
+66
+67
 68
+69
+70
 
-24
+71
+72
 
+Nuovo testo giusta il n. 5 dell’all. all’O del 14 mag. 2014 sugli atterraggi esterni, in vigore
+dal 1° set. 2014 (RU 2014 1339).
+RS 748.132.3
+Abrogati dal n. 5 dell’all. all’O del 14 mag. 2014 sugli atterraggi esterni, con effetto dal
+1° set. 2014 (RU 2014 1339).
+Nuovo testo giusta il n. 5 dell’all. all’O del 14 mag. 2014 sugli atterraggi esterni, in vigore
+dal 1° set. 2014 (RU 2014 1339).
 Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul
 coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore
 dal 1° mar. 2000 (RU 2000 703).
-RS 748.222.1
+Abrogato dal n. 5 dell’all. all’O del 14 mag. 2014 sugli atterraggi esterni, con effetto dal
+1° set. 2014 (RU 2014 1339).
+Nuovo testo giusta il n. 5 dell’all. all’O del 14 mag. 2014 sugli atterraggi esterni, in vigore
+dal 1° set. 2014 (RU 2014 1339).
 
-Infrastruttura aeronautica
+23
 
 748.131.1
 
-zione dell’UFAC. L’UFAC può emanare direttive sulla costruzione e l’utilizzazione
-di tali aree.
-Art. 57
+Aviazione
 
-Eccezioni per determinati aeromobili
-
-Non soggiacciono ad autorizzazione:
-a.
-
-gli atterraggi di alianti;
-
-b.
-
-le ascensioni e gli atterraggi di palloni liberi e dirigibili con occupanti;
-
-c.
-
-i decolli e gli atterraggi di alianti da pendio e i lanci con paracadute.
-
-Art. 58
-
-Diritto privato
-
-È fatto salvo in tutti i casi il diritto dei possessori di fondi di difendersi dalle turbative del possesso e di chiedere il risarcimento dei danni.
+Art. 57 e 5873
 
 Titolo quinto:
 Dati relativi agli ostacoli alla navigazione aerea e dati
-del terreno69
-Capitolo 1:70 Disposizioni generali
+del terreno74
+Capitolo 1:75 Disposizioni generali
 Art. 58a
 
 Priorità della legislazione sulla geoinformazione
@@ -1759,24 +1667,8 @@ topografia.
 4 L’UFAC può prendere accordi con autorità estere in merito al rilevamento e alla
 
 misurazione del terreno e degli ostacoli alla navigazione aerea, nonché all’aggiornamento e all’amministrazione dei relativi dati in corrispondenza delle TMA transfrontaliere o in un raggio di 45 km intorno agli aerodromi IFR (Area 2 secondo
-l’allegato 15 OACI71). L’Ufficio federale di topografia viene coinvolto nelle trattative nella misura in cui esse riguardano il terreno.
-
-69
-70
-71
-
-Originario avanti l’art. 59. Nuovo testo giusta il n. I dell’O del 13. feb. 2008, in vigore
-dal 15 mar. 2008 (RU 2008 595).
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008
-(RU 2008 595).
-RS 0.748.0
-
-25
-
-748.131.1
+l’allegato 15 OACI76). L’Ufficio federale di topografia viene coinvolto nelle trattative nella misura in cui esse riguardano il terreno.
 Art. 59
-
-Aviazione
 
 Servizio cantonale
 
@@ -1790,7 +1682,27 @@ Obbligo di collaborazione
 Le autorità cantonali e comunali nonché i proprietari di ostacoli e gli esercenti degli
 aerodromi assistono l’UFAC o i terzi da esso incaricati mettendo a disposizione tutti
 i documenti e le informazioni necessari.
+
+73
+74
+75
+76
+
+24
+
+Abrogati dal n. 5 dell’all. all’O del 14 mag. 2014 sugli atterraggi esterni, con effetto dal
+1° set. 2014 (RU 2014 1339).
+Originario avanti l’art. 59. Nuovo testo giusta il n. I dell’O del 13. feb. 2008, in vigore
+dal 15 mar. 2008 (RU 2008 595).
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
+RS 0.748.0
+
+Infrastruttura aeronautica. O
+
 Art. 61
+
+748.131.1
 
 Pubblicazione
 
@@ -1811,7 +1723,7 @@ limitazione degli ostacoli e richiede all’UFAC di porlo in vigore.
 
 e ai Comuni. Questi tengono conto del catasto nel loro ordinamento pianificatorio,
 determinano gli oggetti sottoposti all’obbligo di notifica secondo l’articolo 63 e
-informano i relativi proprietari e il servizio cantonale.72
+informano i relativi proprietari e il servizio cantonale.77
 3 L’esercente dell’aerodromo verifica periodicamente il catasto delle superfici di
 limitazione degli ostacoli, trasmette i risultati dell’esame all’UFAC e richiede a
 quest’ultimo le necessarie modifiche. Negli aerodromi IFR la verifica si svolge
@@ -1827,37 +1739,43 @@ Catasto delle superfici soggette a misurazione
 Cantoni e ai Comuni interessati.
 2 I Cantoni e i Comuni tengono conto del catasto nel loro ordinamento pianificato-
 
-rio.73
+rio.78
 
-72
-73
-
-26
-
-Nuovo testo giusta il n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1139).
-Nuovo testo giusta il n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1139).
-
-Infrastruttura aeronautica
-
-748.131.1
-
-Capitolo 2: Obblighi di autorizzazione e di notifica 74
-Art. 62b75
+Capitolo 2: Obblighi di autorizzazione e di notifica 79
+Art. 62b80
 
 Modifica del terreno negli aerodromi IFR
 
 1 L’esercente di un aerodromo IFR comunica senza indugio all’Ufficio federale di
 
 topografia ogni modifica di rilievo del terreno nell’aerodromo trasmettendo i relativi
-dati di misurazione (Area 3 e Area 4 secondo l’allegato 15 OACI76).
+dati di misurazione (Area 3 e Area 4 secondo l’allegato 15 OACI81).
 2 L’esercente
 
 dell’aerodromo effettua la misurazione della modifica del terreno
 conformemente all’allegato 15 OACI e a proprie spese.
 
-Art. 6377
+77
+78
+79
+80
+81
+
+Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1139).
+Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1139).
+Originario avanti l’art. 63. Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore
+dal 1° apr. 2011 (RU 2011 1139).
+Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+RS 0.748.0
+
+25
+
+748.131.1
+Art. 6382
+
+Aviazione
 
 Costruzione e modifica di ostacoli
 
@@ -1877,7 +1795,7 @@ c.
 
 attraversa una superficie determinante del catasto di limitazione degli ostacoli.
 
-Art. 6478
+Art. 6483
 
 Domanda
 
@@ -1886,13 +1804,6 @@ Domanda
 proprietario invia la sua domanda di autorizzazione al servizio cantonale,
 all’attenzione dell’UFAC. Alla domanda devono essere allegati almeno i seguenti
 dati e documenti:
-
-74
-75
-76
-77
-78
-
 a.
 
 dati del proprietario;
@@ -1927,21 +1838,6 @@ h.
 
 per gli impianti di cavi e di funivie: profilo longitudinale;
 
-Originario avanti l’art. 63. Nuovo testo giusta il n. I 2 dell'O del 4 mar. 2011, in vigore
-dal 1° apr. 2011 (RU 2011 1139).
-Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
-RS 0.748.0
-Nuovo testo giusta il n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1139).
-Nuovo testo giusta il n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1139).
-
-27
-
-748.131.1
-
-Aviazione
-
 i.
 
 per altri impianti: piante e sezione di profilo;
@@ -1965,13 +1861,26 @@ l’UFAC dell’alienazione o della soppressione di tale ostacolo.
 2 Gli ostacoli eretti per un periodo determinato vanno rimossi entro il termine pre-
 
 scritto e la rimozione annunciata all’UFAC.
+82
+83
+
+26
+
+Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1139).
+Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1139).
+
+Infrastruttura aeronautica. O
+
+748.131.1
 
 Capitolo 3: Procedura
-Art. 6679
+Art. 6684
 
 Esame e decisione
 
-1 L’UFAC, d’intesa con il DDPS, stabilisce, mediante una decisione:80
+1 L’UFAC, d’intesa con il DDPS, stabilisce, mediante una decisione:85
 
 a.
 
@@ -1992,56 +1901,60 @@ se occorre adottare misure di sicurezza per agevolare la navigazione aerea
 se del caso, quali.
 
 1bis L’UFAC notifica la decisione al proprietario entro 30 giorni dal ricevimento
-della domanda. Ne trasmette una copia al servizio cantonale competente. 81
+della domanda. Ne trasmette una copia al servizio cantonale competente. 86
 1ter L’UFAC
 
 può limitare nel tempo l’autorizzazione. Una proroga deve essere
 richiesta al servizio cantonale, all’attenzione dell’UFAC, al più tardi 30 giorni prima
 del termine di scadenza. In caso di autorizzazioni a tempo indeterminato, l’UFAC
-verifica periodicamente se i requisiti per il rilascio dell’autorizzazione sono soddisfatti e, se necessario, impone ulteriori oneri. 82
+verifica periodicamente se i requisiti per il rilascio dell’autorizzazione sono soddisfatti e, se necessario, impone ulteriori oneri. 87
 
 2 L’UFAC trasmette una copia della decisione al servizio cantonale competente.
 3 Prima
 
 del passaggio in giudicato della decisione dell’UFAC non è consentito
 iniziare i lavori di costruzione o di modifica di un ostacolo alla navigazione aerea. In
-
-79
-80
-81
-82
-
-28
-
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008
-(RU 2008 595).
-Nuovo testo giusta il n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1139).
-Introdotto dal n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
-Introdotto dal n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
-
-Infrastruttura aeronautica
-
-748.131.1
-
 caso di urgenza temporale, l’UFAC può accordare una deroga, a condizione che si
 tratti di una costruzione, un impianto o una piantagione temporanei.
-4 ... 83
 
-Art. 66a84
+4 ... 88
+
+Art. 66a89
 
 Processo di misurazione
 
 Il DATEC può disciplinare i dettagli del processo di misurazione. In particolare, può
 stabilire i parametri di qualità della misurazione effettuata ad opera dei proprietari e
 degli esercenti degli aerodromi IFR.
-Art. 66b85
+
+84
+85
+86
+87
+88
+89
+
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
+Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1139).
+Introdotto dal n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
+Introdotto dal n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
+Abrogato dal n. I 2 dell’O del 4 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1139).
+Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+
+27
+
+748.131.1
+Art. 66b90
+
+Aviazione
 
 Misurazione degli ostacoli alla navigazione aerea presso gli
 aerodromi IFR
 
 L’esercente di un aerodromo IFR misura a proprie spese tutti gli ostacoli alla navigazione aerea nelle vicinanze delle piste di decollo/atterraggio e di rullaggio (Area 3
-secondo l’allegato 15 OACI86).
+secondo l’allegato 15 OACI91).
 Art. 67
 
 Adeguamento degli impianti
@@ -2053,7 +1966,7 @@ aerea.
 2 Se si rivela necessario sopprimere del tutto o in parte un impianto, il DATEC può
 
 far uso del diritto di espropriazione o trasferirlo a terzi.
-Art. 6887
+Art. 6892
 
 Ostacoli non più utilizzati
 
@@ -2066,26 +1979,7 @@ Manutenzione
 
 Il proprietario di un ostacolo è responsabile dello stato impeccabile della marcatura
 prescritta e del buon funzionamento dei segnali luminosi.
-
-83
-84
-85
-86
-87
-
-Abrogato dal n. I 2 dell'O del 4 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1139).
-Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
-Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
-RS 0.748.0
-Nuovo testo giusta il n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1139).
-
-29
-
-748.131.1
-Art. 7088
-
-Aviazione
+Art. 7093
 
 Spese
 
@@ -2104,6 +1998,24 @@ Determinazione
 navigazione aerea e le traiettorie di volo, l’UFAC decide caso per caso se è necessario fissare una zona di sicurezza.
 2 Il piano delle zone di sicurezza è stabilito:
 
+90
+91
+92
+93
+
+28
+
+Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+RS 0.748.0
+Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1139).
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
+
+Infrastruttura aeronautica. O
+
+748.131.1
+
 a.
 
 per gli aeroporti, dall’esercente;
@@ -2115,7 +2027,7 @@ traiettorie di volo, dall’UFAC.
 
 3 I catasti delle superfici di limitazione degli ostacoli sono determinanti per stabilire
 
-le zone di sicurezza.89
+le zone di sicurezza.94
 Art. 72
 
 Piano delle zone di sicurezza
@@ -2148,32 +2060,31 @@ bile un’intesa, la decisione spetta al DATEC.
 DATEC approva il piano della zona di sicurezza che gli è stato trasmesso
 dall’esercente dell’aeroporto o dall’UFAC.
 
-88
-89
-
-30
-
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008
-(RU 2008 595).
-Nuovo testo giusta il n. I dell’O del 13 feb 2008, in vigore dal 15 mar. 2008
-(RU 2008 595).
-
-Infrastruttura aeronautica
-
-748.131.1
-
 5 I piani delle zone di sicurezza approvati entrano in vigore non appena pubblicati
 
 negli organi ufficiali cantonali.
 
-Titolo quinto a:90 Disposizioni penali
+Titolo quinto a:95 Disposizioni penali
 Art. 73a
 In virtù dell’articolo 91 capoverso 1 lettera i LNA, è punito chiunque:
 a.
 
+94
+95
+
 viola uno degli obblighi secondo le seguenti disposizioni: articoli 23a capoverso 3 secondo e terzo periodo, 28 capoverso 3, 29f, 29g capoversi 3 e 5 secondo periodo, 31 capoverso 1, 39 capoversi 1 e 2, 39a, 39b, 39d capoverso
 2 secondo periodo, 50 capoverso 1 primo periodo, 63, 65, 66 capoverso 3, 68
 e 73 capoverso 2;
+
+Nuovo testo giusta il n. I dell’O del 13 feb 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
+Introdotto dal n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
+
+29
+
+748.131.1
+
+Aviazione
 
 b.
 
@@ -2205,43 +2116,47 @@ Art. 74
 
 Diritto vigente: modificazione
 
-... 91
-Art. 74a92
+... 96
+Art. 74a97
 
 Disposizioni transitorie
 
 1 Le procedure di autorizzazione, approvazione e concessione pendenti al momento
 
 dell’entrata in vigore della modifica sono rette dal nuovo diritto.
-90
-91
-92
-
-Introdotto dal n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
-La mod. può essere consultata alla RU 1994 3050.
-Introdotto dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
-e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
-(RU 2000 703).
-
-31
-
-748.131.1
-
-Aviazione
-
 2 In occasione del primo rinnovo della concessione d’esercizio degli aeroporti na-
 
 zionali (Ginevra e Zurigo) nel 2001 devono essere riesaminati tutti i disciplinamenti
 del regolamento d’esercizio. Dev’essere effettuato uno studio d’impatto sull’ambiente.
-Art. 74b93
+Art. 74b98
 
 Disposizioni transitorie della modifica del 13 febbraio 2008
 
 1 Gli aerodromi di Zurigo, Ginevra, Berna, San Gallo-Altenrhein, Sion e Lugano
 
-devono soddisfare le condizioni di cui al punto 1.4 dell’allegato 14 OACI94 al più
+devono soddisfare le condizioni di cui al punto 1.4 dell’allegato 14 OACI99 al più
 tardi entro il 31 dicembre 2009. Gli altri aeroporti devono soddisfare tali condizioni
 al più tardi entro il 31 dicembre 2012.
+
+96
+97
+
+98
+99
+
+30
+
+La mod. può essere consultata alla RU 1994 3050.
+Introdotto dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
+e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
+(RU 2000 703).
+Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+RS 0.748.0
+
+Infrastruttura aeronautica. O
+
+748.131.1
+
 2 L’obbligo di notifica e di misurazione cui sono soggetti gli esercenti di aerodromi
 
 IFR conformemente all’articolo 62b vale per l’Area 4 secondo l’allegato 15 OACI
@@ -2258,7 +2173,7 @@ nelle vicinanze delle piste di decollo/atterraggio e di rullaggio (Area 3 second
 l’allegato 15 OACI), vale dal 1° novembre 2010. Gli ostacoli eretti prima di tale data
 devono essere misurati secondo le nuove esigenze entro la data medesima.
 
-Art. 74c95
+Art. 74c100
 
 Disposizioni transitorie concernenti la modifica del 4 marzo 2011
 
@@ -2277,25 +2192,22 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-Disposizione finale della modifica del 12 aprile 200096
+Disposizione finale della modifica del 12 aprile 2000101
 
-93
-94
-95
-96
+100
+101
 
-32
-
-Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
-RS 0.748.0
-Introdotto dal n. I 2 dell'O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
-RU 2000 1388. Abrogata dal n. I 2 dell'O del 4 mar. 2011, con effetto dal 1° apr. 2011
+Introdotto dal n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
+RU 2000 1388. Abrogata dal n. I 2 dell’O del 4 mar. 2011, con effetto dal 1° apr. 2011
 (RU 2011 1139).
 
-Infrastruttura aeronautica
+31
 
 748.131.1
-Allegato97
+
+Aviazione
+
+Allegato102
 (art. 29b)
 
 Servizi di assistenza a terra
@@ -2349,14 +2261,8 @@ Su proposta dell’esercente dell’aeroporto, l’UFAC può vietare ad un prest
 dell’aeroporto possono essere inoltrate all’UFAC ai sensi dell’articolo 21, il
 quale emana una decisione.
 
-97
+102
+
+32
 
 Introdotto dal n. II dell’O del 30 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1186).
-
-33
-
-748.131.1
-
-34
-
-Aviazione
