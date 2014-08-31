@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordinanza del 14 giugno 2004 sulla formazione che porta al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla formazione al PFL)"
 lang: "it"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20110901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20110901-it-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20140901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20140901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ presso il Politecnico federale di Losanna
 414.132.3
 
 (Ordinanza sulla formazione al PFL)
-del 14 giugno 2004 (Stato 1° settembre 2011)
+del 14 giugno 2004 (Stato 1° settembre 2014)
 
 La Direzione del Politecnico federale di Losanna (PFL),
 visto l’articolo 3 capoverso 1 lettera b dell’ordinanza del 13 novembre 20031
@@ -337,12 +337,11 @@ Bachelor of Science BSc
 Master* of Science MSc
 
 Scienze e ingegneria
-ambientali
-Environmental Sciences
-and Engineering
-
 Ingegnere ambientale
+ambientali
 (ing. amb. dipl. PF)
+Environmental Sciences and
+Engineering
 
 Bachelor of Science BSc
 Master* of Science MSc
@@ -373,8 +372,11 @@ Ingegnere elettronico
 Bachelor of Science BSc
 Master* of Science MSc
 
-Sistemi di comunicazione Ingegnere in sistemi di
-Communication Systems comunicazione
+Sistemi di comunicazione
+Communication Systems
+
+Ingegnere in sistemi di
+comunicazione
 (ing. sist. com. dipl. PF)
 
 Bachelor of Science BSc
@@ -391,8 +393,8 @@ Ingegnere fisico
 (ing. fis. dipl. PF)
 
 Master* of Science MSc
-EPF Lausanne –
-ETH Zürich***
+PF Losanna –
+PF Zurigo***
 
 Ingegneria nucleare
 Nuclear Engineering
@@ -410,9 +412,7 @@ Engineering
 Master of Science MSc
 
 Chimica molecolare
-Chimico
 e biologica
-(chim. dipl. PF)
 Molecular and Biological
 Chemistry
 
@@ -420,8 +420,11 @@ Chemistry
 
 6
 
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 27 giu. 2011, in vigore dal
-1° set. 2011 (RU 2011 3793).
+Chimico
+(chim. dipl. PF)
+
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 19 mag. 2014, in vigore dal
+1° set. 2014 (RU 2014 2181).
 
 414.132.3
 
@@ -448,12 +451,14 @@ Bachelor of Science BSc
 
 Matematica
 Mathematics
-Matematica
-Mathematics
 
 Master of Science MSc
 
-Matematico (mat. dipl. PF)
+Matematica
+Mathematics
+
+Matematico
+(mat. dipl. PF)
 
 Master* of Science MSc
 
@@ -462,6 +467,16 @@ Applied Mathematics
 
 Ingegnere matematico
 (ing. mat. dipl. PF)
+
+Master* of Science MSc
+PF Losanna –
+HEP Vaud****
+
+Matematica per
+l’insegnamento
+
+Matematico per
+l’insegnamento
 
 Master* of Science MSc
 
@@ -535,13 +550,16 @@ Ingegnere finanziario
 
 Master* of Science MSc
 
-Gestione della tecnologia Ingegnere in gestione della
-tecnologia e imprenditoria
+Gestione, tecnologia
 e imprenditoria
-(ing. gest. tecn. imp. dipl. PF)
-Management of
+Management,
 Technology and
 Entrepreneurship
+
+Ingegnere in gestione tecnologia e imprenditoria (ing.
+gest. tecn. imp. dipl. PF)
+
+Mathematics for education (mat. ins. dipl. PF-HEP)
 
 7
 
@@ -558,25 +576,26 @@ del titolare del master
 
 Master* of Science MSc
 
-Gestione energetica e
+Gestione dell’energia e
 sostenibilità
-Energy management
-and Sustainability
+Energy management and
+Sustainability
 
-Ingegnere in gestione energetica e sostenibilità (ing. gest.
-ener. sost. dipl. PF)
-Engineer in Energy
-Management and Sustainability (eng. ener. manag. sust.
-dipl. EPF)
+Ingegnere in gestione
+dell’energia e sostenibilità
 
 *
 **
+
+(ing. ener. gest. sost. dipl.
+PF)
 
 per il master sono richiesti 120 crediti ECTS (per il ciclo master 90 crediti)
 master che offre anche un percorso di formazione specialistica in micro e nanotecnologie
 per sistemi integrati, di 120 crediti, che si conclude con un Master of Science in ingegneria
 elettrica ed elettronica conferito in comune con altre due istituzioni universitarie
 *** master conferito in comune con il PFZ
+**** master conferito in comune con la Haute école pédagogique du canton de Vaud
 
 8
 
@@ -592,7 +611,7 @@ Le ordinanze qui appresso sono modificate come segue:
 
 12
 
-Le modifiche possono essere consultate alla RU 2004 4335.
+Le mod. possono essere consultate alla RU 2004 4335.
 
 9
 
