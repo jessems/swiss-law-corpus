@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/2"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/32976/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/193991/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6744"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/2
 Gesetz über die Organisation des Regierungsrates und
 der Verwaltung
 (Regierungs- und Verwaltungsorganisationsgesetz; RVOG)
-Vom 2. Mai 2004 (Stand 1. September 2013)
+Vom 2. Mai 2004 (Stand 1. September 2014)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2004)
 
@@ -22,27 +22,26 @@ Art. 1
 
 Geltungsbereich
 
-1
-
 Dieses Gesetz regelt die Organisation der Regierungs- und der Verwaltungstätigkeit in den Grundzügen. Es regelt zudem die Rechtsstellung der
 Regierungsmitglieder und der Mitglieder der übrigen Verwaltungsbehörden.
+1
+
 Art. 2
 
 Grundsätze der Regierungs- und Verwaltungstätigkeit
-
-1
 
 Regierungsrat und Verwaltung handeln auf der Grundlage von Verfassung
 und Gesetz.
 2
 Sie setzen sich für das Gemeinwohl ein und wahren die Rechte der Bürgerinnen und Bürger sowie die Autonomie der Gemeinden.
 3
-Sie erfüllen ihre Aufgaben unter Beachtung der Wirksamkeit und Wirtschaftlichkeit.
+Sie erfüllen ihre Aufgaben unter Beachtung der Wirksamkeit und
+Wirtschaftlichkeit.
+1
+
 Art. 3
 
 Planung; Legislaturprogramm
-
-1
 
 Der Regierungsrat, die Departemente und die Staatskanzlei führen aufeinander abgestimmte Planungen ihrer Tätigkeiten. Diese dienen der Festlegung der strategischen und der operativen Vorgaben sowie der Steuerung
 und Kontrolle bei der Umsetzung.
@@ -50,8 +49,9 @@ und Kontrolle bei der Umsetzung.
 Die Planungen nennen die Ziele und deren Prioritäten. Der Regierungsrat
 sorgt für die Abstimmung mit der Finanzplanung gemäss dem Finanzhaushaltgesetz.1)
 3
-Der Regierungsrat legt dem Landrat spätestens bis zur ordentlichen Beratung des Voranschlags sein Legislaturprogramm, welches auf den Planungen gemäss dieser Bestimmung beruht, zur Genehmigung vor; er erstattet
-zugleich Bericht über die Verwirklichung des für die vorangehende Legislatur erstellten Programmes. *
+Der Regierungsrat legt dem Landrat spätestens bis zur ordentlichen Beratung des Budgets sein Legislaturprogramm, welches auf den Planungen gemäss dieser Bestimmung beruht, zur Genehmigung vor; er erstattet zugleich
+Bericht über die Verwirklichung des für die vorangehende Legislatur erstellten Programmes. *
+1
 
 1)
 
@@ -66,44 +66,41 @@ Art. 4
 
 Information der Öffentlichkeit
 
-1
-
 Regierungsrat und Verwaltung sorgen für die sach- und zeitgerechte Information der Öffentlichkeit über laufende Sachgeschäfte, Probleme und
-Vorhaben von allgemeinem Interesse. Vorbehalten bleibt das Amtsgeheimnis (Art. 27). Die Information der Stimmberechtigten über die Landsgemeindegeschäfte richtet sich nach Artikel 62 der Kantonsverfassung.2)
+Vorhaben von allgemeinem Interesse. Vorbehalten bleibt das Amtsgeheimnis (Art. 27). *
+1
 
 2. Organisation des Regierungsrates
 Art. 5
 
 Aufgabenerfüllung
 
-1
-
 Der Regierungsrat räumt bei der Erfüllung seiner Aufgaben der Planung
 und Koordination des staatlichen Handelns Vorrang ein.
+1
+
 Art. 6
 
 Kollegialitätsprinzip
 
-1
-
 Die Mitglieder des Regierungsrates tragen die Beschlüsse des Kollegiums
 mit. In besonderen Fällen kann das Kollegium ein Mitglied davon entbinden,
 einen Beschluss in der Öffentlichkeit zu vertreten.
+1
+
 Art. 7
 
 Einberufung der Regierungssitzungen
-
-1
 
 Der Regierungsrat versammelt sich, so oft die Geschäfte es erfordern. Er
 tagt in der Regel einmal pro Woche.
 2
 Jedes Mitglied kann jederzeit die Einberufung einer Sitzung verlangen.
+1
+
 Art. 8
 
 Verhandlungen
-
-1
 
 Der Regierungsrat behandelt die Geschäfte in der Regel aufgrund von
 schriftlichen Anträgen.
@@ -112,8 +109,9 @@ Er fasst seine Beschlüsse grundsätzlich nach gemeinsamer Beratung. Für
 weniger wichtige Geschäfte kann in der Ausführungsverordnung ein vereinfachtes Verfahren vorgesehen werden.
 3
 Die Verhandlungen des Regierungsrates sind nicht öffentlich.
-Art. 9
 1
+
+Art. 9
 
 Beschlussfassung
 
@@ -124,48 +122,43 @@ Die Abstimmungen und Wahlen werden offen durchgeführt. Stimmenthaltung ist zul�
 Massgebend ist die Mehrheit der Stimmenden.
 4
 Der Landammann oder die Frau Landammann stimmt mit. Bei Stimmengleichheit zählt diese Stimme doppelt, ausgenommen bei Wahlen.
-2)
+1
 
 2
-
-GS I A/1/1
 
 II A/3/2
 Art. 10
 
 Besondere Beschlussverfahren
 
-1
-
-In dringenden Fällen kann ein Beschluss auf dem Zirkulationsweg, telefonisch oder auf ähnliche Weise gefasst werden, wenn die Abhaltung einer
-Sitzung innert nützlicher Frist nicht möglich ist. Hierzu muss die Meinung aller erreichbaren Regierungsmitglieder eingeholt werden.
+In dringenden Fällen kann ein Beschluss auf dem Zirkulationsweg, telefo nisch oder auf ähnliche Weise gefasst werden, wenn die Abhaltung einer Sitzung innert nützlicher Frist nicht möglich ist. Hierzu muss die Meinung aller
+erreichbaren Regierungsmitglieder eingeholt werden.
 2
 Ein gültiger Beschluss setzt die Mitwirkung von wenigstens drei Mitgliedern voraus. Artikel 9 Absätze 3 und 4 sind anwendbar.
 3
 Im Falle von Katastrophen, Notlagen, Gewalt unterhalb der Kriegsschwelle und bewaffneten Konflikten bleiben abweichende Bestimmungen des Gesetzes über den Bevölkerungsschutz und seiner Ausführungsbestimmungen
 vorbehalten. *
+1
+
 Art. 11
 
 Landammann oder Frau Landammann
 
-1
-
 Der Landammann oder die Frau Landammann leitet den Regierungsrat.
 Zur Leitung des Regierungsrates gehört:
 a.
-darauf zu achten, dass die Arbeiten des Regierungsrates zeitgerecht,
-zweckmässig und koordiniert begonnen und abgeschlossen werden
-und
+darauf zu achten, dass die Arbeiten des Regierungsrates zeitgerecht, zweckmässig und koordiniert begonnen und abgeschlossen
+werden und
 b.
-die Regierungssitzungen zusammen mit dem Ratsschreiber oder der
-Ratsschreiberin vorzubereiten und die Regierungssitzungen zu leiten.
+die Regierungssitzungen zusammen mit dem Ratsschreiber oder
+der Ratsschreiberin vorzubereiten und die Regierungssitzungen zu
+leiten.
+1
 2
 
 Art. 12
 
 Vorsorgliche Massnahmen und dringliche Entscheide
-
-1
 
 In dringlichen Angelegenheiten trifft der Landammann oder die Frau Landammann vorsorgliche Massnahmen. Vorbehalten bleiben die Bestimmungen
 des Verwaltungsrechtspflegegesetzes.
@@ -174,15 +167,16 @@ Er oder sie entscheidet anstelle des Regierungsrates, wenn innert nützlicher Fr
 3
 Entscheide gemäss Absatz 2 müssen dem Regierungsrat auf die nächste
 Sitzung zur Genehmigung unterbreitet werden.
+1
+
 Art. 13
 
 Landesstatthalter oder Landesstatthalterin
 
-1
-
 Der Landesstatthalter oder die Landesstatthalterin übernimmt im Verhinderungsfall die Landammannfunktion und unterstützt im Übrigen den Landammann oder die Frau Landammann gemäss Absprache. Die Stellvertretung in
 der Landesstatthalterfunktion obliegt dem amtsältesten Regierungsmitglied;
 bei gleichem Amtsalter ist das Lebensalter massgebend.
+1
 
 3
 
@@ -191,19 +185,16 @@ Art. 14
 
 Ratsschreiber oder Ratsschreiberin
 
-1
-
 Der Ratsschreiber oder die Ratsschreiberin unterstützt den Landammann
 oder die Frau Landammann, nimmt an den Regierungssitzungen mit beratender Stimme teil, protokolliert die getroffenen Beschlüsse und sorgt für
 deren Bekanntmachung. Er oder sie gewährleistet die Verbindung des Regierungsrates zum Landrat.
+1
 
 3. Organisation der Verwaltung
 Art. 15
 
 Zusammensetzung und Struktur; Aufgabenerfüllung ausserhalb
 der Verwaltung
-
-1
 
 Die kantonale Verwaltung umfasst den Regierungsrat als oberste Verwaltungsbehörde, fünf Departemente, die Staatskanzlei und allfällige weitere
 Stabsdienste des Regierungsrates sowie die den Departementen und der
@@ -213,18 +204,18 @@ Zur kantonalen Verwaltung gehören ferner die Verwaltungskommissionen
 und die ausgegliederten Verwaltungseinheiten.
 3
 Verwaltungsaufgaben werden zudem nach Massgabe gesetzlicher Vorschriften durch juristische und natürliche Personen ausserhalb der kantonalen Verwaltung wahrgenommen.
+1
+
 Art. 16
 
 Regierungsrat als oberste Verwaltungsbehörde
 
-1
-
 Der Regierungsrat führt und beaufsichtigt die kantonale Verwaltung.
-Er erfüllt ferner die ihm durch Gesetz oder Verordnung zugewiesenen Ver waltungsaufgaben.
+Er erfüllt ferner die ihm durch Gesetz oder Verordnung zugewiesenen Verwaltungsaufgaben.
+1
 2
 
 Art. 17
-1
 
 Departemente
 
@@ -239,6 +230,7 @@ Jedem Departement steht ein Regierungsmitglied vor. Der Regierungsrat
 verteilt die Departemente auf seine Mitglieder und bezeichnet die Stellvertretung.
 4
 Jedes Departement verfügt über ein Departementssekretariat als Stabsdienst. Diesem können auch Fachaufgaben zugewiesen werden.
+1
 
 4
 
@@ -247,42 +239,40 @@ Art. 18
 
 Staatskanzlei; weitere Stabsdienste des Regierungsrates
 
-1
-
 Die Staatskanzlei ist die zentrale Stabsstelle des Regierungsrates. Sie führt
 und beaufsichtigt die ihr unterstellten Verwaltungseinheiten und erfüllt die
-ihr durch Gesetz, Verordnung oder Entscheid des Regierungsrates zugewiesenen Verwaltungsaufgaben. Die Aufgaben, welche die Staatskanzlei für
-den Landrat erfüllt, werden durch die Landratsverordnung 1) geregelt.
+ihr durch Gesetz, Verordnung oder Entscheid des Regierungsrates zugewiesenen Verwaltungsaufgaben. Die Aufgaben, welche die Staatskanzlei für den
+Landrat erfüllt, werden durch die Landratsverordnung 1) geregelt.
 2
 Sie wird durch den Ratsschreiber oder die Ratsschreiberin geführt. Er oder
 sie untersteht dem Landammann oder der Frau Landammann.
 3
 Die Ausführungsverordnung kann weitere Stabsdienste vorsehen, die direkt dem Regierungsrat oder einem seiner Mitglieder unterstehen.
+1
+
 Art. 19
 
 Zentralverwaltung
-
-1
 
 Zur Zentralverwaltung gehören neben den Departementen und der Staatskanzlei die ihnen nachgeordneten Verwaltungseinheiten. Diese wirken bei
 der Vorbereitung der Geschäfte der Departemente und der Staatskanzlei mit
 und erfüllen die ihnen durch Gesetz, Verordnung oder Entscheid des Departementes oder der Staatskanzlei zugewiesenen Verwaltungsaufgaben.
 2
 Die Gliederung der Departemente und der Staatskanzlei und die Detailorganisation werden durch den Regierungsrat nach den Kriterien der wirksamen und wirtschaftlichen Aufgabenerfüllung festgelegt.
+1
+
 Art. 20
 
 Verwaltungskommissionen, ausgegliederte Verwaltungseinheiten und Aufgabenträger mit eigener Rechtspersönlichkeit
 
-1
-
 Die Verwaltungskommissionen, die ausgegliederten Verwaltungseinheiten
 und die Aufgabenträger mit eigener Rechtspersönlichkeit erfüllen Verwaltungsaufgaben nach Massgabe der jeweiligen Spezialvorschriften. Die Verwaltungskommissionen werden nach Massgabe der Spezialvorschriften bei
 der Aufgabenerfüllung durch die Zentralverwaltung unterstützt.
+1
+
 Art. 21
 
 Vertretung des Kantons in Organisationen
-
-1
 
 Der Kanton ordnet Delegierte in Organisationen des öffentlichen oder privaten Rechts ab, wenn Spezialvorschriften dies vorsehen oder der Regierungsrat dies im Einzelfall beschliesst.
 2
@@ -291,6 +281,8 @@ Wahl der Delegierten durch den Regierungsrat. Er kann die Delegierten jederzeit 
 3
 Die Delegierten informieren den Regierungsrat oder die zuständige Verwaltungseinheit in geeigneter Weise über die Ausübung ihres Mandates. Der
 Regierungsrat oder die zuständige Verwaltungseinheit kann jederzeit Informationen verlangen und den Delegierten Weisungen erteilen.
+1
+
 1)
 
 GS II A/2/3
@@ -302,19 +294,17 @@ Art. 22
 
 Zuweisung von Verwaltungsaufgaben
 
-1
-
 Soweit die Zuständigkeit für Verwaltungsaufgaben nicht durch Gesetz oder
 Verordnung geregelt ist, kann der Regierungsrat die Zuweisung an ein Departement oder die Staatskanzlei fallweise vornehmen; die Departemente
 und die Staatskanzlei entscheiden, wie die ihnen vom Regierungsrat zugewiesenen Aufgaben erfüllt werden.
 2
 Die Zuweisung der Befugnis zum Erlass von Verwaltungsentscheiden
 muss, soweit sie nicht im übergeordneten Recht geregelt ist, durch regierungsrätliche Verordnung erfolgen.
+1
+
 Art. 23
 
 Delegation von Verwaltungsaufgaben
-
-1
 
 Der Regierungsrat und die Departemente können ihnen durch Gesetz oder
 Verordnung zugewiesene Verwaltungsaufgaben generell oder im Einzelfall
@@ -322,8 +312,9 @@ an die unterstellten Verwaltungseinheiten delegieren.
 2
 Die Delegation von Befugnissen zum Erlass von Verwaltungsentscheiden
 ist nur zulässig, soweit eine solche in der massgebenden Zuständigkeitsvorschrift vorgesehen ist. Sie muss durch Verordnung bzw. Reglement erfolgen.
-Art. 24
 1
+
+Art. 24
 
 Führungsaufgaben und Führungsmittel
 
@@ -332,12 +323,13 @@ folgende Führungsaufgaben wahr:
 a.
 sie stellen die gesetzmässige Aufgabenerfüllung sicher;
 b.
-sie überprüfen periodisch, ob die Ziele ihrer Planungen erreicht worden sind, und treffen die nötigen Verbesserungsmassnahmen;
+sie überprüfen periodisch, ob die Ziele ihrer Planungen erreicht
+worden sind, und treffen die nötigen Verbesserungsmassnahmen;
 c.
 sie sorgen für eine sachgerechte und wirtschaftliche Aufgabenverteilung;
 d.
-sie sorgen für die Koordination innerhalb der Einheit und stellen die
-Zusammenarbeit mit anderen Einheiten sicher und
+sie sorgen für die Koordination innerhalb der Einheit und stellen
+die Zusammenarbeit mit anderen Einheiten sicher und
 e.
 sie fördern die eigenverantwortliche Aufgabenerfüllung.
 2
@@ -346,6 +338,7 @@ Staatskanzlei ein umfassendes Aufsichts- und Weisungsrecht zu. Die Führungsvera
 die Führungsaufgaben im Rahmen der Personalführung wahr.
 3
 Vorbehalten bleiben Spezialvorschriften über die Führung der ausgegliederten Verwaltungseinheiten und der Aufgabenträger mit eigener Rechtspersönlichkeit.
+1
 
 6
 
@@ -353,8 +346,6 @@ II A/3/2
 Art. 25
 
 Administrative Zuweisung
-
-1
 
 Verwaltungseinheiten der Zentralverwaltung werden ausnahmsweise einem
 Departement oder der Staatskanzlei administrativ zugewiesen, wenn Spezialvorschriften dies verlangen oder wenn dadurch die betreffende Aufgabe
@@ -368,11 +359,11 @@ Massgabe der Spezialvorschriften in der Aufgabenerfüllung autonom.
 Die Aufgabenträger mit eigener Rechtspersönlichkeit werden einem Departement administrativ zugewiesen, soweit sich aus den Spezialvorschriften
 nichts anderes ergibt. Sie sind nach Massgabe der Spezialvorschriften in
 der Aufgabenerfüllung autonom.
+1
+
 Art. 26
 
 Steuerung von Verwaltungseinheiten durch Leistungsaufträge
-
-1
 
 Der Landrat kann auf Antrag des Regierungsrates einzelnen Verwaltungseinheiten zeitlich befristete Leistungsaufträge erteilen und ihnen den erforderlichen Grad an Selbstständigkeit einräumen.
 2
@@ -384,6 +375,7 @@ Der Landrat kann den Leistungsauftrag während der Laufzeit nur in begründeten 
 4
 Die finanz-, personal- und stellenplanrechtlichen Rahmenbedingungen für
 Leistungsaufträge gemäss dieser Bestimmung werden durch die betreffenden Spezialvorschriften geregelt.
+1
 
 4. Rechtsstellung der Regierungsmitglieder und der Mitglieder der
 übrigen Verwaltungsbehörden
@@ -391,21 +383,18 @@ Art. 27
 
 Amtsgeheimnis
 
-1
-
 Die Regierungsmitglieder und die Mitglieder der übrigen Verwaltungsbehörden sowie die mit Verwaltungsaufgaben betrauten privaten Personen
 sind zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet, die
 ihrer Natur nach oder gemäss besonderer Vorschrift geheim zu halten sind.
+1
 
 7
 
 II A/3/2
-2
-
 Ihrer Natur nach geheim zu halten sind insbesondere Angaben über das
 Privatleben von Personen, über Geschäftsgeheimnisse von Unternehmen,
-über Angelegenheiten der Fürsorge und der Gesundheitspflege sowie über
-administrative oder strafrechtliche Verfolgungen und Sanktionen.
+über Angelegenheiten der Sozialhilfe und der Gesundheitspflege sowie über
+administrative oder strafrechtliche Verfolgungen und Sanktionen. *
 3
 Die Pflicht zur Amtsverschwiegenheit bleibt auch nach dem Ausscheiden
 aus der Behörde bestehen.
@@ -415,31 +404,34 @@ gesetzlichen Verfahrensordnungen und in der Landratsverordnung über die
 Entbindung vom Amtsgeheimnis und die Verpflichtung zur Offenbarung. Im
 Übrigen sind die Behörden ausnahmsweise nicht an das Amtsgeheimnis gebunden, wenn wichtige öffentliche Interessen für die Offenbarung sprechen
 und dieser keine überwiegenden öffentlichen oder privaten Interessen entgegen stehen.
+2
+
 Art. 28
 
 Zuwendungen und andere Vorteile
 
+Den Regierungsmitgliedern und den Mitgliedern der übrigen Verwaltungsbehörden sowie den mit Verwaltungsaufgaben betrauten privaten Personen
+ist es untersagt, im Zusammenhang mit amtlichen Tätigkeiten oder im Hinblick auf solche für sich oder Dritte irgendwelche Zuwendungen wie Geschenke, Barbeträge und dergleichen anzunehmen, sich Vorteile zu verschaffen oder versprechen zu lassen. Davon ausgenommen sind Höflichkeitsgeschenke von geringem Wert. Widerrechtlich angenommene Zuwendungen und andere Vorteile verfallen dem Kanton.
 1
 
-Den Regierungsmitgliedern und den Mitgliedern der übrigen Verwaltungsbehörden sowie den mit Verwaltungsaufgaben betrauten privaten Personen
-ist es untersagt, im Zusammenhang mit amtlichen Tätigkeiten oder im Hin blick auf solche für sich oder Dritte irgendwelche Zuwendungen wie Geschenke, Barbeträge und dergleichen anzunehmen, sich Vorteile zu verschaffen oder versprechen zu lassen. Davon ausgenommen sind Höflichkeitsgeschenke von geringem Wert. Widerrechtlich angenommene Zuwendungen und andere Vorteile verfallen dem Kanton.
 Art. 29
-1
 
 Nebenbeschäftigungen der Regierungsmitglieder
 
 Die Regierungsmitglieder dürfen keinen Beruf ausüben und kein Gewerbe
 betreiben.
 2
-Sie dürfen nicht bei Gesellschaften, die einen Erwerb bezwecken, als Mit glied der Verwaltung oder der Revisions- bzw. Kontrollstelle tätig sein. Vorbehalten bleibt die Wahrnehmung solcher Funktionen in Ausübung des Regierungsamtes oder zur Unterstützung von Gesellschaften, welche für die
-Entwicklung des Kantons oder einer Region von erheblicher Bedeutung
-sind.
+Sie dürfen nicht in Gesellschaften, die einen Erwerb bezwecken, als Mit glied der Verwaltung oder bei der Revision tätig sein. Vorbehalten bleibt die
+Wahrnehmung solcher Funktionen in Ausübung des Regierungsamtes oder
+zur Unterstützung von Gesellschaften, welche für die Entwicklung des
+Kantons oder einer Region von erheblicher Bedeutung sind. *
 3
 Sie dürfen im Übrigen ihnen von der Kantonsverfassung erlaubte öffentliche Ämter sowie Tätigkeiten in politischen, gemeinnützigen oder kulturellen
 Organisationen nur ausüben, wenn diese mit ihrem Vollamt und mit ihrer Unabhängigkeit vereinbar sind.
 4
 Der Regierungsrat orientiert den Landrat im Rahmen des Amtsberichtes
 über alle Nebenbeschäftigungen seiner Mitglieder, die im Lichte der vorstehenden Absätze von Interesse sind.
+1
 
 8
 
@@ -449,8 +441,6 @@ Art. 30
 
 Ausführungsregelungen; Verordnungsrecht
 
-1
-
 Der Regierungsrat regelt die Erledigung der Geschäfte des Regierungskollegiums sowie die Aufgaben und die Organisation der Verwaltung im Einzelnen durch Verordnung und interne Weisungen.
 2
 Durch Verordnung regelt er namentlich:
@@ -459,49 +449,53 @@ den Geschäftsgang im Regierungsrat in den Grundzügen;
 b.
 die Benennung der fünf Departemente und die Zuordnung der Aufgabenbereiche;
 c.
-die Gliederung der Departemente und der Staatskanzlei und die Detailorganisation der Zentralverwaltung;
+die Gliederung der Departemente und der Staatskanzlei und die
+Detailorganisation der Zentralverwaltung;
 d.
 die periodische Ueberprüfung der Zielerreichung in der Verwaltung;
 e.
-die Unterschriftsberechtigung für den Regierungsrat, die Departemente, die Staatskanzlei und die nachgeordneten Verwaltungseinheiten
-der Zentralverwaltung;
+die Unterschriftsberechtigung für den Regierungsrat, die Departemente, die Staatskanzlei und die nachgeordneten Verwaltungseinheiten der Zentralverwaltung;
 f.
-die Vertretung des Regierungsrates und von Verwaltungseinheiten in
-Rechtsstreitigkeiten;
+die Vertretung des Regierungsrates und von Verwaltungseinheiten
+in Rechtsstreitigkeiten;
 g.
-die Information der Öffentlichkeit über die Regierungs- und die Verwaltungstätigkeit, insbesondere die Art der Informationsvermittlung, die
-Zuständigkeiten und die allfällige Akkreditierung von Medienschaffenden.
+die Information der Öffentlichkeit über die Regierungs- und die
+Verwaltungstätigkeit, insbesondere die Art der Informationsvermittlung, die Zuständigkeiten und die allfällige Akkreditierung von
+Medienschaffenden.
+1
+
 Art. 31
 
 Interne Organisation der Departemente und der Staatskanzlei
 
+Die Departemente und die Staatskanzlei legen im Rahmen der übergeordneten Vorgaben ihre interne Organisation und diejenige der ihnen unterstellten Verwaltungseinheiten fest.
 1
 
-Die Departemente und die Staatskanzlei legen im Rahmen der übergeordneten Vorgaben ihre interne Organisation und diejenige der ihnen unterstellten Verwaltungseinheiten fest.
 Art. 32
 
 Aufhebung bisherigen Rechts
-
-1
 
 Mit dem Inkrafttreten dieses Gesetzes wird das Behördengesetz vom
 5. Mai 1946 aufgehoben.
 2
 Aufgehoben werden zudem alle Bestimmungen, die diesem Gesetz widersprechen, insbesondere die Verordnung des Landrates vom 15. Juni 1887
 über die Organisation und Geschäftsführung des Regierungsrates und seiner Direktionen.
+1
+
+Art. 33
+
+1)
+
+Änderung bisherigen Rechts1)
+
+Die Änderungen wurden in den betroffenen Erlassen eingefügt.
 
 9
 
 II A/3/2
-Art. 33
-
-Änderung bisherigen Rechts1)
-
 Art. 34
 
 Anpassungsgesetzgebung; weitere Rechtsänderungen
-
-1
 
 Der Regierungsrat überprüft im Rahmen der Arbeiten zur Anpassung weiterer Erlasse die Zuständigkeiten im Hinblick darauf, das Regierungskollegium
 von Verwaltungsaufgaben zu entlasten und die Wirksamkeit der Verwaltung
@@ -510,21 +504,18 @@ zu erhöhen.
 Ändert aufgrund von Organisationsentscheiden des Regierungsrates nur
 die Bezeichnung einer Verwaltungseinheit oder deren Zuordnung zu einem
 Departement, so ist die Staatskanzlei zur Anpassung der betroffenen Erlasse ohne deren formelle Änderung ermächtigt.
+1
+
 Art. 35
 
 Inkrafttreten
 
-1
-
 Dieses Gesetz tritt nach der Landsgemeinde 2006 sofort in Kraft. *
 Vorlagen gemäss Artikel 34 können von den zuständigen Behörden vorgängig verabschiedet werden.
+1
 2
 
-1)
-
 10
-
-Die Änderungen wurden in den betroffenen Erlassen eingefügt.
 
 II A/3/2
 
@@ -569,6 +560,46 @@ eingefügt
 
 SBE XII/4 243
 
+04.05.2014
+
+01.09.2014
+
+Art. 3 Abs. 3
+
+geändert
+
+SBE 2014 36
+
+04.05.2014
+
+01.09.2014
+
+Art. 4 Abs. 1
+
+geändert
+
+SBE 2014 36
+
+04.05.2014
+
+01.09.2014
+
+Art. 27 Abs. 2
+
+geändert
+
+SBE 2014 36
+
+04.05.2014
+
+01.09.2014
+
+Art. 29 Abs. 2
+
+geändert
+
+SBE 2014 36
+
 11
 
 II A/3/2
@@ -594,6 +625,26 @@ geändert
 
 SBE XII/2 88
 
+Art. 3 Abs. 3
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 36
+
+Art. 4 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 36
+
 Art. 10 Abs. 3
 
 06.05.2012
@@ -603,6 +654,26 @@ Art. 10 Abs. 3
 eingefügt
 
 SBE XII/4 243
+
+Art. 27 Abs. 2
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 36
+
+Art. 29 Abs. 2
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 36
 
 Art. 35 Abs. 1
 
