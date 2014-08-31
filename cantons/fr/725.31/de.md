@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.31"
 title: "Reglement über die Hundehaltung"
 lang: "de"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/30139/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/30141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6278"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ Reglement
 vom 11. März 2008
 
 über die Hundehaltung (HHR)
+
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 2. November 2006 über die Hundehaltung
 (HHG);
@@ -37,7 +38,6 @@ Art. 2
 
 Kennzeichnung
 a) Daten
-
 Die Kennzeichnung des Hundes muss folgende Daten umfassen:
 a) Name;
 b) Geschlecht;
@@ -47,11 +47,17 @@ Hundehaltung – R
 
 725.31
 
-c) Geburtsdatum;
-d) Rasse oder Rassetyp;
-e) Abstammung (Mikrochip- oder Tätowierungsnummern der Eltern);
-f) Fellfarbe;
-g) Name und Adresse der Halterin oder des Halters zur Zeit der Geburt
+c)
+d)
+e)
+f)
+g)
+
+Geburtsdatum;
+Rasse oder Rassetyp;
+Abstammung (Mikrochip- oder Tätowierungsnummern der Eltern);
+Fellfarbe;
+Name und Adresse der Halterin oder des Halters zur Zeit der Geburt
 des Hundes und Name und Adresse der Halterin oder des Halters zum
 Zeitpunkt der Kennzeichnung;
 h) Name der Tierärztin oder des Tierarztes, die oder der die
@@ -67,10 +73,11 @@ Art. 4
 
 Registrierung
 a) Datenbank
-
 Die Hunde werden in der Datenbank ANIS eingetragen.
 Art. 5
+
 b) Inhalt der Datenbank
+
 Zusätzlich zu den Daten nach Artikel 2 enthält die Datenbank folgende
 Angaben:
 a) den Namen und das Geburtsdatum der bisherigen Halterinnen oder
@@ -96,26 +103,32 @@ Hundehaltung – R
 2 Wer einen Hund erwirbt, muss dies der Datenbank melden und ihr die
 
 Angaben nach Artikel 2 übermitteln.
+3
 Das Amt für Lebensmittelsicherheit und Veterinärwesen /
 Kantonstierärztin oder Kantonstierarzt (das Amt) nimmt die notwendigen
 Mutationen vor.
 4 Die Behörden und die Gemeinden, die die Datenbank für die Erhebung
 der Hundesteuer benutzen, müssen die darin enthaltenen Angaben
 kontrollieren und Ungenauigkeiten dem Veterinäramt melden.
-3
-
 Art. 7
 
 d) Zugang zu und Verwendung der Daten
 
 1 Zugang zur Datenbank haben:
 
-a) die Finanzverwaltung;
-b) die Oberämter;
-c) das Amt;
-d) die Kantonspolizei;
-e) die Gemeinden;
-f) die kantonale Auffangstelle sowie die vom Staat mit der Aufnahme von
+a)
+b)
+c)
+d)
+e)
+f)
+
+die Finanzverwaltung;
+die Oberämter;
+das Amt;
+die Kantonspolizei;
+die Gemeinden;
+die kantonale Auffangstelle sowie die vom Staat mit der Aufnahme von
 streunenden oder gefundenen Hunden beauftragten Institutionen.
 2 Die Finanzverwaltung darf die Daten nur für die Erhebung der
 Hundesteuer benutzen. Die Gemeinden und die übrigen Behörden dürfen
@@ -150,11 +163,8 @@ l) Rottweiler;
 m) Staffordshire Bullterrier;
 n) Tosa.
 Art. 9
-
 Bewilligungsgesuch (Art. 19 Abs. 3 HHG)
-
 1 Wer eine Haltungsbewilligung im Sinne von Artikel 19 Abs. 1 und 2
-
 HHG erhalten möchte, stellt mit dem offiziellen Formular beim Amt ein
 entsprechendes Gesuch.
 2 Das offizielle Gesuchsformular muss datiert und unterzeichnet dem Amt
@@ -198,31 +208,31 @@ Anerkennung der Abstammungsausweise gewährleistet.
 2 Die Vorschriften der TSchV, insbesondere Artikel 30a, gelten für die
 Zuchtreglemente der Klubs, die ein Anerkennungsgesuch stellen.
 Art. 12
+
 c) Haltung mehrerer Hunde (Art. 19 Abs. 2 HHG)
+
+1
+
 Um sicherzustellen, dass die Halterin oder der Halter über die
 erforderlichen Kenntnisse für die Haltung mehrerer Hunde und den
 Umgang mit ihnen verfügt, fordert das Amt sie oder ihn auf, einen
 detaillierten Fragebogen auszufüllen. Das Amt kann sich auch zur
 Gesuchstellerin oder zum Gesuchsteller nach Hause begeben.
-2
-Der Nachweis des einwandfreien Leumunds wird durch ein
+2 Der Nachweis des einwandfreien Leumunds wird durch
+ein
 Leumundszeugnis erbracht.
-1
-
 Art. 13
 
 Auflagen und Anforderungen (Art. 19 Abs. 5 HHG)
 
-Das Amt kann die Bewilligung mit Auflagen und Anforderungen
-verbinden. Es kann namentlich vorschreiben, dass:
-
 1
 
+Das Amt kann die Bewilligung mit Auflagen und Anforderungen
+verbinden. Es kann namentlich vorschreiben, dass:
 a) ihm jeder Wurf der bewilligten Hunde gemeldet wird;
 b) die Hunde über eine Mindestfläche verfügen;
 c) der Hund täglich spazieren geführt wird.
 2 Werden die Auflagen und Anforderungen nicht erfüllt, so kann dies den
-
 Entzug der Bewilligung zur Folge haben. Die Massnahmen nach Artikel 27
 HHG bleiben vorbehalten.
 3 Das Amt stellt die Bewilligung ausserdem erst aus, wenn ihm die Gebühr
@@ -242,9 +252,10 @@ ausgestellt wurde.
 
 5
 
+Hundehaltung – R
+
 725.31
 
-Hundehaltung – R
 2 Aufgrund des Zeugnisses kann das Amt:
 
 a) die Bewilligung bestätigen;
@@ -260,30 +271,29 @@ nach Artikel 19 Abs. 1 HHG
 1 Wer eine Bewilligung mit Auflagen oder Anforderungen hat, muss
 spätestens nach einem Jahr ihre Erneuerung beantragen.
 2 Das Amt führt eine Untersuchung durch. Gestützt darauf kann es:
-
 a) eine Bewilligung ohne Auflagen und Anforderungen ausstellen;
 b) verlangen, dass sich die Person erneut einer Beurteilung ihrer
 Führungsfähigkeit unterzieht;
 c) die an Auflagen oder Anforderungen geknüpfte Bewilligung bestätigen;
 d) die Bewilligung widerrufen; es hört vorgängig die Person an.
-Art. 15a c) Bewilligung nach Artikel 19 Abs. 2 HHG
+Art. 15a
+
+c) Bewilligung nach Artikel 19 Abs. 2 HHG
+
 1 Wer eine Haltungsbewilligung nach Artikel 19 Abs. 2 HHG hat, muss
+
 beim Amt:
 a) spätestens zehn Jahre nach ihrer Ausstellung um ihre Erneuerung
 ersuchen;
 b) jede Änderung des Bestands melden;
 c) jede Änderung der Haltungsbedingungen melden.
-Allfällige Auflagen oder Anforderungen bei der Ausstellung der
+2 Allfällige Auflagen oder Anforderungen bei der Ausstellung der
 Bewilligung bleiben vorbehalten.
-2
-
 3 Das Amt kann stichprobenweise Kontrollen durchführen.
-
 Art. 16
-
 Gebühren
-
 Es werden die folgenden Gebühren erhoben:
+
 Fr.
 
 a) Haltungsbewilligung für Rassen nach Artikel 8
@@ -307,13 +317,13 @@ Art. 17
 
 Gefundene und streunende Hunde (Art. 21–23 HHG)
 
+1
+
 Die vom Staat mit der Aufnahme von gefundenen oder streunenden
 Hunden beauftragten Institutionen versuchen die Halterin oder den Halter
 des Tiers zu ermitteln und bringen es ihm oder ihr.
 2 Wird ein gefundener oder ein streunender Hund der Kantonspolizei
 gemeldet, so versucht sie seine Halterin oder seinen Halter zu finden.
-1
-
 Art. 18
 
 Gefährliche Hunde
@@ -321,8 +331,11 @@ a) Zuständigkeit für vorbeugende Massnahmen (Art. 24 HHG)
 Für das Ergreifen der in Artikel 24 HHG vorgesehenen vorbeugenden
 Massnahmen ist der Gemeinderat zuständig.
 Art. 19
+
 b) Definition eines gefährlichen Hundes (Art. 24 und 25 HHG)
+
 1 Ein Hund gilt als gefährlich, wenn er in einer gegebenen Situation die
+
 körperliche Unversehrtheit einer Person verletzt hat oder wenn aufgrund
 des Gutachtens eines Sachverständigen zu befürchten ist, dass er die
 körperliche Unversehrtheit einer Person verletzt.
@@ -385,10 +398,8 @@ HHG)
 …
 5. Hundehandelspatent (Art. 33 HHG)
 Art. 24
-
 Gesuch
-
-Das Gesuch um ein Hundehandelspatent muss direkt beim Amt
+1 Das Gesuch um ein Hundehandelspatent muss direkt beim Amt
 eingereicht werden.
 2 Das Gesuch muss bis zum 31. Januar des Jahres, für das das Patent
 beantragt wird, an das Amt gerichtet werden. Wer jedoch die
@@ -399,49 +410,42 @@ Beginn seiner Handelstätigkeit an das Amt richten.
 die Anzahl der Geschäfte im Sinne von Artikel 10 HHG, die sie im Vorjahr
 abgeschlossen haben, angeben. Wenn sie die Handelstätigkeit aufnehmen,
 geben sie die voraussichtliche Anzahl Geschäfte im laufenden Jahr an.
-1
 
 8
 
 Hundehaltung – R
 
+Art. 25
+
 725.31
 
-Art. 25
 Entscheid
+
 1 Das Amt bestimmt, ob ein Patent ausgestellt werden kann. Dazu prüft es
+
 vor allem die Haltungsbedingungen der Hunde im Hinblick auf die
 entsprechenden Bestimmungen der TSchV.
 2 Es ist befugt, im Namen der Direktion über die Erteilung, den Entzug oder
 die Verweigerung des Patents zu entscheiden.
 3 Das Patent gilt bis Ende des Jahres, in dem es ausgestellt wurde.
-
-Sobald das Patent ausgestellt wurde, übermittelt das Amt der
+4 Sobald das Patent ausgestellt wurde, übermittelt das Amt der
 Finanzverwaltung und der Gemeinde, in der der Hundehandel ausgeübt
 wird, von Amtes wegen:
-
-4
-
 a) eine Kopie des Patents;
 b) die Anzahl der Geschäfte, die die Gesuchstellerin oder der
 Gesuchsteller auf dem Patentgesuch angegeben hat.
 Art. 26
 Gebühren
-Das Amt bezieht eine Gebühr von höchstens 120 Franken für jeden
+1 Das Amt bezieht eine Gebühr von höchstens 120 Franken für jeden
 Entscheid über die Erteilung eines Patents.
 2 Bei einem verspätet eingereichten Gesuch, das Mehrarbeit verursacht,
 kann die Gebühr verdoppelt werden.
-1
-
 6. Anerkennung von Hundeausbildnerinnen und –ausbildnern (Art.
 34 HHG)
 A. …
 Art. 27
-
 Gesuch um Zulassung
-
 1 Wer als Hundeausbildnerin oder -ausbildner anerkannt werden möchte
-
 (die Ausbildnerin oder der Ausbildner), richtet mit dem offiziellen
 Formular ein Gesuch um Zulassung an das Amt.
 2 Das offizielle Formular muss datiert und unterzeichnet sein, und es
@@ -496,7 +500,6 @@ Provisorische Zulassung
 der Ausbildner über die erforderlichen Kenntnisse zu verfügen scheint, so
 kann das Amt ihr oder ihm eine provisorische Zulassung ausstellen.
 2 Es kann diese Zulassung an folgende Bedingungen knüpfen:
-
 a) Kurse absolvieren;
 b) unter der Verantwortung einer zugelassenen Ausbildnerin oder eines
 zugelassenen Ausbildners tätig sein.
@@ -515,10 +518,10 @@ Hundehaltung – R
 
 C. …
 Art. 41
+…
 
 Theoretische Teilprüfung
 
-…
 Art. 42
 
 Zulassung
@@ -542,11 +545,8 @@ Erteilung, den Entzug oder die Sistierung der Zulassung.
 
 D. …
 Art. 44
-
 c) Kontrollen
-
 1 Das Amt kann die Qualität der von den zugelassenen Personen erteilten
-
 Ausbildung und das Absolvieren von Fortbildungen jederzeit überprüfen;
 es kann Sachverständige beiziehen.
 2 Für seine Beurteilungen wendet es die kantonalen Standards in diesem
@@ -574,11 +574,8 @@ Das Amt regelt die Schutzdienstausbildung im Sportbereich in einer
 Weisung.
 8. Weitere Pflichten von Halterinnen und Haltern
 Art. 47
-
 Verschmutzung (Art. 37 HHG)
-
 1 Die Person, die für einen Hund die Verantwortung trägt, sorgt dafür, dass
-
 dieser den öffentlichen Bereich und den privaten Bereich anderer nicht
 verschmutzt.
 2 Gegebenenfalls ergreift sie alle zweckmässigen Massnahmen, um den Ort
@@ -589,10 +586,8 @@ Art. 48
 
 Schaden an Tieren, Wild und Wildpflanzen (Art. 38 Abs. 1 und
 2 HHG)
-
 1 Wer durch Hunde einen Schaden an Tieren erleidet, meldet dies dem Amt.
 2 Das Amt für Wald, Wild und Fischerei und die Kantonspolizei melden
-
 dem Amt die von Hunden an Wild und Wildpflanzen verursachten
 Schäden.
 Art. 49
@@ -602,9 +597,7 @@ Eingeschränkter Zutritt (Art. 38 Abs. 1 und 2 HHG)
 1 Vom 1. April bis am 15. Juli müssen Hunde im Wald an der Leine geführt
 
 werden.
-
 2 Die Vorschriften für Naturschutzgebiete bleiben vorbehalten.
-
 3. KAPITEL
 Haftpflichtversicherung (Art. 39 ff. HHG)
 Art. 50
@@ -619,11 +612,14 @@ Franken pro Ereignis für Personen- und Sachschäden vorsieht.
 
 Hundehaltung – R
 
+Art. 51
+
 725.31
 
-Art. 51
 Streunende oder nicht versicherte Hunde (Art. 42 HHG)
+
 1 Der Staat schliesst eine Kollektivhaftpflichtversicherung ab, die subsidiär
+
 haftend durch streunende oder nicht versicherte Hunde verursachte
 Personen- und Sachschäden abdeckt. Der Versicherungsschutz liegt bei 1
 Million Franken pro Fall mit einer Franchise von 500 Franken zu Lasten
@@ -634,17 +630,13 @@ Hundehalterinnen und -halter verteilt.
 Gebühren (Art. 45 ff HHG)
 1. Kantonale Hundesteuer
 Art. 52
-
 Betrag der Steuer (Art. 45 Abs. 1 HHG)
-
-Die auf dem Gebiet des Kantons Freiburg wohnhaften ordentlichen
+1 Die auf dem Gebiet des Kantons Freiburg wohnhaften ordentlichen
 Hundehalterinnen und -halter müssen pro Hund und Jahr eine Steuer von
 100 Franken entrichten. Der Betrag muss innert 30 Tagen ab
 Rechnungsstellung bezahlt werden.
 2 Die Steuer für Händlerinnen und Händler mit einem Patent wird nach
 Artikel 59 berechnet.
-1
-
 Art. 53
 
 Steuernachweis (Art. 48 HHG)
@@ -652,9 +644,7 @@ Steuernachweis (Art. 48 HHG)
 1 Gleichzeitig mit der Rechnung wird den Hundehalterinnen und -haltern
 
 ein Steuernachweis zugestellt.
-
 2 Der Steuernachweis wird erst rechtswirksam, wenn die Steuerrechnung
-
 vollumfänglich bezahlt ist.
 
 Art. 54
@@ -677,12 +667,12 @@ Hundehaltung – R
 
 725.31
 
+2
+
 Ebenfalls von der Steuer befreit sind Hunde, die zur aktiven Rettung
 eingesetzt werden, wie Trümmersuchhunde, Lawinenhunde und
 Flächensuchhunde, sowie Hunde, die im Rahmen des Projekts zur
 Vorbeugung von Bissverletzungen eingesetzt werden.
-2
-
 Art. 56
 
 b) Bedingungen, Geltungsbereich und Nachweis der
@@ -694,7 +684,6 @@ Vorbeugung von Bissverletzungen (Prevent a bite) eingesetzt werden:
 vom Amt;
 b) für Hunde, die zur aktiven Rettung eingesetzt werden: von einer
 Institution, die vom Amt als gemeinnützig anerkannt wird;
-
 c) für Polizeihunde: von der Kantonspolizei;
 d) für Hunde von Wildhütern-Fischereiaufsehern sowie für Hunde für die
 Nachsuche von verletzten oder toten Tieren: vom Amt für Wald, Wild
@@ -717,14 +706,10 @@ Die Fälle der Steuerbefreiung gemäss Artikel 55 gelten auch für die
 Gemeindehundesteuer.
 3. Besteuerung der Händlerinnen und Händler mit Patent
 Art. 59
-
 Berechnung der Steuer
-
-Die Steuer, die Hundehändlerinnen und -händler jährlich für das
+1 Die Steuer, die Hundehändlerinnen und -händler jährlich für das
 Hundehandelspatent entrichten müssen, setzt sich aus folgenden Elementen
 zusammen:
-1
-
 a) einer Grundgebühr von 150 Franken;
 14
 
@@ -747,20 +732,18 @@ Im Verlauf des Jahres geborene oder erworbene Hunde
 1 Für die Haltung von Hunden, die im Verlaufe des Jahres geboren oder
 
 erworben wurden, wird die ganze Jahressteuer erhoben.
-
 2 Die Steuer wird innert einer Frist von drei Monaten nach der Geburt oder
-
 dem Erwerb des Hundes in Rechnung gestellt.
 Art. 61
 
 Bezugsbehörde
 
+1
+
 Die Besteuerung der Hunde untersteht der Finanzverwaltung. Für die
 Ausführung gewisser Aufgaben wird sie von den Oberämtern unterstützt.
 2 Der kantonale Finanzdienst kann mit der Erhebung der Gemeindesteuer
 für die Hunde beauftragt werden. Die Inkassoprovision beträgt 5 %.
-1
-
 Art. 62
 Hinterziehung der Hundesteuer (Art. 49 HHG)
 1 Jede Hinterziehung der Hundesteuer wird von der Kantons- oder
@@ -769,72 +752,69 @@ Verstoss entscheidet.
 2 Die ausgesprochene Busse fällt dem Staat zu. Sie beträgt mindestens 140
 Franken und darf den Höchstbetrag von 400 Franken nicht überschreiten.
 5. KAPITEL
-Verfahrenskosten und Rechtsmittel
-Art. 62a
-
-Verfahrenskosten
-
-Die Verfahrenskosten des Amts werden in einer besonderen Verordnung
+Kosten und Rechtsmittel
+Art. 62a Kosten
+Der Tarif der Kosten des Amts wird in einer besonderen Verordnung
 geregelt.
 
 15
 
 Hundehaltung – R
 
+Art. 63
+
 725.31
 
-Art. 63
 Rechtsmittel
+
 1 Beschwerden gegen Entscheide, die im Auftrag der Direktion vom Amt
+
 betreffend Hundehandelspatente getroffenen werden, sind direkt an die
 Verwaltungsrechtliche Abteilung des Kantonsgerichts zu richten.
 2…
 3 Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
-
 6. KAPITEL
 Schutz der für die Bearbeitung von Bewilligungs- oder
 Anerkennungsgesuchen gesammelten Personendaten
 Art. 64
 Verwendung und Zugriffsrecht
-Die vom Amt in Anwendung der Artikel 9, 12, 27 und 28 Abs. 2
+1 Die vom Amt in Anwendung der Artikel 9, 12, 27 und 28 Abs. 2
 gesammelten Personendaten dürfen nur für die Bearbeitung von
 Bewilligungs- oder Anerkennungsgesuchen verwendet werden.
 2 Nur das Personal des Amts hat Zugriff auf diese Personendaten. Die
 Verfahren der Zivil-, Straf- und Verwaltungsrechtspflege bleiben
 vorbehalten.
-1
-
 Art. 65
 Sicherheit
 Die mit der Bearbeitung der Personendaten betrauten Personen sind für die
 Sicherheit dieser Daten verantwortlich. Sie ergreifen alle zweckmässigen
 Massnahmen.
 Art. 66
+
 Aufbewahrung und Vernichtung
+
 Die Personendaten werden während zehn Jahren ab der Ausstellung oder
 Nicht-Ausstellung der Bewilligung oder der Anerkennung aufbewahrt.
 Danach werden sie vernichtet.
 7. KAPITEL
 Schlussbestimmungen
 Art. 67
-
 Übergangsbestimmung
-
-Für das Jahr 2008 können Gesuche um Hundehandelspatente gemäss
+1 Für das Jahr 2008 können Gesuche um Hundehandelspatente gemäss
 Artikel 24 des vorliegenden Reglements bis am 30. Juni 2008 an das Amt
 gerichtet werden.
-1
-
 2 Für verspätete Gesuche gilt sinngemäss Artikel 26.
 
 16
 
 Hundehaltung – R
 
+Art. 68
+
 725.31
 
-Art. 68
 Änderung bisherigen Rechts
+
 Das Reglement vom 20. Juni 2000 über die Jagd sowie den Schutz wild
 lebender Säugetiere und Vögel und ihrer Lebensräume (JaR) (SGF 922.11)
 wird wie folgt geändert:
