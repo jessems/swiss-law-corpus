@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/3/1"
 title: "Gesetz über Beurkundung und Beglaubigung"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/3/1/versions/707/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/3/1/versions/1630/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7025"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über Beurkundung und Beglaubigung
 
 (Beurkundungsgesetz)
 
-Vom 06.05.2007 (Stand 01.01.2008)
+Vom 06.05.2007 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -61,7 +61,7 @@ Vom 06.05.2007 (Stand 01.01.2008)
 
 <sup>2</sup> Für Verträge auf Errichtung eines Grundpfandes (Art. 799 ZGB) sind sämtliche Urkundspersonen nach Artikel 4 zuständig.
 
-<sup>3</sup> Die zur öffentlichen Beurkundung zugelassenen Gemeindeschreiber und Gemeindeschreiber-Stellvertreter sind für Grundstückgeschäfte (nach Art. 657, 680, 746, 763, 776, 783 ZGB und Art. 216, 243 Abs. 2 OR) und für Bürgschaftserklärungen nach Artikel 493 OR zuständig.
+<sup>3</sup> Die zur öffentlichen Beurkundung zugelassenen Gemeindeschreiber und Gemeindeschreiber-Stellvertreter sind für Grundstückgeschäfte und für Bürgschaftserklärungen zuständig. \*
 
 ## 2.1. Allgemeine Bestimmungen
 
@@ -330,12 +330,14 @@ SBE X/5 264
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 06.05.2007 | 01.01.2008 | Erlass | Erstfassung | SBE X/5 264 |
+| 04.05.2014 | 01.09.2014 | Art. 5 Abs. 3 | geändert | SBE 2014 40 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.05.2007 | 01.01.2008 | Erstfassung | SBE X/5 264 |
+| Art. 5 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 40 |
 
 [^1]: GS III B/1/1
 [^2]: GS III B/2/1
