@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13.03"
 title: "Règlement sur l’état civil"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/172620/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/172621/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31161"
 format: "pdf"
 ---
@@ -58,8 +58,7 @@ o) autoriser la divulgation de données personnelles à des fins de recherches s
 en particulier la recherche généalogique (art. 60, OEC);
 p) intervenir d’office dans les cas de gestion irrégulière dans les services qui lui sont subordonnés (art. 86, OEC);
 q) veiller au respect de la protection et la sécurité des données (art. 83, al. 1, OEC);
-r) collaborer étroitement avec l’office cantonal de la population et des migrations (10) pour les cas étrangers;
-s) collaborer avec le service cantonal des naturalisations en vue de déterminer l’identité exacte des candidats à la naturalisation.
+r) collaborer étroitement avec l’office cantonal de la population et des migrations (10) pour les cas étrangers.
 Art. 7 Attributions de l'office cantonal de l'état civil spécialisé
 Cet office a, notamment, les attributions suivantes :
 a) assurer la gestion des registres informatisés « Infostar » dans les arrondissements de l’état civil du canton et auprès du service de l’état civil (10);
@@ -92,10 +91,10 @@ d'un autre arrondissement sont habilités à fonctionner en qualité d'officiers
 Art. 10 Limite d'âge
 1 La limite d’âge pour être nommé officier de l’état civil est fixée à 65 ans révolus.
 2 Cette limite ne concerne pas les magistrats désignés officiers de l’état civil extraordinaires.
+Art. 11 Organisation des arrondissements
 
 (10) et, avec son autorisation, les officiers
 
-Art. 11 Organisation des arrondissements
 1 Les locaux des arrondissements doivent être installés dans un bâtiment officiel. (3)
 2 Ils doivent être accessibles aux heures officielles fixées.
 Art. 12(2) Heures de service, célébration des mariages et enregistrement des partenariats
@@ -123,7 +122,8 @@ g) d'utiliser un sceau sec pour l'établissement de documents élaborés au moye
 h) de conserver les pièces justificatives pendant 50 ans; si ces pièces sont microfilmées ou enregistrées sur un support électronique, elles peuvent être supprimées au bout de
 10 ans avec l’autorisation du service de l’état civil(10) (art. 32, OEC);
 i) de signaler au service de l’état civil (10) les inexactitudes contenues dans les inscriptions closes (art. 29, al. 3, OEC);
-j) d’utiliser, pour les documents d’état civil, la qualité de papier définie dans les directives de l'Office fédéral de l'état civil (art. 6, al. 2, OEC).
+j) d’utiliser, pour les documents d’état civil, la qualité de papier définie dans les directives de l'Office fédéral de l'état civil (art. 6, al. 2, OEC);
+k) d'établir l'identité et l'état civil des candidats à la naturalisation et de saisir la séquence de leurs données dans le registre de l'état civil. (11)
 Art. 14 Emoluments
 L’officier de l’état civil et le service de l’état civil (10) sont tenus d’appliquer les tarifs fixés dans l’ordonnance fédérale sur les émoluments en matière d’état civil, du 27 octobre 1999.
 Art. 15 Récusation
@@ -205,6 +205,8 @@ a. : 20, 21, 22, 23, 24, 25 ( d. : 26 >> 20), 27 ( d. : 28-29 >> 21-22)
 9. n. : 17/3
 19.12.2012
 10. n.t. : rectification selon 7C/1, B 2 05 (1, 2/1, 2/2, 4 (note), 4, 5, 6 (note), 6 phr. 1, 6/r, 7/a, 7/c, 7/d, 7/e, 9, 12/1, 13/2a, 13/2h, 13/2i, 14, 16/3, 17/1a phr. 1, 19/2)15.05.2014
+11. n. : 13/2k; a. : 6/s
+23.07.2014
 
 28.02.2006
 01.01.2007
@@ -219,3 +221,4 @@ Modifications :
 03.09.2012
 01.01.2013
 15.05.2014
+01.09.2014
