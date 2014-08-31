@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.151"
 title: "Verordnung über die Gebühren in den Bereichen Gesundheit, Soziales und Zivilschutz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/762/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/764/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/195"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Gebühren in den Bereichen Gesundheit, Soziales
 und Zivilschutz *
-Vom 10. Juni 1991 (Stand 1. Januar 2014)
+Vom 10. Juni 1991 (Stand 1. September 2014)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom
@@ -120,8 +120,11 @@ Fr. 250.–
 Die Gebühr für die Erstellung einer Unbedenklichkeitsbestätigung beträgt Fr. 50.–
 .*
 3
-Die Gebühr für das Meldeverfahren gemäss §§ 7 und 8 Verordnung über die Berufe, Organisationen und Betriebe im Gesundheitswesen (VBOB) vom 11. November
-2009 1) beträgt Fr. 100.–. *
+Die Gebühr für das Meldeverfahren gemäss § 7 Abs. 2 der Verordnung über die
+Berufe, Organisationen und Betriebe im Gesundheitswesen (VBOB) vom 11. November 2009 1) für Dienstleistungserbringende aus dem Ausland beträgt Fr. 100.–.
+Für die Nachprüfung der Berufsqualifikationen werden nach Aufwand Fr. 250.– pro
+Stunde in Rechnung gestellt. Die Kosten für allfällige Eignungsprüfungen haben die
+Dienstleistungserbringenden zu tragen. *
 4
 Die Gebühren für Kontrollen und Inspektionen im Rahmen des Vollzugs der eidgenössischen Medizinalberufegesetzgebung sowie der kantonalen Gesundheitsgesetzgebung betragen nach Aufwand Fr. 250.– pro Stunde. *
 § 1a * Funktions-, Berufs- und Personenbezeichnungen
@@ -211,9 +214,8 @@ f) * …
 g)
 Physiotherapeuten
 Fr. 200.–
-h)
-Psychotherapeuten
-Fr. 250.–
+h) * Psychotherapeuten
+Fr. 200.–
 i) * Medizinische Masseure
 Fr. 200.–
 1)
@@ -231,8 +233,7 @@ m) * Ernährungsberater
 Fr. 200.–
 n) * Logopäden
 Fr. 200.–
-o) * Mütter- und Väterberaterinnen
-Fr. 200.–
+o) * …
 p) * …
 q) * Osteopathen
 Fr. 200.–
@@ -240,8 +241,9 @@ Fr. 200.–
 Die Gebühr für die Erstellung einer Unbedenklichkeitsbestätigung beträgt Fr. 50.–
 .*
 3
-Die Gebühr für das Meldeverfahren gemäss den §§ 7 und 8 VBOB beträgt
-Fr. 100.–. *
+Die Gebühr für das Meldeverfahren gemäss § 7 Abs. 2 VBOB für Dienstleistungserbringende aus dem Ausland beträgt Fr. 100.–. Für die Nachprüfung der Berufsqualifikationen werden nach Aufwand Fr. 250.– pro Stunde in Rechnung gestellt. Die
+Kosten für allfällige Eignungsprüfungen haben die Dienstleistungserbringenden zu
+tragen. *
 4
 Die Gebühren für Kontrollen und Inspektionen im Rahmen des Vollzugs der kantonalen Gesundheitsgesetzgebung betragen nach Aufwand Fr. 250.– pro Stunde. *
 § 3a * Organisationen und Betriebe der Gesundheitspflege
@@ -266,6 +268,10 @@ f) * ambulante ärztliche Einrichtungen
 Fr. 500.–
 g) * Institutionen, die medizinische Forschung am Menschen
 betreiben
+Fr. 500.–
+h) * Organisationen der Physiotherapie
+Fr. 500.–
+i) * Organisationen der Ernährungsberatung
 Fr. 500.–
 2
 Die Gebühren für Kontrollen und Inspektionen im Rahmen des Vollzugs der kantonalen Gesundheitsgesetzgebung betragen nach Aufwand Fr. 250.– pro Stunde. *
@@ -483,9 +489,6 @@ Fr. 5.60
 d)
 Schweine je Tier
 Fr. 3.70
-e)
-anderes Schlachtvieh
-Fr. 5.60
 
 1)
 2)
@@ -500,16 +503,22 @@ AS 1999 2748; aufgehoben (AS 2008 4377)
 SR 942.211
 
 301.151
+e)
 f)
+g) *
+h)
+
+anderes Schlachtvieh
+Fr. 5.60
 Hausgeflügel, Hauskaninchen je Tier
 Fr. 0.08
-g) * Gehegewild je Tier
+Gehegewild je Tier
 Fr. 5.60
-h)
 Federwild, Hasen, anderes Wild nach Aufwand pro
 Stunde
 Fr. 130.–
-i) * Trichinenuntersuchung bei Schlachttieren und Wildschweinen
+i) * Trichinenuntersuchung bei Schlachttieren
+und Wildschweinen
 Fr. 15.– zuzüglich Laborkosten
 4
 Die Gebühren für die Schlachttier- und Fleischuntersuchung in Betrieben mit geringer Kapazität durch tierärztliche Fleischkontrolleurinnen und Fleischkontrolleure
@@ -537,7 +546,8 @@ h)
 Federwild, Hasen, anderes Wild nach Aufwand pro
 Stunde
 Fr. 130.–
-i) * Trichinenuntersuchung bei Schlachttieren und Wildschweinen
+i) * Trichinenuntersuchung bei Schlachttieren
+und Wildschweinen
 Fr. 15.– zuzüglich Laborkosten
 5
 Die Gebühren für die Schlachttieruntersuchung im Herkunftsbestand durch tierärztliche Fleischkontrolleurinnen und Fleischkontrolleure betragen: *
@@ -613,7 +623,6 @@ Fr. 50.– bis Fr. 3'000.–
 4
 ... 1)
 § 11b * Vollzug der Hundegesetzgebung
-1
 Die Gebühren für die Behandlung von Gesuchen um Erteilung der Halteberechtigung betragen je nach Aufwand Fr. 100.– bis Fr. 150.–.
 2
 Die Gebühren für die Behandlung von Gesuchen um Erteilung von Bewilligungen
@@ -622,6 +631,8 @@ Fr. 750.–.
 3
 Die Gebühren für die Abklärungen gemäss § 9 Abs. 3 des Hundegesetzes (HuG)
 vom 15. März 2011 2) richten sich nach Aufwand und betragen Fr. 150.– pro Stunde.
+1
+
 § 12 * Projektgenehmigungen Schwimmbäder
 Die Gebühren für Projektgenehmigungen gemäss den Bestimmungen der Verordnung über die öffentlichen Bäder (Bäderverordnung, BäV) vom 21. März 2001 3)
 betragen Fr. 200.– bis Fr. 800.–.
@@ -694,12 +705,12 @@ verzichtet werden.
 
 § 15
 Inkrafttreten
-1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
 1. August 1991 in Kraft.
 2
 Die Verordnung über die Gebühren auf dem Gebiete des Gesundheitswesens vom
 17. März 1975 1) ist aufgehoben.
+1
 
 Aarau, den 10. Juni 1991
 
@@ -1069,6 +1080,12 @@ Beschluss
 06.11.2013
 06.11.2013
 06.11.2013
+25.06.2014
+25.06.2014
+25.06.2014
+25.06.2014
+25.06.2014
+25.06.2014
 
 14
 
@@ -1100,6 +1117,12 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.09.2014
+01.09.2014
+01.09.2014
+01.09.2014
+01.09.2014
+01.09.2014
 
 Element
 § 2 Abs. 1, lit. a)
@@ -1129,6 +1152,12 @@ Element
 §4
 § 4 Abs. 3
 § 4a
+§ 1 Abs. 3
+§ 3 Abs. 1, lit. h)
+§ 3 Abs. 1, lit. o)
+§ 3 Abs. 3
+§ 3a Abs. 1, lit. h)
+§ 3a Abs. 1, lit. i)
 
 Änderung
 geändert
@@ -1158,6 +1187,12 @@ geändert
 Titel geändert
 aufgehoben
 aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
 AGS2009 S. 442
@@ -1187,6 +1222,12 @@ AGS 2012/7-36
 AGS 2013/7-22
 AGS 2013/7-22
 AGS 2013/7-22
+AGS 2014/4-7
+AGS 2014/4-7
+AGS 2014/4-7
+AGS 2014/4-7
+AGS 2014/4-7
+AGS 2014/4-7
 
 301.151
 
@@ -1201,6 +1242,7 @@ Erlasstitel
 § 1 Abs. 1, lit. e), 2.
 § 1 Abs. 2
 § 1 Abs. 3
+§ 1 Abs. 3
 § 1 Abs. 4
 § 1a
 § 2 Abs. 1, lit. a)
@@ -1212,21 +1254,26 @@ Erlasstitel
 § 3 Abs. 1, lit. b)
 § 3 Abs. 1, lit. b), 1.
 § 3 Abs. 1, lit. f)
+§ 3 Abs. 1, lit. h)
 § 3 Abs. 1, lit. i)
 § 3 Abs. 1, lit. k)
 § 3 Abs. 1, lit. l)
 § 3 Abs. 1, lit. m)
 § 3 Abs. 1, lit. n)
 § 3 Abs. 1, lit. o)
+§ 3 Abs. 1, lit. o)
 § 3 Abs. 1, lit. p)
 § 3 Abs. 1, lit. q)
 § 3 Abs. 2
+§ 3 Abs. 3
 § 3 Abs. 3
 § 3 Abs. 4
 § 3a
 § 3a Abs. 1, lit. e)
 § 3a Abs. 1, lit. f)
 § 3a Abs. 1, lit. g)
+§ 3a Abs. 1, lit. h)
+§ 3a Abs. 1, lit. i)
 § 3a Abs. 2
 § 3a Abs. 3
 §4
@@ -1248,12 +1295,6 @@ Erlasstitel
 § 7a Abs. 2
 § 7a Abs. 2
 § 7a Abs. 3
-§8
-§8
-§ 8 Abs. 1
-§ 8 Abs. 2
-§ 8 Abs. 3
-§9
 
 Beschluss
 28.08.2002
@@ -1265,6 +1306,7 @@ Beschluss
 04.07.2007
 04.07.2007
 11.11.2009
+25.06.2014
 11.11.2009
 20.11.1996
 11.11.2009
@@ -1276,21 +1318,26 @@ Beschluss
 24.11.1999
 04.07.2007
 24.11.1999
+25.06.2014
 24.11.1999
 24.11.1999
 24.11.1999
 24.11.1999
 24.11.1999
 28.08.2002
+25.06.2014
 11.11.2009
 11.11.2009
 04.07.2007
 11.11.2009
+25.06.2014
 11.11.2009
 24.11.1999
 11.11.2009
 11.11.2009
 11.11.2009
+25.06.2014
+25.06.2014
 11.11.2009
 11.11.2009
 04.07.2007
@@ -1312,12 +1359,6 @@ Beschluss
 14.11.2007
 21.11.2012
 14.11.2007
-20.11.1996
-04.07.2007
-23.11.2005
-04.07.2007
-04.07.2007
-23.11.2005
 
 Inkrafttreten
 01.01.2003
@@ -1329,6 +1370,7 @@ Inkrafttreten
 01.09.2007
 01.09.2007
 01.01.2010
+01.09.2014
 01.01.2010
 01.01.1997
 01.01.2010
@@ -1340,21 +1382,26 @@ Inkrafttreten
 01.01.2000
 01.09.2007
 01.01.2000
+01.09.2014
 01.01.2000
 01.01.2000
 01.01.2000
 01.01.2000
 01.01.2000
 01.01.2003
+01.09.2014
 01.01.2010
 01.01.2010
 01.09.2007
 01.01.2010
+01.09.2014
 01.01.2010
 01.01.2000
 01.01.2010
 01.01.2010
 01.01.2010
+01.09.2014
+01.09.2014
 01.01.2010
 01.01.2010
 01.09.2007
@@ -1376,12 +1423,6 @@ Inkrafttreten
 01.01.2008
 01.01.2013
 01.01.2008
-01.01.1997
-01.09.2007
-01.01.2006
-01.09.2007
-01.09.2007
-01.01.2006
 
 Änderung
 geändert
@@ -1393,6 +1434,7 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1404,6 +1446,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1411,7 +1454,11 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+aufgehoben
 eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1440,12 +1487,6 @@ eingefügt
 geändert
 geändert
 geändert
-totalrevidiert
-Titel geändert
-geändert
-geändert
-eingefügt
-totalrevidiert
 
 AGS Fundstelle
 AGS 2002 S. 294
@@ -1457,6 +1498,7 @@ AGS 2007 S. 129
 AGS 2007 S. 129
 AGS 2007 S. 129
 AGS2009 S. 442
+AGS 2014/4-7
 AGS2009 S. 442
 AGS 1996 S. 381
 AGS2009 S. 442
@@ -1468,21 +1510,26 @@ AGS 2009 S. 412
 AGS 1999 S. 381
 AGS 2007 S. 129
 AGS 1999 S. 381
+AGS 2014/4-7
 AGS 1999 S. 381
 AGS 1999 S. 381
 AGS 1999 S. 381
 AGS 1999 S. 381
 AGS 1999 S. 381
 AGS 2002 S. 294
+AGS 2014/4-7
 AGS 2009 S. 442
 AGS 2009 S. 442
 AGS 2007 S. 129
 AGS 2009 S. 442
+AGS 2014/4-7
 AGS 2009 S. 442
 AGS 1999 S. 381
 AGS 2009 S. 442
 AGS 2009 S. 442
 AGS 2009 S. 442
+AGS 2014/4-7
+AGS 2014/4-7
 AGS 2009 S. 442
 AGS 2009 S. 442
 AGS 2007 S. 129
@@ -1504,17 +1551,17 @@ AGS 2002 S. 294
 AGS 2007 S. 510
 AGS 2012/7-36
 AGS 2007 S. 510
-AGS 1996 S. 381
-AGS 2007 S. 129
-AGS 2005 S. 747
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2005 S. 723
 
 15
 
 301.151
 Element
+§8
+§8
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3
+§9
 § 9 Abs. 2
 § 10
 § 10 Abs. 1
@@ -1546,6 +1593,12 @@ Element
 16
 
 Beschluss
+20.11.1996
+04.07.2007
+23.11.2005
+04.07.2007
+04.07.2007
+23.11.2005
 04.07.2007
 20.11.1996
 04.07.2007
@@ -1575,6 +1628,12 @@ Beschluss
 11.11.2009
 
 Inkrafttreten
+01.01.1997
+01.09.2007
+01.01.2006
+01.09.2007
+01.09.2007
+01.01.2006
 01.09.2007
 01.01.1997
 01.09.2007
@@ -1604,6 +1663,12 @@ Inkrafttreten
 01.01.2010
 
 Änderung
+totalrevidiert
+Titel geändert
+geändert
+geändert
+eingefügt
+totalrevidiert
 geändert
 totalrevidiert
 geändert
@@ -1633,6 +1698,12 @@ totalrevidiert
 eingefügt
 
 AGS Fundstelle
+AGS 1996 S. 381
+AGS 2007 S. 129
+AGS 2005 S. 747
+AGS 2007 S. 129
+AGS 2007 S. 129
+AGS 2005 S. 723
 AGS 2007 S. 129
 AGS 1996 S. 381
 AGS 2007 S. 129
