@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "VII D/12/3"
-title: "Gebührentarif für den Strassenverkehr und die Schifffahrt"
+title: "Verordnung über die Gebühren im Strassenverkehr und in der Schifffahrt"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/12/3/versions/1220/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/12/3/versions/1585/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7272"
 format: "lexwork"
 ---
 
 VII D/12/3
 
-Gebührentarif für den Strassenverkehr und die Schifffahrt
+Verordnung über die Gebühren im Strassenverkehr und in der Schifffahrt \*
 
-Vom 08.07.2004 (Stand 01.01.2008)
+Vom 08.07.2004 (Stand 01.09.2014)
 
 (Erlassen vom Regierungsrat am 8. Juli 2004)
 
@@ -531,7 +531,7 @@ Vom 08.07.2004 (Stand 01.01.2008)
 
 ###### Art. 24 Inkrafttreten
 
-<sup>1</sup> Dieser Gebührentarif tritt am 1. Juli 2004 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2004 in Kraft. \*
 
 SBE IX/3 150
 
@@ -548,12 +548,15 @@ SBE IX/3 150
 | 18.12.2007 | 01.01.2008 | Art. 15 | totalrevidiert | SBE X/6 432 |
 | 18.12.2007 | 01.01.2008 | Art. 20 | totalrevidiert | SBE X/6 432 |
 | 18.12.2007 | 01.01.2008 | Art. 21 | totalrevidiert | SBE X/6 432 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 27 |
+| 22.04.2014 | 01.09.2014 | Art. 24 Abs. 1 | geändert | SBE 2014 27 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.07.2004 | 01.07.2004 | Erstfassung | SBE IX/3 150 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
 | Art. 6 | 19.12.2006 | 01.01.2007 | Sachüberschrift geänd. | SBE X/3 158 |
 | Art. 6 Abs. 1, 5. | 18.12.2007 | 01.01.2008 | aufgehoben | SBE X/6 432 |
 | Art. 6 Abs. 1, 9. | 19.12.2006 | 01.01.2007 | eingefügt | SBE X/3 158 |
@@ -562,3 +565,4 @@ SBE IX/3 150
 | Art. 15 | 18.12.2007 | 01.01.2008 | totalrevidiert | SBE X/6 432 |
 | Art. 20 | 18.12.2007 | 01.01.2008 | totalrevidiert | SBE X/6 432 |
 | Art. 21 | 18.12.2007 | 01.01.2008 | totalrevidiert | SBE X/6 432 |
+| Art. 24 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
