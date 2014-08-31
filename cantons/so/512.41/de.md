@@ -3,232 +3,94 @@ jurisdiction: "SO"
 number: "512.41"
 title: "Gesetz über die öffentlichen Ruhetage"
 lang: "de"
-version: "2010-10-01"
-source: "https://www.lexfind.ch/tolv/76644/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/237835/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15344"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-512.41
-Gesetz über die öffentlichen Ruhetage
-Vom 24. Mai 1964 (Stand 1. Oktober 2010)
+Gesetz über die öffentlichen Ruhetage (Ruhetagsgesetz, RTG)
+
+Vom 18. Mai 2014 (Stand 1. September 2014)
 
 Der Kantonsrat von Solothurn
-gestützt auf Artikel 31 der Kantonsverfassung
+
+gestützt auf Artikel 92 und 128 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^1]
+
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 29. Oktober 2013 (RRB Nr. 2013/1982)
+
 beschliesst:
 
-1. Ruhetage
-§ 1
-Allgemeine Ruhetage
-1
-Öffentliche Ruhetage sind:
-a)
-die Sonntage;
-b)
-Neujahr, Karfreitag, Auffahrt und Weihnachten sowie der 1. Mai
-und der 1. August, die beiden letzteren je ab 12 Uhr;1)
-c)
-Fronleichnam, Mariä Himmelfahrt und Allerheiligen, mit Ausnahme
-für den Bezirk Bucheggberg.
-§ 2
-Hohe Feiertage
-1
-Als hohe Feiertage gelten: Karfreitag, Ostern, Pfingsten, Eidgenössischer
-Bettag und Weihnachten.
-§ 3
-Eidgenössische Feiertage
-1
-Der Regierungsrat bezeichnet die Feiertage im Sinne der eidgenössischen
-Gesetzgebung und, soweit die Bestimmung in der Kompetenz des Kantons
-liegt, die Transportfeiertage im Sinne von Artikel 8 des Bundesgesetzes
-über den Transport auf Eisenbahnen und Schiffen vom 11. März 19482).
-§ 4
-Lokale Ruhetage
-1
-Die Einwohnergemeinde kann den Ostermontag oder Pfingstmontag
-oder beide als lokale Ruhetage bezeichnen.
+1. Allgemeines
 
-2. Ruhetagspolizei
-§ 5
-An allgemeinen Ruhetagen
-1
-Unter Vorbehalt abweichender eidgenössischer Vorschriften sind an öffentlichen Ruhetagen verboten:
-a)
-jede Tätigkeit, die die Sonn- und Feiertagsruhe stört;
-1)
+###### § 1 Gegenstand und Zweck
 
-2)
+<sup>1</sup> Dieses Gesetz bestimmt die kantonalen Ruhetage und regelt den Schutz der öffentlichen Ruhe an diesen Tagen.
 
-Nach Art. 1 Abs. 1 der Verordnung über den Bundesfeiertag vom 30. Mai 1994
-(SR 116) ist der Bundesfeiertag ein den Sonntagen gleichgestellter arbeitsfreier
-Tag.
-SR 742.40.
+###### § 2 Ruhetage
 
-GS 83, 54
+<sup>1</sup> Als kantonale Ruhetage gelten:
 
-1
+- a) die Sonntage;
+- b) die Feiertage: Neujahr, Auffahrt, 1. Mai ab 12.00 Uhr, Eidgenössischer Bettag, sowie - mit Ausnahme Bezirk Bucheggberg - Fronleichnam, Maria Himmelfahrt, Allerheiligen;
+- c) die hohen Feiertage: Karfreitag, Ostern, Pfingsten, Weihnachten.
 
-512.41
-b)
+<sup>2</sup> Die Einwohnergemeinden können zusätzliche kommunale Ruhetage bezeichnen.
 
-jede Störung des öffentlichen Gottesdienstes, namentlich durch geräuschvolle Veranstaltungen in der Nähe von Kirchen;
-c)
-jede Beschäftigung von Arbeitnehmern sowie die Abhaltung von
-Zahltagen;
-d)
-Übungen und Inspektionen der Feuerwehr;
-e)
-die Abhaltung von Steigerungen jeder Art;
-f)
-die Hausier- und Handelsreisendentätigkeit;
-g)
-Vorführungen und Veranstaltungen, die geschäftlichen Zwecken
-dienen.
-2
-Der Regierungsrat regelt in der Vollzugsverordnung die Ausnahmen.
-§ 6
-An hohen Feiertagen
-1
-An hohen Feiertagen sind zudem verboten:
-a)
-Schiessübungen, militärischer Vorunterricht, Turn- und Sportveranstaltungen jeder Art sowie zugehörige Festlichkeiten;
-b)
-öffentliche Veranstaltungen und Umzüge;
-c)
-Schaustellungen, Variétévorstellungen und Tanzveranstaltungen;
-d)
-Theater-, Kinovorstellungen und Konzerte, ausgenommen die Aufführungen von Werken ernsten Charakters;
-e)
-das Überfliegen von Ortschaften mit Motorflugzeugen zu Sportzwecken.
-§ 7
-An lokalen Feiertagen
-1
-An den bestehenden, bisher üblichen örtlichen Feiertagen (Patroziniumsfesten) und lokalen Ruhetagen bleiben die Schulen und staatlichen Büros
-geschlossen.
-2
-Die Störung des öffentlichen Gottesdienstes, namentlich durch geräuschvolle Veranstaltungen in der Nähe von Kirchen, ist verboten.
-§ 7bis*
-1
-Alle Geschäfte im Sinne von § 1 Absatz 1 Buchstabe a der Verordnung
-über den Ladenschluss vom 25. Februar 19871) dürfen an den Sonntagen,
-die gemäss Artikel 19 Absatz 6 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel vom 13. März 1964 2) vom Regierungsrat bezeichnet werden, offen halten.
+2. Zulässige Tätigkeiten und Veranstaltungen
+
+###### § 3 Grundsatz
+
+<sup>1</sup> An kantonalen und kommunalen Ruhetagen sind Tätigkeiten und Veranstaltungen untersagt, welche am jeweiligen Ruhetag die öffentliche Ruhe stören.
+
+<sup>2</sup> Störungen des öffentlichen Gottesdienstes sind stets unzulässig.
+
+<sup>3</sup> An hohen Feiertagen sind insbesondere untersagt:
+
+- a) Schiessübungen;
+- b) Sportveranstaltungen jeder Art;
+- c) öffentliche Veranstaltungen und Umzüge;
+- d) das Überfliegen von Ortschaften mit Motorflugzeugen zu Sportzwecken.
+
+###### § 4 Generelle Ausnahmen
+
+<sup>1</sup> Tätigkeiten, die gemäss Bundesrecht vom Verbot der Sonntagsarbeit ausgenommen sind[^2] oder für die eine entsprechende Bewilligung nach Bundesrecht vorliegt[^3], sind unter möglichster Wahrnehmung der Ruhe erlaubt.
+
+<sup>2</sup> Gastwirtschaftliche Tätigkeiten und die Öffnung von Geschäften beurteilen sich nach dem Wirtschafts- und Arbeitsgesetz (WAG) vom ...[^4].
+
+###### § 5 Ausnahmen bei Dringlichkeit
+
+<sup>1</sup> Dringliche Tätigkeiten, deren Verrichtung keinen Aufschub dulden, dürfen unter möglichster Wahrung der Ruhe vorgenommen werden.
+
+###### § 6 Ausnahmebewilligungen im Einzelfall
+
+<sup>1</sup> Die zuständige Behörde kann bei Vorliegen besonderer Verhältnisse im Einzelfall Ausnahmen bewilligen.
 
 3. Strafbestimmung
-§ 8
-Strafbestimmung
-1
-Wer die Vorschriften dieses Gesetzes oder der zugehörigen Vollzugsverordnung verletzt, wird mit Geldbusse von 20-1000 Franken bestraft.
 
-1)
-2)
+###### § 7 Strafbestimmung
 
-2
+<sup>1</sup> Wer die Vorschriften dieses Gesetzes oder der zugehörigen Verordnung verletzt, wird mit einer Busse bis 5'000 Franken bestraft.
 
-BGS 513.431.
-SR 822.11.
+4. Vollzug und Rechtspflege
 
-512.41
+###### § 8 Vollzug
 
-4. Schluss- und Übergangsbestimmungen
+<sup>1</sup> Dieses Gesetz wird vom Regierungsrat vollzogen.
 
-§ 9
-Vollzug
-1
-Der Regierungsrat wird mit dem Vollzug dieses Gesetzes beauftragt.
-§ 10
-In Kraft bleibende Bestimmungen
-1
-In Kraft bleiben weiterhin:
-a)
-...1)
-b)
-...2)
-c)
-§ 26 des Gesetzes über Jagd- und Vogelschutz vom 6. Dezember
-1931;
-d)
-§§ 8 ff. der Verordnung über den Ladenschluss vom 21. März 1951;
-e)
-...3)
-§ 11
-Aufhebung widersprechender Erlasse
-1
-Mit dem Inkrafttreten dieses Gesetzes sind die damit in Widerspruch stehenden Bestimmungen aufgehoben. Insbesondere sind aufgehoben :
-a)
-das Gesetz über die Polizei an Sonn- und Feiertagen vom 13. Februar
-18694);
-b)
-der Kantonsratsbeschluss über die Feier der Sonn- und Festtage vom
-10. Februar 18695);
-c)
-§ 88 des Gesetzes über das kantonale Strafrecht und die Einführung
-des Schweizerischen Strafgesetzbuches vom 14. September 1941 bezüglich der Strafandrohung für Übertretungen des Gesetzes über
-die Sonn- und Feiertage;
-d)
-§ 5 des Gesetzes über den Schutz der Arbeiterinnen vom 9. Februar
-18966);
-e)
-der Regierungsratsbeschluss über die staatlich anerkannten Feiertage, Transport- und Fabrik-Feiertage (provisorische Regelung bis zur
-Gesetzesrevision vom 23. März 1939);
-f)
-das Übereinkommen über die Regelung der konfessionellen Feiertage vom 18. Dezember 1942.
-§ 12
-Inkrafttreten
-1
-Dieses Gesetz tritt nach Annahme durch das Volk auf einen durch den Regierungsrat festzusetzenden Zeitpunkt in Kraft.
-Inkrafttreten am 1. Januar 1965.
+<sup>2</sup> Der Regierungsrat erlässt eine Verordnung mit den Ausführungsbestimmungen und bezeichnet darin die zuständigen Amtsstellen.
 
-1)
-2)
-3)
-4)
-5)
-6)
+###### § 9 Verfahren und Rechtsschutz
 
-Hinfällige Übergangsbestimmungen.
-Hinfällige Übergangsbestimmungen.
-Hinfällige Übergangsbestimmungen.
-GS 56, 283.
-GS 56, 281.
-Vollständig aufgehoben durch ArG vom 13. März 1964. Vgl. § 18 V zum ArG vom
-26. Oktober 1965; GS 83, 247.
+<sup>1</sup> Verfahren und Rechtsschutz richten sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen vom 15. November 1970[^5].
 
-3
+<sup>2</sup> Soweit neben einer Bewilligung nach § 6 eine solche nach dem Wirtschafts- und Arbeitsgesetz[^6] erforderlich ist, koordiniert die zuständige Behörde die Verfahren und eröffnet die Bewilligungen in einem Entscheid.
 
-512.41
-Änderungstabelle - Nach Beschluss
-Beschluss
-13.06.2010
+Gegen den Kantonsratsbeschluss KRB Nr. RG 190/2013 vom 29. Januar 2014 wurde das Referendum ergriffen. Angenommen in der Volksabstimmung vom 18. Mai 2014. Inkrafttreten am 1. September 2014. Publiziert im Amtsblatt vom 29. August 2014.
 
-4
-
-Inkrafttreten
-01.10.2010
-
-Element
-§ 7bis
-
-Änderung
-eingefügt
-
-GS Fundstelle
--
-
-512.41
-Änderungstabelle - Nach Artikel
-Element
-§ 7bis
-
-Beschluss
-13.06.2010
-
-Inkrafttreten
-01.10.2010
-
-Änderung
-eingefügt
-
-GS Fundstelle
--
-
-5
+[^1]: BGS 111.1.
+[^2]: Bundesgesetz über die Arbeit in Unternehmen des öffentlichen Verkehrs (Arbeitszeitgesetz, AZG) vom 8. Oktober 1971 (SR 822.21); Verordnung 2 zum Arbeitsgesetz (ARGV 2) vom 10. Mai 2000 (SR 822.112).
+[^3]: Artikel 17 und 19 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964 (SR 822.11).
+[^4]: §§ 5 ff. und 9 ff. des Wirtschafts- und Arbeitsgesetzes (WAG) vom ..., BGS... .
+[^5]: BGS 124.11.
+[^6]: BGS ....
