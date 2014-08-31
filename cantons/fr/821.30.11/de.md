@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.30.11"
 title: "Reglement über die Lebensmittelsicherheit"
 lang: "de"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/31904/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/31906/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6555"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ Reglement
 vom 8. April 2014
 
 über die Lebensmittelsicherheit (LMSR)
+
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und
 Gebrauchsgegenstände
@@ -31,8 +32,11 @@ Forstwirtschaft,
 
 beschliesst:
 Art. 1
+
 Gegenstand (Art. 3 Abs. 2 Bst. e LMSG)
+
 1 Dieses Reglement regelt die Modalitäten für den Vollzug des Gesetzes
+
 über die Lebensmittelsicherheit, insbesondere die entsprechenden
 Verfahren, und legt die Regeln für die Organisation der Kontrolle von
 Lebensmitteln und Gebrauchsgegenständen fest.
@@ -68,7 +72,6 @@ Gebrauchsgegenstände und der Bestimmungen der Bundesgesetzgebung
 über die Landwirtschaft fallen, soweit die landwirtschaftliche Produktion
 (tierische Primärproduktion) der Herstellung von Lebensmitteln dient.
 2 Das gilt insbesondere für:
-
 a) die Kontrolle der Herstellung, der Behandlung, der Lagerung, des
 Transports, der Ein- und Ausfuhr und der Abgabe von Lebensmitteln
 und Gebrauchsgegenständen durch Inspektionen, Probenahmen und
@@ -83,8 +86,11 @@ e) die Stellungnahmen des Amts.
 3 Das Trinkwasser sowie die öffentlichen Schwimm- und Strandbäder
 bleiben vorbehalten und werden in der Spezialgesetzgebung geregelt.
 Art. 4
+
 Direktion (Art. 4 LMSG)
+
 1 Die Direktion der Institutionen und der Land- und Forstwirtschaft (die
+
 Direktion) kann die Zusammenarbeit beim Vollzug des Lebensmittel- und
 des Veterinärrechts fördern.
 2 Sie ist befugt, auf Stellungnahme des Amts die entsprechenden
@@ -120,6 +126,8 @@ Art. 6
 
 Amt (Art. 6 LMSG)
 
+1
+
 Das Amt ist die Verwaltungseinheit, die mit sämtlichen staatlichen
 Tätigkeiten gemäss den Artikeln 2 und 3 dieses Reglements beauftragt ist.
 2 Im Amt sind die in den folgenden Artikeln definierten Funktionen der
@@ -128,8 +136,6 @@ Kantonstierarztes und der Kantonschemikerin oder des Kantonschemikers
 integriert.
 3 Die amtlichen Inspektionstätigkeiten werden wenn nötig nach der Norm
 ISO/CEI 17020 akkreditiert.
-1
-
 Art. 7
 Amtsvorsteherin oder Amtsvorsteher
 1 Die Amtsvorsteherin oder der Amtsvorsteher nimmt die allgemeinen
@@ -143,7 +149,11 @@ entweder von der Kantonstierärztin oder vom Kantonstierarzt oder von der
 Kantonschemikerin oder vom Kantonschemiker ausgeübt werden; Artikel
 10 dieses Reglements bleibt vorbehalten.
 Art. 8
+
 Kantonschemikerin oder Kantonschemiker (Art. 7 LMSG)
+
+1
+
 Die Kantonschemikerin oder der Kantonschemiker ist auf kantonaler
 Ebene verantwortlich für die Ausführung der Aufgaben, die die
 Gesetzgebung von Bund und Kanton ihr oder ihm im Bereich der
@@ -151,8 +161,6 @@ Lebensmittel und Gebrauchsgegenstände und in anderen Bereichen direkt
 zuweist.
 2 Im Bereich der Lebensmittel und Gebrauchsgegenstände hat sie oder er
 insbesondere folgende Aufgaben:
-1
-
 3
 
 Lebensmittelsicherheit – R
@@ -239,8 +247,11 @@ von Ausfuhren, die in Zusammenhang mit ihrem oder seinem Bereich
 stehen;
 h) Leitung der Schlachttier- und Fleischkontrollen.
 Art. 10
+
 Führung und Personalverwaltung (Art. 7 LMSG)
+
 1 Für die Ausführung der Aufgaben, die ihnen nach den Artikeln 8 und 9
+
 dieses Reglements zugeteilt sind, verfügen die Kantonschemikerin oder der
 Kantonschemiker und die Kantonstierärztin oder der Kantonstierarzt über
 das erforderliche Fachpersonal, das über die von der Bundesgesetzgebung
@@ -283,14 +294,16 @@ den Entzug einer Bewilligung sowie die sofortige Unterbrechung oder
 definitive Einstellung der Tätigkeit anordnen.
 c) Sie zeigen Widerhandlungen bei der Strafverfolgungsbehörde an.
 Art. 12
+
 Ausbildung (Art. 7 LMSG)
+
 1 Die Kantonstierärztin oder der Kantonstierarzt und die Kantonschemikerin
+
 oder der Kantonschemiker sorgen dafür, dass ihr Personal über die von den
 Verordnungen des Bundes vorgeschriebene Ausbildung verfügt, und
 erstellen dazu eine Ausbildungs- und Weiterbildungsplanung.
 2 Der Staat übernimmt wenn nötig die Kosten der Ausbildung.
 3 Zu diesem Zweck schliesst die Direktion in Anwendung der Verordnung
-
 über die Weiterbildung des Staatspersonals bei der Anstellung der
 Mitarbeiterin oder des Mitarbeiters eine Vereinbarung ab, in der die
 Ausführungsmodalitäten der erforderlichen Ausbildung und die
@@ -328,8 +341,12 @@ Amt zuständig.
 1
 
 Art. 15
+
 Kontrollprogramme (Art. 4 und 6 LMSG)
-Das Amt arbeitet jeweils für Anfang Jahr ein Kontrollprogramm im
+
+1 Das
+
+Amt arbeitet jeweils für Anfang Jahr ein Kontrollprogramm im
 Rahmen der kantonalen, interkantonalen und nationalen Kampagnen aus.
 2 Bei der Ausarbeitung der Kampagnen berücksichtigt das Amt im Rahmen
 seiner logistischen und finanziellen Möglichkeiten auch die vom Bund
@@ -338,8 +355,6 @@ ausgearbeiteten nationalen Kontrollpläne.
 in der Primärproduktion tätig sind, so müssen sie gemäss Artikel 42 des
 Reglements vom 27. März 2007 über die Landwirtschaft mit den übrigen
 Kontrollen auf Landwirtschaftsbetrieben koordiniert werden.
-1
-
 Art. 16
 Pilze (Art. 9 LMSG)
 1 Die Gemeinden können amtliche Pilzkontrolleurinnen und -kontrolleure
@@ -364,6 +379,8 @@ Lebensmittelsicherheit – R
 
 821.30.11
 
+4
+
 Der Höchstbeitrag des Kantons an die Kosten der Gemeinden in
 Zusammenhang mit der Aus- und Weiterbildung ihrer amtlichen
 Kontrolleurinnen und -kontrolleure beträgt:
@@ -379,8 +396,6 @@ VAPKO
 organisierten
 Eignungstest
 (Weiterbildung).
-4
-
 Art. 17
 
 Wild
@@ -421,12 +436,11 @@ Lebensmittelsicherheit – R
 
 821.30.11
 
+3
+
 Der Inhalt der Ausbildungen im Bereich der Wildkontrolle muss
 vorgängig von der Kantonstierärztin oder vom Kantonstierarzt genehmigt
 werden; sie oder er stellt die Ausbildungsbestätigungen aus.
-
-3
-
 Art. 19
 
 Polizeiliche Massnahmen und polizeilicher Zwang (Art. 10
@@ -443,13 +457,15 @@ Verwaltungseinheiten anfordern, namentlich der Kantonspolizei, des Amts
 für Gewerbepolizei, des Bundesamts für Lebensmittelsicherheit und
 Veterinärwesen und der Eidgenössischen Zollverwaltung.
 Art. 20
-Verfahrenskosten (Art. 3 Abs. 2 Bst. b LMSG)
-1 Die Verfahrenskosten des Amts werden in einer besonderen Verordnung
+
+Kosten
+
+1 Der Tarif der Kosten des Amts wird in einer besonderen Verordnung
+
 geregelt.
 2 Sie beinhalten namentlich die Gebühren, die für die tierische
 Primärproduktion in Anwendung dieses Reglements erhoben werden.
-3 Die detaillierten Verfahrenskosten werden in einem von der Direktion
-genehmigten Tarif geregelt (Art. 4 Abs. 3 Bst. b).
+3…
 Art. 21
 
 Änderung bisherigen Rechts
@@ -459,9 +475,10 @@ Der Beschluss vom 5. Dezember 2000 über die Bekämpfung übertragbarer
 Krankheiten und weitere gesundheitspolizeiliche Massnahmen (SGF
 821.41.11) wird wie folgt geändert:
 …
-
 Art. 22
+
 b) Hygiene in öffentlichen Schwimm- und Strandbädern
+
 Die Verordnung vom 29. Juni 2004 über die Hygiene in öffentlichen
 Schwimm- und Strandbädern (SGF 821.41.24) wird wie folgt geändert:
 …
@@ -470,18 +487,17 @@ Schwimm- und Strandbädern (SGF 821.41.24) wird wie folgt geändert:
 
 Lebensmittelsicherheit – R
 
+Art. 23
+
 821.30.11
 
-Art. 23
 Terminologische Anpassung
+
 Die Vollzugsorgane für die amtlichen Veröffentlichungen nehmen gemäss
 Artikel 24 des Gesetzes vom 16. Oktober 2001 über die Veröffentlichung
 der Erlasse (VEG) die folgende terminologische Anpassung vor:
-–
-
-Gesetz vom 6. Oktober 2011 über das Trinkwasser (SGF 821.32.1)
+– Gesetz vom 6. Oktober 2011 über das Trinkwasser (SGF 821.32.1)
 …
-
 Art. 24
 
 Inkrafttreten
