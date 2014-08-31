@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "212.120.02"
 title: "Arrêté concernant les émoluments perçus en matière de changement de nom"
 lang: "fr"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/64529/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/64532/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12375"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ changement de nom
 
 Etat au
 er
-1 mai 2014
+1 septembre 2014
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les émoluments, du 10 novembre 19201);
@@ -31,8 +31,8 @@ arrête:
 Autorité
 compétente
 
-Article premier Le service de la justice, par l'office cantonal de la population,
-procède à la perception des émoluments en matière de changement de nom.
+Article premier2) Le service de la justice procède à la perception des
+émoluments en matière de changement de nom.
 
 Barème
 
@@ -40,7 +40,7 @@ Art. 2 Le barème suivant est applicable:
 a) émolument pour un changement de nom ou de prénom
 dans le cadre de l'harmonisation des registres ............
 
-Fr. 500.-
+Fr. 150.-
 
 b) émolument pour un changement de nom ou de prénom
 
@@ -61,7 +61,7 @@ Abrogation du droit Art. 3
 en vigueur
 
 La lettre a) de l'article premier de l'arrêté d'exécution de la loi du
-10 novembre 1920 concernant les émoluments, du 7 janvier 19212) est
+10 novembre 1920 concernant les émoluments, du 7 janvier 19213) est
 abrogée.
 
 Entrée en vigueur
@@ -84,6 +84,10 @@ FO 2014 N 15
 1)
 RSN 152.150
 2)
+er
+Teneur selon A du 19 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 septembre
+2014
+3)
 RSN 152.150.10
 
 1
