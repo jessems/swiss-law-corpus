@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05.01"
 title: "Règlement d’application de la loi sur la nationalité genevoise"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/172806/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/172807/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31177"
 format: "pdf"
 ---
@@ -63,38 +63,45 @@ Art. 10 Lettre d’engagement solennel
 Le candidat majeur signe au département la lettre d’engagement solennel.
 
 Section 2 Naturalisation d’étrangers
-Art. 11 Introduction de la requête
+Art. 11(20) Introduction de la requête
 1 Le candidat étranger et, le cas échéant, son conjoint ou son partenaire enregistré et ses enfants mineurs, s’ils sont compris dans la demande, présentent la requête signée en
 naturalisation suisse et genevoise, qui doit obligatoirement être accompagnée des premiers documents suivants :
-a) les documents établissant l’état civil du ou des candidats;
+a) un acte tiré du registre de l'état civil suisse datant de moins de 6 mois;
 b) une photographie;
 c) une attestation de l'administration fiscale, datant de moins de 3 mois, certifiant qu'il a intégralement acquitté ses impôts;
 d) une attestation de l'office des poursuites, datant de moins de 3 mois, certifiant qu'il n'a fait l'objet d'aucune poursuite en force ni acte de défaut de biens dans les 5 ans;
 e) un extrait du casier judiciaire central, datant de moins de 3 mois, ne comportant aucune condamnation révélant un réel mépris de nos lois;
-f) une attestation de connaissance orale de la langue nationale, en principe celle parlée au lieu de domicile, correspondant au niveau B1 (intermédiaire) du Cadre européen
-commun de référence pour les langues, publié par le Conseil de l'Europe, pour toutes les personnes qui ne sont pas de langue maternelle française ou qui n'ont jamais suivi un
-enseignement en langue française; des exceptions peuvent être accordées aux personnes très âgées, analphabètes, gravement atteintes dans leur santé ou encore titulaires d'un
-diplôme de langue reconnu.(16)
-2 La procédure est engagée si :
+f) une attestation de connaissance orale de la langue nationale, correspondant à un niveau équivalent ou supérieur au niveau A2 (intermédiaire) du Cadre européen commun de
+référence pour les langues, publié par le Conseil de l'Europe; la maîtrise du français est exigée pour la naturalisation ordinaire;
+g) une attestation de réussite du test de validation des connaissances d'histoire, de géographie et des institutions suisses et genevoises.
+2 Sont exemptées de l'obligation de présenter une attestation au sens de l’alinéa 1, lettre f, les personnes qui sont de langue maternelle française, les personnes qui ont suivi
+l'enseignement obligatoire dans le canton de Genève ou les personnes qui sont titulaires d'un diplôme de langue reconnu.
+3 Sont exemptées de l'obligation de présenter une attestation au sens de l’alinéa 1, lettre g, les personnes qui ont suivi l'enseignement obligatoire dans le canton de Genève.
+4 Les personnes très âgées, analphabètes ou gravement atteintes dans leur santé sont dispensées de l'obligation de présenter une attestation au sens de l’alinéa 1, lettre f ou g. Elles
+sont toutefois astreintes à participer aux séances d'information à l'intégration proposées par les associations habilitées par le département. Sont libérées de cette obligation les
+personnes qui en raison de leur état de santé sont dans l'incapacité de suivre les séances d'information à l'intégration, ainsi que les personnes pour lesquelles l'autonomie est manifeste.
+5 Les personnes qui n'ont pas réussi le test permettant de recevoir l'attestation prévue à l’alinéa 1, lettre f, ou celle prévue à l’alinéa 1, lettre g, sont autorisées à se représenter aux
+examens au plus tôt 3 mois après la date des résultats.
+6 La procédure est engagée si :
 a) la durée du séjour répond aux normes fédérales et cantonales;
 b) tous les documents requis sont présentés;
-c) le candidat est au bénéfice d'un titre de séjour valable; (18)
+c) le candidat est au bénéfice d'un titre de séjour valable;
 d) le séjour en Suisse du candidat n’a pas subi d’interruption de fait de plus de 6 mois.
-3 Le candidat accomplissant des études doit les effectuer sur le territoire de la Confédération.
-4 Le candidat doit être au bénéfice d'un titre de séjour valable pendant toute la durée de la procédure, sous réserve du cas où la décision de renouvellement a été prise mais que le titre
-de séjour n'a pas encore été produit et délivré.(18)
+7 Le candidat accomplissant des études doit les effectuer sur le territoire de la Confédération.
+8 Le candidat doit être au bénéfice d'un titre de séjour valable pendant toute la durée de la procédure, sous réserve du cas où la décision de renouvellement a été prise mais que le titre
+de séjour n'a pas encore été produit et délivré.
 Art. 12(10) Taxes
 1 Le département perçoit, au moment du dépôt de la requête, une taxe ordinaire destinée à couvrir les frais de procédure de :
 a) 920 F pour l'étranger de plus de 25 ans;
 b) 500 F pour l'étranger de moins de 25 ans.
 2 La taxe ordinaire est doublée pour l'étranger dont le revenu déterminant, au sens de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005, est
 compris entre 40 001 F et 80 000 F.
+
 3 La taxe est triplée lorsque le revenu déterminant est compris entre 80 001 F et 120 000 F.
 4 La taxe est quadruplée au-delà d'un revenu déterminant de 120 001 F.
 Art. 13 Procédure
 1 Le département procède à l’enquête prescrite par la loi. (16)
 2 Si le préavis cantonal est favorable, le département adresse le rapport d’enquête, à titre confidentiel :
-
 a) à l'autorité fédérale;
 b) au Conseil administratif ou au maire de la commune choisie :
 1° si le candidat est âgé de moins de 25 ans, le dossier est traité par le Conseil administratif ou le maire,
@@ -170,13 +177,13 @@ Genevois ayant déjà une nationalité confédérée
 
 Le citoyen genevois qui possède déjà la nationalité d’un autre canton et qui désire être libéré des liens de la nationalité genevoise présente sa requête au Conseil d’Etat accompagnée
 d’actes officiels établissant son état civil, de la preuve de son droit de cité d’un canton confédéré, d’un certificat de domicile pour lui et les membres de sa famille et, le cas échéant,
+
 d’une déclaration de sa femme et de ses enfants mineurs âgés de plus de 16 ans demandant à être compris dans l’acte de libération.
 Art. 28 Genevois ayant en outre une nationalité étrangère acquise ou assurée
 Le citoyen genevois qui a en outre une nationalité étrangère acquise ou assurée et désire être libéré des liens de la nationalité suisse et genevoise présente sa requête au Conseil
 d’Etat, par l’intermédiaire d’un représentant diplomatique ou consulaire de la Confédération suisse, accompagnée d’actes officiels établissant son état civil, de la preuve de sa nationalité
 étrangère acquise ou assurée, d’un certificat de domicile pour lui et sa famille et, le cas échéant, d’une déclaration de sa femme et de ses enfants mineurs âgés de plus de 16 ans
 demandant à être compris dans l’acte de libération.
-
 Art. 29 Examen par le Conseil d’Etat
 Le Conseil d’Etat examine la requête et statue par arrêté.
 Art. 30 Emoluments
@@ -267,10 +274,12 @@ Entrée en vigueur
 03.09.2012
 15.05.2013
 15.05.2014
+23.07.2014
 
 03.09.2012
 18.05.2013
 15.05.2014
+01.09.2014
 
 Modifications :
 1. n.t. : 33/c
@@ -297,3 +306,4 @@ a. : 11/4
 17. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
 18. n. : 11/4; n.t. : 11/2c
 19. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1, 1/2, 3 (note), 3 phr. 1, 22/3, 26/1, 33/b, 33/c)
+20. n.t. : 11
