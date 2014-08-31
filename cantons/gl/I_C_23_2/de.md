@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I C/23/2"
 title: "Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20C/23/2/versions/746/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20C/23/2/versions/1644/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6710"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ I C/23/2
 
 Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz
 
-Vom 04.05.2008 (Stand 01.01.2009)
+Vom 04.05.2008 (Stand 01.09.2014)
 
 Die Landsgemeinde,
 
@@ -93,7 +93,7 @@ beschliesst:
 
 ###### Art. 12 Anmeldewesen
 
-<sup>1</sup> Die Anmeldefrist bei Orts- oder Wohnungswechsel innerhalb des Kantons oder der Ortsgemeinde beträgt 14 Tage.
+<sup>1</sup> … \*
 
 <sup>2</sup> Die Arbeitgeberin oder der Arbeitgeber meldet der Migrationsbehörde unverzüglich, wenn eine ausländische Person, welche zulasten eines Kontingents zugelassen wurde, nicht einreist oder auf die Stelle verzichtet.
 
@@ -109,9 +109,9 @@ beschliesst:
 
 ###### Art. 15 Gebühren
 
-<sup>1</sup> Die Migrationsbehörde bezieht Gebühren gemäss der Gebührenverordnung zum Ausländergesetz, dem kantonalen Gebührentarif zum Ausländergesetz[^3] und nach der Kostenverordnung im Verwaltungsverfahren[^4].
+<sup>1</sup> Die Migrationsbehörde bezieht Gebühren gemäss der Gebührenverordnung zum Ausländergesetz, der kantonalen Verordnung zum EG zum AuG und nach der Kostenverordnung im Verwaltungsverfahren. \*
 
-<sup>2</sup> In Härtefällen kann auf die Erhebung von Gebühren verzichtet werden.
+<sup>2</sup> … \*
 
 <sup>3</sup> Rechtmässig einverlangte Gebühren werden nicht zurückerstattet, auch wenn von einer Bewilligung nicht Gebrauch gemacht wird, die Aufenthaltsdauer abgekürzt oder die Bewilligung widerrufen oder entzogen wird.
 
@@ -125,13 +125,11 @@ beschliesst:
 
 # 4. Schlussbestimmungen
 
-###### Art. 17 Vollzugsvorschriften; Gebührenverordnung
-
-<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Vollzugsvorschriften, insbesondere über die Erhebung von Gebühren für Dienstleistungen der kantonalen Behörden.
+###### Art. 17 \* …
 
 ###### Art. 18 Änderung bisherigen Rechts
 
-<sup>1</sup> Die nachstehenden Gesetze werden wie folgt geändert:[^5]
+<sup>1</sup> Die nachstehenden Gesetze werden wie folgt geändert:[^3]
 
 ###### Art. 19 Inkrafttreten und Aufhebung bestehenden Rechts
 
@@ -148,15 +146,21 @@ SBE X/7 474
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 04.05.2008 | 01.07.2008 | Erlass | Erstfassung | SBE X/7 474 |
+| 04.05.2014 | 01.09.2014 | Art. 12 Abs. 1 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 15 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 15 Abs. 2 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 17 | aufgehoben | SBE 2014 41 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.05.2008 | 01.07.2008 | Erstfassung | SBE X/7 474 |
+| Art. 12 Abs. 1 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
+| Art. 15 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 15 Abs. 2 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
+| Art. 17 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
 
 [^1]: GS VIII E/21
 [^2]: GS III G/1
-[^3]: GS I C/23/3
-[^4]: GS III G/2
-[^5]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+[^3]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
