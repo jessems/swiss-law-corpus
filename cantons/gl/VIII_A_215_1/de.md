@@ -3,17 +3,17 @@ jurisdiction: "GL"
 number: "VIII A/215/1"
 title: "Verordnung über den Spitalfonds Brigitta-Kundert/ Schmid-Lütschg"
 lang: "de"
-version: "2010-06-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/215/1/versions/890/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/215/1/versions/1540/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6980"
 format: "lexwork"
 ---
 
 VIII A/215/1
 
-Reglement über den Spitalfonds Brigitta-Kundert/ Schmid-Lütschg
+Verordnung über den Spitalfonds Brigitta-Kundert/ Schmid-Lütschg \*
 
-Vom 28.04.1998 (Stand 01.06.2010)
+Vom 28.04.1998 (Stand 01.09.2014)
 
 (Erlassen vom Regierungsrat am 28. April 1998)
 
@@ -68,7 +68,7 @@ Vom 28.04.1998 (Stand 01.06.2010)
 
 ###### Art. 6 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt sofort in Kraft.
+<sup>1</sup> Diese Verordnung tritt sofort in Kraft. \*
 
 <sup>2</sup> Das Reglement vom 5. November 1991 über den Brigitta-Kundert-Freibettenfonds und das Reglement vom 5. November 1991 über den Apparatefonds des Kantonsspitals werden damit aufgehoben.
 
@@ -90,12 +90,15 @@ SBE VII/1 17
 | 25.05.2010 | 01.06.2010 | Art. 4 Abs. 1 | geändert | SBE XI/6 436 |
 | 25.05.2010 | 01.06.2010 | Art. 4 Abs. 2 | geändert | SBE XI/6 436 |
 | 25.05.2010 | 01.06.2010 | Art. 5 | totalrevidiert | SBE XI/6 436 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 6 Abs. 1 | geändert | SBE 2014 23 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.04.1998 | 28.04.1998 | Erstfassung | SBE VII/1 17 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
 | Art. 2 Abs. 4 | 25.05.2010 | 01.06.2010 | geändert | SBE XI/6 436 |
 | Art. 2 Abs. 6 | 25.05.2010 | 01.06.2010 | eingefügt | SBE XI/6 436 |
 | Art. 3 | 25.05.2010 | 01.06.2010 | Sachüberschrift geänd. | SBE XI/6 436 |
@@ -107,3 +110,4 @@ SBE VII/1 17
 | Art. 4 Abs. 1 | 25.05.2010 | 01.06.2010 | geändert | SBE XI/6 436 |
 | Art. 4 Abs. 2 | 25.05.2010 | 01.06.2010 | geändert | SBE XI/6 436 |
 | Art. 5 | 25.05.2010 | 01.06.2010 | totalrevidiert | SBE XI/6 436 |
+| Art. 6 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
