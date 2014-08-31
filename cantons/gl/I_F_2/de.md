@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I F/2"
 title: "Datenschutzverordnung"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20F/2/versions/710/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20F/2/versions/1681/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7334"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ I F/2
 
 Datenschutzverordnung
 
-Vom 20.05.2003 (Stand 07.05.2006)
+Vom 20.05.2003 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>1</sup> Die öffentlichen Organe sind für die Einhaltung der Vorschriften über die Datensicherheit selber verantwortlich.
 
-<sup>2</sup> Sie beurteilen die Risiken, ermitteln die Schutzziele und realisieren die Schutzmassnahmen. Die kantonalen öffentlichen Organe sprechen sich dabei in Bezug auf elektronisch geführte Datensammlungen mit der Fachstelle Informatik/EDV ab.
+<sup>2</sup> Sie beurteilen die Risiken, ermitteln die Schutzziele und realisieren die Schutzmassnahmen. Die kantonalen öffentlichen Organe sprechen sich dabei in Bezug auf elektronisch geführte Datensammlungen mit der Abteilung Informatik ab. \*
 
 <sup>3</sup> Wird eine Datensammlung von mehreren öffentlichen Organen gemeinsam angelegt oder genutzt, haben sie vorgängig die Verantwortlichkeiten mittels Vereinbarung zu regeln; vorbehalten bleibt Artikel 6 Absatz 1 des Datenschutzgesetzes. Können sie sich nicht einigen, unterbreiten die kantonalen öffentlichen Organe die Angelegenheit dem Regierungsrat oder der Verwaltungskommission der Gerichte zum Entscheid.
 
@@ -92,9 +92,9 @@ beschliesst:
 
 ###### Art. 10 Instruktion des Personals
 
-<sup>1</sup> Die öffentlichen Organe beziehungsweise die Verwaltungsstellen instruieren ihr Personal über die für sie geltenden Vorschriften betreffend die Datensicherheit und über die möglichen Konsequenzen bei deren Missachtung.
+<sup>1</sup> Die Abteilung Informatik instruiert das Personal über die Regeln betreffend die Datensicherheit und über die möglichen Konsequenzen bei deren Missachtung. \*
 
-<sup>2</sup> Das Personal hat dem Leiter oder der Leiterin der Verwaltungsstelle unterschriftlich zu bestätigen, dass es ein Benützungsreglement ausgehändigt erhalten hat.
+<sup>2</sup> Das Personal hat der Abteilung Informatik unterschriftlich zu bestätigen, dass es von den Benützungsregeln Kenntnis genommen hat. \*
 
 ###### Art. 11 Kontrollaufgaben
 
@@ -102,13 +102,19 @@ beschliesst:
 
 <sup>2</sup> Die kantonale Aufsichtsstelle sowie die Abteilung Informatik können in die Prüfungsberichte von kantonalen öffentlichen Organen Einsicht nehmen und die Durchführung von Überprüfungen anregen oder auf Gesuch hin vornehmen.
 
-<sup>3</sup> Die Fachstelle Informatik/EDV ist verpflichtet, die technischen Veränderungen im Bereich der Datensicherheit zu verfolgen sowie die kantonalen öffentlichen Organe über Neuerungen zu orientieren und Verbesserungen der Schutzmassnahmen vorzuschlagen. Sie kann dem Regierungsrat oder der Verwaltungskommission der Gerichte den Erlass von Richtlinien oder Weisungen beantragen.
+<sup>3</sup> Die Abteilung Informatik ist verpflichtet, die technischen Veränderungen im Bereich der Datensicherheit zu verfolgen sowie die kantonalen öffentlichen Organe über Neuerungen zu orientieren und Verbesserungen der Schutzmassnahmen vorzuschlagen. Sie kann dem Regierungsrat oder der Verwaltungskommission der Gerichte den Erlass von Richtlinien oder Weisungen beantragen. \*
 
 ###### Art. 12 Gemeinden
 
 <sup>1</sup> Ist eine Gemeinde an das Informatiknetz der kantonalen Verwaltung angeschlossen, sind die für die kantonalen öffentlichen Organe geltenden Vorschriften und Richtlinien über die Datensicherheit auch für sie verbindlich.
 
 # 2. Ausführende Bestimmungen zur Bearbeitung von Personendaten
+
+###### Art. 12a \* Register
+
+<sup>1</sup>
+
+Die Aufsichtsstelle holt mindestens ein Mal pro Jahr Angaben über wesentliche Änderungen bei den von den öffentlichen Organen geführten Registern ein und führt das zentrale öffentliche Register nach.
 
 ###### Art. 13 Videoüberwachung
 
@@ -130,7 +136,7 @@ beschliesst:
 
 <sup>1</sup> Die kantonale Aufsichtsstelle (Datenschutzbeauftragte oder Datenschutzbeauftragter) ist administrativ der Staatskanzlei angegliedert; in fachlicher Hinsicht erfüllt sie ihre Aufgaben unabhängig und selbstständig.
 
-<sup>2</sup> Liegt ein Ausstandsgrund vor, so bezeichnet der Regierungsrat auf Antrag der befangenen Aufsichtsstelle im Einzelfall einen Stellvertreter oder eine Stellvertreterin.
+<sup>2</sup> Der Regierungsrat bezeichnet nach Rücksprache mit der Aufsichtsstelle deren Stellvertretung für Ausstandsfälle und längere Abwesenheiten. Vorbehalten bleibt eine anderweitige Stellvertetungs-Regelung für eine kantonsübergreifende Aufsichtsstelle. \*
 
 ###### Art. 16 Gebühren
 
@@ -151,11 +157,23 @@ SBE VIII/8 467
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 20.05.2003 | 01.07.2003 | Erlass | Erstfassung | SBE VIII/8 467 |
+| 03.07.2014 | 01.09.2014 | Art. 2 Abs. 2 | geändert | SBE 2014 54 |
+| 03.07.2014 | 01.09.2014 | Art. 10 Abs. 1 | geändert | SBE 2014 54 |
+| 03.07.2014 | 01.09.2014 | Art. 10 Abs. 2 | geändert | SBE 2014 54 |
+| 03.07.2014 | 01.09.2014 | Art. 11 Abs. 3 | geändert | SBE 2014 54 |
+| 03.07.2014 | 01.09.2014 | Art. 12a | eingefügt | SBE 2014 54 |
+| 03.07.2014 | 01.09.2014 | Art. 15 Abs. 2 | geändert | SBE 2014 54 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.05.2003 | 01.07.2003 | Erstfassung | SBE VIII/8 467 |
+| Art. 2 Abs. 2 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 54 |
+| Art. 10 Abs. 1 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 54 |
+| Art. 10 Abs. 2 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 54 |
+| Art. 11 Abs. 3 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 54 |
+| Art. 12a | 03.07.2014 | 01.09.2014 | eingefügt | SBE 2014 54 |
+| Art. 15 Abs. 2 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 54 |
 
 [^1]: GS I F/1
