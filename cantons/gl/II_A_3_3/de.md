@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2014-04-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/1390/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/1572/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.04.2014)
+Vom 21.03.2006 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -47,7 +47,7 @@ verordnet:
 
 ###### Art. 4 Berechtigung zur Antragstellung
 
-<sup>1</sup> Antragsberechtigt sind die Mitglieder des Regierungsrates sowie, für die Geschäfte der Staatskanzlei, der Ratsschreiber oder die Ratsschreiberin.
+<sup>1</sup> Antragsberechtigt sind die Mitglieder des Regierungsrates, der Ratsschreiber oder die Ratsschreiberin für die Geschäfte der Staatskanzlei und die Finanzkontrolle nach Massgabe des Finanzhaushaltgesetzes. \*
 
 <sup>2</sup> Der Regierungsrat kann weitere Antragsberechtigungen erteilen. Er kann namentlich interdepartementale Arbeitsgruppen beauftragen, Anträge direkt zu Handen des Regierungsrates einzureichen.
 
@@ -57,7 +57,7 @@ verordnet:
 
 <sup>2</sup> Bei Geschäften von grösserer finanzieller Tragweite und bei Wahlgeschäften reichen das Departement Finanzen und Gesundheit bzw. der Personaldienst Mitberichte ein. Die antragstellende Verwaltungseinheit stellt der mitberichterstattenden Verwaltungseinheit den Antrag rechtzeitig vor der Regierungssitzung, an welcher das Geschäft behandelt werden soll, zur Erstellung des Mitberichtes zu. Der Regierungsrat kann das Mitberichtverfahren auf weitere Geschäfte ausdehnen.
 
-<sup>3</sup> Der Regierungsrat entscheidet über die Durchführung von externen Vernehmlassungen und deren Modalitäten.
+<sup>3</sup> Der Regierungsrat entscheidet über die Durchführung von externen Vernehmlassungen und deren Modalitäten. Er kann anordnen, dass die verwaltungsinterne Konsultation und die externe Vernehmlassung miteinander verbunden werden. \*
 
 ###### Art. 6 Vorprüfung von Erlassen; Gesetzgebungstechnik
 
@@ -206,6 +206,10 @@ verordnet:
 
 <sup>2</sup> Die den Departementen und der Staatskanzlei zugehörigen Verwaltungseinheiten sind im Anhang II aufgeführt, welcher integrierender Bestandteil dieser Verordnung ist. Er nennt auch die den Departementen und der Staatskanzlei administrativ zugewiesenen Verwaltungseinheiten, Verwaltungskommissionen und Aufgabenträger ausserhalb der Verwaltung mit juristischer Persönlichkeit des öffentlichen Rechts.
 
+###### Art. 24a \* Anpassung der Anhänge
+
+<sup>1</sup> Werden dem Regierungsrat Rechtsänderungen unterbreitet, welche die Zuordnung von Aufgabenbereichen oder die Detailorganisation der Verwaltung unmittelbar betreffen, muss die Vorlage auch die entsprechenden Anpassungen der Anhänge zu dieser Verordnung beinhalten.
+
 ###### Art. 25 Zuständigkeiten der Verwaltungseinheiten
 
 <sup>1</sup> Die einzelnen Zuständigkeiten der Verwaltungseinheiten zur abschliessenden Erledigung von Geschäften ergeben sich aus der Spezialgesetzgebung.
@@ -317,8 +321,8 @@ verordnet:
 - m. Beglaubigungen und Apostillen,
 - n. \* …
 - o. Nutzung des Rathauses und des Rathausplatzes zu privaten Zwecken,
-- p. Weibeldienst und Postdienst,
-- q. Telefonie, Beschaffung und Verwaltung Büromaterial sowie Vervielfältigungsgeräte,
+- p. \* Weibeldienst, Beschaffung und Verwaltung Büromaterial sowie Vervielfältigungsgeräte, Postdienst,
+- q. \* Telefonie (Budget/Rechnung), Telefonzentrale,
 - r. Protokollarisches, Verbindung mit den diplomatischen und konsularischen Korps.
 
 ###### Art. A1-2 Departement Finanzen und Gesundheit
@@ -335,6 +339,7 @@ verordnet:
 - h. Finanzausgleich,
 - i. Personalwesen,
 - k. Informatik,
+- k1. \* Telefonie (Beschaffung und technischer Support),
 - l. Steuerwesen (ohne Motorfahrzeug- und Wasserfahrzeugsteuer),
 - m. Gesundheitsförderung und Prävention,
 - n. Gesundheitsversorgung einschliesslich Spitalwesen und Spitex,
@@ -425,7 +430,7 @@ verordnet:
 - b. Strassenverkehr und Motorfahrzeugsteuer,
 - c. Binnenschifffahrt und Besteuerung Wasserfahrzeuge,
 - d. Militärverwaltung,
-- e. Bevölkerungs- und Zivilschutz,
+- e. \* Aufsicht Bevölkerungsschutz, Zivilschutz,
 - f. Brandschutz und Feuerwehr,
 - g. Gewerbepolizei (ohne Konsumkredit),
 - h. Messwesen,
@@ -457,7 +462,7 @@ verordnet:
   -  Gesetzessammlung
   -  Weibeldienst
   -  Datenschutz (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
-  -  Gleichstellungskommission und Schlichtungsstelle gemäss Gleichstellungsgesetz (administrativ zugewiesen)
+  -  Gleichstellungskommission und Schlichtungsstelle gemäss Gleichstellungsgesetz (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
   -  Finanzkontrolle (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
 
 ###### Art. A2-2 \* Departement Finanzen und Gesundheit
@@ -473,13 +478,13 @@ verordnet:
   -  Anlauf- und Meldestelle (administrativ zugewiesen)
   -  Abteilung Informatik
 - c. Hauptabteilung Steuern
-  -  Abteilung Einschätzung natürliche Personen
-  -  Abteilung Einschätzung juristische Personen
+  -  Abteilung natürliche Personen
+  -  Abteilung juristische Personen
   -  Abteilung Verrechnungssteuer
   -  Abteilung Spezialsteuern
-  -  Abteilung Sekretariat und Steuerbezug
+  -  Abteilung Zentrale Dienste
   -  Quellensteuer
-  -  Durchführungsstelle Prämienverbilligung
+  -  Prämienverbilligung
 - d. Hauptabteilung Gesundheit
   -  Gesundheitspolizei
   -  Gesundheitsversorgung
@@ -487,7 +492,7 @@ verordnet:
   -  …
   -  Lebensmittelkontrolle
   -  Kantonstierärztlicher Dienst
-- e. Kantonsspital (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+- e. \* …
 
 ###### Art. A2-3 \* Departement Bildung und Kultur
 
@@ -514,7 +519,7 @@ verordnet:
   -  Fach-/Fachhochschulen, Universitäten
   -  Kantonsschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
   -  Berufsmaturitätskommission (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
-  -  Gewerbliche Berufsschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+  -  Gewerblich-industrielle Berufsfachschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
   -  Pflegeschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
   -  Schulisches Zusatzangebot (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 - d. Hauptabteilung Kultur
@@ -588,7 +593,7 @@ verordnet:
   -  Kantonale Alpkommission
   -  Abteilung Grundbuchamt
 - c. Hauptabteilung Soziales
-  -  Kantonales Sozialamt
+  -  Zentrale Dienste
   -  Heimfragen
   -  Asylwesen
   -  Kommission für Behindertenbauten
@@ -602,11 +607,11 @@ verordnet:
   -  strafrechtliche Mandate
   -  zivilrechtliche Mandate
   -  Pflegekinder
-- d. Ausgleichkasse (administrativ zugewiesen)
-  -  Abteilung Invalidenversicherung
-  -  Abteilung Beiträge/FAK
-  -  Abteilung Leistungen
-  -  Abteilung zentrale Dienste
+- d. \* Sozialversicherungen Glarus (gemäss Art. 25 Abs. 3 RVOG administrativ zugewiesen)
+  -  Ausgleichskasse/Familienausgleichskasse
+  -  IV-Stelle
+  -  …
+  -  Zentrale Dienste
 
 ###### Art. A2-6 \* Departement Sicherheit und Justiz
 
@@ -674,27 +679,61 @@ SBE IX/6 318
 | 23.12.2013 | 01.01.2014 | Art. A2-2 Abs. 1, d., 0.4. | aufgehoben | SBE 2014 01 |
 | 11.03.2014 | 01.04.2014 | Art. A2-4 Abs. 1, b., 0.3. | aufgehoben | SBE 2014 08 |
 | 11.03.2014 | 01.04.2014 | Art. A2-4 Abs. 1, c., 2.3. | eingefügt | SBE 2014 08 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 3 | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. 24a | eingefügt | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A1-1 Abs. 1, p. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A1-1 Abs. 1, q. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A1-2 Abs. 1, k1. | eingefügt | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A1-6 Abs. 1, e. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-1 Abs. 1, a., 0.10. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-2 Abs. 1, c., 1. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-2 Abs. 1, c., 2. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-2 Abs. 1, c., 5. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-2 Abs. 1, c., 5.2. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-2 Abs. 1, e. | aufgehoben | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-3 Abs. 1, c., 3. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-5 Abs. 1, c., 0.1. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-5 Abs. 1, d. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-5 Abs. 1, d., 1. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-5 Abs. 1, d., 2. | geändert | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-5 Abs. 1, d., 3. | aufgehoben | SBE 2014 22 |
+| 22.04.2014 | 01.09.2014 | Art. A2-5 Abs. 1, d., 4. | geändert | SBE 2014 22 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.03.2006 | 07.05.2006 | Erstfassung | SBE IX/6 318 |
+| Art. 4 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. 5 Abs. 3 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. 24a | 22.04.2014 | 01.09.2014 | eingefügt | SBE 2014 22 |
 | Art. A1-1 Abs. 1, n. | 25.01.2011 | 01.02.2011 | aufgehoben | SBE XII/1 8 |
+| Art. A1-1 Abs. 1, p. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. A1-1 Abs. 1, q. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. A1-2 Abs. 1, k1. | 22.04.2014 | 01.09.2014 | eingefügt | SBE 2014 22 |
 | Art. A1-2 Abs. 1, u. | 17.09.2013 | 01.01.2014 | geändert | SBE 2013 35 |
 | Art. A1-3 Abs. 1, a. | 25.01.2011 | 01.02.2011 | geändert | SBE XII/1 8 |
 | Art. A1-3 Abs. 1, c. | 25.01.2011 | 01.02.2011 | geändert | SBE XII/1 8 |
 | Art. A1-3 Abs. 1, d. | 25.01.2011 | 01.02.2011 | geändert | SBE XII/1 8 |
 | Art. A1-5 Abs. 1, f. | 17.09.2013 | 01.01.2014 | aufgehoben | SBE 2013 35 |
+| Art. A1-6 Abs. 1, e. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A1-6 Abs. 1, q. | 25.01.2011 | 01.02.2011 | geändert | SBE XII/1 8 |
+| Art. A2-1 Abs. 1, a., 0.10. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A2-2 | 25.01.2011 | 01.02.2011 | totalrevidiert | SBE XII/1 8 |
 | Art. A2-2 | 10.05.2011 | 01.06.2011 | totalrevidiert | SBE XII/2 122 |
 | Art. A2-2 | 10.01.2013 | 01.01.2013 | totalrevidiert | SBE 2013 01 |
 | Art. A2-2 Abs. 1, b., 0.2. | 17.09.2013 | 01.01.2014 | eingefügt | SBE 2013 34 |
+| Art. A2-2 Abs. 1, c., 1. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. A2-2 Abs. 1, c., 2. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. A2-2 Abs. 1, c., 5. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A2-2 Abs. 1, c., 5.2. | 23.12.2013 | 01.01.2014 | eingefügt | SBE 2014 01 |
+| Art. A2-2 Abs. 1, c., 5.2. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A2-2 Abs. 1, d., 0.4. | 23.12.2013 | 01.01.2014 | aufgehoben | SBE 2014 01 |
 | Art. A2-2 Abs. 1, d., 0.6. | 17.09.2013 | 01.01.2014 | geändert | SBE 2013 35 |
+| Art. A2-2 Abs. 1, e. | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 22 |
 | Art. A2-3 | 25.01.2011 | 01.02.2011 | totalrevidiert | SBE XII/1 8 |
+| Art. A2-3 Abs. 1, c., 3. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A2-4 | 24.03.2009 | 24.03.2009 | totalrevidiert | SBE XI/2 132 |
 | Art. A2-4 | 08.03.2011 | 01.06.2011 | totalrevidiert | SBE XII/1 74 |
 | Art. A2-4 | 10.01.2013 | 01.01.2013 | totalrevidiert | SBE 2013 01 |
@@ -702,6 +741,12 @@ SBE IX/6 318
 | Art. A2-4 Abs. 1, c., 2.3. | 11.03.2014 | 01.04.2014 | eingefügt | SBE 2014 08 |
 | Art. A2-5 | 25.01.2011 | 01.02.2011 | totalrevidiert | SBE XII/1 8 |
 | Art. A2-5 | 10.01.2013 | 01.01.2013 | totalrevidiert | SBE 2013 01 |
+| Art. A2-5 Abs. 1, c., 0.1. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. A2-5 Abs. 1, d. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. A2-5 Abs. 1, d., 1. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. A2-5 Abs. 1, d., 2. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. A2-5 Abs. 1, d., 3. | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 22 |
+| Art. A2-5 Abs. 1, d., 4. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A2-6 | 25.01.2011 | 01.02.2011 | totalrevidiert | SBE XII/1 8 |
 | Art. A2-6 | 10.01.2013 | 01.01.2013 | totalrevidiert | SBE 2013 01 |
 | Art. A2-6 Abs. 1, f., 0.3. | 05.11.2013 | 01.01.2014 | geändert | SBE 2013 42 |
