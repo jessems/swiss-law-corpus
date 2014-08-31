@@ -1,21 +1,23 @@
 ---
 jurisdiction: "GL"
 number: "III F/3"
-title: "Gefängnisreglement"
+title: "Verordnung über das Kantonsgefängnis vom 14. Mai 1996"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/37309/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/37311/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7392"
 format: "pdf"
 ---
 
 III F/3
-Gefängnisreglement
-Vom 14. Mai 1996 (Stand 1. Januar 2011)
+Verordnung über das Kantonsgefängnis vom 14. Mai
+1996 *
+(Gefängnisverordnung)
+Vom 14. Mai 1996 (Stand 1. September 2014)
 
 Der Regierungsrat,
-gestützt auf die Artikel 18 und 26 ff. des Einführungsgesetzes zum Schweizerischen Strafgesetzbuch vom 2. Mai 1965 (EG StGB)1) *
-erlässt nachstehendes Reglement:
+gestützt auf die Artikel 18 und 26 ff. des Einführungsgesetzes zum Schweizerischen Strafgesetzbuch vom 2. Mai 1965 (EG StGB)1), *
+verordnet:
 
 1. Organisation
 1.1. Allgemeines
@@ -33,20 +35,17 @@ Aufnahme
 
 1
 
-In die Gefangenenzellen des Kantonsgefängnisses werden aufgenommen:
+In das Kantonsgefängnis werden insbesondere aufgenommen: *
 a.
 Untersuchungs- und Sicherheitsgefangene;
-b.
-Auslieferungs-, Vorbereitungs- und Ausschaffungshäftlinge;
-c.
-Gefangene, die eine Strafe im Sinne von Artikel 29 Absatz 2 EG StGB
-zu erstehen haben;
+b. * Auslieferungs-, Vorbereitungs-, Ausschaffungs- und Durchsetzungshäftlinge;
+c. * Gefangene, die eine Freiheitsstrafe von längstens sechs Monaten zu
+erstehen haben;
 d.
 mit Freiheitsentzügen bestrafte Jugendliche;
 e.
 in polizeilichen Gewahrsam genommene Personen;
-f.
-administrativ festgenommene Personen bis zur Überführung in die zuständige Vollzugseinrichtung;
+f. * Personen im vorzeitigen Strafvollzug;
 g.
 zu Freiheitsstrafe verurteilte oder strafrechtlich in eine Massnahmeanstalt eingewiesene Personen bis zu ihrer Überführung in die zuständige Vollzugseinrichtung.
 Art. 2a *
@@ -55,19 +54,13 @@ Vollzug
 
 1
 
-Der Vollzug der Freiheitsstrafen erfolgt nach den Bestimmungen dieses
-Reglements, der Hausordnung und von Weisungen.
+Der Vollzug der Freiheitsstrafen erfolgt insbesondere nach den Regeln dieser und weiterer Verordnungen des Regierungsrates, der Hausordnung und
+von Weisungen der zuständigen Behörden. *
 2
 Vorbehalten bleiben:
 a.
 die Artikel 74–92 StGB;
-b.
-besondere Bestimmungen der Bundesgesetzgebung über Ausländer
-und Asylsuchende;
-c.
-Anordnungen der Verfahrensleitung bei der Untersuchungs- und Sicherheitshaft;
-d.
-Anordnungen der Strafvollzugsbehörden.
+
 1)
 
 GS III E/1
@@ -77,17 +70,26 @@ SBE VI/3 256
 1
 
 III F/3
+b.
+c. *
+d.
+
+besondere Bestimmungen der Bundesgesetzgebung über Ausländer
+und Asylsuchende;
+Anordnungen der Verfahrensleitung bei der Administrativ-, Untersuchungs- und Sicherheitshaft;
+Anordnungen der Strafvollzugsbehörden.
+
 Art. 3
 
 Empfang, Einweisung durch die Polizei
 
 1
 
-Die direkt durch das Verhöramt eingewiesenen und die sich zum Strafvollzug meldenden Personen werden vom Gefangenenwart in Empfang genommen und eingeschlossen.
+Die direkt durch die Staats- und Jugendanwaltschaft eingewiesenen und
+die sich zum Strafvollzug meldenden Personen werden von den Gefangenenbetreuern in Empfang genommen und eingeschlossen. *
 2
 Erfolgt die Einweisung durch die Polizei, so hat diese die Einschliessung
-vorsorglich vorzunehmen und den Verhaftsrapport dem Gefangenenwart
-bzw. gegebenenfalls der Staats- und Jugendanwaltschaft zu übergeben.
+vorsorglich vorzunehmen und den Verhaftsrapport den Gefangenenbetreuern bzw. gegebenenfalls der Staats- und Jugendanwaltschaft zu übergeben.
 Aus dem Verhaftsrapport muss ersichtlich sein, wer die Verhaftung vorgenommen hat. *
 3
 Zu Nachtzeiten erfolgen Einweisungen durch die Polizei nur in dringenden
@@ -106,45 +108,47 @@ Durchsuchung, Leibesvisitation
 
 1
 
-Die Durchführung von Leibesvisitationen bei neu Eingewiesenen und Gefangenen, die im Verdacht stehen, auf sich oder in ihrem Körper unerlaubte
-Gegenstände zu verbergen, richtet sich nach Artikel 85 StGB. Die abgenommenen Gegenstände sind aufzulisten und die Fachstelle Justizvollzug bzw.
-nötigenfalls die Staats- und Jugendanwaltschaft zu informieren. *
+Die Durchführung von Leibesvisitationen bei neu Eingewiesenen oder Gefangenen, die im Verdacht stehen, auf sich oder in ihrem Körper unerlaubte
+Gegenstände zu verbergen, richtet sich nach Artikel 85 StGB. Die Leibesvisitation ist wenn möglich in zwei Phasen abzuwickeln. Die abgenommenen
+Gegenstände sind aufzulisten, und in Fällen von erheblicher Bedeutung ist
+die Fachstelle Justizvollzug bzw. nötigenfalls die Staats- und Jugendanwaltschaft zu informieren. *
 2
 Bei männlichen Gefangenen erfolgt die Durchsuchung und Leibesvisitation
-durch den Gefangenenwart.
+durch einen männlichen Gefangenenbetreuer. *
 3
 Die Durchsuchung und Leibesvisitation von weiblichen Gefangenen erfolgt
 durch eine Frau oder durch einen Arzt, welcher auch für eine allfällige erweiterte Leibesvisitation bei männlichen Gefangenen beizuziehen ist.
 Art. 6
+1
 
 Effektenverzeichnis
 
-1
-
-Der Gefangenenwart hat über die abgenommenen Gegenstände ein Effektenverzeichnis zu erstellen; dieses ist vom Gefangenen unterschreiben zu
-lassen.
-Art. 7 *
-1
-
-Durchsuchung bei Einweisung durch die Polizei
-
-Bei Einweisung durch die Polizei ist die Durchsuchung und Leibesvisitation
-durch diese vorzunehmen und braucht nicht wiederholt zu werden. Das Effektenverzeichnis ist in diesem Fall durch die Polizei zu erstellen, unterschreiben zu lassen und an die Staats- und Jugendanwaltschaft bzw. den
-Gefangenenwart weiterzuleiten.
+Die Gefangenenbetreuer haben über die abgenommenen Gegenstände ein
+Effektenverzeichnis zu erstellen; dieses ist vom Gefangenen unterschreiben
+zu lassen. *
 
 2
 
 III F/3
+Art. 7 *
+
+Durchsuchung bei Einweisung durch die Polizei
+
+1
+
+Bei Einweisung durch die Polizei ist die Durchsuchung und Leibesvisitation
+durch diese vorzunehmen und braucht nicht wiederholt zu werden. Das Effektenverzeichnis ist in diesem Fall durch die Polizei zu erstellen, unterschreiben zu lassen und an die Staats- und Jugendanwaltschaft bzw. die
+Gefangenenbetreuer weiterzuleiten. *
 Art. 8 *
 
 Zellenzuteilung
 
 1
 
-Die Gefangenenwarte bestimmen, in welcher Zelle die Gefangenen untergebracht werden. Sie melden der Fachstelle Justizvollzug regelmässig die
-Belegung der Zellen.
+Die Gefangenenbetreuer bestimmen, in welcher Zelle die Gefangenen untergebracht werden. Sie melden der Fachstelle Justizvollzug regelmässig
+die Belegung der Zellen. *
 2
-Weibliche Gefangene sind in der speziell dafür vorgesehenen Zelle unterzubringen.
+Weibliche Gefangene sind wenn möglich in der speziell dafür vorgesehenen Zelle unterzubringen. *
 3
 Jugendliche sind in der speziell dafür vorgesehenen Zelle unterzubringen.
 Art. 9 *
@@ -153,7 +157,9 @@ Sicherheitsmassnahmen
 
 1
 
-Für Eingewiesene, bei denen in erhöhtem Masse Fluchtgefahr oder die Gefahr der Gewaltanwendung gegen sich selbst, gegen Dritte oder gegen Sachen besteht, können die Gefangenenwarte im Einvernehmen mit der einweisenden Instanz besondere Sicherheitsmassnahmen anordnen.
+Gegenüber Eingewiesenen, bei denen erhöhte Fluchtgefahr oder Gefahr
+der Gewaltanwendung gegen sich selbst oder gegen Dritte besteht, kann
+die Fachstelle Justizvollzug (bei Dringlichkeit vorsorglich die Gefangenenbetreuer) in Absprache mit der einweisenden Stelle zur Gewährleistung der Sicherheit angemessene zusätzliche Massnahmen anordnen, solange die erhöhte Gefahr besteht. *
 2
 Als Sicherheitsmassnahmen kommen insbesondere in Betracht:
 a.
@@ -169,9 +175,10 @@ Einzelhaft
 
 1
 
-Die Gefangenenwarte ordnen im Einvernehmen mit der Fachstelle Justizvollzug die Einzelhaft gemäss Artikel 78 StGB an.
+Die Fachstelle Justizvollzug ordnet nötigenfalls Einzelhaft gemäss Artikel
+78 StGB an. *
 2
-Im Übrigen soll die Freiheitsbeschränkung im Gemeinschaftsarrest durchgeführt werden, soweit dies aus betrieblichen Gründen möglich ist.
+Im Übrigen wird die Freiheitsstrafe im Gemeinschaftshaft durchgeführt, soweit dies aus betrieblichen Gründen möglich ist. *
 Art. 11 *
 
 Zuständigkeit der Staats- und Jugendanwaltschaft
@@ -184,31 +191,27 @@ Zweck der Inhaftierung nicht gefährdet wird.
 Die Zuständigkeit der Staats- und Jugendanwaltschaft ist insbesondere
 auch bei Krankheit (Art. 31 und 32) oder Tod (Art. 33) und in Bezug auf die
 Gewährung von Besuchen (Art. 35) zu beachten.
-
-1.2. Pflichten des Gefangenenwartes
-Art. 12 *
-
-Gefangenenwarte
-
-1
-
-Die Gefangenenwarte sind der Fachstelle Justizvollzug unterstellt.
-Die Gefangenenwarte bringen den von ihnen erstellten Einsatzplan der
-Fachstelle Justizvollzug im Voraus zur Kenntnis.
-2
-
 3
 
 III F/3
+1.2. Pflichten der Gefangenenbetreuer *
+Art. 12 *
+
+Gefangenenbetreuer *
+
+1
+
+Die Gefangenenbetreuer sind der Fachstelle Justizvollzug unterstellt. *
+2
+Die Gefangenenbetreuer unterbreiten der Fachstelle Justizvollzug rechtzeitig im Voraus den Vorschlag des Einsatzplanes für den Folgemonat zur Genehmigung. *
 Art. 13
 
 Orientierung der Gefangenen, Kontrollpflicht
 
 1
 
-Der Gefangenenwart übergibt den Gefangenen gleich nach der Einweisung
-ein Exemplar der Hausordnung, orientiert sie darüber und erteilt ihnen die
-nötigen Weisungen. Er führt eine Kontrolle über alle eingewiesenen Gefangenen. Diese soll enthalten:
+Die Gefangenenbetreuer übergeben den Gefangenen gleich nach der Einweisung ein Exemplar der Hausordnung, orientieren sie darüber und erteilen
+ihnen die nötigen Anweisungen. Sie führen eine Kontrolle über alle eingewiesenen Gefangenen. Diese soll enthalten: *
 a.
 Geschlechts- und Vornamen, Geburtsdatum, Beruf, Heimatort und
 Wohnort des Gefangenen;
@@ -224,15 +227,14 @@ Meldung der Entlassung
 
 1
 
-Die Gefangenenwarte erheben die vorgeschriebenen statistischen Daten
-und melden sie den zuständigen Stellen.
+Die Gefangenenbetreuer erheben die vorgeschriebenen statistischen Daten und melden sie den zuständigen Stellen. *
 Art. 15 *
 
 Allgemeine Aufgaben der Gefangenenwarte
 
 1
 
-Den Gefangenenwarten obliegen alle ihnen durch dieses Reglement übertragenen Aufgaben. Sie haben für die Durchführung der Bestimmungen dieses Reglements zu sorgen, soweit sie in ihrer Kompetenz stehen.
+Den Gefangenbetreuern obliegen alle ihnen durch diese Verordnung übertragenen Aufgaben. Sie haben für die Durchführung der Bestimmungen dieser Verodnung zu sorgen, soweit sie in ihrer Kompetenz stehen. *
 2
 Insbesondere sind die Gefangenenwarte verantwortlich:
 a.
@@ -248,59 +250,49 @@ für die Sicherstellung der ärztlichen, sozialen und seelsorgerischen
 Betreuung der Eingewiesenen;
 f.
 für die Aufrechterhaltung von Sicherheit, Ruhe und Ordnung;
-g.
-für die administrative und betriebliche Führung des Kantonsgefängnisses.
+g. * für eine angemessene und zweckmässige Beschäftigung der Insassen.
 3
 Für den Umgang mit gemein- oder fluchtgefährlichen Gefangenen können
-die Gefangenenwarte die Polizei beiziehen.
-Art. 15a * Vollzugsplan
-1
-
-Die Gefangenenwarte erarbeiten zusammen mit der eingewiesenen Person
-nach Massgabe der Vollzugsplanung der Einweisungsbehörden sowie der
-anwendbaren Vorschriften (Art. 75 Abs. 3 StGB) und Richtlinien den Vollzugsplan.
-2
-Dafür können bei Bedarf der Bewährungsdienst oder weitere Fachstellen
-beigezogen werden.
+die Gefangenenbetreuer die Polizei beiziehen. *
+Art. 15a * ……
 
 4
 
 III F/3
 Art. 16 *
 
-Zellenbesichtigung
+Zellenkontrolle *
 
 1
 
-Der Gefangenenwart hat in der Regel täglich die Zellen zu besichtigen und
-bei besonderen Vorkommnissen der Fachstelle Justizvollzug (in Bezug auf
-Untersuchungsgefangene der Staats- und Jugendanwaltschaft) Meldung zu
-erstatten.
+Die Gefangenenbetreuer besichtigen und kontrollieren in unregelmässigen
+Abständen, mindestens aber einmal pro Woche, die Zellen der Insassen und
+erstatten der Fachstelle Justizvollzug bzw. der Staats- und Jugendanwaltschaft bei besonderen Vorkommnissen Meldung. *
 Art. 17
 
 Meldepflicht
 
 1
 
-Wünscht ein Gefangener vor die Fachstelle zu treten, so hat der Gefangenenwart dies unverzüglich der Fachstelle oder deren Stellvertretung zu melden.
+Wünscht ein Gefangener vor die Fachstelle zu treten, so haben die Gefangenenbetreuer dies unverzüglich der Fachstelle oder deren Stellvertretung
+zu melden. *
 2
 Wünscht ein Untersuchungsgefangener mit der Staats- und Jugendanwaltschaft in Kontakt zu treten, so ist diese unverzüglich zu benachrichtigen. *
 Art. 17a * Gefängnishaushalt
 1
 
-Die Gefangenenwarte führen die monatliche Gefangenschaftsrechnung
-und rechnen mit der Staatskasse ab, namentlich auch bezüglich des Kostgeldes und des Arbeitsentgelts.
+Die Gefangenenbetreuer führen die monatliche Gefangenschaftsrechnung
+und rechnen mit der Staatskasse ab, namentlich auch bezüglich des Kostgeldes und des Arbeitsentgelts. *
 2
 Das Departement setzt nach Massgabe des übergeordneten Rechts und
 unter Vorbehalt von Vorgaben des Konkordates die Kostgeldansätze fest.
 Art. 18 *
 
-Unterhaltung mit Gefangenen
+Persönlicher Umgang mit den Gefangenen *
 
 1
 
-Die Gefangenenwarte beschränken Gespräche mit den Gefangenen auf
-das Nötige.
+Die Gefangenenbetreuer beachten im persönlichen Umgang mit den Gefangenen die bewährten Grundsätze von Nähe und Distanz. *
 2
 Bei Kollusionsgefahr kann die Staats- und Jugendanwaltschaft anordnen,
 dass einzelne Gefangene nicht untereinander Kontakt haben. *
@@ -314,7 +306,7 @@ Zuständigkeiten, Aufsicht
 
 Der Fachstelle Justizvollzug obliegt die Aufsicht über das Gefangenenwesen und das Überwachen der Einhaltung der einschlägigen Vorschriften.
 2
-Das Departement für Sicherheit und Justiz bestimmt eine Stellvertretung.
+…… *
 3
 …… *
 Art. 20 *
@@ -328,15 +320,17 @@ Inspektion, Kontrollen
 1
 
 Die Fachstelle Justizvollzug nimmt regelmässig Zelleninspektionen vor und
-befragt die Gefangenen in Abwesenheit des Gefangenenwarts über die Wartung und Verpflegung. Bei Missständen schafft sie umgehend Abhilfe und
-informiert nötigenfalls die vorgesetzte Stelle. *
+befragt die Gefangenen in Abwesenheit der Gefangenenbetreuer über die
+Wartung und Verpflegung. Bei Missständen schafft sie umgehend Abhilfe
+und informiert nötigenfalls die vorgesetzte Stelle. *
 5
 
 III F/3
 2
 
-Der Gefangenenwart nimmt Urinkontrollen ab bzw. lässt solche vornehmen, wenn der Gefangene aus dem Urlaub zurückkehrt oder der Verdacht
-auf Konsum illegaler oder im Strafvollzug verbotener Substanzen (insbesondere von Alkohol) besteht. *
+Die Gefangenenbetreuer veranlassen Urinkontrollen, insbesondere nach
+der Rückkehr von Gefangenen aus Urlauben sowie bei Verdacht auf Konsum
+illegaler oder im Strafvollzug verbotener Substanzen. *
 3
 Zur Durchführung weiterer Kontrollen leistet die Kantonspolizei auf Gesuch
 hin Fach- und Amtshilfe.
@@ -355,7 +349,7 @@ Allgemeine Verhaltenspflichten
 1
 
 Die Eingewiesenen haben sich ruhig und anständig zu verhalten und die
-Anweisungen der Gefangenenwarte zu befolgen.
+Anweisungen der Gefangenenbetreuer zu befolgen. *
 2
 Sie halten ihre Zellen sauber und in Ordnung und behandeln die Einrichtungen des Gefängnisses mit Sorgfalt.
 Art. 24
@@ -365,7 +359,7 @@ Verbot des Verkehrs mit Personen ausserhalb des Gefängnisses
 1
 
 Die Gefangenen dürfen sich nicht mit Personen ausserhalb des Gefängnisses unterhalten und von diesen weder etwas empfangen noch ihnen etwas
-übergeben. Vorbehalten bleiben die Vorschriften unter 2.3. dieses Reglementes.
+übergeben. Vorbehalten bleiben die Bestimmungen unter dem Titel 2.3 dieser Verordnung. *
 Art. 25 *
 1
 
@@ -387,14 +381,15 @@ Arbeit der Gefangenen, Arbeitsentgelt
 
 1
 
-Strafgefangene sind zur Arbeit verpflichtet. Die Arbeit hat soweit als möglich ihren Fähigkeiten, ihrer Ausbildung und ihren Neigungen sowie dem Arbeitsangebot zu entsprechen.
+Die Gefangenen sind verpflichtet, die ihnen zugewiesenen Arbeiten zu verrichten. Die Arbeit und Beschäftigung hat soweit als möglich ihren Fähigkeiten, ihrer Ausbildung und ihren Neigungen sowie dem Arbeitsangebot zu
+entsprechen. *
 2
 Strafgefangene können im Falle der Bewährung mit ihrer Zustimmung ausserhalb des Gefängnisses beschäftigt werden.
 3
 Die Strafgefangenen können mit dem Einverständnis der Fachstelle Justizvollzug eigene Arbeiten verrichten, soweit es die Verhältnisse im Gefängnis
 zulassen.
 4
-Der Gefangenenwart setzt das Arbeitsentgelt nach Massgabe von Artikel 12–17 Vollzugsverordnung zum Strafprozess, zum Straf- und Massnahmenvollzug und zur Opferhilfe (VSSMO) 1) und der anwendbaren Konkordatsrichtlinien fest. Die Entschädigung geht zulasten der Staatskasse. *
+Die Gefangenenbetreuer setzen das Arbeitsentgelt nach Massgabe von Artikel 12 der Verordnung zum Straf- und Massnahmenvollzug und zur Opferhilfe (VSMO)1) und der anwendbaren Konkordatsrichtlinien fest. Die Entschädigung geht zulasten der Staatskasse. *
 Art. 27 *
 
 Spaziergänge
@@ -402,13 +397,11 @@ Spaziergänge
 1
 
 Gefangenen, die nicht im Freien arbeiten, ist der Spaziergang von einer
-Stunde pro Tag spätestens nach einer Woche unter Aufsicht zu gestatten. *
+Stunde pro Tag unter Aufsicht zu gestatten. *
 2
-Wenn die Umstände es zwingend erfordern, kann diese Zeit höchstens
-während der ersten 30 Hafttage auf eine halbe Stunde reduziert werden.
+…… *
 3
-Vorbehalten bleibt eine Beschränkung aus disziplinarischen Gründen oder
-bei gefährlichen Gefangenen. *
+Vorbehalten bleibt eine Beschränkung aus disziplinarischen sowie zwingenden betrieblichen Gründen oder bei gefährlichen Gefangenen. *
 Art. 28
 
 Verpflegung
@@ -426,12 +419,11 @@ Kleider, Wäsche
 
 1
 
-Für Kleidung und Wäsche haben die Gefangenen bzw. deren Angehörige,
-Kindes- und Erwachsenenschutzbehörde usw. selber aufzukommen. Kann
-auf diese Weise das Notwendige nicht beschafft werden, so wird es vom
-Kanton zur Verfügung gestellt und kann bei der Entlassung wieder abgenommen werden.
+Für Kleidung und Wäsche haben grundsätzlich die Gefangenen selber bzw.
+deren Angehörige oder die Sozial- bzw. Erwachsenenschutzbehörde zu sorgen bzw. aufzukommen. Notwendige fehlende Bekleidung wird vom Gefängnis zur Verfügung gestellt und den Gefangenen bei der Entlassung wieder abgenommen. *
 2
-Die Kleidung soll nach Bedarf, die Leibwäsche mindestens wöchentlich gewechselt werden.
+Die Kleidung und Leibwäsche soll nach Bedarf gewechselt und gewaschen
+werden. *
 
 1)
 
@@ -449,20 +441,20 @@ Körperpflege
 Die Eingewiesenen sind zur Körperpflege verpflichtet. Es werden ihnen dafür folgende Möglichkeiten gewährt: *
 a.
 tägliches Waschen und Rasieren;
-b.
-wöchentlich eine Bade- oder Duschgelegenheit;
+b. * mindestens zwei Duschgelegenheiten pro Woche;
 c.
 bei Bedarf Gelegenheit zum Haareschneiden.
 2
 Zur erkennungsdienstlichen Behandlung durch die Polizei haben die Gefangenen gewaschen, gekämmt und rasiert zu erscheinen. Die Polizei hat
-dem Gefangenenwart darüber genügend frühzeitig Mitteilung zu machen.
+die Gefangenenbetreuer darüber genügend frühzeitig zu informieren. *
 Art. 31 *
 
 Krankheit
 
 1
 
-Meldet sich ein Gefangener krank oder besteht Verdacht auf eine Erkrankung, so hat der Gefangenenwart direkt den Gefängnisarzt und die Fachstelle Justizvollzug zu benachrichtigen.
+Meldet sich ein Gefangener krank oder besteht Verdacht auf eine Erkrankung, so haben die Gefangenenbetreuer umgehend den Gefängnisarzt und
+die Fachstelle Justizvollzug zu benachrichtigen. *
 Art. 32
 
 Ärztliche Behandlung
@@ -475,25 +467,27 @@ Notwendigkeit in einem Spital mit Sicherheitsabteilung oder in einer psychiatris
 2
 Zahnärztliche Behandlungen erfolgen nur, soweit sie unaufschiebbar sind.
 3
-Behandlungskosten werden vom Gefangenen bzw. von der für ihn zahlungspflichtigen Stelle bezogen.
+Die Kosten ärztlicher Behandlung gehen grundsätzlich zulasten der gefangenen Person bzw. von deren Krankenkasse; subsidiär haften dafür bei Fürsorgeabhängigkeit die Sozialhilfe und schliesslich die Fachstelle Justizvollzug. *
 Art. 32a * Abgabe von Arzneimitteln
 1
 
-Arzneimittel dürfen vom Gefangenenwart grundsätzlich nur auf Anordnungen des Gefängnisarztes abgegeben werden.
+Arzneimittel dürfen von den Gefangenenbetreuern grundsätzlich nur auf
+Anordnungen des Gefängnisarztes abgegeben werden. *
 Art. 33 *
 
 Tod eines Gefangenen
 
 1
 
-Stirbt ein Gefangener, so hält der Gefängnisarzt die Totenschau und stellt
-den Totenschein aus. Der Gefangenenwart verständigt umgehend die Fachstelle Justizvollzug sowie das Verhöramt und macht Mitteilung an das Zivil standsamt.
+Stirbt ein Gefangener, so verständigen die Gefangenenbetreuer sofort die
+Kantonspolizei und die Fachstelle Justizvollzug. Der Gefängnisarzt nimmt
+die Totenschau vor und stellt den Totenschein aus. Die Fachstelle Justizvollzug macht die Mitteilung an das Zivilstandsamt. *
 Art. 34
 1
 
 Gefängnisarzt
 
-Als Gefängnisarzt amtiert der Bezirksarzt für das Glarner Mittelland.
+Als Gefängnisarzt amtet der Bezirksarzt für das Glarner Mittelland, bei Verhinderung ein anderer Bezirksarzt. *
 
 8
 
@@ -508,15 +502,17 @@ Besuche
 Die eingewiesenen Personen dürfen im Rahmen der Hausordnung Besuch
 empfangen.
 2
-Die Besuche bedürfen einer Bewilligung des Gefangenenwarts bzw. des
+Die Besuche bedürfen einer Bewilligung der Gefangenenbetreuer bzw. des
 verfahrensleitenden Organs der Staats- und Jugendanwaltschaft. *
 3
 Die entsprechenden Gesuche sind frühzeitig zu stellen. Sie werden bewilligt, wenn der Besuch weder die Anstaltsordnung noch den Untersuchungszweck gefährdet.
 4
-Besuche von maximal zwei Personen sind in der Regel nur während der
-Besuchszeiten des Gefängnisses erlaubt. *
+Besuche sind nur während der Besuchszeiten des Gefängnisses erlaubt. *
 5
-Die Besuche dauern längstens eine Stunde. Sie finden in dafür vorgesehenen Besuchszimmern statt.
+Die Besuche pro Insasse sind grundsätzlich auf eine Stunde beschränkt; in
+besonderen Fällen kann eine längere Besuchszeit oder ein Besuch ausserhalb der ordentlichen Besuchszeiten bewilligt werden, soweit es der Gefängnisbetrieb zulässt. *
+6
+Die Besuche finden in dafür vorgesehenen Besuchszimmern statt. *
 Art. 35a * Durchführung des Besuchsrechts
 1
 
@@ -533,18 +529,8 @@ Die Überwachung des Besuchs ist ohne Wissen der Beteiligten nicht zulässig. Vo
 
 Art. 36 *
 
-Besuchsrecht des Verteidigers
+……
 
-1
-
-Die Besuche des Verteidigers dürfen beaufsichtigt, nicht aber mitgehört
-werden.
-2
-Artikel 35a Absatz 2 ist sinngemäss anwendbar.
-3
-Die Fachstelle Justizvollzug bzw. die Staats- und Jugendanwaltschaft kann
-den anwaltlichen Kontakt bei erfolgtem Missbrauch für die Zukunft
-einschränken. *
 Art. 37 *
 
 Briefe, Pakete
@@ -555,14 +541,15 @@ Die Eingewiesenen haben das Recht, Briefe abzusenden sowie Briefe und
 Pakete zu empfangen.
 2
 Ein- und ausgehende Briefe und andere Sendungen unterliegen im Untersuchungsverfahren der Kontrolle der Staats- und Jugendanwaltschaft, im
-Vollzug der Kontrolle der Gefangenenwarte. Im Strafvollzug kann bei begründeter Annahme, dass der Haftzweck und die Sicherheit nicht gefährdet
+Vollzug der Kontrolle der Gefangenenbetreuer. Im Strafvollzug kann bei begründeter Annahme, dass der Haftzweck und die Sicherheit nicht gefährdet
 werden, die Kontrolle auf Stichproben beschränkt werden. Vorbehalten bleiben abweichende Vorschriften bei besonderen Vollzugsformen. *
+
 9
 
 III F/3
 3
 
-Briefe mit ungebührlichem Inhalt oder Mitteilungen, die sich auf das hängige Strafverfahren beziehen oder anderweitig gegen den Zweck der Haft verstossen, werden nicht weitergeleitet. Die eingewiesene Person ist darüber
+Briefe mit ungebührlichem Inhalt oder Mitteilungen, die sich auf das hängi ge Strafverfahren beziehen oder anderweitig gegen den Zweck der Haft verstossen, werden nicht weitergeleitet. Die eingewiesene Person ist darüber
 zu informieren, wenn ein Brief nicht weitergeleitet oder ausgehändigt,
 sondern zu den Akten gelegt wird.
 4
@@ -585,14 +572,15 @@ Genussmittel
 
 Es besteht kein Anspruch auf Alkoholkonsum.
 2
-Die Gefangenenwarte können das Rauchen an dafür geeigneten Örtlichkeiten erlauben.
+Die Gefangenenbetreuer können das Rauchen an dafür geeigneten Örtlichkeiten erlauben. *
 Art. 40 *
 
 Telefongespräche
 
 1
 
-Die Eingewiesenen dürfen im Rahmen der entsprechenden Benutzungsordnung des Gefängnisses das Telefon auf eigene Kosten benutzen.
+Die Insassen dürfen im Rahmen der Hausordnung des Gefängnisses das
+Telefon auf eigene Kosten benutzen. Den verschiedenen Haftarten ist Rechnung zu tragen. *
 2
 Telefonisch eingegangene Mitteilungen werden nur in begründeten Fällen
 weitergeleitet.
@@ -604,20 +592,20 @@ Seelsorge
 
 1
 
-Gefangene dürfen auf Wunsch und im Einverständnis der Gefangenenwarte von Geistlichen, Seelsorgern oder Predigern betreut werden.
+Gefangene dürfen auf Wunsch und im Einverständnis der Gefangenenbetreuer von Geistlichen, Seelsorgern oder Predigern betreut werden. *
 2
 Diese Besuche werden, unter Vorbehalt des Missbrauchs, in der Regel
 nicht beaufsichtigt. Sie haben nach Möglichkeit zu den üblichen Besuchszeiten zu erfolgen.
 3
-Als Gefängnisgeistliche amtieren, falls nicht andere Geistliche gewünscht
-werden, die Ortspfarrer von Glarus.
+…… *
 Art. 42 *
 1
 
 Soziale Betreuung
 
 Für die soziale Betreuung von Gefangenen im Strafvollzug und in der Untersuchungshaft ist der Bewährungsdienst zuständig. Die Eingewiesenen
-sind von den Gefangenenwarten auf dieses soziale Betreuungsangebot aufmerksam zu machen.
+sind von den Gefangenenbetreuern auf dieses soziale Betreuungsangebot
+aufmerksam zu machen. *
 2
 Im Einverständnis mit der Fachstelle Justizvollzug können auch andere
 Fachpersonen beigezogen werden.
@@ -630,16 +618,15 @@ Vergünstigungen
 
 1
 
-Gefangene können mit Bewilligung der Gefangenenwarte wöchentlich bis
-zu drei Bücher aus der Bibliothek beziehen.
+Gefangene dürfen bis zu drei Bücher auf einmal aus der Gefängnisbibliothek beziehen. *
 2
-Nach einer Haftdauer von einer Woche können sie auf eigene Kosten bis
-zu zwei Zeitungen oder Zeitschriften abonnieren. Diese sind ihnen vom Verlag oder einer Zeitungsagentur zuzustellen. Sie werden nach Haftende nicht
-nachgeschickt.
+Sie können auf eigene Kosten bis zu zwei Zeitungen oder Zeitschriften
+abonnieren; diese werden den Entlassenen nach Haftende nicht nachgeschickt. *
 3
 Den Gefangenen kann die Benutzung eines Fernsehgerätes auf eigene
-Kosten erlaubt werden. Die notwendigen Weisungen über die Benutzung erteilt der Gefangenenwart. Werden Dritte durch den Betrieb gestört oder wird
-das Gerät auf irgendeine Art missbraucht, wird dieses sofort eingezogen. *
+Kosten erlaubt werden. Die notwendigen Anweisungen über die Benutzung
+erteilen die Gefangenenbetreuer. Werden Dritte durch den Betrieb gestört
+oder wird das Gerät auf irgendeine Art missbraucht, wird dieses sofort eingezogen. *
 4
 Gefährdet der Bezug von Büchern, Zeitungen, Zeitschriften oder die Benutzung eines Radio- oder Fernsehgerätes den Haftzweck oder die Sicherheit oder verursachen diese Vergünstigungen erhebliche Umtriebe, sind sie
 von der Fachstelle Justizvollzug zu beschränken oder zu verbieten.
@@ -653,7 +640,7 @@ Urlaub
 1
 
 Es besteht kein Rechtsanspruch auf Urlaub.
-Die Gewährung von Urlauben richtet sich nach Artikel 11 VSSMO und der
+Die Gewährung von Urlauben richtet sich nach Artikel 11 VSMO und der
 Richtlinie der Ostschweizer Strafvollzugskommission 1). *
 2
 
@@ -699,29 +686,22 @@ Strafgefangene
 
 Die Entlassung aus dem Strafvollzug erfolgt ohne Weiteres nach Ablauf der
 Strafdauer oder auf Anweisung der zuständigen Behörden.
-Art. 51
+Art. 51 *
 
-Administrativ Eingewiesene und Polizeigefangene
+……
 
-1
-
-Können administrativ eingewiesene Personen nicht in eine Anstalt überführt werden, erfolgt die Entlassung auf Verfügung der zuständigen Behörde.
-2
-Die Entlassung der Polizeihäftlinge erfolgt auf Verfügung des Polizeikommandos.
 Art. 52 *
 
 Austritt, Kontrolle der Zelle
 
 1
 
-Vor der Entlassung sind die Zelle und das Inventar vom Gefangenenwart
-auf allfällige Schäden zu kontrollieren.
+Vor der Entlassung sind die Zelle und das Inventar von den Gefangenenbetreuern auf allfällige Schäden zu kontrollieren. *
 2
 Die Eingewiesenen haften für den von ihnen schuldhaft verursachten Schaden. Dieser kann mit dem verwalteten Bargeld verrechnet werden.
 3
-Die abgenommenen Effekten, Schriften und das Bargeld sind gegen unterschriftliche Bestätigung auszuhändigen. Das Arbeitsentgelt wird in der Regel gemäss den Anweisungen der Fachstelle Justizvollzug und in allfälliger
-Absprache mit dem Bewährungsdienst auf ein Konto des Eingewiesenen
-überwiesen (Art. 15 VSSMO).
+Die abgenommenen Effekten, Schriften und das Bargeld sind den Gefangenen gegen unterschriftliche Bestätigung auszuhändigen. Grössere Beträge aus Arbeitsentgelt werden in der Regel auf ein Konto des Gefangenen
+überwiesen; kleine Beträge können in bar ausbezahlt werden. *
 
 2.6. …… *
 Art. 53 *
@@ -738,7 +718,8 @@ Art. 55
 
 Inkraftsetzung
 
-Dieses Reglement tritt am 1. Juli 1997 in Kraft und ersetzt das Gefängnisreglement vom 25. September 1978.
+Diese Verordnung tritt am 1. Juli 1997 in Kraft und ersetzt das Gefängnisreglement vom 25. September 1978. *
+
 12
 
 III F/3
@@ -1507,7 +1488,763 @@ totalrevidiert
 
 SBE XI/8 516
 
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Ingress
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 2 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 2 Abs. 1, b.
+
+geändert
+
+SBE 2014 27
+
 14
+
+III F/3
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+22.04.2014
+
+01.09.2014
+
+Art. 2 Abs. 1, c.
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 2 Abs. 1, f.
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 2a Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 2a Abs. 2, c.
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 3 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 3 Abs. 2
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 5 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 5 Abs. 2
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 6 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 7 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 8 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 8 Abs. 2
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 9 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 10 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 10 Abs. 2
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Titel 1.2.
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 12
+
+Sachüberschrift geänd.
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 12 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 12 Abs. 2
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 13 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 14 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 15 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 15 Abs. 2, g.
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 15 Abs. 3
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 15a
+
+aufgehoben
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 16
+
+Sachüberschrift geänd.
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 16 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 17 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 17a Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 18
+
+Sachüberschrift geänd.
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 18 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 19 Abs. 2
+
+aufgehoben
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 21 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 21 Abs. 2
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 23 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 24 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 26 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 26 Abs. 4
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 27 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 27 Abs. 2
+
+aufgehoben
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 27 Abs. 3
+
+geändert
+
+SBE 2014 27
+
+15
+
+III F/3
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+22.04.2014
+
+01.09.2014
+
+Art. 29 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 29 Abs. 2
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 30 Abs. 1, b.
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 30 Abs. 2
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 31 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 32 Abs. 3
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 32a Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 33 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 34 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 35 Abs. 2
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 35 Abs. 4
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 35 Abs. 5
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 35 Abs. 6
+
+eingefügt
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 36
+
+aufgehoben
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 37 Abs. 2
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 39 Abs. 2
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 40 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 41 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 41 Abs. 3
+
+aufgehoben
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 42 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 43 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 43 Abs. 2
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 43 Abs. 3
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 44 Abs. 2
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 51
+
+aufgehoben
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 52 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 52 Abs. 3
+
+geändert
+
+SBE 2014 27
+
+22.04.2014
+
+01.09.2014
+
+Art. 55 Abs. 1
+
+geändert
+
+SBE 2014 27
+
+16
 
 III F/3
 
@@ -1522,6 +2259,16 @@ Inkrafttreten
 
 SBE Fundstelle
 
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Ingress
 
 30.11.2010
@@ -1531,6 +2278,16 @@ Ingress
 geändert
 
 SBE XI/8 516
+
+Ingress
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Art. 2
 
@@ -1542,6 +2299,46 @@ totalrevidiert
 
 SBE X/4 186
 
+Art. 2 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 2 Abs. 1, b.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 2 Abs. 1, c.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 2 Abs. 1, f.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Art. 2a
 
 06.02.2007
@@ -1551,6 +2348,36 @@ Art. 2a
 eingefügt
 
 SBE X/4 186
+
+Art. 2a Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 2a Abs. 2, c.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 3 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Art. 3 Abs. 2
 
@@ -1562,6 +2389,16 @@ geändert
 
 SBE XI/8 516
 
+Art. 3 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Art. 5 Abs. 1
 
 06.02.2007
@@ -1581,6 +2418,36 @@ Art. 5 Abs. 1
 geändert
 
 SBE XI/8 516
+
+Art. 5 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 5 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 6 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Art. 7
 
@@ -1592,6 +2459,16 @@ totalrevidiert
 
 SBE XI/8 516
 
+Art. 7 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Art. 8
 
 06.02.2007
@@ -1601,6 +2478,26 @@ Art. 8
 totalrevidiert
 
 SBE X/4 186
+
+Art. 8 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 8 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Art. 9
 
@@ -1612,6 +2509,16 @@ totalrevidiert
 
 SBE X/4 186
 
+Art. 9 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Art. 10
 
 06.02.2007
@@ -1621,6 +2528,26 @@ Art. 10
 totalrevidiert
 
 SBE X/4 186
+
+Art. 10 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 10 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Art. 11
 
@@ -1632,6 +2559,16 @@ totalrevidiert
 
 SBE XI/8 516
 
+Titel 1.2.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Art. 12
 
 06.02.2007
@@ -1641,6 +2578,46 @@ Art. 12
 totalrevidiert
 
 SBE X/4 186
+
+Art. 12
+
+22.04.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 27
+
+Art. 12 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 12 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 13 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Art. 14
 
@@ -1652,6 +2629,29 @@ totalrevidiert
 
 SBE X/4 186
 
+17
+
+III F/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 14 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Art. 15
 
 06.02.2007
@@ -1661,6 +2661,36 @@ Art. 15
 totalrevidiert
 
 SBE X/4 186
+
+Art. 15 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 15 Abs. 2, g.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 15 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Art. 15a
 
@@ -1672,6 +2702,16 @@ eingefügt
 
 SBE X/4 186
 
+Art. 15a
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 27
+
 Art. 16
 
 30.11.2010
@@ -1681,6 +2721,36 @@ Art. 16
 totalrevidiert
 
 SBE XI/8 516
+
+Art. 16
+
+22.04.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 27
+
+Art. 16 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 17 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Art. 17 Abs. 2
 
@@ -1702,6 +2772,16 @@ eingefügt
 
 SBE X/4 186
 
+Art. 17a Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Art. 18
 
 06.02.2007
@@ -1711,6 +2791,26 @@ Art. 18
 totalrevidiert
 
 SBE X/4 186
+
+Art. 18
+
+22.04.2014
+
+01.09.2014
+
+Sachüberschrift geänd.
+
+SBE 2014 27
+
+Art. 18 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Art. 18 Abs. 2
 
@@ -1741,6 +2841,16 @@ Art. 19
 totalrevidiert
 
 SBE X/4 186
+
+Art. 19 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 27
 
 Art. 19 Abs. 3
 
@@ -1782,6 +2892,16 @@ geändert
 
 SBE XI/8 516
 
+Art. 21 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Art. 21 Abs. 2
 
 30.11.2010
@@ -1791,6 +2911,16 @@ Art. 21 Abs. 2
 geändert
 
 SBE XI/8 516
+
+Art. 21 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Titel 1.4.
 
@@ -1832,6 +2962,26 @@ totalrevidiert
 
 SBE X/4 186
 
+Art. 23 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 24 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Art. 25
 
 06.02.2007
@@ -1852,6 +3002,16 @@ totalrevidiert
 
 SBE X/4 186
 
+Art. 26 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Art. 26 Abs. 4
 
 30.11.2010
@@ -1861,6 +3021,16 @@ Art. 26 Abs. 4
 geändert
 
 SBE XI/8 516
+
+Art. 26 Abs. 4
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Art. 27
 
@@ -1882,17 +3052,7 @@ geändert
 
 SBE XI/8 516
 
-Art. 27 Abs. 3
-
-06.02.2007
-
-01.01.2007
-
-eingefügt
-
-SBE X/4 186
-
-15
+18
 
 III F/3
 Element
@@ -1905,6 +3065,66 @@ Inkrafttreten
 
 SBE Fundstelle
 
+Art. 27 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 27 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 27
+
+Art. 27 Abs. 3
+
+06.02.2007
+
+01.01.2007
+
+eingefügt
+
+SBE X/4 186
+
+Art. 27 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 29 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 29 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Art. 30 Abs. 1
 
 06.02.2007
@@ -1914,6 +3134,26 @@ Art. 30 Abs. 1
 geändert
 
 SBE X/4 186
+
+Art. 30 Abs. 1, b.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 30 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Art. 31
 
@@ -1925,6 +3165,16 @@ totalrevidiert
 
 SBE XI/8 516
 
+Art. 31 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Art. 32 Abs. 1
 
 06.02.2007
@@ -1934,6 +3184,16 @@ Art. 32 Abs. 1
 geändert
 
 SBE X/4 186
+
+Art. 32 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Art. 32a
 
@@ -1945,6 +3205,16 @@ eingefügt
 
 SBE X/4 186
 
+Art. 32a Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Art. 33
 
 06.02.2007
@@ -1954,6 +3224,26 @@ Art. 33
 totalrevidiert
 
 SBE X/4 186
+
+Art. 33 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 34 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Art. 35
 
@@ -1985,6 +3275,16 @@ geändert
 
 SBE XI/8 516
 
+Art. 35 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Art. 35 Abs. 4
 
 30.11.2010
@@ -1994,6 +3294,36 @@ Art. 35 Abs. 4
 geändert
 
 SBE XI/8 516
+
+Art. 35 Abs. 4
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 35 Abs. 5
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 35 Abs. 6
+
+22.04.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 27
 
 Art. 35a
 
@@ -2014,6 +3344,16 @@ Art. 36
 totalrevidiert
 
 SBE X/4 186
+
+Art. 36
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 27
 
 Art. 36 Abs. 3
 
@@ -2045,6 +3385,16 @@ geändert
 
 SBE XI/8 516
 
+Art. 37 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Art. 38
 
 06.02.2007
@@ -2065,6 +3415,16 @@ totalrevidiert
 
 SBE X/4 186
 
+Art. 39 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Art. 40
 
 06.02.2007
@@ -2074,6 +3434,16 @@ Art. 40
 totalrevidiert
 
 SBE X/4 186
+
+Art. 40 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Art. 41
 
@@ -2085,6 +3455,39 @@ totalrevidiert
 
 SBE X/4 186
 
+Art. 41 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 41 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 27
+
+19
+
+III F/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 42
 
 06.02.2007
@@ -2094,6 +3497,16 @@ Art. 42
 totalrevidiert
 
 SBE X/4 186
+
+Art. 42 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Art. 43
 
@@ -2115,6 +3528,26 @@ totalrevidiert
 
 SBE X/4 186
 
+Art. 43 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 43 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
 Art. 43 Abs. 3
 
 30.11.2010
@@ -2124,6 +3557,16 @@ Art. 43 Abs. 3
 geändert
 
 SBE XI/8 516
+
+Art. 43 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Art. 43 Abs. 5
 
@@ -2144,6 +3587,16 @@ Art. 44 Abs. 2
 geändert
 
 SBE X/4 186
+
+Art. 44 Abs. 2
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Titel 2.4.
 
@@ -2235,6 +3688,16 @@ totalrevidiert
 
 SBE X/4 186
 
+Art. 51
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 27
+
 Art. 52
 
 06.02.2007
@@ -2244,6 +3707,26 @@ Art. 52
 totalrevidiert
 
 SBE X/4 186
+
+Art. 52 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+Art. 52 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
 
 Titel 2.6.
 
@@ -2275,4 +3758,14 @@ aufgehoben
 
 SBE X/4 186
 
-16
+Art. 55 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 27
+
+20
