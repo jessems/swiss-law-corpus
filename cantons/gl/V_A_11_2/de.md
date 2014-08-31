@@ -3,19 +3,19 @@ jurisdiction: "GL"
 number: "V A/11/2"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/33419/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/33421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6812"
 format: "pdf"
 ---
 
 V A/11/2
 Polizeiverordnung
-Vom 29. April 2008 (Stand 1. Januar 2012)
+Vom 29. April 2008 (Stand 1. September 2014)
 
 Der Regierungsrat,
-gestützt auf Artikel 45 des Polizeigesetzes vom 7. Mai 2007,1)
-beschliesst:
+gestützt auf Artikel 45 des Polizeigesetzes vom 7. Mai 20071), *
+verordnet:
 
 1. Führung, Organisation
 Art. 1
@@ -278,7 +278,8 @@ Rückererstattung von Ausbildungskosten
 
 1
 
-Polizeiaspiranten haben sich für vier Jahre bei der Kantonspolizei zu verpflichten. Bei einem vorzeitigen Austritt aus dem Polizeikorps sind die Ausbildungskosten anteilsmässig zurückzuerstatten. Vor Beginn der Polizeischule sind entsprechende Vereinbarungen abzuschliessen.
+Polizeiaspiranten verpflichten sich nach erfolgreichem Abschluss der Polizeiausbildung für drei Jahre bei der Kantonspolizei. Bei Abbruch oder Nichtbestehen der Polizeiausbildung oder einem vorzeitigen Austritt aus dem Polizeikorps sind die Ausbildungskosten anteilsmässig zurückzuerstatten. Vor
+Beginn der Polizeischule sind entsprechende Vereinbarungen abzuschliessen. *
 2
 Kommt es zu keiner definitiven Anstellung des Polizeiaspiranten, insbesondere weil die Ausbildung abgebrochen oder nicht erfolgreich abgeschlossen
 wurde, werden die entstandenen Ausbildungskosten zurückgefordert.
@@ -319,7 +320,6 @@ Ausgleichsruhetage
 
 Korpsangehörigen, die während der Feiertage oder an arbeitsfreien Tagen
 arbeiten müssen, wird entsprechender Ersatz in Form von Ausgleichsruhetagen gewährt.
-
 1)
 
 GS II A/6/7
@@ -370,7 +370,7 @@ Abwesenheiten für private Zwecke (gelegentliche Arzt- und Zahnarztbesuche usw.)
 derselben zu erfolgen.
 2
 Der Bezug von bezahlten Urlaubstagen gemäss Artikel 30 Absatz 1 der
-Personalverordnung1) ist so früh wie möglich mit dem Polizeikommando
+Personalverordnung 1) ist so früh wie möglich mit dem Polizeikommando
 abzusprechen.
 3
 Unbezahlter Urlaub bis zu einem Monat kann vom Polizeikommandanten
@@ -398,9 +398,9 @@ Weisungsbefugnisse
 
 1
 
-Der Polizeikommandant erlässt die erforderlichen Dienstbefehle und -anweisungen, insbesondere betreffend Führung, Organisation, Rekrutierung,
-Aus- und Weiterbildung, Kommunikation, Führung im Polizeieinsatz sowie
-Bekleidung und Ausrüstung.
+Der Polizeikommandant erlässt die erforderlichen Dienstbefehle und
+-anweisungen, insbesondere betreffend Führung, Organisation, Rekrutierung, Aus- und Weiterbildung, Kommunikation, Führung im Polizeieinsatz
+sowie Bekleidung und Ausrüstung.
 Art. 28
 
 Massnahmen bei Verletzung von Pflichten
@@ -430,8 +430,8 @@ Suche und Rettung vermisster Personen gestützt auf das Bundesgesetz
 betreffend die Überwachung des Post- und Fernmeldeverkehrs ist die
 Kantonspolizei zuständig.
 2
-Die Überwachungsanordnung ist dem Kantonsgerichtspräsidenten innert
-24 Stunden zur Genehmigung zu unterbreiten.
+Die Überwachungsanordnung ist dem Zwangsmassnahmengericht innert
+24 Stunden zur Genehmigung zu unterbreiten. *
 Art. 31
 
 Auflagen
@@ -439,11 +439,30 @@ Auflagen
 1
 
 Die Kantonspolizei kann im Rahmen der Erfüllung ihrer gesetzlichen Aufgaben, für die Durchführung von Veranstaltungen sowie die Erteilung von Bewilligungen Auflagen machen.
+Art. 31a * Amtsgeheimnis
+1
+
+Zuständig für die Entbindung vom Amtsgeheimnis im Sinne von Artikel 320
+Absatz 2 StGB ist der Polizeikommandant.
 
 7
 
 V A/11/2
-7. Zusammenarbeit mit Ortsgemeinden
+Art. 31b * Interkantonale Hilfeleistung
+1
+
+Zuständige Behörde gemäss Artikel 2 der interkantonalen Vereinbarung
+über die polizeiliche Zusammenarbeit ist der Regierungsrat.
+2
+Bei gemeinsamen Kontrollen verkehrs- und kriminalpolizeilicher Art entscheidet der Polizeikommandant über die gegenseitige Hilfeleistung. Dieser
+ist auch zuständig für die dringliche Hilfeleistung nach Absatz 1.
+Art. 31c * Private Sicherheitsdienstleister
+1
+
+Die Kantonspolizei ist die zuständige Verwaltungsbehörde gemäss Artikel
+42 des Polizeigesetzes.
+
+7. Zusammenarbeit mit Gemeinden *
 Art. 32
 1
 
@@ -465,10 +484,9 @@ Die Bearbeitung gerichtspolizeilicher Daten untersteht der Strafprozessordnung. 
 Für Daten, welche in Systemen des Bundes bearbeitet werden, gelten die
 bundesrechtlichen Bestimmungen.
 Art. 34
+1
 
 Datenerhebung
-
-1
 
 Die Kantonspolizei kann Informationen und Daten zur Erfüllung ihres gesetzlichen Auftrags aus offenen, privaten und amtlichen Quellen erheben
 oder entgegennehmen.
@@ -478,6 +496,10 @@ Strafverfolgungs- und Verwaltungsbehörden entgegennehmen oder im Abrufverfahren
 3
 Kantonale und kommunale Amtsstellen oder Behörden sowie meldepflichtige Private können für die Kantonspolizei relevante Daten im Abrufverfahren
 zugänglich machen.
+
+8
+
+V A/11/2
 Art. 35
 
 Datenzugriff
@@ -494,14 +516,11 @@ Art. 35a * ViCLAS-Konkordat
 
 Die Kantonspolizei meldet gemäss Artikel 13 ViCLAS-Konkordat der Aussenstelle die löschungspflichtigen Daten bzw. den Fristenstillstand während
 des Vollzugs einer Freiheitsstrafe oder einer Massnahme.
-8
-
-V A/11/2
 2
-
 Ihr haben hierfür folgende Stellen ohne Verzug anzuzeigen:
 a.
-Fachstelle Justizvollzug und Staats- und Jugendanwaltschaft als Vollzugsbehörde im Jugendstrafrecht den Beginn und das Ende einer
+Fachstelle Justizvollzug und Staats- und Jugendanwaltschaft als
+Vollzugsbehörde im Jugendstrafrecht den Beginn und das Ende einer
 Freiheitsstrafe oder einer stationären Massnahme (Art. 13 Abs. 1 Bst. d
 ViCLAS-Konkordat);
 b.
@@ -533,6 +552,15 @@ und 2),
 2
 Die Kantonspolizei ist verantwortlich für die Datenerhaltung und Datenpflege. Sie trifft die notwendigen Massnahmen zum Schutz der Daten vor unberechtigtem Zugriff und Verlust.
 
+1)
+2)
+
+GS I F/1
+GS I F/2
+
+9
+
+V A/11/2
 9. Schlussbestimmungen
 Art. 38
 
@@ -554,27 +582,16 @@ Mit dem Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
 a.
 Dienstreglement vom 30. November 1964 für das Polizeikorps des
 Kantons Glarus;
-1)
-2)
-
-GS I F/1
-GS I F/2
-
-9
-
-V A/11/2
 b.
-c.
-d.
-
 Reglement vom 1. Dezember 1997 über die Beförderungen bei der
 Kantonspolizei (mit Ausnahme der Übergangsregelung gemäss Art. 38
 der vorliegenden Verordnung);
+c.
 Verordnung vom 20. Dezember 1988 über die Arbeitszeit, Ruhetage,
 Ferien und Urlaube der Angehörigen der Kantonspolizei Glarus;
+d.
 sämtliche weiteren im Widerspruch mit dieser Verordnung stehenden
 Bestimmungen und Beschlüsse zur Kantonspolizei.
-
 Art. 40
 1
 
@@ -623,6 +640,76 @@ geändert
 
 SBE XII/3 218
 
+03.07.2014
+
+01.09.2014
+
+Ingress
+
+geändert
+
+SBE 2014 57
+
+03.07.2014
+
+01.09.2014
+
+Art. 19 Abs. 1
+
+geändert
+
+SBE 2014 57
+
+03.07.2014
+
+01.09.2014
+
+Art. 30 Abs. 2
+
+geändert
+
+SBE 2014 57
+
+03.07.2014
+
+01.09.2014
+
+Art. 31a
+
+eingefügt
+
+SBE 2014 57
+
+03.07.2014
+
+01.09.2014
+
+Art. 31b
+
+eingefügt
+
+SBE 2014 57
+
+03.07.2014
+
+01.09.2014
+
+Art. 31c
+
+eingefügt
+
+SBE 2014 57
+
+03.07.2014
+
+01.09.2014
+
+Titel 7.
+
+geändert
+
+SBE 2014 57
+
 11
 
 V A/11/2
@@ -638,6 +725,16 @@ Inkrafttreten
 
 SBE Fundstelle
 
+Ingress
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 57
+
 Art. 8 Abs. 3
 
 29.11.2011
@@ -647,6 +744,66 @@ Art. 8 Abs. 3
 geändert
 
 SBE XII/3 218
+
+Art. 19 Abs. 1
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 57
+
+Art. 30 Abs. 2
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 57
+
+Art. 31a
+
+03.07.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 57
+
+Art. 31b
+
+03.07.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 57
+
+Art. 31c
+
+03.07.2014
+
+01.09.2014
+
+eingefügt
+
+SBE 2014 57
+
+Titel 7.
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 57
 
 Art. 35a
 
