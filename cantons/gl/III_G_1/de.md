@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III G/1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20G/1/versions/677/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20G/1/versions/1837/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7339"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Verwaltungsrechtspflege
 
 (Verwaltungsrechtspflegegesetz)
 
-Vom 04.05.1986 (Stand 01.01.2013)
+Vom 04.05.1986 (Stand 01.09.2014)
 
 Die Landsgemeinde,
 
@@ -246,7 +246,7 @@ beschliesst:
 - b. \* den Geschäftsgang stören oder verfahrensleitende Anordnungen missachten;
 - c. trotz gehöriger Vorladung ohne ausreichende Entschuldigung zu einer Verhandlung nicht oder verspätet erscheinen.
 
-<sup>2</sup> Vorbehalten bleibt die Anordnung einer Strafe wegen Ungehorsams nach Artikel 292 des Strafgesetzbuches.
+<sup>2</sup> Vorbehalten bleibt die Androhung einer Strafe wegen Ungehorsams nach Artikel 292 des Strafgesetzbuches. \*
 
 ###### Art. 27 \* Polizeiliche Zuführung
 
@@ -284,7 +284,9 @@ beschliesst:
 
 <sup>2</sup> Wenn der Empfänger ausserhalb des Kantons seinen Wohnsitz, Sitz oder regelmässigen Aufenthalt hat, kann die Behörde die am Ort zuständige Instanz ersuchen, die Zustellung vorzunehmen.
 
-<sup>3</sup> Parteien mit Wohnsitz, Sitz oder regelmässigem Aufenthalt im Ausland müssen auf Verlangen der Behörde im Kanton ein Zustelldomizil bezeichnen. Leistet eine Partei dieser Aufforderung nicht Folge, können die Zustellungen unterbleiben oder durch öffentliche Bekanntmachung erfolgen.
+<sup>3</sup> Parteien mit Wohnsitz, Sitz oder regelmässigem Aufenthalt im Ausland müssen auf Verlangen der Behörde in der Schweiz ein Zustelldomizil bezeichnen. Leistet eine Partei dieser Aufforderung nicht Folge, können die Zustellungen unterbleiben oder durch öffentliche Bekanntmachung erfolgen. \*
+
+<sup>3a</sup> Sind an einem Verfahren mehrere Parteien beteiligt, die eine gemeinsame Eingabe oder inhaltlich gleiche Eingaben eingereicht haben, kann die Behörde sie verpflichten, ein gemeinsames Zustelldomizil oder einen gemeinsamen Vertreter zu bezeichnen. Leisten die Beteiligten dieser Aufforderung nicht Folge, kann die Verwaltungsbehörde entweder ein Zustelldomizil bezeichnen oder einen Vertreter bestimmen. \*
 
 <sup>4</sup> Der Empfänger muss auf Verlangen den Empfang bestätigen.
 
@@ -568,7 +570,7 @@ beschliesst:
 
 <sup>1</sup> Die Parteien können Tatsachen vorbringen, Beweismittel anbieten und sich zur Rechtslage äussern.
 
-<sup>2</sup> Die Behörde muss alle erheblichen und rechtzeitigen Vorbringen der Parteien zum Sachverhalt und zur Rechtslage würdigen sowie die ihr angebotenen Beweise annehmen, wenn diese zur Abklärung des Sachverhalts tauglich und erheblich sind. Verspätete Vorbringen, die ausschlaggebend erscheinen, sind soweit möglich noch zu berücksichtigen.
+<sup>2</sup> Die Behörde muss alle erheblichen und rechtzeitigen Vorbringen der Parteien zum Sachverhalt und zur Rechtslage würdigen sowie die ihr angebotenen Beweise annehmen, wenn diese zur Abklärung des Sachverhalts tauglich und erheblich sind. \*
 
 <sup>3</sup> Haben die Parteien Anträge und Erklärungen versehentlich oder aus Unkenntnis unrichtig vorgebracht oder unterlassen, so gibt ihnen die Behörde Gelegenheit zur Verbesserung.
 
@@ -719,7 +721,7 @@ beschliesst:
 
 <sup>1</sup> Die Einsprache verpflichtet die erstinstanzlich tätige Behörde, ihren angefochtenen Entscheid umfassend zu überprüfen und über die Sache nochmals zu entscheiden.
 
-<sup>2</sup> Die Einsprache ist dort zulässig, wo sie durch kantonales Recht vorgesehen ist.
+<sup>2</sup> Die Einsprache ist dort zulässig, wo sie nach besonderer gesetzlicher Vorschrift vorgesehen ist. \*
 
 <sup>3</sup> In diesem Fall muss der Entscheid auf das Recht zur Einsprache hinweisen sowie darauf, dass die Einsprache Voraussetzung für das Beschwerdeverfahren ist.
 
@@ -797,7 +799,7 @@ beschliesst:
 
 ###### Art. 90 \* Stillstand der Fristen
 
-<sup>1</sup> Im Beschwerdeverfahren vor dem Regierungsrat und vor den Departementen sowie in den Verfahren vor Verwaltungsgericht und den verwaltungsunabhängigen Rekurskommissionen stehen die durch Gesetz bestimmten oder durch die Behördenangesetzten Fristen still: \*
+<sup>1</sup> Im Beschwerdeverfahren vor dem Regierungsrat und vor den Departementen sowie in den Verfahren vor Verwaltungsgericht und den verwaltungsunabhängigen Rekurskommissionen stehen die durch Gesetz bestimmten oder durch die Behörden angesetzten Fristen still: \*
 
 - a. vom siebten Tag vor Ostern bis und mit dem siebten Tag nach Ostern;
 - b. vom 15. Juli bis und mit 15. August;
@@ -815,7 +817,7 @@ beschliesst:
 - b. eine Begründung der Beschwerde und die Beweisanträge;
 - c. die Unterschrift der Partei oder ihres Vertreters.
 
-<sup>2</sup> Der angefochtene Entscheid ist genau zu bezeichnen oder beizulegen. Ebenso müssen die Beweismittel bezeichnet und soweit möglich schon beigelegt werden.
+<sup>2</sup> Der angefochtene Entscheid ist genau zu bezeichnen und beizulegen. Ebenso müssen die Beweismittel bezeichnet und soweit möglich schon beigelegt werden. \*
 
 <sup>3</sup> Genügt die Beschwerdeschrift den gesetzlichen Anforderungen nicht oder fehlt dem Rechtsbegehren oder der Begründung die notwendige Klarheit, so setzt die Beschwerdeinstanz eine kurze Frist zur Behebung der Mängel, unter der Androhung, dass sonst auf die Beschwerde nicht eingetreten oder diese aufgrund der vorliegenden Akten entschieden werde.
 
@@ -1094,7 +1096,7 @@ beschliesst:
 
 ###### Art. 122
 
-<sup>1</sup> Ist ein Entscheid unklar, unvollständig oder zweideutig oder stehen seine Bestimmungen untereinander oder mit den Entscheidungsgründen im Widerspruch oder enthält er Redaktions- oder Rechnungsfehler, so nimmt die entscheidende Behörde auf Antrag einer Partei die Erläuterung oder Berichtigung vor. Die anderen Parteien müssen nicht angehört werden.
+<sup>1</sup> Ist ein Entscheid unklar, unvollständig oder zweideutig oder stehen seine Bestimmungen untereinander oder mit den Entscheidungsgründen im Widerspruch oder enthält er Redaktions- oder Rechnungsfehler, so nimmt die entscheidende Behörde von Amtes wegen oder auf Antrag einer Partei die Erläuterung oder Berichtigung vor. Die anderen Parteien müssen nicht angehört werden. \*
 
 <sup>2</sup> Das Begehren um Erläuterung oder Berichtigung ist binnen 30 Tagen seit Eröffnung des Entscheides zu stellen.
 
@@ -1218,11 +1220,11 @@ beschliesst:
 
 ###### Art. 135 Kostenpflicht von Behörden
 
-<sup>1</sup> Bund und Kanton sind für ihre Behörden nicht kostenpflichtig, es sei denn, besondere Umstände rechtfertigen dies.
+<sup>1</sup> Der Kanton ist für seine Behörden nicht kostenpflichtig, es sei denn, besondere Umstände rechtfertigen dies. \*
 
 <sup>2</sup> Gemeinden und weitere öffentlich-rechtliche Körperschaften sowie Anstalten der Gemeinden sind gegenüber den kantonalen Behörden dann kostenpflichtig, wenn sie im Verfahren als Partei beteiligt und an der Angelegenheit wirtschaftlich interessiert sind.
 
-<sup>3</sup> Im Übrigen können die Rechtsmittelinstanzen den Gemeinden und anderen dem Kanton nachgeordneten Behörden amtliche Kosten auferlegen, wenn diesen grobe Verfahrensfehler und offensichtliche Rechtsverletzungen unterlaufen sind.
+<sup>3</sup> Im Übrigen können die Rechtsmittelinstanzen den Gemeinden und anderen dem Kanton nachgeordneten Behörden amtliche Kosten auferlegen, wenn diesen grobe Verfahrensfehler oder offensichtliche Rechtsverletzungen unterlaufen sind. \*
 
 ###### Art. 135a \* Kostenlose Verfahren
 
@@ -1230,7 +1232,7 @@ beschliesst:
 
 - a. staatsrechtliche Streitigkeiten;
 - b. Streitigkeiten aus öffentlich-rechtlichem Arbeitsverhältnis bis zu einem Streitwert von 30 000 Franken;
-- c. Sozialversicherungssachen, soweit die Bundesgesetzgebung nichts anderes vorsieht;
+- c. \* …
 - d. Sozialhilfe und Gewährung der unentgeltlichen Rechtspflege und Rechtsvertretung;
 - e. Erläuterung oder Berichtigung von Entscheiden.
 
@@ -1377,6 +1379,16 @@ SBE III/1 32
 | 06.05.2012 | 01.01.2013 | Art. 107 Abs. 2, f. | geändert | SBE XII/4 280 |
 | 06.05.2012 | 01.01.2013 | Art. 107 Abs. 2, g. | eingefügt | SBE XII/4 280 |
 | 06.05.2012 | 01.01.2013 | Art. 21 Abs. 2, b. | geändert | SBE XII/4 282 |
+| 04.05.2014 | 01.09.2014 | Art. 26 Abs. 2 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 30 Abs. 3 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 30 Abs. 3a | eingefügt | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 65 Abs. 2 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 81 Abs. 2 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 91 Abs. 2 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 122 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 135 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 135 Abs. 3 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 135a Abs. 1, c. | aufgehoben | SBE 2014 41 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1397,7 +1409,10 @@ SBE III/1 32
 | Art. 26 Abs. 1 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 403 |
 | Art. 26 Abs. 1, a. | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 403 |
 | Art. 26 Abs. 1, b. | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 403 |
+| Art. 26 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 27 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 40 |
+| Art. 30 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 30 Abs. 3a | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 41 |
 | Art. 42 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 40 |
 | Art. 48 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 40 |
 | Art. 48 Abs. 3 | 07.05.2006 | 01.01.2007 | geändert | SBE X/1 4 |
@@ -1406,14 +1421,17 @@ SBE III/1 32
 | Art. 56 Abs. 1 | 07.05.2006 | 01.01.2007 | geändert | SBE X/1 4 |
 | Art. 56 Abs. 3 | 01.05.1994 | 01.07.1994 | geändert | SBE V/7 414 |
 | Art. 56 Abs. 3 | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 256 |
+| Art. 65 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 73 Abs. 2 | 04.05.2008 | 01.01.2009 | eingefügt | SBE X/7 511 |
 | Art. 74 Abs. 2 | 04.05.2008 | 01.01.2009 | geändert | SBE X/7 511 |
 | Art. 74 Abs. 3 | 04.05.2008 | 01.01.2009 | eingefügt | SBE X/7 511 |
+| Art. 81 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 88 Abs. 1, c. | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 40 |
 | Art. 89 Abs. 3 | 03.05.2009 | 03.05.2009 | aufgehoben | SBE XI/3 181 |
 | Art. 90 | 03.05.1998 | 01.07.1998 | totalrevidiert | SBE VII/1 41 |
 | Art. 90 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 40 |
 | Art. 90 Abs. 3 | 02.05.2004 | 07.05.2006 | geändert | SBE IX/2 126 |
+| Art. 91 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 95 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 40 |
 | Art. 99 Abs. 1 | 04.05.2008 | 01.01.2009 | geändert | SBE X/7 511 |
 | Art. 100 Abs. 3, c. | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 256 |
@@ -1439,6 +1457,7 @@ SBE III/1 32
 | Art. 115 Abs. 1 | 02.05.1993 | 01.07.1994 | geändert | SBE V/5 274 |
 | Art. 115 Abs. 2 | 02.05.1993 | 01.07.1994 | geändert | SBE V/5 274 |
 | Art. 115 Abs. 3 | 02.05.1993 | 01.07.1994 | eingefügt | SBE V/5 274 |
+| Art. 122 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 127 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 40 |
 | Art. 133 | 06.05.2001 | 06.05.2001 | totalrevidiert | SBE VII/9 483 |
 | Art. 133 Abs. 3 | 02.05.2004 | 07.05.2006 | geändert | SBE IX/2 126 |
@@ -1446,7 +1465,10 @@ SBE III/1 32
 | Art. 134 Abs. 2 | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 256 |
 | Art. 134 Abs. 2 | 04.05.2008 | 01.01.2009 | geändert | SBE X/7 511 |
 | Art. 134 Abs. 4 | 04.05.2008 | 01.01.2009 | aufgehoben | SBE X/7 511 |
+| Art. 135 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 135 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 135a | 04.05.2008 | 01.01.2009 | eingefügt | SBE X/7 511 |
+| Art. 135a Abs. 1, c. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
 | Art. 139 | 06.05.2001 | 06.05.2001 | totalrevidiert | SBE VII/9 483 |
 | Art. 139 a | 06.05.2001 | 06.05.2001 | eingefügt | SBE VII/9 483 |
 | Art. 139 a | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 40 |
