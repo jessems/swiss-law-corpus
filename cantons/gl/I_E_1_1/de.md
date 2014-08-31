@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I E/1/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20E/1/1/versions/614/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20E/1/1/versions/1609/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7257"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann
 
 (Kantonales Gleichstellungsgesetz)
 
-Vom 05.05.1996 (Stand 07.05.2006)
+Vom 05.05.1996 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 5. Mai 1996)
 
@@ -37,7 +37,7 @@ Vom 05.05.1996 (Stand 07.05.2006)
 
 <sup>2</sup> Die Gleichstellungskommission berät den Regierungsrat und die kantonale Verwaltung in allen Gleichstellungsfragen. Der Regierungsrat kann sie von Fall zu Fall mit weiteren Aufgaben betrauen, wie die Durchführung bestimmter Gleichstellungsmassnahmen oder die Leistung von Öffentlichkeitsarbeit.
 
-<sup>3</sup> Der Landrat kann die Tätigkeit der Kommission zunächst auf eine bestimmte Zeit befristen und sie hernach für beendet erklären oder die Weiterführung beschliessen.
+<sup>3</sup> Der Landrat kann die Tätigkeit der Kommission befristen. \*
 
 ###### Art. 4 Vertretung in Kommissionen
 
@@ -51,9 +51,9 @@ Vom 05.05.1996 (Stand 07.05.2006)
 
 ###### Art. 6 Streitigkeiten über privatrechtliche Arbeitsverhältnisse
 
-<sup>1</sup> Der Regierungsrat bestellt auf die verfassungsmässige Amtsdauer die Schlichtungsstelle gemäss Artikel 11 GlG, bestehend aus dem Präsidium, zwei Mitgliedern und zwei Ersatzmitgliedern, wobei beide Geschlechter sowie die Arbeitgeber- und Arbeitnehmerseite vertreten sein müssen. Er kann mit der Aufgabe der Schlichtungsstelle einen Ausschuss der Gleichstellungskommission (Art. 3) betrauen. Der Regierungsrat bestimmt, wo in der Verwaltung das Sekretariat angegliedert wird.[^3] \*
+<sup>1</sup> Der Regierungsrat bestellt auf die verfassungsmässige Amtsdauer und nach Massgabe der eidgenössischen Zivilprozessordnung die Schlichtungsbehörde für Streitigkeiten nach dem eidgenössischen Gleichstellungsgesetz, bestehend aus dem Präsidium, zwei Mitgliedern und zwei Ersatzmitgliedern. Er kann mit der Aufgabe der Schlichtungsbehörde einen Ausschuss der Gleichstellungskommission (Art. 3) betrauen. Der Regierungsrat bestimmt, wo in der Verwaltung das Sekretariat angegliedert wird.[^3] \*
 
-<sup>2</sup> Das Verfahren richtet sich nach der Zivilprozessordnung [^4]. \*
+<sup>2</sup> … \*
 
 ###### Art. 7 Streitigkeiten über öffentlich-rechtliche Arbeitsverhältnisse
 
@@ -61,22 +61,22 @@ Vom 05.05.1996 (Stand 07.05.2006)
 
 <sup>2</sup> Will ein Entschädigungsanspruch wegen diskriminierender Abweisung der Bewerbung geltend gemacht werden, so hat dies direkt mit Beschwerde gegen die abweisende Verfügung zu erfolgen.
 
-<sup>3</sup> Im Übrigen richten sich das Verfahren und der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz[^5].
+<sup>3</sup> Im Übrigen richten sich das Verfahren und der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz[^4].
 
 # 4. Schlussbestimmungen
 
 ###### Art. 8 Ausführungsbestimmungen
 
-<sup>1</sup> Der Landrat erlässt die Ausführungsbestimmungen[^6].
+<sup>1</sup> Der Landrat erlässt die Ausführungsbestimmungen[^5].
 
-<sup>2</sup> Er regelt namentlich die Befugnisse der Gleichstellungskommission gegenüber der kantonalen Verwaltung, die allfällige Befristung der Tätigkeit der Gleichstellungskommission sowie die Entschädigung der Gleichstellungskommission und der Schlichtungsstelle.
+<sup>2</sup> Er regelt namentlich die Befugnisse der Gleichstellungskommission gegenüber der kantonalen Verwaltung, die allfällige Befristung der Tätigkeit der Gleichstellungskommission sowie die Entschädigung der Gleichstellungskommission und der Schlichtungsbehörde. \*
 
 ###### Art. 9 Änderung bisherigen Rechts
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die folgenden Gesetze geändert:
 
 - a) \* …
-- b) Das Gesetz vom 4. Mai 1986 über die Verwaltungsrechtspflege[^7]
+- b) Das Gesetz vom 4. Mai 1986 über die Verwaltungsrechtspflege[^6]
 
 ###### Art. 10 Inkrafttreten
 
@@ -94,6 +94,10 @@ SBE VI/3 248
 | 07.05.2006 | 07.05.2006 | Art. 3 Abs. 1 | geändert | SBE X/1 21 |
 | 07.05.2006 | 07.05.2006 | Art. 6 Abs. 1 | geändert | SBE X/1 21 |
 | 07.05.2006 | 07.05.2006 | Art. 7 Abs. 1 | geändert | SBE X/1 21 |
+| 04.05.2014 | 01.09.2014 | Art. 3 Abs. 3 | geändert | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 6 Abs. 1 | geändert | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 6 Abs. 2 | aufgehoben | SBE 2014 36 |
+| 04.05.2014 | 01.09.2014 | Art. 8 Abs. 2 | geändert | SBE 2014 36 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -101,15 +105,18 @@ SBE VI/3 248
 |---|---|---|---|---|
 | Erlass | 05.05.1996 | 01.07.1996 | Erstfassung | SBE VI/3 248 |
 | Art. 3 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 21 |
+| Art. 3 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 36 |
 | Art. 6 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 21 |
+| Art. 6 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 36 |
 | Art. 6 Abs. 2 | 06.05.2001 | 01.01.2002 | geändert | SBE VIII/1 85 |
+| Art. 6 Abs. 2 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 36 |
 | Art. 7 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 21 |
+| Art. 8 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 36 |
 | Art. 9 Abs. 1, a) | 06.05.2001 | 01.01.2002 | aufgehoben | SBE VIII/1 85 |
 
 [^1]: SR 151.1
 [^2]: Das Sekretariat ist der Staatskanzlei angegliedert (Regierungs- und Verwaltungsorganisationsverordnung, GS II A/3/3, Anhang I Ziff. 1 Bst. k)
 [^3]: s. Fussnote zu Art. 3 Abs. 1
-[^4]: nun EG ZPO GS III C/1
-[^5]: GS III G/1
-[^6]: GS I E/1/2
-[^7]: Die Änderung wurde im betreffenden Erlass eingefügt
+[^4]: GS III G/1
+[^5]: GS I E/1/2
+[^6]: Die Änderung wurde im betreffenden Erlass eingefügt
