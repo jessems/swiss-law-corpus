@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "431.100"
 title: "Regolamento delle borse di studio"
 lang: "it"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/121121/it"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/121123/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21909"
 format: "pdf"
 ---
@@ -49,8 +49,9 @@ Cantone una scuola pubblica o privata con statuto particolare.
 per la frequenza di un corso di perfezionamento previsto dalla legge sull’orientamento scolastico e
 professionale e sulla formazione professionale e continua, se il richiedente già possiede una prima
 qualifica professionale.
-5È sussidio per il corso linguistico il contributo che può essere concesso per l’apprendimento di
-una lingua straniera.
+5È prestito per il corso linguistico l’aiuto che può essere concesso per l’apprendimento di una
+1
+lingua straniera.
 6È assegno per la riqualificazione professionale il contributo che può essere concesso a
 richiedenti che già hanno conseguito un attestato federale di capacità, un certificato federale di
 formazione pratica oppure a persone non qualificate con un’esperienza lavorativa adeguata e che
@@ -61,18 +62,23 @@ un assegno di studio o in sua sostituzione, di regola solo per gli studi di grad
 elementare o media parificata, se l’allievo non è in grado di frequentare la scuola pubblica per
 comprovate necessità di ordine sociale.
 Limite d’età
+
+1
+
+Cpv. modificato dal R 9.4.2014; in vigore con effetto dall’anno scolastico 2014/15 - BU 2014, 187.
+
 1Gli assegni possono essere concessi a richiedenti che, nel corso dell’anno civile
 Art. 3
 d’inizio della formazione per la quale è richiesta la borsa di studio, non hanno ancora compiuto o
 non compiano il quarantesimo anno d’età.
-
 2Fanno eccezione i richiedenti per una formazione professionale di base o per una riqualificazione
-
 professionale che non hanno ancora compiuto 50 anni e che possono dimostrare di non aver potuto
 iniziare prima la formazione per ragioni familiari o per motivi giustificati.
-3Il sussidio per un soggiorno linguistico può essere concesso al richiedente che non ha ancora
-compiuto 50 anni d’età.
+3Il prestito per il corso linguistico può essere concesso al richiedente che non ha ancora compiuto
+2
+50 anni d’età.
 4Il sussidio per il perfezionamento professionale non prevede alcun vincolo d’età.
+
 Domicilio determinante
 1Il domicilio determinante è dato nel Cantone Ticino.
 Art. 4
@@ -126,15 +132,18 @@ di Stato;
 contributi sociali obbligatori secondo la LT;
 –
 pensioni alimentari pagate secondo la LT;
+2
+
+Cpv. modificato dal R 9.4.2014; in vigore con effetto dall’anno scolastico 2014/15 - BU 2014, 187.
+
 –
+
 spese professionali per salariati secondo la LT, per un massimo di fr. 4’000.– annuali per
 unità di riferimento;
 –
 spese per interessi passivi privati ed aziendali secondo la LT, per un massimo di
 fr. 3’000.– annuali per unità di riferimento.
-
 3Determinante è l’ultima tassazione annuale emanata, risalente al massimo ai tre anni precedenti
-
 l’anno scolastico inerente la domanda di borsa di studio oppure i redditi tassati alla fonte.
 4Nel caso di fratelli o sorelle che dovessero presentare le richieste in periodi successivi, fa stato la
 tassazione annuale utilizzata per il primo calcolo.
@@ -198,14 +207,15 @@ studio, qualora dalla tassazione successiva risultassero disponibilità di reddi
 periodo sussidiato considerevolmente maggiori rispetto a quelle su cui si fondava la tassazione
 determinante.
 Massimi
-1I costi di formazione vengono determinati sommando i seguenti fattori:
 Art. 10
+
+1I costi di formazione vengono determinati sommando i seguenti fattori:
+
 –
+
 minimo vitale (COSAS), per il richiedente che durante la formazione vive fuori dall’abitazione
 familiare;
-
 –
-
 supplemento d’integrazione (COSAS) se il richiedente è coniugato, convivente o vincolato da
 un’unione domestica registrata, per il richiedente che durante la formazione vive fuori
 dall’abitazione familiare;
@@ -228,7 +238,7 @@ come agli art. 6, 7, 8 e 11.
 domestica registrata, il massimo di cui al cpv. 3 è aumentato di fr. 4’000.–. Per ogni figlio a carico
 è inoltre previsto un supplemento di fr. 4’000.–.
 5L’assegno è versato se risulta di almeno fr. 1’000.– per formazioni di grado secondario II e di
-1
+3
 almeno fr. 1’500.– per formazioni di grado terziario.
 Indipendenza dai genitori
 1L’indipendenza economica è riconosciuta al richiedente che cumulativamente:
@@ -269,14 +279,14 @@ Il salario netto del richiedente che eccede fr. 6’000.– annui viene computat
 contributo ai costi dello studio.
 Capitolo quinto
 Assegno per sportivi d’élite e talenti artistici
+3
+
+Cpv. modificato dal R 13.5.2014; in vigore con effetto dall’anno scolastico 2014/2015 - BU 2014, 237.
+
 Condizioni
 1L’aiuto finanziario può essere concesso per studi fuori Cantone in presenza di
 Art. 16
 comprovate necessità sportive o artistiche che non possono essere soddisfatte con la frequenza in
-1
-
-Cpv. modificato dal R 13.5.2014; in vigore dall’anno scolastico 2014-2015 - BU 2014, 237.
-
 Ticino e, per gli sportivi d’élite, di un’attestazione rilasciata dalle federazioni sportive sullo statuto
 di sportivo d’élite.
 2La Divisione della scuola, per il tramite dell’Ufficio dell’educazione fisica scolastica e la Divisione
@@ -306,8 +316,10 @@ Art. 19
 3Della possibilità di contributo dei genitori, del coniuge, del partner registrato o del partner
 convivente, si tiene conto in misura analoga a quanto previsto nel capitolo II.
 Capitolo settimo
-Sussidio per i corsi linguistici
+4
+Prestito per il corso linguistico
 Condizioni
+5
 1Il soggiorno linguistico, di regola per l’apprendimento della lingua inglese, francese o
 Art. 20
 tedesca, può essere finanziato al richiedente che è in possesso di un diploma riconosciuto dalla
@@ -321,31 +333,43 @@ conseguito;
 e) il corso non è finanziato da altri enti (datore di lavoro, associazioni professionali, enti pubblici
 o privati, ecc.).
 2Il corso linguistico della durata di almeno 4 settimane (3 settimane per chi segue una scuola
-professionale a tempo parziale) può essere sussidiato anche durante le vacanze estive oppure
+professionale a tempo parziale) può essere finanziato anche durante le vacanze estive oppure
 nella pausa infrasemestrale di studi universitari o universitari professionali. A fine corso il
 richiedente deve presentare unicamente l’attestato di partecipazione al corso.
-3In caso d’interruzione momentanea degli studi, è possibile ricevere un sussidio per un corso
+3In caso d’interruzione momentanea degli studi, è possibile ricevere un prestito per un corso
 linguistico.
-4Sussidi per corsi linguistici in Svizzera tedesca o romanda (per la lingua tedesca e francese)
-sono possibili unicamente per richiedenti che hanno concluso la scuola media in attesa d’iniziare
-gli studi postobbligatori. Per corsi da 3 a 11 settimane il richiedente deve presentare unicamente
+4Prestiti per corsi linguistici in Svizzera tedesca o romanda (per la lingua tedesca e francese) sono
+possibili unicamente per richiedenti che hanno concluso la scuola media in attesa d’iniziare gli
+studi postobbligatori. Per corsi da 3 a 11 settimane il richiedente deve presentare unicamente
+
+4
+5
+
+Titolo modificato dal R 9.4.2014; in vigore con effetto dall’anno scolastico 2014/15 - BU 2014, 187.
+Art. modificato dal R 9.4.2014; in vigore con effetto dall’anno scolastico 2014/15 - BU 2014, 187.
+
 l’attestato di partecipazione, mentre a partire dalle 12 settimane dovrà documentare anche il
 certificato d’esame conseguito.
-5È inoltre possibile richiedere un sussidio per l’assolvimento di uno stage professionale all’estero
+5È inoltre possibile richiedere un prestito per l’assolvimento di uno stage professionale all’estero
 se è concomitante o segue la frequenza di un corso linguistico. La durata del corso linguistico
 deve essere di almeno 12 settimane e la durata totale (stage + corso) non deve superare le 48
 settimane. A fine periodo il richiedente deve documentare l’attestato di partecipazione al corso,
 allo stage ed il certificato d’esame conseguito.
-
-6La mancata trasmissione della documentazione richiesta potrà comportare la modifica della
-
-decisione di stanziamento del sussidio e potrebbe essere chiesto al richiedente di rimborsare
-l’importo ricevuto.
+6La mancata trasmissione della documentazione richiesta comporta la restituzione immediata del
+prestito.
+7Il prestito concesso a un richiedente minorenne deve essere approvato dai genitori e comporta
+per essi un impegno solidale di restituzione.
+8Per quanto non previsto nel presente articolo torna applicabile, per analogia, quanto indicato nel
+capitolo IX.
 Calcolo
-1Il massimo sussidiabile corrisponde alla sola tassa del corso, considerando tuttavia il
+6
+1L’importo massimo del prestito corrisponde alla sola tassa del corso, conteggiata
 Art. 21
-limite della spesa media previsto per un corso equivalente.
-2Della possibilità di contributo dei genitori, del coniuge, del partner registrato o del partner
+quale unico costo nel calcolo, considerando tuttavia il limite della spesa media previsto per un
+corso equivalente.
+2Il prestito è concesso da un importo minimo di fr. 1'000.– fino ad un massimo di fr. 15'000.– per
+l’assolvimento di uno o più corsi linguistici.
+3Della possibilità di contributo dei genitori, del coniuge, del partner registrato o del partner
 convivente, si tiene conto in misura analoga a quanto previsto nel capitolo II.
 Capitolo ottavo
 Assegno per la riqualificazione professionale
@@ -396,6 +420,10 @@ un secondo ciclo di studio;
 la preparazione di un dottorato;
 –
 corsi postuniversitari;
+6
+
+Art. modificato dal R 9.4.2014; in vigore con effetto dall’anno scolastico 2014/15 - BU 2014, 187.
+
 –
 integrare o supplire l’assegno;
 –
@@ -412,9 +440,7 @@ il finanziamento dell’istruzione dei figli.
 6Il prestito di studio è concesso per un massimo di tre anni oltre la durata minima prevista per
 l’intero ciclo di formazione, ritenuto che un determinato anno può essere ripetuto o comportare
 una formazione di pari grado una sola volta.
-
 7Il prestito di studio è concesso da un importo minimo di fr. 1’000.– annuali fino ad un massimo di
-
 fr. 50’000.– per l’assolvimento dell’intera formazione.
 8Previo rimborso totale del credito ottenuto, è possibile ottenere un ulteriore prestito di studio per
 una nuova formazione.
@@ -458,35 +484,31 @@ Organi
 1All’Ufficio delle borse di studio e dei sussidi (di seguito Ufficio) competono le decisioni
 Art. 27
 in materia di concessione, trasformazione e restituzione di borse di studio.
+
 2Una commissione consultiva nominata dal Dipartimento dell’educazione, della cultura e dello
+
 sport assiste l’Ufficio nell’esame di casi particolari ed esercita il controllo generale sulle finalità e
 sull’efficacia delle borse di studio.
 3L’Ufficio, gli istituti e gli organi scolastici cantonali collaborano per informare i possibili richiedenti
 e le loro famiglie.
 Domanda
-2
+7
 1La domanda di borsa di studio è presentata, mediante l’apposito formulario, dal
 Art. 28
 richiedente e dev’essere sottoscritta anche dai suoi genitori, dall’eventuale coniuge, partner
 registrato o partner convivente e altro rappresentante legale. Se il richiedente è minorenne la
 domanda è presentata, in sua vece, dai suoi genitori o da chi detiene l’autorità parentale oppure,
 in caso di tutela, dal tutore.
-
-2
-
-Art. modificato dal R 26.9.2012; in vigore dal 28.9.2012 - BU 2012, 462.
-
 2La domanda deve essere presentata prima dell’inizio della formazione per la quale è richiesto il
-
 contributo. Se la domanda è presentata a formazione iniziata, il contributo sarà calcolato pro rata
 temporis dal primo giorno del mese in cui è presentata. Le domande presentate dopo la
 conclusione della formazione non vengono prese in considerazione.
 3Per le formazioni nel Cantone che iniziano nel mese di agosto il termine è prorogato sino al 30
 settembre dell’anno scolastico in corso.
 Allegati, autorizzazioni e
-3
+8
 accertamenti
-4
+9
 1Alla domanda devono essere allegati l’ultima tassazione fiscale del richiedente, di
 Art. 29
 entrambi i genitori, dell’eventuale coniuge, partner registrato o partner convivente.
@@ -501,7 +523,7 @@ chieste sono ancora insufficienti, la domanda viene respinta, riservato il capov
 4Ove il richiedente fosse oggettivamente impossibilitato a produrre tutta la documentazione e le
 autorizzazioni chieste, l’Ufficio può chiedere le informazioni mancanti all’autorità tributaria. Qualora
 ciò fosse inattuabile o la richiesta risultasse infruttuosa, a titolo eccezionale la decisione può
-5
+10
 essere presa sulla base dei soli dati disponibili.
 5Il richiedente di borsa di studio ha l’obbligo di comunicare all’Ufficio ogni cambiamento negli studi
 o nella condizione economica.
@@ -523,6 +545,17 @@ Art. 31
 decisione.
 2A titolo sussidiario sono applicabili le disposizioni del capitolo terzo della legge sui sussidi
 cantonali del 22 giugno 1994.
+
+7
+
+Art. modificato dal R 26.9.2012; in vigore dal 28.9.2012 - BU 2012, 462.
+Nota marginale modificata dal R 26.9.2012; in vigore dal 28.9.2012 - BU 2012, 462.
+9
+Art. modificato dal R 26.9.2012; in vigore dal 28.9.2012 - BU 2012, 462.
+10
+Cpv. modificato dal R 18.6.2013; in vigore dal 21.6.2013 - BU 2013, 282.
+8
+
 Rimedi di diritto
 1Contro le decisioni dell’Ufficio è dato reclamo con lettera semplice direttamente
 Art. 32
@@ -536,14 +569,6 @@ Una decisione anteriore, cresciuta in giudicato, è sottoposta a riesame qualora
 richiedente sia venuto a conoscenza di fatti nuovi rilevanti che non potevano essere prodotti in
 precedenza.
 Capitolo dodicesimo
-3
-
-Nota marginale modificata dal R 26.9.2012; in vigore dal 28.9.2012 - BU 2012, 462.
-Art. modificato dal R 26.9.2012; in vigore dal 28.9.2012 - BU 2012, 462.
-5
-Cpv. modificato dal R 18.6.2013; in vigore dal 21.6.2013 - BU 2013, 282.
-4
-
 Disposizioni transitorie e finali
 Norma transitoria
 1Il richiedente che ha già ricevuto un assegno di studio per una formazione in corso per
