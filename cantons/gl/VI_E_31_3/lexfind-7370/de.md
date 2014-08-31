@@ -1,17 +1,18 @@
 ---
 jurisdiction: "GL"
 number: "VI E/31/3"
-title: "Vollzugsverordnung zur Fischereigesetzgebung"
+title: "Verordnung über den Vollzug der Fischereigesetzgebung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/37165/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/37166/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7370"
 format: "pdf"
 ---
 
 VI E/31/3
-Vollzugsverordnung zur Fischereigesetzgebung *
-Vom 9. Dezember 1997 (Stand 1. Januar 2012)
+Verordnung über den Vollzug der
+Fischereigesetzgebung *
+Vom 9. Dezember 1997 (Stand 1. September 2014)
 
 (Erlassen vom Regierungsrat am 9. Dezember 1997)
 (Genehmigt vom Eidgenössischen Departement des Innern am 11. Februar
@@ -1307,6 +1308,16 @@ eingefügt
 
 SBE XII/3 187
 
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 25
+
 11
 
 VI E/31/3
@@ -1331,6 +1342,16 @@ Erlasstitel
 geändert
 
 SBE IX/7 371
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 25
 
 Art. 1
 
@@ -1682,16 +1703,6 @@ eingefügt
 
 SBE IX/1 16
 
-Art. 9 Abs. 4
-
-03.05.2005
-
-03.05.2005
-
-eingefügt
-
-SBE IX/4 229
-
 12
 
 VI E/31/3
@@ -1704,6 +1715,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 9 Abs. 4
+
+03.05.2005
+
+03.05.2005
+
+eingefügt
+
+SBE IX/4 229
 
 Art. 10
 
@@ -2105,16 +2126,6 @@ geändert
 
 SBE XII/3 187
 
-Titel 6.
-
-17.11.2009
-
-01.04.2010
-
-aufgehoben
-
-SBE XI/4 273
-
 13
 
 VI E/31/3
@@ -2127,6 +2138,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Titel 6.
+
+17.11.2009
+
+01.04.2010
+
+aufgehoben
+
+SBE XI/4 273
 
 Art. 20
 
