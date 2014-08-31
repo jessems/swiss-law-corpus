@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I D/22/2"
 title: "Gesetz über die Wahlen und Abstimmungen an der Urne"
 lang: "de"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/36443/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/36445/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7265"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 I D/22/2
 Gesetz über die Wahlen und Abstimmungen an der Urne
 (Abstimmungsgesetz)
-Vom 7. Mai 1989 (Stand 1. Mai 2011)
+Vom 7. Mai 1989 (Stand 1. September 2014)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1989)
 (Genehmigt vom Bundesrat am 14. September 1989)
@@ -296,7 +296,8 @@ Für die Stimmabgabe müssen die amtlichen Stimm- und Wahlzettel benützt werden
 I D/22/2
 5
 
-Stimm- und Wahlzettel ohne Vordruck sind handschriftlich und eigenhändig auszufüllen. Wahlzettel mit Vordruck dürfen nur handschriftlich und eigenhändig geändert werden. *
+Stimm- und Wahlzettel ohne Vordruck sind handschriftlich und eigenhändig auszufüllen. Wahlzettel mit Vordruck dürfen nur handschriftlich und
+eigenhändig geändert werden. *
 6
 Der Stimmrechtsausweis ist zusammen mit der Erklärung, dass der Stimmund Wahlzettel eigenhändig ausgefüllt worden ist, durch die Stimmberechtigten persönlich zu unterzeichnen. *
 Art. 14 *
@@ -372,7 +373,7 @@ Rückseite. Befinden sich in einem Umschlag mehrere Zettel für dieselbe
 Wahl oder Abstimmung oder fehlt der unterzeichnete Stimmrechtsausweis,
 sind alle ungültig. *
 4
-Das Wahlbüro überwacht die Stimmabgabe an den Urnen. Es achtet insbe sondere darauf, dass die unterzeichneten Stimmrechtsausweise nur von den
+Das Wahlbüro überwacht die Stimmabgabe an den Urnen. Es achtet insbesondere darauf, dass die unterzeichneten Stimmrechtsausweise nur von den
 Stimmberechtigten, auf deren Namen sie lauten, abgegeben und dass die
 Stimm- und Wahlzettel nur von den Berechtigten in die Urne gelegt werden;
 vorbehalten bleibt die Stimmabgabe durch stimmberechtigte Familienangehörige oder im gleichen Haushalt wohnende stimmberechtigte Personen.
@@ -555,7 +556,8 @@ Grundsatz
 1
 
 Die Mitglieder des Landrates werden in Wahlkreisen an der Urne nach dem
-Verhältniswahlverfahren gewählt, ebenfalls die Mitglieder von allfälligen Gemeindeparlamenten innerhalb ihres Wahlkreises.
+Verhältniswahlverfahren gewählt, ebenfalls die Mitglieder von allfälligen
+Gemeindeparlamenten innerhalb ihres Wahlkreises.
 Art. 24 *
 
 Wahlkreise
@@ -575,7 +577,9 @@ Art. 25 *
 
 Verteilung der Mandate auf die Wahlkreise
 
-Für die Verteilung der Landratsmandate ist der amtlich veröffentlichte aktuellste Stand der mittleren Wohnbevölkerung des Kantons massgebend.
+Für die Verteilung der Landratsmandate auf die Wahlkreise ist der amtlich
+veröffentlichte aktuellste Stand der ständigen Wohnbevölkerung im Kanton
+massgebend. *
 10
 
 I D/22/2
@@ -583,10 +587,9 @@ I D/22/2
 
 Die 60 Sitze des Landrates werden nach folgendem Verfahren auf die
 Wahlkreise verteilt:
-a.
-Erste Verteilung: Die Wohnbevölkerung des Kantons wird durch 60 geteilt; das auf die nächste ganze Zahl aufgerundete Ergebnis ist für die
-erste Verteilung massgebend. Jeder Wahlkreis erhält so viele Sitze, als
-die Verteilungszahl in seiner Bevölkerungszahl enthalten ist.
+a. * Erste Verteilung: Die ständige Wohnbevölkerung des Kantons wird
+durch 60 geteilt; das auf die nächste ganze Zahl aufgerundete Ergebnis ist für die erste Verteilung massgebend. Jeder Wahlkreis erhält so
+viele Sitze, als die Verteilungszahl in seiner Bevölkerungszahl enthalten ist.
 b.
 Restverteilung: Die restlichen Sitze werden auf die Wahlkreise mit den
 grössten Restzahlen verteilt. Erreichen zwei oder mehrere Wahlkreise
@@ -605,8 +608,7 @@ Zeitpunkt der Wahl
 
 1
 
-Die ordentliche Gesamterneuerung des Landrates findet in der Regel
-zusammen mit der eidgenössischen Volksabstimmung des zweiten Jahresquartals statt.
+Die ordentliche Gesamterneuerung des Landrates findet in der Regel zusammen mit der eidgenössischen Volksabstimmung des zweiten Jahresquartals statt.
 2
 In besonderen Fällen kann der Regierungsrat einen anderen Wahltag bestimmen.
 Art. 27
@@ -888,7 +890,8 @@ Nachrücken, Ergänzungswahlen
 Die Wiederbesetzung von Sitzen bei mehrfacher Wahl oder bei Freiwerden
 eines Sitzes während der Amtsdauer erfolgt, indem die zuständige Wahlbehörde von der Liste, auf der das ausscheidende Mitglied gewählt wurde,
 denjenigen der nichtgewählten Kandidaten als gewählt erklärt, der am meisten Stimmen erhalten hat. Bei gleicher Stimmenzahl entscheidet die Reihen folge auf der Liste. Kann oder will der so gewählte Kandidat das Amt nicht
-antreten, so wird der Nachfolgende als gewählt erklärt.
+antreten, so wird der Nachfolgende als gewählt erklärt; der Verzicht auf das
+Nachrücken gilt für die ganze Amtsdauer. *
 2
 Ist auf der betreffenden Liste oder bei verbundenen Listen auf der betreffenden Einzelliste keine Ersatzperson vorhanden, so findet eine Ergänzungswahl nach dem Mehrheitswahlverfahren (Art. 19) statt.
 
@@ -914,28 +917,28 @@ Ein allfälliger zweiter Wahlgang findet 14 Tage später statt. Sollte dieses
 Datum auf einen Tag fallen, an dem keine Wahlen abgehalten werden dürfen
 (Art. 12 Abs. 2), wird der zweite Wahlgang um eine Woche verschoben.
 Art. 48
+1
 
 Ersatzwahlen
-
-1
 
 Wird während der Amtsdauer durch Tod oder Rücktritt eines Regierungsrates ein Amt frei, so ist binnen drei Monaten für den Rest der laufenden
 Amtsdauer eine Ersatzwahl durchzuführen. Erfolgt der Rücktritt auf eine ordentliche Landsgemeinde hin, so ist die Ersatzwahl wenn möglich vorher
 durchzuführen. Der Regierungsrat setzt den Wahltag fest.
 2
 Wenn binnen sechs Monaten seit dem Rücktritt oder Tod eines Regierungsrates die Gesamterneuerungswahlen durchgeführt werden, findet keine Ersatzwahl statt.
-Art. 49
-1
 
-Amtsantritt und Vereidigung
-
-Die bei den Gesamterneuerungswahlen Gewählten treten ihr Amt an der
-folgenden ordentlichen Landsgemeinde an. An dieser werden sie vereidigt.
 16
 
 I D/22/2
-2
+Art. 49
 
+Amtsantritt und Vereidigung
+
+1
+
+Die bei den Gesamterneuerungswahlen Gewählten treten ihr Amt an der
+folgenden ordentlichen Landsgemeinde an. An dieser werden sie vereidigt.
+2
 Der Amtsantritt eines in einer Ersatzwahl Gewählten wird vom Regierungsrat im Einvernehmen mit dem Gewählten festgelegt. Vor dem Amtsantritt
 muss der Gewählte dem Regierungsrat schriftlich erklären, dass er die Verfassung und die Gesetze halten sowie die Pflichten seines Amtes gewissen haft erfüllen werde. Seine Vereidigung erfolgt an der folgenden Landsgemeinde.
 Art. 50
@@ -944,7 +947,7 @@ Rücktritt vom Amt
 
 1
 
-Die Amtsinhaber sollen ihr Mandat grundsätzlich bis zum Ende der Amtsdauer ausüben.
+Die Amtsinhaber sollen ihr Mandat grundsätzlich bis zum Ende der Amts dauer ausüben.
 2
 Der Rücktritt während der Amtsdauer soll wenn möglich auf eine ordentli che Landsgemeinde erfolgen. Die entsprechende Erklärung ist bis Ende des
 vorangehenden Jahres dem Regierungsrat abzugeben.
@@ -1004,7 +1007,7 @@ Rücktrittes des Amtsinhabers die Gesamterneuerungswahlen gemäss Artikel 53 dur
 Art. 55 *
 1
 
-Die Wahlen der Gemeindebehörden erfolgen nach Massgabe des Gemeindegesetzes. Dabei gelten für die Durchführung der Urnenwahlen die Vorschriften dieses Gesetzes, soweit das Gemeindegesetz nichts Näheres bestimmt.
+Die Wahlen der Gemeindebehörden erfolgen nach Massgabe des Gemein degesetzes. Dabei gelten für die Durchführung der Urnenwahlen die Vorschriften dieses Gesetzes, soweit das Gemeindegesetz nichts Näheres bestimmt.
 
 6. Rechtsschutz
 Art. 56
@@ -1062,7 +1065,7 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 a.
 das Gesetz vom 2. Mai 1920 über die Wahl des Landrates;
 b.
-Artikel 11 des Gesetzes vom 6. Mai 1956 über das Gemeindewesen 1).
+Artikel 11 des Gesetzes vom 6. Mai 1956 über das Gemeindewesen1).
 2
 Der Einleitungssatz von Artikel 26 Absatz 1 des Gesetzes vom 6. Mai 1956
 über das Gemeindewesen2) wird wie folgt geändert:3)
@@ -1957,6 +1960,36 @@ eingefügt
 
 SBE XII/2 101
 
+04.05.2014
+
+01.09.2014
+
+Art. 25 Abs. 1
+
+geändert
+
+SBE 2014 36
+
+04.05.2014
+
+01.09.2014
+
+Art. 25 Abs. 2, a.
+
+geändert
+
+SBE 2014 36
+
+04.05.2014
+
+01.09.2014
+
+Art. 45 Abs. 1
+
+geändert
+
+SBE 2014 36
+
 22
 
 I D/22/2
@@ -2595,6 +2628,26 @@ totalrevidiert
 
 SBE X/7 522
 
+Art. 25 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 36
+
+Art. 25 Abs. 2, a.
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 36
+
 Art. 26
 
 02.05.2004
@@ -2695,6 +2748,16 @@ totalrevidiert
 
 SBE X/7 522
 
+Art. 45 Abs. 1
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 36
+
 Art. 46
 
 05.05.2002
@@ -2735,6 +2798,19 @@ totalrevidiert
 
 SBE IX/2 129
 
+24
+
+I D/22/2
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Titel 4.
 
 07.05.1995
@@ -2764,19 +2840,6 @@ Art. 52
 totalrevidiert
 
 SBE VI/1 32
-
-24
-
-I D/22/2
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 53
 
