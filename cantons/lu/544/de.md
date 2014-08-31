@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/52370/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/52371/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Schul- und Studiengelder sowie die
 Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons
 Luzern (Schulgeldverordnung)
-vom 11. Dezember 2007* (Stand 1. August 2014)
+vom 11. Dezember 2007* (Stand 1. September 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1, auf die
@@ -620,33 +620,15 @@ im Tagesaufenthalt
 
 10. 42 Höhere Berufsbildung und Weiterbildung
 a.
+b. 44
 
-b. 43
-
-Höhere Fachschule für Tourismus:
-– Gebühr für das gesamte Aufnahmeverfahren
-– Gebühr für die Aufnahmeprüfung in einem einzelnen
-Fach
-– Studiengebühren:
-– Studierende mit Wohnsitz im Kanton Luzern oder in
-einem Vereinbarungskanton
-– Den übrigen Studierenden wird nebst der allgemeinen Studiengebühr eine Gebühr auferlegt, welche
-dem Beitrag der Vereinbarungskantone entspricht.
+… 43
 Weiterbildungszentrum Kanton Luzern:
 Die Gebühren für die Weiterbildung und die übrigen Angebote der höheren Berufsbildung werden je nach Dauer und
 Umfang von der Schulleitung im Rahmen von 300 bis
 45 000 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
 
-Fr.
-Fr.
-
-515.–
-125.–
-
-pro Semester
-Fr. 800.–
-
-11. 44 Brückenangebote
+11. 45 Brückenangebote
 Das Schulgeld für Lernende in Brückenangeboten beträgt pro Schuljahr:
 –
 bei Vollzeitunterricht
@@ -657,6 +639,7 @@ Fr.
 –
 bei einem Unterrichtsanteil von weniger als 50 Prozent
 Fr.
+
 40
 
 465.–
@@ -665,13 +648,16 @@ Fr.
 
 Fassung gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 475).
 Aufgehoben durch Änderung vom 1. Mai 2012, in Kraft seit dem 1. August 2012 (G 2012 110).
+42
 Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 371).
 43
-Fassung gemäss Änderung vom 17. Juni 2014, in Kraft seit dem 1. August 2014 (G 2014 280).
+Aufgehoben durch Verordnung über die Höhere Fachschule für Tourismus an der Hochschule für Wirtschaft Luzern, Aufhebung vom 2. September 2014, rückwirkend in Kraft seit dem 1. September 2014
+(G 2014 347).
 44
+Fassung gemäss Änderung vom 17. Juni 2014, in Kraft seit dem 1. August 2014 (G 2014 280).
+45
 Eingefügt durch Änderung vom 21. Mai 2013, in Kraft seit dem 1. August 2013 (G 2013 262).
 41
-42
 
 Nr. 544
 
@@ -685,22 +671,22 @@ Zertifikaten und Bescheinigungen werden folgende Gebühren erhoben:
 1. Prüfungsgebühren
 a.
 
-b. 48
+b. 49
 
 c.
 d.
 
-45
+46
 
-Universität Luzern: 45
+Universität Luzern: 46
 – Zertifikat
-– ... 46
+– ... 47
 – Bachelor-Diplomprüfungen, pro Semester
 insgesamt maximal Fr. 420.–
 – Master-Diplomprüfungen, pro Semester
 insgesamt maximal Fr. 210.–
 – Doktorat
-– ... 47
+– ... 48
 – Diplomprüfung Religionspädagogisches Institut
 – Zertifikat Religionspädagogisches Institut
 – andere Prüfungen
@@ -712,7 +698,7 @@ Pädagogische Hochschule Luzern:
 – Master-Abschlussprüfung, Prüfung Erweiterungsdiplom
 oder Lehrdiplom Sekundarstufe II
 (im Wiederholungsfall: Fr. 100.–)
-... 49
+... 50
 Gymnasien und Maturitätsschule für Erwachsene:
 – Maturitätsprüfung
 – Diplomprüfung
@@ -768,14 +754,14 @@ Fr.
 Fassung gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. August 2013 (G 2013 262).
 Aufgehoben durch Änderung vom 23. November 2010, in Kraft seit dem 1. August 2011
 (G 2010 293).
-47
+48
 Aufgehoben durch Änderung vom 23. November 2010, in Kraft seit dem 1. August 2011
 (G 2010 293).
-48
-Eingefügt durch Änderung vom 21. Mai 2013, in Kraft seit dem 1. August 2013 (G 2013 258).
 49
+Eingefügt durch Änderung vom 21. Mai 2013, in Kraft seit dem 1. August 2013 (G 2013 258).
+50
 Aufgehoben durch Änderung vom 1. Mai 2012, in Kraft seit dem 1. August 2012 (G 2012 110).
-46
+47
 
 12
 
@@ -803,7 +789,7 @@ c.
 d.
 
 – Doktorat
-– ... 50
+– ... 51
 alle übrigen Diplome, Zertifikate, Fachmittelschulausweise,
 Maturitäts-, Berufsmaturitäts- und Fachmaturitätszeugnisse
 Bescheinigung über abgelegte Prüfungen
@@ -837,35 +823,35 @@ Als Wohnsitz gilt auch ein unter der Schulgeldverordnung für das Schuljahr
 2. In den Schul- und Studiengeldern sind die Kosten der persönlichen Lehrmittel,
 Schulmaterialien, Fotokopien, Exkursionen, Schullager usw. nicht enthalten. Sie
 werden von den Schulleitungen in Rechnung gestellt. Vorbehalten bleiben § 39 der
-Verordnung zum Gesetz über die Gymnasialbildung vom 19. Juni 2001 51 sowie § 33
+Verordnung zum Gesetz über die Gymnasialbildung vom 19. Juni 2001 52 sowie § 33
 der Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung vom
-6. Juni 2006 52.
+6. Juni 2006 53.
 
-50
+51
 
 Aufgehoben durch Änderung vom 23. November 2010, in Kraft seit dem 1. August 2011
 (G 2010 293).
 SRL Nr. 502
-52
+53
 SRL Nr. 432
-51
+52
 
 Nr. 544
 
 13
 
 3. Für Spezialangebote (Freikurse, Freifächer, Stützkurse, Förderkurse) können die
-Schulleitungen ein Kursgeld oder eine Einschreibegebühr von höchstens 270 Franken erheben. 53
+Schulleitungen ein Kursgeld oder eine Einschreibegebühr von höchstens 270 Franken erheben. 54
 4. Die Schulleitungen sind ermächtigt, von Lernenden, Studierenden und Auszubildenden einen Beitrag von höchstens 30 Franken pro Jahr zur Deckung von Schäden aus
 Diebstählen und Entwendungen in den Schulgebäuden, aus Beschädigungen von
-Brillen im Turn- und Sportbetrieb, aus Verlusten der Schulbibliothek sowie für allfällige Benützungsgebühren zu erheben. 54
+Brillen im Turn- und Sportbetrieb, aus Verlusten der Schulbibliothek sowie für allfällige Benützungsgebühren zu erheben. 55
 5. Die Rektorate der Universität Luzern und der Pädagogischen Hochschule Luzern
 sind ermächtigt, von den Studierenden für die Benützung von Angeboten des Hochschulsports Campus Luzern einen Beitrag von maximal 50 Franken pro Semester zu
-erheben. Bei besonders personal- oder materialintensiven Angeboten kann der Beitrag den Kosten entsprechend erhöht werden. 55
+erheben. Bei besonders personal- oder materialintensiven Angeboten kann der Beitrag den Kosten entsprechend erhöht werden. 56
 6. Die Schul- und Studiengelder sowie die Gebühren werden ab Beginn des Schul- oder Studienjahres beziehungsweise des Semesters fällig. Sie sind durch die Schulleitungen bis spätestens Ende Oktober beziehungsweise Ende Februar in Rechnung zu
 stellen; die Prüfungs- und Diplomgebühren sind dem Bildungs- und Kulturdepartement zu überweisen. Die Gebühr für ein Aufnahmeverfahren ist separat in Rechnung
 zu stellen und zu begleichen. Die Universität Luzern und die Pädagogische Hochschule Luzern erheben die Schul- und Studiengelder sowie die Gebühren auf eigene
-Rechnung. 56
+Rechnung. 57
 7. Lernende und Studierende, welche den Nachweis über die termingerechte Bezahlung der Gebühren für Aufnahmeverfahren und Prüfungen nicht erbringen, können
 von den Schulleitungen abgewiesen werden.
 8. Ausserkantonale Lernende und Studierende, die erst auf Beginn des zweiten Semesters in die Schule eintreten, haben nur die Hälfte des pro Schuljahr festgelegten
@@ -876,15 +862,15 @@ Schul- oder Studiengeldes rückerstattet.
 werden auch geschuldet, wenn eine Abmeldung nicht innert 30 Tagen seit Erhalt der
 schriftlichen Aufnahmebestätigung der Schule erfolgt.
 
-53
+54
 
 Fassung gemäss Änderung vom 17. Juni 2014, in Kraft seit dem 1. August 2014 (G 2014 280).
 Fassung gemäss Änderung vom 1. Mai 2012, in Kraft seit dem 1. August 2012 (G 2012 110).
 Fassung gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. August 2013 (G 2013 258).
-56
+57
 Fassung gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. August 2013 (G 2013 258).
-54
 55
+56
 
 14
 
@@ -895,11 +881,11 @@ Hochschule Luzern Zahlungspflichtigen das Schul- und Studiengeld ganz oder teilw
 Kompetenz bei Zahlungspflichtigen mit Wohnsitz im Kanton Luzern bei den Schulleitungen, bei ausserkantonalen Zahlungspflichtigen beim Bildungs- und Kulturdepartement. Beim freiwilligen Instrumental- und Gesangsunterricht können die
 Schulleitungen das Schulgeld anteilsmässig erlassen, wenn besondere Gründe
 (Relegation, Schulaustritt, Arztzeugnis usw.) vorliegen. Dem Bildungs- und Kulturdepartement ist von jedem Erlass Kenntnis zu geben. Werden Sozialhilfe, Stipendien
-oder Studiendarlehen bezogen, ist ein Erlass ausgeschlossen. Gebühren für Aufnahmeverfahren können nicht erlassen werden. 57
+oder Studiendarlehen bezogen, ist ein Erlass ausgeschlossen. Gebühren für Aufnahmeverfahren können nicht erlassen werden. 58
 11. Für Gaststudierende im Rahmen nationaler oder internationaler Mobilitätsprogramme gelten die Studiengeldregelungen der entsprechenden Abkommen.
 12. Die Schulleitungen und die schulischen Dienste können von Lernenden, Studierenden und anderen Leistungsnachfragenden für schuldhaft verursachten Mehraufwand
 eine Gebühr von höchstens 50 Franken erheben, sofern dies im Voraus schriftlich
-angekündigt wurde. 58
+angekündigt wurde. 59
 
 IV. Schlussbestimmungen
 Die Verordnung tritt auf Beginn des Schul- beziehungsweise des Studienjahres
@@ -910,8 +896,8 @@ Im Namen des Regierungsrates
 Schultheiss: Yvonne Schärli-Gerig
 Staatsschreiber: Viktor Baumeler
 
-57
 58
+59
 
 Fassung gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. August 2013 (G 2013 258).
 Eingefügt durch Änderung vom 1. Mai 2012, in Kraft seit dem 1. August 2012 (G 2012 110).
