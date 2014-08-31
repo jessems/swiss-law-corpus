@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/298_298_298"
 title: "Verordnung vom 21. Januar 1991 über die Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung (WZVV)"
 short: "WZVV"
 lang: "de"
-version: "2010-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20100420/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20100420-de-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20140901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von internationaler und nationaler Bedeutung
 922.32
 
 (WZVV)
-vom 21. Januar 1991 (Stand am 20. April 2010)
+vom 21. Januar 1991 (Stand am 1. September 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 11 des Bundesgesetzes vom 20. Juni 19861
@@ -138,9 +138,10 @@ www.bafu.admin.ch/schutzgebiete-inventare/07853/index.html?lang=de
 SR 170.512
 Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
 (AS 2009 2525, 2010 1567).
-Fassung gemäss Ziff. II der V vom 18. Febr. 2004 (AS 2004 1265).
+Fassung gemäss Ziff. II der V vom 18. Febr. 2004, in Kraft seit 1. März 2004
+(AS 2004 1265).
 
-Wasser- und Zugvogelreservate
+Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung. V
 
 922.32
 
@@ -159,14 +160,14 @@ und das Landen mit militärischen Luftfahrzeugen zu Ausbildungs- und
 Übungszwecken sind verboten. Vorbehalten sind die vertraglich geregelte
 Benützung besonderer Schiessplätze und militärischer Anlagen sowie von
 der Luftwaffe im Einvernehmen mit dem Bundesamt festgelegte abweichende Regelungen für militärische Luftfahrzeuge.
-f.10 Das Starten und das Landen mit zivilen Luftfahrzeugen aller Art sowie der
-Betrieb von Modellluftfahrzeugen sind verboten; vorbehalten sind der
-Betrieb von bestehenden Flugplätzen und besondere Bestimmungen nach
+f.10 Das Abfliegen und Landen mit zivilen, bemannten Luftfahrzeugen ist verboten, ausser nach den Bestimmungen der Artikel 19 Absatz 3 Buchstabe a
+und 28 Absatz 1 der Aussenlandeverordnung vom 14. Mai 201411.
+fbis.12 Der Betrieb von Modellluftfahrzeugen ist verboten, unter Vorbehalt von
 Artikel 2 Absatz 2.
-g.11 Das Fahren mit Drachensegelbrettern oder ähnlichen Geräten und der Betrieb
+g.13 Das Fahren mit Drachensegelbrettern oder ähnlichen Geräten und der Betrieb
 von Modellbooten sind verboten; vorbehalten sind besondere Bestimmungen
 nach Artikel 2 Absatz 2.
-h.12 Die Kantone können besondere Massnahmen zur Förderung und zum Schutz
+h.14 Die Kantone können besondere Massnahmen zur Förderung und zum Schutz
 der Fischbestände (fischereiliche Hegemassnahmen) bewilligen, sofern
 dadurch die Zielsetzung der Wasser- und Zugvogelreservate nicht beeinträchtigt wird.
 2 Die Durchführung von sportlichen Anlässen und sonstigen gesellschaftlichen Ver-
@@ -175,26 +176,23 @@ anstaltungen ist nur zulässig, wenn dadurch das Schutzziel nicht beeinträchtig
 3 Weitergehende
 
 oder anders lautende Artenschutzbestimmungen nach Artikel 2
-Absatz 2 bleiben vorbehalten.13
+Absatz 2 bleiben vorbehalten.15
 
-Art. 6
-
-Schutz der Lebensräume
-
-1 Bund und Kantone sorgen bei der Erfüllung ihrer Aufgaben dafür, dass den Schutz-
-
-zielen der Wasser- und Zugvogelreservate Rechnung getragen wird. Liegen im
-Einzelfall andere Interessen vor, ist anhand einer Interessenabwägung zu entscheiden.
 9
 10
 11
 12
 13
+14
+15
 
 Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
 (AS 2009 2525).
-Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
-(AS 2009 2525).
+Fassung gemäss Anhang Ziff. 7 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft
+seit 1. Sept. 2014 (AS 2014 1339).
+SR 748.132.3
+Eingefügt durch Anhang Ziff. 7 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft
+seit 1. Sept. 2014 (AS 2014 1339).
 Eingefügt durch Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
 (AS 2009 2525).
 Eingefügt durch Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
@@ -205,12 +203,19 @@ Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
 3
 
 922.32
+Art. 6
 
 Jagd
 
+Schutz der Lebensräume
+
+1 Bund und Kantone sorgen bei der Erfüllung ihrer Aufgaben dafür, dass den Schutz-
+
+zielen der Wasser- und Zugvogelreservate Rechnung getragen wird. Liegen im
+Einzelfall andere Interessen vor, ist anhand einer Interessenabwägung zu entscheiden.
 1bis Sind beim Vollzug durch den Bund andere Bundesbehörden als das Bundesamt
 zuständig, so wirkt dieses nach den Artikeln 62a und 62b des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 199714 mit.15
+Verwaltungsorganisationsgesetzes vom 21. März 199716 mit.17
 2 Die Wasser- und Zugvogelreservate sind bei der Richt- und Nutzungsplanung zu
 
 berücksichtigen.
@@ -218,7 +223,7 @@ berücksichtigen.
 
 oder anders lautende Biotopschutzbestimmungen nach Artikel 2
 Absatz 2 dieser Verordnung und nach den Artikeln 18 ff. des Bundesgesetzes vom
-1. Juli 196616 über den Natur- und Heimatschutz bleiben vorbehalten.17
+1. Juli 196618 über den Natur- und Heimatschutz bleiben vorbehalten.19
 
 Art. 7
 
@@ -245,21 +250,12 @@ ergreifen, welche erheblichen Schaden anrichten.
 2 Im Übrigen gelten die kantonalen Bestimmungen über die Verhütung von Wild-
 
 schäden.
-Art. 9
-
-Besondere Massnahmen
-
-1 Die Kantone können für die Regulierung von jagdbaren Tierarten in Wasser- und
-
-Zugvogelreservaten besondere Massnahmen vorsehen, sofern dies zur Verhütung
-von untragbaren Schäden notwendig ist und die Schutzziele dadurch nicht beeinträchtigt werden. Diese Massnahmen bedürfen einer vorgängigen Bewilligung durch
-das Bundesamt.18
-14
-15
 
 16
 17
+
 18
+19
 
 4
 
@@ -269,13 +265,20 @@ der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2525).
 SR 451
 Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
 (AS 2009 2525).
-Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
-(AS 2009 2525).
 
-Wasser- und Zugvogelreservate
+Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung. V
+
+Art. 9
 
 922.32
 
+Besondere Massnahmen
+
+1 Die Kantone können für die Regulierung von jagdbaren Tierarten in Wasser- und
+
+Zugvogelreservaten besondere Massnahmen vorsehen, sofern dies zur Verhütung
+von untragbaren Schäden notwendig ist und die Schutzziele dadurch nicht beeinträchtigt werden. Diese Massnahmen bedürfen einer vorgängigen Bewilligung durch
+das Bundesamt.20
 2 Die kantonale Fachstelle sorgt dafür, dass solche Massnahmen mit der Fachstelle
 
 für Naturschutz und dem Forstdienst koordiniert werden.
@@ -314,6 +317,8 @@ Aufgaben
 
 1 Die kantonale Fachstelle weist den Reservatsaufsehern folgende Aufgaben zu:
 
+20
+
 a.
 
 Vollzug der jagdpolizeilichen Aufgaben gemäss Jagdgesetz;
@@ -329,6 +334,15 @@ Mitarbeit bei der Planung, der Pflege und dem Unterhalt besonderer Lebensräume;
 d.
 
 Kennzeichnung und Markierung der Reservate im Gelände;
+
+Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2525).
+
+5
+
+922.32
+
+Jagd
 
 e.
 
@@ -347,12 +361,6 @@ h.
 
 Kontaktpflege, Information und Zusammenarbeit mit Vertretern der Gemeinden, der Land- und Forstwirtschaft, des Natur- und Landschaftsschutzes und
 der Jagd;
-
-5
-
-922.32
-
-Jagd
 
 i.
 
@@ -385,7 +393,7 @@ Ausbildung
 
 vate Weiterbildungskurse durch.
 
-5. Abschnitt:19 Abgeltungen
+5. Abschnitt:21 Abgeltungen
 Art. 14
 
 Aufsicht
@@ -393,6 +401,11 @@ Aufsicht
 1 Die Höhe der globalen Abgeltungen an die Kosten für die Aufsicht in den Wasser-
 
 und Zugvogelreservaten wird zwischen dem Bundesamt und dem betroffenen Kanton ausgehandelt. Sie richtet sich nach:
+
+21
+
+6
+
 a.
 
 der internationalen oder nationalen Bedeutung der Reservate;
@@ -406,17 +419,19 @@ c.
 
 der notwendigen Infrastruktur für die Aufsicht und Markierung der Reservate
 im Gelände;
+Fassung gemäss Ziff. I 23 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+
+Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung. V
 
 d.
+
+922.32
 
 den unter Beteiligung des Bundesamtes erarbeiteten Nutzungskonzepten zur
 Vermeidung von erheblicher Störung.
 
 2 Der Grundbeitrag beträgt pro Jahr:
-
-19
-
-6
 
 a.
 
@@ -426,14 +441,7 @@ b.
 
 für alle Reservate von nationaler Bedeutung: 14 000 Franken.
 
-Fassung gemäss Ziff. I 23 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-
-Wasser- und Zugvogelreservate
-
 Art. 15
-
-922.32
 
 Wildschäden
 
@@ -477,13 +485,12 @@ die Angaben und Unterlagen zu den Gegenständen der Programmvereinbarung.
 3 Für die Auszahlung, die Berichterstattung und Kontrolle sowie die mangelhafte
 
 Erfüllung der Pflicht zur Berichterstattung und zur Leistungserbringung gelten die
-Artikel 10–11 der Verordnung vom 16. Januar 199120 über den Natur- und Heimatschutz sinngemäss.
+Artikel 10–11 der Verordnung vom 16. Januar 199122 über den Natur- und Heimatschutz sinngemäss.
 
 6. Abschnitt: Inkrafttreten
 Art. 17
 Diese Verordnung tritt am 1. Februar 1991 in Kraft.
-
-20
+22
 
 SR 451.1
 
@@ -493,7 +500,7 @@ SR 451.1
 
 Jagd
 
-Anhang 121
+Anhang 123
 (Art. 2 Abs. 1)
 
 Reservate von internationaler Bedeutung
@@ -659,7 +666,7 @@ VD, GE
 114
 115
 116
-21
+23
 
 8
 
@@ -668,9 +675,9 @@ VD, GE
 Fassung gemäss Ziff. II Abs. 1 der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
 (AS 2009 2525).
 
-922.32
+Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung. V
 
-Wasser- und Zugvogelreservate
+922.32
 
 Nr.
 
@@ -738,9 +745,9 @@ SG
 
 Jagd
 
-Anhang 222
+Anhang 224
 
-22
+24
 
 10
 

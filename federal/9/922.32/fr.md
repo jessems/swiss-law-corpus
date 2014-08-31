@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/298_298_298"
 title: "Ordonnance du 21 janvier 1991 sur les réserves d'oiseaux d'eau et de migrateurs d'importance internationale et nationale (OROEM)"
 short: "OROEM"
 lang: "fr"
-version: "2010-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20100420/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20100420-fr-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20140901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20140901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’importance internationale et nationale
 922.32
 
 (OROEM)
-du 21 janvier 1991 (Etat le 20 avril 2010)
+du 21 janvier 1991 (Etat le 1er septembre 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 11 de la loi fédérale du 20 juin 19861 sur la chasse et la protection des
@@ -66,7 +66,7 @@ RS 451
 3
 RS 0.451.45
 4
-Nouvelle teneur selon le ch. I de l'O du 13 mai 2009, en vigueur depuis le 1er juillet 2009
+Nouvelle teneur selon le ch. I de l’O du 13 mai 2009, en vigueur depuis le 1er juil. 2009
 (RO 2009 2525).
 
 1
@@ -147,11 +147,13 @@ vertu de l’art. 2, al. 2, sont réservées;
 
 RS 170.512
 www.bafu.admin.ch/schutzgebiete-inventare/07853/index.html?lang=fr
-Nouvelle teneur selon le ch. I de l’O du 13 mai 2009, en vigueur depuis le 1er juillet 2009
+Nouvelle teneur selon le ch. I de l’O du 13 mai 2009, en vigueur depuis le 1er juil. 2009
 (RO 2009 2525, 2010 1567).
-Nouvelle teneur selon le ch. II de l’O du 18 fév. 2004 (RO 2004 1265).
+Nouvelle teneur selon le ch. II de l’O du 18 fév. 2004, en vigueur depuis le 1er mars 2004
+(RO 2004 1265).
 
-Réserves d’oiseaux d’eau et de migrateurs
+Réserves d’oiseaux d’eau et de migrateurs d’importance
+internationale et nationale. O
 
 d.
 
@@ -169,14 +171,15 @@ d’entraînement sont interdits; l’utilisation de places de tir et d’instal
 militaires particulières selon des dispositions contractuelles ainsi qu’une
 réglementation différente pour les aéronefs militaires définie par les Forces
 aériennes en accord avec l’Office sont réservées;
-f.10 le décollage et l’atterrissage d’aéronefs civils quels qu’ils soient ainsi que la
-circulation de modèles réduits d’aéronefs sont interdits; l’exploitation
-d’aérodromes existants et les dispositions particulières prises en vertu de
-l’art. 2, al. 2, sont réservées;
-g.11 l’utilisation de planches à voile tirées par des cerfs-volants ou d’engins du
+f.10 le décollage et l’atterrissage d’aéronefs civils avec occupants sont interdits
+sous réserve des dispositions figurant aux art. 19, al. 3, let. a, et 28, al. 1, de
+l’ordonnance du 14 mai 2014 sur les atterrissages en campagne11;
+fbis.12 la circulation de modèles réduits d’aéronefs est interdite, sous réserve de
+l’art. 2, al. 2;
+g.13 l’utilisation de planches à voile tirées par des cerfs-volants ou d’engins du
 même type et la circulation de modèles réduits d’engins flottants sont interdites; les dispositions particulières prises en vertu de l’art. 2, al. 2, sont
 réservées;
-h.12 les cantons peuvent autoriser des mesures particulières de développement et
+h.14 les cantons peuvent autoriser des mesures particulières de développement et
 de protection des peuplements de poissons (mesures de gestion halieutique)
 pour autant qu’elles ne compromettent pas l’objectif visé par les réserves
 d’oiseaux d’eau et de migrateurs.
@@ -187,8 +190,36 @@ admise que si elle ne peut compromettre le but visé par la protection. Les orga
 
 3 D’autres dispositions, d’une plus grande portée ou d’une autre teneur, visant la
 
-protection des espèces conformément à l’art. 2, al. 2, sont réservées.13
+protection des espèces conformément à l’art. 2, al. 2, sont réservées.15
+
+9
+10
+11
+12
+13
+14
+15
+
+Nouvelle teneur selon le ch. I de l’O du 13 mai 2009, en vigueur depuis le 1er juil. 2009
+(RO 2009 2525).
+Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 14 mai 2014 sur les atterrissages en
+campagne, en vigueur depuis le 1er sept. 2014 (RO 2014 1339).
+RS 748.132.3
+Introduite par le ch. 7 de l’annexe à l’O du 14 mai 2014 sur les atterrissages en campagne,
+en vigueur depuis le 1er sept. 2014 (RO 2014 1339).
+Introduite par le ch. I de l’O du 13 mai 2009, en vigueur depuis le 1er juil. 2009
+(RO 2009 2525).
+Introduite par le ch. I de l’O du 13 mai 2009, en vigueur depuis le 1er juil. 2009
+(RO 2009 2525).
+Nouvelle teneur selon le ch. I de l’O du 13 mai 2009, en vigueur depuis le 1er juil. 2009
+(RO 2009 2525).
+
+3
+
+922.32
 Art. 6
+
+Chasse
 
 Protection des biotopes
 
@@ -197,39 +228,16 @@ Protection des biotopes
 assurer la prise en compte de la protection visée par les réserves d’oiseaux d’eau et
 de migrateurs. Dans le cas particulier où d’autres intérêts sont en jeu, la décision sera
 prise sur la base d’une appréciation de tous les intérêts.
-9
-10
-11
-12
-13
-
-Nouvelle teneur selon le ch. I de l'O du 13 mai 2009, en vigueur depuis le 1er juillet 2009
-(RO 2009 2525).
-Nouvelle teneur selon le ch. I de l'O du 13 mai 2009, en vigueur depuis le 1er juillet 2009
-(RO 2009 2525).
-Introduite par le ch. I de l'O du 13 mai 2009, en vigueur depuis le 1er juillet 2009
-(RO 2009 2525).
-Introduite par le ch. I de l'O du 13 mai 2009, en vigueur depuis le 1er juillet 2009
-(RO 2009 2525).
-Nouvelle teneur selon le ch. I de l'O du 13 mai 2009, en vigueur depuis le 1er juillet 2009
-(RO 2009 2525).
-
-3
-
-922.32
-
-Chasse
-
 1bis Lorsque des autorités fédérales autres que l'office sont compétentes pour
 l’exécution, la collaboration de ce dernier est régie par les art. 62a et 62b de la loi
-fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration14.15
+fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration16.17
 2 Les réserves d’oiseaux d’eau et de migrateurs doivent être prises en considération
 
 lors de l’élaboration de plans directeurs et de plans d’affectation.
 3 D’autres dispositions, d’une plus grande portée ou d’une autre teneur, visant la
 
 protection des biotopes selon l’art. 2, al. 2, de la présente ordonnance ou conformément aux art. 18 ss de la loi fédérale du 1er juillet 1966 sur la protection de la nature
-et du paysage16, sont réservées.17
+et du paysage18, sont réservées.19
 Art. 7
 
 Signalisation et information
@@ -259,23 +267,24 @@ animaux pouvant être chassés, lorsqu’ils causent des dégâts importants.
 2 Pour le reste, les dispositions cantonales concernant la prévention des dommages
 causés par la faune sauvage sont applicables.
 
-14
-15
-
 16
 17
+
+18
+19
 
 4
 
 RS 172.010
-Introduit par le ch. II 21 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
-et la simplification des procédures de décision (RO 2000 703). Nouvelle teneur selon le
-ch. I de l’O du 13 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2525).
+Introduit par le ch. II 21 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la
+simplification des procédures de décision (RO 2000 703). Nouvelle teneur selon le ch. I de
+l’O du 13 mai 2009, en vigueur depuis le 1er juil. 2009 (RO 2009 2525).
 RS 451
-Nouvelle teneur selon le ch. I de l’O du 13 mai 2009, en vigueur depuis le 1er juillet 2009
+Nouvelle teneur selon le ch. I de l’O du 13 mai 2009, en vigueur depuis le 1er juil. 2009
 (RO 2009 2525).
 
-Réserves d’oiseaux d’eau et de migrateurs
+Réserves d’oiseaux d’eau et de migrateurs d’importance
+internationale et nationale. O
 
 Art. 9
 
@@ -287,7 +296,7 @@ Mesures particulières
 
 mesures particulières de régulation des populations d’espèces pouvant être chassées,
 à condition que ces mesures soient nécessaires à la prévention de dommages intolérables et qu’elles ne compromettent pas les buts visés par la protection. Ces mesures
-requièrent une autorisation préalable de l’Office.18
+requièrent une autorisation préalable de l’Office.20
 2 Le service cantonal compétent veille à coordonner ces mesures avec le service de la
 
 protection de la nature et le service forestier.
@@ -333,13 +342,10 @@ Tâches
 1 Le service cantonal compétent confie les tâches suivantes aux surveillants des ré-
 
 serves:
-a.
 
-18
+20
 
-Accomplissement des fonctions relevant de la police de la chasse en vertu de
-la loi sur la chasse;
-Nouvelle teneur selon le ch. I de l'O du 13 mai 2009, en vigueur depuis le 1er juillet 2009
+Nouvelle teneur selon le ch. I de l’O du 13 mai 2009, en vigueur depuis le 1er juil. 2009
 (RO 2009 2525).
 
 5
@@ -347,6 +353,11 @@ Nouvelle teneur selon le ch. I de l'O du 13 mai 2009, en vigueur depuis le 1er j
 922.32
 
 Chasse
+
+a.
+
+Accomplissement des fonctions relevant de la police de la chasse en vertu de
+la loi sur la chasse;
 
 b.
 
@@ -412,11 +423,12 @@ relatifs aux réserves d’oiseaux d’eau et de migrateurs.
 
 6
 
-Réserves d’oiseaux d’eau et de migrateurs
+Réserves d’oiseaux d’eau et de migrateurs d’importance
+internationale et nationale. O
 
 922.32
 
-Chapitre 519 Indemnités
+Chapitre 521 Indemnités
 Art. 14
 
 Surveillance
@@ -487,7 +499,7 @@ exceptionnellement, de l’ampleur de dommages particulièrement élevés.
 Art. 16
 Abrogé
 
-19
+21
 
 Nouvelle teneur selon le ch. I 23 de l’O du 7 nov. 2007 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
@@ -508,7 +520,7 @@ Compétence et procédures
 programmes et sur les informations et documents relatifs aux objets de celles-ci.
 3 Les art. 10 à 11 de l’ordonnance du 16 janvier 1991 sur la protection de la nature et
 
-du paysage20 s’appliquent par analogie au versement, au compte rendu et au contrôle, ainsi qu’aux mesures à prendre en cas d’exécution imparfaite de l’obligation de
+du paysage22 s’appliquent par analogie au versement, au compte rendu et au contrôle, ainsi qu’aux mesures à prendre en cas d’exécution imparfaite de l’obligation de
 présenter un compte rendu et de fournir une prestation.
 
 Chapitre 6
@@ -518,7 +530,7 @@ Entrée en vigueur
 Art. 17
 La présente ordonnance entre en vigueur le 1er février 1991.
 
-20
+22
 
 8
 
@@ -526,9 +538,10 @@ RS 451.1
 
 922.32
 
-Réserves d’oiseaux d’eau et de migrateurs
+Réserves d’oiseaux d’eau et de migrateurs d’importance
+internationale et nationale. O
 
-Annexe 121
+Annexe 123
 (art. 2, al. 1)
 
 Réserves d’importance internationale
@@ -636,7 +649,6 @@ Plaine de l’Orbe: Chavornay jusqu’à
 Bochuz
 Salavaux
 Mies/Versoix
-Pointe de Promenthoux
 
 VS
 BE, SO
@@ -681,9 +693,7 @@ VD
 
 VD
 VD, GE
-VD
 
-2001
 2001
 2001
 
@@ -697,15 +707,12 @@ VD
 114
 115
 116
-117
-21
+23
 
 2009
 
-2009
-
-Nouvelle teneur selon le ch. II al. 1 de l'O du 13 mai 2009, en vigueur depuis le
-1er juillet 2009 (RO 2009 2525).
+Nouvelle teneur selon le ch. II al. 1 de l’O du 13 mai 2009, en vigueur depuis le
+1er juil. 2009 (RO 2009 2525).
 
 9
 
@@ -721,6 +728,9 @@ Canton(s)
 
 Inscription
 
+Révision(s)
+
+117
 118
 119
 120
@@ -732,6 +742,7 @@ Inscription
 126
 127
 
+Pointe de Promenthoux
 Port Noir jusqu’à Hermance
 Bolle di Magadino
 Pfäffikersee
@@ -743,6 +754,7 @@ Lac de la Gruyère à Broc
 Chablais (Lac de Morat)
 Kaltbrunner Riet
 
+VD
 GE
 TI
 ZH
@@ -756,6 +768,7 @@ SG
 
 2001
 2001
+2001
 2009
 2009
 2009
@@ -763,21 +776,22 @@ SG
 2009
 2009
 2009
+2009
+
 2009
 
 10
 
-Révision(s)
+Réserves d’oiseaux d’eau et de migrateurs d’importance
+internationale et nationale. O
 
 922.32
 
-Réserves d’oiseaux d’eau et de migrateurs
+Annexe 224
 
-Annexe 222
+24
 
-22
-
-Abrogée par le ch. II al. 2 de l'O du 13 mai 2009, avec effet au 1er juillet 2009
+Abrogée par le ch. II al. 2 de l’O du 13 mai 2009, avec effet au 1er juil. 2009
 (RO 2009 2525).
 
 11
