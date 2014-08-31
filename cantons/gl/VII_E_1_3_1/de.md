@@ -1,17 +1,18 @@
 ---
 jurisdiction: "GL"
 number: "VII E/1/3/1"
-title: "Vollzugsverordnung über den Energiefonds"
+title: "Verordnung über den Vollzug der Verordnung über den Energiefonds"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/38694/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/38695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7592"
 format: "pdf"
 ---
 
 VII E/1/3/1
-Vollzugsverordnung über den Energiefonds
-Vom 21. Dezember 2010 (Stand 1. August 2014)
+Verordnung über den Vollzug der Verordnung über den
+Energiefonds *
+Vom 21. Dezember 2010 (Stand 1. September 2014)
 
 Der Regierungsrat,
 gestützt auf die Artikel 7 und 8 der Verordnung über den Energiefonds 1),
@@ -68,9 +69,6 @@ Minergie-P
 c.
 Minergie-P-ECO
 2,0,
-d.
-Minergie-A-(ECO)
-4,0.
 1)
 
 GS VII E/1/3
@@ -80,8 +78,10 @@ SBE XI/8 527
 1
 
 VII E/1/3/1
+d.
+Minergie-A-(ECO)
+4,0.
 4
-
 Gebühren für die Zertifizierung von Minergiebauten werden vom Kanton
 übernommen.
 Art. 3 *
@@ -116,7 +116,6 @@ Energieeffizienz
 1
 
 …… *
-2
 Für den Ersatz der Beleuchtung in Industrie, Gewerbe, Bürobauten und
 Verkaufslokalen wird ein Beitrag von 15 Prozent bzw. maximal 10'000 Franken gewährt.
 3
@@ -129,33 +128,35 @@ Kosten für eine Bestandesaufnahme (Energie-Check-up) nach den Vorgaben
 der mit der Umsetzung und dem Monitoring von Zielvereinbarungen und bei
 der CO2-Abgabebefreiung betrauten Organisationen einen Beitrag leisten.
 Der Beitrag beträgt 50 Prozent der Kosten der Bestandesaufnahme, im Maximum 8000 Franken. Diese Fördermassnahme ist befristet bis zum 31. Dezember 2014. *
+2
+
 Art. 3b * * Energieeffizienz-Gebäudetechnik
 1
 
 Für Massnahmen im Bereich der Gebäudeautomatik (GA) und dem technischen Gebäudemanagement (TGM) nach der Norm SIA 386.110 (EN 15232)
 wird ein Beitrag gewährt.
+
 2
+
+VII E/1/3/1
+2
+
 Der Beitrag wird wie folgt festgelegt:
 a.
 Neubauten: Planung der einzelnen Gewerke in der GA-Effizienzklasse
 B, 10 Prozent der Investitionen pro Gewerk
 max. 5000 Franken
-2
-
-VII E/1/3/1
 b.
-c.
-d.
-
 Neubauten: Planung der einzelnen Gewerke in der GA-Effizienzklasse
 A, 20 Prozent der Investitionen pro Gewerk
 max. 10'000 Franken
+c.
 Sanierungen: Verbesserung um eine GA-Effizienzklasse A, 10 Prozent
 der Investitionen pro Gewerk
 max. 5000 Franken
+d.
 Sanierungen: Verbesserung um zwei GA-Effizienzklassen A, 20 Prozent der Investitionen pro Gewerk
 max. 10'000 Franken
-
 Art. 4
 
 Energiecoaching
@@ -203,12 +204,13 @@ Thermische Sonnennutzung
 
 Für thermische Solaranlagen wird ein Grundbeitrag von 2000 Franken und
 ein Flächenbeitrag von 250 Franken pro Quadratmeter gewährt. Hybridkollektoren werden mit einem Faktor von 1.6 bewertet. Für thermische Solaranlagen wird maximal ein Förderbeitrag von 10'000 Franken ausbezahlt. *
-2
-Für solare Heubelüftungsanlagen beträgt der Förderbeitrag 30 Prozent der
-nicht amortisierbaren Mehrkosten, im Maximum 10'000 Franken pro Objekt. *
 3
 
 VII E/1/3/1
+2
+
+Für solare Heubelüftungsanlagen beträgt der Förderbeitrag 30 Prozent der
+nicht amortisierbaren Mehrkosten, im Maximum 10'000 Franken pro Objekt. *
 Art. 7
 
 Ersatz von Elektroheizungen
@@ -256,18 +258,18 @@ a.
 Fernwärmenetze,
 b.
 Wärmeverbunde (mit einer erneuerbaren oder teilerneuerbaren Energiequelle),
-c.
-Abwärmenutzungen,
-d.
-Wärmekraftkopplungsanlagen (mit einer erneuerbaren Energiequelle),
-e.
-wegweisende Projekte für den Kanton zur Energienutzung (Leuchtturmprojekte),
 4
 
 VII E/1/3/1
+c.
+d.
+e.
 f.
 g.
 
+Abwärmenutzungen,
+Wärmekraftkopplungsanlagen (mit einer erneuerbaren Energiequelle),
+wegweisende Projekte für den Kanton zur Energienutzung (Leuchtturmprojekte),
 Nutzungsgradverbesserungen (gewerbliche/industrielle Prozesse),
 Weiterbildungskurse, Informationsveranstaltungen.
 
@@ -530,6 +532,16 @@ eingefügt
 
 SBE 2014 02
 
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 25
+
 03.07.2014
 
 01.08.2014
@@ -554,6 +566,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 25
 
 Art. 1 Abs. 1
 
