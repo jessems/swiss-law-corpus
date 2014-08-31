@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V A/11/1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20A/11/1/versions/2531/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20A/11/1/versions/2532/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7223"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ V A/11/1
 
 Polizeigesetz des Kantons Glarus
 
-Vom 06.05.2007 (Stand 01.01.2013)
+Vom 06.05.2007 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -61,9 +61,9 @@ Vom 06.05.2007 (Stand 01.01.2013)
 
 <sup>2</sup> Die Genehmigung von mit dem Bund, den Kantonen oder dem Ausland ausgehandelten Konkordaten und Verträgen über die polizeiliche Zusammenarbeit und den grenzüberschreitenden Polizeieinsatz erfolgt nach Massgabe der Kantonsverfassung.
 
-<sup>3</sup> Der Regierungsrat kann in besonderen Lagen andere Kantone, den Bund oder das Ausland um Unterstützung ersuchen oder den Einsatz der Kantonspolizei in anderen Kantonen, dem Bund oder dem Ausland anordnen.
+<sup>3</sup> Der Regierungsrat kann in besonderen Lagen andere Kantone, den Bund oder das Ausland um Unterstützung ersuchen oder dort den Einsatz der Kantonspolizei anordnen. Wiederkehrende Einsätze für Sport- oder Kulturveranstaltungen oder für internationale Anlässe und dergleichen können vom Regierungsrat über einen längeren Zeitraum bewilligt werden. \*
 
-<sup>4</sup> Bei hoher zeitlicher und sachlicher Dringlichkeit kann das Polizeikommando die notwendigen Anordnungen treffen; davon ausgenommen ist die Anordnung eines Einsatzes in das Ausland. Es hat das zuständige Departement hiervon sofort in Kenntnis zu setzen.
+<sup>4</sup> In dringenden Fällen entscheidet das Polizeikommando. Das Departement ist sobald als möglich in Kenntnis zu setzen. \*
 
 # 2. Grundsätze polizeilichen Handelns
 
@@ -263,9 +263,22 @@ Vom 06.05.2007 (Stand 01.01.2013)
 
 <sup>5</sup> Werden die sichergestellten Gegenstände trotz Aufforderung mit Fristansetzung nicht abgeholt, erhebt darauf niemand Anspruch, sind die Gegenstände schneller Wertverminderung ausgesetzt oder ist ihre Aufbewahrung mit erheblichen Kosten oder Schwierigkeiten verbunden, dürfen sie verwertet oder, wenn eine Verwertung nicht möglich ist, vernichtet werden.
 
-###### Art. 25 Überwachung
+###### Art. 25 Überwachung im Allgemeinen \*
 
-<sup>1</sup> Die Kantonspolizei darf zur Erfüllung ihrer Aufgaben allgemein zugängliche Orte mit technischen Geräten offen oder verdeckt überwachen und soweit notwendig Bild- und Tonaufnahmen machen.
+<sup>1</sup> Zur Erfüllung ihres Auftrages darf die Kantonspolizei den öffentlich zugänglichen Raum in der Weise mit Audio- und Videogeräten überwachen, dass Personen nicht identifiziert werden können. \*
+
+<sup>2</sup> Die weitergehende Auswertung von Aufzeichnungen durch die Staatsanwaltschaft zur Verfolgung von Verbrechen und Vergehen bleibt vorbehalten. \*
+
+###### Art. 25a \* Überwachung mit der Möglichkeit zur Personenidentifikation
+
+<sup>1</sup> Zur Wahrung der öffentlichen Sicherheit und Ordnung sowie zur Verhinderung und Erkennung strafbarer Handlungen, insbesondere zum Schutz von Personen, darf die Polizei den öffentlich zugänglichen Raum in der Weise mit Audio- und Videogeräten überwachen, dass Personen identifiziert werden können.
+
+<sup>2</sup> Die Überwachung muss vom Polizeikommandanten angeordnet sowie örtlich und zeitlich begrenzt werden. Sie setzt voraus, dass:
+
+- a. am überwachten Ort Straftaten bereits begangen worden sind oder mit solchen zu rechnen ist und
+- b. keine weniger eingreifenden Mittel zur Verfügung stehen.
+
+<sup>3</sup> Die Öffentlichkeit ist durch Hinweistafeln, Anzeigen auf Bildschirmen oder in anderer geeigneter Weise auf den Einsatz der Audio- und Videogeräte aufmerksam zu machen.
 
 ###### Art. 26 Polizeiliche Berichte
 
@@ -436,40 +449,49 @@ Vom 06.05.2007 (Stand 01.01.2013)
 
 <sup>3</sup> Der Kanton nimmt im Umfang seiner Schadenersatzleistung Rückgriff auf Dritte, die für den Schaden haften.
 
-# 9. Private Ordnungs-, Sicherheits-, Detekteidienste
+# 9. Private Sicherheitsdienstleistungen \*
 
 ###### Art. 40 Pflichten
 
-<sup>1</sup> Private Ordnungs-, Sicherheits- und Detekteidienste oder in diesem Bereich gewerbsmässig tätige Privatpersonen haben
+<sup>1</sup> Private Erbringer von Sicherheitsdienstleistungen beachten das staatliche Gewaltmonopol und stehen im Kontakt mit der Polizei. Insbesondere haben sie: \*
 
-- a. der Kantonspolizei Auskunft über getroffene und geplante Massnahmen zu erteilen und alle besonderen Vorkommnisse zu melden, sofern dies für die polizeiliche Aufgabenerfüllung relevant ist;
-- b. über ihre Wahrnehmungen aus dem Bereich der Tätigkeit der Polizei Stillschweigen zu bewahren;
-- c. alles zu unterlassen, was zu ihrer Verwechslung mit Polizeiorganen führen oder die Erfüllung der Aufgabe der Kantonspolizei beeinträchtigen könnte.
+- a. \* der Polizei die Gefährdung oder Verletzung bedeutsamer Rechtsgüter zu melden, sofern dies ein Einschreiten der Polizei erfordert;
+- b. \* der Polizei auf Verlangen Auskunft über getroffene und geplante Einsatzmassnahmen zu erteilen;
+- c. \* über ihre Wahrnehmungen aus den Tätigkeitsbereichen der Polizei Stillschweigen zu bewahren;
+- d. \* Handlungen der Polizei und anderer Behörden nicht zu behindern und bei gemeinsamen Einsätzen mit ihnen zusammenzuarbeiten.
 
-<sup>2</sup> Wer die Verhaltenspflichten gemäss Absatz 1 verletzt, wird mit Busse bestraft.
+<sup>2</sup> Die Erscheinung der privaten Sicherheitsdienstleister in der Öffentlichkeit darf zu keiner Verwechslung mit staatlichen Behörden und Institutionen Anlass geben. Das Sicherheitsgefühl der Bevölkerung beeinträchtigende Werbung ist untersagt. \*
 
 ###### Art. 41 Bewilligung
 
-<sup>1</sup> Der Regierungsrat kann die Tätigkeiten von privaten Ordnungs-, Sicherheits- und Detekteidiensten oder in diesem Bereich gewerbsmässig tätigen Privatpersonen einer Bewilligungspflicht unterstellen und für diese spezielle Regelungen erlassen.
+<sup>1</sup> Der Regierungsrat kann die Tätigkeit privater Erbringer von Sicherheitsdienstleistungen einer Bewilligungspflicht unterstellen und hierfür besondere zusätzliche Regelungen erlassen. \*
 
-###### Art. 42 Verbot
+###### Art. 42 Sanktionen \*
 
-<sup>1</sup> Das zuständige Departement kann die Tätigkeiten von privaten Ordnungs-, Sicherheits- und Detekteidiensten oder in diesem Bereich gewerbsmässig tätigen Privatpersonen verbieten bzw. eine erteilte Bewilligung entziehen, wenn
+<sup>1</sup> Die zuständige Verwaltungsbehörde sistiert oder verbietet die Tätigkeit eines privaten Sicherheitsdienstleisters, insbesondere wenn dieser: \*
 
-- a. sie wiederholt gegen die Verhaltenspflichten gemäss Artikel 40 verstossen;
-- b. sie wegen eines Verbrechens oder Vergehens verurteilt worden sind;
-- c. die öffentliche Sicherheit und Ordnung dies erfordert;
-- d. sie Auflagen und Bedingungen der Bewilligung wiederholt verletzt haben.
+- a. \* in schwerwiegender Weise gegen die Pflichten gemäss Artikel 40 verstossen hat;
+- b. \* wegen eines Verbrechens oder Vergehens im Strafregister verzeichnet ist.
+- c.–d. \* …
 
-<sup>2</sup> Vor dem Entzug der Bewilligung ergeht in der Regel eine Verwarnung.
+<sup>2</sup> Eine Bewilligung wird durch die zuständige Verwaltungsbehörde entzogen, insbesondere wenn: \*
 
-<sup>3</sup> Gerichts- und Verwaltungsbehörden melden dem zuständigen Departement den Eintritt von Verbotsgründen.
+- a. \* die Voraussetzungen für die Erteilung einer Bewilligung nicht mehr gegeben sind;
+- b. \* gegen die mit einer Bewilligung verbundenen Pflichten verstossen wird.
 
-###### Art. 43 Verhältnis zur Kantonspolizei
+<sup>2a</sup> In leichteren Fällen kann ein Verweis ausgesprochen werden. \*
 
-<sup>1</sup> Die privaten Ordnungs-, Sicherheits- und Detekteidienste oder die in diesem Bereich gewerbsmässig tätigen Privatpersonen unterliegen der Aufsicht der Kantonspolizei.
+<sup>3</sup> Gerichts- und Verwaltungsbehörden melden der zuständigen Verwaltungsbehörde den Eintritt von Verbotsgründen. \*
 
-<sup>2</sup> Sie verfügen über keine hoheitlichen Befugnisse und sind bei gemeinsamen Einsätzen im Rahmen des Zumutbaren zur Zusammenarbeit mit der Kantonspolizei verpflichtet.
+###### Art. 43 Aufsicht \*
+
+<sup>1</sup> Die privaten Erbringer von Sicherheitsdienstleistungen unterliegen der Aufsicht der Kantonspolizei. Sie kann in Räumlichkeiten des privaten Sicherheitsdienstleisters oder an den Einsatzorten Kontrollen durchführen oder durchführen lassen. \*
+
+<sup>2</sup> … \*
+
+###### Art. 43a \* Strafbestimmung
+
+<sup>1</sup> Wer in schwerwiegender Weise gegen die Pflichten gemäss Artikel 40 oder die mit einer Bewilligung verbundenen Pflichten verstösst, wird mit Busse bestraft. Fahrlässigkeit, Versuch und Gehilfenschaft sind strafbar.
 
 # 10. Rechtsschutz
 
@@ -487,9 +509,7 @@ Vom 06.05.2007 (Stand 01.01.2013)
 
 # 11. Schlussbestimmungen
 
-###### Art. 45 Vollzugsbestimmungen
-
-<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen Verordnungen.
+###### Art. 45 \* …
 
 ###### Art. 46 Änderung bisherigen Rechts[^7]
 
@@ -521,12 +541,44 @@ SBE X/5 279
 | 06.05.2012 | 01.01.2013 | Art. 16a Abs. 2 | geändert | SBE XII/4 282 |
 | 06.05.2012 | 01.01.2013 | Art. 19 | Sachüberschrift geänd. | SBE XII/4 282 |
 | 06.05.2012 | 01.01.2013 | Art. 19 Abs. 1 | geändert | SBE XII/4 282 |
+| 04.05.2014 | 01.09.2014 | Art. 5 Abs. 3 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 5 Abs. 4 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 25 | Sachüberschrift geänd. | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 25 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 25 Abs. 2 | eingefügt | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 25a | eingefügt | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Titel 9. | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 40 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 40 Abs. 1, a. | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 40 Abs. 1, b. | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 40 Abs. 1, c. | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 40 Abs. 1, d. | eingefügt | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 40 Abs. 2 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 41 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 42 | Sachüberschrift geänd. | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 42 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 42 Abs. 1, a. | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 42 Abs. 1, b. | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 42 Abs. 1, c. | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 42 Abs. 1, d. | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 42 Abs. 2 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 42 Abs. 2, a. | eingefügt | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 42 Abs. 2, b. | eingefügt | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 42 Abs. 2a | eingefügt | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 42 Abs. 3 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 43 | Sachüberschrift geänd. | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 43 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 43 Abs. 2 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 43a | eingefügt | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 45 | aufgehoben | SBE 2014 41 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.05.2007 | 01.05.2008 | Erstfassung | SBE X/5 279 |
+| Art. 5 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 5 Abs. 4 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 16 Abs. 4 | 02.05.2010 | 01.01.2011 | aufgehoben | SBE XI/6 404 |
 | Art. 16a | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/6 404 |
 | Art. 16a Abs. 2 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
@@ -534,14 +586,42 @@ SBE X/5 279
 | Art. 16c | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/6 404 |
 | Art. 19 | 06.05.2012 | 01.01.2013 | Sachüberschrift geänd. | SBE XII/4 282 |
 | Art. 19 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
+| Art. 25 | 04.05.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 41 |
+| Art. 25 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 25 Abs. 2 | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 41 |
+| Art. 25a | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 41 |
 | Art. 26a | 06.05.2012 | 01.07.2012 | eingefügt | SBE XII/4 252 |
 | Art. 26b | 06.05.2012 | 01.07.2012 | eingefügt | SBE XII/4 252 |
 | Art. 26c | 06.05.2012 | 01.07.2012 | eingefügt | SBE XII/4 252 |
 | Art. 32a | 01.05.2011 | 01.07.2011 | eingefügt | SBE XII/2 96 |
 | Art. 33 Abs. 2 | 01.05.2011 | 01.07.2011 | eingefügt | SBE XII/2 96 |
+| Titel 9. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 40 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 40 Abs. 1, a. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 40 Abs. 1, b. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 40 Abs. 1, c. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 40 Abs. 1, d. | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 41 |
+| Art. 40 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 41 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 42 | 04.05.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 41 |
+| Art. 42 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 42 Abs. 1, a. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 42 Abs. 1, b. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 42 Abs. 1, c. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
+| Art. 42 Abs. 1, d. | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
+| Art. 42 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 42 Abs. 2, a. | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 41 |
+| Art. 42 Abs. 2, b. | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 41 |
+| Art. 42 Abs. 2a | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 41 |
+| Art. 42 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 43 | 04.05.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 41 |
+| Art. 43 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 43 Abs. 2 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
+| Art. 43a | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 41 |
 | Art. 44 Abs. 1 | 04.05.2008 | 01.01.2009 | geändert | SBE X/7 516 |
 | Art. 44 Abs. 2 | 03.05.2009 | 01.01.2010 | geändert | SBE XI/2 143 |
 | Art. 44 Abs. 3 | 03.05.2009 | 01.01.2010 | eingefügt | SBE XI/2 143 |
+| Art. 45 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
 
 [^1]: GS I F/1
 [^2]: GS V A/11/2
