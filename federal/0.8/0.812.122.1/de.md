@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Übereinkommen vom 16. November 1989 gegen Doping (mit Anhang)"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20140101-de-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20140901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 22. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 5. November 1992
 In Kraft getreten für die Schweiz am 1. Januar 1993
 
-(Stand am 1. Januar 2014)
+(Stand am 1. September 2014)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die anderen Vertragsstaaten
@@ -44,7 +44,6 @@ in Anbetracht dessen, dass staatliche Behörden und freiwillige Sportorganisatio
 einander ergänzende Verantwortung im Kampf gegen Doping im Sport tragen, insbesondere für die Gewähr, dass Sportveranstaltungen ordnungsgemäss und gestützt
 auf den Grundsatz des fairen Spiels durchgeführt werden, sowie für den Schutz der
 Gesundheit derjenigen, die an diesen Sportveranstaltungen teilnehmen;
-
 AS 1993 1238; BBl 1992 II 1345
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen
@@ -77,6 +76,7 @@ UNESCO veranstalteten Internationalen Konferenz der für den Sport und die Leibe
 jedoch entschlossen, eine weitere und engere Zusammenarbeit zu verfolgen, die darauf gerichtet ist, Doping im Sport zu verringern und endgültig auszumerzen, wobei
 die in diesen Übereinkünften enthaltenen ethischen Werte und praktischen Massnahmen als Grundlage dienen sollen –
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Ziel des Übereinkommens
@@ -111,7 +111,7 @@ c)
 bedeutet «Sportler und Sportlerinnen» die Personen, die regelmässig an
 Sportveranstaltungen teilnehmen.
 
-Doping. Übereink.
+Übereinkommen gegen Doping
 
 0.812.122.1
 
@@ -216,7 +216,7 @@ medizinischen Bereich Tätigen wird in diesen Erziehungsprogrammen die Bedeutung
 
 4
 
-Doping. Übereink.
+Übereinkommen gegen Doping
 
 0.812.122.1
 
@@ -338,7 +338,7 @@ auf internationaler Ebene die in Artikel 4 Absatz 1 genannten Ziele zu erreichen
 sein, die für die Einrichtung eigener Laboratorien notwendigen Erfahrungen, Kenntnisse und Techniken zu erwerben.
 6
 
-Doping. Übereink.
+Übereinkommen gegen Doping
 
 Art. 9
 
@@ -435,7 +435,7 @@ Vertragsparteien dem Generalsekretär ihre Annahme der Änderung mitgeteilt habe
 
 8
 
-Doping. Übereink.
+Übereinkommen gegen Doping
 
 0.812.122.1
 
@@ -540,7 +540,7 @@ i)
 jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
 diesem Übereinkommen.
 
-Doping. Übereink.
+Übereinkommen gegen Doping
 
 0.812.122.1
 
@@ -568,11 +568,11 @@ und ausserhalb von Wettkämpfen)
 
 Dieser Anhang wird in der AS nicht veröffentlicht und ist daher in der vorliegenden
 Sammlung nicht enthalten. Er ist beim Bundesamt für Sport BASPO, 2532 Magglingen,
-erhältlich (siehe 2013 841, 2014 895).
+erhältlich (siehe 2013 841, 2014 895 2945).
 
 0.812.122.1
 
-Doping. Übereink.
+Übereinkommen gegen Doping
 
 Geltungsbereich am 19. Dezember 20117
 Vertragsstaaten

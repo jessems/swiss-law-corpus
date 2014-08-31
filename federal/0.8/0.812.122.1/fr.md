@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convention du 16 novembre 1989 contre le dopage (avec annexe)"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20140101-fr-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20140901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20140901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 22 septembre 19921
 Instrument de ratification déposé par la Suisse le 5 novembre 1992
 Entrée en vigueur pour la Suisse le 1er janvier 1993
 
-(Etat le 1er janvier 2014)
+(Etat le 1er septembre 2014)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, les autres Etats parties à la Convention
@@ -72,6 +72,7 @@ résolus, toutefois, à poursuivre et à renforcer leur coopération en vue de r
 terme, d’éliminer le dopage dans le sport en tenant compte des valeurs éthiques et
 des mesures pratiques contenues dans ces instruments,
 sont convenus de ce qui suit:
+
 Art. 1
 
 But de la Convention
@@ -114,9 +115,9 @@ sport.
 
 2
 
-0.812.122.1
+Conv. contre le dopage
 
-Dopage. Conv.
+0.812.122.1
 
 2) Elles veillent à ce qu’il y ait application pratique de cette Convention et, en particulier, à satisfaire aux exigences de l’article 7, en confiant, le cas échéant, la mise
 en œuvre de certaines dispositions de la présente Convention à une autorité sportive
@@ -225,7 +226,7 @@ a)
 
 règlements antidopage sur la base des règlements adoptés par les organisations sportives internationales compétentes;
 
-Dopage. Conv.
+Conv. contre le dopage
 
 0.812.122.1
 
@@ -346,9 +347,9 @@ s’avère nécessaire, à l’initiative du Secrétaire Général ou d’une Pa
 
 6
 
-0.812.122.1
+Conv. contre le dopage
 
-Dopage. Conv.
+0.812.122.1
 
 6) La majorité des Parties constitue le quorum nécessaire pour tenir une réunion du
 groupe de suivi.
@@ -460,7 +461,7 @@ l’instrument de ratification, d’acceptation ou d’approbation.
 
 8
 
-Dopage. Conv.
+Conv. contre le dopage
 
 0.812.122.1
 
@@ -554,7 +555,7 @@ adhérer à celle-ci.
 
 10
 
-Dopage. Conv.
+Conv. contre le dopage
 
 0.812.122.1
 Annexe4
@@ -566,7 +567,7 @@ substances et méthodes interdites en permanence
 4
 
 Cette annexe n’est publiée ni au RO ni au RS. Elle peut être obtenue auprès de l’Office
-fédéral du sport, 2532 Macolin (voir RO 2013 841, 2014 895).
+fédéral du sport, 2532 Macolin (voir RO 2013 841, 2014 895 2945).
 
 11
 
@@ -778,7 +779,7 @@ jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 0.812.122.1
 
-Dopage. Conv.
+Conv. contre le dopage
 
 Etats parties
 
