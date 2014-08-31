@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "5.1.7.4"
 title: "Regolamento della Scuola cantonale di commercio"
 lang: "it"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/106008/it"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/106010/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20195"
 format: "pdf"
 ---
@@ -21,8 +21,8 @@ applicazione del 22 settembre 1987;
 la Legge federale sulla formazione professionale del 13 dicembre 2002 (LFPr);
 l’Ordinanza federale sulla formazione professionale del 19 novembre 2003 (OFPr);
 l’Ordinanza del Consiglio federale/Regolamento della Conferenza svizzera dei direttori
-cantonali della pubblica educazione (CDPE) concernenti il riconoscimento degli attestati liceali
-di maturità del 16 gennaio/15 febbraio 1995 (O/RRM);
+cantonali della pubblica educazione (CDPE) concernenti il riconoscimento degli attestati
+liceali di maturità del 16 gennaio/15 febbraio 1995 (O/RRM);
 ritenuto che le denominazioni concernenti le persone utilizzate nel presente regolamento si
 1
 intendono al femminile e al maschile,
@@ -31,15 +31,20 @@ TITOLO I
 Piano degli studi
 Capitolo I
 Disposizioni generali
-Regolamento della SCC
 2
-Art. 1
-Il Regolamento della Scuola cantonale di commercio (in seguito SCC) è conforme ai
-piani di formazione standard per la formazione professionale pratica e la formazione scolastica
-nelle scuole medie di commercio emanati dall’Ufficio federale della formazione professionale e
-della tecnologia (in seguito UFFT) il 28 ottobre 2009.
-Materie obbligatorie
+
+Piano degli studi e regolamento
 3
+1Il piano degli studi della Scuola cantonale di commercio (in seguito SCC) è volto al
+Art. 1
+conseguimento di una maturità commerciale cantonale e di un attestato federale di capacità di
+impiegato di commercio (AFC).
+2Il regolamento della Scuola cantonale di commercio (in seguito SCC) è conforme ai piani di
+formazione standard per la formazione professionale pratica e la formazione scolastica nelle
+scuole medie di commercio emanati dall’Ufficio federale della formazione professionale e della
+tecnologia (in seguito UFFT) il 28 ottobre 2009.
+Materie obbligatorie
+4
 1L’insieme delle materie obbligatorie è costituito di 15 discipline fondamentali e di
 Art. 2
 un’opzione.
@@ -56,32 +61,34 @@ Le discipline fondamentali sono:
 10) scienze naturali
 11) storia
 12) geografia
-13) educazione fisica e sportiva
-14) progetto interdisciplinare
-15) area di sperimentazione
-L’opzione è scelta fra le seguenti discipline:
 1
 
 Ingresso modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime
 classi, in seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU
 2011, 179.
 2
-Art. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
+Nota marginale modificata dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014,
+327.
 3
-Art. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179;
-precedente modifica: BU 2006, 467.
+Art. modificato dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 327;
+precedente modifica: BU 2011, 179.
+4
+Art. modificato dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 327;
+precedenti modifiche: BU 2006, 467; BU 2011, 179.
 
-1
-
+13) educazione fisica e sportiva
+14) progetto interdisciplinare
+15) area di sperimentazione
+L’opzione è scelta fra le seguenti discipline:
 a) francese
 b) comunicazione
-c) matematica applicata all’economia.
+c) matematica applicata all’economia
+d) scienze umane
 2A partire dalla prima classe sono istituiti due corsi di francese disciplina fondamentale:
 francese 1, per gli allievi che alla scuola media non hanno seguito il corso opzionale di francese e
 francese 2 per gli allievi che hanno concluso il corso opzionale di francese in quarta media
 indipendentemente dalla nota conseguita.
+3L’opzione scienze umane riunisce le discipline diritto, economia politica, geografia e storia.
 Insegnamento bilingue
 1Nel terzo e nel quarto anno è offerta la possibilità di seguire un insegnamento bilingue.
 Art. 3
@@ -92,7 +99,7 @@ Nell’ambito della dotazione oraria della sede la direzione può istituire cors
 Capitolo II
 Lezioni settimanali
 Piano delle ore-lezione settimanali
-4
+5
 Art. 5
 Il piano delle lezioni settimanali obbligatorie è stabilito come segue:
 Materia
@@ -175,7 +182,7 @@ Insegnamento religioso
 (1)
 (1)
 Laboratori
-5
+6
 Art. 5a
 Nella dotazione oraria delle lingue sono previste le seguenti attività di laboratorio:
 italiano: 2 ore in prima e 1 ora in seconda;
@@ -183,65 +190,64 @@ francese: 1 ora in seconda;
 inglese: 1 ora in seconda;
 tedesco: 1 ora in seconda.
 Informazione/Comunicazione/Amministrazione
-6
-Art. 5b
-La disciplina comunicazione e i laboratori delle lingue fanno parte dell’area ICA
-(Informazione, Comunicazione, Amministrazione).
-Economia e società
 
-4
+5
 
 Art. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
 seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179;
 precedente modifica: BU 2005, 168.
-5
-Art. introdotto dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
 6
 Art. introdotto dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
 seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
 
-2
-
 7
 
+Art. 5b
+La disciplina comunicazione e i laboratori delle lingue fanno parte dell’area ICA
+(Informazione, Comunicazione, Amministrazione).
+Economia e società
+8
 Art. 5c
 Le discipline economia aziendale, diritto ed economia politica fanno parte dell’area
 economia e società.
 Parti pratiche integrate
-8
+9
 Art. 5d
 Le parti pratiche integrate (PPI) sono svolte nell’area di sperimentazione.
+Lavoro autonomo, unità di formazione
+10
+Art. 5e
+Il lavoro autonomo e l’unità di formazione vengono svolte nell’ambito del progetto
+interdisciplinare.
 Economia aziendale
 Art. 6
-Nel quarto anno l’insegnamento dell’economia aziendale comprende un corso di quattro
-ore tenuto a classe intera e un corso a blocchi tematici di due ore.
+Nel quarto anno l’insegnamento dell’economia aziendale comprende un corso di
+quattro ore tenuto a classe intera e un corso a blocchi tematici di due ore.
 Progetto interdisciplinare
 Art. 7
 Il progetto interdisciplinare riunisce le seguenti discipline: diritto, economia aziendale,
 economia politica, geografia, storia.
 Art. 8
 
-9
+11
 
 ...
 
 Opzione
-1L’insegnamento dell’opzione comunicazione e dell’opzione matematica applicata
+12
 Art. 9
-all’economia può essere organizzato per blocchi tematici.
-2Il totale delle ore di ogni opzione deve essere equivalente a due ore settimanali per anno
-scolastico.
+L’insegnamento dell’opzione comunicazione, dell’opzione matematica applicata
+all’economia e dell’opzione scienze umane può essere organizzato per blocchi tematici.
 Capitolo III
 Scelte dell’allievo
 Scelta dell’opzione
 1L’allievo decide l’opzione al momento dell’iscrizione al terzo anno.
 Art. 10
-2Ogni anno scolastico la direzione dell’istituto stabilisce quali corsi organizzare sulla base del piano
-degli studi della SCC, delle iscrizioni e della dotazione oraria della sede.
+2Ogni anno scolastico la direzione dell’istituto stabilisce quali corsi organizzare sulla base del
+piano degli studi della SCC, delle iscrizioni e della dotazione oraria della sede.
 3E’ escluso il cambiamento dell’opzione nel passaggio dal terzo al quarto anno.
 4Possono iscriversi all’opzione di francese gli allievi che hanno seguito il corso di francese 2 o che
-10
+13
 hanno superato un esame di ammissione.
 Insegnamento bilingue
 1L’allievo decide di frequentare l’insegnamento bilingue entro la fine del secondo anno.
@@ -253,14 +259,6 @@ Insegnamenti per blocchi tematici
 1Nei casi in cui l’insegnamento di una materia preveda la possibilità di scelte fra diversi
 Art. 12
 blocchi tematici l’allievo esprime le proprie scelte entro la fine dell’anno precedente.
-2Ogni anno scolastico la direzione dell’istituto stabilisce quali blocchi tematici organizzare sulla
-base del piano degli studi della SCC, delle iscrizioni e della dotazione oraria della sede.
-Capitolo IV
-Insegnamenti coordinati
-Obiettivi della SCC
-1Il piano degli studi definisce gli indirizzi generali e gli obiettivi della SCC.
-Art. 13
-
 7
 
 Art. introdotto dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
@@ -269,17 +267,29 @@ seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel
 Art. introdotto dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
 seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
 9
-Art. abrogato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
+Art. introdotto dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
 seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
 10
+Art. introdotto dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 327.
+11
+Art. abrogato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
+seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
+12
+Art. modificato dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 327.
+13
 Cpv. introdotto dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime classi, in
-seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 - BU 2006,
-467.
+seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 - BU
+2006, 467.
 
-3
+2Ogni anno scolastico la direzione dell’istituto stabilisce quali blocchi tematici organizzare sulla
 
+base del piano degli studi della SCC, delle iscrizioni e della dotazione oraria della sede.
+Capitolo IV
+Insegnamenti coordinati
+Obiettivi della SCC
+1Il piano degli studi definisce gli indirizzi generali e gli obiettivi della SCC.
+Art. 13
 2Nel piano degli studi della SCC si precisano le esigenze di collaborazione interdisciplinare e di
-
 coordinamento dell’insegnamento delle diverse materie.
 Settori di studio
 1I settori di studio costituiscono ambiti di collaborazione interdisciplinare e definiscono
@@ -290,25 +300,25 @@ inglese.
 3Il settore di studio della matematica e delle scienze sperimentali comprende: la matematica, la
 matematica applicata all’economia e le scienze naturali.
 4Il settore di studio delle scienze umane ed economiche comprende il diritto, l’economia aziendale,
-11
+14
 l’economia politica, la geografia, la storia.
 5Le scienze umane comprendono parzialmente anche l’insegnamento della civica e
-12
+15
 dell’educazione alla cittadinanza.
 6La valutazione attestante il raggiungimento degli obiettivi stabiliti per l’insegnamento della civica e
 dell’educazione alla cittadinanza è inserita nelle note semestrali e finali delle seguenti materie:
 a) nel primo anno: economia aziendale, geografia e storia;
 b) nel secondo anno: economia aziendale, diritto, geografia e storia;
 c) nel terzo anno: economia aziendale, diritto, economia politica, geografia e storia;
-13
+16
 d) nel quarto anno: economia aziendale e nel progetto interdisciplinare.
 7L’insegnamento della civica e dell’educazione alla cittadinanza può completarsi con
 l’organizzazione di alcune giornate o mezze giornate riservate a queste tematiche in base alle
-14
+17
 disposizioni dell’art. 22.
 Art. 15
 
-15
+18
 
 ...
 
@@ -323,41 +333,36 @@ la SCC elabora il proprio piano degli studi.
 2La SCC si caratterizza anche attraverso l’elaborazione del proprio progetto, impostato su uno o
 più anni e fondato, nei limiti dei margini di autonomia riconosciuti, su scelte qualificanti per la sede.
 3Al fine di coordinare e sviluppare le attività definite nei capoversi precedenti, la direzione
-organizza le riunioni degli organi della SCC, dei gruppi di materia e dei settori di studio e delle aree
-16
-disciplinari.
+organizza le riunioni degli organi della SCC, dei gruppi di materia e dei settori di studio e delle
+19
+aree disciplinari.
 Dotazione oraria della sede
 1Il Dipartimento dell’educazione, della cultura e dello sport, sentito il Collegio dei
 Art. 17
-17
+20
 direttori delle scuole medie superiori, definisce annualmente la dotazione di ore della sede.
-2La dotazione oraria della sede è destinata all’organizzazione degli insegnamenti e delle attività
-previsti dal presente regolamento.
-Capitolo II
-Organizzazione degli insegnamenti
-
-11
+14
 
 Cpv. modificato dal R 25.6.2002; in vigore dal 1.7.2002 - BU 2002, 166.
 Cpv. introdotti dal R 25.6.2002; in vigore dal 1.7.2002 - BU 2002, 166.
-13
+16
 Cpv. introdotti dal R 25.6.2002; in vigore dal 1.7.2002 - BU 2002, 166.
-14
+17
 Cpv. introdotti dal R 25.6.2002; in vigore dal 1.7.2002 - BU 2002, 166.
-15
+18
 Art. abrogato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
 seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
-16
-Cpv. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
-17
-Cpv. modificato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime classi, in
-seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 - BU 2006,
-467.
-12
+19
+Cpv. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi,
+in seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011,
+179.
+15
 
-4
+2La dotazione oraria della sede è destinata all’organizzazione degli insegnamenti e delle attività
 
+previsti dal presente regolamento.
+Capitolo II
+Organizzazione degli insegnamenti
 Organizzazione dell’anno scolastico
 Art. 18
 L’anno scolastico è diviso in due semestri: il primo va da settembre a dicembre, il
@@ -369,8 +374,8 @@ Autonomia dell’istituto
 a) distribuzione delle lezioni
 1Il consiglio di direzione stabilisce i criteri per la distribuzione delle lezioni e delle
 Art. 20
-materie sull’arco settimanale, tenendo prioritariamente conto delle esigenze didattiche delle diverse
-materie.
+materie sull’arco settimanale, tenendo prioritariamente conto delle esigenze didattiche delle
+diverse materie.
 2L’orario settimanale può essere uniforme per tutto l’anno o differenziato. In questo caso deve
 essere rispettato l’impegno complessivo annuale previsto dal piano delle lezioni settimanali delle
 diverse materie.
@@ -391,10 +396,10 @@ Art. 23
 La direzione può organizzare, di regola nel secondo biennio, corsi facoltativi.
 e) onere di preparazione
 Art. 24
-L’onere di preparazione e di svolgimento delle attività previste negli articoli 21, 22 e 23 è
-a carico della dotazione oraria della sede.
+L’onere di preparazione e di svolgimento delle attività previste negli articoli 21, 22 e 23
+è a carico della dotazione oraria della sede.
 Economia aziendale
-18
+21
 Art. 25
 La direzione, tenuto conto della dotazione oraria della sede, d’intesa con la Divisione
 della scuola, definisce il numero di corsi tematici.
@@ -405,34 +410,34 @@ il numero di gruppi è definito dalla direzione, tenuto conto della dotazione di
 d’intesa con la Divisione della scuola;
 di regola i progetti concernono quattro discipline; in ogni caso almeno tre;
 nel complesso dei progetti le discipline dovranno essere presenti con un numero di orelezione almeno pari al numero delle classi, l’economia aziendale con un numero di ore pari al
-19
+22
 doppio del numero delle classi.
-2Gli allievi scelgono il progetto entro la fine del terzo anno.
-Lezioni di comunicazione
 20
+
+Cpv. modificato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime classi, in
+seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 - BU
+2006, 467.
+21
+Art. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
+seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
+22
+Cpv. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi,
+in seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011,
+179.
+
+2Gli allievi scelgono il progetto entro la fine del terzo anno.
+
+Lezioni di comunicazione
+23
 Art. 27
 Le lezioni di comunicazione si tengono a gruppi ridotti: di regola sono organizzati 3
 gruppi ogni due classi.
 Area di sperimentazione
-18
-
-Art. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
-19
-Cpv. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
-20
-Art. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
-
-5
-
-21
-
+24
 Art. 27a Le attività dell’area di sperimentazione si svolgono a gruppi ridotti, di regola sono
 organizzati 3 gruppi ogni due classi.
 Insegnamento delle scienze naturali
-22
+25
 Art. 28
 I corsi di esercitazioni pratiche di laboratorio di scienze naturali sono integrati
 nell’insegnamento della materia e si svolgono, di regola, con metà classe. Il totale delle ore deve
@@ -451,8 +456,8 @@ Capitolo III
 Insegnamento religioso
 Insegnamento religioso
 Art. 31
-L’insegnamento della religione cattolica e della religione evangelica è impartito secondo
-le disposizioni della Legge della scuola, in ragione di un’ora settimanale.
+L’insegnamento della religione cattolica e della religione evangelica è impartito
+secondo le disposizioni della Legge della scuola, in ragione di un’ora settimanale.
 TITOLO III
 Ammissione - Promozione - Diploma e maturità
 Capitolo I
@@ -463,130 +468,131 @@ Art. 32
 ammissione:
 a) gli allievi che sono in possesso della licenza della scuola media con i requisiti previsti dal
 Regolamento della scuola media;
-b) gli allievi provenienti da scuole di altri cantoni o da scuole svizzere all’estero, purché abbiano
-compiuto o compiano entro l’anno civile i quindici anni, conoscano sufficientemente la lingua
-italiana e abbiano concluso con successo un curricolo scolastico di nove anni, riconosciuto dal
-rispettivo Cantone come conforme alle prescrizioni dell’O/RRM.
+b) gli allievi provenienti da scuole di altri cantoni o da scuole svizzere all’estero, purché
+conoscano sufficientemente la lingua italiana e siano in possesso dei requisiti di ammissione
+26
+al liceo (riconosciuto ai sensi dell’O/RRM) richiesti nel cantone di provenienza.
 2Sono riservate le disposizioni degli articoli 5 e 13 della Legge sulle Scuole medie superiori.
 Ammissione alla prima SCC con esame
 1Al primo anno della SCC possono iscriversi come allievi regolari previo esame di
 Art. 33
 ammissione:
-a) gli allievi in possesso della licenza della scuola media, ma che non hanno i requisiti previsti dal
-Regolamento della scuola media;
-b) gli allievi che, avendo compiuto o compiendo entro l’anno civile i quindici anni e avendo
-frequentato regolarmente un curricolo scolastico di nove anni, provengono da scuole private
-non parificate del Cantone, da scuole pubbliche o private di altri cantoni o svizzere all’estero
-non riconosciute ai sensi dell’O/RRM.
-2Sono riservate le disposizioni degli articoli 5 e 13 della Legge sulle Scuole medie superiori.
-Esami e condizioni
-a) allievi licenziati dalla scuola media
-senza i requisiti
+a) gli allievi in possesso della licenza della scuola media, ma che non hanno i requisiti previsti
+dal Regolamento della scuola media;
 
-21
+23
 
-Art. introdotto dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
-22
 Art. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
 seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
-
-6
-
-1Gli allievi di cui all’art. 33 cpv. 1 lett. a) devono sostenere un esame di ammissione
-Art. 34
-23
-scritto e orale in italiano, tedesco, scienze naturali e matematica.
-2L’esame è superato con la sufficienza in tutte le materie o con al massimo una insufficienza non
-inferiore al 3.
-3Gli allievi che intendono seguire il corso di francese 2 devono inoltre superare un esame scritto e
 24
-orale di francese 2.
-4Sono esonerati dall’esame di francese 2 gli allievi che hanno seguito il corso opzionale di francese
+Art. introdotto dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
+seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
 25
-nella scuola media ottenendo la sufficienza.
-
-b) allievi provenienti da altre scuole
-1Gli allievi di cui all’art. 33 cpv. b) devono sostenere un esame di ammissione scritto e
-Art. 35
-orale in italiano, francese 1, tedesco, inglese, matematica e un esame orale in scienze naturali,
+Art. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
+seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
 26
-storia e geografia.
+Lett. modificata dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 327.
+
+b)
+
+gli allievi che, avendo frequentato regolarmente un curricolo scolastico di nove anni,
+provengono da scuole estere o da scuole private non parificate del cantone, da scuole
+27
+pubbliche o private di altri cantoni o svizzere all’estero non riconosciute ai sensi dell’O/RRM.
+2Sono riservate le disposizioni degli articoli 5 e 13 della Legge sulle Scuole medie superiori.
+Esami e condizioni
+a) allievi licenziati dalla scuola media senza i requisiti
+Art. 34
+1Gli allievi di cui all’art. 33 cpv. 1 lett. a) devono sostenere un esame di ammissione
+scritto e orale in italiano, tedesco e matematica.28
+29
+2L’esame è superato con la sufficienza in tutte le materie.
+3Gli allievi che intendono seguire il corso di francese 2 devono inoltre superare un esame scritto e
+30
+orale di francese 2.
+4Sono esonerati dall’esame di francese 2 gli allievi che hanno seguito il corso opzionale di
+31
+francese nella scuola media ottenendo la sufficienza.
+b) allievi provenienti da altre scuole
+1Gli allievi di cui all’art. 33 cpv. 1 lett. b) devono sostenere un esame di ammissione
+Art. 35
+scritto e orale in italiano, francese 1, tedesco, inglese, matematica e un esame orale in storia e
+32
+geografia.
 2L’esame è superato con la sufficienza in tutte le materie o con al massimo due insufficienze non
 inferiori al 3, di cui non più di una nelle quattro materie con esame scritto.
-3Gli allievi che intendono seguire il corso di francese 2 devono superare un esame scritto e orale di
-27
-francese 2.
+3Gli allievi che intendono seguire il corso di francese 2 devono superare un esame scritto e orale
+33
+di francese 2.
 Ammissione al secondo e al terzo anno
 della SCC degli allievi provenienti dal liceo
-1Possono iscriversi al secondo rispettivamente al terzo anno della SCC gli allievi
+1Possono iscriversi al secondo e al terzo anno della SCC gli allievi promossi dalla
 Art. 36
-promossi dalla prima rispettivamente dalla seconda classe del liceo o da altre scuole pubbliche o
-private di altri cantoni o svizzere all’estero riconosciute ai sensi dell’O/RRM, purché abbiano
-compito o compiano entro l’anno i sedici rispettivamente i diciassette anni.
+prima rispettivamente dalla seconda classe del Liceo e gli allievi provenienti da scuole di altri
+cantoni o da scuole svizzere all’estero riconosciute come conformi alle prescrizioni O/RRM,
+purché abbiano ottenuto nel loro cantone la promozione nelle classi precedenti e conoscano a
+34
+sufficienza la lingua italiana.
 2Sono riservate le disposizioni degli articoli 5 e 13 della Legge sulle scuole medie superiori.
 3La direzione dell’istituto, d’intesa con la Divisione della scuola, definisce per ogni caso gli esami
 scritti e orali che il candidato deve sostenere, a dipendenza del curricolo precedente.
 4La direzione dell’istituto, d’intesa con la Divisione della scuola, definisce per ogni caso la quantità
 e le modalità di recupero della formazione professionale pratica, a dipendenza del curricolo
-28
+35
 precedente.
 Ammissione al terzo anno della SCC
 a) di allievi con maturità professionale
 commerciale ottenuta in una scuola media
-29
+36
 di commercio
+27
+
+Lett. modificata dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 327.
+Cpv. modificato dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 327;
+precedenti modifiche: BU 2006, 467; BU 2011, 179.
+29
+Cpv. modificato dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 327.
 30
+Cpv. introdotto dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime classi, in
+seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 - BU
+2006, 467.
+31
+Cpv. introdotto dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime classi, in
+seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 - BU
+2006, 467.
+32
+Cpv. modificato dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 327;
+precedente modifica: BU 2006, 467.
+33
+Cpv. introdotto dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime classi, in
+seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 - BU
+2006, 467.
+34
+Cpv. modificato dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 327.
+35
+Cpv. introdotto dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
+seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
+28
+
+37
+
 1Gli allievi in possesso della maturità professionale commerciale e gli studenti diplomati
 Art. 37
 da una scuola media di commercio, curricolo di maturità, possono iscriversi al terzo anno della
 SCC.
 2Sono riservate le disposizioni degli articoli 5 e 13 della Legge sulle scuole medie superiori.
-23
-
-Cpv. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179;
-precedente modifica: BU 2006, 467.
-24
-Cpv. introdotto dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime classi, in
-seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 - BU 2006,
-467.
-25
-Cpv. introdotto dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime classi, in
-seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 - BU 2006,
-467.
-26
-Cpv. modificato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime classi, in
-seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 - BU 2006,
-467.
-27
-Cpv. introdotto dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime classi, in
-seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 - BU 2006,
-467.
-28
-Cpv. introdotto dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
-29
-Nota marginale modificata dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le
-prime classi, in seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 BU 2011, 179.
-30
-Art. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
-
-7
-
 3Gli allievi che non hanno frequentato con successo fino al terzo anno il corso nella materia
-
 complementare di scienze/ecologia/ambiente devono superare un esame scritto e orale di scienze
 naturali.
 4La direzione dell’istituto, d’intesa con la Divisione della scuola, definisce per ogni caso la quantità
 e le modalità di recupero della formazione professionale pratica, a dipendenza del curricolo
 precedente.
+
 b) di studenti con attestato federale
 di capacità ottenuto in una scuola media
-31
+38
 di commercio
-32
+39
 1Gli studenti che hanno ottenuto l’attestato federale di capacità in una scuola media di
 Art. 38
 commercio riconosciuta dall’UFFT possono iscriversi al terzo anno della SCC.
@@ -601,13 +607,12 @@ scienze naturali
 inferiore al 3.
 Ammissione al secondo e al terzo anno
 della SCC di studenti di altra provenienza
-33
+40
 1Gli allievi provenienti da scuole pubbliche o private del Cantone, riservato il caso del
 Art. 39
 liceo e delle scuole previste agli art. 37 e 38, di altri cantoni o estere, possono iscriversi previo
-esame di ammissione al secondo rispettivamente terzo anno della SCC, purché abbiano compiuto
-o compiano entro l’anno civile il sedicesimo rispettivamente il diciassettesimo anno d’età e abbiano
-frequentato regolarmente un curricolo scolastico di dieci rispettivamente undici anni.
+esame di ammissione al secondo rispettivamente terzo anno della SCC, purché abbiano
+frequentato regolarmente un curricolo scolastico di dieci rispettivamente undici anni.414)
 2La stessa possibilità è offerta a coloro che hanno terminato il tirocinio triennale di commercio e
 sono in possesso dell’attestato federale di capacità rilasciato ai sensi dell’art. 43 della Legge
 federale sulla formazione professionale.
@@ -619,9 +624,33 @@ Organizzazione degli esami di ammissione
 1Gli esami di ammissione al primo anno della SCC sono organizzati nell’ambito degli
 Art. 40
 esami di ammissione alle scuole medie superiori, per incarico del Dipartimento dell’educazione,
-34
+42
 della cultura e dello sport, entro la fine di agosto.
+36
+
+Nota marginale modificata dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le
+prime classi, in seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 BU 2011, 179.
+37
+Art. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
+seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
+38
+Nota marginale modificata dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le
+prime classi, in seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 BU 2011, 179.
+39
+Art. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
+seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
+40
+Art. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
+seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
+41
+Cpv. modificato dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 327.
+42
+Cpv. modificato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime classi, in
+seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 - BU
+2006, 467.
+
 2Gli esami di ammissione al secondo e al terzo anno della SCC sono organizzati entro la fine di
+
 agosto dalla direzione della SCC.
 Capitolo II
 Promozione
@@ -629,38 +658,21 @@ Assegnazione delle note finali
 1Le prestazioni dell’allievo sono valutate al termine di ogni semestre sulla base degli
 Art. 41
 obiettivi del piano di studio con note espresse in punti interi e mezzi punti.
-31
-
-Nota marginale modificata dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le
-prime classi, in seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 BU 2011, 179.
-32
-Art. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
-33
-Art. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
-34
-Cpv. modificato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime classi, in
-seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 - BU 2006,
-467.
-
-8
-
-2Le note semestrali e finali vanno dall’1 al 6; la nota migliore è il 6, la nota peggiore l’1; il 4 significa
-
-la sufficienza.
+2Le note semestrali e finali vanno dall’1 al 6; la nota migliore è il 6, la nota peggiore l’1; il 4
+significa la sufficienza.
 3Le note finali sono assegnate alla fine dell’anno scolastico dai docenti delle discipline
 fondamentali, dell’opzione e dei corsi facoltativi, tenendo conto delle note semestrali e dei
 progressi dell’allievo.
-4Nel caso in cui più insegnanti partecipano all’insegnamento di una disciplina la nota è concordata.
+4Nel caso in cui più insegnanti partecipano all’insegnamento di una disciplina la nota è
+concordata.
 5Le note semestrali e finali non possono essere mutate durante i consigli di classe.
 6Se un docente non assegna una nota semestrale o finale deve motivarlo per scritto. Mancando la
 nota del primo semestre, il docente per assegnare la nota finale deve accertare che l’allievo abbia
-recuperato la materia di quel semestre. Mancando la nota del secondo semestre, la nota finale non
-può essere assegnata.
-7Per le note finali di ICA, fanno stato le note di comunicazione.35
+recuperato la materia di quel semestre. Mancando la nota del secondo semestre, la nota finale
+non può essere assegnata.
+7Per le note finali di ICA, fanno stato le note di comunicazione. 43
 Materie con coefficiente doppio
-36
+44
 Art. 42
 Nel computo della media contano doppio le note delle materie seguenti:
 italiano,
@@ -675,7 +687,7 @@ obbligatorie o con due insufficienze al massimo, a condizione che nessuna nota f
 al 3 e che la media delle note finali sia uguale o superiore al 4.
 2La mancata assegnazione della nota finale in una materia obbligatoria comporta la non
 promozione. Fa eccezione il caso in cui sia stata concessa la dispensa per l’educazione fisica.
-37
+45
 
 Art. 43a La promozione dal terzo al quarto anno è data se le condizioni dell’art. 43 sono
 soddisfatte e se i risultati conseguiti agli esami di cui all’art. 45b permettono l’ottenimento dell’AFC
@@ -687,12 +699,23 @@ benché non abbia raggiunto i risultati prescritti dall’art. 43, può promuove
 casi:
 a) quando, sussistendo non più di due insufficienze non inferiori al 3 nelle materie obbligatorie,
 manca al massimo un punto al totale corrispondente alla media del 4;
-b) quando, sussistendo al massimo tre insufficienze nelle materie obbligatorie, si verifichi almeno
-la media del 4.
+b) quando, sussistendo al massimo tre insufficienze nelle materie obbligatorie, si verifichi
+almeno la media del 4.
 2L’applicazione del provvedimento non modifica né il totale dei punti né singole note e viene
 segnata nella tabella della scuola e nella pagella dell’allievo.
 3Ai consigli di classe nei quali si discute questo provvedimento partecipano obbligatoriamente e
 con diritto di voto tutti i docenti delle materie obbligatorie. Qualora per motivi di forza maggiore si
+43
+
+Cpv. introdotto dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
+seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
+44
+Art. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
+seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
+45
+Art. introdotto dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
+seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
+
 verifichino assenze, la discussione sulla promozione avrà luogo solo nel caso in cui, a giudizio
 della direzione, sussistano le condizioni per una decisione corretta. Ai consigli di classe possono
 partecipare, senza diritto di voto, i docenti dei corsi facoltativi e dei corsi complementari.
@@ -703,57 +726,69 @@ giudizio a sua conoscenza.
 materie che insegna. Il voto deve essere espresso in forma aperta; non è ammessa l’astensione.
 La decisione è presa a maggioranza dei votanti. In caso di parità la promozione è concessa.
 Capitolo III
-35
-
-Cpv. introdotto dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
-36
-Art. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
-37
-Art. introdotto dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
-
-9
-
 Diploma e maturità
 Maturità commerciale ed
 Attestato federale di capacità
-38
+46
 Riconoscimento cantonale
 1Il Cantone rilascia all’allievo promosso dal quarto anno un attestato cantonale di
 Art. 45
-39
+47
 maturità commerciale.
-2All’allievo promosso che ha seguito l’insegnamento bilingue è rilasciato un attestato con menzione
-bilingue.
+2All’allievo promosso che ha seguito l’insegnamento bilingue è rilasciato un attestato con
+menzione bilingue.
 Riconoscimento federale
-40
+48
 Art. 45a Il Cantone rilascia all’allievo promosso dal quarto anno un attestato federale di capacità
 di impiegato di commercio formazione estesa.
-41
+49
 
 Art. 45b 1Per ottenere l’AFC di impiegato di commercio formazione estesa (profilo E) l’allievo
-deve sostenere entro la fine del terzo anno gli esami secondo le Direttive per l’organizzazione della
-formazione professionale di base e della procedura di qualificazione presso le scuole medie di
-commercio (art. 51).
-2L’attestato federale di capacità (profilo E) è conferito al termine del quarto anno in base ai disposti
-del vigente Regolamento federale.
+deve sostenere gli esami secondo le Direttive per l’organizzazione della formazione professionale
+di base e della procedura di qualificazione presso le scuole medie di commercio.
+2L’attestato federale di capacità (profilo E) è conferito al termine del quarto anno in base ai
+disposti del vigente Regolamento federale.
 3Per la nota della materia Lavoro autonomo, fa stato la nota del progetto interdisciplinare
 assegnata alla fine del quarto anno.
-Materie
-42
-Art. 45c Sul certificato delle note, per l’allestimento dell’AFC figurano le note delle aree
-disciplinari previste dalle disposizioni federali vigenti.
+4Per le note di italiano, tedesco e inglese fanno stato le rispettive note di maturità.
+5Per la nota di economia e società (esami nazionale e regionale) fa stato la nota di maturità di
+economia aziendale con coefficiente doppio rispetto alle altre note previste nell’ambito della
+procedura di qualificazione.
+6Per la nota di economia e società (nota scolastica) fa stato la media, arrotondata al mezzo punto
+per eccesso, delle note di maturità di diritto e di economia politica.
+Art. 45c
+
+50
+
+…
+
 Materie
 1L’attestato di maturità reca:
 Art. 46
-a) le note delle seguenti materie
+a) le note delle seguenti materie:
 1. italiano
 2. tedesco
 3. inglese
 4. comunicazione
 5. economia aziendale
+46
+
+Nota marginale modificata dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le
+prime classi, in seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 BU 2011, 179.
+47
+Cpv. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi,
+in seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011,
+179.
+48
+Art. introdotto dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
+seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
+49
+Art. modificato dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 327;
+precedente modifica: BU 2011, 179.
+50
+Art. abrogato dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 327;
+precedente modifica: BU 2011, 179.
+
 6. diritto
 7. economia politica
 8. matematica
@@ -763,40 +798,19 @@ a) le note delle seguenti materie
 12. educazione fisica e sportiva
 13. progetto interdisciplinare
 14. opzione
-b) il titolo del progetto interdisciplinare
-43
+51
+15. area di sperimentazione;
+b) il titolo del progetto interdisciplinare;
+52
 c) il titolo dei blocchi tematici di economia aziendale del quarto anno.
 2Sull’attestato di maturità bilingue sono segnalate le materie seguite nella lingua seconda.
-38
-
-Nota marginale modificata dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le
-prime classi, in seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 BU 2011, 179.
-39
-Cpv. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
-40
-Art. introdotto dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
-41
-Art. introdotto dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
-42
-Art. introdotto dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
-43
-Cpv. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179.
-
-10
-
 3Sono pure iscritte separatamente le note finali dei corsi facoltativi e dell’insegnamento religioso
-
 seguiti dall’allievo, e la nota di francese del secondo anno se l’allievo non ha frequentato l’opzione
 di francese.
 Esami
-1Per ottenere l’attestato di maturità il candidato deve sostenere un esame scritto e orale
+1Per ottenere l’attestato di maturità il candidato deve sostenere un esame scritto e
 Art. 47
-nelle cinque materie seguenti:
+orale nelle cinque materie seguenti:
 italiano
 inglese
 tedesco
@@ -805,7 +819,7 @@ matematica
 e un esame orale nella materia progetto interdisciplinare.
 2L’esame deve svolgersi essenzialmente sul programma degli ultimi due anni.
 3La Divisione della scuola è competente a emanare le disposizioni riguardanti l’organizzazione
-44
+53
 degli esami e l’assegnazione delle note.
 Assegnazione delle note
 1Le note di maturità vanno dall’1 al 6; la nota migliore è il 6, la nota peggiore l’1; il 4
@@ -832,10 +846,24 @@ nota del primo semestre, il docente per assegnare la nota finale deve accertare 
 recuperato la materia di quel semestre. Mancando la nota del secondo semestre la nota finale e
 quella di maturità non possono essere assegnate.
 3Il consiglio di classe, presieduto dal direttore, decide sul rilascio degli attestati di maturità.
+51
+
+Lett. modificata dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 327.
+Cpv. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi,
+in seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011,
+179.
+53
+Cpv. modificato dal R 22.10.2003; in vigore dal 1.9.2003 - BU 2003, 285; precedente modifica: BU
+2002, 195.
+52
+
 Criteri di riuscita
-1Ottengono l’attestato di maturità gli allievi che presentano al minimo 80 punti, 76 per gli
+1Ottengono l’attestato di maturità gli allievi che presentano al minimo 84 punti, 80 per
 Art. 51
-allievi che sono dispensati dall’educazione fisica, e al massimo 3 insufficienze.
+gli allievi che sono dispensati dall’educazione fisica, e al massimo 3 insufficienze, di cui al
+massimo 2 nelle materie italiano, tedesco, inglese, economia aziendale e progetto
+54
+interdisciplinare.
 2Quando non sia stata assegnata la nota di maturità in una materia obbligatoria l’attestato di
 maturità non è concesso. Fa eccezione il caso in cui sia stata accordata la dispensa per
 l’educazione fisica.
@@ -844,23 +872,13 @@ dell’attestato di maturità
 1Se il consiglio di classe giudica un allievo idoneo all’ottenimento dell’attestato di
 Art. 52
 maturità benché non abbia raggiunto i risultati prescritti dall’art. 51, può decidere di concedergli
-l’attestato nel caso in cui sussistano almeno 79 punti, 75 per gli allievi dispensati dall’educazione
-45
-fisica, al massimo 3 insufficienze e le condizioni per l’ottenimento dell’AFC.
-44
-
-Cpv. modificato dal R 22.10.2003; in vigore dal 1.9.2003 - BU 2003, 285; precedente modifica: BU
-2002, 195.
-45
-Cpv. modificato dal R 22.3.2011; in vigore a partire dall’anno scolastico 2011/12, per le prime classi, in
-seguito per le seconde nel 2012/13, per le terze nel 2013/14 e per le quarte nel 2014/15 - BU 2011, 179;
-precedente modifica: BU 2003, 285.
-
-11
-
-2L’applicazione del provvedimento, che non modifica il totale dei punti né le singole note, è segnata
-
-nella tabella della scuola e nella pagella dell’allievo.
+l’attestato nel caso in cui sussistano almeno 83 punti, 79 per gli allievi che sono dispensati
+dall’educazione fisica, al massimo 3 insufficienze, di cui 2 al massimo nelle materie italiano,
+tedesco, inglese, economia aziendale, progetto interdisciplinare e le condizioni per l’ottenimento
+55
+dell’AFC.
+2L’applicazione del provvedimento, che non modifica il totale dei punti né le singole note, è
+segnata nella tabella della scuola e nella pagella dell’allievo.
 3Ai consigli di classe nei quali si discute questo provvedimento partecipano obbligatoriamente e con
 diritto di voto tutti i docenti delle materie obbligatorie le cui note figurano nell’attestato di maturità e il cui
 insegnamento è stato impartito fino all’ultimo anno. Qualora, per motivi di forza maggiore, si verifichino
@@ -892,4 +910,9 @@ per le seconde nel 2001/2002, per le terze nel 2002/2003 e per le quarte nel 200
 
 Pubblicato nel BU 2000, 301.
 
-12
+54
+
+Cpv. modificato dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 327.
+Cpv. modificato dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 327;
+precedenti modifiche: BU 2003, 285; BU 2011, 179.
+55
