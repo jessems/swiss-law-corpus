@@ -1,17 +1,17 @@
 ---
 jurisdiction: "GL"
 number: "VII B/1/4"
-title: "Vollzugsverordnung zur Bauverordnung"
+title: "Verordnung über den Vollzug der Raumentwicklungs- und Baugesetzgebung"
 lang: "de"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/33526/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/33528/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6830"
 format: "pdf"
 ---
 
 VII B/1/4
-Vollzugsverordnung zur Bauverordnung
-Vom 7. Juni 2011 (Stand 1. Mai 2014)
+Verordnung über den Vollzug der Raumentwicklungsund Baugesetzgebung *
+Vom 7. Juni 2011 (Stand 1. September 2014)
 
 Der Regierungsrat,
 gestützt auf die Artikel 60 Absatz 3, 62 Absatz 2, 67 Absatz 2, 68 Absatz 4,
@@ -51,8 +51,8 @@ Waldabstand und Gewässerabstand
 1
 
 Zuständig für die Genehmigung von Baulinien betreffend besonderer Waldund Gewässerabstände gemäss den Artikeln 53 Absatz 2 und 54 Absatz 3
-RBG und für die Zustimmung für Ausnahmen zum Waldabstand bzw.
-Gewässerabstand gemäss Artikel 60 Absatz 3 RBG ist das Departement.
+RBG und für die Zustimmung für Ausnahmen zum Waldabstand gemäss Artikel 60 Absatz 3 RBG sowie für die Zustimmung für Bauten und Anlagen im
+Gewässerraum nach Artikel 54 Absatz 3 RBG ist das Departement. *
 
 1)
 2)
@@ -272,6 +272,26 @@ eingefügt
 
 SBE 2014 14
 
+03.07.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 56
+
+03.07.2014
+
+01.09.2014
+
+Art. 4 Abs. 1
+
+geändert
+
+SBE 2014 56
+
 6
 
 VII B/1/4
@@ -286,6 +306,26 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Erlasstitel
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 56
+
+Art. 4 Abs. 1
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 56
 
 Art. 12 Abs. 2
 
