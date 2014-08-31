@@ -1,25 +1,25 @@
 ---
 jurisdiction: "GL"
 number: "IV G/1/4"
-title: "Reglement über den Fonds für Natur- und Landschaftsschutz"
+title: "Verordnung über den Fonds für Natur- und Landschaftsschutz"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/1/4/versions/852/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/1/4/versions/1552/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7546"
 format: "lexwork"
 ---
 
 IV G/1/4
 
-Reglement über den Fonds für Natur- und Landschaftsschutz
+Verordnung über den Fonds für Natur- und Landschaftsschutz \*
 
-Vom 05.05.2009 (Stand 01.01.2009)
+Vom 05.05.2009 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 16 Absatz 2 des Gesetzes vom 2. Mai 1971 über den Natur- und Heimatschutz,[^1]
+gestützt auf Artikel 16 Absatz 2 des Gesetzes vom 2. Mai 1971 über den Natur- und Heimatschutz[^1], \*
 
-beschliesst:
+verordnet:
 
 ###### Art. 1 Grundlage und Zweck
 
@@ -51,7 +51,7 @@ beschliesst:
 
 ###### Art. 7 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt am 1. Januar 2009 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2009 in Kraft. \*
 
 SBE XI/3 240
 
@@ -60,11 +60,17 @@ SBE XI/3 240
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 05.05.2009 | 01.01.2009 | Erlass | Erstfassung | SBE XI/3 240 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Art. 7 Abs. 1 | geändert | SBE 2014 25 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.05.2009 | 01.01.2009 | Erstfassung | SBE XI/3 240 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
+| Ingress | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
+| Art. 7 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
 
 [^1]: GS IV G/1/1
