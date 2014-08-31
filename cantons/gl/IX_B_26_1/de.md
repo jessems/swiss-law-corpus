@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "IX B/26/1"
-title: "Vollzugsverordnung zum Bundesgesetz über den Konsumkredit"
+title: "Verordnung über den Vollzug des Bundesgesetzes über den Konsumkredit"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/26/1/versions/1118/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/26/1/versions/1528/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6960"
 format: "lexwork"
 ---
 
 IX B/26/1
 
-Vollzugsverordnung zum Bundesgesetz über den Konsumkredit \*
+Verordnung über den Vollzug des Bundesgesetzes über den Konsumkredit \*
 
-Vom 10.06.2003 (Stand 07.05.2006)
+Vom 10.06.2003 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -62,7 +62,7 @@ verordnet:
 
 <sup>1</sup> Die Bewilligung ist auf fünf Jahre befristet.
 
-<sup>2</sup> Vor Ablauf der Bewilligungsdauer kann das Gesuch um Erneuerung gestellt werden. Das Gesuch hat die gleichen Angaben und Beweismittel zu enthalten wie das Erstgesuch.
+<sup>2</sup> Vor Ablauf der Bewilligungsdauer kann ein Gesuch um Erneuerung gestellt werden. Das Gesuch hat die gleichen Angaben und Unterlagen zu enthalten wie das Erstgesuch. \*
 
 <sup>3</sup> Die Abteilung Arbeit entzieht die Bewilligung, wenn die Bewilligungsvoraussetzungen nicht mehr erfüllt sind oder die Bewilligung mit falschen Angaben erschlichen wurde sowie bei schweren Verstössen gegen die Konsumkreditvorschriften. In leichteren Fällen kann anstelle des Entzugs die Bewilligung mit Auflagen verbunden werden. \*
 
@@ -82,11 +82,11 @@ verordnet:
 
 ###### Art. 9 Strafbestimmung
 
-<sup>1</sup> Widerhandlungen gegen das KKG, die VKKG und diese Vollziehungsverordnung werden durch den zuständigen Richter mit Busse oder Haft bestraft, soweit nicht andere Strafbestimmungen anwendbar sind.
+<sup>1</sup> Widerhandlungen gegen das KKG, die VKKG und diese Verordnung werden durch das zuständige Gericht mit Busse oder Haft bestraft, soweit nicht andere Strafbestimmungen anwendbar sind. \*
 
 ###### Art. 10 \* Inkrafttreten
 
-<sup>1</sup> Diese Vollzugsverordnung tritt auf den 1. Januar 2004 in Kraft.
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2004 in Kraft. \*
 
 SBE VIII/8 472
 
@@ -102,6 +102,10 @@ SBE VIII/8 472
 | 21.03.2006 | 07.05.2006 | Art. 5 Abs. 3 | geändert | SBE IX/7 405 |
 | 21.03.2006 | 07.05.2006 | Art. 8 | totalrevidiert | SBE IX/7 405 |
 | 21.03.2006 | 07.05.2006 | Art. 10 | totalrevidiert | SBE IX/7 405 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 2 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 10 Abs. 1 | geändert | SBE 2014 26 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -109,12 +113,16 @@ SBE VIII/8 472
 |---|---|---|---|---|
 | Erlass | 10.06.2003 | 01.01.2004 | Erstfassung | SBE VIII/8 472 |
 | Erlasstitel | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 405 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 2 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 405 |
 | Art. 4 Abs. 1 | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 405 |
 | Art. 4 Abs. 3 | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 405 |
+| Art. 5 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 5 Abs. 3 | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 405 |
 | Art. 8 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 405 |
+| Art. 9 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 10 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 405 |
+| Art. 10 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 
 [^1]: GS I A/1/1
 [^2]: GS III G/2
