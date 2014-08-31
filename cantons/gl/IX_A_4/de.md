@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX A/4"
 title: "Gesetz über die Standortförderung"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20A/4/versions/1016/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20A/4/versions/1631/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7405"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Standortförderung
 
 (Standortförderungsgesetz)
 
-Vom 05.05.2013 (Stand 01.01.2014)
+Vom 05.05.2013 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2013)
 
@@ -70,8 +70,6 @@ Vom 05.05.2013 (Stand 01.01.2014)
 
 ###### Art. 9 Auskunftspflicht
 
-<sup>1</sup> Wer um Leistungen nachsucht oder Leistungen erhalten hat, erteilt die notwendigen Auskünfte und reicht die erforderlichen Unterlagen und Berichte ein.
-
 ###### Art. 10 Rückforderung
 
 <sup>1</sup> Finanzhilfen werden mit Zins rückgefordert, wenn
@@ -118,9 +116,11 @@ SBE 2013 24
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 05.05.2013 | 01.01.2014 | Erlass | Erstfassung | SBE 2013 24 |
+| 04.05.2014 | 01.09.2014 | Art. 9 Abs. 1 | aufgehoben | SBE 2014 40 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.05.2013 | 01.01.2014 | Erstfassung | SBE 2013 24 |
+| Art. 9 Abs. 1 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 40 |
