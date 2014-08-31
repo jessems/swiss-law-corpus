@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII D/11/3"
 title: "Gesetz über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/11/3/versions/1131/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/11/3/versions/1649/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7235"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VII D/11/3
 
 Gesetz über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege
 
-Vom 12.05.1974 (Stand 07.05.2006)
+Vom 12.05.1974 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 12. Mai 1974)
 
@@ -63,13 +63,11 @@ Vom 12.05.1974 (Stand 07.05.2006)
 
 <sup>1</sup> Die Bestimmungen des Bundes über Haftpflicht und Versicherungen im Strassenverkehr gelten auch für die Fahrzeuge, die im Sinne der Artikel 3 und 4 zugelassen sind.
 
-###### Art. 8 \* Rechtsschutz
-
-<sup>1</sup> Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz[^1].
+###### Art. 8 \* …
 
 ###### Art. 9 Strafbestimmungen
 
-<sup>1</sup> Widerhandlungen gegen die Bestimmungen dieses Gesetzes oder gegen die in einer Bewilligung enthaltenen Auflagen werden durch den zuständigen Richter mit Haft oder mit Busse bestraft, sofern nicht der Tatbestand einer mit höherer Strafe bedrohten Handlung vorliegt. Vorbehalten bleiben ferner die Strafbestimmungen des Bundes.
+<sup>1</sup> Widerhandlungen gegen die Bestimmungen dieses Gesetzes oder gegen die in einer Bewilligung enthaltenen Auflagen werden mit Busse bestraft, sofern nicht der Tatbestand einer mit höherer Strafe bedrohten Handlung vorliegt. Vorbehalten bleiben ferner die Strafbestimmungen des Bundes. \*
 
 ###### Art. 10 Inkrafttreten
 
@@ -85,6 +83,8 @@ N 38 2832
 | 03.05.1987 | 01.10.1987 | Art. 8 | totalrevidiert | SBE III/3 220 |
 | 07.05.2006 | 07.05.2006 | Art. 4 | totalrevidiert | SBE X/1 60 |
 | 07.05.2006 | 07.05.2006 | Art. 8 | totalrevidiert | SBE X/1 60 |
+| 04.05.2014 | 01.09.2014 | Art. 8 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 41 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -94,5 +94,5 @@ N 38 2832
 | Art. 4 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 60 |
 | Art. 8 | 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 220 |
 | Art. 8 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 60 |
-
-[^1]: GS III G/1
+| Art. 8 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
+| Art. 9 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
