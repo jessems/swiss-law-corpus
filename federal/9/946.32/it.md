@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/393"
 title: "Ordinanza del 23 maggio 2012 sul rilascio di prove dell'origine (ORPO)"
 short: "OAPO"
 lang: "it"
-version: "2014-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/393/20140401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-393-20140401-it-pdf-a.pdf"
+version: "2014-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/393/20140901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-393-20140901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul rilascio di prove dell’origine
 946.32
 
 (ORPO)
-del 23 maggio 2012 (Stato 1° aprile 2014)
+del 23 maggio 2012 (Stato 1° settembre 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 2, 4, 5 e 7 capoverso 5 della legge federale
@@ -357,6 +357,9 @@ b.
 limitare l’autorizzazione a singole stabili organizzazioni dell’esportatore
 autorizzato.
 
+7 Essa decide in merito all’autorizzazione al più tardi entro 60 giorni dalla ricezione
+della documentazione completa.12
+
 Art. 15
 
 Rifiuto di concedere l’autorizzazione
@@ -369,7 +372,19 @@ Diritti dell’esportatore autorizzato
 
 L’esportatore autorizzato può allestire prove dell’origine conformemente alle basi
 giuridiche di cui all’articolo 1. Non è tenuto a firmarle, ma resta in ogni caso responsabile dell’esattezza delle prove dell’origine allestite.
+
+12
+
+Introdotto dal n. I 8 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di
+competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014
+(RU 2014 2051).
+
+5
+
+946.32
 Art. 17
+
+Commercio con l’estero
 
 Obblighi dell’esportatore autorizzato
 
@@ -382,12 +397,6 @@ b.
 
 provvede affinché le persone responsabili secondo l’articolo 13 lettera c
 dispongano delle necessarie conoscenze e si perfezionino periodicamente;
-
-5
-
-946.32
-
-Commercio con l’estero
 
 c.
 
@@ -441,11 +450,15 @@ osservare obblighi, condizioni e oneri.
 zato commette ripetutamente infrazioni al diritto federale, per quanto la relativa
 esecuzione competa all’AFD.
 
+6
+
+Rilascio di prove dell’origine. O
+
+946.32
+
 Sezione 4: Infrazioni
 Art. 19
 1 È punito con la multa fino a 40 000 franchi chiunque intenzionalmente:
-
-6
 
 a.
 
@@ -456,11 +469,10 @@ b.
 
 richiede, allestisce, commissiona o utilizza prove dell’origine inesatte;
 
-Rilascio di prove dell’origine. O
+c.13
 
-946.32
+non adempie l’obbligo di cui all’articolo 5 capoversi 1 lettera b e 1bis;
 
-c.12 non adempie l’obbligo di cui all’articolo 5 capoversi 1 lettera b e 1bis;
 d.
 
 nega all’AFD i diritti di cui all’articolo 8;
@@ -481,7 +493,7 @@ genza, la pena è della multa sino a 20 000 franchi.
 3 Le
 
 infrazioni sono perseguite e giudicate dall’AFD conformemente alla legge
-federale del 22 marzo 197413 sul diritto penale amministrativo.
+federale del 22 marzo 197414 sul diritto penale amministrativo.
 
 4 La prescrizione del perseguimento è retta dall’articolo 11 capoverso 2 della legge
 
@@ -497,7 +509,7 @@ Art. 21
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 28 maggio 199714 sull’approntamento delle prove d’origine è
+1 L’ordinanza del 28 maggio 199715 sull’approntamento delle prove d’origine è
 
 abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato.
@@ -507,13 +519,9 @@ Art. 22
 Disposizione transitoria
 
 Le autorizzazioni dell’AFD ad approntare prove dell’origine nella procedura semplificata concesse prima dell’entrata in vigore della presente ordinanza rimangono
-valide e sono considerate autorizzazioni secondo l’articolo 12 della presente ordinanza. Se la direzione di circondario constata che l’esportatore autorizzato non
-adempie le condizioni di cui all’articolo 13, gli impartisce un termine adeguato per
-conformarsi.
-
-12
 13
 14
+15
 
 Nuovo testo giusta il n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014
 (RU 2014 713).
@@ -523,9 +531,13 @@ RS 313.0
 7
 
 946.32
-Art. 23
 
 Commercio con l’estero
+
+valide e sono considerate autorizzazioni secondo l’articolo 12 della presente ordinanza. Se la direzione di circondario constata che l’esportatore autorizzato non
+adempie le condizioni di cui all’articolo 13, gli impartisce un termine adeguato per
+conformarsi.
+Art. 23
 
 Entrata in vigore
 
@@ -541,9 +553,9 @@ Allegato
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-...15
+...16
 
-15
+16
 
 Le mod. possono essere consultate alla RU 2012 3477.
 
