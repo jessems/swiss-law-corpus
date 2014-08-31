@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "II C/5/3"
-title: "Beschluss über die Entschädigung des Kantonsarztes, des Kantonsapothekers, des Dienstchefs des Koordinierten Sanitätsdienstes und der Bezirksärzte"
+title: "Verordnung über die Entschädigung des Kantonsarztes, des Kantonsapothekers, des Dienstchefs des Koordinierten Sanitätsdienstes und der Bezirksärzte"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/32834/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/32835/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6725"
 format: "pdf"
 ---
 
 II C/5/3
-Beschluss über die Entschädigung des Kantonsarztes,
+Verordnung über die Entschädigung des Kantonsarztes,
 des Kantonsapothekers, des Dienstchefs des
-Koordinierten Sanitätsdienstes und der Bezirksärzte
-Vom 6. September 2011 (Stand 1. Januar 2012)
+Koordinierten Sanitätsdienstes und der Bezirksärzte *
+Vom 6. September 2011 (Stand 1. September 2014)
 
 (Erlassen vom Regierungsrat am 6. September 2011)
 Art. 1
@@ -60,10 +60,80 @@ Inkrafttreten, Aufhebung bisherigen Rechts
 
 1
 
-Dieser Beschluss tritt am 1. Januar 2012 in Kraft.
+Diese Verordnung tritt am 1. Januar 2012 in Kraft. *
 2
 Der Beschluss vom 24. August 2010 über die Entschädigung des Kantonsarztes, des Kantonsapothekers, des Dienstchefs des Koordinierten Sanitätsdienstes und der Bezirksärzte wird damit aufgehoben.
 
 SBE XII/3 186
 
 1
+
+II C/5/3
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+22.04.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 23
+
+22.04.2014
+
+01.09.2014
+
+Art. 5 Abs. 1
+
+geändert
+
+SBE 2014 23
+
+2
+
+II C/5/3
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 23
+
+Art. 5 Abs. 1
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 23
+
+3
