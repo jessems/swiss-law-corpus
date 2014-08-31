@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GL"
 number: "III B/5/2"
-title: "Vollzugsverordnung zur eidgenössischen Zivilstandsverordnung"
+title: "Verordnung über den Vollzug der eidgenössischen Zivilstandsverordnung"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/35262/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/35263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7087"
 format: "pdf"
 ---
 
 III B/5/2
-Vollzugsverordnung zur eidgenössischen
-Zivilstandsverordnung
+Verordnung über den Vollzug der eidgenössischen
+Zivilstandsverordnung *
 (Kantonale Zivilstandsverordnung)
-Vom 10. Januar 2006 (Stand 7. Mai 2006)
+Vom 10. Januar 2006 (Stand 1. September 2014)
 
 Der Regierungsrat,
 gestützt auf die Artikel 39ff. und 103 des Schweizerischen Zivilgesetzbuches
@@ -34,8 +34,8 @@ Departement Sicherheit und Justiz
 
 1
 
-Dem Departement Sicherheit und Justiz obliegt die Aufsicht über das
-kantonale Zivilstandswesen gemäss Artikel 32 EG ZGB.
+Das Departement Sicherheit und Justiz ist das für das Zivilstandswesen
+zuständige Departement im Sinne von Artikel 32 EG ZGB. *
 Art. 3
 
 Zivilstandsamt
@@ -75,7 +75,8 @@ unbekannter Abstammung sind die Stützpunkte der Kantonspolizei. Deren
 Angestellte benachrichtigen ohne Verzug die Vormundschaftsbehörde und
 das Zivilstandsamt.
 2
-Die Kantonspolizei gibt dem Kind den Familiennamen und einen oder mehrere Vornamen und erstattet die Anzeige an das Zivilstandsamt.
+Das Zivilstandsamt gibt dem Kind den Familiennamen sowie einen oder
+mehrere Vornamen und trägt diese im Zivilstandsregister ein. *
 Art. 6
 
 Anzeige des Todes bei der Wohnsitzgemeinde
@@ -99,16 +100,13 @@ Veröffentlichungen
 
 Geburten (mit Ausnahme der Totgeburten) und Todesfälle, welche Kantonseinwohner betreffen, werden regelmässig im Amtsblatt veröffentlicht.
 2
-Nicht veröffentlicht werden auf Verlangen eines Elternteils die Geburten
-und auf Verlangen eines nächsten Angehörigen die Todesfälle.
+Die Veröffentlichung hat bei Geburten auf Verlangen eines Elternteils bzw.
+bei Todesfällen auf Verlangen eines Hinterbliebenen zu unterbleiben. *
 3
 Die Gemeindeverwaltungen melden zu veröffentlichende Ereignisse regelmässig der Staatskanzlei.
-Art. 8
-1
+Art. 8 *
 
-Amtssprache
-
-Die Amtssprache ist Deutsch.
+……
 
 4. Schlussbestimmungen
 Art. 9
@@ -126,3 +124,133 @@ Inkrafttreten
 Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
 
 2
+
+III B/5/2
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+03.07.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 57
+
+03.07.2014
+
+01.09.2014
+
+Art. 2 Abs. 1
+
+geändert
+
+SBE 2014 57
+
+03.07.2014
+
+01.09.2014
+
+Art. 5 Abs. 2
+
+geändert
+
+SBE 2014 57
+
+03.07.2014
+
+01.09.2014
+
+Art. 7 Abs. 2
+
+geändert
+
+SBE 2014 57
+
+03.07.2014
+
+01.09.2014
+
+Art. 8
+
+aufgehoben
+
+SBE 2014 57
+
+3
+
+III B/5/2
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Erlasstitel
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 57
+
+Art. 2 Abs. 1
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 57
+
+Art. 5 Abs. 2
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 57
+
+Art. 7 Abs. 2
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 57
+
+Art. 8
+
+03.07.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 57
+
+4
