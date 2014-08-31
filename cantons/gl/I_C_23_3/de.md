@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I C/23/3"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer sowie zum Asylgesetz"
 lang: "de"
-version: "2011-02-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20C/23/3/versions/751/show_as_json"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20C/23/3/versions/1683/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7502"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ I C/23/3
 
 Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer sowie zum Asylgesetz
 
-Vom 03.07.2008 (Stand 01.02.2011)
+Vom 03.07.2008 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -33,7 +33,11 @@ verordnet:
 
 ###### Art. 3 Fachstelle Migration
 
-<sup>1</sup> Die Fachstelle Migration ist zuständige kantonale Ausländerbehörde (Fremdenpolizei) im Sinne des kantonalen Ausländergesetzes.
+<sup>1</sup> Die Abteilung Migration ist die zuständige kantonale Ausländerbehörde im Sinne des kantonalen Ausländergesetzes. \*
+
+###### Art. 3a \* Anmeldefrist
+
+<sup>1</sup> Die Anmeldefrist bei Orts- oder Wohnungswechsel innerhalb des Kantons oder der Gemeinde beträgt 14 Tage.
 
 ###### Art. 4 Arbeitsmarktbehörde
 
@@ -127,12 +131,16 @@ SBE XI/1 7
 | 08.02.2011 | 01.02.2011 | Art. 6 Abs. 4 | geändert | SBE XII/1 16 |
 | 08.02.2011 | 01.02.2011 | Art. 6 Abs. 5 | geändert | SBE XII/1 16 |
 | 08.02.2011 | 01.02.2011 | Art. 6 Abs. 6 | eingefügt | SBE XII/1 16 |
+| 03.07.2014 | 01.09.2014 | Art. 3 Abs. 1 | geändert | SBE 2014 57 |
+| 03.07.2014 | 01.09.2014 | Art. 3a | eingefügt | SBE 2014 57 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.07.2008 | 01.07.2008 | Erstfassung | SBE XI/1 7 |
+| Art. 3 Abs. 1 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 57 |
+| Art. 3a | 03.07.2014 | 01.09.2014 | eingefügt | SBE 2014 57 |
 | Art. 6 Abs. 1, c. | 08.02.2011 | 01.02.2011 | geändert | SBE XII/1 16 |
 | Art. 6 Abs. 1, f. | 08.02.2011 | 01.02.2011 | geändert | SBE XII/1 16 |
 | Art. 6 Abs. 1, g. | 08.02.2011 | 01.02.2011 | geändert | SBE XII/1 16 |
