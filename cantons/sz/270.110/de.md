@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "270.110"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82293/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/82298/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16695"
 format: "pdf-layout"
 ---
@@ -31,9 +31,9 @@ beschliesst:
 
 <sup>1</sup> Jede Gemeinde bildet einen Betreibungskreis. Der Gemeinderat wählt den Betreibungsbeamten und den Stellvertreter.
 
-<sup>2</sup> Mehrere Gemeinden können sich zu einem Betreibungskreis vereinigen. Die von den Gemeinderäten getroffene Vereinbarung bedarf der Genehmigung des Regierungsrates.
+<sup>2</sup> Mehrere Gemeinden können sich zu einem Betreibungskreis vereinigen oder die Aufgaben des Betreibungsamtes an einen Bezirk übertragen. Die von den Gemeinde- und Bezirksräten getroffenen Vereinbarungen bedürfen der Genehmigung des Regierungsrates.
 
-<sup>3</sup> Der Regierungsrat vereinigt, wenn es die Verhältnisse erfordern, Gemeinden in einem Betreibungskreis. Er bezeichnet die Wahlbehörde nach Anhören der beteiligten Gemeinden sowie die untere Aufsichtsbehörde und regelt die Besoldung des Betreibungsbeamten.
+<sup>3</sup> Der Regierungsrat vereinigt, wenn es die Verhältnisse erfordern, Gemeinden in einen Betreibungskreis. Er bezeichnet die Wahlbehörde nach Anhörung der beteiligten Gemeinden und regelt die Besoldung des Betreibungsamtes.
 
 ###### § 2[^8] Konkurskreise
 
@@ -63,7 +63,7 @@ Bei Ausstand des Betreibungsbeamten, des Konkursbeamten und ihrer Stellvertreter
 
 ###### § 6[^12] Wahlfähigkeit
 
-<sup>1</sup> Als Betreibungs- und Konkursbeamter ist jeder nach kantonalem Recht stimmfähige Schweizer Bürger mit Wohnsitz im Kanton Schwyz, der einen Fähigkeitsausweis erworben hat, wählbar.
+<sup>1</sup> Als Betreibungs- und Konkursbeamter ist wählbar, wer in eidgenössischen Angelegenheiten stimmberechtigt ist und einen Fähigkeitsausweis erworben hat. Die Wahlbehörde kann eine Wohnsitzpflicht vereinbaren.
 
 <sup>2</sup> Den Ausweis erteilt das Kantonsgericht nach erfolgreicher Prüfung. Diesem Ausweis gleichgestellt sind das schwyzerische Anwaltspatent und das schwyzerische Wahlfähigkeitszeugnis als Notar. Das Kantonsgericht kann auch weitere Ausweise als ausreichend bezeichnen sowie weiteren Personen die Wahlfähigkeit zusprechen.
 
@@ -87,7 +87,11 @@ Die Kantonalbank ist Hinterlegungsstelle gemäss SchKG. Der Regierungsrat kann w
 
 ###### § 10[^17] Aufsichtsbehörden
 
-<sup>1</sup> Der Bezirksgerichtspräsident ist untere Aufsichtsbehörde.
+<sup>1</sup> Der Bezirksgerichtspräsident ist untere Aufsichtsbehörde. Der Regierungsrat bezeichnet die untere Aufsichtsbehörde, sofern:
+
+- a) er gestützt auf § 1 Abs. 3 mehrere Gemeinden aus unterschiedlichen Bezirken zu einem gemeinsamen Betreibungskreis vereinigt;
+- b) sich mehrere Gemeinden aus unterschiedlichen Bezirken freiwillig zu einem gemeinsamen Betreibungskreis zusammenschliessen;
+- c) eine Gemeinde die Aufgabe des Betreibungsamtes an einen Bezirk überträgt, zu dessen Territorium sie nicht gehört.
 
 <sup>2</sup> Das Kantonsgericht ist obere Aufsichtsbehörde. Es führt den Amtsuntersuch durch.
 
@@ -125,9 +129,7 @@ Das Bezirksgericht beurteilt einzelrichterlich im summarischen Verfahren nebst d
 - a) Anerkennung eines ausländischen Konkursdekretes sowie Anordnung sichernder Massnahmen, Anerkennung eines ausländischen Kollokationsplanes, eines ausländischen Nachlassvertrages oder eines ähnlichen Verfahrens (Art. 166 bis 175 IPRG);
 - b) einseitige Vollstreckbarerklärung im Sinne von Art. 31 LugÜ, sofern diese ausserhalb des Betreibungsverfahrens beantragt wird; der Rekurs bleibt vorbehalten.
 
-###### § 15[^22] Nachlassverfahren
-
-Nachlassbehörde nach Art. 293-350 SchKG ist das Kantonsgericht.
+###### § 15[^22]
 
 ###### § 15a[^23]
 
@@ -163,28 +165,28 @@ Mit Inkrafttreten dieses Erlasses werden aufgehoben:
 
 ###### § 21[^33]
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 16-545 mit Änderungen vom 27. Oktober 1993 (GS 18-361), vom 12. Dezember 1996 (GS 19-165), vom 27. Oktober 1999 (GS 19-448) vom 18. November 2009 (Justizverordnung, GS 22-82x), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14f) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 16-545 mit Änderungen vom 27. Oktober 1993 (GS 18-361), vom 12. Dezember 1996 (GS 19-165), vom 27. Oktober 1999 (GS 19-448) vom 18. November 2009 (Justizverordnung, GS 22-82x), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14f), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 21. Mai 2014 (GS 24-9).
 [^2]: Ingress in der Fassung vom 27. Oktober 1993.
 [^3]: SR 281.1.
 [^4]: SR 282.11.
 [^5]: SR 291.
 [^6]: SR 0.275.11.
-[^7]: Randtitel, Abs. 1, 2 und 3 in der Fassung vom 12. Dezember 1996. Abs. 4 aufgehoben am 12. Dezember 1996.
+[^7]: Randtitel und Abs. 1 in der Fassung vom 12. Dezember 1996; Abs. 4 aufgehoben am 12. Dezember 1996; Abs. 2 und 3 in der Fassung vom 21. Mai 2014.
 [^8]: § 2 neu eingefügt am 12. Dezember 1996.
 [^9]: Bisheriger § 2 wurde zu § 3, Fassung (Abs. 2 neu) vom 12. Dezember 1996.
 [^10]: § 4 neu eingefügt am 12. Dezember 1996.
 [^11]: Bisheriger § 3 wurde zu § 5, Fassung (neu) vom 12. Dezember 1996, Abs. 2 aufgehoben am 12. Dezember 1996.
-[^12]: Bisheriger § 4 wurde zu § 6, Fassung (Abs. 1 und 2 neu) vom 12. Dezember 1996.
+[^12]: Bisheriger § 4 wurde zu § 6, Abs. 2 neu eingefügt am 12. Dezember 1996; Abs. 1 in der Fassung vom 21. Mai 2014.
 [^13]: Bisheriger § 5 wurde zu § 7, Fassung vom 12. Dezember 1996.
 [^14]: Bisheriger § 6 wurde zu § 8, Fassung (neu und Randtitel) vom 12. Dezember 1996.
 [^15]: Bisheriger § 7 wurde zu § 9, Fassung (neu) vom 12. Dezember 1996.
 [^16]: Gliederungstitel in der Fassung vom 12. Dezember 1996.
-[^17]: Bisheriger § 8 wurde zu § 10, Fassung (Abs. 1 und 2 und Randtitel neu) vom 12. Dezember 1996.
+[^17]: Bisheriger § 8 wurde zu § 10, Fassung, Randtitel und Abs. 2 neu eingefügt am 12. Dezember 1996; Abs. 1 in der Fassung vom 21. Mai 2014.
 [^18]: § 11 neu eingefügt am 12. Dezember 1996, in Kraft getreten am 1. Januar 1998 (Abl 1997 1828).
 [^19]: Fassung vom 18. November 2009.
 [^20]: Fassung vom 18. November 2009; Abs. 1 Bst. d in der Fassung vom 14. September 2011.
 [^21]: Fassung vom 18. November 2009.
-[^22]: Bisheriger § 13 wurde zu § 15, Fassung (neu) vom 12. Dezember 1996.
+[^22]: Aufgehoben am 21. Mai 2014.
 [^23]: Aufgehoben am 18. November 2009.
 [^24]: Fassung vom 18. November 2009.
 [^25]: Fassung vom 12. Dezember 1996.
@@ -194,5 +196,5 @@ Mit Inkrafttreten dieses Erlasses werden aufgehoben:
 [^29]: GS 2-291.
 [^30]: GS 16-56.
 [^31]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
-[^32]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 27. Oktober 1993 am 1. Januar 1994 (GS 18-362), vom 12. Dezember 1996 am 1. April 1997 (Abl 1997 391), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 14. November 2011 am 1. Januar 2013 (Abl 2012 2962) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^32]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 27. Oktober 1993 am 1. Januar 1994 (GS 18-362), vom 12. Dezember 1996 am 1. April 1997 (Abl 1997 391), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 14. November 2011 am 1. Januar 2013 (Abl 2012 2962), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 21. Mai 2014 am 1. September 2014 (Abl 2014 1907) in Kraft getreten.
 [^33]: Aufgehoben am 17. Dezember 2013.
