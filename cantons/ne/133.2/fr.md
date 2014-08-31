@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "133.2"
 title: "Arrêté d'application de la législation fédérale en matière d'établissement des documents d'identité"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/60804/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/60806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11508"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ décembre
 2002
 
 Arrêté
-d'application de la législation fédérale
-en matière d'établissement des documents d'identité
+d'application de la législation fédérale en matière
+d'établissement des documents d'identité
 
 Etat au
 er
-1 août 2013
+1 septembre 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’article 4, alinéa 1, et l’article 5, alinéa 1, de la loi fédérale sur les
@@ -37,9 +37,9 @@ arrête:
 
 Compétences
 
-Article premier 1L’office cantonal des documents d’identité (ODI) (ci-après:
-l’office cantonal) est l’autorité d’établissement des documents d’identité
-(passeports et cartes d’identité) des ressortissants suisses.
+Article premier3) 1Le service de la justice est l’autorité d’établissement des
+documents d’identité (passeports et cartes d’identité) des ressortissants
+suisses.
 2
 
 L’office de la population et des migrations du canton de Berne est l’autorité
@@ -72,12 +72,6 @@ commune
 
 50%
 
-2
-
-La répartition des émoluments lors de prestations fournies par l’office de la
-population et des migrations du canton de Berne est déterminée selon la
-convention passée avec ce canton.
-
 o
 
 FO 2002 N 95
@@ -85,10 +79,19 @@ FO 2002 N 95
 RS 143.1
 2)
 RS 143.11
+3)
+er
+Teneur selon A du 19 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1
+septembre 2014
 
 1
 
 133.2
+2
+
+La répartition des émoluments lors de prestations fournies par l’office de la
+population et des migrations du canton de Berne est déterminée selon la
+convention passée avec ce canton.
 Encaissement
 
 Art. 4 1Au moment d’une demande de document d’identité, la commune
@@ -109,22 +112,22 @@ Imputation des
 coûts en cas
 d'erreur
 
-Art. 5 Les erreurs nécessitant de présenter une nouvelle demande ou des
+Art. 54) Les erreurs nécessitant de présenter une nouvelle demande ou des
 recherches supplémentaires sont imputées (émoluments et frais de port) selon
 la responsabilité au/à la requérant(e), à la commune ou au canton, en tenant
-compte du principe de proportionnalité. L’office cantonal et la commune se
-mettent d’accord sur une répartition adéquate des coûts.
+compte du principe de proportionnalité. Le service de la justice et la commune
+se mettent d’accord sur une répartition adéquate des coûts.
 
 Facturation
 
-Art. 6 1L’office cantonal adresse mensuellement une facture aux autorités
-chargées de transmettre la demande pour les documents établis. Lorsque les
-montants à percevoir sont trop peu importants compte tenu des frais
-administratifs engendrés, il peut choisir une facturation trimestrielle ou
+Art. 65) 1Le service de la justice adresse mensuellement une facture aux
+autorités chargées de transmettre la demande pour les documents établis.
+Lorsque les montants à percevoir sont trop peu importants compte tenu des
+frais administratifs engendrés, il peut choisir une facturation trimestrielle ou
 semestrielle.
 2
 La commune doit s’acquitter du montant dans les 30 jours. Elle signale dans
-un délai de cinq jours à l’office cantonal toute donnée erronée. Les
+un délai de cinq jours au service de la justice toute donnée erronée. Les
 rectifications sont portées dans le décompte du mois suivant.
 3
 
@@ -146,32 +149,37 @@ dispose pas d’une telle connexion, elle annonce la perte au service de
 documentation et de signalement de la police cantonale.
 Abrogation
 
-Art. 8 L’arrêté concernant les passeports, du 14 avril 19823), l’arrêté fixant les
-émoluments concernant les passeports, du 15 septembre 19994), et l’arrêté
+Art. 8 L’arrêté concernant les passeports, du 14 avril 19826), l’arrêté fixant les
+émoluments concernant les passeports, du 15 septembre 19997), et l’arrêté
 d’application de l’ordonnance fédérale relative à la carte d’identité suisse, du
-15 mars 19995), sont abrogés.
+15 mars 19998), sont abrogés.
 
-Exécution
-
-Art. 96) Le Département de la justice, de la sécurité et de la culture est chargé
-de l’exécution du présent arrêté.
-
-3)
 4)
+
 5)
 6)
+7)
+8)
 
 2
 
+er
+
+Teneur selon A du 19 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 septembre
+2014
+er
+Teneur selon A du 19 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 septembre
+2014
 RLN VIII 237
 FO 1999 N° 73
 FO 1999 N° 22
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
 
 133.2
+Exécution
+
+Art. 99) Le Département de la justice, de la sécurité et de la culture est chargé
+de l’exécution du présent arrêté.
+
 Entrée en vigueur
 
 Art. 10
@@ -184,5 +192,12 @@ Le présent arrêté entre en vigueur le 1er janvier 2003.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+9)
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 3
