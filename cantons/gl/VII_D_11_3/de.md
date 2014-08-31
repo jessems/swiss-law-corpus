@@ -3,226 +3,96 @@ jurisdiction: "GL"
 number: "VII D/11/3"
 title: "Gesetz über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/36224/de"
+version: "2014-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/11/3/versions/1649/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7235"
-format: "pdf"
+format: "lexwork"
 ---
 
 VII D/11/3
-Gesetz über die Verwendung von Motorfahrzeugen
-ausserhalb der öffentlichen Strassen und Wege
-Vom 12. Mai 1974 (Stand 7. Mai 2006)
+
+Gesetz über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege
+
+Vom 12.05.1974 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 12. Mai 1974)
-Art. 1
 
-Grundsatz
+###### Art. 1 Grundsatz
 
-1
+<sup>1</sup> Die Verwendung von Motorfahrzeugen ist unter Vorbehalt der Artikel 3 und 4 verboten:
 
-Die Verwendung von Motorfahrzeugen ist unter Vorbehalt der Artikel 3 und
-4 verboten:
-a.
-ausserhalb der öffentlichen Strassen, Wege und Plätze;
-b.
-auf Schlittelwegen, Skipisten, Fuss- und Wanderwegen sowie auf Wegen anderer Art, die sich für den Verkehr mit Motorfahrzeugen nicht
-eignen oder offensichtlich nicht dafür bestimmt sind.
-Art. 2
+- a. ausserhalb der öffentlichen Strassen, Wege und Plätze;
+- b. auf Schlittelwegen, Skipisten, Fuss- und Wanderwegen sowie auf Wegen anderer Art, die sich für den Verkehr mit Motorfahrzeugen nicht eignen oder offensichtlich nicht dafür bestimmt sind.
 
-Geltungsbereich
+###### Art. 2 Geltungsbereich
 
-1
+<sup>1</sup> Das Gesetz gilt für alle Motorfahrzeuge im Sinne von Artikel 7 des Bundesgesetzes vom 19. Dezember 1958 über den Strassenverkehr, namentlich auch für Motorschlitten, Raupenfahrzeuge und ähnliche geländegängige Fahrzeuge.
 
-Das Gesetz gilt für alle Motorfahrzeuge im Sinne von Artikel 7 des Bundesgesetzes vom 19. Dezember 1958 über den Strassenverkehr, namentlich
-auch für Motorschlitten, Raupenfahrzeuge und ähnliche geländegängige
-Fahrzeuge.
-Art. 3
+###### Art. 3 Generelle Ausnahmen
 
-Generelle Ausnahmen
+<sup>1</sup> Vom Verbot des Artikels 1 sind ausgenommen:
 
-1
+- a. die berufliche oder dienstliche Verwendung von Motorfahrzeugen für:
+  -  Armee, Zivilschutz, Gesamtverteidigung und Katastrophenhilfe;
+  -  Polizei, Feuerwehr, Ölwehr;
+  -  medizinische Betreuung, Sanitäts-, Rettungs- und Veterinärdienst;
+  -  Land- und Forstwirtschaft, Gartenbau;
+  -  Hoch- und Tiefbau, Strassenunterhalt;
+  -  werkinternen Verkehr.
+- b. der Motorfahrzeugverkehr der hiezu Berechtigten auf privaten Strassen, Wegen und Plätzen, die für den Verkehr mit Motorfahrzeugen bestimmt oder geeignet sind;
+- c. der Einsatz von Fahrzeugen zur Pistenbearbeitung, wenn sie mit Kontrollschildern versehen sind und der Führer den erforderlichen Führerausweis besitzt.
 
-Vom Verbot des Artikels 1 sind ausgenommen:
-a.
-die berufliche oder dienstliche Verwendung von Motorfahrzeugen für:
-1.
-Armee, Zivilschutz, Gesamtverteidigung und Katastrophenhilfe;
-2.
-Polizei, Feuerwehr, Ölwehr;
-3.
-medizinische Betreuung, Sanitäts-, Rettungs- und Veterinärdienst;
-4.
-Land- und Forstwirtschaft, Gartenbau;
-5.
-Hoch- und Tiefbau, Strassenunterhalt;
-6.
-werkinternen Verkehr.
-b.
-der Motorfahrzeugverkehr der hiezu Berechtigten auf privaten Strassen, Wegen und Plätzen, die für den Verkehr mit Motorfahrzeugen bestimmt oder geeignet sind;
-c.
-der Einsatz von Fahrzeugen zur Pistenbearbeitung, wenn sie mit Kontrollschildern versehen sind und der Führer den erforderlichen Führerausweis besitzt.
-Art. 4 *
+###### Art. 4 \* Zubringerdienst zu abgelegenen Gebäuden
 
-Zubringerdienst zu abgelegenen Gebäuden
+<sup>1</sup> Die Kantonspolizei kann auf Antrag der betreffenden Gemeinde ausnahmsweise den Zubringerdienst zu abgelegenen Gebäuden gestatten, die nicht auf öffentlichen Strassen erreichbar sind, sofern die Eigentümer der befahrenen Grundstücke ihre Zustimmung erteilen.
 
-1
+###### Art. 5 Voraussetzungen für Ausnahmebewilligungen
 
-Die Kantonspolizei kann auf Antrag der betreffenden Gemeinde ausnahmsweise den Zubringerdienst zu abgelegenen Gebäuden gestatten, die nicht
-auf öffentlichen Strassen erreichbar sind, sofern die Eigentümer der befahrenen Grundstücke ihre Zustimmung erteilen.
+<sup>1</sup> Ausnahmebewilligungen gemäss Artikel 4 werden nur unter folgenden Voraussetzungen erteilt:
+
+- a. der Führer muss im Besitze des entsprechenden Führerausweises sein;
+- b. das Fahrzeug muss nach den Vorschriften des Bundes zugelassen sein.
+
+<sup>2</sup> Die erlaubte Strecke oder Region sowie der Verwendungszweck und allfällige Auflagen sind in der Bewilligung einzutragen.
+
+###### Art. 6 Zuwiderhandlungen
+
+<sup>1</sup> Bei Zuwiderhandlungen kann die Bewilligung entzogen werden.
+
+###### Art. 7 Haftpflicht und Versicherungen
+
+<sup>1</sup> Die Bestimmungen des Bundes über Haftpflicht und Versicherungen im Strassenverkehr gelten auch für die Fahrzeuge, die im Sinne der Artikel 3 und 4 zugelassen sind.
+
+###### Art. 8 \* …
+
+###### Art. 9 Strafbestimmungen
+
+<sup>1</sup> Widerhandlungen gegen die Bestimmungen dieses Gesetzes oder gegen die in einer Bewilligung enthaltenen Auflagen werden mit Busse bestraft, sofern nicht der Tatbestand einer mit höherer Strafe bedrohten Handlung vorliegt. Vorbehalten bleiben ferner die Strafbestimmungen des Bundes. \*
+
+###### Art. 10 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft.
+
 N 38 2832
 
-1
-
-VII D/11/3
-Art. 5
-
-Voraussetzungen für Ausnahmebewilligungen
-
-1
-
-Ausnahmebewilligungen gemäss Artikel 4 werden nur unter folgenden Voraussetzungen erteilt:
-a.
-der Führer muss im Besitze des entsprechenden Führerausweises
-sein;
-b.
-das Fahrzeug muss nach den Vorschriften des Bundes zugelassen
-sein.
-2
-Die erlaubte Strecke oder Region sowie der Verwendungszweck und allfällige Auflagen sind in der Bewilligung einzutragen.
-Art. 6
-1
-
-Zuwiderhandlungen
-
-Bei Zuwiderhandlungen kann die Bewilligung entzogen werden.
-
-Art. 7
-
-Haftpflicht und Versicherungen
-
-1
-
-Die Bestimmungen des Bundes über Haftpflicht und Versicherungen im
-Strassenverkehr gelten auch für die Fahrzeuge, die im Sinne der Artikel 3
-und 4 zugelassen sind.
-Art. 8 *
-1
-
-Rechtsschutz
-
-Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz 1).
-
-Art. 9
-
-Strafbestimmungen
-
-1
-
-Widerhandlungen gegen die Bestimmungen dieses Gesetzes oder gegen
-die in einer Bewilligung enthaltenen Auflagen werden durch den zuständigen
-Richter mit Haft oder mit Busse bestraft, sofern nicht der Tatbestand einer
-mit höherer Strafe bedrohten Handlung vorliegt. Vorbehalten bleiben ferner
-die Strafbestimmungen des Bundes.
-Art. 10
-1
-
-Inkrafttreten
-
-Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft.
-
-1)
-
-2
-
-GS III G/1
-
-VII D/11/3
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-SBE Fundstelle
-
-03.05.1987
-
-01.10.1987
-
-Art. 8
-
-totalrevidiert
-
-SBE III/3 220
-
-07.05.2006
-
-07.05.2006
-
-Art. 4
-
-totalrevidiert
-
-SBE X/1 60
-
-07.05.2006
-
-07.05.2006
-
-Art. 8
-
-totalrevidiert
-
-SBE X/1 60
-
-3
-
-VII D/11/3
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
-Art. 4
-
-07.05.2006
-
-07.05.2006
-
-totalrevidiert
-
-SBE X/1 60
-
-Art. 8
-
-03.05.1987
-
-01.10.1987
-
-totalrevidiert
-
-SBE III/3 220
-
-Art. 8
-
-07.05.2006
-
-07.05.2006
-
-totalrevidiert
-
-SBE X/1 60
-
-4
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 12.05.1974 | 12.05.1974 | Erlass | Erstfassung | N 38 2832 |
+| 03.05.1987 | 01.10.1987 | Art. 8 | totalrevidiert | SBE III/3 220 |
+| 07.05.2006 | 07.05.2006 | Art. 4 | totalrevidiert | SBE X/1 60 |
+| 07.05.2006 | 07.05.2006 | Art. 8 | totalrevidiert | SBE X/1 60 |
+| 04.05.2014 | 01.09.2014 | Art. 8 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 41 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.05.1974 | 12.05.1974 | Erstfassung | N 38 2832 |
+| Art. 4 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 60 |
+| Art. 8 | 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 220 |
+| Art. 8 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 60 |
+| Art. 8 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
+| Art. 9 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
