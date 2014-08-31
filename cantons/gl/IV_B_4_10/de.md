@@ -1,22 +1,22 @@
 ---
 jurisdiction: "GL"
 number: "IV B/4/10"
-title: "Promotionsreglement für die Unter-, Mittel- und Oberstufe des Gymnasiums der Kantonsschule"
+title: "Verordnung über die Promotion am Gymnasium der Kantonsschule"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/35004/de"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/35005/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7046"
 format: "pdf"
 ---
 
 IV B/4/10
-Promotionsreglement für die Unter-, Mittel- und
-Oberstufe des Gymnasiums der Kantonsschule
-Vom 16. September 1996 (Stand 1. August 2013)
+Verordnung über die Promotion am Gymnasium der
+Kantonsschule *
+Vom 16. September 1996 (Stand 1. September 2014)
 
 Der Regierungsrat,
 gestützt auf die Schulordnung der Kantonsschule 1),
-erlässt folgendes Reglement:
+verordnet:
 
 1. Allgemeines
 Art. 1
@@ -228,37 +228,28 @@ Dem Kantonsschulrat ist schriftlich über die Promotionsentscheide, über
 Wechsel des Schwerpunktfachs oder über mehrmonatige Abwesenheit Bericht zu erstatten.
 
 4. Schlussbestimmungen
-Art. 13
+Art. 13 *
 
-Rechtsschutz
+……
 
-1
-
-Der Rechtsschutz gegen Entscheide, die gestützt auf dieses Reglement
-gefällt wurden, richtet sich nach der Schulordnung der Kantonsschule.
 Art. 14
-1
 
 Inkrafttreten; Aufhebung bisherigen Rechts
 
-Dieses Reglement tritt auf den 12. August 1996 in Kraft und ersetzt alle bisher gültigen Vorschriften, insbesondere das Promotionsreglement vom
-14. November 1989 für die Maturitätsabteilungen der Kantonsschule.
+1
 
-4
-
-IV B/4/10
+Diese Verordnung tritt auf den 12. August 1996 in Kraft und ersetzt alle bisher gültigen Vorschriften, insbesondere das Promotionsreglement vom
+14. November 1989 für die Maturitätsabteilungen der Kantonsschule. *
 Art. 15 *
+1
 
 Übergangsbestimmung zur Änderung vom 28. Juni 2011
 
-1
-
 Die Änderung von Artikel 4, 7 und 9 gilt nicht für Lernende, welche im
 Schuljahr 2011/12 die 4. oder 5. Klasse besuchen. Für Lernende, die in eine
-andere Klasse wechseln, gilt das für diese Stufe massgebende Reglement.
-Über die Modalitäten entscheidet die Schulleitung.
+andere Klasse wechseln, gelten die für diese Stufe massgebenden Vorschiften. Über die Modalitäten entscheidet die Schulleitung. *
 
-5
+4
 
 IV B/4/10
 
@@ -459,7 +450,7 @@ SBE VIII/5 273
 
 Art. 4 Abs. 1, a., 11.
 
-geändert
+eingefügt
 
 SBE VIII/5 273
 
@@ -469,7 +460,7 @@ SBE VIII/5 273
 
 Art. 4 Abs. 1, a., 11.
 
-eingefügt
+geändert
 
 SBE VIII/5 273
 
@@ -643,7 +634,7 @@ aufgehoben
 
 SBE XI/1 1
 
-6
+5
 
 IV B/4/10
 Beschluss
@@ -776,7 +767,47 @@ geändert
 
 SBE 2013 38
 
-7
+03.07.2014
+
+01.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 55
+
+03.07.2014
+
+01.09.2014
+
+Art. 13
+
+aufgehoben
+
+SBE 2014 55
+
+03.07.2014
+
+01.09.2014
+
+Art. 14 Abs. 1
+
+geändert
+
+SBE 2014 55
+
+03.07.2014
+
+01.09.2014
+
+Art. 15 Abs. 1
+
+geändert
+
+SBE 2014 55
+
+6
 
 IV B/4/10
 
@@ -790,6 +821,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Erlasstitel
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 55
 
 Art. 2 Abs. 1
 
@@ -1151,17 +1192,7 @@ aufgehoben
 
 SBE XI/1 1
 
-Art. 5
-
-15.05.2001
-
-14.08.2001
-
-totalrevidiert
-
-SBE VIII/2 87
-
-8
+7
 
 IV B/4/10
 Element
@@ -1173,6 +1204,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 5
+
+15.05.2001
+
+14.08.2001
+
+totalrevidiert
+
+SBE VIII/2 87
 
 Art. 5
 
@@ -1264,6 +1305,26 @@ geändert
 
 SBE XII/2 146
 
+Art. 13
+
+03.07.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 55
+
+Art. 14 Abs. 1
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 55
+
 Art. 15
 
 15.05.2001
@@ -1294,4 +1355,14 @@ totalrevidiert
 
 SBE XII/2 146
 
-9
+Art. 15 Abs. 1
+
+03.07.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 55
+
+8
