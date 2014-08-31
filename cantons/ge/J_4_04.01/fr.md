@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/178972/fr"
+version: "2014-09-01"
+source: "https://www.lexfind.ch/tolv/178973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -153,13 +153,13 @@ Art. 7A (3) Suppléments d’intégration non pris en compte dans le calcul du d
 1 En application de l'article 25, alinéa 1, lettre a, de la loi, un supplément d’intégration mensuel de 100 F est accordé :
 a) à la signature du contrat d’aide sociale individuel (CASI), pour une durée d’un mois;
 b) au bénéficiaire incapable de fournir une prestation d’intégration ou de signer un contrat d’aide sociale individuel malgré sa bonne disposition avérée.
-2 Un supplément d’intégration mensuel de 200 F est accordé au bénéficiaire seul, sans activité lucrative, ayant à charge un enfant de moins de 2 ans révolus.
-3 Un supplément d’intégration de 300 F est accordé :
-a) au bénéficiaire qui atteint l’objectif mensuel fixé dans son contrat d’aide sociale individuel. En cas d’objectif non atteint, le montant du supplément d’intégration peut être
-diminué à 100 F, voire supprimé;
+2 Un supplément d’intégration mensuel de 200 F est accordé :
+a) au bénéficiaire seul, sans activité lucrative, ayant à charge un enfant de moins de 2 ans révolus;
+b) au bénéficiaire en âge AVS ou invalide. (18)
+3 Un supplément d’intégration de 150 F est accordé :
+a) au bénéficiaire qui atteint l’objectif mensuel fixé dans son contrat d’aide sociale individuel. En cas d’objectif non atteint, le supplément d’intégration est supprimé;
 b) au bénéficiaire ou à son conjoint qui suit une première formation reconnue et qualifiante ou effectue un programme emploi formation (PEF);
-c) au bénéficiaire qui suit une formation professionnelle qualifiante et certifiante au sens et dans les limites de l'article 42C, alinéa 6, de la loi; (7)
-d) au bénéficiaire en âge AVS ou invalide. (7)
+c) au bénéficiaire qui suit une formation professionnelle qualifiante et certifiante au sens et dans les limites de l'article 42C, alinéa 6, de la loi. (18)
 Art. 8 (3) Franchise sur le revenu provenant d’une activité lucrative
 1 En application de l'article 22, alinéa 2, lettre f, de la loi, une franchise mensuelle sur le revenu provenant d’une activité lucrative, à l'exception du revenu provenant d’un apprentissage
 ou d’un stage de formation rémunéré, est accordée aux personnes qui ont 18 ans et plus.
@@ -458,7 +458,7 @@ suivi continu, de sorte à ne pas interrompre le processus de réinsertion; il v
 adéquation avec la cible professionnelle retenue; à tout moment le service peut revoir et modifier le plan de réinsertion si les cibles définies doivent être adaptées.
 3 Afin d'éviter un double suivi financier des dossiers et pour autant qu'aucune personne dans le dossier ne soit suivie par un centre d'action sociale, le service assure le versement des
 prestations financières. Pour les dossiers dont la gestion financière est assurée par un centre d'action sociale mais dans lesquels une personne est prise en charge par le service, le
-supplément d'intégration est fixé en principe à 300 F et versé mensuellement. Le service peut donner des indications différentes en application de l'article 7A.
+supplément d'intégration est fixé en principe à 150 F et versé mensuellement. Le service peut donner des indications différentes en application de l'article 7A.(19)
 4 Le suivi de la personne par le service se termine ou s'interrompt :
 a) lorsqu'elle a été réinsérée et qu'aucune autre mesure professionnelle n'est nécessaire pour accompagner sa reprise d'emploi;
 b) si sa situation personnelle a évolué de telle sorte qu'elle ne remplit plus les conditions pour la mise en œuvre d'un plan de réinsertion professionnelle; elle est alors transférée à
@@ -488,8 +488,8 @@ Section 2(7) Stage d'évaluation à l'emploi et mesures d'insertion professionne
 Art. 23D(7) Inscription au stage d'évaluation à l'emploi
 1 Avant toute inscription au stage d'évaluation à l'emploi, l'Hospice général vérifie que le bénéficiaire dispose de la pleine disponibilité nécessaire pour pouvoir participer au stage de
 manière efficace.
-2 Le stage n'est pas assimilé à une activité non rémunérée au sens de l'article 5, alinéa 5. Néanmoins, un supplément d'intégration de 300 F est automatiquement octroyé à l'issue du
-stage, sans qu'il soit possible pour la même personne de le cumuler avec un autre supplément d'intégration.
+2 Le stage n'est pas assimilé à une activité non rémunérée au sens de l'article 5, alinéa 5. Néanmoins, un supplément d'intégration de 150 F est automatiquement octroyé à l'issue du
+stage, sans qu'il soit possible pour la même personne de le cumuler avec un autre supplément d'intégration.(19)
 Art. 23E (7) Déroulement du stage d'évaluation à l'emploi
 1 Le stage d'évaluation à l'emploi est d'une durée fixe de 4 semaines qui ne peut être ni réduite, ni prolongée. Il doit en principe être suivi à plein temps. De manière exceptionnelle, les
 personnes ayant une disponibilité comprise entre 50% et 100% peuvent le suivre à temps partiel. Les personnes ayant une disponibilité inférieure à 50% ne suivent pas le stage.
@@ -502,14 +502,24 @@ la forme d'un bilan de stage qu'il transmet au service.
 disponibles, participer à un nouveau stage.
 
 Section 3(7) Lien avec les mesures cantonales en matière de chômage
-Art. 23F(7) Allocation de retour en emploi
+Art. 23F(18) Formation de base de courte durée
+1 Afin de favoriser l’insertion professionnelle et le retour à l’emploi du bénéficiaire qui ne dispose d’aucune formation, les frais d’une formation de base d'une durée maximum de 12
+mois peuvent être pris en charge à titre unique et à concurrence de 10 000 F par personne.
+2 Peut bénéficier d'une telle mesure, qui ne constitue pas un droit, la personne dépourvue de toute formation, qui jouit d’une capacité de travail de 50% au moins et qui a signé un
+contrat d'aide sociale individuel.
+3 La mesure est également ouverte aux personnes n'ayant pas fait de stage d'évaluation ou qui ne sont pas suivies par le service de réinsertion professionnelle.
+4 Le projet de formation, élaboré dans le cadre du contrat d’aide sociale individuel, tient compte des aptitudes du bénéficiaire et des débouchés offerts par le marché de l’emploi. Il est
+examiné par une commission d’attribution désignée par l’Hospice général qui se prononce sur sa pertinence et son adéquation socio-économique, ainsi que sur l’octroi et le montant de
+l’allocation.
+5 La décision est notifiée par l’Hospice général qui est lié par l'avis de la commission d'attribution ainsi que par les montants déterminés par celle-ci.
+Art. 23G(18) Allocation de retour en emploi
 1 Les bénéficiaires de prestations d'aide financière peuvent bénéficier d'une allocation de retour en emploi sans être inscrits auprès de l'office cantonal de l'emploi, ni astreints aux
 conditions énumérées à l'article 32, alinéa 3, lettres a à d, de la loi en matière de chômage, du 11 novembre 1983.
 2 Si le service estime la mesure appropriée dans le cadre du plan de réinsertion, il dépose une demande d'allocation de retour en emploi auprès de l'office cantonal de l'emploi. Cette
 demande est accompagnée du contrat de travail de droit privé conclu avec l'entreprise, conforme aux usages professionnels et locaux de la branche.
 3 Déposée auprès de l'office cantonal de l'emploi qui est compétent pour la suite de la procédure, la demande est régie par les articles 23 (préavis de la commission tripartite du marché
 de l'emploi), 27 (montant et versement de l'allocation) et 30 (réserves) du règlement d'exécution de la loi en matière de chômage, du 23 janvier 2008.(12)
-Art. 23G(7) Emploi de solidarité
+Art. 23H(18) Emploi de solidarité
 1 Les bénéficiaires de prestations d'aide financière peuvent bénéficier d'un emploi de solidarité sans être inscrits auprès de l'office cantonal de l'emploi. Les modalités décrites à l'article
 45G de la loi en matière de chômage, du 11 novembre 1983, s'appliquent.
 2 Le service examine, selon des critères adaptés aux bénéficiaires de l'aide sociale, l'éligibilité de la personne pour un emploi de solidarité. Il dépose ensuite la candidature du
@@ -519,7 +529,7 @@ bénéficiaire auprès du service des emplois de solidarité de l'office cantona
 chômage, du 23 janvier 2008.
 
 Section 4(7) Soutien à l'activité indépendante
-Art. 23H(7) Allocation d'indépendant
+Art. 23I(18) Allocation d'indépendant
 1 Les bénéficiaires de prestations d'aide financière peuvent également obtenir une allocation unique et remboursable, d'un montant maximal de 15 000 F, pour la création d'une activité
 indépendante.
 2 Le requérant présente par écrit son projet d'activité indépendante au service. Afin de compléter son projet, le service, dans la règle, lui prescrit dans les meilleurs délais la première
@@ -557,6 +567,7 @@ Art. 25 Prestations en fonction de la situation personnelle
 Centre de santé migrants des Hôpitaux universitaires de Genève, les mineurs non accompagnés ou les personnes âgées sont logées dans des foyers pour requérants d'asile adaptés à
 leur situation.
 2 En dérogation à l'article 24, lettre b, elles peuvent toucher des prestations financières de 10 F par jour destinées à couvrir les frais de nourriture. Les prestations financières sont
+
 adaptées en fonction de la composition du groupe familial, jusqu'à concurrence de :
 a) 17,50 F pour 2 personnes;
 b) 23,00 F pour 3 personnes;
@@ -568,7 +579,6 @@ Les personnes au bénéfice de l'aide d'urgence depuis plus de 12 mois peuvent r
 couvrir les frais de nourriture, sous réserve de l'article 27, alinéa 1. Les prestations financières sont adaptées en fonction de la composition du groupe familial, en application de l'article
 25, alinéa 2.
 Art. 27 Prestations en fonction du comportement
-
 1 Les personnes qui adoptent un comportement délictueux ou qui ne respectent pas le règlement du foyer ne peuvent pas accéder aux prestations prévues par l'article 26.
 2 Elles touchent les prestations en nature prévues par l'article 24, tant que leur comportement n'est pas conforme aux règles.
 3 La situation est revue tous les six mois.
@@ -638,6 +648,7 @@ L'évaluation mise en place par l'Office fédéral des migrations (monitoring) e
 migrations(17). Elle porte notamment sur les données statistiques des personnes ayant demandé des prestations d'aide d'urgence au sens des articles 43 et suivants de la loi.
 
 Chapitre VII(7) Réduction des prestations d’aide financière
+
 Art. 35 Taux de réduction applicables
 1 Les prestations d’aide financière peuvent être réduites dans les cas visés à l’article 35 de la loi pendant une durée maximale de 12 mois.
 2 En cas de manquement aux devoirs imposés par la loi, le forfait pour l’entretien de la personne fautive est réduit de 15% et toutes ses prestations circonstancielles sont supprimées, à
@@ -647,7 +658,6 @@ circonstancielles sont supprimées, à l'exception de la participation aux frais
 4 Le degré de réduction est fixé en tenant compte des circonstances du cas d’espèce.
 
 Chapitre VIII(7) Contribution de la famille
-
 Art. 36 Principe
 1 En application de l'article 10 de la loi, l'Hospice général demande une contribution aux parents qui sont tenus de fournir des aliments en vertu de l'article 328 du code civil suisse.
 2 Le service des prestations complémentaires exerce cette même compétence pour les prestations d'aide financière qu'il verse en application de l'article 3, alinéa 2, de la loi. (3)
@@ -752,6 +762,9 @@ a. : 21
 l'office de l'enfance et de la jeunesse » : 5/6
 16. n.t. : 29F
 17. n.t. : rectification selon 7C/1, B 2 05 (17/1a, 23C/3, 30 (note), 30/2, 34)
+18. n. : (d. : 23F-23H >> 23G-23I) 23F;
+n.t. : 7A/2, 7A/3
+19. n.t. : 23B/3, 23D/2
 
 10.12.2007 01.01.2008
 11.11.2008 11.11.2008
@@ -771,3 +784,5 @@ l'office de l'enfance et de la jeunesse » : 5/6
 24.04.2013 01.05.2013
 12.03.2014 01.04.2014
 15.05.2014 15.05.2014
+11.06.2014 01.09.2014
+23.07.2014 01.09.2014
