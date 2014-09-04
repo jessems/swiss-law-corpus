@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/123358/it"
+version: "2014-09-05"
+source: "https://www.lexfind.ch/tolv/123360/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -31,7 +31,8 @@ Responsabilità e controllo
 1Per l’applicazione e l’esecuzione delle deleghe valgono le disposizioni sui doveri di servizio previste dalla legge sull’ordinamento degli
 Art. 2
 impiegati dello Stato e dei docenti del 15 marzo 1995.
-2Il Consiglio di Stato e ogni Direttore di Dipartimento definiscono i criteri da seguire per l’emanazione delle decisioni delegate e ne assicurano il rispetto.
+2Il Consiglio di Stato e ogni Direttore di Dipartimento definiscono i criteri da seguire per l’emanazione delle decisioni delegate e ne assicurano il
+rispetto.
 3L’Ispettorato delle finanze e la Sezione cassa e contabilità vigilano, nell’ambito delle rispettive funzioni, all’osservanza delle competenze delegate.3
 Firma delle decisioni
 4
@@ -43,7 +44,6 @@ b) con firma individuale del funzionario dirigente responsabile dell'unità cui 
 funzionario ha istruito la pratica o in altri casi stabiliti dal Dipartimento per giustificati motivi;
 c) senza firma per le decisioni individuali emanate in grande numero tramite procedure automatizzate (notifica di tassazione, imposta di circolazione,
 ecc.).
-Rimedi:
 1
 
 Ora R sulla gestione finanziaria dello Stato del 21 dicembre 2004 - BU 2005, 1.
@@ -54,6 +54,7 @@ Cpv. modificato dal R 21.12.2004; in vigore dal 4.1.2005 - BU 2005, 8; precedent
 Art. modificato dal R 5.7.1995; in vigore dal 18.7.1995 - BU 1995, 361.
 2
 
+Rimedi:
 Diritto di reclamo
 1Le decisioni dei Dipartimenti, della Cancelleria e delle istanze subordinate sono suscettibili di reclamo nei casi stabiliti dal Consiglio di Stato
 Art. 4
@@ -61,7 +62,7 @@ e indicati nell'allegato.
 2Resta riservata la procedura prevista da leggi o regolamenti speciali.
 Procedura:
 a) termini e legittimazione
-1Il reclamo deve essere presentato all’autorità che ha emanato la decisione entro 30 giorni dalla notifica.5
+1Il reclamo deve essere presentato all’autorità che ha emanato la decisione entro 30 giorni dalla notifica. 5
 Art. 5
 2Ha qualità per interporre reclamo ogni persona o ente che è toccato dalla decisione e che ha un interesse legittimo all'annullamento o alla
 modificazione della stessa.
@@ -106,20 +107,25 @@ ufficiale delle leggi del Cantone Ticino. Ciò permette una doppia possibilità 
 Abbreviazioni:
 Legge (L)
 Decreto legislativo (DL)
+Decreto esecutivo (DE)
+Bollettino ufficiale (BU)
 
 Dipartimento del Territorio (DT)
 Dipartimento delle finanze e
 dell’economia (DFE)
-Decreto esecutivo (DE)
 Servizi Generali (SG)
-Bollettino ufficiale (BU)
 Divisione della scuola (DS)
+
 Regolamento (R)
-Sezione della logistica (SL)
 Gran Consiglio (GC)
+
+Sezione della logistica (SL)
 Sezione delle risorse umane (SRU)
+
 Consiglio di Stato (CdS)
+
 Divisione delle risorse (DR)
+
 Dipartimento delle istituzioni Sezione delle finanze (SF)
 (DI)
 Dipartimento
@@ -132,14 +138,16 @@ della socialità (DSS)
 Sezione del militare e della protezione
 della popolazione (SMPP)
 Sezione dello sviluppo territoriale (SST)
-Divisione dello sviluppo territoriale
-e della mobilità (DSTM)
+Divisione dello sviluppo territoriale e
+della mobilità (DSTM)
 Divisione dell’ambiente (DA)
 Sezione amministrativa immobiliare
 (SAI)
 Divisione della formazione professionale
 (DFP)
 Istutito delle assicurazioni sociali (IAS)
+Organizzazione sociopsichiatrica
+cantonale (OSC)
 
 Altri uffici: Ufficio per lo sviluppo economico (USE) / Ufficio dell’amministrazione e del controlling (UAC) / Ufficio per l’approvvigionamento idrico e la
 sistemazione fondiaria (UAS)
@@ -169,8 +177,8 @@ CdS
 
 fino a fr. 5’000.– resp. CC
 fino a fr. 10’000.–
-divisione o segreteria generale fino a
-fr. 30’000.–
+divisione o segreteria generale fino
+a fr. 30’000.–
 dipartimento oltre CdS
 
 NO
@@ -185,8 +193,8 @@ Dipartimenti/Cancelleria
 NO
 
 attribuzione di mandati esterni per problemi specifici
-legati all’attività del servizio, senza impatto sull’attività dei
-servizi centrali (traduzioni e perizie)
+legati all’attività del servizio, senza impatto sull’attività
+dei servizi centrali (traduzioni e perizie)
 
 CdS
 
@@ -250,6 +258,12 @@ Reclam
 o
 NO
 
+L
+
+3.3.1.1
+
+21 cpv. 2
+
 rappresentanza dello Stato quale azionista
 
 CdS
@@ -288,28 +302,6 @@ attribuzioni o segreteria generale
 
 NO
 
-L
-
-3.3.1.1
-
-15
-
-decisione sull’autorizzazione a rappresentare lo Stato in
-procedimenti amministrativi
-
-CdS
-
-Divisioni/Segreteria generale/
-Cancelleria
-
-NO
-
-L
-
-3.3.1.1
-
-21 cpv. 2
-
 decisione sull’autorizzazione a rappresentare lo Stato in
 procedimenti amministrativi
 
@@ -317,6 +309,19 @@ CdS
 
 Divisioni/Segreteria
 generale/Cancelleria
+
+NO
+
+aggiudicazione di lavori e forniture nell’ambito della
+sistemazione e della manutenzione delle strade
+cantonali e nazionali
+
+CdS
+
+Aree fino a fr. 30’000.–
+per singola opera;
+DC fino a fr. 100’000.–
+per singola opera
 
 NO
 
@@ -362,10 +367,6 @@ Segreteria GC
 
 NO
 
-Segreteria GC
-
-NO
-
 CANCELLERIA DELLO STATO
 Atto
 
@@ -401,7 +402,14 @@ L
 
 82
 
-ordine di pubblicazione sul FU di leggi e decreti legislativi CdS
+ordine di pubblicazione sul FU di leggi e decreti
+legislativi
+
+CdS
+
+Segreteria GC
+
+NO
 
 VOLUME 3
 Atto
@@ -410,43 +418,30 @@ No.
 
 Art.
 
-L
-
-3.3.1.1
-
-7
-
-L
-
-3.3.1.1
-
-L
-
 Oggetto
 
 Competenza
 originaria
-sospensione della procedura e fissazione del termine per CdS
-promuovere l’azione
+CdS
 
 Delega a
 
 Reclamo
 
-Servizio ricorsi del CdS
+L
 
-NO
+3.3.1.1
 
 12
 
 invito a rifare istanze o ricorsi che non adempiono i
 requisiti di legge
 
-CdS
-
 Servizio ricorsi del CdS
 
 NO
+
+L
 
 3.3.1.1
 
@@ -465,42 +460,10 @@ L
 
 3.3.1.1
 
-28 cpv. 3
-
-richiesta del deposito importi a titolo di garanzia per le
-tasse di giustizia e assegnazione del termine
-per il versamento
-
-CdS
-
-Servizio ricorsi del CdS
-
-NO
-
-L
-
-3.3.1.1
-
 9
 
-sospensione della procedura e fissazione del termine per CdS
-promuovere l’azione
-
-Servizio ricorsi del CdS
-
-NO
-
-L
-
-3.3.1.1
-
-28
-31
-43
-
-stralcio dai ruoli di ricorsi su istanza del ricorrente o
-perché divenuti privi di oggetto, compresa la decisione
-su tassa di giustizia e ripetibili
+sospensione della procedura e fissazione del termine
+per promuovere l’azione
 
 CdS
 
@@ -532,26 +495,11 @@ stralcio dai ruoli di ricorsi su istanza del ricorrente o
 perché divenuti privi di oggetto, compresa la decisione
 su tassa di giustizia e spese ripetibili
 
-CdS
-
 Servizio ricorsi del CdS
 
 NO
 
-L
-
-3.3.1.1
-
-49
-11
-
-istanze di proroga di termini nelle procedure ricorsuali
-
 CdS
-
-Servizio ricorsi del CdS
-
-NO
 
 DIPARTIMENTO DELLE FINANZE E DELL’ECONOMIA (DFE)
 VOLUME 2
@@ -565,20 +513,18 @@ Oggetto
 
 Competenza
 originaria
+CdS
 
 Delega a
 
 Reclamo
 
-DL
+L
 
-BU 1990
-405
+2.5.1.1
 
 stipulazione, aggiornamento e modifica di contratti di
 locazione
-
-CdS
 
 fino a fr. 30 000.– SL
 fino a fr. 50 000.– DR
@@ -626,15 +572,17 @@ L
 fissazione dei tassi d’interesse per depositi presso lo
 Stato
 
+L
+
+2.5.1.1
+
+L
+
 CdS
 
 DR
 
 SI
-
-L
-
-2.5.1.1
 
 accettazione o rinuncia all’eredità per successioni senza CdS
 eredi
@@ -643,11 +591,9 @@ fino a fr. 30 000.– SF, oltre DR
 
 SI
 
-L
-
 2.5.1.1
 
-acquisto attrezzature informatiche di telecomunicazione
+acquisto attrezzature informatiche di telecomunicazione CdS
 e di riproduzione, programmi e licenze, materiale di
 consumo e di riparazione, fornitura di prestazioni di
 manutenzione e attribuzione di mandati di consulenza
@@ -703,8 +649,6 @@ DR
 
 NO
 
-CdS
-
 L
 
 2.5.1.1
@@ -741,7 +685,34 @@ L
 aggiudicazione di lavori e forniture nell’ambito della
 costruzione
 
+fino a fr. 5000.–
+NO
+SL/Direttori di cantiere
+fino a fr. 10 000.–
+SL/Area di costruzione/ capi progetto
+
 CdS
+
+CdS
+
+fino a fr. 30 000.– SL
+fino a fr. 50 000.– DR
+fino a fr. 5000.– SL/Servizio
+fino a fr. 10 000.– SL/Area di
+gestione
+fino a fr. 30 000.– SL
+fino a fr. 50 000.– DR
+fino a fr. 10 000.–
+SL/Area di program./
+capi progetto
+fino a fr. 30 000.– SL
+fino a fr. 50 000.– DR
+fino a fr. 5000.– SL/Tecnici
+di settore
+fino a fr. 10 000.– SL/Area tecnica
+fino a fr. 50 000.– SL
+fino a fr. 200 000.– DR
+SL
 
 L
 
@@ -749,8 +720,6 @@ L
 
 aggiudicazione di lavori e forniture per servizi ausiliari
 (pulizia, traslochi, …)
-
-CdS
 
 L
 
@@ -778,32 +747,6 @@ costruzione gestiti dalla Sezione della logistica
 
 CdS
 
-fino a fr. 5000.–
-NO
-SL/Direttori di cantiere
-fino a fr. 10 000.–
-SL/Area di costruzione/ capi progetto
-fino a fr. 30 000.– SL
-fino a fr. 50 000.– DR
-fino a fr. 5000.– SL/Servizio
-fino a fr. 10 000.– SL/Area di gestione
-fino a fr. 30 000.– SL
-fino a fr. 50 000.– DR
-fino a fr. 10 000.–
-NO
-SL/Area di program./
-capi progetto
-fino a fr. 30 000.– SL
-fino a fr. 50 000.– DR
-fino a fr. 5000.– SL/Tecnici
-NO
-di settore
-fino a fr. 10 000.– SL/Area tecnica
-fino a fr. 50 000.– SL
-fino a fr. 200 000.– DR
-SL
-NO
-
 L
 
 2.5.1.1
@@ -828,14 +771,13 @@ L
 35
 
 assunzione di impegni finanziari irettamente connessi
+CdS
 con l’attività dell'Azienda Agraria Cantonale di Mezzana
 
 Azienda agraria cantonale di
 Mezzana (AACM)
 
 NO
-
-CdS
 
 L
 
@@ -869,7 +811,9 @@ L
 
 2.5.4.1
 
-SRU e Direzione IAS
+SRU,
+Direzione IAS e
+Direzione OSC
 
 NO
 
@@ -900,6 +844,12 @@ responsabile
 CdS
 
 SRU e Direzione IAS
+
+NO
+
+NO
+
+NO
 
 NO
 
@@ -1026,16 +976,14 @@ L
 
 2.5.4.1
 
+60a cpv. 1
+
 conduzione procedura di distetta
 
 CdS
 
-SRU, Sezione amministrativa DECS
+SRU, Sezione amministrativa DECS NO
 e Direzione IAS
-
-NO
-
-60a cpv. 1
 
 L
 
@@ -1043,13 +991,13 @@ L
 
 66 cpv. 1
 
-atti procedurali davanti al TRAM escluse le transazioni, le CdS
-acquiescenze e le desistenze
+atti procedurali davanti al TRAM escluse le transazioni,
+le acquiescenze e le desistenze
 
-SRU, Sezione amministrativa DECS
+CdS
+
+SRU, Sezione amministrativa DECS NO
 e Direzione IAS
-
-NO
 
 L
 
@@ -1074,21 +1022,28 @@ L
 2
 
 la responsabilità per l’assegnazione, la gestione, la
-DFE
-definizione delle condizioni d’uso e per la determinazione
-delle tasse di posteggio in seno all’amministrazione
-cantonale
-
-Sezione della logistica
-Area di gestione
-
-NO
+definizione delle condizioni d’uso e per la
+determinazione delle tasse di posteggio in seno
+all’amministrazione cantonale
 
 L
 
 2.5.4.1.4
 
 4
+
+L
+
+2.5.4.4
+
+L
+
+DFE
+
+Sezione della logistica
+Area di gestione
+
+NO
 
 la responsabilità per l’assunzione, la gestione e la firma Sezione delle
 di tutti i rapporti contrattuali di lavoro con il personale di risorse umane
@@ -1099,32 +1054,22 @@ Area di gestione
 
 NO
 
-L
-
-2.5.4.4
-
 15
 
 concessione di gratificazioni per anzianità di servizio ai
 dipendenti dello Stato
-
-CdS
 
 SRU / Ufficio degli stipendi e delle
 assicurazioni e Direzione IAS
 
 SI
 
-L
-
 2.5.4.4
 
 22 cpv. 2
 
-fissazione della scadenza per il pagamento della 13.ma
+fissazione della scadenza per il pagamento della 13.ma CdS
 mensilità
-
-CdS
 
 DR
 
@@ -1166,10 +1111,8 @@ L
 
 17
 
-fissazione della scadenza per il pagamento della 13.ma
+fissazione della scadenza per il pagamento della 13.ma CdS
 mensilità ai pensionati
-
-CdS
 
 DR
 
@@ -1186,6 +1129,20 @@ Reclamo
 Ufficio dell’ispettorato del lavoro
 
 NO
+
+Delega a
+
+Reclamo
+
+USE
+
+NO
+
+USE
+
+NO
+
+CdS
 
 VOLUME 6
 Atto
@@ -1207,7 +1164,6 @@ infortuni e delle malattie professionali previste dal titolo
 sesto della LAINF
 
 VOLUME 7
-
 Atto
 
 No.
@@ -1216,9 +1172,11 @@ Art.
 
 Oggetto
 
-Delega a
+DL
 
-Reclamo
+7.1.1.1.4
+
+2
 
 concessione di sussidi
 
@@ -1230,25 +1188,11 @@ DL
 
 7.1.1.1.4
 
-2
-
-USE
-
-NO
-
-DL
-
-7.1.1.1.4
-
 4 cpv. 2
 
 destinatario delle richieste di sussidio
 
 CdS
-
-USE
-
-NO
 
 DL
 
@@ -1276,20 +1220,6 @@ versamento dei sussidi e degli acconti
 CdS
 
 UAC
-
-NO
-
-DL
-
-7.1.1.1.4
-
-5
-
-concessione di sussidi
-
-CdS
-
-USE
 
 NO
 
@@ -1437,14 +1367,13 @@ DFE
 
 NO
 
-Oggetto
-
-Competenza
-originaria
-
 Delega a
 
 Reclamo
+
+IACM
+
+SI
 
 VOLUME 8
 Atto
@@ -1452,6 +1381,8 @@ Atto
 No.
 
 Art.
+
+Oggetto
 
 L
 
@@ -1461,11 +1392,9 @@ L
 
 indennità insegnanti IACM
 
+Competenza
+originaria
 CdS
-
-IACM
-
-SI
 
 L
 
@@ -1673,8 +1602,19 @@ da fr. 5000.– a fr. 10'000.– DR
 
 NO
 
-VOLUME 10
+Competenza
+originaria
+CdS
 
+Delega a
+
+Reclamo
+
+DFE
+
+NO
+
+VOLUME 10
 Atto
 
 No.
@@ -1683,25 +1623,13 @@ Art.
 
 Oggetto
 
-Delega a
-
-Reclamo
-
-prolungamento degli orari di apertura dei negozi
-
-Competenza
-originaria
-CdS
-
 L
 
 10.1.1.1
 
 22
 
-DFE
-
-NO
+prolungamento degli orari di apertura dei negozi
 
 L
 
@@ -1912,14 +1840,6 @@ DL
 
 9 cpv. 2
 
-DL
-
-11.3.3.3.4
-
-DL
-
-11.3.3.3.4
-
 stipulazione della convenzione sul marchio con l’Ente
 
 CdS
@@ -1927,6 +1847,10 @@ CdS
 DFE
 
 NO
+
+DL
+
+11.3.3.3.4
 
 10 cpv. 1 lett. ammonimento contro l’Ente
 a)
@@ -1936,6 +1860,10 @@ CdS
 USE
 
 NO
+
+DL
+
+11.3.3.3.4
 
 10 cpv. 1 lett. Multa contro l’Ente
 b)
@@ -2082,6 +2010,47 @@ DFP
 
 NO
 
+DL
+
+5.3.3.2.1
+
+approvazione pagamenti relativi all’accordo
+intercantonale sulla partecipazione al finanziamento
+delle università
+
+CdS / DECS
+
+Area studi universitari
+
+NO
+
+DL
+
+5.3.3.3.2
+
+approvazione pagamenti relativi all’accordo
+intercantonale sulle scuole universitarie professionali
+
+CdS / DECS
+
+Area studi universitari
+
+NO
+
+DL
+
+BU 2001,
+133
+
+approvazione pagamenti relativi al concordato
+intercantonale sul coordinamento universitario
+
+CdS / DECS
+
+Area studi universitari
+
+NO
+
 L
 
 5.5.1.2
@@ -2155,8 +2124,6 @@ cantonale
 
 NO
 
-Atto No.
-
 Art.
 
 Oggetto
@@ -2164,6 +2131,12 @@ Oggetto
 Delega a
 
 Reclamo
+
+VOLUME 6
+Atto No.
+
+Competenza
+originaria
 
 L
 
@@ -2174,9 +2147,13 @@ L
 competenze finanziarie per il sussidiamento, la
 partecipazione alla gestione e la gestione autonoma
 
-Competenza
-originaria
 CdS
+
+DSS fino a fr. 100'000.–
+NO
+Divisione fino a fr. 30'000.–
+Ufficio del medico cantonale fino a fr.
+10'000.–
 
 L
 
@@ -2211,24 +2188,9 @@ L
 6.1.1.1
 
 13 cpv. 1
-Legge
-
 perseguimento penale dell’alienazione di patrimonio
+Legge
 germinale umano o prodotti di embrioni o feti
-
-CdS
-
-Ufficio di sanità coadiuvato dal Medico NO
-cantonale, salvo i casi di particolare
-
-VOLUME 6
-
-DSS fino a fr. 100'000.–
-NO
-Divisione fino a fr. 30'000.–
-Ufficio del medico cantonale fino a fr.
-10'000.–
-
 sanitaria in
 combinazio
 ne con art
@@ -2239,6 +2201,10 @@ sulla
 procreazion
 e
 
+CdS
+
+Ufficio di sanità coadiuvato dal Medico NO
+cantonale, salvo i casi di particolare
 gravità, di competenza del Ministero
 pubblico
 
@@ -2248,6 +2214,7 @@ L
 
 13 cpv. 1
 perseguimento penale dell’attività in ambito di medicina
+CdS
 Legge
 sulla procreazione senza consenso o senza autorizzazione
 sanitaria in
@@ -2259,8 +2226,6 @@ sulla
 procreazion
 e
 
-CdS
-
 Ufficio di sanità coadiuvato dal Medico NO
 cantonale, salvo i casi di particolare
 gravità, di competenza del Ministero
@@ -2271,8 +2236,9 @@ L
 6.1.1.1
 
 13 cpv. 1
-contravvenzioni alla Legge sulla medicina sulla procreazione CdS
+contravvenzioni alla Legge sulla medicina sulla
 Legge
+procreazione
 sanitaria in
 combinazio
 ne con art.
@@ -2280,13 +2246,15 @@ ne con art.
 medicina
 sulla
 procreazion
-e
 
 Ufficio di sanità coadiuvato dal Medico NO
 cantonale, salvo i casi di particolare
 gravità, di competenza del Ministero
 pubblico
 
+CdS
+
+e
 L
 
 6.1.1.1
@@ -2312,23 +2280,23 @@ L
 
 23 cpv. 1,
 55 cpv. 1
+Legge
+sanitaria in
+combinazio
+ne con 35
+cpv. 3
+LPMed
 
+nulla osta al libero esercizio di una professione medica
 DSS
+universitaria da parte di cittadini esteri che, in virtù di un
+trattato internazionale, possono esercitare liberamente per
+un periodo non superiore ai 90 giorni
 
 Ufficio di sanità
 
 NO
 
-nulla osta al libero esercizio di una professione medica
-universitaria da parte di cittadini esteri che, in virtù di un
-
-Legge
-trattato internazionale, possono esercitare liberamente per
-sanitaria in un periodo non superiore ai 90 giorni
-combinazio
-ne con 35
-cpv. 3
-LPMed
 L
 
 6.1.1.1
@@ -2352,32 +2320,28 @@ L
 
 6.1.1.1
 
-vigilanza sulle persone che esercitano liberamente una
-professione medica universitaria
+L
+
+6.1.1.1
+
+23 cpv. 1 in vigilanza sulle persone che esercitano liberamente una
+combinazio professione medica universitaria
+ne con 41
+LPMed
+23 cpv. 1
+riceve le segnalazioni di fatti che potrebbero costituire una
+Legge
+violazione degli obblighi professionali
+sanitaria in
+combinazio
+ne con 42
+LPMed
 
 DSS
 
 Medico cantonale
 
 NO
-
-L
-
-6.1.1.1
-
-23 cpv. 1 in
-combinazio
-ne con 41
-LPMed
-23 cpv. 1
-Legge
-sanitaria in
-combinazio
-ne con 42
-LPMed
-
-riceve le segnalazioni di fatti che potrebbero costituire una
-violazione degli obblighi professionali
 
 DSS
 
@@ -2389,19 +2353,19 @@ L
 
 6.1.1.1
 
-23 cpv. 1, misure disciplinari per violazione degli obblighi professionali DSS
-Legge
-da parte di un operatore esercitante una professione medica
-sanitaria in universitaria
-combinazio
-ne con 43
-LPMed
-
 DSS, sentito il preavviso della
 Commissione di vigilanza sanitaria
 
 NO
 
+23 cpv. 1, misure disciplinari per violazione degli obblighi professionali DSS
+Legge
+da parte di un operatore esercitante una professione
+sanitaria in medica universitaria
+combinazio
+
+ne con 43
+LPMed
 L
 
 6.1.1.1
@@ -2416,11 +2380,12 @@ LPMed
 
 DSS
 
-Ufficio di sanità coadiuvato dal Medico, NO
-dal Farmacista e dal Veterinario
-cantonali, salvo i casi di particolare
-gravità, di competenza del Ministero
-pubblico
+Ufficio di sanità coadiuvato dal
+NO
+Medico, dal Farmacista e dal
+Veterinario cantonali, salvo i casi di
+particolare gravità, di competenza del
+Ministero pubblico
 
 L
 
@@ -2431,17 +2396,15 @@ perseguimento penale per esami genetici eseguiti senza
 Legge
 consenso
 sanitaria in
+combinazio
+ne con 36
+LEGU
 
 DSS
 
 Ufficio di sanità coadiuvato dal Medico NO
 e dal Farmacista cantonali, salvo i casi
 di particolare gravità, di competenza
-
-combinazio
-ne con 36
-LEGU
-
 del Ministero pubblico
 
 L
@@ -2489,7 +2452,7 @@ L
 6.1.1.1
 
 23 cpv. 1
-autorità competente a dare il proprio consenso a prelievi di
+autorità competente a dare il proprio consenso a prelievi di DSS
 Legge
 tessuti o cellule rigenerabili da persone incapaci di
 sanitaria in discernimento o minorenni
@@ -2499,8 +2462,6 @@ cpv. 3
 Legge sui
 trapianti
 
-DSS
-
 Autorità di vigilanza sulle tutele
 
 L
@@ -2508,7 +2469,15 @@ L
 6.1.1.1
 
 23 cpv. 1
+
+Ufficio di sanità coadiuvato dal Medico NO
+
 perseguimento penale
+
+DSS
+
+NO
+
 Legge
 sanitaria in
 combinazio
@@ -2516,9 +2485,6 @@ ne con 70
 Legge sui
 trapianti
 
-DSS
-
-Ufficio di sanità coadiuvato dal Medico NO
 cantonale, salvo i casi di particolare
 gravità, di competenza del Ministero
 pubblico
@@ -2528,7 +2494,7 @@ L
 6.1.1.1
 
 23 cpv. 1
-ordine di provvedere alla misurazione della concentrazione
+ordine di provvedere alla misurazione della concentrazione DSS
 Legge
 di radon
 sanitaria in
@@ -2536,11 +2502,7 @@ combinazio
 ne con 111
 ORap
 
-DSS
-
 Ufficio di sanità
-
-NO
 
 NO
 
@@ -2588,7 +2550,7 @@ L
 6.1.1.1
 
 23 cpv. 1
-ordine di provvedere alla misurazione della concentrazione
+ordine di provvedere alla misurazione della concentrazione DSS
 Legge
 di radon
 sanitaria in
@@ -2596,8 +2558,6 @@ combinazio
 ne con 115
 cpv. 3
 ORap
-
-DSS
 
 Ufficio di sanità
 
@@ -2612,15 +2572,15 @@ determinazione delle misure di risanamento da adottare per DSS
 Legge
 i locali in cui il valore limite è superato
 sanitaria in
-combinazio
-ne con 116
-cpv. 1
-ORap
 
 Ufficio di sanità
 
 NO
 
+combinazio
+ne con 116
+cpv. 1
+ORap
 L
 
 6.1.1.1
@@ -2647,13 +2607,13 @@ L
 
 27
 
+designazione dei medici delegati
+
 CdS
 
 DSS
 
 NO
-
-designazione dei medici delegati
 
 L
 
@@ -2721,9 +2681,7 @@ L
 
 55 cpv. 1
 
-concessione autorizzazioni esercizio professioni sanitarie
-
-DSS
+concessione autorizzazioni esercizio professioni sanitarie DSS
 
 Ufficio di sanità
 
@@ -2792,7 +2750,7 @@ L
 
 63 cpv. 2
 
-concessione autorizzazioni d’esercizio terapisti complementari DSS
+DSS
 
 Ufficio di sanità
 
@@ -2804,6 +2762,8 @@ L
 
 63a cpv. 2
 
+concessione autorizzazioni d’esercizio terapisti
+complementari
 ricezione documentazione e tipo di attività e attrezzature
 terapisti complementari
 
@@ -2831,10 +2791,8 @@ L
 
 70 cpv. 2
 
-autorizzazioni a menzionare diplomi di istituti privati, titoli di
+autorizzazioni a menzionare diplomi di istituti privati, titoli di DSS
 specialista e titoli accademici esteri
-
-DSS
 
 Ufficio di sanità
 
@@ -2860,8 +2818,10 @@ L
 
 73 cpv. 3
 
-autorizzazione dispensazione agenti terapeutici da parte di DSS
-medici e ambulatori degli istituti ospedalieri
+autorizzazione dispensazione agenti terapeutici da parte
+di medici e ambulatori degli istituti ospedalieri
+
+DSS
 
 Ufficio di sanità
 
@@ -2915,10 +2875,8 @@ L
 
 83
 
-revoca dell’autorizzazione per mancanza del gerente o di
+revoca dell’autorizzazione per mancanza del gerente o di CdS
 altri requisiti amministrativi
-
-CdS
 
 Ufficio di sanità
 
@@ -3011,11 +2969,14 @@ L
 6.1.1.1
 
 90 Legge
-autorizzazione a fabbricare medicamenti secondo la formula CdS
-sani-taria in magistralis, la formula officinalis o una propria formula
-combinazione con 9
+autorizzazione a fabbricare medicamenti secondo la
+sanitaria in formula magistralis, la formula officinalis o una propria
+combinaformula
+zione con 9
 LATer e 6
 OAM
+
+CdS
 
 Ufficio di sanità
 
@@ -3028,10 +2989,6 @@ L
 90 Legge
 autorizzazione delle persone di cui all’art. 25 cpv. 1 lett. c
 sanitaria in LATer a utilizzare determinati medicamenti soggetti a
-combinazio prescrizione medica
-ne con 24
-cpv. 3 LATer
-e 27a OM
 
 CdS
 
@@ -3039,6 +2996,11 @@ Ufficio di sanità
 
 NO
 
+combinazio prescrizione medica
+ne con 24
+cpv. 3
+LATer e 27a
+OM
 L
 
 6.1.1.1
@@ -3065,6 +3027,7 @@ L
 autorizzazione a immagazzinare sangue
 sani-taria in
 combinazione con
+34 LATer
 
 CdS
 
@@ -3072,18 +3035,18 @@ Ufficio di sanità
 
 NO
 
-34 LATer
 L
 
 6.1.1.1
 
 90 Legge
-sorveglianza sulla legalità della fabbricazione, dello smercio, CdS
-sanitaria in della dispensazione e della pubblicità di agenti terapeutici;
-combinazio diritto di ottenere prelievi gratuiti; notificazione all’Istituto
+sanitaria in
+combinazio
 ne con 58
 LATer, art.
 31 OM
+
+CdS
 
 Farmacista cantonale
 
@@ -3123,6 +3086,11 @@ Farmacista cantonale
 
 NO
 
+sorveglianza sulla legalità della fabbricazione, dello
+smercio, della dispensazione e della pubblicità di agenti
+terapeutici; diritto di ottenere prelievi gratuiti; notificazione
+all’Istituto
+
 L
 
 6.1.1.1
@@ -3135,14 +3103,16 @@ combinazione con
 lett. a e cpv.
 3 LATer
 
+L
+
+6.1.1.1
+
+L
+
 Farmacista cantonale;
 Ufficio di sanità
 
 NO
-
-L
-
-6.1.1.1
 
 90 Legge
 sequestro e conservazione d’ufficio di agenti terapeutici
@@ -3159,26 +3129,22 @@ sanitaria
 
 NO
 
-L
-
 6.1.1.1
 
 90 Legge
 ordine di distruzione di agenti terapeutici pericolosi per la
 CdS
 sani-taria in salute o non conformi alle disposizioni della presente legge
-
-Farmacista cantonale
-
-NO
-
-CdS
-
 combinazio
 ne con 66
 cpv. 2 lett. d
 e cpv. 3
 LATer
+
+Farmacista cantonale
+
+NO
+
 L
 
 6.1.1.1
@@ -3195,6 +3161,8 @@ LATer
 
 Farmacista cantonale;
 Ufficio di sanità
+
+NO
 
 L
 
@@ -3221,35 +3189,40 @@ L
 6.1.1.1
 
 90 Legge
-autorizzazione a dispensare la «pillola del giorno dopo»
-sanitaria in
-combinazio
-ne con 25c
-OM
 
 CdS
 
 Ufficio di sanità
 
+autorizzazione a dispensare la «pillola del giorno dopo»
+
+CdS
+
 NO
 
+sanitaria in
+combinazio
+ne con 25c
+OM
 L
 
 6.1.1.1
 
 95 cpv. 4
 
+L
+L
+
+6.1.1.1
+6.1.1.1
+
+L
+
 CdS
 
 Ufficio di sanità
 
 NO
-
-L
-L
-
-6.1.1.1
-6.1.1.1
 
 96 cpv. 1
 confisca e altre misure
@@ -3261,8 +3234,6 @@ Ufficio di sanità
 
 NO
 
-L
-
 6.1.1.1
 
 99 cpv. 3
@@ -3272,6 +3243,24 @@ designazione altri funzionari
 CdS
 
 DSS
+
+NO
+
+R
+
+6.1.1.4
+
+12c
+
+Accreditamento dei fornitori di prestazioni per il
+Programma di screening mammografico
+
+CdS
+
+Istituto cantonale di patologia per
+sostituzioni o modifiche di
+accreditamenti di singoli operatori
+sanitari
 
 NO
 
@@ -3298,24 +3287,26 @@ DL
 promuovere l’incasso e le procedure esecutive delle
 fatture impagate
 
+Ufficio esazione e condoni
+
+NO
+
 L
 
 6.4.2.1
 
 10 cpv. 2
 
-multe
+sussidi alle Associazioni che svolgono delle attività di
+aiuto ai genitori
 
-Istituto cantonale Ufficio esazione e condoni
-di anatomia
+Istituto
+cantonale di
+anatomia
 patologica
-sussidi alle Associazioni che svolgono delle attività di aiuto CdS
+CdS
+
 Sezione istituti e aiuto domiciliare
-ai genitori
-
-NO
-
-NO
 
 SI
 
@@ -3404,23 +3395,10 @@ Ufficio dell’abitazione
 
 NO
 
-Competenza
-originaria
-DSS
-
-Delega a
-
-Reclamo
-
-Ufficio del veterinario cantonale
-
-NO
-
-Delega a
-
-Reclamo
-
 VOLUME 8
+
+multe
+
 Atto
 
 No.
@@ -3436,6 +3414,22 @@ L
 11 cpv. 2
 
 multe
+
+Competenza
+originaria
+DSS
+
+Delega a
+
+Reclamo
+
+Ufficio del veterinario cantonale
+
+NO
+
+Delega a
+
+Reclamo
 
 DIPARTIMENTO DELLE ISTITUZIONI (DI)
 Atto
@@ -3819,8 +3813,10 @@ L
 
 1.5.4.1
 
-39 cpv. 1 e 2 autorizzazioni sulle deroghe all’uso dei rifugi e definizione DI
-delle modalità di prontezza
+39 cpv. 1 e 2 autorizzazioni sulle deroghe all’uso dei rifugi e
+definizione delle modalità di prontezza
+
+DI
 
 SMPP
 
@@ -3833,6 +3829,8 @@ L
 42
 
 adozione dei provvedimenti a spese del proprietario
+
+DI
 
 SMPP
 
@@ -3935,15 +3933,15 @@ R
 
 1.5.4.3
 
-2 cpv. 2 lett. definizione della procedura di chiamata in servizio e delle DI
+2 cpv. 2 lett. definizione della procedura di chiamata in servizio e
 f
-modalità delle sanzioni disciplinari
+delle modalità delle sanzioni disciplinari
+
+DI
 
 SMPP
 
 NO
-
-DI
 
 R
 
@@ -4167,48 +4165,46 @@ CdS
 
 Delega a
 
+Reclamo
+
 L
 
 2.1.1.2
 
 17 cpv. 1
 
-rinvio dell’Assemblea comunale e contestazioni sulla
-data
+rinvio sedute ordinarie Assemblea comunale e
+contestazioni sulla data
+
+Sezione enti locali
+
+NO
 
 L
 
 2.1.1.2
-
-17 cpv. 5
-
-L
-
-2.1.1.2
-
-L
-
-Reclamo
-
-rinvio dell’Assemblea
-
-DI
-
-Uff. amministrativo e del contenzioso NO
 
 49 cpv. 4, 5
 
-rinvio del Consiglio comunale e contestazioni sulla data
+rinvio sedute ordinarie Consiglio comunale e
+contestazioni sulla data
 
 CdS
 
-Uff. amministrativo e del contenzioso NO
+Sezione enti locali
+
+NO
+
+L
 
 2.1.1.2
 
 86 cpv. 2
 
-dimissioni e rinuncia alla carica da parte di un municipale CdS
+dimissioni e rinuncia alla carica da parte di un
+municipale
+
+CdS
 
 Sezione enti locali
 
@@ -4361,8 +4357,6 @@ Sezione enti locali
 
 NO
 
-Uff. amministrativo e del contenzioso NO
-
 L
 
 2.1.2.3
@@ -4412,8 +4406,11 @@ L
 
 15 cpv. 1
 
-determinazione dei contributi ricorrenti per gli oneri legati alla CdS
-localizzazione geografica; versamento acconti e conguaglio
+determinazione dei contributi ricorrenti per gli oneri legati
+alla localizzazione geografica; versamento acconti e
+conguaglio
+
+CdS
 
 DI
 
@@ -4499,8 +4496,10 @@ L
 
 47 cpv. 7
 
-autorizzazione al mantenimento per 5 anni degli statuti in CdS
-vigore
+autorizzazione al mantenimento per 5 anni degli statuti
+in vigore
+
+CdS
 
 Sezione enti locali
 
@@ -4527,11 +4526,11 @@ R
 
 ratifica risoluzioni apertura crediti di investimento
 
-CdS
-
 Sezione enti locali
 
 NO
+
+CdS
 
 R
 
@@ -4580,9 +4579,13 @@ L
 
 2.2.1.1
 
-71 cpv. 2 e 3 rinvio dell’Assemblea patriziale o del Consiglio patriziale DI
+71 cpv. 3
 
-Uff. amministrativo e del contenzioso NO
+rinvio sedute ordinarie Assemblea e Consiglio patriziale CdS
+
+Sezione enti locali
+
+NO
 
 L
 
@@ -4698,6 +4701,12 @@ Divisione della giustizia
 
 NO
 
+CdS
+
+Divisione della giustizia
+
+NO
+
 VOLUME 4
 Atto
 
@@ -4724,12 +4733,6 @@ L
 
 riconoscimento di misurazioni provvisorie idonee per
 l’introduzione dei registri fondiari prodefinitivi
-
-CdS
-
-Divisione della giustizia
-
-NO
 
 L
 
@@ -4852,8 +4855,7 @@ NO
 
 Competenza
 originaria
-applicazione delle norme federali in materia d’indicazione CdS
-dei prezzi
+CdS
 
 Delega a
 
@@ -4903,8 +4905,6 @@ L
 approvazione del regolamento organico speciale per i
 consorzi di sistemazione delle acque, ecc.
 
-Oggetto
-
 VOLUME 11
 Atto
 
@@ -4912,11 +4912,16 @@ No.
 
 Art.
 
+Oggetto
+
 L
 
 11.4.1.1
 
 2
+
+applicazione delle norme federali in materia
+d’indicazione dei prezzi
 
 DIPARTIMENTO DEL TERRITORIO (DT)
 VOLUME 2
@@ -5020,6 +5025,8 @@ progetti
 
 NO
 
+NO
+
 VOLUME 7
 Atto
 
@@ -5051,8 +5058,6 @@ DT
 
 Servizi generali
 
-NO
-
 L
 
 7.1.2.1
@@ -5064,9 +5069,7 @@ cantonale
 
 DT
 
-Ufficio delle domande di costruzione
-
-NO
+Ufficio delle domande di costruzione NO
 
 L
 
@@ -5148,9 +5151,7 @@ vigilanza sull’osservanza della legge nei Comuni
 
 DT
 
-Ufficio delle domande di costruzione
-
-NO
+Ufficio delle domande di costruzione NO
 
 L
 
@@ -5267,10 +5268,11 @@ L
 29
 
 concessione di sussidi per la costruzione di passaggi
-CdS
 pedonali, per l’esecuzione di impianti semaforici, per la
-realizzazione di piste ciclabili e per interventi da parte dei
-Comuni
+realizzazione di piste ciclabili e per interventi da parte
+dei Comuni
+
+CdS
 
 DC e/o DSTM fino a fr. 100'000.–
 
@@ -5494,12 +5496,21 @@ L
 
 29
 
-multe per infrazioni alla legge sulle funi metalliche sino a CdS
-fr. 500.– (1000.– per la recidiva)
-
 Sezione forestale
 
 NO
+
+VOLUME 8
+
+accordi per acquisizione fondi nell’ambito del
+raggruppamento terreni
+
+multe per infrazioni alla legge sulle funi metalliche sino a CdS
+fr. 500.– (1000.– per la recidiva)
+
+Atto
+
+No.
 
 Art.
 
@@ -5509,26 +5520,17 @@ Delega a
 
 Reclamo
 
-accordi per acquisizione fondi nell’ambito del
-raggruppamento terreni
-
-VOLUME 8
-Atto
-
-No.
+anticipo per spese di progettazione
 
 Competenza
 originaria
+CdS
 
 L
 
 8.4.1.1
 
 30, 31
-
-anticipo per spese di progettazione
-
-CdS
 
 DA/DC fino a fr. 50’000.–
 
@@ -5582,8 +5584,10 @@ L
 
 6 cpv. 2-3
 
-ammissione all’esame di abilitazione alla caccia e rilascio DT
-del certificato di abilitazione
+ammissione all’esame di abilitazione alla caccia e
+rilascio del certificato di abilitazione
+
+DT
 
 Ufficio caccia e pesca
 
@@ -5595,9 +5599,7 @@ L
 
 8 cpv. 2
 
-revoca della patente ottenuta in contrasto all’art. 8 L CC
-
-DT
+revoca della patente ottenuta in contrasto all’art. 8 L CC DT
 
 Ufficio caccia e pesca
 
@@ -5610,8 +5612,6 @@ L
 17 lett. a
 
 estensione provvisoria dei periodi di caccia
-
-CdS
 
 DA
 
@@ -5665,10 +5665,8 @@ L
 
 36 cpv. 2
 
-autorizzazione speciale per l’utilizzo di attrezzi e metodi
+autorizzazione speciale per l’utilizzo di attrezzi e metodi CdS
 vietati nonché per deroghe alle misure protettive
-
-CdS
 
 Ufficio caccia e pesca
 
@@ -5727,6 +5725,8 @@ NO
 
 richiesta di risarcimento dei danni al patrimonio
 faunistico in assenza di procedura contravvenzionale
+
+CdS
 
 NO
 
@@ -5816,10 +5816,8 @@ DE
 36
 2
 
-approvazione piani di protezione delle captazioni acqua
+approvazione piani di protezione delle captazioni acqua DT
 potabile
-
-DT
 
 Ufficio protezione e depurazione
 acque
@@ -5834,8 +5832,6 @@ L
 
 autorizzazione preventiva a costruire impianti di
 fognatura
-
-DT
 
 Sezione protezione aria acqua e
 suolo
@@ -5872,9 +5868,10 @@ NO
 acque per singoli collettori quali
 elementi di un PGS approvato;
 b) SPAAS per collettori al di fuori del
-criterio a), per impianti di depurazione
-pubblici, e per progetti generali
-consortili equiparabili ad un PGS
+criterio a), per impianti di
+depurazione pubblici, e per progetti
+generali consortili equiparabili ad un
+PGS
 
 L
 
@@ -5907,6 +5904,8 @@ suolo
 
 SI
 
+DT
+
 L
 
 9.1.1.2
@@ -5927,8 +5926,10 @@ L
 
 9.1.1.2
 
-61 cpv. 3 e 4 esecuzione di allacciamenti e determinazione di termini e DT
-approvazione preventiva
+61 cpv. 3 e 4 esecuzione di allacciamenti e determinazione di termini
+e approvazione preventiva
+
+DT
 
 Ufficio protezione e depurazione
 acque
@@ -6301,8 +6302,10 @@ L
 
 12 cpv. 1
 
-iscrizione a registro fondiario della menzione di obbligo di CdS
-restituzione dei sussidi
+iscrizione a registro fondiario della menzione di obbligo
+di restituzione dei sussidi
+
+CdS
 
 Ufficio dei beni culturali
 
@@ -6343,8 +6346,9 @@ Successive modifiche: BU 2000, 209; BU 2000, 219; BU 2000, 352; BU 2000, 360; BU
 112; BU 2003, 145; BU 2003, 187; BU 2003, 509; BU 2003, 510; BU 2003, 511; BU 2004, 152; BU 2004, 166; BU 2004, 404; BU 2005, 44; BU 2005,
 45; BU 2005, 72; BU 2005, 139; BU 2005, 262; BU 2005, 353; BU 2005, 449; BU 2005, 452; BU 2006, 68; BU 2006, 78; BU 2006, 126; BU 2006, 211;
 BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43; BU 2007, 53; BU 2007, 99; BU 2007, 616; BU 2008, 205; BU
-2008, 703; BU 2009, 107; BU 2009, 168; BU 2009, 254; BU 2009, 284-285; BU 2009, 370-371; BU 2009, 377; BU 2009, 459; BU 2010, 21; BU 2010, 155;
-BU 2010, 187; BU 2010, 190; BU 2010, 196; BU 2010, 502; BU 2011, 73; BU 2011, 101; BU 2011, 127; BU 2011, 168; BU 2011, 188; BU 2011, 285; BU
-2011, 461; BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU 2013, 117; BU
-2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127.
-L’allegato è aggiornato al 28 febbraio 2014.
+2008, 703; BU 2009, 107; BU 2009, 168; BU 2009, 254; BU 2009, 284-285; BU 2009, 370-371; BU 2009, 377; BU 2009, 459; BU 2010, 21; BU 2010,
+155; BU 2010, 187; BU 2010, 190; BU 2010, 196; BU 2010, 502; BU 2011, 73; BU 2011, 101; BU 2011, 127; BU 2011, 168; BU 2011, 188; BU 2011,
+285; BU 2011, 461; BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU
+2013, 117; BU 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301;
+BU 2014, 366; BU 2014, 440, BU 2014, 445.
+L’allegato è aggiornato al 5 settembre 2014.
