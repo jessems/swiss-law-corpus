@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05.01"
 title: "Règlement d’exécution de la loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/176426/fr"
+version: "2014-09-06"
+source: "https://www.lexfind.ch/tolv/176427/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31509"
 format: "pdf"
 ---
@@ -359,7 +359,7 @@ de presse, il n’est pas à même de présenter des candidats dont le revenu co
 compétent peut autoriser la conclusion de baux avec d’autres personnes pour autant que leur revenu soit inférieur au
 barème de sortie. Restent réservées les dispositions relatives au paiement de la surtaxe prévues à l’article 31 de la loi.
 Art. 9(15) Période de calcul du revenu déterminant
-1 Le revenu brut actuel est en principe pris en considération.
+1 Le revenu déterminant unifié actuel doit être pris en considération.(34)
 
 2 Il appartient au locataire de justifier sans délai au service compétent toute modification significative de revenu ainsi que
 
@@ -3074,3 +3074,9 @@ a. : 9/4, 9/6, 22/1c, 22/1d, 22/1f
 05.03.2014
 
 01.04.2014
+
+34. n.t. : 9/1
+
+27.08.2014
+
+06.09.2014
