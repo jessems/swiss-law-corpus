@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04"
 title: "Loi sur l’insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/179025/fr"
+version: "2014-09-06"
+source: "https://www.lexfind.ch/tolv/179026/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31759"
 format: "pdf"
 ---
@@ -189,28 +189,40 @@ d) les prestations circonstancielles destinées à prendre en charge d'autres fr
 3 Le Conseil d'Etat définit par règlement les suppléments d'intégration pris en compte, en dérogation à l'article 25, alinéa 1, lettre a, dans le calcul du droit aux prestations d'aide
 financière. Il en fixe les montants et les conditions d'octroi.(4)
 4 Le Conseil d’Etat peut indexer les prestations d’aide financière selon l'évolution des barèmes intercantonaux. (4)
-Art. 22(4) Revenus pris en compte
-1 Sont pris en compte les revenus et les déductions sur le revenu prévu aux articles 4 et 5 de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai
-2005, sous réserve des exceptions figurant aux alinéas 2 et 3 ci-dessous.
+Art. 22(9) Revenus pris en compte
+1 Sont pris en compte les revenus et les déductions sur le revenu prévus aux articles 4 et 5 de la loi sur le revenu déterminant unifié, du 19 mai 2005, sous réserve des exceptions
+figurant aux alinéas 2 et 3 ci-dessous.
 2 Ne font pas partie du revenu pris en compte :
 a) les allocations de naissance;
-b) les prestations pour impotence versées par l'assurance-vieillesse et survivants, l'assurance-invalidité, l'assurance-accidents, l'assurance militaire;
-c) les prestations ponctuelles provenant de personnes, d'institutions publiques ou d'institutions privées ayant manifestement le caractère d'aide occasionnelle;
-d) les versements pour tort moral dans les limites fixées par règlement du Conseil d'Etat;
-e) le 50% du produit de l'exercice d'une activité lucrative du mineur, membre du groupe familial;
-f) une franchise sur le revenu provenant d'une activité lucrative, variant en fonction du taux d'activité lucrative, définie par règlement du Conseil d'Etat, à titre de prestation à
+b) les prestations pour impotence ainsi que les contributions d’assistance au sens de la loi sur l’assurance-vieillesse et survivants, assurance-invalidité, assurance-accidents ou
+assurance militaire;
+c) les prestations ponctuelles provenant de personnes, d’institutions publiques ou d’institutions privées ayant manifestement le caractère d’aide occasionnelle;
+d) les versements pour tort moral dans les limites fixées par règlement du Conseil d’Etat;
+e) le 50% du produit de l’exercice d’une activité lucrative du mineur, membre du groupe familial;
+f) une franchise sur le revenu provenant d’une activité lucrative, variant en fonction du taux d’activité lucrative, définie par règlement du Conseil d’Etat, à titre de prestation à
 caractère incitatif.
-3 Sont prises en compte à titre de déductions sur le revenu la pension alimentaire effectivement versée au conjoint divorcé, séparé judiciairement ou de fait, ou au partenaire enregistré
-dont le partenariat est dissous ou qui vit séparé, ainsi que les contributions d’entretien versées à l’un des parents pour les enfants sur lesquels il a l’autorité parentale.(6)
-4 Sont assimilées aux ressources de l'intéressé celles des membres du groupe familial.
+3 Ne sont pas prises en compte dans le calcul du revenu les déductions suivantes :
+a) les frais professionnels au sens de l’article 29, lettre a, LIPP et les frais de perfectionnement et de reconversion professionnels au sens de l’article 29, lettre b, LIPP; les frais
+justifiés par l’usage commercial et professionnel au sens de l’article 30 LIPP pour les personnes exerçant une activité lucrative indépendante;
+b) les frais de garde des enfants au sens de l’article 35 LIPP;
+c) les frais liés à un handicap, au sens de l’article 32, lettre c, LIPP.
+4 Sont prises en compte à titre de déductions sur le revenu la pension alimentaire effectivement versée au conjoint divorcé, séparé judiciairement ou de fait, ou au partenaire enregistré
+dont le partenariat est dissous ou qui vit séparé, ainsi que les contributions d’entretien versées à l’un des parents pour les enfants sur lesquels il a l’autorité parentale dans les limites et
+aux conditions fixées par règlement du Conseil d’Etat.
+5 Ne sont pas pris en compte à titre de revenus, mais à titre de fortune, les revenus uniques en capital visés sous les lettres f, i, j, k, q et r de l’article 4 de la loi sur le revenu
+déterminant unifié, du 19 mai 2005.
+6 Sont assimilées aux ressources de l’intéressé celles des membres du groupe familial.
 Art. 23 Fortune prise en compte
-1 Sont prises en compte la fortune et les déductions sur la fortune prévues aux articles 6 et 7 de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai
-2005.
+1 Sont prises en compte la fortune et les déductions sur la fortune prévues aux articles 6 et 7 de la loi sur le revenu déterminant unifié, du 19 mai 2005, sous réserve des exceptions
+figurant aux alinéas 3 et 4 ci-dessous.(9)
 2 Est assimilée à la fortune de l’intéressé celle des membres du groupe familial.
 3 Ne sont pas considérés comme fortune :
 a) les biens grevés d'un usufruit; ni pour l'usufruitier, ni pour le nu-propriétaire;
 b) l'allocation destinée à la création d'une activité indépendante au sens de l'article 42C, alinéa 8, ainsi que les autres aides obtenues pour la création d'une telle activité. (6)
-4 Le Conseil d'Etat fixe par règlement les limites de fortune permettant de bénéficier des prestations d'aide financière.
+4 Ne sont pas prises en compte les déductions suivantes :
+a) les dettes chirographaires et hypothécaires;
+b) les passifs et découverts commerciaux.(9)
+5 Le Conseil d'Etat fixe par règlement les limites de fortune permettant de bénéficier des prestations d'aide financière. (9)
 Art. 24 Calcul du revenu déterminant
 Le revenu déterminant le droit aux prestations d'aide financière est égal au revenu calculé en application de l'article 22 de la présente loi, augmenté d'un quinzième de la fortune
 calculée en application de l'article 23 de la présente loi.
@@ -255,6 +267,7 @@ Art. 32 Collaboration du demandeur
 1 Le demandeur ou son représentant légal doit fournir gratuitement tous les renseignements nécessaires pour établir son droit et fixer le montant des prestations d'aide financière.
 2 Il doit autoriser l'Hospice général à prendre des informations à son sujet qui sont nécessaires pour déterminer son droit. En particulier, il doit lever le secret bancaire et fiscal à la
 demande de l'Hospice général.
+
 3 Il doit se soumettre à une enquête de l’Hospice général lorsque celui-ci le demande.
 4 Ces obligations valent pour tous les membres du groupe familial.
 Art. 33 Information obligatoire en cas de modification des circonstances
@@ -265,7 +278,6 @@ s'applique à tous les legs ou donations.
 3 Ces obligations valent pour tous les membres du groupe familial.
 Art. 34 Examen médical
 L’Hospice général peut demander au bénéficiaire de se soumettre à l’examen de son médecin-conseil lorsqu'il est en incapacité de travail et que l’Hospice général ne peut, sur la base
-
 des données médicales en sa possession, se déterminer sur l’ouverture ou le maintien du droit aux prestations d’aide sociale.
 
 Section 7 Réduction, refus, suspension et suppression des prestations d'aide financière
@@ -340,6 +352,7 @@ Chapitre III(6) Insertion professionnelle
 Art. 42A(6) Principe
 1 Toute personne majeure bénéficiant de prestations d'aide financière met tout en œuvre pour retrouver un emploi.
 2 A cette fin, elle peut bénéficier des mesures d'insertion professionnelle mises en place par l'Etat dans le cadre des dispositifs prévus par la présente loi ainsi que de l'allocation de
+
 retour en emploi et du programme d'emplois de solidarité sur le marché complémentaire prévus par la loi en matière de chômage, du 11 novembre 1983.
 3 Dans la mise en place des mesures d'insertion professionnelle, l'Etat veille à éviter toute concurrence tant avec les entreprises commerciales genevoises, en particulier celles régies
 par des conventions collectives de travail, qu'au sein du secteur public ou subventionné.
@@ -350,7 +363,6 @@ Art. 42B(6) Stage d'évaluation à l'emploi
 peut être considéré comme une évaluation définitive de la capacité des bénéficiaires à se réinsérer sur le marché de l’emploi. Le stage d’évaluation précède l'octroi de toute mesure
 d'insertion professionnelle.
 2 En cas d’évolution significative de sa situation, une personne au bénéfice de l’aide sociale peut demander ou se voir proposer la participation à un nouveau stage. Les modalités et la
-
 durée de ce dernier tiennent compte de ce qui a été précédemment effectué et évalué.
 3 Pour toute personne venant d'épuiser ses droits en matière d'assurance-chômage fédérale ou cantonale, le stage d'évaluation à l'emploi est prescrit dès l'ouverture du droit aux
 prestations d'aide financière.
@@ -436,7 +448,6 @@ général sur demande écrite et motivée, les renseignements qui lui sont néce
 a) fixer ou modifier des prestations;
 b) réclamer le remboursement de prestations;
 c) prévenir des versements indus.
-
 2 Dans la mesure où aucun intérêt prépondérant ne s’y oppose, l'Hospice général fournit, sur demande écrite et motivée, des renseignements aux organismes chargés d'appliquer les
 législations fédérale et cantonale en matière de sécurité sociale et d'aide sociale lorsqu’ils sont nécessaires pour :
 a) fixer ou modifier les prestations;
@@ -517,6 +528,7 @@ Hypothèques légales
 
 11 Les hypothèques légales constituées en application des articles 8 et 25 de l'ancienne loi sont maintenues et garantissent la créance de l'Hospice général pour les prestations
 accordées sur la base de ladite loi. (6)
+
 Principe et calcul des prestations d’aide financière
 
 12 Dans le règlement d’application, le Conseil d’Etat aligne les montants maximaux prévus sur ceux figurant, au moment de l’adoption de la présente loi, dans l’ancienne loi, ou son
@@ -553,6 +565,7 @@ n.t. : intitulé de la loi, 12/1, 15/b, 15/c, 22/3, 23/3, 56/2;
 a. : 19
 7. n.t. : 3/2
 8. n.t. : rectification selon 7C/1, B 2 05 (3/1, 45/3)
+9. n. : (d. : 23/4 >> 23/5) 23/4; n.t. : 22, 23/1
 
 26.06.2008
 11.11.2008
@@ -569,3 +582,4 @@ a. : 19
 
 11.02.2011 01.11.2012
 15.05.2014 15.05.2014
+05.06.2014 06.09.2014
