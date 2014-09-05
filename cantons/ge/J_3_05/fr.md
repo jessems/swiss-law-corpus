@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2012-12-08"
-source: "https://www.lexfind.ch/tolv/178395/fr"
+version: "2014-09-06"
+source: "https://www.lexfind.ch/tolv/178396/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31701"
 format: "pdf"
 ---
@@ -241,7 +241,7 @@ b) les assurés ayant atteint leur majorité avant le 1 er janvier de l'année c
 Art. 21 Limites de revenu
 1 Sous réserve des assurés visés par l’article 20, alinéas 2 et 3, le droit aux subsides est ouvert lorsque le revenu déterminant ne dépasse pas les limites fixées par le Conseil
 d’Etat.(10)
-2 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005. (13)
+2 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant unifié, du 19 mai 2005. (29)
 3 Le droit aux subsides s’étend au conjoint, au partenaire enregistré et aux enfants à charge de l’ayant droit. Une personne assumant une charge légale est assimilée à un couple. (16)
 4 Le Conseil d’Etat peut prévoir des limites de revenus permettant aux assurés n’ayant pas droit aux subsides en application de l’alinéa 1 de bénéficier de subsides pour réduire la
 prime de leurs enfants à charge.(18)
@@ -563,8 +563,10 @@ Entrée en vigueur
 15.02.2012
 
 12.10.2012
+05.06.2014
 
 08.12.2012
+06.09.2014
 
 Modifications :
 1. n. : 23A; n.t. : 29/1; a. : 29/2-3
@@ -607,3 +609,4 @@ n.t. : 20/1b, 22/6, 23A
 n.t. : section 5 du chap. III, 10, 11, 31;
 a. : 23A/5
 28. n. : 40/1s, 40/1t, 40/1u; n.t. : 39/1
+29. n.t. : 21/2
