@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 20"
 title: "Loi sur les bourses et prêts d'études"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/171106/fr"
+version: "2014-09-06"
+source: "https://www.lexfind.ch/tolv/171107/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31007"
 format: "pdf"
 ---
@@ -163,7 +163,7 @@ Art. 18 Principe d'octroi des bourses et des prêts
 1 Si les revenus de la personne en formation, de ses parents (père et mère), de son conjoint ou partenaire enregistré et des autres personnes qui sont tenus légalement au financement
 de la formation, ainsi que les prestations fournies par des tiers ne suffisent pas à couvrir les frais de formation, le canton finance, sur demande, les besoins reconnus par le biais de
 bourses ou de prêts.
-2 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005.
+2 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant unifié, du 19 mai 2005. (5)
 3 Les revenus des parents sont pris en compte partiellement lorsque la personne en formation a atteint l'âge de 25 ans révolus et a achevé une première formation ou si la personne en
 formation a exercé une activité lucrative à plein temps pendant 4 ans. La part des revenus des parents est déterminée dans le règlement d'application édicté par le Conseil d'Etat
 (ci‑après : règlement).
@@ -279,10 +279,12 @@ Entrée en vigueur
 29.08.2013
 09.09.2013
 15.05.2014
+05.06.2014
 
 01.04.2014
 09.09.2013
 15.05.2014
+06.09.2014
 
 Modifications :
 1. n. : (d. : 18/4 >> 18/5) 18/4;
@@ -290,3 +292,4 @@ n.t. : 11/1b 1°, 11/2c, 12/1c, 20/1b
 2. n.t. : 11/1d, 11/2b, 11/2c
 3. n.t. : rectification selon 7C/1, B 2 05 (28/3, 29/3)
 4. n.t. : rectification selon 7C/1, B 2 05 (6)
+5. n.t. : 18/2
