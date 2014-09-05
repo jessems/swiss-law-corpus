@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 25.01"
 title: "Règlement d’application de la loi sur l’avance et le recouvrement des pensions alimentaires"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/175323/fr"
+version: "2014-09-06"
+source: "https://www.lexfind.ch/tolv/175324/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31409"
 format: "pdf"
 ---
@@ -28,8 +28,8 @@ chargé de l'application de la loi.
 Art. 2 Conditions de domicile
 1 Pour obtenir l’intervention du service, le créancier doit être domicilié ou résider de façon permanente dans le canton.
 2 Le service peut également intervenir, à l’exclusion de versements d’avances, dans le cas où le débiteur est domicilié ou réside de façon permanente dans le canton.
-Art. 3 Titre de la créance
-Le requérant doit fournir soit une convention approuvée par l’autorité tutélaire, soit une décision judiciaire exécutoire.
+Art. 3 (14) Titre de la créance
+Le requérant doit fournir soit une convention approuvée par le Tribunal de protection de l’adulte et de l’enfant, soit une décision judiciaire exécutoire.
 Art. 4 (9) Montant des avances
 1 Le montant de l'avance en faveur d'un enfant correspond à celui de la pension fixée par le jugement ou la convention, mais au maximum à 673 F par mois et par enfant.
 2 Le montant de l'avance en faveur du conjoint, de l'ex-conjoint, du partenaire ou de l'ex-partenaire enregistré correspond à celui de la pension fixée par le jugement ou la convention,
@@ -41,7 +41,7 @@ Art. 5A (9) Limites de revenu – avances en faveur du conjoint ou du partenaire
 2 Le conjoint, l'ex-conjoint, le partenaire ou l'ex-partenaire enregistréavec enfant(s) à charge peut bénéficier d'une avance du service si son revenu annuel déterminant ne dépasse pas
 50 000 F.
 Art. 6 (11) Revenu annuel déterminant
-1 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005.
+1 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant unifié, du 19 mai 2005. (14)
 2 Pour le calcul des limites de revenu figurant à l'article 5, les pensions ou avances reçues pour l'entretien d'un enfant sont déduites du revenu annuel déterminant, à concurrence du
 montant de 673 F par mois fixé à l'article 4, alinéa 1, soit au maximum 8 076 F par an et par enfant.
 3 Pour le calcul des limites de revenu figurant à l'article 5A, les pensions ou avances reçues pour le conjoint, l'ex-conjoint, le partenaire ou l'ex-partenaire enregistré sont déduites du
@@ -74,13 +74,8 @@ c) document ou attestation spécifique, par document
 10 F
 
 d) relevé de compte :
-1° par relevé portant sur une période à compter du 1 er janvier 2003
-
-20 F
-
-2° par relevé comprenant une période antérieure au 1 er janvier 2003
-
-40 F
+1° par relevé portant sur une période à compter du 1 er janvier 2003 20 F
+2° par relevé comprenant une période antérieure au 1 er janvier 2003 40 F
 
 Art. 9 Représentant légal
 Le représentant légal visé par l’article 11A de la loi est celui qui assume une obligation légale d’entretien.
@@ -125,6 +120,7 @@ Entrée en vigueur
 21.09.2011
 25.01.2012
 15.05.2014
+27.08.2014
 
 01.01.1988
 01.01.1989
@@ -139,6 +135,7 @@ Entrée en vigueur
 29.09.2011
 01.02.2012
 15.05.2014
+06.09.2014
 
 Modifications :
 1. n.t. : 4/1, 5/1-2
@@ -154,3 +151,4 @@ Modifications :
 11. n.t. : 6
 12. n. : 7/2
 13. n.t. : rectification selon 7C/1, B 2 05 (1)
+14. n.t. : 3, 6/1
