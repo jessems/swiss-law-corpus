@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05.01"
 title: "Règlement d’application de la loi sur la nationalité genevoise"
 lang: "fr"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/172807/fr"
+version: "2014-09-06"
+source: "https://www.lexfind.ch/tolv/172808/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31177"
 format: "pdf"
 ---
@@ -94,9 +94,9 @@ Art. 12(10) Taxes
 1 Le département perçoit, au moment du dépôt de la requête, une taxe ordinaire destinée à couvrir les frais de procédure de :
 a) 920 F pour l'étranger de plus de 25 ans;
 b) 500 F pour l'étranger de moins de 25 ans.
-2 La taxe ordinaire est doublée pour l'étranger dont le revenu déterminant, au sens de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005, est
-compris entre 40 001 F et 80 000 F.
+2 La taxe ordinaire est doublée pour l'étranger dont le revenu déterminant, au sens de la loi sur le revenu déterminant unifié, du 19 mai 2005, est compris entre 40 001 F et
 
+80 000 F.(21)
 3 La taxe est triplée lorsque le revenu déterminant est compris entre 80 001 F et 120 000 F.
 4 La taxe est quadruplée au-delà d'un revenu déterminant de 120 001 F.
 Art. 13 Procédure
@@ -176,8 +176,8 @@ Art. 27 Introduction de la requête
 Genevois ayant déjà une nationalité confédérée
 
 Le citoyen genevois qui possède déjà la nationalité d’un autre canton et qui désire être libéré des liens de la nationalité genevoise présente sa requête au Conseil d’Etat accompagnée
-d’actes officiels établissant son état civil, de la preuve de son droit de cité d’un canton confédéré, d’un certificat de domicile pour lui et les membres de sa famille et, le cas échéant,
 
+d’actes officiels établissant son état civil, de la preuve de son droit de cité d’un canton confédéré, d’un certificat de domicile pour lui et les membres de sa famille et, le cas échéant,
 d’une déclaration de sa femme et de ses enfants mineurs âgés de plus de 16 ans demandant à être compris dans l’acte de libération.
 Art. 28 Genevois ayant en outre une nationalité étrangère acquise ou assurée
 Le citoyen genevois qui a en outre une nationalité étrangère acquise ou assurée et désire être libéré des liens de la nationalité suisse et genevoise présente sa requête au Conseil
@@ -275,11 +275,13 @@ Entrée en vigueur
 15.05.2013
 15.05.2014
 23.07.2014
+27.08.2014
 
 03.09.2012
 18.05.2013
 15.05.2014
 01.09.2014
+06.09.2014
 
 Modifications :
 1. n.t. : 33/c
@@ -307,3 +309,4 @@ a. : 11/4
 18. n. : 11/4; n.t. : 11/2c
 19. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1, 1/2, 3 (note), 3 phr. 1, 22/3, 26/1, 33/b, 33/c)
 20. n.t. : 11
+21. n.t. : 12/2
