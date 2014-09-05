@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/175756/fr"
+version: "2014-09-06"
+source: "https://www.lexfind.ch/tolv/175757/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -92,9 +92,9 @@ de l'emploi et la location de services, du 18 septembre 1992; de la loi sur les 
 la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le
 
 recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en matière civile,
-administrative et pénale, du 28 juillet 2010; de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; de la loi sur le revenu déterminant le droit aux prestations sociales
-cantonales, du 19 mai 2005; de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre
-2006; de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes, du 23 juin 2006, respectivement :(27)
+administrative et pénale, du 28 juillet 2010; de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; de la loi sur le revenu déterminant unifié, du 19 mai 2005(30); de la
+loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006; de la loi fédérale sur
+l'harmonisation des registres des habitants et d'autres registres officiels de personnes, du 23 juin 2006, respectivement : (27)
 a) au personnel du service des bourses et prêts d'études; (16)
 b) au personnel du service de l’assurance-maladie;
 c) à la commission des allocations spéciales, à la chambre des assurances sociales et à la chambre administrative de la Cour de justice pour l'instruction des cas dont ils sont
@@ -114,11 +114,13 @@ sur les prestations complémentaires familiales;(23)
 o) au personnel de l’office cantonal de l’assurance-invalidité chargé d’appliquer la loi fédérale sur l’assurance-invalidité, du 19 juin 1959;
 p) à l’office cantonal de l’inspection et des relations du travail (5);
 q) au personnel de l’autorité compétente chargée de l’application de la loi sur l’énergie, du 18 septembre 1986;
-r) au personnel des offices et services chargés de l’application de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005; (1)
-s) au personnel des offices et services chargés de l'application de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son
-ordonnance d'application, du 6 septembre 2006;(8)
-t) au personnel de l’institution compétente chargée de l'orientation des bénéficiaires au sens de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; (24)
-u) au personnel de l’office cantonal de la population et des migrations (29).(14)
+r) au personnel du service cantonal d’avance et de recouvrement des pensions alimentaires, au sens de la loi sur l’avance et le recouvrement des pensions alimentaires, du 22
+avril 1977;(30)
+s) au personnel des offices et services chargés de l’application de la loi sur le revenu déterminant unifié, du 19 mai 2005 (30)
+t) au personnel des offices et services chargés de l'application de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son
+ordonnance d'application, du 6 septembre 2006;(30)
+u) au personnel de l’institution compétente chargée de l'orientation des bénéficiaires au sens de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; (30)
+v) au personnel de l’office cantonal de la population et des migrations (29).(30)
 2 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires de l’alinéa 1 du présent article.
 En cas de poursuite pénale
 
@@ -177,9 +179,9 @@ donné connaissance, oralement ou par écrit, du contenu essentiel de la pièce 
 5 Le département, lorsqu’il refuse au contribuable le droit de consulter son dossier, confirme son refus, à la demande de celui-ci, par une décision susceptible de recours.
 Art. 18 Droit d’être entendu et offre de preuves
 1 Tout contribuable qui a fait une déclaration peut demander à être entendu par le département et à justifier du contenu de sa déclaration par la production de ses livres et de sa
+
 comptabilité ou par tous autres moyens. Il doit être fait droit à sa demande.
 2 Les offres de preuve du contribuable doivent être acceptées, à condition qu’elles soient propres à établir des faits pertinents pour la taxation.
-
 Art. 19 Notification
 1 Les décisions de taxation sont notifiées au contribuable par écrit et indiquent les voies de droit. Les autres décisions et prononcés doivent, en outre, être motivés.
 2 Toutes les communications à faire au contribuable lui sont adressées sous pli fermé. Elles sont recommandées lorsque la loi l’exige.
@@ -258,10 +260,10 @@ c) l’état complet des titres et des créances ainsi que celui des dettes.
 2 Les personnes physiques dont le revenu provient d’une activité lucrative indépendante et les personnes morales doivent joindre à leur déclaration, à chaque période fiscale, les
 extraits de comptes signés (bilan, compte de résultats et, le cas échéant, annexe) de la période concernée ou, à défaut d’une comptabilité tenue conformément à l’usage commercial,
 un état des actifs et des passifs, un relevé des recettes et des dépenses ainsi que des prélèvements et apports privés.
+
 Art. 29A(3) Déclaration sur un autre support ou par des moyens électroniques
 1 Le contribuable peut également déposer sa déclaration par des moyens de transmission électronique des données ou sur un autre support que la formule officielle.
 2 Le Conseil d'Etat arrête les conditions que le contribuable doit respecter.
-
 Art. 30 Obligations propres aux propriétaires d’immeubles
 1 Le contribuable propriétaire d’un immeuble est tenu de communiquer au département l’état des revenus bruts de chacun des immeubles qu’il possède ou exploite, ainsi que tous
 autres renseignements jugés nécessaires pour déterminer la situation et la valeur exacte de chaque immeuble et de son revenu.
@@ -343,10 +345,10 @@ Art. 40 Reconnaissance de la somme due
 Art. 41 Délais
 1 Le délai commence à courir le lendemain de la notification. Il est considéré comme respecté si la réclamation est remise au département, à un office de poste suisse ou à une
 représentation diplomatique ou consulaire suisse à l’étranger le dernier jour ouvrable du délai au plus tard. Lorsque le dernier jour du délai tombe un samedi, un dimanche ou un jour
+
 férié officiel, le délai expire le premier jour ouvrable qui suit.
 2 La réclamation adressée à une autorité incompétente doit être transmise sans retard au département. Le délai de réclamation est considéré comme respecté lorsque la réclamation a
 été remise à une autorité incompétente ou à un office de poste suisse le dernier jour ouvrable du délai au plus tard.
-
 3 Passé le délai de 30 jours, une réclamation tardive n’est recevable que si le contribuable établit que, par suite de service militaire, de service civil, de maladie, d’absence du pays ou
 pour d’autres motifs sérieux, il a été empêché de présenter sa réclamation en temps utile et qu’il l’a déposée dans les 30 jours après la fin de l’empêchement.
 Art. 42 Compétence du département
@@ -421,7 +423,6 @@ Art. 57 Procédure et décision
 
 Chapitre II Correction d’erreurs de calcul et de transcription
 Art. 58 Principe et délai
-
 1 Les erreurs de calcul et de transcription figurant dans une décision ou un prononcé entré en force peuvent, sur demande ou d’office, être corrigées dans les cinq ans qui suivent la
 notification par l’autorité qui les a commises.
 2 La correction de l’erreur ou le refus d’y procéder peuvent être attaqués par les mêmes voies de droit que la décision ou le prononcé.
@@ -501,9 +502,9 @@ département fait procéder à l’inventaire, en demandant à la Justice de pai
 préalable à une nouvelle convocation. (27)
 6 L’autorité chargée de dresser l’inventaire attire l’attention des personnes qui assistent à la prise d’inventaire sur :
 a) les obligations de collaboration qui leur sont imposées;
+
 b) les suites pénales qu’entraînent leur violation;
 c) l’obligation des tiers de leur fournir des renseignements.
-
 Art. 66 Obligation de renseigner et de délivrer des attestations
 1 Les tiers qui avaient la garde ou l’administration de biens du défunt ou contre lesquels le défunt avait des droits ou des prétentions appréciables en argent sont tenus de donner à
 l’héritier qui en fait la demande, à l’intention de l’autorité compétente, tous les renseignements écrits s’y rapportant.
@@ -584,10 +585,10 @@ b) que la personne concernée collabore sans réserve avec l’administration po
 c) qu’elle s’efforce d’acquitter le rappel d’impôt dû.
 2 La dénonciation spontanée non punissable peut également être déposée :
 a) après une modification de la raison sociale ou un déplacement du siège à l’intérieur du territoire suisse;
+
 b) après une transformation au sens des articles 53 à 68 de la loi fédérale sur la fusion, la scission, la transformation et le transfert de patrimoine, du 3 octobre 2003 (ci-après : loi
 sur la fusion), par la nouvelle personne morale, en ce qui concerne les soustractions d’impôt commises avant la transformation;
 c) après une absorption (art. 3, al. 1, lettre a, loi sur la fusion) ou une scission (art. 29, lettre b, loi sur la fusion), par la personne morale qui subsiste, en ce qui concerne les
-
 soustractions d’impôt commises avant l’absorption ou la scission.
 3 La dénonciation spontanée non punissable doit être déposée par les organes ou les représentants de la personne morale. La responsabilité solidaire de ces organes ou de ces
 représentants est supprimée et il est renoncé à la poursuite pénale.
@@ -739,6 +740,9 @@ de la 2e partie, 53 (note), 53, 54 (note), 54)
 27. n.t. : 12/1 phr. 1, 62/6, 65/4, 65/5, 67/2
 28. n.: 34/1d
 29. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1u)
+30. n.: (d. : 12/1r-u >> 12/1s-v) 12/1r;
+n.t. : Remplacement de « loi sur le revenu déterminant le droit aux prestations sociales cantonales » par « loi sur le revenu déterminant unifié » : 12/1 phr. 1;
+n.t. : 12/1s
 
 01.01.2007
 30.05.2006
@@ -761,6 +765,7 @@ de la 2e partie, 53 (note), 53, 54 (note), 54)
 11.10.2012
 20.09.2013
 15.02.2014
+05.06.2014
 
 01.06.2012
 18.05.2010
@@ -777,3 +782,4 @@ de la 2e partie, 53 (note), 53, 54 (note), 54)
 01.01.2013
 01.01.2014
 15.02.2014
+06.09.2014
