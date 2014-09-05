@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2014-06-14"
-source: "https://www.lexfind.ch/tolv/169879/fr"
+version: "2014-09-06"
+source: "https://www.lexfind.ch/tolv/169880/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -101,8 +101,8 @@ Chapitre IV Date des scrutins
 Art. 19 Autorité compétente
 1 Le Conseil d’Etat fixe la date des opérations électorales cantonales et communales au plus tard 15 semaines avant le dernier jour du scrutin. (46)
 2 Dans la mesure du possible, les votations cantonales ont lieu à la même date que les votations fédérales.
-3 Le Conseil d’Etat est autorisé, si des circonstances impérieuses le nécessitent et à titre exceptionnel, à avancer ou à retarder de 3 mois au maximum les dates des élections
-cantonales et communales.
+3 Le Conseil d’Etat est autorisé, en cas de circonstances impérieuses ou lorsque la multiplicité des scrutins le nécessite, et à titre exceptionnel, à avancer ou à retarder de 3 mois au
+maximum les dates des élections cantonales et communales.(64)
 Art. 20(9) Convocation des électeurs
 Le service des votations et élections (34) fait procéder à l’affichage de la convocation des électeurs sur les panneaux officiels au moins 11 jours avant le dernier jour de scrutin.
 Art. 21(9) Jours et heures du scrutin
@@ -121,15 +121,15 @@ Art. 23(9) Présentation en cas de votation
 2 Pour les votations communales, elle doit être signée par :
 a) 10 électeurs pour les communes jusqu’à 800 habitants;
 b) 15 électeurs pour les communes de 801 à 3 000 habitants;
-c) 25 électeurs pour les communes de 3 001 habitants et plus;
-d) 50 électeurs pour la Ville de Genève.
+c) 25 électeurs ou électrices pour les communes de 3 001 à 50 000 habitants; (64)
+d) 50 électeurs ou électrices pour les communes de 50 001 habitants et plus. (64)
 3 En cas d’atteinte à la personnalité ou d’usurpation d’identité, le service des votations et élections peut corriger, après avoir recueilli les observations du groupement, la dénomination
 d’un groupement. Si le mandataire ou son remplaçant ne sont pas joignables, le service des votations et élections peut radier le dépôt de la prise de position.(46)
 Art. 24 Liste de candidats
 1 Les partis politiques, autres associations ou groupements qui désirent participer à une élection, déposent, au service des votations et élections, une liste de candidats dans le délai
 fixé par le Conseil d’Etat. Ce délai est fixé au plus tard :
 a) le lundi avant midi, 7 semaines avant le dernier jour du scrutin pour les élections proportionnelles et pour le premier tour des élections majoritaires;
-b) le lundi avant midi, 27 jours avant le dernier jour du scrutin en cas de deuxième tour. (53)
+b) le mardi avant midi, 19 jours avant le dernier jour du scrutin en cas de second tour. (64)
 2 Les listes de candidats doivent porter, sous réserve de l’article 149, alinéa 1, le nom d’un candidat au moins et être accompagnées de l’acceptation écrite de chaque candidat. (53)
 3 Le règlement fixe l’ordre des dépôts des listes. (9)
 4 Pour les élections du Grand Conseil, du Conseil d’Etat, du pouvoir judiciaire, de la Cour des comptes et des conseils administratifs communaux, chaque candidat doit indiquer par
@@ -151,8 +151,10 @@ scrutin. Dès que les résultats ont été validés, ces informations sont détr
 chancellerie d’Etat, où elles peuvent être consultées par toute personne majeure domiciliée dans le canton ou disposant des droits politiques cantonaux.(55)
 7 Le candidat doit signer une déclaration autorisant la chancellerie à vérifier auprès des services de l’Etat concernés les renseignements qu’il a communiqués. Lorsque la chancellerie
 constate que des renseignements sont erronés, elle complète s’il y a lieu le dossier, après audition du candidat.(23)
-8 Le candidat qui ne veut pas être maintenu sur une liste doit en informer, par écrit, le service des votations et élections, avant midi au plus tard, 2 jours après le dépôt des listes de
-candidats. Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel avant midi au plus tard, 3 jours après le dépôt des listes de candidats.(23)
+8 Pour toutes les élections à l’exception d’un second tour, le candidat qui ne veut pas être maintenu sur une liste doit en informer, par écrit, le service des votations et élections, avant
+midi au plus tard, 2 jours après le dépôt des listes de candidats. Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel, avant midi au plus tard, 3 jours après le
+dépôt des listes de candidats.(64)
+9 Pour le second tour d’une élection, les candidatures sont réputées définitives à l’échéance du délai de dépôt fixée à l’alinéa 1, lettre b. (64)
 Art. 25(9) Présentation des candidats
 Elections au Conseil national
 
@@ -162,18 +164,20 @@ Elections au Conseil des Etats
 2 Les conditions pour le dépôt des listes au Conseil national s’appliquent par analogie au dépôt des listes pour le Conseil des Etats. (53)
 Elections cantonales et communales
 
-3 Les listes pour les élections cantonales doivent être signées par 50 électeurs ou électrices au moins ayant le droit de vote en matière cantonale. (46)
-4 Les listes pour les élections communales doivent être signées par :
+3 Les listes pour les élections cantonales, à l’exception d’un second tour, doivent être signées par 50 électeurs ou électrices au moins ayant le droit de vote en matière cantonale. (64)
+4 Les listes pour les élections communales, à l’exception d’un second tour, doivent être signées par :
 a) 10 électeurs ou électrices pour les communes jusqu’à 800 habitants;
 b) 15 électeurs ou électrices pour les communes de 801 à 3 000 habitants;
-c) 25 électeurs ou électrices pour les communes de 3 001 habitants et plus;
-d) 50 électeurs ou électrices pour la Ville de Genève.
-5 Pour les élections cantonales et communales, si un bulletin contient un nombre de noms supérieur à celui des sièges à pourvoir, les noms en surnombre sont radiés, en partant de la
-fin de l’énumération.(46)
+c) 25 électeurs ou électrices pour les communes de 3 001 à 50 000 habitants;
+d) 50 électeurs ou électrices pour les communes de 50 001 habitants et plus. (64)
+5 Pour le second tour d’une élection, les listes doivent être signées par les candidats. (64)
+6 Pour les élections cantonales et communales, si un bulletin contient un nombre de noms supérieur à celui des sièges à pourvoir, les noms en surnombre sont radiés, en partant de la
+fin de l’énumération.(64)
+
+7 Pour les deux tours des élections au système majoritaire, un candidat ne peut figurer que sur une seule liste pour une fonction identique. (64)
 Art. 26 Conditions
 1 Un électeur ne peut signer qu’une liste de candidats ou qu’une prise de position.
 2 Il ne peut pas retirer sa signature après le dépôt de la liste ou de la prise de position.
-
 3 Si un électeur a signé plusieurs listes de candidats ou plusieurs prises de position, seule la signature apposée sur la première liste déposée est valable; les autres sont nulles. (46)
 Art. 27(9) Mandataire
 Les signataires de chaque liste de candidats ou chaque prise de position désignent parmi eux un mandataire ainsi qu’un remplaçant, seuls interlocuteurs reconnus par les autorités.
@@ -254,12 +258,12 @@ Chapitre VII Organisation, aménagement du local de vote et matériel de vote
 Art. 32(9) Désignation des présidents et vice-présidents
 Lors de la session d’automne, le Conseil municipal, sur proposition du Conseil administratif ou du maire, désigne pour l’année à venir et selon les directives du service des votations et
 élections(34), les présidents et vice-présidents titulaires, ainsi que leurs suppléants, de chaque arrondissement électoral de la commune.
+
 Art. 33(9) Choix
 1 Les personnes proposées sont désignées parmi les électeurs et électrices de la commune; les conseillers municipaux peuvent être désignés, sous réserve de l’article 39.
 2 Le choix doit s’opérer en respectant autant que possible une juste répartition entre les diverses tendances politiques.
 3 Les propositions doivent être munies de l’acceptation écrite des personnes désignées.
 4 Tout citoyen peut faire acte de candidature auprès de la mairie pour les fonctions de président et vice-président des locaux de vote de sa commune.
-
 Art. 34(9) Décision du service des votations et élections(34)
 1 Le service des votations et élections (34) nomme, selon les propositions des autorités communales pour chaque scrutin et par arrondissement électoral un président et un viceprésident chargés de la direction et de la surveillance des opérations électorales.
 2 Le règlement d’application fixe le montant des indemnités pour les présidents, vice-présidents et secrétaires de locaux de vote.
@@ -330,11 +334,11 @@ Armoiries publiques
 
 Section 2 Expédition
 § 1 Expédition aux électeurs
+
 Art. 52(20) Votations fédérales
 Les électeurs reçoivent, au plus tôt 4 semaines avant le jour de la votation mais au plus tard 3 semaines avant cette date, les bulletins de vote, les textes soumis à la votation et les
 explications y relatives.
 Art. 53(20) Votations cantonales et communales
-
 1 Les électeurs reçoivent de l’Etat pour les votations cantonales et des communes pour les votations communales, au plus tôt 4 semaines avant le jour de la votation mais au plus tard
 3 semaines avant cette date :(53)
 – le bulletin de vote;
@@ -350,15 +354,14 @@ commentaire au bureau du Conseil municipal, dont il recueille les observations.(
 4 (53)
 5 Les électeurs inscrits sur le rôle électoral des Suisses de l’étranger reçoivent de l’Etat pour les votations cantonales, au plus tôt 4 semaines avant le jour de la votation, les bulletins de
 vote, les textes soumis à la votation et les explications y relatives. (35)
-Art. 54(20) Elections
-1 Les électeurs reçoivent de l’Etat, au plus tard 10 jours avant le jour des élections fédérales et cantonales, les bulletins électoraux et une notice explicative. (53)
-2 Les électeurs inscrits sur le rôle électoral des Suisses de l’étranger reçoivent de l’Etat, au plus tôt 4 semaines avant les élections fédérales et cantonales, les bulletins électoraux et
-une notice explicative.
-3 Les électeurs reçoivent de leur commune, au plus tard 10 jours avant le jour des élections communales (Conseil municipal, Conseil administratif, maires et adjoints), les bulletins
-électoraux et une notice explicative.(53)
-4 Les liens d’intérêts décrits à l’article 24, alinéa 4, sont publiés à 2 reprises dans la Feuille d’avis officielle, la dernière fois au plus tard 2 semaines avant les élections.
-
-(53)
+Art. 54(64) Elections
+1 Les électeurs reçoivent de l’Etat, respectivement de leur commune pour les élections communales, au plus tard 10 jours avant le jour des élections fédérales, cantonales et
+communales, les bulletins électoraux et une notice explicative. Pour le second tour des élections au système majoritaire, le délai est de 5 jours avant la date du second tour.
+2 Les liens d’intérêts décrits à l’article 24, alinéa 4, sont publiés à 2 reprises dans la Feuille d’avis officielle, la dernière fois au plus tard 2 semaines avant les élections. Pour le second
+tour des élections au système majoritaire, seuls les liens d’intérêts des nouveaux candidats, décrits à l’article 24, alinéa 4, sont publiés une fois dans la Feuille d’avis officielle, au plus
+tard 10 jours avant la date du second tour.
+3 Les électeurs inscrits sur le rôle électoral des Suisses de l’étranger reçoivent de l’Etat, au plus tôt 4 semaines avant les élections fédérales et cantonales, les bulletins électoraux et
+une notice explicative. Pour le second tour des élections au système majoritaire, ils les reçoivent le plus tôt possible.
 
 § 2 Expédition dans les locaux de vote
 Art. 55(21) Dans les locaux de vote
@@ -389,7 +392,8 @@ Art. 58 Choix des candidats
 1 L’électeur ne peut porter son choix que sur les candidats dont les noms figurent sur une liste régulièrement déposée.
 Absence de liste
 
-2 Si aucune liste de candidats n’a été déposée, les électeurs peuvent voter pour n’importe quel citoyen éligible.
+2 Si aucune candidature n’a été déposée pour l’élection à une fonction, le Conseil d’Etat fixe une élection complémentaire à la majorité relative pour repourvoir les postes vacants. (64)
+3 Si aucune candidature n’est déposée lors de cette élection complémentaire, le Conseil d’Etat fixe les modalités d’élection ou de désignation. (64)
 Art. 59(46) Vote au local
 1 L’électeur se rend au local de vote de son arrondissement et apporte son matériel électoral.
 2 Pour voter, il décline au préalable son identité et, le cas échéant, en justifie.
@@ -414,13 +418,13 @@ Art. 61(38) Vote par correspondance : principe
 1 L'électeur peut voter par correspondance.
 2 Le vote par correspondance est ouvert dès réception par l'électeur de son matériel électoral.
 Art. 62(9) Vote par correspondance : exercice (38)
+
 1 L’Etat envoie à l’électeur le matériel nécessaire pour exercer son droit de vote et prend en charge les frais d’acheminement postal, sur territoire suisse, des votes par
 correspondance.(46)
 2 A la demande d’une commune, l’impression et l’envoi à l’électeur du matériel nécessaire pour une votation communale peuvent être confiés au service des votations et élections, qui
 fixe alors le délai de réception du matériel nécessaire en vue de l’impression. Le montant de la rémunération fixé par voie réglementaire est facturé à la commune. (46)
 3 Pour exercer le vote par correspondance, l'électeur doit renvoyer au service des votations et élections le bulletin de vote inséré dans l'enveloppe de vote fermée, d'une part, et la
 carte de vote dûment remplie et signée, d'autre part.(46)
-
 4 Pour être enregistré, le vote, dûment authentifié, doit parvenir au service des votations et élections au plus tard le samedi précédant la clôture du scrutin à 12 heures. (46)
 Art. 63 Vote par procuration
 Le vote par procuration est interdit.
@@ -436,7 +440,7 @@ f) si, lors de l'élection au Conseil national, ils ne portent aucun nom des can
 Art. 65 Nullité des suffrages
 1 Les suffrages nominatifs ou de liste sont déclarés nuls :
 a) s’ils figurent au verso du bulletin;
-b) s’ils indiquent le nom d’une personne qui n’est pas candidate, hormis le cas visé par l’article 58, alinéa 2. (5)
+b) s’ils indiquent le nom d’une personne qui n’est pas candidate. (64)
 Cumul
 
 2 A l’exception de l’élection au Conseil national, les suffrages cumulés pour un candidat ne comptent que pour un seul. (9)
@@ -457,7 +461,7 @@ Chapitre X Dépouillement
 Art. 66(46) Dépouillement dans les locaux de vote
 1 Après la clôture du scrutin, les jurés électoraux procèdent à l'ouverture des urnes.
 2 Pour les votations, les jurés procèdent au dépouillement des bulletins des électeurs s’étant rendus au local de vote.
-3 Pour les élections, les jurés procèdent, en vue du dépouillement centralisé, au tri des bulletins des électeurs s’étant rendus au local de vote. (56)
+3 Pour les élections, les jurés procèdent à la préparation des bulletins ou des enveloppes de vote en vue du dépouillement centralisé. (64)
 4 Ces opérations sont publiques.
 5 Le service des votations et élections peut nommer un délégué pour assister la présidence.
 6 Le Conseil d’Etat fixe par voie réglementaire la procédure du dépouillement.
@@ -498,7 +502,6 @@ Art. 75A(38) Commission électorale centrale
 électorale centrale.(41)
 2 La commission électorale centrale est composée d'un membre par parti représenté au Grand Conseil et de 4 membres indépendants, ainsi que de 5 membres suppléants désignés
 par le Conseil d'Etat, pour une période correspondant à une législature du Grand Conseil.
-
 3 Les membres doivent jouir, durant l'intégralité de leur mandat, de leurs droits politiques dans le canton.
 4 La ou le membre qui participe à une opération électorale en tant que candidate ou candidat doit se récuser pour le contrôle de l'opération en cause.
 5 La qualité de membre de la commission électorale centrale est incompatible avec tout mandat électif au sein d'une collectivité publique.
@@ -557,8 +560,7 @@ Art. 82(9) Participation aux frais électoraux
 autres associations ou groupements prenant part à une élection à l’exception de l’élection du Conseil national.
 2 Cette participation est versée si :
 a) dans un scrutin proportionnel la liste obtient 5% au minimum des suffrages;
-b) dans un scrutin majoritaire, un candidat de la liste obtient au moins 20% des bulletins valables; si un candidat figure sur plusieurs listes, il doit déclarer à l’autorité compétente,
-avant l’élection, le parti politique, l’association ou le groupement auquel la participation doit être versée.
+b) dans un scrutin majoritaire, un candidat de la liste obtient au moins 20% des bulletins valables. (64)
 Art. 83(9) Propagande communale
 1 Les communes ne sont pas autorisées à faire de la propagande électorale, ni à supporter les frais de celle des partis politiques, autres associations ou groupements.
 2 Elles peuvent en revanche organiser des débats contradictoires ou y participer.
@@ -573,12 +575,12 @@ Les partis politiques sont reconnus d’utilité publique.
 Art. 83C(46) Obligations
 1 Les partis politiques représentés au Grand Conseil sont tenus de se conformer aux exigences de transparence de l’article 29A.
 2 A défaut, les montants prévus à l’alinéa 5 de l’article 47 de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985,ne sont pas
+
 versés ou doivent être remboursés.
 
 Titre II Votations et élections
 Chapitre I Votations
 Section 1 Référendum et initiative en matière fédérale
-
 Art. 84 Référendum fédéral obligatoire ou facultatif et initiative fédérale
 La procédure relative au référendum obligatoire ou facultatif, ainsi qu’à l’initiative, est régie par les dispositions de la loi fédérale sur les droits politiques, du 17 décembre 1976.
 Art. 84A(46) Autorité compétente pour le contrôle des signatures
@@ -669,7 +671,6 @@ Destruction
 Art. 92 Fin du contrôle
 1 Le contrôle est arrêté lorsque le nombre de signatures reconnues valables atteint le chiffre exigé par la constitution de la République et canton de Genève, du 14 octobre 2012, pour
 le dépôt d’un référendum ou d’une initiative. (53)
-
 2 Le Conseil d’Etat constate par arrêté le résultat du contrôle prévu en cas de référendum ou d’initiative. Cet arrêté est publié dans la Feuille d’avis officielle. (9)
 Art. 92A(53) Examen de la validité de l’initiative populaire cantonale
 1 Le Conseil d’Etat se prononce sur la validité de l’initiative populaire cantonale au plus tard 4 mois après la constatation de son aboutissement.
@@ -704,20 +705,13 @@ Art. 96(53) Majorité relative
 La majorité relative est le nombre entier immédiatement supérieur à celui des suffrages obtenus par chacun des autres candidats à la même élection.
 Art. 97(9)
 Art. 98(53)
-Art. 99 Absence de liste
-1 En cas d’absence de liste, les citoyens éligibles qui ont obtenu le plus grand nombre de suffrages sont déclarés élus.
-Egalité des suffrages
-
-2 En cas d’égalité des suffrages, le citoyen éligible le plus âgé est élu.
-Candidats de même âge
-
-3 En cas d’égalité des suffrages entre candidats du même âge, il est procédé au tirage au sort par les soins de la chancellerie d’Etat.
-Non-acceptation
-
-4 Le citoyen élu selon le présent article peut, dans les 8 jours qui suivent la publication des résultats de l’élection, faire savoir qu’il n’accepte pas ce mandat. (53)
-Art. 100 (9) Second tour
-1 Si un second tour de scrutin est nécessaire pour compléter l’élection, il a lieu dans les 5 semaines suivant le premier tour.
-2 Dans ce second tour, seuls peuvent déposer une liste les partis politiques, autres associations ou groupements qui ont participé au premier tour.
+Art. 99(64) Egalité des suffrages
+En cas d’égalité des suffrages, il est procédé à un tirage au sort public par les soins de la chancellerie d’Etat.
+Art. 100 (64) Second tour
+1 Si un second tour de scrutin est nécessaire pour compléter l’élection, il a lieu dans les 3 semaines suivant le premier tour. A titre exceptionnel, si le nombre élevé de candidatures ne
+permet pas l’organisation du scrutin dans le délai précité, le second tour peut avoir lieu dans les 5 semaines suivant le premier tour.
+2 Dans ce second tour, seuls peuvent déposer une liste les partis politiques, autres associations ou groupements qui ont participé au premier tour. La dénomination de la liste doit être
+identique à celle utilisée lors du premier tour ou correspondre strictement au regroupement de plusieurs listes du premier tour.
 Art. 100A(53) Vacance en cours de mandat
 1 En cas de vacance en cours de mandat, le nouveau magistrat est élu jusqu’à la fin de la période administrative concernée. Le Conseil d’Etat fixe la date d’entrée en fonction.
 2 Une élection complémentaire n’est toutefois pas organisée si une seule vacance se produit dans les 6 mois avant la fin de la période administrative. L’article 119 est réservé.
@@ -746,14 +740,13 @@ Art. 104 Présentation du bulletin de vote
 L’élection des maires et des adjoints se fait sur le même bulletin qui précise à quelle fonction chaque candidat est présenté.
 Art. 105 (53)
 Art. 106 Incompatibilité pour cause de parenté
+
 1 Ne peuvent être élus simultanément dans une même commune aux fonctions de conseiller administratif, de maire et d’adjoint : des conjoints, des partenaires enregistrés, des parents
 en ligne directe, des frères et des sœurs, ainsi que des alliés au premier degré.(37)
 2 En cas d’incompatibilité, le candidat ayant obtenu le plus de suffrages est élu.
-
-3 En cas d’égalité des voix, le candidat le plus âgé est élu.
-4 En cas d’égalité de suffrages entre candidats du même âge, il est procédé à un tirage au sort par les soins de la chancellerie d’Etat.
-5 Le Conseil d’Etat déclare d’office démissionnaire le conseiller administratif, maire ou adjoint qui se trouve dans un cas d’inéligibilité ou d’incompatibilité et qui n’a pas de lui-même
-démissionné.(46)
+3 En cas d’égalité de voix, il est procédé à un tirage au sort public par les soins de la chancellerie d’Etat. (64)
+4 Le Conseil d’Etat déclare d’office démissionnaire le conseiller administratif, maire ou adjoint qui se trouve dans un cas d’inéligibilité ou d’incompatibilité et qui n’a pas de lui-même
+démissionné.(64)
 
 § 4(53)
 [Art. 107, 108, 109, 110, 111, 112, 113, 114](53)
@@ -825,9 +818,9 @@ Art. 123 (17) Liste de candidats
 2 Les listes de candidats doivent être signées par 20 employeurs ou salariés éligibles, appartenant au même groupe professionnel et déposées le lundi avant midi 5 semaines au moins
 avant le jour du scrutin.
 3 Les listes de candidats doivent porter le nom d’un candidat au moins et être accompagnées de l’acceptation écrite de chaque candidat.
+
 4 Les listes sont pourvues d’un numéro d’ordre selon la date de leur dépôt.
 5 Le candidat qui ne veut pas être maintenu sur une liste doit en informer, par écrit, le service des votations et élections (34), au plus tard 2 jours après le dépôt des listes de candidats
-
 (mercredi à midi). Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel au plus tard 3 jours après le dépôt des listes de candidats (jeudi à midi).
 Art. 124 (17) Bulletins
 Par bulletins, il faut comprendre :
@@ -901,9 +894,9 @@ Lorsque, dans un groupe professionnel, le nombre de juges s’avère insuffisant
 président ou le vice-président du groupe concerné en informe le Conseil d’Etat, lequel peut décider, après consultation des organisations professionnelles, de procéder à un scrutin
 complémentaire.
 Art. 140 (17) Fin de la fonction de prud’hommes
+
 1 La fonction de prud’hommes prend fin, sous réserve de l’âge limite fixé par la loi sur l’organisation judiciaire, du 26 septembre 2010 (44) :
 a) lorsque le titulaire employeur ou salarié :
-
 1° a subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur,
 2° est tombé en faillite ou a été l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur;
 b) lorsque le titulaire employeur devient salarié ou inversement.
@@ -973,15 +966,13 @@ Art. 162 Listes apparentées
 aux articles 160 et 161.
 Art. 163 Elus
 1 Lorsque le nombre de sièges auquel chaque liste a droit est connu, les candidats de cette liste qui ont réuni le plus grand nombre de suffrages sont proclamés élus.
-2 En cas d’égalité de suffrages entre candidats d’une même liste, le candidat le plus âgé est élu.
-3 En cas d’égalité de suffrages entre candidats du même âge, il est procédé à un tirage au sort par les soins de la chancellerie d’Etat.
+2 En cas d’égalité de suffrages entre candidats d’une même liste, il est procédé à un tirage au sort public par les soins de la chancellerie d’Etat. (64)
 Art. 164 (9) Sièges non pourvus lors d’élections générales
 1 Si une liste obtient plus de sièges qu’elle n’a présenté de candidats, les signataires de celle-ci sont seuls admis à déposer une nouvelle liste. Celle-ci doit comprendre un nombre de
 candidats égal à celui des sièges restant à pourvoir et être approuvée par la majorité des signataires de la liste initiale.
 Election tacite
 
 2 Les candidats sont déclarés élus sans scrutin.
-
 Election complémentaire
 
 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt, ils perdent leur droit prioritaire et un scrutin a lieu selon la procédure qui règle les élections générales.
@@ -1021,10 +1012,9 @@ Ne peuvent être élus simultanément dans un même Conseil municipal, plus de 2
 plus de 2 frères et soeurs.
 Art. 176 Détermination du candidat élu en cas d’incompatibilité
 1 Si des candidats se trouvent dans un cas d’incompatibilité prévu à l’article 175, est élu celui qui obtient le plus grand nombre de suffrages nominatifs.
-2 En cas d’égalité des suffrages, le candidat le plus âgé est élu.
-3 En cas d’égalité des suffrages entre candidats du même âge, il est procédé à un tirage au sort par les soins de la chancellerie d’Etat.
-4 Les candidats non élus prennent rang parmi les remplaçants éventuels.
-5 Si un cas d’incompatibilité se présente en dehors d’une élection générale entre membres du Conseil municipal et un remplaçant éventuel, ce dernier ne peut pas être élu.
+2 En cas d’égalité des suffrages, il est procédé à un tirage au sort public par les soins de la chancellerie d’Etat. (64)
+3 Les candidats non élus prennent rang parmi les remplaçants éventuels. (64)
+4 Si un cas d’incompatibilité se présente en dehors d’une élection générale entre membres du Conseil municipal et un remplaçant éventuel, ce dernier ne peut pas être élu. (64)
 Art. 177 Démission en cas d’inéligibilité ou d’incompatibilité
 Le Conseil d’Etat déclare d’office démissionnaire le conseiller municipal qui se trouve dans un cas d’inéligibilité ou d’incompatibilité et qui ne s’est pas démis de ses fonctions.
 
@@ -1288,6 +1278,10 @@ a. : 53/4, 98, 103/5, 103/6, 105, § 4 de la section 2 du chap. II du titre II, 
 
 62. n.t. : 142/1 phr. 1
 63. n.t. : 180
+64. n. : 24/9, (d. : 25/5 >> 25/6) 25/5, 25/7, 58/3;
+n.t. : 19/3, 23/2c, 23/2d, 24/1b, 24/8, 25/3, 25/4, 54, 58/2, 65/1b, 66/3, 82/2b, 99, 100, 106/3, 163/2, 176/2;
+a. : 106/4 (d. : 106/5 >> 106/4), 163/3, 176/3 ( d. : 176/4-5 >> 176/3-4)
 
 13.03.2014 01.06.2014
 11.04.2014 14.06.2014
+06.06.2014 06.09.2014
