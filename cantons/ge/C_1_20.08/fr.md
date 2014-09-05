@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 20.08"
 title: "Règlement concernant l'exonération partielle des écolages aux élèves des écoles accréditées pour l'enseignement de la musique, de la rythmique, de la danse et du théâtre"
 lang: "fr"
-version: "2013-07-31"
-source: "https://www.lexfind.ch/tolv/175528/fr"
+version: "2014-09-06"
+source: "https://www.lexfind.ch/tolv/175529/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31432"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ du 5 septembre 2012
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur l’instruction publique, du 6 novembre 1940;
 vu la loi sur les bourses et prêts d’études, du 17 décembre 2009;
-vu la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005, (1)
+vu la loi sur le revenu déterminant unifié, du 19 mai 2005, (2)
 arrête :
 Art. 1 Principe
 Les élèves réguliers des écoles accréditées pour l'enseignement de la musique, de la rythmique, de la danse et du théâtre ont droit à l'exonération partielle des écolages, aux
@@ -47,7 +47,7 @@ Art. 5 Exonération partielle
 L'exonération partielle est égale à 90% du montant des écolages.
 Art. 6 (1) Calcul du droit à l'exonération
 1 Le calcul du droit à l'exonération est fondé sur le revenu déterminant unifié.
-2 Les limites de revenus sont exprimées en francs, calculées en application de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005.
+2 Les limites de revenus sont exprimées en francs, calculées en application de la loi sur le revenu déterminant unifié, du 19 mai 2005. (2)
 3 La limite du barème du revenu du groupe familial est fixée à 50 332 F, montant auquel s’ajoutent 8 393 F :
 a) par responsable légal (mère ou père) dont les revenus sont retenus pour l'application du barème;
 b) pour le conjoint ou le partenaire enregistré du responsable légal;
@@ -99,7 +99,12 @@ vigueur
 
 31.07.2013
 
+27.08.2014
+
+06.09.2014
+
 Modifications :
 1. n. : 3°cons.;
 n.t. : 4, 6;
 a. : 7 ( d. : 8-12 >> 7-11)
+2. n.t. : 3°cons., 6/2
