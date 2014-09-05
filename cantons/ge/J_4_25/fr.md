@@ -3,14 +3,14 @@ jurisdiction: "GE"
 number: "J 4 25"
 title: "Loi sur les prestations complémentaires cantonales"
 lang: "fr"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/180077/fr"
+version: "2014-09-06"
+source: "https://www.lexfind.ch/tolv/180080/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31908"
 format: "pdf"
 ---
 
 Loi sur les prestations complémentaires
-cantonales (48) (b)
+cantonales (b)
 (LPCC)
 
 J 4 25
@@ -48,10 +48,10 @@ b) et qui sont au bénéfice d'une rente de l'assurance-vieillesse et survivants
 reçoivent sans interruption pendant au moins 6 mois une indemnité journalière de l'assurance-invalidité;(41)
 c) ou qui ont droit à des prestations complémentaires fédérales sans être au bénéfice d’une rente de l’assurance-vieillesse et survivants ou de l’assurance-invalidité;
 d) et qui répondent aux autres conditions de la présente loi. (35)
-2 Le requérant suisse, le requérant ressortissant de l'un des Etats membres de l'Association européenne de libre-échange ou de l'Union européenne, auquel l'Accord sur la libre
-circulation des personnes, conclu entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, (ci-après : ALCP) s'applique, doit avoir
-été domicilié en Suisse ou sur le territoire d'un Etat membre de l'Association européenne de libre-échange ou de l'Union européenne auquel l'ALCP s'applique et y avoir résidé
-effectivement 5 ans durant les 7 années précédant la demande prévue à l'article 10. (43)
+2 Le requérant suisse, le requérant ressortissant de l'un des Etats membres de l'Association européenne de libre-échange ou de l'Union européenne, auquel l'accord entre la
+Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation des personnes, du 21 juin 1999 (ci-après : ALCP),
+s'applique, doit avoir été domicilié en Suisse ou sur le territoire d'un Etat membre de l'Association européenne de libre-échange ou de l'Union européenne auquel l'ALCP s'applique et y
+avoir résidé effectivement 5 ans durant les 7 années précédant la demande prévue à l'article 10.(43)
 3 Le requérant étranger, le réfugié ou l’apatride doit avoir été domicilié dans le canton de Genève et y avoir résidé effectivement, sans interruption, durant les 10 années précédant la
 demande prévue à l’article 10. (36)
 4 Les personnes qui ont choisi au moment de la retraite un capital de prévoyance professionnelle en lieu et place d’une rente et qui l’ont consacré à un autre but que celui de la
@@ -297,6 +297,7 @@ Art. 37 Service(45)
 1 Le service (45) est l'organe d'exécution de la présente loi. (40)
 2 Il reçoit et examine les demandes. Il fixe et verse les prestations.
 3 Il procède à l’information la plus large possible auprès des intéressés.
+4 Il est rattaché au dispositif du revenu déterminant unifié, selon la loi sur le revenu déterminant unifié, du 19 mai 2005. (49)
 Art. 38 Décisions du service(45)
 1 Les décisions du service (45) sont écrites et motivées. Elles mentionnent expressément dans quel délai, sous quelle forme et auprès de quelle autorité il peut être formé une
 opposition.(40)
@@ -328,8 +329,8 @@ Art. 41(41) Ressources
 Les ressources nécessaires au versement des prestations et subventions allouées en vertu de la présente loi et de la loi sur les prestations fédérales complémentaires à l’assurancevieillesse et survivants et à l'assurance-invalidité, du 14 octobre 1965, sont portées chaque année au budget de l’Etat.
 
 Chapitre II(48) Voies de droit, remise, assistance juridique gratuite, suspension des délais
-Art. 42(38) Opposition
 
+Art. 42(38) Opposition
 1 Les décisions prises par le service (45) peuvent être attaquées, dans un délai de 30 jours suivant leur notification, par la voie de l'opposition auprès de l'autorité qui les a rendues, à
 l'exception des décisions d'ordonnancement de la procédure.
 2 L'opposition doit être motivée et contenir des conclusions. Elle peut être écrite ou orale. Le règlement d'exécution fixe la procédure. (40)
@@ -523,6 +524,8 @@ n.t. : intitulé de la loi, 1, 1A, 2 (note), titre III, 38/4;
 a. : titre II
 b. changement de la référence de la loi (anc. J 7 15)
 01.11.2012
+49. n. : 37/4
+05.06.2014
 
 01.01.1970
 01.03.1969
@@ -583,3 +586,4 @@ b. changement de la référence de la loi (anc. J 7 15)
 01.11.2012
 
 01.11.2012
+06.09.2014
