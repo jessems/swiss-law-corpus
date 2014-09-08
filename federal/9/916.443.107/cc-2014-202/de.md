@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/202"
 title: "Verordnung des BLV vom 9. April 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2014-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/202/20140808/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-202-20140808-de-pdf-a.pdf"
+version: "2014-09-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/202/20140909/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-202-20140909-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Afrikanischen Schweinepest aus bestimmten
 Mitgliedstaaten der Europäischen Union
-vom 9. April 2014 (Stand am 8. August 2014)
+vom 9. April 2014 (Stand am 9. September 2014)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -42,8 +42,7 @@ Einfuhr von lebenden Schweinen
 verboten.
 2 In Abweichung von Absatz 1 ist die Einfuhr von lebenden Schweinen aus den in
 
-Anhang Ziffer 1 aufgeführten Gebieten vom Verbot ausgenommen, wenn die
-Bedingungen von Artikel 6 Absatz 2 des Durchführungsbeschlusses 2014/178/EU3
+Anhang Ziffer 1 aufgeführten Gebieten vom Verbot ausgenommen, wenn die Bedingungen von Artikel 6 Absatz 2 des Durchführungsbeschlusses 2014/178/EU3
 erfüllt sind.
 3 Die Einfuhren von lebenden Schweinen nach Absatz 2 müssen von einer Gesund-
 
@@ -207,40 +206,311 @@ Betroffene Mitgliedstaaten und Gebiete
 1
 1.1
 
-Risiko hervorgerufen durch eine gewisse Nähe
-zu der mit der Afrikanischen Schweinepest infizierten
-Wildschweinpopulation
+Risiko hervorgerufen durch eine gewisse Nähe zu der mit der
+Afrikanischen Schweinepest infizierten Wildschweinpopulation
+Estland
+
+Die folgenden Gebiete in Estland:
+–
+
+Põlvamaa maakond;
+
+–
+
+Valgamaa maakond;
+
+–
+
+Võrumaa maakond;
+
+–
+
+Abja vald;
+
+–
+
+Häädemeeste vald;
+
+–
+
+Halliste vald;
+
+–
+
+Karksi vald;
+
+–
+
+Kõpu vald;
+
+–
+
+Paikuse vald;
+
+–
+
+Paistu vald;
+
+–
+
+Saarde vald;
+
+–
+
+Surju vald;
+
+–
+
+Tahkuranna vald;
+
+–
+
+Tarvastu vald.
+
+1.2
+
+Lettland
+
+Die folgenden Gebiete in Lettland:
+
+10
+
+4
+
+–
+
+Aizkraukles novads;
+
+–
+
+Alojas novads;
+
+–
+
+Alūksnes novads;
+
+–
+
+Amatas novads;
+
+–
+
+Apes novads;
+
+–
+
+Baltinavas novads;
+
+–
+
+Balvu novads;
+Fassung gemäss Ziff. I der V des BLV vom 8. Sept. 2014, in Kraft seit 9. Sept. 2014
+(AS 2014 2859).
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
+–
+
+Cēsu novads;
+
+–
+
+Gulbenes novads;
+
+–
+
+Ikšķiles novads;
+
+–
+
+Inčukalna novads;
+
+–
+
+Jaunjelgavas novads;
+
+–
+
+Jaunpiepalgas novads;
+
+–
+
+Ķeguma novads;
+
+–
+
+Kocēnu novads;
+
+–
+
+Krimuldas novads;
+
+–
+
+Lielvārdes novads;
+
+–
+
+Līgatnes novads;
+
+–
+
+Limbažu novads;
+
+–
+
+Mālpils novads;
+
+–
+
+Mazsalacas novads;
+
+–
+
+Neretas novads;
+
+–
+
+Ogres novads;
+
+–
+
+Pārgaujas novads;
+
+–
+
+Priekuļu novads;
+
+–
+
+Raunas novads;
+
+–
+
+Ropažu novads;
+
+–
+
+Rugāju novads;
+
+–
+
+Salacgrīvas novads;
+
+–
+
+Sējas novads;
+
+–
+
+Siguldas novads;
+
+–
+
+Skrīveru novads;
+
+–
+
+Smiltenes novads;
+
+–
+
+Vecpiebalgas novads;
+
+–
+
+Vecumnieku novads;
+
+–
+
+Viesītes novads;
+
+–
+
+Viļakas novads;
+
+–
+
+Valmiera republikas pilsēta.
+
+916.443.107
+
+5
+
+916.443.107
+
+1.3
+
+Landwirtschaftliche Produktion
+
 Litauen
 
 Die folgenden Gebiete in Litauen:
 –
 
-im Bezirk Marijampolė die Gemeinden Kalvarija, Marijampolė und Kazlų
-Rūda;
+Biržai rajono savivaldybe;
 
 –
 
-im Bezirk Kaunas die Gemeinden Prienai und Birštonas;
+Jonava rajono savivaldybe;
 
 –
 
-im Bezirk Vilnius die Gemeinden Trakai und Elektrėnai, die Stadtgemeinde
-Vilnius sowie Vilnius und Švenčionys;
+Kaišiadorys rajono savivaldybe;
 
 –
 
-im Bezirk Utena die Gemeinden Molėtai, Utena, Zarasai und Visaginas.
+Kaunas rajono savivaldybe;
 
-1.2
+–
+
+Kedainiai rajono savivaldybe;
+
+–
+
+Kupiškis rajono savivaldybe;
+
+–
+
+Panevežys rajono savivaldybe;
+
+–
+
+Prienai rajono savivaldybe;
+
+–
+
+Birštonas savivaldybe;
+
+–
+
+Kazlu Ruda savivaldybe;
+
+–
+
+Marijampole savivaldybe;
+
+–
+
+Kalvarija savivaldybe;
+
+–
+
+Kaunas miesto savivaldybe;
+
+–
+
+Panevežys miesto savivaldybe.
+
+1.4
 
 Polen
 
 Die folgenden Gebiete in Polen:
-In der Wojwodschaft Podlaskie:
+In der Województwo Podlaskie:
 
-10
-
-4
+6
 
 –
 
@@ -252,291 +522,337 @@ die Stadt Białystok;
 
 –
 
-die Gemeinden Suwałki, Szypliszki und Raczki im Bezirk Suwalski;
+die Gemeinden Wiżajny, Rutka-Tartak, Szypliszki, Jeleniewo, Suwałki und
+Raczki im Powiat Suwalski;
+
+–
+
+die Gemeinden Krasnopol und Puńsk im Powiat Sejneński;
 
 –
 
 die Gemeinden Augustów mit der Stadt Augustów, Nowinka, Sztabin und
-Bargłów Kościelny im Bezirk Augustowski;
+Bargłów Kościelny im Powiat Augustowski;
 
 –
 
-die Gemeinden Krasnopol und Puńsk im Bezirk Sejneński;
+der Powiat Moniecki;
 
 –
 
-die Gemeinden Goniądz, Jasionówka, Jaświły, Knyszyn, Krypno und Mońki
-im Bezirk Moniecki;
-
-–
-
-die Gemeinden Suchowola und Korycin im Bezirk Sokólski;
+die Gemeinden Suchowola und Korycin im Powiat Sokólski;
 
 –
 
 die Gemeinden Choroszcz, Juchnowiec Kościelny, Suraż, Turośń Kościelna,
-Tykocin, Zabłudów und Dobrzyniewo Duże im Bezirk Białostocki;
+Tykocin, Zabłudów, Łapy, Poświętne, Zawady und Dobrzyniewo Duże im
+Powiat Białostocki;
 
 –
 
-die Gemeinden Bielsk Podlaski mit der Stadt Bielsk Podlaski, Orla und
-Wyszki im Bezirk Bielski;
+der Powiat Bielski;
 
 –
 
-die Gemeinden Narew, Narewka, Białowieża, Czyże, Dubicze Cerkiewne
-und Hajnówka mit der Stadt Hajnówka im Bezirk Hajnowski.
-
-Bereinigt gemäss Ziff. I der V des BLV vom 7. Aug. 2014, in Kraft seit 8. Aug. 2014
-(AS 2014 2503).
+der Powiat Hajnówski;
 
 Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
 Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
-1.3
-
 916.443.107
+
+–
+
+die Gemeinden Grodzisk, Dziadkowice und Milejczyce im Powiat Siemiatycki;
+
+–
+
+die Gemeinde Rutki im Powiat Zambrowski;
+
+–
+
+die Gemeinden Kobylin-Borzymy, Kulesze Kościelne, Sokoły,Wysokie Mazowieckie mit der Stadt Wysokie Mazowieckie, Nowe Piekuty, Szepietowo,
+Klukowo und Ciechanowiec im Powiat Wysokomazowiecki.
+
+2
+
+Risiko hervorgerufen durch die mit dem Virus der
+Afrikanischen Schweinepest infizierte Wildschweinpopulation
+
+2.1
 
 Lettland
 
 Die folgenden Gebiete in Lettland:
 –
 
-der gesamte Bezirk Mazsalaca;
+Aknīstes novads;
 
 –
 
-der gesamte Bezirk Aloja;
+Cesvaines novads;
 
 –
 
-der gesamte Bezirk Kocēni und die Stadt Valmiera;
+Ērgļu novads;
 
 –
 
-der gesamte Bezirk Priekuļi;
+Ilūkstes novads;
 
 –
 
-im Bezirk Rauna die Gemeinde Rauna;
+Jēkabpils republikas pilsēta;
 
 –
 
-der gesamte Bezirk Smiltene;
+Jēkabpils novads;
 
 –
 
-der gesamte Bezirk Ape;
+Kokneses novads;
 
 –
 
-im Bezirk Ludza die Gemeinden Cirma, Pureņi, Ņukši, Isnauda, Pilda, Nirza
-und Briģi;
+Krustpils novads;
 
 –
 
-der gesamte Bezirk Cibla;
+Līvānu novads;
 
 –
 
-im Bezirk Rēzekne die Gemeinden Stoļerova, Griškāni, Čornaja, Lūznava,
-Malta, Feimaņi, Silmala, Ozolaine, Ozolmuiža und Sakstagala;
+Lubānas novads;
 
 –
 
-im Bezirk Viļāni die Gemeinden Sokolki und Viļāni;
+Madonas novads;
 
 –
 
-im Bezirk Riebiņi die Gemeinden Riebiņi, Rušona, Silajāņi, Galēni und Stabulnieki;
+Pļaviņu novads;
 
 –
 
-der gesamte Bezirk Preiļi;
+Salas novads;
 
 –
 
-im Bezirk Līvāni die Gemeinde Sutri;
+Varakļānu novads.
 
-–
+2.2
 
-der gesamte Bezirk Vārkava;
-
-–
-
-im Bezirk Daugavpils die Gemeinden Dubna, Višķi, Ambeļi, Biķernieki,
-Naujene, Saliena, Vecsaliena, Skrudaliena, Demene, Laucesa, Tabore, Maļinovas, Kalupe und Vabole.
-
-1.4
-
-Estland
-
-Die folgenden Gebiete in Estland:
-–
-
-im Kreis Viljandi die Gemeinden Karksi und Abja (einschliesslich der Stadt
-Moisakula);
-
-–
-
-im Kreis Valga die Gemeinden Põdrala, Helme, Puka, Hummuli, Õru, Palupera, Otepää, Tõlliste, Karula, Taheva und Sangaste sowie die Städte Valga
-und Tõrva;
-
-–
-
-im Kreis Võru die Gemeinden Urvaste, Antsla, Mõniste und Varstu.
-
-5
-
-916.443.107
-
-2
-2.1
-
-Landwirtschaftliche Produktion
-
-Risiko hervorgerufen durch das Vorhandensein des Virus
-der Afrikanischen Schweinepest in der
-Wildschweinpopulation
 Litauen
 
 Die folgenden Gebiete in Litauen:
-a)
+–
 
-in der Region Vilnius (Apskritis):
-– der Landkreis Šalčininkai;
+Alytus apskritis;
 
-b)
+–
 
-in der Region Alytus (Apskritis):
-– der Landkreis Lazdijai, der Landkreis Varėna, der Landkreis Alytus, die
-Stadtgemeinde Alytus und die Gemeinde Druskininkai.
+Anykšciai rajono savivaldybe;
 
-2.2
+–
+
+Rokiškis rajono savivaldybe;
+
+–
+
+Šalcininkai rajono savivaldybe;
+
+–
+
+Širvintos rajono savivaldybe;
+7
+
+916.443.107
+–
+
+Trakai rajono savivaldybe;
+
+–
+
+Ukmerge rajono savivaldybe;
+
+–
+
+Vilnius rajono savivaldybe;
+
+–
+
+Elektrenai savivaldybe;
+
+–
+
+Vilnius miesto savivaldybe.
+
+2.3
+
+Landwirtschaftliche Produktion
 
 Polen
 
 Die folgenden Gebiete in Polen:
-In der Wojwodschaft Podlaskie:
+In der Województwo Podlaskie:
 –
 
-die Gemeinden Giby und Sejny mit der Stadt Sejny im Bezirk Sejneński;
-
-–
-
-die Gemeinden Lipsk und Płaska im Bezirk Augustowski;
+die Gemeinden Giby und Sejny mit der Stadt Sejny im Powiat Sejneński;
 
 –
 
-die Gemeinden Czarna Białostocka, Gródek, Supraśl, Wasilków und
-Michałowo im Bezirk Białostocki;
+die Gemeinden Lipsk und Płaska im Powiat Augustowski;
+
+–
+
+die Gemeinden Czarna Białostocka, Gródek, Supraśl, Wasilków und Michałowo im Powiat Białostocki;
 
 –
 
 die Gemeinden Dąbrowa Białostocka, Janów, Krynki, Kuźnica, Nowy
-Dwór, Sidra, Sokółka und Szudziałowo im Bezirk Sokólski.
-
-2.3
-
-Lettland
-
-Die folgenden Gebiete in Lettland:
-–
-
-der gesamte Bezirk Rūjiena;
-
-–
-
-im Bezirk Naukšēni die Gemeinde Ķoņi;
-
-–
-
-im Bezirk Burtnieki die Gemeinden Vecate, Matīši, Burtnieki und Valmiera;
-
-–
-
-der gesamte Bezirk Beverīna;
-
-–
-
-im Bezirk Valka die Gemeinden Vijciems und Zvārtava.
+Dwór, Sidra, Sokółka und Szudziałowo im Powiat Sokólski.
 
 3
 3.1
 
-Risiko hervorgerufen durch das Vorhandensein des Virus
-der Afrikanischen Schweinepest in Schweinebetrieben und in
-der Wildschweinpopulation
+Risiko hervorgerufen durch mit dem Virus der Afrikanischen
+Schweinepest infizierte Schweinehaltungsbetriebe und durch die
+mit diesem Virus infizierte Wildschweinpopulation
 Italien
 
 Die folgenden Gebiete in Italien:
-das gesamte Gebiet Sardiniens.
-
-6
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+Alle Gebiete Sardiniens.
 
 3.2
-
-916.443.107
 
 Lettland
 
 Die folgenden Gebiete in Lettland:
-–
 
-der gesamte Bezirk Zilupe;
-
-–
-
-im Bezirk Ludza die Gemeinden Rundēni und Istra;
+8
 
 –
 
-im Bezirk Rēzekne die Gemeinden Puša, Mākoņkalns und Kaunata;
+der Bezirk Aglona;
 
 –
 
-der gesamte Bezirk Dagda;
+Beverīinas novads;
 
 –
 
-der gesamte Bezirk Aglona;
+Burtnieki novads;
 
 –
 
-der gesamte Bezirk Krāslava;
+Ciblas novads;
 
 –
 
-im Bezirk Valka die Gemeinden Kārķi, Ērģeme und Valka;
+Dagdas novads;
 
 –
 
-der gesamte Bezirk Strenči;
+Daugavpils novads;
 
 –
 
-im Bezirk Burtnieki die Gemeinden Ēvele und Rencēni;
+Kārsavas novads;
 
 –
 
-im Bezirk Naukšēni die Gemeinde Naukšēni.
+Krāslavas novads;
+
+–
+
+Ludzas novads;
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
+–
+
+Naukšēnu novads;
+
+–
+
+Preiļu novads;
+
+–
+
+Rēzeknes novads;
+
+–
+
+Riebiņu novads;
+
+–
+
+Rūjienas novads;
+
+–
+
+Streņču novads;
+
+–
+
+Valkas novads;
+
+–
+
+Vārkavas novads;
+
+–
+
+Viļānu novads;
+
+–
+
+Zilupes novads;
+
+–
+
+Daugavpils republikas pilsēta;
+
+–
+
+Rēzeneke republikas pilsēta.
 
 3.3
+
+916.443.107
 
 Litauen
 
 Die folgenden Gebiete in Litauen:
 –
 
-im Bezirk Utena die Gemeinde Ignalina.
+Ignalina rajono savivaldybe;
 
-7
+–
+
+Moletai rajono savivaldybe;
+
+–
+
+Švencionys rajono savivaldybe;
+
+–
+
+Utena rajono savivaldybe;
+
+–
+
+Zarasai rajono savivaldybe;
+
+–
+
+Visaginas savivaldybe.
+
+9
 
 916.443.107
 
-8
+10
 
 Landwirtschaftliche Produktion
