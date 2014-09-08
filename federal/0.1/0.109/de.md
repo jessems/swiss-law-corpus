@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Übereinkommen vom 13. Dezember 2006 über die Rechte von Menschen mit Behinderungen"
 lang: "de"
-version: "2014-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20140515/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20140515-de-pdf-a.pdf"
+version: "2014-09-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20140909/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20140909-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 20132
 Beitrittsurkunde von der Schweiz hinterlegt am 15. April 2014
 In Kraft getreten für die Schweiz am 15. Mai 2014
 
-(Stand am 15. Mai 2014)
+(Stand am 9. September 2014)
 
 Die Vertragsstaaten dieses Übereinkommens,
 a)
@@ -202,6 +202,7 @@ Würde von Menschen mit Behinderungen sowohl in den Entwicklungsländern als auc
 Beseitigung der tiefgreifenden sozialen Benachteiligung von Menschen mit
 Behinderungen leisten und ihre Teilhabe am bürgerlichen, politischen, wirtschaftlichen, sozialen und kulturellen Leben auf der Grundlage der Chancengleichheit fördern wird;
 haben Folgendes vereinbart:
+
 Art. 1
 
 Zweck
@@ -1618,7 +1619,7 @@ befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 1. Mai 201414
+Geltungsbereich am 9. September 201414
 Vertragsstaaten
 
 Ratifikation
@@ -1631,6 +1632,7 @@ Afghanistan
 Albanien
 Algerien
 Andorra
+Angola
 Argentinien
 Armenien**
 Aserbaidschan*
@@ -1647,6 +1649,7 @@ Bosnien und Herzegowina
 Brasilien
 Bulgarien
 Burkina Faso
+Burundi
 Chile
 China
 Hongkong*
@@ -1664,8 +1667,6 @@ El Salvador*
 Estland*
 Europäische Union*
 Frankreich* **
-Gabun
-Georgien*
 
 18. September 2012 B
 14. April
@@ -1675,6 +1676,8 @@ Georgien*
 4. Dezember 2009
 11. März
 2014
+19. Mai
+2014 B
 2. September 2008
 22. September 2010
 28. Januar
@@ -1702,6 +1705,8 @@ Georgien*
 2012
 23. Juli
 2009
+22. Mai
+2014
 29. Juli
 2008
 1. August
@@ -1734,10 +1739,6 @@ Georgien*
 23. Dezember 2010
 18. Februar
 2010
-1. Oktober
-2007
-13. März
-2014
 
 18. Oktober
 2012
@@ -1748,6 +1749,8 @@ Georgien*
 3. Januar
 2010
 10. April
+2014
+18. Juni
 2014
 2. Oktober
 2008
@@ -1780,6 +1783,8 @@ Georgien*
 2012
 22. August
 2009
+21. Juni
+2014
 28. August
 2008
 31. August
@@ -1813,17 +1818,13 @@ Georgien*
 2011
 20. März
 2010
-3. Mai
-2008
-12. April
-2014
 
 14
 
 30
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2014 1119 und 3269. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.109
 
@@ -1836,10 +1837,15 @@ Beitritt (B)
 
 Inkrafttreten
 
+Gabun
+Georgien*
 Ghana
+Grenada
 Griechenland*
 Guatemala
 Guinea
+Guinea-Bissau
+Guyana
 Haiti
 Honduras
 Indien
@@ -1859,6 +1865,7 @@ Katar
 Kenia
 Kiribati
 Kolumbien
+Kongo (Brazzaville)
 Korea (Süd-)*
 Kroatien
 Kuba
@@ -1875,21 +1882,23 @@ Malediven
 Mali
 Malta*
 Marokko
-Mauretanien
-Mauritius*
-Mazedonien
-Mexiko**
-Moldau
-Mongolei
 
+1. Oktober
+2007
+13. März
+2014
 31. Juli
 2012
+27. August
+2014
 31. Mai
 2012
 7. April
 2009
 8. Februar
 2008
+24. September 2014
+10. September 2014
 23. Juli
 2009 B
 14. April
@@ -1924,6 +1933,7 @@ Mongolei
 27. September 2013 B
 10. Mai
 2011
+2. September 2014
 11. Dezember 2008
 15. August
 2007
@@ -1951,24 +1961,24 @@ Mongolei
 2012
 8. April
 2009
-3. April
-2012 B
-8. Januar
-2010
-29. Dezember 2011
-17. Dezember 2007
-21. September 2010
-13. Mai
-2009 B
 
+3. Mai
+2008
+12. April
+2014
 30. August
 2012
+26. September 2014
 30. Juni
 2012
 7. Mai
 2009
 3. Mai
 2008
+24. Oktober
+2014
+10. Oktober
+2014
 22. August
 2009
 14. Mai
@@ -2004,6 +2014,8 @@ Mongolei
 2013
 9. Juni
 2011
+2. Oktober
+2014
 10. Januar
 2009
 3. Mai
@@ -2032,18 +2044,6 @@ Mongolei
 9. November 2012
 8. Mai
 2009
-3. Mai
-2012
-7. Februar
-2010
-28. Januar
-2012
-3. Mai
-2008
-21. Oktober
-2010
-12. Juni
-2009
 31
 
 0.109
@@ -2057,6 +2057,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Mauretanien
+Mauritius*
+Mazedonien
+Mexiko**
+Moldau
+Mongolei
 Montenegro
 Mosambik
 Myanmar
@@ -2081,7 +2087,7 @@ Philippinen
 Polen*
 Portugal**
 Ruanda
-Rumänien
+Rumänien**
 Russland
 Sambia
 San Marino
@@ -2096,13 +2102,16 @@ Simbabwe
 Singapur*
 Slowakei* **
 Slowenien
-Spanien**
-St. Vincent und die Grenadinen
-Sudan
-Swasiland
-Syrien*
-Südafrika
 
+3. April
+2012 B
+8. Januar
+2010
+29. Dezember 2011
+17. Dezember 2007
+21. September 2010
+13. Mai
+2009 B
 2. November 2009
 30. Januar
 2012
@@ -2165,16 +2174,19 @@ Südafrika
 2010
 24. April
 2008
-3. Dezember 2007
-29. Oktober
-2010 B
-24. April
-2009
-24. September 2012
-10. Juli
-2009
-30. November 2007
 
+3. Mai
+2012
+7. Februar
+2010
+28. Januar
+2012
+3. Mai
+2008
+21. Oktober
+2010
+12. Juni
+2009
 2. Dezember 2009
 29. Februar
 2012
@@ -2250,17 +2262,6 @@ Südafrika
 2010
 24. Mai
 2008
-3. Mai
-2008
-28. November 2010
-24. Mai
-2009
-24. Oktober
-2012
-9. August
-2009
-3. Mai
-2008
 
 32
 
@@ -2275,6 +2276,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Spanien**
+St. Vincent und die Grenadinen
+Sudan
+Swasiland
+Syrien*
+Südafrika
 Tansania
 Thailand*
 Togo
@@ -2293,6 +2300,15 @@ Vereinigte Arabische Emirate
 Vereinigtes Königreich*
 Zypern*
 
+3. Dezember 2007
+29. Oktober
+2010 B
+24. April
+2009
+24. September 2012
+10. Juli
+2009
+30. November 2007
 10. November 2009
 29. Juli
 2008
@@ -2321,6 +2337,17 @@ Zypern*
 27. Juni
 2011
 
+3. Mai
+2008
+28. November 2010
+24. Mai
+2009
+24. Oktober
+2012
+9. August
+2009
+3. Mai
+2008
 10. Dezember 2009
 28. August
 2008
@@ -2362,7 +2389,7 @@ a
 Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden mit Ausnahme jener der
-Schweiz, in der AS nicht veröffentlicht, Die französischen und englischen Texte können
+Schweiz, in der AS nicht veröffentlicht. Die französischen und englischen Texte können
 auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei
 der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereinkommen gilt nicht für Tokelau.
@@ -2376,12 +2403,6 @@ angebracht und bei der Ratifizierung bestätigt hat:
 «Der Schweizerische Bundesrat hat den Vorbehalt geprüft, den die Regierung der
 Republik El Salvador bei der Ratifizierung des Übereinkommens über die Rechte
 von Menschen mit Behinderungen angebracht hat.
-Der Schweizerische Bundesrat ist der Ansicht, dass der Vorbehalt der Verfassung
-der Republik El Salvador den Vorrang vor dem Übereinkommen einräumt. Der
-Schweizerische Bundesrat ist der Ansicht, dass dieser Vorbehalt den Umfang der
-Ausnahmeregelung nicht klar darlegt. Infolgedessen ist der Vorbehalt nicht mit dem
-Ziel und Zweck des Übereinkommens vereinbar. Er ist daher gemäss Artikel 46
-Absatz 1 des Übereinkommens unzulässig.
 
 33
 
@@ -2389,6 +2410,12 @@ Absatz 1 des Übereinkommens unzulässig.
 
 Menschenrechte und Grundfreiheiten
 
+Der Schweizerische Bundesrat ist der Ansicht, dass der Vorbehalt der Verfassung
+der Republik El Salvador den Vorrang vor dem Übereinkommen einräumt. Der
+Schweizerische Bundesrat ist der Ansicht, dass dieser Vorbehalt den Umfang der
+Ausnahmeregelung nicht klar darlegt. Infolgedessen ist der Vorbehalt nicht mit dem
+Ziel und Zweck des Übereinkommens vereinbar. Er ist daher gemäss Artikel 46
+Absatz 1 des Übereinkommens unzulässig.
 Es liegt im gemeinsamen Interesse der Staaten, dass Verträge, deren Vertragspartei
 zu werden sie beschlossen haben, nach Ziel und Zweck auch von allen Vertragsparteien eingehalten werden und dass die Staaten bereit sind, die zur Erfüllung ihrer
 Vertragspflichten notwendigen Gesetzesänderungen vorzunehmen.
@@ -2418,17 +2445,16 @@ entgegen.»
 3) Gegen den Vorbehalt, den Malaysia anlässlich der Ratifizierung angebracht hat:
 «Der Schweizerische Bundesrat hat den Vorbehalt geprüft, den die Regierung Malaysias bei der Ratifizierung des Übereinkommens über die Rechte von Menschen
 mit Behinderungen angebracht hat.
-Der Schweizerische Bundesrat ist der Ansicht, dass der spezifische Vorbehalt zu
-Artikel 15 eine grundlegende Rechtsgarantie betrifft, die Menschen mit Behinderungen zusteht. Infolgedessen ist der Vorbehalt zu Artikel 15 nicht mit dem Ziel und
-Zweck des Übereinkommens vereinbar. Er ist daher gemäss Artikel 46 Absatz 1 des
-Übereinkommens unzulässig.
-
 34
 
 Rechte von Menschen mit Behinderungen. Übereink.
 
 0.109
 
+Der Schweizerische Bundesrat ist der Ansicht, dass der spezifische Vorbehalt zu
+Artikel 15 eine grundlegende Rechtsgarantie betrifft, die Menschen mit Behinderungen zusteht. Infolgedessen ist der Vorbehalt zu Artikel 15 nicht mit dem Ziel und
+Zweck des Übereinkommens vereinbar. Er ist daher gemäss Artikel 46 Absatz 1 des
+Übereinkommens unzulässig.
 Es liegt im gemeinsamen Interesse der Staaten, dass Verträge, deren Vertragspartei
 zu werden sie beschlossen haben, nach Ziel und Zweck auch von allen Vertragsparteien eingehalten werden und dass die Staaten bereit sind, die zur Erfüllung ihrer
 Vertragspflichten notwendigen Gesetzesänderungen vorzunehmen.

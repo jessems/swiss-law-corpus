@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Convenzione del 13 dicembre 2006 sui diritti delle persone con disabilità"
 lang: "it"
-version: "2014-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20140515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20140515-it-pdf-a.pdf"
+version: "2014-09-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20140909/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20140909-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 dicembre 20132
 Strumento di adesione depositato dalla Svizzera il 15 aprile 2014
 Entrata in vigore per la Svizzera il 15 maggio 2014
 
-(Stato 15 maggio 2014)
+(Stato 9 settembre 2014)
 
 Gli Stati parte di questa Convenzione,
 (a) richiamando i principi proclamati nello Statuto delle Nazioni Unite3 che
@@ -42,10 +42,10 @@ di tutti i lavoratori migranti e dei minori e dei membri delle loro famiglie;
 (e) riconoscendo che la disabilità è un concetto in evoluzione e che la disabilità
 è il risultato dell’interazione tra persone con minorazioni e barriere attitudinali ed ambientali, che impedisce la loro piena ed efficace partecipazione
 nella società su base di uguaglianza con gli altri;
+
 RU 2014 1119; FF 2013 575
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dall’originale francese.
 2
 RU 2014 1117
 3
@@ -1240,7 +1240,7 @@ rispettivi Governi, hanno firmato la presente Convenzione.
 
 Diritto dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 1° maggio 201410
+Campo d’applicazione il 9 settembre 201410
 Stati partecipanti
 
 Ratifica
@@ -1250,6 +1250,7 @@ Afghanistan
 Albania
 Algeria
 Andorra
+Angola
 Arabia Saudita
 Argentina
 Armenia**
@@ -1267,6 +1268,7 @@ Bosnia ed Erzegovina
 Brasile
 Bulgaria
 Burkina Faso
+Burundi
 Cambogia
 Canada*
 Capo Verde
@@ -1277,20 +1279,18 @@ Hong Kong*
 Macao
 Cipro*
 Colombia
+Congo (Brazzaville)
 Corea del Sud*
 Costa d’Avorio
 Costa Rica
 Croazia
 Cuba
-Danimarca
-Dominica
-Dominicana, Repubblica
-Ecuador
 
 18 settembre
 11 febbraio
 4 dicembre
 11 marzo
+19 maggio
 24 giugno
 2 settembre
 22 settembre
@@ -1308,6 +1308,7 @@ Ecuador
 1° agosto
 22 marzo
 23 luglio
+22 maggio
 20 dicembre
 11 marzo
 10 ottobre
@@ -1318,15 +1319,12 @@ Ecuador
 1° agosto
 27 giugno
 10 maggio
+2 settembre
 11 dicembre
 10 gennaio
 1° ottobre
 15 agosto
 6 settembre
-24 luglio
-1° ottobre
-18 agosto
-3 aprile
 
 10
 
@@ -1338,6 +1336,7 @@ Entrata in vigore
 2013
 2009
 2014
+2014 A
 2008 A
 2008
 2010
@@ -1355,6 +1354,7 @@ Entrata in vigore
 2008
 2012
 2009
+2014
 2012
 2010
 2011
@@ -1365,20 +1365,18 @@ Entrata in vigore
 2008
 2011
 2011
+2014
 2008
 2014
 2008
 2007
 2007
-2009
-2012
-2009
-2008
 
 18 ottobre
 13 marzo
 3 gennaio
 10 aprile
+18 giugno
 24 luglio
 2 ottobre
 22 ottobre
@@ -1396,6 +1394,7 @@ Entrata in vigore
 31 agosto
 21 aprile
 22 agosto
+21 giugno
 19 gennaio
 10 aprile
 9 novembre
@@ -1406,16 +1405,14 @@ Entrata in vigore
 31 agosto
 27 luglio
 9 giugno
+2 ottobre
 10 gennaio
 9 febbraio
 31 ottobre
 3 maggio
 3 maggio
-23 agosto
-31 ottobre
-17 settembre
-3 maggio
 
+Completa quello in RU 2014 1119 e 3269.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1423,6 +1420,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2013
 2010
 2014
+2014
 2008
 2008
 2010
@@ -1440,6 +1438,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2008
 2012
 2009
+2014
 2013
 2010
 2011
@@ -1450,14 +1449,11 @@ DFAE (www.dfae.admin.ch/trattati).
 2008
 2011
 2011
+2014
 2009
 2014
 2008
 2008
-2008
-2009
-2012
-2009
 2008
 
 0.109
@@ -1469,6 +1465,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Danimarca
+Dominica
+Dominicana, Repubblica
+Ecuador
 Egitto*
 El Salvador*
 Emirati Arabi Uniti
@@ -1485,8 +1485,11 @@ Giappone*
 Gibuti
 Giordania
 Grecia*
+Grenada
 Guatemala
 Guinea
+Guinea-Bissau
+Guyana
 Haiti
 Honduras
 India
@@ -1507,14 +1510,11 @@ Lituania*
 Lussemburgo
 Macedonia
 Malawi
-Malaysia*
-Maldive
-Mali
-Malta*
-Marocco
-Mauritania
-Maurizio*
 
+24 luglio
+1° ottobre
+18 agosto
+3 aprile
 14 aprile
 14 dicembre
 19 marzo
@@ -1531,8 +1531,11 @@ Maurizio*
 18 giugno
 31 marzo
 31 maggio
+27 agosto
 7 aprile
 8 febbraio
+24 settembre
+10 settembre
 23 luglio
 14 aprile
 1° ottobre
@@ -1553,16 +1556,13 @@ Maurizio*
 26 settembre
 29 dicembre
 27 agosto
-19 luglio
-5 aprile
-7 aprile
-10 ottobre
-8 aprile
-3 aprile
-8 gennaio
 
 Entrata in vigore
 
+2009
+2012
+2009
+2008
 2008
 2007
 2010
@@ -1579,8 +1579,11 @@ Entrata in vigore
 2012 A
 2008
 2012
+2014
 2009
 2008
+2014
+2014
 2009 A
 2008
 2007
@@ -1601,14 +1604,11 @@ Entrata in vigore
 2011
 2011
 2009
-2010
-2010
-2008
-2012
-2009
-2012 A
-2010
 
+23 agosto
+31 ottobre
+17 settembre
+3 maggio
 14 maggio
 3 maggio
 18 aprile
@@ -1625,8 +1625,11 @@ Entrata in vigore
 18 luglio
 3 maggio
 30 giugno
+26 settembre
 7 maggio
 3 maggio
+24 ottobre
+10 ottobre
 22 agosto
 14 maggio
 3 maggio
@@ -1647,14 +1650,11 @@ Entrata in vigore
 26 ottobre
 28 gennaio
 26 settembre
-18 agosto
-5 maggio
-7 maggio
-9 novembre
-8 maggio
-3 maggio
-7 febbraio
 
+2009
+2012
+2009
+2008
 2008
 2008
 2010
@@ -1671,8 +1671,11 @@ Entrata in vigore
 2012
 2008
 2012
+2014
 2009
 2008
+2014
+2014
 2009
 2008
 2008
@@ -1693,13 +1696,6 @@ Entrata in vigore
 2011
 2012
 2009
-2010
-2010
-2008
-2012
-2009
-2012
-2010
 29
 
 0.109
@@ -1711,6 +1707,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Malaysia*
+Maldive
+Mali
+Malta*
+Marocco
+Mauritania
+Maurizio*
 Messico**
 Moldova
 Mongolia
@@ -1737,7 +1740,7 @@ Polonia*
 Portogallo**
 Qatar
 Regno Unito*
-Romania
+Romania**
 Ruanda
 Russia
 Saint Vincent e Grenadine
@@ -1749,14 +1752,14 @@ Sierra Leone
 Singapore*
 Siria*
 Slovacchia* **
-Slovenia
-Spagna**
-Sudafrica
-Sudan
-Svezia**
-Svizzera**
-Swaziland
 
+19 luglio
+5 aprile
+7 aprile
+10 ottobre
+8 aprile
+3 aprile
+8 gennaio
 17 dicembre
 21 settembre
 13 maggio
@@ -1795,18 +1798,18 @@ Swaziland
 18 luglio
 10 luglio
 26 maggio
-24 aprile
-3 dicembre
-30 novembre
-24 aprile
-15 dicembre
-15 aprile
-24 settembre
 
 30
 
 Entrata in vigore
 
+2010
+2010
+2008
+2012
+2009
+2012 A
+2010
 2007
 2010
 2009 A
@@ -1845,14 +1848,20 @@ Entrata in vigore
 2013
 2009
 2010
-2008
-2007
-2007
-2009
-2008
-2014 A
-2012
 
+18 agosto
+2010
+5 maggio
+2010
+7 maggio
+2008
+9 novembre 2012
+8 maggio
+2009
+3 maggio
+2012
+7 febbraio
+2010
 3 maggio
 2008
 21 ottobre
@@ -1925,20 +1934,6 @@ Entrata in vigore
 2009
 25 giugno
 2010
-24 maggio
-2008
-3 maggio
-2008
-3 maggio
-2008
-24 maggio
-2009
-14 gennaio
-2009
-15 maggio
-2014
-24 ottobre
-2012
 
 0.109
 
@@ -1949,6 +1944,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Slovenia
+Spagna**
+Sudafrica
+Sudan
+Svezia**
+Svizzera**
+Swaziland
 Tanzania
 Thailandia*
 Togo
@@ -1967,6 +1969,13 @@ Yemen
 Zambia
 Zimbabwe
 
+24 aprile
+3 dicembre
+30 novembre
+24 aprile
+15 dicembre
+15 aprile
+24 settembre
 10 novembre
 29 luglio
 1° marzo
@@ -1992,6 +2001,13 @@ a
 
 Entrata in vigore
 
+2008
+2007
+2007
+2009
+2008
+2014 A
+2012
 2009
 2008
 2011
@@ -2010,6 +2026,13 @@ Entrata in vigore
 2010
 2013 A
 
+24 maggio
+3 maggio
+3 maggio
+24 maggio
+14 gennaio
+15 maggio
+24 ottobre
 10 dicembre
 28 agosto
 31 marzo
@@ -2028,6 +2051,13 @@ Entrata in vigore
 3 marzo
 23 ottobre
 
+2008
+2008
+2008
+2009
+2009
+2014
+2012
 2009
 2008
 2011
@@ -2049,10 +2079,10 @@ Entrata in vigore
 Riserve e dichiarazioni.
 Obiezioni.
 Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU, ad eccezione di
-quelle della Svizzera. I testi in francese e inglese possono essere consultati sul sito
-Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ o possono essere
-richiesti alla Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-La Conv. non si applica alle Tokélaou.
+quelle della Svizzera. I testi in francese e inglese possono essere consultato sul sito
+Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+La Conv. non si applica aTokelau.
 
 Obiezioni
 Svizzera
@@ -2062,18 +2092,18 @@ della firma e confermata al momento della ratifica:
 «Il Consiglio federale svizzero ha esaminato la riserva formulata dal Governo della
 Repubblica di El Salvador al momento della ratifica della Convenzione sui diritti
 delle persone con disabilità.
-Il Consiglio federale svizzero ritiene che la riserva avanzata indichi una preminenza
-della Costituzione della Repubblica di El Salvador rispetto alla Convenzione. Il
-Consiglio federale Svizzero è dell’avviso che detta riserva non precisi in maniera
-chiara la portata della deroga. Di conseguenza, la riserva è incompatibile con
-l’oggetto e lo scopo della Convenzione e, pertanto, inammissibile conformemente
-all’articolo 46 paragrafo 1 di detta Convenzione.
 31
 
 0.109
 
 Diritto dell’uomo e libertà fondamentali
 
+Il Consiglio federale svizzero ritiene che la riserva avanzata indichi una preminenza
+della Costituzione della Repubblica di El Salvador rispetto alla Convenzione. Il
+Consiglio federale Svizzero è dell’avviso che detta riserva non precisi in maniera
+chiara la portata della deroga. Di conseguenza, la riserva è incompatibile con
+l’oggetto e lo scopo della Convenzione e, pertanto, inammissibile conformemente
+all’articolo 46 paragrafo 1 di detta Convenzione.
 È nell’interesse comune degli Stati che l’oggetto e lo scopo degli strumenti cui essi
 hanno deciso di aderire vengano rispettati da tutte le Parti e che gli Stati stessi siano
 disposti a modificare la propria legislazione per adempiere agli obblighi derivanti
@@ -2104,11 +2134,6 @@ Islamica dell’Iran. Tale obiezione non preclude l’entrata in vigore della Co
 3) In relazione alla riserva formulata dalla Malaysia al momento della ratifica:
 «Il Consiglio federale ha esaminato la riserva formulata dal Governo della Malaysia
 al momento della ratifica della Convenzione sui diritti delle persone con disabilità.
-Il Consiglio federale svizzero ritiene che la riserva specifica relativa all’articolo 15
-intacchi una garanzia giuridica fondamentale di cui beneficiano le persone con
-disabilità. Di conseguenza, la riserva all’articolo 15 è incompatibile con l’oggetto e
-lo scopo della Convenzione e, pertanto, inammissibile conformemente all’articolo
-46 paragrafo 1 di detta Convenzione.
 
 32
 
@@ -2116,6 +2141,11 @@ Diritti delle persone con disabilità. Conv.
 
 0.109
 
+Il Consiglio federale svizzero ritiene che la riserva specifica relativa all’articolo 15
+intacchi una garanzia giuridica fondamentale di cui beneficiano le persone con
+disabilità. Di conseguenza, la riserva all’articolo 15 è incompatibile con l’oggetto e
+lo scopo della Convenzione e, pertanto, inammissibile conformemente all’articolo
+46 paragrafo 1 di detta Convenzione.
 È nell’interesse comune degli Stati che l’oggetto e lo scopo degli strumenti cui essi
 hanno deciso di aderire vengano rispettati da tutte le Parti e che gli Stati stessi siano
 disposti a modificare la propria legislazione per adempiere agli obblighi derivanti
