@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Übereinkommen der Vereinten Nationen vom 15. November 2000 gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2013-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20130527/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20130527-de-pdf-a.pdf"
+version: "2014-09-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20140909/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20140909-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20062
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 Für die Schweiz in Kraft getreten am 26. November 2006
 
-(Stand am 27. Mai 2013)
+(Stand am 9. September 2014)
 
 Art. 1
 
@@ -67,10 +67,9 @@ oder dadurch erlangt wurde;
 
 AS 2006 5861; BBl 2005 6693
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden
-Ausgabe dieser Sammlung.
+Amtliche Übersetzung des französischen Originaltexts.
 2
-Art. 1 Abs. 1 Bst. a des BB vom 23. Juni 2006 (AS 2006 5859)
+Art. 1 Abs. 1 Bst. a des BB vom 23. Juni 2006 (AS 2006 5859).
 
 1
 
@@ -139,7 +138,7 @@ b)
 
 in einem Staat begangen wird, jedoch ein massgeblicher Teil ihrer Vorbereitung, Planung, Leitung oder Kontrolle in einem anderen Staat stattfindet;
 
-Grenzüberschreitende organisierte Kriminalität. Übereink.
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
 
@@ -259,7 +258,7 @@ Rechtsvorschriften eine Liste spezifischer Haupttaten enthalten, nehmen in
 die Liste zumindest einen umfassenden Katalog von Straftaten auf, die mit
 organisierten kriminellen Gruppen zusammenhängen;
 
-Grenzüberschreitende organisierte Kriminalität. Übereink.
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
 
@@ -371,7 +370,7 @@ wahrnimmt.
 
 6
 
-Grenzüberschreitende organisierte Kriminalität. Übereink.
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 Art. 9
 
@@ -470,7 +469,7 @@ unterworfen werden.
 
 8
 
-Grenzüberschreitende organisierte Kriminalität. Übereink.
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
 
@@ -573,7 +572,7 @@ Straftaten oder Vermögensgegenstände dem ersuchenden Vertragsstaat zurückzuge
 
 10
 
-Grenzüberschreitende organisierte Kriminalität. Übereink.
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
 
@@ -679,7 +678,7 @@ a)
 
 setzen zum Zeitpunkt der Hinterlegung ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu diesem Übereinkommen den Generalsekretär der Vereinten Nationen davon in Kenntnis, ob sie dieses Übereinkommen als Rechtsgrundlage für die Zusammenarbeit auf dem Gebiet der
 
-Grenzüberschreitende organisierte Kriminalität. Übereink.
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
 
@@ -766,7 +765,7 @@ Vertragsstaat befinden und an der Straftat eine organisierte kriminelle Gruppe m
 
 14
 
-Grenzüberschreitende organisierte Kriminalität. Übereink.
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
 
@@ -898,7 +897,7 @@ von dem sie überstellt wurde, zu verbüssen hat.
 
 Schweiz: Einvernahme
 
-Grenzüberschreitende organisierte Kriminalität. Übereink.
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
 
@@ -995,7 +994,7 @@ wird;
 
 Schweiz: einvernommen
 
-Grenzüberschreitende organisierte Kriminalität. Übereink.
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
 
@@ -1099,7 +1098,7 @@ durch seine zuständigen Behörden in seinem Hoheitsgebiet zum Zweck der wirksam
 den Vertragsstaaten nahe gelegt, falls erforderlich, geeignete zwei- oder mehrseitige
 20
 
-Grenzüberschreitende organisierte Kriminalität. Übereink.
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
 
@@ -1201,7 +1200,7 @@ den Strafverfolgungsbehörden
 (1) Jeder Vertragsstaat trifft geeignete Massnahmen, um Personen, die an organisierten kriminellen Gruppen beteiligt sind oder waren, zu ermutigen:
 22
 
-Grenzüberschreitende organisierte Kriminalität. Übereink.
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
 
@@ -1308,7 +1307,7 @@ mit der wissenschaftlichen und akademischen Fachwelt zu analysieren.
 
 24
 
-Grenzüberschreitende organisierte Kriminalität. Übereink.
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
 
@@ -1427,7 +1426,7 @@ um andere Staaten und gegebenenfalls Finanzinstitutionen dazu zu ermutigen
 und zu bewegen, sich den im Einklang mit diesem Artikel unternommenen
 Anstrengungen anzuschliessen, indem sie insbesondere mehr Ausbildungsprogramme und moderne Ausrüstung für die Entwicklungsländer be-
 
-Grenzüberschreitende organisierte Kriminalität. Übereink.
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
 
@@ -1517,7 +1516,7 @@ Regeln für die Finanzierung der Ausgaben für diese Tätigkeiten).
 
 28
 
-Grenzüberschreitende organisierte Kriminalität. Übereink.
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
 
@@ -1627,7 +1626,7 @@ betreffenden Organisation dieses Übereinkommen nach Absatz 1 unterzeichnet hat.
 Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär der Vereinten Nationen hinterlegt. Eine Organisation der regionalen Wirtschaftsintegration kann ihre Ratifikations-, Annahme- oder Genehmigungsurkunde
 30
 
-Grenzüberschreitende organisierte Kriminalität. Übereink.
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
 
@@ -1724,7 +1723,7 @@ ist, wird beim Generalsekretär der Vereinten Nationen hinterlegt.
 Österreich: Depositär
 Österreich: Das Original
 
-Grenzüberschreitende organisierte Kriminalität. Übereink.
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
 
@@ -1738,7 +1737,7 @@ befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 27. Mai 201312
+Geltungsbereich am 9. September 201412
 Vertragsstaaten
 
 Ratifikation
@@ -1782,6 +1781,9 @@ Macau
 Cook-Inseln
 Costa Rica
 Côte d’Ivoire
+Dänemarka
+Deutschland
+Dominica
 
 24. September 2003
 5. März
@@ -1843,6 +1845,11 @@ Côte d’Ivoire
 2003
 25. Oktober
 2012
+30. September 2003
+14. Juni
+2006
+17. Mai
+2013 B
 
 24. Oktober
 2003
@@ -1895,17 +1902,24 @@ Côte d’Ivoire
 2004
 29. September 2003
 24. November 2012
+30. Oktober
+2003
+14. Juli
+2006
+16. Juni
+2013
 
 12
 
 34
 
-AS 2006 5861, 2007 3751 5193, 2008 4057, 2010 1525, 2011 3309, 2012 1495 5605 und
-2013 1587. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2006 5861, 2007 3751 5193, 2008 4057, 2010 1525, 2011 3309, 2012 1495 5605, 2013
+1587 und 2014 3193. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
+Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
-
-Grenzüberschreitende organisierte Kriminalität. Übereink.
 
 Vertragsstaaten
 
@@ -1915,13 +1929,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Dänemarka
-Deutschland
-Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador*
 El Salvador*
+Eritrea*
 Estland
 Europäische Union*
 Finnland
@@ -1956,12 +1968,11 @@ Kap Verde
 Kasachstan
 Katar*
 Kenia
+Kirgisistan
+Kiribati
+Kolumbien*
+Komoren
 
-30. September 2003
-14. Juni
-2006
-17. Mai
-2013 B
 26. Oktober
 2006
 20. April
@@ -1969,6 +1980,7 @@ Kenia
 17. September 2002
 18. März
 2004
+25. September 2014 B
 10. Februar
 2003
 21. Mai
@@ -2027,19 +2039,21 @@ Kenia
 2008 B
 16. Juni
 2004 B
-
-30. Oktober
+2. Oktober
 2003
-14. Juli
-2006
-16. Juni
-2013
+15. September 2005 B
+4. August
+2004
+25. September 2003 B
+
 25. November 2006
 20. Mai
 2005
 29. September 2003
 17. April
 2004
+25. Oktober
+2014
 29. September 2003
 20. Juni
 2004
@@ -2101,6 +2115,12 @@ Kenia
 2008
 16. Juli
 2004
+1. November 2003
+15. Oktober
+2005
+3. September 2004
+25. Oktober
+2003
 
 35
 
@@ -2116,10 +2136,6 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Kirgisistan
-Kiribati
-Kolumbien*
-Komoren
 Kongo (Kinshasa)
 Kroatien
 Kuba*
@@ -2157,13 +2173,13 @@ Nauru
 Nepal*
 Neuseelandb
 Nicaragua
+Niederlandec
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 
-2. Oktober
-2003
-15. September 2005 B
-4. August
-2004
-25. September 2003 B
 28. Oktober
 2005 B
 24. Januar
@@ -2225,13 +2241,12 @@ Nicaragua
 19. Juli
 2002
 9. September 2002
+26. Mai
+2004
+18. Januar
+2007
+9. September 2010
 
-1. November 2003
-15. Oktober
-2005
-3. September 2004
-25. Oktober
-2003
 27. November 2005
 29. September 2003
 11. März
@@ -2292,12 +2307,23 @@ Nicaragua
 2012
 29. September 2003
 29. September 2003
+25. Juni
+2004
+18. Januar
+2007
+9. September 2010
+
+9. September 2010
+9. September 2010
+
+9. September 2010
+9. September 2010
 
 36
 
-0.311.54
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
-Grenzüberschreitende organisierte Kriminalität. Übereink.
+0.311.54
 
 Vertragsstaaten
 
@@ -2307,12 +2333,6 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Niederlandec
-Aruba
-Curaçao
-Karibische Gebiete (Bonaire,
-Sint Eustatius und Saba)
-Sint Maarten
 Niger
 Nigeria
 Niue
@@ -2338,6 +2358,7 @@ Schweiz
 Senegal
 Serbien
 Seychellen
+Sierra Leone
 Simbabwe
 Singapur*
 Slowakei*
@@ -2345,24 +2366,17 @@ Slowenien
 Spanien*
 Sri Lanka
 St. Kitts und Nevis
+St. Lucia
 St. Vincent und die Grenadinen
 Südafrika*
 Sudan
+Suriname
+Swasiland
+Syrien*
+Tadschikistan
+Tansania
+Thailand*
 
-26. Mai
-2004
-18. Januar
-2007
-9. September 2010
-
-25. Juni
-2004
-18. Januar
-2007
-9. September 2010
-
-9. September 2010
-9. September 2010
 30. September 2004
 28. Juni
 2001
@@ -2405,6 +2419,8 @@ Sudan
 6. September 2001
 22. April
 2003
+12. August
+2014
 12. Dezember 2007
 28. August
 2007
@@ -2416,14 +2432,25 @@ Sudan
 22. September 2006
 21. Mai
 2004
+16. Juli
+2013
 29. Oktober
 2010
 20. Februar
 2004
 10. Dezember 2004
+25. Mai
+2007 B
+24. September 2012
+8. April
+2009
+8. Juli
+2002
+24. Mai
+2006
+17. Oktober
+2013
 
-9. September 2010
-9. September 2010
 30. Oktober
 2004
 29. September 2003
@@ -2464,6 +2491,7 @@ Sudan
 26. November 2003
 29. September 2003
 29. September 2003
+11. September 2014
 11. Januar
 2008
 27. September 2007
@@ -2476,11 +2504,23 @@ Sudan
 2006
 20. Juni
 2004
+15. August
+2013
 28. November 2010
 21. März
 2004
 9. Januar
 2005
+24. Juni
+2007
+24. Oktober
+2012
+8. Mai
+2009
+29. September 2003
+23. Juni
+2006
+16. November 2013
 
 37
 
@@ -2496,15 +2536,12 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Suriname
-Swasiland
-Syrien*
-Tadschikistan
-Tansania
 Timor-Leste
 Togo
+Tonga
 Trinidad und Tobago
 Tschad
+Tschechische Republik
 Tunesien*
 Türkei
 Turkmenistan
@@ -2518,6 +2555,7 @@ Venezuela*
 Vereinigte Arabische Emirate*
 Vereinigte Staaten*
 Vereinigtes Königreich
+Bermudas
 Britische Jungferninseln
 Falklandinseln
 Gibraltar
@@ -2527,21 +2565,15 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
-25. Mai
-2007 B
-24. September 2012
-8. April
-2009
-8. Juli
-2002
-24. Mai
-2006
 9. November 2009 B
 2. Juli
 2004
+3. Oktober
+2014 B
 6. November 2007
 18. August
 2009 B
+24. September 2013
 19. Juni
 2003
 25. März
@@ -2565,6 +2597,8 @@ Zypern
 3. November 2005
 9. Februar
 2006
+5. August
+2014
 17. Mai
 2012
 11. Januar
@@ -2580,20 +2614,14 @@ Zypern
 22. April
 2003
 
-24. Juni
-2007
-24. Oktober
-2012
-8. Mai
-2009
-29. September 2003
-23. Juni
-2006
 9. Dezember 2009
 1. August
 2004
+2. November 2014
 6. Dezember 2007
 17. September 2009
+24. Oktober
+2013
 29. September 2003
 29. September 2003
 27. April
@@ -2616,6 +2644,8 @@ Zypern
 3. Dezember 2005
 11. März
 2006
+5. August
+2014
 16. Juni
 2012
 11. Januar
@@ -2650,7 +2680,7 @@ Das Übereinkommen gilt nicht für Grönland und die Färöer.
 Das Übereinkommen gilt nicht für Tokelau.
 Für das Königreich in Europa.
 
-Grenzüberschreitende organisierte Kriminalität. Übereink.
+Grenzüberschreitende organisierte Kriminalität. Übereink. der Vereinten Nationen
 
 0.311.54
 
