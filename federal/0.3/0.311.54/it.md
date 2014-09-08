@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convenzione delle Nazioni Unite del 15 novembre 2000 contro la criminalità organizzata transnazionale"
 lang: "it"
-version: "2013-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20130527/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20130527-it-pdf-a.pdf"
+version: "2014-09-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20140909/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20140909-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 23 giugno 20062
 Ratificata con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrata in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 27 maggio 2013)
+(Stato 9 settembre 2014)
 
 Art. 1
 
@@ -68,8 +68,7 @@ da un tribunale o altra autorità competente;
 
 RU 2006 5861; FF 2005 5961
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 lett. a del DF del 23 giu. 2006 (RU 2006 5859).
 
@@ -150,7 +149,7 @@ intervento negli affari interni di altri Stati.
 
 2
 
-Criminalità organizzata transnazionale. Conv.
+Criminalità organizzata transnazionale. Conv. delle Nazioni Unite
 
 0.311.54
 
@@ -267,7 +266,7 @@ la conoscenza, l’intenzione o lo scopo, in quanto elementi di un reato di cui
 al paragrafo 1 del presente articolo, possono essere dedotti da circostanze
 obiettive basate su fatti.
 
-Criminalità organizzata transnazionale. Conv.
+Criminalità organizzata transnazionale. Conv. delle Nazioni Unite
 
 Art. 7
 
@@ -360,7 +359,7 @@ responsabili ai sensi del presente articolo siano soggette a sanzioni efficaci, 
 
 6
 
-Criminalità organizzata transnazionale. Conv.
+Criminalità organizzata transnazionale. Conv. delle Nazioni Unite
 
 Art. 11
 
@@ -466,7 +465,7 @@ presente Convenzione ai fini di un’eventuale confisca decretata o dallo Stato 
 
 8
 
-Criminalità organizzata transnazionale. Conv.
+Criminalità organizzata transnazionale. Conv. delle Nazioni Unite
 
 0.311.54
 
@@ -586,7 +585,7 @@ ii) uno di quelli stabiliti ai sensi dell’articolo 6 paragrafo 1 b) ii), della
 di commettere un reato stabilito ai sensi dell’articolo 6 paragrafo 1 a) i)
 o ii) o b) i) della presente Convenzione sul suo territorio.
 
-Criminalità organizzata transnazionale. Conv.
+Criminalità organizzata transnazionale. Conv. delle Nazioni Unite
 
 0.311.54
 
@@ -678,7 +677,7 @@ dell’ordinamento della Parte richiedente.
 
 12
 
-Criminalità organizzata transnazionale. Conv.
+Criminalità organizzata transnazionale. Conv. delle Nazioni Unite
 
 0.311.54
 
@@ -795,7 +794,7 @@ prevista dal presente articolo sulla base del segreto bancario.
 
 14
 
-Criminalità organizzata transnazionale. Conv.
+Criminalità organizzata transnazionale. Conv. delle Nazioni Unite
 
 0.311.54
 
@@ -922,7 +921,7 @@ auspicabile per l’individuo in questione comparire di persona nel territorio d
 Stato Parte richiedente. Gli Stati Parte possono accordarsi perché l’audizione sia
 16
 
-Criminalità organizzata transnazionale. Conv.
+Criminalità organizzata transnazionale. Conv. delle Nazioni Unite
 
 0.311.54
 
@@ -1028,7 +1027,7 @@ territorio tale indagine ha luogo.
 
 18
 
-Criminalità organizzata transnazionale. Conv.
+Criminalità organizzata transnazionale. Conv. delle Nazioni Unite
 
 Art. 20
 
@@ -1141,7 +1140,7 @@ all’indennizzo e al risarcimento alle vittime dei reati trattati nella present
 
 20
 
-Criminalità organizzata transnazionale. Conv.
+Criminalità organizzata transnazionale. Conv. delle Nazioni Unite
 
 0.311.54
 
@@ -1260,7 +1259,7 @@ accademica e scientifica, di tendenze della criminalità organizzata nel proprio
 utilizzate.
 22
 
-Criminalità organizzata transnazionale. Conv.
+Criminalità organizzata transnazionale. Conv. delle Nazioni Unite
 
 0.311.54
 
@@ -1386,7 +1385,7 @@ finanziaria a livello bilaterale, regionale o internazionale.
 
 24
 
-Criminalità organizzata transnazionale. Conv.
+Criminalità organizzata transnazionale. Conv. delle Nazioni Unite
 
 0.311.54
 
@@ -1501,7 +1500,7 @@ e)
 avanzare raccomandazioni per migliorare la presente Convenzione e la sua
 attuazione.
 
-Criminalità organizzata transnazionale. Conv.
+Criminalità organizzata transnazionale. Conv. delle Nazioni Unite
 
 0.311.54
 
@@ -1600,7 +1599,7 @@ rilevante dell’ambito della sua competenza.
 
 28
 
-Criminalità organizzata transnazionale. Conv.
+Criminalità organizzata transnazionale. Conv. delle Nazioni Unite
 
 Art. 37
 
@@ -1688,9 +1687,9 @@ rispettivi Governi, hanno sottoscritto la presente Convenzione.
 
 0.311.54
 
-Criminalità organizzata transnazionale. Conv.
+Criminalità organizzata transnazionale. Conv. delle Nazioni Unite
 
-Campo d’applicazione il 27 maggio 20133
+Campo d’applicazione il 9 settembre 20143
 Stati partecipanti
 
 Ratifica
@@ -1729,6 +1728,7 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina*
@@ -1766,6 +1766,7 @@ Macao
 6 febbraio
 13 maggio
 15 luglio
+24 settembre
 18 agosto
 29 novembre
 23 settembre
@@ -1807,6 +1808,7 @@ Entrata in vigore
 2006
 2002
 2004
+2013
 2009 A
 2004
 2003
@@ -1844,6 +1846,7 @@ Entrata in vigore
 8 marzo
 29 settembre
 14 agosto
+24 ottobre
 17 settembre
 29 dicembre
 23 ottobre
@@ -1881,14 +1884,15 @@ Entrata in vigore
 2006
 2003
 2004
+2013
 2009
 2004
 2003
 2006
 2003
 
-RU 2006 5861, 2007 3751 5193, 2008 4057, 2010 1525, 2011 3309, 2012 1495 5605 e
-2013 1587.
+RU 2006 5861, 2007 3751 5193, 2008 4057, 2010 1525, 2011 3309, 2012 1495 5605,
+2013 1587 e 2014 3193.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1920,6 +1924,7 @@ Ecuador*
 Egitto
 El Salvador*
 Emirati Arabi Uniti*
+Eritrea*
 Estonia
 Etiopia*
 Filippine
@@ -1947,7 +1952,6 @@ India*
 Indonesia*
 Iraq
 Irlanda
-Islanda
 
 22 aprile
 4 agosto
@@ -1964,6 +1968,7 @@ Islanda
 5 marzo
 18 marzo
 7 maggio
+25 settembre
 10 febbraio
 23 luglio
 28 maggio
@@ -1991,7 +1996,6 @@ Islanda
 20 aprile
 17 marzo
 17 giugno
-13 maggio
 
 32
 
@@ -2012,6 +2016,7 @@ Entrata in vigore
 2004
 2004
 2007
+2014 A
 2003
 2007
 2002
@@ -2039,7 +2044,6 @@ Entrata in vigore
 2009
 2008 A
 2010
-2010
 
 29 settembre
 3 settembre
@@ -2056,6 +2060,7 @@ Entrata in vigore
 4 aprile
 17 aprile
 6 giugno
+25 ottobre
 29 settembre
 22 agosto
 29 settembre
@@ -2083,7 +2088,6 @@ Entrata in vigore
 20 maggio
 16 aprile
 17 luglio
-12 giugno
 
 2003
 2004
@@ -2100,6 +2104,7 @@ Entrata in vigore
 2004
 2004
 2007
+2014
 2003
 2007
 2003
@@ -2127,11 +2132,10 @@ Entrata in vigore
 2009
 2008
 2010
-2010
 
 0.311.54
 
-Criminalità organizzata transnazionale. Conv.
+Criminalità organizzata transnazionale. Conv. delle Nazioni Unite
 
 Stati partecipanti
 
@@ -2140,6 +2144,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Islanda
 Israele*
 Italia
 Kazakistan
@@ -2182,8 +2187,8 @@ Nicaragua
 Niger
 Nigeria
 Niue
-Norvegia
 
+13 maggio
 27 dicembre
 2 agosto
 31 luglio
@@ -2226,10 +2231,10 @@ Norvegia
 30 settembre
 28 giugno
 16 luglio
-23 settembre
 
 Entrata in vigore
 
+2010
 2006
 2006
 2008
@@ -2272,8 +2277,9 @@ Entrata in vigore
 2004
 2001
 2012 A
-2003
 
+12 giugno
+2010
 26 gennaio
 2007
 1° settembre 2006
@@ -2344,8 +2350,6 @@ Entrata in vigore
 29 settembre 2003
 15 agosto
 2012
-23 ottobre
-2003
 
 33
 
@@ -2360,6 +2364,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Norvegia
 Nuova Zelandab
 Oman
 Paesi Bassic
@@ -2376,6 +2381,7 @@ Polonia
 Portogallo
 Qatar*
 Regno Unito
+Bermuda
 Cayman, Isole
 Gibilterra
 Isole Falkland
@@ -2388,38 +2394,42 @@ Russia*
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
 San Marino
+Santa Lucia
 Santa Sede*
 São Tomé e Príncipe
 Seicelle
 Senegal
 Serbia
+Sierra Leone
 Singapore*
 Siria*
 Slovacchia*
 Slovenia
 Spagna*
 Sri Lanka
-Stati Uniti*
-Sudafrica*
 
+23 settembre
 19 luglio
 13 maggio
 26 maggio
 18 gennaio
 9 settembre
 
+2003
 2002
 2005 A
 2004
 2007
 2010
 
+23 ottobre
 29 settembre
 12 giugno
 25 giugno
 18 gennaio
 9 settembre
 
+2003
 2003
 2005
 2004
@@ -2436,6 +2446,7 @@ Sudafrica*
 10 maggio
 10 marzo
 9 febbraio
+5 agosto
 17 maggio
 27 novembre
 11 gennaio
@@ -2448,19 +2459,19 @@ Sudafrica*
 21 maggio
 29 ottobre
 20 luglio
+16 luglio
 25 gennaio
 12 aprile
 22 aprile
 27 ottobre
 6 settembre
+12 agosto
 28 agosto
 8 aprile
 3 dicembre
 21 maggio
 1° marzo
 22 settembre
-3 novembre
-20 febbraio
 
 2010
 2010
@@ -2472,6 +2483,7 @@ Sudafrica*
 2004
 2008 A
 2006
+2014
 2012
 2007
 2007
@@ -2484,19 +2496,19 @@ Sudafrica*
 2004
 2010
 2010
+2013
 2012 A
 2006 A
 2003
 2003
 2001
+2014
 2007
 2009
 2003
 2004
 2002
 2006
-2005
-2004
 
 9 settembre
 9 settembre
@@ -2508,6 +2520,7 @@ Sudafrica*
 9 giugno
 9 aprile
 11 marzo
+5 agosto
 16 giugno
 27 novembre
 11 gennaio
@@ -2520,19 +2533,19 @@ Sudafrica*
 20 giugno
 28 novembre
 19 agosto
+15 agosto
 24 febbraio
 12 maggio
 29 settembre
 26 novembre
 29 settembre
+11 settembre
 27 settembre
 8 maggio
 2 gennaio
 20 giugno
 29 settembre
 22 ottobre
-3 dicembre
-21 marzo
 
 2010
 2010
@@ -2544,6 +2557,7 @@ Sudafrica*
 2004
 2008
 2006
+2014
 2012
 2007
 2007
@@ -2556,19 +2570,19 @@ Sudafrica*
 2004
 2010
 2010
+2013
 2012
 2006
 2003
 2003
 2003
+2014
 2007
 2009
 2004
 2004
 2003
 2006
-2005
-2004
 
 34
 
@@ -2576,7 +2590,7 @@ Entrata in vigore
 
 0.311.54
 
-Criminalità organizzata transnazionale. Conv.
+Criminalità organizzata transnazionale. Conv. delle Nazioni Unite
 
 Stati partecipanti
 
@@ -2585,6 +2599,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Stati Uniti*
+Sudafrica*
 Sudan
 Suriname
 Svezia
@@ -2592,8 +2608,10 @@ Svizzera
 Swaziland
 Tagikistan
 Tanzania
+Thailandia*
 Timor-Leste
 Togo
+Tonga
 Trinidad e Tobago
 Tunisia*
 Turchia
@@ -2611,6 +2629,8 @@ Yemen*
 Zambia
 Zimbabwe
 
+3 novembre
+20 febbraio
 10 dicembre
 25 maggio
 30 aprile
@@ -2618,8 +2638,10 @@ Zimbabwe
 24 settembre
 8 luglio
 24 maggio
+17 ottobre
 9 novembre
 2 luglio
+3 ottobre
 6 novembre
 19 giugno
 25 marzo
@@ -2645,6 +2667,8 @@ c
 
 Entrata in vigore
 
+2005
+2004
 2004
 2007 A
 2004
@@ -2652,8 +2676,10 @@ Entrata in vigore
 2012
 2002
 2006
+2013
 2009 A
 2004
+2014 A
 2007
 2003
 2003
@@ -2671,6 +2697,8 @@ Entrata in vigore
 2005 A
 2007
 
+3 dicembre
+21 marzo
 9 gennaio
 24 giugno
 30 maggio
@@ -2678,8 +2706,10 @@ Entrata in vigore
 24 ottobre
 29 settembre
 23 giugno
+16 novembre
 9 dicembre
 1° agosto
+2 novembre
 6 dicembre
 29 settembre
 29 settembre
@@ -2698,14 +2728,18 @@ Entrata in vigore
 11 gennaio
 
 2005
+2004
+2005
 2007
 2004
 2006
 2012
 2003
 2006
+2013
 2009
 2004
+2014
 2007
 2003
 2003

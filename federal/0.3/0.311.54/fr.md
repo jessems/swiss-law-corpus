@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convention des Nations Unies du 15 novembre 2000 contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2013-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20130527/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20130527-fr-pdf-a.pdf"
+version: "2014-09-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20140909/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20140909-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,11 @@ Approuvée par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification suisse déposé le 27 octobre 2006
 Entrée en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 27 mai 2013)
+(Etat le 9
 
 Art. 1
+
+septembre 2014)
 
 Objet
 
@@ -144,7 +146,7 @@ d)
 Elle est commise dans un Etat mais a des effets substantiels dans un autre
 Etat.
 
-Criminalité transnationale organisée. Conv.
+Criminalité transnationale organisée. Conv. des Nations Unies
 
 Art. 4
 
@@ -259,7 +261,7 @@ Chaque Etat partie remet au Secrétaire général de l’Organisation des Nation
 Unies une copie de ses lois qui donnent effet au présent article ainsi qu’une
 copie de toute modification ultérieurement apportée à ces lois ou une description de ces lois et modifications ultérieures;
 
-Criminalité transnationale organisée. Conv.
+Criminalité transnationale organisée. Conv. des Nations Unies
 
 0.311.54
 
@@ -364,7 +366,7 @@ infractions établies conformément aux art. 5, 6, 8 et 23 de la présente Conve
 
 6
 
-Criminalité transnationale organisée. Conv.
+Criminalité transnationale organisée. Conv. des Nations Unies
 
 0.311.54
 
@@ -464,7 +466,7 @@ a)
 Transmet la demande à ses autorités compétentes en vue de faire prononcer
 une décision de confiscation et, si celle-ci intervient, la faire exécuter; ou
 
-Criminalité transnationale organisée. Conv.
+Criminalité transnationale organisée. Conv. des Nations Unies
 
 b)
 
@@ -582,7 +584,7 @@ b)
 
 Lorsque l’infraction est commise par un de ses ressortissants ou par une personne apatride résidant habituellement sur son territoire; ou
 
-Criminalité transnationale organisée. Conv.
+Criminalité transnationale organisée. Conv. des Nations Unies
 
 c)
 
@@ -677,7 +679,7 @@ procès ou de la procédure à l’origine de la demande d’extradition ou de r
 lorsque cet Etat partie et l’Etat partie requérant s’accordent sur cette option et
 12
 
-Criminalité transnationale organisée. Conv.
+Criminalité transnationale organisée. Conv. des Nations Unies
 
 0.311.54
 
@@ -794,7 +796,7 @@ l’Etat partie qui les communique.
 
 14
 
-Criminalité transnationale organisée. Conv.
+Criminalité transnationale organisée. Conv. des Nations Unies
 
 0.311.54
 
@@ -917,7 +919,7 @@ f)
 
 Le but dans lequel le témoignage, les informations ou les mesures sont demandés.
 
-Criminalité transnationale organisée. Conv.
+Criminalité transnationale organisée. Conv. des Nations Unies
 
 0.311.54
 
@@ -1027,7 +1029,7 @@ ou des arrangements bilatéraux ou multilatéraux qui servent les objectifs et l
 dispositions du présent article, leur donnent un effet pratique ou les renforcent.
 18
 
-Criminalité transnationale organisée. Conv.
+Criminalité transnationale organisée. Conv. des Nations Unies
 
 Art. 19
 
@@ -1136,7 +1138,7 @@ manière qui garantisse leur sécurité, notamment à les autoriser à déposer 
 recourant à des techniques de communication telles que les liaisons vidéo ou
 à d’autres moyens adéquats.
 
-Criminalité transnationale organisée. Conv.
+Criminalité transnationale organisée. Conv. des Nations Unies
 
 0.311.54
 
@@ -1244,7 +1246,7 @@ f)
 Echanger des informations et coordonner les mesures administratives et autres prises, comme il convient, pour détecter au plus tôt les infractions visées
 par la présente Convention.
 
-Criminalité transnationale organisée. Conv.
+Criminalité transnationale organisée. Conv. des Nations Unies
 
 0.311.54
 
@@ -1366,7 +1368,7 @@ internationales:
 
 24
 
-Criminalité transnationale organisée. Conv.
+Criminalité transnationale organisée. Conv. des Nations Unies
 
 0.311.54
 
@@ -1472,7 +1474,7 @@ exemple en agissant sur les facteurs qui rendent les groupes socialement margina
 
 26
 
-Criminalité transnationale organisée. Conv.
+Criminalité transnationale organisée. Conv. des Nations Unies
 
 Art. 32
 
@@ -1585,7 +1587,7 @@ l’Organisation des Nations Unies.
 
 28
 
-Criminalité transnationale organisée. Conv.
+Criminalité transnationale organisée. Conv. des Nations Unies
 
 Art. 36
 
@@ -1682,7 +1684,7 @@ article entraîne la dénonciation de tout protocole y relatif.
 
 30
 
-Criminalité transnationale organisée. Conv.
+Criminalité transnationale organisée. Conv. des Nations Unies
 
 Art. 41
 
@@ -1705,7 +1707,7 @@ gouvernements respectifs, ont signé la présente Convention.
 
 Répression de certains délits
 
-Champ d’application le 27 mai 20132
+Champ d’application le 9 septembre 20142
 Etats parties
 
 Ratification
@@ -1749,7 +1751,6 @@ Cap-Vert
 Chili
 Chine*
 Hong Kong
-Macao
 
 24 septembre
 20 février
@@ -1787,7 +1788,6 @@ Macao
 29 novembre
 23 septembre
 27 septembre
-23 septembre
 
 2
 
@@ -1831,7 +1831,6 @@ Entrée en vigueur
 2004
 2003
 2006
-2003
 
 24 octobre
 21 mars
@@ -1869,7 +1868,6 @@ Entrée en vigueur
 29 décembre
 23 octobre
 27 septembre
-23 octobre
 
 2003
 2004
@@ -1907,16 +1905,13 @@ Entrée en vigueur
 2004
 2003
 2006
-2003
 
 RO 2006 5861, 2007 3751 5193, 2008 4057, 2010 1525, 2011 3309, 2012 1495 5605,
-2013 1587.
+2013 1587, 2014 3193.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-0.311.54
-
-Criminalité transnationale organisée. Conv.
+Criminalité transnationale organisée. Conv. des Nations Unies
 
 Etats parties
 
@@ -1925,6 +1920,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Macao
 Chypre
 Colombie*
 Comores
@@ -1940,6 +1936,7 @@ Egypte
 El Salvador*
 Emirats arabes unis*
 Equateur*
+Erythrée*
 Espagne*
 Estonie
 Etats-Unis*
@@ -1966,9 +1963,8 @@ Inde*
 Indonésie*
 Iraq
 Irlande
-Islande
-Israël*
 
+23 septembre
 22 avril
 4 août
 25 septembre
@@ -1984,6 +1980,7 @@ Israël*
 18 mars
 7 mai
 17 septembre
+25 septembre
 1er mars
 10 février
 3 novembre
@@ -2010,11 +2007,12 @@ Israël*
 20 avril
 17 mars
 17 juin
-13 mai
-27 décembre
+
+0.311.54
 
 Entrée en vigueur
 
+2003
 2003
 2004
 2003 A
@@ -2030,6 +2028,7 @@ Entrée en vigueur
 2004
 2007
 2002
+2014 A
 2002
 2003
 2005
@@ -2056,9 +2055,8 @@ Entrée en vigueur
 2009
 2008 A
 2010
-2010
-2006
 
+23 octobre
 29 septembre
 3 septembre
 25 octobre
@@ -2074,6 +2072,7 @@ Entrée en vigueur
 17 avril
 6 juin
 29 septembre
+25 octobre
 29 septembre
 29 septembre
 3 décembre
@@ -2100,9 +2099,8 @@ Entrée en vigueur
 20 mai
 16 avril
 17 juillet
-12 juin
-26 janvier
 
+2003
 2003
 2004
 2003
@@ -2118,6 +2116,7 @@ Entrée en vigueur
 2004
 2007
 2003
+2014
 2003
 2003
 2005
@@ -2144,8 +2143,6 @@ Entrée en vigueur
 2009
 2008
 2010
-2010
-2007
 
 33
 
@@ -2160,6 +2157,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Islande
+Israël*
 Italie
 Jamaïque
 Jordanie
@@ -2201,9 +2200,9 @@ Népal*
 Nicaragua
 Niger
 Nigéria
-Nioué
-Norvège
 
+13 mai
+27 décembre
 2 août
 29 septembre
 22 mai
@@ -2245,13 +2244,13 @@ Norvège
 9 septembre
 30 septembre
 28 juin
-16 juillet
-23 septembre
 
 34
 
 Entrée en vigueur
 
+2010
+2006
 2006
 2003
 2009
@@ -2293,9 +2292,9 @@ Entrée en vigueur
 2002
 2004
 2001
-2012 A
-2003
 
+12 juin
+26 janvier
 1er septembre
 29 octobre
 21 juin
@@ -2337,9 +2336,9 @@ Entrée en vigueur
 29 septembre
 30 octobre
 29 septembre
-15 août
-23 octobre
 
+2010
+2007
 2006
 2003
 2009
@@ -2381,12 +2380,10 @@ Entrée en vigueur
 2003
 2004
 2003
-2012
-2003
+
+Criminalité transnationale organisée. Conv. des Nations Unies
 
 0.311.54
-
-Criminalité transnationale organisée. Conv.
 
 Etats parties
 
@@ -2397,6 +2394,8 @@ succession (S)
 
 Entrée en vigueur
 
+Nioué
+Norvège
 Nouvelle-Zélandeb
 Oman
 Ouganda
@@ -2417,8 +2416,10 @@ Portugal
 Qatar*
 République centrafricaine
 République dominicaine
+République tchèque
 Roumanie
 Royaume-Uni
+Bermudes
 Gibraltar
 Iles Falkland
 Ile de Man
@@ -2430,17 +2431,15 @@ Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Siège*
 Saint-Vincent-et-les Grenadines
+Sainte-Lucie
 Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
-Singapour*
-Slovaquie*
-Slovénie
-Soudan
-Sri Lanka
-Suède
+Sierra Leone
 
+16 juillet
+23 septembre
 19 juillet
 13 mai
 9 mars
@@ -2452,6 +2451,8 @@ Suède
 18 janvier
 9 septembre
 
+2012 A
+2003
 2002
 2005 A
 2005
@@ -2463,6 +2464,8 @@ Suède
 2007
 2010
 
+15 août
+23 octobre
 29 septembre
 12 juin
 8 avril
@@ -2474,6 +2477,8 @@ Suède
 18 janvier
 9 septembre
 
+2012
+2003
 2003
 2005
 2005
@@ -2494,8 +2499,10 @@ Suède
 10 mars
 14 septembre
 26 octobre
+24 septembre
 4 décembre
 9 février
+5 août
 27 novembre
 11 janvier
 1er juin
@@ -2507,16 +2514,12 @@ Suède
 20 juillet
 25 janvier
 29 octobre
+16 juillet
 12 avril
 27 octobre
 6 septembre
 22 avril
-28 août
-3 décembre
-21 mai
-10 décembre
-22 septembre
-30 avril
+12 août
 
 2010
 2010
@@ -2527,8 +2530,10 @@ Suède
 2008 A
 2004 A
 2006
+2013
 2002
 2006
+2014
 2007
 2007
 2012
@@ -2540,16 +2545,12 @@ Suède
 2010
 2012 A
 2010
+2013
 2006 A
 2003
 2001
 2003
-2007
-2003
-2004
-2004
-2006
-2004
+2014
 
 9 septembre
 9 septembre
@@ -2560,8 +2561,10 @@ Suède
 9 avril
 14 octobre
 25 novembre
+24 octobre
 29 septembre
 11 mars
+5 août
 27 novembre
 11 janvier
 1er juillet
@@ -2573,16 +2576,12 @@ Suède
 19 août
 24 février
 28 novembre
+15 août
 12 mai
 26 novembre
 29 septembre
 29 septembre
-27 septembre
-2 janvier
-20 juin
-9 janvier
-22 octobre
-30 mai
+11 septembre
 
 2010
 2010
@@ -2593,8 +2592,10 @@ Suède
 2008
 2004
 2006
+2013
 2003
 2006
+2014
 2007
 2007
 2012
@@ -2606,16 +2607,12 @@ Suède
 2010
 2012
 2010
+2013
 2006
 2003
 2003
 2003
-2007
-2004
-2004
-2005
-2006
-2004
+2014
 
 35
 
@@ -2630,6 +2627,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Singapour*
+Slovaquie*
+Slovénie
+Soudan
+Sri Lanka
+Suède
 Suisse
 Suriname
 Swaziland
@@ -2637,8 +2640,10 @@ Syrie*
 Tadjikistan
 Tanzanie
 Tchad
+Thaïlande*
 Timor-Leste
 Togo
+Tonga
 Trinité-et-Tobago
 Tunisie*
 Turkménistan
@@ -2653,6 +2658,12 @@ Yémen*
 Zambie
 Zimbabwe
 
+28 août
+3 décembre
+21 mai
+10 décembre
+22 septembre
+30 avril
 27 octobre
 25 mai
 24 septembre
@@ -2660,8 +2671,10 @@ Zimbabwe
 8 juillet
 24 mai
 18 août
+17 octobre
 9 novembre
 2 juillet
+3 octobre
 6 novembre
 19 juin
 28 mars
@@ -2682,8 +2695,16 @@ a
 b
 c
 
+36
+
 Entrée en vigueur
 
+2007
+2003
+2004
+2004
+2006
+2004
 2006
 2007 A
 2012
@@ -2691,8 +2712,10 @@ Entrée en vigueur
 2002
 2006
 2009 A
+2013
 2009 A
 2004
+2014 A
 2007
 2003
 2005 A
@@ -2707,6 +2730,12 @@ Entrée en vigueur
 2005 A
 2007
 
+27 septembre
+2 janvier
+20 juin
+9 janvier
+22 octobre
+30 mai
 26 novembre
 24 juin
 24 octobre
@@ -2714,8 +2743,10 @@ Entrée en vigueur
 29 septembre
 23 juin
 17 septembre
+16 novembre
 9 décembre
 1er août
+2 novembre
 6 décembre
 29 septembre
 27 avril
@@ -2730,6 +2761,12 @@ Entrée en vigueur
 24 mai
 11 janvier
 
+2007
+2004
+2004
+2005
+2006
+2004
 2006
 2007
 2012
@@ -2737,8 +2774,10 @@ Entrée en vigueur
 2003
 2006
 2009
+2013
 2009
 2004
+2014
 2007
 2003
 2005
@@ -2758,12 +2797,16 @@ les notifications des Etats parties concernant les autorités centrales, selon l
 ainsi que les notifications aux art. 5, par. 3, art. 16, par. 5, art. 18, par. 14 et art. 31,
 par. 6).
 Les réserves, déclarations et les notifications des Etats parties aux art. mentionnés cidessus, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en
-français et en anglais pourront être consultés à l’adresse du site Internet des Nations
-Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
+français et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
 La convention ne s’applique pas au Groenland et aux Iles Féroé.
 La convention ne s’applique pas à Tokélaou.
 Pour le Royaume en Europe.
+
+Criminalité transnationale organisée. Conv. des Nations Unies
+
+0.311.54
 
 Notification en vertu de l’art 18
 Suisse
@@ -2771,13 +2814,6 @@ L’autorité centrale désignée par la Suisse pour recevoir les demandes d’e
 judiciaire, en application de l’art. 18, par. 13 de cette convention est:
 Office fédéral de la justice
 CH-3003 Berne
-
-36
-
-Criminalité transnationale organisée. Conv.
-
-0.311.54
-
 En application de l’art. 18, par. 14 de cette convention, les demandes d’entraide
 judiciaire et les documents qui y sont joints doivent être adressés à la Suisse en
 même temps que leur traduction certifiée conforme en français, allemand ou italien,
