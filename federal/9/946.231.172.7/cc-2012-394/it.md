@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2014-08-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20140805/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20140805-it-pdf-a.pdf"
+version: "2014-09-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20140910/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20140910-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-dell’8 giugno 2012 (Stato 5 agosto 2014)
+dell’8 giugno 2012 (Stato 10 settembre 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -1340,9 +1340,10 @@ organizzazioni interessate dalle sanzioni finanziarie
 
 26
 
-Non pubblicato nella RU (vedi RU 2013 255 583 1369 3675, 2014 1891 2477). È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36,
-3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi
-> Politica economica esterna > Sanzioni / Embarghi.
+Non pubblicato nella RU (vedi RU 2013 255 583 1369 3675, 2014 1891 2477 2941). È
+possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO,
+Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
 
 Provvedimenti nei confronti della Siria. O
 
@@ -1402,6 +1403,7 @@ Tartufi
 Vini, acquaviti ed altre bevande contenenti alcole di distillazione il cui
 prezzo di vendita è superiore a 65 CHF per litro
 
+6911 10 00,
 29
 
 Sigari e sigaretti il cui prezzo unitario di vendita è superiore a 15 CHF
@@ -1420,6 +1422,8 @@ Monete e banconote non aventi corso legale
 Articoli di coltelleria di metalli preziosi o placcati/ricoperti di metalli
 preziosi
 
+Vasellame di porcellana, di gres, di maiolica o di terraglia, il cui prezzo
+
 Nuovo testo giusta il n. I cpv. 2 dell’O del DFE del 16 lug. 2012, in vigore dal
 18 lug. 2012 (RU 2012 4061).
 
@@ -1434,11 +1438,9 @@ doganale:
 
 Designazione delle merci
 
-6911 10 00,
 ex 6912 00 30,
 ex 6912 00 50
 
-Vasellame di porcellana, di gres, di maiolica o di terraglia, il cui prezzo
 unitario di vendita è superiore a 600 CHF
 
 ex 7009 91 00,
@@ -1496,6 +1498,7 @@ ex 6114,
 ex 6210 20 00,
 ex 6210 30 00,
 ex 6210 40 00,
+ex 6210 50 00,
 
 28
 
@@ -1515,7 +1518,6 @@ Provvedimenti nei confronti della Siria. O
 Voce di tariffa
 doganale:
 
-ex 6210 50 00,
 ex 6211 11 00,
 ex 6211 12 00,
 ex 6211 20,
