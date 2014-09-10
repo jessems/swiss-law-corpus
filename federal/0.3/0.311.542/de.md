@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Zusatzprotokoll vom 15. November 2000 zur Verhütung, Bekämpfung und Bestrafung des Menschenhandels, insbesondere des Frauen- und Kinderhandels zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2013-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20130711/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20130711-de-pdf-a.pdf"
+version: "2014-09-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20140911/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20140911-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20062
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 In Kraft getreten für die Schweiz am 26. November 2006
 
-(Stand am 11. Juli 2013)
+(Stand am 11. September 2014)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -110,7 +110,8 @@ von Zahlungen oder Vorteilen zur Erlangung des Einverständnisses einer
 Person, die Gewalt über eine andere Person hat, zum Zweck der Ausbeutung. Ausbeutung umfasst mindestens die Ausnutzung der Prostitution anderer oder andere Formen sexueller Ausbeutung, Zwangsarbeit oder Zwangsdienstbarkeit, Sklaverei oder sklavereiähnliche Praktiken, Leibeigenschaft
 oder die Entnahme von Organen;
 
-Verhütung, Bekämpfung und Bestrafung des Menschenhandels. Zusatzprotokoll
+Verhütung, Bekämpfung und Bestrafung des Menschenhandels,
+insbesondere des Frauen- und Kinderhandels. Zusatzprotokoll
 
 0.311.542
 
@@ -229,7 +230,8 @@ erleichtert und akzeptiert die Rückkehr dieser Person unter gebührender Berüc
 
 4
 
-Verhütung, Bekämpfung und Bestrafung des Menschenhandels. Zusatzprotokoll
+Verhütung, Bekämpfung und Bestrafung des Menschenhandels,
+insbesondere des Frauen- und Kinderhandels. Zusatzprotokoll
 
 0.311.542
 
@@ -269,7 +271,6 @@ zu schützen, dass sie erneut zu Opfern werden.
 zu ergreifen, um den Menschenhandel zu verhüten und zu bekämpfen.
 (3) Die in Übereinstimmung mit diesem Artikel festgelegten politischen Konzepte,
 Programme und anderen Massnahmen umfassen gegebenenfalls die Zusammenarbeit mit nichtstaatlichen Organisationen, anderen in Betracht kommenden Organisationen und sonstigen Teilen der Zivilgesellschaft.
-
 5
 
 0.311.542
@@ -320,7 +321,8 @@ Informationen übermittelnden Vertragsstaats nach, das ihren Gebrauch Einschrän
 
 6
 
-Verhütung, Bekämpfung und Bestrafung des Menschenhandels. Zusatzprotokoll
+Verhütung, Bekämpfung und Bestrafung des Menschenhandels,
+insbesondere des Frauen- und Kinderhandels. Zusatzprotokoll
 
 Art. 11
 
@@ -367,12 +369,14 @@ Art. 13
 Rechtmässigkeit und Gültigkeit von Dokumenten
 
 Auf Ersuchen eines anderen Vertragsstaats überprüft ein Vertragsstaat in Übereinstimmung mit seinem innerstaatlichen Recht innerhalb eines angemessenen Zeitraums die Rechtmässigkeit und Gültigkeit von Reise- oder Identitätsdokumenten,
-die tatsächlich oder angeblich in seinem Namen ausgestellt wurden und die mutmasslich für den Menschenhandel benutzt werden.
+
 7
 
 0.311.542
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
+
+die tatsächlich oder angeblich in seinem Namen ausgestellt wurden und die mutmasslich für den Menschenhandel benutzt werden.
 
 IV. Schlussbestimmungen
 Art. 14
@@ -406,11 +410,6 @@ gegenüber einem Vertragsstaat, der einen solchen Vorbehalt angebracht hat, durc
 Absatz 2 nicht gebunden.
 (4) Ein Vertragsstaat, der einen Vorbehalt nach Absatz 3 angebracht hat, kann diesen
 Vorbehalt jederzeit durch eine an den Generalsekretär der Vereinten Nationen gerichtete Notifikation zurückziehen.
-Art. 16
-
-Unterzeichnung, Ratifikation, Annahme, Genehmigung und Beitritt
-
-(1) Dieses Protokoll liegt für alle Staaten vom 12. bis 15. Dezember 2000 in Palermo (Italien) und danach bis zum 12. Dezember 2002 am Sitz der Vereinten Nationen in New York zur Unterzeichnung auf.
 
 4
 5
@@ -420,10 +419,16 @@ Unterzeichnung, Ratifikation, Annahme, Genehmigung und Beitritt
 SR 0.142.30
 SR 0.142.301
 
-Verhütung, Bekämpfung und Bestrafung des Menschenhandels. Zusatzprotokoll
+Verhütung, Bekämpfung und Bestrafung des Menschenhandels,
+insbesondere des Frauen- und Kinderhandels. Zusatzprotokoll
+
+Art. 16
 
 0.311.542
 
+Unterzeichnung, Ratifikation, Annahme, Genehmigung und Beitritt
+
+(1) Dieses Protokoll liegt für alle Staaten vom 12. bis 15. Dezember 2000 in Palermo (Italien) und danach bis zum 12. Dezember 2002 am Sitz der Vereinten Nationen in New York zur Unterzeichnung auf.
 (2) Dieses Protokoll liegt auch für Organisationen der regionalen Wirtschaftsintegration zur Unterzeichnung auf, sofern mindestens ein Mitgliedstaat der betreffenden Organisation dieses Protokoll nach Absatz 1 unterzeichnet hat.
 (3) Dieses Protokoll bedarf der Ratifikation, Annahme oder Genehmigung. Die
 Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär der Vereinten Nationen hinterlegt. Eine Organisation der regionalen Wirtschaftsintegration kann ihre Ratifikations-, Annahme- oder Genehmigungsurkunde
@@ -447,7 +452,17 @@ eine von einer Organisation der regionalen Wirtschaftsintegration hinterlegte Ur
 beziehungsweise die dieses Protokoll nach Hinterlegung der vierzigsten entsprechenden Urkunde ratifiziert, annimmt, genehmigt oder ihm beitritt, tritt das Protokoll am dreissigsten Tag nach Hinterlegung der entsprechenden Urkunde durch
 diesen Staat beziehungsweise diese Organisation oder zum Zeitpunkt des Inkrafttretens dieses Protokolls nach Absatz 1 in Kraft, je nachdem, welcher Zeitpunkt der
 spätere ist.
+
+6
+
+Für Österreich (durchgehend): Depositär
+
+9
+
+0.311.542
 Art. 18
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Änderung
 
@@ -455,17 +470,7 @@ Art. 18
 Vertragsstaat des Protokolls eine Änderung vorschlagen und sie beim Generalsekretär der Vereinten Nationen einreichen; dieser leitet die vorgeschlagene Änderung den
 Vertragsstaaten und der Konferenz der Vertragsparteien des Übereinkommens zu,
 damit diese den Vorschlag prüfen und darüber beschliessen können. Die Vertragsstaaten dieses Protokolls, die in der Konferenz der Vertragsparteien zusammentreten,
-bemühen sich nach Kräften um eine Einigung durch Konsens über jede Ände6
-
-Für Österreich (durchgehend): Depositär
-
-9
-
-0.311.542
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-rung. Sind alle Bemühungen um einen Konsens erschöpft und wird keine Einigung
+bemühen sich nach Kräften um eine Einigung durch Konsens über jede Änderung. Sind alle Bemühungen um einen Konsens erschöpft und wird keine Einigung
 erzielt, so ist als letztes Mittel eine Zweidrittelmehrheit der auf der Sitzung der
 Konferenz der Vertragsparteien anwesenden und abstimmenden Vertragsstaaten
 dieses Protokolls erforderlich, um die Änderung zu beschliessen.
@@ -498,9 +503,6 @@ Verwahrer und Sprachen
 (2) Die Urschrift7 dieses Protokolls, dessen arabischer, chinesischer, englischer,
 französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist,
 wird beim Generalsekretär der Vereinten Nationen hinterlegt.
-Zu Urkund dessen haben die unterzeichneten, von ihren Regierungen hierzu gehörig
-befugten Bevollmächtigten dieses Protokoll unterschrieben.
-(Es folgen die Unterschriften)
 
 7
 
@@ -508,11 +510,22 @@ befugten Bevollmächtigten dieses Protokoll unterschrieben.
 
 Für Österreich: Das Original
 
-Verhütung, Bekämpfung und Bestrafung des Menschenhandels. Zusatzprotokoll
+Verhütung, Bekämpfung und Bestrafung des Menschenhandels,
+insbesondere des Frauen- und Kinderhandels. Zusatzprotokoll
 
 0.311.542
 
-Geltungsbereich am 11. Juli 20138
+Zu Urkund dessen haben die unterzeichneten, von ihren Regierungen hierzu gehörig
+befugten Bevollmächtigten dieses Protokoll unterschrieben.
+(Es folgen die Unterschriften)
+
+11
+
+0.311.542
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+Geltungsbereich am 11. September 20148
 Vertragsstaaten
 
 Ratifikation
@@ -521,9 +534,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Afghanistan
 Ägypten
 Albanien
 Algerien*
+Angola
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien
@@ -556,15 +571,17 @@ Dominikanische Republik
 Dschibuti
 Ecuador*
 El Salvador*
-Estland
-Europäische Union*
+Eritrea*
 
+15. August
+2014 B
 5. März
 2004
 21. August
 2002
 9. März
 2004
+19. September 2014 B
 17. Februar
 2010
 7. Februar
@@ -620,15 +637,16 @@ Europäische Union*
 17. September 2002
 18. März
 2004
-12. Mai
-2004
-6. September 2006
+25. September 2014 B
 
+14. September 2014
 4. April
 2004
 25. Dezember 2003
 8. April
 2004
+19. Oktober
+2014
 19. März
 2010
 25. Dezember 2003
@@ -676,21 +694,20 @@ Europäische Union*
 25. Dezember 2003
 17. April
 2004
-11. Juni
-2004
-6. Oktober
-2006
+25. Oktober
+2014
 
 8
 
-AS 2006 5917, 2008 655, 2009 59 3869, 2010 787, 2011 3577, 2012 4145 und
-2013 2465. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+12
 
-11
+AS 2006 5917, 2008 655, 2009 59 3869, 2010 787, 2011 3577, 2012 4145, 2013 2465
+und 2014 3197. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.311.542
 
-Unterdrückung von bestimmten Verbrechen und Vergehen
+Verhütung, Bekämpfung und Bestrafung des Menschenhandels,
+insbesondere des Frauen- und Kinderhandels. Zusatzprotokoll
 
 Vertragsstaaten
 
@@ -700,6 +717,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Estland
+Europäische Union*
 Finnland
 Frankreich
 Gabun
@@ -741,9 +760,10 @@ Laos*
 Lesotho
 Lettland
 Libanon
-Liberia
-Libyen
 
+12. Mai
+2004
+6. September 2006
 7. September 2006
 29. Oktober
 2002
@@ -815,9 +835,11 @@ Libyen
 2004
 5. Oktober
 2005
-22. September 2004 B
-24. September 2004
 
+11. Juni
+2004
+6. Oktober
+2006
 7. Oktober
 2006
 25. Dezember 2003
@@ -886,16 +908,11 @@ Libyen
 24. Juni
 2004
 4. November 2005
-22. Oktober
-2004
-24. Oktober
-2004
-
-12
-
-Verhütung, Bekämpfung und Bestrafung des Menschenhandels. Zusatzprotokoll
+13
 
 0.311.542
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Vertragsstaaten
 
@@ -905,6 +922,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Liberia
+Libyen
 Liechtenstein
 Litauen*
 Luxemburg
@@ -946,8 +965,9 @@ Polen
 Portugal
 Ruanda
 Rumänien
-Russland
 
+22. September 2004 B
+24. September 2004
 20. Februar
 2008
 23. Juni
@@ -995,6 +1015,10 @@ Russland
 18. Januar
 2007
 
+22. Oktober
+2004
+24. Oktober
+2004
 21. März
 2008
 25. Dezember 2003
@@ -1059,8 +1083,6 @@ Russland
 2004
 26. September 2003
 4. Dezember 2002
-26. Mai
-2004
 
 10. Oktober
 2010
@@ -1082,14 +1104,13 @@ Russland
 2004
 25. Dezember 2003
 25. Dezember 2003
-25. Juni
-2004
 
-13
+14
 
 0.311.542
 
-Unterdrückung von bestimmten Verbrechen und Vergehen
+Verhütung, Bekämpfung und Bestrafung des Menschenhandels,
+insbesondere des Frauen- und Kinderhandels. Zusatzprotokoll
 
 Vertragsstaaten
 
@@ -1099,6 +1120,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Russland
 Sambia
 San Marino
 São Tomé und Príncipe
@@ -1108,10 +1130,13 @@ Schweiz
 Senegal
 Serbien
 Seychellen
+Sierra Leone
+Simbabwe*
 Slowakei
 Slowenien
 Spanien
 St. Kitts und Nevis
+St. Lucia
 St. Vincent und die Grenadinen
 Südafrika*
 Suriname
@@ -1119,6 +1144,7 @@ Swasiland
 Syrien*
 Tadschikistan
 Tansania
+Thailand*
 Timor-Leste
 Togo
 Trinidad und Tobago
@@ -1136,6 +1162,8 @@ Vereinigte Staaten*
 Vereinigtes Königreich
 Vietnam*
 
+26. Mai
+2004
 24. April
 2005 B
 20. Juli
@@ -1153,6 +1181,9 @@ Vietnam*
 6. September 2001
 22. Juni
 2004
+12. August
+2014
+13. Dezember 2013 B
 21. September 2004
 21. Mai
 2004
@@ -1160,6 +1191,8 @@ Vietnam*
 2002
 21. Mai
 2004 B
+16. Juli
+2013 B
 29. Oktober
 2010
 20. Februar
@@ -1173,6 +1206,8 @@ Vietnam*
 2002 B
 24. Mai
 2006
+17. Oktober
+2013
 9. November 2009 B
 8. Mai
 2009
@@ -1202,6 +1237,8 @@ Vietnam*
 8. Juni
 2012 B
 
+25. Juni
+2004
 24. Mai
 2005
 19. August
@@ -1216,6 +1253,9 @@ Vietnam*
 25. Dezember 2003
 22. Juli
 2004
+11. September 2014
+12. Januar
+2014
 21. Oktober
 2004
 20. Juni
@@ -1223,6 +1263,8 @@ Vietnam*
 25. Dezember 2003
 20. Juni
 2004
+15. August
+2013
 28. November 2010
 21. März
 2004
@@ -1235,6 +1277,7 @@ Vietnam*
 25. Dezember 2003
 23. Juni
 2006
+16. November 2013
 9. Dezember 2009
 7. Juni
 2009
@@ -1260,9 +1303,11 @@ Vietnam*
 8. Juli
 2012
 
-14
+15
 
-Verhütung, Bekämpfung und Bestrafung des Menschenhandels. Zusatzprotokoll
+0.311.542
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Vertragsstaaten
 
@@ -1282,7 +1327,7 @@ a
 b
 c
 
-0.311.542
+16
 
 Inkrafttreten
 
@@ -1295,15 +1340,7 @@ Inkrafttreten
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Protokoll gilt nicht für die Färöer und für Grönland.
 Das Protokoll gilt nicht für Tokelau.
 Für das Königreich in Europa.
-
-15
-
-0.311.542
-
-16
-
-Unterdrückung von bestimmten Verbrechen und Vergehen

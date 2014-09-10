@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Protocollo addizionale del 15 novembre 2000 della Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la tratta di persone, in particolare di donne e bambini"
 lang: "it"
-version: "2013-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20130711/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20130711-it-pdf-a.pdf"
+version: "2014-09-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20140911/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20140911-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 23 giugno 20062
 Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrato in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 11 luglio 2013)
+(Stato 11 settembre 2014)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
@@ -47,8 +47,7 @@ hanno convenuto quanto segue:
 
 RU 2006 5917; FF 2005 5961
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dall’originale francese.
 2
 Art.1 cpv. 1 lett. b del DF del 23 giu. 2006 (RU 2006 5859).
 3
@@ -127,7 +126,8 @@ d)
 
 «bambino» indica qualsiasi persona al di sotto di 18 anni.
 
-Tratta di persone, in particolare di donne e bambini. Prot. add.
+Prevenire, reprimere e punire la tratta di persone, in particolare di donne
+e bambini. Prot. add.
 
 Art. 4
 
@@ -248,7 +248,8 @@ all’epoca dell’ingresso nel territorio dello Stato Parte d’accoglienza.
 (4) Al fine di facilitare il ritorno della vittima della tratta di persone che non possieda l’adeguata documentazione, lo Stato Parte di cui quella persona è cittadina o
 4
 
-Tratta di persone, in particolare di donne e bambini. Prot. add.
+Prevenire, reprimere e punire la tratta di persone, in particolare di donne
+e bambini. Prot. add.
 
 0.311.542
 
@@ -300,16 +301,18 @@ a)
 se persone che varcano o cercano di varcare un confine internazionale con i
 documenti di viaggio appartenenti ad altre persone, o senza documenti di viaggio, siano autori o vittime della tratta di persone;
 
+5
+
+0.311.542
+
+Repressione di taluni reati
+
 b)
 
 i tipi di documenti di viaggio che hanno usato o tentato di usare le persone
 per varcare un confine internazionale ai fini della tratta di persone; e
-5
 
-0.311.542
 c)
-
-Repressione di taluni reati
 
 i mezzi e i metodi utilizzati dai gruppi criminali organizzati per la tratta di
 persone, compresi il reclutamento e il trasporto delle vittime, gli itinerari e i
@@ -350,7 +353,8 @@ comunicazione.
 
 6
 
-Tratta di persone, in particolare di donne e bambini. Prot. add.
+Prevenire, reprimere e punire la tratta di persone, in particolare di donne
+e bambini. Prot. add.
 
 Art. 12
 
@@ -403,8 +407,7 @@ all’applicazione del presente Protocollo che non può essere risolta tramite l
 negoziale in un lasso di tempo ragionevole, è oggetto, su richiesta di uno di questi
 Stati Parte, di arbitrato. Se, sei mesi dopo la data della richiesta di arbitrato, gli Stati
 Parte non riescono ad accordarsi sull’organizzazione dell’arbitrato, uno qualunque di
-detti Stati Parte può sottoporre la controversia alla Corte Internazionale di Giustizia
-tramite richiesta, conformemente allo Statuto della Corte.
+
 4
 5
 
@@ -417,6 +420,8 @@ RS 0.142.301
 
 Repressione di taluni reati
 
+detti Stati Parte può sottoporre la controversia alla Corte Internazionale di Giustizia
+tramite richiesta, conformemente allo Statuto della Corte.
 (3) Ogni Stato Parte può, al momento della firma, ratifica, accettazione o approvazione del presente Protocollo, o dell’adesione ad esso, dichiarare che non si considera vincolato dal paragrafo 2 del presente articolo. Gli altri Stati Parte non sono
 vincolati dal paragrafo 2 del presente articolo nei confronti di qualsiasi Stato Parte
 che abbia espresso tale riserva.
@@ -456,13 +461,14 @@ di deposito del quarantesimo strumento di ratifica, accettazione, approvazione o
 adesione, salvo che non entrerà in vigore prima dell’entrata in vigore della Convenzione. Ai fini del presente paragrafo, nessuno degli strumenti depositati da una
 organizzazione regionale d’integrazione economica è considerato come strumento
 integrativo degli strumenti già depositati dagli Stati membri di tale organizzazione.
-(2) Per ogni Stato o organizzazione regionale d’integrazione economica che ratificherà, accetterà, o approverà il presente Protocollo o che vi aderirà dopo il deposito
 8
 
-Tratta di persone, in particolare di donne e bambini. Prot. add.
+Prevenire, reprimere e punire la tratta di persone, in particolare di donne
+e bambini. Prot. add.
 
 0.311.542
 
+(2) Per ogni Stato o organizzazione regionale d’integrazione economica che ratificherà, accetterà, o approverà il presente Protocollo o che vi aderirà dopo il deposito
 del quarantesimo strumento relativo, il presente Protocollo entrerà in vigore il trentesimo giorno successivo alla data di deposito da parte di detto Stato o organizzazione dello strumento pertinente o alla data in cui il presente Protocollo entra in
 vigore ai sensi del paragrafo 1 del presente articolo, a seconda della data successiva.
 Art. 18
@@ -497,18 +503,17 @@ Segretario Generale delle Nazioni Unite. Tale denuncia ha efficacia un anno dopo
 data di ricevimento della notifica da parte del Segretario Generale.
 (2) Una organizzazione regionale d’integrazione economica cessa di essere Parte
 del presente Protocollo quando tutti i suoi Stati membri lo hanno denunciato.
-Art. 20
-
-Depositario e lingue
-
-(1) Il Segretario Generale delle Nazioni Unite è il depositario del presente Protocollo.
 
 9
 
 0.311.542
+Art. 20
 
 Repressione di taluni reati
 
+Depositario e lingue
+
+(1) Il Segretario Generale delle Nazioni Unite è il depositario del presente Protocollo.
 (2) L’originale del presente Protocollo, i testi in arabo, cinese, inglese, francese,
 russo e spagnolo facenti tutti ugualmente fede, è depositato presso il Segretario
 Generale delle Nazioni Unite.
@@ -518,11 +523,12 @@ rispettivi Governi, hanno sottoscritto il presente Protocollo.
 
 10
 
-Tratta di persone, in particolare di donne e bambini. Prot. add.
+Prevenire, reprimere e punire la tratta di persone, in particolare di donne
+e bambini. Prot. add.
 
 0.311.542
 
-Campo d’applicazione l’11 luglio 20136
+Campo d’applicazione l’11 settembre 20146
 Stati partecipanti
 
 Ratifica
@@ -530,8 +536,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Afghanistan
 Albania
 Algeria*
+Angola
 Antigua e Barbuda
 Arabia Saudita*
 Argentina
@@ -564,11 +572,11 @@ Cipro
 Colombia*
 Congo (Kinshasa)
 Costa d’Avorio
-Costa Rica
-Croazia
 
+15 agosto
 21 agosto
 9 marzo
+19 settembre
 17 febbraio
 20 luglio
 19 novembre
@@ -601,15 +609,15 @@ Croazia
 4 agosto
 28 ottobre
 25 ottobre
-9 settembre
-24 gennaio
 
 6
 
 Entrata in vigore
 
+2014 A
 2002
 2004
+2014 A
 2010
 2007
 2002
@@ -642,11 +650,11 @@ Entrata in vigore
 2004
 2005 A
 2012 A
-2003
-2003
 
+14 settembre
 25 dicembre
 8 aprile
+19 ottobre
 19 marzo
 19 agosto
 25 dicembre
@@ -679,11 +687,11 @@ Entrata in vigore
 3 settembre
 27 novembre
 24 novembre
-25 dicembre
-25 dicembre
 
+2014
 2003
 2004
+2014
 2010
 2007
 2003
@@ -716,10 +724,9 @@ Entrata in vigore
 2004
 2005
 2012
-2003
-2003
 
-RU 2006 5917, 2008 655, 2009 59 3869, 2010 787, 2011 3577, 2012 4145 e 2013 2465.
+RU 2006 5917, 2008 655, 2009 59 3869, 2010 787, 2011 3577, 2012 4145, 2013 2465 e
+2014 3197.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -736,6 +743,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Costa Rica
+Croazia
 Cuba*
 Danimarcaa
 Dominica
@@ -744,6 +753,7 @@ Ecuador*
 Egitto
 El Salvador*
 Emirati Arabi Uniti*
+Eritrea*
 Estonia
 Etiopia*
 Filippine
@@ -775,9 +785,9 @@ Israele
 Italia
 Kazakistan
 Kenya
-Kirghizistan
-Kiribati
 
+9 settembre
+24 gennaio
 20 giugno
 30 settembre
 17 maggio
@@ -786,6 +796,7 @@ Kiribati
 5 marzo
 18 marzo
 21 gennaio
+25 settembre
 12 maggio
 22 giugno
 28 maggio
@@ -817,13 +828,13 @@ Kiribati
 2 agosto
 31 luglio
 5 gennaio
-2 ottobre
-15 settembre
 
 12
 
 Entrata in vigore
 
+2003
+2003
 2013 A
 2003
 2013 A
@@ -832,6 +843,7 @@ Entrata in vigore
 2004
 2004
 2009 A
+2014 A
 2004
 2012 A
 2002
@@ -863,9 +875,9 @@ Entrata in vigore
 2006
 2008 A
 2005 A
-2003
-2005 A
 
+25 dicembre
+25 dicembre
 20 luglio
 25 dicembre
 16 giugno
@@ -874,6 +886,7 @@ Entrata in vigore
 4 aprile
 17 aprile
 20 febbraio
+25 ottobre
 11 giugno
 22 luglio
 25 dicembre
@@ -905,9 +918,9 @@ Entrata in vigore
 1° settembre
 30 agosto
 4 febbraio
-25 dicembre
-15 ottobre
 
+2003
+2003
 2013
 2003
 2013
@@ -916,6 +929,7 @@ Entrata in vigore
 2004
 2004
 2009
+2014
 2004
 2012
 2003
@@ -947,10 +961,9 @@ Entrata in vigore
 2006
 2008
 2005
-2003
-2005
 
-Tratta di persone, in particolare di donne e bambini. Prot. add.
+Prevenire, reprimere e punire la tratta di persone, in particolare di donne
+e bambini. Prot. add.
 
 0.311.542
 
@@ -963,6 +976,8 @@ successione (S)
 
 Entrata in vigore
 
+Kirghizistan
+Kiribati
 Kuwait
 Laos*
 Lesotho
@@ -1003,8 +1018,9 @@ Aruba
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Panama
-Paraguay
 
+2 ottobre
+15 settembre
 12 maggio
 26 settembre
 24 settembre
@@ -1043,6 +1059,8 @@ Paraguay
 27 luglio
 18 gennaio
 
+2003
+2005 A
 2006 A
 2003 A
 2003
@@ -1081,6 +1099,8 @@ Paraguay
 2005
 2007
 
+25 dicembre
+15 ottobre
 11 giugno
 25 dicembre
 25 dicembre
@@ -1119,6 +1139,8 @@ Paraguay
 26 agosto
 18 gennaio
 
+2003
+2005
 2006
 2003
 2003
@@ -1159,20 +1181,15 @@ Paraguay
 
 10 ottobre
 18 agosto
-22 settembre
 
 2010
-2004
 2004
 
 10 ottobre
 17 settembre
-22 ottobre
 
 2010
 2004
-2004
-
 13
 
 0.311.542
@@ -1186,6 +1203,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Paraguay
 Perù
 Polonia
 Portogallo
@@ -1198,10 +1216,12 @@ Russia
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
 San Marino
+Santa Lucia
 São Tomé e Príncipe
 Seicelle
 Senegal
 Serbia
+Sierra Leone
 Siria*
 Slovacchia
 Slovenia
@@ -1214,6 +1234,7 @@ Svizzera
 Swaziland
 Tagikistan
 Tanzania
+Thailandia*
 Timor-Leste
 Togo
 Trinidad e Tobago
@@ -1224,10 +1245,8 @@ Ucraina
 Ungheria
 Unione Europea*
 Uruguay
-Uzbekistan*
-Venezuela
-Vietnam*
 
+22 settembre
 23 gennaio
 26 settembre
 10 maggio
@@ -1240,10 +1259,12 @@ Vietnam*
 21 maggio
 29 ottobre
 20 luglio
+16 luglio
 23 agosto
 22 giugno
 27 ottobre
 6 settembre
+12 agosto
 8 aprile
 21 settembre
 21 maggio
@@ -1256,6 +1277,7 @@ Vietnam*
 24 settembre
 8 luglio
 24 maggio
+17 ottobre
 9 novembre
 8 maggio
 6 novembre
@@ -1266,14 +1288,12 @@ Vietnam*
 22 dicembre
 6 settembre
 4 marzo
-12 agosto
-13 maggio
-8 giugno
 
 14
 
 Entrata in vigore
 
+2004
 2002
 2003
 2004
@@ -1286,10 +1306,12 @@ Entrata in vigore
 2004 A
 2010
 2010
+2013 A
 2006 A
 2004
 2003
 2001
+2014
 2009
 2004
 2004
@@ -1302,6 +1324,7 @@ Entrata in vigore
 2012
 2002 A
 2006
+2013
 2009 A
 2009
 2007
@@ -1312,10 +1335,8 @@ Entrata in vigore
 2006
 2006
 2005
-2008
-2002
-2012 A
 
+22 ottobre
 25 dicembre
 25 dicembre
 9 giugno
@@ -1328,10 +1349,12 @@ Entrata in vigore
 20 giugno
 28 novembre
 19 agosto
+15 agosto
 22 settembre
 22 luglio
 25 dicembre
 25 dicembre
+11 settembre
 8 maggio
 21 ottobre
 20 giugno
@@ -1344,6 +1367,7 @@ Entrata in vigore
 24 ottobre
 25 dicembre
 23 giugno
+16 novembre
 9 dicembre
 7 giugno
 6 dicembre
@@ -1354,10 +1378,8 @@ Entrata in vigore
 21 gennaio
 6 ottobre
 3 aprile
-11 settembre
-25 dicembre
-8 luglio
 
+2004
 2003
 2003
 2004
@@ -1370,10 +1392,12 @@ Entrata in vigore
 2004
 2010
 2010
+2013
 2006
 2004
 2003
 2003
+2014
 2009
 2004
 2004
@@ -1386,6 +1410,7 @@ Entrata in vigore
 2012
 2003
 2006
+2013
 2009
 2009
 2007
@@ -1396,13 +1421,9 @@ Entrata in vigore
 2007
 2006
 2005
-2008
-2003
-2012
 
-0.311.542
-
-Tratta di persone, in particolare di donne e bambini. Prot. add.
+Prevenire, reprimere e punire la tratta di persone, in particolare di donne
+e bambini. Prot. add.
 
 Stati partecipanti
 
@@ -1411,9 +1432,17 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Uzbekistan*
+Venezuela
+Vietnam*
 Zambia
+Zimbabwe*
 
+12 agosto
+13 maggio
+8 giugno
 24 aprile
+13 dicembre
 
 *
 
@@ -1421,13 +1450,27 @@ a
 b
 c
 
+0.311.542
+
 Entrata in vigore
 
+2008
+2002
+2012 A
 2005 A
+2013 A
 
+11 settembre
+25 dicembre
+8 luglio
 24 maggio
+12 gennaio
 
+2008
+2003
+2012
 2005
+2014
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
@@ -1435,7 +1478,7 @@ può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Uni
 http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Il Prot. non vale per la Groenlandia né per le Isole Faeröer.
-Il Prot. non vale per il Tokelau.
+Il Prot. non vale per Tokelau.
 Per il Regno in Europa.
 
 15
