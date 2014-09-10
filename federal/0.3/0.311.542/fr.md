@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Protocole additionnel du 15 novembre 2000 à la Convention des Nations Unies contre la criminalité transnationale organisée visant à prévenir, réprimer et punir la traite des personnes, en particulier des femmes et des enfants"
 lang: "fr"
-version: "2013-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20130711/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20130711-fr-pdf-a.pdf"
+version: "2014-09-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20140911/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20140911-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification suisse déposé le 27 octobre 2006
 Entré en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 11 juillet 2013)
+(Etat le 11 septembre 2014)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -119,7 +119,8 @@ d)
 
 le terme «enfant» désigne toute personne âgée de moins de 18 ans.
 
-Prévention, répression et punition de la traite des personnes. Prot. add.
+Prévention, répression et punition de la traite des personnes, en particulier
+des femmes et des enfants. Prot. add.
 
 Art. 4
 
@@ -238,7 +239,8 @@ la traite, et il est de préférence volontaire.
 
 4
 
-Prévention, répression et punition de la traite des personnes. Prot. add.
+Prévention, répression et punition de la traite des personnes, en particulier
+des femmes et des enfants. Prot. add.
 
 0.311.542
 
@@ -290,7 +292,6 @@ que des mesures d’ordre éducatif, social ou culturel, notamment par le biais 
 coopération bilatérale et multilatérale, pour décourager la demande qui favorise
 toutes les formes d’exploitation des personnes, en particulier des femmes et des
 enfants, aboutissant à la traite.
-
 5
 
 0.311.542
@@ -346,7 +347,8 @@ en possession des documents de voyage requis pour l’entrée dans l’Etat d’
 
 6
 
-Prévention, répression et punition de la traite des personnes. Prot. add.
+Prévention, répression et punition de la traite des personnes, en particulier
+des femmes et des enfants. Prot. add.
 
 0.311.542
 
@@ -449,7 +451,8 @@ compétence.
 
 8
 
-Prévention, répression et punition de la traite des personnes. Prot. add.
+Prévention, répression et punition de la traite des personnes, en particulier
+des femmes et des enfants. Prot. add.
 
 0.311.542
 
@@ -534,11 +537,12 @@ gouvernements respectifs, ont signé le présent Protocole.
 
 10
 
-Prévention, répression et punition de la traite des personnes. Prot. add.
+Prévention, répression et punition de la traite des personnes, en particulier
+des femmes et des enfants. Prot. add.
 
 0.311.542
 
-Champ d’application le 11 juillet 20135
+Champ d’application le 11 septembre 20145
 Etats parties
 
 Ratification
@@ -546,10 +550,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Afghanistan
 Afrique du Sud*
 Albanie
 Algérie*
 Allemagne
+Angola
 Antigua-et-Barbuda
 Arabie Saoudite*
 Argentine
@@ -580,15 +586,13 @@ Macao
 Chypre
 Colombie*
 Congo (Kinshasa)
-Costa Rica
-Côte d’Ivoire
-Croatie
-Cuba*
 
+15 août
 20 février
 21 août
 9 mars
 14 juin
+19 septembre
 17 février
 20 juillet
 19 novembre
@@ -619,19 +623,17 @@ Cuba*
 6 août
 4 août
 28 octobre
-9 septembre
-25 octobre
-24 janvier
-20 juin
 
 5
 
 Entrée en vigueur
 
+2014 A
 2004
 2002
 2004
 2006
+2014 A
 2010
 2007
 2002
@@ -662,15 +664,13 @@ Entrée en vigueur
 2003
 2004
 2005 A
-2003
-2012 A
-2003
-2013 A
 
+14 septembre
 21 mars
 25 décembre
 8 avril
 14 juillet
+19 octobre
 19 mars
 19 août
 25 décembre
@@ -701,15 +701,13 @@ Entrée en vigueur
 25 décembre
 3 septembre
 27 novembre
-25 décembre
-24 novembre
-25 décembre
-20 juillet
 
+2014
 2004
 2003
 2004
 2006
+2014
 2010
 2007
 2003
@@ -740,12 +738,9 @@ Entrée en vigueur
 2003
 2004
 2005
-2003
-2012
-2003
-2013
 
-RO 2006 5917, 2008 655, 2009 59 3869, 2010 787, 2011 3577, 2012 4145, 2013 2465.
+RO 2006 5917, 2008 655, 2009 59 3869, 2010 787, 2011 3577, 2012 4145, 2013 2465,
+2014 3197.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -762,6 +757,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Costa Rica
+Côte d’Ivoire
+Croatie
+Cuba*
 Danemark a
 Dominique
 Djibouti
@@ -769,6 +768,7 @@ Egypte
 El Salvador*
 Emirats arabes unis*
 Equateur*
+Erythrée*
 Espagne
 Estonie
 Etats-Unis*
@@ -800,12 +800,11 @@ Jamaïque
 Jordanie
 Kazakhstan
 Kenya
-Kirghizistan
-Kiribati
-Koweït
-Laos*
-Lesotho
 
+9 septembre
+25 octobre
+24 janvier
+20 juin
 30 septembre
 17 mai
 20 avril
@@ -813,6 +812,7 @@ Lesotho
 18 mars
 21 janvier
 17 septembre
+25 septembre
 1er mars
 12 mai
 3 novembre
@@ -844,16 +844,15 @@ Lesotho
 11 juin
 31 juillet
 5 janvier
-2 octobre
-15 septembre
-12 mai
-26 septembre
-24 septembre
 
 12
 
 Entrée en vigueur
 
+2003
+2012 A
+2003
+2013 A
 2003
 2013 A
 2005 A
@@ -861,6 +860,7 @@ Entrée en vigueur
 2004
 2009 A
 2002
+2014 A
 2002
 2004
 2005
@@ -892,12 +892,11 @@ Entrée en vigueur
 2009 A
 2008 A
 2005 A
-2003
-2005 A
-2006 A
-2003 A
-2003
 
+25 décembre
+24 novembre
+25 décembre
+20 juillet
 25 décembre
 16 juin
 20 mai
@@ -905,6 +904,7 @@ Entrée en vigueur
 17 avril
 20 février
 25 décembre
+25 octobre
 25 décembre
 11 juin
 3 décembre
@@ -936,12 +936,11 @@ Entrée en vigueur
 11 juillet
 30 août
 4 février
-25 décembre
-15 octobre
-11 juin
-25 décembre
-25 décembre
 
+2003
+2012
+2003
+2013
 2003
 2013
 2005
@@ -949,6 +948,7 @@ Entrée en vigueur
 2004
 2009
 2003
+2014
 2003
 2004
 2005
@@ -980,15 +980,9 @@ Entrée en vigueur
 2009
 2008
 2005
-2003
-2005
-2006
-2003
-2003
 
-Prévention, répression et punition de la traite des personnes. Prot. add.
-
-0.311.542
+Prévention, répression et punition de la traite des personnes, en particulier
+des femmes et des enfants. Prot. add.
 
 Etats parties
 
@@ -997,8 +991,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Kirghizistan
+Kiribati
+Koweït
+Laos*
+Lesotho
 Lettonie
 Liban
 Libéria
@@ -1036,13 +1033,12 @@ Panama
 Paraguay
 Pays-Bas c
 Aruba
-Partie caraïbe (Bonaire,
-Sint Eustatius et Saba)
-Pérou
-Philippines
-Pologne
-Portugal
 
+2 octobre
+15 septembre
+12 mai
+26 septembre
+24 septembre
 25 mai
 5 octobre
 22 septembre
@@ -1081,6 +1077,15 @@ Portugal
 27 juillet
 18 janvier
 
+0.311.542
+
+Entrée en vigueur
+
+2003
+2005 A
+2006 A
+2003 A
+2003
 2004
 2005
 2004 A
@@ -1119,6 +1124,11 @@ Portugal
 2005
 2007
 
+25 décembre
+15 octobre
+11 juin
+25 décembre
+25 décembre
 24 juin
 4 novembre
 22 octobre
@@ -1157,6 +1167,11 @@ Portugal
 26 août
 18 janvier
 
+2003
+2005
+2006
+2003
+2003
 2004
 2005
 2004
@@ -1195,43 +1210,18 @@ Portugal
 2005
 2007
 
-10 octobre
-23 janvier
-28 mai
-26 septembre
-10 mai
-
-2010
-2002
-2002
-2003
-2004
-
-10 octobre
-25 décembre
-25 décembre
-25 décembre
-9 juin
-
-2010
-2003
-2003
-2003
-2004
-
 13
 
 0.311.542
 
-Répression de certains délits
-
 Etats parties
 
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Pérou
+Philippines
+Pologne
+Portugal
 Qatar*
 République centrafricaine
 République dominicaine
@@ -1242,10 +1232,12 @@ Rwanda
 Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines
+Sainte-Lucie
 Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
+Sierra Leone
 Slovaquie
 Slovénie
 Suède
@@ -1256,6 +1248,7 @@ Syrie*
 Tadjikistan
 Tanzanie
 Tchad
+Thaïlande*
 Timor-Leste
 Togo
 Trinité-et-Tobago
@@ -1266,9 +1259,21 @@ Ukraine
 Union européenne*
 Uruguay
 Venezuela
-Vietnam*
-Zambie
 
+14
+
+Répression de certains délits
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+10 octobre
+23 janvier
+28 mai
+26 septembre
+10 mai
 29 mai
 6 octobre
 5 février
@@ -1279,10 +1284,12 @@ Zambie
 21 mai
 20 juillet
 29 octobre
+16 juillet
 23 août
 27 octobre
 6 septembre
 22 juin
+12 août
 21 septembre
 21 mai
 1er juillet
@@ -1293,6 +1300,7 @@ Zambie
 8 juillet
 24 mai
 18 août
+17 octobre
 9 novembre
 8 mai
 6 novembre
@@ -1303,19 +1311,14 @@ Zambie
 6 septembre
 4 mars
 13 mai
-8 juin
-24 avril
-
-*
-
-a
-b
-c
-
-14
 
 Entrée en vigueur
 
+2010
+2002
+2002
+2003
+2004
 2009 A
 2006 A
 2008
@@ -1326,10 +1329,12 @@ Entrée en vigueur
 2004 A
 2010
 2010
+2013 A
 2006 A
 2003
 2001
 2004
+2014
 2004
 2004
 2004
@@ -1340,6 +1345,7 @@ Entrée en vigueur
 2002 A
 2006
 2009 A
+2013
 2009 A
 2009
 2007
@@ -1350,9 +1356,12 @@ Entrée en vigueur
 2006
 2005
 2002
-2012 A
-2005 A
 
+10 octobre
+25 décembre
+25 décembre
+25 décembre
+9 juin
 28 juin
 5 novembre
 6 mars
@@ -1363,10 +1372,12 @@ Entrée en vigueur
 20 juin
 19 août
 28 novembre
+15 août
 22 septembre
 25 décembre
 25 décembre
 22 juillet
+11 septembre
 21 octobre
 20 juin
 31 juillet
@@ -1377,6 +1388,7 @@ Entrée en vigueur
 25 décembre
 23 juin
 17 septembre
+16 novembre
 9 décembre
 7 juin
 6 décembre
@@ -1387,18 +1399,12 @@ Entrée en vigueur
 6 octobre
 3 avril
 25 décembre
-8 juillet
-24 mai
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-Le protocole ne s’applique pas aux Iles Féroé et au Groenland.
-Le protocole ne s’applique pas aux Tokélaou.
-Pour le Royaume en Europe.
-
+2010
+2003
+2003
+2003
+2004
 2009
 2006
 2008
@@ -1409,10 +1415,12 @@ Pour le Royaume en Europe.
 2004
 2010
 2010
+2013
 2006
 2003
 2003
 2004
+2014
 2004
 2004
 2004
@@ -1423,6 +1431,7 @@ Pour le Royaume en Europe.
 2003
 2006
 2009
+2013
 2009
 2009
 2007
@@ -1433,5 +1442,60 @@ Pour le Royaume en Europe.
 2006
 2005
 2003
+
+Prévention, répression et punition de la traite des personnes, en particulier
+des femmes et des enfants. Prot. add.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Vietnam*
+Zambie
+Zimbabwe*
+
+8 juin
+24 avril
+13 décembre
+
+*
+
+a
+b
+c
+
+0.311.542
+
+Entrée en vigueur
+
+2012 A
+2005 A
+2013 A
+
+8 juillet
+24 mai
+12 janvier
+
 2012
 2005
+2014
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+Le protocole ne s’applique pas aux Iles Féroé et au Groenland.
+Le protocole ne s’applique pas à Tokélaou.
+Pour le Royaume en Europe.
+
+15
+
+0.311.542
+
+16
+
+Répression de certains délits
