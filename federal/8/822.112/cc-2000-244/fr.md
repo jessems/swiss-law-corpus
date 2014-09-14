@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Ordonnance 2 du 10 mai 2000 relative à la loi sur le travail (OLT 2) (Dispositions spéciales pour certaines catégories d'entreprises ou de travailleurs)"
 short: "OLT 2"
 lang: "fr"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20131201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20131201-fr-pdf-a.pdf"
+version: "2014-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20140915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20140915-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ relative à la loi sur le travail
 (OLT 2)
 (Dispositions spéciales pour certaines catégories d’entreprises
 ou de travailleurs)
-du 10 mai 2000 (Etat le 1er décembre 2013)
+du 10 mai 2000 (Etat le 15 septembre 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 27 de la loi du 13 mars 1964 sur le travail1 (loi),
@@ -55,18 +55,6 @@ b.
 
 que les conditions fixées à l’art. 28 de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail2 sont remplies.
 
-RO 2000 1623
-1
-RS 822.11
-2
-RS 822.111
-
-1
-
-822.112
-
-Protection des travailleurs
-
 Section 2
 
 Dispositions spéciales
@@ -77,7 +65,18 @@ Application
 
 Les dispositions de la présente section sont applicables aux catégories d’entreprises
 et aux travailleurs visés dans les dispositions de la section 3.
+RO 2000 1623
+1
+RS 822.11
+2
+RS 822.111
+
+1
+
+822.112
 Art. 4
+
+Protection des travailleurs
 
 Dérogations à l’obligation de solliciter une autorisation pour
 le travail de nuit ou du dimanche ainsi que pour le travail continu
@@ -126,20 +125,14 @@ si la semaine de cinq jours est observée en moyenne durant l’année civile.
 
 2 Les travailleurs peuvent être occupés pendant sept jours consécutifs:
 
-a.
-
 3
 
 2
 
+a.
+
 si la durée quotidienne du travail s’inscrivant dans le travail de jour ou le
 travail du soir n’excède pas neuf heures;
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6549).
-
-LF sur le travail. O 2
-
-822.112
 
 b.
 
@@ -151,8 +144,14 @@ c.
 si au minimum 83 heures consécutives de congé sont accordées immédiatement après le septième jour: ces 83 heures comprennent le repos quotidien,
 le repos compensatoire pour le travail dominical et la demi-journée de congé
 hebdomadaire.
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6549).
+
+L sur le travail. O 2
 
 Art. 8
+
+822.112
 
 Travail supplémentaire effectué le dimanche
 
@@ -196,20 +195,6 @@ Durée du travail de nuit
 1 Le travail de nuit ne peut excéder une durée de 9 heures de travail quotidien pour
 
 un travailleur adulte. Il s’inscrit dans un intervalle de 12 heures, pauses comprises. Il
-4
-5
-
-Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3045).
-Introduit par le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6549).
-
-3
-
-822.112
-
-Protection des travailleurs
-
 garantit au travailleur un repos quotidien de 12 heures et un repos hebdomadaire de
 48 heures consécutives.
 2 Le travail de nuit peut s’inscrire dans un intervalle de douze heures s’il est suivi
@@ -218,10 +203,22 @@ d’une période de repos de douze heures au minimum, qu’un endroit pour s’a
 est à disposition et pour autant:
 a.
 
+4
+5
+
 que la durée du travail soit de dix heures au maximum et qu’elle soit en
 grande partie composée de temps de présence; ou
+Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+Introduit par le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6549).
 
+3
+
+822.112
 b.
+
+Protection des travailleurs
 
 que le travail effectif soit de huit heures au maximum; l’intégralité des douze
 heures compte alors comme temps de travail.6
@@ -263,6 +260,12 @@ répartis de manière irrégulière au cours de l’année civile.7
 2 Le travailleur bénéficie d’au moins douze dimanches de congé par année civile. Ils
 
 peuvent être répartis de manière irrégulière au cours de l’année civile, pour autant
+que les semaines sans dimanche de congé comportent, immédiatement à la suite du
+repos quotidien, un repos hebdomadaire de 36 heures consécutives.
+3 Le nombre de dimanches de congé peut être abaissé jusqu’à quatre, pour autant
+
+que la semaine de travail de cinq jours soit observée en moyenne sur l’année civile.
+Ils peuvent être répartis de façon irrégulière au cours de l’année.
 
 6
 7
@@ -274,17 +277,11 @@ Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1e
 Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er août 2013
 (RO 2013 2119).
 
-LF sur le travail. O 2
+L sur le travail. O 2
+
+Art. 13
 
 822.112
-
-que les semaines sans dimanche de congé comportent, immédiatement à la suite du
-repos quotidien, un repos hebdomadaire de 36 heures consécutives.
-3 Le nombre de dimanches de congé peut être abaissé jusqu’à quatre, pour autant
-
-que la semaine de travail de cinq jours soit observée en moyenne sur l’année civile.
-Ils peuvent être répartis de façon irrégulière au cours de l’année.
-Art. 13
 
 Repos compensatoire pour le travail effectué les jours fériés
 
@@ -335,6 +332,14 @@ que les art. 7, al. 2, 8, al. 1, 9, 10, al. 2, 12, al. 2 et 14, al. 1.9
 
 d’apprentissage, de formation et de travail, les maisons de retraite, établissements de
 soins, homes médicalisés, refuges et asiles.
+Art. 17
+
+Entreprises de soins à domicile
+
+1 Est applicable aux entreprises de soins à domicile et aux travailleurs qu’elles
+
+affectent aux tâches de soins et de prise en charge l’art. 4 pour toute la nuit et tout le
+dimanche.
 8
 9
 
@@ -346,16 +351,9 @@ Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1e
 5
 
 822.112
-Art. 17
 
 Protection des travailleurs
 
-Entreprises de soins à domicile
-
-1 Est applicable aux entreprises de soins à domicile et aux travailleurs qu’elles
-
-affectent aux tâches de soins et de prise en charge l’art. 4 pour toute la nuit et tout le
-dimanche.
 2 Sont réputées entreprises de soins à domicile les entreprises dont l’activité consiste
 à exercer des tâches extrahospitalières pour des personnes nécessitant une prise en
 charge et des soins médicaux.
@@ -400,6 +398,8 @@ Cliniques pour animaux
 1 Est applicable aux cliniques pour animaux et aux travailleurs qu’elles affectent à la
 
 prise en charge et aux soins des animaux l’art. 4 pour toute la nuit et tout le dimanche.
+2 Sont réputés cliniques pour animaux les établissements vétérinaires ou apparentés
+dont l’activité réside dans la prise en charge médicale des animaux malades, accidentés ou nécessitant des soins.
 
 10
 11
@@ -411,14 +411,11 @@ ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 654
 Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
 (RO 2004 3045).
 
-LF sur le travail. O 2
-
-822.112
-
-2 Sont réputés cliniques pour animaux les établissements vétérinaires ou apparentés
-dont l’activité réside dans la prise en charge médicale des animaux malades, accidentés ou nécessitant des soins.
+L sur le travail. O 2
 
 Art. 2212
+
+822.112
 
 Jardins et parcs zoologiques ainsi que refuges pour animaux
 
@@ -461,6 +458,10 @@ Entreprises situées en région touristique
 
 touristique et répondant aux besoins spécifiques des touristes, ainsi qu’aux travailleurs qu’elles affectent au service à la clientèle, l’art. 4, al. 2, pour tout le dimanche,
 de même que les art. 8, al. 1, 12, al. 1, et 14, al. 1.17
+2 Sont réputées entreprises situées en région touristique les entreprises situées dans
+
+des stations proposant cures, sports, excursions ou séjours de repos, pour lesquelles
+le tourisme joue un rôle prépondérant tout en étant sujet à de fortes variations saisonnières.
 12
 13
 14
@@ -483,14 +484,9 @@ Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er
 7
 
 822.112
+Art. 26
 
 Protection des travailleurs
-
-2 Sont réputées entreprises situées en région touristique les entreprises situées dans
-
-des stations proposant cures, sports, excursions ou séjours de repos, pour lesquelles
-le tourisme joue un rôle prépondérant tout en étant sujet à de fortes variations saisonnières.
-Art. 26
 
 Kiosques, entreprises de services aux voyageurs et magasins
 de stations-service18
@@ -525,6 +521,11 @@ Entreprises de services dans les gares et les aéroports
 
 de l’art. 27, al. 1ter, de la loi et aux travailleurs qu’elles affectent au service à la
 clientèle l’art. 4, al. 2, pour tout le dimanche, et les art. 8, al. 1, 12, al. 2, et 14, al. 1.
+2 Le
+
+Département fédéral de l’économie, de la formation et de la recherche
+(DEFR)24 désigne les gares et les aéroports visés à l’al. 1. Il applique les critères
+suivants:
 
 18
 19
@@ -532,6 +533,7 @@ clientèle l’art. 4, al. 2, pour tout le dimanche, et les art. 8, al. 1, 12, a
 21
 22
 23
+24
 
 8
 
@@ -547,16 +549,14 @@ Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1e
 (RO 2013 4083).
 Introduit par le ch. I de l’O du 10 mars 2006, en vigueur depuis le 1er avril 2006
 (RO 2006 963).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
-LF sur le travail. O 2
+L sur le travail. O 2
 
 822.112
 
-2 Le
-
-Département fédéral de l’économie, de la formation et de la recherche
-(DEFR)24 désigne les gares et les aéroports visés à l’al. 1. Il applique les critères
-suivants:
 a.
 
 les gares doivent réaliser un chiffre d’affaires annuel d’au moins 20 millions
@@ -609,15 +609,14 @@ Entreprises de transformation de la viande
 qu’elles affectent à la transformation de la viande, à son emballage et à son entreposage l’art. 4 pour la nuit à partir de 2 heures pendant deux jours par semaine et à
 partir de 4 heures les autres jours, et pour le dimanche dès 17 heures, ainsi que les
 art. 12, al. 1, 13 et 14, al. 1.
+2 Sont réputées entreprises de transformation de la viande les entreprises qui ont
 
-24
+pour activité principale la production, la transformation et la valorisation de la
+viande et la préparation de produits carnés.
 
 25
 26
 
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
 (RO 2004 3045).
 Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
@@ -626,14 +625,9 @@ Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2
 9
 
 822.112
+Art. 28
 
 Protection des travailleurs
-
-2 Sont réputées entreprises de transformation de la viande les entreprises qui ont
-
-pour activité principale la production, la transformation et la valorisation de la
-viande et la préparation de produits carnés.
-Art. 28
 
 Entreprises de l’industrie laitière
 
@@ -680,6 +674,11 @@ les art. 5, 6, 7, al. 1, 8, al. 1, 9, 10, al. 3, 11, 12, al. 1, et 13.28
 2 Les art. 6, 7, al. 1, et 8, al. 1, s’appliquent uniquement aux travailleurs intervenant
 
 dans le cadre de productions de longue durée sans interruption.29
+3 L’art. 12, al. 2, est applicable, en lieu et place de l’art. 12, al. 1, aux travailleurs
+
+affectés à la préparation, à la production, à l’enregistrement ou à la diffusion
+d’émissions concernant des manifestations sportives.
+
 27
 28
 29
@@ -693,13 +692,10 @@ Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6549).
 
-LF sur le travail. O 2
+L sur le travail. O 2
 
 822.112
 
-3 L’art. 12, al. 2, est applicable, en lieu et place de l’art. 12, al. 1, aux travailleurs
-affectés à la préparation, à la production, à l’enregistrement ou à la diffusion
-d’émissions concernant des manifestations sportives.
 4 Sont réputées entreprises de radiodiffusion et de télévision les entreprises dont
 
 l’activité consiste à préparer, produire, enregistrer ou diffuser des émissions de radio
@@ -750,6 +746,10 @@ Théâtres professionnels
 création artistique des spectacles l’art. 4 pour la nuit jusqu’à 1 heure et pour tout le
 dimanche, ainsi que les art. 11, 12, al. 1 ou 2, 13, 14, al. 2, et, pour la préparation de
 premières, l’art. 7, al. 1.
+2 Sont applicables aux travailleurs affectés à des activités nécessaires aux représenta-
+
+tions ou au service et à l’assistance aux spectateurs l’art. 4 pour la nuit jusqu’à
+
 30
 
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
@@ -761,9 +761,6 @@ Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1e
 
 Protection des travailleurs
 
-2 Sont applicables aux travailleurs affectés à des activités nécessaires aux représenta-
-
-tions ou au service et à l’assistance aux spectateurs l’art. 4 pour la nuit jusqu’à
 1 heure et pour tout le dimanche, ainsi que les art. 10, al. 3, 12, al. 1 ou 2, 13, 14,
 al. 2, et, pour la préparation de premières, l’art. 7, al. 1.
 3 Sont applicables aux travailleurs affectés à la réalisation technique-artistique des
@@ -811,6 +808,14 @@ et pour effectuer les déplacements.
 
 divertir le public par un programme artistique et à se déplacer, généralement en
 permanence, pour présenter leurs spectacles.
+Art. 39
+
+Entreprises foraines
+
+1 Sont
+
+applicables aux entreprises foraines et aux travailleurs qu’elles occupent
+l’art. 4, al. 2, pour tout le dimanche, ainsi que les art. 12, al. 2, et 13.
 
 31
 
@@ -819,18 +824,9 @@ permanence, pour présenter leurs spectacles.
 Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
 (RO 2004 3045).
 
-LF sur le travail. O 2
-
-Art. 39
+L sur le travail. O 2
 
 822.112
-
-Entreprises foraines
-
-1 Sont
-
-applicables aux entreprises foraines et aux travailleurs qu’elles occupent
-l’art. 4, al. 2, pour tout le dimanche, ainsi que les art. 12, al. 2, et 13.
 
 2 Sont réputées entreprises foraines les entreprises dont l’activité consiste, moyen-
 
@@ -876,6 +872,10 @@ Entreprises de conférences, de congrès et de foires
 
 qu’elles affectent au service et à l’assistance aux visiteurs, ainsi qu’à l’entretien,
 l’art. 4 pour toute la nuit et pour tout le dimanche, ainsi que les art. 12, al. 1, et 13.
+2 Sont applicables aux entreprises de foire et aux travailleurs qu’elles affectent au
+
+montage et au démontage, au service aux stands et aux caisses, ainsi qu’à l’entretien,
+
 32
 33
 34
@@ -893,9 +893,6 @@ Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er
 
 Protection des travailleurs
 
-2 Sont applicables aux entreprises de foire et aux travailleurs qu’elles affectent au
-
-montage et au démontage, au service aux stands et aux caisses, ainsi qu’à l’entretien,
 l’art. 4 pour toute la nuit et tout le dimanche, ainsi que les art. 7, al. 1, 12, al. 1, et
 13.35
 3 L’application de l’art. 4, al. 1, se limite aux cas dans lesquels le travail de nuit est
@@ -910,6 +907,28 @@ ou scientifique.
 5 Sont réputées entreprises de foires les entreprises dont l’activité consiste à organi-
 
 ser des manifestations pour des exposants qui présentent et vendent leurs produits.
+Art. 43a36
+
+Entreprises fournissant des services destinés à des manifestations
+
+1 Sont applicables aux entreprises fournissant des services destinés à des manifesta-
+
+tions et aux travailleurs qu’elles occupent, l’art. 4 pour toute la nuit et pour tout le
+dimanche ainsi que les art. 7, al. 1, 10, al. 4, 11, 12, al. 1, et 13, pour autant que le
+travail de nuit et du dimanche soit nécessaire au montage et au démontage des
+installations et des équipements de manifestations ainsi qu’à leur exploitation et à
+leur entretien.
+2 L’art. 7,
+
+al. 1, n’est applicable qu’aux travailleurs occupés lors d’une seule et
+même manifestation de longue durée sans interruption. Il n’est pas possible de
+bénéficier des dispositions de l’art. 7, al. 1, et de l’art. 10, al. 4, en même temps.
+
+3 Sont réputées entreprises fournissant des services destinés à des manifestations les
+
+entreprises qui fournissent des prestations pour l’organisation et la réalisation de
+manifestations comme des tournées, des festivals, des concerts, des comédies musicals, des évènements marketing, des assemblées, des galas ou des manifestations
+sportives.
 Art. 44
 
 Musées et entreprises d’exposition
@@ -921,7 +940,22 @@ ainsi que les art. 12, al. 2, et 13.
 2 Sont réputées musées et entreprises d’exposition les entreprises dont l’activité con-
 
 siste à organiser des expositions culturelles.
-Art. 4536
+
+35
+36
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6549).
+Introduit par le ch. I de l’O du 20 août 2014, en vigueur depuis le 15 sept. 2014
+(RO 2014 2765).
+
+L sur le travail. O 2
+
+Art. 4537
+
+822.112
 
 Personnel en charge de la surveillance et du gardiennage
 
@@ -942,24 +976,7 @@ Personnel au sol du secteur de la navigation aérienne
 1 Sont applicables au personnel au sol du secteur de la navigation aérienne l’art. 4
 
 pour toute la nuit, pour tout le dimanche et pour le travail continu, ainsi que les
-art. 5, 10, al. 3, 12, al. 1bis, et 13.37
-35
-36
-37
-
-14
-
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6549).
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3045).
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er août 2013
-(RO 2013 2119).
-
-LF sur le travail. O 2
-
-822.112
-
+art. 5, 10, al. 3, 12, al. 1bis, et 13.38
 2 L’application des art. 5 et 10, al. 3, se limite aux cas où elle permet d’éviter des
 
 perturbations des services de vol ou d’y remédier.
@@ -967,7 +984,7 @@ perturbations des services de vol ou d’y remédier.
 
 qui fournissent des prestations servant à garantir la bonne marche des services de
 vol.
-Art. 4838
+Art. 4839
 
 Entreprises de construction et d’entretien d’installations ferroviaires
 
@@ -983,7 +1000,24 @@ Est applicable aux entreprises qui assurent l’approvisionnement en électricit
 gaz, en chaleur ou en eau et aux travailleurs qu’elles affectent à la production et à la
 bonne marche de la distribution l’art. 4 pour toute la nuit et tout le dimanche ainsi
 que pour le travail continu.
+
+37
+38
+39
+
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3045).
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er août 2013
+(RO 2013 2119).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er déc. 2012
+(RO 2012 6009).
+
+15
+
+822.112
 Art. 50
+
+Protection des travailleurs
 
 Entreprises de traitement des ordures ménagères et des eaux usées
 
@@ -1011,18 +1045,7 @@ soit nécessaire à la bonne marche de l’entreprise ayant recours à leurs ser
 2 Sont réputées entreprises de nettoyage les entreprises dont l’activité réside dans le
 
 nettoyage et le déblaiement.
-
-38
-
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er déc. 2012
-(RO 2012 6009).
-
-15
-
-822.112
 Art. 52
-
-Protection des travailleurs
 
 Entreprises de traitement de produits de l’agriculture
 
@@ -1030,10 +1053,10 @@ Entreprises de traitement de produits de l’agriculture
 
 travailleurs qu’elles occupent l’art. 4 pour toute la nuit et tout le dimanche, les art. 5,
 8, al. 1, 9, 10, al. 1, 11, 12, al. 1, 13 et 14, al. 2, pour autant que le maintien de la
-qualité des produits exige leur traitement sans délai.39
+qualité des produits exige leur traitement sans délai.40
 2 L’application des art. 5, 8, al. 1, 9, 10, al. 1, et 11 se limite à la sauvegarde de la
 
-fraîcheur des produits en période de récolte exclusivement.40
+fraîcheur des produits en période de récolte exclusivement.41
 3 Sont réputées entreprises de traitement de produits de l’agriculture les entreprises
 
 dont l’activité consiste à préparer, stocker, traiter, prendre en dépôt-vente ou distribuer des produits végétaux tels que fruits, légumes, pommes de terre, champignons
@@ -1048,15 +1071,7 @@ Art. 53
 Abrogation de l’ancien droit
 
 L’ordonnance II du 14 janvier 1966 concernant l’exécution de la loi fédérale sur le
-travail dans l’industrie, l’artisanat et le commerce (Dispositions spéciales pour certaines catégories d’entreprises ou de travailleurs)41 est abrogée.
-Art. 5442
-Art. 55
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er août 2000.
-
-39
+travail dans l’industrie, l’artisanat et le commerce (Dispositions spéciales pour certaines catégories d’entreprises ou de travailleurs)42 est abrogée.
 40
 41
 42
@@ -1068,5 +1083,27 @@ Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004
 (RO 2004 3045).
 [RO 1966 119 1587 ch. III]
+
+L sur le travail. O 2
+
+822.112
+
+Art. 5443
+Art. 55
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er août 2000.
+
+43
+
 Abrogé par le ch. IV 38 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+
+17
+
+822.112
+
+18
+
+Protection des travailleurs
