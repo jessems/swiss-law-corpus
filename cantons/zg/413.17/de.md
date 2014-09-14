@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.17"
 title: "Reglement über die Höhere Fachschule Landwirtschaft"
 lang: "de"
-version: "2013-09-04"
-source: "https://www.lexfind.ch/tolv/117844/de"
+version: "2014-09-15"
+source: "https://www.lexfind.ch/tolv/117846/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21420"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Reglement
 über die Höhere Fachschule Landwirtschaft
 (Reglement HFLW)
-Vom 9. Juli 2012 (Stand 4. September 2013)
+Vom 9. Juli 2012 (Stand 15. September 2014)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 gestützt auf § 2 Abs. 1 Bst. f des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung)
@@ -97,8 +97,8 @@ Prüfungen. Die Prüfungen sind in drei Prüfungssessionen aufgeteilt:
 a) Prüfungssession 1:
 1.
 Rechnungswesen;
-2.
-Kommunikation.
+2. * Kommunikation;
+3. * Produktionstechnik.
 b) Prüfungssession 2:
 1.
 Mathematik.
@@ -157,8 +157,8 @@ und die Gebühren fest.
 § 12a *
 Weitergeltung bisherigen Rechts
 1
-Für Studentinnen und Studenten, die bis und mit Sommer 2014 diplomiert
-werden, gelten § 6 Abs. 1 und § 10 des Reglements über die Höhere Fachschule Landwirtschaft (Reglement HFLW) in der Form ihres erstmaligen Inkrafttretens (1. August 2012).
+Bei Änderungen dieses Reglements gilt für die Studentinnen und Studenten diejenige Version, welche zum Zeitpunkt ihres Studienbeginns in Kraft
+war. *
 § 13
 Inkrafttreten
 1
@@ -183,6 +183,9 @@ Beschluss
 21.08.2013
 21.08.2013
 21.08.2013
+03.09.2014
+03.09.2014
+03.09.2014
 
 Inkrafttreten
 01.08.2012
@@ -198,6 +201,9 @@ Inkrafttreten
 04.09.2013
 04.09.2013
 04.09.2013
+15.09.2014
+15.09.2014
+15.09.2014
 
 Element
 Erlass
@@ -213,6 +219,9 @@ Erlass
 § 10 Abs. 3
 § 11 Abs. 3
 § 12a
+§ 7 Abs. 1, a), 2.
+§ 7 Abs. 1, a), 3.
+§ 12a Abs. 1
 
 Änderung
 Erstfassung
@@ -228,6 +237,9 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
 
 GS Fundstelle
 GS 31, 591
@@ -243,6 +255,9 @@ GS 2013/049
 GS 2013/049
 GS 2013/049
 GS 2013/049
+GS 2014/051
+GS 2014/051
+GS 2014/051
 
 5
 
@@ -258,11 +273,14 @@ Erlass
 § 6 Abs. 1, i)
 § 6 Abs. 1, j)
 § 6 Abs. 1, k)
+§ 7 Abs. 1, a), 2.
+§ 7 Abs. 1, a), 3.
 § 10 Abs. 1
 § 10 Abs. 2
 § 10 Abs. 3
 § 11 Abs. 3
 § 12a
+§ 12a Abs. 1
 
 6
 
@@ -275,11 +293,14 @@ Beschluss
 21.08.2013
 21.08.2013
 21.08.2013
+03.09.2014
+03.09.2014
 21.08.2013
 21.08.2013
 21.08.2013
 21.08.2013
 21.08.2013
+03.09.2014
 
 Inkrafttreten
 01.08.2012
@@ -290,11 +311,14 @@ Inkrafttreten
 04.09.2013
 04.09.2013
 04.09.2013
+15.09.2014
+15.09.2014
 04.09.2013
 04.09.2013
 04.09.2013
 04.09.2013
 04.09.2013
+15.09.2014
 
 Änderung
 Erstfassung
@@ -306,10 +330,13 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
 eingefügt
+geändert
 
 GS Fundstelle
 GS 31, 591
@@ -320,8 +347,11 @@ GS 2013/049
 GS 2013/049
 GS 2013/049
 GS 2013/049
+GS 2014/051
+GS 2014/051
 GS 2013/049
 GS 2013/049
 GS 2013/049
 GS 2013/049
 GS 2013/049
+GS 2014/051
