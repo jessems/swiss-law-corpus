@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Verordnung 2 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen)"
 short: "ArGV 2"
 lang: "de"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20131201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20131201-de-pdf-a.pdf"
+version: "2014-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20140915/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20140915-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ zum Arbeitsgesetz
 (ArGV 2)
 (Sonderbestimmungen für bestimmte Gruppen von Betrieben
 oder Arbeitnehmern und Arbeitnehmerinnen)
-vom 10. Mai 2000 (Stand am 1. Dezember 2013)
+vom 10. Mai 2000 (Stand am 15. September 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 27 des Arbeitsgesetzes vom 13. März 19641 (Gesetz),
@@ -47,8 +47,7 @@ unabhängig von ihrem Beschäftigungsgrad, beschäftigt werden.
 
 a.
 
-ein Betrieb zu einer im 3. Abschnitt dieser Verordnung aufgeführten
-Betriebsart gehört; oder
+ein Betrieb zu einer im 3. Abschnitt dieser Verordnung aufgeführten Betriebsart gehört; oder
 
 b.
 
@@ -290,11 +289,9 @@ Art. 14
 
 Wöchentlicher freier Halbtag
 
-1 Der
+1 Der wöchentliche freie Halbtag darf für einen Zeitraum von höchstens acht Wo-
 
-wöchentliche freie Halbtag darf für einen Zeitraum von höchstens acht
-Wochen zusammenhängend gewährt werden.
-
+chen zusammenhängend gewährt werden.
 2 Der wöchentliche freie Halbtag darf in Betrieben mit erheblichen saisonmässigen
 
 Schwankungen für einen Zeitraum von höchstens zwölf Wochen zusammenhängend
@@ -528,7 +525,7 @@ Verordnung 2 zum Arbeitsgesetz
 3 Kioske
 
 sind kleinere Verkaufsstände oder Verkaufsstellen, die der Kundschaft
-überwiegend Presseerzeugnisse, Süssigkeiten, Tabak- und Souvenierwaren sowie
+überwiegend Presseerzeugnisse, Süssigkeiten, Tabak- und Souvenirwaren sowie
 kleine Verpflegungsartikel zum Verzehr an Ort und Stelle oder für unterwegs anbieten.
 
 4 Betriebe für Reisende sind Verkaufsstellen und Dienstleistungsbetriebe an Bahn-
@@ -838,9 +835,6 @@ Skilifte und Luftseilbahnen
 beschäftigten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4 für die ganze
 Nacht und den ganzen Sonntag sowie die Artikel 8 Absatz 1, 12 Absatz 2, 13 und 14
 Absatz 1 anwendbar.33
-2 Artikel 4 Absatz 1 ist nur anwendbar, soweit Nachtarbeit für den Unterhalt der
-
-Anlagen notwendig ist.
 
 31
 32
@@ -859,6 +853,9 @@ Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
 
 Arbeitnehmerschutz
 
+2 Artikel 4 Absatz 1 ist nur anwendbar, soweit Nachtarbeit für den Unterhalt der
+
+Anlagen notwendig ist.
 3 Skilifte und Luftseilbahnen sind vom Bund nicht konzessionierte Betriebe, die
 
 Anlagen zum Transport von Personen betreiben.
@@ -895,6 +892,41 @@ wissenschaftliche Informationsveranstaltungen durchführen.
 5 Messebetriebe sind Betriebe, die für Aussteller Präsentations- und Verkaufsveran-
 
 staltungen durchführen.
+Art. 43a36
+
+Veranstaltungsdienstleistungsbetriebe
+
+1 Auf Veranstaltungsdienstleistungsbetriebe und die in ihnen beschäftigten Arbeit-
+
+nehmer und Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und den ganzen
+Sonntag sowie die Artikel 7 Absatz 1, 10 Absatz 4, 11, 12 Absatz 1 und 13 anwendbar, soweit Nacht- und Sonntagsarbeit für den Auf- und Abbau von Veranstaltungen
+und deren Einrichtungen sowie für deren Bedienung und Unterhalt notwendig sind.
+2 Artikel 7 Absatz 1 ist nur anwendbar auf Arbeitnehmer und Arbeitnehmerinnen,
+
+die bei einer länger dauernden zusammenhängenden Veranstaltung zum Einsatz
+34
+35
+36
+
+14
+
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
+Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6549).
+Eingefügt durch Ziff. I der V vom 20. Aug. 2014, in Kraft seit 15. Sept. 2014
+(AS 2014 2765).
+
+Verordnung 2 zum Arbeitsgesetz
+
+822.112
+
+gelangen. Artikel 7 Absatz 1 und Artikel 10 Absatz 4 dürfen nicht gleichzeitig in
+Anspruch genommen werden.
+3 Veranstaltungsdienstleistungsbetriebe sind Betriebe, die Leistungen für die Orga-
+
+nisation und Durchführung von Veranstaltungen wie Tourneeproduktionen, Festivals, Konzerte, Musicals, Marketinganlässe, Versammlungen, Galaveranstaltungen
+oder Sportanlässe erbringen.
 Art. 44
 
 Museen und Ausstellungsbetriebe
@@ -908,22 +940,7 @@ Arbeitnehmerinnen sind Artikel 4 Absatz 2 für den ganzen Sonntag sowie die Arti
 
 und Ausstellungsbetriebe sind Betriebe, die kulturelle Ausstellungen
 durchführen.
-
-34
-35
-
-14
-
-Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
-Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6549).
-
-Verordnung 2 zum Arbeitsgesetz
-
-Art. 4536
-
-822.112
+Art. 4537
 
 Bewachungs- und Überwachungspersonal
 
@@ -945,7 +962,7 @@ Bodenpersonal der Luftfahrt
 1 Auf das Bodenpersonal der Luftfahrt sind Artikel 4 für die ganze Nacht, den gan-
 
 zen Sonntag und für den ununterbrochenen Betrieb sowie die Artikel 5, 10 Absatz 3,
-12 Absatz 1bis und 13 anwendbar.37
+12 Absatz 1bis und 13 anwendbar.38
 2 Die Artikel 5 und 10 Absatz 3 sind nur anwendbar für Tätigkeiten zur Vermeidung
 
 oder Behebung von Betriebsstörungen im Flugbetrieb.
@@ -953,7 +970,21 @@ oder Behebung von Betriebsstörungen im Flugbetrieb.
 
 der Luftfahrt sind Arbeitnehmer und Arbeitnehmerinnen, die
 Dienstleistungen erbringen, die der Aufrechterhaltung des ordentlichen Flugbetriebes dienen.
-Art. 4838
+
+37
+38
+
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2119).
+
+15
+
+822.112
+Art. 4839
+
+Arbeitnehmerschutz
 
 Bau- und Unterhaltsbetriebe für Eisenbahnanlagen
 
@@ -968,23 +999,7 @@ Betriebe der Energie- und Wasserversorgung
 Auf Betriebe, die die Versorgung mit Elektrizität, Gas, Wärme oder Wasser sicherstellen und die in ihnen mit der Produktion und der Sicherstellung der Verteilung
 beschäftigten Arbeitnehmer und Arbeitnehmerinnen ist Artikel 4 für die ganze
 Nacht, den ganzen Sonntag und für den ununterbrochenen Betrieb anwendbar.
-36
-37
-38
-
-Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
-Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2119).
-Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Dez. 2012
-(AS 2012 6009).
-
-15
-
-822.112
 Art. 50
-
-Arbeitnehmerschutz
 
 Betriebe der Kehricht- und Abwasserentsorgung
 
@@ -1017,11 +1032,23 @@ Betriebe für die Verarbeitung landwirtschaftlicher Produkte
 
 ihnen beschäftigten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4 für die
 ganze Nacht und den ganzen Sonntag sowie die Artikel 5, 8 Absatz 1, 9, 10 Absatz 1, 11, 12 Absatz 1, 13 und 14 Absatz 2 anwendbar, sofern eine unverzügliche
+
+39
+
+16
+
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6009).
+
+Verordnung 2 zum Arbeitsgesetz
+
+822.112
+
 Verarbeitung zur Vermeidung einer erheblichen Qualitätseinbusse der Produkte
-notwendig ist.39
+notwendig ist.40
 2 Die Artikel 5, 8 Absatz 1, 9, 10 Absatz 1 und 11 sind nur während Erntezeiten zur
 
-Vermeidung eines Verderbes der Produkte anwendbar.40
+Vermeidung eines Verderbes der Produkte anwendbar.41
 3 Betriebe
 
 für die Verarbeitung landwirtschaftlicher Produkte sind Betriebe, die
@@ -1034,32 +1061,24 @@ Art. 53
 Aufhebung bisherigen Rechts
 
 Die Verordnung 2 zum Arbeitsgesetz (Sonderbestimmungen für bestimmte Gruppen
-von Betrieben oder Arbeitnehmern) vom 14. Januar 196641 wird aufgehoben.
-39
-40
-41
-
-16
-
-Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
-Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3045).
-[AS 1966 119]
-
-Verordnung 2 zum Arbeitsgesetz
-
-822.112
-
-Art. 5442
+von Betrieben oder Arbeitnehmern) vom 14. Januar 196642 wird aufgehoben.
+Art. 5443
 Art. 55
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2000 in Kraft.
 
+40
+41
 42
+43
 
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 3045).
+[AS 1966 119]
 Aufgehoben durch Ziff. IV 38 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
