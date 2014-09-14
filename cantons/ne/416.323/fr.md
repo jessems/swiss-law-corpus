@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.323"
 title: "Règlement d’études et d’examens de la 1ère année du Baccalauréat universitaire en médecine"
 lang: "fr"
-version: "2013-09-17"
-source: "https://www.lexfind.ch/tolv/64121/fr"
+version: "2014-09-15"
+source: "https://www.lexfind.ch/tolv/64123/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12264"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’études et d’examens de la 1ère année du Bachelor of
 Medicine de la Faculté des sciences1)
 
 Etat au
-17 septembre 2013
+15 septembre 2014
 
 Le Conseil de faculté de la Faculté des sciences,
 vu l’article 16 de la loi sur les professions médicales universitaires (LPMéd), du
@@ -45,7 +45,7 @@ Champ
 d’application
 
 Art. 27) 1Le présent règlement s’applique à toute personne inscrite dans le
-cursus de Baccalauréat universitaire en Médecine.
+cursus de Bachelor of Medicine.
 2Les personnes qui auront satisfait aux conditions de réussite de la 1 ère année
 
 du BMed poursuivent leur cursus dans les Ecoles de médecine humaine des
@@ -74,7 +74,7 @@ RSN 416.101.2
 6)
 Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet à la rentrée académique 20132014
 7)
-Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet à la rentrée académique 20132014
+Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet à la rentrée académique 20132014 et A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 2014-2015
 
 1
 
@@ -84,18 +84,17 @@ charge des malades.
 Structure des
 études
 
-Art. 4 1La 1ère année du BMed comprend 60 crédits ECTS et se déroule en
+Art. 48) 1La 1ère année du BMed comprend 60 crédits ECTS et se déroule en
 principe sur deux semestres.
 2
 
 La durée maximale des études pour l’acquisition de l’ensemble des 60 crédits
-ECTS est de quatre semestres sous peine d’élimination.
+ECTS est de quatre semestres consécutifs sous peine d’élimination.
 3
 
 Le doyen ou la doyenne peut prolonger ce délai dans des circonstances
 exceptionnelles, sur demande écrite dûment motivée et accompagnée des
-éventuels justificatifs. La prolongation accordée ne pourra excéder deux
-semestres.
+éventuels justificatifs.
 Plan d’études
 
 Art. 5 1Sur proposition du décanat de la Faculté des sciences, le Conseil de
@@ -109,29 +108,28 @@ enseignements, leur nombre de crédits ECTS et leur mode d’évaluation.
 Conditions
 d’admission
 
-Art. 6 1En plus des conditions générales d’immatriculation prévues par le
-Règlement d’admission à l’Université de Neuchâtel, du 26 mai 20088), la
+Art. 69) 1En plus des conditions générales d’immatriculation prévues par le
+Règlement d’admission à l’Université de Neuchâtel, du 26 mai 200810), la
 personne candidate doit au préalable impérativement déposer une demande
 de préinscription, dans les délais impartis, auprès de la Conférence des
 Recteurs des Universités suisses (CRUS) pour être admise en BMed.
 2
 
 Les personnes candidates qui ne sont pas de nationalité suisse sont
-soumises aux restrictions de l’article 3, alinéa 2, de la « Directive concernant
+soumises aux restrictions de l’article 3, alinéa 2, de la «Directive concernant
 les titres suisses et les titres étrangers de fin d’études secondaires reconnus
-comme équivalents à la maturité », du 7 décembre 2009 de l’Université de
-Neuchâtel.
+comme équivalents à la maturité», adoptée le 7 décembre 2009 par le rectorat
+de l’Université de Neuchâtel conformément aux recommandations de la
+Conférence des Recteurs des Universités suisses (CRUS).
 Poursuite des
 études
 
-Art. 7 1Au moment de sa préinscription, la personne candidate doit indiquer
+Art. 711) 1Au moment de sa préinscription, la personne candidate doit indiquer
 l’université dans laquelle elle souhaite poursuivre son cursus de BMed.
 2
 
-Si elle change d’avis par la suite, la personne candidate doit en informer le
-responsable des études de médecine par écrit dans les meilleurs délais, mais
-dans tous les cas avant le début de la session d’examens de juin. Passé ce
-délai, aucune demande de changement ne sera prise en compte.
+Les modalités relatives à l’université d’accueil pour la poursuite du cursus sont
+précisées à l’article 23, alinéa 3.
 Equivalences,
 mobilité et temps
 partiel
@@ -145,25 +143,30 @@ Les séjours de mobilité et les études à temps partiel sont exclus.
 Langue
 d’enseignement et Art. 9
 d’évaluation
-Commission
-d’encadrement
 
-Art. 109) 1Une commission d’encadrement composée d’un membre du
-rectorat, d’un membre du décanat, du ou de la responsable des études de
 8)
-9)
-
-2
 
 La langue d’enseignement et d’évaluation est le français.
 
+Teneur selon A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 20142015
+9)
+Teneur selon A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 20142015
+10)
 RSN 416.101.2
-Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet à la rentrée académique 20132014
+11)
+Teneur selon A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 20142015
+
+2
 
 416.323
+Commission
+d’encadrement
+
+Art. 1012) 1Une commission d’encadrement composée d’un membre du
+rectorat, d’un membre du décanat, du ou de la responsable des études de
 médecine, de représentant-s ou représentante-s du corps professoral de
 l’Institut de biologie et de membre-s du corps médical est constituée. Une
-représentante ou un représentant des étudiants fait partie de la commission.
+personne du corps des étudiants et étudiantes fait partie de la commission.
 2
 
 Cette commission a notamment pour tâches de:
@@ -185,7 +188,7 @@ Section 1: Mode d’évaluations, acquisition et comptabilisation des
 crédits ECTS
 Mode d’évaluation
 
-Art. 1110) 1Chaque enseignement prévu par le plan d’études fait l’objet d’une
+Art. 1113) 1Chaque enseignement prévu par le plan d’études fait l’objet d’une
 évaluation qui peut prendre la forme d’un:
 a) examen écrit: questions à choix multiples et questions ouvertes à réponses
 courtes;
@@ -214,28 +217,27 @@ par l’un des modes d’évaluation prévus à l’article 11.
 Les crédits ECTS ne sont acquis qu’une fois remplies les conditions de
 réussite du mode d’évaluation.
 
-Section 2: Session d’examens, inscription aux cours et évaluations,
-retrait, répétition d’évaluation et fraude
-Session
-d’examens
+12)
 
-Art. 1311) 1Le doyen ou la doyenne fixe les dates des sessions d’examens
-d’après le calendrier officiel de l’Université.
-10)
-
-Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet à la rentrée académique 20132014
-11)
+Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet à la rentrée académique 20132014 et A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 2014-2015
+13)
 Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet à la rentrée académique 20132014
 
 3
 
 416.323
+Section 2: Session d’examens, inscription aux cours et évaluations,
+retrait, répétition d’évaluation et fraude
+Session
+d’examens
+
+Art. 1314) 1Le doyen ou la doyenne fixe les dates des sessions d’examens
+d’après le calendrier officiel de l’Université.
 2
 
 Le cursus compte 3 sessions d’examens: une à la fin du semestre d’automne
-(session de février), une à la fin des cours du semestre de printemps (session
-de juin) et une session de rattrapage à la fin du semestre de printemps
-(session de septembre).
+(session de janvier-février), une à la fin des cours du semestre de printemps
+(session de juin) et une session de rattrapage (session d’août-septembre).
 Inscription aux
 cours et
 évaluations
@@ -245,10 +247,10 @@ Retrait aux
 
 Art. 14 L’inscription dans le cursus du BMed vaut inscription à l’ensemble des
 cours et évaluations prévus par le plan d’études.
-Art. 15 1Seuls les retraits pour raisons impérieuses (par ex: maladie,
-accident, décès d’un proche) sont admis sur demande écrite dûment motivée
-et accompagnée des justificatifs nécessaires adressée sans délai au
-secrétariat-décanat de la Faculté des sciences.
+Art. 1515) 1Seuls les retraits pour raisons impérieuses (par ex: maladie,
+accident, décès d’un proche) sont admis sur demande écrite et accompagnée
+des justificatifs nécessaires adressée sans délai au secrétariat-décanat de la
+Faculté des sciences.
 2
 
 Le doyen ou la doyenne décide dans les plus brefs délais si le retrait est
@@ -276,41 +278,45 @@ Art. 16 1Le jury des épreuves orales et écrites est composé de deux
 membres au moins, dont le ou la responsable de l'enseignement. Si l’examen
 porte sur des enseignements donnés par plusieurs enseignants ou
 enseignantes, chacun d’eux ou chacune d'elles doit faire partie du jury.
-2Si
-
 pour un examen, seul un ou une responsable de l’enseignement est
 présent, le jury doit être complété par un autre membre du corps professoral
 ou des collaborateurs ou collaboratrices de l’enseignement et de la recherche,
 ou encore par un expert ou une experte externe à l'Université.
-3En
+2Si
 
 cas d’empêchement d’un membre d'un jury, le doyen ou la doyenne
 désigne un remplaçant ou une remplaçante.
+3En
+
 Répétition
 d’évaluations
 
-Art. 1712) 1La personne candidate qui subit un échec ou dont le retrait a été
-admis lors des sessions d’examens de février ou/et de juin doit impérativement
-passer, lors de la session de rattrapage de septembre, l’ensemble des
-évaluations sanctionnées par un échec ou auxquelles elle ne s’est pas
-présentée.
+Art. 1716) 1La personne candidate qui subit un échec ou dont le retrait a été
+admis) lors des sessions d’examens de la session de janvier-février ou/et de
+juin doit impérativement passer, lors de la session de rattrapage de septembre,
+l’ensemble des évaluations sanctionnées par un échec ou auxquelles elle ne
+s’est pas présentée.
+14)
+
+Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet à la rentrée académique 20132014 et A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 2014-2015
+15)
+Teneur selon A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 20142015
+16)
+Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet à la rentrée académique 20132014 et A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 2014-2015
+
+4
+
+416.323
 2La personne candidate qui subit un échec ou dont le retrait a été admis lors
 
-de la session de rattrapage de septembre doit redoubler l’année et passer, lors
-de la session d’examens de rattrapage de septembre de l’année académique
-suivante, l’ensemble des évaluations sanctionnées par un échec ou auxquelles
-elle ne s’est pas présentée.
+de la session de rattrapage d’août-septembre doit redoubler l’année et passer,
+lors de la session d’examens de rattrapage d’août-septembre de l’année
+académique suivante, l’ensemble des évaluations sanctionnées par un échec
+ou auxquelles elle ne s’est pas présentée.
 3
 
 La même évaluation ne peut être répétée plus d’une fois sous peine
 d’élimination.
-12)
-
-4
-
-Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet à la rentrée académique 20132014
-
-416.323
 Art. 18 1En cas de fraude à un examen, la personne candidate est réputée
 avoir échoué à tous les examens de la session, y compris les examens
 auxquels elle s'est déjà présentée, quel que soit le résultat.
@@ -328,19 +334,20 @@ Section 3: Résultats
 Déroulement des
 examens
 
-Art. 1913) 1L’ensemble des enseignements des modules B1-Matières et B2Biologie 1 sont évalués lors de la session d’examens de février.
-2
+Art. 1917) 1L’ensemble des enseignements des modules B1 et B2 sont
+évalués lors de la session d’examens d’automne.
+2Les enseignements des modules B3, B4, B5 sont évalués lors de la session
 
-Les enseignements des modules B3-Biologie 2, B4-Médecine, B5-MICS sont
-évalués lors de la session d’examens de juin.
+d’examens de printemps.
 3
 
 Les dispositions prévues par l’article 17 demeurent réservées.
 
-Art. 20 1Chaque évaluation est appréciée par une note dont l’échelle va de 1
-(la plus mauvaise) à 6 (la meilleure). Les modes alternatifs d’évaluation
-(attestations) sont notés «réussite» ou «échec». Une note inférieure à 4 ou
-une appréciation «échec» représente une prestation insuffisante.
+Art. 2018) 1Chaque évaluation définie dans le plan d’études est appréciée par
+une note dont l’échelle va de 1 (la plus mauvaise) à 6 (la meilleure). Les
+modes alternatifs d’évaluation (attestations) sont notés «réussite» ou «échec».
+Une note inférieure à 4 ou une appréciation «échec» représente une prestation
+insuffisante.
 
 Résultats des
 évaluations
@@ -362,55 +369,48 @@ L’article 21, alinéa 2 est réservé.
 Réussite de la 1
 année
 
-ère
-
-Art. 21
-à 4.
-
-1
-
-Toutes les notes des évaluations doivent être égales ou supérieures
-
-2
-
-Toutefois, si toutes les évaluations sont acquises, à l’exception d’une seule
-non réussie pour un point-qcm au-dessous de la limite inférieure du barème du
-4.0, l’évaluation est considérée comme acquise si la personne candidate est
-au bénéfice d’au moins un point-qcm compensatoire au-dessus du barème du
-4.0 à une autre évaluation.
 Echec définitif
 
+ère
+
+Art. 2119) Toutes les notes des évaluations définies dans le plan d’études
+doivent être égales ou supérieures à 4 ou comporter l’appréciation «réussite».
 Art. 22 Est éliminée du cursus et en situation d’échec définitif, la personne
 candidate qui:
-a) lors de son deuxième et ultime essai, obtient une note inférieure à 4.0 ou
-une appréciation «échec» à une évaluation;
-b) dépasse la durée maximale des études pour le cursus suivi au sens de
-l’article 4, alinéa 2.
 
-13)
+17)
 
-Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet à la rentrée académique 20132014
+Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet à la rentrée académique 20132014 et A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 2014-2015
+18)
+Teneur selon A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 20142015
+19)
+Teneur selon A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 20142015
 
 5
 
 416.323
+a) lors de son deuxième et ultime essai, obtient une note inférieure à 4.0 ou
+une appréciation «échec» à une évaluation;
+b) dépasse la durée maximale des études pour le cursus suivi au sens de
+l’article 4, alinéa 2.
 Procédure
 d’évaluation
 
-Art. 23 1A la fin de chaque session d’examens, la commission d’encadrement
-se réunit afin de prendre connaissance des résultats des examens.
-2
+Art. 2320) 1A la fin de chaque session d’examens, la commission
+d’encadrement se réunit afin de prendre connaissance des résultats des
+examens.
+2Le doyen ou la doyenne communique les résultats aux personnes candidates
 
-Le doyen ou la doyenne notifie les résultats aux personnes candidates par
-courrier. Pour les personnes ayant réussi leur première année, il ou elle leur
-indique dans quelle université elles peuvent poursuivre leur cursus.
+par voie électronique sous forme de procès-verbal. Les décisions d’échec
+définitif sont par contre communiquées par courrier postal recommandé.
 3
 
-Dans la mesure du possible et des places disponibles, il est tenu compte du
-choix de l’université formulé par la personne candidate lors de son inscription.
-Cependant, si le souhait de chacun ou chacune ne peut être pris en compte, la
-répartition peut se faire par au tirage au sort. Le cas échéant, le doyen ou la
-doyenne mentionnera l’usage de cette procédure dans sa décision.
+Le choix de l’université pour la poursuite de la formation est laissé aux
+étudiants et étudiantes en fonction de leur classement relatif basé sur la
+moyenne générale obtenue à l’issue de la session de juin. Quant aux étudiants
+et étudiantes ayant réussi leur première année lors de la session de
+rattrapage, ils seront répartis, s'il y a lieu, entre les deux universités selon les
+mêmes modalités.
 
 CHAPITRE 4
 Procédure et voies de recours
@@ -424,7 +424,7 @@ jours.
 2
 
 Au surplus, sont applicables les règles de procédure de la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197914).
+et la juridiction administratives (LPJA), du 27 juin 197921).
 
 CHAPITRE 5
 Dispositions transitoires et finales
@@ -446,8 +446,20 @@ session d’examens de septembre 2010.
 Dispositions
 finales
 
-Art. 26 Le présent règlement entre en vigueur le 21 septembre 2010 et est
+Art. 2622) 1Le présent règlement entre en vigueur le 21 septembre 2010 et est
 applicable à toutes les personnes immatriculées en cursus de BMed à la
+
+20)
+
+Teneur selon A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 20142015
+21)
+RSN 152.130
+22)
+Teneur selon A du 11 mars 2014 (FO 2014 N° 41) avec effet à la rentrée académique 20142015
+
+6
+
+416.323
 Faculté des sciences de l’Université de Neuchâtel au moment de son entrée
 en vigueur.
 2Il sera publié
@@ -458,8 +470,23 @@ neuchâteloise.
 
 Règlement ratifié par le rectorat, le 28 juin 2010.
 
-14)
+Disposition transitoire à la modification du 11 mars 201423)
+1Les
 
-6
+personnes inscrites en médecine humaine avant l’année académique
+2014-2015 sont soumises au règlement dans sa nouvelle teneur à compter de
+la rentrée académique 2014-2015.
+2Si le candidat ou la candidate a déjà subi un échec à l’examen propédeutique
 
-RSN 152.130
+alors qu’il ou elle était soumis-e à l’ancien règlement, il ou elle ne peut se
+présenter qu’une seule fois aux évaluations prévues par le nouveau plan
+d’études sous peine d’élimination. Les personnes dans cette situation sont
+informées de la présente disposition par écrit par la commission
+d’encadrement avant la rentrée académique 2014-2015 mais au plus tard deux
+semaines après la fin de la session d’examens d’août-septembre 2014.
+
+23)
+
+FO 2014 N° 41
+
+7
