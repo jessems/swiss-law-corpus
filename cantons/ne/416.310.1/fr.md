@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.310.1"
 title: "Règlement d'études et d'examens de la faculté des lettres et sciences humaines"
 lang: "fr"
-version: "2012-09-18"
-source: "https://www.lexfind.ch/tolv/60854/fr"
+version: "2014-09-15"
+source: "https://www.lexfind.ch/tolv/60855/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11516"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'études et d'examens de la faculté des lettres et sciences
 humaines
 
 Etat au
-18 septembre 2012
+15 septembre 2014
 
 Le Conseil de faculté,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la Loi sur l'Université (LU), du 5
@@ -32,12 +32,11 @@ Dispositions générales
 Objet
 
 Article premier2) 1Le présent règlement fixe les conditions et la procédure
-d'obtention du Baccalauréat universitaire en lettres et sciences humaines
-(Bachelor of Arts, ci-après : Baccalauréat universitaire), de la Maîtrise
-universitaire en lettres et sciences humaines et de la Maîtrise universitaire en
-sciences sociales (Master of Arts, ci-après : Maîtrise universitaire), délivrés par
-l'Université de Neuchâtel (ci-après : l'Université), sur proposition de la faculté
-des lettres et sciences humaines (ci-après : la faculté).
+d'obtention du Bachelor of Arts en lettres et sciences humaines (Bachelor of
+Arts, ci-après: Bachelor), du Master of Arts en lettres et sciences humaines et
+du Master of Arts en sciences sociales (Master of Arts, ci-après: Master),
+délivrés par l'Université de Neuchâtel (ci-après: l'Université), sur proposition de
+la Faculté des lettres et sciences humaines (ci-après: la faculté).
 2
 
 La faculté peut proposer, avec une ou plusieurs facultés, suisses ou
@@ -46,19 +45,21 @@ ou en collaboration. Les conventions sont ratifiées conformément à l’articl
 alinéas 1, 5 et 6, LU.
 3
 
-La faculté peut également proposer des cursus de Maîtrise universitaire
-professionnalisante ou spécialisée.
+La faculté peut également proposer des cursus de Master professionnalisant
+ou spécialisé.
 Définitions
 
-Art. 2 1Par "filière", il faut entendre l’ensemble des études de Baccalauréat
-universitaire et de Maîtrise universitaire.
+1
+
+Art. 23) Par "filière", il faut entendre l’ensemble des études de Bachelor et de
+Master.
 2
 
 Par "cursus", il faut entendre une unité de formation aboutissant à un grade
-universitaire (Baccalauréat universitaire ou Maîtrise universitaire) et dont les
-détails, en particulier les conditions d’admission, les conditions d’obtention du
-grade et la dénomination du grade sont fixés par un règlement. Un cursus peut
-être composé de un ou plusieurs programmes d’études.
+universitaire (Bachelor ou Master) et dont les détails, en particulier les
+conditions d’admission, les conditions d’obtention du grade et la dénomination
+du grade sont fixés par un règlement. Un cursus peut être composé de un ou
+plusieurs programmes d’études.
 3
 
 Par "pilier", il faut entendre un programme d’études constituant une partie d’un
@@ -67,19 +68,23 @@ cursus.
 
 Par "plan d’études", il faut entendre l’énoncé de la structure et du contenu
 d’un programme d’études; y sont définies les prestations générales requises et
-les conditions d’obtention des crédits ECTS (European Credit Transfer
-System).
+
 o
 
 FO 2010 N 31
 1)
 RSN 416.10
 2)
-Teneur selon A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du 6
+mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+3)
+Teneur selon A du 6 mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
 
 1
 
 416.310.1
+les conditions d’obtention des crédits ECTS (European Credit Transfer
+System).
 5
 
 Par "programme des cours", il faut entendre la liste de tous les
@@ -91,10 +96,9 @@ cohérence scientifique ou pédagogique pour lesquels l’obtention de crédits 
 regroupée.
 7
 
-Par "bloc libre", il faut entendre un programme d’études composé
+Par "bloc libre", il faut entendre une unité d’études composée
 d'enseignements choisis par l'étudiant ou l’étudiante dans l'offre de l'Université
-ou d'une autre université suisse ou étrangère dans le cadre de la maîtrise
-universitaire.
+ou d'une autre université suisse ou étrangère dans le cadre du Master.
 8
 
 Par "contrat pédagogique", il faut entendre le contrat par lequel un étudiant ou
@@ -114,21 +118,21 @@ qui doivent être acceptées par les trois parties.
 Champ
 d’application
 
-Art. 3 1Le présent règlement s'applique à toute personne immatriculée dans
-un des cursus mentionnés à l’article 1 alinéa 1, sous réserve de l’alinéa 2 du
+Art. 34) 1Le présent règlement s'applique à toute personne immatriculée dans
+un des cursus mentionnés à l’article 1, alinéa 1, sous réserve de l’alinéa 2 du
 présent article.
 2
 
-Sont réservés, dans la mesure où ils dérogent au présent règlement :
+Sont réservés, dans la mesure où ils dérogent au présent règlement:
 
 a) les conventions de mobilité qui régissent le statut des étudiants et
 étudiantes d'autres universités ou établissements d'enseignement
 supérieur;
 b) les règlements d’études et d’examens menant à la délivrance de titres
 communs avec d’autres universités ou établissements d'enseignement
-supérieur ;
-c) les règlements d’études et d’examens relatifs à des cursus de maîtrise
-universitaires intégrées, spécialisées ou professionnalisantes.
+supérieur;
+c) les règlements relatifs à des cursus de Master intégré, spécialisé ou
+professionnalisant.
 Validation des
 prestations
 d’études et calcul
@@ -147,39 +151,43 @@ même cursus.
 Les crédits sont acquis lorsque sont remplies les conditions de réussite
 prévues par le présent règlement, par les plans d'études et, le cas échéant, par
 le contrat pédagogique.
-Langue
-d’enseignement
+
+4)
 
 2
+
+Teneur selon A du 6 mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+
+416.310.1
+Langue
+d’enseignement
 
 Art. 5 1En règle générale, l’enseignement est dispensé en français. Toutefois,
 sur requête de la personne titulaire de l’enseignement et avec l’accord du
 décanat, les enseignements peuvent être dispensés dans une autre langue.
-
-416.310.1
 2
 
 L’enseignement des disciplines portant sur une langue vivante est en principe
 dispensé dans cette langue.
 Crédits ECTS
 
-Art. 6 1Le Baccalauréat universitaire comporte 180 crédits et la Maîtrise
-universitaire 90 ou 120 crédits. Le titre correspondant s’obtient en satisfaisant
-les exigences du cursus au sens de l’article 2 alinéa 2.
+Art. 65) 1Le Bachelor comporte 180 crédits et le Master 90 ou 120 crédits. Le
+titre correspondant s’obtient en satisfaisant les exigences du cursus au sens
+de l’article 2, alinéa 2.
 2
 
 Le nombre de crédits prévu par les plans d’études peut être dépassé sur
 l’initiative de l’étudiant ou de l’étudiante ou lorsque des compléments d’études
-sont exigés par la faculté pour l’acquisition de la Maîtrise universitaire. Les
-crédits supplémentaires figureront sur le supplément au diplôme.
+sont exigés par la faculté pour l’acquisition du Master. Les crédits
+supplémentaires figureront sur le supplément au diplôme.
 Durée maximale
 des études et
 études à temps
 partiel
 
-Art. 7 1La durée maximale des études est de 10 semestres pour un
-Baccalauréat universitaire et de 6 semestres pour une Maîtrise universitaire à
-90 ou 120 crédits. Le délai court dès l’inscription dans le cursus.
+Art. 76) 1La durée maximale des études est de 10 semestres pour un
+Bachelor et de 6 semestres pour une Master à 90 ou 120 crédits. Le délai
+court dès l’inscription dans le cursus.
 2
 
 Le dépassement de la durée maximale des études entraine l’élimination du
@@ -191,22 +199,26 @@ peut prolonger la durée maximale des études. Cette disposition fait l’objet 
 contrat pédagogique.
 
 TITRE II
-Baccalauréat universitaire
+Bachelor7)
 Conditions
 d’admission
 
-Art. 8 Toute personne remplissant les conditions générales d’immatriculation
-à l’Université peut être admise dans le cursus de Baccalauréat universitaire.
+Art. 88) Toute
+personne
+remplissant
+les
+conditions
+générales
+d’immatriculation à l’Université peut être admise dans le cursus de Bachelor.
 
 Organisation du
 cursus d’études
 
-Art. 9
-suit :
+Art. 99)
 
 1
 
-Les 180 crédits du Baccalauréat universitaire sont répartis comme
+Les 180 crédits du Bachelor sont répartis comme suit:
 
 a) 2 piliers principaux et 1 pilier secondaire ou;
 b) 2 piliers principaux renforcés.
@@ -226,6 +238,22 @@ d'un contrat pédagogique, approuvé par le décanat.
 Le plan d’études d’un pilier donné se suit en principe dans un ordre
 chronologique. Pour un cours avancé, l’enseignant ou l’enseignante peut
 exiger un certain nombre de pré-requis.
+
+5)
+6)
+7)
+8)
+9)
+
+Teneur selon A du 6 mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+Teneur selon A du 6 mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+Teneur selon A du 6 mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+Teneur selon A du 6 mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+Teneur selon A du 6 mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+
+3
+
+416.310.1
 Types de piliers
 
 Art. 10 1Le pilier principal comporte 70 crédits. Il peut être renforcé à hauteur
@@ -236,10 +264,6 @@ pilier principal, renforcé ou non, est prévu sur six semestres.
 Le pilier secondaire comporte 40 crédits. Les enseignements du pilier
 secondaire sont en principe suivis dès le troisième semestre. Le plan d’études
 du pilier secondaire est prévu sur quatre semestres.
-
-3
-
-416.310.1
 3
 
 La faculté établit la liste des piliers principaux, principaux renforcés et
@@ -275,22 +299,22 @@ dont la langue est étudiée. Les modalités d’obtention des crédits prévus 
 titre sont précisées dans les plans d’études.
 
 TITRE III
-Maîtrise universitaire
+Master10)
 Conditions
 d’admission
 
 1
 
-Art. 13 Peut être candidat à la Maîtrise universitaire toute personne titulaire
-d’un Baccalauréat universitaire décerné par une haute école universitaire
-suisse, ou d'un titre jugé équivalent par la faculté.
+Art. 1311) Peut être candidate au Master toute personne titulaire d’un
+Bachelor décerné par une haute école universitaire suisse, ou d'un titre jugé
+équivalent par la faculté.
 2
 
 L’admission dans un pilier principal ou secondaire s’effectue sans condition
-pour les personnes titulaires d’un Baccalauréat universitaire ou d’un titre jugé
-équivalent par la faculté, qui ont acquis 60 crédits dans la branche d’études
-correspondante, pour autant qu’elles n’aient pas fait l’objet d’une élimination
-dans cette branche.
+pour les personnes titulaires d’un Bachelor ou d’un titre jugé équivalent par la
+faculté, qui ont acquis 60 crédits dans la branche d’études correspondante,
+pour autant qu’elles n’aient pas fait l’objet d’une élimination dans cette
+branche.
 3
 
 Si un titre ou les acquis pour un pilier ne sont jugés que partiellement
@@ -299,21 +323,32 @@ toutefois être conditionnée à l’acquisition de connaissances et compétence
 supplémentaires jugées nécessaires. La faculté fixe dans un contrat
 pédagogique le contenu de ce complément et, le cas échéant, les conditions
 particulières de réussite y attenantes.
-Organisation du
-cursus
 
-Art. 14 1La Maîtrise universitaire comprend dans tous les cas un pilier
-principal de 60 crédits, dont un mémoire de Maîtrise de 30 crédits. Le reste
-des crédits est réparti comme suit :
-1. Pour la Maîtrise à 90 crédits, un bloc à choix parmi:
-a) un renforcement de 30 crédits dans le pilier principal;
-b) un pilier secondaire de 30 crédits.
-2. Pour la Maîtrise à 120 crédits, deux blocs différents à choix parmi:
-a) un renforcement de 30 crédits dans le pilier principal;
+10)
+11)
 
 4
 
+Teneur selon A du 6 mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+Teneur selon A du 6 mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+
 416.310.1
+4
+
+L’admission dans le pilier "Pathologie du langage" du Master of Arts en lettres
+et sciences humaines nécessite l’obtention d’un premier diplôme dans la
+discipline "logopédie".
+Organisation du
+cursus
+
+Art. 1412) 1Le Master comprend dans tous les cas un pilier principal de 60
+crédits, dont un mémoire de Master de 30 crédits. Le reste des crédits est
+réparti comme suit:
+1. Pour le Master à 90 crédits, un bloc à choix parmi:
+a) un renforcement de 30 crédits dans le pilier principal;
+b) un pilier secondaire de 30 crédits.
+2. Pour le Master à 120 crédits, deux blocs différents à choix parmi:
+a) un renforcement de 30 crédits dans le pilier principal;
 b) un pilier secondaire de 30 crédits;
 c) un bloc libre totalisant 30 crédits;
 d) un certificat complémentaire de 30 crédits.
@@ -324,9 +359,8 @@ programme d'études fait alors l'objet d'un contrat pédagogique.
 Dénomination du
 titre délivré
 
-Art. 14bis3) 1Si le pilier principal choisi est «Anthropologie», «Géographie
-humaine», «Migrations et citoyenneté», «Psychologie et éducation» ou
-«Sociologie», le titre délivré est intitulé Maîtrise universitaire en sciences
+Art. 14bis13) 1Suivant le pilier principal choisi, le titre délivré est un Master of
+Arts en lettres et sciences humaines ou un Master of Arts en sciences
 sociales.
 2
 
@@ -336,38 +370,52 @@ Eléments
 constitutifs du
 cursus
 
-Art. 154) 1Le pilier principal comporte 60 crédits. Il peut être renforcé à
+Art. 1514) 1Le pilier principal comporte 60 crédits. Il peut être renforcé à
 hauteur de 30 crédits. On l’appelle alors pilier principal renforcé (90 crédits). Le
 plan d’études du pilier principal, renforcé ou non, est prévu sur 4 semestres ou
-moins et comprend la rédaction et la soutenance du mémoire de Maîtrise.
+moins et comprend la rédaction et la soutenance du mémoire de Master.
 2
 
 Le pilier secondaire comporte 30 crédits. Il peut être suivi hors de la faculté ou
-de l’université conformément à l’article 14 alinéa 2.
+de l’université conformément à l’article 14, alinéa 2.
 3
 
 Le bloc libre comporte 30 crédits et peut s’intégrer uniquement dans la version
-à 120 crédits de la Maîtrise universitaire. Les compléments d’études au sens
-de l’article 13 alinéa 3 peuvent être validés dans le cadre du bloc libre à
-hauteur de 15 ECTS au maximum. Le reste des crédits du bloc libre doivent
-être pris dans l’offre de cours au niveau master.
+à 120 crédits du Master. Les compléments d’études au sens de l’article 13,
+alinéa 3 peuvent être validés dans le cadre du bloc libre à hauteur de 15 ECTS
+au maximum. Le reste des crédits du bloc libre doivent être pris dans l’offre de
+cours au niveau master.
 4
 
 Abrogé.
 
 5
 
-La faculté établit la liste des piliers de la Maîtrise universitaire. Les possibilités
-(30, 60 ou 90 crédits) peuvent être limitées par les plans d’études.
+La faculté établit la liste des piliers du Master. Les possibilités (30, 60 ou 90
+crédits) peuvent être limitées par les plans d’études.
 6
 
 La faculté peut proposer des programmes intégrés à 90 ou 120 crédits qui ne
 comportent pas les choix ci-dessus. Ces programmes font l’objet de
 règlements spéciaux ratifiés par le rectorat.
-Mémoire de
-maitrise
 
-Art. 16 1Avant la fin de ses études de Maîtrise, l’étudiant ou l’étudiante
+12)
+
+Teneur selon A du 6 mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+Introduit par A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du 6
+mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+14)
+Teneur selon A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du 6
+mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+13)
+
+5
+
+416.310.1
+Mémoire de
+Master
+
+Art. 1615) 1Avant la fin de ses études de Master, l’étudiant ou l’étudiante
 présente un mémoire sur un sujet de son choix, dans le cadre du pilier
 principal. Le sujet doit préalablement être agréé par un enseignant ou une
 enseignante, titulaire du doctorat, qui fonctionnera comme directeur ou
@@ -388,48 +436,28 @@ délai raisonnable avant la date prévue pour la soutenance.
 La note est attribuée à l’issue de la soutenance et tient compte de la
 prestation écrite et orale de l’étudiant ou l’étudiante. Toute note inférieure à 4
 constitue un échec et implique une nouvelle rédaction et une nouvelle
-3)
-4)
-
-Introduit par A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-Teneur selon A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-
-5
-
-416.310.1
 soutenance du mémoire conformément à la procédure du présent article.
 L’étudiant ou l’étudiante a droit à trois tentatives, sous peine d’élimination.
 5
 
-Après la validation du mémoire de Maîtrise et d’éventuels amendements
+Après la validation du mémoire de Master et d’éventuels amendements
 demandés à l’issue de la soutenance, un exemplaire supplémentaire du
 mémoire doit être déposé à la bibliothèque de la faculté.
 6
 
 Le décanat peut édicter des directives complémentaires sur la manière de
 rédiger le mémoire (longueur, mise en page, etc.).
-Acquisition de la
-Maîtrise
-universitaire pour
-les titulaires d’une
-licence
-
-Art. 175) La Maîtrise universitaire peut être décernée à l’étudiant titulaire
-d’une Licence ès lettres et sciences humaines de l’Université de Neuchâtel,
-moyennant l’acquisition de 30 crédits supplémentaires. Les dernières
-admissions en vue de l’acquisition de ces 30 crédits se feront pour le semestre
-de printemps 2012. Les modalités d’acquisition de ces 30 crédits sont définies
-par la faculté dans un règlement spécial. Dès la rentrée académique 20122013, plus personne ne sera admis dans cette filière.
+Art. 1716)
 
 TITRE IV
 Dispositions communes
 CHAPITRE 1
-Type d’enseignements, plans d’études et programmes d’études
+Type d’enseignements, plans d’études et programmes des cours17)
 Type
 d’enseignements
 
-Art. 18 1Les enseignements des piliers de la Maîtrise universitaire sont en
-principe distincts de ceux du Baccalauréat universitaire.
+Art. 1818) 1Les enseignements des piliers du Master sont en principe distincts
+de ceux du Bachelor.
 2
 
 Le décanat peut accorder des dérogations à l’alinéa précédent pour des
@@ -438,15 +466,29 @@ différence quant aux objectifs pédagogiques, aux exigences et aux niveaux
 d’évaluation du travail fourni par l’étudiant ou l’étudiante.
 Plans d’études
 
-Art. 19 1Le Conseil de faculté adopte les plans d'études des différents piliers
-de Baccalauréat et de maîtrise universitaires et les soumet à la ratification du
-rectorat.
+Art. 1919) 1Le Conseil de faculté adopte les plans d'études des différents
+piliers de Bachelor et de Master et les soumet à la ratification du rectorat.
 2
 
 Les plans d’études précisent les conditions générales de réussite des piliers,
 notamment en déterminant:
 a) la valeur en crédits des enseignements (isolés ou non) et des modules;
 b) les modalités d'évaluation des connaissances et des compétences, ainsi
+15)
+
+Teneur selon A du 6 mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+Abrogé par A du 6 mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+17)
+Teneur selon A du 6 mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+18)
+Teneur selon A du 6 mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+19)
+Teneur selon A du 6 mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+16)
+
+6
+
+416.310.1
 que les conditions de validation des crédits;
 c) s’il y a lieu, la composition des semestres d’études;
 d) s’il y a lieu, la composition des modules.
@@ -461,13 +503,6 @@ Il détermine les enseignements auxquels il sera possible de s’inscrire durant
 une année académique donnée et précise:
 a) les enseignements pour chacun des semestres avec leur dotation en
 heures d'enseignement et en crédits;
-5)
-
-6
-
-Teneur selon A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-
-416.310.1
 b) les enseignants et enseignantes responsables.
 Modules
 
@@ -480,14 +515,13 @@ sur une année académique au plus.
 Changement et
 abandon de pilier
 
-Art. 226) 1Sous réserve des cas d’échec, tout changement concernant un
+Art. 2220) 1Sous réserve des cas d’échec, tout changement concernant un
 pilier doit être annoncé au secrétariat de la faculté au plus tard:
-a) au début du cinquième semestre pour les piliers principaux du Baccalauréat
-universitaire;
-b) au début du troisième semestre pour les piliers de la Maîtrise universitaire.
-L’article 13 alinéas 2 et 3 s’applique par analogie aux changements de
-piliers. Conformément à l’article 14bis, le changement de pilier peut
-impliquer un changement de dénomination du titre délivré.
+a) au début du cinquième semestre pour les piliers principaux du Bachelor;
+b) au début du troisième semestre pour les piliers du Master. L’article 13,
+alinéas 2 et 3 s’applique par analogie aux changements de piliers.
+Conformément à l’article 14bis, le changement de pilier peut impliquer un
+changement de dénomination du titre délivré.
 2
 
 L'abandon d'un pilier ne donne pas droit à la reconnaissance automatique,
@@ -512,6 +546,14 @@ notamment pour les enseignements dispensés sous forme de blocs.
 L’inscription à un enseignement de la faculté engendre une inscription
 automatique à l’évaluation correspondante.
 
+20)
+
+Teneur selon A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du 6
+mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+
+7
+
+416.310.1
 CHAPITRE 3
 Modes d'évaluation, systèmes de notation, acquisition des crédits,
 sessions d'examens
@@ -534,21 +576,14 @@ Plusieurs enseignements peuvent, ensemble, faire l’objet d’une seule
 
 Tout examen est sanctionné par une note conformément à l’article 25.
 
-6)
-
-Teneur selon A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-
-7
-
-416.310.1
 4
 
 Les évaluations internes peuvent être appréciées par une note ou une
 appréciation "réussi" ou "échec".
 5
 
-Chaque pilier doit comprendre au minimum un examen au sens de l’alinéa 1
-lit. a.
+Chaque pilier doit comprendre au minimum un examen au sens de l’alinéa 1,
+lettre a.
 Notes
 
 Art. 25 1L’échelle de notation va de 1 (la plus mauvaise) à 6 (la meilleure).
@@ -596,12 +631,15 @@ Sur dérogation du rectorat, la faculté peut organiser des sessions
 extraordinaires.
 Examens oraux
 
+8
+
 Art. 28
 
 1
 
 Les examens oraux sont publics et durent 15, 20 ou 30 minutes.
 
+416.310.1
 2
 
 L’examen a lieu en français, dans la langue de l’enseignement ou dans une
@@ -633,10 +671,6 @@ autre langue avec l’accord de la personne titulaire de l’enseignement.
 
 L'examen a lieu sous la surveillance d'un membre du corps professoral et/ou
 de collaborateurs ou collaboratrices de l'enseignement et de la recherche.
-
-8
-
-416.310.1
 4
 
 L'examen est évalué par un jury de 2 membres au moins, dont la ou les
@@ -658,7 +692,7 @@ Art. 31 1Tout étudiant, toute étudiante, tout auditeur ou toute auditrice peut
 demander à être évalué sur chacun des enseignements qu’il ou elle a suivi.
 2
 
-Conformément à l’article 23 alinéa 2, l’inscription aux examens et aux
+Conformément à l’article 23, alinéa 2, l’inscription aux examens et aux
 évaluations internes de la faculté se fait de manière automatique sur la base
 des inscriptions aux enseignements. Elle ne peut être faite indépendamment
 d’une inscription préalable à l’enseignement.
@@ -670,8 +704,8 @@ l’université qui les dispense.
 Obligation de
 s’inscrire
 
-Art. 32 1Toute personne inscrite à un ou des enseignement(s) de la faculté a
-l’obligation de se présenter pour sa première tentative:
+Art. 3221) 1Toute personne inscrite à un ou des enseignement(s) de la faculté
+a l’obligation de se présenter pour sa première tentative:
 a) lors de la session suivant immédiatement la fin du ou des enseignement(s)
 concerné(s), si l’évaluation a lieu sous forme d’examen;
 b) au plus tard trois mois après la fin de la session d’examens suivant
@@ -679,8 +713,15 @@ immédiatement le semestre au cours duquel a été dispensé l’enseignement,
 si l’évaluation a lieu sous forme d’évaluation interne.
 2
 
-Le non respect de l’alinéa précédent entraine l’échec à l’évaluation ou aux
+Le non-respect de l’alinéa précédent entraine l’échec à l’évaluation ou aux
 évaluations concernée(s).
+21)
+
+Teneur selon A du 6 mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+
+9
+
+416.310.1
 3
 
 Le décanat peut, sur demande et pour de justes motifs, octroyer des
@@ -702,19 +743,15 @@ un examen ou une évaluation interne au sens de l’article 37.
 Retrait pour justes
 motifs et absence
 
-Art. 34 1Passé le délai fixé à l'article 33 alinéa 1, le retrait n’est possible que
-pour justes motifs (par exemple maladie, accident, décès d'un proche). La
+Art. 3422) 1Passé le délai fixé à l'article 33, alinéa 1, le retrait n’est possible
+que pour justes motifs (par exemple maladie, accident, décès d'un proche). La
 demande de retrait doit alors être adressée sans délai au décanat,
 accompagnée de tous les justificatifs nécessaires.
-
-9
-
-416.310.1
 2
 
 Le décanat prend une décision dans les 3 jours, mais au plus tard la veille du
-premier/prochain examen de l’étudiant ou l’étudiante, resp. la veille de
-l’évaluation interne concernée.
+premier/prochain examen de l’étudiant ou l’étudiante, respectivement la veille
+de l’évaluation interne concernée.
 3
 
 Lorsque le retrait porte sur une session et qu’un ou plusieurs examens ont
@@ -723,11 +760,11 @@ que le retrait soit admis ou non.
 4
 
 Lorsque le retrait est admis, il rend caduque l’inscription aux examens
-concernés, resp. à l’évaluation interne concernée. Les examens retirés doivent
-alors être répétés conformément à l’article 37. Lorsque le retrait porte sur une
-évaluation interne, les responsables de l'enseignement concerné fixe une
-nouvelle date pour l'évaluation, d'entente avec l'étudiant ou l’étudiante et dans
-le cadre fixé par l’article 37.
+concernés, respectivement à l’évaluation interne concernée. Les examens
+retirés doivent alors être répétés conformément à l’article 37. Lorsque le retrait
+porte sur une évaluation interne, les responsables de l'enseignement concerné
+fixe une nouvelle date pour l'évaluation, d'entente avec l'étudiant ou l’étudiante
+et dans le cadre fixé par l’article 37.
 5
 
 Lorsque le retrait n’est pas admis et que, sans juste motif, l’étudiant ou
@@ -756,16 +793,23 @@ allant jusqu'à l'exclusion peuvent être proposées par la faculté et décidé
 le rectorat. Le plagiat est considéré comme un cas de fraude et doit être
 signalé au rectorat.
 
+22)
+
+10
+
+Teneur selon A du 6 mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+
+416.310.1
 CHAPITRE 6
 Résultats
-Section 1 : Conditions de réussite
+Section 1: Conditions de réussite
 Réussite d’une
 évaluation
 
 Art. 36 1Une évaluation est réussie lorsque sa note est égale ou supérieure à
-4 ou que l’appréciation attribuée est « réussi ». Elle est alors considérée
-comme acquise et ne peut être répétée. Une note inférieure à 4 représente
-une prestation insuffisante.
+4 ou que l’appréciation attribuée est «réussi». Elle est alors considérée comme
+acquise et ne peut être répétée. Une note inférieure à 4 représente une
+prestation insuffisante.
 2
 
 Au sein d'un même module, une note inférieure à 4, mais égale ou supérieure
@@ -778,10 +822,6 @@ d’examens suivante. L’essai précédant est alors considéré comme un éche
 Toute évaluation dont la note est inférieure à 3 ou dont l’appréciation est
 « échec » ne peut être compensée et doit être répétée. Elle entraine l’échec au
 module dont elle fait partie, indépendamment de la moyenne de celui-ci.
-
-10
-
-416.310.1
 Répétition d’une
 évaluation
 
@@ -820,13 +860,13 @@ Toute compensation entre modules est exclue.
 
 Echec
 
-Art. 39 Est en situation d’échec, l’étudiant ou l’étudiante qui :
+Art. 39 Est en situation d’échec, l’étudiant ou l’étudiante qui:
 a) ne se présente pas, sans juste motif, à une évaluation à laquelle il ou elle
 est inscrit(e);
 b) ne satisfait pas aux conditions de réussite d’une évaluation ou d’un module;
 c) se rend coupable de fraude ou de plagiat.
 
-Section 2 : Calcul des moyennes
+Section 2: Calcul des moyennes
 Moyenne d’un
 module
 
@@ -837,57 +877,52 @@ d’elles. Les équivalences accordées sont également prises en considération
 
 Seules les évaluations et équivalences notées comptent dans la moyenne.
 
+11
+
+416.310.1
 3
 
 La moyenne d'un module est calculée au centième et n’est pas arrondie.
 
 Réussite du titre
 
-Art. 417) 1Le Baccalauréat universitaire en lettres et sciences humaines est
-décerné à toute personne remplissant les conditions suivantes:
-a) être immatriculé en Baccalauréat universitaire en lettres et sciences
-humaines;
+Art. 4123) 1Le Bachelor est décerné à toute personne remplissant les
+conditions suivantes:
+a) être immatriculé en Bachelor;
 b) avoir acquis 180 crédits au moins, conformément aux dispositions du
 présent règlement;
 c) avoir obtenu une moyenne générale de 4 au moins.
-2La
+2Le Master est décerné à toute personne remplissant les conditions suivantes:
 
-Maîtrise universitaire est décernée à toute personne remplissant les
-conditions suivantes:
-a) être immatriculé en Maîtrise universitaire;
+a) être immatriculé en Master;
 b) avoir acquis au moins 90 crédits (respectivement 120 crédits), dans le
-respect des dispositions du présent règlement et sous réserve de l’alinéa 3 du
-présent article;
-7)
-
-Teneur selon A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-
-11
-
-416.310.1
+respect des dispositions du présent règlement et sous réserve de l’alinéa 3
+du présent article;
 c) avoir obtenu une moyenne générale de 4 au moins.
 2bis
 
-Le ou la titulaire d’une Maîtrise universitaire en lettres et sciences humaines
-ne peut obtenir une Maîtrise en sciences sociales dans les mêmes piliers et
+Le ou la titulaire d’un Master of Arts en lettres et sciences humaines ne peut
+obtenir un Master of Arts en sciences sociales dans les mêmes piliers et
 inversement. Il ou elle peut toutefois obtenir une attestation d’équivalence.
 3
 
-Le ou la titulaire d'une Maîtrise universitaire à 120 crédits conformément au
-présent règlement ne peut prétendre à la délivrance d'une Maîtrise
-universitaire à 90 crédits dans les mêmes piliers. Inversement, le ou la titulaire
-d'une Maîtrise à 90 crédits conformément au présent règlement ne peut
-prétendre à la délivrance d'une Maîtrise universitaire à 120 crédits dans les
-mêmes piliers.
+Le ou la titulaire d'un Master à 120 crédits conformément au présent
+règlement ne peut prétendre à la délivrance d'un Master à 90 crédits dans les
+mêmes piliers. Inversement, le ou la titulaire d'un Master à 90 crédits
+conformément au présent règlement ne peut prétendre à la délivrance d'un
+Master à 120 crédits dans les mêmes piliers.
 4
 
-L’étudiant ou l’étudiante qui ne peut plus atteindre les 120 crédits pour la
-Maîtrise universitaire, mais qui satisfait les conditions de celle à 90 crédits peut
-demander la délivrance de la Maîtrise universitaire à 90 crédits.
-Moyenne générale Art. 42 1La moyenne générale du titre est le résultat de la pondération des
+L’étudiant ou l’étudiante qui ne peut plus atteindre les 120 crédits pour le
+Master, mais qui satisfait les conditions de celle à 90 crédits peut demander la
+délivrance du Master à 90 crédits.
+Moyenne générale Art. 42
 du titre
-moyennes de modules et des notes des enseignements isolés par le nombre
 
+1
+
+La moyenne générale du titre est le résultat de la pondération des
+moyennes de modules et des notes des enseignements isolés par le nombre
 de crédits attribués à chacun d’eux.
 2
 
@@ -898,25 +933,38 @@ considération dans la mesure où une note leur a été attribuée.
 La moyenne générale du titre universitaire est calculée au centième et n'est
 pas arrondie.
 
-Section 3 : Elimination et procédure d’évaluation spéciale
+Section 3: Elimination et procédure d’évaluation spéciale
 Élimination d’un
 pilier
 
-Art. 438) 1Est éliminée d'un pilier toute personne qui échoue trois fois au
+Art. 4324) Est éliminée d'un pilier toute personne qui échoue trois fois au
 même module ou enseignement isolé obligatoire ou qui ne peut plus répondre
 aux exigences d’un pilier.
+1
+
 2
 
 L'étudiant ou l’étudiante éliminé-e d'un pilier peut en changer conformément à
 l’article 22, mais sous réserve des articles 7 et 44.
+
+23)
+
+Teneur selon A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du 6
+mai 2014 (FO N° 46) avec effet au 15 septembre 2014
+24)
+Teneur selon A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+
+12
+
+416.310.1
 Élimination du
 cursus
 
-Art. 449)
+Art. 4425)
 
 1
 
-Est éliminé du cursus, l'étudiant ou l’étudiante qui :
+Est éliminé du cursus, l'étudiant ou l’étudiante qui:
 
 a) a été éliminé de 2 piliers du même cursus, conformément à l'article
 précédent et/ou;
@@ -930,7 +978,7 @@ Procédure
 d’évaluation
 spéciale
 
-Art. 4510) 1A la fin de chaque session d'examens, le décanat organise une
+Art. 4526) 1A la fin de chaque session d'examens, le décanat organise une
 consultation afin d'apprécier, sur la base de l'ensemble des notes, les cas des
 candidats et candidates qui se trouvent en situation d’élimination au sens des
 articles 43 et 44.
@@ -938,52 +986,41 @@ articles 43 et 44.
 
 Le décanat convoque au besoin les membres du corps professoral concernés
 qui doivent se tenir à disposition.
-8)
-
-Teneur selon A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-Teneur selon A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-10)
-Teneur selon A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-9)
-
-12
-
-416.310.1
 3
 
 Après consultation du jury de l’examen, le décanat peut corriger le résultat en
 faveur de l’étudiant ou de l’étudiante.
 Art. 46
 
-11)
+27)
 
-Section 4 : Communication des résultats, remise du titre et mention
+Section 4: Communication des résultats, remise du titre et mention
 Communication
-des résultats,
-procès-verbal
-d’examen
+des résultats
 
-Art. 47 1La notification des résultats se fait par voie électronique à la fin de
-chaque session.
+Art. 4728) 1La notification des résultats se fait par voie électronique à la fin de
+chaque session et vaut décision.
 2
 
-Les décisions d’échecs définitifs sont communiquées sous forme d’un procèsverbal d’examens, au sens de l’article 53, alinéa 2.
+Les décisions d'élimination de pilier ou de cursus consécutives à un échec
+définitif sont communiquées par courrier postal recommandé, accompagné du
+relevé de notes.
 3
 
-Sur demande, les autres résultats peuvent faire l’objet d’un procès-verbal
-d’examens au sens de l’article 53, alinéa 2.
+Abrogé.
+
 Remise du titre
 
-Art. 4812) 1Le titre correspondant est conféré à toute personne remplissant
+Art. 4829) 1Le titre correspondant est conféré à toute personne remplissant
 toutes les conditions de réussite conformément à l'article 41.
-2Le titre décerné mentionne les piliers choisis. Pour la maîtrise universitaire, il
+2Le
 
-indique également la ou les orientation(s) choisie(s) pour chaque pilier.
+titre décerné mentionne les piliers choisis. Pour le Master, il indique
+également la ou les orientation(s) choisie(s) pour chaque pilier.
 3
 
-Conformément à l’article 41 alinéa 3, un étudiant ou une étudiante ne peut
-prétendre à la délivrance de deux Maîtrises universitaires dans les mêmes
-piliers.
+Conformément à l’article 41, alinéa 3, un étudiant ou une étudiante ne peut
+prétendre à la délivrance de deux Masters dans les mêmes piliers.
 4
 
 Dès la réussite du titre et avant sa remise officielle, la faculté délivre à
@@ -992,14 +1029,30 @@ particulier les modules et leur composition, le nombre de crédits
 correspondants, les notes des modules, la moyenne générale du titre et, le cas
 échéant, la mention. Cette attestation fait foi jusqu'à la remise du titre et du
 Supplément au diplôme.
+
+25)
+
+Teneur selon A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+27)
+Abrogé par A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+28)
+Teneur selon A du 6 mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+29)
+Teneur selon A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du 6
+mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+26)
+
+13
+
+416.310.1
 Supplément au
 diplôme
 
-Art. 49 Un Supplément au diplôme, contenant un descriptif du cursus
+Art. 4930) Un supplément au diplôme, contenant un descriptif du cursus
 d’études suivi avec succès par l’étudiant ou l’étudiante est délivré en même
-temps que le titre. Pour la maîtrise universitaire, il indique également la ou les
-orientation(s) choisie(s) pour chaque pilier ainsi que le titre du mémoire de
-maitrise.
+temps que le titre. Pour le Master, il indique également la ou les orientation(s)
+choisie(s) pour chaque pilier ainsi que le titre du mémoire de Master.
 
 Mention
 
@@ -1014,25 +1067,14 @@ Equivalences et mobilité
 
 1
 
-Art. 5113) Le décanat décide des équivalences à accorder pour des
+Art. 5131) Le décanat décide des équivalences à accorder pour des
 prestations d'études déjà effectuées à la faculté et auprès d'une institution
 d'enseignement supérieure suisse ou étrangère, en s'inspirant, dans la mesure
-11)
-
-Abrogé par A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-Teneur selon A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-13)
-Teneur selon A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-12)
-
-13
-
-416.310.1
 du possible, des principes applicables en cas de mobilité.
 2
 
-Le bloc libre de la Maîtrise universitaire au sens de l’article 2 alinéa 7, ne peut
-faire l’objet d’aucune équivalence.
+Le bloc libre du Master au sens de l’article 2, alinéa 7, ne peut faire l’objet
+d’aucune équivalence.
 3
 
 La demande d'équivalence doit être faite au moment de l'inscription dans le
@@ -1049,6 +1091,7 @@ e) une attestation officielle de l'établissement d'origine certifiant les
 enseignements suivis, les modes d'évaluation appliqués, ainsi que les notes
 et les crédits obtenus.
 4
+
 Les équivalences accordées sont validées en crédits et, pour autant qu’elles
 le soient dans la faculté d’origine, notées. Le cas échéant, pour les résultats
 formulés dans un système de notation différent de celui défini dans le présent
@@ -1057,19 +1100,27 @@ règlement, le décanat a pouvoir de décision.
 
 Les personnes au bénéfice d’un titre délivré par l’Institut de langue et
 civilisation françaises de l’Université de Neuchâtel peuvent, sur demande,
-obtenir les équivalences suivantes dans le cadre du Baccalauréat universitaire
-en lettres et sciences humaines:
-d) 90 crédits, à faire valoir comme pilier principal renforcé, au sens de l’article
+obtenir les équivalences suivantes dans le cadre du Bachelor:
+a) 90 crédits, à faire valoir comme pilier principal renforcé, au sens de l’article
 10 alinéa 1 pour les titulaires du Diplôme pour l’enseignement du français
 langue étrangère;
-e) 40 crédits, à faire valoir comme pilier secondaire, au sens de l’article 10
+b) 40 crédits, à faire valoir comme pilier secondaire, au sens de l’article 10
 alinéa 2 pour les titulaires du Certificat d’études françaises.
+30)
+31)
+
+14
+
+Teneur selon A du 6 mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+Teneur selon A du 6 juin 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du 6
+mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+
+416.310.1
 6Les
 
 étudiants et étudiantes ayant déjà acquis des crédits dans une autre
 université peuvent faire valider par la faculté au maximum 90 crédits dans le
-cadre du Baccalauréat universitaire et 30 crédits dans le cadre de la maîtrise
-universitaire.
+cadre du Bachelor et 30 crédits dans le cadre du Master.
 7
 
 La faculté peut proposer au rectorat de conclure des conventions
@@ -1087,26 +1138,26 @@ les conditions de réussite de l'établissement d'accueil.
 
 TITRE V
 Dispositions finales et transitoires
-Procédure et voies Art. 53 1Les mesures prises en application du présent règlement font l’objet
+Procédure et voies Art. 5332)
 de droit
+
+1
+
+Les mesures prises en application du présent règlement font l’objet
 d’une décision du décanat.
-
-14
-
-416.310.1
 2
 
-Les procès-verbaux d’examens valent dans tous les cas décision.
+Abrogé.
 
 3
 
 Au surplus, sont applicables les règles de procédure de la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197914).
+et la juridiction administratives (LPJA), du 27 juin 197933).
 4
 
 Les décisions prises en application du présent règlement peuvent faire l’objet
 d’un recours au rectorat, conformément à l’article 80 de la loi sur l’Université,
-du 5 novembre 200215).
+du 5 novembre 200234).
 Dispositions
 finales
 
@@ -1118,12 +1169,12 @@ Le présent règlement entre en vigueur le 1er août 2010.
 
 2
 
-Il abroge dès son entrée en vigueur :
+Il abroge dès son entrée en vigueur:
 
 a) le règlement d'études et d'examens de la Maîtrise universitaire en lettres et
-sciences humaines (Master of Arts), du 25 janvier 200616);
+sciences humaines (Master of Arts), du 25 janvier 200635);
 b) le règlement d'études et d'examens du Baccalauréat universitaire en lettres
-et sciences humaines (Bachelor of Arts), du 11 octobre 200617).
+et sciences humaines (Bachelor of Arts), du 11 octobre 200636).
 3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -1133,14 +1184,30 @@ transitoires
 
 Art. 55 1Les étudiants et étudiantes immatriculés en Maîtrise universitaire en
 lettres et sciences humaines avant le semestre d’automne 2010-2011 ne sont
-pas soumis aux nouvelles exigences des articles 14, alinéa 1 chiffre 1 et 15,
+pas soumis aux nouvelles exigences des articles 14, alinéa 1, chiffre 1 et 15,
 alinéa 3. Ils et elles peuvent donc valider un bloc libre de 30 crédits dans le
 cadre de la Maîtrise universitaire en lettres et sciences humaines à 90 crédits.
 De même, le nombre de crédits de rattrapage validés dans le cadre du bloc
 libre n’est pas limité pour ces étudiants et étudiantes.
+
+32)
+
+Teneur selon A du 6 mai 2014 (FO 2014 N° 46) avec effet au 15 septembre 2014
+RSN 152.130
+34)
+RSN 416.10
+35)
+FO 2006 N°64
+36)
+FO 2007 N°6
+33)
+
+15
+
+416.310.1
 2
 
-Les nouvelles dispositions de l’article 36, alinéa 2 et 3 relatives à
+Les nouvelles dispositions de l’article 36, alinéas 2 et 3 relatives à
 l’impossibilité de valider une note inférieure à 3 s’appliquent uniquement à
 partir des matières du semestre d’automne 2010-2011. Les notes inférieures à
 3 validées avant le semestre d’automne 2010-2011 peuvent être compensées.
@@ -1150,8 +1217,8 @@ Les nouvelles dispositions relatives à la moyenne des modules (art. 40, al. 3),
 s’appliquent uniquement à partir de l’année académique 2010-2011. Les
 moyennes de modules déjà arrondies au demi-point restent arrondies au demipoint. Les modules qui ne sont pas complets au terme de l’année académique
 2009-2010 verront leur moyenne calculée au centième conformément à
-l’article 40 alinéa 3.
-Disposition transitoire à la modification du 6 juin 201218)
+l’article 40, alinéa 3.
+Disposition transitoire à la modification du 6 juin 201237)
 Le nouveau titre est délivré aux personnes qui débutent le cursus à la rentrée
 2012-2013. Les étudiants qui auront terminé leur master ces prochains
 semestres pourront choisir si c’est le titre de maîtrise universitaire en lettres et
@@ -1159,16 +1226,9 @@ sciences humaines ou celui de maîtrise universitaire en sciences sociales qui
 leur sera délivré.
 
 Règlement ratifié par le rectorat, le 29 mars 2010
-14)
 
-RSN 152.130
-RSN 416.10
-16)
-FO 2006 N°64
-17)
-FO 2007 N°6
-18)
+37)
+
+16
+
 FO 2012 N° 36
-15)
-
-15
