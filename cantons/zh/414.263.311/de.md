@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.311"
 title: "Besondere Studienordnung für den Bachelor of Arts in Vermittlung von Kunst und Design der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2013-02-01"
-source: "https://zh.odat.ch/cc/414.263.311-080.html"
+version: "2014-09-15"
+source: "https://zh.odat.ch/cc/414.263.311-086.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23698"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -33,11 +33,11 @@ beschliesst:
 
 <sup>3</sup> Das Ausbildungskonzept regelt die inhaltlichen Ziele und Grundlagen.
 
-###### § 2 Ziele des Studiums
+###### § 2[^4] Ziele des Studiums
 
-<sup>1</sup> Die Studierenden werden für eine fundierte Vermittlungstätigkeit im Bildungs- und Kulturbereich ausgebildet. In den zwei Vertiefungsrichtungen entwickeln sie Lehr-Lern-Kompetenzen für unterschiedliche Zielgruppen.
+<sup>1</sup> Die Studierenden werden für Vermittlungstätigkeiten im Bildungs- und Kulturbereich ausgebildet. In den zwei Vertiefungen entwickeln sie Lehr-Lern-Kompetenzen für unterschiedliche Zielgruppen.
 
-<sup>2</sup> Die Studierenden der Vertiefung Bildnerisches Gestalten an Maturitätsschulen werden entsprechend den Vorgaben des Reglements über die Anerkennung von gymnasialen Maturitätsausweisen[^4] auf die Lehrtätigkeit an Gymnasien vorbereitet. Der Abschluss zur Lehrerin oder zum Lehrer für Bildnerisches Gestalten erfolgt nach dem konsekutiven Studium im Master of Arts in Art Education, Vertiefung Bilden und Vermitteln, oder einem vergleichbaren Masterstudiengang.
+<sup>2</sup> Die Studierenden der Vertiefung Bildnerisches Gestalten an Maturitätsschulen werden entsprechend den Vorgaben des Reglements über die Anerkennung der Lehrdiplome für Maturitätsschulen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) auf ihre berufliche Tätigkeit vorbereitet. Das Lehrdiplom für Maturitätsschulen, Fachrichtung Bildnerisches Gestalten, wird nach dem konsekutiven Studium im Master of Arts in Art Education, Vertiefung Bilden und Vermitteln, oder einem vergleichbaren Masterstudiengang erlangt.
 
 <sup>3</sup> Die Studierenden der Vertiefung Ästhetische Bildung/Soziokultur werden auf die Vermittlung von Kunst, Design und Kultur vorbereitet, insbesondere auf das Anleiten und das Begleiten der Herstellung entsprechender Werke und Produkte.
 
@@ -51,7 +51,7 @@ beschliesst:
 - b. [^3] einen positiven Entscheid der fachlichen Eignungsabklärung vorweist,
 - c. nachweist, dass sie oder er über genügend Deutschkenntnisse und, soweit erforderlich, über genügend Englischkenntnisse verfügt, um dem Unterricht folgen zu können.
 
-<sup>2</sup> Zur Vertiefung Bildnerisches Gestalten an Maturitätsschulen wird zugelassen, wer zusätzlich über eine gymnasiale Maturität oder einen gleichwertigen Abschluss (Universitätszulassung, Primarlehrerdiplom) verfügt.
+<sup>2</sup> Zur Vertiefung Bildnerisches Gestalten an Maturitätsschulen wird zugelassen, wer zusätzlich über eine gymnasiale Maturität oder ein EDK-anerkanntes Primarlehrerdiplom verfügt.[^4]
 
 <sup>3</sup> Für beide Vertiefungen wird das Absolvieren eines Propädeutikums, eines gestalterischen Vorkurses oder einer gleichwertigen Vorbildung empfohlen.
 
@@ -100,7 +100,7 @@ Zur fachlichen Eignungsabklärung werden Kandidierende zugelassen, welche die un
 
 Für die fachliche Eignungsabklärung sind insbesondere folgende Kriterien massgebend:[^3]
 
-- a. gestalterisch-künstlerisches Potenzial auf dem Niveau eines einjährigen Basisstudiums,
+- a. [^4] gestalterisch-künstlerisches Potenzial,
 - b. ausgeprägtes Interesse an künstlerischen und ästhetischen, sozialen und kulturellen Phänomenen der Gegenwart und deren Vermittlung sowie an wissenschaftlichen und didaktischen Fragestellungen,
 - c. Kommunikationsfähigkeit, pädagogisch-didaktische Eignung, Sozialkompetenz.
 
@@ -108,7 +108,7 @@ Für die fachliche Eignungsabklärung sind insbesondere folgende Kriterien massg
 
 <sup>1</sup> Für das Aufnahmeverfahren ist die Studiengangsleitung zuständig.
 
-<sup>2</sup> Sie bestimmt für jede Vertiefungsrichtung eine Prüfungskommission, bestehend aus mindestens zwei Dozierenden des Studiengangs.
+<sup>2</sup> Sie bestimmt für jede Vertiefung eine Prüfungskommission, bestehend aus mindestens zwei Dozierenden des Studiengangs.[^4]
 
 <sup>3</sup> Über die definitive Zulassung entscheidet die Departementsleitung auf Antrag der Studiengangsleitung. Die Studiengangsleitung stützt ihre Anträge auf die Ergebnisse der Prüfungskommission.
 
@@ -124,11 +124,11 @@ Für die fachliche Eignungsabklärung sind insbesondere folgende Kriterien massg
 
 <sup>2</sup> Der Studiengang ist modular aufgebaut. Ein Modul besteht aus einem oder mehreren Kursen.
 
-<sup>3</sup> Die Studierenden wählen im Rahmen der Ausbildungskonzepte ihre Module abhängig von Semester und Vertiefung.[^3]
+<sup>3</sup> Die Studierenden wählen im Rahmen des Ausbildungskonzeptes ihre Module abhängig von Semester und Vertiefung.[^4]
 
 <sup>4</sup> Das Studienangebot besteht aus Pflicht-, Wahlpflicht- und Wahlmodulen.
 
-<sup>5</sup> Für die einzelnen Vertiefungsrichtungen können durch die Studiengangsleitung curriculare Vorgaben gemacht werden.
+<sup>5</sup> Für die einzelnen Vertiefungen können durch die Studiengangsleitung curriculare Vorgaben gemacht werden.[^4]
 
 <sup>6</sup> Bei ungenügender Teilnehmerzahl, infolge höherer Gewalt oder bei längerem Ausfall einer oder eines Dozierenden durch Unfall oder Krankheit kann eine angekündigte Lehrveranstaltung abgesagt werden. Es besteht kein Anspruch auf Ersatz.
 
@@ -146,7 +146,9 @@ Für die fachliche Eignungsabklärung sind insbesondere folgende Kriterien massg
 
 <sup>1</sup> Der Studiengang umfasst Studienleistungen im Umfang von 180 ECTS-Punkten.
 
-<sup>2</sup> Das Studium ist in mindestens sechs bis höchstens zehn Semestern zu absolvieren.[^3]
+<sup>2</sup> Das Studium in der Vertiefung Bildnerisches Gestalten an Maturitätsschulen umfasst 180 ECTS-Punkte einschliesslich der für das Lehrdiplom für Maturitätsschulen erforderlichen beruflichen Ausbildung. Das Lehrdiplom wird gemäss § 2 Abs. 2 nach dem konsekutiven Masterstudium erlangt.[^5]
+
+<sup>3</sup> Das Studium ist in mindestens sechs bis höchstens zehn Semestern zu absolvieren.[^3]
 
 ###### § 12 Semesterstrukturen
 
@@ -202,6 +204,8 @@ Studienleistungen können in Einzel- oder in Gruppenarbeit erbracht werden.
 <sup>1</sup> Studienleistungen aus anderen Modulen oder Campus-Punkte können anstelle eines oder mehrerer Pflicht- oder Wahlpflicht-Module angerechnet werden, wenn sie in Inhalt und Lernzielen vergleichbar und von der Studiengangsleitung vorgängig anerkannt worden sind.
 
 <sup>2</sup> Beim Nachweis gleichwertiger Studienleistungen, die innerhalb vorangegangener abgeschlossener Ausbildungen erbracht wurden, kann der Erlass von Teilen der Ausbildung beantragt werden. Zuständig für den Entscheid ist die Departementsleitung auf Antrag der Studiengangsleitung.
+
+<sup>3</sup> Für die Vertiefung Bildnerisches Gestalten an Maturitätsschulen werden vorgängig erbrachte Studienleistungen gemäss den Grundsätzen der Richtlinien der EDK\* angerechnet.[^5] \* Richtlinien für die Anrechnung bereits erbrachter Studienleistungen im Rahmen der Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschul- und Primarstufe, der Sekundarstufe I, für Maturitätsschulen und für Sonderpädagogik vom 28. Januar 2008.
 
 ###### § 18 Unbegründet versäumte Leistungsnachweise
 
@@ -290,7 +294,7 @@ Studienleistungen können in Einzel- oder in Gruppenarbeit erbracht werden.
 
 ###### § 27 Diplom
 
-<sup>1</sup> Das Bachelordiplom wird verliehen, wenn 180 ECTS-Punkte erreicht wurden sowie alle Leistungsnachweise bestanden sind.
+<sup>1</sup> Das Bachelordiplom wird verliehen, wenn 180 ECTS-Punkte erreicht sowie alle Leistungsnachweise bestanden wurden.[^4]
 
 <sup>2</sup> Zuständig für die Erteilung des Diploms ist die Departementsleitung auf Antrag der Studiengangsleitung.
 
@@ -306,12 +310,18 @@ Studienleistungen können in Einzel- oder in Gruppenarbeit erbracht werden.
 
 <sup>2</sup> Auf den gleichen Zeitpunkt wird die Besondere Studienordnung des Studiengangs Bachelor of Arts in Vermittlung von Gestaltung und Kunst vom 6. September 2005 aufgehoben.
 
-###### § 29[^5] Übergangsbestimmung
+###### § 29[^6] Übergangsbestimmung
 
 Studierende, die ihr Studium vor dem Herbstsemester 2013/14 begonnen haben, können es gemäss § 11 Abs. 2 in der Fassung vom 26. August 2009 in höchstens zwölf Semestern absolvieren.
+
+###### § 30[^5] Übergangsbestimmung zur Änderung vom 7. Mai 2014
+
+Studierende, die ihr Studium in der Vertiefung Bildnerisches Gestalten an Maturitätsschulen vor dem Herbstsemester 2014/15 aufgenommen haben, schliessen dieses nach § 11 in der Fassung vom 29. August 2012 und dem entsprechenden Ausbildungskonzept ab.
 
 [^1]: OS 64, 597. Vom Fachhochschulrat genehmigt am 29. September 2009.
 [^2]: LS 414.262.
 [^3]: Fassung gemäss B vom 29. August 2012 (OS 67, 582; ABl 2012-10-12). In Kraft seit 1. Februar 2013.
-[^4]: LS 410.5.
-[^5]: Eingefügt durch B vom 29. August 2012 (OS 67, 582; ABl 2012-10-12). In Kraft seit 1. Februar 2013.
+[^4]: Fassung gemäss B vom 7. Mai 2014 (OS 69, 337; ABl 2014-06-13). In Kraft seit 15. September 2014.
+[^5]: Eingefügt durch B vom 7. Mai 2014 (OS 69, 337; ABl 2014-06-13). In Kraft seit 15. September 2014.
+[^6]: Eingefügt durch B vom 29. August 2012 (OS 67, 582; ABl 2012-10-12). In Kraft seit 1. Februar 2013.
+[^7]: LS 410.5.
