@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.331.1"
 title: "Règlement d'études et d'examens du Bachelor of Science en sciences économiques"
 lang: "fr"
-version: "2013-06-17"
-source: "https://www.lexfind.ch/tolv/63215/fr"
+version: "2014-09-15"
+source: "https://www.lexfind.ch/tolv/63216/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12038"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ mai
 Règlement
 d'études et d'examens du Bachelor of Science en
 sciences économiques
+
+Etat au
+15 septembre 2014
 
 Le Conseil de faculté de la faculté des sciences économiques,
 vu les articles 36, alinéa 2, lettre c et 70, alinéa 2, de la loi sur l’Université (LU),
@@ -77,7 +80,6 @@ par la faculté.
 2Les 180 crédits du Bachelor en sciences économiques doivent être obtenus
 
 dans un délai maximum de 10 semestres, à compter du début des études dans
-
 o
 
 FO 2013 N 35
@@ -118,9 +120,10 @@ dispensés en anglais.
 Equivalences en
 cas de mobilité
 
-Art. 8 1L'étudiant qui effectue un séjour de mobilité dans une autre université
-– suisse ou étrangère – et qui souhaite obtenir une équivalence pour des
-crédits ECTS dans le cadre du bachelor en fait la demande écrite au décanat.
+Art. 82) 1L'étudiant qui effectue un séjour de mobilité dans une autre
+université – suisse ou étrangère – et qui souhaite obtenir une équivalence pour
+des crédits ECTS dans le cadre du bachelor en fait la demande écrite au
+décanat.
 2La demande d’équivalence doit contenir les éléments suivants:
 
 a) les prestations d'études (cours, séminaires et travaux écrits) effectuées
@@ -138,26 +141,35 @@ obtenus.
 3Le décanat décide des équivalences en tenant compte des conventions de
 
 mobilité existantes.
-4Le
+4
 
-nombre de crédits ECTS obtenus dans le cadre de programmes de
-mobilité ne peut pas dépasser 90.
+Le nombre de crédits ECTS admis dans le cadre de programmes de mobilité
+ou au titre d’équivalences au moment de l’admission (art. 9) ne peut pas
+dépasser 90 ECTS au total.
+2)
+
+2
+
+Teneur selon A du 25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014
+
+416.331.1
 Equivalences au
 moment de
 l'admission
 
-2
-
-Art. 9 1Avec sa demande d’admission, un étudiant qui peut se prévaloir
+Art. 93) 1Avec sa demande d’admission, un étudiant qui peut se prévaloir
 d’études universitaires antérieures de niveau bachelor dans une autre faculté
-
-416.331.1
 ou université et qui souhaite être dispensé de certains cours, doit présenter au
 décanat une demande d'équivalence.
 2La
 
 demande d'équivalence doit contenir tous les éléments mentionnés à
 l'article 8.
+3Le
+
+nombre de crédits ECTS admis au titre d’équivalences au moment de
+l’admission ou de programmes de mobilité (art. 8) ne peut pas dépasser 90
+ECTS au total.
 
 CHAPITRE 3
 Contrôle des connaissances
@@ -196,11 +208,11 @@ Art. 12 1Conformément à l’article 11, alinéa 3, la première inscription au
 aux évaluations pour les enseignements suivis dans une autre
 faculté ou université est régie par les dispositions propres à la faculté ou à
 l’université qui les dispense.
+3Pour
+
 la deuxième inscription et les suivantes, l’étudiant doit s’inscrire luimême soit à l’évaluation de la session de rattrapage suivante, soit à
 l’évaluation correspondant au semestre durant lequel le cours est à nouveau
 dispensé.
-3Pour
-
 4Des sessions ordinaires d’examens sont organisées à la fin de chacun des
 
 semestres d’automne et de printemps.
@@ -213,20 +225,23 @@ retirés conformément à l'article 13.
 modalités d’évaluation des sessions ordinaires et de rattrapage sont
 précisées dans les descriptifs de cours. Le décanat peut organiser des
 sessions extraordinaires.
+3)
+
+Teneur selon A du 25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014
+
+3
+
+416.331.1
 Retrait de la
 session
 d'examens
 
-Art. 13 1Une fois inscrite, la personne candidate peut se retirer de la session
+Art. 134) 1Une fois inscrite, la personne candidate peut se retirer de la session
 d’examens, moyennant un avis écrit qui doit parvenir au secrétariat de la
 faculté au plus tard quatorze jours avant le premier jour de la session.
 2L’inscription est alors caduque pour tous les examens de la session.
-3Aucun retrait au sens de cet article n’est accepté pour la session d’examens
+3Abrogé.
 
-qui suit la fin du premier semestre.
-3
-
-416.331.1
 Retrait avant le
 premier examen
 
@@ -246,10 +261,12 @@ caduque.
 en revanche, le retrait n'est pas admis, l'inscription est valable et la
 personne concernée doit se présenter aux examens. A défaut, elle est réputée
 avoir échoué.
-Retrait en cours de Art. 15 1Lorsque la personne candidate se retire après avoir déjà passé un ou
+Retrait en cours de Art. 15
 session
-plusieurs examens, les notes obtenues pour chaque examen passé sont
 
+1Lorsque la personne candidate se retire après avoir déjà passé un ou
+
+plusieurs examens, les notes obtenues pour chaque examen passé sont
 maintenues, que le retrait soit admis ou non.
 2Lorsque
 
@@ -283,6 +300,14 @@ Examens oraux
 
 Art. 17 1Les examens oraux sont publics. La durée est fixée dans les
 programmes d’études et elle ne peut être inférieure à quinze minutes.
+
+4)
+
+4
+
+Teneur selon A du 25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014
+
+416.331.1
 2L’examen
 
 se passe dans la langue dans laquelle l’enseignement a été
@@ -295,9 +320,6 @@ cette dernière, le doyen désigne un remplaçant et peut faire appel à un
 membre du corps professoral d’une autre université.
 4Les autres membres du jury sont désignés par le doyen.
 
-4
-
-416.331.1
 Examens écrits
 
 Art. 18 1La durée des examens écrits, fixée dans les programmes d’études,
@@ -337,7 +359,7 @@ motifs, le décanat peut prolonger ce délai.
 
 alinéa 2.
 Conditions de
-Art. 20 1Toute évaluation dont la note est inférieure à 4 entraîne un échec et
+Art. 205) 1Toute évaluation dont la note est inférieure à 4 entraîne un échec et
 réussite des
 doit être répétée, si l’enseignement est obligatoire. Elle peut faire l’objet d’une
 modules ordinaires
@@ -357,25 +379,32 @@ compte.
 comme acquise et ne peut être répétée.
 5L'étudiant doit obtenir la moyenne de 4 au moins à chaque module déterminé
 
-par le programme d’études, sous peine d’échec. La compensation entre
+par le programme d’études, sous peine d’échec. La moyenne est pondérée par
+les crédits ECTS et calculée au centième près. La compensation entre
 modules n’est pas possible.
-Conditions de
-Art. 21 1L’étudiant peut s’inscrire à des enseignements, effectuer un stage ou
-réussite du module
-rédiger un mémoire, pour un total n’excédant pas 12 crédits ECTS de plus que
-à option
+5)
 
-les crédits ECTS requis dans le cadre du module à option par le programme
-d’études.
-2En considérant les meilleures notes obtenues aux cours à option, l’étudiant
-
-doit obtenir une moyenne de 4 au moins aux crédits ECTS requis dans le
-cadre du module à option, sous peine d’échec.
-3L’article 20, alinéas 2, 3 et 4, s’applique par analogie.
+Teneur selon A du 25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014
 
 5
 
 416.331.1
+Conditions de
+Art. 216) 1L’étudiant peut s’inscrire à des enseignements, effectuer un stage
+réussite du module
+ou rédiger un mémoire, pour un total n’excédant pas 12 crédits ECTS de plus
+à option
+
+que les crédits ECTS requis dans le cadre du module à option par le
+programme d’études.
+
+2En considérant les meilleures notes obtenues aux cours à option, l’étudiant
+
+doit obtenir une moyenne de 4 au moins aux crédits ECTS requis dans le
+cadre du module à option, sous peine d’échec. La moyenne est pondérée par
+les crédits ECTS et calculée au centième près.
+3L’article 20, alinéas 2, 3 et 4, s’applique par analogie.
+
 Procédure
 d'évaluation
 spéciale
@@ -429,16 +458,23 @@ admis par le doyen;
 b) qui a obtenu, à une évaluation, une note inférieure à 4, sous réserve de
 l’article 20, alinéa 2.
 
+6)
+
+6
+
+Teneur selon A du 25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014
+
+416.331.1
 Echec définitif
 
-Art. 26
+Art. 267)
 
 1Subit un échec définitif le candidat:
 
 a) qui subit trois échecs dans une évaluation rendue obligatoire par le
 programme d’études;
 b) qui n’obtient pas tous les crédits des 1er et 2e semestres dans le délai prévu
-à l’article 6, alinéa 2;
+à l’article 19, alinéa 2;
 c) qui n’a pas obtenu les 180 crédits ECTS du Bachelor dans le délai d’études
 maximum visé à l’article 6, alinéa 2;
 d) qui n’a pas répondu aux exigences des cours à option, conformément à
@@ -446,10 +482,6 @@ l’article 21.
 2Un candidat en échec définitif n’est plus autorisé à poursuivre le cursus de
 
 Bachelor dans lequel il est inscrit.
-
-6
-
-416.331.1
 dérogation aux lettres b et c de l’alinéa précédent, le doyen peut, sur
 demande écrite de l’étudiant et pour de justes motifs, prolonger les délais.
 3En
@@ -464,7 +496,7 @@ d’une décision du décanat.
 2Les procès-verbaux d’examens valent décision dans tous les cas.
 3Au surplus, les règles de procédure de la loi sur la procédure et la juridiction
 
-administratives (LPJA), du 27 juin 19792), sont applicables.
+administratives (LPJA), du 27 juin 19798), sont applicables.
 Voies de recours
 
 Art. 28 Les décisions prises en application du présent règlement peuvent
@@ -478,7 +510,7 @@ académique 2013-2014, soit à mi-septembre 2013.
 2
 
 Il abroge et remplace le règlement d’études et d’examens de du Baccalauréat
-universitaires en sciences économiques du 27 mai 20083).
+universitaires en sciences économiques du 27 mai 20089).
 3
 
 Il est publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -486,16 +518,20 @@ neuchâteloise.
 Disposition
 transitoire
 
-Art. 30 1La disposition concernant les conditions de passage en deuxième
-année (art. 13, al. 3) est applicable également aux étudiants et étudiantes
-ayant commencé leur cursus au semestre d’automne 2013.
+Art. 3010) 1La disposition concernant les conditions de passage en deuxième
+année (art. 19, al. 1) est applicable également aux étudiants et étudiantes
+ayant commencé leur cursus avant le semestre d’automne 2013.
 
 Ratifié par le rectorat le 17 juin 2013
 
-2)
-3)
+7)
 
+Teneur selon A du 25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014
 RSN 152.130
+9)
 FO 2008 N° 42
+10)
+Teneur selon A du 25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014
+8)
 
 7
