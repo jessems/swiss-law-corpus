@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.331"
 title: "Règlement du doctorat en faculté des sciences économiques"
 lang: "fr"
-version: "2012-09-18"
-source: "https://www.lexfind.ch/tolv/62965/fr"
+version: "2014-09-15"
+source: "https://www.lexfind.ch/tolv/62966/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11970"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 du doctorat en faculté des sciences économiques
 
 Etat au
-18 septembre 2012
+15 septembre 2014
 
 Le Conseil de faculté,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l’Université (LU), du
@@ -35,7 +35,8 @@ c) doctorat en science économique (PhD in Economics);
 d) doctorat en management (PhD in Management);
 e) doctorat en psychologie (PhD in Psychology);
 f) doctorat en statistique (PhD in Statistics);
-g) doctorat en comptabilité financière (PhD in Financial Accounting).
+g) doctorat en comptabilité financière (PhD in Financial Accounting);
+h) doctorat en journalisme et médias (PhD in Journalism and Media).
 
 Objectifs du
 doctorat
@@ -69,14 +70,14 @@ l’université.
 Le candidat au doctorat doit être accepté par un directeur de thèse dans un
 délai qui ne peut excéder une année à compter de la date d’immatriculation. Le
 directeur de thèse en informe par écrit le décanat.
-
 o
 
 FO 2006 N 64
 1)
 RSN 416.10
 2)
-Teneur selon A du 24 mars 2011 (FO 2011 N° 40) avec effet au 20 septembre 2011
+Teneur selon A du 24 mars 2011 (FO 2011 N° 40) avec effet au 20 septembre 2011 et A du
+25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014
 3)
 Teneur selon A du 15 mai 2007 (FO 2007 N° 79) avec effet au 18 septembre 2007
 
@@ -162,9 +163,9 @@ de thèse
 Art. 86) 1Dans un délai maximum de cinq ans à partir de son immatriculation,
 le doctorant doit remettre au directeur de thèse un manuscrit qui peut être ou
 bien un texte entièrement original, ou bien un résumé de résultats de ses
-travaux de recherche, accompagné dans ce cas d’articles déjà publiés ou
-acceptés pour publication. Dans l’un ou l’autre cas, on parle ci-dessous du
-«manuscrit».
+travaux de recherche, accompagné dans ce cas d’articles prêts à la
+soumission, en cours d'évaluation, déjà publiés ou acceptés pour publication.
+Dans l’un ou l’autre cas, on parle ci-dessous du «manuscrit».
 2
 
 Le directeur de thèse transmet au décanat un préavis sur l'achèvement du
@@ -176,34 +177,38 @@ Toutefois et pour autant que le directeur de thèse ne s’y oppose pas, un dél
 supplémentaire peut être accordé par le décanat.
 4
 
-Si le préavis est positif, le directeur de thèse propose au Conseil des
-professeurs la composition du jury de thèse qui comprend quatre membres au
-moins, dont le directeur de thèse, un membre du corps professoral de la
-faculté, et deux experts externes reconnus dans le domaine sur lequel porte la
-thèse.
-Convocation du
-jury
+Si le préavis est positif, dont le directeur de thèse, un autre membre au moins
+du corps professoral de la faculté (qui endosse la fonction de président du
+jury), et au moins deux experts externes reconnus dans le domaine sur lequel
+porte la thèse. En principe, les experts externes doivent être titulaires d’un
+doctorat. A titre exceptionnel, le Conseil des professeurs peut donner le droit à
+une personne qui n’est pas titulaire d’un doctorat d’être membre du jury.
+Convocation et
+tâches du jury
 
-Art. 9 1Le directeur de thèse transmet le manuscrit aux membres du jury au
+Art. 97) 1Le président du jury transmet le manuscrit aux membres du jury au
 minimum trois semaines avant la soutenance et désigne trois membres du jury
-au moins comme rapporteurs.
+au moins comme rapporteurs. Il doit y avoir au moins un rapport d’un membre
+interne à la faculté et au moins deux rapports de membres externes.
 2
 
-Le directeur de thèse décide de la date de la soutenance, d’entente avec le
+Le président du jury décide de la date de la soutenance, d’entente avec le
 candidat et les autres membres du jury. Il transmet l’information au secrétariat
 de la faculté.
 3
 
 Les membres du jury désignés rapporteurs font parvenir leur rapport au
-directeur de thèse avant la soutenance.
+président du jury avant la soutenance.
 Soutenance de
-Art. 10 1La soutenance de thèse consiste en un examen oral, partant du
-thèse, manuscrit et manuscrit et s'étendant au domaine de travail du candidat. Elle est présidée
+Art. 108) 1La soutenance de thèse est fixée seulement lorsque les rapports
+thèse, manuscrit et
+permettent de conclure qu’il n’y a pas de modifications majeures à apporter au
 présentation
-par un membre du jury autre que le directeur de thèse et se déroule en
+manuscrit. Elle consiste en un examen oral, partant du manuscrit et s'étendant
 publique
 
-présence de trois membres du jury au moins.
+au domaine de travail du candidat. Elle est présidée par le président du jury et
+se déroule en présence de trois membres du jury au moins.
 2
 
 Avec l'approbation du décanat, le doyen peut dispenser un expert externe à
@@ -214,12 +219,29 @@ choisi dans le corps professoral de la faculté.
 A la suite de la soutenance, le président du jury fait parvenir au doyen, dans le
 délai d'une semaine, les rapports des membres du jury ainsi que le rapport
 relatif à la soutenance elle-même. Dans ce rapport, approuvé par tous les
-experts, figure une appréciation du travail du candidat et de la soutenance de
-thèse et, le cas échéant, l’attribution d’une mention (bien, très bien, très bien
-avec félicitations du jury). Le décanat autorise la présentation publique de la
-thèse, si le jury propose d’accepter le travail et considère la soutenance
-comme réussie. Si le jury juge la soutenance insuffisante, il peut demander au
-candidat de présenter des compléments lors d'une séance ultérieure.
+membres du jury, figure une appréciation du travail du candidat et de la
+soutenance de thèse. Le décanat autorise la présentation publique de la thèse,
+si le jury propose d’accepter le travail et considère la soutenance comme
+réussie. Si le jury juge la soutenance insuffisante, il peut demander au
+candidat de présenter des compléments au manuscrit. Le président du jury
+fixe, d’entente avec le directeur de thèse et le candidat, une date limite pour
+6)
+
+7)
+8)
+
+Teneur selon A du 24 février 2009 (FO 2009 N° 23), A du 24 mars 2011 (FO 2011 N° 40)
+avec effet au 20 septembre 2011 et A du 25 mars 2014 (FO 2014 N° 52) avec effet au 15
+septembre 2014
+Teneur selon A du 25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014
+Teneur selon A du 25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014 et A du
+25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014
+
+3
+
+416.331
+soumettre le manuscrit modifié et veille à ce que cette limite soit respectée. A
+défaut, les dispositions de l’article 5, alinéa 3 s’appliquent.
 4
 
 Un exemplaire au moins du manuscrit corrigé doit être remis par le candidat
@@ -228,20 +250,10 @@ au secrétariat de faculté et à l'institut dont il dépend.
 
 Sur proposition du directeur de thèse, le doyen fixe la date de la présentation
 publique, présidée par lui-même ou par un membre du décanat.
-6)
-
-Teneur selon A du 15 mai 2007 (FO 2007 N° 79) avec effet au 18 septembre 2007, A du 24
-février 2009 (FO 2009 N° 23) et A du 24 mars 2011 (FO 2011 N° 40) avec effet au 20
-septembre 2011
-
-3
-
-416.331
 Imprimatur
 
-Art. 117) 1A l’issue de la soutenance, le jury préavise l’attribution d’une
-mention et octroie l’imprimatur, puis il adresse un bref rapport écrit au Conseil
-des professeurs pour décision.
+Art. 119) 1A l’issue de la soutenance, le jury propose l'octroi de l'imprimatur,
+puis il adresse un bref rapport écrit au Conseil des professeurs pour décision.
 2
 
 Si la thèse est publiée in extenso, l'imprimatur doit apparaître sur chaque
@@ -267,7 +279,7 @@ responsable du choix des articles.
 Les tirés à part sont réunis dans un dossier qui porte le titre, le nom de
 l'auteur et une note mentionnant qu'il s'agit d'une forme réduite de la thèse
 pour l'obtention du grade de docteur de l'Université de Neuchâtel.
-Art. 12bis8) Le diplôme de doctorat est conféré après le dépôt de la thèse
+Art. 12bis10) Le diplôme de doctorat est conféré après le dépôt de la thèse
 selon les modalités en vigueur. Il porte la date de l’imprimatur.
 Doctorat en
 cotutelle
@@ -280,22 +292,36 @@ Art. 14 Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours au rectorat, conformément à l'article 80 de la loi sur
 l'Université, du 5 novembre 2002.
 
-Entrée en vigueur, Art. 159) 1Le présent règlement entre en vigueur le 1er juillet 2006.
+Entrée en vigueur, Art. 1511) 1Le présent règlement entre en vigueur le 1er juillet 2006.
 abrogation du droit
 2
 en vigueur,
 Le présent règlement abroge les articles 44 à 47 du règlement des examens
 dispositions
-de la faculté de droit et des sciences économiques, du 1er juillet 199910).
+de la faculté de droit et des sciences économiques, du 1er juillet 199912).
 transitoires et
 3
 publication
-Le présent règlement s’applique avec effet immédiat à tous les doctorants
 
-inscrits en faculté des sciences économiques. Le doctorat ès sciences sociales
-n'est plus délivré par la faculté des sciences économiques. Les doctorants
-visant ce titre doivent dorénavant satisfaire aux exigences prévues par les
-règles en vigueur en faculté des lettres et sciences humaines.
+Le présent règlement s’applique avec effet immédiat à tous les doctorants
+inscrits en faculté des sciences économiques.
+
+9)
+
+Teneur selon A du 24 février 2009 (FO 2009 N° 23) et A du 25 mars 2014 (FO 2014 N° 52)
+avec effet au 15 septembre 2014
+10)
+Introduit par A du 24 février 2009 (FO 2009 N° 23)
+11)
+Teneur selon A du 15 mai 2007 (FO 2007 N° 79) avec effet au 18 septembre 2007, A du 24
+mars 2011 (FO 2011 N° 40) avec effet au 20 septembre 2011 et A du 25 mars 2014 (FO
+2014 N° 52) avec effet au 15 septembre 2014
+12)
+FO 1999 N° 85
+
+4
+
+416.331
 3bis
 
 Les candidats immatriculés en doctorat en psychologie du travail à la
@@ -303,21 +329,21 @@ rentrée académique 2011-2012 peuvent choisir d’obtenir l’ancien titre pour
 lequel ils étaient inscrits (doctorat en psychologie du travail) ou le nouveau titre
 conformément à l’article 1, alinéa 1, lettre e. Ils doivent informer la faculté de
 leur choix au plus tard à la date de la soutenance de thèse.
+3ter
 
-7)
+Les candidats immatriculés en doctorat en management avant la rentrée
+académique 2014-2015 peuvent choisir le nouveau titre dans la mesure où le
+sujet de thèse porte sur le journalisme et les médias, conformément à l’article
+1, alinéa 1, lettre h.
+3quater
 
-Teneur selon A du 24 février 2009 (FO 2009 N° 23)
-Introduit par A du 24 février 2009 (FO 2009 N° 23)
-9)
-Teneur selon A du 15 mai 2007 (FO 2007 N° 79) avec effet au 18 septembre 2007 et A du
-24 mars 2011 (FO 2011 N° 40) avec effet au 20 septembre 2011
-10)
-FO 1999 N° 85
-8)
-
-4
-
-416.331
+Les candidats immatriculés au doctorat en faculté des sciences
+économiques à la rentrée académique 2013-2014 peuvent prétendre à
+l’obtention d’une mention qui sera attribuée par le jury à l’issue de la
+soutenance (bien, très bien, très bien avec félicitations du jury), conformément
+à l’article 10, alinéa 3, du règlement du 15 novembre 2005 (Etat au 18
+septembre 2012). Ils doivent informer la faculté de leur choix au plus tard à la
+date de la soutenance de thèse.
 4
 
 Le présent règlement sera publié dans la Feuille officielle et inséré au Recueil
