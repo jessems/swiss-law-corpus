@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.515"
 title: "Besondere Studienordnung für die Masterstudiengänge Musik der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2012-09-01"
-source: "https://zh.odat.ch/cc/414.263.515-078.html"
+version: "2014-09-15"
+source: "https://zh.odat.ch/cc/414.263.515-086.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23675"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### § 2 Ziele des Studiums
 
-<sup>1</sup> Im Master in Music Pedagogy steht neben der Entwicklung des individuellen künstlerischen Profils die Vermittlung von Musik an verschiedene Zielgruppen im Zentrum. Ziele des Studiums sind die vertiefte Auseinandersetzung mit Musik, die Bildung einer eigenständigen künstlerischen Persönlichkeit sowie der Erwerb von pädagogisch-didaktischen Kompetenzen.[^3]
+<sup>1</sup> Im Master in Music Pedagogy steht neben der Entwicklung des individuellen künstlerischen Profils die Vermittlung von Musik an verschiedene Zielgruppen im Zentrum. Ziele des Studiums sind die vertiefte Auseinandersetzung mit Musik, die Bildung einer eigenständigen künstlerischen Persönlichkeit sowie der Erwerb von pädagogisch-didaktischen Kompetenzen. In der Vertiefung Schulmusik mit dem Schwerpunkt Schulmusik II werden der Masterabschluss und das Lehrdiplom für Maturitätsschulen im Fach Musik aufgrund der integrierten Ausbildung zeitgleich erlangt. Das Studium richtet sich nach den Vorgaben des Reglements über die Anerkennung der Lehrdiplome für Maturitätsschulen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).[^4]
 
 <sup>2</sup> Der Master in Music Performance vereinigt diejenigen Musikausbildungen, in denen die Performance von Musik als Instrumentalistin oder Instrumentalist, als Sängerin oder Sänger oder als Dirigentin oder Dirigent im Zentrum steht. Die Entwicklung einer umfassenden, eigenständigen Künstlerpersönlichkeit mit der Fähigkeit, mit dem Publikum in Konzert oder Aufführung und im jeweiligen Umfeld kommunikative Prozesse zu gestalten und sich im Kulturbetrieb kompetent zu bewegen, steht im Zentrum des Studiums.
 
@@ -65,7 +65,7 @@ Die einzelnen Masterstudiengänge und Vertiefungen können Kooperationen mit Mas
 
 <sup>3</sup> Wird bei einem Übergang zu einem Masterstudiengang das Kernfach gewechselt, beginnt die Zählung der Semester neu.
 
-<sup>4</sup> Aufnahmen sur dossier sind möglich.
+<sup>4</sup> Aufnahmen sur dossier sind mit Ausnahme des Schwerpunktes Schulmusik II (Master in Music Pedagogy, Vertiefung Schulmusik) möglich.[^4]
 
 <sup>5</sup> Die verfügbaren Studienplätze werden im Rahmen des Aufnahmeverfahrens aufgrund einer Bestenliste vergeben.
 
@@ -105,6 +105,10 @@ Das Zulassungsverfahren besteht aus:
 
 <sup>2</sup> Die einzelnen Vertiefungen und Schwerpunkte können zusätzliche Prüfungsteile festlegen.
 
+<sup>3</sup> Die positive Gesamtbeurteilung der eingereichten Unterlagen, der praktischen Prüfung und des Gesprächs ist Voraussetzung für die Zulassung zum Studium.[^5]
+
+<sup>4</sup> Eine nicht bestandene fachliche Eignungsabklärung kann einmal pro Studiengang wiederholt werden.[^5]
+
 ###### § 8 Zuständigkeit und Termin
 
 <sup>1</sup> Für die Prüfung der Zulassungsvoraussetzungen ist die Studiengangsleitung zuständig.
@@ -113,7 +117,7 @@ Das Zulassungsverfahren besteht aus:
 
 <sup>3</sup> Über die definitive Zulassung entscheidet die Studiengangsleitung auf Antrag der Prüfungskommission.
 
-<sup>4</sup> Wer die Voraussetzung erfüllt und sich über die Kernkompetenzen eines Masterstudiums ausweist, aber nicht alle curricularen Vorgaben eines Bachelorstudiums an der ZHdK erfüllt, kann als Auflage zu Leistungen im maximalen Umfang von 60 ECTS-Punkten verpflichtet werden.
+<sup>4</sup> Wer die Voraussetzung erfüllt und sich über die Eintrittskompetenzen eines Masterstudiums ausweist, aber nicht alle curricularen Vorgaben eines Bachelorstudiums an der ZHdK erfüllt, kann als Auflage zu Leistungen im maximalen Umfang von 60 ECTS-Punkten verpflichtet werden.[^4]
 
 <sup>5</sup> Die Studiengangsleitung bestimmt den Termin zur Eignungsabklärung.
 
@@ -137,13 +141,15 @@ Das Zulassungsverfahren besteht aus:
 
 <sup>5</sup> Bei ungenügender Teilnehmerzahl, infolge höherer Gewalt oder bei längerem Ausfall eines Dozierenden durch Unfall oder Krankheit kann eine angekündigte Lehrveranstaltung abgesagt werden. Es besteht kein Anspruch auf Ersatz.
 
-###### § 10 Studiendauer und Studienumfang
+###### § 10[^4] Studiendauer und Studienumfang
 
 <sup>1</sup> Der Studiengang umfasst Studienleistungen im Umfang von 120 ECTS-Punkten. Das Studium ist in mindestens vier bis höchstens sechs Semestern zu absolvieren. Vorbehalten bleibt § 4 Abs. 2 bei der Berechnung der Gesamtstudienzeit.
 
-<sup>2</sup> Im Schwerpunkt Schulmusik II (Master in Music Pedagogy, Vertiefung Schulmusik) ist für die pädagogische Lehrbefähigung zusätzlich eine pädagogische Ausbildung im Umfang von 60 ECTS-Punkten erfolgreich zu absolvieren.[^3]
+<sup>2</sup> Das Studium im Schwerpunkt Schulmusik II (Master in Music Pedagogy, Vertiefung Schulmusik) umfasst 180 ECTS-Punkte einschliesslich der für das Lehrdiplom für Maturitätsschulen erforderlichen beruflichen Ausbildung.
 
-<sup>3</sup> Falls der Masterstudiengang im Anschluss an einen bereits erfolgten Masterabschluss belegt wird, beträgt der Studienumfang der zu erbringenden Studienleistungen 90 ECTS-Punkte. Das Studium ist in diesem Fall in mindestens drei bis höchstens fünf Semestern zu absolvieren.
+<sup>3</sup> Das Studium ist in mindestens vier bis höchstens sechs Semestern zu absolvieren. Vorbehalten bleibt § 4 Abs. 2 bei der Berechnung der Gesamtstudienzeit.
+
+<sup>4</sup> Falls der Masterstudiengang im Anschluss an einen bereits erfolgten Masterabschluss belegt wird, beträgt der Studienumfang der zu erbringenden Studienleistungen 90 ECTS-Punkte. Das Studium ist in diesem Fall in mindestens drei bis höchstens fünf Semestern zu absolvieren. Vorbehalten bleiben die Anforderungen gemäss Anerkennungsreglement der EDK hinsichtlich Schulmusik II.
 
 ###### § 11 Semester- und Wochenstrukturen
 
@@ -201,7 +207,7 @@ Das Zulassungsverfahren besteht aus:
 
 <sup>5</sup> Wer ungenügende Leistungen erbringt, hat nicht bestanden. Dasselbe gilt bei Fernbleiben oder Abbruch, falls keine Gründe gemäss § 18 Abs. 1 nachgewiesen werden.
 
-###### § 16 Anrechnung von andernorts erworbenen ECTS-Punkten
+###### § 16 Anrechnung bereits erworbener ECTS-Punkte
 
 <sup>1</sup> Module aus anderen Studiengängen und Hochschulen können als Wahlmodule angerechnet werden, sofern Umfang, Inhalt und Lernziel jenen der Wahlmodule des Studiengangs entsprechen.
 
@@ -210,6 +216,8 @@ Das Zulassungsverfahren besteht aus:
 <sup>3</sup> Entsprechen die Module jenen des Studiengangs nur teilweise, erfolgt eine teilweise Anrechnung im Rahmen der Gleichwertigkeit.
 
 <sup>4</sup> Über die Anrechnung entscheidet die Studiengangsleitung endgültig.
+
+<sup>5</sup> Für den Schwerpunkt Schulmusik II (Master in Music Pedagogy, Vertiefung Schulmusik) werden zudem vorgängig erbrachte Studienleistungen nach den Grundsätzen der Richtlinien der EDK\* angerechnet.[^5]
 
 ###### § 17 Unbegründet versäumte Leistungsnachweise
 
@@ -229,7 +237,7 @@ Das Zulassungsverfahren besteht aus:
 
 <sup>1</sup> Die Studiengangsleitung kann für begründet versäumte Leistungsnachweise Ersatzleistungsnachweise festlegen. Sie entscheidet über die Einzelheiten.
 
-<sup>2</sup> Werden keine Ersatzleistungsnachweise durchgeführt, sind begründet versäumte Leistungsnachweise am nächstmöglichen regulären Termin nachzuholen.
+<sup>2</sup> Werden keine Ersatzleistungsnachweise durchgeführt, sind begründet versäumte Leistungsnachweise am nächstmöglichen regulären Termin nachzuholen. \* Richtlinien für die Anrechnung bereits erbrachter Studienleistungen im Rahmen der Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschul- und Primarstufe, der Sekundarstufe I, für Maturitätsschulen und für Sonderpädagogik vom 28. Januar 2008.
 
 ###### § 20 Wiederholung, Ersatzleistungen und Nachbesserung
 
@@ -292,26 +300,44 @@ Das Zulassungsverfahren besteht aus:
 
 # G. Diplom
 
-###### § 26 Diplom
+###### § 26[^4] Diplom
 
-Das Diplom wird erteilt, wenn 120 ECTS-Punkte oder 90 ECTS-Punkte gemäss § 10 erreicht wurden.
+<sup>1</sup> Das Masterdiplom wird erteilt, wenn 120 ECTS-Punkte oder 90 ECTS-Punkte gemäss § 10 erreicht wurden.
+
+<sup>2</sup> Das Lehrdiplom für Maturitätsschulen sowie das Masterdiplom im Schwerpunkt Schulmusik II der Vertiefung Schulmusik des Masters in Music Pedagogy werden erteilt, wenn die Diplomarbeit und die Diplomprüfungen bestanden sowie 180 bzw. 150 ECTS-Punkte gemäss § 10 erreicht wurden.
+
+<sup>3</sup> Die Lehrdiplomurkunde richtet sich nach dem Anerkennungsreglement der EDK. Die Diplomurkunde enthält den Vermerk «Lehrdiplom für Maturitätsschulen, Fachrichtung Musik».
 
 # H. Schlussbestimmungen
 
-###### § 27[^4]
+###### § 27[^6]
 
 ###### § 28 Inkrafttreten
 
 Diese BSO tritt nach der Genehmigung durch den Fachhochschulrat am 1. August 2009 in Kraft.
 
-# I. Übergangsbestimmung zur Änderung vom 6. Juni 2012[^5]
+# I. Übergangsbestimmung zur Änderung vom 6. Juni 2012[^7]
 
-###### § 29[^5] Lehrbefähigung für Schwerpunkt Theorie
+###### § 29[^7] Lehrbefähigung für Schwerpunkt Theorie
 
 Studierende, die ihr Studium mit dem Schwerpunkt Theorie (Master in Composition and Theory [vormals Komposition/Theorie], Vertiefung Komposition und Theorie) vor dem Herbstsemester 2011/12 begonnen haben, schliessen ihre pädagogische Lehrbefähigung bis spätestens Ende Frühlingssemester 2013 nach § 10 Abs. 2 in der Fassung vom 1. April 2009 ab.
+
+# J. Übergangsbestimmung zur Änderung vom 7. Mai 2014[^5]
+
+###### § 30[^5] Lehrdiplom für Schwerpunkt Schulmusik II
+
+<sup>1</sup> Studierende, die ihr Studium im Schwerpunkt Schulmusik II (Master in Music Pedagogy, Vertiefung Schulmusik) vor dem Herbstsemester 2014/15 aufgenommen haben, schliessen dieses nach § 10 Abs. 2 in der Fassung vom 6. Juni 2012 und dem entsprechenden Ausbildungskonzept ab.
+
+<sup>2</sup> Bisherige Studienleistungen werden angerechnet.
+
+<sup>3</sup> Studierende, die ihren Masterstudiengang zwischen Frühlingssemester 2011 und Herbstsemester 2012 abgeschlossen haben, erhalten auf Verlangen eine Bescheinigung der nachträglichen Anerkennung des Lehrdiploms durch die EDK, sofern die Voraussetzungen erfüllt sind.
+
+<sup>4</sup> Studierende, die ihren Masterstudiengang im Frühlingssemester 2013 abgeschlossen haben, erhalten das Lehrdiplom rückwirkend.
 
 [^1]: OS 64, 464. Vom Fachhochschulrat genehmigt am 30. Juni 2009.
 [^2]: LS 414.262.
 [^3]: Fassung gemäss B vom 6. Juni 2012 (OS 67, 305; ABl 2012-07-13). In Kraft seit 1. September 2012.
-[^4]: Aufgehoben durch B vom 6. Juni 2012 (OS 67, 305; ABl 2012-07-13). In Kraft seit 1. September 2012.
-[^5]: Eingefügt durch B vom 6. Juni 2012 (OS 67, 305; ABl 2012-07-13). In Kraft seit 1. September 2012.
+[^4]: Fassung gemäss B vom 7. Mai 2014 (OS 69, 344; ABl 2014-06-13). In Kraft seit 15. September 2014.
+[^5]: Eingefügt durch B vom 7. Mai 2014 (OS 69, 344; ABl 2014-06-13). In Kraft seit 15. September 2014.
+[^6]: Aufgehoben durch B vom 6. Juni 2012 (OS 67, 305; ABl 2012-07-13). In Kraft seit 1. September 2012.
+[^7]: Eingefügt durch B vom 6. Juni 2012 (OS 67, 305; ABl 2012-07-13). In Kraft seit 1. September 2012.
