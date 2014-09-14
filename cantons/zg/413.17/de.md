@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.17"
 title: "Reglement über die Höhere Fachschule Landwirtschaft"
 lang: "de"
-version: "2013-09-04"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.17/versions/1217/show_as_json"
+version: "2014-09-15"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.17/versions/1369/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21420"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Höhere Fachschule Landwirtschaft
 
 (Reglement HFLW)
 
-Vom 9. Juli 2012 (Stand 4. September 2013)
+Vom 9. Juli 2012 (Stand 15. September 2014)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 
@@ -75,7 +75,8 @@ verfügt:
 
 - a) Prüfungssession 1:
   -  Rechnungswesen;
-  -  Kommunikation.
+  -  Kommunikation;
+  -  Produktionstechnik.
 - b) Prüfungssession 2:
   -  Mathematik.
 - c) Prüfungssession 3:
@@ -120,7 +121,7 @@ verfügt:
 
 ###### § 12a \* Weitergeltung bisherigen Rechts
 
-<sup>1</sup> Für Studentinnen und Studenten, die bis und mit Sommer 2014 diplomiert werden, gelten § 6 Abs. 1 und § 10 des Reglements über die Höhere Fachschule Landwirtschaft (Reglement HFLW) in der Form ihres erstmaligen Inkrafttretens (1. August 2012).
+<sup>1</sup> Bei Änderungen dieses Reglements gilt für die Studentinnen und Studenten diejenige Version, welche zum Zeitpunkt ihres Studienbeginns in Kraft war. \*
 
 ###### § 13 Inkrafttreten
 
@@ -145,6 +146,9 @@ GS 31, 591
 | 21.08.2013 | 04.09.2013 | § 10 Abs. 3 | geändert | GS 2013/049 |
 | 21.08.2013 | 04.09.2013 | § 11 Abs. 3 | geändert | GS 2013/049 |
 | 21.08.2013 | 04.09.2013 | § 12a | eingefügt | GS 2013/049 |
+| 03.09.2014 | 15.09.2014 | § 7 Abs. 1, a), 2. | geändert | GS 2014/051 |
+| 03.09.2014 | 15.09.2014 | § 7 Abs. 1, a), 3. | eingefügt | GS 2014/051 |
+| 03.09.2014 | 15.09.2014 | § 12a Abs. 1 | geändert | GS 2014/051 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -158,11 +162,14 @@ GS 31, 591
 | § 6 Abs. 1, i) | 21.08.2013 | 04.09.2013 | geändert | GS 2013/049 |
 | § 6 Abs. 1, j) | 21.08.2013 | 04.09.2013 | eingefügt | GS 2013/049 |
 | § 6 Abs. 1, k) | 21.08.2013 | 04.09.2013 | eingefügt | GS 2013/049 |
+| § 7 Abs. 1, a), 2. | 03.09.2014 | 15.09.2014 | geändert | GS 2014/051 |
+| § 7 Abs. 1, a), 3. | 03.09.2014 | 15.09.2014 | eingefügt | GS 2014/051 |
 | § 10 Abs. 1 | 21.08.2013 | 04.09.2013 | geändert | GS 2013/049 |
 | § 10 Abs. 2 | 21.08.2013 | 04.09.2013 | geändert | GS 2013/049 |
 | § 10 Abs. 3 | 21.08.2013 | 04.09.2013 | geändert | GS 2013/049 |
 | § 11 Abs. 3 | 21.08.2013 | 04.09.2013 | geändert | GS 2013/049 |
 | § 12a | 21.08.2013 | 04.09.2013 | eingefügt | GS 2013/049 |
+| § 12a Abs. 1 | 03.09.2014 | 15.09.2014 | geändert | GS 2014/051 |
 
 [^1]: BGS 413.11
 [^2]: BGS 153.3
