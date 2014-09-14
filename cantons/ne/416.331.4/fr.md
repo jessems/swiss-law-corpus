@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.331.4"
 title: "Règlement d’études et d’examens des Maîtrises universitaires en Faculté des sciences économiques"
 lang: "fr"
-version: "2013-09-17"
-source: "https://www.lexfind.ch/tolv/63753/fr"
+version: "2014-09-15"
+source: "https://www.lexfind.ch/tolv/63755/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12172"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’études et d’examens des Masters of Science en
 sciences économiques1)
 
 Etat au
-17 septembre 2013
+15 septembre 2014
 
 Le Conseil de faculté de la faculté des sciences économiques,
 vu les articles 36, alinéa 2, lettre c, et 70, alinéa 2, de la loi sur l'Université
@@ -114,12 +114,14 @@ de la CRUS.
 6
 
 Les candidats qui possèdent un autre Bachelor of Science que ceux spécifiés
-aux alinéas 2, 2bis, 3, et 4 peuvent être également admis. Si leur formation est
-jugée insuffisante, ils peuvent être admis au master, à condition de compléter
-les bases théoriques manquantes par une formation complémentaire qui fera
-l’objet d’un contrat pédagogique. Le doyen décide de cette formation
-complémentaire sur proposition du comité de programme, en appliquant le cas
-échéant les directives de la CRUS.
+aux alinéas 2, 2bis, 3, et 4 peuvent être également admis. Les comités de
+programme peuvent conditionner l’admission à des résultats minimaux en
+matière de tests de langue ou de mathématiques. Si la formation des
+candidats est jugée insuffisante, ils peuvent être admis au master, à condition
+de compléter les bases théoriques manquantes par une formation
+complémentaire qui fera l’objet d’un contrat pédagogique. Le doyen décide de
+cette formation complémentaire sur proposition du comité de programme, en
+appliquant le cas échéant les directives de la CRUS.
 Validation des
 prestations
 d'études et calcul
@@ -146,8 +148,9 @@ Abrogé.
 
 2
 
-Teneur selon A du 28 avril 2009 (FO 2009 N° 33) et A du 29 mai 2013 (FO 2013 N° 35) avec
-effet au 17 septembre 2013
+Teneur selon A du 28 avril 2009 (FO 2009 N° 33), A du 29 mai 2013 (FO 2013 N° 35) avec
+effet au 17 septembre 2013 et A du 25 mars 2014 (FO 2014 N° 52) avec effet au 15
+septembre 2014
 Teneur selon A du 29 avril 2010 (FO 2010 N° 24) avec effet au 21 septembre 2010 et A du
 29 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
 
@@ -193,9 +196,9 @@ modes alternatifs d'évaluation des connaissances et des compétences.
 Equivalences en
 cas de mobilité
 
-Art. 8 1L'étudiant qui effectue un séjour de mobilité dans une autre université
-- suisse ou étrangère - et qui souhaite obtenir une équivalence pour des
-crédits ECTS dans le cadre d’un des masters en fait la demande écrite au
+Art. 88) 1L'étudiant qui effectue un séjour de mobilité dans une autre
+université - suisse ou étrangère - et qui souhaite obtenir une équivalence pour
+des crédits ECTS dans le cadre d’un des masters en fait la demande écrite au
 décanat.
 2
 
@@ -213,9 +216,12 @@ demandée;
 
 7)
 
+8)
+
 Teneur selon A du 28 avril 2009 (FO 2009 N° 33), A du 29 mars 2012 (FO 2012 N° 36) avec
 effet au 18 septembre 2012 et A du 29 mai 2013 (FO 2013 N° 35) avec effet au 17
 septembre 2013
+Teneur selon A du 25 mars 2014 (FO 2014 n° 52) avec effet au 15 septembre 2014
 
 3
 
@@ -229,13 +235,14 @@ Le décanat décide des équivalences en tenant compte des conventions de
 mobilité existantes.
 4
 
-Le nombre de crédits ECTS obtenus dans le cadre de programmes de
-mobilité ne peut pas dépasser 30.
+Le nombre de crédits ECTS admis dans le cadre de programmes de mobilité
+ou au titre d’équivalences au moment de l’admission (article 9) ne peut pas
+dépasser 30 ECTS au total.
 Equivalences au
 moment de
 l'admission
 
-Art. 9 1Avec sa demande d’admission, un étudiant qui peut se prévaloir
+Art. 99) 1Avec sa demande d’admission, un étudiant qui peut se prévaloir
 d’études universitaires antérieures de niveau master dans une autre faculté ou
 université et qui souhaite être dispensé de certains cours, doit présenter au
 décanat une demande d'équivalence.
@@ -245,8 +252,9 @@ La demande d'équivalence doit contenir tous les éléments mentionnés à
 l'article 8.
 3
 
-Le nombre de crédits ECTS obtenus dans le cadre de ce type de demande ne
-peut pas dépasser 30.
+Le nombre de crédits ECTS admis au titre d’équivalences au moment de
+l’admission ou dans le cadre de programmes de mobilité (article 8) ne peut pas
+dépasser 30 ECTS au total.
 
 CHAPITRE 3
 Contrôle des connaissances
@@ -264,7 +272,7 @@ plagiat, l’étudiant est sanctionné d’un échec.
 Inscription aux
 enseignements
 
-Art. 118) 1Les étudiants ont l’obligation de s’inscrire en début de semestre à
+Art. 1110) 1Les étudiants ont l’obligation de s’inscrire en début de semestre à
 chaque enseignement qu’ils veulent suivre, dans les délais prescrits par le
 calendrier académique. Ils doivent s’inscrire à au moins trois enseignements
 obligatoires, sous peine d’échec définitif.
@@ -281,29 +289,31 @@ Inscription aux
 sessions
 d'examens
 
-Art. 129) 1Conformément à l’article 11, alinéa 3, la première inscription aux
+Art. 1211) 1Conformément à l’article 11, alinéa 3, la première inscription aux
 évaluations est automatique.
 2L’inscription
 
 aux évaluations pour les enseignements suivis dans une autre
 faculté ou université est régie par les dispositions propres à la faculté ou à
 l’université qui les dispense.
-3Pour
 
-la deuxième inscription et les suivantes, l’étudiant doit s’inscrire luimême soit à l’évaluation de la session de rattrapage suivante, soit à
-
-8)
 9)
+
+Teneur selon A du 25 mars 2014 (FO 2014 n° 52) avec effet au 15 septembre 2014
+Teneur selon A du 29 avril 2010 (FO 2010 N° 24) avec effet au 21 septembre 2010
+11)
+Teneur selon A du 29 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
+29 mai 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013
+10)
 
 4
 
-Teneur selon A du 29 avril 2010 (FO 2010 N° 24) avec effet au 21 septembre 2010
-Teneur selon A du 29 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
-29 mai 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013
-
 416.331.4
+la deuxième inscription et les suivantes, l’étudiant doit s’inscrire luimême soit à l’évaluation de la session de rattrapage suivante, soit à
 l’évaluation correspondant au semestre durant lequel le cours est à nouveau
 dispensé.
+3Pour
+
 4La non-présentation à un examen obligatoire au sens des alinéas 1 et 3 ci-
 
 dessus entraîne un échec simple sous réserve des articles 13 et 15.
@@ -324,7 +334,7 @@ Retrait de la
 session
 d’examens
 
-Art. 1310) 1Une fois inscrite, la personne candidate peut se retirer de la
+Art. 1312) 1Une fois inscrite, la personne candidate peut se retirer de la
 session d’examens, moyennant un avis écrit qui doit parvenir au secrétariat de
 la faculté au plus tard quatorze jours avant le premier jour de la session.
 2
@@ -356,7 +366,7 @@ caduque.
 Si, en revanche, le retrait n'est pas admis, l'inscription est valable et la
 personne concernée doit se présenter aux examens. A défaut, elle est réputée
 avoir échoué.
-Retrait en cours de Art. 1511) 1Lorsque la personne candidate se retire après avoir déjà passé un
+Retrait en cours de Art. 1513) 1Lorsque la personne candidate se retire après avoir déjà passé un
 session
 ou plusieurs examens, les notes obtenues pour chaque examen passé sont
 
@@ -373,10 +383,9 @@ Lorsque l'absence ou le retrait est admis, l'inscription est réputée caduque
 pour le ou les examens auxquels la personne concernée ne s'est pas
 présentée. Celle-ci peut toutefois se présenter aux examens ultérieurs de la
 session.
-4L’article 14, alinéa 1, deuxième phrase, s'applique au surplus.
 
-10)
-11)
+12)
+13)
 
 Teneur selon A du 29 avril 2010 (FO 2010 N° 24) avec effet au 21 septembre 2010
 Teneur selon A du 29 mai 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013
@@ -384,9 +393,11 @@ Teneur selon A du 29 mai 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013
 5
 
 416.331.4
+4L’article 14, alinéa 1, deuxième phrase, s'applique au surplus.
+
 Fraude
 
-Art. 1612) 1En cas de fraude à un examen, l’étudiant est réputé avoir échoué à
+Art. 1614) 1En cas de fraude à un examen, l’étudiant est réputé avoir échoué à
 tous les examens de la session auxquels il est inscrit, y compris les examens
 auxquels il s’est déjà présenté, quel que soit le résultat.
 2
@@ -419,7 +430,7 @@ Les autres membres du jury sont désignés par le doyen.
 
 Examens écrits
 
-Art. 1813) 1La durée des examens écrits, fixée dans les plans d’études, est de
+Art. 1815) 1La durée des examens écrits, fixée dans les plans d’études, est de
 deux ou quatre heures.
 2L’examen
 
@@ -440,7 +451,7 @@ Conditions de
 réussite d’une
 épreuve
 
-Art. 1914) 1Une épreuve est considérée comme réussie si le candidat obtient
+Art. 1916) 1Une épreuve est considérée comme réussie si le candidat obtient
 une note égale ou supérieure à 4. Dans ce cas, la note et le nombre de crédits
 ECTS correspondant sont acquis.
 2
@@ -454,21 +465,21 @@ poursuivre le cursus de Master dans lequel il est inscrit.
 
 Pour chaque épreuve, dont les crédits ECTS ne sont pas acquis, le candidat a
 droit à une seconde et dernière tentative.
-4Dans le cas d’une note inférieure à 4 mais égale ou supérieure à 3, l’étudiant
-
-peut conserver sa note.
-12)
+14)
 
 Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
 Teneur selon A du 29 mai 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013
-14)
+16)
 Teneur selon A du 28 avril 2009 (FO 2009 N° 33) et A du 29 avril 2010 (FO 2010 N° 24)
 avec effet au 21 septembre 2010
-13)
+15)
 
 6
 
 416.331.4
+4Dans le cas d’une note inférieure à 4 mais égale ou supérieure à 3, l’étudiant
+
+peut conserver sa note.
 5
 
 Lorsqu’une évaluation est répétée, la dernière note obtenue est prise en
@@ -480,7 +491,7 @@ Abrogé.
 Conditions de
 réussite du titre
 
-Art. 19bis15) 1Sur l’ensemble du Master, le nombre total de crédits ECTS
+Art. 19bis17) 1Sur l’ensemble du Master, le nombre total de crédits ECTS
 obtenus avec des évaluations dont le résultat est inférieur à 4 mais supérieur
 ou égal à 3 ne doit pas excéder 9 crédits pour les masters à 90 crédits et 12
 crédits pour les masters à 120 crédits.
@@ -509,7 +520,7 @@ définitivement éliminé.
 Stage et mémoire
 de stage
 
-Art. 2116) 1Avant d’effectuer un stage prévu dans le plan d’études du master,
+Art. 2118) 1Avant d’effectuer un stage prévu dans le plan d’études du master,
 l’étudiant doit demander l'agrément de son projet de stage auprès du comité
 de programme et annoncer le thème de son mémoire de stage. Le stage est
 supervisé par un professeur enseignant dans le master et donne lieu à la
@@ -538,9 +549,8 @@ professeur responsable peut alors demander un complément sous forme
 remis au professeur responsable au plus tard six semaines avant la fin des
 études. Si le complément n’est pas accepté, l’étudiant est définitivement
 éliminé.
-
-15)
-16)
+17)
+18)
 
 Introduit par A du 28 avril 2009 (FO 2009 N° 33)
 Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
@@ -552,7 +562,7 @@ Procédure
 d’évaluation
 spéciale
 
-Art. 2217) 1A la fin de chaque session d’examens, le décanat organise une
+Art. 2219) 1A la fin de chaque session d’examens, le décanat organise une
 consultation afin d’apprécier, sur la base de l’ensemble des notes, les cas
 limites pour les personnes qui se trouvent en situation éliminatoire.
 2
@@ -571,7 +581,7 @@ des résultats,
 procès-verbal
 d’examens
 
-Art. 2318) 1Les résultats des examens ne sont pas communiqués avant la fin
+Art. 2320) 1Les résultats des examens ne sont pas communiqués avant la fin
 de la session.
 2
 
@@ -582,7 +592,7 @@ Chaque étudiant reçoit la communication de ses résultats par voie
 sous forme de procès-verbal d'examens, au sens de l'article 27, alinéa 2.
 Mention
 
-Art. 2419) 1Le titre de Master délivré porte la mention "excellent (summa cum
+Art. 2421) 1Le titre de Master délivré porte la mention "excellent (summa cum
 laude)" si la moyenne générale est d'au moins 5,75, la mention "très bien
 (magna cum laude)" si la moyenne générale est d'au moins 5,5, la mention
 "bien (cum laude)" si la moyenne générale est d'au moins 5, sous réserve de
@@ -590,10 +600,12 @@ l’alinéa 2.
 2
 
 Toutefois, la mention ne peut pas être délivrée à la personne candidate qui a
-obtenu, sur l’ensemble de son cursus, plus de deux notes insuffisantes.
+obtenu, sur l’ensemble de son cursus, plus de deux notes insuffisantes (ou
+appréciation «échec») et ce indépendamment du fait que la note ait été
+repassée ou compensée.
 Echec simple
 
-Art. 2520) Subit un échec à un examen d’une session le candidat:
+Art. 2522) Subit un échec à un examen d’une session le candidat:
 a) qui, inscrit, ne s'est pas présenté à l'examen et dont le retrait n'a pas été
 admis par le doyen;
 b) qui a obtenu, à une évaluation, une note inférieure à 4, sous réserve de
@@ -602,7 +614,7 @@ c) abrogé.
 
 Echec définitif
 
-Art. 2621)
+Art. 2623)
 
 1
 
@@ -611,21 +623,19 @@ Subit un échec définitif le candidat:
 a) qui n'a pas obtenu, en première tentative, une note supérieure ou égale à 4
 à trois enseignements obligatoires au minimum à l'issue du premier
 semestre (art. 19, al. 2);
-b) qui subit deux échecs dans une évaluation rendue obligatoire par le plan
-d’études;
-c) qui n’a pas obtenu les 90 crédits ECTS du MScIBD, du MScECON ou du
-MScSTAT dans le délai d’études maximum visé à l’article 6, alinéa 2;
-17)
+
+19)
 
 Teneur selon A du 29 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
 29 mai 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013
-18)
-Teneur selon A du 29 mai 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013
-19)
-Teneur selon A du 29 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
 20)
 Teneur selon A du 29 mai 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013
 21)
+Teneur selon A du 29 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
+25 mars 2014 (FO 2014 n° 52) avec effet au 15 septembre 2014
+22)
+Teneur selon A du 29 mai 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013
+23)
 Teneur selon A du 28 avril 2009 (FO 2009 N° 33), A du 29 avril 2010 (FO 2010 N° 24) avec
 effet au 21 septembre 2010 et A du 29 mai 2013 (FO 2013 N° 35) avec effet au 17
 septembre 2013
@@ -633,6 +643,10 @@ septembre 2013
 8
 
 416.331.4
+b) qui subit deux échecs dans une évaluation rendue obligatoire par le plan
+d’études;
+c) qui n’a pas obtenu les 90 crédits ECTS du MScIBD, du MScECON ou du
+MScSTAT dans le délai d’études maximum visé à l’article 6, alinéa 2;
 d) qui n’a pas obtenu les 120 crédits ECTS du MScF ou du MScPsyTO dans le
 délai d’études maximum visé à l’article 6, alinéa 2;
 e) qui n'est pas parvenu à faire valider son mémoire selon l'article 20;
@@ -658,7 +672,7 @@ Les procès-verbaux d’examens valent décision dans tous les cas.
 2
 
 Au surplus, les règles de procédure de la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197922), sont applicables.
+administratives (LPJA), du 27 juin 197924), sont applicables.
 3
 
 Voies de recours
@@ -671,41 +685,39 @@ Abrogation
 
 Art. 29 Sont abrogés:
 a) le règlement d'études et d'examens de la Maîtrise universitaire en gestion,
-orientation développement International des affaires, du 7 juin 200523);
+orientation développement International des affaires, du 7 juin 200525);
 b) le règlement d'études et d'examens de la Maîtrise universitaire en
 psychologie du travail et des organisations (Master of Science in
 Psychology, major Work and organizational Psychology), du 25 janvier
-200624);
+200626);
 c) le règlement d'études et d'examens de la Maîtrise universitaire en sciences
 économiques, orientation économie publique (Master of Science in
 Economics, major in Public Economics) de l'Université de Neuchâtel, du 19
-juin 200725);
+juin 200727);
 d) le règlement d'études et d'examens de la Maîtrise universitaire en
-statistique (Master of Science in Statistics), du 19 juin 200726).
+statistique (Master of Science in Statistics), du 19 juin 200728).
 
-Disposition
-transitoire
-
-Art. 29bis27) Les dispositions relatives au MScF ne s’appliquent pas aux
-étudiants qui débutent le programme à la rentrée 2013-2014.
-
-22)
+24)
 
 RSN 152.130
 FO 2006 N° 8
-24)
-FO 2006 N° 80
-25)
-FO 2007 N° 61
 26)
-FO 2007 N° 79
+FO 2006 N° 80
 27)
-Introduit par A du 29 mai 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013
-23)
+FO 2007 N° 61
+28)
+FO 2007 N° 79
+25)
 
 9
 
 416.331.4
+Disposition
+transitoire
+
+Art. 29bis29) Les dispositions relatives au MScF ne s’appliquent pas aux
+étudiants qui commencent le programme à la rentrée 2013-2014.
+
 Entrée en vigueur
 
 Art. 30
@@ -719,14 +731,17 @@ Le présent règlement entre en vigueur le 1er août 2008.
 Le présent règlement sera publié dans la Feuille officielle et inséré au Recueil
 de la législation neuchâteloise.
 
-Disposition transitoire à la modification du 29 mars 201228)
+Disposition transitoire à la modification du 29 mars 201230)
 L’article 24, alinéa 2 ne s’applique qu’aux étudiants qui débutent leur cursus à
 la rentrée universitaire 2012-2013.
 
 Règlement ratifié par le rectorat le 7 juillet 2008.
 
-28)
+29)
+
+Introduit par A du 29 mai 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013 et A du 25
+mars 2014 (FO 2014 n° 52) avec effet au 15 septembre 2014
+30)
+FO 2012 N° 36
 
 10
-
-FO 2012 N° 36
