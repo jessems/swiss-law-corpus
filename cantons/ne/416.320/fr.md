@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.320"
 title: "Règlement d’études et d’examens de la Faculté des sciences"
 lang: "fr"
-version: "2013-09-17"
-source: "https://www.lexfind.ch/tolv/54516/fr"
+version: "2014-09-15"
+source: "https://www.lexfind.ch/tolv/54518/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10242"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 d’études et d’examens de la Faculté des sciences
 
 Etat au
-17 septembre 2013
+15 septembre 2014
 
 Le Conseil de Faculté de la Faculté des sciences,
 vu les articles 36, alinéa 2 et 70, alinéa 2, de la loi sur l’Université (LU), du 5
@@ -208,8 +208,8 @@ décanat et la personne concernée.
 Modalités
 particulières
 
-Art. 8 1Pour participer aux enseignements de deuxième année, l’étudiant ou
-l’étudiante doit avoir acquis au moins 24 crédits ECTS.
+Art. 811) 1Pour participer aux enseignements de deuxième année, l’étudiant
+ou l’étudiante doit avoir acquis au moins 24 crédits ECTS.
 2
 
 L’étudiant ou l’étudiante ne peut s’inscrire aux évaluations des enseignements
@@ -226,7 +226,7 @@ Conditions
 d’obtention du
 Bachelor
 
-Art. 911) Le titre de Bachelor est décerné à la personne qui remplit les
+Art. 912) Le titre de Bachelor est décerné à la personne qui remplit les
 conditions cumulatives suivantes:
 a) être immatriculée à l’Université de Neuchâtel et être inscrite à la Faculté des
 sciences dans le cursus de Bachelor considéré;
@@ -235,41 +235,47 @@ c) avoir satisfait aux exigences prévues par le présent règlement et par le p
 d’études du cursus de Bachelor considéré.
 
 10)
-11)
 
 Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 11 mars 2014 (FO 2014 N° 41) avec effet au 15 septembre 2014
+12)
 Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+11)
 
 3
 
 416.320
-CHAPITRE 312)
+CHAPITRE 313)
 Master of Science
 Master of Science
 
-Art. 1013) 1Le cursus de Master of Science doit permettre à toute personne
+Art. 1014) 1Le cursus de Master of Science doit permettre à toute personne
 candidate d’approfondir ses connaissances dans au moins une discipline en
 sciences et acquérir ainsi les compétences nécessaires à une activité
 professionnelle.
 2
 
-La Faculté des sciences propose les cursus de Master suivants:
+Les cursus de Master ci-après sont régis par le présent règlement:
 
-a) Master of Science en biologie des parasites et écoéthologie (Master of
-Science in Biology of Parasites and behavioural Ecology);
-b) Master of Science en physiologie et écologie des plantes (Master of
-Science in Plant Ecology and Physiology);
-c) Master of Science en mathématiques (Master of Science in Mathematics);
-d) Master of Science en informatique (commun dans le cadre de BENEFRI)
-(Master of Science in Computer Science);
-e) Master of Science en hydrogéologie et géothermie (Master of Science in
+a) Master of Science en biologie (Master of Science in Biology);
+b) Master of Science en hydrogéologie et géothermie (Master of Science in
 Hydrogeology and Geothermics);
-f) Maîtrise universitaire ès sciences en biogéosciences (commun avec
-l’Université de Lausanne) (Master of Science in Biogeosciences).
+c) Master of Science en mathématiques (Master of Science in Mathematics);
+d) abrogé;
+e) abrogé;
+f) abrogé.
+3
+
+Les cursus de Master ci-après font l’objet de règlements interuniversitaires
+particuliers et ne sont pas soumis au présent règlement:
+a) Maîtrise universitaire ès sciences en biogéosciences (commun avec
+l’Université de Lausanne) (Master of Science in Biogeosciences);
+b) Master of Science en informatique (commun dans le cadre de BENEFRI)
+(Master of Science in Computer Science).
 Conditions
 d’admission
 
-Art. 1114) 1Sont admissibles dans un cursus de Master, les personnes
+Art. 1115) 1Sont admissibles dans un cursus de Master, les personnes
 titulaires d’un Bachelor dans la même branche d’études délivré par une Haute
 école universitaire suisse ou d’un titre jugé équivalent.
 2
@@ -281,7 +287,7 @@ personne concernée et le décanat.
 Organisation des
 cursus d’études
 
-Art. 1215) 1Le Master peut comporter 90 ou 120 crédits ECTS et se déroule
+Art. 1216) 1Le Master peut comporter 90 ou 120 crédits ECTS et se déroule
 sur trois ou quatre semestres, selon un plan d’études établi par la Faculté.
 2
 
@@ -296,27 +302,25 @@ partiel. Les modalités sont réglées dans un contrat pédagogique entre le
 décanat et la personne concernée.
 Travail de Master
 
-Art. 1316) 1Le travail de Master est un travail personnel de recherche qui est
+Art. 1317) 1Le travail de Master est un travail personnel de recherche qui est
 présenté à la fin des études de Master. Il est effectué sous la responsabilité
-d’un membre du corps professoral, à l’exception des chargés de cours et
-d’enseignement. Le sujet du travail de Master doit préalablement être agréé
-par le responsable ou la responsable.
-12)
+13)
 
 Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet au 17 septembre 2013
-Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet au 17 septembre 2013
-14)
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet au 17 septembre 2013 et A du
+11 mars 2014 (FO 2014 N° 41) avec effet au 15 septembre 2014
 15)
 Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
 16)
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
-12 mars 2013 (FO 2013 N° 36) avec effet au 17 septembre 2013
-13)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+14)
 
 4
 
 416.320
+d’un membre du corps professoral, à l’exception des chargés de cours et
+d’enseignement. Le sujet du travail de Master doit préalablement être agréé
+par le responsable ou la responsable.
 2
 
 En principe, le travail de Master est rédigé en français. Toutefois, avec
@@ -350,7 +354,7 @@ Section 1: Plan d’études, mode d’évaluation, acquisition de crédits
 ECTS et inscription aux enseignements
 Plan d’études
 
-Art. 1517) 1Sur proposition des instituts concernés, le Conseil de Faculté
+Art. 1518) 1Sur proposition des instituts concernés, le Conseil de Faculté
 adopte les plans d’études à la majorité des membres présents et les soumet
 pour approbation au rectorat.
 2
@@ -373,22 +377,22 @@ interfacultaires
 premier semestre d’études. Cette procédure s’applique par analogie aux
 
 modifications de plan d’études.
-Mode d’évaluation
-
-Art. 1718) 1En principe, chaque enseignement prévu par les plans d’études fait
-l’objet d’une évaluation sous forme d’un examen oral ou écrit ou d’un mode
-alternatif d’évaluation.
 
 17)
-18)
 
-Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet au 17 septembre 2013
 Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
 12 mars 2013 (FO 2013 N° 36) avec effet au 17 septembre 2013
+18)
+Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet au 17 septembre 2013
 
 5
 
 416.320
+Mode d’évaluation
+
+Art. 1719) 1En principe, chaque enseignement prévu par les plans d’études fait
+l’objet d’une évaluation sous forme d’un examen oral ou écrit ou d’un mode
+alternatif d’évaluation.
 2
 
 Les modes alternatifs d’évaluation ont lieu, en principe, en dehors de toute
@@ -405,7 +409,7 @@ pour cette prestation.
 
 Equivalences
 
-Art. 1919) 1La personne candidate à l’un des titres ou grades de la Faculté, qui
+Art. 1920) 1La personne candidate à l’un des titres ou grades de la Faculté, qui
 a effectué des prestations d’études auprès d’une autre Haute école ou un
 séjour de mobilité dans une autre université, peut demander les équivalences
 comprenant la note reçue pour les prestations d’études effectuées. Toutefois,
@@ -458,19 +462,21 @@ d’examens, d’après le calendrier officiel de l’Université.
 
 Le décanat peut, avec l’autorisation du rectorat, organiser des sessions
 extraordinaires.
+19)
+
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
+12 mars 2013 (FO 2013 N° 36) avec effet au 17 septembre 2013
+20)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+
+6
+
+416.320
 3
 
 Des dispositions spéciales d’organisation des examens peuvent être prévues.
 Elles tiennent compte, si nécessaire, des conditions particulières pouvant
 résulter de l’aspect interfacultaire ou interuniversitaire des études.
-
-19)
-
-6
-
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-
-416.320
 Inscription aux
 examens
 
@@ -538,6 +544,10 @@ veille de l’examen, si le retrait est admis ou non.
 
 notes obtenues pour chaque examen passé avant le retrait sont
 maintenues, que le retrait soit admis ou non.
+
+7
+
+416.320
 4Lorsque le retrait est admis, l'inscription est caduque pour le ou les examen(s)
 
 concerné(s) par le retrait. La personne candidate doit toutefois se présenter à
@@ -546,10 +556,6 @@ tous les examens de la session non concernés par le retrait.
 
 Lorsque le retrait n'est pas admis et que la personne concernée ne se
 présente pas, sans motif impérieux, à un ou plusieurs examens, elle est
-
-7
-
-416.320
 réputée avoir échoué aux examens auxquels elle ne s'est pas présentée. Cela
 ne l'empêche pas de se présenter aux examens ultérieurs de la session.
 6
@@ -584,7 +590,7 @@ ainsi que de collaborateurs ou collaboratrices de l'enseignement et de la
 recherche.
 Jury
 
-Art. 2820) 1Le jury des épreuves orales et écrites est composé de deux
+Art. 2821) 1Le jury des épreuves orales et écrites est composé de deux
 membres au moins, dont le responsable de l'enseignement. Si l’examen porte
 sur des enseignements donnés par plusieurs enseignants ou enseignantes,
 chacun ou chacune d'eux doit faire partie du jury.
@@ -599,7 +605,7 @@ désigne un remplaçant ou une remplaçante.
 Résultat des
 évaluations
 
-Art. 2921) 1Chaque évaluation est en principe appréciée par une note dont
+Art. 2922) 1Chaque évaluation est en principe appréciée par une note dont
 l’échelle va de 1 (la plus mauvaise) à 6 (la meilleure). Une note inférieure à 4
 ou une appréciation «échec» représente une prestation insuffisante.
 2Seule la fraction 0,5 est admise.
@@ -608,15 +614,8 @@ ou une appréciation «échec» représente une prestation insuffisante.
 Les évaluations dont la note est de 4 au moins ou dont l’appréciation est
 «réussi» sont acquises et ne peuvent plus être repassées dans le cadre du
 plan d’études.
-4
-
-Lorsque la note d’une évaluation est insuffisante (inférieure à 4), mais
-supérieure ou égale à 3, elle est acquise conditionnellement. Pour être validée,
-elle doit être compensée par les notes des autres évaluations du module de
-façon à ce que la moyenne du module soit de 4 au moins (moyenne pondérée
-par le nombre de crédits ECTS).
-20)
 21)
+22)
 
 8
 
@@ -624,6 +623,13 @@ Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
 Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
 
 416.320
+4
+
+Lorsque la note d’une évaluation est insuffisante (inférieure à 4), mais
+supérieure ou égale à 3, elle est acquise conditionnellement. Pour être validée,
+elle doit être compensée par les notes des autres évaluations du module de
+façon à ce que la moyenne du module soit de 4 au moins (moyenne pondérée
+par le nombre de crédits ECTS).
 5Une
 
 évaluation dont la note est inférieure à 3 ou dont l’appréciation est
@@ -642,7 +648,7 @@ Procédure
 d’évaluation
 spéciale
 
-Art. 3022) 1A la fin de chaque session d’examens, le décanat organise une
+Art. 3023) 1A la fin de chaque session d’examens, le décanat organise une
 consultation afin d’apprécier, sur la base de l’ensemble des notes, les cas
 limites pour les personnes qui se trouvent en situation éliminatoire.
 2Le décanat convoque au besoin les membres du corps professoral concernés
@@ -654,8 +660,8 @@ résultat en faveur de l’étudiant ou l’étudiante.
 4Les membres du corps professoral n'ont aucune compétence pour modifier de
 
 leur propre chef les notes décernées.
-Art. 31 et 3223)
-24)
+Art. 31 et 3224)
+25)
 
 Art. 33
 Calcul de la
@@ -674,7 +680,7 @@ Les notes et crédits ECTS supplémentaires acquis qui ne sont pas requis
 pour l’obtention du titre ne comptent pas dans le calcul de la moyenne.
 Echec simple
 
-Art. 3425) Est en situation d’échec, la personne candidate qui:
+Art. 3426) Est en situation d’échec, la personne candidate qui:
 a) sans dérogation du doyen ou de la doyenne ne se présente pas à une
 évaluation à laquelle elle était inscrite, sous réserve des dispositions de
 l’article 23;
@@ -683,27 +689,25 @@ b) obtient une note inférieure à 3 ou une appréciation «échec» à une
 c) abrogé;
 d) se rend coupable de fraude ou de plagiat au sens de l’article 26.
 
-Echec définitif
-
-Art. 3526) 1Est en situation d’échec définitif, l’étudiant ou l’étudiante en cursus
-de Bachelor qui:
-a) lors de son troisième et ultime essai, obtient une note éliminatoire ou une
-appréciation «échec» à une évaluation d’un enseignement obligatoire;
-22)
+23)
 
 Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
 Abrogés par A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-24)
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
 25)
 Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
 26)
 Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-23)
+24)
 
 9
 
 416.320
+Echec définitif
+
+Art. 3527) 1Est en situation d’échec définitif, l’étudiant ou l’étudiante en cursus
+de Bachelor qui:
+a) lors de son troisième et ultime essai, obtient une note éliminatoire ou une
+appréciation «échec» à une évaluation d’un enseignement obligatoire;
 b) après avoir épuisé toutes les possibilités de tentatives, obtient une moyenne
 insuffisante à un module;
 c) dépasse la durée maximale pour la passation des examens au sens de
@@ -721,17 +725,18 @@ insuffisante à un module;
 c) dépasse la durée maximale pour le cursus au sens de l’article 12, alinéa 2.
 Résultats
 
-Art. 36 1Les résultats des examens ne sont pas communiqués avant la fin de
-la session.
+Art. 3628) 1Les résultats des examens ne sont pas communiqués avant la fin
+de la session.
 2
 
 Les résultats des examens sont communiqués par voie électronique.
 
 3
 
-Les décisions d’échec définitif sont communiquées sous forme d’un procèsverbal d’examens au sens de l’article 52. Sur demande, les autres résultats
-peuvent aussi faire l’objet d’un procès-verbal d’examens au sens de l’article
-52.
+Les décisions d’échec définitif sont communiquées par courrier postal
+recommandé sous forme d’un procès-verbal d’examens au sens de l’article 52.
+Sur demande, les autres résultats peuvent aussi faire l’objet d’un procès-verbal
+d’examens au sens de l’article 52.
 Mention
 
 Art. 37 1Tout titre de Bachelor ou de Master délivré porte la mention
@@ -747,7 +752,7 @@ insuffisante (ou appréciation «échec») pour le cursus de Master, et ce
 indépendamment du fait que la note ait été repassée ou compensée.
 Remise du titre
 
-Art. 3827) 1Une fois que la personne candidate a rempli toutes les conditions
+Art. 3829) 1Une fois que la personne candidate a rempli toutes les conditions
 de réussite du titre, le titre correspondant lui est conféré.
 2En
 
@@ -755,6 +760,17 @@ plus du titre de Bachelor ou de Master, un supplément au diplôme est
 remis.
 3La cérémonie de remise des titres a lieu une fois par année.
 
+27)
+
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 11 mars 2014 (FO 2014 N° 41) avec effet au 15 septembre 2014
+29)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+28)
+
+10
+
+416.320
 CHAPITRE 5
 Doctorat
 Objectifs du
@@ -764,17 +780,10 @@ Art. 39 Les études de doctorat doivent permettre à toute personne candidate
 de démontrer sa capacité à mener de manière autonome des recherches
 scientifiques étendues et approfondies.
 
-27)
-
-10
-
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-
-416.320
 Conditions
 d’admission
 
-Art. 4028) 1Sont admissibles en filière de doctorat, les personnes titulaires
+Art. 4030) 1Sont admissibles en filière de doctorat, les personnes titulaires
 d’un Master d’une Haute école universitaire soumise au système de Bologne
 dans une des branches enseignée à la Faculté ou d’un titre jugé équivalent.
 Dans tous les cas, une demande de reconnaissance de titre doit être faite au
@@ -794,7 +803,7 @@ Abrogé.
 Procédure
 d’admission
 
-Art. 40bis29) 1La personne candidate s’immatricule à l’Université en règle
+Art. 40bis31) 1La personne candidate s’immatricule à l’Université en règle
 générale dès le début de ses démarches. Le dossier d’immatriculation
 comprend, en plus du formulaire de demande d’immatriculation, une lettre
 d’acceptation et un préavis de reconnaissance de titre signés par le directeur
@@ -820,7 +829,7 @@ présent règlement et fait l’objet d’un contrat pédagogique qui fixe une
 Direction de la
 thèse
 
-Art. 4130) 1Le directeur ou la directrice ou le co-directeur ou la co-directrice de
+Art. 4132) 1Le directeur ou la directrice ou le co-directeur ou la co-directrice de
 la thèse doit être choisi parmi les professeurs et professeures ordinaires, les
 professeurs et professeures extraordinaires, les professeurs assistants et
 professeures assistantes, les directeurs ou directrices de recherche de
@@ -830,6 +839,17 @@ l’Université.
 Les privat-docents et professeurs associés, professeures associées, de la
 Faculté peuvent sur demande au décanat être autorisés à diriger ou co-diriger
 une thèse. Cette autorisation peut être limitée dans le temps.
+30)
+
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Introduit par A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+32)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+31)
+
+11
+
+416.320
 3
 
 Sur demande motivée et pour la direction ou la co-direction d’une thèse
@@ -837,18 +857,6 @@ précise, le décanat peut autoriser des personnes n’appartenant pas à l’un
 catégories décrites aux alinéas 1 et 2 à diriger ou co-diriger une thèse. La
 demande doit être faite au décanat avant que la personne candidate ne
 dépose sa demande d’immatriculation.
-
-28)
-
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-Introduit par A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-30)
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-29)
-
-11
-
-416.320
 Langue de la
 thèse
 
@@ -858,7 +866,7 @@ entre la personne candidate et le directeur ou la directrice de thèse, elle peu
 italien) ou en anglais.
 
 Approbation du
-Art. 42bis31) 1Le directeur ou la directrice de thèse remet le projet de thèse, le
+Art. 42bis33) 1Le directeur ou la directrice de thèse remet le projet de thèse, le
 projet de thèse et curriculum vitae et soumet la composition du jury de thèse au Conseil des
 désignation du jury
 professeurs pour approbation.
@@ -877,7 +885,7 @@ Remise du
 manuscrit et thèse
 par article
 
-Art. 4332) 1La personne candidate remet le manuscrit de thèse au directeur ou
+Art. 4334) 1La personne candidate remet le manuscrit de thèse au directeur ou
 à la directrice de thèse. Ce manuscrit peut comprendre des publications faites
 ou en cours. Le cas échéant, les droits de republication dans la thèse doivent
 être acquis.
@@ -891,7 +899,7 @@ contenir un chapitre de synthèse.
 Convocation du
 jury
 
-Art. 4433) 1Le doctorant ou la doctorante remet un exemplaire de sa thèse au
+Art. 4435) 1Le doctorant ou la doctorante remet un exemplaire de sa thèse au
 directeur ou à la directrice qui, s’il ou elle juge la thèse recevable, invite le
 doctorant ou la doctorante à en soumettre un exemplaire aux autres membres
 du jury au minimum trois semaines avant la soutenance.
@@ -908,25 +916,25 @@ rapport contient un préavis se déclinant comme suit:
 a) travail recevable (éventuellement avec des corrections mineures);
 b) travail nécessitant des corrections majeures;
 c) travail inacceptable.
+
+33)
+
+Introduit par A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+35)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+34)
+
+12
+
+416.320
 4
 
 Si un rapporteur ou une rapporteure juge le manuscrit inacceptable, ce qui
 correspond à un échec, le jury peut ajourner la soutenance. Il en informe le
 décanat.
-
-31)
-
-Introduit par A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-33)
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-32)
-
-12
-
-416.320
 Soutenance de
-Art. 4534) 1La soutenance de thèse consiste en un examen oral d'au moins
+Art. 4536) 1La soutenance de thèse consiste en un examen oral d'au moins
 thèse, manuscrit et
 une heure, partant du manuscrit et s'étendant au domaine de travail de la
 présentation
@@ -969,7 +977,7 @@ mention « réussie », alors elle est en échec définitif.
 Présentation
 publique
 
-Art. 45bis35) 1Sur proposition du directeur ou de la directrice de thèse, le
+Art. 45bis37) 1Sur proposition du directeur ou de la directrice de thèse, le
 doyen ou la doyenne fixe la date de la présentation publique, présidée par luimême ou par un membre du décanat.
 2
 
@@ -978,36 +986,39 @@ soutenance au décanat. La remise doit être effectuée au plus tôt deux
 semaines après la soutenance et au plus tard six mois après la soutenance.
 Imprimatur
 
-Art. 4636) L'imprimatur est accordé par le doyen ou la doyenne sur préavis du
+Art. 4638) L'imprimatur est accordé par le doyen ou la doyenne sur préavis du
 directeur ou de la directrice de thèse. L'imprimatur doit apparaître sur chaque
 exemplaire de la thèse.
 
 Forme et nombre
 d’exemplaires
 
-Art. 4737) 1La forme et le nombre d’exemplaires requis sont réglés par les
+Art. 4739) 1La forme et le nombre d’exemplaires requis sont réglés par les
 dispositions en vigueur édictées par le service des bibliothèques.
-2Abrogé.
-3Abrogé.
-
-34)
+36)
 
 Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
 Introduit par A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-36)
+38)
 Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
 37)
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-35)
 
 13
 
 416.320
+2Abrogé.
+3Abrogé.
 4
 
 Un exemplaire au moins du manuscrit corrigé doit être remis par la personne
 candidate à l'institut dont il dépend.
-Titre de docteur ès Art. 4838)
+5
+
+Sur demande écrite et motivée du directeur ou de la directrice de thèse ainsi
+que du doctorant ou de la doctorante, en particulier pour des questions de
+protection de la propriété intellectuelle, le doyen ou la doyenne peut accorder
+une autorisation de publication différée de la thèse, d’un an au maximum.
+Titre de docteur ès Art. 4840)
 sciences
 
 Lorsque la soutenance de thèse est réussie, le doyen ou la
@@ -1019,7 +1030,15 @@ Le titre de docteur porte la date de la soutenance de thèse.
 Doctorat en
 cotutelle
 
-Art. 49 Les Doctorats en cotutelle font l'objet d’une convention.
+Art. 4941)
+
+1
+
+Les Doctorats en cotutelle font l'objet d’une convention.
+
+2
+
+Les dispositions de l’article 40bis s’appliquent.
 
 CHAPITRE 6
 Autres titres et attestations décernés
@@ -1035,13 +1054,12 @@ Attestation
 Art. 51 1En accord avec l’enseignant ou l’enseignante responsable, la Faculté
 peut décerner des attestations lorsque les enseignements suivis ne font pas
 partie du plan d’études.
-2Tout
-
 étudiant ou étudiante qui se présente à une évaluation qui n’est pas
 validée dans le cadre de son plan d’études est soumis aux mêmes conditions
 que les autres personnes évaluées. La note obtenue et les crédits ECTS
 acquis ne sont pas pris en considération dans le plan d’études mais peuvent
 figurer sur l’attestation.
+2Tout
 
 CHAPITRE 7
 Procédure et voies de droit
@@ -1055,13 +1073,25 @@ Les procès-verbaux d’examens valent décision.
 
 Voies de droit
 
+39)
+
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
+11 mars 2014 (FO 2014 N° 41) avec effet au 15 septembre 2014
+40)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+41)
+Teneur selon A du 11 mars 2014 (FO 2014 N° 41) avec effet au 15 septembre 2014
+
+14
+
+416.320
 Art. 53 1Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours auprès du rectorat, conformément à l'article 80 de la
 loi sur l'Université, du 5 novembre 2002.
 2La
 
 loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-197939), est applicable.
+197942), est applicable.
 
 CHAPITRE 8
 Dispositions finales et transitoires
@@ -1071,19 +1101,10 @@ finales
 Art. 54 1Le présent règlement entre en vigueur le 21 septembre 2010 et est
 applicable à toutes les personnes immatriculées en Faculté des sciences au
 moment de son entrée en vigueur.
-38)
-39)
-
-14
-
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-RSN 152.130
-
-416.320
 2
 
 Il abroge dès son entrée en vigueur le règlement d’études et d’examens de la
-Faculté des sciences, du 22 juin 200440).
+Faculté des sciences, du 22 juin 200443).
 3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -1100,17 +1121,29 @@ c) Baccalauréat universitaire ès sciences en micro et nanosciences;
 d) Baccalauréat universitaire ès sciences en sciences de la Terre (BENEFRI);
 e) Baccalauréat universitaire ès sciences en physique.
 
-Disposition transitoire à la modification du 29 mai 201241)
+Disposition transitoire à la modification du 29 mai 201244)
 Les dispositions des articles 29, alinéa 7 et 35 alinéa 2, lettres a) et b) ne
 s’appliquent qu’aux étudiantes et étudiants qui débutent leur cursus de Master
 à la rentrée académique 2012-2013.
 
+Disposition transitoire à la modification du 11 mars 201445)
+Les titres suivants continueront à être délivrés aux personnes immatriculées
+dans le cursus concerné avant l’année académique 2014-2015, mais au plus
+tard à l’expiration de la durée maximale des études:
+a) Maîtrise universitaire en biologie des parasites et écoéthologie (Master of
+Science in Biology of Parasites and behavioural Ecology);
+b) Maîtrise universitaire en physiologie et écologie des plantes (Master of
+Science in Plant Ecology and Physiology).
+
 Règlement ratifié par le rectorat, le 5 juillet 2010.
+42)
 
-40)
-41)
-
+RSN 152.130
 FO 2004 N° 78
+44)
 FO 2012 N°36
+45)
+FO 2014 N° 41
+43)
 
 15
