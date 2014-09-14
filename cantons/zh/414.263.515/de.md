@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.515"
 title: "Besondere Studienordnung für die Masterstudiengänge Musik der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/132892/de"
+version: "2014-09-15"
+source: "https://www.lexfind.ch/tolv/132893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23675"
 format: "pdf"
 ---
@@ -21,7 +21,6 @@ Die Hochschulleitung,
 gestützt auf § 2 Abs. 2 der Allgemeinen Studienordnung der Zürcher
 Hochschule der Künste (ZHdK) vom 18. Dezember 2007 (ASO)2,
 beschliesst:
-
 A. Allgemeines
 § 1. 1 Die Besondere Studienordnung (BSO) regelt die Grund- Gegenstand und
 sätze der Zulassung zum Studium und der Organisation des Studiums Geltungsbereich
@@ -38,9 +37,11 @@ der ASO.
 § 2. 1 Im Master in Music Pedagogy steht neben der Entwicklung Ziele des
 des individuellen künstlerischen Profils die Vermittlung von Musik an Studiums
 verschiedene Zielgruppen im Zentrum. Ziele des Studiums sind die
-vertiefte Auseinandersetzung mit Musik, die Bildung einer eigenständigen künstlerischen Persönlichkeit sowie der Erwerb von pädagogischdidaktischen Kompetenzen.4
-
-1. 10. 12 - 78
+vertiefte Auseinandersetzung mit Musik, die Bildung einer eigenständigen künstlerischen Persönlichkeit sowie der Erwerb von pädagogisch-didaktischen Kompetenzen. In der Vertiefung Schulmusik mit
+dem Schwerpunkt Schulmusik II werden der Masterabschluss und das
+Lehrdiplom für Maturitätsschulen im Fach Musik aufgrund der integrierten Ausbildung zeitgleich erlangt. Das Studium richtet sich nach
+den Vorgaben des Reglements über die Anerkennung der Lehrdiplome für Maturitätsschulen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).7
+1. 10. 14 - 86
 
 1
 
@@ -90,7 +91,9 @@ Masterstudiengänge Musik – ZHdK
 2 Es gilt eine Begrenzung der Gesamtstudienzeit an Musikhochschulen von 14 Semestern. Anmeldungen für Masterstudiengänge können nur entgegengenommen werden, wenn die Kandidierenden nicht
 länger als 11 Semester an einer anderen ausländischen oder schweizerischen Musikhochschule studiert haben.
 3 Wird bei einem Übergang zu einem Masterstudiengang das Kernfach gewechselt, beginnt die Zählung der Semester neu.
-4 Aufnahmen sur dossier sind möglich.
+4 Aufnahmen sur dossier sind mit Ausnahme des Schwerpunktes
+Schulmusik II (Master in Music Pedagogy, Vertiefung Schulmusik)
+möglich.7
 5 Die verfügbaren Studienplätze werden im Rahmen des Aufnahmeverfahrens aufgrund einer Bestenliste vergeben.
 6 Die Zulassung zum Studium gilt unter der Bedingung, dass der
 Masterstudiengang zustande kommt.
@@ -122,24 +125,31 @@ e. Motivationsschreiben mit Angaben zu Beweggründen und Berufsziel.
 § 7. 1 Die Eignungsabklärung besteht aus den folgenden Teilen: Eignungsa. praktische Prüfung wie Vorspiel, Präsentation, mündliche Prüfung, abklärung
 schriftliche Prüfung, Prüfung im Klassenverband,
 b. Zulassungsgespräch.
-2 Die einzelnen Vertiefungen und Schwerpunkte können zusätzliche Prüfungsteile festlegen.
-1. 10. 12 - 78
+1. 10. 14 - 86
 
 3
 
 414.263.515
-Zuständigkeit
-und Termin
 
 Masterstudiengänge Musik – ZHdK
+
+2 Die einzelnen Vertiefungen und Schwerpunkte können zusätzliche Prüfungsteile festlegen.
+3 Die positive Gesamtbeurteilung der eingereichten Unterlagen,
+der praktischen Prüfung und des Gesprächs ist Voraussetzung für die
+Zulassung zum Studium.6
+4 Eine nicht bestandene fachliche Eignungsabklärung kann einmal
+pro Studiengang wiederholt werden.6
+
+Zuständigkeit
+und Termin
 
 § 8. 1 Für die Prüfung der Zulassungsvoraussetzungen ist die Studiengangsleitung zuständig.
 2 Die Eignungsabklärung erfolgt durch eine Prüfungskommission.
 Diese besteht aus mindestens einer Vertretung der Studiengangsleitung und mindestens zwei Fachpersonen. Zuständig für die Auswahl
 der Mitglieder der Prüfungskommission ist die Departementsleitung.
 3 Über die definitive Zulassung entscheidet die Studiengangsleitung auf Antrag der Prüfungskommission.
-4 Wer die Voraussetzung erfüllt und sich über die Kernkompetenzen eines Masterstudiums ausweist, aber nicht alle curricularen Vorgaben eines Bachelorstudiums an der ZHdK erfüllt, kann als Auflage
-zu Leistungen im maximalen Umfang von 60 ECTS-Punkten verpflichtet werden.
+4 Wer die Voraussetzung erfüllt und sich über die Eintrittskompetenzen eines Masterstudiums ausweist, aber nicht alle curricularen Vorgaben eines Bachelorstudiums an der ZHdK erfüllt, kann als Auflage
+zu Leistungen im maximalen Umfang von 60 ECTS-Punkten verpflichtet werden.7
 5 Die Studiengangsleitung bestimmt den Termin zur Eignungsabklärung.
 
 D. Struktur des Studiums
@@ -154,17 +164,6 @@ c. Musik und Bewegung,
 d. Kirchenmusik,
 e. Tonmeister.
 4 Die Zuordnungen zu den Profilen werden in den Ausbildungskonzepten geregelt.
-5 Bei ungenügender Teilnehmerzahl, infolge höherer Gewalt oder
-bei längerem Ausfall eines Dozierenden durch Unfall oder Krankheit
-kann eine angekündigte Lehrveranstaltung abgesagt werden. Es besteht
-kein Anspruch auf Ersatz.
-
-Studiendauer
-und Studienumfang
-
-§ 10. 1 Der Studiengang umfasst Studienleistungen im Umfang
-von 120 ECTS-Punkten. Das Studium ist in mindestens vier bis höchstens sechs Semestern zu absolvieren. Vorbehalten bleibt § 4 Abs. 2 bei
-der Berechnung der Gesamtstudienzeit.
 
 4
 
@@ -172,12 +171,22 @@ Masterstudiengänge Musik – ZHdK
 
 414.263.515
 
-2 Im Schwerpunkt Schulmusik II (Master in Music Pedagogy, Vertiefung Schulmusik) ist für die pädagogische Lehrbefähigung zusätzlich eine pädagogische Ausbildung im Umfang von 60 ECTS-Punkten
-erfolgreich zu absolvieren.4
-3 Falls der Masterstudiengang im Anschluss an einen bereits erfolgten Masterabschluss belegt wird, beträgt der Studienumfang der zu
-erbringenden Studienleistungen 90 ECTS-Punkte. Das Studium ist in
-diesem Fall in mindestens drei bis höchstens fünf Semestern zu absolvieren.
+5 Bei ungenügender Teilnehmerzahl, infolge höherer Gewalt oder
+bei längerem Ausfall eines Dozierenden durch Unfall oder Krankheit
+kann eine angekündigte Lehrveranstaltung abgesagt werden. Es besteht
+kein Anspruch auf Ersatz.
 
+§ 10.7 1 Der Studiengang umfasst Studienleistungen im Umfang Studiendauer
+von 120 ECTS-Punkten. Das Studium ist in mindestens vier bis höchs- und Studientens sechs Semestern zu absolvieren. Vorbehalten bleibt § 4 Abs. 2 bei umfang
+der Berechnung der Gesamtstudienzeit.
+2 Das Studium im Schwerpunkt Schulmusik II (Master in Music
+Pedagogy, Vertiefung Schulmusik) umfasst 180 ECTS-Punkte einschliesslich der für das Lehrdiplom für Maturitätsschulen erforderlichen beruflichen Ausbildung.
+3 Das Studium ist in mindestens vier bis höchstens sechs Semestern
+zu absolvieren. Vorbehalten bleibt § 4 Abs. 2 bei der Berechnung der
+Gesamtstudienzeit.
+4 Falls der Masterstudiengang im Anschluss an einen bereits erfolgten Masterabschluss belegt wird, beträgt der Studienumfang der zu
+erbringenden Studienleistungen 90 ECTS-Punkte. Das Studium ist in
+diesem Fall in mindestens drei bis höchstens fünf Semestern zu absolvieren. Vorbehalten bleiben die Anforderungen gemäss Anerkennungsreglement der EDK hinsichtlich Schulmusik II.
 § 11. 1 Die Semesterstruktur richtet sich nach § 12 ASO.
 Semester2 Eine Ferienwoche während des Semesters kann unter Beibehal- und Wochenstrukturen
 tung der Semesterwochenzahl von der Departementsleitung festgelegt
@@ -194,18 +203,8 @@ b. können von den Studierenden anstelle von oder ergänzend zu den
 regulären Pflichtmodulen verlangt werden, wenn die Studienvoraussetzungen oder das Bildungsziel nur so erreichbar sind.
 2 Studienleistungen können in Einzel- oder in Gruppenarbeit
 erbracht werden.
-§ 13. 1 Beim Nachweis gleichwertiger Studienleistungen, die inner- Erlass
-halb vorangegangener Hochschulausbildungen erbracht wurden, kann von Studienleistungen
-ein Erlass von Teilen der Ausbildung erfolgen.
-2 Zuständig für den Entscheid ist die Studiengangsleitung auf Antrag der Vertiefungs- oder Schwerpunktsleitung.
-§ 14. 1 Die Studienleistungen der einzelnen Lehrveranstaltungen Bewertungen
-werden mit «bestanden» oder «nicht bestanden» oder mit den Noten 6 und Leistungsnachweise
-bis 1 bewertet.
-2 Als Leistungsnachweise gelten insbesondere:
-a. Vorspiel/Vorsingen,
-b. Projektarbeiten,
-c. schriftliche oder mündliche Prüfungen,
-1. 10. 12 - 78
+
+1. 10. 14 - 86
 
 5
 
@@ -213,24 +212,34 @@ c. schriftliche oder mündliche Prüfungen,
 
 Masterstudiengänge Musik – ZHdK
 
-d.
-e.
-f.
-g.
-h.
-i.
-k.
+Erlass
+von Studienleistungen
 
-schriftliche Arbeiten, Übungen und Berichte,
-Referate,
-Absolvierung von Kursen oder Modulen,
-Praktika,
-Standortgespräche,
-Kolloquien,
-Diplomarbeit.
+§ 13. 1 Beim Nachweis gleichwertiger Studienleistungen, die innerhalb vorangegangener Hochschulausbildungen erbracht wurden, kann
+ein Erlass von Teilen der Ausbildung erfolgen.
+2 Zuständig für den Entscheid ist die Studiengangsleitung auf Antrag der Vertiefungs- oder Schwerpunktsleitung.
+
+Bewertungen
+und Leistungsnachweise
+
+§ 14. 1 Die Studienleistungen der einzelnen Lehrveranstaltungen
+werden mit «bestanden» oder «nicht bestanden» oder mit den Noten 6
+bis 1 bewertet.
+2 Als Leistungsnachweise gelten insbesondere:
+a. Vorspiel/Vorsingen,
+b. Projektarbeiten,
+c. schriftliche oder mündliche Prüfungen,
+d. schriftliche Arbeiten, Übungen und Berichte,
+e. Referate,
+f. Absolvierung von Kursen oder Modulen,
+g. Praktika,
+h. Standortgespräche,
+i. Kolloquien,
+k. Diplomarbeit.
 3 Die Bedingungen der Durchführung, insbesondere Zeitpunkt,
 Form und Umfang der Leistungsnachweise, werden in den Modulausschreibungen vor Semesterbeginn veröffentlicht.
 4 Zuständig für die Durchführung und Beurteilung der Leistungsnachweise sind die Modulverantwortlichen. In Zweifelsfällen entscheidet die Studiengangsleitung.
+
 Erteilung von
 ECTS-Punkten
 
@@ -244,26 +253,24 @@ gar nicht vergeben.
 als möglich getrennt beurteilt.
 5 Wer ungenügende Leistungen erbringt, hat nicht bestanden. Dasselbe gilt bei Fernbleiben oder Abbruch, falls keine Gründe gemäss
 § 18 Abs. 1 nachgewiesen werden.
-
-Anrechnung
-von andernorts
-erworbenen
-ECTS-Punkten
-
-§ 16. 1 Module aus anderen Studiengängen und Hochschulen können als Wahlmodule angerechnet werden, sofern Umfang, Inhalt und
-Lernziel jenen der Wahlmodule des Studiengangs entsprechen.
-2 Sind die Module jenen des Studiengangs gleichwertig, erfolgt eine
-vollständige Anrechnung.
-3 Entsprechen die Module jenen des Studiengangs nur teilweise,
-erfolgt eine teilweise Anrechnung im Rahmen der Gleichwertigkeit.
-4 Über die Anrechnung entscheidet die Studiengangsleitung endgültig.
-
 6
 
 Masterstudiengänge Musik – ZHdK
 
 414.263.515
 
+§ 16. 1 Module aus anderen Studiengängen und Hochschulen kön- Anrechnung
+nen als Wahlmodule angerechnet werden, sofern Umfang, Inhalt und bereits
+erworbener
+Lernziel jenen der Wahlmodule des Studiengangs entsprechen.
+ECTS-Punkte
+2 Sind die Module jenen des Studiengangs gleichwertig, erfolgt eine
+vollständige Anrechnung.
+3 Entsprechen die Module jenen des Studiengangs nur teilweise,
+erfolgt eine teilweise Anrechnung im Rahmen der Gleichwertigkeit.
+4 Über die Anrechnung entscheidet die Studiengangsleitung endgültig.
+5 Für den Schwerpunkt Schulmusik II (Master in Music Pedagogy,
+Vertiefung Schulmusik) werden zudem vorgängig erbrachte Studienleistungen nach den Grundsätzen der Richtlinien der EDK* angerechnet.6
 § 17. 1 Ein unbegründet versäumter Leistungsnachweis gilt als Unbegründet
 versäumte
 nicht bestanden.
@@ -285,10 +292,23 @@ det über die Einzelheiten.
 Leistungs2 Werden keine Ersatzleistungsnachweise durchgeführt, sind be- nachweisen
 gründet versäumte Leistungsnachweise am nächstmöglichen regulären
 Termin nachzuholen.
-§ 20. 1 Bestandene Module und Leistungsnachweise können nicht Wiederholung,
-Ersatzleistunwiederholt werden.
-gen und Nach2 Nicht bestandene Leistungsnachweise können einmal wiederholt
-besserung
+
+* Richtlinien für die Anrechnung bereits erbrachter Studienleistungen im Rahmen
+der Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschul- und
+Primarstufe, der Sekundarstufe I, für Maturitätsschulen und für Sonderpädagogik vom 28. Januar 2008.
+1. 10. 14 - 86
+
+7
+
+414.263.515
+Wiederholung,
+Ersatzleistungen und Nachbesserung
+
+Masterstudiengänge Musik – ZHdK
+
+§ 20. 1 Bestandene Module und Leistungsnachweise können nicht
+wiederholt werden.
+2 Nicht bestandene Leistungsnachweise können einmal wiederholt
 werden.
 3 Nicht bestandene Leistungsnachweise sind in der Regel am nächstmöglichen regulären Termin zu wiederholen.
 4 Nicht bestandene Leistungsnachweise, für die keine Prüfungen
@@ -298,14 +318,6 @@ gleichwertige Leistungsnachweise ersetzt werden. Über die Gleichwertigkeit ents
 Bedingungen nicht bestandene Leistungsnachweise innerhalb einer
 festgelegten Frist nachgebessert werden können.
 6 Die Termine und Fristen für Wiederholungs- oder Ersatzprüfungen sowie Ersatzleistungsnachweise werden von der Studiengangsleitung festgelegt.
-
-1. 10. 12 - 78
-
-7
-
-414.263.515
-
-Masterstudiengänge Musik – ZHdK
 
 F. Organisation des Studiums
 Praktikum
@@ -332,45 +344,73 @@ c. Motivationsschreiben für den Wechsel,
 d. bisherige Studienleistungen in ECTS-Punkten.
 3 Die positive Beurteilung der Unterlagen ist Voraussetzung für die
 Zulassung zur Eignungsabklärung. Die Studiengangsleitung kann aufgrund eines Aufnahmegespräches einzelne Prüfungsteile erlassen.
-4 Allfällige Wechsel erfolgen auf Semesterbeginn. Die Studiengangsleitung bestimmt den Termin zur Eignungsabklärung. In der Regel wird
-dieser auf das Ende des vorangehenden Semesters angesetzt.
 
-Studienberatung
-
-§ 23. 1 Die Studierenden haben neben der allgemeinen Studienberatung der ZHdK Anspruch auf eine Studienberatung im Departement Musik.
-2 Für die Studienberatung sind die Vertiefungsleitungen verantwortlich.
-
-Kommunikation und
-Information
-
-§ 24. 1 Die ZHdK und das Departement liefern die für den Studienbetrieb notwendigen Informationen und stellen die für die Kommunikation geeigneten Mittel bereit.
-2 Die Studierenden bemühen sich aktiv um interne Informationen.
-
-Infrastruktur
-
-§ 25. 1 Die Studierenden kommen für ihre persönlichen Arbeitsinstrumente wie Instrumente, Partituren und Computer selber auf.
-2 Die Studierenden haben Anspruch auf Benutzung der Infrastruktur der ZHdK wie Medien- und Informationszentrum, Präsentationsund Mehrzweckräume, Netzwerkintegration und Peripherie, soweit sie
-mit dem Studium in Zusammenhang steht.
 8
 
 Masterstudiengänge Musik – ZHdK
 
 414.263.515
 
+4 Allfällige Wechsel erfolgen auf Semesterbeginn. Die Studiengangsleitung bestimmt den Termin zur Eignungsabklärung. In der Regel wird
+dieser auf das Ende des vorangehenden Semesters angesetzt.
+
+§ 23. 1 Die Studierenden haben neben der allgemeinen Studien- Studienberatung der ZHdK Anspruch auf eine Studienberatung im Departe- beratung
+ment Musik.
+2 Für die Studienberatung sind die Vertiefungsleitungen verantwortlich.
+§ 24. 1 Die ZHdK und das Departement liefern die für den Stu- Kommunidienbetrieb notwendigen Informationen und stellen die für die Kom- kation und
+Information
+munikation geeigneten Mittel bereit.
+2 Die Studierenden bemühen sich aktiv um interne Informationen.
+§ 25. 1 Die Studierenden kommen für ihre persönlichen Arbeits- Infrastruktur
+instrumente wie Instrumente, Partituren und Computer selber auf.
+2 Die Studierenden haben Anspruch auf Benutzung der Infrastruktur der ZHdK wie Medien- und Informationszentrum, Präsentationsund Mehrzweckräume, Netzwerkintegration und Peripherie, soweit sie
+mit dem Studium in Zusammenhang steht.
+
 G. Diplom
-§ 26. Das Diplom wird erteilt, wenn 120 ECTS-Punkte oder 90 Diplom
-ECTS-Punkte gemäss § 10 erreicht wurden.
+§ 26.7 1 Das Masterdiplom wird erteilt, wenn 120 ECTS-Punkte Diplom
+oder 90 ECTS-Punkte gemäss § 10 erreicht wurden.
+2 Das Lehrdiplom für Maturitätsschulen sowie das Masterdiplom
+im Schwerpunkt Schulmusik II der Vertiefung Schulmusik des Masters
+in Music Pedagogy werden erteilt, wenn die Diplomarbeit und die Diplomprüfungen bestanden sowie 180 bzw. 150 ECTS-Punkte gemäss
+§ 10 erreicht wurden.
+3 Die Lehrdiplomurkunde richtet sich nach dem Anerkennungsreglement der EDK. Die Diplomurkunde enthält den Vermerk «Lehrdiplom für Maturitätsschulen, Fachrichtung Musik».
 
 H. Schlussbestimmungen
 § 27.5
 § 28. Diese BSO tritt nach der Genehmigung durch den Fach- Inkrafttreten
 hochschulrat am 1. August 2009 in Kraft.
+1. 10. 14 - 86
+
+9
+
+414.263.515
+
+Masterstudiengänge Musik – ZHdK
 
 I. Übergangsbestimmung zur Änderung vom 6. Juni 20123
-§ 29.3 Studierende, die ihr Studium mit dem Schwerpunkt Theorie Lehrbefähigung
-(Master in Composition and Theory [vormals Komposition/Theorie], für SchwerVertiefung Komposition und Theorie) vor dem Herbstsemester 2011/12 punkt Theorie
+Lehrbefähigung
+für Schwerpunkt Theorie
+
+§ 29.3 Studierende, die ihr Studium mit dem Schwerpunkt Theorie
+(Master in Composition and Theory [vormals Komposition/Theorie],
+Vertiefung Komposition und Theorie) vor dem Herbstsemester 2011/12
 begonnen haben, schliessen ihre pädagogische Lehrbefähigung bis spätestens Ende Frühlingssemester 2013 nach § 10 Abs. 2 in der Fassung
 vom 1. April 2009 ab.
+
+J. Übergangsbestimmung zur Änderung vom 7. Mai 20146
+Lehrdiplom für
+Schwerpunkt
+Schulmusik II
+
+§ 30.6 1 Studierende, die ihr Studium im Schwerpunkt Schulmusik II (Master in Music Pedagogy, Vertiefung Schulmusik) vor dem
+Herbstsemester 2014/15 aufgenommen haben, schliessen dieses nach
+§ 10 Abs. 2 in der Fassung vom 6. Juni 2012 und dem entsprechenden
+Ausbildungskonzept ab.
+2 Bisherige Studienleistungen werden angerechnet.
+3 Studierende, die ihren Masterstudiengang zwischen Frühlingssemester 2011 und Herbstsemester 2012 abgeschlossen haben, erhalten auf Verlangen eine Bescheinigung der nachträglichen Anerkennung des Lehrdiploms durch die EDK, sofern die Voraussetzungen
+erfüllt sind.
+4 Studierende, die ihren Masterstudiengang im Frühlingssemester
+2013 abgeschlossen haben, erhalten das Lehrdiplom rückwirkend.
 
 1
 
@@ -382,8 +422,10 @@ LS 414.262.
 1. September 2012.
 5 Aufgehoben durch B vom 6. Juni 2012 (OS 67, 305; ABl 2012-07-13). In Kraft
 seit 1. September 2012.
+6 Eingefügt durch B vom 7. Mai 2014 (OS 69, 344; ABl 2014-06-13). In Kraft seit
+15. September 2014.
+7 Fassung gemäss B vom 7. Mai 2014 (OS 69, 344; ABl 2014-06-13). In Kraft seit
+15. September 2014.
 2
 
-1. 10. 12 - 78
-
-9
+10
