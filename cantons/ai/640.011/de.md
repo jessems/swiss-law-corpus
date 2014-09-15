@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "640.011"
 title: "Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/2042/de"
+version: "2014-09-16"
+source: "https://www.lexfind.ch/tolv/2044/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/741"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 1
 
 640.011
@@ -55,8 +55,8 @@ usw. beträgt 6,0 % des Steuerwertes. In der Grundstückschatzung noch nicht ber
 
 Der Mietwert für das Eigenheim, das der Steuerpflichtige an seinem Wohnsitz
 dauernd selbst bewohnt, beträgt 70 % des Mietwertes gemäss Abs. 1. Ein Unternutzungsabzug wird nicht gewährt.
-1 Mit Revisionen vom 12. September 2006, 7. November 2006, 22. Juni 2010, 5. Februar 2013 und
-12. November 2013.
+1 Mit Revisionen vom 12. September 2006, 7. November 2006, 22. Juni 2010, 5. Februar 2013,
+12. November 2013 und 16. September 2014.
 2 Eingefügt durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007).
 3 Neue Artikelnummerierung durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007).
 4 Abgeändert (Abs. 2) durch StKB vom 7. November 2006 (Inkrafttreten: 1. Januar 2007).
@@ -66,7 +66,7 @@ Mietwert
 (Art. 24 Abs. 2
 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 640.011
 
@@ -142,7 +142,7 @@ den für die direkte Bundessteuer massgebenden Pauschalansätzen bestimmt.
 Als notwendige Mehrkosten der Unterkunft gelten die ortsüblichen Mietkosten für
 ein Zimmer.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 3
 
 640.011
@@ -216,7 +216,7 @@ Abschreibungen
 lit. a und Abs. 3
 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 640.011
 
@@ -262,7 +262,7 @@ des letzten Geschäftsjahres anerkannt.
 4. Für nicht realisierte Kursverluste auf Wertschriften und Fremdwährungen ist
 eine Wertberichtigung auf den Kurs per Bilanzstichtag zulässig.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 5
 
 5.
@@ -323,7 +323,7 @@ ohne Kurswert
 (Art. 42 Abs. 3
 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 640.011
 
@@ -377,7 +377,7 @@ StG gilt sinngemäss.
 1 Abgeändert durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007).
 2 Abgeändert durch StKB vom 12. November 2013 (Abs. 1; Inkrafttreten: 1. Januar 2014).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 7
 
 640.011
@@ -458,7 +458,7 @@ durch StKB vom 5. Februar 2013 (Inkrafttreten: 1. Januar 2013).
 Steuerbehörde
 (Art. 120 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 640.011
 
@@ -513,7 +513,7 @@ Auf der Nachsteuer werden ab Fälligkeitstermin der nicht erhobenen Steuern Ausg
 
 Art. 23
 
-Art. 24
+Art. 241
 Inventarpflicht
 (Art. 156 StG)
 
@@ -526,18 +526,22 @@ c) den Verzicht auf Inventaraufnahme.
 2
 
 Für steuerliche Zwecke können dem Inventar gleichgestellt werden:
-a) die Schlussrechnung, die der Vormund nach dem Tod einer bevormundeten
-Person erstellt;
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+1 Abgeändert (Abs. 2 lit. a) durch StKB vom 16. September 2014.
+
+Gesetzessammlung Appenzell I. Rh. – September 2014
 9
+
+a)
+b)
 
 640.011
 
-b)
-
+die Schlussrechnung, die der Beistand nach dem Tod einer unter umfassender
+Beistandschaft stehenden Person erstellt;
 das Sicherungsinventar oder das öffentliche Inventar, das nach dem Tod eines
 Steuerpflichtigen aufgenommen wurde.
+
 Die Inventarbehörde ergänzt im Bedarfsfall diese Zusammenstellungen.
 Art. 25
 1
@@ -563,7 +567,7 @@ Inventaraufnahme
 2
 
 Zur Sicherung des Inventars kann die Inventarbehörde die sofortige Siegelung vornehmen.
-Art. 27
+Art. 271
 1
 
 Die Erben, die gesetzlichen Vertreter von Erben, die Erbschaftsverwalter und die
@@ -572,9 +576,6 @@ a) über alle Verhältnisse, die für die Feststellung der Steuerfaktoren des Er
 b) alle Bücher, Urkunden, Ausweise und Aufzeichnungen, die über den Nachlass
 Aufschluss verschaffen können, vorzuweisen;
 c) alle Räumlichkeiten und Behältnisse zu öffnen, die dem Erblasser zur Verfügung gestanden haben.
-
-b) Mitwirkungspflichten
-
 2
 
 Erben und gesetzliche Vertreter von Erben, die mit dem Erblasser in häuslicher
@@ -589,21 +590,26 @@ zehn Tagen der Inventarbehörde bekanntgeben.
 4
 
 Der Inventaraufnahme müssen mindestens ein handlungsfähiger Erbe und der
-gesetzliche Vertreter unmündiger oder entmündigter Erben beiwohnen.
-Art. 28
-1
+Beistand eines unmündigen oder unter umfassender Beistandschaft stehenden
+Erben beiwohnen.
 
-Dritte, die Vermögenswerte des Erblassers verwahrten oder verwalteten oder denen gegenüber der Erblasser geldwerte Rechte oder Ansprüche hatte, sind verpflichtet, den Erben zuhanden der Inventarbehörde auf Verlangen schriftlich alle
-damit zusammenhängenden Auskünfte zu erteilen.
+1 Abgeändert (Abs. 4) durch StKB vom 16. September 2014.
 
-c) Auskunftsund Bescheinigungspflicht
+b) Mitwirkungspflichten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 640.011
 
 10
 
+Art. 28
+c) Auskunftsund Bescheinigungspflicht
+
+1
+
+Dritte, die Vermögenswerte des Erblassers verwahrten oder verwalteten oder denen gegenüber der Erblasser geldwerte Rechte oder Ansprüche hatte, sind verpflichtet, den Erben zuhanden der Inventarbehörde auf Verlangen schriftlich alle
+damit zusammenhängenden Auskünfte zu erteilen.
 2
 
 Stehen der Erfüllung dieser Auskunftspflicht wichtige Gründe entgegen, kann der
@@ -611,7 +617,7 @@ Dritte die verlangten Angaben direkt der Inventarbehörde machen.
 3
 
 Im Übrigen gelten Art. 136, 137 und 141 StG sinngemäss.
-Art. 29
+Art. 291
 
 Inventarbehörde
 
@@ -621,8 +627,8 @@ Inventarbehörde ist die kantonale Steuerverwaltung. Die Standeskommission besti
 Inventaraufnahme und bei jeder Siegelung mitwirkt.
 2
 
-Wird ein zivilrechtliches Inventar aufgenommen, ist die Erbschaftsbehörde (Art. 78
-ff. EG zum ZGB) Inventarbehörde im Sinne des Steuergesetzes. Die von dieser
+Wird ein zivilrechtliches Inventar aufgenommen, ist die Erbschaftsbehörde (Art. 3
+und 29 ff. EG ZGB) Inventarbehörde im Sinne des Steuergesetzes. Die von dieser
 erstellten Inventare sind der Steuerverwaltung umgehend zur Kontrolle zuzustellen.
 Art. 30
 Zinsen und Bezugsuntergrenze
@@ -643,7 +649,9 @@ Inkrafttreten
 Dieser Beschluss tritt nach Annahme durch die Standeskommission am 1. Januar
 2001 in Kraft. Gleichzeitig wird der Standeskommissionsbeschluss vom 23. Dezember 1968 aufgehoben.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+1 Abgeändert (Abs. 2) durch StKB vom 16. September 2014.
+
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 640.011
 
@@ -733,7 +741,7 @@ Der höhere Abschreibungssatz für Gebäude allein setzt voraus, dass Gebäude u
 Land von Beginn an separat bilanziert werden. Auf dem Land können in diesem Fall
 steuerlich keine Abschreibungen vorgenommen werden.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 640.011
 
