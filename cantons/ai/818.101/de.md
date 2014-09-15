@@ -3,27 +3,26 @@ jurisdiction: "AI"
 number: "818.101"
 title: "Standeskommissionsbeschluss über die Bekämpfung übertragbarer Krankheiten und Massnahmen gegen die Tuberkulose"
 lang: "de"
-version: "2003-04-01"
-source: "https://www.lexfind.ch/tolv/187798/de"
+version: "2014-09-16"
+source: "https://www.lexfind.ch/tolv/3956/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1153"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – September 2014
 1
 
-832
+818.101
 
 Standeskommissionsbeschluss
 über
 die Bekämpfung übertragbarer Krankheiten
 und Massnahmen gegen die Tuberkulose
-vom 1. April 2003
+vom 1. April 20031
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
-in Ausführung des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 18. Dezember 1970 (Epidemiengesetz) und des Bundesgesetzes betreffend Massnahmen gegen die Tuberkulose vom 13. Juni 1928 sowie
-gestützt auf Art. 32 bis Art. 34 des Gesundheitsgesetzes vom 26. April 1998, Art. 7
-der Verordnung zum Gesundheitsgesetz vom 27. März 2000
+gestützt auf Art. 34 des Gesundheitsgesetzes vom 26. April 1998 und Art. 7 der
+Verordnung zum Gesundheitsgesetz vom 27. März 2000,2
 beschliesst:
 Art. 1
 Der Vollzug des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten
@@ -45,26 +44,26 @@ e) den Antrag für Massnahmen zum Schutz der Allgemeinheit zur Verhütung der
 Weiterverbreitung übertragbarer Krankheiten;
 f) den Antrag für notwendige epidemiologischen Abklärungen.
 
-* Die Verwendung männlicher Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
 Aufgaben des
 Kantonsarztes
-
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-
-E832
-
-2
 
 Art. 3
 Desinfektion und
 Entwesung
+1 Mit Revision vom 16. September 2014.
+2 Ingress abgeändert durch StKB vom 16. September 2014.
+* Die Verwendung männlicher Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Gesetzessammlung Appenzell I. Rh. – September 2014
+
+818.101
+
+2
 
 Das Gesundheits- und Sozialdepartement ist, allenfalls in Zusammenarbeit mit dem
 Kantonsarzt, dem Kantonstierarzt und dem Kantonschemiker, für die Desinfektion
 und die Entwesung zuständig.
 Art. 4
-
 Inkrafttreten
 
 1
