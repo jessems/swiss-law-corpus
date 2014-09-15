@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "831.211"
 title: "Standeskommissionsbeschluss zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/5606/de"
+version: "2014-09-16"
+source: "https://www.lexfind.ch/tolv/5608/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1484"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – September 2014
 1
 
 831.211
@@ -19,11 +19,12 @@ zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalide
 vom 13. Mai 20081
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 5 Abs. 3 und Art. 7 Abs. 1 des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (GEL),
+gestützt auf Art. 2 und Art. 5 des Gesetzes über Ergänzungsleistungen zur Alters-,
+Hinterlassenen- und Invalidenversicherung (GEL),2
 beschliesst:
 
 l. Leistungen
-Art. 12
+Art. 13
 1Bei Aufenthalt in Institutionen der Gesundheitsversorgung werden an die nach Ab-
 
 zug der Leistungen der Krankenversicherer verbleibenden Heimtaxen höchstens
@@ -50,15 +51,15 @@ Aufenthalt in einem Altersheim, ab BESA-Stufe 7 von einem Aufenthalt in einem
 Pflegeheim ausgegangen. Bei Institutionen, die das BESA-System nicht anwenden,
 bestimmt die AHV-Ausgleichskasse die Einstufung in sinngemässer Anwendung
 der BESA-Richtlinien.
-
-1 Mit Revision vom 15. November 2011.
-2 Abgeändert durch StKB vom 15. November 2011 (Inkrafttreten: 1. Januar 2012).
+1 Mit Revisionen vom 15. November 2011 und 16. September 2014.
+2 Ingress abgeändert durch StKB vom 16. September 2014.
+3 Abgeändert durch StKB vom 15. November 2011 (Inkrafttreten: 1. Januar 2012).
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Begrenzung der
 Heim- und Spitaltaxen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 831.211
 
@@ -72,6 +73,7 @@ b) bei leichter Hilflosigkeit bis zu 300 Prozent;
 c) bei mittlerer Hilflosigkeit bis zu 380 Prozent;
 d) bei schwerer Hilflosigkeit bis zu 480 Prozent.
 4An Personen, die sich in einem Invalidenwohnheim aufhalten und die wegen der
+
 Begrenzung der Heimtaxen Leistungen der Sozialhilfe beanspruchen müssten,
 können im Einzelfall und auf begründetes Gesuch hin zusätzliche Ergänzungsleistungen vergütet werden.
 
@@ -114,7 +116,7 @@ unterschritten werden.
 ten zu Hause die Hilflosenentschädigung der IV oder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von
 den ausgewiesenen Kosten abgezogen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – September 2014
 3
 
 831.211
@@ -177,7 +179,7 @@ Fr. 3'000.—, so ist der AHV-Ausgleichskasse vor der Behandlung ein Kostenvoran
 
 Zahnbehandlungskosten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 831.211
 
@@ -235,7 +237,7 @@ fentlicher oder gemeinnütziger Träger entsprechen.
 bis höchstens Fr. 4'800.— pro Kalenderjahr vergütet, wenn die Hilfe von einer Person erbracht wird, welche:
 a) nicht im gleichen Haushalt lebt oder
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – September 2014
 5
 
 b)
@@ -305,7 +307,7 @@ medizinischen Behandlungsort. Vergütet werden die Kosten, die den Preisen der
 
 Transportkosten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 831.211
 
@@ -353,15 +355,16 @@ Hilfsmittels einfach und zweckmässig ist.
 6Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstra-
 
 iningskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
-Art. 18
-Abklärung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – September 2014
 7
 
 831.211
 
+Art. 18
 1Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig oder des-
+
+Abklärung
 
 sen Ausführung einfach und zweckmässig ist, hat der Versicherte die Bescheinigung eines Arztes, einer Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
 2Die Kosten für die Abklärungen gelten als Kosten im Sinne von Art. 14 Abs. 1 lit. f
