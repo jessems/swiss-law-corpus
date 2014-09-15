@@ -3,16 +3,16 @@ jurisdiction: "AI"
 number: "454.001"
 title: "Standeskommissionsbeschluss über die Moorlandschaften Schwägalp und Fähnerenspitz"
 lang: "de"
-version: "2006-08-14"
-source: "https://www.lexfind.ch/tolv/187628/de"
+version: "2014-09-16"
+source: "https://www.lexfind.ch/tolv/5379/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1439"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – September 2014
 1
 
-485
+454.001
 
 Standeskommissionsbeschluss
 über die Moorlandschaften Schwägalp
@@ -40,8 +40,7 @@ Er gilt für die in den zugehörigen Plänen "Moorlandschaft Schwägalp" (Planda
 Art. 2
 1
 
-Der Landschaftscharakter und der Naturwert der Moorlandschaften sind zu erhalten
-und dürfen weder durch dauerhafte noch vorübergehende Eingriffe geschmälert
+Der Landschaftscharakter und der Naturwert der Moorlandschaften sind zu erhalten und dürfen weder durch dauerhafte noch vorübergehende Eingriffe geschmälert
 werden.
 
 Schutzziele
@@ -59,18 +58,16 @@ Art. 33
 Die Aufsicht wird durch das Land- und Forstwirtschaftsdepartement (nachfolgend
 Departement genannt) wahrgenommen.
 
-1 Mit Revision vom 14. August 2006.
+1 Mit Revisionen vom 14. August 2006 und 16. September 2014.
 2 Titel und Ingress abgeändert durch StKB vom 14. August 2006.
-3 Abs. 1 abgeändert durch StKB vom 14. August 2006.
+3 Abgeändert (Abs. 1) durch StKB vom 14. August 2006.
 
-Aufsicht
+Aufsicht und
 Vollzug
 
-und
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-
-485
+454.001
 
 2
 
@@ -118,7 +115,8 @@ Neue, organisierte und regelmässig stattfindende Freizeitaktivitäten und deren
 des Departementes.
 3
 
-Traditionell stattfindende Sportanlässe oder schon eingerichtete Routen und festgelegte Plätze, wie sie für Mountainbikes, Hängegleiter, Wintersportarten und dergleichen, bestehen, dürfen im bisherigen Rahmen weiterbetrieben und unterhalten werden.
+Traditionell stattfindende Sportanlässe oder schon eingerichtete Routen und festgelegte Plätze, wie sie für Mountainbikes, Hängegleiter, Wintersportarten und dergleichen, bestehen, dürfen im bisherigen Rahmen weiterbetrieben und unterhalten
+werden.
 4
 
 Das Campieren ist verboten.
@@ -135,13 +133,13 @@ Wasserhaushalt
 Quell- und Fliessgewässer, stehende Gewässer sowie Grundwasservorkommen
 dürfen weder verändert, noch darf ihre Qualität beeinträchtigt werden.
 
-1 Abs. 2 abgeändert durch StKB vom 14. August 2006.
-2 Abs. 1 und 2 abgeändert durch StKB vom 14. August 2006.
+1 Abgeändert (Abs. 2) durch StKB vom 14. August 2006.
+2 Abgeändert (Abs. 1 und 2) durch StKB vom 14. August 2006.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – September 2014
 3
 
-485
+454.001
 
 2
 
@@ -166,7 +164,6 @@ und zu fördern. Die Waldrandlänge darf nicht verkürzt werden.
 3
 
 Die Jagd bleibt im bisherigen Rahmen gewährleistet.
-
 III. Schutzbestimmungen im Einzelnen
 
 A. Landschaftselemente
@@ -196,13 +193,13 @@ auszuscheiden.
 
 Sie sind in ihrer typischen Struktur als Lebensraum störungsempfindlicher Wildarten zu erhalten.
 1 Abgeändert durch StKB vom 14. August 2006.
-2 Abs. 5 abgeändert durch StKB vom 14. August 2006.
+2 Abgeändert (Abs. 5) durch StKB vom 14. August 2006.
 
 Lebensraumkerngebiet
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
-485
+454.001
 
 4
 
@@ -281,20 +278,19 @@ und -weiden
 1
 
 Magerstandorte und -weiden sind Naturschutzzonen nach Art. 9 ff. VNH und entsprechend geschützt.
-
-1 Abs. 1 abgeändert durch StKB vom 14. August 2006.
-2 Abs. 1 abgeändert durch StKB vom 14. August 2006.
-3 Abs. 1 abgeändert durch StKB vom 14. August 2006.
-
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-5
-
-485
-
 2
 
 Magerweiden dürfen nur bei geeigneten Witterungsverhältnissen beweidet werden;
 Trittschäden sind zu vermeiden. Die Beweidung mit Schafen ist untersagt.
+1 Abgeändert (Abs. 1) durch StKB vom 14. August 2006.
+2 Abgeändert (Abs. 1) durch StKB vom 14. August 2006.
+3 Abgeändert (Abs. 1) durch StKB vom 14. August 2006.
+
+Gesetzessammlung Appenzell I. Rh. – September 2014
+5
+
+454.001
+
 3
 
 Das Zuführen und Ausbringen von Düngern und dergleichen ist untersagt.
@@ -311,7 +307,8 @@ Die bezeichneten Hecken, Einzelbäume sowie Feld- und Ufergehölze sind als Obje
 
 Die übrige Ufervegetation ist nach Art. 15 ff. VNH geschützt.
 
-Hecken, Feldgehölze, Einzelbäume und Ufervegetation
+Hecken, Feldgehölze, Einzelbäume und
+Ufervegetation
 
 Art. 162
 1
@@ -344,23 +341,23 @@ der Moorlandschaft Fähnerenspitz
 
 Art. 19
 Zum Schutze wertvoller Biotope vor Nährstoffeintrag oder anderen Beeinträchtigungen, welche den ökologischen oder landschaftlichen Wert dieser Gebiete mindern,
-darf im Sinne einer Richtgrösse im Abstand von 20 m oberhalb und neben den geschützten Flächen (Hoch- und Flachmoore, Magerstandorte und -weiden) sowie 5 m
+darf im Sinne einer Richtgrösse im Abstand von 20 m oberhalb und neben den geschützten Flächen (Hoch- und Flachmoore, Magerstandorte und -weiden) sowie
+5 m unterhalb derjenigen nicht aktiv gedüngt werden. Eine extensive Nutzung dieser Pufferstreifen, wie die Beweidung durch Rindvieh, bleibt aber gewährleistet.
 
 1 Abgeändert durch StKB vom 14. August 2006.
 2 Abgeändert durch StKB vom 14. August 2006.
 3 Abgeändert durch StKB vom 14. August 2006.
 
 Pufferzonen in
-der Moorlandschaft Schwägalp
+der Moorlandschaft
+Schwägalp
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
-485
+454.001
 
 6
 
-unterhalb derjenigen nicht aktiv gedüngt werden. Eine extensive Nutzung dieser
-Pufferstreifen, wie die Beweidung durch Rindvieh, bleibt aber gewährleistet.
 Art. 20
 Rückführungsfläche
 
@@ -383,8 +380,8 @@ Art. 242
 
 Strafbestimmungen
 
-Widerhandlungen gegen diesen Standeskommissionsbeschluss sowie gestützt darauf erlassene Verfügungen werden gestützt auf die Strafprozessordnung mit Busse
-bestraft.
+Widerhandlungen gegen diesen Standeskommissionsbeschluss sowie gestützt darauf erlassene Verfügungen werden in Anwendung der Strafprozessgesetzgebung
+mit Busse bestraft.
 Art. 25
 
 Inkrafttreten
@@ -392,4 +389,4 @@ Inkrafttreten
 Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
 1 Aufgehoben durch StKB vom 14. August 2006.
-2 Abgeändert durch StKB vom 14. August 2006.
+2 Abgeändert durch StKB vom 14. August 2006 und 16. September 2014.
