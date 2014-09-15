@@ -3,97 +3,88 @@ jurisdiction: "AI"
 number: "450.011"
 title: "Standeskommissionsbeschluss über die Denkmalpflegekommission"
 lang: "de"
-version: "2006-08-14"
-source: "https://www.lexfind.ch/tolv/187624/de"
+version: "2014-09-16"
+source: "https://ai.clex.ch/api/de/texts_of_law/450.011/versions/1250/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/995"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-1
+450.011
 
-482.1
+Standeskommissionsbeschluss über die Denkmalpflegekommission
 
-Standeskommissionsbeschluss
-über die Denkmalpflegekommission
-vom 10. Oktober 20001
+vom 10.10.2000 (Stand 16.09.2014)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 38 der Verordnung über den Natur- und Heimatschutz (VNH) vom
-13. März 1989,2
+
+gestützt auf Art. 38 der Verordnung über den Natur- und Heimatschutz (VNH) vom 13. März 1989, \*
+
 beschliesst:
 
-I. Stellung der Denkmalpflegekommission
-Art. 13
-Die Denkmalpflegekommission untersteht dem Erziehungsdepartement (nachfolgend Departement genannt) .
+# I. Stellung der Denkmalpflegekommission
 
-Unterstellung
+###### Art. 1 \* Unterstellung
 
-Art. 2
-1
+<sup>1</sup> Die Denkmalpflegekommission untersteht dem Erziehungsdepartement (nachfolgend Departement genannt) .
 
-Mit den Aufgaben einer Fachstelle für Denkmalpflege wird das Kulturamt bezeichnet.
+###### Art. 2 Fachstelle
 
-Fachstelle
+<sup>1</sup> Mit den Aufgaben einer Fachstelle für Denkmalpflege wird das Kulturamt bezeichnet.
 
-2
+<sup>2</sup> Die Fachstelle unterstützt die Denkmalpflegekommission im administrativen Bereich.
 
-Die Fachstelle unterstützt die Denkmalpflegekommission im administrativen Bereich.
-Art. 3
-Zur Erledigung ihrer Aufgaben ist die Denkmalpflegekommission berechtigt, mit Zustimmung des Departementes Fachpersonen beizuziehen.
+###### Art. 3 Fachberatung
 
-Fachberatung
+<sup>1</sup> Zur Erledigung ihrer Aufgaben ist die Denkmalpflegekommission berechtigt, mit Zustimmung des Departementes Fachpersonen beizuziehen.
 
-II. Aufgaben der Denkmalpflegekommission
-Art. 44
-1
+# II. Aufgaben der Denkmalpflegekommission
 
-Mit Genehmigung des Departements können die Bezirke die Denkmalpflegekommission beim Erlass und bei der Revision der Kulturobjekt-Schutzregister zur fachlichen Beratung herbeiziehen.
-2
+###### Art. 4 Schutzregister
 
-Im Vorprüfungsverfahren nach Art. 30 Abs. 1 des Baugesetzes vom 28. April 1985
-(BauG) hat die Denkmalpflegekommission die Schutzregister auf die Vollständigkeit
+<sup>1</sup> Mit Genehmigung des Departements können die Bezirke die Denkmalpflegekommission beim Erlass und bei der Revision der Kulturobjekt-Schutzregister zur fachlichen Beratung herbeiziehen.
 
-1 Mit Revision vom 14. August 2006.
-2 Ingress abgeändert durch StKB vom 14. August 2006.
-3 Abgeändert durch StKB vom 14. August 2006.
-4 Abs. 2 abgeändert durch StKB vom 14. August 2006.
+<sup>2</sup> Im Vorprüfungsverfahren nach Art. 46 Abs. 1 des Baugesetzes vom 29. April 2012 (BauG) hat die Denkmalpflegekommission die Schutzregister auf die Vollständigkeit der Registrierung und auf die sachliche Richtigkeit der vorgesehenen Schutzmassnahmen zu begutachten und der Standeskommission Bericht und Antrag zu stellen. \*
 
-Schutzregister
+###### Art. 5 Arbeiten an Kulturobjekten
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+<sup>1</sup> Die den Bezirken zur Bewilligung eingereichten Bauprojekte sind, wenn sie Arbeiten an oder in der Nähe von Kulturobjekten betreffen, die im Schutzregister enthalten sind, der Denkmalpflegekommission zur Stellungnahme zu unterbreiten.
 
-482.1
+<sup>2</sup> In allen übrigen Fällen ist eine Auftragserteilung durch das Departement erforderlich.
 
-2
+###### Art. 6 \* Gewährung von Beiträgen
 
-der Registrierung und auf die sachliche Richtigkeit der vorgesehenen Schutzmassnahmen zu begutachten und der Standeskommission Bericht und Antrag zu stellen.
-Art. 5
-Arbeiten an Kulturobjekten
+<sup>1</sup> Bei der Gewährung von Beiträgen gemäss Art. 40, 42 und 43 VNH berechnet die Denkmalpflegekommission die Beitragsleistungen und stellt das Departement Antrag zuhanden der Standeskommission.
 
-1
+###### Art. 7 Verkehr mit dem Bund
 
-Die den Bezirken zur Bewilligung eingereichten Bauprojekte sind, wenn sie Arbeiten an oder in der Nähe von Kulturobjekten betreffen, die im Schutzregister enthalten sind, der Denkmalpflegekommission zur Stellungnahme zu unterbreiten.
-2
+<sup>1</sup> Die Denkmalpflegekommission berät das Departement im Verkehr mit dem Bund.
 
-In allen übrigen Fällen ist eine Auftragserteilung durch das Departement erforderlich.
-Art. 61
-Gewährung von
-Beiträgen
+###### Art. 8 \* Inkrafttreten
 
-Bei der Gewährung von Beiträgen gemäss Art. 40, 42 und 43 VNH berechnet die
-Denkmalpflegekommission die Beitragsleistungen und stellt das Departement Antrag zuhanden der Standeskommission.
-Art. 7
+<sup>1</sup> Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
-Verkehr mit dem
-Bund
+cGS -
 
-Die Denkmalpflegekommission berät das Departement im Verkehr mit dem Bund.
-Art. 82
+# Änderungstabelle – Nach Beschluss
 
-Inkrafttreten
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 10.10.2000 | 10.10.2000 | Erlass | Erstfassung | - |
+| 14.08.2006 | 14.08.2006 | Ingress | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 1 | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 4 Abs. 2 | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 6 | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 8 | geändert | - |
+| 16.09.2014 | 16.09.2014 | Art. 4 Abs. 2 | geändert | - |
 
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
+# Änderungstabelle – Nach Artikel
 
-1 Abgeändert durch StKB vom 14. August 2006.
-2 Zweiter Teilsatz aufgehoben durch StKB vom 14. August 2006.
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 10.10.2000 | 10.10.2000 | Erstfassung | - |
+| Ingress | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 1 | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 4 Abs. 2 | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 4 Abs. 2 | 16.09.2014 | 16.09.2014 | geändert | - |
+| Art. 6 | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 8 | 14.08.2006 | 14.08.2006 | geändert | - |
