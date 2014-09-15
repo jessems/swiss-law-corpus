@@ -3,231 +3,378 @@ jurisdiction: "AI"
 number: "413.011"
 title: "Standeskommissionsbeschluss betreffend Brückenangebote"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/2996/de"
+version: "2014-09-16"
+source: "https://www.lexfind.ch/tolv/3003/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/949"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – August 2014
-1
+Kanton Appenzell Innerrhoden
 
 413.011
 
-Standeskommissionsbeschluss
-betreffend
+Standeskommissionsbeschluss betreffend
 Brückenangebote
-vom 26. Mai 20081
-
+vom 26. Mai 2008 (Stand 16. September 2014)
 Die Standeskommission des Kantons Appenzell I.Rh.,
-gestützt auf das Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom
-25. April 2004 (EG BBG) sowie die dazugehörende Verordnung vom 21. Juni 2004
-(VEG BBG) und Art. 11 des Schulgesetzes vom 25. April 2004 (SchG) sowie Art. 3
-der Schulverordnung vom 21. Juni 2004 (SchV)
+gestützt auf Art. 3 der Schulverordnung vom 21. Juni 2004 (SchV), *
 beschliesst:
-Art. 12
-1
-
-Brückenangebote bereiten Jugendliche mit individuellen Bildungsdefiziten und Bildungsbedürfnissen, die am Ende der Sekundarstufe I keinen Ausbildungsplatz gefunden haben, oder in begründeten Fällen Jugendliche, die vom Abbruch eines
-Lehrverhältnisses betroffen sind, auf den Einstieg oder Wiedereinstieg in eine Ausbildung vor.
+Art. 1
 
 Zweck
 
+Brückenangebote bereiten Jugendliche mit individuellen Bildungsdefiziten
+und Bildungsbedürfnissen, die am Ende der Sekundarstufe I keinen Ausbildungsplatz gefunden haben, oder in begründeten Fällen Jugendliche, die
+vom Abbruch eines Lehrverhältnisses betroffen sind, auf den Einstieg oder
+Wiedereinstieg in eine Ausbildung vor. *
+1
+
+Lernende werden in Brückenangeboten in schulischen, methodischen,
+lebenspraktischen, persönlichen und sozialen Schlüsselkompetenzen gefördert. Sie werden bei der Berufswahl, bei der Lehrstellensuche oder der Vorbereitung auf eine Prüfung unterstützt.
 2
 
-Lernende werden in Brückenangeboten in schulischen, methodischen, lebenspraktischen, persönlichen und sozialen Schlüsselkompetenzen gefördert. Sie werden
-bei der Berufswahl, bei der Lehrstellensuche oder der Vorbereitung auf eine Prüfung unterstützt.
+Brückenangebote können rein schulisch, rein praktisch oder kombiniert
+ausgestaltet sein.
 3
 
-Brückenangebote können rein schulisch, rein praktisch oder kombiniert ausgestaltet sein.
 Art. 2
+
+Angebote
+
 1
 
 Der Kanton kann Brückenangebote durchführen oder anerkennen.
 
-Angebote
-
 2
 
 Die anerkannten Angebote sind im Anhang aufgeführt.
+
 Art. 3
-
-Ein Brückenangebot dauert höchstens ein Schuljahr.
-
-1 Mit Revisionen vom 28. April 2009, 2. November 2010 und 25. März 2014.
-2 Abgeändert (Abs. 1) durch StKB vom 2. November 2010.
+1
 
 Dauer
 
-Gesetzessammlung Appenzell I. Rh. – August 2014
+Ein Brückenangebot dauert höchstens ein Schuljahr.
+
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
 
 413.011
+Art. 4
 
-2
+Kanton Appenzell Innerrhoden
+Beteiligung des Kantons
 
-Art. 41
-Beteiligung des
-Kantons
-
+Das Erziehungsdepartement bewilligt eine Beteiligung des Kantons an den
+Aufwendungen für eigene oder anerkannte Brückenangebote, wenn
 1
 
-Das Erziehungsdepartement bewilligt eine Beteiligung des Kantons an den Aufwendungen für eigene oder anerkannte Brückenangebote, wenn
-a) der Jugendliche* das Brückenangebot für den Eintritt oder Wiedereintritt in die
-berufliche Bildung braucht;
-b) zu erwarten ist, dass das Brückenangebot erfolgreich absolviert werden kann;
-c) der Jugendliche motiviert ist für den Besuch des Brückenangebotes;
-d) das bisherige Verhalten genügend war.
-2
-
-Die Beteiligung umfasst höchstens ein Brückenangebot. Die Standeskommission
-kann in Ausnahmefällen einen Beitrag für eine Wiederholung oder ein weiteres Brückenangebot bewilligen.
-3
-
-Fallen die Voraussetzungen für die kantonale Beteiligung dahin, kann das Erziehungsdepartement einen Entzug anordnen.
-Art. 5
-Gesuchstellung
-
-1
-
-Vor der definitiven Anmeldung für das Brückenangebot ist ein schriftliches Gesuch
-an das Departement zu richten, unter Beilage folgender Unterlagen:
-a) die Bestätigung einer Fachperson (Lehrkraft, Berufsberater) über die Notwendigkeit des Besuchs eines Brückenangebotes;
-b) der Nachweis, dass trotz aller zumutbaren Bemühungen während der obligatorischen Schulzeit keine Lehrstelle gefunden wurde;
-c) die Zeugniskopien der letzten drei Schuljahre.
-2
-
-Das Erziehungsdepartement kann weitere oder andere Unterlagen einfordern.
-
-3
-
-Wird das Gesuch verspätet eingereicht oder bleibt es trotz Aufforderung unvollständig, wird darauf nicht eingetreten.
-Art. 6
-Beitragshöhe
-und -form
-
-1
-
-Der Kantonsbeitrag beträgt 90 % des effektiven Schulgeldbeitrages, höchstens
-aber Fr. 12'000.-- pro Schüler.
-2
-
-Handelt es sich um ein Angebot des Kantons, wird der Beitrag des Kantons durch
-Bereitstellen des Angebotes erbracht, wobei die Kostengrenzen gemäss vorstehendem Absatz gelten, so dass 10 % der Kosten oder ein Fr. 12'000.-- übersteigender
-Betrag als Schulgeld erhoben wird.
-
-1 Abgeändert (Abs. 1 lit. a) durch StKB vom 2. November 2010.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-Gesetzessammlung Appenzell I. Rh. – August 2014
-3
-
-413.011
-
-3
-
-Der Kanton kann das gesamte Schulgeld des Brückenangebotes übernehmen,
-sofern dieses als erstes Lehrjahr einer eidgenössischen beruflichen Grundbildung
-anerkannt wird.
-4
-
-In Härtefällen kann die Standeskommission auf Gesuch hin die Übernahme der
-Schulkosten bis zum Gesamtbetrag bewilligen.
-Art. 71
-1
-
-Die Auszahlung des Kantonsbeitrages erfolgt nach erfolgreichem Abschluss des
-Schuljahres unter der Bedingung, dass
-a) das Brückenangebot nachweislich absolviert wurde;
-b) eine berufliche Lösung gefunden wurde oder der Nachweis erbracht wird, dass
-dies trotz grösster Bemühungen nicht gelungen ist;
-c) eine quittierte Schulgeldrechnung vorgelegt wird.
-
-Auszahlung
-
-2
-
-In Härtefällen kann das Departement den Kantonsbeitrag früher auszahlen, im Regelfall direkt an das Brückenangebot. Es verfügt eine Rückzahlung durch den Jugendlichen oder dessen Eltern, wenn das Angebot nicht ordentlich absolviert wurde
-oder wenn
-a) im Falle einer fehlenden beruflichen Lösung kein Nachweis erbracht ist, dass
-dies trotz grösster Bemühungen nicht gelungen ist;
-b) im Falle der unterbliebenen Direktzahlung kein quittierte Schulgeldrechnung
-vorgelegt wird.
-Art. 8
-Für Brückenangebote werden keine Stipendien ausgerichtet, es sei denn, sie bilden
-einen anerkannten Teil der beruflichen Ausbildung.
-
-Stipendien
-
-Art. 9
-1
-
-In Berufsfeldern, in denen keine eidgenössisch anerkannte zweijährige Grundbildung mit Attest angeboten wird, kann das Departement kantonale Ausbildungen
-bewilligen.
-
-Besonderheiten
-
-2
-
-Diese werden vom Kanton finanziert.
-Art. 10
-
-Die Beschlüsse der Standeskommission betreffend das fakultative zehnte Schuljahr
-vom 13. Juni 2006 (GS 411.013) sowie über die Berufsbildung vom 27. Juni 2006
-(GS 413.011) werden aufgehoben.
-
-1 Neue Fassung durch StKB vom 2. November 2010.
-
-Aufhebung bisherigen Rechts
-
-Gesetzessammlung Appenzell I. Rh. – August 2014
-
-413.011
-
-4
-
-Art. 11
-Inkrafttreten
-
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
-
-Gesetzessammlung Appenzell I. Rh. – August 2014
-5
-
-413.011
-
-Anhang1
-
-Liste der anerkannten ausserkantonalen Brückenangebote
-
-1.
-
-Angebote zur Vorbereitung zur beruflichen Grundbildung
-a)
+a) *
 b)
 c)
 d)
 
-2.
+der Jugendliche1) das Brückenangebot für den Eintritt oder Wiedereintritt in die berufliche Bildung braucht;
+zu erwarten ist, dass das Brückenangebot erfolgreich absolviert werden kann;
+der Jugendliche motiviert ist für den Besuch des Brückenangebotes;
+das bisherige Verhalten genügend war.
 
-Sprachaufenthalte
+Die Beteiligung umfasst höchstens ein Brückenangebot. Die Standeskommission kann in Ausnahmefällen einen Beitrag für eine Wiederholung oder
+ein weiteres Brückenangebot bewilligen.
+2
+
+Fallen die Voraussetzungen für die kantonale Beteiligung dahin, kann das
+Erziehungsdepartement einen Entzug anordnen.
+3
+
+Art. 5
+
+Gesuchstellung
+
+Vor der definitiven Anmeldung für das Brückenangebot ist ein schriftliches
+Gesuch an das Departement zu richten, unter Beilage folgender Unterlagen:
+1
+
 a)
 b)
 c)
 
+die Bestätigung einer Fachperson (Lehrkraft, Berufsberater) über die
+Notwendigkeit des Besuchs eines Brückenangebotes;
+der Nachweis, dass trotz aller zumutbaren Bemühungen während der
+obligatorischen Schulzeit keine Lehrstelle gefunden wurde;
+die Zeugniskopien der letzten drei Schuljahre.
+
+Das Erziehungsdepartement kann weitere oder andere Unterlagen einfordern.
+2
+
+Wird das Gesuch verspätet eingereicht oder bleibt es trotz Aufforderung
+unvollständig, wird darauf nicht eingetreten.
+3
+
+Art. 6
+
+Beitragshöhe und -form
+
+Der Kantonsbeitrag beträgt 90% des effektiven Schulgeldbeitrages, höchstens aber Fr. 12'000.-- pro Schüler.
+1
+
+1)
+
+2
+
+Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Kanton Appenzell Innerrhoden
+
+413.011
+
+Handelt es sich um ein Angebot des Kantons, wird der Beitrag des Kantons
+durch Bereitstellen des Angebotes erbracht, wobei die Kostengrenzen gemäss vorstehendem Absatz gelten, so dass 10% der Kosten oder ein
+Fr. 12'000.-- übersteigender Betrag als Schulgeld erhoben wird.
+2
+
+Der Kanton kann das gesamte Schulgeld des Brückenangebotes übernehmen, sofern dieses als erstes Lehrjahr einer eidgenössischen beruflichen
+Grundbildung anerkannt wird.
+3
+
+In Härtefällen kann die Standeskommission auf Gesuch hin die Übernahme
+der Schulkosten bis zum Gesamtbetrag bewilligen.
+4
+
+Art. 7 *
+
+Auszahlung
+
+Die Auszahlung des Kantonsbeitrages erfolgt nach erfolgreichem Abschluss des Schuljahres unter der Bedingung, dass
+1
+
+a)
+b)
+c)
+
+das Brückenangebot nachweislich absolviert wurde;
+eine berufliche Lösung gefunden wurde oder der Nachweis erbracht
+wird, dass dies trotz grösster Bemühungen nicht gelungen ist;
+eine quittierte Schulgeldrechnung vorgelegt wird.
+
+In Härtefällen kann das Departement den Kantonsbeitrag früher auszahlen,
+im Regelfall direkt an das Brückenangebot. Es verfügt eine Rückzahlung
+durch den Jugendlichen oder dessen Eltern, wenn das Angebot nicht ordentlich absolviert wurde oder wenn
+2
+
+a)
+b)
+
+Art. 8
+
+im Falle einer fehlenden beruflichen Lösung kein Nachweis erbracht
+ist, dass dies trotz grösster Bemühungen nicht gelungen ist;
+im Falle der unterbliebenen Direktzahlung kein quittierte Schulgeldrechnung vorgelegt wird.
+Stipendien
+
+Für Brückenangebote werden keine Stipendien ausgerichtet, es sei denn,
+sie bilden einen anerkannten Teil der beruflichen Ausbildung.
+1
+
+Art. 9
+
+Besonderheiten
+
+In Berufsfeldern, in denen keine eidgenössisch anerkannte zweijährige
+Grundbildung mit Attest angeboten wird, kann das Departement kantonale
+Ausbildungen bewilligen.
+1
+
+2
+
+Diese werden vom Kanton finanziert.
+3
+
+413.011
+Art. 10
+
+Kanton Appenzell Innerrhoden
+Aufhebung bisherigen Rechts
+
+Die Beschlüsse der Standeskommission betreffend das fakultative zehnte
+Schuljahr vom 13. Juni 2006 (GS 411.013) sowie über die Berufsbildung
+vom 27. Juni 2006 (GS 413.011) werden aufgehoben.
+1
+
+Art. 11
+
+Inkrafttreten
+
+Dieser Beschluss tritt nach Annahme durch die Standeskommission in
+Kraft.
+1
+
+A1. Anhang 1: Liste der anerkannten ausserkantonalen
+Brückenangebote
+Art. A1-1
+1
+
+1.
+
+2.
+
 3.
 
+4
+
+Angebote zur Vorbereitung zur beruflichen Grundbildung
+a)
 Berufsvorbereitungsjahr GBS St.Gallen
+b)
 Zehntes Schuljahr SBW Herisau
+c)
 Gestalterischer Vorkurs varwe Wil
+d)
 Integrationskurs für Fremdsprachige GBS St.Gallen
-
+Sprachaufenthalte
+a)
 Didac-Schulen
+b)
 Go2talk (Au-pair)
+c)
 Profilia (Au-pair)
-
 Berufspraktische, einjährige Angebote mit schulischem Anteil
-a) Vorlehre GBS St.Gallen
-b) Brücke AR
+a)
+Vorlehre GBS St.Gallen
+b)
+Brücke AR
 
-1 Abgeändert durch StkB vom 28. April 2009, 2. November 2010 und 25. März 2014 (Inkrafttreten:
-1. August 2014).
+413.011
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+26.05.2008
+
+26.05.2008
+
+Erlass
+
+Erstfassung
+
+-
+
+02.11.2010
+
+02.11.2010
+
+Art. 1 Abs. 1
+
+geändert
+
+-
+
+02.11.2010
+
+02.11.2010
+
+Art. 4 Abs. 1, a)
+
+geändert
+
+-
+
+02.11.2010
+
+02.11.2010
+
+Art. 7
+
+geändert
+
+-
+
+16.09.2014
+
+16.09.2014
+
+Ingress
+
+geändert
+
+-
+
+5
+
+413.011
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+26.05.2008
+
+26.05.2008
+
+Erstfassung
+
+-
+
+Ingress
+
+16.09.2014
+
+16.09.2014
+
+geändert
+
+-
+
+Art. 1 Abs. 1
+
+02.11.2010
+
+02.11.2010
+
+geändert
+
+-
+
+Art. 4 Abs. 1, a)
+
+02.11.2010
+
+02.11.2010
+
+geändert
+
+-
+
+Art. 7
+
+02.11.2010
+
+02.11.2010
+
+geändert
+
+-
+
+6
