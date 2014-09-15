@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "410.611"
 title: "Standeskommissionsbeschluss über die Leistung von Beiträgen an die familienexterne Kinderbetreuung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/4698/de"
+version: "2014-09-16"
+source: "https://www.lexfind.ch/tolv/4699/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1300"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – September 2014
 1
 
 410.611
@@ -46,21 +46,23 @@ wenn diese nicht nahe Verwandte wie Grosseltern oder Tanten sind.
 Art. 1a4
 1
 
-Die Anerkennung als Kinderhort setzt voraus, dass eine Bewilligung gemäss Art. 3
-der Verordnung über die Adoption und die Aufnahme von Pflegekindern (Adoptionsund Pflegekinderverordnung, APfV) vom 23. Juni 2003 besteht.
+Die Anerkennung als Kinderhort setzt voraus, dass eine Bewilligung gemäss Art. 7
+der Adoptions- und Pflegekinderverordnung (APV) vom 24. Juni 2013 besteht.
 
-1 Mit Revisionen vom 30. August 2005, 8. November 2005, 19. Januar 2010 und 29. November 2011.
+1 Mit Revisionen vom 30. August 2005, 8. November 2005, 19. Januar 2010, 29. November 2011 und
+16. September 2014.
 2 Ingress abgeändert durch StKB vom 30. August 2005. Titel geändert durch StKB vom 19. Januar
 2010 (Inkrafttreten: 1. Januar 2010).
 3 Angefügt (Abs. 2) durch StKB vom 8. November 2005. Neue Fassung durch StKB vom 19. Januar
 2010 (Inkrafttreten: 1. Januar 2010). Abgeändert durch StKB vom 29. November 2011 (Inkrafttreten:
 1. Januar 2012).
 * Die Verwendung männlicher Bezeichnungen gilt sinngemäss für beide Geschlechter.
-4 Eingefügt durch StKB vom 19. Januar 2010 (Inkrafttreten: 1. Januar 2010).
+4 Eingefügt durch StKB vom 19. Januar 2010 (Inkrafttreten: 1. Januar 2010). Abgeändert durch StKB
+vom 16. September 2014.
 
 Anerkennung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 410.611
 
@@ -69,10 +71,10 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2012
 2
 
 Die Anerkennung als Tageseltern setzt voraus, dass eine vom Verein Tagesfamilien Appenzell I.Rh. bezeichnete oder durchgeführte Ausbildung absolviert wurde
-und eine Meldung nach Art. 6 APfV erfolgt ist.
+und eine Meldung nach Art. 5 APV erfolgt ist.
 3
 
-Die Vormundschaftsbehörde führt eine Liste der anerkannten Kinderhorte oder Tageseltern.
+Die Kindes- und Erwachsenenschutzbehörde führt eine Liste der anerkannten Kinderhorte oder Tageseltern.
 Art. 21
 Beitragsgesuch
 
@@ -130,7 +132,7 @@ Vereins Tagesfamilien monatlich vergütet.
 3 Abgeändert (Abs. 1) durch StKB vom 19. Januar 2010 (Inkrafttreten: 1. Januar 2010). Neue Fassung
 durch StKB vom 29. November 2011 (Inkrafttreten: 1. Januar 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – September 2014
 3
 
 410.611
