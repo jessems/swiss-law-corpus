@@ -3,328 +3,220 @@ jurisdiction: "AI"
 number: "340.001"
 title: "Standeskommissionsbeschluss über das Kantonsgefängnis"
 lang: "de"
-version: "2006-08-14"
-source: "https://www.lexfind.ch/tolv/187511/de"
+version: "2014-09-16"
+source: "https://ai.clex.ch/api/de/texts_of_law/340.001/versions/1524/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/737"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-1
+340.001
 
-371
+Standeskommissionsbeschluss über das Kantonsgefängnis \*
 
-Standeskommissionsbeschluss
-über
-das Kantonsgefängnis
-vom 4. April 19951
+vom 04.04.1995 (Stand 16.09.2014)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 173 Abs. 1 des Gesetzes über die Strafprozessordnung vom
-27. April 1986 (StPO) sowie der Bundesgesetzgebung über das Ausländerwesen
-und das Militärstrafgesetz,2
+
+gestützt auf Art. 19 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 26. April 2009, \*
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 13
-Das Kantonsgefängnis dient in folgender Priorität dem Vollzug von
-a) Untersuchungshaft (Art. 55 StPO), inkl. Polizeihaft
-b) Vorbereitungs- und Ausschaffungshaft bzw. Auslieferungshaft
-c) Sicherheitshaft
-d) Freiheitsstrafen im Rahmen des Strafvollzugs gemäss Schweizerischem Strafgesetzbuch
-e) militärischem Arrest
+# I. Allgemeine Bestimmungen
 
-Vollzugsarten
+###### Art. 1 \* Vollzugsarten
 
-Art. 24
-1
+<sup>1</sup> Das Kantonsgefängnis dient in folgender Priorität dem Vollzug von
 
-Dieser Beschlusses und die darauf beruhenden Erlasse (z.B. Hausordnung) finden
-auf alle angeführten Vollzugsarten (Art. 1) Anwendnung, sofern die Strafprozessordnung oder das Gesetz über die Jugendstrafprozessordnung keine abweichenden
-Bestimmungen enthalten.
-2
+- a) Untersuchungshaft inkl. Polizeihaft;
+- b) Vorbereitungs- und Ausschaffungshaft bzw. Auslieferungshaft;
+- c) Sicherheitshaft;
+- d) Freiheitsstrafen im Rahmen des Strafvollzugs gemäss Schweizerischem Strafgesetzbuch;
+- e) militärischem Arrest.
 
-Bei Untersuchungs- und Sicherheitshaft kann die für das Verfahren zuständige
-Person (Verfahrensleiter)* abweichende Anordnungen treffen.
+###### Art. 2 \* Geltungsbereich
 
-1 Mit Revision vom 14. August 2006.
-2 Titel und Ingress abgeändert durch StKB vom 14. August 2006.
-3 Abgeändert durch StKB vom 14. August 2006.
-4 Abgeändert durch StKB vom 14. August 2006.
-* Die Verwendung der männlichen Bezeichnung gilt sinngemäss für beide Geschlechter.
+<sup>1</sup> Dieser Beschluss und die darauf beruhenden Erlasse (z.B. Hausordnung) finden auf alle angeführten Vollzugsarten (Art. 1) Anwendung, sofern die Straf- oder Jugendstrafprozessgesetzgebung keine abweichenden Bestimmungen enthalten.
 
-Geltungsbereich
+<sup>2</sup> Bei Untersuchungs- und Sicherheitshaft kann die für das Verfahren zuständige Person (Verfahrensleiter)[^1] abweichende Anordnungen treffen.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+# II. Aufsicht und Verwaltung
 
-371
+###### Art. 3 \* Organe
 
-2
+<sup>1</sup> Das Justiz-, Polizei- und Militärdepartement übt unter Vorbehalt der Befugnisse des Verfahrensleiters die Aufsicht und die Organisation über das Kantonsgefängnis aus und trifft die notwendigen organisatorischen Massnahmen.
 
-II. Aufsicht und Verwaltung
-Art. 31
-Organe
+# III. Vollzug, Aufnahme, Entlassung
 
-Das Justiz-, Polizei- und Militärdepartement übt unter Vorbehalt der Befugnisse des
-Verfahrensleiters die Aufsicht und die Organisation über das Kantonsgefängnis aus
-und trifft die notwendigen organisatorischen Massnahmen.
-III. Vollzug, Aufnahme, Entlassung
-Art. 42
+###### Art. 4 \* Vollzugsgrundsätze
 
-Vollzugsgrundsätze
+<sup>1</sup> Das Leben der Gefängnisinsassen ist, soweit möglich, den allgemeinen Lebensverhältnissen anzupassen. Der Vollzug ist insoweit freiheitlich zu gestalten, als dadurch nicht die Sicherheit beeinträchtigt oder das Zusammenleben im Kantonsgefängnis gestört wird. Beschränkungen sollen zur Verfolgung dieses Zwecks in einem angemessenen Verhältnis stehen.
 
-Das Leben der Gefängnisinsassen ist, soweit möglich, den allgemeinen Lebensverhältnissen anzupassen. Der Vollzug ist insoweit freiheitlich zu gestalten, als dadurch
-nicht die Sicherheit beeinträchtigt oder das Zusammenleben im Kantonsgefängnis
-gestört wird. Beschränkungen sollen zur Verfolgung dieses Zwecks in einem angemessenen Verhältnis stehen.
-Art. 53
+###### Art. 5 \* Unterbringung
 
-Unterbringung
+<sup>1</sup> Die Gefangenen sind in der Regel in Einzelzellen unterzubringen. Sie können nur in Gemeinschaftszellen untergebracht werden, wenn der Verfahrensleiter die Erlaubnis dazu erteilt. Er berücksichtigt dabei die Kollusions- und Fluchtgefahr. Die verschiedenen Vollzugsarten sind getrennt zu vollziehen.
 
-Die Gefangenen sind in der Regel in Einzelzellen unterzubringen. Sie können nur in
-Gemeinschaftszellen untergebracht werden, wenn der Verfahrensleiter die Erlaubnis dazu erteilt. Er berücksichtigt dabei die Kollusions- und Fluchtgefahr. Die verschiedenen Vollzugsarten sind getrennt zu vollziehen.
-Art. 64
+###### Art. 6 \* Eintritt
 
-Eintritt
+<sup>1</sup> Zur Aufnahme eines Gefangenen bedarf es eines rechtskräftigen Urteils, eines Entscheides über den vorzeitigen Strafantritt oder einer Verfügung des Verfahrensleiters.
 
-1
+<sup>2</sup> Die Eingewiesenen werden von der Kantonspolizei in Empfang genommen und eingeschlossen.
 
-Zur Aufnahme eines Gefangenen bedarf es eines rechtskräftigen Urteils, eines
-Entscheides über den vorzeitigen Strafantritt oder einer Verfügung des Verfahrensleiters.
-2
+<sup>3</sup> Sie werden vor Antritt der Haft nach ihrem Gesundheitszustand befragt. Im Zweifelsfalle ist ein Arzt (Kantonsarzt oder Pikettarzt) beizuziehen. Der Verfahrensleiter ist in solchen Fällen zu benachrichtigen. Es ist eine Kontrolle über den Eintritt, den Austritt, besondere Vorkommnisse sowie die Personalien zu führen.
 
-Die Eingewiesenen werden von der Kantonspolizei in Empfang genommen und
-eingeschlossen.
-3
+<sup>4</sup> Die Gefangenen tragen grundsätzlich ihre eigenen Kleider.
 
-Sie werden vor Antritt der Haft nach ihrem Gesundheitszustand befragt. Im Zweifelsfalle ist ein Arzt (Kantonsarzt oder Pikettarzt) beizuziehen. Der Verfahrensleiter
-ist in solchen Fällen zu benachrichtigen. Es ist eine Kontrolle über den Eintritt, den
-Austritt, besondere Vorkommnisse sowie die Personalien zu führen.
-4
+###### Art. 7 \* Leibesvisitation, Arztvisite, Effekten
 
-Die Gefangenen tragen grundsätzlich ihre eigenen Kleider.
+<sup>1</sup> Die Leibesvisitation darf nur vorgenommen werden, wenn der konkrete Verdacht besteht, dass Gegenstände auf dem Körper getragen werden, deren Besitz gesetzlich verboten ist oder welche die Sicherheit von Personal und Mitgefangenen sowie das ordentliche Zusammenleben im Kantonsgefängnis gefährden kann. Diese soll durch eine Person gleichen Geschlechts oder einen Arzt durchgeführt werden. Erfordern es die Umstände, kann die Kantonspolizei eine erweiterte Leibesvisitation durch einen Arzt anordnen.
 
-1 Abgeändert durch StKB vom 14. August 2006.
-2 Abgeändert durch StKB vom 14. August 2006.
-3 Abgeändert durch StKB vom 14. August 2006.
-4 Abgeändert (Abs. 4) durch StKB vom 14. August 2006.
+<sup>2</sup> Bei Verdacht auf Drogen- oder Alkoholkonsum können geeignete Tests angeordnet und deren Kosten dem fehlbaren Gefangenen belastet werden. Widersetzlichkeit oder Verweigerung wird disziplinarisch bestraft.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-3
+<sup>3</sup> Der Arzt überprüft bei Bedarf den Gesundheitszustand der Gefangenen und berät den Verfahrensleiter. Hinsichtlich dieser Beratung ist der Arzt – sofern es für den Betrieb und das Verfahren notwendig ist – von seiner Schweigepflicht entbunden. Die Gefangenen haben über ihren Gesundheitszustand umfassend Auskunft zu geben und insbesondere ansteckende Krankheiten oder Leiden, die besonderer Behandlung bedürfen, bekanntzugeben. Dem Verfahrensleiter ist unverzüglich Meldung zu erstatten.
 
-371
+<sup>4</sup> Der Gefangene darf lediglich persönliche Effekten, auf die er nicht verzichten kann und die keine Gefahr für den Vollzug darstellen, in die Zelle mitnehmen. Über die abgenommenen Gegenstände ist ein Verzeichnis zu führen.
 
-Art. 71
-1
+###### Art. 8 \* Körperpflege und Wäsche
 
-Die Leibesvisitation darf nur vorgenommen werden, wenn der konkrete Verdacht
-besteht, dass Gegenstände auf dem Körper getragen werden, deren Besitz gesetzlich verboten ist oder welche die Sicherheit von Personal und Mitgefangenen sowie
-das ordentliche Zusammenleben im Kantonsgefängnis gefährden kann. Diese soll
-durch eine Person gleichen Geschlechts oder einen Arzt durchgeführt werden. Erfordern es die Umstände, kann die Kantonspolizei eine erweiterte Leibesvisitation
-durch einen Arzt anordnen.
+<sup>1</sup> Die Kantonspolizei sorgt dafür, dass den Gefangenen ausreichend Gelegenheit für die Körperpflege geboten wird. Es sind regelmässig saubere Bettwäsche, Handtücher und Waschlappen sowie Seife zur Verfügung zu stellen.
 
-Leibesvisitation,
-Arztvisite,
-Effekten
+###### Art. 9 Besuche
 
-2
+<sup>1</sup> Die Bewilligung zum Besuch der Gefangenen erteilt der zuständige Verfahrensleiter. Dabei ist der verfassungsmässige Minimalanspruch zu beachten. Die Besuchszeiten werden durch den Verfahrensleiter nach Absprache mit der Kantonspolizei bestimmt.
 
-Bei Verdacht auf Drogen- oder Alkoholkonsum können geeignete Tests angeordnet
-und deren Kosten dem fehlbaren Gefangenen belastet werden. Widersetzlichkeit
-oder Verweigerung wird disziplinarisch bestraft.
-3
+<sup>2</sup> Die Besuche werden in der Regel beaufsichtigt. Soweit es nötig erscheint, können die Besucher durchsucht werden. Der Verfahrensleiter und die Kantonspolizei können auf eine Kontrolle verzichten, wenn sie annehmen dürfen, dass ihr Vertrauen nicht missbraucht wird. \*
 
-Der Arzt überprüft bei Bedarf den Gesundheitszustand der Gefangenen und berät
-den Verfahrensleiter. Hinsichtlich dieser Beratung ist der Arzt – sofern es für den
-Betrieb und das Verfahren notwendig ist – von seiner Schweigepflicht entbunden.
-Die Gefangenen haben über ihren Gesundheitszustand umfassend Auskunft zu
-geben und insbesondere ansteckende Krankheiten oder Leiden, die besonderer
-Behandlung bedürfen, bekanntzugeben. Dem Verfahrensleiter ist unverzüglich Meldung zu erstatten.
-4
+###### Art. 10 \* Briefe und Paketverkehr
 
-Der Gefangene darf lediglich persönliche Effekten, auf die er nicht verzichten kann
-und die keine Gefahr für den Vollzug darstellen, in die Zelle mitnehmen. Über die
-abgenommenen Gegenstände ist ein Verzeichnis zu führen.
-Art. 82
-Die Kantonspolizei sorgt dafür, dass den Gefangenen ausreichend Gelegenheit für
-die Körperpflege geboten wird. Es sind regelmässig saubere Bettwäsche, Handtücher und Waschlappen sowie Seife zur Verfügung zu stellen.
+<sup>1</sup> Ein- und ausgehende Briefe, Pakete, Zeitungen und Bücher etc. unterliegen grundsätzlich der Kontrolle der Kantonspolizei bzw. des Verfahrensleiters.
 
-Körperpflege
-und Wäsche
+<sup>2</sup> Sendungen dürfen nicht weitergeleitet werden, soweit sie die Haft oder die Untersuchung gefährden können. Der Entscheid darüber steht dem Verfahrensleiter zu. Bei Zurückbehaltung ist der Gefangene darüber zu orientieren.
 
-Art. 93
-1
+###### Art. 11 \* Radio und Zeitschriften
 
-Die Bewilligung zum Besuch der Gefangenen erteilt der zuständige Verfahrensleiter. Dabei ist der verfassungsmässige Minimalanspruch zu beachten. Die Besuchszeiten werden durch den Verfahrensleiter nach Absprache mit der Kantonspolizei
-bestimmt.
-2
+<sup>1</sup> Lautsprecher sind auf Zimmerlautstärke zu beschränken. In der Zeit von 23.00-06.00 Uhr dürfen keinerlei Störungen die Nachtruhe beeinträchtigen.
 
-Die Besuche werden in der Regel beaufsichtigt. Soweit es nötig erscheint, können
-die Besucher durchsucht werden. Der Verfahrensleiter und die Kantonspolizei können auf eine Kontrolle verzichten, wenn sie annehmen dürfen, dass ihr Vertrauen
-nicht missbraucht wird.
+<sup>2</sup> Die Gefangenen können sich mit Zustimmung des Verfahrensleiters auf eigene Kosten Zeitungen oder Zeitschriften zustellen lassen.
 
-1 Abgeändert (Abs. 1 - 3), bisheriger Abs. 4 aufgehoben und bisheriger Abs. 5 wird abgeändert neuer
-Abs. 3 durch StKB vom 14. August 2006.
-2 Abgeändert durch StKB vom 14. August 2006.
-3 Abgeändert (Abs. 2) durch StKB vom 14. August 2006.
+###### Art. 12 \* Schweigepflicht
 
-Besuche
+<sup>1</sup> Wahrnehmungen über den Inhalt der beaufsichtigten Gespräche und der kontrollierten Sendungen unterliegen dem Amtsgeheimnis.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+###### Art. 13 \* Seelsorger
 
-371
+<sup>1</sup> Die Gefangenen dürfen auf Wunsch, mit Bewilligung des Verfahrensleiters, von einem Seelsorger betreut werden.
 
-4
+<sup>2</sup> Der Seelsorger darf nicht Übermittler zwischen Gefangenen oder Drittpersonen sein.
 
-Art. 101
-Briefe
-und
-Paketverkehr
+###### Art. 14 \* Bewegung im Freien
 
-1
+<sup>1</sup> Die Kantonspolizei sorgt dafür, dass die Gefangenen den aus der Bundesverfassung abgeleiteten Anspruch auf Spaziergang an der frischen Luft erhalten.
 
-Ein- und ausgehende Briefe, Pakete, Zeitungen und Bücher etc. unterliegen grundsätzlich der Kontrolle der Kantonspolizei bzw. des Verfahrensleiters.
-2
+<sup>2</sup> Die Trennung der Gefangenenkategorien, wie sie für die Unterkunft angeordnet ist, gilt auch für die Bewegung im Freien.
 
-Sendungen dürfen nicht weitergeleitet werden, soweit sie die Haft oder die Untersuchung gefährden können. Der Entscheid darüber steht dem Verfahrensleiter zu.
-Bei Zurückbehaltung ist der Gefangene darüber zu orientieren.
-Art. 112
-Radio und
-Zeitschriften
+<sup>3</sup> Fluchtgefährliche Gefangene haben den Spaziergang unter besonderen Sicherheitsmassnahmen zu absolvieren. Die Gefangenen haben die Anweisungen der Beamten zu befolgen. Bei Nichtbefolgen der Anweisungen kann der Spaziergang abgebrochen werden.
 
-1
+###### Art. 15 Hobby
 
-Lautsprecher sind auf Zimmerlautstärke zu beschränken. In der Zeit von 23.0006.00 Uhr dürfen keinerlei Störungen die Nachtruhe beeinträchtigen.
-2
+<sup>1</sup> Freizeitbeschäftigungen in der Zelle werden durch den Verfahrensleiter bewilligt, soweit dadurch nicht die Sicherheit oder die Gefängnisordnung gefährdet wird. Missbräuchliche Verwendung der abgegebenen Gegenstände ist mit Entzug zu ahnden.
 
-Die Gefangenen können sich mit Zustimmung des Verfahrensleiters auf eigene
-Kosten Zeitungen oder Zeitschriften zustellen lassen.
-Art. 123
-Schweigepflicht
+###### Art. 16 Genussmittel
 
-Wahrnehmungen über den Inhalt der beaufsichtigten Gespräche und der kontrollierten Sendungen unterliegen dem Amtsgeheimnis.
-Art. 134
-
-Seelsorger
-
-1
-
-Die Gefangenen dürfen auf Wunsch, mit Bewilligung des Verfahrensleiters, von
-einem Seelsorger betreut werden.
-2
-
-Der Seelsorger darf nicht Übermittler zwischen Gefangenen oder Drittpersonen
-sein.
-Art. 145
-Bewegung im
-Freien
-
-1
-
-Die Kantonspolizei sorgt dafür, dass die Gefangenen den aus der Bundesverfassung abgeleiteten Anspruch auf Spaziergang an der frischen Luft erhalten.
-2
-
-Die Trennung der Gefangenenkategorien, wie sie für die Unterkunft angeordnet ist,
-gilt auch für die Bewegung im Freien.
-3
-
-Fluchtgefährliche Gefangene haben den Spaziergang unter besonderen Sicherheitsmassnahmen zu absolvieren. Die Gefangenen haben die Anweisungen der
-Beamten zu befolgen. Bei Nichtbefolgen der Anweisungen kann der Spaziergang
-abgebrochen werden.
-
-1 Abgeändert durch StKB vom 14. August 2006.
-2 Abgeändert durch StKB vom 14. August 2006.
-3 Abgeändert durch StKB vom 14. August 2006.
-4 Abs. 1 abgeändert, bisherige Abs. 2 - 4 aufgehoben und bisheriger Abs. 5 wird abgeändert und neuer
-Abs. 2 durch StKB vom 14. August 2006.
-5 Abs. 1 abgeändert, bisheriger Abs. 2 aufgehoben, bisherige Abs. 3 wird neuer Abs. 2 und bisheriger
-Abs. 4 wird abgeändert neuer Abs. 3 durch StKB vom 14. August 2006.
-
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-5
-
-371
-
-Art. 15
-Freizeitbeschäftigungen in der Zelle werden durch den Verfahrensleiter bewilligt,
-soweit dadurch nicht die Sicherheit oder die Gefängnisordnung gefährdet wird.
-Missbräuchliche Verwendung der abgegebenen Gegenstände ist mit Entzug zu
-ahnden.
-
-Hobby
-
-Art. 16
-Der Genuss von alkoholischen Getränken oder Drogen ist verboten, ebenso der
-Konsum von Arzneimitteln, soweit sie nicht durch den Arzt zugelassen oder verordnet worden sind.
-
-Genussmittel
-
-Art. 17
-Für die Entlassung aus der Gefangenschaft ist der Verfahrensleiter zuständig. Die
-Entlassung wird durch die Kantonspolizei vollzogen.
-
-Entlassung
-
-Art. 181
-1
-
-Das Leben im Kantonsgefängnis erfordert gegenseitige Rücksichtnahme und Disziplin. Die Gefangenen haben sich korrekt und hilfsbereit zu verhalten. Sie haben
-die Anordnungen der Kantonspolizei und des Verfahrensleiters zu befolgen.
-
-Disziplin
-
-2
-
-Widerhandlungen gegen diese Bestimmungen und Weisungen des Personals können durch den Verfahrensleiter disziplinarisch geahndet werden.
-Art. 19
-1
-
-Gefangenen, bei denen in erhöhtem Masse Fluchtgefahr oder die Gefahr von Gewaltanwendung gegen sich selbst, gegen Dritte oder Sachen besteht, ist besondere
-Aufmerksamkeit zu schenken. Die Kantonspolizei bzw. der Verfahrensleiter kann
-geeignete Sicherheitsmassnahmen treffen.
-
-Sicherungsmassnahmen
-
-2
-
-Als Sicherungsmassnahmen kommen hauptsächlich in Betracht:
-a) Entzug von Einrichtungs- und Gebrauchsgegenständen oder Kleidungsstücken,
-deren Missbrauch zu befürchten ist;
-b) Beschränkung oder vorübergehender Entzug der Bewegung im Freien;
-c) andere geeignete Massnahmen.
-Art. 20
-1
-
-Der Aufenthalt in einem Spital oder einer Psychiatrischen Klinik wird an die Strafzeit
-nicht angerechnet, wenn der Gefangene die Verbringung oder die Verlängerung des
-Aufenthaltes im Spital oder in der Klinik arglistig herbeigeführt hat.
-2
-
-Wird die Verlegung in ein Spital oder in eine Psychiatrische Klinik wegen Krankheiten oder anderen Ursachen erforderlich, die offenkundig schon vor dem Antritt bestanden haben, entscheidet die zuständige Behörde über die Anrechnung.
-1 Abgeändert (Abs. 1) durch StKB vom 14. August 2006.
-
-Ergänzende Bestimmungen für
-Freiheitsstrafen
-Strafunterbrechung
-
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-
-371
-
-6
-
-3
-
-Ist ein Gefangener nicht oder nicht mehr straferstehungsfähig, entscheidet nach
-Begutachtung durch den Arzt die zuständige Behörde über die Sistierung des Strafvollzuges oder dessen Weiterführung in einer geeigneten Anstalt. Fluchttage gelten
-als Strafunterbruch.
-IV. Rechtsmittel
-Art. 211
-V. Inkrafttreten2
-Art. 223
-Inkrafttreten
-
-Dieser Beschluss tritt mit der Annahme durch die Standeskommission in Kraft.
-
-1 Aufgehoben durch StKB vom 14. August 2006.
-2 Titel abgeändert durch StKB vom 14. August 2006.
-3 Zweiter Satz aufgehoben und Marginalie abgeändert durch StKB vom 14. August 2006.
+<sup>1</sup> Der Genuss von alkoholischen Getränken oder Drogen ist verboten, ebenso der Konsum von Arzneimitteln, soweit sie nicht durch den Arzt zugelassen oder verordnet worden sind.
+
+###### Art. 17 Entlassung
+
+<sup>1</sup> Für die Entlassung aus der Gefangenschaft ist der Verfahrensleiter zuständig. Die Entlassung wird durch die Kantonspolizei vollzogen.
+
+###### Art. 18 Disziplin
+
+<sup>1</sup> Das Leben im Kantonsgefängnis erfordert gegenseitige Rücksichtnahme und Disziplin. Die Gefangenen haben sich korrekt und hilfsbereit zu verhalten. Sie haben die Anordnungen der Kantonspolizei und des Verfahrensleiters zu befolgen. \*
+
+<sup>2</sup> Widerhandlungen gegen diese Bestimmungen und Weisungen des Personals können durch den Verfahrensleiter disziplinarisch geahndet werden.
+
+###### Art. 19 Sicherungsmassnahmen
+
+<sup>1</sup> Gefangenen, bei denen in erhöhtem Masse Fluchtgefahr oder die Gefahr von Gewaltanwendung gegen sich selbst, gegen Dritte oder Sachen besteht, ist besondere Aufmerksamkeit zu schenken. Die Kantonspolizei bzw. der Verfahrensleiter kann geeignete Sicherheitsmassnahmen treffen.
+
+<sup>2</sup> Als Sicherungsmassnahmen kommen hauptsächlich in Betracht:
+
+- a) Entzug von Einrichtungs- und Gebrauchsgegenständen oder Kleidungsstücken, deren Missbrauch zu befürchten ist;
+- b) Beschränkung oder vorübergehender Entzug der Bewegung im Freien;
+- c) andere geeignete Massnahmen.
+
+###### Art. 20 Ergänzende Bestimmungen für Freiheitsstrafen, Strafunterbrechung
+
+<sup>1</sup> Der Aufenthalt in einem Spital oder einer Psychiatrischen Klinik wird an die Strafzeit nicht angerechnet, wenn der Gefangene die Verbringung oder die Verlängerung des Aufenthaltes im Spital oder in der Klinik arglistig herbeigeführt hat.
+
+<sup>2</sup> Wird die Verlegung in ein Spital oder in eine Psychiatrische Klinik wegen Krankheiten oder anderen Ursachen erforderlich, die offenkundig schon vor dem Antritt bestanden haben, entscheidet die zuständige Behörde über die Anrechnung.
+
+<sup>3</sup> Ist ein Gefangener nicht oder nicht mehr straferstehungsfähig, entscheidet nach Begutachtung durch den Arzt die zuständige Behörde über die Sistierung des Strafvollzuges oder dessen Weiterführung in einer geeigneten Anstalt. Fluchttage gelten als Strafunterbruch.
+
+# IV. Rechtsmittel
+
+###### Art. 21 \* …
+
+# V. Inkrafttreten
+
+###### Art. 22 \* Inkrafttreten
+
+<sup>1</sup> Dieser Beschluss tritt mit der Annahme durch die Standeskommission in Kraft.
+
+cGS -
+
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 04.04.1995 | 04.04.1995 | Erlass | Erstfassung | - |
+| 14.08.2006 | 14.08.2006 | Erlasstitel | geändert | - |
+| 14.08.2006 | 14.08.2006 | Ingress | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 1 | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 2 | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 3 | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 4 | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 5 | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 6 | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 7 | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 8 | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 9 Abs. 2 | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 10 | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 11 | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 12 | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 13 | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 14 | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 18 Abs. 1 | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 21 | aufgehoben | - |
+| 14.08.2006 | 14.08.2006 | Art. 22 | geändert | - |
+| 16.09.2014 | 16.09.2014 | Ingress | geändert | - |
+| 16.09.2014 | 16.09.2014 | Art. 1 | geändert | - |
+| 16.09.2014 | 16.09.2014 | Art. 2 | geändert | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 04.04.1995 | 04.04.1995 | Erstfassung | - |
+| Erlasstitel | 14.08.2006 | 14.08.2006 | geändert | - |
+| Ingress | 14.08.2006 | 14.08.2006 | geändert | - |
+| Ingress | 16.09.2014 | 16.09.2014 | geändert | - |
+| Art. 1 | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 1 | 16.09.2014 | 16.09.2014 | geändert | - |
+| Art. 2 | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 2 | 16.09.2014 | 16.09.2014 | geändert | - |
+| Art. 3 | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 4 | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 5 | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 6 | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 7 | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 8 | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 9 Abs. 2 | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 10 | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 11 | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 12 | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 13 | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 14 | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 18 Abs. 1 | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 21 | 14.08.2006 | 14.08.2006 | aufgehoben | - |
+| Art. 22 | 14.08.2006 | 14.08.2006 | geändert | - |
+
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
