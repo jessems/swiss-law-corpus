@@ -3,30 +3,30 @@ jurisdiction: "AI"
 number: "922.101"
 title: "Standeskommissionsbeschluss über die Jagdprüfung"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/4313/de"
+version: "2014-09-16"
+source: "https://www.lexfind.ch/tolv/4317/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1227"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – September 2014
 1
 
 922.101
 
 Standeskommissionsbeschluss
 über die Jagdprüfung
-vom 9. September 1997 1
+vom 9. September 19971
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 1 Abs. 1 lit. b und Art. 44 der Verordnung zum Jagdgesetz vom
-13. Juni 1989 (JaV), 2
+13. Juni 1989 (JaV),2
 beschliesst:
 
 I. Teil Organisation
 
-Art. 1 3
-Ein Jagdpatent kann nur an Bewerber * erteilt werden, die sich über eine bestandene Jagdprüfung des Kantons Appenzell I. Rh. ausweisen können (Art. 8 JaV).
+Art. 13
+Ein Jagdpatent kann nur an Bewerber* erteilt werden, die sich über eine bestandene Jagdprüfung des Kantons Appenzell I. Rh. ausweisen können (Art. 8 JaV).
 
 Grundsatz
 
@@ -44,7 +44,7 @@ Prüfungskommission Prüfungsexperten
 
 Der Prüfungsexperte muss eine anerkannte Jagdprüfung absolviert haben und sich
 als aktiver Jäger ausweisen. Über Ausnahmen entscheidet die Jagdprüfungskommission.
-Art. 3 4
+Art. 34
 1
 
 Der Jagdprüfungskommission obliegt:
@@ -52,16 +52,16 @@ a) die Vorbereitung der Durchführung der alle drei Jahre stattfindenden Jagdpr�
 b) die Wahl der Prüfungsexperten;
 c) die Ausstellung des Fähigkeitsausweises;
 d) die Anordnung von Nachprüfungen und Teilprüfungen;
-1 Mit Revisionen vom 16. August 2004 und 13. Mai 2008.
+1 Mit Revisionen vom 16. August 2004, 13. Mai 2008 und 16. September 2014.
 2 Ingress abgeändert durch StKB vom 16. August 2004.
 3 Abgeändert durch StKB vom 16. August 2004.
+4 Abgeändert (Abs. 2) durch StKB vom 16. August 2004. Eingefügt (Abs. 1 lit. h) durch StKB vom
+13. Mai 2008 (Inkrafttreten: 1. Juni 2008).
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-4 Abgeändert (Abs. 2) durch StKB vom 16. August 2004. Eingefügt (Abs. 1 lit. h) durch StKB vom 13.
-Mai 2008 (Inkrafttreten: 1. Juni 2008).
 
 Aufgaben
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 922.101
 
@@ -82,16 +82,17 @@ die Zulassung zur Jagdprüfung.
 Dem kantonalen Patentjägerverein obliegt:
 a) die Ausbildung der Jungjäger;
 b) die Kontrolle der obligatorischen Hegestunden anhand eines Testatheftes.
-Art. 4 1
+Art. 41
 Anmeldung
 
 1
 
-Die Anmeldung zur Jagdeignungsprüfung hat zu Beginn des dreijährigen Jagdlehrganges zu erfolgen.
+Die Anmeldung zur Jagdeignungsprüfung hat zu Beginn des dreijährigen
+Jagdlehrganges zu erfolgen.
 2
 
 Die Anmeldefrist wird im amtlichen Publikationsorgan veröffentlicht.
-Art. 5 2
+Art. 52
 
 Zulassung
 
@@ -130,7 +131,7 @@ b) Jagdkunde;
 1 Abgeändert durch StKB vom 16. August 2004.
 2 Neue Fassung durch StKB vom 13. Mai 2008 (Inkrafttreten: 1. Juni 2008).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – September 2014
 3
 
 c)
@@ -166,7 +167,7 @@ Die Bewertung im theoretischen Prüfungsteil erfolgt mit ungenügend und genüge
 3
 
 Wer die praktischen Fächer erfüllt und in allen schriftlichen und mündlichen Teilprüfungen genügend erreicht, erhält den Fähigkeitsausweis.
-Art. 8 1
+Art. 81
 1
 
 Die praktische Prüfung erfolgt vor der theoretischen Prüfung. Zur theoretischen
@@ -200,7 +201,7 @@ keine Gebühren zurückerstattet.
 
 Ausschlussgründe
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 922.101
 
@@ -216,7 +217,7 @@ Das Resultat der Prüfung wird schriftlich mitgeteilt.
 2
 
 Wer die Prüfung besteht, erhält einen Fähigkeitsausweis.
-Art. 11 1
+Art. 111
 
 Gebühren
 
@@ -231,43 +232,44 @@ Die Gebühr ist gleichzeitig mit der Anmeldung bei der Landesbuchhaltung einzuza
 
 Wird ein Kandidat zur Prüfung nicht zugelassen oder kann er aus entschuldbaren
 Gründen zur Prüfung nicht antreten, so kann die Gebühr ganz oder teilweise zurückerstattet werden.
-Art. 12 2
-Art. 13 3
+Art. 122
+Art. 133
 Inkrafttreten
 
 Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
-Anhang zum Jagdprüfungsreglement 4
+
+1 Abgeändert (Abs. 1) durch StKB vom 16. August 2004.
+2 Aufgehoben durch StKB vom 16. August 2004.
+3 Abgeändert durch StKB vom 16. August 2004.
+
+Gesetzessammlung Appenzell I. Rh. – September 2014
+5
+
+922.101
+
+Anhang zum Jagdprüfungsreglement1
 
 1. Theoretischer Teil
-Jagdrecht
-
-Über Jagdrecht wird nach den eidgenössischen und kantonalen Gesetzen und Verordnungen, Reglementen und Vorschriften über die Jagd und den Tierschutz in folgenden Gebieten geprüft:
+Über Jagdrecht wird nach den eidgenössischen und kantonalen Gesetzen und Verordnungen, Reglementen und Vorschriften über die Jagd und den Tierschutz in
+folgenden Gebieten geprüft:
 Jagdsystem (Patentjagd), jagdbares und geschütztes Wild, Jagdausweis, Jagdzeit,
 Jagdvergehen, Rechte und Pflichten der Jäger, Jagdschutz, Schutz des Grundbesitzes, Tier- und Naturschutz.
 
-Jagdkunde
+Jagdrecht
 
 Über Jagdkunde wird geprüft:
 Jagdarten, Jagdausübung, Verhalten vor und nach dem Schuss, Wildfolge, Wildverwertung, Wildhege (Fütterung, Äsungspflanzen, Lecksteine), Wildschäden und
 deren Verhütung, jagdliches Brauchtum, weidmännisches Aufbrechen.
 
-Wildkunde
+Jagdkunde
 
 Über Wildkunde wird geprüft:
-
-1 Abgeändert (Abs. 1) durch StKB vom 16. August 2004.
-2 Aufgehoben durch StKB vom 16. August 2004.
-3 Abgeändert durch StKB vom 16. August 2004.
-4 Eingefügt (Ziff. 3) durch StKB vom 13. Mai 2008 (Inkrafttreten: 1. Juni 2008).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-5
-
-922.101
-
 Wildarten, Lebensweise, Fortpflanzungszeiten, Erkennungsmerkmale des Wildes
 sowie Körperbau und Altersmerkmale, Gebissbildung, Fährten und Spurenkunde,
 Wildkrankheiten, Tierseuchen, Fleischschau usw.
+
+Wildkunde
+
 Über Haltung und Führung der Jagdhunde wird geprüft:
 Gebräuchliche Jagdhunderassen, Haltung und Verwendung der Hunde, Nachsuche
 mit dem Schweisshund, Hundekrankheiten.
@@ -281,7 +283,8 @@ Waffen, Munition
 
 Erhaltung des Lebensraumes, Wechselbeziehungen zwischen Wild und Lebensraum, Wildschadenverhütung, Zusammenarbeit zwischen Landwirtschaft, Forstwirtschaft und Jagd.
 
-Ökologische Zusammenhänge
+Ökologische
+Zusammenhänge
 
 2. Praktischer Teil
 Geprüft werden Kenntnisse über die Waffenhandhabung, nämlich:
@@ -292,35 +295,32 @@ c) Anschlagsarten;
 d) Bewegungen mit der Waffe im Freien;
 e) mit der Waffe ersteigen und überwinden von Hindernissen im Gelände;
 f) Sicherheitsfragen.
-Wer die Prüfung zur Waffenhandhabung bestanden hat, wird zu den Schiessprüfungen zugelassen.
-Das Kugelprogramm umfasst:
-2
-a) zwei Schüsse auf Rehscheibe mit einem Trefferfeld von rund 240 cm in 100 m
-Entfernung, Stellung stehend angestrichen.
-Für den zweiten Schuss stehen nach Abgabe des ersten Schusses 120 Sekunden zur Verfügung.
-2
-b) zwei Schüsse auf Rehscheibe mit einem Trefferfeld von rund 240 cm in 100 m
-Entfernung, Schussabgabe sitzend angestrichen.
-Für den zweiten Schuss stehen nach Abgabe des ersten Schusses 20 Sekunden zur Verfügung.
-2
-c) zwei Schüsse auf Gamsscheibe mit einem Trefferfeld von rund 340 cm in
-150 m bis 175 m Entfernung, Stellung frei, jagdpraktische Auflage gestattet. Für
-den zweiten Schuss stehen nach Abgabe des ersten Schusses 60 Sekunden
-zur Verfügung.
-Die Trefferaufnahmen erfolgen erst nach Abgabe des zweiten Schusses.
-Das Programm ist mit 5 Treffern bestanden. Für verspätet abgegebene Schüsse
-wird je ein Treffer abgezogen.
-Das Schrotprogramm umfasst zehn Durchgänge des laufenden Hasen unter folgenden Bedingungen:
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+1 Eingefügt (Ziff. 3) durch StKB vom 13. Mai 2008 (Inkrafttreten: 1. Juni 2008). Abgeändert (Ziff. 2)
+durch StKB vom 16. September 2014.
+
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 922.101
 
 6
 
-a)
-
-die Schrotpatronen mit Schrot 3.5 mm Korngrösse sind auf dem Stand zu beziehen;
+Wer die Prüfung zur Waffenhandhabung bestanden hat, wird zu den Schiessprüfungen zugelassen.
+Das Kugelprogramm umfasst:
+a) zwei Schüsse auf Rehscheibe mit einem Trefferfeld von rund 240 cm2 in 100 m
+Entfernung, Stellung stehend angestrichen.
+Für den zweiten Schuss stehen nach Abgabe des ersten Schusses 120 Sekunden zur Verfügung.
+b) zwei Schüsse auf Rehscheibe mit einem Trefferfeld von rund 240 cm2 in 100 m
+Entfernung, Schussabgabe sitzend angestrichen.
+Für den zweiten Schuss stehen nach Abgabe des ersten Schusses 20 Sekunden zur Verfügung.
+c) zwei Schüsse auf Gamsscheibe mit einem Trefferfeld von rund 340 cm2 in
+150 m bis 175 m Entfernung, Stellung frei, jagdpraktische Auflage gestattet.
+Für den zweiten Schuss stehen nach Abgabe des ersten Schusses 60 Sekunden zur Verfügung.
+Die Trefferaufnahmen erfolgen erst nach Abgabe des zweiten Schusses.
+Das Programm ist mit 5 Treffern bestanden. Für verspätet abgegebene Schüsse
+wird je ein Treffer abgezogen.
+Das Schrotprogramm umfasst zehn Durchgänge des laufenden Hasen unter folgenden Bedingungen:
+a) die Schrotpatronen mit Schrot 3.5 mm Korngrösse sind auf dem Stand zu beziehen;
 b) bei mehrläufigen Waffen darf nur ein Lauf geladen werden;
 c) der Hase ist vom Schützen abzurufen;
 d) der Hase erscheint auf der Laufbahn von 6 m in 30 bis 35 m Entfernung während zwei bis drei Sekunden;
@@ -335,7 +335,14 @@ b) Probeschüsse;
 c) Hilfsmittel wie Polsterungen, Schiessjacken, Schiessbrillen, Schiessmützen und
 -bänder oder spezielle Schiesshandschuhe;
 d) Unterbrechungen der Schiessprogramme durch den Kandidaten.
-Distanzenschätzen
+
+Gesetzessammlung Appenzell I. Rh. – September 2014
+
+922.101
+
+7
+
+Distanzenschätzen1
 Es werden geprüft:
 
 –
@@ -350,16 +357,9 @@ bis 15% = Note 5
 bis 20% = Note 4
 bis 25% = Note 3
 bis 30% = Note 2
-bis 31% = Note 1
+über 30% = Note 1
 
 Die 6 Noten werden zusammengezählt und das arithmetische Mittel gebildet. Bestanden ist die Teilprüfung Distanzenschätzen, wenn die erreichte Durchschnittsnote 4 oder mehr beträgt.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-
-922.101
-
-7
-
 3. Beschreibung und Anrechnung der Hegestunden
 a)
 
@@ -367,11 +367,14 @@ Hegeeinsätze
 
 Hegeeinsätze
 
-•
-•
-•
+
+
+
 
 b)
+
+ Verschiedene Hegeeinsätze
+gemäss Aufgebot Hegeobmann
 
 55 Std.
 
@@ -385,85 +388,85 @@ Jagdhunde
 
 Jagdkunde
 
+
+
+
+
+
+Nachsuche
+10 Std.
+Schweisshundeübung
+Praktische Ausbildung
+Verhalten vor und nach dem 10 Std.
+Schuss
+ Weidmännisches Aufbrechen
+ Wildfolge
+ Wildschäden und Verhütung
+ Wildverwertung
+
+1 Abgeändert durch StKB vom 16. September 2014.
+
+Gesetzessammlung Appenzell I. Rh. – September 2014
+
+922.101
+
 Wildkunde
 
 Waffen und Munition
 
 Ökologische Zusammenhänge
-•
+
+
 
-• Verschiedene Hegeeinsätze gemäss Aufgebot
-Hegeobmann
+c)
 
-•
-•
-•
-•
+8
 
-Nachsuche
-Schweisshundeübung
-Praktische Ausbildung
-Verhalten vor und nach
-dem Schuss
-• Weidmännisches Aufbrechen
-• Wildfolge
-• Wildschäden und Verhütung
-• Wildverwertung
-• Ansprechen
-• Fährten und Spuren
-• Grenzbezeichnungen
-• Praktische Handhabung
+
+
+
+
+
+Ansprechen
+Fährten und Spuren
+Grenzbezeichnungen
+Praktische Handhabung
 und Umgang
-• Sicherheit
-• Schiessdemonstration
-• Äsungspflanzen
+ Sicherheit
+ Schiessdemonstration
+ Äsungspflanzen
 
-10 Std.
+ Mithilfe bei Wildzählungen
 
-10 Std.
+Jagdschiessen
 
-6 Std.
+ Unterhalt Jagdschiessstand
+ Mithilfe Jagdschiessen
+
+Wildfütterung
+
+ Bestücken Futterkrippe
+ Anbringen Salzsteine
+ Futterstelle reinigen
+
+
+
+
 
 9 Std.
 
 6 Std.
 
-•
-
 Die zuständigen Ausbildner legen zusammen mit den Jungjägern die Termine
 der praktischen Fachausbildung fest. Ersatzangebote sind nicht vorgesehen.
 Bei entschuldigtem und mit Arztzeugnis belegtem krankheits- oder unfallbedingtem Fernbleiben ist eine Ersatzmöglichkeit durch den Hegeobmann anzubieten.
-
-c)
-
 Mithilfe Wildzählungen, Jagdschiessen und Wildfütterung
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-
-922.101
-
-8
 
 Wildzählungen
 
-• Mithilfe bei Wildzählungen
+
 
-Jagdschiessen
-
-• Unterhalt Jagdschiessstand
-• Mithilfe Jagdschiessen
-
-Wildfütterung
-
-• Bestücken Futterkrippe
-• Anbringen Salzsteine
-• Futterstelle reinigen
-
-•
-
-•
-
-•
+6 Std.
 
 pro Jahr 5 Std. gemäss
 Aufgebot und Kontrolle
@@ -478,8 +481,8 @@ Kontrolle Hegeobmann,
 insgesamt 27 Std.
 
 Der Hegeobmann kann bei ungenügender Betreuung oder nicht sachgemässer
-Bestückung der Futterstelle nach Absprache mit dem Wildhüter die Anrechnung
-der Hegestunden reduzieren.
-Wer dem kurzfristigen Aufgebot zur Wildzählung nicht folgen kann, hat die Möglichkeit, diese Hegestunden beim Jagdschiessen oder - wenn möglich - bei den
-diversen Hegeeinsätzen zu erfüllen.
+Bestückung der Futterstelle nach Absprache mit dem Wildhüter die Anrechnung der Hegestunden reduzieren.
+Wer dem kurzfristigen Aufgebot zur Wildzählung nicht folgen kann, hat die
+Möglichkeit, diese Hegestunden beim Jagdschiessen oder - wenn möglich - bei
+den diversen Hegeeinsätzen zu erfüllen.
 Bei entschuldigtem und mit Arztzeugnis belegtem krankheits- oder unfallbedingtem Fernbleiben ist eine Ersatzmöglichkeit durch den Hegeobmann anzubieten.
