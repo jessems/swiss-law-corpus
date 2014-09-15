@@ -3,23 +3,23 @@ jurisdiction: "AI"
 number: "916.411"
 title: "Standeskommissionsbeschluss über Entschädigungen zur Tierseuchenverordnung"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/3478/de"
+version: "2014-09-16"
+source: "https://www.lexfind.ch/tolv/3479/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1045"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – September 2014
 1
 
 916.411
 
 Standeskommissionsbeschluss
 über Entschädigungen zur Tierseuchenverordnung
-vom 29. Mai 2007
+vom 29. Mai 20071
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 3 lit. c der Tierseuchenverordnung vom 11. September 2000 (VTS),
+gestützt auf Art. 2 der Tierseuchenverordnung vom 9. Februar 2009,2
 beschliesst:
 
 Art. 1
@@ -37,9 +37,12 @@ die Entschädigung nach Aufwand anordnen.
 Art. 2
 1
 
-Der Stundenansatz beinhaltet die Zeit der Arbeitsverrichtung am Einsatz- oder Kursort. Die Abrechnung erfolgt in Schritten von 0.1 Std. (6 Minuten). Die Wegentschädigung erfolgt je Kilometer ab Wohnort und zurück. Sie enthält die Autospesen und
-die Zeitentschädigung.
-Mit der Tierseuchenbekämpfung beauftragten Tierärzten * wird eine Entschädigung
+Der Stundenansatz beinhaltet die Zeit der Arbeitsverrichtung am Einsatz- oder
+Kursort. Die Abrechnung erfolgt in Schritten von 0.1 Std. (6 Minuten). Die Wegentschädigung erfolgt je Kilometer ab Wohnort und zurück. Sie enthält die Autospesen
+und die Zeitentschädigung.
+2
+
+Mit der Tierseuchenbekämpfung beauftragten Tierärzten* wird eine Entschädigung
 ausbezahlt für:
 a) Tierärztliche Verrichtungen
 – an Werktagen von 07.00 Uhr bis 20.00 Uhr, je Stunde
@@ -54,8 +57,6 @@ b) Administration und Fortbildungskurse, je Stunde
 450.—
 c) Wegentschädigung, mit Auto, je Kilometer
 2.—
-2
-
 3
 
 Beauftragten Bieneninspektoren, Schätzexperten und anderen nicht tierärztlichen
@@ -63,21 +64,25 @@ Beauftragten wird eine Entschädigung ausgerichtet für:
 a) Amtliche Verrichtungen und Administration
 – an Werktagen von 07.00 Uhr bis 20.00 Uhr, je Stunde
 45.—
-– an Werktagen von 20.00 Uhr bis 07.00 Uhr sowie an
-Sonn- und Feiertagen, wenn die Arbeit vom Veteri* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+1 Mit Revision vom 16. September 2014.
+2 Ingress abgeändert durch StKB vom 16. September 2014.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Entschädigung
 nach Aufwand
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 916.411
 
-b)
-
 2
 
-näramt angeordnet worden ist oder in Seuchenfällen,
+–
+
+b)
+
+an Werktagen von 20.00 Uhr bis 07.00 Uhr sowie an
+Sonn- und Feiertagen, wenn die Arbeit vom Veterinäramt angeordnet worden ist oder in Seuchenfällen,
 je Stunde
 – für Kurse pro Tag maximal
 Wegentschädigung, mit Auto, je Kilometer
@@ -129,42 +134,38 @@ Schlachtung)
 25.—
 
 Art. 4
-1
-
 Massenuntersuchungen oder
 regelmässige
 Tätigkeiten
 
-Für Massenuntersuchungen oder regelmässige Tätigkeiten, welche nicht bereits
-mit Pauschalansätzen geregelt sind, kann das Veterinäramt Pauschalansätze festlegen.
-
-Weitere Einzelheiten
-
 1
 
+Für Massenuntersuchungen oder regelmässige Tätigkeiten, welche nicht bereits
+mit Pauschalansätzen geregelt sind, kann das Veterinäramt Pauschalansätze festlegen.
 2
 
 Massgebend für die Festlegung dieser Pauschalansätze ist der durchschnittliche
 Aufwand.
-Art. 5
-In den Ansätzen nach Art. 2 - 4 dieses Beschlusses sind enthalten:
-a) die Mehrwertsteuer;
-b) eine Entschädigung für die notwendige Aus- und Weiterbildung;
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – September 2014
 3
-
-c)
 
 916.411
 
-eine Entschädigung für die Bereitstellung und Nutzung des Internets, Telefons
+Art. 5
+1
+
+In den Ansätzen nach Art. 2 - 4 dieses Beschlusses sind enthalten:
+a) die Mehrwertsteuer;
+b) eine Entschädigung für die notwendige Aus- und Weiterbildung;
+c) eine Entschädigung für die Bereitstellung und Nutzung des Internets, Telefons
 und anderer notwendiger Bürogeräte.
+
+Weitere Einzelheiten
 
 2
 
-Sämtliche Sozialversicherungsbeiträge, wie AHV/IV/ALV-Beiträge, gehen zu Lasten
-der beauftragten Person.
+Sämtliche Sozialversicherungsbeiträge, wie AHV/IV/ALV-Beiträge, gehen zu Lasten der beauftragten Person.
 3
 
 Auslagen für Porto, Verbrauchsmaterial und andere Spesen werden nach Vorlage
@@ -180,7 +181,7 @@ das Veterinäramt die Aufträge entziehen.
 Vorbehalten bleibt der Standeskommissionsbeschluss über die Entschädigung von
 Behördenmitgliedern.
 Art. 6
-Dieser Beschluss tritt nach Annahme durch die Standeskommission rückwirkend auf
-den 1. Mai 2007 in Kraft.
+Dieser Beschluss tritt nach Annahme durch die Standeskommission rückwirkend
+auf den 1. Mai 2007 in Kraft.
 
 Inkrafttreten
