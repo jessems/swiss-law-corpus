@@ -3,24 +3,23 @@ jurisdiction: "AI"
 number: "412.011"
 title: "Standeskommissionsbeschluss zur Gymnasialverordnung"
 lang: "de"
-version: "2014-03-25"
-source: "https://www.lexfind.ch/tolv/3109/de"
+version: "2014-09-16"
+source: "https://www.lexfind.ch/tolv/3112/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/970"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – September 2014
 1
 
 412.011
 
 Standeskommissionsbeschluss
 zur Gymnasialverordnung
-vom 14. August 2006
+vom 14. August 20061
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
-gestützt auf Art. 3 Abs. 3, 12 Abs. 1, 15 Abs. 1, 27 und 28 der Gymnasialverordnung
-vom 30. November 1998 (GymV),
+gestützt auf Art. 3 Abs. 3 und 4, Art. 4 Abs. 3, 12 Abs. 1 und 15 Abs. 1 der Gymnasialverordnung vom 30. November 1998 (GymV),2
 beschliesst:
 
 I. Stellenpläne
@@ -59,22 +58,24 @@ eine 50 %-Stelle;
 Assistent in der Biologie:
 
 eine 20 %-Stelle.
-Art. 5
 
+1 Mit Revision vom 16. September 2014.
+2 Ingress abgeändert durch StKB vom 16. September 2014.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Gesetzessammlung Appenzell I. Rh. – September 2014
+
+412.011
+
+2
+
+Art. 5
 Für die Verwaltung werden folgende Stellen bewilligt:
 -
 
 Verwalter: die Tätigkeit als Verwalter gilt als 30 %-Stelle;
 
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-
-412.011
-
 -
-
-2
 
 Sekretariat: die Tätigkeit im Sekretariat umfasst anderthalb Sekretariatsstellen.
 Art. 6
@@ -120,17 +121,17 @@ von acht Wochen im Jahr.
 
 Sie haben ihre unterrichtsfreie Arbeitszeit für die Unterrichtsplanung (Jahresplanung, Semesterplanung), für die Vorbereitung der Lektionen, die Fortbildung und
 gegebenenfalls für wissenschaftliche Arbeit einzusetzen.
+
+Gesetzessammlung Appenzell I. Rh. – September 2014
+3
+
+412.011
+
 IV. Besoldung der Lehrer
 
 Art. 11
 Lehrer in akademischen Fächern werden in die Klasse 16 oder 17 der im Anhang
 aufgeführten Einstufungstabelle eingereiht.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-3
-
-412.011
-
 Art. 12
 1
 
@@ -167,6 +168,13 @@ Für besonders zeitaufwendige Nebenaufgaben kann eine Entschädigung ausgerichte
 3
 
 Auf jeden Fall werden die notwendigen Spesen ersetzt.
+
+Gesetzessammlung Appenzell I. Rh. – September 2014
+
+412.011
+
+4
+
 V. Übergangsbestimmung und Inkrafttreten
 
 Art. 18
@@ -176,7 +184,7 @@ Gesetzessammlung Appenzell I. Rh. – März 2014
 
 412.011
 
-4
+5
 
 Anhang
 Für die im Standeskommissionsbeschluss festgelegten Einreihungen ist die nachstehende Einstufungstabelle massgebend:
