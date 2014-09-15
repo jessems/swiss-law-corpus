@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "170.011"
 title: "Standeskommissionsbeschluss über die Entschädigung von Behördenmitgliedern"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/3819/de"
+version: "2014-09-16"
+source: "https://www.lexfind.ch/tolv/3820/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1123"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 1
 
 170.011
@@ -19,7 +19,7 @@ Standeskommissionsbeschluss
 vom 1. Dezember 19981
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
-gestützt auf Art. 8 der Behördenverordnung vom 15. Juni 19982,
+gestützt auf Art. 8 Abs. 1 und Art. 9 der Behördenverordnung vom 15. Juni 19982,
 beschliesst:
 Art. 13
 Für die amtliche Tätigkeit, wie Augenscheine, Inspektionen (ausgenommen die
@@ -47,12 +47,13 @@ Fr. 8.— für Nebenauslagen für den ganzen Tag;
 Fr. 4.— für Nebenauslagen für den halben Tag.
 
 1 Mit Revisionen vom 23. Januar 2001, 1. Juli 2003, 3. Februar 2004, 16. August 2004, 13. August
-2012 und 17. Dezember 2013.
-2 Titel abgeändert durch StKB vom 1. Juli 2003.
+2012, 17. Dezember 2013 und 16. September 2014.
+2 Titel abgeändert durch StKB vom 1. Juli 2003. Ingress abgeändert durch StKB vom 16. September
+2014.
 3 Abgeändert durch StKB vom 23. Januar 2001 (Inkrafttreten: 1. Januar 2001), 3. Februar 2004 (Inkrafttreten: 1. Januar 2004), 23. Oktober 2007 und 17. Dezember 2013 (lit. a; Inkrafttreten: 1. Januar
 2014).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 
 170.011
 
@@ -97,7 +98,7 @@ e) Die Geltendmachung der Taggelder, Reise- und Logisentschädigungen hat auf
 offiziellem Formular zu erfolgen. Soweit es sich um Entschädigungen von Behörden und Kommissionen handelt, sind sie vom Präsidenten zu visieren.
 f) Eine Entschädigung von anderer Seite schliesst eine gleichartige kantonale Entschädigung aus.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – September 2014
 3
 
 170.011
