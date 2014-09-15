@@ -3,171 +3,134 @@ jurisdiction: "AI"
 number: "142.001"
 title: "Standeskommissionsbeschluss über Niederlassung und Aufenthalt der Schweizerbürger"
 lang: "de"
-version: "2006-09-12"
-source: "https://www.lexfind.ch/tolv/4685/de"
+version: "2014-09-16"
+source: "https://ai.clex.ch/api/de/texts_of_law/142.001/versions/1513/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1299"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-1
-
 142.001
 
-Standeskommissionsbeschluss
-über Niederlassung
-und Aufenthalt der Schweizerbürger
-vom 21. Juni 1994 1
+Standeskommissionsbeschluss über Niederlassung und Aufenthalt der Schweizerbürger
+
+vom 21.06.1994 (Stand 16.09.2014)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 14 und Art. 30 Abs. 6 der Kantonsverfassung vom 24. Wintermonat
-1872, 2
+
+gestützt auf Art. 30 Abs. 6 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
-Art. 1
-Über sämtliche meldepflichtigen Personen sowie über Bürger * , die ihren Heimatschein in der Heimatgemeinde hinterlegt haben, ist im innern Landesteil und in Oberegg von der Einwohnerkontrolle Appenzell bzw. der Bezirksverwaltung Oberegg ein
-Register zu führen.
-1
 
-Einwohnerkontrolle
+###### Art. 1 Einwohnerkontrolle
 
-2
+<sup>1</sup> Über sämtliche meldepflichtigen Personen sowie über Bürger[^1], die ihren Heimatschein in der Heimatgemeinde hinterlegt haben, ist im innern Landesteil und in Oberegg von der Einwohnerkontrolle Appenzell bzw. der Bezirksverwaltung Oberegg ein Register zu führen.
 
-Diese Amtsstellen sind auch für die Aufbewahrung und Herausgabe der Schriften
-sowie der Schriftenempfangsscheine zuständig.
-Art. 2 3
-1
+<sup>2</sup> Diese Amtsstellen sind auch für die Aufbewahrung und Herausgabe der Schriften sowie der Schriftenempfangsscheine zuständig.
 
-Wer in einen Bezirk des Kantons zuzieht oder in ihm umzieht, hat sich innert acht
-Tagen bei der Einwohnerkontrolle Appenzell bzw. bei der Bezirksverwaltung Oberegg zu melden.
-2
+###### Art. 2 Meldepflicht
 
-Innert der gleichen Frist hat sich zu melden, wer in einem Landesteil ohne Begründung eines Wohnsitzes einen Beruf oder ein Gewerbe auf eigene Rechnung ausüben oder aufgeben will.
-3
+<sup>1</sup> Wer in einen Bezirk des Kantons zuzieht oder in ihm umzieht, hat sich innert acht Tagen bei der Einwohnerkontrolle Appenzell bzw. bei der Bezirksverwaltung Oberegg zu melden. \*
 
-Wer eine Person unter Gewährung von Kost und Logis in Arbeit nimmt, hat diese
-zu veranlassen, die Schriften rechtzeitig abzugeben.
-4
+<sup>2</sup> Innert der gleichen Frist hat sich zu melden, wer in einem Landesteil ohne Begründung eines Wohnsitzes einen Beruf oder ein Gewerbe auf eigene Rechnung ausüben oder aufgeben will.
 
-Sämtliche kantonalen und kommunalen Amtsstellen sind verpflichtet, Adressänderungen von juristischen und natürlichen Personen der Einwohnerkontrolle Appenzell
-bzw. der Bezirksverwaltung Oberegg zu melden.
+<sup>3</sup> Wer eine Person unter Gewährung von Kost und Logis in Arbeit nimmt, hat diese zu veranlassen, die Schriften rechtzeitig abzugeben.
 
-1 Mit Revisionen vom 25. November 1996, 1. Juli 2003 und 12. September 2006.
-2 Ingress abgeändert durch StKB vom 1. Juli 2003.
-* Der Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-3 Abgeändert (Abs. 1) durch VO über Aufenthalt und Niederlassung der Ausländer vom 25. November
-1996.
+<sup>4</sup> Sämtliche kantonalen und kommunalen Amtsstellen sind verpflichtet, Adressänderungen von juristischen und natürlichen Personen der Einwohnerkontrolle Appenzell bzw. der Bezirksverwaltung Oberegg zu melden.
 
-Meldepflicht
+###### Art. 3 Ausnahmen von der Meldepflicht
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+<sup>1</sup> Nicht meldepflichtig ist, wer
 
-142.001
+- a) sich zu einem besonderen Zweck nicht länger als drei Monate in einem Landesteil aufhalten will;
+- b) sich in Spitalpflege begeben muss;
+- c) in einer Heil-, Erziehungs- oder Strafanstalt untergebracht wird.
 
-2
+###### Art. 4 Schriftenhinterlegung
 
-Art. 3
-Ausnahmen von
-der Meldepflicht
+<sup>1</sup> Wer sich mit der Absicht dauernden Verbleibens in einem Bezirk niederlässt, hat seinen Heimatschein gegen Aushändigung eines Schriftenempfangsscheines zu hinterlegen und das Familienbüchlein vorzuweisen.
 
-Nicht meldepflichtig ist, wer
-a) sich zu einem besonderen Zweck nicht länger als drei Monate in einem Landesteil aufhalten will;
-b) sich in Spitalpflege begeben muss;
-c) in einer Heil-, Erziehungs- oder Strafanstalt untergebracht wird.
-Art. 4 1
+<sup>2</sup> Wer sich vorübergehend in einem Landesteil aufhält oder wer die wöchentliche Freizeit regelmässig bei Angehörigen in einer anderen Gemeinde verbringt, hat seinen Heimatausweis gegen Aushändigung eines Schriftenempfangsscheines zu hinterlegen.
 
-Schriftenhinterlegung
+<sup>3</sup> Unmündige, die bei ihren Eltern bzw. beim Inhaber der elterlichen Sorge leben und das gleiche Bürgerrecht wie diese besitzen, müssen in der Regel keine Ausweisschriften hinterlegen. \*
 
-1
+<sup>4</sup> Im Jahr, in dem Jugendliche das 18. Altersjahr vollenden, haben sie innert 30 Tagen nach der Aufforderung durch die Einwohnerkontrolle eigene Ausweisschriften zu hinterlegen.
 
-Wer sich mit der Absicht dauernden Verbleibens in einem Bezirk niederlässt, hat
-seinen Heimatschein gegen Aushändigung eines Schriftenempfangsscheines zu
-hinterlegen und das Familienbüchlein vorzuweisen.
-2
+###### Art. 5 Schriftenrückgabe
 
-Wer sich vorübergehend in einem Landesteil aufhält oder wer die wöchentliche
-Freizeit regelmässig bei Angehörigen in einer anderen Gemeinde verbringt, hat seinen Heimatausweis gegen Aushändigung eines Schriftenempfangsscheines zu hinterlegen.
-3
+<sup>1</sup> Beim Wegzug aus einem Landesteil sind die hinterlegten Schriften gegen Rückgabe des Schriftenempfangsscheines auszuhändigen.
 
-Unmündige, die bei ihren Eltern bzw. beim Inhaber der elterlichen Sorge leben und
-das gleiche Bürgerrecht wie diese besitzen, müssen in der Regel keine Ausweisschriften hinterlegen.
-4
+<sup>2</sup> Über Personen, gegen die ein Strafverfahren geführt wird, kann auf Verlangen der Strafverfolgungsbehörden eine Schriftensperre verfügt werden.
 
-Im Jahr, in dem Jugendliche das 18. Altersjahr vollenden, haben sie innert 30 Tagen nach der Aufforderung durch die Einwohnerkontrolle eigene Ausweisschriften
-zu hinterlegen.
-Art. 5
-Schriftenrückgabe
+###### Art. 6 Heimatschein
 
-1
+<sup>1</sup> Wer sich ausserhalb seiner Heimatgemeinde niederlassen will, hat Anspruch auf die Ausstellung eines Heimatscheines.
 
-Beim Wegzug aus einem Landesteil sind die hinterlegten Schriften gegen Rückgabe des Schriftenempfangsscheines auszuhändigen.
-2
+<sup>2</sup> Mit dem Heimatschein erklärt die Heimatgemeinde, dass der Inhaber ihr Bürger ist.
 
-Über Personen, gegen die ein Strafverfahren geführt wird, kann auf Verlangen der
-Strafverfolgungsbehörden eine Schriftensperre verfügt werden.
-Art. 6
-Heimatschein
+###### Art. 7 Heimatausweis
 
-1
+<sup>1</sup> Personen, die sich vorübergehend ausserhalb des Landesteils, wo sie den zivilrechtlichen Wohnsitz begründen, aufhalten wollen, kann ein befristeter Heimatausweis abgegeben werden. Darin erklärt die zuständige Amtsstelle, dass der Heimatschein bei ihr hinterlegt ist. Der Heimatausweis ist in der Regel auf ein Jahr befristet. Für die Anmeldung eines Gewerbes wird der Heimatausweis unbefristet ausgestellt.
 
-Wer sich ausserhalb seiner Heimatgemeinde niederlassen will, hat Anspruch auf
-die Ausstellung eines Heimatscheines.
-2
+###### Art. 8 Umwandlung der zivilrechtlichen Wohnsitznahme (Niederlassung) in Wochenaufenthalt
 
-Mit dem Heimatschein erklärt die Heimatgemeinde, dass der Inhaber ihr Bürger ist.
-Art. 7
+<sup>1</sup> Die zivilrechtliche Wohnsitznahme (Niederlassung) kann nur in Wochenaufenthalt umgewandelt werden, wenn sich die persönlichen Verhältnisse wesentlich geändert haben.
 
-Heimatausweis
+###### Art. 9 Bereinigung des Registers
 
-Personen, die sich vorübergehend ausserhalb des Landesteils, wo sie den zivilrechtlichen Wohnsitz begründen, aufhalten wollen, kann ein befristeter Heimatausweis abgegeben werden. Darin erklärt die zuständige Amtsstelle, dass der Heimatschein bei ihr hinterlegt ist. Der Heimatausweis ist in der Regel auf ein Jahr
-1 Abgeändert (Abs. 3) durch StKB vom 12. September 2006.
+<sup>1</sup> Die Einwohnerkontrolle löscht in ihrem Register die Angaben über eine Person:
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-3
+- a) die sich abgemeldet hat oder verstorben ist;
+- b) deren Heimatausweis ungültig geworden und innert einer Frist von zwei Monaten nicht erneuert worden ist;
+- c) die sich seit wenigstens drei Monaten nicht mehr im Landesteil aufgehalten hat, wenn anzunehmen ist, dass der Wegzug endgültig ist.
 
-142.001
+###### Art. 10 \* …
 
-befristet. Für die Anmeldung eines Gewerbes wird der Heimatausweis unbefristet
-ausgestellt.
-Art. 8
-Die zivilrechtliche Wohnsitznahme (Niederlassung) kann nur in Wochenaufenthalt
-umgewandelt werden, wenn sich die persönlichen Verhältnisse wesentlich geändert
-haben.
+###### Art. 11 \* …
 
-Umwandlung der
-zivilrechtlichen
-Wohnsitznahme
-(Niederlassung) in
-Wochenaufenthalt
+###### Art. 12 Gebühren
 
-Art. 9
-Die Einwohnerkontrolle löscht in ihrem Register die Angaben über eine Person:
-a) die sich abgemeldet hat oder verstorben ist;
-b) deren Heimatausweis ungültig geworden und innert einer Frist von zwei Monaten nicht erneuert worden ist;
-c) die sich seit wenigstens drei Monaten nicht mehr im Landesteil aufgehalten hat,
-wenn anzunehmen ist, dass der Wegzug endgültig ist.
+<sup>1</sup> Die Gebühren richten sich nach der Verordnung betreffend die Gebühren der kantonalen Verwaltung und der Rechtspflege.
 
-Bereinigung des
-Registers
+###### Art. 13 Strafbestimmung
 
-Art. 10 - Art. 11 1
-Art. 12
-Die Gebühren richten sich nach der Verordnung betreffend die Gebühren der kantonalen Verwaltung und der Rechtspflege.
+<sup>1</sup> Wer den Vorschriften über die Meldepflicht und die Hinterlegung von Schriften mit vorgängiger, schriftlicher Aufforderung zuwiderhandelt, wird von der mit der Führung der Einwohnerkontrolle beauftragten Behörde mit einer Busse bis Fr. 2000.-- bestraft.
 
-Gebühren
+###### Art. 14 \* …
 
-Art. 13
-Wer den Vorschriften über die Meldepflicht und die Hinterlegung von Schriften mit
-vorgängiger, schriftlicher Aufforderung zuwiderhandelt, wird von der mit der Führung
-der Einwohnerkontrolle beauftragten Behörde mit einer Busse bis Fr. 2000.— bestraft.
+###### Art. 15 Schlussbestimmung
 
-Strafbestimmung
+<sup>1</sup> Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
-Art. 14 2
-Art. 15 3
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
+<sup>2</sup> … \*
 
-1 Aufgehoben durch StKB vom 1. Juli 2003.
-2 Aufgehoben durch StKB vom 1. Juli 2003.
-3 Aufgehoben (Abs. 2) durch StKB vom 1. Juli 2003.
+cGS -
 
-Schlussbestimmung
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 21.06.1994 | 21.06.1994 | Erlass | Erstfassung | - |
+| 25.11.1996 | 25.11.1996 | Art. 2 Abs. 1 | geändert | - |
+| 01.07.2003 | 01.07.2003 | Ingress | geändert | - |
+| 01.07.2003 | 01.07.2003 | Art. 10 | aufgehoben | - |
+| 01.07.2003 | 01.07.2003 | Art. 11 | aufgehoben | - |
+| 01.07.2003 | 01.07.2003 | Art. 14 | aufgehoben | - |
+| 01.07.2003 | 01.07.2003 | Art. 15 Abs. 2 | aufgehoben | - |
+| 12.09.2006 | 12.09.2006 | Art. 4 Abs. 3 | geändert | - |
+| 16.09.2014 | 16.09.2014 | Ingress | geändert | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 21.06.1994 | 21.06.1994 | Erstfassung | - |
+| Ingress | 01.07.2003 | 01.07.2003 | geändert | - |
+| Ingress | 16.09.2014 | 16.09.2014 | geändert | - |
+| Art. 2 Abs. 1 | 25.11.1996 | 25.11.1996 | geändert | - |
+| Art. 4 Abs. 3 | 12.09.2006 | 12.09.2006 | geändert | - |
+| Art. 10 | 01.07.2003 | 01.07.2003 | aufgehoben | - |
+| Art. 11 | 01.07.2003 | 01.07.2003 | aufgehoben | - |
+| Art. 14 | 01.07.2003 | 01.07.2003 | aufgehoben | - |
+| Art. 15 Abs. 2 | 01.07.2003 | 01.07.2003 | aufgehoben | - |
+
+[^1]: Der Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
