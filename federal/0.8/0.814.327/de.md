@@ -4,8 +4,8 @@ sr: "0.814.327"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/54"
 title: "Protokoll vom 30. November 1999 zum Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung, betreffend die Verringerung von Versauerung, Eutrophierung und bodennahem Ozon (mit Anhängen)"
 lang: "de"
-version: "2013-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20130605/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-54-20130605-de-pdf-a.pdf"
+version: "2014-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20140918/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-54-20140918-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -71,12 +71,11 @@ in dem Bewusstsein, dass es Techniken und Verfahren zur Verringerung der Emissio
 entschlossen, Massnahmen zur Vorbeugung, Verhinderung oder Minimierung der
 Emissionen dieser Stoffe unter Berücksichtigung des Vorsorgegrundsatzes nach
 Grundsatz 15 der Erklärung von Rio zu Umwelt und Entwicklung zu treffen;
-in Bekräftigung dessen, dass die Staaten nach der Charta der Vereinten Nationen3
-und den Grundsätzen des Völkerrechts das souveräne Recht haben, ihre eigenen
-Naturschätze gemäss ihrer eigenen Umwelt- und Entwicklungspolitik zu nutzen,
-sowie die Pflicht, dafür zu sorgen, dass durch Tätigkeiten, die innerhalb ihres Hoheitsbereichs oder unter ihrer Kontrolle ausgeübt werden, der Umwelt in anderen
-Staaten oder Gebieten ausserhalb der nationalen Hoheitsbereiche kein Schaden
-zugefügt wird;
+in Bekräftigung dessen, dass die Staaten nach der Charta der Vereinten Nationen3 und
+den Grundsätzen des Völkerrechts das souveräne Recht haben, ihre eigenen Naturschätze gemäss ihrer eigenen Umwelt- und Entwicklungspolitik zu nutzen, sowie die
+Pflicht, dafür zu sorgen, dass durch Tätigkeiten, die innerhalb ihres Hoheitsbereichs
+oder unter ihrer Kontrolle ausgeübt werden, der Umwelt in anderen Staaten oder
+Gebieten ausserhalb der nationalen Hoheitsbereiche kein Schaden zugefügt wird;
 im Bewusstsein der Notwendigkeit eines kosteneffizienten regionalen Konzepts zur
 Bekämpfung der Luftverunreinigung, bei dem die Unterschiede bezüglich der Auswirkungen und der Minderungskosten zwischen den einzelnen Staaten berücksichtigt
 werden;
@@ -91,6 +90,7 @@ Kenntnisse und Daten über Emissionen, atmosphärische Prozesse und Auswirkungen
 dieser Stoffe auf die menschliche Gesundheit und die Umwelt sowie die Kosten für
 ihre Minderung und in der Erkenntnis der Notwendigkeit der Vertiefung dieses
 Wissens und der Fortsetzung der wissenschaftlichen und technischen Zusammenarbeit zur Förderung des Verständnisses dieser Fragen;
+
 3
 
 2
@@ -324,8 +324,9 @@ deren gesamte Landfläche mehr als 2 Millionen Quadratkilometer beträgt;
 b)
 
 deren jährliche Emissionen von Schwefel, Stickstoffoxiden, Ammoniak
-und/oder flüchtigen organischen Verbindungen, die zur Versauerung, Eutrophierung oder Ozonbildung in Gebieten unter der Hoheitsgewalt einer oder
-mehrerer anderer Vertragsparteien beitragen, vor allem aus einem Gebiet
+und/oder flüchtigen organischen Verbindungen, die zur Versauerung,
+Eutrophierung oder Ozonbildung in Gebieten unter der Hoheitsgewalt einer
+oder mehrerer anderer Vertragsparteien beitragen, vor allem aus einem Gebiet
 unter ihrer Hoheitsgewalt stammen, das in Anhang III als PEMA aufgeführt
 ist, und die hierüber nach Buchstabe c entsprechende Unterlagen vorgelegt
 hat;
@@ -929,192 +930,116 @@ Geschehen zu Göteborg (Schweden) am 30. November 1999.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang I10
+Anhang I
 
 Kritische Eintragsraten und Konzentrationen
 I. Kritische Eintragsraten für Versauerung
 A. Für Vertragsparteien innerhalb des geographischen
 Anwendungsbereichs des EMEP
 1. Die Ermittlung der kritischen Eintragsraten (im Sinne des Art. 1) im Hinblick auf
-den Säuregehalt von Ökosystemen erfolgt nach dem Manual on Methodologies and
-Criteria for Modelling and Mapping Critical Loads and Levels and Air Pollution
-Effects, Risks and Trends. Sie stellen die Höchstmenge der von einem Ökosystem
-langfristig ohne Schädigung tolerierbaren Deposition mit versauernder Wirkung dar.
-Bei den stickstoffbezogenen kritischen Säureeintragsraten werden auch die Stickstoff
-entziehenden Prozesse innerhalb des Ökosystems (z. B. Aufnahme durch Pflanzen)
-berücksichtigt. Die schwefelbezogenen kritischen Säureeintragsraten sind Eintragsraten, die – auf lange Sicht – keine schädlichen Auswirkungen auf die Struktur und
-die Funktionen eines Ökosystems haben. Bei einer kombinierten schwefel- und
-stickstoffbezogenen kritischen Säureeintragsrate wird Stickstoff nur dann berücksichtigt, wenn die Stickstoffdeposition grösser ist als die Stickstoff entziehenden
-Prozesse im Ökosystem wie zum Beispiel die Aufnahme durch die Vegetation. Alle
-von den Vertragsparteien gemeldeten und vom Exekutivorgan des Übereinkommens
-genehmigten kritischen Eintragsraten werden zusammengefasst und für die integrierte Bewertungsmodellierung verwendet, um bei der Festlegung der Emissionsreduktionsverpflichtungen in Anhang II als Richtschnur zu dienen.
+den Säuregehalt von Ökosystemen erfolgt nach dem «Manual on methodologies and
+criteria for mapping critical levels/loads and geographical areas where they are
+exceeded». Sie stellen die Höchstmenge der von einem Ökosystem langfristig ohne
+Schädigung tolerierbaren Deposition mit versauernder Wirkung dar. Bei den stickstoffbezogenen kritischen Säureeintragsraten werden auch die Stickstoff entziehenden Prozesse innerhalb des Ökosystems (z. B. Aufnahme durch Pflanzen) berücksichtigt. Bei den schwefelbezogenen kritischen Säureeintragsraten ist dies nicht der
+Fall. Bei einer kombinierten schwefel- und stickstoffbezogenen kritischen Säureeintragsrate wird Stickstoff nur dann berücksichtigt, wenn die Stickstoffdeposition
+grösser ist als die Stickstoff entziehenden Prozesse im Ökosystem. Alle von den
+Vertragsparteien gemeldeten kritischen Eintragsraten werden zusammengefasst und
+für die integrierte Bewertungsmodellierung verwendet, um bei der Festlegung der
+Emissionshöchstmengen in Anhang II als Richtschnur zu dienen.
 
 B. Für Vertragsparteien in Nordamerika
-2. In Kanada werden die für die Säuredeposition relevanten kritischen Eintragsraten
-und die geographischen Räume, in denen diese überschritten werden, für die Seen und
-die Waldökosysteme des Hochlandes anhand von ähnlichen wissenschaftlichen
-Methoden und Kriterien ermittelt und kartographiert, wie sie in dem aufgrund des
-Übereinkommens erarbeiteten Manual on Methodologies and Criteria for Modelling
-and Mapping Critical Loads and Levels and Air Pollution Effects, Risks and Trends
-beschrieben sind. Die Werte der kritischen Einträge für die Gesamtheit der Schwefelund Stickstoffdepositionen sowie die Höhe der Überschreitungen wurden für ganz
-Kanada (südlich des 60. nördlichen Breitengrades) kartographiert und werden in
-Säureäquivalenten pro Hektare und Jahr (eq/ha/a) ausgedrückt (Canadian Acid
-Deposition Science Assessment 2004 / Wissenschaftliche Beurteilung der Säuredeposition in Kanada, 2004; Kanadischer Umweltministerrat 2008). Die Provinz
-Alberta hat zudem die in Europa für die potentielle Azidität verwendeten generischen
-Klassierungssysteme für kritische Eintragsraten angepasst, um die Böden zu bestimmen, die bezüglich der Säuredeposition als empfindlich, mässig empfindlich oder
-unempfindlich einzustufen sind. Dabei wurden für jede Bodenkategorie kritische
-10
+2. Für Ostkanada sind die kritischen Schwefel- und Stickstoffeintragsraten für
+Waldökosysteme anhand ähnlicher wissenschaftlicher Methoden und Kriterien
+ermittelt worden («1997 Canadian Acid Rain Assessment»; kanadische Erhebung von
+1997 zum sauren Regen) wie in dem «Manual on methodologies and criteria for
+mapping critical levels/loads and geographical areas where they are exceeded». In
+Ostkanada werden die kritischen Eintragsraten für Versauerung (im Sinne des Art. 1)
+als Sulfat im Niederschlag in kg/ha/a ausgedrückt. Alberta in Westkanada, wo die
+Depositionsraten derzeit unter den ökologischen Grenzen liegen, hat die in Europa für
+die potentielle Azidität verwendeten generischen Klassierungssysteme für kritische
+Eintragsraten übernommen. Die potentielle Azidität wird durch Subtrahieren der
+Gesamtdeposition (nass und trocken) basischer Kationen von den Schwefel- und
+Stickstoffeinträgen bestimmt. Zusätzlich zu den kritischen Eintragsraten für die
+potentielle Azidität hat Alberta zur Verminderung der säurebildenden Emissionen
+Ziel- und Überwachungswerte für Eintragsraten festgelegt.
+3. Für die Vereinigten Staaten von Amerika werden die Auswirkungen der Versauerung anhand einer Bewertung der Empfindlichkeit von Ökosystemen, der Gesamtmenge der in die Ökosysteme eingetragenen Verbindungen mit versauernder Wirkung und der mit den Stickstoff entziehenden Prozessen in den Ökosystemen
+verbundenen Unsicherheiten abgeschätzt.
 
 18
-
-Bereinigt gemäss Beschluss 2012/1 vom 4. Mai 2012, in Kraft seit 5. Juni 2013
-(AS 2014 3609).
 
 Verringerung von Versauerung, Eutrophierung und bodennahem Ozon. Prot.
 
 0.814.327
 
-Eintragsraten, sowie Ziel- und Überwachungswerte für Eintragsraten definiert, und
-wo nötig werden Lenkungsmassnahmen gemäss dem Alberta Acid Deposition
-Management Framework vorgeschrieben.
-3. Diese Einträge und Auswirkungen werden bei den integrierten Bewertungsaktivitäten, einschliesslich der Bereitstellung von Daten im Rahmen der internationalen
-Anstrengungen zur Beurteilung der Reaktion der Ökosysteme auf den Eintrag von
-Verbindungen mit versauernder Wirkung, berücksichtigt und dienen bei der Festlegung der in Anhang II angegebenen Emissionsreduktionsverpflichtungen Kanadas als
-Richtschnur.
-4. Für die Vereinigten Staaten von Amerika werden die Auswirkungen der Versauerung durch die Untersuchung der Sensitivität und der Reaktion der Ökosysteme auf
-den Eintrag von Verbindungen mit versauernder Wirkung anhand von durch
-Peer-Reviews validierten wissenschaftlichen Methoden und Kriterien und unter
-Berücksichtigung der mit dem Stickstoffkreislauf innerhalb der Ökosysteme verbundenen Unsicherheiten abgeschätzt. Die schädlichen Auswirkungen auf die Vegetation und die Ökosysteme werden sodann bei der Erarbeitung der sekundären
-nationalen Luftqualitätsnormen für NO2 und SO2 berücksichtigt. Die integrierten
-Bewertungsmodelle und die Luftqualitätsnormen dienen bei der Festlegung der in
-Anhang II angegebenen Emissionsreduktionsverpflichtungen der Vereinigten Staaten
-von Amerika als Richtschnur.
+4. Diese Eintragsraten und Auswirkungen werden für die integrierte Bewertungsmodellierung verwendet und dienen bei der Festlegung der Emissionshöchstmengen
+und/oder -verringerungen für Kanada und die Vereinigten Staaten von Amerika in
+Anhang II als Richtschnur.
 
 II. Kritische Eintragsraten für Stickstoff mit düngender Wirkung
 A. Für Vertragsparteien innerhalb des geographischen
 Anwendungsbereichs des EMEP
 5. Die Ermittlung der kritischen Eintragsraten (im Sinne des Art. 1) im Hinblick
 auf Stickstoffeinträge mit düngender Wirkung (Eutrophierung) erfolgt nach dem
-Manual on Methodologies and Criteria for Modelling and Mapping Critical Loads
-and Levels and Air Pollution Effects, Risks and Trends. Sie stellen die Höchstmenge
-der eutrophierenden Stickstoffdeposition dar, die – langfristig – keine schädlichen
-Auswirkungen auf die Struktur und die Funktionen eines Ökosystems hat. Alle von
-den Vertragsparteien gemeldeten kritischen Eintragsraten werden zusammengefasst
-und für die integrierte Bewertungsmodellierung verwendet, um bei der Festlegung der
-Emissionsreduktionsverpflichtungen in Anhang II als Richtschnur zu dienen.
+«Manual on methodologies and criteria for mapping critical levels/loads and geographical areas where they are exceeded». Sie stellen die Höchstmenge der von
+einem Ökosystem langfristig ohne Schädigung tolerierbaren eutrophierenden
+Stickstoffdeposition dar. Alle von den Vertragsparteien gemeldeten kritischen Eintragsraten werden zusammengefasst und für die integrierte Bewertungsmodellierung
+verwendet, um bei der Festlegung der Emissionshöchstmengen in Anhang II als
+Richtschnur zu dienen.
 
-B. Für Vertragsparteien in Nordamerika
-5bis. Für die Vereinigten Staaten von Amerika werden die Auswirkungen von Stickstoff mit düngender Wirkung (Eutrophierung) auf die Ökosysteme abgeschätzt,
-indem die Sensitivität und die Reaktion der Ökosysteme auf die Einträge von Stickstoffverbindungen anhand von durch Peer-Reviews validierten wissenschaftlichen
-Methoden und Kriterien und unter Berücksichtigung der mit dem Stickstoffkreislauf
-innerhalb der Ökosysteme verbundenen Unsicherheiten bestimmt werden. Die
-schädlichen Auswirkungen auf die Vegetation und die Ökosysteme werden sodann
-bei der Erarbeitung der sekundären nationalen Luftqualitätsnormen für NO2 und SO2
+III. Kritische Konzentrationen für Ozon
+A. Für Vertragsparteien innerhalb des geographischen
+Anwendungsbereichs des EMEP
+6. Die Ermittlung der kritischen Konzentrationen (im Sinne des Art. 1) für Ozon
+erfolgt zum Schutz von Pflanzen nach dem «Manual on methodologies and criteria for
+mapping critical levels/loads and geographical areas where they are exceeded». Sie
+werden als kumulative Exposition oberhalb eines Schwellenwerts der Ozonkonzentration von 40 ppb (parts per billion by volume) ausgedrückt. Dieser Expositionsindex wird als AOT40 (accumulated exposure over a threshold of 40 ppb =
+akkumulierte Exposition über einem Schwellenwert von 40 ppb) bezeichnet. Der
+AOT40-Wert wird durch Addieren der Differenz zwischen der stündlichen Konzentration (in ppb) und 40 ppb für jede Stunde berechnet, in der die Konzentration
+40 ppb überschreitet.
+7. Die langfristige kritische Ozonkonzentration für landwirtschaftliche Kulturen bei
+einem AOT40 von 3.000 ppb.h für Mai–Juli (als typische Vegetationsperiode verwendet) und während der Stunden mit Tageslicht wurde zur Bestimmung von gefährdeten Gebieten herangezogen, in denen die kritische Konzentration überschritten
+wird. In der für dieses Protokoll durchgeführten Berechnung mit dem integrierten
+Bewertungsmodell wurde als Richtschnur für die Festlegung der Emissionshöchstmengen in Anhang II eine bestimmte Verringerung der Überschreitungen
+angestrebt. Die langfristige kritische Ozonkonzentration für landwirtschaftliche
+Kulturen wird auch als Grundlage für den Schutz anderer Pflanzen wie etwa Bäume
+und die natürliche Vegetation betrachtet. Derzeit werden weitere wissenschaftliche
+Untersuchungen durchgeführt, um eine differenziertere Interpretation der Folgen von
+
 19
 
 0.814.327
 
 Schutz des ökologischen Gleichgewichts
 
-berücksichtigt. Die integrierten Bewertungsmodelle und die Luftqualitätsnormen
-dienen bei der Festlegung der in Anhang II angegebenen Emissionsreduktionsverpflichtungen der Vereinigten Staaten von Amerika als Richtschnur.
-
-III. Kritische Konzentrationen für Ozon
-A. Für Vertragsparteien innerhalb des geographischen
-Anwendungsbereichs des EMEP
-6. Die kritischen Belastungswerte (im Sinne des Art. 1) von Ozon werden festgelegt,
-um die Pflanzen gemäss dem aufgrund des Übereinkommens erarbeiteten Manual on
-Methodologies and Criteria for Modelling and Mapping Critical Loads and Levels
-and Air Pollution Effects, Risks and Trends zu schützen. Sie werden in Form von
-kumulativen Werten – entweder von stomatären Flüssen oder von Konzentrationen
-auf Bestandshöhe der Vegetationsdecke – ausgedrückt. Die kritischen Belastungswerte basieren vorzugsweise auf stomatären Flüssen, da diese aus biologischer Sicht
-als aussagekräftiger gelten, weil sie die verändernde Wirkung von klima-, boden- und
-pflanzenbezogenen Faktoren auf die Ozonaufnahme durch die Vegetation berücksichtigen.
-7. Kritische Belastungswerte wurden für eine Anzahl von Kulturpflanzen, die
-(semi-)natürliche Vegetation und bestimmte Arten von Waldbäumen berechnet. Die
-berücksichtigten kritischen Belastungswerte stehen im Zusammenhang mit den
-wichtigsten ökologischen Auswirkungen (wie zum Beispiel Abnahme der Sicherheit
-bei der Nahrungsmittelversorgung, verminderte Speicherung von Kohlenstoff in der
-lebenden Biomasse der Bäume und weitere schädliche Auswirkungen auf Wald- und
-andere (semi-)natürliche Ökosysteme.
-8. Die für die menschliche Gesundheit kritische Ozonkonzentration wird gemäss den
-Luftqualitätsrichtlinien der Weltgesundheitsorganisation bestimmt, um die menschliche Gesundheit vor einer ganzen Reihe von gesundheitlichen Folgen zu schützen,
-einschliesslich des erhöhten Risikos eines vorzeitigen Todes und von Erkrankungen.
+Überschreitungen der kritischen Ozonkonzentrationen für die Vegetation zu ermöglichen.
+8. Als kritische Ozonkonzentration für die menschliche Gesundheit gilt die Ozonkonzentration von 120 µg/m3 als 8-Stunden-Mittelwert aus der Luftqualitätsrichtlinie
+der Weltgesundheitsorganisation. In Zusammenarbeit mit dem Regionalbüro der
+Weltgesundheitsorganisation für Europa (WHO/EURO) wurde als Ersatz für die
+Luftqualitätsrichtlinie der Weltgesundheitsorganisation eine kritische Konzentration,
+ausgedrückt als AOT60 (akkumulierte Exposition über einem Schwellenwert von
+60 ppb, d. h. 120 µg/m3) und berechnet über einen Zeitraum von einem Jahr, für die
+Berechnung mit dem integrierten Bewertungsmodell festgelegt. Diese wurde zur
+Bestimmung gefährdeter Gebiete herangezogen, in denen die kritische Konzentration
+überschritten wird. In der für dieses Protokoll durchgeführten Berechnung mit dem
+integrierten Bewertungsmodell wurde als Richtschnur für die Festlegung der Emissionshöchstmengen in Anhang II eine bestimmte Verringerung dieser Überschreitungen angestrebt.
 
 B. Für Vertragsparteien in Nordamerika
-9. Im Fall von Kanada geht man davon aus, dass es keinen Schwellenwert gibt, unter
-dem das Ozon keine Auswirkungen auf die menschliche Gesundheit hat. Anders
-ausgedrückt: schädliche Auswirkungen wurden bei allen in Kanada gemessenen
-Ozonkonzentrationen beobachtet. Die für Ozon festgelegte kanadische Norm hat zum
-Ziel, die auf nationaler Ebene wie auch auf Ebene der einzelnen Behörden unternommenen Anstrengungen zur Luftreinhaltung zu unterstützen, um die Auswirkungen auf die menschliche Gesundheit und die Umwelt signifikant zu reduzieren.
-10. Für die Vereinigten Staaten von Amerika werden die kritischen Konzentrationen
-in Form von primären und sekundären nationalen Luftqualitätsnormen ausgedrückt,
-um die Gesundheit der Bevölkerung mit einem angemessenen Sicherheitsspielraum
-und das Gemeinwohl, einschliesslich der Vegetation, vor allen bekannten oder zu
-erwartenden nachteiligen Auswirkungen zu schützen. Integrierte Bewertungsmodellierung und die Luftqualitätsnormen dienen als Richtschnur für die Festlegung der
+9. Für Kanada werden die kritischen Ozonkonzentrationen zum Schutz der menschlichen Gesundheit und der Umwelt bestimmt und zur Festlegung eines gesamtkanadischen Ozongrenzwerts herangezogen. Die Emissionshöchstmengen in Anhang II
+werden entsprechend dem Anspruchsgrad festgelegt, der zur Einhaltung des gesamtkanadischen Ozongrenzwerts erforderlich ist.
+10. Für die Vereinigten Staaten von Amerika werden die kritischen Ozonkonzentrationen bestimmt, um die Gesundheit der Bevölkerung mit einem angemessenen
+Sicherheitsspielraum und das Gemeinwohl vor allen bekannten oder zu erwartenden
+nachteiligen Auswirkungen zu schützen, und werden zur Festlegung einer nationalen
+Luftqualitätsnorm herangezogen. Integrierte Bewertungsmodellierung und die
+Luftqualitätsnorm dienen als Richtschnur für die Festlegung der Emissionshöchstmengen und/oder -verringerungen für die Vereinigten Staaten von Amerika in
+Anhang II.
+
 20
 
-Verringerung von Versauerung, Eutrophierung und bodennahem Ozon. Prot.
-
-0.814.327
-
-Emissionsreduktionsverpflichtungen der Vereinigten Staaten von Amerika in Anhang II.
-
-IV. Kritische Konzentrationen für Feinstaub
-A. Für Vertragsparteien innerhalb des geographischen
-Anwendungsbereichs des EMEP
-11. Die für die menschliche Gesundheit kritische Feinstaubkonzentration wird
-gemäss den Luftqualitätsrichtlinien der WHO aufgrund der Massenkonzentration von
-PM2,5 bestimmt. Die Umsetzung der in den Richtlinien festgelegten Konzentration
-dürfte die Gesundheitsrisiken wirksam vermindern. Die langfristige PM2,5-Konzentration, ausgedrückt als Jahresmittelwert, verhält sich proportional zum Gesundheitsrisiko, einschliesslich der Verringerung der Lebenserwartung. Dieser Indikator
-wird in der integrierten Bewertungsmodellierung verwendet, um Zielvorgaben für die
-Reduktion der Emissionen festzulegen. Neben dem in den Richtlinien angegebenen
-Jahresmittelwert ist eine kurzfristige Konzentration (24-Stunden-Mittelwert) definiert, um den Schutz vor Schadstoffbelastungsspitzen zu gewährleisten, die einen
-erheblichen Einfluss auf die Morbidität oder die Sterblichkeit haben.
-
-B. Für Vertragsparteien in Nordamerika
-12. Im Fall von Kanada geht man davon aus, dass es keinen Schwellenwert gibt,
-unter dem die Feinstaubbelastung keine Auswirkungen auf die menschliche Gesundheit hat. Anders ausgedrückt: schädliche Auswirkungen auf die Gesundheit
-wurden bei allen in Kanada beobachteten Feinstaubkonzentrationen festgestellt. Die
-kanadische Norm für Feinstaub wurde mit dem Ziel festgelegt, die auf nationaler
-Ebene wie auch auf Ebene der einzelnen Behörden unternommenen Anstrengungen
-zur Luftreinhaltung zu unterstützen, um die Auswirkungen auf die menschliche
-Gesundheit und die Umwelt signifikant zu reduzieren.
-13. Für die Vereinigten Staaten von Amerika werden die kritischen Konzentrationen
-in Form von primären und sekundären nationalen Luftqualitätsnormen für Feinstaub
-ausgedrückt, um die Gesundheit der Bevölkerung mit einem angemessenen Sicherheitsspielraum und das Gemeinwohl (einschliesslich einer ungetrübten Sicht und der
-vom Menschen geschaffenen Materialien) vor allen bekannten oder erwarteten
-nachteiligen Auswirkungen zu schützen. Die integrierten Bewertungsmodelle und die
-Luftqualitätsnormen dienen bei der Festlegung der in Anhang II angegebenen Emissionsreduktionsverpflichtungen der Vereinigten Staaten von Amerika als Richtschnur.
-
-V. Kritische Konzentrationen für Ammoniak
-14. Es werden kritische Konzentrationen (im Sinne des Art. 1) für Ammoniak
-festgelegt, um die Pflanzen nach den Vorgaben des Manual on Methodologies and
-Criteria for Modelling and Mapping Critical Loads and Levels and Air Pollution
-Effects, Risks and Trends zu schützen.
-21
-
-0.814.327
-
-Schutz des ökologischen Gleichgewichts
-
-VI. Zum Schutz von Materialien akzeptable Konzentrationen
-von Luftschadstoffen
-15. Es werden akzeptable Konzentrationen von säurebildenden Schadstoffen, von
-Ozon und Feinstaub festgelegt, um den Schutz von Materialien und des Kulturerbes
-gemäss dem aufgrund des Übereinkommens erarbeiteten Manual on Methodologies
-and Criteria for Modelling and Mapping Critical Loads and Levels and Air Pollution
-Effects, Risks and Trends zu gewährleisten. Die akzeptablen Schadstoffkonzentrationen stellen die maximale Exposition dar, der ein Material langfristig standhalten
-kann, ohne dass Schäden auftreten, die über die als Zielwerte spezifizierten Korrosionsraten hinausgehen. Diese Schäden, die sich anhand der verfügbaren Dosis-Wirkungs-Funktionen berechnen lassen, sind auf mehrere Schadstoffe zurückzuführen, die je nach Material auf unterschiedliche Weise zusammenwirken: Säure
-(Schwefeldioxid [SO2], Salpetersäure [HNO3]), Ozon und Feinstaub.
-
-22
-
 0.814.327
 
 Verringerung von Versauerung, Eutrophierung und bodennahem Ozon. Prot.
 
-Anhang II11
+Anhang II10
 
 Emissionshöchstmengen
 Die Emissionshöchstmengen in den folgenden Tabellen beziehen sich auf Artikel 3
@@ -1149,7 +1074,7 @@ Polen
 Portugal
 Republik Moldau
 Rumänien
-11
+10
 
 Emissionsmengen
 1980
@@ -1267,7 +1192,7 @@ Emissionsverringerungen für 2010
 
 Fassung gemäss Anpassung, in Kraft seit 24. April 2006 (AS 2006 1885).
 
-23
+21
 
 0.814.327
 
@@ -1293,7 +1218,7 @@ a
 b
 c
 
-24
+22
 
 Schutz des ökologischen Gleichgewichts
 
@@ -1549,7 +1474,7 @@ Ungarn
 –61 %
 –35 %
 –17 %
-25
+23
 
 0.814.327
 
@@ -1671,7 +1596,7 @@ Kroatien
 –10 %
 –19 %
 
-26
+24
 
 Verringerung von Versauerung, Eutrophierung und bodennahem Ozon. Prot.
 
@@ -1790,19 +1715,21 @@ für 2010
 
 Die Zahlen betreffen den europäischen Teil innerhalb des EMEP Gebiets.
 
-27
-
-0.814.327
-
-Schutz des ökologischen Gleichgewichts
-
 Tabelle 4
 Emissionshöchstmengen für flüchtige organische Verbindungen
 (kt VOC pro Jahr)
 Vertragspartei
 
+Armenien
+Belarus
+Belgien
+
 Emissionsmengen
 1990
+
+81
+533
+324
 
 Emissionshöchstmengen 2010
 
@@ -1811,77 +1738,103 @@ Emissionsverringerungen
 für 2010
 (Basisjahr 1990)
 
-Armenien
-Belarus
-Belgien
-Bulgarien
-Dänemark
-Deutschland
-Finnland
-Frankreich
-Griechenland
-Irland
-Italien
-Kanadaa
-Kroatien
-Lettland
-Liechtenstein
-Litauen
-Luxemburg
-Niederlande
-Norwegen
-Österreich
-Polen
-Portugal
-Republik Moldau
-Rumänien
-Russische Föderationb
-PEMA
-Schweden
-Schweiz
-Slowakei
-Slowenien
-Spanienb
-Tschechische Republik
-Ukraine
-
-81
-533
-324
-217
-178
-3 195
-209
-2 957
-373
-197
-2 213
-2 880
-105
-152
-1,56
-103
-20
-502
-310
-351
-831
-640
-157
-616
-3 566
-203
-526
-292
-149
-42
-1 094
-435
-1 369
-
 81
 309
 144
+
+0%
+–42 %
+–56 %
+25
+
+0.814.327
+
+Vertragspartei
+
+Schutz des ökologischen Gleichgewichts
+
+Emissionsmengen
+1990
+
+Bulgarien
+217
+Dänemark
+178
+Deutschland
+3 195
+Finnland
+209
+Frankreich
+2 957
+Griechenland
+373
+Irland
+197
+Italien
+2 213
+Kanadaa
+2 880
+Kroatien
+105
+Lettland
+152
+Liechtenstein
+1,56
+Litauen
+103
+Luxemburg
+20
+Niederlande
+502
+Norwegen
+310
+Österreich
+351
+Polen
+831
+Portugal
+640
+Republik Moldau
+157
+Rumänien
+616
+Russische Föderationb
+3 566
+PEMA
+203
+Schweden
+526
+Schweiz
+292
+Slowakei
+149
+Slowenien
+42
+Spanienb
+1 094
+Tschechische Republik
+435
+Ukraine
+1 369
+Ungarn
+205
+Vereinigte Staaten von
+Amerikac
+Vereinigtes Königreich
+2 555
+Zypern
+18
+Europäische Gemeinschaft 15 353
+
+26
+
+Emissionshöchstmengen 2010
+
+Prozentuale
+Emissionsverringerungen
+für 2010
+(Basisjahr 1990)
+
 185
 85
 995
@@ -1891,9 +1844,6 @@ Ukraine
 55
 1159
 
-0%
-–42 %
-–56 %
 –15 %
 –52 %
 –69 %
@@ -1937,6 +1887,7 @@ Ukraine
 669
 220
 797
+137
 
 –19 %
 –54 %
@@ -1946,41 +1897,6 @@ Ukraine
 –39 %
 –49 %
 –42 %
-
-28
-
-Verringerung von Versauerung, Eutrophierung und bodennahem Ozon. Prot.
-
-Vertragspartei
-
-Emissionsmengen
-1990
-
-Ungarn
-205
-Vereinigte Staaten von
-Amerikac
-Vereinigtes Königreich
-2 555
-Zypern
-18
-Europäische Gemeinschaft 15 353
-a
-
-b
-c
-
-Emissionshöchstmengen 2010
-
-0.814.327
-
-Prozentuale
-Emissionsverringerungen
-für 2010
-(Basisjahr 1990)
-
-137
-
 –33 %
 
 1200
@@ -1990,6 +1906,27 @@ für 2010
 –53 %
 –22 %
 –57 %
+
+Verringerung von Versauerung, Eutrophierung und bodennahem Ozon. Prot.
+
+Vertragspartei
+
+a
+
+b
+c
+
+Emissionsmengen
+1990
+
+Emissionshöchstmengen 2010
+
+0.814.327
+
+Prozentuale
+Emissionsverringerungen
+für 2010
+(Basisjahr 1990)
 
 Bei der Ratifikation, Annahme oder Genehmigung dieses Prot. oder beim Beitritt zu
 diesem Prot. wird Kanada entweder auf nationaler Ebene oder – sofern es ein PEMA für
@@ -2010,7 +1947,7 @@ der Emissionen flüchtiger organischer Verbindungen. Die Angaben zu Buchstabe b 
 in die Tabelle und die Angaben zu den Buchstaben a, c und d in eine Fussnote zu der
 Tabelle aufgenommen.
 
-29
+27
 
 0.814.327
 
@@ -2029,7 +1966,7 @@ Karelien sowie der Verwaltungsgebiete Leningrad (einschliesslich St. Petersburg)
 Pskow, Nowgorod und Kaliningrad. Die Grenze des PEMA fällt mit den Staats- und
 Verwaltungsgrenzen dieser Verwaltungseinheiten der Russischen Föderation zusammen.
 
-30
+28
 
 Verringerung von Versauerung, Eutrophierung und bodennahem Ozon. Prot.
 
@@ -2048,7 +1985,7 @@ mg/m3), bezogen auf Standardbedingungen für Temperatur und Druck von Trockengas
 im Abgas gelten die in den nachstehenden Tabellen für jede Kategorie von Quellen
 angegebenen Werte. Ein Verdünnen der Abgase zur Verringerung der Schadstoffkonzentrationen ist nicht zulässig. Das An- und Abfahren und die Wartung von
 Anlagen sind ausgenommen.
-3. Die Emissionen sind in allen Fällen zu überwachen 12 . Die Einhaltung der
+3. Die Emissionen sind in allen Fällen zu überwachen 11 . Die Einhaltung der
 Grenzwerte ist zu überprüfen. Als Prüfverfahren kommen kontinuierliche oder
 diskontinuierliche Messungen, Bauartgenehmigungen oder jedes andere technisch
 zweckmässige Verfahren in Frage.
@@ -2062,13 +1999,13 @@ als eingehalten, wenn keiner der errechneten Tagesmittelwerte den Grenzwert übe
 überschreitet und b) 97 % aller 48-Stunden-Mittelwerte 110 % der Grenzwerte nicht
 überschreiten.
 
-12
+11
 
 Unter Überwachung ist eine umfassende Tätigkeit zu verstehen, die das Messen von
 Emissionen, das Erstellen von Mengenbilanzen usw. umfasst. Sie kann kontinuierlich
 oder diskontinuierlich durchgeführt werden.
 
-31
+29
 
 0.814.327
 
@@ -2165,7 +2102,7 @@ Hochofengas
 neue 200
 bestehende 800
 
-32
+30
 
 95 %d
 
@@ -2244,7 +2181,7 @@ bestimmt ist, ist in die Definition eingeschlossen, wenn es der obigen Beschreib
 entspricht und wenn seine Viskosität oder Dichte den in ISO 8217 (1996), Tabelle I,
 aufgeführten Viskositäts- und Dichtewerten für Schiffsdiesel entspricht.
 
-33
+31
 
 0.814.327
 
@@ -2278,7 +2215,7 @@ C. Vereinigte Staaten von Amerika
 ortsfesten Quellen in den folgenden Kategorien ortsfester Quellen werden in den
 folgenden Dokumenten aufgeführt:
 
-34
+32
 
 a)
 
@@ -2349,7 +2286,7 @@ der Schadstoffkonzentrationen ist nicht zulässig. Die Grenzwerte beziehen sich
 grundsätzlich auf NO und NO2 gemeinsam, gemeinhin als NOx bezeichnet und
 angegeben als NO2. Das An- und Abfahren und die Wartung von Anlagen sind
 ausgenommen.
-3. Die Emissionen sind in allen Fällen zu überwachen 13 . Die Einhaltung der
+3. Die Emissionen sind in allen Fällen zu überwachen 12 . Die Einhaltung der
 Grenzwerte ist zu überprüfen. Als Prüfverfahren kommen kontinuierliche oder
 diskontinuierliche Messungen, Bauartgenehmigungen oder jedes andere technisch
 zweckmässige Verfahren in Frage.
@@ -2361,13 +2298,13 @@ Komitees für Normung (CEN) oder der Internationalen Organisation für Normung
 keiner der errechneten Tagesmittelwerte den Grenzwert überschreitet und wenn
 keines der Stundenmittel den Grenzwert um 100 % überschreitet.
 
-13
+12
 
 Unter Überwachung ist eine umfassende Tätigkeit zu verstehen, die das Messen von
 Emissionen, das Erstellen von Massenbilanzen usw. umfasst. Sie kann kontinuierlich
 oder diskontinuierlich durchgeführt werden.
 
-35
+33
 
 0.814.327
 
@@ -2430,7 +2367,7 @@ gasförmige Brennstoffe, bestehende Anlagen:
 
 a
 
-36
+34
 
 Die Grenzwerte gelten insbesondere nicht für
 – Anlagen, in denen die Verbrennungsprodukte unmittelbar zum Erwärmen, zum
@@ -2514,7 +2451,7 @@ Grenzwert
 (mg/Nm3)
 
 neue Anlagen (10 % O2)
-37
+35
 
 0.814.327
 
@@ -2579,7 +2516,7 @@ neue und bestehende Sinteranlagen
 
 a
 
-38
+36
 
 Herstellung und Verarbeitung von Metallen: Röst- oder Sinteranlagen für Metallerze,
 Anlagen zur Herstellung von Roheisen oder Stahl (Primär- oder Sekundärschmelzung)
@@ -2658,12 +2595,12 @@ f)
 «Municipal Waste Combustors – 40 C.F.R. Part 60, Subpart Ea, and Subpart
 Eb»;
 
-39
+37
 
 0.814.327
 g)
 
-40
+38
 
 Schutz des ökologischen Gleichgewichts
 
@@ -2721,7 +2658,7 @@ werden;
 ii) Fahrerkabinen von Lkws als reine Fahrerkabine und alle integrierten
 Abdeckungen für die technischen Geräte von Fahrzeugen der Kategorien
 N2 und N3;
-41
+39
 
 0.814.327
 
@@ -2750,7 +2687,7 @@ mit einem Höchstgewicht von mehr als 3,5 t und weniger als 12 t;
 – sind Fahrzeuge der Kategorie N3 Fahrzeuge für den Gütertransport
 mit einem Höchstgewicht von mehr als 12 t;
 
-42
+40
 
 e)
 
@@ -2761,7 +2698,8 @@ Laminat beschichtet werden;
 f)
 
 bedeutet «chemisch Reinigen und Trockenreinigen» industrielle oder gewerbliche Prozesse, bei denen flüchtige organische Verbindungen in einer
-Anlage zur Reinigung von Kleidungsstücken, Möbeln oder ähnlichen Verbrauchsgütern eingesetzt werden, ausgenommen die manuelle Entfernung
+Anlage zur Reinigung von Kleidungsstücken, Möbeln oder ähnlichen
+Verbrauchsgütern eingesetzt werden, ausgenommen die manuelle Entfernung
 von Flecken in der Textil- und Bekleidungsindustrie;
 
 g)
@@ -2818,7 +2756,7 @@ bedeutet «Herstellung pharmazeutischer Produkte» chemische Synthese,
 Fermentation, Extraktion, Mischung und Fertigstellung pharmazeutischer
 Produkte sowie die Herstellung von Halbfertigprodukten in derselben Anlage;
 
-43
+41
 
 0.814.327
 
@@ -2853,7 +2791,7 @@ ii) die originale Beschichtung von Strassenfahrzeugen oder Teilen mit
 Materialien der Nachbehandlung ausserhalb der ursprünglichen Fertigungsstrasse oder
 iii) die Beschichtung von Anhängern (einschliesslich Sattelaufliegern);
 
-44
+42
 
 n)
 
@@ -2926,31 +2864,33 @@ ii) gefährliche Stoffe, die karzinogen, mutagen oder reproduktionstoxisch
 sind oder die Krebs verursachen können, vererbbaren genetischen
 Schaden hervorrufen können, Krebs durch Inhalieren verursachen können, die Fruchtbarkeit beeinträchtigen oder das ungeborene Kind schädigen können.
 4. Folgende Anforderungen müssen erfüllt werden:
+
+13
+
 a)
 
-14
-
-Die NMVOC-Emissionen sind zu überwachen 14 und die Einhaltung der
+Die NMVOC-Emissionen sind zu überwachen 13 und die Einhaltung der
 Grenzwerte ist zu überprüfen. Als Prüfverfahren kommen kontinuierliche
 oder diskontinuierliche Messungen, Bauartgenehmigungen oder jedes andere
 technisch zweckmässige Verfahren in Frage; zusätzlich müssen sie wirtschaftlich tragbar sein;
+
+b)
+
+in gasführenden Rohrleitungen müssen repräsentative Proben für Schadstoffkonzentrationen entnommen werden. Probenahmen und Schadstoff-
 
 Unter Überwachung ist eine umfassende Tätigkeit zu verstehen, die das Messen von
 Emissionen, das Erstellen von Mengenbilanzen usw. umfasst. Sie kann kontinuierlich
 oder diskontinuierlich durchgeführt werden.
 
-45
+43
 
 0.814.327
 
 Schutz des ökologischen Gleichgewichts
 
-b)
-
-in gasführenden Rohrleitungen müssen repräsentative Proben für Schadstoffkonzentrationen entnommen werden. Probenahmen und Schadstoffanalysen sowie Referenzmessverfahren zur Kalibrierung von Messeinrichtungen sind auf der Grundlage der Normen des Europäischen Komitees für
+analysen sowie Referenzmessverfahren zur Kalibrierung von Messeinrichtungen sind auf der Grundlage der Normen des Europäischen Komitees für
 Normung (CEN) oder der Internationalen Organisation für Normung (ISO)
 durchzuführen. Bis zur Entwicklung von CEN- oder ISO-Normen sind nationale Normen anzuwenden;
-
 c)
 
 sofern NMVOC-Emissionsmessungen erforderlich sind, sollten sie kontinuierlich durchgeführt werden, wenn die NMVOC-Emissionen über 10 kg organischer Kohlenstoff (Gesamt C) pro Stunde in der nach der Abgasreinigungsanlage liegenden Abgasrohrleitung liegen und die Anlage im Jahr mehr
@@ -2988,7 +2928,7 @@ nicht überschritten werden.
 5. Die folgenden Grenzwerte sollten auf Abgase angewendet werden, sofern im
 Folgenden nichts anderes bestimmt wird:
 
-46
+44
 
 a)
 
@@ -3001,12 +2941,12 @@ b)
 2 mg/m3 (als Masse einzelner Verbindungen) auf Emissionen flüchtiger organischer Verbindungen (denen die folgenden Gefahrensätze zugeordnet
 sind: kann Krebs verursachen, vererbbaren genetischen Schaden hervorrufen,
 Krebs durch Inhalieren verursachen, das ungeborene Kind schädigen oder die
+Fruchtbarkeit beeinträchtigen), sofern der Massenstrom aller zu berücksichtigenden Verbindungen mindestens 10 g/h beträgt.
 
 Verringerung von Versauerung, Eutrophierung und bodennahem Ozon. Prot.
 
 0.814.327
 
-Fruchtbarkeit beeinträchtigen), sofern der Massenstrom aller zu berücksichtigenden Verbindungen mindestens 10 g/h beträgt.
 6. Für die in den Nummern 9 bis 21 aufgeführten Kategorien von Quellen kommen
 folgende Abweichungen in Frage:
 a)
@@ -3052,13 +2992,14 @@ Anmerkung: Die bei der Befüllung von Lagertanks für Ottokraftstoffe verdrängt
 entweder anderen Lagertanks oder Abgasreinigungsanlagen zuzuführen; dabei sind die in
 Tabelle 1 genannten Grenzwerte einzuhalten.
 
-47
+9. Klebebeschichtung:
+
+45
 
 0.814.327
 
 Schutz des ökologischen Gleichgewichts
 
-9. Klebebeschichtung:
 Grenzwerte für NMVOC-Emissionen aus Klebebeschichtungen
 Tabelle 2
 Kapazität, Technik, weitere Angaben
@@ -3145,9 +3086,12 @@ beschichtete Teile prooder 1,3 kg/Teil und
 Jahr)
 
 bestehende Anlagen, Pkw-Beschichtung > 15 (und > 5000
-48
-
 60 g NMVOC/m2
+(M1, M2)
+beschichtete Teile prooder 1,9 kg/Teil und
+Jahr)
+41 g NMVOC/m2
+46
 
 Verringerung von Versauerung, Eutrophierung und bodennahem Ozon. Prot.
 
@@ -3162,12 +3106,6 @@ Kapazität, Technik, weitere Angaben
 Schwellenwert für
 Lösungsmittelverbrauch
 (t/Jahr)a
-
-(M1, M2)
-
-beschichtete Teile prooder 1,9 kg/Teil und
-Jahr)
-41 g NMVOC/m2
 
 neue und bestehende Anlagen,
 Pkw-Beschichtung (M1, M2)
@@ -3268,7 +3206,8 @@ neuer Busse (M3)
 290 g NMVOC/m2
 beschichtete Teile pro
 Jahr)
-49
+
+47
 
 0.814.327
 
@@ -3330,7 +3269,7 @@ b
 c
 d
 
-50
+48
 
 Grenzwert für
 diffuse NMVOCEmissionen
@@ -3429,7 +3368,7 @@ a
 Grenzwert für Gesamtemissionen von NMVOCs berechnet als Masse des emittierten
 Lösungsmittels pro Masse gereinigten und getrockneten Produkts.
 
-51
+49
 
 0.814.327
 
@@ -3540,7 +3479,7 @@ Rotationstiefdruck, Flexodruck, Rotationssiebdruck, Laminieren, Lackieren
 
 20
 
-52
+50
 
 0.814.327
 
@@ -3618,7 +3557,7 @@ angewandt werden.
 Der Grenzwert für diffuse Emissionen schliesst keine Lösungsmittel ein, die als Teil einer
 Beschichtungszubereitung in einem verschlossenen Behälter verkauft werden.
 
-53
+51
 
 0.814.327
 
@@ -3710,7 +3649,7 @@ neue und bestehende Anlagen:
 sonstige Oberflächenreinigung
 a
 
-54
+52
 
 Anlagenbetreiber, die der zuständigen Behörde nachweisen, dass der durchschnittliche
 Anteil organischer Lösungsmittel aller Reinigungsmittel nicht über 30 Gew-% hinausgeht,
@@ -3798,7 +3737,7 @@ a
 Die Einhaltung der Grenzwerte ist durch Messungen von 15-Minuten-Mittelwerten
 nachzuweisen.
 
-55
+53
 
 0.814.327
 
@@ -3842,7 +3781,7 @@ B. Kanada
 aus neuen ortsfesten Quellen in den folgenden Kategorien ortsfester Quellen werden
 aufgrund der verfügbaren Informationen über Minderungstechniken und Emissionsniveaus einschliesslich der in anderen Ländern angewandten Grenzwerte und folgender Dokumente bestimmt:
 
-56
+54
 
 a)
 
@@ -3972,11 +3911,11 @@ Part 60, Subpart GGG and Subpart QQQ»;
 n)
 
 «Synthetic Fiber Production – 40 C.F.R. Part 60, Subpart HHH»;
-57
+55
 
 0.814.327
 
-58
+56
 
 Schutz des ökologischen Gleichgewichts
 
@@ -4058,7 +3997,7 @@ gehört die Lüftung von Räumen, aus denen die Luft über Fenster, Türen,
 Lüftungslöcher und ähnliche Öffnungen nach aussen gelangt.
 – O5. Verluste organischer Lösungsmittel und/oder organischer Verbindungen infolge chemischer oder physikalischer Reaktionen (dies
 schliesst beispielsweise auch die Zersetzung, z. B. durch Verbrennung
-59
+57
 
 0.814.327
 
@@ -4086,7 +4025,7 @@ zur Überprüfung der Einhaltung
 4. Die Anwendung des Managementplans für Lösungsmittel wird durch die folgende
 Beschreibung bestimmt, die zu überprüfen ist:
 
-60
+58
 
 a)
 
@@ -4134,7 +4073,7 @@ Häufigkeit: Die Ermittlung der diffusen Emission von NMVOC kann
 durch eine kurze aber umfassende Reihe von Messungen erfolgen. Erst
 wenn die Anlage geändert wird, müssen diese Messungen erneut vorgenommen werden.
 
-61
+59
 
 0.814.327
 
@@ -4174,7 +4113,8 @@ für die Minderung von Emissionen genutzt wird:
 a)
 
 Der Betreiber legt einen Emissionsminderungsplan vor, der insbesondere die
-Abnahmen des durchschnittlichen Lösungsmittelgehalts des gesamten Einsatzmaterials enthält und/oder einen höheren Wirkungsgrad hat bei der
+Abnahmen des durchschnittlichen Lösungsmittelgehalts des gesamten
+Einsatzmaterials enthält und/oder einen höheren Wirkungsgrad hat bei der
 Verwendung von Feststoffen zur Erreichung einer Minderung der Gesamtemissionen aus der Anlage auf einen gegebenen Prozentsatz der jährlichen
 Referenzemission, Zielemission genannt. Dies muss innerhalb der folgenden
 Fristen erfolgen:
@@ -4187,24 +4127,27 @@ bestehende Anlagen
 
 bis zum 31. Oktober 2001 bis zum 31. Oktober 2005
 bis zum 31. Oktober 2004 bis zum 31. Oktober 2007
+b)
+60
 
-62
+Die jährliche Referenzemission wird wie folgt berechnet:
 
 Zielemission × 1,5
 Zielemission
 
 Verringerung von Versauerung, Eutrophierung und bodennahem Ozon. Prot.
 
-b)
+i)
+
+ii)
 
 0.814.327
 
-Die jährliche Referenzemission wird wie folgt berechnet:
-i) Die Gesamtmenge an Feststoffen in der in einem Jahr verbrauchten
+Die Gesamtmenge an Feststoffen in der in einem Jahr verbrauchten
 Menge Beschichtung und/oder Druckfarbe, Lack oder Klebstoff wird
 ermittelt. Feststoffe sind alle Materialien in Beschichtungen, Druckfarben, Lacken und Klebstoffen, die fest werden, sobald sich Wasser oder
 flüchtige organische Verbindungen verflüchtigt haben;
-ii) die jährlichen Referenzemissionen werden errechnet, indem die nach
+die jährlichen Referenzemissionen werden errechnet, indem die nach
 Ziffer i ermittelte Menge mit dem entsprechenden Faktor aus der nachstehenden Tabelle multipliziert wird. Die zuständigen Behörden dürfen
 diese Faktoren einzelnen Anlagen anpassen, um die dokumentierte gesteigerte Wirksamkeit bei der Verwendung von Feststoffen zu verdeutlichen.
 Tätigkeit
@@ -4233,7 +4176,7 @@ Papier (Lösungsmittelverbrauch zwischen 5 und 15 t/Jahr);
 – (dem Wert der diffusen Emission + 5) für alle anderen Anlagen;
 iv) die Einhaltung ist gegeben, wenn die tatsächliche Emission an Lösungsmitteln nach Massgabe des Managementplans für Lösungsmittel unterhalb oder gleich der Zielemission ist.
 
-63
+61
 
 0.814.327
 
@@ -4271,7 +4214,9 @@ nachdem, welches der spätere Zeitpunkt ist, und
 ii)
 
 sofern es sich bei der Vertragspartei um ein Land im Übergang zur Marktwirtschaft handelt: fünf Jahre nach Inkrafttreten dieses Protokolls oder fünf
-Jahre nach den Zeitpunkten, die mit den in Anhang VIII angegebenen Massnahmen sowie den in Anhang IV Tabelle 2 angegebenen Grenzwerten aufgeführt werden, je nachdem, welches der spätere Zeitpunkt ist.
+Jahre nach den Zeitpunkten, die mit den in Anhang VIII angegebenen
+Massnahmen sowie den in Anhang IV Tabelle 2 angegebenen Grenzwerten
+aufgeführt werden, je nachdem, welches der spätere Zeitpunkt ist.
 Diese Frist gilt insoweit nicht für eine Vertragspartei dieses Protokolls, als sie
 nach dem Protokoll betreffend die weitere Verringerung von Schwefelemissionen zu einer kürzeren Frist für Gasöl (Heizöl extra leicht) verpflichtet ist.
 
@@ -4280,7 +4225,7 @@ Vertragspartei, die mit ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitr
 und/oder 2 dieses Anhangs als ein Land im Übergang zur Marktwirtschaft behandelt
 werden möchte.
 
-64
+62
 
 Verringerung von Versauerung, Eutrophierung und bodennahem Ozon. Prot.
 
@@ -4320,7 +4265,7 @@ Kraftstoffqualität
 8. Die umweltbezogenen Qualitätsanforderungen für Benzin und Diesel sind in den
 Tabellen 8 bis 11 angegeben.
 
-65
+63
 
 Verringerung von Versauerung, Eutrophierung und bodennahem Ozon
 
@@ -4342,7 +4287,7 @@ e
 f
 g
 
-66
+64
 
 Mc
 N1d
@@ -4642,7 +4587,7 @@ Gilt nicht für gasbetriebene Motoren der Stufen A, B1 und B2.
 Motoren mit einem Hubraum unter 0,75 dm3 je Zylinder und einer Nenndrehzahl von mehr
 als 3000 min–1.
 
-67
+65
 
 0.814.327
 
@@ -4747,7 +4692,7 @@ Partikel
 
 a
 
-68
+66
 
 1,0
 1,0
@@ -4832,7 +4777,7 @@ ab dem angegebenen Zeitpunkt verweigert.
 Bei Drei- und Vierradfahrzeugen mit 2 zu multiplizieren.
 Bei Drei- und Vierradfahrzeugen 3,5 g/km.
 
-69
+67
 
 0.814.327
 
@@ -4887,7 +4832,7 @@ Schwefelgehalt
 mg/kg
 a
 
-70
+68
 
 Grenzwertea
 
@@ -5115,7 +5060,7 @@ sind anhand von Kriterien von ISO 4259 (veröffentlicht 1995) zu interpretieren.
 EN – Europäische Norm; IP – The Institute of Petroleum; DIS – Draft international
 standard.
 
-71
+69
 
 0.814.327
 
@@ -5224,7 +5169,7 @@ international standard.
 Anmerkung: Die Vertragsparteien sorgen dafür, dass spätestens zum 1. Januar 2005 Benzin in
 ihrem Hoheitsgebiet nur dann vermarktet werden kann, wenn es die in Tabelle 10 festgelegten
 
-72
+70
 
 Verringerung von Versauerung, Eutrophierung und bodennahem Ozon. Prot.
 
@@ -5304,7 +5249,7 @@ Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde hinterlegt wird, d
 Absicht hat, die Frist zu verlängern, und legt dem Exekutivorgan hierfür eine schriftliche
 Begründung vor.
 
-73
+71
 
 0.814.327
 
@@ -5329,7 +5274,7 @@ Kraftstoffe nach Massgabe des in Abschnitt 202 Buchstaben a, g und h des «Clean
 Act» (Luftreinhaltegesetz) geforderten Umfangs; dieses Gesetz wird durchgeführt
 durch:
 
-74
+72
 
 a)
 
@@ -5399,7 +5344,7 @@ verbietet sie die Verwendung von Ammoniumkarbonatdüngemitteln.
 
 C. Ausbringung von Hofdünger
 6. Jede Vertragspartei stellt sicher, dass emissionsarme Gülleausbringungsverfahren
-(wie in dem vom Exekutivorgan auf seiner 17. Tagung verabschiedeten Richtlinienpapier V (Beschluss 1999/1) und diesbezüglichen Änderungen aufgeführt), die nach75
+(wie in dem vom Exekutivorgan auf seiner 17. Tagung verabschiedeten Richtlinienpapier V (Beschluss 1999/1) und diesbezüglichen Änderungen aufgeführt), die nach73
 
 0.814.327
 
@@ -5410,7 +5355,7 @@ gegenüber dem in diesem Richtlinienpapier genannten Referenzwert führen, verwe
 örtlichen pedologischen und geomorphologischen Bedingungen, der Art der Gülle
 und der landwirtschaftlichen Betriebsstruktur für durchführbar hält. Der Zeitpunkt, ab dem diese Massnahmen spätestens angewandt werden müssen, ist der
 31. Dezember 2009 für Vertragsparteien im Übergang zur Markwirtschaft und der
-31. Dezember 2007 für andere Vertragsparteien.15
+31. Dezember 2007 für andere Vertragsparteien.14
 7. Innerhalb eines Jahres nach Inkrafttreten dieses Protokolls für eine Vertragspartei
 stellt sie sicher, dass auf zu pflügenden Flächen ausgebrachter Festmist spätestens
 innerhalb von 24 Stunden nach der Ausbringung eingearbeitet wird, soweit sie dies
@@ -5421,20 +5366,20 @@ D. Lagerung von Hofdünger
 verwendet sie für neue Güllelager in grossen Schweine- und Geflügelhaltungsbetrieben mit 2000 Mastschweinen oder 750 Sauen bzw. 40 000 Stück Geflügel emissionsarme Lagereinrichtungen oder -verfahren, die nachgewiesenermassen zu einer
 Emissionsverringerung um 40 % oder mehr, verglichen mit dem (in dem in Absatz 6
 genannten Richtlinienpapier) Referenzwert, führen, oder andere Einrichtungen oder
-Verfahren, die nachweislich denselben Wirkungsgrad aufweisen.16
+Verfahren, die nachweislich denselben Wirkungsgrad aufweisen.15
 9. Bei bestehenden Güllelagern in grossen Schweine- und Geflügelhaltungsbetrieben
 mit 2000 Mastschweinen oder 750 Sauen bzw. 40 000 Stück Geflügel erreicht eine
 Vertragspartei Emissionsverringerungen von 40 %, soweit sie die erforderlichen
-Verfahren für technisch und wirtschaftlich machbar hält.17 Der Zeitpunkt, ab dem
+Verfahren für technisch und wirtschaftlich machbar hält.16 Der Zeitpunkt, ab dem
 diese Massnahmen spätestens angewandt werden müssen, ist der 31. Dezember 2009
+
+14
 
 15
 
 16
 
-17
-
-76
+74
 
 Im Sinne dieses Anhangs ist «ein Land im Übergang zur Marktwirtschaft» eine Vertragspartei, die mit ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde die
 Erklärung abgegeben hat, dass sie für die Zwecke der Absätze 6 und/oder 9 dieses
@@ -5459,18 +5404,18 @@ Verringerung von Versauerung, Eutrophierung und bodennahem Ozon. Prot.
 0.814.327
 
 für Vertragsparteien im Übergang zur Marktwirtschaft und der 31. Dezember 2007
-für alle anderen Vertragsparteien.18
+für alle anderen Vertragsparteien.17
 
 E. Stallhaltung
 10. Innerhalb eines Jahres nach Inkrafttreten dieses Protokolls für eine Vertragspartei
 verwendet sie für neue Stallungen in grossen Schweine- und Geflügelhaltungsbetrieben mit 2000 Mastschweinen oder 750 Sauen bzw. 40 000 Stück Geflügel
 Stallhaltungssysteme, die nachgewiesenermassen zu einer Emissionsverringerung
-von 20 % oder mehr, verglichen mit dem (in dem in Absatz 6 genannten Richtlinienpapier) Referenzwert, führen, oder andere Systeme oder Verfahren, die nachweislich denselben Wirkungsgrad aufweisen.19 Die Anwendbarkeit kann aus Tierschutzgründen begrenzt sein, beispielsweise bei Systemen mit Stroheinstreu für
+von 20 % oder mehr, verglichen mit dem (in dem in Absatz 6 genannten Richtlinienpapier) Referenzwert, führen, oder andere Systeme oder Verfahren, die nachweislich denselben Wirkungsgrad aufweisen.18 Die Anwendbarkeit kann aus Tierschutzgründen begrenzt sein, beispielsweise bei Systemen mit Stroheinstreu für
 Schweine sowie Volièren- und Auslaufsystemen für Geflügel.
 
-18
+17
 
-19
+18
 
 Im Sinne dieses Anhangs ist «ein Land im Übergang zur Marktwirtschaft» eine Vertragspartei, die mit ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde die
 Erklärung abgegeben hat, dass sie für die Zwecke der Absätze 6 und/oder 9 dieses
@@ -5483,13 +5428,13 @@ Hofdünger nach Absatz 9 technisch oder wirtschaftlich nicht durchführbar ist, 
 darüber nach Artikel 7 Absatz 1 Buchstabe a einen durch schriftliche Unterlagen
 gestützten Bericht vor.
 
-77
+75
 
 0.814.327
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 18. September 201420
+Geltungsbereich am 18. September 201419
 Vertragsstaaten
 
 Ratifikation
@@ -5625,9 +5570,9 @@ Zypern
 a
 b
 
-20
+19
 
-78
+76
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
