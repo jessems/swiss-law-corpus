@@ -4,8 +4,8 @@ sr: "0.814.327"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/54"
 title: "Protocollo del 30 novembre 1999 alla Convenzione sull'inquinamento atmosferico transfrontaliero a grande distanza, del 1979, relativo alla riduzione dell'acidificazione, dell'eutrofizzazione e dell'ozono troposferico (con all.)"
 lang: "it"
-version: "2013-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20130605/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-54-20130605-it-pdf-a.pdf"
+version: "2014-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20140918/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-54-20140918-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -919,7 +919,7 @@ Prot.
 
 0.814.327
 
-Allegato I10
+Allegato I
 
 Carichi e livelli critici
 
@@ -927,76 +927,80 @@ I. Carichi critici di acidità
 A. Per le Parti che rientrano in una zona geografica delle attività
 dell’EMEP
 1. I carichi critici (definiti nell’art. 1) di acidità per gli ecosistemi sono determinati
-ai sensi del Manual on Methodologies and Criteria for Modelling and Mapping
-Critical Loads and Levels and Air Pollution Effects, Risks and Trends della convenzione. Essi rappresentano la quantità massima di deposito acidificante che un ecosistema può tollerare nel lungo termine senza subire danni. I carichi critici di acidità
-relativi all’azoto tengono conto dei processi di eliminazione dell’azoto all’interno
-degli ecosistemi (ad esempio, l’assorbimento da parte dei vegetali). I carichi critici
-di acidità relativi allo zolfo sono carichi che, a lungo termine, non avranno effetti
-nefasti sulla struttura e sulle funzioni di un ecosistema. Un carico critico di acidità di
-zolfo più azoto tiene conto dell’azoto solo qualora il deposito di azoto sia superiore
-alla quantità eliminata dai processi di eliminazione dell’azoto dell’ecosistema come
-l’assorbimento da parte della vegetazione. Tutti i carichi critici riferiti dalle parti, e
-approvati dall’organo esecutivo della Convenzione, sono sintetizzati per poter essere
-impiegati nei modelli di valutazione integrata utilizzati come orientamenti per definire l’impegno per la riduzione delle emissioni dell’allegato II.
+ai sensi del Manual on methodologies and criteria for mapping critical levels/loads
+and geographical areas where they are exceeded della convenzione. Essi rappresentano la quantità massima di deposito acidificante che un ecosistema può tollerare nel
+lungo termine senza subire danni. I carichi critici di acidità relativi all’azoto tengono
+conto dei processi di eliminazione dell’azoto all’interno degli ecosistemi (ad esempio, l’assorbimento da parte dei vegetali); questo non avviene per i carichi critici
+relativi allo zolfo. Un carico critico di acidità di zolfo più azoto tiene conto
+dell’azoto solo qualora il deposito di azoto sia superiore alla quantità eliminata dai
+processi di eliminazione dell’azoto dell’ecosistema. Tutti i carichi critici riferiti dalle
+parti sono sintetizzati per poter essere impiegati nei modelli di valutazione integrata
+utilizzati come orientamenti per definire i limiti di emissione dell’allegato II.
 
 B. Per le Parti dell’America settentrionale
-2. Per il Canada, i carichi critici dei depositi acidi e le zone geografiche in cui essi
-sono stati superati, sono determinati e cartografati per i laghi e gli ecosistemi forestali degli altopiani per mezzo di metodologie scientifiche e di criteri analoghi a
-quelli di cui nel Manual on Methodologies and Criteria for Modelling and Mapping
-Critical Loads and Levels and Air Pollution Effects, Risks and Trends, elaborato in
-virtù della Convenzione. I valori dei carichi critici per il totale dei depositi di zolfo e
-di azoto e i livelli di superamento sono stati cartografati per tutto il Canada (a sud di
-60° di latitudine nord) espressi come equivalente acido per ettaro e per anno
-(eq/ha/anno) (valutazione scientifica del 2004 dei depositi acidi in Canada; Consiglio dei Ministri dell’ambiente canadesi, 2008). Lo Stato di Alberta ha a sua volta
-adattato, per l’acidità potenziale, i sistemi generici di classificazione dei carichi
-critici utilizzati per i suoli in Europa, al fine di definire i suoli come molto sensibili,
-moderatamente sensibili oppure insensibili ai depositi acidi. I carichi critici, i carichi
-da raggiungere e i carichi di monitoraggio sono stati definiti per ogni categoria di
-
-10
-
-Aggiornato dalla Dec. 2012/1 del 4 mag. 2012, entrata in vigore per la Svizzera il
-5 giu. 2013 (RU 2014 3609).
-
+2. Per il Canada orientale, i carichi critici di zolfo più azoto per gli ecosistemi
+forestali sono stati determinati in base a metodologie e criteri scientifici (1997
+Canadian Acid Rain Assessment) analoghi a quelli contenuti nel Manual on methodologies and criteria for mapping critical levels/loads and geographical areas
+where they are exceeded della convenzione. I valori dei carichi critici (definiti
+nell’art. 1) di acidità per il Canada orientale relativi al solfato in precipitazione sono
+espressi in kg/ha/anno. Lo Stato di Alberta, nel Canada occidentale, dove i livelli di
+deposito sono attualmente inferiori ai limiti ambientali, ha adottato, per l’acidità
+potenziale, i sistemi generici di classificazione dei carichi critici utilizzati per i suoli
+in Europa. L’acidità potenziale è definita sottraendo il deposito totale (umido e
+secco) dei cationi basici da quello di zolfo e azoto. Oltre ai carichi critici relativi
+all’acidità potenziale, lo Stato di Alberta ha istituito carichi da raggiungere e di
+monitoraggio per gestire le emissioni acidificanti.
+3. Per gli Stati Uniti d’America, gli effetti dell’acidificazione sono quantificati
+mediante valutazione della sensibilità degli ecosistemi, del carico totale dei composti
+acidificanti all’interno degli ecosistemi e dell’incertezza associata ai processi di
+eliminazione dell’azoto all’interno degli ecosistemi.
+4. Tali carichi e effetti sono utilizzati nei modelli di valutazione integrata e forniscono un orientamento per definire i limiti massimi di emissione e/o le riduzioni di
+cui all’allegato II riferiti al Canada e agli Stati Uniti d’America.
 17
 
 0.814.327
 
 Protezione dell’equilibrio ecologico
 
-suolo e, dove necessario, sono state prescritte delle misure di gestione conformemente all’Alberta Acid Deposition Management Framework.
-3. Tali carichi ed effetti sono utilizzati nelle attività di valutazione integrata, ivi
-compresa la comunicazione dei dati nell’ambito degli sforzi internazionali volti a
-valutare la reazione degli ecosistemi ai carichi dei composti acidificanti e mirano a
-sancire l’impegno per la riduzione delle emissioni del Canada di cui all’allegato II.
-4. Per gli Stati Uniti d’America, gli effetti dell’acidificazione sono quantificati
-mediante valutazione della sensibilità e della reazione degli ecosistemi al carico dei
-composti acidificanti per mezzo di metodologie e criteri scientifici valutati tra pari e
-tenendo conto delle incertezze correlate al ciclo dell’azoto all’interno degli ecosistemi. Gli effetti nefasti sulla vegetazione e sugli ecosistemi sono in seguito considerati nell’elaborazione delle norme nazionali secondarie di qualità dell’aria ambiente
-per quanto riguarda l’NO2 e l’SO2. I modelli di valutazione integrata e le norme di
-qualità dell’aria ambiente forniscono un orientamento per definire gli impegni per la
-riduzione delle emissioni di cui all’allegato II riferiti agli Stati Uniti d’America.
-
 II. Carichi critici di azoto da nutrienti
 A. Per le Parti che rientrano in una zona geografica delle attività dell’EMEP
 5. I carichi critici (definiti nell’art. 1) di azoto da nutrienti (eutrofizzazione) per gli
-ecosistemi sono determinati ai sensi del Manual on Methodologies and Criteria for
-Modelling and Mapping Critical Loads and Levels and Air Pollution Effects, Risks
-and Trends della convenzione. Essi rappresentano la quantità massima di deposito di
-azoto eutrofizzante che, a lungo termine, non ci saranno effetti nefasti sulla struttura
-e sulle funzioni di un ecosistema. Tutti i carichi critici riferiti dalle parti sono sintetizzati per poter essere impiegati nei modelli di valutazione integrata utilizzati come
-orientamenti per definire l’impegno per la riduzione delle emissioni dell’allegato II.
+ecosistemi sono determinati ai sensi del Manual on methodologies and criteria for
+mapping critical levels/loads and geographical areas where they are exceeded della
+convenzione. Essi rappresentano la quantità massima di deposito di azoto eutrofizzante che un ecosistema può tollerare nel lungo termine senza subire danni. Tutti i
+carichi critici riferiti dalle parti sono sintetizzati per poter essere impiegati nei modelli di valutazione integrata utilizzati come orientamenti per definire i limiti di
+emissione dell’allegato II.
 
-B. Per le Parti dell’America settentrionale
-5bis. Per gli Stati Uniti d’America, gli effetti dell’azoto da nutrienti (eutrofizzazione)
-sugli ecosistemi sono quantificati mediante la valutazione della sensibilità e della
-reazione degli ecosistemi ai carichi dei composti dell’azoto, per mezzo di metodologie e criteri scientifici valutati tra pari, e tenendo conto delle incertezze correlate al
-ciclo dell’azoto all’interno degli ecosistemi. Gli effetti nefasti sulla vegetazione e
-sugli ecosistemi sono di seguito considerati nell’elaborazione delle norme nazionali
-secondarie di qualità dell’aria ambiente per quanto riguarda l’NO2 e l’SO2. I modelli
-di valutazione integrata e le norme di qualità dell’aria ambiente forniscono un orientamento per definire gli impegni per la riduzione delle emissioni di cui all’allegato II
-riferiti agli Stati Uniti d’America.
-
+III. Livelli critici di ozono
+A. Per le Parti che rientrano in una zona geografica delle attività
+dell’EMEP
+6. I livelli critici (definiti nell’art. 1) di ozono per la tutela dei vegetali sono determinati ai sensi del Manual on methodologies and criteria for mapping critical
+levels/loads and geographical areas where they are exceeded della convenzione.
+Essi sono espressi come esposizione cumulativa al di sopra di una concentrazione
+limite di ozono pari a 40 ppb (parti per miliardo in volume). Il suddetto indice di
+esposizione è noto come AOT40 (esposizione accumulata superiore alla soglia di
+40 ppb). L’AOT40 corrisponde alla somma delle differenze tra la concentrazione
+oraria (in ppb) e 40 ppb per ciascuna ora in cui è stata superata la concentrazione di
+40 ppb.
+7. Il livello critico di ozono sul lungo termine per le colture pari a un ATO40 di
+3000 ppb. ore per il periodo maggio-luglio (corrispondente ad una normale stagione
+vegetativa) e per le ore diurne è stato utilizzato per definire le zone a rischio, nelle
+quali viene superato il livello critico. Nei modelli di valutazione integrata preparati
+per il presente protocollo si è fissato l’obiettivo di raggiungere una specifica riduzione dei superamenti dei valori onde fornire orientamenti per la definizione dei
+limiti di emissione dell’allegato II. Il livello critico di ozono sul lungo termine
+definito per le colture intende proteggere anche altri tipi di vegetazione, quali gli
+alberi e la vegetazione naturale. Attualmente sono in corso altri lavori scientifici per
+ottenere un’interpretazione più differenziata dei superamenti dei livelli critici di
+ozono per la vegetazione.
+8. Un livello critico di ozono riferito alla salute umana è rappresentato dal livello di
+ozono previsto dall’Air Quality Guideline dell’OMS pari a 120 μg/m3 come media
+su 8 ore. In collaborazione con l’Ufficio regionale per l’Europa dell’Organizzazione
+mondiale della Sanità (WHO/EURO) è stato adottato un livello critico espresso
+come AOT60 (esposizione accumulata superiore alla soglia di 60 ppb), pari a
+120 µg/m3, calcolato su un anno, come alternativa all’Air Quality Guideline
+dell’OMS ai fini dei modelli di valutazione integrata. Tale valore è stato utilizzato
+per definire le zone a rischio, nelle quali viene superato il livello critico. Nei modelli
+di valutazione integrata preparati per il presente protocollo si è fissato l’obiettivo di
 18
 
 Riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposferico.
@@ -1004,40 +1008,22 @@ Prot.
 
 0.814.327
 
-III. Livelli critici di ozono
-A. Per le Parti che rientrano in una zona geografica delle attività
-dell’EMEP
-6. I livelli critici (ai sensi dell’art. 1) di ozono sono determinati al fine di proteggere
-i vegetali ai sensi del Manual on Methodologies and Criteria for Modelling and
-Mapping Critical Loads and Levels and Air Pollution Effects, Risks and Trends,
-elaborato in virtù della Convenzione. Sono espressi come valore cumulativo dei
-flussi stomatici oppure delle concentrazioni in cima alla copertura vegetale. I carichi
-critici si basano di preferenza sui flussi stomatici, essendo considerati biologicamente più pertinenti in quanto tengono conto dell’effetto modificatore dei fattori
-correlati al clima, al suolo e ai vegetali sull’assorbimento dell’ozono da parte della
-vegetazione.
-7. I livelli critici sono stati calcolati per un numero determinato di specie coltivate,
-la vegetazione (semi)naturale e alcune essenze forestali. I livelli critici considerati
-sono correlati agli effetti ambientali più importanti (quali ad esempio la crescente
-insicurezza dell’approvvigionamento alimentare, la diminuzione dello stoccaggio
-del carbonio nella biomassa vivente degli alberi e altri effetti nefasti sugli ecosistemi
-forestali e (semi)naturali).
-8. Il livello critico d’ozono per la salute è determinato secondo le linee guida
-dell’Organizzazione mondiale della sanità (OMS) relative alla qualità dell’aria, al
-fine di tutelare la salute umana da un insieme di conseguenze sulla salute, ivi compreso l’elevato rischio di decesso prematuro e di morbosità.
+raggiungere una specifica riduzione dei superamenti di tali valori onde fornire un
+orientamento per la definizione dei limiti di emissione dell’allegato II.
 
 B. Per le Parti dell’America settentrionale
-9. Per il Canada, rimane inteso che non vi è un valore soglia al di sotto del quale
-l’ozono non ha ripercussioni sulla salute. In altre parole, gli effetti nocivi sono stati
-osservati in tutte le concentrazioni d’ozono rilevate in Canada. La norma canadese
-fissata per l’ozono ha l’obiettivo di sostenere gli sforzi in ambito di gestione, intrapresi sia a livello nazionale sia a livello delle amministrazioni, al fine di ridurre
-notevolmente gli effetti sulla salute umana e sull’ambiente.
-10. Per gli Stati Uniti d’America, i livelli critici sono espressi sotto forma di norme
-nazionali primarie e secondarie relative alla qualità dell’aria al fine di proteggere la
-salute pubblica con un margine di sicurezza adeguato e di proteggere il benessere
-pubblico, ivi compresa la vegetazione, contro ogni effetto negativo noto o previsto. I
-modelli di valutazione integrata e gli standard di qualità dell’aria forniscono un
-orientamento per definire l’impegno per la riduzione delle emissioni di cui
-all’allegato II riferiti agli Stati Uniti d’America.
+9. Per il Canada, i livelli critici dell’ozono sono fissati per proteggere la salute
+umana e l’ambiente e sono utilizzati per stabilire una norma per l’ozono valida in
+tutto il Canada (Canada-wide Standard). I limiti di emissione dell’allegato II sono
+stabiliti in base al livello di ambizione richiesto per raggiungere la Canada-wide
+Standard per l’ozono.
+10. Per gli Stati Uniti d’America, i livelli critici dell’ozono sono istituiti al fine di
+proteggere la salute pubblica con un margine di sicurezza adeguato, di proteggere il
+benessere pubblico contro ogni effetto negativo noto o previsto e sono utilizzati per
+definire una norma nazionale di qualità dell’aria ambiente. I modelli di valutazione
+integrata e gli standard di qualità dell’aria forniscono un orientamento per definire i
+limiti massimi di emissione e/o le riduzioni di cui all’allegato II riferiti agli Stati
+Uniti d’America.
 
 19
 
@@ -1045,63 +1031,7 @@ all’allegato II riferiti agli Stati Uniti d’America.
 
 Protezione dell’equilibrio ecologico
 
-IV. Livelli critici di particolato
-A. Per le Parti che rientrano in una zona geografica delle attività
-dell’EMEP
-11. Il livello critico di particolato per la salute è definito in base alle linee guida
-dell’OMS relative alla qualità dell’aria in base alla concentrazione massica del
-PM2,5. L’adozione del livello definito nelle linee guida dovrebbe effettivamente
-ridurre i rischi per la salute. La concentrazione di PM2,5 a lungo termine, espressa in
-media annuale, è proporzionale al rischio per la salute, ivi compresa la riduzione
-della speranza di vita. Tale indicatore è utilizzato nei modelli di valutazione integrata al fine di fissare dei valori di riferimento in materia della riduzione delle emissioni. Oltre al livello annuale indicato nelle linee guida, è definito un livello a breve
-termine (in media su 24 ore) al fine di garantire la tutela dai picchi d’inquinamento
-che hanno una notevole ripercussione sulla morbosità e sul tasso di mortalità.
-
-B. Per le Parti dell’America del Nord
-12. Per il Canada, rimane inteso che non vi è un valore soglia al di sotto del quale i
-particolati non hanno ripercussioni sulla salute. In altre parole, gli effetti nocivi sono
-stati osservati in tutte le concentrazioni di particolato rilevate in Canada. La norma
-canadese fissata per i particolati ha l’obiettivo di sostenere gli sforzi in ambito di
-gestione, intrapresi sia a livello nazionale sia a livello delle amministrazioni, al fine
-di ridurre notevolmente gli effetti sulla salute umana e sull’ambiente.
-13. Per gli Stati Uniti d’America, i livelli critici sono espressi sotto forma di norme
-nazionali primarie e secondarie di qualità dell’aria ambiente per i particolati, al fine
-di tutelare la salute pubblica con un margine di sicurezza adeguato e di proteggere il
-benessere pubblico (ivi compresi la visibilità e i materiali fabbricati dagli esseri
-umani) da tutti gli impatti nocivi conosciuti o previsti. I modelli di valutazione
-integrata e le norme di qualità dell’aria ambiente forniscono un orientamento per
-definire gli impegni per la riduzione delle emissioni di cui all’allegato II riferiti agli
-Stati Uniti d’America.
-
-V. Livelli critici di ammoniaca
-14. I livelli critici (ai sensi dell’art. 1) di ammoniaca sono determinati al fine di
-proteggere i vegetali ai sensi dal Manual on Methodologies and Criteria for Modelling and Mapping Critical Loads and Levels and Air Pollution Effects, Risks and
-Trends.
-
-VI. Livelli accettabili di inquinanti atmosferici da determinare
-per la protezione dei materiali
-15. Sono determinati livelli accettabili di inquinanti acidificanti, d’ozono e di particolati al fine di proteggere i materiali e il patrimonio culturale ai sensi del Manual
-on Methodologies and Criteria for Modelling and Mapping Critical Loads and
-Levels and Air Pollution Effects, Risks and Trends, elaborato in virtù della Convenzione. I livelli accettabili di inquinanti rappresentano l’esposizione massima che un
-20
-
-Riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposferico.
-Prot.
-
-0.814.327
-
-materiale può sopportare a lungo termine senza subire alcun danno superiore ai tassi
-di corrosione specifici. Tali danni, calcolabili in base alle funzioni dose-reazioni
-disponibili, sono dovuti a diversi inquinanti che interagiscono in vari modi a seconda
-del materiale: acidità (biossido di zolfo [SO2], acido nitrico [HNO3]), ozono e particolati.
-
-21
-
-0.814.327
-
-Protezione dell’equilibrio ecologico
-
-Allegato II11
+Allegato II10
 
 Limiti di emissione
 I limiti di emissione elencati nelle tabelle sottostanti si riferiscono alle disposizioni
@@ -1136,9 +1066,9 @@ Liechtenstein
 Lituania
 Lussemburgo
 
-11
+10
 
-22
+20
 
 Livelli di emissione
 1980
@@ -1387,7 +1317,7 @@ di zolfo. La voce della lettera b) sarà inserita nella tabella, mentre le voci 
 lettere a), c) e d) saranno inserite in una nota alla tabella.
 
 Tabella 2
-23
+21
 
 0.814.327
 
@@ -1551,7 +1481,7 @@ Ucraina
 –52 %
 –35 %
 
-24
+22
 
 Riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposferico.
 Prot.
@@ -1684,7 +1614,7 @@ Irlanda
 –27 %
 –8 %
 
-25
+23
 
 0.814.327
 
@@ -1792,7 +1722,14 @@ Comunità europea
 
 a
 
+24
+
 Le cifre si riferiscono alla parte europea della zona EMEP.
+
+Riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposferico.
+Prot.
+
+0.814.327
 
 Tabella 4
 Limiti di emissione per i composti organici volatili
@@ -1817,53 +1754,6 @@ Bulgaria
 Canadaa
 Cipro
 Croazia
-
-81
-351
-533
-324
-217
-2 880
-18
-105
-
-81
-159
-309
-144
-185
-
-0%
-–55 %
-–42 %
-–56 %
-–15 %
-
-14
-90
-
-–22 %
-–14 %
-
-26
-
-Riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposferico.
-Prot.
-
-0.814.327
-
-Parte contraente
-
-Livelli di emissione
-1990
-
-Limiti di emissione
-per il 2010
-
-Riduzione delle emissioni
-in percentuale per il 2010
-(anno di riferimento 1990)
-
 Repubblica Ceca
 Danimarca
 Finlandia
@@ -1889,11 +1779,15 @@ Slovacchia
 Slovenia
 Spagnab
 Svezia
-Svizzera
-Ucraina
-Regno Unito
-Stati Uniti d’Americac
 
+81
+351
+533
+324
+217
+2 880
+18
+105
 435
 178
 209
@@ -1919,10 +1813,21 @@ Stati Uniti d’Americac
 42
 1 094
 526
-292
-1 369
-2 555
 
+81
+159
+309
+144
+185
+
+0%
+–55 %
+–42 %
+–56 %
+–15 %
+
+14
+90
 220
 85
 130
@@ -1943,6 +1848,8 @@ Stati Uniti d’Americac
 100
 523
 
+–22 %
+–14 %
 –49 %
 –52 %
 –38 %
@@ -1968,20 +1875,13 @@ Stati Uniti d’Americac
 40
 669
 241
-144
-797
-1200
 
 –19 %
 –6 %
 –5 %
 –39 %
 –54 %
-–51 %
-–42 %
-–53 %
-
-27
+25
 
 0.814.327
 
@@ -1999,7 +1899,23 @@ Riduzione delle emissioni
 in percentuale per il 2010
 (anno di riferimento 1990)
 
+Svizzera
+Ucraina
+Regno Unito
+Stati Uniti d’Americac
 Comunità europea
+
+292
+1 369
+2 555
+
+144
+797
+1200
+
+–51 %
+–42 %
+–53 %
 
 15 353
 
@@ -2012,7 +1928,7 @@ a
 b
 c
 
-28
+26
 
 Alla ratifica, accettazione o approvazione, o all’adesione al presente protocollo, il Canada
 deve presentare i livelli di emissione del 1990 e i limiti di emissione per il 2010 relativi ai
@@ -2046,7 +1962,7 @@ Si tratta dell’area dell’oblast di Murmansk, la Repubblica di Carelia, l’o
 Leningrado (compreso San Pietroburgo), l’oblast di Pskov, l’oblast di Novgorod e
 l’oblast di Kaliningrad. Il confine della ZGEI coincide con i confini statali e amministrativi delle suddette entità costituenti la Federazione Russa.
 
-29
+27
 
 0.814.327
 
@@ -2067,7 +1983,7 @@ scarico gassoso (espresso come mg/m3), in condizioni normali di temperatura e
 pressione del gas a secco (volume a 273,15 K, 101,3 kPa). Per il contenuto di ossigeno presente nel gas di scarico, si applicano i valori indicati nelle tabelle seguenti
 per ciascuna categoria di fonti. Non è consentito procedere alla diluizione per abbassare la concentrazione degli inquinanti negli scarichi gassosi. Sono escluse le fasi di
 avvio, chiusura e manutenzione dell’impianto.
-3. Le emissioni devono essere monitorate12 in tutti i casi. Occorre verificare il
+3. Le emissioni devono essere monitorate11 in tutti i casi. Occorre verificare il
 rispetto dei valori limite. I metodi di verifica possono comprendere misurazioni in
 continuo o discontinue, l’omologazione o qualsiasi altro metodo tecnicamente
 valido.
@@ -2084,9 +2000,9 @@ emissione sono rispettati se: a) nessuno dei valori medi mensili supera il valor
 limite e b) se il 97 % di tutti i valori medi su 48 ore non supera il 110 % del valore
 limite.
 
-12
+11
 
-30
+28
 
 Il monitoraggio deve essere inteso come un’attività globale, comprendente la misurazione
 delle emissioni, il bilancio di massa, ecc., che può essere effettuata in continuo o in
@@ -2191,7 +2107,7 @@ Gas di altiforni
 nuovi 200
 esistenti 800
 
-31
+29
 
 0.814.327
 
@@ -2258,7 +2174,7 @@ Contenuto di zolfo (% in peso)
 Gasolioa
 a
 
-32
+30
 
 < 0,2 dopo il 1° luglio 2000
 < 0,1 dopo il 1° gennaio 2008
@@ -2295,7 +2211,8 @@ B. Canada
 13. I valori limite per ridurre le emissioni di biossido di zolfo prodotto da fonti fisse
 nuove appartenenti alle categorie di fonti fisse indicate di seguito saranno determinati in base alle informazioni disponibili sulle tecnologie e sui livelli di riduzione,
 compresi i valori limite applicati in altri Paesi, e al seguente documento: Canada
-Gazette, parte I, Department of the Environment, «Thermal Power Generation Emissions – National Guidelines for New Stationary Sources», 15 maggio 1993,
+Gazette, parte I, Department of the Environment, «Thermal Power Generation
+Emissions – National Guidelines for New Stationary Sources», 15 maggio 1993,
 pp. 1633–1638.
 
 C. Stati Uniti d’America
@@ -2348,7 +2265,7 @@ k)
 
 «Hospital/Medical/Infectious Waste Incinerators» – 40 C.F.R., parte 60, sottoparte Ec.
 
-33
+31
 
 0.814.327
 
@@ -2373,7 +2290,7 @@ procedere alla diluizione per abbassare la concentrazione degli inquinanti negli
 scarichi gassosi. I valori limite riguardano, in genere, l’NO e l’NO2, comunemente
 indicati come NOx, espressi come NO2. Sono escluse le fasi di avvio, chiusura e
 manutenzione dell’impianto.
-3. Le emissioni devono essere monitorate13 in tutti i casi. Occorre verificare il
+3. Le emissioni devono essere monitorate12 in tutti i casi. Occorre verificare il
 rispetto dei valori limite. I metodi di verifica possono comprendere misurazioni in
 continuo o meno, l’omologazione o qualsiasi altro metodo tecnicamente valido.
 4. Il campionamento e l’analisi degli inquinanti e i metodi di misurazione di riferimento per calibrare eventuali sistemi di misurazione devono essere conformi alle
@@ -2384,10 +2301,13 @@ di NOx superino i 75 kg/h.
 6. Nel caso di una misurazione in continuo, ad esclusione degli impianti di combustione esistenti della tabella 1, gli standard di emissione sono rispettati se i valori
 medi giornalieri calcolati non superano il valore limite e se nessun valore orario
 supera il valore limite del 100 %.
+7. Nel caso di una misurazione in continuo in un impianto di combustione esistente
+della tabella 1, gli standard di emissione sono rispettati se: a) nessuno dei valori
+medi mensili supera il valore limite e b) se il 95 % di tutti i valori medi su 48 ore
+non supera il 110 % del valore limite.
+12
 
-13
-
-34
+32
 
 Il monitoraggio deve essere inteso come un’attività globale, comprendente la misurazione
 delle emissioni, il bilancio di massa, ecc., che può essere effettuata in continuo o in
@@ -2398,15 +2318,18 @@ Prot.
 
 0.814.327
 
-7. Nel caso di una misurazione in continuo in un impianto di combustione esistente
-della tabella 1, gli standard di emissione sono rispettati se: a) nessuno dei valori
-medi mensili supera il valore limite e b) se il 95 % di tutti i valori medi su 48 ore
-non supera il 110 % del valore limite.
 8. In caso di misurazioni discontinue, gli standard di emissione sono rispettati, come
 requisito minimo, se il valore medio ottenuto su un numero adeguato di misurazioni
 in condizioni rappresentative non supera il valore dello standard di emissione.
 9. Bruciatori e riscaldatori di processo con una potenza termica nominale superiore
 a 50 Mwth:
+
+33
+
+0.814.327
+
+Protezione dell’equilibrio ecologico
+
 Valori limite per le emissioni di NOx prodotte dai bruciatoria
 
 Tabella 1
@@ -2451,23 +2374,15 @@ Combustibile: tutti gli altri gas
 100
 200
 
-35
-
-0.814.327
-
-Protezione dell’equilibrio ecologico
-
-Valore limite
-(mg/Nm3)b
-
 Combustibili gassosi, impianti esistenti:
+
+350
+
 a
 
 b
 
-36
-
-350
+34
 
 I valori limite sono applicabili, in particolare, a:
 – impianti in cui i prodotti della combustione sono utilizzati per il riscaldamento diretto,
@@ -2545,7 +2460,7 @@ medi e leggeri.
 Questi valori limite non sono applicabili a turbine a combustione funzionanti per meno di
 150 ore all’anno.
 
-37
+35
 
 0.814.327
 
@@ -2599,7 +2514,7 @@ Motori ad iniezione per compressione (= diesel), > 5 MWth
 
 a
 
-38
+36
 
 Tabella 4
 
@@ -2668,7 +2583,7 @@ c)
 CME, National Emission Guidelines for Cement Kilns, marzo 1998,
 PN1284.
 
-39
+37
 
 0.814.327
 
@@ -2679,7 +2594,7 @@ C. Stati Uniti d’America
 appartenenti alle categorie di fonti fisse indicate di seguito sono indicati nei seguenti
 documenti:
 
-40
+38
 
 a)
 
@@ -2763,7 +2678,7 @@ impianto dei veicoli di categoria M1;
 ii) cabine di autocarri, definite come la cabina per il guidatore, e tutto
 l’alloggiamento integrato per l’apparecchiatura tecnica dei veicoli delle
 categorie N2 e N3;
-41
+39
 
 0.814.327
 
@@ -2795,7 +2710,7 @@ massima superiore a 3,5 Mg ma inferiore o uguale a 12 Mg;
 – categoria N3: veicoli destinati al trasporto di merci, aventi massa
 massima superiore a 12 Mg;
 
-42
+40
 
 e)
 
@@ -2870,7 +2785,7 @@ j)
 di gomma naturale o sintetica e altri processi per la lavorazione di gomma
 naturale o sintetica al fine di ottenere un prodotto finale;
 
-43
+41
 
 0.814.327
 
@@ -2896,7 +2811,7 @@ al di fuori dell’impianto di produzione, o
 ii) il rivestimento originale dei veicoli stradali, o di parti di essi, con materiali tipo finitura se il trattamento è eseguito al di fuori della linea originale di produzione, o
 iii) il rivestimento di rimorchi (compresi i semirimorchi);
 
-44
+42
 
 n)
 
@@ -2966,11 +2881,11 @@ per il sistema riproduttivo o che possono provocare il cancro, possibili
 alterazioni genetiche ereditarie, il cancro per inalazione, ridurre la fertilità o provocare danni ai feti.
 4. Devono essere effettuate le seguenti operazioni:
 
-14
+13
 
 a)
 
-monitorare le emissioni di COVNM14 e verificarne la conformità ai valori
+monitorare le emissioni di COVNM13 e verificarne la conformità ai valori
 limite. I metodi di verifica possono comprendere misurazioni in continuo o
 discontinue, l’omologazione o qualsiasi altro metodo tecnicamente valido;
 essi devono inoltre essere economicamente validi;
@@ -2987,7 +2902,7 @@ Il monitoraggio deve essere inteso come un’attività globale, comprendente la 
 delle emissioni, il bilancio di massa, ecc., che può essere effettuata in continuo o in
 maniera discontinua.
 
-45
+43
 
 0.814.327
 
@@ -3049,7 +2964,7 @@ composti considerati è superiore o uguale a 10 g/h.
 eccezioni:
 a)
 
-46
+44
 
 invece di applicare i valori limite per gli impianti indicati di seguito, gli operatori dei rispettivi impianti possono utilizzare un piano di riduzione delle
 emissioni (cfr. l’appendice II del presente allegato). Il piano di riduzione ha
@@ -3144,7 +3059,7 @@ a
 Se si utilizzano tecniche che consentono di riutilizzare il solvente recuperato, il valore
 limite è di 150 mg C/Nm3.
 
-47
+45
 
 0.814.327
 
@@ -3255,7 +3170,7 @@ rivestiti all’anno)
 
 75 g COVNM/m2
 
-48
+46
 
 Riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposferico.
 Prot.
@@ -3361,7 +3276,7 @@ utilizzando lo stesso rivestimento. La superficie dell’area rivestita per elet
 calcolata con la seguente formula: (2 x peso totale del corpo del prodotto):
 (spessore medio della lastra metallica x densità della lastra metallica).
 
-49
+47
 
 0.814.327
 
@@ -3470,7 +3385,7 @@ Impianti esistenti
 
 a
 
-50
+48
 
 Se si utilizzano tecniche che consentono di riutilizzare il solvente recuperato, il valore
 limite è di 150 mg C/Nm3.
@@ -3550,7 +3465,7 @@ fuggitive di COVNM.
 Il valore limite fuggitivo non comprende i solventi venduti come parte di un preparato
 venduto in un contenitore sigillato.
 
-51
+49
 
 0.814.327
 
@@ -3629,7 +3544,7 @@ rotativa su materiali tessili, cartone
 
 a
 
-52
+50
 
 > 30
 
@@ -3735,7 +3650,7 @@ limite è di 150 mg C/Nm3.
 Il valore limite delle emissioni fuggitive non comprende i solventi venduti come parte di
 un preparato in un contenitore sigillato.
 
-53
+51
 
 0.814.327
 
@@ -3793,7 +3708,7 @@ di pulitura superficiale
 
 a
 
-54
+52
 
 10
 
@@ -3891,7 +3806,7 @@ a
 Il rispetto dei valori limite deve essere dimostrato con misurazioni effettuate mediamente
 ogni 15 minuti.
 
-55
+53
 
 0.814.327
 
@@ -3941,7 +3856,7 @@ seguito saranno determinati in base alle informazioni disponibili sulle tecnolog
 sui livelli di riduzione, compresi i valori limite applicati in altri Paesi, e ai seguenti
 documenti:
 
-56
+54
 
 a)
 
@@ -3955,8 +3870,8 @@ CCME, Environmental Guideline for the Control of Volatile Organic Compounds Proc
 
 c)
 
-CCME, Environmental Code of Practice for the Measurement and Control
-of Fugitive VOC Emissions from Equipment Leaks, ottobre 1993, PN1106;
+CCME, Environmental Code of Practice for the Measurement and Control of
+Fugitive VOC Emissions from Equipment Leaks, ottobre 1993, PN1106;
 
 d)
 
@@ -4065,11 +3980,11 @@ sottoparte FFF;
 m) «Petroleum Refinery Equipment Leaks and Wastewater Systems» – 40
 C.F.R., parte 60, sottoparti GGG e QQQ;
 
-57
+55
 
 0.814.327
 
-58
+56
 
 Protezione dell’equilibrio ecologico
 
@@ -4150,7 +4065,7 @@ all’esterno attraverso finestre, porte, sfiati e aperture simili;
 chimiche o fisiche (inclusi ad esempio quelli distrutti mediante incenerimento o altri trattamenti di scarichi gassosi o acque reflue, o catturati,
 ad esempio mediante assorbimento, se non sono registrati ai punti O6,
 O7 o O8);
-59
+57
 
 0.814.327
 
@@ -4174,7 +4089,7 @@ per la verifica di conformità
 4. L’uso del piano di gestione dei solventi sarà determinato in base al requisito
 particolare da verificare come segue:
 
-60
+58
 
 a)
 
@@ -4220,7 +4135,7 @@ I = I1 + I2.
 Frequenza: le emissioni fuggitive di COVNM possono essere determinate con una serie ridotta, ma completa, di misurazioni, che non
 devono essere necessariamente ripetute se l’apparecchio non è modificato.
 
-61
+59
 
 0.814.327
 
@@ -4264,7 +4179,7 @@ percentuale delle emissioni annue di riferimento, denominate emissioni
 obiettivo. Questo esercizio deve avvenire nei seguenti tempi:
 Periodo
 
-62
+60
 
 Emissioni annue massime
 totali consentite
@@ -4335,7 +4250,7 @@ veicoli;
 iv) la conformità è realizzata se l’emissione effettiva di solvente determinata in base al piano di gestione dei solventi è inferiore o uguale
 all’emissione fissata come obiettivo.
 
-63
+61
 
 0.814.327
 
@@ -4381,7 +4296,7 @@ relativo a un’ulteriore riduzione delle emissioni di zolfo.
 una parte che, attraverso gli strumenti di ratifica, accettazione, approvazione o
 adesione, ha dichiarato di voler essere trattata come un Paese ad economia in transizione ai fini dei paragrafi 1 e/o 2 del presente allegato.
 
-64
+62
 
 Riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposferico.
 Prot.
@@ -4417,7 +4332,7 @@ Qualità dei carburanti
 8. Le specifiche di qualità ambientale per la benzina e il diesel sono indicate nelle
 tabelle da 8 a 11.
 
-65
+63
 
 0.814.327
 
@@ -4439,7 +4354,7 @@ e
 f
 g
 
-66
+64
 
 Mc
 N1d
@@ -4744,7 +4659,7 @@ Non applicabile ai motori a gas della fase A e delle fasi B1 e B2.
 Per i motori di cilindrata inferiore a 0,75 dm3 per cilindro e con una potenza a regime
 nominale superiore a 3000 giri al minuto.
 
-67
+65
 
 0.814.327
 
@@ -4859,7 +4774,7 @@ Particolato
 
 a
 
-68
+66
 
 A decorrere dalle date indicate e ad esclusione delle macchine e dei motori destinati
 all’esportazione in Paesi che non sono parti firmatarie del presente protocollo, le parti
@@ -4938,7 +4853,7 @@ veicolo non soddisfano i valori limite.
 Per i tre e quattro ruote, i valori devono essere moltiplicati per un fattore 2.
 Per i tre e quattro ruote, 3,5 g/km.
 
-69
+67
 
 0.814.327
 
@@ -4986,7 +4901,7 @@ atomi di carbonio per molecola
 % v/v
 Altri ossigenatie
 
-70
+68
 
 Limitia
 
@@ -5165,7 +5080,7 @@ In tal caso la parte in questione specifica, in una dichiarazione da depositare 
 strumento di ratifica, accettazione, approvazione o adesione, che intende prolungare tale
 periodo e presenta per iscritto una notifica sulle motivazioni all’Organo esecutivo.
 
-71
+69
 
 0.814.327
 
@@ -5250,7 +5165,7 @@ In tal caso la parte in questione specifica, in una dichiarazione da depositare 
 strumento di ratifica, accettazione, approvazione o adesione, che intende prolungare tale
 periodo e presenta per iscritto una notifica sulle motivazioni all’Organo esecutivo.
 
-72
+70
 
 Riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposferico.
 Prot.
@@ -5359,7 +5274,7 @@ In tal caso la parte in questione specifica, in una dichiarazione da depositare 
 strumento di ratifica, accettazione, approvazione o adesione, che intende prolungare tale
 periodo e presenta per iscritto una notifica sulle motivazioni all’Organo esecutivo.
 
-73
+71
 
 0.814.327
 
@@ -5440,7 +5355,7 @@ SOR/97-493 (6 novembre 1997) e relative modifiche.
 12. «Canadian Environmental Protection Act, Sulphur in Gasoline Regulations»,
 Canada Gazette, parte II, 4 giugno 1999, e relative modifiche.
 
-74
+72
 
 Riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposferico.
 Prot.
@@ -5464,7 +5379,7 @@ c)
 40 C.F.R., parte 80, punto 80.29 – «Controls and Prohibitions on Diesel Fuel
 Quality».
 
-75
+73
 
 0.814.327
 
@@ -5521,7 +5436,7 @@ derivanti dall’impiego di concimi solidi contenenti urea.
 C. Applicazione di effluente animale
 6. Ciascuna parte provvede affinché vengano utilizzate, per quanto essa lo ritenga
 possibile, tecniche di applicazione di fanghi a basse emissioni (indicate nel V documento di orientamento adottato dall’Organo esecutivo nel corso della diciassettesima
-seduta (decisione 1999/1) e nelle eventuali modifiche) che dimostrabilmente riduca76
+seduta (decisione 1999/1) e nelle eventuali modifiche) che dimostrabilmente riduca74
 
 Riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposferico.
 Prot.
@@ -5530,7 +5445,7 @@ Prot.
 
 no le emissioni di almeno il 30 % rispetto al riferimento indicato nel suddetto documento, tenendo conto delle condizioni locali del suolo e delle condizioni geomorfologiche, del tipo di fango utilizzato e della struttura dell’azienda agricola. Le
 scadenze per l’applicazione delle misure in questione sono le seguenti: 31 dicembre
-2009 per le parti ad economia in transizione e 31 dicembre 2007 per le altre parti.15
+2009 per le parti ad economia in transizione e 31 dicembre 2007 per le altre parti.14
 7. Entro un anno dall’entrata in vigore del presente protocollo per le parti interessate, esse provvedono affinché l’effluente animale solido applicato al terreno da arare
 sia incorporato entro almeno 24 ore dall’applicazione, nella misura in cui ritengano
 tale misura applicabile, tenendo conto delle condizioni locali del suolo, delle condizioni geomorfologiche e della struttura dell’azienda agricola.
@@ -5540,22 +5455,22 @@ D. Stoccaggio dell’effluente animale
 grandi dimensioni (con 2000 suini da ingrasso o 750 scrofe o 40 000 capi di pollame), sistemi o tecniche di stoccaggio a basse emissioni dimostrabilmente in grado di
 ridurre le emissioni del 40 % o più rispetto ai sistemi di riferimento (indicati nel
 documento di cui al paragrafo 6), o in alternativa altri sistemi o tecniche di cui sia
-dimostrata un’efficienza equivalente.16
+dimostrata un’efficienza equivalente.15
 9. Per i depositi di fanghi esistenti in allevamenti di suini e pollame di grandi
 dimensioni (con 2000 suini da ingrasso o 750 scrofe o 40 000 capi di pollame), le
 parti devono ottenere una riduzione delle emissioni pari al 40 %, nella misura in cui
 ritengano che le tecniche necessarie a tal fine risultino fattibili sotto il profilo tecnico
-e economico.17 Le scadenze per l’applicazione delle misure in questione sono le
+e economico.16 Le scadenze per l’applicazione delle misure in questione sono le
 seguenti: 31 dicembre 2009 per le parti ad economia in transizione e 31 dicembre
-2007 per le altre parti.18
+2007 per le altre parti.17
+
+14
 
 15
 
 16
 
 17
-
-18
 
 Ai fini del presente prot., per «parte ad economia in transizione» s’intende una parte che,
 attraverso gli strumenti di ratifica, accettazione, approvazione o adesione,
@@ -5578,7 +5493,7 @@ attraverso gli strumenti di ratifica, accettazione, approvazione o adesione,
 ha dichiarato di voler essere trattata come un Paese ad economia in transizione ai fini dei
 par. 6 e/o 9 del presente all.
 
-77
+75
 
 0.814.327
 
@@ -5590,12 +5505,12 @@ suini e pollame di grandi dimensioni (con 2000 suini da ingrasso o 750 scrofe o
 40 000 capi di pollame), sistemi di ricovero dimostrabilmente in grado di ridurre le
 emissioni del 20 % o più rispetto ai sistemi di riferimento (indicati nel documento di
 cui al paragrafo 6), o in alternativa altri sistemi o tecniche di cui sia dimostrata
-un’efficienza equivalente.19 L’applicabilità della presente disposizione può essere
+un’efficienza equivalente.18 L’applicabilità della presente disposizione può essere
 limitata per motivi attinenti al benessere degli animali, ad esempio nel caso di sistemi a letto di paglia per i suini e i volatili e di sistemi all’aperto per il pollame.
 
-19
+18
 
-78
+76
 
 Se una parte ritiene di poter utilizzare sistemi o tecniche diversi aventi un’efficienza
 equivalente comprovata per il deposito degli effluenti animali e per il ricovero degli
@@ -5609,7 +5524,7 @@ Prot.
 
 0.814.327
 
-Campo d’applicazione il 18 settembre 201420
+Campo d’applicazione il 18 settembre 201419
 Stati partecipanti
 
 Ratifica
@@ -5721,7 +5636,7 @@ Unione europea
 a
 b
 
-20
+19
 
 2007
 2005
@@ -5762,10 +5677,10 @@ RU 2006 259 1892, 2009 213, 2013 763 e 2014 3221.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
-79
+77
 
 0.814.327
 
-80
+78
 
 Protezione dell’equilibrio ecologico
