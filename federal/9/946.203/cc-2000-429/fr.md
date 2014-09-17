@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al-Qaïda» ou aux Taliban"
 lang: "fr"
-version: "2014-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20140827/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20140827-fr-pdf-a.pdf"
+version: "2014-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20140918/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20140918-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ au groupe «Al-Qaïda» ou aux Taliban1
 
 946.203
 
-du 2 octobre 2000 (Etat le 27 août 2014)
+du 2 octobre 2000 (Etat le 18 septembre 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -55,7 +55,7 @@ RS 946.231
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3955).
 4
-Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 12 avril 2001
+Nouvelle teneur selon le ch. I de l’O du 11 avr. 2001, en vigueur depuis le 12 avr. 2001
 (RO 2001 1353).
 5
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2002, en vigueur depuis le 2 mai 2002
@@ -70,7 +70,7 @@ RS 946.202
 9
 RS 514.51
 10
-Introduit par le ch. I de l’O du 11 avril 2001 (RO 2001 1353). Abrogé par le ch. I de l’O
+Introduit par le ch. I de l’O du 11 avr. 2001 (RO 2001 1353). Abrogé par le ch. I de l’O
 du 1er mai 2002, avec effet au 2 mai 2002 (RO 2002 1646).
 
 1
@@ -123,7 +123,7 @@ avoirs et des ressources économiques gelés.15
 2
 
 Abrogé par le ch. I de l’O du 1er mai 2002, avec effet au 2 mai 2002 (RO 2002 1646).
-Introduits par le ch. I de l’O du 11 avril 2001 (RO 2001 1353). Abrogés par le ch. I de l’O
+Introduits par le ch. I de l’O du 11 avr. 2001 (RO 2001 1353). Abrogés par le ch. I de l’O
 du 1er mai 2002, avec effet au 2 mai 2002 (RO 2002 1646).
 Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004
 (RO 2004 2579).
@@ -188,7 +188,7 @@ Gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
 l’utilisation des avoirs, à l’exception des actions administratives normales
 effectuées par des instituts financiers;
 
-Introduit par le ch. I de l’O du 11 avril 2001, en vigueur depuis le 12 avril 2001
+Introduit par le ch. I de l’O du 11 avr. 2001, en vigueur depuis le 12 avr. 2001
 (RO 2001 1353).
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2002, en vigueur depuis le 2 mai 2002
 (RO 2002 1646).
@@ -302,9 +302,8 @@ de fournir de l’équipement militaire
 6
 
 Non publiée au RO (voir RO 2013 255 465 691 819 1217 1365 2069 2445 2705 3201
-3281 4097 5493, 2014 393 631 933 1407 2149 2471 2801). Le texte de l’annexe peut être
-commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+3281 4097 5493, 2014 393 631 933 1407 2149 2471 2801 3053). Le texte de l’annexe
+peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
 Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban. O
@@ -315,7 +314,7 @@ Annexe 330
 
 30
 
-Introduite par le ch. II al. 2 de l’O du 11 avril 2001 (RO 2001 1353). Abrogée par le
+Introduite par le ch. II al. 2 de l’O du 11 avr. 2001 (RO 2001 1353). Abrogée par le
 ch. III al. 1 de l’O du 1er mai 2002, avec effet au 2 mai 2002 (RO 2002 1646).
 
 7
