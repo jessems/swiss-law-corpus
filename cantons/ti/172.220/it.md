@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2014-09-05"
-source: "https://www.lexfind.ch/tolv/123360/it"
+version: "2014-09-19"
+source: "https://www.lexfind.ch/tolv/123364/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -4853,20 +4853,6 @@ Sezione degli enti locali
 
 NO
 
-Competenza
-originaria
-CdS
-
-Delega a
-
-Reclamo
-
-Sezione della popolazione,
-Ufficio del commercio e dei
-passaporti
-
-NO
-
 DI
 CdS
 
@@ -4904,24 +4890,6 @@ L
 
 approvazione del regolamento organico speciale per i
 consorzi di sistemazione delle acque, ecc.
-
-VOLUME 11
-Atto
-
-No.
-
-Art.
-
-Oggetto
-
-L
-
-11.4.1.1
-
-2
-
-applicazione delle norme federali in materia
-d’indicazione dei prezzi
 
 DIPARTIMENTO DEL TERRITORIO (DT)
 VOLUME 2
@@ -6350,5 +6318,5 @@ BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43;
 155; BU 2010, 187; BU 2010, 190; BU 2010, 196; BU 2010, 502; BU 2011, 73; BU 2011, 101; BU 2011, 127; BU 2011, 168; BU 2011, 188; BU 2011,
 285; BU 2011, 461; BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU
 2013, 117; BU 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301;
-BU 2014, 366; BU 2014, 440, BU 2014, 445.
-L’allegato è aggiornato al 5 settembre 2014.
+BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456.
+L’allegato è aggiornato al 19 settembre 2014.
