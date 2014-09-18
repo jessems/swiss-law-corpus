@@ -3,106 +3,84 @@ jurisdiction: "AI"
 number: "142.211"
 title: "Standeskommissionsbeschluss über die Betreuung schutzsuchender Ausländer in ausserordentlichen Lagen"
 lang: "de"
-version: "2014-09-16"
-source: "https://www.lexfind.ch/tolv/2601/de"
+version: "2014-09-19"
+source: "https://ai.clex.ch/api/de/texts_of_law/142.211/versions/1091/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/854"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – September 2014
-1
-
 142.211
 
-Standeskommissionsbeschluss
-über
-die Betreuung schutzsuchender Ausländer
-in ausserordentlichen Lagen
-vom 25. Juni 19961
+Standeskommissionsbeschluss über die Betreuung schutzsuchender Ausländer in ausserordentlichen Lagen
+
+vom 25.06.1996 (Stand 19.09.2014)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 2 Abs. 2 der Verordnung über das Asylwesen vom 23. März 2009,2
+
+gestützt auf Art. 2 Abs. 2 der Verordnung über das Asylwesen vom 23. März 2009,
+
 beschliesst:
-Art. 1
-1
 
-Die ausserordentliche Lage kann kantonal, regional oder landesweit auftreten und
-ist wahrscheinlich, wenn infolge einer rasch ansteigenden Zahl von schutzsuchenden Ausländern* die bestehenden Unterbringungs-, Versorgungs- und Betreuungskapazitäten erschöpft sind, so dass besondere Massnahmen erforderlich werden.
+###### Art. 1 Ausserordentliche Lage
 
-Ausserordentliche Lage
+<sup>1</sup> Die ausserordentliche Lage kann kantonal, regional oder landesweit auftreten und ist wahrscheinlich, wenn infolge einer rasch ansteigenden Zahl von schutzsuchenden Ausländern[^1] die bestehenden Unterbringungs-, Versorgungs- und Betreuungskapazitäten erschöpft sind, so dass besondere Massnahmen erforderlich werden.
 
-2
+<sup>2</sup> Die ausserordentliche Lage wird durch Beschluss der Standeskommission festgestellt bzw. widerrufen.
 
-Die ausserordentliche Lage wird durch Beschluss der Standeskommission festgestellt bzw. widerrufen.
-3
+<sup>3</sup> Die Feststellung der ausserordentlichen Lage in dringenden Fällen erfolgt durch den regierenden Landammann.
 
-Die Feststellung der ausserordentlichen Lage in dringenden Fällen erfolgt durch
-den regierenden Landammann.
-Art. 23
-1
+###### Art. 2 Arbeitsgruppe Flüchtlinge
 
-Ist die ausserordentliche Lage festgestellt, obliegt das weitere Vorgehen im Rahmen des Grundkonzeptes der Arbeitsgruppe Flüchtlinge Appenzell I. Rh.
+<sup>1</sup> Ist die ausserordentliche Lage festgestellt, obliegt das weitere Vorgehen im Rahmen des Grundkonzeptes der Arbeitsgruppe Flüchtlinge Appenzell I. Rh.
 
-Arbeitsgruppe
-Flüchtlinge
+<sup>2</sup> Die Standeskommission wählt die Mitglieder der Arbeitsgruppe Flüchtlinge welche vom Gesundheits- und Sozialdepartement geleitet wird. \*
 
-2
+###### Art. 3 Grundkonzept
 
-Die Standeskommission wählt die Mitglieder der Arbeitsgruppe Flüchtlinge welche
-vom Gesundheits- und Sozialdepartement geleitet wird.
-Art. 3
-Die Standeskommission legt auf Antrag der Arbeitsgruppe Flüchtlinge ein Beherbergungs- und Betreuungskonzept fest.
+<sup>1</sup> Die Standeskommission legt auf Antrag der Arbeitsgruppe Flüchtlinge ein Beherbergungs- und Betreuungskonzept fest.
 
-1 Mit Revisionen vom 1. Juni 2003 und 16. September 2014.
-2 Titel abgeändert durch StKB vom 1. Juli 2003. Ingress abgeändert durch StKB vom 16. September
-2014.
-3 Abgeändert (Abs. 2) durch StKB vom 1. Juli 2003.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+###### Art. 4 Zivilschutz
 
-Grundkonzept
+<sup>1</sup> Für den Transport, die Unterbringung und Betreuung können die dafür vorgesehenen Dienste des Zivilschutzes aufgeboten werden.
 
-Gesetzessammlung Appenzell I. Rh. – September 2014
+<sup>2</sup> Das Aufgebot erfolgt durch die Standeskommission auf Antrag des Gesundheits- und Sozialdepartementes und in Absprache mit dem kantonalen Amt für Zivilschutz. \*
 
-142.211
+###### Art. 5 Unterkünfte
 
-2
+<sup>1</sup> Die Unterbringung der Schutzsuchenden soll soweit möglich in oberirdischen Unterkünften (z.B. Truppenunterkünfte) erfolgen.
 
-Art. 41
-Zivilschutz
+<sup>2</sup> Die Eigentümer sind verpflichtet, die Anlagen gegen Entschädigung zur Verfügung zu stellen. Die Arbeitsgruppe regelt die Benützung vertraglich.
 
-1
+###### Art. 6 Betreuungsgrundsätze
 
-Für den Transport, die Unterbringung und Betreuung können die dafür vorgesehenen Dienste des Zivilschutzes aufgeboten werden.
-2
+<sup>1</sup> Den Schutzsuchenden ist gemäss den Fachbehelfen des Bundesamtes für Flüchtlinge eine einfache Betreuung anzubieten. Sie sind für die Ausführung von Arbeiten beizuziehen. Der Grundlebensbedarf ist unter Kostenfolge durch den Kanton zu gewährleisten.
 
-Das Aufgebot erfolgt durch die Standeskommission auf Antrag des Gesundheitsund Sozialdepartementes und in Absprache mit dem kantonalen Amt für Zivilschutz.
-Art. 5
-Unterkünfte
+###### Art. 7 \* Verkehr mit dem Büro
 
-1
+<sup>1</sup> Verbindungsorgan zum Bund ist das Gesundheits- und Sozialdepartement.
 
-Die Unterbringung der Schutzsuchenden soll soweit möglich in oberirdischen Unterkünften (z.B. Truppenunterkünfte) erfolgen.
-2
+###### Art. 8 Inkrafttreten
 
-Die Eigentümer sind verpflichtet, die Anlagen gegen Entschädigung zur Verfügung
-zu stellen. Die Arbeitsgruppe regelt die Benützung vertraglich.
-Art. 6
-Betreuungsgrundsätze
+<sup>1</sup> Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
-Den Schutzsuchenden ist gemäss den Fachbehelfen des Bundesamtes für Flüchtlinge eine einfache Betreuung anzubieten. Sie sind für die Ausführung von Arbeiten
-beizuziehen. Der Grundlebensbedarf ist unter Kostenfolge durch den Kanton zu
-gewährleisten.
-Art. 72
+cGS -
 
-Verkehr mit dem
-Büro
+# Änderungstabelle – Nach Beschluss
 
-Verbindungsorgan zum Bund ist das Gesundheits- und Sozialdepartement.
-Art. 8
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 25.06.1996 | 25.06.1996 | Erlass | Erstfassung | - |
+| 01.07.2003 | 01.07.2003 | Art. 2 Abs. 2 | geändert | - |
+| 01.07.2003 | 01.07.2003 | Art. 4 Abs. 2 | geändert | - |
+| 01.07.2003 | 01.07.2003 | Art. 7 | geändert | - |
 
-Inkrafttreten
+# Änderungstabelle – Nach Artikel
 
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 25.06.1996 | 25.06.1996 | Erstfassung | - |
+| Art. 2 Abs. 2 | 01.07.2003 | 01.07.2003 | geändert | - |
+| Art. 4 Abs. 2 | 01.07.2003 | 01.07.2003 | geändert | - |
+| Art. 7 | 01.07.2003 | 01.07.2003 | geändert | - |
 
-1 Abgeändert (Abs. 2) durch StKB vom 1. Juli 2003.
-2 Abgeändert durch StKB vom 1. Juli 2003.
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
