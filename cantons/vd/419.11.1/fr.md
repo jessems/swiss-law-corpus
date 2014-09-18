@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "419.11.1"
 title: "RÈGLEMENT d’application de la loi du 12 décembre 2007 sur la Haute école pédagogique"
 lang: "fr"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/135484/fr"
+version: "2014-09-19"
+source: "https://www.lexfind.ch/tolv/135485/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24217"
 format: "pdf"
 ---
 
-Adopté le 03.06.2009, entrée en vigueur le 01.08.2009 - Etat au 01.07.2014 (en vigueur)
+Adopté le 03.06.2009, entrée en vigueur le 01.08.2009 - Etat au 19.09.2014 (en vigueur)
 
 RÈGLEMENT
 d’application de la loi du 12 décembre 2007 sur la Haute école pédagogique
@@ -892,32 +892,63 @@ précisé dans les règlements d'études.
 Sont retenus les candidats qui obtiennent le plus de points.
 
 Art. 70
-Admission sur dossier et admission avec validation des acquis de l’expérience2
+Admission sur dossier et admission avec validation des acquis de l’expérience2, 3
 1
 Pour autant que les exigences de la reconnaissance intercantonale des titres le permettent, les règlements d’études des
 différentes filières peuvent prévoir une admission sur dossier ou une admission avec validation des acquis de l’expérience
 (VAE).
 2
 
-Dans ces cas, une finance de Fr. 1'000.- , destinée à couvrir une partie des frais de constitution du dossier et d’évaluation
-d’entretien, est perçue par la HEP, en sus de la finance d’inscription prévue à l’article 64 du présent règlement.
+…
+
+Art. 70a
+
+Finances3
+a) Admission sur dossier
+
+1
+
+Le candidat à l’admission sur dossier s’acquitte, en sus de la finance d’inscription prévue à l’article 64 du présent
+règlement, d’une finance non remboursable de Fr. 200.- à titre de frais de traitement de la demande.
+2
+
+Les frais de traitement de la demande sont perçus par la HEP lors de l’inscription.
+
+419.11.1
+Art. 70b
+
+R. applic. LHEP
+
+b) Admission avec validation des acquis de l’expérience3
+
+1
+
+Le candidat à l’admission avec VAE s’acquitte, en sus de la finance d’inscription prévue à l’article 64 du présent
+règlement, d’une finance non remboursable de Fr. 100.- à titre de frais de traitement de la demande.
+2
+
+Les frais de traitement de la demande sont perçus par la HEP lors de l’inscription.
+
+3
+
+Si le candidat choisit de poursuivre la préparation d’un dossier de VAE, il s’acquitte simultanément auprès de la HEP
+d’une finance non remboursable de Fr. 1'000.-, destinée à couvrir une partie des frais de constitution du dossier et
+d’entretien d’évaluation.
 Art. 71
 Changement de filière
 1
 L'étudiant qui désire changer de filière d’études au sein de la HEP doit remplir les conditions d'admission de sa nouvelle
 filière.
 2
-3
 
 Les règlements de filière précisent le délai pendant lequel le changement est autorisé.
+
+3
 
 Le changement de filière n’est pas autorisé lorsque l’étudiant a été exclu pour des motifs correspondant aux lettres a à d
 de l’article 75 du présent règlement.
 
-419.11.1
 SECTION IV
-
-R. applic. LHEP
 
 ARRÊT DES ÉTUDES
 
@@ -995,6 +1026,11 @@ Dispense
 1
 Sauf cas de force majeure, le congé, l’arrêt définitif des études ou l’exclusion en cours de semestre ne dispense pas du
 paiement des droits d’inscription relatifs au semestre courant.
+
+419.11.1
+
+Haute école pédagogique
+
 Art. 79
 Dégrèvement
 1
@@ -1014,11 +1050,6 @@ après consultation de cette dernière.
 
 Sauf cas de force majeure, le congé, l’arrêt définitif des études ou l’exclusion en cours de semestre ne dispense pas du
 paiement de la taxe semestrielle relative au semestre courant.
-
-419.11.1
-
-Haute école pédagogique
-
 Art. 81
 Délais
 1
@@ -1085,6 +1116,10 @@ Le médecin cantonal désigne un médecin conseil de la HEP. En cas de problème
 entrave à la formation concernée, notamment dans sa partie pratique, le médecin conseil rencontre l’étudiant pour
 déterminer les éventuelles suites à donner. Il fait part de son préavis au Comité de direction, qui statue.
 
+419.11.1
+
+R. applic. LHEP
+
 Chapitre VI
 
 Promotion de l'égalité et médiation
@@ -1110,14 +1145,10 @@ Décisions sujettes à recours
 1
 La Commission de recours (ci-après : la Commission) connaît des recours contre les décisions du Comité de direction qui
 concernent notamment :
-
-419.11.1
 a.
 b.
 c.
 d.
-
-R. applic. LHEP
 
 les équivalences de titres à l’admission ;
 les admissions ;
@@ -1170,7 +1201,7 @@ Le Département de la formation, de la jeunesse et de la culture est chargé de 
 vigueur le 1er août 2009.
 
 en vigueur
-Etat au 01.07.2014
+Etat au 19.09.2014
 
 Tableau des modifications ( RLHEP )
 
@@ -1232,6 +1263,8 @@ Alinéa(s)
 
 55
 
+En vigueur le
+
 Etat
 Modification
 
@@ -1281,7 +1314,42 @@ historique
 
 70
 
+419.11.1-03
+
+modif. en
+
+(RA/FAO 19.09.2014)
+
+ev le 19.09.2014
+
+(RA/FAO 19.09.2014)
+
+bloc le 10.09.2014
+Actes liés
+Art.
+70
+
+Alinéa(s)
+2
+
 En vigueur le
+
+Etat
+Abrogation
+
+historique
+
+70a
+
+Introduction
+
+historique
+
+70b
+
+Introduction
+
+historique
 
 419.11.1
 
