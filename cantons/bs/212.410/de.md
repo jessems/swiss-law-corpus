@@ -3,19 +3,19 @@ jurisdiction: "BS"
 number: "212.410"
 title: "Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/22624/de"
+version: "2014-09-21"
+source: "https://www.lexfind.ch/tolv/22625/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5161"
 format: "pdf"
 ---
 
-Kindes- und Erwachsenenschutz. V
+Kindes- und Erwachsenenschutz: Verordnung
 
 212.410
 
 Verordnung zum kantonalen Kindes- und
 Erwachsenenschutzgesetz (VoKESG)
-Vom 16. April 2013 (Stand 1. Januar 2013)
+Vom 16. April 2013 (Stand 21. September 2014)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 25 des Kindes- und Erwachsenenschutzgesetzes
 (KESG) vom 12. September 2012 1),
@@ -35,8 +35,8 @@ Umwelt.
 
 Organisation
 
-Die KESB ist eine eigene Dienststelle. Sie umfasst zwei im Entscheid unabhängige Spruchkammern zum Erlass der behördlichen
-Massnahmen und Anordnungen. Sie umfasst im Weiteren einen Abklärungsdienst, einen Finanzdienst und weitere zur Aufgabenerfüllung notwendige Dienste.
+Die KESB ist eine eigene Dienststelle. Sie umfasst zwei im Entscheid
+unabhängige Spruchkammern zum Erlass der behördlichen Massnahmen und Anordnungen. Sie umfasst im Weiteren einen Abklärungsdienst, einen Finanzdienst und weitere zur Aufgabenerfüllung notwendige Dienste.
 2
 Die Aufgaben der KESB sind die fachliche Vorbereitung der Entscheidungen von behördlichen Massnahmen, die Antragstellung, die
 Entscheidfassung, die Prüfung und Genehmigung von Rechtsgeschäften sowie die Prüfung und Genehmigung der Rechnungen und Berichte der Mandatsträgerinnen und Mandatsträger.
@@ -50,9 +50,7 @@ Zusammensetzung und Beschlussfassung der Spruchkammer im Allgemeinen
 
 In der Spruchkammer müssen für die Kollegialentscheide mindestens zwei verschiedene Fachdisziplinen vertreten sein.
 2
-Für die zum Erlass der behördlichen Massnahme korrekte
-Zusammensetzung der Spruchkammer ist die Vorsitzende bzw. der
-Vorsitzende verantwortlich.
+Für die zum Erlass der behördlichen Massnahme korrekte Zusammensetzung der Spruchkammer ist die Vorsitzende bzw. der Vorsitzende verantwortlich.
 3
 Die Spruchkammer fasst ihre Beschlüsse durch Mehrheitsentscheid.
 1
@@ -93,9 +91,8 @@ Bei Kollegialentscheiden mit mündlichen Verhandlungen setzt sich
 die Spruchkammer aus der bzw. dem Vorsitzenden sowie in der Regel
 zwei externen Mitgliedern gemäss § 1 Abs. 2 des Kindes- und Erwachsenenschutzgesetzes (KESG) zusammen.
 2
-In Ausnahmefällen setzt sich die Spruchkammer aus beiden Vorsitzenden sowie drei externen Mitgliedern gemäss § 1 Abs. 2 KESG
-zusammen. Als Ausnahmefälle gelten insbesondere Entscheidungen,
-für die mindestens drei unterschiedliche Fachkompetenzen im Entscheidgremium erforderlich sind.
+In Ausnahmefällen setzt sich die Spruchkammer aus beiden Vorsitzenden sowie drei externen Mitgliedern gemäss § 1 Abs. 2 KESG zusammen. Als Ausnahmefälle gelten insbesondere Entscheidungen, für
+die mindestens drei unterschiedliche Fachkompetenzen im Entscheidgremium erforderlich sind.
 3
 Im Rahmen von Kollegialentscheidungen mit mündlichen Verhandlungen wirkt eine Kammerschreiberin bzw. ein Kammerschreiber mit.
 Ihr bzw. ihm kommt beratende Stimme zu.
@@ -110,17 +107,22 @@ Der Regierungsrat wählt die externen Mitglieder der Spruchkammern auf eine Amts
 Der Wahlvorschlag wird vom zuständigen Departement vorgelegt
 1
 
-§ 7.
+§ 7. 2)
 
 Entschädigung der externen Mitglieder der Spruchkammern
 
-Die Entschädigung der externen Spruchkammermitglieder entspricht dreiviertel der Entschädigung für ordentliche Richterinnen
-und Richter des Zivilgerichts gemäss Verordnung betreffend Richterentschädigungen vom 6. Februar 1973.
+Die Entschädigung der externen Spruchkammermitglieder entspricht der Entschädigung für ordentliche Richterinnen und Richter
+des Zivilgerichts gemäss Verordnung betreffend Richterentschädigungen vom 6. Februar 1973.
 1
+
+2)
 
 2
 
-Kindes- und Erwachsenenschutz. V
+§ 7 in der Fassung des RRB vom 16. 9. 2014 (wirksam seit 1. 1. 2014, publiziert
+am 20. 9. 2014).
+
+Kindes- und Erwachsenenschutz: Verordnung
 
 § 8.
 
@@ -128,8 +130,7 @@ Kindes- und Erwachsenenschutz. V
 
 Beauftragte Fachstellen und Subsidiarität
 
-Die KESB kann gestützt auf § 2 Abs. 2 KESG als geeignete Fachstellen namentlich die Abteilung Sucht und den Kinder- und Jugenddienst mit Abklärungen beauftragen. Die beauftragte Stelle ist zur
-Erfüllung ihres Auftrags ermächtigt, die notwendigen Auskünfte einzuholen und kann von anderen kantonalen Verwaltungsbehörden und
+Die KESB kann gestützt auf § 2 Abs. 2 KESG als geeignete Fachstellen namentlich die Abteilung Sucht und den Kinder- und Jugenddienst mit Abklärungen beauftragen. Die beauftragte Stelle ist zur Erfüllung ihres Auftrags ermächtigt, die notwendigen Auskünfte einzuholen und kann von anderen kantonalen Verwaltungsbehörden und
 Gerichten die Mitwirkung gemäss § 10 Abs. 1 KESG beanspruchen.
 2
 Im Sinne der Subsidiarität sind Anträge und Meldungen direkt an
@@ -158,8 +159,8 @@ II. Verfahren vor der KESB
 
 Rechtliches Gehör
 
-Die Anhörung der betroffenen Person kann durch Mitarbeitende
-des Abklärungsdienstes der KESB erfolgen.
+Die Anhörung der betroffenen Person kann durch Mitarbeitende des
+Abklärungsdienstes der KESB erfolgen.
 2
 Vorbehalten bleiben die Bestimmungen im Zusammenhang mit der
 Anhörung des Kindes gemäss Art. 314a ZGB, der Anhörung im Falle
@@ -191,10 +192,7 @@ von der das Protokoll verfassenden Person zu unterzeichnen.
 
 Personen- und Familienrecht
 
-Auf Anordnung der Vorsitzenden oder des Vorsitzenden der
-Spruchkammer können anstelle einer schriftlichen Protokollierung
-die Aussagen auf Tonband, auf Video oder mit anderen geeigneten
-technischen Hilfsmitteln aufgezeichnet werden.
+Auf Anordnung der Vorsitzenden oder des Vorsitzenden der Spruchkammer können anstelle einer schriftlichen Protokollierung die Aussagen auf Tonband, auf Video oder mit anderen geeigneten technischen Hilfsmitteln aufgezeichnet werden.
 3
 Vorbehalten bleibt Art. 314a Abs. 2 ZGB.
 2
@@ -215,8 +213,7 @@ Beurkundung von Vorsorgeaufträgen
 Für die Entgegennahme und Beurkundung der Willenserklärungen
 gemäss Art. 361 ZGB sind die Vorsitzenden der Spruchkammern zuständig.
 2
-Für das Beurkundungsverfahren und die Gestalt der öffentlichen
-Urkunde gelten die Bestimmungen des Notariatsgesetzes des Kantons
+Für das Beurkundungsverfahren und die Gestalt der öffentlichen Urkunde gelten die Bestimmungen des Notariatsgesetzes des Kantons
 Basel-Stadt vom 18. Januar 2006 sinngemäss.
 1
 
@@ -226,7 +223,8 @@ Hinterlegung von Vorsorgeaufträgen
 
 Ein Vorsorgeauftrag kann der KESB gegen Gebühr zur Aufbewahrung übergeben werden.
 2
-Auf Begehren der Vorsorgeauftraggeberin oder des Vorsorgeauftraggebers händigt die KESB den bei ihr hinterlegten Vorsorgeauftrag aus.
+Auf Begehren der Vorsorgeauftraggeberin oder des Vorsorgeauftraggebers händigt die KESB den bei ihr hinterlegten Vorsorgeauftrag
+aus.
 1
 
 IV. Rekurskommission für fürsorgerische Unterbringungen (FURekurskommission)
@@ -245,7 +243,7 @@ behandelt oder untersucht hat.
 
 4
 
-Kindes- und Erwachsenenschutz. V
+Kindes- und Erwachsenenschutz: Verordnung
 
 § 18.
 
@@ -265,30 +263,29 @@ Kenntnis und fordert sie zur schriftlichen Stellungnahme auf.
 
 Gutachten und ärztliche Stellungnahmen
 
-Die gemäss Art. 450e Abs. 3 ZGB einzuholenden fachärztlichen
-Gutachten können auch durch ein ärztliches Mitglied der FU-Rekurskommission erstellt werden. Dieses Mitglied kann der in derselben
-Sache entscheidenden Spruchkammer nicht angehören.
+Die gemäss Art. 450e Abs. 3 ZGB einzuholenden fachärztlichen Gutachten können auch durch ein ärztliches Mitglied der FU-Rekurskommission erstellt werden. Dieses Mitglied kann der in derselben Sache
+entscheidenden Spruchkammer nicht angehören.
 2
-Die bzw. der Vorsitzende kann einen Bericht einer einweisenden,
-behandelnden oder vorbehandelnden Ärztin bzw. Arztes einholen.
+Die bzw. der Vorsitzende kann einen Bericht einer einweisenden, behandelnden oder vorbehandelnden Ärztin bzw. Arztes einholen.
 3
-Die bzw. der Vorsitzende kann Ärztinnen und Ärzte der Einrichtung als Experten zur Verhandlung vorladen.
+Die bzw. der Vorsitzende kann Ärztinnen und Ärzte der Einrichtung
+als Experten zur Verhandlung vorladen.
 1
 
 § 20.
 
 Durchführung der Verhandlung
 
-Die Vorladung zu mündlichen Verhandlungen gemäss Art. 450e
-Abs. 4 ZGB und § 19 KESG richtet sich nach Art. 133 ff. ZPO.
+Die Vorladung zu mündlichen Verhandlungen gemäss Art. 450e Abs.
+4 ZGB und § 19 KESG richtet sich nach Art. 133 ff. ZPO.
 2
 Die anlässlich einer mündlichen Verhandlung getätigten Aussagen
 der Beschwerdeführerin bzw. des Beschwerdeführers und weiteren
 angehörten Personen werden in ihrem wesentlichen Inhalt zu Protokoll genommen. Das Protokoll ist von der das Protokoll verfassenden
 Person zu unterzeichnen.
 3
-Auf Anordnung der bzw. des Vorsitzenden der Spruchkammer können anstelle einer schriftlichen Protokollierung die Aussagen auf
-Tonband, auf Video oder mit anderen geeigneten technischen Hilfsmitteln aufgezeichnet werden.
+Auf Anordnung der bzw. des Vorsitzenden der Spruchkammer können anstelle einer schriftlichen Protokollierung die Aussagen auf Tonband, auf Video oder mit anderen geeigneten technischen Hilfsmitteln
+aufgezeichnet werden.
 4
 Die Spruchkammer hört die Beschwerdeführerin bzw. den Beschwerdeführer an und führt die Verhandlung durch. Von dieser Anhörung kann nur abgesehen werden, wenn die Beschwerdeführerin
 bzw. der Beschwerdeführer sie ablehnt oder ihr unentschuldigt fern
@@ -321,57 +318,67 @@ Teilzeitarbeitspensum wahrgenommen.
 Die Entschädigung der Mitglieder der FU-Rekurskommission entspricht der Entschädigung für ordentliche Richterinnen und Richter
 erstinstanzlicher Gerichte gemäss Verordnung betreffend Richterentschädigungen.
 3
-Die gemäss Art. 450e Abs. 3 ZGB einzuholenden fachärztlichen
-Gutachten durch ein ärztliches Mitglied der FU-Rekurskommission
-werden pauschal mit CHF 600 pro Fall entschädigt. Bei ausserordentlich umfangreichen und komplexen Begutachtungen kann die bzw.
-der Vorsitzende ausnahmsweise eine einmalige Entschädigung festsetzen. Für die Bemessung ist der Aufwand massgebend.
+Die gemäss Art. 450e Abs. 3 ZGB einzuholenden fachärztlichen Gutachten durch ein ärztliches Mitglied der FU-Rekurskommission werden pauschal mit CHF 600 pro Fall entschädigt. Bei ausserordentlich
+umfangreichen und komplexen Begutachtungen kann die bzw. der
+Vorsitzende ausnahmsweise eine einmalige Entschädigung festsetzen.
+Für die Bemessung ist der Aufwand massgebend.
 1
 
 V. Gebühren und Entschädigung
 § 23.
-1
 
 Gebühren der KESB
+
+1
 
 Die KESB erhebt für ihre Tätigkeiten folgende Gebühren:
 1.
 Einzelentscheide CHF 50 bis 500
-1.a. Führung der Beistandschaft: Aufnahme des Inventars und
+1.a.
+Führung der Beistandschaft: Aufnahme des Inventars und
 Anordnung der Aufnahme eines öffentlichen Inventars (Art.
 405 ZGB i.V.m. § 4 lit. d KESG)
-1.b. Anordnung vorsorglicher Massnahmen (Art. 445 ZGB i.V.m.
+1.b.
+Anordnung vorsorglicher Massnahmen (Art. 445 ZGB i.V.m.
 § 4 lit. ha KESG)
 1.c.
 Entzug der aufschiebenden Wirkung einer Beschwerde, sofern der Entscheid in der Sache ebenfalls ein Einzelentscheid
 ist (Art. 450c ZGB i.V.m. § 4 lit. i KESG)
-1.d. Anordnung einer Vertretung (Art. 449a und Art. 314a bis ZGB
+1.d.
+Anordnung einer Vertretung (Art. 449a und Art. 314a bis ZGB
 i.V.m. § 4 lit. hb KESG)
-1.e. Örtliche Zuständigkeit: Einleitung eines Übertragungsverfahrens bei Wohnsitzwechsel (Art. 442 ZGB i.V.m. § 4 lit. g
+1.e.
+Örtliche Zuständigkeit: Einleitung eines Übertragungsverfahrens bei Wohnsitzwechsel (Art. 442 ZGB i.V.m. § 4 lit. g
 KESG)
 1.f.
 Akteneinsicht und Einschränkung des Akteneinsichtsrechts
 soweit nicht aufgrund einer spezialgesetzlichen Regelung unentgeltlich (Art. 449b ZGB i.V.m. § 4 lit. hc KESG)
-1.g. Meldung an das Zivilstandsamt bei umfassender Beistandschaft und Vorsorgeauftrag (Art. 449c ZGB i.V.m. § 4 lit. hd
+1.g.
+Meldung an das Zivilstandsamt bei umfassender Beistandschaft und Vorsorgeauftrag (Art. 449c ZGB i.V.m. § 4 lit. hd
 KESG)
-1.h. Entscheid über die Informationsberechtigung: Auskunft über
+1.h.
+Entscheid über die Informationsberechtigung: Auskunft über
 das Vorliegen und die Wirkungen einer Massnahme (Art. 451
 Abs. 2 ZGB i.V.m. § 4 lit. ja KESG)
 1.i.
 Mitteilung eingeschränkter oder entzogener Handlungsfähigkeit (Art. 452 ZGB i.V.m. § 4 lit. jb KESG)
 1.j.
 Scheidungsfolgen:
-1.ja.
-Neuregelung des Kindesunterhalts bei Einigkeit der
-Eltern oder Tod eines Elternteils (Art. 134 Abs. 2
-ZGB i.V.m. § 4 lit. ka KESG)
+1.ja. 3) Neuregelung des Kindesunterhalts bei Einigkeit der
+Eltern (Art. 134 Abs. 3 ZGB i.V.m. § 4 lit. ka KESG)
+
+3)
+
+§ 23 Abs. 1 Ziff. 1.ja. in der Fassung des RRB vom 16. 9. 2014 (wirksam seit 1.
+7. 2014, publiziert am 20. 9. 2014).
 
 6
 
-Kindes- und Erwachsenenschutz. V
+Kindes- und Erwachsenenschutz: Verordnung
 
 212.410
 
-1.jb.
+1.jb. 4)
 
 1.k.
 1.l.
@@ -390,19 +397,20 @@ Kindes- und Erwachsenenschutz. V
 2.f.
 2.g.
 2.h.
-2.i.
+4)
 
-Neuregelung des persönlichen Verkehrs in nichtstreitigen Fällen ohne gleichzeitige Neubeurteilung
-der elterlichen Sorge und/oder des Unterhalts (Art.
-134 Abs. 4 ZGB i.V.m. 315b Abs. 2 ZGB, § 4 lit. kb
-KESG)
-Antrag zur Anordnung einer Kindesvertretung im Scheidungsverfahren der Eltern (Art. 299 Abs. 2 lit. b ZPO i.V.m.
-§ 4 lit. l KESG)
+Neuregelung des persönlichen Verkehrs und der
+Betreuungsanteile in nichtstreitigen Fällen ohne
+gleichzeitige Neubeurteilung der elterlichen Sorge
+und/oder des Unterhalts (Art. 134 Abs. 4 ZGB i.V.m.
+315b Abs. 2 ZGB, § 4 lit. kb KESG)
+Antrag zur Anordnung einer Kindesvertretung im Scheidungsverfahren der Eltern (Art. 299 Abs. 2 lit. b ZPO i.V.m. §
+4 lit. l KESG)
 Wirkungen der Ehe (Eheschutzmassnahmen): Neuregelung
 des persönlichen Verkehrs in nicht-streitigen Fällen ohne
 gleichzeitige Neubeurteilung der elterlichen Sorge und/oder
-des Unterhalts (Art. 179 Abs. 1 ZGB i.V.m. 315b Abs. 1 Ziff.
-3 ZGB, § 4 lit. m KESG)
+des Unterhalts (Art. 179 Abs. 1 ZGB i.V.m. 315b Abs. 1 Ziff. 3
+ZGB, § 4 lit. m KESG)
 Unterhaltspflicht der Eltern: Genehmigung des Abschlusses
 und der einvernehmlichen Abänderung eines Unterhaltsvertrages (Art. 287 ZGB i.V.m. § 4 lit. n KESG)
 Kindesvermögen:
@@ -411,8 +419,8 @@ Entgegennahme des Kindesvermögensinventars
 nach Tod eines Elternteils und Prüfung der Anordnung der Inventaraufnahme oder periodischen Rechnungsstellung und Berichterstattung (Art. 318 ZGB
 i.V.m. § 4 lit. oa KESG)
 1.nb.
-Bewilligung zur Anzehrung des Kindesvermögens
-bis zu einem Betrag von CHF 5‘000 (Art. 320 ZGB
+Bewilligung zur Anzehrung des Kindesvermögens bis
+zu einem Betrag von CHF 5‘000 (Art. 320 ZGB
 i.V.m. § 4 lit. ob KESG)
 Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544
 Abs. 1bis ZGB i.V.m. § 4 lit. p KESG)
@@ -421,54 +429,103 @@ ZGB i.V.m. § 4 lit. q KESG)
 Kollegialentscheide CHF 100 bis 2'000
 Anordnung, Änderung, Aufhebung einer Massnahme nach
 Kindes- oder Erwachsenenschutzrecht
-Vorsorgeauftrag: Feststellung der Wirksamkeit (Art. 363
-Abs. 1 und 2), Instruktion beauftragte Person, Entscheid
-über Entschädigung und Spesen (Art. 366)
+Vorsorgeauftrag: Feststellung der Wirksamkeit (Art. 363 Abs.
+1 und 2), Instruktion beauftragte Person, Entscheid über Entschädigung und Spesen (Art. 366)
 Entscheidungen im Zusammenhang mit der Patientenverfügung
 Entscheidungen im Zusammenhang mit der Vertretung bei
 medizinischen Massnahmen
 Entscheidungen im Zusammenhang mit dem Aufenthalt in
-Wohn- und Pflegeeinrichtungen, insbesondere bezüglich
-Einschränkung Bewegungsfreiheit
-Entscheidungen im Zusammenhang mit der Vertretung
-durch eine Ehegattin, einen Ehegatten oder eine eingetragene Partnerin bzw. einen eingetragenen Partner
+Wohn- und Pflegeeinrichtungen, insbesondere bezüglich Einschränkung Bewegungsfreiheit
+Entscheidungen im Zusammenhang mit der Vertretung durch
+eine Ehegattin, einen Ehegatten oder eine eingetragene Partnerin bzw. einen eingetragenen Partner
 Zustimmungsgeschäfte (Art. 416 f. ZGB)
 Entscheidungen bezüglich Anlage von Vermögenswerten
 (Art. 6 ff. VBVV)
-Gemeinsame elterliche Sorge und Neuregelung der elterlichen Sorge (Art. 298 Abs. 2 und 3, 298a Abs. 1 und 2 ZGB)
+
+§ 23 Abs. 1 Ziff. 1.jb. in der Fassung des RRB vom 16. 9. 2014 (wirksam seit 1.
+7. 2014, publiziert am 20. 9. 2014).
 
 7
 
 212.410
+2.i. 5)
+2.j.
 
 Personen- und Familienrecht
 
-2.j.
+Entscheidungen in Zusammenhang mit der elterlichen Sorge
+(Art. 298a Abs. 4, 298b Abs. 2, Abs. 3 und Abs. 4 sowie 298d
+ZGB)
+2.ja. 6)
 
-Regelung des persönlichen Verkehrs (Art. 134 Abs. 4 und
-275 Abs. 1 ZGB)
+Neuregelung der elterlichen Sorge und der Obhut
+bei Einigkeit der Eltern (Art. 134 Abs. 3 ZGB)
+2.jb. 7) Neuregelung des persönlichen Verkehrs und der
+Betreuungsanteile in streitigen Fällen (Art. 134 Abs.
+4 und 275 Abs. 1 ZGB)
+2.k. 8) Entscheidungen über den Wechsel des Aufenthaltsortes des
+Kindes (Art. 301a ZGB)
+2.l. 9) Entscheidungen über die Anrechnung der Erziehungsgutschriften (Art. 52fbis AHVV)
 3.
 Berichts- und Rechnungsprüfung CHF 100 bis 7'500
 3.a. Die Höhe der Gebühr für die jährliche Berichts- und Rechnungsprüfung richtet sich nach dem für die Prüfung notwendigen Zeitaufwand und die Komplexität der Verhältnisse.
 3.b. Ist der Aufwand der KESB gering, so ist die Gebühr um bis
 zur Hälfte zu ermässigen; bei einem grossen Aufwand zu verdoppeln, höchstens bis auf CHF 12'500.
-4.
-Gebühren für Urkunden oder andere Bescheinigungen
+4. 10) Sonstige Gebühren
 4.a. Ausstellung einer Urkunde für den Vorsorgeauftrag CHF 10
 bis 500
 4.b. Ausstellung einer Urkunde für die Vertretung der Ehegattin
-bzw. des Ehegatten oder der eingetragenen Partnerin bzw.
-des eingetragenen Partners CHF 10 bis 500
+bzw. des Ehegatten oder der eingetragenen Partnerin bzw. des
+eingetragenen Partners CHF 10 bis 500
 4.c.
 Bescheinigungen über gesetzliche Vertretungsbefugnisse
 CHF 10 bis 500
 4.d. Beratung in Bezug auf die Ausfertigung eines Vorsorgeauftrages und/oder Verurkundung eines Vorsorgeauftrags (§ 10a
 KESG) CHF 100 bis 1'000.
-4.e. Fotokopien oder elektronische Kopien
+4.e.
+Fotokopien oder elektronische Kopien
 4.ea.
 pro Seite CHF 1
 4.eb.
 ab der 40. Seite pro Seite CHF 0.50
+4.f. 11) Hinterlegung eines Vorsorgeauftrages CHF 60
+4.g. 12) Gebühr für die Ausstellung einer Rechtskraftbescheinigung
+CHF 10 bis 100
+§ 23 Abs. 1 Ziff. 2.i. in der Fassung des RRB vom 16. 9. 2014 (wirksam seit 1. 7.
+2014, publiziert am 20. 9. 2014).
+§ 23 Abs. 1 Ziff. 2.ja. in der Fassung des RRB vom 16. 9. 2014 (wirksam seit 1.
+7. 2014, publiziert am 20. 9. 2014).
+7)
+§ 23 Abs. 1 Ziff. 2.jb. in der Fassung des RRB vom 16. 9. 2014 (wirksam seit 1.
+7. 2014, publiziert am 20. 9. 2014).
+8)
+§ 23 Abs. 1 Ziff. 2.k. beigefügt durch RRB vom 16. 9. 2014 (wirksam seit 1. 7.
+2014, publiziert am 20. 9. 2014).
+9)
+§ 23 Abs. 1 Ziff. 2.l. beigefügt durch RRB vom 16. 9. 2014 (wirksam seit 1. 7.
+2014, publiziert am 20. 9. 2014).
+10)
+§ 23 Abs. 1 Ziff. 4. in der Fassung des RRB vom 16. 9. 2014 (wirksam seit 21. 9.
+2014).
+11)
+§ 23 Abs. 1 Ziff. 4.f. beigefügt durch RRB vom 16. 9. 2014 (wirksam seit 21. 9.
+2014).
+12)
+§ 23 Abs. 1 Ziff. 4.g. beigefügt durch RRB vom 16. 9. 2014 (wirksam seit 21. 9.
+2014).
+5)
+
+6)
+
+8
+
+Kindes- und Erwachsenenschutz: Verordnung
+
+212.410
+
+4.h. 13) Entgegennahme der Erklärung über die gemeinsame elterliche Sorge CHF 30
+4.i. 14) Beratung in Bezug auf die gemeinsame elterliche Sorge CHF
+0 bis 1'000
 2
 Ist der Aufwand der KESB gering, so ist die Gebühr gemäss Ziff. 1
 lit. a – p um bis zur Hälfte zu ermässigen; bei einem grossen Aufwand
@@ -496,20 +553,13 @@ der Entschädigung richtet sich nach dem für die Führung der Beistandschaft od
 Komplexität der übertragenen Aufgaben sowie der persönlichen und
 finanziellen Verhältnisse der verbeiständeten oder bevormundeten
 Person.
-1
-
-8
-
-Kindes- und Erwachsenenschutz. V
-
-212.410
-
+2
 Die minimale Entschädigung beträgt pro jährliche Berichtsperiode
 CHF 500.00, die maximale Entschädigung CHF 12'500.00. Ausnahmsweise kann bei besonderen Umständen vom Minimum und Maximum
 abgewichen werden.
 3
 Die Einzelheiten bestimmt das Reglement.
-2
+1
 
 § 26.
 
@@ -525,7 +575,21 @@ unter Berücksichtigung branchenüblicher Ansätze.
 Die Einzelheiten bestimmt das Reglement.
 1
 
+13)
+
+14)
+
+§ 23 Abs. 1 Ziff. 4.h. beigefügt durch RRB vom 16. 9. 2014 (wirksam seit 1. 7.
+2014, publiziert am 20. 9. 2014).
+§ 23 Abs. 1 Ziff. 4.i. beigefügt durch RRB vom 16. 9. 2014 (wirksam seit 1. 7.
+2014, publiziert am 20. 9. 2014).
+
+9
+
+212.410
 § 27.
+
+Personen- und Familienrecht
 
 Spesenersatz
 
@@ -542,7 +606,8 @@ Ausrichtung der Entschädigung und des Spesenersatzes
 im Grundsatz
 
 Die Entschädigung und der Spesenersatz für die Mandatsträgerin
-bzw. den Mandatsträger ist aus dem Vermögen der betroffenen Person zu entrichten, soweit nicht die Voraussetzungen für eine Entschädigung durch den Kanton gemäss § 29 der Verordnung gegeben sind.
+bzw. den Mandatsträger ist aus dem Vermögen der betroffenen Person
+zu entrichten, soweit nicht die Voraussetzungen für eine Entschädigung durch den Kanton gemäss § 29 der Verordnung gegeben sind.
 1
 
 § 29.
@@ -560,16 +625,8 @@ Verordnung.
 3
 Ist die Mandatsträgerin oder der Mandatsträger Ehegattin bzw. Ehegatte, eingetragene Partnerin bzw. eingetragener Partner, Elternteil
 oder Nachkomme der betroffenen Person oder wird das Mandat
-durch eine berufliche Mandatsträgerin oder einen beruflichen Mandatsträger ausgeübt, besteht kein Anspruch auf Entschädigung zu
-Lasten des Kantons. Spesenersatz wird auf Gesuch hin gewährt.
-1
-
-9
-
-212.410
-
-Personen- und Familienrecht
-
+durch eine berufliche Mandatsträgerin oder einen beruflichen Mandatsträger ausgeübt, besteht kein Anspruch auf Entschädigung zu Lasten des Kantons. Spesenersatz wird auf Gesuch hin gewährt.
+4
 Kommt die betroffene Person nachträglich in günstige finanzielle
 Verhältnisse, kann der Kanton sie während 10 Jahren seit Entstehung
 der Kosten zu deren Nachzahlung verpflichten.
@@ -577,7 +634,7 @@ der Kosten zu deren Nachzahlung verpflichten.
 Beim Tod der betroffenen Person können die Erbinnen und Erben
 unter solidarischer Haftung bis zur Höhe des Nettonachlasses zur
 Nachzahlung verpflichtet werden.
-4
+1
 
 § 30.
 
@@ -590,7 +647,13 @@ die von der KESB zugesprochene Entschädigung entsprechend den
 vom Departement genehmigten Richtlinien stunden oder erlassen.
 1
 
+10
+
+Kindes- und Erwachsenenschutz: Verordnung
+
 § 31.
+
+212.410
 
 Unentgeltliche Verfahrensvertretung vor der KESB
 
@@ -629,13 +692,7 @@ Die Mandatsträgerinnen und Mandatsträger haben jährlich auf die
 von der KESB festgesetzten Termine einen Bericht über die persönliche Situation der betroffenen Person und Ausübung des Mandats sowie eine Rechnung zur Genehmigung vorzulegen.
 1
 
-10
-
-Kindes- und Erwachsenenschutz. V
-
 § 35.
-
-212.410
 
 Anlage und Sicherung von Vermögenswerten
 
@@ -650,14 +707,21 @@ Amt für Beistandschaften und Erwachsenenschutz
 
 Das Amt für Beistandschaften und Erwachsenenschutz (ABES) ist
 eine Dienststelle des Departements für Wirtschaft, Soziales und Umwelt.
-2
+1
+
+11
+
+212.410
+
+Personen- und Familienrecht
+
 Die Aufgabe des ABES ist die Führung von Beistandschaften und
-Vormundschaften entsprechend dem Beschluss der KESB. Ausserdem kann die KESB das ABES mit Aufgaben gemäss Art. 392 ZGB
-beauftragen. Das ABES kann im Auftrag der KESB, wenn die Voraussetzungen für die Errichtung einer Beistandschaft nicht gegeben
-sind und keine andere Institution oder Behörde die notwendige Unterstützung bieten kann, der betroffenen Person eine kurzfristige Hilfestellung leisten.
+Vormundschaften entsprechend dem Beschluss der KESB. Ausserdem
+kann die KESB das ABES mit Aufgaben gemäss Art. 392 ZGB beauftragen. Das ABES kann im Auftrag der KESB, wenn die Voraussetzungen für die Errichtung einer Beistandschaft nicht gegeben sind
+und keine andere Institution oder Behörde die notwendige Unterstützung bieten kann, der betroffenen Person eine kurzfristige Hilfestellung leisten.
 3
 Einzelheiten bezüglich der Organisation des ABES, Qualitätsstandards an Mandatsführung und Rechnungsführung, Aktenaufbewahrung und Stundung und Erlass von Entschädigungen sind in der Geschäftsordnung ABES geregelt.
-1
+2
 
 § 37.
 
@@ -678,16 +742,12 @@ Sie übernimmt Abklärungsaufträge gemäss § 8 und vollzieht Entscheide der KE
 KESB in diesen Bereichen und berichtet der KESB vor Ablauf der
 Behandlungszeit.
 3
-Für nachträgliche Verfügungen über den Vollzug, wie Änderung
-und Aufhebung von Weisungen oder Entlassung aus einer Massnahme, ist die KESB zuständig.
+Für nachträgliche Verfügungen über den Vollzug, wie Änderung und
+Aufhebung von Weisungen oder Entlassung aus einer Massnahme, ist
+die KESB zuständig.
 1
 
-11
-
-212.410
 § 39.
-
-Personen- und Familienrecht
 
 Ernennung und Einsatz der beruflichen Mandatsträgerinnen und Mandatsträger
 
@@ -701,6 +761,12 @@ deren Verfügbarkeit und Eignung.
 3
 Die fachliche Aufsicht und Führung der beruflichen Mandatsträgerinnen und Mandatsträger bleiben der Leitung der jeweiligen Dienststelle vorbehalten.
 1
+
+12
+
+Kindes- und Erwachsenenschutz: Verordnung
+
+212.410
 
 VIII. Aufhebung und Änderung bisherigen Rechts
 § 40.
@@ -725,39 +791,61 @@ Alkohol- und Medikamentenmissbrauch sowie gegen den
 Drogenkonsum (Alkohol- und Drogenverordnung) vom 6.
 Oktober 1976
 2
-Die nachstehenden Erlasse werden wie folgt geändert: 2)
+Die nachstehenden Erlasse werden wie folgt geändert: 15)
 a.
-Verordnung betreffend die Zuständigkeiten vom 9. Dezember 2008 3)
+Verordnung betreffend die Zuständigkeiten vom 9. Dezember 2008 16)
 b.
-Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 9. Dezember 1911 4)
+Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 9. Dezember 1911 17)
 c.
-Kantonale Zivilstandsverordnung vom 23. November 2004 5)
+Kantonale Zivilstandsverordnung vom 23. November 2004 18)
 d.
 Verordnung über die Aufnahme von Kindern in Heimen und
-Pflegefamilien vom 9. September 1997 6)
+Pflegefamilien vom 9. September 1997 19)
+e.
+Verordnung über Beiträge an die Betreuung von Kindern
+und Jugendlichen in Heimen und Pflegefamilien (Kinderbetreuungsverordnung, VKB) vom 25. November 2008 20)
+f.
+Verordnung über die Ausbildung der mit Kindesanhörungen
+und Kindesvertretung beauftragten Personen vom 28. August
+2001 21)
+g.
+Verordnung betreffend Einführung des Bundesgesetzes über
+Voraussetzungen und Verfahren bei Sterilisationen vom 8. Januar 2008 22)
+h.
+Verordnung zur Einführung des Bundesgesetzes zum Haager
+Adoptionsabkommen vom 11. Februar 2003 23)
+i.
+Verordnung über das Untersuchungsgefängnis vom 14. November 2000 24)
+j.
+Verordnung über den Notariatstarif vom 19. Juni 2001 25)
 1
 
 § 40 Abs. 2: Die Änderungen werden hier nicht abgedruckt.
 SG 153.110.
+17)
 SG 211.110.
-5)
+18)
 SG 212.100.
-6)
+19)
 SG 212.250.
-2)
-3)
-4)
+20)
+SG 212.470.
+21)
+SG 212.500.
+22)
+SG 212.600.
+23)
+SG 212.800.
+24)
+SG 258.900.
+25)
+SG 292.400.
+15)
+16)
 
-12
+13
 
-Kindes- und Erwachsenenschutz. V
-
-e.
-f.
-g.
-h.
-i.
-j.
+212.410
 k.
 l.
 m.
@@ -766,64 +854,40 @@ o.
 p.
 q.
 
-212.410
+Personen- und Familienrecht
 
-Verordnung über Beiträge an die Betreuung von Kindern
-und Jugendlichen in Heimen und Pflegefamilien (Kinderbetreuungsverordnung, VKB) vom 25. November 2008 7)
-Verordnung über die Ausbildung der mit Kindesanhörungen
-und Kindesvertretung beauftragten Personen vom 28. August
-2001 8)
-Verordnung betreffend Einführung des Bundesgesetzes über
-Voraussetzungen und Verfahren bei Sterilisationen vom 8.
-Januar 2008 9)
-Verordnung zur Einführung des Bundesgesetzes zum Haager
-Adoptionsabkommen vom 11. Februar 2003 10)
-Verordnung über das Untersuchungsgefängnis vom 14. November 2000 11)
-Verordnung über den Notariatstarif vom 19. Juni 2001 12)
 Verordnung betreffend Massnahmen gegen die Tuberkulose
-vom 17. Februar 1931 13)
+vom 17. Februar 1931 26)
 Verordnung zum Gesetz über die Behandlung und Einweisung psychisch kranker Personen (Psychiatrieverordnung)
-vom 8. April 1997 14)
+vom 8. April 1997 27)
 Verordnung für die Schulleitungen der Volksschulen vom 26.
-Juni 2012 15)
+Juni 2012 28)
 Verordnung für die Schulleitungen der weiterführenden
-Schulen vom 26. Juni 2012 16)
+Schulen vom 26. Juni 2012 29)
 Kursgeldverordnung für kantonale Berufsfachschulen vom 5.
-August 2008 17)
-Verordnung zum Gesetz über die direkten Steuern (Steuerverordnung, StV) vom 14. November 2000 18)
+August 2008 30)
+Verordnung zum Gesetz über die direkten Steuern (Steuerverordnung, StV) vom 14. November 2000 31)
 Verordnung zum Gesetz betreffend die Tagesbetreuung von
-Kindern (Tagesbetreuungsverordnung, TBV) vom 25. November 2008 19)
+Kindern (Tagesbetreuungsverordnung, TBV) vom 25. November 2008 32)
 
 Schlussbestimmung
-Diese Verordnung ist zu publizieren. Sie wird rückwirkend am 1. Januar 2013 wirksam. 20)
+Diese Verordnung ist zu publizieren. Sie wird rückwirkend am 1. Januar 2013 wirksam. 33)
 
-SG 212.470.
-SG 212.500.
-SG 212.600.
-10)
-SG 212.800.
-11)
-SG 258.900.
-12)
-SG 292.400.
-13)
 SG 321.900.
-14)
 SG 323.110.
-15)
 SG 411.350.
-16)
+29)
 SG 411.360.
-17)
+30)
 SG 419.300.
-18)
+31)
 SG 640.110.
-19)
+32)
 SG 815.110.
-20)
+33)
 Publiziert am 20. 4. 2013.
-7)
-8)
-9)
+26)
+27)
+28)
 
-13
+14
