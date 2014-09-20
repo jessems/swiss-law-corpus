@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.410"
 title: "Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.410/versions/2545/show_as_json"
+version: "2014-09-21"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.410/versions/3101/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5161"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz
 
 (VoKESG)
 
-Vom 16. April 2013 (Stand 1. Januar 2013)
+Vom 16. April 2013 (Stand 21. September 2014)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -71,9 +71,9 @@ beschliesst:
 
 <sup>2</sup> Der Wahlvorschlag wird vom zuständigen Departement vorgelegt
 
-###### § 7 Entschädigung der externen Mitglieder der Spruchkammern
+###### § 7 \* Entschädigung der externen Mitglieder der Spruchkammern
 
-<sup>1</sup> Die Entschädigung der externen Spruchkammermitglieder entspricht dreiviertel der Entschädigung für ordentliche Richterinnen und Richter des Zivilgerichts gemäss Verordnung betreffend Richterentschädigungen vom 6. Februar 1973.
+<sup>1</sup> Die Entschädigung der externen Spruchkammermitglieder entspricht der Entschädigung für ordentliche Richterinnen und Richter des Zivilgerichts gemäss Verordnung betreffend Richterentschädigungen vom 6. Februar 1973.
 
 ###### § 8 Beauftragte Fachstellen und Subsidiarität
 
@@ -194,8 +194,8 @@ beschliesst:
 - 1.h. Entscheid über die Informationsberechtigung: Auskunft über das Vorliegen und die Wirkungen einer Massnahme (Art. 451 Abs. 2 ZGB i.V.m. § 4 lit. ja KESG)
 - 1.i. Mitteilung eingeschränkter oder entzogener Handlungsfähigkeit (Art. 452 ZGB i.V.m. § 4 lit. jb KESG)
 - 1.j. Scheidungsfolgen:
-  -  Neuregelung des Kindesunterhalts bei Einigkeit der Eltern oder Tod eines Elternteils (Art. 134 Abs. 2 ZGB i.V.m. § 4 lit. ka KESG)
-  -  Neuregelung des persönlichen Verkehrs in nichtstreitigen Fällen ohne gleichzeitige Neubeurteilung der elterlichen Sorge und/oder des Unterhalts (Art. 134 Abs. 4 ZGB i.V.m. 315b Abs. 2 ZGB, § 4 lit. kb KESG)
+  -  Neuregelung des Kindesunterhalts bei Einigkeit der Eltern (Art. 134 Abs. 3 ZGB i.V.m. § 4 lit. ka KESG)
+  -  Neuregelung des persönlichen Verkehrs und der Betreuungsanteile in nichtstreitigen Fällen ohne gleichzeitige Neubeurteilung der elterlichen Sorge und/oder des Unterhalts (Art. 134 Abs. 4 ZGB i.V.m. 315b Abs. 2 ZGB, § 4 lit. kb KESG)
 - 1.k. Antrag zur Anordnung einer Kindesvertretung im Scheidungsverfahren der Eltern (Art. 299 Abs. 2 lit. b ZPO i.V.m. § 4 lit. l KESG)
 - 1.l. Wirkungen der Ehe (Eheschutzmassnahmen): Neuregelung des persönlichen Verkehrs in nicht-streitigen Fällen ohne gleichzeitige Neubeurteilung der elterlichen Sorge und/oder des Unterhalts (Art. 179 Abs. 1 ZGB i.V.m. 315b Abs. 1 Ziff. 3 ZGB, § 4 lit. m KESG)
 - 1.m. Unterhaltspflicht der Eltern: Genehmigung des Abschlusses und der einvernehmlichen Abänderung eines Unterhaltsvertrages (Art. 287 ZGB i.V.m. § 4 lit. n KESG)
@@ -213,12 +213,16 @@ beschliesst:
 - 2.f. Entscheidungen im Zusammenhang mit der Vertretung durch eine Ehegattin, einen Ehegatten oder eine eingetragene Partnerin bzw. einen eingetragenen Partner
 - 2.g. Zustimmungsgeschäfte (Art. 416 f. ZGB)
 - 2.h. Entscheidungen bezüglich Anlage von Vermögenswerten (Art. 6 ff. VBVV)
-- 2.i. Gemeinsame elterliche Sorge und Neuregelung der elterlichen Sorge (Art. 298 Abs. 2 und 3, 298a Abs. 1 und 2 ZGB)
-- 2.j. Regelung des persönlichen Verkehrs (Art. 134 Abs. 4 und 275 Abs. 1 ZGB)
+- 2.i. \* Entscheidungen in Zusammenhang mit der elterlichen Sorge (Art. 298a Abs. 4, 298b Abs. 2, Abs. 3 und Abs. 4 sowie 298d ZGB)
+- 2.j.
+  -  Neuregelung der elterlichen Sorge und der Obhut bei Einigkeit der Eltern (Art. 134 Abs. 3 ZGB)
+  -  Neuregelung des persönlichen Verkehrs und der Betreuungsanteile in streitigen Fällen (Art. 134 Abs. 4 und 275 Abs. 1 ZGB)
+- 2.k. \* Entscheidungen über den Wechsel des Aufenthaltsortes des Kindes (Art. 301a ZGB)
+- 2.l. \* Entscheidungen über die Anrechnung der Erziehungsgutschriften (Art. 52f<sup>bis</sup> AHVV)
 - 3. Berichts- und Rechnungsprüfung CHF 100 bis 7'500
 - 3.a. Die Höhe der Gebühr für die jährliche Berichts- und Rechnungsprüfung richtet sich nach dem für die Prüfung notwendigen Zeitaufwand und die Komplexität der Verhältnisse.
 - 3.b. Ist der Aufwand der KESB gering, so ist die Gebühr um bis zur Hälfte zu ermässigen; bei einem grossen Aufwand zu verdoppeln, höchstens bis auf CHF 12'500.
-- 4. Gebühren für Urkunden oder andere Bescheinigungen
+- 4. \* Sonstige Gebühren
 - 4.a. Ausstellung einer Urkunde für den Vorsorgeauftrag CHF 10 bis 500
 - 4.b. Ausstellung einer Urkunde für die Vertretung der Ehegattin bzw. des Ehegatten oder der eingetragenen Partnerin bzw. des eingetragenen Partners CHF 10 bis 500
 - 4.c. Bescheinigungen über gesetzliche Vertretungsbefugnisse CHF 10 bis 500
@@ -226,6 +230,10 @@ beschliesst:
 - 4.e. Fotokopien oder elektronische Kopien
   -  pro Seite CHF 1
   -  ab der 40. Seite pro Seite CHF 0.50
+- 4.f. \* Hinterlegung eines Vorsorgeauftrages CHF 60
+- 4.g. \* Gebühr für die Ausstellung einer Rechtskraftbescheinigung CHF 10 bis 100
+- 4.h. \* Entgegennahme der Erklärung über die gemeinsame elterliche Sorge CHF 30
+- 4.i. \* Beratung in Bezug auf die gemeinsame elterliche Sorge CHF 0 bis 1'000
 
 <sup>2</sup> Ist der Aufwand der KESB gering, so ist die Gebühr gemäss Ziff. 1 lit. a – p um bis zur Hälfte zu ermässigen; bei einem grossen Aufwand zu erhöhen, maximal aber bis auf CHF 1'000.
 
@@ -378,12 +386,38 @@ KB 20.04.2013
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 16.04.2013 | 01.01.2013 | Erlass | Erstfassung | KB 20.04.2013 |
+| 16.09.2014 | 01.01.2014 | § 7 | totalrevidiert | - |
+| 16.09.2014 | 01.07.2014 | § 23 Abs. 1, lit. 1.j., 1.ja. | geändert | - |
+| 16.09.2014 | 01.07.2014 | § 23 Abs. 1, lit. 1.j., 1.jb. | geändert | - |
+| 16.09.2014 | 01.07.2014 | § 23 Abs. 1, lit. 2.i. | geändert | - |
+| 16.09.2014 | 01.07.2014 | § 23 Abs. 1, lit. 2.j., 2.ja. | geändert | - |
+| 16.09.2014 | 01.07.2014 | § 23 Abs. 1, lit. 2.j., 2.jb. | geändert | - |
+| 16.09.2014 | 01.07.2014 | § 23 Abs. 1, lit. 2.k. | eingefügt | - |
+| 16.09.2014 | 01.07.2014 | § 23 Abs. 1, lit. 2.l. | eingefügt | - |
+| 16.09.2014 | 21.09.2014 | § 23 Abs. 1, lit. 4. | geändert | - |
+| 16.09.2014 | 21.09.2014 | § 23 Abs. 1, lit. 4.f. | eingefügt | - |
+| 16.09.2014 | 21.09.2014 | § 23 Abs. 1, lit. 4.g. | eingefügt | - |
+| 16.09.2014 | 01.07.2014 | § 23 Abs. 1, lit. 4.h. | eingefügt | - |
+| 16.09.2014 | 01.07.2014 | § 23 Abs. 1, lit. 4.i. | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.04.2013 | 01.01.2013 | Erstfassung | KB 20.04.2013 |
+| § 7 | 16.09.2014 | 01.01.2014 | totalrevidiert | - |
+| § 23 Abs. 1, lit. 1.j., 1.ja. | 16.09.2014 | 01.07.2014 | geändert | - |
+| § 23 Abs. 1, lit. 1.j., 1.jb. | 16.09.2014 | 01.07.2014 | geändert | - |
+| § 23 Abs. 1, lit. 2.i. | 16.09.2014 | 01.07.2014 | geändert | - |
+| § 23 Abs. 1, lit. 2.j., 2.ja. | 16.09.2014 | 01.07.2014 | geändert | - |
+| § 23 Abs. 1, lit. 2.j., 2.jb. | 16.09.2014 | 01.07.2014 | geändert | - |
+| § 23 Abs. 1, lit. 2.k. | 16.09.2014 | 01.07.2014 | eingefügt | - |
+| § 23 Abs. 1, lit. 2.l. | 16.09.2014 | 01.07.2014 | eingefügt | - |
+| § 23 Abs. 1, lit. 4. | 16.09.2014 | 21.09.2014 | geändert | - |
+| § 23 Abs. 1, lit. 4.f. | 16.09.2014 | 21.09.2014 | eingefügt | - |
+| § 23 Abs. 1, lit. 4.g. | 16.09.2014 | 21.09.2014 | eingefügt | - |
+| § 23 Abs. 1, lit. 4.h. | 16.09.2014 | 01.07.2014 | eingefügt | - |
+| § 23 Abs. 1, lit. 4.i. | 16.09.2014 | 01.07.2014 | eingefügt | - |
 
 [^1]: SG 212.400.
 [^2]: § 40 Abs. 2: Die Änderungen werden hier nicht abgedruckt.
