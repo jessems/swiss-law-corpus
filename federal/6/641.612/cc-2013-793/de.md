@@ -4,15 +4,15 @@ sr: "641.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/793"
 title: "Verordnung des EFD vom 22. November 2013 über die Steuerbegünstigungen bei der Mineralölsteuer"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/793/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-793-20140101-de-pdf-a.pdf"
+version: "2014-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/793/20140923/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-793-20140923-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 641.612
 Verordnung des EFD
 über die Steuerbegünstigungen bei der Mineralölsteuer
-vom 22. November 2013 (Stand am 1. Januar 2014)
+vom 22. November 2013 (Stand am 23. September 2014)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf das Mineralölsteuergesetz vom 21. Juni 19961
@@ -90,16 +90,6 @@ Nr. 582/20115 einhalten.
 kann analog zum Nachweis über die Einhaltung der Abgasvorschriften nach den
 Weisungen des Bundesamts für Strassen vom 17. September 20106 über die Befreiung von der Typengenehmigung erbracht werden.
 
-3. Abschnitt:
-Steuererleichterung für Treibstoffe aus erneuerbaren Rohstoffen
-Art. 4
-
-Mengen mit Steuererleichterungen
-
-1 Die Steuererleichterung für Treibstoffe aus erneuerbaren Rohstoffen wird für die
-
-Mengen nach Anhang 4 gewährt.
-
 3
 4
 
@@ -112,24 +102,32 @@ Mengen nach Anhang 4 gewährt.
 SR 814.318.142.1
 Richtlinie 88/77/EWG Richtlinie des Rates vom 3. Dez. 1987 zur Angleichung der
 Rechtsvorschriften über Massnahmen gegen die Emissionen gasförmiger Schadstoffe aus
-Dieselmotoren zum Antrieb von Fahrzeugen, ABl. L 36 vom 9.2.1988, S. 33; zuletzt geändert durch die Richtlinie 2001/27/EG, ABl. L 107 vom 18.4.2001, S. 15 sowie Richtlinie 2005/55/EG des europäischen Parlamentes und Rates vom 28. Sept. 2005 zur Angleichung der Rechtvorschriften der Mitgliedstaaten über Massnahmen gegen die Emission
-gasförmiger Schadstoffe und luftverunreinigender Partikel aus Selbstzündungsmotoren
-zum Antrieb von Fahrzeugen und die Emission gasförmiger Schadstoffe aus mit Flüssiggas oder Erdgas betriebenen Fremdzündungsmotoren zum Antrieb von Fahrzeugen, ABl.
-L 275 vom 20.10.2005, S. 1; zuletzt geändert durch die Richtlinie 2008/74/EG, ABl. L
-192 vom 19.7.2008, S. 51.
+Dieselmotoren zum Antrieb von Fahrzeugen, ABl. L 36 vom 9.2.1988, S. 33; zuletzt geändert durch die Richtlinie 2001/27/EG, ABl. L 107 vom 18.4.2001, S. 15 sowie Richtlinie 2005/55/EG des europäischen Parlamentes und Rates vom 28. Sept. 2005 zur
+Anglei-chung der Rechtvorschriften der Mitgliedstaaten über Massnahmen gegen die
+Emission gasförmiger Schadstoffe und luftverunreinigender Partikel aus Selbstzündungsmotoren zum Antrieb von Fahrzeugen und die Emission gasförmiger Schadstoffe
+aus mit Flüssiggas oder Erdgas betriebenen Fremdzündungsmotoren zum Antrieb von
+Fahrzeugen, ABl. L 275 vom 20.10.2005, S. 1; zuletzt geändert durch die Richtlinie
+2008/74/EG, ABl. L 192 vom 19.7.2008, S. 51.
 Verordnung (EU) Nr. 582/2011 der Kommission vom 25. Mai 2011 zur Durchführung
 und Änderung der Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des
 Rates hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und zur Änderung der Anhänge I und III der Richtlinie 2007/46/EG des Europäischen Parlaments
 und des Rates, ABI. L 167 vom 25.6.2011, S. 1; zuletzt geändert durch Verordnung (EU)
 Nr. 64/2012 der Kommission vom 23. Jan. 2012, ABl. L 28 vom 31.1.2012, S. 1.
-Die Weisungen können beim Bundesamt für Strassen unter www.astra.admin.ch >
-Dokumentation > Gesetzgebung > Downloads > Dokumente zum herunterladen betr.
-Strassenverkehr > Weisungen abgerufen und bezogen werden.
+Die Weisungen können beim Bundesamt für Strassen unter www.astra.admin.ch > Dokumentation > Gesetzgebung > Downloads > Dokumente zum herunterladen betr. Strassenverkehr > Weisungen abgerufen und bezogen werden.
 
 Steuerbegünstigungen bei der Mineralölsteuer. V des EFD
 
 641.612
 
+3. Abschnitt:
+Steuererleichterung für Treibstoffe aus erneuerbaren Rohstoffen
+Art. 4
+
+Mengen mit Steuererleichterungen
+
+1 Die Steuererleichterung für Treibstoffe aus erneuerbaren Rohstoffen wird für die
+
+Mengen nach Anhang 4 gewährt.
 2 Die Mengenanteile werden den Steuerpflichtigen in der Reihenfolge der Einrei-
 
 chung der Steueranmeldungen zugeteilt.
@@ -180,22 +178,20 @@ Festsetzung und Berechnung der Flächenziffer
 1 Zur Festsetzung der Flächenziffer werden folgende Flächen und Hauptkulturen
 
 berücksichtigt:
-a.
-
-Futterflächen, die während der Rückerstattungsperiode (Art. 59 Abs. 2
-MinöStV) mindestens einmal zur Futtergewinnung mit einem Motorgerät
-gemäht wurden (Wiesland);
-
-b.
-
-Flugplätze, Exerzierplätze und Allmenden, die während der Rückerstattungsperiode mindestens einmal zur Futtergewinnung mit einem Motorgerät
-gemäht wurden;
-
 3
 
 641.612
 
 Steuern
+
+a.
+
+Futterflächen, die während der Rückerstattungsperiode (Art. 59 Abs. 2 MinöStV) mindestens einmal zur Futtergewinnung mit einem Motorgerät gemäht wurden (Wiesland);
+
+b.
+
+Flugplätze, Exerzierplätze und Allmenden, die während der Rückerstattungsperiode mindestens einmal zur Futtergewinnung mit einem Motorgerät
+gemäht wurden;
 
 c.
 
@@ -407,11 +403,11 @@ Die Änderung kann unter AS 2012 4489 konsultiert werden.
 
 Steuerbegünstigungen bei der Mineralölsteuer. V des EFD
 
-Anhang 1
+Anhang 19
 (Art. 1)
 
 Steuerbegünstigungen
-Zolltarifnummer9
+Zolltarifnummer10
 
 Warenbezeichnung
 
@@ -454,6 +450,7 @@ Gruppe 1: öffentlicher Verkehr
 1919
 
 9
+10
 
 154.–
 154.–
@@ -479,8 +476,8 @@ frei
 
 Benzin und seine Fraktionen
 154.–
-White Spirit
 161.50
+White Spirit
 Öle dieser Nummer
 172.80
 Petroleum:
@@ -555,6 +552,7 @@ frei
 frei
 frei
 
+Berichtigung vom 23. Sept. 2014. Betrifft nur den italienischen Text (AS 2014 3041).
 Siehe SR 632.10 Anhang
 
 7
@@ -752,7 +750,7 @@ Forstwirtschaft, den
 Naturwerkstein-Abbau
 sowie die Berufsfischerei
 
-Gruppe 3: Treibstoffe für bestimmte stationäre Verwendungen10
+Gruppe 3: Treibstoffe für bestimmte stationäre Verwendungen11
 2707.
 
 1010
@@ -835,22 +833,22 @@ frei
 
 2710.
 
-10
-
 11
 
-– Antrieb von Motoren
-für Wärme-KraftKopplungsanlagen
+12
+
+– Antrieb von Motoren für WärmeKraftKopplungsanlagen
 – Stationäre Stromerzeugungsanlagen
 (Antrieb von
-Generatoren)11
+Generatoren)12
 – Ausprobieren von
 neuen Motoren eigener Konstruktion auf
 dem Prüfstand
-– Antrieb von Motoren
-stationärer Wärmepumpen (für die Erzeugung von Wärme
-bzw. wechselweise
-Wärme und Kälte)
+– Antrieb von Motoren stationärer
+Wärmepumpen (für
+die Erzeugung von
+Wärme bzw. wechselweise Wärme und
+Kälte)
 
 Stationäre Verbrennungsmotoren und Gasturbinen dürfen nur mit Brenn- und Treibstoffen nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dez. 1985 (SR 814.318.142.1)
 betrieben werden.
@@ -884,8 +882,6 @@ Steuer
 3811.
 
 3814.
-
-3817.
 
 10
 
@@ -922,8 +918,6 @@ Steuer
 
 0010
 
-0010
-
 Mineralölanteil in Mischungen
 dieser Nummer sowie Biodieselanteil ohne Steuererleichterung
 Kohlenwasserstoffe, acyclische,
@@ -950,7 +944,6 @@ Lösungs- und Verdünnungsmittel,
 anderweit weder genannt noch
 inbegriffen; Zubereitungen zum
 Entfernen von Farben oder Lacken
-Alkylbenzol- und AlkylnaphthalinGemische
 
 Steuerzuschlag
 
@@ -1032,10 +1025,6 @@ frei
 
 frei
 
-8.80
-
-frei
-
 Verwendung
 
 641.612
@@ -1050,11 +1039,20 @@ Ermässigter
 Steuersatz
 Steuer
 
+3817.
 3824.
+
+0010
+
+Alkylbenzol- und AlkylnaphthalinGemische
 
 Verwendung
 
 Steuerzuschlag
+
+8.80
+
+frei
 
 9030
 
@@ -1105,20 +1103,25 @@ Fr.
 
 frei
 
-– Antrieb von Motoren
-für Wärme-KraftKopplungsanlagen12
+– Antrieb von Motoren für WärmeKraftKopplungsanlagen13
 – Stationäre Stromerzeugungsanlagen
 (Antrieb von
-Generatoren)13
-– Antrieb von Motoren
-stationärer Wärmepumpen (für die Erzeugung von Wärme
-bzw. wechselweise
-Wärme und Kälte)
+Generatoren)14
+– Antrieb von Motoren stationärer
+Wärmepumpen (für
+die Erzeugung von
+Wärme bzw. wechselweise Wärme und
+Kälte)
 
 je 1000 l
 bei 15 °C
 Fr.
 
+2711.
+1110
+1210
+1310
+1410
 1910
 
 Erdgas und andere gasförmige
@@ -1130,22 +1133,10 @@ Kohlenwasserstoffe:
 – – Ethylen, Propylen,
 Butylen und Butadien
 – – andere
-
-2110
-2910
-
 – in gasförmigem Zustand:
-– – Erdgas
-– – andere
 
-2711.
-1110
-1210
-1310
-1410
-
-12
 13
+14
 
 –.90
 1.10
@@ -1161,12 +1152,6 @@ frei
 frei
 frei
 
-2.10
-2.10
-
-frei
-frei
-
 je 1000 kg
 Fr.
 
@@ -1178,9 +1163,6 @@ Erdgases in Transitleitungen usw.
 Gasturbinen und
 -motoren stationärer
 Stromerzeugungsanlagen und WärmeKraft-Kopplungsanlagen
-– Ausprobieren von
-neuen Motoren und
-Gasturbinen eigener
 
 Heizöl zu Feuerungszwecken darf nur verwendet werden, wenn der Verbraucher bei der
 Oberzolldirektion eine Verwendungsverpflichtung hinterlegt hat.
@@ -1202,16 +1184,32 @@ Ermässigter
 Steuersatz
 Steuer
 
+2110
+2910
+
+– – Erdgas
+– – andere
+
+2.10
+2.10
+
 Verwendung
 
 Steuerzuschlag
 
+frei
+frei
+
+– Ausprobieren von
+neuen Motoren und
+Gasturbinen eigener
 Konstruktion auf
 dem Prüfstand
 – Antrieb von Gasturbinen und -motoren
 stationärer Wärmepumpen (für die Erzeugung von Wärme
 bzw. wechselweise
 Wärme und Kälte)
+
 je 1000 l
 bei 15 °C
 Fr.
@@ -1408,9 +1406,11 @@ oder fremden Maschinen:
 Festmeter
 – Reisighackmaschinen und Klein-Schnitzelmaschinen bis
 100 PS, je Kubikmeter Schnitzel
-– Gross-Schnitzelmaschinen über 100 PS, je Kubikmeter Schnitzel
+– Gross-Schnitzelmaschinen über 100 PS, je Kubikmeter
+Schnitzel
 4. Holztransporte mit eigenen oder fremden Maschinen und Fahrzeugen:
-a. Rücken mit Traktoren, Motorkarren, Rückezügen und Geländefahrzeugen, ausgenommen Vollernter, je Kubikmeter transportiertes Holz
+a. Rücken mit Traktoren, Motorkarren, Rückezügen und Geländefahrzeugen, ausgenommen Vollernter, je Kubikmeter
+transportiertes Holz
 b. Rücken mit Motorseilwinden, Festseilkranen und Mobilseilkranen
 – bis 800 m, je Kubikmeter geseiltes Holz
 – über 800 m, je Kubikmeter geseiltes Holz
@@ -1445,12 +1445,14 @@ Dieselöl
 1,2
 0,5
 0,5
-0,8
 
 0,2
 0,9
 0,3
 0,3
+
+0,8
+
 0,7
 
 0,7

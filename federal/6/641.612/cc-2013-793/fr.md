@@ -4,8 +4,8 @@ sr: "641.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/793"
 title: "Ordonnance du DFF du 22 novembre 2013 sur les allégements fiscaux pour l'impôt sur les huiles minérales"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/793/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-793-20140101-fr-pdf-a.pdf"
+version: "2014-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/793/20140923/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-793-20140923-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les huiles minérales
 
 641.612
 
-du 22 novembre 2013 (Etat le 1er janvier 2014)
+du 22 novembre 2013 (Etat le 23 septembre 2014)
 
 Le Département fédéral des finances (DFF),
 vu la loi du 21 juin 1996 sur l’imposition des huiles minérales1,
@@ -58,6 +58,8 @@ b.
 
 véhicules répondant aux normes EURO IV, EURO V et EEV sans filtre à
 particules ni système équivalent qui, selon le permis de circulation, ont été
+admis pour la première fois à la circulation au plus tard le 31 décembre
+2007.
 
 RO 2013 4489
 1
@@ -71,8 +73,6 @@ RS 641.611
 
 Impôts
 
-admis pour la première fois à la circulation au plus tard le 31 décembre
-2007.
 2 Sont réputés véhicules routiers avec filtre à particules les véhicules équipés d’un
 
 filtre à particules remplissant les critères fixés à l’annexe 4, ch. 32, de l’ordonnance
@@ -442,12 +442,12 @@ La mod. peut être consultée au RO 2013 4489.
 
 Allégements fiscaux pour l’impôt sur les huiles minérales. O du DFF
 
-Annexe 1
+Annexe 19
 (art. 1)
 
 Allégements fiscaux
 No du tarif
-des douanes9
+des douanes10
 
 Désignation de la marchandise
 
@@ -491,6 +491,7 @@ Groupe 1: transports publics
 2010
 
 9
+10
 
 benzol
 toluol
@@ -607,6 +608,8 @@ Sont comprises les
 courses de remplacement ou de dédoublement et les courses à
 vide nécessitées par les
 besoins du service.
+
+Erratum du 23 sept. 2014, ne concerne que le texte italien (RO 2014 3041).
 
 Voir RS 632.10, annexe
 
@@ -816,7 +819,7 @@ exempt
 
 Emploi
 
-Groupe 3: carburants pour des usages stationnaires déterminés10
+Groupe 3: carburants pour des usages stationnaires déterminés11
 2707.
 
 benzol
@@ -901,9 +904,7 @@ exempt
 
 8.80
 8.80
-8.80
 
-exempt
 exempt
 exempt
 
@@ -921,29 +922,30 @@ exempt
 
 2901.
 
-10
-
 11
+
+12
 
 1091
 2421
-2991
 
 – Propulsion de
-moteurs dans les systèmes de couplage
-chaleur-force
+moteurs dans les
+systèmes de couplage chaleur-force
 – Propulsion de
 groupes électrogènes
 stationnaires
-(génératrices)11
+(génératrices)12
 – Essais de moteurs
-neufs de propre construction, sur le banc
-d’essai
-– Propulsion de moteurs de pompes à
-chaleur stationnaires
-(pour la production
-de chaleur ou la production alternée de
-chaleur et de froid)
+neufs de propre
+construction, sur le
+banc d’essai
+– Propulsion de
+moteurs de pompes
+à chaleur stationnaires (pour la production de chaleur ou la
+production alternée
+de chaleur et de
+froid)
 
 Les moteurs à combustion interne stationnaires ainsi que les turbines à gaz ne peuvent
 être actionnés qu’avec des combustibles et carburants respectant les normes énoncées à
@@ -967,6 +969,7 @@ Désignation de la marchandise
 Taux de faveur
 Impôt
 
+2991
 2902.
 
 2905.
@@ -1040,6 +1043,10 @@ alkylbenzènes et alkylnaphtalènes en
 mélanges
 
 Surtaxe
+
+8.80
+
+exempt
 
 8.80
 8.80
@@ -1184,17 +1191,18 @@ Fr.
 exempt
 
 – Propulsion de
-moteurs dans les systèmes de couplage
-chaleur-force12
+moteurs dans les
+systèmes de couplage chaleur-force13
 – Propulsion de
 groupes électrogènes
 stationnaires
-(génératrices)13
-– Propulsion de moteurs de pompes à
-chaleur stationnaires
-(pour la production
-de chaleur ou la production alternée de
-chaleur et de froid)
+(génératrices)14
+– Propulsion de
+moteurs de pompes
+à chaleur stationnaires (pour la production de chaleur ou la
+production alternée
+de chaleur et de
+froid)
 
 par 1000 l
 à 15 °C
@@ -1234,20 +1242,9 @@ exempt
 par 1000 kg
 Fr.
 
-2110
-2910
-12
-13
-
 – à l’état gazeux:
-– – gaz naturel
-– – autres
-
-2.10
-2.10
-
-exempt
-exempt
+13
+14
 
 – Propulsion de
 turbines à gaz pour
@@ -1261,8 +1258,6 @@ moteurs à gaz de
 groupes électrogènes
 et de systèmes de
 couplage chaleurforce stationnaires
-– Essais de moteurs et
-de turbines à gaz,
 
 L’huile de chauffage pour la combustion ne peut être utilisée que si le consommateur
 a déposé une déclaration de garantie auprès de la Direction générale des douanes.
@@ -1284,18 +1279,33 @@ Désignation de la marchandise
 Taux de faveur
 Impôt
 
+2110
+2910
+
+– – gaz naturel
+– – autres
+
+2.10
+2.10
+
 Emploi
 
 Surtaxe
 
+exempt
+exempt
+
+– Essais de moteurs et
+de turbines à gaz,
 neufs, de propre
 construction, sur le
 banc d’essai
-– Propulsion de turbines et de moteurs à
-gaz de pompes à chaleur stationnaires
-(pour la production
-de chaleur ou la production alternée de
-chaleur et de froid)
+– Propulsion de
+turbines et de moteurs à gaz de pompes à chaleur stationnaires (pour la
+production de chaleur ou la production
+alternée de chaleur
+et de froid)
+
 par 1000 l
 à 15 °C
 Fr.
@@ -1326,20 +1336,19 @@ exempt
 exempt
 exempt
 
-– Propulsion de turbines et de moteurs à
-gaz de groupes électrogènes stationnaires
-et de systèmes de
-couplage chaleurforce stationnaires
+– Propulsion de
+turbines et de moteurs à gaz de groupes électrogènes stationnaires et de
+systèmes de couplage chaleur-force stationnaires
 – Essais de moteurs et
 de turbines à gaz,
 neufs, de propre
 construction, sur le
 banc d’essai
-– Propulsion de turbines et de moteurs à
-gaz de pompes à chaleur stationnaires
-(pour la production
-de chaleur ou la production alternée de
-chaleur et de froid)
+– Propulsion de
+turbines et de moteurs à gaz de pompes à chaleur stationnaires (pour la
+production de chaleur ou la production
+alternée de chaleur
+et de froid)
 
 Groupe 4: autres
 2710.
@@ -1472,8 +1481,8 @@ Consommation selon les normes dans la sylviculture
 Consommation selon les
 normes en litres
 
-1. Transports d’ouvriers, de matériel et de machines à l’intérieur des
-forêts, au moyen des tracteurs, chariots à moteur, machines à
+1. Transports d’ouvriers, de matériel et de machines à l’intérieur
+des forêts, au moyen des tracteurs, chariots à moteur, machines à
 débarder et véhicules tout-terrain du propriétaire de la forêt:
 – jusqu’à 500 hectares de forêts, par hectare
 – plus de 500 hectares de forêts, par hectare
@@ -1492,14 +1501,13 @@ machines utilisées:
 – récolteuses de bois, par m3 volume compact
 – machines à fendre, par m3 volume compact
 – écorceuses à main, par m3 volume compact
-– grosses machines à écorcer et ébrancher, par m3 volume compact
+– grosses machines à écorcer et ébrancher, par m3 volume
+compact
 – machines à hacher les broutilles et petites machines à déchiqueter jusqu’à 100 CV, par m3 de copeaux
 – grosses machines à déchiqueter de plus de 100 CV, par m3 de
 copeaux
 4. Transports de bois quel que soit le détenteur des véhicules utilisés:
-a. débardage au moyen de tracteurs, chariots à moteur, machines
-à débarder et véhicules tout-terrain, excepté les récolteuses de
-bois, par m3 de bois transporté
+a. débardage au moyen de tracteurs, chariots à moteur, machines à débarder et véhicules tout-terrain, excepté les récolteuses de bois, par m3 de bois transporté
 b. débardage au moyen de treuils à moteur, câbles-grues fixes et
 câbles-grues mobiles
 – jusqu’à 800 mètres, par m3 de bois câblé
