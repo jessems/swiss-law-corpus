@@ -3,19 +3,20 @@ jurisdiction: "GL"
 number: "VIII D/13/2"
 title: "Vollziehungsverordnung zum kantonalen Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/37112/de"
+version: "2014-09-23"
+source: "https://www.lexfind.ch/tolv/37113/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7365"
 format: "pdf"
 ---
 
 VIII D/13/2
-Verordnung über den Vollzug des kantonalen Gesetzes
-über Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung *
-Vom 27. November 2007 (Stand 1. September 2014)
+Verordnung über den Vollzug des Einführungsgesetzes
+zum Bundesgesetz über Ergänzungsleistungen zur
+Alters-, Hinterlassenen- und Invalidenversicherung *
+Vom 27. November 2007 (Stand 23. September 2014)
 
 Der Regierungsrat,
-gestützt auf die Artikel 2, 4, 6 und 7 des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung 1),
+gestützt auf die Artikel 2, 4, 6 und 7 des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung1), *
 verordnet:
 
 1. Leistungen bei stationärer Betreuung
@@ -53,7 +54,6 @@ Krankheits-, Behinderungs- und Hilfsmittelkosten werden nur für das Kalenderjah
 Massgebend ist das Datum der Rechnungsstellung. Ist keine Rechnung
 vorhanden, wird auf das Datum der Abrechnung der Krankenversicherung
 abgestellt. Vorbehalten bleibt Absatz 3.
-
 1)
 
 GS VIII D/13/1
@@ -1039,6 +1039,26 @@ geändert
 
 SBE 2014 32
 
+23.09.2014
+
+23.09.2014
+
+Erlasstitel
+
+geändert
+
+SBE 2014 63
+
+23.09.2014
+
+23.09.2014
+
+Ingress
+
+geändert
+
+SBE 2014 63
+
 12
 
 VIII D/13/2
@@ -1063,6 +1083,26 @@ Erlasstitel
 geändert
 
 SBE 2014 26
+
+Erlasstitel
+
+23.09.2014
+
+23.09.2014
+
+geändert
+
+SBE 2014 63
+
+Ingress
+
+23.09.2014
+
+23.09.2014
+
+geändert
+
+SBE 2014 63
 
 Art. 1
 
@@ -1404,6 +1444,19 @@ geändert
 
 SBE 2013 39
 
+13
+
+VIII D/13/2
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 15
 
 29.10.2013
@@ -1423,19 +1476,6 @@ Art. 15 Abs. 3
 eingefügt
 
 SBE XII/3 207
-
-13
-
-VIII D/13/2
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 16 Abs. 4
 
