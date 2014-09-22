@@ -4,15 +4,15 @@ sr: "641.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/793"
 title: "Ordinanza del DFF del 22 novembre 2013 sulle agevolazioni fiscali per l'imposta sugli oli minerali"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/793/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-793-20140101-it-pdf-a.pdf"
+version: "2014-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/793/20140923/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-793-20140923-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 641.612
 Ordinanza del DFF
 sulle agevolazioni fiscali per l’imposta sugli oli minerali
-del 22 novembre 2013 (Stato 1° gennaio 2014)
+del 22 novembre 2013 (Stato 23 settembre 2014)
 
 Il Dipartimento federale delle finanze (DFF),
 vista la legge del 21 giugno 19961 sull’imposizione degli oli minerali;
@@ -409,12 +409,12 @@ La mod. può essere consultata alla RU 2013 4489.
 
 Agevolazioni fiscali per l’imposta sugli oli minerali. O del DFF
 
-Allegato 1
+Allegato 19
 (art. 1)
 
 Agevolazioni fiscali
 Voce di
-tariffa9
+tariffa10
 
 Designazione della merce
 
@@ -455,6 +455,7 @@ Gruppo 1: Trasporti pubblici
 1919
 
 9
+10
 
 154.–
 benzolo
@@ -559,6 +560,7 @@ sostituzione o di rinforzo nonché le corse a
 vuoto effettuate per
 necessità d’esercizio.
 
+Correzione del 23 set. 2014 (RU 2014 3041).
 Vedi RS 632.10, Allegato
 
 7
@@ -767,16 +769,16 @@ della pietra da taglio
 naturale e la pesca
 professionale
 
-Gruppo 3: Carburanti per determinate utilizzazioni stazionarie10
+Gruppo 3: Carburanti per determinate utilizzazioni stazionarie11
 2707.
 
 2709.
 
 2710.
 
-10
-
 11
+
+12
 
 1010
 2010
@@ -851,17 +853,23 @@ oli di questa voce
 esente
 esente
 
+2010
+
+quota di oli minerali in miscele di
+
+3.—
+
+esente
+
 – Propulsione di
 motori per impianti
 di cogenerazione
 forza-calore
 – Impianti fissi per la
-produzione di energia
-elettrica (propulsione
-di generatori)11
+produzione di energia elettrica (propulsione di generatori)12
 – Prova al banco di
-motori a gas nuovi,
-di costruzione propria
+motori nuovi di
+costruzione propria
 – Propulsione di
 motori di pompe di
 calore fisse (per la
@@ -888,7 +896,6 @@ Designazione della merce
 Aliquota di favore
 Imposta
 
-2010
 2901.
 
 2902.
@@ -902,6 +909,8 @@ Imposta
 3814.
 
 3817.
+
+3824.
 
 10
 
@@ -940,7 +949,6 @@ Imposta
 
 0010
 
-quota di oli minerali in miscele di
 questa voce e quota di biodiesel
 senza agevolazione fiscale
 idrocarburi aciclici,
@@ -968,10 +976,6 @@ alchilbenzeni e alchilnaftaleni in
 miscele
 
 Supplemento fiscale
-
-3.—
-
-esente
 
 8.80
 8.80
@@ -1064,8 +1068,6 @@ Designazione della merce
 Aliquota di favore
 Imposta
 
-3824.
-
 Impiego
 
 Supplemento fiscale
@@ -1120,21 +1122,6 @@ fr.
 
 esente
 
-– Propulsione di
-motori per impianti
-di cogenerazione
-forza-calore12
-– Impianti fissi per la
-produzione di energia
-elettrica (propulsione
-di generatori)13
-– Propulsione di
-motori di pompe di
-calore fisse (per la
-produzione di calore
-o la produzione alternata di calore e
-freddo)
-
 per 1000 l
 a 15 °C
 fr.
@@ -1164,8 +1151,8 @@ butadiene
 1310
 1410
 
-12
 13
+14
 
 –.90
 1.10
@@ -1191,6 +1178,19 @@ per 1000 kg
 fr.
 
 – Propulsione di
+motori per impianti
+di cogenerazione
+forza-calore13
+– Impianti fissi per la
+produzione di energia elettrica (propulsione di generatori)14
+– Propulsione di
+motori di pompe di
+calore fisse (per la
+produzione di calore
+o la produzione alternata di calore e
+freddo)
+
+– Propulsione di
 turbine per comprimere il gas naturale
 trasportato in gasdotti di transito ecc.
 – Propulsione di
@@ -1202,6 +1202,8 @@ impianti di cogenerazione forza-calore
 – Prova al banco di
 motori e di turbine a
 gas nuovi, di costruzione propria
+– Propulsione di
+turbine e motori a
 
 L’olio da riscaldamento per il riscaldamento può essere utilizzato solo se il consumatore
 ha depositato un impegno circa l’uso presso la Direzione generale delle dogane.
@@ -1226,11 +1228,10 @@ Impiego
 
 Supplemento fiscale
 
-– Propulsione di
-turbine e motori a
-gas di pompe di calore fisse (per la produzione di calore o la
-produzione alternata
-di calore e freddo)
+gas di pompe di calore fisse (per la
+produzione di calore
+o la produzione alternata di calore e
+freddo)
 per 1000 l
 a 15 °C
 fr.
@@ -1271,9 +1272,10 @@ motori e di turbine a
 gas nuovi, di costruzione propria
 – Propulsione di
 turbine e motori a
-gas di pompe di calore fisse (per la produzione di calore o la
-produzione alternata
-di calore e freddo)
+gas di pompe di calore fisse (per la
+produzione di calore
+o la produzione alternata di calore e
+freddo)
 
 Gruppo 4: Altri
 2710.
@@ -1416,8 +1418,8 @@ lavorata
 – polverizzatori a motore, per ha di superficie polverizzata
 b. piantagioni e cura dei popolamenti giovani:
 – trivelle per buche di piantagione, per ha di superficie coltivata
-– attrezzi per la ripulitura e il diradamento dei boschi, per ha
-di superficie curata
+– attrezzi per la ripulitura e il diradamento dei boschi, per
+ha di superficie curata
 3. Lavori di sfruttamento forestale, abbattimento di alberi e allestimento del legname con macchine proprie o appartenenti a terzi:
 – motoseghe, per m3 stero
 – macchine abbattitrici-allestitrici, per m3 stero
@@ -1428,10 +1430,9 @@ stero
 – macchine per sminuzzare le ramaglie e piccole truciolatrici
 fino a 100 CV, per m3 di trucioli
 – grandi truciolatrici con più di 100 CV, per m3 di trucioli
-4. Trasporti di legname con macchine e veicoli propri o appartenenti
-a terzi:
+4. Trasporti di legname con macchine e veicoli propri o appartenenti a terzi:
 a. esbosco con trattori, carri con motore, veicoli di esbosco a
-strascico e veicoli fuoristrada, escluse le macchine abbattitriciallestitrici, per m3 di legname trasportato
+strascico e veicoli fuoristrada, escluse le macchine abbattitrici-allestitrici, per m3 di legname trasportato
 b. esbosco con argani a motore, gru teleferiche fisse e mobili
 – fino a 800 m, per m3 di legname trasportato
 – sopra a 800 m, per m3 di legname trasportato
