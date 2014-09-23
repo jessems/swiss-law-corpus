@@ -4,8 +4,8 @@ sr: "131.222.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga"
 title: "Verfassung des Kantons Basel-Landschaft, vom 17. Mai 1984"
 lang: "de"
-version: "2013-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20130923/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20130923-de-pdf-a.pdf"
+version: "2014-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20140924/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20140924-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Basel-Landschaft
 
 131.222.2
 
-vom 17. Mai 1984 (Stand am 23. September 2013)1
+vom 17. Mai 1984 (Stand am 24. September 2014)1
 
 Das Baselbieter Volk,
 eingedenk seiner Verantwortung vor Gott für Mensch, Gemeinschaft und Umwelt,
@@ -47,13 +47,6 @@ Demokratische Staatsform
 1 Die Staatsgewalt beruht auf der Gesamtheit des Volkes.
 2 Sie wird durch die Stimmberechtigten und durch die Behörden ausgeübt.
 
-§3
-
-Interkantonale und regionale Zusammenarbeit
-
-1 Die Behörden arbeiten zur Erfüllung von Aufgaben, die im gemeinsamen Interesse
-
-liegen, mit anderen Kantonen und mit dem benachbarten Ausland zusammen.
 Angenommen in der Volksabstimmung vom 4. Nov. 1984, in Kraft seit 1. Jan. 1987.
 Gewährleistungsbeschluss vom 11. Juni 1986 (BBl 1986 II 681 Art. 1, 1985 II 1157).
 1
@@ -66,10 +59,18 @@ Gewährleistungsbeschluss vom 21. Juni 1989 (BBl 1989 II 954 Art. 1 Ziff. 6 I 56
 1
 
 131.222.2
+§3
 
 Kantonsverfassungen
 
-2 Sie sind insbesondere bestrebt, mit den Behörden des Kantons Basel-Stadt Vereinbarungen abzuschliessen, gemeinsam Institutionen zu schaffen, den gegenseitigen Lastenausgleich zu ordnen und die Gesetzgebung anzugleichen.
+Interkantonale und regionale Zusammenarbeit
+
+1 Die Behörden arbeiten zur Erfüllung von Aufgaben, die im gemeinsamen Interesse
+
+liegen, mit anderen Kantonen und mit dem benachbarten Ausland zusammen.
+2 Sie sind insbesondere bestrebt, mit den Behörden des Kantons Basel-Stadt Verein-
+
+barungen abzuschliessen, gemeinsam Institutionen zu schaffen, den gegenseitigen Lastenausgleich zu ordnen und die Gesetzgebung anzugleichen.
 3 Es sind Regeln für die wirksame Zusammenarbeit der Behörden aufzustellen.
 
 §4
@@ -130,6 +131,10 @@ g.
 
 der Schutz vor Datenmissbrauch;
 
+131.222.2
+
+Basel-Landschaft
+
 h.
 
 das Recht auf Ehe und Familie;
@@ -137,10 +142,6 @@ das Recht auf Ehe und Familie;
 i.
 
 die Niederlassungsfreiheit;
-
-131.222.2
-
-Basel-Landschaft
 
 k.
 
@@ -202,8 +203,6 @@ Eingaben an Behörden
 1 Jeder kann ohne Nachteil Petitionen und andere Eingaben an die Behörden richten.
 
 Diese antworten innert angemessener Frist.
-2 Jeder kann an den Ombudsman gelangen.
-
 3
 
 Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011.
@@ -212,9 +211,12 @@ Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2, 2010 
 3
 
 131.222.2
-§ 11
 
 Kantonsverfassungen
+
+2 Jeder kann an den Ombudsman gelangen.
+
+§ 11
 
 Rückwirkungsverbot
 
@@ -274,7 +276,6 @@ Staat stehen, dürfen zusätzlich nur soweit eingeschränkt werden, als es das b
 
 Gesetz vorgesehenen Fällen und Formen vorgenommen werden. Folterungen und
 andere menschenunwürdige Behandlungen sind in keinem Fall zulässig.
-
 4
 
 131.222.2
@@ -341,7 +342,6 @@ Persönliche Pflichten
 
 Jeder hat die Pflichten zu erfüllen, die ihm die Rechtsordnung des Bundes, des
 Kantons und der Gemeinde auferlegt.
-
 5
 
 131.222.2
@@ -2364,7 +2364,8 @@ g.
 
 Motorfahrzeugsteuern;
 
-h.48 Abgaben auf Spielautomaten, Spiellokale und Spielbanken.
+h.48 Abgaben auf Spielautomaten, Spiellokale und Spielbanken;
+i.49 Gasttaxen.
 2 Die Einführung neuer kantonaler Steuern bedarf einer Verfassungsänderung. Diese ist
 gleichzeitig mit den gesetzlichen Ausführungsbestimmungen dem Volk vorzulegen.
 
@@ -2395,6 +2396,7 @@ Grundsätze der Steuererhebung
 1 Bei der Ausgestaltung der Steuern sind zu beachten:
 
 48
+49
 
 34
 
@@ -2407,6 +2409,15 @@ b.
 
 die Erhaltung des Leistungswillens des einzelnen;
 
+Angenommen in der Volksabstimmung vom 24. Sept. 2000, in Kraft seit 1. Jan. 2001.
+Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 5 4879).
+Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 1. Jan. 2014.
+Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 5 3723).
+
+131.222.2
+
+Basel-Landschaft
+
 c.
 
 die Schranken der Eigentumsgarantie und die Gesamtbelastung der Steuerpflichtigen mit Abgaben;
@@ -2414,13 +2425,6 @@ die Schranken der Eigentumsgarantie und die Gesamtbelastung der Steuerpflichtige
 d.
 
 die Auswirkungen auf Wirtschaftsablauf und Wettbewerbsverhältnisse;
-
-Angenommen in der Volksabstimmung vom 24. Sept. 2000, in Kraft seit 1. Jan. 2001.
-Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 5 4879).
-
-131.222.2
-
-Basel-Landschaft
 
 e.
 
@@ -2448,7 +2452,7 @@ das selbstgenutzte Wohnungseigentum.
 3 Steuerhinterziehung und Steuerbetrug sind mit wirksamen Sanktionen zu bekämp-
 
 fen.
-§ 133a49
+§ 133a50
 
 Einfaches, leicht verständliches und nachvollziehbares Steuergesetz
 
@@ -2484,11 +2488,7 @@ Kirchen und Religionsgemeinschaften
 
 Kirche werden als Landeskirchen anerkannt.
 2 Sie sind öffentlichrechtliche Körperschaften mit eigener Rechtspersönlichkeit.
-3 Andere Religionsgemeinschaften können die kantonale Anerkennung erlangen. Das
-
-Gesetz regelt Voraussetzungen, Inhalt und Verfahren.
-
-49
+50
 
 Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 28. Nov. 2011.
 Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 2013 195).
@@ -2496,9 +2496,13 @@ Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 2013
 35
 
 131.222.2
-§ 137
 
 Kantonsverfassungen
+
+3 Andere Religionsgemeinschaften können die kantonale Anerkennung erlangen. Das
+
+Gesetz regelt Voraussetzungen, Inhalt und Verfahren.
+§ 137
 
 Selbständigkeit der Landeskirchen
 
@@ -2559,18 +2563,19 @@ Rechtspflege
 
 se und Erlasse ein. Diese kann von Kirchengliedern und Kirchgemeinden angerufen
 werden.
-2 Die Landeskirchen können den Kirchgemeinden die Einrichtung einer Vorinstanz
 
-gestatten oder vorschreiben.
-3 Erlasse und letztinstanzliche Entscheide der Landeskirchen können durch Kirchen-
-
-glieder und Kirchgemeinden beim Verwaltungsgericht angefochten werden.
 36
 
 131.222.2
 
 Basel-Landschaft
 
+2 Die Landeskirchen können den Kirchgemeinden die Einrichtung einer Vorinstanz
+
+gestatten oder vorschreiben.
+3 Erlasse und letztinstanzliche Entscheide der Landeskirchen können durch Kirchen-
+
+glieder und Kirchgemeinden beim Verwaltungsgericht angefochten werden.
 4 Das Verwaltungsgericht überprüft die Übereinstimmung des angefochtenen Akts
 
 mit Bundesrecht, kantonalem Recht und, sofern es die Kirchenverfassung vorsieht,
@@ -2636,7 +2641,7 @@ durch die Bundesversammlung am darauffolgenden 1. Januar in Kraft.
 
 Aufhebung bisherigen Rechts
 
-1 Die Staatsverfassung des Kantons Basel-Landschaft vom 4. April 189250 ist aufge-
+1 Die Staatsverfassung des Kantons Basel-Landschaft vom 4. April 189251 ist aufge-
 
 hoben.
 2 Bestimmungen,
@@ -2688,7 +2693,7 @@ Behörden und Beamte
 1 Behörden und Beamte bleiben bis zum Ablauf der Amtsperiode nach bisherigem
 
 Recht im Amt.
-50
+51
 
 38
 
@@ -2714,13 +2719,13 @@ Sozialversicherungssachen.
 Verfassungsrechtliche Grundlage
 
 Bestimmungen über die Erfüllung öffentlicher Aufgaben, die einer verfassungsmässigen Grundlage gemäss § 90 entbehren, bleiben bis zu ihrer Änderung in Kraft.
-§ 15551
+§ 15552
 
 Vermögensausscheidung betreffend das Laufental
 
 Entstehen dem Kanton Basel-Landschaft aus der Vermögensausscheidung mit dem
 Kanton Bern betreffend das Laufental Ausgaben, so gelten diese als endgültig bewilligt.
-§ 15652
+§ 15653
 
 Verkürzung der Amtsperiode infolge Umstellung auf das
 Staatsanwaltschaftsmodell
@@ -2735,19 +2740,19 @@ b.
 
 Leiterin oder Leiter des besonderes Untersuchungsrichteramtes.
 
-§ 15753
+§ 15754
 
 Amtsperiode des Verfahrensgerichts in Strafsachen
 
 Die Amtsperiode 2010–2014 des Präsidiums und der übrigen Mitglieder des Verfahrensgerichts in Strafsachen endet, sobald sämtliche Rechtsmittelverfahren im Sinne
-von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung54 abgeschlossen
+von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung55 abgeschlossen
 sind. Danach ist das Kantonsgericht, Abteilung Strafrecht, die Nachfolgebehörde des
 Verfahrensgerichts in Strafsachen, sofern das Bundesrecht nicht eine andere Zuständigkeit vorsieht.
 
-51
 52
 53
 54
+55
 
 Angenommen in der Volksabstimmung vom 22. Sept. 1991, in Kraft seit 1. Jan. 1994.
 Gewährleistungsbeschluss vom 9. Juni 1993 (BBl 1993 II 1129 I 1029).
@@ -2840,6 +2845,7 @@ Freiheitsrechte
 – Schranken 15
 – Schutz der wichtigsten 6
 – Verwirklichung 14
+Gasttaxe 1311i
 Gemeinde 44–49
 – Amtszeitbeschränkung für Gemeindebehörden 26 3
 – Aufgaben 44
@@ -3156,7 +3162,8 @@ Voranschlag (Budget)
 Wahlen
 – in die Bundesorgane 24
 – in den Gemeinderat 26
-– in Organe des Kantons und der Bezirke 25
+– in Organe des Kantons und der Bezirke
+25
 – Verfahren 27
 – Wahlkreise 43
 Wasserversorgung 114
