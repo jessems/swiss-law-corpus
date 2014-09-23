@@ -4,8 +4,8 @@ sr: "0.232.163"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/527"
 title: "Convenzione internazionale del 2 dicembre 1961 per la protezione delle novità vegetali, riveduta a Ginevra il 10 novembre 1972, il 23 ottobre 1978 e il 19 marzo 1991"
 lang: "it"
-version: "2011-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20110504/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-527-20110504-it-pdf-a.pdf"
+version: "2014-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20140924/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-527-20140924-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ format: "pdf"
 Traduzione1
 
 Convenzione internazionale del 2 dicembre 1961
-per la protezione delle novità vegetali
-Riveduta a Ginevra il 10 novembre 1972, il 23 ottobre 1978 e il 19 marzo 1991
+per la protezione delle novità vegetali, riveduta a Ginevra
+il 10 novembre 1972, il 23 ottobre 1978 e il 19 marzo 1991
 Approvata dall’Assemblea federale il 5 ottobre 20072
 Strumento di ratifica depositato dalla Svizzera il 1° agosto 2008
 Entrata in vigore per la Svizzera il 1° settembre 2008
 
-(Stato 4 maggio 2011)
+(Stato 24 settembre 2014)
 
 Capitolo I: Definizioni
 Art. 1
@@ -54,7 +54,6 @@ presente Convenzione;
 vi) si intende per «varietà» un insieme vegetale di un taxon botanico del grado
 più basso conosciuto che, conformandosi integralmente o meno alle condizioni previste per il conferimento del diritto di costitutore, può essere:
 – definito in base all’espressione dei caratteri risultanti da un certo genotipo o da una certa combinazione di genotipi,
-
 RU 2008 3909; FF 2004 3723
 1
 Il testi originali francese e tedesco sono pubblicati sotto lo stesso numero nell’ediz. franc.
@@ -136,7 +135,7 @@ ii)
 al più tardi entro un termine di dieci anni a decorrere da tale data, a tutti i
 generi e specie vegetali.
 
-Protezione delle novità vegetali. Conv. riveduta 1991
+Protezione delle novità vegetali. Conv. internazionale riveduta 1991
 
 Art. 4
 
@@ -239,7 +238,7 @@ ciclo di riproduzione o moltiplicazione, alla fine di ogni ciclo.
 
 4
 
-Protezione delle novità vegetali. Conv. riveduta 1991
+Protezione delle novità vegetali. Conv. internazionale riveduta 1991
 
 0.232.163
 
@@ -344,7 +343,7 @@ riproduzione o di moltiplicazione della varietà protetta, a meno che il costitu
 
 6
 
-Protezione delle novità vegetali. Conv. riveduta 1991
+Protezione delle novità vegetali. Conv. internazionale riveduta 1991
 
 0.232.163
 
@@ -459,7 +458,7 @@ costitutore, se non per motivi di interesse pubblico.
 
 8
 
-Protezione delle novità vegetali. Conv. riveduta 1991
+Protezione delle novità vegetali. Conv. internazionale riveduta 1991
 
 0.232.163
 
@@ -557,7 +556,7 @@ i)
 
 che le condizioni fissate dagli articoli 6 e 7 non erano effettivamente soddisfatte al momento del conferimento del diritto di costitutore;
 
-Protezione delle novità vegetali. Conv. riveduta 1991
+Protezione delle novità vegetali. Conv. internazionale riveduta 1991
 
 ii)
 
@@ -670,7 +669,7 @@ x)
 in generale, prendere tutte le decisioni in vista del buon funzionamento
 dell’Unione.
 
-Protezione delle novità vegetali. Conv. riveduta 1991
+Protezione delle novità vegetali. Conv. internazionale riveduta 1991
 
 0.232.163
 
@@ -794,7 +793,7 @@ Il Consiglio può autorizzare detto Stato membro dell’Unione a conservare
 l’esercizio del proprio diritto di voto finchè riterrà che il ritardo risulti da
 circostanze eccezionali ed inevitabili.
 
-Protezione delle novità vegetali. Conv. riveduta 1991
+Protezione delle novità vegetali. Conv. internazionale riveduta 1991
 
 0.232.163
 
@@ -896,7 +895,7 @@ positiva, lo strumento di adesione può essere depositato.
 
 16
 
-Protezione delle novità vegetali. Conv. riveduta 1991
+Protezione delle novità vegetali. Conv. internazionale riveduta 1991
 
 Art. 35
 
@@ -1019,7 +1018,7 @@ un Atto precedente, sia in conseguenza di accordi diversi dalla presente Convenz
 
 18
 
-Protezione delle novità vegetali. Conv. riveduta 1991
+Protezione delle novità vegetali. Conv. internazionale riveduta 1991
 
 Art. 41
 
@@ -1051,7 +1050,7 @@ presso il Segretariato dell’Organizzazione delle Nazioni Unite.
 
 Proprietà industriale
 
-Campo d’applicazione il 4 maggio 20116
+Campo d’applicazione il 24 settembre 20146
 Stati partecipanti
 
 Ratifica
@@ -1071,10 +1070,12 @@ Danimarcaa
 Dominicana, Repubblica
 Estonia
 Finlandia
+Francia
 Georgia
 Germania
 Giappone
 Giordania
+Irlanda
 Islanda
 Israele
 Kirghizistan
@@ -1084,18 +1085,16 @@ Macedonia
 Marocco
 Moldova
 Oman
+Organizzazione africana della
+proprietà intellettuale (OAPI)
 Paesi Bassib
+Panama
+Perù
 Polonia
 Regno Unito
 Romania
 Russia
-Singapore
-Slovacchia
-Slovenia
-Spagna
-Stati Uniti*
-Svezia
-Svizzera
+Serbia
 
 15 settembre
 20 dicembre
@@ -1111,10 +1110,12 @@ Svizzera
 16 maggio
 24 agosto
 20 giugno
+27 aprile
 29 ottobre
 25 giugno
 24 novembre
 24 settembre
+8 dicembre
 3 aprile
 3 giugno
 26 maggio
@@ -1124,24 +1125,6 @@ Svizzera
 8 settembre
 28 settembre
 22 ottobre
-14 ottobre
-15 luglio
-3 dicembre
-16 febbraio
-24 marzo
-30 giugno
-12 maggio
-29 giugno
-18 giugno
-22 gennaio
-18 dicembre
-1° agosto
-
-6
-
-20
-
-Entrata in vigore
 
 2005 A
 1999 A
@@ -1157,10 +1140,12 @@ Entrata in vigore
 2007 A
 2000 A
 2001 A
+2012
 2008 A
 1998
 1998 A
 2004 A
+2011
 2006 A
 1996
 2000 A
@@ -1170,18 +1155,6 @@ Entrata in vigore
 2006 A
 1998 A
 2009 A
-1996
-2003 A
-1998
-2001 A
-1998 A
-2004 A
-2009 A
-1999 A
-2007
-1999
-1997
-2008
 
 15 ottobre
 20 gennaio
@@ -1197,10 +1170,12 @@ Entrata in vigore
 16 giugno
 24 settembre
 20 luglio
+27 maggio
 29 novembre
 25 luglio
 24 dicembre
 24 ottobre
+8 gennaio
 3 maggio
 24 aprile
 26 giugno
@@ -1210,22 +1185,6 @@ Entrata in vigore
 8 ottobre
 28 ottobre
 22 novembre
-24 aprile
-15 agosto
-3 gennaio
-16 marzo
-24 aprile
-30 luglio
-12 giugno
-29 luglio
-18 luglio
-22 febbraio
-24 aprile
-1° settembre
-
-RU 2008 3928 e 2011 1923.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
 
 2005
 2000
@@ -1241,10 +1200,12 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2007
 2000
 2001
+2012
 2008
 1998
 1998
 2004
+2012
 2006
 1998
 2000
@@ -1254,28 +1215,71 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2006
 1998
 2009
+
+10 giugno
+14 ottobre
+22 ottobre
+8 luglio
+15 luglio
+3 dicembre
+16 febbraio
+24 marzo
+5 dicembre
+
+2014 A
+1996
+2012 A
+2011 A
+2003 A
 1998
+2001 A
+1998 A
+2012 A
+
+10 luglio
+24 aprile
+22 novembre
+8 agosto
+15 agosto
+3 gennaio
+16 marzo
+24 aprile
+5 gennaio
+
+2014
+1998
+2012
+2011
 2003
 1999
 2001
 1998
-2004
-2009
-1999
-2007
-1999
-1998
-2008
+2013
 
-0.232.163
+6
 
-Protezione delle novità vegetali. Conv. riveduta 1991
+20
+
+Entrata in vigore
+
+RU 2008 3909, 2011 1923 e 2014 3279.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+Protezione delle novità vegetali. Conv. internazionale riveduta 1991
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Singapore
+Slovacchia
+Slovenia
+Spagna
+Stati Uniti*
+Svezia
+Svizzera
 Tunisia
 Turchia
 Ucraina
@@ -1284,6 +1288,13 @@ Unione europea
 Uzbekistan
 Vietnam
 
+30 giugno
+12 maggio
+29 giugno
+18 giugno
+22 gennaio
+18 dicembre
+1° agosto
 31 luglio
 18 ottobre
 19 dicembre
@@ -1297,8 +1308,17 @@ Vietnam
 a
 b
 
+0.232.163
+
 Entrata in vigore
 
+2004 A
+2009 A
+1999 A
+2007
+1999
+1997
+2008
 2003 A
 2007 A
 2006 A
@@ -1307,6 +1327,13 @@ Entrata in vigore
 2004 A
 2006 A
 
+30 luglio
+12 giugno
+29 luglio
+18 luglio
+22 febbraio
+24 aprile
+1° settembre
 31 agosto
 18 novembre
 19 gennaio
@@ -1315,6 +1342,13 @@ Entrata in vigore
 14 novembre
 24 dicembre
 
+2004
+2009
+1999
+2007
+1999
+1998
+2008
 2003
 2007
 2007

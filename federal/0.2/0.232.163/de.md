@@ -4,8 +4,8 @@ sr: "0.232.163"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/527"
 title: "Internationales Übereinkommen vom 2. Dezember 1961 zum Schutz von Pflanzenzüchtungen, revidiert in Genf am 10. November 1972, 23. Oktober 1978 und 19. März 1991"
 lang: "de"
-version: "2011-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20110504/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-527-20110504-de-pdf-a.pdf"
+version: "2014-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20140924/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-527-20140924-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,15 @@ format: "pdf"
 Originaltext
 
 Internationales Übereinkommen vom 2. Dezember 1961
-zum Schutz von Pflanzenzüchtungen
+zum Schutz von Pflanzenzüchtungen, revidiert in Genf
+am 10. November 1972, 23. Oktober 1978
+und 19. März 1991
 Revidiert in Genf am 10. November 1972, am 23. Oktober 1978 und am 19. März 1991
 Von der Bundesversammlung genehmigt am 5. Oktober 20071
 Schweizerische Ratifikationsurkunde hinterlegt am 1. August 2008
 In Kraft getreten für die Schweiz am 1. September 2008
 
-(Stand am 4. Mai 2011)
+(Stand am 24. September 2014)
 
 Kapitel I: Begriffsbestimmungen
 Art. 1
@@ -49,11 +51,6 @@ v)
 
 Züchterrecht: das in diesem Übereinkommen vorgesehene Recht des Züchters;
 
-vi) Sorte: eine pflanzliche Gesamtheit innerhalb eines einzigen botanischen Taxons der untersten bekannten Rangstufe, die, unabhängig davon, ob sie voll
-den Voraussetzungen für die Erteilung eines Züchterrechts entspricht,
-– durch die sich aus einem bestimmten Genotyp oder einer bestimmten
-Kombination von Genotypen ergebende Ausprägung der Merkmale definiert werden kann,
-
 AS 2008 3909; BBl 2004 4155
 1
 Art. 1 Abs. 1 des BB vom 5. Okt. 2007 (AS 2008 3897)
@@ -70,14 +67,13 @@ SR 0.232.162
 
 Gewerblicher Rechtsschutz
 
-–
-
-zumindest durch die Ausprägung eines der erwähnten Merkmale von
+vi) Sorte: eine pflanzliche Gesamtheit innerhalb eines einzigen botanischen Taxons der untersten bekannten Rangstufe, die, unabhängig davon, ob sie voll
+den Voraussetzungen für die Erteilung eines Züchterrechts entspricht,
+– durch die sich aus einem bestimmten Genotyp oder einer bestimmten
+Kombination von Genotypen ergebende Ausprägung der Merkmale definiert werden kann,
+– zumindest durch die Ausprägung eines der erwähnten Merkmale von
 jeder anderen pflanzlichen Gesamtheit unterschieden werden kann und
-in Anbetracht ihrer Eignung, unverändert vermehrt zu werden, als Einheit angesehen werden kann;
-
-–
-
+– in Anbetracht ihrer Eignung, unverändert vermehrt zu werden, als Einheit angesehen werden kann;
 vii) Vertragspartei: ein Vertragsstaat dieses Übereinkommens oder eine zwischenstaatliche Organisation, die eine Vertragsorganisation dieses Übereinkommens ist;
 viii) Hoheitsgebiet, im Zusammenhang mit einer Vertragspartei: wenn diese ein
 Staat ist, das Hoheitsgebiet dieses Staates, und wenn diese eine zwischenstaatliche Organisation ist, das Hoheitsgebiet, in dem der diese zwischenstaatliche Organisation gründende Vertrag Anwendung findet;
@@ -119,6 +115,10 @@ auf alle Pflanzengattungen und -arten.
 
 2
 
+Schutz von Pflanzenzüchtungen. Internationales Übereink. revidiert 1991
+
+0.232.163
+
 i)
 
 von dem Zeitpunkt an, in dem sie durch dieses Übereinkommen gebunden
@@ -129,11 +129,7 @@ ii)
 spätestens vom Ende einer Frist von zehn Jahren nach diesem Zeitpunkt an
 auf alle Pflanzengattungen und -arten.
 
-Schutz von Pflanzenzüchtungen. Revidiertes Übereink. 1991
-
 Art. 4
-
-0.232.163
 
 Inländerbehandlung
 
@@ -174,6 +170,12 @@ Neuheit
 (1) Kriterien: Die Sorte wird als neu angesehen, wenn am Tag der Einreichung des
 Antrags auf Erteilung eines Züchterrechts Vermehrungsmaterial oder Erntegut der
 Sorte
+3
+
+0.232.163
+
+Gewerblicher Rechtsschutz
+
 i)
 
 im Hoheitsgebiet der Vertragspartei, in der der Antrag eingereicht worden
@@ -183,11 +185,6 @@ ii)
 
 im Hoheitsgebiet einer anderen Vertragspartei als der, in der der Antrag eingereicht worden ist, nicht früher als vier Jahre oder im Fall von Bäumen und
 Reben nicht früher als sechs Jahre
-3
-
-0.232.163
-
-Gewerblicher Rechtsschutz
 
 durch den Züchter oder mit seiner Zustimmung zum Zwecke der Auswertung der
 Sorte verkauft oder auf andere Weise an andere abgegeben wurde.
@@ -226,6 +223,12 @@ Beständigkeit
 Die Sorte wird als beständig angesehen, wenn ihre massgebenden Merkmale nach
 aufeinanderfolgenden Vermehrungen oder, im Falle eines besonderen Vermehrungszyklus, am Ende eines jeden Zyklus unverändert bleiben.
 
+4
+
+Schutz von Pflanzenzüchtungen. Internationales Übereink. revidiert 1991
+
+0.232.163
+
 Kapitel IV: Antrag auf Erteilung des Züchterrechts
 Art. 10
 
@@ -233,13 +236,6 @@ Einreichung von Anträgen
 
 (1) Ort des ersten Antrags: Der Züchter kann die Vertragspartei wählen, bei deren
 Behörde er den ersten Antrag auf Erteilung eines Züchterrechts einreichen will.
-
-4
-
-Schutz von Pflanzenzüchtungen. Revidiertes Übereink. 1991
-
-0.232.163
-
 (2) Zeitpunkt der weiteren Anträge: Der Züchter kann die Erteilung eines Züchterrechts bei den Behörden anderer Vertragsparteien beantragen, ohne abzuwarten, bis
 ihm die Behörde der Vertragspartei, bei der er den ersten Antrag eingereicht hat, ein
 Züchterrecht erteilt hat.
@@ -271,19 +267,19 @@ erforderliche Material vorzulegen.
 (4) Innerhalb der Prioritätsfrist eintretende Ereignisse: Die Ereignisse, die innerhalb der Frist des Absatzes 1 eingetreten sind, wie etwa die Einreichung eines anderen Antrags, die Veröffentlichung der Sorte oder ihre Benutzung, sind keine Gründe
 für die Zurückweisung des weiteren Antrags. Diese Ereignisse können kein Recht
 zugunsten Dritter begründen.
+
+5
+
+0.232.163
 Art. 12
+
+Gewerblicher Rechtsschutz
 
 Prüfung des Antrags
 
 Die Entscheidung, ein Züchterrecht zu erteilen, bedarf einer Prüfung auf das Vorliegen der Voraussetzungen nach den Artikeln 5 bis 9. Bei der Prüfung kann die Behörde die Sorte anbauen oder die sonstigen erforderlichen Untersuchungen anstellen,
 den Anbau oder die Untersuchungen durchführen lassen oder Ergebnisse bereits
 durchgeführter Anbauprüfungen oder sonstiger Untersuchungen berücksichtigen.
-5
-
-0.232.163
-
-Gewerblicher Rechtsschutz
-
 Für die Prüfung kann die Behörde von dem Züchter alle erforderlichen Auskünfte
 und Unterlagen sowie das erforderliche Material verlangen.
 Art. 13
@@ -326,18 +322,18 @@ Der Züchter kann seine Zustimmung von Bedingungen und Einschränkungen abhängi
 in Bezug auf Erntegut, einschliesslich ganzer Pflanzen und Pflanzenteile, das durch
 ungenehmigte Benutzung von Vermehrungsmaterial der geschützten Sorte erzeugt
 wurde, der Zustimmung des Züchters, es sei denn, dass der Züchter angemessene
+6
+
+Schutz von Pflanzenzüchtungen. Internationales Übereink. revidiert 1991
+
+0.232.163
+
 Gelegenheit hatte, sein Recht mit Bezug auf das genannte Vermehrungsmaterial
 auszuüben.
 (3) Handlungen in Bezug auf bestimmte Erzeugnisse: Jede Vertragspartei kann
 vorsehen, dass vorbehaltlich der Artikel 15 und 16 die in Absatz 1 Buchstabe a unter
 den Nummern i bis vii erwähnten Handlungen in Bezug auf Erzeugnisse, die durch
 ungenehmigte Benutzung von Erntegut, das unter die Bestimmungen des Absatzes 2
-6
-
-Schutz von Pflanzenzüchtungen. Revidiertes Übereink. 1991
-
-0.232.163
-
 fällt, unmittelbar aus jenem Erntegut hergestellt wurden, der Zustimmung des Züchters bedürfen, es sei denn, dass der Züchter angemessene Gelegenheit hatte, sein
 Recht mit Bezug auf das genannte Erntegut auszuüben.
 (4) Mögliche zusätzliche Handlungen: Jede Vertragspartei kann vorsehen, dass
@@ -382,19 +378,16 @@ Ausnahmen vom Züchterrecht
 i)
 
 Handlungen im privaten Bereich zu nichtgewerblichen Zwecken;
+7
 
+0.232.163
 ii)
+
+Gewerblicher Rechtsschutz
 
 Handlungen zu Versuchszwecken und
 
 iii) Handlungen zum Zweck der Schaffung neuer Sorten sowie in Artikel 14 Absätze 1 bis 4 erwähnte Handlungen mit diesen Sorten, es sei denn, dass Artikel 14 Absatz 5 Anwendung findet.
-
-7
-
-0.232.163
-
-Gewerblicher Rechtsschutz
-
 (2) Freigestellte Ausnahme: Abweichend von Artikel 14 kann jede Vertragspartei in
 angemessenem Rahmen und unter Wahrung der berechtigten Interessen des Züchters
 das Züchterrecht in Bezug auf jede Sorte einschränken, um es den Landwirten zu
@@ -444,16 +437,15 @@ Beschränkungen in der Ausübung des Züchterrechts
 dieses Übereinkommen ausdrücklich etwas anderes vorsieht.
 (2) Angemessene Vergütung: Hat diese Beschränkung zur Folge, dass einem Dritten
 erlaubt wird, eine Handlung vorzunehmen, die der Zustimmung des Züchters bedarf,
-so hat die betreffende Vertragspartei alle Massnahmen zu treffen, die erforderlich
-sind, dass der Züchter eine angemessene Vergütung erhält.
-
 8
 
-Schutz von Pflanzenzüchtungen. Revidiertes Übereink. 1991
-
-Art. 18
+Schutz von Pflanzenzüchtungen. Internationales Übereink. revidiert 1991
 
 0.232.163
+
+so hat die betreffende Vertragspartei alle Massnahmen zu treffen, die erforderlich
+sind, dass der Züchter eine angemessene Vergütung erhält.
+Art. 18
 
 Massnahmen zur Regelung des Handels
 
@@ -496,9 +488,6 @@ Züchter vorgeschlagen. Stellt sich heraus, dass diese Bezeichnung den Erfordern
 verlangt von dem Züchter, dass er innerhalb einer bestimmten Frist eine andere
 Sortenbezeichnung vorschlägt. Im Zeitpunkt der Erteilung des Züchterrechts wird
 die Sortenbezeichnung eingetragen.
-(4) Ältere Rechte Dritter: Ältere Rechte Dritter bleiben unberührt. Wird die Benutzung der Sortenbezeichnung einer Person, die nach Absatz 7 zu ihrer Benutzung
-verpflichtet ist, auf Grund eines älteren Rechtes untersagt, so verlangt die Behörde,
-dass der Züchter eine andere Sortenbezeichnung vorschlägt.
 
 9
 
@@ -506,6 +495,9 @@ dass der Züchter eine andere Sortenbezeichnung vorschlägt.
 
 Gewerblicher Rechtsschutz
 
+(4) Ältere Rechte Dritter: Ältere Rechte Dritter bleiben unberührt. Wird die Benutzung der Sortenbezeichnung einer Person, die nach Absatz 7 zu ihrer Benutzung
+verpflichtet ist, auf Grund eines älteren Rechtes untersagt, so verlangt die Behörde,
+dass der Züchter eine andere Sortenbezeichnung vorschlägt.
 (5) Einheitlichkeit der Bezeichnung in allen Vertragsparteien: Anträge für eine
 Sorte dürfen in allen Vertragsparteien nur unter derselben Sortenbezeichnung eingereicht werden. Die Behörde der jeweiligen Vertragspartei trägt die so vorgeschlagene Sortenbezeichnung ein, sofern sie nicht feststellt, dass diese Sortenbezeichnung
 im Hoheitsgebiet der betreffenden Vertragspartei ungeeignet ist. In diesem Fall
@@ -544,10 +536,9 @@ iii) dass das Züchterrecht einer nichtberechtigten Person erteilt worden ist, e
 denn, dass es der berechtigten Person übertragen wird.
 (2) Ausschluss anderer Gründe: Aus anderen als den in Absatz 1 aufgeführten
 Gründen darf das Züchterrecht nicht für nichtig erklärt werden.
-
 10
 
-Schutz von Pflanzenzüchtungen. Revidiertes Übereink. 1991
+Schutz von Pflanzenzüchtungen. Internationales Übereink. revidiert 1991
 
 Art. 22
 
@@ -662,7 +653,7 @@ Jedes Verbandsmitglied, das eine zwischenstaatliche Organisation ist, kann
 in Angelegenheiten, für die es zuständig ist, die Stimmrechte seiner Mitgliedstaaten, die Verbandsmitglieder sind, ausüben. Eine solche zwischenstaatliche Organisation kann die Stimmrechte ihrer Mitgliedstaaten nicht
 ausüben, wenn ihre Mitgliedstaaten ihr jeweiliges Stimmrecht selbst ausüben, und umgekehrt.
 
-Schutz von Pflanzenzüchtungen. Revidiertes Übereink. 1991
+Schutz von Pflanzenzüchtungen. Internationales Übereink. revidiert 1991
 
 0.232.163
 
@@ -758,9 +749,9 @@ diesen Verbandsstaat massgebenden Zahl der Beitragseinheiten vervielfachten Betr
 a)
 
 Ein Verbandsstaat, der mit der Zahlung seiner Beiträge im Rückstand ist,
-kann, vorbehaltlich des Buchstaben b, sein Stimmrecht im Rat nicht ausüben, wenn der rückständige Betrag den für das vorhergehende volle Jahr
-geschuldeten Beitrag erreicht oder übersteigt. Die Aussetzung des Stimmrechts entbindet diesen Verbandsstaat nicht von den sich aus diesem Übereinkommen ergebenden Pflichten und führt nicht zum Verlust der anderen
-sich aus diesem Übereinkommen ergebenden Rechte.
+kann, vorbehaltlich des Buchstaben b, sein Stimmrecht im Rat nicht ausüben, wenn der rückständige Betrag den für das vorhergehende volle Jahr geschuldeten Beitrag erreicht oder übersteigt. Die Aussetzung des Stimmrechts
+entbindet diesen Verbandsstaat nicht von den sich aus diesem Übereinkommen ergebenden Pflichten und führt nicht zum Verlust der anderen sich aus
+diesem Übereinkommen ergebenden Rechte.
 
 b)
 
@@ -776,7 +767,7 @@ Ist es dennoch bereit, Beiträge zu zahlen, so gelten die Absätze 1 bis 4 entsp
 
 14
 
-Schutz von Pflanzenzüchtungen. Revidiertes Übereink. 1991
+Schutz von Pflanzenzüchtungen. Internationales Übereink. revidiert 1991
 
 0.232.163
 
@@ -875,7 +866,7 @@ kann die Beitrittsurkunde hinterlegt werden.
 
 16
 
-Schutz von Pflanzenzüchtungen. Revidiertes Übereink. 1991
+Schutz von Pflanzenzüchtungen. Internationales Übereink. revidiert 1991
 
 Art. 35
 
@@ -993,7 +984,7 @@ zwischen Verbandsmitgliedern als dieses Übereinkommen erworben worden sind.
 
 18
 
-Schutz von Pflanzenzüchtungen. Revidiertes Übereink. 1991
+Schutz von Pflanzenzüchtungen. Internationales Übereink. revidiert 1991
 
 Art. 41
 
@@ -1024,7 +1015,7 @@ Staat und jeder anderen zwischenstaatlichen Organisation auf deren Ersuchen begl
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich am 4. Mai 20115
+Geltungsbereich am 24. September 20145
 Vertragsstaaten
 
 Ratifikation
@@ -1033,6 +1024,8 @@ Beitritt (B)
 Inkrafttreten
 
 Albanien
+Afrikanische Organisation
+für Geistiges Eigentum
 Aserbaidschan
 Australien
 Belarus
@@ -1044,7 +1037,9 @@ Dominikanische Republik
 Estland
 Europäische Union
 Finnland
+Frankreich
 Georgien
+Irland
 Island
 Israel
 Japan
@@ -1060,20 +1055,21 @@ Moldau
 Niederlandeb
 Oman
 Österreich
+Panama
+Peru
 Polen
 Rumänien
 Russland
 Schweden
 Schweiz
-Singapur
-Slowakei
-Slowenien
-Spanien
-Tschechische Republik
-Tunesien
-Türkei
+Serbien
 
 15. September 2005 B
+
+15. Oktober
+
+10. Juni
+2014 B
 9. November 2004 B
 20. Dezember 1999 B
 5. Dezember 2002 B
@@ -1092,8 +1088,11 @@ Türkei
 2005 B
 20. Juni
 2001 B
+27. April
+2012
 29. Oktober
 2008 B
+8. Dezember 2011
 3. April
 2006 B
 3. Juni
@@ -1118,6 +1117,10 @@ Türkei
 2009 B
 1. Juni
 2004 B
+22. Oktober
+2012 B
+8. Juli
+2011 B
 15. Juli
 2003 B
 16. Februar
@@ -1127,23 +1130,10 @@ Türkei
 18. Dezember 1997
 1. August
 2008
-30. Juni
-2004 B
-12. Mai
-2009 B
-29. Juni
-1999 B
-18. Juni
-2007
-24. Oktober
-2002 B
-31. Juli
-2003 B
-18. Oktober
-2007 B
+5. Dezember 2012 B
 
-15. Oktober
-2005
+10. Juli
+2014
 9. Dezember 2004
 20. Januar
 2000
@@ -1164,7 +1154,11 @@ Türkei
 2005
 20. Juli
 2001
+27. Mai
+2012
 29. November 2008
+8. Januar
+2012
 3. Mai
 2006
 24. April
@@ -1191,6 +1185,9 @@ Türkei
 22. November 2009
 1. Juli
 2004
+22. November 2012
+8. August
+2011
 15. August
 2003
 16. März
@@ -1200,6 +1197,65 @@ Türkei
 24. April
 1998
 1. September 2008
+5. Januar
+2013
+
+5
+
+20
+
+2005
+
+AS 2008 3909, 2011 1923 und 2014 3279. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+Schutz von Pflanzenzüchtungen. Internationales Übereink. revidiert 1991
+
+0.232.163
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Singapur
+Slowakei
+Slowenien
+Spanien
+Tschechische Republik
+Tunesien
+Türkei
+Ukraine
+Ungarn
+Usbekistan
+Vereinigte Staaten*
+Vereinigtes Königreich
+Vietnam
+
+30. Juni
+2004 B
+12. Mai
+2009 B
+29. Juni
+1999 B
+18. Juni
+2007
+24. Oktober
+2002 B
+31. Juli
+2003 B
+18. Oktober
+2007 B
+19. Dezember 2006 B
+1. Dezember 2002 B
+14. Oktober
+2004 B
+22. Januar
+1999
+3. Dezember 1998
+24. November 2006 B
+
 30. Juli
 2004
 12. Juni
@@ -1212,41 +1268,6 @@ Türkei
 31. August
 2003
 18. November 2007
-
-5
-
-20
-
-AS 2008 3928 und 2011 1923. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
-
-0.232.163
-
-Schutz von Pflanzenzüchtungen. Revidiertes Übereink. 1991
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
-Ukraine
-Ungarn
-Usbekistan
-Vereinigte Staaten*
-Vereinigtes Königreich
-Vietnam
-
-19. Dezember 2006 B
-1. Dezember 2002 B
-14. Oktober
-2004 B
-22. Januar
-1999
-3. Dezember 1998
-24. November 2006 B
-
 19. Januar
 2007
 1. Januar
@@ -1266,8 +1287,8 @@ b
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite des Internationalen Verbands zum
-Schutz von Pflanzenzüchtungen: http://www.upov.int/index_en.html eingesehen oder bei
-der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Schutz von Pflanzenzüchtungen: www.upov.int/index_en.html eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereinkommen gilt nicht für die Färöer und Grönland.
 Für das Königreich in Europa.
 
