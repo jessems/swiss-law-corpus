@@ -4,8 +4,8 @@ sr: "131.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga"
 title: "Costituzione del Cantone di Soletta, dell'8 giugno 1986"
 lang: "it"
-version: "2013-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20130923/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20130923-it-pdf-a.pdf"
+version: "2014-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20140924/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20140924-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Costituzione
 del Cantone di Soletta
-dell’8 giugno 1986 (Stato 23 settembre 2013)2
+dell’8 giugno 1986 (Stato 24 settembre 2014)2
 
 Il Popolo del Cantone di Soletta,
 conscio della sua responsabilità dinanzi a Dio nei confronti dell’essere umano, della
@@ -1811,12 +1811,13 @@ Art. 105
 
 Scuole pubbliche
 
-1 I Comuni politici istituiscono e gestiscono le scuole di base; la scuola d’infanzia è
+1 I Comuni politici istituiscono e gestiscono le scuole di base, ad eccezione degli
 
-parte integrante della scuola di base.63
-2 Il Cantone istituisce e gestisce le altre scuole pubbliche.
-3 Tutte le scuole pubbliche sottostanno alla vigilanza del Cantone.
+istituti pedagogici speciali; la scuola d’infanzia è parte integrante della scuola di
+base. Il Cantone partecipa alle spese.63
+2 Il Cantone istituisce e gestisce gli istituti pedagogici speciali e le altre scuole pub-
 
+bliche.64
 Art. 106
 
 Formazione professionale e perfezionamento
@@ -1865,9 +1866,12 @@ Sussidi alla formazione
 Il Cantone accorda sussidi alla formazione.
 
 63
+64
 
-Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° ago. 2012. Garanzia
-dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
+Accettato nella votazione popolare del 14 apr. 2013, in vigore dal 1° gen. 2014. Garanzia
+dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 4 3183).
+Accettato nella votazione popolare del 14 apr. 2013, in vigore dal 1° gen. 2014. Garanzia
+dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 4 3183).
 
 27
 
@@ -1875,7 +1879,7 @@ dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
 
 Costituzioni cantonali
 
-Art. 11164
+Art. 11165
 Art. 112
 
 Istruzione civica
@@ -1921,7 +1925,7 @@ Approvvigionamento energetico
 
 Il Cantone e i Comuni possono prendere provvedimenti per assicurare un approvvigionamento energetico rispettoso dell’ambiente ed economico, nonché un’utilizzazione moderata dell’energia.
 
-64
+65
 
 28
 
@@ -1975,7 +1979,7 @@ sue proprie attività che rivestano un’importanza economica.
 5 Esso prende provvedimenti per limitare quanto possibile la densità normativa e
 
 l’onere amministrativo per le imprese, segnatamente le piccole e medie imprese
-(PMI).65
+(PMI).66
 Art. 122
 
 Agricoltura
@@ -1986,7 +1990,7 @@ impatto ambientale.
 2 Esso sostiene provvedimenti volti a conservare e promuovere le aziende familiari
 
 indipendenti.
-65
+66
 
 Accettato nella votazione popolare dell’11 mar. 2009, in vigore dall’11 mar. 2009.
 Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 1 195).
@@ -2029,7 +2033,7 @@ ne. Rimangono salvi i diritti privati già esistenti.
 
 nomicamente l’attività di cui si tratta. Il Cantone può esercitare esso stesso questi
 diritti o delegarli a terzi.
-Art. 12766
+Art. 12767
 Art. 128
 
 Prescrizioni di polizia economica
@@ -2051,7 +2055,7 @@ conforme alla sua destinazione.
 
 mercato, tenuto conto dell’interesse pubblico.
 
-66
+67
 
 30
 
@@ -2168,12 +2172,12 @@ Principi per la riscossione delle imposte
 
 1 Tutti i contribuenti sono tenuti a partecipare alle spese del Cantone proporzional-
 
-mente ai loro mezzi. I redditi straordinari e non periodici possono essere tassati separatamente.67 Occorre preservare la volontà produttiva del singolo e l’efficienza
+mente ai loro mezzi. I redditi straordinari e non periodici possono essere tassati separatamente.68 Occorre preservare la volontà produttiva del singolo e l’efficienza
 dell’economia.
 2 Le imposte delle persone fisiche devono essere calcolate in modo da non comporta-
 
 re oneri supplementari importanti in caso di matrimonio; sono fatti salvi gli sgravi
-fiscali di cui all’articolo 134.68
+fiscali di cui all’articolo 134.69
 3 Nell’imposizione del reddito e della sostanza devono essere applicati i principi di
 
 un’adeguata progressività. Questi principi possono essere applicati anche ad altre
@@ -2218,8 +2222,8 @@ Perequazione finanziaria
 Mediante la perequazione finanziaria devono essere create condizioni equilibrate nel
 carico fiscale e nelle prestazioni dei Comuni.
 
-67
 68
+69
 
 32
 
@@ -2307,7 +2311,7 @@ Art. 141
 
 Abrogazioni
 
-1 La Costituzione del Cantone di Soletta del 23 ottobre 188769 è abrogata. I suoi
+1 La Costituzione del Cantone di Soletta del 23 ottobre 188770 è abrogata. I suoi
 
 articoli 24, 26, 27 e 28 rimangono tuttavia applicabili a titolo transitorio, ma al massimo fino al rinnovo integrale del Gran Consiglio nel 1993.
 2 Le disposizioni del diritto attualmente in vigore il cui contenuto risulti contrario al-
@@ -2353,7 +2357,7 @@ Domande di acquisto della cittadinanza
 
 Se pendenti al momento dell’entrata in vigore della presente Costituzione, le domande di acquisto della cittadinanza presentate da Svizzeri sono trattate dal Consiglio di
 Stato.
-69
+70
 
 34
 
@@ -2390,7 +2394,7 @@ b.
 
 i coniugi, nonché mogli e mariti di fratelli e sorelle.
 
-Art. 14970
+Art. 14971
 
 Privatizzazione della Banca cantonale
 
@@ -2402,7 +2406,7 @@ Stato prende definitivamente tutte le decisioni necessarie.
 
 nario della Banca cantonale solettese, fermo stante il suo diritto di approvazione.
 
-70
+71
 
 Accettato nella votazione popolare del 4 dic. 1994, in vigore dal 14 mar. 1996. Garanzia
 dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 5, 1995 III 1241).
@@ -2430,7 +2434,6 @@ Amministrazione
 – sulle professioni sanitarie 100
 – sulle scuole
 – private 108
-– pubbliche 105
 Arresto 19
 – giudice dell’ 90
 Associazioni
@@ -2454,12 +2457,12 @@ Autorità
 – Consiglio di Stato 77 ss
 – diritto delle parti 18
 – diritto di
-– petizione all' 26
-– reclami all' 26
+– petizione all’ 26
+– reclami all’ 26
 – divisione dei poteri 58
 – eleggibilità 59
 – elezione delle autorità comunali 45
-– esercizio del potere da parte dell' 4
+– esercizio del potere da parte dell’ 4
 – giudiziaria 87 ss
 – Gran Consiglio 66 ss
 – gratuità del procedimento dinanzi a 18
@@ -2510,11 +2513,22 @@ scuola 109
 – eleggibilità 59
 – esecuzione delle pene e delle misure 97
 – formazione professionale e perfezionamento 106
+– gestione di
+– altre scuole pubbliche 105
+– istituti pedagogici speciali 105
 – imposte cantonali 132
 – principi per la riscossione delle 133
+– istituzione di
+– altre scuole pubbliche 105
+– istituti pedagogici speciali 105
 – istruzione civica 112
 – limiti dei diritti fondamentali 21
 – lotta tra le parti sociali 18
+
+131.221
+
+Soletta
+
 – membro della Confederazione 1
 – mezzi di comunicazione sociale 103
 – obiettivi
@@ -2522,11 +2536,6 @@ scuola 109
 – sociali 22
 – ordine e sicurezza pubblici 92
 – ospedali e ricoveri 101
-
-131.221
-
-Soletta
-
 – periodo amministrativo 61
 – pianificazione del territorio 118
 – prescrizioni di polizia economica 128
@@ -2579,14 +2588,13 @@ di guerra 93
 – sulle aree boschive 123
 – sulle parrocchie 57
 – sulle professioni sanitarie 100
+
 – sulle scuole
 – private 108
-– pubbliche 105
 Censura
 – divieto della 12
 Chiesa (e)
 – enti di diritto pubblico 53
-
 – riconoscimento della Chiesa 53
 – cattolica
 – cristiana 53
@@ -2637,6 +2645,10 @@ Comune (i) 45 ss
 – riscossione di
 – imposte 46
 – tributi 46
+
+37
+
+131.221
 – sovranità territoriale 49
 – territorio 49
 – consorzi intercomunali 48
@@ -2644,19 +2656,17 @@ Comune (i) 45 ss
 – costituzione di 47
 – cultura 102
 – cultura generale 106
-
-37
-
-131.221
 – cure
 – mediche 100
 – a domicilio 100
-– diritto d'autogestirsi dei 45
+– diritto d’autogestirsi dei 45
 – elezione popolare di organi comunali 27
 – membri del Municipio 27
 – sindaco 27
+– gestione di scuole di base 105
 – imposte comunali 46
 – iniziativa 30
+– istituzione di scuole di base 105
 – libertà organizzativa 3
 – ordine e la sicurezza pubblici 92
 – organizzazione del tempo libero 113
@@ -2683,7 +2693,6 @@ Comune (i) 45 ss
 – scuole
 – d’infanzia 111
 – pubbliche 105
-– vigilanza del Cantone 105
 – settore assicurativo 99
 – sicurezza pubblica 92
 – sinodi 56
@@ -2697,17 +2706,17 @@ Comunità religiose
 riconosciute quali enti di diritto pubblico
 54
 Conflitti di competenza 76
+
+38
+
+Costituzioni cantonali
+
 Consiglieri degli Stati
 – elezione dei 39
 Consiglieri nazionali
 – elezione dei 39
 Consiglio degli Stati
 – elezione popolare dei membri del 27
-
-38
-
-Costituzioni cantonali
-
 Consiglio di Stato 77 ss
 – amnistia 76
 – attività
@@ -2731,7 +2740,8 @@ Consiglio di Stato 77 ss
 – capo del dipartimento 84
 – organizzazione 86
 – poteri che derogano alle disposizioni
-costituzionali sulla ripartizione delle competenze 93
+costituzionali sulla ripartizione delle
+competenze 93
 – presidente del Tribunale cantonale 70bis
 – programmazione politica 73
 – pubblicità delle deliberazioni 63
@@ -2756,6 +2766,9 @@ Conti dell’esercizio 13
 Costituente
 – revisione totale della Costituzione 139
 Costituzione cantonale
+
+Soletta
+
 – disposizioni transitorie 140
 – divisione dei poteri 58
 – garanzia del diritto dei Comuni di autogestirsi 45
@@ -2763,9 +2776,6 @@ Costituzione cantonale
 – totale della 29
 – parziale della 29
 – nomina 75
-
-Soletta
-
 – organizzazione appropriata
 dell’amministrazione 81
 – promessa solennemente di rispettare la
@@ -2811,6 +2821,8 @@ Diritti (o)
 – di domicilio 15
 – di opinione e d’informazione 11
 – di riunione e di associazione 13
+
+131.221
 – economica 17
 – personale e tutela della sfera privata 8
 – limiti dei diritti fondamentali 21
@@ -2819,8 +2831,6 @@ Diritti (o)
 – uguaglianza giuridica 7
 – diritti popolari 24 ss
 – cittadinanza 24
-
-131.221
 – diritto di
 – petizione 26
 – revoca 28
@@ -2870,6 +2880,10 @@ Elezioni
 – Consiglio degli Stati 27
 – Consiglio di Stato 27
 – ripartizione dei seggi 67
+
+39
+
+131.221
 – Consiglio nazionale 27
 – Gran Consiglio 27
 – circondari elettorali 43
@@ -2877,10 +2891,6 @@ Elezioni
 – Municipio 27
 – dei presidenti dei tribunali circondariali 27
 – del sindaco 27
-
-39
-
-131.221
 – nuove elezioni in caso di accettazione della
 richiesta di revoca 28
 – periodo amministrativo 61
@@ -2931,17 +2941,17 @@ confini dei Comuni 47
 – procuratore in capo dei minorenni 75
 – procuratore pubblico superiore 75
 – procuratori dei minorenni 75
+
+40
+
+Costituzioni cantonali
+
 – procuratori pubblici 75
 – organizzazione 69
 – partecipazione alle sedute del Gran Consiglio 70
 – piano integrato dei compiti e delle finanze
 73
 – presidente del Tribunale cantonale 70bis
-
-40
-
-Costituzioni cantonali
-
 – presentazione di una proposta scritto al 34
 – programma di legislatura 73
 – programmazione politica 73
@@ -2979,7 +2989,7 @@ Costituzioni cantonali
 – riconoscimento di altre comunità religiose 53
 – sede del 42
 – segretariato generale del 83
-– trattazione dell'iniziativa popolare 32
+– trattazione dell’iniziativa popolare 32
 – votazioni popolari
 – facoltative 36
 – obbligatorie 35
@@ -2990,18 +3000,17 @@ Imposte
 – patriziali e parrocchie
 – riscossione delle imposte 46
 – politici
+
+Soletta
+
 – riscossione delle imposte comunali
 46
 – imposte cantonali 132
 – imposta
-– di perequazione finanziaria sulle persone giuridiche 132
-– personale sul reddito e sulla sostanza
-delle persone fisiche 132
-
-Soletta
-
-– sugli utili e sul capitale delle persone
-giuridiche 132
+– di perequazione finanziaria sulle
+persone giuridiche 132
+– personale sul reddito e sulla sostanza delle persone fisiche 132
+– sugli utili e sul capitale delle persone giuridiche 132
 – sulle donazioni 132
 – sulle successioni e la tassa ereditaria
 132
@@ -3033,9 +3042,9 @@ Informazione
 – utilizzo di fonti d’informazione accessibili
 a tutti 11
 Iniziativa
-– ammissibilità dell' 31
+– ammissibilità dell’ 31
 – cantonale 29
-– contenuto e forma dell' 29
+– contenuto e forma dell’ 29
 – controprogetto 32
 – designazione di iniziativa
 – costituzionale 30
@@ -3050,15 +3059,16 @@ Iniziativa
 – per la revisione totale della Costituzione 29
 – popolare tendente alla revisione parziale
 della Costituzione 138
-– riuscita formalmente dell' 30
-– trattazione dell' 32
-– votazione sull’iniziativa e sul controprogetto 33
-Interesse pubblico
-– agire nell' 5
-– limiti dei diritti fondamentali 21
 
 131.221
+– riuscita formalmente dell’ 30
+– trattazione dell’ 32
+– votazione sull’iniziativa e sul controprogetto 33
+Interesse pubblico
+– agire nell’ 5
+– limiti dei diritti fondamentali 21
 – utilizzazione del patrimonio dello Stato 129
+Istituti pedagogici speciali 105
 Legislatura
 – programma di 73, 78
 – inizio della 78
@@ -3104,19 +3114,18 @@ Nomine
 v. anche Elezioni
 Onere amministrativo 121
 Ordine e sicurezza 92
-– disordini minaccianti l’ 79
-– garanzia dell' 92
-– mantenimento dell’ 82
-– pericolo serio ed immediato all' 13
-Ordine economico
-– rimozione o riduzione delle difficoltà d’
-109
-Ordine geografico 111
 
 41
 
 131.221
-
+– disordini minaccianti l’ 79
+– garanzia dell’ 92
+– mantenimento dell’ 82
+– pericolo serio ed immediato all’ 13
+Ordine economico
+– rimozione o riduzione delle difficoltà d’
+109
+Ordine geografico 111
 Organizzazione (i)
 – aiuto sociale 95
 – benessere e l’integrazione degli stranieri 96
@@ -3130,7 +3139,7 @@ Organizzazione (i)
 – amministrazione 81
 – amministrazione giudiziaria 91bis
 – delle giurisdizioni 87
-– determinazione dell'organizzazione di
+– determinazione dell’organizzazione di
 Comuni 45
 – di diritto privato 85
 – incompatibilità per i giudici 148
@@ -3164,6 +3173,11 @@ Popolo
 – Consiglio di Stato 28
 – Gran Consiglio 28
 – richieste del 29
+
+42
+
+Costituzioni cantonali
+
 – trattazione dell’iniziativa 29
 – votazioni popolare
 – facoltative 36
@@ -3173,11 +3187,6 @@ Popolo
 – elezione da parte del 75
 – revisione
 – parziale della Costituzione 138
-
-42
-
-Costituzioni cantonali
-
 – totale della Costituzione 139
 –esercizio dei diritti popolari 144
 v. anche Elezioni, Votazioni
@@ -3224,6 +3233,9 @@ Protezione
 – della natura 115
 Pubblicità delle deliberazioni 63
 Referendum
+
+Soletta
+
 – popolare facoltativo 36
 – esclusione della votazione popolare facoltativa 37
 – popolare obbligatorio 35
@@ -3232,9 +3244,6 @@ Religione
 – libertà di
 – coscienza 10
 – credo 10
-
-Soletta
-
 – culto 10
 – membri della 55
 – organizzazione delle comunità religiose
@@ -3247,16 +3256,15 @@ Scuola
 – educazione compito assunto congiuntamente da 104
 – formazione compito assunto congiuntamente da 104
 – frequentazione obbligatoria della 104
+– istituti pedagogici speciali 105
 – scuole
-– d’infanzia 111
+– d’infanzia 105, 111
+– di base 105
 – private 108
 – autorizzazione 108
 – sussidi cantonali 108
 – vigilanza del Cantone 108
 – pubbliche 105
-– di base 105
-– istituzione e gestisce delle 105
-– vigilanza del Cantone 105
 Sede
 – amministrativa 18
 – iniziativa cantonale in sede federale 29, 35
@@ -3282,19 +3290,19 @@ della scuola 109
 – mezzi di comunicazione sociale 103
 – organizzazione del tempo libero 113
 – scuole d’infanzia 111
+
+131.221
 – scuole private 108
-– scuole pubbliche 105
 – sistema scolastico 104
 – sussidi alla formazione 110
 – economia 121 ss
 – agricoltura 122
 – cose pubbliche 125
 – economia forestale 123
-
-131.221
 – obiettivi della politica economica
 cantonale 121
-– prescrizioni di polizia economica 128
+– prescrizioni di polizia economica
+128
 – previdenza per i casi di crisi 124
 – regalìe 126
 – sanità 100 ss
@@ -3302,8 +3310,7 @@ cantonale 121
 – settore sanitario 100
 – sicurezza pubblica 92 ss
 – ordine e sicurezza 92
-– precauzioni in previsione di catastrofi
-o di guerra 93
+– precauzioni in previsione di catastrofi o di guerra 93
 –sicurezza sociale 94 ss
 – aiuto sociale 95
 – esecuzione delle pene e delle misure
@@ -3341,6 +3348,10 @@ Territorio
 Tribunale (i) 87 ss
 – amministrazione giudiziaria 91bis
 – conflitti di competenza 76
+
+43
+
+131.221
 – Corte criminale 147
 – divisione dei poteri 58
 – eleggibilità 59
@@ -3349,10 +3360,6 @@ Tribunale (i) 87 ss
 – Commissione di stima 91
 – Tribunale
 – amministrativo 91
-
-43
-
-131.221
 – assicurazioni 91
 – fiscale 91
 – civile 87, 89
@@ -3367,8 +3374,7 @@ Tribunale (i) 87 ss
 – giudici di pace 90
 – presidenti dei tribunali circondariali
 90
-– presidenti dei tribunali dei minorenni
-90
+– presidenti dei tribunali dei minorenni 90
 – procuratori dei minorenni 90
 – Tribunale cantonale 90
 – tribunale dei minorenni 90
@@ -3400,23 +3406,22 @@ Uguaglianza
 – uguaglianza giuridica 5, 7, 143
 – lavoro di pari valore 8
 Unità
-– delega di compiti a unità amministrative 85
-Vigilanza
-– degli ospedali e dei ricoveri 101
-– dei sinodi 57
 
 44
 
 Costituzioni cantonali
 
-– del Cantone 100, 101, 105, 108, 123
+– delega di compiti a unità amministrative 85
+Vigilanza
+– degli ospedali e dei ricoveri 101
+– dei sinodi 57
+– del Cantone 100, 101, 108, 123
 – del Consiglio di Stato 85
 – del Gran Consiglio 66, 76
 – delle aree boschive 123
 – delle parrocchie 57
 – selle scuole
 – private 108
-– pubbliche 105
 – suprema autorità di vigilanza del Cantone
 66
 Vita
