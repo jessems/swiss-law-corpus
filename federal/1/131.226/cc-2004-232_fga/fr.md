@@ -4,8 +4,8 @@ sr: "131.226"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/232_fga"
 title: "Constitution du Canton des Grisons, du 14 septembre 2003"
 lang: "fr"
-version: "2013-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20130923/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-232_fga-20130923-fr-pdf-a.pdf"
+version: "2014-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20140924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-232_fga-20140924-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduction1
 
 Constitution
 du Canton des Grisons
-du 18 mai 2003/14 septembre 2003 (Etat le 23 septembre 2013)2
+du 18 mai 2003/14 septembre 2003 (Etat le 24 septembre 2014)2
 
 Nous, peuple du Canton des Grisons,
 conscients de notre responsabilité devant Dieu ainsi qu’envers les personnes et la
@@ -111,16 +111,15 @@ Responsabilité
 individuelle et
 sociale
 
-Chaque personne est responsable d’elle-même et a certaines responsabilités vis-à-vis de la collectivité, notamment pour ce qui est de la
-conservation des ressources vitales.
-
 3
 
 2
 
-Accepté en votation populaire du 23 sept. 2012, en vigueur depuis
-le 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013
-(FF 2013 7047 art. 1 ch. 4 3447).
+Chaque personne est responsable d’elle-même et a certaines responsabilités vis-à-vis de la collectivité, notamment pour ce qui est de la
+conservation des ressources vitales.
+
+Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015.
+Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
 
 131.226
 
@@ -187,7 +186,7 @@ RS 101
 RS 101
 Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013.
 Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 4 193).
-Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015.
+Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2017.
 Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
 
 3
@@ -221,8 +220,7 @@ les députés du Canton au Conseil national et au Conseil des
 Etats;
 
 4.8 les membres des tribunaux régionaux;
-5.9 …
-6.10 …
+5. et 6.9 …
 7.
 
 les membres des autorités communales, dans la mesure où la
@@ -235,24 +233,15 @@ la mesure où la législation prévoit ce mode d’élection.
 
 2. Initiative populaire
 Art. 12
-Objet
-
 1 L’initiative permet à 4000 personnes ayant le droit de vote ou à un
+
+Objet
 
 septième des communes de demander une révision totale ou partielle
 de la Constitution cantonale.
 2 3000 personnes ayant le droit de vote ou un huitième des communes
 
 suffisent lorsque l’initiative vise à obtenir:
-
-8
-
-9
-
-10
-
-4
-
 1.
 
 la mise en vigueur, la modification ou l’abrogation d’une loi
@@ -263,29 +252,29 @@ populaire peut être demandée;
 
 le dépôt d’une initiative cantonale à l’Assemblée fédérale.
 
-Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le
-1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013
-(FF 2013 7047 art. 1 ch. 4 3447).
-Abrogé en votation populaire du 23 sept. 2012, avec effet au
-1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013
-(FF 2013 7047 art. 1 ch. 4 3447).
-Abrogé en votation populaire du 23 sept. 2012, avec effet au
-1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013
-(FF 2013 7047 art. 1 ch. 4 3447).
-
-131.226
-
-Grisons
-
 Art. 13
 Forme
 
 1 L’initiative peut être déposée sous la forme d’une proposition conçue
 
 en termes généraux ou sous la forme d’un projet rédigé.
-2 Les initiatives ayant pour objet la révision totale de la Constitution
+8
+9
 
+4
+
+Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015.
+Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
+Abrogés en votation populaire du 23 sept. 2012, avec effet au 1er janv. 2015. Garantie de
+l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
+
+131.226
+
+Grisons
+
+2 Les initiatives ayant pour objet la révision totale de la Constitution
 cantonale ou l’élaboration d’un décret peuvent être déposées uniquement sous la forme d’une proposition conçue en termes généraux.
+
 Art. 14
 Irrecervabilité
 
@@ -343,16 +332,17 @@ les révisions de la Constitution cantonale;
 2.
 
 la conclusion, la modification ou la dénonciation de conventions intercantonales ou internationales dont le contenu modifie la Constitution cantonale;
-5
 
-Constitutions cantonales
-
-131.226
 3.
 
 les initiatives populaires qui sont rejetées par le Grand Conseil
 ou auxquelles celui-ci oppose un contre-projet;
 
+5
+
+Constitutions cantonales
+
+131.226
 4.
 
 les décrets du Grand Conseil portant sur de nouvelles dépenses
@@ -363,11 +353,7 @@ dépenses périodiques de plus d’un million de francs par année;
 
 les décrets du Grand Conseil relatifs à des questions de principe au sens de l’art. 19, al. 1;
 
-6.
-
-les objets que le Grand Conseil décide de soumettre au peuple
-de sa propre initiative.
-
+6.10 …
 Art. 17
 Référendum
 facultatif
@@ -419,7 +405,12 @@ pe au vote du peuple.
 
 toire ou sujets au référendum facultatif.
 
+10
+
 6
+
+Abrogé en votation populaire du 3 mars 2013, avec effet au 1er mai 2013. Garantie de
+l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 6 3573).
 
 131.226
 
@@ -534,16 +525,15 @@ Art. 27
 Composition
 et élection
 
-1 Le Grand Conseil se compose de 120 membres.
-2 Ses membres sont élus au scrutin majoritaire.
-
 13
 
 8
 
-Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le
-1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013
-(FF 2013 7047 art. 1 ch. 4 3447).
+1 Le Grand Conseil se compose de 120 membres.
+2 Ses membres sont élus au scrutin majoritaire.
+
+Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015.
+Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
 
 131.226
 
@@ -612,9 +602,8 @@ la qualité de contribuable, l’objet des impôts et la manière de
 les calculer, à moins qu’il ne s’agisse de modifications de peu
 d’importance;
 
-Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le
-1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013
-(FF 2013 7047 art. 1 ch. 4 3447).
+Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015.
+Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
 
 9
 
@@ -1085,9 +1074,8 @@ moyen d’une initiative populaire.
 
 16
 
-Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le
-1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013
-(FF 2013 7047 art. 1 ch. 4 3447).
+Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2017.
+Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
 
 131.226
 
@@ -1208,25 +1196,25 @@ Régions
 1 Le Canton se compose des régions suivantes:
 
 1.
-21
+2.
 
+21
 22
 
 18
 
 Albula;
-Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le
-1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013
-(FF 2013 7047 art. 1 ch. 4 3447).
-Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le
-1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013
-(FF 2013 7047 art. 1 ch. 4 3447).
+Bernina;
+
+Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015.
+Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
+Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015.
+Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
 
 131.226
 
 Grisons
 
-2.
 3.
 4.
 5.
@@ -1237,7 +1225,6 @@ Grisons
 10.
 11.
 
-Bernina;
 Engiadina Bassa/Val Müstair;
 Imboden;
 Landquart;
@@ -1270,25 +1257,18 @@ naux.
 Art. 7226
 
 23
-
 24
-
 25
-
 26
 
-Abrogé en votation populaire du 23 sept. 2012, avec effet au
-1er janv. 2017. Garantie de l’Ass. féd. du 23 sept. 2013
-(FF 2013 7047 art. 1 ch. 4 3447).
-Abrogé en votation populaire du 23 sept. 2012, avec effet au
-1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013
-(FF 2013 7047 art. 1 ch. 4 3447).
-Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le
-1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013
-(FF 2013 7047 art. 1 ch. 4 3447).
-Abrogé en votation populaire du 23 sept. 2012, avec effet au
-1er janv. 2017. Garantie de l’Ass. féd. du 23 sept. 2013
-(FF 2013 7047 art. 1 ch. 4 3447).
+Abrogé en votation populaire du 23 sept. 2012, avec effet au 1er janv. 2015. Garantie de
+l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
+Abrogé en votation populaire du 23 sept. 2012, avec effet au 1er janv. 2015. Garantie de
+l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
+Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015.
+Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
+Abrogé en votation populaire du 23 sept. 2012, avec effet au 1er janv. 2017. Garantie de
+l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
 
 19
 
@@ -1344,22 +1324,17 @@ l’accomplissement des tâches publiques. La collaboration avec le
 secteur privé doit être recherchée le plus souvent possible.29
 
 27
-
 28
-
 29
 
 20
 
-Abrogé en votation populaire du 23 sept. 2012, avec effet au
-1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013
-(FF 2013 7047 art. 1 ch. 4 3447).
-Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le
-1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013
-(FF 2013 7047 art. 1 ch. 4 3447).
-Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le
-1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013
-(FF 2013 7047 art. 1 ch. 4 3447).
+Abrogé en votation populaire du 23 sept. 2012, avec effet au 1er janv. 2017. Garantie de
+l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
+Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015.
+Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
+Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015.
+Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
 
 131.226
 
@@ -1477,9 +1452,8 @@ de la réglementation et la charge administrative auxquelles sont soumises les e
 
 22
 
-Accepté en votation populaire du 29 janv. 2012, en vigueur depuis le 29
-janv. 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1
-ch. 4 193).
+Accepté en votation populaire du 29 janv. 2012, en vigueur depuis le 29 janv. 2012.
+Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 4 193).
 
 131.226
 
@@ -1964,9 +1938,9 @@ Canton des Grisons du 18 mai 2003/14 septembre 2003.
 
 30
 
-Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le
-1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013
-(FF 2013 7047 art. 1 ch. 4 3447).
+Accepté en votation populaire du 23 sept. 2012. Garantie de l’Ass. féd. du 23 sept. 2013
+(FF 2013 7047 art. 1 ch. 4 3447). L’al. 1 entre en vigueur le 1er mars 2014; les al. 2 à 4
+entrent en vigueur le 1er janv. 2015.
 
 131.226
 
@@ -2028,14 +2002,15 @@ Canton
 – en général 1, 21, 22, 30
 – administration cantonale v. Administration cantonale
 – collaboration 2, 47
-– conventions intercantonales 17, 32,
-45
+– conventions intercantonales 17,
+32, 45
 – compétences fiscales 94
 – Constitution cantonale
 – ancienne 102, 103
 – révision 12, 13, 16, 101
 – coopération transfrontalière 92
-– conventions intercantonales ou internationales 16, 17, 32, 45
+– conventions intercantonales ou
+internationales 16, 17, 32, 45
 – droit cantonal 43, 60, 65, 72, 74, 99
 – droit de vote et d’éligibilité 9
 – Eglises. haute surveillance du Canton
@@ -2049,7 +2024,8 @@ cantons et l’étranger 2
 – répartition des tâches entre le Canton
 et les communes 31, 64
 – représentation d’intérêts 41
-– représentation par le Gouvernement 42
+– représentation par le Gouvernement
+42
 – responsabilité de l’Etat 26
 – tâches
 – principes 75, 76, 77
@@ -2072,11 +2048,11 @@ et les communes 31, 64
 – territoire cantonal
 – division du 68
 – circonscription électorale 39, 57
-– transfert de fonctions
 
 31
 
 131.226
+– transfert de fonctions
 – à d’autres organismes chargés de
 tâches publiques 50
 – aux cercles 70
@@ -2085,7 +2061,8 @@ tâches publiques 50
 – compétences législatives 51a3
 – élections 36
 – finances 51a1
-– juridiction civile et juridiction pénale 54
+– juridiction civile et juridiction
+pénale 54
 – participation aux délibérations du
 Grand Conseil 51a2
 – surveillance par le Grand Conseil
@@ -2121,7 +2098,8 @@ Communes
 – autonomie communale 55, 65
 – bourgeoisies 61
 – communes politiques 60
-– coopération intercommunale 62–64, 67
+– coopération intercommunale 62–64,
+67
 – double imposition par les communes
 95
 – droit de vote aux personnes de nationalité étrangère 94
@@ -2130,20 +2108,21 @@ Communes
 – landsgemeinde 73
 – organes 66
 – assemblée communale 10, 66
-– autorités communales 11, 66
-– exécutif communal 66
 
 32
 
 Constitutions cantonales
 
+– autorités communales 11, 66
+– exécutif communal 66
 – parlement communal 66
 – organisations et syndicats régionaux
 69, 72, 74, 107, 108
 – paroisses 98, 99
 – péréquation financière 96
 – référendum facultatif 17
-– répartition des tâches avec le canton 31
+– répartition des tâches avec le canton
+31
 – responsabilité 26
 – statut et organisation 65–67
 – surveillance 67
@@ -2168,8 +2147,8 @@ administratif 51a
 – référendum facultatif 17
 Confédération
 – Assemblée fédérale
-– dépôt d’une initiative cantonale 12,
-59
+– dépôt d’une initiative cantonale
+12, 59
 – incompatibilités 22
 – Constitution fédérale 7, 8
 – droit fédéral
@@ -2184,18 +2163,19 @@ fédéral
 – initiative cantonale 59
 – référendum cantonal 58
 – occupation des relations avec la
-Confédération par le Gouvernement 47
+Confédération par le Gouvernement
+47
 – rapports avec la Confédération 2
 – Tribunal fédéral
 – incompatibilités 22
 Conseil des Etats 21, 57
 Conseil national 21, 57
-Conseillers d’Etat v. Gouvernement
-Constitution
-– actes normatifs restant en vigueur 103
 
 Grisons
 
+Conseillers d’Etat v. Gouvernement
+Constitution
+– actes normatifs restant en vigueur 103
 – adaptation de la législation 104
 – dispositions finales et transitoires 101,
 106
@@ -2222,7 +2202,8 @@ Délégation, du pouvoir législatif 503
 Départements 49
 Dépenses
 – compétences du Grand Conseil 35
-– dépenses administratifs des cercles 103
+– dépenses administratifs des cercles
+103
 – référendum facultatif 17
 – référendum obligatoire 16
 Dispositions finales 102 107 108
@@ -2245,13 +2226,14 @@ référendum
 – droits privés existants 85
 – public cantonal
 – régions 71
+
+131.226
+
 Eaux
 – approvisionnement 82
 – surveillance 83
 Ecclésiastiques nominations 99
 Ecole
-
-131.226
 – Commission de l’éducation 103
 – écoles publiques 89
 – généralités v. Enseignement
@@ -2300,19 +2282,19 @@ Etat
 l’exige 26
 – conventions internationaux v. Conventions
 – Etat fondé sur le droit 5
+
+33
+
+131.226
 – finances 44, 46, 93–97
 – séparation et équilibre des pouvoirs 4
 – souveraineté 2, 31
 – surveillance v. Surveillance
 Exécution
 – du droit d’urgence 18
-
-33
-
-131.226
 – du droit fédéral 81
-– les lois et les ordonnances ainsi que les
-décrets 42
+– les lois et les ordonnances ainsi que
+les décrets 42
 Famille 88
 Finances, régime des 93–97
 Fonction officielle
@@ -2332,16 +2314,18 @@ Gouvernement 39, 40
 judiciaires 105
 – incompatibilités 22
 – responsabilité 24, 26
-– titulaires. élection par le Grand Conseil
-36
+– titulaires. élection par le Grand
+Conseil 36
 – titulaires. élection par le peuple 11
 Formation v. Enseignement
 Gouvernement
 – budget et compte d’Etat 46
-– collaboration avec le Grand Conseil 44
+– collaboration avec le Grand Conseil
+44
 – compétences et tâches en général 42
 – composition 38
-– conventions intercantonales ou internationales 45
+– conventions intercantonales ou
+internationales 45
 – direction de l’administration 43
 – durée de fonction 23
 – élaboration du plan financier 46
@@ -2352,13 +2336,17 @@ Gouvernement
 – finances 46
 – immunité 24
 – incompatibilités 22
-– occupation accessoire et représentation
-d’intérêts 41
+– occupation accessoire et représentation d’intérêts 41
 – pouvoir de légiférer 45
 – présidence 36, 40
 – rapport et autres compétences 47
 – responsabilité 26
 – situations extraordinaires 48
+
+34
+
+Constitutions cantonales
+
 Grand Conseil
 – approbation par le Grand Conseil
 – situations extraordinaires 48
@@ -2366,11 +2354,6 @@ Grand Conseil
 – Constitution cantonale 101, 102
 – droit d’urgence 18
 – exécution 42
-
-34
-
-Constitutions cantonales
-
 – soumis au référendum 16–19
 – sur des initiatives 14, 15
 – budget et compte d’Etat 35
@@ -2420,14 +2403,14 @@ Initiative
 – irrecevabilité 14, 106
 – objet 12, 101
 – procédure 15, 16
+
+Grisons
+
 Institutions autonomes
 – responsabilité 26
 Juge v. Tribunaux
 Juridiction
 – juridiction administrative 55
-
-Grisons
-
 – juridiction civile et juridiction pénale
 54
 – juridiction constitutionnelle 55
@@ -2459,15 +2442,16 @@ Lois
 – bourgeoisies 61
 – communautés religieuses.
 reconnaissance 98
-– conditions d’éligibilité et conditions
-d’engagement du personnel de
+– conditions d’éligibilité et conditions d’engagement du personnel de
 l’Etat 21
 – contributions 31
 – coopération intercommunale 62
 – dispositions transitoires 103
 – droit de vote et d’éligibilité des
 étrangers 9
-– droit de vote et d’éligibilité des personnes en incapacité durable de discernement 92
+– droit de vote et d’éligibilité des
+personnes en incapacité durable de
+discernement 92
 – droits d’information et de consultation 28
 – droits politiques 73
 – fusion de communes 63
@@ -2475,16 +2459,16 @@ l’Etat 21
 – incompatibilités 22
 – juridiction administrative 55
 – monopoles et régales 85
-– occupation accessoire des juges 51,
-105
+– occupation accessoire des juges
+51, 105
+
+131.226
 – organes communales 66
 – organisation et tâches des autorités
 et des tribunaux 31
 – péréquation financière 96
 – planification financière et matières
 fiscales 35, 94, 99
-
-131.226
 – pouvoirs électorales des autorités
 11, 36
 – prestations de l’Etat 31
@@ -2496,8 +2480,7 @@ exceptions 53
 – représentation d’intérêts 41
 – responsabilité de l’Etat. exceptions
 26
-– restrictions des droits fondamentaux
-31
+– restrictions des droits fondamentaux 31
 – situations extraordinaires 48
 – suppléance au Grand Conseil 27
 – surveillance
@@ -2532,16 +2515,16 @@ de la bonne foi 5
 Protection de l’environnement 81, 82
 Public / Publique
 – constructions et installations 864
-– droit public
-– Eglises reconnues 98
-– litiges de 55
-– syndicats régionaux régis par le 26,
-60, 70, 72, 108
-– eaux 83
 
 35
 
 131.226
+– droit public
+– Eglises reconnues 98
+– litiges de 55
+– syndicats régionaux régis par le
+26, 60, 70, 72, 108
+– eaux 83
 – écoles 89
 – fonds 93
 – infrastructure 82
@@ -2590,16 +2573,16 @@ Responsabilité de l’Etat 26
 Responsabilité individuelle et sociale 6
 Révision v. Constitution
 Routes v. Transport
-Santé publique 87
-– Commission de la santé 103
-– intégration 86
-Secret professionnel 28
-Sécurité et ordre publique 47, 48, 79
 
 36
 
 Constitutions cantonales
 
+Santé publique 87
+– Commission de la santé 103
+– intégration 86
+Secret professionnel 28
+Sécurité et ordre publique 47, 48, 79
 Séparation et équilibre des pouvoirs 4
 Situations extraordinaires 48
 Social
@@ -2613,7 +2596,8 @@ Surveillance (haute surveillance)
 – eaux 83
 – paroisses 99
 – du Grand Conseil
-– autorité de surveillance suprême 30
+– autorité de surveillance suprême
+30
 – en matière financière 97
 – Gouvernement 33
 – justice 52
@@ -2644,6 +2628,9 @@ Tribunaux
 – juridiction 54, 55
 – occupation accessoire des juges 51,
 105
+
+Grisons
+
 – organisation des tribunaux, administration 312, 51
 – projet de budget 51a
 – publicité des débats 53
@@ -2651,9 +2638,6 @@ Tribunaux
 – séparation et équilibre des pouvoirs 4
 – surveillance de la justice 52
 – suspension et destitution 213
-
-Grisons
-
 – Tribunal administratif
 – élection 36
 – finances 51a1
@@ -2668,12 +2652,12 @@ Conseil 51a2
 – élection 36
 – finances 51a1
 – juridiction civile et pénale 54
+
+131.226
 – surveillance par le Grand Conseil
 33, 52
 – surveillance sur tous les domaines
 de la justice 52
-
-131.226
 – tribunaux régionaux
 – élection 11
 – juridiction civile et pénale 54, 71
