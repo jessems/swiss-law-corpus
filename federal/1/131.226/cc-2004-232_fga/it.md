@@ -4,8 +4,8 @@ sr: "131.226"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/232_fga"
 title: "Costituzione del Cantone dei Grigioni, del 14 settembre 2003"
 lang: "it"
-version: "2013-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20130923/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-232_fga-20130923-it-pdf-a.pdf"
+version: "2014-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20140924/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-232_fga-20140924-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ del Cantone dei Grigioni
 
 131.226
 
-del 18 maggio 2003/14 settembre 2003 (Stato 23 settembre 2013)1
+del 18 maggio 2003/14 settembre 2003 (Stato 24 settembre 2014)1
 
 Noi, Popolo del Cantone dei Grigioni,
 coscienti della nostra responsabilità dinanzi a Dio e nei confronti del prossimo e del
@@ -54,7 +54,7 @@ Lingue
 
 equivalenti dei Grigioni.
 
-Accettata in votazione popolare il 18 mag. 2003/14 set. 2003, in vigore dal 1° gen. 2004.
+Accettata in votazione popolare il 18 mag. 2003/14 set. 2003 in vigore dal 1° gen. 2004.
 Garantita dall’AF il 15 giu. 2004 (FF 2004 3241 art. 1 927).
 1
 La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il
@@ -129,7 +129,7 @@ Le garanzie procedurali e la tutela giuridica sono assicurate
 nell’ambito della Costituzione federale4 e dei trattati internazionali
 vincolanti per la Svizzera.
 
-Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia
+Accettato nella votazione popolare del 23 set. 2012 in vigore dal 1° gen. 2015. Garanzia
 dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4 3267).
 RS 101
 RS 101
@@ -199,11 +199,11 @@ i membri grigioni del Consiglio nazionale e del Consiglio degli Stati;
 6
 7
 
-Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013.
-Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 4 195).
-Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia
+Accettato nella votazione popolare dell’11 mar. 2012 in vigore dal 1° gen. 2013. Garanzia
+dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 4 195).
+Accettato nella votazione popolare del 23 set. 2012 in vigore dal 1° gen. 2017. Garanzia
 dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4 3267).
-Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia
+Accettato nella votazione popolare del 23 set. 2012 in vigore dal 1° gen. 2015. Garanzia
 dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4 3267).
 
 3
@@ -280,7 +280,7 @@ proposta rimane sensata nel suo insieme.
 
 4
 
-Abrogati nella votazione popolare del 23 set. 212, con effetto dal 1° gen. 2015. Garanzia
+Abrogati nella votazione popolare del 23 set. 2012, con effetto dal 1° gen. 2015. Garanzia
 dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4 3267).
 
 131.226
@@ -328,15 +328,17 @@ oltre dieci milioni di franchi e a nuove spese annualmente ricorrenti di oltre u
 
 5.
 
-i decreti del Gran Consiglio concernenti le questioni di principio ai sensi dell’articolo 19 capoverso 1;
+i decreti del Gran Consiglio concernenti le questioni di principio ai sensi dell’articolo 19 capoverso 1.
 
-6.
+6.9
 
-gli affari che il Gran Consiglio intende di sua iniziativa sottoporre a votazione.
+...
 
 Art. 17
 Referendum
 facoltativo
+
+9
 
 1 Su richiesta di 1500 aventi diritto di voto o di un decimo dei comuni
 
@@ -348,6 +350,9 @@ l’emanazione, la modifica o l’abrogazione di leggi;
 2.
 
 la stipulazione, la modifica o la denuncia di convenzioni intercantonali e internazionali con contenuto modificante le leggi;
+
+Abrogato nella votazione popolare del 3 mar. 2013 con effetto dal 1° mag. 2013. Garanzia
+dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 6 3183).
 
 5
 
@@ -421,13 +426,13 @@ Eleggibilità
 1 Può essere eletto nelle autorità e nei tribunali cantonali nonché nel
 
 Consiglio degli Stati chiunque abbia diritto di voto nel Cantone. La
-legge può prevedere che il requisito di eleggibilità debba essere soddisfatto soltanto al momento dell’assunzione della carica.9
+legge può prevedere che il requisito di eleggibilità debba essere soddisfatto soltanto al momento dell’assunzione della carica.10
 2 Altri requisiti di eleggibilità per le autorità e i tribunali cantonali
 
 nonché le condizioni di assunzione del personale statale sono disciplinati tramite legge.
 3 La legge disciplina la sospensione e la destituzione di membri di
 
-autorità e tribunali.10
+autorità e tribunali.11
 Art. 22
 Incompatibilità
 
@@ -461,13 +466,13 @@ Immunità
 Art. 24
 mente in alcuna responsabilità per quanto da loro dichiarato in Gran
 Consiglio e nelle relative commissioni.
-9
 10
+11
 
-Accettato nella votazione popolare del 26 nov. 2006, in vigore dal 1° gen. 2007. Garanzia
-dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 8, 2007 6913).
-Accettato nella votazione popolare del 26 nov. 2006, in vigore dal 1° gen. 2007. Garanzia
-dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 8, 2007 6913).
+Accettato nella votazione popolare del 26 nov. 2006 in vigore dal 1° gen. 2007. Garanzia
+dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 8 2007 6913).
+Accettato nella votazione popolare del 26 nov. 2006 in vigore dal 1° gen. 2007. Garanzia
+dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 8 2007 6913).
 
 7
 
@@ -492,7 +497,7 @@ dello Stato
 Art. 26
 diritto pubblico e gli altri istituti autonomi rispondono, indipendentemente dalla colpa, dei danni che i loro organi e le persone a loro
 sottoposte hanno illecitamente causato nell’esercizio delle attività
-connesse al servizio.11
+connesse al servizio.12
 2 La legge può prevedere deroghe come pure una responsabilità fonda-
 
 ta sull’equità per danni causati da un atto lecito.
@@ -507,7 +512,7 @@ elezione
 
 legge disciplina l’appartenenza dei comuni ai circondari elettorali,
 nonché le conseguenze di aggregazioni di comuni sul numero di
-circondari elettorali.12
+circondari elettorali.13
 4 I seggi sono ripartiti tra i circondari elettorali in proporzione alla
 
 popolazione svizzera ivi residente.
@@ -523,14 +528,14 @@ Gran Consiglio
 
 loro legami con gruppi di interesse.
 
-11
 12
+13
 
 8
 
-Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia
+Accettato nella votazione popolare del 23 set. 2012 in vigore dal 1° gen. 2015. Garanzia
 dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4 3267).
-Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia
+Accettato nella votazione popolare del 23 set. 2012 in vigore dal 1° gen. 2015. Garanzia
 dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4 3267).
 
 131.226
@@ -646,7 +651,7 @@ Finanze
 
 1 Il Gran Consiglio fissa il preventivo tenendo conto del piano finan-
 
-ziario e approva il consuntivo. La legge può prevedere delle deroghe.13
+ziario e approva il consuntivo. La legge può prevedere delle deroghe.14
 2 Determina l’ammontare delle imposte in conformità alla legislazione
 fiscale.
 3 Decide in via definitiva in merito a nuove spese uniche fino a un
@@ -656,7 +661,7 @@ milione di franchi e a nuove spese annualmente ricorrenti fino a
 Art. 36
 Elezioni
 
-13
+14
 
 10
 
@@ -677,7 +682,7 @@ i membri del Tribunale cantonale e del Tribunale amministrativo;
 
 altre e altri titolari di mandati, a norma di legge.
 
-Accettato nella votazione popolare del 26 set. 2004, in vigore dal 1° gen. 2005. Garanzia
+Accettato nella votazione popolare del 26 set. 2004 in vigore dal 1° gen. 2005. Garanzia
 dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 5 2579).
 
 131.226
@@ -857,7 +862,7 @@ perazione appropriata del Gran Consiglio e l’accesso ai rimedi giuridici.
 3 Qualora non sia prescritto un atto legislativo sotto forma di legge, gli
 
 istituti autonomi di diritto pubblico cantonale possono emanare ordinanze, nella misura in cui vi siano espressamente autorizzati dalla
-legge.14
+legge.15
 
 4. Tribunali
 Art. 51
@@ -871,10 +876,10 @@ loro giurisprudenza i tribunali sono vincolati unicamente al diritto.
 
 giustizia compete ai tribunali.
 
-14
+15
 
-Accettato nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2007. Garanzia
-dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 8, 2007 6913).
+Accettato nella votazione popolare del 24 set. 2006 in vigore dal 1° gen. 2007. Garanzia
+dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 8 2007 6913).
 
 13
 
@@ -890,7 +895,7 @@ tà le parti coinvolte in procedure contenziose.
 membri di un’autorità giudiziaria impiegati a tempo pieno è
 vietato esercitare un’attività accessoria. La legge può prevedere delle
 deroghe.
-Art. 51a15
+Art. 51a16
 
 Finanze,
 cooperazione in
@@ -945,23 +950,23 @@ La giurisdizione civile e penale è esercitata:
 
 dal Tribunale cantonale;
 
-2.16 dai tribunali regionali quali tribunali cantonali inferiori;
+2.17 dai tribunali regionali quali tribunali cantonali inferiori;
 
-15
 16
+17
 
 14
 
-Accettato nella votazione popolare del 26 nov. 2006, in vigore dal 1° gen. 2007. Garanzia
-dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 8, 2007 6913).
-Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2017. Garanzia
+Accettato nella votazione popolare del 26 nov. 2006 in vigore dal 1° gen. 2007. Garanzia
+dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 8 2007 6913).
+Accettato nella votazione popolare del 23 set. 2012 in vigore dal 1° gen. 2017. Garanzia
 dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4 3267).
 
 131.226
 
 Grigioni
 
-3.17 …
+3.18 …
 Art. 55
 Giurisdizione
 costituzionale e
@@ -978,9 +983,9 @@ i ricorsi per violazione di diritti costituzionali e politici nonché
 per violazione del principio della preminenza del diritto di
 rango superiore;
 
-2.18 i ricorsi per violazione dell’autonomia dei comuni e di altri
+2.19 i ricorsi per violazione dell’autonomia dei comuni e di altri
 enti di diritto pubblico, nonché delle Chiese riconosciute dallo
-Stato.19
+Stato.20
 3 Nelle pratiche di diritto costituzionale le leggi e le ordinanze posso-
 
 no essere sia impugnate direttamente sia esaminate in caso di applicazione.
@@ -1007,19 +1012,19 @@ Art. 58
 Referendum
 cantonale
 
-17
 18
 19
+20
 
 Il Gran Consiglio o il Governo possono, a nome del Cantone, esigere
 che leggi federali, decreti federali come pure convenzioni internazionali siano sottoposti a votazione popolare.
 
-Abrogato nella votazione popolare del 17 mag. 2009, con effetto dal 1° gen. 2011.
+Abrogato nella votazione popolare del 17 mag. 2009 con effetto dal 1° gen. 2011.
 Garanzia dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 5 1905).
-Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia
+Accettato nella votazione popolare del 23 set. 2012 in vigore dal 1° gen. 2017. Garanzia
 dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4 3267).
-Accettato nella votazione popolare del 26 nov. 2006, in vigore dal 1° gen. 2007. Garanzia
-dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 8, 2007 6913).
+Accettato nella votazione popolare del 26 nov. 2006 in vigore dal 1° gen. 2007. Garanzia
+dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 8 2007 6913).
 
 15
 
@@ -1146,9 +1151,9 @@ Costituzioni cantonali
 
 131.226
 
-2. Regioni20
+2. Regioni21
 A. Suddivisione del territorio cantonale
-Art. 6821
+Art. 6822
 Regioni
 
 1 Il Cantone è suddiviso nelle regioni seguenti:
@@ -1166,11 +1171,11 @@ Regioni
 11. Viamala.
 2 La legge disciplina l’appartenenza dei comuni alle regioni.
 
-Art. 6922
+Art. 6923
 
 B. Stato giuridico e compiti
-Art. 7023
-Art. 7124
+Art. 7024
+Art. 7125
 Regioni
 
 1 Le regioni sono corporazioni del diritto pubblico cantonale e assol-
@@ -1182,34 +1187,34 @@ legge.
 3 Le regioni costituiscono le circoscrizioni giudiziarie per i tribunali
 
 regionali.
-20
 21
 22
 23
 24
+25
 
 18
 
-Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia
+Accettato nella votazione popolare del 23 set. 2012 in vigore dal 1° gen. 2015. Garanzia
 dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4 3267).
-Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia
+Accettato nella votazione popolare del 23 set. 2012 in vigore dal 1° gen. 2015. Garanzia
 dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4 3267).
-Abrogato nella votazione popolare del 23 set. 2012, con effetto dal 1° gen. 2017. Garanzia
+Abrogato nella votazione popolare del 23 set. 2012 con effetto dal 1° gen. 2015. Garanzia
 dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4 3267).
-Abrogato nella votazione popolare del 23 set. 2012, con effetto dal 1° gen. 2015. Garanzia
+Abrogato nella votazione popolare del 23 set. 2012 con effetto dal 1° gen. 2015. Garanzia
 dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4 3267).
-Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia
+Accettato nella votazione popolare del 23 set. 2012 in vigore dal 1° gen. 2015. Garanzia
 dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4 3267).
 
 131.226
 
 Grigioni
 
-Art. 7225
+Art. 7226
 
 C. Organizzazione e vigilanza
-Art. 7326
-Art. 7427
+Art. 7327
+Art. 7428
 Vigilanza
 
 1 Il Governo esercita, nei limiti previsti dal diritto cantonale, la vigi-
@@ -1240,20 +1245,20 @@ Art. 76
 Competenza e
 collaborazione
 
-25
 26
 27
+28
 
 1 Il Cantone e i comuni assolvono i compiti di interesse pubblico, per
 
 quanto l’offerta privata non sia sufficiente. I compiti sono stabiliti
 dalla costituzione e dalla legge.
 
-Abrogato nella votazione popolare del 23 set. 2012, con effetto dal 1° gen. 2017. Garanzia
+Abrogato nella votazione popolare del 23 set. 2012 con effetto dal 1° gen. 2017. Garanzia
 dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4 3267).
-Abrogato nella votazione popolare del 23 set. 2012, con effetto dal 1° gen. 2015. Garanzia
+Abrogato nella votazione popolare del 23 set. 2012 con effetto dal 1° gen. 2017. Garanzia
 dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4 3267).
-Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia
+Accettato nella votazione popolare del 23 set. 2012 in vigore dal 1° gen. 2015. Garanzia
 dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4 3267).
 
 19
@@ -1265,7 +1270,7 @@ Costituzioni cantonali
 
 Cantone, le regioni e i comuni cooperano fra loro
 nell’adempimento dei compiti pubblici. Nel limite del possibile si
-deve favorire la collaborazione con i privati.28
+deve favorire la collaborazione con i privati.29
 
 Art. 77
 Adempimento
@@ -1313,7 +1318,7 @@ natura e del
 patrimonio
 culturale
 
-28
+29
 
 20
 
@@ -1325,7 +1330,7 @@ costi di prevenzione e di eliminazione sono a carico di chi li provoca.
 
 della fauna e della flora nonché dei loro spazi vitali.
 
-Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia
+Accettato nella votazione popolare del 23 set. 2012 in vigore dal 1° gen. 2015. Garanzia
 dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4 3267).
 
 131.226
@@ -1381,12 +1386,12 @@ lavoro e famiglia.
 4 Adottano
 
 misure per mantenere al livello più basso possibile la
-densità normativa e l’onere amministrativo per le imprese, in particolare per le piccole e medie imprese (PMI).29
+densità normativa e l’onere amministrativo per le imprese, in particolare per le piccole e medie imprese (PMI).30
 
-29
+30
 
-Accettato nella votazione popolare del 29 gen. 2012, in vigore dal 29 gen. 2012. Garanzia
-dell’AF dell’11 mar. 2013 (FF 2013 195, 2013 2251 art. 1 n. 4).
+Accettato nella votazione popolare del 29 gen. 2012 in vigore dal 29 gen. 2012. Garanzia
+dell’AF dell’11 mar. 2013 (FF 2013 195 2013 2251 art. 1 n. 4).
 
 21
 
@@ -1823,7 +1828,7 @@ presentare agli organi e ai comuni competenti entro il 31 dicembre
 
 Grigioni
 
-Art. 10830
+Art. 10831
 Circoli, distretti,
 corporazioni
 regionali
@@ -1852,10 +1857,11 @@ regionali, nonché la vigilanza su di essi sono garantite per l’intera
 durata della loro esistenza nella misura prevista dalla Costituzione del
 Cantone dei Grigioni del 18 maggio 2003/14 settembre 2003.
 
-30
+31
 
-Accettato nella votazione popolare del 23 set. 212, in vigore dal 23 set. 2013. Garanzia
-dell’AF del 23 set. 2013 (FF 2013 3267 art. 1 n. 4 6761).
+Accettato nella votazione popolare del 23 set. 2012. Garanzia dell’AF del 23 set. 2013
+(FF 2013 3267 art. 1 n. 4 6761). Il cpv. 1 entra in vigore il 1° mar. 2014; i cpv. 2–4
+entrano in vigore il 1° gen. 2015.
 
 29
 
@@ -1876,8 +1882,8 @@ Amministrazione cantonale
 – dipartimenti 49
 – direzione e sorveglianza 43
 – Tribunale amministrativo v. Tribunali
-– vigilanza 22, 30, 33, 47, 50, 52, 67, 74,
-83, 97, 99 v. anche Vigilanza, Autorità, Cantone
+– vigilanza 22, 30, 33, 47, 50, 52, 67,
+74, 83, 97, 99 v. anche Vigilanza, Autorità, Cantone
 Autorità
 – autorità collegialmente 38
 – autorità dei comuni v. Comuni
@@ -1914,19 +1920,29 @@ Cantone
 – acque 83
 – attività ricreative e sport 91
 – cultura e ricerca 90
+– famiglia 88
 
 30
 
-– famiglia 88
-– infrastruttura 82
-– integrazione 86
-– istruzione 89
-– lingue 3
-– ordine pubblico e sicurezza 79
-– pianificazione territoriale 80
-– politica economica 84
-– protezione dell’ambiente 81
-– protezione della natura e del patrimonio culturale 81
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+infrastruttura 82
+integrazione 86
+istruzione 89
+lingue 3
+ordine pubblico e sicurezza 79
+pianificazione territoriale 80
+politica economica 84
+protezione dell’ambiente 81
+protezione della natura e del patrimonio culturale 81
 – regalie e monopoli 85
 – salute 87
 – sostegno di partiti politici 20
@@ -1961,13 +1977,14 @@ pubblici 50
 – finanze 51a1
 – giurisdizione civile e penale 54
 – legislazione 51a3
-– vigilanza dal Gran Consiglio 33, 52
+– vigilanza dal Gran Consiglio 33,
+52
 – vigilanza sulla giustizia 52
 Catastrofi. Protezione da 79
+Chiese
 
 Grigioni
 
-Chiese
 – Chiese riconosciute dallo Stato 55, 94,
 98–100
 – autonomia 55, 99
@@ -2002,12 +2019,10 @@ famiglia 86–88
 – competenze in materia fiscale 94,
 103
 – economia 84, 85
-– istruzione, cultura e ricerca, attività
-ricreative e sport 89–91
+– istruzione, cultura e ricerca, attività ricreative e sport 89–91
 – lingue 3
 – ordine pubblico e sicurezza 79
-– pianificazione territoriale, ambiente,
-energia, trasporti e telecomunicazioni 80–83
+– pianificazione territoriale, ambiente, energia, trasporti e telecomunicazioni 80–83
 – comuni parrocchiali 98, 99
 – comuni patriziali 61
 – comuni politici 60
@@ -2020,12 +2035,11 @@ energia, trasporti e telecomunicazioni 80–83
 – autorità comunali 11, 66
 – autorità esecutiva 66
 – parlamento comunale 66
-– organizzazioni e corporazioni regionali
-107, 108
+– organizzazioni e corporazioni regionali 107, 108
 – perequazione finanziaria 96
+– referendum facoltativo 17
 
 131.226
-– referendum facoltativo 17
 – responsabilità 26
 – ripartizione dei compiti con il Cantone
 31
@@ -2034,16 +2048,17 @@ energia, trasporti e telecomunicazioni 80–83
 Confederazione
 – Assemblea federale
 – incompatibilità 22
-– inoltro di un’iniziativa cantonale 12,
-59
+– inoltro di un’iniziativa cantonale
+12, 59
 – Costituzione federale 7, 8
 – cura delle relazioni con la Confederazione da parte dal Governo 47
 – diritto federale
-– esecuzione del diritto federale sulla
-protezione dell’uomo e del suo ambiente naturale 81
+– esecuzione del diritto federale sulla protezione dell’uomo e del suo
+ambiente naturale 81
 – principio della preminenza del diritto di rango superiore 55
 – diritti di cooperazione nella confederazione
-– elezioni del Consiglio degli Stati 57
+– elezioni del Consiglio degli Stati
+57
 – iniziativa cantonale 59
 – referendum cantonale 58
 – relazioni con la Confederazione 2
@@ -2088,7 +2103,8 @@ abrogazioni 102, 103
 – giurisdizione costituzionale 552
 – iniziativa tendente alla modifica della
 12
-– modifica parziale/totale 12, 13, 16, 101
+– modifica parziale/totale 12, 13, 16,
+101
 – nuove elezioni ed elezioni sostitutive
 di autorità e tribunali 105
 – progetti di modifica della 44
@@ -2100,8 +2116,8 @@ Decisioni
 – come oggetto di una iniziativa 12, 13
 – come oggetto di un referendum 16–19
 – del Governo 38, 48
-– del Gran Consiglio 34, 35, 42, 44, 101,
-102
+– del Gran Consiglio 34, 35, 42, 44,
+101, 102
 – finanze 35, 93
 – leggi federali e decreti federali 58
 – validità del diritto previgente 103
@@ -2146,8 +2162,7 @@ Elezioni
 – Tribunale amministrativo 36
 – Tribunale cantonale 36
 – popolare
-– Consiglio nazionale e del Consiglio
-degli Stati 11, 57
+– Consiglio nazionale e del Consiglio degli Stati 11, 57
 – Governo 11, 39
 – Gran Consiglio 11, 27
 – tribunali regionali 11
@@ -2170,13 +2185,14 @@ Funzione ufficiale
 – Consiglio degli Stati 23, 105
 – Governo 23, 39
 – Gran Consiglio 23, 105
-– presidente e vicepresidente del Governo 39, 40
+– presidente e vicepresidente del
+Governo 39, 40
 – presidenti di circolo 105
 – eleggibilità 9
 – funzioni ufficiali delle autorità giudiziarie 105
 – incompatibilità 22
-– incombente. elezione da parte del Gran
-Consiglio 36
+– incombente. elezione da parte del
+Gran Consiglio 36
 – incombente. elezione da parte del
 popolo 11
 – responsabilità 24, 26
@@ -2191,10 +2207,10 @@ Governo
 – attività accessorie e rappresentanza di
 interessi 41
 – competenza normativa 45
+– compiti in generale 42
 
 Grigioni
 
-– compiti in generale 42
 – composizione 38
 – convenzioni intercantonali e internazionali 45
 – cooperazione con il Gran Consiglio 44
@@ -2214,7 +2230,8 @@ Grigioni
 – responsabilità 26
 – situazioni straordinarie 48
 Gran Consiglio
-– approvazione da parte del Gran Consiglio
+– approvazione da parte del Gran
+Consiglio
 – situazioni straordinarie 48
 – commissioni del 36
 – competenze normative 31, 32
@@ -2250,10 +2267,10 @@ amministrativo in sessioni 51a2
 – ripartizione dei seggi 27
 – statuto dei membri 28
 – vigilanza ed alta vigilanza 33, 51, 52
+Grazia 37
 
 131.226
 
-Grazia 37
 Imposte
 – cerchia delle e dei contribuenti 31
 – compiti 35, 94, 103
@@ -2285,7 +2302,8 @@ Leggi
 – controprogetto 16
 – diritto d’urgenza 18
 – esecuzione da parte del Governo 42
-– iniziativa popolare e referendum 12–19
+– iniziativa popolare e referendum 12–
+19
 – leggi federali
 – referendum cantonale 58
 – legiferazione del Gran Consiglio 31,
@@ -2331,11 +2349,8 @@ gli stranieri 9
 36
 – prestazioni statali 31
 – rappresentanza degli interessi 41
-– requisiti di eleggibilità e condizioni
-di assunzione del personale statale
-21
-– responsabilità dello Stato. eccezioni
-26
+– requisiti di eleggibilità e condizioni di assunzione del personale statale 21
+– responsabilità dello Stato. eccezioni 26
 – situazioni straordinarie 48
 – suddivisione dei compiti tra Cantone e comuni 31, 76
 – vigilanza
@@ -2402,13 +2417,13 @@ Pubblica/-o
 – scuole 89
 – trasporti 82
 Pubblicità
-– degli dibattimenti fra le parti in tribunale 53
+– degli dibattimenti fra le parti in
+tribunale 53
 – delle sedute del Gran Consiglio 29
 – informazione del pubblico 25
 Rapporto
 – del Governo 47
-– del Tribunale cantonale e del Tribunale
-amministrativo 51a1
+– del Tribunale cantonale e del Tribunale amministrativo 51a1
 Referendum
 – cantonale 58
 – facoltativo 17, 18
@@ -2416,17 +2431,18 @@ Referendum
 – referendum finanziario v. Referendum
 finanziario
 – richiesta di referendum
-– contro le leggi cantonali 12, 17, 101
+– contro le leggi cantonali 12, 17,
+101
 – contro le leggi e decreti federali 58
 Referendum finanziario
 – facoltativo 17
 – obbligatorio 16
 Regalie 85
 Regioni 68 ss
-– suddivisione del Cantone 68
 
 Grigioni
 
+– suddivisione del Cantone 68
 – appartenenza dei Comuni alle 68
 – compiti delle 71
 – organizzazione delle 71
@@ -2473,14 +2489,14 @@ Stato
 – operato dello Stato
 – obiettivi e mezzi 42
 – principi 1–5
-– responsabilità fondata sull’equità 26
+– responsabilità fondata sull’equità
+26
 – separazione e limitazione dei poteri 4
 – sovranità dello Stato 2, 31
 – Stato di diritto 5
-– vigilanza v. Vigilanza
 
 131.226
-
+– vigilanza v. Vigilanza
 Suffragio universale 10
 Tasso fiscale 17, 103
 Telecomunicazione 82
@@ -2531,12 +2547,12 @@ Uguaglianza
 – persone svantaggiate a causa di un
 handicap o di una malattia 86
 Varianti (votazione) 19
-Vie di comunicazione v. Trasporto
 
 35
 
 131.226
 
+Vie di comunicazione v. Trasporto
 Vigilanza (alta vigilanza)
 – autorità di vigilanza. incompatibilità
 22
@@ -2545,11 +2561,6 @@ Vigilanza (alta vigilanza)
 – comuni parrocchiali 99
 – del Governo
 – regioni 74
-
-36
-
-Costituzioni cantonali
-
 – comuni 67
 – enti che svolgono compiti pubblici
 47, 50
@@ -2558,6 +2569,11 @@ Costituzioni cantonali
 – giustizia 52
 – Governo 33
 – istanza suprema di vigilanza 30
+
+36
+
+Costituzioni cantonali
+
 – del Tribunale cantonale
 – giustizia civile e penale 52
 Votazione
