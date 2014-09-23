@@ -4,8 +4,8 @@ sr: "131.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga"
 title: "Verfassung des Kantons Solothurn, vom 8. Juni 1986"
 lang: "de"
-version: "2013-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20130923/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20130923-de-pdf-a.pdf"
+version: "2014-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20140924/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20140924-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Solothurn
 
 131.221
 
-vom 8. Juni 1986 (Stand am 23. September 2013)1
+vom 8. Juni 1986 (Stand am 24. September 2014)1
 
 Das Volk des Kantons Solothurn,
 im Bewusstsein seiner Verantwortung vor Gott für Mensch, Gemeinschaft
@@ -54,7 +54,6 @@ Art. 3
 Verhältnis zu den Gemeinden
 
 1 Der Kanton anerkennt die Selbständigkeit der Gemeinden.
-2 Die Gesetzgebung räumt ihnen einen weiten Gestaltungsspielraum ein.
 
 Angenommen in der Volksabstimmung vom 8. Juni 1986, in Kraft seit 1. Jan. 1988. Gewährleistungsbeschluss vom 21. Sept. 1987 (BBl 1987 III 270 Art. 1, II 642).
 1
@@ -64,9 +63,12 @@ im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
 1
 
 131.221
-Art. 4
 
 Kantonsverfassungen
+
+2 Die Gesetzgebung räumt ihnen einen weiten Gestaltungsspielraum ein.
+
+Art. 4
 
 Demokratische Grundordnung
 
@@ -116,6 +118,13 @@ Art. 10
 Glaubens-, Gewissens- und Kultusfreiheit
 
 Die Glaubens- und Gewissensfreiheit sowie die Kultusfreiheit sind unantastbar.
+
+2
+
+131.221
+
+Solothurn
+
 Art. 11
 
 Meinungs- und Informationsfreiheit
@@ -124,12 +133,6 @@ Meinungs- und Informationsfreiheit
 
 anderer Weise äussern und verbreiten sowie die Meinungsäusserung anderer frei
 empfangen.
-
-2
-
-131.221
-
-Solothurn
 
 2 Jeder hat das Recht, allgemein zugängliche Informationsquellen zu benützen.
 3 Jeder hat das Recht auf Zugang zu amtlichen Dokumenten. Das Gesetz umschreibt
@@ -178,9 +181,6 @@ Wirtschaftsfreiheit
 
 1 Die freie wirtschaftliche Betätigung ist gewährleistet.
 2 Jeder kann seinen Beruf und seinen Arbeitsplatz frei wählen.
-3 Der Kanton nimmt bei rechtmässigen Kampfmassnahmen zwischen Sozialpartnern
-
-nicht Partei.
 
 2
 
@@ -190,9 +190,14 @@ Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 4 3519)
 3
 
 131.221
-Art. 18
 
 Kantonsverfassungen
+
+3 Der Kanton nimmt bei rechtmässigen Kampfmassnahmen zwischen Sozialpartnern
+
+nicht Partei.
+
+Art. 18
 
 Rechtsschutz
 
@@ -242,10 +247,6 @@ behalten bleiben Fälle ernster, unmittelbarer und offensichtlicher Gefahr.
 
 Kanton stehen, dürfen nur so weit zusätzlich eingeschränkt werden, als es das besondere öffentliche Interesse erfordert, das diesem Verhältnis zugrunde liegt.
 
-III. Sozialziele
-Art. 22
-In Ergänzung der privaten Initiative und Verantwortung strebt der Kanton auf dem
-Weg der Gesetzgebung danach, dass im Rahmen seiner Zuständigkeit und der verfügbaren Mittel
 3
 
 4
@@ -257,6 +258,10 @@ Solothurn
 
 131.221
 
+III. Sozialziele
+Art. 22
+In Ergänzung der privaten Initiative und Verantwortung strebt der Kanton auf dem
+Weg der Gesetzgebung danach, dass im Rahmen seiner Zuständigkeit und der verfügbaren Mittel
 a.
 
 Menschen, die wegen ihres Alters, ihrer Gesundheit sowie ihrer wirtschaftlichen oder sozialen Lage Hilfe brauchen, die für ihre Existenz notwendigen
@@ -297,8 +302,6 @@ Art. 25
 
 recht zu, die das 18. Altersjahr zurückgelegt haben.4
 2 Es wird am Wohnsitz ausgeübt.
-3 Das Gesetz regelt den Ausschluss vom Stimm- und Wahlrecht.
-
 4
 
 Angenommen in der Volksabstimmung vom 2. Juni 1991, in Kraft seit 3. Okt. 1991.
@@ -309,6 +312,8 @@ Gewährleistungsbeschluss vom 3. Okt. 1991 (BBl 1991 IV 200 Art. 1 Ziff. 2 III 1
 131.221
 
 Kantonsverfassungen
+
+3 Das Gesetz regelt den Ausschluss vom Stimm- und Wahlrecht.
 
 III. Petitionsrecht
 Art. 26
@@ -427,17 +432,14 @@ Vorprüfung zu übergeben; ihre Stellungnahme ist für die Initianten nicht verb
 3 Eine Initiative ist zustande gekommen, wenn sie innert 18 Monaten nach der amt-
 
 lichen Publikation des Initiativtextes von 3000 Stimmberechtigten oder zehn Einwohnergemeinden unterstützt wird. Für Globalbudgetinitiativen gilt Artikel 33a.12
+
 10
 11
-12
 
 Angenommen in der Volksabstimmung vom 16. Mai 2004, in Kraft seit 1. Aug. 2005.
 Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004 5629).
 Angenommen in der Volksabstimmung vom 16. Mai 2004, in Kraft seit 8. März 2005.
 Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004 5629).
-Zweiter Satz angenommen in der Volksabstimmung vom 16. Mai 2004, in Kraft seit
-8. März 2005. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1
-Ziff. 2, 2004 5629).
 
 7
 
@@ -489,12 +491,17 @@ Vorlage, die dem Ziel des Begehrens entspricht. Die Vorlage ist spätestens 6 Mo
 vor Ablauf der Globalbudgetperiode zusammen mit einem allfälligen Gegenvorschlag dem Volk zum Entscheid vorzulegen. Zur Finanzierung des Begehrens kann
 die Vorlage mit einer Änderung des Steuerfusses verknüpft werden.
 
+12
+
 13
 
 14
 
 8
 
+Zweiter Satz angenommen in der Volksabstimmung vom 16. Mai 2004, in Kraft seit
+8. März 2005. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1
+Ziff. 2, 2004 5629).
 Zweiter Satz angenommen in der Volksabstimmung vom 16. Mai 2004, in Kraft seit
 8. März 2005. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1
 Ziff. 2, 2004 5629).
@@ -974,6 +981,10 @@ getrennt. Keine dieser Behörden darf in den durch Verfassung oder Gesetz festge
 2 Niemand darf gleichzeitig Mitglied des Kantonsrates und des Regierungsrates oder
 
 Mitglied einer dieser Behörden und des Obergerichtes sein.
+3 Dem Kantonsrat dürfen Beamte und Angestellte der kantonalen Verwaltung, der
+
+Gerichte und der kantonalen Anstalten mit Verwaltungsaufgaben sowie die leitenden
+Funktionäre der übrigen kantonalen Anstalten nicht angehören.
 4 Dem Kantonsrat ausserdem nicht angehören dürfen die nebenamtlichen Mitglieder
 
 und Ersatzmitglieder kantonaler Gerichte, die der direkten Aufsicht des Kantonsrates
@@ -1853,10 +1864,12 @@ Art. 105
 
 Öffentliche Schulen
 
-1 Die Einwohnergemeinden errichten und führen die Volksschulen; der Kindergarten
+1 Die Einwohnergemeinden errichten und führen die Volksschulen mit Ausnahme
 
-ist Teil der Volksschule.62
-2 Der Kanton errichtet und führt die übrigen öffentlichen Schulen.
+der sonderpädagogischen Institutionen; der Kindergarten ist Teil der Volksschule.
+Der Kanton beteiligt sich an den Kosten.62
+2 Der Kanton errichtet und führt sonderpädagogische Institutionen und die übrigen
+öffentlichen Schulen.63
 3 Alle öffentlichen Schulen stehen unter der Aufsicht des Kantons.
 
 Art. 106
@@ -1874,9 +1887,12 @@ beteiligen.
 Erwachsenenbildung.
 
 62
+63
 
-Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Aug. 2012.
-Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 5 4467).
+Angenommen in der Volksabstimmung vom 14. April 2013, in Kraft seit 1. Jan. 2014.
+Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 4 3723).
+Angenommen in der Volksabstimmung vom 14. April 2013, in Kraft seit 1. Jan. 2014.
+Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 4 3723).
 
 27
 
@@ -1917,7 +1933,7 @@ Art. 110
 Ausbildungsbeiträge
 
 Der Kanton gewährt Ausbildungsbeiträge.
-Art. 11163
+Art. 11164
 Art. 112
 
 Staatsbürgerliche Bildung
@@ -1938,7 +1954,7 @@ Umweltschutz
 
 für den Schutz des Menschen und seiner natürlichen Umwelt vor schädlichen und
 lästigen Einwirkungen.
-63
+64
 
 28
 
@@ -2021,7 +2037,7 @@ der soziale Friede sind zu berücksichtigen.
 die Ziele der kantonalen Wirtschafts- und Sozialpolitik aus.
 5 Der Kanton trifft Massnahmen, um die Regelungsdichte und die administrative
 
-Belastung für Unternehmen, insbesondere für die kleinen und mittleren Unternehmen (KMU), so gering wie möglich zu halten.64
+Belastung für Unternehmen, insbesondere für die kleinen und mittleren Unternehmen (KMU), so gering wie möglich zu halten.65
 Art. 122
 
 Landwirtschaft
@@ -2062,7 +2078,7 @@ Regalien
 1 Dem Kanton stehen das Salz-, Jagd-, Fischerei- und Bergbauregal zu. Bestehende
 
 Privatrechte bleiben vorbehalten.
-64
+65
 
 30
 
@@ -2076,7 +2092,7 @@ Solothurn
 2 Die Regalien geben dem Kanton das ausschliessliche Recht zur wirtschaftlichen
 
 Betätigung und Nutzung. Er kann diese Rechte selber ausüben oder auf Dritte übertragen.
-Art. 12765
+Art. 12766
 Art. 128
 
 Wirtschaftspolizeiliche Vorschriften
@@ -2134,7 +2150,7 @@ allfällige weitere Einnahmen.
 2 Zweckverbände finanzieren ihre Ausgaben aus Leistungen der Mitglieder sowie
 
 aus Gebühren und Beiträgen. Sie erheben keine Steuern.
-65
+66
 
 Aufgehoben in der Volksabstimmung vom 4. Dez. 1994, mit Wirkung seit 16. Dez. 1994.
 Gewährleistungsbeschluss vom 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 5,
@@ -2209,19 +2225,19 @@ Grundsätze der Steuererhebung
 1 Alle Steuerpflichtigen sollen im Verhältnis ihrer Mittel an die Ausgaben des Kan-
 
 tons beitragen. Ausserordentliche und nicht periodische Einkünfte können getrennt
-vom übrigen Einkommen besteuert werden.66 Der Leistungswille des einzelnen und
+vom übrigen Einkommen besteuert werden.67 Der Leistungswille des einzelnen und
 die wirtschaftliche Leistungsfähigkeit müssen erhalten bleiben.
 2 Die Steuern der natürlichen Personen sind so zu bemessen, dass durch die Ehe-
 
-schliessung keine wesentliche Mehrbelastung entsteht; vorbehalten sind Steuererleichterungen nach Artikel 134.67
+schliessung keine wesentliche Mehrbelastung entsteht; vorbehalten sind Steuererleichterungen nach Artikel 134.68
 3 Bei der Besteuerung von Einkommen und Vermögen sind die Grundsätze einer
 
 angemessenen Progression anzuwenden. Diese Grundsätze können auch auf andere
 Steuern angewendet werden. Die kalte Progression ist periodisch auszugleichen.
 
-66
-
 67
+
+68
 
 32
 
@@ -2302,7 +2318,7 @@ Totalrevision
 
 1 Das Volk entscheidet aufgrund einer von 3000 Stimmberechtigten oder von zehn
 
-Einwohnergemeinden gestellten Volksinitiative oder eines Beschlusses des Kantonsrates, ob
+Einwohnergemeinden gestellten Volksinitiative oder eines Beschlusses des Kantonsrates, ob:
 33
 
 131.221
@@ -2344,7 +2360,7 @@ Art. 141
 
 Aufhebung bisherigen Rechts
 
-1 Die Verfassung des Kantons Solothurn vom 23. Oktober 188768 ist aufgehoben.
+1 Die Verfassung des Kantons Solothurn vom 23. Oktober 188769 ist aufgehoben.
 
 Davon ausgenommen sind die Artikel 24, 26, 27 und 28, die längstens bis zur Gesamterneuerung des Kantonsrates im Jahre 1993 in Kraft bleiben.
 2 Bestimmungen im bisherigen Recht, die der vorliegenden Verfassung widerspre-
@@ -2363,7 +2379,7 @@ Verfassung nicht mehr zulässigen Verfahren geschaffen worden sind, gelten weite
 gung, welche dieser Verfassung widersprechen, entfallen spätestens nach Ablauf von
 fünf Jahren.
 
-68
+69
 
 34
 
@@ -2432,7 +2448,7 @@ Ehegatten sowie Ehegatten von Geschwistern.
 35
 
 131.221
-Art. 14969
+Art. 14970
 
 Kantonsverfassungen
 
@@ -2448,7 +2464,7 @@ Der Regierungsrat trifft abschliessend alle dazu notwendigen Entscheide.
 
 rechtes an den ausserordentlichen Bankrat der Solothurner Kantonalbank delegieren.
 
-69
+70
 
 36
 
@@ -2502,9 +2518,9 @@ Behörden 58 ff.
 Berufswahl, freie 172
 Beschwerderecht 843
 Bezirke 43, 44
-
 Bildung
 – Anspruch auf 1042
+
 – Ausbildungsbeiträge 110
 – Berufsbildung 106
 – Schulen s. Schulen
@@ -2546,13 +2562,14 @@ Finanzen
 – Finanzordnung 129 ff.
 – Finanzplan 782, 1302
 – Finanzpolitik, Grundsätze 130
+– Finanzvermögen 1292, 803
+– Globalbudgetinitiative 291c, 3, 303,
+322, 33a
 
 37
 
 131.221
-– Finanzvermögen 1292, 803
-– Globalbudgetinitiative 291c, 3, 303, 322,
-33a
+
 Freiheit
 – persönliche Freiheit 81
 – Freiheitsentzug, Garantien 19
@@ -2566,7 +2583,8 @@ Gemeinden
 – Abgabenhoheit 46
 – als autonome Körperschaften des
 öffentlichen Rechts 451
-– selbständiger Regelungsbereich 32, 452
+– selbständiger Regelungsbereich 32,
+452
 – gesetzliche Grundlage für die Übertragung neuer Aufgaben 453
 – Steuerhoheit 46
 – Bestandesänderungen 471
@@ -2601,13 +2619,13 @@ Glaubensfreiheit 10
 Gleichheit 5, 7
 Gliederung des Kantons 41 ff.
 Grenzbereinigungen 413
+Grundlage, gesetzliche 191, 212, 452,
+462, 483
 
 38
 
 Kantonsverfassungen
 
-Grundlage, gesetzliche 191, 212, 452,
-462, 483
 Grundrechte
 – Menschenwürde 6
 – Rechtsgleichheit 5, 7
@@ -2655,12 +2673,12 @@ Initiative
 – Globalbudgetinitiative 33a
 – Parlamentarische 713
 Jugendgericht 901d, 901c, 2, 3
-
-Solothurn
-
 Kanton
 – als Stand der Eidgenossenschaft 1
 – Behörden 58 ff.
+
+Solothurn
+
 – Kantonsgebiet 41
 – Zusammenarbeit mit andern 21, 107
 Kantonsgebiet 41
@@ -2709,14 +2727,13 @@ Kirchen
 – öffentlich-rechtliche Anerkennung 532
 – Austritt 552
 – innerkirchliche Selbstbestimmung 571
-
-131.221
-
 Kirchgemeinden
 – als Körperschaft des öffentlichen
 Rechts 451
 – als Organisation einer anerkannten
 Religionsgemeinschaft 551
+
+131.221
 – Aufgaben 551
 – Stimm- und Wahlrecht an Ausländer
 553
@@ -2759,16 +2776,15 @@ den Sitzungen des Kantonsrates 70bis
 Öffentliche Schulen 105
 Öffentliches Interesse 51
 Öffentlichkeitsprinzip 113
-
-39
-
-131.221
-
 Ordnung, öffentliche s. Sicherheit
 Organe, staatliche
 – des Bundes 27 Ziff. 1
 – kantonale 27 Ziff. 2
 – Amtei-, Bezirksorgane 27 Ziff. 3, 44
+
+39
+
+131.221
 – Gemeindeorgane 27 Ziff. 4, 452
 Parteien, politische
 – Anerkennung der Aufgaben 381
@@ -2804,8 +2820,7 @@ Regierungsrat
 – Verhältnis zum Kantonsrat 70
 – Wählbarkeit 591
 – weitere Kompetenzen
-– öffentliche Ordnung und Sicherheit
-821a
+– öffentliche Ordnung und Sicherheit 821a
 – Vertretung des Kantons 821b
 – zum Abschluss von Verwaltungsvereinbarungen 821c
 – Stellungnahme zu Vorlagen des
@@ -2813,14 +2828,14 @@ Bundes 821d
 – Wahlen 821e
 – Kantonsbürgerrecht 821f
 – Zustimmung zu Grenzbereinigungen im Kantonsgebiet 413
+– Genehmigung der Synodalstatuten
+562
+– Aufsicht über andere Träger öffentlicher Aufgaben 852
 
 40
 
 Kantonsverfassungen
 
-– Genehmigung der Synodalstatuten
-562
-– Aufsicht über andere Träger öffentlicher Aufgaben 852
 Referendum
 – obligatorisches 35
 – fakultatives 36
@@ -2837,6 +2852,7 @@ Schätzungskommission 91d
 Schiedsgerichte 892
 Schlichtungsbehörde 891f
 Schulen
+– Sonderpädagogische Institutionen 105
 – Kindergärten 105
 – öffentliche 105
 – Privatschulen 108
@@ -2856,6 +2872,7 @@ Kundgebungen 132
 – Gewährleistung 92
 – Kompetenzen 821a
 – Notrecht 794
+Sonderschulen, heilpädagogische 1051, 2
 Sozialhilfe 95
 Sozialziele 22, 94
 Spitäler 101
@@ -2869,11 +2886,11 @@ Selbstbestimmung 571
 – Finanzen s. Finanzen
 Staatsanwalt 902, 3
 Staatsbürgerliche Bildung 112
+Staatsgewalt 4
+Staatshaftung (Verantwortlichkeit) 64
 
 Solothurn
 
-Staatsgewalt 4
-Staatshaftung (Verantwortlichkeit) 64
 Staatskanzlei 83
 Staatsvermögen, Nutzung 129
 Staatsverträge 72
@@ -2920,12 +2937,11 @@ Verfassung
 – Aufhebung bisherigen Rechts 141
 – Weitergeltung bisherigen Rechts 142
 Verhältnismässigkeit 5
-
-131.221
-
 Verkehrswesen 120
 Vernehmlassungen 39
 – Recht zur Stellungnahme 392
+
+131.221
 – Zugänglichkeit 393
 Verordnungen
 – Zuständigkeit des Regierungsrates 792
@@ -2971,23 +2987,23 @@ Wahlrecht 25
 Wählbarkeit 59
 Waldwirtschaft 123
 Wasserversorgung 116
+Weiterbildung 106
+Wirtschaftsfreiheit 17
+Wirtschaftspolitik 121
 
 41
 
 131.221
 
-Weiterbildung 106
-Wirtschaftsfreiheit 17
-Wirtschaftspolitik 121
 Wirtschaftspolizeiliche Vorschriften 128
 Wissenschaftsfreiheit 14
+Zensurverbot 122
+Zivilgerichtsbarkeit 17
 
 42
 
 Kantonsverfassungen
 
-Zensurverbot 122
-Zivilgerichtsbarkeit 17
 Zweckverbände
 – der Gemeinden 48
 – Beitrittszwang, gesetzliche Grundlage
