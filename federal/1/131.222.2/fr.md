@@ -4,8 +4,8 @@ sr: "131.222.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga"
 title: "Constitution du canton de Bâle-Campagne, du 17 mai 1984"
 lang: "fr"
-version: "2013-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20130923/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20130923-fr-pdf-a.pdf"
+version: "2014-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20140924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20140924-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduction1
 
 Constitution
 du canton de Bâle-Campagne
-du 17 mai 1984 (Etat le 23 septembre 2013)2
+du 17 mai 1984 (Etat le 24 septembre 2014)2
 
 Le peuple du canton de Bâle-Campagne,
 conscient d’être responsable devant Dieu, de l’homme, de la communauté et du
@@ -488,7 +488,7 @@ règlement communal ne prescrive le système de la représentation proportionnel
 5
 6
 
-Accepté en votation populaire du 17 juin 2012, en vigueur depuis le 1er avril 2014.
+Accepté en votation populaire du 17 juin 2012, en vigueur depuis le 1er avr. 2014.
 Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 3 3447).
 Accepté en votation populaire du 7 fév. 1999, en vigueur depuis le 1er sept. 2000.
 Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 3 1048).
@@ -755,7 +755,7 @@ tal.10
 
 10
 
-Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er avril 2002.
+Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er avr. 2002.
 Garantie de l’Ass. féd. du 23 sept. 2002 (FF 2002 II 6133 art. 1 ch. 5 3304).
 
 11
@@ -821,9 +821,9 @@ les communes municipales.
 
 Accepté en votation populaire du 17 juin 2012, en vigueur depuis le 1er janv. 2014.
 Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 3 3447).
-Accepté en votation populaire du 17 juin 2012, en vigueur depuis le 1er avril 2014.
+Accepté en votation populaire du 17 juin 2012, en vigueur depuis le 1er avr. 2014.
 Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 3 3447).
-Accepté en votation populaire du 17 juin 2012, en vigueur depuis le 1er avril 2014.
+Accepté en votation populaire du 17 juin 2012, en vigueur depuis le 1er avr. 2014.
 Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 3 3447).
 
 131.222.2
@@ -882,8 +882,7 @@ voie des urnes et en assemblée communale, selon l’organisation communale extr
 15
 16
 
-Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avril 1998.
-Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
+Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
 Accepté en votation populaire du 27 nov. 2011, en vigueur depuis le 1er janv. 2012.
 Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 2 193).
 Accepté en votation populaire du 27 nov. 2011, en vigueur depuis le 1er janv. 2012.
@@ -958,10 +957,8 @@ Tout citoyen actif est éligible au Grand Conseil, au Conseil d’Etat et aux tr
 
 14
 
-Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avril 1998.
-Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
-Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avril 1998.
-Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
+Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
+Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
 
 131.222.2
 
@@ -1048,14 +1045,12 @@ La période administrative est de quatre ans pour les autorités et les employé
 21
 22
 
-Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er avril 2002.
+Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er avr. 2002.
 Garantie de l’Ass. féd. du 23 sept. 2002 (FF 2002 II 6133 art. 1 ch. 5 3304).
-Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avril 1998.
-Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
+Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
 Accepté en votation populaire du 11 mars 2007, en vigueur depuis le 1er juin 2007.
 Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 4, 2007 7197).
-Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avril 1998.
-Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
+Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
 
 15
 
@@ -1123,8 +1118,7 @@ Accepté en votation populaire du 27 nov. 2011, en vigueur depuis le 1er janv. 2
 Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 2 193).
 Accepté en votation populaire du 27 nov. 2011, en vigueur depuis le 1er janv. 2013.
 Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 2 193).
-Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avril 1998.
-Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
+Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
 
 131.222.2
 
@@ -1189,8 +1183,7 @@ a.
 28
 
 les traités sujets au référendum;
-Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avril 1998.
-Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
+Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
 Accepté en votation populaire du 22 sept. 1991, en vigueur depuis le 1er janv. 1994.
 Garantie de l’Ass. féd. du 9 juin 1993 (FF 1993 II 1069 art. 1, I 965).
 
@@ -1562,15 +1555,15 @@ la loi.
 
 22
 
-Acceptée en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avril 1998.
+Acceptée en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998.
 Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
-Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er avril 2002.
+Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er avr. 2002.
 Garantie de l’Ass. féd. du 23 sept. 2002 (FF 2002 6133 art. 1 ch. 5 3304).
-Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er avril 2002.
+Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er avr. 2002.
 Garantie de l’Ass. féd. du 23 sept. 2002 (FF 2002 6133 art. 1 ch. 5 3304).
-Accepté en votation populaire du 17 juin 2012, en vigueur depuis le 1er avril 2014.
+Accepté en votation populaire du 17 juin 2012, en vigueur depuis le 1er avr. 2014.
 Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 3 3447).
-Acceptée en votation populaire du 10 juin 2001, en vigueur depuis le 1er avril 2002.
+Acceptée en votation populaire du 10 juin 2001, en vigueur depuis le 1er avr. 2002.
 Garantie de l’Ass. féd. du 23 sept. 2002 (FF 2002 6133 art. 1 ch. 5 3304).
 
 131.222.2
@@ -1662,13 +1655,13 @@ des recours pour violation de l’autonomie communale.
 
 Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011.
 Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 2, 2010 7239).
-Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er avril 2002.
+Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er avr. 2002.
 Garantie de l’Ass. féd. du 23 sept. 2002 (FF 2002 6133 art. 1 ch. 5 3304).
 Acceptée en votation populaire du 28 nov. 2010, en vigueur depuis le 1er janv. 2011.
 Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 3, 2011 7403).
-Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er avril 2002.
+Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er avr. 2002.
 Garantie de l’Ass. féd. du 23 sept. 2002 (FF 2002 6133 art. 1 ch. 5 3304).
-Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er avril 2002.
+Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er avr. 2002.
 Garantie de l’Ass. féd. du 23 sept. 2002 (FF 2002 6133 art. 1 ch. 5 3304).
 
 23
@@ -1739,11 +1732,11 @@ recommandations. Il ne peut ni modifier, ni abroger des actes législatifs ou ad
 
 24
 
-Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er avril 2002.
+Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er avr. 2002.
 Garantie de l’Ass. féd. du 23 sept. 2002 (FF 2002 6133 art. 1 ch. 5 3304).
 Accepté en votation populaire du 2 déc. 2001, en vigueur depuis le 1er janv. 2002.
 Garantie de l’Ass. féd. du 23 sept. 2002 (FF 2002 6133 art. 1 ch. 5 3304).
-Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er avril 2002.
+Accepté en votation populaire du 10 juin 2001, en vigueur depuis le 1er avr. 2002.
 Garantie de l’Ass. féd. du 23 sept. 2002 (FF 2002 6133 art. 1 ch. 5 3304).
 
 131.222.2
@@ -1780,8 +1773,9 @@ Le canton et les communes garantissent l’ordre et la sécurité publics.
 
 Précautions en prévision de catastrophes
 
-Le canton et les cantons prennent des mesures de précaution en prévision de catastrophes et pour assurer le fonctionnement des principaux services de l’Etat dans des
-situations de nécessité.
+Le canton et les communes prennent des mesures de précaution en prévision de
+catastrophes et pour assurer le fonctionnement des principaux services de l’Etat dans
+des situations de nécessité.
 
 3. Formation et culture
 § 94
@@ -1799,8 +1793,7 @@ sur le respect mutuel des droits et de la personnalité de chacun.
 4 L’ensemble des écoles est soumis à la surveillance du canton.
 43
 
-Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avril 1998.
-Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
+Accepté en votation populaire du 23 nov. 1997, en vigueur depuis le 1er avr. 1998. Garantie de l’Ass. féd. du 10 juin 1999 (FF 1999 4784 art. 1 ch. 4 2299).
 
 25
 
@@ -2127,7 +2120,7 @@ région en matière d’aménagement et qui accordent les unes avec les autres l
 2e phrase acceptée en votation populaire du 4 nov. 1984, sous réserve de l’art. 24quinquies
 de la cst. fédérale (RO 1957 1041) et de la législation fédérale qui en résulte (art. 1 de
 l’AF du 11 juin 1986; FF 1986 II 699), en vigueur depuis le 1er janv. 1987. A cette disp.
-correspond actuellement l’art. 90 de la Cst. du 18 avril 1999 (RS 101).
+correspond actuellement l’art. 90 de la Cst. du 18 avr. 1999 (RS 101).
 
 131.222.2
 
@@ -2407,7 +2400,8 @@ g.
 
 une taxe sur les véhicules à moteur;
 
-h.49 une taxe sur les appareils à sous, les salons de jeu et les maisons de jeu.
+h.49 une taxe sur les appareils à sous, les salons de jeu et les maisons de jeu;
+i.50 une taxe de séjour.
 2 L’introduction de nouveaux impôts cantonaux exige une modification de la Consti-
 
 tution. Celle-ci doit être soumise au peuple en même temps que les dispositions
@@ -2427,6 +2421,7 @@ b.
 un impôt sur le bénéfice et le capital des personnes morales.
 
 2 Elles perçoivent ces impôts conformément au droit cantonal. Elles en fixent le taux
+
 dans les limites prévues par la loi.
 3 Une base dans la législation cantonale est nécessaire pour d’autres impôts commu-
 
@@ -2440,6 +2435,7 @@ Principes régissant la perception des impôts
 impôts:
 
 49
+50
 
 34
 
@@ -2456,6 +2452,15 @@ c.
 les limites découlant de la garantie de la propriété et la charge fiscale globale
 supportée par les contribuables;
 
+Acceptée en votation populaire du 24 sept. 2000, en vigueur depuis le 1er janv. 2001.
+Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 5 4659).
+Acceptée en votation populaire du 3 mars 2013, en vigueur depuis le 1er janv. 2014.
+Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 5 3573).
+
+131.222.2
+
+Bâle-Campagne
+
 d.
 
 les incidences sur la marche de l’économie et sur la concurrence;
@@ -2463,13 +2468,6 @@ les incidences sur la marche de l’économie et sur la concurrence;
 e.
 
 la possibilité de l’évasion fiscale et de la diminution de la matière fiscale;
-
-Acceptée en votation populaire du 24 sept. 2000, en vigueur depuis le 1er janv. 2001.
-Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 5 4659).
-
-131.222.2
-
-Bâle-Campagne
 
 f.
 
@@ -2494,7 +2492,7 @@ l’utilisation personnelle d’un logement par son propriétaire.
 3 La fraude et l’escroquerie fiscales doivent être combattues par des sanctions effica-
 
 ces.
-§ 133a 50
+§ 133a 51
 
 Loi sur les impôts simple, facilement compréhensible et cohérente
 
@@ -2529,11 +2527,8 @@ Eglises et communautés religieuses
 
 chrétienne sont reconnues comme Eglises nationales.
 2 Elles sont des corporations de droit public dotées de la personnalité juridique.
-3 D’autres communautés religieuses peuvent être reconnues par le canton. La loi
 
-règle les conditions et le contenu de la reconnaissance aussi que la procédure de
-reconnaissance.
-50
+51
 
 Accepté en votation populaire du 27 nov. 2011, en vigueur depuis le 28 nov. 2011.
 Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 2 193).
@@ -2541,9 +2536,14 @@ Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 2 193).
 35
 
 131.222.2
-§ 137
 
 Constitutions cantonales
+
+3 D’autres communautés religieuses peuvent être reconnues par le canton. La loi
+
+règle les conditions et le contenu de la reconnaissance aussi que la procédure de
+reconnaissance.
+§ 137
 
 Autonomie des Eglises nationales
 
@@ -2600,16 +2600,15 @@ Justice
 
 droit litigieux et de contrôler les actes législatifs contestés. Cette dernière peut être
 saisie par les membres des Eglises et par les paroisses.
-2 Les Eglises nationales peuvent permettre ou prescrire aux paroisses d’instituer une
-
-autorité de première instance.
-
 36
 
 131.222.2
 
 Bâle-Campagne
 
+2 Les Eglises nationales peuvent permettre ou prescrire aux paroisses d’instituer une
+
+autorité de première instance.
 3 Les actes législatifs et les décisions de dernière instance des Eglises nationales
 
 peuvent être attaqués devant le Tribunal administratif par les membres des Eglises et
@@ -2680,7 +2679,7 @@ peuple et l’octroi de la garantie par l’Assemblée fédérale.
 
 Abrogation de dispositions en vigueur
 
-1 La Constitution du canton de Bâle-Campagne du 4 avril 189251 est abrogée.
+1 La Constitution du canton de Bâle-Campagne du 4 avril 189252 est abrogée.
 2 Les dispositions dont le contenu est contraire à la présente Constitution, cessent
 d’avoir effet.
 
@@ -2716,7 +2715,7 @@ Participation des communes
 Jusqu’à l’entrée en vigueur de dispositions légales, la réglementation suivante sera
 appliquée:
 
-51
+52
 
 38
 
@@ -2763,14 +2762,14 @@ Base constitutionnelle
 
 Les dispositions concernant l’exécution de tâches publiques qui sont dénuées de base
 constitutionnelle conformément au § 90, restent en vigueur jusqu’à leur modification.
-§ 15552
+§ 15553
 
 Liquidation patrimoniale concernant le Laufonnais
 
 Si la liquidation patrimoniale avec le canton de Berne concernant le Laufonnais
 entraîne des dépenses pour le canton de Bâle-Campagne, elles sont définitivement
 acceptées.
-§ 15653
+§ 15654
 
 Réduction de la période administrative en raison du passage
 au modèle «ministère public»
@@ -2778,8 +2777,8 @@ au modèle «ministère public»
 La période administrative 2010–2014 expire le 31 décembre 2010 pour les membres
 des autorités suivants:
 
-52
 53
+54
 
 a.
 
@@ -2797,19 +2796,19 @@ Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 2, 2010 7239)
 39
 
 131.222.2
-§ 15754
+§ 15755
 
 Constitutions cantonales
 
 Période administrative du tribunal de procédure en matière pénale
 
-La période administrative 2010–2014 expirera pour les présidents et les autres membres du tribunal de procédure en matière pénale aussitôt que l’ensemble des procédures de recours au sens de l’art. 453, al. 1, du code de procédure pénale suisse55 seront
+La période administrative 2010–2014 expirera pour les présidents et les autres membres du tribunal de procédure en matière pénale aussitôt que l’ensemble des procédures de recours au sens de l’art. 453, al. 1, du code de procédure pénale suisse56 seront
 closes. La division du droit pénal du Tribunal cantonal prendra ensuite la relève du
 tribunal de procédure en matière pénale, pour autant que le droit fédéral ne prévoie
 pas d’autre juridiction.
 
-54
 55
+56
 
 40
 
@@ -2914,8 +2913,8 @@ Conseil d’Etat
 – éligibilité 50
 – incompatibilités 51, 52, 72
 – période administrative 53
-– rapports annuels, approbation par le Grand
-Conseil 671a
+– rapports annuels, approbation par le
+Grand Conseil 671a
 – siège 402
 – tâches et attributions
 – autorité collégiale 78
@@ -2923,18 +2922,23 @@ Conseil 671a
 41
 
 131.222.2
-– autres attributions 77
-– décisions financières 75
-– direction et administration 76, 79
-– être membre de l’Assemblée fédérale
+–
+–
+–
+–
+
+autres attributions 77
+décisions financières 75
+direction et administration 76, 79
+être membre de l’Assemblée fédérale
 722
 – législation 74
 – planification 73
 – rôle 71
 – surveillance sur les autres institutions
 assumant des tâches publiques 804
-– ordonnances pour prévenir ou faire cesser des troubles actuels ou imminents
-743
+– ordonnances pour prévenir ou faire
+cesser des troubles actuels ou imminents 743
 Constitution
 – initiative 281–4, 491
 – révision
@@ -3053,8 +3057,8 @@ Finances et planification financière 129,
 Forêts 124
 Formation
 – recyclage professionnel 1043
-– formation professionnelle et formation des
-adultes 97
+– formation professionnelle et formation
+des adultes 97
 v. aussi Ecole. Hautes écoles et écoles
 spécialisées
 Garantie des moyens nécessaires à
@@ -3151,10 +3155,10 @@ Partis et organisations politiques
 43
 
 131.222.2
-– consultation 342
-– dispositions d’exécution 38
-– encouragement par le canton 352
-– participation à la formation de l’opinion
+consultation 342
+dispositions d’exécution 38
+encouragement par le canton 352
+participation à la formation de l’opinion
 351
 Péréquation financière 134, 135
 Perquisitions, arrestations et saisies légalité 154
@@ -3194,6 +3198,10 @@ Régales 126
 Religion v. Eglises. Libertés individuelles
 Renseignements juridiques 92
 Requêtes aux autorités 10
+–
+–
+–
+–
 
 44
 
@@ -3214,6 +3222,7 @@ Sécurité sociale 162, 104
 Tâches de la Confédération participation
 dans l’accomplissement 12
 Tâches publiques 90–128
+Taxe de séjour 1311 i
 Torture interdiction 154
 Transports 120
 Traités et les accords
