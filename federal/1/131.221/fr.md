@@ -4,8 +4,8 @@ sr: "131.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga"
 title: "Constitution du canton de Soleure, du 8 juin 1986"
 lang: "fr"
-version: "2013-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20130923/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20130923-fr-pdf-a.pdf"
+version: "2014-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20140924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20140924-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduction1
 
 Constitution
 du canton de Soleure
-du 8 juin 1986 (Etat le 23 septembre 2013)2
+du 8 juin 1986 (Etat le 24 septembre 2014)2
 
 Le peuple du canton de Soleure,
 conscient d’être responsable devant Dieu, de l’être humain, de la communauté et du
@@ -54,6 +54,7 @@ Art. 3
 Relations avec les communes
 
 1 Le canton reconnaît l’autonomie des communes.
+2 La législation leur octroie une vaste latitude dans leur organisation.
 
 Acceptée en votation populaire du 8 juin 1986, en vigueur depuis le 1er janv. 1988. Garantie de
 l’Ass. féd. du 21 sept. 1987 (FF 1987 III 261 art. 1, II 626).
@@ -68,12 +69,9 @@ dernier AF publié dans la FF.
 1
 
 131.221
+Art. 4
 
 Constitutions cantonales
-
-2 La législation leur octroie une vaste latitude dans leur organisation.
-
-Art. 4
 
 Ordre fondamental démocratique
 
@@ -1351,7 +1349,7 @@ Acceptée en votation populaire du 16 mai 2004, en vigueur depuis le 1er août 2
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
 Abrogée en votation populaire du 6 juin 1993, avec effet au 18 juin 1993. Garantie de
 l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 1, 1993 IV 473).
-[RS 1 3; RO 1949 614, 1977 807 2228]. Aux disp. mentionnées correspondent actuellement les art. 45, 136, 140, 141, 151, 159, 160 et 165 de la Cst. du 18 avril 1999 (RS 101).
+[RS 1 3; RO 1949 614, 1977 807 2228]. Aux disp. mentionnées correspondent actuellement les art. 45, 136, 140, 141, 151, 159, 160 et 165 de la Cst. du 18 avr. 1999 (RS 101).
 
 131.221
 
@@ -1876,10 +1874,13 @@ Constitutions cantonales
 
 Ecoles publiques
 
-1 Les communes politiques créent et gèrent les écoles primaires; les écoles enfantines
+1 Les communes politiques créent et gèrent les écoles primaires, à l’exception des
 
-font partie des écoles primaires.64
-2 Le canton crée et gère les autres écoles publiques.
+écoles de pédagogie curative; les écoles enfantines font partie des écoles primaires.
+Le canton participe aux coûts.64
+2 Le canton crée et gère les écoles de pédagogie curative et les autres écoles publi-
+
+ques.65
 3 Le canton exerce la surveillance sur toutes les écoles publiques.
 
 Art. 106
@@ -1929,17 +1930,20 @@ Subsides de formation
 Le canton accorde des subsides de formation.
 
 64
+65
 
 28
 
-Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er août 2012.
-Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
+Accepté en votation populaire du 14 avr. 2013, en vigueur depuis le 1er janv. 2014.
+Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 4 3573).
+Accepté en votation populaire du 14 avr. 2013, en vigueur depuis le 1er janv. 2014.
+Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 4 3573).
 
 131.221
 
 Soleure
 
-Art. 11165
+Art. 11166
 Art. 112
 
 Instruction civique
@@ -1990,7 +1994,7 @@ Le canton et les communes peuvent prendre les mesures appropriées pour assurer 
 approvisionnement en énergie économique et respectueux de l’environnement ainsi
 qu’une utilisation mesurée de celle-ci.
 
-65
+66
 
 Abrogé en votation populaire du 26 sept. 2010, avec effet au 1er août 2012. Garantie de
 l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
@@ -2044,7 +2048,7 @@ buts de la politique économique et sociale cantonale.
 5 Le canton prend des mesures pour limiter autant que possible la densité de la ré-
 
 glementation et la charge administrative auxquelles sont soumises les entreprises, en
-particulier les petites et moyennes entreprises (PME).66
+particulier les petites et moyennes entreprises (PME).67
 Art. 122
 
 Agriculture
@@ -2053,7 +2057,7 @@ Agriculture
 
 se de la nature.
 
-66
+67
 
 30
 
@@ -2101,7 +2105,7 @@ Les droits privés sont réservés.
 2 Les régales assurent au canton le droit exclusif à l’activité et à l’exploitation éco-
 
 nomiques. Il peut exercer lui-même ces droits ou les transférer à des tiers.
-Art. 12767
+Art. 12768
 Art. 128
 
 Prescriptions de police économique
@@ -2125,7 +2129,7 @@ conforme à sa destination.
 2 Le patrimoine financier doit être géré conformément aux lois du marché et dans le
 
 respect de l’intérêt public.
-67
+68
 
 Abrogé en votation populaire du 4 déc. 1994, avec effet au 16 déc. 1994. Garantie de
 l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 5, 1995 III 1349).
@@ -2246,12 +2250,12 @@ Principes régissant la perception des impôts
 1 Tous les contribuables sont tenus de participer aux dépenses du canton en propor-
 
 tion de leurs moyens. Les revenus extraordinaires et non périodiques peuvent être
-imposés séparément.68 Il convient de préserver la volonté d’entreprendre chez
+imposés séparément.69 Il convient de préserver la volonté d’entreprendre chez
 l’individu et le dynamisme de l’économie.
 2 Les impôts des personnes physiques doivent être calculés de façon à qu’aucune
 
 charge supplémentaire importante ne soit entraînée par le mariage; les allégements
-fiscaux selon l’art. 134 sont réservés.69
+fiscaux selon l’art. 134 sont réservés.70
 3 Le principe de la progressivité doit être équitablement appliqué lors de l’imposition
 
 du revenu et de la fortune. Ce principe peut aussi être appliqué à d’autres formes
@@ -2295,9 +2299,9 @@ Péréquation financière
 La péréquation financière doit réaliser un équilibre en ce qui concerne la charge
 fiscale supportée par les contribuables et les prestations des communes.
 
-68
-
 69
+
+70
 
 Nouvelle teneur de la phrase acceptée en votation populaire du 12 juin 1994, en vigueur
 depuis le 12 mai 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1
@@ -2389,7 +2393,7 @@ Art. 141
 
 Abrogation de dispositions en vigueur
 
-1 La Constitution du canton de Soleure, du 23 octobre 188770, est abrogée. Ses
+1 La Constitution du canton de Soleure, du 23 octobre 188771, est abrogée. Ses
 
 art. 24, 26, 27 et 28 demeurent toutefois en vigueur jusqu’au renouvellement complet
 du Grand Conseil, soit au plus tard jusqu’en 1993.
@@ -2436,7 +2440,7 @@ Périodes administratives
 Les périodes administratives concernant les autorités et les fonctionnaires du canton
 et des communes sont régies par le droit actuel jusqu’en 1997 au plus tard.
 
-70
+71
 
 Recueil officiel des lois et ordonnances du canton de Soleure [GS 60 47]
 
@@ -2481,7 +2485,7 @@ b.
 
 les époux, ainsi que les conjoints des frères et sœurs.
 
-Art. 14971
+Art. 14972
 
 Privatisation de la Banque cantonale
 
@@ -2493,7 +2497,7 @@ prend toutes les décisions nécessaires; celles-ci sont définitives.
 
 dinaire de la Banque cantonale soleuroise sous réserve de son droit d’approbation.
 
-71
+72
 
 36
 
@@ -2597,16 +2601,14 @@ Conseil d’Etat
 autorités fédérales 821d
 – élections 821e
 – droit de cité cantonal 821f
+– approbation des rectifications de
+frontière 413
 
 37
 
 131.221
-– approbation des rectifications de
-frontière 413
-– approbation des statuts des Synodes
-562
-– surveillance sur les autres institutions assumant des tâches publiques
-852
+– approbation des statuts des Synodes 562
+– surveillance sur les autres institutions assumant des tâches publiques 852
 Constitution
 – révision partielle 137, 138
 – révision totale 137, 139
@@ -2649,12 +2651,12 @@ Droit, nouvel 143
 Droit à la vie 81
 Droit d’accéder aux documents officiels
 113
+Droit de cité 24, 821f, 146
 
 38
 
 Constitutions cantonales
 
-Droit de cité 24, 821f, 146
 Droit de consulter les dossiers officiels
 632
 Droit d’être entendu 182
@@ -2705,6 +2707,7 @@ l’école 109
 – publiques 105
 – système scolaire 104
 Ecoles enfantines 1051
+Ecoles de pédagogie curative 1051 2
 Economie
 – forestière 123
 – politique 121
@@ -2924,7 +2927,8 @@ Paysage, protection 115
 Pénale, justice pénale 193, 273a, 751c-e, 90
 – autorités chargées de la poursuite
 pénale 902
-– exécution des peines et des mesures 97
+– exécution des peines et des mesures
+97
 Péréquation financière 136
 Perfectionnement 106
 
@@ -2966,8 +2970,7 @@ paysage 114, 115
 Public/-que
 – choses publiques 125
 – délibérations du Grand Conseil
-– droit d’accéder aux documents officiels
-113
+– droit d’accéder aux documents officiels 113
 – écoles publiques 105
 – intérêt public 51
 – ordre et sécurité v. Sécurité
