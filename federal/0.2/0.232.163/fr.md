@@ -4,8 +4,8 @@ sr: "0.232.163"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/527"
 title: "Convention internationale du 2 décembre 1961 pour la protection des obtentions végétales, révisée à Genève les 10 novembre 1972, 23 octobre 1978 et 19 mars 1991"
 lang: "fr"
-version: "2011-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20110504/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-527-20110504-fr-pdf-a.pdf"
+version: "2014-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20140924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-527-20140924-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,15 +14,16 @@ format: "pdf"
 Texte original
 
 Convention internationale du 2 décembre 1961
-pour la protection des obtentions végétales
-Révisée à Genève le 10 novembre 1972, le 23 octobre 1978 et le 19 mars 1991
+pour la protection des obtentions végétales,
+révisée à Genève le 10 novembre 1972, le 23 octobre 1978
+et le 19 mars 1991
 Approuvée par l’Assemblée fédérale le 5 octobre 20071
 Instrument de ratification déposé par la Suisse le 1er août 2008
 Entrée en vigueur pour la Suisse le 1er septembre 2008
 
-(Etat le 4
+(Etat le 24
 
-mai 2011)
+septembre 2014)
 
 Chapitre premier
 Définitions
@@ -33,8 +34,7 @@ Définitions
 Aux fins du présent Acte:
 i)
 
-on entend par «la présente Convention» le présent Acte (de 1991) de la
-Convention internationale pour la protection des obtentions végétales;
+on entend par «la présente Convention» le présent Acte (de 1991) de la Convention internationale pour la protection des obtentions végétales;
 
 ii)
 
@@ -58,7 +58,6 @@ plus bas connu qui, qu’il réponde ou non pleinement aux conditions pour
 l’octroi d’un droit d’obtenteur, peut être:
 – défini par l’expression des caractères résultant d’un certain génotype ou
 d’une certaine combinaison de génotypes,
-
 RO 2008 3909; FF 2004 3929
 1
 Art. 1 al. 1 de l’AF du 5 oct. 2007 (RO 2008 3897)
@@ -253,8 +252,7 @@ Art. 10
 
 Dépôt de demandes
 
-(1) Lieu de la première demande: L’obtenteur a la faculté de choisir la Partie
-contractante auprès du service de laquelle il désire déposer sa première demande de
+(1) Lieu de la première demande: L’obtenteur a la faculté de choisir la Partie contractante auprès du service de laquelle il désire déposer sa première demande de
 droit d’obtenteur.
 (2) Date des demandes subséquentes: L’obtenteur peut demander l’octroi d’un droit
 d’obtenteur auprès des services des autres Parties contractantes sans attendre qu’un
@@ -317,8 +315,8 @@ droit d’obtenteur ou sa publication et l’octroi du droit. Au minimum, ces me
 auront pour effet que le titulaire d’un droit d’obtenteur aura droit à une rémunération
 équitable perçue auprès de celui qui, dans l’intervalle précité, a accompli des actes
 qui, après l’octroi du droit, requièrent l’autorisation de l’obtenteur conformément
-aux dispositions de l’art. 14. Une Partie contractante peut prévoir que lesdites mesures ne prendront effet qu’à l’égard des personnes auxquelles l’obtenteur aura notifié
-le dépôt de la demande.
+aux dispositions de l’art. 14. Une Partie contractante peut prévoir que lesdites mesures ne prendront effet qu’à l’égard des personnes auxquelles l’obtenteur aura
+notifié le dépôt de la demande.
 
 Chapitre V
 Les droits de l’obtenteur
@@ -372,7 +370,8 @@ pour des actes autres que ceux mentionnés aux points i) à vii) du par. 1)a).
 a)
 
 Les dispositions des par. 1) à 4) s’appliquent également:
-i) aux variétés essentiellement dérivées de la variété protégée, lorsque celle-ci n’est pas elle-même une variété essentiellement dérivée,
+i) aux variétés essentiellement dérivées de la variété protégée, lorsque
+celle-ci n’est pas elle-même une variété essentiellement dérivée,
 ii) aux variétés qui ne se distinguent pas nettement de la variété protégée
 conformément à l’art. 7 et
 iii) aux variétés dont la production nécessite l’emploi répété de la variété
@@ -436,7 +435,8 @@ commercialisé d’une autre manière sur le territoire de la Partie contractant
 à moins que ces actes
 i)
 
-impliquent une nouvelle reproduction ou multiplication de la variété en cause; ou
+impliquent une nouvelle reproduction ou multiplication de la variété en
+cause; ou
 
 ii)
 
@@ -454,7 +454,8 @@ forme que ce soit,
 
 ii)
 
-le produit de la récolte, y compris les plantes entières et les parties de plantes, et
+le produit de la récolte, y compris les plantes entières et les parties de
+plantes, et
 
 iii) tout produit fabriqué directement à partir du produit de la récolte.
 (3) «Territoires» dans certains cas: Aux fins du par. 1), les Parties contractantes qui
@@ -485,9 +486,8 @@ Art. 18
 
 Réglementation économique
 
-Le droit d’obtenteur est indépendant des mesures adoptées par une Partie contractante en vue de réglementer sur son territoire la production, le contrôle et la commercialisation du matériel des variétés, ou l’importation et l’exportation de ce matériel. En
-tout état de cause, ces mesures ne devront pas porter atteinte à l’application des
-dispositions de la présente Convention.
+Le droit d’obtenteur est indépendant des mesures adoptées par une Partie contractante en vue de réglementer sur son territoire la production, le contrôle et la commercialisation du matériel des variétés, ou l’importation et l’exportation de ce matériel. En tout état de cause, ces mesures ne devront pas porter atteinte à l’application
+des dispositions de la présente Convention.
 Art. 19
 
 Durée du droit d’obtenteur
@@ -673,7 +673,8 @@ v)
 donner au Secrétaire général toutes directives nécessaires à l’accomplissement des tâches de l’Union;
 
 vi) établir le règlement administratif et financier de l’Union;
-vii) examiner et approuver le budget de l’Union et fixer la contribution de chaque membre de l’Union;
+vii) examiner et approuver le budget de l’Union et fixer la contribution de
+chaque membre de l’Union;
 viii) examiner et approuver les comptes présentés par le Secrétaire général;
 ix) fixer la date et le lieu des conférences prévues par l’art. 38, et prendre les
 mesures nécessaires à leur préparation; et
@@ -682,25 +683,23 @@ x)
 d’une manière générale, prendre toutes décisions en vue du bon fonctionnement de l’Union.
 
 (6) Nombre de voix:
+a)
 
 12
 
-a)
-
 Chaque membre de l’Union qui est un Etat dispose d’une voix au Conseil.
-
-b)
-
-Toute Partie contractante qui est une organisation intergouvernementale
-peut, sur des questions de sa compétence, exercer les droits de vote de ses
-Etats membres qui sont membres de l’Union. Une telle organisation inter-
 
 Protection des obtentions végétales. Conv. internationale révisée en 1991
 
+b)
+
 0.232.163
 
-gouvernementale ne peut exercer les droits de vote de ses Etats membres si
+Toute Partie contractante qui est une organisation intergouvernementale
+peut, sur des questions de sa compétence, exercer les droits de vote de ses
+Etats membres qui sont membres de l’Union. Une telle organisation intergouvernementale ne peut exercer les droits de vote de ses Etats membres si
 ses Etats membres exercent leur droit de vote, et vice versa.
+
 (7) Majorités: Toute décision du Conseil est prise à la majorité simple des suffrages
 exprimés; toutefois, toute décision du Conseil en vertu des par. 5)ii), vi) et vii) et en
 vertu des art. 28.3), 29.5)b) et 38.1) est prise à la majorité des trois quarts des suffrages exprimés. L’abstention n’est pas considérée comme vote.
@@ -749,7 +748,6 @@ b)
 
 Le nombre des unités de contribution est exprimé en nombres entiers ou en
 fractions d’unité, aucune fraction ne pouvant être inférieure à un cinquième.
-
 13
 
 0.232.163
@@ -1008,8 +1006,7 @@ Art. 38
 Révision de la Convention
 
 (1) Conférence: La présente Convention peut être révisée par une conférence des
-membres de l’Union. La convocation d’une telle conférence est décidée par le
-Conseil.
+membres de l’Union. La convocation d’une telle conférence est décidée par le Conseil.
 (2) Quorum et majorité: La conférence ne délibère valablement que si la moitié au
 moins des Etats membres de l’Union y sont représentés. Pour être adopté, un texte
 révisé de la Convention doit recueillir la majorité des trois quarts des Etats membres
@@ -1041,7 +1038,8 @@ Art. 41
 
 Original et textes officiels de la Convention
 
-(1) Original: La présente Convention est signée en un exemplaire original en langues française, anglaise et allemande, le texte français faisant foi en cas de différences entre les textes. Ledit exemplaire est déposé auprès du Secrétaire général.
+(1) Original: La présente Convention est signée en un exemplaire original en
+langues française, anglaise et allemande, le texte français faisant foi en cas de différences entre les textes. Ledit exemplaire est déposé auprès du Secrétaire général.
 (2) Textes officiels: Le Secrétaire général établit, après consultation des gouvernements des Etats et des organisations intergouvernementales intéressés, des textes
 officiels de la présente Convention dans les langues arabe, espagnole, italienne,
 japonaise et néerlandaise, et dans les autres langues que le Conseil peut désigner.
@@ -1069,7 +1067,7 @@ auprès du Secrétariat de l’Organisation des Nations Unies.
 
 Propriété industrielle
 
-Champ d’application le 4 mai 20115
+Champ d’application le 24 septembre 20145
 Etats parties
 
 Ratification
@@ -1090,8 +1088,10 @@ Espagne
 Estonie
 Etats-Unis*
 Finlande
+France
 Géorgie
 Hongrie
+Irlande
 Islande
 Israël
 Japon
@@ -1103,17 +1103,16 @@ Macédoine
 Maroc
 Moldova
 Oman
+Organisation africaine de la
+propriété intellectuelle (OAPI)
 Ouzbékistan
+Panama
 Pays-Basb
+Pérou
 Pologne
 République dominicaine
 République tchèque
 Roumanie
-Royaume-Uni
-Russie
-Singapour
-Slovaquie
-Slovénie
 
 15 septembre
 25 juin
@@ -1130,8 +1129,10 @@ Slovénie
 24 août
 22 janvier
 20 juin
+27 avril
 29 octobre
 1er décembre
+8 décembre
 3 avril
 3 juin
 24 novembre
@@ -1143,23 +1144,6 @@ Slovénie
 8 septembre
 28 septembre
 22 octobre
-14 octobre
-14 octobre
-15 juillet
-16 mai
-24 octobre
-16 février
-3 décembre
-24 mars
-30 juin
-12 mai
-29 juin
-
-5
-
-20
-
-Entrée en vigueur
 
 2005 A
 1998
@@ -1176,8 +1160,10 @@ Entrée en vigueur
 2000 A
 1999
 2001 A
+2012
 2008 A
 2002 A
+2011
 2006 A
 1996
 1998 A
@@ -1189,17 +1175,6 @@ Entrée en vigueur
 2006 A
 1998 A
 2009 A
-2004 A
-1996
-2003 A
-2007 A
-2002 A
-2001 A
-1998
-1998 A
-2004 A
-2009 A
-1999 A
 
 15 octobre
 25 juillet
@@ -1216,8 +1191,10 @@ Entrée en vigueur
 24 septembre
 22 février
 20 juillet
+27 mai
 29 novembre
 1er janvier
+8 janvier
 3 mai
 24 avril
 24 décembre
@@ -1229,17 +1206,6 @@ Entrée en vigueur
 8 octobre
 28 octobre
 22 novembre
-14 novembre
-24 avril
-15 août
-16 juin
-24 novembre
-16 mars
-3 janvier
-24 avril
-30 juillet
-12 juin
-29 juillet
 
 2005
 1998
@@ -1256,8 +1222,10 @@ Entrée en vigueur
 2000
 1999
 2001
+2012
 2008
 2003
+2012
 2006
 1998
 1998
@@ -1269,21 +1237,55 @@ Entrée en vigueur
 2006
 1998
 2009
+
+10 juin
+14 octobre
+22 octobre
+14 octobre
+8 juillet
+15 juillet
+16 mai
+24 octobre
+16 février
+
+2014 A
+2004 A
+2012 A
+1996
+2011 A
+2003 A
+2007 A
+2002 A
+2001 A
+
+10 juillet
+14 novembre
+22 novembre
+24 avril
+8 août
+15 août
+16 juin
+24 novembre
+16 mars
+
+2014
 2004
+2012
 1998
+2011
 2003
 2007
 2002
 2001
-1999
-1998
-2004
-2009
-1999
 
-RO 2008 3928 et 2011 1923
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
+5
+
+20
+
+Entrée en vigueur
+
+RO 2008 3928, 2011 1923, 2014 3279. Une version du champ d’application mise à jour
+est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 Protection des obtentions végétales. Conv. internationale révisée en 1991
 
@@ -1292,6 +1294,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Royaume-Uni
+Russie
+Serbie
+Singapour
+Slovaquie
+Slovénie
 Suède
 Suisse
 Tunisie
@@ -1300,6 +1308,12 @@ Ukraine
 Union européenne
 Vietnam
 
+3 décembre
+24 mars
+5 décembre
+30 juin
+12 mai
+29 juin
 18 décembre
 1er août
 31 juillet
@@ -1317,6 +1331,12 @@ b
 
 Entrée en vigueur
 
+1998
+1998 A
+2012 A
+2004 A
+2009 A
+1999 A
 1997
 2008
 2003 A
@@ -1325,6 +1345,12 @@ Entrée en vigueur
 2005 A
 2006 A
 
+3 janvier
+24 avril
+5 janvier
+30 juillet
+12 juin
+29 juillet
 24 avril
 1er septembre
 31 août
@@ -1333,6 +1359,12 @@ Entrée en vigueur
 29 juillet
 24 décembre
 
+1999
+1998
+2013
+2004
+2009
+1999
 1998
 2008
 2003
@@ -1344,7 +1376,7 @@ Entrée en vigueur
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes peuvent être consultés
 à l’adresse du site Internet de l’Union internationale pour la protection des obtentions
-végétales : www.upov.int ou obtenus à la Direction du droit international public (DDIP),
+végétales: www.upov.int ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 La Convention ne s’applique pas aux îles Féroé ni au Groenland.
 Pour le Royaume en Europe.
