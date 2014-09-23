@@ -4,8 +4,8 @@ sr: "131.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/14_fga"
 title: "Constitution du canton de Zurich, du 27 février 2005"
 lang: "fr"
-version: "2011-09-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20110929/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-14_fga-20110929-fr-pdf-a.pdf"
+version: "2014-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20140924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-14_fga-20140924-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduction1
 
 Constitution
 du Canton de Zurich
-du 27 février 2005 (Etat le 29 septembre 2011)
+du 27 février 2005 (Etat le 24 septembre 2014)2
 
 Préambule
 Nous, peuple du Canton de Zurich,
@@ -52,21 +52,26 @@ l’Etat de droit
 2 L’activité de l’Etat doit répondre à un intérêt public et être propor-
 
 tionnée au but visé.
-3 Les autorités et les particuliers doivent agir de manière conforme aux
 
-règles de la bonne foi.
-
-Acceptée en votation populaire du 27 fév. 2005. Garantie de l’Ass. féd. du 15 déc. 2005
-(FF 2006 331 art. 1 341, 2005 4935).
+Acceptée en votation populaire du 27 fév. 2005, en vigueur depuis le 1er janv. 2006. Garantie
+de l’Ass. féd. du 15 déc. 2005 (FF 2006 331 art. 1 341, 2005 4935).
 1
-
-Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent recueil.
+Le texte en langue originale est publié, sous le même chiffre, dans l’édition allemande du
+présent recueil.
+2
+Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce
+fait différer temporairement de la publication cantonale. La date de l’état est celle du
+dernier AF publié dans la FF.
 
 1
 
 Constitutions cantonales
 
 131.211
+
+3 Les autorités et les particuliers doivent agir de manière conforme aux
+
+règles de la bonne foi.
 Art. 3
 Séparation des
 pouvoirs
@@ -116,29 +121,29 @@ Art. 8
 
 Innovation
 
+2
+
 L’Etat et les communes créent des conditions générales propices à
 l’innovation économique et culturelle, sociale et écologique.
+
+131.211
+
+Zurich
 
 Chapitre 2: Droits fondamentaux
 Art. 9
 Protection de la
 dignité humaine
 
-2
-
 La dignité humaine est intangible.
-
-131.211
-
-Zurich
-
 Art. 10
+
 Garantie des
 droits fondamentaux
 
 1 Les droits humains et les droits fondamentaux sont garantis par la
 
-Constitution fédérale2, par les instruments internationaux auxquels la
+Constitution fédérale3, par les instruments internationaux auxquels la
 Suisse est tenue ainsi que par la Constitution cantonale.
 2 Les dispositions de la Constitution fédérale relatives à la réalisation
 et à la restriction des droits fondamentaux s’appliquent également aux
@@ -173,16 +178,9 @@ Art. 12
 Langage des
 signes
 
+3
+
 La liberté de la langue comprend l’utilisation du langage des signes.
-Art. 13
-
-Formes de vie
-commune
-
-2
-
-Toute personne a le droit de choisir librement la forme de vie commune qui lui convient. Outre le mariage, l’Etat peut aussi reconnaître
-d’autres formes de partenariat.
 
 RS 101
 
@@ -191,7 +189,14 @@ RS 101
 Constitutions cantonales
 
 131.211
+Art. 13
+Formes de vie
+commune
+
+Toute personne a le droit de choisir librement la forme de vie commune qui lui convient. Outre le mariage, l’Etat peut aussi reconnaître
+d’autres formes de partenariat.
 Art. 14
+
 Droit à la
 formation
 
@@ -237,18 +242,22 @@ Buts sociaux
 
 1 Les buts sociaux de l’Etat et des communes sont ceux définis dans la
 
-Constitution fédérale3.
+Constitution fédérale4.
 2 L’Etat et les communes veillent en outre:
 
-3
+a.
+
+4
 
 4
 
 RS 101
 
-a.
-
 à empêcher que les parents d’un enfant à naître ou un nouveau-né se retrouvent dans une situation de détresse;
+
+131.211
+
+Zurich
 
 b.
 
@@ -260,10 +269,6 @@ c.
 à permettre aux personnes âgées de mener une vie autonome
 selon leurs possibilités et de prendre part à l’évolution de la
 société.
-
-131.211
-
-Zurich
 
 3 L’Etat et les communes s’efforcent de réaliser les buts sociaux dans
 
@@ -315,13 +320,13 @@ Art. 22
 Droit de vote
 
 Tous les Suisses domiciliés dans le canton qui ont 18 ans et qui possèdent les droits politiques en matière fédérale ont le droit de vote ainsi
-que les autres droits politiques prévus aux niveaux cantonal et communal.
-
 5
 
 Constitutions cantonales
 
 131.211
+
+que les autres droits politiques prévus aux niveaux cantonal et communal.
 
 B. Initiative
 Art. 23
@@ -387,22 +392,23 @@ elle est traitée comme un projet conçu en termes généraux.
 4 Le Grand Conseil décide de la forme juridique sous laquelle les
 
 initiatives conçues en termes généraux doivent être réalisées.
+
+6
+
+131.211
+
+Zurich
+
 Art. 26
 Examen
 préliminaire de
 l’initiative
 populaire
 
-6
-
 Avant que la récolte des signatures commence, les autorités s’assurent
 que les prescriptions de forme ont bien été respectées.
-
-131.211
-
-Zurich
-
 Art. 27
+
 Aboutissement
 de l’initiative
 populaire
@@ -458,6 +464,12 @@ projet principal.
 
 populaire doit avoir lieu dans les 36 mois qui suivent le dépôt de
 l’initiative.
+
+7
+
+Constitutions cantonales
+
+131.211
 Art. 31
 Initiatives
 présentées par
@@ -477,11 +489,6 @@ avis et à proposer une solution.
 
 tion du gouvernement n’obtient pas une majorité au parlement,
 l’initiative est considérée comme ayant échoué.
-7
-
-Constitutions cantonales
-
-131.211
 
 C. Votations populaires
 Art. 32
@@ -550,6 +557,10 @@ francs,
 2. de nouvelles dépenses périodiques de plus de 600 000
 francs par année;
 
+131.211
+
+Zurich
+
 e.
 
 les arrêtés du Grand Conseil d’importance fondamentale ayant
@@ -560,10 +571,6 @@ f.
 les grandes lignes des prises de position du Canton en ce qui
 concerne des projets de la Confédération qui ont une importance fondamentale, des conséquences à long terme sur les
 conditions de vie en général et qui ne sont pas sujets au référendum sur le plan fédéral.
-
-131.211
-
-Zurich
 
 2 Une votation populaire peut être demandée par:
 
@@ -612,16 +619,13 @@ projet, mais aussi certaines de ses dispositions.
 2 Si la votation populaire n’a pas lieu, on en revient au projet principal
 
 adopté par le Grand Conseil.
-Art. 35
-Référendum
-avec contreprojet présenté
-par des citoyens
 
-1 3000 citoyens peuvent demander un référendum en présentant un
+9
 
-contre-projet rédigé de toutes pièces dans un délai de 60 jours à compter de la publication officielle du projet combattu.
-2 Le Grand Conseil se prononce sur le contre-projet.
+Constitutions cantonales
 
+131.211
+Art. 355
 Art. 36
 Objets concurrents
 
@@ -629,17 +633,12 @@ Si les citoyens sont appelés à se prononcer sur deux objets s’excluant
 l’un l’autre, ils ont la possibilité d’accepter les deux et de préciser
 lequel ils préfèrent.
 
-9
-
-Constitutions cantonales
-
-131.211
-Art. 37
 Législation
 d’urgence
 
 1 Une loi dont l’entrée en vigueur ne souffre aucun retard peut entrer
 
+Art. 37
 en vigueur immédiatement si le Grand Conseil en prend la décision à
 une majorité des deux tiers de ses membres présents.
 2 Si le référendum est demandé, la votation populaire doit avoir lieu
@@ -693,6 +692,17 @@ la mesure dans laquelle des tâches publiques peuvent être déléguées à des 
 2 Les règles de droit de moindre importance, notamment celles qui
 
 régissent l’exécution des lois, sont édictées sous la forme d’ordonnances.
+5
+
+10
+
+Abrogé en votation populaire du 23 sept. 2012, avec effet au 1er mai 2013. Garantie de
+l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 1 3573).
+
+131.211
+
+Zurich
+
 3 Les autorités habilitées à édicter des ordonnances sont désignées
 
 dans la Constitution et les lois.
@@ -702,16 +712,9 @@ Art. 39
 Engagement
 démocratique
 
-10
-
 1 L’Etat et les communes soutiennent l’activité politique menée dans
 
 un cadre démocratique.
-
-131.211
-
-Zurich
-
 2 Les partis politiques sont d’importants piliers de la démocratie. Ils
 
 contribuent à former l’opinion et la volonté populaires.
@@ -752,6 +755,11 @@ tribunaux suprêmes du canton et celle de médiateur cantonal sont
 incompatibles.
 2 Le législateur peut prévoir d’autres incompatibilités.
 
+11
+
+Constitutions cantonales
+
+131.211
 Art. 43
 Récusation
 
@@ -767,13 +775,6 @@ Immunité
 
 librement devant le parlement et n’encourent aucune responsabilité
 juridique pour les propos qu’ils y tiennent.
-
-11
-
-Constitutions cantonales
-
-131.211
-
 2 Le Grand Conseil peut lever l’immunité d’un magistrat à une majori-
 
 té de deux tiers des votants.
@@ -816,6 +817,9 @@ communes sont régis par le droit public.
 2 Le législateur règle la responsabilité des personnes occupées par
 
 l’Etat ou les communes vis-à-vis de leur employeur, soit celle:
+
+12
+
 a.
 
 du personnel de l’Etat et des communes;
@@ -823,6 +827,10 @@ du personnel de l’Etat et des communes;
 b.
 
 des membres des autorités;
+
+131.211
+
+Zurich
 
 c.
 
@@ -836,14 +844,8 @@ Art. 49
 
 Transparence
 
-12
-
 Spontanément ou en réponse à la demande d’un administré, les autorités fournissent des informations sur leur activité, à moins que des
 intérêts publics ou privés prépondérants ne s’y opposent.
-
-131.211
-
-Zurich
 
 B. Grand Conseil
 Art. 50
@@ -895,6 +897,11 @@ b.
 
 des lois;
 
+13
+
+Constitutions cantonales
+
+131.211
 c.
 
 des conventions intercantonales ou internationales dans la mesure où la compétence n’en revient pas au Conseil d’Etat.
@@ -909,11 +916,6 @@ Planification
 tion de l’activité étatique. Il donne son avis notamment sur les éléments-clés de la planification des tâches et de la planification financière.
 2 Il établit les principes du développement territorial.
 
-13
-
-Constitutions cantonales
-
-131.211
 Art. 56
 Compétences
 financières
@@ -977,29 +979,28 @@ ainsi que sur le fonctionnement des tribunaux suprêmes du canton.
 2 Les droits de prendre des renseignements et de consulter des dossiers
 
 nécessaires à cet effet sont spécifiés dans la loi.
+14
+
+131.211
+
+Zurich
+
 Art. 58
 Elections
 
 Le Grand Conseil élit ses organes et procède aux autres élections
 relevant de sa compétence.
+Art. 59
 
 Autres compétences et
 attributions
 
 1 Le Grand Conseil peut:
 
-Art. 59
-
-14
-
 a.
 
 présenter, au nom du canton, une demande de référendum au
 niveau fédéral;
-
-131.211
-
-Zurich
 
 b.
 
@@ -1050,6 +1051,11 @@ temps que le Grand Conseil.
 2 L’élection a lieu au scrutin majoritaire.
 3 Le territoire cantonal tient lieu d’arrondissement électoral.
 
+15
+
+Constitutions cantonales
+
+131.211
 Art. 63
 Activité
 accessoire
@@ -1063,12 +1069,6 @@ dans des organismes publics ou privés autorisés par le Grand Conseil.
 3 La députation du canton à l’Assemblée fédérale ne peut comprendre
 
 plus de deux membres du Conseil d’Etat.
-
-15
-
-Constitutions cantonales
-
-131.211
 Art. 64
 Statut des
 conseillers d’Etat
@@ -1077,11 +1077,12 @@ au parlement
 Les membres du Conseil d’Etat prennent part aux délibérations du
 Grand Conseil ou de ses commissions à titre consultatif. Ils ont le
 droit d’y présenter des propositions.
-Art. 65
 
 Organisation
 
 1 Le Conseil d’Etat prend ses décisions en autorité collégiale.
+
+Art. 65
 2 La
 
 préparation des dossiers gouvernementaux et l’exécution des
@@ -1122,6 +1123,12 @@ financières
 d’Etat.
 2 Dans les limites du budget, il décide:
 
+16
+
+131.211
+
+Zurich
+
 a.
 
 des nouvelles dépenses uniques n’excédant pas 3 millions de
@@ -1139,13 +1146,6 @@ des dépenses liées.
 3 Il décide de l’aliénation de valeurs patrimoniales servant à des fins
 
 publiques qui n’excèdent pas 3 millions de francs.
-
-16
-
-131.211
-
-Zurich
-
 Art. 69
 Collaboration
 avec d’autres
@@ -1210,6 +1210,12 @@ g.
 donne son avis sur les projets que la Confédération a mis en
 consultation ou prépare dans le contexte de sa politique étrangère et fait part de ses prises de position au Grand Conseil.
 
+17
+
+Constitutions cantonales
+
+131.211
+
 2 Il s’acquitte de toutes les autres tâches mentionnées dans la Constitu-
 
 tion ou la législation dans la mesure où la compétence n’en revient pas
@@ -1220,11 +1226,6 @@ Etat d’urgence
 1 En cas de troubles graves de la sécurité et de l’ordre publics ou si de
 
 tels troubles sont imminents, le Conseil d’Etat peut prendre des mesures sans base légale et notamment arrêter des ordonnances de nécessité.
-17
-
-Constitutions cantonales
-
-131.211
 2 Les
 
 ordonnances de nécessité sont immédiatement soumises à
@@ -1260,7 +1261,7 @@ judiciaire
 célérité de la justice.
 2 La Cour suprême, le Tribunal administratif et le Tribunal des assu-
 
-rances sociales sont les tribunaux suprêmes du canton.4
+rances sociales sont les tribunaux suprêmes du canton.6
 Art. 75
 Election
 
@@ -1269,6 +1270,19 @@ Election
 pétence s’étend à l’ensemble du territoire cantonal sont élus par le
 Grand Conseil. Il désigne la commission chargée d’examiner les
 candidatures.
+
+6
+
+18
+
+Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le
+1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019
+art. 1 ch. 1, 4152).
+
+131.211
+
+Zurich
+
 2 Les membres des autres tribunaux sont élus par le peuple. Leurs
 
 suppléants sont nommés par l’autorité judiciaire supérieure.
@@ -1279,21 +1293,7 @@ justice pénale
 1 La loi prévoit que toute décision en matière civile ou pénale peut être
 
 portée devant une deuxième instance judiciaire. Elle peut prévoir des
-dérogations dans des cas dûment motivés, lorsque la législation fédérale autorise qu’un jugement soit rendu par une seule instance cantonale.5
-4
-5
-
-18
-
-Accepté en votation populaire du 26 sept. 2010. Garantie de l’Ass. féd. du
-29 sept. 2011 (FF 2011 7019 art. 1 ch. 1, 4152).
-Accepté en votation populaire du 26 sept. 2010. Garantie de l’Ass. féd. du
-29 sept. 2011 (FF 2011 7019 art. 1 ch. 1, 4152).
-
-131.211
-
-Zurich
-
+dérogations dans des cas dûment motivés, lorsque la législation fédérale autorise qu’un jugement soit rendu par une seule instance cantonale.7
 2 La
 
 deuxième instance examine pleinement si le droit a bien été
@@ -1301,7 +1301,7 @@ appliqué correctement par la première instance. En ce qui concerne la
 constatation des faits, elle doit au moins pouvoir corriger les erreurs
 manifestes.
 
-3...6
+3...8
 
 Art. 77
 Justice administrative
@@ -1335,6 +1335,23 @@ quent pas les dispositions contraires au droit supérieur.
 
 nal peut être contesté devant une juridiction suprême désignée par la
 loi s’il est allégué qu’il est contraire au droit supérieur.
+7
+
+8
+
+Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le
+1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019
+art. 1 ch. 1, 4152).
+Abrogé en votation populaire du 26 sept. 2010, avec effet au
+1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019
+art. 1 ch. 1, 4152).
+
+19
+
+Constitutions cantonales
+
+131.211
+
 3 La possibilité de contester des actes normatifs communaux est régie
 
 par la loi.
@@ -1345,8 +1362,6 @@ Autorités de
 district
 
 1 Les citoyens du district élisent:
-
-6
 
 a.
 
@@ -1359,14 +1374,6 @@ le conseil de district;
 c.
 
 les autorités judiciaires du district.
-Abrogé en votation populaire du 26 sept. 2010. Garantie de l’Ass. féd. du
-29 sept. 2011 (FF 2011 7019 art. 1 ch. 1, 4152).
-
-19
-
-Constitutions cantonales
-
-131.211
 
 2 La loi instaure les autres autorités et régit les modalités de leur
 
@@ -1404,6 +1411,12 @@ même temps que les députés au Conseil national.
 l’étranger qui ont le droit de vote en matière fédérale dans le canton de
 Zurich.
 
+20
+
+131.211
+
+Zurich
+
 Chapitre 7: Communes
 A. Dispositions générales
 Art. 83
@@ -1420,13 +1433,6 @@ peuvent être assumées par des communes scolaires.
 3 Les communes politiques et les communes scolaires sont des collec-
 
 tivités publiques autonomes.
-
-20
-
-131.211
-
-Zurich
-
 Art. 84
 Fusion et
 dissolution de
@@ -1482,6 +1488,12 @@ sur les objets spécifiés dans la Constitution, la loi ou le règlement communa
 3 Un tiers des ayant droit au vote présents à l’assemblée communale
 
 peut exiger qu’une décision fasse l’objet d’une votation aux urnes.
+21
+
+Constitutions cantonales
+
+131.211
+
 4 La loi énumère les affaires exclues d’une votation aux urnes.
 
 Art. 87
@@ -1505,12 +1517,6 @@ les autres autorités prévues par la loi.
 2 Les communes politiques peuvent remplacer l’assemblée communa-
 
 le par un parlement communal.
-
-21
-
-Constitutions cantonales
-
-131.211
 Art. 88
 Quartiers et
 autres subdivisions
@@ -1518,13 +1524,13 @@ autres subdivisions
 Les communes peuvent déléguer certaines tâches communales à une
 commission de quartier ou à une autre subdivision territoriale, qui s’en
 acquittent de manière autonome.
-Art. 89
 
 Règlement
 communal
 
 1 La
 
+Art. 89
 commune définit son organisation et les compétences de ses
 organes dans le règlement communal.
 
@@ -1557,9 +1563,16 @@ Art. 92
 Syndicats de
 communes
 
+22
+
 1 Pour accomplir une ou plusieurs tâches en commun, les communes
 
 peuvent se regrouper en syndicats.
+
+131.211
+
+Zurich
+
 2 Elles
 
 peuvent y être obligées si des intérêts publics importants
@@ -1572,13 +1585,6 @@ tâches et leur organisation.
 4 Les statuts des syndicats de communes sont soumis à l’approbation
 
 du Conseil d’Etat, qui s’assure de leur légalité.
-
-22
-
-131.211
-
-Zurich
-
 Art. 93
 1 Les syndicats de communes doivent s’organiser dans le respect des
 
@@ -1625,6 +1631,12 @@ Accomplissement décentralisé des tâches
 
 permettre de décentraliser l’accomplissement des tâches, le
 canton est divisé en districts que la loi désigne.
+23
+
+Constitutions cantonales
+
+131.211
+
 2 En vue de l’accomplissement de tâches spécifiques, la loi peut, pour
 
 des raisons importantes, prévoir une autre subdivision du territoire
@@ -1638,13 +1650,6 @@ communes
 1 Les communes assument elles-mêmes les tâches publiques qu’elles
 
 sont capables de remplir d’une manière aussi appropriée que l’Etat.
-
-23
-
-Constitutions cantonales
-
-131.211
-
 2 A la demande d’une commune ou avec son accord, le Conseil d’Etat
 
 peut lui déléguer des tâches cantonales en la chargeant de les accomplir de manière autonome. Il tient compte des moyens dont dispose la
@@ -1698,17 +1703,18 @@ Contrôle
 tâches publiques conformément à un mandat de prestations doivent
 être dotés d’un organe de surveillance compétent et indépendant de la
 direction opérationnelle.
-2 Cet
-
-organe contrôle régulièrement la qualité du travail fourni et
-s’assure que l’accomplissement du mandat de prestations répond au
-principe d’efficience.
 
 24
 
 131.211
 
 Zurich
+
+2 Cet
+
+organe contrôle régulièrement la qualité du travail fourni et
+s’assure que l’accomplissement du mandat de prestations répond au
+principe d’efficience.
 
 C. Tâches
 Art. 100
@@ -1762,19 +1768,17 @@ soit performant.
 
 et les communes promeuvent les transports publics sur
 l’ensemble du territoire cantonal.
-Art. 105
-
-Eaux
-
-1 Les eaux relèvent de la souveraineté de l’Etat.
-2 L’Etat et les communes garantissent l’approvisionnement en eau.
 
 25
 
 Constitutions cantonales
 
 131.211
+Art. 105
+Eaux
 
+1 Les eaux relèvent de la souveraineté de l’Etat.
+2 L’Etat et les communes garantissent l’approvisionnement en eau.
 3 Ils prennent les mesures nécessaires à la protection contre les crues
 
 et les autres dangers naturels. Ils encouragent la renaturation des cours
@@ -1824,23 +1828,23 @@ Art. 110
 
 Logement
 
+26
+
 L’Etat et les communes encouragent la construction de logements
 d’utilité publique ainsi que l’accession à la propriété pour un usage
 personnel.
-
-Aide sociale
-
-1 L’Etat et les communes veillent à ce qu’une personne qui se trouve
-
-Art. 111
-dans une situation de détresse dont elle ne parvient pas à sortir par ses
-propres moyens ait un toit et reçoive de quoi assurer son existence.
-26
 
 131.211
 
 Zurich
 
+Art. 111
+Aide sociale
+
+1 L’Etat et les communes veillent à ce qu’une personne qui se trouve
+
+dans une situation de détresse dont elle ne parvient pas à sortir par ses
+propres moyens ait un toit et reçoive de quoi assurer son existence.
 2 Ils encouragent le perfectionnement ou la reconversion profession-
 
 nels des personnes sans emploi et les aident à réintégrer le monde du
@@ -1896,23 +1900,22 @@ compte et développe les capacités intellectuelles, mentales, sociales et
 physiques de chaque individu, qui renforce son sens des responsabilités et de la communauté en vue de son épanouissement personnel et
 professionnel.
 
+27
+
+Constitutions cantonales
+
+131.211
+Art. 116
 Ecoles publiques
 
 1 L’Etat
 
-Art. 116
 et les communes ont des écoles publiques dispensant un
 enseignement de qualité.
 
 2 Les écoles publiques respectent les valeurs fondamentales de l’Etat
 
 démocratique. Elles sont neutres sur les plans confessionnel et politique.
-
-27
-
-Constitutions cantonales
-
-131.211
 Art. 117
 Ecoles privées
 
@@ -1962,11 +1965,6 @@ l’efficacité.
 3 Le budget et les comptes reposent sur les principes de la transparen-
 
 ce, de la comparabilité et de la publicité.
-4 L’encouragement
-
-des comportements respectueux de l’environnement est un critère auquel une attention particulière est accordée lors
-de la définition des bases de calcul des contributions perçues et des
-contributions versées par l’Etat.
 
 28
 
@@ -1974,7 +1972,13 @@ contributions versées par l’Etat.
 
 Zurich
 
+4 L’encouragement
+
+des comportements respectueux de l’environnement est un critère auquel une attention particulière est accordée lors
+de la définition des bases de calcul des contributions perçues et des
+contributions versées par l’Etat.
 Art. 123
+
 Equilibre du
 budget
 
@@ -2037,6 +2041,11 @@ niveau.
 5 Les bas revenus et les petites fortunes sont exonérés de l’impôt.
 6 Aucun privilège fiscal ne peut être accordé à titre individuel.
 
+29
+
+Constitutions cantonales
+
+131.211
 Art. 126
 Autres contributions
 
@@ -2045,11 +2054,6 @@ Autres contributions
 loi arrête les principes nécessaires au prélèvement d’autres
 contributions.
 
-29
-
-Constitutions cantonales
-
-131.211
 2 Elle détermine en particulier:
 
 a.
@@ -2108,12 +2112,16 @@ d’Etat.
 
 sont contrôlées par des organes spécialisés indépendants.
 
+30
+
+131.211
+
+Zurich
+
 Chapitre 10: Eglises et autres communautés religieuses
 Art. 130
 Collectivités
 ecclésiastiques
-
-30
 
 1 L’Etat reconnaît comme collectivités publiques indépendantes:
 
@@ -2129,14 +2137,11 @@ c.
 
 la paroisse catholique chrétienne.
 
-131.211
+2 L’Eglise
 
-Zurich
-
-2 L’Eglise réformée évangélique, l’Eglise catholique romaine et la
+réformée évangélique, l’Eglise catholique romaine et la
 paroisse catholique chrétienne sont autonomes dans les limites du
 droit cantonal. Elles règlent:
-
 a.
 
 le droit de vote en ce qui concerne leurs affaires internes; ces
@@ -2197,6 +2202,12 @@ b.
 
 la surveillance.
 
+31
+
+Constitutions cantonales
+
+131.211
+
 Chapitre 11: Révision de la Constitution cantonale
 Art. 132
 Principes
@@ -2207,23 +2218,18 @@ tiellement.
 2 Les projets de révision constitutionnelle font l’objet de deux lectures.
 3 Toute révision de la Constitution est soumise au vote du peuple.
 
-31
-
-Constitutions cantonales
-
-131.211
 Art. 133
 Révision
 partielle
 
 En cas de révision partielle de la Constitution, l’unité de la matière
 doit être respectée.
-Art. 134
 
 Révision totale
 
 1 Il appartient au peuple de décider, sur la base d’une initiative popu-
 
+Art. 134
 laire ou d’un arrêté du Grand Conseil, de la révision totale de la Constitution cantonale.
 2 Le peuple décide par la même occasion qui, du Grand Conseil ou
 
@@ -2262,7 +2268,15 @@ contentieuse
 1 Dans un délai de cinq ans à compter de l’entrée en vigueur de la
 
 Art. 138
+
+32
+
 présente Constitution, les autorités prennent les mesures qui s’imposent pour:
+
+131.211
+
+Zurich
+
 a.
 
 garantir les droits fondamentaux au sens des art. 11, al. 4, 14
@@ -2276,13 +2290,6 @@ adapter la procédure administrative contentieuse aux exigences des art. 76, 77 
 
 dispositions constitutionnelles mentionnées pourront être directement
 invoqués devant la justice.
-
-32
-
-131.211
-
-Zurich
-
 Art. 139
 Droit d’initiative
 
@@ -2331,6 +2338,12 @@ Communes
 1 Les communes civiles sont régies par l’ancien droit et sont fusion-
 
 nées avec les communes politiques conformément à celui-ci dans un
+33
+
+Constitutions cantonales
+
+131.211
+
 délai de quatre ans à compter de l’entrée en vigueur de la présente
 Constitution.
 2 Les communes ont un délai de quatre ans à compter de l’entrée en
@@ -2338,12 +2351,6 @@ Constitution.
 vigueur de la présente Constitution pour déterminer à partir de quel
 montant une décision doit être soumise à la votation populaire aux
 urnes (art. 86, al. 2).
-
-33
-
-Constitutions cantonales
-
-131.211
 Art. 144
 Syndicats de
 communes
@@ -2353,12 +2360,12 @@ l’entrée en vigueur de la présente Constitution pour régler le droit
 d’initiative et le droit de référendum au sens de l’art. 93, al. 2, dans
 leurs statuts. D’ici là, les votations dans les syndicats de communes
 sont régies par l’ancien droit et les anciens statuts.
-Art. 145
 
 Eglises
 
 1 Les prestations de l’Etat aux collectivités ecclésiastiques fondées sur
 
+Art. 145
 des titres juridiques historiques sont garanties jusqu’à l’entrée en
 vigueur des nouvelles dispositions légales. La nouvelle réglementation
 de ces prestations sera fondée sur leur volume global actuel.
@@ -2394,8 +2401,9 @@ Administration
 Age 112
 – comme critère de discrimination
 interdit 11 2
-– comme condition de droit de vote ainsi
-que les autres droits politiques 22
+– comme condition de droit de vote
+ainsi que les autres droits politiques
+22
 Agriculture 108
 Aide sociale 111
 Aménagement du territoire 101
@@ -2443,8 +2451,8 @@ Commissions
 – de quartier ou à une autre subdivision
 territoriale 88
 – du Conseil d’Etat 64, 69 2, 75 1
-– représentation équitable des hommes et
-des femmes 40 2
+– représentation équitable des hommes
+et des femmes 40 2
 Commune 83-94, 143
 – affaires communales 22
 – assemblée communale 21 1, 86 3, 87 2,
@@ -2475,12 +2483,12 @@ Commune 83-94, 143
 89
 – taux d’imposition de la commune
 127 2b
+Compensation des charges 128
 
 35
 
 131.211
 
-Compensation des charges 128
 Compétences financières
 – du Conseil d’Etat 68
 – du Grand Conseil 56
@@ -2519,7 +2527,6 @@ Constitution
 23 a, 25 1, 32 a, 54 a, 132-134
 Contre-projet
 – du Grand Conseil à l’initiative 30
-– référendum avec contreprojet 35
 Contributions 125, 126
 – base légale 38 1d
 – bases de calcul 122 4
@@ -2532,14 +2539,14 @@ Culture 120
 Décision
 – des communes 33 4, 86 3, 143 2
 – du Conseil d’Etat 65 1,2
+– du Grand Conseil 23 c, 33 1,3, 56 2c,
+60 2, 134 1
+Démocratie
 
 36
 
 Constitutions cantonales
 
-– du Grand Conseil 23 c, 33 1,3, 56 2c, 60
-2, 134 1
-Démocratie
 – comme valeur fondamental aux écoles
 publiques 116 2
 – engagement démocratique 39
@@ -2568,33 +2575,38 @@ Droit
 – droit de cité 20, 21
 – droits constitutionnels 38 1b
 – droits fondamentaux 9-18, 138
-– accès aux documents officiels 17
-– choisir librement la forme de vie
-commune 13
+– accès aux documents officiels
+17
+– choisir librement la forme de
+vie commune 13
 – droit à la formation 14
 – droit de pétition 16
 – égalité 11
 – garanties de procédure 18
 – liberté de l’enseignement 15
 – liberté de la langue 12
-– protection de la dignité humaine 9
+– protection de la dignité humaine
+9
 – droits humains 10 1
 – droits politiques 22
 – droits populaires 22-39
 – au niveau communal 86
-– au niveau des syndicats de communes 93 2, 144
+– au niveau des syndicats de
+communes 93 2, 144
 – droit de demander des renseignements 86 1
-– droit de référendum 32-37, 86 1,
+– droit de référendum 32-37, 86
+1,
 93 2, 144
 – droit de vote 22, 130 2a, 145 2
 – droit d’initiative 23-31, 86 1,
 93 2, 139, 144
+– justice 73-79
+
+131.211
 
 Zurich
 
-– justice 73-79
-– tâches juridictionnelles des autorités
-de district 80 3
+– tâches juridictionnelles des autorités de district 80 3
 – justice administrative 77
 – justice civile et justice pénale 76
 – procédure administrative contentieuse 138
@@ -2614,7 +2626,8 @@ communes 84 1, 2
 – des syndicats 93 2
 – du district 80 1
 – exercice du pouvoir de l’Etat 1 3
-– du pouvoir constitutionnel et législatif 50 1
+– du pouvoir constitutionnel et
+législatif 50 1
 – former l’opinion et la volonté populaire 39 2
 – initiative 24 a
 – objets concurrents 36
@@ -2646,9 +2659,8 @@ Election
 – élections populaires
 – autorités de district 80 1
 – du Conseil des Etats 82
-
-131.211
 – du Conseil d’Etat 62
+
 – du Grand Conseil 51
 – membres des tribunaux 75 2
 – nomination des ecclésiastiques
@@ -2659,10 +2671,10 @@ Election
 – arrondissements électoraux
 – pour les élections du Conseil des
 Etats 82 1
-– pour les élections du Conseil d’Etat
-62 3
-– pour les élections du Grand Conseil
-51 2
+– pour les élections du Conseil
+d’Etat 62 3
+– pour les élections du Grand
+Conseil 51 2
 – renouvellement 142 2
 Eligibilité 40
 Energie 106
@@ -2684,7 +2696,9 @@ préambule
 – activité de l’Etat 2 1, 2
 – activité étatique 55 1
 – pouvoir étatique 3
-– prestations 19 4, 38 1e, 130 3c, 145 1
+– prestations 19 4, 38 1e, 130 3c, 145
+1
+
 – surveillance de l’Etat 117 1
 – responsabilité de l’Etat 46
 – routes cantonales 104 2
@@ -2720,9 +2734,9 @@ Fonction
 – immunité 44 3
 – langue officielle 48
 – législature 66 2
-– membres exerçant leur fonction à plein
-temps 61 1
-– publications officielles 33 3, 35 1
+– membres exerçant leur fonction à
+plein temps 61 1
+– publications officielles 33 3
 Formation
 – établissement scolaire privé 15
 – droit à 11 3, 14
@@ -2732,14 +2746,13 @@ Formation
 – instruction publique 115
 – perfectionnement professionnel 111 2,
 119 2
-– réalisation par des communes scolaires
-83 2
+– réalisation par des communes scolaires 83 2
 Grâce
 – compétence du Grand Conseil 59 2b
 Grand Conseil 50–59
 – compétence lors des initiatives 25 4,
 28 2, 3, 29 2, 30, 31
-– compétence lors des votations populaires 32 c-e, 33 1c-f, 34, 35, 37 1
+– compétence lors des votations populaires 32 c-e, 33 1c-f, 34, 37 1
 – compétence lors de la révision totale
 de la Constitution cantonale 134
 – durée de fonction 41 1
@@ -2756,8 +2769,7 @@ Impôts 125
 – charge fiscale 32 f
 – conditions de l’imposition et les bases
 de calcul 38 1d
-– impôts des collectivités ecclésiastiques
-130 3b
+– impôts des collectivités ecclésiastiques 130 3b
 – lois fiscales 32 f
 – principes 125
 Incompatibilités 42
@@ -2819,11 +2831,11 @@ Loi
 – rang de loi 33 1b
 – référendum facultatif 33
 – urgent 37
+Mariage
+– fiscalité des mariés 125 3f
 
 Zurich
 
-Mariage
-– fiscalité des mariés 125 3f
 – reconnaissance par l’Etat 13
 Parlement
 – cf. Grand Conseil
@@ -2854,7 +2866,7 @@ Protection de la nature et du
 patrimoine 103
 Protection de l’environnement 102
 Publication officielle des projets et actes
-législatifs 33 3, 35 1
+législatifs 33 3
 Publicité
 – des décisions judiciaires 78
 – des séances du Conseil d’Etat 53
@@ -2868,17 +2880,16 @@ procédure législative 67 1
 – du contrôle des finances 129 1
 Récusation 43
 Référendum
-– avec contre-projet 35
 – compétences du Grand Conseil
 59 1a, 2a
 – droit de référendum
 – dans les communes 86 1
 – dans les églises 130 2a
-
-131.211
 – dans les syndicats 93 2, 144
 – en cas de législation d’urgence 37
 – facultatif 33
+
+131.211
 – référendum populaire 33 2a
 – référendum demandé par les communes 33 2b, 4, 140 2
 – référendum demandé par le Grand
@@ -2921,35 +2932,44 @@ Surveillance (haute surveillance) 94
 – sur les collectivités ecclésiastiques
 130 5
 – sur les écoles privées 117 1
-– sur les autres communautés religieuses
-131 3b
+– sur les autres communautés religieuses 131 3b
 Sylviculture 108
 Transparence 49
 Transports 104
-
-39
-
-131.211
-
 Travail, rapport de travail des personnes
 employées par l’Etat ou les communes 47
 Tribunal
 – contrôle des normes 79
-– élection 75
-– éligibilité 40 1
-– immunité 44 3
-– incompatibilités 42 1
-– indépendance 73 2
-– instances judiciaires 18 1
-– organisation judiciaire 74
-– surveillance par le parlement 57 1
+
+39
+
+131.211
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 40
 
+élection 75
+éligibilité 40 1
+immunité 44 3
+incompatibilités 42 1
+indépendance 73 2
+instances judiciaires 18 1
+organisation judiciaire 74
+surveillance par le parlement 57 1
+tâches et statut 73
+tribunal administrative 77 1
+
 Constitutions cantonales
 
-– tâches et statut 73
-– tribunal administrative 77 1
 Urgence, législation d’urgence 37
 Votation 32, 33, 71 1b, 144
 – votation aux urnes 21 1, 86 4, 143 2

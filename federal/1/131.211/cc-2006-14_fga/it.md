@@ -4,8 +4,8 @@ sr: "131.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/14_fga"
 title: "Costituzione del Cantone di Zurigo, del 27 febbraio 2005"
 lang: "it"
-version: "2011-09-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20110929/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-14_fga-20110929-it-pdf-a.pdf"
+version: "2014-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20140924/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-14_fga-20140924-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Costituzione
 del Cantone di Zurigo
-del 27 febbraio 2005 (Stato 29 settembre 2011)
+del 27 febbraio 2005 (Stato 24 settembre 2014)2
 
 Preambolo
 Noi, popolo del Cantone di Zurigo,
@@ -46,22 +46,29 @@ diritto di voto e dalle autorità.
 
 Art. 2
 Principi legalitari 1 Il diritto è fondamento e limite dell’attività dello Stato.
+
+Accettata nella votazione popolare del 27 feb. 2005. Garanzia dell’AF del 15 dic. 2005
+(FF 2006 329 art. 1, 2005 4677).
+1
+Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. ted. della
+presente Raccolta.
+2
+La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il
+conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente
+dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi
+alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
+
+1
+
+131.211
+
+Costituzioni cantonali
+
 2 L’attività dello Stato deve corrispondere a un interesse pubblico ed
 
 essere proporzionata.
 3 Le autorità e i privati agiscono secondo buona fede.
 
-Accettata nella votazione popolare del 27 feb. 2005. Garantita dall’AF il 15 dic. 2005
-(FF 2006 329 art. 1, 2005 4677).
-1
-Il testo originale è pubblicato, sotto lo stesso numero, nell’edizione tedesca della presente
-Raccolta.
-
-1
-
-Costituzioni cantonali
-
-131.211
 Art. 3
 Divisione dei
 poteri
@@ -76,12 +83,12 @@ Art. 4
 Collaborazione
 
 Il Cantone collabora con i Comuni, con gli altri Cantoni e con la Confederazione e, nella sua sfera di competenze, con l’estero.
-Art. 5
 
 Sussidiarietà
 
 1 Ognuno è responsabile di se stesso e contribuisce secondo le sue for-
 
+Art. 5
 ze ad adempiere i compiti che si pongono nello Stato e nella società.
 2 Il Cantone e i Comuni sostengono quanto intrapreso da individui e
 
@@ -128,7 +135,8 @@ Art. 10
 Garanzia dei
 diritti fondamentali
 
-1 I diritti dell’uomo e i diritti fondamentali sono garantiti conformemente alla Costituzione federale2, agli accordi internazionali vincolanti per la Svizzera e alla presente Costituzione.
+1 I diritti dell’uomo e i diritti fondamentali sono garantiti conformemente alla Costituzione federale3, agli accordi internazionali vincolanti
+per la Svizzera e alla presente Costituzione.
 2 Le disposizioni della Costituzione federale concernenti l’attuazione e
 
 la limitazione dei diritti fondamentali si applicano anche ai diritti fondamentali sanciti dal diritto cantonale.
@@ -166,27 +174,28 @@ Art. 13
 Forme di
 convivenza
 
-2
+3
 
-Ognuno ha il diritto di scegliere liberamente la forma di partenariato
-in cui convivere. Oltre al matrimonio, lo Stato può riconoscere altre
+Ognuno ha il diritto di scegliere liberamente la forma di partenariato in
+cui convivere. Oltre al matrimonio, lo Stato può riconoscere altre
 forme di convivenza.
 
 RS 101
 
 3
 
+131.211
+
 Costituzioni cantonali
 
-131.211
 Art. 14
 Diritto alla
 formazione
 
 1 Il diritto alla formazione è garantito.
-2 Esso implica anche che le condizioni di accesso agli istituti di for-
+2 Esso implica anche che le condizioni di accesso agli istituti di forma-
 
-mazione siano uguali per tutti.
+zione siano uguali per tutti.
 Art. 15
 Libertà scolastica
 
@@ -209,10 +218,10 @@ Ognuno ha il diritto di consultare i documenti ufficiali, per quanto interessi p
 Garanzie
 procedurali
 
-1 Nei procedimenti giudiziari o amministrativi, ognuno ha diritto che
+1 Nei procedimenti giudiziari o amministrativi, ognuno ha diritto che la
 
 Art. 18
-la sua causa sia trattata rapidamente e a costi ragionevoli.
+sua causa sia trattata rapidamente e a costi ragionevoli.
 2 Le parti hanno diritto a una decisione motivata e indicante i rimedi
 
 giuridici.
@@ -221,12 +230,12 @@ Capitolo 3: Obiettivi sociali
 Art. 19
 Obiettivi sociali
 
-1 Gli obiettivi sociali della Costituzione federale3 sono anche obiettivi
+1 Gli obiettivi sociali della Costituzione federale4 sono anche obiettivi
 
 sociali del Cantone e dei Comuni.
 2 Il Cantone e i Comuni si adoperano inoltre per:
 
-3
+4
 
 4
 
@@ -239,8 +248,8 @@ vengano a trovarsi nel bisogno;
 
 b.
 
-creare le condizioni necessarie per la cura dei figli all’interno
-e fuori della famiglia;
+creare le condizioni necessarie per la cura dei figli all’interno e
+fuori della famiglia;
 
 c.
 
@@ -307,9 +316,9 @@ che hanno compiuto i 18 anni e hanno diritto di voto in materia federale.
 
 5
 
-Costituzioni cantonali
-
 131.211
+
+Costituzioni cantonali
 
 B. Diritto d’iniziativa
 Art. 23
@@ -360,10 +369,12 @@ Art. 25
 Forma
 dell’iniziativa
 
-1 Un’iniziativa può rivestire la forma di proposta generica o di progetto elaborato. L’iniziativa per la revisione totale della Costituzione cantonale può rivestire unicamente la forma della proposta generica.
-2 L’iniziativa dev’essere provvista di un titolo. Il titolo non deve in-
+1 Un’iniziativa può rivestire la forma di proposta generica o di progetto
 
-durre in errore.
+elaborato. L’iniziativa per la revisione totale della Costituzione cantonale può rivestire unicamente la forma della proposta generica.
+2 L’iniziativa dev’essere provvista di un titolo. Il titolo non deve indur-
+
+re in errore.
 3 L’iniziativa che non rispetti il principio dell’unità della forma è trat-
 
 tata come proposta generica.
@@ -388,12 +399,12 @@ popolare
 
 Un’iniziativa popolare è considerata formalmente riuscita se, entro sei
 mesi dall’esame preliminare, è depositata con il numero di firme richiesto.
-Art. 28
 
 Validità
 
 1 Un’iniziativa è valida se:
 
+Art. 28
 a.
 
 rispetta il principio dell’unità della materia;
@@ -404,14 +415,14 @@ non è contraria al diritto superiore;
 
 c.
 
-non può manifestamente essere eseguita.
+non è manifestamente inattuabile.
 
 2 Il Gran Consiglio dichiara non valide le iniziative popolari che non
 
 soddisfano tali condizioni. Può però anche dichiararle non valide soltanto in parte o scinderle.
-3 Il Gran Consiglio decide a maggioranza dei due terzi dei membri
+3 Il Gran Consiglio decide a maggioranza dei due terzi dei membri pre-
 
-presenti.
+senti.
 Art. 29
 Procedura in
 caso di iniziative
@@ -431,9 +442,9 @@ popolare
 1 Il Gran Consiglio può sottoporre al voto del Popolo un controproget-
 
 to all’iniziativa o al progetto che ha elaborato in seguito alla medesima. Il controprogetto deve rivestire la stessa forma giuridica del progetto principale.
-2 Se il Gran Consiglio presenta un controprogetto, la votazione popo-
+2 Se il Gran Consiglio presenta un controprogetto, la votazione popola-
 
-lare deve avvenire nei 36 mesi dopo il deposito dell’iniziativa.
+re deve avvenire nei 36 mesi dopo il deposito dell’iniziativa.
 Art. 31
 Iniziativa delle
 autorità e
@@ -453,9 +464,9 @@ una maggioranza nella deliberazione parlamentare sulla proposta governativa, l�
 
 7
 
-Costituzioni cantonali
-
 131.211
+
+Costituzioni cantonali
 
 C. Votazioni popolari
 Art. 32
@@ -550,10 +561,9 @@ Zurigo
 dalla pubblicazione ufficiale della decisione del Gran Consiglio. Se il
 referendum è del Gran Consiglio, il termine è di 14 giorni dalla data
 della decisione.
-4 I Comuni designano l’organo abilitato al referendum dei Comuni. Le
+4 I Comuni designano l’organo abilitato a chiedere il referendum dei
 
-città di Zurigo e di Winterthur possono chiedere la votazione popolare
-soltanto per decisione dei rispettivi parlamenti.
+Comuni. Le città di Zurigo e di Winterthur possono chiedere la votazione popolare soltanto per decisione dei rispettivi parlamenti.
 Art. 34
 Votazioni
 parziali e
@@ -576,17 +586,7 @@ singole disposizioni.
 2 Se non si procede alla votazione popolare, fa stato il progetto prin-
 
 cipale adottato dal Gran Consiglio.
-Art. 35
-Referendum con
-controprogetto
-popolare
-
-1 3000 aventi diritto di voto possono chiedere il referendum presen-
-
-tando un controprogetto elaborato entro 60 giorni dalla pubblicazione
-ufficiale del testo osteggiato.
-2 Il Gran Consiglio si pronuncia sul controprogetto.
-
+Art. 355
 Art. 36
 Testi concorrenti
 
@@ -609,11 +609,16 @@ mesi dall’entrata in vigore della legge.
 
 gore.
 
+5
+
+Abrogato nella votazione popolare del 23 set. 2012, con effetto dal 1° mag. 2013.
+Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 1 3183).
+
 9
 
-Costituzioni cantonali
-
 131.211
+
+Costituzioni cantonali
 
 D. Legislazione
 Art. 38
@@ -673,7 +678,8 @@ democratico
 formare l’opinione e la volontà degli aventi diritto di voto.
 3 Il Cantone, i Comuni e i partiti contribuiscono a preparare i giovani a
 
-partecipare attivamente e ad assumere le loro responsabilità nello Stato e nella società.
+partecipare attivamente e ad assumere le loro responsabilità nello Stato
+e nella società.
 
 Capitolo 6: Autorità
 A. Disposizioni generali
@@ -726,18 +732,22 @@ Immunità
 
 1 I membri del Gran Consiglio e del Consiglio di Stato si esprimono
 
-liberamente in Gran Consiglio e non incorrono in alcuna responsabilità giuridica per quanto vi dichiarano.
+liberamente in Gran Consiglio e non incorrono in alcuna responsabilità
+giuridica per quanto vi dichiarano.
 2 Il Gran Consiglio può togliere l’immunità se vi acconsentono i due
-terzi dei membri presenti.
-3 Senza previo consenso del Gran Consiglio, i membri del Consiglio
 
-di Stato e dei tribunali cantonali supremi non possono essere perseguiti penalmente per gli atti commessi e le dichiarazioni fatte nell’esercizio delle loro funzioni.
+terzi dei membri presenti.
+3 Senza previo consenso del Gran Consiglio, i membri del Consiglio di
+
+Stato e dei tribunali cantonali supremi non possono essere perseguiti
+penalmente per gli atti commessi e le dichiarazioni fatte nell’esercizio
+delle loro funzioni.
 Art. 45
 Attività accessoria delle autorità
 
 Il Cantone e i Comuni creano condizioni quadro che consentano alle
-autorità di organizzarsi in modo che il loro lavoro possa essere svolto
-a titolo accessorio.
+autorità di organizzarsi in modo che il loro lavoro possa essere svolto a
+titolo accessorio.
 
 Responsabilità
 dello Stato
@@ -747,9 +757,9 @@ dello Stato
 Art. 46
 dono a titolo di responsabilità oggettiva per i danni che autorità o per11
 
-Costituzioni cantonali
-
 131.211
+
+Costituzioni cantonali
 
 sone alle loro dipendenze causano agendo illecitamente o per indebita
 omissione nell’esercizio delle loro funzioni.
@@ -823,8 +833,8 @@ essere suddivisi in più circondari.
 Zurigo
 
 3 I seggi devono essere ripartiti in modo che la volontà dell’elettore
-
 abbia possibilmente lo stesso peso nell’intero Cantone.
+
 Art. 52
 Indipendenza dei 1 I membri del Gran Consiglio votano senza istruzioni.
 deputati
@@ -837,7 +847,7 @@ dibattiti
 I dibattiti del Gran Consiglio sono pubblici.
 
 Competenze
-normativa
+normative
 
 1 Il Gran Consiglio delibera su:
 
@@ -905,9 +915,10 @@ le decisioni nell’ambito delle deliberazioni sul bilancio di previsione che co
 maggiore di quello preventivato dal Consiglio di Stato;
 13
 
+131.211
+
 Costituzioni cantonali
 
-131.211
 d.
 
 le disposizioni concernenti sussidi statali o contributi alla perequazione finanziaria che potessero comportare spese supplementari.
@@ -923,9 +934,9 @@ parlamentare
 1 Il Gran Consiglio esercita il controllo sul Governo, sull’amministra-
 
 zione e su altri enti incaricati di compiti pubblici, nonché sul funzionamento dei tribunali cantonali supremi.
-2 La legge stabilisce i diritti, necessari a tal fine, di procurarsi infor-
+2 La legge stabilisce i diritti, necessari a tal fine, di procurarsi informa-
 
-mazioni e di consultare documenti.
+zioni e di consultare documenti.
 Art. 58
 Elezioni
 
@@ -969,11 +980,10 @@ C. Consiglio di Stato
 Art. 60
 Funzione
 
-1 Il Consiglio di Stato è la suprema autorità direttoriale e esecutiva del
-
-Cantone.
-
 14
+
+1 Il Consiglio di Stato è la suprema autorità direttoriale e esecutiva del
+Cantone.
 
 131.211
 
@@ -1041,9 +1051,10 @@ governativa fondandosi su prospettive a lungo termine.
 
 15
 
+131.211
+
 Costituzioni cantonali
 
-131.211
 Art. 67
 Partecipazione
 all’attività
@@ -1077,9 +1088,9 @@ c.
 
 spese vincolate.
 
-3 Decide circa l’alienazione a fini pubblici di valori patrimoniali per
+3 Decide circa l’alienazione a fini pubblici di valori patrimoniali per un
 
-un importo non superiore a 3 milioni di franchi.
+importo non superiore a 3 milioni di franchi.
 Art. 69
 Collaborazione
 intercantonale e
@@ -1090,9 +1101,9 @@ internazionale
 Nei limiti del suo potere regolamentare, ha competenza esclusiva per
 concluderli.
 2 Esso fornisce correntemente alla competente commissione del Gran
+
 Consiglio informazioni circostanziate sui progetti di collaborazione a
 livello intercantonale e internazionale.
-
 Art. 70
 Direzione
 dell’amministrazione
@@ -1148,8 +1159,8 @@ dà il suo parere sui progetti che la Confederazione pone in
 consultazione e sulle decisioni ch’essa intende prendere in materia di politica estera, e ne dà comunicazione al Gran Consiglio.
 
 2 Il Consiglio di Stato adempie altresì tutti gli altri compiti menzionati
-
 nella presente Costituzione e nella legge, per quanto non siano attribuiti a un’altra autorità.
+
 Art. 72
 Situazioni di
 emergenza
@@ -1157,7 +1168,8 @@ emergenza
 1 In caso di disordini gravi, già in atto o imminenti, che minaccino la
 
 sicurezza pubblica, il Consiglio di Stato può prendere provvedimenti
-anche senza base legale e in particolare emanare ordinanze contingibili urgenti.
+anche senza base legale e in particolare emanare ordinanze contingibili
+urgenti.
 2 Tali ordinanze devono, senza indugio, essere sottoposte per approva-
 
 zione al Gran Consiglio. Decadono il più tardi un anno dopo essere
@@ -1188,13 +1200,13 @@ zia affidabile e celere.
 
 17
 
-Costituzioni cantonali
-
 131.211
 
-2 I tribunali cantonali supremi sono il Tribunale d’appello, il Tribunale
+Costituzioni cantonali
 
-amministrativo e il Tribunale delle assicurazioni sociali.4
+2 I tribunali cantonali supremi sono il Tribunale d’appello, il Tribunale
+amministrativo e il Tribunale delle assicurazioni sociali6.
+
 Art. 75
 Elezione
 
@@ -1210,11 +1222,14 @@ giustizia penale
 
 1 Per le cause civili e penali la legge prevede due gradi di giudizio. In
 
-casi motivati la legge prevede eccezioni se il diritto federale ammette
-il giudizio in istanza cantonale unica. 5
-2 L’autorità di secondo grado esamina in piena cognizione se l’autorità inferiore abbia applicato correttamente il diritto. Per quanto concerne l’accertamento dei fatti, deve quanto meno poter correggere gli
-errori manifesti.
-3 ... 6
+casi motivati la legge prevede eccezioni se il diritto federale ammette il
+giudizio in istanza cantonale unica7.
+2 L’autorità di secondo grado esamina in piena cognizione se l’autorità
+
+inferiore abbia applicato correttamente il diritto. Per quanto concerne
+l’accertamento dei fatti, deve quanto meno poter correggere gli errori
+manifesti.
+3 ... 8
 
 Art. 77
 Giustizia
@@ -1236,18 +1251,18 @@ decisioni
 co in forma appropriata. La protezione della personalità è garantita.
 2 La giurisprudenza è pubblicata.
 
-4
-5
 6
+7
+8
 
 18
 
-Accettato nella votazione popolare del 26 set. 2010. Garanzia dell’AF del 29 set. 2011
-(FF 2011 6777 art. 1 n. 1 4015).
-Accettato nella votazione popolare del 26 set. 2010. Garanzia dell’AF del 29 set. 2011
-(FF 2011 6777 art. 1 n. 1 4015).
-Abrogato nella votazione popolare del 26 set. 2010. Garanzia dell’AF del 29 set. 2011
-(FF 2011 6777 art. 1 n. 1 4015).
+Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia
+dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 1 4015).
+Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia
+dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 1 4015).
+Abrogato nella votazione popolare del 26 set. 2010, con effetto dal 1° gen. 2011. Garanzia
+dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 1 4015).
 
 131.211
 
@@ -1288,9 +1303,9 @@ c.
 le autorità giudiziarie distrettuali.
 
 2 La legge stabilisce le altre autorità e determina chi le elegge.
-3 Le autorità distrettuali adempiono i compiti conferiti loro dalla leg-
+3 Le autorità distrettuali adempiono i compiti conferiti loro dalla legge,
 
-ge, segnatamente compiti di vigilanza, giurisdizionali e amministrativi.
+segnatamente compiti di vigilanza, giurisdizionali e amministrativi.
 Art. 81
 Difensore civico
 
@@ -1315,16 +1330,14 @@ elettorale.
 2 Il mandato dei due deputati al Consiglio degli Stati è di quattro anni.
 
 Di norma, essi sono eletti contemporaneamente ai deputati al Consiglio nazionale.
+3 All’elezione possono partecipare anche gli Svizzeri all’estero che, nel
 
+Cantone di Zurigo, hanno diritto di voto in materia federale.
 19
-
-Costituzioni cantonali
 
 131.211
 
-3 All’elezione possono partecipare anche gli Svizzeri all’estero che,
-
-nel Cantone di Zurigo, hanno diritto di voto in materia federale.
+Costituzioni cantonali
 
 Capitolo 7: Comuni
 A. Disposizioni generali
@@ -1354,9 +1367,9 @@ della maggioranza dei votanti di questo Comune.
 4 La creazione di nuovi Comuni che comporti un aumento del numero
 
 dei Comuni deve avvenire per legge.
-5 I Comuni che intendono aggregarsi sono, nei loro sforzi, sostenuti
+5 I Comuni che intendono aggregarsi sono, nei loro sforzi, sostenuti dal
 
-dal Cantone.
+Cantone.
 Art. 85
 Autonomia
 comunale
@@ -1364,9 +1377,9 @@ comunale
 1 I Comuni si amministrano autonomamente. Il diritto cantonale lascia
 
 loro una libertà d’azione quanto ampia possibile.
-2 Il Cantone tiene conto delle conseguenze che la sua attività può ave-
+2 Il Cantone tiene conto delle conseguenze che la sua attività può avere
 
-re sui Comuni, sulle città e sugli agglomerati.
+sui Comuni, sulle città e sugli agglomerati.
 3 Esso sente i Comuni in tempo utile.
 
 Art. 86
@@ -1378,20 +1391,20 @@ livello comunale
 legge prevede segnatamente un diritto d’iniziativa, un diritto di referendum e un diritto di chiedere informazioni.
 2 Gli aventi diritto di voto decidono alle urne su:
 
-a.
-
 20
 
+a.
+
 le spese che superano l’importo stabilito nel regolamento comunale;
-
-131.211
-
-Zurigo
 
 b.
 
 gli affari specificati nella presente Costituzione, nella legge o
 nel regolamento comunale.
+
+131.211
+
+Zurigo
 
 3 Nell’Assemblea comunale, un terzo degli aventi diritto di voto pre-
 
@@ -1436,9 +1449,9 @@ zazione e le competenze dei suoi organi.
 2 Il regolamento comunale è adottato alle urne dagli aventi diritto di
 
 voto.
-3 Esso richiede l’approvazione del Consiglio di Stato, che ne accerta la
+3 Esso richiede l’approvazione del Consiglio di Stato. Quest’ultimo ne
 
-legalità.
+accerta la legalità.
 
 B. Collaborazione intercomunale
 Art. 90
@@ -1455,14 +1468,15 @@ collaborazione
 1 Per adempiere uno o più compiti in comune, i Comuni possono con-
 
 cludere contratti fra loro.
+2 La legge precisa le condizioni alle quali tali contratti richiedono l’ap-
+
+provazione degli aventi diritto di voto o del Parlamento.
 
 21
 
-Costituzioni cantonali
-
 131.211
 
-2 La legge precisa le condizioni alle quali tali contratti richiedono l’approvazione degli aventi diritto di voto o del Parlamento.
+Costituzioni cantonali
 
 Art. 92
 Consorzi
@@ -1477,9 +1491,9 @@ gono. La legge disciplina la procedura.
 3 I consorzi intercomunali sono enti autonomi di diritto pubblico. Si
 
 danno uno statuto in cui definiscono i loro compiti e la loro organizzazione.
-4 Lo statuto dei consorzi intercomunali è sottoposto per approvazione
+4 Lo statuto dei consorzi intercomunali richiede l’approvazione del
 
-al Consiglio di Stato, che ne accerta la legalità.
+Consiglio di Stato. Quest’ultimo ne accerta la legalità.
 Art. 93
 Democrazia nei
 consorzi
@@ -1514,6 +1528,7 @@ pubblico.
 4 Prima di assumere un nuovo compito, il Cantone e i Comuni espon-
 
 gono il modo in cui sarà assicurato il finanziamento.
+
 22
 
 131.211
@@ -1554,9 +1569,9 @@ Basi legali
 no delegare a terzi l’adempimento di compiti pubblici. A tal fine, possono istituire organizzazioni di diritto pubblico o privato o partecipare
 a organizzazioni siffatte.
 2 La delega di un compito cantonale avviene per legge.
-3 La delega di un compito comunale il cui adempimento richieda po-
+3 La delega di un compito comunale il cui adempimento richieda poteri
 
-teri d’imperio dev’essere prevista nel regolamento comunale.
+d’imperio dev’essere prevista nel regolamento comunale.
 4 In detti atti normativi devono essere disciplinati:
 
 a.
@@ -1591,9 +1606,9 @@ dotate di un organo di vigilanza tecnicamente qualificato e indipendente dalla d
 
 23
 
-Costituzioni cantonali
-
 131.211
+
+Costituzioni cantonali
 
 2 L’organo di vigilanza controlla periodicamente l’adempimento del
 
@@ -1649,17 +1664,17 @@ insieme, organizzati in modo sicuro, economico e rispettoso dell’ambiente, e a
 3 Il Cantone e i Comuni promuovono il trasporto pubblico delle perso-
 
 ne sull’intero territorio cantonale.
+Art. 105
+Acque
 
 24
+
+1 Il Cantone esercita la sovranità sulle acque.
 
 131.211
 
 Zurigo
 
-Art. 105
-Acque
-
-1 Il Cantone esercita la sovranità sulle acque.
 2 Il Cantone e i Comuni assicurano l’approvvigionamento idrico.
 3 Essi provvedono alla protezione dalle piene e da altri pericoli natura-
 
@@ -1712,20 +1727,21 @@ Aiuto sociale
 1 Il Cantone e i Comuni provvedono affinché le persone che si trovano
 
 Art. 111
-in una situazione di bisogno cui non riescono a far fronte con le pro25
+in una situazione di bisogno cui non riescono a far fronte con le proprie forze trovino un tetto e ricevano mezzi sufficienti ad assicurare la
+loro esistenza.
 
-Costituzioni cantonali
+25
 
 131.211
 
-prie forze trovino un tetto e ricevano mezzi sufficienti ad assicurare la
-loro esistenza.
+Costituzioni cantonali
+
 2 Essi promuovono la riqualificazione professionale e il perfeziona-
 
 mento dei disoccupati e il loro reinserimento nel mondo del lavoro.
 3 Per lottare contro le situazioni di disagio sociale e la povertà, il Can-
 
-tone e i Comuni promuovono misure di autosoccorso.
+tone e i Comuni promuovono misure di autoaiuto.
 Art. 112
 Famiglia,
 giovani e anziani
@@ -1733,8 +1749,8 @@ giovani e anziani
 In collaborazione con i privati, il Cantone e i Comuni:
 a.
 
-sostengono la famiglia in quanto comunità composta di adulti
-e bambini;
+sostengono la famiglia in quanto comunità composta di adulti e
+bambini;
 
 b.
 
@@ -1772,9 +1788,9 @@ ognuno, ne consolidi il senso di responsabilità e socialità e s’impronti
 al pieno sviluppo di ciascuno a livello personale e professionale.
 Art. 116
 
-Scuole pubbliche 1 Il Cantone e i Comuni gestiscono scuole pubbliche che dispensino
+Scuole pubbliche 1 Il Cantone e i Comuni gestiscono scuole pubbliche che dispensino un
 
-un insegnamento di qualità.
+insegnamento di qualità.
 2 Le scuole pubbliche rispettano i valori fondamentali dello Stato de-
 
 mocratico. Sono aconfessionali e apolitiche.
@@ -1831,8 +1847,8 @@ Principi
 stiscono le loro finanze secondo i principi della legalità, della parsimonia e dell’economicità.
 3 Il bilancio di previsione e i conti sono retti dai principi della trasparenza, della comparabilità e della pubblicità.
 4 Nella determinazione delle basi di calcolo di tributi e contributi dello
-Stato è accordata particolare importanza alla promozione di comportamenti compatibili con le esigenze ambientali.
 
+Stato è accordata particolare importanza alla promozione di comportamenti compatibili con le esigenze ambientali.
 Art. 123
 Equilibrio
 finanziario
@@ -1844,9 +1860,10 @@ La legge può obbligare i Comuni a farlo anche a breve termine.
 
 27
 
+131.211
+
 Costituzioni cantonali
 
-131.211
 Art. 124
 Pianificazione
 dei compiti e
@@ -1909,8 +1926,6 @@ Altri tributi
 1 La legge stabilisce i principi per la riscossione di altri tributi.
 2 Essa determina in particolare:
 
-28
-
 a.
 
 la natura e l’oggetto del tributo;
@@ -1923,15 +1938,18 @@ c.
 
 la cerchia dei contribuenti.
 
-131.211
-
-Zurigo
-
 Art. 127
 Perequazione
 finanziaria
 
+28
+
 1 Il Cantone assicura la perequazione finanziaria.
+
+131.211
+
+Zurigo
+
 2 La perequazione finanziaria:
 
 a.
@@ -1951,8 +1969,7 @@ degli oneri
 1 La legge può prevedere che i Comuni che forniscono prestazioni
 
 speciali per un vasto territorio o sopportano oneri particolari ricevano
-dal Cantone o da altri Comuni un’adeguata compensazione tenuto
-conto della loro capacità finanziaria.
+dal Cantone o da altri Comuni un’adeguata compensazione tenuto conto della loro capacità finanziaria.
 2 I Comuni che finanziano o ricevono tali compensazioni hanno diritto
 
 di essere consultati.
@@ -1964,9 +1981,9 @@ finanze
 
 Consiglio di Stato e al Gran Consiglio.
 2 Il Controllo delle finanze è indipendente.
-3 Il Gran Consiglio ne nomina la direzione su proposta del Consiglio
+3 Il Gran Consiglio ne nomina la direzione su proposta del Consiglio di
 
-di Stato.
+Stato.
 4 Le finanze dei Comuni e delle altre organizzazioni di diritto pubblico
 
 sono controllate da organi specializzati indipendenti.
@@ -1997,15 +2014,17 @@ a.
 in un atto normativo sottoposto a referendum obbligatorio e
 conforme ai principi legalitari e democratici, il diritto di voto
 per quanto concerne i loro affari interni;
-29
 
-Costituzioni cantonali
-
-131.211
 b.
 
 la competenza per la costituzione di nuove parrocchie, nonché
 per l’aggregazione o lo scioglimento di parrocchie esistenti.
+
+29
+
+131.211
+
+Costituzioni cantonali
 
 3 La legge disciplina:
 
@@ -2041,11 +2060,9 @@ liberale («Jüdische Liberale Gemeinde»).
 2 Queste comunità disciplinano la partecipazione dei loro membri con-
 
 formemente ai principi legalitari e democratici.
-Nel rispetto dell’autonomia che il diritto costituzionale garantisce
+3 Nel rispetto dell’autonomia che il diritto costituzionale garantisce
+
 alle comunità religiose, la legge disciplina:
-
-3
-
 a.
 
 gli effetti del riconoscimento;
@@ -2068,22 +2085,22 @@ Art. 133
 Revisione
 parziale
 
-30
-
 In caso di revisione parziale della Costituzione, dev’essere rispettata
 l’unità della materia.
+
+Revisione totale
+
+1 La decisione di procedere alla revisione totale della Costituzione
+
+Art. 134
+spetta al Popolo sulla base di un’iniziativa popolare o di una decisione
+del Gran Consiglio.
+30
 
 131.211
 
 Zurigo
 
-Art. 134
-Revisione totale
-
-1 La decisione di procedere alla revisione totale della Costituzione
-
-spetta al Popolo sulla base di un’iniziativa popolare o di una decisione
-del Gran Consiglio.
 2 Nella stessa occasione, il Popolo decide se il progetto di nuova Co-
 
 stituzione dev’essere elaborato dal Gran Consiglio o da una Costituente eletta dal Popolo.
@@ -2141,27 +2158,27 @@ d’iniziativa
 
 presente Costituzione sono sottoposte al voto del Popolo nei termini
 previsti dal diritto anteriore.
-
-31
-
-Costituzioni cantonali
-
-131.211
-
 2 Se il termine per la raccolta delle firme per un’iniziativa popolare sta
 
 già decorrendo all’entrata in vigore della presente Costituzione, l’iniziativa sottostà al nuovo diritto.
-Art. 140
+
+31
+
+131.211
+
+Costituzioni cantonali
+
 Votazioni
 popolari
 
 1 Il referendum contro un progetto che il Gran Consiglio ha adottato
 
+Art. 140
 prima dell’entrata in vigore della presente Costituzione sottostà al diritto anteriore.
 2 Fintanto che un Comune non ha designato l’organo abilitato a soste-
 
-nere un referendum intercomunale ai sensi dell’articolo 33 capoverso
-4, primo periodo, la relativa competenza è dell’Assemblea comunale o
+nere un referendum intercomunale ai sensi dell’articolo 33 capoverso 4
+primo periodo, la relativa competenza è dell’Assemblea comunale o
 del Parlamento comunale.
 Art. 141
 Responsabilità
@@ -2186,31 +2203,32 @@ Comuni
 
 disposizioni del diritto anteriore, vengono aggregati al loro Comune
 politico entro quattro anni a contare dall’entrata in vigore della presente Costituzione.
-2 Entro quattro anni dall’entrata in vigore della presente Costituzione,
+2 Entro quattro anni dall’entrata in vigore della presente Costituzione, i
 
-i Comuni determinano l’importo a partire dal quale una decisione in
+Comuni determinano l’importo a partire dal quale una decisione in
 materia di spese dev’essere sottoposta a una votazione alle urne (art.
 86 cpv. 2).
 Art. 144
 Consorzi
 intercomunali
 
-32
-
 Entro quattro anni dall’entrata in vigore della presente Costituzione, i
 consorzi intercomunali disciplinano nel loro statuto il diritto d’iniziativa e il diritto di referendum ai sensi dell’articolo 93 capoverso 2.
-Sino a tale adeguamento, le votazioni nei consorzi sono rette dal diritto anteriore e dai precedenti statuti consortili.
+Sino a tale adeguamento, le votazioni nei consorzi sono rette dal diritto
+anteriore e dai precedenti statuti consortili.
 
-131.211
-
-Zurigo
-
-Art. 145
 Chiese
 
 1 Le prestazioni dello Stato agli enti ecclesiastici fondate su titoli giu-
 
+Art. 145
 ridici storici rimangono garantite sino all’entrata in vigore della nuova
+
+32
+
+Zurigo
+
+131.211
 regolamentazione legale. La nuova regolamentazione di queste prestazioni si impronta al loro volume globale attuale.
 2 Sino all’entrata in vigore della nuova regolamentazione del diritto di
 
@@ -2226,410 +2244,1118 @@ tenze in materia di creazione di nuove parrocchie, nonché di aggregazione e sci
 
 Costituzioni cantonali
 
-Indice
-Capitolo 1: Fondamenti
-Cantone di Zurigo
-Principi legalitari
-Divisione dei poteri
-Collaborazione
-Sussidiarietà
-Sviluppo sostenibile
-Dialogo
-Innovazione
-
-Art. 1
-Art. 2
-Art. 3
-Art. 4
-Art. 5
-Art. 6
-Art. 7
-Art. 8
-
-Capitolo 2: Diritti fondamentali
-Tutela della dignità umana
-Garanzia dei diritti fondamentali
-Uguaglianza giuridica
-Lingua dei segni
-Forme di convivenza
-Diritto alla formazione
-Libertà scolastica
-Diritto di petizione
-Accesso ai documenti ufficiali
-Garanzie procedurali
-
-Art. 9
-Art. 10
-Art. 11
-Art. 12
-Art. 13
-Art. 14
-Art. 15
-Art. 16
-Art. 17
-Art. 18
-
-Capitolo 3: Obiettivi sociali
-Obiettivi sociali
-
-Art. 19
-
-Capitolo 4: Cittadinanza
-Condizioni
-Competenza
-
-Art. 20
-Art. 21
-
-Capitolo 5: Diritti popolari
-A. Diritto di voto
-Diritto di voto
+Indice delle materie
+I numeri indicano gli art. e parti di art. della Costituzione
+Aggregazioni
+– di parrocchie 130, 145
+– modifica dell’effettivo dei Comuni
+84
+Amministrazione
+– controllo del Gran Consiglio sull’
+57
+– difensore civico 81
+– direzione dell’ 70
+Autorità 40 ss
+– altri compiti del Consiglio di Stato
+71
+– attività accessoria delle 45
+– autori dell’iniziativa 24
+– autorità distrettuali 80
+– buona fede 2
+– compiti delle 38
+– controllo delle norme 79
+– difensore civico 81
+– diritto di petizione 16
+– durata delle funzioni delle 41
+– eleggibilità in seno alle 40
+– elezione da parte dall’autorità
+giudiziaria superiore 75
+– emanazione delle ordinanze 38
+– esercizio del potere dello Stato 1
+– giustizia
+– amministrativa 77
+– civile 76
+– penale 76
+– incompatibilità 42
+– iniziativa delle 31
+– legislazione 38
+– organizzazione
+– dei Comuni 87
+– del Consiglio di Stato 65
+– organizzazione delle 38
+– principi legalitari 2
+– pubblicità delle decisioni delle 78
+– responsabilità
+– dei
+– membri delle autorità 47
+– privati incaricati di compiti
+pubblici 47
+– del personale dello Stato 46
+– dello Stato 46
+– suprema autorità
+– direttoriale del Cantone 60
+– esecutiva del Cantone 60
+– trasparenza 49
+– vigilanza delle 94
+Banca cantonale 109
 
 34
 
-Art. 22
+Bilancio
+– competenze
+– finanziari 56
+– finanziarie 68
+– delibera del bilancio di previsione
+56
+– elaborazione di un progetto di 68
+– principi del 122
+Cantone
+– adeguata rappresentanza d’ambo i
+sessi 40
+– altre comunità religiose 131
+– altri compiti
+– del Consiglio di Stato 74
+– diritti politici in materia 22
+– e competenze del Gran Consiglio 59
+– attività
+– accessoria delle autorità 45
+– accessorie 63
+– autonomia
+– comunale 85
+– dei Comuni 1
+– circondario elettorale 62, 82
+– cittadinanza cantonale 20
+– conferimento della 21
+– collaborazione con
+– gli altri Cantoni 4
+– i Comuni 4
+– l’estero 4
+– la Confederazione 4
+– collaborazione
+– intercantonale 69
+– intercomunale 90 ss
+– Consorzi intercomunali 92
+– Democrazia nei consorzi 93
+– contratti di 91
+– principi della 90
+– competenze
+– finanziarie del Gran Consiglio
+65
+– normativa del Gran Consiglio
+54
+– compiti del 100 ss
+– acque 105
+– agricoltura 108
+– alloggio 110, 111
+– anziani 112
+– assetto territoriale 101
+– Banca cantonale 109
+– cultura 12
+– economia 107
+– energia 106
+– famiglia 112
 
 131.211
 
 Zurigo
 
-B. Diritto d’iniziativa
-Oggetto dell’iniziativa
-Autori dell’iniziativa
-Forma dell’iniziativa
-Esame preliminare dell’iniziativa popolare
-Riuscita formale dell’iniziativa popolare
-Validità
-Procedura in caso di iniziative popolari
-Controprogetto a un’iniziativa popolare
-Iniziativa delle autorità e iniziativa individuale; procedura
+– formazione professionale 11
+– giovani 112
+– integrazione 114
+– lavoro 107
+– ordine pubblico 100
+– perfezionamento professionale
+119
+– protezione del patrimonio 103
+– protezione dell’ambiente 10
+– protezione della natura 103
+– pubblica educazione 115
+– sanità 113
+– scuole private 117
+– scuole pubbliche 116
+– scuole universitarie 118
+– sicurezza 100
+– silvicoltura 108
+– sport 121
+– trasporti 104
+– compiti pubblici 95
+– adempimento decentralizzato
+dei compiti 96
+– controllo
+– delle norme 79
+– parlamentare 57
+– delega di compiti pubblici da parte
+del 98
+– deposito di un’iniziativa in sede
+federale da parte del 23
+– dialogo tra le
+– culture 7
+– diverse
+– concezioni filosofiche 7
+– religioni 7
+– difensore civico 81
+– direzione dell’amministrazione 70
+– diritto di voto in materia 22
+– disposizioni transitorie della
+costituzione 135 ss
+– eleggibilità 40
+– elezione 51
+– dei membri
+– dei tribunali 75
+– supplenti dei tribunali 75
+– del Consiglio degli Stati 82
+– enti ecclesiastici 130
+– alta vigilanza sugli 130
+– finanze 122 ss
+– altri tributi 126
+– compensazione degli oneri 128
+– controllo delle 129
+– equilibrio finanziario 123
+– imposte 125
+– perequazione finanziaria 127
+– pianificazione dei compiti e
+pianificazione finanziaria 124
+– principi 122
+– garanzia dei diritti fondamentali 10
+– immunità 44
 
-Art. 23
-Art. 24
-Art. 25
-Art. 26
-Art. 27
-Art. 28
-Art. 30
-Art. 31
+– impegno politico democratico 39
+– incompatibilità 42
+– legislazione cantonale 38
+– modifica dell’effettivo dei Comuni
+84
+– obiettivi sociali 19
+– perequazione finanziaria 127
+– preparazione dei giovani 39
+– principi dell’organizzazione giudiziaria 74
+– promozione della parità dei sessi 11
+– rapporti di lavoro del personale
+dello 47
+– referendum
+– facoltativo 33
+– obbligatorio 32
+– responsabilità dello Stato 46
+– riconoscimento di enti ecclesiastici
+130
+– ripartizione dei compiti tra
+– Cantone 97
+– Comuni 97
+– seggi 51
+– Stato sovrano, membro della
+Confederazione Svizzera 1
+– suprema autorità
+– direttoriale del 60
+– esecutiva del 60
+– sussidiarietà 5
+– sviluppo sostenibile 6
+– tipi di Comuni e compiti 83
+– trattati intercantonali 32, 33
+– tribunali
+– compiti dei 73
+– statuto dei 73
+– uguaglianza giuridica 11
+– vigilanza 94
+Chiesa (e)
+– Chiesa
+– cattolica romana 130
+– evangelica riformata 130
+– ed altre comunità religiose 130
+– riconoscimento come enti autonomi
+di diritto pubblico 130
+Cittadinanza 20 ss
+– acquisto della 20
+– competenza per conferire la 21
+– condizioni della cittadinanza
+cantonale 20
+– perdita della 20
+Commissione (i)
+– adeguata rappresentanza dei sessi
+nelle commissioni
+– cantonali 40
+– comunali 40
+– collaborazione
+– intercantonale 69
+– internazionale 69
 
-C. Votazioni popolari
-Referendum obbligatorio
-Referendum facoltativo
-Votazioni parziali e votazioni su varianti
-Referendum con controprogetto popolare
-Testi concorrenti
-Legislazione di urgenza
-
-Art. 32
-Art. 33
-Art. 34
-Art. 35
-Art. 36
-Art. 37
-
-D. Legislazione
-Legislazione
-
-Art. 38
-
-E. Impegno democratico
-Impegno democratico
-
-Art. 39
-
-Capitolo 6: Autorità
-A. Disposizioni generali
-Eleggibilità
-Durata delle funzioni
-Incompatibilità
-Astensione
-Immunità
-Attività accessoria delle autorità
-Responsabilità dello Stato
-Rapporti di lavoro e responsabilità
-
-Art. 40
-Art. 41
-Art. 42
-Art. 43
-Art. 44
-Art. 45
-Art. 46
-Art. 47
 35
 
 131.211
 
-Lingua ufficiale
-Trasparenza
-
 Costituzioni cantonali
 
-Art. 48
-Art. 49
+– delega di certi compiti da parte di
+Comuni a 88
+– elezione dei
+– membri dei tribunali 75
+– membri supplenti dei tribunali
+75
+Compiti 100 ss
+– adempimento
+– decentralizzato dei 96
+– dei 99
+– di compiti in comune 90, 92
+– altri compiti del Consiglio di Stato
+71
+– assunzione dei compiti d’interesse
+pubblico 5
+– astensione 43
+– autorità distrettuali 80
+– compiti 100 ss
+– acque 105
+– agricoltura 108
+– alloggio 110, 111
+– anziani 112
+– assetto territoriale 101
+– Banca cantonale 109
+– cultura 120
+– economia 107
+– energia 106
+– famiglia 112
+– formazione professionale 119
+– giovani 112
+– integrazione 114
+– lavoro 107
+– ordine pubblico 100
+– perfezionamento professionale
+119
+– protezione del patrimonio 103
+– protezione dell’ambiente 102
+– protezione della natura 103
+– pubblica educazione 115
+– sanità 11
+– scuole private 117
+– scuole pubbliche 11
+– scuole universitarie 118
+– sicurezza 100
+– silvicoltura 10
+– sport 121
+– trasporti 104
+– compiti pubblici
+– degli altri enti incaricati di 95
+– del
+– Cantone 95
+– Comuni 95
+– consorzi intercomunali 92
+– contratti di collaborazione 91
+– controllo parlamentare su altri enti
+incaricati di 57
+– dei Comuni 83
+– dei tribunali 73
+– del Cantone 38
 
-B. Gran Consiglio
-Funzione e composizione
-Elezione
-Indipendenza dei deputati
-Pubblicità dei dibattiti
-Competenze normativa
-Pianificazione
-Competenze finanziarie
-Controllo parlamentare
-Elezioni
-Altri compiti e competenze
-
-Art. 50
-Art. 51
-Art. 52
-Art. 53
-Art. 54
-Art. 55
-Art. 56
-Art. 57
-Art. 58
-Art. 59
-
-C. Consiglio di Stato
-Funzione
-Composizione
-Elezione
-Attività accessorie
-Statuto nel Gran Consiglio
-Organizzazione
-Pianificazione
-Partecipazione all’attività legislativa
-Competenze finanziarie
-Collaborazione intercantonale e internazionale
-Direzione dell’amministrazione
-Altri compiti
-Situazioni di emergenza
-
-Art. 60
-Art. 61
-Art. 62
-Art. 63
-Art. 64
-Art. 65
-Art. 66
-Art. 67
-Art. 68
-Art. 69
-Art. 70
-Art. 71
-Art. 72
-
-D. Giustizia
-Compiti e statuto dei tribunali
-Principi dell’organizzazione giudiziaria
-Elezione
-Giustizia civile e giustizia penale
 36
 
-Art. 73
-Art. 74
-Art. 75
-Art. 76
+– delega
+– di 38, 98
+– di certi 88
+– delle autorità 38
+– difensore civico 81
+– perequazione finanziaria 127
+– pianificazione dei 55. 124
+– presentazione della domanda di
+referendum 59
+– pubblici 95
+– responsabilità
+– dei privati incaricati di compiti
+pubblici 47
+– dello Stato 46
+– ripartizione dei 97
+– sussidiarietà 5
+– vigilanza 94
+– vigilanza sugli altri enti incaricati
+di 70
+Comune (i) 83 ss
+– adeguata rappresentanza d’ambo i
+sessi 40
+– adempimento dei compiti in comune 90
+– altri compiti del Consiglio di Stato
+71
+– attività accessoria delle autorità 45
+– autonomia 85
+– cittadinanza comunale 20
+– collaborazione con il Cantone 4
+– collaborazione intercomunale 90 ss
+– compensazione degli oneri 128
+– competenza per conferire la cittadinanza del 21
+– compiti 100 ss
+– acque 105
+– agricoltura 108
+– alloggio 110, 111
+– anziani 112
+– assetto territoriale 101
+– Banca cantonale 109
+– cultura 120
+– economia 107
+– energia 106
+– famiglia 112
+– formazione professionale 119
+– giovani 112
+– integrazione 114
+– lavoro 107
+– ordine pubblico 100
+– perfezionamento professionale
+119
+– protezione del patrimonio 103
+– protezione dell’ambiente 102
+– protezione della natura 103
+– pubblica educazione 115
+– sanità 113
+– scuole private 117
+– scuole pubbliche 11
 
 131.211
 
 Zurigo
 
-Giustizia amministrativa
-Pubblicità delle decisioni
-Controllo delle norme
+– scuole universitarie 118
+– sicurezza 100
+– silvicoltura 108
+– sport 121
+– trasporti 104
+– compiti
+– del 83
+– pubblici 95
+– consorzi intercomunali 92
+– contratti di collaborazione 91
+– controllo delle
+– finanze 129
+– norme 79
+– delega
+– ai Comuni di 38
+– di compiti pubblici 98
+– democrazia nei consorzi 93
+– dialogo tra le culture 7
+– difensore civico 81
+– diritti popolari a livello 86
+– diritto di voto 22
+– equilibrio finanziario 123
+– impegno democratico 39
+– modifica dell’effettivo 84
+– obiettivi sociali 19
+– organizzazione dei 87
+– perequazione finanziaria 127
+– pianificazione
+– dei compiti 124
+– finanziaria 124
+– quartieri e altre suddivisioni dei 88
+– rapporti di lavoro del personale dei
+47
+– referendum facoltativo 33
+– regolamento 89
+– responsabilità dello Stato 46
+– riconoscimento dell’autonomia dei
+1
+– ripartizione dei compiti tra
+– Cantone 97
+– Comuni 97
+– sana gestione finanziaria 122
+– sussidiarietà 5
+– sviluppo sostenibile 6
+– tipi di 83
+– uguaglianza giuridica 11
+– vigilanza sui 94
+Comunità religiose 130 ss
+– altre 131
+Confederazione
+– altri compiti del Consiglio di Stato
+71
+– collaborazione del Cantone con la 4
+– giustizia
+– civile 76
+– giustizia penale 76
+– membro della 1
+– referendum facoltativo 33
+– tipi di Comuni 83
 
-Art. 77
-Art. 78
-Art. 79
+Consiglio degli Stati 82
+Consiglio di Stato 60 ss
+– altri compiti del 71
+– attività accessorie dei membri del
+63
+– autorità collegiale 65
+– collaborazione
+– intercantonale 69
+– internazionale 69
+– competenze finanziarie 68
+– del Gran Consiglio 56
+– normativa 54
+– composizione del 61
+– consorzi intercomunali 92
+– controllo delle finanze 129
+– direzione dell’amministrazione 70
+– domande di grazia 59
+– eleggibilità al 40
+– elezione dei membri del 62
+– immunità dei membri del 44
+– incompatibilità dei membri del 42
+– iniziativa
+– delle autorità 31
+– individuale 31
+– organizzazione del 65
+– partecipazione all’attività legislativa 67
+– pianificazione 66
+– regolamento comunale 89
+– ripartizione dei compiti tra
+– Cantone 97
+– Comuni 97
+– situazioni di emergenza 72
+– statuto nel 64
+– suprema autorità direttoriale
+– del Cantone 60
+– esecutiva del Cantone 60
+– vigilanza 94
+– sugli enti incaricati di compiti
+pubblici 70
+Consiglio Nazionale
+– elezione dei deputati al 82
+Consorzio (i)
+– democrazia nei 92
+– enti autonomi di diritto pubblico 92
+– intercomunali 92
+– organizzazione dei 92
+– raggruppamento in 92
+– statuto dei 92
+Corpo elettorale
+– organi dei Comuni 87
+Costituente
+– revisione totale della Costituzione
+134
+Costituzione
+– altri compiti del Consiglio di Stato
+71
 
-E. Altre autorità
-Autorità distrettuali
-Difensore civico
-Consiglio degli Stati
-
-Art. 80
-Art. 81
-Art. 82
-
-Capitolo 7: Comuni
-A. Disposizioni generali
-Tipi di Comuni e compiti
-Modifica dell’effettivo
-Autonomia comunale
-Diritti popolari a livello comunale
-Organizzazione dei Comuni
-Quartieri e altre suddivisioni
-Regolamento comunale
-
-Art. 83
-Art. 84
-Art. 85
-Art. 86
-Art. 87
-Art. 88
-Art. 89
-
-B. Collaborazione intercomunale
-Principi
-Contratti di collaborazione
-Consorzi intercomunali
-Democrazia nei consorzi
-
-Art. 90
-Art. 91
-Art. 92
-Art. 93
-
-C. Vigilanza
-Vigilanza
-
-Art. 94
-
-Capitolo 8: Compiti pubblici
-A. Disposizioni generali
-Principi
-Adempimento decentralizzato dei compiti
-Ripartizione dei compiti tra Cantone e Comuni
-
-Art. 95
-Art. 96
-Art. 97
-
-B. Delega di compiti pubblici
-Basi legali
-
-Art. 98
 37
 
 131.211
 
 Costituzioni cantonali
 
-Controllo
+– autorità abilitate a emanare ordinanze 38
+– cantonale
+– garanzia dei diritti fondamentali
+10
+– obiettivi sociali 19
+– revisione parziale della 23
+– totale della 23
+– controllo delle norme 79
+– diritti
+– fondamentali 10
+– popolari a livello comunale 86
+– enti ecclesiastici 130
+– federale
+– garanzia dei diritti fondamentali
+10
+– obiettivi sociali 19
+– funzione del
+– Consiglio di Stato 60
+– Gran Consiglio 50
+– iniziativa per la revisione totale
+della 25
+– obiettivi sociali 19
+– progetti di revisione della 54
+– revisione
+– della Costituzione cantonale
+132
+– parziale della 23
+– totale della 23
+Dignità umana
+– tutela della 9
+Diritto (i)
+– attività accessorie dei membri del
+Consiglio di Stato 63
+– autonomia comunale 85
+– autorità distrettuali 80
+– cittadinanza 20
+– compensazione degli oneri 128
+– competenze normativa del Competenze normativa 54
+– condizioni per
+– l’acquisto della cittadinanza
+– cantonale 20
+– comunale 20
+– la perdita della cittadinanza
+– cantonale 20
+– comunale 20
+– conferimento della cittadinanza
+comunale 21
+– Consiglio degli Stati 82
+– consorzi intercomunali 92
+– contratti di collaborazione 91
+– controllo
+– della delega di compiti pubblici
+99
+– delle finanze 129
+– delle norme 79
+– parlamentare 57
+– delega di compiti pubblici 98
 
-Art. 99
-
-C. Compiti
-Sicurezza e ordine pubblici
-Assetto territoriale
-Protezione dell’ambiente
-Protezione della natura e del patrimonio
-Trasporti
-Acque
-Energia
-Economia e lavoro
-Agricoltura e silvicoltura
-Banca cantonale
-Alloggio
-Aiuto sociale
-Famiglia, giovani e anziani
-Sanità
-Integrazione
-Pubblica educazione
-Scuole pubbliche
-Scuole private
-Scuole universitarie
-Formazione professionale e perfezionamento
-Cultura
-Sport
-
-Art. 100
-Art. 101
-Art. 102
-Art. 103
-Art. 104
-Art. 105
-Art. 106
-Art. 107
-Art. 108
-Art. 109
-Art. 110
-Art. 111
-Art. 112
-Art. 113
-Art. 114
-Art. 115
-Art. 116
-Art. 117
-Art. 118
-Art. 119
-Art. 120
-Art. 121
-
-Capitolo 9: Finanze
-Principi
-Equilibrio finanziario
-Pianificazione dei compiti e pianificazione finanziaria
-Imposte
-Altri tributi
-Perequazione finanziaria
-Compensazione degli oneri
 38
 
-Art. 122
-Art. 123
-Art. 124
-Art. 125
-Art. 126
-Art. 127
-Art. 128
+– democrazia nei consorzi 93
+– di proposta nei dibattiti del Gran
+Consiglio 64
+– eleggibilità 40
+– enti ecclesiastici 130
+– esercizio
+– del potere dello Stato 1
+– in modo illimitato del potere
+statuale 3
+– incontrollato del potere statuale
+3
+– finanze 122
+– fondamentali 9 ss
+– accesso ai documenti ufficiali
+17
+– dignità umana è intangibile 9
+– diritto alla formazione 14
+– diritto di petizione 16
+– forme di convivenza 13
+– garanzie procedurali 18
+– libertà scolastica 15
+– lingua dei segni 12
+– uguaglianza giuridica 11
+– funzione del Gran Consiglio 50
+– giustizia
+– amministrativa 77
+– civile 76
+– penale 76
+– popolari 22 ss
+– diritto d’iniziativa 23 ss
+– diritto di voto 22
+– impegno democratico 39
+– legislazione 38 ss
+– votazioni popolari 32 ss
+– referendum facoltativo 33
+– referendum obbligatorio 32
+– popolari a livello comunale 86
+– quale
+– fondamento dell’attività dello
+Stato 2
+– limite dell’attività dello Stato 2
+– rapporti di lavoro del personale
+– dei Comuni 47
+– dello Stato 47
+– regolamento comunale 89
+– responsabilità dello Stato 46
+– soggettivi 19
+– tipi di Comuni 83
+Disposizioni transitorie 135 ss
+Divisione dei poteri
+– principio della 3
+Durata
+– dei
+– pastori 130
+– parroci 130
+– delle funzioni 41 del
+– presidente del Consiglio di Stato 61
 
 131.211
 
 Zurigo
 
-Controllo delle finanze
+– vicepresidente del Consiglio di
+Stato 61
+Eleggibilità
+– ai tribunali cantonali supremi 40
+– al
+– Consiglio
+– degli Stati 40
+– di Stato 40
+– Gran Consiglio 40
+– in seno alle altre autorità 40
+Elezioni
+– degli organi del Gran Consiglio 58
+– dei
+– deputati al Consiglio degli Stati
+82
+– membri
+– dei tribunali la cui competenza si estenda all’insieme
+del territorio cantonale 75
+– del Consiglio di Stato 62
+Gran Consiglio 51
+– supplenti dei tribunali la cui
+competenza si estenda
+all’insieme del territorio cantonale 75
+– preparazione delle 71
+Giudice/i
+– durata delle funzioni dei giudici 41
+Garanzia
+– dei diritti fondamentali 10
+– procedurali 18
+Gran Consiglio 50 ss
+– altri compiti
+– del Consiglio di Stato 71
+– e competenze del 59
+– attività accessorie 63
+– collaborazione
+– intercantonale 69
+– internazionale 69
+– competenze finanziarie del 56
+– composizione del 50
+– controllo
+– delle finanze 129
+– parlamentare del 57
+– controprogetto a un’iniziativa
+popolare 30
+– definizione
+– degli obiettivi della politica governativa 66
+– dei mezzi della politica governativa 66
+– dichiarazione di non-validità delle
+iniziative popolari 28
+– direzione dell’amministrazione 70
+– eleggibilità del 40
+– elezione
+– dei membri
+– del Consiglio di Stato 62
 
-Art. 129
-
-Capitolo 10: Chiese e altre comunità religiose
-Enti ecclesiastici
-Altre comunità religiose
-
-Art. 130
-Art. 131
-
-Capitolo 11: Revisione della Costituzione cantonale
-Principi
-Revisione parziale
-Revisione totale
-
-Art. 132
-Art. 133
-Art. 134
-
-Capitolo 12: Disposizioni transitorie
-Entrata in vigore
-Attuazione della Costituzione
-Ultrattività parziale del diritto anteriore
-Diritti fondamentali e procedura giudiziaria
-Diritto d’iniziativa
-Votazioni popolari
-Responsabilità causale dei privati
-Autorità
-Comuni
-Consorzi intercomunali
-Chiese
-
-Art. 135
-Art. 136
-Art. 137
-Art. 138
-Art. 139
-Art. 140
-Art. 141
-Art. 142
-Art. 143
-Art. 144
-Art. 145
+– dei tribunali la cui competenza si estenda all’insieme
+del territorio cantonale 75
+– supplenti dei tribunali la cui
+competenza si estenda
+all’insieme del territorio cantonale 75
+– da parte del 58
+– esecuzione di
+– decisioni 60
+– ordinanze del 60
+– forma dell’iniziativa 25
+– funzione del 50
+– immunità de membri del 44
+– incompatibilità de membri del 42
+– indipendenza dei deputati del 52
+– iniziativa
+– delle autorità 31
+– individuale 31
+– legislazione di urgenza 37
+– nomina del difensore civico 81
+– oggetto dell’iniziativa 23
+– pianificazione 55
+– procedura in caso di iniziative
+popolari in forma di proposta generica 29
+– pubblicità dei dibattiti del 53
+– referendum
+– facoltativo 33
+– obbligatorio 32
+– revisione totale della Costituzione
+134
+– situazioni di emergenza 72
+– statuto dei membri del Consiglio di
+Stato nel 64
+– votazioni
+– parziali 34
+– su varianti 34
+Imposta (e) 125
+– competenze finanziarie del Gran
+Consiglio 56
+– diritto degli enti ecclesiastici di
+riscuotere le 130
+– legislazione 38
+– referendum obbligatorio 32
+Iniziativa
+– altri compiti del Gran Consiglio 59
+– autori dell’ 24
+– autorità 24
+– individuale 24
+– popolare 24
+– controprogetto a un’ 30
+– delle autorità 31
+– democrazia nei consorzi 93
+– diritti popolari a livello comunale
+86
+– diritto d’ 23 ss
+– esame preliminare dell’ 26
+– forma dell’ 25
 
 39
 
 131.211
 
+Costituzioni cantonali
+
+– individuale 31
+– procedura in caso di 29
+– revisione totale della Costituzione
+134
+– riuscita formale dell’ 27
+– salvaguardia dello spirito d’ 125
+– validità dell’ 28
+Istruzione
+– indipendenza dei deputati 52
+– membri del Gran Consiglio votano
+senza 52
+– pari diritto di accedere all’ 11
+Interesse pubblico
+– attività dello Stato 2
+– compiti di 5
+– principi legalitari 2
+– scuole private 117
+– sostegno delle scuole private 117
+– sussidiarietà 5
+Legge/i
+– adempimento decentralizzato dei
+compiti 96
+– altre comunità religiose 131
+– altri compiti
+– del Consiglio di Stato 71
+– del Gran Consiglio 59
+– astensione 43
+– autorità distrettuali 80
+– Chiese 145
+– compensazione degli oneri 128
+– competenze normativa del Gran
+Consiglio 54
+– compiti dei tribunali 73
+– conferimento della cittadinanza
+cantonale 21
+– consorzi intercomunali 92
+– contratti di collaborazione 91
+– controllo
+– delle norme 79
+– parlamentare 57
+– delega di compiti pubblici 98
+– difensore civico 81
+– direzione da parte del Consiglio di
+Stato dell’amministrazione 70
+– diritti popolari a livello comunale
+86
+– eleggibilità 40
+– enti ecclesiastici 130
+– equilibrio finanziario 123
+– funzione del
+– Consiglio di Stato 60
+– Gran Consiglio 50
+– giustizia
+– amministrativa 77
+– civile 76
+– penale 76
+– imposte 125
+– incompatibilità 42
+
 40
+
+– legislazione 38
+– di urgenza 37
+– modifica dell’effettivo dei Comuni
+84
+– oggetto dell’iniziativa 23
+– organi dei Comuni 87
+– partecipazione del Consiglio di
+Stato all’attività legislativa 67
+– referendum
+– facoltativo 33
+– obbligatorio 32
+– responsabilità
+– del Cantone 47
+– dello Stato 46
+– nei confronti dei Comuni 47
+– uguaglianza giuridica dinanzi alla
+11
+Libertà
+– autonomia comunale 85
+– lingua dei segni 12
+– linguistica 12
+– scolastica 15
+Lingua
+– cittadinanza cantonale 20
+– dei segni 12
+– nozioni sufficienti della lingua
+tedesca 20
+– ufficiale 51
+– uguaglianza giuridica 11
+Maggioritario
+– elezione popolare dei
+– membri del Consiglio di Stato
+62
+– deputati al Consiglio degli Stati
+82
+– sistema 62
+Municipio
+– organi dei Comuni 87
+– organizzazione dei Comuni 87
+Nomine
+– dei
+– parroci 130
+– pastori 130
+– del
+– Controllo delle finanze 129
+– difensore civico 81
+Ordinanza/e
+– funzione del Consiglio di Stato 60
+– legislazione 38
+– partecipazione del Consiglio di
+Stato all’attività legislativa 67
+– situazioni di emergenza 72
+Ordine pubblico
+– assicurazione dell’ 100
+– mantenimento da parte del Consiglio di Stato dell’ 71
+
+131.211
+
+Zurigo
+
+Organizzazione/i
+– consorzi intercomunali 92
+– degli enti ecclesiastici 130
+– dei Comuni 87
+– del Consiglio di Stato 65
+– direzione dell’amministrazione 70
+– giudiziaria 74
+– legislazione 38
+– regolamento comunale 89
+Partiti
+– democrazia 39
+– formazione dell’opinione 39
+– impegno democratico 39
+Perequazione finanziaria
+– a carico del
+– cantone 127
+– comune 127
+– assicurazione cantonale della 127
+– competenze finanziarie 56
+– Gran Consiglio 56
+Petizione
+– diritto di 16
+– esame delle 16
+Popolo
+– competenze normativa del Gran
+Consiglio 54
+– controllo delle norme 79
+– diritti popolari 22 ss
+– diritto d’iniziativa 23 ss
+– diritto di voto 22
+– impegno democratico 39
+– legislazione 38 ss
+– diritti popolari a livello
+– comunale 86
+– consorzi intercomunali 93
+– diritto d’iniziativa 139
+– elezione
+– dei due deputati al Consiglio
+degli Stati 82
+– dei membri degli altri tribunali
+75
+– del Consiglio di Stato 62
+– del Gran Consiglio 51
+– integrazione 114
+– popolo 1
+– revisione della Costituzione cantonale 132 ss
+– totale 134
+– votazioni popolari 140
+Progetto
+– competenze
+– finanziarie del Consiglio di Stato 68
+– normativa del Gran Consiglio
+54
+– conseguenze a lungo termine dei 67
+
+–
+
+controprogetto a un’iniziativa
+popolare 30
+– delibera del Gran Consiglio su 59
+– di nuova Costituzione 134
+– di revisione costituzionale 132
+– forma dell’iniziativa 25
+– parere del Consiglio di Stato sui
+progetti che la Confederazione
+pone in consultazione 71
+– procedura in caso di iniziative
+popolari 29
+– progetti di collaborazione a livello
+– intercantonale 69
+– internazionale 69
+– referendum
+– contro un 140
+– facoltativo 33 obbligatorio 32
+– variante 34
+Proposta generica
+– forma dell’iniziativa 25
+– procedura in caso di iniziative
+popolari 29
+Proporzionale
+– elezione dei membri del Gran
+Consiglio 51
+Proprietà
+– promozione dell’accesso alla 110
+Pubblicità
+– dei conti
+– dei Comuni 122
+– del Cantone 122
+– dei dibattiti del Gran Consiglio 53
+– del bilancio di previsione
+– dei Comuni 122
+– del Cantone 122
+– delle decisioni delle autorità
+giudiziarie 78
+Referendum
+– delibera del Gran Consiglio di
+progetti sottostanti al 59
+– diritti popolari a livello comunale
+86
+– diritto, nei consorzi, di 93
+– enti ecclesiastici 130
+– legislazione di urgenza 37
+– oggetto dell’iniziativa 23
+– presentazione, da parte del Gran
+Consiglio, di domanda di 59
+– referendum facoltativo 33 obbligatorio 32
+Responsabilità
+– causale dei privati 141
+– dei Comuni 46
+– dei privati che adempiono compiti
+pubblici 46
+– del Cantone 46
+
+41
+
+131.211
+
+Costituzioni cantonali
+
+– delle organizzazioni di diritto
+pubblico 46
+– dello Stato 46
+– immunità dei membri de
+– Consiglio di Stato 44
+– Gran Consiglio 44
+– impegno democratico 39
+– individuale e collettiva 1
+– nei confronti
+– dei Comuni 47
+– del Cantone 47
+– oggettiva 46
+– per i danni causati
+– agendo illecitamente
+nell’esercizio delle funzioni
+46
+– per indebita omissione
+nell’esercizio delle funzioni
+46
+– pubblica educazione 115
+– sviluppo sostenibile 6
+Revisione della Costituzione
+– competenze normativa del Gran
+Consiglio 54
+– della Costituzione cantonale 132
+Scuola (e)
+– compiti nei settori della 83
+– universitarie 118
+– private 117
+– pubbliche 116
+Sede
+– deposito, da parte del Cantone, di
+un’iniziativa in sede federale 23
+– presentazione, da parte del Gran
+Consiglio, di una domanda di referendum in sede federale 59
+Sesso
+– discriminazione a causa del 11
+– uguaglianza giuridica 11
+Sistema
+– educativo 115
+– elezione dei
+– deputati al Consiglio degli Stati
+82
+– membri del
+– Consiglio di Stato 62
+– Gran Consiglio 51
+– maggioritario 62
+– proporzionale 51
+– sanitario 113
+Territorio
+– assetto del 101
+– compensazione degli oneri 128
+– democrazia nei consorzi 93
+– elezione dei
+– deputati al Consiglio degli Stati
+82
+
+42
+
+– membri del Consiglio di Stato
+62
+– suddivisione del 96
+– trasporto pubblico delle persone
+104
+Tribunale (i)
+– compiti dei 73
+– controllo
+– delle norme 79
+– parlamentare sui 57
+– eleggibilità 40
+– elezione dei
+– membri dei 75
+– membri supplenti dei 75
+– giustizia 73 ss
+– giustizia
+– amministrativa 77
+– civile 76
+– penale 76
+– immunità 44
+– incompatibilità 42
+– principi dell’organizzazione giudiziaria 74
+– statuto dei 73
+Uguaglianza
+– giuridica 11
+Vigilanza
+– base legale per la delega dei compiti 98
+– del Consiglio di Stato 94
+– delle autorità distrettuali 80, 94
+– in caso di adempiono compiti
+pubblici nell’ambito di un mandato di prestazioni 99
+– sugli enti ecclesiastici 130
+– sulle
+– comunità religiose 131
+– scuole private 117
+Votazioni
+– consorzi intercomunali 144
+– controprogetto a un’iniziativa
+popolare 30
+– diritti popolari a livello comunale
+86
+– iniziative popolari 29
+– legislazione di urgenza 37
+– parziali e su varianti 34
+– popolari 32 ss, 140
+– preparazione del Consiglio di Stato
+delle 71
+– referendum facoltativo 33
+– richiesta di 33
+Voto
+– adozione del regolamento comunale 89
+– autori dell’iniziativa 24
+– autorità distrettuali 80
+– chiese 145
+
+131.211
+
+Zurigo
+
+– contratti di collaborazione 91
+– dei membri del Consiglio di Stato
+64
+– democrazia nei consorzi 93
+– diritti popolari a livello comunale
+86
+– diritto di 22 ss
+– eleggibilità 40
+– enti ecclesiastici 130
+– esercizio del potere legislativo 50
+– impegno democratico 39
+– iniziative popolari
+– controprogetto 30
+– procedura 29
+– lezione dei deputati al Consiglio
+degli Stati 82
+– modifica dell’effettivo dei Comuni
+83
+– referendum
+– facoltativo 33
+– obbligatorio 32
+– revisione della Costituzione
+cantonale 132
+
+43
+
+131.211
+
+44
 
 Costituzioni cantonali
