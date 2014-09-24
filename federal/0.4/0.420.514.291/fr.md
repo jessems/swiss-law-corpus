@@ -4,8 +4,8 @@ sr: "0.420.514.291"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2274_2274_2274"
 title: "Convention du 11 octobre 1973 portant création du Centre européen pour les prévisions météorologiques à moyen terme (avec annexe)"
 lang: "fr"
-version: "2010-06-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2274_2274_2274/20100606/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2274_2274_2274-20100606-fr-pdf-a.pdf"
+version: "2014-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2274_2274_2274/20140925/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2274_2274_2274-20140925-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Instrument de ratification déposé par la Suisse le 24 avril 1974
 Entrée en vigueur pour la Suisse le 1er novembre 1975
 Amendée à Bruxelles le 22 avril 20051
 
-(Etat le 6 juin 2010)
+(Etat le 25 septembre 2014)
 
 Les Etats parties à la présente Convention,
 reconnaissant que les menaces liées aux conditions atmosphériques, pour la vie, la
@@ -47,9 +47,9 @@ sont convenus de ce qui suit:
 
 RO 1975 2274
 1
-L’amendement à la convention a été approuvé par le Conseil fédéral le 29 nov. 2006.
-La convention dans la présente version amendée est entrée en vigueur pour la Suisse
-le 6 juin 2010 (RO 2010 3125).
+L’amendement à la Conv. a été approuvé par le Conseil fédéral le 29 nov. 2006. La Conv.
+dans la présente version amendée est entrée en vigueur pour la Suisse le 6 juin 2010
+(RO 2010 3125).
 
 1
 
@@ -110,8 +110,8 @@ d)
 
 de mettre à la disposition des Etats membres, sous la forme la plus appropriée, les résultats stipulés en a) et b) et les données mentionnées en c);
 
-Création du Centre européen
-pour les prévisions météorologiques à moyen terme
+Création du Centre européen pour les prévisions
+météorologiques à moyen terme. Conv.
 
 0.420.514.291
 
@@ -225,8 +225,8 @@ b)
 
 statue sur l’adhésion d’Etats, conformément à l’art. 23, et en fixe les conditions, conformément à l’art. 13(3);
 
-Création du Centre européen
-pour les prévisions météorologiques à moyen terme
+Création du Centre européen pour les prévisions
+météorologiques à moyen terme. Conv.
 
 0.420.514.291
 
@@ -398,8 +398,8 @@ l)
 décide du maintien éventuel du droit de vote d’un Etat membre dans le cas
 prévu à l’art. 5(2), l’Etat en cause ne participant pas au vote sur ce point;
 
-Création du Centre européen
-pour les prévisions météorologiques à moyen terme
+Création du Centre européen pour les prévisions
+météorologiques à moyen terme. Conv.
 
 0.420.514.291
 
@@ -524,8 +524,8 @@ mis à la disposition du Centre pour une durée déterminée.
 
 8
 
-Création du Centre européen
-pour les prévisions météorologiques à moyen terme
+Création du Centre européen pour les prévisions
+météorologiques à moyen terme. Conv.
 
 0.420.514.291
 
@@ -627,8 +627,8 @@ années civiles pour lesquelles il existe des statistiques.
 2. Le Conseil, statuant conformément à l’art. 6(3)(h), peut décider de réduire temporairement la contribution d’un Etat membre en raison de circonstances spéciales à
 10
 
-Création du Centre européen
-pour les prévisions météorologiques à moyen terme
+Création du Centre européen pour les prévisions
+météorologiques à moyen terme. Conv.
 
 0.420.514.291
 
@@ -719,8 +719,8 @@ justice, à la requête de l’une des Parties.
 
 12
 
-Création du Centre européen
-pour les prévisions météorologiques à moyen terme
+Création du Centre européen pour les prévisions
+météorologiques à moyen terme. Conv.
 
 0.420.514.291
 
@@ -814,8 +814,8 @@ conformément à l’art. 6(1)(b).
 
 14
 
-Création du Centre européen
-pour les prévisions météorologiques à moyen terme
+Création du Centre européen pour les prévisions
+météorologiques à moyen terme. Conv.
 
 0.420.514.291
 
@@ -896,10 +896,10 @@ chacun des Gouvernements des Etats signataires ou adhérents.
 
 16
 
-Création du Centre européen
-pour les prévisions météorologiques à moyen terme
-
 0.420.514.291
+
+Création du Centre européen pour les prévisions
+météorologiques à moyen terme. Conv.
 
 Annexe
 
@@ -959,7 +959,7 @@ Royaume-Uni
 
 Science et recherche
 
-Champ d’application le 13 juillet 20104
+Champ d’application le 25 septembre 20144
 Etats parties
 
 Ratification
@@ -974,6 +974,7 @@ Finlande
 France
 Grèce
 Irlande
+Islande
 Italie
 Luxembourg
 Norvège
@@ -994,8 +995,9 @@ Turquie
 22 août
 20 juillet
 31 janvier
+19 avril
 31 juillet
-mai5
+13 mai
 29 novembre
 26 septembre
 26 novembre
@@ -1006,7 +1008,6 @@ mai5
 16 mars
 
 4
-5
 
 18
 
@@ -1021,6 +1022,7 @@ Entrée en vigueur
 1975
 1976
 1975
+2011 A
 1977
 2002 A
 1988 A
@@ -1041,6 +1043,7 @@ Entrée en vigueur
 1er novembre
 1er septembre
 1er novembre
+1er juin
 1er septembre
 1er juillet
 1er janvier
@@ -1061,6 +1064,7 @@ Entrée en vigueur
 1975
 1976
 1975
+2011
 1977
 2002
 1989
@@ -1072,6 +1076,5 @@ Entrée en vigueur
 1975
 1976
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-La date exacte de l’adhésion n’a pas été communiquée par le dépositaire.
+RO 2010 3125, 2014 3281. Une version du champ d’application mise à jour est publiée
+sur le site web du DFAE (www.dfae.admin.ch/traites).

@@ -4,13 +4,14 @@ sr: "0.420.514.291"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2274_2274_2274"
 title: "Convenzione dell'11 ottobre 1973 relativa all'istituzione del centro europeo per le previsioni meteorologiche a medio termine"
 lang: "it"
-version: "2010-06-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2274_2274_2274/20100606/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2274_2274_2274-20100606-it-pdf-a.pdf"
+version: "2014-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2274_2274_2274/20140925/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2274_2274_2274-20140925-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.420.514.291
 Testo originale
+
+0.420.514.291
 
 Convenzione
 relativa all’istituzione del centro europeo
@@ -20,7 +21,7 @@ Strumento di ratifica depositato il 24 aprile 1974
 Entrata in vigore per la Svizzera il 1° novembre 1975
 Emendata a Bruxelles il 22 aprile 20051
 
-(Stato 6 giugno 2010)
+(Stato 25 settembre 2014)
 
 Gli Stati firmatari della presente Convenzione,
 riconoscendo l’importanza sempre maggiore delle minacce di natura meteorologica
@@ -103,7 +104,7 @@ sufficiente percentuale, stabilita dal Consiglio, della sua capacità di calcolo
 2
 
 Istituzione del centro europeo per le previsioni meteorologiche
-a medio termine
+a medio termine. Conv.
 
 0.420.514.291
 
@@ -198,7 +199,7 @@ dell’articolo 13, paragrafo 3;
 4
 
 Istituzione del centro europeo per le previsioni meteorologiche
-a medio termine
+a medio termine. Conv.
 
 0.420.514.291
 
@@ -293,7 +294,7 @@ membri e con organizzazioni internazionali scientifiche o tecniche governative o
 può inoltre autorizzare il Direttore Generale a concludere tali accordi;
 
 Istituzione del centro europeo per le previsioni meteorologiche
-a medio termine
+a medio termine. Conv.
 
 0.420.514.291
 
@@ -384,7 +385,7 @@ obiettivi del Centro.
 8
 
 Istituzione del centro europeo per le previsioni meteorologiche
-a medio termine
+a medio termine. Conv.
 
 Art. 10
 
@@ -479,7 +480,7 @@ nel progetto del bilancio.
 10
 
 Istituzione del centro europeo per le previsioni meteorologiche
-a medio termine
+a medio termine. Conv.
 
 0.420.514.291
 
@@ -571,7 +572,7 @@ risolta grazie ai buoni uffici del Consiglio, è sottoposta, su istanza inviata 
 12
 
 Istituzione del centro europeo per le previsioni meteorologiche
-a medio termine
+a medio termine. Conv.
 
 0.420.514.291
 
@@ -669,7 +670,7 @@ riportata in allegato, almeno l’80 per cento del totale dei contributi.
 14
 
 Istituzione del centro europeo per le previsioni meteorologiche
-a medio termine
+a medio termine. Conv.
 
 0.420.514.291
 
@@ -747,7 +748,7 @@ governi di tutti gli Stati firmatari o aderenti.
 16
 
 Istituzione del centro europeo per le previsioni meteorologiche
-a medio termine
+a medio termine. Conv.
 
 0.420.514.291
 
@@ -809,7 +810,7 @@ Regno Unito
 
 Scienza e ricerca
 
-Campo di applicazione il 13 luglio 20104
+Campo d’applicazione il 25 settembre 20144
 Stati partecipanti
 
 Ratifica
@@ -823,6 +824,7 @@ Francia
 Germania
 Grecia
 Irlanda
+Islanda
 Italia
 Lussemburgo
 Norvegia
@@ -843,8 +845,9 @@ Turchia
 29 settembre
 20 luglio
 31 gennaio
+19 aprile
 31 luglio
-maggio5
+13 maggio
 29 novembre
 26 settembre
 26 novembre
@@ -856,7 +859,6 @@ maggio5
 16 marzo
 
 4
-5
 
 18
 
@@ -870,6 +872,7 @@ Entrata in vigore
 1975
 1976
 1975
+2011 A
 1977
 2002 A
 1988 A
@@ -882,46 +885,30 @@ Entrata in vigore
 1974
 1976 A
 
-1° dicembre
-1° novembre
-1° novembre
-1° novembre
-1° novembre
-1° novembre
-1° settembre
-1° novembre
-1° settembre
+1° dicembre 1975
+1° novembre 1975
+1° novembre 1975
+1° novembre 1975
+1° novembre 1975
+1° novembre 1975
+1° settembre 1976
+1° novembre 1975
+1° giugno
+2011
+1° settembre 1977
 1° luglio
-1° gennaio
-1° novembre
-1° gennaio
-1° novembre
-1° novembre
-1° novembre
-1° novembre
-1° novembre
-1° maggio
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
-La data esatta dell’adesione non è stata comunicata dal depositario.
-
-1975
-1975
-1975
-1975
-1975
-1975
-1976
-1975
-1977
 2002
-1989
-1975
+1° gennaio 1989
+1° novembre 1975
+1° gennaio 1976
+1° novembre 1975
+1° novembre 1975
+1° novembre 1975
+1° novembre 1975
+1° novembre 1975
+1° maggio
 1976
-1975
-1975
-1975
-1975
-1975
-1976
+
+RU 2010 3125 e 2014 3281.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).

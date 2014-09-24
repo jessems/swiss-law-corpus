@@ -4,8 +4,8 @@ sr: "0.420.514.291"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2274_2274_2274"
 title: "Übereinkommen vom 11. Oktober 1973 zur Errichtung des Europäischen Zentrums für mittelfristige Wettervorhersage (mit Anlage)"
 lang: "de"
-version: "2010-06-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2274_2274_2274/20100606/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2274_2274_2274-20100606-de-pdf-a.pdf"
+version: "2014-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2274_2274_2274/20140925/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2274_2274_2274-20140925-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 24. April 1974
 In Kraft getreten für die Schweiz am 1. November 1975
 Geändert in Brüssel am 22. April 20051
 
-(Stand am 6. Juni 2010)
+(Stand am 25. September 2014)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anbetracht der Tatsache, dass vom Wetter verursachte Gefahren für Leben und
@@ -62,6 +62,7 @@ Wissenschaft und Forschung
 angesichts der Absicht, weitere Staaten als Mitglieder eines solchen Zentrums aufzunehmen;
 haben die Staaten, die dieses Übereinkommen unterzeichnet haben,
 Folgendes beschlossen:
+
 Art. 1
 
 Errichtung, Rat, Mitgliedsstaaten, Sitz des Zentrums, Sprachen
@@ -101,7 +102,8 @@ i. die Vorbereitung von Vorhersagen mit numerischen Methoden,
 ii. die Bereitstellung von Anfangsbedingungen für Vorhersagen, und
 iii. die Leistung eines Beitrags zur Überwachung der relevanten Komponenten des Systems Erde;
 
-Errichtung des Europäischen Zentrums für mittelfristige Wettervorhersage
+Errichtung des Europäischen Zentrums für mittelfristige Wettervorhersage.
+Übereink.
 
 b)
 
@@ -210,7 +212,8 @@ erforderlich.
 
 4
 
-Errichtung des Europäischen Zentrums für mittelfristige Wettervorhersage
+Errichtung des Europäischen Zentrums für mittelfristige Wettervorhersage.
+Übereink.
 
 0.420.514.291
 
@@ -273,11 +276,6 @@ beschliesst nach Artikel 12(3) den jährlichen Haushaltsplan und den diesem
 beigefügten Stellenplan des Zentrums sowie gegebenenfalls die Nachtragsoder Berichtigungshaushaltspläne und bestätigt den Finanzplan für die drei
 folgenden Haushaltsjahre; wenn er den Haushaltsplan noch nicht beschlossen hat, ermächtigt er den Generaldirektor, in einem bestimmten Monat Mittelbindungen und Ausgaben vorzunehmen, die den in Artikel 12(5) Unterabsatz 1 vorgesehenen Rahmen überschreiten;
 
-c)
-
-beschliesst vorbehaltlich des Absatzes 1(a) das Tätigkeitsprogramm des
-Zentrums nach Artikel 11(1);
-
 SR 0.192.110.942.9
 
 5
@@ -285,6 +283,11 @@ SR 0.192.110.942.9
 0.420.514.291
 
 Wissenschaft und Forschung
+
+c)
+
+beschliesst vorbehaltlich des Absatzes 1(a) das Tätigkeitsprogramm des
+Zentrums nach Artikel 11(1);
 
 d)
 
@@ -369,7 +372,8 @@ g)
 genehmigt die Geschäftsordnung des Beratenden Wissenschaftsausschusses
 nach Artikel 7(4);
 
-Errichtung des Europäischen Zentrums für mittelfristige Wettervorhersage
+Errichtung des Europäischen Zentrums für mittelfristige Wettervorhersage.
+Übereink.
 
 0.420.514.291
 
@@ -427,7 +431,6 @@ werden kann.
 Ein Vertreter der Weltorganisation für Meteorologie wird eingeladen, an den Arbeiten des Ausschusses teilzunehmen.
 Die Mitglieder des Ausschusses werden unter Wissenschaftlern der Mitgliedstaaten
 ausgewählt, die möglichst viele der mit der Tätigkeit des Zentrums in Zusammenhang stehenden wissenschaftlichen Disziplinen vertreten. Der Generaldirektor unterbreitet dem Rat eine Liste von Anwärtern.
-
 7
 
 0.420.514.291
@@ -492,7 +495,8 @@ d)
 entwirft nach Massgabe der Finanzordnung den Haushaltsplan des Zentrums
 und führt ihn aus;
 
-Errichtung des Europäischen Zentrums für mittelfristige Wettervorhersage
+Errichtung des Europäischen Zentrums für mittelfristige Wettervorhersage.
+Übereink.
 
 0.420.514.291
 
@@ -535,18 +539,18 @@ vom Rat genehmigten allgemeinen Vorschriften zu beachten.
 und die anderen Mitarbeiter dürfen bei der Ausübung ihrer Tätigkeit Weisungen
 einer Regierung oder einer dem Zentrum nicht angehörenden Stelle weder erbitten
 noch entgegennehmen.
+
+9
+
+0.420.514.291
 Art. 11
+
+Wissenschaft und Forschung
 
 Tätigkeitsprogramm, Langfristige Strategie und Fakultative
 Programme
 
 1. Das Tätigkeitsprogramm des Zentrums wird vom Rat auf Vorschlag des Generaldirektors nach Artikel 6(2)(c) beschlossen.
-9
-
-0.420.514.291
-
-Wissenschaft und Forschung
-
 Das Programm umfasst in der Regel vier Jahre und wird jedes Jahr angepasst und
 um ein weiteres Jahr verlängert. Es enthält den Höchstbetrag der Kosten für seine
 gesamte Laufzeit sowie eine nach Jahren und Hauptkategorien gegliederte Schätzung der mit seiner Durchführung verbundenen Kosten.
@@ -584,16 +588,18 @@ Währung des Staates aufgestellt, in dem das Zentrum seinen Sitz hat.
 ins Einzelne gehende Voranschläge aufgestellt und in den Haushaltsplan aufgenommen werden.
 Verpflichtungsermächtigungen für einen über ein Haushaltsjahr hinausgehenden
 Zeitraum können nach Massgabe der Finanzordnung bewilligt werden.
+
+10
+
+Errichtung des Europäischen Zentrums für mittelfristige Wettervorhersage.
+Übereink.
+
+0.420.514.291
+
 Ferner wird ein nach Hauptkategorien gegliederter Finanzplan für die folgenden drei
 Haushaltsjahre aufgestellt.
 3. Der Rat beschliesst nach Artikel 6(2)(b) für jedes Haushaltsjahr den Haushaltsplan und den diesem beigefügten Stellenplan sowie gegebenenfalls die Nachtragsoder Berichtigungshaushaltspläne und bestätigt den Finanzplan für die folgenden
 drei Haushaltsjahre.
-10
-
-Errichtung des Europäischen Zentrums für mittelfristige Wettervorhersage
-
-0.420.514.291
-
 4. Mit der Annahme des Haushaltsplans durch den Rat ergibt sich:
 a)
 
@@ -629,9 +635,6 @@ Wird ein Staat nach dem 31. Dezember des Jahres, in dem dieses Übereinkommen in
 Kraft tritt, Vertragspartei, so hat er ausser dem in Absatz 1 vorgesehenen Beitrag
 einen einmaligen zusätzlichen Beitrag zu den bisherigen Aufwendungen des Zentrums zu leisten. Die Höhe dieses zusätzlichen Beitrags wird vom Rat nach dem
 Verfahren des Artikels 6(1) festgelegt.
-Sofern der Rat nicht nach dem Verfahren des Artikels 6(1) etwas anderes beschliesst, bewirken die nach Unterabsatz 2 geleisteten zusätzlichen Beiträge eine
-Ermässigung der Beiträge der anderen Mitgliedstaaten. Diese Ermässigung wird
-entsprechend den von jedem Mitgliedstaat vor dem laufenden Haushaltsjahr tatsächlich geleisteten Beiträgen berechnet.
 
 11
 
@@ -639,6 +642,9 @@ entsprechend den von jedem Mitgliedstaat vor dem laufenden Haushaltsjahr tatsäc
 
 Wissenschaft und Forschung
 
+Sofern der Rat nicht nach dem Verfahren des Artikels 6(1) etwas anderes beschliesst, bewirken die nach Unterabsatz 2 geleisteten zusätzlichen Beiträge eine
+Ermässigung der Beiträge der anderen Mitgliedstaaten. Diese Ermässigung wird
+entsprechend den von jedem Mitgliedstaat vor dem laufenden Haushaltsjahr tatsächlich geleisteten Beiträgen berechnet.
 4. Hört nach Inkrafttreten dieses Übereinkommens ein Staat auf, Vertragspartei zu
 sein, so wird der Beitragsschlüssel entsprechend der in Absatz 1 vorgesehenen
 Berechnungsgrundlage geändert. Der neue Schlüssel wird zu dem Zeitpunkt wirksam, zu dem der betreffende Staat aufhört, Vertragspartei zu sein.
@@ -672,20 +678,22 @@ nach den vom Rat hierfür festgelegten Bedingungen bemühen, die erforderlichen
 Rechte zu erwerben.
 4. Die Bedingungen, unter denen diese Lizenzen auf andere Anwendungsbereiche
 als die Wettervorhersage ausgedehnt werden können, werden in einem nach Artikel 6(3)(k) gefassten Beschluss des Rates festgelegt.
+
+12
+
+Errichtung des Europäischen Zentrums für mittelfristige Wettervorhersage.
+Übereink.
+
 Art. 16
+
+0.420.514.291
 
 Vorrechte und Immunitäten, Verbindlichkeiten
 
 Die Vorrechte und Immunitäten, die das Zentrum, die Vertreter der Mitgliedstaaten
 sowie das Personal und die Sachverständigen des Zentrums im Hoheitsgebiet der
 Mitgliedstaaten geniessen, sind in einem diesem Übereinkommen beigefügten
-Protokoll, das Bestandteil des Übereinkommens ist, und in einem Abkommen fest12
-
-Errichtung des Europäischen Zentrums für mittelfristige Wettervorhersage
-
-0.420.514.291
-
-gelegt, das zwischen dem Zentrum und dem Staat, in dessen Hoheitsgebiet es seinen
+Protokoll, das Bestandteil des Übereinkommens ist, und in einem Abkommen festgelegt, das zwischen dem Zentrum und dem Staat, in dessen Hoheitsgebiet es seinen
 Sitz hat, zu schliessen ist. Dieses Abkommen wird vom Rat nach Artikel 6(3)(c)
 genehmigt.
 Art. 17
@@ -723,20 +731,20 @@ Art. 18
 Übereinkommens übermitteln. Der Generaldirektor unterbreitet den übrigen Mitgliedstaaten diese Vorschläge mindestens drei Monate vor ihrer Prüfung durch den
 Rat. Der Rat prüft die Vorschläge und kann den Mitgliedstaaten nach Artikel 6(3)(m) empfehlen, die vorgeschlagenen Änderungen anzunehmen.
 2. Die vom Rat empfohlenen Änderungen können von den Mitgliedstaaten nur
-schriftlich angenommen werden. Sie treten 30 Tage nach Eingang der letzten schriftlichen Annahmenotifikation beim Generalsekretär des Rates der Europäischen
+schriftlich angenommen werden. Sie treten 30 Tage nach Eingang der letzten schrift13
+
+0.420.514.291
+
+Wissenschaft und Forschung
+
+lichen Annahmenotifikation beim Generalsekretär des Rates der Europäischen
 Union in Kraft.
 Art. 19
 
 Kündigung des Übereinkommens
 
 1. Dieses Übereinkommen kann von jedem Mitgliedstaat nach Ablauf von fünf
-Jahren nach Inkrafttreten durch eine an den Generalsekretär des Rates der Euro13
-
-0.420.514.291
-
-Wissenschaft und Forschung
-
-päischen Union zu richtende Notifikation gekündigt werden. Die Kündigung wird
+Jahren nach Inkrafttreten durch eine an den Generalsekretär des Rates der Europäischen Union zu richtende Notifikation gekündigt werden. Die Kündigung wird
 am Ende des zweiten Haushaltsjahres, das auf das Jahr folgt, in dem sie notifiziert
 worden ist, wirksam.
 2. Der kündigende Mitgliedstaat hat weiterhin zur Finanzierung aller vom Zentrum
@@ -767,7 +775,15 @@ Sofern der Rat nicht nach Artikel 6(2)(j) etwas anderes beschliesst, werden Übe
 im Verhältnis der Beiträge, die sie seit Beginn ihrer Mitgliedschaft tatsächlich geleistet haben.
 Ein etwaiger Fehlbetrag wird von den Mitgliedstaaten entsprechend den für das
 laufende Haushaltsjahr festgesetzten Beiträgen übernommen.
+
+14
+
+Errichtung des Europäischen Zentrums für mittelfristige Wettervorhersage.
+Übereink.
+
 Art. 22
+
+0.420.514.291
 
 Inkrafttreten
 
@@ -775,13 +791,6 @@ Inkrafttreten
 Rates der Europäischen Gemeinschaften für die in der Anlage genannten europäischen Staaten zur Unterzeichnung auf.
 Es bedarf der Ratifikation, Annahme oder Genehmigung. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden im Archiv des Generalsekretariats des
 Rates der Europäischen Gemeinschaften hinterlegt.
-
-14
-
-Errichtung des Europäischen Zentrums für mittelfristige Wettervorhersage
-
-0.420.514.291
-
 2. Dieses Übereinkommen tritt am ersten Tag des zweiten Monats in Kraft, der auf
 den Tag folgt, an dem es von mindestens zwei Dritteln der Unterzeichnerstaaten,
 einschliesslich des Staates, in dessen Hoheitsgebiet das Zentrum seinen Sitz bat,
@@ -830,20 +839,15 @@ die Annahme und das Inkrafttreten jeder Änderung;
 f)
 
 jede Kündigung dieses Übereinkommens oder den Verlust der Mitgliedschaft.
-
-Der Generalsekretär des Rates der Europäischen Union lässt dieses Übereinkommen
-sogleich nach seinem Inkrafttreten nach Artikel 102 der Charta der Vereinten Nationen3 beim Generalsekretär der Vereinten Nationen registrieren.
-
-3
-
-SR 0.120
-
 15
 
 0.420.514.291
-Art. 25
 
 Wissenschaft und Forschung
+
+Der Generalsekretär des Rates der Europäischen Union lässt dieses Übereinkommen
+sogleich nach seinem Inkrafttreten nach Artikel 102 der Charta der Vereinten Nationen3 beim Generalsekretär der Vereinten Nationen registrieren.
+Art. 25
 
 Das erste Haushaltsjahr
 
@@ -869,11 +873,17 @@ verbindlich sind. Das Übereinkommen wird im Archiv des Generalsekretariats des
 Rates der Europäischen Gemeinschaften hinterlegt; dieses übermittelt den Regierungen aller Unterzeichnerstaaten und aller beitretenden Staaten eine beglaubigte Abschrift.
 (Es folgen die Unterschriften)
 
+3
+
 16
 
-Errichtung des Europäischen Zentrums für mittelfristige Wettervorhersage
+SR 0.120
+
+Errichtung des Europäischen Zentrums für mittelfristige Wettervorhersage.
+Übereink.
 
 0.420.514.291
+
 Anlage4
 
 Vorläufiger Beitragsschlüssel
@@ -934,7 +944,7 @@ Fassung vom 22. April 2005, in Kraft seit 6. Juni 2010 (AS 2010 3125).
 
 Wissenschaft und Forschung
 
-Geltungsbereich am 13. Juli 20105
+Geltungsbereich am 25. September 20145
 Vertragsstaaten
 
 Ratifikation
@@ -949,6 +959,7 @@ Finnland
 Frankreich
 Griechenland
 Irland
+Island
 Italien
 Luxemburg
 Niederlande
@@ -975,9 +986,11 @@ Vereinigtes Königreich
 1976
 31. Januar
 1975
+19. April
+2011 B
 31. Juli
 1977
-Mai6
+13. Mai
 2002 B
 26. September 1974
 29. November 1988 B
@@ -1004,6 +1017,8 @@ Mai6
 1. November 1975
 1. September 1976
 1. November 1975
+1. Juni
+2011
 1. September 1977
 1. Juli
 2002
@@ -1022,10 +1037,8 @@ Mai6
 1. November 1975
 
 5
-6
 
 18
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
-Das genaue Datum des Beitritts hat der Depositar nicht bekannt gegeben.
+AS 2010 3125 und 2014 3281. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
