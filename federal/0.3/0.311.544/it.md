@@ -4,8 +4,8 @@ sr: "0.311.544"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/14"
 title: "Protocollo addizionale del 31 maggio 2001 della Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la fabbricazione e il traffico illeciti di armi da fuoco, loro parti, elementi e munizioni"
 lang: "it"
-version: "2013-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20131002/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-14-20131002-it-pdf-a.pdf"
+version: "2014-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20140925/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-14-20140925-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 23 dicembre 20112
 Strumento d’adesione depositato dalla Svizzera il 27 novembre 2012
 Entrato in vigore per la Svizzera il 27 dicembre 2012
 
-(Stato 2 ottobre 2013)
+(Stato 25 settembre 2014)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
@@ -42,27 +42,26 @@ considerando il principio della parità dei diritti e dell’autodeterminazione 
 sancito nello Statuto delle Nazioni Unite3 e nella Dichiarazione relativa ai principi di
 diritto internazionale concernenti le relazioni amichevoli e la cooperazione fra gli
 Stati in conformità allo Statuto delle Nazioni Unite;
-convinti del fatto che l’integrazione della Convenzione delle Nazioni Unite contro la
-criminalità organizzata transnazionale4 con uno strumento internazionale contro la
-fabbricazione e il traffico illeciti di armi da fuoco, loro parti, elementi e munizioni,
-sarà utile nel prevenire e combattere tale tipo di criminalità,
-hanno convenuto quanto segue:
+
 RU 2013 65; FF 2011 4077
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dall’originale francese.
 2
 Art. 1 cpv. 1 del DF del 23 dic. 2011 (RU 2012 6777).
 3
 RS 0.120
-4
-RS 0.311.54
 
 1
 
 0.311.544
 
 Repressione di taluni reati
+
+convinti del fatto che l’integrazione della Convenzione delle Nazioni Unite contro la
+criminalità organizzata transnazionale4 con uno strumento internazionale contro la
+fabbricazione e il traffico illeciti di armi da fuoco, loro parti, elementi e munizioni,
+sarà utile nel prevenire e combattere tale tipo di criminalità,
+hanno convenuto quanto segue:
 
 I. Disposizioni generali
 Art. 1
@@ -87,6 +86,8 @@ Terminologia
 
 Ai fini del presente Protocollo:
 
+4
+
 2
 
 a)
@@ -106,8 +107,16 @@ attenuare il rumore causato dallo sparo di un’arma da fuoco;
 
 c)
 
-«munizione» indica l’insieme della cartuccia o dei suoi componenti, compresi i bossoli, i detonatori, la polvere da sparo, le pallottole o i proiettili, utilizzati in un’arma da fuoco, a condizione che essi siano soggetti ad autorizzazione nello Stato Parte interessato;
+«munizione» indica l’insieme della cartuccia o dei suoi componenti, compresi i bossoli, i detonatori, la polvere da sparo, le pallottole o i proiettili, uti-
 
+RS 0.311.54
+
+Prevenire, reprimere e punire la fabbricazione e traffico illeciti
+di armi da fuoco, loro parti, elementi e munizioni. Prot. add.
+
+0.311.544
+
+lizzati in un’arma da fuoco, a condizione che essi siano soggetti ad autorizzazione nello Stato Parte interessato;
 d)
 
 «fabbricazione illecita» indica la fabbricazione o l’assemblaggio di armi da
@@ -117,13 +126,8 @@ ii) senza licenza o autorizzazione di un’autorità competente dello Stato
 Parte in cui ha luogo la fabbricazione o l’assemblaggio, oppure
 iii) senza marcare, al momento della fabbricazione, le armi da fuoco in
 conformità all’articolo 8,
-
-Fabbricazione e traffico illeciti di armi da fuoco, loro parti,
-elementi e munizioni. Prot. addizionale
-
-0.311.544
-
 la licenza o l’autorizzazione per la fabbricazione di parti e di elementi è rilasciata in base alla legislazione interna;
+
 e)
 
 «traffico illecito» indica l’importazione, l’esportazione, l’acquisizione, la
@@ -166,7 +170,12 @@ b)
 
 al traffico illecito di armi da fuoco, loro parti, elementi e munizioni;
 
+3
+
+0.311.544
 c)
+
+Repressione di taluni reati
 
 alla falsificazione oppure alla cancellazione, all’asportazione o all’alterazione illecite della/e marcatura/e di un’arma da fuoco necessaria/e in virtù
 dell’articolo 8.
@@ -178,18 +187,14 @@ fatti salvi i concetti fondamentali del suo ordinamento giuridico, al tentativo
 di commettere un reato di cui al paragrafo 1 o alla partecipazione a un tale
 reato in veste di coautore o di complice; e
 
-3
-
-0.311.544
 b)
-
-Art. 6
-
-Repressione di taluni reati
 
 all’organizzazione, alla direzione, al favoreggiamento, all’incoraggiamento,
 all’agevolazione o al fatto di consigliare la commissione di un reato di cui al
 paragrafo 1.
+
+Art. 6
+
 Sequestro, confisca ed eliminazione
 
 (1) Fatto salvo l’articolo 12 della Convenzione, gli Stati Parte adottano, nella misura
@@ -215,6 +220,9 @@ parti, elementi e munizioni necessari al fine di rintracciare e identificare le 
 fuoco e, laddove è appropriato e fattibile, loro parti, elementi e munizioni che sono
 stati oggetto di fabbricazione e traffico illeciti, nonché di prevenire e individuare tali
 attività. Le informazioni comprendono:
+
+4
+
 a)
 
 le relative marcature necessarie in virtù dell’articolo 8;
@@ -224,14 +232,16 @@ b)
 per transazioni internazionali con armi da fuoco, loro parti, elementi e munizioni, le date di rilascio e di scadenza della relativa licenza o autorizzazione,
 il Paese d’esportazione, il Paese d’importazione, gli eventuali Paesi di transito, il destinatario finale nonché la descrizione e la quantità degli articoli.
 
+Prevenire, reprimere e punire la fabbricazione e traffico illeciti
+di armi da fuoco, loro parti, elementi e munizioni. Prot. add.
+
 Art. 8
+
+0.311.544
 
 Marcatura delle armi da fuoco
 
 (1) Per identificare e rintracciare ogni arma da fuoco, gli Stati Parte:
-
-4
-
 a)
 
 esigono al momento della fabbricazione di ogni arma da fuoco, che essa sia
@@ -242,15 +252,10 @@ altro tipo di marcatura inconfondibile e di facile impiego composta di semplici 
 b)
 
 esigono una marcatura semplice e appropriata su ogni arma da fuoco importata che consenta d’identificare il Paese importatore e possibilmente l’anno
-
-Fabbricazione e traffico illeciti di armi da fuoco, loro parti,
-elementi e munizioni. Prot. addizionale
-
-0.311.544
-
 d’importazione, permettendo alle autorità competenti di tale Paese di rintracciare l’arma da fuoco, nonché un contrassegno inconfondibile in assenza
 di una tale marcatura. Le disposizioni della presente lettera non si applicano
 alle importazioni temporanee di armi da fuoco per fini leciti e verificabili;
+
 c)
 
 assicurano che, al momento del trasferimento dalle scorte dello Stato verso
@@ -290,6 +295,12 @@ Requisiti generali concernenti le licenze o le autorizzazioni
 di esportazione, importazione e transito
 
 (1) Ogni Stato Parte istituisce o mantiene un sistema efficace di licenze o autorizzazioni per l’esportazione e l’importazione, nonché di misure per il transito internazionale, applicabili al trasferimento di armi da fuoco, loro parti, elementi e munizioni.
+5
+
+0.311.544
+
+Repressione di taluni reati
+
 (2) Prima di rilasciare licenze o autorizzazioni di esportazione per spedizioni di
 armi da fuoco, loro parti, elementi e munizioni, ogni Stato Parte verifica che:
 a)
@@ -305,12 +316,6 @@ multilaterali che favoriscono gli Stati senza sbocco sul mare.
 
 (3) La licenza o l’autorizzazione di esportazione e di importazione, nonché la
 documentazione di accompagnamento devono contenere almeno le informazioni sul
-5
-
-0.311.544
-
-Repressione di taluni reati
-
 luogo e la data di rilascio, la data di scadenza, il Paese d’esportazione, il Paese
 d’importazione, il destinatario finale, una descrizione e il quantitativo delle armi da
 fuoco, loro parti, elementi e munizioni e, in caso di transito, i Paesi di transito. Le
@@ -349,11 +354,16 @@ Informazioni
 conformità dell’ordinamento giuridico e amministrativo interno, informazioni pertinenti sui singoli casi specifici riguardanti in particolare fabbricanti, commercianti,
 importatori, esportatori e, possibilmente, trasportatori autorizzati di armi da fuoco,
 loro parti, elementi e munizioni.
-(2) Fatti salvi gli articoli 27 e 28 della Convenzione, gli Stati Parte si scambiano, in
-conformità dell’ordinamento giuridico e amministrativo interno, informazioni pertinenti riguardanti in particolare:
 
 6
 
+Prevenire, reprimere e punire la fabbricazione e traffico illeciti
+di armi da fuoco, loro parti, elementi e munizioni. Prot. add.
+
+0.311.544
+
+(2) Fatti salvi gli articoli 27 e 28 della Convenzione, gli Stati Parte si scambiano, in
+conformità dell’ordinamento giuridico e amministrativo interno, informazioni pertinenti riguardanti in particolare:
 a)
 
 i gruppi criminali organizzati di cui è noto o si presume il coinvolgimento
@@ -364,11 +374,6 @@ b)
 
 i metodi utilizzati per occultare la fabbricazione e il traffico illeciti di armi
 da fuoco, loro parti, elementi e munizioni nonché i modi per individuarli;
-
-Fabbricazione e traffico illeciti di armi da fuoco, loro parti,
-elementi e munizioni. Prot. addizionale
-
-0.311.544
 
 c)
 
@@ -404,7 +409,15 @@ prevenire, combattere ed eliminare la fabbricazione e il traffico illeciti di ar
 fuoco, loro parti, elementi e munizioni.
 (2) Fatte salve le disposizioni dell’articolo 18 paragrafo 13 della Convenzione, ogni
 Stato Parte designa un’autorità nazionale o un organo centrale incaricato di mantenere i contatti con gli altri Stati Parte per le questioni inerenti al presente Protocollo.
-(3) Gli Stati Parte si adoperano per ottenere il sostegno e la cooperazione di fabbricanti, commercianti, importatori, esportatori, intermediari e trasportatori commerciali di armi da fuoco, loro parti, elementi e munizioni, al fine di prevenire e individuare le attività illecite di cui al paragrafo 1.
+(3) Gli Stati Parte si adoperano per ottenere il sostegno e la cooperazione di fabbricanti, commercianti, importatori, esportatori, intermediari e trasportatori commer-
+
+7
+
+0.311.544
+
+Repressione di taluni reati
+
+ciali di armi da fuoco, loro parti, elementi e munizioni, al fine di prevenire e individuare le attività illecite di cui al paragrafo 1.
 Art. 14
 
 Istruzione e assistenza tecnica
@@ -413,12 +426,7 @@ Gli Stati Parte collaborano tra di loro e, all’occorrenza, con le organizzazio
 tecnica necessarie per potenziare le loro capacità di prevenire, combattere ed eliminare la fabbricazione e il traffico illeciti di armi da fuoco, loro parti, elementi e
 munizioni, compresa l’assistenza tecnica, finanziaria e materiale per le questioni di
 cui agli articoli 29 e 30 della Convenzione.
-7
-
-0.311.544
 Art. 15
-
-Repressione di taluni reati
 
 Intermediari e attività di mediazione
 
@@ -459,6 +467,14 @@ coinvolti lo richiede. Se dopo sei mesi dalla data della richiesta di arbitrato 
 Parte non riescono ad accordarsi sull’organizzazione dell’arbitrato, ognuno di essi
 può sottoporre la controversia alla Corte Internazionale di Giustizia presentando una
 richiesta conformemente allo Statuto della Corte.
+
+8
+
+Prevenire, reprimere e punire la fabbricazione e traffico illeciti
+di armi da fuoco, loro parti, elementi e munizioni. Prot. add.
+
+0.311.544
+
 (3) Ogni Stato Parte può, al momento della firma, ratifica, accettazione o approvazione del presente Protocollo, o dell’adesione ad esso, dichiarare di non considerarsi
 vincolato dal paragrafo 2. Gli altri Stati Parte non sono vincolati dal paragrafo 2 nei
 confronti di ogni Stato Parte che abbia espresso tale riserva.
@@ -472,13 +488,6 @@ Firma, ratifica, accettazione, approvazione e adesione
 (1) Il presente Protocollo è aperto alla firma di tutti gli Stati presso la sede delle
 Nazioni Unite a New York, a partire dal trentesimo giorno dalla sua adozione da
 parte dell’Assemblea Generale e fino al 12 dicembre 2002.
-8
-
-Fabbricazione e traffico illeciti di armi da fuoco, loro parti,
-elementi e munizioni. Prot. addizionale
-
-0.311.544
-
 (2) Il presente Protocollo è inoltre aperto alla firma delle organizzazioni regionali
 d’integrazione economica, a condizione che almeno uno Stato membro di una tale
 organizzazione abbia firmato il presente Protocollo conformemente al paragrafo 1.
@@ -506,6 +515,12 @@ d’integrazione economica è considerato integrativo degli strumenti depositati
 Stati membri di tale organizzazione.
 (2) Per ogni Stato o organizzazione regionale d’integrazione economica che ratificherà, accetterà, o approverà il presente Protocollo o che vi aderirà dopo il deposito
 del quarantesimo strumento relativo, il presente Protocollo entrerà in vigore il trentesimo giorno successivo alla data di deposito dello strumento da parte di tale Stato
+9
+
+0.311.544
+
+Repressione di taluni reati
+
 o organizzazione o alla data in cui il presente Protocollo entra in vigore ai sensi del
 paragrafo 1, se quest’ultima è successiva alla prima.
 Art. 19
@@ -519,13 +534,6 @@ aderenti alla Convenzione al fine di esaminare la proposta e prendere una decisi
 in merito. Gli Stati Parte del presente Protocollo riuniti nella Conferenza delle Parti
 tentano di raggiungere un consenso su ogni emendamento. Nel caso in cui sia stato
 esaurito ogni tentativo in tal senso senza essere pervenuti a un accordo, per adottare
-
-9
-
-0.311.544
-
-Repressione di taluni reati
-
 l’emendamento, in ultima istanza, occorre un voto di maggioranza dei due terzi degli
 Stati Parte presenti alla Conferenza delle Parti e che esprimono il loro voto.
 (2) Le organizzazioni regionali d’integrazione economica, esercitano, in relazione a
@@ -559,18 +567,24 @@ Protocollo.
 (2) L’originale del presente Protocollo, i testi in arabo, cinese, inglese, francese,
 russo e spagnolo facenti tutti ugualmente fede, è depositato presso il Segretario
 Generale delle Nazioni Unite.
+10
+
+Prevenire, reprimere e punire la fabbricazione e traffico illeciti
+di armi da fuoco, loro parti, elementi e munizioni. Prot. add.
+
+0.311.544
+
 In fede di ciò, i sottoscritti plenipotenziari, all’uopo debitamente autorizzati dai
 rispettivi Governi, hanno sottoscritto il presente Protocollo.
 (Seguono le firme)
 
-10
+11
 
 0.311.544
 
-Fabbricazione e traffico illeciti di armi da fuoco, loro parti,
-elementi e munizioni. Prot. addizionale
+Repressione di taluni reati
 
-Campo d’applicazione il 2 ottobre 20135
+Campo d’applicazione il 25 settembre 20145
 Stati partecipanti
 
 Ratifica
@@ -580,6 +594,7 @@ successione (S)
 
 Albania
 Algeria*
+Angola
 Antigua e Barbuda
 Arabia Saudita*
 Argentina*
@@ -602,6 +617,7 @@ Centrafricana, Repubblica
 Cile
 Cipro
 Congo (Kinshasa)
+Costa d’Avorio
 Costa Rica
 Croazia
 Cuba*
@@ -613,11 +629,11 @@ Estonia
 Etiopia*
 Finlandia*
 Gabon
-Giamaica
-Grecia
+Ghana
 
 8 febbraio
 25 agosto
+19 settembre
 27 aprile
 11 marzo
 18 dicembre
@@ -640,6 +656,7 @@ Grecia
 17 giugno
 6 agosto
 28 ottobre
+25 ottobre
 9 settembre
 7 febbraio
 9 febbraio
@@ -651,15 +668,17 @@ Grecia
 22 giugno
 17 maggio
 22 settembre
-29 settembre
-11 gennaio
+14 gennaio
 
 5
+
+12
 
 Entrata in vigore
 
 2008 A
 2004 A
+2014 A
 2010 A
 2008 A
 2006
@@ -682,6 +701,7 @@ Entrata in vigore
 2010 A
 2003
 2005 A
+2012 A
 2003
 2005 A
 2007 A
@@ -693,11 +713,11 @@ Entrata in vigore
 2012 A
 2011
 2010 A
-2003
-2011
+2014 A
 
 9 marzo
 3 luglio
+19 ottobre
 27 maggio
 10 aprile
 17 gennaio
@@ -720,6 +740,7 @@ Entrata in vigore
 17 luglio
 3 luglio
 27 novembre
+24 novembre
 3 luglio
 3 luglio
 11 marzo
@@ -731,11 +752,15 @@ Entrata in vigore
 22 luglio
 16 giugno
 22 ottobre
-3 luglio
-10 febbraio
+13 febbraio
+
+RU 2013 65 3525 e 2014 3199.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 2008
 2005
+2014
 2010
 2008
 2007
@@ -758,6 +783,7 @@ Entrata in vigore
 2010
 2005
 2005
+2012
 2005
 2005
 2007
@@ -769,18 +795,10 @@ Entrata in vigore
 2012
 2011
 2010
-2005
-2011
+2014
 
-RU 2013 65 e 3525.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
-
-11
-
-0.311.544
-
-Repressione di taluni reati
+Prevenire, reprimere e punire la fabbricazione e traffico illeciti
+di armi da fuoco, loro parti, elementi e munizioni. Prot. add.
 
 Stati partecipanti
 
@@ -789,6 +807,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Giamaica
+Grecia
 Grenada
 Guatemala*
 Guinea-Bissau
@@ -807,6 +827,7 @@ Lettonia
 Libano
 Liberia
 Libia
+Liechtenstein*
 Lituania*
 Macedonia
 Madagascar
@@ -829,10 +850,9 @@ Paesi Bassia
 Panama
 Paraguay
 Perù
-Polonia
-Portogallo
-Romania
 
+29 settembre
+11 gennaio
 21 maggio
 1° aprile
 24 settembre
@@ -851,6 +871,7 @@ Romania
 13 novembre
 22 settembre
 18 giugno
+10 dicembre
 24 febbraio
 14 settembre
 15 settembre
@@ -873,14 +894,13 @@ Romania
 18 agosto
 27 settembre
 23 settembre
-4 aprile
-3 giugno
-16 aprile
 
-12
+0.311.544
 
 Entrata in vigore
 
+2003
+2011
 2004 A
 2004 A
 2013 A
@@ -899,6 +919,7 @@ Entrata in vigore
 2006
 2004 A
 2004
+2013 A
 2005
 2007 A
 2005
@@ -921,10 +942,9 @@ Entrata in vigore
 2004
 2007 A
 2003 A
-2005
-2011
-2004 A
 
+3 luglio
+10 febbraio
 3 luglio
 3 luglio
 24 ottobre
@@ -943,6 +963,7 @@ Entrata in vigore
 13 dicembre
 3 luglio
 3 luglio
+9 gennaio
 3 luglio
 14 ottobre
 15 ottobre
@@ -965,10 +986,9 @@ Entrata in vigore
 3 luglio
 27 ottobre
 3 luglio
-3 luglio
-3 luglio
-3 luglio
 
+2005
+2011
 2005
 2005
 2013
@@ -987,6 +1007,7 @@ Entrata in vigore
 2006
 2005
 2005
+2014
 2005
 2007
 2005
@@ -1009,14 +1030,11 @@ Entrata in vigore
 2005
 2007
 2005
-2005
-2011
-2005
+13
 
 0.311.544
 
-Fabbricazione e traffico illeciti di armi da fuoco, loro parti,
-elementi e munizioni. Prot. addizionale
+Repressione di taluni reati
 
 Stati partecipanti
 
@@ -1025,12 +1043,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Polonia
+Portogallo
+Romania
 Ruanda
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
 São Tomé e Príncipe
 Senegal
 Serbia
+Sierra Leone
 Slovacchia
 Slovenia
 Spagna*
@@ -1047,15 +1069,21 @@ Turkmenistan
 Ucraina
 Uganda
 Ungheria
+Unione europea*
 Uruguay
+Venezuela*
 Zambia
 
+4 aprile
+3 giugno
+16 aprile
 4 ottobre
 21 maggio
 29 ottobre
 12 aprile
 7 aprile
 20 dicembre
+12 agosto
 21 settembre
 21 maggio
 9 febbraio
@@ -1072,7 +1100,9 @@ Zambia
 4 giugno
 9 marzo
 13 luglio
+21 marzo
 3 aprile
+10 giugno
 24 aprile
 
 *
@@ -1080,14 +1110,20 @@ Zambia
 
 a
 
+14
+
 Entrata in vigore
 
+2005
+2011
+2004 A
 2006 A
 2004 A
 2010 A
 2006 A
 2006
 2005 A
+2014
 2004
 2004
 2007 A
@@ -1104,15 +1140,21 @@ Entrata in vigore
 2013 A
 2005 A
 2011 A
+2014
 2008 A
+2013 A
 2005 A
 
+3 luglio
+3 luglio
+3 luglio
 3 novembre
 3 luglio
 28 novembre
 12 maggio
 7 maggio
 19 gennaio
+11 settembre
 3 luglio
 3 luglio
 11 marzo
@@ -1129,15 +1171,21 @@ Entrata in vigore
 4 luglio
 3 luglio
 12 agosto
+20 aprile
 3 maggio
+10 luglio
 3 luglio
 
+2005
+2011
+2005
 2006
 2005
 2010
 2006
 2006
 2006
+2014
 2005
 2005
 2007
@@ -1154,17 +1202,27 @@ Entrata in vigore
 2013
 2005
 2011
+2014
 2008
+2013
 2005
 
 Riserve e dichiarazioni (gli * del campo d’applicazione non comprendono le dichiarazioni
 di tutti gli Stati Partecipanti relative alle autorità centrali secondo l’art. 13 par. 2)
 Obiezioni
-Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU, eccetto quelle
-della Svizzera. Le obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Riserve e dichiarazioni (gli * del campo d’applicazione non comprendono le dichiarazioni
+di tutti gli Stati Partecipanti relative alle autorità centrali secondo l’art. 13 par. 2).
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della
+Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Per il Regno in Europa.
+
+Prevenire, reprimere e punire la fabbricazione e traffico illeciti
+di armi da fuoco, loro parti, elementi e munizioni. Prot. add.
+
+0.311.544
 
 Riserve e dichiarazioni
 Svizzera
@@ -1172,12 +1230,6 @@ Art. 10 par. 2 lett. b
 In assenza di opposizione al transito comunicata entro 30 giorni a decorrere dal
 giorno della domanda scritta di non opposizione al transito, lo Stato di transito
 consultato è ritenuto non essersi opposto e aver accordato tacitamente il transito.
-13
-
-0.311.544
-
-Repressione di taluni reati
-
 Art. 10 par. 3
 I dati concernenti gli Stati di transito non saranno menzionati sistematicamente nelle
 autorizzazioni di esportazione né nella corrispondente documentazione di accompagnamento, conformemente alla legislazione svizzera che non esige sempre tale
@@ -1187,4 +1239,10 @@ L’autorità designata dalla Svizzera è l’Ufficio federale di polizia, Uffic
 armi, Nussbaumstrasse 29, CH-3003 Berna, telefono +41 31 324 54 00, fax +41
 31 324 79 48, indirizzo mail zsw@fedpol.admin.ch.
 
-14
+15
+
+0.311.544
+
+16
+
+Repressione di taluni reati

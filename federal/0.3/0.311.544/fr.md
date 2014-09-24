@@ -4,8 +4,8 @@ sr: "0.311.544"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/14"
 title: "Protocole additionnel du 31 mai 2001 à la Convention des Nations Unies contre la criminalité transnationale organisée, contre la fabrication et le trafic illicites d'armes à feu, de leurs pièces, éléments et munitions"
 lang: "fr"
-version: "2013-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20131002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-14-20131002-fr-pdf-a.pdf"
+version: "2014-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20140925/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-14-20140925-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,16 +13,16 @@ Texte original
 
 0.311.544
 
-Protocole
-contre la fabrication et le trafic illicites d’armes à feu, de leurs pièces,
-éléments et munitions additionnel à la Convention des Nations Unies
-contre la criminalité transnationale organisée
+Protocole additionnel
+à la Convention des Nations Unies contre la criminalité transnationale
+organisée, contre la fabrication et le trafic illicites d’armes à feu, de
+leurs pièces, éléments et munitions
 Conclu à New York le 31 mai 2001
 Approuvé par l’Assemblée fédérale le 23 décembre 20111
 Instrument d’adhésion déposé par la Suisse le 27 novembre 2012
 Entré en vigueur pour la Suisse le 27 décembre 2012
 
-(Etat le 2 octobre 2013)
+(Etat le 25 septembre 2014)
 
 Préambule
 Les Etats Parties au présent Protocole,
@@ -46,7 +46,6 @@ criminalité transnationale organisée3 un instrument international contre la fa
 et le trafic illicites d’armes à feu, de leurs pièces, éléments et munitions aidera à
 prévenir et à combattre ce type de criminalité,
 sont convenus de ce qui suit:
-
 RO 2013 65; FF 2011 4217
 1
 RO 2012 6777
@@ -119,7 +118,7 @@ ii) sans licence ou autorisation d’une autorité compétente de l’Etat Parti
 dans lequel la fabrication ou l’assemblage a lieu; ou
 
 Fabrication et trafic illicites d’armes à feu, de leurs pièces, éléments et
-munitions. Prot. add. à la Conv. contre la criminalité transnationale organisée
+munitions. Prot. add.
 
 0.311.544
 
@@ -242,7 +241,7 @@ numéro de série, soit conservent tout autre marquage unique et d’usage
 facile comportant des symboles géométriques simples combinés à un code
 
 Fabrication et trafic illicites d’armes à feu, de leurs pièces, éléments et
-munitions. Prot. add. à la Conv. contre la criminalité transnationale organisée
+munitions. Prot. add.
 
 0.311.544
 
@@ -359,7 +358,7 @@ conformément à leurs systèmes juridiques et administratifs respectifs, des in
 6
 
 Fabrication et trafic illicites d’armes à feu, de leurs pièces, éléments et
-munitions. Prot. add. à la Conv. contre la criminalité transnationale organisée
+munitions. Prot. add.
 
 0.311.544
 
@@ -480,7 +479,7 @@ Parties ne sont pas liés par le par. 2 du présent article envers tout Etat Par
 8
 
 Fabrication et trafic illicites d’armes à feu, de leurs pièces, éléments et
-munitions. Prot. add. à la Conv. contre la criminalité transnationale organisée
+munitions. Prot. add.
 
 0.311.544
 
@@ -576,7 +575,7 @@ présent Protocole lorsque tous ses Etats membres l’ont dénoncé.
 10
 
 Fabrication et trafic illicites d’armes à feu, de leurs pièces, éléments et
-munitions. Prot. add. à la Conv. contre la criminalité transnationale organisée
+munitions. Prot. add.
 
 Art. 21
 
@@ -599,7 +598,7 @@ gouvernements respectifs, ont signé le présent Protocole.
 
 Répression de certains délits
 
-Champ d’application le 2 octobre 20134
+Champ d’application le 25 septembre 20144
 Etats parties
 
 Ratification
@@ -610,6 +609,7 @@ succession (S)
 Afrique du Sud*
 Albanie
 Algérie*
+Angola
 Antigua-et-Barbuda
 Arabie Saoudite*
 Argentine*
@@ -631,6 +631,7 @@ Chili
 Chypre
 Congo (Kinshasa)
 Costa Rica
+Côte d’Ivoire
 Croatie
 Cuba*
 Dominique
@@ -641,14 +642,13 @@ Estonie
 Ethiopie*
 Finlande*
 Gabon
+Ghana
 Grenade
-Grèce
-Guatemala*
-Guinée-Bissau
 
 20 février
 8 février
 25 août
+19 septembre
 27 avril
 11 mars
 18 décembre
@@ -670,6 +670,7 @@ Guinée-Bissau
 6 août
 28 octobre
 9 septembre
+25 octobre
 7 février
 9 février
 17 mai
@@ -680,10 +681,8 @@ Guinée-Bissau
 22 juin
 17 mai
 22 septembre
+14 janvier
 21 mai
-11 janvier
-1er avril
-24 septembre
 
 4
 
@@ -694,6 +693,7 @@ Entrée en vigueur
 2004
 2008 A
 2004 A
+2014 A
 2010 A
 2008 A
 2006
@@ -715,6 +715,7 @@ Entrée en vigueur
 2003
 2005 A
 2003
+2012 A
 2005 A
 2007 A
 2013 A
@@ -725,14 +726,13 @@ Entrée en vigueur
 2012 A
 2011
 2010 A
+2014 A
 2004 A
-2011
-2004 A
-2013 A
 
 3 juillet
 9 mars
 3 juillet
+19 octobre
 27 mai
 10 avril
 17 janvier
@@ -754,6 +754,7 @@ Entrée en vigueur
 3 juillet
 27 novembre
 3 juillet
+24 novembre
 3 juillet
 11 mars
 16 juin
@@ -764,14 +765,13 @@ Entrée en vigueur
 22 juillet
 16 juin
 22 octobre
+13 février
 3 juillet
-10 février
-3 juillet
-24 octobre
 
 2005
 2008
 2005
+2014
 2010
 2008
 2007
@@ -793,6 +793,7 @@ Entrée en vigueur
 2005
 2005
 2005
+2012
 2005
 2007
 2013
@@ -803,17 +804,15 @@ Entrée en vigueur
 2012
 2011
 2010
+2014
 2005
-2011
-2005
-2013
 
-RO 2013 65 3525.
+RO 2013 65 3525, 2014 3199.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 Fabrication et trafic illicites d’armes à feu, de leurs pièces, éléments et
-munitions. Prot. add. à la Conv. contre la criminalité transnationale organisée
+munitions. Prot. add.
 
 Etats parties
 
@@ -822,6 +821,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Grèce
+Guatemala*
+Guinée-Bissau
 Guyana
 Haïti
 Honduras
@@ -839,6 +841,7 @@ Lettonie
 Liban
 Libye
 Libéria
+Liechtenstein*
 Lituanie*
 Macédoine
 Madagascar
@@ -861,11 +864,10 @@ Ouganda
 Panama
 Paraguay
 Pays-Basa
-Pologne
-Portugal
-Pérou
-République tchèque
 
+11 janvier
+1er avril
+24 septembre
 2 mai
 19 avril
 1er avril
@@ -883,6 +885,7 @@ République tchèque
 13 novembre
 18 juin
 22 septembre
+10 décembre
 24 février
 14 septembre
 15 septembre
@@ -905,15 +908,14 @@ République tchèque
 18 août
 27 septembre
 8 février
-4 avril
-3 juin
-23 septembre
-24 septembre
 
 0.311.544
 
 Entrée en vigueur
 
+2011
+2004 A
+2013 A
 2008 A
 2011 A
 2008 A
@@ -931,6 +933,7 @@ Entrée en vigueur
 2006
 2004
 2004 A
+2013 A
 2005
 2007 A
 2005
@@ -953,95 +956,94 @@ Entrée en vigueur
 2004
 2007 A
 2005 A
-2005
-2011
-2003 A
-2013 A
 
-1er juin
-2008
-19 mai
-2011
-1er mai
-2008
-12 août
-2011
-4 juin
-2011
-22 juin
-2013
-1er septembre 2006
+10 février
 3 juillet
-2005
-30 août
-2008
-3 juillet
-2005
-29 août
-2007
-3 juillet
-2005
-3 juillet
-2005
-3 juillet
-2005
-13 décembre 2006
-3 juillet
-2005
-3 juillet
-2005
-3 juillet
-2005
-14 octobre
-2007
-15 octobre
-2005
-3 juillet
-2005
-3 juillet
-2005
-8 mai
-2009
-3 juillet
-2005
-21 août
-2005
-3 juillet
-2005
-30 mars
-2006
-27 juillet
-2008
-3 juin
-2006
-20 octobre
-2006
-11 août
-2012
-1er août
-2007
-2 avril
-2006
-3 juillet
-2005
-3 juillet
-2005
-3 juillet
-2005
-3 juillet
-2005
-27 octobre
-2007
-3 juillet
-2005
-3 juillet
-2005
-3 juillet
-2011
-3 juillet
-2005
 24 octobre
+1er juin
+19 mai
+1er mai
+12 août
+4 juin
+22 juin
+1er septembre
+3 juillet
+30 août
+3 juillet
+29 août
+3 juillet
+3 juillet
+3 juillet
+13 décembre
+3 juillet
+3 juillet
+9 janvier
+3 juillet
+14 octobre
+15 octobre
+3 juillet
+3 juillet
+8 mai
+3 juillet
+21 août
+3 juillet
+30 mars
+27 juillet
+3 juin
+20 octobre
+11 août
+1er août
+2 avril
+3 juillet
+3 juillet
+3 juillet
+3 juillet
+27 octobre
+3 juillet
+
+2011
+2005
 2013
+2008
+2011
+2008
+2011
+2011
+2013
+2006
+2005
+2008
+2005
+2007
+2005
+2005
+2005
+2006
+2005
+2005
+2014
+2005
+2007
+2005
+2005
+2005
+2009
+2005
+2005
+2005
+2006
+2008
+2006
+2006
+2012
+2007
+2006
+2005
+2005
+2005
+2005
+2007
+2005
 13
 
 0.311.544
@@ -1055,6 +1057,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Pologne
+Portugal
+Pérou
+République tchèque
 Roumanie
 Rwanda
 République centrafricaine
@@ -1063,6 +1069,7 @@ Saint-Kitts-et-Nevis
 Saint-Vincent-et-les Grenadines
 Sao Tomé-et-Principe
 Serbie
+Sierra Leone
 Slovaquie
 Slovénie
 Suisse*
@@ -1076,9 +1083,15 @@ Tunisie*
 Turkménistan
 Turquie
 Ukraine
+Union européenne*
 Uruguay
+Venezuela*
 Zambie
 
+4 avril
+3 juin
+23 septembre
+24 septembre
 16 avril
 4 octobre
 6 octobre
@@ -1087,6 +1100,7 @@ Zambie
 29 octobre
 12 avril
 20 décembre
+12 août
 21 septembre
 21 mai
 27 novembre
@@ -1100,7 +1114,9 @@ Zambie
 28 mars
 4 mai
 4 juin
+21 mars
 3 avril
+10 juin
 24 avril
 
 *
@@ -1112,6 +1128,10 @@ a
 
 Entrée en vigueur
 
+2005
+2011
+2003 A
+2013 A
 2004 A
 2006 A
 2006 A
@@ -1120,6 +1140,7 @@ Entrée en vigueur
 2010 A
 2006 A
 2005 A
+2014
 2004
 2004
 2012 A
@@ -1133,9 +1154,15 @@ Entrée en vigueur
 2005 A
 2004
 2013 A
+2014
 2008 A
+2013 A
 2005 A
 
+3 juillet
+3 juillet
+3 juillet
+24 octobre
 3 juillet
 3 novembre
 5 novembre
@@ -1144,6 +1171,7 @@ Entrée en vigueur
 28 novembre
 12 mai
 19 janvier
+11 septembre
 3 juillet
 3 juillet
 27 décembre
@@ -1157,9 +1185,15 @@ Entrée en vigueur
 3 juillet
 3 juillet
 4 juillet
+20 avril
 3 mai
+10 juillet
 3 juillet
 
+2005
+2011
+2005
+2013
 2005
 2006
 2006
@@ -1168,6 +1202,7 @@ Entrée en vigueur
 2010
 2006
 2006
+2014
 2005
 2005
 2012
@@ -1181,21 +1216,23 @@ Entrée en vigueur
 2005
 2005
 2013
+2014
 2008
+2013
 2005
 
 Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les
-déclarations de tous les Etats parties concernant les autorités centrales, selon art. 13,
-par. 2)
+déclarations de tous les Etats parties concernant les autorités centrales, selon l’art. 13,
+par. 2).
 Objections
-Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception de
-celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse
-du site Internet des Nations Unies : http://treaties.un.org/ ou obtenus à la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
 
 Fabrication et trafic illicites d’armes à feu, de leurs pièces, éléments et
-munitions. Prot. add. à la Conv. contre la criminalité transnationale organisée
+munitions. Prot. add.
 
 0.311.544
 
