@@ -4,12 +4,13 @@ sr: "0.421.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/562_563_563"
 title: "Accordo del 13 febbraio 1969 istitutivo della Conferenza europea di biologia molecolare (con All.)"
 lang: "it"
-version: "2009-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/562_563_563/20090616/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-562_563_563-20090616-it-pdf-a.pdf"
+version: "2014-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/562_563_563/20140925/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-562_563_563-20140925-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.421.09
+
 Traduzione1
 
 Accordo
@@ -20,7 +21,7 @@ Approvato dall’Assemblea federale il 2 ottobre 19692
 Istrumento di ratificazione depositato dalla Svizzera il 24 novembre 1969
 Entrato in vigore per la Svizzera il 2 aprile 1970
 
-(Stato 16 giugno 2009)
+(Stato 25 settembre 2014)
 
 Gli Stati partecipi del presente Accordo,
 coscienti dell’importanza della biologia molecolare per il progresso della scienza e
@@ -32,6 +33,7 @@ al fine di promuovere attività di incontestabile valore scientifico,
 preso nota dell’accettazione da parte dell’Organizzazione europea di biologia molecolare (detta qui di seguito «OEBM») delle disposizioni previste nel presente Accordo
 che la concernono,
 hanno convenuto quanto segue:
+
 Art. I
 
 Istituzione della Conferenza
@@ -58,8 +60,7 @@ ricerca che desiderano accogliere professori invitati;
 
 RU 1970 563; FF 1969 I 737
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dall’originale francese.
 2
 RU 1970 562
 
@@ -129,7 +130,7 @@ e)
 può istituire, alla maggioranza di due terzi dei Membri presenti e votanti, gli
 organi sussidiari che si rivelano necessari;
 
-Conferenza europea di biologia molecolare
+Conferenza europea di biologia molecolare. Acc. istitutivo
 
 0.421.09
 
@@ -267,7 +268,7 @@ Conferenza designa dei Revisori per verificare i suoi conti e per esaminare, con
 
 4
 
-Conferenza europea di biologia molecolare
+Conferenza europea di biologia molecolare. Acc. istitutivo
 
 0.421.09
 
@@ -397,7 +398,7 @@ la Conferenza può stabilire giusta il paragrafo 1 del presente articolo.
 
 RS 0.120
 
-Conferenza europea di biologia molecolare
+Conferenza europea di biologia molecolare. Acc. istitutivo
 
 0.421.09
 
@@ -465,15 +466,16 @@ Svizzera
 
 0.421.09
 
-Conferenza europea di biologia molecolare
+Conferenza europea di biologia molecolare. Acc. istitutivo
 
-Campo d'applicazione il 16 giugno 20094
+Campo d’applicazione il 25 settembre 20144
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Austria
+Belgio
 Ceca, Repubblica
 Croazia
 Danimarca
@@ -489,8 +491,11 @@ Italia*
 Lussemburgo
 Norvegia
 Paesi Bassi*
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Polonia
 Portogallo
 Regno Unito*
@@ -503,6 +508,7 @@ Turchia
 Ungheria
 
 8 aprile
+12 ottobre
 11 ottobre
 2 marzo
 10 aprile
@@ -519,12 +525,12 @@ Ungheria
 27 gennaio
 10 febbraio
 10 febbraio
-
-*
+10 febbraio
 
 Entrata in vigore
 
 1970
+2010 A
 1994 A
 1998 A
 1970
@@ -541,7 +547,12 @@ Entrata in vigore
 1970
 1970
 1970
+1970
 
+10 febbraio
+1970
+10 febbraio
+1970
 1° novembre 1999 A
 7 febbraio
 1994 A
@@ -561,39 +572,49 @@ Entrata in vigore
 1992 A
 
 8 aprile
-1970
+12 ottobre
 11 ottobre
-1994
 2 marzo
-1998
 10 aprile
-1970
 30 gennaio
-2006
 21 giugno
-1977
 2 aprile
-1970
 2 aprile
-1970
 11 febbraio
-1972
 7 ottobre
-1974
 20 febbraio
-1978
-1° settembre 1970
+1° settembre
 20 giugno
-1972
 25 ottobre
+2 aprile
+2 aprile
+2 aprile
+2 aprile
+
+1970
+2010
+1994
+1998
+1970
+2006
+1977
+1970
+1970
+1972
+1974
+1978
+1970
+1972
 2007
+1970
+1970
+1970
+1970
+
 2 aprile
 1970
 2 aprile
 1970
-2 aprile
-1970
-1° gennaio 1986
 1° novembre 1999
 7 febbraio
 1994
@@ -613,17 +634,15 @@ Entrata in vigore
 6 maggio
 1992
 
+*
+
 Riserve e dichiarazioni, vedi qui appresso.
 
-Riserve e dichiarazioni
-Italia
-Con nota del 13 febbraio 1969, nel corso dei negoziati, la missione permanente
-d’Italia presso le organizzazioni internazionali in Ginevra, ha reso noto che la partecipazione finanziaria italiana, in relazione con l’articolo VII dell’Accordo istitutivo
-della Conferenza europea di biologia molecolare, sarà da considerarsi come limitata
 4
 
+RU 1970 563, 1972 1960, 1978 1489, 1989 177, 2004 4137, 2009 3695 e 2014 3201.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 9
 
@@ -631,11 +650,18 @@ Una versione aggiornata del campo d’applicazione è pubblicata sul sito Intern
 
 Scienza e ricerca
 
+Riserve e dichiarazioni
+Italia
+Con nota del 13 febbraio 1969, nel corso dei negoziati, la missione permanente
+d’Italia presso le organizzazioni internazionali in Ginevra, ha reso noto che la partecipazione finanziaria italiana, in relazione con l’articolo VII dell’Accordo istitutivo
+della Conferenza europea di biologia molecolare, sarà da considerarsi come limitata
 ad una quota parte di 69 804 $ (sessantanovemilaottocentoquattro dollari5) corrispondenti all’11,08 per cento del bilancio totale previsto.
+
 Paesi Bassi
 All’atto della firma, il plenipotenziario dei Paesi Bassi ha dichiarato che l’accordo si
 applica per ora solo al territorio del Regno sito in Europa come anche alle Antille
 olandesi.
+
 Regno Unito
 All’atto della firma, la Gran Bretagna ha fatto la seguente dichiarazione confermata
 poi al momento del deposito degli strumenti di ratifica:

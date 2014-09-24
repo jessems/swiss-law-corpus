@@ -4,8 +4,8 @@ sr: "0.421.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/562_563_563"
 title: "Übereinkommen vom 13. Februar 1969 zur Gründung einer Europäischen Konferenz für Molekularbiologie (mit Anlage)"
 lang: "de"
-version: "2009-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/562_563_563/20090616/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-562_563_563-20090616-de-pdf-a.pdf"
+version: "2014-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/562_563_563/20140925/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-562_563_563-20140925-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Oktober 19691
 Schweizerische Ratifikationsurkunde hinterlegt am 24. November 1969
 In Kraft getreten für die Schweiz am 2. April 1970
 
-(Stand am 16. Juni 2009)
+(Stand am 25. September 2014)
 
 Die Vertragsstaaten dieses Übereinkommens,
 überzeugt von der Bedeutung der Molekularbiologie für den Fortschritt der Wissenschaft und für das Wohl der Menschheit;
@@ -33,6 +33,7 @@ in Kenntnis dessen, dass die Europäische Molekularbiologie-Organisation (im
 folgenden als «EMBO» bezeichnet) die sie betreffenden Bestimmungen dieses
 Übereinkommens angenommen hat;
 sind wie folgt übereingekommen:
+
 Art. I
 
 Gründung der Konferenz
@@ -103,7 +104,7 @@ Vizepräsidenten, deren Amtszeit bis zur nächsten ordentlichen Tagung währt.
 
 2
 
-Europäische Konferenz für Molekularbiologie
+Gründung einer Europäischen Konferenz für Molekularbiologie. Übereink.
 
 0.421.09
 
@@ -246,7 +247,7 @@ c)
 durch alle sonstigen Einnahmen, insbesondere jegliche von privaten Organisationen und Privatpersonen angebotenen Schenkungen; deren Annahme
 bedarf jedoch der mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitgliedstaaten erteilten vorherigen Genehmigung durch die Konferenz.
 
-Europäische Konferenz für Molekularbiologie
+Gründung einer Europäischen Konferenz für Molekularbiologie. Übereink.
 
 Art. VII
 
@@ -355,7 +356,7 @@ nicht nach, so kann ihm seine Mitgliedschaft durch einen mit Zweidrittelmehrheit
 aller Mitgliedstaaten gefassten Beschluss der Konferenz entzogen werden. Diesen
 6
 
-Europäische Konferenz für Molekularbiologie
+Gründung einer Europäischen Konferenz für Molekularbiologie. Übereink.
 
 0.421.09
 
@@ -401,7 +402,12 @@ Absatz 1 bezeichneten Frist wird auf der Grundlage der tatsächlichen Ausgaben e
 endgültige Kostenteilung zwischen diesen Staaten vorgenommen. Zahlungen, die ein
 Staat über seinen auf diese Weise bestimmten endgültigen Anteil hinaus geleistet
 hat, werden ihm gutgeschrieben.
-
+Zu Urkund dessen haben die unterzeichneten, hierzu gehörig befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
+Geschehen zu Genf, am 13. Februar 1969, in deutscher, englischer und französischer
+Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die
+im Archiv der schweizerischen Regierung hinterlegt wird; diese übermittelt allen
+Unterzeichnerstaaten und beitretenden Staaten beglaubigte Abschriften.
+(Es folgen die Unterschriften)
 2
 
 SR 0.120
@@ -412,18 +418,6 @@ SR 0.120
 
 Wissenschaft und Forschung
 
-Zu Urkund dessen haben die unterzeichneten, hierzu gehörig befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
-Geschehen zu Genf, am 13. Februar 1969, in deutscher, englischer und französischer
-Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die
-im Archiv der schweizerischen Regierung hinterlegt wird; diese übermittelt allen
-Unterzeichnerstaaten und beitretenden Staaten beglaubigte Abschriften.
-(Es folgen die Unterschriften)
-
-8
-
-Europäische Konferenz für Molekularbiologie
-
-0.421.09
 Anlage
 
 Beitragsschlüssel, berechnet von CERN
@@ -462,13 +456,13 @@ Vereinigtes Königreich von Grossbritannien und Nordirland
 21,84
 100,00
 
-9
+8
+
+Gründung einer Europäischen Konferenz für Molekularbiologie. Übereink.
 
 0.421.09
 
-Wissenschaft und Forschung
-
-Geltungsbereich des Übereinkommens am 16. Juni 20093
+Geltungsbereich des Übereinkommens am 25. September 20143
 Vertragsstaaten
 
 Ratifikation
@@ -476,6 +470,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Belgien
 Dänemark
 Deutschland
 Estland
@@ -489,6 +484,11 @@ Italien*
 Kroatien
 Luxemburg
 Niederlande*
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Norwegen
 Österreich
 Polen
@@ -503,6 +503,8 @@ Türkei
 Ungarn
 Vereinigtes Königreich*
 
+12. Oktober
+2010 B
 10. April
 1970
 30. Juni
@@ -525,6 +527,47 @@ Vereinigtes Königreich*
 1998 B
 25. Oktober
 2007 B
+10. Februar
+1970
+10. Februar
+1970
+10. Februar
+1970
+
+12. Oktober
+2010
+10. April
+1970
+2. April
+1970
+30. Januar
+2006
+21. Juni
+1977
+2. April
+1970
+11. Februar
+1972
+7. Oktober
+1974
+20. Februar
+1978
+1. September 1970
+20. Juni
+1972
+2. März
+1998
+25. Oktober
+2007
+2. April
+1970
+2. April
+1970
+2. April
+1970
+
+10. Februar
+1970
 10. Februar
 1970
 27. Januar
@@ -551,29 +594,8 @@ Vereinigtes Königreich*
 2. April
 1970
 
-10. April
-1970
 2. April
 1970
-30. Januar
-2006
-21. Juni
-1977
-2. April
-1970
-11. Februar
-1972
-7. Oktober
-1974
-20. Februar
-1978
-1. September 1970
-20. Juni
-1972
-2. März
-1998
-25. Oktober
-2007
 2. April
 1970
 2. April
@@ -605,6 +627,18 @@ Vereinigtes Königreich*
 
 Vorbehalte und Erklärungen siehe hiernach.
 
+3
+
+AS 1970 562, 1972 1756, 1978 1489, 1989 177, 2004 4137, 2009 3695 und 2014 3201.
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(www.eda.admin.ch/vertraege).
+
+9
+
+0.421.09
+
+Wissenschaft und Forschung
+
 Vorbehalte und Erklärungen
 Italien
 Im Verlauf der Verhandlungen hat die ständige Vertretung Italiens bei den Vereinten
@@ -612,21 +646,12 @@ Nationen in Genf mit Note vom 13. Februar 1969 bekannt gegeben, dass in bezug
 auf Artikel VII des Übereinkommens zur Gründung einer europäischen Konferenz
 für Molekularbiologie der finanzielle Beitrag Italiens als beschränkt auf einen Anteil
 von 69 804 $ (neunundsechzigtausendachthundertundvier Dollar) oder 11,08 Prozent des Gesamtbudgets zu betrachten ist.
-3
-
-10
-
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
-
-Europäische Konferenz für Molekularbiologie
-
-0.421.09
 
 Niederlande
 Anlässlich der Unterzeichnung hat der niederländische Bevollmächtigte erklärt, dass
 das Übereinkommen vorerst nur auf das europäische Gebiet des Königreichs und die
 Niederländischen Antillen anwendbar sein werde.
+
 Vereinigtes Königreich
 Anlässlich der Unterzeichnung des Übereinkommens wurde die folgende Erklärung
 abgegeben, die von Grossbritannien bei der Hinterlegung der Ratifikationsurkunden
@@ -641,10 +666,4 @@ Dies kann durch die Umwandlung der Statistiken über Nettovolkseinkommen zu
 dem im Zeitpunkt der Berechnungen gültigen Wechselkurs oder durch gleichwertige
 Massnahmen geschehen.»
 
-11
-
-0.421.09
-
-12
-
-Wissenschaft und Forschung
+10

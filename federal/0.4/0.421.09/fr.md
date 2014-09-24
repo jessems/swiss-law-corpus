@@ -4,8 +4,8 @@ sr: "0.421.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/562_563_563"
 title: "Accord du 13 février 1969 instituant la Conférence européenne de biologie moléculaire (avec annexe)"
 lang: "fr"
-version: "2009-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/562_563_563/20090616/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-562_563_563-20090616-fr-pdf-a.pdf"
+version: "2014-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/562_563_563/20140925/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-562_563_563-20140925-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 2 octobre 19691
 Instrument de ratification déposé par la Suisse le 24 novembre 1969
 Entré en vigueur pour la Suisse le 2 avril 1970
 
-(Etat le 16 juin 2009)
+(Etat le 25 septembre 2014)
 
 Les Etats parties au présent Accord,
 conscients du rôle important joué par la biologie moléculaire pour le progrès de la
@@ -34,6 +34,7 @@ prenant acte de l’acceptation par l’Organisation européenne de biologie mol
 appelée ci-après «l’OEBM», des dispositions contenues dans le présent Accord et la
 concernant,
 sont convenus de ce qui suit:
+
 Art. I
 
 Institution de la Conférence
@@ -124,7 +125,7 @@ e)
 
 peut, par une décision prise à la majorité des deux tiers des Membres présents et votants, créer les organes subsidiaires qui se révéleraient nécessaires;
 
-Conférence européenne de biologie moléculaire
+Conférence européenne de biologie moléculaire. Ac.
 
 0.421.09
 
@@ -266,7 +267,7 @@ de versement.
 
 4
 
-Conférence européenne de biologie moléculaire
+Conférence européenne de biologie moléculaire. Ac.
 
 0.421.09
 
@@ -392,7 +393,7 @@ la Charte des Nations Unies2.
 
 RS 0.120
 
-Conférence européenne de biologie moléculaire
+Conférence européenne de biologie moléculaire. Ac.
 
 Art. XII
 
@@ -469,16 +470,19 @@ Suisse
 
 0.421.09
 
-Conférence européenne de biologie moléculaire
+Conférence européenne de biologie moléculaire. Ac.
 
-Champ d’application le 16 juin 20093
+Champ d’application le 25 septembre 20143
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Entrée en vigueur
+
 Allemagne
 Autriche
+Belgique
 Croatie
 Danemark
 Espagne
@@ -494,6 +498,11 @@ Italie*
 Luxembourg
 Norvège
 Pays-Bas*
+Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pologne
 Portugal
 République tchèque
@@ -506,6 +515,7 @@ Turquie
 
 30 juin
 8 avril
+12 octobre
 2 mars
 10 avril
 10 novembre
@@ -521,22 +531,12 @@ Turquie
 25 octobre
 27 janvier
 10 février
-1er novembre
-7 février
-11 octobre
-2 avril
-30 mai
-24 juin
-13 février
-24 novembre
-15 juillet
-
-*
-
-Entrée en vigueur
+10 février
+10 février
 
 1969
 1970
+2010 A
 1998 A
 1970
 1970
@@ -552,18 +552,12 @@ Entrée en vigueur
 2007 A
 1970
 1970
-1999 A
-1994 A
-1994 A
 1970
-2007 A
-1997 A
-1969
-1969
-1993 A
+1970
 
 2 avril
 8 avril
+12 octobre
 2 mars
 10 avril
 10 novembre
@@ -579,18 +573,12 @@ Entrée en vigueur
 25 octobre
 2 avril
 2 avril
-1er novembre
-7 février
-11 octobre
-2 avril
-30 mai
-24 juin
 2 avril
 2 avril
-15 juillet
 
 1970
 1970
+2010
 1998
 1970
 1970
@@ -606,6 +594,47 @@ Entrée en vigueur
 2007
 1970
 1970
+1970
+1970
+
+10 février
+10 février
+1er novembre
+7 février
+11 octobre
+2 avril
+30 mai
+24 juin
+13 février
+24 novembre
+15 juillet
+
+1970
+1970
+1999 A
+1994 A
+1994 A
+1970
+2007 A
+1997 A
+1969
+1969
+1993 A
+
+2 avril
+2 avril
+1er novembre
+7 février
+11 octobre
+2 avril
+30 mai
+24 juin
+2 avril
+2 avril
+15 juillet
+
+1970
+1970
 1999
 1994
 1994
@@ -616,7 +645,21 @@ Entrée en vigueur
 1970
 1993
 
+*
+
 Réserves et déclarations, voir ci-après.
+
+3
+
+RO 1970 563, 1972 1779, 1978 1489, 1989 177, 2004 4137, 2009 3695, 2014 3201.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+9
+
+0.421.09
+
+Science et recherche
 
 Réserves et déclarations
 Italie
@@ -625,21 +668,12 @@ auprès des organisations internationales à Genève a fait connaître qu’en r
 avec l’art. VII de l’Accord institutif de la Conférence européenne de biologie moléculaire, la contribution financière italienne doit être considérée comme limitée à une
 quote-part de 69 804 $ (soixante-neuf mille huit cent quatre dollars) équivalant à
 11,08 % du budget total prévu.
-3
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-9
-
-0.421.09
-
-Science et recherche
 
 Pays-Bas
 En procédant à la signature, le plénipotentiaire des Pays-Bas a déclaré que l’accord
 ne s’appliquera pour le moment qu’au territoire du Royaume situé en Europe et aux
 Antilles Néerlandaises.
+
 Royaume-Uni
 Lors de la signature de l’accord, le Royaume-Uni a fait la déclaration suivante
 qu’elle a confirmée en déposant ses instruments de ratification:
