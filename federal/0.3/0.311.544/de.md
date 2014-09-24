@@ -4,8 +4,8 @@ sr: "0.311.544"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/14"
 title: "Zusatzprotokoll vom 31. Mai 2001 gegen die unerlaubte Herstellung von Schusswaffen, dazugehörigen Teilen und Komponenten und Munition und gegen den unerlaubten Handel damit zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2013-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20131002/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-14-20131002-de-pdf-a.pdf"
+version: "2014-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20140925/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-14-20140925-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 23. Dezember 20112
 Schweizerische Beitrittsurkunde hinterlegt am 27. November 2012
 In Kraft getreten für die Schweiz am 27. Dezember 2012
 
-(Stand am 2. Oktober 2013)
+(Stand am 25. September 2014)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -42,8 +42,7 @@ umfassendes internationales Übereinkommen gegen die grenzüberschreitende organ
 Handels damit zu erörtern,
 eingedenk des Grundsatzes der Gleichberechtigung und der Selbstbestimmung der
 Völker, der in der Charta der Vereinten Nationen3 und der Erklärung über völkerrechtliche Grundsätze für freundschaftliche Beziehungen und Zusammenarbeit
-zwischen den Staaten im Einklang mit der Charta der Vereinten Nationen verankert
-ist,
+
 AS 2013 65; BBl 2011 4555
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
@@ -58,6 +57,8 @@ SR 0.120
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+zwischen den Staaten im Einklang mit der Charta der Vereinten Nationen verankert
+ist,
 überzeugt, dass die Ergänzung des Übereinkommens der Vereinten Nationen gegen
 die grenzüberschreitende organisierte Kriminalität4 durch eine internationale Übereinkunft gegen die unerlaubte Herstellung von Schusswaffen, dazugehörigen Teilen
 und Komponenten und Munition und gegen den unerlaubten Handel damit für die
@@ -88,24 +89,17 @@ Art. 3
 Begriffsbestimmungen
 
 Im Sinne dieses Protokolls:
+a)
 
 4
 
 2
-
-a)
 
 bezeichnet der Ausdruck «Schusswaffe» jede tragbare Feuerwaffe, mit Ausnahme antiker Schusswaffen oder deren Nachbildungen, die Schrot, eine
 Kugel oder ein anderes Geschoss mittels Treibladung durch einen Lauf verschiesst, die für diesen Zweck gebaut ist oder die ohne weiteres für diesen
 Zweck umgebaut werden kann. Antike Schusswaffen und deren Nachbildungen werden nach innerstaatlichem Recht definiert. Zu den antiken
 Schusswaffen zählen jedoch keinesfalls nach 1899 hergestellte Schusswaffen;
 
-b)
-
-bezeichnet der Ausdruck «Teile und Komponenten» jedes eigens für eine
-Schusswaffe konstruierte und für ihr Funktionieren wesentliche Teil oder
-Ersatzteil, insbesondere den Lauf, den Rahmen oder das Gehäuse, den
-Schlitten oder die Trommel, den Verschluss oder das Verschlussstück, und
 SR 0.311.54
 
 Unerlaubte Herstellung von Schusswaffen, dazugehörigen Teilen und
@@ -113,8 +107,15 @@ Komponenten und Munition und unerlaubter Handel damit. Zusatzprotokoll
 
 0.311.544
 
+b)
+
+bezeichnet der Ausdruck «Teile und Komponenten» jedes eigens für eine
+Schusswaffe konstruierte und für ihr Funktionieren wesentliche Teil oder
+Ersatzteil, insbesondere den Lauf, den Rahmen oder das Gehäuse, den
+Schlitten oder die Trommel, den Verschluss oder das Verschlussstück, und
 jede zur Dämpfung des Knalls einer Schusswaffe bestimmte oder umgebaute
 Vorrichtung;
+
 c)
 
 bezeichnet der Ausdruck «Munition» die vollständige Munition oder ihre
@@ -159,15 +160,14 @@ Geltungsbereich
 (1) Dieses Protokoll findet Anwendung, soweit darin nichts anderes bestimmt ist,
 auf die Verhütung der unerlaubten Herstellung von Schusswaffen, dazugehörigen
 Teilen und Komponenten und Munition und des unerlaubten Handels damit und auf
-die Untersuchung und Strafverfolgung der in Übereinstimmung mit Artikel 5 umschriebenen Straftaten, wenn diese Straftaten grenzüberschreitender Natur sind und
-eine organisierte kriminelle Gruppe daran mitgewirkt hat.
-
-3
+die Untersuchung und Strafverfolgung der in Übereinstimmung mit Artikel 5 um3
 
 0.311.544
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+schriebenen Straftaten, wenn diese Straftaten grenzüberschreitender Natur sind und
+eine organisierte kriminelle Gruppe daran mitgewirkt hat.
 (2) Dieses Protokoll findet keine Anwendung auf Transaktionen zwischen Staaten
 oder auf staatliche Transfers in Fällen, in denen die Anwendung des Protokolls das
 Recht eines Vertragsstaats berühren würde, im Interesse der nationalen Sicherheit
@@ -604,7 +604,7 @@ Komponenten und Munition und unerlaubter Handel damit. Zusatzprotokoll
 
 0.311.544
 
-Geltungsbereich am 2. Oktober 20135
+Geltungsbereich am 25. September 20145
 Vertragsstaaten
 
 Ratifikation
@@ -615,6 +615,7 @@ Inkrafttreten
 
 Albanien
 Algerien*
+Angola
 Antigua und Barbuda
 Argentinien*
 Armenien**
@@ -631,13 +632,16 @@ Burkina Faso
 Burundi
 Chile
 Costa Rica
+Côte d’Ivoire
 Dominica
 Dominikanische Republik
 Ecuador
 El Salvador*
 Estland
+Europäische Union*
 Finnland*
 Gabun
+Ghana
 Grenada
 Griechenland
 Guatemala*
@@ -647,14 +651,12 @@ Haiti
 Honduras
 Indien
 Irak
-Italien
-Jamaika
-Kambodscha
 
 8. Februar
 2008 B
 25. August
 2004 B
+19. September 2014 B
 27. April
 2010 B
 18. Dezember 2006
@@ -682,6 +684,8 @@ Kambodscha
 17. Juni
 2010 B
 9. September 2003
+25. Oktober
+2012 B
 17. Mai
 2013 B
 7. April
@@ -691,9 +695,13 @@ Kambodscha
 2004
 12. Mai
 2004
+21. März
+2014
 17. Mai
 2011
 22. September 2010 B
+14. Januar
+2014 B
 21. Mai
 2004 B
 11. Januar
@@ -711,15 +719,13 @@ Kambodscha
 2011
 23. Mai
 2013 B
-2. August
-2006
-29. September 2003
-12. Dezember 2005 B
 
 9. März
 2008
 3. Juli
 2005
+19. Oktober
+2014
 27. Mai
 2010
 17. Januar
@@ -752,6 +758,7 @@ Kambodscha
 2010
 3. Juli
 2005
+24. November 2012
 16. Juni
 2013
 7. Mai
@@ -762,10 +769,14 @@ Kambodscha
 2005
 3. Juli
 2005
+20. April
+2014
 16. Juni
 2011
 22. Oktober
 2010
+13. Februar
+2014
 3. Juli
 2005
 10. Februar
@@ -784,16 +795,11 @@ Kambodscha
 2011
 22. Juni
 2013
-1. September 2006
-3. Juli
-2005
-11. Januar
-2006
 
 5
 
-AS 2013 65 3525. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
-Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2013 65 3525 und 2014 3199. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -809,6 +815,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Italien
+Jamaika
+Kambodscha
 Kap Verde
 Kasachstan
 Kenia
@@ -822,6 +831,7 @@ Lettland
 Libanon
 Liberia
 Libyen
+Liechtenstein*
 Litauen*
 Madagaskar
 Malawi*
@@ -848,11 +858,11 @@ Peru
 Polen
 Portugal
 Ruanda
-Rumänien
-Sambia
-Saudi-Arabien*
-Schweden
 
+2. August
+2006
+29. September 2003
+12. Dezember 2005 B
 15. Juli
 2004 B
 31. Juli
@@ -875,6 +885,7 @@ Schweden
 22. September 2004 B
 18. Juni
 2004
+10. Dezember 2013 B
 24. Februar
 2005
 15. September 2005
@@ -920,15 +931,12 @@ Schweden
 2011
 4. Oktober
 2006 B
-16. April
-2004 B
-24. April
-2005 B
-11. März
-2008 B
-28. Juni
-2011
 
+1. September 2006
+3. Juli
+2005
+11. Januar
+2006
 3. Juli
 2005
 30. August
@@ -953,6 +961,8 @@ Schweden
 2005
 3. Juli
 2005
+9. Januar
+2014
 3. Juli
 2005
 15. Oktober
@@ -1003,14 +1013,6 @@ Schweden
 3. Juli
 2011
 3. November 2006
-3. Juli
-2005
-3. Juli
-2005
-10. April
-2008
-28. Juli
-2011
 
 14
 
@@ -1027,9 +1029,14 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Rumänien
+Sambia
+Saudi-Arabien*
+Schweden
 Schweiz*
 Senegal
 Serbien
+Sierra Leone
 Slowakei
 Slowenien
 Spanien*
@@ -1049,13 +1056,24 @@ Uganda
 Ukraine
 Ungarn
 Uruguay
+Venezuela*
 Zentralafrikanische Republik
 Zypern
 
+16. April
+2004 B
+24. April
+2005 B
+11. März
+2008 B
+28. Juni
+2011
 27. November 2012 B
 7. April
 2006
 20. Dezember 2005 B
+12. August
+2014
 21. September 2004
 21. Mai
 2004
@@ -1090,16 +1108,27 @@ Zypern
 2011 B
 3. April
 2008 B
+10. Juni
+2013 B
 6. Oktober
 2006 B
 6. August
 2003
 
+3. Juli
+2005
+3. Juli
+2005
+10. April
+2008
+28. Juli
+2011
 27. Dezember 2012
 7. Mai
 2006
 19. Januar
 2006
+11. September 2014
 3. Juli
 2005
 3. Juli
@@ -1136,6 +1165,8 @@ Zypern
 2011
 3. Mai
 2008
+10. Juli
+2013
 5. November 2006
 3. Juli
 2005
