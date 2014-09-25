@@ -4,8 +4,8 @@ sr: "0.421.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332"
 title: "Übereinkommen vom 10. Mai 1973 zur Errichtung eines Europäischen Laboratoriums für Molekularbiologie (mit Anlage)"
 lang: "de"
-version: "2009-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20090616/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20090616-de-pdf-a.pdf"
+version: "2014-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20140926/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20140926-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,12 +21,10 @@ Von der Bundesversammlung genehmigt am 12. Dezember 19731
 Schweizerische Ratifikationsurkunde hinterlegt am 14. Dezember 1973
 In Kraft getreten für die Schweiz am 4. Juli 1974
 
-(Stand am 16. Juni 2009)
+(Stand am 26. September 2014)
 
 Das Königreich Dänemark, die Bundesrepublik Deutschland, die Französische
-Republik, der Staat Israel, die Italienische Republik, das Königreich der
-Niederlande, die Republik Österreich, das Königreich Schweden, die Schweizerische
-Eidgenossenschaft, das Vereinigte Königreich von Grossbritannien und Nordirland,
+Republik, der Staat Israel, die Italienische Republik, das Königreich der Niederlande, die Republik Österreich, das Königreich Schweden, die Schweizerische Eidgenossenschaft, das Vereinigte Königreich von Grossbritannien und Nordirland,
 die Vertragsparteien des am 13. Februar 19692 in Genf unterzeichneten Übereinkommens zur Gründung einer Europäischen Konferenz für Molekularbiologie (im
 folgenden als «EKMB» bezeichnet) sind;
 in der Erwägung, dass die bestehende internationale Zusammenarbeit auf dem
@@ -38,13 +36,13 @@ betrieben wird, in solcher Weise festzulegen, dass sie von einer Änderung des �
 in Kenntnis dessen, dass die EKMB die sie betreffenden Bestimmungen dieses
 Übereinkommens angenommen hat;
 sind wie folgt übereingekommen:
+
 Art. I
 
 Errichtung des Laboratoriums
 
 (1) Hiermit wird ein Europäisches Laboratorium für Molekularbiologie (im folgenden als «Laboratorium» bezeichnet) als eine zwischenstaatliche Einrichtung errichtet.
 (2) Sitz des Laboratoriums ist Heidelberg, Bundesrepublik Deutschland.
-
 AS 1974 1332; BBl 1973 II 37
 1
 AS 1974 1331
@@ -114,7 +112,7 @@ Mitgliedstaaten des Laboratoriums sind die Vertragsparteien dieses Übereinkomme
 
 2
 
-Europäisches Laboratorium für Molekularbiologie
+Gründung eines Europäischen Laboratoriums für Molekularbiologie. Übereink.
 
 Art. IV
 
@@ -235,7 +233,7 @@ Jeder Mitgliedstaat hat im Rat eine Stimme.
 Staaten, die dieses Übereinkommen unterzeichnet, aber noch nicht ratifiziert, angenommen oder genehmigt haben, können sich noch zwei
 Jahre lang, nachdem dieses Übereinkommen gemäss Artikel XV Ab-
 
-Europäisches Laboratorium für Molekularbiologie
+Gründung eines Europäischen Laboratoriums für Molekularbiologie. Übereink.
 
 0.421.091
 
@@ -333,17 +331,15 @@ Haushaltsplan
 
 (1) Das Rechnungsjahr des Laboratoriums läuft vom 1. Januar bis zum 31. Dezember.
 (2) Der Generaldirektor legt alljährlich spätestens am 1. Oktober dem Rat zur Prüfung und Genehmigung einen Haushaltsplan vor, der ins einzelne gehende Voranschläge der Einnahmen und Ausgaben des Laboratoriums für das folgende Rechnungsjahr enthält.
-
-6
-
-Europäisches Laboratorium für Molekularbiologie
-
-0.421.091
-
 (3) Das Laboratorium wird finanziert durch:
 a)
+6
 
 die finanziellen Beiträge der Mitgliedstaaten;
+
+Gründung eines Europäischen Laboratoriums für Molekularbiologie. Übereink.
+
+0.421.091
 
 b)
 
@@ -386,6 +382,8 @@ Alle nach Buchstabe a) entrichteten Beiträge werden zur Senkung der Beiträge d
 
 (4) Wird nach dem Inkrafttreten dieses Übereinkommens ein Staat Vertragspartei
 oder hört er auf, Vertragspartei zu sein, so wird der in Absatz (1) erwähnte Beitragsschlüssel geändert. Der neue Schlüssel tritt mit Beginn des folgenden Rechnungsjahres in Kraft.
+(5) Der Generaldirektor notifiziert den Mitgliedstaaten die Höhe ihrer Jahresbeiträge und, im Einvernehmen mit dem Finanzausschuss, die Termine, zu denen die
+Zahlungen fällig werden.
 
 7
 
@@ -393,8 +391,6 @@ oder hört er auf, Vertragspartei zu sein, so wird der in Absatz (1) erwähnte B
 
 Wissenschaft und Forschung
 
-(5) Der Generaldirektor notifiziert den Mitgliedstaaten die Höhe ihrer Jahresbeiträge und, im Einvernehmen mit dem Finanzausschuss, die Termine, zu denen die
-Zahlungen fällig werden.
 (6) Der Generaldirektor sorgt für die richtige Verbuchung aller Einnahmen und
 Ausgaben.
 (7) Der Rat ernennt Rechnungsprüfer zur Überprüfung der Buchführung des Laboratoriums. Die Rechnungsprüfer legen dem Rat einen Bericht über die Jahresabrechnungen vor.
@@ -432,19 +428,18 @@ auf die Hinterlegung des Vorschlags beim Generaldirektor folgt. Ein Änderungsvo
 durch die Mitgliedstaaten. Diese notifizieren die Annahme schriftlich der schweizerischen Regierung.
 (3) Änderungen treten dreissig Tage nach Hinterlegung der letzten schriftlichen
 Annahmenotifikation in Kraft.
-
-8
-
-Europäisches Laboratorium für Molekularbiologie
-
 Art. XIV
-
-0.421.091
 
 Auflösung
 
 Das Laboratorium wird aufgelöst, wenn die Anzahl der Mitgliedstaaten zu irgendeinem Zeitpunkt unter drei sinkt. Vorbehaltlich einer Vereinbarung, die gegebenenfalls im Zeitpunkt der Auflösung zwischen den Mitgliedstaaten getroffen wird, ist
 der Staat, in dem sich der Sitz des Laboratoriums befindet, für die Abwicklung
+8
+
+Gründung eines Europäischen Laboratoriums für Molekularbiologie. Übereink.
+
+0.421.091
+
 verantwortlich. Soweit die Mitgliedstaaten nichts anderes beschliessen, wird ein
 Überschuss unter diejenigen Staaten verteilt, die im Zeitpunkt der Auflösung Mitglieder des Laboratoriums sind, und zwar im Verhältnis der von ihnen geleisteten
 Zahlungen. Ergibt sich ein Fehlbetrag, so ist er von diesen Mitgliedstaaten im Verhältnis ihrer für das laufende Rechnungsjahr festgesetzten Beiträge zu decken.
@@ -491,17 +486,18 @@ i)
 Dieses Übereinkommen bleibt zunächst sieben Jahre in Kraft. Danach
 bleibt es auf unbestimmte Zeit in Kraft, es sei denn, der Rat beschliesst
 spätestens ein Jahr vor Ablauf der Siebenjahresfrist mit Zweidrittelmehrheit aller Mitgliedstaaten, dieses Übereinkommen um eine
+bestimmte Zeit zu verlängern oder es zu beenden, vorausgesetzt, dass
+die Beiträge der dafür stimmenden Mitgliedstaaten mindestens zwei
+Drittel der gesamten Beiträge zu dem Haushalt des Laboratoriums ausmachen.
+
 9
 
 0.421.091
 
-ii)
-
 Wissenschaft und Forschung
 
-bestimmte Zeit zu verlängern oder es zu beenden, vorausgesetzt, dass
-die Beiträge der dafür stimmenden Mitgliedstaaten mindestens zwei
-Drittel der gesamten Beiträge zu dem Haushalt des Laboratoriums ausmachen.
+ii)
+
 Eine Beendigung des Übereinkommens zur Gründung der EKMB lässt
 die Geltung des vorliegenden Übereinkommens unberührt.
 
@@ -554,6 +550,9 @@ Art. XVIII
 
 (1) Für die Zeit vom Inkrafttreten dieses Übereinkommens bis zum darauf folgenden 31. Dezember trifft der Rat Haushaltsregelungen, und die Ausgaben werden
 durch Veranlagung der Mitgliedstaaten nach den Absätzen (2) und (3) gedeckt.
+(2) Die Staaten, die bei Inkrafttreten dieses Übereinkommens Vertragsparteien sind,
+und die Staaten, die bis zum darauffolgenden 31. Dezember Vertragsparteien werden, bestreiten gemeinsam die gesamten Ausgaben, die in den Haushaltsregelungen
+vorgesehen sind, die der Rat nach Absatz (1) dieses Artikels treffen kann.
 
 3
 
@@ -561,13 +560,10 @@ durch Veranlagung der Mitgliedstaaten nach den Absätzen (2) und (3) gedeckt.
 
 SR 0.120
 
-Europäisches Laboratorium für Molekularbiologie
+Gründung eines Europäischen Laboratoriums für Molekularbiologie. Übereink.
 
 0.421.091
 
-(2) Die Staaten, die bei Inkrafttreten dieses Übereinkommens Vertragsparteien sind,
-und die Staaten, die bis zum darauffolgenden 31. Dezember Vertragsparteien werden, bestreiten gemeinsam die gesamten Ausgaben, die in den Haushaltsregelungen
-vorgesehen sind, die der Rat nach Absatz (1) dieses Artikels treffen kann.
 (3) Die Veranlagung der Staaten nach Absatz (2) dieses Artikels wird vorläufig je
 nach den Erfordernissen und im Einklang mit Artikel X Absätze (1) und (2) dieses
 Übereinkommens vorgenommen. Nach Ablauf der in Absatz (1) dieses Artikels
@@ -622,11 +618,11 @@ Vereinigtes Königreich von Grossbritannien und Nordirland
 18.508
 100.000
 
+Gründung eines Europäischen Laboratoriums für Molekularbiologie. Übereink.
+
 0.421.091
 
-Europäisches Laboratorium für Molekularbiologie
-
-Geltungsbereich des Übereinkommens am 16. Juni 20094
+Geltungsbereich am 26. September 20144
 Vertragsstaaten
 
 Ratifikation
@@ -634,6 +630,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Belgien
 Dänemark
 Deutschland
 Finnland
@@ -652,8 +649,11 @@ Portugal
 Schweden
 Schweiz
 Spanien
+Tschechische Republik
 Vereinigtes Königreich
 
+12. Oktober
+2010 B
 12. November 1973
 10. Oktober
 1973
@@ -685,8 +685,12 @@ Vereinigtes Königreich
 1974
 14. Dezember 1973
 24. November 1987 B
+26. Mai
+2014 B
 11. Dezember 1973
 
+12. Oktober
+2010
 4. Juli
 1974
 4. Juli
@@ -720,6 +724,8 @@ Vereinigtes Königreich
 4. Juli
 1974
 24. November 1987
+26. Mai
+2014
 4. Juli
 1974
 
@@ -739,8 +745,8 @@ späteren Zeitpunkt, die Geltung des Übereinkommens auf diese Länder zu erweit
 
 4
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1974 1332, 1978 1490, 1985 1339, 1987 801, 1989 131, 2004 4139, 2009 3873 und
+2014 3203. Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 13
 

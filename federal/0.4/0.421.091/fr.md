@@ -4,8 +4,8 @@ sr: "0.421.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332"
 title: "Accord du 10 mai 1973 instituant le Laboratoire européen de biologie moléculaire (avec annexe)"
 lang: "fr"
-version: "2009-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20090616/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20090616-fr-pdf-a.pdf"
+version: "2014-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20140926/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20140926-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,29 +21,30 @@ Approuvé par l’Assemblée fédérale le 12 décembre 19731
 Instrument de ratification déposé par la Suisse le 14 décembre 1973
 Entré en vigueur pour la Suisse le 4 juillet 1974
 
-(Etat le 16
+(Etat le 26
 
-juin 2009)
+septembre 2014)
 
 La République fédérale d’Allemagne, la République d’Autriche, le Royaume de
 Danemark, la République française, l’Etat d’Israël, la République italienne,
 le Royaume des Pays-Bas, le Royaume-Uni de Grande-Bretagne et d’Irlande
 du Nord, le Royaume de Suède, la Confédération suisse,
 parties à l’Accord instituant la Conférence européenne de biologie moléculaire (ciaprès dénommée «la CEBM») signé à Genève le 13 février 19692;
-Considérant que la coopération internationale existant dans le domaine de la biologie
+considérant que la coopération internationale existant dans le domaine de la biologie
 moléculaire devrait être étendue par l’institution d’un Laboratoire européen de
 biologie moléculaire, et prenant acte des propositions soumises à cette fin par
 l’Organisation européenne de biologie moléculaire (ci-après dénommée
 «l’OEBM»);
-Vu la décision en date du 28 juin 1972 par laquelle la CEBM a approuvé le projet
+vu la décision en date du 28 juin 1972 par laquelle la CEBM a approuvé le projet
 d’un tel Laboratoire conformément au paragraphe 3 de l’Article Il dudit Accord, en
 vertu duquel des Projets Spéciaux peuvent être établis;
-Désireux de préciser les clauses et conditions selon lesquelles le Laboratoire est
+désireux de préciser les clauses et conditions selon lesquelles le Laboratoire est
 institué et exploité, de telle sorte que lesdites clauses et conditions ne soient pas
 affectées par une modification quelconque à l’Accord instituant la CEBM;
-Prenant acte de l’acceptation par la CEBM des dispositions du présent Accord qui la
+prenant acte de l’acceptation par la CEBM des dispositions du présent Accord qui la
 concernent;
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
+
 Art. I
 
 Institution du Laboratoire
@@ -121,7 +122,7 @@ Les Etats parties au présent Accord sont les Etats membres du Laboratoire.
 
 2
 
-Laboratoire européen de biologie moléculaire
+Laboratoire européen de biologie moléculaire. Ac.
 
 Art. IV
 
@@ -252,7 +253,7 @@ précédents.
 
 4
 
-Laboratoire européen de biologie moléculaire
+Laboratoire européen de biologie moléculaire. Ac.
 
 0.421.091
 
@@ -371,7 +372,7 @@ de 0,88867088 gramme d’or fin.
 
 6
 
-Laboratoire européen de biologie moléculaire
+Laboratoire européen de biologie moléculaire. Ac.
 
 Art. X
 
@@ -473,7 +474,7 @@ instruments appropriés sont déposés auprès du Gouvernement suisse.
 adhérer à tout moment ultérieur.
 8
 
-Laboratoire européen de biologie moléculaire
+Laboratoire européen de biologie moléculaire. Ac.
 
 0.421.091
 
@@ -599,7 +600,7 @@ archives du Gouvernement suisse, lequel en délivrera des copies certifiées con
 
 RS 0.120
 
-Laboratoire européen de biologie moléculaire
+Laboratoire européen de biologie moléculaire. Ac.
 
 0.421.091
 Annexe
@@ -641,7 +642,7 @@ Suisse
 
 Science et recherche
 
-Champ d’application de l’accord le 16 juin 20094
+Champ d’application le 26 septembre 20144
 Etats parties
 
 Ratification
@@ -649,6 +650,7 @@ Adhésion (A)
 
 Allemagne
 Autriche
+Belgique
 Croatie
 Danemark
 Espagne
@@ -663,12 +665,14 @@ Luxembourg
 Norvège
 Pays-Bas*
 Portugal
+République tchèque
 Royaume-Uni
 Suède
 Suisse
 
 10 octobre
 26 septembre
+12 octobre
 29 août
 12 novembre
 24 novembre
@@ -683,16 +687,16 @@ Suisse
 8 octobre
 13 mars
 11 février
+26 mai
 11 décembre
 15 février
 14 décembre
-
-*
 
 Entrée en vigueur
 
 1973
 1975
+2010 A
 2006 A
 1973
 1987 A
@@ -707,12 +711,14 @@ Entrée en vigueur
 1986 A
 1974
 1999
+2014 A
 1973
 1974
 1973
 
 4 juillet
 26 septembre
+12 octobre
 29 août
 4 juillet
 24 novembre
@@ -727,12 +733,14 @@ Entrée en vigueur
 8 octobre
 4 juillet
 11 février
+26 mai
 4 juillet
 4 juillet
 4 juillet
 
 1974
 1975
+2010
 2006
 1974
 1987
@@ -747,11 +755,27 @@ Entrée en vigueur
 1986
 1974
 1999
+2014
 1974
 1974
 1974
 
+*
+
 Réserves et déclarations, voir ci-après.
+
+4
+
+RO 1974 1332, 1978 1490, 1985 1339, 1987 801, 1989 131, 2004 4139, 2009 3873,
+2014 3203.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+12
+
+Laboratoire européen de biologie moléculaire. Ac.
+
+0.421.091
 
 Réserves et déclarations
 Pays-Bas
@@ -764,9 +788,10 @@ les Antilles Néerlandaises, se réserve le droit d’étendre, à la demande du
 de l’accord à ces Pays à la date du dépôt de l’instrument de ratification du Royaume
 ou à une date ultérieure.
 
-4
+13
 
-12
+0.421.091
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+14
+
+Science et recherche

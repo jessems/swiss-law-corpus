@@ -4,12 +4,13 @@ sr: "0.421.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332"
 title: "Accordo del 10 maggio 1973 istitutivo del Laboratorio europeo di biologia molecolare (con All.)"
 lang: "it"
-version: "2009-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20090616/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20090616-it-pdf-a.pdf"
+version: "2014-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20140926/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20140926-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.421.091
+
 Traduzione1
 
 Accordo
@@ -20,7 +21,7 @@ Approvato dall’Assemblea federale il 12 dicembre 19732
 Istrumento di ratificazione depositato dalla Svizzera il 14 dicembre 1973
 Entrato in vigore per la Svizzera il 4 luglio 1974
 
-(Stato 16 giugno 2009)
+(Stato 26 settembre 2014)
 
 La Repubblica d’Austria, il Regno di Danimarca, la Repubblica francese,
 la Repubblica federale di Germania, lo Stato d’Israele, la Repubblica italiana,
@@ -40,6 +41,7 @@ modifica, qualunque essa sia, apportata all’Accordo istitutivo della CEBM;
 prendendo atto dell’accettazione, da parte della CEBM, dei disposti del presente
 Accordo che la concernono;
 hanno convenuto quanto segue:
+
 Art. I
 
 Istituzione del Laboratorio
@@ -50,8 +52,7 @@ molecolare, come ente intergovernativo, denominato qui di seguito «il Laborator
 
 RU 1974 1332; FF 1973 II 29
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta
+Dall’originale francese.
 2
 RU 1974 1331
 3
@@ -123,7 +124,7 @@ votanti.
 
 2
 
-Laboratorio europeo di biologia molecolare
+Laboratorio europeo di biologia molecolare. Acc. istitutivo
 
 Art. V
 
@@ -266,7 +267,7 @@ delle norme concernenti la sua composizione ed il suo mandato nonché la
 rotazione dei membri, giusta l’Articolo VIII; essa deve anche definire le
 condizioni di servizio dei membri.
 
-Laboratorio europeo di biologia molecolare
+Laboratorio europeo di biologia molecolare. Acc. istitutivo
 
 0.421.091
 
@@ -380,7 +381,7 @@ Consiglio, giusta la scala menzionata nel paragrafo (1) del presente Articolo.
 
 6
 
-Laboratorio europeo di biologia molecolare
+Laboratorio europeo di biologia molecolare. Acc. istitutivo
 
 0.421.091
 
@@ -487,7 +488,7 @@ Accordo entrerà in vigore, per qualunque Stato firmatario che lo ratifichi,
 l’accetti o l’approvi successivamente, alla data del deposito dello strumento di
 ratifica, d’accettazione o d’approvazione.
 
-Laboratorio europeo di biologia molecolare
+Laboratorio europeo di biologia molecolare. Acc. istitutivo
 
 0.421.091
 
@@ -592,7 +593,7 @@ gli Stati firmatari e aderenti.
 
 10
 
-Laboratorio europeo di biologia molecolare
+Laboratorio europeo di biologia molecolare. Acc. istitutivo
 
 0.421.091
 Allegato
@@ -635,13 +636,15 @@ Svizzera
 
 Scienza e ricerca
 
-Campo d'applicazione il 16 giugno 20095
+Campo d’applicazione il 26 settembre 20145
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Austria
+Belgio
+Ceca, Repubblica
 Croazia
 Danimarca
 Finlandia
@@ -662,6 +665,8 @@ Svezia
 Svizzera
 
 26 settembre
+12 ottobre
+26 maggio
 29 agosto
 12 novembre
 19 giugno
@@ -686,6 +691,8 @@ Svizzera
 Entrata in vigore
 
 1975
+2010 A
+2014 A
 2006 A
 1973
 1985 A
@@ -706,6 +713,8 @@ Entrata in vigore
 1973
 
 26 settembre
+12 ottobre
+26 maggio
 29 agosto
 4 luglio
 19 giugno
@@ -726,6 +735,8 @@ Entrata in vigore
 4 luglio
 
 1975
+2010
+2014
 2006
 1974
 1985
@@ -762,5 +773,7 @@ parte del Regno, oppure a decorrere da una successiva data.
 
 12
 
+RU 1974 1332, 1978 1490, 1985 1339, 1987 801, 1989 131, 2004 4139, 2009 3873
+e 2014 3203.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
