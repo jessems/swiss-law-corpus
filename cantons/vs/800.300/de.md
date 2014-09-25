@@ -1,329 +1,154 @@
 ---
 jurisdiction: "VS"
 number: "800.300"
-title: "Verordnung über die Pflegequalität und die Patientensicherheit"
+title: "Verordnung über die Versorgungsqualität und Patientensicherheit"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/99228/de"
+version: "2014-09-26"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.300/versions/2059/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19415"
-format: "pdf"
+format: "lexwork"
 ---
 
 800.300
--1-
 
-Verordnung
-über die Pflegequalität und die Patientensicherheit
-vom 18. März 2009
+Verordnung<br>über die Versorgungsqualität und Patientensicherheit
+
+vom 03.09.2014 (Stand 26.09.2014)
+
 Der Staatsrat des Kantons Wallis
-eingesehen die Artikel 40 bis 48 des Gesundheitsgesetzes (GG) vom 14.
-Februar 2008;
-eingesehen die Artikel 7 Buchstabe f, 12 Absatz 2 und 15 Absatz 4 Buchstabe
-j Ziffer 3 des Gesetzes über die Krankenanstalten und -institutionen vom 14.
-Februar 2008 (GKAI);
-auf Antrag des Departements für Gesundheit, Sozialwesen und Energie,
+
+eingesehen die Artikel 40 bis 48 sowie Artikel 90 bis 91b des Gesundheitsgesetzes vom 14. Februar 2008 (GG);
+
+auf Antrag des Departements für Gesundheit, Soziales und Kultur,
+
 verordnet:
 
-1. Abschnitt:
+# 1 Allgemeine Bestimmungen
 
-Allgemeine Bestimmungen
+###### Art. 1 Gegenstand und Zweck
 
-Art. 1
-Gegenstand
-1
-Die vorliegende Verordnung legt die Zusammensetzung, die Kompetenzen
-und die Funktionsweise der kantonalen Kommission für die
-Patientensicherheit und die Pflegequalität (KPSPQ) näher fest.
-2
-Sie regelt die Modalitäten der Meldung, Analyse und Handhabung der
-spitalmedizinischen Zwischenfälle in den Krankenanstalten und -institutionen
-des Kantons.
-Art. 2
-Zweck
-Die vorliegende Verordnung hat den Zweck, zur Qualität der Pflege und zur
-Sicherheit der Patienten, die von den Gesundheitsfachpersonen und von den
-Krankenanstalten und -institutionen behandelt werden, beizutragen.
+<sup>1</sup> Die vorliegende Verordnung regelt die Zusammensetzung, die Zuständigkeit und die Arbeitsweise der kantonalen Kommission für die Patientensicherheit und die Pflegequalität (nachfolgend: die KPSPQ).
 
-2. Abschnitt:
+<sup>2</sup> Sie legt die Rolle und den Kompetenzbereich der KPSPQ sowie der Verantwortlichen der Krankenanstalten und -institutionen im Sinne von Artikel 85 des Gesundheitsgesetzes vom 14. Februar 2008 (nachfolgend: GG) und dem ambulanten Sektor fest.
 
-Kantonale Kommission für die
-Patientensicherheit und die Pflegequalität
+<sup>3</sup> Sie legt die Grundsätze für die Aufsicht über die Versorgungsqualität und Patientensicherheit fest, insbesondere die Verwendung von Qualitätsindikatoren.
 
-Art. 3
-Ernennung
-Auf Antrag des Departements, dem das Gesundheitswesen zugeordnet ist
-(nachstehend das Departement) ernennt der Staatsrat zu Beginn jeder
-Amtsperiode die Mitglieder der KPSPQ.
-Art. 4
-Zusammensetzung
-1
-Die KPSPQ besteht aus neun bis elf Mitgliedern, die aufgrund ihrer
-Kompetenzen und Erfahrung auf dem Gebiet der Pflegequalität und der
-Patientensicherheit ausgewählt werden:
-a) mindestens drei Mitglieder, welche die verschiedenen Krankenanstalten
-und -institutionen vertreten (insbesondere Gesundheitsnetz Wallis, Altersund Pflegeheime, sozialmedizinische Zentren, ambulanter Sektor);
+###### Art. 2 Definitionen
 
-800.300
--2b) mindestens drei Mitglieder, welche die verschiedenen Berufe vertreten, die
-mit der Pflegequalität und der Patientensicherheit befasst sind
-(insbesondere Ärzte, übrige Gesundheitsberufe, Qualitätsmanager,
-Juristen);
-c) ein Mitglied, das einer Vereinigung zur Verteidigung der Patientenrechte
-angehört;
-d) der Kantonsarzt.
-2
-Der Staatsrat sorgt für eine ausgewogene Vertretung der Krankenanstalten
-und -institutionen sowie der Gesundheitsfachpersonen, die mit der
-Pflegequalität und der Patientensicherheit befasst sind.
-3
-Innerhalb der KPSPQ sind die ausgeglichene Vertretung der Geschlechter
-und die Behandlung der Akten in den beiden Amtssprachen gewährleistet.
-Art. 5
-Kompetenzen
-1
-Die KPSPQ ist mit der Evaluation der Qualität und der Wirksamkeit der
-Leistungen, die vom Walliser Gesundheitssystem erbracht werden, sowie mit
-der Förderung der Pflegequalität und der Patientensicherheit beauftragt.
-2
-Zu diesem Zweck erfüllt die KPSPQ insbesondere die folgenden Aufgaben:
-a) Entwicklung der konzeptuellen Instrumente, die für die Evaluation und die
-Handhabung der Patientensicherheit und der Pflegequalität erforderlich
-sind;
-b) Koordination
-der
-Ausbildung
-und
-der
-Information
-der
-Gesundheitsfachpersonen hinsichtlich der Pflegequalität und der
-Patientensicherheit;
-c) Führung einer Datenbank, in welche die gemeldeten Zwischenfälle und die
-getroffenen oder vorgeschlagenen Massnahmen in anonymisierter Form
-aufgenommen werden, um deren Wiederholung zu vermeiden;
-d) Ausarbeitung von Richtlinien über den Zugang zur Datenbank für
-Personen, die ein legitimes, insbesondere wissenschaftliches Interesse
-daran zeigen;
-e) Stellungnahme zur Ausdehnung des Systems zur Meldung und
-Handhabung von Zwischenfällen auf die Gesundheitsfachpersonen, die
-ambulante Pflegeleistungen erbringen, sowie nötigenfalls Ausarbeitung
-von Richtlinien über die Anwendung des Systems im ambulanten Sektor;
-f) Achtung auf die Harmonisierung des Systems zur Meldung und
-Handhabung von spitalmedizinischen Zwischenfällen im ganzen Kanton
-sowie Ausübung der Oberaufsicht;
-g) Hinweisung der zuständigen Organe der Krankenanstalten und
--institutionen sowie der betroffenen Gesundheitsfachpersonen auf die
-Probleme, die im Bereich der Pflegequalität und der Patientensicherheit
-festgestellt wurden, und nötigenfalls Erteilung der erforderlichen
-Anweisungen zum Ergreifen der Korrekturmassnahmen, die nicht bereits
-getroffen worden sind;
-h) Weiterverfolgung der Korrekturmassnahmen, die insbesondere schwere
-Zwischenfälle betreffen;
-i) Begleitung der Krankenanstalten und -institutionen und der
-Gesundheitsfachpersonen bei der Einrichtung von Instrumenten zur
-Evaluation und zur Handhabung der Pflegequalität und der
-Patientensicherheit;
+<sup>1</sup> Unter Gesundheitsversorgungsqualität wird die Befähigung verstanden, den impliziten und expliziten Bedürfnissen der Patientinnen und Patienten nach Massgabe der jeweils geltenden beruflichen Kenntnisse und der verfügbaren Ressourcen gerecht zu werden.
 
-800.300
--3j) Bestätigung der wissenschaftlichen Aspekte der Mitteilungen und
-Publikationen bezüglich der Pflegequalität und der Patientensicherheit im
-Walliser Gesundheitssystem zuhanden der zuständigen Behörden sowie
-der betroffenen Anstalten, Institutionen und Gesundheitsfachpersonen.
-Art. 6
-Funktionsweise
-1
-Die KPSPQ organisiert sich selbst in unabhängiger Weise und kann in ihrer
-Mitte einen Ausschuss bestehend aus einigen Mitgliedern bilden. Sie kann
-insbesondere externe Experten und das Walliser Gesundheitsobservatorium
-(WGO) beiziehen.
-2
-Bei der Erfüllung ihre Aufgabe der Oberaufsicht kann die KPSPQ die
-betroffenen Gesundheitsfachpersonen anhören, und sie hat das Recht, alle
-Unterlagen in Verbindung mit den festgestellten Problemen einzusehen und
-sich eine Kopie davon aushändigen zu lassen. Die zuständigen Organe und die
-betroffenen Gesundheitsfachpersonen müssen ihr zu diesem Zweck alle
-Informationen und Dokumente von Belang liefern.
-3
-Die Mitglieder der KPSPQ sind bezüglich aller Informationen, die sie im
-Rahmen ihres Mandats innerhalb der KPSPQ zur Kenntnis nehmen, an das
-Amtsgeheimnis gebunden.
-4
-Die KPSPQ verfasst einen Jahresbericht zuhanden des Departements.
-Art. 7
-Finanzierung
-Das Departement garantiert das Defizit der KPSPQ für die Kosten, die mit der
-Ausführung der vorliegenden Verordnung verbunden sind. Es präzisiert die
-Modalitäten der Finanzierung der KPSPQ, insbesondere hinsichtlich der
-Entschädigung der Mitglieder und der Experten.
+<sup>2</sup> Unter Patientensicherheit wird der Umgang mit unerwünschten Ereignissen bei der Behandlung und Betreuung von Patientinnen und Patienten sowie die Prävention von unerwünschten Ereignissen verstanden.
 
-3. Abschnitt:
+# 2 Kantonale Kommission für die Patientensicherheit und die Pflegequalität (KPSPQ)
 
-System zur Meldung und Handhabung der
-spital-medizinischen Zwischenfälle
+###### Art. 3 Ernennung
 
-Art. 8
-Grundsätze
-1
-Jede Krankenanstalt oder -institution richtet ein auf kantonaler Ebene
-harmonisiertes und von der KPSPQ gutgeheissenes System zur Meldung und
-Handhabung von spitalmedizinischen Zwischenfällen ein.
-2
-Jede Krankenanstalt und -institution bezeichnet ein Organ, das für die
-Pflegequalität verantwortlich ist. Mehrere Anstalten können ein gemeinsames
-Organ bezeichnen. Das Gesundheitsnetz Wallis (GNW) kann mehrere Organe
-bezeichnen, die für die Pflegequalität verantwortlich sind, zum Beispiel eines
-in jedem Zentrum.
-3
-Das GNW und jede Krankenanstalt und -institution erlassen interne, von der
-KPSPQ genehmigte Richtlinien, welche die im Gesundheitsgesetz und in der
-vorliegenden Verordnung festgelegten Grundsätze zum System zur Meldung
-und Handhabung von Zwischenfällen umsetzen.
-Art. 9
-Meldungspflichtige Zwischenfälle
-1
-Jeder Mitarbeiter einer Krankenanstalt oder -institution ist verpflichtet, dem
-für die Pflegequalität verantwortlichen Organ jeden spitalmedizinischen
+<sup>1</sup> Auf Antrag des Gesundheitsdepartements (nachfolgend: das Departement) ernennt der Staatsrat zu Beginn jeder Verwaltungsperiode den Präsidenten oder die Präsidentin, die ordentlichen Mitglieder sowie die Vertreterinnen und Vertreter des Gesundheitswesens.
 
-800.300
--4Zwischenfall im Sinne von Artikel 43 GG zu melden, den er bei seiner
-beruflichen Tätigkeit feststellt.
-2
-Die gemeldeten Zwischenfälle werden anhand einer Skala eingestuft, die
-fünf Schweregrade umfasst:
-a) die schweren Zwischenfälle, die den Tod einer Person bewirkt oder eine
-schwere oder dauerhafte Beeinträchtigung ihrer Gesundheit verursacht
-haben;
-b) die einfachen Zwischenfälle, die eine leichte und vorübergehende
-Beeinträchtigung oder sonstige Unannehmlichkeiten für die Gesundheit
-einer Person verursacht haben;
-c) die einfachen Zwischenfälle, die den Tod oder eine schwere oder
-dauerhafte Beeinträchtigung der Gesundheit einer Person hätten
-verursachen können;
-d) die einfachen Zwischenfälle, welche die gute Erteilung der Pflege oder den
-angemessenen Betrieb eines Dienstes beeinträchtigt haben;
-e) die sonstigen Zwischenfälle, die lediglich Bagatellen darstellen.
-Art. 10
-Für die Qualität verantwortliches Organ
-1
-Das für die Qualität verantwortliche Organ, das von jeder Krankenanstalt
-oder -institution bezeichnet wird, umfasst einen Verantwortlichen, der über
-die entsprechende Ausbildung verfügt, sowie einen Stellvertreter.
-2
-Dieses Organ bietet den Gesundheitsfachpersonen der Anstalt seine
-Unterstützung bei allen Qualitätssicherungsmassnahmen und sorgt für die
-Bearbeitung und Weiterverfolgung der Meldungen von Zwischenfällen. Zu
-diesem Zweck erfüllt es insbesondere die folgenden Aufgaben:
-a) Entgegennahme, Sichtung und Einstufung der Meldungen von
-Zwischenfällen, nötigenfalls nach einer Besprechung mit dem Melder, und
-danach deren Anonymisierung im Hinblick auf die Aufnahme in die
-Datenbank, die von der KPSPQ geführt wird;
-b) Information der geeigneten Personen und Behörden je nach der Art des
-Zwischenfalls und der einschlägigen eidgenössischen und kantonalen
-Bestimmungen, sowie die Verbreitung von Warnungen;
-c) Bekümmerung darum, dass die Patienten und gegebenenfalls deren
-Angehörige umfassende Informationen erhalten haben, die ihnen in
-angemessener Weise erteilt wurden;
-d) Beteiligung an der Analyse der Zwischenfälle und Ausarbeitung von
-Massnahmen zur ständigen Verbesserung der Pflegeprozesse;
-e) Achtung darauf, dass dem Melder rasch Information über die Folgen, die
-seiner Meldung zuteil wurden, gegeben wird;
-f) Kontrolle der effektiven Umsetzung der Massnahmen zur Verbesserung
-der Qualität der Pflegeprozesse;
-g) Sicherstellung der Koordination mit den Organen, die in den anderen
-Anstalten für die Qualität verantwortlich sind, sowie gemeinsame
-Erarbeitung der Werkzeuge (elektronische Meldeformulare, Informationsund Warnverfahren usw.), die für das harmonisierte Funktionieren des
-Systems zur Meldung und Handhabung von Zwischenfällen erforderlich
-sind;
-h) Erstattung eines Jahresberichts an die KPSPQ über die Zwischenfälle, die
-in seiner Anstalt gemeldet wurden, sowie auf Verlangen Erstellung von
+###### Art. 4 Organisation der KPSPQ
 
-800.300
--5Berichten zu Einzelfragen;
-i) Sensibilisierung aller Mitarbeiter der Anstalt für die stetige Verbesserung
-der Pflegequalität, die Förderung ihres Anschlusses an das System zur
-Meldung und Handhabung von Zwischenfällen, sowie die Mitwirkung bei
-ihrer Ausbildung in diesen Bereichen.
-Art. 11
-Modalitäten der Meldung von Zwischenfällen
-1
-Jeder Mitarbeiter muss die Zwischenfälle, die er feststellt, innert
-vierundzwanzig Stunden nach dem Auftreten des Zwischenfalls mittels eines
-kantonal harmonisierten elektronischen Formulars melden.
-2
-Die Meldung muss es ermöglichen, ihren Urheber sowie den betroffenen
-Patienten zu identifizieren. Sie erwähnt indessen die Namen der anderen, in
-den Zwischenfall verwickelten Personen nicht.
-3
-Falls das für die Qualität verantwortliche Organ den Zwischenfall als schwer
-einstuft, kann es vom Melder die Übermittlung der Identität der anderen
-Personen, die in den Zwischenfall verwickelt waren, verlangen.
-Art. 12
-Modalitäten der Bearbeitung der Meldungen
-1
-Das für die Pflegequalität verantwortliche Organ bearbeitet jede Meldung
-innert der Frist eines Werktages nach deren Erhalt.
-2
-Nötigenfalls verbreitet es unverzüglich eine Warnung bei allen interessierten
-Kreisen, falls der gemeldete Zwischenfall das Ergreifen von
-Sofortmassnahmen erfordert.
-3
-Das für die Pflegequalität verantwortliche Organ informiert die Leitung der
-Anstalt über jeden schweren Zwischenfall und die Identität der darin
-verwickelten Personen.
-4
-Es sorgt dafür, dass jeder gemeldete Zwischenfall ordnungsgemäss analysiert
-wird, und dass so schnell als möglich, jedoch höchstens innert dreissig Tagen,
-geeignete Massnahmen beschlossen werden, um die Wiederholung solcher
-Zwischenfälle zu vermeiden
+<sup>1</sup> Die KPSPQ setzt sich zusammen aus ordentlichen Mitgliedern und Vertreterinnen und Vertretern aus dem Gesundheitswesen, die mit beratender Stimme teilnehmen.
 
-4. Abschnitt:
+<sup>2</sup> Die ordentlichen Mitglieder legen die zu behandelnden Themen sowie die Traktandenliste für die Sitzungen fest. Sie entscheiden über die Einberufung der Vollversammlung der ordentlichen Mitglieder und Vertreterinnen und Vertretern des Gesundheitswesens, die mindestens einmal jährlich stattfindet.
 
-Administrative Massnahmen und Sanktionen
+<sup>3</sup> Die KPSPQ kann bei Bedarf externe Expertinnen und Experten hinzuziehen.
 
-Art. 13
-Disziplinarmassnahmen
-Gegen
-die
-Krankenanstalten
-und
--institutionen
-sowie
-die
-Gesundheitsfachpersonen, welche die Pflichten aus der vorliegenden
-Verordnung nicht einhalten, können die in Artikel 133 GG vorgesehenen
-Disziplinarmassnahmen ergriffen werden.
+<sup>4</sup> Im Übrigen organisiert sich die KPSPQ eigenständig. Das Walliser Gesundheitsobservatorium (WGO) gewährleistet im Sinne einer delegierten Tätigkeit gemäss Artikel 6 GG das Sekretariat.
 
-5. Abschnitt:
+###### Art. 5 Zusammensetzung
 
-Übergangs- und Schlussbestimmungen
+<sup>1</sup> Die KPSPQ besteht aus sieben bis neun ordentlichen Mitgliedern, die aufgrund ihrer Fachkenntnisse und Berufserfahrung in den folgenden Bereichen ausgewählt werden:
 
-Art. 14
-Übergangsbestimmungen
-1
-In seinem eigenen Bereich setzt das GNW das System zur Meldung und
-Handhabung von spitalmedizinischen Zwischenfällen schrittweise ab dem 1.
-Januar 2010 in Gang.
-2
-Das System zur Meldung und Handhabung von spitalmedizinischen
-Zwischenfällen muss in allen Krankenanstalten und -institutionen innert einer
+- a) Spitalversorgung;
+- b) Qualitätssicherung im Bereich der Gesundheitsversorgung;
+- c) Gesundheitsökonomie;
+- d) Pflege und ärztliche Versorgung;
+- e) Patientenrechte.
 
-800.300
--6Frist von drei Jahren ab Inkrafttreten der vorliegenden Verordnung
-betriebsbereit sein.
-Art. 15
-Inkrafttreten
-1
-Das Departement ist mit dem Vollzug der vorliegenden Verordnung
-beauftragt.
-2
-Diese wird im Amtsblatt veröffentlicht und tritt gleichzeitig mit dem
-Gesundheitsgesetz vom 14. Februar 2008 in Kraft.1
-So angenommen im Staatsrat zu Sitten, den 18. März 2009.
-Der Präsident des Staatsrates: Jean-Michel Cina
-Der Staatskanzler: Henri v. Roten
+<sup>2</sup> Als ordentliche Mitglieder gelten Ebenfalls:
 
-1
+- a) der Kantonsarzt beziehungsweise die Kantonsärztin als Vertretung des Gesundheitsdepartements;
+- b) eine Patientenvertreterin beziehungsweise ein Patientenvertreter;
+- c) eine Vertreterin beziehungsweise ein Vertreter des Walliser Gesundheitsobservatoriums mit beratender Stimme.
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>3</sup> In der KPSPQ nehmen zudem Vertreterinnen und Vertreter mit beratender Stimme aus folgenden Gesundheitsbereichen teil: drei Vertretungen der Spitäler (davon zwei von öffentlichen Spitälern), zwei Vertretungen des Walliser Ärzteverbands (davon ein Hausarzt oder eine Hausärztin), eine Vertretung der Walliser Alters- und Pflegeheime, eine Vertretung der Walliser Vereinigung der Sozialmedizinischen Zentren, eine Vertretung der Kantonalen Walliser Rettungsorganisation sowie eine Vertretung der Dienststelle für Gesundheitswesen. Beide Sprachregionen sind vertreten.
 
-Inkrafttreten am 1. Juli 2009
+<sup>4</sup> Sämtliche Kommissionsmitglieder sind an das Amtsgeheimnis gebunden.
+
+###### Art. 6 Zuständigkeit
+
+<sup>1</sup> Die KPSPQ schlägt dem Department Konzepte für die Evaluation und Verbesserung der Qualität und Wirksamkeit der von den Anbietern erbrachten Leistungen vor, insbesondere zur Struktur,- Prozess- und Ergebnisqualität.
+
+<sup>2</sup> Die KPSPQ gibt dem Departement bezüglich der Aufsichtspolitik über die Gesundheitsversorgungsqualität und Patientensicherheit Empfehlungen ab. Sie macht zu diesem Zweck Vorschläge für zweckdienliche Massnahmen, namentlich für die Einführung von Indikatoren zur objektiven Qualitätsmessung.
+
+<sup>3</sup> Die KPSPQ evaluiert, wie die Leistungserbringer die Qualitätssicherung und Patientensicherheit organisieren.
+
+<sup>4</sup> Die KPSPQ erstellt zuhanden des Departements einen jährlichen Bericht.
+
+###### Art. 7 Finanzierung
+
+<sup>1</sup> Das Departement legt die Finanzierungsmodalitäten der KPSPQ fest, namentlich die Abgeltung der Mitglieder und Expertinnen und Experten.
+
+# 3 Evaluation der Versorgungsqualität und Patientensicherheit
+
+###### Art. 8 Allgemeine Grundsätze
+
+<sup>1</sup> Sämtliche Gesundheitseinrichtungen, Gesundheitsinstitutionen sowie Gesundheitsfachpersonen sind verpflichtet, sich aktiv für die Sicherung der Versorgungsqualität und die Stärkung der Patientensicherheit einzusetzen.
+
+<sup>2</sup> Durch seine Mitarbeit trägt die Patientin oder der Patient zur Erreichung dieses Ziel im Bereich der Versorgungsqualität und Sicherheit bei.
+
+###### Art. 9 Aufgaben der Leistungserbringer
+
+<sup>1</sup> Die Gesundheitseinrichtungen und Gesundheitsinstitutionen sind verantwortlich für die Versorgungsqualität. Jede Gesundheitseinrichtung und Gesundheitsinstitution muss eine Person bestimmen, die für die Qualitätssicherung und das System für die Meldung und den Umgang mit unerwünschten Ereignissen verantwortlich ist. In Ausnahmefällen kann das Departement zustimmen, dass mehrere Einrichtungen eine gemeinsame verantwortliche Person benennen.
+
+<sup>2</sup> Die Leistungserbringer sind für die erbrachte Leistungsqualität und die Sicherheit ihrer Patientinnen und Patienten verantwortlich. Sie verfügen über eine Strategie für die Versorgungsqualität und Patientensicherheit und setzen diese unter Einhaltung der vom Departement festgelegten Politik zur Aufsicht über die Versorgungsqualität um.
+
+<sup>3</sup> Die Leistungserbringer sind verpflichtet, die für die Erstellung von Indikatoren benötigten Angaben zur Verfügung zu stellen.
+
+###### Art. 10 Gesundheitsindikatoren
+
+<sup>1</sup> Jede Gesundheitseinrichtung und Gesundheitsinstitution führt im Zusammenhang mit der Versorgungsqualität und Patientensicherheit Indikatoren ein wie sie vom Departement vorgegebenen werden.
+
+<sup>2</sup> Die Ergebnisse der Gesundheitsindikatoren werden regelmässig an das Departement übermittelt.
+
+<sup>3</sup> Die KPSPQ kann für die Verwendung von Gesundheitsindikatoren in Zusammenhang mit seinen Aufgaben das Walliser Gesundheitsobservatorium beiziehen.
+
+###### Art. 11 Meldung von Zwischenfällen
+
+<sup>1</sup> Jede Gesundheitseinrichtung und Gesundheitsinstitution führt ein System für die Meldung und den Umgang mit Zwischenfällen nach Artikel 43 GG ein.
+
+<sup>2</sup> Jede Gesundheitseinrichtung oder Gesundheitsinstitution muss für den Vollzug der Grundsätze des Gesundheitsgesetzes und der vorliegenden Verordnung bezüglich des Systems für die Meldung und den Umgang mit Zwischenfällen über interne Richtlinien verfügen.
+
+<sup>3</sup> Alle Zwischenfälle und Korrekturmassnahmen werden der KPSPQ im Rahmen einer jährlichen Berichts übermittelt, der in die in Artikel 47 GG vorgesehene Datenbank einfliesst.
+
+<sup>4</sup> Schwere Zwischenfälle und Korrekturmassnahmen werden dem Departement unverzüglich mitgeteilt.
+
+# 4 Sanktionen
+
+###### Art. 12 Disziplinarmassnahmen
+
+<sup>1</sup> Gegen Gesundheitseinrichtungen, Gesundheitsinstitutionen sowie Gesundheitsfachpersonen, die die Pflichten aus der vorliegenden Verordnung nicht einhalten, können die in Artikel 133 GG vorgesehenen Disziplinarmassnahmen ergriffen werden.
+
+# 5 Übergangs- und Schlussbestimmungen
+
+###### Art. 13 Inkrafttreten
+
+<sup>1</sup> Das Departement ist mit dem Vollzug der vorliegenden Verordnung beauftragt.
+
+<sup>2</sup> Aufgehoben werden sämtliche vorliegender Verordnung widersprechende Bestimmungen, namentlich die Verordnung über die Pflegequalität und Patientensicherheit vom 18. März 2009.
+
+<sup>3</sup> Die vorliegende Verordnung tritt mit der Veröffentlichung im Amtsblatt in Kraft.
+
+CSW BO/Abl. 39/2014
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 03.09.2014 | 26.09.2014 | Erlass | Erstfassung | BO/Abl. 39/2014 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 03.09.2014 | 26.09.2014 | Erstfassung | BO/Abl. 39/2014 |
