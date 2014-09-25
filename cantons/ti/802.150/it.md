@@ -3,107 +3,120 @@ jurisdiction: "TI"
 number: "802.150"
 title: "Regolamento della Commissione di vigilanza sanitaria"
 lang: "it"
-version: "2002-03-15"
-source: "https://www.lexfind.ch/tolv/113960/it"
+version: "2014-09-26"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/272"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20999"
-format: "pdf"
+format: "portal-html"
 ---
 
-6.1.1.1.2
 Regolamento
+
 della Commissione di vigilanza sanitaria
+
 (del 27 ottobre 1992)
+
 IL CONSIGLIO DI STATO
+
 DELLA REPUBBLICA E CANTONE TICINO
-richiamata la Legge sulla promozione della salute ed il coordinamento sanitario del 18 aprile 1989
-(Legge sanitaria), in particolare gli art. 21, 24 e 25,
+
+richiamata la Legge sulla promozione della salute ed il coordinamento sanitario del 18 aprile 1989 (Legge sanitaria), in particolare gli art. 21, 24 e 25,
+
 decreta:
-Scopo
-Art. 1
-Il presente regolamento definisce le modalità di funzionamento della Commissione di
-vigilanza (Commissione) prevista dall’art. 24 della Legge sanitaria.
-Composizione
-1La Commissione si compone di 5 membri tra cui un magistrato dell’ordine giudiziario,
-Art. 2
-1
-presidente, il Medico cantonale, un giurista in rappresentanza del Dipartimento delle opere sociali
-(Dipartimento), un rappresentante dei pazienti e uno degli operatori sanitari dell’Ordine interessato.
-2Accanto ai membri titolari sono designati altrettanti supplenti, con le stesse qualifiche, per consentire
-in ogni caso la composizione prevista dall’art. 25 della Legge sanitaria.
-3Il mandato dei membri dura quattro anni e scade il 30 giugno dell’anno successivo al rinnovo dei
-poteri cantonali.
-4Ai membri titolari e ai supplenti sono riconosciute le indennità previste dal decreto esecutivo sulle
-Commissioni nominate dal Consiglio di Stato.
-Convocazione
-1Il presidente convoca le riunioni della Commissione dandone avviso scritto a tutti i membri
-Art. 3
-con almeno 15 giorni di anticipo.
-2La convocazione contiene l’elenco delle trattande.
-3I membri supplenti ricevono le convocazioni e devono essere tempestivamente informati dai titolari
-impediti, in modo che le sostituzioni siano praticabili. Per ogni caso trattato viene trasmessa ai membri
-la documentazione selezionata dal presidente con un anticipo sufficiente a permetterne un esame
-approfondito. Hanno diritto di voto i membri titolari e, solo in loro assenza, i rispettivi supplenti.
-Denuncia
-Art. 4
-Il paziente interessato, il suo rappresentante legale oppure ogni persona a lui prossima
-possono inoltrare una denuncia alla Commissione ai sensi dell’art. 21 della Legge sanitaria per
-violazione dei diritti del paziente.
-Collaborazione
-Art. 5
-La Commissione può avvalersi della collaborazione degli Ordini delle arti sanitarie (art. 30
-cpv. 3 della Legge sanitaria) e può far capo a periti esterni o ad esperti, previo conferimento di
-2
-regolare mandato da parte del Dipartimento delle opere sociali .
-Audizione e diritto di essere sentiti
-1La Commissione può sentire direttamente il denunciante ed il denunciato, rispettivamente
-Art. 6
-entrambi hanno il diritto di essere sentiti.
-2Ogni membro della Commissione può porre domande supplementari.
-1
 
-Denominazione modificata in “Dipartimento della sanità e della socialità” DE del 12.3.2002 in vigore dal
-15.3.2002 - BU 2002, 76.
-2
-Denominazione modificata in “Dipartimento della sanità e della socialità” DE del 12.3.2002 in vigore dal
-15.3.2002 - BU 2002, 76.
+###### Art. 1 Scopo
 
-1
+Il presente regolamento definisce le modalità di funzionamento della Commissione di vigilanza (Commissione) prevista dall’art. 24 della Legge sanitaria.
 
-3La Commissione può richiedere la produzione di ulteriori documenti o spiegazioni scritte.
+###### Art. 2 Composizione
 
-Indagine
-1La Commissione ha ampia facoltà di indagine.
-Art. 7
-2Oltre all’audizione delle parti interessate e dei periti, la Commissione può assumere, quando risulta
-necessario, anche altre prove, segnatamente l’audizione di testi o il sopralluogo.
-Termini
-Art. 8
+<sup>1</sup> La Commissione si compone di 5 membri tra cui un magistrato dell’ordine giudiziario, presidente, il Medico cantonale, un giurista in rappresentanza del Dipartimento della sanità e della socialità(Dipartimento), un rappresentante dei pazienti e uno degli operatori sanitari dell’Ordine interessato.[^1]
+
+<sup>2</sup> Accanto ai membri titolari sono designati altrettanti supplenti, con le stesse qualifiche, per consentire in ogni caso la composizione prevista dall’art. 25 della Legge sanitaria.
+
+<sup>3</sup> Il mandato dei membri dura quattro anni e scade il 30 giugno dell’anno successivo al rinnovo dei poteri cantonali.
+
+<sup>4</sup> Ai membri titolari e ai supplenti sono riconosciute le indennità previste dal decreto esecutivo sulle Commissioni nominate dal Consiglio di Stato.
+
+###### Art. 3 Convocazione
+
+<sup>1</sup> Il presidente convoca le riunioni della Commissione dandone avviso scritto a tutti i membri con almeno 15 giorni di anticipo.
+
+<sup>2</sup> La convocazione contiene l’elenco delle trattande.
+
+<sup>3</sup> I membri supplenti ricevono le convocazioni e devono essere tempestivamente informati dai titolari impediti, in modo che le sostituzioni siano praticabili. Per ogni caso trattato viene trasmessa ai membri la documentazione selezionata dal presidente con un anticipo sufficiente a permetterne un esame approfondito. Hanno diritto di voto i membri titolari e, solo in loro assenza, i rispettivi supplenti.
+
+###### Art. 4 Denuncia
+
+Il paziente interessato, il suo rappresentante legale oppure ogni persona a lui prossima possono inoltrare una denuncia alla Commissione ai sensi dell’art. 21 della Legge sanitaria per violazione dei diritti del paziente.
+
+###### Art. 5[^2] Collaborazione
+
+La Commissione può avvalersi della collaborazione degli Ordini delle arti sanitarie (art. 30 cpv. 3 della Legge sanitaria) e può far capo a periti esterni o ad esperti, previo conferimento di regolare mandato da parte dell’Ufficio di sanità.
+
+###### Art. 6 Audizione e diritto di essere sentiti
+
+<sup>1</sup> La Commissione può sentire direttamente il denunciante ed il denunciato, rispettivamente entrambi hanno il diritto di essere sentiti.
+
+<sup>2</sup> Ogni membro della Commissione può porre domande supplementari.
+
+<sup>3</sup> La Commissione può richiedere la produzione di ulteriori documenti o spiegazioni scritte.
+
+###### Art. 7 Indagine
+
+<sup>1</sup> La Commissione ha ampia facoltà di indagine.
+
+<sup>2</sup> Oltre all’audizione delle parti interessate e dei periti, la Commissione può assumere, quando risulta necessario, anche altre prove, segnatamente l’audizione di testi o il sopralluogo.
+
+###### Art. 8 Termini
 
 La procedura deve essere semplice e spedita.
 
-Provvedimenti
-1La Commissione, alla quale la legge non conferisce alcun potere autonomo di intervento
-Art. 9
-diretto, propone con sollecitudine al Dipartimento ogni provvedimento atto a prevenire o a far cessare
-le violazioni dei diritti di cui all’art. 21 della Legge sanitaria e segnatamente l’ammonimento e la revoca
-del libero esercizio secondo l’art. 59.
-2Essa propone inoltre alle altre istanze interessate di adottare i provvedimenti di loro competenza.
-3L’accertamento della violazione dei diritti dei pazienti è adottato a maggioranza dei membri o rispettivi
-supplenti presenti.
-Comunicazione
-Art. 10
-La Commissione comunica le proprie conclusioni scritte al Dipartimento con copia agli
-interessati.
-Entrata in vigore
-Art. 11
-Il presente regolamento viene pubblicato nel Bollettino delle leggi e degli atti ufficiali ed
-3
-entra immediatamente in vigore.
+###### Art. 9[^3] Provvedimenti
 
-Pubblicato nel BU 1992, 325.
+<sup>1</sup> La Commissione, alla quale la legge non conferisce alcun potere autonomo di intervento diretto, propone con sollecitudine al Dipartimento ogni provvedimento atto a prevenire, far cessare o a sanzionare le violazioni dei diritti di cui all’art. 21 della Legge sanitaria e, in caso di mandato conferitole dal Dipartimento, le violazioni dell’art. 59 cpv. 2 della Legge sanitaria, così come i provvedimenti previsti dagli articoli 43 della legge federale sulle professioni mediche universitarie del 23 giugno 2006 e 30 della legge federale sulle professioni psicologiche del 18 marzo 2011, segnatamente l’avvertimento, l’ammonimento, la multa, la revoca del libero esercizio e il divieto di esercitare.
 
-3
+<sup>2</sup> Essa propone inoltre alle altre istanze interessate di adottare i provvedimenti di loro competenza.
 
-Entrata in vigore: 30 ottobre 1992 - BU 1992, 325.
+<sup>3</sup> L’accertamento delle violazioni di cui al cpv. 1 è adottato a maggioranza dei membri o rispettivi supplenti presenti.
 
-2
+<sup>4</sup> La Commissione redige un avviso motivato destinato al Dipartimento, che è poi trasmesso in copia al denunciato e al denunciante.
+
+###### Art. 10[^5] Archiviazione[^4]
+
+<sup>1</sup> Se ritiene di non dover proporre l’adozione di provvedimenti, la Commissione decide essa stessa l’archiviazione delle denunce o, se è intervenuta su mandato del Dipartimento, comunica il proprio preavviso al medesimo.
+
+<sup>2</sup> Preavviso e decisione sono trasmessi in copia al denunciante e al denunciato e possono essere notificati senza motivazione scritta.
+
+<sup>3</sup> In tal caso, la motivazione è fatta pervenire in un secondo tempo se il denunciato o il denunciante lo chiede all’autorità che ha adottato la decisione entro quindici giorni dalla comunicazione della stessa.
+
+<sup>4</sup> La richiesta di redazione della motivazione è soggetta a una tassa di giustizia da fr. 100.– a fr. 500.–, di cui può essere chiesto l’anticipo con comminatoria di stralcio in caso di inadempienza.
+
+###### Art. 10a[^6] Procedura semplificata
+
+<sup>1</sup> Nei casi in cui la Commissione non è intervenuta su mandato del Dipartimento, il Presidente può decidere da solo:
+
+- a) la non entrata nel merito sulle denunce manifestamente inammissibili;
+- b) la non entrata nel merito su denunce che contengono richieste meramente patrimoniali;
+- c) la non entrata nel merito su denunce querulomani o abusive.
+
+<sup>2</sup> La motivazione della decisione si limita a una breve indicazione del motivo di non entrata in materia, dandone comunicazione alla Commissione.
+
+###### Art. 11 Entrata in vigore
+
+Il presente regolamento viene pubblicato nel Bollettino delle leggi e degli atti ufficiali ed entra immediatamente in vigore.[^7]
+
+Pubblicato nel BU **1992**, 325.
+
+**N.B. Norma transitoria**
+
+– BU **2014**, 466 (23 settembre 2014)
+
+Alle procedure pendenti al momento dell’entrata in vigore della modifica si applicano le nuove disposizioni agli art. 2 cpv. 1; art. 5; art. 9 cpv. 1, 3 e 4; art. 10; art. 10a.
+
+[^1]: Cpv. modificato dal R 23.9.2014; in vigore dal 26.9.2014 - BU 2014, 466; precedente modifica: BU 2002, 76.
+[^2]: Art. modificato dal R 23.9.2014; in vigore dal 26.9.2014 - BU 2014, 466; precedente modifica: BU 2002, 76.
+[^3]: Art. modificato dal R 23.9.2014; in vigore dal 26.9.2014 - BU 2014, 466.
+[^4]: Nota marginale modificata dal R 23.9.2014; in vigore dal 26.9.2014 - BU 2014, 466.
+[^5]: Art. modificato dal R 23.9.2014; in vigore dal 26.9.2014 - BU 2014, 466.
+[^6]: Art. introdotto dal R 23.9.2014; in vigore dal 26.9.2014 - BU 2014, 466.
+[^7]: Entrata in vigore: 30 ottobre 1992 - BU 1992, 325.
