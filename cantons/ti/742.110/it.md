@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "742.110"
 title: "Regolamento della legge cantonale di applicazione della legge federale sull’approvvigionamento elettrico del 23 marzo 2007"
 lang: "it"
-version: "2014-07-11"
-source: "https://www.lexfind.ch/tolv/130214/it"
+version: "2014-09-26"
+source: "https://www.lexfind.ch/tolv/130217/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23150"
 format: "pdf"
 ---
@@ -184,28 +184,32 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e deg
 13
 esecutivi ed entra immediatamente in vigore.
 
-Pubblicato nel BU 2010, 497.
-
 Allegato
 
 14
 
-Conformemente all’articolo 5 del Regolamento di applicazione della LA-LAEl, i gestori di rete ed i
-relativi comprensori sono i seguenti:
+Conformemente all’articolo 5 del regolamento, i gestori di rete ed i relativi comprensori sono i
+seguenti:
 Gestore di rete
 AGE sa Chiasso
+Azienda Elettrica Comunale Airolo
+(AECA)
+Azienda Elettrica Comunale Ascona
+Azienda Elettrica Comunale di
+Bedretto
+Azienda Elettrica Comunale Ponte
+Tresa
+Azienda Elettrica Massagno (AEM)
+8
 
 Comune / frazione
 Balerna, Chiasso, Morbio Inferiore,
 Vacallo
-Azienda Elettrica Comunale Airolo Airolo
-(AECA)
-Azienda Elettrica Comunale
+Airolo
 Ascona
-Ascona
-Azienda Elettrica Comunale di
 Bedretto
-8
+Ponte Tresa
+Capriasca, Isone, Massagno,
 
 Art. introdotto dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
 Cpv. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389.
@@ -219,87 +223,94 @@ Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389; preceden
 13
 Entrata in vigore: 30 novembre 2010; BU 2010, 499.
 14
-Allegato modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389; precedente modifica: BU
-2013, 587.
+Allegato modificato dal R 23.9.2014; in vigore dal 26.9.2014 - BU 2014, 464; precedenti modifiche: BU
+2013, 587; BU 2014, 389.
 9
 
-Bedretto
-Azienda Elettrica Comunale Ponte Ponte Tresa
-Tresa
-Azienda Elettrica Massagno
-Capriasca, Isone, Massagno, Sonvico
-(AEM) SA
-(escluse frazioni di Madonna d’Arla e
-Rosone), Valcolla (solo frazione di
-Curtina)
-Aziende Industriali Lugano Ail SA Agno, Alto Malcantone, Aranno, Arogno,
-Astano, Bedano, Bedigliora, Besazio,
-Bioggio, Bissone, Bogno, Breggia, Brusino
-Arsizio, Cademario, Cadempino, Cadro,
-Canobbio, Carabbia, Carabietta, Carona,
-Caslano, Castel San Pietro, Certara,
-Cimadera, Coldrerio, Collina d’Oro,
-Comano, Croglio, Cureglia, Curio,
-Grancia, Gravesano, Lamone, Lugano,
-Magliaso, Manno, Maroggia, Melano,
-Melide, Mendrisio (solo frazioni di
-Capolago e Tremona), Meride,
-Mezzovico, Miglieglia, Monteceneri,
-Monteggio, Morcote, Muzzano, Neggio,
-Novaggio, Novazzano, Origlio, Paradiso,
-Ponte Capriasca, Porza, Pura, Riva San
-Vitale, Rovio, Savosa, Sessa, Sonvico
-(solo frazioni di Rosone e Madonna
-d’Arla), Sorengo, Torricella-Taverne,
-Valcolla, Vernate, Vezia, Vico Morcote
-Aziende Industriali Mendrisio AIM Mendrisio (escluse frazioni di Capolago e
-Tremona), Ligornetto
-Aziende Municipalizzate di
-Arbedo-Castione, Bellinzona, Cadenazzo,
-Bellinzona (AMB)
-Camorino, Gambarogno (solo frazione di
-Contone), Giubiasco, Gorduno, Gnosca,
-Lumino, Monte Carasso, Pianezzo, San
-Antonio, San Antonino, Sementina
-Aziende Municipalizzate Stabio
-Stabio
-AMS
-Cooperativa Elettrica di Faido
-Faido, Mairengo, Anzonico, Calpiogna,
-CEF
-Campello, Cavagnago, Chironico e Osco
-Società Elettrica Sopracenerina
-Acquarossa, Avegno-Gordevio, Biasca,
-SA (SES)
-Blenio, Bodio, Bosco Gurin, Brione
-s/Minusio, Brione Verzasca, Brissago,
-Campo V.M., Cavigliano, Centovalli,
-Cerentino, Cevio, Claro, Corippo,
-Cresciano, Cugnasco – Gerra, Dalpe,
-Frasco, Gambarogno (esclusa frazione di
-Contone), Giornico, Gordola, Gresso,
-Gudo, Iragna, Isorno, Lavertezzo,
-Lavizzara, Linescio, Locarno, Lodrino,
-Losone, Ludiano, Maggia, Malvaglia,
-Mergoscia, Minusio, Moleno, Mosogno,
-Muralto, Onsernone, Orselina, Osogna,
-Personico, Pollegio, Prato Leventina,
-Preonzo, Quinto, Ronco s/Ascona,
-Semione, Sobrio, Sonogno, Tegna,
-Tenero-Contra, Vergeletto, Verscio,
-Vogorno
-Azienda Elettrica Ticinese AET
-Il comprensorio speciale di AET è quello
-stabilito dall’art. 4 cpv. 2 e 3 della legge e
-comprende in particolare:
-• ex rete USTRA (Strade nazionali)
-• rete Dipartimento del territorio per i
-cantieri e le opere proprie del Cantone
+SA
 
-• rete PTL (Piano Trasporti Luganese)
+Lugano (solo frazioni di Sonvico
+[escluse zone di Madonna d’Arla e
+Rosone] e Valcolla [solo zona di
+Curtina])
+Aziende Industriali Lugano Ail SA
+Agno, Alto Malcantone, Aranno,
+Arogno, Astano, Bedano,
+Bedigliora, Bioggio, Bissone,
+Breggia, Brusino Arsizio,
+Cademario, Cadempino, Canobbio,
+Caslano, Castel San Pietro,
+Coldrerio, Collina d’Oro, Comano,
+Croglio, Cureglia, Curio, Grancia,
+Gravesano, Lamone, Lugano
+(esclusa frazione di Sonvico [ad
+eccezione zone di Madonna d’Arla
+e Rosone) e compresa la frazione
+di Valcolla [ad eccezione zona di
+Curtina]), Magliaso, Manno,
+Maroggia, Melano, Melide,
+Mendrisio (solo frazioni di Besazio,
+Capolago, Meride e Tremona),
+Mezzovico, Miglieglia, Monteceneri,
+Monteggio, Morcote, Muzzano,
+Neggio, Novaggio, Novazzano,
+Origlio, Paradiso, Ponte Capriasca,
+Porza, Pura, Riva San Vitale,
+Rovio, Savosa, Sessa, Sorengo,
+Torricella-Taverne, Vernate, Vezia,
+Vico Morcote
+Aziende Industriali Mendrisio AIM
+Mendrisio (escluse frazioni di
+Besazio, Capolago, Meride e
+Tremona)
+Aziende Municipalizzate di Bellinzona Arbedo-Castione, Bellinzona,
+(AMB)
+Cadenazzo, Camorino,
+Gambarogno (solo frazione di
+Contone), Giubiasco, Gorduno,
+Gnosca, Lumino, Monte Carasso,
+Pianezzo, San Antonio, San
+Antonino, Sementina
+Aziende Municipalizzate Stabio AMS Stabio
+Cooperativa Elettrica di Faido CEF
+Faido
+Società Elettrica Sopracenerina SA Acquarossa, Avegno-Gordevio,
+(SES)
+Biasca, Blenio, Bodio, Bosco Gurin,
+Brione s/Minusio, Brione Verzasca,
+Brissago, Campo V. M., Cavigliano,
+Centovalli, Cerentino, Cevio, Claro,
+Corippo, Cresciano, CugnascoGerra, Dalpe, Frasco, Gambarogno
+(esclusa frazione di Contone),
+Giornico, Gordola, Gresso, Gudo,
+Iragna, Isorno, Lavertezzo, Lavizzara,
+Linescio, Locarno, Lodrino, Losone,
+Maggia, Mergoscia, Minusio, Moleno,
+Mosogno, Muralto, Onsernone,
+Orselina, Osogna, Personico,
+Pollegio, Prato Leventina, Preonzo,
+Quinto, Ronco s/Ascona, Serravalle,
+Sobrio, Sonogno, Tegna, TeneroContra, Terre di Pedemonte,
+Vergeletto, Verscio, Vogorno
+Azienda Elettrica Ticinese AET
+Il comprensorio speciale di AET è
+quello stabilito dall’art. 4 cpv. 2 e 3
+
+della legge e comprende in
+particolare:
+• ex rete USTRA (Strade nazionali)
+• rete Dipartimento del territorio per
+i cantieri e le opere proprie del
+Cantone
+• rete PTL (Piano Trasporti
+Luganese)
 • rete Alptransit
-• rete impianto zona industriale a Bodio
-gestita da AET al 31.12.2008
-• rete impianto di termovalorizzazione
-ACR
-• impianti propri e sistemi ausiliari AET
+• rete impianto zona industriale a
+Bodio gestita da AET al 31
+dicembre 2008
+• rete impianto di
+termovalorizzazione ACR
+• impianti propri e sistemi ausiliari
+AET
+
+Pubblicato nel BU 2010, 497.
