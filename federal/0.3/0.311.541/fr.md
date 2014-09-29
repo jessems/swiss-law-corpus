@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Protocole du 15 novembre 2000 contre le trafic illicite de migrants par terre, air et mer, additionnel à la Convention des Nations Unies contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2012-11-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20121109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20121109-fr-pdf-a.pdf"
+version: "2014-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20140930/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20140930-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification déposé par la Suisse le 27 octobre 2006
 Entré en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 9 novembre 2012)
+(Etat le 30 septembre 2014)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -51,7 +51,7 @@ danger la vie ou la sécurité des migrants concernés,
 
 RO 2006 5899; FF 2005 6269
 1
-Art. 1 al. 1 let c de l’AF du 23 juin 2006 (RO 2006 5859)
+Art. 1, al. 1, let c, de l’AF du 23 juin 2006 (RO 2006 5859)
 
 1
 
@@ -746,7 +746,7 @@ gouvernements respectifs, ont signé le présent Protocole.
 
 Trafic illicite de migrants par terre, air et mer. Prot add.
 
-Champ d’application le 9 novembre 20127
+Champ d’application le 30 septembre 20147
 Etats parties
 
 Ratification
@@ -758,6 +758,7 @@ Afrique du Sud*
 Albanie
 Algérie*
 Allemagne
+Angola
 Antigua-et-Barbuda
 Arabie Saoudite*
 Argentine
@@ -786,16 +787,17 @@ Chypre
 Congo (Kinshasa)
 Costa Rica
 Croatie
+Cuba*
 Danemark a
 Djibouti
+Dominique
 Egypte
-El Salvador*
-Equateur*
 
 20 février
 21 août
 9 mars
 14 juin
+19 septembre
 17 février
 20 juillet
 19 novembre
@@ -824,11 +826,11 @@ Equateur*
 28 octobre
 7 août
 24 janvier
+20 juin
 8 décembre
 20 avril
+17 mai
 1er mars
-18 mars
-17 septembre
 
 7
 
@@ -838,6 +840,7 @@ Entrée en vigueur
 2002
 2004
 2006
+2014 A
 2010 A
 2007
 2002
@@ -866,16 +869,17 @@ Entrée en vigueur
 2005 A
 2003
 2003
+2013 A
 2006
 2005 A
+2013 A
 2005 A
-2004
-2002
 
 21 mars
 28 janvier
 8 avril
 14 juillet
+19 octobre
 19 mars
 19 août
 28 janvier
@@ -904,16 +908,17 @@ Entrée en vigueur
 27 novembre
 28 janvier
 28 janvier
+20 juillet
 7 janvier
 20 mai
+16 juin
 31 mars
-17 avril
-28 janvier
 
 2004
 2004
 2004
 2006
+2014
 2010
 2007
 2004
@@ -942,13 +947,13 @@ Entrée en vigueur
 2005
 2004
 2004
+2013
 2007
 2005
+2013
 2005
-2004
-2004
 
-RO 2006 5913, 2008 619 4059, 2009 3867, RO 2011 3575, RO 2013 273.
+RO 2006 5913, 2008 619 4059, 2009 3867, 2011 3575, 2013 273, 2014 3195.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -965,6 +970,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+El Salvador*
+Equateur*
 Espagne
 Estonie
 Etats-Unis*
@@ -1006,9 +1013,9 @@ Madagascar
 Malawi*
 Mali
 Malte
-Maurice
-Mauritanie
 
+18 mars
+17 septembre
 1er mars
 12 mai
 3 novembre
@@ -1050,13 +1057,13 @@ Mauritanie
 17 mars
 12 avril
 24 septembre
-24 septembre
-22 juillet
 
 16
 
 Entrée en vigueur
 
+2004
+2002
 2002
 2004
 2005
@@ -1098,9 +1105,9 @@ Entrée en vigueur
 2005 A
 2002
 2003
-2003 A
-2005 A
 
+17 avril
+28 janvier
 28 janvier
 11 juin
 3 décembre
@@ -1142,9 +1149,9 @@ Entrée en vigueur
 16 avril
 28 janvier
 28 janvier
-28 janvier
-21 août
 
+2004
+2004
 2004
 2004
 2005
@@ -1186,8 +1193,6 @@ Entrée en vigueur
 2005
 2004
 2004
-2004
-2005
 
 0.311.541
 
@@ -1202,6 +1207,8 @@ succession (S)
 
 Entrée en vigueur
 
+Maurice
+Mauritanie
 Mexique
 Moldova*
 Monaco
@@ -1229,6 +1236,7 @@ Pologne
 Portugal
 République centrafricaine
 République dominicaine
+République tchèque
 Roumanie
 Royaume-Uni
 Russie
@@ -1240,12 +1248,11 @@ Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
+Sierra Leone
 Slovaquie
-Slovénie
-Suède
-Suisse*
-Suriname
 
+24 septembre
+22 juillet
 4 mars
 16 septembre
 5 juin
@@ -1266,6 +1273,8 @@ Suriname
 27 juillet
 18 janvier
 
+2003 A
+2005 A
 2003
 2005
 2001
@@ -1287,6 +1296,8 @@ Suriname
 2007
 
 28 janvier
+21 août
+28 janvier
 16 octobre
 28 janvier
 27 juillet
@@ -1306,6 +1317,8 @@ Suriname
 26 août
 18 janvier
 
+2004
+2005
 2004
 2005
 2004
@@ -1333,6 +1346,7 @@ Suriname
 10 mai
 6 octobre
 10 décembre
+24 septembre
 4 décembre
 9 février
 26 mai
@@ -1344,11 +1358,8 @@ Suriname
 27 octobre
 6 septembre
 22 juin
+12 août
 21 septembre
-21 mai
-6 septembre
-27 octobre
-25 mai
 
 2010
 2002
@@ -1357,6 +1368,7 @@ Suriname
 2004
 2006 A
 2007
+2013
 2002
 2006
 2004
@@ -1368,11 +1380,8 @@ Suriname
 2003
 2001
 2004
+2014
 2004
-2004
-2006
-2006
-2007 A
 
 10 octobre
 28 janvier
@@ -1381,6 +1390,7 @@ Suriname
 9 juin
 5 novembre
 9 janvier
+24 octobre
 28 janvier
 11 mars
 25 juin
@@ -1392,11 +1402,8 @@ Suriname
 28 janvier
 28 janvier
 22 juillet
+11 septembre
 21 octobre
-20 juin
-6 octobre
-26 novembre
-24 juin
 
 2010
 2004
@@ -1405,6 +1412,7 @@ Suriname
 2004
 2006
 2008
+2013
 2004
 2006
 2004
@@ -1416,11 +1424,8 @@ Suriname
 2004
 2004
 2004
+2014
 2004
-2004
-2006
-2006
-2007
 
 17
 
@@ -1435,6 +1440,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Slovénie
+Suède
+Suisse*
+Suriname
 Syrie*
 Tadjikistan
 Tanzanie
@@ -1451,6 +1460,10 @@ Venezuela*
 Zambie
 Swaziland
 
+21 mai
+6 septembre
+27 octobre
+25 mai
 8 avril
 8 juillet
 24 mai
@@ -1475,6 +1488,10 @@ c
 
 Entrée en vigueur
 
+2004
+2006
+2006
+2007 A
 2009
 2002 A
 2006
@@ -1491,6 +1508,10 @@ Entrée en vigueur
 2005 A
 2012
 
+20 juin
+6 octobre
+26 novembre
+24 juin
 8 mai
 28 janvier
 23 juin
@@ -1509,8 +1530,8 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-des Nations Unies : http://untreaty.un.org/ ou obtenus à la Direction du droit international
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+des Nations Unies : http://treaties.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
 Le protocole ne s’applique pas aux îles Féroé et au Groenland.
 Le protocole ne s’applique pas à Tokélaou.
@@ -1527,6 +1548,10 @@ comme autorité aux fins du par. 6 de l’art. 8 du présent Protocole.
 
 18
 
+2004
+2006
+2006
+2007
 2009
 2004
 2006

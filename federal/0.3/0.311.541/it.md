@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Protocollo addizionale del 15 novembre 2000 della Convenzione delle Nazioni Unite contro la Criminalità organizzata transnazionale per combattere il traffico di migranti via terra, via mare e via aria"
 lang: "it"
-version: "2012-11-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20121109/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20121109-it-pdf-a.pdf"
+version: "2014-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20140930/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20140930-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 23 giugno 20062
 Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrato in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 9 novembre 2012)
+(Stato 30 settembre 2014)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
@@ -49,8 +49,7 @@ la quale l’Assemblea ha deciso di istituire un comitato intergovernativo ad ho
 composizione non limitata al fine di elaborare una convenzione internazionale
 RU 2006 5899; FF 2005 5961
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dall’originale francese.
 2
 Art.1 cpv.1 lett. c del DF del 23 giu. 2006 (RU 2006 5859).
 
@@ -709,7 +708,7 @@ rispettivi Governi, hanno sottoscritto il presente Protocollo.
 
 Repressione di taluni reati
 
-Campo d’applicazione il 9 novembre 20128
+Campo d’applicazione il 30 settembre 20148
 Stati partecipanti
 
 Ratifica
@@ -718,6 +717,7 @@ Successione (S)
 
 Albania
 Algeria*
+Angola
 Antigua e Barbuda
 Arabia Saudita*
 Argentina
@@ -741,22 +741,23 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Cile
 Cipro
 Congo (Kinshasa)
 Costa Rica
 Croazia
+Cuba*
 Danimarcaa
+Dominica
 Dominicana, Repubblica
 Ecuador*
 Egitto
 El Salvador*
-Estonia
-Etiopia*
-Filippine
 
 21 agosto
 9 marzo
+19 settembre
 17 febbraio
 20 luglio
 19 novembre
@@ -780,19 +781,19 @@ Filippine
 6 febbraio
 13 maggio
 15 luglio
+24 settembre
 29 novembre
 6 agosto
 28 ottobre
 7 agosto
 24 gennaio
+20 giugno
 8 dicembre
+17 maggio
 10 dicembre
 17 settembre
 1° marzo
 18 marzo
-12 maggio
-22 giugno
-28 maggio
 
 8
 
@@ -802,6 +803,7 @@ Entrata in vigore
 
 2002
 2004
+2014 A
 2010 A
 2007
 2002
@@ -825,22 +827,23 @@ Entrata in vigore
 2006
 2002
 2004
+2013
 2004
 2003
 2005 A
 2003
 2003
+2013 A
 2006
+2013 A
 2007
 2002
 2005 A
 2004
-2004
-2012 A
-2002
 
 28 gennaio
 8 aprile
+19 ottobre
 19 marzo
 19 agosto
 28 gennaio
@@ -864,26 +867,23 @@ Entrata in vigore
 8 marzo
 28 gennaio
 14 agosto
+24 ottobre
 29 dicembre
 28 gennaio
 27 novembre
 28 gennaio
 28 gennaio
+20 luglio
 7 gennaio
+16 giugno
 9 gennaio
 28 gennaio
 31 marzo
 17 aprile
-11 giugno
-22 luglio
-28 gennaio
-
-RU 2006 5899, 2008 619 4059, 2009 3867, 2011 3575 e 2013 273.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
 
 2004
 2004
+2014
 2010
 2007
 2004
@@ -907,19 +907,23 @@ DFAE (www.dfae.admin.ch/trattati).
 2006
 2004
 2004
+2013
 2004
 2004
 2005
 2004
 2004
+2013
 2007
+2013
 2008
 2004
 2005
 2004
-2004
-2012
-2004
+
+RU 2006 5899, 2008 619 4059, 2009 3867, 2011 3575, 2013 273 e 2014 3195. Una
+versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(www.dfae.admin.ch/trattati).
 
 0.311.541
 
@@ -931,6 +935,9 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Estonia
+Etiopia*
+Filippine
 Finlandia
 Francia
 Gambia
@@ -972,10 +979,10 @@ Malta
 Mauritania
 Maurizio
 Messico
-Moldova*
-Monaco
-Mongolia
 
+12 maggio
+22 giugno
+28 maggio
 7 settembre
 29 ottobre
 5 maggio
@@ -1017,12 +1024,12 @@ Mongolia
 22 luglio
 24 settembre
 4 marzo
-16 settembre
-5 giugno
-27 giugno
 
 Entrata in vigore
 
+2004
+2012 A
+2002
 2006
 2002
 2003
@@ -1064,10 +1071,10 @@ Entrata in vigore
 2005 A
 2003 A
 2003
-2005
-2001
-2008 A
 
+11 giugno
+22 luglio
+28 gennaio
 7 ottobre
 28 gennaio
 28 gennaio
@@ -1109,10 +1116,10 @@ Entrata in vigore
 21 agosto
 28 gennaio
 28 gennaio
-16 ottobre
-28 gennaio
-27 luglio
 
+2004
+2012
+2004
 2006
 2004
 2004
@@ -1154,9 +1161,6 @@ Entrata in vigore
 2005
 2004
 2004
-2005
-2004
-2008
 15
 
 0.311.541
@@ -1169,6 +1173,9 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Moldova*
+Monaco
+Mongolia
 Montenegro
 Mozambico
 Myanmar*
@@ -1201,6 +1208,7 @@ São Tomé e Príncipe
 Seicelle
 Senegal
 Serbia
+Sierra Leone
 Siria*
 Slovacchia
 Slovenia
@@ -1209,11 +1217,10 @@ Stati Uniti*
 Sudafrica*
 Suriname
 Svezia
-Svizzera*
-Swaziland
-Tagikistan
-Tanzania
 
+16 settembre
+5 giugno
+27 giugno
 23 ottobre
 20 settembre
 30 marzo
@@ -1228,6 +1235,9 @@ Tanzania
 27 luglio
 18 gennaio
 
+2005
+2001
+2008 A
 2006 S
 2006
 2004 A
@@ -1242,6 +1252,9 @@ Tanzania
 2005
 2007
 
+16 ottobre
+28 gennaio
+27 luglio
 3 giugno
 20 ottobre
 29 aprile
@@ -1256,6 +1269,9 @@ Tanzania
 26 agosto
 18 gennaio
 
+2005
+2004
+2008
 2006
 2006
 2004
@@ -1288,6 +1304,7 @@ Tanzania
 22 giugno
 27 ottobre
 6 settembre
+12 agosto
 8 aprile
 21 settembre
 21 maggio
@@ -1296,10 +1313,6 @@ Tanzania
 20 febbraio
 25 maggio
 6 settembre
-27 ottobre
-24 settembre
-8 luglio
-24 maggio
 
 2010
 2004
@@ -1319,6 +1332,7 @@ Tanzania
 2004
 2003
 2001
+2014
 2009
 2004
 2004
@@ -1326,10 +1340,6 @@ Tanzania
 2005
 2004
 2007 A
-2006
-2006
-2012
-2002 A
 2006
 
 10 ottobre
@@ -1350,6 +1360,7 @@ Tanzania
 22 luglio
 28 gennaio
 28 gennaio
+11 settembre
 8 maggio
 21 ottobre
 20 giugno
@@ -1358,10 +1369,6 @@ Tanzania
 21 marzo
 24 giugno
 6 ottobre
-26 novembre
-24 ottobre
-28 gennaio
-23 giugno
 
 2010
 2004
@@ -1381,6 +1388,7 @@ Tanzania
 2004
 2004
 2004
+2014
 2009
 2004
 2004
@@ -1388,10 +1396,6 @@ Tanzania
 2005
 2004
 2007
-2006
-2006
-2012
-2004
 2006
 
 16
@@ -1408,6 +1412,10 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Svizzera*
+Swaziland
+Tagikistan
+Tanzania
 Timor–Leste
 Togo
 Trinidad e Tobago
@@ -1421,6 +1429,10 @@ Uruguay
 Venezuela*
 Zambia
 
+27 ottobre
+24 settembre
+8 luglio
+24 maggio
 9 novembre
 28 settembre
 6 novembre
@@ -1442,6 +1454,10 @@ c
 
 Entrata in vigore
 
+2006
+2012
+2002 A
+2006
 2009 A
 2010
 2007
@@ -1455,6 +1471,10 @@ Entrata in vigore
 2005
 2005 A
 
+26 novembre
+24 ottobre
+28 gennaio
+23 giugno
 9 dicembre
 28 ottobre
 6 dicembre
@@ -1468,6 +1488,10 @@ Entrata in vigore
 19 maggio
 24 maggio
 
+2006
+2012
+2004
+2006
 2009
 2010
 2007
@@ -1487,7 +1511,7 @@ Il testo, in francese e inglese, può essere consultato sul sito Internet dell�
 delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Il Prot. non si applica alle Isole Faeröer e alla Groenlandia.
-Il Prot. non vale per il Tokelau.
+Il Prot. non vale per Tokelau.
 Per il Regno in Europa.
 
 Dichiarazione
