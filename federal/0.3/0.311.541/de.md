@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Zusatzprotokoll vom 15. November 2000 gegen die Schleusung von Migranten auf dem Land-, See- und Luftweg zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2012-11-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20121109/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20121109-de-pdf-a.pdf"
+version: "2014-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20140930/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20140930-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20063
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 In Kraft getreten für die Schweiz am 26. November 2006
 
-(Stand am 9. November 2012)
+(Stand am 30. September 2014)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -43,11 +43,13 @@ weiterhin mit der Frage der Migration und der Entwicklung zu befassen,
 den vollen Schutz ihrer Rechte zu gewähren,
 unter Berücksichtigung dessen, dass es trotz der in anderen internationalen Foren
 geleisteten Arbeit keine umfassende Übereinkunft gibt, die alle Aspekte der Schleusung von Migranten und andere damit zusammenhängende Fragen einbezieht,
+besorgt über die erhebliche Zunahme der Tätigkeit organisierter krimineller Gruppen bei der Schleusung von Migranten und anderer damit zusammenhängender, in
+diesem Protokoll genannter krimineller Tätigkeiten, die den betroffenen Staaten
+grossen Schaden verursachen,
 
 AS 2006 5899; BBl 2005 6693
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 Für Österreich und die Schweiz (durchgehend): Schlepperei
 3
@@ -59,9 +61,6 @@ Art. 1 Abs. 1 Bst. c des BB vom 23. Juni 2006 (AS 2006 5859)
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-besorgt über die erhebliche Zunahme der Tätigkeit organisierter krimineller Gruppen bei der Schleusung von Migranten und anderer damit zusammenhängender, in
-diesem Protokoll genannter krimineller Tätigkeiten, die den betroffenen Staaten
-grossen Schaden verursachen,
 sowie besorgt darüber, dass die Schleusung von Migranten das Leben oder die
 Sicherheit der betroffenen Migranten gefährden kann,
 im Hinblick auf die Resolution 53/111 der Generalversammlung vom 9. Dezember
@@ -91,31 +90,30 @@ Zweck
 Zweck dieses Protokolls ist es, die Schleusung von Migranten zu verhüten und zu
 bekämpfen sowie die diesbezügliche Zusammenarbeit zwischen den Vertragsstaaten
 zu fördern und dabei gleichzeitig die Rechte der geschleusten Migranten zu schützen.
-
-4
-5
-
-2
-
-Für Österreich und die Schweiz: rechtswidrigen
-SR 0.311.54
-
-Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
-
 Art. 3
-
-0.311.541
 
 Begriffsbestimmungen
 
 Im Sinne dieses Protokolls:
 a)
 
+4
+5
+
+2
+
 bezeichnet der Ausdruck «Schleusung von Migranten» die Herbeiführung
 der unerlaubten Einreise einer Person in einen Vertragsstaat, dessen Staatsangehörige sie nicht ist oder in dem sie keinen ständigen Aufenthalt hat, mit
+
+Für Österreich und die Schweiz: rechtswidrigen
+SR 0.311.54
+
+Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
+
+0.311.541
+
 dem Ziel, sich unmittelbar oder mittelbar einen finanziellen oder sonstigen
 materiellen Vorteil zu verschaffen;
-
 b)
 
 bezeichnet der Ausdruck «unerlaubte Einreise» das Überschreiten von Grenzen, ohne die erforderlichen Voraussetzungen für die erlaubte Einreise in
@@ -155,13 +153,7 @@ Strafrechtliche Verantwortlichkeit der Migranten
 
 Migranten können nicht nach diesem Protokoll strafrechtlich dafür verfolgt werden,
 dass sie Gegenstand der in Artikel 6 genannten Handlungen wurden.
-
-3
-
-0.311.541
 Art. 6
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Kriminalisierung
 
@@ -172,6 +164,12 @@ begangen, als Straftaten zu umschreiben:
 a)
 
 die Schleusung von Migranten;
+
+3
+
+0.311.541
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 b)
 
@@ -222,12 +220,6 @@ die unmenschliche oder erniedrigende Behandlung dieser Migranten, einschliesslic
 eine Person zu ergreifen, deren Handlungen nach seinem innerstaatlichen Recht eine
 Straftat darstellen.
 
-4
-
-Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
-
-0.311.541
-
 II. Schleusung von Migranten auf dem Seeweg
 Art. 7
 
@@ -235,7 +227,13 @@ Zusammenarbeit
 
 Die Vertragsstaaten arbeiten so weit wie irgend möglich zusammen, um die Schleusung von Migranten auf dem Seeweg im Einklang mit dem Internationalen Seerecht
 zu verhüten und zu bekämpfen.
+4
+
+Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
+
 Art. 8
+
+0.311.541
 
 Massnahmen gegen die Schleusung von Migranten auf dem Seeweg
 
@@ -273,7 +271,12 @@ eine Genehmigung nach Absatz 2.
 (5) Ein Flaggenstaat kann in Übereinstimmung mit Artikel 7 seine Genehmigung
 von Bedingungen abhängig machen, die von ihm und dem ersuchenden Staat zu
 vereinbaren sind, einschliesslich Bedingungen im Zusammenhang mit der Verantwortlichkeit und dem Umfang der zu treffenden wirksamen Massnahmen. Ein Vertragsstaat trifft ohne ausdrückliche Genehmigung durch den Flaggenstaat keine
-zusätzlichen Massnahmen ausser solchen, die erforderlich sind, um eine unmittel-
+zusätzlichen Massnahmen ausser solchen, die erforderlich sind, um eine unmittelbare Gefahr für das Leben von Personen abzuwenden, oder die sich aus einschlägigen zwei- oder mehrseitigen Übereinkünften ableiten.
+(6) Jeder Vertragsstaat bestimmt eine oder gegebenenfalls mehrere Behörden, die
+Ersuchen um Hilfe, um die Bestätigung der Registrierung oder des Rechts eines
+Schiffes, seine Flagge zu führen, sowie um die Genehmigung, geeignete Massnahmen zu treffen, entgegennehmen und beantworten. Der Generalsekretär notifiziert
+die so bestimmten Behörden innerhalb eines Monats nach deren Bestimmung allen
+anderen Vertragsstaaten.
 
 5
 
@@ -281,12 +284,6 @@ zusätzlichen Massnahmen ausser solchen, die erforderlich sind, um eine unmittel
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-bare Gefahr für das Leben von Personen abzuwenden, oder die sich aus einschlägigen zwei- oder mehrseitigen Übereinkünften ableiten.
-(6) Jeder Vertragsstaat bestimmt eine oder gegebenenfalls mehrere Behörden, die
-Ersuchen um Hilfe, um die Bestätigung der Registrierung oder des Rechts eines
-Schiffes, seine Flagge zu führen, sowie um die Genehmigung, geeignete Massnahmen zu treffen, entgegennehmen und beantworten. Der Generalsekretär notifiziert
-die so bestimmten Behörden innerhalb eines Monats nach deren Bestimmung allen
-anderen Vertragsstaaten.
 (7) Ein Vertragsstaat, der den begründeten Verdacht hat, dass ein Schiff für die
 Schleusung von Migranten auf dem Seeweg benutzt wird und keine Staatszugehörigkeit besitzt oder einem Schiff ohne Staatszugehörigkeit gleichgestellt werden
 kann, kann das Schiff anhalten und es durchsuchen. Werden Beweise gefunden, die
@@ -322,9 +319,6 @@ unbegründet, so ist gegenüber dem Schiff ein etwaiger Verlust oder Schaden zu
 ersetzen, es sei denn, von Seiten des Schiffes wurde eine die getroffenen Massnahmen rechtfertigende Handlung begangen.
 (3) Jede nach diesem Kapitel getroffene, beschlossene oder durchgeführte Massnahme trägt der Notwendigkeit gebührend Rechnung, Folgendes nicht zu behindern
 oder zu beeinträchtigen:
-
-6
-
 a)
 
 die Rechte und Pflichten sowie die Ausübung der Hoheitsbefugnisse der
@@ -334,10 +328,6 @@ b)
 
 die Befugnis des Flaggenstaats, die Hoheitsgewalt und Kontrolle in verwaltungsmässigen, technischen und sozialen Angelegenheiten in Bezug auf das
 Schiff auszuüben.
-
-Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
-
-0.311.541
 
 (4) Jede Massnahme auf See nach diesem Kapitel wird nur von Kriegsschiffen oder
 Militärluftfahrzeugen oder von anderen Schiffen oder Luftfahrzeugen durchgeführt,
@@ -350,6 +340,12 @@ Art. 10
 Information
 
 (1) Unbeschadet der Artikel 27 und 28 des Übereinkommens tauschen die Vertragsstaaten, insbesondere diejenigen, die gemeinsame Grenzen besitzen oder an den für
+6
+
+Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
+
+0.311.541
+
 die Schleusung von Migranten benutzten Wegen liegen, zur Erreichung der Ziele
 dieses Protokolls im Einklang mit ihrer jeweiligen innerstaatlichen Rechts- und
 Verwaltungsordnung sachdienliche Informationen unter anderem zu folgenden
@@ -386,13 +382,7 @@ Handlungen zu verhüten, aufzudecken und zu untersuchen und die Beteiligten stra
 
 (2) Ein Vertragsstaat, der Informationen erhält, kommt jedem Ersuchen des die
 Informationen übermittelnden Vertragsstaats nach, das ihren Gebrauch Einschränkungen unterwirft.
-
-7
-
-0.311.541
 Art. 11
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Massnahmen an den Grenzen
 
@@ -403,6 +393,12 @@ um so weit wie möglich zu verhindern, dass die von gewerblichen Beförderungsun
 werden.
 (3) Gegebenenfalls und unbeschadet der anwendbaren internationalen Übereinkünfte gehört zu diesen Massnahmen auch die Verpflichtung gewerblicher Beförderungsunternehmer, einschliesslich Beförderungsunternehmen und Besitzer oder
 Betreiber aller Arten von Beförderungsmitteln, sich dessen zu vergewissern, dass
+7
+
+0.311.541
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 alle beförderten Personen im Besitz der für die Einreise in den Aufnahmestaat
 erforderlichen Reisedokumente sind.
 (4) Jeder Vertragsstaat trifft in Übereinstimmung mit seinem innerstaatlichen Recht
@@ -421,9 +417,6 @@ Sicherheit und Kontrolle von Dokumenten
 
 Jeder Vertragsstaat trifft im Rahmen der verfügbaren Mittel die erforderlichen
 Massnahmen:
-
-8
-
 a)
 
 um sicherzustellen, dass die Qualität der von ihm ausgestellten Reise- oder
@@ -435,11 +428,7 @@ b)
 um die Unversehrtheit und Sicherheit der Reise- oder Identitätsdokumente
 zu gewährleisten, die von dem Vertragsstaat oder in seinem Namen ausgestellt wurden, und ihre rechtswidrige Herstellung, Ausstellung und Verwendung zu verhindern.
 
-Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
-
 Art. 13
-
-0.311.541
 
 Rechtmässigkeit und Gültigkeit von Dokumenten
 
@@ -456,7 +445,13 @@ Behandlung der Migranten, die Gegenstand dieser Handlungen geworden sind, bei
 gleichzeitiger Achtung ihrer in diesem Protokoll festgelegten Rechte.
 (2) Die Vertragsstaaten arbeiten untereinander sowie gegebenenfalls mit den zuständigen internationalen Organisationen, nichtstaatlichen Organisationen, anderen
 in Betracht kommenden Organisationen und sonstigen Teilen der Zivilgesellschaft
-zusammen, um sicherzustellen, dass das Personal in ihrem Hoheitsgebiet eine angemessene Ausbildung in der Verhütung, Bekämpfung und Unterbindung der in Artikel 6 genannten Handlungen und zum Schutz der Rechte der Migranten, die Gegenstand dieser Handlungen geworden sind, erhält. Diese Ausbildung umfasst:
+zusammen, um sicherzustellen, dass das Personal in ihrem Hoheitsgebiet eine angemessene Ausbildung in der Verhütung, Bekämpfung und Unterbindung der in Arti8
+
+Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
+
+0.311.541
+
+kel 6 genannten Handlungen und zum Schutz der Rechte der Migranten, die Gegenstand dieser Handlungen geworden sind, erhält. Diese Ausbildung umfasst:
 a)
 
 die Verbesserung der Sicherheit und der Qualität von Reisedokumenten;
@@ -488,17 +483,7 @@ Protokoll festgelegten Rechte.
 Gewährung technischer Hilfe an die Staaten, die häufig Herkunfts- oder Transitländer für Personen sind, die Gegenstand der in Artikel 6 genannten Handlungen sind.
 Die Vertragsstaaten bemühen sich nach Kräften, die erforderlichen Mittel wie Fahrzeuge, Computersysteme und Dokumentenlesegeräte zur Verfügung zu stellen, um
 die in Artikel 6 genannten Handlungen zu bekämpfen.
-
-6
-
-Für Österreich und die Schweiz: geschleppter
-
-9
-
-0.311.541
 Art. 15
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Sonstige Verhütungsmassnahmen
 
@@ -511,7 +496,17 @@ potentielle Migranten Opfer organisierter krimineller Gruppen werden.
 (3) Jeder Vertragsstaat fördert beziehungsweise verstärkt die Entwicklungsprogramme und die Zusammenarbeit auf nationaler, regionaler und internationaler
 Ebene und trägt dabei den sozioökonomischen Realitäten der Migration Rechnung
 und widmet den wirtschaftlich und sozial schwachen Gebieten besondere Aufmerksamkeit, um die tieferen sozioökonomischen Ursachen der Schleusung von Migranten, wie Armut und Unterentwicklung, zu bekämpfen.
+
+6
+
+Für Österreich und die Schweiz: geschleppter
+
+9
+
+0.311.541
 Art. 16
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Schutz- und Hilfsmassnahmen
 
@@ -534,18 +529,7 @@ Wiener Übereinkommen über konsularische Beziehungen7, sofern anwendbar,
 einschliesslich der Verpflichtung, die betroffene Person unverzüglich über die
 Bestimmungen betreffend die Benachrichtigung der Konsularbeamten und den
 Verkehr mit diesen zu unterrichten.
-
-7
-
-10
-
-SR 0.191.02
-
-Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
-
 Art. 17
-
-0.311.541
 
 Übereinkünfte
 
@@ -569,6 +553,16 @@ erleichtern und zu akzeptieren.
 (2) Jeder Vertragsstaat erwägt die Möglichkeit, die Rückführung einer Person, die
 Gegenstand der in Artikel 6 genannten Handlungen wurde und die zum Zeitpunkt
 ihrer Einreise in den Aufnahmestaat ein Recht auf ständigen Aufenthalt in seinem
+7
+
+10
+
+SR 0.191.02
+
+Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
+
+0.311.541
+
 Hoheitsgebiet besass, nach seinem innerstaatlichen Recht zu erleichtern und zu
 akzeptieren.
 (3) Auf Ersuchen des aufnehmenden Vertragsstaats prüft ein ersuchter Vertragsstaat
@@ -590,12 +584,6 @@ genannten Handlungen wurden, unberührt.
 zwei- oder mehrseitigen Verträgen oder anderen anwendbaren operativen Übereinkünften, welche die Rückführung von Personen ganz oder teilweise regeln, die
 Gegenstand der in Artikel 6 genannten Handlungen wurden.
 
-11
-
-0.311.541
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 IV. Schlussbestimmungen
 Art. 19
 
@@ -606,6 +594,19 @@ dem Protokoll von 19679 über die Rechtsstellung der Flüchtlinge und dem darin
 verankerten Grundsatz der Nichtzurückweisung.
 (2) Die in diesem Protokoll genannten Massnahmen sind so auszulegen und anzuwenden, dass Personen nicht auf Grund dessen, dass sie Gegenstand der in Artikel 6
 genannten Handlungen sind, diskriminiert werden. Die Auslegung und Anwendung
+
+8
+9
+
+SR 0.142.30
+SR 0.142.301
+
+11
+
+0.311.541
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 dieser Massnahmen muss mit den international anerkannten Grundsätzen der Nichtdiskriminierung im Einklang stehen.
 Art. 20
 
@@ -632,20 +633,6 @@ Unterzeichnung, Ratifikation, Annahme, Genehmigung und Beitritt
 
 (1) Dieses Protokoll liegt für alle Staaten vom 12. bis 15. Dezember 2000 in Palermo (Italien) und danach bis zum 12. Dezember 2002 am Sitz der Vereinten Nationen
 in New York zur Unterzeichnung auf.
-8
-9
-10
-
-12
-
-SR 0.142.30
-SR 0.142.301
-SR 0.193.501
-
-Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
-
-0.311.541
-
 (2) Dieses Protokoll liegt auch für die Organisationen der regionalen Wirtschaftsintegration zur Unterzeichnung auf, sofern mindestens ein Mitgliedstaat der betreffenden Organisation dieses Protokoll nach Absatz 1 unterzeichnet hat.
 (3) Dieses Protokoll bedarf der Ratifikation, Annahme oder Genehmigung. Die
 Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär der Vereinten Nationen hinterlegt. Eine Organisation der regionalen Wirtschaftsintegration kann ihre Ratifikations-, Annahme- oder Genehmigungsurkunde hinterlegen, wenn dies mindestens einer ihrer Mitgliedstaaten getan hat. In dieser
@@ -653,7 +640,19 @@ Ratifikations-, Annahme- oder Genehmigungsurkunde erklärt die Organisation den
 Umfang ihrer Zuständigkeiten in Bezug auf die durch dieses Protokoll erfassten
 Angelegenheiten. Die Organisation teilt dem Verwahrer11 auch jede massgebliche
 Änderung des Umfangs ihrer Zuständigkeiten mit.
-(4) Dieses Protokoll steht jedem Staat und jeder Organisation der regionalen Wirtschaftsintegration, von der mindestens ein Mitgliedstaat Vertragspartei dieses Protokolls ist, zum Beitritt offen. Die Beitrittsurkunden werden beim Generalsekretär
+(4) Dieses Protokoll steht jedem Staat und jeder Organisation der regionalen Wirtschaftsintegration, von der mindestens ein Mitgliedstaat Vertragspartei dieses Pro10
+11
+
+12
+
+SR 0.193.501
+Für Österreich (durchgehend): Depositär
+
+Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
+
+0.311.541
+
+tokolls ist, zum Beitritt offen. Die Beitrittsurkunden werden beim Generalsekretär
 der Vereinten Nationen hinterlegt. Bei ihrem Beitritt erklärt eine Organisation der
 regionalen Wirtschaftsintegration den Umfang ihrer Zuständigkeiten in Bezug auf
 die durch dieses Protokoll erfassten Angelegenheiten. Die Organisation teilt dem Verwahrer auch jede massgebliche Änderung des Umfangs ihrer Zuständigkeiten mit.
@@ -676,16 +675,6 @@ Art. 23
 (1) Nach Ablauf von fünf Jahren nach Inkrafttreten dieses Protokolls kann ein
 Vertragsstaat des Protokolls eine Änderung vorschlagen und sie beim Generalsekretär der Vereinten Nationen einreichen; dieser leitet die vorgeschlagene Änderung den Vertragsstaaten und der Konferenz der Vertragsparteien des Übereinkommens zu, damit diese den Vorschlag prüfen und darüber beschliessen können. Die
 Vertragsstaaten dieses Protokolls, die in der Konferenz der Vertragsparteien zusammentreten, bemühen sich nach Kräften um eine Einigung durch Konsens über
-11
-
-Für Österreich (durchgehend): Depositär
-
-13
-
-0.311.541
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 jede Änderung. Sind alle Bemühungen um einen Konsens erschöpft und wird keine
 Einigung erzielt, so ist als letztes Mittel eine Zweidrittelmehrheit der auf der Sitzung
 der Konferenz der Vertragsparteien anwesenden und abstimmenden Vertragsstaaten
@@ -698,6 +687,13 @@ Mitgliedstaaten ihr Stimmrecht ausüben, und umgekehrt.
 oder Genehmigung durch die Vertragsstaaten.
 (4) Eine nach Absatz 1 beschlossene Änderung tritt für einen Vertragsstaat neunzig
 Tage nach der Hinterlegung einer Ratifikations-, Annahme- oder Genehmigungsurkunde zu der Änderung beim Generalsekretär der Vereinten Nationen in Kraft.
+
+13
+
+0.311.541
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 (5) Tritt eine Änderung in Kraft, so ist sie für diejenigen Vertragsstaaten, die ihre
 Zustimmung ausgedrückt haben, durch sie gebunden zu sein, bindend. Die anderen
 Vertragsstaaten sind weiter durch dieses Protokoll und alle früher von ihnen ratifizierten, angenommenen oder genehmigten Änderungen gebunden.
@@ -732,7 +728,7 @@ Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
 
 0.311.541
 
-Geltungsbereich am 9. November 201213
+Geltungsbereich am 30. Semptember 201413
 Vertragsstaaten
 
 Ratifikation
@@ -744,6 +740,7 @@ Inkrafttreten
 Ägypten
 Albanien
 Algerien*
+Angola
 Antigua und Barbuda
 Argentinien
 Armenien
@@ -766,6 +763,7 @@ Chile
 Costa Rica
 Dänemarka
 Deutschland
+Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador*
@@ -777,8 +775,6 @@ Frankreich
 Gambia
 Georgien
 Ghana
-Grenada
-Griechenland*
 
 1. März
 2005 B
@@ -786,6 +782,7 @@ Griechenland*
 2002
 9. März
 2004
+19. September 2014 B
 17. Februar
 2010 B
 19. November 2002
@@ -824,6 +821,8 @@ Griechenland*
 8. Dezember 2006
 14. Juni
 2006
+17. Mai
+2013 B
 10. Dezember 2007
 20. April
 2005 B
@@ -841,10 +840,6 @@ Griechenland*
 5. September 2006
 21. August
 2012 B
-21. Mai
-2004 B
-11. Januar
-2011
 
 31. März
 2005
@@ -852,6 +847,8 @@ Griechenland*
 2004
 8. April
 2004
+19. Oktober
+2014
 19. März
 2010
 28. Januar
@@ -893,6 +890,8 @@ Griechenland*
 2007
 14. Juli
 2006
+16. Juni
+2013
 9. Januar
 2008
 20. Mai
@@ -914,14 +913,10 @@ Griechenland*
 5. Oktober
 2006
 20. September 2012
-20. Juni
-2004
-10. Februar
-2011
 
 13
 
-AS 2006 5914, 2008 619 4059, 2009 3867, 2011 3575 und 2013 273.
+AS 2006 5914, 2008 619 4059, 2009 3867, 2011 3575, 2013 273 und 2014 3195.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -939,6 +934,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Grenada
+Griechenland*
 Guatemala
 Guinea
 Guyana
@@ -959,6 +956,7 @@ Kirgisistan
 Kiribati
 Kongo (Kinshasa)
 Kroatien
+Kuba*
 Kuwait
 Laos*
 Lesotho
@@ -979,10 +977,11 @@ Mazedonien
 Mexiko
 Moldau*
 Monaco
-Mongolei
-Montenegro
-Mosambik
 
+21. Mai
+2004 B
+11. Januar
+2011
 1. April
 2004 B
 8. Juni
@@ -1018,6 +1017,8 @@ Mosambik
 2005 B
 24. Januar
 2003
+20. Juni
+2013 B
 12. Mai
 2006 B
 26. September 2003 B
@@ -1049,12 +1050,11 @@ Mosambik
 16. September 2005
 5. Juni
 2001
-27. Juni
-2008 B
-23. Oktober
-2006 N
-20. September 2006
 
+20. Juni
+2004
+10. Februar
+2011
 1. Mai
 2004
 8. Juli
@@ -1092,6 +1092,8 @@ Mosambik
 27. November 2005
 28. Januar
 2004
+20. Juli
+2013
 11. Juni
 2006
 28. Januar
@@ -1131,16 +1133,12 @@ Mosambik
 2005
 28. Januar
 2004
-27. Juli
-2008
-3. Juni
-2006
-20. Oktober
-2006
 
 16
 
 Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
+
+0.311.541
 
 Vertragsstaaten
 
@@ -1148,6 +1146,11 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Mongolei
+Montenegro
+Mosambik
 Myanmar*
 Namibia
 Nauru
@@ -1180,6 +1183,7 @@ Schweiz*
 Senegal
 Serbien
 Seychellen
+Sierra Leone
 Slowakei
 Slowenien
 Spanien
@@ -1187,30 +1191,37 @@ St. Kitts und Nevis
 St. Vincent und die Grenadinen
 Südafrika*
 Suriname
-Swasiland
-Syrien*
-Tadschikistan
-Tansania
 
+27. Juni
+2008 B
+23. Oktober
+2006 N
+20. September 2006
 30. März
-16. August
-12. Juli
-19. Juli
-15. Februar
-27. Juli
-18. Januar
-
-0.311.541
-
-Inkrafttreten
-
 2004 B
+16. August
 2002
+12. Juli
 2012
+19. Juli
 2002
+15. Februar
 2006 B
+27. Juli
 2005
+18. Januar
 2007
+
+27. Juli
+3. Juni
+20. Oktober
+29. April
+28. Januar
+11. August
+28. Januar
+17. März
+26. August
+18. Januar
 
 10. Oktober
 2010
@@ -1252,6 +1263,8 @@ Inkrafttreten
 6. September 2001
 22. Juni
 2004
+12. August
+2014
 21. September 2004
 21. Mai
 2004
@@ -1265,29 +1278,6 @@ Inkrafttreten
 2004
 25. Mai
 2007 B
-24. September 2012
-8. April
-2009
-8. Juli
-2002 B
-24. Mai
-2006
-
-29. April
-28. Januar
-11. August
-28. Januar
-17. März
-26. August
-18. Januar
-
-2004
-2004
-2012
-2004
-2006
-2005
-2007
 
 10. Oktober
 2010
@@ -1333,6 +1323,7 @@ Inkrafttreten
 2004
 22. Juli
 2004
+11. September 2014
 21. Oktober
 2004
 20. Juni
@@ -1346,14 +1337,17 @@ Inkrafttreten
 2004
 24. Juni
 2007
-24. Oktober
-2012
-8. Mai
-2009
-28. Januar
-2004
-23. Juni
+
+2008
 2006
+2006
+2004
+2004
+2012
+2004
+2006
+2005
+2007
 
 17
 
@@ -1369,9 +1363,14 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Swasiland
+Syrien*
+Tadschikistan
+Tansania
 Timor-Leste
 Togo
 Trinidad und Tobago
+Tschechische Republik
 Tunesien*
 Türkei
 Turkmenistan
@@ -1384,9 +1383,17 @@ Vereinigtes Königreich
 Zentralafrikanische Republik
 Zypern
 
+24. September 2012
+8. April
+2009
+8. Juli
+2002 B
+24. Mai
+2006
 9. November 2009 B
 28. September 2010
 6. November 2007
+24. September 2013
 14. Juli
 2003
 25. März
@@ -1408,10 +1415,20 @@ Zypern
 6. August
 2003
 
+24. Oktober
+2012
+8. Mai
+2009
+28. Januar
+2004
+23. Juni
+2006
 9. Dezember 2009
 28. Oktober
 2010
 6. Dezember 2007
+24. Oktober
+2013
 28. Januar
 2004
 28. Januar
