@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2014-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140813/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140813-it-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 13 agosto 2014)
+del 16 maggio 2007 (Stato 1° ottobre 2014)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -272,8 +272,8 @@ dell’USAV del 29 mar. 2012 (RU 2012 1607), dell’11 giu. 2012 (RU 2012 3469),
 (RU 2014 873), del 15 mag. 2014 (RU 2014 1209), del 26 mag. 2014 (RU 2014 1265),
 del 12 giu. 2014 (RU 2014 1711), del 19 giu. 2014 (RU 2014 1887), del 15 lug. 2014
 (RU 2014 2377), del 16 lug. 2014 (RU 2014 2379), del 30 lug. 2014 (RU 2014 2469), del
-6 ago. 2014 (RU 2014 2497) e dell’11 ago. 2014, in vigore dal 13 ago. 2014 (RU 2014
-2501).
+6 ago. 2014 (RU 2014 2497) e del 15 set. 2014, in vigore dal 1° ott. 2014 (RU 2014
+3017).
 
 916.443.106
 
@@ -308,12 +308,6 @@ embrioni della specie equina e che modifica le decisioni
 93/195/CEE e 94/63/CE, GU L 73 dell’11.3.2004, pag. 1;
 modificata in ultimo dalla decisione di esecuzione
 2014/523/UE, GU L 233 del 6.8.2014, pag. 33.
-Decisione di esecuzione 2014/440/UE della Commissione,
-del 7 luglio 2014, che deroga alle decisioni 92/260/CEE e
-2004/211/CE per quanto riguarda lʼammissione temporanea
-di determinati cavalli maschi registrati partecipanti ai Giochi
-equestri mondiali 2014 in Francia, versione della GU L 200
-del 9.7.2014, pag. 15.
 
 4. pollame; pulcini di un
 giorno; uova da cova; uova
@@ -347,25 +341,25 @@ pag. 19;
 modificata in ultimo dalla decisione di esecuzione
 2013/309/UE, GU L 172 del 25.6.2013, pag. 32.
 
-5
-
-916.443.106
-
-Produzione agricola
-
-Categoria
-
-Testo normativo dell’UE
-
 6. sperma di animali domestici della specie bovina
 
 Decisione di esecuzione 2011/630/UE della Commissione,
 del 20 settembre 2011, relativa alle importazioni nell’Unione
 di sperma di animali della specie bovina, GU L 247 del
 24.9.2011, pag. 32;
+
+5
+
+916.443.106
+
+Categoria
+
+Produzione agricola
+
+Testo normativo dell’UE
+
 modificata in ultimo dal regolamento (UE) n. 519/2013,
 GU L 158 del 10.6.2013, pag. 74.
-
 7. sperma di suini
 domestici
 
@@ -429,6 +423,15 @@ del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 modificata in ultimo dalla decisione di esecuzione
 2014/355/UE, GU L 175 del 14.6.2014, pag. 32.
 
+12. lumache, cosce di rana,
+gelatina, miele e pappa reale
+destinati al consumo umano
+
+Decisione 2003/812/CE della Commissione, del
+17 novembre 2003, che stabilisce elenchi di Paesi terzi dai
+quali gli Stati membri autorizzano l’importazione di determinati prodotti destinati al consumo umano disciplinati dalla direttiva 92/118/CEE del Consiglio, GU L 305 del 22.11.2003,
+pag. 17;
+
 6
 
 916.443.106
@@ -439,14 +442,6 @@ Categoria
 
 Testo normativo dell’UE
 
-12. lumache, cosce di rana,
-gelatina, miele e pappa reale
-destinati al consumo umano
-
-Decisione 2003/812/CE della Commissione, del
-17 novembre 2003, che stabilisce elenchi di Paesi terzi dai
-quali gli Stati membri autorizzano l’importazione di determinati prodotti destinati al consumo umano disciplinati dalla direttiva 92/118/CEE del Consiglio, GU L 305 del 22.11.2003,
-pag. 17;
 modificata in ultimo dalla decisione 2006/696/CE, GU L 295
 del 25.10.2006, pag. 1.
 Decisione 2011/163/UE della Commissione, del
@@ -455,7 +450,6 @@ da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 modificata in ultimo dalla decisione di esecuzione
 2014/355/UE, GU L 175 del 14.6.2014, pag. 32.
-
 13. sottoprodotti di origine
 animale
 
@@ -498,19 +492,19 @@ Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
+modificata in ultimo dalla decisione di esecuzione
+2014/355/UE, GU L 175 del 14.6.2014, pag. 32.
 
 7
 
 916.443.106
 
-Categoria
-
 Produzione agricola
+
+Categoria
 
 Testo normativo dell’UE
 
-modificata in ultimo dalla decisione di esecuzione
-2014/355/UE, GU L 175 del 14.6.2014, pag. 32.
 15. pesci, molluschi, crostacei d’acquacoltura, prodotti
 di questi animali e animali
 acquatici ornamentali
@@ -601,8 +595,8 @@ soggetti, per quanto riguarda le condizioni di polizia sanitaria,
 alle normative comunitarie specifiche di cui all’allegato A,
 sezione I, della direttiva 90/425/CEE, GU L 268 del 14.9.1992,
 pag. 54;
-modificata in ultimo dalla decisione di esecuzione
-2012/112/UE, GU L 50 del 23.2.2012, pag. 51.
+modificata in ultimo dal regolamento di esecuzione (UE)
+n. 846/2014, GU L 232 del 5.8.2014, pag. 5.
 
 3. prodotti di origine
 animale destinati al
@@ -659,10 +653,11 @@ Direttiva 92/65/CEE del Consiglio, del 13 luglio 1992, che
 stabilisce norme sanitarie per gli scambi e le importazioni nella
 Comunità di animali, sperma, ovuli e embrioni non soggetti,
 per quanto riguarda le condizioni di polizia sanitaria, alle
-normative comunitarie specifiche di cui all’allegato A, sezione I, della direttiva 90/425/CEE, GU L 268 del 14.9.1992,
+normative comunitarie specifiche di cui all’allegato A,
+sezione I, della direttiva 90/425/CEE, GU L 268 del 14.9.1992,
 pag. 54;
-modificata in ultimo dalla decisione di esecuzione
-2012/112/UE, GU L 50 del 23.2.2012, pag. 51.
+modificata in ultimo dal regolamento di esecuzione (UE)
+n. 846/2014, GU L 232 del 5.8.2014, pag. 5.
 7. volatili diversi dal
 pollame
 
@@ -767,12 +762,6 @@ Decisione 2008/698/CE della Commissione,
 dell’8 agosto 2008, relativa all’ammissione temporanea e alle
 importazioni nella Comunità di cavalli registrati in provenienza
 dal Sudafrica, versione della GU L 235 del 2.9.2008, pag. 16.
-Decisione di esecuzione 2014/440/UE della Commissione,
-del 7 luglio 2014, che deroga alle decisioni 92/260/CEE e
-2004/211/CE per quanto riguarda lʼammissione temporanea
-di determinati cavalli maschi registrati partecipanti ai Giochi
-equestri mondiali 2014 in Francia, versione della GU L 200
-del 9.7.2014, pag. 15.
 
 4. cavalli registrati
 per corse, competizioni e
@@ -785,24 +774,24 @@ alla certificazione veterinaria cui è subordinata la reintroduzione di cavalli 
 modificata in ultimo dalla decisione di esecuzione 2014/86/UE,
 GU L 45 del 15.2.2014, pag. 24.
 
-11
-
-916.443.106
-
-Produzione agricola
-
-Categoria
-
-Testo normativo dell’UE
-
 5. equidi da macello
 
 Decisione 93/196/CEE della Commissione, del
 5 febbraio 1993, relativa alle condizioni di polizia sanitaria e
 alla certificazione veterinaria cui sono subordinate le importazioni di equidi da macello, GU L 86 del 6.4.1993, pag. 7;
+
+11
+
+916.443.106
+
+Categoria
+
+Produzione agricola
+
+Testo normativo dell’UE
+
 modificata in ultimo dalla decisione di esecuzione
 2013/718/UE, GU L 326 del 6.12.2013, pag. 49.
-
 6. equidi registrati
 ed equidi da riproduzione
 e produzione
@@ -862,6 +851,15 @@ del 1° marzo 2012, relativa alle importazioni nell’Unione di
 sperma di animali domestici della specie suina, versione della
 GU L 64 del 3.3.2012, pag. 29.
 
+11. sperma, ovuli ed embrioni della specie equina
+
+Decisione 2010/471/UE della Commissione, del 26 agosto
+2010, relativa alle importazioni nell’Unione di sperma, ovuli ed
+embrioni di animali della specie equina, per quanto attiene agli
+elenchi dei centri di raccolta e di magazzinaggio dello sperma e
+dei gruppi di raccolta e di produzione di embrioni e alle condizioni di certificazione, versione della GU L 228 del 31.8.2010,
+pag. 52.
+
 12
 
 916.443.106
@@ -871,15 +869,6 @@ O sui controlli OITE
 Categoria
 
 Testo normativo dell’UE
-
-11. sperma, ovuli ed embrioni della specie equina
-
-Decisione 2010/471/UE della Commissione, del 26 agosto
-2010, relativa alle importazioni nell’Unione di sperma, ovuli ed
-embrioni di animali della specie equina, per quanto attiene agli
-elenchi dei centri di raccolta e di magazzinaggio dello sperma e
-dei gruppi di raccolta e di produzione di embrioni e alle condizioni di certificazione, versione della GU L 228 del 31.8.2010,
-pag. 52.
 
 12. scambi e importazioni di
 animali, sperma, ovuli ed
@@ -892,8 +881,8 @@ per quanto riguarda le condizioni di polizia sanitaria, alle
 normative comunitarie specifiche di cui all’allegato A,
 sezione I, della direttiva 90/425/CEE, GU L 268 del 14.9.1992,
 pag. 54;
-modificata in ultimo dalla decisione di esecuzione
-2012/112/UE, GU L 50 del 23.2.2012, pag. 51.
+modificata in ultimo dal regolamento di esecuzione (UE)
+n. 846/2014, GU L 232 del 5.8.2014, pag. 5.
 
 13. volatili diversi
 dal pollame
@@ -940,16 +929,6 @@ terrestri selvatici e dei conigli d’allevamento, GU L 39 del
 modificato in ultimo dal regolamento di esecuzione
 (UE) n. 191/2013, GU L 62 del 6.3.2013, pag. 22.
 
-13
-
-916.443.106
-
-Produzione agricola
-
-Categoria
-
-Testo normativo dell’UE
-
 16. prodotti a base di carne;
 stomaci, vesciche e intestini
 trattati destinati al consumo
@@ -961,9 +940,19 @@ polizia sanitaria nonché i modelli dei certificati per le importazioni da paesi
 vesciche e intestini trattati destinati al consumo umano e
 abroga la decisione 2005/432/CE, GU L 312 del 30.11.2007,
 pag. 49;
+
+13
+
+916.443.106
+
+Categoria
+
+Produzione agricola
+
+Testo normativo dell’UE
+
 modificata in ultimo dalla decisione di esecuzione
 2014/175/UE, GU L 95 del 29.3.2014, pag. 31.
-
 17. preparazioni di carni
 
 Decisione 2000/572/CE della Commissione, dell’8 settembre
@@ -1016,6 +1005,13 @@ di origine animale da paesi terzi, GU L 285 dell’1.11.2003,
 pag. 38;
 modificata in ultimo dalla decisione 2004/414/CE, GU L 151
 del 30.4.2004, pag. 65.
+Decisione 2007/453/CE della Commissione, del
+29 giugno 2007, che fissa la qualifica sanitaria con riguardo
+alla BSE di uno Stato membro, di un paese terzo o di una
+delle loro regioni sulla base del loro rischio di BSE, GU L 172
+del 30.6.2007, pag. 84;
+modificata in ultimo dalla decisione di esecuzione
+2013/429/UE, GU L 217 del 13.8.2013, pag. 37.
 
 14
 
@@ -1027,13 +1023,6 @@ Categoria
 
 Testo normativo dell’UE
 
-Decisione 2007/453/CE della Commissione, del
-29 giugno 2007, che fissa la qualifica sanitaria con riguardo
-alla BSE di uno Stato membro, di un paese terzo o di una
-delle loro regioni sulla base del loro rischio di BSE, GU L 172
-del 30.6.2007, pag. 84;
-modificata in ultimo dalla decisione di esecuzione
-2013/429/UE, GU L 217 del 13.8.2013, pag. 37.
 21. sottoprodotti di origine
 animale
 
@@ -1090,17 +1079,6 @@ deroga al regolamento (CE) n. 852/2004 del Parlamento
 europeo e del Consiglio e modifica dei regolamenti (CE)
 n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005,
 pag. 27;
-
-15
-
-916.443.106
-
-Categoria
-
-Produzione agricola
-
-Testo normativo dell’UE
-
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 1012/2012, GU L 306 del 6.11.2012, pag. 1.
 Decisione 2006/199/CE della Commissione, del
@@ -1108,6 +1086,17 @@ Decisione 2006/199/CE della Commissione, del
 d’importazione dei prodotti della pesca originari degli Stati
 Uniti d’America, versione della GU L 71 del 10.3.2006,
 pag. 17.
+
+15
+
+916.443.106
+
+Produzione agricola
+
+Categoria
+
+Testo normativo dell’UE
+
 24. cosce di rana e lumache
 
 Regolamento (CE) n. 2074/2005 della Commissione, del
@@ -1163,12 +1152,6 @@ GU L 12 del 14.1.2012, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 468/2012, GU L 144 del 5.6.2012, pag. 1.
 
-16
-
-916.443.106
-
-O sui controlli OITE
-
 4. Paesi terzi che beneficiano di agevolazioni sui certificati veterinari
 ufficiali
 Categoria
@@ -1182,6 +1165,17 @@ Decisione 2003/56/CE della Commissione, del 24 gennaio
 animali vivi e di prodotti di origine animale dalla Nuova
 Zelanda, GU L 22 del 25.1.2003, pag. 38;
 modificata in ultimo dalla decisione 2006/855/CE della Commissione, del 24 agosto 2006, che modifica la decisione
+
+16
+
+916.443.106
+
+O sui controlli OITE
+
+Categoria
+
+Testo normativo dell’UE
+
 2003/56/CE relativa ai certificati sanitari per l’importazione di
 animali vivi e di prodotti di origine animale dalla Nuova
 Zelanda, GU L 338 del 5.12.2006, pag. 45.
@@ -1230,16 +1224,6 @@ destinati al consumo umano, GU L 205 dell’1.8.2013, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 840/2014, GU L 231 del 2.8.2014, pag. 3.
 
-17
-
-916.443.106
-
-Produzione agricola
-
-Categoria
-
-Testo normativo dell’UE
-
 4. prodotti della pesca e
 dell’acquacoltura
 
@@ -1252,6 +1236,17 @@ Decisione 2004/225/CE della Commissione, del 2 marzo 2004,
 recante misure di protezione per quanto riguarda alcuni animali
 vivi e prodotti animali originari o provenienti dall’Albania,
 versione della GU L 68 del 6.3.2004, pag. 34.
+
+17
+
+916.443.106
+
+Categoria
+
+Produzione agricola
+
+Testo normativo dell’UE
+
 Decisione 2007/82/CE della Commissione, del
 2 febbraio 2007, relativa a misure di emergenza che sospendono le importazioni di prodotti della pesca destinati al consumo
 umano provenienti dalla Repubblica di Guinea, versione della
@@ -1283,7 +1278,6 @@ importazioni di molluschi bivalvi originari della Turchia
 destinati al consumo umano, GU L 205 dell’1.8.2013, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 840/2014, GU L 231 del 2.8.2014, pag. 3.
-
 5. pesci vivi e prodotti
 dell’acquacoltura
 
@@ -1292,16 +1286,6 @@ Regolamento (CE) n. 1252/2008 della Commissione del
 n. 1251/2008 e sospende le importazioni dalla Malaysia nella
 Comunità delle partite di alcuni animali d’acquacoltura,
 versione della GU L 337 del 16.12.2008, pag. 76.
-
-18
-
-916.443.106
-
-O sui controlli OITE
-
-Categoria
-
-Testo normativo dell’UE
 
 6. derrate alimentari o
 mangimi contenenti latte o
@@ -1323,13 +1307,23 @@ Decisione 2002/805/CE della Commissione, del
 taluni prodotti di origine animale destinati all’alimentazione
 animale e importati dall’Ucraina, versione della GU L 278 del
 16.10.2002, pag. 24.
+
+18
+
+916.443.106
+
+O sui controlli OITE
+
+Categoria
+
+Testo normativo dell’UE
+
 Regolamento di esecuzione (UE) n. 483/2014 della Commissione, dell’8 maggio 2014, concernente le misure di protezione
 relative alla diarrea suina causata da un delta coronavirus per
 quanto riguarda le condizioni di polizia sanitaria per le importazioni nell’Unione di sangue e di plasma sanguigno di origine
 suina essiccati atomizzati destinati alla produzione di mangimi
 per animali da allevamento della specie suina, GU L 138 del
 13.5.2014, pag. 52.
-
 8. cani delle praterie, roditori
 e scoiattoli non addomesticati
 
