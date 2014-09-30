@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Übereinkommen vom 28. September 1954 über die Rechtsstellung der Staatenlosen (mit Anhang und Muster)"
 lang: "de"
-version: "2012-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20121105/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20121105-de-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20141001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20141001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 27. April 19722
 Schweizerische Ratifikationsurkunde hinterlegt am 3. Juli 1972
 In Kraft getreten für die Schweiz am 1. Oktober 1972
 
-(Stand am 5. November 2012)
+(Stand am 1. Oktober 2014)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -50,7 +50,7 @@ AS 1972 2320; BBl 1971 II 424
 Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
 Ausgabe dieser Sammlung.
 2
-Abs. 1 des BB vom 27. April 1972 (AS 1972 2317; SR 855.1)
+Abs. 1 des BB vom 27. April 1972 (AS 1972 2317)
 3
 SR 0.120
 4
@@ -60,7 +60,7 @@ SR 0.142.30
 
 0.142.40
 
-Staatenlose
+Migration
 
 2. Dieses Übereinkommen ist nicht anwendbar:
 i)
@@ -78,7 +78,8 @@ des Landes stehen;
 iii) auf Personen, für die ernsthafte Gründe für den Verdacht bestehen:
 a) dass sie ein Verbrechen gegen den Frieden, ein Kriegsverbrechen oder
 ein Verbrechen gegen die Menschlichkeit im Sinne der internationalen
-Vertragswerke begangen haben, die ausgearbeitet worden sind, um Bestimmungen bezüglich dieser Verbrechen zu treffen;
+Vertragswerke begangen haben, die ausgearbeitet worden sind, um
+Bestimmungen bezüglich dieser Verbrechen zu treffen;
 b) dass sie ein schweres Verbrechen des gemeinen Rechts ausserhalb des
 Aufenthaltslandes begangen haben, bevor sie in diesem aufgenommen
 worden sind;
@@ -112,11 +113,11 @@ Keine Bestimmung dieses Übereinkommens berührt die sonstigen Rechte und Vortei
 
 2
 
-0.142.40
-
-Rechtsstellung
+Rechtsstellung der Staatenlosen. Übereink.
 
 Art. 6
+
+0.142.40
 
 Ausdruck «unter den gleichen Umständen»
 
@@ -162,7 +163,7 @@ Staatssicherheit erforderlichen Massnahmen zu ergreifen, bis abgeklärt ist, ob 
 
 0.142.40
 
-Staatenlose
+Migration
 
 Person tatsächlich staatenlos ist und ob die gegen sie ergriffenen Massnahmen im
 Interesse der Staatssicherheit aufrechterhalten bleiben müssen.
@@ -210,11 +211,11 @@ Rechten und in Bezug auf Miet- und andere Verträge über bewegliches und unbewe
 ungünstiger ist als die, welche Ausländern im allgemeinen unter den gleichen Umständen gewährt wird.
 4
 
-0.142.40
-
-Rechtsstellung
+Rechtsstellung der Staatenlosen. Übereink.
 
 Art. 14
+
+0.142.40
 
 Geistiges und gewerbliches Eigentum
 
@@ -263,7 +264,7 @@ Grund eines Anwerbungsprogramms für Arbeitskräfte oder eines Einwanderungsplan
 0.142.40
 Art. 18
 
-Staatenlose
+Migration
 
 Selbständige Erwerbstätigkeit
 
@@ -311,11 +312,11 @@ ist als die, welche Ausländern im allgemeinen unter den gleichen Umständen gew
 
 6
 
-0.142.40
-
-Rechtsstellung
+Rechtsstellung der Staatenlosen. Übereink.
 
 Art. 23
+
+0.142.40
 
 Öffentliche Fürsorge
 
@@ -360,7 +361,7 @@ sind oder sein werden, soweit als möglich auf Staatenlose auszudehnen.
 
 0.142.40
 
-Staatenlose
+Migration
 
 Kapitel V: Administrative Massnahmen
 Art. 25
@@ -407,11 +408,11 @@ Lage sind, von dem Lande, wo sie ihren ordentlichen Aufenthalt haben, einen Reis
 
 8
 
-0.142.40
-
-Rechtsstellung
+Rechtsstellung der Staatenlosen. Übereink.
 
 Art. 29
+
+0.142.40
 
 Steuern und Abgaben
 
@@ -458,7 +459,7 @@ Möglichkeit herabzusetzen.
 
 0.142.40
 
-Staatenlose
+Migration
 
 Kapitel VI: Schlussbestimmungen
 Art. 33
@@ -515,9 +516,9 @@ wird nach Ablauf von neunzig Tagen seit dem Eingang der Mitteilung beim Generals
 
 10
 
-0.142.40
+Rechtsstellung der Staatenlosen. Übereink.
 
-Rechtsstellung
+0.142.40
 
 3. Bei Gebieten, für die dieses Übereinkommen im Zeitpunkt der Unterzeichnung,
 Ratifikation oder des Beitritts nicht gilt, prüft jeder interessierte Staat die Möglichkeit, sobald wie möglich alle erforderlichen Massnahmen zu ergreifen, um den
@@ -572,7 +573,7 @@ dieses Staates in Kraft.
 0.142.40
 Art. 40
 
-Staatenlose
+Migration
 
 Kündigung
 
@@ -627,7 +628,7 @@ f)
 
 die Revisionsbegehren gemäss Artikel 41.
 
-Rechtsstellung
+Rechtsstellung der Staatenlosen. Übereink.
 
 0.142.40
 
@@ -642,7 +643,7 @@ Organisation der Vereinten Nationen hinterlegt wird und von welcher allen Mitgli
 
 0.142.40
 
-Staatenlose
+Migration
 
 Anhang
 Paragraph 1
@@ -681,7 +682,7 @@ Paragraph 7
 Die vertragschliessenden Staaten anerkennen die gemäss Artikel 28 dieses Übereinkommens abgegebenen Ausweise.
 14
 
-Rechtsstellung
+Rechtsstellung der Staatenlosen. Übereink.
 
 0.142.40
 
@@ -723,7 +724,7 @@ Aufenthalt, die Niederlassung und die Ausreise regeln.
 
 0.142.40
 
-Staatenlose
+Migration
 
 Paragraph 15
 Weder die Abgabe des Ausweises noch die eingetragenen Vermerke bestimmen
@@ -735,7 +736,7 @@ Die Ausstellung des Ausweises gibt dem Inhaber keinen Anspruch auf diplomatische
 
 16
 
-Rechtsstellung
+Rechtsstellung der Staatenlosen. Übereink.
 
 0.142.40
 
@@ -746,7 +747,6 @@ und ihn so zu drucken, dass jede mit chemischen oder anderen Mitteln vorgenommen
 ausstellenden Landes fortlaufend wiederholt werden.
 
 Umschlag des Heftes
-
 Reiseausweis
 (Übereinkommen vom 28. September 1954)
 
@@ -776,7 +776,7 @@ während dessen es dem Inhaber erlaubt ist, zurückzukehren, darf nicht weniger 
 0.142.40
 3.
 
-Staatenlose
+Migration
 
 Lässt sich der Inhaber in einem anderen Lande nieder als dem, in dem der
 Ausweis ausgestellt wurde, so hat er, falls er sich wiederum ins Ausland begeben will, bei den zuständigen Behörden seines Aufenthaltslandes um einen neuen Ausweis nachzusuchen. (Der frühere Ausweis ist von der Behörde, die den neuen Ausweis ausstellt, einzuziehen und an die Behörde, die ihn
@@ -836,7 +836,7 @@ werden.
 
 0.142.40
 
-Rechtsstellung
+Rechtsstellung der Staatenlosen. Übereink.
 
 (3)
 Lichtbild des Inhabers und Stempel der den Ausweis ausstellenden Behörde. Fingerabdrücke des Inhabers (wenn erforderlich).
@@ -848,7 +848,7 @@ Unterschrift des Inhabers
 
 0.142.40
 
-Staatenlose
+Migration
 
 (4)
 1. Dieser Ausweis ist für folgende Länder gültig:
@@ -870,7 +870,7 @@ Erhobene Gebühr: ...................................
 
 0.142.40
 
-Rechtsstellung
+Rechtsstellung der Staatenlosen. Übereink.
 
 (5/6)
 Verlängerung der Gültigkeitsdauer
@@ -915,7 +915,7 @@ verlängernden Behörde:
 
 0.142.40
 
-Staatenlose
+Migration
 
 (7–32)
 Visa
@@ -930,9 +930,9 @@ Der Name des Ausweisinhabers ist in jedem Visum zu wiederholen.
 
 0.142.40
 
-Rechtsstellung
+Rechtsstellung der Staatenlosen. Übereink.
 
-Geltungsbereich am 5. November 20126
+Geltungsbereich am 1. Oktober 20146
 Inkrafttreten
 
 Vertragsstaaten
@@ -961,12 +961,14 @@ Burkina Faso
 China
 Hongkonga
 Costa Rica
+Côte d’Ivoire
 Dänemark*
 Deutschland*
 Ecuador
 Fidschi*
 Finnland*
 Frankreich*
+Gambia
 Georgien
 Griechenland
 Guatemala*
@@ -975,9 +977,6 @@ Honduras
 Irland*
 Israel
 Italien*
-Kiribati*
-Korea (Süd-)
-Kroatien
 
 23. Juni
 15. Juli
@@ -1053,12 +1052,14 @@ Kroatien
 
 10. Juni
 2. November
+3. Oktober
 17. Januar
 2. August
 2. Oktober
 12. Juni
 10. Oktober
 8. März
+1. Juli
 23. Dezember
 4. November
 28. November
@@ -1067,18 +1068,17 @@ Kroatien
 17. Dezember
 23. Dezember
 3. Dezember
-29. November
-22. August
-12. Oktober
 
 1997
 1977
+2013 B
 1956
 1976
 1970
 1972
 1968 B
 1960
+2014 B
 2011 B
 1975 B
 2000
@@ -1087,18 +1087,17 @@ Kroatien
 1962 B
 1958
 1962
-1983 N
-1962 B
-1992 N
 
 1. Juli
 31. Januar
+1. Januar
 16. April
 24. Januar
 31. Dezember
 10. Oktober
 8. Januar
 6. Juni
+29. September
 22. März
 2. Februar
 26. Februar
@@ -1107,18 +1106,17 @@ Kroatien
 17. März
 23. März
 3. März
-12. Juli
-20. November
-8. Oktober
 
 1997
 1978
+2014
 1956
 1977
 1970
 1970
 1969
 1960
+2014
 2012
 1976
 2001
@@ -1127,14 +1125,11 @@ Kroatien
 1963
 1959
 1963
-1979
-1962
-1991
 
 6
 
 AS 1972 2320, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266,
-2004 3219, 2006 4391, 2009 3181, 2011 3289, 2012 1551 und 2013 271.
+2004 3219, 2006 4391, 2009 3181, 2011 3289, 2012 1551, 2013 271 und 2014 3271.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -1142,7 +1137,7 @@ EDA (www.eda.admin.ch/vertraege).
 
 0.142.40
 
-Staatenlose
+Migration
 
 Vertragsstaaten
 
@@ -1150,6 +1145,9 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Kiribati*
+Korea (Süd-)
+Kroatien
 Lesotho*
 Lettland*
 Liberia
@@ -1162,11 +1160,15 @@ Mazedonien
 Mexiko*
 Moldau*
 Montenegro
+Mosambik
+Nicaragua*
 Niederlande*
 Nigeria
 Norwegen
 Österreich*
 Panama
+Paraguay
+Peru
 Philippinen
 Portugal*
 Ruanda
@@ -1186,10 +1188,10 @@ Trinidad und Tobago
 Tschad
 Tschechische Republik*
 Tunesien
-Turkmenistan
-Uganda
-Ungarn*
 
+29. November
+22. August
+12. Oktober
 4. November
 5. November
 11. September
@@ -1202,11 +1204,15 @@ Ungarn*
 7. Juni
 19. April
 23. Oktober
+1. Oktober
+15. Juli
 12. April
 20. September
 19. November
 8. Februar
 2. Juni
+1. Juli
+23. Januar
 22. September
 1. Oktober
 4. Oktober
@@ -1226,14 +1232,14 @@ Ungarn*
 12. August
 19. Juli
 29. Juli
-7. Dezember
-15. April
-21. November
 
 24
 
 Inkrafttreten
 
+1983 N
+1962 B
+1992 N
 1974
 1999 B
 1964 B
@@ -1246,11 +1252,15 @@ Inkrafttreten
 2000 B
 2012 B
 2006 N
+2014 B
+2013 B
 1962
 2011 B
 1956
 2008 B
 2011 B
+2014 B
+2014 B
 2011
 2012 B
 2006 B
@@ -1270,10 +1280,10 @@ Inkrafttreten
 1999 B
 2004 B
 1969 B
-2011 B
-1965 B
-2001 B
 
+12. Juli
+20. November
+8. Oktober
 4. Oktober
 3. Februar
 10. Dezember
@@ -1286,11 +1296,15 @@ Inkrafttreten
 5. September
 18. Juli
 3. Juni
+30. Dezember
+13. Oktober
 11. Juli
 19. Dezember
 17. Februar
 8. Mai
 31. August
+29. September
+23. April
 21. Dezember
 30. Dezember
 2. Januar
@@ -1310,10 +1324,10 @@ Inkrafttreten
 10. November
 17. Oktober
 27. Oktober
-6. März
-14. Juli
-19. Februar
 
+1979
+1962
+1991
 1966
 2000
 1964
@@ -1326,11 +1340,15 @@ Inkrafttreten
 2000
 2012
 2006
+2014
+2013
 1962
 2011
 1957
 2008
 2011
+2014
+2014
 2011
 2012
 2007
@@ -1350,13 +1368,10 @@ Inkrafttreten
 1999
 2004
 1969
-2012
-1965
-2002
 
 0.142.40
 
-Rechtsstellung
+Rechtsstellung der Staatenlosen. Übereink.
 
 Vertragsstaaten
 
@@ -1364,9 +1379,17 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Turkmenistan
+Uganda
+Ukraine
+Ungarn*
 Uruguay
 Vereinigtes Königreich*
 
+7. Dezember
+15. April
+25. März
+21. November
 2. April
 16. April
 
@@ -1376,12 +1399,24 @@ a
 
 Inkrafttreten
 
+2011 B
+1965 B
+2013 B
+2001 B
 2004 B
 1959
 
+6. März
+14. Juli
+23. Juni
+19. Februar
 1. Juli
 15. Juli
 
+2012
+1965
+2013
+2002
 2004
 1959
 
@@ -1399,4 +1434,4 @@ dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volk
 
 26
 
-Staatenlose
+Migration
