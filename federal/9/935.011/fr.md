@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/510"
 title: "Ordonnance du 26 juin 2013 sur l'obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications (OPPS)"
 short: "OPPS"
 lang: "fr"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/510/20130901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-510-20130901-fr-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/510/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-510-20141001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ sur l’obligation des prestataires de services de déclarer
 leurs qualifications professionnelles dans le cadre des professions
 réglementées et sur la vérification de ces qualifications
 (OPPS)
-du 26 juin 2013 (Etat le 1er septembre 2013)
+du 26 juin 2013 (Etat le 1er octobre 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 1, al. 3, 2, al. 2, 5, al. 2, 6 et 7, al. 1, let. b, de la loi fédérale du
@@ -63,6 +63,10 @@ c.
 
 le canton dans lequel la prestation de services doit avoir lieu en premier;
 
+d.
+
+le début prévisible de celle-ci;
+
 RO 2013 2421
 1
 RS 935.01
@@ -74,10 +78,6 @@ www.sbfi.admin.ch
 935.011
 
 Services
-
-d.
-
-le début prévisible de celle-ci;
 
 e.
 
@@ -392,7 +392,7 @@ Obligation des prestataires de services de déclarer leurs
 qualifications professionnelles dans le cadre des professions réglementées
 et sur la vérification de ces qualifications. O
 
-Annexe 1
+Annexe 15
 (art. 1 et 3, let. f)
 
 Professions réglementées soumises à l’obligation de déclaration et de vérification
@@ -402,29 +402,32 @@ Dénomination
 
 Remarques
 
-Acousticien/ne
+Acousticien
 
 Hörgeräte-Akustiker/in
 
 Audioprotesista
 
-Ambulancier/ière
+Ambulancier
 
 Rettungssanitäter/in
 
-Soccorritore/trice
+Soccorritore
 
-Assistant/e en soins et santé communautaire
+Assistant en soins et santé
+communautaire
 
 Fachmann/frau Gesundheit
 
-Operatore/trice sociosanitario/a
+Operatore sociosanitario
 
-Assistant/e en soins pour animaux Tierheilpraktiker/in
+Assistant en soins pour animaux
+
+Tierheilpraktiker/in
 
 Assistente di cura per animali
 
-Assistant/e podologue
+Assistant podologue
 
 Podologieassistent/in
 
@@ -434,28 +437,26 @@ Audioprothésiste pédiatrique
 
 Pädakustiker/in
 
-Audioprotesista specializzato/a in
+Audioprotesista specializzato in
 acustica pediatrica
 
-Chiropraticien/ne
+Chiropraticien
 
 Chiropraktor/in
 
-Chiropratico/a
+Chiropratico
 
-Conseiller/conseillère maternelle,
-paternel/le et pour nourrissons
-
-Mütter-, Väter- und Stillberater/in Consulente per le madri, per i padri
-e per l’allattamento
+5
 
 7
 
-Y compris direction d’une entreprise d’ambulance et technicien/ne
-ambulancier/ière
+Nouvelle teneur selon le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2925).
 
-Y compris le/a chiropraticien/ne
-assistant/e
+Y compris direction d’une entreprise d’ambulance et technicien
+ambulancier
+
+Y compris le chiropraticien
+assistant
 
 935.011
 
@@ -465,19 +466,28 @@ Dénomination
 
 Remarques
 
+Conseiller maternel, paternel
+et pour nourrissons
+
+Mütter-, Väter- und
+Stillberater/in
+
+Consulente per le madri, per i padri
+e per l’allattamento
+
 Dentiste
 
 Zahnarzt/ärztin
 
 Dentista
 
-Diététicien/ne
+Diététicien
 
 Ernährungsberater/in
 
 Dietista
 
-Droguerie (exploitant/e)
+Droguerie (exploitant)
 
 Drogerie (Betreiber/in)
 
@@ -487,7 +497,7 @@ Droguiste
 
 Drogist/in
 
-Droghiere/a
+Droghiere
 
 Ergothérapeute
 
@@ -495,7 +505,7 @@ Ergotherapeut/in
 
 Ergoterapista
 
-Esthéticien/ne
+Esthéticien
 
 Kosmetiker/in
 
@@ -507,18 +517,18 @@ Dentalhygieniker/in
 
 Igienista dentale
 
-Infirmier/ière
+Infirmier
 
 Pflegefachmann/frau
 
-Infermiere/a
+Infermiere
 
 Laboratoire médical
-(directeur/directrice)
+(directeur)
 
 Laboratorium (Leiter/in)
 
-Laboratorio (direttore/trice)
+Laboratorio (direttore)
 
 Logopédiste
 
@@ -526,11 +536,11 @@ Logopäde/pädin
 
 Logopedista
 
-Masseur /masseuse médicale
+Masseur médical
 
 Med. Masseur/in
 
-Massaggiatore/trice medicale
+Massaggiatore medicale
 
 Médecin
 
@@ -538,8 +548,8 @@ Arzt/Ärztin
 
 Medico
 
-5
 6
+7
 
 8
 
@@ -547,10 +557,10 @@ O du DFI du 29 sept. 1995 sur les prestations de l’assurance des soins (RS 832
 O du 14 fév. 2007 sur l’analyse génétique humaine (RS 810.122.1)
 
 Concerne les laboratoires d’après
-les art. 42 ss OPAS5 et 6 à 7
-OAGH6
+les art. 42 ss OPAS6 et 6 à 7
+OAGH7
 
-Y compris le médecin assistant/e
+Y compris le médecin assistant
 
 935.011
 
@@ -562,14 +572,14 @@ Dénomination
 
 Remarques
 
-Médecine alternative et complémentaire (thérapeute)
+Médecine alternative et complémentaire (thérapeute en)
 
 Komplementär- und Alternativmedizin (Therapeut/in)
 
 Medicina alternativa e complementare (terapista)
 
-Médicaments (fabricant/e,
-commerçant/e)
+Médicaments (fabricant,
+commerçant)
 
 Arzneimittel (Hersteller/in,
 Händler/in)
@@ -577,11 +587,11 @@ Händler/in)
 Medicamenti (fabbricante,
 commerciante)
 
-Opticien/ne
+Opticien
 
 Optiker/in
 
-Ottico/a
+Ottico
 
 Optométriste
 
@@ -593,7 +603,7 @@ Orthopédiste – bandagiste
 
 Orthopädist/in – Bandagist/in
 
-Ortopedico/a-brachieraio/a
+Ortopedico – brachieraio
 
 Orthoptiste
 
@@ -607,7 +617,7 @@ Osteopath/in
 
 Osteopata
 
-Pharmacien/ne
+Pharmacien
 
 Apotheker/in
 
@@ -623,7 +633,7 @@ Podologue
 
 Podologe/login
 
-Podologo/a
+Podologo
 
 Prothésiste dentaire
 
@@ -634,10 +644,10 @@ Protesista dentale
 9
 
 Concerne notamment: acupuncture,
-art-thérapeute, Ayurveda, biorésonnance, homéopathie, médecine
+art-thérapie, Ayurveda, biorésonnance, homéopathie, médecine
 chinoise traditionnelle (TCM),
 naturopathie traditionnelle européenne (TEN), réflexologie,
-Shiatsu, thérapeute en eurythmie,
+Shiatsu, thérapie en eurythmie,
 thérapie respiratoire. Voir la liste
 sur www.rme.ch
 
@@ -655,13 +665,13 @@ Psychologue
 
 Psychologe/login
 
-Psicologo/a
+Psicologo
 
 Psychomotricité (thérapeute en)
 
 Psychomotoriktherapeut/in
 
-Psicomotricità (terapeuta della)
+Psicomotricità (terapista)
 
 Psychothérapeute
 
@@ -673,55 +683,53 @@ Sage-femme
 
 Hebamme (Entbindungshelfer/in)
 
-Levatrice (ostetrico/a)
+Levatrice (ostetrico)
 
-Technicien/ne dentaire
+Technicien dentaire
 
 Zahntechniker/in
 
-Odontotecnico/a
+Odontotecnico
 
 Vétérinaire
 
 Tierarzt/ärztin
 
-Veterinario/a
+Veterinario
 
 Comprend toute activité psychologique du secteur sanitaire. Cette
 définition couvre toutes les thérapies de la psychologie appliquée sur
 des personnes malades ou qui
-incluent des tests cliniques.
+incluent des tests cliniques
 Y compris le psychothérapeute
 assistant
 
-Y compris le vétérinaire assistant.
+Y compris le vétérinaire assistant
 
 2. Industrie et commerce
 Dénomination
 
 Remarques
 
-Armes (commerçant/e et
-fabricant/e)
+Armes (commerçant et
+fabricant)
 
 Waffen (Händler/in und
 Hersteller/in)
 
 Crédit à la consommation
-(prêteur/prêteuse, courtier,
-courtière)
+(prêteur, courtier)
 
 Vermittlung von Konsumkrediten Mediazione di crediti al consumo
-(Kreditgeber/in, Kreditvermitt(creditore/trice, intermediario/a di
-ler/in)
-credito)
+(Kreditgeber/in, Kreditver(creditore, intermediario di credito)
+mittler/in)
 
 10
 
 Armi (commerciante e fabbricante)
 
-Profession dans le domaine de la
-sécurité
+Profession dans le domaine
+de la sécurité
 
 935.011
 
@@ -733,132 +741,153 @@ Dénomination
 
 Remarques
 
-Entreprise dans l’hôtellerie ou la
-restauration (exploitant/e)
+Entreprise dans l’hôtellerie ou
+la restauration (exploitant)
 
 Gastgewerbebetrieb (Leiter/in)
 
-Azienda del settore alberghiero o
-della ristorazione (direttrice/direttore)
+Azienda del settore alberghiero
+o della ristorazione (direttore)
 
-Essayeur/essayeuse du contrôle
+Essayeur du contrôle
 des métaux précieux
 
 Edelmetallprüfer/in
 
-Saggiatore/trice del controllo in
-metalli preziosi
+Saggiatore del controllo in metalli
+preziosi
 
-Pompes funèbres (gérant/e
-d’entreprise)
+Pompes funèbres
+(gérant d’entreprise)
 
 Bestatter/in (Betriebsleiter/in)
 
-Pompe funebri (gestore di imprese
-di -)
+Pompe funebri
+(gestore di imprese)
 
-Stupéfiants (commerçant/e et
-fabricant/e)
+Stupéfiants (commerçant et
+fabricant)
 
 Betäubungsmittel (Händler/in
 und Hersteller/in)
 
-Stupefacenti (commerciante e
-fabbricante)
+Stupefacenti (commerciante
+e fabbricante)
 
-Substances explosibles (commerçant/e et utilisateur/utilisatrice)
+Substances explosibles
+(commerçant et utilisateur)
 
 Explosionsgefährliche Stoffe
 (Händler/in und Benutzer/in)
 
 Esplosivi (commerciante e utente)
 
-Profession dans le domaine de la
-sécurité
+Déclaration obligatoire uniquement
+pour les services fournis sur le
+territoire du Canton du Tessin
+
+Profession dans le domaine
+de la sécurité
 
 3. Alimentation
 Dénomination
 
 Remarques
 
-Pêcheur/pêcheuse professionnelle Berufsfischer/in
+Pêcheur professionnel
 
-Pescatore/trice professionista
+Berufsfischer/in
 
-Traiteur/e
+Pescatore professionista
+
+Traiteur
+
+Traiteur/in
 
 Catering (traiteur)
 
 11
 
-Traiteur/in
+Déclaration obligatoire uniquement
+pour les services fournis sur le
+territoire des cantons de Fribourg
+et du Valais
 
 935.011
 
 Services
 
-4. Expérimentation animale, protection des animaux, agriculture
+4. Economie forestière, expérimentation animale, protection des animaux, agriculture
 Dénomination
 
 Remarques
 
 Animalerie (responsable)
 
-Leiter/in von Versuchstierhaltung Direttore/trice del centro di detenzione di animali da laboratorio
+Leiter/in von Versuchstierhaltung Direttore del centro di detenzione
+di animali da laboratorio
 
-Forestier/forestière
+Forestier
 
 Wald-/Forstarbeiter/in
 
-Selvicoltore/trice
+Selvicoltore
 
-Gardien/ne d’animaux
+Gardien d’animaux
 
 Tierpfleger/in
 
-Guardiano/a di animali
+Guardiano di animali
 
-Marchand/e de bétail
+Marchand de bétail
 
 Viehhändler/in
 
 Commerciante di bestiame
 
-Maréchal/e-ferrant/e
+Maréchal-ferrant
 
 Hufschmied/in
 
-Maniscalco/a
+Maniscalco
 
-Pareur/pareuse d’onglons
+Pareur d’onglons
 
 Klauenschneider/in
 
-Pareggiatore/trice di unghioni
+Pareggiatore di unghioni
 
 Produits phytosanitaires
-(emploi à titre professionnel ou
-commercial)
+(emploi à titre professionnel
+ou commercial)
 
-Pflanzenschutzmittel (berufliche/r Prodotti fitosanitari (impiego pround gewerbliche/r Verwender/in) fessionale e commerciale di)
+Pflanzenschutzmittel
+(berufliche/r und gewerbliche/r
+Verwender/in)
+
+Prodotti fitosanitari (impiego
+professionale e commerciale)
+
+Technicien inséminateur
+
+Besamungstechniker/in
+
+Tecnico di inseminazione
 
 Thérapeute pour animaux
 
 Tiertherapeut/in
 
-Terapeuta per animali
-
-Technicien inséminateur/technicienne inséminatrice
-
-Besamungstechniker/in
-
-Tecnico/a di inseminazione
+Terapista per animali
 
 12
 
-Comprend notamment
-l’acupuncture, la physiothérapie ou
-l’ostéopathie sur animaux.
+Déclaration obligatoire uniquement
+pour les services fournis sur le
+territoire du Canton du Jura
+
+Comprend notamment l’acupuncture, la physiothérapie ou
+l’ostéopathie sur animaux
 
 935.011
 
@@ -869,59 +898,57 @@ et sur la vérification de ces qualifications. O
 5. Transports
 Dénomination
 
-Remarques
-
-Chauffeur/chauffeuse
+Chauffeur
 (de limousine)
+
+Remarques
 
 Limousinenfahrer/in
 
 Autista (di limousine)
 
-Chauffeur/chauffeuse de taxi
+Chauffeur de taxi
 
 Taxifahrer/in
 
 Tassista
 
-Conducteur/conductrice pour
-matières dangereuses
-
-Fahrzeugführer/in, der/die Transporte mit gefährlichen Gütern
-ausführt
-
-Conducente che esegue trasporti di
-merci pericolose
-
-Chef/fe d’aérodrome
+Chef d’aérodrome
 
 Flugplatzleiter/in
 
 Capo d’aerodromo
 
-Chef/fe technique des installations Technische/r Leiter/in von
-de transport à câble
+Chef technique des installations de Technischer Leiter/technische
+transport à câble
+Leiterin von
 Seilbahnen
 
-Capotecnico/a delle imprese di
-trasporto a fune
+Capotecnico delle imprese
+di trasporto a fune
+
+Conducteur pour matières dangereuses
+
+Fahrzeugführer/in, der/die
+Transporte mit gefährlichen
+Gütern ausführt
+
+Conducente che esegue trasporti
+di merci pericolose
 
 Entretien des aéronefs (personnel
 préposé à l’entretien)
 
-LuftfahrzeugInstandhaltungspersonal
+Luftfahrzeug-Instandhaltungspersonal
 
-Manutenzione d’aeromobili (personale di manutenzione)
-
-Transport par route (directeur/directrice de l’entreprise)
-
-Strassentransport (Leiter/in der
-Unternehmung)
-
-Trasporto su strada (direttore/trice
-dell’impresa)
+Manutenzione d’aeromobili
+(personale di manutenzione)
 
 13
+
+Déclaration obligatoire uniquement
+pour les services fournis sur le
+territoire du Canton de Genève
 
 935.011
 
@@ -930,35 +957,48 @@ Services
 6. Formation
 Dénomination
 
-Animateur/animatrice de cours de
-formation complémentaire pour
-l’admission à la circulation
-routière
-
 Remarques
+
+Animateur de cours de formation
+complémentaire pour l’admission
+à la circulation
+routière
 
 Moderator/in von Weiterausbildungskursen für die Zulassung
 von Personen zum Strassenverkehr
 
-Conseiller/conseillère d’éducation Erziehungsberater/in
-Conseiller/conseillère en orientation professionnelle
+Animatore di corsi di formazione
+complementare per l’ammissione
+alla circolazione di persone
+
+Conseiller d’éducation
+
+Erziehungsberater/in
+
+Consulente in materia
+di educazione
+
+Conseiller en orientation
+professionnelle
 
 Berufsberater/in
 
-Educateur/éducatrice de l’enfance Kindererzieher/in
+Orientatore professionale
 
-Animatore/trice di corsi di formazione complementare per
-l’ammissione alla circolazione di
-persone
-Consulente in materia di educazione
-Orientatore/trice professionale
-Educatore/educatrice dell’infanzia
+Educateur de l’enfance
 
-Enseignant/e chargé/e de la forma- Lehrperson in der höheren Berufs- Docente attivo/a nella formazione
-tion professionnelle supérieure
-bildung
+Kindererzieher/in
+
+Educatore dell’infanzia
+
+Enseignant chargé de la formation Lehrperson in der höheren
+professionnelle supérieure
+Berufsbildung
+
+Docente attivo nella formazione
 professionale superiore
-Enseignant/e dans les écoles de
+
+Enseignant dans les écoles de
 musique (diplôme de pédagogie
 musicale)
 
@@ -968,17 +1008,17 @@ Lehrperson an einer Musikschule
 Docente nelle scuole di musica
 (diploma di pedagogia musicale)
 
-Enseignant/e de la formation
+Enseignant de la formation
 scolaire initiale ou de la maturité
 professionnelle
 
 Lehrperson für die schulische
 Grundbildung und die Berufsmaturität
 
-Docente attivo/a nella formazione
+Docente attivo nella formazione
 scolastica di base e nella preparazione alla maturità professionale
 
-Enseignant/e des degrés
+Enseignant des degrés
 préscolaire et primaire ou du
 degré préscolaire ou du degré
 primaire
@@ -991,6 +1031,10 @@ ed elementare o per il livello prescolastico o per il livello elementare
 
 14
 
+Déclaration obligatoire uniquement
+pour les services fournis sur le
+territoire du Canton de Berne
+
 935.011
 
 Obligation des prestataires de services de déclarer leurs
@@ -1001,34 +1045,32 @@ Dénomination
 
 Remarques
 
-Enseignant/e pour le degré
-secondaire I
+Enseignant du degré secondaire I
 
 Lehrperson der Sekundarstufe I
 
 Docente per il livello secondario I
 
-Enseignant/e pour les écoles de
-maturité
+Enseignant pour les écoles
+de maturité
 
 Lehrperson für Maturitätsschulen
 
 Docente per le scuole di maturità
 
-Formateur/formatrice en cours
+Formateur en cours
 interentreprises
 
 Berufsbildner/in in überbetrieblichen Kursen
 
-Formatore/trice attivo/a in corsi
+Formatore attivo in corsi
 interaziendali
 
-Formateur/formatrice en
-entreprise
+Formateur en entreprise
 
 Berufsbildner/in in Lehrbetrieben
 
-Formatore/trice attivo/a in aziende
+Formatore attivo in aziende
 di tirocinio
 
 Logopédiste
@@ -1037,24 +1079,27 @@ Logopäde/pädin
 
 Logopedista
 
-Moniteur/monitrice de conduite
+Moniteur de conduite
 
 Fahrlehrer/in
 
-Maestro/a conducente
+Maestro conducente
 
-Pédagogue spécialisé/e
+Pédagogue spécialisé
 (orientation éducation précoce
 spécialisée)
 
-Sonderpädagog/in (Vertiefungsrichtung heilpädagogische Früherziehung)
+Sonderpädagog/in (Vertiefungsrichtung heilpädagogische
+Früherziehung)
 
 Docente in pedagogia speciale
 (orientamento educazione pedagogico-curativa precoce)
 
-Pédagogue spécialisé/e
-Sonderpädagog/in (Vertiefungs(orientation enseignement spécia- richtung schulische
-lisé)
+Pédagogue spécialisé (orientation
+enseignement spécialisé)
+
+Sonderpädagog/in
+(Vertiefungsrichtung schulische
 Heilpädagogik)
 
 Docente in pedagogia speciale
@@ -1062,11 +1107,11 @@ Docente in pedagogia speciale
 
 Psychomotricité (thérapeute en)
 
-Psicomotricità (terapeuta della)
+Psychomotoriktherapeut/in
+
+Psicomotricità (terapista)
 
 15
-
-Psychomotoriktherapeut/in
 
 935.011
 
@@ -1075,10 +1120,13 @@ Services
 7. Travail
 Dénomination
 
+Spécialiste de la sécurité
+au travail
+
 Remarques
 
-Spécialiste de la sécurité au travail Spezialist/in der Arbeitssicherheit Specialista della sicurezza sul
-lavoro
+Spezialist/in der Arbeitssicherheit Specialista della sicurezza
+sul lavoro
 
 8. Finance, économie
 Dénomination
@@ -1092,32 +1140,33 @@ Handelstreuhänder/in
 Fiduciario commercialista (inclusa
 consulenza fiscale)
 
+Déclaration obligatoire uniquement
+pour les services fournis sur le
+territoire du Canton du Tessin
+
+Fiduciaire financier
+
+Finanztreuhänder/in
+
+Fiduciario finanziario (inclusa
+consulenza finanziaria e gestione
+di fortune)
+
+Déclaration obligatoire uniquement
+pour les services fournis sur le
+territoire du Canton du Tessin
+
 Fiduciaire immobilier
 
 Immobilientreuhänder/in
 
 Fiduciario immobiliare
 
-Fiduciaire financier
-
-Finanzberater/in
-
-Fiduciario finanziario (inclusa
-consulenza finanziaria e gestione
-di fortune)
-
-9. Activités sportives
-Dénomination
-
-Accompagnateur/accompagnatrice Wanderleiter/in
-en montagne (responsable de randonnée)
+Déclaration obligatoire uniquement
+pour les services fournis sur le
+territoire du Canton du Tessin
 
 16
-
-Remarques
-
-Accompagnatore/trice di escursioni
-in montagna (guida escursionistica)
 
 935.011
 
@@ -1125,19 +1174,29 @@ Obligation des prestataires de services de déclarer leurs
 qualifications professionnelles dans le cadre des professions réglementées
 et sur la vérification de ces qualifications. O
 
+9. Activités sportives
 Dénomination
 
 Remarques
 
-Exploitant/e d’un bureau de randonnées
+Accompagnateur en montagne
+(responsable de randonnée)
+
+Wanderleiter/in
+
+Accompagnatore di escursioni in
+montagna (guida escursionistica)
+
+Exploitant d’un bureau
+de randonnées
 
 Betreiber/in eines Wanderleiterbüros
 
 Gestore di un ufficio per escursioni
 in montagna
 
-Exploitant/e d’une école de
-ski/sports de neige
+Exploitant d’une école
+de ski/sports de neige
 
 Betreiber/in einer Ski /
 Schneesportschule
@@ -1145,12 +1204,10 @@ Schneesportschule
 Gestore di una scuola di sci/sport
 sulla neve
 
-Exploitant/e d’une école
+Exploitant d’une école
 de varappe
 
-Betreiber/in Bergsteigerschule
-
-Gestore di una scuola di alpinismo
+Betreiber/in einer BergsteigerschuleGestore di una scuola di alpinismo
 
 Guide de canyoning
 
@@ -1176,31 +1233,27 @@ Höhlenführer/in
 
 Guida speleologica
 
-Comprend l’enseignement du ski,
-du snowboard, du ski de fond et
-du télémark
+Guide de vol et de saut avec
+matériel spécial
 
-Guide de vol et de saut avec maté- Lehrer/in für Flüge und Sprünge Guida di volo e paracadutismo
-riel spécial
-mit besonderen Geräten und Hilfs- con mezzi speciali
-mitteln
-Moniteur/trice d’escalade
+Lehrer/in für Flüge und Sprünge
+mit besonderen Geräten und
+Hilfsmitteln
+
+Guida di volo e paracadutismo
+con mezzi speciali
+
+Moniteur d’escalade
 
 Kletterlehrer/in
 
-Istruttore/trice di arrampicata
+Istruttore di arrampicata
 
-Professeur/e de plongée
+Professeur de plongée
 
 Tauchlehrer/in
 
-Istruttore/trice subacqueo/a
-
-Professeur/e de sports de neige
-
-Schneesportlehrer/in
-
-Maestro/a di sport sulla neve
+Istruttore subacqueo
 
 17
 
@@ -1212,6 +1265,20 @@ du télémark
 
 Services
 
+Dénomination
+
+Professeur de sports de neige
+
+Remarques
+
+Schneesportlehrer/in
+
+Maestro di sport sulla neve
+
+Comprend l’enseignement du ski,
+du snowboard, du ski de fond et
+du télémark
+
 10. Construction
 Dénomination
 
@@ -1220,8 +1287,6 @@ Remarques
 Aménagiste
 
 Raumplaner/in
-
-Pianificatore/trice del territorio
 
 Architecte
 
@@ -1235,49 +1300,76 @@ Staplerfahrer/in
 
 Carrellista
 
-Contrôleur électricien/contrôleuse Elektro-Kontrolleur/in
-électricienne
+Contrôleur électricien
+
+Elektro-Kontrolleur/in
 
 Controllore elettricista
 
-Autorisation de contrôler au sens de
-l’art. 27 OIBT7
+Autorisation de contrôler au sens
+de l’art. 27 OIBT8
 
-Electricien/ne (ouvrier/ouvrière)
+Electricien (ouvrier)
 
 Elektriker/in
 
 Elettricista
 
 Autorisation d’installer limitée au
-sens des art. 13–15 OIBT
+sens des art. 13 à 15 OIBT
 
-Entrepreneur/e en bâtiment
+Entrepreneur et spécialiste
+opératoire en bâtiment
 
-Bauunternehmer/in/Baumeister/in Impresario/a costruttore/trice
+Bauunternehmer/in/Baumeister/in Impresario/a costruttore e
+und Bauspezialistbetreiber/in
+operatore specialista nel settore
+della costruzione
 
-Grutier/grutière
+Grutier
 
 Kranführer/in
 
+8
+
+18
+
+O du 7 nov. 2001 sur les installations à basse tension (RS 734.27)
+
+Pianificatore del territorio
+
 Gruista
 
-Ingénieur/e (autres orientations)
+Déclaration obligatoire uniquement
+pour les services fournis sur territoire du Canton du Tessin
+
+935.011
+
+Obligation des prestataires de services de déclarer leurs
+qualifications professionnelles dans le cadre des professions réglementées
+et sur la vérification de ces qualifications. O
+
+Dénomination
+
+Remarques
+
+Ingénieur (autres orientations)
 
 Ingenieur/in (andere Richtung)
 
 Ingegnere (altri indirizzi)
 
-Ingénieur/e civil/e
+Ingénieur civil
 
 Bauingenieur/in
 
 Ingegnere civile
 
-Installateur électricien/installatrice Elektro-Installateur/in
-électricienne
+Installateur électricien
 
-Installatore/trice elettricista
+Elektro-Installateur/in
+
+Installatore elettricista
 
 Machiniste de chantier
 
@@ -1285,7 +1377,7 @@ Baumaschinenführer/in
 
 Macchinista di cantiere
 
-Ramoneur/ramoneuse
+Ramoneur
 
 Kaminfeger/in
 
@@ -1297,54 +1389,35 @@ Plan-Verfasser/in
 
 Responsabile dei piani
 
-Travailleur/travailleuse sur cordes Arbeiter/in am hängenden Seil
-
-7
-
-18
-
-O du 7 nov. 2001 sur les installations à basse tension (RS 734.27)
-
-Lavoratore/trice in sospensione a
-corde portanti
-
-Autorisation d’installer au sens des
-art. 7 et 9 OIBT
-
-935.011
-
-Obligation des prestataires de services de déclarer leurs
-qualifications professionnelles dans le cadre des professions réglementées
-et sur la vérification de ces qualifications. O
-
-Dénomination
-
 Urbaniste
-
-Remarques
 
 Stadtplaner/in
 
 Urbanista
+
+Déclaration obligatoire uniquement
+pour les services fournis sur territoire du Canton du Tessin
+Autorisation d’installer au sens
+des art. 7 et 9 OIBT
 
 11. Professions juridiques
 Dénomination
 
 Remarques
 
-Agent/e d’affaires
+Agent d’affaires
 
 Handelsagent/in
 
 Agente d’affari
 
-Agent/e juridique
+Agent juridique
 
 Rechtsagent/in
 
 Agente giuridico
 
-Conseiller/conseillère en brevets
+Conseiller en brevets
 
 Patentanwalt/-anwältin
 
@@ -1354,87 +1427,76 @@ Notaire
 
 Notar/in
 
-Notaio/a
-
-Représentant/e de parties dans les Vertreter/in in Steuer- und Sozial- Rappresentante in materia fiscale e
-causes fiscales et assurances socia- versicherungssachen vor dem
-assicurazione sociale dinanzi al
-les devant le tribunal cantonal
-Obergericht
-tribunale cantonale
-Traducteur assermenté/traductrice Vereidigte/er Übersetzer/in
-assermentée
-(traducteur juré/traductrice jurée)
+Notaio
 
 19
-
-Traduttore/trice giurato/a
 
 935.011
 
 Services
+
+Dénomination
+
+Remarques
+
+Représentant de parties dans les
+Vertreter/in in Steuer- und Sozial- Rappresentante in materia fiscale e
+assicurazione sociale dinanzi al
+causes fiscales et assurances socia- versicherungssachen vor dem
+Obergericht
+tribunale cantonale
+les devant le tribunal cantonal
+Traducteur assermenté
+(traducteur juré)
+
+Vereidigte/r Übersetzer/in
+
+Traduttore giurato
+
+Déclaration obligatoire uniquement
+pour les services fournis sur le
+territoire du Canton de Genève
 
 12. Autres domaines
 Dénomination
 
 Remarques
 
-Agent/e de sécurité (agent/e ou
-exploitant/e)
+Agent de sécurité
+(agent ou exploitant)
 
-Sicherheitspersonal (Angestellte/r Agente di sicurezza (agente o
+Sicherheitspersonal (Angestellte/r Agente di sicurezza
 oder Betriebsleiter/in)
-responsabile)
+(agente o responsabile)
 
-Profession dans le domaine de la
-sécurité
+Profession dans le domaine
+de la sécurité
 
 Détective privé
 
 Privatdetektiv/in
 
-Profession dans le domaine de la
-sécurité
+Investigatore privato
 
-Investigatore/trice privato/a
+Profession dans le domaine
+de la sécurité
 
-Etablissement pour enfants, pour Einrichtungen für Kinder, Jugendadolescents ou pour jeunes adultes liche und junge Erwachsene
-(directeur/directrice et personne
-(Verantwortliche Person, erziehechargée de tâches éducatives)
-risch tätiges Personal)
+Etablissement pour enfants,
+pour adolescents ou pour jeunes
+adultes (directeur et personne
+chargée de tâches éducatives)
+
+Einrichtungen für Kinder,
+Jugendliche und junge
+Erwachsene (Verantwortliche
+Person, erzieherisch tätiges
+Personal)
 
 Istituti per fanciulli, adolescenti e
-giovani adulti (direttore/trice e
-personale che esplica un’attività
-pedagogica)
-
-Ingénieur/e géomètre breveté/e
-
-Ingegnere geometra patentato/a
-
-Couvre uniquement les activités
-réglementées suivantes: signature
-de documents de mise à jour
-(Art. 25 OMO8), certification
-d’extraits de la mensuration officielle (art. 37 OMO), et direction de
-travaux concernant certaines couches d’information (art. 44 OMO).
-
-Personale degli impianti nucleari
-
-concerne: les différentes fonctions
-de l’OQPN9.
-
-Patentierte/r Ingenieur-Geometer/in
-
-Personnel des centrales nucléaires Personal von Kernanlagen
-
-8
-9
+giovani adulti (direttore e personale
+che esplica un’attività pedagogica)
 
 20
-
-O du 18 nov. 1992 sur la mensuration officielle (RS 211.432.2)
-O du 9 juin 2006 sur les qualifications du personnel des installations nucléaires (RS 732.143.1)
 
 935.011
 
@@ -1445,6 +1507,29 @@ et sur la vérification de ces qualifications. O
 Dénomination
 
 Remarques
+
+Ingénieur géomètre breveté
+
+Patentierter IngenieurGeometer/patentierte IngenieurGeometerin
+
+Ingegnere geometra patentato
+
+Couvre uniquement les activités
+réglementées suivantes: signature
+de documents de mise à jour
+(Art. 25 OMO9), certification
+d’extraits de la mensuration officielle (art. 37 OMO), et direction de
+travaux concernant certaines couches d’information (art. 44 OMO)
+
+Personnel des centrales
+nucléaires
+
+Personal von Kernanlagen
+
+Personale degli impianti nucleari
+
+Concerne: les différentes fonctions
+de l’OQPN10
 
 Rayonnements ionisants
 (personnes qui manipulent des
@@ -1457,38 +1542,45 @@ umgehen)
 Radiazioni ionizzanti (persone che
 operano con radiazioni ionizzanti)
 
-Travailleur social/travailleuse
-sociale
-
-Sozialarbeiter/in
-
-Lavoratore/trice sociale
-
-10
-
-21
-
-Loi du 22 mars 1991 sur la radioprotection (RS 814.50)
-
 Couvre toute manipulation de
 substances radioactives ainsi que
 d’appareils, installations et objets
-contenant des substances radioactives ou pouvant émettre des rayonnements ionisants au sens de l’art. 2
-LRaP10.
+contenant des substances radioactives ou pouvant émettre des
+rayonnements ionisants au sens
+de l’art. 2 LRaP11
+
+Travailleur social
+
+Sozialarbeiter/in
+
+Lavoratore sociale
+
+9
+10
+11
+
+21
+
+O du 18 nov. 1992 sur la mensuration officielle (RS 211.432.2)
+O du 9 juin 2006 sur les qualifications du personnel des installations nucléaires (RS 732.143.1)
+Loi du 22 mars 1991 sur la radioprotection (RS 814.50)
 
 935.011
 
 Services
 
-Annexe 2
+Annexe 212
 (art. 17)
 
 Modification du droit en vigueur
 Les ordonnances suivantes sont modifiées comme suit:
-…11
+…13
 
-11
+12
+13
 
 22
 
+Nouvelle teneur selon le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2925).
 Les mod. peuvent être consultées au RO 2013 2421.
