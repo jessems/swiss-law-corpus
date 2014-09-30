@@ -4,8 +4,8 @@ sr: "414.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/610"
 title: "Verordnung des WBF vom 2. September 2005 über Studiengänge, Nachdiplomstudien und Titel an Fachhochschulen"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20130101-de-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20141001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20141001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Titel an Fachhochschulen
 
 414.712
 
-vom 2. September 2005 (Stand am 1. Januar 2013)
+vom 2. September 2005 (Stand am 1. Oktober 2014)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf die Artikel 7 Absatz 3, 8 Absatz 2 Buchstaben a und c und
@@ -122,7 +122,7 @@ für Bildung, Forschung und Innovation (SBFI), Effingerstrasse 27, 3003 Bern bez
 und auf der Website der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
 (www.edk.ch) eingesehen werden.
 
-Studiengänge, Nachdiplomstudien und Titel an Fachhochschulen
+Studiengänge, Nachdiplomstudien und Titel an Fachhochschulen. V des WBF
 
 Art. 7
 
@@ -195,6 +195,9 @@ Wirtschaftsingenieurwesen (Engineering and Management)
 Aviatik (Aviation)
 Industrial Design Engineering
 Optometrie (Optometry)
+Energie- und Umwelttechnik (Energy and Environmental
+Engineering)
+Verkehrssysteme (Transportation Systems)
 
 b. Architektur, Bau- und
 Planungswesen
@@ -217,30 +220,30 @@ Umweltingenieurwesen (Environmental Engineering)
 Önologie (Oenology)
 Life Sciences Technologies
 Molecular Life Sciences
+
+4
+
+4
+
+Fassung gemäss Ziff. I der V des WBF vom 13. Jan. 2011 (AS 2011 289). Bereinigt gemäss Ziff. I der V des WBF vom 30. Sept. 2011 (AS 2011 4569) und vom 12. Sept. 2014,
+in Kraft seit 1. Okt. 2014 (AS 2014 2977).
+
+Studiengänge, Nachdiplomstudien und Titel an Fachhochschulen. V des WBF
+
+Fachbereiche (Fields of Study)
+
+Bachelorstudiengänge (Bachelor Degree Programmes)
+
 d. Land- und Forstwirtschaft
 (Agriculture and Forestry)
-
-4
-
-4
 
 Agronomie (Agronomy)
 Forstwirtschaft (Forestry)
 
-Fassung gemäss Ziff. I der V des WBF vom 13. Jan. 2011 (AS 2011 289). Bereinigt gemäss Ziff. I der V des WBF vom 30. Sept. 2011, in Kraft seit 1. Nov. 2011 (AS 2011
-4569).
-
-Studiengänge, Nachdiplomstudien und Titel an Fachhochschulen
-
-Fachbereiche (Fields of Study)
-
 414.712
 
-Bachelorstudiengänge (Bachelor Degree Programmes)
-
 e. Wirtschaft und Dienstleistun- Betriebsökonomie (Business Administration)
-gen (Business, Management
-Wirtschaftsrecht (Business Law)
+gen (Business, Management Wirtschaftsrecht (Business Law)
 and Services)
 Facility Management
 Hotellerie (Hospitality Management)
@@ -290,7 +293,7 @@ angewandte Psychologie (Applied Psychology)
 k. angewandte Linguistik
 (Applied Linguistics)
 
-Übersetzen (Translation)
+Angewandte Sprachen (Applied Languages)
 
 5
 

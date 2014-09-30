@@ -4,8 +4,8 @@ sr: "414.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/610"
 title: "Ordinanza del DEFR del 2 settembre 2005 concernente i cicli di studio, gli studi postdiploma e i titoli delle scuole universitarie professionali"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20130101-it-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20141001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DEFR
 concernente i cicli di studio, gli studi postdiploma e i titoli
 delle scuole universitarie professionali
-del 2 settembre 2005 (Stato 1° gennaio 2013)
+del 2 settembre 2005 (Stato 1° ottobre 2014)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
 visti gli articoli 7 capoverso 3, 8 capoverso 2 lettere a e c nonché 16 capoverso 3 della
@@ -43,15 +43,14 @@ ammessi se sono in grado di comprovare in altro modo la loro idoneità.
 RU 2005 4659
 1
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen.
-2013. Di detta mod. è tenuto conto in tutto il presente testo.
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 2
 RS 414.71
 
 1
 
 414.712
-
 Art. 4
 
 Scuola universitaria
@@ -123,7 +122,7 @@ oppure consultate sul sito della Conferenza svizzera dei direttori cantonali del
 educazione (www.edk.ch).
 
 Cicli di studio, studi postdiploma e titoli delle scuole
-universitarie professionali
+universitarie professionali. O del DEFR
 
 Art. 7
 
@@ -199,6 +198,9 @@ Ingegneria gestionale (Engineering and Management)
 Aviazione (Aviation)
 Industrial Design Engineering
 Optometria (Optometry)
+Energia e tecnica ambientale (Energy and Environmental
+Engineering)
+Sistemi di trasporto (Transportation Systems)
 
 b. Architettura, edilizia e
 progettazione (Architecture,
@@ -225,28 +227,29 @@ Tecnologie delle scienze della vita (Life Sciences
 Technologies)
 Scienze molecolari della vita (Molecular Life Sciences)
 
-d. Agricoltura ed economia
-forestale
-(Agriculture and Forestry)
-
-Agronomia (Agronomy)
-Economia forestale (Forestry)
-
 4
 
 4
 
-Nuovo testo giusta il n. I dell’O del DEFR del 13 gen. 2011 (RU 2011 289). Aggiornato dal
-n. I dell’O del DEFR del 30 set. 2011, in vigore dal 1° nov. 2011 (RU 2011 4569).
+Nuovo testo giusta il n. I dell’O del DEFR del 13 gen. 2011 (RU 2011 289). Aggiornato dai
+n. I delle O del DEFR del 30 set. 2011 (RU 2011 4569) e del 12 set. 2014, in vigore dal
+1° ott. 2014 (RU 2014 2977).
 
 Cicli di studio, studi postdiploma e titoli delle scuole
-universitarie professionali
+universitarie professionali. O del DEFR
 
 414.712
 
 Campi specifici (Fields of Study)
 
 Cicli di studio con bachelor (Bachelor Degree Programmes)
+
+d. Agricoltura ed economia
+forestale
+(Agriculture and Forestry)
+
+Agronomia (Agronomy)
+Economia forestale (Forestry)
 
 e. Economia e servizi
 (Business, Management
@@ -277,10 +280,7 @@ Ergoterapia (Occupational Therapy)
 Ostetrica (Midwifery)
 Alimentazione e dietetica (Nutrition and Dietetics)
 
-h. Lavoro sociale (Social Work)
-
-Lavoro sociale (Social Work)
-
+h. Lavoro sociale (Social Work) Lavoro sociale (Social Work)
 i. Musica, teatro e altre arti
 (Music, Theatre and
 other Arts)
@@ -302,7 +302,7 @@ Psicologia applicata (Applied Psychology)
 k. Linguistica applicata
 (Applied Linguistics)
 
-Traduzione (Translation)
+Lingue applicate (Applied Languages)
 
 5
 

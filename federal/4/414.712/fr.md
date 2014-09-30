@@ -4,8 +4,8 @@ sr: "414.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/610"
 title: "Ordonnance du DEFR du 2 septembre 2005 concernant les filières d'études, les études postgrades et les titres dans les hautes écoles spécialisées"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20130101-fr-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20141001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DEFR
 concernant les filières d’études, les études postgrades
 et les titres dans les hautes écoles spécialisées
-du 2 septembre 2005 (Etat le 1er janvier 2013)
+du 2 septembre 2005 (Etat le 1er octobre 2014)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1
 vu les art. 7, al. 3, 8, al. 2, let. a et c, et 16, al. 3, de la loi du 11 septembre 1996
@@ -133,7 +133,8 @@ Non publiées au RO, ces directives peuvent être obtenues auprès du Secrétari
 formation, à la recherche et à l’innovation (SEFRI), Effingerstrasse 27, 3003 Berne et
 consultées sur le site de la Conférence suisse des directeurs cantonaux de l’instruction publique (www.cdip.ch).
 
-Filières d'études, études postgrades et titres dans les hautes écoles spécialisées
+Filières d'études, études postgrades et titres dans les hautes écoles spécialisées.
+O du DEFR
 
 Art. 7
 
@@ -199,8 +200,7 @@ de l’information
 
 Génie électrique (Electrical Engineering)
 Technique automobile (Automotive Engineering)
-Technique des bâtiments (Energy and Building
-Technology)
+Technique des bâtiments (Energy and Building Technology)
 Génie mécanique (Mechanical Engineering)
 Microtechniques (Microengineering)
 Ingénierie des médias (Media Engineering)
@@ -211,21 +211,20 @@ Ingénierie de gestion (Engineering and Management)
 Aviation (Aviation)
 Industrial Design Engineering
 Optométrie (Optometry)
+Energie et techniques environnementales (Energy and
+Environmental Engineering)
+Systèmes de transport (Transportation Systems)
 
 b. Architecture, construction
-et planification (Architecture,
-Construction and
-Planning)
-
 Architecture (Architecture)
-Aménagement du territoire (Spatial Planning)
+et planification (Architecture, Aménagement du territoire (Spatial Planning)
+Construction and
 Architecture du paysage (Landscape Architecture)
+Planning)
 Génie civil (Civil Engineering)
 Technique du bois (Wood Engineering)
 Géomatique (Geomatics)
-
-c. Chimie et sciences de la vie
-Chimie (Chemistry)
+c. Chimie et sciences de la vie Chimie (Chemistry)
 (Chemistry and Life Sciences) Biotechnologie (Biotechnology)
 Technologie alimentaire (Food Technology)
 Technologies du vivant (Life Technologies)
@@ -235,26 +234,28 @@ Technologies des sciences de la vie (Life Sciences Technologies)
 Sciences moléculaires de la vie (Molecular Life Sciences)
 d. Agriculture et économie
 forestière
-(Agriculture and Forestry)
-
 4
 
 4
 
 Agronomie (Agronomy)
-Foresterie (Forestry)
 
 Nouvelle teneur selon le ch. I de l’O du DEFR du 13 janv. 2011 (RO 2011 289). Mise à
-jour selon le ch. I de l’O du DEFR du 30 sept. 2011, en vigueur depuis le 1er nov. 2011
-(RO 2011 4569).
+jour selon le ch. I des O du DEFR du 30 sept. 2011 (RO 2011 4569) et du 12 sept. 2014,
+en vigueur depuis le 1er oct. 2014 (RO 2014 2977).
 
-Filières d'études, études postgrades et titres dans les hautes écoles spécialisées
-
-414.712
+Filières d'études, études postgrades et titres dans les hautes écoles spécialisées.
+O du DEFR
 
 Domaines d’études (Fields of Study)
 
+(Agriculture and Forestry)
+
+414.712
+
 Filières d’études du cycle bachelor (Bachelor Degree Programmes)
+
+Foresterie (Forestry)
 
 e. Economie et services
 (Business, Management and
@@ -291,17 +292,14 @@ h. Travail social (Social Work)
 Travail social (Social Work)
 
 i. Musique, arts de la scène
-et autres arts (Music, Theatre
-and other Arts)
-
 Musique (Music)
-Musique et mouvement (Music and Movement)
+et autres arts (Music, Theatre Musique et mouvement (Music and Movement)
+and other Arts)
 Théâtre (Theatre)
 Arts visuels (Fine Arts)
 Médiation en art et design (Art and Design Communication)
 Cinéma (Cinema)
 Ecriture littéraire (Literary Writing)
-
 j. Psychologie appliquée
 (Applied Psychology)
 
@@ -310,7 +308,7 @@ Psychologie appliquée (Applied Psychology)
 k. Linguistique appliquée
 (Applied Linguistics)
 
-Traduction (Translation)
+Langues appliquées (Applied Languages)
 
 5
 
