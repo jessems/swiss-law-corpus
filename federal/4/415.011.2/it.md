@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/463"
 title: "Ordinanza dell'UFSPO del 12 luglio 2012 concernente «Gioventù e Sport» (O-G+S-UFSPO)"
 short: "O-G+S-UFSPO"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/463/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-463-20121001-it-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/463/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-463-20141001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente «Gioventù e Sport»
 415.011.2
 
 (O-G+S-UFSPO)
-del 12 luglio 2012 (Stato 1° ottobre 2012)
+del 12 luglio 2012 (Stato 1° ottobre 2014)
 
 L’Ufficio federale dello sport (UFSPO),
 visti gli articoli 6 capoverso 3, 8 capoverso 1, 9 capoversi 3 e 4, 14 capoversi 2 e 3,
@@ -144,9 +144,9 @@ uno degli ambiti per i quali vigono disposizioni di sicurezza particolari
 2. «inverno»
 3. «montagna».
 
-415.011.2
+Gioventù e Sport. O dell’UFSPO
 
-Gioventù e Sport
+415.011.2
 
 2 Gli esperti G+S che concedono l’autorizzazione di cui al capoverso 1 lettera c
 
@@ -157,7 +157,7 @@ Numero minimo di partecipanti ai corsi G+S
 
 1 Un corso viene conteggiato in un’offerta G+S se all’80 per cento delle attività
 
-svolte nell’ambito del corso partecipano minimo 3 bambini o giovani in età G+S.
+svolte nell’ambito del corso, escluse le gare, partecipano minimo 3 bambini o giovani in età G+S.4
 2 È fatta salva la riduzione del numero minimo di partecipanti secondo l’articolo 5
 
 capoverso 1 OPPSpo per il gruppo di utenti 7.
@@ -197,19 +197,24 @@ nella disciplina sportiva sport di campo/trekking rientranti negli ambiti di sic
 dell’articolo 46 OPPSpo e le ore corrispondenti non possono essere conteggiate
 come ore di allenamento ai sensi dell’articolo 44 OPPSpo.
 
+4
+
+Nuovo testo giusta il n. I dell’O dell’UFSPO del 5 set. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2847).
+
+3
+
+415.011.2
+
+Sport e attività fisica
+
 Sezione 3: Formazione dei quadri G+S
 Art. 9
 
 Struttura della formazione e del perfezionamento
 
 La struttura della formazione e del perfezionamento dei monitori G+S, degli allenatori G+S delle giovani leve e degli esperti G+S è stabilita nell’allegato 1.
-
-3
-
-415.011.2
 Art. 10
-
-Sport e attività fisica
 
 Durata della formazione dei quadri
 
@@ -284,17 +289,16 @@ Qualifica
 
 fica viene comunicata ai partecipanti ed è registrata presso la banca dati nazionale
 per lo sport.
+4
+
+Gioventù e Sport. O dell’UFSPO
+
+415.011.2
+
 2 La qualifica consiste in una valutazione riguardante il superamento della forma-
 
 zione o del perfezionamento frequentati e in un eventuale apprezzamento per la
 frequenza di una formazione superiore.
-
-4
-
-415.011.2
-
-Gioventù e Sport
-
 Art. 13
 
 Superamento di un corso o di un modulo
@@ -361,6 +365,12 @@ superiore dei quadri.
 decide se la partecipazione alle offerte di formazione superiore dei quadri deve
 essere assoggettata a ulteriori restrizioni o condizioni.
 
+5
+
+415.011.2
+
+Sport e attività fisica
+
 Sezione 4: Monitori G+S
 Art. 15
 
@@ -372,12 +382,6 @@ a.
 
 nelle discipline sportive A e B di cui all’allegato 1 OPPSpo per le attività
 con i gruppi di destinatari «bambini» o «giovani»;
-
-5
-
-415.011.2
-
-Sport e attività fisica
 
 b.
 
@@ -433,18 +437,17 @@ allenatori G+S delle giovani leve
 1 Gli esperti G+S riconosciuti sono titolari del riconoscimento quali monitori G+S
 
 per le rispettive discipline sportive e specialità e per i rispettivi gruppi di destinatari.
+6
+
+Gioventù e Sport. O dell’UFSPO
+
+415.011.2
+
 2 Gli allenatori G+S delle giovani leve riconosciuti sono titolari del riconoscimento
 
 quali monitori G+S per le rispettive discipline sportive e specialità e per i rispettivi
 gruppi di destinatari, purché si tratti di una disciplina sportiva A o B di cui
 all’allegato 1 OPPSpo o di una specialità ai sensi dell’articolo 1.
-
-6
-
-415.011.2
-
-Gioventù e Sport
-
 Art. 20
 
 Monitore principale
@@ -496,16 +499,16 @@ che con i giovani
 
 Per le attività che vedono bambini e giovani allenarsi insieme, il monitore G+S
 principale deve soddisfare, da solo o insieme a un altro monitore G+S, sia i requisiti
-previsti per l’abilitazione a svolgere attività con i giovani a norma dell’articolo 21,
-sia quelli previsti per l’abilitazione a svolgere attività con i bambini a norma
-dell’articolo 22 capoversi 1 e 2.
-
 7
 
 415.011.2
-Art. 24
 
 Sport e attività fisica
+
+previsti per l’abilitazione a svolgere attività con i giovani a norma dell’articolo 21,
+sia quelli previsti per l’abilitazione a svolgere attività con i bambini a norma
+dell’articolo 22 capoversi 1 e 2.
+Art. 24
 
 Abilitazione dei monitori G+S per le attività negli ambiti di
 sicurezza della disciplina sportiva sport di campo/trekking
@@ -554,6 +557,12 @@ delle necessarie formazioni ai sensi dell’allegato 3, colonna B.
 zione fisica e degli aspetti mentali possono essere dispensati in ogni disciplina
 sportiva da qualsiasi allenatore G+S delle giovani leve che abbia seguito un perfezionamento specifico.
 
+8
+
+Gioventù e Sport. O dell’UFSPO
+
+415.011.2
+
 Sezione 6: Esperti G+S
 Art. 27
 
@@ -563,13 +572,6 @@ Dovere di perfezionamento per gli esperti G+S
 
 per monitori G+S, gli esperti G+S adempiono anche il dovere di perfezionamento
 cui è vincolato il riconoscimento quali monitori G+S.
-
-8
-
-415.011.2
-
-Gioventù e Sport
-
 2 Adoperandosi come esperti G+S in un corso di formazione o di perfezionamento
 
 per esperti G+S, gli esperti G+S adempiono anche il dovere di perfezionamento cui
@@ -605,10 +607,10 @@ tantum.
 Sezione 7: Diritto all’indennità di perdita di guadagno
 Art. 29
 1 Un’indennità ai sensi dell’articolo 1a capoverso 4 della legge del 25 settembre
-19524 sulle indennità di perdita di guadagno è versata in caso di partecipazione ai
+19525 sulle indennità di perdita di guadagno è versata in caso di partecipazione ai
 corsi e ai moduli della formazione dei quadri G+S indicati di seguito:
 
-4
+5
 
 a.
 
@@ -626,6 +628,14 @@ d.
 
 corsi per gli esperti G+S svolti dall’UFSPO;
 
+RS 834.1
+
+9
+
+415.011.2
+
+Sport e attività fisica
+
 e.
 
 corsi per i quadri secondo l’articolo 43 capoverso 4 OPPSpo per un massimo
@@ -635,14 +645,7 @@ f.
 
 moduli di perfezionamento per i quadri G+S svolti dall’UFSPO o dai Cantoni, per un massimo di 30 giorni per anno civile;
 
-RS 834.1
-
-9
-
-415.011.2
 g.
-
-Sport e attività fisica
 
 corsi di formazione degli allenatori della Scuola universitaria federale dello
 sport di Macolin per l’ottenimento del titolo di «allenatore di sport di prestazione con attestato federale» e del titolo di «allenatore di sport di punta con
@@ -665,7 +668,7 @@ La presente ordinanza entra in vigore il 1° ottobre 2012.
 
 415.011.2
 
-Gioventù e Sport
+Gioventù e Sport. O dell’UFSPO
 
 Allegato 1
 (art. 9)
@@ -724,7 +727,7 @@ Corso per i coach
 
 415.011.2
 
-Gioventù e Sport
+Gioventù e Sport. O dell’UFSPO
 
 Allegato 2
 (art. 18 cpv. 2)
@@ -826,10 +829,9 @@ tuffi (sport natatori), unihockey.
 
 14
 
+Gioventù e Sport. O dell’UFSPO
+
 415.011.2
-
-Gioventù e Sport
-
 Allegato 3
 (art. 20–24 e 26)
 
@@ -1043,9 +1045,9 @@ Golf
 
 16
 
-415.011.2
+Gioventù e Sport. O dell’UFSPO
 
-Gioventù e Sport
+415.011.2
 
 Attività
 
@@ -1275,9 +1277,9 @@ Rugby
 
 18
 
-415.011.2
+Gioventù e Sport. O dell’UFSPO
 
-Gioventù e Sport
+415.011.2
 
 Attività
 
