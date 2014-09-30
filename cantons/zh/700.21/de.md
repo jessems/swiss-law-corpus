@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.21"
 title: "Besondere Bauverordnung I"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/125975/de"
+version: "2014-10-01"
+source: "https://www.lexfind.ch/tolv/125976/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22549"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ als Richtlinien und Normalien jene, die für beachtlich erklärt werden.
 werden von einer Verbindlich- oder Beachtlicherklärung nur erfasst,
 wenn dies ausdrücklich bestimmt wird.
 
-1. 10. 13 - 82
+1. 10. 14 - 86
 
 1
 
@@ -129,7 +129,7 @@ küchen sind zulässig.
 § 10. 1 Gemeinschaftsunterkünfte müssen neben Schlafräumen mit II. Gemeineiner der Belegung angemessenen Fläche in hinreichender Zahl, Grösse schaftsunterkünfte
 und Art enthalten:
 a. Kochgelegenheiten mit Wasseranschluss, sofern keine Gemeinschaftsverpflegung abgegeben wird,
-1. 10. 13 - 82
+1. 10. 14 - 86
 
 3
 
@@ -215,7 +215,7 @@ Wärmeschutz gewähren für Bauten und Anlagen, die auf weniger als
 10 °C aktiv beheizt werden oder die für höchstens drei Jahre bewilligt
 werden.
 
-1. 10. 13 - 82
+1. 10. 14 - 86
 
 5
 
@@ -299,7 +299,7 @@ nur dann direkt-elektrisch erwärmt werden, wenn es52
 a. während der Heizperiode mit dem Wärmeerzeuger für die Raumheizung erwärmt oder vorgewärmt wird oder
 b. zu einem wesentlichen Anteil mittels erneuerbarer Energie oder
 nicht anders nutzbarer Abwärme erwärmt oder vorgewärmt wird.
-1. 10. 13 - 82
+1. 10. 14 - 86
 
 7
 
@@ -381,7 +381,7 @@ k.33 heb- und versenkbare Podien für ausschliesslich szenische Verwendung in B�
 Beförderungsanlage gelten folgende Anforderungen:
 a. Vorgängig sind die technischen Unterlagen sowie eine Erklärung
 beizubringen, welche die gemäss dem Stand der Technik angewendeten technischen Vorschriften, Normen oder Spezifikationen verbindlich aufführt.
-1. 10. 13 - 82
+1. 10. 14 - 86
 
 9
 
@@ -462,7 +462,7 @@ Belüftung auszurüsten.
 2 Erleichterungen sind in begründeten Fällen zulässig. Es dürfen
 dadurch keine hygienischen Missstände auftreten.
 
-1. 10. 13 - 82
+1. 10. 14 - 86
 
 11
 
@@ -550,7 +550,7 @@ vereinfachten Nachweis Standardlösungen festlegen.
 leistung von 2 Megawatt oder mehr können unter Berücksichtigung Wärmekraftvon Umweltverträglichkeit, Wirtschaftlichkeit und betrieblicher Gege- kopplungsanlagen59
 benheiten mit der Auflage zur Erstellung einer Wärmekraftkopplungsanlage verbunden werden.
 
-1. 10. 13 - 82
+1. 10. 14 - 86
 
 13
 
@@ -632,7 +632,7 @@ Feuerungen mit einer Leistung von 350 kW bis 1000 kW, die bis
 der Feuerungskontrollen der Baudirektion in den Jahren 2005 und 2006
 den Gemeinden zur Kontrolle und Bewilligung übertragen.
 
-1. 10. 13 - 82
+1. 10. 14 - 86
 
 15
 
@@ -653,9 +653,7 @@ Klima-, Belüftungs- und Beleuchtungsanlagen
 2. Als Richtlinien und Normalien sind zu beachten24
 2.0
 Hygiene
-2.01
-Richtlinien der Baudirektion über den Bezug neuerstellter
-Wohn- und Arbeitsräume, Ausgabe 1986
+2.0163 . . .
 2.125
 ...
 2.2
@@ -675,8 +673,7 @@ Klima-, Belüftungs- und Beleuchtungsanlagen
 a. Fahrzeugeinstellräume, die nichtgewerblichen Zwecken
 dienen, dürfen nur mit Abwärme, die nicht anderweitig
 genutzt werden kann, beheizt werden
-45
-2.4
+2.445
 ...
 2.534
 Behinderten- und betagtengerechtes Bauen
@@ -736,7 +733,7 @@ a. die Bestimmungen über die Abschirmung von Gebäuden gegen äusseren und inne
 a.53 die Bestimmungen über den Wärmeschutz von Bauten
 und Anlagen (§§ 15, 16 Abs. 1 lit. a, 18 und Wärmedämmvorschriften),
 
-1. 10. 13 - 82
+1. 10. 14 - 86
 
 17
 
@@ -781,6 +778,17 @@ Besondere Bauverordnung I (BBV I)
 
 3.4.242
 
+3.557
+3.6
+
+48
+
+3.762
+
+3.862
+
+700.21
+
 b.52 die Bestimmungen über den Wärmeschutz von Bauten
 und Anlagen (§§ 15, 16 Abs. 1 lit. c, 18 und Wärmedämmvorschriften),
 c.61 die Bestimmungen über den Höchstanteil an nichterneuerbaren Energien (§ 47 a, § 10 a EnerG7 und die entsprechenden Bestimmungen der Wärmedämmvorschriften),
@@ -790,19 +798,7 @@ d. die Bestimmungen über Abluftanlagen von Wirtschaftsküchen (§ 41 sowie Anha
 (im Fachbereich Beleuchtungsanlagen)
 a.61 die Bestimmungen über Beleuchtungsanlagen (§§ 29
 Abs. 1 und 45 Abs. 3 sowie Anhang Ziff. 1.2);
-. . .57
-
-3.5
-3.6
-
-700.21
-
-48
-
-3.762
-
-3.862
-
+...
 (im Fachbereich Industrieabwasser und Industrieabfall)
 a.62 die Bestimmungen über Behandlung und Ableitung von
 Industrieabwasser (Art. 7 und 12 Gewässerschutzgesetz10,
@@ -820,7 +816,7 @@ a. die Bestimmungen über Lager- und Betriebsanlagen sowie Gebindelager mit wass
 (Art. 22 ff. Gewässerschutzgesetz10 sowie Anhang Ziff. 2.5
 BVV);
 
-1. 10. 13 - 82
+1. 10. 14 - 86
 
 19
 
@@ -924,7 +920,7 @@ In Kraft seit 1. Januar 1982 (OS 48, 303).
 1997.
 18
 
-1. 10. 13 - 82
+1. 10. 14 - 86
 
 21
 
@@ -976,5 +972,7 @@ Kraft seit 1. Juni 2013.
 Kraft seit 1. Juni 2013.
 62 Fassung gemäss RRB vom 29. Mai 2013 (OS 68, 236; ABl 2013-06-07). In Kraft
 seit 1. August 2013.
+63 Aufgehoben durch RRB vom 11. Juni 2014 (OS 69, 352; ABl 2014-06-20). In
+Kraft seit 1. Oktober 2014.
 
 22
