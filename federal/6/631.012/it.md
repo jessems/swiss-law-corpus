@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140901-it-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20141001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° settembre 2014)
+del 4 aprile 2007 (Stato 1° ottobre 2014)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -84,8 +84,7 @@ RS 632.10
 Ordinamento generale delle dogane
 
 per le merci fruenti di agevolazioni doganali ha depositato un impegno
-d’impiego accettato dalla Direzione generale delle dogane (DGD),
-oppure
+d’impiego accettato dalla Direzione generale delle dogane (DGD), oppure
 prende in consegna nel territorio doganale una merce intatta fruente di
 agevolazione doganale, provvista di una riserva d’impiego.
 
@@ -140,8 +139,7 @@ quantità netta importata (in chilogrammi) durante gli ultimi due anni e possibi
 
 e.
 
-possibilità d’approvvigionamento in Paesi con i quali esistono accordi di
-libero scambio;
+possibilità d’approvvigionamento in Paesi con i quali esistono accordi di libero scambio;
 
 f.
 
@@ -157,8 +155,7 @@ O sulle agevolazioni doganali
 
 g.
 
-percentuale dell’imballaggio rispetto alla merce trasportata nel territorio
-doganale;
+percentuale dell’imballaggio rispetto alla merce trasportata nel territorio doganale;
 
 h.
 
@@ -166,8 +163,7 @@ prezzo di vendita dei prodotti finiti, per 100 chilogrammi massa netta;
 
 i.
 
-all’occorrenza, percentuale in peso della merce trasportata nel territorio
-doganale rispetto al prodotto finito;
+all’occorrenza, percentuale in peso della merce trasportata nel territorio doganale rispetto al prodotto finito;
 
 j.
 
@@ -197,8 +193,7 @@ valore aggiunto le forniture per i clienti in Svizzera;
 
 b.
 
-munire i propri documenti di vendita e fornitura della riserva d’impiego
-secondo l’articolo 8.
+munire i propri documenti di vendita e fornitura della riserva d’impiego secondo l’articolo 8.
 
 3 All’atto del trasporto di merci nel territorio doganale il beneficiario deve essere
 
@@ -318,9 +313,7 @@ animali che vivono liberi in riserve di caccia (inclusi gli uccelli);
 
 d.
 
-pesci, cani, gatti e altri animali che vivono in abitazioni, locali annessi,
-recinti ecc. non destinati alla produzione di alimenti, ad eccezione degli
-animali da reddito nell’agricoltura.
+pesci, cani, gatti e altri animali che vivono in abitazioni, locali annessi, recinti ecc. non destinati alla produzione di alimenti, ad eccezione degli animali da reddito nell’agricoltura.
 
 3 Per animali da reddito nell’agricoltura s’intendono gli animali delle specie equina,
 bovina, ovina, caprina e suina nonché i conigli e il pollame domestico.
@@ -399,8 +392,7 @@ secondo la massa lorda, se le materie prime sono consegnate intatte.
 
 a.
 
-per il computo secondo il controllo della fabbricazione: la quantità delle
-materie prime effettivamente utilizzate;
+per il computo secondo il controllo della fabbricazione: la quantità delle materie prime effettivamente utilizzate;
 
 b.
 
@@ -700,17 +692,9 @@ Animali della specie suina, vivi
 10 90
 91 90
 
-0201.
-
 14
 
 15
-
-Muscoli di manzo preparati, disossati,
-30 99 freschi o refrigerati
-
-per la fabbricazione di
-carne secca
 
 Dazio di
 favore
@@ -718,8 +702,6 @@ Fr. / 100 kg
 peso lordo
 
 10.—
-
-1190.––
 
 Aggiornato dai n. I dell’O del DFF del 29 mag. 2007 (RU 2007 2691), della DGD del
 6 giu. 2007 (RU 2007 2883), del DFF del 29 giu. 2007 (RU 2007 3413), della DGD
@@ -759,8 +741,9 @@ della DGD dei 19 nov. 2012 (RU 2013 25), del 25 gen. 2013 (RU 2013 393), del 25 
 27 set. 2013 (RU 2013 3259), del 28 ott. 2013 (RU 2013 3547), del 21 nov. 2013 (RU
 2013 4127), del 24 dic. 2013 (RU 2014 65), del 28 gen. 2014 (RU 2014 367), del
 26 feb. 2014 (RU 2014 563), del 23 apr. 2014 (RU 2014 985), del 23 mag. 2014
-(RU 2014 1331), del 23 giu. 2014 (RU 2014 2071), del 28 lug. 2014 (RU 2014 2397) e
-del 21 ago. 2014, in vigore dal 1° set. 2014 (RU 2014 2637).
+(RU 2014 1331), del 23 giu. 2014 (RU 2014 2071), del 28 lug. 2014 (RU 2014 2397), del
+21 ago. 2014 (RU 2014 2637) e del 29 set. 2014, in vigore dal 1° ott. 2014 (RU 2014
+3125).
 RS 632.10 all.
 
 11
@@ -773,8 +756,11 @@ Ordinamento generale delle dogane
 
 Designazione della merce
 
-0202.
+0201.
 
+Muscoli di manzo preparati, disossati,
+30 99 freschi o refrigerati
+0202.
 Muscoli di manzo preparati, disossati,
 30 99 congelati
 0206.
@@ -802,25 +788,20 @@ Carni e frattaglie commestibili di
 
 0208.
 
+0301.
+
 Carni e frattaglie commestibili di
 10 00 conigli o di lepri o di selvaggina,
 90 10 congelate
 
-0301.
-
-Piccole trote arcobaleno (Oncor91 00 hynchus mykiss) d’un peso unitario non
+Piccole trote arcobaleno (Oncor91 00 hynchus mykiss) d’un peso unitario
+non
 eccedente 100 g e d’una lunghezza non
 superiore a 20 cm
 0404.
 Siero di latte in polvere, demineralizza10 00 to
 
-0405.
-
 12
-
-10 19
-
-Burro di capra
 
 Impiego
 
@@ -829,6 +810,8 @@ favore
 Fr. / 100 kg
 peso lordo
 
+per la fabbricazione di
+carne secca
 per la fabbricazione
 di carne secca
 per la fabbricazione di
@@ -880,11 +863,10 @@ prodotti alimentari o
 come foraggio di
 complemento per
 animali giovani
-per la fabbricazione di
-prodotti farmaceutici
 
 50.—
 
+1190.––
 —.10
 
 —.10
@@ -892,8 +874,6 @@ prodotti farmaceutici
 —.10
 
 2.40
-
-20.––
 
 631.012
 
@@ -905,14 +885,16 @@ Designazione della merce
 
 Impiego
 
-0407.
+0405.
 
-Uova da incubare
+Burro di capra
 
+per la fabbricazione di
+prodotti farmaceutici
 per la produzione di
 pulcini da ingrasso
 
-1.—
+20.––
 
 Uova di volatili, in guscio, fresche
 
@@ -959,6 +941,7 @@ liquori
 1.—
 
 0407.
+0407.
 
 0407.
 
@@ -970,6 +953,7 @@ liquori
 0804.
 0805.
 
+10 19
 11 10
 19 10
 21 10
@@ -981,6 +965,8 @@ liquori
 19 10
 
 99 19
+
+Uova da incubare
 
 Tuorli liquidi
 
@@ -1014,6 +1000,8 @@ Dazio di
 favore
 Fr. / 100 kg
 peso lordo
+
+1.—
 
 1.—
 
@@ -1402,13 +1390,13 @@ peso lordo
 
 1.50
 
-7.50
+8.50
 
-7.50
+8.50
 
-7.50
+8.50
 
-7.50
+8.50
 
 20.—
 20.—
@@ -1640,7 +1628,7 @@ per il foraggiamento
 ––.20
 
 10.—
-12.60
+13.80
 
 10.—
 10.—
@@ -1928,55 +1916,31 @@ O sulle agevolazioni doganali
 
 Voce di tariffa
 
-1507.
-
 Designazione della merce
+
+1507.
 
 Olio di soia e sue frazioni, anche
 90 98 raffinati, ma non modificati
 chimicamente
 
-Impiego
+1507.
 
-per raffinazione successiva e poi fabbricazione
-di grassi ed oli
-commestibili
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
-della raffinazione:
-desacidificazione,
-decolorazione,
-deodorizzazione)
-1507.
-Frazioni dell’olio di soia, anche raffina- per raffinazione succes90 18 ti, non modificate chimicamente, aventi siva e poi fabbricazione
+Frazioni dell’olio di soia, anche raffina90 18 ti, non modificate chimicamente, aventi
 un punto di fusione più elevato di
-di grassi ed oli
 quello dell’olio di soia
-commestibili
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
-della raffinazione:
-desacidificazione,
-decolorazione,
-deodorizzazione)
+
 1507.
-Frazioni dell’olio di soia, anche raffina- per raffinazione succes90 19 ti, non modificate chimicamente, aventi siva e poi fabbricazione
-di grassi ed oli
+
+Frazioni dell’olio di soia, anche raffina90 19 ti, non modificate chimicamente, aventi
 un punto di fusione più elevato di
-commestibili
 quello dell’olio di soia
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
-della raffinazione:
-desacidificazione,
-decolorazione,
-deodorizzazione)
+
 1507.
-Frazioni dell’olio di soia, non modifica- per la fabbricazione
-di grassi o di oli
-90 18 te chimicamente, aventi un punto di
-fusione più elevato di quello dell’olio di commestibili
-soia, raffinati
+
+Frazioni dell’olio di soia, non modifica90 18 te chimicamente, aventi un punto di
+fusione più elevato di quello dell’olio
+di soia, raffinati
 Osservazione:
 L’agevolazione doganale è accordata
 solo se le frazioni subiscono un procedimento di fabbricazione per effetto
@@ -1985,6 +1949,39 @@ materie prime e sostanze. Un semplice
 travaso – dopo la rifusione – in recipienti più piccoli o in determinate
 forme per la vendita al minuto, non
 basta.
+
+Impiego
+
+per raffinazione successiva e poi fabbricazione di grassi ed oli
+commestibili
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
+desacidificazione,
+decolorazione,
+deodorizzazione)
+per raffinazione successiva e poi fabbricazione di grassi ed oli
+commestibili
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
+desacidificazione,
+decolorazione,
+deodorizzazione)
+per raffinazione successiva e poi fabbricazione di grassi ed oli
+commestibili
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
+desacidificazione,
+decolorazione,
+deodorizzazione)
+per la fabbricazione
+di grassi o di oli
+commestibili
 
 Dazio di
 favore
@@ -2012,8 +2009,8 @@ Designazione della merce
 1507.
 
 Frazioni dell’olio di soia, non modifica90 19 te chimicamente, aventi un punto di
-fusione più elevato di quello dell’olio di
-soia, raffinati
+fusione più elevato di quello dell’olio
+di soia, raffinati
 Osservazione:
 L’agevolazione doganale è accordata
 solo se le frazioni subiscono un procedimento di fabbricazione per effetto
@@ -2067,21 +2064,21 @@ per usi tecnici
 
 1.—
 
-per raffinazione successiva e poi fabbricazione
-di grassi ed oli
+per raffinazione successiva e poi fabbricazione di grassi ed oli
 commestibili
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
-della raffinazione:
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
 desacidificazione,
 decolorazione,
 deodorizzazione)
-per raffinazione successiva e poi fabbricazione
-di grassi ed oli
+per raffinazione successiva e poi fabbricazione di grassi ed oli
 commestibili
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
-della raffinazione:
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
 desacidificazione,
 decolorazione,
 deodorizzazione)
@@ -2150,12 +2147,12 @@ o le frazioni della voce 1509
 
 Impiego
 
-per raffinazione successiva e poi fabbricazione
-di grassi ed oli
+per raffinazione successiva e poi fabbricazione di grassi ed oli
 commestibili
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
-della raffinazione:
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
 desacidificazione,
 decolorazione,
 deodorizzazione)
@@ -2223,7 +2220,7 @@ di quello dell’olio di palma
 
 1511.
 
-Frazioni dell’olio di palma, non modifi90 18 cate chimicamente, aventi un punto di
+Frazioni dell’olio di palma, non modi90 18 ficate chimicamente, aventi un punto di
 fusione più elevato di quello dell’olio
 di palma, raffinati
 Osservazione:
@@ -2252,20 +2249,19 @@ per usi tecnici
 per la fabbricazione di
 prodotti della voce di
 tariffa 2104.1000
-per raffinazione successiva e poi fabbricazione
-di grassi ed oli commestibili (La raffinazione
+per raffinazione successiva e poi fabbricazione di grassi ed oli
+commestibili (La
+raffinazione successiva
+comprende una o più
+delle seguenti fasi della
+raffinazione: desacidificazione, decolorazione,
+deodorizzazione)
+per raffinazione successiva e poi fabbricazione di grassi ed oli
+commestibili
+(La raffinazione
 successiva comprende
 una o più delle seguenti
 fasi della raffinazione:
-desacidificazione,
-decolorazione,
-deodorizzazione)
-per raffinazione successiva e poi fabbricazione
-di grassi ed oli
-commestibili
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
-della raffinazione:
 desacidificazione,
 decolorazione,
 deodorizzazione)
@@ -2290,7 +2286,7 @@ Designazione della merce
 
 1511.
 
-Frazioni dell’olio di palma, non modifi90 19 cate chimicamente, aventi un punto di
+Frazioni dell’olio di palma, non modi90 19 ficate chimicamente, aventi un punto di
 fusione più elevato di quello dell’olio
 di palma, raffinati
 Osservazione:
@@ -2339,21 +2335,22 @@ commestibili
 per la fabbricazione di
 prodotti della voce di
 tariffa 2104.1000
-per raffinazione successiva e poi fabbricazione
-di prodotti della voce di
-tariffa 2104.1000
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
-della raffinazione:
+per raffinazione successiva e poi fabbricazione di prodotti della
+voce di tariffa
+2104.1000
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
 desacidificazione,
 decolorazione,
 deodorizzazione)
-per raffinazione successiva e poi fabbricazione
-di grassi ed oli
+per raffinazione successiva e poi fabbricazione di grassi ed oli
 commestibili
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
-della raffinazione:
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
 desacidificazione,
 decolorazione,
 deodorizzazione)
@@ -2384,12 +2381,13 @@ Impiego
 
 Olio di palma, altro che greggio
 
-per raffinazione successiva e poi fabbricazione
-di prodotti della voce di
-tariffa 2104.1000
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
-della raffinazione:
+per raffinazione successiva e poi fabbricazione di prodotti della
+voce di tariffa
+2104.1000
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
 desacidificazione,
 decolorazione,
 deodorizzazione)
@@ -2397,30 +2395,21 @@ per usi tecnici
 
 ––.10
 
-per raffinazione successiva e poi fabbricazione
-di grassi ed oli
+per raffinazione successiva e poi fabbricazione di grassi ed oli
 commestibili
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
-della raffinazione:
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
 desacidificazione,
 decolorazione,
 deodorizzazione)
-per raffinazione successiva e poi fabbricazione
-di grassi ed oli
+per raffinazione successiva e poi fabbricazione di grassi ed oli
 commestibili
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
-della raffinazione:
-desacidificazione,
-decolorazione,
-deodorizzazione)
-per raffinazione successiva e poi fabbricazione
-di grassi ed oli
-commestibili
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
-della raffinazione:
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
 desacidificazione,
 decolorazione,
 deodorizzazione)
@@ -2447,21 +2436,12 @@ Oli di girasole, di cartamo o di cotone e
 
 1512.
 
-Frazioni dell’olio di girasole o di
-19 18 cartamo, anche raffinati, non modificate
-chimicamente, aventi un punto di
-fusione più elevato di quello dell’olio di
-girasole o di cartamo
-
-1512.
-
-Frazioni dell’olio di girasole o di
-19 19 cartamo, anche raffinati, non modificate
-chimicamente, aventi un punto di
-fusione più elevato di quello dell’olio di
-girasole o di cartamo
-
 26
+
+Frazioni dell’olio di girasole o di
+19 18 cartamo, anche raffinati, non modificate chimicamente, aventi un punto di
+fusione più elevato di quello dell’olio
+di girasole o di cartamo
 
 Dazio di
 favore
@@ -2472,8 +2452,6 @@ peso lordo
 
 139.75
 
-140.90
-
 631.012
 
 O sulle agevolazioni doganali
@@ -2482,7 +2460,14 @@ Voce di tariffa
 
 1512.
 
+1512.
+
 Designazione della merce
+
+Frazioni dell’olio di girasole o di
+19 19 cartamo, anche raffinati, non modificate chimicamente, aventi un punto di
+fusione più elevato di quello dell’olio
+di girasole o di cartamo
 
 Frazioni dell’olio di girasole o di
 19 18 cartamo, non modificate chimicamente,
@@ -2524,89 +2509,136 @@ Oli di cocco (olio di copra), di palmisti
 29 19
 29 98
 29 99
-1513.
-Oli di cocco (olio di copra), di palmisti
-19 98 o di babassù e loro frazioni, anche raffi29 98 nati, ma non modificati chimicamente
 
 Impiego
+
+per raffinazione successiva e poi fabbricazione di grassi ed oli
+commestibili
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
+desacidificazione,
+decolorazione,
+deodorizzazione)
+per la fabbricazione
+di grassi o di oli
+commestibili
+
+per la fabbricazione
+di grassi o di oli
+commestibili
+
+per usi tecnici
 
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
 
-per la fabbricazione
-di grassi o di oli
-commestibili
+140.90
 
 144.90
 
-per la fabbricazione
-di grassi o di oli
-commestibili
-
 146.15
 
-per usi tecnici
-
-per raffinazione successiva e poi fabbricazione
-di grassi ed oli
-commestibili
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
-della raffinazione:
-desacidificazione,
-decolorazione,
-deodorizzazione)
-
 1.—
-
-147.55
 
 27
 
 631.012
 
-Ordinamento generale delle dogane
-
 Voce di tariffa
-
-Designazione della merce
 
 1513.
 
+1513.
+
+Ordinamento generale delle dogane
+
+Designazione della merce
+
+Oli di cocco (olio di copra), di palmisti
+19 98 o di babassù e loro frazioni, anche raffi29 98 nati, ma non modificati chimicamente
+
+21 90
+
 Olio di palmisti, greggio
+
+1513.
+
+Frazioni dell’olio di palmisti o di
+29 18 babassù, anche raffinati, non modificate
+chimicamente, aventi un punto di
+fusione più elevato di quello dell’olio
+di palmisti o di babassù
+
+1513.
+
+Frazioni dell’olio di palmisti o di
+29 19 babassù, anche raffinati, non modificate
+chimicamente, aventi un punto di
+fusione più elevato di quello dell’olio
+di palmisti o di babassù
 
 Impiego
 
+per raffinazione successiva e poi fabbricazione di grassi ed oli
+commestibili
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
+desacidificazione,
+decolorazione,
+deodorizzazione)
 per la fabbricazione di
 paste da spalmare delle
 voci di tariffa
 2106.9050 o 2106.9074
-1513.
-Frazioni dell’olio di palmisti o di
-per raffinazione succes29 18 babassù, anche raffinati, non modificate siva e poi fabbricazione
-chimicamente, aventi un punto di
-di grassi e oli commefusione più elevato di quello dell’olio di stibili
-palmisti o di babassù
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
-della raffinazione:
+per raffinazione successiva e poi fabbricazione di grassi e oli
+commestibili
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
 desacidificazione,
 decolorazione,
 deodorizzazione)
-per raffinazione succes1513.
-Frazioni dell’olio di palmisti o di
-29 19 babassù, anche raffinati, non modificate siva e poi fabbricazione
-di grassi e oli commechimicamente, aventi un punto di
-fusione più elevato di quello dell’olio di stibili
-palmisti o di babassù
-
-1513.
+per raffinazione successiva e poi fabbricazione di grassi e oli
+commestibili
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
+desacidificazione,
+decolorazione,
+deodorizzazione)
 
 28
 
-21 90
+Dazio di
+favore
+Fr. / 100 kg
+peso lordo
+
+147.55
+
+6.–
+
+154.40
+
+155.70
+
+631.012
+
+O sulle agevolazioni doganali
+
+Voce di tariffa
+
+1513.
+
+Designazione della merce
 
 Frazioni dell’olio di palmisti o di
 29 18 babassù, non modificate chimicamente,
@@ -2622,40 +2654,7 @@ materie prime e sostanze. Un semplice
 travaso – dopo la rifusione – in recipienti più piccoli o in determinate
 forme per la vendita al minuto, non
 basta.
-
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
-della raffinazione:
-desacidificazione,
-decolorazione,
-deodorizzazione)
-per la fabbricazione
-di grassi o di oli
-commestibili
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-6.–
-
-154.40
-
-155.70
-
-159.60
-
-631.012
-
-O sulle agevolazioni doganali
-
-Voce di tariffa
-
 1513.
-
-Designazione della merce
-
 Frazioni dell’olio di palmisti o di
 29 19 babassù, non modificate chimicamente,
 aventi un punto di fusione più elevato
@@ -2685,28 +2684,34 @@ Oli di colza, di ravizzone o di senape,
 
 Impiego
 
-per la fabbricazione
-di grassi o di oli
-commestibili
-
-per usi technici
-
-per raffinazione successiva e poi fabbricazione
-di grassi ed oli
-commestibili
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
-della raffinazione:
-desacidificazione,
-decolorazione,
-deodorizzazione)
-
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
 
+per la fabbricazione
+di grassi o di oli
+commestibili
+
+159.60
+
+per la fabbricazione
+di grassi o di oli
+commestibili
+
 160.95
+
+per usi technici
+
+per raffinazione successiva e poi fabbricazione di grassi ed oli
+commestibili
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
+desacidificazione,
+decolorazione,
+deodorizzazione)
 
 1.—
 
@@ -2737,18 +2742,18 @@ per usi tecnici
 
 1516.
 
-per raffinazione successiva e poi fabbricazione
-di grassi ed oli commestibili
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
-della raffinazione:
+per raffinazione successiva e poi fabbricazione di grassi ed oli
+commestibili
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
 desacidificazione,
 decolorazione,
 deodorizzazione)
 per usi tecnici
 
-per raffinazione successiva e poi fabbricazione
-di grassi ed oli
+per raffinazione successiva e poi fabbricazione di grassi ed oli
 commestibili
 
 139.75
@@ -2809,9 +2814,10 @@ idrogenati, interesterificati, riesterificati
 o elaidinizzati, anche raffinati, ma non
 altrimenti preparati
 
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
-della raffinazione:
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
 desacidificazione,
 decolorazione,
 deodorizzazione)
@@ -2880,12 +2886,12 @@ Miscele non alimentari di grassi anima00 97 li
 
 Impiego
 
-per raffinazione successiva e poi fabbricazione
-di grassi ed oli
+per raffinazione successiva e poi fabbricazione di grassi ed oli
 commestibili
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
-della raffinazione:
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
 desacidificazione,
 decolorazione,
 deodorizzazione)
@@ -3021,7 +3027,7 @@ esente
 
 per usi tecnici
 
-2.10
+1.60
 
 utilizzato come sostanza nutritiva per i batteri
 nell’ambito della
@@ -3031,7 +3037,7 @@ per la fabbricazione di
 corn flakes e prodotti
 simili
 
-––.30
+––.20
 
 per l’ulteriore
 lavorazione industriale
@@ -3502,7 +3508,8 @@ Carta e cartone Kraft
 Carta e cartone Kraft
 
 Carta Kraft in cui almeno l’80 % in
-21 00 peso della massa fibrosa totale è costituito da fibre di legno ottenute con
+21 00 peso della massa fibrosa totale è
+costituito da fibre di legno ottenute con
 procedimento chimico al solfato o alla
 soda, di peso
 per m2 superiore a 115 g e con resistenza minima alla rottura (metodo Mullen)
@@ -3519,7 +3526,6 @@ con resistenza minima alla rottura
 4810.
 Cartone di cellulosa, in rotoli
 13 10 di peso eccedente 150 g per m2
-
 4804.
 
 36
@@ -3562,6 +3568,11 @@ o di display
 
 ––.10
 
+—.10
+
+––.10
+––.10
+
 per la fabbricazione
 di cartone di imballaggi
 o di display
@@ -3574,11 +3585,6 @@ sigarette, cosiddetti
 «hinge lid (HL)»
 
 6.—
-
-—.10
-
-––.10
-––.10
 
 631.012
 
@@ -3681,6 +3687,8 @@ ricami chimici
 
 ––.10
 
+25.—
+
 tessuti di fondo per
 ricami chimici
 
@@ -3704,8 +3712,6 @@ della voce di tariffa
 5607
 
 ––.10
-
-25.—
 
 ––.10
 
