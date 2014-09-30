@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "810.40"
 title: "Règlement concernant l'office cantonal de conciliation en matière de conflits collectifs du travail"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/57058/fr"
+version: "2014-10-01"
+source: "https://www.lexfind.ch/tolv/57059/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10799"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ en matière de conflits collectifs du travail
 
 Etat au
 er
-1 août 2013
+1 octobre 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 30, 31, 33, 34 et 35 de la loi fédérale sur le travail dans les
@@ -172,12 +172,11 @@ trois membres permanents; avec l'accord des parties, il en va de même en
 matière d'arbitrage et de propositions d'arrangement.
 Éligibilité
 
-Art. 14 1Peuvent être nommés membres de l'office de conciliation les
+Art. 146) 1Peuvent être nommés membres de l'office de conciliation les
 citoyens suisses et les ressortissants étrangers au bénéfice d'un permis
-d'établissement, habitant le canton, jouissant de leurs droits civiques et ne
-faisant pas l’objet d’une condamnation pénale incompatible avec leurs
-charges. En outre un des membres permanents doit être titulaire du brevet
-d’avocat ou de notaire.
+d'établissement, jouissant de leurs droits civiques et ne faisant pas l’objet
+d’une condamnation pénale incompatible avec leurs charges. En outre un des
+membres permanents doit être titulaire du brevet d’avocat ou de notaire.
 2
 
 Les membres de l'office de conciliation sont rééligibles au terme de la période
@@ -189,8 +188,8 @@ Assermentation
 Art. 15 Les membres permanents de l’office de conciliation sont assermentés
 par le Conseil d’Etat. Les membres assesseurs et les membres suppléants le
 sont par le président de l’office de conciliation. Les articles 43 de la loi
-d’organisation du Grand Conseil (OGC), du 22 mars 19936), et 4a de la loi
-d’organisation judiciaire neuchâteloise (OJN), du 27 juin 19797), s’appliquent
+d’organisation du Grand Conseil (OGC), du 22 mars 19937), et 4a de la loi
+d’organisation judiciaire neuchâteloise (OJN), du 27 juin 19798), s’appliquent
 par analogie.
 
 Indemnisation
@@ -229,7 +228,11 @@ peut également intervenir à la demande du département ou encore d’office. L
 
 6)
 7)
+8)
 
+er
+
+Teneur selon A du 15 août 2014 (FO 2014 N° 34) avec effet au 1 octobre 2014
 RSN 151.10
 RSN 161.1
 
@@ -263,13 +266,8 @@ mentionné à l’article précédent.
 
 Récusation
 
-Art. 22
-civile8).
-
-1
-
-Les motifs de récusation sont ceux prévus par le code de procédure
-
+Art. 229) 1Les motifs de récusation sont ceux prévus par le code de procédure
+civile (CPC), du 19 décembre 200810).
 2
 
 Le président statue sur les récusations des membres. S'il est lui-même
@@ -309,12 +307,15 @@ parties de trancher leur différend par une sentence arbitrale obligatoire.
 
 En cas d'acceptation, les parties sont invitées à signer une déclaration
 constatant qu'elles se soumettent à l'arbitrage de l'office, spécifiant les
-
-8)
+9)
+10)
 
 4
 
-RSN 251.1
+er
+
+Teneur selon A du 15 août 2014 (FO 2014 N° 34) avec effet au 1 octobre 2014
+RS 272
 
 810.40
 questions qui les divisent et, s'il y a lieu, les noms, qualités et domiciles des
@@ -448,7 +449,7 @@ décision
 Art. 39 1Celui qui ne respecte pas une décision de l’office de conciliation ou
 viole une prescription du présent règlement, notamment en cas de retard,
 défaut de comparution ou de méconduite à une séance, est passible de
-l'amende jusqu'à 3000 francs.
+l'amende jusqu'à 3.000 francs.
 2
 
 La sanction est prononcée par l’office de conciliation en ce qui concerne les
@@ -457,7 +458,7 @@ recours sont celles prévues par le code de procédure civile.
 Abrogation
 
 Art. 40 L'arrêté concernant l'institution d'un office cantonal de conciliation en
-matière de conflits de travail, du 21 février 19909), est abrogé.
+matière de conflits de travail, du 21 février 199011), est abrogé.
 
 Entrée en vigueur,
 exécution et
@@ -478,7 +479,7 @@ Le département est chargé de son exécution.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-9)
+11)
 
 6
 
