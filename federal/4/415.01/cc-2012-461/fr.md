@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/461"
 title: "Ordonnance du 23 mai 2012 sur l'encouragement du sport et de l'activité physique (Ordonnance sur l'encouragement du sport, OESp)"
 short: "OESp"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20130101-fr-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20141001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’encouragement du sport et de l’activité physique
 (Ordonnance sur l’encouragement du sport, OESp)
-du 23 mai 2012 (Etat le 1er janvier 2013)
+du 23 mai 2012 (Etat le 1er octobre 2014)
 
 Le Conseil fédéral suisse,
 vu la loi du 17 juin 2011 sur l’encouragement du sport (LESp)1,
@@ -135,7 +135,7 @@ l’étranger s’ils sont proposés par un organisateur assurant l’essentiel 
 de ses camps J+S en Suisse.
 2
 
-Ordonnance sur l’encouragement du sport
+O sur l’encouragement du sport
 
 Section 3
 
@@ -227,12 +227,9 @@ les offres J+S du GU 2 sont des offres au sens de la let. a; leur régularité
 dépend toutefois des conditions extérieures, notamment du vent, de l’eau ou
 de la neige;
 
-c.
-
-les offres J+S du GU 3 sont des offres proposées par des associations de
-jeunesse qui amènent les enfants ou les jeunes, dans le cadre d’un camp, à
-découvrir le jeu et le sport en développant des aspects sociaux;
-
+c.4 les offres J+S du GU 3 sont des offres proposées par des fédérations ou des
+associations de jeunesse qui amènent les enfants ou les jeunes, dans le cadre
+d’un camp, à découvrir le jeu et le sport en développant des aspects sociaux;
 d.
 
 les offres J+S du GU 4 sont des offres proposées par la Confédération, des
@@ -258,19 +255,24 @@ des organisations au fonctionnement analogue:
 2. comme mesures d’encouragement particulières au sens de l’art. 22,
 al. 4;
 
-g.
+g.5 les offres J+S du GU 7 sont des offres proposées par des fédérations sportives nationales dans des sports J+S qui remplissent les critères supplémentaires applicables à la promotion de la relève J+S; ces offres permettent aux
+enfants ou aux jeunes, dans le cadre de cours J+S, d’acquérir et d’appliquer
+des habiletés dans un sport J+S à 3 niveaux de performance différents de
+manière ciblée et dirigée au sein d’un groupe stable.
+2 L’OFSPO fixe les critères de la promotion de la relève et les niveaux de per-
 
-les offres J+S du GU 7 sont des offres proposées par des fédérations sportives dans des sports J+S qui remplissent les critères supplémentaires applicables à la promotion de la relève J+S; ces offres permettent aux enfants ou
-aux jeunes, dans le cadre de cours J+S, d’acquérir et d’appliquer des habiletés dans un sport J+S à 3 niveaux de performance différents de manière
-ciblée et dirigée au sein d’un groupe stable.
-
-2 L’OFSPO fixe les critères de la promotion de la relève et les niveaux de perfor-
-
-mance du GU 7.
+formance du GU 7.
+4
+5
 
 4
 
-Ordonnance sur l’encouragement du sport
+Nouvelle teneur selon le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2841).
+Nouvelle teneur selon le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2841).
+
+O sur l’encouragement du sport
 
 Art. 9
 
@@ -430,7 +432,7 @@ a.
 prévoir, pour les différentes fonctions de cadre, des spécialisations ainsi que
 des formations continues sur des thèmes spécifiques;
 
-Ordonnance sur l’encouragement du sport
+O sur l’encouragement du sport
 
 415.01
 
@@ -567,7 +569,7 @@ aux enfants et aux jeunes même si ces offres ne remplissent pas les conditions 
 
 8
 
-Ordonnance sur l’encouragement du sport
+O sur l’encouragement du sport
 
 415.01
 
@@ -605,6 +607,7 @@ c.
 
 du groupe d’utilisateurs;
 
+cbis.6 du sport;
 d.
 
 du niveau de performance des participants ainsi que du niveau de formation
@@ -642,16 +645,21 @@ somme globale.
 
 en compte dans le calcul de la somme globale. Pour les offres du GU 7, le calcul se
 base sur le niveau de performance et le niveau de formation les plus bas.
-3 Le DDPS détermine le montant des subventions.
-4 Aucune subvention n’est allouée lorsque des employés d’un service cantonal J+S
-ou de l’OFSPO exercent la fonction de coach J+S dans le cadre de leur activité
-professionnelle.
+6
+
+Introduite par le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2841).
 
 9
 
 415.01
 
 Sport et activité physique
+
+3 Le DDPS détermine le montant des subventions.
+4 Aucune subvention n’est allouée lorsque des employés d’un service cantonal J+S
+ou de l’OFSPO exercent la fonction de coach J+S dans le cadre de leur activité
+professionnelle.
 
 Art. 25
 
@@ -709,27 +717,23 @@ Art. 28
 1 L’OFSPO fournit les documents didactiques nécessaires à la formation ou les édite
 
 lui-même; il les distribue gratuitement ou contre paiement.
+10
+
+O sur l’encouragement du sport
+
+415.01
+
 2 Il peut organiser des cours de formation pour les personnes qui s’occupent de J+S
 
 dans les cantons ou dans des organisations privées.
 3 Il peut fournir du matériel pour la réalisation des offres J+S et pour la formation
 
 des cadres, ainsi que des prestations en nature.
-
-10
-
-Ordonnance sur l’encouragement du sport
-
-415.01
-
 4 Il peut accorder aux personnes qui participent à la formation des cadres des rabais
 
 sur les transports publics pour se rendre aux cours de formation et de formation
 continue.
-5 Le DDPS détermine les cours qui donnent droit à une indemnité en vertu de
-
-l’art. 1a, al. 4, de la loi fédérale du 25 septembre 1952 sur les allocations pour perte
-de gain4.
+5 …7
 
 Section 8
 
@@ -771,20 +775,21 @@ qu’avec des fédérations sportives, des associations de jeunesse et d’autre
 2 Il délibère avec eux de questions liées au développement, à la planification et à la
 
 réalisation des offres J+S et de la formation des cadres.
-3 L’OFSPO échange régulièrement des informations et des expériences avec les
 
-cantons et les fédérations et institutions suisses intéressées. Il les consulte avant de
-prendre toute décision importante.
+7
 
-4
-
-RS 834.1
+Abrogé par le ch. I de l’O du 20 août 2014, avec effet au 1er oct. 2014 (RO 2014 2841).
 
 11
 
 415.01
 
 Sport et activité physique
+
+3 L’OFSPO échange régulièrement des informations et des expériences avec les
+
+cantons et les fédérations et institutions suisses intéressées. Il les consulte avant de
+prendre toute décision importante.
 
 Chapitre 3 Encouragement général du sport et de l’activité physique
 Section 1
@@ -834,7 +839,14 @@ Moniteurs ESA
 
 Les moniteurs ESA peuvent diriger des offres sportives destinées aux adultes. Sont
 exclues les activités relevant des sports énumérés à l’art. 7, al. 2, let. a et c.
+
+12
+
+O sur l’encouragement du sport
+
 Art. 37
+
+415.01
 
 Organisateurs de la formation et de la formation continue
 des moniteurs ESA
@@ -843,13 +855,6 @@ des moniteurs ESA
 
 par l’OFSPO, par les cantons ou par des personnes morales de droit privé, notamment par des fédérations sportives et d’autres organisations suprarégionales qui
 s’occupent du sport des adultes.
-
-12
-
-Ordonnance sur l’encouragement du sport
-
-415.01
-
 2 L’OFSPO conclut des contrats de prestations avec les organisateurs de la formation
 
 et de la formation continue.
@@ -901,15 +906,15 @@ rager les activités physiques et sportives de l’ensemble de la population, no
 pendant la formation, sur le lieu de travail, dans le cadre des loisirs et à un âge
 avancé. Il peut soutenir les organisations de droit public et de droit privé dont
 l’activité est conforme à l’art. 1 LESp.
-2 Il peut déléguer des préposés à des tâches spéciales auprès des cantons, des com-
-
-munes, des fédérations sportives ou des organisateurs de manifestations sportives.
-
 13
 
 415.01
 
 Sport et activité physique
+
+2 Il peut déléguer des préposés à des tâches spéciales auprès des cantons, des com-
+
+munes, des fédérations sportives ou des organisateurs de manifestations sportives.
 
 Chapitre 4
 
@@ -985,20 +990,20 @@ l’état de mise en œuvre.
 3 Les crédits destinés au financement des aides financières sont demandés au Parle-
 
 ment par la voie d’un message.
+
+14
+
+O sur l’encouragement du sport
+
 Art. 43
+
+415.01
 
 Importance nationale d’une installation sportive
 
 1 Le DDPS fixe les conditions auxquelles une installation sportive doit satisfaire
 
 pour être reconnue d’importance nationale.
-
-14
-
-Ordonnance sur l’encouragement du sport
-
-415.01
-
 2 L’OFSPO établit un inventaire des installations sportives d’importance nationale
 
 existantes et évalue les besoins en ce qui concerne d’autres installations de cette
@@ -1113,7 +1118,7 @@ disposent d’un plan d’études spécifique au degré scolaire concerné. L’
 
 16
 
-Ordonnance sur l’encouragement du sport
+O sur l’encouragement du sport
 
 Section 3
 
@@ -1125,7 +1130,7 @@ Régime obligatoire
 
 415.01
 
-En vertu de la loi fédérale du 13 décembre 2002 sur la formation professionnelle5,
+En vertu de la loi fédérale du 13 décembre 2002 sur la formation professionnelle8,
 l’enseignement régulier de l’éducation physique est obligatoire pour les formations
 professionnelles d’une durée de 2 à 4 ans.
 Art. 52
@@ -1148,7 +1153,7 @@ pour une formation scolaire comptant plus de 520 leçons annuelles de culture g�
 la formation initiale en école, l’éducation physique comprend au moins
 80 leçons par année scolaire.
 
-3 Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)6 fixe
+3 Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)9 fixe
 
 le nombre de leçons dans les ordonnances sur la formation professionnelle initiale.
 4 Les plans d’études école fixent la répartition des leçons. 4 leçons de sport par jour
@@ -1175,8 +1180,8 @@ Les écoles professionnelles veillent à ce que l’éducation physique donne li
 moins une qualification des apprenants par année scolaire et à ce que celle-ci soit
 attestée.
 
-5
-6
+8
+9
 
 RS 412.10
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
@@ -1274,7 +1279,7 @@ a.
 
 modules de formation pour les étudiants en sport des hautes écoles universitaires et des hautes écoles pédagogiques;
 
-Ordonnance sur l’encouragement du sport
+O sur l’encouragement du sport
 
 b.
 
@@ -1336,13 +1341,13 @@ Filières d’études bachelor et master
 
 professionnelle dans le domaine du sport. Elles comprennent une prestation d’études
 de 180 points ECTS, conformément aux directives de Bologne du 4 décembre
-20037.
+200310.
 2 Les filières d’études master s’inscrivent dans le prolongement des études bachelor
 
 de la HEFSM. Elles comprennent une prestation d’études de 90 à 120 points ECTS,
 conformément aux directives de Bologne.
 
-7
+10
 
 RS 414.205.1
 
@@ -1399,18 +1404,18 @@ Notification des qualifications par une décision
 
 tion de compétences, l’OFSPO rend à sa demande une décision pour autant que les
 conditions fixées à l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure
-administrative8 soient remplies.
+administrative11 soient remplies.
 2 La direction des études explique au préalable les résultats à l’étudiant.
 3 Les qualifications de fin d’études de bachelor et de master ainsi que des autres
 formations sont notifiées par une décision.
 
-8
+11
 
 20
 
 RS 172.021
 
-Ordonnance sur l’encouragement du sport
+O sur l’encouragement du sport
 
 Art. 65
 
@@ -1502,11 +1507,11 @@ Généralités
 1 L’OFSPO participe à la planification et la coordination de la politique en matière
 
 de recherche selon la loi du 7 octobre 1983 sur l’encouragement de la recherche et
-de l’innovation9.
+de l’innovation12.
 2 Il élabore un plan de recherche pour une durée de 4 ans. Le plan tient compte de la
 
 stratégie de recherche de la HEFSM.
-9
+12
 
 RS 420.1
 
@@ -1583,7 +1588,7 @@ b.
 il s’agit d’un événement d’envergure européenne ou mondiale qui n’a pas
 lieu régulièrement en Suisse;
 
-Ordonnance sur l’encouragement du sport
+O sur l’encouragement du sport
 
 415.01
 
@@ -1747,7 +1752,7 @@ doivent être conformes aux normes internationales.
 
 24
 
-Ordonnance sur l’encouragement du sport
+O sur l’encouragement du sport
 
 Art. 77
 
@@ -1849,7 +1854,7 @@ Art. 79
 
 Procédure pour le versement d’aides financières
 
-Sous réserve de dispositions contraires figurant à l’art. 32 LESp ainsi que de dispositions dérogatoires figurant aux art. 22 à 26 de la présente ordonnance, les dispositions du chapitre 3 de la loi du 5 octobre 1990 sur les subventions10 sont applicables.
+Sous réserve de dispositions contraires figurant à l’art. 32 LESp ainsi que de dispositions dérogatoires figurant aux art. 22 à 26 de la présente ordonnance, les dispositions du chapitre 3 de la loi du 5 octobre 1990 sur les subventions13 sont applicables.
 Art. 80
 
 Emoluments et prix pour les prestations de l’OFSPO
@@ -1876,35 +1881,35 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-l’ordonnance du 21 octobre 1987 concernant l’encouragement de la gymnastique et des sports11;
+l’ordonnance du 21 octobre 1987 concernant l’encouragement de la gymnastique et des sports14;
 
 2.
 
 l’ordonnance du 14 juin 1976 sur l’enseignement de la gymnastique et des
-sports dans les écoles professionnelles12;
+sports dans les écoles professionnelles15;
 
 3.
 
 l’ordonnance du 21 octobre 1987 sur la formation des maîtres d’éducation
-physique dans les universités13;
+physique dans les universités16;
 
 4.
 
 l’ordonnance du 17 octobre 2001 sur les exigences minimales à respecter
-lors des contrôles antidopage14.
+lors des contrôles antidopage17.
 
 Art. 82
 
 Modification du droit en vigueur
 
-…15
-10
-11
-
-12
+…18
 13
 14
+
 15
+16
+17
+18
 
 26
 
@@ -1917,15 +1922,46 @@ RS 616.1
 [RO 2001 2971, 2007 1469 annexe 4 ch. 6]
 Les mod. peuvent être consultées au RO 2012 3967
 
-Ordonnance sur l’encouragement du sport
+O sur l’encouragement du sport
 
-Art. 84
+Art. 83
 
 415.01
+
+Dispositions transitoires
+
+1 Les offres J+S des GU 1 à 5 destinées aux enfants et aux jeunes ainsi que les offres
+
+de la formation des cadres J+S ayant déjà débuté lors de l’entrée en vigueur de la
+présente ordonnance sont menées à leur terme et décomptées en vertu de l’ancien
+droit.
+2 Les offres J+S du GU 7 ayant déjà débuté lors de l’entrée en vigueur de la présente
+
+ordonnance sont réalisées en vertu des nouvelles dispositions. L’OFSPO peut
+conclure avec les organisateurs des conventions portant sur un soutien forfaitaire.
+Ces conventions sont valables au plus tard jusqu’au 30 septembre 201419.
+3 Le plan d’études cadre au sens de l’art. 53 doit être établi dans les 2 ans suivant
+
+l’entrée en vigueur de la présente ordonnance. Les plans d’études pour le sport
+doivent être établis dans les 2 ans suivant l’entrée en vigueur du plan d’études cadre.
+Art. 83a20
+
+Disposition transitoire relative à la modification du 20 août 2014
+
+Les conventions visées à l’art. 83, al. 2, sont valables au plus tard jusqu’au
+31 décembre 2015.
+Art. 84
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2012.
+
+19
+20
+
+Voir aussi l’art. 83a.
+Introduit par le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2841).
 
 27
 
@@ -1962,9 +1998,10 @@ androstènediol (androst-5-ène-3,17-diol), androstènedione (androst-4-è
 c. Autres agents anabolisants
 clenbutérol; modulateurs sélectifs des récepteurs aux androgènes (SARM); tibolone;
 zéranol; zilpatérol.
+
 28
 
-Ordonnance sur l’encouragement du sport
+O sur l’encouragement du sport
 
 415.01
 
