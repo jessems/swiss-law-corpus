@@ -4,8 +4,8 @@ sr: "747.321.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/130"
 title: "Verordnung vom 20. Dezember 2006 des SSA über den schweizerischen Fähigkeitsausweis zum Führen von Jachten zur See (Hochseeausweis-Verordnung)"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/130/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-130-20070401-de-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/130/20141001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-130-20141001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ Führen von Jachten zur See
 747.321.71
 
 (Hochseeausweis-Verordnung)
-vom 20. Dezember 2006 (Stand am 1. April 2007)
+vom 20. Dezember 2006 (Stand am 1. Oktober 2014)
 
 Das Schweizerische Seeschifffahrtsamt (SSA),
 gestützt auf Artikel 35 Absatz 2 des Bundesgesetzes vom 23. September 19531
 über die Seeschifffahrt unter Schweizer Flagge
-sowie Artikel 19 Absatz 2 der Verordnung vom 15. März 19712 über die
-schweizerischen Jachten zur See,
+sowie Artikel 19 Absatz 3 der Verordnung vom 15. März 19712 über die
+schweizerischen Jachten zur See,3
 verordnet:
 
 1. Abschnitt: Fähigkeitsausweis
@@ -47,9 +47,7 @@ Gesuchstellerin oder der Gesuchsteller einen Ausweis nach Artikel 3 vorlegt.
 3 Der Hochseeausweis ist auf Sport- und Vergnügungsschiffen zur Navigation in
 
 Küstengewässern und auf hoher See zeitlich und geographisch unbeschränkt gültig.
-4 Die Prüfungsstelle stellt den Hochseeausweis nach den Vorgaben der Resolution
-
-Nr. 40 der Wirtschaftskommission der Vereinten Nationen für Europa3 aus.
+4 …4
 5 Unabhängig von der Frage nach ihrer Anerkennung können ausländische Ausweise
 
 nicht in schweizerische Hochseeausweise umgetauscht werden.
@@ -60,24 +58,24 @@ SR 747.30
 2
 SR 747.321.7
 3
-ECE/UNO; TRANS/SC.3/147. Der Text der Resolution kann beim Schweizerischen
-Schifffahrtsamt, Nauenstrasse 49, 4002 Basel, bezogen werden.
+Fassung gemäss Ziff. I der V vom 15. Juli 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2365).
+4
+Aufgehoben durch Ziff. I der V vom 15. Juli 2014, mit Wirkung seit 1. Okt. 2014
+(AS 2014 2365).
 
 1
 
 747.321.71
 Art. 2
 
-Seeschifffahrt
+Schifffahrt
 
 Voraussetzungen
 
 1 Um den Hochseeausweis zu erhalten, muss die Kandidatin oder der Kandidat:
 
-a.
-
-das 18. Altersjahr vollendet haben;
-
+a.5 mindestens 16 Jahre alt sein;
 b.
 
 die Prüfung nach den Anforderungen von Anhang 1 mit Erfolg bestanden
@@ -99,15 +97,29 @@ f.
 
 die erforderliche Praxis auf See nachweisen (Art. 6–9);
 
-g.
+g.6 die Gebühren bezahlt haben (Art. 2a).
+2 Um die Prüfung abzulegen, muss die Kandidatin oder der Kandidat mindestens
 
-die Gebühren nach Anhang 1 bezahlt haben.
+16 Jahre alt sein. Minderjährige müssen eine Genehmigung der Eltern oder der
+gesetzlichen Vertretung vorlegen, um zur Prüfung zugelassen zu werden.7
+3 Für die Ergänzung eines bestehenden Hochseeausweises um eine weitere Schiffs-
 
-2 Die Prüfung kann frühestens nach Erreichen des 16. Altersjahres abgelegt werden.
+kategorie gelten nur die Anforderungen nach Absatz 1 Buchstabe c, f und g.
+Art. 2a8
 
-Minderjährige Kandidatinnen oder Kandidaten müssen eine Genehmigung der
-Eltern oder der gesetzlichen Vertretung vorlegen, um zur Prüfung zugelassen zu
-werden.
+Gebühren
+
+1 Die Gebührenansätze sind in Anhang 1 festgelegt. Ihre Höhe wird alle fünf Jahre
+
+überprüft und gegebenenfalls angepasst.
+2 Für
+
+ausserordentliche Aufwendungen können die Prüfungsstellen besondere
+Gebühren nach Zeitaufwand erheben.
+
+3 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
+
+mungen der Allgemeinen Gebührenverordnung vom 8. September 20049.
 3 Für die Ergänzung eines bestehenden Hochseeausweises um eine weitere Schiffs-
 
 kategorie gelten nur die Anforderungen nach Absatz 1 Buchstabe c, f und g.
@@ -121,16 +133,39 @@ weises Schifffahrt oder eines gleichwertigen Ausweises den Nachweis über eine
 nautische Grundausbildung zu erbringen.
 2 Das SSA entscheidet über die Gleichwertigkeit von anderen Ausweisen.
 
-Art. 4
+5
+6
+7
+8
+9
+
+2
+
+Fassung gemäss Ziff. I der V vom 15. Juli 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2365).
+Fassung gemäss Ziff. I der V vom 15. Juli 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2365).
+Fassung gemäss Ziff. I der V vom 15. Juli 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2365).
+Eingefügt durch Ziff. I der V vom 15. Juli 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2365).
+SR 172.041.1
+
+Hochseeausweis-Verordnung
+
+Art. 410
+
+747.321.71
 
 Nothilfeausweis
 
-1 Die Kandidatin oder der Kandidat hat den Nachweis über eine Ausbildung in
+1 Die Kandidatin oder der Kandidat kann den Nothilfeausweis durch eine amtlich
 
-lebensrettenden Sofortmassnahmen (Nothilfekurs) zu erbringen. Der Nothilfeausweis darf beim Einreichen der Unterlagen nicht älter als sechs Jahre sein.
-2 Vom Erfordernis dieses Nachweises sind befreit:
+anerkannte Ausbildung in lebensrettenden Sofortmassnahmen erlangen.
+2 Der Nothilfeausweis darf beim Einreichen der Unterlagen nicht älter als sechs
 
-2
+Jahre sein.
+3 Vom Erfordernis des Nothilfeausweises sind befreit:
 
 a.
 
@@ -138,18 +173,9 @@ a.
 
 b.
 
-diplomierte Pflegefachpersonen;
-
-c.
-
-weitere Personen, die den Nachweis der Ausbildung in lebensrettenden
-Sofortmassnahmen durch eine vom SSA anerkannte Stelle erbringen.
-
-Hochseeausweis-Verordnung
+diplomierte Pflegefachpersonen.
 
 Art. 5
-
-747.321.71
 
 Seh- und Hörvermögen
 
@@ -190,10 +216,23 @@ Praxis für die Erstausstellung eines Hochseeausweises
 
 minimale Erfahrung zu erbringen:
 a.
+10
 
 Für den Hochseeausweis für Segelschiffe mit und ohne Maschinenantrieb:
-1. drei Wochen Seefahrt, mit mindestens 18 Tagen auf See, und
-2. 1000 gefahrene Seemeilen, wovon mindestens 700 nach bestandener
+Fassung gemäss Ziff. I der V vom 15. Juli 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2365).
+
+3
+
+747.321.71
+
+Schifffahrt
+
+1.
+2.
+
+drei Wochen Seefahrt, mit mindestens 18 Tagen auf See, und
+1000 gefahrene Seemeilen, wovon mindestens 700 nach bestandener
 Theorieprüfung;
 
 b.
@@ -206,13 +245,7 @@ Theorieprüfung.
 2 Die Praxis kann bis vier Jahre vor und bis vier Jahre nach (volles Kalenderjahr) der
 
 bestandenen theoretischen Prüfung erworben werden.
-
-3
-
-747.321.71
 Art. 8
-
-Seeschifffahrt
 
 Praxis für die Ergänzung eines bestehenden Hochseeausweises
 
@@ -247,43 +280,30 @@ Art. 10
 
 Anforderungen an die Belege über die Praxis
 
-1 Als Beleg gelten:
+1 Als Beleg über die Praxis gilt der vom SSA genehmigte Fahrtennachweis nach
 
-a.
-
-ein Fahrtennachweis;
-
-b.
-
-das Logbuch;
-
-c.
-
-eine Kopie aus dem Logbuch mit der Originalunterschrift der Schiffsführerin
-oder des Schiffsführers;
-
-d.
-
-eine von der Kandidatin oder vom Kandidaten vorgenommene Abschrift aus
-dem Logbuch mit der Originalunterschrift der Schiffsführerin oder des
-Schiffsführers.
-
-2 Der Beleg nach Absatz 1 muss alle Angaben nach Anhang 2 enthalten. Er muss die
-
-Rekonstruktion der Reise und der relevanten Tätigkeiten der Kandidatin oder des
-Kandidaten ermöglichen.
+Anhang 3.11
+2 Eine Kopie des Logbuches kann jederzeit verlangt werden.12
 3 Das Logbuch kann jederzeit nachverlangt werden.
-4 Kandidatinnen und Kandidaten dürfen sich nicht selber oder anderen Kandidatin-
 
-nen oder Kandidaten die praktische Erfahrung auf See bestätigen.
+11
+12
 
 4
 
+Fassung gemäss Ziff. I der V vom 15. Juli 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2365).
+Fassung gemäss Ziff. I der V vom 15. Juli 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2365).
+
 Hochseeausweis-Verordnung
 
-Art. 11
-
 747.321.71
+
+4 Kandidatinnen und Kandidaten dürfen sich nicht selber oder anderen Kandidatin-
+
+nen oder Kandidaten die praktische Erfahrung auf See bestätigen.
+Art. 11
 
 Gesuch
 
@@ -302,62 +322,52 @@ Vertraulichkeit
 Sämtliche Unterlagen, die zur Erlangung eines Hochseeausweises eingereicht werden, sind vertraulich. Zur Einsichtnahme sind nur die Prüfungsstelle, deren Expertinnen und Experten sowie das SSA berechtigt.
 
 2. Abschnitt: Anerkennung von Prüfungsstellen
-Art. 13
+Art. 1313
 
 Voraussetzungen
 
-1 Ein Gesuch um Anerkennung als neue Prüfungsstelle ist inklusive aller Unterlagen
+1 Eine nautische Vereinigung oder eine Seefahrtsschule kann das SSA schriftlich um
 
-in fünffacher Ausführung beim SSA schriftlich einzureichen.
-2 Zur Anerkennung einer nautischen Vereinigung oder einer Seefahrtsschule durch
+die Anerkennung als Prüfungsstelle zur Ausstellung des Hochseeausweises ersuchen.
+2 Das SSA bewilligt das Gesuch, wenn folgende Voraussetzungen erfüllt sind:
 
-das SSA als Prüfungsstelle zur Ausstellung des Hochseeausweises müssen folgende
-Voraussetzungen erfüllt sein:
+13
+
 a.
 
-Die Gesuchstellerin verfügt über einen Prüfungskörper, der die unter Artikel 14 Absatz 2 erforderliche minimale jährliche Anzahl an Prüfungen mit
-der vorgeschriebenen jährlichen minimalen Gesamtanzahl an Kandidatinnen
-und Kandidaten durchführen kann.
+Die Gesuchstellerin verfügt über einen Prüfungskörper, der die nach Artikel 14 Absatz 2 erforderliche Mindestanzahl Kandidatinnen und Kandidaten
+pro Jahr prüfen kann.
 
 b.
 
-Die Gesuchstellerin muss nachweisen, dass:
-1. sie im Jahr der Gesuchstellung sowie in den zwei darauf folgenden Jahren je mindestens 120 Kandidatinnen und Kandidaten ausgebildet hat;
-2. eine einzige vom SSA bestimmte Prüfungsstelle diese Kandidatinnen
-und Kandidaten geprüft hat; und
-3. das Resultat der Prüfungen dieser Kandidatinnen und Kandidaten im
-Durchschnitt nicht schlechter ausgefallen ist als das durchschnittliche
-Resultat der übrigen Prüfungsteilnehmerinnen und Prüfungsteilnehmer,
-welche diese Prüfungsstelle innerhalb desselben Jahres prüft.
+Sie weist nach, dass sie oder die ihr angeschlossenen Ausbildungsstätten sowohl im Jahr der Gesuchstellung als auch im darauf folgenden Jahr jeweils
+mindestens 120 Kandidatinnen und Kandidaten ausgebildet haben.
 
 c.
 
-Im vierten Jahr nach Einreichung des Gesuchs führt die Gesuchstellerin eine
-Probeprüfung unter Aufsicht der SSA durch; dazu hat die Gesuchstellerin
-spätestens sechs Monate vor der Probeprüfung ihren Katalog der Prüfungsfragen inklusive der Gezeiten- und Kartenaufgaben und der zugehörigen
-Formulare und Tabellen beim SSA in fünffacher Ausführung zur Genehmigung einzureichen.
+Sie führt zwei Jahre nach Einreichung des Gesuchs eine Probeprüfung unter
+Aufsicht des SSA durch; spätestens sechs Monate vor der Probeprüfung
+reicht sie ihren Katalog mit den Prüfungsfragen, die Gezeiten- und Kartenaufgaben und die zugehörigen Formulare und Tabellen in dreifacher Ausführung zur Genehmigung ein.
+
+Fassung gemäss Ziff. I der V vom 15. Juli 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2365).
 
 5
 
 747.321.71
-
-Seeschifffahrt
-
-3 Nach Auswertung der Probeprüfung entscheidet das SSA über die Anerkennung
-
-als Prüfungsstelle zur Ausstellung des Hochseeausweises.
 Art. 14
+
+Schifffahrt
 
 Anforderungen an die anerkannte Prüfungsstelle
 
-1 Die
+1 Die Prüfungsstelle oder die ihr angeschlossenen Ausbildungsstätten führen regel-
 
-Prüfungsstelle führt regelmässig die zur Erlangung des Hochseeausweises
-notwendigen Ausbildungskurse durch.
+mässig die zur Erlangung des Hochseeausweises notwendigen Ausbildungskurse
+durch.14
+2 Die Prüfungsstelle muss jährlich mindestens 120 Kandidatinnen und Kandidaten
 
-2 Die Prüfungsstelle muss jährlich mindestens zwölf Prüfungen durchführen und
-
-dabei insgesamt mindestens 120 Kandidatinnen und Kandidaten prüfen.
+prüfen.15
 3 Die von der Prüfungsstelle eingesetzte Prüfungskommission ist personell von der
 
 Ausbildung zu trennen.
@@ -377,19 +387,35 @@ Art. 16
 
 1 Das SSA überprüft mindestens alle fünf Jahre, ob die Anforderungen an die aner-
 
-kannte Prüfungsstelle gemäss Artikel 14 und Artikel 15 weiterhin erfüllt sind. Sind
-diese nicht mehr erfüllt, so entzieht das SSA die Anerkennung.
+kannte Prüfungsstelle nach den Artikeln 14 und 15 erfüllt sind. Sind sie nicht mehr
+erfüllt, so entzieht es die Anerkennung.16
 2 Bei
 
 schwerwiegenden Verstössen gegen diese Verordnung kann das SSA die
 Anerkennung vorübergehend bis zur Beseitigung des Verstosses suspendieren. Bei
 wiederholten schwerwiegenden Verstössen entzieht das SSA die Anerkennung definitiv.
 
+3 Tritt die Prüfungsstelle in Liquidation, so entzieht das SSA die Anerkennung.17
+
 3. Abschnitt: Verfahren und Rechtsschutz
 Art. 17
 Das Verfahren und der Rechtsschutz richten sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
+14
+15
+16
+17
+
 6
+
+Fassung gemäss Ziff. I der V vom 15. Juli 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2365).
+Fassung gemäss Ziff. I der V vom 15. Juli 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2365).
+Fassung gemäss Ziff. I der V vom 15. Juli 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2365).
+Eingefügt durch Ziff. I der V vom 15. Juli 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2365).
 
 Hochseeausweis-Verordnung
 
@@ -439,9 +465,9 @@ Diese Verordnung tritt am 1. April 2007 in Kraft.
 
 747.321.71
 
-Seeschifffahrt
+Schifffahrt
 
-Anhang 1
+Anhang 118
 (Art. 2 Abs. 1 Bst. b)
 
 Prüfung
@@ -475,7 +501,9 @@ Gezeitenaufgaben
 
 – Gruppe 3
 
-G: Kartenaufgaben
+G:
+
+Kartenaufgaben
 
 5. Die Fragen sind für die Schiffskategorien Segelschiffe mit und ohne Maschinenantrieb sowie Motorschiffe identisch.
 6. In den Prüfungsfächern A–E werden nur Fragen gestellt, die im Katalog der
@@ -488,15 +516,20 @@ kann das «Multiple Choice»-System angewendet werden. Berechnungen und Kartenei
 bewertet.
 9. Die theoretische Prüfung ist bestanden, wenn pro Prüfungsfach mindestens
 75 Prozent der Bewertungspunkte erreicht werden.
-10. Im Falle des Nichtbestehens eines oder mehrerer Prüfungsfächer ist innert
-Jahresfrist die nicht bestandene Gruppe von Aufgaben zu wiederholen. Kandidatinnen und Kandidaten bezahlen für eine Teilprüfung eine reduzierte Prüfungsgebühr.
+
+18
 
 8
+
+Bereinigt gemäss Ziff. II Abs. 1 der V vom 15. Juli 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2365).
 
 747.321.71
 
 Hochseeausweis-Verordnung
 
+10. Im Falle des Nichtbestehens eines oder mehrerer Prüfungsfächer ist innert
+Jahresfrist die nicht bestandene Gruppe von Aufgaben zu wiederholen. Kandidatinnen und Kandidaten bezahlen für eine Teilprüfung eine reduzierte Prüfungsgebühr.
 11. Für die Prüfung stehen der Kandidatin oder dem Kandidaten höchstens sieben
 Stunden zur Verfügung. Die zeitliche Aufteilung auf die Gruppen 1, 2 und 3 wird
 von den einzelnen Prüfungsstellen festgelegt.
@@ -512,43 +545,41 @@ der Prüfungsleitung werden während oder nach der Prüfung mit den Kandidatinne
 oder Kandidaten keine Diskussionen über die Resultate geführt.
 15. Ort und Zeit der Durchführung ordentlicher Prüfungen werden durch die Prüfungsstellen festgelegt.
 16. Die Prüfungsstellen können eigene Modalitäten für die Durchführung der Prüfungen erlassen.
-17. Die Minimalgebühren werden wie folgt festgelegt:
+17. Die Gebühren werden wie folgt festgelegt:
 Franken
 
 Prüfung
 
-200
+300
 
 Teilprüfung
 
-150
+200
 
 Erstmalige Ausstellung des Ausweises
 
-200
+250
 
 Umtausch/Duplikat/Anpassung des Ausweises
 
-100
+150
 
 Ergänzung des Ausweises
 
-150
+200
 
-18. Die Gebühren werden bei der Ausschreibung bekannt gegeben. Sie sind bei der
-Anmeldung zu entrichten und verfallen bei Nichterscheinen der Kandidatin oder des
-Kandidaten zur Prüfung oder bei Nichtbestehen der Prüfung.
+18. Die Gebühren sind bei der Anmeldung zu bezahlen. Sie verfallen, wenn die
+Kandidatin oder der Kandidat nicht zur Prüfung erscheint oder diese nicht besteht.
 19. Auf Wunsch einzelner Kandidatinnen oder Kandidaten kann die Prüfungsstelle
 ausserordentliche Prüfungen durchführen. Die Kandidatin oder der Kandidat kann
 verpflichtet werden, alle zusätzlich entstehenden Kosten zu übernehmen.
-20. Für ausserordentliche Aufwendungen können besondere Gebühren erhoben
-werden. Die Höhe dieser Gebühren wird von den einzelnen Prüfungsstellen festgelegt.
+20. Der Stundenansatz für ausserordentliche Aufwendungen beträgt je nach erforderlicher Sachkenntnis 100–200 Franken.
 
 9
 
 747.321.71
 
-Seeschifffahrt
+Schifffahrt
 
 Anhang 2
 (Art. 10 Abs. 2)
@@ -618,6 +649,51 @@ Segelmanöver, Anker- und Leinenmanöver.
 
 747.321.71
 
+Schifffahrt
+
+Anhang 319
+(Art. 10)
+
+Nautische Ausbildung auf See
+1. Die Fähigkeiten und Handlungen, die das Führen einer Jacht ermöglichen, werden im Fahrtennachweis aufgeführt.
+2. Folgende nautischen Kenntnisse und die sichere Durchführung der beschriebenen
+Manöver müssen während der Ausbildung von einem zur Prüfung befähigten
+Schiffsführer oder einer zur Prüfung befähigten Schiffsführerin geprüft und mit
+Unterschrift bestätigt werden:
+
+19
+
 12
 
-Seeschifffahrt
+a.
+
+generelle Kenntnis der Jacht, Kenntnisse in ihrer Benützung, in der Unterbringung von Sicherheitsausrüstung sowie in der Überprüfung von Motor
+und Segel;
+
+b.
+
+Kenntnis der Kollisionsverhütungsregeln;
+
+c.
+
+Anker- und Anlegemanöver;
+
+d.
+
+Manöver in Häfen;
+
+e.
+
+Mensch-über-Bord-Manöver;
+
+f.
+
+Beurteilung des Wetters und des Seegangs;
+
+g.
+
+sichere Navigation, Bestimmen der eigenen Position, Wahl einer geeigneten
+Route.
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 15. Juli 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2365).
