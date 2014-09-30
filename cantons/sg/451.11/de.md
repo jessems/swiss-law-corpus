@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.11"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.11/versions/1270/show_as_json"
+version: "2014-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.11/versions/1772/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14336"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Polizeiverordnung
 
 (PV)
 
-vom 02.12.1980 (Stand 01.01.2014)
+vom 02.12.1980 (Stand 01.10.2014)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -31,16 +31,16 @@ als Verordnung:[^2]
 
 ###### Art. 1\* Gliederung a) im Allgemeinen
 
-<sup>1</sup> Die Kantonspolizei gliedert sich in folgende Dienstzweige:
+<sup>1</sup> Die Kantonspolizei gliedert sich in folgende Hauptabteilungen:\*
 
-- a) Stabsdienste;
-- b) Kommandodienste;
+- a)\* …
+- b)\* Support;
 - c) Kriminalpolizei;
 - d) Verkehrspolizei;
 - e) Sicherheitspolizei;
 - f) Regionalpolizei.
 
-<sup>2</sup> Die Dienstzweige gliedern sich in Dienststellen. Das Sicherheits- und Justizdepartement legt die Anzahl, das Polizeikommando Bezeichnung und Unterstellung der Dienststellen fest.
+<sup>2</sup> Die Hauptabteilungen gliedern sich in Abteilungen. Das Sicherheits- und Justizdepartement legt die Anzahl, das Polizeikommando Bezeichnung und Unterstellung der Abteilungen fest.\*
 
 ###### Art. 2\* b) Polizeistationen
 
@@ -50,9 +50,9 @@ als Verordnung:[^2]
 
 ###### Art. 3\* Führung a) Kommandant
 
-<sup>1</sup> Der Kommandant erlässt Stellenbeschreibungen für die Funktionen der Dienstzweig- und Dienststellenchefs. Er regelt die Einzelheiten des Dienstbetriebes in Dienstvorschriften.
+<sup>1</sup> Der Kommandant erlässt Stellenbeschreibungen für die Funktionen der Hauptabteilungs- und Abteilungsleiter. Er regelt die Einzelheiten des Dienstbetriebes in Dienstvorschriften.\*
 
-<sup>2</sup> Er kann mit Zustimmung des Sicherheits- und Justizdepartementes Verfügungsbefugnisse einem Offizier übertragen.
+<sup>2</sup> Er kann Verfügungsbefugnisse einem Offizier übertragen.\*
 
 <sup>3</sup> Er steht im Rang eines Obersts.
 
@@ -60,11 +60,11 @@ als Verordnung:[^2]
 
 ###### Art. 4\* b) Offiziere
 
-<sup>1</sup> Die Offiziere führen die Dienstzweige. In besonderen Fällen kann die Führung einer Dienststelle einem Offizier übertragen werden.
+<sup>1</sup> Die Hauptabteilungen werden von Offizieren geführt.\*
 
 <sup>2</sup> Die Offiziere stehen im Rang von Leutnants, Oberleutnants und Hauptleuten. Der erste Stellvertreter des Kommandanten kann zum Oberstleutnant, der zweite zum Major ernannt werden.
 
-<sup>3</sup> Der Kommandant bezeichnet für jeden Leiter eines Dienstzweiges einen Stellvertreter.
+<sup>3</sup> Der Kommandant bezeichnet für jeden Leiter einer Hauptabteilung einen Stellvertreter.\*
 
 ###### Art. 5 Durchgehender Dienstbetrieb a) im allgemeinen
 
@@ -76,7 +76,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Das Polizeikommando kann in ausserordentlichen Fällen das ganze Polizeikorps oder Teile davon in Bereitschaft stellen.
 
-<sup>2</sup> Eine angeordnete Pager-Tragpflicht gilt nicht als Bereitschaft. Sie dient der Entgegennahme von Informationen bei besonderen Vorkommnissen.
+<sup>2</sup> Die angeordnete Erreichbarkeit über ein mobiles Alarmierungsgerät gilt nicht als Bereitschaft. Sie dient der Entgegennahme von Informationen bei besonderen Vorkommnissen.\*
 
 ###### Art. 7 Dienstweg
 
@@ -92,7 +92,7 @@ als Verordnung:[^2]
 
 ###### Art. 9\* Anwendbares Recht
 
-<sup>1</sup> Ergänzend wird die Gesetzgebung über den Staatsdienst[^4] angewendet, soweit diese Verordnung nichts anderes bestimmt.
+<sup>1</sup> Ergänzend wird die Gesetzgebung über das Staatspersonal[^4] angewendet, soweit diese Verordnung nichts anderes bestimmt.\*
 
 ###### Art. 10\* Polizeischule a) Aufnahme
 
@@ -131,7 +131,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die im Polizeikorps offenen Stellen werden in der Regel korpsintern zur freien Bewerbung ausgeschrieben.
 
-<sup>2</sup> Das Polizeikommando weist die Stellen zu. Die Übertragung von Aufgaben, für welche der Grad des Feldweibels oder ein höherer Grad vorausgesetzt wird, bedarf der Zustimmung des Sicherheits- und Justizdepartementes.
+<sup>2</sup> Das Polizeikommando weist die Stellen zu.\*
 
 ###### Art. 15\* …
 
@@ -153,7 +153,7 @@ als Verordnung:[^2]
 
 <sup>2</sup> Auf die persönlichen Verhältnisse des Betroffenen ist Rücksicht zu nehmen.
 
-<sup>3</sup> Vorbehalten bleibt die disziplinarische Versetzung.[^5]
+<sup>3</sup> …\*
 
 ###### Art. 20\* Dienstzeit
 
@@ -218,14 +218,14 @@ als Verordnung:[^2]
 
 <sup>1</sup> Polizeibeamten wird für den dienstlichen Gebrauch ihres privaten Autos folgende pauschale Entschädigung ausgerichtet:
 
-- a) Fr. 5.– je Tag oder Nacht, wenn sie ihr Auto während der täglichen Dienstzeit oder während der Nachtzeit[^6] bereit halten müssen;
+- a) Fr. 5.– je Tag oder Nacht, wenn sie ihr Auto während der täglichen Dienstzeit oder während der Nachtzeit bereit halten müssen;
 - b) Fr. 25.–, wenn sie ihr Auto ausserhalb der Bereitschaftszeit nach lit. a für eine unvorhergesehene Dienstfahrt benützen müssen.
 
 ###### Art. 29\* …
 
 ###### Art. 30\* Kilometerentschädigung
 
-<sup>1</sup> Nach Art. 124 der Personalverordnung vom 13. Dezember 2011[^7] werden folgende Fahrten mit dem privaten Motorfahrzeug entschädigt:
+<sup>1</sup> Nach Art. 124 der Personalverordnung vom 13. Dezember 2011[^5] werden folgende Fahrten mit dem privaten Motorfahrzeug entschädigt:
 
 - a) Fahrten zum Regionalstützpunkt, wenn der Dienst dort beginnt und sich der ordentliche Arbeitsplatz an einem anderen Ort befindet.
 - b) Dienstfahrten, die nicht mit einem Dienstfahrzeug ausgeführt werden können.
@@ -236,15 +236,7 @@ als Verordnung:[^2]
 
 ###### Art. 32\* …
 
-###### Art. 33\* d) Umzug bei Versetzung
-
-<sup>1</sup> Wird der Polizeibeamte gegen seinen Willen versetzt und leistet er nach der Versetzung Pikettdienst, bezahlt der Staat bei einem Umzug innerhalb eines Jahres nach dem Dienstortwechsel die Kosten des Möbeltransportes sowie eine Umzugsentschädigung von:
-
-- a) Fr. 1380.– an verheiratete und in eingetragener Partnerschaft lebende Polizeibeamte;
-- b) Fr. 1380.– an Polizeibeamte, die zusammen mit wenigstens einem eigenen, im Sinn der Kinderzulagengesetzgebung[^8] nichterwerbenden oder in Ausbildung stehenden Kind im gleichen Haushalt wohnen;
-- c) Fr. 690.– an übrige Polizeibeamte.
-
-<sup>2</sup> Bei disziplinarischer Versetzung bestehen keine finanziellen Ansprüche.
+###### Art. 33\* …
 
 ###### Art. 34\* …
 
@@ -252,7 +244,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die jährliche Fahndungsentschädigung beträgt:
 
-- a) für die Beamten der Dienststelle Stadtfahndung sowie der Fahndungs- und Ermittlungselemente der Regionalpolizei: Fr. 1900.–
+- a)\* für die Beamten der Abteilung Stadtfahndung sowie der Fahndungs- und Ermittlungselemente der Regionalpolizei: Fr. 1900.–
 - b) für die Beamten der Spezialfahndung: Fr. 1200.–
 - c) für die Beamten der Polizeistationen und des Detektivbüros des Untersuchungsamtes St.Gallen: Fr. 950.–
 
@@ -267,7 +259,7 @@ als Verordnung:[^2]
 
 <sup>2</sup> Die Inkonvenienzentschädigungen werden Polizeibeamten unabhängig ihrer Besoldungsklasse ausgerichtet. Davon ausgenommen sind der Polizeikommandant und die Kommandopikett leistenden Polizeioffiziere.
 
-<sup>3</sup> Im Übrigen werden die Bestimmungen der Personalverordnung vom 13. Dezember 2011[^9] sachgemäss angewendet.
+<sup>3</sup> Im Übrigen werden die Bestimmungen der Personalverordnung vom 13. Dezember 2011[^6] sachgemäss angewendet.
 
 ###### Art. 37 b) besondere Bestimmungen
 
@@ -309,7 +301,7 @@ als Verordnung:[^2]
 
 ###### Art. 46\* …
 
-### (1.2.4.) d) Disziplinarrechtspflege[^10]
+### (1.2.4.) d) Disziplinarrechtspflege[^7]
 
 ###### Art. 47\* …
 
@@ -323,11 +315,11 @@ als Verordnung:[^2]
 
 ###### Art. 52\* …
 
-## (1.3.) 3. Beanspruchung der Kantonspolizei für gemeindepolizeiliche Aufgaben[^11]
+## (1.3.) 3. Beanspruchung der Kantonspolizei für gemeindepolizeiliche Aufgaben[^8]
 
 ###### Art. 52<sup>bis</sup>\* Ruhender Verkehr
 
-<sup>1</sup> Die Kantonspolizei wird in der Überwachung des ruhenden Verkehrs ausserordentlich beansprucht,[^12] wenn Sonderregelungen, wie Parkzonen oder andere bewirtschaftete Parkflächen, regelmässig überwacht werden müssen.
+<sup>1</sup> Die Kantonspolizei wird in der Überwachung des ruhenden Verkehrs ausserordentlich beansprucht,[^9] wenn Sonderregelungen, wie Parkzonen oder andere bewirtschaftete Parkflächen, regelmässig überwacht werden müssen.
 
 ###### Art. 53\*
 
@@ -366,14 +358,14 @@ als Verordnung:[^2]
 
 ###### Art. 58<sup>bis</sup>\*
 
-## (2.2.) 2. Transporte[^13]
+## (2.2.) 2. Transporte[^10]
 
 ###### Art. 59\* Begriff
 
 <sup>1</sup> Als Polizeitransport gilt die Beförderung von:
 
 - a) Untersuchungs- und Strafgefangenen;
-- b) in Gewahrsam genommenen und einzubringenden Personen;
+- b)\* einzubringenden Personen;
 - c) Ausschaffungshäftlingen.
 
 ###### Art. 60\* Durchführung
@@ -388,7 +380,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Der Transportierte wird in der Regel gefesselt.
 
-###### Art. 64 Durchsuchung[^14]
+###### Art. 64 Durchsuchung[^11]
 
 <sup>1</sup> Der Transportierte kann bei Übernahme und Übergabe durchsucht werden.
 
@@ -404,19 +396,19 @@ als Verordnung:[^2]
 
 <sup>1</sup> Das Sicherheits- und Justizdepartement erlässt durch Dienstreglement nähere Vorschriften, insbesondere über:
 
-- a) die Organisation der Dienstzweige;
+- a)\* die Organisation der Hauptabteilungen;
 - b) Uniform und Ausrüstung;
-- c) die Berechtigung für Fahrzeugpauschalen und Wohnungsentschädigungen;
+- c)\* die Berechtigung für Fahrzeugpauschalen;
 - d) das allgemeine Verhalten von Polizeibeamten.
 
-###### Art. 66 [^15]
+###### Art. 66 [^12]
 
 ###### Art. 67 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) die Vollzugsverordnung zum Gesetz über die Kantonspolizei vom 7. Februar 1956;[^16]
-- b) die Verordnung über die Vergütungen der Gemeinden für die Beanspruchung der Kantonspolizei für gemeindepolizeiliche Aufgaben vom 20. Dezember 1954.[^17]
+- a) die Vollzugsverordnung zum Gesetz über die Kantonspolizei vom 7. Februar 1956;[^13]
+- b) die Verordnung über die Vergütungen der Gemeinden für die Beanspruchung der Kantonspolizei für gemeindepolizeiliche Aufgaben vom 20. Dezember 1954.[^14]
 
 ###### Art. 68\* …
 
@@ -434,21 +426,33 @@ nGS 15-70
 |---|---|---|---|---|
 | Erlass | Grunderlass | 15-70 | 02.12.1980 | 01.01.1981 |
 | Art. 1 | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
+| Art. 1, Abs. 1 | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
+| Art. 1, Abs. 1, a) | aufgehoben | 2014-072 | 09.09.2014 | 01.10.2014 |
+| Art. 1, Abs. 1, b) | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
+| Art. 1, Abs. 2 | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 2 | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
 | Art. 3 | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
 | Art. 3 | geändert | 42-121 | 30.10.2007 | *keine Angabe* |
+| Art. 3, Abs. 1 | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
+| Art. 3, Abs. 2 | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 4 | geändert | 42-121 | 30.10.2007 | *keine Angabe* |
+| Art. 4, Abs. 1 | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
+| Art. 4, Abs. 3 | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 6 | geändert | 40-24 | 22.02.2005 | *keine Angabe* |
+| Art. 6, Abs. 2 | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 8 | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
 | Art. 9 | geändert | 33-107 | 17.11.1998 | *keine Angabe* |
+| Art. 9, Abs. 1 | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 10 | geändert | 47-32 | 13.12.2011 | *keine Angabe* |
 | Art. 11 | geändert | 40-24 | 22.02.2005 | *keine Angabe* |
 | Art. 13 | geändert | 47-32 | 13.12.2011 | *keine Angabe* |
 | Art. 14 | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
+| Art. 14, Abs. 2 | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 15 | aufgehoben | 23-78 | 22.11.1988 | *keine Angabe* |
 | Art. 16 | geändert | 40-24 | 22.02.2005 | *keine Angabe* |
 | Art. 17 | aufgehoben | 33-107 | 17.11.1998 | *keine Angabe* |
 | Art. 18 | aufgehoben | 33-107 | 17.11.1998 | *keine Angabe* |
+| Art. 19, Abs. 3 | aufgehoben | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 20 | geändert | 47-32 | 13.12.2011 | *keine Angabe* |
 | Art. 21 | geändert | 47-32 | 13.12.2011 | *keine Angabe* |
 | Art. 22 | aufgehoben | 47-32 | 13.12.2011 | *keine Angabe* |
@@ -465,8 +469,10 @@ nGS 15-70
 | Art. 31<sup>bis</sup> | aufgehoben | 33-107 | 17.11.1998 | *keine Angabe* |
 | Art. 32 | aufgehoben | 33-107 | 17.11.1998 | *keine Angabe* |
 | Art. 33 | geändert | 42-54 | 13.02.2007 | *keine Angabe* |
+| Art. 33 | aufgehoben | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 34 | aufgehoben | 33-107 | 17.11.1998 | *keine Angabe* |
 | Art. 35 | geändert | 47-32 | 13.12.2011 | *keine Angabe* |
+| Art. 35, Abs. 1, a) | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 36 | geändert | 47-32 | 13.12.2011 | *keine Angabe* |
 | Art. 37, Abs. 1 | aufgehoben | 19-94 | 20.11.1984 | *keine Angabe* |
 | Art. 37, Abs. 2 | aufgehoben | 19-94 | 20.11.1984 | *keine Angabe* |
@@ -491,6 +497,7 @@ nGS 15-70
 | Art. 58 | aufgehoben | 46-46 | 23.11.2010 | *keine Angabe* |
 | Art. 58<sup>bis</sup> | aufgehoben | 45-60 | 13.04.2010 | *keine Angabe* |
 | Art. 59 | geändert | 40-24 | 22.02.2005 | *keine Angabe* |
+| Art. 59, Abs. 1, b) | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 60 | geändert | 40-24 | 22.02.2005 | *keine Angabe* |
 | Art. 61 | aufgehoben | 40-24 | 22.02.2005 | *keine Angabe* |
 | Art. 62 | aufgehoben | 40-24 | 22.02.2005 | *keine Angabe* |
@@ -498,6 +505,8 @@ nGS 15-70
 | Gliederungstitel 2.3. | eingefügt | 33-107 | 17.11.1998 | *keine Angabe* |
 | Art. 64<sup>bis</sup> | aufgehoben | 41-55 | 16.05.2006 | *keine Angabe* |
 | Art. 65 | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
+| Art. 65, Abs. 1, a) | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
+| Art. 65, Abs. 1, c) | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 68 | aufgehoben | 33-107 | 17.11.1998 | *keine Angabe* |
 | Art. 69 | aufgehoben | 33-107 | 17.11.1998 | *keine Angabe* |
 
@@ -573,21 +582,35 @@ nGS 15-70
 | 13.12.2011 | *keine Angabe* | Art. 51 | aufgehoben | 47-32 |
 | 13.12.2011 | *keine Angabe* | Art. 52 | aufgehoben | 47-32 |
 | 03.12.2013 | 01.01.2014 | Art. 27<sup>bis</sup>, Abs. 2 | aufgehoben | 2014-017 |
+| 09.09.2014 | 01.10.2014 | Art. 1, Abs. 1 | geändert | 2014-072 |
+| 09.09.2014 | 01.10.2014 | Art. 1, Abs. 1, a) | aufgehoben | 2014-072 |
+| 09.09.2014 | 01.10.2014 | Art. 1, Abs. 1, b) | geändert | 2014-072 |
+| 09.09.2014 | 01.10.2014 | Art. 1, Abs. 2 | geändert | 2014-072 |
+| 09.09.2014 | 01.10.2014 | Art. 3, Abs. 1 | geändert | 2014-072 |
+| 09.09.2014 | 01.10.2014 | Art. 3, Abs. 2 | geändert | 2014-072 |
+| 09.09.2014 | 01.10.2014 | Art. 4, Abs. 1 | geändert | 2014-072 |
+| 09.09.2014 | 01.10.2014 | Art. 4, Abs. 3 | geändert | 2014-072 |
+| 09.09.2014 | 01.10.2014 | Art. 6, Abs. 2 | geändert | 2014-072 |
+| 09.09.2014 | 01.10.2014 | Art. 9, Abs. 1 | geändert | 2014-072 |
+| 09.09.2014 | 01.10.2014 | Art. 14, Abs. 2 | geändert | 2014-072 |
+| 09.09.2014 | 01.10.2014 | Art. 19, Abs. 3 | aufgehoben | 2014-072 |
+| 09.09.2014 | 01.10.2014 | Art. 33 | aufgehoben | 2014-072 |
+| 09.09.2014 | 01.10.2014 | Art. 35, Abs. 1, a) | geändert | 2014-072 |
+| 09.09.2014 | 01.10.2014 | Art. 59, Abs. 1, b) | geändert | 2014-072 |
+| 09.09.2014 | 01.10.2014 | Art. 65, Abs. 1, a) | geändert | 2014-072 |
+| 09.09.2014 | 01.10.2014 | Art. 65, Abs. 1, c) | geändert | 2014-072 |
 
 [^1]: sGS 451.1.
 [^2]: Abgekürzt PV. nGS 15–70; nGS 24–12; nGS 29–23; nGS 34–33; nGS 40–45. In Vollzug ab 1. Januar 1981.
 [^3]: Art. 15 ff. PG, sGS 451.1.
-[^4]: StVG, sGS 140.1; VStD, sGS 143.20; BesV, sGS 143.2.
-[^5]: Art. 5 Abs. 1 lit. f DG, sGS 161.3.
-[^6]: Art. 8 VStD, sGS 143.20.
-[^7]: sGS 143.11.
-[^8]: Siehe KZG, sGS 371.1, und KZV, sGS 371.11.
-[^9]: sGS 143.11.
-[^10]: Art. 17 Abs. 2 PG, sGS 451.1; Art. 3 DG, sGS 161.3.
-[^11]: Art. 27 PG, sGS 451.1; Überschrift bezieht sich auf Art. 52bis und 53.
-[^12]: Art 26 Abs. 2 PG, sGS 451.1.
-[^13]: Übereinkunft betreffend die Polizeitransporte vom 23. Juni 1909, SR 354.1.
-[^14]: Art. 31 PG, sGS 451.1.
-[^15]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^16]: nGS 12–40 (sGS 451.11).
-[^17]: bGS 2, 368 (sGS 415.15).
+[^4]: StVG, sGS 140.1; PersG, sGS 143.1; PersV, sGS 143.11; BesV, sGS 143.2.
+[^5]: sGS 143.11.
+[^6]: sGS 143.11.
+[^7]: Art. 17 Abs. 2 PG, sGS 451.1; Art. 3 DG, sGS 161.3.
+[^8]: Art. 27 PG, sGS 451.1; Überschrift bezieht sich auf Art. 52bis und 53.
+[^9]: Art 26 Abs. 2 PG, sGS 451.1.
+[^10]: Übereinkunft betreffend die Polizeitransporte vom 23. Juni 1909, SR 354.1.
+[^11]: Art. 31 PG, sGS 451.1.
+[^12]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^13]: nGS 12–40 (sGS 451.11).
+[^14]: bGS 2, 368 (sGS 415.15).
