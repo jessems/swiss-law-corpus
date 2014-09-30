@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.3/versions/1404/show_as_json"
+version: "2014-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.3/versions/1586/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsreglement der Regierung und der Staatskanzlei\*
 
 (GeschR)
 
-vom 07.12.1951 (Stand 01.01.2013)
+vom 07.12.1951 (Stand 01.10.2014)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -107,13 +107,13 @@ verordnen:[^1]
 
 <sup>1</sup> In den Geschäftsbereich des Departementes des Innern fallen:
 
-- a) politische Rechte;
+- a)\* Behandlung von Beschwerden im Zusammenhang mit der Ausübung von politischen Rechten;
 - b) Aufsicht über den gesetzmässigen Bestand der Behörden (mit Ausnahme der Behörden der Schulgemeinden sowie der Organe der Zivil- und Strafrechtspflege);
 - c) Aufsicht über die politischen Gemeinden und die Spezialgemeinden, soweit nicht andere Departemente zuständig sind;
 - c<sup>bis</sup>) Änderungen im Bestand der Gemeinden;
 - c<sup>ter</sup>) Vollzug der Gesetzgebung über den Finanzausgleich;
 - d) …
-- d<sup>bis</sup>) Amtsnotariat, Handelsregister, Grund-buchwesen, Vormundschafts- und Kindesrecht, kantonale Gesetzgebung und administrative Anwendung des Schuldbetreibungs- und Konkursrechts;
+- d<sup>bis</sup>) Amtsnotariat, Handelsregister, Grundbuchwesen, Vormundschafts- und Kindesrecht, kantonale Gesetzgebung und administrative Anwendung des Schuldbetreibungs- und Konkursrechts;
 - e) konfessionelle Angelegenheiten;
 - f) Begräbniswesen;
 - g) Bürgerrecht und Zivilstand;
@@ -290,6 +290,17 @@ verordnen:[^1]
 
 <sup>1</sup> Die Dienststellen der kantonalen Verwaltung beziehen Büromaterial und -drucksachen sowie Bürogeräte bei der Materialzentrale der Staatskanzlei.
 
+###### Art. 36<sup>bis</sup>\* Politische Rechte
+
+<sup>1</sup> Die Staatskanzlei vollzieht die eidgenössische und kantonale Gesetzgebung über die politischen Rechte. Ihr obliegt insbesondere:
+
+- a) die Vorbereitung und Durchführung von Wahlen und Abstimmungen;
+- b) die Führung des kantonalen Stimmregisters für Auslandschweizerinnen und Auslandschweizer;
+- c) die Entgegennahme und Prüfung des Zustandekommens von kantonalen Referendums- und Initiativbegehren;
+- d) die Beratung und Wissensvermittlung im Bereich politischer Rechte.
+
+<sup>2</sup> Sie erfüllt die vom Gesetz dem Kanton oder dem zuständigen Departement zugewiesenen Aufgaben. Ausgenommen sind Beschwerdeverfahren.
+
 ###### Art. 37\* …
 
 # (5.) V. Schlussbestimmung
@@ -332,6 +343,7 @@ nGS GS 20, 74
 | Art. 22 | geändert | 46–8 | 14.12.2010 | *keine Angabe* |
 | Art. 22 | geändert | 48–47 | 11.12.2012 | 01.01.2013 |
 | Art. 22 | geändert | 48–38 | 11.12.2012 | 01.01.2013 |
+| Art. 22, Abs. 1, a) | geändert | 2014-045 | 29.04.2014 | 01.10.2014 |
 | Art. 23 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 23<sup>bis</sup> | eingefügt | 7, 57 | 01.04.1970 | *keine Angabe* |
 | Art. 23<sup>bis</sup> | aufgehoben | 33–1 | 16.12.1997 | *keine Angabe* |
@@ -349,6 +361,7 @@ nGS GS 20, 74
 | Art. 34 | geändert | 44–100 | 25.08.2009 | 01.09.2009 |
 | Art. 35 | geändert | 44–100 | 25.08.2009 | 01.09.2009 |
 | Art. 36 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 36<sup>bis</sup> | eingefügt | 2014-045 | 29.04.2014 | 01.10.2014 |
 | Art. 37 | aufgehoben | 32-38 | 05.05.1997 | *keine Angabe* |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -401,10 +414,12 @@ nGS GS 20, 74
 | 21.06.2011 | *keine Angabe* | Art. 26<sup>bis</sup> | geändert | 46–95 |
 | 11.12.2012 | 01.01.2013 | Art. 22 | geändert | 48–47 |
 | 11.12.2012 | 01.01.2013 | Art. 22 | geändert | 48–38 |
+| 29.04.2014 | 01.10.2014 | Art. 22, Abs. 1, a) | geändert | 2014-045 |
+| 29.04.2014 | 01.10.2014 | Art. 36<sup>bis</sup> | eingefügt | 2014-045 |
 
 [^1]: Abgekürzt GeschR. GS 20, 74; bGS 1, 118; nGS 7, 421; nGS 19–75; nGS 39–100. In Vollzug ab 1. Januar 1952.
 [^2]: SR 943.1.
 [^3]: SR 942.2.11.
 [^4]: SR 221.214.1; sGS 556.11.
-[^5]: Insbesondere Art. 7 Abs. 1 Bst. a sowie Art. 32 und 33StVG, (sGS 140.1).
+[^5]: Insbesondere Art. 7 Abs. 1 Bst. a sowie Art. 32 und 33 StVG, sGS 140.1.
 [^6]: GS 17, 367.
