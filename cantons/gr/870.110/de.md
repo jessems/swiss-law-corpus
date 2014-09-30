@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/40961/de"
+version: "2014-10-01"
+source: "https://www.lexfind.ch/tolv/40962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ c) bewilligt Ausnahmefahrzeuge und Ausnahmetransporte sowie Ausnahmefahrten auf 
 1) BR 110.100
 2) SR 741.01
 
-01.01.2013
+01.10.2014
 
 1
 
@@ -100,7 +100,7 @@ Januar 2011 in Kraft getreten
 
 2
 
-01.01.2013
+01.10.2014
 
 RVzEGzSVG
 
@@ -153,7 +153,7 @@ einer Ereignisbewältigung vom Kanton oder den Gemeinden zur Hilfeleistung einge
 2) SR 822.222
 3) SR 741.621
 
-01.01.2013
+01.10.2014
 
 3
 
@@ -214,7 +214,7 @@ Werden die Kontrollschilder durch Postzustellung hinterlegt, ist der Poststempel
 durch das Strassenverkehrsamt vorangehende Tag.
 1
 
-01.01.2013
+01.10.2014
 
 RVzEGzSVG
 
@@ -248,7 +248,8 @@ Gesuch
 mässigen:
 a) um 50 Prozent für private Kranken- und Leichenwagen, die nur zu
 diesem Zweck verwendet werden können;
-b) um 30 Prozent für schwere Motorwagen und Anhänger über 3,5 t Gesamtgewicht, die nur im begrenzten Rayon einer Gemeinde verkehren.
+b) 3)um 50 Prozent für Fahrzeuge, die gemäss Fahrzeugausweis im
+öffentlichen Linienverkehr eingesetzt werden.
 2
 Erlass und Ermässigung gelten ab Gesuchseingang. Bereits bezahlte Verkehrssteuern werden nur für das laufende Jahr und in sinngemässer Anwendung von Artikel 13 Absatz 3 erstattet.
 
@@ -263,8 +264,10 @@ Kontrollschilderübertragung
 
 1) Fassung gemäss RB vom 26. Juni 2012; am 1. Januar 2013 in Kraft getreten
 2) Fassung gemäss RB vom 26. Juni 2012; am 1. Januar 2013 in Kraft getreten
+3) Fassung gemäss RB vom 9. September 2014; am 1. Oktober 2014 in Kraft
 
-01.01.2013
+getreten
+01.10.2014
 
 5
 
@@ -331,7 +334,7 @@ Januar 2011 in Kraft getreten
 
 6
 
-01.01.2013
+01.10.2014
 
 RVzEGzSVG
 
@@ -352,6 +355,6 @@ gierungsrätliche Vollziehungsverordnung vom 24. Oktober 1977 1).
 
 1) AGS 1977, 209 und Änderungen gemäss Register Amtliche Gesetzessammlung
 
-01.01.2013
+01.10.2014
 
 7
