@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/463"
 title: "Ordonnance de l'OFSPO du 12 juillet 2012 concernant «Jeunesse et sport» (O OFSPO J+S)"
 short: "O OFSPO J+S"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/463/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-463-20121001-fr-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/463/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-463-20141001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant «Jeunesse et sport»
 415.011.2
 
 (O OFSPO J+S)
-du 12 juillet 2012 (Etat le 1er octobre 2012)
+du 12 juillet 2012 (Etat le 1er octobre 2014)
 
 L’Office fédéral du sport (OFSPO),
 vu les art. 6, al. 3, 8, al. 1, 9, al. 3 et 4, 14, al. 2 et 3, 16, al. 2, et 20, al. 2,
@@ -147,17 +147,17 @@ suivi un module de formation continue spécifique.
 
 2
 
-415.011.2
-
-Jeunesse et sport
+Jeunesse et sport. O de l’OFSPO
 
 Art. 5
+
+415.011.2
 
 Nombre minimal de participants dans les cours J+S
 
 1 Un cours est pris en compte dans une offre J+S si le nombre minimal de 3 enfants
 
-ou jeunes en âge de participer à J+S est atteint dans 80 % des activités J+S organisées dans ce cours.
+ou jeunes en âge de participer à J+S est atteint dans 80 % des activités J+S organisées dans ce cours, compétitions non comprises.4
 2 Un effectif minimum réduit, tel que l’autorise l’art. 5, al. 1, OPESp, reste réservé
 
 pour les cours du groupe d’utilisateurs 7.
@@ -198,6 +198,17 @@ tion prévue à l’art. 46 OPESp n’est versée à ce groupe et les heures cor
 ne peuvent pas être comptabilisées comme heures d’entraînement au sens de l’art. 44
 OPESp.
 
+4
+
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 5 sept. 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2847).
+
+3
+
+415.011.2
+
+Sport et activité physique
+
 Section 3
 
 Formation des cadres J+S
@@ -209,12 +220,7 @@ Structure de la formation de base et de la formation continue
 La structure de la formation de base et de la formation continue des moniteurs J+S,
 des entraîneurs de la relève J+S, des experts J+S ainsi que des coachs J+S est définie
 dans l’annexe 1.
-3
-
-415.011.2
 Art. 10
-
-Sport et activité physique
 
 Durée de la formation des cadres
 
@@ -263,12 +269,17 @@ Spécialisation d’expert J+S
 
 Expert: 8 à 9
 
-– Cours d’experts: 8 à 9
-– Formation continue: 1 à 4
-– Cours d’experts coachs: 2
-– Formation continue: 1 à 2
+–
+–
+–
+–
 
 Expert coach: 2
+
+Cours d’experts: 8 à 9
+Formation continue: 1 à 4
+Cours d’experts coachs: 2
+Formation continue: 1 à 2
 
 2 Les formations abrégées sous forme de cours d’introduction durent de 1 à 4 jours.
 3 Un seul niveau de formation peut en principe être accompli par année civile. La
@@ -283,7 +294,14 @@ Offres concernant plusieurs sports et disciplines
 
 Les organisateurs de différentes offres de la formation des cadres peuvent réaliser
 ensemble certaines parties d’entre elles.
+
+4
+
+Jeunesse et sport. O de l’OFSPO
+
 Art. 12
+
+415.011.2
 
 Qualification
 
@@ -294,13 +312,6 @@ qualification leur est communiquée et inscrite dans le système d’information
 
 de base ou de la formation continue et en une éventuelle appréciation en vue d’une
 formation supérieure.
-
-4
-
-415.011.2
-
-Jeunesse et sport
-
 Art. 13
 
 Réussite d’un cours ou d’un module
@@ -366,6 +377,11 @@ l’al. 2, let. a et b, autorisent l’admission à une offre de formation des c
 4 Au cas où une appréciation au sens de l’al. 2, let. c, lui est fournie, la direction du
 
 sport décide si l’admission à une offre de formation des cadres supérieure est subordonnée à d’autres conditions.
+5
+
+415.011.2
+
+Sport et activité physique
 
 Section 4
 
@@ -381,11 +397,6 @@ a.
 
 dans les sports A et B énumérés à l’annexe 1 OPESp: pour le groupe cible
 des enfants ou le groupe cible des jeunes;
-5
-
-415.011.2
-
-Sport et activité physique
 
 b.
 
@@ -440,17 +451,16 @@ et les entraîneurs de la relève J+S
 1 Les experts J+S reconnus sont titulaires d’une reconnaissance de moniteur J+S
 
 dans leur sport ou leur discipline et dans leur groupe cible.
+6
+
+Jeunesse et sport. O de l’OFSPO
+
+415.011.2
+
 2 Les entraîneurs de la relève J+S reconnus sont titulaires d’une reconnaissance de
 
 moniteur J+S dans leur sport ou leur discipline pour autant qu’il s’agisse d’un sport
 A ou B au sens de l’annexe 1 OPESp ou d’une discipline au sens de l’art. 1.
-
-6
-
-415.011.2
-
-Jeunesse et sport
-
 Art. 20
 
 Moniteur principal
@@ -504,7 +514,6 @@ Pour les activités J+S dans lesquelles des enfants et des jeunes s’entraînen
 engagé en sus, tant les conditions lui donnant le droit d’exercer sa fonction dans le
 Sport des jeunes définies à l’art. 21 que les conditions lui donnant le droit d’exercer
 sa fonction dans le Sport des enfants définies à l’art. 22, al. 1 et 2.
-
 7
 
 415.011.2
@@ -578,9 +587,9 @@ attachée à leur reconnaissance de moniteur J+S.
 
 8
 
-415.011.2
+Jeunesse et sport. O de l’OFSPO
 
-Jeunesse et sport
+415.011.2
 
 2 A travers leur engagement dans une formation et une formation continue d’experts
 
@@ -620,10 +629,10 @@ Droit aux indemnités pour perte de gain
 Art. 29
 1 Il est versé une indemnité au sens de l’art. 1a, al. 4, de la loi du 25 septembre 1952
 
-sur les allocations pour perte de gain4 pour la participation aux cours et aux modules
+sur les allocations pour perte de gain5 pour la participation aux cours et aux modules
 de la formation des cadres J+S suivants:
 
-4
+5
 
 a.
 
@@ -686,7 +695,7 @@ La présente ordonnance entre en vigueur le 1er octobre 2012.
 
 415.011.2
 
-Jeunesse et sport
+Jeunesse et sport. O de l’OFSPO
 
 Annexe 1
 (art. 9)
@@ -747,7 +756,7 @@ Cours de coachs
 
 415.011.2
 
-Jeunesse et sport
+Jeunesse et sport. O de l’OFSPO
 
 Annexe 2
 (art. 18, al. 2)
@@ -843,7 +852,7 @@ Tennis, Tennis de table, Triathlon, Unihockey, Volleyball, Waterpolo (Sports aqu
 
 415.011.2
 
-Jeunesse et sport
+Jeunesse et sport. O de l’OFSPO
 
 Annexe 3
 (art. 20 à 24, et 26)
@@ -1036,9 +1045,9 @@ gymniques), Tchoukball,
 Trampoline (Sports gymniques),
 Unihockey, Volleyball
 
-415.011.2
+Jeunesse et sport. O de l’OFSPO
 
-Jeunesse et sport
+415.011.2
 
 Activité
 
@@ -1235,9 +1244,9 @@ Natation de sauvetage
 
 18
 
-415.011.2
+Jeunesse et sport. O de l’OFSPO
 
-Jeunesse et sport
+415.011.2
 
 Activité
 

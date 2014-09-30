@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/463"
 title: "Verordnung des BASPO vom 12. Juli 2012 über «Jugend und Sport» (J+S-V-BASPO)"
 short: "J+S-V-BASPO"
 lang: "de"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/463/20121001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-463-20121001-de-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/463/20141001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-463-20141001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BASPO
 415.011.2
 
 (J+S-V-BASPO)
-vom 12. Juli 2012 (Stand am 1. Oktober 2012)
+vom 12. Juli 2012 (Stand am 1. Oktober 2014)
 
 Das Bundesamt für Sport (BASPO),
 gestützt auf die Artikel 6 Absatz 3, 8 Absatz 1, 9 Absätze 3 und 4, 14 Absätze 2
@@ -64,12 +64,10 @@ Art. 2
 
 Zuteilung der Sportarten zu den Nutzergruppen
 
-1 Sportarten
+1 Sportarten der Nutzergruppe 1 sind Allround, Badminton, Baseball/Softball, Bas-
 
-der Nutzergruppe 1 sind Allround, Badminton, Baseball/Softball,
-Basketball, Curling, Eishockey, Eislauf, Fechten, Fussball, Golf, Gymnastik und
-Tanz, Handball, Hornussen, Judo, Ju-Jitsu, Karate, Landhockey, Leichtathletik,
-Nationalturnen, Orientierungslauf, Pferdesport, Radsport, Ringen, Rollsport, Rugby,
+ketball, Curling, Eishockey, Eislauf, Fechten, Fussball, Golf, Gymnastik und Tanz,
+Handball, Hornussen, Judo, Ju-Jitsu, Karate, Landhockey, Leichtathletik, Nationalturnen, Orientierungslauf, Pferdesport, Radsport, Ringen, Rollsport, Rugby,
 
 AS 2012 4035
 1
@@ -139,19 +137,20 @@ in der Sportart Lagersport/Trekking: jede Aktivität in den folgenden Bereichen 
 2 J+S-Expertinnen und -Experten, die Bewilligungen nach Absatz 1 Buchstabe c
 
 erteilen, müssen über ein spezifisches Weiterbildungsmodul verfügen.
+
+2
+
+Jugend und Sport. V des BASPO
+
 Art. 5
+
+415.011.2
 
 Mindestteilnehmerzahl bei J+S-Kursen
 
 1 Ein Kurs wird in einem J+S-Angebot angerechnet, wenn die Mindestteilnehmer-
 
-zahl von 3 Kindern oder Jugendlichen im J+S-Alter in 80 Prozent der J+S-Aktivitäten innerhalb des Kurses erreicht wird.
-2
-
-415.011.2
-
-Jugend und Sport
-
+zahl von 3 Kindern oder Jugendlichen im J+S-Alter in 80 Prozent der J+S-Aktivitäten, ohne Wettkämpfe, innerhalb des Kurses erreicht wird.4
 2 Vorbehalten bleibt eine nach Artikel 5 Absatz 1 VSpoFöP bewilligte kleinere
 
 Mindestteilnehmerzahl in der Nutzergruppe 7.
@@ -191,6 +190,17 @@ Sicherheitsbereichen «Berg», «Wasser» und «Winter» keine Aktivitäten durc
 Beiträge nach Artikel 46 VSpoFöP ausgerichtet und die entsprechenden Stunden
 dürfen nicht als Trainingsstunden nach Artikel 44 VSpoFöP abgerechnet werden.
 
+4
+
+Fassung gemäss Ziff. I der V des BASPO vom 5. Sept. 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2847).
+
+3
+
+415.011.2
+
+Sport und Bewegung
+
 3. Abschnitt: J+S-Kaderbildung
 Art. 9
 
@@ -204,13 +214,6 @@ Art. 10
 Dauer der Kaderbildung
 
 1 Die Dauer der Aus- und Weiterbildungen ist wie folgt geregelt:
-
-3
-
-415.011.2
-
-Sport und Bewegung
-
 Ausbildungsstufen
 
 Gesamtdauer der Ausbildung
@@ -254,13 +257,18 @@ und -Experte
 
 Expertin/Experte: 8–9
 
-– Expertenkurs: 8–9
-– Weiterbildung: 1–4
-– Coachexpertenkurs: 2
-– Weiterbildung: 1–2
+–
+–
+–
+–
 
 Coachexpertin/
 Coachexperte: 2
+
+Expertenkurs: 8–9
+Weiterbildung: 1–4
+Coachexpertenkurs: 2
+Weiterbildung: 1–2
 
 2 Die verkürzten Ausbildungen in der Form von Einführungskursen dauern 1–4
 
@@ -277,7 +285,14 @@ Angebote unterschiedlicher Sportarten und Disziplinen
 
 Die Organisatoren verschiedener Angebote der Kaderbildung können einzelne Teile
 davon gemeinsam durchführen.
+
+4
+
+Jugend und Sport. V des BASPO
+
 Art. 12
+
+415.011.2
 
 Qualifikation
 
@@ -296,8 +311,6 @@ Bestehen eines Kurses oder eines Moduls
 
 1 Ein J+S-Kurs oder -Modul gilt als bestanden, wenn:
 
-4
-
 a.
 
 die Teilnehmerin oder der Teilnehmer am gesamten J+S-Kurs oder -Modul
@@ -306,10 +319,6 @@ teilgenommen hat; und
 b.
 
 der erforderliche Kompetenznachweis erbracht wurde.
-
-415.011.2
-
-Jugend und Sport
 
 2 Der Organisator der Kaderbildung entscheidet auf Gesuch hin über Ausnahmen
 
@@ -362,6 +371,11 @@ Angeboten der Kaderbildung.
 
 leitung, ob eine Teilnahme an den weiterführenden Angeboten der Kaderbildung
 von weiteren Bedingungen und Auflagen abhängig gemacht wird.
+5
+
+415.011.2
+
+Sport und Bewegung
 
 4. Abschnitt: J+S-Leiterinnen und -Leiter
 Art. 15
@@ -387,12 +401,7 @@ im Kindersport.
 erteilt.
 3 In der Sportart Allround wird keine Anerkennung erteilt.
 
-5
-
-415.011.2
 Art. 16
-
-Sport und Bewegung
 
 Leiteranerkennung Schulsport
 
@@ -430,6 +439,12 @@ und -Leiter
 1 Anerkannte J+S-Expertinnen und -Experten sind in ihrer jeweiligen Sportart oder
 
 Disziplin und in ihrer jeweiligen Zielgruppe als J+S-Leiterinnen und -Leiter anerkannt.
+6
+
+Jugend und Sport. V des BASPO
+
+415.011.2
+
 2 Anerkannte
 
 J+S-Nachwuchstrainerinnen und -trainer sind in ihrer jeweiligen
@@ -451,12 +466,6 @@ fenden J+S-Kurs oder -Lager persönlich anwesend sein.
 3 Die weiteren erforderlichen J+S-Leiterinnen und -Leiter müssen über die erforder-
 
 lichen Ausbildungen nach Anhang 3 Spalte B verfügen.
-6
-
-415.011.2
-
-Jugend und Sport
-
 Art. 21
 
 Einsatzberechtigung der J+S-Leiterinnen und -Leiter für Aktivitäten
@@ -482,15 +491,20 @@ Anhang 1 VSpoFöP müssen die J+S-Leiterinnen und -Leiter über eine Anerkennung
 Kindersport verfügen.
 2 Für die Durchführung von J+S-Aktivitäten mit Kindern in einer B-Sportart müssen
 
-die J+S-Leiterinnen und -Leiter über die erforderlichen Ausbildungen nach
-Anhang 3 in der Zielgruppe Kinder verfügen.
+die J+S-Leiterinnen und -Leiter über die erforderlichen Ausbildungen nach Anhang 3 in der Zielgruppe Kinder verfügen.
 3 Verfügt bei der Durchführung einer J+S-Aktivität mit Kindern in einer B-Sportart
 
 die Hauptleiterin oder der Hauptleiter lediglich über eine Anerkennung Kindersport,
 nicht aber über die erforderlichen Ausbildungen nach Anhang 3 Spalte A in einer
 der ausgeübten Sportarten oder Disziplinen, so muss zumindest eine weitere J+SLeiterin oder ein weiterer J+S-Leiter eingesetzt werden, die oder der zusätzlich über
 die fehlenden Ausbildungen nach Anhang 3 Spalte A verfügt.
+
+7
+
+415.011.2
 Art. 23
+
+Sport und Bewegung
 
 Einsatzberechtigung der J+S-Leiterinnen und -Leiter für
 gemeinsame Aktivitäten von Jugendlichen und Kindern
@@ -516,12 +530,6 @@ nach Anhang 3 im Jugendsport verfügen.
 bildungen nach Anhang 3 Spalte A, so muss zumindest eine weitere J+S-Leiterin
 oder ein weiterer J+S-Leiter eingesetzt werden, die oder der zusätzlich über die
 fehlenden Ausbildungen nach Anhang 3 Spalte A verfügt.
-
-7
-
-415.011.2
-
-Sport und Bewegung
 
 5. Abschnitt: J+S-Nachwuchstrainerinnen und -trainer
 Art. 25
@@ -558,6 +566,12 @@ müssen über die erforderlichen Ausbildungen nach Anhang 3 Spalte B verfügen.
 allen Sportarten können von sämtlichen J+S-Nachwuchstrainerinnen und -trainern
 mit einer spezifischen Weiterbildung erteilt werden.
 
+8
+
+Jugend und Sport. V des BASPO
+
+415.011.2
+
 6. Abschnitt: J+S-Expertinnen und -Experten
 Art. 27
 
@@ -572,21 +586,15 @@ aus- und -weiterbildung auch ihre Weiterbildungspflicht in Bezug auf die J+SExpe
 3 Sie erfüllen mit dem Besuch einer J+S-Expertenweiterbildung auch ihre Weiterbildungspflicht in Bezug auf die J+S-Nachwuchstraineranerkennung.
 
 Art. 28
-1 Für
 
 Experteneinsatz in der Aus- und Weiterbildung von J+S-Leiterinnen
 und -Leitern
 
+1 Für
+
 folgende Angebote der Aus- und Weiterbildung von J+S-Leiterinnen und
 -Leitern gelten Ausnahmen von der maximalen Teilnehmerzahl je J+S-Expertin oder
 -Experte:
-
-8
-
-Jugend und Sport
-
-415.011.2
-
 a.
 
 in den Sportarten Lagersport/Trekking, Kanusport, Rudern, Segeln, Skifahren, Snowboard, Sportklettern und Windsurfen: maximal 12 Teilnehmerinnen oder Teilnehmer je J+S-Expertin oder -Experte;
@@ -605,8 +613,11 @@ zeitlich überschneidenden Angebot für die Durchführung einzelner Lektionen ei
 Art. 29
 1 Eine Entschädigung nach Artikel 1a Absatz 4 des Erwerbsersatzgesetzes vom
 
-25. September 19524 wird für die Teilnahme an folgenden Kursen und Modulen der
+25. September 19525 wird für die Teilnahme an folgenden Kursen und Modulen der
 J+S-Kaderbildung ausgerichtet:
+
+5
+
 a.
 
 J+S-Leiterkurse, die vom BASPO oder von den Kantonen durchgeführt werden;
@@ -619,6 +630,13 @@ werden;
 c.
 
 J+S-Nachwuchstrainerkurse, die vom BASPO durchgeführt werden;
+SR 834.1
+
+9
+
+415.011.2
+
+Sport und Bewegung
 
 d.
 
@@ -650,25 +668,15 @@ Abweichung von Absatz 1 für die Teilnahme keine Entschädigung ausgerichtet.
 
 Absatz 2 VSpoFöP zu einer J+S-Kadertätigkeit zugelassen worden sind.
 
-4
-
-SR 834.1
-
-9
-
-415.011.2
-
 8. Abschnitt: Schlussbestimmung
 Art. 30
 Diese Verordnung tritt am 1. Oktober 2012 in Kraft.
 
 10
 
-Sport und Bewegung
-
 415.011.2
 
-Jugend und Sport
+Jugend und Sport. V des BASPO
 
 Anhang 1
 (Art. 9)
@@ -723,7 +731,7 @@ Coachkurs
 
 415.011.2
 
-Jugend und Sport
+Jugend und Sport. V des BASPO
 
 Anhang 2
 (Art. 18 Abs. 2)
@@ -794,12 +802,11 @@ SLRG Brevet II
 
 2. Zusätzliche Anerkennungen für Militärsportleiterinnen und -leiter
 Badminton, Baseball/Softball, Basketball, Curling, Eishockey, Eiskunstlauf (Eislauf), Eisschnelllauf (Eislauf), Faustball (Turnsport), Freitauchen (Schwimmsport),
-Fussball, Geräteturnen (Turnsport), Golf, Gymnastik und Tanz, Handball, Hornussen, Inlinehockey (Rollsport), Korbball (Turnsport), Kunstturnen (Turnsport),
-Lagersport/Trekking, Landhockey, Leichtathletik, Orientierungslauf, Radsport,
-Rettungsschwimmen (Schwimmsport), Rhönrad (Turnsport), Rhythmische Gymnastik (Turnsport), Rollhockey, (Rollsport), Rollkunstlauf (Rollsport), Rugby,
-Schwimmen (Schwimmsport), Speedskating (Rollsport), Squash, Streethockey,
-Synchronized Skating (Eislauf), Synchronschwimmen (Schwimmsport), Tanzsport,
-Tchoukball, Tennis, Tischtennis, Triathlon, Turnen (Turnsport), Unihockey, Volleyball, Wasserball (Schwimmsport), Wasserspringen (Schwimmsport).
+Fussball, Geräteturnen (Turnsport), Golf, Gymnastik und Tanz, Handball, Hornussen, Inlinehockey (Rollsport), Korbball (Turnsport), Kunstturnen (Turnsport), Lagersport/Trekking, Landhockey, Leichtathletik, Orientierungslauf, Radsport, Rettungsschwimmen (Schwimmsport), Rhönrad (Turnsport), Rhythmische Gymnastik
+(Turnsport), Rollhockey, (Rollsport), Rollkunstlauf (Rollsport), Rugby, Schwimmen
+(Schwimmsport), Speedskating (Rollsport), Squash, Streethockey, Synchronized
+Skating (Eislauf), Synchronschwimmen (Schwimmsport), Tanzsport, Tchoukball,
+Tennis, Tischtennis, Triathlon, Turnen (Turnsport), Unihockey, Volleyball, Wasserball (Schwimmsport), Wasserspringen (Schwimmsport).
 13
 
 415.011.2
@@ -910,7 +917,7 @@ Fussball
 
 415.011.2
 
-Jugend und Sport
+Jugend und Sport. V des BASPO
 
 Aktivität
 
@@ -1132,9 +1139,9 @@ Rhönrad (Turnsport), Rhythmische Gymnastik (Turnsport),
 Tanzsport, Trampolin (Turnsport), Turnen (Turnsport)
 Ringen
 
-415.011.2
+Jugend und Sport. V des BASPO
 
-Jugend und Sport
+415.011.2
 
 Aktivität
 
