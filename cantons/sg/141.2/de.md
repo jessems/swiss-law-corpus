@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.2"
 title: "Geschäftsordnung der Regierung"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.2/versions/570/show_as_json"
+version: "2014-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.2/versions/1733/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14185"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsordnung der Regierung
 
 (GeschO)
 
-vom 05.05.1997 (Stand 25.08.2009)
+vom 05.05.1997 (Stand 01.10.2014)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -36,12 +36,16 @@ als Verordnung:[^2]
 
 <sup>2</sup> Aus wichtigen Gründen kann sie die Departemente neu zuteilen, wenn ein Mitglied dies beantragt.
 
-###### Art. 2 Mitglieder a) Information und Konsultation
+###### Art. 2 Mitglieder a) Orientierungen\*
 
-<sup>1</sup> Die Mitglieder informieren die Regierung:
+<sup>1</sup> Die Mitglieder und der Staatssekretär orientieren die Regierung insbesondere über:\*
 
-- a) periodisch über den Stand der Vorbereitung wichtiger Grossrats- und Regierungsgeschäfte;
-- b) rechtzeitig über wichtige Departementalgeschäfte.
+- a)\* den Stand der Vorbereitung wichtiger Kantonsrats- und Regierungsgeschäfte;
+- b)\* wichtige Departementalgeschäfte;
+- c)\* wichtige Konferenzen, Veranstaltungen und Medienauftritte;
+- d)\* bedeutende Themen im Zusammenhang mit Organisationen mit kantonaler Beteiligung.
+
+<sup>2</sup> Über Orientierungen erfolgt keine Beschlussfassung.\*
 
 ###### Art. 3 b) Offenlegung von Interessenbindungen
 
@@ -68,7 +72,10 @@ als Verordnung:[^2]
 
 <sup>2</sup> Der Präsident sorgt für eine ausgewogene Geschäftsverteilung auf die Sitzungen.
 
-<sup>3</sup> Departemente und Staatskanzlei lassen grössere Geschäfte drei Sitzungen vor der Sitzung vormerken, an der diese Geschäfte spätestens beraten werden müssen.
+<sup>3</sup> Departemente und Staatskanzlei sorgen dafür, dass:\*
+
+- a)\* Grundsatzfragen wichtiger Geschäfte frühzeitig durch die Regierung entschieden werden;
+- b)\* die Behandlung wichtiger Geschäfte an einem Sitzungstermin vor derjenigen Sitzung erfolgt, an der diese Geschäfte spätestens beraten werden müssen.
 
 ###### Art. 6 Sitzungen a) Rhythmus
 
@@ -101,7 +108,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Departemente und Staatskanzlei verteilen die Geschäfte für die Sitzung so, dass den Regierungsmitgliedern für das Studium wenigstens zwei Arbeitstage vor der Sitzung zur Verfügung stehen.
 
-<sup>2</sup> Die spätere Verteilung bedarf der Begründung der Dringlichkeit.
+<sup>2</sup> Vorbehalten bleibt die spätere Verteilung von dringlichen Geschäften, die nicht bis zur nächsten Sitzung aufgeschoben werden können.\*
 
 ###### Art. 10 Tagesordnung
 
@@ -122,13 +129,13 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die Regierung berät die Geschäfte in der Regel wie folgt:
 
-- a) Grossratsgeschäfte;
+- a)\* Kantonsratsgeschäfte;
 - b) allgemeine Regierungsgeschäfte;
 - c) departementale Regierungsgeschäfte.
 
 <sup>2</sup> Der Präsident achtet auf eine angemessene Abwechslung in der Reihenfolge der Departemente und der Staatskanzlei.
 
-<sup>3</sup> Grossratsgeschäfte und allgemeine Regierungsgeschäfte werden einzeln beraten. Departementale Regierungsgeschäfte gelten als beschlossen, wenn nicht Diskussion verlangt wird.
+<sup>3</sup> Geschäfte gelten als beschlossen, wenn nicht Diskussion verlangt wird.\*
 
 ###### Art. 13 b) Beizug einer Fachperson
 
@@ -184,15 +191,21 @@ als Verordnung:[^2]
 
 <sup>2</sup> Äusserungen einzelner Mitglieder oder einer Minderheit der Regierung werden nicht protokolliert.
 
+###### Art. 20a\* Aufzeichnungen
+
+<sup>1</sup> Die Staatskanzlei erstellt schriftliche Aufzeichnungen über die Beschlussfassung der Regierung. Die Aufzeichnungen dienen insbesondere der mit den Beratungen übereinstimmenden Ausfertigung der Beschlüsse.
+
+<sup>2</sup> Die Aufzeichnungen werden längstens sechs Monate aufbewahrt.
+
 ## (2.3.) 3. Nachbereitung
 
 ###### Art. 21 Beschlüsse a) Ausfertigung
 
-<sup>1</sup> Beschlüsse werden in der Regel durch Protokollauszug mitgeteilt.
+<sup>1</sup> Die Staatskanzlei nimmt den Protokolleintrag vor und fertigt Protokollauszüge aus.\*
 
-<sup>2</sup> Im Verkehr mit ausserkantonalen Behörden und mit Privaten kann Briefform gewählt werden. Das Schreiben wird dem Protokolleintrag beigefügt.
+<sup>2</sup> Beschlüsse werden in der Regel durch Protokollauszug mitgeteilt. Im Verkehr mit ausserkantonalen Behörden und mit Privaten kann Briefform gewählt werden.\*
 
-<sup>3</sup> Die Staatskanzlei fertigt Protokolleinträge, Protokollauszüge und Schreiben der Regierung aus.
+<sup>3</sup> …\*
 
 ###### Art. 22 b) Unterzeichnung
 
@@ -240,6 +253,18 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die Regierung kann ein Geschäft der Generalsekretäre-Konferenz zur Vorberatung überweisen.
 
+###### Art. 27a\* Stellungnahme zu Abstimmungsvorlagen des Bundes
+
+<sup>1</sup> Ein Mitglied kann zu einer Abstimmungsvorlage des Bundes öffentlich Stellung nehmen, wenn:
+
+- a) die Stellungnahme der Abstimmungsempfehlung der Regierung entspricht;
+- b) die Regierung keine Abstimmungsempfehlung beschlossen hat;
+- c) die Regierung eine Abstimmungsempfehlung beschlossen hat und eine davon abweichende Stellungnahme genehmigt.
+
+###### Art. 27b\* Einsitznahme in einem Initiativ- oder Abstimmungskomitee
+
+<sup>1</sup> Ein Mitglied kann in einem Initiativ- oder Abstimmungskomitee zu Angelegenheiten des Bundes Einsitz nehmen, wenn es die Regierung vorgängig darüber orientiert und die Regierung die Einsitznahme nicht ablehnt.
+
 ###### Art. 28 Weisungen
 
 <sup>1</sup> Die Regierung erlässt Weisungen insbesondere über:
@@ -263,7 +288,26 @@ nGS 32–38
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 32–38 | 05.05.1997 | 01.07.1997 |
+| Art. 2 | Artikeltitel geändert | 2014-052 | 01.07.2014 | 01.10.2014 |
+| Art. 2, Abs. 1 | geändert | 2014-052 | 01.07.2014 | 01.10.2014 |
+| Art. 2, Abs. 1, a) | geändert | 2014-052 | 01.07.2014 | 01.10.2014 |
+| Art. 2, Abs. 1, b) | geändert | 2014-052 | 01.07.2014 | 01.10.2014 |
+| Art. 2, Abs. 1, c) | eingefügt | 2014-052 | 01.07.2014 | 01.10.2014 |
+| Art. 2, Abs. 1, d) | eingefügt | 2014-052 | 01.07.2014 | 01.10.2014 |
+| Art. 2, Abs. 2 | eingefügt | 2014-052 | 01.07.2014 | 01.10.2014 |
+| Art. 5, Abs. 3 | geändert | 2014-052 | 01.07.2014 | 01.10.2014 |
+| Art. 5, Abs. 3, a) | eingefügt | 2014-052 | 01.07.2014 | 01.10.2014 |
+| Art. 5, Abs. 3, b) | eingefügt | 2014-052 | 01.07.2014 | 01.10.2014 |
 | Art. 8 | geändert | 44–100 | 25.08.2009 | *keine Angabe* |
+| Art. 9, Abs. 2 | geändert | 2014-052 | 01.07.2014 | 01.10.2014 |
+| Art. 12, Abs. 1, a) | geändert | 2014-052 | 01.07.2014 | 01.10.2014 |
+| Art. 12, Abs. 3 | geändert | 2014-052 | 01.07.2014 | 01.10.2014 |
+| Art. 20a | eingefügt | 2014-052 | 01.07.2014 | 01.10.2014 |
+| Art. 21, Abs. 1 | geändert | 2014-052 | 01.07.2014 | 01.10.2014 |
+| Art. 21, Abs. 2 | geändert | 2014-052 | 01.07.2014 | 01.10.2014 |
+| Art. 21, Abs. 3 | aufgehoben | 2014-052 | 01.07.2014 | 01.10.2014 |
+| Art. 27a | eingefügt | 2014-052 | 01.07.2014 | 01.10.2014 |
+| Art. 27b | eingefügt | 2014-052 | 01.07.2014 | 01.10.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -271,6 +315,25 @@ nGS 32–38
 |---|---|---|---|---|
 | 05.05.1997 | 01.07.1997 | Erlass | Grunderlass | 32–38 |
 | 25.08.2009 | *keine Angabe* | Art. 8 | geändert | 44–100 |
+| 01.07.2014 | 01.10.2014 | Art. 2 | Artikeltitel geändert | 2014-052 |
+| 01.07.2014 | 01.10.2014 | Art. 2, Abs. 1 | geändert | 2014-052 |
+| 01.07.2014 | 01.10.2014 | Art. 2, Abs. 1, a) | geändert | 2014-052 |
+| 01.07.2014 | 01.10.2014 | Art. 2, Abs. 1, b) | geändert | 2014-052 |
+| 01.07.2014 | 01.10.2014 | Art. 2, Abs. 1, c) | eingefügt | 2014-052 |
+| 01.07.2014 | 01.10.2014 | Art. 2, Abs. 1, d) | eingefügt | 2014-052 |
+| 01.07.2014 | 01.10.2014 | Art. 2, Abs. 2 | eingefügt | 2014-052 |
+| 01.07.2014 | 01.10.2014 | Art. 5, Abs. 3 | geändert | 2014-052 |
+| 01.07.2014 | 01.10.2014 | Art. 5, Abs. 3, a) | eingefügt | 2014-052 |
+| 01.07.2014 | 01.10.2014 | Art. 5, Abs. 3, b) | eingefügt | 2014-052 |
+| 01.07.2014 | 01.10.2014 | Art. 9, Abs. 2 | geändert | 2014-052 |
+| 01.07.2014 | 01.10.2014 | Art. 12, Abs. 1, a) | geändert | 2014-052 |
+| 01.07.2014 | 01.10.2014 | Art. 12, Abs. 3 | geändert | 2014-052 |
+| 01.07.2014 | 01.10.2014 | Art. 20a | eingefügt | 2014-052 |
+| 01.07.2014 | 01.10.2014 | Art. 21, Abs. 1 | geändert | 2014-052 |
+| 01.07.2014 | 01.10.2014 | Art. 21, Abs. 2 | geändert | 2014-052 |
+| 01.07.2014 | 01.10.2014 | Art. 21, Abs. 3 | aufgehoben | 2014-052 |
+| 01.07.2014 | 01.10.2014 | Art. 27a | eingefügt | 2014-052 |
+| 01.07.2014 | 01.10.2014 | Art. 27b | eingefügt | 2014-052 |
 
 [^1]: sGS 140.1.
 [^2]: Abgekürzt GeschO. In Vollzug ab 1. Juli 1997.
