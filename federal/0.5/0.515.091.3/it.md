@@ -4,14 +4,13 @@ sr: "0.515.091.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/565"
 title: "Emendamento del 21 dicembre 2001 all'articolo 1 della Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato"
 lang: "it"
-version: "2013-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20130417/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20130417-it-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20141001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.515.091.3
+Traduzione1
 
 Emendamento all’articolo 1 della Convenzione
 del 10 ottobre 1980
@@ -23,7 +22,7 @@ Approvato dall’Assemblea federale il 15 dicembre 20032
 Ratificato con strumenti depositati dalla Svizzera il 19 gennaio 2004
 Entrato in vigore per la Svizzera il 19 luglio 2004
 
-(Stato 17 aprile 2013)
+(Stato 1° ottobre 2014)
 
 Durante la loro seconda Conferenza d’esame, svoltasi dall’11 al 21 dicembre 2001,
 gli Stati Parte alla Convenzione hanno deciso di modificare come segue l’articolo 1
@@ -43,12 +42,10 @@ disordini interni, quali sommosse, atti di violenza isolati e sporadici e altri 
 carattere analogo, che non sono conflitti armati.
 3. Nel caso di conflitti armati che non hanno un carattere internazionale e si verificano sul territorio di una delle Alte Parti contraenti, ogni parte del conflitto è tenuta
 ad applicare i divieti e le restrizioni previsti dalla presente Convenzione e dai Protocolli allegati.
-4. La presente Convenzione o i Protocolli allegati non sono invocati per minacciare
-la sovranità di uno Stato o la responsabilità del Governo di mantenere o di ristabilire,
+
 RU 2004 3953; FF 2003 3045
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nelll’ediz. franc. della
-presente Raccolta.
+Dall’originale francese.
 2
 RU 2004 3951
 3
@@ -62,8 +59,10 @@ RS 0.518.521
 
 0.515.091.3
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
+4. La presente Convenzione o i Protocolli allegati non sono invocati per minacciare
+la sovranità di uno Stato o la responsabilità del Governo di mantenere o di ristabilire,
 con tutti i mezzi legittimi, l’ordine pubblico nello Stato o di difendere l’unità nazionale o l’integrità territoriale dello Stato.
 5. La presente Convenzione o i Protocolli allegati non sono invocati per giustificare
 un intervento, diretto o indiretto, per qualunque ragione, in un conflitto armato o
@@ -80,12 +79,13 @@ di modificarli.
 
 2
 
+Divieto o limitazione dell’impiego di talune armi classiche
+che possono essere ritenute capaci di causare effetti traumatici eccessivi
+o di colpire in modo indiscriminato. Em. dell’art. 1 della Conv. del 10 ott.1980
+
 0.515.091.3
 
-Divieto e limitazione dell’impiego di talune armi classiche.
-Emendamento dell’art. 1 della Conv. del 10 ott.1980
-
-Campo d’applicazione il 17 aprile 20136
+Campo d’applicazione il 1° ottobre 20146
 Stati partecipanti
 
 Ratifica
@@ -97,6 +97,7 @@ Albania
 Argentina
 Australia
 Austria
+Bangladesh
 Belarus
 Belgio
 Bosnia e Erzegovina
@@ -133,6 +134,7 @@ Guinea-Bissau
 25 febbraio
 3 dicembre
 25 settembre
+26 settembre
 27 marzo
 12 febbraio
 17 marzo
@@ -173,6 +175,7 @@ Entrata in vigore
 2004 A
 2002
 2003
+2013 A
 2008
 2004
 2008 A
@@ -209,6 +212,7 @@ Entrata in vigore
 25 agosto
 18 maggio
 18 maggio
+26 marzo
 27 settembre
 12 agosto
 17 settembre
@@ -245,6 +249,7 @@ Entrata in vigore
 2004
 2004
 2004
+2014
 2008
 2004
 2008
@@ -277,7 +282,7 @@ Entrata in vigore
 2009
 2009
 
-RU 2004 3953, 2006 815, 2007 3753, 2008 663, 2009 3879, 2013 1273.
+RU 2004 3953, 2006 815, 2007 3753, 2008 663, 2009 3879, 2013 1273 e 2014 3283.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -285,7 +290,7 @@ DFAE (www.dfae.admin.ch/trattati).
 
 0.515.091.3
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Stati partecipanti
 
@@ -295,9 +300,11 @@ Dichiarazione di
 successione (S)
 
 India
+Iraq
 Irlanda
 Islanda
 Italia
+Kuwait
 Lettonia
 Liberia
 Liechtenstein
@@ -313,6 +320,8 @@ Niger
 Norvegia
 Nuova Zelanda
 Paesi Bassia
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Panama
 Paraguay
 Perù
@@ -333,13 +342,13 @@ Sudafrica
 Svezia
 Svizzera
 Tunisia
-Turchia
-Ucraina
 
 18 maggio
+24 settembre
 8 novembre
 22 agosto
 1° settembre
+24 maggio
 23 aprile
 16 settembre
 18 giugno
@@ -355,6 +364,74 @@ Ucraina
 18 novembre
 21 agosto
 19 maggio
+
+2005 A
+2014
+2006
+2008
+2004
+2013 A
+2003 A
+2005 A
+2004
+2003
+2005
+2007 A
+2004 A
+2003
+2005 A
+2006 S
+2007
+2007
+2003
+2007
+2004
+
+18 novembre
+24 marzo
+8 maggio
+22 febbraio
+1° marzo
+24 novembre
+18 maggio
+16 marzo
+18 dicembre
+18 maggio
+13 dicembre
+11 gennaio
+24 marzo
+18 maggio
+5 luglio
+3 giugno
+6 marzo
+18 marzo
+18 maggio
+21 febbraio
+19 novembre
+
+2005
+2015
+2007
+2009
+2005
+2013
+2004
+2006
+2004
+2004
+2005
+2008
+2005
+2004
+2005
+2006
+2008
+2008
+2004
+2008
+2004
+
+28 aprile
 16 agosto
 3 dicembre
 14 febbraio
@@ -375,32 +452,8 @@ Ucraina
 3 dicembre
 19 gennaio
 11 marzo
-2 marzo
-29 giugno
 
-4
-
-Entrata in vigore
-
-2005 A
-2006
-2008
-2004
-2003 A
-2005 A
-2004
-2003
-2005
-2007 A
-2004 A
-2003
-2005 A
-2006 S
-2007
-2007
-2003
-2007
-2004
+2014
 2004 A
 2008 A
 2005
@@ -421,28 +474,8 @@ Entrata in vigore
 2002
 2004
 2009 A
-2005
-2005
 
-18 novembre
-8 maggio
-22 febbraio
-1° marzo
-18 maggio
-16 marzo
-18 dicembre
-18 maggio
-13 dicembre
-11 gennaio
-24 marzo
-18 maggio
-5 luglio
-3 giugno
-6 marzo
-18 marzo
-18 maggio
-21 febbraio
-19 novembre
+28 aprile
 16 febbraio
 3 giugno
 14 agosto
@@ -463,28 +496,8 @@ Entrata in vigore
 18 maggio
 19 luglio
 11 settembre
-2 settembre
-29 dicembre
 
-2005
-2007
-2009
-2005
-2004
-2006
-2004
-2004
-2005
-2008
-2005
-2004
-2005
-2006
-2008
-2008
-2004
-2008
-2004
+2014
 2005
 2009
 2005
@@ -505,13 +518,14 @@ Entrata in vigore
 2004
 2004
 2009
-2005
-2005
 
-0.515.091.3
+4
 
-Divieto e limitazione dell’impiego di talune armi classiche.
-Emendamento dell’art. 1 della Conv. del 10 ott.1980
+Entrata in vigore
+
+Divieto o limitazione dell’impiego di talune armi classiche
+che possono essere ritenute capaci di causare effetti traumatici eccessivi
+o di colpire in modo indiscriminato. Em. dell’art. 1 della Conv. del 10 ott.1980
 
 Stati partecipanti
 
@@ -520,22 +534,39 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Turchia
+Ucraina
 Ungheria
 Uruguay
+Zambia
 
+2 marzo
+29 giugno
 27 dicembre
 7 agosto
+25 settembre
+
+0.515.091.3
 
 Entrata in vigore
 
+2005
+2005
 2002
 2007 A
+2013 A
 
+2 settembre
+29 dicembre
 18 maggio
 7 febbraio
+25 marzo
 
+2005
+2005
 2004
 2008
+2014
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in francese e in inglese
@@ -551,4 +582,4 @@ a L’emendamento s’applica al Regno in Europa.
 
 6
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
