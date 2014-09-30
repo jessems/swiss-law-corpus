@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/602"
 title: "Ordonnance du DFI du 4 septembre 2013 sur le contrôle de la circulation des espèces de faune et de flore protégées (Ordonnance sur les contrôles CITES)"
 lang: "fr"
-version: "2014-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20140201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-602-20140201-fr-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-602-20141001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et de flore protégées
 453.1
 
 (Ordonnance sur les contrôles CITES)
-du 4 septembre 2013 (Etat le 1er février 2014)
+du 4 septembre 2013 (Etat le 1er octobre 2014)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 2, 9, al. 2, 10, al. 3, 11, al. 2 et 3, et 26, al. 1, let. b, et 5, de la loi
@@ -28,9 +28,11 @@ de flore protégées (OCITES)2,
 arrête:
 
 Section 1
-Art. 1
 
 Listes
+
+Art. 1
+
 Liste des spécimens à déclarer
 (art. 6, al. 1, LCITES et 5, al. 1, OCITES)
 
@@ -47,9 +49,11 @@ international des espèces de faune et de flore sauvages menacées d’extinctio
 énumérés à l’annexe 2.
 
 Section 2
-Art. 3
 
 Obligations et interdictions
+
+Art. 3
+
 Interdictions d’importer
 (art. 9, al. 2, LCITES)
 
@@ -178,9 +182,11 @@ Art. 8
 Les catégories de spécimens pour l’importation desquelles il est délivré des autorisations d’importation de longue durée sont inscrites à l’annexe 4.
 
 Section 4
-Art. 9
 
 Exceptions aux régimes de déclaration et d’autorisation
+
+Art. 9
+
 Quantités maximales admises
 (art. 22 OCITES)
 
@@ -374,8 +380,8 @@ anguille européenne (Anguilla anguilla)
 toutes les espèces d’esturgeons (Acipenseriformes) et païche
 (Arapaima gigas)
 
-Mise à jour selon le ch. I de l’O du DFI du 28 nov. 2013, en vigueur depuis le
-1er fév. 2014 (RO 2013 4453).
+Mise à jour selon le ch. I de l’O de l’OSAV du 28 nov. 2013, en vigueur depuis le
+1er fév. 2014 et les ch. 1.1 et 1.2 depuis le 1er oct. 2014 (RO 2013 4453).
 RS 0.453
 
 453.1
@@ -388,10 +394,11 @@ Désignation de la marchandise
 
 ex 0301.9980
 
-requin-marteau halicorne (Sphyrna lewini), requin-taupe commun (Lamna nasus), poisson Napoléon (Cheilinus undulatus),
-requin pèlerin (Cetorhinus maximus), poissons-scies (Pristidae
-spp.), requin baleine (Rhinocodon typus) et grand requin blanc
-(Carcharodon carcharias)
+requin-marteau halicorne (Sphyrna lewini), requin-marteau lisse
+(Sphyrna zygaena), grand requin-marteau (Sphyrna mokkarran),
+requin-taupe commun (Lamna nasus), raies manta (Manta spp.),
+poisson Napoléon (Cheilinus undulatus), requin pèlerin (Cetorhinus maximus), poissons-scies (Pristidae spp.), requin baleine
+(Rhinocodon typus), grand requin blanc (Carcharodon carcharias) et requin longimane (Carcharhinus longimanus).
 Tridacnidés (Tridacnidae spp.)
 strombes géants (Queen conch, Strombus gigas)
 coraux bleus, coraux rouges (Corallium elatius, C. japonicum,
@@ -423,9 +430,12 @@ viande d’espèces CITES
 ex 0302.7400; 0303.2600
 chair d’anguille européenne (Anguilla anguilla)
 ex 0302.8100; 0303.8100
-chair de requin-marteau halicorne (Sphyrna lewini), requintaupe commun (Lamna nasus), requin pèlerin (Cetorhinus
-maximus), requin baleine (Rhinocodon typus) et de grand requin
-blanc (Carcharodon carcharias)
+chair de: requin-marteau halicorne (Sphyrna lewini), requinmarteau lisse (Sphyrna zygaena), grand requin-marteau (Sphyrna mokkarran), requin-taupe commun (Lamna nasus), requin
+pèlerin (Cetorhinus maximus), requin baleine (Rhinocodon
+typus), grand requin blanc (Carcharodon carcharias) et de
+requin longimane (Carcharhinus longimanus).
+ex 0302.8200; 0303.8200
+Raies manta (Manta spp.)
 ex 0302.8910; 0303.8910
 chair de toutes les espèces d’esturgeons (Acipenseriformes) et de
 païche (Arapaima gigas)
@@ -440,11 +450,6 @@ ex 0304.4910; 0304.5910; chair de toutes les espèces d’esturgeons (Acipenseri
 0304.8910; 0305.3910; de païche (Arapaima gigas)
 0305.4910; 0305.5910;
 0305.6910
-ex 0304.4990; 0304.5990; chair de requin-marteau halicorne (Sphyrna lewini), requin0304.8990; 0305.3990; taupe commun (Lamna nasus), poisson Napoléon (Cheilinus
-0305.4990; 0305.5990; undulatus), requin pèlerin (Cetorhinus maximus), poissons-scies
-0305.6990
-(Pristidae spp.), requin baleine (Rhinocodon typus) et grand
-requin blanc (Carcharodon carcharias)
 
 7
 
@@ -456,28 +461,42 @@ Numéro du tarif douanier
 
 Désignation de la marchandise
 
-ex 0304.9980
+ex 0304.4990; 0304.5990;
+0304.8990; 0305.3990;
+0305.4990; 0305.5990;
+0305.6990
 
-chair de toutes les espèces d’esturgeons (Acipenseriformes), de
-païche (Arapaima gigas), de requin-marteau halicorne (Sphyrna
-lewini), de requin-taupe commun (Lamna nasus), de poisson
-Napoléon (Cheilinus undulatus), de requin pèlerin (Cetorhinus
-maximus), de poissons-scies (Pristidae spp.), de requin baleine
-(Rhincodon typus) et de grand requin blanc (Carcharodon
-carcharias)
-ailerons de: requin-marteau halicorne (Sphyrna lewini),
-requin-taupe commun (Lamna nasus), requin pèlerin (Cetorhinus maximus), requin baleine (Rhinocodon typus) et de grand
-requin blanc (Carcharodon carcharias)
+chair de: requin-marteau halicorne (Sphyrna lewini), requinmarteau lisse (Sphyrna zygaena), grand requin-marteau (Sphyrna mokkarran), requin-taupe commun (Lamna nasus), raies
+manta (Manta spp.), poisson Napoléon (Cheilinus undulatus),
+requin pèlerin (Cetorhinus maximus), poissons-scies (Pristidae
+spp.), requin baleine (Rhinocodon typus), grand requin blanc
+(Carcharodon carcharias) et requin longimane (Carcharhinus
+longimanus).
+chair de toutes les espèces d’esturgeons (Acipenseriformes),
+Arapaima gigas, requin-marteau halicorne (Sphyrna lewini),
+requin-marteau lisse (Sphyrna zygaena), grand requin-marteau
+(Sphyrna mokkarran), requin-taupe commun (Lamna nasus),
+raies manta (Manta spp.), poisson Napoléon (Cheilinus undulatus), requin pèlerin (Cetorhinus maximus), poissons-scies
+(Pristidae spp.), requin baleine (Rhinocodon typus), grand
+requin blanc (Carcharodon carcharias) et requin longimane
+(Carcharhinus longimanus).
+ailerons de: requin-marteau halicorne (Sphyrna lewini), requinmarteau lisse (Sphyrna zygaena), grand requin-marteau (Sphyrna mokarran), requin-taupe commun (Lamna nasus), requin
+pèlerin (Cetorhinus maximus), requin baleine (Rhinocodon
+typus), grand requin blanc (Carcharodon carcharias) et de
+requin longimane (Carcharhinus longimanus).
 têtes, queues, vessies natatoires et autres abats de poissons
-comestibles de: païche (Arapaima gigas), requin-marteau
-halicorne (Sphyrna lewini), anguille européenne (Anguilla
-anguilla), requin-taupe commun (Lamna nasus), poisson Napoléon (Cheilinus undulatus), requin pèlerin (Cetorhinus maximus),
-poissons-scies (Pristidae spp.), toutes les espèces d’esturgeons
-(Acipenseriformes), requin baleine (Rhincodon typus) et de
-grand requin blanc (Carcharodon carcharias)
+comestibles de: Arapaima gigas, requin-marteau halicorne
+(Sphyrna lewini), anguille d’Europe (Anguilla anguilla),
+requin-marteau lisse (Sphyrna zygaena), grand requin-marteau
+(Sphyrna mokarran), requin-taupe commun (Lamna nasus),
+raies manta (Manta spp.), poisson Napoléon (Cheilinus undulatus), requin pèlerin (Cetorhinus maximus), poissons-scies
+(Pristidae spp.), toutes les espèces d’esturgeons (Acipenseriformes), requin baleine (Rhinocodon typus), grand requin blanc
+(Carcharodon carcharias) et de requin longimane (Carcharhinus longimanus)
 Tridacnides (Tridacnidae spp.)
 strombes géants (Queen conch, Strombus gigas)
 œufs d’oiseaux sauvages
+
+ex 0304.9980
 
 ex 0305.7100
 
@@ -494,19 +513,31 @@ ex 2104.1000
 
 ex 3304.3000; 3304.9900
 
+8
+
 conserves de viande de strombes géants (Queen conch,
 Strombus gigas) et de crocodiles (Crocodylia spp.)
 caviar de toutes les espèces d’esturgeons (Acipenseriformes)
 strombes géants (Queen conch, Strombus gigas)
 soupe d’ailerons de: requin-marteau halicorne (Sphyrna lewini),
-requin-taupe commun (Lamna nasus), requin pèlerin (Cetorhinus maximus), requin baleine (Rhinocodon typus) et de grand
-requin blanc (Carcharodon carcharias)
+requin-marteau lisse (Sphyrna zygaena), grand requin-marteau
+(Sphyrna mokkarran), requin-taupe commun (Lamna nasus),
+requin pèlerin (Cetorhinus maximus), requin baleine (Rhinocodon typus), grand requin blanc (Carcharodon carcharias) et de
+requin longimane (Carcharhinus longimanus).
 produits contenant de l’extrait de caviar de toutes les espèces
 d’esturgeons (Acipenseriformes)
 
+453.1
+
+O sur les contrôles CITES
+
+Numéro du tarif douanier
+
+Désignation de la marchandise
+
 1.3 Autres produits d’origine animale
-peaux et autres parties d’oiseaux, brutes, à l’exclusion de celles
 ex 0505.9090
+peaux et autres parties d’oiseaux, brutes, à l’exclusion de celles
 de volailles domestiques et d’autruches africaines d’élevage
 ex 0507.1000
 ivoire, brut ou simplement préparé, y compris les poudres et
@@ -525,68 +556,60 @@ sangsues mortes, sperme d’animaux protégés (p. ex. sperme
 d’éléphants, sperme de rhinocéros)
 ex 1504.3010–3099
 graisses et huiles de baleine
+ex 1521.9010–9020
+blanc de baleine (spermaceti)
+ex 3001.2000
+échantillons de tissus d’espèces CITES
+ex 3001.9000
+venin de serpents d’espèces CITES (p. ex. de serpents à lunettes
+[Naja naja])
+ex 3002.1000; 3002.9000
+sang et fractions de sang d’espèces CITES
+produits contenant de l’extrait de caviar de toutes les espèces
+ex 3304.3000; 3304.9900
+d’esturgeons (Acipenseriformes)
+ex 4101; 4104
+peaux brutes et cuirs de bovins sauvages (Bovinae) et de chevaux sauvages (Equidae)
+ex 4103.2000; 4106.4000; cuirs et peaux de reptiles
+4113.3000
+ex 4103.3000;
+cuirs et peaux de pécaris
+4106.3100–3200;
+4113.2000
+ex 4103.9000
+cuirs et peaux d’autres animaux sauvages, à l’exclusion de ceux
+de chevreuils, de cerfs, d’élans et de rennes
+ex 4106.9100–9200
+cuirs d’éléphants, d’oiseaux ou d’amphibiens
+ex 4113.9000
+cuirs d’éléphants, d’oiseaux ou d’amphibiens
+ex 4114.2000
+cuirs d’éléphants, de pécaris, d’oiseaux, de reptiles ou
+d’amphibiens
+ex 4202.1100; 4202.2100; maroquinerie en cuirs d’éléphants, de pécaris, d’oiseaux,
+4202.3100; 4202.9100
+de reptiles ou d’amphibiens
+ex 4203.1000; 4203.2900; vêtements et accessoires en cuirs d’éléphants, de pécaris,
+4203.3000; 4203.4000
+d’oiseaux, de reptiles ou d’amphibiens
+ex 4301.6000–9000
+pelleteries brutes, à l’exclusion des pelleteries d’agneaux, de
+chèvres, de chevreaux, de lapins, de visons, de ratons laveurs,
+de chiens viverrins, de myopotames (ragondins), de rats musqués, de castors, de renards communs et de renards d’élevage
+(entre autres de renards polaires)
 
-8
+9
 
 453.1
 
-O sur les contrôles CITES
+Protection de la nature et du paysage
 
 Numéro du tarif douanier
 
 Désignation de la marchandise
 
-ex 1521.9010–9020
-ex 3001.2000
-ex 3001.9000
-
-blanc de baleine (spermaceti)
-échantillons de tissus d’espèces CITES
-venin de serpents d’espèces CITES (p. ex. de serpents à lunettes
-[Naja naja])
-sang et fractions de sang d’espèces CITES
-produits contenant de l’extrait de caviar de toutes les espèces
-d’esturgeons (Acipenseriformes)
-peaux brutes et cuirs de bovins sauvages (Bovinae) et de chevaux sauvages (Equidae)
-cuirs et peaux de reptiles
-
-ex 3002.1000; 3002.9000
-ex 3304.3000; 3304.9900
-ex 4101; 4104
-ex 4103.2000; 4106.4000;
-4113.3000
-ex 4103.3000;
-4106.3100–3200;
-4113.2000
-ex 4103.9000
-ex 4106.9100–9200
-ex 4113.9000
-ex 4114.2000
-ex 4202.1100; 4202.2100;
-4202.3100; 4202.9100
-ex 4203.1000; 4203.2900;
-4203.3000; 4203.4000
-ex 4301.6000–9000
-
 ex 4302.1900–3000
 
-ex 4303.1000
-
-cuirs et peaux de pécaris
-cuirs et peaux d’autres animaux sauvages, à l’exclusion de ceux
-de chevreuils, de cerfs, d’élans et de rennes
-cuirs d’éléphants, d’oiseaux ou d’amphibiens
-cuirs d’éléphants, d’oiseaux ou d’amphibiens
-cuirs d’éléphants, de pécaris, d’oiseaux, de reptiles ou
-d’amphibiens
-maroquinerie en cuirs d’éléphants, de pécaris, d’oiseaux,
-de reptiles ou d’amphibiens
-vêtements et accessoires en cuirs d’éléphants, de pécaris,
-d’oiseaux, de reptiles ou d’amphibiens
-pelleteries brutes, à l’exclusion des pelleteries d’agneaux, de
-chèvres, de chevreaux, de lapins, de visons, de ratons laveurs,
-de chiens viverrins, de myopotames (ragondins), de rats musqués, de castors, de renards communs et de renards d’élevage
-(entre autres de renards polaires)
 pelleteries tannées ou apprêtées, non assemblées ou assemblées, à
 l’exclusion de celles de moutons, d’agneaux, de chèvres, de
 chevreaux, de bovins, de veaux, de chevaux, de poulains, de
@@ -600,19 +623,6 @@ viverrins, de myopotames (ragondins), de rats musqués, de
 castors, de renards communs et de renards d’élevage (entre
 autres de renards polaires), de chevreuils, de cerfs, d’élans et
 de rennes
-
-9
-
-453.1
-
-Protection de la nature et du paysage
-
-Numéro du tarif douanier
-
-Désignation de la marchandise
-
-ex 4303.9000
-
 produits en fourrures (autres que vêtements ou accessoires
 de vêtements), à l’exclusion de celles de moutons, d’agneaux,
 de chèvres, de chevreaux, de veaux, de poulains, de lapins, de
@@ -622,6 +632,10 @@ d’élevage (entre autres de renards polaires), de chevreuils,
 de cerfs, d’élans et de rennes
 laine de vigogne, de guanaco, de l’antilope de Saiga ou
 de l’antilope du Tibet (shahtoosh)
+
+ex 4303.1000
+
+ex 4303.9000
 
 ex 5102.1900;
 5103.1000–2000;
@@ -652,15 +666,6 @@ ex 6403.1900–9993;
 6504.0000;
 6506.9910–9990
 ex 6602.0000
-ex 6603.2000–9000
-ex 6701.0000
-ex 7101.1000
-ex 7113.1100–2000;
-7114.1110;
-7117.1100–9000
-ex 8211; 8212.1000;
-8214.1000; 8215
-ex 9003.1900–9000
 
 10
 
@@ -669,6 +674,17 @@ de pécaris, d’oiseaux, de reptiles ou d’amphibiens, en pelleteries
 d’animaux protégés
 cannes, cannes-sièges, fouets ou articles similaires faits entièrement en ivoire ou en cuirs de reptiles ou en combinaison avec
 l’un de ces produits
+
+453.1
+
+O sur les contrôles CITES
+
+Numéro du tarif douanier
+
+Désignation de la marchandise
+
+ex 6603.2000–9000
+
 parties, garnitures et accessoires des articles du no 6602, faits
 entièrement en ivoire ou en cuirs de reptiles ou en combinaison
 avec l’un de ces produits
@@ -683,17 +699,6 @@ couverts et coutellerie en combinaison avec de l’ivoire,
 de la corne de rhinocéros ou de l’écaille de tortue
 montures de lunettes ou d’articles similaires et leurs parties,
 en écaille de tortue ou en combinaison avec cette matière
-
-453.1
-
-O sur les contrôles CITES
-
-Numéro du tarif douanier
-
-Désignation de la marchandise
-
-ex 9004.1000–9000
-
 lunettes et articles similaires, en écaille de tortue ou en combinaison avec cette matière
 produits de l’horlogerie en combinaison avec de l’écaille
 de tortue, de l’ivoire, du cuir de reptiles
@@ -717,6 +722,15 @@ parties de claviers en combinaison avec de l’ivoire ou de
 l’écaille de tortue
 armes en combinaison avec de l’ivoire ou de l’écaille de tortue
 
+ex 6701.0000
+ex 7101.1000
+ex 7113.1100–2000;
+7114.1110;
+7117.1100–9000
+ex 8211; 8212.1000;
+8214.1000; 8215
+ex 9003.1900–9000
+ex 9004.1000–9000
 ex 9101; 9102; 9103;
 9105.2100–9900
 ex 9113.1000; 9113.2000
@@ -736,18 +750,6 @@ ex 9401.6100; 9401.6900;
 ex 9504.2000
 ex 9504.9000
 9601.1000
-ex 9601.9090
-
-ex 9605.0000
-ex 9606.2900–3000
-ex 9608.1010; 9608.1090;
-9608.2000; 9608.3010:
-9608.3090; 9608.4090;
-9608.5090; 9608.9190;
-9608.9900
-ex 9611.0000
-ex 9613.2010; 9613.2090;
-9613.8020; 9613.8030
 
 sièges en combinaison avec des peaux ou des fourrures
 d’animaux d’espèces CITES (p. ex. le zèbre)
@@ -756,19 +758,6 @@ avec de l’ivoire
 table de jeu et pièces en ivoire ou en combinaison avec
 de l’ivoire
 ivoire travaillé
-véritables os de baleine, écaille de tortue, coraux bleus, coraux
-noirs, coraux durs, coraux rouges (Corallium elatius, C. japonicum, C. konjoi, C. secundum) et diverses autres espèces de
-coraux, travaillés, et articles en cette matière; bois, cornes et
-becs montés
-étuis en cuir d’éléphants, d’hippopotames, de pécaris, d’oiseaux,
-de reptiles ou d’amphibiens ou en combinaison avec de tels
-cuirs
-boutons en ivoire ou en écaille de tortue
-produits de papeterie en combinaison avec de l’ivoire, de
-l’écaille de tortue ou du cuir de reptiles et en plumes d’oiseaux
-sauvages
-tampons en combinaison avec de l’ivoire
-briquets et allumeurs en combinaison avec de l’ivoire
 
 11
 
@@ -780,8 +769,39 @@ Numéro du tarif douanier
 
 Désignation de la marchandise
 
-ex 9614.0010
+ex 9601.9090
 
+véritables os de baleine, écaille de tortue, coraux bleus, coraux
+noirs, coraux durs, coraux rouges (Corallium elatius, C. japonicum, C. konjoi, C. secundum) et diverses autres espèces de
+coraux, travaillés, et articles en cette matière; bois, cornes et
+becs montés
+étuis en cuir d’éléphants, d’hippopotames, de pécaris, d’oiseaux,
+de reptiles ou d’amphibiens ou en combinaison avec de tels
+cuirs
+boutons en ivoire ou en écaille de tortue
+produits de papeterie en combinaison avec de l’ivoire, de
+l’écaille de tortue ou du cuir de reptiles et en plumes d’oiseaux
+sauvages
+
+ex 9605.0000
+ex 9606.2900–3000
+ex 9608.1010; 9608.1090;
+9608.2000; 9608.3010:
+9608.3090; 9608.4090;
+9608.5090; 9608.9190;
+9608.9900
+ex 9611.0000
+ex 9613.2010; 9613.2090;
+9613.8020; 9613.8030
+ex 9614.0010
+ex 9615.1900
+ex 9701.9090
+ex 9703.0090
+ex 9705.0000
+ex 9706.0000
+
+tampons en combinaison avec de l’ivoire
+briquets et allumeurs en combinaison avec de l’ivoire
 pipes (incluant les têtes de pipes, les pointes de cigares et de
 cigarettes et leurs parties) en combinaison avec de l’ivoire
 peignes, barrettes et produits similaires en écaille de tortue ou
@@ -794,12 +814,6 @@ collections zoologiques ou spécimens de collections d’espèces
 CITES
 objets d’antiquité en combinaison avec des produits d’espèces
 CITES
-
-ex 9615.1900
-ex 9701.9090
-ex 9703.0090
-ex 9705.0000
-ex 9706.0000
 
 2 Plantes et produits d’origine végétale
 Numéro du tarif douanier
@@ -820,22 +834,33 @@ ex 0601.2099
 autres
 2.1.2 autres plantes vivantes (arbustes, arbrisseaux, racines autres que sous 0601) d’espèces
 inscrites aux annexes I à III CITES:
-boutures (non racinées) et greffons
 ex 0602.1000
+boutures (non racinées) et greffons
+
+12
+
+453.1
+
+O sur les contrôles CITES
+
+Numéro du tarif douanier
+
+Désignation de la marchandise
+
 ex 0602.9019
-autres
 ex 0602.9091
-autres, à racines nues
 ex 0602.9099
+
 autres
+autres, à racines nues
+autres
+
 2.1.3 Fleurs pour bouquets
 ex 0603.1310–1330
 
 2.1.4 Feuillages
 ex 0604.2021
 ex 0604.2090
-
-12
 
 spécimens d’espèces CITES, notamment les sabots de Vénus
 tropicaux, sauf les hybrides (Paphiopedilum spp., Phragmipedium spp.) et les spécimens reproduits artificiellement.
@@ -845,14 +870,6 @@ feuilles d’espèces CITES, notamment des fougères des arbres
 spp.), certains palmiers (Neodypsis decaryi, Chrysalidocarpus
 decipiens), cycadacées (p. ex. Cycas spp., Zamia spp., Bowenia
 spp., Encephalartos spp., Macrozamia spp., Dioon spp., Ceratozamia spp.)
-
-453.1
-
-O sur les contrôles CITES
-
-Numéro du tarif douanier
-
-Désignation de la marchandise
 
 2.2 Autres parties et produits de plantes
 2.2.1 Salep
@@ -878,7 +895,19 @@ ex 1211.2000
 racines de ginseng, entières ou en parties reconnaissables, non
 transformées (ginseng d’Amérique [Panax quinquefolius]
 et ginseng asiatique [Panax ginseng] d’origine russe)
+
+13
+
+453.1
+
+Protection de la nature et du paysage
+
+Numéro du tarif douanier
+
+Désignation de la marchandise
+
 ex 1211.9000
+
 plantes et parties de plantes de: prunier d’Afrique ou pygeum
 (Prunus africana), santal est-africain (Osyris lanceolata), bois
 d’agar ou bois d’aigle (Aquilaria spp. et Gyrinops spp.), aloès
@@ -900,20 +929,11 @@ Pedro (Trichocereus = Echinopsis pachanoi), racine de serpent
 (Rauvolfia serpentina), perce-neige (Galanthus spp.), agneau
 végétal (Cibotium barometz), dionée-attrape-mouche (Dionaea
 muscipula), cistanche des déserts (Cistanche deserticola)
-ex 1301.9080
 résine de gaïac (Guaiacum spp., Bulnesia sarmientoi),
 résine d’aloès du Cap (Aloe ferox, Aloe spp.; ne concerne pas
 Aloe vera = A. barbadensis)
 
-13
-
-453.1
-
-Numéro du tarif douanier
-
-Protection de la nature et du paysage
-
-Désignation de la marchandise
+ex 1301.9080
 
 2.3.2 Sucs et extraits végétaux
 ex 1302.1900
@@ -944,13 +964,6 @@ ex 3301.2980
 huile de bois d’agar ou de bois d’aigle (Aquilaria spp. et
 3302.1000-9000
 Gyrinops spp.)
-2.4 Bois et articles en bois
-2.4.1 Sciures, déchets de bois
-ex 4401.3100-3900
-santal est-africain (Osyris lanceolata), bois d’agar ou bois
-d’aigle (Aquilaria spp., Gyrinops spp.), gaïac ou lignum vitae
-ou palo santo (Guaiacum spp., Bulnesia sarmientoi), santal
-rouge ou padouk (Pterocarpus santalinus)
 
 14
 
@@ -962,6 +975,13 @@ Numéro du tarif douanier
 
 Désignation de la marchandise
 
+2.4 Bois et articles en bois
+2.4.1 Sciures, déchets de bois
+ex 4401.3100-3900
+santal est-africain (Osyris lanceolata), bois d’agar ou bois
+d’aigle (Aquilaria spp., Gyrinops spp.), gaïac ou lignum vitae
+ou palo santo (Guaiacum spp., Bulnesia sarmientoi), santal
+rouge ou padouk (Pterocarpus santalinus)
 2.4.2 Bois bruts, bois sciés, bois profilés, y compris frises à parquets, bois contreplaqués, bois
 plaqués, feuilles pour placage, cadres en bois pour tableaux, etc., ouvrages de menuiserie et
 pièces de charpente tels que fenêtres, portes et cadres, poteaux et poutres qui en font partie,
@@ -1002,23 +1022,16 @@ ex 4403.1010; 4403.1090
 ex 4417.0000
 ramin (Gonystylus spp.)
 2.4.4 Instruments de musique
-ex 9201.1000; 9201.2000
-pianos, notamment avec palissandre de Rio, bois de rose brésilien ou jacaranda (Dalbergia nigra) et avec de l’acajou du
+pianos, notamment avec palissandre de Rio, bois de rose brésiex 9201.1000; 9201.2000
+lien ou jacaranda (Dalbergia nigra) et avec de l’acajou du
 Mexique ou du Honduras (Swietenia humilis)
 ex 9202.1000; 9202.9000
 instruments à cordes, p. ex. guitares avec palissandre de Rio,
 bois de rose brésilien ou jacaranda (Dalbergia nigra)
-ex 9205.1000
 instruments à vent, tels que clarinettes avec du palissandre de
+ex 9205.1000
 Rio ou bois de rose brésilien ou jacaranda (Dalbergia nigra)
 9205.9010–9090
-ex 9206.0000
-instruments de musique à percussion, p. ex. castagnettes,
-marimbas et xylophones, avec du macacauba (Platymiscium
-pleiostachyum), du palissandre de Rio ou bois de rose brésilien
-ou jacaranda (Dalbergia nigra) ou avec du bois de cactées des
-forêts pluviales (Trichocereus = Echinopsis spp., Eulychnia
-spp.)
 
 15
 
@@ -1030,11 +1043,19 @@ Numéro du tarif douanier
 
 Désignation de la marchandise
 
-ex 9209.9200
+ex 9206.0000
 
+instruments de musique à percussion, p. ex. castagnettes,
+marimbas et xylophones, avec du macacauba (Platymiscium
+pleiostachyum), du palissandre de Rio ou bois de rose brésilien
+ou jacaranda (Dalbergia nigra) ou avec du bois de cactées des
+forêts pluviales (Trichocereus = Echinopsis spp., Eulychnia
+spp.)
 perches présciées en bois de pernambouc ou pau-Brasil ou
 Brazilwood (Caesalpinia echinata) pour la fabrication d’archets
 pour instruments à cordes
+
+ex 9209.9200
 
 2.4.5 Armes, parties et accessoires d’armes
 ex 9302.0000
@@ -1088,17 +1109,22 @@ ou bois de rose brésilien ou jacaranda (Dalbergia nigra)
 ex 9603.3010; 9603.3090
 balais, brosses et pinceaux à barbes avec monture en ramin
 (Gonystylus spp.)
-2.5 Pièces de collection
-ex 9705.0000
 
 16
-
-collections ou pièces de collections botaniques
-soumises à la CITES
 
 453.1
 
 O sur les contrôles CITES
+
+Numéro du tarif douanier
+
+2.5 Pièces de collection
+ex 9705.0000
+
+Désignation de la marchandise
+
+collections ou pièces de collections botaniques
+soumises à la CITES
 
 3 Espèces qui relèvent du chiffre 2.4.2
 Le chiffre 2.4.2 comprend les espèces suivantes:
@@ -1127,8 +1153,6 @@ Teak, teck d’Afrique, assamela
 Alerce, bois d’alerce, cyprès de
 Patagonie
 Almendro, Almendro de montaña
-
-Araucaria, pin des Andes
 
 Nom scientifique
 
@@ -1171,19 +1195,6 @@ III
 (Populations du
 Costa Rica et du
 Nicaragua)
-I
-
-Araucaria araucana
-(= A. imbricata, A. chilensis,
-A. dombeyi)
-
-Argentine Lignum Vitae: cf. Gaïac
-Assamela: cf. afrormosia
-Ayuque
-Balmea stormiae
-Black Rosewood: cf. bois de rose/rosewood
-
-I
 
 I
 
@@ -1191,15 +1202,9 @@ I
 
 453.1
 
-Nom commercial
-
-Bois de rose/rosewood/ Rosenholz
-Black rosewood, bois de rose
-noir, cocobolo, bois de rose
-nicaraguayen, nicaraguan rosewood, palissandre cocobolo
-Bois de rose de Panama, cocobolo
-
 Protection de la nature et du paysage
+
+Nom commercial
 
 Nom scientifique
 
@@ -1207,17 +1212,25 @@ Annexe CITES et
 populations
 concernées
 
+Araucaria, pin des Andes
+
+Araucaria araucana
+(= A. imbricata, A. chilensis,
+A. dombeyi)
+
+I
+
+Argentine Lignum Vitae: cf. Gaïac
+Assamela: cf. afrormosia
+Ayuque
+Balmea stormiae
+Black Rosewood: cf. bois de rose/rosewood
+Bois de rose/rosewood/ Rosenholz
 Dalbergia retusa
-
-II
-
-Dalbergia darienensis
-
-III
-(Population du
-Panama)
-II
-II
+Black rosewood, bois de rose
+noir, cocobolo, bois de rose nicaraguayen, nicaraguan rosewood,
+palissandre cocobolo
+Bois de rose de Panama, cocobolo Dalbergia darienensis
 
 Bois de rose
 Aniba rosaeodora
@@ -1242,27 +1255,26 @@ Pilgerodendron uviferum
 Cedrela: cf. cedro
 Cédrèle odorant: cf. cedro
 Cedro
-Cedro, Cedro Batata, Cedro
 Cedrela fissilis
-Blanco, Cedro Branco, Cedro
-Colorado, Cedro Misionero,
-Cedro Rosdao, Cedro Vermelho
-Cedro Bayo, Cedro Coya, Cedro
+Cedro, Cedro Batata, Cedro
+Blanco, Cedro Branco, Cedro Colorado, Cedro Misionero, Cedro
+Rosdao, Cedro Vermelho
 Cedrela lilloi
-De Altura, Cedro Del Cerro,
-Cedro De Tucumán, Cedro
-Peludo, Cedro Salteno, Cedro
-Vírgen
-Cedro, cedrela, acajou amer,
-Cedrela odorata
-cèdre des Andes, cèdre des Indes
-occidentales, cédrat, cèdre acajou,
-cèdre odorant, cédrèle
-
-Cocobolo: cf. bois de rose
+Cedro Bayo, Cedro Coya, Cedro
+De Altura, Cedro Del Cerro, Cedro De Tucumán, Cedro Peludo,
+Cedro Salteno, Cedro Vírgen
 
 18
 
+I
+
+II
+
+III
+(Population du
+Panama)
+II
+II
 II
 II
 
@@ -1276,6 +1288,27 @@ Bolivie)
 III
 (Population de la
 Bolivie)
+
+453.1
+
+O sur les contrôles CITES
+
+Nom commercial
+
+Cedro, cedrela, acajou amer, cèdre
+des Andes, cèdre des Indes occidentales, cédrat, cèdre acajou, cèdre odorant, cédrèle
+
+Cocobolo: cf. bois de rose
+Ebène
+
+Nom scientifique
+
+Annexe CITES et
+populations
+concernées
+
+Cedrela odorata
+
 III
 (Populations de la
 Bolivie, du
@@ -1284,21 +1317,12 @@ Colombie, du
 Guatemala ou du
 Pérou)
 
-453.1
-
-O sur les contrôles CITES
-
-Nom commercial
-
-Nom scientifique
-
-Annexe CITES et
-populations
-concernées
-
-Ebène
-
 Diospyros spp.
+
+II
+Population de
+Madagascar
+II
 
 Gaïac, bois de vie d’Argentine,
 Lignum Vitae, palo santo, Pockholz
@@ -1306,11 +1330,6 @@ Gaïacol, Palo santo, Lignum Vitae du
 Paraguay
 
 Guaiacum spp
-
-II
-Population de
-Madagascar
-II
 
 Gavilan
 
@@ -1364,23 +1383,12 @@ III
 (Population
 du Népal)
 
+II
+II
+
+II
+
 Mahagony: cf. acajou
-Nicaraguan Rosewood: cf. bois de rose/rosewood
-Padouk: cf. santal rouge
-Palissandres
-Palissandre
-Dalbergia spp.
-Palissandre du Honduras, bois de
-Dalbergia stevensonii
-rose du Honduras
-
-II
-II
-
-II
-
-II
-II
 
 19
 
@@ -1392,6 +1400,14 @@ Protection de la nature et du paysage
 
 Nom scientifique
 
+Nicaraguan Rosewood: cf. bois de rose/rosewood
+Padouk: cf. santal rouge
+Palissandres
+Palissandre
+Dalbergia spp.
+Palissandre du Honduras, bois de
+Dalbergia stevensonii
+rose du Honduras
 Palissandre de Rio, bois de rose
 Dalbergia nigra
 brésilien, jacaranda
@@ -1432,8 +1448,6 @@ Osyris lanceolata
 Sapin du Guatemala
 Abies guatemalensis
 Teck d’Afrique, African teak: cf. Afrormosia
-Tetracentron sinense
-Tetracentron sinense
 
 20
 
@@ -1441,6 +1455,8 @@ Annexe CITES et
 populations
 concernées
 
+II
+II
 I
 II
 
@@ -1460,16 +1476,37 @@ II
 II
 Population du
 Burundi,
-d’Ethiopie, du
-Kenya, du Rwanda et de Tanzanie
+d’Ethiopie,
+du Kenya, du
+Rwanda et de
+Tanzanie
 I
-III
-Population
-du Népal
 
 453.1
 
 O sur les contrôles CITES
+
+Nom commercial
+
+Nom scientifique
+
+Annexe CITES et
+populations
+concernées
+
+Tetracentron sinense
+
+Tetracentron sinense
+
+III
+Population
+du Népal
+
+21
+
+453.1
+
+Protection de la nature et du paysage
 
 Annexe 2
 (art. 2)
@@ -1527,13 +1564,13 @@ Ara de Spix
 3. Reptiles (Reptilia)
 Crocodylus siamensis
 
-Crocodile de Siam
+22
 
-21
+Crocodile de Siam
 
 453.1
 
-Protection de la nature et du paysage
+O sur les contrôles CITES
 
 Annexe 3
 (art. 3)
@@ -1576,8 +1613,6 @@ du)
 Laos
 
 13
-
-22
 
 Myrmecophila tibicinis
 Pandinus imperator
@@ -1624,9 +1659,11 @@ No 2012/059 (25 sept. 2012)
 Ces notifications peuvent être consultées sur le site internet du Secrétariat CITES:
 www.cites.org > Français > Documents > Notifications aux Parties.
 
+23
+
 453.1
 
-O sur les contrôles CITES
+Protection de la nature et du paysage
 
 Pays
 
@@ -1682,8 +1719,8 @@ Huso huso
 No 2013/013 (2 mai 2013)
 Balearica regulorum
 No 2013/013 (2 mai 2013)
-No 2012/059 (25 sept. 2012)
 Corucia zebrata
+No 2012/059 (25 sept. 2012)
 Ornithoptera urvillianus
 Ornithoptera victoriae
 toutes les importations, expor- No 2008/041 (3 juillet 2008)
@@ -1715,20 +1752,18 @@ Soudan
 Soudan du Sud
 Tanzanie
 
+24
+
 Notification
 
-23
-
 453.1
+
+O sur les contrôles CITES
 
 Pays
 
 Togo
 Viêtnam
-
-24
-
-Protection de la nature et du paysage
 
 Animal, plante, produit
 
@@ -1753,9 +1788,11 @@ No 2012/059 (25 sept. 2012)
 No 2013/013 (2 mai 2013)
 No 2013/013 (2 mai 2013)
 
+25
+
 453.1
 
-O sur les contrôles CITES
+Protection de la nature et du paysage
 
 Annexe 4
 (art. 8)
@@ -1764,6 +1801,8 @@ Catégories de spécimens pour l’importation desquelles
 il est délivré des autorisations d’importation de longue durée
 
 14
+
+26
 
 1.
 
@@ -1790,20 +1829,14 @@ Strombus gigas) inscrits aux annexes II et III CITES.
 
 RS 0.453
 
-25
+O sur les contrôles CITES
 
 453.1
-
-Protection de la nature et du paysage
-
 Annexe 5
 (art. 11)
 
 Etats dont l’organe de gestion de la CITES peut accéder en ligne
 au système d’information
-
-26
-
 1.
 
 France
@@ -1815,3 +1848,11 @@ République tchèque
 3.
 
 Royaume-Uni
+
+27
+
+453.1
+
+28
+
+Protection de la nature et du paysage
