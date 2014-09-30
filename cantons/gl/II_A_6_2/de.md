@@ -3,19 +3,19 @@ jurisdiction: "GL"
 number: "II A/6/2"
 title: "Personalverordnung"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/38183/de"
+version: "2014-10-01"
+source: "https://www.lexfind.ch/tolv/38185/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7508"
 format: "pdf"
 ---
 
 II A/6/2
 Personalverordnung
-Vom 12. Dezember 2006 (Stand 1. Juli 2014)
+Vom 12. Dezember 2006 (Stand 1. Oktober 2014)
 
 Der Regierungsrat,
-gestützt auf die Artikel 10, 19, 20, 24, 29 und 56 des Personalgesetzes vom
-1. Juli 20021),
+gestützt auf die Artikel 10, 19, 20, 24, 28, 29 und 56 des Personalgesetzes
+vom 1. Juli 20021), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -360,12 +360,23 @@ der Anstellung nicht beeinträchtigen.
 Über solche Nebenbeschäftigungen haben die Mitarbeiterinnen und Mitarbeiter dem oder der Vorgesetzten auf Nachfrage aus begründetem Anlass
 insoweit Auskunft zu geben, als es um eine mögliche Beeinträchtigung der
 Aufgabenerfüllung geht.
+Art. 15d * Unvereinbarkeit mit dem Landratsamt
+1
+
+Nebst den in Artikel 28 Absatz 1 des Personalgesetzes aufgeführten Angestellten dürfen dem Landrat die folgenden Angestellten der Staatskanzlei
+nicht angehören:
+a.
+die juristischen Mitarbeiterinnen und Mitarbeiter des Rechtsdienstes;
+b.
+die Sekretärin oder der Sekretär des Landrates.
 
 4. Zusätzliche Entschädigungen, Spesen
 Art. 16 *
+6
 
 ……
 
+II A/6/2
 Art. 17 *
 
 ……
@@ -378,9 +389,6 @@ Art. 19 *
 
 ……
 
-6
-
-II A/6/2
 Art. 20 *
 
 ……
@@ -424,6 +432,9 @@ Monats ausgerichtet.
 3
 Bei wechselndem Beschäftigungsgrad ist für die Berechnung der in den
 letzten sechs Monaten bezogene Lohn massgebend.
+7
+
+II A/6/2
 Art. 24
 
 Lohnfortzahlung bei Mutterschaft
@@ -436,11 +447,7 @@ a.
 vom ersten bis zum Ende des zwölften Dienstmonats zehn Wochen;
 b.
 ab dem zweiten Dienstjahr 14 Wochen.
-7
-
-II A/6/2
 2
-
 Für die restliche Anspruchsdauer einer Entschädigung gemäss Erwerbsersatzgesetz gelangt 80 Prozent des Gehalts zur Auszahlung.
 Art. 25
 
@@ -484,16 +491,7 @@ Arbeitstage;
 d.
 ab dem Kalenderjahr, in dem das 60. Lebensjahr erfüllt wird, 30
 Arbeitstage.
-Art. 27
 
-Bezug der Ferien
-
-1
-
-Der Bezug der Ferien ist mit der vorgesetzten Stelle abzusprechen. Die Fe rien sind derart anzusetzen, dass die Arbeit bzw. der Betrieb nicht beeinträchtigt wird, wobei auf die Wünsche der Mitarbeitenden nach Möglichkeit
-Rücksicht zu nehmen ist.
-2
-Die Ferien sollen vorab der Erholung dienen. Sie sind grundsätzlich in ganzen Wochen zu beziehen.
 1)
 
 8
@@ -501,8 +499,17 @@ Die Ferien sollen vorab der Erholung dienen. Sie sind grundsätzlich in ganzen W
 Ab 2014: 25 Arbeitstage, vgl. SBE XII/5
 
 II A/6/2
-3
+Art. 27
 
+Bezug der Ferien
+
+1
+
+Der Bezug der Ferien ist mit der vorgesetzten Stelle abzusprechen. Die Ferien sind derart anzusetzen, dass die Arbeit bzw. der Betrieb nicht beeinträchtigt wird, wobei auf die Wünsche der Mitarbeitenden nach Möglichkeit
+Rücksicht zu nehmen ist.
+2
+Die Ferien sollen vorab der Erholung dienen. Sie sind grundsätzlich in ganzen Wochen zu beziehen.
+3
 Die Ferien sollen im Kalenderjahr, in dem sie anfallen, bezogen werden. Ist
 dies aus zwingenden Gründen nicht möglich, können sie im Einverständnis
 mit der vorgesetzten Stelle in den ersten drei Monaten des folgenden Jahres
@@ -543,6 +550,10 @@ Staatsdienst nicht mehr bezogen werden können. Endet das Arbeitsverhältnis inf
 2
 Der Ferienanspruch ist mit der Lohnzahlung bei Krankheit oder Unfall vollumfänglich abgegolten, wenn im Anschluss an die Lohnfortzahlung das
 Arbeitsverhältnis aus diesen Gründen endet.
+
+9
+
+II A/6/2
 Art. 30
 
 Bezahlter Urlaub
@@ -564,13 +575,13 @@ Todesfall des Ehegatten, eines Kindes oder der Eltern:
 3 Tage
 e.
 Todesfall in der Verwandtschaft oder nahestehender Person: bis 1 Tag
-9
-
-II A/6/2
+f.
 Wohnungswechsel in ungekündigtem Arbeitsverhältnis:
 1 Tag
+g.
 Ausübung öffentlicher Ämter:
 bis 10 Tage pro Jahr
+h.
 anerkannte Leiterkurse im Rahmen von «Jugend und Sport»: bis 5 Tage
 pro Jahr
 i.
@@ -585,10 +596,6 @@ zuständige Behörde die Gewährung eines weitergehenden bezahlten Urlaubs bewil
 3
 Die Gewährung eines weitergehenden bezahlten Urlaubs kann mit der Ver einbarung einer Verpflichtungsdauer gemäss Artikel 39 dieser Verordnung
 verbunden werden.
-f.
-g.
-h.
-
 Art. 31
 
 Feiertage
@@ -603,16 +610,18 @@ Neben den Samstagen sind überdies die nachstehenden Tage arbeitsfrei:
 3
 Feiertage sowie arbeitsfreie Tage können nicht zu einem späteren Zeitpunkt nachbezogen werden.
 Art. 32
+1
 
 Unbezahlter Urlaub
-
-1
 
 Die Gewährung eines unbezahlten Urlaubs kann die für personalrechtliche
 Entscheide zuständige Behörde bewilligen.
 2
 Durch den unbezahlten Urlaub erfährt das Arbeitsverhältnis keinen Unterbruch. Während der Dauer eines unbezahlten Urlaubes ruhen die gegenseitigen Pflichten aus dem Arbeitsverhältnis.
 
+10
+
+II A/6/2
 7. Personalführung, Mitarbeitergespräch
 Art. 33
 
@@ -623,17 +632,14 @@ Personalführung
 Die Vorgesetzten nehmen ihre Führungsaufgaben im Rahmen der Personalführung wahr. Sie besitzen das dienstliche und fachliche Weisungsrecht
 gegenüber ihren Mitarbeiterinnen und Mitarbeitern.
 Art. 34
-1
 
 Mitarbeitergespräch
 
+1
+
 Das Mitarbeitergespräch dient der Standortbestimmung, der Aufgabenerfüllung, der Vereinbarung der Ziele, der Förderung der Zusammenarbeit und
 der beruflichen Entwicklung sowie der Beurteilung von Leistung und Verhalten. Bei Führungskräften ist zusätzlich die Führungsfähigkeit zu beurteilen.
-10
-
-II A/6/2
 2
-
 Ein Mitarbeitergespräch ist vor Beendigung der Probezeit und anschliessend vor jeder individuellen Lohnänderung oder mindestens ein Mal im Jahr
 zu führen.
 3
@@ -668,6 +674,9 @@ betroffenen Person schriftlich mitzuteilen.
 Nach Ablauf der Bewährungsfrist ist in einem neuerlichen Mitarbeitergespräch festzuhalten, ob der Arbeitsvertrag fortgesetzt oder eine Beendigung
 beantragt wird.
 
+11
+
+II A/6/2
 7a. Konflikte am Arbeitsplatz und Missstände in der Verwaltung *
 Art. 36a * Anlauf- und Meldestelle
 1
@@ -682,12 +691,7 @@ dem Departement Finanzen und Gesundheit zugeordnet.
 Sie erfüllt ihre Funktionen namentlich durch Beratung und Abgabe von
 Empfehlungen. Nicht in ihren Zuständigkeitsbereich fällt die Vornahme von
 tatsächlichen Abklärungen in der Verwaltung.
-
-11
-
-II A/6/2
 4
-
 Die Aufgaben werden auf der Grundlage einer Leistungsvereinbarung von
 einer durch den Regierungsrat bezeichneten Person wahrgenommen, die
 nicht in einem Anstellungsverhältnis zum Kanton steht. Sie führt die Mandate persönlich; vorbehalten bleibt die vom Regierungsrat bezeichnete Stellvertretung. Sie untersteht dem Amtsgeheimnis gemäss Artikel 320 des
@@ -712,6 +716,10 @@ Vorbehalten bleibt die Weiterbehandlung einer Meldung gemäss dem nachfolgenden 
 Bei kleineren Konflikten verweist die Anlaufstelle die Mitarbeitenden auf die
 Möglichkeit der Unterbreitung gemäss Absatz 1. In den übrigen Fällen würdigt sie auf Wunsch des oder der Mitarbeitenden die Meldung zuhanden der
 personalrechtlich zuständigen Stelle und begleitet sie oder ihn beim weiteren Vorgehen.
+
+12
+
+II A/6/2
 Art. 36c * Meldung von Missständen in der Verwaltung (Meldestelle)
 1
 
@@ -726,12 +734,7 @@ auf entsprechende Meldungen nicht angemessen reagiert haben.
 2
 Ein Missstand liegt namentlich vor, wenn im Rahmen der Amtsausübung
 gesetzliche Vorgaben systematisch missachtet, in unberechtigter Weise private Interessen verfolgt oder vorgeschriebene Sicherheits- oder Kontrollmechanismen nicht eingehalten werden.
-
-12
-
-II A/6/2
 3
-
 Die Meldestelle behandelt die Meldungen vertraulich. Sie gibt den Namen
 der meldenden Person ohne deren Einverständnis nicht bekannt. Vorbehalten bleibt die Bekanntgabe zuhanden der vorgesetzten Stelle bei offensichtlich missbräuchlichen Meldungen.
 4
@@ -762,6 +765,10 @@ bedarf der Bewilligung durch die vorgesetzte Stelle.
 Bei Besuch von Weiterbildungsveranstaltungen, die auch im Interesse des
 Arbeitgebers sind, wird die effektiv benötigte Zeit (im Maximum 8,4 Stunden
 pro Tag) als Arbeitszeit angerechnet.
+
+13
+
+II A/6/2
 Art. 38
 
 Kostenübernahme
@@ -783,20 +790,6 @@ privaten Interesse der Mitarbeiterin oder des Mitarbeiters.
 Die Übernahme der Kosten wird nach folgendem Schema berechnet:
 Kosten
 Kurskosten
-
-Interessengrad 1
-bis zu 100%
-
-Interessengrad 2
-bis zu 50%
-
-Interessengrad 3
--
-
-13
-
-II A/6/2
-Kosten
 Kosten für Reise,
 Verpflegung und
 Unterkunft
@@ -805,8 +798,10 @@ Lohnzahlung
 
 Interessengrad 1
 bis zu 100%
+bis zu 100%
 
 Interessengrad 2
+bis zu 50%
 bis zu 50%
 
 Interessengrad 3
@@ -844,10 +839,9 @@ Ausbildungsvereinbarung
 Entsteht eine Verpflichtungsdauer, sind die Einzelheiten der Weiterbildung,
 die Gewährung von Urlaub, die Kostenbeteilung sowie eine allfällige Rückzahlungspflicht in einer Ausbildungsvereinbarung zu regeln.
 Art. 41
+1
 
 Rückzahlungspflicht
-
-1
 
 Wird das Arbeitsverhältnis vor Ablauf der Verpflichtungsdauer seitens des
 Arbeitnehmers aufgelöst, besteht eine Rückzahlungspflicht.
@@ -855,7 +849,11 @@ Arbeitnehmers aufgelöst, besteht eine Rückzahlungspflicht.
 Der rückzahlbare Betrag entspricht den Leistungen des Arbeitgebers (ohne
 Lohnanteil für die entgangene Arbeitszeit) und wird unter Berücksichtigung
 der Verpflichtungsdauer anteilsmässig reduziert.
+14
+
+II A/6/2
 3
+
 Wird die Weiterbildungsveranstaltung abgebrochen oder nicht erfolgreich
 abgeschlossen, kann der Arbeitgeber die geleisteten Kosten zurückfordern,
 sofern keine stichhaltigen Gründe vorliegen.
@@ -864,15 +862,12 @@ Die Rückzahlung kann mit Lohnguthaben verrechnet werden.
 
 9. Beendigung der Arbeitsverhältnisse
 Art. 42
-1
 
 Beendigung
 
+1
+
 Wird die Beendigung eines Arbeitsverhältnisses verfügt, ist der Mitarbeiterin oder dem Mitarbeiter vorgängig das rechtliche Gehör zu gewähren.
-
-14
-
-II A/6/2
 Art. 43
 
 Kündigungsfristen und -termine
@@ -918,8 +913,13 @@ das Reglement vom 21. Februar 1994 über die Entschädigung von
 Überstundenarbeit;
 e.
 das Reglement vom 14. November 1989 über die dienstliche Benützung privater Motorfahrzeuge;
-f.
+15
+
+II A/6/2
 das Reglement vom 14. November 1989 über die Anstellungsbedingungen der von den Direktionsvorstehern direkt angestellten Mitarbeiter.
+
+f.
+
 Art. 46
 1
 
@@ -927,7 +927,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-15
+16
 
 II A/6/2
 
@@ -1162,7 +1162,27 @@ eingefügt
 
 SBE 2014 19
 
-16
+16.09.2014
+
+01.10.2014
+
+Ingress
+
+geändert
+
+SBE 2014 62
+
+16.09.2014
+
+01.10.2014
+
+Art. 15d
+
+eingefügt
+
+SBE 2014 62
+
+17
 
 II A/6/2
 
@@ -1176,6 +1196,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Ingress
+
+16.09.2014
+
+01.10.2014
+
+geändert
+
+SBE 2014 62
 
 Art. 9 Abs. 1
 
@@ -1236,6 +1266,16 @@ Art. 15c
 eingefügt
 
 SBE 2014 19
+
+Art. 15d
+
+16.09.2014
+
+01.10.2014
+
+eingefügt
+
+SBE 2014 62
 
 Art. 16
 
@@ -1397,4 +1437,4 @@ geändert
 
 SBE XII/5
 
-17
+18
