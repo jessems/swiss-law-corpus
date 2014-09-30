@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.01"
 title: "Steuerverordnung Nr. 1: Organisation des kantonalen Steuerwesens für die Veranlagung der Haupt- und Nebensteuern des Staates und der direkten Bundessteuer"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/75167/de"
+version: "2014-10-01"
+source: "https://www.lexfind.ch/tolv/245994/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14941"
 format: "pdf"
 ---
@@ -15,10 +15,11 @@ des kantonalen Steuerwesens für die
 Veranlagung der Haupt- und
 Nebensteuern des Staates und der
 direkten Bundessteuer
-Vom 28. März 1995 (Stand 1. Januar 2008)
+Vom 28. März 1995 (Stand 1. Oktober 2014)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf die §§ 118-124 und 264 des Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember 19851)
+gestützt auf die §§ 118-124 und 264 des Gesetzes über die Staats- und
+Gemeindesteuern vom 1. Dezember 19851)
 beschliesst:
 
 1. Das kantonale Steueramt2)
@@ -95,13 +96,11 @@ der direkten Bundessteuer
 1. Veranlagung der natürlichen Personen
 a) Veranlagungsbehörden
 1
-Für die Veranlagung der natürlichen Personen wird der Kanton in fünf
-Veranlagungskreise eingeteilt:
-a)
-Solothurn (Bezirke Solothurn, Bucheggberg, Wasseramt und Lebern
-ohne Gemeinden Grenchen, Bettlach und Selzach);
-b)
-Grenchen (Gemeinden Grenchen, Bettlach und Selzach);
+Für die Veranlagung der natürlichen Personen wird der Kanton in vier
+Veranlagungskreise eingeteilt:*
+a)*
+Solothurn (Bezirke Solothurn, Lebern, Bucheggberg und Wasseramt);
+b)* …
 c)
 Thal-Gäu;
 d)
@@ -211,7 +210,7 @@ Diese Verordnung tritt rückwirkend am 1. Januar 1995 in Kraft. Vorbehalten blei
 GS 90, 713 (BGS 614.159.01).
 
 614.159.01
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 22.08.2000
 22.08.2000
@@ -232,6 +231,9 @@ Beschluss
 11.01.2005
 11.01.2005
 29.10.2007
+11.03.2014
+11.03.2014
+11.03.2014
 
 Inkrafttreten
 01.01.2001
@@ -253,6 +255,9 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 01.01.2008
+01.10.2014
+01.10.2014
+01.10.2014
 
 Element
 §1
@@ -274,6 +279,9 @@ Element
 § 10 Abs. 3, f)
 § 10 Abs. 3, g)
 § 6 Abs. 2, e)
+§ 5 Abs. 1
+§ 5 Abs. 1, a)
+§ 5 Abs. 1, b)
 
 Änderung
 totalrevidiert
@@ -295,14 +303,19 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
+aufgehoben
 
 GS Fundstelle
--
+GS 2014, 6
+GS 2014, 6
+GS 2014, 6
 
 5
 
 614.159.01
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 §1
 §2
@@ -310,6 +323,9 @@ Element
 § 4 Abs. 1
 § 4 Abs. 1, c)
 § 4 Abs. 2
+§ 5 Abs. 1
+§ 5 Abs. 1, a)
+§ 5 Abs. 1, b)
 § 5 Abs. 2
 § 6 Abs. 2, e)
 § 6 Abs. 2, f)
@@ -333,6 +349,9 @@ Beschluss
 22.08.2000
 22.08.2000
 22.08.2000
+11.03.2014
+11.03.2014
+11.03.2014
 11.01.2005
 29.10.2007
 22.08.2000
@@ -354,6 +373,9 @@ Inkrafttreten
 01.01.2001
 01.01.2001
 01.01.2001
+01.10.2014
+01.10.2014
+01.10.2014
 01.01.2006
 01.01.2008
 01.01.2001
@@ -376,6 +398,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+geändert
 aufgehoben
 geändert
 totalrevidiert
@@ -390,4 +415,7 @@ aufgehoben
 aufgehoben
 
 GS Fundstelle
+GS 2014, 6
+GS 2014, 6
+GS 2014, 6
 -
