@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.615"
 title: "Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/132395/de"
+version: "2014-10-01"
+source: "https://www.lexfind.ch/tolv/132397/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23585"
 format: "pdf"
 ---
@@ -14,36 +14,36 @@ Masterstudiengang in Sozialer Arbeit an der ZHAW
 414.253.615
 
 Studienordnung
-für den Masterstudiengang in Sozialer Arbeit
-an der Zürcher Hochschule für Angewandte
-Wissenschaften
-(vom 8. August 2008)1
+für den Masterstudiengang in Sozialer Arbeit an der
+Zürcher Hochschule für Angewandte Wissenschaften
+(vom 15. Mai 2014)1, 2
 Die Hochschulleitung,
-gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20082,
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20083,
 beschliesst:
 
 A. Allgemeine Bestimmungen
 § 1. Diese Studienordnung mit Anhang regelt in Ergänzung zur Gegenstand
-Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an
-der ZHAW vom 29. Januar 2008 (RPO)2 den Masterstudiengang in
-Sozialer Arbeit.
-§ 2. Einzelheiten zum Studiengang, insbesondere zum Zulassungs- Anhang
-verfahren und zu den zu belegenden Modulen, werden in einem Anhang geregelt.
-§ 3. Die ZHAW und die Hochschulen Bern (BFH), Luzern Partner(HSLU) und St. Gallen (FHO) bieten den Masterstudiengang gemein- hochschulen
-sam an.
-§ 4. 1 Das Masterstudium wird als Vollzeit- und als Teilzeitstu- Vollzeit- und
+Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der
+ZHAW vom 29. Januar 2008 (RPO)3 den Masterstudiengang in Sozialer Arbeit.
+§ 2. Einzelheiten zum Studiengang, insbesondere zum Zulas- Anhang
+sungsverfahren und zu den zu belegenden Modulen, werden in einem
+Anhang geregelt.
+§ 3. 1 Die ZHAW und die Hochschulen Bern (BFH), Luzern Partner(HSLU) und St. Gallen (FHO) bieten den Masterstudiengang gemein- hochschulen
+und Versam an.
+tiefungen
+2 Der Masterstudiengang Soziale Arbeit kann in den folgenden
+Vertiefungen durchgeführt werden:
+a. Soziale Probleme, soziale Konflikte und Lebensführung,
+b. Professions- und Methodenentwicklung,
+c. Sozialpolitik und Sozialökonomie,
+d. Gesellschaftlicher Wandel und die Organisation Sozialer Arbeit.
+§ 4. 1 Das Masterstudium kann als Vollzeit- und als Teilzeitstu- Vollzeit- und
 Teilzeitstudium
-dium angeboten.
+dium angeboten werden.
 2 Die Regelstudiendauer beträgt drei Semester im Vollzeitstudium
-und vier bis sechs Semester im Teilzeitstudium.
-§ 5. 1 Das Studium gliedert sich in Basismodule und vertiefende Studienstruktur
-Module.
-2 Die Studienleitung veröffentlicht einen Studienführer.
-§ 6. 1 Studierende können das Studium für ein bis höchstens zwei Studienunterbruch
-Semester unterbrechen.
-2 Ein wiederholter Studienunterbruch ist zulässig. Insgesamt darf
-der Studienunterbruch höchstens drei Semester dauern.
-1. 10. 08 - 62
+und vier bis acht Semester im Teilzeitstudium.
+
+1. 10. 14 - 86
 
 1
 
@@ -51,44 +51,45 @@ der Studienunterbruch höchstens drei Semester dauern.
 
 Masterstudiengang in Sozialer Arbeit an der ZHAW
 
-3 Die Studierenden melden der Studienleitung den Studienunterbruch vor Semesterbeginn schriftlich.
-4 Während des Studienunterbruchs bleiben die Studierenden immatrikuliert.
+Studienstruktur
+
+§ 5. 1 Das Studium gliedert sich in das Basisstudium, das Vertiefungsstudium sowie die Abschlussphase. Die Details sind im Anhang
+geregelt.
+2 Die Studiengangleitung veröffentlicht einen Studienführer.
 
 Anrechnung
 von Credits
 
-§ 7. An der ZHAW oder andernorts erworbene Credits werden
+§ 6. An der ZHAW oder andernorts erworbene Credits werden
 während sechs Jahren ab dem Semester ihres Erwerbs angerechnet.
-Die Studienleitung entscheidet über Ausnahmen.
+Die Studiengangleitung entscheidet über begründete Ausnahmen.
 
 B. Zulassung zum Studium
-Voraussetzungen
-a. Allgemein
+Zulassungsvoraussetzungen
 
-§ 8. 1 Bewerberinnen und Bewerber werden zum Studium zugelassen, wenn sie
+§ 7. 1 Bewerberinnen und Bewerber werden zum Studium zugelassen, wenn sie
 a. über einen Bachelorabschluss oder einen Fachhochschulabschluss
-in Sozialer Arbeit verfügen,
+in Sozialer Arbeit oder einen gleichwertigen Abschluss in einer
+Disziplin mit hinreichendem fachlichem Bezug zur Sozialen Arbeit
+einer in- oder ausländischen Hochschule verfügen,
 b. in ihrem Abschluss mindestens die Gesamtqualifikation «gut»
 (Note 5,0) oder eine vergleichbare Gesamtqualifikation erreicht
-haben und
-c. mindestens ein Jahr praktische Erfahrung in der Sozialen Arbeit
-erworben haben.
+haben oder eine Aufnahmeprüfung fachliche Eignung bestanden
+haben,
+c. mindestens 1500 Stunden praktische Erfahrung in der Sozialen Arbeit erworben haben und
+d. über die im Anhang geforderten Sprachkenntnisse verfügen.
 2 Bewerberinnen und Bewerber mit einem gleichwertigen Abschluss
-geistes- oder sozialwissenschaftlicher Richtung einer in- oder ausländischen Hochschule werden zum Studium zugelassen, wenn sie
-a. die Voraussetzungen gemäss Abs. 1 lit. b und c erfüllen und
-b. eine mündliche Prüfung erfolgreich ablegen.
-3 Alle Bewerberinnen und Bewerber, die die Voraussetzung gemäss
-Abs. 1 lit. b nicht erfüllen, müssen eine schriftliche und eine mündliche
-Prüfung erfolgreich ablegen.
-4 Wer an einer anderen Fachhochschule in einem Studiengang im
-Bereich der Sozialen Arbeit wegen ungenügender Leistungen endgültig abgewiesen wurde, wird nicht zum Studium zugelassen.
-
-b. Bei besonderen Leistungen
-und Verdiensten
-
-§ 9. Die Studienleitung kann Bewerberinnen und Bewerber zum
-Studium zulassen, die herausragende Leistungen und Verdienste für
-Wissenschaft und Praxis in Sozialer Arbeit nachweisen können.
+in einer Disziplin mit hinreichendem fachlichem Bezug zur Sozialen
+Arbeit müssen zusätzlich zu den Voraussetzungen gemäss Abs. 1 ein
+Prüfungsgespräch bestehen.
+3 Die Studiengangleitung kann das Prüfungsgespräch erlassen, wenn
+sich aus den Unterlagen zweifelsfrei ergibt, dass gleichwertige Kompetenzen erworben wurden.
+4 Bewerberinnen und Bewerber, die sich in einem anerkannten und
+gleichwertigen Masterstudiengang in Sozialer Arbeit befinden und
+übertreten wollen, können zugelassen werden.
+5 Wer an einer anderen Fachhochschule in einem Masterstudiengang im Bereich der Sozialen Arbeit endgültig abgewiesen oder ausgeschlossen wurde, wird nicht zum Studium zugelassen.
+6 Die Einzelheiten zur Aufnahmeprüfung fachliche Eignung und
+zum Prüfungsgespräch sind im Anhang geregelt.
 
 2
 
@@ -97,34 +98,33 @@ Masterstudiengang in Sozialer Arbeit an der ZHAW
 414.253.615
 
 C. Prüfungen und andere Leistungsnachweise
-§ 10. 1 Schriftliche und mündliche Leistungsnachweise sind grund- Sprache
+§ 8. 1 Schriftliche und mündliche Leistungsnachweise sind grund- Sprache
 sätzlich in der Unterrichtssprache zu erbringen.
-2 Die Studienleitung kann auf Antrag eines oder einer Studierenden eine andere Sprache genehmigen.
-§ 11. Die Modulbewertung erfolgt anhand eines Leistungsnach- Modulweises in Form einer Modulschlussprüfung oder anhand eines oder bewertung
+2 Die Studiengangleitung kann auf Antrag eines oder einer Studierenden eine andere Sprache genehmigen.
+§ 9. Die Modulbewertung erfolgt anhand eines Leistungsnach- Modulweises in Form einer Modulschlussprüfung oder anhand eines oder bewertung
 mehrerer Leistungsnachweise in anderer Form.
-§ 12. 1 Module können einmal wiederholt werden.
-Wiederholung
-2 Die Studienleitung bestimmt Zeitpunkt und Modalitäten der Wie- von Modulen
-derholung.
-§ 13. 1 Die modulverantwortliche Person bewertet die Master- Expertinnen
-arbeit und mündliche Modulschlussprüfungen zusammen mit einer und Experten
-Expertin oder einem Experten.
-2 Die Studienleitung ernennt die Expertinnen und Experten.
+§ 10. 1 Die Fachbegleitung bewertet die Masterarbeit und münd- Expertinnen
+liche Modulschlussprüfungen zusammen mit einer Expertin oder einem und Experten
+Experten.
+2 Die Studiengangleitung ernennt die Expertinnen und Experten.
+§ 11. Die Masterarbeit kann begonnen werden, wenn das Basis- Masterarbeit
+studium sowie die Projektarbeit bestanden sind.
 
 D. Studienabschluss und Masterdiplom
-§ 14. Das Masterstudium wird mit dem Titel «Master of Science Titel
-ZFH in Sozialer Arbeit» abgeschlossen.
-§ 15. Der Mastertitel wird vergeben, wenn die Masterarbeit Abschluss des
+§ 12. Das Masterstudium wird mit dem Titel «Master of Science Titel
+ZFH in Sozialer Arbeit mit Vertiefung in [gewählte Vertiefungsrichtung]» abgeschlossen.
+§ 13. Der Mastertitel wird vergeben, wenn die Masterarbeit bestan- Abschluss des
 Studiums
-bestanden ist und insgesamt 90 Credits erreicht sind, und zwar:
-a. 30 Credits im Basisteil,
-b. 30 Credits im Vertiefungsteil, davon 18 Credits im Schwerpunkt
-der ZHAW,
-c. 30 Credits in Projektarbeit und Masterarbeit.
-§ 16. Die Abschlussnote errechnet sich aus dem Durchschnitt Abschlussnote
-sämtlicher Modulnoten. Die Modulnoten werden nach Credits gewichtet.
+den ist und insgesamt 90 Credits erreicht sind, und zwar:
+a. 30 Credits im Basisstudium,
+b. 30 Credits im Vertiefungsstudium,
+c. 30 Credits in der Abschlussphase (einschliesslich Masterarbeit).
+§ 14. Die Abschlussnote errechnet sich aus dem Durchschnitt Abschlussnote
+sämtlicher Modulnoten. Die Modulnoten werden einfach gewichtet.
+Eine Ausnahme bildet die Note des Moduls «Master-Thesis-Modul 2»,
+die für das Master-Gesamtprädikat dreifach gewichtet wird.
 
-1. 10. 08 - 62
+1. 10. 14 - 86
 
 3
 
@@ -133,17 +133,36 @@ sämtlicher Modulnoten. Die Modulnoten werden nach Credits gewichtet.
 Masterstudiengang in Sozialer Arbeit an der ZHAW
 
 E. Schlussbestimmung
-Genehmigung
-und
-Inkrafttreten
+Aufhebung bisherigen Rechts
 
-§ 17. Diese Studienordnung tritt nach der Genehmigung durch
-den Fachhochschulrat am 1. Oktober 2008 in Kraft.
+§ 15. Diese Studienordnung ersetzt die Studienordnung für den
+Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für
+Angewandte Wissenschaften vom 8. August 2008.
 
 1
-2
+
+OS 69, 347; Begründung siehe ABl 2014-06-13. Vom Fachhochschulrat genehmigt am 3. Juni 2014.
+2 Inkrafttreten: 1. Oktober 2014.
+3 LS 414.252.3.
 
 4
 
-OS 63, 508. Vom Fachhochschulrat genehmigt am 26. August 2008.
-LS 414.252.3.
+Masterstudiengang in Sozialer Arbeit an der ZHAW
+
+414.253.615
+
+Anhang
+zur Studienordnung für den Masterstudiengang in Sozialer
+Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften
+Der Anhang zur Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die
+Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+Zürcher Hochschule für Angewandte Wissenschaften
+Ressort Lehre
+Gertrudstrasse 15
+Postfach
+8400 Winterthur
+bezogen oder unter www.zhaw.ch eingesehen werden.
+
+1. 10. 14 - 86
+
+5
