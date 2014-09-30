@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1213"
 title: "PERSONALREGLEMENT für die kantonalen Lehrpersonen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/86452/de"
+version: "2014-10-01"
+source: "https://www.lexfind.ch/tolv/86453/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17582"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 10.1213
 PERSONALREGLEMENT
 für die kantonalen Lehrpersonen (PRL)
-(vom 15. April 2008 1 ; Stand am 1. Januar 2013)
+(vom 15. April 2008 1 ; Stand am 1. Oktober 2014)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 74 der Personalverordnung vom 15. Dezember 1999
@@ -263,10 +263,8 @@ ausgerichtet; 8
 b) Korrektur und Benotung der Selbstständigen Arbeit in der Ausbildung zur
 Detailhandelsfachfrau bzw. zum Detailhandelsfachmann: 300 Franken
 pro Arbeit; 9
-c) Betreuung der Selbständigen Arbeit im E Profil Kauffrau/Kaufmann: drei
-Einzellektionen pro Arbeit;
-d) Für die Arbeit als Korrektorin bzw. Korrektor bei der Selbständigen Arbeit
-im E Profil Kauffrau/Kaufmann: eine Einzellektion pro Arbeit;
+10
+c)
 ___________
 7
 
@@ -278,17 +276,22 @@ Fassung gemäss RRB vom 11. Dezember 2012, in Kraft gesetzt auf den 1. Januar 20
 9
 Fassung gemäss RRB vom 11. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
 (AB vom 21. Dezember 2012).
+10
+Aufgehoben durch RRB vom 9. September 2014, in Kraft gesetzt auf den
+1. Oktober 2014 (AB vom 19. September 2014).
 
 4
 
 10.1213
+d) Für die Arbeit als Korrektorin bzw. Korrektor bei der Selbständigen Arbeit
+im E Profil Kauffrau/Kaufmann: eine Einzellektion pro Arbeit;
 e) Betreuung der Inderdisziplinären Arbeit im M Profil Kauffrau/Kaufmann:
 fünf Einzellektionen pro Arbeit;
 f) Für die Arbeit als Korrektorin bzw. Korrektor bei der Inderdisziplinären
 Arbeit im M Profil Kauffrau/Kaufmann: zwei Einzellektionen pro Arbeit.
 2 Die Schulkommission regelt die Entschädigung für die Mitarbeit im Qualifikationsverfahren, wenn sie umfangmässig den Auftrag gemäss Reglement
-über den beruflichen Auftrag der kantonalen Lehrpersonen 10 übersteigt.
-Artikel 12a 11 Entschädigung für Kursleitungen im Rahmen der Erwachsenenbildung
+über den beruflichen Auftrag der kantonalen Lehrpersonen 11 übersteigt.
+Artikel 12a 12 Entschädigung für Kursleitungen im Rahmen der Erwachsenenbildung
 1 Die Entschädigungen für Kursleitungen im Rahmen der Erwachsenenbil-
 
 dung betragen pro Lektion:
@@ -316,12 +319,12 @@ ihrer Berufstätigkeit, um ihre Fach-, Sozial- und Selbstkompetenz im Hinblick a
 weiteren Ausbildungspartnern zusammenzuarbeiten.
 
 ___________
-10
+11
 
 RB 10.1219
 Eingefügt durch RRB vom 11. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
 (AB vom 21. Dezember 2012).
-11
+12
 
 5
 
@@ -332,7 +335,7 @@ Umfang und Art
 
 1 Der Umfang der schulinternen und individuellen Weiterbildung richtet sich
 
-nach dem Reglement über den beruflichen Auftrag der kantonalen Lehrpersonen 12 .
+nach dem Reglement über den beruflichen Auftrag der kantonalen Lehrpersonen 13 .
 2 Die Art und der konkrete Umfang der individuellen Weiterbildung werden
 im Gespräch zwischen Lehrperson und Schulleitung festgelegt. In diesem
 Rahmen und im Rahmen des entsprechenden Schulbudgets trägt der Kanton die Kosten der Weiterbildung.
@@ -375,7 +378,7 @@ kantonalen Schule im Kanton Uri möglich.
 2 Sie setzen die Bewilligung durch die zuständige Schulkommission voraus.
 
 ___________
-12
+13
 
 6
 
@@ -406,7 +409,7 @@ Artikel 19
 
 Aufhebung bisherigen Rechts
 
-Das Personalreglement vom 19. Dezember 2000 für die kantonalen Lehrpersonen (PRL) 13 wird aufgehoben.
+Das Personalreglement vom 19. Dezember 2000 für die kantonalen Lehrpersonen (PRL) 14 wird aufgehoben.
 Artikel 20
 
 Inkrafttreten
@@ -420,7 +423,7 @@ Anhang
 Einreihung von Lehrpersonen in eine Lohnklasse
 
 ___________
-13
+14
 
 RB 10.1213
 
@@ -428,7 +431,7 @@ RB 10.1213
 
 10.1213
 Anhang
-Einreihung von Lehrpersonen in eine Lohnklasse nach Artikel 7 14
+Einreihung von Lehrpersonen in eine Lohnklasse nach Artikel 7 15
 Klasse
 
 Kantonale Mittelschule
@@ -508,7 +511,7 @@ Fächer
 - Sportlehrperson I
 
 ___________
-14
+15
 
 Fassung gemäss RRB vom 11. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
 (AB vom 21. Dezember 2012).
