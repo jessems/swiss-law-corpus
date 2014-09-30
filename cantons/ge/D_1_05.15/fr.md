@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.15"
 title: "Règlement sur l'établissement des états financiers"
 lang: "fr"
-version: "2013-11-13"
-source: "https://www.lexfind.ch/tolv/179883/fr"
+version: "2014-10-01"
+source: "https://www.lexfind.ch/tolv/179884/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31874"
 format: "pdf"
 ---
@@ -67,12 +67,16 @@ Liste
 Art. 7 Dérogations aux normes IPSAS
 1 Les dérogations aux normes IPSAS pour l'établissement des états financiers sont les suivantes :
 a) les engagements de prévoyance relatifs aux avantages postérieurs à l'emploi portés par les institutions de prévoyance ne sont pas comptabilisés (IPSAS 25);
-b) le montant total des rémunérations et avantages accordés aux membres proches de la famille des principaux dirigeants n’est pas publié dans les états financiers (IPSAS 20).
+b) le montant total des rémunérations et avantages accordés aux membres proches de la famille des principaux dirigeants n’est pas publié dans les états financiers (IPSAS 20);
+c) le montant qui doit être rétrocédé annuellement à la République française en application de l'Accord entre le Conseil fédéral suisse, agissant au nom de la République et
+canton de Genève, et le Gouvernement de la République française sur la compensation financière relative aux frontaliers travaillant à Genève, du 29 janvier 1973, est
+comptabilisé en déduction des produits de l'impôt perçu à la source sur le revenu de l'activité lucrative dépendante (IPSAS 1 et 23).(1)
 2 Si une entité choisit de ne pas appliquer les dérogations ci-dessus, elle doit alors faire une application intégrale des normes IPSAS.
-3 L'Etat mentionne dans l'annexe aux états financiers, de manière explicite et chiffrée, l'incidence de la dérogation à la norme IPSAS 25 en se basant sur les données produites par les
-caisses de pension (taux de couverture, capitaux de prévoyance, découvert). Les autres entités ne sont pas tenues de mentionner l'incidence de cette dérogation dans leurs états
-financiers. Elles peuvent néanmoins en faire mention, pour autant qu'elles se fondent sur des données produites par les caisses de pension et que l'information fournie n'induise pas en
-erreur l'utilisateur des états financiers.
+3 L'Etat mentionne dans l'annexe aux états financiers, de manière explicite et chiffrée :
+a) le montant de la déduction mentionnée à l'alinéa 1, lettre c;
+b) l'incidence de la dérogation à la norme IPSAS 25 en se basant sur les données produites par les caisses de pension (taux de couverture, capitaux de prévoyance, découvert).
+Les autres entités ne sont pas tenues de mentionner l'incidence de cette dérogation dans leurs états financiers. Elles peuvent néanmoins en faire mention, pour autant qu'elles se
+fondent sur des données produites par les caisses de pension et que l'information fournie n'induise pas en erreur l'utilisateur des états financiers.(1)
 Art. 8 Options prévues par les normes IPSAS
 Lorsque les normes IPSAS applicables prévoient plusieurs alternatives ou options, ces choix sont effectués par le biais du manuel comptable visé à l'article 9.
 Art. 9 Directives d'exécution et manuel comptable
@@ -94,11 +98,11 @@ Art. 11 Entités consolidées dans les comptes de l'Etat de Genève
 1 La liste des entités qui font partie du périmètre de consolidation de l'Etat et la méthode de consolidation appliquée à chaque entité sont définies dans l'annexe I faisant partie
 intégrante du présent règlement.
 2 Les entités mentionnées à l'alinéa 1 soumettent à l'Etat les données nécessaires à la consolidation selon le référentiel comptable principal visé à l'article 3.
+
 Art. 12 Subventions non monétaires
 1 Les subventions non monétaires regroupent les moyens suivants lorsqu’ils sont mis à disposition gratuitement ou à des conditions préférentielles :
 a) locaux ou terrains;
 b) prestations de services, notamment en matière de technologie de l’information, de tâches administratives et de mise à disposition de personnel;
-
 c) moyens financiers, notamment sous forme de prêts et de capitaux de dotation.
 2 A compter du 1 er janvier 2014, les subventions non monétaires ne sont pas comptabilisées dans l'état de la performance financière des entités entrant dans le champ d'application du
 présent règlement. Elles font toutefois l'objet d'une évaluation à la juste valeur et figurent à titre informatif à l'annexe aux états financiers de ces entités selon les modalités suivantes :
@@ -220,6 +224,7 @@ Fondation René et Kate Block
 Intégration globale
 
 Fondations de droit privé
+
 Fondation des immeubles pour les organisations internationales (FIPOI)
 
 Mise en équivalence
@@ -241,130 +246,71 @@ Libellé
 Statut au 01.01.2013 / Conditions particulières
 
 1 Présentation des états financiers
-
 Publiée, en vigueur
-
 2 Tableau des flux de trésorerie
-
 Publiée, en vigueur
-
 3 Méthodes comptables, changements d'estimations comptables et erreurs
-
 Publiée, en vigueur
-
 4 Effets des variations des cours des monnaies étrangères
-
 Publiée, en vigueur
-
 5 Coûts d'emprunts
-
 Publiée, en vigueur
-
 6 Etats financiers consolidés et individuels
-
 Publiée, en vigueur
-
 7 Participations dans des entités associées
-
 Publiée, en vigueur
-
 8 Participations dans des coentreprises
-
 Publiée, en vigueur
-
 9 Produit des opérations avec contrepartie directe
-
 Publiée, en vigueur
-
 10 Information financière dans les économies hyperinflationnistes
-
 Publiée, en vigueur
-
 11 Contrats de construction
-
 Publiée, en vigueur
-
 12 Stocks
-
 Publiée, en vigueur
-
 13 Contrats de location
-
 Publiée, en vigueur
-
 14 Evénements postérieurs à la date de reporting
-
 Publiée, en vigueur
-
 15 –
-
 –
-
 16 Immeubles de placement
-
 Publiée, en vigueur
-
 17 Immobilisations corporelles
-
 Publiée, en vigueur
-
 18 Information sectorielle
-
 Publiée, en vigueur
-
 19 Provisions, passifs éventuels et actifs éventuels
-
 Publiée, en vigueur
-
 20 Information relative aux parties liées
-
 Publiée, en vigueur (dérogation selon art. 7)
-
 21 Dépréciation d'actifs non générateurs de trésorerie
-
 Publiée, en vigueur
-
-22 Présentation d'informations financières sur le secteur des administrations publiques Publiée, en vigueur
+22 Présentation d'informations financières sur le secteur des administrations publiques
+Publiée, en vigueur
 23 Produits des opérations sans contrepartie directe (impôts et transferts)
-
 Publiée, en vigueur
-
 24 Présentation de l'information budgétaire dans les états financiers
-
 Publiée, en vigueur
-
 25 Avantages au personnel
-
 Publiée, en vigueur (dérogation selon art. 7)
-
 26 Dépréciation d'actifs générateurs de trésorerie
 
 Publiée, en vigueur
 
 27 Agriculture
-
 Publiée, en vigueur
-
 28 Instruments financiers : présentation
-
 Publiée, en vigueur
-
 29 Instruments financiers : comptabilisation et évaluation
-
 Publiée, en vigueur
-
 30 Instruments financiers : information à fournir
-
 Publiée, en vigueur
-
 31 Immobilisations incorporelles
-
 Publiée, en vigueur
-
 32 Accords de concession de services : concédant
-
 Publiée, non en vigueur (non applicable par anticipation)
-
 Annexe III Référentiels comptables applicables aux entités
 N°
 
@@ -374,74 +320,45 @@ Référentiel comptable
 
 Etablissements de droit public
 1 Services industriels de Genève (SIG)
-
 IFRS
-
 2 Hôpitaux universitaires de Genève (HUG)
-
 IPSAS*
-
 3 Aéroport international de Genève (AIG)
-
 IFRS
-
 4 Transports publics genevois (TPG)
-
 IPSAS*
 
 5 Université de Genève (UNIGE)
-
 IPSAS*
-
 6 Hospice général (HG)
-
 IPSAS*
-
 7 Institution de maintien, d’aide et de soins à domicile (IMAD)
-
 IPSAS*
-
 Fondations de droit public
 8 Fondation des parkings (FdP)
-
 IPSAS*
-
 9 Fondation pour les terrains industriels de Genève (FTI)
-
 IFRS
-
-10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC) IPSAS*
+10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC)
+IPSAS*
 Fondations immobilières de droit public
 11 Fondation HBM Camille Martin
-
 IPSAS*
-
 12 Fondation HBM Emma Kammacher
-
 IPSAS*
-
 13 Fondation HBM Jean Dutoit
-
 IPSAS*
-
 14 Fondation HBM Emile Dupont
-
 IPSAS*
-
 15 Fondation René et Kate Block
-
 IPSAS*
-
 Fondations de droit privé
 16 Fondation des immeubles pour les organisations internationales (FIPOI)
-
 IPSAS
-
 Société anonyme
 17 Palexpo SA
-IPSAS* : IPSAS à l’exception des dérogations édictées par le Conseil d’Etat
-
 IPSAS*
+IPSAS* : IPSAS à l’exception des dérogations édictées par le Conseil d’Etat
 
 RSG
 
@@ -451,10 +368,17 @@ D 1 05.15
 
 R sur l'établissement des états financiers
 
-Modification : néant
-
 Date d'adoption
-06.11.2013
 
 Entrée en vigueur
+
+06.11.2013
+
 13.11.2013
+
+24.09.2014
+
+01.10.2014
+
+Modifications :
+1. n. : 7/1c; n.t. : 7/3
