@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "125.31"
 title: "Vollzugsverordnung zum Gesetz über die Urnenabstimmungen"
 lang: "de"
-version: "2011-03-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/125.31/versions/1403/show_as_json"
+version: "2014-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/125.31/versions/1746/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14037"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zum Gesetz über die Urnenabstimmungen
 
-vom 17.08.1971 (Stand 11.01.2011)
+vom 17.08.1971 (Stand 01.10.2014)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -55,13 +55,13 @@ als Verordnung:[^4]
 
 <sup>2</sup> Kandidaten und Unterzeichner können ihre Unterschrift nach Einreichung der Wahlvorschläge nicht zurückziehen.
 
-<sup>3</sup> Das Departement des Innern, bei Wahlen in der Gemeinde die zuständige Stelle der Gemeinde, setzt dem Vertreter des Wahlvorschlags Frist zur Behebung von Mängeln an.
+<sup>3</sup> Die Staatskanzlei, bei Wahlen in der Gemeinde die zuständige Stelle der Gemeinde, setzt dem Vertreter des Wahlvorschlags Frist zur Behebung von Mängeln an.\*
 
 ###### Art. 8<sup>ter</sup>\* …
 
 ###### Art. 8<sup>quater</sup>\* Einsichtnahme
 
-<sup>1</sup> Die Wahlvorschläge und die Namen der Unterzeichner können beim Departement des Innern, bei Wahlen in der Gemeinde bei der zuständigen Stelle der Gemeinde, eingesehen werden.
+<sup>1</sup> Die Wahlvorschläge und die Namen der Unterzeichner können bei der Staatskanzlei, bei Wahlen in der Gemeinde bei der zuständigen Stelle der Gemeinde, eingesehen werden.\*
 
 # (2.) II. Stimmmaterial\*
 
@@ -71,7 +71,7 @@ als Verordnung:[^4]
 
 <sup>2</sup> Der Stimmzettel kann für jede Abstimmungsfrage ein mit «Ja» und ein mit «Nein» beschriftetes Feld zum Ankreuzen enthalten.
 
-<sup>3</sup> Die Gemeinden können die Abstimmungsfragen der kommunalen, kantonalen und eidgenössischen Sachvorlagen klar voneinander getrennt auf demselben Stimmzettel aufführen. Solche Stimmzettel werden von den Gemeinden auf eigene Kosten hergestellt und dem zuständigen Departement vor der Zustellung an die Stimmberechtigten zur Genehmigung eingereicht.
+<sup>3</sup> Die Gemeinden können die Abstimmungsfragen der kommunalen, kantonalen und eidgenössischen Sachvorlagen klar voneinander getrennt auf demselben Stimmzettel aufführen. Solche Stimmzettel werden von den Gemeinden auf eigene Kosten hergestellt und der Staatskanzlei vor der Zustellung an die Stimmberechtigten zur Genehmigung eingereicht.\*
 
 ###### Art. 10\* …
 
@@ -87,9 +87,11 @@ als Verordnung:[^4]
 
 ###### Art. 11<sup>bis</sup>\* Wahlvorschläge (Art. 21 und 26 BPR)
 
-<sup>1</sup> Wahlvorschläge treffen spätestens am neuntletzten Montag vor dem Wahltag beim Departement des Innern ein.
+<sup>1</sup> Wahlvorschläge treffen spätestens am neuntletzten Montag vor dem Wahltag bei der Staatskanzlei ein.\*
 
-<sup>2</sup> Die Wahlvorschläge für die Nationalrats- und Kantonsratswahlen und die Namen der Unterzeichner können beim Departement des Innern, für Wahlen in der Gemeinde bei der zuständigen Stelle der Gemeinde, eingesehen werden.
+<sup>1<sup>bis</sup></sup> Der Termin zur Einreichung der Wahlvorschläge kann durch die Regierung um höchstens zehn Tage vorverlegt werden.\*
+
+<sup>2</sup> Die Wahlvorschläge für die Nationalrats- und Kantonsratswahlen und die Namen der Unterzeichner können bei der Staatskanzlei, für Wahlen in der Gemeinde bei der zuständigen Stelle der Gemeinde, eingesehen werden.\*
 
 ###### Art. 11<sup>ter</sup>\* Listen (Art. 30 BPR)
 
@@ -101,7 +103,7 @@ als Verordnung:[^4]
 
 ###### Art. 12\* Zusätzliche amtliche Wahllisten (Art. 33 Abs. 3 BPR, Art. 50 Abs. 2 UAG)
 
-<sup>1</sup> Zusätzliche amtlich veröffentlichte Wahllisten für Proporzwahlen müssen bis zum siebtletzten Montag vor den Wahlen beim Departement des Innern, bei Wahlen in der Gemeinde bei der zuständigen Stelle der Gemeinde, bestellt werden.
+<sup>1</sup> Zusätzliche amtlich veröffentlichte Wahllisten für Proporzwahlen müssen bis zum siebtletzten Montag vor den Wahlen bei der Staatskanzlei, bei Wahlen in der Gemeinde bei der zuständigen Stelle der Gemeinde, bestellt werden.\*
 
 ## (3.2.) B. Wahl des Kantonsrates\*
 
@@ -127,13 +129,13 @@ als Verordnung:[^4]
 
 ###### Art. 15\* Mehrfach Vorgeschlagene (Art. 27 BPR)
 
-<sup>1</sup> Das Departement des Innern streicht auf allen Wahlvorschlägen jene Vorgeschlagenen, deren Name auf mehr als einem Wahlvorschlag steht.
+<sup>1</sup> Die Staatskanzlei streicht auf allen Wahlvorschlägen jene Vorgeschlagenen, deren Name auf mehr als einem Wahlvorschlag steht.\*
 
 ###### Art. 16\* …
 
 ###### Art. 17\* Bereinigung der Wahlvorschläge (Art. 29 BPR)
 
-<sup>1</sup> Das Departement des Innern prüft jeden Wahlvorschlag, streicht die Namen nichtwahlfähiger Kandidaten und setzt dem Vertreter der Unterzeichner nötigenfalls eine Frist an, innert der er nachträglich fehlende Unterschriften ergänzen, Ersatzvorschläge für amtlich gestrichene Vorgeschlagene einreichen, die Bezeichnung von Vorgeschlagenen verbessern oder die Bezeichnung des Wahlvorschlages zum Zweck einer bessern Unterscheidung von andern Vorschlägen ändern kann.
+<sup>1</sup> Die Staatskanzlei prüft jeden Wahlvorschlag, streicht die Namen nichtwahlfähiger Kandidaten und setzt dem Vertreter der Unterzeichner nötigenfalls eine Frist an, innert der er nachträglich fehlende Unterschriften ergänzen, Ersatzvorschläge für amtlich gestrichene Vorgeschlagene einreichen, die Bezeichnung von Vorgeschlagenen verbessern oder die Bezeichnung des Wahlvorschlages zum Zweck einer bessern Unterscheidung von andern Vorschlägen ändern kann.\*
 
 <sup>2</sup> Den Ersatzvorschlägen muss die schriftliche Erklärung der Vorgeschlagenen, dass sie die Kandidatur annehmen, beigelegt werden. Fehlt diese Erklärung oder findet sich der betreffende Name schon auf einem andern Wahlvorschlag oder ist der Kandidat nicht wahlfähig, so wird der Ersatzvorschlag gestrichen.
 
@@ -256,19 +258,19 @@ als Verordnung:[^4]
 
 ###### Art. 30<sup>bis</sup>\* Ausübung des Stimmrechts
 
-<sup>1</sup> Die Auslandschweizer üben ihr Stimmrecht beim Departement des Innern aus.
+<sup>1</sup> Die Auslandschweizer üben ihr Stimmrecht bei der Staatskanzlei aus.\*
 
 ###### Art. 30<sup>ter</sup>\* Meldepflicht der politischen Gemeinden
 
-<sup>1</sup> Die politischen Gemeinden melden dem Departement des Innern die stimmberechtigten Auslandschweizer.
+<sup>1</sup> Die politischen Gemeinden melden der Staatskanzlei die stimmberechtigten Auslandschweizer.\*
 
-<sup>2</sup> Sie leiten die bei ihnen eingehenden Meldungen über das Stimmrecht der Auslandschweizer unverzüglich dem Departement des Innern weiter.
+<sup>2</sup> Sie leiten die bei ihnen eingehenden Meldungen über das Stimmrecht der Auslandschweizer unverzüglich der Staatskanzlei weiter.\*
 
 ###### Art. 30<sup>quater</sup>\* Zuständigkeiten
 
-<sup>1</sup> Das Departement des Innern nimmt die Aufgaben wahr, welche die Gesetzgebung über Wahlen und Abstimmungen sowie Referendum und Initiative den Gemeinden zuweist.
+<sup>1</sup> Die Staatskanzlei nimmt die Aufgaben wahr, welche die Gesetzgebung über Wahlen und Abstimmungen sowie Referendum und Initiative den Gemeinden zuweist.\*
 
-<sup>2</sup> Dem Departement des Innern obliegt insbesondere:
+<sup>2</sup> Der Staatskanzlei obliegt insbesondere:\*
 
 - a) die Führung des Stimmregisters der Auslandschweizer;
 - b) die Zustellung des Stimmmaterials;
@@ -303,7 +305,7 @@ als Verordnung:[^4]
 
 ###### Art. 31<sup>bis</sup>\* Protokoll (Art. 4 Abs. 1 VPR und Art. 40 Abs. 1 UAG)
 
-<sup>1</sup> Für eidgenössische und für kantonale Volksabstimmungen sind die vom Departement des Innern zur Verfügung gestellte Software und die damit hergestellten Protokollformulare zu verwenden.
+<sup>1</sup> Für eidgenössische und für kantonale Volksabstimmungen sind die von der Staatskanzlei zur Verfügung gestellte Software und die damit hergestellten Protokollformulare zu verwenden.\*
 
 ###### Art. 32 Aufhebung bisherigen Rechts
 
@@ -332,23 +334,32 @@ nGS 7, 737
 | Art. 8 | aufgehoben | 14–10 | 06.02.1979 | *keine Angabe* |
 | Gliederungstitel 1<sup>bis</sup>. | geändert | 38-67 | 20.05.2003 | *keine Angabe* |
 | Art. 8<sup>bis</sup> | geändert | 41–64 | 29.08.2006 | *keine Angabe* |
+| Art. 8<sup>bis</sup>, Abs. 3 | geändert | 2014-045 | 29.04.2014 | 01.10.2014 |
 | Art. 8<sup>ter</sup> | aufgehoben | 38–67 | 20.05.2003 | *keine Angabe* |
 | Art. 8<sup>quater</sup> | geändert | 41–64 | 29.08.2006 | *keine Angabe* |
+| Art. 8<sup>quater</sup>, Abs. 1 | geändert | 2014-045 | 29.04.2014 | 01.10.2014 |
 | Gliederungstitel 2. | geändert | 38-67 | 20.05.2003 | *keine Angabe* |
 | Art. 9 | geändert | 42–58 | 17.04.2007 | *keine Angabe* |
+| Art. 9, Abs. 3 | geändert | 2014-045 | 29.04.2014 | 01.10.2014 |
 | Art. 10 | aufgehoben | 14–10 | 06.02.1979 | *keine Angabe* |
 | Gliederungstitel 3. | eingefügt | 14–10 | 06.02.1979 | *keine Angabe* |
 | Gliederungstitel 3.1. | eingefügt | 14-10 | 06.02.1979 | *keine Angabe* |
 | Art. 11<sup>bis</sup> | geändert | 41–64 | 29.08.2006 | *keine Angabe* |
+| Art. 11<sup>bis</sup>, Abs. 1 | geändert | 2014-045 | 29.04.2014 | 01.10.2014 |
+| Art. 11<sup>bis</sup>, Abs. 1<sup>bis</sup> | eingefügt | 2014-058 | 09.09.2014 | 09.09.2014 |
+| Art. 11<sup>bis</sup>, Abs. 2 | geändert | 2014-045 | 29.04.2014 | 01.10.2014 |
 | Art. 11<sup>ter</sup> | eingefügt | 14–10 | 06.02.1979 | *keine Angabe* |
 | Art. 11<sup>quater</sup> | aufgehoben | 25–1 | 19.12.1989 | *keine Angabe* |
 | Art. 12 | geändert | 41–64 | 29.08.2006 | *keine Angabe* |
+| Art. 12, Abs. 1 | geändert | 2014-045 | 29.04.2014 | 01.10.2014 |
 | Gliederungstitel 3.2. | geändert | 38-67 | 20.05.2003 | *keine Angabe* |
 | Art. 13 | geändert | 38–67 | 20.05.2003 | *keine Angabe* |
 | Art. 14 | geändert | 38–67 | 20.05.2003 | *keine Angabe* |
 | Art. 15 | geändert | 41–64 | 29.08.2006 | *keine Angabe* |
+| Art. 15, Abs. 1 | geändert | 2014-045 | 29.04.2014 | 01.10.2014 |
 | Art. 16 | aufgehoben | 30–90 | 05.09.1995 | *keine Angabe* |
 | Art. 17 | geändert | 41–64 | 29.08.2006 | *keine Angabe* |
+| Art. 17, Abs. 1 | geändert | 2014-045 | 29.04.2014 | 01.10.2014 |
 | Art. 18 | Artikeltitel geändert | 30–90 | 05.09.1995 | *keine Angabe* |
 | Art. 18, Abs. 1 | aufgehoben | 14–10 | 06.02.1979 | *keine Angabe* |
 | Art. 18, Abs. 2 | aufgehoben | 14–10 | 06.02.1979 | *keine Angabe* |
@@ -373,14 +384,20 @@ nGS 7, 737
 | Art. 30 | geändert | 38–67 | 20.05.2003 | *keine Angabe* |
 | Gliederungstitel 3<sup>bis</sup>. | eingefügt | 44-98 | 30.06.2009 | 01.01.2010 |
 | Art. 30<sup>bis</sup> | eingefügt | 44–98 | 30.06.2009 | 01.01.2010 |
+| Art. 30<sup>bis</sup>, Abs. 1 | geändert | 2014-045 | 29.04.2014 | 01.10.2014 |
 | Art. 30<sup>ter</sup> | eingefügt | 44–98 | 30.06.2009 | 01.01.2010 |
+| Art. 30<sup>ter</sup>, Abs. 1 | geändert | 2014-045 | 29.04.2014 | 01.10.2014 |
+| Art. 30<sup>ter</sup>, Abs. 2 | geändert | 2014-045 | 29.04.2014 | 01.10.2014 |
 | Art. 30<sup>quater</sup> | eingefügt | 44–98 | 30.06.2009 | 01.01.2010 |
+| Art. 30<sup>quater</sup>, Abs. 1 | geändert | 2014-045 | 29.04.2014 | 01.10.2014 |
+| Art. 30<sup>quater</sup>, Abs. 2 | geändert | 2014-045 | 29.04.2014 | 01.10.2014 |
 | Art. 30<sup>quater</sup>, Abs. 3 | eingefügt | 46–60 | 11.01.2011 | 01.03.2011 |
 | Art. 30<sup>quinquies</sup> | eingefügt | 44–98 | 30.06.2009 | 01.01.2010 |
 | Art. 30<sup>sexies</sup> | eingefügt | 44–98 | 30.06.2009 | 01.01.2010 |
 | Art. 30<sup>septies</sup> | eingefügt | 44–98 | 30.06.2009 | 01.01.2010 |
 | Art. 31 | aufgehoben | 14–10 | 06.02.1979 | *keine Angabe* |
 | Art. 31<sup>bis</sup> | geändert | 41–64 | 29.08.2006 | *keine Angabe* |
+| Art. 31<sup>bis</sup>, Abs. 1 | geändert | 2014-045 | 29.04.2014 | 01.10.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -448,6 +465,21 @@ nGS 7, 737
 | 30.06.2009 | 01.01.2010 | Art. 30<sup>sexies</sup> | eingefügt | 44–98 |
 | 30.06.2009 | 01.01.2010 | Art. 30<sup>septies</sup> | eingefügt | 44–98 |
 | 11.01.2011 | 01.03.2011 | Art. 30<sup>quater</sup>, Abs. 3 | eingefügt | 46–60 |
+| 29.04.2014 | 01.10.2014 | Art. 8<sup>bis</sup>, Abs. 3 | geändert | 2014-045 |
+| 29.04.2014 | 01.10.2014 | Art. 8<sup>quater</sup>, Abs. 1 | geändert | 2014-045 |
+| 29.04.2014 | 01.10.2014 | Art. 9, Abs. 3 | geändert | 2014-045 |
+| 29.04.2014 | 01.10.2014 | Art. 11<sup>bis</sup>, Abs. 1 | geändert | 2014-045 |
+| 29.04.2014 | 01.10.2014 | Art. 11<sup>bis</sup>, Abs. 2 | geändert | 2014-045 |
+| 29.04.2014 | 01.10.2014 | Art. 12, Abs. 1 | geändert | 2014-045 |
+| 29.04.2014 | 01.10.2014 | Art. 15, Abs. 1 | geändert | 2014-045 |
+| 29.04.2014 | 01.10.2014 | Art. 17, Abs. 1 | geändert | 2014-045 |
+| 29.04.2014 | 01.10.2014 | Art. 30<sup>bis</sup>, Abs. 1 | geändert | 2014-045 |
+| 29.04.2014 | 01.10.2014 | Art. 30<sup>ter</sup>, Abs. 1 | geändert | 2014-045 |
+| 29.04.2014 | 01.10.2014 | Art. 30<sup>ter</sup>, Abs. 2 | geändert | 2014-045 |
+| 29.04.2014 | 01.10.2014 | Art. 30<sup>quater</sup>, Abs. 1 | geändert | 2014-045 |
+| 29.04.2014 | 01.10.2014 | Art. 30<sup>quater</sup>, Abs. 2 | geändert | 2014-045 |
+| 29.04.2014 | 01.10.2014 | Art. 31<sup>bis</sup>, Abs. 1 | geändert | 2014-045 |
+| 09.09.2014 | 09.09.2014 | Art. 11<sup>bis</sup>, Abs. 1<sup>bis</sup> | eingefügt | 2014-058 |
 
 [^1]: sGS 125.3.
 [^2]: SR 161.1.
