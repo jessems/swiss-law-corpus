@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "622.1"
 title: "Gesetz über den Bau und Unterhalt der Strassen"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/65154/de"
+version: "2014-10-01"
+source: "https://www.lexfind.ch/tolv/65155/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12603"
 format: "pdf"
 ---
 
-622.1 Gesetz über den Bau und Unterhalt der Strassen (Strassengesetz)
+622.1 Gesetz über den Bau und Unterhalt der Strassen (Strassengesetz, StrG 29 )
 vom 24. April 1966 1
 I.
 
@@ -581,18 +581,17 @@ Bau der Strassen
 
 Art. 41
 
-Öffentliche Strassen, Baubeschluss 23
-1. für Kantonsstrassen
+Öffentliche Strassen, Baubeschluss
+1. für Kantonsstrassen 29
 
-Im Rahmen von Art. 75 beschliessen über den Bau neuer und den Ausbau bestehender Kantonsstrassen unabhängig
-ihrer verfassungsmässigen Finanzkompetenz:
+Über die Planung sowie den Bau neuer und den Ausbau bestehender Kantonsstrassen beschliesst:
 1.
 
-der Regierungsrat bis zum Betrag von Fr. 400 000.–;
+der Regierungsrat bis zum Betrag von Fr. 400'000.– unabhängig seiner verfassungsmässigen Finanzkompetenz;
 
 2.
 
-der Landrat bis zum Betrag von Fr. 1 200 000.–.
+der Landrat bei einem Betrag von mehr als Fr. 400'000.–.
 
 Art. 42
 
@@ -969,9 +968,9 @@ oder zum Schutz des Landschaftsbildes wünschbar sind, kann die Strassenaufsicht
 
 dem Eigentümer voll zu ersetzen. 20
 5 Das Lichtraumprofil der Strassen ist beidseitig auf eine Höhe von 2,5 Metern über Trottoirs und 4,5 Metern über der
-Strassenfahrbahn und, wenn die öffentliche Beleuchtung beeinträchtigt wird, bis auf Lampenhöhe von
-einhängenden Ästen freizuhalten; unterlässt der Eigentümer oder Besitzer das rechtzeitige Zurückschneiden, so hat auf
-dessen Kosten das Strassenbauorgan diese Arbeit anzuordnen.
+Strassenfahrbahn und, wenn die öffentliche Beleuchtung beeinträchtigt wird, bis auf Lampenhöhe von einhängenden
+Ästen freizuhalten; unterlässt der Eigentümer oder Besitzer das rechtzeitige Zurückschneiden, so hat auf dessen Kosten
+das Strassenbauorgan diese Arbeit anzuordnen.
 
 Art. 71
 
@@ -1021,14 +1020,13 @@ Kostenverteilung 23
 1. Erstellungs- und Ausbaukosten
 
 1 Die Erstellungs- und Ausbaukosten der Kantonsstrassen gehen unter Vorbehalt von Art. 78 zulasten des Kantons.
-Die Nettoausgaben des Kantons für Neuanlage und Ausbau von Kantonsstrassen und Gemeindestrassen gemäss Art.
-77 Abs. 3 dürfen die Investitionsrechnung je Kalenderjahr mit höchstens Fr. 1 200 000.– belasten, sofern nicht der
-Landrat unter Vorbehalt des Referendums weitere Kredite beschliesst.
-2 Die Erstellungs- und Ausbaukosten der Gemeindestrassen gehen unter Vorbehalt von Art. 77 Abs. 3 zulasten der
+
+29
+2 Die Erstellungs- und Ausbaukosten der Gemeindestrassen gehen unter Vorbehalt von Art. 77 Abs. 2 zulasten der
 Gemeinde; diese kann die interessierten Grundeigentümerinnen und Grundeigentümer sowie Inhaberinnen und Inhaber
 von Baurechten über das Perimeterverfahren zu Beitragsleistungen bis zu einem Drittel der eigenen Aufwendungen
 heranziehen; dient die Strasse nur der Erschliessung einer Bauzone oder eines Teils einer solchen, findet Abs. 3
-Anwendung.
+Anwendung. 29
 3 Die Erstellungs- und Ausbaukosten der Privatstrassen gehen unter Vorbehalt von Art. 45 Abs. 2 und Art. 79 zulasten
 der interessierten Grundeigentümerinnen und Grundeigentümer sowie Inhaberinnen und Inhaber von Baurechten; sie
 sind über das Perimeterverfahren aufzuteilen.
@@ -1063,15 +1061,13 @@ Radwegen geht mit 75 Prozent zulasten des Kantons und mit 25 Prozent zulasten de
 
 Art. 77
 
-Kantonsbeiträge an den Strassenaufwand der Gemeinden
+Kantonsbeiträge an den Strassenaufwand der Gemeinden 29
 
-1 ... 15
-2 Gemeinden, die entlang von Innerortsstrecken von Kantonsstrassen Trottoirs erstellen, erhalten vom Kanton einen
-
-Beitrag von 20 Prozent der Erstellungskosten. 17
-3 Wird eine Gemeinde durch den Landrat gemäss Art. 20 Abs. 3 zur Erstellung einer Strasse verpflichtet, so trägt der
-Kanton die Hälfte der ausgewiesenen Baukosten.
-4 Die den Gemeinden durch die Schneeabfuhr von Innerortsstrecken der Kantonsstrassen entstehenden Kosten
+1 Gemeinden, die entlang von Innerortsstrecken von Kantonsstrassen Trottoirs erstellen, erhalten vom Kanton nach
+Abzug allfälliger Bundesbeiträge und Beiträge Dritter einen Beitrag von 20 Prozent der Kosten.
+2 Wird eine Gemeinde durch den Landrat gemäss Art. 20 Abs. 3 zur Erstellung einer Strasse verpflichtet, trägt der
+Kanton nach Abzug allfälliger Bundesbeiträge und Beiträge Dritter die Hälfte der Kosten.
+3 Die den Gemeinden durch die Schneeabfuhr von Innerortsstrecken der Kantonsstrassen entstehenden Kosten
 werden zur Hälfte vom Kanton getragen.
 
 Art. 78
@@ -1079,8 +1075,8 @@ Art. 78
 Beiträge der Gemeinde
 1. an Kantonsstrassen
 
-1 Von den Gesamtkosten der Neuanlage oder des Ausbaus von Innerortsstrecken der Kantonsstrassen tragen die
-Gemeinden ohne Berücksichtigung allfälliger Bundesbeiträge:
+1 Von den Kosten der Neuanlage oder des Ausbaus von Innerortsstrecken der Kantonsstrassen tragen die Gemeinden
+nach Abzug allfälliger Bundesbeiträge und Beiträge Dritter:
 
 1.
 
@@ -1092,11 +1088,11 @@ Gemeinden ohne Berücksichtigung allfälliger Bundesbeiträge:
 
 3.
 
-30 Prozent, wenn zwei Trottoirs erstellt werden.
+30 Prozent, wenn zwei Trottoirs erstellt werden. 29
 
-2 Von den Bruttokosten der Neuanlage oder des Ausbaues von Radwegen oder Radstreifen, die im Radwegkonzept
-des Kantons enthalten sind oder entlang von Kantonsstrassen angelegt werden, tragen die Gemeinden, auf deren
-Gebiet die Anlage liegt, 25 Prozent. 17
+2 Von den Kosten der Neuanlage oder des Ausbaus von Radwegen oder Radstreifen, die im Radwegkonzept des
+Kantons enthalten sind oder entlang von Kantonsstrassen angelegt werden, tragen die Gemeinden, auf deren Gebiet die
+Anlage liegt, nach Abzug allfälliger Bundesbeiträge und Beiträge Dritter 25 Prozent. 29
 3 Die Gemeinden können von den Grundeigentümern nach Massgabe der Vorteile, der diesen aus dem Strassenbau
 erwachsen, im Perimeterverfahren Beiträge erheben, höchstens jedoch im Gesamtbetrag von einem Drittel der eigenen
 Aufwendungen. 16
@@ -1143,7 +1139,6 @@ Art. 84
 Strafbestimmungen
 
 1 Widerhandlungen gegen die Bestimmungen dieses Gesetzes und der sich darauf stützenden Erlasse und
-
 Verfügungen werden mit Busse 26 bestraft.
 2 Neben dem Eigentümer, Besitzer, Bauherrn oder Bauleiter sind auch die Bauunternehmer und ihre leitenden Organe
 sowie Bauhandwerker strafbar, wenn sie bei den Widerhandlungen mitgewirkt haben.
@@ -1179,6 +1174,14 @@ Art. 88
 
 Bis zum Inkrafttreten der Gesetzgebung über das Verwaltungsgericht können Verfügungen und Entscheide des
 Regierungsrates beim Obergericht angefochten werden.
+Art. 88a
+
+Übergangsbestimmungen zur Änderung
+vom 11. Juni 2014 29
+
+Bei Neuanlagen und Ausbauprojekte von Strassen, für welche beim Inkrafttreten der Änderung vom 11. Juni 2014
+bereits Kredite für die Ausführung beschlossen wurden, gelten bezüglich Kostenverteilung, Finanzkompetenz und
+Referendumsrecht weiterhin die bisherigen Bestimmungen 3 .
 Art. 89
 
 Änderung bestehender Gesetze
@@ -1337,3 +1340,7 @@ Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92
 28
 
 Fassung gemäss Landratsbeschluss vom 1. April 2009, A 2009, 517, 1288; in Kraft seit 1. August 2009
+
+29
+
+Fassung gemäss Landratsbeschluss vom 11. Juni 2014, A 2014, 1119, 1578; in Kraft seit 1. Oktober 2014
