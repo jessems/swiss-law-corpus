@@ -1,0 +1,101 @@
+---
+jurisdiction: "BE"
+number: "439.175"
+title: "Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV)"
+lang: "de"
+version: "2014-10-01"
+source: "https://www.lexfind.ch/tolv/133666/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23842"
+format: "pdf"
+---
+
+1
+
+439.175
+
+Regierungsratsbeschluss
+betreffend den Beitritt zur Interkantonalen Vereinbarung über die Beiträge
+an die Bildungsgänge der höheren Fachschulen (HFSV)
+vom 03.09.2014 (Stand 01.10.2014)
+
+Der Regierungsrat des Kantons Bern,
+gestützt auf Artikel 88 Absatz 4 der Verfassung des Kantons Bern vom 6. Juni
+1993 (KV 1)) und Artikel 54 des Gesetzes vom 14. Juni 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerG 2)),auf Antrag der Erziehungsdirektion,
+beschliesst:
+Art. 1
+1
+Der Kanton Bern tritt der unter der BSG-Nummer 439.175-1 veröffentlichten
+interkantonalen Vereinbarung vom 22. März 2012 über Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV) bei.
+Art. 2
+1
+Die Zuständigkeit für den Abschluss von Leistungsvereinbarungen gemäss
+Artikel 3 Absatz 1 Buchstabe b richtet sich nach der Gesetzgebung über die
+Berufsbildung, die Weiterbildung und die Berufsberatung.
+Art. 3
+1
+Die Erziehungsdirektion wird ermächtigt, die Bildungsgänge gemäss Artikel 4
+Absatz 1 zu melden.
+Art. 4
+1
+Die Erziehungsdirektion bewilligt die entsprechenden Ausgaben.
+Art. 5
+1
+Dieser Beschluss tritt am 1. Oktober 2014 in Kraft. Er ist in Anwendung der
+Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 3) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+1)
+
+BSG 101.1
+BSG 435.11
+3)
+BSG 103.1
+* Änderungstabellen am Schluss des Erlasses
+14-78
+2)
+
+439.175
+Bern, 3. September 2014
+
+2
+Im Namen des Regierungsrates
+Die Präsidentin: Egger-Jenzer
+Der Staatsschreiber: Auer
+
+3
+
+439.175
+
+Änderungstabelle - nach Beschluss
+Beschluss
+03.09.2014
+
+Inkrafttreten
+01.10.2014
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+14-78
+
+439.175
+
+4
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+03.09.2014
+
+Inkrafttreten
+01.10.2014
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+14-78
