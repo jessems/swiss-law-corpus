@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.215"
 title: "Reglement über die Funktionszulagen für Professorinnen und Professoren der Universität"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/126635/de"
+version: "2014-10-01"
+source: "https://www.lexfind.ch/tolv/126637/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22646"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Reglement
 und Professoren der Universität
 (vom 4. Februar 2000)1
 I. Bemessung
-§ 1.5 Die Zulage für die Prorektorinnen und Prorektoren beträgt Prorektorate
+§ 1.3 Die Zulage für die Prorektorinnen und Prorektoren beträgt Prorektorate
 Fr. 40 000.
 § 2. Die Zulage für die Dekaninnen und Dekane beträgt:
 Dekanate
@@ -41,7 +41,7 @@ zwischen Fr. 4000 und Fr. 12 000.
 2 Sie wird von der Fakultätsversammlung festgelegt und richtet sich
 nach dem Umfang der anfallenden Dekanatsgeschäfte. Abweichungen
 sind nach Absprache mit der Universitätsleitung möglich.
-3 Den Fakultäten steht für Prodekanatszulagen folgender Gesamtbetrag zur Verfügung:4
+3 Den Fakultäten steht für Prodekanatszulagen folgender Gesamtbetrag zur Verfügung:2
 Theologische Fakultät
 Fr. 10 000
 Rechtswissenschaftliche Fakultät
@@ -57,9 +57,10 @@ Fr. 40 000
 Mathematisch-naturwissenschaftliche Fakultät
 Fr. 20 000
 § 4. 1 Die Zulage für die Vorsteherinnen und Vorsteher sowie die InstitutsDirektorinnen und Direktoren von Instituten, Kliniken und weiteren leitungen
-Organisationseinheiten beträgt zwischen Fr. 8000 und Fr. 20 000.
+Organisationseinheiten beträgt zwischen Fr. 8000 und Fr. 20 000. Die
+Universitätsleitung kann die Zulage auf weitere mit Leitungsfunktionen betraute Personen aufteilen.5
 
-1. 7. 11 - 73
+1. 10. 14 - 86
 
 1
 
@@ -79,13 +80,18 @@ Fr. 20 000
 4 Wird die Leitungsfunktion für weniger als vier Jahre übertragen,
 entfällt die Ausrichtung einer Zulage. Ausgenommen sind Interimslösungen.
 
+Zulagen
+ad personam
+
+§ 4 a.4 Die Universitätsleitung kann in begründeten Fällen weiteren Personen Zulagen für besondere Leitungsaufgaben ad personam
+zusprechen. Die Höhe der Zulage richtet sich nach § 4.
+
 II. Ausgestaltung
 Art
 
-§ 5. 1 Es handelt sich um jährliche Zulagen, die im Sinne von § 5
-Abs. 2 der Statuten der Versicherungskasse für das Staatspersonal vom
-22. Mai 19963 keine Bestandteile der anrechenbaren Besoldung bilden.
-2 Sie können weder aufgeteilt noch abgetreten werden.
+§ 5.5 Es handelt sich um jährliche Zulagen, die im Sinne von § 5
+Abs. 1 der Statuten der Versicherungskasse für das Staatspersonal vom
+22. Mai 1996 Bestandteile der anrechenbaren Besoldung bilden.
 
 Festlegung
 
@@ -94,19 +100,16 @@ personellen Wechsel überprüft.
 § 7.5
 
 Auszahlung
-Anpassung
+Anpassungen
 
-Die Zulagen werden monatlich ausbezahlt.
+Die Auszahlung erfolgt in monatlichen Raten.
 
-§ 8. Die Zulagen sind entsprechend den Regelungen gemäss allgemeinem kantonalem Personalrecht2 den Reallohnänderungen sowie
-der Teuerung anzupassen.
+§ 8.5 Die Zulagen werden entsprechend den Regelungen gemäss
+allgemeinem kantonalem Personalrecht den Reallohnänderungen sowie
+der Teuerung angepasst.
 
-III. Schluss- und Übergangsbestimmungen
-Institutsleitungen
-
-§ 9. Für Institutsleitungen, denen die Funktion vor dem 1. März
-2000 übertragen wurde, gilt die bisherige Zulagenregelung bis zum
-31. August 2000.
+III. Schlussbestimmung5
+§ 9.6
 
 2
 
@@ -121,14 +124,18 @@ Inkrafttreten
 1
 
 OS 56, 79.
-LS 177.10, LS 177.11, LS 177.111.
-3 LS 177.21.
-4 Fassung gemäss URB vom 29. März 2004 (OS 59, 95). In Kraft seit 1. März
+Fassung gemäss URB vom 29. März 2004 (OS 59, 95). In Kraft seit 1. März
 2004.
-5 Fassung gemäss URB vom 13. Dezember 2010 (OS 66, 270; ABl 2010, 3134).
+3 Fassung gemäss URB vom 13. Dezember 2010 (OS 66, 270; ABl 2010, 3134).
 In Kraft seit 1. August 2011.
+4 Eingefügt durch URB vom 23. Juni 2014 (OS 69, 362; ABl 2014-07-04). In
+Kraft seit 1. Oktober 2014.
+5 Fassung gemäss URB vom 23. Juni 2014 (OS 69, 362; ABl 2014-07-04). In
+Kraft seit 1. Oktober 2014.
+6 Aufgehoben durch URB vom 23. Juni 2014 (OS 69, 362; ABl 2014-07-04). In
+Kraft seit 1. Oktober 2014.
 2
 
-1. 7. 11 - 73
+1. 10. 14 - 86
 
 3
