@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Organisationsverordnung vom 17. Februar 2010 für das Eidgenössische Finanzdepartement (OV-EFD)"
 short: "OV-EFD"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20120101-de-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20141001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20141001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Eidgenössische Finanzdepartement
 172.215.1
 
 (OV-EFD)
-vom 17. Februar 2010 (Stand am 1. Januar 2012)
+vom 17. Februar 2010 (Stand am 1. Oktober 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -66,7 +66,7 @@ SR 172.010.1
 
 172.215.1
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
 
 c.
 
@@ -110,8 +110,9 @@ Supportleistungen: die wirtschaftliche Erbringung repetitiver und standardisiert
 4 Bei der Verfolgung dieser Ziele trägt das EFD der europäischen und der weltwei-
 
 ten Entwicklung Rechnung. Es wahrt in Zusammenarbeit insbesondere mit dem
-Eidgenössischen Departement für auswärtige Angelegenheiten (EDA), dem Eidgenössischen Volkswirtschaftsdepartement (EVD; Aussenwirtschaft), der Schweizerischen Nationalbank (SNB) und der Eidgenössischen Finanzmarktaufsicht (FINMA)
-die Interessen der Schweiz in internationalen Finanz-, Steuer- und Währungsangelegenheiten gegenüber dem Ausland.
+Eidgenössischen Departement für auswärtige Angelegenheiten (EDA), dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF3; Aussenwirtschaft), der Schweizerischen Nationalbank (SNB) und der Eidgenössischen
+Finanzmarktaufsicht (FINMA) die Interessen der Schweiz in internationalen
+Finanz-, Steuer- und Währungsangelegenheiten gegenüber dem Ausland.
 Art. 2
 
 Grundsätze der Departementstätigkeiten
@@ -119,12 +120,20 @@ Grundsätze der Departementstätigkeiten
 Das EFD beachtet die allgemeinen Grundsätzen der Verwaltungstätigkeit (Art. 11
 RVOV), es wahrt das Prinzip der Subsidiarität staatlicher Tätigkeit und richtet sich
 nach den folgenden Grundsätzen:
+a.
+
+3
 
 2
 
-a.
-
 Es arbeitet mit der Wirtschaft, den Sozialpartnern und den Kantonen zusammen.
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+
+Organisationsverordnung für das EFD. V
+
+172.215.1
 
 b.
 
@@ -133,10 +142,6 @@ Es trägt den Anliegen der Bürgerinnen und Bürger Rechnung.
 c.
 
 Es fördert nachhaltige und administrativ einfache Lösungen.
-
-Organisationsverordnung für das EFD
-
-172.215.1
 
 d.
 
@@ -152,15 +157,15 @@ Besondere Zuständigkeit
 
 1 Das EFD verfolgt und beurteilt Widerhandlungen gegen die Strafbestimmungen
 
-des Finanzmarktaufsichtsgesetzes vom 22. Juni 20073 (FINMAG) und der Finanzmarktgesetze gemäss Artikel 1 FINMAG (Art. 50 Abs. 1 FINMAG).
+des Finanzmarktaufsichtsgesetzes vom 22. Juni 20074 (FINMAG) und der Finanzmarktgesetze gemäss Artikel 1 FINMAG (Art. 50 Abs. 1 FINMAG).
 2 Es vollzieht in seinem Zuständigkeitsbereich das Verantwortlichkeitsgesetz vom
 
-14. März 19584.
+14. März 19585.
 3 Es
 
 instruiert Beschwerden gegen Entscheide des Eidgenössischen Justiz- und
 Polizeidepartements, die sich nicht auf Bundespersonalrecht stützen (Art. 75 Abs. 2
-des Verwaltungsverfahrensgesetzes vom 20. Dez. 19685).
+des Verwaltungsverfahrensgesetzes vom 20. Dez. 19686).
 
 Art. 4
 
@@ -176,17 +181,38 @@ bei der Wahrnehmung ihrer Zuständigkeiten, wie sie in der Bundesgesetzgebung
 festgelegt sind.
 
 2. Kapitel: Verwaltungseinheiten der zentralen Bundesverwaltung
-1. Abschnitt: Generalsekretariat
+1. Abschnitt:
+Generalsekretariat und Delegierte oder Delegierter des Bundes
+für Mehrsprachigkeit7
 Art. 5
 
-…6
+Generalsekretariat8
 
 Das Generalsekretariat (GS) übt die Funktionen nach Artikel 42 RVOG aus und
 nimmt die folgenden Hauptaufgaben wahr:
 a.
 
+4
+5
+6
+7
+8
+
 Es unterstützt den Departementsvorsteher oder die Departementsvorsteherin
 als Mitglied des Bundesrates und bei der Leitung des Departements.
+SR 956.1
+SR 170.32
+SR 172.021
+Fassung gemäss Ziff. II 2 der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2987).
+Fassung gemäss Ziff. II 2 der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2987).
+
+3
+
+172.215.1
+
+Bundesrat und Bundesverwaltung
 
 b.
 
@@ -196,40 +222,30 @@ c.
 
 Es ist verantwortlich für die Informationsbeschaffung, die Informationsplanung und die Kommunikation auf Departementsstufe.
 
-d.7 Es stellt Logistikdienste bereit und steuert die Ressourcenbedürfnisse des
+d.9 Es stellt Logistikdienste bereit und steuert die Ressourcenbedürfnisse des
 Departements in Abstimmung mit den Ämtern.
-3
-4
-5
-6
-
-SR 956.1
-SR 170.32
-SR 172.021
-Aufgehoben durch Anhang Ziff. 3 der Bundesinformatikverordnung vom 9. Dez. 2011,
-mit Wirkung seit 1. Jan. 2012 (AS 2011 6093).
-
-3
-
-172.215.1
-
-Bundeskanzlei und eidgenössische Departemente
-
-dbis.8Es begleitet die Rechtsetzung auf Departementsstufe und erarbeitet die
+dbis.10 Es begleitet die Rechtsetzung auf Departementsstufe und erarbeitet die
 Rechtserlasse im Bereich der nationalen Finanzmarktregulierung.
 e.
 
 Es ist zuständig für die Erfüllung der Aufgaben nach Artikel 3, die Beurteilung von Personalbeschwerden im EFD (Art. 35 des Bundespersonalgesetzes
-vom 24. März 20009) sowie die allgemeine Rechtsberatung auf Departementsstufe.
+vom 24. März 200011) sowie die allgemeine Rechtsberatung auf Departementsstufe.
 
 f.
 
 Es erbringt zugunsten der Verwaltungseinheiten des EFD Unterstützungsleistungen im Bereich Übersetzung.
 
-g.10 Es erbringt administrative Leistungen zugunsten des Staatssekretariats für
+g.12 Es erbringt administrative Leistungen zugunsten des Staatssekretariats für
 internationale Finanzfragen (SIF) und des Informatiksteuerungsorgans des
 Bundes (ISB).
-Art. 611
+Art. 613
+
+Delegierte oder Delegierter des Bundes für Mehrsprachigkeit
+
+1 Die oder der Delegierte des Bundes für Mehrsprachigkeit ist dem GS unterstellt.
+2 Sie oder er nimmt die in der Sprachenverordnung vom 4. Juni 201014 genannten
+
+Aufgaben wahr.
 
 2. Abschnitt: Staatssekretariat für internationale Finanzfragen
 Art. 7
@@ -240,26 +256,17 @@ Ziele und Funktionen
 
 a.
 
-Es wahrt in Zusammenarbeit insbesondere mit dem EDA, dem EVD (Aussenwirtschaft), der SNB und der FINMA die Interessen der Schweiz in internationalen Finanz-, Steuer- und Währungsangelegenheiten gegenüber
-dem Ausland.
-
-b.12 Es fördert die internationale Wettbewerbsfähigkeit und die Integrität des Finanzplatzes Schweiz sowie den Zutritt zu ausländischen Finanzmärkten und
-die Stabilität des schweizerischen Finanzsektors und trägt, unter Beachtung
-der internationalen Akzeptanz, zur Verbesserung der steuerlichen Standortfaktoren bei.
-2 Zur Verfolgung seiner Ziele nimmt das SIF die folgenden Funktionen wahr:
-
-a.
-
-7
-8
 9
 10
 11
 12
+13
+14
 
 4
 
-Es unterstützt das EFD und den Bundesrat bei der Koordination und der strategischen Führung in internationalen Finanz-, Steuer- und Währungsangelegenheiten sowie in internationalen Zollangelegenheiten, soweit nicht
+Es wahrt in Zusammenarbeit insbesondere mit dem EDA, dem WBF (Aussenwirtschaft), der SNB und der FINMA die Interessen der Schweiz in internationalen Finanz-, Steuer- und Währungsangelegenheiten gegenüber
+dem Ausland.
 
 Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011
 (AS 2011 3787).
@@ -268,18 +275,26 @@ Eingefügt durch Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011
 SR 172.220.1
 Fassung gemäss Anhang Ziff. 3 der Bundesinformatikverordnung vom 9. Dez. 2011,
 in Kraft seit 1. Jan. 2012 (AS 2011 6093).
-Aufgehoben durch Ziff. I der V vom 17. Aug. 2011, mit Wirkung seit 1. Sept. 2011
-(AS 2011 3787).
-Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011
-(AS 2011 3787).
+Fassung gemäss Ziff. II 2 der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2987).
+SR 411.11
 
-Organisationsverordnung für das EFD
+Organisationsverordnung für das EFD. V
 
 172.215.1
 
+b.15 Es fördert die internationale Wettbewerbsfähigkeit und die Integrität des Finanzplatzes Schweiz sowie den Zutritt zu ausländischen Finanzmärkten und
+die Stabilität des schweizerischen Finanzsektors und trägt, unter Beachtung
+der internationalen Akzeptanz, zur Verbesserung der steuerlichen Standortfaktoren bei.
+2 Zur Verfolgung seiner Ziele nimmt das SIF die folgenden Funktionen wahr:
+
+a.
+
+Es unterstützt das EFD und den Bundesrat bei der Koordination und der strategischen Führung in internationalen Finanz-, Steuer- und Währungsangelegenheiten sowie in internationalen Zollangelegenheiten, soweit nicht
 aussenwirtschaftspolitische Fragen im Zuständigkeitsbereich des Staatssekretariates für Wirtschaft (SECO) betroffen sind.
-b.13 Es erarbeitet die Grundlagen der internationalen Finanz-, Steuer- und Währungsangelegenheiten, der Finanzmarktpolitik und der internationalen Finanzmarktregulierung.
-c.14 Es erarbeitet die Rechtserlasse im Bereich der internationalen Finanz-, Steuer- und Währungsangelegenheiten und der Amtshilfe in Steuersachen.
+
+b.16 Es erarbeitet die Grundlagen der internationalen Finanz-, Steuer- und Währungsangelegenheiten, der Finanzmarktpolitik und der internationalen Finanzmarktregulierung.
+c.17 Es erarbeitet die Rechtserlasse im Bereich der internationalen Finanz-, Steuer- und Währungsangelegenheiten und der Amtshilfe in Steuersachen.
 d.
 
 Es betreut die internationalen Finanz-, Steuer- und Währungsangelegenheiten federführend und führt die entsprechenden internationalen Verhandlungen.
@@ -295,28 +310,19 @@ Es vertritt die Schweiz in internationalen Organisationen und Fachgremien,
 die sich mit internationalen Finanz-, Steuer- und Währungsangelegenheiten
 befassen.
 
-g.15 Es pflegt die Beziehungen des Bundes zur SNB im Bereich der internationalen Währungszusammenarbeit und der Finanzmarktstabilität sowie zur
+g.18 Es pflegt die Beziehungen des Bundes zur SNB im Bereich der internationalen Währungszusammenarbeit und der Finanzmarktstabilität sowie zur
 FINMA im Bereich der Finanzmarktpolitik und der internationalen Finanzmarktregulierung.
-h.16 Es pflegt in seinem Zuständigkeitsbereich den Kontakt zu den Branchenverbänden und den ausländischen Behörden.
-i.17 Es informiert über internationale Finanz-, Steuer- und Währungsangelegenheiten.
-
-3. Abschnitt: Eidgenössische Finanzverwaltung
-Art. 8
-
-Ziele und Funktionen
-
-1 Die Eidgenössische Finanzverwaltung (EFV) verfolgt die folgenden Ziele:
-
-a.
-
-13
-14
+h.19 Es pflegt in seinem Zuständigkeitsbereich den Kontakt zu den Branchenverbänden und den ausländischen Behörden.
+i.20 Es informiert über internationale Finanz-, Steuer- und Währungsangelegenheiten.
 15
 16
 17
+18
+19
+20
 
-Sie stellt den Überblick über den Finanzhaushalt des Bundes sicher.
-
+Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011
+(AS 2011 3787).
 Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011
 (AS 2011 3787).
 Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011
@@ -332,7 +338,18 @@ Eingefügt durch Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011
 
 172.215.1
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
+
+3. Abschnitt: Eidgenössische Finanzverwaltung
+Art. 8
+
+Ziele und Funktionen
+
+1 Die Eidgenössische Finanzverwaltung (EFV) verfolgt die folgenden Ziele:
+
+a.
+
+Sie stellt den Überblick über den Finanzhaushalt des Bundes sicher.
 
 b.
 
@@ -358,6 +375,11 @@ bevorzugte Stellung am Geld- und Kapitalmarkt.
 2 Zur Verfolgung ihrer Ziele nimmt die EFV insbesondere die folgenden Funktionen
 
 wahr:
+
+21
+
+6
+
 a.
 
 Sie entwirft Sanierungs- und Sparmassnahmen, wenn sich dies zur zeitgerechten Erreichung der Haushaltziele als notwendig erweist.
@@ -376,7 +398,7 @@ d.
 
 Sie erarbeitet die Rechtserlasse im Bereich des:
 1. Finanzhaushaltrechts;
-2.18 Währungs- und Nationalbankrechts, soweit nicht die Finanzmarktstabilität betroffen ist.
+2.21 Währungs- und Nationalbankrechts, soweit nicht die Finanzmarktstabilität betroffen ist.
 
 e.
 
@@ -390,7 +412,14 @@ g.
 
 Sie pflegt die Beziehungen des Bundes zur SNB, soweit nicht das SIF zuständig ist.
 
+Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011
+(AS 2011 3787).
+
+Organisationsverordnung für das EFD. V
+
 Art. 9
+
+172.215.1
 
 Besondere Bestimmungen
 
@@ -398,20 +427,9 @@ Besondere Bestimmungen
 
 a.
 
-18
-
-6
-
 Sie besorgt die Geldbeschaffung und -anlage des Bundes.
 
-Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011
-(AS 2011 3787).
-
-Organisationsverordnung für das EFD
-
 b.
-
-172.215.1
 
 Sie erarbeitet und vollzieht die Erlasse über den bundesstaatlichen Finanzausgleich.
 
@@ -426,7 +444,7 @@ Sie führt das «Dienstleistungszentrum Finanzen» des EFD.
 2 Sie organisiert die Haushalt- und Rechnungsführung sowie die Zahlungsabwick-
 
 lung in der Bundesverwaltung. Sie erlässt die dazu erforderlichen Weisungen.
-3 Der EFV unterstellt sind folgende Einheiten:19
+3 Der EFV unterstellt sind folgende Einheiten:22
 
 a.
 
@@ -450,7 +468,7 @@ die Eidgenössische Münzstätte (Swissmint).
 
 4 Die Einheiten nach Absatz 3 werden mittels Leistungsauftrag und Globalbudget
 
-(FLAG) geführt.20
+(FLAG) geführt.23
 
 4. Abschnitt: Eidgenössisches Personalamt
 Art. 10
@@ -469,15 +487,14 @@ b.
 Es stellt eine sparsame und wirtschaftliche Verwendung der finanziellen und
 personellen Ressourcen sicher.
 
-c.21 Es fördert innerhalb der Bundesverwaltung die Gleichstellung von Frau und
+c.24 Es fördert innerhalb der Bundesverwaltung die Gleichstellung von Frau und
 Mann.
-d.22 Es fördert innerhalb der Bundesverwaltung die Mehrsprachigkeit, die angemessene Vertretung der Sprachgemeinschaften und die Verständigung zwischen den Sprachgemeinschaften und nimmt die Aufgabe der Delegierten
-oder des Delegierten für Mehrsprachigkeit der Bundesverwaltung wahr.
+d.25 …
 
-19
-20
-21
 22
+23
+24
+25
 
 Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011
 (AS 2011 3787).
@@ -485,16 +502,16 @@ Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011
 (AS 2011 3787).
 Fassung gemäss Anhang Ziff. II 3 der Sprachenverordnung vom 4. Juni 2010, in Kraft
 seit 1. Juli 2010 (AS 2010 2653).
-Fassung gemäss Anhang Ziff. II 3 der Sprachenverordnung vom 4. Juni 2010, in Kraft
-seit 1. Juli 2010 (AS 2010 2653).
+Aufgehoben durch Ziff. II 2 der V vom 27. Aug. 2014, mit Wirkung seit 1. Okt. 2014
+(AS 2014 2987).
 
 7
 
 172.215.1
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
 
-e.23 Es stellt eine bedarfsgerechte und praxisnahe Aus- und Weiterbildung des
+e.26 Es stellt eine bedarfsgerechte und praxisnahe Aus- und Weiterbildung des
 Personals sicher; ausgenommen ist die Fachausbildung.
 2 Zur Verfolgung seiner Ziele nimmt das EPA insbesondere die folgenden Funk-
 
@@ -567,7 +584,7 @@ Ziele und Funktionen
 
 a.
 
-23
+26
 
 8
 
@@ -576,7 +593,7 @@ notwendigen Einnahmen.
 Eingefügt durch Anhang Ziff. II 3 der Sprachenverordnung vom 4. Juni 2010, in Kraft
 seit 1. Juli 2010 (AS 2010 2653).
 
-Organisationsverordnung für das EFD
+Organisationsverordnung für das EFD. V
 
 b.
 
@@ -597,13 +614,13 @@ b.
 Sie setzt in Zusammenarbeit mit den Kantonen die formelle Harmonisierung
 der direkten Steuern von Bund, Kantonen und Gemeinden um.
 
-c.24 Sie informiert über nationale Steuerfragen und in Absprache mit dem SIF
+c.27 Sie informiert über nationale Steuerfragen und in Absprache mit dem SIF
 über Fragen der Umsetzung des internationalen Steuerrechts.
 d.
 
 Sie leistet ihren Beitrag für ein gutes Steuerklima und für die Fortentwicklung des Steuerwesens.
 
-Art. 1325
+Art. 1328
 
 Besondere Aufgaben
 
@@ -635,8 +652,8 @@ Ziele und Funktionen
 
 1 Die EZV verfolgt die folgenden Ziele:
 
-24
-25
+27
+28
 
 a.
 
@@ -657,7 +674,7 @@ Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011
 172.215.1
 c.
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
 
 Sie verhütet und bekämpft illegale Handlungen im Grenzraum und trägt damit zur inneren Sicherheit des Landes und zum Schutz der Bevölkerung bei.
 
@@ -732,7 +749,7 @@ c.
 
 Es setzt die verfügbaren Mittel wirtschaftlich und wirksam ein.
 
-Organisationsverordnung für das EFD
+Organisationsverordnung für das EFD. V
 
 Art. 17
 
@@ -804,12 +821,12 @@ Ziele und Funktionen
 
 172.215.1
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
 
 a.
 
 Es sorgt nach Massgabe von Artikel 6 der Verordnung vom 5. Dezember
-200826 über das Immobilienmanagement und die Logistik des Bundes
+200829 über das Immobilienmanagement und die Logistik des Bundes
 (VILB) für die Unterbringung insbesondere:
 1. der Bundesverwaltung;
 2. der Bundesversammlung und der Parlamentsdienste;
@@ -859,20 +876,20 @@ b.
 Es leitet die Beschaffungskommission des Bundes (BKB) und führt deren
 Sekretariat.
 
-c.27 Es leitet das Kompetenzzentrum Beschaffungswesen Bund (KBB).
+c.30 Es leitet das Kompetenzzentrum Beschaffungswesen Bund (KBB).
 d.
 
 Es ist die Vollzugsbehörde des Bundes gemäss der Bauprodukteverordnung
-vom 27. November 200028 und führt das Sekretariat der Kommission für
+vom 27. November 200031 und führt das Sekretariat der Kommission für
 Bauprodukte.
 
 2 Es kann seine Leistungen gemäss den Vorgaben der Finanzhaushaltgesetzgebung
 
 auch Dritten erbringen.
 
-26
-27
-28
+29
+30
+31
 
 12
 
@@ -881,11 +898,11 @@ Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011
 (AS 2011 3787).
 SR 933.01
 
-Organisationsverordnung für das EFD
+Organisationsverordnung für das EFD. V
 
 172.215.1
 
-9. Abschnitt:29 Informatiksteuerungsorgan des Bundes
+9. Abschnitt:32 Informatiksteuerungsorgan des Bundes
 Art. 20a
 1 Das Informatiksteuerungsorgan des Bundes (ISB) ist eine Verwaltungseinheit nach
 
@@ -907,7 +924,7 @@ c.
 Es unterstützt den sicheren Betrieb kritischer Informationsinfrastrukturen in
 der Schweiz.
 
-4 Zur Verfolgung seiner Ziele nimmt das ISB insbesondere die in der Bundesinformatikverordnung vom 9. Dezember 201130 aufgeführten Aufgaben und Funktionen
+4 Zur Verfolgung seiner Ziele nimmt das ISB insbesondere die in der Bundesinformatikverordnung vom 9. Dezember 201133 aufgeführten Aufgaben und Funktionen
 wahr.
 
 3. Kapitel: Verwaltungseinheiten der dezentralen Bundesverwaltung
@@ -937,9 +954,9 @@ Sie leistet einen Beitrag zur Förderung der Gesundheit, insbesondere im Bereich
 
 wahr:
 
-29
+32
 
-30
+33
 
 a.
 
@@ -957,7 +974,7 @@ SR 172.010.58
 
 172.215.1
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
 
 c.
 
@@ -967,10 +984,7 @@ d.
 
 Sie beschafft, lagert und verkauft hochprozentigen Alkohol.
 
-e.
-
-…31
-
+e.34 …
 Art. 22
 
 Besondere Bestimmungen
@@ -996,20 +1010,20 @@ Art. 23
 1 Die FINMA ist die Aufsichtsbehörde des Bundes über den Finanzmarkt.
 2 Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten
 
-sich nach dem FINMAG32.
+sich nach dem FINMAG35.
 
 3. Abschnitt: Pensionskasse des Bundes PUBLICA
 Art. 24
 1 Die Pensionskasse des Bundes PUBLICA führt für die Arbeitgeber nach Artikel 4
 
-des PUBLICA-Gesetzes vom 20. Dezember 200633 die berufliche Vorsorge durch.
+des PUBLICA-Gesetzes vom 20. Dezember 200636 die berufliche Vorsorge durch.
 2 Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten
 
 sich nach dem PUBLICA-Gesetz.
 
-31
-32
-33
+34
+35
+36
 
 14
 
@@ -1018,7 +1032,7 @@ Aufgehoben durch Ziff. II 1 der V vom 31. Aug. 2011, mit Wirkung seit 1. Nov. 20
 SR 956.1
 SR 172.222.1
 
-Organisationsverordnung für das EFD
+Organisationsverordnung für das EFD. V
 
 172.215.1
 
@@ -1061,7 +1075,7 @@ Art. 28
 
 Aufhebung bisherigen Rechts
 
-Die Organisationsverordnung vom 11. Dezember 200034 für das Eidgenössische
+Die Organisationsverordnung vom 11. Dezember 200037 für das Eidgenössische
 Finanzdepartement wird aufgehoben.
 Art. 29
 
@@ -1074,7 +1088,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2010 in Kraft.
 
-34
+37
 
 [AS 2001 267, 2003 1801 Art. 19 2122 3687 Anhang Ziff. II 1, 2007 1409, 2008 2181
 Ziff. II 1 5363 Anhang Ziff. 2]
@@ -1083,16 +1097,16 @@ Ziff. II 1 5363 Anhang Ziff. 2]
 
 172.215.1
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
 
 Anhang
 (Art. 29)
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…35
+…38
 
-35
+38
 
 16
 
