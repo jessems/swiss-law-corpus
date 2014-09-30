@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/746"
 title: "Ordinanza del DDPS del 9 dicembre 2003 concernente il personale militare (OPers mil)"
 short: "OPers mil"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20120101-it-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20141001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente il personale militare
 172.220.111.310.2
 
 (OPers mil)
-del 9 dicembre 2003 (Stato 1° gennaio 2012)
+del 9 dicembre 2003 (Stato 1° ottobre 2014)
 
 Il Dipartimento federale della difesa, della protezione della popolazione
 e dello sport (DDPS),
@@ -56,6 +56,7 @@ Campo d’applicazione
 1 La presente ordinanza si applica al personale militare ai sensi dell’articolo 47
 
 capoversi 1–3 della legge militare del 3 febbraio 19954.
+2 Essa non si applica:
 
 RU 2003 5015
 1
@@ -72,9 +73,7 @@ RS 510.10
 
 172.220.111.310.2
 
-Personale federale
-
-2 Essa non si applica:
+Consiglio federale e Amministrazione federale
 
 a.
 
@@ -117,6 +116,13 @@ del PF di Zurigo per l’ammissione al ciclo di studi di bachelor per ufficiali 
 professione oppure dispongono di un attestato federale di capacità dopo una
 formazione professionale di base di almeno tre anni con un esame di fine
 tirocinio ai sensi della legge del 13 dicembre 20026 sulla formazione professionale (LFPr);
+
+5
+6
+7
+
+2
+
 b.
 
 possiedono conoscenze di una seconda lingua nazionale;
@@ -125,12 +131,11 @@ c.
 
 hanno superato l’esame d’idoneità per ufficiali di professione;
 
-d.7 hanno conseguito il grado di:
-5
-6
-7
+d.7
 
-2
+hanno conseguito il grado di:
+1. primotenente e assolto il corso di formazione alla condotta I o il corso
+di formazione di stato maggiore I, oppure
 
 Nuovo testo giusta il n. I dell’O del DDPS del 6 dic. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6109).
@@ -138,15 +143,11 @@ RS 412.10
 Nuovo testo giusta il n. I dell’O del DDPS del 6 dic. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6109).
 
-Personale militare
+Personale militare. O del DDPS
 
-1.
 2.
 
 172.220.111.310.2
-
-primotenente e assolto il corso di formazione alla condotta I o il corso
-di formazione di stato maggiore I, oppure
 
 di tenente e assolto il ciclo di studi di bachelor per ufficiali di professione
 del PF di Zurigo;
@@ -181,10 +182,6 @@ Art. 6
 Condizioni per l’assunzione degli ufficiali di professione specialisti
 
 Possono essere assunte come ufficiali di professione specialisti le persone che:
-
-8
-9
-
 a.
 
 dispongono di un certificato di capacità relativo a un tirocinio della durata di
@@ -219,15 +216,6 @@ h.
 
 possiedono la licenza di condurre della categoria B.
 
-RS 512.271
-RS 412.10
-
-3
-
-172.220.111.310.2
-
-Personale federale
-
 Sezione 2: Sottufficiali di professione
 Art. 7
 
@@ -237,6 +225,19 @@ Condizioni per l’assunzione dei sottufficiali di professione
 
 essere assunte come sottufficiali di professione a partire dall’inizio
 dell’istruzione di base le persone che:
+
+8
+9
+
+RS 512.271
+RS 412.10
+
+3
+
+172.220.111.310.2
+
+Consiglio federale e Amministrazione federale
+
 a.
 
 dispongono di un certificato di capacità relativo a un tirocinio della durata di
@@ -250,10 +251,7 @@ c.
 
 hanno superato l’esame d’idoneità per sottufficiali di professione;
 
-d.11
-
-rivestono un grado di sottufficiale;
-
+d.11 rivestono nell’Esercito svizzero un grado di sottufficiale superiore;
 e.
 
 hanno ottenuto buone qualificazioni nei servizi militari precedenti;
@@ -279,13 +277,6 @@ Art. 8
 Condizioni per l’assunzione dei sottufficiali di professione specialisti
 
 Possono essere assunte come sottufficiali di professione specialisti le persone che:
-
-10
-11
-12
-
-4
-
 a.
 
 dispongono di un certificato di capacità relativo a un tirocinio della durata di
@@ -320,17 +311,24 @@ h.
 
 possiedono la licenza di condurre della categoria B.
 
-RS 412.10
-Nuovo testo giusta il n. I dell’O del DDPS del 12 dic. 2006 (RU 2006 5273).
-RS 412.10
-
-Personale militare
-
-172.220.111.310.2
-
 Sezione 3: Soldati di professione
 Art. 9
 Possono essere assunte come soldati di professione le persone che:
+10
+11
+12
+
+4
+
+RS 412.10
+Nuovo testo giusta il n. I dell’O del DDPS del 28 ago. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2813).
+RS 412.10
+
+Personale militare. O del DDPS
+
+172.220.111.310.2
+
 a.
 
 dispongono di un certificato di capacità relativo a un tirocinio della durata di
@@ -393,6 +391,9 @@ hanno superato un esame d’idoneità per militari a contratto temporaneo.
 
 del datore di lavoro, il capo dell’esercito può riconoscere altre qualifiche professionali ai sensi del capoverso 1 lettera a.
 
+Capitolo 3: Istruzione di base e sviluppo del personale
+(art. 4 e 5 OPers)
+
 13
 14
 15
@@ -406,10 +407,7 @@ RS 412.10
 
 172.220.111.310.2
 
-Personale federale
-
-Capitolo 3: Istruzione di base e sviluppo del personale
-(art. 4 e 5 OPers)
+Consiglio federale e Amministrazione federale
 
 Sezione 1: Istruzione di base
 Art. 11
@@ -446,6 +444,8 @@ loro prestazioni e delle loro attitudini.
 2 In via eccezionale gli ufficiali e i sottufficiali di professione possono essere trasfe-
 
 riti, nel quadro di una misura di sviluppo del personale, in un posto con classe di
+stipendio inferiore; in tal caso essi mantengono le loro condizioni d’assunzione per
+tre anni al massimo.
 
 16
 17
@@ -461,12 +461,10 @@ RS 512.271
 [RU 1997 553. RU 2005 2505 art. 11]. Vedi ora l’O del DDPS del 23 giu. 2005
 concernente la Scuola per sottufficiali di professione dell’esercito (RS 512.413).
 
-Personale militare
+Personale militare. O del DDPS
 
 172.220.111.310.2
 
-stipendio inferiore; in tal caso essi mantengono le loro condizioni d’assunzione per
-tre anni al massimo.
 3 Gli ufficiali di professione ai quali è assegnata la funzione di capo basi del perso-
 
 nale militare della Difesa, capo gestione impieghi e carriere della Difesa, capo
@@ -524,13 +522,14 @@ nonché i servizi di promovimento della pace e i servizi d’appoggio.21
 
 Introdotto dal n. I dell’O del DDPS del 5 lug. 2005 (RU 2005 2693). Nuovo testo giusta il
 n. I dell’O del DDPS del 12 gen. 2011, in vigore dal 1° feb. 2011 (RU 2011 271).
-Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2005 (RU 2005 2693).
+Nuovo testo giusta il n. I dell’O del DDPS del 5 lug. 2005, in vigore dal 15 giu. 2005
+(RU 2005 2693).
 
 7
 
 172.220.111.310.2
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 3 Gli impieghi a favore del promovimento della pace si svolgono conformemente
 
@@ -560,70 +559,106 @@ dovrebbero durare più di tre anni.25
 5 Il trasferimento a un posto al di fuori del settore «Difesa» può aver luogo soltanto
 
 d’intesa con la Segreteria generale del DDPS.
-Art. 18
-
-Luogo di residenza
-
-1 Il luogo di residenza degli ufficiali e dei sottufficiali di professione, eccettuati gli
-
-aspiranti, è di regola situato a non più di un’ora di viaggio dal luogo di lavoro.
-2 In casi giustificati l’organo competente può autorizzare eccezioni.
+Art. 1826
 
 Capitolo 5: Tempo di lavoro e lavoro straordinario
 (art. 64 seg. OPers)
 
-Art. 19
+Art. 1927
 
 Militari di professione
 
 1 Il tempo di lavoro degli ufficiali di professione, compresi gli alti ufficiali superiori,
 
-e dei sottufficiali di professione dipende dalle esigenze del servizio.
-2 Il tempo di lavoro straordinario dovrebbe essere compensato con tempo libero.
-
+e dei sottufficiali di professione dipende dalle esigenze del servizio. È fornito in
+linea di principio come attività a tempo pieno.
 22
 23
 24
 25
+26
+27
 
 8
 
 RS 172.220.111.9
-Nuovo testo giusta il n. I dell’O del DDPS del 12 dic. 2006 (RU 2006 5273).
+Nuovo testo giusta il n. I dell’O del DDPS del 12 dic. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5273).
 Nuovo testo giusta il n. I dell’O del DDPS del 12 gen. 2011, in vigore dal 1° feb. 2011
 (RU 2011 271).
 Nuovo testo giusta il n. I dell’O del DDPS del 12 gen. 2011, in vigore dal 1° feb. 2011
 (RU 2011 271).
+Abrogato dal n. I dell’O del DDPS del 28 ago. 2014, con effetto dal 1° ott. 2014
+(RU 2014 2813).
+Nuovo testo giusta il n. I dell’O del DDPS del 28 ago. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2813).
 
-Personale militare
+Personale militare. O del DDPS
 
 172.220.111.310.2
 
-3 Il lavoro domenicale e il lavoro nei giorni festivi riconosciuti in tutta la Svizzera
+2 Su richiesta, il capo dell’esercito può autorizzare per gli ufficiali e i sottufficiali di
 
-sono compensati con tempo libero.
-4 Il tempo di lavoro degli ufficiali e sottufficiali di professione specialisti nonché dei
+professione un’occupazione a tempo parziale, se questa non si ripercuote negativamente sull’esercizio della funzione e l’impiego in funzione delle esigenze del servizio.
+3 Su richiesta, il capo dell’esercito autorizza per gli ufficiali e i sottufficiali di professione e per gli aspiranti la riduzione del tasso di occupazione dopo la nascita o
+l’adozione di un figlio secondo l’articolo 60a OPers, se questa non si ripercuote
+negativamente sull’esercizio della funzione e l’impiego in funzione delle esigenze
+del servizio.
+4 In caso di cambiamento di funzione l’autorizzazione di un’occupazione a tempo
+
+parziale viene a estinguersi e deve essere nuovamente richiesta.
+5 Il tempo di lavoro straordinario dovrebbe essere compensato con tempo libero.
+6 Il lavoro domenicale e il lavoro nei giorni festivi secondo l’articolo 66 capoverso 2
+OPers sono compensati con tempo libero.
+7 Il tempo di lavoro degli ufficiali e sottufficiali di professione specialisti nonché dei
 
 soldati di professione è retto dal diritto in materia di personale federale.
-Art. 2026
+Art. 2028
 
 Militari a contratto temporaneo
 
 1 Il
 
 tempo di lavoro settimanale dei militari a contratto temporaneo è stabilito
-secondo le necessità. Corrisponde, in media annuale, a 45 ore.
+secondo le necessità ed è prestato sulla base del modello di orario di lavoro calcolato
+sull’arco dell’anno secondo l’articolo 64 capoverso 4bis OPers. Corrisponde, in
+media annuale, a 45 ore ed è fornito in linea di principio come attività a tempo
+pieno.
+2 Su richiesta, i subordinati diretti del capo dell’esercito possono autorizzare per i
 
-2 Il tempo di lavoro che supera le 41 ore settimanali è compensato con una settimana
+militari a contratto temporaneo un’occupazione a tempo parziale, se questa non si
+ripercuote negativamente sull’esercizio della funzione e l’impiego in funzione delle
+necessità.
+3 Su richiesta, i subordinati diretti del capo dell’esercito autorizzano per i militari a
 
-di congedo supplementare per ogni anno civile.
-3 Il tempo di lavoro che supera il tempo di lavoro settimanale di 45 ore può essere
+contratto temporaneo la riduzione del tasso di occupazione dopo la nascita o l’adozione di un figlio secondo l’articolo 60a OPers, se questa non si ripercuote negativamente sull’esercizio della funzione e l’impiego in funzione delle necessità.
+4 In caso di cambiamento di funzione l’autorizzazione di un’occupazione a tempo
+
+parziale viene a estinguersi e deve essere nuovamente richiesta.
+5 Se necessario, può essere ordinato il lavoro nel fine settimana, nei giorni festivi
+
+secondo l’articolo 66 capoverso 2 OPers, la sera e durante la notte. In tal caso, il
+tempo di lavoro quotidiano può essere al massimo di 16 ore.
+6 Il tempo di lavoro che supera il tempo di lavoro settimanale di 45 ore può essere
 
 riconosciuto come lavoro straordinario. Il lavoro straordinario deve essere compensato con un periodo di tempo libero della stessa durata.
-4 All’anno civile successivo possono essere riportate complessivamente al massimo
 
-50 ore di lavoro straordinario. Le ore che superano tale limite decadono senza indennità.
-5 In caso di risoluzione del rapporto di lavoro, il lavoro straordinario può essere
+28
+
+Nuovo testo giusta il n. I dell’O del DDPS del 28 ago. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2813).
+
+9
+
+172.220.111.310.2
+
+Consiglio federale e Amministrazione federale
+
+7 All’anno civile successivo possono essere riportate complessivamente al massimo
+
+50 ore di lavoro straordinario. Le ore che superano tale limite decadono senza
+indennità.
+8 In caso di risoluzione del rapporto di lavoro, il lavoro straordinario può essere
 
 indennizzato in contanti al 100 per cento dello stipendio convertito in salario orario.
 
@@ -645,17 +680,6 @@ settimane di vacanza durante il periodo delle vacanze scolastiche.
 
 frequentata.
 
-26
-
-Nuovo testo giusta il n. I dell’O del DDPS del 6 dic. 2011, in vigore dal 1° gen. 2012
-(RU 2011 6109).
-
-9
-
-172.220.111.310.2
-
-Personale federale
-
 Capitolo 7: Spese
 (art. 72 OPers)
 
@@ -665,40 +689,64 @@ Art. 22
 Indennità in caso di occupazione di un alloggio presso il luogo di
 lavoro
 
-1 Gli ufficiali di professione, compresi gli alti ufficiali superiori, e i sottufficiali di
-
-professione con economia domestica propria fuori del luogo di lavoro hanno diritto a
-un’indennità per l’alloggio occupato presso il posto di lavoro o nelle immediate
-vicinanze se per ragioni di servizio il ritorno al luogo di residenza non è indicato o
-ragionevolmente esigibile.
-2 Se il luogo di residenza è situato all’interno della zona di cui all’articolo 18 capo-
-
-verso 1, non sussiste di regola alcun diritto all’indennità di cui al capoverso 1. Le
-persone che in occasione dell’assegnazione del primo luogo di lavoro dopo
-l’istruzione di base mantengono il proprio luogo di residenza all’esterno di tale zona
-o escono, per motivi personali, dal raggio prescritto non hanno diritto a tale indennità.
+1 Gli ufficiali di professione, compresi gli alti ufficiali superiori, i sottufficiali di
+professione e gli aspiranti domiciliati a oltre un’ora di viaggio dal luogo di lavoro
+hanno diritto a un’indennità per l’alloggio occupato presso il posto di lavoro o nelle
+immediate vicinanze.29
+2 ...30
 3 In caso di assenza per impiego fuori del luogo di lavoro, vacanze, servizio militare,
 
 malattia o infortunio, l’alloggio inutilizzato di cui al capoverso 1 è rimborsato per tre
 mesi al massimo se resta prenotato e deve essere pagato.
-4 Dopo l’assegnazione di un nuovo luogo di lavoro, eccettuato il primo luogo di
 
-lavoro dopo l’istruzione di base, gli aventi diritto di cui al capoverso 1 hanno diritto
-durante sei anni al massimo a un’indennità supplementare per spese supplementari.27
+29
+30
+
+10
+
+Nuovo testo giusta il n. I dell’O del DDPS del 28 ago. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2813).
+Abrogato dal n. I dell’O del DDPS del 28 ago. 2014, con effetto dal 1° ott. 2014
+(RU 2014 2813).
+
+Personale militare. O del DDPS
+
+172.220.111.310.2
+
+4 Se gli aventi diritto di cui al capoverso 1 occupano un alloggio, eccettuati gli
+
+alloggi in alberghi, motel o pensioni, hanno inoltre diritto a un’indennità per la cura
+di detto alloggio.31
 5 L’ammontare delle indennità si fonda sull’allegato 1.
-6 Gli aspiranti hanno diritto unicamente all’indennità di cui al capoverso 1.
+6 ... 32
 
-Art. 23
+Art. 22a33
 
 Alloggio in caserme o in altri edifici della Confederazione
+sul luogo di lavoro
+
+1 Gli ufficiali di professione, compresi gli alti ufficiali superiori, i sottufficiali di
+professione e gli aspiranti domiciliati a oltre un’ora di viaggio dal luogo di lavoro
+hanno diritto all’alloggio stabile in caserme o in altri edifici della Confederazione
+sul luogo di lavoro o nelle immediate vicinanze, sempre che vi siano posti disponibili.
+2 Per
+
+ogni pernottamento in tali alloggi hanno diritto a un’indennità per pasti
+secondo l’allegato 1
+Art. 23
+
+Alloggio in caserme o in altri edifici della Confederazione durante
+i viaggi di servizio34
 
 1 Gli ufficiali di professione, compresi gli alti ufficiali superiori, e i sottufficiali di
 
-professione hanno diritto all’alloggio in caserme o in altri edifici della Confederazione, sempre che il servizio lo richieda e vi siano posti disponibili.
+professione e gli aspiranti hanno diritto durante i viaggi di servizio all’alloggio in
+caserme o in altri edifici della Confederazione, sempre che il servizio lo richieda e vi
+siano posti disponibili.35
 2 Per l’alloggio in caserme o in altri edifici della Confederazione è versata un’inden-
 
 nità conformemente all’allegato 1.
-Art. 2428
+Art. 2436
 
 Indennità per pasti intermedi in caso di lavoro notturno
 
@@ -706,20 +754,33 @@ Gli ufficiali di professione, compresi gli alti ufficiali superiori, e i sottuff
 professione in servizio comandato in scuole o corsi durante almeno tre ore, tra le ore
 20.00 e le 06.30, hanno diritto all’indennità per pasti intermedi in caso di lavoro
 notturno conformemente all’allegato 1.
-27
-28
 
-10
+31
+32
+33
+34
+35
+36
 
-Nuovo testo giusta il n. I dell’O del DDPS del 12 gen. 2011, in vigore dal 1° feb. 2011
-(RU 2011 271).
-Nuovo testo giusta il n. I dell’O del DDPS del 6 dic. 2007 (RU 2007 6631).
+Nuovo testo giusta il n. I dell’O del DDPS del 28 ago. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2813).
+Abrogato dal n. I dell’O del DDPS del 28 ago. 2014, con effetto dal 1° ott. 2014
+(RU 2014 2813).
+Introdotto dal n. I dell’O del DDPS del 28 ago. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2813).
+Nuovo testo giusta il n. I dell’O del DDPS del 28 ago. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2813).
+Nuovo testo giusta il n. I dell’O del DDPS del 28 ago. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2813).
+Nuovo testo giusta il n. I dell’O del DDPS del 6 dic. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6631).
 
-Personale militare
-
-Art. 24a29
+11
 
 172.220.111.310.2
+Art. 24a37
+
+Consiglio federale e Amministrazione federale
 
 Indennità per pasti presso il luogo di lavoro in caso di lavoro la
 mattina presto e di lavoro serale
@@ -749,7 +810,7 @@ del partner e dei suoi figli fino ai 18 anni al luogo di lavoro.
 4 Gli aspiranti ufficiali di professione, gli aspiranti sottufficiali di professione e i
 sottufficiali di professione del gruppo d’impiego 1 possono viaggiare in prima classe
 nei mezzi di trasporto pubblici per i tragitti tra il luogo di lavoro e il luogo
-d’impiego nonché tra luoghi d’impiego. È fatto salvo l’articolo 35 capoverso 4.30
+d’impiego nonché tra luoghi d’impiego. È fatto salvo l’articolo 35 capoverso 4.38
 
 Art. 26
 
@@ -767,18 +828,19 @@ lavoro un’indennità conformemente all’allegato 1.
 l’ammissione al servizio di volo militare, per tutte le altre persone con l’ottenimento
 del brevetto, al più presto però alla fine del periodo di prova.
 
-29
-30
+37
+38
 
-Introdotto dal n. I dell’O del DDPS del 6 dic. 2007 (RU 2007 6631).
+12
+
+Introdotto dal n. I dell’O del DDPS del 6 dic. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6631).
 Introdotto dal n. I dell’O del DDPS del 6 dic. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6109).
 
-11
+Personale militare. O del DDPS
 
 172.220.111.310.2
-
-Personale federale
 
 Sezione 2:
 Ufficiali e sottufficiali di professione specialisti, soldati di professione
@@ -794,11 +856,11 @@ un’indennità conformemente all’allegato 1.
 2bis Gli ufficiali e i sottufficiali di professione specialisti nonché i soldati di professione in servizio comandato in scuole, corsi o corsi di formazione presso il luogo di
 lavoro prima delle ore 05.30 o dopo le 20.30, hanno diritto all’indennità per pasti
 conformemente all’allegato 1. Durante l’istruzione di base non sussiste alcun diritto
-a detta indennità.31
+a detta indennità.39
 2ter Gli ufficiali e i sottufficiali superiori di professione specialisti possono viaggiare
 
 in prima classe nei mezzi di trasporto pubblici per i tragitti tra il luogo di lavoro e il
-luogo d’impiego nonché tra luoghi d’impiego.32
+luogo d’impiego nonché tra luoghi d’impiego.40
 3 Le rimanenti indennità per spese si fondano sull’OPers.
 
 Sezione 3: Militari a contratto temporaneo
@@ -813,32 +875,32 @@ l’istruzione di base e il perfezionamento, il datore di lavoro assegna un allo
 appropriato e disciplina la sussistenza.
 3 Per i pasti presso la truppa necessari per ragioni di servizio sono rimborsati i costi
 
-effettivi conformemente all’ordinanza del DDPS del 12 dicembre 199533 concernente l’amministrazione dell’esercito (OAE–DDPS).
+effettivi conformemente all’ordinanza del DDPS del 12 dicembre 199541 concernente l’amministrazione dell’esercito (OAE–DDPS).
 3bis I militari a contratto temporaneo in servizio comandato in scuole, corsi o corsi di
 formazione presso il luogo di lavoro prima delle ore 05.30 o dopo le 20.30, hanno
-diritto all’indennità per pasti conformemente all’allegato 1. Durante l’istruzione di
-base non sussiste alcun diritto a detta indennità.34
-31
-32
-33
-34
 
-12
+39
+40
+41
 
-Introdotto dal n. I dell’O del DDPS del 6 dic. 2007 (RU 2007 6631).
+Introdotto dal n. I dell’O del DDPS del 6 dic. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6631).
 Introdotto dal n. I dell’O del DDPS del 6 dic. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6109).
 RS 510.301.1
-Introdotto dal n. I dell’O del DDPS del 6 dic. 2007 (RU 2007 6631).
 
-Personale militare
+13
 
 172.220.111.310.2
 
+Consiglio federale e Amministrazione federale
+
+diritto all’indennità per pasti conformemente all’allegato 1. Durante l’istruzione di
+base non sussiste alcun diritto a detta indennità.42
 3ter Gli ufficiali e i sottufficiali superiori a contratto temporaneo possono viaggiare in
 
 prima classe nei mezzi di trasporto pubblici per i tragitti tra il luogo di lavoro e il
-luogo d’impiego nonché tra luoghi d’impiego. 35
+luogo d’impiego nonché tra luoghi d’impiego. 43
 4 Le rimanenti indennità per spese si fondano sull’OPers.
 
 Capitolo 8: Veicoli di servizio personali
@@ -855,14 +917,27 @@ del veicolo ai sensi della legislazione sulla circolazione stradale.
 2 Il detentore impiega il veicolo in maniera economica ed ecologica. Egli può utiliz-
 
 zarlo per scopi privati contro un indennizzo forfetario.
+2bis Un’utilizzazione
+
+a fini commerciali del veicolo di servizio personale non è
+
+permessa.44
 3 L’impiego di veicoli di rappresentanza è retto dagli articoli 14–16 dell’ordinanza
 
-del 23 febbraio 200536 concernente i veicoli della Confederazione e i loro conducenti.37
+del 23 febbraio 200545 concernente i veicoli della Confederazione e i loro conducenti.46
 Art. 30
 
 Attribuzione di veicoli di servizio personali
 
 1 Un veicolo di servizio personale è attribuito alle persone seguenti:
+
+42
+43
+44
+45
+46
+
+14
 
 a.
 
@@ -884,31 +959,30 @@ d.
 aspiranti sottufficiali di professione durante il corso di formazione di base
 alla SSPE.
 
-2 L’attribuzione di veicoli di servizio personali agli alti ufficiali superiori a titolo
-principale si fonda sull’articolo 71 capoverso 2 lettera a OPers.
-
-Art. 31
-
-Servizio preposto alle autovetture
-
-Il Servizio preposto alle autovetture (SPA) provvede all’acquisto e all’amministrazione dei veicoli. Il capo dell’esercito, d’intesa con la Segreteria generale del DDPS
-e l’Amministrazione federale delle finanze, emana le pertinenti istruzioni tecniche.
-35
-36
-37
-
+Introdotto dal n. I dell’O del DDPS del 6 dic. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6631).
 Introdotto dal n. I dell’O del DDPS del 6 dic. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6109).
+Introdotto dal n. I dell’O del DDPS del 28 ago. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2813).
 RS 514.31
 Introdotto dal n. I dell’O del DDPS del 12 gen. 2011, in vigore dal 1° feb. 2011
 (RU 2011 271).
 
-13
+Personale militare. O del DDPS
 
 172.220.111.310.2
-Art. 32
 
-Personale federale
+2 L’attribuzione di veicoli di servizio personali agli alti ufficiali superiori a titolo
+principale si fonda sull’articolo 71 capoverso 2 lettera a OPers.
+
+Art. 3147
+
+Servizio preposto alle autovetture
+
+Il Servizio preposto alle autovetture (SPA) provvede all’acquisto e all’amministrazione dei veicoli. Il capo dell’esercito, d’intesa con la Segreteria generale del DDPS,
+emana le pertinenti istruzioni tecniche.
+Art. 32
 
 Livelli di attribuzione
 
@@ -949,6 +1023,18 @@ mercato.
 2 Per la durata dell’attribuzione di un veicolo di servizio personale sussiste l’obbligo
 
 di utilizzare il veicolo attribuito per scopi di servizio e di provvedere alla sua manutenzione.
+
+47
+
+Nuovo testo giusta il n. I dell’O del DDPS del 28 ago. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2813).
+
+15
+
+172.220.111.310.2
+
+Consiglio federale e Amministrazione federale
+
 3 In caso di passaggio a un livello di attribuzione superiore, il veicolo rimane al
 
 detentore. In caso di passaggio al livello di attribuzione 3, il veicolo può essere
@@ -960,14 +1046,7 @@ egli ne assume i costi che ne derivano.
 
 zione 3 e nei casi di cui al capoverso 4, vi siano contestazioni, il SPA emana una
 decisione sui costi, segnatamente sulla differenza dell’ammortamento lineare rispetto al valore di mercato. Il SPA può richiedere una perizia a un perito dell’Associazione svizzera dei periti d’autoveicoli.
-
-14
-
-Personale militare
-
 Art. 35
-
-172.220.111.310.2
 
 Corse di servizio e corse private
 
@@ -983,12 +1062,12 @@ federale delle finanze, stabilisce l’ammontare dell’importo forfetario mensi
 detentore versa per le corse private.
 4 Per le corse di servizio deve essere utilizzato il veicolo di servizio personale. I
 trasporti pubblici possono essere utilizzati in singoli casi, se ciò è opportuno e se le
-esigenze del servizio lo consentono.38
+esigenze del servizio lo consentono.48
 5 Per i tragitti tra il luogo di residenza e il luogo di lavoro o d’impiego deve essere
 
-utilizzato il veicolo di servizio personale. Il tempo necessario per tali tragitti non è
-considerato tempo di lavoro secondo l’articolo 19.39
-Art. 35a40
+utilizzato il veicolo di servizio personale. I tragitti tra il domicilio e il luogo di
+lavoro non sono considerati tempo di lavoro secondo l’articolo 19.49
+Art. 35a50
 
 Autorizzazione di condurre in caso di corse di servizio
 
@@ -1002,6 +1081,23 @@ Forze aeree è assegnato un conducente personale.
 
 conducente soltanto se la corsa è in relazione diretta con un’attività di servizio della
 truppa oppure se l’adempimento dei compiti o la sicurezza lo richiedono urgentemente. Possono essere impiegati unicamente i militari incorporati come conducenti
+48
+49
+50
+
+16
+
+Introdotto dal n. I dell’O del DDPS del 12 gen. 2011, in vigore dal 1° feb. 2011
+(RU 2011 271).
+Introdotto dal n. I dell’O del DDPS del 12 gen. 2011 (RU 2011 271). Nuovo testo giusta
+il n. I dell’O del DDPS del 28 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2813).
+Introdotto dal n. I dell’O del DDPS del 12 gen. 2011, in vigore dal 1° feb. 2011
+(RU 2011 271).
+
+Personale militare. O del DDPS
+
+172.220.111.310.2
+
 nella truppa che prestano servizio, sempre che non siano militari in ferma continuata.
 4 Per i tragitti tra il luogo di residenza e il luogo di lavoro o d’impiego non è consen-
 
@@ -1013,28 +1109,7 @@ Autorizzazione di condurre in caso di utilizzazione privata
 1 Oltre al detentore, sono autorizzati a effettuare corse private secondo l’articolo 35
 
 capoverso 2 anche tutti i membri della famiglia che vivono in comunione domestica
-con il detentore, compreso il partner.41
-
-38
-39
-40
-41
-
-Introdotto dal n. I dell’O del DDPS del 12 gen. 2011, in vigore dal 1° feb. 2011
-(RU 2011 271).
-Introdotto dal n. I dell’O del DDPS del 12 gen. 2011, in vigore dal 1° feb. 2011
-(RU 2011 271).
-Introdotto dal n. I dell’O del DDPS del 12 gen. 2011, in vigore dal 1° feb. 2011
-(RU 2011 271).
-Nuovo testo giusta il n. I dell’O del DDPS del 12 gen. 2011, in vigore dal 1° feb. 2011
-(RU 2011 271).
-
-15
-
-172.220.111.310.2
-
-Personale federale
-
+con il detentore, compreso il partner.51
 2 Le corse durante le vacanze e le corse di scuola guida di membri della famiglia
 
 sono autorizzati soltanto con l’accompagnamento del detentore.
@@ -1056,19 +1131,38 @@ Art. 38
 
 Responsabilità
 
-1 La responsabilità del detentore in caso di utilizzazione privata del veicolo si fonda
-
-sulle disposizioni della legge federale del 19 dicembre 195842 sulla circolazione
-stradale.
+1 ...52
 2 La Confederazione si assume il rischio in materia di responsabilità civile e casco
 
 per le corse di servizio e private.
-3 Durante l’utilizzazione per scopi professionali del veicolo di servizio personale, il
+3 Durante l’utilizzazione per scopi professionali e privati del veicolo di servizio
 
-detentore risponde nei confronti della Confederazione conformemente alle disposizioni della legge sulla responsabilità del 14 marzo 195843.
+personale, il detentore risponde nei confronti della Confederazione conformemente
+alle disposizioni della legge sulla responsabilità del 14 marzo 195853.54
 4 In servizio di milizia, la responsabilità del detentore nei confronti della Confedera-
 
-zione si fonda sulle disposizioni della legge militare del 3 febbraio 199544.
+zione si fonda sulle disposizioni della legge militare del 3 febbraio 199555.
+
+51
+52
+53
+54
+55
+
+Nuovo testo giusta il n. I dell’O del DDPS del 12 gen. 2011, in vigore dal 1° feb. 2011
+(RU 2011 271).
+Abrogato dal n. I dell’O del DDPS del 28 ago. 2014, con effetto dal 1° ott. 2014
+(RU 2014 2813).
+RS 170.32
+Nuovo testo giusta il n. I dell’O del DDPS del 28 ago. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2813).
+RS 510.10
+
+17
+
+172.220.111.310.2
+
+Consiglio federale e Amministrazione federale
 
 Capitolo 9: Disposizioni finali
 Art. 39
@@ -1076,60 +1170,64 @@ Art. 39
 Diritto previgente: abrogazione
 
 Le seguenti ordinanze sono abrogate:
-
-42
-43
-44
-45
-46
-
-16
-
 1.
 
-ordinanza del DDPS del 24 ottobre 200145 concernente il Corpo degli istruttori (OI-DDPS);
+ordinanza del DDPS del 24 ottobre 200156 concernente il Corpo degli istruttori (OI-DDPS);
 
 2.
 
-ordinanza del DDPS del 3 dicembre 199146 sulla squadra di vigilanza (O sq
+ordinanza del DDPS del 3 dicembre 199157 sulla squadra di vigilanza (O sq
 vig DDPS);
-
-RS 741.01
-RS 170.32
-RS 510.10
-[RU 2002 49]
-[RU 1992 21]
-
-Personale militare
 
 3.
 
-172.220.111.310.2
-
-ordinanza del DDPS del 30 novembre 199547 concernente le automobili per
+ordinanza del DDPS del 30 novembre 199558 concernente le automobili per
 istruttori (OAI-DDPS).
 
-Art. 40 a 4248
+Art. 4059
+
+Disposizioni transitorie relative alla modifica del 28 agosto 2014
+
+1 Se gli aventi diritto di cui all’articolo 22 capoversi 1 e 4 del diritto vigente60 hanno
+
+sinora ricevuto un’indennità per l’alloggio occupato presso il posto di lavoro o
+un’indennità per spese supplementari, queste indennità saranno versate al più tardi
+fino al 30 aprile 2015.
+2 Se
+
+gli aventi diritto di cui all’articolo 22 capoversi 1 e 4 cambiano entro il
+30 aprile 2015 il loro alloggio in seguito all’assegnazione di un nuovo posto di
+lavoro o per loro propria decisione, si applicano le presenti disposizioni dall’occupazione del nuovo alloggio.
+Art. 41 e 4261
+
 Art. 43
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-47
-48
+56
+57
+58
+59
+60
+61
 
+18
+
+[RU 2002 49]
+[RU 1992 21]
 [RU 1996 573, 2002 2833]
+Nuovo testo giusta il n. I dell’O del DDPS del 28 ago. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2813).
+RU 2003 5015, 2011 271
 Abrogati dal n. I dell’O del DDPS del 6 dic. 2011, con effetto dal 1° gen. 2012
 (RU 2011 6109).
 
-17
+Personale militare. O del DDPS
 
 172.220.111.310.2
-
-Personale federale
-
-Allegato 149
+Allegato 162
 (art. 22–24a, 26–28)
 
 Aliquote delle indennità
@@ -1141,23 +1239,22 @@ Le indennità per l’alloggio presso il luogo di lavoro ammontano:
 
 1.1
 
-– secondo l’articolo 22 capoversi 1 e 3 e l’articolo 28 capoverso 1,
+– secondo l’articolo 22 capoverso 1 e l’articolo 28 capoverso 1,
 mensilmente al massimo (spese effettive secondo fattura o contratto di locazione) a
 
-800.–
+1000.—
 
 – secondo l’articolo 22 capoverso 4, mensilmente a un importo
 forfetario di
 
-750.–
+100.—
 
-L’indennità per l’alloggio in caserme o altri edifici
-della Confederazione secondo gli articoli 23 e 27 ammonta a:
+2
+
+L’indennità per l’alloggio in caserme o altri edifici della Confederazione durante i viaggi di servizio secondo gli articoli 23 e 27 capoverso 2 per pernottamento ammonta a:
 
 15.50
 
-1.2
-2
 3
 
 L’indennità per pasti ammonta a:
@@ -1182,46 +1279,38 @@ articoli 24a, 27 capoverso 2bis e 28 capoverso 3bis:
 7.—
 10.—
 
+1.2
+
+3.3
+
 4
 
-L’indennità per l’utilizzazione, per ragioni di servizio, di veicoli a
-motore privati secondo l’articolo 26 ammonta a un importo annuale
-forfetario di:
+62
 
 14.—
 27.50
 
+– in caso di alloggio stabile in caserme o altri edifici della Confederazione secondo l’articolo 22a capoverso 2:
+– colazione
+– cena
+
+14.—
+27.50
+
+L’indennità per l’utilizzazione, per ragioni di servizio, di veicoli a
+motore privati secondo l’articolo 26 capoverso 1 ammonta a un
+importo annuale forfetario di:
+
 5040.—
 
-Per le spese rimanenti sono applicabili gli articoli 41 e seguenti dell’ordinanza del
-DFF del 6 dicembre 200150 concernente l’ordinanza sul personale federale (OOPers), segnatamente:
+Nuovo testo giusta il n. II dell’O del DDPS del 28 ago. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2813).
 
-49
-
-50
-
-18
-
-–
-
-l’indennità per i pasti secondo l’articolo 43;
-
-–
-
-il rimborso dei pernottamenti secondo l’articolo 44;
-
-–
-
-il rimborso in caso di trasloco per motivi di servizio secondo l’articolo 49.
-
-Aggiornato dal n. II dell’O del DDPS del 6 dic. 2007 (RU 2007 6631) e dai n. I delle O
-del DDPS del 15 ott. 2008 (RU 2008 4957) e del 23 set. 2009, in vigore dal 1° gen. 2009
-(RU 2009 5171).
-RS 172.220.111.31
+19
 
 172.220.111.310.2
 
-Personale militare
+Consiglio federale e Amministrazione federale
 
 Allegato 2
 (art. 32)
@@ -1250,6 +1339,8 @@ Gruppo d’impiego 3
 Gruppo d’impiego 2
 Gruppo d’impiego 1
 
+20
+
 Sottufficiali di professione
 
 Gruppo d’impiego 5
@@ -1257,11 +1348,3 @@ Gruppo d’impiego 4
 Gruppo d’impiego 3
 Gruppo d’impiego 2
 Gruppo d’impiego 1
-
-19
-
-172.220.111.310.2
-
-20
-
-Personale federale
