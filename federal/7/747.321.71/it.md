@@ -4,8 +4,8 @@ sr: "747.321.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/130"
 title: "Ordinanza del 20 dicembre 2006 del USNM sul certificato svizzero di capacità per condurre yacht marittimi (Ordinanza sulla licenza di navigazione d'altura)"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/130/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-130-20070401-it-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/130/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-130-20141001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ condurre yacht marittimi
 747.321.71
 
 (Ordinanza sulla licenza di navigazione d’altura)
-del 20 dicembre 2006 (Stato 1° aprile 2007)
+del 20 dicembre 2006 (Stato 1° ottobre 2014)
 
 L’Ufficio svizzero della navigazione marittima (USNM),
 visto l’articolo 35 capoverso 2 della legge federale del 23 settembre 19531
 sulla navigazione marittima sotto bandiera svizzera;
-visto l’articolo 19 capoverso 2 dell’ordinanza del 15 marzo 19712
-sugli yacht marittimi svizzeri,
+visto l’articolo 19 capoverso 3 dell’ordinanza del 15 marzo 19712 sugli yacht
+marittimi svizzeri,3
 ordina:
 
 Sezione 1: Certificato di capacità
@@ -49,10 +49,7 @@ il richiedente produce un’attestazione di cui all’articolo 3.
 3 La licenza di navigazione d’altura è valida su natanti sportivi e da diporto senza
 
 limiti temporali o geografici per la navigazione in acque costiere o in mare aperto.
-4 L’autorità o l’ente esaminatore rilascia la licenza di navigazione d’altura secondo
-
-le direttive della risoluzione n. 40 della Commissione economica per l’Europa delle
-Nazioni Unite3.
+4 …4
 5 Indipendentemente dalla domanda per il loro riconoscimento, le licenze straniere
 
 non possono essere scambiate contro licenze svizzere di navigazione d’altura.
@@ -63,24 +60,23 @@ RS 747.30
 2
 RS 747.321.7
 3
-ECE/ONU; TRANS/SC.3/147. Il testo della risoluzione può essere richiesto all’Ufficio
-svizzero della navigazione marittima, Nauenstrasse 49, 4002 Basilea.
+Nuovo testo guista il n. I dell’O del 15 lug. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2365).
+4
+Abrogato dal n. I dell’O del 15 lug. 2014, con effetto dal 1° ott. 2014 (RU 2014 2365).
 
 1
 
 747.321.71
 Art. 2
 
-Navigazione marittima
+Navigazione
 
 Condizioni
 
 1 Per ottenere una licenza di navigazione d’altura, il candidato deve:
 
-a.
-
-aver compiuto 18 anni;
-
+a.5 aver compiuto 16 anni;
 b.
 
 aver superato l’esame secondo i requisiti di cui all’allegato 1;
@@ -102,17 +98,26 @@ f.
 
 cartificare la pratica necessaria di navigazione in mare (art. 6–9);
 
-g.
-
-aver pagato le tasse di cui all’allegato 1.
-
+g.6 aver pagato le tasse (art. 2a).
 2 L’età minima per presentarsi all’esame è di 16 anni compiuti. Per essere ammessi
 
 all’esame, i candidati minorenni devono presentare un’autorizzazione dei genitori o
-del rappresentante legale.
+del rappresentante legale.7
 3 Per estendere la licenza di navigazione d’altura già rilasciata a un’ulteriore cate-
 
 goria di natanti, sono richieste solo le esigenze di cui al capoverso 1 lettere c, f e g.
+Art. 2a8
+
+Tasse
+
+1 Le tasse sono stabilite nell’allegato 1. Il loro importo è verificato ogni cinque anni
+
+ed eventualmente adeguato.
+2 Per oneri straordinari gli enti esaminatori possono riscuotere tasse speciali in base
+al dispendio di tempo.
+3 Per quanto la presente ordinanza non disponga altrimenti, sono applicabili le dispo-
+
+sizioni dell’ordinanza generale dell’8 settembre 20049 sugli emolumenti.
 Art. 3
 
 Attestazione della formazione nautica di base
@@ -122,15 +127,38 @@ Attestazione della formazione nautica di base
 licenza di condurre cantonale o da un titolo equivalente.
 2 L’USNM decide in merito all’equivalenza di altri permessi.
 
-Art. 4
+5
+6
+7
+8
+9
+
+2
+
+Nuovo testo guista il n. I dell’O del 15 lug. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2365).
+Nuovo testo guista il n. I dell’O del 15 lug. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2365).
+Nuovo testo guista il n. I dell’O del 15 lug. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2365).
+Introdotto dal n. I dell’O del 15 lug. 2014, in vigore dal 1° ott. 2014 (RU 2014 2365).
+RS 172.041.1
+
+O sulla licenza di navigazione d’altura
+
+Art. 410
+
+747.321.71
 
 Attestato di soccorritore
 
-1 Il candidato deve dimostrare le proprie conoscenze quale soccorritore producendo
+1 Il candidato può ottenere l’attestato di soccorritore seguendo una formazione di
 
-un attestato (corso di soccorritore). La data di tale attestato può precedere di sei anni
-al massimo quella della presentazione dell’incarto completo.
-2 Sono esentati da tale attestazione:
+pronto soccorso riconosciuta a livello ufficiale.
+2 La data di tale attestato può precedere di sei anni al massimo quella della presenta-
+
+zione dell’incarto completo.
+3 Sono esentati da tale attestato:
 
 a.
 
@@ -138,12 +166,7 @@ medici, dentisti, veterinari e farmacisti;
 
 b.
 
-il personale sanitario diplomato;
-
-c.
-
-altre persone che certificano una formazione di pronto soccorso presso
-un’istituzione riconosciuta dall’USNM.
+il personale sanitario diplomato.
 
 Art. 5
 
@@ -158,14 +181,7 @@ dell’incarto completo.
 
 candidato deve dimostrare la propria acuità uditiva. L’attestato deve essere
 rilasciato da un medico. La data di tale attestato può precedere di un anno al massimo quella della presentazione dell’incarto completo.
-
-2
-
-O sulla licenza di navigazione d’altura
-
 Art. 6
-
-747.321.71
 
 Requisiti generali relativi alla pratica della navigazione
 
@@ -174,7 +190,8 @@ Requisiti generali relativi alla pratica della navigazione
 a.
 
 fuori dalle acque interne su natanti della categoria corrispondente, idonei alla
-navigazione in mare, con la partecipazione attiva alla navigazione e alla conduzione dell’imbarcazione;
+navigazione in mare, con la partecipazione attiva alla navigazione e alla
+conduzione dell’imbarcazione;
 
 b.
 
@@ -195,10 +212,24 @@ Pratica per l’ottenimento della licenza di navigazione d’altura
 minime seguenti:
 a.
 
+10
+
 per una licenza di navigazione d’altura per natanti a vela con o senza
 motore:
 1. 3 settimane di navigazione con almeno 18 giorni in mare, e
-2. la percorrenza di 1000 miglia nautiche, di cui almeno 700 dopo il superamento dell’esame teorico;
+
+Nuovo testo guista il n. I dell’O del 15 lug. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2365).
+
+3
+
+747.321.71
+
+Navigazione
+
+2.
+
+la percorrenza di 1000 miglia nautiche, di cui almeno 700 dopo il superamento dell’esame teorico;
 
 b.
 
@@ -231,11 +262,6 @@ per l’estensione della licenza di navigazione d’altura per natanti a vela co
 senza motore a natanti motorizzati:
 1. 5 giorni in mare, e
 2. la percorrenza di 100 miglia nautiche.
-3
-
-747.321.71
-
-Navigazione marittima
 
 2 La pratica deve essere acquisita in un periodo di tempo limitato ai quattro anni
 
@@ -252,30 +278,26 @@ Art. 10
 
 Certificazione della pratica effettuata: requisiti
 
-1 Sono ammessi a certificazione della pratica di navigazione:
+1 È ammesso a certificazione della pratica di navigazione l’attestato di navigazione
 
-a.
-
-un attestato di navigazione;
-
-b.
-
-il libro di bordo;
-
-c.
-
-una copia del libro di bordo munito di firma autografa del conducente;
-
-d.
-
-un documento manoscritto del candidato tratto dal libro di bordo munito di
-firma autografa del conducente;
-
-2 La certificazione di cui al capoverso 1 deve contenere tutti i dati di cui all’alle-
-
-gato 2. Essa deve consentire la ricostruzione della navigazione e le attività rilevanti
-svolte dal candidato.
+approvato dall’USNM conformemente all’allegato 3.11
+2 Una copia del libro di bordo può essere richiesta in qualsiasi momento.12
 3 Il libro di bordo può essere richiesto anche successivamente.
+
+11
+12
+
+4
+
+Nuovo testo guista il n. I dell’O del 15 lug. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2365).
+Nuovo testo guista il n. I dell’O del 15 lug. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2365).
+
+O sulla licenza di navigazione d’altura
+
+747.321.71
+
 4 I candidati non possono attestare autonomamente l’esperienza pratica in mare o
 
 farla attestare da altri candidati.
@@ -299,62 +321,54 @@ Tutti i documenti presentati per ottenere una licenza di navigazione d’altura 
 confidenziali. Solo l’autorità o l’ente esaminatore, i loro esperti e l’USNM sono
 autorizzati a prenderne visione.
 
-4
-
-O sulla licenza di navigazione d’altura
-
-747.321.71
-
 Sezione 2: Riconoscimento dell’autorità o dell’ente esaminatore
-Art. 13
+Art. 1313
 
 Condizioni
 
-1 Una domanda per il riconoscimento di una nuova autorità o un nuovo ente esami-
+1 Un circolo nautico o una scuola di navigazione marittima può chiedere per scritto
 
-natore deve essere inoltrata per scritto all’USNM allegando tutti i documenti in
-cinque copie.
-2 Per il riconoscimento di un circolo nautico o di una scuola di navigazione marit-
+all’USNM il riconoscimento come autorità o ente esaminatore per il rilascio della
+licenza di navigazione d’altura.
+2 L’USNM approva la domanda se le seguenti condizioni sono adempiute:
 
-tima da parte dell’USNM come autorità o ente esaminatore per il rilascio della
-licenza di navigazione d’altura devono essere adempiute le seguenti condizioni:
+13
+
 a.
 
-il richiedente dispone di un gruppo di esaminatori che può eseguire il numero annuo minimo di esami necessario con il numero totale minimo di candidati all’anno prescritto dall’articolo 14 capoverso 2;
+il richiedente dispone di un gruppo di esaminatori che può esaminare il
+numero minimo di candidati all’anno prescritto dall’articolo 14 capoverso 2;
 
 b.
 
-il richiedente deve attestare che:
-1. nell’anno della presentazione della richiesta e nei due anni successivi ha
-formato almeno 120 candidati all’anno,
-2. un’unica autorità o un unico ente esaminatore determinato dall’USNM
-ha esaminato questi candidati, e
-3. il risultato degli esami di questi candidati non si è dimostrato in media
-peggiore del risultato medio degli altri partecipanti esaminati da questa
-autorità o ente esaminatore nello stesso anno;
+il richiedente o i centri di formazione ad esso affiliati devono attestare di
+aver formato almeno 120 candidati nell’anno di presentazione della richiesta
+e altrettanti nell’anno successivo;
 
 c.
 
-nel quarto anno successivo alla presentazione della domanda il richiedente
-effettua un esame di prova sotto la supervisione dell’USNM; il richiedente
-deve anche inoltrare all’USNM nei sei mesi precedenti a questo esame in
-cinque copie l’elenco delle domande d’esame inclusi gli esercizi sulle maree
-e gli esercizi di carteggio nautico con i rispettivi formulari e tabelle.
+due anni dopo la presentazione della domanda il richiedente effettua un
+esame di prova sotto la supervisione dell’USNM; il richiedente deve inoltrare all’USNM per approvazione al più tardi sei mesi prima dell’esame di
+prova l’elenco delle domande d’esame inclusi gli esercizi sulle maree e gli
+esercizi di carteggio nautico con i rispettivi formulari e tabelle in tre copie.
 
-3 Dopo la valutazione dell’esame di prova l’USNM decide in merito al riconosci-
+Nuovo testo guista il n. I dell’O del 15 lug. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2365).
 
-mento come autorità o ente esaminatore per il rilascio della licenza di navigazione
-d’altura.
+5
+
+747.321.71
 Art. 14
+
+Navigazione
 
 Requisiti dell’autorità o dell’ente esaminatore riconosciuto
 
-1 L’autorità o l’ente esaminatore effettua sistematicamente i corsi di formazione
+1 L’ente esaminatore o i centri di formazione affiliati effettuano sistematicamente i
 
-necessari per l’ottenimento della licenza di navigazione d’altura.
-2 L’autorità o l’ente esaminatore deve eseguire annualmente almeno 12 esami ed
-
-esaminare almeno 120 candidati.
+corsi di formazione necessari per l’ottenimento della licenza di navigazione
+d’altura.14
+2 L’ente esaminatore deve esaminare annualmente almeno 120 candidati.15
 3 Il personale della Commissione d’esame designato dall’autorità o dall’ente esami-
 
 natore deve essere diverso da quello coinvolto nella formazione.
@@ -363,13 +377,7 @@ natore deve essere diverso da quello coinvolto nella formazione.
 dopo la pratica necessaria ai sensi della presente ordinanza (art. 6–9), la completezza
 dei documenti sia esaminata e in seguito sia rilasciata la licenza di navigazione
 d’altura.
-
-5
-
-747.321.71
 Art. 15
-
-Navigazione marittima
 
 Modifica dei documenti d’esame
 
@@ -379,18 +387,38 @@ Art. 16
 
 Verifica e revoca del riconoscimento
 
-1 L’USNM verifica almeno ogni cinque anni se i requisiti di un’autorità o di un ente
+1 L’USNM verifica almeno ogni cinque anni se i requisiti di un ente esaminatore
 
-esaminatore di cui agli articoli 14 e 15 sono sempre soddisfatti. Se non lo sono più,
-l’USNM revoca il riconoscimento.
+riconosciuto secondo gli articoli 14 e 15 sono sempre soddisfatti. Se non lo sono più,
+revoca il riconoscimento.16
 2 In caso di gravi infrazioni alla presente ordinanza l’USNM può sospendere tempo-
 
 raneamente il riconoscimento fino all’eliminazione dell’infrazione. In caso di ripetute gravi infrazioni, l’USNM revoca definitivamente il riconoscimento.
+3 Se l’ente esaminatore è in liquidazione, l’USNM revoca il riconoscimento.17
 
 Sezione 3: Procedura e protezione giuridica
 Art. 17
 La procedura e la protezione giuridica sono rette dalle disposizioni generali
 sull’organizzazione giudiziaria federale.
+
+14
+15
+16
+17
+
+6
+
+Nuovo testo guista il n. I dell’O del 15 lug. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2365).
+Nuovo testo guista il n. I dell’O del 15 lug. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2365).
+Nuovo testo guista il n. I dell’O del 15 lug. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2365).
+Introdotto dal n. I dell’O del 15 lug. 2014, in vigore dal 1° ott. 2014 (RU 2014 2365).
+
+O sulla licenza di navigazione d’altura
+
+747.321.71
 
 Sezione 4: Disposizioni finali
 Art. 18
@@ -418,13 +446,6 @@ sulle maree e di carteggio nautico con i rispettivi formulari e tabelle.
 
 ricevuto finora come autorità o ente esaminatore decade dopo nove mesi dall’entrata
 in vigore della presente ordinanza.
-
-6
-
-O sulla licenza di navigazione d’altura
-
-747.321.71
-
 4 Per il primo rilascio della licenza di navigazione d’altura si applicano le disposi-
 
 zioni della presente ordinanza, anche quando l’esame è stato sostenuto sulla base di
@@ -442,9 +463,9 @@ La presente ordinanza entra in vigore il 1° aprile 2007.
 
 747.321.71
 
-Navigazione marittima
+Navigazione
 
-Allegato 1
+Allegato 118
 (art. 2 cpv. 1 lett. b)
 
 Esame
@@ -477,7 +498,9 @@ Esercizi sulle maree
 
 – Gruppo 3
 
-G: Esercizi di carteggio nautico
+G:
+
+Esercizi di carteggio nautico
 
 5. Le domande per le categorie «natanti a vela con o senza motore» e «natanti
 motorizzati» sono identiche.
@@ -496,14 +519,19 @@ termine di un anno, ripetere l’esame solo nel gruppo in cui non ha raggiunto l
 sufficienza, versando in tal caso una tassa d’esame parziale.
 11. Per l’esame, il candidato dispone di sette ore al massimo. La ripartizione del
 tempo fra i gruppi 1, 2 e 3 è stabilita dalla singola autorità o ente esaminatore.
-12. Le risposte illeggibili o incomplete non sono prese in considerazione.
+
+18
 
 8
+
+Aggiornato dal n. II cpv. 1 dell’O del 15 lug. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2365).
 
 747.321.71
 
 O sulla licenza di navigazione d’altura
 
+12. Le risposte illeggibili o incomplete non sono prese in considerazione.
 13. Ad eccezione del materiale per scrivere o disegnare, del formulario per il calcolo del carteggio e dei documenti distribuiti all’esame, non possono essere usati altri
 documenti o strumenti (in particolare non sono ammessi apparecchi radio, telefoni,
 calcolatrici programmabili e computer).
@@ -515,43 +543,41 @@ non accetta nessuna discussione con i candidati in merito ai risultati dell’es
 dall’ente esaminatore.
 16. Le autorità o gli enti esaminatori possono emanare modalità proprie necessarie
 allo svolgimento dell’esame.
-17. Le tasse minime sono stabilite come segue:
+17. Le tasse sono stabilite come segue:
 franchi
 
 Esame
 
-200
+300
 
 Esame parziale
 
-150
+200
 
 Primo rilascio della licenza
 
-200
+250
 
 Cambio/duplicato/adeguamento della licenza
 
-100
+150
 
 Estensione della licenza
 
-150
+200
 
-18. Le tasse sono pubblicate assieme alle date degli esami. Devono essere versate al
-momento dell’iscrizione e in caso di assenza del candidato all’esame o di insuccesso
-non sono rimborsate.
+18. Le tasse devono essere pagate al momento dell’iscrizione. Non vengono rimborsate se il candidato non si presenta all’esame o non lo supera.
 19. Su richiesta di singoli candidati, l’autorità o l’ente esaminatore può organizzare
 sessioni straordinarie d’esame. I candidati possono essere obbligati ad assumere la
 totalità delle spese supplementari che ne risultano.
-20. Sono soggette a tassa anche eventuali richieste straordinarie. L’ammontare di
-tali tasse è fissato dalle singole autorità o enti esaminatori.
+20. A seconda delle conoscenze specialistiche richieste, la tariffa oraria per oneri
+straordinari ammonta a 100–200 franchi.
 
 9
 
 747.321.71
 
-Navigazione marittima
+Navigazione
 
 Allegato 2
 (art. 10 cpv. 2)
@@ -603,17 +629,16 @@ pure il numero delle ore trascorse in mare con vento oltre forza 5 Beaufort
 – numero del certificato di bandiera e Paese, eventualmente altre immatricolazioni, nome del proprietario, porto di immatricolazione
 – cognome, nome, nazionalità, indirizzo, tipo e numero della licenza di
 navigazione d’altura del conducente
+– attestato di navigazione compilato dal candidato con almeno due iscrizioni giornaliere
 
 10
 
 O sulla licenza di navigazione d’altura
 
 –
-–
 
 747.321.71
 
-attestato di navigazione compilato dal candidato con almeno due iscrizioni giornaliere
 indicazioni in merito alle attività svolte dal candidato a bordo nei campi
 seguenti: sicurezza, meteorologia, navigazione, manovre a vela, manovre di ancoraggio e ormeggio.
 
@@ -621,6 +646,51 @@ seguenti: sicurezza, meteorologia, navigazione, manovre a vela, manovre di ancor
 
 747.321.71
 
+Navigazione
+
+Allegato 319
+(art. 10)
+
+Formazione nautica in mare
+1. Le capacità e le operazioni che permettono di condurre yacht marittimi devono
+essere menzionate sull’attestato di navigazione.
+2. Durante la formazione le conoscenze nautiche e la capacità di effettuare con sicurezza le manovre descritte qui di seguito devono essere verificate e confermate da un
+conducente idoneo con l’apposizione della sua firma:
+
+19
+
 12
 
-Navigazione marittima
+a.
+
+conoscenze generali sugli yacht, conoscenze sul loro uso, sulla collocazione
+dell’equipaggiamento di sicurezza nonché sulla verifica del motore e della
+vela;
+
+b.
+
+conoscenza delle norme di prevenzione delle collisioni;
+
+c.
+
+manovre di ancoraggio e ormeggio;
+
+d.
+
+manovre all’interno di un porto;
+
+e.
+
+manovra uomo in mare;
+
+f.
+
+valutazione delle condizioni del tempo e del moto ondoso;
+
+g.
+
+navigazione sicura, determinazione della propria posizione, scelta della rotta
+idonea.
+
+Introdotto dal n. II cpv. 2 dell’O del 15 lug. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2365).
