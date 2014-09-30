@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140901-it-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20141001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° settembre 2014)
+del 26 ottobre 2011 (Stato 1° ottobre 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -100,10 +100,11 @@ lite dall’UFAG.7
 prezzi dello zucchero importato, compresi le aliquote di dazio e il contributo al
 fondo di garanzia (art. 10 della L dell’8 ott. 19828 sull’approvvigionamento del
 Paese; LAP), corrispondano ai prezzi di mercato praticati nell’Unione europea.9
-3 Se i prezzi, compresi le aliquote di dazio e il contributo al fondo di garanzia,
+3 Se i prezzi, compresi le aliquote di dazio e il contributo al fondo di garanzia, varia-
 
-variano all’interno di una determinata fascia di fluttuazione, non è necessario adeguare le aliquote di dazio. La fascia di fluttuazione è superata se i prezzi si scostano
-dai prezzi di mercato praticati nell’Unione europea di oltre 3 franchi il quintale verso
+no all’interno di una determinata fascia di fluttuazione, non è necessario adeguare le
+aliquote di dazio. La fascia di fluttuazione è superata se i prezzi si scostano dai
+prezzi di mercato praticati nell’Unione europea di oltre 3 franchi il quintale verso
 l’alto o verso il basso.
 4 I prezzi sul mercato mondiale e dell’Unione europea sono determinati in partico-
 
@@ -154,12 +155,9 @@ doganale) non può tuttavia essere superiore a 23 franchi il quintale.
 prezzo è determinato in particolare sulla base delle informazioni borsistiche, dei
 prezzi franco dogana svizzera, non tassati, e delle informazioni rappresentative
 riguardanti i prezzi fornite da diversi partner commerciali.
-5 Le aliquote di dazio sui cereali grezzi destinati all’alimentazione umana del
-contingente doganale n. 28 delle voci di tariffa 1003.9041, 1004.9021 e 1005.9021
-sono stabilite dall’UFAG. Quest’ultimo verifica mensilmente le aliquote di dazio e
-le adegua in base alla formula secondo l’articolo 28 capoverso 1 lettera b, non
-appena le aliquote di dazio sui rispettivi alimenti per animali con prezzo soglia sono
-adeguate.13
+5 Le aliquote di dazio sui cereali grezzi destinati all’alimentazione umana del contingente doganale n. 28 delle voci di tariffa 1003.9041, 1004.9021 e 1005.9021 sono
+stabilite dall’UFAG. Quest’ultimo verifica mensilmente le aliquote di dazio e le adegua in base alla formula secondo l’articolo 28 capoverso 1 lettera b, non appena le
+aliquote di dazio sui rispettivi alimenti per animali con prezzo soglia sono adeguate.13
 6 Le aliquote di dazio sui cereali trasformati destinati all’alimentazione umana delle
 voci di tariffa 1101, 1102, 1103, 1104 e 1107 sono stabilite dall’UFAG. Sono calcolate con valori di resa in base all’imposizione doganale sulle rispettive materie prime
 dei contingenti doganali n. 27 e 28 e maggiorate di un supplemento massimo di
@@ -868,8 +866,7 @@ al dettaglio durante il periodo di calcolo;
 c.
 
 per le patate destinate alla valorizzazione: la quantità di patate destinate alla
-valorizzazione che le aziende di valorizzazione hanno ritirato durante il
-periodo di calcolo ai fini della valorizzazione.
+valorizzazione che le aziende di valorizzazione hanno ritirato durante il periodo di calcolo ai fini della valorizzazione.
 
 2 Per periodo di calcolo si intende il periodo fra il diciottesimo mese (luglio) e il
 
@@ -1132,8 +1129,8 @@ Contingente doganale
 01
 
 Aggiornato dal n. II cpv. 1 dell’O del 23 ott. 2013 (RU 2013 3931), dall’all. all’O del 2
-apr. 2014 (RU 2014 979 1201) e dal n. I dell’O dell’UFAG del 22 lug. 2014, in vigore dal
-1° ago. 2014 (RU 2014 2371).
+apr. 2014 (RU 2014 979 1201) e dal n. I dell’O dell’UFAG del 22 set. 2014, in vigore dal
+1° ott. 2014 (RU 2014 3051).
 
 916.01
 
@@ -3397,8 +3394,7 @@ dazio può essere applicata dal 4 luglio al 9 settembre.
 
 Pomodori peretti per salsa, importati dal 20 agosto al 23 settembre.
 
-Il gruppo delle voci di tariffa secondo l’articolo 4 OIEVFF è indicato nella
-colonna 5.
+Il gruppo delle voci di tariffa secondo l’articolo 4 OIEVFF è indicato nella colonna 5.
 [10-2.1]
 
 1° gruppo (pomodori)
@@ -5147,8 +5143,7 @@ alimenti per animali
 Le prescrizioni specifiche di disciplinamento del mercato sono contenute negli
 articoli 28 a 33. Le importazioni dalle zone franche secondo il regolamento del
 22 dicembre 1933 concernente le importazioni in Svizzera dei prodotti delle zone
-franche (RS 0.631.256.934.953) non sottostanno all’obbligo di PGI. Ulteriori
-deroghe e prescrizioni specifiche sono indicate nella rispettiva colonna.
+franche (RS 0.631.256.934.953) non sottostanno all’obbligo di PGI. Ulteriori deroghe e prescrizioni specifiche sono indicate nella rispettiva colonna.
 Le aliquote di dazio sono indicate nell’allegato 2.
 Prezzi soglia per gruppo di prodotti in franchi per 100 chilogrammi lordi
 Gruppo 1
@@ -5204,8 +5199,7 @@ l’alimentazione di animali)
 
 41.00
 
-Se una voce di tariffa rientra in un gruppo di prodotti, essa è indicata nella
-colonna 2.
+Se una voce di tariffa rientra in un gruppo di prodotti, essa è indicata nella colonna 2.
 [14-1.1-11]
 
 Le voci di tariffa il cui valore indicativo d’importazione coincide
@@ -7958,6 +7952,10 @@ aliquote di dazio applicabili.
 [18-1] Con obbligo di PGI a partire da 20 chilogrammi lordi secondo le disposizioni della LAP.
 Voce di tariffa
 
+Aliquota di dazio
+per 100 kg lordi
+[1] (CHF)
+
 1701.1200
 1701.1300
 1701.1400
@@ -7980,25 +7978,21 @@ Voce di tariffa
 1702.9034
 1702.9038
 
-Aliquota di dazio
-per 100 kg lordi
-[1] (CHF)
-
-2.00
-2.00
-2.00
+0.00
+0.00
+0.00
 18.70
 18.70
-2.00
-4.10
-5.50
-11.50
-6.50
-11.50
 0.00
-2.00
+3.20
+4.30
+9.00
+6.10
+9.00
 0.00
-5.50
+0.00
+0.00
+4.30
 18.70
 18.70
 0.00
@@ -8223,7 +8217,6 @@ tariffa
 1103.1912
 1103.1993
 1104.1220
-1104.1929
 33
 
 60
@@ -8251,55 +8244,54 @@ lordi
 
 4.70
 3.70
-4.00
-0.40
-3.00
-3.00
-0.30
-3.00
-3.00
-0.30
-4.00
+8.00 *
+0.80 *
+7.00 *
+7.00 *
+0.70 *
+7.00 *
+7.00 *
+0.70 *
+8.00 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.50 *
-1.50 *
-1.20
-3.00
+1.70 *
+1.70 *
+1.40 *
+3.45 *
 42.00
 0.00
-12.00 *
-15.00
-15.00
-0.20
-15.00
-3.00
-0.45 *
-57.00
-15.00
 17.00 *
-17.00
-20.00 *
-18.00
+17.00 *
+17.00 *
+0.20
+17.00 *
+3.00
+0.50 *
+57.00
+17.00 *
+19.00 *
+19.00 *
 22.00 *
+20.00 *
+24.00 *
 14.70
-24.30
 
 4.70
-3.00
-0.40
-4.00
-3.00
-0.30
-3.00
-3.00
-0.30
-3.00
-4.00
+7.00 *
+0.80 *
+8.00 *
+7.00 *
+0.70 *
+7.00 *
+7.00 *
+0.70 *
+7.00 *
+8.00 *
 0.00
 0.00
 0.00
@@ -8309,65 +8301,63 @@ lordi
 40.00
 55.00
 51.50
-15.00
+17.00 *
 0.00
 43.00
-1.20 *
+1.70 *
 0.00
-2.00 *
-15.00
+0.00 *
+17.00 *
 0.00
 0.10
-15.00
-15.00
-15.00 *
-24.30 *
-15.00
-20.00 *
+17.00 *
+17.00 *
+17.00 *
+26.05 *
+17.00 *
+22.00 *
 11.70
-20.00 *
+22.00 *
 20.00
-26.00 *
 
 0.00
-12.00 *
-4.00
-3.00
-0.30
-3.00
-3.00
-0.30
-3.00
-4.00
-0.40
-0.00
-0.00
-0.00
-0.00
-0.00
-15.00
-15.00
-15.00
-6.50
-13.00
-15.00
-3.00 *
-15.00
-15.00
-15.00
-3.00
-0.00
-15.00
-15.00 *
-15.00
-0.45 *
-14.00 *
-1.70
 17.00 *
+8.00 *
+7.00 *
+0.70 *
+7.00 *
+7.00 *
+0.70 *
+7.00 *
+8.00 *
+0.80 *
+0.00
+0.00
+0.00
+0.00
+0.00
+17.00 *
+17.00 *
+17.00 *
+7.50 *
+15.00 *
+17.00 *
+4.25 *
+17.00 *
+17.00 *
+17.00 *
+3.00
+0.00
+17.00 *
+17.00 *
+17.00 *
+0.50 *
+19.00 *
+1.70
+22.00 *
 20.00
-18.00
 20.00 *
-20.00
+22.00 *
 
 0508.0091
 0708.9010
@@ -8407,7 +8397,6 @@ lordi
 1103.1922
 1103.2012
 1104.1290
-1104.1993
 
 0511.9110
 0709.9991
@@ -8447,7 +8436,6 @@ lordi
 1103.1929
 1103.2022
 1104.1912
-1104.2220
 
 0511.9911
 0712.9070
@@ -8487,7 +8475,6 @@ lordi
 1103.1932
 1103.2092
 1104.1922
-1104.2230
 
 Aliquota di
 dazio per
@@ -8497,47 +8484,46 @@ lordi
 [1]
 
 3.70
-12.00 *
-4.00
-0.30
-3.00
-3.00
-0.30
-3.00
-3.00
-0.40
-4.00
+17.00 *
+8.00 *
+0.70 *
+7.00 *
+7.00 *
+0.70 *
+7.00 *
+7.00 *
+0.80 *
+8.00 *
 0.00
 0.00
 0.00
 0.00
 3.70
-15.00 *
-15.00 *
-12.00
-0.40
-1.95
+17.00 *
+17.00 *
+14.00 *
+0.45 *
+2.25 *
 0.00
-15.00
+17.00 *
 0.00
-2.00 *
+0.00 *
 7.00
 0.10
-15.00
-15.00 *
-0.45 *
-1.50
-20.00 *
-18.00
-20.00 *
-26.00 *
-0.00
+17.00 *
+17.00 *
+0.50 *
+1.70 *
 22.00 *
-21.00
-14.70
+20.00 *
+22.00 *
+28.50 *
+0.00
+24.00 *
+23.00 *
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 19 ago. 2014, in vigore dal 1° set. 2014
-(RU 2014 2605).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 19 set. 2014, in vigore dal 1° ott. 2014
+(RU 2014 3047).
 
 916.01
 
@@ -8546,6 +8532,7 @@ O sulle importazioni agricole
 Voce di
 tariffa
 
+1104.1929
 1104.2320
 1104.2932
 1104.3081
@@ -8598,7 +8585,6 @@ tariffa
 1508.1010
 1509.9010
 1511.9091
-1512.2110
 
 Aliquota di Voce di
 dazio per tariffa
@@ -8607,10 +8593,25 @@ lordi
 (CHF)
 [1]
 
-0.00
-24.30
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+24.95 *
+5.00 *
+24.95 *
 2.70
-6.70
+10.70 *
 2.70
 0.00
 3.70
@@ -8659,8 +8660,116 @@ lordi
 0.00
 0.00
 0.00
+
+28.00 *
+31.80 *
+23.00 *
+0.00
+0.00
+3.70
+0.00
+4.70
+18.65
+5.70
+0.10
+61.80
+6.70
+0.10
+50.05
+0.00
+0.10
+60.00
+0.00
+0.10
+60.00
+0.00
+0.10
+65.60
+1.70
+0.10
+28.65
+8.70
+0.10
+71.40
+0.00
+0.10
+35.75
+10.70
+0.10
+57.15
+4.70
+0.10
+71.85
+0.00
+0.65
+2.70
+9.70
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
 0.00
 
+20.00
+21.00 *
+27.00 *
+8.70
+9.70
+4.70
+1.70
+0.00
+0.10
+0.10
+0.10
+56.80
+0.10
+0.10
+42.90
+0.10
+0.10
+52.90
+0.10
+0.10
+52.90
+0.10
+0.10
+58.30
+0.10
+0.10
+21.50
+0.10
+0.10
+64.30
+0.10
+0.10
+28.65
+0.10
+0.10
+50.05
+0.10
+0.10
+64.65
+0.00
+13.70
+5.70
+0.00
+4.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+1104.1993
 1104.2390
 1104.2933
 1104.3093
@@ -8713,130 +8822,8 @@ lordi
 1508.9011
 1510.0010
 1512.1110
-1512.2910
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
-28.35 *
-21.00
-0.00
-0.00
-3.70
-0.00
-4.70
-18.65
-5.70
-0.10
-61.80
-6.70
-0.10
-50.05
-0.00
-0.10
-60.00
-0.00
-0.10
-60.00
-0.00
-0.10
-65.60
-1.70
-0.10
-28.65
-8.70
-0.10
-71.40
-0.00
-0.10
-35.75
-10.70
-0.10
-57.15
-4.70
-0.10
-71.85
-0.00
-0.65
-2.70
-9.70
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-19.00 *
-25.00 *
-8.70
-9.70
-4.70
-1.70
-0.00
-0.10
-0.10
-0.10
-56.80
-0.10
-0.10
-42.90
-0.10
-0.10
-52.90
-0.10
-0.10
-52.90
-0.10
-0.10
-58.30
-0.10
-0.10
-21.50
-0.10
-0.10
-64.30
-0.10
-0.10
-28.65
-0.10
-0.10
-50.05
-0.10
-0.10
-64.65
-0.00
-13.70
-5.70
-0.00
-4.00 *
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
+1104.2220
 1104.2912
 1104.2993
 1105.1021
@@ -8889,8 +8876,8 @@ lordi
 1508.9091
 1511.1010
 1512.1911
-1513.1110
 
+1104.2230
 1104.2923
 1104.3070
 1105.2021
@@ -8943,7 +8930,6 @@ lordi
 1509.1010
 1511.9011
 1512.1991
-1513.1911
 
 Aliquota di
 dazio per
@@ -8952,6 +8938,7 @@ lordi
 (CHF)
 [1]
 
+14.70
 0.70
 2.70
 10.70
@@ -9004,7 +8991,6 @@ lordi
 0.00
 0.00
 0.00
-0.00
 
 61
 
@@ -9013,6 +8999,7 @@ lordi
 Voce di
 tariffa
 
+1512.2110
 1513.1991
 1514.1110
 1515.1110
@@ -9034,6 +9021,8 @@ tariffa
 3505.1010
 3823.1210
 
+62
+
 Produzione agricola
 
 Aliquota di Voce di
@@ -9043,6 +9032,7 @@ lordi
 (CHF)
 [1]
 
+0.00
 0.00
 0.00
 0.00
@@ -9064,6 +9054,7 @@ lordi
 0.00
 3.70
 
+1512.2910
 1513.2110
 1514.1910
 1515.1910
@@ -9101,18 +9092,20 @@ lordi
 0.00
 0.00
 0.00
+0.00
 8.70
 0.00
 0.00
-6.00 *
+8.00 *
 0.00
 0.00
 0.00
-5.00 *
-161.35 *
+7.00 *
+161.50 *
 11.70
 0.00
 
+1513.1110
 1513.2911
 1514.9110
 1515.2110
@@ -9150,6 +9143,7 @@ lordi
 0.00
 0.00
 0.00
+0.00
 3.00
 0.00
 0.00
@@ -9157,9 +9151,10 @@ lordi
 0.00
 2.70
 0.00
-8.50 *
+10.60 *
 17.70
 
+1513.1911
 1513.2991
 1514.9910
 1515.2910
@@ -9194,23 +9189,19 @@ lordi
 0.00
 0.00
 0.00
+0.00
 1.70
 0.00
 0.00
 7.00
-10.00 *
+10.00
 0.00
 0.00
-2.00 *
+2.00
 0.00
-8.50 *
-8.50 *
+10.60 *
+10.60 *
 0.00
-
-[1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
-sono contrassegnate con «*».
-
-62
 
 916.01
 
@@ -9293,8 +9284,8 @@ Volume del contingente doganale (capi)
 
 Aggiornato dal n. I dell’O del 23 mag. 2012 (RU 2012 3437), dal n. II cpv. 3 dell’O del
 23 ott. 2013 (RU 2013 3931), dai n. I delle O dell’UFAG del 9 gen. 2014 (RU 2014 199),
-del 27 gen. 2014 (RU 2014 389) e del 13 feb. 2014, in vigore dal 1° mar. 2014 (RU 2014
-503).
+del 27 gen. 2014 (RU 2014 389) e del 13 feb. 2014, in vigore dal 1° mar. 2014
+(RU 2014 503).
 con effetto dal 1° lug. 2012
 
 63
