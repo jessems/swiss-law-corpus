@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140901-fr-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20141001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er septembre 2014)
+du 4 avril 2007 (Etat le 1er octobre 2014)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -773,8 +773,8 @@ du 26 sept. 2012 (RO 2012 5419), du 28 nov. 2012 (RO 2012 6799), du DFF du
 (RO 2013 3547), du 21 nov. 2013 (RO 2013 4127), du 24 déc. 2013 (RO 2014 65), du
 28 janv. 2014 (RO 2014 367), du 26 fév. 2014 (RO 2014 563), du 23 avril 2014
 (RO 2014 985), du 23 mai 2014 (RO 2014 1331), du 23 juin 2014 (RO 2014 2071), du
-28 juil. 2014 (RO 2014 2397) et du 21 août 2014, en vigueur depuis le 1er sept. 2014
-(RO 2014 2637).
+28 juil. 2014 (RO 2014 2397), du 21 août 2014 (RO 2014 2637) et du 29 sept. 2014, en
+vigueur depuis le 1er oct. 2014 (RO 2014 3125).
 
 11
 
@@ -1417,13 +1417,13 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-7.50
+8.50
 
-7.50
+8.50
 
-7.50
+8.50
 
-7.50
+8.50
 
 20.—
 20.—
@@ -1671,7 +1671,7 @@ humaine sans résidus
 pour l’affouragement
 
 10.—
-12.60
+13.80
 
 10.—
 10.—
@@ -3034,7 +3034,7 @@ exempt
 
 pour usages techniques
 
-2.10
+1.60
 
 utilisé comme substance nutritive pour les
 bactéries lors de la
@@ -3044,7 +3044,7 @@ pour la fabrication de
 corn flakes et produits
 similaires
 
-––.30
+––.20
 
 pour la mise en œuvre
 industrielle
@@ -3605,6 +3605,8 @@ cartons d’emballages
 ou de présentoirs
 
 ––.10
+––.10
+––.10
 
 pour la fabrication de
 cartons d’emballages
@@ -3627,9 +3629,6 @@ pour la fabrication
 d’emballages
 
 6.—
-
-––.10
-––.10
 
 6.—
 
