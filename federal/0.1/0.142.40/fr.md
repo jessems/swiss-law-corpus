@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Convention du 28 septembre 1954 relative au statut des apatrides (avec annexe et modèle)"
 lang: "fr"
-version: "2012-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20121105/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20121105-fr-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20141001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 27 avril 19721
 Instrument de ratification déposé par la Suisse le 3 juillet 1972
 Entrée en vigueur pour la Suisse le 1er octobre 1972
 
-(Etat le 5 novembre 2012)
+(Etat le 1er octobre 2014)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -49,7 +49,7 @@ qu’aucun Etat ne considère comme son ressortissant par application de sa lég
 
 RO 1972 2374; FF 1971 II 425
 1
-Al. 1 de l’AF du 27 avril 1972 (RS 855.1; RO 1972 2371)
+Al. 1 de l’AF du 27 avril 1972 (RO 1972 2371)
 2
 RS 0.120
 3
@@ -59,7 +59,7 @@ RS 0.142.30
 
 0.142.40
 
-Apatrides
+Migration
 
 2. Cette Convention ne sera pas applicable:
 i)
@@ -114,9 +114,9 @@ le droit en question, s’il n’était pas un apatride, doivent être remplies 
 
 2
 
-0.142.40
+Statut des apatrides. Conv.
 
-Statut
+0.142.40
 
 l’exception des conditions qui, en raison de leur nature, ne peuvent pas être remplies
 par un apatride.
@@ -169,11 +169,10 @@ séjour forcé comptera comme résidence régulière sur ce territoire.
 
 0.142.40
 
-Apatrides
+Migration
 
 2. Lorsqu’un apatride a été déporté du territoire d’un Etat contractant au cours de la
-deuxième guerre mondiale et y est retourné avant l’entrée en vigueur de cette
-Convention pour y établir sa résidence, la période qui précède et celle qui suit cette
+deuxième guerre mondiale et y est retourné avant l’entrée en vigueur de cette Convention pour y établir sa résidence, la période qui précède et celle qui suit cette
 déportation seront considérées, à toutes les fins pour lesquelles une résidence ininterrompue est nécessaire, comme ne constituant qu’une seule période ininterrompue.
 Art. 11
 
@@ -216,11 +215,11 @@ dans lequel il a sa résidence habituelle.
 
 4
 
-0.142.40
-
-Statut
+Statut des apatrides. Conv.
 
 Art. 15
+
+0.142.40
 
 Droit d’association
 
@@ -268,7 +267,7 @@ salariée dans l’agriculture, l’industrie, l’artisanat et le commerce, ain
 0.142.40
 Art. 19
 
-Apatrides
+Migration
 
 Professions libérales
 
@@ -289,9 +288,9 @@ Art. 21
 Logement
 
 En ce qui concerne le logement, les Etats contractants accorderont, dans la mesure
-où cette question tombe sous le coup des lois et règlements ou est soumise au
-contrôle des autorités publiques, aux apatrides résidant régulièrement sur leur territoire un traitement aussi favorable que possible et, de toute façon, un traitement qui
-ne soit pas moins favorable que celui qui est accordé, dans les mêmes circonstances,
+où cette question tombe sous le coup des lois et règlements ou est soumise au contrôle des autorités publiques, aux apatrides résidant régulièrement sur leur territoire
+un traitement aussi favorable que possible et, de toute façon, un traitement qui ne
+soit pas moins favorable que celui qui est accordé, dans les mêmes circonstances,
 aux étrangers en général.
 Art. 22
 
@@ -315,11 +314,11 @@ nationaux.
 
 6
 
-0.142.40
-
-Statut
+Statut des apatrides. Conv.
 
 Art. 24
+
+0.142.40
 
 Législation du travail et sécurité sociale
 
@@ -364,19 +363,18 @@ Art. 25
 
 Aide administrative
 
-1. Lorsque l’exercice d’un droit par un apatride nécessiterait normalement le
-concours d’autorités étrangères auxquelles il ne peut recourir, les Etats contractants
-sur le territoire desquels il réside veilleront à ce que ce concours lui soit fourni par
-leurs propres autorités.
+1. Lorsque l’exercice d’un droit par un apatride nécessiterait normalement le concours d’autorités étrangères auxquelles il ne peut recourir, les Etats contractants sur
+le territoire desquels il réside veilleront à ce que ce concours lui soit fourni par leurs
+propres autorités.
 
 7
 
 0.142.40
 
-Apatrides
+Migration
 
-2. La ou les autorités visées au par. 1 délivreront ou feront délivrer, sous leur
-contrôle, aux apatrides les documents ou certificats qui, normalement, seraient délivrés à un étranger par ses autorités nationales ou par leur intermédiaire.
+2. La ou les autorités visées au par. 1 délivreront ou feront délivrer, sous leur contrôle, aux apatrides les documents ou certificats qui, normalement, seraient délivrés à
+un étranger par ses autorités nationales ou par leur intermédiaire.
 3. Les documents ou certificats ainsi délivrés remplaceront les actes officiels délivrés à des étrangers par leurs autorités nationales ou par leur intermédiaire et feront
 foi jusqu’à preuve du contraire.
 4. Sous réserve des exceptions qui pourraient être admises en faveur des indigents,
@@ -420,11 +418,11 @@ délivrance aux étrangers de documents administratifs, pièces d’identité y 
 
 8
 
-0.142.40
-
-Statut
+Statut des apatrides. Conv.
 
 Art. 30
+
+0.142.40
 
 Transfert des avoirs
 
@@ -477,7 +475,7 @@ internationale de Justice à la demande de l’une des parties au différend.
 0.142.40
 Art. 35
 
-Apatrides
+Migration
 
 Signature, ratification et adhésion
 
@@ -534,7 +532,7 @@ relève de l’action législative du pouvoir législatif fédéral, les obligat
 gouvernement fédéral seront, dans cette mesure, les mêmes que celle des
 parties qui ne sont pas des Etats fédératifs;
 
-Statut
+Statut des apatrides. Conv.
 
 0.142.40
 
@@ -582,17 +580,15 @@ Dénonciation
 2. La dénonciation prendra effet pour l’Etat intéressé un an après la date à laquelle
 elle aura été reçue par le Secrétaire général des Nations Unies.
 3. Tout Etat qui a fait une déclaration ou une notification conformément à l’art. 36
-pourra notifier ultérieurement au Secrétaire général des Nations Unies que la
-Convention cessera de s’appliquer à tout territoire désigné dans la notification. La
-Convention cessera alors de s’appliquer au territoire en question un an après la date
-à laquelle le Secrétaire général aura reçu cette notification.
+pourra notifier ultérieurement au Secrétaire général des Nations Unies que la Convention cessera de s’appliquer à tout territoire désigné dans la notification. La Convention cessera alors de s’appliquer au territoire en question un an après la date à
+laquelle le Secrétaire général aura reçu cette notification.
 
 11
 
 0.142.40
 Art. 41
 
-Apatrides
+Migration
 
 Revision
 
@@ -640,7 +636,7 @@ Etats non membres visés à l’art. 35.
 
 12
 
-Statut
+Statut des apatrides. Conv.
 
 0.142.40
 Annexe
@@ -680,7 +676,7 @@ dispositions de l’art. 28 de cette Convention.
 
 0.142.40
 
-Apatrides
+Migration
 
 Par. 8
 Les autorités compétentes du pays dans lequel l’apatride désire se rendre apposeront,
@@ -717,7 +713,7 @@ des Etats contractants, les conditions d’admission, de transit, de séjour, d�
 
 14
 
-Statut
+Statut des apatrides. Conv.
 
 0.142.40
 
@@ -731,7 +727,7 @@ La délivrance du titre ne donne au titulaire aucun droit à la protection des r
 
 0.142.40
 
-Apatrides
+Migration
 
 Modèle du titre de voyage
 Il est recommandé que le titre ait la forme d’un carnet (15 cm x 10 cm environ),
@@ -740,7 +736,6 @@ qu’il soit imprimé de telle façon que les ratures ou altérations par des mo
 dans la langue du pays qui délivre le titre.
 
 Couverture du carnet
-
 Titre de voyage
 (Convention du 28 septembre 1954)
 
@@ -748,7 +743,7 @@ Titre de voyage
 
 0.142.40
 
-Statut
+Statut des apatrides. Conv.
 
 No ......................
 (1)
@@ -789,7 +784,7 @@ La phrase entre crochets peut être insérée par les gouvernements qui le dési
 
 0.142.40
 
-Apatrides
+Migration
 
 (2)
 Lieu et date de naissance: .............................................................................................
@@ -840,7 +835,7 @@ Sexe
 
 0.142.40
 
-Statut
+Statut des apatrides. Conv.
 
 (3)
 Photographie du titulaire et cachet de l’autorité qui délivre le titre Empreintes digitales du titulaire (facultatif)
@@ -852,7 +847,7 @@ Signature du titulaire:
 
 0.142.40
 
-Apatrides
+Migration
 
 (4)
 1. Ce titre est délivré pour les pays suivants:
@@ -874,7 +869,7 @@ Taxe perçue: ............................................
 
 0.142.40
 
-Statut
+Statut des apatrides. Conv.
 
 (5)
 Prorogation de validité
@@ -921,7 +916,7 @@ qui proroge la validité du titre:
 
 0.142.40
 
-Apatrides
+Migration
 
 (6)
 Prorogation de validité
@@ -966,7 +961,7 @@ qui proroge la validité du titre:
 
 22
 
-Statut
+Statut des apatrides. Conv.
 
 0.142.40
 
@@ -983,9 +978,9 @@ Reproduire dans chaque visa le nom du titulaire.
 
 0.142.40
 
-Apatrides
+Migration
 
-Champ d’application le 5 novembre 20125
+Champ d’application le 1er octobre 20145
 Etats parties
 
 Ratification
@@ -1016,6 +1011,7 @@ Chine
 Hong Kong a
 Corée (Sud)
 Costa Rica
+Côte d’Ivoire
 Croatie
 Danemark*
 Equateur
@@ -1023,12 +1019,12 @@ Espagne*
 Fidji*
 Finlande*
 France*
+Gambie
 Géorgie
 Grèce
 Guatemala*
 Guinée
 Honduras
-Hongrie*
 
 23 juin
 15 juillet
@@ -1113,6 +1109,7 @@ Hongrie*
 10 juin
 22 août
 2 novembre
+3 octobre
 12 octobre
 17 janvier
 2 octobre
@@ -1120,16 +1117,17 @@ Hongrie*
 12 juin
 10 octobre
 8 mars
+1er juillet
 23 décembre
 4 novembre
 28 novembre
 21 mars
 1er octobre
-21 novembre
 
 1997
 1962 A
 1977
+2013 A
 1992 S
 1956
 1970
@@ -1137,16 +1135,17 @@ Hongrie*
 1972
 1968 A
 1960
+2014 A
 2011 A
 1975 A
 2000
 1962 A
 2012
-2001 A
 
 1er juillet
 20 novembre
 31 janvier
+1er janvier
 8 octobre
 16 avril
 31 décembre
@@ -1154,16 +1153,17 @@ Hongrie*
 10 octobre
 8 janvier
 6 juin
+29 septembre
 22 mars
 2 février
 26 février
 19 juin
 30 décembre
-19 février
 
 1997
 1962
 1978
+2014
 1991
 1956
 1970
@@ -1171,12 +1171,12 @@ Hongrie*
 1970
 1969
 1960
+2014
 2012
 1976
 2001
 1962
 2012
-2002
 
 5
 
@@ -1185,13 +1185,13 @@ Hongrie*
 Entrée en vigueur
 
 RO 1972 2395, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266,
-2004 3219, 2006 4391, 2009 3181, 2011 3289, 2012 1551, 2013 271.
+2004 3219, 2006 4391, 2009 3181, 2011 3289, 2012 1551, 2013 271, 2014 3271.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 0.142.40
 
-Statut
+Statut des apatrides. Conv.
 
 Etats parties
 
@@ -1200,6 +1200,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Hongrie*
 Irlande*
 Israël
 Italie*
@@ -1215,12 +1216,16 @@ Malawi
 Mexique*
 Moldova*
 Monténégro
+Mozambique
+Nicaragua*
 Nigéria
 Norvège
 Ouganda
 Lituanie
 Panama
+Paraguay
 Pays-Bas*
+Pérou
 Philippines
 Portugal*
 République tchèque*
@@ -1239,8 +1244,8 @@ Tchad
 Trinité-et-Tobago
 Tunisie
 Turkménistan
-Uruguay
 
+21 novembre
 17 décembre
 23 décembre
 3 décembre
@@ -1256,12 +1261,16 @@ Uruguay
 7 juin
 19 avril
 23 octobre
+1er octobre
+15 juillet
 20 septembre
 19 novembre
 15 avril
 7 février
 2 juin
+1er juillet
 12 avril
+23 janvier
 22 septembre
 1er octobre
 19 juillet
@@ -1280,10 +1289,10 @@ Uruguay
 11 avril
 29 juillet
 7 décembre
-2 avril
 
 Entrée en vigueur
 
+2001 A
 1962 A
 1958
 1962
@@ -1299,12 +1308,16 @@ Entrée en vigueur
 2000 A
 2012 A
 2006 S
+2014 A
+2013 A
 2011 A
 1956
 1965 A
 2000 A
 2011 A
+2014 A
 1962
+2014 A
 2011
 2012 A
 2004 A
@@ -1323,8 +1336,8 @@ Entrée en vigueur
 1966
 1969 A
 2011 A
-2004 A
 
+19 février
 17 mars
 23 mars
 3 mars
@@ -1340,12 +1353,16 @@ Entrée en vigueur
 5 septembre
 18 juillet
 3 juin
+30 décembre
+13 octobre
 19 décembre
 17 février
 14 juillet
 7 mai
 31 août
+29 septembre
 11 juillet
+23 avril
 21 décembre
 30 décembre
 17 octobre
@@ -1364,8 +1381,8 @@ Entrée en vigueur
 31 août
 27 octobre
 6 mars
-1er juillet
 
+2002
 1963
 1959
 1963
@@ -1381,12 +1398,16 @@ Entrée en vigueur
 2000
 2012
 2006
+2014
+2013
 2011
 1957
 1965
 2000
 2011
+2014
 1962
+2014
 2011
 2012
 2004
@@ -1405,13 +1426,11 @@ Entrée en vigueur
 1962
 1969
 2012
-2004
-
 25
 
 0.142.40
 
-Apatrides
+Migration
 
 Etats parties
 
@@ -1420,16 +1439,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Ukraine
+Uruguay
 Zambie*
 Zimbabwe
 
-1er novembre 1974
-1er décembre 1998 S
-
-24 octobre
-18 avril
+25 mars
+2 avril
+1er novembre
+1er décembre
 
 *
 
@@ -1437,13 +1455,27 @@ a
 
 26
 
+Entrée en vigueur
+
+2013 A
+2004 A
+1974
+1998 S
+
+23 juin
+1er juillet
+24 octobre
+18 avril
+
+2013
+2004
 1964
 1980
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Du 19 mars 1963 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
