@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "801.160"
 title: "Regolamento concernente la protezione contro il fumo"
 lang: "it"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/126624/it"
+version: "2014-10-01"
+source: "https://www.lexfind.ch/tolv/126627/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22640"
 format: "pdf"
 ---
@@ -94,7 +94,7 @@ quelli che ospitano i distributori automatici, sono tenuti a istruire il persona
 sul rispetto delle norme contenute nel presente regolamento.
 3A scopo preventivo e informativo, l’Ufficio del medico cantonale può ordinare test d’acquisto
 impiegando giovani minori di 18 anni nonché organizzare campagne d’informazione,
-eventualmente assieme alle associazioni attive nel settore .
+eventualmente assieme alle associazioni attive nel settore.
 Capitolo terzo
 Disposizioni penali e finali
 Disposizioni penali
@@ -105,8 +105,9 @@ sanitaria e nel presente regolamento in virtù dell’art. 95 della legge sanita
 2Il perseguimento penale è di competenza:
 a) dell’Ufficio dell’ispettorato del lavoro per le infrazioni relative al divieto di fumare negli spazi
 adibiti a luogo di lavoro per più persone;
-b) dell'Ufficio del commercio e dei passaporti per le violazioni del divieto di vendere tabacco o i
-suoi derivati ai minori di 18 anni commesse negli esercizi alberghieri e della ristorazione;
+b) della Sezione polizia amministrativa per le violazioni del divieto di vendere tabacco o i suoi
+1
+derivati ai minori di 18 anni commesse negli esercizi alberghieri e della ristorazione;
 c) dell’Ufficio di sanità per le altre infrazioni.
 3Le infrazioni constatate da parte della Polizia cantonale o della Polizia comunale, che possono
 ispezionare i locali, sono oggetto di un rapporto che è trasmesso all’Ufficio competente ai sensi del
@@ -129,6 +130,10 @@ Art. 11
 Il regolamento concernente la protezione contro il fumo passivo nei locali chiusi
 accessibili al pubblico o adibiti a luogo di lavoro per più persone del 29 marzo 2011 è abrogato.
 Entrata in vigore
+1
+
+Lett. modificata dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 456.
+
 Art. 12
 Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti
 esecutivi ed entra in vigore il 1° settembre 2013.
