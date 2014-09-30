@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/80016/de"
+version: "2014-10-01"
+source: "https://www.lexfind.ch/tolv/80020/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.3
 
 Geschäftsreglement der Regierung und der Staatskanzlei*
-vom 7. Dezember 1951 (Stand 1. Januar 2013)
+vom 7. Dezember 1951 (Stand 1. Oktober 2014)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 verordnen:1
@@ -116,8 +116,6 @@ Art. 20*
 
 Zahl und Bezeichnung der Departemente
 
-1
-
 Zur Vorbereitung der Geschäfte der Regierung und zur selbständigen Erledigung
 der ihnen durch die Gesetzgebung oder durch besondere Delegation der Regierung übertragenen Aufgaben bestehen die folgenden Departemente:
 a) Volkswirtschaftsdepartement;
@@ -128,8 +126,9 @@ e) Finanzdepartement;
 f) Baudepartement;
 g) Sicherheits- und Justizdepartement;
 h) Gesundheitsdepartement.
-Art. 21*
 1
+
+Art. 21*
 
 Volkswirtschaftsdepartement
 
@@ -140,6 +139,7 @@ landwirtschaftliche Liegenschaftsvermittlung, Pflanzenbau, Tierzucht, Milchwirts
 b) Forstwirtschaft;
 bbis) Natur- und Landschaftsschutz;
 bter) Jagd- und Fischerei;
+1
 
 2
 
@@ -163,10 +163,8 @@ Art. 22*
 
 Departement des Innern
 
-1
-
 In den Geschäftsbereich des Departementes des Innern fallen:
-a) politische Rechte;
+a)* Behandlung von Beschwerden im Zusammenhang mit der Ausübung von politischen Rechten;
 b) Aufsicht über den gesetzmässigen Bestand der Behörden (mit Ausnahme der
 Behörden der Schulgemeinden sowie der Organe der Zivil- und Strafrechtspflege);
 c) Aufsicht über die politischen Gemeinden und die Spezialgemeinden, soweit
@@ -174,8 +172,7 @@ nicht andere Departemente zuständig sind;
 cbis) Änderungen im Bestand der Gemeinden;
 cter) Vollzug der Gesetzgebung über den Finanzausgleich;
 d) …
-dbis) Amtsnotariat, Handelsregister, Grund-buchwesen, Vormundschafts- und
-Kindesrecht, kantonale Gesetzgebung und administrative Anwendung des
+dbis) Amtsnotariat, Handelsregister, Grundbuchwesen, Vormundschafts- und Kindesrecht, kantonale Gesetzgebung und administrative Anwendung des
 Schuldbetreibungs- und Konkursrechts;
 e) konfessionelle Angelegenheiten;
 f) Begräbniswesen;
@@ -184,7 +181,8 @@ gbis) Pflegekinderwesen;
 gter) Einrichtungen für Menschen mit Behinderung (ohne Sonderschulen);
 gquater)Betagten- und Pflegeheime;
 gquinquies) gemischte Einrichtungen nach dem Sozialhilfegesetz;
-h) Sozialhilfe, soweit nicht andere Departemente zuständig sind;
+1
+
 2
 3
 4
@@ -196,6 +194,7 @@ SR 221.214.1; sGS 556.11.
 3
 
 141.3
+h) Sozialhilfe, soweit nicht andere Departemente zuständig sind;
 i) Sozialversicherungen, soweit nicht andere Departemente zuständig sind;
 ibis) Gleichstellung von Mann und Frau;
 iter) Integrationsförderung;
@@ -215,8 +214,6 @@ Art. 23*
 
 Bildungsdepartement
 
-1
-
 In den Geschäftskreis des Bildungsdepartementes fallen:
 a) die Schulen aller Stufen (mit Ausnahme der Verkehrsschule und der landwirtschaftlichen Schulen);
 b) Aufsicht über den gesetzmässigen Bestand der Schulbehörden;
@@ -227,6 +224,8 @@ e) …
 f) …
 g) …
 h) Förderung von Turnen, Sport und Vorunterricht.
+1
+
 Art. 23bis*
 
 …
@@ -235,20 +234,22 @@ Art. 24*
 
 Finanzdepartement
 
-1
-
 In den Geschäftskreis des Finanzdepartementes fallen:
 a) Leitung und Beaufsichtigung des Kassen- und Rechnungswesens der allgemeinen Staatsverwaltung und der Spezialverwaltungen;
 b) Erhebung der Staatseinkünfte, soweit sie nicht andern Departementen übertragen ist;
 c) Steuern;
-d) Verwaltung der Staatsgüter (soweit sie nicht andern Departementen unterstellt sind), der Kapitalanlagen der allgemeinen Staatsverwaltung, der Staatsfonde und der Spezialverwaltungen sowie der Staatsschulden;
-e) Salzverwaltung, Stempelverwaltung;
+d) Verwaltung der Staatsgüter (soweit sie nicht andern Departementen unterstellt
+sind), der Kapitalanlagen der allgemeinen Staatsverwaltung, der Staatsfonde
+und der Spezialverwaltungen sowie der Staatsschulden;
+1
 
 4
 
 141.3
+e)
 f)
 
+Salzverwaltung, Stempelverwaltung;
 kantonale Gebäudeversicherungsanstalt, Feuerpolizei und Löschwesen,
 Durchführung der Grundstückschätzung;
 g) Personalamt, Versicherungen für das Staatspersonal;
@@ -261,8 +262,6 @@ m) …
 Art. 25*
 
 Baudepartement
-
-1
 
 In den Geschäftskreis des Baudepartementes fallen:
 a) öffentliche Strassen;
@@ -283,11 +282,11 @@ l) Arbeitsbeschaffung;
 m) Enteignungen zugunsten des Kantons, öffentliches Beschaffungswesen;
 n) Energieversorung und -nutzung;
 o) Bau und Unterhalt von Flugplätzen.
+1
+
 Art. 26*
 
 Sicherheits- und Justizdepartement
-
-1
 
 In den Geschäftskreis des Sicherheits- und Justizdepartementes fallen:
 a) Aufsicht über den gesetzmässigen Bestand der mit der Zivil- und Strafrechtspflege betrauten Behörden und Beamten;
@@ -296,11 +295,12 @@ b) kantonale Gesetzgebung und administrative Anwendung: des Zivilrechts, soweit 
 Strafprozessrechts; des Enteignungsrechts (mit Ausnahme der Enteignungen
 zugunsten des Staates);
 bbis) kantonale Gesetzgebung der Verwaltungsrechtspflege;
-c) kantonale Gesetzgebung des Verantwortlichkeitsrechts;
+1
 
 5
 
 141.3
+c) kantonale Gesetzgebung des Verantwortlichkeitsrechts;
 d) Polizeikorps, Ordnungs- und Sicherheitspolizei (insbesondere Aufsicht über
 die Handhabung der Polizei in den Gemeinden, Genehmigung der Polizeireglemente der Gemeinden, Vollzug des eidgenössischen Waffenrechts);
 dbis) Koordination des Bevölkerungsschutzes;
@@ -315,11 +315,9 @@ g) Schifffahrt und Hafenverwaltung;
 h) …
 hbis) Entschädigungen und Genugtuung nach Opferhilfegesetz;
 hter) unentgeltliche Rechtspflege vor Verwaltungsbehörden;
-i) Justizvollzug (Straf- und Massnahmenvollzug, Vollzugseinrichtungen und
-Gefängnisse, Bewährungshilfe);
+i) Justizvollzug (Straf- und Massnahmenvollzug, Vollzugseinrichtungen und Gefängnisse, Bewährungshilfe);
 k) …
 Art. 26bis*
-1
 
 Gesundheitsdepartement
 
@@ -344,6 +342,7 @@ l) Heilmittel, Betäubungsmittel und Gifte;
 m) Verkehr mit Lebensmitteln und Gebrauchsgegenständen;
 n) Gerichtsmedizin;
 o) Krankenversicherung.
+1
 
 6
 
@@ -356,14 +355,14 @@ Art. 28*
 
 Ergänzende oder abweichende Geschäftsverteilung
 
-1
-
 Über die Zuweisung von Geschäften, die in Art. 21 bis 27 dieses Erlasses nicht
 aufgeführt sind, sowie über Zuständigkeitsstreitigkeiten zwischen Departementen
 entscheidet die Regierung.
-2
+1
 
 Der Regierung steht es jederzeit frei, in Abweichung von vorstehender Geschäftsverteilung zur Vorberatung eines Gegenstandes Ausschüsse aus ihrer Mitte zu bestellen.
+2
+
 Art. 29*
 
 …
@@ -392,11 +391,11 @@ Art. 34*
 Aufgaben
 a) im Allgemeinen
 
-1
-
 Die Staatskanzlei unterstützt Regierung und Kantonsrat durch Erledigung der ihr
 durch Gesetz5 sowie ergänzende Anordnungen von Regierung und zuständigen
 Organen des Kantonsrates übertragenen Aufgaben.
+1
+
 2
 
 Sie unterstützt den Regierungspräsidenten bei Erfüllung seiner Aufgaben.
@@ -405,16 +404,16 @@ Art. 35*
 
 b) im Besonderen
 
-1
-
 Der Staatskanzlei obliegt insbesondere:
 a) die Redaktion der Beschlüsse, Botschaften und Vorlagen der Regierung aufgrund der Departementalanträge;
 b) die Ausfertigung der Protokolle der Regierungssitzungen;
-c) die Verbreitung von amtlichen Informationen durch Medienmitteilungen
-und Medienorientierungen sowie über den Internet-Auftritt des Kantons;
+c) die Verbreitung von amtlichen Informationen durch Medienmitteilungen und
+Medienorientierungen sowie über den Internet-Auftritt des Kantons;
+1
+
 5
 
-Insbesondere Art. 7 Abs. 1 Bst. a sowie Art. 32 und 33StVG, (sGS 140.1).
+Insbesondere Art. 7 Abs. 1 Bst. a sowie Art. 32 und 33 StVG, sGS 140.1.
 
 7
 
@@ -434,9 +433,25 @@ Art. 36*
 
 Materialzentrale
 
+Die Dienststellen der kantonalen Verwaltung beziehen Büromaterial und -drucksachen sowie Bürogeräte bei der Materialzentrale der Staatskanzlei.
 1
 
-Die Dienststellen der kantonalen Verwaltung beziehen Büromaterial und -drucksachen sowie Bürogeräte bei der Materialzentrale der Staatskanzlei.
+Art. 36bis*
+
+Politische Rechte
+
+Die Staatskanzlei vollzieht die eidgenössische und kantonale Gesetzgebung über
+die politischen Rechte. Ihr obliegt insbesondere:
+a) die Vorbereitung und Durchführung von Wahlen und Abstimmungen;
+b) die Führung des kantonalen Stimmregisters für Auslandschweizerinnen und
+Auslandschweizer;
+c) die Entgegennahme und Prüfung des Zustandekommens von kantonalen Referendums- und Initiativbegehren;
+d) die Beratung und Wissensvermittlung im Bereich politischer Rechte.
+1
+
+Sie erfüllt die vom Gesetz dem Kanton oder dem zuständigen Departement zugewiesenen Aufgaben. Ausgenommen sind Beschwerdeverfahren.
+2
+
 Art. 37*
 
 …
@@ -448,9 +463,8 @@ Art. 38
 
 Vollzug; Aufhebung bisherigen Rechtes
 
-1
-
 Dieses Reglement gelangt ab 1. Januar 1952 zur Anwendung. Das Geschäftsreglement des Regierungsrates und der Staatskanzlei vom 7. August 19426 wird aufgehoben.
+1
 
 6
 
@@ -490,6 +504,7 @@ Art. 21
 Art. 22
 Art. 22
 Art. 22
+Art. 22, Abs. 1, a)
 Art. 23
 Art. 23bis
 Art. 23bis
@@ -497,6 +512,9 @@ Art. 24
 Art. 25
 Art. 26
 Art. 26bis
+Art. 27
+Art. 28
+Art. 29
 
 Änderungstyp
 Grunderlass
@@ -528,12 +546,16 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 geändert
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+aufgehoben
 
 nGS-Fundstelle
 GS 20, 74
@@ -562,8 +584,9 @@ GS 20, 74
 42–101
 42–101
 46–8
-48–38
 48–47
+48–38
+2014-045
 42–101
 7, 57
 33–1
@@ -571,6 +594,9 @@ GS 20, 74
 42–101
 46–46
 46–95
+9, 881
+42–101
+32–38
 
 Erlassdatum
 07.12.1951
@@ -601,6 +627,7 @@ Erlassdatum
 14.12.2010
 11.12.2012
 11.12.2012
+29.04.2014
 30.10.2007
 01.04.1970
 16.12.1997
@@ -608,6 +635,9 @@ Erlassdatum
 30.10.2007
 23.11.2010
 21.06.2011
+17.12.1974
+30.10.2007
+05.05.1997
 
 Vollzugsbeginn
 01.01.1952
@@ -638,6 +668,10 @@ keine Angabe
 keine Angabe
 01.01.2013
 01.01.2013
+01.10.2014
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -650,9 +684,6 @@ keine Angabe
 
 141.3
 Bestimmung
-Art. 27
-Art. 28
-Art. 29
 Art. 30
 Art. 31
 Art. 32
@@ -660,25 +691,21 @@ Art. 33
 Art. 34
 Art. 35
 Art. 36
+Art. 36bis
 Art. 37
 
 Änderungstyp
 aufgehoben
-geändert
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
 geändert
 geändert
 geändert
+eingefügt
 aufgehoben
 
 nGS-Fundstelle
-9, 881
-42–101
-32–38
 32–38
 32–38
 32–38
@@ -686,12 +713,10 @@ nGS-Fundstelle
 44–100
 44–100
 42–101
+2014-045
 32-38
 
 Erlassdatum
-17.12.1974
-30.10.2007
-05.05.1997
 05.05.1997
 05.05.1997
 05.05.1997
@@ -699,6 +724,7 @@ Erlassdatum
 25.08.2009
 25.08.2009
 30.10.2007
+29.04.2014
 05.05.1997
 
 Vollzugsbeginn
@@ -706,12 +732,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 01.09.2009
 01.09.2009
 keine Angabe
+01.10.2014
 keine Angabe
 
 Änderungstyp
@@ -738,6 +762,12 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 
 nGS-Fundstelle
 GS 20, 74
@@ -763,6 +793,12 @@ GS 20, 74
 32–38
 32–38
 32–38
+32–38
+32–38
+32–38
+32–38
+32-38
+33–1
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -789,11 +825,23 @@ Erlassdatum
 05.05.1997
 05.05.1997
 05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+16.12.1997
 
 10
 
 Vollzugsbeginn
 01.01.1952
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -841,15 +889,15 @@ Art. 17
 Art. 18
 Art. 19
 Art. 29
+Art. 30
+Art. 31
+Art. 32
+Art. 33
+Art. 37
+Erlasstitel
 
 141.3
 Erlassdatum
-05.05.1997
-05.05.1997
-05.05.1997
-05.05.1997
-05.05.1997
-16.12.1997
 16.12.1997
 16.12.1997
 16.12.1997
@@ -867,6 +915,8 @@ Erlassdatum
 21.06.2011
 11.12.2012
 11.12.2012
+29.04.2014
+29.04.2014
 
 Vollzugsbeginn
 keine Angabe
@@ -879,12 +929,6 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 01.09.2009
 01.09.2009
 keine Angabe
@@ -892,14 +936,10 @@ keine Angabe
 keine Angabe
 01.01.2013
 01.01.2013
+01.10.2014
+01.10.2014
 
 Bestimmung
-Art. 30
-Art. 31
-Art. 32
-Art. 33
-Art. 37
-Erlasstitel
 Ingress
 Gliederungstitel 2.
 Art. 23bis
@@ -917,14 +957,10 @@ Art. 22
 Art. 26bis
 Art. 22
 Art. 22
+Art. 22, Abs. 1, a)
+Art. 36bis
 
 Änderungstyp
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
 geändert
 geändert
 aufgehoben
@@ -942,14 +978,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
-32–38
-32–38
-32–38
-32–38
-32-38
-33–1
 33–1
 33–1
 33–1
@@ -965,7 +997,9 @@ nGS-Fundstelle
 46–46
 46–8
 46–95
-48–38
 48–47
+48–38
+2014-045
+2014-045
 
 11
