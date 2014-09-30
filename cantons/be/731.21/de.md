@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.21"
 title: "Verordnung über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/107463/de"
+version: "2014-10-01"
+source: "https://www.lexfind.ch/tolv/107468/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20344"
 format: "pdf"
 ---
@@ -41,8 +41,8 @@ Dienstleistungsaufträge.
 
 Art. 2
 Aufteilungsverbot
-Ein Auftrag darf nicht in der Absicht aufgeteilt werden, die Schwellenwerte nach Artikel 3 bis 5 ÖBG [BSG
-731.2] zu unterschreiten.
+Ein Auftrag darf nicht in der Absicht aufgeteilt werden, die Schwellenwerte nach Artikel 3 ÖBG [BSG
+731.2] zu unterschreiten. [Fassung vom 2. 7. 2014]
 
 Art. 3
 Besondere Berechnungsmethoden
@@ -198,11 +198,14 @@ das Datum der Veröffentlichung nach Artikel 6 Absatz 2 ÖBG [BSG 731.2].
 
 3. Sprache des Verfahrens
 Art. 8
-1 Vergabeverfahren werden in der Amtsprache abgewickelt, die im betreffenden Amtsbezirk gilt.
-2 Sind mehrere Amtsbezirke mit unterschiedlichen Amtsprachen betroffen oder fehlt ein örtlicher
+1 Vergabeverfahren werden in der Amtsprache abgewickelt, die im betreffenden Verwaltungskreis
 
-Anknüpfungspunkt oder ist von der Sache her der Amtsbezirk Biel betroffen, bestimmen die
-Auftraggeberinnen oder Auftraggeber die Sprache des Verfahrens.
+[Fassung vom 2. 7. 2014] gilt.
+2 Sind mehrere Verwaltungskreise [Fassung vom 2. 7. 2014] mit unterschiedlichen Amtsprachen betroffen
+
+oder fehlt ein örtlicher Anknüpfungspunkt oder ist von der Sache her der Verwaltungskreis Biel/Bienne
+[Fassung vom 2. 7. 2014] betroffen, bestimmen die Auftraggeberinnen oder Auftraggeber die Sprache des
+Verfahrens.
 4. Ausschreibung
 Art. 9
 Form und Sprache
@@ -210,10 +213,11 @@ Form und Sprache
 
 für ein Informationssystem über das öffentliche Beschaffungswesen in der Schweiz (www. simap.ch)
 auszuschreiben. [Fassung vom 26. 10. 2011]
-2 Ist der Amtsbezirk Biel betroffen, erfolgt die Ausschreibung in beiden Amtssprachen. In allen andern
+2 Ist der Verwaltungskreis Biel/Bienne [Fassung vom 2. 7. 2014] betroffen, erfolgt die Ausschreibung in
 
-Fällen wird der Ausschreibung in der einen Amtssprache zusätzlich eine Zusammenfassung in der andern
-Amtssprache beigefügt, welche die Angaben von Artikel 10 Buchstaben a, b, c, h und i enthält.
+beiden Amtssprachen. In allen andern Fällen wird der Ausschreibung in der einen Amtssprache zusätzlich
+eine Zusammenfassung in der andern Amtssprache beigefügt, welche die Angaben von Artikel 10
+Buchstaben a, b, c, h und i enthält.
 3 Im Einladungsverfahren und im freihändigen Verfahren erfolgt die Einladung zur Angebotsabgabe durch
 
 direkte Mitteilung.
@@ -322,9 +326,9 @@ n
 
 den allfälligen Ausschluss oder die Einschränkung von Angeboten von Arbeitsgemeinschaften.
 
-2 Sie enthalten zudem den Hinweis, dass das kantonale Amt für Industrie, Gewerbe und Arbeit über die
+2 Sie enthalten zudem den Hinweis, dass das kantonale beco Berner Wirtschaft [Fassung vom 2. 7. 2014]
 
-am Ort der Ausführung geltenden Arbeitsschutzbestimmungen Auskunft erteilt.
+über die am Ort der Ausführung geltenden Arbeitsschutzbestimmungen Auskunft erteilt.
 Art. 12
 Technische Spezifikationen
 1 Die Auftraggeberinnen oder Auftraggeber bezeichnen in den Ausschreibungsunterlagen die
@@ -355,9 +359,9 @@ verschafft.
 
 Anbieterinnen oder Anbietern mitgeteilt werden.
 Art. 14
+
 Fristen
 1. Grundsatz
-
 1 Jede Frist wird so festgelegt, dass niemand diskriminiert wird und allen Anbieterinnen oder Anbietern
 
 genügend Zeit zur Prüfung der Ausschreibungsunterlagen und zur Ausarbeitung des Angebots bleibt.
@@ -401,6 +405,9 @@ präzisieren.
 3 Die Auftraggeberinnen oder Auftraggeber können von den Anbieterinnen oder Anbietern Nachweise zur
 
 Beurteilung der festgelegten Eignungskriterien verlangen.
+4 Wird die Leistung im Ausland erbracht, so haben die Anbieterinnen oder Anbieter die Einhaltung der
+
+Kernübereinkommen der Internationalen Arbeitsorganisation zu gewährleisten. [Eingefügt am 2. 7. 2014]
 Art. 17
 Ständige Listen qualifizierter Anbieterinnen und Anbieter
 Die Auftraggeberinnen oder Auftraggeber dürfen keine ständigen Listen qualifizierter Anbieterinnen oder
@@ -418,12 +425,15 @@ Bst. i) schriftlich einzureichen.
 3 Für die Wahrung der Frist gelten die Bestimmungen des Gesetzes vom 23. Mai 1989 über die
 
 Verwaltungsrechtspflege (VRPG [BSG 155.21]).
+4 Wenn die Ausschreibungsunterlagen nichts anderes bestimmen, haben die Anbieterinnen und Anbieter
+
+das Angebot in Schweizer Franken einzureichen. [Eingefügt am 2. 7. 2014]
+
 Art. 19
 Änderung des Angebots
 Nach seiner Einreichung darf das Angebot, unter Vorbehalt von Artikel 25 Absatz 2, nicht mehr geändert
 werden.
 Art. 20
-
 Nachweise
 1 Dem Angebot oder dem Antrag auf Teilnahme am selektiven Verfahren sind die Nachweise über die
 
@@ -471,9 +481,9 @@ d
 
 die Preise der Angebote sowie allfälliger Angebotsvarianten oder Teilangebote.
 
-4 Alle Anbieterinnen oder Anbieter können nach dem Zuschlag auf Verlangen in das Öffnungsprotokoll
+4 Alle Anbieterinnen und Anbieter können auf Verlangen in das anonymisierte Öffnungsprotokoll Einsicht
 
-Einsicht nehmen.
+nehmen. [Fassung vom 2. 7. 2014]
 Art. 24
 Ausschlussgründe
 1 Die Auftraggeberinnen oder Auftraggeber schliessen Anbieterinnen oder Anbieter von der Teilnahme am
@@ -636,10 +646,10 @@ Auftraggeberin oder der Auftraggeber den Vertragsabschluss umgehend der Beschwer
 9. Rechtsschutz
 Art. 33
 Aufschiebende Wirkung
-1 Die Beschwerdeinstanz kann der Beschwerde auf Gesuch oder von Amtes wegen die aufschiebende
+1 Die instruierende Behörde der Beschwerdeinstanz [Fassung vom 2. 7. 2014] kann der Beschwerde auf
 
-Wirkung erteilen, wenn die Beschwerde als ausreichend begründet erscheint und keine überwiegenden
-Interessen entgegenstehen.
+Gesuch oder von Amtes wegen die aufschiebende Wirkung erteilen, wenn die Beschwerde als
+ausreichend begründet erscheint und keine überwiegenden Interessen entgegenstehen.
 2 Wird die aufschiebende Wirkung auf Gesuch der Beschwerdeführerin oder des Beschwerdeführers
 
 angeordnet und kann sie zu einem bedeutenden Nachteil führen, so kann die Beschwerdeführerin oder
@@ -650,12 +660,12 @@ geleistet, so wird der Entscheid über die aufschiebende Wirkung hinfällig.
 
 aufschiebenden Wirkung entstanden ist, zu ersetzen, wenn sie oder er absichtlich oder grob fahrlässig
 gehandelt hat.
+
 Art. 34
 Entscheid
 1 Ist der Vertrag noch nicht abgeschlossen, so kann die Beschwerdeinstanz die Verfügung aufheben und
 
 in der Sache selbst entscheiden oder sie an die Auftraggeberin oder den Auftraggeber mit oder ohne
-
 verbindliche Anordnungen zurückweisen.
 2 Ist der Vertrag bereits abgeschlossen und erweist sich die Beschwerde als begründet, so stellt die
 
@@ -745,7 +755,6 @@ g
 die Berichte nach Artikel 7 Absatz 4.
 
 11. Beirat für das öffentliche Beschaffungswesen
-
 Art. 39
 Wahl und Aufgabenbereich
 1 Der Regierungsrat wählt auf eine Amtsdauer von vier Jahren und auf Antrag der Bau-, Verkehrs- und
@@ -804,15 +813,16 @@ Art. 46
 Aufhebung eines Erlasses
 Die Submissionsverordnung vom 29. April 1998 wird aufgehoben.
 Bern, 16. Oktober 2002
-
 Im Namen des Regierungsrates
 Die Präsidentin: Zölch-Balmer
 Der Staatsschreiber: Nuspliger
 Anhang
 16.10.2002 V
 BAG 02–72, in Kraft am 1. 1. 2003
-Änderung
+Änderungen
 12.5.2004 V
 BAG 04–39, in Kraft am 1. 8. 2004
 26.10.2011 V
 BAG 11–125, in Kraft am 1. 1. 2012
+2.7.2014 V
+BAG 14–68, in Kraft am 1. 10. 2014
