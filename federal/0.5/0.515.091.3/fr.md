@@ -4,8 +4,8 @@ sr: "0.515.091.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/565"
 title: "Amendement du 21 décembre 2001 de l'article 1 de la Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination"
 lang: "fr"
-version: "2013-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20130417/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20130417-fr-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20141001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,9 +23,7 @@ Approuvé par l’Assemblée fédérale le 15 décembre 20031
 Instrument de ratification déposé par la Suisse le 19 janvier 2004
 Entré en vigueur pour la Suisse le 19 juillet 2004
 
-(Etat le 17
-
-avril 2013)
+(Etat le 1er octobre 2014)
 
 A leur deuxième Conférence d’examen, tenue du 11 au 21 décembre 2001, les Etats
 parties à la convention ont décidé de modifier comme suit l’art. 1 de la convention2,
@@ -75,11 +73,12 @@ exclure ou de les modifier.»
 
 2
 
-Interdiction ou limitation de l'emploi de certaines armes classiques Amendement de l'art. 1 de la conv.
+Interdiction ou limitation de l’emploi de certaines armes classiques.
+Am. de l’art. 1 de la Conv.
 
 0.515.091.3
 
-Champ d’application le 17 avril 20135
+Champ d’application le 1er octobre 20145
 Etats parties
 
 Ratification
@@ -91,6 +90,7 @@ Allemagne
 Argentine
 Australie
 Autriche
+Bangladesh
 Bélarus
 Belgique
 Bosnie et Herzégovine
@@ -120,6 +120,8 @@ Grèce
 Guatemala
 Guinée-Bissau
 Hongrie
+Inde
+Iraq
 
 24 janvier
 12 mai
@@ -127,6 +129,7 @@ Hongrie
 25 février
 3 décembre
 25 septembre
+26 septembre
 27 mars
 12 février
 17 mars
@@ -156,6 +159,8 @@ Hongrie
 13 février
 6 août
 27 décembre
+18 mai
+24 septembre
 
 5
 
@@ -167,6 +172,7 @@ Entrée en vigueur
 2004 A
 2002
 2003
+2013 A
 2008
 2004
 2008 A
@@ -196,6 +202,8 @@ Entrée en vigueur
 2009 A
 2008 A
 2002
+2005 A
+2014
 
 24 juillet
 12 novembre
@@ -203,6 +211,7 @@ Entrée en vigueur
 25 août
 18 mai
 18 mai
+26 mars
 27 septembre
 12 août
 17 septembre
@@ -232,6 +241,8 @@ Entrée en vigueur
 13 août
 6 février
 18 mai
+18 novembre
+24 mars
 
 2012
 2006
@@ -239,6 +250,7 @@ Entrée en vigueur
 2004
 2004
 2004
+2014
 2008
 2004
 2008
@@ -268,8 +280,10 @@ Entrée en vigueur
 2009
 2009
 2004
+2005
+2015
 
-RO 2004 3953, 2006 815, 2007 3753, 2008 663, 2009 3879, 2013 1273.
+RO 2004 3953, 2006 815, 2007 3753, 2008 663, 2009 3879, 2013 1273, 2014 3283.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -286,12 +300,12 @@ Adhésion (A)
 
 Entrée en vigueur
 
-Inde
 Irlande
 Islande
 Italie
 Jamaïque
 Japon
+Koweït
 Lettonie
 Libéria
 Liechtenstein
@@ -309,6 +323,8 @@ Nouvelle-Zélande
 Panama
 Paraguay
 Pays-Basa
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Pérou
 Pologne
 Portugal
@@ -327,9 +343,9 @@ Suède
 Suisse
 Tunisie
 Turquie
+Ukraine
+Uruguay
 
-18 mai
-2005 A
 8 novembre 2006
 22 août
 2008
@@ -337,6 +353,8 @@ Turquie
 25 septembre 2008 A
 10 juillet
 2003
+24 mai
+2013 A
 23 avril
 2003 A
 16 septembre 2005 A
@@ -365,43 +383,13 @@ Turquie
 3 décembre 2008 A
 19 mai
 2004
-14 février
-2005
-15 septembre 2006
-22 février
-2008
-21 juin
-2010 A
-6 juin
-2006
-25 août
-2003 A
-25 juillet
-2002
-24 janvier
-2007
-9 décembre 2002
-11 novembre 2003
-30 septembre 2004
-11 février
-2004
-7 février
-2008
-24 septembre 2004 A
-3 décembre 2002
-19 janvier
-2004
-11 mars
-2009 A
-2 mars
-2005
 
-18 novembre
 8 mai
 22 février
 1er mars
 25 mars
 18 mai
+24 novembre
 18 mai
 16 mars
 18 décembre
@@ -419,6 +407,54 @@ Turquie
 16 février
 3 juin
 19 novembre
+
+2007
+2009
+2005
+2009
+2004
+2013
+2004
+2006
+2004
+2004
+2005
+2008
+2005
+2004
+2005
+2006
+2008
+2008
+2004
+2008
+2005
+2009
+2004
+
+28 avril
+14 février
+15 septembre
+22 février
+21 juin
+6 juin
+25 août
+25 juillet
+24 janvier
+9 décembre
+11 novembre
+30 septembre
+11 février
+7 février
+24 septembre
+3 décembre
+19 janvier
+11 mars
+2 mars
+29 juin
+7 août
+
+28 avril
 14 août
 15 mars
 22 août
@@ -437,32 +473,10 @@ Turquie
 19 juillet
 11 septembre
 2 septembre
+29 décembre
+7 février
 
-4
-
-2005
-2007
-2009
-2005
-2009
-2004
-2004
-2006
-2004
-2004
-2005
-2008
-2005
-2004
-2005
-2006
-2008
-2008
-2004
-2008
-2005
-2009
-2004
+2014
 2005
 2007
 2008
@@ -481,40 +495,60 @@ Turquie
 2004
 2009
 2005
+2005
+2008
 
-Interdiction ou limitation de l'emploi de certaines armes classiques Amendement de l'art. 1 de la conv.
+4
+
+2014
+2005
+2006
+2008
+2010 A
+2006
+2003 A
+2002
+2007
+2002
+2003
+2004
+2004
+2008
+2004 A
+2002
+2004
+2009 A
+2005
+2005
+2007 A
+
+0.515.091.3
+
+Interdiction ou limitation de l’emploi de certaines armes classiques.
+Am. de l’art. 1 de la Conv.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Ukraine
-Uruguay
+Entrée en vigueur
 
-29 juin
-7 août
+Zambie
+
+25 septembre 2013 A
+
+25 mars
 
 *
 
 a
 
-0.515.091.3
+2014
 
-Entrée en vigueur
-
-2005
-2007 A
-
-29 décembre
-7 février
-
-2005
-2008
-
-Réserves et déclarations
+Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
