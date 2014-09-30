@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "945.110"
 title: "Regolamento della legge di applicazione della legge federale sul commercio ambulante e della legge federale sul gioco d’azzardo e sulle case da gioco"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/107778/it"
+version: "2014-10-01"
+source: "https://www.lexfind.ch/tolv/107782/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20374"
 format: "pdf"
 ---
@@ -22,18 +22,21 @@ decreta:
 Dipartimento competente
 1
 Art. 1
-Il Dipartimento delle istituzioni, Sezione della popolazione, Ufficio del commercio e dei
-passaporti (in seguito: ufficio), è l’autorità competente ad applicare la Legge di applicazione della
-legge federale sul commercio ambulante e della legge federale sul gioco d’azzardo e sulle case da
-gioco (in seguito: legge).
+Il Dipartimento delle istituzioni, Polizia cantonale, Sezione polizia amministrativa (in
+seguito: Sezione), è l’autorità competente ad applicare la legge di applicazione della legge
+federale sul commercio ambulante e della legge federale sul gioco d’azzardo e sulle case da gioco
+del 27 gennaio 2003 (in seguito: legge).
 Commercio ambulante: Domanda
 Art. 2
 La domanda per l’ottenimento dell’autorizzazione di cui all’art. 2 lett. a), b), c) della
-legge va presentata all’ufficio.
+2
+legge va presentata alla Sezione.
 Apparecchi automatici per i giochi di destrezza
 Domanda e documentazione
+3
 Art. 3
-La domanda per l’ottenimento della licenza dev’essere inoltrata all’ufficio corredata da:
+La domanda per l’ottenimento della licenza dev’essere inoltrata alla Sezione corredata
+da:
 a) l’estratto del casellario giudiziale;
 b) l’estratto dell’Ufficio di esecuzione e fallimenti;
 c) il permesso di soggiorno per il richiedente straniero;
@@ -48,7 +51,7 @@ Tassa sulla licenza: Calcolo
 1La tassa sulle licenze è stabilita come segue:
 Art. 6
 a. videogioco fr. 250.-b. flipper
-fr. 200.-2Per altri apparecchi automatici da gioco l’Ufficio stabilirà la tassa in funzione delle loro
+fr. 200.-2Per altri apparecchi automatici da gioco la Sezione4 stabilirà la tassa in funzione delle loro
 caratteristiche.
 Norma abrogativa
 Art. 7
@@ -58,12 +61,14 @@ Entrata in vigore
 Art. 8
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
 esecutivi ed entra in vigore con effetto retroattivo al 1° gennaio 2003.
-
 Pubblicato nel BU 2003, 141.
-
 1
 
-Art. modificato dal R 25.1.2011; in vigore dal 1.1.2011 - BU 2011, 75; precedente modifica: BU 2009,
-464.
-
-1
+Art. modificato dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 457; precedenti modifiche: BU
+2009, 464; BU 2011, 75.
+2
+Denominazione modificata in «alla Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 457.
+3
+Denominazione modificata in «alla Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 457.
+4
+Denominazione modificata in «la Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 457.
