@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.01"
 title: "Steuerverordnung Nr. 1: Organisation des kantonalen Steuerwesens für die Veranlagung der Haupt- und Nebensteuern des Staates und der direkten Bundessteuer"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.01/versions/3719/show_as_json"
+version: "2014-10-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.01/versions/4326/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14941"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerverordnung Nr. 1: Organisation des kantonalen Steuerwesens für die Veranlagung der Haupt- und Nebensteuern des Staates und der direkten Bundessteuer
 
-Vom 28.03.1995 (Stand 01.01.2008)
+Vom 28.03.1995 (Stand 01.10.2014)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -61,10 +61,10 @@ beschliesst:
 
 ###### § 5 1. Veranlagung der natürlichen Personen a) Veranlagungsbehörden
 
-<sup>1</sup> Für die Veranlagung der natürlichen Personen wird der Kanton in fünf Veranlagungskreise eingeteilt:
+<sup>1</sup> Für die Veranlagung der natürlichen Personen wird der Kanton in vier Veranlagungskreise eingeteilt:\*
 
-- a) Solothurn (Bezirke Solothurn, Bucheggberg, Wasseramt und Lebern ohne Gemeinden Grenchen, Bettlach und Selzach);
-- b) Grenchen (Gemeinden Grenchen, Bettlach und Selzach);
+- a)\* Solothurn (Bezirke Solothurn, Lebern, Bucheggberg und Wasseramt);
+- b)\* …
 - c) Thal-Gäu;
 - d) Olten-Gösgen;
 - e) Dorneck-Thierstein.
@@ -156,6 +156,9 @@ GS 93, 503
 | 11.01.2005 | 01.01.2006 | § 10 Abs. 3, f) | aufgehoben | - |
 | 11.01.2005 | 01.01.2006 | § 10 Abs. 3, g) | aufgehoben | - |
 | 29.10.2007 | 01.01.2008 | § 6 Abs. 2, e) | aufgehoben | - |
+| 11.03.2014 | 01.10.2014 | § 5 Abs. 1 | geändert | GS 2014, 6 |
+| 11.03.2014 | 01.10.2014 | § 5 Abs. 1, a) | geändert | GS 2014, 6 |
+| 11.03.2014 | 01.10.2014 | § 5 Abs. 1, b) | aufgehoben | GS 2014, 6 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -168,6 +171,9 @@ GS 93, 503
 | § 4 Abs. 1 | 22.08.2000 | 01.01.2001 | geändert | - |
 | § 4 Abs. 1, c) | 22.08.2000 | 01.01.2001 | geändert | - |
 | § 4 Abs. 2 | 22.08.2000 | 01.01.2001 | geändert | - |
+| § 5 Abs. 1 | 11.03.2014 | 01.10.2014 | geändert | GS 2014, 6 |
+| § 5 Abs. 1, a) | 11.03.2014 | 01.10.2014 | geändert | GS 2014, 6 |
+| § 5 Abs. 1, b) | 11.03.2014 | 01.10.2014 | aufgehoben | GS 2014, 6 |
 | § 5 Abs. 2 | 11.01.2005 | 01.01.2006 | geändert | - |
 | § 6 Abs. 2, e) | 29.10.2007 | 01.01.2008 | aufgehoben | - |
 | § 6 Abs. 2, f) | 22.08.2000 | 01.01.2001 | geändert | - |
