@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Convenzione del 28 settembre 1954 sullo statuto degli apolidi (con. All. e Modello)"
 lang: "it"
-version: "2012-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20121105/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20121105-it-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20141001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvata dall’Assemblea federale il 27 aprile 19722
 Istrumento di ratificazione depositato dalla Svizzera il 3 luglio 1972
 Entrata in vigore per la Svizzera il 1° ottobre 1972
 
-(Stato 5 novembre 2012)
+(Stato 1° ottobre 2014)
 
 Preambolo
 Le Alte Parti contraenti,
@@ -35,7 +35,7 @@ considerando che è auspicabile di regolare e migliorare le condizioni degli apo
 mediante un accordo internazionale,
 hanno convenuto le disposizioni seguenti:
 
-Capitolo I
+Capitolo I:
 Disposizioni generali
 Art. 1
 
@@ -51,10 +51,9 @@ da parte di un organismo o di un’istituzione delle Nazioni Unite che non sia
 
 RU 1972 2150; FF 1971 II 181
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dall’originale francese.
 2
-Cpv. 1 del DF del 27 apr. 1972 (RS 855.1; RU 2012 2147).
+Cpv. 1 del DF del 27 apr. 1972 (RU 1992 2317).
 3
 RS 0.120
 4
@@ -64,7 +63,7 @@ RS 0.142.30
 
 0.142.40
 
-Apolidi
+Migrazione
 
 l’Alto Commissariato delle Nazioni Unite per i rifugiati, fin tanto che beneficieranno di detta protezione o assistenza;
 ii)
@@ -116,11 +115,11 @@ da un apolide.
 
 2
 
-0.142.40
-
-Stato giuridico
+Statuto degli apolidi. Conv.
 
 Art. 7
+
+0.142.40
 
 Esenzione dalla condizione della reciprocità
 
@@ -168,7 +167,7 @@ Convenzione per stabilirvi la sua residenza, il periodo che precede la deportazi
 
 0.142.40
 
-Apolidi
+Migrazione
 
 quello a essa successivo sono considerati come un solo periodo ininterrotto, per tutti
 i casi in cui è richiesta una residenza ininterrotta.
@@ -183,7 +182,7 @@ rilasciare loro titoli di viaggio oppure di ammetterli temporaneamente sul suo
 territorio, in particolare per agevolare loro la costituzione del domicilio in un altro
 Paese.
 
-Capitolo II
+Capitolo II:
 Condizione giuridica
 Art. 12
 
@@ -223,9 +222,9 @@ Per quanto concerne le associazioni a scopo apolitico e non lucrativo e i sindac
 professionali, gli Stati contraenti concedono agli apolidi che risiedono regolarmente
 4
 
-0.142.40
+Statuto degli apolidi. Conv.
 
-Stato giuridico
+0.142.40
 
 sul loro territorio un trattamento quanto favorevole possibile e, in ogni caso, un
 trattamento non meno favorevole di quello concesso, nelle stesse circostanze, agli
@@ -243,7 +242,7 @@ judicatum solvi.
 quanto concerne i diritti previsti nel paragrafo 2, dello stesso trattamento concesso ai
 cittadini del paese in cui ha la sua residenza abituale.
 
-Capitolo III
+Capitolo III:
 Attività lucrativa
 Art. 17
 
@@ -278,12 +277,12 @@ Stato e desiderano esercitare una professione liberale, un trattamento quanto fa
 
 0.142.40
 
-Apolidi
+Migrazione
 
 vole possibile e, in ogni caso, un trattamento non meno favorevole di quello
 concesso, nelle stesse circostanze, agli stranieri in genere.
 
-Capitolo IV
+Capitolo IV:
 Vantaggi sociali
 Art. 20
 
@@ -332,9 +331,9 @@ la retribuzione, compresi gli assegni familiari se tali assegni fanno parte dell
 limitazioni poste al lavoro a domicilio, l’età minima dei lavoratori, il tirocinio e la formazione professionale, il lavoro delle donne e degli adolescenti
 ed il godimento dei vantaggi offerti dai contratti collettivi di lavoro, nella
 
-0.142.40
+Statuto degli apolidi. Conv.
 
-Stato giuridico
+0.142.40
 
 misura in cui tali problemi siano disciplinati dalla legislazione o siano di
 competenza delle autorità amministrative;
@@ -362,15 +361,14 @@ adempiano le condizioni previste per i cittadini dei paesi firmatari di siffatti
 apolidi, entro i limiti dei possibile, i vantaggi di accordi analoghi in vigore o che
 fossero un giorno in vigore tra questi Stati contraenti e Stati non contraenti.
 
-Capitolo V
+Capitolo V:
 Provvedimenti amministrativi
 Art. 25
 
 Assistenza amministrativa
 
 1. Qualora, per esercitare un diritto, un apolide necessitasse normalmente della
-cooperazione di autorità straniere, alle quali egli non può ricorrere, gli Stati contraenti sul cui territorio egli risiede vigileranno che detta cooperazione gli sia concessa
-dalle proprie autorità.
+cooperazione di autorità straniere, alle quali egli non può ricorrere, gli Stati contraenti sul cui territorio egli risiede vigileranno che detta cooperazione gli sia concessa dalle proprie autorità.
 2. Le autorità indicate nel paragrafo 1 rilasciano o fanno rilasciare agli apolidi, sotto
 il loro controllo, i documenti o gli attestati che sono normalmente rilasciati a uno
 straniero dalle sue autorità nazionali o per il loro tramite.
@@ -383,7 +381,7 @@ fino a prova del contrario.
 
 0.142.40
 
-Apolidi
+Migrazione
 
 che devono tuttavia essere moderate e corrispondere a quelle imposte ai cittadini
 dello Stato di cui si tratta, per servizi analoghi.
@@ -436,11 +434,11 @@ sistemazione in un altro paese in cui sono stati ammessi per stabilirvisi.
 
 8
 
-0.142.40
-
-Stato giuridico
+Statuto degli apolidi. Conv.
 
 Art. 31
+
+0.142.40
 
 Espulsione
 
@@ -460,7 +458,7 @@ Naturalizzazione
 Gli Stati contraenti facilitano, entro i limiti del possibile, l’assimilazione e la naturalizzazione degli apolidi. Essi si sforzano in particolare di accelerare la procedura di
 naturalizzazione e di ridurre, per quanto possibile, le tasse e le spese della procedura.
 
-Capitolo VI
+Capitolo VI:
 Disposizioni finali
 Art. 33
 
@@ -499,7 +497,7 @@ firmare o a aderire.
 
 0.142.40
 
-Apolidi
+Migrazione
 
 3. Essa dev’essere ratificata e gli strumenti di ratificazione devono essere depositati
 presso il Segretario generale delle Nazioni Unite.
@@ -547,11 +545,11 @@ l’altra disposizione della Convenzione; nell’esposto, dev’essere indicato 
 quale misura la disposizione di cui si tratta sia stata eseguita in virtù di un
 atto legislativo o in altro modo.
 
-0.142.40
-
-Stato giuridico
+Statuto degli apolidi. Conv.
 
 Art. 38
+
+0.142.40
 
 Riserve
 
@@ -613,7 +611,7 @@ le riserve fatte o ritirate conformemente all’articolo 38;
 0.142.40
 d)
 
-Apolidi
+Migrazione
 
 la data d’entrata in vigore della presente Convenzione, conformemente
 all’articolo 39;
@@ -637,7 +635,7 @@ agli Stati non membri indicati nell’articolo 35.
 
 12
 
-Stato giuridico
+Statuto degli apolidi. Conv.
 
 0.142.40
 Allegato
@@ -680,7 +678,7 @@ disposizioni dell’articolo 28 della presente Convenzione.
 
 0.142.40
 
-Apolidi
+Migrazione
 
 Paragrafo 8
 Le autorità competenti del paese nel quale l’apolide desidera recarsi devono, se sono
@@ -721,7 +719,7 @@ di domicilio e d’uscita.
 
 14
 
-Stato giuridico
+Statuto degli apolidi. Conv.
 
 0.142.40
 
@@ -736,7 +734,7 @@ ipso facto, a questi rappresentanti, un diritto di protezione.
 
 0.142.40
 
-Apolidi
+Migrazione
 
 Modello del titolo di viaggio
 Si raccomanda che il titolo abbia la forma di un libretto (cm 15  10 circa), stampato
@@ -745,7 +743,6 @@ mezzi chimici od altri, e che la frase «Convenzione del 28 settembre 1954» sia
 impressa ripetutamente su ogni pagina, nella lingua del paese che rilascia il titolo.
 
 Copertina del libretto
-
 Titolo di viaggio
 (Convenzione del 28 settembre 1954)
 
@@ -774,7 +771,7 @@ paese nel quale il titolare desidera recarsi non esige che tale documento implic
 
 0.142.40
 
-Stato giuridico
+Statuto degli apolidi. Conv.
 
 3.
 
@@ -845,7 +842,7 @@ La frase tra parentesi può venire inserita dai Governi che lo desiderano.
 
 0.142.40
 
-Apolidi
+Migrazione
 
 (3)
 Fotografia del titolare e sigillo dell’autorità che rilascia il titolo Impronte digitali del
@@ -873,7 +870,7 @@ Tassa riscossa: .........................................
 
 0.142.40
 
-Stato giuridico
+Statuto degli apolidi. Conv.
 
 (5)
 Proroga
@@ -920,7 +917,7 @@ di proroga:
 
 0.142.40
 
-Apolidi
+Migrazione
 
 (6)
 Proroga
@@ -965,7 +962,7 @@ di proroga:
 
 20
 
-Stato giuridico
+Statuto degli apolidi. Conv.
 
 0.142.40
 
@@ -982,9 +979,9 @@ Iscrivere in ogni visto il nome del titolare.
 
 0.142.40
 
-Apolidi
+Migrazione
 
-Campo d’applicazione il il 5 novembre 20126
+Campo d’applicazione il 1° ottobre 20146
 Stati partecipanti
 
 Ratifica
@@ -1015,6 +1012,7 @@ Ciad
 Cina
 Cina-Hong Kong* a
 Corea (Sud)
+Costa d’Avorio
 Costa Rica
 Croazia
 Danimarca*
@@ -1023,9 +1021,11 @@ Figi*
 Filippine
 Finlandia*
 Francia*
+Gambia
 Georgia
 Germania*
 Grecia
+Guatemala*
 
 23 giugno
 15 luglio
@@ -1104,6 +1104,7 @@ Grecia
 
 10 giugno
 22 agosto
+3 ottobre
 2 novembre
 12 ottobre
 17 gennaio
@@ -1112,12 +1113,15 @@ Grecia
 22 settembre
 10 ottobre
 8 marzo
+1° luglio
 23 dicembre
 2 agosto
 4 novembre
+28 novembre
 
 1997
 1962 A
+2013 A
 1977
 1992 S
 1956
@@ -1126,12 +1130,15 @@ Grecia
 2011
 1968 A
 1960
+2014 A
 2011 A
 1976
 1975 A
+2000
 
 1° luglio
 20 novembre
+1° gennaio
 31 gennaio
 8 ottobre
 16 aprile
@@ -1140,9 +1147,11 @@ Grecia
 21 dicembre
 8 gennaio
 6 giugno
+29 settembre
 22 marzo
 24 gennaio
 2 febbraio
+26 febbraio
 
 6
 
@@ -1152,6 +1161,7 @@ Entrata in vigore
 
 1999
 1962
+2014
 1978
 1991
 1956
@@ -1160,18 +1170,20 @@ Entrata in vigore
 2011
 1969
 1960
+2014
 2012
 1977
 1976
+2001
 
 RU 1972 2150, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266, 2004
-3219, 2006 4391, 2009 3181, 2011 3289, 2012 1551 e 2013 271.
+3219, 2006 4391, 2009 3181, 2011 3289, 2012 1551, 2013 271 e 2014 3271.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 0.142.40
 
-Stato giuridico
+Statuto degli apolidi. Conv.
 
 Stati partecipanti
 
@@ -1180,7 +1192,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Guatemala*
 Guinea
 Honduras
 Irlanda*
@@ -1199,10 +1210,14 @@ Malawi
 Messico*
 Moldova*
 Montenegro
+Mozambico
+Nicaragua*
 Nigeria
 Norvegia
 Paesi Bassi*
 Panama
+Paraguay
+Perù
 Portogallo*
 Regno Unito*
 Romania*
@@ -1219,10 +1234,9 @@ Swaziland
 Trinidad e Tobago
 Tunisia
 Turkmenistan
+Ucraina
 Uganda
-Ungheria*
 
-28 novembre
 21 marzo
 1° ottobre
 17 dicembre
@@ -1241,10 +1255,14 @@ Ungheria*
 7 giugno
 19 aprile
 23 ottobre
+1° ottobre
+15 luglio
 20 settembre
 19 novembre
 12 aprile
 2 giugno
+1° luglio
+23 gennaio
 1° ottobre
 16 aprile
 27 gennaio
@@ -1261,12 +1279,11 @@ Ungheria*
 11 aprile
 29 luglio
 7 dicembre
+25 marzo
 15 aprile
-21 novembre
 
 Entrata in vigore
 
-2000
 1962 A
 2012
 1962 A
@@ -1285,10 +1302,14 @@ Entrata in vigore
 2000 A
 2012 A
 2006 S
+2014 A
+2013 A
 2011 A
 1956
 1962
 2011 A
+2014 A
+2014 A
 2012 A
 1959
 2006 A
@@ -1305,10 +1326,9 @@ Entrata in vigore
 1966
 1969 A
 2011 A
+2013 A
 1965 A
-2001 A
 
-26 febbraio
 19 giugno
 30 dicembre
 17 marzo
@@ -1327,10 +1347,14 @@ Entrata in vigore
 5 settembre
 18 luglio
 3 giugno
+30 dicembre
+13 ottobre
 19 dicembre
 17 febbraio
 11 luglio
 31 agosto
+29 settembre
+23 aprile
 30 dicembre
 17 luglio
 27 aprile
@@ -1347,10 +1371,9 @@ Entrata in vigore
 31 agosto
 27 ottobre
 6 marzo
+23 giugno
 14 luglio
-19 febbraio
 
-2001
 1962
 2012
 1963
@@ -1369,10 +1392,14 @@ Entrata in vigore
 2000
 2012
 2006
+2014
+2013
 2011
 1957
 1962
 2011
+2014
+2014
 2012
 1959
 2006
@@ -1389,14 +1416,13 @@ Entrata in vigore
 1962
 1969
 2012
+2013
 1965
-2002
-
 23
 
 0.142.40
 
-Apolidi
+Migrazione
 
 Stati partecipanti
 
@@ -1407,27 +1433,31 @@ successione (S)
 
 Entrata in vigore
 
+Ungheria*
 Uruguay
 Zambia*
 Zimbabwe
 
+21 novembre 2001 A
 2 aprile
 2004 A
 1° novembre 1974
 1° dicembre 1998 S
 
+19 febbraio
 1° luglio
 24 ottobre
 18 aprile
 
 * Riserve e dichiarazioni.
 
+2002
 2004
 1964
 1980
 
 Le riserve e le dichiarazioni non sono pubblicate nella RU.
-Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+Il testo, in francese e inglese, può essere consultare sul sito Internet dell’Organizzazione
 delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Dal 19 mar. 1963 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a
