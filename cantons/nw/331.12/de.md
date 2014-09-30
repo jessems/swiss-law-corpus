@@ -3,262 +3,194 @@ jurisdiction: "NW"
 number: "331.12"
 title: "Verordnung über Pflegebeiträge in Schutzgebieten"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/65843/de"
+version: "2014-10-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/331.12/versions/868/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12765"
-format: "pdf"
+format: "lexwork"
 ---
 
-331.12 Verordnung über Pflegebeiträge in Schutzgebieten
-vom 29. November 2005 1
+331.12
+
+Verordnung<br>über Pflegebeiträge in Schutzgebieten \*
+
+(PSchV)
+
+vom 29.11.2005 (Stand 01.10.2014)
+
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 28 des Gesetzes vom 4. Februar 2004 über den
-Natur- und Landschaftsschutz (Naturschutzgesetz) 2 ,
+
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 28 des Gesetzes vom 4. Februar 2004 über den Natur- und Landschaftsschutz (Naturschutzgesetz)[^1],
+
 beschliesst:
-I.
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-§ 1
+###### § 1 Gegenstand
 
-Gegenstand
+<sup>1</sup> Diese Verordnung regelt die Abgeltung von Schutzmassnahmen gemäss Art. 28 des Naturschutzgesetzes[^2].
 
-1 Diese Verordnung regelt die Abgeltung von Schutzmassnahmen gemäss Art. 28 des Naturschutzgesetzes 2 .
-2 Sie ist anwendbar bei Schutzmassnahmen für Naturobjekte von nationaler, regionaler und lokaler Bedeutung.
-3 Abweichende Bestimmungen und vertragliche Regelungen der Gemeinden betreffend Naturobjekte von lokaler
-Bedeutung bleiben vorbehalten.
+<sup>2</sup> Sie ist anwendbar bei Schutzmassnahmen für Naturobjekte von nationaler, regionaler und lokaler Bedeutung.
 
-§ 2
+<sup>3</sup> Abweichende Bestimmungen und vertragliche Regelungen der Gemeinden betreffend Naturobjekte von lokaler Bedeutung bleiben vorbehalten.
 
-Grundlagen für Beiträge
+###### § 2 Grundlagen für Beiträge
 
-1 Beiträge werden gestützt auf Verträge gemäss Art. 11 Abs. 2 des Naturschutzgesetzes oder Vereinbarungen gemäss
-Art. 12 des Naturschutzgesetzes ausbezahlt.
-2 Können keine Verträge gemäss Art. 11 Abs. 2 des Naturschutzgesetzes abgeschlossen werden, verfügt bei Objekten
-von nationaler oder regionaler Bedeutung die zuständige Direktion beziehungsweise bei Objekten von lokaler Bedeutung
-das zuständige kommunale Organ die Einzelheiten von Schutz und Unterhalt.
+<sup>1</sup> Beiträge werden gestützt auf Verträge gemäss Art. 11 Abs. 2 des Naturschutzgesetzes oder Vereinbarungen gemäss Art. 12 des Naturschutzgesetzes ausbezahlt.
 
-II.
+<sup>2</sup> Können keine Verträge gemäss Art. 11 Abs. 2 des Naturschutzgesetzes abgeschlossen werden, verfügt bei Objekten von nationaler oder regionaler Bedeutung die zuständige Direktion beziehungsweise bei Objekten von lokaler Bedeutung das zuständige kommunale Organ die Einzelheiten von Schutz und Unterhalt.
 
-BEITRÄGE
+# 2 Beiträge
 
-§ 3
+###### § 3 \* Grundsatz
 
-Grundsatz 7
+<sup>1</sup> Die Beiträge setzen sich zusammen aus einem Sockelbeitrag für die Pflege gemäss § 4 und kantonalen beziehungsweise kommunalen Zusatzbeiträgen gemäss § 5.
 
-Die Beiträge setzen sich zusammen aus einem Sockelbeitrag für die Pflege gemäss § 4 und kantonalen
-beziehungsweise kommunalen Zusatzbeiträgen für die Bewirtschaftungserschwernisse gemäss § 5.
-§ 4
+###### § 4 \* Sockelbeitrag
 
-Sockelbeitrag 7
+<sup>1</sup> Der Sockelbeitrag besteht aus Qualitätsbeiträgen des Bundes gemäss Anhang 7 Ziff. 3.1 der Direktzahlungsverordnung (DZV)[^3] für Flächen gemäss Art. 55 Abs. 1 lit. a, b, c, d, e und o DZV.
 
-1 Der Sockelbeitrag besteht entweder aus:
+<sup>2</sup> Wenn kein Sockelbeitrag des Bundes beansprucht werden kann, werden kantonale beziehungsweise kommunale Beiträge ausgerichtet. Diese betragen für die Pflege von: (Fr./ha und Jahr)
 
-1.
+- 1. extensiv genutzten Wiesen und Streueflächen:
+- 2. extensiv genutzten Weiden und Waldweiden:
+- 3. wenig intensiv genutzten Wiesen:
 
-Ökobeiträgen gemäss Art. 44 – 49 der Direktzahlungsverordnung (DZV) 3 und Beiträgen für die biologische
-Qualität gemäss Art. 3 der Öko-Qualitätsverordnung (ÖQV) 5 oder
+<sup>3</sup> Für extensiv genutzte Wiesen und extensiv genutzte Weiden im Sömmerungsgebiet richtet der Kanton zusätzlich zu den Qualitätsbeiträgen gemäss DZV einen Sockelbeitrag gemäss Abs. 2 aus.
 
-2.
+###### § 5 \* Zusatzbeiträge
 
-Beiträgen des Kantons beziehungsweise der Gemeinde.
+<sup>1</sup> Zusatzbeiträge werden ausbezahlt: (Fr./ha und Jahr)
 
-2 Der Kanton beziehungsweise die Gemeinde richtet nur einen Sockelbeitrag aus, wenn keine Beiträge gemäss Abs. 1
-Ziff. 1 beansprucht werden können.
-3 Die kantonalen beziehungsweise kommunalen Beiträge gemäss Abs. 1 Ziff. 2 bemessen sich innerhalb der
+- 1. für Bewirtschaftungserschwernisse wie:
+  -  Verzicht auf Mähaufbereitung, vermehrte Handarbeit, differenzierte Schnitttermine, schonende Mahd, schonende oder erschwerte Aufbereitung, erschwerter Abtransport des Mähguts:
+  -  mittlere Erschwernisse (bis ein Viertel der Fläche ist betroffen):
+  -  starke Erschwernisse (bis die Hälfte der Fläche ist betroffen):
+  -  sehr starke Erschwernisse (mehr als die Hälfte der Fläche ist betroffen):
+  -  Kleinparzellen mit abgelegener Lage zum Hof:
+  -  Zugang oder Zufahrt erschwert:
+- 2. für ausserordentliche Pflegeeingriffe: Die vereinbarten Pflegeeingriffe wie das Entbuschen, Zäunen und dergleichen, welche über das übliche Mass hinausgehen, werden gemäss Aufwand und nach den Tarifen der Forschungsanstalt Agroscope Reckenholz-Tänikon (ART) entschädigt.
 
-landwirtschaftlichen Nutzfläche nach den Ansätzen gemäss Art. 49 DZV 3 und § 15 der Vollzugsverordnung zum
-Landwirtschaftsgesetz (Landwirtschaftsverordnung) 4 und ausserhalb der landwirtschaftlichen Nutzfläche entsprechend
-diesen Ansätzen für diejenige Zone, welche der betreffenden Fläche am nächsten liegt.
-§ 5
+<sup>2</sup> Keine Zusatzbeiträge gemäss Abs. 1 Ziff. 1 werden ausbezahlt:
 
-Zusatzbeiträge 7
+- 1. für Flächen in der Talzone;
+- 2. für wenig intensiv genutzte Wiesen.
 
-Zusatzbeiträge werden ausbezahlt:
-1.
+###### § 6 \* Abgeltung von Mindererträgen
 
-für Bewirtschaftungserschwernisse:
+<sup>1</sup> Muss die aktuelle, standortgerechte Nutzung extensiviert werden (z.B. in Pufferzonen), können die Mindererträge aufgrund der effektiven Ertragsdifferenz (Deckungsbeiträge) während 20 Jahren im Maximum mit Fr. 1'700.− je ha und Jahr abgegolten werden.
 
-Fr. je Are
+###### § 7 Definition des Nutzungstyps
 
-- Differenzierte Schnitttermine, schonende Mahd,
-vermehrte Handarbeit (mit abgelegener Lage zum Hof)
+<sup>1</sup> Mit Ausnahme der Flächen gemäss § 6 sind für die Festlegung des Nutzungstyps die bisherige, langjährige Bewirtschaftung und der Wiesentyp der Detailkartierung massgebend.
 
-1.50 bis 13.50
+###### § 8 Bewirtschaftung und Pflege
 
--
+<sup>1</sup> Die Einzelheiten der Bewirtschaftung und Pflege werden vertraglich oder durch Verfügung gemäss § 2 festgelegt. Dabei sind insbesondere der früheste Schnittzeitpunkt der ersten Nutzung sowie der Turnus zum Mähen von Wiesen und Streueflächen festzulegen. \*
 
-Kleinparzellen (mit abgelegener Lage zum Hof)
+<sup>2</sup> Wird nichts anderes festgelegt, gilt für die Bewirtschaftung:
 
-1.00 bis 2.00
+- 1. das Schnittgut muss abgeführt werden;
+- 2. auf extensiv genutzten Wiesen dürfen keine Dünger und Pflanzenbehandlungsmittel ausgebracht und keine Herbstweide durchgeführt werden;
+- 3. auf wenig intensiv genutzten Wiesen sind die beschränkte Düngung mit hofeigenem Mist sowie eine Herbstweide ab September erlaubt.
 
-- Strukturreichtum (Büsche, Gräben und andere
-Hindernisse)
+<sup>3</sup> Die Bewirtschaftungsbestimmungen aus Vernetzungsprojekten gemäss DZV[^4] gelten auch für Naturschutzflächen. Sind für Naturschutzflächen innerhalb von Vernetzungsprojekten Bestimmungen notwendig, die von den Bestimmungen für die übrigen Massnahmen-Flächen abweichen, so ist dies in den Vernetzungsprojekten zu berücksichtigen. \*
 
-1.00 bis 2.00
+# 3 Verfahren
 
-2.
+###### § 9 Vertragsdauer
 
--
+<sup>1</sup> Die Pflegevereinbarung wird auf eine Dauer von sechs Jahren, beziehungsweise für den Rest der Geltungsdauer eines allfälligen Pachtvertrages abgeschlossen. Die Vereinbarung kann auf Ende der Vertragsdauer mit einer Frist von einem halben Jahr schriftlich gekündigt werden. Ohne Kündigung erneuert sich die Vereinbarung jeweils um sechs Jahre.
 
-Nässe, geringe Tragfähigkeit des Terrains
+###### § 10 Meldungen
 
-1.00 bis 2.00
+<sup>1</sup> Auf Verlangen melden die Bewirtschafterinnen und Bewirtschafter der Fachstelle für Natur- und Landschaftsschutz beziehungsweise dem kommunalen Organ bis zum 31. Oktober die Erfüllung der vertraglich vereinbarten Arbeiten.
 
--
+<sup>2</sup> Arbeiten, die nicht ausgeführt werden konnten, sind bis spätestens 31. Oktober zu melden. Arbeiten, die später vorgenommen werden, können bis Ende Jahr nachgemeldet werden. Die Auszahlung der Beiträge erfolgt im Folgejahr.
 
-Zugang oder Zufahrt erschwert
+<sup>3</sup> Bewirtschafterinnen und Bewirtschafter melden Veränderungen im Pflanzenbestand sowie weitere besondere Beobachtungen.
 
-1.00 bis 2.00
+###### § 11 Abrechnung
 
-für ausserordentliche Pflegeeingriffe:
-Die vereinbarten Pflegeeingriffe wie das Entbuschen, Zäunen usw., welche über
-das übliche Mass hinausgehen, werden gemäss Aufwand und nach den Tarifen
-der Eidgenössischen Forschungsanstalt für Agrarwirtschaft und Landtechnik
-(FAT) entschädigt.
+<sup>1</sup> Das Amt für Landwirtschaft beziehungsweise das kommunale Organ erstellt die jährliche Abrechnung der Zusatzbeiträge und zahlt die Beiträge aus.
 
-§ 6
+<sup>2</sup> Die Abrechnungen sind an die Fachstelle für Natur- und Landschaftsschutz weiter zu leiten. Diese macht beim Bundesamt für Umwelt die Bundesbeiträge geltend.
 
-Abgeltung von Mindererträgen 7
+###### § 12 Kontrolle
 
-Muss die aktuelle, standortgerechte Nutzung extensiviert werden (z. B. in Pufferzonen), können die Mindererträge
-aufgrund der effektiven Ertragsdifferenz (Deckungsbeiträge) während 20 Jahren im Maximum mit Fr. 17.00 je Are
-abgegolten werden.
-§ 7
+<sup>1</sup> Die Fachstelle für Natur- und Landschaftsschutz kontrolliert in Zusammenarbeit mit dem Amt für Landwirtschaft die Einhaltung der Vereinbarungen in den kantonal geschützten Gebieten. Die Kontrolle ist mit den anderen Kontrollen in der Landwirtschaft zu koordinieren.
 
-Definition des Nutzungstyps
+###### § 13 Aufhebung oder Abänderung
 
-Mit Ausnahme der Flächen gemäss § 6 ist für die Festlegung des Nutzungstyps die bisherige, langjährige
-Bewirtschaftung und der Wiesentyp der Detailkartierung massgebend.
-§ 8
+<sup>1</sup> Die für den Abschluss der Pflegevereinbarung zuständige Instanz kann diese auflösen oder ändern, wenn die Vertragsbestimmungen nicht mehr eingehalten werden oder die Voraussetzungen zur Beitragsausrichtung nicht mehr gegeben sind oder sich verändert haben.
 
-Bewirtschaftung und Pflege
+<sup>2</sup> Sie passt in Absprache mit der Bewirtschafterin oder dem Bewirtschafter die Schutzvereinbarungen den Verhältnissen an, wenn sich trotz Einhaltung der bisherigen Bestimmungen der Pflanzenbestand ungünstig verändert.
 
-1 Die Einzelheiten der Bewirtschaftung und Pflege werden vertraglich oder durch Verfügung gemäss § 2 festgelegt.
-Dabei ist insbesondere der früheste Schnittzeitpunkt der ersten Nutzung sowie der Turnus zum Mähen von Wiesen und
-Streueland festzulegen.
-2 Wird nichts anderes festgelegt, gilt für die Bewirtschaftung:
+###### § 14 Übertragung von Gemeindeaufgaben
 
-1.
+<sup>1</sup> Die Gemeinden können den Kanton im Rahmen von Leistungsaufträgen mit der Erfüllung ihrer Aufgaben beim Vollzug der Pflegevereinbarungen betrauen.
 
-das Schnittgut muss abgeführt werden;
+# 4 Übergangs- und Schlussbestimmungen \*
 
-2.
+###### § 15 Aufhebung bisherigen Rechts
 
-auf extensiv genutzten Wiesen dürfen keine Dünger und Pflanzenbehandlungsmittel ausgebracht und keine
-Herbstweide durchgeführt werden;
+<sup>1</sup> Das Reglement vom 20. Juni 1995 über Pflegebeiträge in Schutzgebieten von nationaler und kantonaler Bedeutung[^5] wird aufgehoben.
 
-3.
+###### § 15a \* Übergangsbestimmungen für die Änderung vom 9. September 2008
 
-auf wenig intensiv genutzten Wiesen ist die beschränkte Düngung mit hofeigenem Mist sowie eine Herbstweide ab
-September erlaubt.
-3 Die Bewirtschaftungsbestimmungen aus Vernetzungsprojekten nach ÖQV 5 gelten auch für Naturschutzflächen.
+<sup>1</sup> Verträge oder Vereinbarungen gemäss § 2, die vor der Änderung vom 9. September 2008 abgeschlossen wurden, sind in Absprache mit der Bewirtschafterin oder dem Bewirtschafter rückwirkend auf den 1. Januar 2008 den geänderten gesetzlichen Bestimmungen anzupassen.
 
-Sind für Naturschutzflächen innerhalb von Vernetzungsprojekten Bestimmungen notwendig, die von den Bestimmungen
-für die übrigen Massnahmen-Flächen abweichen, so ist dies in den Vernetzungsprojekten zu berücksichtigen. 7
-III.
-§ 9
+<sup>2</sup> Ist die Bewirtschafterin oder der Bewirtschafter nicht bereit, den Vertrag oder die Vereinbarung den geänderten gesetzlichen Bestimmungen anzupassen, gilt bis zum Ende der vereinbarten Vertragsdauer die bisherige Regelung.
 
-VERFAHREN
-Vertragsdauer
+<sup>3</sup> Verträge und Vereinbarungen, die nach Abs. 2 nicht angepasst werden, sind innert Frist zu kündigen und nach Ablauf der Vertragsdauer unter Beachtung der geänderten gesetzlichen Bestimmungen neu abzuschliessen.
 
-Die Pflegevereinbarung wird auf eine Dauer von sechs Jahren, beziehungsweise für den Rest der Geltungsdauer eines
-allfälligen Pachtvertrages abgeschlossen. Die Vereinbarung kann auf Ende der Vertragsdauer mit einer Frist von einem
-halben Jahr schriftlich gekündigt werden. Ohne Kündigung erneuert sich die Vereinbarung jeweils um sechs Jahre.
-§ 10
+###### § 16 Inkrafttreten
 
-Meldungen
-
-1 Auf Verlangen melden die Bewirtschafterinnen und Bewirtschafter der Fachstelle für Natur- und Landschaftsschutz
-beziehungsweise dem kommunalen Organ bis zum 31. Oktober die Erfüllung der vertraglich vereinbarten Arbeiten.
-2 Arbeiten, die nicht ausgeführt werden konnten, sind bis spätestens 31. Oktober zu melden. Arbeiten, die später
-vorgenommen werden, können bis Ende Jahr nachgemeldet werden. Die Auszahlung der Beiträge erfolgt im Folgejahr.
-3 Bewirtschafterinnen und Bewirtschafter melden Veränderungen im Pflanzenbestand sowie weitere besondere
-Beobachtungen.
-
-§ 11
-
-Abrechnung
-
-1 Das Amt für Landwirtschaft beziehungsweise das kommunale Organ erstellt die jährliche Abrechnung der
-Zusatzbeiträge und zahlt die Beiträge aus.
-2 Die Abrechnungen sind an die Fachstelle für Natur- und Landschaftsschutz weiter zu leiten. Diese macht beim
-Bundesamt für Umwelt die Bundesbeiträge geltend.
-
-§ 12
-
-Kontrolle
-
-Die Fachstelle für Natur- und Landschaftsschutz kontrolliert in Zusammenarbeit mit dem Amt für Landwirtschaft die
-Einhaltung der Vereinbarungen in den kantonal geschützten Gebieten. Die Kontrolle ist mit den anderen Kontrollen in
-der Landwirtschaft zu koordinieren.
-§ 13
-
-Aufhebung oder Abänderung
-
-1 Die für den Abschluss der Pflegevereinbarung zuständige Instanz kann diese auflösen oder ändern, wenn die
-Vertragsbestimmungen nicht mehr eingehalten werden oder die Voraussetzungen zur Beitragsausrichtung nicht mehr
-gegeben sind oder sich verändert haben.
-2 Sie passt in Absprache mit der Bewirtschafterin oder dem Bewirtschafter die Schutzvereinbarungen den
-Verhältnissen an, wenn sich trotz Einhaltung der bisherigen Bestimmungen der Pflanzenbestand ungünstig verändert.
-
-§ 14
-
-Übertragung von Gemeindeaufgaben
-
-Die Gemeinden können den Kanton im Rahmen von Leistungsaufträgen mit der Erfüllung ihrer Aufgaben beim Vollzug
-der Pflegevereinbarungen betrauen.
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN 7
-
-IV.
-§ 15
-
-Aufhebung bisherigen Rechts
-
-Das Reglement vom 20. Juni 1995 über Pflegebeiträge in Schutzgebieten von nationaler und kantonaler Bedeutung 6
-wird aufgehoben.
-§ 15a
-
-Übergangsbestimmungen für die Änderung vom 9. September 2008 7
-
-1 Verträge oder Vereinbarungen gemäss § 2, die vor der Änderung vom 9. September 2008 abgeschlossen wurden,
-sind in Absprache mit der Bewirtschafterin oder dem Bewirtschafter rückwirkend auf den 1. Januar 2008 den geänderten
-gesetzlichen Bestimmungen anzupassen.
-2 Ist die Bewirtschafterin oder der Bewirtschafter nicht bereit, den Vertrag oder die Vereinbarung den geänderten
-gesetzlichen Bestimmungen anzupassen, gilt bis zum Ende der vereinbarten Vertragsdauer die bisherige Regelung.
-
-Verträge und Vereinbarungen, die nach Abs. 2 nicht angepasst werden, sind innert Frist zu kündigen und nach Ablauf
-der Vertragsdauer unter Beachtung der geänderten gesetzlichen Bestimmungen neu abzuschliessen.
-§ 16
-
-Inkrafttreten
-
-Diese Verordnung tritt auf den 1. Januar 2006 in Kraft.
-Endnoten
-1
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2006 in Kraft.
 
 A 2005, 1862
 
-2
+# Änderungstabelle - Nach Beschluss
 
-NG 331.1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 29.11.2005 | 01.01.2006 | Erlass | Erstfassung | A 2005, 1862 |
+| 09.09.2008 | 01.01.2008 | § 3 | totalrevidiert | A 2008, 1841 |
+| 09.09.2008 | 01.01.2008 | § 4 | totalrevidiert | A 2008, 1841 |
+| 09.09.2008 | 01.01.2008 | § 5 | totalrevidiert | A 2008, 1841 |
+| 09.09.2008 | 01.01.2008 | § 6 | totalrevidiert | A 2008, 1841 |
+| 09.09.2008 | 01.01.2008 | § 8 Abs. 3 | geändert | A 2008, 1841 |
+| 09.09.2008 | 01.01.2008 | Titel 4 | geändert | A 2008, 1841 |
+| 09.09.2008 | 01.01.2008 | § 15a | eingefügt | A 2008, 1841 |
+| 09.09.2014 | 01.10.2014 | Erlasstitel | geändert | A 2014, 1579 |
+| 09.09.2014 | 01.10.2014 | § 3 | totalrevidiert | A 2014, 1579 |
+| 09.09.2014 | 01.10.2014 | § 4 | totalrevidiert | A 2014, 1579 |
+| 09.09.2014 | 01.10.2014 | § 5 | totalrevidiert | A 2014, 1579 |
+| 09.09.2014 | 01.10.2014 | § 6 | totalrevidiert | A 2014, 1579 |
+| 09.09.2014 | 01.10.2014 | § 8 Abs. 1 | geändert | A 2014, 1579 |
+| 09.09.2014 | 01.10.2014 | § 8 Abs. 3 | geändert | A 2014, 1579 |
 
-3
+# Änderungstabelle - Nach Artikel
 
-SR 910.13
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.11.2005 | 01.01.2006 | Erstfassung | A 2005, 1862 |
+| Erlasstitel | 09.09.2014 | 01.10.2014 | geändert | A 2014, 1579 |
+| § 3 | 09.09.2008 | 01.01.2008 | totalrevidiert | A 2008, 1841 |
+| § 3 | 09.09.2014 | 01.10.2014 | totalrevidiert | A 2014, 1579 |
+| § 4 | 09.09.2008 | 01.01.2008 | totalrevidiert | A 2008, 1841 |
+| § 4 | 09.09.2014 | 01.10.2014 | totalrevidiert | A 2014, 1579 |
+| § 5 | 09.09.2008 | 01.01.2008 | totalrevidiert | A 2008, 1841 |
+| § 5 | 09.09.2014 | 01.10.2014 | totalrevidiert | A 2014, 1579 |
+| § 6 | 09.09.2008 | 01.01.2008 | totalrevidiert | A 2008, 1841 |
+| § 6 | 09.09.2014 | 01.10.2014 | totalrevidiert | A 2014, 1579 |
+| § 8 Abs. 1 | 09.09.2014 | 01.10.2014 | geändert | A 2014, 1579 |
+| § 8 Abs. 3 | 09.09.2008 | 01.01.2008 | geändert | A 2008, 1841 |
+| § 8 Abs. 3 | 09.09.2014 | 01.10.2014 | geändert | A 2014, 1579 |
+| Titel 4 | 09.09.2008 | 01.01.2008 | geändert | A 2008, 1841 |
+| § 15a | 09.09.2008 | 01.01.2008 | eingefügt | A 2008, 1841 |
 
-4
-
-NG 821.11
-
-5
-
-SR 910.14
-
-6
-
-A 1995, 1145
-
-7
-
-Fassung gemäss Regierungsratsbeschluss vom 9. September 2008, A 2008, 1841; in Kraft seit 1. Januar 2008
+[^1]: NG 331.1
+[^2]: NG 331.1
+[^3]: SR 910.13
+[^4]: SR 910.13
+[^5]: A 1995, 1145
