@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.14"
 title: "Règlement organique du Centre interrégional de formation des Montagnes neuchâteloises (CIFOM)"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/63649/fr"
+version: "2014-10-01"
+source: "https://www.lexfind.ch/tolv/63650/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12144"
 format: "pdf"
 ---
@@ -19,8 +19,8 @@ du Centre interrégional de formation des Montagnes
 neuchâteloises (CIFOM)
 
 Etat au
-er
-1 août 2013
+ere
+1 octobre 2014
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -91,12 +91,12 @@ un responsable informatique;
 un responsable de l'intendance;
 un responsable qualité.
 
-Art. 4 L'activité pédagogique est répartie en cinq unités:
+Art. 45) L'activité pédagogique est répartie en cinq unités:
 a) Ecole d'arts appliqués (EAA-CIFOM);
 b) Ecole Pierre-Coullery (EPC-CIFOM);
 c) Ecole du secteur tertiaire (ESTER-CIFOM);
 d) Ecole technique (ET-CIFOM);
-e) Formation continue (FC-CIFOM).
+e) Centre de formation neuchâtelois pour adultes (CEFNA).
 
 Les services
 coordonnés
@@ -162,13 +162,22 @@ l'informatique (mise à disposition de matériel et de logiciels).
 
 Il organise le service informatique en conséquence.
 
+5)
+
+2
+
+Teneur selon A du 25 novembre 2014 (FO 2014 N° 50) avec effet rétroactif au 1
+2014
+
+er
+
+octobre
+
+414.110.14
 3
 
 Il apporte son soutien aux directions d'unités dans les tâches liées à
 l'informatique.
-2
-
-414.110.14
 4
 
 Il apporte son soutien au directeur général pour assurer le bon
@@ -256,7 +265,6 @@ titulaires des fonctions concernés par les thèmes évoqués.
 
 Il aborde les questions d'ordre général relatives à la conduite de
 l'établissement et constitue une plate-forme d'échanges.
-
 3
 
 414.110.14
@@ -307,7 +315,7 @@ Ces mesures et sanctions sont détaillées dans le règlement interne de l'unit�
 
 Recours
 
-Art. 195) 1Les décisions rendues par la direction d'une unité peuvent faire
+Art. 196) 1Les décisions rendues par la direction d'une unité peuvent faire
 l'objet d'un recours auprès de la direction générale dans un délai de 30 jours.
 2
 
@@ -317,7 +325,7 @@ recours auprès du Département de l'éducation et de la famille dans un délai 
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19796), s'applique pour le surplus.
+19797), s'applique pour le surplus.
 
 TITRE V
 Dispositions finales
@@ -325,9 +333,9 @@ Entrée en vigueur
 
 Art. 20 Le présent règlement entre en vigueur à la rentrée scolaire 20072008.
 
-5)
-
 6)
+
+7)
 
 4
 
