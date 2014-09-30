@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.21"
 title: "Verordnung über das öffentliche Beschaffungswesen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/107463/fr"
+version: "2014-10-01"
+source: "https://www.lexfind.ch/tolv/107468/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20344"
 format: "pdf"
 ---
@@ -41,8 +41,9 @@ aux marchés de services.
 
 Art. 2
 Interdiction de subdiviser
-La subdivision d'un marché dans l'intention délibérée de se soustraire aux seuils fixés aux articles 3 à 5
-LCMP [RSB 731.2] est proscrite.
+La subdivision d'un marché dans l'intention délibérée de se soustraire aux seuils fixés à l'article 3 LCMP
+[Teneur du 2. 7. 2014] est proscrite.
+
 Art. 3
 Méthodes de calcul particulières
 1 Si des marchés de fournitures ou de services répétitifs sont passés ou si un marché est subdivisé en
@@ -192,11 +193,14 @@ la date de la publication prescrite par l'article 6, alinéa 2 LCMP [RSB 731.2].
 
 3. Langue de la procédure
 Art. 8
-1 La procédure d'adjudication se déroule dans la langue officielle du district concerné.
-2 L'adjudicateur ou l'adjudicatrice détermine la langue de la procédure lorsque plusieurs districts de
+1 La procédure d'adjudication se déroule dans la langue officielle de l'arrondissement administratif [Teneur
 
-langues différentes sont concernés, qu'il manque une référence locale déterminée ou que le district de
-Bienne est impliqué dans le projet.
+du 2. 7. 2014] concerné.
+2 L'adjudicateur ou l'adjudicatrice détermine la langue de la procédure lorsque plusieurs arrondissements
+
+administratifs [Teneur du 2. 7. 2014] de langues différentes sont concernés, qu'il manque une référence
+locale déterminée ou que l'arrondissement administratif de Biel/Bienne [Teneur du 2. 7. 2014] est impliqué
+dans le projet.
 4. Appel d'offres
 Art. 9
 Forme et langue
@@ -204,11 +208,11 @@ Forme et langue
 
 d'offres sur le site Internet de l'Association pour un système d'information sur les marchés publics en
 Suisse (www.simap.ch). [Teneur du 26. 10. 2011]
-2 Si le district de Bienne est concerné, l'appel d'offres est publié dans les deux langues officielles. Dans
+2 Si l'arrondissement administratif de Biel/Bienne [Teneur du 2. 7. 2014] est concerné, l'appel d'offres est
 
-tous les autres cas, l'appel d'offre n'est publié que dans une seule de ces langues, assorti d'un résumé
-dans l'autre langue; le résumé doit contenir au moins les indications demandées par l'article 10, lettres a,
-b, c, h et i.
+publié dans les deux langues officielles. Dans tous les autres cas, l'appel d'offre n'est publié que dans une
+seule de ces langues, assorti d'un résumé dans l'autre langue; le résumé doit contenir au moins les
+indications demandées par l'article 10, lettres a, b, c, h et i.
 3 Dans le cas d'une procédure sur invitation ou d'une procédure de gré à gré, l'invitation à remettre une
 
 offre se fait par communication directe.
@@ -316,7 +320,7 @@ n
 
 l'éventuelle exclusion ou les restrictions concernant des offres émanant de consortiums.
 
-2 Ils mentionnent en outre que l'Office cantonal de l'industrie, des arts et métiers et du travail fournit des
+2 Ils mentionnent en outre que le beco Economie bernoise [Teneur du 2. 7. 2014] et du travail fournit des
 
 renseignements sur les dispositions de la protection des travailleurs applicables sur le lieu d'exécution des
 travaux.
@@ -395,6 +399,9 @@ concerné et, si nécessaire, précisés.
 3 L'adjudicateur ou l'adjudicatrice peut exiger des soumissionnaires des justificatifs lui permettant
 
 d'apprécier si les critères d'aptitude sont remplis.
+4 Si la prestation est exécutée à l'étranger, les soumissionnaires doivent garantir le respect des
+
+conventions fondamentales de l'Organisation internationale du travail. [Introduit le 2. 7. 2014]
 Art. 17
 Listes permanentes de soumissionnaires qualifiés
 L'adjudicateur ou l'adjudicatrice n'est pas autorisée à établir des listes permanentes de soumissionnaires
@@ -410,6 +417,9 @@ le délai imparti (art. 10, lit. i).
 3 Pour le respect du délai, les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction
 
 administratives (LPJA) [RSB 155.21] sont applicables.
+4 Sauf disposition contraire dans les documents d'appel d'offres, les soumissionnaires doivent présenter
+
+leur offre en francs suisses. [Introduit le 2. 7. 2014]
 Art. 19
 Modification d'une offre
 Sous réserve de l'article 25, alinéa 2, l'offre ne peut plus être modifiée après avoir été présentée.
@@ -419,6 +429,7 @@ Justificatifs
 
 prouvant que le ou la soumissionnaire respecte ses obligations envers les pouvoirs publics, les
 assurances sociales et son personnel (déclaration spontanée et autres pièces justificatives).
+
 2 Les soumissionnaires peuvent demander au Secrétariat général de la Direction des travaux publics, des
 
 transports et de l'énergie d'établir un certificat attestant qu'ils ou elles ont fourni les pièces justificatives les
@@ -426,7 +437,6 @@ plus courantes au sens de l'alinéa 1. Ce certificat remplace ces dernières. [T
 3 Les pièces justificatives ne doivent pas avoir été établies depuis plus d'un an. La validité du certificat
 
 expire une année après la remise de la plus ancienne des pièces justificatives. [Introduit le 26. 10. 2011]
-
 Art. 21
 Langue
 L'offre ou la demande de participation à une procédure sélective doit être rédigée dans la langue de la
@@ -462,9 +472,10 @@ d
 
 le prix des offres, le cas échéant des variantes ou des offres partielles.
 
-4 Une fois l'adjudication faite, les soumissionnaires peuvent, sur demande, consulter le procès-verbal
+4 Les soumissionnaires peuvent, sur demande, consulter le procès-verbal d'ouverture anonymisé. [Teneur
 
-d'ouverture.
+du 2. 7. 2014]
+
 Art. 24
 Motifs d'exclusion
 1 L'adjudicateur ou l'adjudicatrice exclut [Teneur du 26. 10. 2011] de la procédure un ou une
@@ -523,7 +534,6 @@ n'offre pas la garantie d'une exécution correcte du contrat.
 
 délai imparti, si elle est incomplète ou si elle ne contient pas la formule de déclaration spontanée
 accompagnée de toutes les pièces justificatives.
-
 3 En l'absence d'une convention collective au sens de l'alinéa 1, lettre f , les prescriptions usuelles dans la
 
 région et dans la profession sont applicables.
@@ -621,13 +631,14 @@ pas accordé.
 
 2 Si une procédure de recours sans effet suspensif est pendante, l'adjudicateur ou l'adjudicatrice informe
 
-immédiatement l'instance de recours de la conclusion du contrat.
+immédiatement l'autorité de recours [Teneur du 2. 7. 2014] de la conclusion du contrat.
 9. Protection juridique
 Art. 33
 Effet suspensif
-1 L'autorité de recours peut, d'office ou sur demande, accorder l'effet suspensif à un recours, pour autant
+1 L'autorité chargée de l'instruction du recours [Teneur du 2. 7. 2014] peut, d'office ou sur demande,
 
-que celui-ci paraisse suffisamment fondé et qu'aucun intérêt prépondérant ne s'y oppose.
+accorder l'effet suspensif à un recours, pour autant que celui-ci paraisse suffisamment fondé et qu'aucun
+intérêt prépondérant ne s'y oppose.
 2 Si l'effet suspensif est ordonné sur demande du recourant ou de la recourante et s'il est de nature à
 
 causer un préjudice important, le recourant ou la recourante peut être astreinte à fournir, dans un délai
@@ -658,7 +669,6 @@ sens de l'article 9 LCMP [RSB 731.2] qui leur étaient inconnus au moment de la 
 domaine concerné.
 Art. 36
 Publication de l'adjudication
-
 1 Lorsqu'il s'agit d'un marché soumis aux traités internationaux, l'adjudicateur ou l'adjudicatrice publie la
 
 décision d'adjudication sur le site Internet de l'Association pour un système d'information sur les marchés
@@ -744,13 +754,13 @@ les marchés publics. Il ne traite pas d'affaires individuelles.
 
 consultatif et le soumet à l'approbation du Conseil-exécutif.
 Art. 40
+
 Constitution et collaboration de tiers
 1 Le collège consultatif se constitue lui-même, sous réserve des dispositions de l'article 42.
 2 Il peut, au besoin, former des groupes de travail et s'attacher la collaboration de tiers, en particulier des
 
 commissions paritaires régionales.
 Art. 41
-
 Composition
 1 Le collège consultatif compte cinq à sept membres.
 2 Il se compose de représentants et de représentantes du patronat et du salariat.
@@ -798,11 +808,13 @@ Au nom du Conseil-exécutif,
 la présidente: Zölch
 le chancelier: Nuspliger
 Appendice
+
 16.10.2002 O
 ROB 02–72; en vigueur dès le 1. 1. 2003
 Modifications
 12.5.2004 O
 ROB 04–39; en vigueur dès le 1. 8. 2004
-
 26.10.2011 O
 ROB 11–125; en vigueur dès le 1. 1. 2012
+2.7.2014 O
+ROB 14–68; en vigueur dès le 1. 10. 2014
