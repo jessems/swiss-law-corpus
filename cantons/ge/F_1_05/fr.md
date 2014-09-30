@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/171191/fr"
+version: "2014-10-01"
+source: "https://www.lexfind.ch/tolv/171192/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -141,23 +141,10 @@ Art. 21A(64) Observation préventive
 personnes et des choses dans des lieux librement accessibles aux conditions suivantes :
 a) il existe des indices sérieux qu’une infraction pourrait être commise;
 b) d’autres mesures de recherche d’information n’ont pas abouti, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
-2 Lors de l’observation, la police peut avoir recours à des enregistrements audio ou vidéo ou à d’autres moyens techniques.
+2 (67)
 3 Au-delà de 30 jours, l’autorisation du procureur de permanence est requise pour que l’observation se poursuive.
-Art. 21B(64) Recherches préventives secrètes
-Afin de détecter la préparation de crimes ou de délits ou d’en empêcher la commission, la police peut engager un de ses membres, dont l’identité et la fonction ne sont pas décelables,
-au cours d’interventions brèves et sans utilisation d’une identité d’emprunt, aux conditions suivantes :
-a) il existe des indices sérieux qu’une infraction pourrait être commise;
-b) d’autres mesures de recherche d’information n’ont pas abouti, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
-Art. 22(64) Enquête sous couverture
-1 Avant l’ouverture d’une instruction pénale et afin de détecter la préparation de crimes ou de délits ou d’en empêcher la commission, la police peut mener des enquêtes sous
-couverture aux conditions suivantes :
-a) il existe des indices sérieux qu’une infraction pourrait être commise;
-b) la gravité ou la particularité de l’infraction considérée le justifie;
-c) d’autres mesures d’enquête n’ont pas abouti, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
-2 Seul un membre de la police peut procéder à des actes d’enquête sous couverture.
-3 Le chef de la police peut doter l’agent infiltré d’une identité d’emprunt.
-4 La mise en œuvre d’actes d’enquête sous couverture est soumise à l’autorisation du chef du département.
-5 L’article 151 du code de procédure pénale suisse, du 5 octobre 2007, s’applique par analogie.
+Art. 21B(67)
+Art. 22(67)
 
 Section 2(54) Mesures d’éloignement
 Art. 22A(51) Motifs
@@ -172,7 +159,6 @@ Art. 22B(51) Décision
 bureau de police pour lui notifier une décision écrite.
 3 La décision écrite, prononcée par un officier de police, doit mentionner :
 a) la durée de la mesure d’éloignement, qui ne peut excéder 3 mois;
-
 b) la désignation exacte du lieu ou du périmètre interdit;
 c) une description sommaire du comportement justifiant la décision;
 d) le fait que la décision est signifiée sous la menace des peines de l’article 292 du code pénal;
@@ -183,6 +169,7 @@ La décision écrite est immédiatement exécutoire nonobstant recours. L’arti
 
 Section 3(54) Droit à une décision relativement à des interventions de la police
 Art. 22D(54) Droit à une décision
+
 1 Toute intervention de la police, sauf si elle est soumise au code de procédure pénale suisse, du 5 octobre 2007, peut faire l’objet d’une demande de décision écrite.
 2 L'article 4A de la loi sur la procédure administrative, du 12 septembre 1985, est applicable.
 3 La demande est formée auprès du département (62). Celui-ci peut allouer une indemnité équitable au plaignant à titre de réparation.
@@ -249,7 +236,6 @@ Art. 27(39) Promotions
 – dès la 12e année : inspecteur principal.
 3 Les agents de la police de la sécurité internationale qui possèdent les aptitudes et les qualifications requises sont promus :
 – dès la 6 e année : appointé;
-
 – dès la 12e année : caporal.
 4 Jusqu'à sous-brigadier dans la gendarmerie, inspecteur principal dans la police judiciaire et caporal dans la police de la sécurité internationale, un refus de promotion peut faire l'objet
 d'un recours à la chambre administrative de la Cour de justice(60).(48)
@@ -260,6 +246,7 @@ d'expérience dans cette fonction et qui satisfont aux critères de promotion.(4
 7 Les collaborateurs de la police genevoise sont évalués sur leurs prestations, leurs compétences et leur comportement au plus tard deux ans après le changement de grade et dans
 l'année qui précède l'obtention d'un nouveau grade.
 8 La hiérarchie soumet les propositions de promotion au département.
+
 Art. 28(57) Age de la retraite et limite d'âge
 1 Les fonctionnaires de police peuvent prendre leur retraite dès l'âge de 58 ans. (61)
 2 La limite d'âge pour les fonctionnaires de police est fixée à 65 ans.
@@ -327,7 +314,6 @@ Art. 37(28) Procédure
 se faire assister d'un représentant de son association professionnelle.(44)
 2 Sauf les cas de crime ou de délit, la réduction du traitement pour une durée déterminée, la dégradation et la révocation ne peuvent être prononcées sans qu'une enquête
 administrative, dont l'intéressé est immédiatement informé, ait été ordonnée par le chef du département et sans qu'il ait été entendu par ce magistrat. (44) Les résultats de l'enquête et la
-
 sanction proposée sont communiqués à l'intéressé afin qu'il puisse faire valoir ses observations éventuelles.(39)
 3 Si la révocation est envisagée, le fonctionnaire de police a le droit de demander à être entendu par une délégation de 3 membres du Conseil d’Etat.
 4 Dans les cas visés aux alinéas 2 et 3, l’intéressé est informé dès l’ouverture de l’enquête qu’il peut se faire assister d’un représentant de son association professionnelle ou d’un
@@ -339,6 +325,7 @@ Art. 38(41) Commissariat à la déontologie
 Composition
 
 1 Le commissariat à la déontologie se compose du commissaire à la déontologie et de deux adjoints, choisis par le Conseil d'Etat hors de l'administration. Ses membres sont
+
 indemnisés et disposent d'un secrétariat.
 2 Le Conseil d'Etat veille à ce que les membres du commissariat à la déontologie ne soient pas tous de même sexe, ni de même formation professionnelle.
 Mission
@@ -410,7 +397,6 @@ Le Conseil d'Etat détermine par règlement le montant des indemnités auxquelle
 Art. 46(39)
 Art. 47(57) Indemnité pour risques inhérents à la fonction
 Les fonctionnaires de police reçoivent une indemnité pour les risques inhérents à leur fonction.
-
 Art. 48(57) Equipement
 L'Etat fournit aux membres du corps de police l'équipement nécessaire à l'accomplissement de leurs missions.
 Art. 49(57) Autres prestations
@@ -420,6 +406,7 @@ personnel de l'Etat, reçoivent une indemnité.
 3 Les fonctionnaires de police reçoivent, en tant que la nature de leur travail le justifie, une indemnité forfaitaire pour leurs débours.
 Art. 50(28) Interdiction des casuels
 Les casuels ne sont pas admis.
+
 Art. 51(28) Visite médicale
 1 Les candidats à une fonction dans la police sont astreints à une visite médicale auprès du médecin-conseil de l’Etat.
 2 Les règles à suivre pour la visite médicale sont fixées par un règlement du Conseil d’Etat.
@@ -721,6 +708,7 @@ n.t. : 28
 64. n. : 21A, 21B, 22
 65. n.t. : rectification selon 7C/1, B 2 05 (25A/1)
 66. n.t. : rectification selon 7C/1, B 2 05 (1, 3/1e)
+67. a. : 21A/2, 21B, 22 (Arrêt TF 1C_518/2013)
 
 18.05.2010
 31.08.2010
@@ -731,6 +719,7 @@ n.t. : 28
 21.02.2013
 09.09.2013
 15.05.2014
+01.10.2014
 
 01.01.2011
 18.05.2010
@@ -742,3 +731,4 @@ n.t. : 28
 20.04.2013
 09.09.2013
 15.05.2014
+01.10.2014
