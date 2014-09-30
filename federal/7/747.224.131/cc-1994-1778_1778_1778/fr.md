@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778"
 title: "Règlement de visite des bateaux du Rhin du 18 mai 1994"
 short: "RVBR"
 lang: "fr"
-version: "2014-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778/20140401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1778_1778_1778-20140401-fr-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1778_1778_1778-20141001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Règlement de visite des bateaux du Rhin1
 
 747.224.131
 
-du 18 mai 1994 (Etat le 1er avril 2014)
+du 18 mai 1994 (Etat le 1er octobre 2014)
 
 Entré en vigueur le 1er janvier 1995
 
@@ -24,7 +24,7 @@ Ce R n’est pas publié ni au RO ni au RS (voir RO 1994 1778 art. 1, 1995 3938,
 1996 3435, 1997 676 922, 1998 1475, 2000 2211 2213, 2001 2449 2481, 2002 3074 3075
 3077, 2003 381, 2004 1365 2969, 2005 4689, 2007 289 293 3455 3457, 2008 705 707
 709 1633 4085 4087 6003, 2009 1273 3563, 2010 591 1605 3405 3407, 2011 1257 1259
-1261 3657 3659, 2013 745 747 2251, 2014 699).
+1261 3657 3659, 2013 745 747 2251, 2014 699 2359).
 Consultation gratuite: Office fédéral des transports, Mühlestrasse 6, 3063 Ittigen.
 Téléchargement: www.bav.admin.ch. Commande: OFCL, Vente des publications
 fédérales, 3003 Berne.
