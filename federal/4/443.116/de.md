@@ -4,8 +4,8 @@ sr: "443.116"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/654"
 title: "Verordnung des EDI vom 30. September 2004 über den Schweizer Filmpreis"
 lang: "de"
-version: "2013-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/654/20130801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-654-20130801-de-pdf-a-1.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/654/20141001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-654-20141001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 443.116
 
-vom 30. September 2004 (Stand am 1. August 2013)
+vom 30. September 2004 (Stand am 1. Oktober 2014)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 8 und 26 Absatz 2 des Filmgesetzes
@@ -27,52 +27,30 @@ Diese Verordnung regelt die jährliche Ausschreibung des Schweizer Filmpreises, 
 Zulassungsbedingungen für den Preis, das Nominierungsverfahren sowie das Verfahren für die Wahl der Gewinner.
 
 2. Abschnitt: Ziel und Ausschreibung
-Art. 2
+Art. 22
 
 Ziel
 
 Ziel des Schweizer Filmpreises ist es:
 a.
 
-herausragende Schweizer Filme zu belohnen, indem ihnen eine medien- und
-publikumswirksame Auszeichnung verliehen wird;
+herausragende Schweizer Filme auszuzeichnen und dadurch die Medien und
+das Publikum auf sie aufmerksam zu machen, um einen Promotionseffekt zu
+erzielen;
 
 b.
 
-einen Promotionseffekt für die ausgezeichneten Filme zu erzielen;
+herausragende künstlerische und technische Beiträge zu einem Film auszuzeichnen;
 
 c.
 
-ein breites Publikum für das schweizerische Filmschaffen zu sensibilisieren;
-
-d.
-
-die Filmschaffenden für ihre Leistung zu ehren;
-
-e.
-
-herausragende schauspielerische Leistungen auszuzeichnen und das Interesse für in der Schweiz tätige Schauspielerinnen und Schauspieler zu wecken;
-
-f.
-
-die Qualität der Arbeit einer oder eines Filmschaffenden oder einer Drehbuchautorin oder eines Drehbuchautors für den herausragenden künstlerischen Beitrag zu einem der nominierten Werke zu belohnen.
+ein Gesamtwerk oder Engagement, das für die schweizerische Filmproduktion oder Filmkultur von prägender Bedeutung ist, auszuzeichnen.
 
 Art. 3
 
 Ausschreibung
 
 1 Das Bundesamt für Kultur (BAK) schreibt jährlich einen Schweizer Filmpreis aus.
-
-AS 2004 4345
-1
-SR 443.1
-
-1
-
-443.116
-
-Filmwesen
-
 2 Die Ausschreibung enthält insbesondere:
 
 a.
@@ -83,6 +61,19 @@ b.
 
 die Zahl der zu nominierenden Filme und Personen;
 
+AS 2004 4345
+1
+SR 443.1
+2
+Fassung gemäss Ziff. I der V des EDI vom 8. Sept. 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2993).
+
+1
+
+443.116
+
+Filmwesen
+
 c.
 
 die Preissummen für die nominierten Filme und Personen;
@@ -91,9 +82,7 @@ d.
 
 die Preissummen für die Gewinner.
 
-3 Die Ausschreibung wird im Ciné-Bulletin (Zeitschrift der Schweizer Film- und
-
-Audiovisionsbranche) und auf der Internetseite des BAK publiziert.
+3 Die Ausschreibung wird auf der Internetseite des BAK publiziert.3
 
 3. Abschnitt: Zulassungsbedingungen
 Art. 4
@@ -120,11 +109,11 @@ Preis für individuelle Leistungen
 1 Zugelassen sind Personen mit Schweizer Nationalität sowie Personen mit Nieder-
 
 lassungs- oder Aufenthaltsbewilligung.
-2 Die Ausschreibung legt die Anforderungen an die Filme fest, in welchen Schau-
+2 Die Ausschreibung legt die Anforderungen an die Filme und künstlerischen und
 
-spielleistungen ausgezeichnet werden können.
+technischen Beiträge fest, die ausgezeichnet werden können.4
 
-4. Abschnitt:2 Nominierungskommission
+4. Abschnitt:5 Nominierungskommission
 Art. 6
 
 Zusammensetzung und Wahl
@@ -135,10 +124,17 @@ Experten, die aufgrund ihrer Funktion einen Gesamtüberblick über die schweizer
 2 Die Mitglieder der Kommission werden vom Eidgenössischen Departement des
 
 Innern für jede Ausschreibung des Filmpreises neu gewählt. Sie sind wiederwählbar.
-2
+
+3
+4
+5
 
 2
 
+Fassung gemäss Ziff. I der V des EDI vom 8. Sept. 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2993).
+Fassung gemäss Ziff. I der V des EDI vom 8. Sept. 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2993).
 Fassung gemäss Ziff. I der V des EDI vom 30. Juli 2013, in Kraft seit 1. Aug. 2013
 (AS 2013 3545).
 
@@ -150,30 +146,39 @@ Schweizer Filmpreis. V des EDI
 
 beteiligt sind oder aus anderen Gründen befangen sein könnten.
 4 Die an der Organisation des Schweizer Filmpreises mitwirkenden Institutionen
+
 werden bei der Wahl der Expertinnen und Experten angehört.
 Art. 6a
+
 Arbeitsweise und Sekretariat
+
 1 Die Mitglieder der Kommission verrichten ihre Tätigkeit ehrenamtlich.
 2 Eine Vertreterin oder ein Vertreter des BAK nimmt an den Sitzungen der Kommis-
 
 sion teil und leitet sie. Sie oder er gibt den Stichentscheid bei Stimmengleichheit.
-3 Das Sekretariat der Kommission wird vom BAK geführt.
+3 Das Sekretariat der Kommission wird vom BAK6 geführt.
 
 Art. 7
 Aufgehoben
 
 5. Abschnitt: Verfahren
 Art. 8
+
 Selektion der nominierten Filme und Personen
-1 Das BAK stellt die Liste der Filme und Personen zusammen, welche die Zulassungsbedingungen erfüllen.
+
+1 Das BAK stellt die Liste der Filme und Personen zusammen, welche die Zulas-
+
+sungsbedingungen erfüllen.
 2 Die Liste wird der Kommission unterbreitet.
 3 Die Kommission legt dem BAK schriftlich ihre Nominierungsvorschläge vor.
-4 Die Kommission tritt zusammen, um in den ausgeschriebenen Kategorien Personen und Filme zur Nominierung auszuwählen.
+4 Die Kommission tritt zusammen, um in den ausgeschriebenen Kategorien Perso-
+
+nen und Filme zur Nominierung auszuwählen.
 5 Die Kommission fällt Mehrheitsbeschlüsse.
 6 Die nominierten Personen und Filme werden dem BAK zur Wahl der Gewinner
 
-unterbreitet.3
-Art. 94
+unterbreitet.7
+Art. 98
 
 Wahl der Gewinner
 
@@ -181,12 +186,14 @@ Wahl der Gewinner
 2 Es kann sich dabei durch geeignete Personen oder Organisationen beraten lassen
 
 (Art. 57 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März
-19975).
+19979).
+6
+7
+8
+9
 
-3
-4
-5
-
+Ausdruck gemäss Ziff. I der V des EDI vom 8. Sept. 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2993). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V des EDI vom 30. Juli 2013, in Kraft seit 1. Aug. 2013
 (AS 2013 3545).
 Fassung gemäss Ziff. I der V des EDI vom 30. Juli 2013, in Kraft seit 1. Aug. 2013
@@ -199,7 +206,7 @@ SR 172.010
 
 Filmwesen
 
-Art. 106
+Art. 1010
 
 6. Abschnitt: Ausgezeichnete Filme
 Art. 11
@@ -210,7 +217,7 @@ Preise je zur Hälfte an die Produktion und an die Regie ausbezahlt.
 Art. 12
 Diese Verordnung tritt am 1. Oktober 2004 in Kraft.
 
-6
+10
 
 4
 

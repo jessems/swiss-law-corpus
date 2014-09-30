@@ -4,8 +4,8 @@ sr: "443.116"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/654"
 title: "Ordinanza del DFI del 30 settembre 2004 concernente il Premio del cinema svizzero"
 lang: "it"
-version: "2013-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/654/20130801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-654-20130801-it-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/654/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-654-20141001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ concernente il Premio del cinema svizzero
 
 443.116
 
-del 30 settembre 2004 (Stato 1° agosto 2013)
+del 30 settembre 2004 (Stato 1° ottobre 2014)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 8 e 26 capoverso 2 della legge del 14 dicembre 20011 sul cinema
@@ -28,38 +28,23 @@ svizzero, le condizioni di partecipazione, nonché la procedura di nomina dei ca
 e di designazione dei vincitori.
 
 Sezione 2: Scopo e bando di concorso
-Art. 2
+Art. 22
 
 Scopo
 
 Il Premio del cinema svizzero si prefigge di:
 a.
 
-ricompensare film svizzeri di qualità conferendo loro un riconoscimento volto
-a suscitare l’interesse dei media e del grande pubblico nei loro confronti;
+premiare film svizzeri eccellenti suscitando l’interesse dei media e del pubblico nei loro confronti allo scopo di ottenere un effetto promozionale;
 
 b.
 
-contribuire alla promozione delle opere premiate;
+premiare contributi artistici e tecnici eccellenti a un film;
 
 c.
 
-sensibilizzare il grande pubblico alla creazione cinematografica svizzera;
-
-d.
-
-rendere omaggio ai cineasti per il loro lavoro;
-
-e.
-
-ricompensare prestazioni attoriali eccellenti e destare l’interesse per gli attori
-che recitano in Svizzera;
-
-f.
-
-ricompensare la qualità del lavoro svolto da un collaboratore o da uno
-sceneggiatore per il suo contributo artistico eccezionale a una delle opere
-nominate.
+premiare un’opera completa o un impegno d’importanza determinante per la
+produzione o la cultura cinematografica svizzera.
 
 Art. 3
 
@@ -68,18 +53,6 @@ Bando di concorso
 1 L’Ufficio federale della cultura (UFC) mette a concorso ogni anno un Premio del
 
 cinema svizzero.
-
-RU 2004 4345
-1
-
-RS 443.1
-
-1
-
-443.116
-
-Cinematografia
-
 2 Il bando di concorso indica segnatamente:
 
 a.
@@ -94,13 +67,23 @@ c.
 
 l’ammontare dei premi attribuiti alle persone e ai film nominati;
 
+RU 2004 4345
+1
+RS 443.1
+2
+Nuovo testo giusta il n. I dell’O del DFI dell’8 set. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2993).
+
+1
+
+443.116
 d.
+
+Cinematografia
 
 l’ammontare dei premi destinati ai vincitori.
 
-3 Il bando di concorso è pubblicato nel Ciné-Bulletin (Rivista svizzera dei profes-
-
-sionisti del cinema e dell’audiovisivo) e sul sito internet dell’UFC.
+3 Il bando di concorso è pubblicato sul sito Internet dell’UFC.3
 
 Sezione 3: Condizioni di partecipazione
 Art. 4
@@ -126,11 +109,11 @@ Premio per prestazioni individuali
 1 Sono ammesse le persone di cittadinanza svizzera e quelle al beneficio di un
 
 permesso di domicilio o di un permesso di soggiorno.
-2 Per i premi di interpretazione il bando di concorso indica le esigenze relative ai film
+2 Il bando di concorso indica le esigenze relative ai film e ai contributi artistici e
 
-nei quali sono fornite le prestazioni degli interpreti.
+tecnici che possono essere premiati.4
 
-Sezione 4:2 Commissione di nomina
+Sezione 4:5 Commissione di nomina
 Art. 6
 
 Composizione e nomina
@@ -141,10 +124,20 @@ loro funzione, hanno una visione d’insieme della produzione cinematografica sv
 2 I membri della Commissione sono nominati dal Dipartimento federale dell’interno
 
 ogni volta che viene bandito il Premio del cinema svizzero. Il loro mandato è rinnovabile.
-2
+3 Non possono essere nominate persone che partecipano a un film candidato al Premio
+
+del cinema svizzero o che potrebbero avere una prevenzione per altre ragioni.
+
+3
+4
+5
 
 2
 
+Nuovo testo giusta il n. I dell’O del DFI dell’8 set. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2993).
+Nuovo testo giusta il n. I dell’O del DFI dell’8 set. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2993).
 Nuovo testo giusta il n. I dell’O del DFI del 30 lug. 2013, in vigore dal 1° ago. 2013
 (RU 2013 3545).
 
@@ -152,12 +145,9 @@ Premio del cinema svizzero. O del DFI
 
 443.116
 
-3 Non possono essere nominate persone che partecipano a un film candidato al Premio
-
-del cinema svizzero o che potrebbero avere una prevenzione per altre ragioni.
 4 Le istituzioni che partecipano all’organizzazione del Premio del cinema svizzero
-
 sono consultate per la scelta dei periti.
+
 Art. 6a
 
 Modalità di lavoro e segreteria
@@ -187,8 +177,8 @@ gorie di premio previste dal bando di concorso.
 5 La Commissione decide a maggioranza dei suoi membri.
 6 Le persone e i film nominati sono sottoposti all’UFC per la designazione dei vin-
 
-citori.3
-Art. 94
+citori.6
+Art. 97
 
 Designazione dei vincitori
 
@@ -197,11 +187,11 @@ Designazione dei vincitori
 concorso.
 2 Può far capo alla consulenza di organizzazioni e persone idonee a tale scopo (art. 57
 
-della L del 21 mar. 19975 sull’organizzazione del Governo e dell’Amministrazione).
+della L del 21 mar. 19978 sull’organizzazione del Governo e dell’Amministrazione).
 
-3
-4
-5
+6
+7
+8
 
 Nuovo testo giusta il n. I dell’O del DFI del 30 lug. 2013, in vigore dal 1° ago. 2013
 (RU 2013 3545).
@@ -215,7 +205,7 @@ RS 172.010
 
 Cinematografia
 
-Art. 106
+Art. 109
 
 Sezione 6: Premi attribuiti ai film
 Art. 11
@@ -226,7 +216,7 @@ Sezione 7: Entrata in vigore
 Art. 12
 La presente ordinanza entra in vigore il 1° ottobre 2004.
 
-6
+9
 
 4
 
