@@ -3,265 +3,202 @@ jurisdiction: "FR"
 number: "481.5.11"
 title: "Reglement des Museums für Kunst und Geschichte"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/21351/de"
+version: "2014-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.5.11/versions/6265/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4874"
-format: "pdf"
+format: "lexwork"
 ---
 
 481.5.11
+
 Reglement des Museums für Kunst und Geschichte
-vom 2. Februar 1993
+
+vom 02.02.1993 (Fassung in Kraft getreten am 01.10.2014)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 2. Oktober 1991 über die kulturellen
-Institutionen des Staates (KISG);
-gestützt auf die Artikel 6 Bst. d und 8 Abs. 1 des Gesetzes vom 24. Mai
-1991 über die kulturellen Angelegenheiten (KAG);
+
+gestützt auf das Gesetz vom 2. Oktober 1991 über die kulturellen Institutionen des Staates (KISG);
+
+gestützt auf die Artikel 6 Bst. d und 8 Abs. 1 des Gesetzes vom 24. Mai 1991 über die kulturellen Angelegenheiten (KAG);
+
 auf Antrag der Direktion für Erziehung und kulturelle Angelegenheiten,
 
 beschliesst:
-1. KAPITEL
-Organe
-Art. 1
 
-Direktor
+# 1 Organe
 
-1 Dem Direktor obliegt die wissenschaftliche und administrative Leitung
+###### Art. 1 Direktor
 
-des Museums für Kunst und Geschichte (das Museum).
-Er kann durch einen stellvertretenden Direktor in seinen Aufgaben
-unterstützt werden.
-3 Er bereitet die Geschäfte vor, welche die Kommission zu behandeln hat.
-4 Der Direktor wird von der Direktion für Erziehung, Kultur und Sport (die
-EKSD) angestellt; er untersteht dem Amt für Kultur.
-2
+<sup>1</sup> Dem Direktor obliegt die wissenschaftliche und administrative Leitung des Museums für Kunst und Geschichte (das Museum).
 
-Art. 2
+<sup>2</sup> Er kann durch einen stellvertretenden Direktor in seinen Aufgaben unterstützt werden.
 
-Kommission
-a) Zusammensetzung
-1 Die Kommission setzt sich aus einem Präsidenten, einem Vizepräsidenten
-und sieben Mitgliedern zusammen, die vom Staatsrat für eine Amtsperiode
-ernannt werden.
-2 Sie wird so zusammengesetzt, dass den kulturellen und regionalen
-Eigenheiten Rechnung getragen wird.
-3 Die Kommission bezeichnet einen Sekretär.
-4 Für die Prüfung besonderer Fragen kann sie in Unterkommissionen
-zusammentreten.
+<sup>3</sup> Er bereitet die Geschäfte vor, welche die Kommission zu behandeln hat.
 
-1
+<sup>4</sup> Der Direktor wird von der Direktion für Erziehung, Kultur und Sport (die EKSD) angestellt; er untersteht dem Amt für Kultur.
 
-Museum für Kunst und Geschichte – R
+###### Art. 2 Kommission – Zusammensetzung
 
-Art. 3
+<sup>1</sup> Die Kommission setzt sich aus einem Präsidenten, einem Vizepräsidenten und sieben Mitgliedern zusammen, die vom Staatsrat für eine Amtsperiode ernannt werden.
 
-481.5.11
+<sup>2</sup> Sie wird so zusammengesetzt, dass den kulturellen und regionalen Eigenheiten Rechnung getragen wird.
 
-b) Befugnisse
+<sup>3</sup> Die Kommission bezeichnet einen Sekretär.
 
-1 Die Kommission ist für einen guten Museumsbetrieb besorgt und trägt zur
+<sup>4</sup> Für die Prüfung besonderer Fragen kann sie in Unterkommissionen zusammentreten.
 
-Ausstrahlungskraft des Museums bei. Sie ist Bindeglied zwischen der
-Institution und den Kreisen, die an deren Zielen interessiert sind. Sie kann
-jeden Vorschlag machen, der den Betrieb und die Entwicklung des
-Museums in den Bereichen Kunst und Geschichte fördert.
-2 Die Kommission wird zu allen wichtigen Fragen im Zusammenhang mit
-der Tätigkeit des Museums angehört. Sie nimmt vorgängig Stellung:
-a) zum allgemeinen Tätigkeitsprogramm;
-b) zu den Vorschriften über den Zugang der Öffentlichkeit zu den
-Sammlungen und über deren Aufbewahrung;
-c) zu den Richtlinien über die interne Organisation des Museums;
-d) zu Schenkungen und Ausleihe sowie zu Hinterlegung, Tausch und
-Veräusserung von Kulturgütern;
-e) zu Ankäufen und Bestellungen von Kulturgütern für die Sammlungen
-des Museums;
-f) zu jeder Entscheidung über die Verwendung des Museumsfonds;
-g) zur Anstellung des Direktors;
-h) zum Entwurf des Voranschlages, zur Rechnung und zum
-Tätigkeitsbericht der Institution.
-Art. 4
-c) Sitzungen
-Die Kommission tagt mindestens zweimal pro Jahr und sooft es der
-Präsident für nötig erachtet. Sie muss einberufen werden, wenn die EKSD
-oder drei Mitglieder dies verlangen.
-2 Sie ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
-3 Sie trifft ihre Entscheidungen mit der Mehrheit der stimmenden
-Mitglieder. Der Präsident ist stimmberechtigt; bei Stimmengleichheit hat er
-den Stichentscheid. Es wird eine geheime Abstimmung durchgeführt, wenn
-ein Mitglied dies verlangt.
-4 Über die Beratungen der Kommission wird Protokoll geführt.
-1
+###### Art. 3 Kommission – Befugnisse
 
-Art. 5
+<sup>1</sup> Die Kommission ist für einen guten Museumsbetrieb besorgt und trägt zur Ausstrahlungskraft des Museums bei. Sie ist Bindeglied zwischen der Institution und den Kreisen, die an deren Zielen interessiert sind. Sie kann jeden Vorschlag machen, der den Betrieb und die Entwicklung des Museums in den Bereichen Kunst und Geschichte fördert.
 
-d) Büro
+<sup>2</sup> Die Kommission wird zu allen wichtigen Fragen im Zusammenhang mit der Tätigkeit des Museums angehört. Sie nimmt vorgängig Stellung:
 
-1
+- a) zum allgemeinen Tätigkeitsprogramm;
+- b) zu den Vorschriften über den Zugang der Öffentlichkeit zu den Sammlungen und über deren Aufbewahrung;
+- c) zu den Richtlinien über die interne Organisation des Museums;
+- d) zu Schenkungen und Ausleihe sowie zu Hinterlegung, Tausch und Veräusserung von Kulturgütern;
+- e) zu Ankäufen und Bestellungen von Kulturgütern für die Sammlungen des Museums;
+- f) zu jeder Entscheidung über die Verwendung des Museumsfonds;
+- g) zur Anstellung des Direktors;
+- h) zum Entwurf des Voranschlages, zur Rechnung und zum Tätigkeitsbericht der Institution.
 
-Das Büro der Kommission setzt sich aus dem Präsidenten, dem
-Vizepräsidenten und einem weiteren Kommissionsmitglied zusammen,
-welches die Kommission selbst bezeichnet. Der Direktor des Museums und
-der Vertreter der EKSD können mit beratender Stimme an den Sitzungen
-teilnehmen.
-2
+###### Art. 4 Kommission – Sitzungen
 
-Museum für Kunst und Geschichte – R
+<sup>1</sup> Die Kommission tagt mindestens zweimal pro Jahr und sooft es der Präsident für nötig erachtet. Sie muss einberufen werden, wenn die EKSD oder drei Mitglieder dies verlangen.
 
-481.5.11
+<sup>2</sup> Sie ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
 
-2 Das Büro prüft die von der Kommission zu behandelnden Geschäfte im
+<sup>3</sup> Sie trifft ihre Entscheidungen mit der Mehrheit der stimmenden Mitglieder. Der Präsident ist stimmberechtigt; bei Stimmengleichheit hat er den Stichentscheid. Es wird eine geheime Abstimmung durchgeführt, wenn ein Mitglied dies verlangt.
 
-voraus und stellt ihr Anträge.
-2. KAPITEL
-Sammlungen, Käufe und Bestellungen von Kulturgütern
-Art. 6
+<sup>4</sup> Über die Beratungen der Kommission wird Protokoll geführt.
 
-Kunstsammlungen des Staates
+###### Art. 5 Kommission – Büro
 
-1 Das Museum ist zuständig für die Erfassung der Sammlungen, die dem
+<sup>1</sup> Das Büro der Kommission setzt sich aus dem Präsidenten, dem Vizepräsidenten und einem weiteren Kommissionsmitglied zusammen, welches die Kommission selbst bezeichnet. Der Direktor des Museums und der Vertreter der EKSD können mit beratender Stimme an den Sitzungen teilnehmen.
 
-Staat gehören und künstlerischen oder geschichtlichen Charakter haben.
-2 Es sorgt für den Unterhalt, die Restaurierung, die Aufbewahrung und die
+<sup>2</sup> Das Büro prüft die von der Kommission zu behandelnden Geschäfte im voraus und stellt ihr Anträge.
 
-geeignete Ausstellungsweise.
-Es erlässt Richtlinien über die Sicherheit von nicht im Museum
-untergebrachten beweglichen Sachen. Die Richtlinien werden der EKSD
-zur Genehmigung vorgelegt.
+# 2 Sammlungen, Käufe und Bestellungen von Kulturgütern
 
-3
+###### Art. 6 Kunstsammlungen des Staates
 
-Art. 7
+<sup>1</sup> Das Museum ist zuständig für die Erfassung der Sammlungen, die dem Staat gehören und künstlerischen oder geschichtlichen Charakter haben.
 
-Beschränkungen des Zugangs zu den Sammlungen
+<sup>2</sup> Es sorgt für den Unterhalt, die Restaurierung, die Aufbewahrung und die geeignete Ausstellungsweise.
 
-Der Direktor kann den Zugang zu den Sammlungen aus Gründen des
-Kulturgüterschutzes oder der Sicherheit beschränken.
-Art. 8
+<sup>3</sup> Es erlässt Richtlinien über die Sicherheit von nicht im Museum untergebrachten beweglichen Sachen. Die Richtlinien werden der EKSD zur Genehmigung vorgelegt.
 
-Käufe und Bestellungen von Kulturgütern
+###### Art. 7 Beschränkungen des Zugangs zu den Sammlungen
 
-Der Direktor entscheidet über den Kauf oder die Bestellung eines
-Kulturgutes. Die Bestimmungen des Finanzgesetzes und dessen
-Ausführungsbestimmungen bleiben vorbehalten.
-3. KAPITEL
-Tausch, Veräusserung, Ausleihe und Hinterlegung von Sammlungen
-Art. 9
+<sup>1</sup> Der Direktor kann den Zugang zu den Sammlungen aus Gründen des Kulturgüterschutzes oder der Sicherheit beschränken.
 
-Entscheidungsorgane
+###### Art. 8 Käufe und Bestellungen von Kulturgütern
 
-1 Die EKSD entscheidet über jeden Tausch oder jede Veräusserung eines
+<sup>1</sup> Der Direktor entscheidet über den Kauf oder die Bestellung eines Kulturgutes. Die Bestimmungen des Finanzgesetzes und dessen Ausführungsbestimmungen bleiben vorbehalten.
 
-Kulturgutes aus den Sammlungen des Museums.
-2 Der Direktor entscheidet über jede Ausleihe oder jede Hinterlegung eines
+# 3 Tausch, Veräusserung, Ausleihe und Hinterlegung von Sammlungen
 
-Kulturgutes aus den Sammlungen des Museums.
-3 Der Vertrag nennt die Auflagen und Bedingungen, die mit der Ausleihe,
+###### Art. 9 Entscheidungsorgane
 
-der Hinterlegung oder dem Tausch verbunden sind.
-4 Die EKSD und der Direktor können solche Geschäfte aus Gründen des
+<sup>1</sup> Die EKSD entscheidet über jeden Tausch oder jede Veräusserung eines Kulturgutes aus den Sammlungen des Museums.
 
-Kulturgüterschutzes, des Persönlichkeitsschutzes, des Willens
-Hinterleger oder des Museumsbetriebs beschränken oder verweigern.
+<sup>2</sup> Der Direktor entscheidet über jede Ausleihe oder jede Hinterlegung eines Kulturgutes aus den Sammlungen des Museums.
 
-der
+<sup>3</sup> Der Vertrag nennt die Auflagen und Bedingungen, die mit der Ausleihe, der Hinterlegung oder dem Tausch verbunden sind.
 
-3
+<sup>4</sup> Die EKSD und der Direktor können solche Geschäfte aus Gründen des Kulturgüterschutzes, des Persönlichkeitsschutzes, des Willens der Hinterleger oder des Museumsbetriebs beschränken oder verweigern.
 
-Museum für Kunst und Geschichte – R
+# 4 Ausstellungen und andere Veranstaltungen
 
-481.5.11
+###### Art. 10 Ausstellungen – Öffnungszeiten
 
-4. KAPITEL
-Ausstellungen und andere Veranstaltungen
-Art. 10
+<sup>1</sup> Die Ausstellungen sind der Öffentlichkeit während den von der EKSD auf Vorschlag des Direktors festgelegten Zeiten zugänglich.
 
-Ausstellungen
-a) Öffnungszeiten
-1 Die Ausstellungen sind der Öffentlichkeit während den von der EKSD auf
-Vorschlag des Direktors festgelegten Zeiten zugänglich.
-2 Der Direktor kann auf Anfrage vor allem für Schulen oder Gruppen
-Besuche ausserhalb der Öffnungszeiten bewilligen.
-Art. 11
+<sup>2</sup> Der Direktor kann auf Anfrage vor allem für Schulen oder Gruppen Besuche ausserhalb der Öffnungszeiten bewilligen.
 
-b) Verkauf von Werken
+###### Art. 11 Ausstellungen – Verkauf von Werken
 
-1
+<sup>1</sup> Der Direktor kann den Verkauf von Werken Dritter an befristeten Ausstellungen bewilligen.
 
-Der Direktor kann den Verkauf von Werken Dritter an befristeten
-Ausstellungen bewilligen.
-2 Beim Verkauf von Werken erhebt das Museum auf jedem Verkauf einen
-bestimmten Prozentsatz des Verkaufspreises. Er wird je nach der Art der
-Ausstellung festgesetzt.
-Art. 12
+<sup>2</sup> Beim Verkauf von Werken erhebt das Museum auf jedem Verkauf einen bestimmten Prozentsatz des Verkaufspreises. Er wird je nach der Art der Ausstellung festgesetzt.
 
-Andere Veranstaltungen
+###### Art. 12 Andere Veranstaltungen
 
-1 Der Direktor kann die Benützung der Museumsräume für Veranstaltungen
+<sup>1</sup> Der Direktor kann die Benützung der Museumsräume für Veranstaltungen bewilligen, die einen Zusammenhang mit den Tätigkeiten des Museums haben.
 
-bewilligen, die einen Zusammenhang mit den Tätigkeiten des Museums
-haben.
-2 Der Gesuchsteller reicht seinen Antrag zusammen mit einer Beschreibung
-der vorgesehenen Tätigkeit und einem detaillierten Budget ein.
-3 Der Direktor kann in seinem Entscheid besondere Auflagen festlegen,
-insbesondere eine Beteiligung an den Kosten für die Organisation der
-bewilligten Veranstaltung.
-5. KAPITEL
-Museumsfonds
-Art. 13
+<sup>2</sup> Der Gesuchsteller reicht seinen Antrag zusammen mit einer Beschreibung der vorgesehenen Tätigkeit und einem detaillierten Budget ein.
 
-Zweck
+<sup>3</sup> Der Direktor kann in seinem Entscheid besondere Auflagen festlegen, insbesondere eine Beteiligung an den Kosten für die Organisation der bewilligten Veranstaltung.
 
-Zugunsten des Museums wird ein Fonds errichtet, der es Dritten
-ermöglichen soll:
-a) Käufe von Kulturgütern sowie Werkaufträge, Publikationen und
-kulturelle Anlässe von ausserordentlichem Charakter zu finanzieren;
-b) sich an der Finanzierung von Bau-, Erweiterungs- und Umbauarbeiten
-des Museums zu beteiligen.
+# 5 Museumsfonds
 
-4
+###### Art. 13 Zweck
 
-Museum für Kunst und Geschichte – R
+<sup>1</sup> Zugunsten des Museums wird ein Fonds errichtet, der es Dritten ermöglichen soll:
 
-Art. 14
+- a) Käufe von Kulturgütern sowie Werkaufträge, Publikationen und kulturelle Anlässe von ausserordentlichem Charakter zu finanzieren;
+- b) sich an der Finanzierung von Bau-, Erweiterungs- und Umbauarbeiten des Museums zu beteiligen.
 
-481.5.11
+###### Art. 14 Mittel
 
-Mittel
+<sup>1</sup> Der Fonds wird gespiesen durch:
 
-1 Der Fonds wird gespiesen durch:
+- a) Vermächtnisse, Schenkungen und Zuwendungen, die ihm nach Artikel 36 Bst. m des Gesetzes über die Kantonssteuern gewährt werden;
+- b) den Ertrag des Fondsvermögens;
+- c) alle übrigen Mittel, die ihm zugewiesen werden können.
 
-a) Vermächtnisse, Schenkungen und Zuwendungen, die ihm nach Artikel
-36 Bst. m des Gesetzes über die Kantonssteuern gewährt werden;
-b) den Ertrag des Fondsvermögens;
-c) alle übrigen Mittel, die ihm zugewiesen werden können.
-2 In den Fonds können mit dem Einverständnis der EKSD Zuwendungen
-fliessen, deren Zweckbestimmung vom Schenkenden vorgeschlagen wird.
-Art. 15
+<sup>2</sup> In den Fonds können mit dem Einverständnis der EKSD Zuwendungen fliessen, deren Zweckbestimmung vom Schenkenden vorgeschlagen wird.
 
-Zuständigkeit
+###### Art. 15 Zuständigkeit
 
-Die EKSD entscheidet über die Verwendung des Fonds. Übersteigt der
-Betrag 30 000 Franken, so ist der Staatsrat zuständig.
-Art. 16
+<sup>1</sup> Die EKSD entscheidet über die Verwendung des Fonds. Übersteigt der Betrag 30'000 Franken, so ist der Staatsrat zuständig.
 
-Verwaltung
+###### Art. 16 Verwaltung
 
-Der Fonds wird von der Kommission verwaltet, die durch Artikel 19 des
-Ausführungsreglements vom 14. August 1992 zum Gesetz über die
-kulturellen Angelegenheiten geschaffen wurde.
-6. KAPITEL
-Schlussbestimmungen
-Art. 17
-Aufhebung bisherigen Rechts
-Das Reglement vom 5. November 1971 betreffend die Kommission des
-Museums für Kunst und Geschichte (SGF 481.5.12) wird aufgehoben.
-Art. 18
-Inkrafttreten
-Dieses Reglement wird rückwirkend auf den 1. Januar 1993 in Kraft
-gesetzt.
-2 Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
-aufgenommen und im Sonderdruck herausgegeben.
-1
+<sup>1</sup> Der Fonds wird von der Kommission, die in Artikel 18 des Reglements vom 10. Dezember 2007 über die kulturellen Angelegenheiten eingesetzt wird, verwaltet.
 
-5
+# 6 Schlussbestimmungen
+
+###### Art. 17 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Reglement vom 5. November 1971 betreffend die Kommission des Museums für Kunst und Geschichte (SGF 481.5.12) wird aufgehoben.
+
+###### Art. 18 Inkrafttreten
+
+<sup>1</sup> Dieses Reglement wird rückwirkend auf den 1. Januar 1993 in Kraft gesetzt.
+
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung aufgenommen und im Sonderdruck herausgegeben.
+
+BL/AGS 1993 f 102 / d 102
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 02.02.1993 | Erlass | Grunderlass | 01.01.1993 | BL/AGS 1993 f 102 / d 102 |
+| 14.11.2002 | Art. 4 | geändert | 01.01.2003 | 2002_120 |
+| 04.02.2003 | Art. 1 | geändert | 01.01.2003 | 2003_029 |
+| 04.02.2003 | Art. 4 | geändert | 01.01.2003 | 2003_029 |
+| 04.02.2003 | Art. 5 | geändert | 01.01.2003 | 2003_029 |
+| 04.02.2003 | Art. 6 | geändert | 01.01.2003 | 2003_029 |
+| 04.02.2003 | Art. 9 | geändert | 01.01.2003 | 2003_029 |
+| 04.02.2003 | Art. 10 | geändert | 01.01.2003 | 2003_029 |
+| 04.02.2003 | Art. 14 | geändert | 01.01.2003 | 2003_029 |
+| 04.02.2003 | Art. 15 | geändert | 01.01.2003 | 2003_029 |
+| 30.09.2014 | Art. 16 | geändert | 01.10.2014 | 2014_074 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 02.02.1993 | 01.01.1993 | BL/AGS 1993 f 102 / d 102 |
+| Art. 1 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 4 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 5 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 6 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 9 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 10 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 14 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 15 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 16 | geändert | 30.09.2014 | 01.10.2014 | 2014_074 |
