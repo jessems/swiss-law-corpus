@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.215"
 title: "Reglement über die Funktionszulagen für Professorinnen und Professoren der Universität"
 lang: "de"
-version: "2011-08-01"
-source: "https://zh.odat.ch/cc/415.215-073.html"
+version: "2014-10-01"
+source: "https://zh.odat.ch/cc/415.215-086.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22646"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -48,7 +48,7 @@ Die Zulage für die Prorektorinnen und Prorektoren beträgt Fr. 40 000.
 
 ###### § 4 Institutsleitungen
 
-<sup>1</sup> Die Zulage für die Vorsteherinnen und Vorsteher sowie die Direktorinnen und Direktoren von Instituten, Kliniken und weiteren Organisationseinheiten beträgt zwischen Fr. 8000 und Fr. 20 000.
+<sup>1</sup> Die Zulage für die Vorsteherinnen und Vorsteher sowie die Direktorinnen und Direktoren von Instituten, Kliniken und weiteren Organisationseinheiten beträgt zwischen Fr. 8000 und Fr. 20 000. Die Universitätsleitung kann die Zulage auf weitere mit Leitungsfunktionen betraute Personen aufteilen.[^4]
 
 <sup>2</sup> Sie bemisst sich nach dem Stellenplan der Organisationseinheit, einschliesslich der auf Vollzeitäquivalente umgerechneten Drittmittelstellen, wie folgt:
 
@@ -61,31 +61,31 @@ Die Zulage für die Prorektorinnen und Prorektoren beträgt Fr. 40 000.
 
 <sup>4</sup> Wird die Leitungsfunktion für weniger als vier Jahre übertragen, entfällt die Ausrichtung einer Zulage. Ausgenommen sind Interimslösungen.
 
+###### § 4a[^5] Zulagen ad personam
+
+Die Universitätsleitung kann in begründeten Fällen weiteren Personen Zulagen für besondere Leitungsaufgaben ad personam zusprechen. Die Höhe der Zulage richtet sich nach § 4.
+
 # II. Ausgestaltung
 
-###### § 5 Art
+###### § 5[^4] Art
 
-<sup>1</sup> Es handelt sich um jährliche Zulagen, die im Sinne von § 5 Abs. 2 der Statuten der Versicherungskasse für das Staatspersonal vom 22. Mai 1996[^4] keine Bestandteile der anrechenbaren Besoldung bilden.
-
-<sup>2</sup> Sie können weder aufgeteilt noch abgetreten werden.
+Es handelt sich um jährliche Zulagen, die im Sinne von § 5 Abs. 1 der Statuten der Versicherungskasse für das Staatspersonal vom 22. Mai 1996 Bestandteile der anrechenbaren Besoldung bilden.
 
 ###### § 6 Festlegung
 
 Die Zulagen werden zum Zeitpunkt der erstmaligen Übertragung der Funktion festgelegt und bei einer Verlängerung oder einem personellen Wechsel überprüft.
 
-###### § 7[^2] Auszahlung
+###### § 7[^4] Auszahlung
 
-Die Zulagen werden monatlich ausbezahlt.
+Die Auszahlung erfolgt in monatlichen Raten.
 
-###### § 8 Anpassung
+###### § 8[^4] Anpassungen
 
-Die Zulagen sind entsprechend den Regelungen gemäss allgemeinem kantonalem Personalrecht[^5] den Reallohnänderungen sowie der Teuerung anzupassen.
+Die Zulagen werden entsprechend den Regelungen gemäss allgemeinem kantonalem Personalrecht den Reallohnänderungen sowie der Teuerung angepasst.
 
-# III. Schluss- und Übergangsbestimmungen
+# III. Schlussbestimmung[^4]
 
-###### § 9 Institutsleitungen
-
-Für Institutsleitungen, denen die Funktion vor dem 1. März 2000 übertragen wurde, gilt die bisherige Zulagenregelung bis zum 31. August 2000.
+###### § 9[^6]
 
 ###### § 10 Inkrafttreten
 
@@ -94,5 +94,6 @@ Dieses Reglement tritt auf den 1. März 2000 in Kraft.
 [^1]: OS 56, 79.
 [^2]: Fassung gemäss URB vom 13. Dezember 2010 (OS 66, 270; ABl 2010, 3134). In Kraft seit 1. August 2011.
 [^3]: Fassung gemäss URB vom 29. März 2004 (OS 59, 95). In Kraft seit 1. März 2004.
-[^4]: LS 177.21.
-[^5]: LS 177.10, LS 177.11, LS 177.111.
+[^4]: Fassung gemäss URB vom 23. Juni 2014 (OS 69, 362; ABl 2014-07-04). In Kraft seit 1. Oktober 2014.
+[^5]: Eingefügt durch URB vom 23. Juni 2014 (OS 69, 362; ABl 2014-07-04). In Kraft seit 1. Oktober 2014.
+[^6]: Aufgehoben durch URB vom 23. Juni 2014 (OS 69, 362; ABl 2014-07-04). In Kraft seit 1. Oktober 2014.
