@@ -4,8 +4,8 @@ sr: "747.321.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/130"
 title: "Ordonnance du 20 décembre 2006 de l'OSNM sur le certificat suisse de capacité pour la conduite de yachts en mer (Ordonnance sur le certificat de conduite en mer)"
 lang: "fr"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/130/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-130-20070401-fr-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/130/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-130-20141001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ conduite de yachts en mer
 747.321.71
 
 (Ordonnance sur le certificat de conduite en mer)
-du 20 décembre 2006 (Etat le 1er avril 2007)
+du 20 décembre 2006 (Etat le 1er octobre 2014)
 
 L’Office suisse de la navigation maritime (OSNM),
-vu l’art. 35, al. 2, de la loi fédérale du 23 septembre 1953
-sur la navigation maritime sous pavillon suisse1,
-vu l’art. 19, al. 2, de l’ordonnance du 15 mars 1971 sur les yachts suisses naviguant
-en mer2,
+vu l’art. 35, al. 2, de la loi fédérale du 23 septembre 1953 sur la navigation
+maritime sous pavillon suisse1,
+vu l’art. 19, al. 3, de l’ordonnance du 15 mars 1971 sur les yachts suisses naviguant
+en mer2,3
 arrête:
 
 Section 1
@@ -51,9 +51,7 @@ laquelle le requérant présente une attestation au sens de l’art. 3.
 
 sport ou des bateaux de plaisance dans les zones côtières et en haute mer sans
 aucune restriction géographique et pour une durée illimitée.
-4 L’organe d’examen délivre le certificat de conduite en mer conformément à la
-
-résolution no 40 de la Commission économique des Nations Unies pour l’Europe3.
+4 …4
 5 Les
 
 certificats étrangers ne peuvent pas être échangés contre un certificat de
@@ -65,24 +63,23 @@ RS 747.30
 2
 RS 747.321.7
 3
-CEE/ONU; TRANS/SC.3/147. Une copie de la résolution peut être commandée auprès de
-l’Office suisse de la navigation maritime, Nauenstrasse 49, 4002 Bâle.
+Nouvelle teneur selon le ch. I de l’O du 15 juil. 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2365).
+4
+Abrogé par le ch. I de l’O du 15 juil. 2014, avec effet au 1er oct. 2014 (RO 2014 2365).
 
 1
 
 747.321.71
 Art. 2
 
-Navigation maritime
+Navigation
 
 Conditions
 
 1 Pour obtenir le certificat de conduite en mer, le candidat doit:
 
-a.
-
-avoir 18 ans révolus;
-
+a.5 être âgé de 16 ans au moins;
 b.
 
 avoir réussi l’examen répondant aux exigences détaillées à l’annexe 1;
@@ -106,18 +103,28 @@ f.
 justifier d’une pratique de la navigation en mer qui réponde aux exigences
 définies aux art. 6 à 9;
 
-g.
+g.6 avoir payé les émoluments fixés (art. 2a).
+2 Pour être admis à passer l’examen, le candidat doit avoir au moins 16 ans. Les
 
-avoir payé les émoluments fixés dans l’annexe 1.
-
-2 Pour être admis à passer l’examen, le candidat doit avoir au moins seize ans. Les
-
-candidats mineurs doivent produire en plus une autorisation écrite de leurs parents
-ou de leur représentant légal.
+candidats mineurs doivent produire une autorisation écrite de leurs parents ou de
+leur représentant légal.7
 3 Les candidats souhaitant obtenir l’extension de leur certificat de conduite en mer à
 
 une catégorie de bateaux supplémentaire sont tenus uniquement de remplir les
 conditions posées à l’al. 1, let. c, f et g.
+Art. 2a8
+
+Emoluments
+
+1 Les émoluments sont fixés dans l’annexe 1. Leur montant est réévalué et, le cas
+
+échéant, adapté tous les cinq ans.
+2 Les organes d’examen peuvent percevoir des émoluments spéciaux, calculés pro
+
+rata temporis, en compensation de dépenses extraordinaires.
+3 L’ordonnance générale du 8 septembre 2004 sur les émoluments9 s’applique pour
+
+autant que la présente ordonnance ne prévoie pas de réglementation particulière.
 Art. 3
 
 Attestation justifiant d’une formation nautique de base
@@ -127,15 +134,39 @@ Attestation justifiant d’une formation nautique de base
 mis bateaux cantonal ou un titre équivalent.
 2 L’OSNM statue sur l’équivalence des autres titres.
 
-Art. 4
+5
+6
+7
+8
+9
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 15 juil. 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2365).
+Nouvelle teneur selon le ch. I de l’O du 15 juil. 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2365).
+Nouvelle teneur selon le ch. I de l’O du 15 juil. 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2365).
+Introduit par le ch. I de l’O du 15 juil. 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2365).
+RS 172.041.1
+
+O sur le certificat de conduite en mer
+
+Art. 410
+
+747.321.71
 
 Attestation justifiant d’un cours de premiers secours
 
-1 Le candidat doit fournir une attestation certifiant qu’il a suivi une formation aux
+1 Le candidat peut obtenir l’attestation justifiant d’un cours de premiers secours à
 
-mesures de secours d’urgence (cours de premiers secours). L’attestation ne doit pas
-avoir été délivrée plus de six ans avant la date de présentation du dossier.
-2 En sont dispensés:
+l’issue d’une formation reconnue officiellement.
+2 L’attestation ne doit pas avoir été délivrée plus de six ans avant la date de présenta-
+
+tion du dossier.
+3 En sont dispensés:
 
 a.
 
@@ -143,26 +174,16 @@ les médecins, les dentistes, les vétérinaires et les pharmaciens;
 
 b.
 
-les infirmiers et infirmières diplômé(e)s;
-
-c.
-
-les autres personnes dont la formation aux mesures de secours d’urgence
-peut être attestée par un organisme reconnu par l’OSNM.
+les infirmiers diplômés.
 
 Art. 5
-1 Le candidat
 
 Capacité visuelle et auditive
 
+1 Le candidat
+
 doit justifier d’une acuité visuelle et d’une capacité à distinguer les
 couleurs suffisantes. L’attestation doit être délivrée par un médecin ou par un opticien diplômé. Elle ne doit pas avoir été établie plus d’un an avant la date de la présentation du dossier complet.
-
-2
-
-Ordonnance sur le certificat de conduite en mer
-
-747.321.71
 
 2 Le candidat doit justifier d’une capacité auditive suffisante. L’attestation doit être
 
@@ -176,8 +197,8 @@ Exigences générales en matière de pratique de la navigation en mer
 
 a.
 
-en dehors des eaux intérieures, sur des bateaux de la catégorie correspondante tenant la mer et avec participation active du candidat à la navigation et
-à la conduite du bateau;
+en dehors des eaux intérieures, sur des bateaux de la catégorie correspondante tenant la mer et avec participation active du candidat à la navigation et à la
+conduite du bateau;
 
 b.
 
@@ -194,14 +215,29 @@ Art. 7
 
 Pratique exigée pour l’octroi du certificat de conduite en mer
 
-1 Les candidats au certificat de conduite en mer doivent justifier au moins de l’expé-
+1 Les
 
-rience suivante:
+candidats au certificat de conduite en mer doivent justifier au moins de
+l’expérience suivante:
 a.
+
+10
 
 pour la conduite de yachts à voiles, avec ou sans propulsion mécanique:
 1. 3 semaines de navigation comprenant au moins 18 jours en mer, et
-2. 1000 milles marins parcourus, dont 700 au moins après avoir réussi
+
+Nouvelle teneur selon le ch. I de l’O du 15 juil. 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2365).
+
+3
+
+747.321.71
+
+Navigation
+
+2.
+
+1000 milles marins parcourus, dont 700 au moins après avoir réussi
 l’examen théorique;
 
 b. pour la conduite de yachts à moteur:
@@ -219,19 +255,16 @@ Pratique exigée pour l’extension du certificat de conduite en mer
 
 1 Les titulaires d’un certificat de conduite en mer qui souhaitent obtenir l’extension
 
-de ce certificat à une autre catégorie de bateaux doivent justifier au moins de l’expérience suivante:
+de ce certificat à une autre catégorie de bateaux doivent justifier au moins de
+l’expérience suivante:
 a.
 
 s’ils possèdent le certificat autorisant la conduite de yachts à moteur et qu’ils
 souhaitent l’étendre aux yachts à voiles, avec ou sans propulsion mécanique:
 1. 10 jours en mer, et
 2. 500 milles marins parcourus;
-3
 
-747.321.71
 b.
-
-Navigation maritime
 
 s’ils possèdent le certificat autorisant la conduite de yachts à voiles, avec ou
 sans propulsion mécanique et qu’ils souhaitent l’étendre aux yachts à
@@ -255,31 +288,22 @@ Art. 10
 
 Attestations justifiant d’une pratique de la navigation en mer
 
-1 Sont reconnues comme attestations justifiant d’une pratique de la navigation en
+1 Est reconnue comme attestation justifiant d’une pratique de la navigation en mer
 
-mer:
-a.
+l’attestation de parcours approuvée par l’OSNM conformément à l’annexe 3.11
 
-les attestations de parcours;
+11
 
-b.
+4
 
-le livre de bord;
+Nouvelle teneur selon le ch. I de l’O du 15 juil. 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2365).
 
-c.
+O sur le certificat de conduite en mer
 
-la photocopie du livre de bord munie de la signature originale du conducteur
-de bateau;
+747.321.71
 
-d.
-
-la copie manuscrite du livre de bord établie par le candidat, munie de la
-signature originale du conducteur de bateau.
-
-2 L’attestation visée à l’al. 1 doit contenir toutes les indications prévues à l’annexe 2.
-
-Elle doit permettre de reconstituer le parcours ainsi que les activités pertinentes du
-candidat.
+2 Une photocopie du livre de bord peut être exigée en tout temps.12
 3 Le livre de bord peut être exigé en tout temps.
 4 Les candidats ne sont pas autorisés à signer une attestation justifiant d’une pratique
 
@@ -296,13 +320,7 @@ gnée du dossier complet, à l’un des organes d’examen reconnus.
 complète qui suit la date à laquelle l’examen a été réussi.
 3 Les attestations ou documents incomplets, confus ou illisibles sont refusés.
 
-4
-
-Ordonnance sur le certificat de conduite en mer
-
 Art. 12
-
-747.321.71
 
 Confidentialité
 
@@ -314,71 +332,66 @@ Section 2
 
 Reconnaissance des organes d’examen
 
-Art. 13
+Art. 1313
 
 Conditions
 
-1 Les organismes qui souhaitent être reconnus comme organes d’examen habilités à
+1 Les associations nautiques et les écoles de navigation maritime qui souhaitent être
 
-délivrer des certificats de conduite en mer doivent présenter leur requête par écrit à
-l’OSNM; tous les documents joints à cette requête doivent être remis en cinq exemplaires.
-2 Les associations nautiques et les écoles de navigation maritime qui souhaitent être
-reconnus par l’OSNM comme organes d’examen doivent satisfaire aux conditions
-suivantes:
+reconnues comme organes d’examen pour la délivrance de certificats de conduite en
+mer doivent adresser une demande écrite à l’OSNM.
+2 L’OSNM approuve la demande si les conditions ci-après sont remplies:
+
+12
+13
 
 a.
 
-le requérant doit disposer d’un corps d’examinateurs capable de procéder au
-nombre minimum d’examens annuels prévus pour le nombre minimum de
-candidats fixé à l’art. 14, al. 2;
+le requérant dispose d’un corps d’examinateurs à même d’interroger chaque
+année le nombre minimum de candidats fixé à l’art. 14, al. 2;
 
 b.
 
-le requérant doit prouver:
-1. qu’il a formé au moins 120 candidats par an l’année du dépôt de la
-requête et les deux années suivantes,
-2. qu’un seul et même organe d’examen désigné par l’OSNM a fait passer
-l’examen à ces candidats,
-3. que les résultats qu’ils ont obtenus à l’examen n’ont pas été moins bons
-en moyenne que le résultat moyen obtenu la même année par les autres
-candidats auxquels ce même organe a fait passer l’examen;
+il prouve qu’il a formé ou que les instituts de formation qui lui sont rattachés
+ont formé au moins 120 candidats l’année du dépôt de la requête, de même
+que l’année suivante;
 
 c.
 
-la quatrième année qui suit le dépôt de la requête, le requérant organise un
-examen probatoire sous le contrôle de l’OSNM; six mois au moins avant la
-date de l’examen probatoire, le requérant soumet à l’approbation de
-l’OSNM, en cinq exemplaires, sa liste de questions d’examen, y compris les
-travaux relatifs aux marées et les travaux sur cartes, accompagnés des formulaires et des tableaux pertinents.
+deux ans après le dépôt de la requête, il organise un examen probatoire sous
+le contrôle de l’OSNM; six mois au plus tard avant la date de l’examen probatoire, il soumet à l’approbation de l’OSNM, en trois exemplaires, sa liste
+de questions d’examen, y compris les travaux relatifs aux marées et les travaux sur cartes, accompagnés des formulaires et des tableaux pertinents.
 
-3 Après avoir évalué l’examen probatoire, l’OSNM statue sur la reconnaissance de
+Nouvelle teneur selon le ch. I de l’O du 15 juil. 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2365).
+Nouvelle teneur selon le ch. I de l’O du 15 juil. 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2365).
 
-l’organe d’examen comme organe habilité à délivrer des certificats de conduite en
-mer.
-Art. 14
-
-Exigences imposées aux organes d’examen reconnus
-
-1 L’organe d’examen organise régulièrement les cours de formation nécessaires à
-
-l’obtention du certificat de conduite en mer.
-2 Il est tenu d’organiser au moins douze sessions d’examen par an, auxquelles doi-
-
-vent se présenter au moins 120 candidats au total.
 5
 
 747.321.71
+Art. 14
 
-Navigation maritime
+Navigation
 
+Exigences imposées aux organes d’examen reconnus
+
+1 L’organe d’examen ou les instituts de formation qui lui sont rattachés organisent
+
+régulièrement les cours de formation nécessaires à l’obtention du certificat de
+conduite en mer.14
+2 L’organe d’examen organise des examens pour 120 candidats au moins par an-
+
+née.15
 3 Les examinateurs mandatés par l’organe d’examen ne doivent pas participer à la
 
 formation des candidats.
-4 L’organe d’examen se dote d’un secrétariat permanent qui lui permettra de s’assu-
+4 L’organe
 
-rer que les candidats ayant acquis la pratique de la navigation en mer requise par la
-présente ordonnance (art. 6 à 9) ont présenté un dossier complet et que le certificat
-de conduite en mer leur a ensuite été délivré.
+d’examen se dote d’un secrétariat permanent qui lui permettra de
+s’assurer que les candidats ayant acquis la pratique de la navigation en mer requise
+par la présente ordonnance (art. 6 à 9) ont présenté un dossier complet et que le
+certificat de conduite en mer leur a ensuite été délivré.
 Art. 15
 
 Modification des documents destinés à l’examen
@@ -392,12 +405,13 @@ Réexamen et retrait de la reconnaissance
 
 1 Tous les cinq ans au moins, l’OSNM s’assure que les exigences posées aux orga-
 
-nes d’examen reconnus en vertu des art. 14 et 15 de la présente ordonnance restent
-respectées. Si tel n’est plus le cas, l’OSNM retire la reconnaissance.
+nes d’examen reconnus en vertu des articles 14 et 15 sont respectées. Si tel n’est
+plus le cas, il retire la reconnaissance.16
 2 En cas d’infraction grave à la présente ordonnance, l’OSNM peut suspendre la
 
 reconnaissance d’un organe d’examen jusqu’à ce que ce dernier ait remédié au
 manquement constaté. En cas d’infractions graves répétées, l’OSNM retire définitivement la reconnaissance.
+3 Il retire la reconnaissance si l’organe d’examen entre en liquidation.17
 
 Section 3
 
@@ -407,6 +421,24 @@ Art. 17
 La procédure et les voies de recours sont régies par les dispositions générales de la
 procédure fédérale.
 
+14
+15
+16
+17
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 15 juil. 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2365).
+Nouvelle teneur selon le ch. I de l’O du 15 juil. 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2365).
+Nouvelle teneur selon le ch. I de l’O du 15 juil. 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2365).
+Introduit par le ch. I de l’O du 15 juil. 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2365).
+
+O sur le certificat de conduite en mer
+
 Section 4
 
 Dispositions finales
@@ -415,18 +447,13 @@ Art. 18
 
 Abrogation des directives en vigueur
 
+747.321.71
+
 Les directives internes de mai 1982 sur la reconnaissance de nouveaux organes
 habilités, en vertu de l’art. 19, al. 2, de l’ordonnance du 15 mars 1971 sur les yachts
 suisses naviguant en mer, à organiser des examens pour l’obtention du certificat de
 capacité autorisant la conduite d’un yacht suisse en mer sont abrogées.
-
-6
-
-Ordonnance sur le certificat de conduite en mer
-
 Art. 19
-
-747.321.71
 
 Dispositions transitoires
 
@@ -464,9 +491,9 @@ La présente ordonnance entre en vigueur le 1er avril 2007.
 
 747.321.71
 
-Navigation maritime
+Navigation
 
-Annexe 1
+Annexe 118
 (art. 2, al. 1, let. b)
 
 Examens
@@ -500,7 +527,9 @@ Travaux relatifs aux marées
 
 – Groupe 3
 
-G: Travaux sur cartes
+G:
+
+Travaux sur cartes
 
 5. Les questions sont les mêmes pour les deux catégories de bateaux (yachts à
 moteur et yachts à voiles, avec ou sans propulsion mécanique).
@@ -516,16 +545,21 @@ réponses et doivent être rendus avec elles.
 8. Un nombre de points est attribué à chaque question selon son importance et sa
 difficulté.
 9. L’examen théorique est considéré comme réussi si le candidat obtient au minimum 75 % des points attribués aux questions dans chaque matière.
-10. Les candidats qui échouent dans une ou plusieurs matières ont une année pour
-repasser le groupe de matières dans lequel ils ont échoué. Pour cet examen partiel, la
-taxe d’examen est réduite.
+
+18
 
 8
 
+Mise à jour selon le ch. II al. 1 de l’O du 15 juil. 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2365).
+
 747.321.71
 
-Ordonnance sur le certificat de conduite en mer
+O sur le certificat de conduite en mer
 
+10. Les candidats qui échouent dans une ou plusieurs matières ont une année pour
+repasser le groupe de matières dans lequel ils ont échoué. Pour cet examen partiel, la
+taxe d’examen est réduite.
 11. Le temps dont les candidats disposent pour l’examen est de sept heures au
 maximum. La répartition du temps entre les groupes 1, 2 et 3 est fixée par chaque
 organe d’examen.
@@ -542,43 +576,43 @@ des résultats de l’examen avec les candidats, ni pendant l’examen ni après
 d’examen.
 16. Les organes d’examen peuvent assujettir le déroulement des examens à leurs
 modalités propres.
-17. Les émoluments atteignent au minimum les montants suivants:
+17. Le montant des émoluments est fixé comme suit:
 francs
 
 examen
 
-200
+300
 
 examen partiel
 
-150
+200
 
 établissement du premier certificat
 
-200
+250
 
-échange d’un certificat, enregistrement
-de modifications ou fourniture d’un duplicata
-
-100
-
-extension du certificat à une autre catégorie de bateaux
+échange d’un certificat, enregistrement de modifications
+ou fourniture d’un duplicata
 
 150
 
-18. Le montant des émoluments est communiqué avec l’annonce de l’examen. Il
-doit être payé à l’inscription et n’est pas remboursé si le candidat ne se présente pas
-ou échoue à l’examen.
+extension du certificat à une autre catégorie de bateaux
+
+200
+
+18. Les émoluments doivent être payés à l’inscription. Ils ne sont pas remboursés si
+le candidat ne se présente pas ou échoue à l’examen.
 19. Des sessions d’examen extraordinaires peuvent être organisées à la demande
 d’un candidat. Celui-ci peut être contraint de prendre à sa charge la totalité des frais
 liés à cette session.
-20. Des émoluments spéciaux peuvent être perçus en compensation de frais extraordinaires. Le montant de ces émoluments est fixé par l’organe d’examen.
+20. Le tarif horaire pour les dépenses extraordinaires varie de 100 à 200 francs en
+fonction des connaissances requises.
 
 9
 
 747.321.71
 
-Navigation maritime
+Navigation
 
 Annexe 2
 (art. 10, al. 2)
@@ -635,8 +669,67 @@ autre immatriculation, propriétaire et port d’enregistrement;
 numéro de son certificat de conduite en mer;
 – relevés de parcours du candidat comprenant au moins deux inscriptions
 par jour;
-– indications concernant les activités que le candidat a exercées à bord
+
+10
+
+O sur le certificat de conduite en mer
+
+–
+
+747.321.71
+
+indications concernant les activités que le candidat a exercées à bord
 dans les domaines suivants: sécurité, météo, navigation, manœuvres à la
 voile, manœuvres de port et de mouillage.
 
-10
+11
+
+747.321.71
+
+Navigation
+
+Annexe 319
+(art. 10)
+
+Formation nautique en mer
+1. L’attestation de parcours décrit les compétences et les manœuvres nécessaires à
+la conduite d’un yacht.
+2. Les connaissances nautiques et l’exécution en toute sécurité des manœuvres
+décrites ci-après doivent être vérifiées durant la formation par un conducteur de
+bateau qualifié pour faire passer des examens et confirmées par sa signature:
+
+19
+
+12
+
+a.
+
+connaissances générales sur le yacht, savoir relatif à son utilisation, au placement des équipements de sécurité et au contrôle du moteur et des voiles;
+
+b.
+
+connaissance des règles de prévention des collisions;
+
+c.
+
+manœuvres d’ancrage et d’accostage;
+
+d.
+
+manœuvres portuaires;
+
+e.
+
+manœuvres d’homme à la mer;
+
+f.
+
+évaluation de la météo et de l’état de la mer;
+
+g.
+
+navigation sécurisée, identification de la position du yacht, choix de la route
+maritime adéquate.
+
+Introduite par le ch. II al. 2 de l’O du 15 juil. 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2365).
