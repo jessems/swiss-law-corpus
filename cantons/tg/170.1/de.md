@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "170.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.1/versions/1024/show_as_json"
+version: "2014-10-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.1/versions/1497/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18365"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Verwaltungsrechtspflege
 
-vom 23.02.1981 (Stand 01.08.2014)
+vom 23.02.1981 (Stand 01.10.2014)
 
 # 1. Abschnitt: Geltungsbereich und Begriffe
 
@@ -107,7 +107,11 @@ vom 23.02.1981 (Stand 01.08.2014)
 
 <sup>3</sup> Eingaben können der Behörde elektronisch übermittelt werden. Der Regierungsrat regelt in Absprache mit dem Verwaltungsgericht die Anforderungen insbesondere an das vorgeschriebene Format und die elektronische Signatur. \*
 
-<sup>4</sup> Bei elektronischer Übermittlung kann die Behörde verlangen, das die Eingabe und die Beilagen in Papierform nachgereicht werden. \*
+<sup>4</sup> Bei elektronischer Übermittlung kann die Behörde verlangen, dass die Eingabe und die Beilagen in Papierform nachgereicht werden. \*
+
+###### § 10a \* Amtssprache
+
+<sup>1</sup> Die Amtssprache in Verfahren nach diesem Gesetz ist Deutsch.
 
 ###### § 11 Vorsorgliche Massnahmen und verfahrensleitende Anordnungen
 
@@ -122,6 +126,10 @@ vom 23.02.1981 (Stand 01.08.2014)
 <sup>3</sup> Liegt ein Verfahren nicht im öffentlichen Interesse, braucht die Behörde auf Begehren von Beteiligten nicht einzutreten, wenn diese die notwendige und zumutbare Mitwirkung verweigern.
 
 <sup>4</sup> Für den Beweis durch Zeugnis, Urkunden, Augenschein und Gutachten gelten die Vorschriften der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO)[^2] sinngemäss. \*
+
+###### § 12a \* Amtshilfe
+
+<sup>1</sup> Die Behörden im Sinne von § 1 Absatz 1 Ziffern 1 und 3 sind zu gegenseitiger Amtshilfe verpflichtet, soweit nichts anderes bestimmt ist.
 
 ###### § 13 Rechtliches Gehör
 
@@ -155,7 +163,7 @@ vom 23.02.1981 (Stand 01.08.2014)
 
 <sup>1</sup> Kollegialbehörden sind beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. Sind Ersatzmitglieder gesetzlich vorgesehen, muss die Behörde vollzählig sein.
 
-<sup>2</sup> Für gültige Beschlüsse ist die Mehrheit der Anwesenden erforderlich. Bei Stimmengleichheit ist der Antrag angenommen, für den der Vorsitzende gestimmt hat.
+<sup>2</sup> Massgebend ist die Mehrheit der Stimmenden. Bei Stimmengleichheit ist der Antrag angenommen, für den der Vorsitzende gestimmt hat. \*
 
 <sup>3</sup> Die Geschäftsordnung kann Zirkulationsbeschlüsse vorsehen.
 
@@ -199,9 +207,9 @@ vom 23.02.1981 (Stand 01.08.2014)
 
 <sup>2</sup> Kommen die Beteiligten dieser Aufforderung innert angesetzter Frist nicht nach, kann die Behörde entweder Zustellungen durch amtliche Veröffentlichungen ersetzen oder auf die Eingabe nicht eintreten.
 
-###### § 20b \* Elektronische Zustellung
+###### § 20b \* Elektronische Eröffnung und Zustellung \*
 
-<sup>1</sup> Mit Einverständnis der Beteiligten kann die Zustellung auf elektronischem Weg erfolgen. Der Regierungsrat regelt in Absprache mit dem Verwaltungsgericht die betreffenden Anforderungen.
+<sup>1</sup> Mit Einverständnis der Beteiligten kann die Eröffnung und die Zustellung auf elektronischem Weg erfolgen. Der Regierungsrat regelt in Absprache mit dem Verwaltungsgericht die betreffenden Anforderungen. \*
 
 ###### § 21 Amtliche Publikation
 
@@ -301,7 +309,7 @@ vom 23.02.1981 (Stand 01.08.2014)
 
 ###### § 33 \* Besetzung, Geschäftsgang
 
-<sup>1</sup> In der Regel tagt das Verwaltungsgericht in Fünferbesetzung, in jedem Fall bei Klagen und bei Beschwerden gegen den Regierungsrat.
+<sup>1</sup> In der Regel tagt das Verwaltungsgericht in Fünferbesetzung. Bei Beschwerden gegen den Regierungsrat ist dies zwingend. \*
 
 <sup>2</sup> In Fällen ohne grundsätzliche Bedeutung oder bei klarer Rechtslage sowie in der Funktion als Versicherungsgericht entscheidet das Gericht in Dreierbesetzung.
 
@@ -364,12 +372,13 @@ vom 23.02.1981 (Stand 01.08.2014)
 
 ###### § 42 \* Personalrekurskommission
 
-<sup>1</sup> Die Personalrekurskommission beurteilt Rekurse gegen personalrechtliche Entscheide kantonaler Amtsstellen, der Staatskanzlei, der Departemente, der Bezirksgerichte, der Pädagogischen Hochschule, der Gebäudeversicherung sowie der obersten Gemeindeorgane, mit Ausnahme folgender Sachverhalte: \*
+<sup>1</sup> Die Personalrekurskommission beurteilt Rekurse gegen personalrechtliche Entscheide kantonaler Amtsstellen, der Staatskanzlei, der Departemente, der Bezirksgerichte, des Zwangsmassnahmengerichtes, der Kindes- und Erwachsenenschutzbehörden, der Pädagogischen Hochschule, der Gebäudeversicherung sowie der obersten Gemeindeorgane, mit Ausnahme folgender Sachverhalte: \*
 
 - 1. Entscheide betreffend Nichtzustandekommen einer Anstellung;
 - 2. Entscheide betreffend individuelle Lohnanpassung;
 - 3. Entscheide betreffend Leistungskomponenten und Leistungsprämien;
-- 4. Entscheide in organisatorischen Angelegenheiten.
+- 4. \* Entscheide in organisatorischen Angelegenheiten;
+- 5. \* Entscheide betreffend Nichtgewährung eines Stufenanstiegs bei Lehrpersonen.
 
 <sup>2</sup> Im Rekursverfahren sind gleichzeitig vermögensrechtliche Ansprüche geltend zu machen, die sich auf den umstrittenen Entscheid beziehen. Die verwaltungsgerichtliche Klage wird ausgeschlossen.
 
@@ -396,15 +405,19 @@ vom 23.02.1981 (Stand 01.08.2014)
 
 ###### § 45 Frist und Form
 
-<sup>1</sup> Die Rekursschrift ist innert 20 Tagen seit der Eröffnung des angefochtenen Entscheides unter Beilage oder genauer Bezeichnung desselben bei der Rekursinstanz unterzeichnet und im Doppel einzureichen. Der Rekurs muss einen Antrag und eine Begründung enthalten sowie die Beweismittel aufführen.
+<sup>1</sup> Die Rekursschrift ist innert 20 Tagen seit der Eröffnung des angefochtenen Entscheides unter Beilage oder genauer Bezeichnung desselben bei der Rekursinstanz unterzeichnet und im Doppel einzureichen. Der Rekurs muss einen Antrag und eine Begründung enthalten sowie die Beweismittel aufführen. Akten sind nummeriert und mit einem Aktenverzeichnis einzureichen. \*
 
-<sup>2</sup> Für Rekurse gegen vorsorgliche Massnahmen und Vollstreckungsmassnahmen sowie in dringlichen Fällen kann die Frist bis auf fünf Tage herabgesetzt werden.
+<sup>2</sup> Rechtsschriften dürfen nicht unleserlich, ungebührlich, unverständlich, übermässig weitschweifig oder in einer anderen Sprache als der Amtssprache verfasst sein. \*
+
+<sup>3</sup> Für Rekurse gegen vorsorgliche Massnahmen sowie in dringlichen Fällen kann die Frist bis auf fünf Tage herabgesetzt werden. \*
 
 ###### § 46 Mangelhafte Rekursschrift
 
-<sup>1</sup> Genügt die Rekursschrift den gesetzlichen Anforderungen nicht und stellt sich der Rekurs nicht als offensichtlich unzulässig heraus, wird eine angemessene Frist zur Ergänzung angesetzt. Gleichzeitig wird mitgeteilt, dass nach Ablauf der unbenützten Frist aufgrund der Akten entschieden oder, wenn Antrag, Begründung oder Unterschrift fehlen, auf den Rekurs nicht eingetreten werde.
+<sup>1</sup> Genügt die Rekursschrift den gesetzlichen Anforderungen nicht und stellt sich der Rekurs nicht als offensichtlich unzulässig heraus, wird eine angemessene Frist zur Ergänzung angesetzt. Gleichzeitig wird mitgeteilt, dass nach Ablauf der unbenützten Frist aufgrund der Akten entschieden werde. Wenn Antrag, Begründung oder Unterschrift fehlen oder die Rechtsschrift unleserlich, ungebührlich, unverständlich, übermässig weitschweifig oder nicht in der Amtssprache verfasst ist, wird die Nachfrist mit der Androhung verbunden, dass nach Ablauf der unbenützten Frist auf den Rekurs nicht eingetreten werde. \*
 
 <sup>2</sup> Ausnahmsweise kann die Rekursergänzung zu Protokoll gegeben werden.
+
+<sup>3</sup> Auf Rechtsschriften, die auf querulatorischer oder rechtsmissbräuchlicher Prozessführung beruhen, wird nicht eingetreten. \*
 
 ###### § 47 Rekursgründe
 
@@ -421,6 +434,10 @@ vom 23.02.1981 (Stand 01.08.2014)
 <sup>2</sup> Bei fristlosen Entlassungen kommt dem Rekurs keine aufschiebende Wirkung zu. \*
 
 <sup>3</sup> Die Rekursinstanz oder ihr Vorsitzender kann die von der Vorinstanz entzogene aufschiebende Wirkung wiederherstellen oder einem Rekurs die aufschiebende Wirkung entziehen. \*
+
+###### § 48a \* Verfahrensvereinigung
+
+<sup>1</sup> Mehrere Rekurse in der gleichen Sache können vereinigt werden, wenn sich daraus für das Verfahren Vorteile ergeben.
 
 ###### § 49 Vernehmlassung, mündliche Verhandlung
 
@@ -442,7 +459,9 @@ vom 23.02.1981 (Stand 01.08.2014)
 
 ###### § 52 Erledigung durch Abschreibung
 
-<sup>1</sup> Wird der Rekurs durch Vergleich, Rückzug oder Anerkennung erledigt oder gegenstandslos, wird er am Protokoll abgeschrieben.
+<sup>1</sup> Wird der Rekurs durch Vergleich, Rückzug oder Anerkennung erledigt oder gegenstandslos, wird er durch den Vorsitzenden am Protokoll abgeschrieben. \*
+
+<sup>2</sup> Ist ein Departement Rekursinstanz, kann die Abschreibung auch durch die ermächtigte Person erfolgen. \*
 
 ###### § 53 Ergänzende Vorschriften
 
@@ -496,9 +515,11 @@ vom 23.02.1981 (Stand 01.08.2014)
 
 ###### § 57 Frist und Form
 
-<sup>1</sup> Die Beschwerdeschrift ist innert 20 Tagen seit der Eröffnung des angefochtenen Entscheides unter Beilage oder genauer Bezeichnung desselben bei der Beschwerdeinstanz unterzeichnet und im Doppel einzureichen. Die Beschwerde muss einen Antrag und eine Begründung enthalten sowie die Beweismittel aufführen.
+<sup>1</sup> Die Beschwerdeschrift ist innert 20 Tagen seit der Eröffnung des angefochtenen Entscheides unter Beilage oder genauer Bezeichnung desselben bei der Beschwerdeinstanz unterzeichnet und im Doppel einzureichen. Die Beschwerde muss einen Antrag und eine Begründung enthalten sowie die Beweismittel aufführen. Akten sind nummeriert und mit einem Aktenverzeichnis einzureichen. \*
 
-<sup>2</sup> Für Beschwerden gegen vorsorgliche Massnahmen und Vollstreckungsmassnahmen sowie in dringlichen Fällen kann die Frist bis auf fünf Tage herabgesetzt werden.
+<sup>2</sup> Rechtsschriften dürfen nicht unleserlich, ungebührlich, unverständlich, übermässig weitschweifig oder in einer anderen Sprache als der Amtssprache verfasst sein. \*
+
+<sup>3</sup> Für Beschwerden gegen vorsorgliche Massnahmen sowie in dringlichen Fällen kann die Frist bis auf fünf Tage herabgesetzt werden. \*
 
 ###### § 58 Neue Vorbringen
 
@@ -514,7 +535,7 @@ vom 23.02.1981 (Stand 01.08.2014)
 
 <sup>3</sup> Zeugeneinvernahmen und Parteibefragungen haben in der Regel vor dem Gericht zu erfolgen. \*
 
-<sup>4</sup> Mehrere Beschwerden in der gleichen Sache können vereinigt werden, wenn sich daraus für das Verfahren Vorteile ergeben. \*
+<sup>4</sup> … \*
 
 ###### § 60 Beweiswürdigung
 
@@ -523,6 +544,12 @@ vom 23.02.1981 (Stand 01.08.2014)
 ###### § 61 Entscheidungsbereich
 
 <sup>1</sup> Das Verwaltungsgericht darf über die Begehren des Beschwerdeführers nicht hinausgehen und den angefochtenen Entscheid nicht zu dessen Nachteil ändern.
+
+###### § 61a \* Erledigung durch Abschreibung
+
+<sup>1</sup> Die Abschreibung am Protokoll infolge Vergleichs, Rückzugs, Anerkennung oder Gegenstandslosigkeit erfolgt beim Verwaltungsgericht durch das Präsidium.
+
+<sup>2</sup> Die Beschwerden beim Regierungsrat werden in solchen Fällen durch die Staatskanzlei abgeschrieben.
 
 ###### § 62 Ergänzende Vorschriften
 
@@ -550,7 +577,7 @@ vom 23.02.1981 (Stand 01.08.2014)
 
 - 1. Streitigkeiten aus öffentlichem Recht mit Ausnahme von solchen über Staatsbeiträge zwischen dem Staat Thurgau und Gemeinden, Gemeindezweckverbänden, öffentlich-rechtlichen Korporationen und selbständigen öffentlich-rechtlichen Anstalten sowie zwischen diesen untereinander;
 - 1a. \* Streitigkeiten aus verwaltungsrechtlichen Verträgen;
-- 2. Streitigkeiten zwischen Verleihungsbehörde und Konzessionär, zwichen Konzessionären untereinander sowie zwischen Konzessionären und anderen Nutzungsberechtigten;
+- 2. Streitigkeiten zwischen Verleihungsbehörde und Konzessionär, zwischen Konzessionären untereinander sowie zwischen Konzessionären und anderen Nutzungsberechtigten;
 - 3. Entschädigungsansprüche aus der Änderung oder dem Widerruf einer Verwaltungsverfügung;
 - 3a. \* vermögensrechtliche Ansprüche eines Behördenmitgliedes aus dem Dienstverhältnis gegen Körperschaften des kantonalen öffentlichen Rechtes einschliesslich Schadenersatzforderungen;
 - 4. \* Klagen gemäss § 12 Absatz 1 des Gesetzes über die Verantwortlichkeit sowie vermögensrechtliche Ansprüche gegen öffentliche Versicherungskassen;
@@ -697,7 +724,7 @@ vom 23.02.1981 (Stand 01.08.2014)
 
 <sup>1</sup> Einem bedürftigen Beteiligten kann auf Antrag die unentgeltliche Rechtspflege bewilligt werden, sofern das Verfahren nicht als aussichtslos oder mutwillig erscheint.
 
-<sup>2</sup> Sofern es die Umstände erfordern, namentlich im Verfahren vor Verwaltungsgericht, kann einem Beteiligten ein für ihn unentgeltlicher, im kantonalen Anwaltsregister eingetragener Anwalt bewilligt werden. \*
+<sup>2</sup> Sofern es die Umstände erfordern, namentlich im Verfahren vor Verwaltungsgericht, kann einem Beteiligten ein für ihn unentgeltlicher, im Anwaltsregister des Kantons Thurgau eingetragener Anwalt bewilligt werden. \*
 
 <sup>3</sup> Ist einem Beteiligten im Verfahren vor Verwaltungsgericht, den Rekurskommissionen oder der Enteignungskommission die unentgeltliche Rechtspflege oder ein unentgeltlicher Anwalt bewilligt worden, ist er zur Zahlung des Honorars und der Kosten des Anwalts sowie der gewährten unentgeltlichen Rechtspflege verpflichtet, sobald er dazu in der Lage ist. \*
 
@@ -733,13 +760,15 @@ vom 23.02.1981 (Stand 01.08.2014)
 
 <sup>1</sup> Auf Geldzahlung oder Sicherheitsleistung lautende Entscheide sind vollstreckbaren gerichtlichen Urteilen im Sinne des Bundesgesetzes über Schuldbetreibung und Konkurs[^24] gleichgestellt.
 
+<sup>2</sup> Entsprechende Forderungen verjähren zehn Jahre nach Eintritt der Rechtskraft des Entscheides, soweit nichts anderes bestimmt ist. \*
+
 ###### § 86 Handlung, Dulden, Unterlassen
 
 <sup>1</sup> Ist der Entscheid auf Vornahme einer Handlung, auf Dulden oder Unterlassen gerichtet und ist nicht Gefahr im Verzug, muss die Zwangsvollstreckung unter Ansetzung einer angemessenen Frist zunächst angedroht werden. Die Androhung ist nicht anfechtbar.
 
 <sup>2</sup> Bleibt die Frist unbenützt, erfolgt die Zwangsvollstreckung, wenn nötig mit polizeilicher Hilfe, auf dem Weg der Ersatzvornahme oder durch unmittelbaren Zwang. Die Behörde kann einen Dritten mit der Ersatzvornahme beauftragen.
 
-<sup>3</sup> Der Entscheid über die Zwangsvollstreckung ist innert fünf Tagen beim Regierungsrat anfechtbar.
+<sup>3</sup> Der Entscheid über die Zwangsvollstreckung ist innert fünf Tagen direkt beim Verwaltungsgericht anfechtbar. Angefochten werden kann nur die Unzuständigkeit der entscheidenden Behörde, die fehlende Vollstreckbarkeit oder die Nichtübereinstimmung des Zwangsvollstreckungsentscheides mit dem Entscheid in der Sache. \*
 
 ###### § 87 Strafandrohung
 
@@ -767,7 +796,7 @@ vom 23.02.1981 (Stand 01.08.2014)
 
 ###### § 130 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.[^27]
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft. \*
 
 ABl. 41/1981
 
@@ -785,16 +814,22 @@ ABl. 41/1981
 | § 9 Abs. 5 | 21.03.2007 | 01.01.2008 | geändert | ABl. 13/2007 |
 | § 10 Abs. 3 | 17.06.2009 | 01.01.2011 | eingefügt | ABl. 26/2009 |
 | § 10 Abs. 4 | 17.06.2009 | 01.01.2011 | eingefügt | ABl. 26/2009 |
+| § 10 Abs. 4 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
+| § 10a | 23.04.2014 | 01.10.2014 | eingefügt | ABl. 18/2014 |
 | § 12 Abs. 2 | 03.07.2002 | 01.01.2003 | geändert | ABl. 28/2002 |
 | § 12 Abs. 2 | 17.06.2009 | 01.01.2011 | geändert | ABl. 26/2009 |
 | § 12 Abs. 4 | 10.09.2008 | 01.01.2009 | geändert | ABl. 38/2008 |
 | § 12 Abs. 4 | 17.06.2009 | 01.01.2011 |  | ABl. 26/2009 |
+| § 12a | 23.04.2014 | 01.10.2014 | eingefügt | ABl. 18/2014 |
 | § 14 Abs. 1 | 19.12.2001 | 01.08.2002 | geändert | ABl. 1/2002 |
 | § 15a | 18.08.1993 | 01.01.1994 | eingefügt | ABl. 34/1993 |
+| § 17 Abs. 2 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
 | § 18 | 18.08.1993 | 01.01.1994 | geändert | ABl. 34/1993 |
 | § 19 Abs. 2 | 18.08.1993 | 01.01.1994 | eingefügt | ABl. 34/1993 |
 | § 20a | 21.03.2007 | 01.01.2008 | eingefügt | ABl. 13/2007 |
 | § 20b | 17.06.2009 | 01.01.2011 | eingefügt | ABl. 26/2009 |
+| § 20b | 23.04.2014 | 01.10.2014 | Titel geändert | ABl. 18/2014 |
+| § 20b Abs. 1 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
 | § 24 Abs. 4 | 10.09.2008 | 01.01.2009 | eingefügt | ABl. 38/2008 |
 | § 24 Abs. 5 | 17.06.2009 | 01.01.2011 | eingefügt | ABl. 26/2009 |
 | § 28 Abs. 1, 2. | 18.08.1993 | 01.01.1994 | aufgehoben | ABl. 34/1993 |
@@ -808,6 +843,7 @@ ABl. 41/1981
 | § 32 Abs. 2 | 20.12.2000 | 01.06.2004 | geändert | ABl. 1/2001 |
 | § 32 Abs. 3 | 20.12.2000 | 01.06.2004 | eingefügt | ABl. 1/2001 |
 | § 33 | 12.05.1997 | 15.09.1997 | geändert | ABl. 21/1997 |
+| § 33 Abs. 1 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
 | § 37 Abs. 1 | 18.08.1993 | 01.01.1994 | geändert | ABl. 34/1993 |
 | § 38 Abs. 1, 2a. | 21.12.2011 | 01.01.2013 | eingefügt | ABl. 1/2012 |
 | § 38 Abs. 1, 2a. | 29.08.2012 | 01.01.2013 | eingefügt | ABl. 36/2012 |
@@ -821,9 +857,20 @@ ABl. 41/1981
 | § 42 | 20.04.1994 | 01.01.1995 | aufgehoben | ABl. 17/1994 |
 | § 42 | 20.12.2000 | 01.06.2004 | eingefügt | ABl. 1/2001 |
 | § 42 Abs. 1 | 10.09.2008 | 01.01.2009 | geändert | ABl. 38/2008 |
+| § 42 Abs. 1 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
+| § 42 Abs. 1, 4. | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
+| § 42 Abs. 1, 5. | 23.04.2014 | 01.10.2014 | eingefügt | ABl. 18/2014 |
+| § 45 Abs. 1 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
+| § 45 Abs. 2 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
+| § 45 Abs. 3 | 23.04.2014 | 01.10.2014 | eingefügt | ABl. 18/2014 |
+| § 46 Abs. 1 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
+| § 46 Abs. 3 | 23.04.2014 | 01.10.2014 | eingefügt | ABl. 18/2014 |
 | § 48 Abs. 2 | 20.12.2000 | 01.06.2004 | geändert | ABl. 1/2001 |
 | § 48 Abs. 3 | 20.12.2000 | 01.06.2004 | geändert | ABl. 1/2001 |
 | § 48 Abs. 3 | 10.09.2008 | 01.01.2009 | geändert | ABl. 38/2008 |
+| § 48a | 23.04.2014 | 01.10.2014 | eingefügt | ABl. 18/2014 |
+| § 52 Abs. 1 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
+| § 52 Abs. 2 | 23.04.2014 | 01.10.2014 | eingefügt | ABl. 18/2014 |
 | § 54 | 20.12.2000 | 01.06.2004 | geändert | ABl. 1/2001 |
 | § 54 | 10.09.2008 | 01.01.2009 | geändert | ABl. 38/2008 |
 | § 54 Abs. 1 | 30.06.2004 | 01.01.2005 | geändert | ABl. 26/2004 |
@@ -834,8 +881,13 @@ ABl. 41/1981
 | § 55 Abs. 1, 1. | 12.02.2014 | 01.08.2014 | geändert | ABl. 8/2014 |
 | § 55a | 10.09.2008 | 01.01.2009 | eingefügt | ABl. 38/2008 |
 | § 56 Abs. 3 | 18.08.1993 | 01.01.1994 | geändert | ABl. 34/1993 |
+| § 57 Abs. 1 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
+| § 57 Abs. 2 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
+| § 57 Abs. 3 | 23.04.2014 | 01.10.2014 | eingefügt | ABl. 18/2014 |
 | § 59 Abs. 3 | 18.08.1993 | 01.01.1994 | geändert | ABl. 34/1993 |
 | § 59 Abs. 4 | 18.08.1993 | 01.01.1994 | geändert | ABl. 34/1993 |
+| § 59 Abs. 4 | 23.04.2014 | 01.10.2014 | aufgehoben | ABl. 18/2014 |
+| § 61a | 23.04.2014 | 01.10.2014 | eingefügt | ABl. 18/2014 |
 | § 63 Abs. 1 | 10.09.2008 | 01.01.2009 | geändert | ABl. 38/2008 |
 | § 63 Abs. 2 | 10.09.2008 | 01.01.2009 | geändert | ABl. 38/2008 |
 | § 63 Abs. 3 | 18.08.1993 | 01.01.1994 | eingefügt | ABl. 34/1993 |
@@ -858,13 +910,17 @@ ABl. 41/1981
 | § 80 Abs. 2 | 16.08.2006 | 01.01.2007 | geändert | ABl. 34/2006 |
 | § 80 Abs. 3 | 17.06.2009 | 01.01.2011 | geändert | ABl. 26/2009 |
 | § 81 Abs. 2 | 19.12.2001 | 01.08.2002 | geändert | ABl. 1/2002 |
+| § 81 Abs. 2 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
 | § 81 Abs. 3 | 29.08.2012 | 01.01.2013 | eingefügt | ABl. 36/2012 |
 | § 81 Abs. 4 | 29.08.2012 | 01.01.2013 | eingefügt | ABl. 36/2012 |
 | § 81a | 29.08.2012 | 01.01.2013 | eingefügt | ABl. 36/2012 |
+| § 85 Abs. 2 | 23.04.2014 | 01.10.2014 | eingefügt | ABl. 18/2014 |
+| § 86 Abs. 3 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
 | § 87 Abs. 2 | 10.09.2008 | 01.01.2009 | geändert | ABl. 38/2008 |
 | § 89 | 18.08.1993 | 01.01.1994 | geändert | ABl. 34/1993 |
 | § 90 | 10.09.2008 | 01.01.2009 | geändert | ABl. 38/2008 |
 | § 129 | 10.09.2008 | 01.01.2009 | geändert | ABl. 38/2008 |
+| § 130 Abs. 1 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
 
 [^1]: SR 935.61
 [^2]: SR 272
@@ -876,7 +932,7 @@ ABl. 41/1981
 [^8]: SR 916.351.0
 [^9]: 161.1
 [^10]: 442.1
-[^11]: 742.1
+[^11]: Jetzt § 17 des Gesetzes über die Förderung des öffentlichen Verkehrs; 742.1.
 [^12]: 837.1
 [^13]: 842.1
 [^14]: SR 830.1
@@ -886,10 +942,9 @@ ABl. 41/1981
 [^18]: SR 831.20
 [^19]: SR 832.20
 [^20]: SR 830.1
-[^21]: vom 6. Juli 1988; aufgehoben; jetzt SR 272.
+[^21]: Vom 6. Juli 1988; aufgehoben; jetzt SR 272.
 [^22]: SR 272
 [^23]: 631.1; 638.1
 [^24]: SR 281.1
 [^25]: SR 311.0
 [^26]: Die ursprünglich in §§ 89 bis 128 festgehaltenen Aufhebungen, Änderungen und Ergänzungen bisherigen Rechtes in ABl. 1981, Seiten 874-889. § 90 wieder eingefügt; Änderung bisherigen Rechtes ABl. 2008 Seiten 2234-2236.
-[^27]: In Kraft gesetzt auf den 1. Juni 1984.
