@@ -4,8 +4,8 @@ sr: "935.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/88"
 title: "Ordinanza del 30 novembre 2012 concernente l'attività di guida alpina e l'offerta di altre attività a rischio (Ordinanza sulle attività a rischio)"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/88/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-88-20140101-it-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/88/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-88-20141001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e l’offerta di altre attività a rischio
 935.911
 
 (Ordinanza sulle attività a rischio)
-del 30 novembre 2012 (Stato 1° gennaio 2014)
+del 30 novembre 2012 (Stato 1° ottobre 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1 capoverso 3, 4 capoverso 2, 5 capoverso 2, 6 capoverso 2,
@@ -81,11 +81,7 @@ b.
 gite escursionistiche a partire dal grado di difficoltà T4 secondo l’allegato 2
 numero 2;
 
-c.
-
-gite con gli sci e lo snowboard, al di sopra del limite della vegetazione, a
-partire dal grado di difficoltà F secondo l’allegato 2 numero 3;
-
+c.2 gite con gli sci o lo snowboard al di sopra del limite della vegetazione;
 d.
 
 escursioni con le racchette da neve, al di sopra del limite della vegetazione, a
@@ -104,9 +100,9 @@ g.
 
 arrampicata su ghiaccio e su cascate di ghiaccio;
 
-h.
+h.3
 
-arrampicata su roccia al di fuori fuori di palestre di roccia o impianti artificiali per più di una lunghezza di corda;
+arrampicata su roccia per più di una lunghezza di corda;
 
 i.
 
@@ -116,7 +112,7 @@ j.
 
 rafting in acque vive a partire dal grado di difficoltà III secondo l’allegato 3
 con un gommone ai sensi dell’articolo 2 lettera a numero 12 dell’ordinanza
-dell’8 novembre 19782 sulla navigazione interna;
+dell’8 novembre 19784 sulla navigazione interna;
 
 k.
 
@@ -128,7 +124,7 @@ l.
 
 bungee jumping, escluse le attività di baracconisti che dispongono di
 un’autorizzazione ai sensi dell’articolo 25 dell’ordinanza del 4 settembre
-20023 sul commercio ambulante.
+20025 sul commercio ambulante.
 
 2 Sono considerate discese fuori pista le discese servite dagli impianti di risalita ma
 
@@ -139,16 +135,21 @@ di corsi d’acqua che offrono scarse vie di fuga.
 4 È considerato bungee jumping il salto nel vuoto in caduta libera di una persona
 
 assicurata a una corda elastica o il salto a pendolo.
-
 2
 3
+4
+5
 
 2
 
+Nuovo testo giusta il n. I dell’O del 13 ago. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2767).
+Nuovo testo giusta il n. I dell’O del 13 ago. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2767).
 RS 747.201.1
 RS 943.11
 
-Ordinanza sulle attività a rischio
+O sulle attività a rischio
 
 935.911
 
@@ -244,7 +245,7 @@ non richieda l’uso di materiale tecnico ausiliario come piccozze o ramponi.
 a.
 
 è «istruttore di arrampicata con attestato professionale federale» a norma
-dell’articolo 43 della legge federale del 13 dicembre 20024 sulla formazione
+dell’articolo 43 della legge federale del 13 dicembre 20026 sulla formazione
 professionale (LFPr) o ha conseguito un certificato di capacità estero riconosciuto come equivalente dalla SEFRI;
 
 b.
@@ -273,7 +274,7 @@ Maestri di sport sulla neve
 nel quadro di attività ai sensi dell’articolo 3 capoverso 1 lettere c–e, a condizione
 che:
 
-4
+6
 
 4
 
@@ -295,7 +296,7 @@ una corretta valutazione della situazione eseguita per il caso concreto dal
 maestro di sport sulla neve sulla base delle conoscenze attuali riveli, al massimo, un debole rischio di valanghe nella zona interessata;
 RS 412.10
 
-Ordinanza sulle attività a rischio
+O sulle attività a rischio
 
 d.
 
@@ -353,7 +354,7 @@ tecnico ausiliario come piccozze, ramponi e corde.
 a.
 
 è « accompagnatore di escursionismo con attestato professionale federale» a
-norma dell’articolo 43 LFPr 5 o ha conseguito un certificato di capacità estero riconosciuto come equivalente dalla SEFRI;
+norma dell’articolo 43 LFPr 7 o ha conseguito un certificato di capacità estero riconosciuto come equivalente dalla SEFRI;
 
 b.
 
@@ -367,7 +368,7 @@ responsabilità civile professionale ai sensi dell’articolo 13 della legge e d
 lanza diretta e la responsabilità di una persona titolare dell’autorizzazione per attività
 secondo l’articolo 3 capoverso 1 lettera d, svolgere una tale attività se è necessario
 per continuare la formazione.
-5
+7
 
 RS 412.10
 
@@ -394,7 +395,7 @@ Art. 10
 Requisiti per l’organismo di certificazione
 
 La certificazione deve essere rilasciata da un organismo accreditato in conformità
-all’ordinanza del 17 giugno 19966 sull’accreditamento e sulla designazione.
+all’ordinanza del 17 giugno 19968 sull’accreditamento e sulla designazione.
 Art. 11
 
 Sistemi di gestione della sicurezza
@@ -440,13 +441,13 @@ rilevate siano eliminate entro un termine stabilito.
 3 Il DDPS pubblica la decisione relativa al riconoscimento nel Foglio federale.
 4 Il riconoscimento ha una validità di cinque anni.
 
-6
+8
 
 6
 
 RS 946.512
 
-Ordinanza sulle attività a rischio
+O sulle attività a rischio
 
 Art. 12
 
@@ -463,12 +464,14 @@ rischio.
 zione.
 
 Sezione 4:
-Procedura per persone provenienti da Stati dell’UE o dell’AELS
+Obbligo di notifica per persone provenienti da Stati dell’UE o
+dell’AELS9
 Art. 13
-1 La procedura per le persone fisiche domiciliate e le persone giuridiche aventi sede
+1 Per le persone con domicilio o sede nell’Unione europea (UE) o in uno Stato
 
-nell’Unione europea (UE) o in uno Stato dell’Associazione europea di libero scambio (AELS) si basa sulla legislazione sull’obbligo di notifica e sulla verifica delle
-qualifiche professionali dei prestatori di servizi nelle professioni regolamentate.
+dell’Associazione europea di libero scambio (AELS) sussiste l’obbligo di notifica ai
+sensi della legislazione sull’obbligo di dichiarazione e sulla verifica delle qualifiche
+professionali dei prestatori di servizi nelle professioni regolamentate.10
 2 Non sussiste l’obbligo di notifica per le persone di cui al capoverso 1 che adempi-
 
 ono i seguenti presupposti:
@@ -501,10 +504,14 @@ inoltrata all’autorità cantonale del luogo in cui è svolta l’attività pri
 3 I Cantoni possono esigere che venga utilizzato un apposito modulo da essi elabo-
 
 rato.
-4 L’autorità esamina la domanda e i documenti allegati entro dieci giorni dal ricevi-
 
-mento. Se la domanda è lacunosa o incompleta, la rinvia al mittente con l’indicazione di una scadenza per porre rimedio alle imprecisioni. Se la scadenza non è
-rispettata la domanda è considerata ritirata.
+9
+10
+
+Nuovo testo giusta il n. I dell’O del 13 ago. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2767).
+Nuovo testo giusta il n. I dell’O del 13 ago. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2767).
 
 7
 
@@ -512,9 +519,17 @@ rispettata la domanda è considerata ritirata.
 
 Servizi
 
+4 L’autorità esamina la domanda e i documenti allegati entro dieci giorni dal ricevi-
+
+mento. Se la domanda è lacunosa o incompleta, la rinvia al mittente con l’indicazione di una scadenza per porre rimedio alle imprecisioni. Se la scadenza non è
+rispettata la domanda è considerata ritirata.
 5 L’autorità decide in merito alla domanda entro dieci giorni lavorativi a partire dalla
 
 data in cui è disponibile la domanda completa in ogni sua parte.
+5bis Gli articoli 8 capoverso 2 e 9 capoverso 1 della legge si applicano per analogia
+
+agli aspiranti guida alpina, agli istruttori di arrampicata e agli accompagnatori di
+escursionismo.11
 6 Per il resto, alla procedura si applica il diritto procedurale cantonale.
 
 Art. 15
@@ -568,8 +583,16 @@ coli 4–9.
 2 Il registro contiene i seguenti dati:
 
 a.
+11
+
+8
 
 cognome e nome o ragione sociale della ditta del titolare dell’autorizzazione;
+Introdotto dal n. I dell’O del 13 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2767).
+
+O sulle attività a rischio
+
+935.911
 
 b.
 
@@ -589,13 +612,6 @@ sito Internet del titolare dell’autorizzazione, se è stato comunicato volonta
 
 3 I dati vengono iscritti nel registro dalle autorità cantonali competenti.
 4 L’UFSPO e le competenti autorità cantonali sono autorizzati a trattare i dati.
-
-8
-
-Ordinanza sulle attività a rischio
-
-935.911
-
 5 È consentito utilizzare i dati soltanto per lo scopo previsto nell’articolo 12 della
 
 legge.
@@ -658,19 +674,16 @@ frazione di mezzora conta come mezzora intera.
 
 per il riconoscimento di diplomi e certificati esteri sono calcolati separatamente e
 fatturati in aggiunta all’ammontare degli emolumenti.
-4 Per il resto si applicano le disposizioni dell’ordinanza generale sugli emolumenti
-
-dell’8 settembre 20047.
-
-7
-
-RS 172.041.1
 
 9
 
 935.911
 
 Servizi
+
+4 Per il resto si applicano le disposizioni dell’ordinanza generale sugli emolumenti
+
+dell’8 settembre 200412.
 
 Capitolo 3: Obbligo di assicurazione e di informazione
 Art. 20
@@ -722,16 +735,20 @@ I Cantoni possono allestire un inventario delle escursioni e delle discese fuori
 sul proprio territorio indicando per ciascuna di esse la formazione necessaria per
 offrirla.
 
+12
+
+10
+
+RS 172.041.1
+
+O sulle attività a rischio
+
+935.911
+
 Capitolo 5: Applicabilità delle disposizioni penali della legge
 Art. 23
 L’articolo 15 della legge si applica anche agli aspiranti guida alpina, agli istruttori di
 arrampicata e agli accompagnatori di escursionismo.
-
-10
-
-Ordinanza sulle attività a rischio
-
-935.911
 
 Capitolo 6: Disposizioni finali
 Art. 24
@@ -765,7 +782,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2014.
 
 Servizi
 
-Allegato 1
+Allegato 113
 (art. 14 cpv. 2)
 
 Dati e documenti per la procedura di autorizzazione
@@ -792,7 +809,7 @@ domicilio e recapito.
 
 a.
 
-copia del certificato di domicilio;
+copia del certificato di domicilio, di un permesso di dimora o di un documento di viaggio valido, se del caso con un visto;
 
 b.
 
@@ -839,12 +856,19 @@ persona responsabile.
 
 2 Alla domanda vanno allegati i seguenti documenti:
 
-12
-
 a.
+
+13
+
+12
 
 per le persone giuridiche con sede in Svizzera: un estratto del registro di
 commercio non più vecchio di due mesi;
+Aggiornato dal n. I dell’O del 13 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2767).
+
+O sulle attività a rischio
+
+935.911
 
 b.
 
@@ -855,9 +879,11 @@ c.
 
 una certificazione valida ai sensi dell’articolo 10.
 
-Ordinanza sulle attività a rischio
+13
 
 935.911
+
+Servizi
 
 Allegato 2
 (art. 3 cpv. 1 lett. a–e, 6 cpv. 1 lett. a, 7 cpv. 1 lett. a e 8 cpv. 1 lett. a)
@@ -866,6 +892,9 @@ Gradi di difficoltà per ascensioni alpinistiche, escursioni con gli
 sci e le racchette da neve e discese fuori pista
 Per la presente ordinanza valgono i gradi di difficoltà riportati nelle seguenti scale di
 difficoltà, che possono essere consultate gratuitamente sul sito Internet dell’UFSPO.
+
+14
+
 1.
 
 Scala di difficoltà per ascensioni alpinistiche del Club alpino svizzero (CAS)
@@ -884,11 +913,9 @@ Scala di difficoltà per gite sci alpinistiche del CAS del settembre 2012
 
 Scala delle difficoltà escursionistiche con racchette da neve del CAS del settembre 2012
 
-13
-
 935.911
 
-Servizi
+O sulle attività a rischio
 
 Allegato 3
 (art. 3 cpv. 1 lett. j–k)
@@ -901,22 +928,21 @@ Acqua
 corso regolare, onde regolari, mulinelli piccoli
 Letto del corso d’acqua ostacoli facili
 Acque vive II: mediamente difficile
-Visibilità
-Acqua
-
 passaggio libero
 corso irregolare, onde irregolari, mulinelli medi, ritorni
 piccoli, scivoli e rapide
 Letto del corso d’acqua piccoli ostacoli in corrente e saltini
+Visibilità
+Acqua
 
 Acque vive III: difficile
+Visibilità
+Acqua
+
 passaggi visibili
 onde alte e irregolari, grossi mulinelli, ritorni, scivoli e
 rapide
 Letto del corso d’acqua singoli blocchi di roccia, salti, altri ostacoli in corrente
-Visibilità
-Acqua
-
 Acque vive IV: molto difficile
 passaggi difficili da riconoscere, ricognizione a piedi
 generalmente necessaria
@@ -933,23 +959,23 @@ onde estreme, ritorni, scivoli e rapide estremi
 Letto del corso d’acqua passaggi stretti, cadute molto alte con entrate e uscite
 difficili
 
-14
-
-Ordinanza sulle attività a rischio
-
-935.911
-
-Acque vive VI: limite di navigabilità
-Generalmente impraticabile, eventualmente navigabile con un determinato livello
-d’acqua.
-
 15
 
 935.911
 
 Servizi
 
-Allegato 4
+Acque vive VI: limite di navigabilità
+Generalmente impraticabile, eventualmente navigabile con un determinato livello
+d’acqua.
+
+16
+
+935.911
+
+O sulle attività a rischio
+
+Allegato 414
 (art. 4 cpv. 2 lett. a, 6 cpv. 3 e 7 cpv. 2 lett. a)
 
 Patenti rilasciate secondo il diritto anteriore
@@ -966,7 +992,7 @@ Patente bernese di guida alpina ottenuta prima del 1° gennaio 2001
 Attestato di «Istruttore di arrampicata ASGM» ottenuto prima del 31 dicembre 2011
 3. Maestri di sport sulla neve
 
-16
+14
 
 1.
 
@@ -984,4 +1010,18 @@ Patente grigionese di maestro di sci di fondo ottenuta prima del 26 novembre
 
 4.
 
-Patente bernese di maestro di sci ottenuta rima del 1° luglio 1999
+Patente bernese di maestro di sci ottenuta prima del 1° luglio 1999
+
+5.
+
+Patente vallesana di maestro di sci ottenuta prima del 31 dicembre 2003
+
+Aggiornato dal n. I dell’O del 13 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2767).
+
+17
+
+935.911
+
+18
+
+Servizi
