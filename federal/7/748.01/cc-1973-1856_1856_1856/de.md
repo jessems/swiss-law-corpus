@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856"
 title: "Verordnung vom 14. November 1973 über die Luftfahrt (Luftfahrtverordnung, LFV)"
 short: "LFV"
 lang: "de"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20140901-de-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20141001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20141001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 748.01
 
 (Luftfahrtverordnung, LFV)1
-vom 14. November 1973 (Stand am 1. September 2014)
+vom 14. November 1973 (Stand am 1. Oktober 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 21. Dezember 19482 über die Luftfahrt
@@ -63,9 +63,9 @@ Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995
 
 748.01
 
-Luftfahrt
-
 12a6
+
+Luftfahrt
 
 Unbemannte Luftfahrzeuge
 
@@ -83,15 +83,58 @@ kation (UVEK) regelt die Einzelheiten.8
 
 12b9
 
-Verbot bestimmter bemannter Flugzeuge
+Verbot bestimmter bemannter Luftfahrzeuge
 
 Art. 2b
-1 Der
+1 Der Betrieb von bemannten motorisch angetriebenen Luftfahrzeugen, die wegen
 
-Betrieb von bemannten Flugzeugen, deren Flächenbelastung weniger als
-20 kg/m2 beträgt, ist verboten.
+ihres geringen Gewichts vom Geltungsbereich der Verordnung (EG) Nr. 216/200810
+ausgenommen sind (Art. 4 Abs. 4 und Anhang II Bst. e und f der genannten Verordnung), ist verboten.
+2 Vom Verbot ausgenommen sind:
 
-2 Das BAZL10 kann für Werkflüge und andere besondere Fälle Ausnahmebewilligungen erteilen.
+a.
+
+elektrisch angetriebene Luftfahrzeuge;
+
+b.
+
+aerodynamisch gesteuerte Flugzeuge mit Verbrennungsmotor;
+
+c.
+
+Tragschrauber mit Verbrennungsmotor.
+
+3 Das BAZL kann zudem für Forschungs- und Entwicklungsprojekte Ausnahmebe-
+
+willigungen erteilen.
+
+6
+7
+8
+9
+10
+
+2
+
+Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995
+(AS 1994 3028).
+Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Aug. 2007
+(AS 2007 3645).
+Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Aug. 2007
+(AS 2007 3645).
+Eingefügt durch Ziff. I der V vom 23. Nov. 1994 (AS 1994 3028). Fassung gemäss Ziff. I
+der V vom 12. Sept. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 3009).
+Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates vom
+20. Februar 2008 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und
+zur Errichtung einer Europäischen Agentur für Flugsicherheit, zur Aufhebung der Richtlinie 91/670/EWG des Rates, der Verordnung (EG) Nr. 1592/2002 und der Richtlinie
+2004/36/EG, in der für die Schweiz gemäss Ziffer 3 des Anhangs zum Abk. vom
+21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+Gemeinschaft über den Luftverkehr (SR 0.748.127.192.68) jeweils verbindlichen
+Fassung.
+
+748.01
+
+Luftfahrtverordnung
 
 13
 
@@ -104,16 +147,6 @@ Eintragung
 1 Das BAZL trägt Flugzeuge, Hubschrauber, andere Drehflügler, Motorsegler, Segel-
 
 flugzeuge, bemannte Freiballone und Luftschiffe in das Luftfahrzeugregister ein:
-
-6
-7
-8
-9
-10
-11
-
-2
-
 a.
 
 wenn die Voraussetzungen, namentlich über das Eigentum, erfüllt sind
@@ -122,23 +155,6 @@ wenn die Voraussetzungen, namentlich über das Eigentum, erfüllt sind
 b.
 
 wenn sie unter schweizerischen Hoheits- und Eintragungszeichen zum Verkehr zugelassen werden sollen.
-
-Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995
-(AS 1994 3028).
-Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Aug. 2007
-(AS 2007 3645).
-Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Aug. 2007
-(AS 2007 3645).
-Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995
-(AS 1994 3028).
-Ausdruck gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Aug. 2007
-(AS 2007 3645). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I der V vom 14. März 1994, in Kraft seit 1. April 1994
-(AS 1994 735).
-
-748.01
-
-Luftfahrtverordnung
 
 2 Das BAZL kann die Eintragung eines Luftfahrzeuges, für das die Eigentumsvoraussetzungen nicht erfüllt sind, in das Luftfahrzeugregister bewilligen, wenn das
 Luftfahrzeug für längere Zeit von einer schweizerischen Unternehmung der
@@ -160,11 +176,11 @@ Eigentumsvoraussetzungen
 
 Ein Luftfahrzeug erfüllt die vorgeschriebenen Voraussetzungen, wenn es ausschliessliches Eigentum ist von:
 
+11
 12
 13
 14
 15
-16
 
 a.
 
@@ -183,7 +199,22 @@ c.
 Ausländern, die in der Schweiz Wohnsitz haben und eine Bewilligung besitzen, längere Zeit in der Schweiz zu bleiben und die das Luftfahrzeug in der
 Regel von der Schweiz aus benutzen;
 
+Fassung gemäss Ziff. I der V vom 14. März 1994, in Kraft seit 1. April 1994
+(AS 1994 735).
+Fassung gemäss Ziff. I der V vom 29. Mai 1996, in Kraft seit 1. Juli 1996
+(AS 1996 1536).
+Aufgehoben durch Ziff. I der V vom 23. Nov. 1994, mit Wirkung seit 1. Jan. 1995
+(AS 1994 3028).
+Fassung gemäss Ziff. I der V vom 14. März 1994, in Kraft seit 1. April 1994
+(AS 1994 735).
+Eine Liste dieser Vereinbarungen kann beim BAZL eingesehen werden.
+
+3
+
+748.01
 d.
+
+Luftfahrt
 
 Handelsgesellschaften oder Genossenschaften, die ihren Sitz in der Schweiz
 haben und in der Schweiz im Handelsregister eingetragen sind;
@@ -200,21 +231,6 @@ Wohnsitz haben und Schweizer Bürger oder Ausländer sind, die auf Grund
 zwischenstaatlicher Vereinbarungen16 Schweizer Bürgern gleichgestellt
 sind.
 
-Fassung gemäss Ziff. I der V vom 29. Mai 1996, in Kraft seit 1. Juli 1996
-(AS 1996 1536).
-Aufgehoben durch Ziff. I der V vom 23. Nov. 1994, mit Wirkung seit 1. Jan. 1995
-(AS 1994 3028).
-Fassung gemäss Ziff. I der V vom 14. März 1994, in Kraft seit 1. April 1994
-(AS 1994 735).
-Eine Liste dieser Vereinbarungen kann beim BAZL eingesehen werden.
-Eine Liste dieser Vereinbarungen kann beim BAZL eingesehen werden.
-
-3
-
-748.01
-
-Luftfahrt
-
 Art. 517
 
 Treuhandschaft
@@ -226,6 +242,12 @@ Anmeldung
 
 1 Ein Luftfahrzeug ist durch den Eigentümer zur Eintragung anzumelden.
 2 Der Anmeldung sind beizulegen:
+
+16
+17
+18
+
+4
 
 a.
 
@@ -262,7 +284,17 @@ dieser Nachweis kann ersetzt werden durch die schriftliche Erklärung
 des nach dem Eintrag im ausländischen Luftfahrzeugbuch Berechtigten,
 dass er der Eintragung des Luftfahrzeuges in das schweizerische Luftfahrzeugregister zustimmt;
 
+Eine Liste dieser Vereinbarungen kann beim BAZL eingesehen werden.
+Fassung gemäss Ziff. I der V vom 14. März 1994, in Kraft seit 1. April 1994
+(AS 1994 735).
+Fassung gemäss Ziff. I der V vom 14. März 1994, in Kraft seit 1. April 1994
+(AS 1994 735).
+
+Luftfahrtverordnung
+
 g.
+
+748.01
 
 für ein gebrauchtes Luftfahrzeug, das aus dem Ausland eingeführt wird, der
 Nachweis des ordnungsgemässen Unterhaltes.
@@ -275,21 +307,8 @@ Inhalt des Eintrages
 1 Der Eintrag im Luftfahrzeugregister enthält mindestens folgende Angaben:
 
 a.
-17
-18
-19
-
-4
 
 Datum der Eintragung;
-Fassung gemäss Ziff. I der V vom 14. März 1994, in Kraft seit 1. April 1994
-(AS 1994 735).
-Fassung gemäss Ziff. I der V vom 14. März 1994, in Kraft seit 1. April 1994
-(AS 1994 735).
-Aufgehoben durch Ziff. I der V vom 14. März 1994, mit Wirkung seit 1. April 1994
-(AS 1994 735).
-
-Luftfahrtverordnung
 
 b.
 
@@ -310,8 +329,6 @@ Werknummer;
 f.
 
 Name und Adresse des Eigentümers.
-
-748.01
 
 2 Name und Adresse des Halters können neben dem Eigentümer eingetragen werden,
 
@@ -345,29 +362,19 @@ a.
 auf Antrag des Eigentümers;
 
 b.22 von Amtes wegen, wenn:
-– eine Voraussetzung zur Eintragung wegfällt;
-– 23 der Nachweis der Zollveranlagung oder der vorübergehenden Zollbefreiung nicht erbracht wird;
-– der Halter eine Gebühr nach der Verordnung vom 25. September
-198924 über die Gebühren des BAZL, welche rechtskräftig festgesetzt
-ist, nicht bezahlt;
-– das Luftfahrzeug zerstört worden ist.
-
+19
 20
 21
 22
-23
-24
 
+Aufgehoben durch Ziff. I der V vom 14. März 1994, mit Wirkung seit 1. April 1994
+(AS 1994 735).
 Aufgehoben durch Ziff. I der V vom 27. Jan. 1988, mit Wirkung seit 1. April 1988
 (AS 1988 534).
 Fassung des zweiten Satzes gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit
 1. Jan. 1995 (AS 1994 3028).
 Fassung gemäss Ziff. I der V vom 24. Okt. 1990, in Kraft seit 1. Dez. 1990
 (AS 1990 1719).
-Fassung gemäss Anhang 4 Ziff. 36 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (AS 2007 1469).
-[AS 1989 2216, 1993 2749, 1995 5219, 1997 2779 Ziff. II 53, 2003 1195, 2005 2695
-Ziff. II 5. AS 2007 5101 Art. 52]. Siehe heute: die V vom 28. Sept. 2007 (SR 748.112.11).
 
 5
 
@@ -375,6 +382,12 @@ Ziff. II 5. AS 2007 5101 Art. 52]. Siehe heute: die V vom 28. Sept. 2007 (SR 748
 
 Luftfahrt
 
+– eine Voraussetzung zur Eintragung wegfällt;
+– 23 der Nachweis der Zollveranlagung oder der vorübergehenden Zollbefreiung nicht erbracht wird;
+– der Halter eine Gebühr nach der Verordnung vom 25. September
+198924 über die Gebühren des BAZL, welche rechtskräftig festgesetzt
+ist, nicht bezahlt;
+– das Luftfahrzeug zerstört worden ist.
 2 Ist das Luftfahrzeug in das Luftfahrzeugbuch aufgenommen, so darf der Eintrag im
 
 Luftfahrzeugregister nicht gelöscht werden, bevor das Luftfahrzeug im Luftfahrzeugbuch gestrichen ist. Die Bordpapiere eines Luftfahrzeuges, dessen Eintrag von
@@ -403,6 +416,15 @@ gelten, soweit nicht gemäss Ziffer 3 des Anhangs zum Abkommen vom 21. Juni
 Gemeinschaft über den Luftverkehr (Luftverkehrsabkommen) eine der folgenden
 EG-Verordnungen in der für die Schweiz jeweils verbindlichen Fassung anwendbar
 ist:
+
+23
+24
+25
+26
+27
+
+6
+
 a.
 
 Verordnung (EG) Nr. 1592/2002;
@@ -414,6 +436,21 @@ Verordnung (EG) Nr. 2042/2003;
 c.
 
 Verordnung (EG) Nr. 1702/2003.
+Fassung gemäss Anhang 4 Ziff. 36 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+[AS 1989 2216, 1993 2749, 1995 5219, 1997 2779 Ziff. II 53, 2003 1195, 2005 2695
+Ziff. II 5. AS 2007 5101 Art. 52]. Siehe heute: die V vom 28. Sept. 2007 (SR 748.112.11).
+Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3607).
+Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3607).
+SR 0.748.127.192.68. Die für die Schweiz jeweils verbindliche Fassung ist im Anhang zu
+diesem Abkommen genannt und kann beim BAZL eingesehen oder bezogen werden.
+Adresse: Bundesamt für Zivilluftfahrt, 3003 Bern (www.bazl.admin.ch).
+
+Luftfahrtverordnung
+
+748.01
 
 Art. 1428
 Art. 15
@@ -423,31 +460,6 @@ Gefahrentragung bei Prüfungen
 1 Für Beschädigungen des Luftfahrzeuges und seiner Ausrüstung bei den Prüfungen
 
 haftet der Bund nach den Bestimmungen des Verantwortlichkeitsgesetzes29.
-
-25
-26
-27
-
-28
-29
-
-6
-
-Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3607).
-Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3607).
-SR 0.748.127.192.68. Die für die Schweiz jeweils verbindliche Fassung ist im Anhang zu
-diesem Abkommen genannt und kann beim BAZL eingesehen oder bezogen werden.
-Adresse: Bundesamt für Zivilluftfahrt, 3003 Bern (www.bazl.admin.ch).
-Aufgehoben durch Ziff. I der V vom 18. Juni 2008, mit Wirkung seit 1. Aug. 2008
-(AS 2008 3607).
-SR 170.32
-
-Luftfahrtverordnung
-
-748.01
-
 2 Der Gesuchsteller kann die Prüfflüge mit Zustimmung des BAZL auf seine Gefahr
 
 durch einen geeigneten Piloten eigener Wahl ausführen lassen.
@@ -476,6 +488,14 @@ Schadstoffzeugnisse32
 
 und Fluggenehmigungen können vom BAZL anerkannt werden, wenn sie ausgestellt
 wurden:33
+
+28
+29
+30
+31
+32
+33
+
 a.
 
 nach den geltenden schweizerischen Bestimmungen;
@@ -491,13 +511,25 @@ nach ausländischen oder internationalen Normen, die den schweizerischen
 Mindestanforderungen wenigstens gleichkommen und vom BAZL anerkannt
 sind.
 
-2 Ausländische Lärm- und Schadstoffzeugnisse können vom BAZL anerkannt werden, wenn sie ausgestellt wurden:
+Aufgehoben durch Ziff. I der V vom 18. Juni 2008, mit Wirkung seit 1. Aug. 2008
+(AS 2008 3607).
+SR 170.32
+Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3607).
+Fassung gemäss Ziff. I der V vom 6. Dez. 1982, in Kraft seit 1. Jan. 1983
+(AS 1982 2277).
+Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3607).
+Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3607).
 
-30
-31
-32
-33
-34
+7
+
+748.01
+
+Luftfahrt
+
+2 Ausländische Lärm- und Schadstoffzeugnisse können vom BAZL anerkannt werden, wenn sie ausgestellt wurden:
 
 a.
 
@@ -507,23 +539,6 @@ gleichkommen; oder
 b.
 
 nach internationalen Normen, die auch für die Schweiz verbindlich sind.34
-
-Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3607).
-Fassung gemäss Ziff. I der V vom 6. Dez. 1982, in Kraft seit 1. Jan. 1983
-(AS 1982 2277).
-Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3607).
-Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3607).
-Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995
-(AS 1994 3028).
-
-7
-
-748.01
-
-Luftfahrt
 
 3 Die Nachprüfung, ob das Luftfahrzeug lufttüchtig ist und die Anforderungen der
 
@@ -539,8 +554,11 @@ a.
 
 es lufttüchtig ist;
 
-b.37 es die Anforderungen der Begrenzung des Lärms und anderer Emissionen
+b.37
+
+es die Anforderungen der Begrenzung des Lärms und anderer Emissionen
 erfüllt;
+
 c.38 die Haftpflichtansprüche von Dritten auf der Erde und von Reisenden im
 vorgeschriebenen Umfang sichergestellt sind;
 d.39 bei einem aus dem Ausland eingeführten Luftfahrzeug nachgewiesen wird,
@@ -552,12 +570,8 @@ zollbefreit ist.
 des eingeschränkten Lufttüchtigkeitszeugnisses oder mit der Fluggenehmigung
 bescheinigt. In diesen Bescheinigungen oder in Anhängen dazu kann das BAZL
 Auflagen, Bedingungen und Beschränkungen für den Betrieb festlegen.41
-4 In besonderen Fällen, namentlich während des Zulassungsverfahrens, stellt das
 
-BAZL eine provisorische Fluggenehmigung aus. Die Haftpflichtansprüche von
-Dritten auf der Erde und von Reisenden müssen in jedem Fall sichergestellt sein.42
-5 …43
-
+34
 35
 36
 37
@@ -565,11 +579,11 @@ Dritten auf der Erde und von Reisenden müssen in jedem Fall sichergestellt sein
 39
 40
 41
-42
-43
 
 8
 
+Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995
+(AS 1994 3028).
 Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 3028).
 Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
@@ -584,16 +598,18 @@ Aufgehoben durch Ziff. I der V vom 23. Nov. 1994, mit Wirkung seit 1. Jan. 1995
 (AS 1994 3028).
 Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
 (AS 2008 3607).
-Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3607).
-Aufgehoben durch Ziff. I der V vom 25. Aug. 1976, mit Wirkung seit 1. Jan. 1977
-(AS 1976 1921).
 
 Luftfahrtverordnung
 
-Art. 1944
-
 748.01
+
+4 In besonderen Fällen, namentlich während des Zulassungsverfahrens, stellt das
+
+BAZL eine provisorische Fluggenehmigung aus. Die Haftpflichtansprüche von
+Dritten auf der Erde und von Reisenden müssen in jedem Fall sichergestellt sein.42
+5 …43
+
+Art. 1944
 
 Gültigkeitsdauer des Lufttüchtigkeitszeugnisses, des
 eingeschränkten Lufttüchtigkeitszeugnisses und
@@ -633,21 +649,20 @@ nach Ablauf der Zollbefreiung die Verzollung nicht nachgewiesen wird.
 
 a.
 
-die erforderliche periodische Überprüfung der Lufttüchtigkeit nicht innerhalb der vorgeschriebenen Frist durchgeführt und bestätigt wird; oder
-
-b.
-
-die Eigentumsverhältnisse unklar sind.49
-
-3 Vorbehalten bleibt der Entzug nach Artikel 92 des Luftfahrtgesetzes.
-
+42
+43
 44
 45
 46
 47
 48
-49
 
+die erforderliche periodische Überprüfung der Lufttüchtigkeit nicht innerhalb der vorgeschriebenen Frist durchgeführt und bestätigt wird; oder
+
+Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3607).
+Aufgehoben durch Ziff. I der V vom 25. Aug. 1976, mit Wirkung seit 1. Jan. 1977
+(AS 1976 1921).
 Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
 (AS 2008 3607).
 Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
@@ -658,16 +673,19 @@ Fassung gemäss Ziff. I der V vom 6. Dez. 1982, in Kraft seit 1. Jan. 1983
 (AS 1982 2277).
 Fassung gemäss Ziff. I der V vom 5. März 1984, in Kraft seit 1. Apr. 1984
 (AS 1984 318).
-Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3607).
 
 9
 
 748.01
-
-16
+b.
 
 Luftfahrt
+
+die Eigentumsverhältnisse unklar sind.49
+
+3 Vorbehalten bleibt der Entzug nach Artikel 92 des Luftfahrtgesetzes.
+
+16
 
 Sonderregeln und andere Massnahmen
 
@@ -698,6 +716,7 @@ Auflagen für die Zulassung und den Betrieb festlegen.
 
 der Klasse E im Bereich von ATS-Strecken eindringen. Die zuständige Flugverkehrsleitstelle kann Ausnahmen bewilligen.
 
+49
 50
 51
 52
@@ -706,6 +725,8 @@ der Klasse E im Bereich von ATS-Strecken eindringen. Die zuständige Flugverkehr
 
 10
 
+Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Aug. 2008
+(AS 2008 3607).
 Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 3028).
 Ausdruck gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Aug. 2007
