@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/510"
 title: "Verordnung vom 26. Juni 2013 über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen (VMD)"
 short: "VMD"
 lang: "de"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/510/20130901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-510-20130901-de-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/510/20141001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-510-20141001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 Berufsqualifikationen von Dienstleistungserbringerinnen
 und -erbringern in reglementierten Berufen
 (VMD)
-vom 26. Juni 2013 (Stand am 1. September 2013)
+vom 26. Juni 2013 (Stand am 1. Oktober 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1 Absatz 3, 2 Absatz 2, 5 Absatz 2, 6 und 7 Absatz 1
@@ -59,6 +59,10 @@ d.
 
 den voraussichtlichen Beginn der Dienstleistungserbringung;
 
+e.
+
+die Angabe, ob ein Versicherungsschutz oder eine andere Art des individuellen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht besteht;
+
 AS 2013 2421
 1
 SR 935.01
@@ -68,14 +72,9 @@ www.sbfi.admin.ch
 1
 
 935.011
+f.
 
 Dienstleistungsgewerbe
-
-e.
-
-die Angabe, ob ein Versicherungsschutz oder eine andere Art des individuellen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht besteht;
-
-f.
 
 die Erklärung, dass gegen sie oder ihn kein Verfahren über den Entzug der
 Bewilligung zur Berufsausübung hängig ist und kein dauerhaftes oder vorübergehendes Berufsausübungsverbot besteht.
@@ -140,6 +139,7 @@ bei einer Änderung der gemeldeten Angaben.
 
 Erneuerung muss eine Bescheinigung gemäss Artikel 3 Absatz 1 Buchstabe b beigelegt werden. Gegebenenfalls sind die weiteren erforderlichen Begleitdokumente
 bezüglich Änderungen der gemeldeten Angaben beizufügen.
+
 2
 
 Meldepflicht und Nachprüfung der Berufsqualifikationen von
@@ -364,12 +364,12 @@ Diese Verordnung tritt am 1. September 2013 in Kraft.
 
 Siehe Fussnote zu Art. 7 Abs. 2.
 
-935.011
-
 Meldepflicht und Nachprüfung der Berufsqualifikationen von
 Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen. V
 
-Anhang 1
+935.011
+
+Anhang 15
 (Art. 1 und 3 Bst. f)
 
 Reglementierte Berufe, die unter die Meldepflicht und die Nachprüfung gemäss BGMD fallen
@@ -380,17 +380,18 @@ Bemerkung
 
 Apotheker/in
 
-Pharmacien/ne
+Pharmacien
 
 Farmacista
 
 Arzneimittel (Hersteller/in,
 Händler/in)
 
-Médicaments (fabricant/e,
-commerçant/e)
+Médicaments (fabricant,
+commerçant)
 
-Medicamenti (fabbricante, commerciante)
+Medicamenti (fabbricante,
+commerciante)
 
 Arzt/Ärztin
 
@@ -403,9 +404,9 @@ Inbegriffen Chiropraktikassistent/in
 
 Chiropraktor/in
 
-Chiropraticien/ne
+Chiropraticien
 
-Chiropratico/a
+Chiropratico
 
 Dentalhygieniker/in
 
@@ -415,7 +416,7 @@ Igienista dentale
 
 Drogerie (Betreiber/in)
 
-Droguerie (exploitant/e)
+Droguerie (exploitant)
 
 Drogheria (gestore)
 
@@ -423,7 +424,7 @@ Drogist/in
 
 Droguiste
 
-Droghiere/a
+Droghiere
 
 Ergotherapeut/in
 
@@ -433,25 +434,29 @@ Ergoterapista
 
 Ernährungsberater/in
 
-Diététicien/ne
+Diététicien
 
 Dietista
 
 Fachmann/frau Gesundheit
 
-Assistant/e en soins et santé
+Assistant en soins et santé
 communautaire
 
-Operatore/trice sociosanitario/a
+Operatore sociosanitario
 
 Hebamme
 (Entbindungshelfer/in)
 
 Sage-femme
 
-Levatrice (ostetrico/a)
+Levatrice (ostetrico)
+
+5
 
 7
+
+Fassung gemäss Ziff. I der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2925).
 
 Inbegriffen Apothekerassistent/in
 
@@ -465,30 +470,29 @@ Bemerkung
 
 Hörgeräte-Akustiker/in
 
-Acousticien/ne
+Acousticien
 
 Audioprotesista
 
 Komplementär- und Alternativmedizin (Therapeut/in)
 
-Médecine alternative et
-complémentaire (thérapeute)
+Médecine alternative et complémentaire (thérapeute)
 
 Medicina alternativa e complementare (terapista in)
 
 Kosmetiker/in
 
-Esthéticien/ne
+Esthéticien
 
 Estetista
 
 Laboratorium (Leiter/in)
 
-Laboratoire médical (directeur/directrice)
+Laboratoire médical (directeur)
 
-Laboratorio (direttore/trice)
+Laboratorio (direttore)
 
-Logopäde/pädin
+Logopäde/Logopädin
 
 Logopédiste
 
@@ -496,24 +500,24 @@ Logopedista
 
 Med. Masseur/in
 
-Masseur/masseuse médicale
+Masseur médical
 
-Massaggiatore/trice medicale
+Massaggiatore medicale
 
 Mütter-, Väter- und
 Stillberater/in
 
-Conseiller/conseillère maternelle,
-paternel/le et pour nourrissons
+Conseiller maternel, paternel
+et pour nourrissons
 
 Consulente per le madri, per i padri
 e per l’allattamento
 
 Optiker/in
 
-Opticien/ne
+Opticien
 
-Ottico/a
+Ottico
 
 Optometrist/in
 
@@ -523,12 +527,12 @@ Optometrista
 
 Orthopädist/in – Bandagist/in
 
-Orthopédiste - bandagiste
+Orthopédiste – bandagiste
 
-Ortopedico/a - brachieraio/a
+Ortopedico – brachieraio
 
-5
 6
+7
 
 8
 
@@ -536,20 +540,20 @@ V des EDI vom 29. Sept. 1995 über Leistungen in der obligatorischen Krankenpfle
 V vom 14. Febr. 2007 über genetische Untersuchungen beim Menschen (SR 810.122.1)
 
 Betrifft namentlich: Akupunktur,
-Atemtherapie, Ayurveda, Bioresonanz, Kunsttherapie, Reflexologie,
-Heileurythmie, Homöopathie, Traditionelle Chinesische Medizin
-(TCM), Traditionelle Europäische
-Naturheilkunde (TEN), Shiatsu.
-Siehe die Auflistung in
+Atemtherapie, Ayurveda, Bioresonanz, Kunsttherapie, Heileurythmie, Homöopathie, Reflexologie,
+Shiatsu, Traditionelle Chinesische
+Medizin (TCM), Traditionelle
+Europäische Naturheilkunde
+(TEN). Siehe die Auflistung in
 www.emr.ch
 Betrifft Laboratorien nach
-Art. 42 ff KLV5 und nach Art. 6
-und 7 GUMV6.
-
-935.011
+Art. 42 ff KLV6 und nach Art. 6
+und 7 GUMV7
 
 Meldepflicht und Nachprüfung der Berufsqualifikationen von
 Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen. V
+
+935.011
 
 Bezeichnung
 
@@ -571,14 +575,14 @@ Pädakustiker/in
 
 Audioprothésiste pédiatrique
 
-Audioprotesista specializzato/a in
-acustica pediatrica
+Audioprotesista specializzato
+in acustica pediatrica
 
 Pflegefachmann/frau
 
-Infirmier/infirmière
+Infirmier
 
-Infermiere/a
+Infermiere
 
 Physiotherapeut/in
 
@@ -590,11 +594,11 @@ Podologe/login
 
 Podologue
 
-Podologo/a
+Podologo
 
 Podologieassistent/in
 
-Assistant/e podologue
+Assistant podologue
 
 Assistente podologo
 
@@ -602,13 +606,13 @@ Psychologe/login
 
 Psychologue
 
-Psicologo/a
+Psicologo
 
 Psychomotoriktherapeut/in
 
 Psychomotricité (thérapeute en)
 
-Psicomotricità (terapeuta della)
+Psicomotricità (terapista)
 
 Psychotherapeut/in
 
@@ -620,11 +624,25 @@ Inbegriffen PsychotherapieAssistent/in
 
 Rettungssanitäter/in
 
-Ambulancier/ière
+Ambulancier
 
-Soccorritore/trice
+Soccorritore
 
 Inbegriffen Leitung eines Rettungssanitäterdienstes und Transportsanitäter/in
+
+Tierarzt/ärztin
+
+Vétérinaire
+
+Veterinario
+
+Inbegriffen Tierarztassistent/in
+
+Tierheilpraktiker/in
+
+Assistant en soins pour animaux
+
+Assistente di cura per animali
 
 9
 
@@ -632,7 +650,7 @@ Umfasst sämtliche psychologischen
 Tätigkeiten im Gesundheitsbereich.
 Darin inbegriffen sind sämtliche
 Therapien der angewandten Psychologie mit kranken Personen oder
-im Rahmen von klinischen Tests.
+im Rahmen von klinischen Tests
 
 935.011
 
@@ -641,16 +659,6 @@ Dienstleistungsgewerbe
 Bezeichnung
 
 Bemerkung
-
-Tierarzt/ärztin
-
-Vétérinaire
-
-Veterinario/a
-
-Tierheilpraktiker/in
-
-Assistant/e en soins pour animaux Assistente di cura per animali
 
 Zahnarzt/ärztin
 
@@ -666,74 +674,63 @@ Protesista dentale
 
 Zahntechniker/in
 
-Technicien/ne dentaire
+Technicien dentaire
 
-Odontotecnico/a
-
-Inbegriffen Tierarztassistent/in
+Odontotecnico
 
 2. Handel und Gewerbe
 Bezeichnung
 
-Bestatter/in (Betriebsleiter/in)
-
 Bemerkung
 
-Pompes funèbres (gérant/e
-d’entreprise)
+Bestatter/in (Betriebsleiter/in)
 
-Pompe funebri (gestore di imprese
-di -)
+Pompes funèbres
+(gérant d’entreprise)
 
-Betäubungsmittel (Händler/in und Stupéfiants (commerçant/e et
-Hersteller/in)
-fabricant/e)
+Pompe funebri
+(gestore di imprese)
 
-Stupefacenti (commerciante e
-fabbricante)
+Betäubungsmittel (Händler/in
+und Hersteller/in)
+
+Stupéfiants (commerçant et
+fabricant)
+
+Stupefacenti (commerciante
+e fabbricante)
 
 Edelmetallprüfer/in
 
-Essayeur/essayeuse du contrôle
+Essayeur du contrôle
 des métaux précieux
 
-Saggiatore/trice del controllo in
-metalli preziosi
+Saggiatore del controllo in metalli
+preziosi
 
 Explosionsgefährliche Stoffe
 (Händler/in und Benutzer/in)
 
-Substances explosibles (comEsplosivi (commerciante e utente)
-merçant/e et utilisateur/utilisatrice)
+Substances explosibles
+(commerçant et utilisateur)
+
+Esplosivi
+(commerciante e utente)
 
 Gastgewerbebetrieb (Leiter/in)
 
-Entreprise dans l’hôtellerie ou la
-restauration (exploitant/e)
+Entreprise dans l’hôtellerie ou
+la restauration (exploitant)
 
-10
-
-Azienda del settore alberghiero o
-della ristorazione (direttrice/direttore)
-
-Beruf im Sicherheitssektor
-
-935.011
-
-Meldepflicht und Nachprüfung der Berufsqualifikationen von
-Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen. V
-
-Bezeichnung
-
-Bemerkung
+Azienda del settore alberghiero
+o della ristorazione (direttore)
 
 Vermittlung von Konsumkrediten Crédit à la consommation
-(Kreditgeber/in, Kreditvermitt(prêteur/prêteuse, courtier,
-ler/in)
-courtière)
+(Kreditgeber/in, Kreditver(prêteur, courtier)
+mittler/in)
 
 Mediazione di crediti al consumo
-(creditore/trice, intermediario/a di
+(creditore, intermediario/a di
 credito)
 
 Waffen (Händler/in und
@@ -741,9 +738,21 @@ Hersteller/in)
 
 Armi (commerciante e fabbricante)
 
-Armes (commerçant/e et fabricant/e)
+10
+
+Armes (commerçant et fabricant)
+
+Die Meldepflicht gilt ausschliesslich für im Kanton Tessin erbrachte
+Dienstleistungen
 
 Beruf im Sicherheitssektor
+
+Beruf im Sicherheitssektor
+
+Meldepflicht und Nachprüfung der Berufsqualifikationen von
+Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen. V
+
+935.011
 
 3. Ernährungswesen
 Bezeichnung
@@ -752,13 +761,18 @@ Bemerkung
 
 Berufsfischer/in
 
-Pêcheur/pêcheuse professionnelle Pescatore/trice professionista
+Pêcheur professionnel
+
+Pescatore professionista
 
 Traiteur/in
 
-Traiteur/e
+Traiteur
 
 Catering (traiteur)
+
+Die Meldepflicht gilt ausschliesslich für in den Kantonen Freiburg
+und Wallis erbrachte Dienstleistungen
 
 4. Forstwirtschaft, Tierversuch, Tierschutz, Landwirtschaft
 Bezeichnung
@@ -767,23 +781,48 @@ Bemerkung
 
 Besamungstechniker/in
 
-Technicien inséminateur/technicienne inséminatrice
+Technicien inséminateur
 
-Tecnico/a di inseminazione
+Tecnico di inseminazione
 
 Hufschmied/in
 
-Maréchal/e-ferrant/e
+Maréchal-ferrant
 
-Maniscalco/a
+Maniscalco
 
 Klauenschneider/in
 
-Pareur/pareuse d’onglons
+Pareur d’onglons
 
-Pareggiatore/trice di unghioni
+Pareggiatore di unghioni
+
+Leiter/in von Versuchstierhaltung Animalerie (responsable)
+
+Direttore del centro di detenzione
+di animali da laboratorio
+
+Pflanzenschutzmittel
+(berufliche/r und gewerbliche/r
+Verwender/in)
+
+Produits phytosanitaires
+(emploi à titre professionnel
+ou commercial)
+
+Prodotti fitosanitari (impiego
+professionale e commerciale)
+
+Tierpfleger/in
+
+Gardien d’animaux
+
+Guardiano di animali
 
 11
+
+Die Meldepflicht gilt ausschliesslich für im Kanton Jura erbrachte
+Dienstleistungen
 
 935.011
 
@@ -793,62 +832,51 @@ Bezeichnung
 
 Bemerkung
 
-Leiter/in von Versuchstierhaltung Animalerie (responsable)
-
-Direttore/trice del centro di detenzione di animali da laboratorio
-
-Pflanzenschutzmittel (berufliche/r Produits phytosanitaires (emploi à Prodotti fitosanitari (impiego pround gewerbliche/r Verwender/in) titre professionnel ou commercial) fessionale e commerciale di)
-Tierpfleger/in
-
-Gardien/ne d’animaux
-
-Guardiano/a di animali
-
 Tiertherapeut/in
 
 Thérapeute pour animaux
 
-Terapeuta per animali
+Terapista per animali
 
 Viehhändler/in
 
-Marchand/e de bétail
+Marchand de bétail
 
 Commerciante di bestiame
 
 Wald-/Forstarbeiter/in
 
-Forestier/forestière
+Forestier
 
-Selvicoltore/trice
+Selvicoltore
 
 Inbegriffen sind namentlich die
-Tierakupunktur, die Tierphysiotherapie oder die Tierosteopathie.
+Tierakupunktur, die Tierphysiotherapie oder die Tierosteopathie
 
 5. Verkehr
 Bezeichnung
 
+Fahrzeugführer/in, der/die
+Transporte mit gefährlichen
+Gütern ausführt
+
 Bemerkung
 
-Fahrzeugführer/in, der/die Transporte mit gefährlichen Gütern
-ausführt
+Conducteur pour matières
+dangereuses
 
-Conducteur/conductrice pour
-matières dangereuses
-
-Conducente che esegue trasporti di
-merci pericolose
+Conducente che esegue trasporti
+di merci pericolose
 
 Flugplatzleiter/in
 
-Chef/fe d’aérodrome
+Chef d’aérodrome
 
 Capo d’aerodromo
 
 Limousinenfahrer/in
 
-Chauffeur/chauffeuse
-(de limousine)
+Chauffeur (de limousine)
 
 Autista (di limousine)
 
@@ -857,38 +885,33 @@ LuftfahrzeugInstandhaltungspersonal
 Entretien des aéronefs (personnel
 préposé à l’entretien)
 
-Manutenzione d’aeromobili (personale di manutenzione)
+Manutenzione d’aeromobili
+(personale di manutenzione)
+
+Taxifahrer/in
+
+Chauffeur de taxi
+
+Tassista
+
+Technischer Leiter/technische
+Leiterin von Seilbahnen
+
+Chef technique des installations
+de transport à câble
+
+Capotecnico delle imprese
+di trasporto a fune
 
 12
 
-935.011
+Die Meldepflicht gilt ausschliesslich für im Kanton Genf erbrachte
+Dienstleistungen
 
 Meldepflicht und Nachprüfung der Berufsqualifikationen von
 Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen. V
 
-Bezeichnung
-
-Bemerkung
-
-Strassentransport (Leiter/in der
-Unternehmung)
-
-Transport par route (directeur/directrice de l’entreprise)
-
-Trasporto su strada (direttore/trice
-dell’impresa)
-
-Taxifahrer/in
-
-Chauffeur/chauffeuse de taxi
-
-Tassista
-
-Technische/r Leiter/in von Seilbahnen
-
-Chef/fe technique des installations Capotecnico/a delle imprese di
-de transport à câble
-trasporto a fune
+935.011
 
 6. Bildungsbereich
 Bezeichnung
@@ -897,41 +920,84 @@ Bemerkung
 
 Berufsberater/in
 
-Conseiller/conseillère en orientation professionnelle
+Conseiller en orientation
+professionnelle
 
-Orientatore/trice professionale
+Orientatore professionale
 
 Berufsbildner/in in Lehrbetrieben
 
-Formateur/formatrice en
-entreprise
+Formateur en entreprise
 
-Formatore/trice attivo/a in aziende
+Formatore attivo in aziende
 di tirocinio
 
 Berufsbildner/in in überbetrieblichen Kursen
 
-Formateur/formatrice en cours
+Formateur en cours
 interentreprises
 
-Formatore/trice attivo/a in corsi
+Formatore attivo in corsi
 interaziendali
 
 Erziehungsberater/in
 
-Conseiller/conseillère d’éducation Consulente in materia di educazione
+Conseiller d’éducation
+
+Consulente in materia
+di educazione
 
 Fahrlehrer/in
 
-Moniteur/monitrice de conduite
+Moniteur de conduite
+
+Maestro conducente
 
 Kindererzieher/in
 
-Educateur/éducatrice de l’enfance Educatore/educatrice dell’infanzia
+Educateur de l’enfance
+
+Educatore dell’infanzia
+
+Lehrperson an einer Musikschule
+(musikpädagogisches Diplom)
+
+Enseignant dans les écoles
+de musique (diplôme
+de pédagogie musicale)
+
+Docente nelle scuole di musica
+(diploma di pedagogia musicale)
+
+Lehrperson der Sekundarstufe I
+
+Enseignant pour le degré
+secondaire I
+
+Docente per il livello secondario I
+
+Lehrperson für die schulische
+Grundbildung und die Berufsmaturität
+
+Enseignant de la formation
+scolaire initiale ou de la maturité
+professionnelle
+
+Docente attivo nella formazione
+scolastica di base e nella preparazione alla maturità professionale
+
+Lehrperson für die Vorschulstufe
+und/oder Primarstufe
+
+Enseignant des degrés préscolaire et primaire ou du degré préscolaire ou du degré primaire
+
+Docente per il livello prescolastico
+ed elementare o per il livello prescolastico o per il livello elementare
 
 13
 
-Maestro/a conducente
+Die Meldepflicht gilt ausschliesslich für im Kanton Bern erbrachte
+Dienstleistungen
 
 935.011
 
@@ -939,123 +1005,108 @@ Dienstleistungsgewerbe
 
 Bezeichnung
 
-Bemerkung
-
-Lehrperson an einer Musikschule
-(musikpädagogisches Diplom)
-
-Enseignant/e dans les écoles de
-musique (diplôme de pédagogie
-musicale)
-
-Docente nelle scuole di musica
-(diploma di pedagogia musicale)
-
-Lehrperson der Sekundarstufe I
-
-Enseignant/e pour le degré secon- Docente per il livello secondario I
-daire I
-
-Lehrperson für die schulische
-Grundbildung und die Berufsmaturität
-
-Enseignant/e de la formation
-scolaire initiale ou de la maturité
-professionnelle
-
-Docente attivo/a nella formazione
-scolastica di base e nella preparazione alla maturità professionale
-
-Lehrperson für die Vorschulstufe
-und/oder Primarstufe
-
-Enseignant/e des degrés préscolaire et primaire ou du degré préscolaire ou du degré primaire
-
-Docente per il livello prescolastico
-ed elementare o per il livello prescolastico o per il livello elementare
-
 Lehrperson für Maturitätsschulen
 
-Enseignant/e pour les écoles de
-maturité
+Bemerkung
+
+Enseignant pour les écoles
+de maturité
 
 Docente per le scuole di maturità
 
-Lehrperson in der höheren Berufs- Enseignant/e chargé/e de la forma- Docente attivo/a nella formazione
-professionale superiore
+Lehrperson in der höheren Berufs- Enseignant chargé de la formation Docente attivo nella formazione
 bildung
-tion professionnelle supérieure
-Logopäde/pädin
+professionnelle supérieure
+professionale superiore
+Logopäde/Logopädin
 
 Logopédiste
 
 Logopedista
 
-Moderator/in von WeiterausbilAnimateur/animatrice de cours de
-dungskursen für die Zulassung von formation complémentaire pour
-l’admission à la circulation
-Personen zum Strassenverkehr
-routière
+Moderator/in von Weiterausbildungskursen für die
+Zulassung von Personen
+zum Strassenverkehr
 
-Animatore/trice di corsi di formazione complementare per
-l’ammissione alla circolazione di
-persone
+Animateur de cours de formation
+complémentaire pour l’admission
+à la circulation routière
+
+Animatore di corsi di formazione
+complementare per l’ammissione
+alla circolazione di persone
 
 Psychomotoriktherapeut/in
 
 Psychomotricité (thérapeute en)
 
-Psicomotricità (terapeuta della)
+Psicomotricità (terapista)
 
-Sonderpädagog/in (Vertiefungsrichtung heilpädagogische Früherziehung)
+Sonderpädagog/in (Vertiefungsrichtung heilpädagogische
+Früherziehung)
 
-Pédagogue spécialisé/e (orientation Docente in pedagogia speciale
-éducation précoce spécialisée)
+Pédagogue spécialisé
+(orientation éducation précoce
+spécialisée)
+
+Docente in pedagogia speciale
 (orientamento educazione pedagogico-curativa precoce)
 
-14
+Sonderpädagog/in
+(Vertiefungsrichtung schulische
+Heilpädagogik)
 
-935.011
+Pédagogue spécialisé
+(orientation enseignement
+spécialisé)
 
-Meldepflicht und Nachprüfung der Berufsqualifikationen von
-Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen. V
-
-Bezeichnung
-
-Bemerkung
-
-Sonderpädagog/in (VertiefungsPédagogue spécialisé/e (orientation Docente in pedagogia speciale
-richtung schulische Heilpädagogik) enseignement spécialisé)
+Docente in pedagogia speciale
 (orientamento pedagogia curativa
 scolastica)
 
 7. Arbeit
 Bezeichnung
 
+Spezialist/in der Arbeitssicherheit Spécialiste de la sécurité
+au travail
+
+14
+
 Bemerkung
 
-Spezialist/in der Arbeitssicherheit Spécialiste de la sécurité au travail Specialista della sicurezza sul
-lavoro
+Specialista della sicurezza
+sul lavoro
+
+Meldepflicht und Nachprüfung der Berufsqualifikationen von
+Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen. V
+
+935.011
 
 8. Finanz, Wirtschaft
 Bezeichnung
 
 Bemerkung
 
+Finanztreuhänder/in
+
+Fiduciaire financier
+
+Fiduciario finanziario
+(inclusa consulenza finanziaria
+e gestione di fortune)
+
+Die Meldepflicht gilt ausschliesslich für im Kanton Tessin erbrachte
+Dienstleistungen
+
 Handelstreuhänder/in
 
 Fiduciaire commercial
 
-Fiduciario commercialista (inclusa
-consulenza fiscale)
+Fiduciario commercialista
+(inclusa consulenza fiscale)
 
-Finanzberater/in
-
-Fiduciaire financier
-
-Fiduciario finanziario (inclusa
-consulenza finanziaria e gestione di
-fortune)
+Die Meldepflicht gilt ausschliesslich für im Kanton Tessin erbrachte
+Dienstleistungen
 
 Immobilientreuhänder/in
 
@@ -1063,11 +1114,8 @@ Fiduciaire immobilier
 
 Fiduciario immobiliare
 
-15
-
-935.011
-
-Dienstleistungsgewerbe
+Die Meldepflicht gilt ausschliesslich für im Kanton Tessin erbrachte
+Dienstleistungen
 
 9. Sportaktivitäten
 Bezeichnung
@@ -1080,25 +1128,27 @@ Guide de montagne
 
 Guida alpina
 
-Betreiber/in einer Bergsteigerschule
+Betreiber/in einer
+Bergsteigerschule
 
-Exploitant/e d’une école de
-varappe
+Exploitant d’une école
+de varappe
 
 Gestore di una scuola di alpinismo
 
 Betreiber/in einer Ski /
 Schneesportschule
 
-Exploitant/e d’une école de
-ski/sports de neige
+Exploitant d’une école de ski/
+sports de neige
 
-Gestore di una scuola di sci/sport
-sulla neve
+Gestore di una scuola di sci/
+sport sulla neve
 
-Betreiber/in eines Wanderleiterbüros
+Betreiber/in eines
+Wanderleiterbüros
 
-Exploitant/e d’un bureau de
+Exploitant d’un bureau de
 randonnées
 
 Gestore di un ufficio per escursioni
@@ -1110,14 +1160,20 @@ Guide de canyoning
 
 Guida di canyoning
 
-Lehrer/in für Flüge und Sprünge Guide de vol et de saut avec
-mit besonderen Geräten und Hilfs- matériel spécial
-mitteln
+15
 
-Guida di volo e paracadutismo
-con mezzi speciali
+Umfasst den Ski-, Snowboard-,
+Langlauf- und Telemarkunterricht
+
+935.011
+
+Dienstleistungsgewerbe
+
+Bezeichnung
 
 Höhlenführer/in
+
+Bemerkung
 
 Guide de spéléologie
 
@@ -1125,9 +1181,19 @@ Guida speleologica
 
 Kletterlehrer/in
 
-Moniteur/trice d’escalade
+Moniteur d’escalade
 
-Istruttore/trice di arrampicata
+Istruttore di arrampicata
+
+Lehrer/in für Flüge und
+Sprünge mit besonderen
+Geräten und Hilfsmitteln
+
+Guide de vol et de saut
+avec matériel spécial
+
+Guida di volo e paracadutismo
+con mezzi speciali
 
 Raftingführer/in
 
@@ -1137,45 +1203,31 @@ Guida di rafting
 
 Schneesportlehrer/in
 
-Professeur/e de sports de neige
+Professeur de sports de neige
 
-Maestro/a di sport sulla neve
+Maestro di sport sulla neve
 
 Tauchlehrer/in
 
-Professeur/e de plongée
+Professeur de plongée
 
-Istruttore/trice subacqueo/a
+Istruttore subacqueo
 
 Wanderleiter/in
 
-Accompagnateur/accompagnatrice Accompagnatore/trice di escursioni
-en montagne (responsable de
-in montagna (guida escursionistica)
-randonnée)
+Accompagnateur en montagne
+(responsable de randonnée)
 
-16
-
-Umfasst den Ski-, Snowboard-,
-Langlauf- und Telemarkunterricht
+Accompagnatore di escursioni in
+montagna (guida escursionistica)
 
 Umfasst den Ski-, Snowboard-,
 Langlauf- und Telemarkunterricht
-
-935.011
-
-Meldepflicht und Nachprüfung der Berufsqualifikationen von
-Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen. V
 
 10. Baubereich
 Bezeichnung
 
 Bemerkung
-
-Arbeiter/in am hängenden Seil
-
-Travailleur/travailleuse sur cordes Lavoratore/trice in sospensione a
-corde portanti
 
 Architekt/in
 
@@ -1185,7 +1237,7 @@ Architetto
 
 Bauingenieur/in
 
-Ingénieur/e civil/e
+Ingénieur civil
 
 Ingegnere civile
 
@@ -1195,46 +1247,70 @@ Machiniste de chantier
 
 Macchinista di cantiere
 
-Bauunternehmer/in, Baumeister/in Entrepreneur/e en bâtiment
+Bauunternehmer/in/Baumeister/in Entrepreneur et spécialiste
+und Bauspezialistbetreiber/in
+opératoire en bâtiment
 
-Impresario/a costruttore/trice
+16
+
+Impresario costruttore e operatore
+specialista nel settore della costruzione
+
+Die Meldepflicht gilt ausschliesslich für im Kanton Tessin erbrachte
+Dienstleistungen
+
+Meldepflicht und Nachprüfung der Berufsqualifikationen von
+Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen. V
+
+935.011
+
+Bezeichnung
+
+Bemerkung
 
 Elektriker/in
 
-Electricien/ne (ouvrier/ouvrière)
+Electricien (ouvrier)
 
 Elettricista
 
+Eingeschränkte Installationsbewilligung gemäss den Art. 13–15 NIV8
+
 Elektro-Installateur/in
 
-Installateur électricien/installatrice Installatore/trice elettricista
-électricienne
+Installateur électricien
+
+Installatore elettricista
 
 Allgemeine Installationsbewilligung gemäss den Art. 7 und 9 NIV
 
 Elektro-Kontrolleur/in
 
-Contrôleur électricien/contrôleuse Controllore elettricista
-électricienne
+Contrôleur électricien
 
-Kontrollbewilligung gemäss Art. 27
-NIV
+Controllore elettricista
+
+Kontrollbewilligung gemäss
+Art. 27 NIV
 
 Ingenieur/in (andere Richtung)
 
-Ingénieur/e (autres orientations)
+Ingénieur (autres orientations)
 
 Ingegnere (altri indirizzi)
 
+Die Meldepflicht gilt ausschliesslich für im Kanton Tessin erbrachte
+Dienstleistungen
+
 Kaminfeger/in
 
-Ramoneur/ramoneuse
+Ramoneur
 
 Spazzacamino
 
 Kranführer/in
 
-Grutier/grutière
+Grutier
 
 Gruista
 
@@ -1248,23 +1324,7 @@ Raumplaner/in
 
 Aménagiste
 
-Pianificatore/trice del territorio
-
-7
-
-17
-
-Niederspannungs-Installationsverordnung vom 7. Nov. 2001 (SR 734.27)
-
-Eingeschränkte Installationsbewilligung gemäss den Art. 13–15 NIV7
-
-935.011
-
-Dienstleistungsgewerbe
-
-Bezeichnung
-
-Bemerkung
+Pianificatore del territorio
 
 Stadtplaner/in
 
@@ -1281,96 +1341,107 @@ Carrellista
 11. Bereich der juristischen Berufe
 Bezeichnung
 
+Handelsagent/in
+8
+
+17
+
 Bemerkung
 
-Handelsagent/in
+Agent d’affaires
 
-Agent/e d’affaires
+Niederspannungs-Installationsverordnung vom 7. Nov. 2001 (SR 734.27)
 
 Agente d’affari
 
+935.011
+
+Dienstleistungsgewerbe
+
+Bezeichnung
+
 Notar/in
+
+Bemerkung
 
 Notaire
 
-Notaio/a
+Notaio
 
 Patentanwalt/anwältin
 
-Conseiller/conseillère en brevets
+Conseiller en brevets
 
 Consulente in brevetti
 
 Rechtsagent/in
 
-Agent/e juridique
+Agent juridique
 
 Agente giuridico
 
-Vereidigte/r Übersetzer/in
+Vereidigter Übersetzer/vereidigte
+Übersetzerin
 
-Traducteur assermenté/traductrice Traduttore/trice giurato/a
-assermentée (traducteur juré/traductrice jurée)
+Traducteur assermenté
+(traducteur juré)
 
-Vertreter/in in Steuer- und Sozial- Représentant/e prof. de parties
-versicherungssachen vor dem
-dans les causes fiscales et assuObergericht
-rances sociales devant le tribunal
+Traduttore giurato
+
+Vertreter/in in Steuer- und
+Sozialversicherungssachen
+vor dem Obergericht
+
+Représentant prof. de parties
+dans les causes fiscales et assurances sociales devant le tribunal
 cantonal
 
-18
+Rappresentante in materia fiscale
+e assicurazione sociale dinanzi
+al tribunale cantonale
 
-Rappresentante in materia fiscale e
-assicurazione sociale dinanzi al
-tribunale cantonale
-
-935.011
-
-Meldepflicht und Nachprüfung der Berufsqualifikationen von
-Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen. V
+Die Meldepflicht gilt ausschliesslich für im Kanton Genf erbrachte
+Dienstleistungen
 
 12. Andere Bereiche
 Bezeichnung
 
+Einrichtungen für Kinder,
+Jugendliche und junge
+Erwachsene (Verantwortliche
+Person, erzieherisch tätiges
+Personal)
+
+18
+
 Bemerkung
 
-Sicherheitspersonal (Angestellte/r Agent/e de sécurité (agent/e ou
-oder Betriebsleiter/in)
-exploitant/e)
-
-Agente di sicurezza (agente o
-responsabile)
-
-Einrichtungen für Kinder, Jugendliche und junge Erwachsene (Verantwortliche Person, erzieherisch
-tätiges Personal)
-
-Etablissement pour enfants, pour Istituti per fanciulli, adolescenti e
-adolescents ou pour jeunes adultes giovani adulti (direttore/trice e
-(directeur/directrice et personne
-personale che esplica un’attività
+Etablissement pour enfants,
+pour adolescents ou pour jeunes
+adultes (directeur et personne
 chargée de tâches éducatives)
-pedagogica)
 (établissement d’éducation)
+
+Istituti per fanciulli, adolescenti e
+giovani adulti (direttore e personale
+che esplica un’attività pedagogica)
+
+Meldepflicht und Nachprüfung der Berufsqualifikationen von
+Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen. V
+
+935.011
+
+Bezeichnung
+
+Bemerkung
 
 Ionisierende Strahlen (Personen,
 die mit ionisierenden Strahlen
 umgehen)
 
 Rayonnements ionisants
-(personnes qui manipulent des
-rayons ionisants)
-
-Patentierte/r Ingenieur-Geometer/in Ingénieur/e géomètre breveté/e
-
-8
-9
-
-19
-
-Strahlenschutzgesetz vom 22. März 1991 (SR 814.50)
-V vom 18. Nov. 1992 über die amtliche Vermessung (SR 211.432.2)
-
-Beruf im Sicherheitssektor
+(personnes qui manipulent
+des rayons ionisants)
 
 Radiazioni ionizzanti (persone che
 operano con radiazioni ionizzanti)
@@ -1379,73 +1450,73 @@ Deckt den Umgang mit radioaktiven Stoffen und mit Anlagen,
 Apparaten und Gegenständen, die
 radioaktive Stoffe enthalten oder
 ionisierende Strahlen aussenden
-können, im Sinne von Art. 2 StSG8.
+können, im Sinne von Art. 2 StSG9
 
-Ingegnere geometra patentato/a
+Patentierter IngenieurGeometer/patentierte IngenieurGeometerin
+
+Ingénieur géomètre breveté
+
+Ingegnere geometra patentato
 
 Inbegriffen sind: Unterzeichnung
 von Mutationsurkunden (Art. 25
-VAV9), Beglaubigung von Auszügen der amtlichen Vermessung
+VAV10), Beglaubigung von Auszügen der amtlichen Vermessung
 (Art. 37 VAV) und Leitung von
 Arbeiten im Bereich gewisser
-Informationsebenen (Art. 44 VAV).
-
-935.011
-
-Dienstleistungsgewerbe
-
-Bezeichnung
-
-Bemerkung
+Informationsebenen (Art. 44 VAV)
 
 Personal von Kernanlagen
 
 Personnel des centrales nucléaires Personale degli impianti nucleari
 
-Betrifft die Funktionen der
-VAPK10.
+Betrifft die Funktionen der VAPK11
 
 Privatdetektiv/in
 
 Détective privé
 
-Investigatore/trice privato/a
+Investigatore privato
 
-Beruf im Sicherheitssektor.
+Beruf im Sicherheitssektor
+
+Sicherheitspersonal (Angestellte/r Agent de sécurité
+oder Betriebsleiter/in)
+(agent ou exploitant)
+
+Agente di sicurezza
+(agente o responsabile)
+
+Beruf im Sicherheitssektor
 
 Sozialarbeiter/in
 
-Travailleur social/travailleuse
-sociale
+Lavoratore sociale
 
-Lavoratore/trice sociale
-
+9
 10
+11
 
-20
+19
 
+Travailleur social
+
+Strahlenschutzgesetz vom 22. März 1991 (SR 814.50)
+V vom 18. Nov. 1992 über die amtliche Vermessung (SR 211.432.2)
 V vom 9. Juni 2006 über die Anforderungen an das Personal von Kernanlagen (SR 732.143.1)
 
-Meldepflicht und Nachprüfung der Berufsqualifikationen von
-Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen. V
-
 935.011
+
+Dienstleistungsgewerbe
 
 Anhang 2
 (Art. 17)
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…11
+…12
 
-11
+12
+
+20
 
 Die Änderungen können unter AS 2013 2421 konsultiert werden.
-
-21
-
-935.011
-
-22
-
-Dienstleistungsgewerbe
