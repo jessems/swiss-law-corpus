@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 10"
 title: "Loi sur la profession d’avocat"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/174825/fr"
+version: "2014-10-01"
+source: "https://www.lexfind.ch/tolv/174826/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31362"
 format: "pdf"
 ---
@@ -59,11 +59,14 @@ Art. 8A (3) Permanence
 1 A défaut de volontaires en nombre suffisant, les avocats inscrits au registre cantonal peuvent être tenus d’assurer un service de permanence, destiné à offrir aux personnes prévenues
 d’une infraction grave, arrêtées provisoirement par la police et qui en font la demande, la possibilité d’être assistées d’un défenseur (art. 159, 217 à 219 du code de procédure pénale
 suisse, du 5 octobre 2007).(8)
-2 L’avocat de permanence peut se faire remplacer par un avocat stagiaire placé sous sa responsabilité. L’article 33 s’applique. (8)
-3 La commission du barreau organise la permanence. Par convention, elle peut déléguer cette tâche à une ou plusieurs organisations professionnelles d'avocats ayant leur siège dans
-le canton de Genève; elle en conserve alors la surveillance.
-4 La commission du barreau édicte par voie de directive la liste des infractions graves au sens de l’alinéa 1, après consultation du Ministère public et des organisations professionnelles
-d’avocats. Elle est publiée au recueil systématique de la législation genevoise. (8)
+2 Dans le cadre de cette permanence, les avocats inscrits au registre cantonal peuvent également être tenus d’assister les personnes prévenues entendues pour la première fois par le
+Ministère public, le Tribunal des mesures de contrainte ou le Tribunal des mineurs, dans les situations prévues par l’article 130 du code de procédure pénale suisse, du 5 octobre 2007,
+et par l’article 24 de la loi fédérale sur la procédure pénale applicable aux mineurs, du 20 mars 2009.(11)
+3 L’avocat de permanence peut se faire remplacer par un avocat stagiaire placé sous sa responsabilité. L’article 33 s’applique. (11)
+4 La commission du barreau organise la permanence. Par convention, elle peut déléguer cette tâche à une ou plusieurs organisations professionnelles d'avocats ayant leur siège dans
+le canton de Genève; elle en conserve alors la surveillance.(11)
+5 La commission du barreau édicte par voie de directive la liste des infractions graves au sens de l’alinéa 1, après consultation du Ministère public et des organisations professionnelles
+d’avocats. Elle est publiée au recueil systématique de la législation genevoise. (11)
 Art. 9 Suppléance
 1 En cas d’empêchement majeur, d’absence prolongée, de maladie grave ou de décès, ainsi qu’en cas d’interdiction, temporaire ou définitive, de pratiquer, la sauvegarde des intérêts
 des clients doit être confiée à un autre avocat inscrit au registre cantonal, qui est désigné par l’avocat intéressé avec l’accord du président de la commission du barreau ou, à défaut, par
@@ -88,10 +91,10 @@ celle-ci. Cette obligation n’est pas limitée dans le temps et est applicable 
 peut demander que sa requête soit soumise à la commission plénière qui statue par une décision non susceptible d’un recours. Dans ce dernier cas, les membres du bureau participent
 également à la délibération.
 4 L’autorisation n’est délivrée que si la révélation est indispensable à la protection d’intérêts supérieurs publics ou privés.
+
 Art. 13 Confidentialité des échanges transactionnels entre avocats
 Conformément aux us et coutumes de la profession d’avocat :
 a) nul ne peut se prévaloir d’échanges confidentiels;
-
 b) sont confidentiels les échanges désignés comme tels par la mention « sous les réserves d’usage » ou ceux qui se rapportent à des propositions transactionnelles;
 c) la confidentialité est levée soit d’entente entre les parties, soit lorsqu’un accord complet a été trouvé entre elles.
 
@@ -142,7 +145,7 @@ représentation en justice en Suisse de manière permanente sous leur titre d’
 barreau.
 2 L’article 21, alinéa 2, est applicable par analogie.
 Art. 23 Avocats étrangers non membres de l’UE ou de l’AELE
-1 Le département de la sécurité et de l’économie (11) (ci-après : département) peut autoriser un avocat d'un Etat non membre de l'Union européenne ou de l'Association européenne de
+1 Le département de la sécurité et de l’économie (12) (ci-après : département) peut autoriser un avocat d'un Etat non membre de l'Union européenne ou de l'Association européenne de
 libre échange à assister une partie devant les tribunaux du canton.(4) L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur présentation d’une attestation délivrée
 par l’autorité compétente du pays dans lequel cet avocat exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature que celle
 devant laquelle il désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le cas échéant, être appelé à justifier de sa connaissance de la langue française. La
@@ -172,10 +175,10 @@ droit suisse, ces derniers ayant été délivrés par une université suisse et 
 Art. 26(2) Conditions d'admission au stage
 1 Pour être admis au stage, il faut remplir les conditions prévues à l'article 25 et être au bénéfice d'un engagement auprès d'un maître de stage.
 2 Avant de commencer son stage, l'avocat stagiaire doit prêter serment devant le Conseil d'Etat et demander son inscription au registre des avocats stagiaires.
+
 Art. 27(2) Serment professionnel
 Avant de requérir son inscription au registre des avocats stagiaires, la personne qui remplit les conditions de l'article 26, alinéa 1, prête devant le Conseil d'Etat le serment suivant :
 « Je jure ou je promets solennellement :
-
 d'exercer ma profession dans le respect des lois et des usages professionnels avec honneur, dignité, conscience, indépendance et humanité;
 de ne jamais m'écarter du respect dû aux tribunaux et aux autorités;
 de n'employer sciemment, pour soutenir les causes qui me seront confiées, aucun moyen contraire à la vérité, de ne pas chercher à tromper les juges par aucun artifice, ni par
@@ -215,7 +218,7 @@ présentées lors de la session qui suit immédiatement la fin des enseignements
 Art. 30A(2) Ecole d'avocature
 1 La formation approfondie et l'examen y relatif sont organisés par une Ecole d'avocature, rattachée à la faculté de droit de l'Université de Genève.
 2 Le conseil de l'Ecole d'avocature est composé de représentants de la faculté de droit, du département de l'instruction publique, de la culture et du sport (9), du département de la
-sécurité et de l’économie(11), du pouvoir judiciaire, ainsi que d'avocats inscrits au registre cantonal.
+sécurité et de l’économie(12), du pouvoir judiciaire, ainsi que d'avocats inscrits au registre cantonal.
 3 La taxe d'inscription à l'Ecole d'avocature, dont le montant ne peut être supérieur à 3 500 F par semestre et par étudiant, est fixée par le Conseil d'Etat, sur proposition de l'Ecole.
 4 L’Ecole d’avocature peut accorder un prêt ou une exonération de taxe, totale ou partielle, aux étudiants en situation financière particulièrement difficile qui poursuivent normalement
 leurs études. Le règlement d’application de la présente loi fixe les conditions et modalités d’exonération.
@@ -255,6 +258,7 @@ Art. 33B(2) Délai pour réussir l'examen final
 commission du barreau statue à ce sujet.
 Art. 33C(2) Brevet
 Le brevet d’avocat est délivré par le Conseil d’Etat au requérant qui remplit les conditions de l'article 24.
+
 Art. 33D(2) Epreuve d'aptitude et entretien de vérification des compétences professionnelles
 La commission d'examens mentionnée à l'article 33A, alinéa 2, est également compétente pour faire passer l’épreuve d’aptitude et l’entretien de vérification des compétences
 professionnelles des avocats des Etats membres de l’Union européenne ou de l’Association européenne de libre échange désirant être inscrits au registre cantonal.
@@ -285,9 +289,8 @@ Si les parties acceptent de transiger, la commission dresse un procès-verbal d�
 Art. 40(8) Arbitrage
 Si les parties en ont convenu ou le requièrent, les membres de la commission se constituent en tribunal arbitral et statuent sur l’existence et le montant de la créance.
 Art. 41(8)
-Art. 41A(3) Garantie de l’indemnisation du défenseur de permanence
-1 L’article 41 s’applique par analogie au défenseur intervenant dans le cadre de la permanence visée à l’article 8A.
-2 La part de l’indemnité versée au titre des honoraires est majorée de 50%.
+Art. 41A(11) Garantie de l’indemnisation du défenseur de permanence
+L’Etat garantit à l’avocat intervenant dans le cadre de la permanence visée à l’article 8A une indemnité pour ses honoraires basée sur le tarif de l’assistance juridique majoré de 50%.
 
 Chapitre VI Discipline
 Art. 42 Compétence
@@ -333,7 +336,6 @@ a) celui qui aura contrevenu aux prescriptions protégeant le port du titre d'av
 b) celui qui aura exercé la profession d'avocat en contrevenant à l'obligation d'être inscrit au tableau.
 
 Chapitre IX Dispositions d’exécution, droit transitoire et entrée en vigueur
-
 Art. 52 Règlement d’exécution
 Le Conseil d’Etat édicte les dispositions réglementaires nécessaires à l’exécution de la présente loi.
 Art. 53 Clause abrogatoire
@@ -414,9 +416,9 @@ Liste des infractions devant être considérées comme graves au sens de l’art
 44. Art. 191 (actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance)
 45. Art. 192 (actes d’ordre sexuel avec des personnes hospitalisées, détenues ou prévenues)
 46. Art. 193 (abus de la détresse)
+
 47. Art. 195 (encouragement à la prostitution)
 48. Art. 221 al. 1 (incendie intentionnel)
-
 49. Art. 221 al. 2 (incendie intentionnel avec mise en danger de la vie ou l’intégrité corporelle des personnes)
 50. Art. 223 ch. 1 al. 1 (explosion)
 51. Art. 224 al. 1 (emploi avec dessein délictueux d’explosifs ou de gaz toxiques)
@@ -503,10 +505,14 @@ Entrée en vigueur
 
 03.09.2012
 13.12.2012
-15.05.2014
+28.03.2014
 
 03.09.2012
 01.01.2013
+01.10.2014
+
+15.05.2014
+
 15.05.2014
 
 Modifications :
@@ -524,4 +530,6 @@ n.t. : 8A/1, 8A/2, 33/1, 34, 36, 37, 39, 40;
 a. : 33/2, 38, 41
 9. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2)
 10. n. : ch. 94 (liste des infractions)
-11. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2)
+11. n. : (d. : 8A/2-4 >> 8A/3-5) 8A/2;
+n.t. : 41A
+12. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2)
