@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/746"
 title: "Ordonnance du DDPS du 9 décembre 2003 sur le personnel militaire (O pers mil)"
 short: "O pers mil"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20120101-fr-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20141001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le personnel militaire
 172.220.111.310.2
 
 (O pers mil)
-du 9 décembre 2003 (Etat le 1er janvier 2012)
+du 9 décembre 2003 (Etat le 1er octobre 2014)
 
 Le Département fédéral de la défense, de la protection de la population et des sports
 (DDPS),
@@ -76,7 +76,7 @@ RS 510.10
 
 172.220.111.310.2
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 2 Elle ne s’applique pas:
 
@@ -235,7 +235,7 @@ RS 412.10
 
 172.220.111.310.2
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Section 2
 
@@ -259,7 +259,7 @@ ont réussi l’examen d’aptitude pour sous-officiers de carrière;
 
 d.12
 
-revêtent un grade de sous-officier;
+sont sous-officiers supérieurs de l’armée suisse;
 
 e.
 
@@ -323,7 +323,8 @@ f.
 jouissent d’une réputation irréprochable;
 
 RS 412.10
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 déc. 2006 (RO 2006 5273).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 28 août 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2813).
 RS 412.10
 
 Personnel militaire
@@ -416,7 +417,7 @@ RS 412.10
 172.220.111.310.2
 f.
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 ont passé avec succès l’examen d’aptitude pour militaires contractuels.
 
@@ -534,7 +535,7 @@ ou dans des organisations internationales ou par un diplôme postgrade.
 
 21
 
-Introduit par le ch. I de l’O du DDPS du 5 juillet 2005 (RO 2005 2693). Nouvelle teneur
+Introduit par le ch. I de l’O du DDPS du 5 juil. 2005 (RO 2005 2693). Nouvelle teneur
 selon le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le 1er fév. 2011
 (RO 2011 271).
 
@@ -544,7 +545,7 @@ selon le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le 1er fév.
 
 Chapitre 4
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Engagements, transferts et domicile
 
@@ -600,9 +601,11 @@ qu’avec l’assentiment du secrétariat général du DDPS.
 
 8
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juillet 2005 (RO 2005 2693).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juil. 2005, en vigueur depuis le 15
+juin 2005 (RO 2005 2693).
 RS 172.220.111.9
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 déc. 2006 (RO 2006 5273).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 déc. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5273).
 Nouvelle teneur selon le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le
 1er fév. 2011 (RO 2011 271).
 Nouvelle teneur selon le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le
@@ -610,19 +613,9 @@ Nouvelle teneur selon le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur dep
 
 Personnel militaire
 
-Art. 18
-
 172.220.111.310.2
 
-Domicile
-
-1 En
-
-règle générale, les officiers de carrière et les sous-officiers de carrière, à
-l’exception des candidats, doivent élire domicile à une heure de voyage au plus du
-lieu de travail.
-
-2 Dans des cas dûment motivés, l’autorité compétente peut autoriser des exceptions.
+Art. 1827
 
 Chapitre 5
 
@@ -630,56 +623,93 @@ Temps de travail et heures supplémentaires
 
 (art. 64 ss OPers)
 
-Art. 19
+Art. 1928
 
 Militaires de carrière
 
 1 Le temps de travail des officiers de carrière, officiers généraux compris, et des
 
-sous-officiers de carrière est régi par les besoins du service.
-2 Lors d’une surcharge temporaire exceptionnelle de travail, une compensation doit
+sous-officiers de carrière est régi par les besoins du service. Il est effectué comme
+activité à plein temps.
+2 Sur demande, le chef de l’armée peut autoriser un engagement à temps partiel pour
+
+les officiers de carrière, officiers généraux compris, et les sous-officiers de carrière,
+dans la mesure où cela ne nuit pas à l’exercice de leur fonction et à leur engagement
+selon les besoins du service.
+3 Sur demande, le chef de l’armée autorise, en vertu de l’art. 60a OPers, une réduction du taux d’occupation des officiers de carrière, officiers généraux compris, des
+sous-officiers de carrière et des candidats, suite à la naissance ou à l’adoption d’un
+enfant, dans la mesure où cela ne nuit pas à l’exercice de leur fonction et à leur
+engagement selon les besoins du service.
+4 L’autorisation d’exercer partiellement une occupation s’éteint en cas de change-
+
+ment de fonction et doit faire l’objet d’une nouvelle demande.
+5 En cas de surcharge temporaire exceptionnelle de travail, une compensation doit
 
 être accordée sous forme de temps libre.
-3 Le travail le dimanche et les jours fériés reconnu comme fériés dans toute la Suisse
+6 Le travail le dimanche et les jours fériés, au sens de l’art. 66, al. 2, OPers, est
 
-est compensé par du temps libre.
-4 Le temps de travail des officiers de carrière spécialistes, des sous-officiers de car-
+compensé par du temps libre.
+7 Le temps de travail des officiers de carrière spécialistes, des sous-officiers de
 
-rière spécialistes et des soldats de carrière est régi par le droit du personnel de la
+carrière spécialistes et des soldats de carrière est régi par le droit du personnel de la
 Confédération.
-Art. 2027
+Art. 2029
 
 Militaires contractuels
 
-1 Le temps de travail hebdomadaire des militaires contractuels est régi par le besoin.
+1 Le
 
-Il comprend 45 heures en moyenne annuelle.
-2 Le temps de travail hebdomadaire qui dépasse 41 heures donne lieu à une semaine
+temps de travail hebdomadaire des militaires contractuels est régi par les
+besoins du service et est effectué sur la base de l’horaire à l’année, au sens de
+l’art. 64, al. 4bis, OPers. Il comprend 45 heures en moyenne annuelle et est, en principe, effectué comme activité à plein temps.
+2 Sur demande, les subordonnés directs du chef de l’armée peuvent autoriser un
 
-de compensation par année civile.
-3 Les heures de travail effectuées en sus du temps de travail hebdomadaire de 45 heu-
-
-res peuvent être reconnues comme heures supplémentaires. Les heures supplémentaires doivent être compensées par des congés d’une durée correspondante.
-4 Un total de 50 heures au maximum peut être reporté sur l’année civile suivante au
-
-titre des heures supplémentaires. Les heures effectuées en sus sont perdues sans
-donner droit à un dédommagement.
-5 Lorsque les rapports de travail prennent fin, les heures supplémentaires peuvent
-
-être payées au comptant sur la base de 100 % du salaire converti en salaire horaire.
+engagement à temps partiel pour les militaires contractuels, dans la mesure où cela
 
 27
+28
+29
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6109).
+Abrogé par le ch. I de l’O du DDPS du 28 août 2014, avec effet au 1er oct. 2014
+(RO 2014 2813).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 28 août 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2813).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 28 août 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2813).
 
 9
 
 172.220.111.310.2
 
-Chapitre 6
+Conseil fédéral et administration fédérale
 
-Personnel fédéral
+ne nuit pas à l’exercice de leur fonction et à leur engagement selon les besoins du
+service.
+3 Sur demande, les subordonnés directs du chef de l’armée autorisent, en vertu de
+
+l’art. 60a OPers, une réduction du taux d’occupation des militaires contractuels,
+suite à la naissance ou à l’adoption d’un enfant, dans la mesure où cela ne nuit pas à
+l’exercice de leur fonction et à leur engagement selon les besoins du service.
+4 L’autorisation d’exercer partiellement une occupation s’éteint en cas de change-
+
+ment de fonction et doit faire l’objet d’une nouvelle demande.
+5 Au besoin, il peut être ordonné de travailler les fins de semaine, les jours fériés, au
+
+sens de l’art. 66, al. 2, OPers, les soirs et de nuit. En pareil cas, le temps de travail
+quotidien ne doit pas excéder 16 heures.
+6 Les
+
+heures de travail effectuées en sus du temps de travail hebdomadaire de
+45 heures peuvent être reconnues comme heures supplémentaires. Les heures supplémentaires doivent être compensées par des congés d’une durée équivalente.
+
+7 Un total de 50 heures au maximum peut être reporté sur l’année civile suivante au
+
+titre d’heures supplémentaires. Les heures effectuées en sus sont perdues sans donner droit à un dédommagement.
+8 Lorsque les rapports de travail prennent fin, les heures supplémentaires peuvent
+
+être payées au comptant sur la base de 100 % du salaire converti en salaire horaire.
+
+Chapitre 6
 
 Vacances
 
@@ -696,7 +726,13 @@ tenant compte de ses souhaits.
 au moins 2 semaines de vacances pendant les vacances scolaires.
 4 Les candidats prennent leurs vacances selon les contraintes de leur école.
 
+10
+
+Personnel militaire
+
 Chapitre 7
+
+172.220.111.310.2
 
 Remboursement des frais
 
@@ -711,44 +747,68 @@ Art. 22
 Indemnités versées pour l’occupation d’un logement au lieu
 de travail
 
-1 Les officiers de carrière, officiers généraux compris, et les sous-officiers de car-
+1 Les officiers de carrière, officiers généraux compris, les sous-officiers de carrière
 
-rière qui ont leur ménage ailleurs qu’au lieu de travail ont droit à une indemnité s’ils
-logent au lieu de travail ou à proximité immédiate lorsqu’il n’est pas raisonnable ni
-indiqué, pour des raisons de service, qu’ils retournent à leur domicile.
-2 Lorsque le domicile est situé à l’intérieur des limites fixées à l’art. 18, al. 1, il n’y a
-
-en règle générale pas de droit à une indemnité selon l’al. 1. Celui qui conserve son
-domicile hors de ces limites lors de l’affectation du premier lieu de travail après
-l’instruction de base ou qui quitte l’arrondissement prescrit pour des motifs personnels n’a pas droit à cette indemnité.
+et les candidats dont le domicile est situé en dehors d’un périmètre d’une heure de
+trajet par rapport à leur lieu de travail ont droit à une indemnité s’ils logent au lieu
+de travail ou à proximité immédiate.30
+2 …31
 3 En cas d’absence pour cause de déplacement professionnel, de vacances, de service
 
 militaire, de maladie ou d’accident, le logement inoccupé selon l’al. 1 est indemnisé
 pendant trois mois au plus s’il est réservé et qu’il doit être payé.
-4 Après l’affectation à un nouveau lieu de travail, à l’exception du premier lieu de
-travail qui suit l’instruction de base, les personnes mentionnées à l’al. 1 ont droit à
-une indemnité supplémentaire pendant six ans au plus. 28
+4 Les personnes autorisées visées à l’al. 1 qui prennent un logement, à l’exception
+
+des nuitées à l’hôtel, dans un motel ou en pension, ont droit en outre à une indemnité
+pour l’entretien dudit logement.32
 5 Le montant de l’indemnité est fixé dans l’appendice 1.
-6 Les candidats n’ont droit qu’à l’indemnité mentionnée à l’al. 1.
+6 …33
 
-28
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le
-1er fév. 2011 (RO 2011 271).
-
-Personnel militaire
-
-Art. 23
-
-172.220.111.310.2
+Art. 22a34
 
 Logement en caserne ou dans d’autres bâtiments de la Confédération
+au lieu de travail
 
-1 Les officiers de carrière, officiers généraux compris, et les sous-officiers de car-
+1 Les officiers de carrière, officiers généraux compris, les sous-officiers de carrière
 
-rière ont le droit de loger dans des casernes ou dans d’autres bâtiments de la Confédération si le service l’exige et pour autant qu’il y ait de la place.
+et les candidats dont le domicile est situé en dehors d’un périmètre d’une heure de
+trajet par rapport à leur lieu de travail ont le droit de loger à demeure dans des casernes ou dans d’autres bâtiments de la Confédération sis au lieu de travail ou à proximité immédiate, pour autant qu’il y ait de la place.
+2 Ils ont droit à une indemnité de repas aux conditions fixées dans l’appendice 1
+
+pour chaque nuitée dans ce logement.
+
+30
+31
+32
+33
+34
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 28 août 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2813).
+Abrogé par le ch. I de l’O du DDPS du 28 août 2014, avec effet au 1er oct. 2014
+(RO 2014 2813).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 28 août 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2813).
+Abrogé par le ch. I de l’O du DDPS du 28 août 2014, avec effet au 1er oct. 2014
+(RO 2014 2813).
+Introduit par le ch. I de l’O du DDPS du 28 août 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2813).
+
+11
+
+172.220.111.310.2
+Art. 23
+
+Conseil fédéral et administration fédérale
+
+Logement en caserne ou dans d’autres bâtiments de la Confédération
+lors de voyages de service35
+
+1 Les officiers de carrière, officiers généraux compris, les sous-officiers de carrière
+
+et les candidats ont le droit, lors de leurs voyages de service, de loger dans des
+casernes ou dans d’autres bâtiments de la Confédération si le service l’exige et pour
+autant qu’il y ait de la place.36
 2 Une indemnité selon l’appendice 1 est versée pour le logement en caserne et dans
 
 d’autres bâtiments de la Confédération.
@@ -758,14 +818,15 @@ Indemnité de repas pour travail de nuit
 
 Les officiers de carrière, officiers généraux compris, et les sous-officiers de carrière
 ont droit à une indemnité de repas aux conditions fixées dans l’appendice 1 lorsqu’ils sont en service commandé dans une école ou dans un cours au moins trois
-heures entre 20 h 00 et 06 h 30.29
-Art. 24a30
+heures entre 20 h 00 et 06 h 30.37
+Art. 24a38
 
 Indemnité de repas en cas de travail tôt le matin ou tard le soir
+sur le lieu de travail
 
 Les officiers de carrière, officiers généraux compris, et les sous-officiers de carrière
 ont droit à une indemnité de repas aux conditions fixées dans l’appendice 1 lorsqu’ils sont en service commandé dans une école, un cours ou un stage avant 05 h 30
-ou après 20 h 30. Les aspirants n’ont droit à aucune indemnité.
+ou après 20 h 30 sur le lieu de travail. Les candidats n’ont droit à aucune indemnité.
 Art. 25
 
 Trajets entre le lieu de domicile, le lieu de travail et le lieu
@@ -783,30 +844,38 @@ enfants de moins de 18 ans.
 3 Quiconque
 
 reçoit une indemnité de logement au lieu de travail n’a droit par
-semaine, en sus des trajets en fin de semaine, qu’à un déplacement de service supplémentaire au domicile ou à un voyage payé pour son conjoint, ou sa compagne ou
-son compagnon, et ses enfants de moins de 18 ans.
+semaine, en sus des trajets en fin de semaine, qu’à un déplacement de service sup-
 
+35
+36
+37
+38
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 28 août 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2813).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 28 août 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2813).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6631).
+Introduit par le ch. I de l’O du DDPS du 6 déc. 2007 (RO 2007 6631). Nouvelle teneur
+selon le ch. I de l’O du DDPS du 28 août 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2813).
+
+Personnel militaire
+
+172.220.111.310.2
+
+plémentaire au domicile ou à un voyage payé pour son conjoint, ou sa compagne ou
+son compagnon, et ses enfants de moins de 18 ans.
 4 Les candidats officier de carrière, les candidats sous-officier de carrière et les sous-
 
 officiers de carrière du groupe d’engagement 1 peuvent utiliser la 1re classe des
 transports publics pour les trajets effectués entre leur lieu de travail et leur lieu
 d’engagement, ainsi qu’entre leurs lieux d’engagement. Demeurent réservées les
-dispositions de l’art. 35, al. 4.31
-29
-30
-31
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 2007 (RO 2007 6631).
-Introduit par le ch. I de l’O du DDPS du 6 déc. 2007 (RO 2007 6631).
-Introduit par le ch. I de l’O du DDPS du 6 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6109).
-
-11
-
-172.220.111.310.2
+dispositions de l’art. 35, al. 4.39
 Art. 26
-
-Personnel fédéral
 
 Indemnités pour l’utilisation de véhicules à moteur privés des
 officiers de carrière du personnel navigant des Forces aériennes
@@ -834,30 +903,35 @@ de la Confédération si le service l’exige et pour autant qu’il y ait de la
 les soldats de carrière ont droit à une indemnité de repas aux conditions fixées dans
 l’appendice 1 lorsqu’ils sont en service commandé dans une école, un cours ou un
 stage avant 05 h 30 ou après 20 h 30. Aucune indemnité n’est accordée pendant
-l’instruction de base.32
+l’instruction de base.40
 2ter Les officiers de carrière spécialistes et les sous-officiers supérieurs de carrière
 
 spécialistes peuvent utiliser la 1re classe des transports publics pour les trajets effectués entre leur lieu de travail et leur lieu d’engagement, ainsi qu’entre leurs lieux
-d’engagement.33
+d’engagement.41
+
+39
+40
+41
+
+Introduit par le ch. I de l’O du DDPS du 6 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6109).
+Introduit par le ch. I de l’O du DDPS du 6 déc. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6631).
+Introduit par le ch. I de l’O du DDPS du 6 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6109).
+
+13
+
+172.220.111.310.2
+
+Conseil fédéral et administration fédérale
+
 2 Une indemnité selon l’appendice 1 est versée pour le logement en caserne et dans
 
 d’autres bâtiments de la Confédération.
 3 Les autres indemnités pour la couverture des frais sont régies par l’OPers.
 
-32
-33
-
-12
-
-Introduit par le ch. I de l’O du DDPS du 6 déc. 2007 (RO 2007 6631).
-Introduit par le ch. I de l’O du DDPS du 6 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6109).
-
-Personnel militaire
-
 Section 3
-
-172.220.111.310.2
 
 Militaires contractuels
 
@@ -873,15 +947,15 @@ l’appendice 1.
 l’instruction de base et du perfectionnement, l’employeur attribue un logement approprié et règle la subsistance.
 3 Pour les repas nécessités par le service et pris à la troupe, les coûts effectifs selon
 
-l’ordonnance du DDPS du 12 décembre 1995 sur l’administration de l’armée (OAADDPS)34 sont remboursés.
+l’ordonnance du DDPS du 12 décembre 1995 sur l’administration de l’armée (OAADDPS)42 sont remboursés.
 3bis Les militaires contractuels ont droit à une indemnité de repas aux conditions
 fixées dans l’appendice 1 lorsqu’ils sont en service commandé dans une école, un
 cours ou un stage avant 05 h 30 ou après 20 h 30. Aucune indemnité n’est accordée
-pendant l’instruction de base.35
+pendant l’instruction de base.43
 3ter Les officiers contractuels et les sous-officiers supérieurs contractuels peuvent
 
 utiliser la 1re classe des transports publics pour les trajets effectués entre leur lieu de
-travail et leur lieu d’engagement, ainsi qu’entre leurs lieux d’engagement.36
+travail et leur lieu d’engagement, ainsi qu’entre leurs lieux d’engagement.44
 4 Les autres indemnités pour la couverture des frais sont régies par l’OPers.
 
 Chapitre 8
@@ -898,14 +972,13 @@ Principe
 
 tions de service. Il reste la propriété de la Confédération. Le possesseur est détenteur
 au sens de la législation sur la circulation routière.
-2 Le détenteur doit se servir du véhicule d’une manière économique et écologique. Il
 
-peut l’utiliser à des fins privées contre une indemnité forfaitaire.
+42
+43
 
-34
-35
+44
 
-36
+14
 
 RS 510.301.1
 Introduit par le ch. I de l’O du DDPS du 6 déc. 2007 (RO 2007 6631). Nouvelle teneur
@@ -914,16 +987,20 @@ selon le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le 1er fév.
 Introduit par le ch. I de l’O du DDPS du 6 déc. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 6109).
 
-13
+Personnel militaire
 
 172.220.111.310.2
 
-Personnel fédéral
+2 Le détenteur doit se servir du véhicule d’une manière économique et écologique. Il
 
+peut l’utiliser à des fins privées contre une indemnité forfaitaire.
+2bis Il n’est pas permis d’utiliser le véhicule de service personnel à des fins commer-
+
+ciales.45
 3 L’utilisation de véhicules officiels est régie par les art. 14 à 16 de l’ordonnance du
 
 23 février 2005 concernant les véhicules automobiles de la Confédération et leurs
-conducteurs37.38
+conducteurs46.47
 Art. 30
 
 Attribution de véhicules de service personnels
@@ -952,13 +1029,13 @@ les candidats sous-officiers de carrière pendant le stage de formation de base
 2 L’attribution de véhicules de service personnels à des officiers généraux à titre
 
 principal est régie par l’art. 71, al. 2, let. a, OPers.
-Art. 31
+Art. 3148
 
 Service du préposé aux automobiles
 
-Le service du préposé aux automobiles (SPA) veille à l’acquisition et à la gestion
-des véhicules. Le chef de l’armée émet à ce sujet des directives techniques en accord
-avec le Secrétariat général du DDPS et l’Administration fédérale des finances.
+Le service préposé aux automobiles (SPA) veille à l’acquisition et à la gestion des
+véhicules. Le chef de l’armée émet à ce sujet des directives techniques, en accord
+avec le Secrétariat général du DDPS.
 Art. 32
 
 Degrés d’attribution
@@ -967,7 +1044,26 @@ Des degrés d’attribution sont fixés pour répartir les moyens financiers eng
 Confédération pour l’acquisition, l’exploitation et la gestion des véhicules de service
 personnels. Le degré d’attribution est accordé à chaque groupe d’engagement en
 fonction de l’appendice 2. Le chef de l’armée fixe les taux en accord avec le Secrétariat général du DDPS et l’Administration fédérale des finances.
+
+45
+46
+47
+48
+
+Introduit par le ch. I de l’O du DDPS du 28 août 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2813).
+RS 514.31
+Introduit par le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le 1er fév. 2011
+(RO 2011 271).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 28 août 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2813).
+
+15
+
+172.220.111.310.2
 Art. 33
+
+Conseil fédéral et administration fédérale
 
 Attribution des véhicules
 
@@ -980,20 +1076,6 @@ Aucune nouvelle voiture n’est acquise pour les candidats ayants droit.
 al. 1, peuvent choisir leur véhicule. Ce véhicule doit correspondre aux taux fixés à
 l’art. 32 ainsi qu’aux exigences minimales du SPA.
 3 Le détenteur n’a pas le droit d’effectuer des modifications sur son véhicule.
-
-37
-38
-
-14
-
-RS 514.31
-Introduit par le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le 1er fév. 2011
-(RO 2011 271).
-
-Personnel militaire
-
-172.220.111.310.2
-
 4 Lors d’utilisation incorrecte ou de transformation du véhicule, de violation des
 
 prescriptions ou de manquement d’obligations financières, le SPA, en accord avec le
@@ -1037,25 +1119,22 @@ l’art. 25 sont également considérés comme des déplacements de service.
 chef de l’armée fixe le montant du forfait mensuel que doit verser le détenteur pour
 ses déplacements privés en accord avec le Secrétariat général du DDPS et
 l’Administration fédérale des finances.
+
+16
+
+Personnel militaire
+
+172.220.111.310.2
+
 4 Le véhicule de service personnel doit être utilisé pour les déplacements de service.
 
 Les transports publics peuvent cependant être utilisés lorsque cela est approprié et
-que les besoins du service le permettent. 39
+que les besoins du service le permettent. 49
 5 Le véhicule de service personnel doit être utilisé pour les trajets effectués entre le
-domicile et le lieu de travail ou d’engagement. Le temps nécessaire à ces trajets n’est
-pas considéré comme temps de travail au sens de l’art. 19. 40
+domicile et le lieu de travail ou d’engagement. Les trajets entre le domicile et le lieu
+de travail ne comptent pas comme temps de travail au sens de l’art. 19.50
 
-39
-
-Introduit par le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le 1er fév. 2011
-(RO 2011 271).
-
-15
-
-172.220.111.310.2
-Art. 35a41
-
-Personnel fédéral
+Art. 35a51
 
 Autorisation de conduire lors de déplacements de service
 
@@ -1080,7 +1159,7 @@ Autorisation de conduire à titre privé
 
 1 En plus du détenteur, tous les membres de la famille vivant en ménage avec le
 
-détenteur, compagnon ou compagne compris, sont autorisés à effectuer des déplacements privés selon l’art. 35, al 2. 42
+détenteur, compagnon ou compagne compris, sont autorisés à effectuer des déplacements privés selon l’art. 35, al 2. 52
 2 Les déplacements en vacances et les courses d’auto-école de membres de la famille
 
 ne sont autorisés qu’en compagnie du détenteur.
@@ -1093,6 +1172,28 @@ Immatriculation
 nement et sur le plan militaire. En cas de renonciation d’utiliser le véhicule de service à des fins privées, le véhicule est uniquement immatriculé sur le plan militaire.
 2 En service de milice, tous les déplacements de service sont effectués avec les plaques de contrôle militaires.
 3 La voiture doit porter les plaques cantonales pour tous les déplacements privés.
+49
+50
+
+51
+52
+
+Introduit par le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le 1er fév. 2011
+(RO 2011 271).
+Introduit par le ch. I de l’O du DDPS du 12 janv. 2011 (RO 2011 271). Nouvelle teneur
+selon le ch. I de l’O du DDPS du 28 août 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2813).
+Introduit par le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le 1er fév. 2011
+(RO 2011 271).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le
+1er fév. 2011 (RO 2011 271).
+
+17
+
+172.220.111.310.2
+
+Conseil fédéral et administration fédérale
+
 4 Les plaques de contrôle ne peuvent pas servir de plaques interchangeables pour
 
 d’autres véhicules.
@@ -1100,40 +1201,18 @@ Art. 38
 
 Responsabilité
 
-1 La responsabilité du détenteur en cas d’utilisation du véhicule de service personnel
-
-à titre privé est régie par les dispositions de la loi fédérale du 19 décembre 1958 sur
-la circulation routière43.
-
-40
-41
-42
-43
-
-16
-
-Introduit par le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le 1er fév. 2011
-(RO 2011 271).
-Introduit par le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le 1er fév. 2011
-(RO 2011 271).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le
-1er fév. 2011 (RO 2011 271).
-RS 741.01
-
-Personnel militaire
-
-172.220.111.310.2
-
+1 …53
 2 La Confédération assume le risque lié à la responsabilité civile et à la casco pour
 
 les déplacements de service et les déplacements privés.
-3 Lorsque le véhicule de service personnel est utilisé à titre professionnel, le déten-
+3 Lorsque le véhicule de service personnel est utilisé à titre professionnel ou privé, le
 
-teur est responsable en vertu des dispositions de la loi du 14 mars 1958 sur la responsabilité44.
+détenteur est responsable envers la Confédération en vertu des dispositions de la loi
+du 14 mars 1958 sur la responsabilité54.55
 4 Pendant le service militaire, la responsabilité du détenteur envers la Confédération
 
 est régie par les dispositions de la loi fédérale du 3 février 1995 sur l’armée et
-l’administration militaire45.
+l’administration militaire56.
 
 Chapitre 9
 
@@ -1147,47 +1226,80 @@ Les ordonnances suivantes sont abrogées:
 1.
 
 Ordonnance du DDPS du 24 octobre 2001 sur le Corps des instructeurs
-(OI-DDPS)46
+(OI-DDPS)57
 
 2.
 
 Ordonnance du DDPS du 3 décembre 1991 sur l’escadre de surveillance
-(O esca surv)47
+(O esca surv)58
 
 3.
 
 Ordonnance du DDPS du 30 novembre 1995 concernant les voitures
-d’instructeurs (OVI-DDPS)48
+d’instructeurs (OVI-DDPS)59
 
-Art. 40 à 4249
+Art. 4060
+
+Dispositions transitoires relatives à la modification du 28 août 2014
+
+1 Les ayants droit au sens des art. 22, al. 1 et 4, de l’ancien droit61 qui perçoivent une
+
+indemnité pour l’occupation d’un logement sur le lieu de travail ou une indemnité
+pour des dépenses supplémentaires, percevront ces indemnités jusqu’au 30 avril
+2015 au plus tard.
+53
+54
+55
+56
+57
+58
+59
+60
+61
+
+18
+
+Abrogé par le ch. I de l’O du DDPS du 28 août 2014, avec effet au 1er oct. 2014
+(RO 2014 2813).
+RS 170.32
+Nouvelle teneur selon le ch. I de l’O du DDPS du 28 août 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2813).
+RS 510.10
+[RO 2002 49]
+[RO 1992 21]
+[RO 1996 573, 2002 2833]
+Nouvelle teneur selon le ch. I de l’O du DDPS du 28 août 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2813).
+RO 2003 5015, 2011 271
+
+Personnel militaire
+
+172.220.111.310.2
+
+2 Les ayants droit au sens des art. 22, al. 1 et 4, de l’ancien droit qui changeront de
+logement le 30 avril 2015 au plus tard suite à une affectation à un nouveau lieu de
+travail ou pour des raisons personnelles, seront soumis aux présentes dispositions à
+compter du moment où elles prendront leur nouveau logement.
+
+Art. 41 et 4262
 Art. 43
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-44
-45
-46
-47
-48
-49
+62
 
-RS 170.32
-RS 510.10
-[RO 2002 49]
-[RO 1992 21]
-[RO 1996 573, 2002 2833]
 Abrogés par le ch. I de l’O du DDPS du 6 déc. 2011, avec effet au 1er janv. 2012
 (RO 2011 6109).
 
-17
+19
 
 172.220.111.310.2
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
-Appendice 150
+Appendice 163
 (art. 22 à 24a, 26 à 28)
 
 Montant des indemnités
@@ -1195,28 +1307,27 @@ Fr.
 
 1
 
-Les indemnités versées pour un logement au lieu de travail s’élèvent
-à:
+Les indemnités pour un logement au lieu de travail s’élèvent à:
 
 1.1
 
-– selon l’art. 22, al. 1 et 3, et l’art. 28, al. 1
-au maximum par mois (dépenses effectives selon le montant
-de la facture ou le contrat de location)
+– selon l’art. 22, al. 1, et l’art. 28, al. 1, au maximum par mois
+(dépenses effectives selon le montant de la facture ou le contrat
+de location)
 
-800.–
+1000.—
 
 1.2
 
 – un montant mensuel forfaitaire selon l’art. 22, al. 4
 
-750.–
+100.—
 
 2
 
-Les indemnités versées en cas de logement en caserne ou dans
-d’autres bâtiments de la Confédération selon les art. 23 et 27
-s’élèvent à:
+Les indemnités versées pour chaque nuitée en cas de logement
+en caserne ou dans d’autres bâtiments de la Confédération
+selon les art. 23 et 27, al. 2 s’élèvent à
 
 15.50
 
@@ -1228,10 +1339,12 @@ Les indemnités versées pour les repas s’élèvent à:
 
 – en cas de travail de nuit selon l’art. 24
 
+15.50
+
 3.2
 
 – en cas de travail tôt le matin ou tard le soir selon les art. 24a, 27,
-al. 2bis, et 28, al. 3bis:
+al. 2bis, et 28, al 3bis:
 – si les repas peuvent être pris à la troupe:
 – déjeuner
 – souper
@@ -1239,46 +1352,36 @@ al. 2bis, et 28, al. 3bis:
 – déjeuner
 – souper
 
-4
-
-L’indemnité versée pour l’utilisation de véhicules privés à des fins
-de service selon l’art. 26 s’élève à un montant forfaitaire annuel de:
-
-15.50
-
 7.—
 10.—
+
+3.3
+
+4
+
+63
+
+20
+
 14.—
 27.50
+
+– en cas d’hébergement à demeure en caserne ou dans d’autres
+bâtiments de la Confédération selon l’art. 22a, al. 2:
+– déjeuner
+– souper
+
+14.—
+27.50
+
+L’indemnité versée pour l’utilisation de véhicules privés à des fins
+de service selon l’art. 26, al. 1, s’élève à un montant forfaitaire
+annuel de:
+
 5040.—
 
-Pour les autres frais, les art. 41 ss de l’ordonnance du DFF du 6 décembre 2001
-concernant l’ordonnance sur le personnel de la Confédération (O-Opers)51
-s’applique, notamment:
-
-50
-
-51
-
-18
-
-–
-
-l’indemnité pour repas selon l’art. 43;
-
-–
-
-le remboursement des nuits d’hôtel selon l’art. 44;
-
-–
-
-le remboursement des frais de déménagement pour des raison de service
-selon l’art. 49.
-
-Mis à jour selon le ch. II de l’O du DDPS du 6 déc. 2007 (RO 2007 6631) et le ch. I des O
-du DDPS du 15 oct. 2008 (RO 2008 4957) et du 23 sept. 2009, en vigueur depuis le
-1er janv. 2009 (RO 2009 5171).
-RS 172.220.111.31
+Nouvelle teneur selon le ch. II de l’O du DDPS du 28 août 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2813).
 
 172.220.111.310.2
 
@@ -1319,10 +1422,10 @@ Groupe d’engagement 3
 Groupe d’engagement 2
 Groupe d’engagement 1
 
-19
+21
 
 172.220.111.310.2
 
-20
+22
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
