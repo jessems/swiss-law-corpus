@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/462"
 title: "Ordonnance du DDPS du 25 mai 2012 sur les programmes et les projets d'encouragement du sport (OPESp)"
 short: "OPESp"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/462/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-462-20121001-fr-pdf-a.pdf"
+version: "2014-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/462/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-462-20141001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’encouragement du sport
 415.011
 
 (OPESp)
-du 25 mai 2012 (Etat le 1er octobre 2012)
+du 25 mai 2012 (Etat le 1er octobre 2014)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports (DDPS),
@@ -107,7 +107,10 @@ Sports
 2 Le sport Allround ne peut être proposé qu’aux enfants.
 3 Toute activité dans l’un des sports visés à l’art. 7, al. 2, OESp est interdite dans les
 
-offres J+S.
+offres J+S. Dans les cours et les camps de canoë-kayak J+S, les descentes en eaux
+vives sont autorisées, y compris celles qui sont effectuées sur des cours d’eau présentant un degré de difficulté supérieur à II conformément à l’annexe 3 de l’ordonnance du 30 novembre 2012 sur les activités à risque3, à condition que ces descentes
+soient dirigées par des personnes titulaires d’une reconnaissance de moniteur J+S
+Canoë-kayak valable et ayant suivi une formation continue spécifique.4
 
 Section 2
 
@@ -140,7 +143,22 @@ J+S. L’Office fédéral du sport (OFSPO) peut accorder des dérogations à l�
 minimum pour les cours du groupe d’utilisateurs 7.
 2 La taille des groupes est définie dans l’annexe 2.
 
+2
+3
+4
+
+2
+
+RS 830.1
+RS 935.911
+Nouvelle teneur selon le ch. I de l’O du DDPS du 5 sept. 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2843).
+
+Programmes et projets d’encouragement du sport. O du DDPS
+
 Art. 6
+
+415.011
 
 Direction
 
@@ -152,18 +170,7 @@ l’annexe 2.
 2 Lorsque les activités d’un cours sont pratiquées en sous-groupes, chaque sous-
 
 groupe doit être dirigé par un moniteur J+S.
-
-2
-
-2
-
-RS 830.1
-
-Programmes et projets d’encouragement du sport.
-
 Art. 7
-
-415.011
 
 Camps d’entraînement
 
@@ -174,8 +181,8 @@ sieurs cours du même organisateur. Tous les enfants et les jeunes doivent parti
 à l’un des cours de l’offre actuelle de l’organisateur.
 3 Tout jour de camp doit comporter au moins deux unités d’activités J+S: une le
 
-matin et une autre l’après-midi ou le soir. Au total, les activités J+S doivent durer au
-moins quatre heures.
+matin et une l’après-midi, ou une le matin et une le soir, ou une l’après-midi et une
+le soir. Au total, les activités J+S doivent durer au moins quatre heures.5
 4 Le jour d’arrivée et le jour de départ équivalent à un jour de camp s’ils totalisent à
 
 eux deux quatre heures d’activités J+S au moins.
@@ -212,9 +219,20 @@ ment de tous les participants au cours.
 3 Une activité dure au moins une heure. Le nombre d’heures comptabilisables pour
 
 le calcul des heures-participants est de cinq au maximum par activité.
-4 En l’espace de trois mois, l’organisateur est tenu de réaliser, lors de cinq semaines
+5
 
-différentes, une activité distincte par semaine au moins.
+Nouvelle teneur selon le ch. I de l’O du DDPS du 5 sept. 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2843).
+
+3
+
+415.011
+
+Sport et activité physique
+
+4 En l’espace de cinq mois, l’organisateur est tenu de réaliser, lors de cinq semaines
+
+calendaires différentes au moins, cinq activités distinctes.6
 Art. 10
 
 Contenu des cours
@@ -224,12 +242,6 @@ Contenu des cours
 plusieurs niveaux et tient compte de leur âge, de leurs capacités et des spécificités
 des sports.
 2 L’OFSPO définit le contenu des formations.
-
-3
-
-415.011
-
-Sport et activité physique
 
 Section 3
 
@@ -277,10 +289,21 @@ Durée des camps et volume minimal des activités J+S
 2 Les camps du groupe d’utilisateurs 3 peuvent durer trois jours si, dans le cadre de
 
 la même offre J+S, un autre camp a lieu conformément à l’al. 1.
+6
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 5 sept. 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2843).
+
+Programmes et projets d’encouragement du sport. O du DDPS
+
+415.011
+
 3 Tout jour de camp doit comporter au moins deux unités d’activités J+S: une le
 
-matin et une autre l’après-midi ou le soir. Au total, les activités J+S doivent durer au
-moins quatre heures.
+matin et une l’après-midi, ou une le matin et une le soir, ou une l’après-midi et une
+le soir. Au total, les activités J+S doivent durer au moins quatre heures.7
 4 Le jour d’arrivée et le jour de départ équivalent à un jour de camp s’ils totalisent à
 
 eux deux quatre heures d’activités J+S au moins.
@@ -291,14 +314,7 @@ nuitées en commun.
 6 Tout camp de plus de quatre jours peut comporter une journée sans entraînement.
 
 Celle-ci n’est pas comptabilisée dans le calcul des subventions.
-
-4
-
-Programmes et projets d’encouragement du sport.
-
 Art. 15
-
-415.011
 
 Contenu des camps
 
@@ -342,10 +358,21 @@ Conditions de participation
 1 Ne sont admis dans la promotion de la relève J+S que les participants J+S sélec-
 
 tionnés par des fédérations nationales conformément à leurs programmes de promotion de la relève respectifs.
-2 Peuvent également participer à certaines activités de la promotion de la relève J+S
 
-des enfants ou des jeunes qui remplissent exclusivement les conditions visées à
-l’art. 4 OESp.
+7
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 5 sept. 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2843).
+
+5
+
+415.011
+
+Sport et activité physique
+
+2 Exceptionnellement, peuvent également participer aux activités de la promotion de
+
+la relève J+S des enfants ou des jeunes qui n’ont pas été sélectionnés par une fédération nationale.8
 Art. 18
 
 Niveaux de promotion
@@ -366,13 +393,7 @@ J+S de niveau local (L), régional (R) ou national (N).
 2 Des moniteurs J+S peuvent être engagés comme moniteurs supplémentaires et ils
 
 peuvent, exceptionnellement, diriger certaines activités.
-
-5
-
-415.011
 Art. 20
-
-Sport et activité physique
 
 Administration des offres
 
@@ -383,8 +404,7 @@ PR J+S).
 Section 5
 
 Généralités concernant la formation des cadres
-
-(Art. 14, al. 1, OESp)
+(art. 14, al. 1, OESp)
 
 Art. 21
 
@@ -412,6 +432,10 @@ J+S ou d’offres de la formation des cadres.
 
 3 L’admission aux cours et aux modules de la formation des cadres peut dépendre:
 
+8
+
+6
+
 a.
 
 de connaissances et d’aptitudes spécifiques au sport concerné;
@@ -419,6 +443,13 @@ de connaissances et d’aptitudes spécifiques au sport concerné;
 b.
 
 de qualifications dans des cours ou des modules préalables;
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 5 sept. 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2843).
+
+Programmes et projets d’encouragement du sport. O du DDPS
+
+415.011
 
 c.
 
@@ -449,13 +480,6 @@ Annonce et publication des offres
 des cadres remettent à l’OFSPO un planning conforme à ses directives et faisant état
 de toutes les offres de formation des cadres qu’ils prévoient de réaliser. L’OFSPO
 examine ce planning et autorise les offres.
-
-6
-
-Programmes et projets d’encouragement du sport.
-
-415.011
-
 2 Toute
 
 offre de formation supplémentaire requiert l’autorisation préalable de
@@ -476,7 +500,7 @@ Retrait et suspension de reconnaissances de cadres
 1 L’OFSPO suspend immédiatement la reconnaissance d’un cadre, sur dénonciation
 
 ou d’office, dans les cas visés à l’art. 10, al. 2, de la loi du 17 juin 2011 sur
-l’encouragement du sport (LESp)3.
+l’encouragement du sport (LESp)9.
 2 Dans les cas visés à l’art. 10, al. 3, LESp, l’OFSPO décide si la reconnaissance doit
 être retirée pour une durée déterminée ou indéterminée. La durée de la suspension
 est comptabilisée dans le retrait de durée déterminée.
@@ -489,6 +513,16 @@ Art. 25
 Exclusion d’une offre de la formation des cadres
 
 Peut être exclu d’une offre de la formation des cadres quiconque:
+9
+
+RS 415.0
+
+7
+
+415.011
+
+Sport et activité physique
+
 a.
 
 n’a pas les aptitudes nécessaires pour suivre le cours;
@@ -507,8 +541,7 @@ enseigner certains thèmes de la formation des cadres.
 Section 6
 
 Moniteurs J+S
-
-(Art. 16 OESp)
+(art. 16 OESp)
 
 Art. 27
 
@@ -518,17 +551,6 @@ Formation
 
 une discipline spécifiques et pour le groupe cible des enfants ou le groupe cible des
 jeunes.
-
-3
-
-RS 415.0
-
-7
-
-415.011
-
-Sport et activité physique
-
 2 Les cours de moniteurs J+S permettent d’acquérir des notions pédagogiques et
 
 méthodologiques de base, ainsi que des connaissances fondamentales en motricité
@@ -562,6 +584,12 @@ Nombre d’experts requis
 1 Dans les cours de formation et de formation continue, un expert J+S au moins doit
 
 être engagé par tranche de quinze participants et par fraction de ce nombre.
+8
+
+Programmes et projets d’encouragement du sport. O du DDPS
+
+415.011
+
 2 L’OFSPO peut prévoir des exceptions ou accorder exceptionnellement des déroga-
 
 tions pour certaines offres de formation et de formation continue.
@@ -587,14 +615,7 @@ par la suite.
 
 reconnaissance de moniteur dans plus d’un sport mais qui ne peuvent justifier
 d’aucune activité en tant que moniteur.
-
-8
-
-Programmes et projets d’encouragement du sport.
-
 Art. 31
-
-415.011
 
 Obligations
 
@@ -626,8 +647,7 @@ cours ou de camp.
 Section 7
 
 Coachs J+S
-
-(Art. 17 OESp)
+(art. 17 OESp)
 
 Art. 32
 
@@ -645,6 +665,12 @@ Art. 33
 Admission à la formation et à la formation continue
 
 Sont admis à la formation et à la formation continue les candidats:
+9
+
+415.011
+
+Sport et activité physique
+
 a.
 
 qui remplissent les conditions visées à l’art. 21;
@@ -674,12 +700,6 @@ b.
 d’annoncer les offres J+S au service compétent et d’en effectuer le décompte
 (art. 58 et 60);
 
-9
-
-415.011
-
-Sport et activité physique
-
 c.
 
 d’inscrire les membres de leur organisation aux formations et aux formations
@@ -703,8 +723,7 @@ contrôle des décomptes et, sur demande, de les remettre à l’autorité respo
 Section 8
 
 Entraîneurs de la relève J+S
-
-(Art. 18 OESp)
+(art. 18 OESp)
 
 Art. 35
 
@@ -731,6 +750,10 @@ admission à la formation et à la formation continue
 
 10
 
+Programmes et projets d’encouragement du sport. O du DDPS
+
+415.011
+
 a.
 
 qui sont titulaires d’une reconnaissance de moniteur J+S;
@@ -752,11 +775,7 @@ e.
 
 qui ont achevé les formations continues prévues dans la structure de la formation.
 
-Programmes et projets d’encouragement du sport.
-
 Art. 37
-
-415.011
 
 Entraîneurs de la relève J+S de niveau local (L); reconnaissance
 
@@ -807,11 +826,16 @@ b.
 aux personnes ayant suivi une formation reconnue comme équivalente par
 l’OFSPO et titulaires d’une reconnaissance de moniteur J+S.
 
+11
+
+415.011
+
 Section 9
 
-Experts J+S
+Sport et activité physique
 
-(Art. 19 OESp)
+Experts J+S
+(art. 19 OESp)
 
 Art. 40
 
@@ -827,13 +851,6 @@ experts J+S prend la forme de cours thématiques.
 3 L’OFSPO assure la formation. Il peut confier cette tâche aux cantons ou aux fédé-
 
 rations sportives et aux associations de jeunesse.
-
-11
-
-415.011
-
-Sport et activité physique
-
 4 Il peut proposer des formations abrégées sous la forme de cours d’introduction aux
 
 personnes ayant suivi une formation équivalente au cours d’experts.
@@ -886,6 +903,13 @@ groupe cible voulu.
 
 l’évaluation de programmes de cours ou de camp dans des sports, des disciplines ou
 des activités faisant l’objet de prescriptions de sécurité particulières.
+
+12
+
+Programmes et projets d’encouragement du sport. O du DDPS
+
+415.011
+
 3 L’OFSPO peut mandater des experts J+S pour effectuer un contrôle de qualité sur
 
 le lieu même des offres J+S et des offres de la formation des cadres.
@@ -893,17 +917,10 @@ le lieu même des offres J+S et des offres de la formation des cadres.
 
 nuer à développer la formation des cadres J+S.
 
-12
-
-Programmes et projets d’encouragement du sport.
-
 Section 10
 
-415.011
-
 Octroi de subventions
-
-(Art. 22 à 26 OESp)
+(art. 22 à 26 OESp)
 
 Art. 44
 
@@ -948,7 +965,24 @@ de jours de camp déterminants pour l’octroi de subventions en vertu de l’ar
 3 Pour les camps J+S réalisés selon l’art. 11, al. 3 ou 4, les subventions sont réduites
 
 de moitié.
+4 Pour les camps J+S du groupe d’utilisateurs 5 dans les sports Ski, Snowboard, Ski
+
+de fond ou Saut à skis, les subventions peuvent être augmentées jusqu’au double de
+leur montant à condition que ces camps soient consacrés exclusivement à un ou à
+plusieurs des sports précités et que des organisations touristiques ou économiques
+prennent des mesures particulières pour promouvoir ces camps.10
+
+10
+
+Introduit par le ch. I de l’O du DDPS du 5 sept. 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2843).
+
+13
+
+415.011
 Art. 46
+
+Sport et activité physique
 
 Subventions pour la participation aux compétitions
 
@@ -965,12 +999,7 @@ heures d’entraînement à concurrence du nombre maximal d’heures donnant dro
 des subventions défini à l’art. 16, al. 3.
 4 L’OFSPO peut restreindre la participation des enfants aux compétitions.
 
-13
-
-415.011
 Art. 47
-
-Sport et activité physique
 
 Subventions pour les offres du groupe d’utilisateurs 6
 
@@ -1011,10 +1040,17 @@ offres dont ils assurent la réalisation.
 
 institutions de formation dans le cadre d’une de leurs filières de formation et qu’elle
 est obligatoire pour les élèves ou les apprenants.
+
+14
+
+Programmes et projets d’encouragement du sport. O du DDPS
+
+415.011
+
 4 La formation des cadres organisée par les associations de jeunesse fait l’objet
 
 d’une indemnisation conformément à la loi fédérale du 6 octobre 1989 concernant
-l’encouragement des activités de jeunesse extra-scolaires4.
+l’encouragement des activités de jeunesse extra-scolaires11.
 Art. 51
 
 Subventions forfaitaires versées aux fédérations
@@ -1022,21 +1058,10 @@ Subventions forfaitaires versées aux fédérations
 L’OFSPO verse des subventions forfaitaires aux fédérations sportives dont le sport
 est admis provisoirement. Ces subventions sont définies dans l’annexe 8.
 
-4
-
-14
-
-RS 446.1
-
-Programmes et projets d’encouragement du sport.
-
 Section 11
 
-415.011
-
 Autres prestations de la Confédération
-
-(Art. 28 OESp)
+(art. 28 OESp)
 
 Art. 52
 
@@ -1080,6 +1105,17 @@ Hébergement
 1 Dans la mesure des disponibilités et conformément à ses dispositions générales en
 
 matière de location d’infrastructures, armasuisse met des bâtiments de l’armée à la
+
+11
+
+RS 446.1
+
+15
+
+415.011
+
+Sport et activité physique
+
 disposition des organisateurs d’offres J+S et des organisateurs de la formation des
 cadres pour les activités J+S.
 2 Elle octroie un rabais d’au moins 50 % sur les tarifs de location officiels.
@@ -1094,13 +1130,7 @@ Généralités
 
 Les offres J+S ainsi que les cours et les modules de la formation des cadres sont
 administrés dans le système d’information national pour le sport.
-
-15
-
-415.011
 Art. 57
-
-Sport et activité physique
 
 Désignation d’un coach J+S
 
@@ -1146,6 +1176,13 @@ dernier cours ou camp autorisé.
 
 ment qu’effectuera l’OFSPO. Celui-ci contrôle les décomptes par sondage et décide
 du versement des subventions.
+
+16
+
+Programmes et projets d’encouragement du sport. O du DDPS
+
+415.011
+
 3 Lorsqu’un décompte est présenté en retard mais néanmoins dans les 60 jours
 
 suivant la fin du dernier cours ou camp autorisé, l’OFSPO peut réduire les subventions. Pour les décomptes présentés ultérieurement, nul ne peut prétendre au versement de subventions.
@@ -1161,13 +1198,7 @@ organisateur.
 suivant leur clôture.
 3 L’OFSPO contrôle les décomptes et décide du versement des subventions.
 
-16
-
-Programmes et projets d’encouragement du sport.
-
 Art. 62
-
-415.011
 
 Versement des subventions
 
@@ -1190,8 +1221,7 @@ Section 1
 
 Sport des adultes
 Généralités concernant la formation des cadres
-
-(Art. 32 OESp)
+(art. 32 OESp)
 
 Art. 64
 
@@ -1219,8 +1249,14 @@ remplissant les conditions spécifiques d’admission aux offres de la formation
 d.
 
 remplissant, le cas échéant, les autres exigences spécifiées dans les structures et les contenus de la formation, telles que la réussite d’un test d’aptitude,
-d’un cours de premiers secours ou de natation de sauvetage ou la fréquentation de cours de formation continue spécifiques.
 
+17
+
+415.011
+
+Sport et activité physique
+
+d’un cours de premiers secours ou de natation de sauvetage ou la fréquentation de cours de formation continue spécifiques.
 3 Les ressortissants étrangers non domiciliés en Suisse sont admis à condition qu’ils
 
 exercent régulièrement une activité pour un organisateur de la formation des cadres
@@ -1233,13 +1269,7 @@ du programme ESA.
 5 Les organisateurs de la formation des cadres peuvent demander aux participants
 
 une contribution appropriée aux frais de cours.
-
-17
-
-415.011
 Art. 65
-
-Sport et activité physique
 
 Exclusion
 
@@ -1255,8 +1285,7 @@ perturbe considérablement le déroulement du cours par son comportement.
 Section 2
 
 Moniteurs ESA
-
-(Art. 36 OESp)
+(art. 36 OESp)
 
 Art. 66
 
@@ -1289,6 +1318,12 @@ Admission à la formation de base et à la formation continue
 1 Sont admis à la formation de base les candidats qui remplissent les conditions
 
 d’admission visées à l’art. 64.
+18
+
+Programmes et projets d’encouragement du sport. O du DDPS
+
+415.011
+
 2 Sont admis à la formation continue les moniteurs ESA:
 
 a.
@@ -1306,14 +1341,7 @@ Nombre d’experts requis
 1 Dans les cours de formation de base et de formation continue, un expert ESA au
 
 moins doit être engagé par tranche de quinze participants et par fraction de ce nombre.
-
-18
-
-Programmes et projets d’encouragement du sport.
-
 2 L’OFSPO
-
-415.011
 
 peut accorder des dérogations pour certains modules de formation
 
@@ -1325,8 +1353,7 @@ naissance de cadre ESA pour réaliser des modules de formation continue ou ensei
 Section 3
 
 Experts ESA
-
-(Art. 38 OESp)
+(art. 38 OESp)
 
 Art. 70
 
@@ -1370,6 +1397,12 @@ c.
 
 qui exercent régulièrement une activité de moniteur ESA.
 
+19
+
+415.011
+
+Sport et activité physique
+
 2 Sont admis à la formation continue les experts ESA qui remplissent les conditions
 
 visées à l’art. 64. L’admission peut être refusée aux personnes qui ne peuvent justifier d’aucune activité pratique de formateur.
@@ -1377,17 +1410,10 @@ visées à l’art. 64. L’admission peut être refusée aux personnes qui ne p
 
 preuve qu’il a besoin de former un certain nombre d’experts ESA.
 
-19
-
-415.011
-
 Section 4
 
-Sport et activité physique
-
 Subventions et procédure
-
-(Art. 32, al. 3, OESp)
+(art. 32, al. 3, OESp)
 
 Art. 73
 
@@ -1439,7 +1465,14 @@ prévoient de réaliser. L’OFSPO autorise les offres.
 2 Tout cours supplémentaire requiert l’autorisation préalable de l’OFSPO. Toute
 
 annulation de cours doit lui être communiquée d’avance.
+
+20
+
+Programmes et projets d’encouragement du sport. O du DDPS
+
 Art. 75
+
+415.011
 
 Cours de formation de base et de formation continue des cadres
 
@@ -1451,13 +1484,7 @@ nistrés par l’organisateur de la formation des cadres.
 l’OFSPO 30 jours au plus tard après la fin des cours.
 3 L’OFSPO contrôle les décomptes et décide de l’octroi des subventions.
 
-20
-
-Programmes et projets d’encouragement du sport.
-
 Art. 76
-
-415.011
 
 Versement des subventions
 
@@ -1478,8 +1505,7 @@ imprimés, des médias didactiques et des distinctions.
 Chapitre 4
 
 Installations sportives d’importance nationale
-
-(Art. 42 à 44 OESp)
+(art. 42 à 44 OESp)
 
 Art. 79
 
@@ -1514,6 +1540,11 @@ spectateurs;
 f.
 
 elle est desservie par des transports publics performants;
+21
+
+415.011
+
+Sport et activité physique
 
 g.
 
@@ -1522,12 +1553,6 @@ accordée à l’aménagement urbanistique et écologique de l’espace public e
 que toutes les surfaces restent, du point de vue tant de leur aménagement que
 de leur entretien, aussi proches que possible de la nature pour autant que cela
 soit compatible avec l’utilisation sportive qui en est faite;
-
-21
-
-415.011
-
-Sport et activité physique
 
 h.
 
@@ -1561,7 +1586,7 @@ tance nationale ou la transformation d’une installation sportive en infrastruc
 d’importance nationale si:
 a.
 
-l’installation en question est répertoriée dans la CISIN5;
+l’installation en question est répertoriée dans la CISIN12;
 
 b.
 
@@ -1585,7 +1610,7 @@ compte des éventuelles subventions de la Confédération.
 
 tions sont déterminés sur la base des critères suivants:
 
-5
+12
 
 22
 
@@ -1596,6 +1621,12 @@ montant des crédits autorisés;
 b.
 
 importance du projet pour le sport suisse;
+
+Conception des installations sportives d’importance nationale
+
+Programmes et projets d’encouragement du sport. O du DDPS
+
+415.011
 
 c.
 
@@ -1608,13 +1639,8 @@ utilisation prévue pour des manifestations d’importance nationale; et
 e.
 
 volume d’investissement global en faveur du sport et autres effets de la décision.
-Conception des installations sportives d’importance nationale
-
-Programmes et projets d’encouragement du sport.
 
 Art. 81
-
-415.011
 
 Coûts donnant droit aux subventions
 
@@ -1659,7 +1685,7 @@ inappropriées.
 
 Chapitre 5
 Subventions aux manifestations et congrès sportifs internationaux
-(Art. 72 OESp)
+(art. 72 OESp)
 
 Art. 82
 1 Sont considérés comme montants imputables au sens de l’art. 72, al. 2, OESp les
@@ -1701,26 +1727,26 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-l’ordonnance du 21 janvier 1992 fixant les indemnités des cours des fédérations de gymnastique et de sport et autres organisations sportives6;
+l’ordonnance du 21 janvier 1992 fixant les indemnités des cours des fédérations de gymnastique et de sport et autres organisations sportives13;
 
 2.
 
-l’ordonnance du DDPS du 31 octobre 2001 sur les produits dopants7;
+l’ordonnance du DDPS du 31 octobre 2001 sur les produits dopants14;
 
 3.
 
-l’ordonnance du DDPS du 7 novembre 2002 concernant Jeunesse+Sport8;
+l’ordonnance du DDPS du 7 novembre 2002 concernant Jeunesse+Sport15;
 
 4.
 
 l’ordonnance du 15 décembre 1998 concernant les subsides versés par la
-Confédération pour le sport des aînés9;
+Confédération pour le sport des aînés16;
 
 5.
 
 l’ordonnance du 11 janvier 1989 concernant l’octroi de subventions à
 l’Association Olympique Suisse et aux fédérations et autres organisations
-sportives10.
+sportives17.
 
 Art. 84
 
@@ -1728,11 +1754,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2012.
 
-6
-7
-8
-9
-10
+13
+14
+15
+16
+17
 
 24
 
@@ -1744,7 +1770,7 @@ La présente ordonnance entre en vigueur le 1er octobre 2012.
 
 415.011
 
-Programmes et projets d’encouragement du sport.
+Programmes et projets d’encouragement du sport. O du DDPS
 
 Annexe 1
 (art. 3, al. 1)
@@ -1828,7 +1854,7 @@ tranche de douze participants supplémentaires. Dans les camps J+S, il est
 possible d’engager des personnes majeures et capables de discernement
 dépourvues de reconnaissance J+S en lieu et place de moniteurs J+S sup-
 
-Programmes et projets d’encouragement du sport.
+Programmes et projets d’encouragement du sport. O du DDPS
 
 415.011
 
@@ -1956,7 +1982,7 @@ Catégorie 33)
 
 28
 
-Programmes et projets d’encouragement du sport.
+Programmes et projets d’encouragement du sport. O du DDPS
 
 415.011
 
@@ -2007,7 +2033,7 @@ Nombre de compétitions
 
 30
 
-Programmes et projets d’encouragement du sport.
+Programmes et projets d’encouragement du sport. O du DDPS
 
 415.011
 Annexe 5
@@ -2055,9 +2081,9 @@ l’annexe 3 est versé aux organisateurs de cours.
 
 415.011
 
-Programmes et projets d’encouragement du sport.
+Programmes et projets d’encouragement du sport. O du DDPS
 
-Annexe 7
+Annexe 718
 (art. 50, al. 2)
 
 Subventions pour la formation des cadres J+S
@@ -2067,7 +2093,7 @@ Formation des cadres par la Confédération
 La Confédération fournit aux participants des bons donnant droit à des
 réductions sur le voyage aller-retour en 2e classe avec les transports publics.
 Elle verse des allocations conformément à la loi fédérale du 25 septembre
-1952 sur les allocations pour perte de gain11.
+1952 sur les allocations pour perte de gain19.
 
 2
 
@@ -2077,26 +2103,19 @@ Formation des cadres par les services cantonaux J+S
 
 La Confédération verse les subventions suivantes aux organisateurs:
 2.1.1
-
 50 francs par jour au maximum pour chaque participant à un cours
 de formation ou à un module de formation continue pour moniteur
 ou coach J+S;
-
 2.1.2
-
 100 francs par jour au maximum si, dans le cours de formation ou
 de formation continue, au moins un expert J+S est engagé pendant
 au moins une journée complète de cours en supplément du contingent prescrit;
-
 2.1.3
-
 100 francs par jour au maximum par participant à un cours
 d’experts ou à un module de formation continue pour experts dans
 la mesure où l’organisateur a été chargé par l’OFSPO de réaliser le
 cours (art. 40, al. 3, et 41, al. 2);
-
 2.1.4
-
 un forfait journalier complémentaire pour les guides de montagne
 conformément à l’annexe 5.
 
@@ -2121,13 +2140,11 @@ formation continue spécifiquement destinés aux personnes qui souhaitent
 réintégrer J+S et qui ont perdu leur reconnaissance de moniteur depuis plus
 de quatre ans.
 
-2.5
+18
+19
 
-La Confédération verse des allocations conformément à la loi fédérale du
-25 septembre 1952 sur les allocations pour perte de gain12.
-
-11
-
+Mise à jour par le ch. II de l’O du DDPS du 5 sept. 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2843).
 RS 834.1
 
 33
@@ -2136,25 +2153,30 @@ RS 834.1
 
 Sport et activité physique
 
+2.5
+
+La Confédération verse des allocations conformément à la loi fédérale du
+25 septembre 1952 sur les allocations pour perte de gain20.
+
 3
 
-Formation des cadres par les fédérations et les institutions désignées
-à l’art. 12, al. 2, OESp
+Formation des cadres par les fédérations et
+les institutions désignées à l’art. 12, al. 2, OESp
 
 3.1
 
 La Confédération verse aux organisateurs les subventions suivantes:
 3.1.1
-
 50 francs par jour au maximum par participant à un module de
 formation continue pour moniteurs ou coachs J+S;
-
 3.1.2
-
 100 francs par jour au maximum par participant à un cours
 d’experts ou à un module de formation continue pour experts dans
 la mesure où l’organisateur a été chargé par l’OFSPO de réaliser le
-cours (art. 40, al. 3, et 41, al. 2).
+cours (art. 40, al. 3, et 41, al. 2);
+3.1.3
+50 francs par jour au maximum par participant à un cours de
+formation de moniteurs J+S réalisé par des institutions de formation.
 
 3.2
 
@@ -2170,13 +2192,13 @@ formation continue spécifiquement destinés aux personnes qui souhaitent
 réintégrer J+S et qui ont perdu leur reconnaissance de moniteur depuis plus
 de quatre ans.
 
-12
+20
 
 34
 
 RS 834.1
 
-Programmes et projets d’encouragement du sport.
+Programmes et projets d’encouragement du sport. O du DDPS
 
 415.011
 Annexe 8
