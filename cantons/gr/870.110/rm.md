@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/40961/rm"
+version: "2014-10-01"
+source: "https://www.lexfind.ch/tolv/40962/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ c) dat la permissiun per vehichels, per transports e per viadis excepziunals sin
 1) DG 110.100
 2) CS 741.01
 
-1-1-2013
+1-10-2014
 
 1
 
@@ -111,7 +111,7 @@ d) per pudair charrar cun rauba privlusa sin trajects serrads.
 
 2
 
-1-1-2013
+1-10-2014
 
 ORtLItLTV
 
@@ -169,7 +169,7 @@ d'eveniments.
 2) CS 822.222
 3) CS 741.621
 
-1-1-2013
+1-10-2014
 
 3
 
@@ -247,7 +247,7 @@ confurm al senn – a partir dal di suenter il di dal deposit dals numers
 d'immatriculaziun u suenter il di da l'annullaziun dals documents dal
 vehichel.
 
-1-1-2013
+1-10-2014
 
 ORtLItLTV
 
@@ -286,9 +286,8 @@ L'uffizi per il traffic sin via po reducir las taglias da traffic sin dumonda: R
 dumonda
 a) per 50 pertschient per ambulanzas e per chars da morts privats che
 pon vegnir duvrads mo per quest intent;
-b) per 30 pertschient per vehichels a motor grevs e per chars annexs cun
-in pais total da passa 3,5 t che circuleschan mo en in territori limità
-da la vischanca.
+b) 3)per 50 pertschient per vehichels a motor che vegnan duvrads tenor
+il document dal vehichel en il traffic da lingia public.
 2
 Il relasch e la reducziun valan a partir da l'entrada da la dumonda. Las
 taglias da traffic ch'èn gia vegnidas pajadas vegnan restituidas mo per
@@ -308,8 +307,9 @@ d'immatriculaziun
 
 1) versiun tenor CR dals 26 da zercladur 2012; entrà en vigur il 1. da schaner 2013
 2) versiun tenor CR dals 26 da zercladur 2012; entrà en vigur il 1. da schaner 2013
+3) versiun tenor CR dals 9 da settember 2014; entrà en vigur il 1. d'october 2014
 
-1-1-2013
+1-10-2014
 
 5
 
@@ -374,7 +374,7 @@ quels tenor la glista da multas da l'ordinaziun davart las multas disciplinaras 
 
 6
 
-1-1-2013
+1-10-2014
 
 ORtLItLTV
 
@@ -390,6 +390,6 @@ l'ordinaziun executiva da la regenza dals 24 d'october 1977 1).
 
 1) CUL 1977, 209 e midadas tenor il register da la collecziun uffiziala da leschas
 
-1-1-2013
+1-10-2014
 
 7
