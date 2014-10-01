@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/94912/de"
+version: "2014-10-02"
+source: "https://www.lexfind.ch/tolv/94914/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "pdf"
 ---
@@ -84,17 +84,15 @@ Turnus festlegen.
 Art. 4
 Anmeldung zur Ausbildung
 1
-Wer sich für die Ausbildung als Jäger anmeldet, muss bis zum 15. September
-das 16. Altersjahr vollendet haben. Zudem darf kein Grund zur Verweigerung
-des Jagdpatentes im Sinne von Artikel 13 des Jagdgesetzes vorliegen.
+Wer sich für die Ausbildung als Jäger anmeldet, muss bis zum 31. Dezember
+des laufenden Jahres das 18. Altersjahr erfüllt haben und es darf kein Grund
+zur Verweigerung des Jagdpatentes im Sinne von Artikel 13 des Jagdgesetzes
+vom 31. Januar 1991 vorliegen (KJSG, nachfolgend : das Gesetz).1
 2
-Die Anmeldung erfolgt mittels offiziellen Formulars bei der Dienststelle. Die
-Anmeldung muss spätestens bis zum 1. Oktober des laufenden Jahres
-erfolgen.
+Die Einschreibung muss bis spätestens am 1. Oktober des laufenden Jahres
+erfolgen.1
 3
-Der Kandidat, der zum Zeitpunkt der Schiessausbildung oder des
-Prüfungsschiessens nicht volljährig ist, muss bei diesen Anlässen vom legalen
-Inhaber der entlehnten Waffe begleitet sein.
+Aufgehoben1
 4
 Die Einschreibung ist sowohl für die praktische wie die theoretische
 Ausbildung nur für eine Dauer von zwei Jahren gültig. Nach Ablauf dieser
@@ -526,7 +524,7 @@ Jagd während der Nacht
 1
 Ausgenommen für die Raubwildjagd, ist die Jagd zur Nachtzeit verboten:
 a) im September von 20 Uhr 30 bis 6 Uhr 30;
-b) vom 1. bis 15. Oktober von 19 Uhr 30 bis 7 Uhr;
+b) vom 1. bis 15. Oktober von 20 Uhr 00 bis 06 Uhr 45;2
 c) vom 16. bis 31. Oktober von 19 Uhr bis 7 Uhr 30;
 d) vom 1. November bis 30. November von 18 Uhr bis 7 Uhr;
 e) vom 1. Dezember bis 15. Februar von 18 Uhr bis 8 Uhr.
@@ -875,13 +873,28 @@ vom 12. Dezember 1991 auf.
 Art. 64
 Inkrafttreten
 Das vorliegende Reglement tritt mit seiner Veröffentlichung im Amtsblatt in
-Kraft.1
+Kraft.
 So beschlossen im Staatsrat zu Sitten, den 15. Juni 2011.
 Der Präsident des Staatsrates: Jacques Melly
 Der Staatskanzler: Philipp Spörri
-
+Titel und Änderungen
+Ausführungsreglement zum Jagdgesetz vom
+15. Juni 2011
 1
+Änderung vom 13. August 2014
+2
+Änderung vom 10. September 2014
 
 Powered by TCPDF (www.tcpdf.org)
 
-Inkrafttreten am 1. Juli 2011 (Abl. Nr. 26/2011)
+Veröffentlichung
+BO No 26/2011
+
+Inkrafftreten
+01.07.11
+
+Abl. Nr. 34/2014
+Abl. Nr. 38/2014
+
+02.10.14
+19.09.14

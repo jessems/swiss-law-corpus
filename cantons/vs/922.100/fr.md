@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/94912/fr"
+version: "2014-10-02"
+source: "https://www.lexfind.ch/tolv/94914/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "pdf"
 ---
@@ -79,16 +79,14 @@ Art. 4
 Inscription aux cours de formation
 1
 Celui qui requiert son inscription aux cours de formation doit être âgé d'au
-moins 16 ans révolus au 15 septembre et ne pas réaliser un motif de refus du
-permis au sens de l'article 13 de la loi. Il s'inscrit auprès du Service, au moyen
-d'un formulaire officiel.
+moins 18 ans révolus au 31 décembre de l'année en cours et ne pas réaliser un
+motif de refus du permis au sens de l'article 13 de la loi sur la chasse du 30
+janvier 1991 (LcChP, ci-après: la loi).1
 2
-Cette formalité doit être accomplie au plus tard le 1er octobre de l'année en
-cours.
+L'inscription doit être accomplie au plus tard le 1er octobre de l'année en
+cours.1
 3
-Le candidat qui n’est pas majeur au moment de participer aux modules de
-formations et d’examens de tir est tenu d’être accompagné à ces sessions par le
-détenteur légal de l’arme dont il se sert.
+Abrogé1
 4
 L'inscription n'est valable que pour une période de deux ans tant pour la
 formation pratique que théorique. Passé ce délai, une nouvelle inscription est
@@ -123,11 +121,12 @@ Sessions d'examens et inscriptions à l'examen
 1
 L’examen théorique a lieu au printemps. L’épreuve de tir est organisée à
 raison de deux sessions par année, une en automne et une au printemps.
+2
+Le candidat est réputé inscrit à l'examen pour la session qui suit chaque
+période de formation, sauf avis contraire de sa part signifié au service 15 jours
 
 922.100
--3Le candidat est réputé inscrit à l'examen pour la session qui suit chaque
-période de formation, sauf avis contraire de sa part signifié au service 15 jours
-avant la session. Le service décide des exceptions pour de justes motifs.
+-3avant la session. Le service décide des exceptions pour de justes motifs.
 3
 Le candidat qui ne se présente pas à l'examen ou qui a subi un échec peut se
 réinscrire auprès du service, au plus tard dans les trente jours qui précèdent
@@ -137,8 +136,6 @@ Le candidat qui échoue aux épreuves de tir a la possibilité de refaire ces
 examens lors de la même session. Si cette deuxième tentative se solde par un
 échec, il doit se présenter à une nouvelle session, selon les modalités définies
 ci-dessus au 3ème alinéa.
-2
-
 Art. 7
 Commission d'examen
 1
@@ -180,9 +177,6 @@ Le candidat peut recourir auprès du Conseil d'Etat:
 a) contre le déroulement des épreuves;
 b) contre une appréciation arbitraire des travaux d'examen.
 
-922.100
--4-
-
 Chapitre 2: Surveillance de la chasse et de la faune sauvage
 Art. 10
 Formation de base et perfectionnement des gardes professionnels
@@ -190,9 +184,12 @@ Formation de base et perfectionnement des gardes professionnels
 Le surveillant de la faune doit posséder, au moment de son engagement, des
 connaissances au moins équivalentes à celles requises de la part du chasseur.
 Il est assermenté par le préfet.
-2
-Il est tenu de suivre annuellement les cours de formation complémentaire
+
+922.100
+-4Il est tenu de suivre annuellement les cours de formation complémentaire
 organisés par le Service ou par d'autres institutions.
+2
+
 Art. 11
 Organisation du gardiennage
 1
@@ -238,9 +235,7 @@ accomplissent leur service à des endroits et jours déterminés.
 A l’exclusion des périodes de vacances, le supérieur peut faire appel en tout
 temps à ses collaborateurs lorsqu’une situation particulière exige une
 intervention rapide ou une action spéciale ou collective.
-
-922.100
--5Art. 15
+Art. 15
 Collaboration entre gardes professionnels
 1
 En fonction des missions à accomplir, les gardes professionnels peuvent être
@@ -252,8 +247,9 @@ Equipements des gardes professionnels
 1
 A son entrée en fonctions, le garde professionnel reçoit un équipement de
 service dont il est responsable.
-2
-Le remplacement et la réparation du matériel de service se font aux frais de
+
+922.100
+-5Le remplacement et la réparation du matériel de service se font aux frais de
 l'Etat pour autant qu'il n'y a pas eu faute grave de la part de l'intéressé.
 3
 En outre, l'Etat contribue aux frais d'équipement personnel du garde
@@ -267,6 +263,8 @@ pour la médaille.
 En général, le surveillant est tenu de restituer l'équipement de service en cas
 de démission ou de renvoi. Le Conseil d’Etat fixe les critères d’aliénation
 éventuelle du matériel dans une directive.
+2
+
 Art. 17
 Organisation du gardiennage auxiliaire
 1
@@ -299,18 +297,17 @@ est attribué, et d'abattre:
 a) les prédateurs autorisés par la législation sur la chasse;
 b) le gibier blessé, malade ou dépérissant, en informant chaque fois et sans
 délai le garde professionnel.
-
-922.100
--6Il a la priorité pour effectuer des tirs d'assainissement dans les districts francs
+4
+Il a la priorité pour effectuer des tirs d'assainissement dans les districts francs
 de son secteur, dans la mesure où ces tirs dépassent les possibilités des gardes
 professionnels. Demeure réservé l'article 5 alinéa 2 LcChP.
-4
-
 Art. 20
 Fin d'activité des gardes auxiliaires
 La fin d'activité peut intervenir en tout temps et sans motif particulier par
 décision du Conseil d'Etat.
-Art. 21
+
+922.100
+-6Art. 21
 Autres surveillants de la faune sauvage
 Les autres surveillants de la faune sauvage, à savoir les membres des corps de
 la police cantonale, des polices municipales et des frontières:
@@ -357,9 +354,7 @@ chiens.
 S'il ne présente pas une quittance d'assurance responsabilité civile le
 couvrant pour la garantie précitée, le montant de la prime d'assurance
 collective de l'Etat sera perçu avec le prix du permis.
-
-922.100
--7Art. 26
+Art. 26
 Ouverture
 1
 La chasse s’ouvre le lundi du Jeûne fédéral.
@@ -369,7 +364,9 @@ permis ainsi que leur durée respective.
 3
 L’arrêté quinquennal mentionne également la date d’ouverture du permis A
 pour la première année du quinquennat suivant.
-Art. 27
+
+922.100
+-7Art. 27
 Armes de chasse
 1
 Pour la chasse à balle, il ne peut être utilisé que des armes à un seul coup, à
@@ -419,9 +416,8 @@ l’utilisation d’un poste de chasse.
 Dès qu’un chasseur se déplace avec un moyen de locomotion, il doit
 décharger son arme. Cette exigence peut être précisée par l’arrêté
 quinquennal.
-
-922.100
--8Le tir depuis l’intérieur d’un véhicule, même à l’arrêt, est en principe interdit.
+4
+Le tir depuis l’intérieur d’un véhicule, même à l’arrêt, est en principe interdit.
 A titre exceptionnel, une dérogation peut être accordée par le Service.
 5
 La détention et l'utilisation d’un poste de radio sont interdites.
@@ -431,7 +427,9 @@ La détention d’un téléphone portable est autorisée.
 Les instruments d’optique tels que les jumelles, longues-vues, lunettes de
 visée et télémètres sont autorisés. L’utilisation ou le transport d’appareils
 permettant d’éclairer la cible, tels que les systèmes infrarouges ou les
-amplificateurs de lumière sont interdits lors de l’exercice de la chasse.
+
+922.100
+-8amplificateurs de lumière sont interdits lors de l’exercice de la chasse.
 8
 La création ou l’utilisation de miradors à des fins de chasse est interdite.
 9
@@ -440,8 +438,6 @@ interdites. Le chasseur peut se dissimuler en utilisant les ressources
 disponibles sur place, une bâche ou quelque chose de similaire.
 L’aménagement d’un tel poste ne donne aucune exclusivité sur son utilisation.
 Il implique par contre une remise en état des lieux après la chasse.
-4
-
 Art. 30
 Races de chiens autorisées
 1
@@ -480,9 +476,7 @@ Art. 33
 Transport du chien
 Le transport de chiens au moyen d'un véhicule à moteur est soumis aux
 dispositions de la législation sur la protection des animaux.
-
-922.100
--9Art. 34
+Art. 34
 Chien de rouge
 1
 Durant la chasse haute, le chien de rouge ayant subi avec succès un examen
@@ -490,7 +484,9 @@ doit être tenu en laisse courte.
 2
 Le lâcher du chien, au-delà de la laisse longue, doit être motivé et annoncé
 préalablement dans chaque cas au garde professionnel.
-Art. 35
+
+922.100
+-9Art. 35
 Chasse les dimanches et jours fériés
 Il est interdit de chasser les dimanches et les jours fériés officiels.
 Art. 36
@@ -505,7 +501,7 @@ Chasse de nuit
 1
 Hormis la chasse aux carnassiers, la chasse de nuit est interdite, soit:
 a) en septembre: de 20 heures 30 à 6 heures 30;
-b) du 1er au 15 octobre: de 19 heures 30 à 7 heures;
+b) du 1er au 15 octobre: de 20 heures à 6 heures 45;2
 c) du 16 au 31 octobre: de 19 heures à 7 heures 30;
 d) du 1er novembre au 30 novembre: de 18 heures à 7 heures;
 e) du 1er décembre au 15 février: de 18 heures à 8 heures.
@@ -537,17 +533,16 @@ Sous réserve d’une disposition contraire dans un arrêté ou un avenant, les
 animaux suivants sont protégés: le mouflon, la chèvre de chamois allaitante et
 la chevrette allaitante, le cabri de chamois et le faon de chevreuil, la marmotte
 de l'année, ainsi que la laie allaitante.
-
-922.100
-- 10 Art. 42
+Art. 42
 Tir du gibier protégé ou non autorisé
 1
 Tout chasseur qui abat une pièce de gibier protégé a l’obligation de
 l’annoncer dans le plus bref délai et de le remettre personnellement au
 garde-chasse professionnel ou au poste de contrôle le plus proche de l’endroit
 d’abattage. Le cas échéant, le gibier abattu sera muni du bracelet de contrôle.
-2
-Il devra prendre toutes les mesures nécessaires à la conservation de ce gibier.
+
+922.100
+- 10 Il devra prendre toutes les mesures nécessaires à la conservation de ce gibier.
 Le chasseur qui ne se conforme pas à ces dispositions, qui cherche à soustraire
 le gibier aux organes de contrôle, à le mutiler en vue de le rendre
 méconnaissable, à l'abandonner volontairement ou à l'utiliser à son profit, sera
@@ -582,6 +577,8 @@ j) dans les cas sanctionnés par une amende, le trophée est confisqué au
 moment de la présentation du gibier;
 k) le chasseur a l’obligation de prendre en charge le gibier qu'il a abattu et
 correspondant aux cas susmentionnés.
+2
+
 Art. 43
 Marmottes dans la vallée de Saas
 Le permis de chasse ne donne pas le droit de chasser la marmotte dans la
@@ -591,18 +588,17 @@ Gibier blessé
 1
 Tout animal sur lequel le chasseur a tiré doit être recherché. Cette exigence
 peut être précisée par l’arrêté quinquennal.
-
-922.100
-- 11 La recherche du gibier blessé dans un district franc s'opère sans arme, après
+2
+La recherche du gibier blessé dans un district franc s'opère sans arme, après
 annonce au garde professionnel. S'il faut abattre le gibier, le concours d'un
 surveillant de la faune est obligatoire.
-2
-
 Art. 45
 Gibier à présenter
 Le cerf, le chamois, le chevreuil et le sanglier doivent être présentés
 conformément aux dispositions de l’arrêté ou de l’avenant.
-Art. 46
+
+922.100
+- 11 Art. 46
 Transport d'armes
 1
 Seul le chasseur muni d’un permis de chasse ou la personne au bénéfice
@@ -653,14 +649,14 @@ et il doit être mis à jour.
 4
 Le carnet signé par le chasseur doit être remis au Service dans les dix jours
 qui suivent la fermeture de la chasse concernée. Sans réception de ce
-
-922.100
-- 12 document après un rappel, l'autorité administrative prononce une sanction.
+document après un rappel, l'autorité administrative prononce une sanction.
 Art. 49
 Chats errants
 Seuls les organes de surveillance de la faune sauvage sont habilités à tirer les
 chats errants.
-Art. 50
+
+922.100
+- 12 Art. 50
 Arrêté et avenants
 Le Conseil d'Etat fixe pour le surplus, dans l'arrêté périodique et ses avenants,
 ainsi que dans les arrêtés spéciaux, les dispositions régissant la pratique de la
@@ -710,16 +706,16 @@ b) néglige de prendre les mesures que lui recommande le Service ou un
 surveillant de la faune sauvage, s'il existe un rapport raisonnable entre le
 coût effectif de ces mesures pour le lésé et l'ampleur du dommage qu'il
 s'agit de prévenir;
-
-922.100
-- 13 c) néglige tout entretien des moyens de prévention;
+c) néglige tout entretien des moyens de prévention;
 d) ne procède pas aux récoltes en temps voulu.
 Art. 54
 Administration de la preuve à futur
 1
 Dès la constatation du dommage, le lésé doit en informer sans délai le
 Service pour permettre à celui-ci de procéder à toutes les constatations utiles
-en vue de prévenir la perte d'un moyen de preuve ou de trop grandes
+
+922.100
+- 13 en vue de prévenir la perte d'un moyen de preuve ou de trop grandes
 difficultés dans l'administration de la preuve.
 2
 Le Service est notamment compétent pour requérir ou faire requérir des
@@ -767,16 +763,16 @@ les armes, les accessoires d’armes et les munitions (LArm), son ordonnance
 d’application, ainsi que la loi cantonale d’application de la LArm s’appliquent.
 2
 Est réputée prohibée:
-
-922.100
-- 14 a) en période de chasse, toute arme de tir non autorisée pour la chasse
+a) en période de chasse, toute arme de tir non autorisée pour la chasse
 considérée;
 b) hors de la période de chasse, toute arme de tir.
 Art. 59
 Types de clôtures compatibles avec les animaux sauvages
 La pose de fil de fer barbelé n’est autorisée que durant la période effective de
 pâture du bétail dans le lieu considéré. Dès la fin de la pâture, ce fil doit être
-soit retiré soit posé sur le sol. Le Service est compétent pour interdire ou faire
+
+922.100
+- 14 soit retiré soit posé sur le sol. Le Service est compétent pour interdire ou faire
 enlever d’autres types de clôture dangereux pour la faune sauvage.
 Art. 60
 Districts francs
@@ -823,9 +819,7 @@ pratique de chasse;
 i) le non-respect des prescriptions de sécurité lors de l’utilisation d’une arme
 durant la pratique de la chasse, en particulier les tirs non fichant, le
 manque de visibilité et/ou l’identification sommaire de la cible.
-
-922.100
-- 15 Art. 62
+Art. 62
 Dispositions transitoires
 Les candidats chasseurs qui ont commencé leur formation avant l’entrée en
 vigueur du présent règlement la poursuivent selon les anciennes dispositions.
@@ -833,15 +827,33 @@ Art. 63
 Abrogations
 Le présent règlement abroge le Règlement d’exécution de la loi sur la chasse
 du 12 décembre 1991.
-Art. 64
+
+922.100
+- 15 Art. 64
 Entrée en vigueur
-Le présent règlement entre en vigueur dès sa publication au Bulletin officiel.1
+Le présent règlement entre en vigueur dès sa publication au Bulletin officiel.
 Ainsi décidé en séance du Conseil d'Etat, à Sion, le 15 juin 2011.
 Le président du Conseil d'Etat: Jacques Melly
 Le chancelier d'Etat: Philipp Spörri
-
+Intitulé et modifications
+Règlement d'exécution de la loi sur la chasse
+du 15 juin 2011
 1
+Modification du 13 août 2014
+2
+Modification du 10 septembre 2014
 
 Powered by TCPDF (www.tcpdf.org)
 
-Entrée en vigueur le 1er juil. 2011 (BO No 26 2011)
+Publication
+BO No 26/2011
+
+Entrée en
+vigueur
+01.07.11
+
+BO No 34/2014
+BO No 38/2014
+
+02.10.14
+19.09.14
