@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141001-it-pdf-a.pdf"
+version: "2014-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141003/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141003-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 1° ottobre 2014)
+del 16 maggio 2007 (Stato 3 ottobre 2014)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -268,12 +268,11 @@ dell’USAV del 29 mar. 2012 (RU 2012 1607), dell’11 giu. 2012 (RU 2012 3469),
 30 set. 2013 (RU 2013 3265), del 6 nov. 2013 (RU 2013 4005), dell’11 nov. 2013 (RU
 2013 4089), del 13 nov. 2013 (RU 2013 4093), dell’11 dic. 2013 (RU 2013 5345), del
 7 gen. 2014 (RU 2014 203), del 24 gen. 2014 (RU 2014 391), del 18 feb. 2014 (RU 2014
-509), del 4 mar. 2014 (RU 2014 567), del 13 mar. 2014 (RU 2014 705), del 2 apr. 2014
-(RU 2014 873), del 15 mag. 2014 (RU 2014 1209), del 26 mag. 2014 (RU 2014 1265),
-del 12 giu. 2014 (RU 2014 1711), del 19 giu. 2014 (RU 2014 1887), del 15 lug. 2014
-(RU 2014 2377), del 16 lug. 2014 (RU 2014 2379), del 30 lug. 2014 (RU 2014 2469), del
-6 ago. 2014 (RU 2014 2497) e del 15 set. 2014, in vigore dal 1° ott. 2014 (RU 2014
-3017).
+509), del 13 mar. 2014 (RU 2014 705), del 2 apr. 2014 (RU 2014 873), del 15 mag. 2014
+(RU 2014 1209), del 26 mag. 2014 (RU 2014 1265), del 12 giu. 2014 (RU 2014 1711),
+del 19 giu. 2014 (RU 2014 1887), del 15 lug. 2014 (RU 2014 2377), del 16 lug. 2014
+(RU 2014 2379), del 30 lug. 2014 (RU 2014 2469), del 6 ago. 2014 (RU 2014 2497), del
+15 set. 2014 (RU 2014 3017) e del 24 set. 2014, in vigore dal 3 ott. 2014 (RU 2014 3139).
 
 916.443.106
 
@@ -322,7 +321,7 @@ importazioni e il transito nella Comunità di pollame e
 prodotti a base di pollame e che definisce le condizioni di
 certificazione veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
-n. 166/2014, GU L 54 del 22.2.2014, pag. 2.
+n. 952/2014, GU L 273 del 13.9.2014, pag. 1.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
@@ -395,9 +394,9 @@ per le importazioni nell’Unione di determinati volatili e le
 relative condizioni di quarantena, versione della GU L 47
 del 20.2.2013, pag. 1.
 Decisione 2007/25/CE della Commissione, del
-22 dicembre 2006, relativa a talune misure di protezione
-contro l’influenza aviaria ad alta patogenicità e ai movimenti
-di volatili al seguito dei rispettivi proprietari all’interno della
+22 dicembre 2006, relativa a talune misure di protezione contro
+l’influenza aviaria ad alta patogenicità e ai movimenti di
+volatili al seguito dei rispettivi proprietari all’interno della
 Comunità, GU L 8 del 13.1.2007, pag. 29;
 modificata in ultimo dalla decisione di esecuzione
 2013/635/UE, GU L 293 del 5.11.2013, pag. 40.
@@ -412,7 +411,8 @@ Regolamento (CE) n. 119/2009 della Commissione, del
 9 febbraio 2009, che stabilisce un elenco di paesi terzi, o di
 parti di essi, nonché i requisiti di certificazione veterinaria ai
 fini dell’importazione nella Comunità, o del transito sul suo
-territorio, della carne dei leporidi selvatici, di alcuni mammiferi terrestri selvatici e dei conigli d’allevamento, GU L 39 del
+territorio, della carne dei leporidi selvatici, di alcuni mammiferi
+terrestri selvatici e dei conigli d’allevamento, GU L 39 del
 10.2.2009, pag. 12;
 modificato in ultimo dal regolamento di esecuzione
 (UE) n. 191/2013, GU L 62 del 6.3.2013, pag. 22.
@@ -710,6 +710,12 @@ modifica le direttive 90/426/CEE e 92/65/CEE e che abroga
 la direttiva 72/462/CEE, GU L 139 del 30.4.2004, pag. 321;
 modificata in ultimo dalla decisione di esecuzione
 2012/253/UE, GU L 125 del 12.5.2012, pag. 51.
+Regolamento (UE) n. 206/2010 della Commissione, del
+12 marzo 2010, che istituisce elenchi di paesi terzi, territori
+o loro parti autorizzati a introdurre nell’Unione europea
+determinati animali e carni fresche e che definisce le
+condizioni di certificazione veterinaria, GU L 73 del 20.3.2010,
+pag. 1;
 
 10
 
@@ -721,12 +727,6 @@ Categoria
 
 Testo normativo dell’UE
 
-Regolamento (UE) n. 206/2010 della Commissione, del
-12 marzo 2010, che istituisce elenchi di paesi terzi, territori
-o loro parti autorizzati a introdurre nell’Unione europea
-determinati animali e carni fresche e che definisce le
-condizioni di certificazione veterinaria, GU L 73 del 20.3.2010,
-pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 1044/2013, GU L 284 del 26.10.2013, pag. 12.
 Decisione 2005/290/CE della Commissione, del 4 aprile 2005,
@@ -779,19 +779,19 @@ GU L 45 del 15.2.2014, pag. 24.
 Decisione 93/196/CEE della Commissione, del
 5 febbraio 1993, relativa alle condizioni di polizia sanitaria e
 alla certificazione veterinaria cui sono subordinate le importazioni di equidi da macello, GU L 86 del 6.4.1993, pag. 7;
+modificata in ultimo dalla decisione di esecuzione
+2013/718/UE, GU L 326 del 6.12.2013, pag. 49.
 
 11
 
 916.443.106
 
-Categoria
-
 Produzione agricola
+
+Categoria
 
 Testo normativo dell’UE
 
-modificata in ultimo dalla decisione di esecuzione
-2013/718/UE, GU L 326 del 6.12.2013, pag. 49.
 6. equidi registrati
 ed equidi da riproduzione
 e produzione
@@ -815,7 +815,7 @@ importazioni e il transito nella Comunità di pollame e
 prodotti a base di pollame e che definisce le condizioni di
 certificazione veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
-n. 166/2014, GU L 54 del 22.2.2014, pag. 2.
+n. 952/2014, GU L 273 del 13.9.2014, pag. 1.
 
 8. embrioni di bovini
 
@@ -1037,11 +1037,9 @@ Regolamento (UE) n. 142/2011 della Commissione, del
 25 febbraio 2011, recante disposizioni di applicazione del
 regolamento (CE) n. 1069/2009 del Parlamento europeo e
 del Consiglio recante norme sanitarie relative ai sottoprodotti
-di origine animale e ai prodotti derivati non destinati al
-consumo umano, e della direttiva 97/78/CE del Consiglio per
-quanto riguarda taluni campioni e articoli non sottoposti a
-controlli veterinari alla frontiera, GU L 54 del 26.2.2011,
-pag. 1;
+di origine animale e ai prodotti derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per quanto
+riguarda taluni campioni e articoli non sottoposti a controlli
+veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1;
 modificato in ultimo dal regolamento (UE) n. 717/2013,
 GU L 201 del 26.7.2013, pag. 31.
 
@@ -1164,7 +1162,6 @@ Decisione 2003/56/CE della Commissione, del 24 gennaio
 2003, relativa ai certificati sanitari per l’importazione di
 animali vivi e di prodotti di origine animale dalla Nuova
 Zelanda, GU L 22 del 25.1.2003, pag. 38;
-modificata in ultimo dalla decisione 2006/855/CE della Commissione, del 24 agosto 2006, che modifica la decisione
 
 16
 
@@ -1176,6 +1173,7 @@ Categoria
 
 Testo normativo dell’UE
 
+modificata in ultimo dalla decisione 2006/855/CE della Commissione, del 24 agosto 2006, che modifica la decisione
 2003/56/CE relativa ai certificati sanitari per l’importazione di
 animali vivi e di prodotti di origine animale dalla Nuova
 Zelanda, GU L 338 del 5.12.2006, pag. 45.
@@ -1204,10 +1202,9 @@ GU L 95 del 29.3.2014, pag. 1.
 
 2. suini domestici vivi
 
-Regolamento di esecuzione (UE) n. 750/2014 della
-Commissione, del 10 luglio 2014, recante misure di protezione
-in relazione alla diarrea epidemica del suino per quanto
-riguarda le prescrizioni di polizia sanitaria per lʼintroduzione
+Regolamento di esecuzione (UE) n. 750/2014 della Commissione, del 10 luglio 2014, recante misure di protezione in
+relazione alla diarrea epidemica del suino per quanto riguarda
+le prescrizioni di polizia sanitaria per lʼintroduzione
 nellʼUnione di animali della specie suina, versione della
 GU L 203 dellʼ11.7.2014, pag. 91.
 
@@ -1439,12 +1436,10 @@ Introdotto dal n. II dell’O del DFI del 27 ago. 2008 (RU 2008 4443). Nuovo tes
 n. I cpv. 2 dell’O dell’USAV del 22 apr. 2013, in vigore dal 26 apr. 2013 (RU 2013
 1263).
 Regolamento (UE) n. 142/2011 della Commissione, del 25 feb. 2011, recante disposizioni
-di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del
-Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti
-derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per
-quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla
-frontiera, GU L 54 del 26.2.2011, pag. 1; modificato in ultimo dal regolamento (UE)
-n. 294/2013, GU L 98 del 6.4.2013, pag. 1.
+di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per quanto
+riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera, GU L
+54 del 26.2.2011, pag. 1; modificato in ultimo dal regolamento (UE) n. 294/2013,
+GU L 98 del 6.4.2013, pag. 1.
 
 21
 
