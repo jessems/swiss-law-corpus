@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 152.100"
 title: "Geschäftsordnung des Einwohnerrats der Einwohnergemeinde Riehen"
 lang: "de"
-version: "2014-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20152.100/versions/2727/show_as_json"
+version: "2014-10-03"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20152.100/versions/3102/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4984"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 152.100
 
 Geschäftsordnung des Einwohnerrats der Einwohnergemeinde Riehen
 
-Vom 24. Oktober 2002 (Stand 1. Mai 2014)
+Vom 24. Oktober 2002 (Stand 3. Oktober 2014)
 
 Der Einwohnerrat der Einwohnergemeinde Riehen
 
@@ -76,6 +76,8 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 <sup>1</sup> Für die Teilnahme an den Sitzungen des Einwohnerrats oder einer seiner Kommissionen wird ein Sitzungsgeld ausgerichtet, dessen Höhe durch den Rat mit dem entsprechenden Leistungsauftrag festgesetzt wird. Einzelheiten regelt das Ratsbüro.
 
 <sup>2</sup> Ratsmitglieder, denen durch die Teilnahme an Sitzungen ein Erwerbsausfall oder sonstige ausserordentliche Auslagen entstehen, können einen angemessenen Ausgleich beanspruchen. Über derartige Anträge entscheidet das Ratsbüro.
+
+<sup>3</sup> Ein Kommissionsmitglied kann für seinen ausserordentlichen Aufwand in der Kommissionsarbeit mit Zustimmung des Kommissionspräsidiums begründeten Antrag an das Ratsbüro auf eine angemessene Entschädigung stellen. Die Einzelheiten regelt das Ratsbüro. \*
 
 ###### § 10 Rücktritt
 
@@ -601,6 +603,7 @@ KB 20.11.2002
 | 28.04.2010 | 07.06.2010 | § 56 Abs. 1 | geändert | - |
 | 28.04.2010 | 07.06.2010 | § 57 | totalrevidiert | - |
 | 25.09.2013 | 01.05.2014 | § 50 Abs. 4 | eingefügt | - |
+| 27.08.2014 | 03.10.2014 | § 9 Abs. 3 | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -610,6 +613,7 @@ KB 20.11.2002
 | § 2 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 2 Abs. 2 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 5 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
+| § 9 Abs. 3 | 27.08.2014 | 03.10.2014 | eingefügt | - |
 | § 16 | 28.04.2010 | 07.06.2010 | totalrevidiert | - |
 | § 18 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 19 | 28.04.2010 | 07.06.2010 | totalrevidiert | - |
