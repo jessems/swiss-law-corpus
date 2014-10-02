@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141001-fr-pdf-a.pdf"
+version: "2014-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141003/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141003-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 1er octobre 2014)
+du 16 mai 2007 (Etat le 3 octobre 2014)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -274,12 +274,12 @@ ch. I des O de l’OSAV du 29 mars 2012 (RO 2012 1607), du 11 juin 2012 (RO 2012
 30 sept. 2013 (RO 2013 3265), du 6 nov. 2013 (RO 2013 4005), du 11 nov. 2013
 (RO 2013 4089), du 13 nov. 2013 (RO 2013 4093), du 11 déc. 2013 (RO 2013 5345), du
 7 janv. 2014 (RO 2014 203), du 24 janv. 2014 (RO 2014 391), du 18 fév. 2014
-(RO 2014 509), du 4 mars 2014 (RO 2014 567), du 13 mars 2014 (RO 2014 705), du
-2 avr. 2014 (RO 2011 873), du 15 mai 2014 (RO 2014 1209), du 26 mai 2014
-(RO 2014 1265), du 12 juin 2014 (RO 2014 1711), du 19 juin 2014 (RO 2014 1887), du
-15 juil. 2014 (RO 2014 2377), du 16 juil. 2014 (RO 2014 2379) et du 30 juil. 2014
-(RO 2014 2469), du 6 août 2014 (RO 2014 2497) et du 15 sept. 2014, en vigueur depuis
-le 1er oct. 2014 (RO 2014 3017).
+(RO 2014 509), du 13 mars 2014 (RO 2014 705), du 2 avr. 2014 (RO 2011 873),
+du 15 mai 2014 (RO 2014 1209), du 26 mai 2014 (RO 2014 1265), du 12 juin 2014
+(RO 2014 1711), du 19 juin 2014 (RO 2014 1887), du 15 juil. 2014 (RO 2014 2377), du
+16 juil. 2014 (RO 2014 2379) et du 30 juil. 2014 (RO 2014 2469), du 6 août 2014
+(RO 2014 2497), du 15 sept. 2014 (RO 2014 3017) et du 24 sept. 2014, en vigueur depuis
+le 3 oct. 2014 (RO 2014 3139).
 
 O du DFI sur les contrôles OITE
 
@@ -330,7 +330,7 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
 vétérinaire, JO L 226 du 23.8.2008, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 166/2014, JO L 54 du 22.2.2014, p. 2.
+no 952/2014, JO L 273 du 13.9.2014, p. 1.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
@@ -836,7 +836,7 @@ Communauté et transiter par celle-ci ainsi que les règles en
 matière de certification vétérinaire, JO L 226 du 23.8.2008,
 p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 166/2014, JO L 54 du 22.2.2014, p. 2.
+no 952/2014, JO L 273 du 13.9.2014, p. 1.
 
 8. embryons d’animaux
 de l’espèce bovine
@@ -1182,17 +1182,13 @@ règlement (CE) no 1162/2009, JO L 12 du 14.1.2012, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 468/2012, JO L 144 du 5.6.2012, p. 1.
 
-4. Pays tiers bénéficiant des certificats vétérinaires officiels simplifiés
-Catégorie
-
 16
-
-Texte législatif de l’UE
 
 O du DFI sur les contrôles OITE
 
 916.443.106
 
+4. Pays tiers bénéficiant des certificats vétérinaires officiels simplifiés
 Catégorie
 
 Texte législatif de l’UE
