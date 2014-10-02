@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 152.100"
 title: "Geschäftsordnung des Einwohnerrats der Einwohnergemeinde Riehen"
 lang: "de"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/21840/de"
+version: "2014-10-03"
+source: "https://www.lexfind.ch/tolv/21841/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4984"
 format: "pdf"
 ---
@@ -15,10 +15,11 @@ RiE 152.100
 
 Geschäftsordnung des Einwohnerrats der
 Einwohnergemeinde Riehen
-Vom 24. Oktober 2002 (Stand 1. Mai 2014)
+Vom 24. Oktober 2002 (Stand 3. Oktober 2014)
 Der Einwohnerrat der Einwohnergemeinde Riehen
 erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21
-Abs. 3 lit. b, 22 Abs. 3 der Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002 1) folgende Geschäftsordnung:
+Abs. 3 lit. b, 22 Abs. 3 der Gemeindeordnung der Einwohnergemeinde
+Riehen vom 27. Februar 2002 1) folgende Geschäftsordnung:
 
 I. Allgemeines
 § 1.
@@ -46,9 +47,10 @@ Einberufung
 Die Präsidentin oder der Präsident legt nach Rücksprache mit der
 Gemeindepräsidentin oder dem Gemeindepräsidenten die Traktandenliste fest. 3)
 2
-Sie oder er stellt den Mitgliedern des Einwohnerrats und des Gemeinderats die Einladung und die Traktandenliste spätestens am
-sechzehnten Tag vor der Sitzung zu. In dringenden Ausnahmefällen
-ist diese Frist nicht bindend. 4)
+Sie oder er stellt den Mitgliedern des Einwohnerrats und des
+Gemeinderats die Einladung und die Traktandenliste spätestens am
+sechzehnten Tag vor der Sitzung zu. In dringenden Ausnahmefällen ist
+diese Frist nicht bindend. 4)
 3
 Wird eine Fortsetzungssitzung geplant, so ist in der Einladung darauf
 hinzuweisen.
@@ -80,9 +82,9 @@ RiE 152.100
 
 Riehen: Einwohnergemeinde
 
-Publikum und Medienleute haben sich an die Anordnungen der Präsidentin oder des Präsidenten zu halten. Bild- und Tonaufnahmen
-sind während den Sitzungen nur mit Bewilligung der Präsidentin oder
-des Präsidenten und nach Bekanntgabe an den Rat gestattet.
+Publikum und Medienleute haben sich an die Anordnungen der Präsidentin oder des Präsidenten zu halten. Bild- und Tonaufnahmen sind
+während den Sitzungen nur mit Bewilligung der Präsidentin oder des
+Präsidenten und nach Bekanntgabe an den Rat gestattet.
 3
 
 § 4.
@@ -124,8 +126,7 @@ besteht nicht.
 
 Beschlussfähigkeit
 
-Abstimmungen und Wahlen sind nur gültig, wenn mindestens 21
-Mitglieder des Einwohnerrats anwesend sind.
+Abstimmungen und Wahlen sind nur gültig, wenn mindestens 21 Mitglieder des Einwohnerrats anwesend sind.
 1
 
 § 8.
@@ -141,8 +142,9 @@ und Anträge stellen wie die Mitglieder des Einwohnerrats.
 Entschädigung
 
 Für die Teilnahme an den Sitzungen des Einwohnerrats oder einer
-seiner Kommissionen wird ein Sitzungsgeld ausgerichtet, dessen
-Höhe durch den Rat mit dem entsprechenden Leistungsauftrag festgesetzt wird. Einzelheiten regelt das Ratsbüro.
+seiner Kommissionen wird ein Sitzungsgeld ausgerichtet, dessen Höhe
+durch den Rat mit dem entsprechenden Leistungsauftrag festgesetzt
+wird. Einzelheiten regelt das Ratsbüro.
 1
 
 5)
@@ -155,9 +157,9 @@ Geschäftsordnung des Einwohnerrates
 
 RiE 152.100
 
-Ratsmitglieder, denen durch die Teilnahme an Sitzungen ein Erwerbsausfall oder sonstige ausserordentliche Auslagen entstehen,
-können einen angemessenen Ausgleich beanspruchen. Über derartige
-Anträge entscheidet das Ratsbüro.
+Ratsmitglieder, denen durch die Teilnahme an Sitzungen ein Erwerbsausfall oder sonstige ausserordentliche Auslagen entstehen, können einen angemessenen Ausgleich beanspruchen. Über derartige Anträge entscheidet das Ratsbüro.
+3
+Ein Kommissionsmitglied kann für seinen ausserordentlichen Aufwand in der Kommissionsarbeit mit Zustimmung des Kommissionspräsidiums begründeten Antrag an das Ratsbüro auf eine angemessene Entschädigung stellen. Die Einzelheiten regelt das Ratsbüro. 6)
 2
 
 § 10.
@@ -193,8 +195,7 @@ Bei Verhinderung vertritt die Statthalterin oder der Statthalter die
 Präsidentin oder den Präsidenten.
 3
 Die Präsidentin oder der Präsident und die Statthalterin oder der
-Statthalter können unmittelbar nach Ablauf der Amtsdauer nicht
-wieder in die gleiche Funktion gewählt werden.
+Statthalter können unmittelbar nach Ablauf der Amtsdauer nicht wieder in die gleiche Funktion gewählt werden.
 1
 
 § 13.
@@ -218,22 +219,24 @@ Das Ratsbüro kann der Präsidentin oder dem Präsidenten weitere
 Aufgaben übertragen.
 1
 
+6)
+
+§ 9 Abs. 3 beigefügt durch ER vom 27. 8. 2014 (wirksam seit 3. 10. 2014).
+
+3
+
+RiE 152.100
 § 14.
+
+Riehen: Einwohnergemeinde
 
 Fraktionen
 
 Drei oder mehr Mitglieder des Einwohnerrats können zusammen
 eine Fraktion bilden.
-1
-
-3
-
-RiE 152.100
-
-Riehen: Einwohnergemeinde
-
-Eine Fraktion teilt dem Ratssekretariat ihre Bezeichnung, ihre Mitglieder sowie ihr Präsidium mit.
 2
+Eine Fraktion teilt dem Ratssekretariat ihre Bezeichnung, ihre Mitglieder sowie ihr Präsidium mit.
+1
 
 § 15.
 
@@ -245,8 +248,8 @@ und untersteht der Präsidentin oder dem Präsidenten.
 2
 Dem Ratssekretariat obliegen insbesondere folgende Aufgaben:
 a)
-Organisation und Protokollierung der Sitzungen des Rats
-und seiner Kommissionen
+Organisation und Protokollierung der Sitzungen des Rats und
+seiner Kommissionen
 b)
 Beratung der Präsidentin oder des Präsidenten, der Kommissionen und der Ratsmitglieder
 c)
@@ -255,7 +258,7 @@ d)
 Führung der allgemeinen Kanzleigeschäfte.
 1
 
-§ 16. 6)
+§ 16. 7)
 
 Protokoll
 
@@ -290,7 +293,7 @@ Erfolgt ein Bericht des Gemeinderats oder einer Kommission aus
 Gründen der Dringlichkeit in mündlicher Form, ist ein allfälliger Antrag spätestens vor Beginn der Sitzung schriftlich vorzulegen.
 1
 
-6)
+7)
 
 4
 
@@ -305,7 +308,7 @@ RiE 152.100
 Beratung
 
 Das Ratsbüro entscheidet, ob Vorlagen und Berichte des Gemeinderats zuerst im Plenum behandelt oder durch eine oder gegebenenfalls
-mehrere Kommissionen vorberaten werden. In der Regel werden diese Geschäfte durch die zuständige Sachkommission oder, falls das Geschäft in deren Zuständigkeitsbereich fällt, durch die Geschäftsprüfungskommission oder die Finanzkoordinationskommission vorberaten. 7)
+mehrere Kommissionen vorberaten werden. In der Regel werden diese Geschäfte durch die zuständige Sachkommission oder, falls das Geschäft in deren Zuständigkeitsbereich fällt, durch die Geschäftsprüfungskommission oder die Finanzkoordinationskommission vorberaten. 8)
 2
 Für die Behandlung von Volksinitiativen gelten die §§ 37 bis 41 der
 Ordnung der politischen Rechte.
@@ -317,7 +320,7 @@ Für die Behandlung von Volksanregungen im Einwohnerrat gelten
 sinngemäss die Bestimmungen über die Motion (§ 36).
 1
 
-§ 19. 8)
+§ 19. 9)
 
 Berichterstattung
 
@@ -333,7 +336,7 @@ Das Wort wird zuerst den zur Berichterstattung bestimmten Mitgliedern des Gemein
 2
 Ist das Geschäft durch eine Kommission vorberaten worden, erhalten nach den Mitgliedern des Gemeinderats die zur Berichterstattung
 bestimmten Mitglieder der Kommission das Wort. Es folgen die Fraktions- und anschliessend die Einzelvoten. Nach der Debatte erhalten
-Kommission und Gemeinderat Gelegenheit für ein Schlussvotum. 9)
+Kommission und Gemeinderat Gelegenheit für ein Schlussvotum. 10)
 3
 Den Mitgliedern des Einwohnerrats und des Gemeinderats wird das
 Wort zur gleichen Sache höchstens zweimal erteilt. Davon ausgenommen sind Ordnungsanträge und Fragen.
@@ -354,10 +357,10 @@ gestellt werden. Eine Begründung ist nicht zulässig.
 
 § 18 Abs. 1 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 § 19 geändert durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-9)
+10)
 § 20 Abs. 2 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-7)
 8)
+9)
 
 5
 
@@ -369,7 +372,7 @@ Riehen: Einwohnergemeinde
 Anträge
 
 Sachanträge betreffen Annahme, Änderung oder Ablehnung einer
-Vorlage oder einzelner Teile davon. Änderungsanträge sind der Präsidentin oder dem Präsidenten schriftlich und unterzeichnet einzureichen; einfach erfassbare Anträge können auch mündlich gestellt werden. 10)
+Vorlage oder einzelner Teile davon. Änderungsanträge sind der Präsidentin oder dem Präsidenten schriftlich und unterzeichnet einzureichen; einfach erfassbare Anträge können auch mündlich gestellt werden. 11)
 2
 Ordnungsanträge betreffen das Beratungsverfahren. Sie können jederzeit gestellt werden und sind in der Regel sofort zu behandeln.
 3
@@ -403,8 +406,8 @@ durch unsachliche Bemerkungen die Verhandlungen stört oder sonstwie die Geschä
 den Präsidenten zur Ordnung gerufen.
 2
 In schweren Fällen oder bei mehrfachem Verstoss während der gleichen Sitzung entscheidet der Rat über den Ausschluss des Mitglieds
-von der Sitzung. Ein Ausschluss hat den Verlust des Sitzungsgeldes
-zur Folge.
+von der Sitzung. Ein Ausschluss hat den Verlust des Sitzungsgeldes zur
+Folge.
 1
 
 § 23.
@@ -426,7 +429,7 @@ Die Ratssekretärin oder der Ratssekretär stellt zu Beginn der Sitzung durch Na
 gibt Entschuldigungen bekannt. Ein Namensaufruf kann auch im Verlauf der Sitzung angeordnet werden.
 1
 
-10)
+11)
 
 6
 
@@ -472,7 +475,7 @@ auf diesen Antrag zu beschränken und darüber abzustimmen, bevor
 die inhaltliche Beratung weitergeführt wird.
 1
 
-§ 27. 11)
+§ 27. 12)
 
 Zweite Lesung
 
@@ -495,7 +498,7 @@ seine Zuständigkeit fallen, der Gesamtheit der Stimmberechtigten
 zum Entscheid vorlegen (§ 47 der Ordnung der politischen Rechte).
 1
 
-11)
+12)
 
 § 27 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 
@@ -544,7 +547,7 @@ Falle einer Stimmengleichheit gilt der Antrag als abgelehnt.
 1
 2
 
-§ 32. 12)
+§ 32. 13)
 
 Mehr
 
@@ -557,15 +560,15 @@ V. Wahlen
 
 Verfahren
 
-Wahlen erfolgen geheim. Die Präsidentin oder der Präsident kann
-an den Wahlen teilnehmen.
+Wahlen erfolgen geheim. Die Präsidentin oder der Präsident kann an
+den Wahlen teilnehmen.
 2
 Vor der Wahl dürfen nur die Namen der Kandidierenden oder der
 Rückzug einer Kandidatur bekannt gegeben werden. Eine Diskussion
 findet nicht statt.
 1
 
-12)
+13)
 
 8
 
@@ -623,10 +626,10 @@ Eine Motion ist zwanzig Tage vor der Sitzung dem Ratssekretariat
 schriftlich und durch mindestens ein Mitglied des Einwohnerrats unterzeichnet einzureichen. Sie wird mit den Sitzungsunterlagen verschickt.
 3
 Der Einwohnerrat entscheidet in der nächsten Sitzung über die
-Überweisung. Er kann eine Motion auch als Anzug überweisen.
-Wenn weder aus dem Rat noch seitens des Gemeinderats dagegen
-opponiert wird, gilt sie als überwiesen. Eine überwiesene Motion
-kann nicht mehr zurückgezogen werden.
+Überweisung. Er kann eine Motion auch als Anzug überweisen. Wenn
+weder aus dem Rat noch seitens des Gemeinderats dagegen opponiert
+wird, gilt sie als überwiesen. Eine überwiesene Motion kann nicht
+mehr zurückgezogen werden.
 1
 
 9
@@ -636,8 +639,8 @@ RiE 152.100
 Riehen: Einwohnergemeinde
 
 Der Gemeinderat unterbreitet eine entsprechende Vorlage innert
-zwei Jahren. Diese Frist kann aufgrund eines Zwischenberichts um
-ein Jahr verlängert werden.
+zwei Jahren. Diese Frist kann aufgrund eines Zwischenberichts um ein
+Jahr verlängert werden.
 5
 Tritt der Einwohnerrat auf die Vorlage ein, gilt die Motion als erfüllt
 und sie wird abgeschrieben.
@@ -659,17 +662,16 @@ Ein Anzug ist zwanzig Tage vor der Sitzung dem Ratssekretariat
 schriftlich und durch mindestens ein Mitglied des Einwohnerrats unterzeichnet einzureichen. Er wird mit den Sitzungsunterlagen verschickt.
 4
 Der Einwohnerrat entscheidet in der nächsten Sitzung über die
-Überweisung. Ein Anzug gilt als überwiesen, wenn dagegen weder
-aus dem Rat noch seitens des Gemeinderats opponiert wird. Ein
-überwiesener Anzug kann nicht mehr zurückgezogen werden.
+Überweisung. Ein Anzug gilt als überwiesen, wenn dagegen weder aus
+dem Rat noch seitens des Gemeinderats opponiert wird. Ein überwiesener Anzug kann nicht mehr zurückgezogen werden.
 5
 Der Gemeinderat oder die angesprochene Kommission prüft die in
 einem Anzug gestellten Begehren und berichtet dem Einwohnerrat
-innert Jahresfrist über das Ergebnis der Prüfung. Diese Frist kann
-aufgrund eines Zwischenberichts um ein Jahr verlängert werden.
+innert Jahresfrist über das Ergebnis der Prüfung. Diese Frist kann aufgrund eines Zwischenberichts um ein Jahr verlängert werden.
 6
 Ein Anzug wird durch Abschreibungsbeschluss erledigt. Lehnt der
-Rat einen entsprechenden Antrag ab, so ist innert Jahresfrist ein neuer Bericht mit Antrag vorzulegen.
+Rat einen entsprechenden Antrag ab, so ist innert Jahresfrist ein neuer
+Bericht mit Antrag vorzulegen.
 7
 Der Gemeinderat und die Kommissionen berichten jedes Jahr über
 nicht erledigte Anzüge.
@@ -700,7 +702,9 @@ RiE 152.100
 
 Der Einwohnerrat entscheidet in der nächsten Sitzung über die
 Überweisung. Er kann den Parlamentarischen Auftrag abändern und,
-falls nicht bereits der eingereichte Auftrag eine Frist enthält, dem Gemeinderat eine angemessene Frist zur Erledigung setzen. Der Gemeinderat kann zum Auftrag Stellung nehmen und Anträge stellen.
+falls nicht bereits der eingereichte Auftrag eine Frist enthält, dem
+Gemeinderat eine angemessene Frist zur Erledigung setzen. Der
+Gemeinderat kann zum Auftrag Stellung nehmen und Anträge stellen.
 5
 Der Gemeinderat unterbreitet dem Einwohnerrat innert der gesetzten Frist je nach Inhalt des Parlamentarischen Auftrags die verlangte
 Vorlage oder einen Bericht über das Ergebnis seiner Prüfung, in dem
@@ -711,7 +715,7 @@ Der Parlamentarische Auftrag gilt als erledigt, wenn der Gemeinderat dem Einwohn
 Auftrag abschreiben oder stehen lassen will.
 4
 
-§ 39. 13)
+§ 39. 14)
 
 Interpellation
 
@@ -743,10 +747,11 @@ Die Kleine Anfrage wird mit den Sitzungsunterlagen verschickt. Die
 Präsidentin oder der Präsident stellt in der nächsten Sitzung den Eingang der Kleinen Anfrage fest und leitet diese an den Gemeinderat
 weiter.
 3
-Der Gemeinderat beantwortet die Kleine Anfrage schriftlich innerhalb eines halben Jahres. Mit der Beantwortung ist die Kleine Anfrage erledigt.
+Der Gemeinderat beantwortet die Kleine Anfrage schriftlich innerhalb eines halben Jahres. Mit der Beantwortung ist die Kleine Anfrage
+erledigt.
 1
 
-13)
+14)
 
 § 39 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 
@@ -780,14 +785,13 @@ Ratsbüro
 
 Das Ratsbüro ist das Lenkungsorgan des Einwohnerrats. Es besteht
 aus der Präsidentin oder dem Präsidenten und der Statthalterin oder
-dem Statthalter des Rats und mindestens drei weiteren Mitgliedern. 14)
+dem Statthalter des Rats und mindestens drei weiteren Mitgliedern. 15)
 2
 Das Ratsbüro erlässt Richtlinien über Protokollführung, Archivierung von Ratsakten, Entschädigungen gemäss § 9 und, soweit erforderlich, weitere den Ratsbetrieb betreffende Angelegenheiten. Die
 Richtlinien werden dem Rat schriftlich zur Kenntnis gebracht.
 3
-Das Ratsbüro bestimmt, soweit erforderlich, die federführende
-Sachkommission (§ 46 Abs. 4) und entscheidet ferner über die Verwendung von Mitteln im Zusammenhang mit dem Ratsbetrieb sowie
-über strittige innere Angelegenheiten des Rats.
+Das Ratsbüro bestimmt, soweit erforderlich, die federführende Sachkommission (§ 46 Abs. 4) und entscheidet ferner über die Verwendung
+von Mitteln im Zusammenhang mit dem Ratsbetrieb sowie über strittige innere Angelegenheiten des Rats.
 1
 
 § 43.
@@ -811,7 +815,7 @@ c)
 den ordnungsgemässen Vollzug der Beschlüsse des Einwohnerrats.
 1
 
-14)
+15)
 
 § 42 Abs. 1 geändert durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 
@@ -822,15 +826,15 @@ Geschäftsordnung des Einwohnerrates
 RiE 152.100
 
 Der Geschäftsprüfungskommission steht das Recht auf Akteneinsicht zu, soweit diese zur Erfüllung ihrer Aufgabe notwendig ist. Sie
-trifft Vorkehrungen zum Geheimnisschutz. 15)
+trifft Vorkehrungen zum Geheimnisschutz. 16)
 5
-Behördenmitglieder und Mitarbeitende der Gemeinde sind ihr gegenüber auskunftspflichtig. 16)
+Behördenmitglieder und Mitarbeitende der Gemeinde sind ihr gegenüber auskunftspflichtig. 17)
 6
 Die Geschäftsprüfungskommission erstattet mindestens einmal pro
-Jahr Bericht über ihre Feststellungen und stellt Antrag. 17)
+Jahr Bericht über ihre Feststellungen und stellt Antrag. 18)
 4
 
-§ 43a. 18)
+§ 43a. 19)
 
 Finanzkoordinationskommission
 
@@ -847,12 +851,12 @@ weitere finanzpolitische Fragen.
 
 Wahlprüfungskommission
 
-Die Wahlprüfungskommission besteht aus fünf Mitgliedern. Sie
-prüft die Gültigkeit der Wahlen in den Einwohnerrat, in den Gemeinderat und in das Gemeindepräsidium. Sie erstattet dem Einwohnerrat
-Bericht und stellt Antrag.
+Die Wahlprüfungskommission besteht aus fünf Mitgliedern. Sie prüft
+die Gültigkeit der Wahlen in den Einwohnerrat, in den Gemeinderat
+und in das Gemeindepräsidium. Sie erstattet dem Einwohnerrat Bericht und stellt Antrag.
 1
 
-§ 45. 19)
+§ 45. 20)
 
 Kommission für Volksanregungen und Petitionen
 
@@ -876,13 +880,13 @@ Geschäften der verschiedenen Politikbereiche Sachkommissionen.
 § 43 Abs. 4 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 § 43 Abs. 5 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 § 43 Abs. 6 beigefügt durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-18)
-§ 43a eingefügt durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 19)
+§ 43a eingefügt durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
+20)
 § 45 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-15)
 16)
 17)
+18)
 
 13
 
@@ -893,7 +897,7 @@ Riehen: Einwohnergemeinde
 Er bestimmt in seiner konstituierenden Sitzung Anzahl und Grösse
 der Kommissionen und weist jeder Sachkommission einen oder mehrere Politikbereiche zu. Die Kommissionen sollen in der Regel nicht
 weniger als fünf und nicht mehr als neun Mitglieder aufweisen. Der
-Einwohnerrat kann die Zuweisung der Politikbereiche im Verlauf einer Amtsdauer verändern. 20)
+Einwohnerrat kann die Zuweisung der Politikbereiche im Verlauf einer Amtsdauer verändern. 21)
 3
 Die Sachkommissionen pflegen den Kontakt zum Gemeinderat und
 zur Gemeindeverwaltung. Sie laden in der Regel eine Vertretung des
@@ -908,7 +912,8 @@ bestimmt in diesen Fällen die federführende Kommission.
 Zuständigkeiten
 
 Die Sachkommissionen behandeln zu Handen des Einwohnerrats
-alle Fragen aus den ihnen zugewiesenen Politikbereichen, soweit diese in die Zuständigkeit des Einwohnerrats fallen.
+alle Fragen aus den ihnen zugewiesenen Politikbereichen, soweit diese
+in die Zuständigkeit des Einwohnerrats fallen.
 2
 Zu ihren Aufgaben gehören insbesondere
 a)
@@ -921,7 +926,7 @@ d)
 die Wirkungskontrolle anhand der periodischen Leistungsberichte.
 3
 Die Sachkommissionen können innerhalb ihres Aufgabenbereichs
-von sich aus Themen aufgreifen und parlamentarische Vorstösse einreichen. 21)
+von sich aus Themen aufgreifen und parlamentarische Vorstösse einreichen. 22)
 1
 
 (VII.)C. Spezialkommissionen
@@ -934,17 +939,17 @@ oder zur parlamentarischen Begleitung komplexer Vorhaben Spezialkommissionen bes
 2
 Der Rat bestimmt die Zahl der Mitglieder und wählt diese umgehend aus seiner Mitte.
 3
-Die Kommissionen laden in der Regel eine Vertretung des Gemeinderats und der Verwaltung zu ihren Sitzungen ein. 22)
+Die Kommissionen laden in der Regel eine Vertretung des Gemeinderats und der Verwaltung zu ihren Sitzungen ein. 23)
 4
 Spezialkommissionen werden aufgelöst, wenn sie ihre Aufgaben erfüllt haben oder wenn der Rat auf ihre weitere Tätigkeit verzichtet.
 1
 
 § 46 Abs. 2 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 § 47 Abs. 3 geändert durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-22)
+23)
 § 48 Abs. 3 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-20)
 21)
+22)
 
 14
 
@@ -961,17 +966,16 @@ jährlich, spätestens aber zwei Jahre nach ihrer Einsetzung und zum
 Ende einer Amtsperiode des Rats einen Zwischenbericht über den
 Stand ihrer Arbeiten.
 2
-Sie erstatten dem Einwohnerrat nach Beendigung ihrer Arbeiten
-Bericht und stellen Antrag.
+Sie erstatten dem Einwohnerrat nach Beendigung ihrer Arbeiten Bericht und stellen Antrag.
 1
 
-§ 49a. 23)
+§ 49a. 24)
 
 Parlamentarische Untersuchungskommission
 
 Der Einwohnerrat kann im Rahmen seines Oberaufsichtsrechts für
-die Abklärung besonderer Vorkommnisse von grosser Tragweite
-nach Anhörung des Gemeinderats eine parlamentarische Untersuchungskommission einsetzen.
+die Abklärung besonderer Vorkommnisse von grosser Tragweite nach
+Anhörung des Gemeinderats eine parlamentarische Untersuchungskommission einsetzen.
 2
 Die Einsetzung der Kommission bedarf eines qualifizierten Mehrs
 von mindestens 27 Mitgliedern des Einwohnerrats.
@@ -983,8 +987,7 @@ Fraktion hat Anspruch auf einen Sitz.
 Soweit in der gleichen Sache noch Aufträge an andere Kommissionen bestehen, fallen sie mit der Einsetzung der Untersuchungskommission dahin.
 5
 Für die Untersuchungsbefugnisse, den Beizug von Sachverständigen,
-die Anhörung von Zeuginnen und Zeugen und Auskunftspersonen
-sowie das rechtliche Gehör der betroffenen Behörden und Personen
+die Anhörung von Zeuginnen und Zeugen und Auskunftspersonen sowie das rechtliche Gehör der betroffenen Behörden und Personen
 sind die Bestimmungen der Geschäftsordnung des Grossen Rats des
 Kantons Basel-Stadt sinngemäss anwendbar.
 6
@@ -996,24 +999,24 @@ Die Mitglieder der Untersuchungskommission und die weiteren beteiligten Personen
 
 Wahl
 
-Der Einwohnerrat wählt in der konstituierenden Sitzung auf die gesamte Amtsdauer von vier Jahren die Mitglieder der ständigen Kommissionen sowie allfällige Delegierte in andere Gremien. 24)
+Der Einwohnerrat wählt in der konstituierenden Sitzung auf die gesamte Amtsdauer von vier Jahren die Mitglieder der ständigen Kommissionen sowie allfällige Delegierte in andere Gremien. 25)
 2
 Die Zusammensetzung der Finanzkoordinationskommission richtet
-sich nach § 43a. 25)
+sich nach § 43a. 26)
 3
 Bei der Zusammensetzung der Kommissionen berücksichtigt der
 Einwohnerrat, soweit nicht besondere Gründe vorliegen, die Stärke
-der Fraktionen. 26)
+der Fraktionen. 27)
 1
 
 § 49a eingefügt durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 § 50 Abs. 1 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 § 50 Abs. 2 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-26)
+27)
 § 50 Abs. 3 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-23)
 24)
 25)
+26)
 
 15
 
@@ -1022,22 +1025,20 @@ RiE 152.100
 Riehen: Einwohnergemeinde
 
 Falls ein Mitglied einer Sachkommission, der Wahlprüfungskommission, der Kommission für Volksanregungen und Petitionen oder einer
-Spezialkommission aus persönlichen oder beruflichen Gründen länger als zwei Monate verhindert ist, an der Ratstätigkeit teilzunehmen,
-kann die Fraktion eine Stellvertretung bezeichnen. Die Dauer der
-Abwesenheit und die Stellvertretung sind dem Einwohnerrat schriftlich mitzuteilen. Die Regelung gilt ab diesem Datum. Dauert die
-Stellvertretung länger als sechs Monate, so muss der Einwohnerrat
-die Stellvertretung genehmigen. 27)
+Spezialkommission aus persönlichen oder beruflichen Gründen länger
+als zwei Monate verhindert ist, an der Ratstätigkeit teilzunehmen,
+kann die Fraktion eine Stellvertretung bezeichnen. Die Dauer der Abwesenheit und die Stellvertretung sind dem Einwohnerrat schriftlich
+mitzuteilen. Die Regelung gilt ab diesem Datum. Dauert die Stellvertretung länger als sechs Monate, so muss der Einwohnerrat die Stell vertretung genehmigen. 28)
 4
 
 § 51.
 
 Konstituierung und Beschlussfähigkeit
 
-Die Kommissionen konstituieren sich selbst. Bis zur Wahl des Präsidiums führt das Ratssekretariat den Vorsitz. 28)
+Die Kommissionen konstituieren sich selbst. Bis zur Wahl des Präsidiums führt das Ratssekretariat den Vorsitz. 29)
 2
-Die Kommissionen sind beschlussfähig, wenn die Mehrheit ihrer
-Mitglieder anwesend ist. Die Präsidentin oder der Präsident stimmt
-mit und fällt bei Stimmengleichheit den Stichentscheid.
+Die Kommissionen sind beschlussfähig, wenn die Mehrheit ihrer Mitglieder anwesend ist. Die Präsidentin oder der Präsident stimmt mit
+und fällt bei Stimmengleichheit den Stichentscheid.
 1
 
 § 52.
@@ -1046,7 +1047,7 @@ Einberufung
 
 Kommissionssitzungen finden auf Einladung ihrer Präsidentin oder
 ihres Präsidenten statt. Ausserdem kann ein Drittel der Kommissionsmitglieder oder die Präsidentin oder der Präsident des Einwohnerrats
-die Einberufung einer Sitzung verlangen. 29)
+die Einberufung einer Sitzung verlangen. 30)
 2
 Die Einladung mit Traktandenliste erfolgt in der Regel zehn Tage
 vor dem Sitzungstermin. Die Präsidentin oder der Präsident des Einwohnerrats und das Ratssekretariat erhalten eine Orientierungskopie.
@@ -1062,30 +1063,30 @@ Die Präsidentin oder der Präsident der Kommission leitet die Sitzungen, vertri
 sachgerechte Erledigung der Aufgaben besorgt.
 2
 Das Ratssekretariat sorgt für die Protokollführung. Über die Sitzungen wird ein erweitertes Beschlussprotokoll erstellt. Es enthält mindestens die Namen der Anwesenden und die Traktandenliste, die
-Hauptgesichtspunkte der Diskussion sowie Gegenstand und Ergebnisse von Abstimmungen und Wahlen. 30)
+Hauptgesichtspunkte der Diskussion sowie Gegenstand und Ergebnisse von Abstimmungen und Wahlen. 31)
 3
 Das Protokoll wird in der Regel im Entwurf dem Kommissionspräsidium zugestellt. Werden innert fünf Tagen keine Einwendungen erhoben, so wird es auch der Präsidentin oder dem Präsidenten des Einwohnerrats, dem Ratssekretariat, dem Gemeinderat und den an der
 Sitzung Teilnehmenden zugestellt. Die formelle Genehmigung erfolgt
-in der nächsten Kommissionssitzung. 31)
+in der nächsten Kommissionssitzung. 32)
 1
 
 § 50 Abs. 4 beigefügt durch ERB vom 25. 9. 2013 (wirksam seit 1. 5. 2014).
 § 51 Abs. 1 Satz 2 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6.
 2010).
-29)
-§ 52 Abs. 1 geändert durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 30)
-§ 53 Abs. 2 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
+§ 52 Abs. 1 geändert durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 31)
+§ 53 Abs. 2 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
+32)
 § 53 Abs. 3 beigefügt durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-27)
 28)
+29)
 
 16
 
 Geschäftsordnung des Einwohnerrates
 
-§ 54. 32)
+§ 54. 33)
 
 RiE 152.100
 
@@ -1117,8 +1118,10 @@ Vorbehalten bleiben übergeordnete Bestimmungen des Informations- und Datenschut
 Pflichten und Befugnisse
 
 Der Gemeinderat unterstützt die Arbeit der Kommissionen und
-stellt ihnen auf Verlangen die für ihre Aufgabe benötigten Unterlagen, Berichte sowie Fachkenntnisse von Mitarbeitenden der Gemeinde zur Verfügung, soweit nicht überwiegende private oder öffentliche
-Interessen entgegenstehen. Das Ratssekretariat steht den Kommissionen zur Verfügung. 33)
+stellt ihnen auf Verlangen die für ihre Aufgabe benötigten Unterlagen,
+Berichte sowie Fachkenntnisse von Mitarbeitenden der Gemeinde zur
+Verfügung, soweit nicht überwiegende private oder öffentliche Interessen entgegenstehen. Das Ratssekretariat steht den Kommissionen
+zur Verfügung. 34)
 2
 Die Kommissionen können Aussenstehende anhören oder mit speziellen Aufgaben betrauen. Entstehen dadurch ausserordentliche
 Kosten, ersuchen sie vorgängig das Ratsbüro um Bewilligung.
@@ -1132,27 +1135,27 @@ andern Gremien, auch mit solchen anderer öffentlichrechtlicher Körperschaften,
 Berichterstattung an den Einwohnerrat
 
 Die Kommissionen berichten dem Einwohnerrat in der Regel
-schriftlich. Sie können im Verlaufe ihrer Arbeiten mit einem Zwischenbericht den Einwohnerrat informieren und ihm Antrag stellen. 34)
+schriftlich. Sie können im Verlaufe ihrer Arbeiten mit einem Zwischenbericht den Einwohnerrat informieren und ihm Antrag stellen. 35)
 2
 Ist eine Minderheit von mindestens einem Drittel der Kommissionsmitglieder mit Bericht und Antrag nicht einverstanden, so kann sie
 dem Rat unter Namensnennung einen eigenen Bericht und Antrag
-unterbreiten. Die Minderheit beauftragt eines ihrer Mitglieder mit
-der Berichterstattung.
+unterbreiten. Die Minderheit beauftragt eines ihrer Mitglieder mit der
+Berichterstattung.
 3
 Vorbehalten bleiben die besonderen Bestimmungen über die Berichterstattung einzelner Kommissionen.
 1
 
 § 54 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
 § 55 Abs. 1 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-34)
+35)
 § 56 Abs. 1 geändert durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010).
-32)
 33)
+34)
 
 17
 
 RiE 152.100
-§ 57. 35)
+§ 57. 36)
 
 Riehen: Einwohnergemeinde
 
@@ -1177,9 +1180,9 @@ Diese Ordnung wird publiziert; sie unterliegt dem Referendum. Sie
 wird am 1. Januar 2003 wirksam.
 1
 
-35)
+36)
 
-§ 57 Satz 1 geändert durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010);
-Satz 2 beigefügt durch denselben ERB.
+§ 57 Satz 1 geändert durch ERB vom 28. 4. 2010 (wirksam seit 7. 6. 2010); Satz
+2 beigefügt durch denselben ERB.
 
 18
