@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/268"
 title: "Accordo europeo del 1° luglio 1970 modificato relativo alle prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti internazionali su strada (AETR) (con allegato)"
 short: "AETR"
 lang: "it"
-version: "2011-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20110408/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-268-20110408-it-pdf-a.pdf"
+version: "2014-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20141007/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-268-20141007-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19992
 Ratificato con strumenti depositati dalla Svizzera il 7 aprile 2000
 Entrato in vigore per la Svizzera il 4 ottobre 2000
 
-(Stato 8 aprile 2011)
+(Stato 7 ottobre 2014)
 
 Le parti contraenti,
 desiderose di favorire lo sviluppo e il miglioramento dei trasporti internazionali su
@@ -32,6 +32,7 @@ della circolazione stradale, di regolamentare alcune condizioni delle prestazion
 lavorative nel trasporti internazionali su strada conformemente ai principi dell’Organizzazione internazionale del lavoro e di concordare alcune misure per assicurare il
 rispetto di una tale regolamentazione,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Definizioni
@@ -59,23 +60,21 @@ un’automobile in modo tale che in parte poggi su di essa e che una parte
 considerevole del suo peso e del peso del suo carico sia sopportato da detta
 automobile;
 
-e)
-
-per «complesso di veicoli», i veicoli agganciati che circolano su strada come
-una sola unità;
-
 RU 2003 1765; FF 1999 5052
 1
-Il testo originale francese è pubblicato sotto lo stesso numero dell’ediz. franc. della
-presente Raccolta.
+Dall’originale francese.
 2
 RU 2003 1764
 
 1
 
 0.822.725.22
+e)
 
 Tutela dei lavoratori
+
+per «complesso di veicoli», i veicoli agganciati che circolano su strada come
+una sola unità;
 
 f)3 per «massa massima ammissibile», la massa massima del veicolo carico,
 dichiarato ammissibile dall’autorità competente dello Stato nel quale il veicolo è immatricolato;
@@ -123,8 +122,6 @@ di assisterlo in alcune manovre e che prende abitualmente parte effettiva alle o
 paragrafo j) del presente articolo;
 ii) un fattorino, cioè colui che accompagna il conducente di un veicolo che
 trasporta persone e che di solito è incaricato di rilasciare o di controllare
-i biglietti o altri documenti che diano diritto ai passeggeri di viaggiare
-sul veicolo;
 
 Nuovo testo giusta la mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010
 (RU 2010 5727).
@@ -136,9 +133,11 @@ Nuovo testo giusta la mod. del 20 set. 2010, in vigore per la Svizzera dal 20 se
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
 internazionali su strada. Acc. europeo
 
-l)
-
 0.822.725.22
+
+i biglietti o altri documenti che diano diritto ai passeggeri di viaggiare
+sul veicolo;
+l)
 
 per «settimana», il periodo compreso tra le ore 00.00 di lunedì e le ore 24.00
 di domenica;
@@ -168,7 +167,6 @@ q)10 per «altre mansioni», le attività comprese nella definizione di orario d
 o per un altro datore di lavoro, nell’ambito o al di fuori del settore dei trasporti. Il tempo di attesa e il tempo non dedicato alla guida trascorso in un
 veicolo in movimento, una nave traghetto o un treno non sono considerati
 «altre mansioni»;
-
 6
 7
 8
@@ -597,7 +595,8 @@ compresi il suo allegato e le relative appendici.
 
 Nuovo testo del per. giusta la mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set.
 2010 (RU 2010 5727).
-Nuovo testo giusta le mod. dei 27 feb. 2004/16 giu. 2006 (RU 2007 2209).
+Nuovo testo giusta le mod. dei 27 feb. 2004/16 giu. 2006, in vigore per la Svizzera dal
+16 giu. 2014 (RU 2007 2209).
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
 internazionali su strada. Acc. europeo
@@ -651,7 +650,8 @@ Introdotto dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 20
 (RU 2010 5727).
 Introdotto dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010
 (RU 2010 5727).
-Nuovo testo giusta le mod. dei 27 feb. 2004/16 giu. 2006 (RU 2007 2209).
+Nuovo testo giusta le mod. dei 27 feb. 2004/16 giu. 2006, in vigore per la Svizzera dal
+16 giu. 2014 (RU 2007 2209).
 
 11
 
@@ -809,16 +809,17 @@ anni di cui al paragrafo 1. Questo termine minimo di tre mesi deve essere
 rispettato anche nel caso in cui una parte contraente applichi le disposizioni
 relative all’apparecchio di controllo digitale, conformemente all’appendice
 1B dell’allegato al presente accordo, prima della scadenza del termine di
-quattro anni. La parte contraente deve in questo caso informare il Segretariato del Sottocomitato dei trasporti stradali della Commissione economica per
-Introdotto dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010
+quattro anni. La parte contraente deve in questo caso informare il SegretariaIntrodotto dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010
 (RU 2010 5727).
-Nuovo testo giusta le mod. dei 27 feb. 2004/16 giu. 2006 (RU 2007 2209).
+Nuovo testo giusta le mod. dei 27 feb. 2004/16 giu. 2006, in vigore per la Svizzera dal
+16 giu. 2014 (RU 2007 2209).
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
 internazionali su strada. Acc. europeo
 
 0.822.725.22
 
+to del Sottocomitato dei trasporti stradali della Commissione economica per
 l’Europa del modo in cui procede, sul suo territorio, l’introduzione
 dell’apparecchio di controllo digitale conformemente all’appendice 1B
 dell’allegato al presente accordo;
@@ -861,8 +862,7 @@ del mandato di detta Commissione.
 generale dell’Organizzazione delle Nazioni Unite.
 4. Il presente accordo entrerà in vigore il centottantesimo giorno dopo il deposito
 dell’ottavo strumento di ratifica o d’adesione.
-5. Per ciascuno Stato che ratificherà il presente accordo o vi aderirà dopo il deposito
-dell’ottavo strumento di ratifica o d’adesione di cui al paragrafo 4 del presente
+
 40
 
 Introdotto dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010
@@ -874,6 +874,8 @@ Introdotto dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 20
 
 Tutela dei lavoratori
 
+5. Per ciascuno Stato che ratificherà il presente accordo o vi aderirà dopo il deposito
+dell’ottavo strumento di ratifica o d’adesione di cui al paragrafo 4 del presente
 articolo, il presente accordo entrerà in vigore centottanta giorni dopo la data del
 deposito, da parte di detto Stato, del proprio strumento di ratifica o d’adesione.
 Art. 15
@@ -902,8 +904,6 @@ negoziato fra le parti in lite.
 2. Qualsiasi controversia che non sia stata regolata mediante negoziato sarà sottoposta ad arbitraggio se lo domanderà una delle parti contraenti in lite e sarà, di conseguenza, devoluta a uno o più arbitri scelti di comune accordo dalle parti in lite. Se,
 entro tre mesi a decorrere dalla richiesta di arbitraggio, le parti in lite non riusciranno a mettersi d’accordo sulla scelta di un arbitro o degli arbitri, una qualsiasi di
 queste parti potrà domandare al segretario generale dell’Organizzazione delle
-Nazioni Unite di designare un arbitro unico al quale sarà devoluta la controversia per
-una decisione.
 
 16
 
@@ -912,6 +912,8 @@ internazionali su strada. Acc. europeo
 
 0.822.725.22
 
+Nazioni Unite di designare un arbitro unico al quale sarà devoluta la controversia per
+una decisione.
 3. La sentenza dell’arbitro o degli arbitri designati conformemente al paragrafo
 precedente sarà vincolante per le parti contraenti in lite.
 Art. 19
@@ -944,7 +946,6 @@ entro un termine di tre mesi, le proposte che esse desiderino vedere esaminate d
 parte della conferenza. Il segretario generale comunicherà a tutte le parti contraenti
 l’ordine del giorno provvisorio della conferenza, nonché il testo di tali proposte,
 almeno tre mesi prima della data d’inizio della conferenza.
-
 17
 
 0.822.725.22
@@ -1043,7 +1044,8 @@ contraenti dal segretario generale.
 
 41
 
-Introdotto dalle mod. dei 27 feb. 2004/16 giu. 2006 (RU 2007 2209).
+Introdotto dalle mod. dei 27 feb. 2004/16 giu. 2006, in vigore per la Svizzera dal
+16 giu. 2014 (RU 2007 2209).
 
 19
 
@@ -1078,6 +1080,13 @@ del regolamento (CEE) n. 3821/85 di cui dall’articolo 10. Poiché essa dipende
 pertanto direttamente dalle evoluzioni introdotte dalle istanze dell’Unione europea in
 tale allegato, ogni emendamento a quest’ultimo le sarà applicabile alle condizioni
 seguenti:
+
+42
+43
+44
+
+20
+
 –
 
 il Segretariato del Sottocomitato dei trasporti stradali della Commissione
@@ -1089,16 +1098,10 @@ europee ha pubblicato emendamenti all'allegato 1B del regolamento comunitario e,
 tali emendamenti entreranno direttamente in vigore a livello di appendice 1B
 tre mesi dopo la data in cui l’informazione è stata comunicata alle parti contraenti.
 
-4. Se una proposta di emendamento concernente l’allegato del presente accordo
-implica un emendamento dell’appendice 1B, gli emendamenti relativi a tale appendice non potranno entrare in vigore prima di quelli relativi all’allegato. Nel caso in
-42
-43
-44
-
-20
-
-Introdotto dalle mod. dei 27 feb. 2004/16 giu. 2006 (RU 2007 2209).
-Introdotto dalle mod. dei 27 feb. 2004/16 giu. 2006 (RU 2007 2209).
+Introdotto dalle mod. dei 27 feb. 2004/16 giu. 2006, in vigore per la Svizzera dal
+16 giu. 2014 (RU 2007 2209).).
+Introdotto dalle mod. dei 27 feb. 2004/16 giu. 2006, in vigore per la Svizzera dal
+16 giu. 2014 (RU 2007 2209).
 Modificata in ultima istanza dai regolamenti della Commissione (CE) n. 1360/2002
 del 13 giu. 2002 (GU L 207 del 5 ago. 2002, rettifica GU L 77 del 13 mar. 2004) e
 n. 432/2004 del 5 mar. 2004 (GU L 71 del 10 mar. 2004).
@@ -1108,6 +1111,8 @@ internazionali su strada. Acc. europeo
 
 0.822.725.22
 
+4. Se una proposta di emendamento concernente l’allegato del presente accordo
+implica un emendamento dell’appendice 1B, gli emendamenti relativi a tale appendice non potranno entrare in vigore prima di quelli relativi all’allegato. Nel caso in
 cui, in tale contesto, gli emendamenti all’appendice 1B saranno presentati contemporaneamente a quelli concernenti l’allegato, la loro entrata in vigore sarà determinata dalla data risultante dall’applicazione della procedura di cui all’articolo 21.
 Art. 22ter 45
 
@@ -1195,6 +1200,7 @@ Allegato46
 
 Apparecchio di controllo
 Disposizioni generali
+
 I. Omologazione
 Art. 1
 Ai sensi del presente capitolo, il termine «apparecchio di controllo» indica
@@ -1760,6 +1766,7 @@ internazionali su strada. Acc. europeo
 Appendice 1
 
 Condizioni di costruzione, di prova, di montaggio e di controllo
+
 I. Definizioni
 Ai sensi del presente allegato, s’intende per:
 a) apparecchio di controllo:
@@ -1796,7 +1803,6 @@ distanza percorsa dal veicolo;
 2.
 
 velocità del veicolo;
-
 35
 
 0.822.725.22
@@ -2094,7 +2100,8 @@ iv) sotto il simbolo
 
 le interruzioni di guida e i periodi di
 riposo giornaliero.
-Ciascuna parte contraente può permettere, per i fogli di registrazione utilizzati sui veicoli immatricolati nel suo territorio, che i periodi
+Ciascuna parte contraente può permettere, per i fogli di registrazione
+utilizzati sui veicoli immatricolati nel suo territorio, che i periodi
 di tempo di cui alle lettere ii) e iii) siano tutti registrati sotto il simbolo
 .
 
@@ -2532,9 +2539,11 @@ della Commissione economica per l’Europa delle Nazioni Unite. Essa, tuttavia, 
 avrà alcuna forza di legge. Se necessario, questa versione, pubblicata nelle lingue
 ufficiali della CEE-ONU, sarà aggiornata.
 Art. 2
-1.
 
 Disposizioni introduttive all’appendice 1B
+
+1.
+
 Conformemente all’articolo 1 paragrafo 1, le parti contraenti sono invitate a
 riferirsi, per consultare l’allegato 1B, ai regolamenti della Commissione
 (CE) n. 1360/2002 del 13 giugno 2002 e n. 432/2004 del 5 marzo 2004 (si
@@ -2546,15 +2555,11 @@ all’apparecchio di controllo nel settore dei trasporti su strada.
 
 Ai fini della presente appendice:
 
-2.1
-
-I termini che figurano nella colonna di sinistra devono essere sostituiti con i
-termini corrispondenti che figurano nella colonna di destra:
-
 47
 48
 
-Introdotta dalle mod. dei 27 feb. 2004/16 giu. 2006 (RU 2007 2209).
+Introdotta dalle mod. dei 27 feb. 2004/16 giu. 2006, in vigore per la Svizzera dal
+16 giu. 2014 (RU 2007 2209).
 Così come emendato dal regolamento (CE) n. 2135/98 del Consiglio il 24 set. 1998
 (GU L 274 del 9 ott. 1998), e dai regolamenti della Commissione (CE) n. 1360/2002
 del 13 giu. 2002 (GU L 207 del 5 ago. 2002, rettifica GU L 77 del 13 mar. 2004) e
@@ -2563,8 +2568,12 @@ n. 432/2004 del 5 mar. 2004 (GU L 71 del 10 mar. 2004).
 47
 
 0.822.725.22
+2.1
 
 Tutela dei lavoratori
+
+I termini che figurano nella colonna di sinistra devono essere sostituiti con i
+termini corrispondenti che figurano nella colonna di destra:
 
 Termini utilizzati nell’allegato 1B
 
@@ -2644,18 +2653,18 @@ La misurazione delle distanze, come stabilita dall’allegato 1B/dall’appendic
 1B punto I (Definizioni) lettera u), è conforme alle disposizioni della direttiva n. 97/27/CE del Consiglio del 22 luglio 1997, così come emendata
 nell’ultima versione (GU L 233 del 25/08/1997).
 
-2.3.3
-
-L’identificazione del veicolo, come stabilita dall’allegato 1B/dall’appendice
-1B punto I (Definizioni) lettera nn), è conforme alle disposizioni della direttiva n. 76/114/CEE del Consiglio del 18 dicembre 1975 (GU L 24 del
-30/01/1976).
-
 48
 
 Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
 internazionali su strada. Acc. europeo
 
 0.822.725.22
+
+2.3.3
+
+L’identificazione del veicolo, come stabilita dall’allegato 1B/dall’appendice
+1B punto I (Definizioni) lettera nn), è conforme alle disposizioni della direttiva n. 76/114/CEE del Consiglio del 18 dicembre 1975 (GU L 24 del
+30/01/1976).
 
 2.3.4
 
@@ -2714,8 +2723,6 @@ le disposizioni 291–295 sono abrogate e sostituite dalla menzione «riservato�
 nell’appendice 9/nella sotto-appendice 9 dell’AETR (Omologazione per tipo
 – Lista dei test minimi prescritti), 1, 1-1, il periodo introduttivo è modificato
 come segue:
-«L’omologazione per tipo del materiale (o di un elemento) di registrazione o
-della carta del tachigrafo si fonda su:».
 
 49
 
@@ -2727,9 +2734,20 @@ RS 0.741.10
 
 Tutela dei lavoratori
 
+«L’omologazione per tipo del materiale (o di un elemento) di registrazione o
+della carta del tachigrafo si fonda su:».
+
+50
+
+Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
+internazionali su strada. Acc. europeo
+
+0.822.725.22
+
 Appendice 250
 
 Marchio e schede di omologazione
+
 I. Marchio di omologazione
 1. Il marchio di omologazione è composto:
 –
@@ -2886,15 +2904,14 @@ di registrazione, posto in una posizione qualsiasi in prossimità del rettangolo
 
 50
 
-50
-
 Aggiornata dalle mod. dei 27 feb. 2004/16 giu. 2006 (RU 2007 2209) e del 20 set. 2010,
 in vigore per la Svizzera dal 20 set. 2010 (RU 2010 5727).
 
-Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada. Acc. europeo
+51
 
 0.822.725.22
+
+Tutela dei lavoratori
 
 Nota: Affinché in futuro vi sia conformità tra i segni convenzionali dell’accordo del
 1958 e quelli definiti nell’AETR, bisognerà attribuire lo stesso numero alle nuove
@@ -2906,13 +2923,15 @@ rapporti fra queste dimensioni.
 
 (1) Queste cifre sono state scelte unicamente a titolo di esempio.
 
-51
+II. Scheda di omologazione per i prodotti conformi all’appendice 1
+
+52
+
+Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
-Tutela dei lavoratori
-
-II. Scheda di omologazione per i prodotti conformi all’appendice 1
 La parte contraente che ha effettuato l’omologazione rilascia al richiedente una
 scheda di omologazione di cui viene riprodotto un modello qui di seguito. Per la
 comunicazione alle altre parti contraenti delle omologazioni accordate o degli eventuali ritiri, ciascuna parte contraente utilizza copie di questo documento.
@@ -2923,14 +2942,14 @@ Comunicazione concernente*
 – il ritiro di omologazione di un modello di apparecchio di controllo;
 – l’omologazione del foglio di registrazione;
 – il ritiro dell’omologazione del foglio di registrazione.
-N. di omologazione ........................................................................................................
-1. Marchio di fabbrica o di commercio......................................................................
+N. di omologazione........................................................................................................
+1. Marchio di fabbrica o di commercio .....................................................................
 2. Denominazione del modello ..................................................................................
 3. Nome del fabbricante .............................................................................................
 4. Indirizzo del fabbricante ........................................................................................
-5. Presentato all’omologazione il...............................................................................
+5. Presentato all’omologazione il ..............................................................................
 6. Laboratorio di prova ..............................................................................................
-7. Data e numero del verbale di laboratorio...............................................................
+7. Data e numero del verbale di laboratorio ..............................................................
 8. Data dell’omologazione .........................................................................................
 9. Data del ritiro dell’omologazione ..........................................................................
 10. Modello (i) di apparecchio(i) di controllo sul(i) quale (i) il foglio è destinato
@@ -2943,16 +2962,15 @@ ad essere utilizzato ...........................................................
 (Firma)
 *
 
-52
-
 Cancellare le menzioni inutili.
 
-Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada. Acc. europeo
+III. Scheda di omologazione per i prodotti conformi all’appendice 1B
+53
 
 0.822.725.22
 
-III. Scheda di omologazione per i prodotti conformi all’appendice 1B
+Tutela dei lavoratori
+
 La parte contraente che ha effettuato l’omologazione rilascia al richiedente una
 scheda di omologazione di cui viene riprodotto un modello qui di seguito. Per la
 comunicazione alle altre parti contraenti delle omologazioni accordate o degli eventuali ritiri, ciascuna parte contraente utilizza copie di questo documento.
@@ -2970,13 +2988,13 @@ il ritiro dell’omologazione di
  una carta dell’officina
  una carta dell’azienda
  una carta di controllo
-N. di omologazione........................................................................................................
-1. Marchio di fabbrica o di commercio .....................................................................
+N. di omologazione ........................................................................................................
+1. Marchio di fabbrica o di commercio......................................................................
 2. Denominazione del modello ..................................................................................
 3. Nome del fabbricante .............................................................................................
 4. Indirizzo del fabbricante ........................................................................................
-5. Presentato all’omologazione il ..............................................................................
-6. Laboratorio(i) di prova ..........................................................................................
+5. Presentato all’omologazione il...............................................................................
+6. Laboratorio(i) di prova...........................................................................................
 7. Data e numero dei verbali di laboratorio ...............................................................
 8. Data dell’omologazione .........................................................................................
 9. Data del ritiro dell’omologazione ..........................................................................
@@ -2991,11 +3009,12 @@ componente è destinato a essere utilizzato ....................................
 (1) Apporre una croce a ciò che fa al caso.
 (2) Precisare il componente cui si riferisce la comunicazione.
 
-53
+54
+
+Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
+internazionali su strada. Acc. europeo
 
 0.822.725.22
-
-Tutela dei lavoratori
 
 Appendice 351
 
@@ -3043,15 +3062,14 @@ lingua diversa dall’inglese (vedi il modello allegato).
 
 51
 
-54
-
 Introdotta dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010
 (RU 2010 5727).
 
+55
+
 0.822.725.22
 
-Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada. Acc. europeo
+Tutela dei lavoratori
 
 Appendice 3 dell’allegato all’AETR
 Formulaire d’attestation d’activités*/Attestation of activities*
@@ -3086,9 +3104,9 @@ dichiara che il conducente/declare that the driver:
 10 Numero della licenza di condurre, della carta d’identità o del passaporto/
 Driving licence or identity card or passport number:
 11 che ha iniziato a lavorare nell’impresa il (giorno/mese/anno)/
-/
-/
 who has started to work at the undertaking on (day/month/year):
+/
+/
 durante il periodo/for the period:
 12 dal (ora/giorno/mese/anno)/from (hour/day/month/year):
 /
@@ -3127,6 +3145,8 @@ Firma del conducente (signature of the driver):
 **
 ***
 
+56
+
 Il presente formulario è disponibile in formato elettronico e stampabile al seguente indirizzo/
 This Form is available in electronic and printable versions at the following address:
 http://www.unece.org/trans/main/sc1/aetr.html.
@@ -3134,13 +3154,12 @@ Accordo europeo relativo alle prestazioni lavorative degli equipaggi dei veicoli
 strada/European Agreement concerning the Work of Crews of Vehicles engaged in International Road Transport.
 Contrassegnare una sola casella/Choose only one box.
 
-55
+Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
+internazionali su strada. Acc. europeo
 
 0.822.725.22
 
-Tutela dei lavoratori
-
-Campo d’applicazione l’8 aprile 201152
+Campo d’applicazione il 7 ottobre 201452
 Stati partecipanti
 
 Ratifica
@@ -3164,6 +3183,7 @@ Danimarca*
 Estonia
 Finlandia*
 Francia*
+Georgia*
 Germania*
 Grecia
 Irlanda*
@@ -3184,8 +3204,6 @@ Polonia
 Portogallo
 Regno Unito*
 Romania
-Russia*
-San Marino
 
 20 luglio
 13 febbraio
@@ -3203,6 +3221,7 @@ San Marino
 3 maggio
 16 febbraio
 9 gennaio
+19 maggio
 9 luglio
 11 gennaio
 28 agosto
@@ -3223,12 +3242,8 @@ San Marino
 20 settembre
 4 gennaio
 8 dicembre
-31 luglio
-25 aprile
 
 52
-
-56
 
 Entrata in vigore
 
@@ -3248,6 +3263,7 @@ Entrata in vigore
 1993 A
 1999 A
 1978
+2011 A
 1975
 1974 A
 1979 A
@@ -3268,8 +3284,6 @@ Entrata in vigore
 1973
 1978
 1994 A
-1978 A
-2007 A
 
 16 gennaio
 12 agosto
@@ -3287,6 +3301,7 @@ Entrata in vigore
 30 ottobre
 15 agosto
 18 agosto
+20 novembre
 5 gennaio
 5 gennaio
 1° marzo
@@ -3307,12 +3322,6 @@ Entrata in vigore
 5 gennaio
 18 agosto
 6 giugno
-27 gennaio
-21 ottobre
-
-RU 2003 1798, 2007 2059 e 2011 1611.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
 
 2007
 1997
@@ -3330,6 +3339,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1993
 1999
 1978
+2011
 1976
 1976
 1980
@@ -3350,11 +3360,16 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1976
 1978
 1995
-1979
-2007
 
-Prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti
-internazionali su strada. Acc. europeo
+RU 2003 1765, 2007 2059, 2011 1611 e 2014 3287.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+57
+
+0.822.725.22
+
+Tutela dei lavoratori
 
 Stati partecipanti
 
@@ -3363,24 +3378,30 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Russia*
+San Marino
 Serbia
 Slovacchia*
 Slovenia
 Spagna*
 Svezia
 Svizzera
+Tagikistan
 Turchia
 Turkmenistan
 Ucraina
 Ungheria
 Uzbekistan
 
+31 luglio
+25 aprile
 12 marzo
 28 maggio
 6 agosto
 3 gennaio
 24 agosto
 7 aprile
+28 dicembre
 16 gennaio
 18 settembre
 3 febbraio
@@ -3389,40 +3410,49 @@ Uzbekistan
 
 *
 
-0.822.725.22
+58
 
 Entrata in vigore
 
+1978 A
+2007 A
 2001 S
 1993 S
 1993 S
 1973 A
 1973
 2000
+2011 A
 2001 A
 1996 A
 2006
 1999 A
 1998 A
 
+27 gennaio
+21 ottobre
 27 aprile
 1° gennaio
 25 giugno
 5 gennaio
 5 gennaio
 4 ottobre
+25 giugno
 16 luglio
 17 marzo
 2 agosto
 19 aprile
 19 aprile
 
+1979
+2007
 1992
 1993
 1991
 1975
 1976
 2000
+2012
 2001
 1997
 2006
@@ -3430,15 +3460,7 @@ Entrata in vigore
 1999
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-
-57
-
-0.822.725.22
-
-58
-
-Tutela dei lavoratori
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultare sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
