@@ -4,8 +4,8 @@ sr: "0.741.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/604_604_604"
 title: "Accord européen du 1<sup>er</sup> mai 1971 complétant la Convention sur la signalisation routière ouverte à la signature à Vienne le 8 novembre 1968 (avec annexe)"
 lang: "fr"
-version: "2008-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20081125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20081125-fr-pdf-a.pdf"
+version: "2014-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20141007/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20141007-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
