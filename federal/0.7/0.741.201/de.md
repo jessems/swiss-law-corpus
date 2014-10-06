@@ -4,8 +4,8 @@ sr: "0.741.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/604_604_604"
 title: "Europäisches Zusatzübereinkommen vom 1. Mai 1971 zum Übereinkommen über Strassenverkehrszeichen, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde (mit Anhang)"
 lang: "de"
-version: "2008-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20081125/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20081125-de-pdf-a.pdf"
+version: "2014-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20141007/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20141007-de-pdf-a.pdf"
 format: "pdf"
 ---
 
