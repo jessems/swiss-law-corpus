@@ -4,8 +4,8 @@ sr: "0.741.611.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/280"
 title: "Protocole additionnel du 20 février 2008 à la Convention relative au contrat de transport international de marchandises par route (CMR) concernant la lettre de voiture électronique"
 lang: "fr"
-version: "2011-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20110605/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20110605-fr-pdf-a.pdf"
+version: "2014-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20141007/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20141007-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,13 +21,14 @@ Conclu à Genève le 20 février 2008
 Instrument d’adhésion déposé par la Suisse le 26 janvier 2009
 Entré en vigueur pour la Suisse le 5 juin 2011
 
-(Etat le 5 juin 2011)
+(Etat le 7 octobre 2014)
 
 Les Parties au présent Protocole,
 étant parties à la Convention relative au contrat de transport international de marchandises par route (CMR), faite à Genève, en date du 19 mai 19561,
 désireuses de compléter ladite Convention afin de faciliter l’établissement optionnel
 de la lettre de voiture par les procédés employés pour l’enregistrement et le traitement électroniques des données,
 sont convenues de ce qui suit:
+
 Art. 1
 
 Définitions
@@ -173,8 +174,7 @@ Art. 7
 Signature, ratification, adhésion
 
 1. Le présent Protocole sera ouvert à la signature des Etats qui sont signataires de la
-Convention ou y sont Parties et qui sont soit membres de la Commission économique pour l’Europe, soit admis à cette Commission à titre consultatif conformément
-au par. 8 du mandat de cette Commission.
+Convention ou y sont Parties et qui sont soit membres de la Commission économique pour l’Europe, soit admis à cette Commission à titre consultatif conformément au par. 8 du mandat de cette Commission.
 2. Le présent Protocole sera ouvert à la signature à Genève du 27 au 30 mai 2008
 inclus et, après cette date, au siège des Nations Unies à New York jusqu’au 30 juin
 2009 inclus.
@@ -355,52 +355,74 @@ anglaise et française, les deux textes faisant également foi.
 En foi de quoi, les soussignés, dûment autorisés, ont signé le présent Protocole:
 (Suivent les signatures)
 
-Champ d'application le 13 avril 20112
+Champ d’application le 7 octobre 20142
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Bulgarie
+Danemarka
+Espagne
 Lettonie
 Lituanie
-Pays-Basa
+Pays-Basb
+République tchèque
+Slovaquie
 Suisse
 
 15 septembre
+28 juin
+11 mai
 3 février
 7 mars
 7 janvier
+14 avril
+21 février
 26 janvier
 
 Entrée en vigueur
 
 2010 A
+2013 A
+2011 A
 2010
 2011
 2009
+2011 A
+2014 A
 2009
 
 5 juin
+26 septembre
+9 août
 5 juin
 5 juin
 5 juin
+13 juillet
+22 mai
 5 juin
 
 2011
+2013
 2011
 2011
 2011
+2011
+2011
+2014
 2011
 
 a
+b
 
+Le Protocole ne s’applique pas aux îles Féroé et au Groenland.
 Pour le Royaume en Europe.
 
 2
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+RO 2011 1925, 2014 3285. Une version du champ d’application mise à jour est publiée
+sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 7
 
