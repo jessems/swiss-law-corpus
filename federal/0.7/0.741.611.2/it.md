@@ -4,8 +4,8 @@ sr: "0.741.611.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/280"
 title: "Protocollo addizionale del 20 febbraio 2008 della Convenzione concernente il contratto di trasporto internazionale di merci su strada (CMR), relativo alla lettera di vettura elettronica"
 lang: "it"
-version: "2011-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20110605/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20110605-it-pdf-a.pdf"
+version: "2014-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20141007/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20141007-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,13 +21,14 @@ Concluso a Ginevra il 20 febbraio 2008
 Strumento di adesione depositato dalla Svizzera il 26 gennaio 2009
 Entrato in vigore per la Svizzera il 5 giugno 2011
 
-(Stato 5 giugno 2011)
+(Stato 7 ottobre 2014)
 
 Le Parti del presente Protocollo,
 essendo Parti della Convenzione concernente il contratto di trasporto internazionale
 di merci su strada (CMR), fatta a Ginevra, il 19 maggio 19562,
 desiderose di completare la suddetta Convenzione al fine di facilitare la compilazione opzionale della lettera di vettura mediante i processi impiegati per la registrazione e il trattamento elettronico dei dati,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Definizioni
@@ -46,8 +47,7 @@ associazione logica ad altri dati elettronici, utilizzati come metodo di autenti
 
 RU 2011 1925
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dall’originale francese.
 2
 RS 0.741.611
 
@@ -113,8 +113,7 @@ eccezione di ogni aggiunta e modifica effettuata nel corso normale della comunic
 conservazione delle indicazioni originali della lettera di vettura elettronica.
 2
 
-Contratto di trasporto internazionale di merci su strada.
-Prot. addizionale alla CMR
+Lettera di vettura elettronica. Prot. addizionale alla CMR
 
 Art. 5
 
@@ -228,8 +227,7 @@ Qualsiasi divergenza fra due o più Parti contraenti sull’interpretazione o l�
 negoziati o in altro modo, può, a richiesta d’una delle Parti contraenti interessate,
 4
 
-Contratto di trasporto internazionale di merci su strada.
-Prot. addizionale alla CMR
+Lettera di vettura elettronica. Prot. addizionale alla CMR
 
 0.741.611.2
 
@@ -272,13 +270,13 @@ da una delle Parti contraenti del presente Protocollo. Se viene formulata un’o
 6. Nel caso in cui un Paese sia divenuto Parte contraente del presente Protocollo nel
 periodo compreso tra il momento della notificazione di una proposta di emendamento e la scadenza del termine di nove mesi di cui al paragrafo 4 del presente
 articolo, la segreteria del Gruppo di lavoro dei trasporti stradali della Commissione
+economica per l’Europa notifica quanto prima l’emendamento proposto al nuovo
 5
 
 0.741.611.2
 
 Circolazione stradale
 
-economica per l’Europa notifica quanto prima l’emendamento proposto al nuovo
 Paese divenuto Parte contraente. Quest’ultimo può rendere note al Segretario generale, prima della scadenza del termine di nove mesi, eventuali obiezioni all’emendamento proposto.
 7. Il Segretario generale notifica quanto prima a tutte le Parti contraenti del presente
 Protocollo le obiezioni formulate in applicazione dei paragrafi 4 e 6 del presente
@@ -334,8 +332,7 @@ e.
 le dichiarazioni e notificazioni ricevute conformemente ai paragrafi 1 e 2
 dell’articolo 12.
 
-Contratto di trasporto internazionale di merci su strada.
-Prot. addizionale alla CMR
+Lettera di vettura elettronica. Prot. addizionale alla CMR
 
 Art. 16
 
@@ -357,51 +354,74 @@ In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato il presen
 
 Circolazione stradale
 
-Campo d’applicazione il 13 aprile 20113
+Campo d’applicazione il 7 ottobre 20143
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Bulgaria
+Ceca, Repubblica
+Danimarcaa
 Lettonia
 Lituania
 Paesi Bassia
+Slovacchia
+Spagna
 Svizzera
 
 15 settembre
+14 aprile
+28 giugno
 3 febbraio
 7 marzo
 7 gennaio
+21 febbraio
+11 maggio
 26 gennaio
+
+a
+b
+
+3
+
+8
 
 Entrata in vigore
 
 2010 A
+2011 A
+2013 A
 2010
 2011
 2009
+2014 A
+2011 A
 2009
 
 5 giugno
+13 luglio
+26 settembre
 5 giugno
 5 giugno
 5 giugno
+22 maggio
+9 agosto
 5 giugno
 
-a
-
+Il Prot. non si applica alle Isole Faeröer e alla Groenlandia.
 Per il Regno in Europa.
 
-3
-
+RU 2011 1925 e 2014 3285.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
-
-8
+DFAE (www.dfae.admin.ch/trattati).
 
 2011
 2011
+2013
 2011
+2011
+2011
+2014
 2011
 2011

@@ -4,8 +4,8 @@ sr: "0.741.611.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/280"
 title: "Zusatzprotokoll vom 20. Februar 2008 zum Übereinkommen über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR) betreffend den elektronischen Frachtbrief"
 lang: "de"
-version: "2011-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20110605/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20110605-de-pdf-a.pdf"
+version: "2014-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20141007/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20141007-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Genf am 20. Februar 2008
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Januar 2009
 In Kraft getreten für die Schweiz am 5. Juni 2011
 
-(Stand am 5. Juni 2011)
+(Stand am 7. Oktober 2014)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des am 19. Mai 19562 in Genf beschlossenen Übereinkommens
@@ -30,6 +30,7 @@ in dem Wunsch, betreffendes Übereinkommen zu ergänzen und die freiwillige
 Ausstellung des Frachtbriefs mittels Verfahren zur elektronischen Erfassung und
 Bearbeitung von Daten zu erleichtern,
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Begriffsbestimmungen
@@ -346,7 +347,7 @@ dieses Protokoll unterschrieben.
 
 Strassenverkehr
 
-Geltungsbereich am 13. April 20113
+Geltungsbereich am 7. Oktober 20143
 Vertragsstaaten
 
 Ratifikation
@@ -355,12 +356,18 @@ Beitritt (B)
 Inkrafttreten
 
 Bulgarien
+Dänemarka
 Lettland
 Litauen
-Niederlandea
+Niederlandeb
 Schweiz
+Slowakei
+Spanien
+Tschechische Republik
 
 15. September 2010 B
+28. Juni
+2013 B
 3. Februar
 2010
 7. März
@@ -369,26 +376,40 @@ Schweiz
 2009
 26. Januar
 2009
+21. Februar
+2014 B
+11. Mai
+2011 B
+14. April
+2011 B
 
 5. Juni
-5. Juni
-5. Juni
-5. Juni
-5. Juni
-
 2011
+26. September 2013
+5. Juni
 2011
+5. Juni
 2011
+5. Juni
 2011
+5. Juni
+2011
+22. Mai
+2014
+9. August
+2011
+13. Juli
 2011
 
 a
+b
 
+Das Protokoll gilt nicht für die Färöer und Grönland.
 Für das Königreich in Europa.
 
 3
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2011 1925 und 2014 3285. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 8
