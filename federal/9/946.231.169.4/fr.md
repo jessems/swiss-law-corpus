@@ -4,15 +4,15 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Ordonnance du 13 mai 2009 instituant des mesures à l'encontre de la Somalie"
 lang: "fr"
-version: "2014-04-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20140411/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20140411-fr-pdf-a.pdf"
+version: "2014-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20141008/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20141008-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.169.4
 Ordonnance
 instituant des mesures à l’encontre de la Somalie
-du 13 mai 2009 (Etat le 11 avril 2014)
+du 13 mai 2009 (Etat le 8 octobre 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1, en exécution des
@@ -50,6 +50,8 @@ a.
 casques pare-balles, par le personnel des Nations Unies et de la Suisse, les
 représentants des médias et les agents humanitaires, pour leur usage personnel;
 
+b.5 aux biens et services destinés exclusivement au soutien de la Mission de
+l’Union africaine en Somalie (AMISOM) et à ses partenaires stratégiques;
 RO 2009 2405
 1
 RS 946.231
@@ -62,16 +64,16 @@ Nouvelle teneur selon le ch. I de l’O du 22 mai 2013, en vigueur depuis le 23 
 4
 Nouvelle teneur selon le ch. I de l’O du 22 mai 2013, en vigueur depuis le 23 mai 2013
 (RO 2013 1545).
+5
+Nouvelle teneur selon le ch. I de l’O du 22 mai 2013, en vigueur depuis le 23 mai 2013
+(RO 2013 1545).
 
 1
 
 946.231.169.4
+c.
 
 Commerce extérieur
-
-b.5 aux biens et services destinés exclusivement au soutien de la Mission de
-l’Union africaine en Somalie (AMISOM) et à ses partenaires stratégiques;
-c.
 
 aux biens et services destinés exclusivement aux Etats et aux organisations
 régionales aux fins de lutter contre la piraterie et les vols à main armée en
@@ -93,8 +95,8 @@ pour du matériel militaire non létal destiné exclusivement à un usage humani
 
 b.
 
-pour des biens et de l’assistance technique fournis par des Etats, destinés exclusivement au développement des institutions du secteur de la sécurité,
-conformément au processus politique mentionné aux par. 1 à 5 de la résolution 1772 (2007);
+pour des biens et de l’assistance technique fournis par des Etats, destinés exclusivement au développement des institutions du secteur de la sécurité, conformément au processus politique mentionné aux par. 1 à 5 de la résolution
+1772 (2007);
 
 c.
 
@@ -109,9 +111,6 @@ Interdictions concernant le charbon de bois
 
 1 Il est interdit:
 
-a.
-
-5
 6
 7
 8
@@ -120,11 +119,15 @@ a.
 
 2
 
+a.
+
 d’importer ou de transporter du charbon de bois cité à l’annexe 3 si celui-ci
 est originaire de Somalie ou a été exporté de Somalie;
 
-Nouvelle teneur selon le ch. I de l’O du 22 mai 2013, en vigueur depuis le 23 mai 2013
-(RO 2013 1545).
+b.
+
+d’acheter du charbon de bois cité à l’annexe 3 si celui-ci se trouve en Somalie ou est originaire de Somalie.
+
 Introduite par le ch. I de l’O du 22 mai 2013, en vigueur depuis le 23 mai 2013
 (RO 2013 1545).
 Introduite par le ch. I de l’O du 22 mai 2013, en vigueur depuis le 23 mai 2013
@@ -134,13 +137,9 @@ RS 514.51
 Introduit par le ch. I de l’O du 22 mai 2013, en vigueur depuis le 23 mai 2013
 (RO 2013 1545).
 
-Mesures à l’encontre de la Somalie
-
-b.
+Mesures à l’encontre de la Somalie. O
 
 946.231.169.4
-
-d’acheter du charbon de bois cité à l’annexe 3 si celui-ci se trouve en Somalie ou est originaire de Somalie.
 
 2 Il est interdit de fournir, directement ou indirectement, un financement ou une aide
 
@@ -173,11 +172,14 @@ a.
 
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
-paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les
-options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
-ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution
-de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
-fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
+paiement, les dépôts, les créances et reconnaissances de dette, les titres et
+titres de dette, les certificats de titres, les obligations, les titres de créances,
+les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital;
+les crédits, les droits à des compensations, les cautions, les garanties
+d’exécution de contrats ou autres engagements financiers; les accréditifs, les
+connaissements, les contrats d’assurance, les documents de titrisation de
+parts à des fonds ou à d’autres ressources financières et tout autre instrument
+de financement des exportations;
 
 b.
 
@@ -271,7 +273,7 @@ Nouvelle teneur selon le ch. I de l’O du 22 mai 2013, en vigueur depuis le 23 
 Nouvelle teneur selon le ch. I de l’O du 22 mai 2013, en vigueur depuis le 23 mai 2013
 (RO 2013 1545).
 
-Mesures à l’encontre de la Somalie
+Mesures à l’encontre de la Somalie. O
 
 Section 3
 
@@ -321,13 +323,13 @@ par les sanctions financières
 
 6
 
-Anciennement annexe. Non publiée au RO (voir RO 2013 255 1545, 2014 937). Le texte
-de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003
-Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+Anciennement annexe. Non publiée au RO (voir RO 2013 255 1545, 2014 937 3267). Le
+texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36,
+3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
 946.231.169.4
 
-Mesures à l’encontre de la Somalie
+Mesures à l’encontre de la Somalie. O
 
 Annexe 219
 (art. 1, al. 4, let. e)
