@@ -4,8 +4,8 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Verordnung vom 13. Mai 2009 über Massnahmen gegenüber Somalia"
 lang: "de"
-version: "2014-04-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20140411/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20140411-de-pdf-a.pdf"
+version: "2014-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20141008/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20141008-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.169.4
 
-vom 13. Mai 2009 (Stand am 11. April 2014)
+vom 13. Mai 2009 (Stand am 8. Oktober 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -51,7 +51,8 @@ AS 2009 2405
 1
 SR 946.231
 2
-Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen können im Internet unter folgender Adresse abgerufen werden: www.un.org > Security Council > Documents > Resolutions
+Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen können im Internet unter folgender Adresse abgerufen werden: www.un.org > Security Council >
+Documents > Resolutions
 3
 Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013
 (AS 2013 1545).
@@ -119,7 +120,7 @@ Eingefügt durch Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013
 SR 946.202
 SR 514.51
 
-Massnahmen gegenüber Somalia
+Massnahmen gegenüber Somalia. V
 
 Art. 1a10
 
@@ -252,7 +253,7 @@ Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013
 Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013
 (AS 2013 1545).
 
-Massnahmen gegenüber Somalia
+Massnahmen gegenüber Somalia. V
 
 Art. 7
 
@@ -313,12 +314,12 @@ Finanzsanktionen richten
 
 6
 
-Ursprünglich: Anhang. In der AS nicht veröffentlicht (siehe AS 2013 255 1545, 2014
-937). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36,
+Ursprünglich: Anhang. In der AS nicht veröffentlicht (siehe AS 2013 255 1545, 2014 937
+3267). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36,
 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft
 > Sanktionen/Embargos eingesehen werden.
 
-Massnahmen gegenüber Somalia
+Massnahmen gegenüber Somalia. V
 
 946.231.169.4
 Anhang 219
