@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2014-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141003/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141003-it-pdf-a.pdf"
+version: "2014-10-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141009/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141009-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 3 ottobre 2014)
+del 16 maggio 2007 (Stato 9 ottobre 2014)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -272,7 +272,8 @@ dell’USAV del 29 mar. 2012 (RU 2012 1607), dell’11 giu. 2012 (RU 2012 3469),
 (RU 2014 1209), del 26 mag. 2014 (RU 2014 1265), del 12 giu. 2014 (RU 2014 1711),
 del 19 giu. 2014 (RU 2014 1887), del 15 lug. 2014 (RU 2014 2377), del 16 lug. 2014
 (RU 2014 2379), del 30 lug. 2014 (RU 2014 2469), del 6 ago. 2014 (RU 2014 2497), del
-15 set. 2014 (RU 2014 3017) e del 24 set. 2014, in vigore dal 3 ott. 2014 (RU 2014 3139).
+15 set. 2014 (RU 2014 3017), del 24 set. 2014 (RU 2014 3139) e del 7 ott. 2014, in vigore
+dal 9 ott. 2014 (RU 2014 3191).
 
 916.443.106
 
@@ -1357,6 +1358,15 @@ Decisione 2006/146/CE della Commissione, del
 confronti di volpi volanti, cani e gatti provenienti dalla
 Malaysia (territorio continentale) e dall’Australia, versione
 della GU L 55 del 25.2.2006, pag. 44.
+
+12. artiodattili e equidi;
+alimenti per animali
+
+Decisione di esecuzione 2014/689/UE della Commissione,
+del 29 settembre 2014, relativa a misure volte a impedire
+l’introduzione nell’Unione del virus dell’afta epizootica
+dall’Algeria, dalla Libia, dal Marocco e dalla Tunisia, versione
+della GU L 287 del 1.10.2014, pag. 27.
 
 19
 

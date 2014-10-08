@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2014-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141003/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141003-fr-pdf-a.pdf"
+version: "2014-10-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141009/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141009-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 3 octobre 2014)
+du 16 mai 2007 (Etat le 9 octobre 2014)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -278,8 +278,8 @@ ch. I des O de l’OSAV du 29 mars 2012 (RO 2012 1607), du 11 juin 2012 (RO 2012
 du 15 mai 2014 (RO 2014 1209), du 26 mai 2014 (RO 2014 1265), du 12 juin 2014
 (RO 2014 1711), du 19 juin 2014 (RO 2014 1887), du 15 juil. 2014 (RO 2014 2377), du
 16 juil. 2014 (RO 2014 2379) et du 30 juil. 2014 (RO 2014 2469), du 6 août 2014
-(RO 2014 2497), du 15 sept. 2014 (RO 2014 3017) et du 24 sept. 2014, en vigueur depuis
-le 3 oct. 2014 (RO 2014 3139).
+(RO 2014 2497), du 15 sept. 2014 (RO 2014 3017), du 24 sept. 2014 (RO 2014 3139) et
+du 7 oct. 2014, en vigueur depuis le 9 oct. 2014 (RO 2014 3191).
 
 O du DFI sur les contrôles OITE
 
@@ -574,13 +574,17 @@ no 494/2014 , JO L 139 du 14.5.2014, p. 11.
 
 18. foin et paille
 
+2. Entreprises de pays tiers autorisées
+Catégorie
+
 8
+
+Texte législatif de l’UE
 
 O du DFI sur les contrôles OITE
 
 916.443.106
 
-2. Entreprises de pays tiers autorisées
 Catégorie
 
 Texte législatif de l’UE
@@ -1382,6 +1386,15 @@ Décision 2006/146/CE de la Commission du 21 février 2006
 relative à certaines mesures de protection concernant certains
 chiens, chats et roussettes provenant de Malaisie (péninsule) et
 d’Australie, version du JO L 55 du 25.2.2006, p. 44.
+
+12. artiodactyles et équidés;
+aliments pour animaux
+
+Décision d’exécution 2014/689/UE de la Commission du
+29 septembre 2014 relative à des mesures visant à prévenir
+l’introduction du virus de la fièvre aphteuse dans l’Union à partir
+de l’Algérie, de la Libye, du Maroc et de la Tunisie, version du
+JO L 287 du 1.10.2014, p. 27.
 
 19
 
