@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2014-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141003/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141003-de-pdf-a.pdf"
+version: "2014-10-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141009/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141009-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 3. Oktober 2014)
+vom 16. Mai 2007 (Stand am 9. Oktober 2014)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -252,8 +252,7 @@ Drittländern sowie zur Aufhebung der Entscheidung
 
 4
 
-Fassung gemäss Ziff. I Abs. 1 der V des BLV vom 9. Nov. 2010 (AS 2010 5097).
-Bereinigt gemäss Ziff. I der V des BLV vom 29. Dez. 2011 (AS 2012 375), vom 16. Jan.
+Fassung gemäss Ziff. I Abs. 1 der V des BLV vom 9. Nov. 2010 (AS 2010 5097). Bereinigt gemäss Ziff. I der V des BLV vom 29. Dez. 2011 (AS 2012 375), vom 16. Jan.
 2012 (AS 2012 461), Ziff. II der V des EDI vom 13. Febr. 2012 (AS 2012 807), Ziff. I der
 V des BLV vom 29. März 2012 (AS 2012 1607), vom 11. Juni 2012 (AS 2012 3469),
 vom 16. Nov. 2012 (AS 2012 6439), vom 29. Nov. 2012 (AS 2012 6883), vom 28. Febr.
@@ -266,8 +265,8 @@ vom 7. Jan. 2014 (AS 2014 203), vom 24. Jan. 2014 (AS 2014 391), vom 18. Febr. 2
 vom 15. Mai 2014 (AS 2014 1209), vom 26. Mai 2014 (AS 2014 1265), vom 12. Juni
 2014 (AS 2014 1711), vom 19. Juni 2014 (AS 2014 1887), vom 15. Juli 2014 (AS 2014
 2377), vom 16. Juli 2014 (AS 2014 2379), vom 30. Juli 2014 (AS 2014 2469), vom 6.
-Aug. 2014 (AS 2014 2497), vom 15. Sept. 2014 (AS 2014 3017) und vom 24. Sept. 2014,
-in Kraft seit 3. Okt. 2014 (AS 2014 3139).
+Aug. 2014 (AS 2014 2497), vom 15. Sept. 2014 (AS 2014 3017), vom 24. Sept. 2014 (AS
+2014 3139) und vom 7. Okt. 2014, in Kraft seit 9. Okt. 2014 (AS 2014 3191).
 
 916.443.106
 
@@ -1337,6 +1336,15 @@ Katzen
 Entscheidung 2006/146/EG der Kommission vom
 21. Februar 2006 über Schutzmassnahmen gegenüber Flughunden, Hunden und Katzen mit Herkunft aus Malaysia (Halbinsel) und Australien, Fassung gemäss ABl. L 55 vom 25.2.2006,
 S. 44.
+
+12. Paarhufer und Equiden;
+Futtermittel
+
+Durchführungsbeschluss 2014/689/EU der Kommission vom
+29. September 2014 über Massnahmen zum Schutz der Union
+gegen die Einschleppung des Maul- und Klauenseuche-Virus
+aus Algerien, Libyen, Marokko und Tunesien, Fassung gemäss
+ABl. L 287 vom 1.10.2014, S. 27.
 
 19
 
