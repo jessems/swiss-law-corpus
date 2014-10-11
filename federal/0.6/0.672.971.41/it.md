@@ -4,8 +4,8 @@ sr: "0.672.971.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/90_99_92"
 title: "Convenzione del 7 maggio 1965 tra la Confederazione Svizzera e il Regno di Svezia intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito e sulla sostanza"
 lang: "it"
-version: "2012-08-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/90_99_92/20120805/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-90_99_92-20120805-it-pdf-a.pdf"
+version: "2014-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/90_99_92/20141012/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-90_99_92-20141012-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 14 marzo 19662
 Istrumenti di ratificazione scambiati il 6 giugno 1966
 Entrata in vigore il 6 giugno 1966
 
-(Stato 5 agosto 2012)
+(Stato 12 ottobre 2014)
 
 Il Consiglio federale svizzero
 e
@@ -34,14 +34,13 @@ hanno designato, a tale scopo, loro plenipotenziari:
 i quali, dopo essersi scambiati i loro pieni poteri, trovatili in buona e debita forma,
 hanno convenuto quanto segue:
 
-Capitolo I
+Capitolo I:
 Campo d’applicazione
 Art. 1
 
 Persone
 
-La presente convenzione si applica alle persone che sono residenti di uno o di
-entrambi gli Stati contraenti.
+La presente convenzione si applica alle persone che sono residenti di uno o di entrambi gli Stati contraenti.
 Art. 2
 
 Imposte
@@ -52,11 +51,11 @@ o dei suoi enti locali, qualunque sia il sistema di riscossione.
 2. Sono considerate imposte sul reddito e sulla sostanza le imposte ordinarie e
 straordinarie riscosse sul reddito complessivo, sulla sostanza complessiva o su
 elementi del reddito o della sostanza, comprese le imposte sugli utili derivanti
-
+dall’alienazione di beni mobili o immobili, le imposte sull’ammontare degli stipendi
+o salari pagati dalle imprese, come anche le imposte sui plusvalori.
 RU 1967 92; FF 1965 II 501
 1
-Il testo originale tedesco è pubblicato sotto lo stesso numero nell’ediz. ted. della presente
-Raccolta.
+Dal testo originale tedesco.
 2
 RU 1967 91
 
@@ -64,10 +63,8 @@ RU 1967 91
 
 0.672.971.41
 
-Imposte
+Doppia imposizione
 
-dall’alienazione di beni mobili o immobili, le imposte sull’ammontare degli stipendi
-o salari pagati dalle imprese, come anche le imposte sui plusvalori.
 3. Le imposte attuali cui si applica la presente convenzione sono segnatamente:
 a.
 
@@ -77,16 +74,14 @@ sulle cedole;
 2. la tassa sui vantaggi e privilegi particolari (bevillningsavgifterna för
 särkilda förmäner och rättigheter);
 3. le imposte speciali delle società anonime in caso di non distribuzione
-degli utili esistenti (esättningsskatten) e sulle distribuzioni in caso di
-riduzione del capitale (utskiftingskatten);
+degli utili esistenti (esättningsskatten) e sulle distribuzioni in caso di riduzione del capitale (utskiftingskatten);
 4. l’imposta comunale sul reddito (den kommunala inkomstskatten);
 5. l’imposta statale sulla sostanza; (dappresso: imposta svedese)
 
 b.
 
 per quanto riguarda la Svizzera: le imposte federali, cantonali e comunali:
-l. sul reddito (reddito complessivo, reddito del lavoro, reddito della
-sostanza, utili aziendali, profitti da capitali, ecc.);
+l. sul reddito (reddito complessivo, reddito del lavoro, reddito della sostanza, utili aziendali, profitti da capitali, ecc.);
 2. sulla sostanza (sostanza complessiva, beni mobili ed immobili, sostanza
 aziendale, capitale e riserve, ecc.)
 (dappresso: imposta svizzera)
@@ -106,7 +101,7 @@ analoga, che verranno in seguito istituite in aggiunta alle imposte attuali o in
 sostituzione. Le autorità competenti degli Stati contraenti si comunicheranno ogni
 anno le modificazioni apportate alle loro rispettive legislazioni fiscali.
 
-Capitolo II
+Capitolo II:
 Definizioni
 Art. 3
 
@@ -132,16 +127,16 @@ c.
 il termine «società» designa le persone giuridiche o gli enti assimilati alle
 persone giuridiche ai fini del trattamento fiscale;
 
-Imposte sul reddito e sulla sostanza. Conv. con la Svezia
-
-0.672.971.41
-
 d.
 
 le espressioni «impresa di uno Stato contraente» e «impresa dell’altro Stato
 contraente» designano rispettivamente un’impresa esercitata da un residente
-di uno Stato contraente e un’impresa esercitata da un residente dell’altro Stato contraente;
 
+Imposte sul reddito e sulla sostanza. Conv. con la Svezia
+
+0.672.971.41
+
+di uno Stato contraente e un’impresa esercitata da un residente dell’altro Stato contraente;
 e.
 
 l’espressione «autorità competente» designa:
@@ -156,8 +151,7 @@ Art. 4
 
 Domicilio fiscale
 
-1. Ai fini della presente convenzione, l’espressione «residente di uno Stato contraente» designa ogni persona che, in virtù della legislazione di detto Stato, è assoggettabile ad imposta nello Stato stesso a motivo del suo domicilio, della sua residenza,
-della sua sede di direzione o di ogni altro criterio analogo.
+1. Ai fini della presente convenzione, l’espressione «residente di uno Stato contraente» designa ogni persona che, in virtù della legislazione di detto Stato, è assoggettabile ad imposta nello Stato stesso a motivo del suo domicilio, della sua residenza, della sua sede di direzione o di ogni altro criterio analogo.
 2. Quando, in base alla disposizione del paragrafo 1, una persona fisica è considerata residente di entrambi gli Stati contraenti, il caso viene risolto secondo le regole
 seguenti:
 a.
@@ -165,8 +159,7 @@ a.
 detta persona è considerata residente dello Stato contraente nel quale ha
 un’abitazione permanente. Quando ha un’abitazione permanente in entrambi
 gli Stati contraenti, essa è considerata residente dello Stato contraente col
-quale le sue relazioni personali ed economiche sono le più strette (centro
-degli interessi vitali);
+quale le sue relazioni personali ed economiche sono le più strette (centro degli interessi vitali);
 
 b.
 
@@ -184,21 +177,20 @@ dello Stato contraente del quale ha la nazionalità;
 d.
 
 se detta persona ha la nazionalità di entrambi gli Stati contraenti, o non ha la
-nazionalità di alcuno di essi, le autorità competenti degli Stati contraenti
-risolveranno la questione di comune accordo.
+nazionalità di alcuno di essi, le autorità competenti degli Stati contraenti risolveranno la questione di comune accordo.
 
 3. Quando, in base alle disposizioni del paragrafo 1, una persona diversa da una
 persona fisica è considerata residente di entrambi gli Stati contraenti, si reputa che
 essa è residente dello Stato contraente dove si trova la sede della sua direzione
 effettiva. La stessa disposizione si applica alle società di persone costituite od organizzate in conformità della legislazione di uno Stato contraente.
+4. La persona fisica che ha trasferito definitivamente il suo domicilio da uno Stato
+contraente all’altro Stato contraente, cessa di essere assoggettata nel primo Stato alle
 3
 
 0.672.971.41
 
-Imposte
+Doppia imposizione
 
-4. La persona fisica che ha trasferito definitivamente il suo domicilio da uno Stato
-contraente all’altro Stato contraente, cessa di essere assoggettata nel primo Stato alle
 imposte per le quali il domicilio è determinante, non appena trascorso il giorno del
 trasferimento.
 Art. 5
@@ -235,7 +227,7 @@ g.
 
 un cantiere di costruzione o di montaggio la cui durata superi i dodici mesi.
 
-3.3 Nonostante le precedenti disposizioni del presente articolo non si considera che
+3. Nonostante le precedenti disposizioni del presente articolo non si considera che
 vi sia stabile organizzazione se:
 a.
 
@@ -247,8 +239,7 @@ le merci appartenenti all’impresa sono immagazzinate ai soli fini di deposito,
 
 c.
 
-le merci appartenenti all’impresa sono immagazzinate ai soli fini della
-trasformazione da parte di un’altra impresa;
+le merci appartenenti all’impresa sono immagazzinate ai soli fini della trasformazione da parte di un’altra impresa;
 
 d.
 
@@ -269,10 +260,12 @@ g.
 una sede fissa di affari è utilizzata ai soli fini dell’esercizio cumulativo
 delle attività menzionate alle lettere a–f, a condizione che l’insieme delle
 attività della sede fissa di affari risultante da questo cumulo mantenga un
-carattere preparatorio o ausiliario.
+carattere preparatorio o ausiliario.3
 
 4. Una persona che agisce in uno Stato contraente per conto di una impresa
-dell’altro Stato contraente – diversa da un agente che goda di uno statuto indipen3
+dell’altro Stato contraente – diversa da un agente che goda di uno statuto indipendente, di cui al paragrafo 5 – è considerata «stabile organizzazione» nel primo Stato
+se dispone in detto Stato di poteri che esercita abitualmente e che le consentono di
+3
 
 4
 
@@ -283,8 +276,6 @@ Imposte sul reddito e sulla sostanza. Conv. con la Svezia
 
 0.672.971.41
 
-dente, di cui al paragrafo 5 – è considerata «stabile organizzazione» nel primo Stato
-se dispone in detto Stato di poteri che esercita abitualmente e che le consentono di
 concludere contratti a nome dell’impresa, salvo il caso che l’attività di detta persona
 sia limitata all’acquisto di merci per l’impresa.
 5. Non si considera che un’impresa di uno Stato contraente ha una stabile organizzazione nell’altro Stato contraente per il solo fatto che vi esercita la propria attività
@@ -296,7 +287,7 @@ da una società residente dell’altro Stato contraente, ovvero vi svolge la sua
 (sia per mezzo di una stabile organizzazione o no), non costituisce, di per sé, motivo
 sufficiente per far considerare una qualsiasi delle dette società una stabile organizzazione dell’altra.
 
-Capitolo III
+Capitolo III:
 Imposizione dei redditi
 Art. 6
 
@@ -326,16 +317,15 @@ Stato, a meno che l’impresa non svolga la sua attività nell’altro Stato con
 mezzo di una stabile organizzazione ivi situata. Se l’impresa svolge in tal modo la
 propria attività, gli utili dell’impresa sono imponibili nell’altro Stato, ma soltanto
 nella misura in cui sono attribuibili alla stabile organizzazione.
-
-5
+2. Quando un’impresa di uno Stato contraente svolge la sua attività nell’altro Stato
+contraente per mezzo di una stabile organizzazione ivi situata, in ciascuno Stato
+contraente sono attribuiti a detta stabile organizzazione gli utili che si ritiene potreb5
 
 0.672.971.41
 
-Imposte
+Doppia imposizione
 
-2. Quando un’impresa di uno Stato contraente svolge la sua attività nell’altro Stato
-contraente per mezzo di una stabile organizzazione ivi situata, in ciascuno Stato
-contraente sono attribuiti a detta stabile organizzazione gli utili che si ritiene potrebbero essere stati da essa conseguiti se fosse stata un’impresa distinta e separata, che
+bero essere stati da essa conseguiti se fosse stata un’impresa distinta e separata, che
 svolgesse attività identiche o analoghe, in condizioni identiche o analoghe, e avesse
 trattato in tutta indipendenza con l’impresa di cui è stabile organizzazione.
 3. Nella determinazione degli utili di una stabile organizzazione, sono ammesse in
@@ -372,28 +362,29 @@ Art. 9
 Imprese associate
 
 1. Quando
-a.
 
 6
+
+a.
 
 un’impresa di uno Stato contraente partecipa, direttamente o indirettamente,
 alla direzione, al controllo o al capitale di un’impresa dell’altro Stato contraente, o che
 
-Imposte sul reddito e sulla sostanza. Conv. con la Svezia
-
 b.
+
+le medesime persone partecipano, direttamente o indirettamente, alla direzione, al controllo o al capitale di un’impresa di uno Stato contraente e di
+
+Imposte sul reddito e sulla sostanza. Conv. con la Svezia
 
 0.672.971.41
 
-le medesime persone partecipano, direttamente o indirettamente, alla direzione, al controllo o al capitale di un’impresa di uno Stato contraente e di
 un’impresa dell’altro Stato contraente, e che, nell’uno o nell’altro caso, le
 due imprese, nelle loro relazioni commerciali o finanziarie, sono vincolate
 da condizioni accettate o imposte, diverse da quelle che sarebbero state convenute tra imprese indipendenti,
-
 gli utili che, senza tali condizioni, sarebbero stati conseguiti da una delle imprese ma
 che, a causa di dette condizioni, non sono stati conseguiti, possono essere inclusi
 negli utili di detta impresa e imposti di conseguenza.
-2.4 Quando uno Stato contraente include negli utili di un’impresa di questo Stato – e
+2. Quando uno Stato contraente include negli utili di un’impresa di questo Stato – e
 impone di conseguenza – utili per i quali un’impresa dell’altro Stato contraente è
 imponibile in questo altro Stato e gli utili così inclusi sono utili che sarebbero stati
 conseguiti dall’impresa del primo Stato se le condizioni convenute tra le due imprese
@@ -401,7 +392,7 @@ fossero state quelle fissate tra imprese indipendenti, l’altro Stato procede a
 adeguato aggiustamento dell’ammontare d’imposta prelevato su questi utili. Per
 determinare questo aggiustamento occorre tener conto delle altre disposizioni della
 presente Convenzione; se necessario, le autorità competenti degli Stati contraenti
-potranno consultarsi.
+potranno consultarsi.4
 Art. 10 5
 
 Dividendi
@@ -430,9 +421,7 @@ b.
 è un’istituzione di previdenza, a condizione che:
 (i) questi dividendi non provengano da attività commerciali dell’istituzione
 di previdenza o da un’impresa associata, e
-(ii) l’istituzione di previdenza non rivenda entro due mesi dopo il loro
-acquisto le partecipazioni da cui provengono i dividendi o concluda un
-relativo contratto per l’alienazione.
+(ii) l’istituzione di previdenza non rivenda entro due mesi dopo il loro acquisto le partecipazioni da cui provengono i dividendi o concluda un relativo contratto per l’alienazione.
 
 Introdotto dall’art. II del Prot. del 28 feb. 2011, approvato dall’AF il 16 mar. 2012 ed in
 vigore dal 5 aug. 2012 (RU 2012 4155 4153; FF 2011 6365).
@@ -444,7 +433,7 @@ presente art. vedi anche l’Acc. del 17 ago. 1993 (RS 0.672.971.411).
 
 0.672.971.41
 
-Imposte
+Doppia imposizione
 
 4. Le autorità competenti degli Stati contraenti regolano di comune accordo le
 modalità d’applicazione dei paragrafi 2 e 3.
@@ -547,7 +536,7 @@ ed in vigore dal 5 aug. 2012 (RU 2012 4155 4153; FF 2011 6365).
 
 0.672.971.41
 
-Imposte
+Doppia imposizione
 
 che sarebbe stato convenuto tra debitore e beneficiario effettivo in assenza di dette
 relazioni, le disposizioni del presente articolo si applicano soltanto a quest’ultimo
@@ -568,13 +557,13 @@ sono imponibili in questo altro Stato contraente. Tuttavia, i profitti derivanti
 dall’alienazione dei beni mobili considerati nel paragrafo 3 dell’articolo 238 sono
 imponibili soltanto nello Stato contraente nel quale i beni di cui trattasi sono imponibili secondo le disposizioni di tale articolo.
 3. I profitti derivanti dall’alienazione di ogni altro bene non menzionato nei paragrafi 1 e 2 sono imponibili soltanto nello Stato contraente del quale il cedente è residente.
-4.9 Nonostante le disposizioni del paragrafo 3, i profitti derivanti dall’alienazione di
+4. Nonostante le disposizioni del paragrafo 3, i profitti derivanti dall’alienazione di
 azioni o di altri diritti di partecipazione o quote sociali versati a una persona fisica
 prima residente di Svezia e divenuta residente di Svizzera sono imponibili in Svezia,
 se l’alienazione ha luogo in un momento qualunque entro cinque anni dopo che tale
 persona ha cessato di risiedere in Svezia.
 Questo paragrafo è applicabile soltanto a persone fisiche che al momento della
-rinuncia alla residenza in Svezia erano cittadine svedesi.
+rinuncia alla residenza in Svezia erano cittadine svedesi.9
 Art. 14
 
 Successioni indivise; società di persone
@@ -650,15 +639,15 @@ un residente di uno Stato contraente riceve come membro del consiglio di amminis
 imponibili in detto altro Stato.
 10
 
-Nuovo riferimento giusta l’art. VII del Prot. del 28 feb. 2011, approvato dall’AF il 16
-mar. 2012 ed in vigore dal 5 aug. 2012 (RU 2012 4155 4153; FF 2011 6365).
+Nuovo riferimento giusta l’art. VII del Prot. del 28 feb. 2011, approvato dall’AF il
+16 mar. 2012 ed in vigore dal 5 aug. 2012 (RU 2012 4155 4153; FF 2011 6365).
 
 11
 
 0.672.971.41
 Art. 18
 
-Imposte
+Doppia imposizione
 
 Artisti e sportivi
 
@@ -701,8 +690,8 @@ un piano di previdenza allestito secondo il sistema di assicurazione sociale in 
 
 12
 
-Nuovo testo giusta l’art. VIII del Prot. del 28 feb. 2011, approvato dall’AF il 16 mar.
-2012 ed in vigore dal 5 aug. 2012 (RU 2012 4155 4153; FF 2011 6365).
+Nuovo testo giusta l’art. VIII del Prot. del 28 feb. 2011, approvato dall’AF il
+16 mar. 2012 ed in vigore dal 5 aug. 2012 (RU 2012 4155 4153; FF 2011 6365).
 
 Imposte sul reddito e sulla sostanza. Conv. con la Svezia
 
@@ -724,8 +713,7 @@ b.
 Tuttavia, tali stipendi, salari e rimunerazioni analoghe sono imponibili soltanto nell’altro Stato contraente qualora i servizi siano resi in detto Stato e la
 persona fisica sia un residente di detto Stato contraente e:
 (i) possieda la cittadinanza di questo Stato, o
-(ii) non sia divenuta residente di detto Stato al solo scopo di rendervi i
-servizi.
+(ii) non sia divenuta residente di detto Stato al solo scopo di rendervi i servizi.
 
 2. Le disposizioni degli articoli 16, 17 e 18 si applicano alle rimunerazioni versate a
 titolo di servizi resi nel quadro di un’attività commerciale o industriale esercitata
@@ -753,14 +741,12 @@ Redditi non menzionati espressamente
 1. Gli elementi di reddito di un residente di uno Stato contraente che non sono
 menzionati espressamente negli articoli precedenti della presente convenzione sono
 imponibili soltanto in questo Stato.
-2.15 Le disposizioni del paragrafo 1 non si applicano ai redditi diversi da quelli
-provenienti da beni immobili ai sensi del paragrafo 2 dell’articolo 6, nel caso in cui
-il beneficiario di tali redditi, residente di uno Stato contraente, eserciti nell’altro
-12
+2. Le disposizioni del paragrafo 1 non si applicano ai redditi diversi da quelli provenienti da beni immobili ai sensi del paragrafo 2 dell’articolo 6, nel caso in cui il
+beneficiario di tali redditi, residente di uno Stato contraente, eserciti nell’altro Stato
+contraente sia un’attività industriale o commerciale per mezzo di una stabile orga12
 13
 
 14
-15
 
 Nuovo testo giusta l’art. IX del Prot. del 28 feb. 2011, approvato dall’AF il 16 mar. 2012
 ed in vigore dal 5 aug. 2012 (RU 2012 4155 4153; FF 2011 6365).
@@ -768,21 +754,18 @@ Originario art. 22. L’originario art. 21 abrogato dall’art. X del Prot. del 
 approvato dall’AF il 16 mar. 201, con effetto dal 5 aug. 2012 (RU 2012 4155 4153;
 FF 2011 6365).
 Originario art. 23.
-Introdotto dall’art. XI del Prot. del 28 feb. 2011, approvato dall’AF il 16 mar. 2012 ed in
-vigore dal 5 aug. 2012 (RU 2012 4155 4153; FF 2011 6365).
 
 13
 
 0.672.971.41
 
-Imposte
+Doppia imposizione
 
-Stato contraente sia un’attività industriale o commerciale per mezzo di una stabile
-organizzazione ivi situata, sia una libera professione mediante una base fissa ivi
-situata, cui è effettivamente connesso il diritto o il bene generatore dei redditi. In tale
-ipotesi trovano applicazione le disposizioni dell’articolo 7 o 15, a seconda dei casi.
+nizzazione ivi situata, sia una libera professione mediante una base fissa ivi situata,
+cui è effettivamente connesso il diritto o il bene generatore dei redditi. In tale ipotesi
+trovano applicazione le disposizioni dell’articolo 7 o 15, a seconda dei casi.15
 
-Capitolo IV
+Capitolo IV:
 Imposizione della sostanza
 Art. 2316
 1. La sostanza costituita da beni immobili, come definiti al paragrafo 2 dell’articolo
@@ -796,7 +779,7 @@ della direzione effettiva dell’impresa.
 4. Ogni altro elemento della sostanza di un residente di uno Stato contraente è
 imponibile soltanto in questo Stato.
 
-Capitolo V
+Capitolo V:
 Disposizioni per evitare le doppie imposizioni
 Art. 2417
 1. Se un residente della Svezia percepisce redditi o possiede una sostanza che,
@@ -816,12 +799,14 @@ dell’articolo 20 sono imponibili soltanto in Svizzera, la Svezia esenta detti 
 dall’imposta, ma può, per determinare l’imposta attenente al rimanente reddito di
 questo residente, applicare l’aliquota corrispondente all’intero reddito, senza tener
 conto dell’esenzione.
-
+15
 16
 17
 
 14
 
+Introdotto dall’art. XI del Prot. del 28 feb. 2011, approvato dall’AF il 16 mar. 2012 ed in
+vigore dal 5 aug. 2012 (RU 2012 4155 4153; FF 2011 6365).
 Originario art. 24.
 Originario art. 25.
 
@@ -829,40 +814,31 @@ Imposte sul reddito e sulla sostanza. Conv. con la Svezia
 
 0.672.971.41
 
-2.18 La somma così computata non può, tuttavia, eccedere la frazione dell’imposta
+2. La somma così computata non può, tuttavia, eccedere la frazione dell’imposta
 svedese sul reddito e sulla sostanza, calcolata prima del computo, corrispondente ai
-redditi o alla sostanza imposti in Svizzera.
-3.19 Se un residente della Svizzera percepisce delle pensioni che, conformemente
-alle disposizioni dell’articolo 19 paragrafo 2, sono imponibili in Svezia, la Svezia
-computa nell’imposta che riscuote sul reddito di questo residente un ammontare
-uguale all’imposta sul reddito pagata in Svizzera sulle dette pensioni. La somma così
-computata non può, tuttavia, eccedere la frazione dell’imposta svedese sul reddito
-corrispondente alla pensione.
-4.20 Nonostante le disposizioni del paragrafo 1 del presente articolo, i dividendi
-pagati da una società residente della Svizzera ad una società residente della Svezia
-sono esenti dall’imposta svedese a condizione che, giusta la legislazione svedese, i
-dividendi siano esonerati d l’all’imposta svedese nel caso in cui le due società fossero residenti della Svezia. Tuttavia, tale disposizione si applica soltanto se la parte
-preponderante degli utili della società distributrice dei dividendi proviene, direttamente o indirettamente, da un’attività industriale o commerciale diversa dalla
-gestione di cartevalori ed altri beni mobili analoghi e se tale attività è svolta in
-Svizzera dalla società distributrice dei dividendi o da una società nella quale essa
-possiede almeno il 25 per cento delle azioni aventi diritto al voto.
-5.21 Se un residente della Svizzera percepisce redditi o possiede una sostanza che,
+redditi o alla sostanza imposti in Svizzera.18
+3. Se un residente della Svizzera percepisce delle pensioni che, conformemente alle
+disposizioni dell’articolo 19 paragrafo 2, sono imponibili in Svezia, la Svezia computa nell’imposta che riscuote sul reddito di questo residente un ammontare uguale
+all’imposta sul reddito pagata in Svizzera sulle dette pensioni. La somma così computata non può, tuttavia, eccedere la frazione dell’imposta svedese sul reddito corrispondente alla pensione.19
+4. Nonostante le disposizioni del paragrafo 1 del presente articolo, i dividendi pagati
+da una società residente della Svizzera ad una società residente della Svezia sono
+esenti dall’imposta svedese a condizione che, giusta la legislazione svedese, i dividendi siano esonerati d l’all’imposta svedese nel caso in cui le due società fossero
+residenti della Svezia. Tuttavia, tale disposizione si applica soltanto se la parte
+preponderante degli utili della società distributrice dei dividendi proviene, direttamente o indirettamente, da un’attività industriale o commerciale diversa dalla gestione di cartevalori ed altri beni mobili analoghi e se tale attività è svolta in Svizzera dalla società distributrice dei dividendi o da una società nella quale essa possiede
+almeno il 25 per cento delle azioni aventi diritto al voto.20
+5. Se un residente della Svizzera percepisce redditi o possiede una sostanza che,
 conformemente alle disposizioni della presente Convenzione, sono imponibili in
 Svezia, la Svizzera esenta dall’imposta detti redditi o detta sostanza (eccettuati i
 redditi indicato nell’articolo 10), ma può, per determinare l’imposta afferente al
 rimanente reddito o alla rimanente sostanza di questa persona, applicare l’aliquota
-corrispondente all’intero reddito o all’intera sostanza, senza tener conto dell’esenzione.
-6.22 Se un residente della Svizzera percepisce redditi che, conformemente alle
-disposizioni dell’articolo 10, sono imponibili in Svezia, la Svizzera concede a sua
-domanda uno sgravio fiscale. Esso consiste:
+corrispondente all’intero reddito o all’intera sostanza, senza tener conto dell’esenzione.21
+6. Se un residente della Svizzera percepisce redditi che, conformemente alle disposizioni dell’articolo 10, sono imponibili in Svezia, la Svizzera concede a sua domanda uno sgravio fiscale. Esso consiste:
 
 18
 
 19
 20
 21
-
-22
 
 a.
 
@@ -882,24 +858,20 @@ FF 2011 6365).
 Originario par. 4.
 Originario par. 5
 Originario par. 6. Nuovo testo giusta l’art. XII del Prot. del 28 feb. 2011, approvato
-dall’AF il 16 mar. 2012 ed in vigore dal 5 aug. 2012 (RU 2012 4155 4153; FF 2011
-6365).
-Originario par. 7. Nuovo testo giusta l’art. XII del Prot. del 28 feb. 2011, approvato
-dall’AF il 16 mar. 2012 ed in vigore dal 5 aug. 2012 (RU 2012 4155 4153; FF 2011
-6365).
+dall’AF il 16 mar. 2012 ed in vigore dal 5 aug. 2012 (RU 2012 4155 4153;
+FF 2011 6365).
 
 15
 
 0.672.971.41
 c.
 
-Imposte
+Doppia imposizione
 
 in una esenzione parziale dei redditi di cui trattasi dall’imposta svizzera, ma
-almeno in una deduzione dell’imposta pagata in Svezia dall’ammontare
-lordo dei redditi ricevuti dalla Svezia.
+almeno in una deduzione dell’imposta pagata in Svezia dall’ammontare lordo dei redditi ricevuti dalla Svezia.22
 
-Capitolo VI
+Capitolo VI:
 Disposizioni speciali
 Art. 2523
 
@@ -936,14 +908,16 @@ Procedura di amichevole composizione
 1. Quando un residente di uno Stato contraente ritiene che i provvedimenti adottati
 da uno o da entrambi gli Stati contraenti implicano o implicheranno per lui
 un’imposizione non conforme alle disposizioni della presente convenzione, egli può,
-indipendentemente dai gravami previsti dalla legislazione nazionale di detti Stati,
-sottoporre il caso all’autorità competente dello Stato contraente del quale è residente.
+22
 
 23
 24
 
 16
 
+Originario par. 7. Nuovo testo giusta l’art. XII del Prot. del 28 feb. 2011, approvato
+dall’AF il 16 mar. 2012 ed in vigore dal 5 aug. 2012 (RU 2012 4155 4153;
+FF 2011 6365).
 Originario art. 26.
 Originario art. 27.
 
@@ -951,6 +925,8 @@ Imposte sul reddito e sulla sostanza. Conv. con la Svezia
 
 0.672.971.41
 
+indipendentemente dai gravami previsti dalla legislazione nazionale di detti Stati,
+sottoporre il caso all’autorità competente dello Stato contraente del quale è residente.
 2. Detta autorità competente, se il gravame le appare fondato ed essa stessa non è in
 grado di trovare una soluzione soddisfacente, si sforzerà di risolvere il caso in via di
 amichevole composizione con l’autorità competente dell’altro Stato contraente, al
@@ -965,9 +941,40 @@ di loro al fine di pervenire ad un accordo nel senso dei paragrafi precedenti. S
 giungere a detto accordo appare consigliabile uno scambio orale dei rispettivi punti
 di vista, esso può aver luogo in seno ad una commissione composta di rappresentanti
 delle autorità competenti degli Stati contraenti.
+5. Se:
+a)
+
+ai sensi del paragrafo 1, una persona ha sottoposto un caso all’autorità competente di uno Stato contraente adducendo che le misure adottate da uno o da
+entrambi gli Stati contraenti hanno comportato per lei un’imposizione non
+conforme alla presente Convenzione; e
+
+b)
+
+le autorità competenti non sono in grado di risolvere il caso in via di amichevole composizione ai sensi del paragrafo 2 entro quattro anni dalla presentazione del caso all’autorità competente dell’altro Stato contraente,
+
+le controversie irrisolte di questo caso devono essere sottoposte a un arbitrato se la
+persona lo richiede. A meno che una persona direttamente interessata da questo caso
+rifiuti l’accordo amichevole che dà attuazione al lodo arbitrale o se le autorità competenti e le persone direttamente interessate giungono a un’altra soluzione entro sei
+mesi dalla notifica del lodo arbitrale, tale lodo è vincolante per entrambi gli Stati
+contraenti ed è da attuare indipendentemente dai termini previsti dalle legislazioni
+nazionali degli Stati contraenti. Le autorità competenti degli Stati contraenti disciplinano, di comune intesa, le modalità di applicazione di questa procedura.
+Secondo il presente paragrafo gli Stati contraenti possono mettere a disposizione del
+tribunale arbitrale costituito le informazioni necessarie per l’esecuzione della procedura d’arbitrato. I membri di questo tribunale sono vincolati alle prescrizioni del
+segreto d’ufficio menzionate nel paragrafo 2 dell’articolo 27.25
+
+25
+
+Introdotto dall’art. XIV del Prot. del 28 feb. 2011, approvato dall’AF il 16 mar. 2012, in
+vigore dal 12 ott. 2014 (RU 2012 4155 4153, 2016 1275; FF 2011 6365).
+
+17
+
+0.672.971.41
 Art. 27
 
-Scambio di informazioni25
+Doppia imposizione
+
+Scambio di informazioni26
 
 1. Le autorità competenti degli Stati contraenti si scambiano le informazioni che
 sono verosimilmente rilevanti per l’applicazione delle disposizioni della presente
@@ -987,24 +994,12 @@ ha trasmesso i dati ne hanno approvato l’impiego.
 uno Stato contraente di:
 a.
 
-25
-
 eseguire misure amministrative in deroga alla sua legislazione e alla sua
 prassi amministrativa o a quelle dell’altro Stato contraente;
 
-Nuovo testo giusta l’art. XIII cpv. 2 del Prot. del 28 feb. 2011, approvato dall’AF il
-16 mar. 2012 ed in vigore dal 5 aug. 2012 (RU 2012 4155 4153; FF 2011 6365).
-
-17
-
-0.672.971.41
-
-Imposte
-
 b.
 
-di fornire informazioni che non possono essere ottenute in virtù della sua
-legislazione o nell’ambito della sua prassi amministrativa normale oppure di
+di fornire informazioni che non possono essere ottenute in virtù della sua legislazione o nell’ambito della sua prassi amministrativa normale oppure di
 quelle dell’altro Stato contraente;
 
 c.
@@ -1023,6 +1018,17 @@ che queste ultime non presentano per lui alcun interesse per la sua legislazione
 nazionale.
 5. In nessun caso le disposizioni del paragrafo 3 devono essere interpretate nel
 senso che permettono a uno Stato contraente di rifiutare di comunicare informazioni
+26
+
+18
+
+Nuovo testo giusta l’art. XIII cpv. 2 del Prot. del 28 feb. 2011, approvato dall’AF il
+16 mar. 2012 ed in vigore dal 5 aug. 2012 (RU 2012 4155 4153; FF 2011 6365).
+
+Imposte sul reddito e sulla sostanza. Conv. con la Svezia
+
+0.672.971.41
+
 unicamente perché queste sono detenute da una banca, un altro istituto finanziario,
 un mandatario o una persona operante come agente o fiduciario oppure perché dette
 informazioni si rifanno ai diritti di proprietà di una persona. Nonostante le disposizioni del paragrafo 3 o le disposizioni contrarie del diritto interno, le autorità fiscali
@@ -1049,13 +1055,7 @@ uno Stato terzo che si trovano bensì sul territorio di uno Stato contraente, ma
 sono trattati come residenti nell’uno o nell’altro Stato contraente quanto alle imposte
 sul reddito e sulla sostanza.
 
-18
-
-Imposte sul reddito e sulla sostanza. Conv. con la Svezia
-
-0.672.971.41
-
-Capitolo VII
+Capitolo VII:
 Disposizioni finali
 Art. 29
 
@@ -1073,16 +1073,21 @@ per quanto riguarda le imposte sul reddito, ai redditi conseguiti il 1° gennaio
 1966 o più tardi e, per quanto riguarda l’imposta statale sulla sostanza,
 all’imposta che è oggetto della tassazione dell’anno 1967 o di un anno successivo;
 
+19
+
+0.672.971.41
 b.
+
+Doppia imposizione
 
 in Svizzera:
 agli anni fiscali che hanno inizio il 1° gennaio 1967 o successivamente.
 
-3. La convenzione conchiusa a Stoccolma il 16 ottobre 194826 tra la Confederazione
+3. La convenzione conchiusa a Stoccolma il 16 ottobre 194827 tra la Confederazione
 Svizzera e il Regno di Svezia, intesa ad evitare le doppie imposizioni nel campo
 delle imposte sul reddito e sulla sostanza, è abrogata e cessa di produrre i suoi effetti
 per le imposte cui si applica la presente convenzione, conformemente al paragrafo 2.
-La detta convenzione rimane, tuttavia, in vigore per l’applicazione della convenzione conchiusa a Stoccolma il 16 ottobre 194827 tra la Confederazione Svizzera e il
+La detta convenzione rimane, tuttavia, in vigore per l’applicazione della convenzione conchiusa a Stoccolma il 16 ottobre 194828 tra la Confederazione Svizzera e il
 Regno di Svezia intesa ad evitare le doppie imposizioni nel campo delle imposte
 sulle successioni.
 Art. 30
@@ -1094,10 +1099,6 @@ degli Stato contraenti. Trascorso che sia l’anno 1968, ciascuno Stato contraen
 denunciare la convenzione per via diplomatica con un preavviso minimo di sei mesi,
 prima della fine di ogni anno civile. In tal caso la convenzione cesserà di essere
 applicabile:
-
-26
-27
-
 a.
 
 in Svezia:
@@ -1112,15 +1113,6 @@ b.
 in Svizzera:
 agli anni fiscali che hanno inizio il 1° gennaio del secondo anno civile successivo a quello della denunzia o dopo questa data.
 
-[RU 1949 440]
-[RU 1949 452. RS 0.672.971.42 art. 14 n. 2]
-
-19
-
-0.672.971.41
-
-Imposte
-
 In fede di che, i plenipotenziari suindicati hanno firmato la presente convenzione e vi
 hanno apposto i loro sigilli.
 Fatto a Stoccolma, il 7 maggio 1965, in due esemplari, in lingue tedesca e svedese, i
@@ -1128,7 +1120,13 @@ due testi facendo ugualmente fede.
 
 Egbert von Graffenried
 
+27
+28
+
 20
+
+[RU 1949 440]
+[RU 1949 452. RS 0.672.971.42 art. 14 n. 2]
 
 Torsten Nilsson
 
@@ -1136,7 +1134,7 @@ Imposte sul reddito e sulla sostanza. Conv. con la Svezia
 
 0.672.971.41
 
-Protocollo28
+Protocollo29
 
 La Confederazione Svizzera
 e
@@ -1162,42 +1160,13 @@ comprende soltanto pagamenti ricorrenti, ma anche prestazioni in capitale.
 Resta inteso che se la Svezia dovesse concordare una clausola arbitrale in una Convenzione di doppia imposizione con uno Stato terzo, il seguente paragrafo 5 trova
 applicazione tra la Svizzera e la Svezia a partire dal giorno in cui è applicabile la
 Convenzione tra la Svezia e tale Stato terzo.
-«5. Se:
-a)
-
-ai sensi del paragrafo 1, una persona ha sottoposto un caso all’autorità competente di uno Stato contraente adducendo che le misure adottate da uno o da
-entrambi gli Stati contraenti hanno comportato per lei un’imposizione non
-conforme alla presente Convenzione; e
-
-b)
-
-le autorità competenti non sono in grado di risolvere il caso in via di amichevole composizione ai sensi del paragrafo 2 entro quattro anni dalla presentazione del caso all’autorità competente dell’altro Stato contraente,
-
-le controversie irrisolte di questo caso devono essere sottoposte a un arbitrato se la
-persona lo richiede. A meno che una persona direttamente interessata da questo caso
-rifiuti l’accordo amichevole che dà attuazione al lodo arbitrale o se le autorità com28
-
-Introdotto dall’art. XIV del Prot. del 28 feb. 2011, approvato dall’AF il 16 mar. 2012 ed
-in vigore dal 5 aug. 2012 (RU 2012 4155 4153; FF 2011 6365).
-
-21
-
-0.672.971.41
-
-Imposte
-
-petenti e le persone direttamente interessate giungono a un’altra soluzione entro sei
-mesi dalla notifica del lodo arbitrale, tale lodo è vincolante per entrambi gli Stati
-contraenti ed è da attuare indipendentemente dai termini previsti dalle legislazioni
-nazionali degli Stati contraenti. Le autorità competenti degli Stati contraenti disciplinano, di comune intesa, le modalità di applicazione di questa procedura.
-Secondo il presente paragrafo gli Stati contraenti possono mettere a disposizione del
-tribunale arbitrale costituito le informazioni necessarie per l’esecuzione della procedura d’arbitrato. I membri di questo tribunale sono vincolati alle prescrizioni del
-segreto d’ufficio menzionate nel paragrafo 2 dell’articolo 27.»
+«...»30
 Per i casi passati in giudicato il giorno in cui è applicabile il paragrafo 5, il termine
 di quattro anni di cui alla lettera b inizia a decorrere lo stesso giorno.
 4. Ad art. 27 (Scambio di informazioni) della Convenzione
 
-22
+29
+30
 
 a)
 
@@ -1209,18 +1178,28 @@ b)
 
 Resta inteso che il riferimento alle informazioni «verosimilmente rilevanti»
 ha lo scopo di garantire uno scambio di informazioni in ambito fiscale il più
-ampio possibile, senza tuttavia consentire agli Stati contraenti di intraprendere una ricerca generalizzata e indiscriminata di informazioni («fishing
-expedition») o di domandare informazioni la cui rilevanza in merito agli
-affari fiscali di un determinato contribuente non è verosimile. Sebbene la
-lettera c) preveda importanti requisiti procedurali volti a impedire la «fishing
-expedition», i numeri (i)–(v) di tale lettera non devono essere interpretati in
-modo da ostacolare uno scambio effettivo di informazioni.
+ampio possibile, senza tuttavia consentire agli Stati contraenti di intraprende-
+
+Introdotto dall’art. XIV del Prot. del 28 feb. 2011, approvato dall’AF il 16 mar. 2012 ed
+in vigore dal 5 aug. 2012 (RU 2012 4155 4153; FF 2011 6365).
+Testo introdotto qui avanti.
+
+21
+
+0.672.971.41
+
+Doppia imposizione
+
+re una ricerca generalizzata e indiscriminata di informazioni («fishing expedition») o di domandare informazioni la cui rilevanza in merito agli affari fiscali di un determinato contribuente non è verosimile. Sebbene la lettera c)
+preveda importanti requisiti procedurali volti a impedire la «fishing expedition», i numeri (i)–(v) di tale lettera non devono essere interpretati in modo
+da ostacolare uno scambio effettivo di informazioni.
+
+22
 
 c)
 
 Resta inteso che nella domanda di assistenza amministrativa ai sensi dell’articolo 27 della Convenzione la competente autorità dello Stato richiedente fornisce le seguenti informazioni alla competente autorità dello Stato richiesto:
-(i) il nome della persona o delle persone oggetto del controllo o dell’inchiesta e, se disponibile, qualsiasi altro elemento che faciliti l’identificazione delle stesse (indirizzo, data di nascita, stato civile o codice
-fiscale);
+(i) il nome della persona o delle persone oggetto del controllo o dell’inchiesta e, se disponibile, qualsiasi altro elemento che faciliti l’identificazione delle stesse (indirizzo, data di nascita, stato civile o codice fiscale);
 (ii) il periodo oggetto della domanda;
 (iii) una descrizione delle informazioni ricercate, in particolare della forma
 in cui lo Stato richiedente desidera riceverle dallo Stato richiesto;
@@ -1234,30 +1213,21 @@ Resta inoltre inteso che, sulla base dell’articolo 27 della Convenzione, gli
 Stati contraenti non sono tenuti a procedere a uno scambio di informazioni
 spontaneo o automatico.
 
-Imposte sul reddito e sulla sostanza. Conv. con la Svezia
-
 e)
 
-0.672.971.41
-
-Resta inteso che, prima della trasmissione delle informazioni allo Stato
-richiedente, nel caso di uno scambio di informazioni si applicano nello Stato
+Resta inteso che, prima della trasmissione delle informazioni allo Stato richiedente, nel caso di uno scambio di informazioni si applicano nello Stato
 richiesto le norme di procedura amministrativa relative ai diritti del contribuente. Resta inoltre inteso che questa disposizione serve a garantire al contribuente una procedura regolare e non mira a ostacolare o ritardare indebitamente gli scambi effettivi di informazioni.
 
-23
+Imposte sul reddito e sulla sostanza. Conv. con la Svezia
 
 0.672.971.41
 
-Imposte
-
-Articolo XV n. 2 del Protocollo del 28 febbraio 201129
+Articolo XV n. 2 del Protocollo del 28 febbraio 201131
 Il presente Protocollo entrerà in vigore il trentesimo giorno successivo alla data
 dell’ultima notificazione menzionata al paragrafo 1 e le sue disposizioni saranno
 applicabili in entrambi gli Stati:
 
-29
-
-24
+31
 
 a)
 
@@ -1265,13 +1235,11 @@ con riferimento alle imposte trattenute alla fonte, ai redditi pagati o accredit
 
 b)
 
-con riferimento al paragrafo 1 dell’articolo 19 (Pensioni, rendite e altre
-rimunerazioni analoghe) della Convenzione a pensioni e rendite pagate il
+con riferimento al paragrafo 1 dell’articolo 19 (Pensioni, rendite e altre rimunerazioni analoghe) della Convenzione a pensioni e rendite pagate il
 1° gennaio dell’anno successivo a quello dell’entrata in vigore del presente
 Protocollo, o dopo tale data; fanno eccezione le pensioni e le rendite già in
-corso al momento della firma del Protocollo e pagate ai beneficiari che
-hanno trasferito prima di questa data il loro domicilio da uno Stato contraente all’altro Stato contraente. A tali pensioni e rendite rimane applicabile il
-tenore precedente degli articoli 19 e 21;
+corso al momento della firma del Protocollo e pagate ai beneficiari che hanno trasferito prima di questa data il loro domicilio da uno Stato contraente
+all’altro Stato contraente. A tali pensioni e rendite rimane applicabile il tenore precedente degli articoli 19 e 21;
 
 c)
 
@@ -1286,11 +1254,13 @@ che inizia il 1° gennaio dell’anno successivo alla firma del presente Protoco
 
 RU 2012 4155
 
-Imposte sul reddito e sulla sostanza. Conv. con la Svezia
+23
 
 0.672.971.41
 
-Scambio di lettere del 23 novembre/12 dicembre 201130
+Doppia imposizione
+
+Scambio di lettere del 23 novembre/12 dicembre 201132
 tra l’autorità competente svizzera e l’autorità competente svedese
 relativo all’interpretazione della lettera c) del numero 4 del Protocollo
 concernente la Convenzione del 7 maggio 1965 tra la Confederazione
@@ -1299,7 +1269,7 @@ nel campo delle imposte sul reddito e sulla sostanza, nel tenore
 modificato dal Protocollo del 28 febbraio 2011
 Entrato in vigore il 5 agosto 2012
 
-Traduzione31
+Traduzione33
 Cancelleria del Governo
 Ministero delle finanze svedese
 Stoccolma
@@ -1310,36 +1280,36 @@ Dipartimento federale delle finanze DFF
 Segreteria di Stato per le questioni
 finanziarie internazionali SFI
 Signor Jürg Giraudi
-Delegato per le negoziazioni
-delle convenzioni per evitare
-le doppie imposizioni
+Delegato per le negoziazioni delle
+convenzioni per evitare le doppie
+imposizioni
 3003 Berna
 Egregio capo sezione,
 ho l’onore di confermare la Sua lettera del 23 novembre 2011 del seguente tenore:
 «In riferimento al Protocollo (di seguito «Protocollo di modifica») del 28 febbraio
-201132 che modifica la Convenzione tra la Confederazione Svizzera e il Regno di
+201134 che modifica la Convenzione tra la Confederazione Svizzera e il Regno di
 Svezia, intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito e
 sulla sostanza, firmata a Stoccolma il 7 maggio 1965, nel tenore modificato dal
-Protocollo firmato a Stoccolma il 10 marzo 199233 (di seguito «Convenzione»), ho
+Protocollo firmato a Stoccolma il 10 marzo 199235 (di seguito «Convenzione»), ho
 l’onore di sottoporle, a nome del Consiglio federale svizzero, le seguenti proposte
 per Accordo:
 Alla lettera c) del numero 4 del Protocollo, aggiunto alla Convenzione dall’articolo XIV del Protocollo di modifica, sono contenute le informazioni che l’autorità
 competente dello Stato richiedente deve fornire all’autorità competente dello Stato
-30
-31
 32
 33
+34
+35
+
+24
 
 RU 2012 4535
-Traduzione dal testo originale inglese.
+Dal testo originale inglese.
 RU 2012 4155
 RU 1993 2443
 
-25
-
 0.672.971.41
 
-Imposte
+Imposte sul reddito e sulla sostanza. Conv. con la Svezia
 
 richiesto in caso di domanda di assistenza amministrativa ai sensi dell’articolo 27 della Convenzione. Sulla base di questa disposizione lo Stato richiedente
 deve fornire, oltre ad altre informazioni, (i) il nome della persona o delle persone
@@ -1358,8 +1328,7 @@ anche le seguenti informazioni:
 a)
 
 identifica la persona oggetto del controllo o dell’inchiesta, fermo restando
-che questa identificazione può essere effettuata anche in altro modo che
-indicandone il nome e l’indirizzo; e
+che questa identificazione può essere effettuata anche in altro modo che indicandone il nome e l’indirizzo; e
 
 b)
 
@@ -1382,4 +1351,10 @@ Ingela Willfors
 Direttrice
 Imposte internazionali
 
+25
+
+0.672.971.41
+
 26
+
+Doppia imposizione
