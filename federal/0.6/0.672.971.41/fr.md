@@ -4,8 +4,8 @@ sr: "0.672.971.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/90_99_92"
 title: "Convention du 7 mai 1965 entre la Confédération suisse et le Royaume de Suède en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune"
 lang: "fr"
-version: "2012-08-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/90_99_92/20120805/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-90_99_92-20120805-fr-pdf-a.pdf"
+version: "2014-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/90_99_92/20141012/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-90_99_92-20141012-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,20 +22,23 @@ Approuvée par l’Assemblée fédérale le 14 mars 19662
 Instruments de ratification échangés le 6 juin 1966
 Entrée en vigueur le 6 juin 1966
 
-(Etat le 5 août 2012)
+(Etat le 12 octobre 2014)
 
 Le Conseil fédéral suisse
 et
 le Gouvernement du Royaume de Suède,
-Désireux de conclure une convention en vue d’éviter les doubles impositions en
+désireux de conclure une convention en vue d’éviter les doubles impositions en
 matière d’impôts sur le revenu et sur la fortune,
-Ont désigné à cet effet comme plénipotentiaires:
-(Suivent les noms des plénipotentiaires)
+ont désigné à cet effet comme plénipotentiaires:
+(suivent les noms des plénipotentiaires)
 lesquels, après s’être communiqué leurs pleins pouvoirs et les avoir trouvés en
-bonne et due forme, sont convenus des dispositions suivantes:
+bonne et due forme,
+sont convenus des dispositions suivantes:
 
 Chapitre I
+
 Champ d’application de la convention
+
 Art. 1
 
 Personnes visées
@@ -50,11 +53,11 @@ Impôts visés
 perçus pour le compte de chacun des Etats contractants, de ses subdivisions politiques et de ses collectivités locales, quel que soit le système de perception.
 2. Sont considérés comme impôts sur le revenu et sur la fortune les impôts ordinaires et extraordinaires perçus sur le revenu total, sur la fortune totale, ou sur des
 éléments du revenu ou de la fortune, y compris les impôts sur les gains provenant de
-
+l’aliénation de biens mobiliers ou immobiliers, les impôts sur le montant des salaires
+payés par les entreprises, ainsi que les impôts sur les plus-values.
 RO 1967 99; FF 1965 II 732
 1
-Le texte original allemand est publié, sous le même chiffre, dans l’édition allemande
-du présent recueil.
+Texte original allemand.
 2
 RO 1967 97
 
@@ -62,10 +65,8 @@ RO 1967 97
 
 0.672.971.41
 
-Impôts
+Double imposition
 
-l’aliénation de biens mobiliers ou immobiliers, les impôts sur le montant des salaires
-payés par les entreprises, ainsi que les impôts sur les plus-values.
 3. Les impôts actuels auxquels s’applique la convention sont notamment:
 a.
 
@@ -105,8 +106,7 @@ les gains faits dans les loteries.
 compétentes des Etats contractants se communiqueront, à la fin de chaque année, les
 modifications apportées à leurs législations fiscales respectives.
 
-Chapitre II
-Définitions
+Chapitre II Définitions
 Art. 3
 
 Définitions générales
@@ -125,14 +125,15 @@ b.
 Le terme «personne» comprend les personnes physiques, les sociétés et tous
 autres groupements de personnes;
 
-Impôts sur le revenu et sur la fortune. Conv. avec la Suède
-
-0.672.971.41
-
 c.
 
 Le terme «société» désigne toute personne morale ou toute entité qui est
 considérée comme une personne morale aux fins d’imposition;
+
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Suède
+
+0.672.971.41
 
 d.
 
@@ -186,16 +187,15 @@ Si cette personne possède la nationalité de chacun des Etats contractants ou
 qu’elle ne possède la nationalité d’aucun d’eux, les autorités compétentes
 des Etats contractants tranchent la question d’un commun accord.
 
-3. Lorsque, selon la disposition du paragraphe 1, une personne autre qu’une personne physique est considérée comme résident de chacun des Etats contractants, elle est
-réputée résident de l’Etat contractant où se trouve son siège de direction effecti-
-
+3. Lorsque, selon la disposition du paragraphe 1, une personne autre qu’une personne physique est considérée comme résident de chacun des Etats contractants, elle
+est réputée résident de l’Etat contractant où se trouve son siège de direction effective. La même disposition s’applique aux sociétés de personnes constituées ou
+organisées conformément à la législation d’un Etat contractant.
 3
 
 0.672.971.41
 
-Impôts
+Double imposition
 
-ve. La même disposition s’applique aux sociétés de personnes constituées ou organisées conformément à la législation d’un Etat contractant.
 4. Lorsqu’une personne physique a transféré définitivement son domicile d’un Etat
 contractant dans l’autre, elle cesse d’être assujettie dans le premier Etat aux impôts
 pour lesquels le domicile fait règle, dès l’expiration du jour où s’est accompli le
@@ -236,7 +236,7 @@ g.
 Un chantier de construction ou de montage dont la durée dépasse douze
 mois.
 
-3.3 Nonobstant les dispositions précédentes du présent article, on considère qu’il n’y
+3. Nonobstant les dispositions précédentes du présent article, on considère qu’il n’y
 a pas établissement stable si:
 
 3
@@ -273,18 +273,19 @@ un chantier de montage est conduit par une entreprise d’un Etat contractant
 dans l’autre Etat contractant en liaison avec la livraison de machines ou
 d’équipements produits par cette entreprise;
 
-Nouvelle teneur selon l’art. I du Prot. du 28 fév. 2011, approuvé par l’Ass. féd. le
-16 mars 2012, en vigueur depuis le 5 août 2012 (RO 2012 4155 4153; FF 2011 6591).
-
-Impôts sur le revenu et sur la fortune. Conv. avec la Suède
-
 g.
-
-0.672.971.41
 
 une installation fixe d’affaires est utilisée aux seules fins de l’exercice cumulé d’activités mentionnées aux let. a) à f), à condition que l’activité
 d’ensemble de l’installation fixe d’affaires résultant de ce cumul garde un
-caractère préparatoire ou auxiliaire.
+caractère préparatoire ou auxiliaire.3
+
+Nouvelle teneur selon l’art. I du Prot. du 28 fév. 2011, approuvé par l’Ass. féd. le
+16 mars 2012, en vigueur depuis le 5 août 2012 (RO 2012 4155 4153; FF 2011 6591).
+
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Suède
+
+0.672.971.41
 
 4. Une personne agissant dans un Etat contractant pour le compte d’une entreprise
 de l’autre Etat contractant – autre qu’un agent jouissant d’un statut indépendant, visé
@@ -301,8 +302,7 @@ contrôlée par une société qui est un résident de l’autre Etat contractant
 exerce son activité (que ce soit par l’intermédiaire d’un établissement stable ou non)
 ne suffit pas, en lui-même, à faire de l’une quelconque de ces sociétés un établissement stable de l’autre.
 
-Chapitre III
-Imposition des revenus
+Chapitre III Imposition des revenus
 Art. 6
 
 Revenus immobiliers
@@ -311,21 +311,15 @@ Revenus immobiliers
 2. L’expression «biens immobiliers» est définie conformément au droit de l’Etat
 contractant où les biens considérés sont situés. L’expression englobe en tous cas les
 accessoires, le cheptel mort ou vif des exploitations agricoles et forestières, les droits
-auxquels s’appliquent les dispositions du droit privé concernant la propriété foncière, l’usufruit des biens immobiliers et les droits à des redevances variables ou fixes
-pour l’exploitation ou la concession de l’exploitation de gisements minéraux, sources et autres richesses du sol; les navires, bateaux et aéronefs ne sont pas considérés
-comme biens immobiliers.
+auxquels s’appliquent les dispositions du droit privé concernant la propriété foncière, l’usufruit des biens immobiliers et les droits à des redevances variables ou
+fixes pour l’exploitation ou la concession de l’exploitation de gisements minéraux,
+sources et autres richesses du sol; les navires, bateaux et aéronefs ne sont pas considérés comme biens immobiliers.
 3. Les dispositions du par. 1 s’appliquent aux revenus provenant de l’exploitation
 directe, de la location ou de l’affermage, ainsi que de toute autre forme d’exploitation de biens immobiliers.
 4. Les dispositions des par. 1 et 3 s’appliquent également aux revenus provenant des
 biens immobiliers d’une entreprise ainsi qu’aux revenus des biens immobiliers
 servant à l’exercice d’une profession libérale.
-
-5
-
-0.672.971.41
 Art. 7
-
-Impôts
 
 Bénéfices des entreprises
 
@@ -333,6 +327,12 @@ Bénéfices des entreprises
 cet Etat, à moins que l’entreprise n’exerce son activité dans l’autre Etat contractant
 par l’intermédiaire d’un établissement stable qui y est situé. Si l’entreprise exerce
 son activité d’une telle façon, les bénéfices de l’entreprise sont imposables dans
+5
+
+0.672.971.41
+
+Double imposition
+
 l’autre Etat mais uniquement dans la mesure où ils sont imputables audit établissement stable.
 2. Lorsqu’une entreprise d’un Etat contractant exerce son activité dans l’autre Etat
 contractant par l’intermédiaire d’un établissement stable qui y est situé, il est imputé,
@@ -370,16 +370,17 @@ Navigation maritime et aérienne
 1. Les bénéfices provenant de l’exploitation, en trafic international, de navires ou
 d’aéronefs ne sont imposables que dans l’Etat contractant où le siège de la direction
 effective de l’entreprise est situé.
+2. Le par. 1 est également applicable aux bénéfices des entreprises qui participent à
+un «pool», à une exploitation en commun ou à un organisme international d’exploitation.
 
 6
 
-Impôts sur le revenu et sur la fortune. Conv. avec la Suède
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Suède
+
+Art. 9
 
 0.672.971.41
-
-2. Le par. 1 est également applicable aux bénéfices des entreprises qui participent à
-un «pool», à une exploitation en commun ou à un organisme international d’exploitation.
-Art. 9
 
 Entreprises associées
 
@@ -387,8 +388,7 @@ Entreprises associées
 a.
 
 Une entreprise d’un Etat contractant participe directement ou indirectement à
-la direction, au contrôle ou au capital d’une entreprise de l’autre Etat
-contractant; ou que
+la direction, au contrôle ou au capital d’une entreprise de l’autre Etat contractant; ou que
 
 b.
 
@@ -399,13 +399,13 @@ et que, dans l’un et l’autre cas, les deux entreprises sont, dans leurs rela
 qui, sans ces conditions, auraient été obtenus par l’une des entreprises mais n’ont pu
 l’être en fait à cause de ces conditions, peuvent être inclus dans les bénéfices de cette
 entreprise et imposés en conséquence.
-2.4 Lorsqu’un Etat contractant inclut dans les bénéfices d’une entreprise de cet Etat
-– et impose en conséquence – des bénéfices du lesquels une entreprise de l’autre Etat
+2. Lorsqu’un Etat contractant inclut dans les bénéfices d’une entreprise de cet Etat –
+et impose en conséquence – des bénéfices du lesquels une entreprise de l’autre Etat
 contractant a été imposée dans cet autre Etat, et que les bénéfices ainsi inclus sont
 des bénéfices qui auraient été réalisés par l’entreprise du premier Etat si les conditions convenues entre les deux entreprises avaient été celles qui auraient été convenues entre deux entreprises indépendantes, l’autre Etat procède à un ajustement
 approprié du montant de l’impôt qui y a été perçu sur ces bénéfices. Pour déterminer
 cet ajustement, il est tenu compte des autres dispositions de la présente Convention
-et, si c’est nécessaire, les autorités compétentes des Etats contractants se consultent.
+et, si c’est nécessaire, les autorités compétentes des Etats contractants se consultent.4
 Art. 105
 
 Dividendes
@@ -416,6 +416,9 @@ un résident de l’autre Etat contractant sont imposables dans cet autre Etat.
 société qui paie les dividendes est un résident, et selon la législation de cet Etat, mais
 si le bénéficiaire effectif des dividendes est un résident de l’autre Etat contractant,
 l’impôt ainsi établi ne peut excéder 15 % du montant brut des dividendes.
+3. Nonobstant le par. 2, l’Etat contractant dont la société qui paie les dividendes est
+un résident exempte de l’impôt les dividendes payés, si le bénéficiaire effectif des
+dividendes est:
 
 4
 5
@@ -431,11 +434,8 @@ Pour l’exécution du présent article, voir en outre l’ar. du 17 août 1993
 
 0.672.971.41
 
-Impôts
+Double imposition
 
-3. Nonobstant le par. 2, l’Etat contractant dont la société qui paie les dividendes est
-un résident exempte de l’impôt les dividendes payés, si le bénéficiaire effectif des
-dividendes est:
 a.
 
 une société (autre qu’une société de personnes) qui dispose directement ou
@@ -480,10 +480,6 @@ Etat contractant ou toute personne:
 
 8
 
-Impôts sur le revenu et sur la fortune. Conv. avec la Suède
-
-0.672.971.41
-
 a.
 
 organisée selon la législation d’un Etat contractant;
@@ -495,6 +491,11 @@ fondée dans cet Etat et exerçant une activité principalement en vue d’admin
 c.
 
 exonérée d’impôt dans cet Etat en ce qui concerne les revenus tirés des activités visées à la let. b).
+
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Suède
+
+0.672.971.41
 
 Les autorités compétentes des Etats contractants établissent d’un commun accord, si
 une institution de prévoyance est soumise au présent paragraphe.
@@ -529,6 +530,10 @@ Redevances
 
 1. Les redevances provenant d’un Etat contractant et dont le bénéficiaire effectif est
 un résident de l’autre Etat contractant ne sont imposables que dans cet autre Etat.
+2. Le terme «redevances» employé dans le présent article désigne les rémunérations
+de toute nature payées pour l’usage ou la concession de l’usage d’un droit d’auteur
+sur une œuvre littéraire, artistique ou scientifique, y compris les films cinématographiques ou les enregistrements pour les émissions de radio ou de télévision, d’un
+brevet, d’une marque de fabrique ou de commerce, d’un dessin ou d’un modèle,
 
 6
 
@@ -545,12 +550,8 @@ Nouvelle teneur selon l’art. V du Prot. du 28 fév. 2011, approuvé par l’As
 
 0.672.971.41
 
-Impôts
+Double imposition
 
-2. Le terme «redevances» employé dans le présent article désigne les rémunérations
-de toute nature payées pour l’usage ou la concession de l’usage d’un droit d’auteur
-sur une œuvre littéraire, artistique ou scientifique, y compris les films cinématographiques ou les enregistrements pour les émissions de radio ou de télévision, d’un
-brevet, d’une marque de fabrique ou de commerce, d’un dessin ou d’un modèle,
 d’un plan, d’une formule ou d’un procédé secrets et pour des informations ayant trait
 à une expérience acquise dans le domaine industriel, commercial ou scientifique.
 3. Les dispositions du par. 1 ne s’appliquent pas lorsque le bénéficiaire effectif des
@@ -576,31 +577,32 @@ au par. 2 de l’art. 6, sont imposables dans l’Etat contractant où ces biens
 d’un établissement stable qu’une entreprise d’un Etat contractant a dans l’autre Etat
 contractant, ou de biens mobiliers constitutifs d’une base fixe dont dispose un résident d’un Etat contractant dans l’autre Etat contractant pour l’exercice d’une profession libérale, y compris de tels gains provenant de l’aliénation globale de cet établissement stable (seul ou avec l’ensemble de l’entreprise) ou de cette base fixe, sont
 imposables dans cet autre Etat. Toutefois, les gains provenant de l’aliénation des
-biens mobiliers visés au par. 3 de l’art. 238 ne sont imposables que dans l’Etat
-contractant où les biens en question eux-mêmes sont imposables en vertu dudit
-article.
+biens mobiliers visés au par. 3 de l’art. 238 ne sont imposables que dans l’Etat contractant où les biens en question eux-mêmes sont imposables en vertu dudit article.
 3. Les gains provenant de l’aliénation de tous biens autres que ceux qui sont mentionnés aux par. 1 et 2 ne sont imposables que dans l’Etat contractant dont le cédant
 est un résident.
-
-8
-
-10
-
-Nouvelle teneur selon l’art. VI du Prot. du 28 fév. 2011, approuvé par l’Ass. féd. le
-16 mars 2012, en vigueur depuis le 5 août 2012 (RO 2012 4155 4153; FF 2011 6591).
-
-Impôts sur le revenu et sur la fortune. Conv. avec la Suède
-
-0.672.971.41
-
-4.9 Nonobstant les dispositions du par. 3, les gains provenant de l’aliénation
+4. Nonobstant les dispositions du par. 3, les gains provenant de l’aliénation
 d’actions ou d’autres droits de participation ou parts sociales versés à une personne
 physique qui était un résident de Suède et qui est devenu un résident de Suisse
 peuvent être imposés en Suède lorsque l’aliénation a lieu à n’importe quel moment
 dans les 5 ans après que la personne a cessé d’être un résident de Suède.
 Ce paragraphe ne s’applique qu’aux personnes physiques qui étaient de nationalité
-suédoise au moment de cesser de résider en Suède.
+suédoise au moment de cesser de résider en Suède.9
+8
+9
+
+10
+
+Nouvelle teneur selon l’art. VI du Prot. du 28 fév. 2011, approuvé par l’Ass. féd. le
+16 mars 2012, en vigueur depuis le 5 août 2012 (RO 2012 4155 4153; FF 2011 6591).
+Introduit par l’art. VI du Prot. du 28 fév. 2011, approuvé par l’Ass. féd. le 16 mars 2012,
+en vigueur depuis le 5 août 2012 (RO 2012 4155 4153; FF 2011 6591).
+
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Suède
+
 Art. 14
+
+0.672.971.41
 
 Successions non partagées; sociétés de personnes
 
@@ -634,24 +636,12 @@ autres rémunérations similaires qu’un résident d’un Etat contractant reç
 d’un emploi salarié ne sont imposables que dans cet Etat, à moins que l’emploi ne
 soit exercé dans l’autre Etat contractant. Si l’emploi y est exercé, les rémunérations
 reçues à ce titre sont imposables dans cet autre Etat.
-
-9
-10
-
-Introduit par l’art. VI du Prot. du 28 fév. 2011, approuvé par l’Ass. féd. le 16 mars 2012,
-en vigueur depuis le 5 août 2012 (RO 2012 4155 4153; FF 2011 6591).
-Nouvelle teneur selon l’art. VII du Prot. du 28 fév. 2011, approuvé par l’Ass. féd. le
-16 mars 2012, en vigueur depuis le 5 août 2012 (RO 2012 4155 4153; FF 2011 6591).
-
-11
-
-0.672.971.41
-
-Impôts
-
 2. Nonobstant les dispositions du par. 1, les rémunérations qu’un résident d’un Etat
 contractant reçoit au titre d’un emploi salarié exercé dans l’autre Etat contractant ne
 sont imposables que dans le premier Etat si:
+
+10
+
 a.
 
 Le bénéficiaire séjourne dans l’autre Etat pendant une période ou des périodes n’excédant pas au total 183 jours au cours de l’année fiscale considérée;
@@ -661,7 +651,15 @@ b.
 Les rémunérations sont payées par un employeur ou au nom d’un employeur
 qui n’est pas résident de l’autre Etat, et
 
+Nouvelle teneur selon l’art. VII du Prot. du 28 fév. 2011, approuvé par l’Ass. féd. le
+16 mars 2012, en vigueur depuis le 5 août 2012 (RO 2012 4155 4153; FF 2011 6591).
+
+11
+
+0.672.971.41
 c.
+
+Double imposition
 
 La charge des rémunérations n’est pas supportée par un établissement stable
 ou une base fixe que l’employeur a dans l’autre Etat.
@@ -699,6 +697,11 @@ sociale suédoise à un résident de Suisse; dans ce cas, l’art. 24, par. 3, e
 3. Le terme «rentes» désigne une somme déterminée, payable périodiquement à
 termes fixes pendant la vie entière ou pendant une période déterminée ou déterminable au titre de contre-prestation pour une compensation adéquate et entière en
 argent ou appréciable en argent.
+4. Les montants versés à un plan de prévoyance, constituée dans un Etat contractant
+et reconnue fiscalement par lui, par ou pour le compte d’une personne physique
+résidente dans l’autre Etat contractant, conformément à sa législation fiscale nationale et y exerçant un travail salarié ou indépendant, doivent, pour déterminer le
+montant de l’impôt dû par la personne physique dans cet autre Etat et pour déterminer le montant des bénéfices de l’entreprise qui peuvent y être imposés, être
+traités de la même manière et en tenant compte des mêmes conditions et limitations
 11
 
 12
@@ -706,15 +709,11 @@ argent ou appréciable en argent.
 Nouvelle teneur selon l’art. VIII du Prot. du 28 fév. 2011, approuvé par l’Ass. féd. le
 16 mars 2012, en vigueur depuis le 5 août 2012 (RO 2012 4155 4153; FF 2011 6591).
 
-Impôts sur le revenu et sur la fortune. Conv. avec la Suède
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Suède
 
 0.672.971.41
 
-4. Les montants versés à un plan de prévoyance, constituée dans un Etat contractant
-et reconnue fiscalement par lui, par ou pour le compte d’une personne physique
-résidente dans l’autre Etat contractant, conformément à sa législation fiscale nationale et y exerçant un travail salarié ou indépendant, doivent, pour déterminer le
-montant de l’impôt dû par la personne physique dans cet autre Etat et pour déterminer le montant des bénéfices de l’entreprise qui peuvent y être imposés, être
-traités de la même manière et en tenant compte des mêmes conditions et limitations
 que les montants versés à un plan de prévoyance reconnue fiscalement dans cet autre
 Etat, pour autant que:
 a.
@@ -729,8 +728,7 @@ Etat contractant comme un plan de prévoyance de manière générale, qui est
 reconnue dans cet Etat en tant que telle à des fins fiscales.
 
 Aux fins du présent paragraphe, le terme «plan de prévoyance» désigne aussi un
-plan de prévoyance constitué selon le système d’assurances sociales d’un Etat
-contractant.
+plan de prévoyance constitué selon le système d’assurances sociales d’un Etat contractant.
 Art. 2012
 
 Fonctions publiques
@@ -757,7 +755,11 @@ Art. 2113
 Etudiants
 
 1. Les sommes qu’un étudiant, un apprenti ou un stagiaire qui est, ou qui était
-auparavant, un résident d’un Etat contractant et qui séjourne dans l’autre Etat
+auparavant, un résident d’un Etat contractant et qui séjourne dans l’autre Etat contractant à seule fin d’y poursuivre ses études ou sa formation, reçoit pour couvrir ses
+frais d’entretien, d’études ou de formation ne sont pas imposables dans cet autre
+Etat, à condition qu’elles proviennent de sources situées en dehors de cet autre Etat.
+2. Un étudiant d’une université ou d’un autre établissement supérieur d’enseignement d’un Etat contractant qui, pour une période n’excédant pas 100 jours au total
+pendant l’année fiscale considérée, exerce une activité dans l’autre Etat contractant
 12
 13
 
@@ -771,13 +773,8 @@ FF 2011 6591).
 
 0.672.971.41
 
-Impôts
+Double imposition
 
-contractant à seule fin d’y poursuivre ses études ou sa formation, reçoit pour couvrir
-ses frais d’entretien, d’études ou de formation ne sont pas imposables dans cet autre
-Etat, à condition qu’elles proviennent de sources situées en dehors de cet autre Etat.
-2. Un étudiant d’une université ou d’un autre établissement supérieur d’enseignement d’un Etat contractant qui, pour une période n’excédant pas 100 jours au total
-pendant l’année fiscale considérée, exerce une activité dans l’autre Etat contractant
 pour obtenir une formation pratique en rapport avec ses études, n’est pas imposable
 dans cet autre Etat pour les rémunérations que lui procure cette activité.
 Art. 2214
@@ -786,14 +783,15 @@ Revenus non expressément mentionnés
 
 1. Les éléments du revenu d’un résident d’un Etat contractant qui ne sont pas expressément mentionnés dans les articles précédents de la présente convention ne sont
 imposables que dans cet Etat.
-2.15 Les dispositions du par. 1 ne s’appliquent pas aux revenus autres que les revenus provenant de biens immobiliers tels qu’ils sont définis au par. 2 de l’art. 6,
-lorsque le bénéficiaire de tels revenus, résident d’un Etat contractant, exerce dans
-l’autre Etat contractant, soit une activité d’entreprise par l’intermédiaire d’un établissement stable qui y est situé, soit une profession indépendante au moyen d’une
-base fixe qui y est située, et que le droit ou le bien générateur des revenus s’y rattache effectivement. Dans ce cas, les dispositions de l’art. 7 ou de l’art. 15, suivant les
-cas, sont applicables.
+2. Les dispositions du par. 1 ne s’appliquent pas aux revenus autres que les revenus
+provenant de biens immobiliers tels qu’ils sont définis au par. 2 de l’art. 6, lorsque le
+bénéficiaire de tels revenus, résident d’un Etat contractant, exerce dans l’autre Etat
+contractant, soit une activité d’entreprise par l’intermédiaire d’un établissement
+stable qui y est situé, soit une profession indépendante au moyen d’une base fixe qui
+y est située, et que le droit ou le bien générateur des revenus s’y rattache effectivement. Dans ce cas, les dispositions de l’art. 7 ou de l’art. 15, suivant les cas, sont
+applicables.15
 
-Chapitre IV
-Imposition de la fortune
+Chapitre IV Imposition de la fortune
 Art. 2316
 1. La fortune constituée par des biens immobiliers, tels qu’ils sont définis au par. 2
 de l’article 6, est imposable dans l’Etat contractant où ces biens sont situés.
@@ -817,15 +815,16 @@ Introduit par l’art. XI du Prot. du 28 fév. 2011, approuvé par l’Ass. féd
 en vigueur depuis le 5 août 2012 (RO 2012 4155 4153; FF 2011 6591).
 Anciennement: art. 24.
 
-Impôts sur le revenu et sur la fortune. Conv. avec la Suède
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Suède
 
 0.672.971.41
 
-Chapitre V
-Dispositions pour éliminer les doubles impositions
+Chapitre V Dispositions pour éliminer les doubles impositions
 Art. 2417
 1. Lorsqu’un résident de Suède reçoit des revenus ou possède de la fortune qui,
-conformément aux dispositions de la présente convention, sont imposables en Suisse, la Suède déduit:
+conformément aux dispositions de la présente convention, sont imposables en
+Suisse, la Suède déduit:
 a.
 
 De l’impôt qu’elle perçoit sur les revenus de ce résident, un montant égal à
@@ -840,30 +839,32 @@ Lorsqu’un résident de Suède reçoit des revenus qui, conformément aux dispo
 de l’art. 20, ne sont imposables qu’en Suisse, la Suède exempte de l’impôt ces
 revenus, mais peut, pour calculer le montant de l’impôt sur le reste des revenus de ce
 résident, appliquer le même taux que si les revenus n’avaient pas été exemptés.
-2.18 Toutefois, la somme déduite ne peut excéder en aucun cas la fraction de l’impôt
+2. Toutefois, la somme déduite ne peut excéder en aucun cas la fraction de l’impôt
 suédois sur le revenu ou de l’impôt suédois sur la fortune, calculé avant la déduction,
-correspondant, selon le cas, aux revenus ou à la fortune imposables en Suisse.
-3.19 Lorsqu’un résident de Suisse reçoit des pensions qui, conformément aux dispositions de l’art. 19, par. 2, sont imposables en Suède, la Suède déduit de l’impôt
+correspondant, selon le cas, aux revenus ou à la fortune imposables en Suisse.18
+3. Lorsqu’un résident de Suisse reçoit des pensions qui, conformément aux dispositions de l’art. 19, par. 2, sont imposables en Suède, la Suède déduit de l’impôt
 qu’elle perçoit sur le revenu de ce résident un montant égal à l’impôt sur le revenu
 payé en Suisse sur ces pensions. Toutefois, la somme déduite ne peut excéder la
-fraction de l’impôt suédois sur le revenu qui correspond à la pension.
-4.20 Nonobstant les dispositions du par. 1 du présent article, les dividendes payés
-par une société résidente de Suisse à une société résidente de Suède sont exonérés de
+fraction de l’impôt suédois sur le revenu qui correspond à la pension.19
+4. Nonobstant les dispositions du par. 1 du présent article, les dividendes payés par
+une société résidente de Suisse à une société résidente de Suède sont exonérés de
 l’impôt suédois à condition que, d’après la législation suédoise, les dividendes soient
 exonérés de l’impôt suédois au cas où les deux sociétés seraient résidentes de Suède.
 Toutefois, cette disposition n’est applicable que si la principale fraction des bénéfices de la société qui verse les dividendes provient directement ou indirectement
 d’une activité industrielle ou commerciale autre que la gestion de papiers-valeurs ou
 de biens mobiliers semblables, et que cette activité soit exercée en Suisse par la
 société qui paie les dividendes ou par une société dans laquelle elle possède au
-moins 25 % des actions donnant droit au vote.
-5.21 Lorsqu’un résident de Suisse reçoit des revenus ou possède de la fortune qui,
+moins 25 % des actions donnant droit au vote.20
+5. Lorsqu’un résident de Suisse reçoit des revenus ou possède de la fortune qui,
 conformément aux dispositions de la présente Convention, sont imposables en
+Suède, la Suisse exonère de l’impôt ces revenus ou cette fortune, sous réserve des
+revenus conformément à l’art. 10; elle peut néanmoins, pour calculer le montant de
+
 17
 18
 
 19
 20
-21
 
 Anciennement: art. 25.
 Anciennement: al. 3. Anc. al. 2 abrogé par l’art. XII du Prot. du 28 fév. 2011, approuvé
@@ -871,22 +872,17 @@ par l’Ass. féd. le 16 mars 2012, avec effet au 5 août 2012 (RO 2012 4155 415
 FF 2011 6591).
 Anciennement: al. 4.
 Anciennement: al. 5.
-Anciennement: al. 6. Nouvelle teneur selon l’art. XII du Prot. du 28 fév. 2011, approuvé
-par l’Ass. féd. le 16 mars 2012, en vigueur depuis le 5 août 2012 (RO 2012 4155 4153;
-FF 2011 6591).
 
 15
 
 0.672.971.41
 
-Impôts
+Double imposition
 
-Suède, la Suisse exonère de l’impôt ces revenus ou cette fortune, sous réserve des
-revenus conformément à l’art. 10; elle peut néanmoins, pour calculer le montant de
 l’impôt sur le reste des revenus ou de la fortune de ce résident, appliquer le taux
-qu’elle devrait appliquer si elle n’avait pas exonéré ces revenus ou cette fortune.
-6.22 Lorsqu’un résident de Suisse reçoit des dividendes qui, conformément aux
-dispositions de l’art. 10, sont imposables en Suède, la Suisse accorde un dégrèvement à ce résident à sa demande. Ce dégrèvement consiste:
+qu’elle devrait appliquer si elle n’avait pas exonéré ces revenus ou cette fortune.21
+6. Lorsqu’un résident de Suisse reçoit des dividendes qui, conformément aux dispositions de l’art. 10, sont imposables en Suède, la Suisse accorde un dégrèvement à ce
+résident à sa demande. Ce dégrèvement consiste:
 a.
 
 en l’imputation de l’impôt payé en Suède conformément aux dispositions de
@@ -902,10 +898,9 @@ c.
 
 en une exonération partielle des dividendes en question de l’impôt suisse,
 soit au moins en une déduction de l’impôt perçu en Suède sur le montant
-brut du revenu perçu en Suède.
+brut du revenu perçu en Suède.22
 
-Chapitre VI
-Dispositions spéciales
+Chapitre VI Dispositions spéciales
 Art. 2523
 
 Non-discrimination
@@ -917,8 +912,7 @@ dans la même situation.
 2. Le terme «nationaux» désigne:
 a.
 
-Toutes les personnes physiques qui possèdent la nationalité d’un Etat
-contractant;
+Toutes les personnes physiques qui possèdent la nationalité d’un Etat contractant;
 
 b.
 
@@ -931,18 +925,25 @@ activité.
 Cette disposition ne peut être interprétée comme obligeant un Etat contractant à
 accorder aux résidents de l’autre Etat contractant les déductions personnelles, abattements et réductions d’impôt en fonction de la situation ou des charges de famille
 qu’il accorde à ses propres résidents.
+
+21
+
 22
 
 23
 
 16
 
+Anciennement: al. 6. Nouvelle teneur selon l’art. XII du Prot. du 28 fév. 2011, approuvé
+par l’Ass. féd. le 16 mars 2012, en vigueur depuis le 5 août 2012 (RO 2012 4155 4153;
+FF 2011 6591).
 Anciennement: al. 7. Nouvelle teneur selon l’art. XII du Prot. du 28 fév. 2011, approuvé
 par l’Ass. féd. le 16 mars 2012, en vigueur depuis le 5 août 2012 (RO 2012 4155 4153;
 FF 2011 6591).
 Anciennement: art. 26.
 
-Impôts sur le revenu et sur la fortune. Conv. avec la Suède
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Suède
 
 0.672.971.41
 
@@ -965,15 +966,46 @@ recours prévus par la législation nationale de ces Etats, soumettre son cas à
 compétente de l’Etat contractant dont il est résident.
 2. Cette autorité compétente s’efforcera, si la réclamation lui paraît fondée et si elle
 n’est pas elle-même en mesure d’apporter une solution satisfaisante, de régler la
-question par voie d’accord amiable avec l’autorité compétente de l’autre Etat
-contractant, en vue d’éviter une imposition non conforme à la convention.
+question par voie d’accord amiable avec l’autorité compétente de l’autre Etat contractant, en vue d’éviter une imposition non conforme à la convention.
 3. Les autorités compétentes des Etats contractants s’efforcent, par voie d’accord
 amiable, de résoudre les difficultés ou de dissiper les doutes auxquels peuvent donner lieu l’interprétation ou l’application de la convention. Elles peuvent aussi se
 concerter en vue d’éviter la double imposition dans les cas non prévus par la convention.
-4. Les autorités compétentes des Etats contractants peuvent communiquer directement entre elles en vue de parvenir à un accord comme il est indiqué aux paragraphes précédents. Si des échanges de vues oraux semblent devoir faciliter cet accord,
-ces échanges de vues peuvent avoir lieu au sein d’une commission composée de
-représentants des autorités compétentes des Etats contractants.
-Art. 2725
+4. Les autorités compétentes des Etats contractants peuvent communiquer directement entre elles en vue de parvenir à un accord comme il est indiqué aux paragraphes précédents. Si des échanges de vues oraux semblent devoir faciliter cet
+accord, ces échanges de vues peuvent avoir lieu au sein d’une commission composée
+de représentants des autorités compétentes des Etats contractants.
+5. Lorsque:
+a)
+
+en vertu du par. 1, une personne a soumis un cas à l’autorité compétente
+d’un Etat contractant se fondant sur le fait que les mesures prises par un Etat
+contractant ou par les deux Etats contractants ont entraîné pour elle une imposition non conforme aux dispositions de la présente Convention; et que
+
+b)
+
+les autorités compétentes ne parviennent pas à un accord permettant de résoudre ce cas en vertu du par. 2 dans un délai de 4 ans à compter de la présentation du cas à l’autorité compétente de l’autre Etat contractant;
+
+les questions non résolues soulevées par ce cas doivent être soumises à arbitrage si
+cette personne en fait la demande. A moins qu’une personne directement concernée
+par le cas n’accepte pas l’accord amiable par lequel la décision d’arbitrage est appli24
+
+Anciennement: art. 27.
+
+17
+
+0.672.971.41
+
+Double imposition
+
+quée, ou que les autorités compétentes et les personnes directement concernées
+aboutissent à une autre solution dans les 6 mois suivant la notification de la décision,
+cette décision lie les deux Etats contractants et doit être appliquée quels que soient
+les délais prévus par le droit interne de ces Etats. Les autorités compétentes des Etats
+contractants règlent par accord amiable les modalités d’application de ce paragraphe.
+Les Etats contractants peuvent donner l’accès aux informations utiles pour mener à
+bien la procédure arbitrale à la commission d’arbitrage constituée en vertu de ce
+paragraphe. Les membres de la commission d’arbitrage sont soumis en ce qui concerne ces informations aux prescriptions du par. 2 de l’art. 27 relatives au maintien
+du secret.25
+Art. 2726
 
 Echange de renseignements
 
@@ -985,19 +1017,6 @@ mesure où l’imposition qu’elle prévoit n’est pas contraire à la Convent
 L’échange de renseignements n’est pas restreint par les art. 1 et 2.
 2. Les renseignements reçus en vertu du par. 1 par un Etat contractant sont tenus
 secrets de la même manière que les renseignements obtenus en application de la
-24
-25
-
-Anciennement: art. 27.
-Introduit par l’art. XIII du Prot. du 28 fév. 2011, approuvé par l’Ass. féd. le
-16 mars 2012, en vigueur depuis le 5 août 2012 (RO 2012 4155 4153; FF 2011 6591).
-
-17
-
-0.672.971.41
-
-Impôts
-
 législation interne de cet Etat et ne sont communiqués qu’aux personnes ou autorités, y compris les tribunaux et organes administratifs, concernées par l’établissement ou le recouvrement des impôts mentionnés au par. 1, par les procédures ou
 poursuites concernant ces impôts, ou par les décisions sur les recours relatifs à ces
 impôts, ou par le contrôle de ce qui précède. Ces personnes ou autorités ne peuvent
@@ -1008,6 +1027,13 @@ d’autres fins si cette possibilité est prévue par les lois des deux Etats co
 si l’Etat qui fournit les renseignements donne son consentement.
 3. Les dispositions des par. 1 et 2 ne peuvent en aucun cas être interprétées comme
 imposant à un Etat contractant l’obligation:
+
+25
+
+26
+
+18
+
 a.
 
 de prendre des mesures administratives dérogeant à sa législation et à sa pratique administrative ou à celle de l’autre Etat contractant;
@@ -1018,7 +1044,18 @@ de fournir des renseignements qui ne pourraient être obtenus sur la base de
 sa législation ou dans le cadre de sa pratique administrative normale ou de
 celles de l’autre Etat contractant;
 
+Introduit par l’art. XIV du Prot. du 28 fév. 2011, approuvé par l’Ass. féd. le
+16 mars 2012, en vigueur depuis le 12 oct. 2014 (RO 2012 4155 4153, 2016 1275;
+FF 2011 6591).
+Introduit par l’art. XIII du Prot. du 28 fév. 2011, approuvé par l’Ass. féd. le
+16 mars 2012, en vigueur depuis le 5 août 2012 (RO 2012 4155 4153; FF 2011 6591).
+
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Suède
+
 c.
+
+0.672.971.41
 
 de fournir des renseignements qui révéleraient un secret commercial, industriel, professionnel ou un procédé commercial ou des renseignements dont la
 communication serait contraire à l’ordre public.
@@ -1043,24 +1080,24 @@ fiscaux dont bénéficient les fonctionnaires diplomatiques ou consulaires en ve
 des règles générales du droit des gens, soit des dispositions d’accords particuliers.
 2. Dans la mesure où, en raison des privilèges fiscaux dont bénéficient les fonctionnaires diplomatiques ou consulaires, en vertu des règles générales du droit des gens
 ou aux termes des dispositions d’accords internationaux particuliers, le revenu ou la
-18
-
-Impôts sur le revenu et sur la fortune. Conv. avec la Suède
-
-0.672.971.41
-
 fortune ne sont pas imposables dans l’Etat accréditaire, le droit d’imposition est
 réservé à l’Etat accréditant.
-3. Aux fins de la convention, les membres d’une mission diplomatique ou consulaire d’un Etat contractant accréditée dans l’autre Etat contractant ou dans un Etat tiers
-qui ont la nationalité de l’Etat accréditant, sont réputés être résidents de l’Etat accréditant s’ils y sont soumis aux mêmes obligations, en matière d’impôts sur le revenu
-et sur la fortune, que les résidents dudit Etat.
+3. Aux fins de la convention, les membres d’une mission diplomatique ou consulaire d’un Etat contractant accréditée dans l’autre Etat contractant ou dans un Etat
+tiers qui ont la nationalité de l’Etat accréditant, sont réputés être résidents de l’Etat
+accréditant s’ils y sont soumis aux mêmes obligations, en matière d’impôts sur le
+revenu et sur la fortune, que les résidents dudit Etat.
 4. La convention ne s’applique pas aux organisations internationales, à leurs organes ou à leurs fonctionnaires, ni aux personnes qui sont membres d’une mission
 diplomatique ou consulaire d’un Etat tiers, lorsqu’ils se trouvent sur le territoire d’un
 Etat contractant et ne sont pas traités comme des résidents dans l’un ou l’autre Etat
 contractant en matière d’impôts sur le revenu et sur la fortune.
 
-Chapitre VII
-Dispositions finales
+19
+
+0.672.971.41
+
+Double imposition
+
+Chapitre VII Dispositions finales
 Art. 29
 
 Entrée en vigueur
@@ -1083,26 +1120,14 @@ b.
 En Suisse:
 pour les années fiscales commençant le 1er janvier 1967 ou après cette date.
 
-3. La convention conclue à Stockholm le 16 octobre 194826 entre la Confédération
+3. La convention conclue à Stockholm le 16 octobre 194827 entre la Confédération
 suisse et le Royaume de Suède en vue d’éviter les doubles impositions dans le domaine des impôts sur le revenu et sur la fortune est abrogée et cesse ses effets pour
 les impôts auxquels est applicable la présente convention conformément au par. 2.
 Toutefois, la convention précitée reste en vigueur pour l’application de la convention
-conclue à Stockholm le 16 octobre 194827 entre la Confédération suisse et le
+conclue à Stockholm le 16 octobre 194828 entre la Confédération suisse et le
 Royaume de Suède en vue d’éviter les doubles impositions dans le domaine des
 impôts sur les successions.
-
-26
-27
-
-[RO 1949 439]
-[RO 1949 450. RS 0.672.971.42 art. 14 ch. 2]
-
-19
-
-0.672.971.41
 Art. 30
-
-Impôts
 
 Dénonciation
 
@@ -1110,6 +1135,12 @@ La présente convention demeurera en vigueur tant qu’elle n’aura pas été d
 par l’un des Etats contractants. Chacun des Etats contractants peut dénoncer la
 convention par voie diplomatique avec un préavis minimum de six mois avant la fin
 de chaque année civile et après l’expiration de l’année 1968. Dans ce cas, la convention cessera d’être applicable:
+
+27
+28
+
+20
+
 a.
 
 En Suède:
@@ -1117,12 +1148,20 @@ en ce qui concerne les impôts sur le revenu, aux revenus acquis le 1er janvier
 de l’année civile suivant celle de la dénonciation ou après cette date et, en ce
 qui concerne l’impôt sur la fortune, à l’impôt qui est l’objet de la taxation de
 la deuxième année civile suivant celle de la dénonciation, ou d’une année
-subséquente,
+subséquente;
 
 b.
 
 En Suisse:
 pour les années fiscales commençant le 1er janvier de la deuxième année civile suivant celle de la dénonciation ou après cette date.
+
+[RO 1949 439]
+[RO 1949 450. RS 0.672.971.42 art. 14 ch. 2]
+
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Suède
+
+0.672.971.41
 
 En foi de quoi, les plénipotentiaires précités ont signé la présente convention et y ont
 apposé leurs sceaux.
@@ -1131,15 +1170,15 @@ suédoise, les deux textes faisant également foi.
 
 Egbert von Graffenried
 
-20
-
 Torsten Nilsson
 
-Impôts sur le revenu et sur la fortune. Conv. avec la Suède
+21
 
 0.672.971.41
 
-Protocole28
+Double imposition
+
+Protocole29
 
 La Confédération suisse
 et
@@ -1147,7 +1186,8 @@ le Royaume de Suède,
 sont convenus des dispositions ci-après lors de la signature du Protocole entre la
 Confédération suisse et le Royaume de Suède modifiant la Convention entre la
 Confédération suisse et le Royaume de Suède en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune signée le 7 mai 1965 à
-Stockholm, dans sa version conforme au protocole signé le 10 mars 1992 à Stockholm (ci-après «la convention»). Ces dispositions font partie intégrante de la
+Stockholm, dans sa version conforme au protocole signé le 10 mars 1992 à
+Stockholm (ci-après «la convention»). Ces dispositions font partie intégrante de la
 convention.
 1. Concernant l’art. 10 (Dividendes) de la convention
 Il est entendu que le terme «impôt» selon le par. 8, let. c, ne comprend pas:
@@ -1167,50 +1207,28 @@ versements périodiques, mais également les prestations en capital.
 Il est entendu que lorsque la Suède conclut une clause d’arbitrage dans une convention de double imposition avec un Etat tiers, le par. 5 suivant s’applique pour la
 Suisse et pour la Suède à partir du jour où la convention entre la Suède et cet Etat
 tiers devient applicable.
-«5. Lorsque
-
-28
-
-a)
-
-en vertu du par. 1, une personne a soumis un cas à l’autorité compétente
-d’un Etat contractant se fondant sur le fait que les mesures prises par un Etat
-contractant ou par les deux Etats contractants ont entraîné pour elle une imposition non conforme aux dispositions de la présente Convention; et que
-
-b)
-
-les autorités compétentes ne parviennent pas à un accord permettant de résoudre ce cas en vertu du par. 2 dans un délai de 4 ans à compter de la présentation du cas à l’autorité compétente de l’autre Etat contractant;
-
-Introduit par l’art. XIV du Prot. du 28 fév. 2011, approuvé par l’Ass. féd. le
-16 mars 2012, en vigueur depuis le 5 août 2012 (RO 2012 4155 4153; FF 2011 6591).
-
-21
-
-0.672.971.41
-
-Impôts
-
-les questions non résolues soulevées par ce cas doivent être soumises à arbitrage si
-cette personne en fait la demande. À moins qu’une personne directement concernée
-par le cas n’accepte pas l’accord amiable par lequel la décision d’arbitrage est appliquée, ou que les autorités compétentes et les personnes directement concernées
-aboutissent à une autre solution dans les 6 mois suivant la notification de la décision,
-cette décision lie les deux Etats contractants et doit être appliquée quels que soient
-les délais prévus par le droit interne de ces Etats. Les autorités compétentes des Etats
-contractants règlent par accord amiable les modalités d’application de ce paragraphe.
-Les Etats contractants peuvent donner l’accès aux informations utiles pour mener à
-bien la procédure arbitrale à la commission d’arbitrage constituée en vertu de ce
-paragraphe. Les membres de la commission d’arbitrage sont soumis en ce qui
-concerne ces informations aux prescriptions du par. 2 de l’art. 27 relatives au maintien du secret.»
+«…».30
 Pour des cas, qui étaient à l’examen lorsque le par. 5 est devenu applicable, le délai
 de 4 ans selon la let. b commence à courir ce jour là.
 4. Concernant l’art. 27 (Echange de renseignements) de la convention:
+a)
+
+29
+30
 
 22
 
-a)
-
 Il est entendu que l’Etat requérant aura épuisé au préalable les sources habituelles de renseignements prévues par sa procédure fiscale interne avant de
 présenter la demande de renseignements.
+
+Introduit par l’art. XIV du Prot. du 28 fév. 2011, approuvé par l’Ass. féd. le
+16 mars 2012, en vigueur depuis le 5 août 2012 (RO 2012 4155 4153; FF 2011 6591).
+Texte intégré ci-devant.
+
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Suède
+
+0.672.971.41
 
 b)
 
@@ -1234,15 +1252,9 @@ l’Etat requérant désire recevoir les renseignements de l’Etat requis;
 (iv) l’objectif fiscal qui fonde la demande;
 (v) le nom et, si elle est connue, l’adresse du détenteur présumé des renseignements requis.
 
-Impôts sur le revenu et sur la fortune. Conv. avec la Suède
-
-0.672.971.41
-
 d)
 
-Il est entendu que l’art. 27 de la convention n’oblige aucun des Etats
-contractants à procéder à un échange de renseignements automatique ou
-spontané.
+Il est entendu que l’art. 27 de la convention n’oblige aucun des Etats contractants à procéder à un échange de renseignements automatique ou spontané.
 
 e)
 
@@ -1255,13 +1267,13 @@ pas à éviter ou retarder sans motif le processus d’échange de renseignement
 
 0.672.971.41
 
-Impôts
+Double imposition
 
-Article XV, ch. 2 du protocole du 28 février 201129
+Article XV, ch. 2 du protocole du 28 février 201131
 Le présent Protocole entre en vigueur 30 jours après la date de réception de la dernière notification selon le par. 1. Les dispositions qu’il prévoit s’appliquent dans les
 deux Etats:
 
-29
+31
 
 24
 
@@ -1296,26 +1308,26 @@ après cette date.
 
 RO 2012 4155 4153; FF 2011 6591
 
-Impôts sur le revenu et sur la fortune. Conv. avec la Suède
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Suède
 
 0.672.971.41
 
-Echange de lettres des 23 novembre/12 décembre 201130
-entre l’autorité compétente de la Suisse et l’autorité compétente
-de la Suède concernant l’interprétation du par. 4, let. c du protocole
-de la Convention du 7 mai 1965 entre la Confédération suisse et
-le Royaume de Suède en vue d’éviter les doubles impositions en matière
-d’impôts sur le revenu et sur la fortune, dans sa version conforme
-au protocole d’amendement du 28 février 2011
+Echange de lettres des 23 novembre/12 décembre 201132
+entre l’autorité compétente de la Suisse et l’autorité compétente de la
+Suède concernant l’interprétation du par. 4, let. c du protocole de la
+Convention du 7 mai 1965 entre la Confédération suisse et le Royaume
+de Suède en vue d’éviter les doubles impositions en matière d’impôts
+sur le revenu et sur la fortune, dans sa version conforme au protocole
+d’amendement du 28 février 2011
 Entré en vigueur le 5 août 2012
 
-Traduction31
+Traduction33
 Services du Gouvernement
 Ministère des Finances
 Stockholm, Suède
 
 Stockholm, le 12 décembre 2011
-
 Département fédéral des finances DFF
 Secrétariat d’Etat aux questions financières
 internationales SFI
@@ -1323,23 +1335,25 @@ M. Jürg Giraudi
 Délégué aux négociations des conventions
 contre les doubles impositions
 3003 Berne
+
 Monsieur le Chef de section,
 J’ai l’honneur d’accuser réception de votre lettre du 23 novembre 2011 ainsi conçue:
-«En me référant au protocole32 (ci-après ‹protocole d’amendement›) du 28 février
+«En me référant au protocole34 (ci-après ‹protocole d’amendement›) du 28 février
 2011 entre la Confédération suisse et le Royaume de Suède modifiant la Convention
 en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la
-fortune signée le 7 mai 1965 à Stockholm, dans sa version conforme au protocole33
+fortune signée le 7 mai 1965 à Stockholm, dans sa version conforme au protocole35
 signé le 10 mars 1992 à Stockholm (ci-après ‹convention›), j’ai l’honneur de soumettre à Votre Excellence, au nom du Conseil fédéral suisse, les propositions suivantes pour accord:
 Le par. 4, let. c du protocole inscrit dans la convention par l’art. XIV du protocole
 d’amendement définit les renseignements que l’autorité compétente de l’Etat requérant doit transmettre à l’autorité compétente de l’Etat requis lors du dépôt d’une
 demande d’assistance administrative au sens de l’art. 27 de la convention. D’après
-30
-31
+cette disposition, l’Etat requérant doit notamment transmettre (i) le nom de la ou des
 32
 33
+34
+35
 
 RO 2012 4535
-Traduction du texte original anglais.
+Texte original anglais.
 RO 2012 4155
 RO 1993 2443
 
@@ -1347,9 +1361,8 @@ RO 1993 2443
 
 0.672.971.41
 
-Impôts
+Double imposition
 
-cette disposition, l’Etat requérant doit notamment transmettre (i) le nom de la ou des
 personnes visées par le contrôle ou l’enquête et, pour autant qu’ils soient connus, les
 autres éléments qui facilitent l’identification de cette ou de ces personnes tels que
 l’adresse, le numéro de compte ou la date de naissance, ainsi que (v) le nom et, si
