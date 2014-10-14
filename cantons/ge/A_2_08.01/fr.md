@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08.01"
 title: "Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/179980/fr"
+version: "2014-10-15"
+source: "https://www.lexfind.ch/tolv/179981/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31889"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 21 décembre 2011
 (Entrée en vigueur : 29 décembre 2011)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu les articles 101, 116, 118, 119, 122 et 125 de la constitution de la République et canton de Genève, du 24 mai 1847;
+vu les articles 9, 11, 21 et 28 de la constitution de la République et canton de Genève, du 14 octobre 2012; (10)
 vu les articles 1 et suivants, notamment 3, 4, 10, 11, 19A, 28, alinéa 7, 36, alinéa 2, 39, 41, alinéa 1, lettre f, 50, alinéas 2 et 3, 51, alinéa 1, lettre b, 53, alinéa 3 (7), 54, alinéa 3, 55,
 alinéa 4, 59, lettre d, 65 et 69, alinéa 8, de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001;
 vu les articles 1 et suivants, notamment 2, 5, 6, 9, 11, 12, 16 et 21, de la loi sur les archives publiques, du 1 er décembre 2000;
@@ -103,8 +103,7 @@ collaborateurs et les membres des collèges visés à la lettre a.
 Art. 8 Anonymisation (art. 27, al. 2, de la loi)
 L’éventuelle anonymisation de données soustraites au droit d’accès survenant en application de l’article 27, alinéa 2, de la loi intervient indépendamment du fait que le requérant
 connaisse ou non l’identité de la personne concernée.
-Art. 9 Interpellation de tiers ou d’institutions
-(art. 28, al. 4, de la loi)
+Art. 9 Interpellation de tiers ou d’institutions (art. 28, al. 4, de la loi)
 1 Ne constitue pas un tiers devant être consulté au sens de l’article 28, alinéa 4, de la loi :
 a) le mandataire, le prestataire de service lié à une institution par un contrat de droit privé ou public ou le représentant autorisé de l’institution;
 b) un autre organe au sein de la même institution;
@@ -160,8 +159,7 @@ des documents dont la transmission est contestée. La recommandation doit être 
 application de l’article 30, alinéa 5, de la loi.
 
 Chapitre III Protection des données personnelles
-Art. 11 Identifiant sectoriel commun
-(art. 35, al. 4, 2 e phrase, de la loi)
+Art. 11 Identifiant sectoriel commun (art. 35, al. 4, 2 e phrase, de la loi)
 1 Le numéro AVS visé à l’article 35, alinéa 4, de la loi, s’entend du numéro tel qu’attribué par les organes fédéraux en application de l’article 50c de la loi fédérale sur l’assurancevieillesse et survivants, du 20 décembre 1946, aux conditions des articles 50d et 50e de ladite loi.
 2 L’article 35, alinéa 4, 2 e phrase, de la loi constitue en soi la base légale formelle de droit cantonal nécessaire mentionnée à l’article 50e, alinéa 3, de la loi fédérale sur l’assurancevieillesse et survivants, du 20 décembre 1946.
 3 Lorsqu’une institution est autorisée à utiliser directement le numéro AVS par la Centrale de compensation (CdC), elle doit informer l’office cantonal de la population et des
@@ -178,8 +176,8 @@ a) par le respect des prescriptions :
 1° du règlement sur l’organisation et la gouvernance des systèmes d’information et de communication, du 26 juin 2013,
 2° du règlement relatif à la désignation du centre de compétence du système d’information du territoire à Genève, du 21 août 2001; (5)
 b) par le respect des directives techniques et des prescriptions d’utilisation des systèmes d’information définies par le collège spécialisé des systèmes d’information, par le comité
-sécurité et par le centre des technologies de l’information, sur la base des compétences qui sont dévolues à ces organes par les règlements visés à la lettre a dans leur état au
-jour de l’entrée en vigueur du présent règlement;
+sécurité et par la direction générale des systèmes d’information, sur la base des compétences qui sont dévolues à ces organes par les règlements visés à la lettre a dans leur état
+au jour de l’entrée en vigueur du présent règlement;(10)
 c) par le respect des prescriptions réglementaires interdépartementales ou départementales en matière d’archivage et de sécurité.
 2 Les directives spécifiques du collège des secrétaires généraux sont accessibles sur Intranet et Internet.
 Gestion des droits d'accès aux systèmes d'information
@@ -202,8 +200,8 @@ a) est interdit pour toutes les données personnelles sensibles, quel que le soi
 b) n’est possible pour les autres données que pour autant que l’intégralité du traitement survienne sur territoire suisse et que les institutions soumises au présent règlement
 concluent un contrat de droit public ou de droit privé tendant au traitement de données placées sous leur responsabilité. Il incombe alors à l’institution de veiller au respect de
 toutes les prescriptions visées aux alinéas 1 à 6.
-
 Art. 14 Communication de données personnelles (art. 39 de la loi)
+
 1 Aux fins du présent règlement, et en exécution de l’article 39, alinéa 1, de la loi :
 a) doit être considérée comme une « instance hiérarchique supérieure » au bénéfice du droit d’être renseignée toute personne exerçant un pouvoir hiérarchique sur l’organe
 requis au sein du département dont il fait partie (chef de service, directeur, directeur général, secrétaire général, conseiller d’Etat chargé d’un département);
@@ -309,8 +307,8 @@ d’actualiser la liste de ceux-ci; une déclaration subséquente ou parallèle 
 4 La publicité du catalogue des fichiers n’implique pas celle des fichiers eux-mêmes ni des documents d’annonce de ceux-ci.
 5 La compétence de mettre à jour et de dresser le catalogue des fichiers incombant au préposé cantonal en vertu de l’article 43, alinéa 1, de la loi doit être exercée au moyen des
 ressources budgétaires propres allouées en vertu de la loi.
-
 6 Cette compétence n’implique pas le pouvoir de donner des instructions ou d’impartir des délais aux membres des institutions, y compris les responsables LIPAD chargés de
+
 l’annonce des fichiers, ou de réquisitionner tout ou partie des moyens de celles-ci.
 7 Le catalogue des fichiers ne constitue qu’une source d’information générique pour le public; aucune requête individuelle d’accès à un document ou requête de communication de
 données personnelles ne peut survenir au travers de celui-ci. Le catalogue doit indiquer les coordonnées d’une personne de contact désignée par l’institution pour répondre à des
@@ -331,8 +329,7 @@ Des responsables LIPAD au préposé cantonal
 3 La communication de la liste des fichiers et de ses mises à jour prévues par l’article 51, alinéa 3, de la loi intervient sous la forme choisie par le responsable LIPAD, compte tenu du
 temps et des moyens à sa disposition, afin de favoriser la transmission et l’actualisation rapide de l’information. Une communication par courriel au préposé cantonal suffit à respecter
 l’exigence légale.
-Art. 20 Recommandation en matière de données personnelles
-(art. 49 et 56, al. 3, lettre a, et al. 5, de la loi)
+Art. 20 Recommandation en matière de données personnelles (art. 49 et 56, al. 3, lettre a, et al. 5, de la loi)
 1 La recommandation du préposé cantonal ne peut faire l'objet d'une publication tant et aussi longtemps que l'affaire est susceptible de recours et, en cas de recours, qu’elle n’est pas
 définitivement tranchée par les autorités judiciaires.
 2 Lors de la publication, le préposé cantonal prend les mesures appropriées pour garantir la protection des données personnelles des parties. Lorsqu'une telle protection ne peut être
@@ -357,8 +354,8 @@ pas une année.
 Art. 22A(3) Modalités de l'élection du préposé (art. 53, al. 3 (7), de la loi)
 Appel à candidatures
 
-1 La chancellerie d’Etat fait paraître durant l'année qui précède l'échéance du mandat électif du préposé cantonal et de son suppléant un appel à candidatures en vue de repourvoir ces
-postes. Le délai de postulation est au moins d'un mois.
+1 La chancellerie d’Etat fait paraître durant l'année qui précède l'échéance du mandat électif du préposé cantonal et du préposé adjoint un appel à candidatures en vue de repourvoir
+ces postes. Le délai de postulation est au moins d'un mois.(10)
 2 L'appel à candidatures est diffusé simultanément dans le bulletin des places vacantes de l'Etat de Genève, dans la Feuille d'avis officielle et dans la presse. La chancellerie d’Etat
 peut prolonger ou renouveler l'appel à candidatures par toute voie utile si aucune candidature ne répondant aux exigences légales ne lui parvient dans le délai prescrit.
 3 Les titulaires des postes en fonction sont en parallèle interpellés formellement par écrit par le Conseil d'Etat sur leur souhait d'être candidat ou non à leur réélection et invités à postuler
@@ -377,10 +374,10 @@ pertinents retenus par le comité de sélection. En cas de divergence, le comit�
 pour chacun des 2 postes au concours et en lui fournissant le tableau récapitulatif des candidatures retenues pour le classement final ainsi que leurs dossiers.
 Proposition de candidats au Grand Conseil
 
-9 Le Conseil d'Etat arrête, après en avoir délibéré, son choix quant aux personnes à proposer au Grand Conseil pour l'élection aux postes de préposé titulaire et de suppléant en
-retenant une seule candidature pour chacun des postes.
+9 Le Conseil d'Etat arrête, après en avoir délibéré, son choix quant aux personnes à proposer au Grand Conseil pour l'élection aux postes de préposé cantonal et de préposé adjoint en
+retenant une seule candidature pour chacun des postes.(10)
 10 Il communique sa proposition à la présidence du Grand Conseil au moins 5 mois avant l'échéance du mandat à repourvoir.
-11 Le Grand Conseil procède à l'élection du préposé et de son suppléant au moins 3 mois avant l'échéance du mandat à repourvoir.
+11 Le Grand Conseil procède à l'élection du préposé cantonal et du préposé adjoint au moins 3 mois avant l'échéance du mandat à repourvoir. (10)
 12 L'absence d'élection dans le délai prescrit à l'alinéa 11 pour l'un ou l'autre poste à repourvoir n'a pas pour effet de prolonger d'office la fin du mandat électif correspondant en cours
 ni de retarder d'autant le début du nouveau.
 Art. 23 Compétences du préposé cantonal (art. 56 de la loi)
@@ -411,9 +408,8 @@ Remise de copies de documents (art. 28, al. 7, de la loi)
 1 La remise d’une copie d'un document dont l'accès a été octroyé intervient contre le paiement d'un émolument qui est calculé de la manière suivante :
 a) par photocopie, télécopie ou impression de page (ou fraction de page), au-delà de 10 pages et jusqu’à 20 pages, il est perçu un montant forfaitaire de 30 F, puis 1 F
 supplémentaire par page à partir de la 21e page;
-b) lorsque la requête implique un traitement informatique, des recherches ou des opérations dont le temps consacré excède la demi-heure, il est perçu en sus 50 F par demi-
+b) lorsque la requête implique un traitement informatique, des recherches ou des opérations dont le temps consacré excède la demi-heure, il est perçu en sus 50 F par demiheure supplémentaire;
 
-heure supplémentaire;
 c) la remise de copies de documents par voie électronique demeure gratuite, sous réserve de la lettre b du présent alinéa;
 d) la remise d'une copie ou d'un tirage d'un document se prêtant à une commercialisation intervient au prix du marché, moyennant accord préalable portant sur le prix convenu
 entre le requérant et l'institution, à défaut d’un tarif spécifique prévu par règlement du Conseil d’Etat pour l'institution ou la prestation concernée.
@@ -477,6 +473,7 @@ données personnelles
 15.05.2014
 20.08.2014
 01.09.2014
+08.10.2014
 
 03.09.2012
 20.03.2013
@@ -487,6 +484,7 @@ données personnelles
 15.05.2014
 27.08.2014
 01.09.2014
+15.10.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3, 16/1, 16/2)
@@ -498,3 +496,4 @@ Modifications :
 7. n.t. : rectification selon 7C/1, B 2 05 (2°cons., 3/3, 11/3, 12, 16/1, 16/2, 22A (note))
 8. n.t. : 4°cons.
 9. n.t. : rectification selon 7C/1, B 2 05 (3/2a, 9/2, 14/1b)
+10. n.t. : 1°cons., 13/1b, 22A/1, 22A/9, 22A/11
