@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/194"
 title: "Ordinanza dell'UFAG del 25 febbraio 2004 concernente le misure fitosanitarie a carattere temporaneo (OMFT)"
 short: "OMFT"
 lang: "it"
-version: "2012-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/194/20120715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-194-20120715-it-pdf-a.pdf"
+version: "2014-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/194/20141015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-194-20141015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,13 @@ format: "pdf"
 Ordinanza dell’UFAG
 concernente le misure fitosanitarie a carattere temporaneo
 (OMFT)
-del 25 febbraio 2004 (Stato 15 luglio 2012)
+del 25 febbraio 2004 (Stato 15 ottobre 2014)
 
 L’Ufficio federale dell’agricoltura,
 visti gli articoli 4 capoverso 2 e 41 capoverso 6 dell’ordinanza del 28 febbraio 20011
 sulla protezione dei vegetali (OPV),
 ordina:
+
 Art. 1
 
 Misure preventive temporanee
@@ -56,6 +57,11 @@ Misure volte a impedire l’introduzione e la diffusione di Phytophthora
 ramorum Werres, De Cock & Man in’t Veld sp. nov.
 I
 Ai fini della presente sezione, si intende per:
+
+2
+
+2
+
 a.
 
 organismo nocivo: Phytophthora ramorum Werres, De Cock & Man
@@ -88,21 +94,16 @@ cortecce sensibili: cortecce isolate di Acer macrophyllum Pursh., Aesculus
 californica (Spach) Nutt., Lithocarpus densiflorus (Hook. & Arn.) Rehd.,
 Quercus spp. L. e Taxus brevifolia Nutt.
 
-II
-
-2
-
-2
-
 Nuovo testo giusta il n. I lett. a dell’O dell’UFAG del 1° ott. 2008 (RU 2008 4521).
-Aggiornato dai n. I delle O dell'UFAG del 3 feb. 2010 (RU 2010 537), del 23 dic. 2010
-(RU 2011 25), del 19 dic. 2011 (RU 2011 6505) e del 20 giu. 2012, in vigore dal
-15 lug. 2012 (RU 2012 3669).
+Aggiornato dai n. I delle O dell’UFAG del 3 feb. 2010 (RU 2010 537), del 23 dic. 2010
+(RU 2011 25), del 19 dic. 2011 (RU 2011 6505), del 20 giu. 2012 (RU 2012 3669) e del
+29 set. 2014, in vigore dal 15 ott. 2014 (RU 2014 3137).
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
 
+II
 Sono vietate l’introduzione e la diffusione di isolati non europei o europei
 dell’organismo nocivo.
 III
@@ -142,14 +143,15 @@ solo se soddisfano le condizioni di cui al punto 3 dell’appendice della presen
 sezione. I produttori di queste piante sono tenuti all’omologazione conformemente
 all’articolo 23 OPV.
 VI
-L’UFAG può chiedere ai Cantoni interessati di effettuare indagini ufficiali volte a
-riscontrare la presenza dell’organismo nocivo sul loro territorio o a determinare
+
 3
 
 916.202.1
 
 Agricoltura
 
+L’UFAG può chiedere ai Cantoni interessati di effettuare indagini ufficiali volte a
+riscontrare la presenza dell’organismo nocivo sul loro territorio o a determinare
 eventuali indizi di contaminazione da parte dello stesso. La presenza, presunta o
 accertata, dell’organismo nocivo deve essere notificata immediatamente all’UFAG
 da parte dei servizi competenti dei Cantoni interessati.
@@ -159,7 +161,7 @@ Le misure stabilite nella presente sezione sono riesaminate al più tardi entro 
 
 4
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
 
@@ -257,7 +259,7 @@ idonee almeno a tenere sotto controllo la diffusione dell’organismo nocivo.
 
 6
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
 
@@ -297,7 +299,7 @@ piante di pomodoro.
 
 8
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
 
@@ -342,12 +344,6 @@ I fiori recisi di Orchidaceae originari della Thailandia possono essere importat
 a condizione che siano rispettate le misure fissate nell’appendice della presente
 sezione. Dette misure si applicano soltanto alle partite che hanno lasciato la Thailandia dopo il 1° aprile 2004.
 
-10
-
-Misure fitosanitarie a carattere temporaneo
-
-916.202.1
-
 Appendice della sezione 3
 Ai fini dell’applicazione delle disposizioni del paragrafo I, devono essere rispettate le seguenti misure fitosanitarie:
 1.
@@ -372,181 +368,21 @@ trattamento di fumigazione effettuato prima dell’esportazione.
 
 3.
 
+10
+
 Le ispezioni sui fiori recisi di Orchidaceae sono effettuate conformemente
 alle disposizioni di cui all’articolo 10 OPV.
 
-11
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
-
-Agricoltura
 
 Sezione 4
-Misure volte a impedire l’introduzione e la
-diffusione di Dryocosmus kuriphilus Yasumatsu
-I
-Ai fini della presente sezione, si intende per:
-a.
-
-organismo nocivo: Dryocosmus kuriphilus Yasumatsu;
-
-b.
-
-vegetali: i vegetali o le parti di vegetali del genere Castanea Mill. destinati
-alla piantagione, ad eccezione dei frutti o delle sementi;
-
-c.
-
-luogo di produzione: luogo di produzione definito dalla norma internazionale per le misure fitosanitarie n. 5 approvata dalla FAO;
-
-d.
-
-UE: il territorio degli Stati membri dell’Unione europea, esclusi i loro territori d’oltremare;
-
-e.
-
-Paesi terzi: i Paesi diversi dagli Stati membri dell’Unione europea, ma
-anche i territori d’oltremare degli Stati membri dell’Unione europea.
-
-II
-Sono vietate l’introduzione e la diffusione dell’organismo nocivo.
-III
-Possono essere importati da Paesi terzi solo i vegetali che:
-a.
-
-soddisfano le esigenze specifiche di cui al punto I dell’appendice della presente sezione; e
-
-b.
-
-al momento dell’ingresso in Svizzera o nell’UE sono sottoposti a un controllo fitosanitario ufficiale per riscontrare la presenza dell’organismo
-nocivo e ne sono dichiarati indenni.
-
-IV
-I vegetali prodotti in Svizzera o nell’UE o importati da Paesi terzi conformemente al
-paragrafo III possono essere spostati dal loro luogo di produzione, compresi eventualmente i centri di giardinaggio, soltanto se soddisfano le condizioni richieste di
-cui al punto II dell’appendice della presente sezione.
-V
-Se in una zona l’organismo nocivo è talmente diffuso da non poter più essere eradicato, l’UFAG può delimitare una zona contaminata e applicare per analogia le
-disposizioni di cui agli articoli 27 capoverso 4 e 45 capoverso 3 OPV.
-12
-
-Misure fitosanitarie a carattere temporaneo
-
-916.202.1
-
-VI
-L’UFAG può chiedere ai Cantoni di effettuare indagini ufficiali volte a riscontrare la
-presenza dell’organismo nocivo sul loro territorio o a determinare eventuali indizi di
-contaminazione da parte dello stesso. La presenza, presunta o accertata, dell’organismo nocivo viene notificata immediatamente all’UFAG dai servizi competenti dei
-Cantoni interessati.
-VII
-Se i risultati delle indagini di cui al paragrafo VI confermano la presenza dell’organismo nocivo in una zona o se la sua presenza è stabilita con altri mezzi, la delimitazione di detta zona è fissata secondo la procedura descritta al punto III dell’appendice della presente sezione. Le misure ufficiali di cui al punto IV dell’appendice
-sono prese nelle zone interessate.
-VIII
-Le misure stabilite nella presente sezione sono riesaminate al più tardi entro il
-30 novembre 2012.
-
-13
-
-916.202.1
-
-Agricoltura
-
+...
 Appendice della sezione 4
-I.
+...
 
-Esigenze specifiche relative all’importazione
-Fermo restando quanto disposto dall’allegato 3 parte A punto 2 e dall’allegato 4 parte A sezione I punti 11.1, 11.2, 33, 36.1, 39 e 40 OPV, i vegetali
-originari di Paesi terzi devono essere scortati dal certificato di cui all’articolo
-9 OPV, il quale attesta nella rubrica «Dichiarazione supplementare» che i
-vegetali:
-a. sono stati coltivati per tutto il loro ciclo di vita in luoghi di produzione
-in Paesi dove l’organismo nocivo non è presente; oppure
-b. sono stati coltivati per tutto il loro ciclo di vita in luoghi di produzione
-in una zona che il competente servizio fitosanitario nazionale del Paese
-di origine ha riconosciuto indenne conformemente alle norme internazionali per le misure fitosanitarie e il cui nome è menzionato nella
-rubrica «Luogo d’origine».
-
-II.
-
-Condizioni relative alla messa in commercio
-Fermo restando quanto disposto dall’allegato 4 parte A sezione II punto 7 e
-dall’allegato 5 parte A sezione I punto 2.1 OPV, tutti i vegetali originari della Svizzera, dell’UE o importati conformemente al paragrafo III della presente sezione possono essere spostati dal luogo di produzione, compresi eventualmente i centri di giardinaggio, soltanto se scortati dal passaporto
-fitosanitario di cui all’allegato 9, rilasciato conformemente all’articolo 25
-OPV e se:
-a. i vegetali originari del luogo di produzione menzionato sono stati coltivati per tutto il loro ciclo di vita o dal momento della loro introduzione
-nell’UE in un luogo di produzione di uno Stato membro dove l’organismo nocivo non è presente; oppure
-b. i vegetali sono stati coltivati per tutto il loro ciclo di vita o dal momento
-della loro introduzione nell’UE in un luogo di produzione in una zona
-che il servizio fitosanitario nazionale di uno Stato membro ha riconosciuto indenne conformemente alle norme internazionali per le misure
-fitosanitarie.
-
-III.
-
-Definizione delle zone delimitate
-
-1.
-
-Le zone delimitate di cui al paragrafo VII consistono nelle seguenti parti:
-a. il focolaio dove la presenza dell’organismo nocivo è stata confermata e
-che comprende tutti i vegetali che presentano sintomi causati dall’organismo nocivo e, se del caso, tutti i vegetali che appartengono alla stessa
-partita al momento della piantagione;
-b. una zona focolaio con un limite di almeno 5 km al di là del confine del
-focolaio; e
-c. una zona cuscinetto con un limite di almeno 10 km al di là del confine
-della zona focolaio.
-
-14
-
-Misure fitosanitarie a carattere temporaneo
-
-916.202.1
-
-Nei casi in cui diverse zone cuscinetto si sovrappongano o siano vicine dal
-punto di vista geografico, si dovrà definire una zona delimitata più ampia
-che includa le varie zone delimitate e le zone tra di esse.
-2.
-
-La delimitazione esatta delle zone di cui al punto 1 lettera a è basata su
-principi scientifici validi, sulla biologia dell’organismo nocivo, sul livello di
-contaminazione, sul periodo dell’anno e sulla distribuzione specifica dei
-vegetali nel Cantone interessato.
-
-3.
-
-Se la presenza dell’organismo nocivo è confermata al di fuori del focolaio, la
-delimitazione delle zone è modificata di conseguenza.
-
-4.
-
-Se, in base alle indagini di cui al paragrafo VI, la presenza dell’organismo
-nocivo non è riscontrata in nessuna delle zone delimitate per un periodo di
-tre anni, tali zone cessano di esistere e le misure previste al punto IV della
-presente appendice non sono più necessarie.
-
-5.
-
-I Cantoni informano immediatamente l’UFAG della situazione geografica
-delle zone di cui al numero 1 e forniscono piante in scala adattata. Precisano
-altresì la natura delle misure prese per eradicare o impedire la diffusione
-dell’organismo nocivo.
-
-IV.
-
-Misure prese nelle zone delimitate
-Le misure ufficiali di cui al paragrafo VII da prendere nelle zone delimitate
-comprendono segnatamente:
-a. il divieto di immissione sul mercato dei vegetali al di fuori o all’interno
-delle zone delimitate;
-b. nel caso in cui la presenza dell’organismo nocivo nei vegetali di un
-luogo di produzione è confermata, misure adeguate per eradicarlo,
-come almeno la distruzione dei vegetali infetti, di tutti i vegetali che
-presentano i sintomi causati dall’organismo nocivo e, se del caso, di
-tutti i vegetali di una stessa partita al momento della piantagione e un
-controllo della presenza dell’organismo nocivo con ispezioni adeguate
-durante il periodo di possibile presenza nelle galle infestate.
-
-15
+11
 
 916.202.1
 
@@ -591,7 +427,7 @@ Possono essere importati da Paesi terzi solo i vegetali sensibili che:
 
 3
 
-16
+12
 
 a.
 
@@ -604,7 +440,7 @@ al momento dell’ingresso in Svizzera o nell’UE sono sottoposti a un controll
 
 ISPM No. 5: Glossary of phytosanitary terms, FAO.
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
 
@@ -643,7 +479,7 @@ corredata di una carta, nonché il suddetto piano d’azione.
 Il piano d’azione e le misure tecniche sono attuate da agenti o da operatori debitamente autorizzati e che dispongono delle competenze tecniche richieste, oppure
 almeno sotto la diretta supervisione degli enti ufficiali competenti.
 
-17
+13
 
 916.202.1
 
@@ -680,9 +516,9 @@ VIII
 Le misure stabilite nella presente sezione sono riesaminate al più tardi entro il
 30 novembre 2012.
 
-18
+14
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
 
@@ -735,7 +571,7 @@ ISPM No. 4: Requirements for the establishment of pest free areas; ISPM No. 10:
 Requirements for the establishment of pest free places of production and pest free
 production sites, FAO.
 
-19
+15
 
 916.202.1
 
@@ -745,7 +581,7 @@ i)
 
 d.
 
-20
+16
 
 i vegetali sensibili erano situati in un sito a protezione fisica totale
 per impedire l’introduzione dell’organismo specificato oppure sottoposti ad applicazione di trattamenti preventivi adeguati, e
@@ -759,7 +595,7 @@ per impedire l’introduzione e la diffusione dell’organismo specificato, e
 ii) non è stato osservato alcun segno dell’organismo specificato nel
 corso dei controlli ufficiali effettuati almeno ogni tre mesi.
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
 
@@ -807,7 +643,7 @@ vi) qualsiasi altra misura che possa contribuire all’eradicazione
 dell’organismo specificato;
 b. misure relative al monitoraggio intensivo per verificare la presenza
 dell’organismo specificato tramite ispezioni e metodi adeguati, comprese le trappole a feromone almeno nelle zone infestate;
-21
+17
 
 916.202.1
 
@@ -844,13 +680,13 @@ base della scelta di tali misure.
 6
 7
 
-22
+18
 
 ISPM No. 9: Guidelines for Pest Eradication Programme, FAO.
 ISPM No. 14: The Use of Integrated Measures in a Systems Approach for Pest Risk
 Management, FAO.
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
 
@@ -899,7 +735,7 @@ V
 Le misure stabilite nella presente sezione sono riesaminate al più tardi entro il
 31 ottobre 2010.
 
-23
+19
 
 916.202.1
 
@@ -952,9 +788,9 @@ b. che il servizio fitosanitario nazionale ha riconosciuto indenne conformemente
 c. in cui tutte le partite sono state controllate e trovate esenti dal viroide
 del potato spindle tuber viroid, prima dello spostamento; oppure
 
-24
+20
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 d.
 
@@ -967,7 +803,7 @@ sono tali che le piante madri associate e le piante specificate resteranno
 esenti dal viroide dell’affusolametno dei tuberi di patata prima dello
 spostamento.
 
-25
+21
 
 916.202.1
 
@@ -1021,9 +857,9 @@ IV
 I vegetali prodotti in Svizzera o nella Comunità o importati da Paesi terzi conformemente al paragrafo III possono essere messi in commercio soltanto se soddisfano
 le condizioni di cui al punto 2 dell’appendice della presente sezione.
 
-26
+22
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
 
@@ -1037,7 +873,7 @@ VI
 Le misure stabilite nella presente sezione sono riesaminate al più tardi entro il
 31 ottobre 2010.
 
-27
+23
 
 916.202.1
 
@@ -1084,9 +920,9 @@ c. sono originari di un luogo di produzione in cui non è stato osservato
 alcun segno dell’organismo nocivo nel corso dei controlli ufficiali effettuati nei due anni precedenti la messa in commercio o immediatamente
 prima dello spostamento.
 
-28
+24
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
 
@@ -1144,13 +980,12 @@ III
 
 verso 1 OPV, i vegetali specificati originari della Cina possono essere introdotti in
 Svizzera solo se:
-
 8
 
 ISPM n. 5: Glossary of Phytosanitary Terms, FAO. La norma può essere consultata su
 Internet sotto www.ippc.int > Core Activities > Standards Setting.
 
-29
+25
 
 916.202.1
 
@@ -1205,9 +1040,9 @@ V
 Cantoni effettuano ispezioni ufficiali annuali per rilevare la presenza di
 A. chinensis e individuare eventuali indizi di contaminazione da parte di detto orga-
 
-30
+26
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
 
@@ -1257,7 +1092,7 @@ un elenco aggiornato di tutte le zone delimitate istituite conformemente al para
 VI, la loro descrizione, informazioni circa la loro posizione, mappe che ne indicano i
 confini nonché le misure che hanno adottato o intendono adottare.
 
-31
+27
 
 916.202.1
 
@@ -1270,9 +1105,9 @@ IX
 Le misure stabilite nella presente sezione sono riesaminate al più tardi entro il
 30 giugno 2013.
 
-32
+28
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
 
@@ -1325,7 +1160,7 @@ Requirements for the establishment of pest free places of production and pest fr
 production sites, FAO. La norma può essere consultata su Internet sotto www.ippc.int >
 Core Activities > Standards Setting.
 
-33
+29
 
 916.202.1
 
@@ -1357,7 +1192,7 @@ Parte B
 Importazioni originarie della Cina
 1.
 
-34
+30
 
 Ferme restando le disposizioni di cui all’allegato 3 parte A numeri 9, 9.2 e
 18 e all’allegato 4 parte A sezione I numeri 14, 15, 17, 18, 19.2, 20, 22.1,
@@ -1384,9 +1219,9 @@ iii) dove i vegetali sono stati coltivati in un sito:
 – a protezione fisica totale per impedire l’introduzione di A.
 chinensis, oppure
 
-916.202.1
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
-Misure fitosanitarie a carattere temporaneo
+916.202.1
 
 –
 
@@ -1435,7 +1270,7 @@ Livello di campionamento distruttivo
 
 450
 
-35
+31
 
 916.202.1
 
@@ -1490,9 +1325,9 @@ e che fissa norme dettagliate per la loro registrazione, GU L 344 del 26.11.1992
 
 11
 
-36
+32
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 c.
 
@@ -1560,7 +1395,7 @@ vita, più un altro anno, ma in ogni caso non inferiore a quattro anni consecu-
 
 Cfr. nota concernente il punto II numero 1 lettera a della presente appendice.
 
-37
+33
 
 916.202.1
 
@@ -1601,9 +1436,9 @@ c. distruzione di tutto il materiale vegetale infestato;
 d. individuazione dell’origine della contaminazione e, per quanto possibile, dei vegetali a essa associati, esaminando, anche tramite campionamento distruttivo mirato, ciascun segno di contaminazione;
 e. attività di sensibilizzazione per aumentare la consapevolezza del pubblico sulle minacce associate all’organismo;
 
-38
+34
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 f.
 
@@ -1653,7 +1488,7 @@ ISPM n. 14: The use of integrated measures in a systems approach for pest risk m
 
 14
 
-39
+35
 
 916.202.1
 
@@ -1695,7 +1530,7 @@ Le misure di cui alle lettere a a k sono descritte nel rapporto conformemente
 al paragrafo VII.
 2.
 
-40
+36
 
 Qualora i risultati delle ispezioni di cui al paragrafo V, svolte in un periodo
 di tempo superiore a quattro anni consecutivi, confermino la presenza di A.
@@ -1713,7 +1548,7 @@ procedere agli abbattimenti sopra citati, è consentita l’applicazione di
 misure di eradicazione alternative in grado di garantire lo stesso livello
 di protezione dalla diffusione di A. chinensis; le ragioni che hanno por-
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 b.
 c.
@@ -1761,7 +1596,7 @@ A. chinensis.
 Le misure di cui alle lettere a a i sono descritte nel rapporto conformemente al
 paragrafo VII.
 
-41
+37
 
 916.202.1
 
@@ -1807,14 +1642,14 @@ Le presenti disposizioni sono riesaminate al più tardi entro il 30 novembre 202
 
 15
 
-42
+38
 
-Aggiornato dal n. I dell'O dell’UFAG del 10 feb. 2005 (RU 2005 1121), dal n. I lett. b
-dell'O dell'UFAG del 1° ott. 2008 (RU 2008 4521), dai n. I delle O dell'UFAG del
+Aggiornato dal n. I dell’O dell’UFAG del 10 feb. 2005 (RU 2005 1121), dal n. I lett. b
+dell’O dell’UFAG del 1° ott. 2008 (RU 2008 4521), dai n. I delle O dell’UFAG del
 3 feb. 2010 (RU 2010 537) e del 23 dic. 2010, in vigore dal 15 gen. 2011 (RU 2011 25) e
 del 19 dic. 2011, in vigore dal 3 gen. 2012 (RU 2011 6505).
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
 
@@ -1869,7 +1704,7 @@ iv) Popillia japonica Newman;
 v) qualsiasi altro organismo nocivo la cui presenza è sconosciuta in
 Svizzera;
 
-43
+39
 
 916.202.1
 
@@ -1926,9 +1761,9 @@ d. devono recare ciascuno un marchio specifico ed esclusivo, notificato
 all’organismo ufficiale di protezione dei vegetali del Giappone, che
 consenta di identificare il vivaio riconosciuto, nonché l’anno di invasatura.
 
-44
+40
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
 
@@ -1981,7 +1816,7 @@ strutture adeguate, sufficienti per tenere sotto controllo gli organismi
 nocivi e conservare il materiale secondo modalità atte ad eliminare
 qualsiasi rischio di diffusione di organismi nocivi;
 
-45
+41
 
 916.202.1
 
@@ -2021,9 +1856,9 @@ pertinenti disposizioni dell’ordinanza suddetta, e tale passaporto sia stato
 fissato sul materiale, sull’imballaggio o sul veicolo che trasporta il materiale.
 Il passaporto delle piante deve indicare il nome del Paese d’origine.
 
-46
+42
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
 
@@ -2063,7 +1898,7 @@ dal 1° gennaio 2011 al 31 dicembre 2020
 IV
 Le presenti disposizioni sono riesaminate al più tardi entro il 30 novembre 2020.
 
-47
+43
 
 916.202.1
 
@@ -2121,9 +1956,9 @@ iv) Popillia japonica Newman;
 v) qualsiasi altro organismo nocivo la cui presenza è sconosciuta in
 Svizzera;
 
-48
+44
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 b.
 
@@ -2179,7 +2014,7 @@ d. devono recare ciascuno un marchio specifico ed esclusivo, notificato
 all’organismo ufficiale di protezione dei vegetali della Repubblica di
 Corea, che consenta di identificare il vivaio riconosciuto, nonché l’anno
 di invasatura.
-49
+45
 
 916.202.1
 
@@ -2231,9 +2066,9 @@ strutture adeguate, sufficienti per tenere sotto controllo gli organismi
 nocivi e conservare il materiale secondo modalità atte ad eliminare
 qualsiasi rischio di diffusione di organismi nocivi;
 
-50
+46
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 c.
 
@@ -2270,7 +2105,7 @@ suddetta, e tale passaporto sia stato fissato sul materiale, sull’imballaggio 
 sul veicolo che trasporta il materiale. Il passaporto delle piante deve indicare
 il nome del Paese d’origine.
 
-51
+47
 
 916.202.1
 
@@ -2318,7 +2153,7 @@ II
 17
 18
 
-52
+48
 
 a.
 
@@ -2340,7 +2175,7 @@ GU L 319 del 2.12.2011, pagg. 112–115.
 GU L 235 del 21.8.1998, pagg. 1–39.
 ISPM n. 4: Requirements for the establishment of pest free areas, FAO.
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
 
@@ -2371,7 +2206,7 @@ aggiornato delle zone indenni da organismi nocivi.
 V
 Le presenti disposizioni sono riesaminate al più tardi entro il 30 novembre 2012.
 
-53
+49
 
 916.202.1
 
@@ -2427,9 +2262,9 @@ sono effettuate su campioni di tuberi tagliati, ciascuno composto da
 almeno 200 tuberi prelevati da ogni lotto della partita o, se il lotto ha
 una massa superiore alle 25 tonnellate, da ogni 25 tonnellate o corrispondente frazione dei singoli lotti.
 
-54
+50
 
-Misure fitosanitarie a carattere temporaneo
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 b.
 
@@ -2480,12 +2315,12 @@ e della sezione III dell’allegato II della direttiva 98/57/CE.
 Vedi la nota relativa alla sezione 3 punto I.
 Vedi la nota relativa alla sezione 3 punto I.
 
-55
+51
 
 916.202.1
 7.
 
-56
+52
 
 Agricoltura
 
