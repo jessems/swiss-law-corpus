@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 29.01"
 title: "Règlement sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour"
 lang: "fr"
-version: "2013-09-09"
-source: "https://www.lexfind.ch/tolv/178574/fr"
+version: "2014-10-15"
+source: "https://www.lexfind.ch/tolv/178575/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31718"
 format: "pdf"
 ---
@@ -83,7 +83,7 @@ b) enfants de 12 à 24 mois : 1 adulte présent pour 5 enfants présents;
 c) enfants de 2 à 3 ans : 1 adulte présent pour 8 enfants présents;
 d) enfants de 3 à 4 ans : 1 adulte présent pour 10 enfants présents.
 4 Toutefois, pour des raisons de sécurité, l'effectif du personnel présent auprès des enfants à tout moment de la journée ne doit pas être inférieur à deux adultes dont au moins une
-éducatrice ou un éducateur diplômé.
+éducatrice ou un éducateur diplômé, ou un titulaire d'un certificat fédéral de capacité d'assistant socio-éducatif.(12)
 5 Le cas échéant, le calcul est adapté de façon appropriée afin de tenir compte des enfants avec besoins spéciaux.
 6 Lorsque les circonstances le justifient, des dérogations peuvent être accordées de cas en cas sur les normes d'encadrement pour les enfants de 3 à 4 ans et sur la proportion de
 personnel diplômé.
@@ -95,8 +95,8 @@ solliciter une autorisation auprès de l'autorité de surveillance.
 2 La personne pratiquant l’accueil familial de jour est employée par une structure de coordination ou directement engagée ou mandatée par les parents.
 3 L'autorisation ne peut être délivrée que si les qualités personnelles, les aptitudes éducatives, l'état de santé de la personne pratiquant l'accueil familial de jour et des autres personnes
 vivant dans son ménage ainsi que les conditions de logement offrent toute garantie que l'enfant placé bénéficie de soins adéquats, d'une prise en charge respectant ses besoins
-fondamentaux et favorisant son développement et que le bien-être des autres enfants vivant dans la famille est sauvegardé.
 
+fondamentaux et favorisant son développement et que le bien-être des autres enfants vivant dans la famille est sauvegardé.
 4 Par ailleurs, la personne pratiquant l'accueil familial de jour doit être majeure, avoir l'expérience de l'éducation d'enfants, présenter un extrait du casier judiciaire, maîtriser la langue
 française parlée et répondre aux exigences de formation de l'article 16.
 5 La personne pratiquant l'accueil familial de jour à titre indépendant doit, en outre, présenter une attestation certifiant son affiliation à une caisse de compensation.
@@ -142,14 +142,13 @@ surveillance.
 
 Chapitre IV Qualification et formation professionnelle
 Art. 14 Direction pédagogique des structures d’accueil
-1 Les personnes qui assurent la direction pédagogique directe d’une structure d’accueil de la petite enfance à prestations élargies (crèches, espaces de vie enfantine) doivent être
-titulaires d'un diplôme professionnel supérieur ou universitaire dans le domaine de la prime éducation, de la psychopédagogie, du travail social ou de la santé publique/communautaire,
-avec au minimum cinq années d'expérience professionnelle dont deux ans dans une structure d’accueil de la petite enfance. Par prestations élargies, on entend un horaire d'accueil
-hebdomadaire de plus de 40 heures, avec repas de midi, et une ouverture annuelle sur au moins 45 semaines.
-2 Les personnes qui assurent la responsabilité pédagogique directe d'une institution à prestations restreintes (halte-garderie, garderie ou jardin d'enfants) doivent être titulaires d'un
-diplôme professionnel de niveau tertiaire reconnu équivalent au diplôme d’éducateur du jeune enfant décerné dans le canton de Genève, complété au minimum par deux années
-d'expérience dans une institution de la petite enfance. On entend par prestations restreintes un horaire d'accueil hebdomadaire de moins de 40 heures, sans repas de midi, avec une
-fermeture annuelle correspondant aux vacances scolaires.
+1 Les personnes qui assurent la direction pédagogique directe d’unestructure d’accueil de la petite enfance à prestations élargies doivent être titulaires d'un diplôme professionnel
+supérieur ou universitaire dans le domaine de la prime éducation, de la psychopédagogie, du travail social ou de la santé publique/communautaire, avec au minimum 5 années
+d'expérience professionnelle dont 2 dans une structure d’accueil de la petite enfance. Par prestations élargies, on entend un horaire d'accueil hebdomadaire d'au moins 45 heures, avec
+repas de midi, et une ouverture annuelle sur au moins 45 semaines. (12)
+2 Les personnes qui assurent la responsabilité pédagogique directe d'une structure à prestations restreintes doivent être titulaires d'un diplôme professionnel de niveau tertiaire reconnu
+équivalent au diplôme d’éducateur du jeune enfant décerné dans le canton de Genève, complété au minimum par 2 années d'expérience dans une institution de la petite enfance. On
+entend par structures à prestations restreintes les institutions qui ne remplissent pas les 3 conditions cumulatives fixées à l'alinéa 1.(12)
 3 Dès leur entrée en fonction, les directrices ou directeurs et les responsables pédagogiques établissent un programme de formation continue spécifique à leur fonction ou suivent une
 formation à la direction d’établissement socio-éducatif.
 Art. 15 Personnel éducatif des structures d’accueil
@@ -212,34 +211,34 @@ e) de 4 représentants des associations professionnelles ou syndicales, à savoi
 f) 1 représentant d’associations de parents usagers. (5)
 2 Les membres de la commission sont désignés par le Conseil d’Etat, sur proposition des milieux intéressés qu’ils représentent. (5)
 
-Chapitre VII Observatoire cantonal de la petite enfance
-Art. 26 Analyse des besoins et planification
-La direction générale de l’office de l’enfance et de la jeunesse (9) et le service de la recherche en éducation constituent l’observatoire cantonal prévu par la loi et établissent, en étroite
-collaboration avec l’Association des communes genevoises, les éléments de planification et d’identification des besoins pour l’ensemble du canton.
+Chapitre VII(12) Evaluation et planification de l'accueil préscolaire
+Art. 26(12) Analyse des besoins et planification de l'accueil préscolaire
+Le service de la recherche en éducation établit, en étroite collaboration avec l’Association des communes genevoises, les éléments de planification et d’identification des besoins pour
+l’ensemble du canton.
 Art. 27 Rôle de l’office de l’enfance et de la jeunesse (9)
 1 La direction générale de l’office de l’enfance et de la jeunesse (9), en tant qu’autorité de surveillance, tient à jour :
 a) le répertoire des structures d’accueil de la petite enfance et des structures de coordination de l’accueil familial de jour autorisées et soumises à surveillance; (7)
 b) le répertoire des familles d’accueil de jour autorisées; (7)
 c) le répertoire des projets d’ouverture de nouvelles structures d’accueil ou d’augmentation de la capacité d’accueil.
 2 Elle transmet régulièrement au service de la recherche en éducation les données statistiques résultant de l’activité administrative de ses services.
-Art. 28 Rôle du service de la recherche en éducation
-1 Le service de la recherche en éducation anime, en collaboration avec la direction générale de l’office de l’enfance et de la jeunesse (9), un observatoire cantonal de la petite enfance.
-2 Dans ce cadre, le service de la recherche en éducation :
-a) assure le traitement statistique des données rassemblées par les services de l’administration cantonale et auprès des communes;
-b) produit et tient à jour un ensemble d’indicateurs sur l’accueil de la petite enfance et les pratiques familiales;
-c) contribue à l’amélioration des connaissances sur les pratiques culturelles en matière de garde et d’éducation des jeunes enfants;
-d) fournit des éléments pour une évaluation de la qualité des prestations offertes par les structures d’accueil et les structures de coordination de l’accueil familial de jour; (7)
-e) réunit et met à la disposition des autorités cantonales et des communes les informations et les connaissances nécessaires à l’identification des besoins, à la planification et à la
-prospective dans le secteur de la petite enfance;
-f) évalue l’application de la loi et en mesure les effets;
-g) fournit tous les quatre ans un rapport d’évolution de l’état de l’offre et de la demande dans le secteur de la petite enfance.
-Art. 29 Enquête administrative annuelle
-1 Chaque année, les structures d’accueil de la petite enfance ainsi que les structures de coordination de l’accueil familial de jour doivent remplir un questionnaire administratif préparé
-par l’autorité de surveillance, en collaboration avec le service de la recherche en éducation, portant en particulier sur le nombre et les caractéristiques des enfants accueillis et sur le
-nombre et les caractéristiques du personnel employé (temps de travail, formations et diplômes, expérience professionnelle, etc.).(7)
-2 Cette enquête annuelle doit contribuer à l’identification des besoins et à la planification, notamment par l'analyse prévisionnelle en matière de formation du personnel, ainsi qu’au
-contrôle du respect des normes d'encadrement et de qualification du personnel éducatif.
-3 Les titulaires des autorisations d'exploitation sont tenus de remplir avec soin ces questionnaires et de les retourner dans les délais prescrits à l’autorité de surveillance.
+Art. 28(12) Rôle du service de la recherche en éducation
+1 Le service de la recherche en éducation anime l’observatoire cantonal de la petite enfance prévu par la loi.
+2 Il collabore notamment avec la direction générale de l'office de l'enfance et de la jeunesse, la direction de l’organisation et de la sécurité de l’information et l'Association des
+communes genevoises.
+3 Dans ce cadre, le service de la recherche en éducation :
+a) veille à la récolte, à l'harmonisation et au traitement statistique des données récoltées auprès des communes et des structures d'accueil de la petite enfance ou par l'office de
+l'enfance et de la jeunesse;
+b) produit et tient à jour un ensemble d’indicateurs sur l’accueil préscolaire;
+c) contribue à l’amélioration des connaissances sur l'accueil préscolaire;
+d) réunit et met à la disposition des autorités cantonales et des communes les informations et les connaissances nécessaires à l’identification des besoins, à la planification et à la
+prospective dans le secteur préscolaire;
+e) fournit tous les 4 ans un rapport sur la situation de l’offre de places d'accueil préscolaire et sur les besoins des familles.
+Art. 29(12) Relevé statistique annuel
+1 Chaque année, les titulaires d'autorisations au sens des articles 8, alinéa 1, ou 10, alinéa 4, de la loi doivent remplir un relevé statistique préparé par l'observatoire cantonal de la
+petite enfance en collaboration avec l'autorité de surveillance, portant en particulier sur le nombre et les caractéristiques des enfants accueillis, sur le nombre et les caractéristiques du
+personnel employé et sur le nombre de places par source de financement.
+2 Ils sont tenus de remplir avec soin ces relevés statistiques et de les retourner dans les délais prescrits à l'observatoire cantonal de la petite enfance.
+3 Ce relevé annuel doit contribuer à l’identification des besoins et à la planification de l'accueil préscolaire, notamment par l'analyse prévisionnelle en matière de formation du personnel.
 
 Chapitre VIII Dispositions finales et transitoires
 Art. 30 Mesures transitoires
@@ -263,7 +262,7 @@ ANNEXE(7)
 
 Contrat régissant le statut des personnes
 pratiquant l’accueil familial de jour
-Tableau historiqueVu l'article 10, alinéa 9, de la loi sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour, du 14 novembre 2003 (ci-après : la loi),
+Vu l'article 10, alinéa 9, de la loi sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour, du 14 novembre 2003 (ci-après : la loi),
 le Conseil d'Etat édicte le présent modèle de contrat applicable aux personnes pratiquant l'accueil familial de jour à titre dépendant.
 
 Chapitre I Champ d’application
@@ -349,8 +348,8 @@ Art. 16 Salaire
 salaire horaire. pour l’accueil d'enfants d'âge préscolaire et de …….. F En application de l'article 10, alinéa 6, de la loi, il appartient à la structure de coordination de fixer le salaire
 horaire. pour l’accueil d'enfants d'âge scolaire. En sus, le montant du salaire comprend une indemnité afférente aux vacances correspondant à 10,64% de la rémunération horaire.
 2 L’employeur, sur la base de la convention de placement, définit le nombre d’heures fixes d’accueil journalier de l’enfant.
-3 Le salaire est versé mensuellement sur le compte de l’accueillante familiale, sauf pour l’indemnité afférente aux vacances qui est versée à l’issue des périodes de vacances
 
+3 Le salaire est versé mensuellement sur le compte de l’accueillante familiale, sauf pour l’indemnité afférente aux vacances qui est versée à l’issue des périodes de vacances
 proportionnellement à celle-ci.
 4 En cas de maladie ou d'absence de l'enfant, l'accueillante familiale reçoit le salaire horaire pendant les 30 premiers jours d'absence de l'enfant. Pendant l'absence de l'enfant,
 l'employeur peut proposer l'accueil d'un autre enfant durant les heures de travail correspondantes.
@@ -433,9 +432,11 @@ Pour le surplus, les articles 319 et suivants du code des obligations sont appli
 NOTE
 Frais de repas et de collations selon l'article 18.
 Repas / âges
-Petit déjeuner
 
 2 mois à 1 an 1 à 4 ans 4 à 8 ans 8 à 12 ans
+
+Petit déjeuner
+
 1F
 
 2F
@@ -518,6 +519,7 @@ jeunesse », « service de santé de l'enfance et de la jeunesse » et « servic
 25/1c 2°, 26, 27 (note), 27/1 phr. 1, 28/1
 10. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 11. n.t. : rectification selon 7C/1, B 2 05 (annexe (8/1))
+12. n.t. : 9/4, 14/1, 14/2, chap. VII, 26, 28, 29
 
 20.02.2007 20.02.2007
 11.11.2008 11.11.2008
@@ -531,3 +533,4 @@ jeunesse », « service de santé de l'enfance et de la jeunesse » et « servic
 
 03.06.2013 03.06.2013
 09.09.2013 09.09.2013
+08.10.2014 15.10.2014
