@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Convention du travail maritime, 2006 du 23 février 2006 (avec règles, code et annexes)"
 lang: "fr"
-version: "2014-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20140513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20140513-fr-pdf-a.pdf"
+version: "2014-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20141016/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20141016-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 1er octobre 20101
 Instrument de ratification déposé par la Suisse le 21 février 2011
 Entrée en vigueur pour la Suisse le 20 août 2013
 
-(Etat le 13 mai 2014)
+(Etat le 16 octobre 2014)
 
 La Conférence générale de l’Organisation internationale du Travail (OIT),
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -187,8 +187,7 @@ certificat de travail maritime désigne le certificat visé dans la règle 5.1.3
 
 e)
 
-prescriptions de la présente Convention renvoie aux prescriptions des articles, des règles et de la partie A du code qui font partie de la présente
-Convention;
+prescriptions de la présente Convention renvoie aux prescriptions des articles, des règles et de la partie A du code qui font partie de la présente Convention;
 
 f)
 
@@ -232,8 +231,9 @@ ces tâches ou responsabilités.
 
 2. Sauf disposition contraire expresse, la présente Convention s’applique à tous les
 gens de mer.
-3. Si, aux fins de la présente Convention, l’appartenance d’une catégorie de personnes aux gens de mer soulève un doute, la question est tranchée par l’autorité compétente de chacun des Membres après consultation des organisations d’armateurs et de
-gens de mer intéressées.
+3. Si, aux fins de la présente Convention, l’appartenance d’une catégorie de personnes aux gens de mer soulève un doute, la question est tranchée par l’autorité
+compétente de chacun des Membres après consultation des organisations
+d’armateurs et de gens de mer intéressées.
 4. Sauf disposition contraire expresse, la présente Convention s’applique à tous les
 navires appartenant à des entités publiques ou privées normalement affectés à des
 activités commerciales, à l’exception des navires affectés à la pêche ou à une activité
@@ -282,7 +282,8 @@ l’élimination de la discrimination en matière d’emploi et de profession.
 
 Droits en matière d’emploi et droits sociaux des gens de mer
 Art. IV
-1. Tous les gens de mer ont droit à un lieu de travail sûr et sans danger où les normes de sécurité sont respectées.
+1. Tous les gens de mer ont droit à un lieu de travail sûr et sans danger où les
+normes de sécurité sont respectées.
 2. Tous les gens de mer ont droit à des conditions d’emploi équitables.
 3. Tous les gens de mer ont droit à des conditions de travail et de vie décentes à
 bord des navires.
@@ -672,29 +673,17 @@ savoir les articles, les règles et le code.
 3. Les articles et les règles énoncent les droits et principes fondamentaux ainsi que
 les obligations fondamentales des Membres ayant ratifié la Convention. Ils ne peuvent être modifiés que par la Conférence sur le fondement de l’art. 19 de la Constitution de l’Organisation internationale du Travail (voir art. XIV de la Convention).
 4. Le code indique comment les règles doivent être appliquées. Il se compose d’une
-partie A (normes obligatoires) et d’une partie B (principes directeurs non obligatoires). Le code peut être modifié suivant la procédure simplifiée décrite à l’art. XV de
-la Convention. Etant donné qu’il contient des indications détaillées sur la manière
+partie A (normes obligatoires) et d’une partie B (principes directeurs non obligatoires). Le code peut être modifié suivant la procédure simplifiée décrite à l’art. XV
+de la Convention. Etant donné qu’il contient des indications détaillées sur la manière
 dont les dispositions doivent être appliquées, les modifications qui lui seront éventuellement apportées ne devront pas réduire la portée générale des articles et des
 règles.
 5. Les dispositions des règles et du code sont regroupées sous les cinq titres suivants:
-Titre 1:
-
-Conditions minimales requises pour le travail des gens de mer à bord des
+Titre 1: Conditions minimales requises pour le travail des gens de mer à bord des
 navires
-
-Titre 2:
-
-Conditions d’emploi
-
-Titre 3:
-
-Logement, loisirs, alimentation et service de table
-
-Titre 4:
-
-Protection de la santé, soins médicaux, bien-être et protection en matière
+Titre 2: Conditions d’emploi
+Titre 3: Logement, loisirs, alimentation et service de table
+Titre 4: Protection de la santé, soins médicaux, bien-être et protection en matière
 de sécurité sociale
-
 Titre 5:
 
 Conformité et mise en application des dispositions
@@ -750,10 +739,11 @@ par. 2 de l’art. VI, de dûment envisager de s’acquitter des obligations qui
 Après avoir dûment étudié les principes directeurs correspondants, ils peuvent
 décider de prendre des dispositions différentes pour le stockage, l’utilisation et
 l’entretien du contenu de la pharmacie, pour prendre l’exemple déjà cité. Ceci est
-acceptable. Toutefois, s’ils suivent les principes directeurs de la partie B, les Membres concernés, de même que les organes du BIT chargés de contrôler l’application
-des conventions internationales du travail, peuvent s’assurer sans plus ample examen
-que les dispositions prises par les Membres montrent qu’ils se sont acquittés de
-manière adéquate des obligations énoncées dans la partie A.
+acceptable. Toutefois, s’ils suivent les principes directeurs de la partie B, les
+Membres concernés, de même que les organes du BIT chargés de contrôler
+l’application des conventions internationales du travail, peuvent s’assurer sans plus
+ample examen que les dispositions prises par les Membres montrent qu’ils se sont
+acquittés de manière adéquate des obligations énoncées dans la partie A.
 
 15
 
@@ -994,8 +984,7 @@ Membre à des navires qui battent son pavillon. Les services visés par ce parag
 sont ceux qui remplissent les conditions suivantes:
 a)
 
-le service de recrutement et de placement est géré conformément à une
-convention collective conclue entre cette organisation et un armateur;
+le service de recrutement et de placement est géré conformément à une convention collective conclue entre cette organisation et un armateur;
 
 b)
 
@@ -1017,9 +1006,9 @@ pour protéger et promouvoir les droits des gens de mer en matière d’emploi.
 a)
 
 d’empêcher un Membre d’assurer un service public gratuit de recrutement et
-de placement des gens de mer dans le cadre d’une politique visant à répondre aux besoins des gens de mer et des armateurs, que ce service fasse partie
-du service public de l’emploi ouvert à l’ensemble des travailleurs et des
-employeurs ou qu’il agisse en coordination avec ce dernier;
+de placement des gens de mer dans le cadre d’une politique visant à répondre aux besoins des gens de mer et des armateurs, que ce service fasse
+partie du service public de l’emploi ouvert à l’ensemble des travailleurs et
+des employeurs ou qu’il agisse en coordination avec ce dernier;
 
 b)
 
@@ -1062,8 +1051,7 @@ ii)
 
 s’assurent que, préalablement à l’engagement ou au cours du processus
 d’engagement, les gens de mer sont informés des droits et obligations
-énoncés dans leur contrat d’engagement et que les dispositions nécessaires sont prises pour que les gens de mer puissent examiner leur
-contrat d’engagement avant et après leur signature et pour qu’un exemplaire du contrat leur soit remis,
+énoncés dans leur contrat d’engagement et que les dispositions nécessaires sont prises pour que les gens de mer puissent examiner leur contrat d’engagement avant et après leur signature et pour qu’un exemplaire du contrat leur soit remis,
 iii) vérifient que les gens de mer recrutés ou placés par leur intermédiaire
 possèdent les qualifications requises et détiennent les documents nécessaires pour l’emploi considéré, et que les contrats d’engagement maritime sont conformes à la législation et à toute convention collective
 incluse dans le contrat,
@@ -1072,9 +1060,10 @@ moyens d’éviter que les gens de mer ne soient abandonnés dans un port
 étranger,
 v) examinent toute plainte concernant leurs activités et y répondent et avisent l’autorité compétente des plaintes pour lesquelles aucune solution
 n’a été trouvée,
-vi) mettent en place un système de protection, sous la forme d’une assurance ou d’une mesure équivalente appropriée, pour indemniser les gens de
-mer ayant subi des pertes pécuniaires du fait que le service de recrutement et de placement ou l’armateur en vertu du contrat d’engagement
-maritime n’a pas rempli ses obligations à leur égard.
+vi) mettent en place un système de protection, sous la forme d’une assurance ou d’une mesure équivalente appropriée, pour indemniser les
+gens de mer ayant subi des pertes pécuniaires du fait que le service de
+recrutement et de placement ou l’armateur en vertu du contrat
+d’engagement maritime n’a pas rempli ses obligations à leur égard.
 6. L’autorité compétente supervise et contrôle étroitement tous les services de
 recrutement et de placement des gens de mer opérant sur le territoire du Membre
 concerné. Les licences ou agréments ou autres autorisations permettant de gérer un
@@ -1142,9 +1131,7 @@ d)
 déterminer, compte dûment tenu du respect de la vie privée et de la nécessité
 de protéger la confidentialité, les conditions dans lesquelles les données
 personnelles sur les gens de mer peuvent être traitées par les services de
-recrutement et de placement des gens de mer, y compris la collecte, la
-conservation, le recoupement et la communication de ces données à des
-tiers;
+recrutement et de placement des gens de mer, y compris la collecte, la conservation, le recoupement et la communication de ces données à des tiers;
 
 e)
 
@@ -1181,8 +1168,7 @@ système de normes de qualité.
 Membre devrait envisager d’exiger des services de recrutement et de placement des
 gens de mer établis sur son territoire qu’ils mettent au point et qu’ils maintiennent
 des pratiques de fonctionnement vérifiables. Ces pratiques de fonctionnement pour
-les services privés de recrutement et de placement des gens de mer et, dans la mesure où elles sont applicables, pour les services publics de recrutement et de placement
-des gens de mer devraient porter sur les points suivants:
+les services privés de recrutement et de placement des gens de mer et, dans la mesure où elles sont applicables, pour les services publics de recrutement et de placement des gens de mer devraient porter sur les points suivants:
 a)
 
 les examens médicaux, les documents d’identité des gens de mer et toutes
@@ -1248,9 +1234,8 @@ et que les références professionnelles sont vérifiées;
 
 j)
 
-les procédures propres à assurer que les demandes d’informations ou de
-conseils formulées par les proches des gens de mer lorsque les gens de mer
-sont à bord sont traitées sans délai, avec bienveillance et sans frais;
+les procédures propres à assurer que les demandes d’informations ou de conseils formulées par les proches des gens de mer lorsque les gens de mer sont
+à bord sont traitées sans délai, avec bienveillance et sans frais;
 
 k)
 
@@ -1294,12 +1279,12 @@ Contrat d’engagement maritime
 
 Objet: assurer aux gens de mer un contrat d’engagement maritime équitable
 1. Les conditions d’emploi d’un marin sont définies ou mentionnées dans un contrat
-rédigé en termes clairs, ayant force obligatoire, et doivent être conformes aux normes énoncées dans le code.
+rédigé en termes clairs, ayant force obligatoire, et doivent être conformes aux
+normes énoncées dans le code.
 2. Le contrat d’engagement maritime doit être approuvé par le marin dans des
 conditions telles que l’intéressé a le loisir d’en examiner les clauses et conditions, de
 demander conseil à cet égard et de les accepter librement avant de signer.
-3. Dans la mesure où la législation et la pratique du Membre le permettent, le
-contrat d’engagement maritime s’entend comme incluant les conventions collectives
+3. Dans la mesure où la législation et la pratique du Membre le permettent, le contrat d’engagement maritime s’entend comme incluant les conventions collectives
 applicables.
 
 24
@@ -1561,10 +1546,8 @@ b)
 
 aux fins du calcul des heures supplémentaires, la durée normale du travail
 par semaine, rémunérée par le salaire ou la solde de base, devrait être fixée
-par la législation nationale, pour autant qu’elle n’est pas fixée par des
-conventions collectives; elle ne devrait pas être supérieure à 48 heures; les
-conventions collectives peuvent prévoir un traitement différent mais non
-moins favorable;
+par la législation nationale, pour autant qu’elle n’est pas fixée par des conventions collectives; elle ne devrait pas être supérieure à 48 heures; les conventions collectives peuvent prévoir un traitement différent mais non moins
+favorable;
 
 c)
 
@@ -1643,7 +1626,8 @@ sans délai indu;
 
 e)
 
-des sanctions adéquates ou d’autres mesures appropriées devraient être prises par l’autorité compétente à l’encontre de tout armateur qui retarderait
+des sanctions adéquates ou d’autres mesures appropriées devraient être
+prises par l’autorité compétente à l’encontre de tout armateur qui retarderait
 indûment ou n’effectuerait pas le paiement de toute rémunération due;
 
 f)
@@ -1680,7 +1664,8 @@ l’obtention ou la conservation d’un emploi;
 
 j)
 
-il devrait être interdit d’infliger aux gens de mer des amendes autres que celles autorisées par la législation nationale, les conventions collectives ou
+il devrait être interdit d’infliger aux gens de mer des amendes autres que
+celles autorisées par la législation nationale, les conventions collectives ou
 d’autres dispositions;
 
 k)
@@ -1860,10 +1845,10 @@ Travail maritime. Conv. 2006
 13. Rien dans les par. 5 et 6 de la présente norme n’empêche un Membre d’adopter
 une législation nationale ou une procédure permettant à l’autorité compétente
 d’autoriser ou d’enregistrer des conventions collectives prévoyant des dérogations
-aux limites fixées. Ces dérogations doivent, dans la mesure du possible, être
-conformes aux dispositions de la présente norme mais peuvent tenir compte de
-périodes de congé plus fréquentes ou plus longues, ou de l’octroi de congés compensatoires aux gens de mer de quart ou aux gens de mer travaillant à bord de navires
-affectés à des voyages de courte durée.
+aux limites fixées. Ces dérogations doivent, dans la mesure du possible, être conformes aux dispositions de la présente norme mais peuvent tenir compte de périodes
+de congé plus fréquentes ou plus longues, ou de l’octroi de congés compensatoires
+aux gens de mer de quart ou aux gens de mer travaillant à bord de navires affectés à
+des voyages de courte durée.
 14. Rien dans la présente norme n’affecte le droit du capitaine d’un navire d’exiger
 d’un marin les heures de travail nécessaires pour assurer la sécurité immédiate du
 navire, des personnes à bord ou de la cargaison ou pour porter secours à d’autres
@@ -1927,8 +1912,7 @@ Droit à un congé
 
 Objet: assurer aux gens de mer un congé approprié
 1. Tout Membre exige que les gens de mer employés sur des navires battant son
-pavillon aient droit à un congé annuel rémunéré dans les conditions voulues,
-conformément aux dispositions du code.
+pavillon aient droit à un congé annuel rémunéré dans les conditions voulues, conformément aux dispositions du code.
 2. Des permissions à terre sont accordées aux gens de mer dans un souci de santé et
 de bien-être, pour autant qu’elles soient compatibles avec les exigences pratiques de
 leur fonction.
@@ -2125,11 +2109,11 @@ c)
 les frais de rapatriement ne doivent en aucun cas être à la charge du marin,
 sauf dans les conditions prévues au par. 3 de la présente norme.
 
-6. En tenant compte des instruments internationaux applicables, y compris la
-Convention internationale de 1999 sur la saisie conservatoire des navires23, un
-Membre qui a payé le coût du rapatriement conformément aux dispositions du code
-peut immobiliser les navires de l’armateur concerné, ou demander leur immobilisation, jusqu’à ce que le remboursement soit effectué conformément aux dispositions
-du par. 5 de la présente norme.
+6. En tenant compte des instruments internationaux applicables, y compris la Convention internationale de 1999 sur la saisie conservatoire des navires23, un Membre
+qui a payé le coût du rapatriement conformément aux dispositions du code peut
+immobiliser les navires de l’armateur concerné, ou demander leur immobilisation,
+jusqu’à ce que le remboursement soit effectué conformément aux dispositions du
+par. 5 de la présente norme.
 7. Tout Membre facilite le rapatriement des gens de mer qui servent sur des navires
 faisant escale dans ses ports ou traversant ses eaux territoriales ou intérieures, ainsi
 que leur remplacement à bord.
@@ -2176,8 +2160,8 @@ la législation nationale ou le contrat d’engagement maritime, où le
 marin n’accepte pas de se rendre,
 v) en cas de cessation ou de suspension de l’emploi du marin conformément à une sentence arbitrale ou à une convention collective, ou en cas
 de cessation de l’emploi pour toute autre raison similaire.
-2. Pour fixer les durées maximales des périodes d’embarquement au terme desquelles le marin a droit au rapatriement, conformément au présent code, il faudrait tenir
-compte des facteurs qui affectent le milieu de travail du marin. Tout Membre
+2. Pour fixer les durées maximales des périodes d’embarquement au terme desquelles le marin a droit au rapatriement, conformément au présent code, il faudrait
+tenir compte des facteurs qui affectent le milieu de travail du marin. Tout Membre
 devrait, dans toute la mesure possible, s’efforcer de réduire ces durées en fonction
 des changements et évolutions de la technologie et pourrait s’inspirer des recommandations de la Commission paritaire maritime en la matière.
 3. En application de la norme A2.5, les frais à la charge de l’armateur en cas de
@@ -2216,9 +2200,8 @@ jusqu’à ce qu’il obtienne un emploi convenable à bord d’un navire se ren
 de ces destinations.
 6. Tout Membre devrait prévoir que l’armateur aura la responsabilité d’organiser le
 rapatriement par des moyens appropriés et rapides. Le transport aérien devrait être le
-mode normal de transport. Le Membre devrait prescrire les destinations vers lesquelles les gens de mer peuvent être rapatriés. Ces destinations devraient comprendre les
-pays avec lesquels les gens de mer seront réputés avoir des attaches effectives, y
-compris:
+mode normal de transport. Le Membre devrait prescrire les destinations vers lesquelles les gens de mer peuvent être rapatriés. Ces destinations devraient comprendre les pays avec lesquels les gens de mer seront réputés avoir des attaches
+effectives, y compris:
 
 38
 
@@ -2340,8 +2323,8 @@ Norme A2.7
 Effectifs
 
 1. Tout Membre exige que tous les navires battant son pavillon aient à bord des
-effectifs suffisants pour assurer la sécurité et l’efficience de l’exploitation des navires, l’attention nécessaire étant accordée à la sûreté. Tout navire doit avoir à bord un
-équipage suffisant, en nombre et en qualité, pour assurer la sécurité et la sûreté du
+effectifs suffisants pour assurer la sécurité et l’efficience de l’exploitation des navires, l’attention nécessaire étant accordée à la sûreté. Tout navire doit avoir à bord
+un équipage suffisant, en nombre et en qualité, pour assurer la sécurité et la sûreté du
 navire et de son personnel, quelles que soient les conditions d’exploitation, conformément au document spécifiant les effectifs minima de sécurité ou à tout autre
 document équivalent établi par l’autorité compétente, et pour satisfaire aux normes
 de la présente Convention.
@@ -2439,9 +2422,8 @@ Principe directeur B2.8.2
 
 Registre des gens de mer
 
-1. Lorsque des registres ou des listes régissent l’emploi des gens de mer, ces registres et ces listes devraient comprendre toutes les catégories professionnelles de gens
-de mer selon des modalités déterminées par la législation ou la pratique nationales
-ou les conventions collectives.
+1. Lorsque des registres ou des listes régissent l’emploi des gens de mer, ces registres et ces listes devraient comprendre toutes les catégories professionnelles de
+gens de mer selon des modalités déterminées par la législation ou la pratique nationales ou les conventions collectives.
 2. Les gens de mer inscrits sur un tel registre ou une telle liste devraient avoir
 priorité d’engagement pour la navigation.
 3. Les gens de mer inscrits sur un tel registre ou une telle liste devraient se tenir
@@ -2613,7 +2595,8 @@ imperméables à l’eau et aux gaz;
 f)
 
 les matériaux utilisés pour construire les cloisons intérieures, les panneaux et
-les revêtements, les sols et les raccordements doivent être adaptés à leur usage et propres à garantir un environnement sans danger pour la santé;
+les revêtements, les sols et les raccordements doivent être adaptés à leur
+usage et propres à garantir un environnement sans danger pour la santé;
 
 g)
 
@@ -2657,7 +2640,7 @@ aux prescriptions suivantes:
 a)
 
 sur les navires autres que les navires à passagers, chaque marin doit disposer
-d’une cabine individuelle; dans le cas des navires d’une jauge brute inférieure à 3000 ou des navires spéciaux, l’autorité compétente peut, après
+d’une cabine individuelle; dans le cas des navires d’une jauge brute inférieure à 3000 ou des navires spéciaux, l’autorité compétente peut, après con-
 
 45
 
@@ -2665,7 +2648,7 @@ d’une cabine individuelle; dans le cas des navires d’une jauge brute inféri
 
 Protection des travailleurs
 
-consultation des organisations d’armateurs et de gens de mer intéressées,
+sultation des organisations d’armateurs et de gens de mer intéressées,
 autoriser des dérogations à cette prescription;
 
 46
@@ -2775,8 +2758,7 @@ les réfectoires doivent être séparés des cabines et situés aussi près que 
 
 b)
 
-les réfectoires doivent être d’une taille et d’un confort suffisants et être
-convenablement meublés et aménagés, y compris en ce qui concerne la possibilité de se procurer des boissons en tout temps, compte tenu du nombre de
+les réfectoires doivent être d’une taille et d’un confort suffisants et être convenablement meublés et aménagés, y compris en ce qui concerne la possibilité de se procurer des boissons en tout temps, compte tenu du nombre de
 gens de mer susceptibles de les utiliser à un moment donné. Des réfectoires
 séparés ou communs sont prévus s’il y a lieu.
 
@@ -2849,15 +2831,17 @@ la protection de la santé et de la sécurité et à la prévention des accident
 à bord des navires par le capitaine ou sous son autorité, de façon à ce que le logement des gens de mer soit maintenu en bon état d’entretien et de propreté et offre
 des conditions d’habitabilité décentes. Les résultats de chaque inspection sont consignés par écrit et sont disponibles pour consultation.
 19. Dans le cas des navires où il y a lieu de tenir compte, sans qu’il en résulte de
-discrimination, des intérêts des gens de mer ayant des pratiques religieuses et sociales différentes et distinctes, l’autorité compétente peut, après consultation des organisations d’armateurs et de gens de mer intéressées, autoriser des dérogations, appli48
+discrimination, des intérêts des gens de mer ayant des pratiques religieuses et sociales différentes et distinctes, l’autorité compétente peut, après consultation des
+organisations d’armateurs et de gens de mer intéressées, autoriser des dérogations,
+48
 
 0.822.81
 
 Travail maritime. Conv. 2006
 
-quées équitablement, aux dispositions de la présente norme, à condition qu’il n’en
-résulte pas une situation qui, dans l’ensemble, serait moins favorable que celle qui
-aurait découlé de l’application de ladite norme.
+appliquées équitablement, aux dispositions de la présente norme, à condition qu’il
+n’en résulte pas une situation qui, dans l’ensemble, serait moins favorable que celle
+qui aurait découlé de l’application de ladite norme.
 20. Tout Membre peut, après consultation des organisations d’armateurs et de gens
 de mer intéressées, exempter des prescriptions des dispositions de la présente norme
 énumérées ci-dessous les navires d’une jauge brute inférieure à 200 lorsque cela est
@@ -3040,7 +3024,8 @@ le personnel de maistrance et autres gens de mer.
 à l’usage des gens de mer ne devrait pas être inférieure à 1,5 mètre carré par place
 assise prévue.
 4. A bord de tous les navires, les réfectoires devraient être pourvus de tables et de
-sièges appropriés, fixes ou amovibles, en nombre suffisant pour le plus grand nombre de gens de mer susceptibles de les utiliser en même temps.
+sièges appropriés, fixes ou amovibles, en nombre suffisant pour le plus grand
+nombre de gens de mer susceptibles de les utiliser en même temps.
 5. Les installations suivantes devraient être utilisables à tout moment lorsque les
 gens de mer sont à bord:
 a)
@@ -3097,9 +3082,9 @@ les locaux devraient être suffisamment éclairés, chauffés et aérés;
 
 d)
 
-les toilettes devraient être situées en un endroit aisément accessible des cabines et des points d’eau affectés aux soins de propreté, mais elles devraient en
-être séparées; elles ne devraient pas donner directement sur les cabines ni sur
-un passage qui constituerait seulement un accès entre cabines et toilettes;
+les toilettes devraient être situées en un endroit aisément accessible des cabines et des points d’eau affectés aux soins de propreté, mais elles devraient
+en être séparées; elles ne devraient pas donner directement sur les cabines ni
+sur un passage qui constituerait seulement un accès entre cabines et toilettes;
 toutefois, cette dernière disposition ne devrait pas s’appliquer aux toilettes
 situées entre deux cabines dont le nombre total d’occupants ne dépasse pas
 quatre;
@@ -3271,7 +3256,8 @@ Prévention du bruit et des vibrations
 situées aussi loin que possible des machines, du compartiment de l’appareil à gouverner, des treuils du pont, des installations de ventilation, de chauffage et de climatisation, ainsi que des autres machines et appareils bruyants.
 2. Des matériaux insonorisants ou d’autres matériaux adaptés absorbant le bruit
 devraient être utilisés pour la construction et la finition des parois, des plafonds et
-des ponts à l’intérieur des espaces bruyants, ainsi que des portes automatiques propres à assurer une isolation phonique des locaux abritant des machines.
+des ponts à l’intérieur des espaces bruyants, ainsi que des portes automatiques
+propres à assurer une isolation phonique des locaux abritant des machines.
 3. La salle des machines et les autres locaux abritant des machines devraient être
 dotés, lorsque cela est réalisable, de postes centraux de commande insonorisés à
 l’usage du personnel de la salle des machines. Les postes de travail tels que l’atelier
@@ -3318,8 +3304,8 @@ normes minimales suivantes:
 a)
 
 un approvisionnement suffisant en vivres et en eau potable, d’une valeur
-nutritive, d’une qualité et d’une variété satisfaisantes, compte tenu du nombre de gens de mer à bord, de leur religion et de leurs habitudes culturelles
-en matière alimentaire ainsi que de la durée et de la nature du voyage;
+nutritive, d’une qualité et d’une variété satisfaisantes, compte tenu du
+nombre de gens de mer à bord, de leur religion et de leurs habitudes culturelles en matière alimentaire ainsi que de la durée et de la nature du voyage;
 
 b)
 
@@ -3508,7 +3494,7 @@ les installations, les équipements et la formation.
 a)
 
 tout navire dispose d’une pharmacie de bord, de matériel médical et d’un
-guide médical, dont les spécifications sont prescrites par l’autorité compétente et qui sont inspectés régulièrement par elle. Les prescriptions nationales doivent tenir compte du type de navire, du nombre de personnes à bord,
+guide médical, dont les spécifications sont prescrites par l’autorité compétente et qui sont inspectés régulièrement par elle. Les prescriptions nationales doivent tenir compte du type de navire, du nombre de personnes à
 
 59
 
@@ -3516,7 +3502,8 @@ guide médical, dont les spécifications sont prescrites par l’autorité comp�
 
 Protection des travailleurs
 
-de la nature, de la destination et de la durée des voyages ainsi que des normes médicales recommandées sur le plan national et international;
+bord, de la nature, de la destination et de la durée des voyages ainsi que des
+normes médicales recommandées sur le plan national et international;
 b)
 
 tout navire ayant à son bord 100 personnes ou plus et effectuant normalement des voyages internationaux de plus de trois jours doit disposer d’un
@@ -3535,7 +3522,8 @@ internationale de 1978 sur les normes de formation des gens de mer, de délivran
 chargés d’administrer les premiers secours doivent avoir suivi avec succès
 une formation aux premiers secours, conforme aux dispositions de la STCW.
 La législation nationale précise le niveau de formation exigé compte tenu
-notamment de facteurs comme la durée, la nature et les conditions des voyages, ainsi que le nombre de gens de mer à bord;
+notamment de facteurs comme la durée, la nature et les conditions des
+voyages, ainsi que le nombre de gens de mer à bord;
 
 d)
 
@@ -3598,7 +3586,8 @@ de péremption, les conditions de conservation et les indications d’emploi de 
 médicaments et s’assurer du fonctionnement conforme de tous les équipements. Lors
 de l’adoption ou de la révision du guide médical de bord en usage dans le pays, pour
 déterminer le contenu de la pharmacie de bord et le matériel médical à conserver à
-bord, l’autorité compétente devrait tenir compte des recommandations internationales dans ce domaine, y compris de l’édition la plus récente du Guide médical international de bord ainsi que des autres guides mentionnés au par. 2.
+bord, l’autorité compétente devrait tenir compte des recommandations internationales dans ce domaine, y compris de l’édition la plus récente du Guide médical
+international de bord ainsi que des autres guides mentionnés au par. 2.
 5. Lorsqu’une cargaison classée dangereuse ne figure pas dans l’édition la plus
 récente du Guide des soins médicaux d’urgence à donner en cas d’accidents dus à
 des marchandises dangereuses, l’information nécessaire sur la nature des substances,
@@ -3695,7 +3684,8 @@ Travail maritime. Conv. 2006
 e)
 
 rapatrier les gens de mer hospitalisés à l’étranger dès que cela est réalisable,
-conformément à l’avis médical des médecins traitant le cas, en tenant compte des souhaits et des besoins du marin;
+conformément à l’avis médical des médecins traitant le cas, en tenant
+compte des souhaits et des besoins du marin;
 
 f)
 
@@ -3811,7 +3801,8 @@ a)
 
 64
 
-la totalité du salaire tant que le malade ou le blessé demeure à bord ou jusqu’à ce qu’il ait été rapatrié conformément à la présente Convention;
+la totalité du salaire tant que le malade ou le blessé demeure à bord ou
+jusqu’à ce qu’il ait été rapatrié conformément à la présente Convention;
 
 0.822.81
 
@@ -4017,7 +4008,8 @@ les lésions et maladies professionnelles
 
 1. Les dispositions visées à la norme A4.3 devraient tenir compte du recueil de
 directives pratiques du BIT intitulé Prévention des accidents à bord des navires en
-mer et dans les ports, 1996, et de ses versions ultérieures, ainsi que des autres normes et directives connexes de l’OIT, et des autres normes, directives et recueils
+mer et dans les ports, 1996, et de ses versions ultérieures, ainsi que des autres
+normes et directives connexes de l’OIT, et des autres normes, directives et recueils
 pratiques internationaux concernant la protection de la sécurité et de la santé au
 travail, y compris les niveaux d’exposition qui y figurent.
 2. L’autorité compétente devrait veiller à ce que les directives nationales relatives à
@@ -4105,9 +4097,10 @@ r)
 réponse aux urgences et aux accidents.
 
 3. L’évaluation des risques et la réduction de l’exposition en ce qui concerne les
-points auxquels se réfère le par. 2 du présent principe directeur devraient tenir compte des effets physiques, y compris ceux résultant de la manutention de charges, du
-bruit et des vibrations, des effets chimiques et biologiques et des effets mentaux sur
-la santé au travail, des effets de la fatigue sur la santé physique et mentale, et des
+points auxquels se réfère le par. 2 du présent principe directeur devraient tenir
+compte des effets physiques, y compris ceux résultant de la manutention de charges,
+du bruit et des vibrations, des effets chimiques et biologiques et des effets mentaux
+sur la santé au travail, des effets de la fatigue sur la santé physique et mentale, et des
 accidents du travail. Les mesures nécessaires devraient tenir dûment compte du
 principe de prévention selon lequel, entre autres choses, la lutte contre les risques à
 la source, l’adaptation des tâches à l’individu, particulièrement en ce qui concerne la
@@ -4361,8 +4354,9 @@ affiches apposées à bord des navires;
 
 c)
 
-insertion, dans les périodiques lus par les gens de mer, d’articles sur les risques professionnels maritimes et sur les mesures de protection en matière de
-sécurité et de santé au travail et de prévention des accidents;
+insertion, dans les périodiques lus par les gens de mer, d’articles sur les
+risques professionnels maritimes et sur les mesures de protection en matière
+de sécurité et de santé au travail et de prévention des accidents;
 
 d)
 
@@ -4581,7 +4575,8 @@ ou de les améliorer;
 b)
 
 des accords sur la mise en commun de ressources et la fourniture conjointe
-d’installations de bien-être dans les grands ports de façon à éviter les doubles emplois inutiles;
+d’installations de bien-être dans les grands ports de façon à éviter les
+doubles emplois inutiles;
 
 c)
 
@@ -4790,8 +4785,7 @@ atteindre progressivement une protection de sécurité sociale complète pour le
 de mer.
 3. Tout Membre veille à ce que les gens de mer qui sont soumis à sa législation en
 matière de sécurité sociale et, dans la mesure prévue par sa législation nationale, les
-personnes à leur charge soient admis à bénéficier d’une protection de sécurité sociale qui ne soit pas moins favorable que celle dont jouissent les travailleurs employés à
-terre.
+personnes à leur charge soient admis à bénéficier d’une protection de sécurité sociale qui ne soit pas moins favorable que celle dont jouissent les travailleurs employés à terre.
 Norme A4.5
 
 Sécurité sociale
@@ -4870,13 +4864,12 @@ protection assurée par les diverses branches de la sécurité sociale sera four
 de sécurité sociale, les Membres concernés devraient coopérer en vue de déterminer
 par accord mutuel celle des législations qui s’appliquera, en tenant compte de facteurs comme le type et le niveau de protection plus favorables aux gens de mer
 intéressés, ainsi que la préférence de ceux-ci.
-4. Les procédures à définir en vertu du par. 9 de la norme A4.5 devraient être
-conçues de manière à couvrir tous les différends relatifs aux réclamations des gens
-de mer intéressés, quelle que soit la manière dont la couverture est assurée.
+4. Les procédures à définir en vertu du par. 9 de la norme A4.5 devraient être conçues de manière à couvrir tous les différends relatifs aux réclamations des gens de
+mer intéressés, quelle que soit la manière dont la couverture est assurée.
 5. Tout Membre ayant des gens de mer nationaux ou des gens de mer non nationaux, ou les deux, employés à bord des navires battant son pavillon devrait offrir la
 protection de sécurité sociale prévue par la présente Convention, telle qu’applicable,
-et devrait réexaminer périodiquement les branches de la protection de sécurité sociale visée au par. 1 de la norme A4.5 en vue d’identifier toute autre branche utile aux
-gens de mer concernés.
+et devrait réexaminer périodiquement les branches de la protection de sécurité sociale visée au par. 1 de la norme A4.5 en vue d’identifier toute autre branche utile
+aux gens de mer concernés.
 6. Le contrat d’engagement maritime devrait préciser les modalités selon lesquelles
 la protection des différentes branches de la sécurité sociale sera assurée à l’intéressé
 par l’armateur et contenir toute autre information utile dont dispose celui-ci, comme
@@ -5054,7 +5047,9 @@ dispose d’un personnel technique, de gestion et d’appui adéquat;
 
 b)
 
-dispose, pour fournir les services requis, de professionnels qualifiés en nombre suffisant et répartis de sorte à assurer une couverture géographique satisfaisante;
+dispose, pour fournir les services requis, de professionnels qualifiés en
+nombre suffisant et répartis de sorte à assurer une couverture géographique
+satisfaisante;
 
 c)
 
@@ -5130,7 +5125,8 @@ d’une jauge brute égale ou supérieure à 500, effectuant des voyages interna
 
 b)
 
-d’une jauge brute égale ou supérieure à 500, battant le pavillon d’un Membre et opérant à partir d’un port ou entre deux ports d’un autre pays.
+d’une jauge brute égale ou supérieure à 500, battant le pavillon d’un
+Membre et opérant à partir d’un port ou entre deux ports d’un autre pays.
 
 Aux fins de la présente règle, «voyage international» désigne un voyage d’un pays à
 un port d’un autre pays.
@@ -5257,10 +5253,11 @@ travail maritime. Elle comprend deux parties:
 a)
 
 la partie I est établie par l’autorité compétente, qui: i) indique la liste des
-points qui doivent être inspectés en application du par. 1 de la présente norme; ii) indique les prescriptions nationales donnant effet aux dispositions
-pertinentes de la présente Convention en renvoyant aux dispositions applicables de la législation nationale et en donnant, dans la mesure nécessaire, des
-informations concises sur les points importants des prescriptions nationales;
-iii) fait référence aux prescriptions de la législation nationale relatives à certaines catégories de navires; iv) mentionne toute disposition équivalente
+points qui doivent être inspectés en application du par. 1 de la présente
+norme; ii) indique les prescriptions nationales donnant effet aux dispositions
+pertinentes de la présente Convention en renvoyant aux dispositions applicables de la législation nationale et en donnant, dans la mesure nécessaire,
+des informations concises sur les points importants des prescriptions nationales; iii) fait référence aux prescriptions de la législation nationale relatives
+à certaines catégories de navires; iv) mentionne toute disposition équivalente
 dans l’ensemble adoptée en vertu du par. 3 de l’art. VI; v) indique clairement
 toute dérogation octroyée par l’autorité compétente en vertu du titre 3;
 
@@ -5410,8 +5407,7 @@ norme. Lorsque des organismes reconnus sont habilités à mener à bien des insp
 qualifications requises à cet effet et donne aux intéressés l’autorité juridique nécessaire pour exercer leurs fonctions.
 3. Les dispositions nécessaires sont prises pour assurer que les inspecteurs ont la
 formation, les compétences, les attributions, les pouvoirs, le statut et l’indépendance
-nécessaires ou souhaitables pour pouvoir effectuer la vérification et assurer la
-conformité visées au par. 1 de la présente norme.
+nécessaires ou souhaitables pour pouvoir effectuer la vérification et assurer la conformité visées au par. 1 de la présente norme.
 4. Les inspections sont effectuées à des intervalles conformes aux prescriptions de
 la norme A5.1.3, le cas échéant. Ces intervalles ne doivent en aucun cas excéder
 trois ans.
@@ -5496,9 +5492,8 @@ conclusion de l’enquête.
 
 Protection des travailleurs
 
-15. Lorsqu’il est procédé à une inspection ou lorsque des mesures sont prises
-conformément aux dispositions de la présente norme, tous les efforts raisonnables
-sont faits pour éviter que le navire ne soit indûment retenu ou retardé.
+15. Lorsqu’il est procédé à une inspection ou lorsque des mesures sont prises conformément aux dispositions de la présente norme, tous les efforts raisonnables sont
+faits pour éviter que le navire ne soit indûment retenu ou retardé.
 16. Des indemnités sont versées conformément à la législation nationale pour tout
 préjudice ou perte résultant de l’exercice illicite des pouvoirs des inspecteurs. La
 charge de la preuve incombe dans chaque cas au plaignant.
@@ -5813,8 +5808,8 @@ Règle 5.2.1
 Inspections dans le port
 
 1. Chaque navire étranger faisant escale, dans le cours normal de son activité ou
-pour une raison inhérente à son exploitation, dans le port d’un Membre est susceptible d’être inspecté, conformément aux dispositions du par. 4 de l’art. V, pour vérifier
-la conformité aux prescriptions de la présente Convention relatives aux conditions
+pour une raison inhérente à son exploitation, dans le port d’un Membre est susceptible d’être inspecté, conformément aux dispositions du par. 4 de l’art. V, pour
+vérifier la conformité aux prescriptions de la présente Convention relatives aux
 
 96
 
@@ -5822,16 +5817,14 @@ Travail maritime. Conv. 2006
 
 0.822.81
 
-de travail et de vie des gens de mer à bord du navire, y compris les droits des gens
-de mer.
-2. Tout Membre accepte le certificat de travail maritime et la déclaration de
-conformité du travail maritime exigés par la règle 5.1.3 comme attestant, sauf preuve
+conditions de travail et de vie des gens de mer à bord du navire, y compris les droits
+des gens de mer.
+2. Tout Membre accepte le certificat de travail maritime et la déclaration de conformité du travail maritime exigés par la règle 5.1.3 comme attestant, sauf preuve
 contraire, la conformité aux prescriptions de la présente Convention, y compris les
 droits des gens de mer. En conséquence, sauf dans les cas précisés dans le code,
 l’inspection dans ses ports est limitée à un contrôle du certificat et de la déclaration.
 3. Les inspections dans les ports sont effectuées par des fonctionnaires autorisés,
-conformément aux dispositions du code et des autres accords internationaux applicables régissant les inspections menées sur le territoire du Membre au titre du
-contrôle des navires par l’Etat du port. Ces inspections se limitent à vérifier que les
+conformément aux dispositions du code et des autres accords internationaux applicables régissant les inspections menées sur le territoire du Membre au titre du contrôle des navires par l’Etat du port. Ces inspections se limitent à vérifier que les
 aspects examinés sont conformes aux prescriptions applicables des articles et des
 règles de la présente Convention ainsi que de la seule partie A du code.
 4. Les inspections effectuées en application de la présente règle se fondent sur un
@@ -5857,8 +5850,7 @@ pas les informations exigées par la présente Convention ou ne sont pas valable
 b)
 
 il existe de solides raisons de croire que les conditions de travail et de vie à
-bord du navire ne sont pas conformes aux prescriptions de la présente
-Convention; ou
+bord du navire ne sont pas conformes aux prescriptions de la présente Convention; ou
 
 c)
 
@@ -6187,8 +6179,7 @@ annexe contient dans sa partie I un récapitulatif de ces prescriptions national
 Le présent certificat est valide jusqu’au .........................................., sous réserve
 d’inspections réalisées conformément aux dispositions des normes A5.1.3 et A5.1.4
 de la Convention.
-Le présent certificat n’est valide que s’il est accompagné de la déclaration de
-conformité du travail maritime délivrée à ............................................................... le
+Le présent certificat n’est valide que s’il est accompagné de la déclaration de conformité du travail maritime délivrée à ............................................................... le
 .......................................
 Date de l’inspection sur la base de laquelle le présent certificat est établi
 ......................................................
@@ -6482,7 +6473,8 @@ Il est certifié, aux fins du par. 7 de la norme A5.1.3 de la Convention, que:
 a)
 
 ce navire a été inspecté, dans la mesure de ce qui est raisonnable et possible,
-au regard des rubriques énumérées à l’annexe A5-I de la Convention, compte tenu de la vérification des éléments spécifiés sous b), c) et d) ci-dessous;
+au regard des rubriques énumérées à l’annexe A5-I de la Convention,
+compte tenu de la vérification des éléments spécifiés sous b), c) et d) cidessous;
 
 b)
 
@@ -6679,7 +6671,7 @@ nom, son numéro de téléphone et la date de la consultation.
 
 Protection des travailleurs
 
-Champ d’application le 13 mai 201431
+Champ d’application le 16 octobre 201431
 Etats parties
 
 Ratification
@@ -6687,10 +6679,13 @@ Ratification
 Afrique du Sud
 Allemagne
 Antigua-et-Barbuda
+Argentine
 Australie
 Bahamas
+Bangladesh
 Barbade
 Belgique
+Belize
 Bosnie et Herzégovine
 Bulgarie
 Bénin
@@ -6705,33 +6700,33 @@ Espagne
 Finlande
 France
 Nouvelle-Calédonie
+Gabon
 Ghana
 Grèce
 Hongrie
 Iles Marshall
+Iran
+Irlande
 Italie
 Japon
+Kenya
 Kiribati
 Lettonie
 Libéria
 Lituanie
 Luxembourg
 Malaisie
-Malte
-Maroc
-Nicaragua
-Nigéria
-Norvège
-Palaos
-Panama
 
 20 juin
 16 août
 11 août
+28 mai
 21 décembre
 11 février
+28 avril
 20 juin
 20 août
+8 juillet
 18 janvier
 12 janvier
 13 juin
@@ -6746,25 +6741,22 @@ Panama
 9 janvier
 28 février
 28 février
+25 septembre
 16 août
 4 janvier
 31 juillet
 25 septembre
+11 juin
+21 juillet
 19 novembre
 5 août
+31 juillet
 24 octobre
 12 août
 7 juin
 20 août
 20 septembre
 20 août
-22 janvier
-10 septembre
-20 décembre
-18 juin
-10 février
-29 mai
-6 février
 
 31
 
@@ -6775,10 +6767,13 @@ Entrée en vigueur
 2013
 2013
 2011
+2014
 2011
 2008
+2014
 2013
 2013
+2014
 2010
 2010
 2011
@@ -6793,33 +6788,33 @@ Entrée en vigueur
 2013
 2013
 2013
+2014
 2013
 2013
 2013
 2007
+2014
+2014
 2013
 2013
+2014
 2011
 2011
 2006
 2013
 2011
 2013
-2013
-2012
-2013
-2013
-2009
-2012
-2009
 
 20 juin
 16 août
 20 août
+28 mai
 20 août
 20 août
+28 avril
 20 juin
 20 août
+8 juillet
 20 août
 20 août
 20 août
@@ -6834,22 +6829,19 @@ Entrée en vigueur
 9 janvier
 28 février
 28 février
+25 septembre
 16 août
 4 janvier
 31 juillet
 20 août
+11 juin
+21 juillet
 19 novembre
 5 août
+31 juillet
 20 août
 20 août
 20 août
-20 août
-20 août
-20 août
-22 janvier
-10 septembre
-20 décembre
-18 juin
 20 août
 20 août
 20 août
@@ -6857,10 +6849,13 @@ Entrée en vigueur
 2014
 2014
 2013
+2015
 2013
 2013
+2015
 2014
 2014
+2015
 2013
 2013
 2013
@@ -6875,27 +6870,24 @@ Entrée en vigueur
 2014
 2014
 2014
+2015
 2014
 2014
 2014
 2013
+2015
+2015
 2014
 2014
+2015
 2013
 2013
 2013
 2014
 2013
 2014
-2014
-2013
-2014
-2014
-2013
-2013
-2013
 
-RO 2013 2511 2793, 2014 1227.
+RO 2013 2511 2793, 2014 1227 3539.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -6907,10 +6899,20 @@ Etats parties
 
 Ratification
 
+Maldives
+Malte
+Maroc
+Maurice
+Nicaragua
+Nigéria
+Norvège
+Palaos
+Panama
 Pays-Bas
 Philippines
 Pologne
 Royaume-Uni
+Bermudes
 Gibraltar
 Iles Cayman
 Ile de Man
@@ -6927,9 +6929,19 @@ Togo
 Tuvalu
 Vietnam
 
+7 octobre
+22 janvier
+10 septembre
+30 mai
+20 décembre
+18 juin
+10 février
+29 mai
+6 février
 13 décembre
 20 août
 3 mai
+7 août
 7 août
 7 août
 7 août
@@ -6949,12 +6961,22 @@ Vietnam
 
 Entrée en vigueur
 
+2014
+2013
+2012
+2014
+2013
+2013
+2009
+2012
+2009
 2011
 2012
 2012
 2013
 2013
-2012
+2013
+2013
 2013
 2012
 2012
@@ -6969,9 +6991,19 @@ Entrée en vigueur
 2012
 2013
 
+7 octobre
+22 janvier
+10 septembre
+30 mai
+20 décembre
+18 juin
 20 août
 20 août
 20 août
+20 août
+20 août
+20 août
+7 août
 7 août
 7 août
 7 août
@@ -6989,9 +7021,19 @@ Entrée en vigueur
 20 août
 8 mai
 
+2015
+2014
+2013
+2015
+2014
+2014
 2013
 2013
 2013
+2013
+2013
+2013
+2014
 2014
 2014
 2014
