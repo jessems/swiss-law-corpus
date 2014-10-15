@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Convenzione sul lavoro marittimo, 2006 del 23 febbraio 2006 (con norme, codice e allegati)"
 lang: "it"
-version: "2014-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20140513/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20140513-it-pdf-a.pdf"
+version: "2014-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20141016/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20141016-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvata dall’Assemblea federale il 1° ottobre 20102
 Documento di ratifica svizzero depositato il 21 febbraio 2011
 Entrata in vigore per la Svizzera il 20 agosto 2013
 
-(Stato 13 maggio 2014)
+(Stato 16 ottobre 2014)
 
 La Conferenza Generale dell’Organizzazione Internazionale del Lavoro (OIL),
 convocata a Ginevra dal Consiglio di Amministrazione dell’Ufficio Internazionale
@@ -68,8 +68,7 @@ dignitose condizioni di lavoro;
 
 RU 2013 2511; FF 2009 7831
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2013 2507
 3
@@ -188,11 +187,6 @@ e)
 
 prescrizioni della presente Convenzione rinvia alle prescrizioni degli articoli, dei Regolamenti e della parte A del Codice che fanno parte della presente Convenzione;
 
-f)
-
-marittimi o marittimo designa ogni persona che sia impiegata o ingaggiata o
-lavori a qualsiasi titolo a bordo di una nave alla quale si applichi questa
-Convenzione;
 RS 0.747.305.412
 
 3
@@ -200,6 +194,12 @@ RS 0.747.305.412
 0.822.81
 
 Tutela dei lavoratori
+
+f)
+
+marittimi o marittimo designa ogni persona che sia impiegata o ingaggiata o
+lavori a qualsiasi titolo a bordo di una nave alla quale si applichi questa
+Convenzione;
 
 g)
 
@@ -248,9 +248,6 @@ Stato Membro, le disposizioni pertinenti del suddetto Codice non saranno applica
 dal momento che la materia di cui si tratta è disciplinata differentemente dalla legislazione nazionale, dalle contrattazioni collettive o da altre misure. L’autorità competente potrà decidere in questo senso solo in consultazione con le organizzazioni
 degli armatori e dei marittimi interessate, e soltanto rispetto a navi con tonnellaggio
 lordo inferiore a 200 che non effettuano viaggi internazionali.
-7. Ogni decisione presa da uno Stato Membro in virtù dei paragrafi 3, 5 o 6
-dev’essere comunicata al Direttore Generale dell’Ufficio Internazionale del Lavoro,
-che ne informerà gli Stati Membri dell’OIL.
 
 4
 
@@ -258,6 +255,9 @@ Lavoro marittimo. Conv. del 2006
 
 0.822.81
 
+7. Ogni decisione presa da uno Stato Membro in virtù dei paragrafi 3, 5 o 6
+dev’essere comunicata al Direttore Generale dell’Ufficio Internazionale del Lavoro,
+che ne informerà gli Stati Membri dell’OIL.
 8. Salvo disposizione contraria espressa, ogni riferimento alla «Convenzione»
 riguarda anche i Regolamenti e il Codice.
 
@@ -297,17 +297,16 @@ Convenzione. Salvo disposizione contraria di questa, il rispetto di questi dirit
 essere assicurato dalla legislazione nazionale, dai contratti collettivi applicabili, dalla
 pratica o da altre misure.
 
-Responsabilità di applicare e di fare rispettare le disposizioni
-Art. V
-1. Ogni Stato Membro deve applicare e fare rispettare la legislazione o le altre
-misure che abbia adottato al fine di adempiere agli obblighi contrattuali ai fini della
-
 5
 
 0.822.81
 
 Tutela dei lavoratori
 
+Responsabilità di applicare e di fare rispettare le disposizioni
+Art. V
+1. Ogni Stato Membro deve applicare e fare rispettare la legislazione o le altre
+misure che abbia adottato al fine di adempiere agli obblighi contrattuali ai fini della
 presente Convenzione per quanto riguarda le navi ed i marittimi sotto la sua giurisdizione.
 2. Ogni Stato Membro deve esercitare efficacemente la sua giurisdizione ed il suo
 controllo sulle navi battenti la sua bandiera dotandosi di un sistema atto a garantire il
@@ -340,19 +339,20 @@ Art. VI
 Regolamenti e ad applicare ognuna di esse nel modo indicato nelle disposizioni
 corrispondenti della Parte A del Codice. Inoltre, deve tenere in debita considerazione
 di adempiere ai suoi obblighi nel modo prescritto nella Parte B del Codice.
+
+6
+
+Lavoro marittimo. Conv. del 2006
+
+0.822.81
+
 3. Uno Stato Membro che non sia in grado di attuare i diritti ed i principi secondo il
 modo indicato nella Parte A del Codice può, salvo disposizione contraria espressa
 della presente Convenzione, applicare le prescrizioni per mezzo di disposizioni
 legislative, regolamentari o di altro tipo che siano sostanzialmente equivalenti alle
 disposizioni della parte A.
 4. Ai soli fini delle disposizioni del paragrafo 3 del presente articolo, una legge,
-regolamento, contratto collettivo o qualsiasi altra misura di applicazione sarà consi6
-
-Lavoro marittimo. Conv. del 2006
-
-0.822.81
-
-derata sostanzialmente equivalente nel contesto della presente Convenzione se lo
+regolamento, contratto collettivo o qualsiasi altra misura di applicazione sarà considerata sostanzialmente equivalente nel contesto della presente Convenzione se lo
 Stato Membro verifica che:
 a)
 
@@ -382,6 +382,12 @@ tonnellaggio lordo della flotta mercantile mondiale.
 4. Dopo ciò, questa Convenzione entrerà in vigore per ogni Stato Membro 12 mesi
 dopo la data della registrazione della sua ratifica.
 
+7
+
+0.822.81
+
+Tutela dei lavoratori
+
 Denuncia
 Art. IX
 1. Uno Stato Membro che abbia ratificato la presente Convenzione può denunciarlo
@@ -389,12 +395,6 @@ dopo la decorrenza di un periodo di dieci anni a partire dalla data della messa 
 vigore iniziale della Convenzione, mediante un atto comunicato al Direttore Generale dell’Ufficio Internazionale del Lavoro ai fini della registrazione. Le denuncia
 diventerà effettiva soltanto un anno dopo che essere stata registrata.
 2. Ogni Stato Membro che, nell’anno successivo al periodo di dieci anni menzionato al paragrafo 1 del presente articolo, non eserciti il diritto di denuncia previsto,
-7
-
-0.822.81
-
-Tutela dei lavoratori
-
 sarà vincolato per un nuovo periodo di dieci anni e, successivamente, potrà denunciare la presente Convenzione alla scadenza di ogni nuovo periodo di dieci anni alle
 condizioni di cui al presente articolo.
 
@@ -418,14 +418,6 @@ Convenzione sul Vitto e sul servizio di catering (dell’Equipaggio delle Navi) 
 1946 (n. 68)
 Convenzione sulla Certificazione dei Cuochi delle Navi del 1946 (n. 69)
 Convenzione sulla Sicurezza Sociale (dei Marittimi) del 1946 (n. 70)
-Convenzione sulle Ferie Retribuite (dei Marittimi) del 1946 (n. 72)
-Convenzione sull’Esame Medico (dei Marittimi) del 1946 (n. 73)
-Convenzione sulla Certificazione di Marinaio Qualificato del 1946 (n. 74)
-Convenzione sugli Alloggi degli Equipaggi del 1946 (n. 75)
-Convenzione (Marittima) sui Salari, Ore di Lavoro e sul Personale del 1946 (n. 76)
-Convenzione sulle Ferie Retribuite (dei Marittimi) (Revisionata) del 1949 (n. 91)
-Convenzione sugli Alloggi degli Equipaggi (Revisionata) del 1949 (n. 92)
-
 17
 18
 19
@@ -440,6 +432,13 @@ Lavoro marittimo. Conv. del 2006
 
 0.822.81
 
+Convenzione sulle Ferie Retribuite (dei Marittimi) del 1946 (n. 72)
+Convenzione sull’Esame Medico (dei Marittimi) del 1946 (n. 73)
+Convenzione sulla Certificazione di Marinaio Qualificato del 1946 (n. 74)
+Convenzione sugli Alloggi degli Equipaggi del 1946 (n. 75)
+Convenzione (Marittima) sui Salari, Ore di Lavoro e sul Personale del 1946 (n. 76)
+Convenzione sulle Ferie Retribuite (dei Marittimi) (Revisionata) del 1949 (n. 91)
+Convenzione sugli Alloggi degli Equipaggi (Revisionata) del 1949 (n. 92)
 Convenzione (Marittima) sui Salari, Ore di Lavoro e sul Personale (Revisionata) del
 1949 (n. 93)
 Convenzione (Marittima) sui Salari, Ore di Lavoro e sul Personale (Revisionata) del
@@ -467,17 +466,9 @@ Art. XI
 1. Il Direttore Generale dell’Ufficio Internazionale del Lavoro notificherà a tutti gli
 Stati Membri dell’OIL la registrazione di tutte le ratifiche, accettazioni e denunce
 che gli saranno comunicate in virtù della presente Convenzione.
-2. Quando le condizioni enunciate nel paragrafo 3 dell’articolo VIII sono state
-adempiute, il Direttore Generale segnalerà all’attenzione degli Stati Membri
-dell’OIL sulla data in cui la Convenzione entrerà in vigore.
-Art. XII
-Il Direttore Generale dell’Ufficio Internazionale del Lavoro comunicherà al Segretario Generale dell’Organizzazione delle Nazioni Unite, ai fini della registrazione in
-conformità all’articolo 102 della Carta delle Nazioni Unite21, i dettagli completi su
 20
-21
 
 [RU 1990 1572]
-RS 0.120
 
 9
 
@@ -485,6 +476,12 @@ RS 0.120
 
 Tutela dei lavoratori
 
+2. Quando le condizioni enunciate nel paragrafo 3 dell’articolo VIII sono state
+adempiute, il Direttore Generale segnalerà all’attenzione degli Stati Membri
+dell’OIL sulla data in cui la Convenzione entrerà in vigore.
+Art. XII
+Il Direttore Generale dell’Ufficio Internazionale del Lavoro comunicherà al Segretario Generale dell’Organizzazione delle Nazioni Unite, ai fini della registrazione in
+conformità all’articolo 102 della Carta delle Nazioni Unite21, i dettagli completi su
 tutte le ratifiche, delle accettazioni e delle denunce registrate in virtù della presente
 Convenzione.
 
@@ -510,6 +507,16 @@ in essa.
 Emendamenti alla presente Convenzione
 Art. XIV
 1. La Conferenza Generale dell’OIL può adottare degli emendamenti a ogni disposizione della presente Convenzione nel quadro dell’articolo 19 della Costituzione
+21
+
+10
+
+RS 0.120
+
+Lavoro marittimo. Conv. del 2006
+
+0.822.81
+
 dell’OIL e con le regole e le procedure dell’OIL relativa all’adozione delle Convenzioni. Gli emendamenti al Codice possono ugualmente essere adottati conformemente alle procedure prescritte all’articolo XV.
 2. Il testo degli emendamenti devono essere comunicati per la ratifica agli Stati
 Membri i cui strumenti di ratifica della presente Convenzione siano stati registrati
@@ -518,12 +525,6 @@ prima della loro adozione.
 Membri dell’OIL per la ratifica conformemente all’articolo 19 della Costituzione.
 4. Un emendamento deve ritenersi accettato alla data in cui siano stati registrati gli
 strumenti di ratifica di questo emendamento o, secondo il caso, gli strumenti di
-10
-
-Lavoro marittimo. Conv. del 2006
-
-0.822.81
-
 ratifica della Convenzione emendata di almeno 30 Stati Membri rappresentanti in
 totale almeno il 33 per cento del tonnellaggio lordo della flotta mercantile mondiale.
 5. Un emendamento adottato nel quadro dell’articolo 19 della Costituzione deve
@@ -550,6 +551,12 @@ Convenzione deve entrare in vigore per lo Stato Membro interessato 12 mesi dopo
 questa; dal momento dell’entrata in vigore della Convenzione modificata in conformità al paragrafo 7 del presente articolo, l’emendamento avrà forza obbligatoria per
 lo Stato Membro interessato, salvo disposizione contraria del suddetto emendamento.
 
+11
+
+0.822.81
+
+Tutela dei lavoratori
+
 Emendamenti al Codice
 Art. XV
 1. Il codice può essere emendato o in virtù della procedura enunciata all’articolo XIV, oppure, salvo un espressa previsione contraria, secondo la procedura
@@ -559,13 +566,6 @@ Internazionale del Lavoro dal Governo di uno Stato Membro dell’OIL, dal gruppo
 dei rappresentanti degli armatori oppure dal gruppo dei rappresentanti dei marittimi
 nominati nella Commissione di cui all’articolo XIII. Un emendamento proposto da
 un Governo deve essere stato proposto o sostenuto da almeno cinque Governi di
-
-11
-
-0.822.81
-
-Tutela dei lavoratori
-
 Stati Membri che abbiano ratificato la Convenzione oppure dal gruppo dei rappresentanti degli armatori o dei marittimi già citati.
 3. Dopo aver verificato che la proposta di emendamento corrisponda alle condizioni
 stabilite al paragrafo 2 del presente articolo, il Direttore Generale deve comunicarla
@@ -603,7 +603,13 @@ essa lo auspica.
 6. Il Direttore Generale deve notificare gli emendamenti approvati dalla Conferenza
 a ciascuno degli Stati Membri il cui strumento di ratifica della presente Convenzione
 è stato registrato prima della data di questa approvazione. Questi Stati Membri sono
-in seguito designati come gli «Stati Membri che hanno già ratificato la Convenzione». La notifica che essi ricevono deve fare riferimento al presente articolo ed un
+in seguito designati come gli «Stati Membri che hanno già ratificato la Conven12
+
+Lavoro marittimo. Conv. del 2006
+
+0.822.81
+
+zione». La notifica che essi ricevono deve fare riferimento al presente articolo ed un
 termine dev’essere loro assegnato per esprimere formalmente il loro disaccordo.
 Questo termine dev’essere di due anni a partire dalla data di notifica a meno che,
 quando approva l’emendamento, la Conferenza fissi un termine diverso che
@@ -614,13 +620,6 @@ accettato a meno che, prima della scadenza del termine prescritto, più del 40 p
 cento degli Stati Membri che abbiano ratificato la Convenzione e che rappresentino
 almeno del per cento del tonnellaggio lordo delle navi esprimano formalmente il
 loro disaccordo presso Direttore Generale.
-
-12
-
-Lavoro marittimo. Conv. del 2006
-
-0.822.81
-
 8. Un emendamento che si considera essere stato accettato deve entrare in vigore sei
 mesi dopo la fine del termine fissato per tutti gli Stati Membri che abbiano già
 ratificato la Convenzione, eccetto quelli che hanno formalmente espresso il loro
@@ -653,6 +652,13 @@ sia stata registrata.
 ratificata solo nella sua forma emendata.
 13. Nella misura in cui un certificato di lavoro marittimo affronta i problemi oggetto
 di un emendamento alla Convenzione che è entrata in vigore:
+
+13
+
+0.822.81
+
+Tutela dei lavoratori
+
 a)
 
 uno Stato Membro che ha accettato questo emendamento non è obbligato ad
@@ -666,12 +672,6 @@ b)
 
 uno Stato Membro che abbia accettato l’emendamento deve estendere il
 beneficio della Convenzione per quanto riguarda i certificati di lavoro marittimo rilasciati alle navi battenti la bandiera di un altro Stato Membro che
-13
-
-0.822.81
-
-Tutela dei lavoratori
-
 abbia informato, ai sensi del paragrafo 8 b) del presente articolo, che non
 applicherà l’emendamento per un periodo determinato in conformità al paragrafo 10 del presente articolo.
 
@@ -1149,10 +1149,8 @@ dei marittimi, là dove esistano;
 
 d)
 
-di determinare, tenendo debitamente conto del rispetto del diritto alla
-privacy e alla necessità di proteggere la riservatezza, le condizioni in ragione
-delle quali i dati personali dei marittimi possano essere trattati dai servizi di
-reclutamento e collocamento dei marittimi, ivi incluse la raccolta, la conservazione, il controllo e la comunicazione di questi dati a terzi;
+di determinare, tenendo debitamente conto del rispetto del diritto alla privacy e alla necessità di proteggere la riservatezza, le condizioni in ragione delle
+quali i dati personali dei marittimi possano essere trattati dai servizi di reclutamento e collocamento dei marittimi, ivi incluse la raccolta, la conservazione, il controllo e la comunicazione di questi dati a terzi;
 
 23
 
@@ -6693,16 +6691,19 @@ ed il numero di telefono dello specialista e la data della consultazione.
 
 Lavoro marittimo. Conv. del 2006
 
-Campo d’applicazione il 13 maggio 201432
+Campo d’applicazione il 16 ottobre 201432
 Stati partecipanti
 
 Ratifica
 
 Antigua e Barbuda
+Argentina
 Australia
 Bahama
+Bangladesh
 Barbados
 Belgio
+Belize
 Benin
 Bosnia ed Erzegovina
 Bulgaria
@@ -6717,33 +6718,33 @@ Filippine
 Finlandia
 Francia
 Nuova Caledonia
+Gabon
 Germania
 Ghana
 Giappone
 Grecia
+Iran
+Irlanda
 Italia
+Kenya
 Kiribati
 Lettonia
 Liberia
 Lituania
 Lussemburgo
 Malaysia
+Maldive
 Malta
 Marocco
-Marshall, Isole
-Nicaragua
-Nigeria
-Norvegia
-Paesi Bassi
-Palau
-Panama
-Polonia
 
 11 agosto
+28 maggio
 21 dicembre
 11 febbraio
+28 aprile
 20 giugno
 20 agosto
+8 luglio
 13 giugno
 18 gennaio
 12 gennaio
@@ -6758,37 +6759,37 @@ Polonia
 9 gennaio
 28 febbraio
 28 febbraio
+25 settembre
 16 agosto
 16 agosto
 5 agosto
 4 gennaio
+11 giugno
+21 luglio
 19 novembre
+31 luglio
 24 ottobre
 12 agosto
 7 giugno
 20 agosto
 20 settembre
 20 agosto
+7 ottobre
 22 gennaio
 10 settembre
-25 settembre
-20 dicembre
-18 giugno
-10 febbraio
-13 dicembre
-29 maggio
-6 febbraio
-3 maggio
 
 32
 
 Entrata in vigore
 
 2011
+2014
 2011
 2008
+2014
 2013
 2013
+2014
 2011
 2010
 2010
@@ -6803,33 +6804,33 @@ Entrata in vigore
 2013
 2013
 2013
+2014
 2013
 2013
 2013
 2013
+2014
+2014
 2013
+2014
 2011
 2011
 2006
 2013
 2011
 2013
+2014
 2013
-2012
-2007
-2013
-2013
-2009
-2011
-2012
-2009
 2012
 
 20 agosto
+28 maggio
 20 agosto
 20 agosto
+28 aprile
 20 giugno
 20 agosto
+8 luglio
 20 agosto
 20 agosto
 20 agosto
@@ -6844,33 +6845,33 @@ Entrata in vigore
 9 gennaio
 28 febbraio
 28 febbraio
+25 settembre
 16 agosto
 16 agosto
 5 agosto
 4 gennaio
+11 giugno
+21 luglio
 19 novembre
+31 luglio
 20 agosto
 20 agosto
 20 agosto
 20 agosto
 20 agosto
 20 agosto
+7 ottobre
 22 gennaio
 10 settembre
-20 agosto
-20 dicembre
-18 giugno
-20 agosto
-20 agosto
-20 agosto
-20 agosto
-20 agosto
 
 2013
+2015
 2013
 2013
+2015
 2014
 2014
+2015
 2013
 2013
 2013
@@ -6885,29 +6886,26 @@ Entrata in vigore
 2014
 2014
 2014
+2015
 2014
 2014
 2014
 2014
+2015
+2015
 2014
+2015
 2013
 2013
 2013
 2014
 2013
 2014
+2015
 2014
-2013
-2013
-2014
-2014
-2013
-2013
-2013
-2013
 2013
 
-RU 2013 2511 2793 e 2014 1227.
+RU 2013 2511 2793, 2014 1227 e 2014 3539.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -6921,7 +6919,17 @@ Stati partecipanti
 
 Ratifica
 
+Marshall, Isole
+Maurizio
+Nicaragua
+Nigeria
+Norvegia
+Paesi Bassi
+Palau
+Panama
+Polonia
 Regno Unito
+Bermuda
 Cayman, Isole
 Gibilterra
 Man, Isola di
@@ -6941,6 +6949,16 @@ Tuvalu
 Ungheria
 Vietnam
 
+25 settembre
+30 maggio
+20 dicembre
+18 giugno
+10 febbraio
+13 dicembre
+29 maggio
+6 febbraio
+3 maggio
+7 agosto
 7 agosto
 7 agosto
 7 agosto
@@ -6965,8 +6983,18 @@ Vietnam
 
 Entrata in vigore
 
+2007
+2014
 2013
+2013
+2009
+2011
 2012
+2009
+2012
+2013
+2013
+2013
 2013
 2013
 2012
@@ -6985,6 +7013,16 @@ Entrata in vigore
 2013
 2013
 
+20 agosto
+30 maggio
+20 dicembre
+18 giugno
+20 agosto
+20 agosto
+20 agosto
+20 agosto
+20 agosto
+7 agosto
 7 agosto
 7 agosto
 7 agosto
@@ -7005,6 +7043,16 @@ Entrata in vigore
 31 luglio
 8 maggio
 
+2013
+2015
+2014
+2014
+2013
+2013
+2013
+2013
+2013
+2014
 2014
 2014
 2014
