@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Seearbeitsübereinkommen, 2006 vom 23. Februar 2006 (mit Regeln und Code sowie Anhängen)"
 lang: "de"
-version: "2014-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20140513/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20140513-de-pdf-a.pdf"
+version: "2014-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20141016/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20141016-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 1. Oktober 20102
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Februar 2011
 Für die Schweiz in Kraft getreten am 20. August 2013
 
-(Stand am 13. Mai 2014)
+(Stand am 16. Oktober 2014)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation (IAO)
 die vom Verwaltungsrat des Internationalen Arbeitsamtes (IAA) nach Genf einberufen wurde und am 7. Februar 2006 zu ihrer vierundneunzigsten Tagung zusammengetreten ist;
@@ -160,8 +160,7 @@ anderes festgelegt ist:
 
 a)
 
-bedeutet der Begriff zuständige Stelle den Minister, die Regierungsstelle
-oder eine andere Stelle mit der Befugnis, Vorschriften, Anordnungen oder
+bedeutet der Begriff zuständige Stelle den Minister, die Regierungsstelle oder eine andere Stelle mit der Befugnis, Vorschriften, Anordnungen oder
 sonstige Weisungen mit bindender Wirkung bezüglich des Gegenstands der
 betreffenden Bestimmung zu erlassen und durchzusetzen;
 
@@ -439,8 +438,7 @@ Abgeändertes Übereinkommen (Nr. 58) über das Mindestalter (Arbeit auf See),
 Protokoll von 1996 zum Übereinkommen (Nr. 147) über die Handelsschifffahrt
 (Mindestnormen), 1976
 Übereinkommen (Nr. 163) über die soziale Betreuung der Seeleute20, 1987
-Übereinkommen (Nr. 164) über den Gesundheitsschutz und die medizinische
-Betreuung der Seeleute, 1987
+Übereinkommen (Nr. 164) über den Gesundheitsschutz und die medizinische Betreuung der Seeleute, 1987
 20
 
 [AS 1990 1572]
@@ -2615,8 +2613,7 @@ i) 7,5 Quadratmeter auf Schiffen mit einer Bruttoraumzahl von weniger
 als 3.000,
 ii) 8,5 Quadratmeter auf Schiffen mit einer Bruttoraumzahl von 3.000 oder
 mehr, jedoch weniger als 10.000,
-iii) 10 Quadratmeter auf Schiffen mit einer Bruttoraumzahl von 10.000
-oder mehr;
+iii) 10 Quadratmeter auf Schiffen mit einer Bruttoraumzahl von 10.000 oder mehr;
 
 l)
 
@@ -3405,8 +3402,7 @@ verbessern sowie mit neuen Entwicklungen Schritt halten können.
 4. Die Schiffsapotheke und ihr Inhalt sowie die mitgeführte medizinische Ausrüstung und der ärztliche Leitfaden sollten ordnungsgemäss in Stand gehalten und in
 regelmässigen Zeitabständen, die zwölf Monate nicht überschreiten dürfen, durch
 von der zuständigen Stelle bestimmte verantwortliche Personen überprüft werden;
-diese sollten dafür sorgen, dass die Kennzeichnung, die Verfalldaten und die Aufbewahrungsbedingungen aller Arzneimittel sowie die Anweisungen für ihren
-Gebrauch kontrolliert werden und dass die Ausrüstungen in der vorgeschriebenen
+diese sollten dafür sorgen, dass die Kennzeichnung, die Verfalldaten und die Aufbewahrungsbedingungen aller Arzneimittel sowie die Anweisungen für ihren Gebrauch kontrolliert werden und dass die Ausrüstungen in der vorgeschriebenen
 Weise funktionieren. Bei der Annahme oder Überprüfung des auf innerstaatlicher
 63
 
@@ -4336,8 +4332,7 @@ die Veranstaltung von internationalen Sportwettkämpfen und die Ermunterung der 
 
 d)
 
-die Veranstaltung internationaler Seminare über die Frage der sozialen
-Betreuung der Seeleute auf See und in Häfen.
+die Veranstaltung internationaler Seminare über die Frage der sozialen Betreuung der Seeleute auf See und in Häfen.
 
 Leitlinie B4.4.2
 
@@ -4893,12 +4888,11 @@ Massnahmen zur Erfüllung der Anforderungen dieses Übereinkommens in Bezug
 auf die Arbeits- und Lebensbedingungen der Seeleute auf Schiffen nachweislich
 entsprechen müssen, bevor ein Seearbeitszeugnis ausgestellt werden kann, ist in
 Anhang A5-I enthalten.
-2. Die Gültigkeit des Seearbeitszeugnisses muss Gegenstand einer Zwischenüberprüfung durch die zuständige Stelle oder durch eine hierzu ordnungsgemäss ermächtigte anerkannte Organisation sein, um die fortlaufende Erfüllung der innerstaatlichen Anforderungen zur Durchführung dieses Übereinkommens
-sicherzustellen. Falls nur eine Zwischenüberprüfung durchgeführt wird und die
-Gültigkeitsdauer des Zeugnisses fünf Jahre beträgt, hat sie zwischen dem zweiten
-und dritten Jahrestag der Ausstellung des Zeugnisses stattzufinden. Jahrestag bedeutet den Tag und Monat jedes Jahres, die dem Tag des Verfalls des Seearbeitszeugnisses entsprechen. Umfang und Tiefe der Zwischenüberprüfung haben denen
-einer Überprüfung für die Erneuerung des Zeugnisses zu entsprechen. Das Zeugnis
-ist nach einer zufriedenstellenden Zwischenüberprüfung mit einem Bestätigungsvermerk zu versehen.
+2. Die Gültigkeit des Seearbeitszeugnisses muss Gegenstand einer Zwischenüberprüfung durch die zuständige Stelle oder durch eine hierzu ordnungsgemäss ermächtigte anerkannte Organisation sein, um die fortlaufende Erfüllung der innerstaatlichen Anforderungen zur Durchführung dieses Übereinkommens sicherzustellen. Falls nur eine Zwischenüberprüfung durchgeführt wird und die Gültigkeitsdauer
+des Zeugnisses fünf Jahre beträgt, hat sie zwischen dem zweiten und dritten Jahrestag der Ausstellung des Zeugnisses stattzufinden. Jahrestag bedeutet den Tag und
+Monat jedes Jahres, die dem Tag des Verfalls des Seearbeitszeugnisses entsprechen.
+Umfang und Tiefe der Zwischenüberprüfung haben denen einer Überprüfung für die
+Erneuerung des Zeugnisses zu entsprechen. Das Zeugnis ist nach einer zufriedenstellenden Zwischenüberprüfung mit einem Bestätigungsvermerk zu versehen.
 3. Ist die Erneuerungsüberprüfung innerhalb von drei Monaten vor dem Verfall des
 bestehenden Seearbeitszeugnisses abgeschlossen worden, so gilt das neue Seearbeitszeugnis ungeachtet Absatz 1 dieser Norm ab dem Tag des Abschlusses der
 Erneuerungsprüfung für einen Zeitraum von höchstens fünf Jahren ab dem Tag des
@@ -5267,8 +5261,7 @@ frei und unangemeldet an Bord von Schiffen zu gehen; doch sollten die Inspektore
 
 b)
 
-den Kapitän, die Seeleute oder jede andere Person, einschliesslich des Reeders oder des Reedervertreters, über alle die Durchführung der Anforderungen gemäss den Rechtsvorschriften betreffenden Angelegenheiten zu befragen, gegebenenfalls in Anwesenheit eines von der Person gewünschten
-Zeugen;
+den Kapitän, die Seeleute oder jede andere Person, einschliesslich des Reeders oder des Reedervertreters, über alle die Durchführung der Anforderungen gemäss den Rechtsvorschriften betreffenden Angelegenheiten zu befragen, gegebenenfalls in Anwesenheit eines von der Person gewünschten Zeugen;
 
 c)
 
@@ -6333,7 +6326,7 @@ Datum der Konsultation.
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 13. Mai 201432
+Geltungsbereich am 16. Oktober 201432
 Vertragsstaaten
 
 Ratifikation
@@ -6341,10 +6334,13 @@ Ratifikation
 Inkrafttreten
 
 Antigua und Barbuda
+Argentinien
 Australien
 Bahamas
+Bangladesch
 Barbados
 Belgien
+Belize
 Benin
 Bosnien und Herzegowina
 Bulgarien
@@ -6354,12 +6350,16 @@ Deutschland
 Finnland
 Frankreich
 Neukaledonien
+Gabun
 Ghana
 Griechenland
+Iran
+Irland
 Italien
 Japan
 Kanada
 Kiribati
+Kenia
 Kongo (Brazzaville)
 Korea (Süd-)
 Kroatien
@@ -6368,29 +6368,27 @@ Liberia
 Litauen
 Luxemburg
 Malaysia
+Malediven
 Malta
 Marokko
 Marshallinseln
-Nicaragua
-Niederlande
-Nigeria
-Norwegen
-Palau
-Panama
-Philippinen
-Polen
-Russland
-Samoa
+Mauritius
 
 11. August
 2011
+28. Mai
+2014
 21. Dezember 2011
 11. Februar
 2008
+28. April
+2014
 20. Juni
 2013
 20. August
 2013
+8. Juli
+2014
 13. Juni
 2011
 18. Januar
@@ -6409,10 +6407,15 @@ Samoa
 2013
 28. Februar
 2013
+25. September 2014
 16. August
 2013
 4. Januar
 2013
+11. Juni
+2014
+21. Juli
+2014
 19. November 2013
 5. August
 2013
@@ -6420,6 +6423,8 @@ Samoa
 2010
 24. Oktober
 2011
+31. Juli
+2014
 7. April
 2014
 9. Januar
@@ -6435,38 +6440,31 @@ Samoa
 20. September 2011
 20. August
 2013
+7. Oktober
+2014
 22. Januar
 2013
 10. September 2012
 25. September 2007
-20. Dezember 2013
-13. Dezember 2011
-18. Juni
-2013
-10. Februar
-2009
-29. Mai
-2012
-6. Februar
-2009
-20. August
-2012
-3. Mai
-2012
-20. August
-2012
-21. November 2013
+30. Mai
+2014
 
 20. August
 2013
+28. Mai
+2015
 20. August
 2013
 20. August
 2013
+28. April
+2015
 20. Juni
 2014
 20. August
 2014
+8. Juli
+2015
 20. August
 2013
 20. August
@@ -6485,10 +6483,15 @@ Samoa
 2014
 28. Februar
 2014
+25. September 2015
 16. August
 2014
 4. Januar
 2014
+11. Juni
+2015
+21. Juli
+2015
 19. November 2014
 5. August
 2014
@@ -6496,6 +6499,8 @@ Samoa
 2013
 20. August
 2013
+31. Juli
+2015
 7. April
 2015
 9. Januar
@@ -6512,36 +6517,21 @@ Samoa
 2013
 20. August
 2014
+7. Oktober
+2015
 22. Januar
 2014
 10. September 2013
 20. August
 2013
-20. Dezember 2014
-20. August
-2013
-18. Juni
-2014
-20. August
-2013
-20. August
-2013
-20. August
-2013
-20. August
-2013
-20. August
-2013
-20. August
-2013
-21. November 2014
+30. Mai
+2015
 
 32
 
 122
 
-AS 2013 2511 2793 und 2014 1227. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2013 2511 2793, 2014 1227 und 3539. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.822.81
 
@@ -6553,6 +6543,16 @@ Ratifikation
 
 Inkrafttreten
 
+Nicaragua
+Niederlande
+Nigeria
+Norwegen
+Palau
+Panama
+Philippinen
+Polen
+Russland
+Samoa
 Schweden
 Schweiz
 Serbien
@@ -6566,12 +6566,30 @@ Togo
 Tuvalu
 Ungarn
 Vereinigtes Königreich
+Bermudas
 Gibraltar
 Insel Man
 Kaimaninseln
 Vietnam
 Zypern
 
+20. Dezember 2013
+13. Dezember 2011
+18. Juni
+2013
+10. Februar
+2009
+29. Mai
+2012
+6. Februar
+2009
+20. August
+2012
+3. Mai
+2012
+20. August
+2012
+21. November 2013
 12. Juni
 2012
 21. Februar
@@ -6602,48 +6620,69 @@ Zypern
 7. August
 2013
 7. August
-2012
+2013
+7. August
+2013
 8. Mai
 2013
 20. Juli
 2012
 
+20. Dezember 2014
 20. August
+2013
+18. Juni
+2014
 20. August
+2013
+20. August
+2013
+20. August
+2013
+20. August
+2013
+20. August
+2013
+20. August
+2013
+21. November 2014
+20. August
+2013
+20. August
+2013
 15. März
+2014
 7. Januar
-20. August
-20. August
-20. August
-20. August
-20. Juni
-20. August
-20. August
-31. Juli
-7. August
-7. August
-7. August
-7. August
-8. Mai
-20. August
-
-2013
-2013
-2014
 2015
+20. August
 2013
+20. August
 2013
+20. August
 2013
+20. August
 2013
+20. Juni
 2014
+20. August
 2013
+20. August
 2013
+31. Juli
 2014
+7. August
 2014
+7. August
 2014
+7. August
 2014
+7. August
 2014
+7. August
 2014
+8. Mai
+2014
+20. August
 2013
 
 123
