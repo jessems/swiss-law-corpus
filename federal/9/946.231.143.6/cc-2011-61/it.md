@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Ordinanza del 19 gennaio 2011 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2014-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20140918/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20140918-it-pdf-a.pdf"
+version: "2014-10-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20141017/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20141017-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran
-del 19 gennaio 2011 (Stato 18 settembre 2014)
+del 19 gennaio 2011 (Stato 17 ottobre 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -59,7 +59,7 @@ Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014
 946.231.143.6
 e.
 
-Commercio con l'estero
+Commercio con l’estero
 
 persona od organizzazione iraniana:
 1. lo Stato iraniano e qualsiasi ente pubblico dell’Iran,
@@ -205,7 +205,7 @@ RS 946.202.1
 
 946.231.143.6
 
-Commercio con l'estero
+Commercio con l’estero
 
 militari, attrezzature paramilitari, nonché i relativi accessori e pezzi di ricambio a
 persone od organizzazioni iraniane o per un uso in Iran.
@@ -337,7 +337,7 @@ Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014
 946.231.143.6
 Art. 6b13
 
-Commercio con l'estero
+Commercio con l’estero
 
 Divieto concernente i diamanti
 
@@ -485,7 +485,7 @@ RS 514.511
 
 946.231.143.6
 
-Commercio con l'estero
+Commercio con l’estero
 
 Sezione 4:
 Blocco di valori patrimoniali e divieto di metterli a disposizione
@@ -648,7 +648,7 @@ Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014
 946.231.143.6
 Art. 14
 
-Commercio con l'estero
+Commercio con l’estero
 
 Obblighi di diligenza delle banche nelle relazioni con banche
 iraniane
@@ -794,7 +794,7 @@ Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 946.231.143.6
 Art. 18
 
-Commercio con l'estero
+Commercio con l’estero
 
 Divieto di ingresso e di transito
 
@@ -922,7 +922,7 @@ allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255
 
 946.231.143.6
 
-Commercio con l'estero
+Commercio con l’estero
 
 Allegato 139
 (art. 2 cpv. 1 e 2, art. 3)
@@ -1056,7 +1056,7 @@ tenuta a soffietto.
 Numero
 dell’UE
 
-Commercio con l'estero
+Commercio con l’estero
 
 Designazione
 
@@ -1195,7 +1195,7 @@ filamentosi’ definiti alla voce 1C010e.
 Numero
 dell’UE
 
-Commercio con l'estero
+Commercio con l’estero
 
 Designazione
 
@@ -1310,7 +1310,7 @@ efficace tra 0,1 Hz e 2 kHz ed in grado di imprimere
 Numero
 dell’UE
 
-Commercio con l'estero
+Commercio con l’estero
 
 Designazione
 
@@ -1432,7 +1432,7 @@ di uranio UF6»; e
 Numero
 dell’UE
 
-Commercio con l'estero
+Commercio con l’estero
 
 Designazione
 
@@ -1552,7 +1552,7 @@ nichelio,
 Numero
 dell’UE
 
-Commercio con l'estero
+Commercio con l’estero
 
 Designazione
 
@@ -1668,7 +1668,7 @@ uranio (UF 6 )»;
 Numero
 dell’UE
 
-Commercio con l'estero
+Commercio con l’estero
 
 Designazione
 
@@ -1789,7 +1789,7 @@ quelli a vetro) drogati al neodimio definiti alla voce
 Numero
 dell’UE
 
-Commercio con l'estero
+Commercio con l’estero
 
 Designazione
 
@@ -1911,7 +1911,7 @@ b) sistemi di navigazione inerziale ibridi integrati con
 Numero
 dell’UE
 
-Commercio con l'estero
+Commercio con l’estero
 
 Designazione
 
@@ -2024,7 +2024,7 @@ OBDI
 
 946.231.143.6
 
-Commercio con l'estero
+Commercio con l’estero
 
 Allegato 242
 (art. 4 cpv. 1)
@@ -2148,7 +2148,7 @@ qualsiasi miscela composta per almeno il 50 % da una
 Numero
 dell’UE
 
-Commercio con l'estero
+Commercio con l’estero
 
 Designazione
 
@@ -2267,7 +2267,7 @@ in un punto qualunque della gamma di funzionamento
 Numero
 dell’UE
 
-Commercio con l'estero
+Commercio con l’estero
 
 Designazione
 
@@ -2392,7 +2392,7 @@ e) microscopi a scansione di forza;
 Numero
 dell’UE
 
-Commercio con l'estero
+Commercio con l’estero
 
 Designazione
 
@@ -2475,7 +2475,7 @@ articoli elencati nella parte A (Beni).
 
 946.231.143.6
 
-Commercio con l'estero
+Commercio con l’estero
 
 Allegato 3
 (art. 5 cpv. 2, 3 e 4)
@@ -2612,7 +2612,7 @@ manganelli e scudi a scarica elettrica, fucili con proiettili di gomma e stordit
 
 946.231.143.6
 
-Commercio con l'estero
+Commercio con l’estero
 
 Sono esclusi i dispositivi individuali per la somministrazione di scariche
 elettriche che l’utente porta con sé per autodifesa.
@@ -2722,7 +2722,7 @@ Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 
 44
 
-Commercio con l'estero
+Commercio con l’estero
 
 –
 
@@ -2813,7 +2813,7 @@ contenuto di una chiamata o dei dati della rete.
 
 946.231.143.6
 
-Commercio con l'estero
+Commercio con l’estero
 
 Allegato 460
 (art. 6 cpv. 1 e 2)
@@ -2947,7 +2947,7 @@ raffreddare le attrezzature di perforazione nel pozzo.
 
 2
 
-Commercio con l'estero
+Commercio con l’estero
 
 Cementi e altri materiali rispondenti alle «specifiche API e ISO» per
 l’utilizzazione nei pozzi di petrolio e di gas naturale.
@@ -3078,7 +3078,7 @@ nickel è determinata fondamentalmente dalla loro composizione, in primo
 
 946.231.143.6
 
-Commercio con l'estero
+Commercio con l’estero
 
 luogo: cromo, molibdeno e azoto. La formula per calcolare l’indice PRE è:
 PRE = Cr + 3,3 % Mo + 30 % N
@@ -3232,7 +3232,7 @@ per fosgenazione appositamente progettati per la produzione di HDI,
 
 946.231.143.6
 
-Commercio con l'estero
+Commercio con l’estero
 
 TDI, MDI e i relativi componenti appositamente progettati, ad eccezione dei reattori secondari;
 c)
@@ -3333,7 +3333,7 @@ possono rivestire la forma sia di dati tecnici che di assistenza tecnica.
 
 946.231.143.6
 
-Commercio con l'estero
+Commercio con l’estero
 
 Allegato 4a61
 (art. 6a cpv. 1)
@@ -3400,7 +3400,7 @@ n. II cpv. 1 dell’O del 29 gen. 2014, con effetto dal 30 gen. 2014 sino al 12 
 
 946.231.143.6
 
-Commercio con l'estero
+Commercio con l’estero
 
 Allegato 4c63
 (art. 6b)
@@ -3444,7 +3444,7 @@ economica esterna > Sanzioni / Embarghi.
 
 946.231.143.6
 
-Commercio con l'estero
+Commercio con l’estero
 
 Allegato 665
 (art. 10 cpv. 1, 18 cpv. 1 e 3, 19 lett. b)
@@ -3457,8 +3457,8 @@ organizzazioni interessate dalle sanzioni finanziarie
 
 58
 
-Non pubblicato nella RU (vedi RU 2013 255 955 2155 3285 5499 e 2014 3055). È
-possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+Non pubblicato nella RU (vedi RU 2013 255 955 2155 3285 5499, 2014 3055 e 3365). È
+possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
 www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
@@ -3483,4 +3483,4 @@ Embarghi
 
 60
 
-Commercio con l'estero
+Commercio con l’estero
