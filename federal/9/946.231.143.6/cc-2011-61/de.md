@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Verordnung vom 19. Januar 2011 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2014-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20140918/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20140918-de-pdf-a.pdf"
+version: "2014-10-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20141017/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20141017-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Islamischen Republik Iran
 
 946.231.143.6
 
-vom 19. Januar 2011 (Stand am 18. September 2014)
+vom 19. Januar 2011 (Stand am 17. Oktober 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -266,12 +266,11 @@ Massnahmen gegenüber der Islamischen Republik Iran. V
 Gewährung von Finanzmitteln im Zusammenhang mit dem Verkauf, der Lieferung,
 der Ausfuhr, der Durchfuhr, der Bereitstellung, der Herstellung, der Wartung oder
 der Verwendung von Gütern nach Absatz 1 sind verboten.
-3
+3 Es ist verboten, für die iranische Regierung, für öffentliche Einrichtungen, Unter-
 
-Es ist verboten, für die iranische Regierung, für öffentliche Einrichtungen, Unternehmen und Agenturen Irans sowie für Personen oder Organisationen, die in deren
+nehmen und Agenturen Irans sowie für Personen oder Organisationen, die in deren
 Namen oder auf deren Anweisung handeln, Dienstleistungen zur Überwachung oder
 zum Abhören des Telefonverkehrs oder des Internets zu erbringen.
-
 4 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnah-
 
 men von den Verboten nach den Absätzen 1 und 2 bewilligen, sofern die betroffenen
@@ -708,8 +707,7 @@ Massnahmen gegenüber der Islamischen Republik Iran. V
 
 c.
 
-natürliche oder juristische Personen oder Organisationen, die im Namen
-oder auf Anweisung einer in Buchstabe a oder b genannten juristischen Person oder Organisation handeln;
+natürliche oder juristische Personen oder Organisationen, die im Namen oder auf Anweisung einer in Buchstabe a oder b genannten juristischen Person oder Organisation handeln;
 
 d.
 
@@ -935,7 +933,6 @@ Anhang 138
 
 Güter, Technologie und Software, die unter die Verbote nach
 den Artikeln 2 und 3 fallen
-
 A. Güter, Technologie und Software
 1.
 
@@ -973,6 +970,8 @@ nicht in Nummer 0A001 erfasst, wie folgt:
 
 1. Plomben;
 2. innenliegende Bestandteile;
+3. Ausrüstung für das Verschliessen sowie für das
+Prüfen und Messen der Verschlüsse.
 38
 39
 
@@ -998,8 +997,6 @@ Aussenhandel
 Referenznummer
 in Anhang 2 GKV
 
-3. Ausrüstung für das Verschliessen sowie für das
-Prüfen und Messen der Verschlüsse.
 II.A0.006 Nukleare Nachweissysteme zum Nachweis, zur Identifi- 0A001j
 zierung und zur Quantifizierung radioaktiver
 1A004c
@@ -1043,9 +1040,15 @@ Faltenbalggedichtete Schraubenkompressoren und faltenbalggedichtete Schraubenvak
 II.A0.012 Abgeschirmte Gehäuse für den Umgang mit, die Aufbewahrung oder die Handhabung von radioaktiven
 Stoffen (Heisse Zellen).
 
-16
-
 0B006
+
+II.A0.013 «Natürliches Uran», «abgereichertes Uran» oder
+Thorium als Metall, Legierung, chemische Verbindung
+oder Konzentrat sowie jedes andere Material, das einen
+
+0C001
+
+16
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
@@ -1059,14 +1062,8 @@ in Anhang 2 GKV
 
 Beschreibung
 
-II.A0.013 «Natürliches Uran», «abgereichertes Uran» oder
-Thorium als Metall, Legierung, chemische Verbindung
-oder Konzentrat sowie jedes andere Material, das einen
 oder mehrere der vorstehend genannten Stoffe enthält,
 soweit nicht in Nummer 0C001 erfasst.
-
-0C001
-
 II.A0.014 Detonationskammern mit einer Absorptions-Kapazität von
 über 2,5 kg TNT-Äquivalent.
 A1. Werkstoffe, Chemikalien, «Mikroorganismen» und «Toxine»
@@ -1097,6 +1094,18 @@ b) mit einer Zugfestigkeit grösser/gleich 415 MPa bei
 298 K (25 °C).
 II.A1.008 Magnetische Metalle aller Typen und in jeder Form mit 1C003a
 einer Anfangsrelativpermeabilität (initial relative permeability) grösser/gleich 120 000 und einer Dicke grösser/gleich 0,05 mm und kleiner/gleich 0,1 mm.
+II.A1.009 «Faser- oder fadenförmige Materialien» oder Prepegs wie 1C010a
+folgt:
+1C010b
+ANMERKUNG: SIEHE AUCH ZIFFER II.A1.1019.a.
+
+1C210a
+
+a) «faser- oder fadenförmige Materialien» aus
+Kohlenstoff oder Aramid mit einer der folgenden
+Eigenschaften:
+
+1C210b
 
 17
 
@@ -1105,42 +1114,30 @@ einer Anfangsrelativpermeabilität (initial relative permeability) grösser/glei
 Nummer
 der EU
 
-Beschreibung
-
 Aussenhandel
+
+Beschreibung
 
 Referenznummer
 in Anhang 2 GKV
 
-II.A1.009 «Faser- oder fadenförmige Materialien» oder Prepegs wie 1C010a
-folgt:
-1C010b
-ANMERKUNG: SIEHE AUCH ZIFFER II.A1.1019.a.
-
-1C210a
-a) «faser- oder fadenförmige Materialien» aus
-1C210b
-Kohlenstoff oder Aramid mit einer der folgenden
-Eigenschaften:
 1. «spezifischer Modul» grösser als 10 × 106 m; oder
 2. «spezifische Zugfestigkeit» grösser als 17 × 104 m;
 b) «faser- oder fadenförmige Materialien» aus Glas mit
 einer der folgenden Eigenschaften:
-1. «spezifischer Modul» grösser als 3,18 × 106 m,
-oder
+1. «spezifischer Modul» grösser als 3,18 × 106 m, oder
 2. «spezifische Zugfestigkeit» grösser als 76,2 × 103
 m;
 c) mit warmaushärtendem Harz imprägnierte endlose
-«Garne», «Faserbündel» (rovings), «Seile» oder «Bänder» mit einer Breite kleiner/gleich 15 mm (wenn
-Prepregs) aus «faser- oder fadenförmigen
+«Garne», «Faserbündel» (rovings), «Seile» oder «Bänder» mit einer Breite kleiner/gleich 15 mm (wenn Prepregs) aus «faser- oder fadenförmigen
 Materialien» aus Glas, soweit nicht in Unternummer
 II.A1.010.a oder II.A1.010.b erfasst.
 Anmerkung: Diese Nummer erfasst nicht «faser- oder
 fadenförmige Materialien», erfasst in den Unternummern
 1C010a, 1C010b, 1C210a und 1C210b.
-II.A1.010 Harzimprägnierte oder pechimprägnierte Fasern
-(Prepregs), metall- oder kohlenstoffbeschichtete Fasern
-(Preforms) oder «Kohlenstofffaser-Preforms» wie folgt:
+1C010e
+II.A1.010 Harzimprägnierte oder pechimprägnierte Fasern (Prepregs), metall- oder kohlenstoffbeschichtete Fasern (Pre- 1C210
+forms) oder «Kohlenstofffaser-Preforms» wie folgt:
 a) hergestellt aus in Nummer II.A1.009 erfassten «faseroder fadenförmigen Materialien»;
 b) kohlenstoffbeschichtete «faser- oder fadenförmige
 Materialien» in Epoxidharz-«Matrix» (prepregs),
@@ -1153,10 +1150,11 @@ oder 1C010c, die mit Phenol- oder Epoxydharzen imprägniert sind, mit einer Glas
 kleiner als 433 K (160 °C) und deren Aushärtungstemperatur kleiner als die Glasübergangstemperatur ist.
 Anmerkung: Diese Nummer erfasst nicht «faser- oder
 fadenförmige Materialien», erfasst in Unternummer
-18
+1C010e.
+II.A1.011 Verstärkte Siliziumkarbid-Keramik-Verbundwerkstoffe, 1C107
+geeignet für Bugspitzen, Wiedereintrittskörper, Strahlruder, verwendbar für «Flugkörper», soweit nicht in Nummer 1C107 erfasst.
 
-1C010e
-1C210
+18
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
@@ -1170,9 +1168,6 @@ in Anhang 2 GKV
 
 Beschreibung
 
-1C010e.
-II.A1.011 Verstärkte Siliziumkarbid-Keramik-Verbundwerkstoffe, 1C107
-geeignet für Bugspitzen, Wiedereintrittskörper, Strahlruder, verwendbar für «Flugkörper», soweit nicht in Nummer 1C107 erfasst.
 II.A1.012 Martensitaushärtender Stahl (maraging steel), soweit
 1C216
 nicht in den Nummern 1C116 oder 1C216 erfasst, ‹geeignet für› eine erreichbare Zugfestigkeit grösser/gleich 2050
@@ -1203,22 +1198,26 @@ Eisenlegierungen, die im Allgemeinen gekennzeichnet
 sind durch einen hohen Nickel- und sehr geringen Kohlenstoffgehalt sowie die Verwendung von Substitutions- oder
 Ausscheidungselementen zur Festigkeitssteigerung und
 Ausscheidungshärtung der Legierung.
-
-19
+II.A1.017 Metall, Metallpulver und -material wie folgt:
+a) Wolfram und Wolframlegierungen, soweit nicht nach
+Nummer 1C117 verboten, in Form einheitlich kugelförmiger oder staubförmiger Partikel mit einer Partikelgrösse kleiner/gleich 500 μm und einem Gehalt an
+Wolfram von grösser/gleich 97 Gew.-%;
+b) Molybdän und Molybdänlegierungen, soweit nicht
+nach Nummer 1C117 verboten, in Form einheitlich ku19
 
 946.231.143.6
 
 Nummer
 der EU
 
+Aussenhandel
+
 Beschreibung
 
-II.A1.017 Metall, Metallpulver und -material wie folgt:
-a) Wolfram und Wolframlegierungen, soweit nicht nach
-Nummer 1C117 verboten, in Form einheitlich kugelförmiger oder staubförmiger Partikel mit einer Partikelgrösse kleiner/gleich 500 μm und einem Gehalt an
-Wolfram von grösser/gleich 97 Gew.-%;
-b) Molybdän und Molybdänlegierungen, soweit nicht
-nach Nummer 1C117 verboten, in Form einheitlich kugelförmiger oder staubförmiger Partikel mit einer Partikelgrösse kleiner/gleich 500 μm und einem Gehalt an
+Referenznummer
+in Anhang 2 GKV
+
+gelförmiger oder staubförmiger Partikel mit einer Partikelgrösse kleiner/gleich 500 μm und einem Gehalt an
 Molybdän von grösser/gleich 97 Gew.-%;
 c) Wolframmaterialien in fester Form, soweit nicht nach
 den Nummern 1C226 oder II.A1.013 verboten, mit einer Materialzusammensetzung wie folgt:
@@ -1245,13 +1244,16 @@ b) mit warmaushärtendem Harz imprägnierte endlose
 Kohlenstoff;
 c) endlose «Garne», «Faserbündel» (rovings), «Seile»
 oder «Bänder» aus Polyacrylnitril (PAN).
-
+A2. Werkstoffbearbeitung
+II.A2.001 Vibrationsprüfsysteme, Ausrüstung und Bestandteile
+hierfür, soweit nicht in Nummer 2B116 erfasst:
+a) Vibrationsprüfsysteme mit Rückkopplungs- oder
+Closed-Loop-Technik mit integrierter digitaler Steuerung, geeignet für Vibrationsbeanspruchungen des
+Prüflings mit einer Beschleunigung grösser/gleich 0,1 g
+rms zwischen 0,1 Hz und 2 kHz und bei Übertragungskräften grösser/gleich 50 kN, gemessen am ‹Prüftisch›;
 20
 
-Aussenhandel
-
-Referenznummer
-in Anhang 2 GKV
+2B116
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
@@ -1265,16 +1267,6 @@ in Anhang 2 GKV
 
 Beschreibung
 
-A2. Werkstoffbearbeitung
-II.A2.001 Vibrationsprüfsysteme, Ausrüstung und Bestandteile
-hierfür, soweit nicht in Nummer 2B116 erfasst:
-
-2B116
-
-a) Vibrationsprüfsysteme mit Rückkopplungs- oder
-Closed-Loop-Technik mit integrierter digitaler Steuerung, geeignet für Vibrationsbeanspruchungen des
-Prüflings mit einer Beschleunigung grösser/gleich 0,1 g
-rms zwischen 0,1 Hz und 2 kHz und bei Übertragungskräften grösser/gleich 50 kN, gemessen am ‹Prüftisch›;
 b) digitale Steuerungen in Verbindung mit besonders für
 Vibrationsprüfung entwickelter «Software», mit einer
 Echtzeit-Bandbreite grösser/gleich 5 kHz und konstruiert zum Einsatz in den in Unternummer a erfassten
@@ -1300,24 +1292,9 @@ ISO 230/2 (1988) (1) oder entsprechenden nationalen
 Normen entlang einer Linearachse;
 Anmerkung: Diese Nummer erfasst nicht Werkzeugmaschinen für Schleifbearbeitung, erfasst in den Unternummern 2B201b und 2B001c.
 b) Bestandteile und Steuerungen, besonders konstruiert
-für Werkzeugmaschinen, erfasst in Nummer 2B001
-oder 2B201 oder in Unternummer a.
-21
-
-946.231.143.6
-
-Nummer
-der EU
-
-Beschreibung
-
+für Werkzeugmaschinen, erfasst in Nummer 2B001 oder 2B201 oder in Unternummer a.
 II.A2.003 Auswuchtmaschinen und zugehörige Ausrüstung wie
 folgt:
-
-Aussenhandel
-
-Referenznummer
-in Anhang 2 GKV
 
 2B119
 
@@ -1326,6 +1303,21 @@ zahnmedizinische oder andere medizinische Ausrüstung, mit allen folgenden Eigen
 1. nicht geeignet zum Auswuchten von Rotoren/ Baugruppen mit einer Masse grösser als 3 kg,
 2. geeignet zum Auswuchten von Rotoren/Baugruppen
 bei Drehzahlen grösser als 12 500 U/min,
+
+21
+
+946.231.143.6
+
+Nummer
+der EU
+
+Aussenhandel
+
+Beschreibung
+
+Referenznummer
+in Anhang 2 GKV
+
 3. geeignet zur Korrektur von Unwuchten in zwei oder
 mehr Ebenen, und
 4. geeignet zum Auswuchten bis zu einer spezifischen
@@ -1344,16 +1336,26 @@ b) Eignung zur Überbrückung der Wand einer Heissen
 Zelle mit einer Dicke grösser/gleich 0,3 m (Über-dieWand-Modifikation).
 II.A2.006 Öfen, geeignet für Betriebstemperaturen grösser als
 400 °C, wie folgt:
+
+2B226
+2B227
+
 a) Oxydationsöfen;
 b) Mit kontrollierter Atmosphäre betriebene Wärmebehandlungsöfen.
 Anmerkung: Diese Nummer erfasst nicht Tunnelöfen mit
 Rollenbahn oder Wagen, Tunnelöfen mit Förderband,
 Durchschuböfen oder Herdwagenöfen, die für die Herstellung von Glas, Tischgeschirr aus Keramik oder Strukturkeramik konstruiert wurden.
+II.A2.007 «Druckmessgeräte», soweit nicht in Nummer 2B230
+erfasst, geeignet zum Messen von Absolutdrücken im
+Bereich von 0 bis 200 kPa, mit beiden folgenden Eigenschaften:
+a) Drucksensoren, hergestellt aus oder geschützt durch
+«Uranhexafluorid (UF 6 )-resistente Werkstoffe»; und
+b) mit einer der folgenden Eigenschaften:
+1. Messbereich kleiner als 200 kPa und «Messgenauigkeit» kleiner (besser) als ± 1 % vom Skalenendwert, oder
 
 22
 
-2B226
-2B227
+2B230
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
@@ -1367,16 +1369,6 @@ in Anhang 2 GKV
 
 Beschreibung
 
-II.A2.007 «Druckmessgeräte», soweit nicht in Nummer 2B230
-erfasst, geeignet zum Messen von Absolutdrücken im
-Bereich von 0 bis 200 kPa, mit beiden folgenden Eigenschaften:
-
-2B230
-
-a) Drucksensoren, hergestellt aus oder geschützt durch
-«Uranhexafluorid (UF 6 )-resistente Werkstoffe»; und
-b) mit einer der folgenden Eigenschaften:
-1. Messbereich kleiner als 200 kPa und «Messgenauigkeit» kleiner (besser) als ± 1 % vom Skalenendwert, oder
 2. Messbereich grösser/gleich 200 kPa und «Messgenauigkeit» kleiner (besser) als 2 kPa.
 II.A2.011 Zentrifugalseparatoren, geeignet zur kontinuierlichen
 Trennung ohne Aerosolfreisetzung und hergestellt aus
@@ -1404,21 +1396,6 @@ Bestandteile hierfür.
 Technische Anmerkung: Im Sinne von Nummer II.A2.013
 werden Maschinen mit kombinierter Drück- und
 Fliessdrückfunktion als Fliessdrückmaschinen betrachtet.
-
-23
-
-946.231.143.6
-
-Nummer
-der EU
-
-Beschreibung
-
-Aussenhandel
-
-Referenznummer
-in Anhang 2 GKV
-
 II.A2.014 Flüssig-flüssig-Kontakt-Ausrüstung (Mischer-Abscheider, 2B350e
 Pulsationskolonnen und Zentrifugalextraktoren) und
 Flüssigkeitsverteiler, Dampfverteiler oder Flüssigkeitssammler, konstruiert für solche Ausrüstung, bei denen
@@ -1429,6 +1406,20 @@ a) hergestellt aus einem der folgenden Materialien:
 1. Legierungen mit mehr als 25 Gew.-% Nickel und
 20 Gew.-% Chrom;
 2. Fluorpolymeren;
+23
+
+946.231.143.6
+
+Nummer
+der EU
+
+Aussenhandel
+
+Beschreibung
+
+Referenznummer
+in Anhang 2 GKV
+
 3. Glas oder Email;
 4. Grafit oder ‹Carbon-Grafit›;
 5. Nickel oder Nickel-Legierungen mit mehr als 40
@@ -1455,6 +1446,16 @@ a) hergestellt aus einem der folgenden Systeme:
 4. Grafit oder ‹Carbon-Grafit›
 5. Nickel oder Nickel-Legierungen mit mehr als
 40 Gew.-% Nickel;
+6. Tantal oder Tantallegierungen;
+7. Titan oder Titanlegierungen;
+8. Zirkonium oder Zirkoniumlegierungen;
+9. Siliziumkarbid; oder
+10.Titankarbid; oder
+b) aus Edelstahl und einem oder mehreren in II.A2.015.a
+erfassten Materialien.
+Anmerkung: Diese Nummer erfasst nicht Fahrzeugkühler.
+Technische Anmerkung: Die für Dichtungen und Verschlüsse und weitere Verschlussfunktionen verwendeten
+Materialien bestimmen nicht den Kontrollstatus des Wärmetauschers.
 24
 
 2B350d
@@ -1471,16 +1472,6 @@ in Anhang 2 GKV
 
 Beschreibung
 
-6. Tantal oder Tantallegierungen;
-7. Titan oder Titanlegierungen;
-8. Zirkonium oder Zirkoniumlegierungen;
-9. Siliziumkarbid; oder
-10.Titankarbid; oder
-b) aus Edelstahl und einem oder mehreren in II.A2.015.a
-erfassten Materialien.
-Anmerkung: Diese Nummer erfasst nicht Fahrzeugkühler.
-Technische Anmerkung: Die für Dichtungen und Verschlüsse und weitere Verschlussfunktionen verwendeten
-Materialien bestimmen nicht den Kontrollstatus des Wärmetauschers.
 II.A2.016 Pumpen mit Mehrfachdichtung und dichtungslose Pum- 2B350i
 pen, soweit nicht in Unternummer 2B350i erfasst, geeignet für korrodierende Flüssigkeiten, mit einer vom Hersteller angegebenen maximalen Förderleistung grösser als
 0,6 m3 /h oder Vakuumpumpen mit einer vom Hersteller
@@ -1506,6 +1497,18 @@ a) hergestellt aus einem der folgenden Systeme:
 10. Zirkonium oder Zirkoniumlegierungen;
 11. Niob (Columbium) oder Niob-Legierungen; oder
 12. Aluminiumlegierungen; oder
+b) aus Edelstahl und einem oder mehreren in II.A2.016.a.
+erfassten Materialien.
+Technische Anmerkung: Die für Dichtungen und Verschlüsse und weitere Verschlussfunktionen verwendeten
+Materialien bestimmen nicht den Kontrollstatus der Pumpe.
+A3. Allgemeine Elektronik
+II.A3.001 Hochspannungs-Gleichstromversorgungsgeräte mit
+beiden folgenden Eigenschaften:
+
+3A227
+
+a) Erzeugung von 10 kV oder mehr im Dauerbetrieb über
+einen Zeitraum von acht Stunden mit einer Ausgangsleistung grösser/gleich 5 kW, auch mit sweeping, und
 
 25
 
@@ -1521,18 +1524,6 @@ Aussenhandel
 Referenznummer
 in Anhang 2 GKV
 
-b) aus Edelstahl und einem oder mehreren in II.A2.016.a.
-erfassten Materialien.
-Technische Anmerkung: Die für Dichtungen und Verschlüsse und weitere Verschlussfunktionen verwendeten
-Materialien bestimmen nicht den Kontrollstatus der Pumpe.
-A3. Allgemeine Elektronik
-II.A3.001 Hochspannungs-Gleichstromversorgungsgeräte mit
-beiden folgenden Eigenschaften:
-
-3A227
-
-a) Erzeugung von 10 kV oder mehr im Dauerbetrieb über
-einen Zeitraum von acht Stunden mit einer Ausgangsleistung grösser/gleich 5 kW, auch mit sweeping, und
 b) Strom- oder Spannungsregelung kleiner (besser) als
 0,1 % über einen Zeitraum von vier Stunden
 Anmerkung: Diese Nummer erfasst nicht Stromversorgungsgeräte, erfasst in Unternummer 0B001j5 und Nummer 3A227.
@@ -1554,6 +1545,15 @@ Stahl oder Molybdän, damit ausgekleidet oder plattiert, und mit einer Kühlfall
 °C) oder weniger kühlen kann, oder
 2. mit einer Quellenkammer, hergestellt aus «Uranhexafluorid (UF6 )-resistenten Werkstoffen»,
 damit ausgekleidet oder plattiert;
+f) Massenspektrometer, ausgestattet mit einer Mikrofluorierungs-Ionenquelle, konstruiert für Aktinide oder Aktinidenfluoride.
+II.A3.003 Frequenzumwandler oder Generatoren, die nicht nach
+Nummer 0B001 oder 3A225 verboten sind, mit allen
+folgenden Eigenschaften sowie besonders konstruierte
+Bestandteile und entworfene Software hierfür:
+a) Mehrphasenausgang mit einer Leistung grösser/gleich
+40 W;
+b) für den Betrieb im Frequenzbereich von 600 Hz bis
+2000 Hz; und
 
 26
 
@@ -1569,15 +1569,6 @@ in Anhang 2 GKV
 
 Beschreibung
 
-f) Massenspektrometer, ausgestattet mit einer Mikrofluorierungs-Ionenquelle, konstruiert für Aktinide oder Aktinidenfluoride.
-II.A3.003 Frequenzumwandler oder Generatoren, die nicht nach
-Nummer 0B001 oder 3A225 verboten sind, mit allen
-folgenden Eigenschaften sowie besonders konstruierte
-Bestandteile und entworfene Software hierfür:
-a) Mehrphasenausgang mit einer Leistung grösser/gleich
-40 W;
-b) für den Betrieb im Frequenzbereich von 600 Hz bis
-2000 Hz; und
 c) Frequenzstabilisierung besser (kleiner) als 0,1 %.
 Technische Anmerkung: Frequenzumwandler im Sinne
 von Nummer II.A3.003 werden auch als Konverter oder
@@ -1610,22 +1601,7 @@ II.A6.004 Argonionen-«Laser» mit einer mittleren Ausgangsleistung grösser/gle
 
 Anmerkung: Diese Nummer erfasst nicht Argonionen«Laser», erfasst in Unternummer 0B001g5, Nummer
 6A005 und Unternummer 6A205a.
-
-27
-
-946.231.143.6
-
-Nummer
-der EU
-
-Beschreibung
-
 II.A6.005 Halbleiter-«Laser» und Bestandteile hierfür wie folgt:
-
-Aussenhandel
-
-Referenznummer
-in Anhang 2 GKV
 
 6A005b
 
@@ -1639,6 +1615,20 @@ Anmerkungen:
 Unternummern 0B001g5, 0B001h6 und 6A005b.
 3. Diese Nummer erfasst nicht «Laser»-Dioden mit einer
 Wellenlänge im Bereich 1200 nm–2000 nm.
+27
+
+946.231.143.6
+
+Nummer
+der EU
+
+Beschreibung
+
+Aussenhandel
+
+Referenznummer
+in Anhang 2 GKV
+
 6A005b
 II.A6.006 Abstimmbare Halbleiter-«Laser» und abstimmbare
 Halbleiter-«Laser»-Arrays mit einer Wellenlänge grösser/
@@ -1662,12 +1652,26 @@ Anmerkung: Diese Nummer erfasst nicht Titan-Saphirund Alexandrit-Laser, erfasst 
 II.A6.008 Neodym-dotierte (andere als Glas-)«Laser» mit einer
 Ausgangswellenlänge grösser als 1000 nm und kleiner/gleich 1100 nm und einer Ausgangsenergie je Puls
 grösser als 10 J.
+
+6A005c2
+
 Anmerkung: Diese Nummer erfasst nicht Neodym-dotierte
 (andere als Glas- ) «Laser», erfasst in Unternummer
 6A005c2b.
-28
+II.A6.009 Akustooptische Bestandteile wie folgt:
 
-6A005c2
+6A203b4c
+
+a) Aufnahmeröhren und Halbleiter-Bildsensoren, die eine
+Bildwiederholungsfrequenz grösser/gleich 1 kHz erlauben;
+b) die Bildwiederholungsfrequenz bestimmendes Zubehör;
+c) Pockels-Zellen.
+II.A6.010 Strahlungsfeste Kameras oder Linsen hierfür, soweit
+6A203c
+nicht in Unternummer 6A203c erfasst, besonders konstruiert oder ausgelegt als unempfindlich gegen Strahlungsbelastungen grösser als 50 × 103 Gy (Silizium)
+(5 × 106 Rad (Silizium)) ohne betriebsbedingten Qualitätsverlust.
+
+28
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
@@ -1680,20 +1684,6 @@ Referenznummer
 in Anhang 2 GKV
 
 Beschreibung
-
-II.A6.009 Akustooptische Bestandteile wie folgt:
-
-6A203b4c
-
-a) Aufnahmeröhren und Halbleiter-Bildsensoren, die eine
-Bildwiederholungsfrequenz grösser/gleich 1 kHz erlauben;
-b) die Bildwiederholungsfrequenz bestimmendes Zubehör;
-c) Pockels-Zellen.
-II.A6.010 Strahlungsfeste Kameras oder Linsen hierfür, soweit
-nicht in Unternummer 6A203c erfasst, besonders konstruiert oder ausgelegt als unempfindlich gegen Strahlungsbelastungen grösser als 50 × 103 Gy (Silizium)
-(5 × 106 Rad (Silizium)) ohne betriebsbedingten Qualitätsverlust.
-
-6A203c
 
 Technische Anmerkung: Der Ausdruck Gy (Silizium)
 bezieht sich auf die in Joule pro Kilogramm ausgedrückte
@@ -1723,20 +1713,6 @@ Eigenschaften:
 kleiner/gleich 11 000 nm,
 2. einer Pulsfrequenz grösser als 250 Hz,
 3. einer mittleren Ausgangsleistung grösser als 100 W
-29
-
-946.231.143.6
-
-Nummer
-der EU
-
-Aussenhandel
-
-Beschreibung
-
-Referenznummer
-in Anhang 2 GKV
-
 und kleiner/gleich 500 W und
 4. einer Pulsdauer kleiner als 200 ns.
 Anmerkung: Diese Nummer erfasst nicht gepulste CO2 Laserverstärker und -Oszillatoren, erfasst in den Unternummern 6A205d, 0B001h6 und 6A005d.
@@ -1747,6 +1723,20 @@ kleiner/gleich 600 nm; und
 II.A6.014 Gepulste CO-‹Laser› mit allen folgenden Eigenschaften:
 1. einer Betriebswellenlänge grösser/gleich 5000 nm und
 kleiner/gleich 6000 nm;
+29
+
+946.231.143.6
+
+Nummer
+der EU
+
+Beschreibung
+
+Aussenhandel
+
+Referenznummer
+in Anhang 2 GKV
+
 2. einer Pulsfrequenz grösser als 250 Hz;
 3. mittlere Ausgangsleistung grösser als 100 W; und
 4. einer Pulsdauer kleiner als 200 ns.
@@ -1766,6 +1756,16 @@ strapdown) und Trägheitsgeräte, konstruiert für Lageregelung, Lenkung oder St
 Eigenschaften und besonders konstruierte Bestandteile hierfür:
 1. Navigationsfehler (trägheitsfrei) kleiner (besser)/gleich 0,8 nautische Meilen/h «Circular Error Probable» (CEP) nach normaler Ausrichtung,
 oder
+2. spezifiziert zum Betrieb bei linearen Beschleunigungswerten grösser als 10 g;
+b) hybride Trägheitsnavigationssysteme mit einem integrierten weltweiten Satelliten-Navigationssystem
+(GNSS) oder «Datenbankgestützten Navigationssystem» («DBRN») zur Lageregelung, Lenkung oder
+Steuerung, nach normaler Ausrichtung, mit einer
+Positionsgenauigkeit des INS, nach Ausfall des
+GNSS oder des «DBRN» von bis zu vier Minuten
+Dauer, von kleiner (besser) als 10 m «Circular Error
+Probable» (CEP);
+c) Trägheitsgeräte für Azimut, Kurs oder Nordweisung
+mit einer der folgenden Eigenschaften und besonders konstruierte Bestandteile hierfür:
 30
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
@@ -1780,16 +1780,6 @@ in Anhang 2 GKV
 
 Beschreibung
 
-2. spezifiziert zum Betrieb bei linearen Beschleunigungswerten grösser als 10 g;
-b) hybride Trägheitsnavigationssysteme mit einem integrierten weltweiten Satelliten-Navigationssystem
-(GNSS) oder «Datenbankgestützten Navigationssystem» («DBRN») zur Lageregelung, Lenkung oder
-Steuerung, nach normaler Ausrichtung, mit einer
-Positionsgenauigkeit des INS, nach Ausfall des
-GNSS oder des «DBRN» von bis zu vier Minuten
-Dauer, von kleiner (besser) als 10 m «Circular Error
-Probable» (CEP);
-c) Trägheitsgeräte für Azimut, Kurs oder Nordweisung
-mit einer der folgenden Eigenschaften und besonders konstruierte Bestandteile hierfür:
 1. konstruiert für eine Azimut-, Kurs- oder Nordweisungsgenauigkeit kleiner (besser)/gleich 6
 Bogenminuten (rms) bei 45 Grad geografischer
 Breite, oder
@@ -1812,20 +1802,6 @@ Unternummern 1 und 2 beschriebenen Bedingungen.
 Technische Anmerkungen:
 1. Unternummer I.b bezieht sich auf Systeme, in denen
 ein INS und andere unabhängige Hilfsnavigationseinrichtungen in eine Einheit integriert sind, um eine
-31
-
-946.231.143.6
-
-Nummer
-der EU
-
-Aussenhandel
-
-Beschreibung
-
-Referenznummer
-in Anhang 2 GKV
-
 Leistungssteigerung zu erreichen.
 2. ‹Circular Error Probable› (CEP) bezeichnet innerhalb einer kreisförmigen Normalverteilung den
 Radius des Kreises, der 50 % der einzelnen durchgeführten Messungen enthält, oder den Radius des
@@ -1836,6 +1812,20 @@ die besonders konstruiert sind für zivile Überwachungszwecke und konstruiert f
 6
 Bogenminuten (rms) bei 45 Grad geografischer Breite,
 und besonders konstruierte Bestandteile hierfür.
+31
+
+946.231.143.6
+
+Nummer
+der EU
+
+Beschreibung
+
+Aussenhandel
+
+Referenznummer
+in Anhang 2 GKV
+
 III.Trägheitsgeräte oder sonstige Geräte, die in Nummer
 7A001 oder 7A101 erfasste Beschleunigungsmesser
 enthalten, sofern diese Beschleunigungsmesser für
@@ -1874,7 +1864,6 @@ Anhang 241
 
 Güter, Technologie und Software, die unter
 die Bewilligungspflicht nach Artikel 4 fallen
-
 A. Güter
 Nummer der
 EU
@@ -1912,6 +1901,7 @@ gebundenes Fluor enthalten;
 c) fluorierte Phosphazen-Elastomere, die mindestens
 30 Gew.-% gebundenes Fluor enthalten;
 d) Polychlortrifluorethylen (PCTFE, z.B. Kel-F ®);
+e) Fluorelastomere (z.B. Viton ®, Tecnoflon ®);
 41
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012
@@ -1931,7 +1921,6 @@ Aussenhandel
 Referenznummer
 in Anhang 2 GKV
 
-e) Fluorelastomere (z.B. Viton ®, Tecnoflon ®);
 f) Polytetrafluorethylen (PTFE).
 III.A1.004 Persönliche Ausrüstung für den Nachweis von Kernstrah- 1A004c
 lung, einschliesslich Personen-Dosimeter.
@@ -1947,11 +1936,9 @@ grösser/gleich 1 200 MPa bei 293K (20 °C); oder
 b) ‹Stickstoffstabilisierter Duplexstahl›.
 Anmerkung: Der Ausdruck Legierungen ‹geeignet für›
 erfasst Legierungen vor und nach einer Wärmebehandlung.
-Technische Anmerkung: ‹Stickstoffstabilisierter
-Duplexstahl› besitzt eine Zweiphasen-Mikrostruktur
-bestehend aus Körnern ferritischen und austenitischen
-Stahls unter Zusatz von Stickstoff zur Stabilisierung der
-Mikrostruktur.
+Technische Anmerkung: ‹Stickstoffstabilisierter Duplexstahl› besitzt eine Zweiphasen-Mikrostruktur bestehend
+aus Körnern ferritischen und austenitischen Stahls unter
+Zusatz von Stickstoff zur Stabilisierung der Mikrostruktur.
 III.A1.021 Kohlenstoff/Kohlenstoff-Verbundwerkstoffe.
 
 1A002b1
@@ -1971,7 +1958,7 @@ d) Natriumperchlorat
 e) Xylidin
 f) hydroxyterminiertes Polyther (HTPE)
 g) hydroxyterminiertes Caprolactonether (HTCE)
-
+Technische Anmerkung: Diese Nummer bezieht sich auf
 34
 
 1C111
@@ -1988,7 +1975,6 @@ in Anhang 2 GKV
 
 Beschreibung
 
-Technische Anmerkung: Diese Nummer bezieht sich auf
 den Reinstoff und jede Mischung, die zu mindestens 50 %
 aus den oben genannten Chemikalien besteht.
 III.A1.025 ‹Schmiermittel›, die als Hauptbestandteil eine der folgen- 1C006
@@ -2023,6 +2009,7 @@ sowie für solche Wärmetauscher oder Kondensatoren
 konstruierte Rohre, Platten, Coils oder Blöcke, bei denen
 die medienberührenden Flächen ganz aus einem der folgenden Werkstoffe bestehen:
 1. rostfreiem Stahl.
+
 Anmerkung 1: Für rostfreien Stahl mit mehr als
 25 Gew.-% Nickel und 20 Gew.-% Chrom siehe Nummer
 35
@@ -2066,10 +2053,9 @@ Senkelektroden;
 b) Funkenerodiermaschinen mit Drahtelektroden.
 Anmerkung: Funkenerodiermaschinen werden auch als
 Drahterodiermaschinen bezeichnet.
+
 III.A2.018 Rechnergesteuerte oder «numerisch gesteuerte» Koordi- 2B006a
-natenmessmaschinen (CMM) mit einer dreidimensionalen 2B206a
-(volumetrischen) Längenmessabweichung (MPPE) an
-einem Punkt innerhalb des Arbeitsbereiches der Maschine
+natenmessmaschinen (CMM) mit einer dreidimensionalen
 36
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
@@ -2084,6 +2070,9 @@ in Anhang 2 GKV
 
 Beschreibung
 
+(volumetrischen) Längenmessabweichung (MPPE) an
+2B206a
+einem Punkt innerhalb des Arbeitsbereiches der Maschine
 (d.h. innerhalb der Achslängen) kleiner (besser)/gleich
 (3 + L/1 000) μm (L ist die Messlänge in mm), geprüft
 nach ISO 10360-2 (2001), und hierfür konstruierte Messsonden.
@@ -2131,8 +2120,6 @@ medizinische Ausrüstung besonders konstruierte Luftfilter.
 A3. Allgemeine Elektronik
 III.A3.004 Spektrometer oder Diffraktometer, konstruiert für den
 indikativen Test oder die quantitative Analyse der Elementzusammensetzung von Metallen oder Legierungen
-ohne chemisches Aufschliessen des Materials
-
 37
 
 946.231.143.6
@@ -2142,13 +2129,14 @@ EU
 
 Beschreibung
 
-III.A3.005 ‹Frequenzumwandler›, Frequenzgeneratoren und drehzehlverzahlveränderliche elektrische Antriebe mit allen
-folgenden Eigenschaften:
-
 Aussenhandel
 
 Referenznummer
 in Anhang 2 GKV
+
+ohne chemisches Aufschliessen des Materials
+III.A3.005 ‹Frequenzumwandler›, Frequenzgeneratoren und drehzehlverzahlveränderliche elektrische Antriebe mit allen
+folgenden Eigenschaften:
 
 3A225
 0B001b13
@@ -2185,7 +2173,6 @@ Verwendung mit den in III.A6.013 a bis e erfassten
 Mikroskopen, für den Einsatz in der Werkstoffanalyse
 unter Verwendung folgender Techniken:
 1. Röntgenphotoelektronenspektroskopie (XPS);
-
 38
 
 6B
@@ -2248,15 +2235,29 @@ in Anhang 2 GKV
 III.B.001
 
 Technologie und Software, die für die Verwendung
-1B225
-der in Teil A (Güter) aufgeführten Güter erforderlich ist.
 
+1B225
 39
 
 946.231.143.6
 
+Nummer der
+EU
+
+Beschreibung
+
+der in Teil A (Güter) aufgeführten Güter erforderlich ist.
+
+40
+
 Aussenhandel
 
+Referenznummer
+in Anhang 2 GKV
+
+Massnahmen gegenüber der Islamischen Republik Iran. V
+
+946.231.143.6
 Anhang 3
 (Art. 5 Abs. 2, 3 und 4)
 
@@ -2311,17 +2312,17 @@ e) Pikrylchlorid;
 42
 43
 
-40
-
 SR 514.511
 SR 946.202.1. Anhang 3 GKV ist auf folgender Internetseite zu finden:
 www.seco.admin.ch (> Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte > Rechtliche Grundlagen/Güterlisten).
 
-Massnahmen gegenüber der Islamischen Republik Iran. V
-
-f)
+41
 
 946.231.143.6
+
+Aussenhandel
+
+f)
 
 2,4,6-Trinitrotoluol (TNT).
 
@@ -2386,21 +2387,20 @@ Fesselarmbänder. Nicht erfasst sind Handschellen, deren Gesamtlänge einschlies
 vom Aussenrand einer Schelle zum Aussenrand der anderen Schelle,
 zwischen 150 und 280 mm beträgt und die nicht verändert wurden,
 um körperliche Schmerzen oder Leiden zu verursachen.
-11.3
+11.3 Daumenschellen und Daumenschrauben, einschliesslich gezackter
+Daumenschellen.
 
 12
-
-Daumenschellen und Daumenschrauben, einschliesslich gezackter
-Daumenschellen.
 
 Tragbare Elektroschockgeräte, einschliesslich Elektroschock-Schlagstöcken,
 Elektroschock-Schilden, Elektroschockern (Paralyser) und ElektroschockPfeilwaffen, die eine Leerlaufspannung von mehr als 10 000 Volt haben und
 die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
-41
+
+42
+
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
-
-Aussenhandel
 
 Nicht erfasst sind einzelne Elektroschockgeräte, wenn diese zum
 persönlichen Schutz mitgeführt werden.
@@ -2429,17 +2429,17 @@ aufgeführten Güter.
 Spezifische Technologie zur Entwicklung, Herstellung oder Verwendung der
 in dieser Liste aufgeführten Güter.
 
-42
-
-Massnahmen gegenüber der Islamischen Republik Iran. V
+43
 
 946.231.143.6
+
+Aussenhandel
+
 Anhang 3a44
 (Art. 5a Abs. 1)
 
 Ausrüstungen, Technologie oder Software zu
 Überwachungszwecken
-
 Allgemeiner Hinweis
 Ungeachtet seines Inhalts gilt dieser Anhang nicht für:
 a)
@@ -2457,6 +2457,8 @@ Software, die allgemein zugänglich ist.
 «Ausrüstung, Technologie und Software» gemäss Artikel 5a umfasst Folgendes:
 
 A. Liste der Ausrüstungen
+
+44
 
 44
 
@@ -2488,11 +2490,9 @@ Sprechererkennungs- und Sprecherverarbeitungsausrüstung
 Eingefügt durch Ziff. II Abs. 3 der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012
 (AS 2012 3869).
 
-43
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
-
-Aussenhandel
 
 –
 
@@ -2531,8 +2531,10 @@ Sprachübermittlung über das Internet (VoIP)
 
 B. Software für die Entwicklung, Herstellung oder Verwendung der
 oben in Buchstabe A beschriebenen Ausrüstung
-
-45
+C. Technologie für die Entwicklung, Herstellung oder Verwendung der
+oben in Buchstabe A beschriebenen Ausrüstung
+Ausrüstung, Technologie und Software, die unter diese Kategorien fällt, ist nur
+insoweit Gegenstand des vorliegenden Anhangs, als sie von der allgemeinen Be45
 
 46
 
@@ -2549,8 +2551,6 @@ oben in Buchstabe A beschriebenen Ausrüstung
 56
 57
 58
-
-44
 
 IMSI: International Mobile Subscriber Identity. Eindeutiger Identifizierungscode für
 jedes Mobilfunkgerät, der fest in der SIM-Karte integriert ist und die Identifizierung der
@@ -2577,30 +2577,28 @@ DHCP: Dynamic Host Configuration Protocol
 SMTP: Simple Mail Transfer Protocol
 GTP: GPRS Tunneling Protocol
 
-Massnahmen gegenüber der Islamischen Republik Iran. V
-
-946.231.143.6
-
-C. Technologie für die Entwicklung, Herstellung oder Verwendung der
-oben in Buchstabe A beschriebenen Ausrüstung
-Ausrüstung, Technologie und Software, die unter diese Kategorien fällt, ist nur
-insoweit Gegenstand des vorliegenden Anhangs, als sie von der allgemeinen Beschreibung für «Systeme für das Abhören und die Überwachung des Internets, des
-Telefonverkehrs und der Satellitenkommunikation» erfasst wird.
-Für die Zwecke dieses Anhangs bezeichnet «Überwachung» die Erfassung, Extrahierung, Entschlüsselung, Aufzeichnung, Verarbeitung, Analyse und Archivierung
-von Gesprächsinhalten oder Netzdaten.
-
 45
 
 946.231.143.6
 
 Aussenhandel
 
+schreibung für «Systeme für das Abhören und die Überwachung des Internets, des
+Telefonverkehrs und der Satellitenkommunikation» erfasst wird.
+Für die Zwecke dieses Anhangs bezeichnet «Überwachung» die Erfassung, Extrahierung, Entschlüsselung, Aufzeichnung, Verarbeitung, Analyse und Archivierung
+von Gesprächsinhalten oder Netzdaten.
+
+46
+
+946.231.143.6
+
+Massnahmen gegenüber der Islamischen Republik Iran. V
+
 Anhang 459
 (Art. 6 Abs. 1 und 2)
 
 Güter, Technologie und Software der Öl-, Gas- und
 petrochemischen Industrie
-
 A. Exploration und Förderung von Erdöl und Erdgas
 1.A Ausrüstung
 1
@@ -2638,21 +2636,21 @@ von Erdöl und/oder Erdgas aus dem Bohrloch zu verhindern.
 b) Ein «Eruptionskreuz» ist ein Gerät, das in der Regel eingesetzt wird,
 um den Ausfluss der Flüssigkeiten aus dem Bohrloch nach dessen Fertigstellung und nach dem Beginn der Erdöl- und/oder Erdgasförderung
 zu kontrollieren.
+c) Für die Zwecke dieser Nummer bezieht sich «API- und ISOSpezifikationen» auf die Spezifikationen 6A, 16A, 17D und 11IW des
+American Petroleum Institute und/oder die ISO-Normen 10423 und
+13533 für Blowout-Preventer, Bohrlochkopf- und EruptionskreuzAusrüstung zur Verwendung in Erdöl- und/oder Erdgasbohrlöchern.
 
 59
-
-46
 
 Bereinigt gemäss Ziff. II Abs. 2 der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012
 (AS 2012 3869).
 
-Massnahmen gegenüber der Islamischen Republik Iran. V
+47
 
 946.231.143.6
 
-c) Für die Zwecke dieser Nummer bezieht sich «API- und ISOSpezifikationen» auf die Spezifikationen 6A, 16A, 17D und 11IW des
-American Petroleum Institute und/oder die ISO-Normen 10423 und
-13533 für Blowout-Preventer, Bohrlochkopf- und EruptionskreuzAusrüstung zur Verwendung in Erdöl- und/oder Erdgasbohrlöchern.
+Aussenhandel
+
 6
 
 Bohr- und Förderinseln für Erdöl und Erdgas.
@@ -2708,18 +2706,19 @@ oder nach der Bohrung oder den damit verbundenen Erstverarbeitungsanlagen entnom
 Ausrüstung, besonders konstruiert zur Erhebung und Auswertung von Daten
 über die physikalischen und mechanischen Bedingungen eines Erdölund/oder Erdgasbohrlochs und zur Bestimmung der Eigenschaften der
 Gesteins- und Lagerstättenformation.
-47
-
-946.231.143.6
-
-Aussenhandel
 
 1.C Materialien
 1
 
-Bohrschlamm, Additive für Bohrschlamm und deren Komponenten, besonders formuliert zur Stabilisierung von Erdöl- und Erdgasbohrlöchern während der Bohrung, zur Beförderung von Bohrklein zur Erdoberfläche sowie
-zur Schmierung und Kühlung der Bohrausrüstung im Bohrloch.
+48
 
+Bohrschlamm, Additive für Bohrschlamm und deren Komponenten, besonders formuliert zur Stabilisierung von Erdöl- und Erdgasbohrlöchern während der Bohrung, zur Beförderung von Bohrklein zur Erdoberfläche sowie
+
+Massnahmen gegenüber der Islamischen Republik Iran. V
+
+946.231.143.6
+
+zur Schmierung und Kühlung der Bohrausrüstung im Bohrloch.
 2
 
 Zemente und andere Werkstoffe nach «API- und ISO-Spezifikationen» zur
@@ -2760,23 +2759,23 @@ B. Raffination von Erdöl und Verflüssigung von Erdgas
 2.A Ausrüstung
 1
 
-48
-
 Wärmetauscher wie folgt und besonders konstruierte Bestandteile hierfür:
 a) Plattenwärmetauscher mit einem Verhältnis Oberfläche zu Volumen
 grösser als 500 m2/m3 , besonders konstruiert zur Vorkühlung von
 Erdgas;
-
-Massnahmen gegenüber der Islamischen Republik Iran. V
-
-946.231.143.6
-
 b) Spiralwärmetauscher, besonders konstruiert zur Verflüssigung oder
 Unterkühlung von Erdgas.
+
 2
 
 Kryopumpen zur Beförderung von Medien bei einer Temperatur unter
 –120 °C mit einer Förderkapazität von 500 m3/h sowie besonders konstruierte Bestandteile hierfür.
+
+49
+
+946.231.143.6
+
+Aussenhandel
 
 3
 
@@ -2839,18 +2838,18 @@ mit einer Förderleistung von 50 m3/h oder mehr sowie besonders konstruierte Bes
 
 Rohrleitungen mit einem Aussendurchmesser von 0,2 m oder mehr aus
 einem der folgenden Materialien:
-
-49
-
-946.231.143.6
-
-Aussenhandel
-
 a) Edelstahl mit einem Chromgehalt von 23 Gew.-% oder mehr;
 b) Edelstahl und Nickellegierungen mit einem «PREN»-Wert («PittingResistance-Equivalent Number») über 33.
 Technische Anmerkung: Der «PREN»-Wert («Pitting Resistance Equivalent
 Number») ist ein Messwert für die Widerstandsfähigkeit von Edelstählen
 und Nickellegierungen gegen Lochfrass und Spaltkorrosion. Die Widerstandsfähigkeit von Edelstählen und Nickellegierungen hängt hauptsächlich
+
+50
+
+Massnahmen gegenüber der Islamischen Republik Iran. V
+
+946.231.143.6
+
 von deren Zusammensetzung (in erster Linie Chrom, Molybdän und Stickstoff) ab. Die Formel zur Berechnung des PREN-Werts lautet:
 PRE = Cr + 3,3 % Mo + 30 % N
 14
@@ -2910,12 +2909,6 @@ N-Methylpyrrolidon (CAS 872-50-4), Sulfolan (CAS 126-33-0).
 Zeolithe, natürlichen oder synthetischen Ursprungs, besonders ausgelegt
 zum flüssigen katalytischen Cracken oder zur Reinigung und/oder Dehydratisierung von Gasen einschliesslich Erdgasen.
 
-50
-
-Massnahmen gegenüber der Islamischen Republik Iran. V
-
-946.231.143.6
-
 4
 
 Katalysatoren zum Cracken und Umwandeln von Kohlenwasserstoffen wie
@@ -2925,11 +2918,16 @@ Zeolith, besonders ausgelegt zum katalytischen Reformieren;
 b) Metallgemische (Platin in Kombination mit anderen Edelmetallen) auf
 Trägern aus Aluminiumoxid oder Zeolith, besonders ausgelegt zum
 katalytischen Reformieren;
+51
+
+946.231.143.6
+
+Aussenhandel
+
 c) Kobalt/Molybdän- und Nickel/Molybdän-Katalysatoren auf Trägern
 aus Aluminiumoxid oder Zeolith, besonders ausgelegt zum katalytischen Entschwefeln;
 d) Palladium-, Nickel-, Chrom- oder Wolfram-Katalysatoren auf Trägern
 aus Aluminiumoxid oder Zeolith, besonders ausgelegt zum katalytischen Hydrocracking.
-
 5
 
 Benzinzusätze, besonders formuliert zur Erhöhung der Oktanzahl von Benzin.
@@ -2979,12 +2977,6 @@ Technologie zum katalytischen Reformieren und zur Isomerisierung.
 6.3
 Technologie zum katalytischen und thermischen Cracken.
 
-51
-
-946.231.143.6
-
-Aussenhandel
-
 C. Petrochemische Industrie
 3.A Ausrüstung
 1
@@ -2992,6 +2984,13 @@ C. Petrochemische Industrie
 Reaktoren:
 a) besonders konstruiert zur Herstellung von Phosgen (CAS 506-77-4) und
 besonders konstruierte Bauteile hierfür,
+
+52
+
+Massnahmen gegenüber der Islamischen Republik Iran. V
+
+946.231.143.6
+
 b) für die Phosgenierung, besonders konstruiert zur Herstellung von HDI,
 TDI und MDI und besonders konstruierte Bauteile hierfür, mit Ausnahme
 von Sekundärreaktoren,
@@ -3002,7 +3001,6 @@ Sekundärreaktoren,
 e) besonders konstruiert zur Chlorinierung und Oxychlorinierung bei der
 Produktion von Vinylchlorid und besonders konstruierte Bauteile hierfür,
 mit Ausnahme von Sekundärreaktoren;
-
 2
 
 Dünnfilmverdampfer und Fallfilmverdampfer bestehend aus gegen heisse
@@ -3046,15 +3044,9 @@ hierfür entwickelte einschlägige Software.
 
 3.D Software
 1
-52
 
-Software, besonders entwickelt zur Entwicklung, Herstellung oder Verwen-
+Software, besonders entwickelt zur Entwicklung, Herstellung oder Verwendung von in 3.A genannter Ausrüstung;
 
-Massnahmen gegenüber der Islamischen Republik Iran. V
-
-946.231.143.6
-
-dung von in 3.A genannter Ausrüstung;
 2
 
 Software, besonders entwickelt zur Verwendung in Methanolanlagen.
@@ -3063,8 +3055,13 @@ Software, besonders entwickelt zur Verwendung in Methanolanlagen.
 1
 
 Technologie zur Entwicklung, Herstellung oder Verwendung von GTL(Gasto-Liquid)- oder GTP(Gas-to-petrochemicals)-Prozessen oder für GTL- oder
-GTP-Anlagen;
+53
 
+946.231.143.6
+
+Aussenhandel
+
+GTP-Anlagen;
 2
 
 Technologie zur Entwicklung, Herstellung oder «Verwendung» von Ausrüstung zur Herstellung von Ammoniak- und Methanolanlagen «unverzichtbar»
@@ -3078,12 +3075,11 @@ die «Entwicklung», «Herstellung» oder «Verwendung» von Gütern nötig ist.
 Das technische Wissen wird in der Form von «technischen Unterlagen» oder
 «technischer Unterstützung» verkörpert.
 
-53
+54
+
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
-
-Aussenhandel
-
 Anhang 4a60
 (Art. 6a Abs. 1)
 
@@ -3125,21 +3121,8 @@ Bituminöse Mischungen auf der Grundlage von Naturasphalt oderNaturbitumen, Bitu
 
 60
 
-54
-
 Eingefügt durch Ziff. II Abs. 3 der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012
 (AS 2012 3869).
-
-Massnahmen gegenüber der Islamischen Republik Iran. V
-
-946.231.143.6
-Anhang 4b61
-
-61
-
-Eingefügt durch Ziff. II Abs. 3 der V vom 4. Juli 2012 (AS 2012 3869). Aufgehoben
-durch Ziff. II Abs. 1 der V vom 29. Jan. 2014, mit Wirkung vom 30. Jan. 2014 bis zum
-12. Dez. 2014 (AS 2014 433 2609).
 
 55
 
@@ -3147,6 +3130,19 @@ durch Ziff. II Abs. 1 der V vom 29. Jan. 2014, mit Wirkung vom 30. Jan. 2014 bis
 
 Aussenhandel
 
+Anhang 4b61
+
+61
+
+56
+
+Eingefügt durch Ziff. II Abs. 3 der V vom 4. Juli 2012 (AS 2012 3869). Aufgehoben
+durch Ziff. II Abs. 1 der V vom 29. Jan. 2014, mit Wirkung vom 30. Jan. 2014 bis zum
+12. Dez. 2014 (AS 2014 433 2609).
+
+Massnahmen gegenüber der Islamischen Republik Iran. V
+
+946.231.143.6
 Anhang 4c62
 (Art. 6b Abs. 1)
 
@@ -3161,15 +3157,15 @@ Diamanten, auch bearbeitet, jedoch weder montiert noch gefasst
 
 62
 
-56
-
 Eingefügt durch Ziff. II Abs. 3 der V vom 4. Juli 2012 (AS 2012 3869). Fassung
 gemäss Ziff. II Abs. 2 der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum
 12. Dez. 2014 (AS 2014 433 2609).
 
-Massnahmen gegenüber der Islamischen Republik Iran. V
+57
 
 946.231.143.6
+
+Aussenhandel
 
 Anhang 563
 (Art. 10 Abs. 1, 18 Abs. 1 und 2 sowie 19 Bst. b)
@@ -3181,14 +3177,14 @@ Finanzsanktionen richten
 
 63
 
+58
+
 In der AS nicht veröffentlicht (siehe AS 2013 255 955). Der Inhalt des Anhangs kann
 beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
-57
+Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
-
-Aussenhandel
 
 Anhang 664
 (Art. 10 Abs. 1, 18 Abs. 1 und 3 sowie 19 Bst. b)
@@ -3200,15 +3196,17 @@ Finanzsanktionen richten
 
 64
 
-58
+In der AS nicht veröffentlicht (siehe AS 2013 255 955 2155 3285 5499, 2014 3055 3365).
+Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003
+Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft >
+Sanktionen/Embargos eingesehen werden.
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 955 2155 3285 5499, 2014 3055). Der
-Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern,
-bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
-
-Massnahmen gegenüber der Islamischen Republik Iran. V
+59
 
 946.231.143.6
+
+Aussenhandel
+
 Anhang 765
 (Art. 10 Abs. 1 und 19 Bst. b)
 
@@ -3217,15 +3215,9 @@ richten
 
 65
 
+60
+
 In der AS nicht veröffentlicht (siehe AS 2013 255). Der Inhalt des Anhangs kann beim
 SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
 www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
 werden.
-
-59
-
-946.231.143.6
-
-60
-
-Aussenhandel
