@@ -3,165 +3,134 @@ jurisdiction: "AI"
 number: "600.010"
 title: "Verordnung über das fakultative Finanzreferendum"
 lang: "de"
-version: "2003-06-23"
-source: "https://www.lexfind.ch/tolv/187435/de"
+version: "2014-10-20"
+source: "https://ai.clex.ch/api/de/texts_of_law/600.010/versions/1263/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/921"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-1
+600.010
 
-134
+Verordnung über das fakultative Finanzreferendum
 
-Verordnung
-über das fakultative Finanzreferendum
-vom 2. Juni 19691
+vom 20.10.2014 (Stand 20.10.2014)
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-in Ausführung von Art. 7ter Abs. 5 der Kantonsverfassung vom 24. Wintermonat
-1872,2
+
+gestützt auf Art. 7<sup>ter</sup> Abs. 5 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
-Art. 13
-Diese Verordnung regelt das fakultative Finanzreferendum in Angelegenheiten des
-Kantons.
 
-Geltungsbereich
+###### Art. 1 Grundsatz
 
-Art. 24
-Art. 35
-1
+<sup>1</sup> Diese Verordnung regelt in Ausführung zu Art. 7<sup>ter</sup> der Kantonsverfassung das fakultative Finanzreferendum in kantonalen Angelegenheiten.
 
-Dem fakultativen Finanzreferendum unterstehen die freien Beschlüsse des Grossen Rates, die zulasten des Kantons für den gleichen Gegenstand eine einmalige
-neue Ausgabe von wenigstens Fr. 250000.— oder während mindestens 5 Jahren
-wiederkehrende Leistungen von wenigstens Fr. 50000.— bewirken.
+###### Art. 2 Referendumshinweis und Veröffentlichung
 
-Fakultatives
-Finanzreferendum
+<sup>1</sup> Die Unterstellung unter das fakultative Referendum oder die Nichtunterstellung wegen Dringlichkeit ist im Grossratsbeschluss festzuhalten.
 
-2
+<sup>2</sup> Die dem fakultativen Referendum unterstehenden Grossratsbeschlüsse werden im kantonalen Publikationsorgan veröffentlicht.
 
-Der Ausschluss des Referendums bestimmt sich nach Art. 7ter Abs. 2 und 4 der
-Kantonsverfassung.
-Art. 46
-Die Unterstellung unter das fakultative Referendum oder die Nichtunterstellung wegen Dringlichkeit im Sinne von Art. 7ter Abs. 4 KV ist im betreffenden Grossratsbeschluss festzuhalten.
+###### Art. 3 Referendumsfrist
 
-1 Mit Revisionen vom 14. Juni 1976, 21. Juni 1993, 28. Oktober 1996 und 23. Juni 2003.
-2 Ingress abgeändert durch GrRB vom 23. Juni 2003.
-3 Neue Fassung durch GrRB vom 14. Juni 1976 und 28. Oktober 1996 (Inkrafttreten: 1. Januar 1997).
-4 Aufgehoben durch GrRB vom 23. Juni 2003.
-5 Abgeändert (Abs. 1) durch GrRB vom 14. Juni 1976 und 28. Oktober 1996 (Inkrafttreten: 1. Januar
-1997); abgeändert (Abs. 2) durch GrRB vom 23. Juni 2003.
-6 Abgeändert durch GrRB vom 23. Juni 2003.
+<sup>1</sup> Die Referendumsfrist von 30 Tagen wird durch die Veröffentlichung des Beschlusses im kantonalen Publikationsorgan ausgelöst.
 
-Referendumsklausel
+<sup>2</sup> Für den Beginn und das Ende der Referendumsfrist gilt das Gesetz über den Fristenlauf vom 24. April 1966.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+<sup>3</sup> Das Ende der Referendumsfrist ist in der Veröffentlichung festzuhalten.
 
-134
+###### Art. 4 Eindeutigkeit und Einheitlichkeit
 
-2
+<sup>1</sup> Das Referendumsbegehren muss eindeutig abgefasst sein und darf keine Bedingungen enthalten. Es darf sich nur auf einen einzigen dem fakultativen Referendum zugänglichen Beschluss des Grossen Rates beziehen und kann nicht mit einem Initiativbegehren verbunden werden.
 
-Art. 51
-Grundsatz
+###### Art. 5 Unterschriftenliste
 
-1
+<sup>1</sup> Die Liste, mit der Unterschriften für ein Referendum gesammelt werden, hat folgende Angaben zu enthalten:
 
-Zweihundert in Angelegenheiten des Kantons Stimmberechtigte können verlangen,
-dass ein dem fakultativen Referendum unterstellter Beschluss des Grossen Rates
-dem Landsgemeindeentscheid unterstellt wird.
-2
+- a) den Namen des Bezirks, in welchem die Unterzeichner stimmberechtigt sind;
+- b) das Begehren auf Herbeiführung eines Landsgemeindeentscheides;
+- c) die Bezeichnung des Beschlusses, gegen welchen sich das Referendum richtet;
+- d) den Hinweis: «Gemäss Art. 282 des Schweizerischen Strafgesetzbuches wird mit Gefängnis oder mit Busse bestraft, wer unbefugt an einem Referendums- oder Initiativbegehren teilnimmt oder wer das Ergebnis einer Unterschriftensammlung zur Ausübung des Referendums oder der Initiative fälscht, insbesondere durch Hinzufügen, Ändern, Weglassen oder Streichen von Unterschriften.»
 
-Die Standeskommission hat die dem fakultativen Referendum zugänglichen Grossratsbeschlüsse zu publizieren.
-Art. 6
-Referendumsfrist
+###### Art. 6 Eintrag in Unterschriftenliste
 
-Der Entscheid der Landsgemeinde ist innert einer Frist von 30 Tagen zu verlangen.
-Die Frist beginnt an dem Tage, nach welchem der bezügliche Erlass veröffentlicht
-worden ist.
-Art. 7
+<sup>1</sup> Name, Vorname, Geburtsdatum und Adresse müssen handschriftlich, vollständig und leserlich in einer Unterschriftenliste des richtigen Bezirks eingetragen werden. Wiederholungszeichen sind nur bei der Adresse erlaubt.
 
-Eindeutigkeit und
-Einheitlichkeit
+<sup>2</sup> Als Adresse sind Strasse und Hausnummer oder der Liegenschaftsnamen einzutragen, soweit dieser eine eindeutige Zuordnung erlaubt.
 
-1
+<sup>3</sup> Jeder Stimmberechtigte hat seinen Eintrag selber vorzunehmen und eigenhändig zu unterschreiben.
 
-Das Referendumsbegehren muss eindeutig abgefasst sein und darf keine Bedingungen enthalten. Es darf sich nur auf einen einzigen dem fakultativen Referendum
-zugänglichen Beschluss des Grossen Rates beziehen und kann nicht mit einem
-Initiativbegehren verbunden werden.
-2
+<sup>4</sup> Für schreibunfähige Stimmberechtigte kann eine andere stimmberechtigte Person im Unterschriftsfeld in Blockschrift ihren eigenen Namen samt dem Hinweis «im Auftrag» oder «i.A.» eintragen und dies unterschriftlich bestätigen.
 
-Ein Referendumsbegehren, das diesen Anforderungen nicht entspricht, ist nicht
-zustandegekommen.
-Art. 8
-Referendumsbogen oder
--karten
+<sup>5</sup> Das Referendumsbegehren darf nur einmal unterschrieben werden.
 
-Das Referendumsbegehren ist auf Bogen oder Karten zu stellen, die folgende Angaben enthalten:
-a) den Namen des Bezirks, in welchem die Unterzeichner stimmberechtigt sind;
-b) das Begehren auf Herbeiführung eines Landsgemeindeentscheides;
-c) die Bezeichnung des Beschlusses, gegen welchen sich das Referendum richtet;
-d) den Hinweis: «Gemäss Art. 282 des Schweizerischen Strafgesetzbuches wird
-mit Gefängnis oder mit Busse bestraft, wer unbefugt an einem Referendumsoder Initiativbegehren teilnimmt oder wer das Ergebnis einer Unterschriftensammlung zur Ausübung des Referendums oder der Initiative fälscht, insbesondere durch Hinzufügen, Ändern, Weglassen oder Streichen von Unterschriften.»
-Art. 9
+###### Art. 7 Einreichung
 
-Unterschriften
+<sup>1</sup> Die Unterschriftenlisten sind entweder postalisch oder persönlich bei der Ratskanzlei einzureichen.
 
-1
+<sup>2</sup> Die Ratskanzlei bestätigt den Eingang und vermerkt das Empfangsdatum und die Namen der Personen, welche die Listen eingereicht haben.
 
-Die Stimmberechtigten, die ein Referendumsbegehren stellen, müssen ihre Unterschrift selber, handschriftlich und leserlich anbringen. Es muss erkennbar sein, wer
-unterschrieben hat. Für Namen und Vornamen dürfen keine Wiederholungszeichen
-verwendet werden.
-1 Abgeändert (Abs. 1) durch GrRB vom 14. Juni 1976, 21. Juni 1993 und 28. Oktober 1996 (Inkrafttreten: 1. Januar 1997).
+<sup>3</sup> Ein eingereichtes Referendumsbegehren kann nicht zurückgezogen werden.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-3
+###### Art. 8 Bescheinigung
 
-134
+<sup>1</sup> Die Ratskanzlei prüft für jede Person, die das Referendumsbegehren unterschrieben hat, ob sie im Zeitpunkt der Einreichung der Unterschriftenliste im Stimmregister eingetragen war.
 
-2
+<sup>2</sup> Die Verweigerung der Bescheinigung wird mittels Angabe des nachfolgenden Buchstabens festgehalten:
 
-Die Stimmberechtigten dürfen das gleiche Referendumsbegehren nur einmal unterschreiben und nur auf Bogen oder Karten, die den Namen ihres Bezirkes tragen.
-Art. 101
-1
+- a) a = unleserlich;
+- b) b = nicht identifizierbar;
+- c) c = mehrfach unterschrieben;
+- d) d = nicht im Stimmregister;
+- e) e = eigenhändige Unterschrift fehlt;
+- f) f = falsches Geburtsdatum.
 
-Die Referendumsbogen und Karten sind spätestens drei Tage vor Ablauf der Referendumsfrist dem zuständigen Stimmregisterführer zur Beglaubigung einzureichen.
-Der Stimmregisterführer hat auf dem Bogen oder der Karte zu beglaubigen, dass
-das Stimmrecht der Unterzeichner in kantonalen Angelegenheiten im Zeitpunkt der
-Unterzeichnung bestand.
+<sup>3</sup> Die Ratskanzlei prüft, ob die weiteren Vorgaben für fakultative Referenden erfüllt sind.
 
-Beglaubigung
+<sup>4</sup> Sie hält das Ergebnis der Prüfung fest und unterbreitet es der Standeskommission.
 
-2
+###### Art. 9 Feststellung des Zustandekommens
 
-Das Stimmrecht darf nur beglaubigt werden, wenn die Voraussetzungen des Art. 8
-erfüllt sind.
-Art. 11
-Die Bogen und Karten mit den Referendumsbegehren sind innert der Referendumsfrist der Ratskanzlei einzureichen. Diese vermerkt den Zeitpunkt der Einreichung
-sowie die Namen der Einreichenden. Sie leitet die Unterlagen unverzüglich an die
-Standeskommission weiter.
+<sup>1</sup> Die Standeskommission stellt fest, ob das Referendum zustande gekommen ist.
 
-Einreichung des
-Begehrens
+<sup>2</sup> Nicht zustande gekommen ist das Referendum, wenn es
 
-Art. 12
-Nach Ablauf der Referendumsfrist stellt die Standeskommission fest, ob das fakultative Referendumsbegehren zustandegekommen ist. Als ungültig werden ausgeschieden:
-a) die Unterschriften von Unterzeichnern, deren Stimmrecht nicht oder zu Unrecht
-beglaubigt worden ist;
-b) die Unterschriften auf Bogen und Karten, die nach Ablauf der Referendumsfrist
-eingereicht worden sind.
+- a) nach Ablauf der Referendumsfrist eingereicht worden ist;
+- b) den Vorgaben für fakultative Referenden nicht entspricht;
+- c) die erforderliche Anzahl gültiger Unterschriften nicht erreicht.
 
-Feststellung des
-Zustandekommens
+<sup>3</sup> Ungültig sind Unterschriften, die nicht oder zu Unrecht bescheinigt worden sind, und solche auf Listen, die nach Ablauf der Referendumsfrist eingereicht worden sind.
 
-Art. 13
-Grossratsbeschlüsse, die dem fakultativen Referendum unterstehen, werden an
-dem Tag rechtsgültig, an welchem die Referendumsfrist unbenutzt verstrichen ist.
-Art. 14
-Ist ein fakultatives Referendum zustandegekommen, leitet die Standeskommission
-die Unterlagen an den Grossen Rat weiter.
-Art. 152
-Dieser Beschluss tritt nach Annahme durch den Grossen Rat in Kraft.
-1 Abgeändert (Abs. 1) durch GrRB vom 23. Juni 2003.
-2 Eingefügt durch GrRB vom 23. Juni 2003.
+<sup>4</sup> Der Entscheid der Standeskommission wird im amtlichen Publikationsorgan veröffentlicht.
 
-Inkrafttreten
+###### Art. 10 Vorlage an den Grossen Rat
+
+<sup>1</sup> Ist ein fakultatives Referendum zustande gekommen, leitet die Standeskommission die Unterlagen an den Grossen Rat weiter.
+
+###### Art. 11 Tätigung der Ausgabe
+
+<sup>1</sup> Ausgaben, die dem fakultativen Referendum unterstehen, dürfen erst getätigt werden, wenn die Referendumsfrist ungenutzt verstrichen ist, ein eingereichtes Referendum nicht zustande gekommen ist oder das Referendumsbegehren durch die Landsgemeinde abgelehnt wurde.
+
+<sup>2</sup> Der Grosse Rat kann in dringlichen Fällen mit mindestens einer Zweidrittelsmehrheit beschliessen, dass eine Ausgabe schon vorher ganz oder teilweise getätigt wird. Gegen diesen Beschluss ist kein Referendum möglich. Er lässt ein hängiges Referendum hinfällig werden.
+
+###### Art. 12 Änderung bestehenden Rechts
+
+<sup>1</sup> Die Verordnung über das fakultative Finanzreferendum vom 2. Juni 1969 wird aufgehoben.
+
+###### Art. 13 Inkrafttreten
+
+<sup>1</sup> Dieser Beschluss tritt mit Annahme durch den Grossen Rat in Kraft.
+
+cGS -
+
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 20.10.2014 | 20.10.2014 | Erlass | Erstfassung | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 20.10.2014 | 20.10.2014 | Erstfassung | - |
