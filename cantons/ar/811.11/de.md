@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.11"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.11/versions/582/show_as_json"
+version: "2014-10-21"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.11/versions/867/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1951"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesundheitsgesetz
 
-vom 11.12.2007 (Stand 01.01.2012)
+vom 11.12.2007 (Stand 21.10.2014)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -29,13 +29,11 @@ verordnet:
 
 <sup>2</sup> Vorbehalten bleiben die in anderen Verordnungen zum Gesundheitsgesetz umschriebenen Bereiche.[^3]
 
-###### Art. 2 Gesundheitsbericht[^4]
-
-<sup>1</sup> Der Regierungsrat erstellt alle zwei Jahre einen Zwischenbericht.
+###### Art. 2 \* …
 
 # (2.) II. Die Organe des Departements Gesundheit
 
-###### Art. 3 Gesundheitsrat[^5]
+###### Art. 3 Gesundheitsrat[^4]
 
 <sup>1</sup> Der Gesundheitsrat besorgt die Geschäfte, die ihm durch die Gesetzgebung oder durch Beschluss des Regierungsrates oder des Departements Gesundheit zugewiesen werden.
 
@@ -57,8 +55,8 @@ verordnet:
 
 <sup>1</sup> Das Amt für Lebensmittelkontrolle hat insbesondere folgende Aufgaben: Es
 
-- a) vollzieht das eidgenössische Lebensmittelgesetz[^6],
-- b) vollzieht die Bäderverordnung[^7].
+- a) vollzieht das eidgenössische Lebensmittelgesetz[^5],
+- b) vollzieht die Bäderverordnung[^6].
 
 <sup>2</sup> Es führt das Kantonale Lebensmittelinspektorat.
 
@@ -66,7 +64,7 @@ verordnet:
 
 <sup>1</sup> Das Amt für Soziale Einrichtungen hat insbesondere folgende Aufgaben: Es
 
-- a) vollzieht die eidgenössische und kantonale Gesetzgebung im Bereich der Sozialen Einrichtungen, insbesondere der Heime gemäss Heimverordnung[^8],
+- a) vollzieht die eidgenössische und kantonale Gesetzgebung im Bereich der Sozialen Einrichtungen, insbesondere der Heime gemäss Heimverordnung[^7],
 - b) \* …
 - c) entscheidet bei Beschwerden.
 
@@ -74,10 +72,10 @@ verordnet:
 
 <sup>1</sup> Dem kantonsärztlichen Dienst obliegen insbesondere die folgenden Aufgaben: Er
 
-- a) ist zuständig für das Kostengutsprachewesen gemäss Art. 41 Abs. 3 des Bundesgesetzes über die Krankenversicherung[^9],
+- a) ist zuständig für das Kostengutsprachewesen gemäss Art. 41 Abs. 3 des Bundesgesetzes über die Krankenversicherung[^8],
 - b) übt die Aufsicht über den schulärztlichen Dienst aus und organisiert diesen,
-- c) ist im Rahmen der Substitutionsbehandlungen zuständig für die Erteilung von Bewilligungen und den Vollzug des Betäubungsmittelgesetzes[^10],
-- d) vollzieht die eidgenössische und kantonale Gesetzgebung im Bereich der ansteckenden Krankheiten (Epidemiengesetz[^11],),
+- c) ist im Rahmen der Substitutionsbehandlungen zuständig für die Erteilung von Bewilligungen und den Vollzug des Betäubungsmittelgesetzes[^9],
+- d) vollzieht die eidgenössische und kantonale Gesetzgebung im Bereich der ansteckenden Krankheiten (Epidemiengesetz[^10],),
 - e) ist Mitglied des kantonalen Führungsstabes und koordiniert den Sanitätsdienst in ausserordentlichen Lagen,
 - f) überwacht den Vollzug des legalisierten Schwangerschaftsabbruchs.
 
@@ -85,10 +83,10 @@ verordnet:
 
 <sup>1</sup> Dem Veterinärdienst obliegen insbesondere die folgenden Aufgaben: Er
 
-- a) vollzieht das Lebensmittelgesetz[^12] in den Bereichen Tierhaltung, Primärproduktion Milch, Schlachtung und Teilen der Fleischproduktion,
-- b) vollzieht das Landwirtschaftsgesetz[^13] im Bereich Primärproduktion Milch,
-- c) vollzieht das Heilmittelgesetz[^14] im Bereich Tierarzneimittel[^15],
-- d) ist zuständig für die Erteilung der Berufsausübungsbewilligungen und die Überwachung der Praxen von Tierärztinnen und Tierärzten sowie von Tierheilpraktikerinnen und Tierheilpraktikern[^16],
+- a) vollzieht das Lebensmittelgesetz[^11] in den Bereichen Tierhaltung, Primärproduktion Milch, Schlachtung und Teilen der Fleischproduktion,
+- b) vollzieht das Landwirtschaftsgesetz[^12] im Bereich Primärproduktion Milch,
+- c) vollzieht das Heilmittelgesetz[^13] im Bereich Tierarzneimittel[^14],
+- d) ist zuständig für die Erteilung der Berufsausübungsbewilligungen und die Überwachung der Praxen von Tierärztinnen und Tierärzten sowie von Tierheilpraktikerinnen und Tierheilpraktikern[^15],
 - e) erteilt Bewilligungen und überwacht bestehende Privatapotheken von Tierärztinnen und Tierärzten sowie von Tierheilpraktikerinnen und Tierheilpraktikern,
 - f) erteilt Betriebsbewilligungen für weitere tierarzneimittelführende Betriebe, vorbehältlich der Zuständigkeit von Bundesstellen und der Fachstelle Gesundheitsfachpersonen und Heilmittelkontrolle.
 
@@ -98,12 +96,12 @@ verordnet:
 
 - a) sorgt für die Arzneimittelsicherheit und setzt die amtlichen und gesundheitspolizeilichen Belange gemäss eidgenössischer und kantonaler Gesetzgebung um,
 - b) erteilt Bewilligungen für Apotheken, Drogerien, Praxen, Blutlager in den Bereichen der Heilmittel und Zulassung von Spezialitäten in kleinen Mengen; sie erteilt und entzieht im Weiteren in ihrem Bereich Sonderbewilligungen für die Abgabe bzw. Anwendung von Heilmitteln,
-- c) regelt die Zulassung von Hausspezialitäten in kleinen Mengen gemäss Art. 9 Abs. 2 Heilmittelgesetz[^17],
+- c) regelt die Zulassung von Hausspezialitäten in kleinen Mengen gemäss Art. 9 Abs. 2 Heilmittelgesetz[^16],
 - d) überwacht die Herstellung, den Vertrieb und die Inverkehrbringung von Arzneimitteln, Medizinprodukten, Blutlagern und Betäubungsmitteln, die der Arzneimittelgesetzgebung unterstellt sind,
 - e) ist gemäss Art. 66 Abs. 3 HMG für Verwaltungsmassnahmen zuständig und ist mit dem Vollzug desselben nach Art. 58 betraut,
-- f) vollzieht die Verordnung über die Gesundheitsfachpersonen[^18] in ihrem Bereich,
-- g) vollzieht das Prüfungsreglement über die Heilpraktiker,[^19]
-- h) vollzieht das eidgenössische Medizinalberufegesetz[^20].
+- f) vollzieht die Verordnung über die Gesundheitsfachpersonen[^17] in ihrem Bereich,
+- g) vollzieht das Prüfungsreglement über die Heilpraktiker,[^18]
+- h) vollzieht das eidgenössische Medizinalberufegesetz[^19].
 
 <sup>2</sup> Der Veterinärdienst ist für Betriebe zuständig, deren Sortiment überwiegend aus Tierarzneimitteln besteht.
 
@@ -113,7 +111,7 @@ verordnet:
 
 <sup>1</sup> Der Beratungsstelle für Suchtfragen obliegen insbesondere die folgenden Aufgaben: Sie
 
-- a) vollzieht die Aufgaben in den Bereichen Beratung, Früherkennung und Prävention gemäss Einführungsgesetz zum Bundesgesetz über die Betäubungsmittel[^21],
+- a) vollzieht die Aufgaben in den Bereichen Beratung, Früherkennung und Prävention gemäss Einführungsgesetz zum Bundesgesetz über die Betäubungsmittel[^20],
 - b) ist zuständig für die Beratung von Personen mit Alkoholproblemen und anderen substanzgebundenen und substanzungebundenen Suchtformen,
 - c) koordiniert, plant, organisiert und begleitet Aktionen, Projekte, Veranstaltungen und Anlässe im Bereich Prävention und Gesundheitsförderung in Gemeinden, Schulen, Betrieben und Vereinen.
 
@@ -126,17 +124,17 @@ verordnet:
 
 ###### Art. 13 Heimaufsicht und -beratung
 
-<sup>1</sup> Die Aufgaben der Heimaufsicht und -beratung sind in der Heimverordnung[^22] festgelegt.
+<sup>1</sup> Die Aufgaben der Heimaufsicht und -beratung sind in der Heimverordnung[^21] festgelegt.
 
 ###### Art. 14 Spitexaufsicht und -beratung
 
-<sup>1</sup> Die Aufgaben der Spitexaufsicht und -beratung sind in der Spitex-Verordnung[^23] festgelegt.
+<sup>1</sup> Die Aufgaben der Spitexaufsicht und -beratung sind in der Spitex-Verordnung[^22] festgelegt.
 
 # (3.) III. Leistungsvereinbarungen (Zuständigkeit und Inhalt)
 
 ###### Art. 15
 
-<sup>1</sup> Der Regierungsrat[^24] und das Departement Gesundheit[^25] können Leistungsaufträge erteilen.
+<sup>1</sup> Der Regierungsrat[^23] und das Departement Gesundheit[^24] können Leistungsaufträge erteilen.
 
 <sup>2</sup> Der Leistungsauftrag weist insbesondere die folgenden Merkmale auf: Er
 
@@ -158,7 +156,7 @@ verordnet:
 
 # (4.) IV. Gesundheitsförderung und Prävention
 
-###### Art. 16 Bekämpfung des Suchtmittelmissbrauchs[^26]
+###### Art. 16 Bekämpfung des Suchtmittelmissbrauchs[^25]
 
 <sup>1</sup> Ausgenommen vom Werbeverbot gemäss Art. 16 Abs. 2 Gesundheitsgesetz sind insbesondere Logos auf:
 
@@ -174,7 +172,7 @@ verordnet:
 
 <sup>3</sup> Bei Fest-, Kultur- und Sportanlässen auf Schularealen, die ausserhalb der Schulzeit stattfinden, können die Veranstaltenden abgegrenzte Raucherareale im Freien bezeichnen. \*
 
-###### Art. 17 Schutz vor Passivrauchen[^27]
+###### Art. 17 Schutz vor Passivrauchen[^26]
 
 <sup>1</sup> Das kantonale Lebensmittelinspektorat prüft bei den ordentlichen Kontrollen von Gastgewerbebetrieben, die mit einem Raucherraum geführt werden, ob die Voraussetzungen an die Zulassung erfüllt sind. \*
 
@@ -222,12 +220,14 @@ Lf. Nr. / Abl. 1061
 | 13.04.2010 | 01.05.2010 | Art. 17 Abs. 5 | aufgehoben | 1152 / 2010, S. 430 |
 | 13.12.2011 | 01.01.2012 | Art. 4 | aufgehoben | 1200 / 2011, S. 1452 |
 | 13.12.2011 | 01.01.2012 | Art. 7 Abs. 1, b) | aufgehoben | 1200 / 2011, S. 1452 |
+| 21.10.2014 | 21.10.2014 | Art. 2 | aufgehoben | 1275 / 2014, S. 1116 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | 1061 |
+| Art. 2 | 21.10.2014 | 21.10.2014 | aufgehoben | 1275 / 2014, S. 1116 |
 | Art. 4 | 13.12.2011 | 01.01.2012 | aufgehoben | 1200 / 2011, S. 1452 |
 | Art. 7 Abs. 1, b) | 13.12.2011 | 01.01.2012 | aufgehoben | 1200 / 2011, S. 1452 |
 | Art. 16 Abs. 3 | 15.12.2009 | 01.05.2010 | eingefügt | 1146 / 2009, S. 1673 |
@@ -245,27 +245,26 @@ Lf. Nr. / Abl. 1061
 [^1]: bGS 811.1
 [^2]: Art. 39 lit. c Organisationsgesetz (bGS 142.12) und Art. 44 Abs. 4 Organisationsverordnung (bGS 142.121)
 [^3]: Insbesondere V über die Gesundheitsfachpersonen (bGS 811.13) und V über den Betrieb des Spitalverbundes AR (Betriebsverordnung; bGS 812.111)
-[^4]: Art. 12 Abs. 2 Gesundheitsgesetz
-[^5]: Art. 9 Gesundheitsgesetz
-[^6]: LMG (SR 817.0)
-[^7]: bGS 811.12
-[^8]: bGS 811.113
-[^9]: KVG (SR 832.10)
-[^10]: BetmG (SR 812.121)
-[^11]: EpG (SR 818.101)
-[^12]: LMG (SR 817.0)
-[^13]: LwG (SR 910.1)
-[^14]: HMG (SR 812.21)
-[^15]: Vgl. Tierarzneimittelverordnung (TAMV; SR 812.212.27)
-[^16]: Vgl. Art. 16 V über die Gesundheitsfachpersonen (bGS 811.13)
-[^17]: HMG (SR 812.21)
-[^18]: bGS 811.13
-[^19]: bGS 811.11.1
-[^20]: MedBG (SR 811.11)
-[^21]: bGS 813.21
-[^22]: bGS 811.113
-[^23]: bGS 812.113
-[^24]: Vgl. Art. 7 lit. d Gesundheitsgesetz
-[^25]: Vgl. Art. 8 Abs. 3 Gesundheitsgesetz
-[^26]: Vgl. Art. 16 Abs. 2 Gesundheitsgesetz
-[^27]: Vgl. Art. 17 Gesundheitsgesetz
+[^4]: Art. 9 Gesundheitsgesetz
+[^5]: LMG (SR 817.0)
+[^6]: bGS 811.12
+[^7]: bGS 811.113
+[^8]: KVG (SR 832.10)
+[^9]: BetmG (SR 812.121)
+[^10]: EpG (SR 818.101)
+[^11]: LMG (SR 817.0)
+[^12]: LwG (SR 910.1)
+[^13]: HMG (SR 812.21)
+[^14]: Vgl. Tierarzneimittelverordnung (TAMV; SR 812.212.27)
+[^15]: Vgl. Art. 16 V über die Gesundheitsfachpersonen (bGS 811.13)
+[^16]: HMG (SR 812.21)
+[^17]: bGS 811.13
+[^18]: bGS 811.11.1
+[^19]: MedBG (SR 811.11)
+[^20]: bGS 813.21
+[^21]: bGS 811.113
+[^22]: bGS 812.113
+[^23]: Vgl. Art. 7 lit. d Gesundheitsgesetz
+[^24]: Vgl. Art. 8 Abs. 3 Gesundheitsgesetz
+[^25]: Vgl. Art. 16 Abs. 2 Gesundheitsgesetz
+[^26]: Vgl. Art. 17 Gesundheitsgesetz
