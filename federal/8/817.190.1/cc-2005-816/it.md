@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/816"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente l'igiene nella macellazione (OIgM)"
 short: "OIgM"
 lang: "it"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20140801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20140801-it-pdf-a.pdf"
+version: "2014-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20141021/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20141021-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’igiene nella macellazione
 817.190.1
 
 (OIgM)
-del 23 novembre 2005 (Stato 1° agosto 2014)
+del 23 novembre 2005 (Stato 21 ottobre 2014)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 4 capoverso 4, 6 capoverso 5, 17 capoverso 5, 27 capoverso 4,
@@ -135,7 +135,7 @@ il presente testo.
 Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4811).
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 b.
 
@@ -318,7 +318,7 @@ c.
 
 rapporto d’ispezione secondo l’allegato 12;
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 817.190.1
 
@@ -422,7 +422,7 @@ di polvere e sporcizia.
 
 6
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 1.2
 
@@ -569,7 +569,7 @@ della macellazione.
 
 8
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 817.190.1
 
@@ -737,7 +737,7 @@ b.
 spazi separati nei quali sia possibile riporre gli abiti personali e gli abiti da
 lavoro oppure di un centro di distribuzione degli abiti;
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 c.
 
@@ -893,7 +893,7 @@ in macelli dotati di impianti di trasporto automatici, un binario che inizi dall
 postazione di controllo e consenta di deviare le carcasse sulle quali devono
 essere svolti ulteriori controlli;
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 817.190.1
 
@@ -992,7 +992,7 @@ bili strutture che si possano chiudere a chiave.
 
 14
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 817.190.1
 Allegato 215
@@ -1064,7 +1064,7 @@ entrare in contatto diretto con il suolo.
 Aggiornato dal n. II cpv. 1 dell’O del DFI del 29 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5173).
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 1.3
 
@@ -1222,7 +1222,7 @@ acqua prima del controllo delle carni.
 
 18
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 3
 3.1
@@ -1348,7 +1348,7 @@ stabilimento appositamente attrezzato per la loro lavorazione. Altrimenti non so
 idonee al consumo.
 20
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 817.190.1
 
@@ -1451,7 +1451,7 @@ Aggiornato dal n. 3 dell’all. 2 dell’O del 24 gen. 2007 concernente la forma
 il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
 pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 817.190.1
 
@@ -1580,7 +1580,7 @@ dell’O del 24 gen. 2007 concernente la formazione, il perfezionamento e l’ag
 delle persone impiegate nel Servizio veterinario pubblico (RU 2007 561) e dal n. II cpv. 1
 dell’O del DFI del 29 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5173).
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 817.190.1
 
@@ -1774,7 +1774,7 @@ gli organi genitali maschili;
 
 26
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 817.190.1
 
@@ -1915,7 +1915,7 @@ concernente la macellazione e il controllo delle carni.
 
 817.190.1
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 Allegato 620
 (art. 6 cpv. 1)
@@ -2078,7 +2078,7 @@ visivo, incisione
 
 817.190.1
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 Parti della carcassa
 
@@ -2274,7 +2274,7 @@ dubbio, incisione
 
 817.190.1
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 3.4
 3.5
@@ -2489,7 +2489,7 @@ palpazione
 
 817.190.1
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 5.2
 
@@ -2669,7 +2669,7 @@ palpazione
 
 817.190.1
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 7.3
 
@@ -2746,11 +2746,11 @@ i. encefalopatie spongiformi trasmissibili;
 j. scrapie;
 k. actinobacillosi o actinomicosi generalizzata;
 
-Aggiornato dai n. I delle O del DFI del 12 nov. 2012 (RU 2012 6847) e del 20 giu. 2014,
-in vigore dal 1° ago. 2014 (RU 2014 2239).
+Aggiornato dai n. I delle O del DFI del 12 nov. 2012 (RU 2012 6847), del 20 giu. 2014
+(RU 2014 2239) e dalla correzione del 21 ott. 2014 (RU 2014 3291).
 RS 916.401
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 1.1.3
 
@@ -2776,7 +2776,7 @@ b. cisticercosi generalizzata (cisticerchi vivi o morti);
 c. trichinellosi (anche nell’accertamento di agenti patogeni o
 nell’accertamento sierologico);
 altre malattie:
-a. sintomi clinici e patologico-anatomici di piemia, setticemia, tossiemia, batteromia o viremia;
+a. sintomi clinici o patologico-anatomici di piemia, setticemia, tossiemia, batteromia o viremia;
 b. tumori;
 c. ascessi in diverse parti della carcassa;
 d. ferite gravi in diverse parti della carcassa;
@@ -2877,7 +2877,7 @@ devono essere immagazzinate durante un giorno ad una temperatura da
 
 40
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 2
 
@@ -2932,7 +2932,8 @@ sostanze estranee e trattamenti;
 a. superamento di un valore limite;
 b. avvelenamento acuto;
 c. individuazione di una sostanza vietata;
-d. carcasse o parti di esse che hanno subíto un trattamento fisico inammissibile.
+d. carcasse o parti di esse che hanno subíto un trattamento fisico
+inammissibile.
 Parti della carcassa non idonee al consumo
 Se non vi sono contestazioni secondo il numero 2.1 e se vengono
 constatate lesioni o contaminazioni localizzate che non pregiudicano
@@ -2999,7 +3000,7 @@ essere eliminate come sottoprodotti di origine animale.
 
 817.190.1
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 Allegato 8
 (art. 8 cpv. 1 lett. b)
@@ -3077,7 +3078,7 @@ RS 817.190
 
 817.190.1
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 Allegato 10
 (art. 11 lett. a)
@@ -3224,7 +3225,7 @@ Indicazione dei rimedi giuridici, vedi retro
 
 817.190.1
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 Allegato 1226
 (art. 11 lett. c)
@@ -3420,7 +3421,7 @@ Aggiornato dal n. II cpv. 1 dell’O del DFI del 29 ott. 2008, in vigore dal 1°
 
 817.190.1
 
-Igiene nella macellazione
+Igiene nella macellazione. O del DFI
 
 Allegato 1428
 (art. 11 lett. e)
