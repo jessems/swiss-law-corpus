@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893"
 title: "Ordonnance du DFI du 26 juin 1995 sur les substances étrangères et les composants dans les denrées alimentaires (Ordonnance sur les substances étrangères et les composants, OSEC)"
 short: "OSEC"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2893_2893_2893-20140101-fr-pdf-a.pdf"
+version: "2014-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893/20141021/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2893_2893_2893-20141021-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,14 @@ dans les denrées alimentaires1
 
 817.021.23
 
-(Ordonnance sur les substances étrangères
-et les composants, OSEC)
-du 26 juin 1995 (Etat le 1er janvier 2014)
+(Ordonnance sur les substances étrangères et les composants, OSEC)
+du 26 juin 1995 (Etat le 21 octobre 2014)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 14, 16, al. 2, et 48, al. 1, let. e, de l’ordonnance du 23 novembre 2005
 sur les denrées alimentaires et les objets usuels (ODAlOUs)2,3
 arrête:
+
 Art. 1
 
 Principe
@@ -143,7 +143,7 @@ l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 
 Nouvelle teneur selon le ch. I de l’O du DFI du 23 nov. 2005, en vigueur depuis le
 1er janv. 2006 (RO 2005 5749).
 
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 Art. 6
 
@@ -218,8 +218,7 @@ Dispositions transitoires relatives à la modification du
 25 novembre 201314
 1 Les denrées alimentaires figurant sur la liste 1 qui ne sont pas conformes à la
 
-version modifiée du 25 novembre 2013 de ladite liste peuvent être remises au
-consommateur selon l’ancien droit jusqu’à épuisement des stocks.
+version modifiée du 25 novembre 2013 de ladite liste peuvent être remises au consommateur selon l’ancien droit jusqu’à épuisement des stocks.
 2 Les denrées alimentaires qui contiennent de l’arsenic ou de l’uranium conformé-
 
 ment à la liste 2 de l’annexe peuvent être remises au consommateur selon l’ancien
@@ -239,7 +238,7 @@ RO 2011 1985
 RO 2012 2147
 RO 2013 4715
 
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 817.021.23
 Annexe15
@@ -284,6 +283,7 @@ sont déterminants pour la combinaison substance active-denrée alimentaire
 et dans lesquels les modifications des concentrations maximales applicables
 pour la substance active ont été introduites, sont indiqués en tant qu’aide
 dans la colonne 6. Dans ces cas, ce sont les définitions des résidus figurant
+dans les règlements concernés qui s’appliquent. Lorsqu’un acte modificateur
 
 15
 
@@ -292,8 +292,9 @@ dans la colonne 6. Dans ces cas, ce sont les définitions des résidus figurant
 Nouvelle teneur selon le ch. I de l’O de l’OFSP du 7 mars 2008 (RO 2008 793).
 Mise à jour selon le ch. II de l’O du DFI du 26 nov. 2008 (RO 2008 6027), le ch. I des
 O de l’OFSP du 15 sept. 2009 (RO 2009 4741), du 16 mai 2011 (RO 2011 1985), du 20
-avril 2012 (RO 2012 2147) et le ch. I al. 2 de l’O de l’OFSP du 25 nov. 2013, en vigueur
-depuis le 1er janv. 2014 (RO 2013 4715). Voir aussi les disp. trans., ci-devant.
+avril 2012 (RO 2012 2147) et le ch. I al. 2 de l’O de l’OFSP du 25 nov. 2013
+(RO 2013 4715) et l’erratum du 21 oct. 2014 (RO 2014 3289). Voir aussi les disp. trans.,
+ci-devant.
 R (CE) no 396/2005 du Parlement européen et du Conseil du 23 févr. 2005 concernant
 les limites maximales applicables aux résidus de pesticides présents dans ou sur les denrées alimentaires et les aliments pour animaux d’origine végétale et animale et modifiant
 la directive 91/414/CEE du Conseil, JO L 70 du 16.3.2005, p. 1; modifié en dernier lieu
@@ -305,7 +306,6 @@ par le R (UE) no 293/2013, JO L 96 du 5.4.2013, p. 1.
 
 Denrées alimentaires et objets usuels
 
-dans les règlements concernés qui s’appliquent. Lorsqu’un acte modificateur
 a fait l’objet d’un rectificatif entraînant des changements d’ordre matériel,
 cette information figure aussi dans la colonne 6 (cf. références indiquées
 dans la note de bas de page no 3). Lorsque les annexes II, IIIA ou IIIB du
@@ -436,9 +436,7 @@ l´avermectine B1a
 annexe du règlement
 (UE) n° 508/2011
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -570,6 +568,8 @@ chicorée Witloof
 fines herbes
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -813,9 +813,7 @@ annexe du règlement
 (UE) n° 897/2012
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -922,6 +920,8 @@ Aldicarbe
 Amidosulfuron
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -1106,9 +1106,7 @@ l’annexe IIIB)
 annexe du règlement
 (UE) n° 899/2012
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -1215,6 +1213,8 @@ décret de la colonne 6
 Benfuracarbe
 
 5
+
+817.021.23
 
 annexe du règlement
 (CE) n° 149/2008
@@ -1372,9 +1372,7 @@ KIF-230 S-D)
 
 6
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -1535,6 +1533,8 @@ agrumes
 Bifenox
 
 5
+
+817.021.23
 
 0.01
 annexe du règlement
@@ -1759,9 +1759,7 @@ non écossés
 annexe du règlement
 (UE) n° 441/2012
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -1895,6 +1893,8 @@ alimentaires selon le
 décret de la colonne 6
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -2127,9 +2127,7 @@ annexe du règlement
 (CE) n° 839/2008
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -2279,6 +2277,8 @@ fruits de ronces
 mûres
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -2511,9 +2511,7 @@ nos 26, 50 et 62
 0.1
 0.1
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -2664,6 +2662,8 @@ algues
 légumineuses séchées
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -2899,9 +2899,7 @@ carbendazime
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -3048,6 +3046,8 @@ Carvone, dCarvone, l0211000
 Chlorantraniliprole
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -3232,9 +3232,7 @@ l’annexe IIIB)
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -3343,6 +3341,8 @@ oléagineux
 céréales
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -3567,9 +3567,7 @@ annexe du règlement
 annexe du règlement
 (CE) n° 149/2008
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -3712,6 +3710,8 @@ choux pommés
 choux à feuilles
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -3930,9 +3930,7 @@ annexe du règlement
 (CE) n° 839/2008
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -4042,6 +4040,8 @@ fruits à noyau
 ’’
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -4253,9 +4253,7 @@ l’annexe IIIB)
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -4394,6 +4392,8 @@ Clopyralid
 Clothianidin
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -4625,9 +4625,7 @@ annexe du règlement
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -4788,6 +4786,8 @@ d’hydrogène
 Cyazofamid
 
 5
+
+817.021.23
 
 6
 
@@ -4990,9 +4990,7 @@ des isomères)
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -5045,6 +5043,8 @@ fraises
 
 ’’
 ’’
+
+817.021.23
 
 6
 Remarques
@@ -5305,9 +5305,7 @@ l’annexe IIIB)
 
 6
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -5422,6 +5420,8 @@ légumes-fruits
 brassicacées
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -5660,9 +5660,7 @@ annexe du règlement
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -5789,6 +5787,8 @@ maïs
 0.05
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -5970,9 +5970,7 @@ l’annexe IIIB)
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -6078,6 +6076,8 @@ houblon
 plantes sucrières
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -6286,9 +6286,7 @@ annexe du règlement
 l’annexe IIIB)
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -6402,6 +6400,8 @@ choux verts
 choux-raves
 
 5
+
+817.021.23
 
 6
 
@@ -6612,9 +6612,7 @@ l’annexe IIIB)
 ’’
 2
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -6725,6 +6723,8 @@ fruits de ronces
 (espèces de Rubus)
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -6931,9 +6931,7 @@ l’annexe IIIB)
 annexe du règlement
 (CE) n° 149/2008
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -7057,6 +7055,8 @@ dieldrine)
 ’’
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -7304,9 +7304,7 @@ annexe du règlement
 annexe du règlement
 (UE) n° 34/2013
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -7450,6 +7448,8 @@ poireaux
 rhubarbe
 pousses de bambou
 coeurs de palmier
+
+817.021.23
 
 6
 Remarques
@@ -7684,9 +7684,7 @@ annexe du règlement
 annexe du règlement
 (UE) n° 897/2012
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -7773,6 +7771,8 @@ Dimethipin
 Dimethoate
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -7983,9 +7983,7 @@ l’annexe IIIB)
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -8130,6 +8128,8 @@ raifort
 radis
 
 5
+
+817.021.23
 
 2
 
@@ -8348,9 +8348,7 @@ annexe du règlement
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -8477,6 +8475,8 @@ Disulfoton
 ’’
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -8712,9 +8712,7 @@ annexe du règlement
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -8854,6 +8852,8 @@ scorsonères (salsifis
 noirs)
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -9169,9 +9169,7 @@ autres; dosé comme
 CS2
 dosé comme CS2
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -9351,6 +9349,8 @@ raisins de table et
 raisins de cuve
 
 5
+
+817.021.23
 
 6
 
@@ -9543,9 +9543,7 @@ sulfate d’endosulfan,
 exprimée en
 endosulfan
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -9696,6 +9694,8 @@ endosulfan
 ’’
 
 5
+
+817.021.23
 
 5
 0.05
@@ -9917,9 +9917,7 @@ annexe du règlement
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -10048,6 +10046,8 @@ champignons
 comestibles
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -10240,9 +10240,7 @@ rectificatif du
 l’annexe IIIB)
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -10358,6 +10356,8 @@ céréales
 orge
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -10553,9 +10553,7 @@ l’annexe IIIB)
 sauf oignons de
 printemps
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -10665,6 +10663,8 @@ graines et fruits
 oléagineux
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -10896,9 +10896,7 @@ annexe du règlement
 annexe du règlement
 (UE) n° 508/2011
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -11035,6 +11033,8 @@ algues
 légumineuses séchées
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -11265,9 +11265,7 @@ annexe du règlement
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -11416,6 +11414,8 @@ légumes-bulbes
 Fenpyrazamine
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -11653,9 +11653,7 @@ autres
 0.3
 0.3
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -11770,6 +11768,8 @@ alimentaires selon le
 décret de la colonne 6
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -11962,9 +11962,7 @@ annexe du règlement
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -12119,6 +12117,8 @@ chou pomme
 choux-raves
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -12390,9 +12390,7 @@ annexe du règlement
 (UE) n° 251/2013
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -12530,6 +12528,8 @@ champignons
 comestibles
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -12748,9 +12748,7 @@ annexe du règlement
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -12893,6 +12891,8 @@ non comestible
 Fluopyram
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -13132,9 +13132,7 @@ annexe du règlement
 
 autres
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -13265,6 +13263,8 @@ Flupyrsulfuronméthyl
 Fluquinconazole
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -13491,9 +13491,7 @@ annexe du règlement
 annexe du règlement
 (UE) n° 293/2013
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -13617,6 +13615,8 @@ alimentaires selon le
 décret de la colonne 6
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -13814,9 +13814,7 @@ l’annexe IIIB)
 autres
 seul ou avec captane
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -13944,6 +13942,8 @@ Forchlorfénuron
 0900000
 
 5
+
+817.021.23
 
 6
 
@@ -14136,9 +14136,7 @@ glufosinate
 annexe du règlement
 (UE) n° 293/2013
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -14214,6 +14212,8 @@ solanacées
 
 0.2
 0.05
+
+817.021.23
 
 6
 Remarques
@@ -14429,9 +14429,7 @@ annexe du règlement
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -14547,6 +14545,8 @@ houblon
 épices
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -14777,9 +14777,7 @@ comestible
 préparation telle que
 consommée
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -14905,6 +14903,8 @@ Hymexazol
 5
 
 0.003
+
+817.021.23
 
 6
 Remarques
@@ -15131,9 +15131,7 @@ annexe du règlement
 (UE) n° 893/2010
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -15279,6 +15277,8 @@ agrumes
 fruits à coque
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -15530,9 +15530,7 @@ annexe du règlement
 (UE) n° 35/2013
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -15659,6 +15657,8 @@ légumes-feuilles et
 fines herbes
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -15880,9 +15880,7 @@ annexe du règlement
 0.1
 0.1
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -16017,6 +16015,8 @@ fruits à coque
 fruits à pépins
 
 5
+
+817.021.23
 
 6
 
@@ -16247,9 +16247,7 @@ annexe du règlement
 0.02
 0.02
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -16395,6 +16393,8 @@ maïs doux
 0234000
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -16650,9 +16650,7 @@ annexe du règlement
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -16791,6 +16789,8 @@ comestibles
 légumineuses séchées
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -17020,9 +17020,7 @@ annexe du règlement
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -17121,6 +17119,8 @@ MCPB
 Mecarbame
 
 5
+
+817.021.23
 
 cf. MCPA
 annexe du règlement
@@ -17279,9 +17279,7 @@ l’annexe IIIB)
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -17386,6 +17384,8 @@ haricots frais, non
 0.2
 
 5
+
+817.021.23
 
 6
 
@@ -17575,9 +17575,7 @@ annexe du règlement
 somme de tous les
 isomères
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -17620,6 +17618,8 @@ fruits divers
 
 ’’
 ’’
+
+817.021.23
 
 6
 Remarques
@@ -17958,9 +17958,7 @@ annexe du règlement
 ’’
 0.5
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -18083,6 +18081,8 @@ Methiocarbe
 Méthomyl
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -18333,9 +18333,7 @@ et thiodicarbe,
 calculée en
 méthomyl
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -18469,6 +18467,8 @@ Méthoxychlore
 Methoxyfenozide
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -18665,9 +18665,7 @@ annexe du règlement
 0.1
 0.05
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -18804,6 +18802,8 @@ racines ou rhizomes
 <épices>
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -19031,9 +19031,7 @@ annexe du règlement
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -19162,6 +19160,8 @@ décret de la colonne 6
 ’’
 
 5
+
+817.021.23
 
 annexe du règlement
 (UE) n° 34/2013
@@ -19362,9 +19362,7 @@ calculée en demetonS-methyl
 annexe du règlement
 (UE) n° 899/2012
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -19488,6 +19486,8 @@ fruits de ronces
 (espèces de Rubus)
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -19739,9 +19739,7 @@ annexe du règlement
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -19886,6 +19884,8 @@ oléagineux
 céréales
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -20094,9 +20094,7 @@ annexe du règlement
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -20257,6 +20255,8 @@ Phosphine
 2
 
 5
+
+817.021.23
 
 6
 
@@ -20481,9 +20481,7 @@ annexe du règlement
 0.5
 0.5
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -20611,6 +20609,8 @@ fruits divers
 pommes de terre
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -20829,9 +20829,7 @@ pirimicarbe
 annexe du règlement
 (UE) n° 750/2010
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -20975,6 +20973,8 @@ Prochloraz
 0800000
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -21202,9 +21202,11 @@ annexe du règlement
 (UE) n° 34/2013
 ’’
 
-817.021.23
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
-O sur les substances étrangères et les composants
+5
+
+817.021.23
 
 1
 
@@ -21224,8 +21226,6 @@ Valeur de Valeur
 tolérance limite
 mg/kg
 mg/kg
-
-5
 
 Remarques
 
@@ -21600,9 +21600,7 @@ annexe du règlement
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -21684,6 +21682,8 @@ alimentaires selon le
 décret de la colonne 6
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -21994,9 +21994,7 @@ groseilles, groseilles
 à maquereau,
 limettes, mandarines
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -22148,6 +22146,8 @@ oléagineux
 0.05
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -22367,9 +22367,7 @@ annexe du règlement
 0.05
 0.05
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -22507,6 +22505,8 @@ choux pommés
 choux-raves
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -22743,9 +22743,7 @@ annexe du règlement
 ’’
 3
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -22889,6 +22887,8 @@ légumes-bulbes
 légumes-fruits
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -23113,9 +23113,7 @@ autres
 
 sauf concombres
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -23225,6 +23223,8 @@ algues
 10
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -23466,9 +23466,7 @@ matière grasse
 annexe du règlement
 (CE) n° 839/2008
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -23589,6 +23587,8 @@ Rimsulfuron
 Silthiofam
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -23816,9 +23816,11 @@ spirotetramat
 ’’
 ’’
 
-817.021.23
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
-O sur les substances étrangères et les composants
+5
+
+817.021.23
 
 1
 
@@ -23838,8 +23840,6 @@ Valeur de Valeur
 tolérance limite
 mg/kg
 mg/kg
-
-5
 
 6
 Remarques
@@ -24255,9 +24255,7 @@ d’élevage
 6
 Remarques
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -24401,6 +24399,8 @@ ail
 0.01
 0.01
 0.01
+
+817.021.23
 
 6
 Remarques
@@ -24637,9 +24637,7 @@ sauf choux à feuilles
 
 sauf blé, orge, seigle
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -24789,6 +24787,8 @@ graines et fruits
 oléagineux
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -25022,9 +25022,7 @@ annexe du règlement
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -25170,6 +25168,8 @@ légumes-tubercules
 légumes-bulbes
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -25391,9 +25391,7 @@ calculé en terbufos
 annexe du règlement
 (CE) n° 149/2008
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -25537,6 +25535,8 @@ plantes sucrières
 agrumes
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -25737,9 +25737,7 @@ l’annexe IIIB)
 ’’
 sauf prunes
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -25849,6 +25847,8 @@ choux pommés
 choux à feuilles
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -26050,9 +26050,7 @@ l’annexe IIIB)
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -26192,6 +26190,8 @@ décret de la colonne 6
 Thiobencarb
 
 5
+
+817.021.23
 
 annexe du règlement
 (UE) n° 899/2012
@@ -26402,9 +26402,7 @@ annexe du règlement
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -26521,6 +26519,8 @@ Triclopyr
 ’’
 
 5
+
+817.021.23
 
 6
 Remarques
@@ -26724,9 +26724,7 @@ l’annexe IIIB)
 
 autres
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -26827,6 +26825,8 @@ brassicacées
 feuilles de vigne
 cresson d’eau
 chicorée Witloof
+
+817.021.23
 
 6
 Remarques
@@ -27027,9 +27027,7 @@ annexe du règlement
 ’’
 ’’
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -27164,6 +27162,8 @@ oléagineux
 céréales
 
 5
+
+817.021.23
 
 6
 
@@ -27341,11 +27341,11 @@ annexe du règlement
 (modification de
 l’annexe IIIB)
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 2
+
+817.021.23
 
 Liste des concentrations maximales (valeurs de tolérance,
 valeurs limites) pour les métaux et les métalloïdes
@@ -27597,9 +27597,7 @@ téguments
 exprimé sur la matière
 sèche
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -27706,6 +27704,8 @@ vulgaris
 "
 "
 "
+
+817.021.23
 
 5
 Remarques
@@ -27891,9 +27891,7 @@ autres
 
 autres
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -27952,8 +27950,8 @@ Etain
 
 bourru
 5
-cidre sans alcool
 5
+cidre sans alcool
 5
 jus de fruits, jus de
 fruits dilués, nectars de
@@ -28002,6 +28000,8 @@ boissons sans alcool
 cidre sans alcool
 
 4
+
+817.021.23
 
 5
 Remarques
@@ -28099,7 +28099,7 @@ Mercure
 eau potable
 eau potable
 0.05
-eau potable
+eau minérale naturelle
 champignons de culture 0.5
 
 "
@@ -28175,9 +28175,7 @@ sèche
 1
 1
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -28251,6 +28249,8 @@ gladius
 crustacés
 
 4
+
+817.021.23
 
 5
 Remarques
@@ -28479,9 +28479,7 @@ autres
 "
 "
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -28508,25 +28506,6 @@ mg/kg
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Sélénium
-"
-Thallium
-"
 
 champignons de culture
 légumes-feuilles
@@ -28539,15 +28518,8 @@ vermouth et bitter sans
 alcool
 vin
 
-0.3
-0.3
-0.3
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
+"
+"
 
 vinaigre de fermentation
 et acide acétique comestible
@@ -28571,12 +28543,44 @@ préparations pour
 nourrissons et préparations de suite
 eau minérale naturelle
 eau potable
+
+Sélénium
+"
+Thallium
+"
+
 eau potable
-eau potable
+eau minérale naturelle
 baies
 fruits à noyau
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
 4
+
+0.3
+0.3
+0.3
+0.2
+0.2
+0.2
+0.2
+0.2
+0.2
+
+817.021.23
 
 5
 Remarques
@@ -28688,8 +28692,8 @@ Remarques
 50
 25
 
-cidre sans alcool
 5
+cidre sans alcool
 eau potable
 5
 5
@@ -28739,9 +28743,9 @@ maximales de résidus dans les aliments d’origine animale, JO L 15 du 20.1.201
 modifié en dernier lieu par le R d’exécution (UE) no 489/2013, JO L 141 du 28.5.2013,
 p. 4.
 
-817.021.23
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
-O sur les substances étrangères et les composants
+817.021.23
 
 3.
 
@@ -28999,7 +29003,7 @@ dinitrocarbanilide
 400
 5
 
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 3c
 
@@ -29153,9 +29157,7 @@ limite en ABVT est dépassée. Calculé en azote par kg
 de chair. Détermination
 selon la méthode de référence du MSDA.
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -29237,6 +29239,8 @@ Acide nitrilotriacétique eau potable
 
 Acide érucique
 
+817.021.23
+
 5
 Remarques
 
@@ -29262,8 +29266,8 @@ des substances irritantes ou
 amères
 vert ou extrait; exprimé sur
 la matière sèche; provenant
-de l’extraction de la caféine, des substances irritantes
-ou amères
+de l’extraction de la caféine, des substances
+irritantes ou amères
 sucre de mélasse
 provenant d’arômes selon
 les précisions sous ch. 4.5
@@ -29343,27 +29347,31 @@ eau potable
 assaisonnements destinés aux «snack foods»
 boissons alcooliques
 toutes denrées alimentaires
-eau potable
-thé
 
 1
 1
 0.1
+
+eau potable
+thé
+
 0.001
 0.15
+0.05
 
 "
 
-champignons comesti- 0.05
-bles
+champignons comestibles
 levure sèche
-0.05
 
 "
 "
 
 plantes à infusion
 thé
+
+0.05
+0.05
 
 "
 
@@ -29399,7 +29407,6 @@ fruits à noyau
 
 4
 
-0.05
 0.05
 
 0.001
@@ -29452,9 +29459,7 @@ fumé
 provenant de
 l’environnement
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -29487,15 +29492,6 @@ base de viande
 produits céréaliers
 0.001
 
-provenant de
-l’environnement
-denrées alimentaires
-consommées en l’état; dues
-à l’utilisation des arômes
-
-toutes denrées alimen- 0.00003
-taires
-
 "
 "
 
@@ -29516,11 +29512,9 @@ nourrissons et préparations de suite
 boissons alcooliques
 10
 
-"
 Berbérine
 "
 Bromate
-"
 
 toutes denrées alimentaires
 
@@ -29534,31 +29528,16 @@ eau minérale naturelle
 
 0.003
 
-eau potable
-0.003
 BTEX: somme de
 benzène, méthylbenzène, éthylbenzène et
 diméthylbenzène
 Butanol-1
-toutes denrées alimen- 1
-taires
+
+eau potable
+
+0.003
+
 Butanol-2
-
-provenant d’arômes selon
-les précisions sous ch. 4.5
-autres; provenant d’arômes
-selon les précisions sous ch.
-4.5
-provenant du traitement de
-l’eau potable
-résidu de traitement à l’air
-enrichi en ozone
-
-sauf spiritueux; provenant
-de l’obtention d’arômes à
-partir de sources naturelles
-d’arômes
-"
 
 toutes denrées alimen- 1
 taires
@@ -29578,9 +29557,23 @@ truite
 
 10
 
+"
+
 Canthaxanthine
 
 Remarques
+
+provenant de
+l’environnement
+denrées alimentaires consommées en l’état; dues à
+l’utilisation des arômes
+
+toutes denrées alimen- 0.00003
+taires
+
+"
+
+5
 
 "
 "
@@ -29590,8 +29583,26 @@ fumés
 
 "
 
-5
+817.021.23
 
+toutes denrées alimen- 1
+taires
+
+provenant d’arômes selon
+les précisions sous ch. 4.5
+autres; provenant d’arômes
+selon les précisions sous ch.
+4.5
+provenant du traitement de
+l’eau potable
+résidu de traitement à l’air
+enrichi en ozone
+
+sauf spiritueux; provenant
+de l’obtention d’arômes à
+partir de sources naturelles
+d’arômes
+"
 oeuf de poule; transfert du
 fourrage à l’oeuf
 chair musculaire; somme
@@ -29664,8 +29675,8 @@ potentiel génotoxique
 5
 Remarques
 
-en mg/l; n’est pas applicable aux spiritueux produits
-avant 2003 (date de distillation)
+en mg/l; n’est pas applicable aux spiritueux produits avant 2003 (date de
+distillation)
 provenant du traitement de
 l’eau potable
 provenant du traitement de
@@ -29696,9 +29707,7 @@ Application selon le guide
 étrangères non réglementées présentes dans l’eau
 potable».
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -29759,6 +29768,8 @@ suggérant un potentiel
 génotoxique
 
 4
+
+817.021.23
 
 5
 
@@ -29930,8 +29941,8 @@ voir aussi "Hydrocarbures
 halogénés, volatils"
 vert ou extrait; exprimé sur
 la matière sèche; provenant
-de l’extraction de la caféine, des substances irritantes
-ou amères
+de l’extraction de la caféine, des substances
+irritantes ou amères
 vert, torréfié ou extrait;
 exprimé sur la matière
 sèche; provenant de
@@ -29965,9 +29976,7 @@ l’extraction de la caféine,
 des substances irritantes ou
 amères
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -30005,8 +30014,8 @@ taires
 
 vert ou extrait; exprimé sur
 la matière sèche; provenant
-de l’extraction de la caféine, des substances irritantes
-ou amères
+de l’extraction de la caféine, des substances
+irritantes ou amères
 fractionnement de la
 matière grasse
 "
@@ -30052,6 +30061,8 @@ dégraissés
 Histamine
 
 4
+
+817.021.23
 
 1.5
 1.5
@@ -30146,10 +30157,10 @@ Coryfenidae, Pomatomidae et Scombraesosidae.
 
 100
 
-Hydrocarbures aliphati- fruits à coque
-ques et aromatiques
-Hydrocarbures aromati- eau potable
-ques polycycliques
+Hydrocarbures alipha- fruits à coque
+tiques et aromatiques
+Hydrocarbures aroma- eau potable
+tiques polycycliques
 
 180
 
@@ -30206,9 +30217,7 @@ d’emballage (sacs de jute)
 somme de benzo[b]fluoranthène, benzo[k]fluoranthène, benzo[ghi]perylène,
 indéno[1,2,3-cd]pyrène
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -30338,6 +30347,7 @@ eau-de-vie de poire
 "
 "
 
+5
 Remarques
 
 sauf eau potable; à
@@ -30350,7 +30360,7 @@ C10-C40
 
 "
 
-5
+817.021.23
 
 20000
 
@@ -30578,9 +30588,7 @@ telle que consommée
 résidu de traitement à l’air
 enrichi en ozone
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -30646,6 +30654,8 @@ eau potable
 "
 
 4
+
+817.021.23
 
 10
 0.0005
@@ -30885,9 +30895,7 @@ produits avec ingrédients de
 chanvre; exprimé sur
 l’alcool pur; mg/l
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -30916,6 +30924,8 @@ denrées alimentaires
 végétales
 
 4
+
+Remarques
 
 produits avec ingrédients de
 chanvre; exprimé sur la
@@ -30971,7 +30981,7 @@ somme du bromodichlorométhane, du dibromochlorométhane, du
 tribromométhane et du
 trichloromèthane
 
-Remarques
+5
 
 2
 
@@ -30994,7 +31004,7 @@ d’alcool en volume
 "
 toutes denrées alimentaires
 
-5
+817.021.23
 
 35
 35
@@ -31053,10 +31063,7 @@ aux consommateurs.
 5.2
 
 Pour les denrées alimentaires transformées (mélanges, extraits, concentrés,
-fragments, etc.), il y a lieu de prendre en considération, sauf indication
-contraire dans la liste, la concentration maximale fixée pour chacun des
-constituants, au prorata de leur présence dans le produit. Si l’on dispose de
-données fiables portant sur les facteurs de concentration ou de dilution, il
+fragments, etc.), il y a lieu de prendre en considération, sauf indication contraire dans la liste, la concentration maximale fixée pour chacun des constituants, au prorata de leur présence dans le produit. Si l’on dispose de données fiables portant sur les facteurs de concentration ou de dilution, il
 convient de les utiliser. Dans le cas contraire, l’autorité d’exécution déduit
 elle-même ces facteurs, au meilleur de son jugement, à partir des informations disponibles; en cas de doute, elle doit utiliser la valeur la plus stricte. Si
 des concentrations maximales spécifiques sont fixées pour des sous-catégories ou des denrées alimentaires transformées, elles doivent être utilisées
@@ -31087,26 +31094,33 @@ Si les arachides et les fruits à coque «entiers» sont analysés, on suppose, 
 du calcul de la teneur en aflatoxines, que toute la contamination se trouve
 sur la partie destinée à être consommée, sauf pour les noix du Brésil.
 
-5.6
-
-Liste des abréviations mentionnées dans les colonnes 2, 5 et 6 de la liste:
-
 186
+
+O sur les substances étrangères et les composants dans les denrées alimentaires
+
+5.6
 
 817.021.23
 
-O sur les substances étrangères et les composants
-
+Liste des abréviations mentionnées dans les colonnes 2, 5 et 6 de la liste:
 BT:
-MB:
-MY:
-SK:
-nd:
 
 toxines bactériennes
+
+MB:
+
 biotoxines marines
+
+MY:
+
 mycotoxines
+
+SK:
+
 sclérotes
+
+nd:
+
 non décelable
 
 1
@@ -31161,9 +31175,7 @@ utilisation
 riz, destiné à être soumis
 à un traitement de tri ou
 à d’autres méthodes
-physiques avant
-consommation ou
-utilisation
+physiques avant consommation ou utilisation
 germes de céréales
 son
 graines oléagineuses
@@ -31324,8 +31336,8 @@ sont inclus dans le
 terme graines
 oléagineuses; à
 l’exception des
-graines oléagineuses destinées à être
-broyées pour la
+graines oléagineuses destinées à
+être broyées pour la
 fabrication d’huile
 végétale raffinée;
 en cas de doute,
@@ -31361,9 +31373,7 @@ limite plus stricte
 pour noisettes
 s’applique
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -31493,6 +31503,8 @@ MY
 
 0.0001
 
+817.021.23
+
 6
 Remarques
 
@@ -31583,9 +31595,7 @@ utilisation
 riz, destiné à être soumis
 à un traitement de tri ou
 à d’autres méthodes
-physiques avant
-consommation ou
-utilisation
+physiques avant consommation ou utilisation
 germes de céréales
 son
 graines oléagineuses
@@ -31655,8 +31665,8 @@ sont incluses dans
 le terme graines
 oléagineuses; à
 l’exception des
-graines oléagineuses destinées à être
-broyées pour la
+graines oléagineuses destinées à
+être broyées pour la
 fabrication d’huile
 végétale raffinée;
 en cas de doute,
@@ -31678,9 +31688,7 @@ arachides
 s’applique
 autres
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -31748,9 +31756,7 @@ fruits à coque, autres,
 destinés à être soumis à
 un traitement de tri ou à
 d’autres méthodes
-physiques avant
-consommation ou
-utilisation
+physiques avant consommation ou utilisation
 amandes
 amandes, destinées à
 être soumises à un
@@ -31797,6 +31803,8 @@ figues séchés
 
 0.004
 0.01
+
+817.021.23
 
 6
 Remarques
@@ -31995,9 +32003,7 @@ exprimé sur la
 matière sèche
 voir acide okadaïque
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -32050,6 +32056,8 @@ température de pasteurisation
 fromage au lait cru
 
 nd
+
+817.021.23
 
 6
 Remarques
@@ -32199,9 +32207,7 @@ destinées à la meunerie; prélèvement
 d’un échantillon de
 1 kg
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -32335,6 +32341,8 @@ MY
 Ochratoxine A
 
 0.08
+
+817.021.23
 
 6
 Remarques
@@ -32535,8 +32543,8 @@ exprimé sur la
 préparation telle
 que consommée
 voir acide okadaïque
-somme; détermination selon la méthode de référence du
-MSDA
+somme; détermination selon la méthode de référence
+du MSDA
 voir PSP
 méthode la plus
 sensible
@@ -32544,9 +32552,7 @@ en équivalent de
 yessotoxine; détermination selon la
 méthode de référence du MSDA
 
-817.021.23
-
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -32618,8 +32624,9 @@ céréales
 germes de céréales
 son
 céréales pour petitdéjeuner
-pain, articles de petiteboulangerie, articles de
-biscuiterie et de biscotterie
+pain, articles de petiteboulangerie, articles
+de biscuiterie et de
+biscotterie
 préparations à base de
 céréales et autres
 aliments pour bébés
@@ -32633,6 +32640,8 @@ aliments pour bébés
 0.05
 
 0.02
+
+817.021.23
 
 6
 Remarques
@@ -32694,8 +32703,8 @@ l’activité incorporée.
 
 Parmi les denrées alimentaires de moindre importance figurent notamment
 les denrées suivantes: épices; tisanes; fruits, écorces de fruits et autres parties de plantes confits au sucre; levures et autres microorganismes monocellulaires morts; cônes de houblon; câpres; caviar et substitutions; ail; herbes
-potagères, manioc et ses produits; maranta; noix du Brésil; algues; topinambours; truffes; salep; écorces d’agrumes ou de melons; patates douces;
-vitamines et provitamines; gélifiants, épaississants et substances de couverture d’origine végétale (additifs).
+potagères, manioc et ses produits; maranta; noix du Brésil; algues; topinambours; truffes; salep; écorces d’agrumes ou de melons; patates douces; vitamines et provitamines; gélifiants, épaississants et substances de couverture
+d’origine végétale (additifs).
 
 1
 
@@ -32735,6 +32744,10 @@ importance
 champignons sauvages
 gibier
 baies sauvages
+toutes denrées alimentaires
+denrées alimentaires liquides
+préparations pour nourrissons et
+préparations de suite
 
 200
 
@@ -32753,14 +32766,23 @@ baies sauvages
 600
 600
 100
+10
+10
+10
 
 1250
 1250
 1250
+1250
+1000
+400
 
 "
 "
 Isotopes de césium
+"
+"
+"
 "
 "
 "
@@ -32769,9 +32791,11 @@ Isotopes de césium
 
 autres
 
+autres
+
 817.021.23
 
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 1
 
@@ -32799,22 +32823,13 @@ Bq/kg
 
 Remarques
 
-toutes denrées alimentaires
-denrées alimentaires liquides
-préparations pour nourrissons et
-préparations de suite
+Isotopes de
+plutonium et
+éléments de
+transplutonium
+
 denrées alimentaires de moindre
 importance
-
-10
-10
-10
-
-1250
-1000
-400
-
-autres
 
 0.1
 
@@ -32919,14 +32934,6 @@ importance
 
 150
 
-"
-"
-"
-Isotopes de
-plutonium et
-éléments de
-transplutonium
-
 Isotopes de
 strontium
 "
@@ -32942,9 +32949,12 @@ U-234, U-235,
 U-238
 "
 "
+"
 
 toutes denrées alimentaires
 denrées alimentaires liquides
+préparations pour nourrissons et
+préparations de suite
 
 notamment
 Sr-90
@@ -32962,6 +32972,7 @@ I-131
 500
 
 50
+10
 10
 
 autres
@@ -32998,7 +33009,6 @@ Bq/kg
 
 Remarques
 
-"
 Radionucléides des
 séries de l’uranium
 et du thorium
@@ -33009,25 +33019,8 @@ Th-230, Th-232,
 Pa-231
 "
 
-"
-"
-"
-Tous les autres
-nucléides artificiels
-"
-"
-"
-Tritium
-"
-"
-
-200
-
-préparations pour nourrissons et
-préparations de suite
 animaux marins
 
-10
 150
 
 denrées alimentaires de moindre
@@ -33054,6 +33047,21 @@ préparations de suite
 5
 1
 1
+
+"
+"
+"
+Tous les autres
+nucléides artificiels
+"
+"
+"
+Tritium
+"
+"
+
+200
+
 10
 
 12500
@@ -33087,7 +33095,7 @@ autres
 
 autres
 
-O sur les substances étrangères et les composants
+O sur les substances étrangères et les composants dans les denrées alimentaires
 
 7
 
@@ -33130,8 +33138,8 @@ d’autres denrées alimentaires.
 
 R (CE) no 1881/2006 de la Commission du 19 déc. 2006 portant fixation de teneurs
 maximales pour certains contaminants dans les denrées alimentaires correspondent aux
-valeurs de tolérance, JO L 364 du 20.12.2006, p. 5; modifié en dernier lieu par le R (CE)
-no 1259/2011, JO L 320 du 3.12.2011, p. 18
+valeurs de tolérance, JO L 364 du 20.12.2006, p. 5; modifié en dernier lieu par le
+R (CE) no 1259/2011, JO L 320 du 3.12.2011, p. 18
 R (CE) no 1883/2006 de la Commission du 19 déc. 2006 portant fixation des méthodes de
 prélèvement et d’analyse d’échantillons utilisées pour le contrôle officiel des teneurs en
 dioxines et en PCB de type dioxine de certaines denrées alimentaires, JO L 364 du
