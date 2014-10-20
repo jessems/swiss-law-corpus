@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893"
 title: "Ordinanza del DFI del 26 giugno 1995 sulle sostanze estranee e sui componenti presenti negli alimenti (Ordinanza sulle sostanze estranee e sui componenti, OSoE)"
 short: "OSoE"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2893_2893_2893-20140101-it-pdf-a.pdf"
+version: "2014-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893/20141021/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2893_2893_2893-20141021-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,13 @@ presenti negli alimenti1
 817.021.23
 
 (Ordinanza sulle sostanze estranee e sui componenti, OSoE)
-del 26 giugno 1995 (Stato 1° gennaio 2014)
+del 26 giugno 1995 (Stato 21 ottobre 2014)
 
-Il Dipartimento federale dell’interno,
+Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 14, 16 capoverso 2 e 48 capoverso 1 lettera e dell’ordinanza del
 23 novembre 20052 sulle derrate alimentari e gli oggetti d’uso (ODerr),3
 ordina:
+
 Art. 1
 
 Principio
@@ -281,7 +282,6 @@ n. 396/2005 in cui sono state introdotte le concentrazioni massime applicabili r
 regolamenti. Se tramite una rettifica gli atti di modifica sono stati corretti sul
 piano materiale, tale rettifica è indicata nella colonna 6 (cfr. le referenze
 indicate nella nota 3). Se gli allegati II, IIIA o IIIB del regolamento (CE)
-n. 396/2005 sono stati modificati mediante diversi atti di modifica, tra parentesi è indicato l’allegato interessato o la modifica specifica effettuata.
 
 15
 
@@ -290,7 +290,8 @@ n. 396/2005 sono stati modificati mediante diversi atti di modifica, tra parente
 Nuovo testo giusta il n. II dell’O dell’UFSP del 7 mar. 2008 (RU 2008 793). Aggiornato
 dai n. I delle O dell’UFSP del 15 set. 2009 ( RU 2009 4741), del 16 mag. 2001 (RU 2011
 1985), del 20 apr. 2012 (RU 2012 2147) e del 25 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4715). Vedi anche le disp. trans. qui avanti.
+(RU 2013 4715). Vedi anche le disp. trans. qui avanti. La correzione del 21 ott. 2014
+concerne soltanto il testo francese (RU 2014 3289).
 Regolamento (CE) n. 396/2005 del Parlamento europeo e del Consiglio, del 23 feb. 2005,
 concernente i livelli massimi di residui di antiparassitari nei o sui prodotti alimentari e
 mangimi di origine vegetale e animale e che modifica la direttiva 91/414/CEE del
@@ -300,9 +301,11 @@ n. 293/2013, GU L 96 del 5.4.2013, pag. 1.
 5
 
 817.021.23
-1.5
 
 Derrate alimentari e oggetti d’uso
+
+n. 396/2005 sono stati modificati mediante diversi atti di modifica, tra parentesi è indicato l’allegato interessato o la modifica specifica effettuata.
+1.5
 
 Le concentrazioni massime figuranti nella colonna 4 o 5 per «derrate non
 precisate» (v. colonna 3) si riferiscono alle quantità di sostanze estranee provenienti dall’impiego nel settore non agricolo (lotta antiparassitaria e
@@ -417,12 +420,6 @@ funghi commestibili
 0500000
 0600000
 
-''
-''
-
-0700000
-0800000
-
 alghe marine
 leguminose secche
 semi e frutti
@@ -430,8 +427,6 @@ oleaginosi
 cereali
 tè, caffè, infusioni di
 erbe e cacao
-luppolo
-spezie
 
 ''
 ''
@@ -452,8 +447,6 @@ avermectin B1a
 allegato del
 regolamento (UE) n.
 508/2011
-''
-''
 ''
 ''
 ''
@@ -485,10 +478,16 @@ mg/kg
 mg/kg
 
 ''
+''
+''
 Acechinocil
 
+0700000
+0800000
 0900000
 
+luppolo
+spezie
 piante da zucchero
 tutte le derrate
 alimentari secondo il
@@ -505,6 +504,22 @@ Acefato
 Acetamiprid
 
 0100000
+
+6
+Osservazioni
+
+''
+''
+''
+allegato del
+regolamento (UE) n.
+813/2011
+allegato del
+regolamento (UE) n.
+899/2012
+allegato del
+regolamento (UE) n.
+978/2011
 
 ''
 ''
@@ -565,27 +580,20 @@ cicoria Witloof
 erbe aromatiche
 fresche
 
+5
+
 ''
 ''
 
 0260000
 0260010
 
-''
-
-0260030
-
-''
-
-0260040
-
 legumi (freschi)
 fagioli freschi, con
 baccello
-piselli freschi, con
-baccello
-piselli freschi, senza
-baccello
+
+0.01
+0.06
 
 cavoli
 lattughe e altre
@@ -595,19 +603,6 @@ spinaci e simili
 
 5
 
-6
-Osservazioni
-
-''
-allegato del
-regolamento (UE) n.
-813/2011
-allegato del
-regolamento (UE) n.
-899/2012
-allegato del
-regolamento (UE) n.
-978/2011
 0.05
 allegato del
 regolamento (UE) n.
@@ -630,18 +625,10 @@ regolamento (UE) n.
 978/2011
 ''
 ''
-5
-
-0.01
-0.06
-
 allegato del
 regolamento (UE) n.
 978/2011
 altri
-
-0.1
-0.1
 
 7
 
@@ -669,7 +656,15 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Osservazioni
+''
+
+0260030
+
+0.1
+
+''
+
+0260040
 
 ''
 ''
@@ -683,18 +678,15 @@ Osservazioni
 0270060
 0280000
 
+piselli freschi, con
+baccello
+piselli freschi, senza
+baccello
 ortaggi a stelo
 sedano a gambo
 carciofi
 porri
 funghi commestibili
-
-0.01
-1
-0.6
-0.1
-
-altri
 
 ''
 ''
@@ -709,22 +701,6 @@ altri
 
 0500000
 0600000
-
-alghe marine
-leguminose secche
-semi e frutti
-oleaginosi
-cereali
-tè, caffè, infusioni di
-erbe e cacao
-luppolo
-spezie
-piante da zucchero
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-frutta
 
 ''
 ''
@@ -760,6 +736,15 @@ Acibenzolar-Smetile
 5
 
 6
+Osservazioni
+
+0.1
+0.01
+1
+0.6
+0.1
+
+altri
 
 allegato del
 regolamento (UE) n.
@@ -767,6 +752,23 @@ regolamento (UE) n.
 ''
 ''
 ''
+
+alghe marine
+leguminose secche
+semi e frutti
+oleaginosi
+cereali
+tè, caffè, infusioni di
+erbe e cacao
+luppolo
+spezie
+piante da zucchero
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+frutta
+
 ''
 ''
 ''
@@ -811,19 +813,6 @@ foglie di vite
 ''
 ''
 ''
-
-0254000
-0255000
-0256000
-
-crescione acquatico
-cicoria Witloof
-erbe aromatiche
-fresche
-
-''
-''
-''
 ''
 eccetto spinaci;
 acido libero
@@ -833,9 +822,6 @@ compreso
 allegato del
 regolamento (UE) n.
 897/2012
-''
-''
-''
 
 817.021.23
 
@@ -860,6 +846,14 @@ Valore di Valore
 tolleranza limite
 mg/kg
 mg/kg
+
+''
+''
+''
+
+0254000
+0255000
+0256000
 
 ''
 ''
@@ -891,6 +885,10 @@ mg/kg
 0900000
 1000000
 
+crescione acquatico
+cicoria Witloof
+erbe aromatiche
+fresche
 legumi (freschi)
 ortaggi a stelo
 funghi commestibili
@@ -911,6 +909,8 @@ terrestri
 Acido fosfonico
 ''
 
+5
+
 6
 Osservazioni
 
@@ -926,7 +926,18 @@ Osservazioni
 ''
 ''
 ''
+''
+''
+''
 v. anche fosetil-Al
+
+0151000
+
+''
+Acido gibberellico
+
+Acido naftilacetico,
+1Aclonifen
 
 Acrinatrina
 ''
@@ -938,10 +949,6 @@ Alaclor
 Aldicarb
 
 0900010
-
-Alossifop
-
-0100000
 
 uve da tavola e da
 vino
@@ -966,23 +973,6 @@ decreto della
 colonna 6
 barbabietole da
 zucchero
-frutta
-
-0151000
-
-0211000
-
-patate
-
-''
-Acido gibberellico
-
-Acido naftilacetico,
-1Aclonifen
-
-''
-
-5
 
 50
 100
@@ -1004,10 +994,6 @@ regolamento (UE) n.
 
 solfossido e solfone
 compresi
-allegato del
-regolamento (CE) n.
-149/2008
-''
 
 9
 
@@ -1035,14 +1021,23 @@ tolleranza limite
 mg/kg
 mg/kg
 
+Alossifop
+
+0100000
+
+frutta
+
+''
 ''
 
+0211000
 0212000
 
 ''
 
 0213000
 
+patate
 ortaggi a radice e
 tubero tropicali
 altri ortaggi a radice
@@ -1101,18 +1096,15 @@ buccia commestibile
 
 ''
 ''
-''
 
 0234000
 0239000
-0240000
 
 cucurbitacee con
 buccia non
 commestibile
 mais dolce
 altri ortaggi a frutto
-cavoli
 
 10
 
@@ -1121,10 +1113,11 @@ cavoli
 6
 Osservazioni
 
+allegato del
+regolamento (CE) n.
+149/2008
 ''
-
-0.1
-
+''
 somma di alossifop,
 alossifop-R, estere
 metilico di alossifopR e coniugati di alossifop-R, espressi in
@@ -1154,10 +1147,6 @@ regolamento (CE) n.
 ''
 ''
 ''
-somma di alossifop,
-alossifop-R, estere
-metilico di alossifopR e coniugati di alossifop-R, espressi in
-alossfop-R
 
 817.021.23
 
@@ -1182,6 +1171,16 @@ Valore di Valore
 tolleranza limite
 mg/kg
 mg/kg
+
+Osservazioni
+
+''
+
+0240000
+
+cavoli
+
+0.1
 
 ''
 
@@ -1253,30 +1252,11 @@ tutte le derrate
 alimentari secondo il
 decreto della
 colonna 6
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
 
-''
-
-Amidosulfuron
-
-Aminopiralid
-
-Amisulbrom
-
-Amitraz
-
-5
-
-6
-Osservazioni
-
+somma di alossifop,
+alossifop-R, estere
+metilico di alossifopR e coniugati di alossifop-R, espressi in
+alossfop-R
 allegato del
 regolamento (CE) n.
 149/2008
@@ -1292,7 +1272,17 @@ regolamento (CE) n.
 ''
 ''
 
+''
+
+Amidosulfuron
+
+Aminopiralid
+
+5
+
 0.1
+
+6
 
 ''
 ''
@@ -1314,12 +1304,6 @@ regolamento (UE) n.
 allegato del
 regolamento (UE) n.
 251/2013
-allegato del
-regolamento (UE) n.
-897/2012
-allegato del
-regolamento (CE) n.
-149/2008
 
 11
 
@@ -1347,6 +1331,10 @@ tolleranza limite
 mg/kg
 mg/kg
 
+Amisulbrom
+
+Amitraz
+
 Amitrolo
 
 Anilazina
@@ -1362,10 +1350,6 @@ Azadiractina
 Azimsulfuron
 
 Azinfos etile
-
-Azinfos metile
-
-Azociclotin
 
 12
 
@@ -1389,15 +1373,6 @@ tutte le derrate
 alimentari secondo il
 decreto della
 colonna 6
-
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
 tutte le derrate
 alimentari secondo il
 decreto della
@@ -1407,6 +1382,14 @@ alimentari secondo il
 decreto della
 colonna 6
 
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
 tutte le derrate
 alimentari secondo il
 decreto della
@@ -1418,6 +1401,12 @@ colonna 6
 Osservazioni
 
 allegato del
+regolamento (UE) n.
+897/2012
+allegato del
+regolamento (CE) n.
+149/2008
+allegato del
 regolamento (CE) n.
 149/2008
 allegato del
@@ -1446,17 +1435,6 @@ regolamento (CE) n.
 allegato del
 regolamento (CE) n.
 149/2008
-allegato del
-regolamento (CE) n.
-149/2008 (modifica
-dell'allegato II) e
-allegato del
-regolamento (CE) n.
-839/2008 (modifica
-dell'allegato IIIB)
-allegato del
-regolamento (UE) n.
-899/2012
 
 817.021.23
 
@@ -1482,7 +1460,14 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Azossistrobina
+Azinfos metile
+
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+
+Azociclotin
 
 tutte le derrate
 alimentari secondo il
@@ -1500,6 +1485,12 @@ tutte le derrate
 alimentari secondo il
 decreto della
 colonna 6
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+
+Azossistrobina
 
 Barbano
 
@@ -1509,25 +1500,54 @@ Benalaxil
 
 Benfluralin
 
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+
+Benfuracarb
+
 Benomil
 Bentazone
 
 Bentiavalicarb
+''
 
 0100000
 
-''
-''
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+frutta
 
 0211000
-0212000
 
-''
+patate
 
-0213000
+5
 
+6
 Osservazioni
 
+allegato del
+regolamento (CE) n.
+149/2008 (modifica
+dell'allegato II) e
+allegato del
+regolamento (CE) n.
+839/2008 (modifica
+dell'allegato IIIB)
+allegato del
+regolamento (UE) n.
+899/2012
+allegato del
+regolamento (UE) n.
+270/2012
 allegato del
 regolamento (CE) n.
 149/2008
@@ -1552,52 +1572,10 @@ v. carbendazim
 allegato del
 regolamento (UE) n.
 270/2012
-
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-frutta
-patate
-ortaggi a radice e
-tubero tropicali
-altri ortaggi a radice
-e tubero, escluse le
-barbabietole da
-zucchero
-
-6
-
-allegato del
-regolamento (UE) n.
-270/2012
-
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-
-Benfuracarb
-
-5
-
 allegato del
 regolamento (CE) n.
 149/2008
 ''
-''
-0.01
-
-eccetto carote;
-bentiavalicarbisopropile (KIF-230
-R-L) e relativi
-enantiomero (KIF230 S-D) e
-diastereomeri (KIF230 R-L e KIF-230
-S-D)
 
 13
 
@@ -1625,7 +1603,22 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Osservazioni
+''
+
+0212000
+
+''
+
+0213000
+
+ortaggi a radice e
+tubero tropicali
+altri ortaggi a radice
+e tubero, escluse le
+barbabietole da
+zucchero
+
+0.01
 
 ''
 
@@ -1673,24 +1666,23 @@ lattughe e altre
 insalate, comprese le
 brassicacee
 
+14
+
+5
+
+6
+Osservazioni
+
 ''
 
-0252000
+0.2
 
-spinaci e simili
-
-''
-''
-''
-
-0253000
-0254000
-0255000
-
-foglie di vite
-crescione acquatico
-cicoria Witloof
-
+eccetto carote;
+bentiavalicarbisopropile (KIF-230
+R-L) e relativi
+enantiomero (KIF230 S-D) e
+diastereomeri (KIF230 R-L e KIF-230
+S-D)
 bentiavalicarbisopropile (KIF-230
 R-L) e relativi
 enantiomero (KIF230 S-D) e
@@ -1716,26 +1708,6 @@ R-L) e relativi
 enantiomero (KIF230 S-D) e
 diastereomeri (KIF230 R-L e KIF-230
 S-D)
-allegato del
-regolamento (CE) n.
-149/2008
-''
-''
-bentiavalicarbisopropile (KIF-230
-R-L) e relativi
-enantiomero (KIF230 S-D) e
-diastereomeri (KIF230 R-L e KIF-230
-S-D)
-
-14
-
-0.2
-
-0.2
-
-5
-
-6
 
 817.021.23
 
@@ -1760,6 +1732,24 @@ Valore di Valore
 tolleranza limite
 mg/kg
 mg/kg
+
+''
+
+0252000
+
+spinaci e simili
+
+''
+''
+''
+
+0253000
+0254000
+0255000
+
+foglie di vite
+crescione acquatico
+cicoria Witloof
 
 ''
 
@@ -1825,15 +1815,10 @@ Bifenile
 ''
 ''
 ''
-Bifenox
 
 0632030
 0810090
 0870010
-
-Bifentrin
-
-0110000
 
 mele
 tutte le derrate
@@ -1847,35 +1832,24 @@ fresche
 mate
 noce moscata
 macis
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-agrumi
 
-''
-''
-''
-''
-''
-
-0120000
-0130000
-0140000
-0151010
-0151020
-
-frutta con guscio
-frutta a granelli
-frutta a nocciolo
-uve da tavola
-uve da vino
+0.2
 
 5
 
 6
 Osservazioni
 
+allegato del
+regolamento (CE) n.
+149/2008
+''
+''
+bentiavalicarbisopropile (KIF-230
+R-L) e relativi
+enantiomero (KIF230 S-D) e
+diastereomeri (KIF230 R-L e KIF-230
+S-D)
 allegato del
 regolamento (CE) n.
 149/2008
@@ -1891,6 +1865,7 @@ regolamento (CE) n.
 ''
 ''
 v. bentiavalicarb
+
 0.01
 allegato del
 regolamento (UE) n.
@@ -1900,17 +1875,6 @@ regolamento (UE) n.
 0.5
 1
 1
-allegato del
-regolamento (CE) n.
-149/2008
-allegato del
-regolamento (UE) n.
-441/2012
-''
-''
-''
-0.2
-0.2
 
 15
 
@@ -1938,10 +1902,37 @@ tolleranza limite
 mg/kg
 mg/kg
 
+Bifenox
+
+Bifentrin
+
+0110000
+
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+agrumi
+
+''
+''
+''
+''
+''
 ''
 
+0120000
+0130000
+0140000
+0151010
+0151020
 0152000
 
+frutta con guscio
+frutta a granelli
+frutta a nocciolo
+uve da tavola
+uve da vino
 fragole
 
 ''
@@ -2008,41 +1999,34 @@ buccia commestibile
 0.1
 
 ''
-''
-''
 
 0234000
-0239000
-0241000
 
 cucurbitacee con
 buccia non
 commestibile
 mais dolce
-altri ortaggi a frutto
-cavoli a
-infiorescenza
-
-''
-''
-''
-''
-
-0242000
-0243000
-0244000
-0251000
-
-''
-''
-
-0252000
-0253000
 
 16
 
+5
+
 6
 Osservazioni
+
+allegato del
+regolamento (CE) n.
+149/2008
+allegato del
+regolamento (UE) n.
+441/2012
+''
+''
+''
+0.2
+0.2
+
+1
 
 allegato del
 regolamento (UE) n.
@@ -2051,7 +2035,6 @@ eccetto altri <frutti di
 piante arbustive
 (specie di Rubus)>
 
-1
 0.1
 0.1
 
@@ -2069,17 +2052,9 @@ ortaggi a bulbo
 solanacee
 
 0.1
-
-cavoli a testa
-cavoli a foglia
-cavoli rapa
-lattughe e altre
-insalate, comprese le
-brassicacee
-spinaci e simili
-foglie di vite
-
-5
+0.05
+0.1
+0.2
 
 eccetto ribes a
 grappoli (rosso, nero
@@ -2090,10 +2065,6 @@ regolamento (UE) n.
 441/2012
 eccetto patate
 
-0.05
-0.1
-0.2
-
 eccetto melanzane,
 pomodori
 
@@ -2101,16 +2072,6 @@ allegato del
 regolamento (UE) n.
 441/2012
 
-0.1
-0.1
-allegato del
-regolamento (UE) n.
-441/2012
-1
-0.1
-0.1
-2
-0.1
 0.1
 
 817.021.23
@@ -2139,18 +2100,50 @@ mg/kg
 
 ''
 ''
+
+0239000
+0241000
+
+altri ortaggi a frutto
+cavoli a
+infiorescenza
+
+0.1
+
+''
+''
+''
 ''
 
+0242000
+0243000
+0244000
+0251000
+
+''
+''
+''
+''
+''
+
+0252000
+0253000
 0254000
 0255000
 0256000
-
-0.1
 
 ''
 
 0260000
 
+cavoli a testa
+cavoli a foglia
+cavoli rapa
+lattughe e altre
+insalate, comprese le
+brassicacee
+spinaci e simili
+foglie di vite
 crescione acquatico
 cicoria Witloof
 erbe aromatiche
@@ -2161,8 +2154,6 @@ legumi (freschi)
 
 0260010
 
-0.5
-
 ''
 ''
 ''
@@ -2170,12 +2161,6 @@ legumi (freschi)
 0270000
 0280000
 0300000
-
-fagioli freschi, con
-baccello
-ortaggi a stelo
-funghi commestibili
-leguminose secche
 
 ''
 
@@ -2202,9 +2187,6 @@ Bitertanolo
 ''
 ''
 ''
-''
-''
-''
 
 0100000
 0120000
@@ -2212,10 +2194,12 @@ Bitertanolo
 0140010
 0140020
 0140030
-0140040
-0163020
-0200000
 
+fagioli freschi, con
+baccello
+ortaggi a stelo
+funghi commestibili
+leguminose secche
 semi e frutti
 oleaginosi
 cereali
@@ -2234,36 +2218,22 @@ frutta a granelli
 albicocche
 ciliege
 pesche
-prugne
-banane
-ortaggi
-
-0231010
-0232010
-0232020
-0232030
-0300000
-0401000
-
-pomodori
-cetrioli
-cetriolini
-zucchine
-leguminose secche
-semi oleaginosi
-
-''
-''
-''
-''
-''
-''
 
 5
 
 6
 Osservazioni
 
+allegato del
+regolamento (UE) n.
+441/2012
+1
+0.1
+0.1
+2
+0.1
+0.1
+0.1
 2
 0.1
 0.1
@@ -2271,6 +2241,7 @@ Osservazioni
 eccetto fagioli
 freschi, con baccello
 
+0.5
 0.1
 0.1
 allegato del
@@ -2294,20 +2265,6 @@ altra
 1
 1
 1
-2
-3
-0.05
-
-0.5
-0.5
-0.5
-0.05
-0.1
-
-eccetto cetrioli,
-cetriolini, pomodori,
-zucchine
-3
 
 17
 
@@ -2338,14 +2295,44 @@ mg/kg
 ''
 ''
 ''
+
+0140040
+0163020
+0200000
+
+prugne
+banane
+ortaggi
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
 ''
 Bixafen
 
+0231010
+0232010
+0232020
+0232030
+0300000
+0401000
 0500000
 0610000
 0700000
 0800000
 
+pomodori
+cetrioli
+cetriolini
+zucchine
+leguminose secche
+semi oleaginosi
 cereali
 tè
 luppolo
@@ -2363,11 +2350,6 @@ alimentari secondo il
 decreto della
 colonna 6
 agrumi
-
-0.05
-0.1
-0.1
-0.1
 
 Boscalid
 
@@ -2400,23 +2382,10 @@ Bromopropilato
 0400000
 
 ''
-''
 
 0500000
-0600000
-
-''
-''
-''
-Bromoxinil
-
-Bromuconazolo
 
 18
-
-0700000
-0800000
-0900000
 
 frutta con guscio
 frutta a granelli
@@ -2429,25 +2398,30 @@ leguminose secche
 semi e frutti
 oleaginosi
 cereali
-tè, caffè, infusioni di
-erbe e cacao
-luppolo
-spezie
-piante da zucchero
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
 
 5
 
 6
 Osservazioni
 
+2
+3
+0.05
+
+eccetto cetrioli,
+cetriolini, pomodori,
+zucchine
+3
+
+0.5
+0.5
+0.5
+0.05
+0.1
+0.05
+0.1
+0.1
+0.1
 allegato del
 regolamento (UE) n.
 270/2012
@@ -2471,16 +2445,6 @@ regolamento (UE) n.
 ''
 ''
 ''
-''
-''
-''
-''
-allegato del
-regolamento (CE) n.
-149/2008
-allegato del
-regolamento (CE) n.
-149/2008
 
 817.021.23
 
@@ -2506,27 +2470,41 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Osservazioni
+0600000
+
+tè, caffè, infusioni di
+erbe e cacao
+luppolo
+spezie
+piante da zucchero
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+frutta
+agrumi
+
+''
+''
+''
+''
+Bromoxinil
+
+0700000
+0800000
+0900000
+
+Bromuconazolo
 
 Bromuro ione
 ''
 
 0100000
 0110000
-
-frutta
-agrumi
-
-10
-
-0120000
-0152000
-
-altra, fresca
-allegato del
-regolamento (CE) n.
-839/2008
-''
 
 ''
 ''
@@ -2558,7 +2536,29 @@ leguminose secche
 0500000
 0600000
 
+0120000
+0152000
+
 6
+Osservazioni
+
+''
+''
+''
+''
+allegato del
+regolamento (CE) n.
+149/2008
+allegato del
+regolamento (CE) n.
+149/2008
+10
+
+altra, fresca
+allegato del
+regolamento (CE) n.
+839/2008
+''
 
 20
 50
@@ -2601,44 +2601,6 @@ mele
 
 ''
 ''
-
-0130020
-0140000
-
-pere
-frutta a nocciolo
-
-0.2
-
-''
-
-0150000
-
-''
-''
-''
-''
-
-0160000
-0200000
-0300000
-0400000
-
-''
-
-0500000
-
-bacche e piccola
-frutta
-frutta varia
-ortaggi
-leguminose secche
-semi e frutti
-oleaginosi
-cereali
-
-''
-''
 ''
 Bupirimate
 
@@ -2667,16 +2629,6 @@ come bupirimate
 etirimol compreso,
 calcolato come
 bupirimate
-''
-allegato del
-regolamento (CE) n.
-149/2008
-''
-''
-''
-''
-''
-''
 
 19
 
@@ -2704,8 +2656,47 @@ tolleranza limite
 mg/kg
 mg/kg
 
+Osservazioni
+
+''
+''
+
+0130020
+0140000
+
+pere
+frutta a nocciolo
+
+0.2
+
+''
+
+0150000
+
+''
+''
+''
+''
+
+0160000
+0200000
+0300000
+0400000
+
+''
+''
+
+0500000
 0600000
 
+bacche e piccola
+frutta
+frutta varia
+ortaggi
+leguminose secche
+semi e frutti
+oleaginosi
+cereali
 tè, caffè, infusioni di
 erbe e cacao
 luppolo
@@ -2714,6 +2705,11 @@ piante da zucchero
 agrumi
 
 ''
+allegato del
+regolamento (CE) n.
+149/2008
+''
+
 ''
 ''
 ''
@@ -2762,29 +2758,10 @@ Buprofezin
 0400000
 
 ''
-''
 
 0500000
-0600000
-
-''
-''
-''
-Butilato
-''
-Butraline
-''
-Cadusafos
 
 20
-
-0700000
-0800000
-0900000
-0700000
-0800000
-0700000
-0800000
 
 frutta con guscio
 frutta a granelli
@@ -2806,24 +2783,16 @@ leguminose secche
 semi e frutti
 oleaginosi
 cereali
-tè, caffè, infusioni di
-erbe e cacao
-luppolo
-spezie
-piante da zucchero
-luppolo
-spezie
-luppolo
-spezie
-alimenti per lattanti
-e alimenti di
-proseguimento
 
 5
 
 6
-Osservazioni
 
+''
+''
+''
+''
+''
 ''
 ''
 ''
@@ -2836,15 +2805,16 @@ regolamento (UE) n.
 ''
 ''
 0.05
+
+0.05
+
 allegato del
 regolamento (UE) n.
 520/2011
 altri
 
-0.05
 0.1
 0.1
-
 allegato del
 regolamento (UE) n.
 520/2011
@@ -2853,19 +2823,6 @@ regolamento (UE) n.
 ''
 ''
 ''
-''
-''
-''
-''
-0.05
-0.05
-0.02
-0.02
-0.006
-
-riferito alla
-preparazione pronta
-al consumo
 
 817.021.23
 
@@ -2891,17 +2848,49 @@ tolleranza limite
 mg/kg
 mg/kg
 
-''
+0600000
 
-Camfecloro
-
-0500000
-
+tè, caffè, infusioni di
+erbe e cacao
+luppolo
+spezie
+piante da zucchero
+luppolo
+spezie
+luppolo
+spezie
+alimenti per lattanti
+e alimenti di
+proseguimento
 alimenti a base di
 cereali e altri
 alimenti destinati ai
 lattanti e ai bambini
 cereali
+
+''
+''
+''
+''
+Butilato
+''
+Butraline
+''
+Cadusafos
+
+0700000
+0800000
+0900000
+0700000
+0800000
+0700000
+0800000
+
+''
+
+Camfecloro
+
+0500000
 
 ''
 ''
@@ -2953,14 +2942,6 @@ agrumi
 0140040
 0140990
 
-''
-
-0151000
-
-''
-
-0152000
-
 frutta con guscio
 frutta a granelli
 albicocche
@@ -2969,45 +2950,26 @@ pesche
 prugne
 altra <frutta a
 nocciolo>
-uve da tavola e da
-vino
-fragole
-
-''
-
-0153000
-
-''
-
-0154000
-
-''
-''
-
-0160000
-0210000
-
-''
-
-0220000
-
-frutti di piante
-arbustive (specie di
-Rubus)
-altre bacche e
-piccola frutta
-frutta varia
-ortaggi a radice e
-tubero
-ortaggi a bulbo
 
 5
-
-0.006
 
 6
 Osservazioni
 
+''
+''
+''
+''
+0.05
+0.05
+0.02
+0.02
+0.006
+0.006
+
+riferito alla
+preparazione pronta
+al consumo
 ''
 
 0.1
@@ -3045,18 +3007,6 @@ regolamento (UE) n.
 4
 7
 1
-3
-
-singolarmente o
-insieme a folpet
-allegato del
-regolamento (UE) n.
-251/2013
-''
-''
-''
-''
-''
 
 21
 
@@ -3087,20 +3037,62 @@ mg/kg
 Osservazioni
 
 ''
+
+0151000
+
+3
+
 ''
 
+0152000
+
+uve da tavola e da
+vino
+fragole
+
+''
+
+0153000
+
+singolarmente o
+insieme a folpet
+allegato del
+regolamento (UE) n.
+251/2013
+''
+
+''
+
+0154000
+
+''
+''
+
+0160000
+0210000
+
+''
+''
+''
+
+0220000
 0231000
 0231010
 
+frutti di piante
+arbustive (specie di
+Rubus)
+altre bacche e
+piccola frutta
+frutta varia
+ortaggi a radice e
+tubero
+ortaggi a bulbo
 solanacee
 pomodori
 
 0.02
 2
-
-altre
-singolarmente o
-insieme a folpet
 
 ''
 ''
@@ -3157,13 +3149,9 @@ buccia commestibile
 
 ''
 ''
-''
-''
 
 0700000
 0800000
-0900000
-1000000
 
 cucurbitacee con
 buccia non
@@ -3185,28 +3173,20 @@ tè, caffè, infusioni di
 erbe e cacao
 luppolo
 spezie
-piante da zucchero
-prodotti di origine
-animale - animali
-terrestri
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-frutta
-
-Carbaril
-
-Carbendazim
 
 22
-
-0100000
 
 5
 
 6
 
+''
+''
+''
+''
+altre
+singolarmente o
+insieme a folpet
 singolarmente o
 insieme a folpet
 allegato del
@@ -3227,19 +3207,6 @@ regolamento (UE) n.
 ''
 ''
 ''
-''
-''
-allegato del
-regolamento (UE) n.
-899/2012
-
-0.1
-
-altra; somma di
-benomil e
-carbendazim,
-espressa in
-carbendazim
 
 817.021.23
 
@@ -3265,10 +3232,22 @@ tolleranza limite
 mg/kg
 mg/kg
 
-5
+0900000
+1000000
 
-6
-Osservazioni
+0100000
+
+piante da zucchero
+prodotti di origine
+animale - animali
+terrestri
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+frutta
+
+0.1
 
 ''
 
@@ -3318,17 +3297,6 @@ fragole
 papaie
 ortaggi
 
-somma di benomil e
-carbendazim,
-espressa in
-carbendazim
-''
-''
-''
-''
-''
-''
-
 0.5
 0.2
 0.1
@@ -3366,14 +3334,6 @@ pomodori
 
 0260030
 
-''
-''
-''
-
-0280010
-0300000
-0401000
-
 melanzane
 okra, gombo
 cavoli di Bruxelles
@@ -3385,26 +3345,38 @@ fagioli freschi, con
 baccello
 piselli freschi, con
 baccello
-funghi coltivati
-leguminose secche
-semi oleaginosi
 
 ''
+''
+Carbaril
 
-0401070
+Carbendazim
 
-semi di soia
+5
 
-0.2
+6
+Osservazioni
 
 ''
-
-0500010
-
-orzo
-
-2
-
+''
+allegato del
+regolamento (UE) n.
+899/2012
+altra; somma di
+benomil e
+carbendazim,
+espressa in
+carbendazim
+somma di benomil e
+carbendazim,
+espressa in
+carbendazim
+''
+''
+''
+''
+''
+''
 ''
 ''
 altri; somma di
@@ -3429,23 +3401,6 @@ carbendazim
 
 0.2
 
-''
-
-1
-0.1
-0.1
-
-''
-''
-eccetto semi di soia;
-somma di benomil e
-carbendazim,
-espressa in
-carbendazim
-somma di benomil e
-carbendazim,
-espressa in
-carbendazim
 ''
 
 23
@@ -3479,16 +3434,35 @@ Osservazioni
 ''
 ''
 ''
-''
-''
-Carbetamide
 
+0280010
+0300000
+0401000
+
+funghi coltivati
+leguminose secche
+semi oleaginosi
+
+1
+0.1
+0.1
+
+''
+
+0401070
+
+semi di soia
+
+0.2
+
+0500010
 0500050
 0500070
 0500090
 0700000
 0800000
 
+orzo
 avena
 segale
 frumento
@@ -3521,19 +3495,8 @@ decreto della
 colonna 6
 farina di cereali
 cereali
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
 
+2
 2
 0.1
 0.1
@@ -3542,12 +3505,32 @@ colonna 6
 
 ''
 ''
+eccetto semi di soia;
+somma di benomil e
+carbendazim,
+espressa in
+carbendazim
+somma di benomil e
+carbendazim,
+espressa in
+carbendazim
+''
+''
+''
 ''
 ''
 ''
 allegato del
 regolamento (CE) n.
 149/2008
+
+''
+''
+''
+''
+''
+''
+Carbetamide
 
 Carbossina
 0500000
@@ -3569,11 +3552,6 @@ Cianammide
 Cianuro di idrogeno
 ''
 0500000
-Ciclanilide
-
-Ciclopropene, 1MetilCiclossidim
-
-Ciexatin
 
 24
 
@@ -3600,16 +3578,6 @@ regolamento (CE) n.
 149/2008
 6
 15
-allegato del
-regolamento (CE) n.
-149/2008
-allegato del
-regolamento (CE) n.
-149/2008
-allegato del
-regolamento (CE) n.
-149/2008
-v. azociclotin
 
 817.021.23
 
@@ -3635,6 +3603,24 @@ tolleranza limite
 mg/kg
 mg/kg
 
+Ciclanilide
+
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+
+Ciclopropene, 1MetilCiclossidim
+
+Ciexatin
 Ciflufenamid
 
 Ciflutrin
@@ -3684,38 +3670,25 @@ fragole
 
 0153000
 
-''
-
-0154000
-
-''
-''
-
-0160000
-0210000
-
-''
-''
-
-0220000
-0231000
-
 frutti di piante
 arbustive (specie di
 Rubus)
-altre bacche e
-piccola frutta
-frutta varia
-ortaggi a radice e
-tubero
-ortaggi a bulbo
-solanacee
 
 5
 
 6
 Osservazioni
 
+allegato del
+regolamento (CE) n.
+149/2008
+allegato del
+regolamento (CE) n.
+149/2008
+allegato del
+regolamento (CE) n.
+149/2008
+v. azociclotin
 allegato del
 regolamento (UE) n.
 978/2011
@@ -3755,18 +3728,6 @@ regolamento (CE) n.
 839/2008 (modifica
 dell'allegato IIIB)
 ''
-''
-''
-''
-
-0.02
-
-''
-altre; ciflutrin
-incluse altre miscele
-degli isomeri
-costituenti (somma
-degli isomeri)
 
 25
 
@@ -3794,7 +3755,31 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Osservazioni
+''
+
+0154000
+
+''
+''
+
+0160000
+0210000
+
+''
+''
+
+0220000
+0231000
+
+altre bacche e
+piccola frutta
+frutta varia
+ortaggi a radice e
+tubero
+ortaggi a bulbo
+solanacee
+
+0.02
 
 ''
 
@@ -3844,6 +3829,37 @@ cavoli a
 infiorescenza
 cavoli a testa
 
+''
+
+0242020
+
+cavoli cappucci
+
+''
+
+0243000
+
+cavoli a foglia
+
+26
+
+5
+
+6
+Osservazioni
+
+''
+''
+''
+
+0.3
+
+''
+altre; ciflutrin
+incluse altre miscele
+degli isomeri
+costituenti (somma
+degli isomeri)
 ciflutrin incluse altre
 miscele degli isomeri
 costituenti (somma
@@ -3859,49 +3875,10 @@ regolamento (CE) n.
 839/2008 (modifica
 dell'allegato IIIB)
 ''
-
-''
-
-0242020
-
-cavoli cappucci
-
-''
-
-0243000
-
-cavoli a foglia
-
-''
-
-0243010
-
-cavoli cinesi
-
-0.3
-
-''
-''
-
-0243020
-0244000
-
-cavoli ricci
-cavoli rapa
-
-0.3
-
-26
-
-5
-
-0.3
-
-6
-
 ''
 ''
 ''
+
 0.2
 
 0.3
@@ -3923,19 +3900,6 @@ altre miscele degli
 isomeri costituenti
 (somma degli
 isomeri)
-ciflutrin incluse altre
-miscele degli isomeri
-costituenti (somma
-degli isomeri)
-''
-allegato del
-regolamento (UE) n.
-893/2010 (modifica
-dell'allegato II) e
-allegato del
-regolamento (CE) n.
-839/2008 (modifica
-dell'allegato IIIB)
 
 817.021.23
 
@@ -3961,7 +3925,24 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Osservazioni
+''
+
+0243010
+
+cavoli cinesi
+
+0.3
+
+''
+''
+
+0243020
+0244000
+
+cavoli ricci
+cavoli rapa
+
+0.3
 
 ''
 
@@ -3970,8 +3951,6 @@ Osservazioni
 lattughe e altre
 insalate, comprese le
 brassicacee
-
-0.5
 
 ''
 
@@ -4034,6 +4013,26 @@ spezie
 barbabietole da
 zucchero
 
+0.5
+
+5
+
+6
+Osservazioni
+
+ciflutrin incluse altre
+miscele degli isomeri
+costituenti (somma
+degli isomeri)
+''
+allegato del
+regolamento (UE) n.
+893/2010 (modifica
+dell'allegato II) e
+allegato del
+regolamento (CE) n.
+839/2008 (modifica
+dell'allegato IIIB)
 ciflutrin incluse altre
 miscele degli isomeri
 costituenti (somma
@@ -4050,26 +4049,6 @@ dell'allegato IIIB)
 ''
 ''
 ''
-
-''
-
-1000000
-
-Cimoxanil
-
-prodotti di origine
-animale - animali
-terrestri
-
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-
-5
-
-6
-
 ''
 ''
 ''
@@ -4086,17 +4065,6 @@ ciflutrin incluse altre
 miscele degli isomeri
 costituenti (somma
 degli isomeri)
-allegato del
-regolamento (UE) n.
-893/2010 (modifica
-dell'allegato II) e
-allegato del
-regolamento (CE) n.
-839/2008 (modifica
-dell'allegato IIIB)
-allegato del
-regolamento (UE) n.
-978/2011
 
 27
 
@@ -4123,6 +4091,16 @@ Valore di Valore
 tolleranza limite
 mg/kg
 mg/kg
+
+1000000
+
+prodotti di origine
+animale - animali
+terrestri
+
+''
+
+Cimoxanil
 
 Cinidon-etile
 
@@ -4177,25 +4155,42 @@ Cipermetrina
 0600000
 
 ''
-''
-''
-Ciproconazolo
-''
-''
-''
-''
+
+0700000
 
 28
 
-0700000
-0800000
-0900000
-0110000
-0120000
-0130000
-0140000
-0151000
+legumi (freschi)
+ortaggi a stelo
+funghi commestibili
+alghe marine
+leguminose secche
+semi e frutti
+oleaginosi
+cereali
+tè, caffè, infusioni di
+erbe e cacao
+luppolo
 
+6
+Osservazioni
+
+allegato del
+regolamento (UE) n.
+893/2010 (modifica
+dell'allegato II) e
+allegato del
+regolamento (CE) n.
+839/2008 (modifica
+dell'allegato IIIB)
+allegato del
+regolamento (UE) n.
+978/2011
+
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
 tutte le derrate
 alimentari secondo il
 decreto della
@@ -4216,8 +4211,7 @@ cicoria Witloof
 erbe aromatiche
 fresche
 
-6
-Osservazioni
+5
 
 allegato del
 regolamento (CE) n.
@@ -4243,41 +4237,9 @@ regolamento (UE) n.
 ''
 ''
 ''
-
-legumi (freschi)
-ortaggi a stelo
-funghi commestibili
-alghe marine
-leguminose secche
-semi e frutti
-oleaginosi
-cereali
-tè, caffè, infusioni di
-erbe e cacao
-luppolo
-spezie
-piante da zucchero
-agrumi
-frutta con guscio
-frutta a granelli
-frutta a nocciolo
-uve da tavola e da
-vino
-
-5
-
 ''
 ''
 ''
-''
-''
-allegato del
-regolamento (UE) n.
-34/2013
-''
-''
-0.1
-0.02
 
 817.021.23
 
@@ -4304,9 +4266,36 @@ mg/kg
 mg/kg
 
 ''
+''
+Ciproconazolo
+
+0800000
+0900000
+0110000
+
+spezie
+piante da zucchero
+agrumi
+
+''
+''
+''
+''
+
+0120000
+0130000
+0140000
+0151000
+
+''
 
 0152000
 
+frutta con guscio
+frutta a granelli
+frutta a nocciolo
+uve da tavola e da
+vino
 fragole
 
 ''
@@ -4337,22 +4326,6 @@ fragole
 
 0252000
 
-frutti di piante
-arbustive (specie di
-Rubus)
-altre bacche e
-piccola frutta
-frutta varia
-ortaggi a radice e
-tubero
-ortaggi a bulbo
-ortaggi a frutto
-cavoli
-lattughe e altre
-insalate, comprese le
-brassicacee
-spinaci e simili
-
 ''
 ''
 ''
@@ -4369,7 +4342,6 @@ spinaci e simili
 ''
 ''
 ''
-''
 
 0260000
 0270000
@@ -4377,28 +4349,22 @@ spinaci e simili
 0270030
 0270050
 0270060
-0280000
 
-''
-''
-''
-
-0290000
-0300000
-0400000
-
-''
-''
-
-0500000
-0600000
-
-''
-''
-
-0700000
-0800000
-
+frutti di piante
+arbustive (specie di
+Rubus)
+altre bacche e
+piccola frutta
+frutta varia
+ortaggi a radice e
+tubero
+ortaggi a bulbo
+ortaggi a frutto
+cavoli
+lattughe e altre
+insalate, comprese le
+brassicacee
+spinaci e simili
 foglie di vite
 crescione acquatico
 cicoria Witloof
@@ -4410,22 +4376,21 @@ asparagi
 sedano a gambo
 carciofi
 porri
-funghi commestibili
-alghe marine
-leguminose secche
-semi e frutti
-oleaginosi
-cereali
-tè, caffè, infusioni di
-erbe e cacao
-luppolo
-spezie
 
 5
 
 6
 Osservazioni
 
+''
+''
+allegato del
+regolamento (UE) n.
+34/2013
+''
+''
+0.1
+0.02
 allegato del
 regolamento (UE) n.
 34/2013
@@ -4457,17 +4422,6 @@ regolamento (UE) n.
 ''
 altri
 
-allegato del
-regolamento (UE) n.
-34/2013
-''
-''
-''
-''
-''
-''
-''
-
 29
 
 817.021.23
@@ -4494,9 +4448,45 @@ tolleranza limite
 mg/kg
 mg/kg
 
+''
+
+0280000
+
+funghi commestibili
+
+''
+''
+''
+
+0290000
+0300000
+0400000
+
+''
+''
+
+0500000
+0600000
+
+''
+''
+''
+''
+
+0700000
+0800000
 0900000
 1000000
 
+alghe marine
+leguminose secche
+semi e frutti
+oleaginosi
+cereali
+tè, caffè, infusioni di
+erbe e cacao
+luppolo
+spezie
 piante da zucchero
 prodotti di origine
 animale - animali
@@ -4508,8 +4498,6 @@ colonna 6
 mais
 frutta
 
-''
-''
 Ciprodinil
 
 Ciprosulfamide
@@ -4533,40 +4521,32 @@ tubero tropicali
 0213000
 
 ''
-''
 
 0213020
-0220000
 
 altri ortaggi a radice
 e tubero, escluse le
 barbabietole da
 zucchero
 carote
-ortaggi a bulbo
-
-''
-''
-
-0231000
-0232000
-
-''
-
-0232030
 
 30
-
-solanacee
-cucurbitacee con
-buccia commestibile
-zucchine
 
 5
 
 6
 Osservazioni
 
+allegato del
+regolamento (UE) n.
+34/2013
+''
+''
+''
+''
+''
+''
+''
 ''
 ''
 allegato del
@@ -4595,19 +4575,6 @@ eccetto carote
 0.05
 
 1
-allegato del
-regolamento (UE) n.
-559/2011 (modifica
-dell'allegato II) e
-allegato del
-regolamento (CE) n.
-149/2008 (modifica
-dell'allegato IIIB)
-''
-eccetto zucchine
-
-1
-1
 
 817.021.23
 
@@ -4633,12 +4600,28 @@ tolleranza limite
 mg/kg
 mg/kg
 
-5
-
 ''
 
+0220000
+
+ortaggi a bulbo
+
+''
+''
+
+0231000
+0232000
+
+''
+''
+
+0232030
 0233000
 
+solanacee
+cucurbitacee con
+buccia commestibile
+zucchine
 cucurbitacee con
 buccia non
 commestibile
@@ -4665,6 +4648,22 @@ commestibile
 
 0254000
 
+''
+''
+
+0255000
+0256000
+
+cicoria Witloof
+erbe aromatiche
+fresche
+
+''
+
+0260000
+
+legumi (freschi)
+
 mais dolce
 altri ortaggi a frutto
 cavoli
@@ -4677,39 +4676,7 @@ bietole da foglia e da
 costa
 crescione acquatico
 
-''
-''
-
-0255000
-0256000
-
-cicoria Witloof
-erbe aromatiche
-fresche
-
-''
-''
-''
-''
-''
-
-0260000
-0270000
-0270030
-0270050
-0280000
-
-legumi (freschi)
-ortaggi a stelo
-sedano a gambo
-carciofi
-funghi commestibili
-
-''
-
-0300000
-
-leguminose secche
+5
 
 6
 Osservazioni
@@ -4723,6 +4690,20 @@ regolamento (CE) n.
 149/2008 (modifica
 dell'allegato IIIB)
 ''
+eccetto zucchine
+
+1
+1
+
+allegato del
+regolamento (UE) n.
+559/2011 (modifica
+dell'allegato II) e
+allegato del
+regolamento (CE) n.
+149/2008 (modifica
+dell'allegato IIIB)
+''
 ''
 ''
 15
@@ -4741,21 +4722,6 @@ regolamento (CE) n.
 149/2008 (modifica
 dell'allegato IIIB)
 15
-allegato del
-regolamento (UE) n.
-559/2011 (modifica
-dell'allegato II) e
-allegato del
-regolamento (CE) n.
-149/2008 (modifica
-dell'allegato IIIB)
-''
-altri
-
-0.05
-2
-2
-
 allegato del
 regolamento (UE) n.
 559/2011 (modifica
@@ -4792,8 +4758,31 @@ tolleranza limite
 mg/kg
 mg/kg
 
+Osservazioni
+
+''
+''
+''
 ''
 
+0270000
+0270030
+0270050
+0280000
+
+ortaggi a stelo
+sedano a gambo
+carciofi
+funghi commestibili
+
+0.05
+
+altri
+
+''
+''
+
+0300000
 0400000
 
 ''
@@ -4816,6 +4805,7 @@ Cletodim
 
 0100000
 
+leguminose secche
 semi e frutti
 oleaginosi
 cereali
@@ -4859,53 +4849,39 @@ arachidi
 ''
 ''
 ''
-''
 
 0401050
 0401060
 0401070
 0401090
-0402000
 
 semi di girasole
 semi di colza
 semi di soia
 semi di cotone
-frutti oleaginosi
 
 0.5
 1
 10
 0.5
 
-''
-''
-
-0500000
-0600000
-
-''
-''
-''
-
-0700000
-0800000
-0900000
-
-cereali
-tè, caffè, infusioni di
-erbe e cacao
-luppolo
-spezie
-piante da zucchero
-
 32
 
 5
 
 6
-Osservazioni
 
+2
+2
+allegato del
+regolamento (UE) n.
+559/2011 (modifica
+dell'allegato II) e
+allegato del
+regolamento (CE) n.
+149/2008 (modifica
+dell'allegato IIIB)
+''
 ''
 ''
 ''
@@ -4935,14 +4911,6 @@ setossidim
 ''
 ''
 ''
-allegato del
-regolamento (CE) n.
-839/2008
-''
-''
-''
-''
-''
 
 817.021.23
 
@@ -4968,17 +4936,69 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Clodinafop
+''
 
-Clofentezine
+0402000
 
-0110000
+frutti oleaginosi
 
+''
+''
+
+0500000
+0600000
+
+cereali
+tè, caffè, infusioni di
+erbe e cacao
+luppolo
+spezie
+piante da zucchero
 tutte le derrate
 alimentari secondo il
 decreto della
 colonna 6
 agrumi
+
+''
+''
+''
+Clodinafop
+
+0700000
+0800000
+0900000
+
+Clofentezine
+
+0110000
+
+5
+
+6
+Osservazioni
+
+allegato del
+regolamento (CE) n.
+839/2008
+''
+''
+''
+''
+''
+allegato del
+regolamento (CE) n.
+149/2008
+allegato del
+regolamento (CE) n.
+839/2008 (modifica
+dell'allegato II) e
+allegato del
+regolamento (CE) n.
+149/2008 (modifica
+dell'allegato IIIB)
+''
+''
 
 ''
 ''
@@ -4996,6 +5016,8 @@ frutta a nocciolo
 uve da tavola e da
 vino
 
+0.2
+
 ''
 ''
 
@@ -5006,13 +5028,11 @@ vino
 
 0154000
 
+0.3
+
 ''
 
 0154030
-
-''
-
-0160000
 
 fragole
 frutti di piante
@@ -5023,40 +5043,7 @@ piccola frutta
 ribes a grappoli
 (rosso, nero e
 bianco)
-frutta varia
 
-''
-
-0210000
-
-''
-''
-''
-
-0220000
-0231000
-0232000
-
-''
-
-0232010
-
-ortaggi a radice e
-tubero
-ortaggi a bulbo
-solanacee
-cucurbitacee con
-buccia commestibile
-cetrioli
-
-5
-
-6
-Osservazioni
-
-allegato del
-regolamento (CE) n.
-149/2008
 allegato del
 regolamento (CE) n.
 839/2008 (modifica
@@ -5067,39 +5054,9 @@ regolamento (CE) n.
 dell'allegato IIIB)
 ''
 ''
-0.2
-allegato del
-regolamento (CE) n.
-839/2008 (modifica
-dell'allegato II) e
-allegato del
-regolamento (CE) n.
-149/2008 (modifica
-dell'allegato IIIB)
-''
-''
-0.3
-
 altre
 
 0.5
-allegato del
-regolamento (CE) n.
-839/2008 (modifica
-dell'allegato II) e
-allegato del
-regolamento (CE) n.
-149/2008 (modifica
-dell'allegato IIIB)
-''
-
-0.02
-
-''
-''
-eccetto cetrioli
-
-0.3
 
 33
 
@@ -5129,8 +5086,35 @@ mg/kg
 
 ''
 
+0160000
+
+frutta varia
+
+''
+
+0210000
+
+''
+''
+''
+
+0220000
+0231000
+0232000
+
+''
+''
+
+0232010
 0233000
 
+ortaggi a radice e
+tubero
+ortaggi a bulbo
+solanacee
+cucurbitacee con
+buccia commestibile
+cetrioli
 cucurbitacee con
 buccia non
 commestibile
@@ -5163,6 +5147,17 @@ commestibile
 0500000
 0600000
 
+''
+''
+''
+Clomazone
+
+34
+
+0700000
+0800000
+0900000
+
 mais dolce
 altri ortaggi a frutto
 cavoli
@@ -5184,47 +5179,29 @@ tutte le derrate
 alimentari secondo il
 decreto della
 colonna 6
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-
-''
-''
-''
-Clomazone
-
-Clopiralid
-
-Clorantraniliprolo
-
-Clorbenside
-
-Clorbufam
-
-34
-
-0700000
-0800000
-0900000
 
 5
 
 6
 Osservazioni
 
+allegato del
+regolamento (CE) n.
+839/2008 (modifica
+dell'allegato II) e
+allegato del
+regolamento (CE) n.
+149/2008 (modifica
+dell'allegato IIIB)
+''
+
+0.02
+
+''
+''
+eccetto cetrioli
+
+0.3
 allegato del
 regolamento (CE) n.
 839/2008 (modifica
@@ -5250,18 +5227,6 @@ dell'allegato IIIB)
 allegato del
 regolamento (CE) n.
 1050/2009
-allegato del
-regolamento (UE) n.
-322/2012
-allegato del
-regolamento (UE) n.
-241/2013
-allegato del
-regolamento (CE) n.
-149/2008
-allegato del
-regolamento (CE) n.
-149/2008
 
 817.021.23
 
@@ -5287,10 +5252,26 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Clordano
+Clopiralid
 
 0110000
 
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
 tutte le derrate
 alimentari secondo il
 decreto della
@@ -5315,32 +5296,17 @@ decreto della
 colonna 6
 agrumi
 
-''
-''
-''
-''
-
 0120000
-0130000
-0130020
-0140000
 
 frutta con guscio
-frutta a granelli
-pere
-frutta a nocciolo
 
-''
+Clorantraniliprolo
 
-0150000
+Clorbenside
 
-''
+Clorbufam
 
-0160000
-
-bacche e piccola
-frutta
-frutta varia
+Clordano
 
 Clordecone
 ''
@@ -5357,11 +5323,25 @@ Cloridazon
 
 Clormequat
 
+''
+
 5
 
 6
 Osservazioni
 
+allegato del
+regolamento (UE) n.
+322/2012
+allegato del
+regolamento (UE) n.
+241/2013
+allegato del
+regolamento (CE) n.
+149/2008
+allegato del
+regolamento (CE) n.
+149/2008
 allegato del
 regolamento (CE) n.
 149/2008
@@ -5379,10 +5359,6 @@ regolamento (UE) n.
 allegato del
 regolamento (CE) n.
 839/2008
-
-0.05
-0.2
-
 allegato del
 regolamento (CE) n.
 822/2009, rettifica
@@ -5393,19 +5369,6 @@ allegato del
 regolamento (CE) n.
 149/2008 (modifica
 dell'allegato IIIB)
-''
-eccetto pere
-allegato del
-regolamento (CE) n.
-822/2009, rettifica
-del 10.03.2010
-(modifica
-dell'allegato II) e
-allegato del
-regolamento (CE) n.
-149/2008 (modifica
-dell'allegato IIIB)
-''
 ''
 
 35
@@ -5434,8 +5397,33 @@ tolleranza limite
 mg/kg
 mg/kg
 
+Osservazioni
+
+''
+''
 ''
 
+0130000
+0130020
+0140000
+
+frutta a granelli
+pere
+frutta a nocciolo
+
+0.05
+0.2
+
+eccetto pere
+
+''
+
+0150000
+
+''
+''
+
+0160000
 0210000
 
 ''
@@ -5456,6 +5444,9 @@ mg/kg
 0270000
 0280000
 
+bacche e piccola
+frutta
+frutta varia
 ortaggi a radice e
 tubero
 ortaggi a bulbo
@@ -5492,40 +5483,35 @@ cereali
 ''
 ''
 ''
-''
 
 0500010
 0500050
 0500070
 0500090
-0600000
 
 orzo
 avena
 segale
 frumento
-tè, caffè, infusioni di
-erbe e cacao
-
-''
-''
-''
-
-0700000
-0800000
-0900000
-
-luppolo
-spezie
-piante da zucchero
 
 36
 
 5
 
 6
-Osservazioni
 
+allegato del
+regolamento (CE) n.
+822/2009, rettifica
+del 10.03.2010
+(modifica
+dell'allegato II) e
+allegato del
+regolamento (CE) n.
+149/2008 (modifica
+dell'allegato IIIB)
+''
+''
 ''
 ''
 ''
@@ -5560,19 +5546,6 @@ segale
 5
 2
 2
-allegato del
-regolamento (CE) n.
-822/2009, rettifica
-del 10.03.2010
-(modifica
-dell'allegato II) e
-allegato del
-regolamento (CE) n.
-149/2008 (modifica
-dell'allegato IIIB)
-''
-''
-''
 
 817.021.23
 
@@ -5598,8 +5571,26 @@ tolleranza limite
 mg/kg
 mg/kg
 
+''
+
+0600000
+
+tè, caffè, infusioni di
+erbe e cacao
+
+''
+''
+''
+''
+
+0700000
+0800000
+0900000
 1000000
 
+luppolo
+spezie
+piante da zucchero
 prodotti di origine
 animale - animali
 terrestri
@@ -5611,7 +5602,6 @@ luppolo
 spezie
 frutta
 
-''
 Clorobenzilato
 
 Cloropicrin
@@ -5676,44 +5666,24 @@ sedano a gambo
 porri
 funghi commestibili
 
-''
-''
-''
-
-0290000
-0300000
-0400000
-
-''
-''
-
-0500000
-0600000
-
-''
-''
-''
-
-0700000
-0800000
-0900000
-
-alghe marine
-leguminose secche
-semi e frutti
-oleaginosi
-cereali
-tè, caffè, infusioni di
-erbe e cacao
-luppolo
-spezie
-piante da zucchero
-
 5
 
 6
 Osservazioni
 
+allegato del
+regolamento (CE) n.
+822/2009, rettifica
+del 10.03.2010
+(modifica
+dell'allegato II) e
+allegato del
+regolamento (CE) n.
+149/2008 (modifica
+dell'allegato IIIB)
+''
+''
+''
 ''
 allegato del
 regolamento (CE) n.
@@ -5744,14 +5714,6 @@ a gambo
 allegato del
 regolamento (UE) n.
 441/2012
-''
-''
-''
-''
-''
-''
-''
-''
 
 37
 
@@ -5779,17 +5741,48 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Cloroxuron
+''
+''
+''
 
-Clorpirifos
+0290000
+0300000
+0400000
 
-0110000
+''
+''
 
+0500000
+0600000
+
+alghe marine
+leguminose secche
+semi e frutti
+oleaginosi
+cereali
+tè, caffè, infusioni di
+erbe e cacao
+luppolo
+spezie
+piante da zucchero
 tutte le derrate
 alimentari secondo il
 decreto della
 colonna 6
 agrumi
+
+''
+''
+''
+Cloroxuron
+
+0700000
+0800000
+0900000
+
+Clorpirifos
+
+0110000
 
 ''
 ''
@@ -5851,28 +5844,8 @@ ortaggi a frutto
 0250000
 
 ''
-''
-''
-''
-''
 
 0260000
-0270000
-0280000
-0300000
-0400000
-
-''
-''
-
-0500000
-0600000
-
-''
-''
-
-0700000
-0800000
 
 38
 
@@ -5884,22 +5857,20 @@ cavoli rapa
 ortaggi a foglia ed
 erbe fresche
 legumi (freschi)
-ortaggi a stelo
-funghi commestibili
-leguminose secche
-semi e frutti
-oleaginosi
-cereali
-tè, caffè, infusioni di
-erbe e cacao
-luppolo
-spezie
 
 5
 
 6
 Osservazioni
 
+''
+''
+''
+''
+''
+''
+''
+''
 allegato del
 regolamento (CE) n.
 149/2008
@@ -5936,14 +5907,6 @@ regolamento (CE) n.
 ''
 ''
 ''
-''
-''
-''
-''
-''
-''
-''
-''
 
 817.021.23
 
@@ -5969,9 +5932,42 @@ tolleranza limite
 mg/kg
 mg/kg
 
+''
+''
+''
+''
+
+0270000
+0280000
+0300000
+0400000
+
+''
+''
+
+0500000
+0600000
+
+''
+''
+''
+''
+
+0700000
+0800000
 0900000
 1000000
 
+ortaggi a stelo
+funghi commestibili
+leguminose secche
+semi e frutti
+oleaginosi
+cereali
+tè, caffè, infusioni di
+erbe e cacao
+luppolo
+spezie
 piante da zucchero
 prodotti di origine
 animale - animali
@@ -5981,11 +5977,18 @@ alimentari secondo il
 decreto della
 colonna 6
 
-''
-''
 Clorpirifos metile
 
 Clorprofam
+
+Osservazioni
+
+''
+''
+''
+''
+''
+''
 
 frutta
 
@@ -6017,23 +6020,6 @@ leguminose secche
 0700000
 0800000
 
-0.1
-0.02
-0.1
-0.1
-0.1
-
-Clortiamid
-''
-Clortoluron
-
-0700000
-0800000
-
-Clotianidina
-
-0110000
-
 semi oleaginosi
 cereali
 tè
@@ -6047,25 +6033,19 @@ tutte le derrate
 alimentari secondo il
 decreto della
 colonna 6
-luppolo
-spezie
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-agrumi
 
-0120000
-
-frutta con guscio
+0.1
+0.02
+0.1
+0.1
+0.1
 
 Clortal-dimetile
 
-''
-
 6
-Osservazioni
 
+''
+''
 ''
 ''
 
@@ -6110,16 +6090,6 @@ allegato del
 regolamento (UE) n.
 899/2012
 
-0.05
-0.05
-allegato del
-regolamento (CE) n.
-149/2008
-allegato del
-regolamento (UE) n.
-441/2012
-''
-
 39
 
 817.021.23
@@ -6146,18 +6116,43 @@ tolleranza limite
 mg/kg
 mg/kg
 
+Clortiamid
+''
+Clortoluron
+
+0700000
+0800000
+
+0.05
+0.05
+
+Clotianidina
+
+0110000
+
+luppolo
+spezie
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+agrumi
+
+''
 ''
 ''
 ''
 ''
 ''
 
+0120000
 0130000
 0140000
 0151010
 0151020
 0152000
 
+frutta con guscio
 frutta a granelli
 frutta a nocciolo
 uve da tavola
@@ -6214,16 +6209,6 @@ fragole
 0500000
 0600000
 
-''
-''
-''
-''
-
-0700000
-0800000
-0900000
-1000000
-
 frutti di piante
 arbustive (specie di
 Rubus)
@@ -6250,18 +6235,6 @@ oleaginosi
 cereali
 tè, caffè, infusioni di
 erbe e cacao
-luppolo
-spezie
-piante da zucchero
-prodotti di origine
-animale - animali
-terrestri
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-
-Clozolinate
 
 40
 
@@ -6270,6 +6243,13 @@ Clozolinate
 6
 Osservazioni
 
+allegato del
+regolamento (CE) n.
+149/2008
+allegato del
+regolamento (UE) n.
+441/2012
+''
 ''
 ''
 0.6
@@ -6295,13 +6275,6 @@ regolamento (UE) n.
 ''
 ''
 ''
-''
-''
-''
-''
-allegato del
-regolamento (CE) n.
-149/2008
 
 817.021.23
 
@@ -6327,22 +6300,50 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Composti del
-mercurio
-Composti del rame 0110000
-(rame)
+0700000
+0800000
+0900000
+1000000
 
+luppolo
+spezie
+piante da zucchero
+prodotti di origine
+animale - animali
+terrestri
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
 tutte le derrate
 alimentari secondo il
 decreto della
 colonna 6
 agrumi
 
+''
+''
+''
+''
+Clozolinate
+
+Composti del
+mercurio
+Composti del rame 0110000
+(rame)
+
 5
 
 6
 Osservazioni
 
+''
+''
+''
+''
+allegato del
+regolamento (CE) n.
+149/2008
 allegato del
 regolamento (CE) n.
 149/2008
@@ -6414,6 +6415,15 @@ cavoli
 
 ''
 ''
+''
+
+15
+15
+
+15
+
+15
+15
 
 0260000
 0270000
@@ -6423,46 +6433,12 @@ erbe fresche
 legumi (freschi)
 ortaggi a stelo
 
-''
-''
+20
 
 0270010
-0280000
 
 asparagi
-funghi commestibili
 
-''
-''
-''
-
-0290000
-0300000
-0400000
-
-''
-''
-
-0500000
-0600000
-
-alghe marine
-leguminose secche
-semi e frutti
-oleaginosi
-cereali
-tè, caffè, infusioni di
-erbe e cacao
-
-15
-15
-
-15
-
-15
-15
-
-20
 15
 
 allegato del
@@ -6491,14 +6467,6 @@ regolamento (CE) n.
 eccetto asparagi;
 come Cu
 come Cu
-allegato del
-regolamento (CE) n.
-149/2008
-''
-''
-''
-''
-''
 
 41
 
@@ -6526,19 +6494,47 @@ tolleranza limite
 mg/kg
 mg/kg
 
+''
+
+0280000
+
+funghi commestibili
+
+''
+''
+''
+
+0290000
+0300000
+0400000
+
+''
+''
+
+0500000
+0600000
+
+''
+''
+''
+
 0700000
 0800000
 0900010
 
+alghe marine
+leguminose secche
+semi e frutti
+oleaginosi
+cereali
+tè, caffè, infusioni di
+erbe e cacao
 luppolo
 spezie
 barbabietole da
 zucchero
 frutta
 
-''
-''
-''
 Cyazofamid
 
 0100000
@@ -6591,18 +6587,6 @@ Cyazofamid
 0500000
 0600000
 
-''
-''
-''
-''
-
-0700000
-0800000
-0900000
-1000000
-
-D, 2,4-
-
 42
 
 ortaggi a radice e
@@ -6630,23 +6614,22 @@ oleaginosi
 cereali
 tè, caffè, infusioni di
 erbe e cacao
-luppolo
-spezie
-piante da zucchero
-prodotti di origine
-animale - animali
-terrestri
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-
-15
 
 5
 
 6
 Osservazioni
+
+allegato del
+regolamento (CE) n.
+149/2008
+''
+''
+''
+''
+''
+
+15
 
 ''
 ''
@@ -6678,13 +6661,6 @@ regolamento (UE) n.
 ''
 ''
 ''
-''
-''
-''
-''
-allegato del
-regolamento (CE) n.
-149/2008
 
 817.021.23
 
@@ -6710,13 +6686,21 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Dalapon
-''
-Daminozide
-
 0700000
 0800000
+0900000
+1000000
 
+luppolo
+spezie
+piante da zucchero
+prodotti di origine
+animale - animali
+terrestri
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
 luppolo
 spezie
 tutte le derrate
@@ -6733,8 +6717,15 @@ decreto della
 colonna 6
 pesci
 
-0.1
-0.1
+''
+''
+''
+''
+D, 2,4-
+
+Dalapon
+''
+Daminozide
 
 Dazomet
 
@@ -6742,8 +6733,26 @@ DB, 2,4-
 
 DDT
 
+0700000
+0800000
+
 5
 
+6
+Osservazioni
+
+''
+''
+''
+''
+allegato del
+regolamento (CE) n.
+149/2008
+0.1
+0.1
+allegato del
+regolamento (CE) n.
+149/2008
 allegato del
 regolamento (CE) n.
 149/2008
@@ -6751,6 +6760,8 @@ allegato del
 regolamento (CE) n.
 149/2008
 4
+
+''
 
 fegato di pesce
 
@@ -6779,34 +6790,6 @@ proseguimento
 4
 0.01
 
-''
-
-0110000
-
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-agrumi
-
-0120000
-
-frutta con guscio
-
-''
-
-Osservazioni
-
-allegato del
-regolamento (CE) n.
-149/2008
-
-''
-
-Deltametrina
-
-6
-
 0.005
 
 riferito alla parte
@@ -6830,18 +6813,6 @@ preparazione pronta
 al consumo; somma
 di tutti gli isomeri e
 di DDE + TDE
-allegato del
-regolamento (CE) n.
-149/2008
-allegato del
-regolamento (UE) n.
-524/2011 (modifica
-del allegato II) e
-allegato del
-regolamento (UE) n.
-441/2012 (modifica
-dell'allegato IIIB)
-''
 
 43
 
@@ -6869,23 +6840,30 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Osservazioni
+''
+
+0110000
+
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+agrumi
 
 ''
 ''
 ''
+''
 
+0120000
 0130000
 0130010
 0140000
 
+frutta con guscio
 frutta a granelli
 mele
 frutta a nocciolo
-
-0.1
-
-eccetto mele
 
 ''
 ''
@@ -6911,7 +6889,6 @@ eccetto mele
 ''
 ''
 ''
-''
 
 0220000
 0230000
@@ -6921,7 +6898,6 @@ eccetto mele
 0231040
 0232010
 0232030
-0241000
 
 fragole
 frutti di piante
@@ -6940,31 +6916,33 @@ melanzane
 okra, gombo
 cetrioli
 zucchine
-cavoli a
-infiorescenza
 
-''
-''
-''
-''
-
-0242000
-0243000
-0243010
-0243020
+Deltametrina
 
 44
-
-cavoli a testa
-cavoli a foglia
-cavoli cinesi
-cavoli ricci
 
 5
 
 6
+Osservazioni
 
+allegato del
+regolamento (CE) n.
+149/2008
+allegato del
+regolamento (UE) n.
+524/2011 (modifica
+del allegato II) e
+allegato del
+regolamento (UE) n.
+441/2012 (modifica
+dell'allegato IIIB)
+''
+eccetto mele
+
+0.1
 0.2
+
 allegato del
 regolamento (UE) n.
 524/2011 (modifica
@@ -6988,21 +6966,6 @@ altri
 0.3
 0.2
 0.2
-
-allegato del
-regolamento (UE) n.
-524/2011 (modifica
-del allegato II) e
-allegato del
-regolamento (UE) n.
-441/2012 (modifica
-dell'allegato IIIB)
-''
-altri
-
-0.5
-0.5
-0.5
 
 817.021.23
 
@@ -7032,8 +6995,27 @@ mg/kg
 
 ''
 
+0241000
+
+cavoli a
+infiorescenza
+
+''
+''
+''
+''
+''
+
+0242000
+0243000
+0243010
+0243020
 0244000
 
+cavoli a testa
+cavoli a foglia
+cavoli cinesi
+cavoli ricci
 cavoli rapa
 
 ''
@@ -7077,32 +7059,32 @@ fresche
 ''
 ''
 ''
-''
-''
 
 0260000
 0270000
 0270050
-0270060
-0280000
 
 legumi (freschi)
 ortaggi a stelo
 carciofi
-porri
-funghi commestibili
-
-''
-''
-
-0290000
-0300000
-
-alghe marine
-leguminose secche
 
 6
 Osservazioni
+
+allegato del
+regolamento (UE) n.
+524/2011 (modifica
+del allegato II) e
+allegato del
+regolamento (UE) n.
+441/2012 (modifica
+dell'allegato IIIB)
+''
+altri
+
+0.5
+0.5
+0.5
 
 allegato del
 regolamento (UE) n.
@@ -7130,6 +7112,10 @@ regolamento (UE) n.
 441/2012 (modifica
 dell'allegato IIIB)
 0.5
+
+0.05
+0.1
+
 allegato del
 regolamento (UE) n.
 524/2011 (modifica
@@ -7140,21 +7126,6 @@ regolamento (UE) n.
 dell'allegato IIIB)
 ''
 altri
-
-0.05
-0.1
-0.2
-
-allegato del
-regolamento (UE) n.
-524/2011 (modifica
-del allegato II) e
-allegato del
-regolamento (UE) n.
-441/2012 (modifica
-dell'allegato IIIB)
-''
-''
 
 45
 
@@ -7183,7 +7154,20 @@ mg/kg
 mg/kg
 
 ''
+''
 
+0270060
+0280000
+
+porri
+funghi commestibili
+
+''
+''
+''
+
+0290000
+0300000
 0400000
 
 ''
@@ -7192,6 +7176,8 @@ mg/kg
 0500000
 0600000
 
+alghe marine
+leguminose secche
 semi e frutti
 oleaginosi
 cereali
@@ -7206,7 +7192,24 @@ erbe e cacao
 0800000
 1000000
 
-0110000
+Desmedifam
+
+Diafentiuron
+''
+''
+''
+''
+Diallato
+
+Diazinone
+
+46
+
+0231010
+0231020
+0231030
+0232010
+0240000
 
 luppolo
 spezie
@@ -7230,54 +7233,23 @@ tutte le derrate
 alimentari secondo il
 decreto della
 colonna 6
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-agrumi
-
-0120000
-0130000
-
-frutta con guscio
-frutta a granelli
-
-Desmedifam
-
-Diafentiuron
-''
-''
-''
-''
-Diallato
-
-0231010
-0231020
-0231030
-0232010
-0240000
-
-Diazinone
-
-Dibromoetano, 1,2-
-
-Dicamba
-
-Diclobenil
-''
-''
-
-46
 
 5
 
 6
 Osservazioni
 
+0.2
+allegato del
+regolamento (UE) n.
+524/2011 (modifica
+del allegato II) e
+allegato del
+regolamento (UE) n.
+441/2012 (modifica
+dell'allegato IIIB)
+''
+''
 ''
 2
 allegato del
@@ -7305,17 +7277,6 @@ regolamento (CE) n.
 allegato del
 regolamento (UE) n.
 899/2012
-allegato del
-regolamento (CE) n.
-149/2008
-allegato del
-regolamento (UE) n.
-441/2012
-allegato del
-regolamento (UE) n.
-899/2012
-''
-''
 
 817.021.23
 
@@ -7341,20 +7302,27 @@ tolleranza limite
 mg/kg
 mg/kg
 
+Dibromoetano, 1,2-
+
+Dicamba
+
+Diclobenil
+
+0110000
+
+''
+''
 ''
 ''
 
+0120000
+0130000
 0140000
 0151000
 
 ''
 
 0152000
-
-frutta a nocciolo
-uve da tavola e da
-vino
-fragole
 
 ''
 
@@ -7396,15 +7364,21 @@ fragole
 0900000
 1000000
 
-Diclofop
-''
-Dicloran
-
-0700000
-0800000
-
-Dicloroetano, 1,2-
-
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+agrumi
+frutta con guscio
+frutta a granelli
+frutta a nocciolo
+uve da tavola e da
+vino
+fragole
 frutti di piante
 arbustive (specie di
 Rubus)
@@ -7428,16 +7402,18 @@ piante da zucchero
 prodotti di origine
 animale - animali
 terrestri
-luppolo
-spezie
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
-tutte le derrate
-alimentari secondo il
-decreto della
-colonna 6
+
+5
+
+6
+Osservazioni
+
+allegato del
+regolamento (CE) n.
+149/2008
+allegato del
+regolamento (UE) n.
+441/2012
 
 1.5
 
@@ -7445,11 +7421,11 @@ colonna 6
 
 0.5
 
-5
-
-6
-Osservazioni
-
+allegato del
+regolamento (UE) n.
+899/2012
+''
+''
 ''
 diclorobenzammide
 compresa
@@ -7477,15 +7453,6 @@ regolamento (UE) n.
 ''
 ''
 
-0.05
-0.05
-allegato del
-regolamento (CE) n.
-149/2008
-allegato del
-regolamento (CE) n.
-149/2008
-
 47
 
 817.021.23
@@ -7512,8 +7479,15 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Dicloropropene, 1,3-
+Diclofop
+''
+Dicloran
 
+0700000
+0800000
+
+luppolo
+spezie
 tutte le derrate
 alimentari secondo il
 decreto della
@@ -7526,6 +7500,21 @@ tutte le derrate
 alimentari secondo il
 decreto della
 colonna 6
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+tutte le derrate
+alimentari secondo il
+decreto della
+colonna 6
+
+0.05
+0.05
+
+Dicloroetano, 1,2-
+
+Dicloropropene, 1,3-
 
 Diclorprop
 
@@ -7533,6 +7522,12 @@ Diclorvos
 
 Dicofol
 
+allegato del
+regolamento (CE) n.
+149/2008
+allegato del
+regolamento (UE) n.
+978/2011
 allegato del
 regolamento (CE) n.
 149/2008 (modifica
@@ -7571,18 +7566,10 @@ ortaggi
 ''
 ''
 ''
-''
-''
 
 0300000
 0401000
 0401100
-
-''
-''
-
-0700000
-0800000
 
 pastinaca
 cetrioli
@@ -7595,26 +7582,18 @@ semi oleaginosi
 semi di zucca
 olio di semi di zucca
 cereali
-tè
-semi di cacao
-(fermentati o
-essiccati)
-luppolo
-spezie
 
 48
 
 Osservazioni
 
 allegato del
-regolamento (UE) n.
-978/2011
+regolamento (CE) n.
+149/2008
 
 0100000
 
 0500000
-0610000
-0640000
 
 6
 
@@ -7645,10 +7624,6 @@ pastinaca
 0.03
 0.05
 0.01
-0.02
-0.05
-0.02
-0.1
 
 eccetto semi di zucca
 0.15
@@ -7681,7 +7656,20 @@ mg/kg
 5
 
 ''
+''
 
+0610000
+0640000
+
+0.02
+0.05
+
+''
+''
+''
+
+0700000
+0800000
 1010000
 
 ''
@@ -7693,6 +7681,12 @@ mg/kg
 
 1030000
 
+tè
+semi di cacao
+(fermentati o
+essiccati)
+luppolo
+spezie
 carni, preparazioni a
 base di carne,
 frattaglie, sangue,
@@ -7707,11 +7701,6 @@ pesci
 0.15
 
 0.05
-
-fegato di pesce
-uova di pesce
-crostacei
-
 0.2
 0.2
 0.05
@@ -7734,8 +7723,6 @@ frutta
 0.05
 0.05
 0.003
-
-Dietofencarb
 
 0100000
 
@@ -7761,19 +7748,9 @@ Dietofencarb
 
 ''
 ''
-''
-''
-''
 
 0252000
 0253000
-0254000
-0255000
-0256000
-
-''
-
-0260000
 
 ortaggi a radice e
 tubero
@@ -7787,19 +7764,23 @@ insalate, comprese le
 brassicacee
 spinaci e simili
 foglie di vite
-crescione acquatico
-cicoria Witloof
-erbe aromatiche
-fresche
-legumi (freschi)
-
-Osservazioni
 
 riferito al grasso
 
 ''
 
 0.02
+
+fegato di pesce
+uova di pesce
+crostacei
+
+Dietofencarb
+
+Osservazioni
+
+0.02
+0.1
 
 ''
 ''
@@ -7840,12 +7821,6 @@ regolamento (CE) n.
 ''
 ''
 ''
-''
-0.1
-allegato del
-regolamento (CE) n.
-149/2008
-''
 
 49
 
@@ -7876,9 +7851,24 @@ mg/kg
 ''
 ''
 ''
+
+0254000
+0255000
+0256000
+
+crescione acquatico
+cicoria Witloof
+erbe aromatiche
+fresche
+
+''
+''
+''
+''
 ''
 ''
 
+0260000
 0270000
 0280000
 0290000
@@ -7891,6 +7881,7 @@ mg/kg
 0500000
 0600000
 
+legumi (freschi)
 ortaggi a stelo
 funghi commestibili
 alghe marine
@@ -7947,22 +7938,7 @@ Difenoconazolo
 ''
 ''
 ''
-
-0234000
-0239000
-0240000
-
 ''
-''
-''
-
-0241010
-0243000
-0251000
-
-''
-
-0251020
 
 50
 
@@ -7975,25 +7951,18 @@ peperoni
 melanzane
 cucurbitacee con
 buccia commestibile
-cucurbitacee con
-buccia non
-commestibile
-mais dolce
-altri ortaggi a frutto
-cavoli
-broccoli
-cavoli a foglia
-lattughe e altre
-insalate, comprese le
-brassicacee
-insalata, Lactuca
-sativa L.
 
 5
 
 6
 Osservazioni
 
+''
+0.1
+allegato del
+regolamento (CE) n.
+149/2008
+''
 ''
 ''
 ''
@@ -8023,18 +7992,30 @@ allegato del
 regolamento (UE) n.
 34/2013
 ''
+
+0234000
+0239000
+0240000
+
+cucurbitacee con
+buccia non
+commestibile
+mais dolce
+altri ortaggi a frutto
+cavoli
+
+0.5
+
+0241010
+
+broccoli
+
+1
+
 ''
 ''
 eccetto broccoli,
 cavoli a foglia
-
-0.5
-1
-2
-1
-
-altre
-3
 
 817.021.23
 
@@ -8063,13 +8044,27 @@ mg/kg
 ''
 ''
 
+0243000
+0251000
+
+''
+
+0251020
+
+''
+''
+
 0251060
 0252000
 
+cavoli a foglia
+lattughe e altre
+insalate, comprese le
+brassicacee
+insalata, Lactuca
+sativa L.
 rucola
 spinaci e simili
-
-2
 
 ''
 ''
@@ -8162,12 +8157,6 @@ funghi commestibili
 0900000
 1000000
 
-Diflubenzuron
-''
-''
-
-0110000
-
 alghe marine
 leguminose secche
 semi e frutti
@@ -8181,19 +8170,19 @@ piante da zucchero
 prodotti di origine
 animale - animali
 terrestri
-agrumi
-
-0120000
-0130000
-
-frutta con guscio
-frutta a granelli
 
 5
 
 6
 Osservazioni
 
+2
+1
+
+altre
+3
+
+2
 allegato del
 regolamento (UE) n.
 34/2013
@@ -8214,11 +8203,6 @@ regolamento (UE) n.
 ''
 ''
 ''
-''
-''
-allegato del
-regolamento (CE) n.
-839/2008
 ''
 ''
 
@@ -8248,15 +8232,23 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Osservazioni
+Diflubenzuron
+
+0110000
+
+agrumi
 
 ''
+''
+''
 
+0120000
+0130000
 0140000
 
+frutta con guscio
+frutta a granelli
 frutta a nocciolo
-
-1
 
 ''
 
@@ -8327,16 +8319,6 @@ alimentari secondo il
 decreto della
 colonna 6
 
-4-clorfenilurea e
-acido 2,6-difluorobenzoico compresi
-allegato del
-regolamento (CE) n.
-839/2008
-''
-''
-''
-''
-
 Diflufenican
 
 Dimefuron
@@ -8354,10 +8336,27 @@ Dimetipin
 0260040
 0401060
 
+1
+
 5
 
 6
+Osservazioni
 
+allegato del
+regolamento (CE) n.
+839/2008
+''
+''
+4-clorfenilurea e
+acido 2,6-difluorobenzoico compresi
+allegato del
+regolamento (CE) n.
+839/2008
+''
+''
+''
+''
 ''
 ''
 ''
@@ -8367,6 +8366,7 @@ Dimetipin
 allegato del
 regolamento (UE) n.
 897/2012
+
 0.05
 0.05
 0.05
@@ -29980,11 +29980,11 @@ Sono impiegate le sostanze farmacologicamente attive che figurano nell’allegat
 
 3b
 
-18
-
 Lista delle concentrazioni massime di residui
 (valori limite) degli additivi per l’alimentazione animale
 nelle derrate alimentari di origine animale
+
+18
 
 Regolamento (UE) n. 37/2010 della Commissione, del 22 dicembre 2009, concernente le
 sostanze farmacologicamente attive e la loro classificazione per quanto riguarda i limiti
@@ -30491,7 +30491,6 @@ Acido agarico
 prodotti ittici di Sebastes spp.
 prodotti ittici di Sebastichthys capensis
 caffè
-
 20
 
 tè
@@ -31284,7 +31283,8 @@ verde o come estratto;
 riferito alla sostanza secca;
 proveniente dall'estrazione
 della caffeina, delle sostanze irritanti o amare
-frazionamento della sostanza grassa
+frazionamento della
+sostanza grassa
 "
 "
 altre; dalla produzione di
