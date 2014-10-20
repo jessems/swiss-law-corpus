@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/816"
 title: "Verordnung des EDI vom 23. November 2005 über die Hygiene beim Schlachten (VHyS)"
 short: "VHyS"
 lang: "de"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20140801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20140801-de-pdf-a.pdf"
+version: "2014-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20141021/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20141021-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.190.1
 
 (VHyS)
-vom 23. November 2005 (Stand am 1. August 2014)
+vom 23. November 2005 (Stand am 21. Oktober 2014)
 
 Das Eidgenössische Departement der Innern (EDI)1,
 gestützt auf die Artikel 4 Absatz 4, 6 Absatz 5, 17 Absatz 5, 27 Absatz 4,
@@ -132,7 +132,7 @@ Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. Apr
 Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4811).
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 817.190.1
 
@@ -166,9 +166,7 @@ ganzen Lämmern, Zicklein und Ferkeln genügt ein Stempelabdruck,
 
 b.
 
-bei Fleisch von Hausgeflügel, Hauskaninchen, Laufvögeln, Hasen und
-Federwild mit einer Bescheinigung über die Genusstauglichkeit nach
-Anhang 8.
+bei Fleisch von Hausgeflügel, Hauskaninchen, Laufvögeln, Hasen und Federwild mit einer Bescheinigung über die Genusstauglichkeit nach Anhang 8.
 
 2 Das
 
@@ -194,10 +192,12 @@ Zeitaufwand für die Fleischuntersuchung
 mit einer Förderanlage für Schlachttierkörper müssen deren
 Geschwindigkeit so regulieren, dass je Schlachttierkörper und dazugehörende Teile
 mindestens folgende Zeitspanne für die Fleischuntersuchung zur Verfügung steht:
+a.
 
 8
 9
 
+für Tiere der Rindergattung, die älter sind als sechs Wochen: 4 Minuten;
 Fassung gemäss Ziff. I der V des EDI vom 29. Okt. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5173).
 [AS 2005 6191. AS 2007 2977 Art. 7]. Siehe heute die V vom 22. Juni 2007
@@ -207,13 +207,9 @@ Fassung gemäss Ziff. I der V des EDI vom 29. Okt. 2008, in Kraft seit 1. Jan. 2
 
 817.190.1
 
-Lebensmittel und Gebrauchsgegenstände
-
-a.
-
-für Tiere der Rindergattung, die älter sind als sechs Wochen: 4 Minuten;
-
 b.
+
+Lebensmittel und Gebrauchsgegenstände
 
 für Tiere der Rindergattung, die jünger sind als sechs
 Wochen:
@@ -233,12 +229,13 @@ Trichinellen):
 
 1 Minute;
 
+e.
+
 für Tiere der Pferdegattung (ohne Probenahme auf
 Trichinellen):
 
 4 Minuten;
 
-e.
 f.
 
 für anderes Schlachtvieh:
@@ -310,7 +307,7 @@ Schlachttierkörper als genusstauglich zu bezeichnen.
 
 4
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 Art. 11
 
@@ -325,8 +322,7 @@ amtlicher Probenerhebungsrapport nach Anhang 10;
 
 b.
 
-Beanstandung bei der Schlachttier- und Fleischuntersuchung nach
-Anhang 11;
+Beanstandung bei der Schlachttier- und Fleischuntersuchung nach Anhang 11;
 
 c.
 
@@ -439,7 +435,7 @@ wenig Staub und Schmutz ablagert.
 
 6
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 1.2
 
@@ -589,7 +585,7 @@ verunreinigen.
 
 8
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 817.190.1
 
@@ -754,14 +750,13 @@ Toiletten vorhanden sein.
 
 a.
 
-Fussböden, die wasserundurchlässig sind, und Wänden, die glatt und
-abwaschbar sind;
+Fussböden, die wasserundurchlässig sind, und Wänden, die glatt und abwaschbar sind;
 
 b.
 
 getrennten Unterbringungsmöglichkeiten für private Kleider und Arbeitskleider oder mit einer zentralen Ausgabestelle;
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 c.
 
@@ -794,8 +789,7 @@ ein Kühlraum;
 
 c.
 
-je ein Raum oder, bei geringem Platzbedarf, Schränke in einem hiefür
-bestimmten Raum für das Lagern von:
+je ein Raum oder, bei geringem Platzbedarf, Schränke in einem hiefür bestimmten Raum für das Lagern von:
 1. Verpackungsmaterial sowie von Verarbeitungshilfsstoffen,
 2. Reinigungs- und Desinfektionsmitteln,
 3. Ersatzteilen, Werkzeugen und technischen Hilfsmitteln wie Schmiermittel;
@@ -914,14 +908,13 @@ b.
 
 ein gedeckter Untersuchungsplatz für die Schlachttieruntersuchung;
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 817.190.1
 
 c.
 
-in Schlachtanlagen mit automatischer Förderanlage ein beim Untersuchungsplatz beginnendes Abschiebegeleise für Schlachttierkörper, an
-denen zusätzliche Untersuchungen durchgeführt werden müssen;
+in Schlachtanlagen mit automatischer Förderanlage ein beim Untersuchungsplatz beginnendes Abschiebegeleise für Schlachttierkörper, an denen zusätzliche Untersuchungen durchgeführt werden müssen;
 
 d.
 
@@ -1025,7 +1018,7 @@ Einrichtung zur Verfügung stehen.
 
 14
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 817.190.1
 Anhang 215
@@ -1102,7 +1095,7 @@ werden.
 Bereinigt gemäss Ziff. II Abs. 1 der V des EDI vom 29. Okt. 2008, in Kraft seit
 1. Jan. 2009 (AS 2008 5173).
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 1.3
 
@@ -1116,8 +1109,7 @@ sind am Ende jedes Arbeitstages zu reinigen und zu desinfizieren, Arbeitsgeräte
 insbesondere Messer und Sägen, zudem nach jeder Verunreinigung.
 2 Wird beim Schlachten eines Tieres ein Arbeitsplatz stark verunreinigt oder sind
 
-Stoffe, die Träger von Krankheitserregern sein können, ausgetreten, muss der
-Arbeitsplatz gründlich gereinigt und wenn nötig desinfiziert werden, bevor weitergearbeitet wird.
+Stoffe, die Träger von Krankheitserregern sein können, ausgetreten, muss der Arbeitsplatz gründlich gereinigt und wenn nötig desinfiziert werden, bevor weitergearbeitet wird.
 3 Beim Reinigen von Einrichtungen, Arbeitsgeräten und Arbeitsschürzen ist darauf zu
 
 achten, dass Schlachttierkörper und Schlachterzeugnisse oder andere Lebensmittel
@@ -1130,11 +1122,10 @@ Schlachtvieh und Zucht-Schalenwild
 Tätigkeiten in Schlachtanlagen
 
 2.1
-1 In
 
-den Räumen einer Schlachtanlage dürfen nur die mit dem Schlachten im
-Zusammenhang stehenden Tätigkeiten ausgeübt werden.
+1 In den Räumen einer Schlachtanlage dürfen nur die mit dem Schlachten im Zu-
 
+sammenhang stehenden Tätigkeiten ausgeübt werden.
 2 Erlaubt sind ferner:
 
 a.
@@ -1186,8 +1177,7 @@ Lebensmittel und Gebrauchsgegenstände
 
 2 Die Schlachttierkörper, ausgenommen von Schweinen, sind zu enthäuten. Werden
 
-Schweine nicht enthäutet, müssen sie entborstet werden. Für gastronomische Spezialitäten kann die amtliche Tierärztin oder der amtliche Tierarzt im Einzelfall
-Abweichungen erlauben.
+Schweine nicht enthäutet, müssen sie entborstet werden. Für gastronomische Spezialitäten kann die amtliche Tierärztin oder der amtliche Tierarzt im Einzelfall Abweichungen erlauben.
 3 Beim Enthäuten darf kein Kontakt des Fleisches erfolgen mit:
 
 a.
@@ -1258,7 +1248,7 @@ nicht mit Wasser abgespritzt werden.
 
 18
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 3
 3.1
@@ -1365,14 +1355,12 @@ Trinkwassereis gekühlt werden. Ist eine Kühlung unmittelbar nach dem Fang nich
 möglich, so müssen die Fische sobald als möglich an Land gebracht und in geeigneten
 Räumen gekühlt werden.
 
-5 Das
+5 Das Köpfen oder Ausnehmen muss sobald als möglich nach dem Fang unter hygi-
 
-Köpfen oder Ausnehmen muss sobald als möglich nach dem Fang unter
-hygienisch einwandfreien Bedingungen erfolgen. Unmittelbar danach sind die Fische
+enisch einwandfreien Bedingungen erfolgen. Unmittelbar danach sind die Fische
 gründlich mit sauberem Wasser zu waschen. Eingeweide und solche Teile, die die
 menschliche Gesundheit gefährden können, sind so rasch wie möglich von den zum
 Konsum bestimmten Erzeugnissen zu trennen und fernzuhalten.
-
 6 Wer Fische abgibt, muss sie in einer Sichtkontrolle auf Parasiten untersuchen oder
 
 untersuchen lassen. An ausgeprägten subkutanen oder muskulären Parasitosen
@@ -1381,7 +1369,7 @@ nicht als Lebensmittel abgegeben werden.
 
 20
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 3.4
 
@@ -1389,13 +1377,11 @@ Hygiene beim Schlachten
 
 Andere Tiere
 
-1 Schlachtanlagen,
+1 Schlachtanlagen, in denen Frösche geschlachtet werden, müssen über einen ge-
 
-in denen Frösche geschlachtet werden, müssen über einen
-gesonderten Raum für die Lagerung und das Waschen lebender Frösche sowie für ihre
+sonderten Raum für die Lagerung und das Waschen lebender Frösche sowie für ihre
 Schlachtung und das Ausbluten verfügen. Frösche und Schnecken müssen in lebendem Zustand in die für die Bearbeitung bestimmten und entsprechend ausgerüsteten
 Anlagen verbracht und dort getötet werden. Andernfalls sind sie genussuntauglich.
-
 2 Der Leber-Bauchspeichelkomplex der Schnecken muss nach dem Töten entfernt
 
 werden und darf nicht als Lebensmittel abgegeben werden.
@@ -1404,11 +1390,10 @@ werden und darf nicht als Lebensmittel abgegeben werden.
 nach ihrer Gewinnung müssen Froschschenkel unter fliessendem
 Wasser gründlich abgewaschen und unverzüglich auf Schmelzeistemperatur abgekühlt und bei dieser gehalten, eingefroren oder verarbeitet werden.
 
-4 Krebstiere,
+4 Krebstiere, Weichtiere, Stachelhäuter und Manteltiere, die lebend zum Endver-
 
-Weichtiere, Stachelhäuter und Manteltiere, die lebend zum Endverbraucher gebracht werden, müssen bei Temperaturen gehalten und gelagert
-werden, die ihre Lebensfähigkeit und die Lebensmittelhygiene nicht beeinträchtigen.
-
+braucher gebracht werden, müssen bei Temperaturen gehalten und gelagert werden,
+die ihre Lebensfähigkeit und die Lebensmittelhygiene nicht beeinträchtigen.
 5 Für Krebstiere, Weichtiere, Stachelhäuter und Manteltiere gelten im Übrigen die
 
 Bestimmungen von Ziffer 3.3.
@@ -1502,7 +1487,7 @@ Bereinigt gemäss Anhang 2 Ziff. 3 der V vom 24. Jan. 2007 über die Aus-, Weite
 Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
 (AS 2007 561).
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 817.190.1
 
@@ -1629,7 +1614,7 @@ Ziff. 3 der V vom 24. Jan. 2007 über die Aus-, Weiter- und Fortbildung der Pers
 öffentlichen Veterinärdienst (AS 2007 561) und Ziff. II Abs. 1 der V des EDI vom
 29. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5173).
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 817.190.1
 
@@ -1816,7 +1801,7 @@ die Borsten;
 
 26
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 817.190.1
 
@@ -1965,7 +1950,7 @@ und die Fleischkontrolle durchgeführt worden ist.
 
 817.190.1
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 Anhang 620
 (Art. 6 Abs. 1)
@@ -2125,7 +2110,7 @@ besichtigen, anschneiden
 
 817.190.1
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 Körperteil
 
@@ -2332,7 +2317,7 @@ besichtigen
 
 817.190.1
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 3.3
 
@@ -2543,7 +2528,7 @@ entfernen
 
 817.190.1
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 5.2
 
@@ -2722,7 +2707,7 @@ Tieren der Pferde- und
 Schweinegattung, Bären und
 Nutrias
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 817.190.1
 Anhang 721
@@ -2780,8 +2765,8 @@ h. Salmonellose, sofern Erregernachweis in der Muskulatur oder in zur
 Verwendung als Lebensmittel vorgesehenen Organen (ausgenommen
 Darm);
 
-Bereinigt gemäss Ziff. I der V des EDI vom 12. Nov. 2012 (AS 2012 6847) und vom
-20. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2239).
+Bereinigt gemäss Ziff. I der V des EDI vom 12. Nov. 2012 (AS 2012 6847), vom
+20. Juni 2014 (AS 2014 2239) und der Berichtigung vom 21. Okt. 2014 (AS 2014 3291).
 SR 916.401
 
 37
@@ -2815,7 +2800,7 @@ a. generalisierte Sarkosporidiose;
 b. generalisierte Zystizerkose (lebende oder tote Zystizerken);
 c. Trichinellose (auch bei Erregernachweis oder serologischem Nachweis);
 andere Krankheiten:
-a. klinische und pathologisch-anatomische Symptome von Pyämie,
+a. klinische oder pathologisch-anatomische Symptome von Pyämie,
 Septikämie, Toxämie, Bakteriämie oder Virämie;
 b. Tumoren;
 c. Abszesse an verschiedenen Körperteilen;
@@ -2843,7 +2828,7 @@ Fleisch, das vom Üblichen deutlich abweicht bezüglich Farbe, Geruch,
 insbesondere starkem Geschlechtsgeruch, Konsistenz, Geschmack,
 Aussehen (pathophysiologische Veränderungen);
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 1.1.8
 
@@ -2975,7 +2960,7 @@ c. Nachweis eines verbotenen Stoffes;
 d. Schlachttierkörper oder Teile davon, die auf unzulässige Weise
 physikalisch behandelt sind.
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 2.2
 
@@ -3061,7 +3046,7 @@ Abdruck des Genusstauglichkeitskennzeichens
 
 Unterschrift
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 817.190.1
 Anhang 923
@@ -3171,7 +3156,7 @@ Nein
 
 817.190.1
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 Anhang 11
 (Art. 11 Bst. b)
@@ -3387,7 +3372,7 @@ Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 29. Okt. 2008, in Kraft seit 1
 
 817.190.1
 
-Hygiene beim Schlachten
+Hygiene beim Schlachten. V des EDI
 
 Anhang 1327
 (Art. 11 Bst. d)
