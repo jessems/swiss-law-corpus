@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/816"
 title: "Ordonnance du DFI du 23 novembre 2005 concernant l'hygiène lors de l'abattage d'animaux (OHyAb)"
 short: "OHyAb"
 lang: "fr"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20140801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20140801-fr-pdf-a.pdf"
+version: "2014-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20141021/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20141021-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant l’hygiène lors de l’abattage d’animaux
 817.190.1
 
 (OHyAb)
-du 23 novembre 2005 (Etat le 1er août 2014)
+du 23 novembre 2005 (Etat le 21 octobre 2014)
 
 Le Département fédéral de l’intérieur (DFI)1,
 vu les art. 4, al. 4, 6, al. 5, 17, al. 5, 27, al. 4, 30, al. 2, 34, al. 1, 39, al. 3 et 41 de
@@ -135,8 +135,7 @@ a.
 
 2
 
-ordonner que les carcasses ou les parties de carcasses impropres à la
-consommation soient dénaturées ou marquées de manière particulière;
+ordonner que les carcasses ou les parties de carcasses impropres à la consommation soient dénaturées ou marquées de manière particulière;
 
 Nouvelle expression selon le ch. 3 de l’annexe 2 à l’O du 24 janv. 2007 (Formation dans
 le Service vétérinaire public), en vigueur depuis le 1er avril 2007 (RO 2007 561). Il a été
@@ -307,9 +306,11 @@ e.
 
 en cas de suspicion d’infections spécifiques par des micro-organismes pathogènes pour l’homme, telles que les salmonelles p.ex.
 
-2 L’analyse microbiologique n’est pas requise si la carcasse doit être éliminée com-
+2 L’analyse
 
-me sous-produit animal pour l’un des motifs de contestation prévus à l’annexe 7.
+microbiologique n’est pas requise si la carcasse doit être éliminée
+comme sous-produit animal pour l’un des motifs de contestation prévus à l’annexe 7.
+
 3 Le résultat de l’analyse microbiologique des viandes doit être considéré comme
 
 l’un des éléments de l’annexe 7 qui doivent être pris en considération pour décider
@@ -320,22 +321,21 @@ Art. 11
 Formulaires
 
 Les formulaires suivants doivent être utilisés:
+a.
 
 4
-
-a.
 
 rapport officiel de prélèvement d’échantillons selon le modèle figurant à
 l’annexe 10;
 
+Hygiène lors de l’abattage d’animaux. O du DFI
+
 b.
+
+817.190.1
 
 contestation lors du contrôle des animaux avant l’abattage et lors du contrôle
 des viandes selon le modèle figurant à l’annexe 11;
-
-Hygiène lors de l’abattage d’animaux. O du DFI
-
-817.190.1
 
 c.
 
@@ -686,9 +686,11 @@ des rampes ou une plate-forme élévatrice permettant de décharger les animaux;
 
 b.
 
-un quai pour les véhicules de transport avec des aires de réception et de triage pour le chargement des viandes. Ce quai doit permettre d’éviter les souillures et les altérations des viandes par la poussière, la chaleur ou d’autres
-influences nuisibles; il doit être séparé de la rampe de déchargement des
-animaux.
+un quai pour les véhicules de transport avec des aires de réception et de
+triage pour le chargement des viandes. Ce quai doit permettre d’éviter les
+souillures et les altérations des viandes par la poussière, la chaleur ou
+d’autres influences nuisibles; il doit être séparé de la rampe de déchargement
+des animaux.
 
 2.2
 
@@ -791,8 +793,8 @@ pour le nettoyage des tabliers et des bottes.
 
 3
 
-Exigences générales applicables aux établissements
-de faible capacité
+Exigences générales applicables aux établissements de
+faible capacité
 
 1 Un établissement de faible capacité doit disposer des locaux et des installations
 
@@ -838,8 +840,8 @@ Denrées alimentaires et objets usuels
 
 4
 
-Exigences particulières applicables aux abattoirs de bétail
-de boucherie et de gibier d’élevage à onglons
+Exigences particulières applicables aux abattoirs de bétail de
+boucherie et de gibier d’élevage à onglons
 4.1
 Grands établissements
 4.1.1 Hébergement des animaux
@@ -919,8 +921,7 @@ Hygiène lors de l’abattage d’animaux. O du DFI
 convoyeur transportera les carcasses vers les postes de travail après
 l’étourdissement et la saignée, puis dans les locaux de réfrigération.
 
-4.1.4 Locaux et installations pour les contrôles et mesures
-officiels
+4.1.4 Locaux et installations pour les contrôles et mesures officiels
 1 Les locaux et les installations suivants permettront d’exécuter les contrôles et les
 
 mesures officiels:
@@ -978,14 +979,14 @@ Etablissements de faible capacité
 Un local particulier ou un emplacement particulier est requis pour la vidange des
 estomacs et des intestins.
 
+4.2.2 Installations supplémentaires
+Les installations suivantes sont requises:
 13
 
 817.190.1
 
 Denrées alimentaires et objets usuels
 
-4.2.2 Installations supplémentaires
-Les installations suivantes sont requises:
 a.
 
 un dispositif pour nettoyer les véhicules de transport, s’il n’est pas disponible ailleurs;
@@ -1001,8 +1002,8 @@ les carcasses et les parties mises sous séquestre.
 
 5
 
-Exigences particulières applicables aux abattoirs
-de volaille domestique et d’oiseaux coureurs
+Exigences particulières applicables aux abattoirs de volaille
+domestique et d’oiseaux coureurs
 
 1 Dans les grands abattoirs de volaille, les activités suivantes doivent être effectuées
 
@@ -1135,8 +1136,8 @@ pas souiller les carcasses, les abats ou d’autres denrées alimentaires.
 
 2
 
-Règles d’hygiène particulières: abattage de bétail
-de boucherie et de gibier d’élevage à onglons
+Règles d’hygiène particulières: abattage de bétail de boucherie et
+de gibier d’élevage à onglons
 Activités dans les abattoirs
 
 2.1
@@ -1267,8 +1268,7 @@ avant le contrôle des viandes.
 
 Règles d’hygiène particulières: abattage d’autres espèces
 animales
-Volaille domestique, lapins domestiques et oiseaux
-coureurs
+Volaille domestique, lapins domestiques et oiseaux coureurs
 
 1 Les contenants utilisés pour la livraison d’animaux vivants à l’abattoir doivent être
 
@@ -1477,29 +1477,30 @@ n’est requis.
 
 2
 
-Mesures résultant du contrôle des animaux
-avant l’abattage
+Mesures résultant du contrôle des animaux avant l’abattage
 
 1 Suivant le résultat du contrôle des animaux avant l’abattage, le vétérinaire officiel
 
 peut ordonner qu’un animal:
-a.
 
 18
 
 22
 
+a.
+
 soit signalé en vue d’un examen plus approfondi lors du contrôle des viandes;
+
+b.
+
+soit préventivement isolé;
+
 Mise à jour selon le ch. 3 de l’annexe 2 à l’O du 24 janv. 2007 (Formation dans le Service
 vétérinaire public), en vigueur depuis le 1er avril 2007 (RO 2007 561).
 
 Hygiène lors de l’abattage d’animaux. O du DFI
 
 817.190.1
-
-b.
-
-soit préventivement isolé;
 
 c.
 
@@ -1832,7 +1833,8 @@ les onglons ou les pieds de truies et de verrats adultes;
 la moelle épinière;
 la vésicule biliaire;
 les organes génitaux mâles.
-les mamelles des truies, si elles ne sont pas destinées à être utilisées comme denrées alimentaires.
+les mamelles des truies, si elles ne sont pas destinées à être utilisées
+comme denrées alimentaires.
 
 5
 
@@ -2147,8 +2149,7 @@ examen visuel
 ganglions mammaires
 (Lnn. supramammarii)
 chez la vache:
-tissu musculaire, adipeux et
-conjonctif
+tissu musculaire, adipeux et conjonctif
 os, articulations, gaines
 tendineuses
 surface de fente de la colonne
@@ -2208,8 +2209,9 @@ examen visuel, palpation si les
 poumons sont destinés à être
 utilisés comme denrées
 alimentaires: la trachée et les
-principales ramifications bronchiques doivent être ouvertes longitudinalement et les poumons incisés
-en leur tiers terminal perpendiculairement à leur grand axe
+principales ramifications bronchiques doivent être ouvertes
+longitudinalement et les poumons
+incisés en leur tiers terminal perpendiculairement à leur grand axe
 examen visuel, incision
 
 31
@@ -2673,8 +2675,7 @@ mamelle et ganglions de celle-ci
 (Lnn. supramammarii)
 région ombilicale chez
 les poulains
-tissu musculaire, adipeux et
-conjonctif
+tissu musculaire, adipeux et conjonctif
 musculature
 os, articulations, gaines
 tendineuses
@@ -2686,7 +2687,8 @@ dépistage de la mélanose et des
 mélanomata:
 reins (doivent être dégagés)
 muscles de l’épaule
-ganglions lymphatiques des épaules (Lnn. subrhomboidei)
+ganglions lymphatiques des
+épaules (Lnn. subrhomboidei)
 
 36
 
@@ -2785,8 +2787,8 @@ examen visuel et, si nécessaire,
 palpation
 musculature
 prélèvement d’échantillons pour
-l’examen de recherche de trichinelles chez les animaux des espèces
-équine, porcine, les ours et les
+l’examen de recherche de trichinelles chez les animaux des espèces équine, porcine, les ours et
+les
 ragondins
 
 37
@@ -2814,6 +2816,7 @@ Carcasse entière impropre à la consommation
 1.1.2
 
 21
+
 22
 
 38
@@ -2849,10 +2852,10 @@ infectieux];
 g. tuberculose (Mycobacterium tuberculosis et Mycobacterium bovis);
 h. salmonellose, pour autant que l’agent infectieux ait été mis en évidence dans la musculature ou dans les organes destinés à être utilisés
 comme denrées alimentaires (à l’exception de l’intestin);
-i. encéphalopathie spongiforme transmissible;
 
-Mise à jour selon le ch. I des O du DFI du 12 nov. 2012 (RO 2012 6847) et du 20 juin
-2014, en vigueur depuis le 1er août 2014 (RO 2014 2239).
+Mise à jour selon le ch. I des O du DFI du 12 nov. 2012 (RO 2012 6847), du
+20 juin 2014 (RO 2014 2239) et l’erratum du 21 oct. 2014 (ne concerne que les textes
+allemand et italien; RO 2014 3291).
 RS 916.401
 
 Hygiène lors de l’abattage d’animaux. O du DFI
@@ -2870,6 +2873,7 @@ Hygiène lors de l’abattage d’animaux. O du DFI
 
 817.190.1
 
+i. encéphalopathie spongiforme transmissible;
 j. tremblante;
 k. actinobacillose ou actinomycose généralisées;
 l. lymphadénite généralisée;
@@ -2913,13 +2917,13 @@ viandes présentant de nettes anomalies de couleur, d’odeur, notamment
 une odeur sexuelle prononcée, de consistance, de saveur ou
 d’apparence (altérations pathophysiologiques);
 substances étrangères et traitements:
-a. dépassement d’une valeur limite;
 39
 
 817.190.1
 
 Denrées alimentaires et objets usuels
 
+a. dépassement d’une valeur limite;
 b. intoxication aiguë;
 c. mise en évidence d’une substance interdite;
 d. carcasses ou parties de celles-ci ayant subi un traitement
