@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.11"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/7035/de"
+version: "2014-10-21"
+source: "https://www.lexfind.ch/tolv/7036/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1951"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Gesundheitsgesetz
-vom 11. Dezember 2007 (Stand 1. Januar 2012)
+vom 11. Dezember 2007 (Stand 21. Oktober 2014)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 7 lit. b des Gesundheitsgesetzes vom 25. November 20071),
@@ -33,14 +33,22 @@ Diese Verordnung regelt die dem Departement Gesundheit und seinen Organen zugewi
 
 Vorbehalten bleiben die in anderen Verordnungen zum Gesundheitsgesetz
 umschriebenen Bereiche.3)
-Art. 2
+Art. 2 *
+
+…
+
+II. Die Organe des Departements Gesundheit
+Art. 3
+
+(2.)
+
+Gesundheitsrat4)
+
 1
 
+Der Gesundheitsrat besorgt die Geschäfte, die ihm durch die Gesetzgebung oder durch Beschluss des Regierungsrates oder des Departements
+Gesundheit zugewiesen werden.
 1)
-
-Gesundheitsbericht4)
-
-Der Regierungsrat erstellt alle zwei Jahre einen Zwischenbericht.
 
 bGS 811.1
 Art. 39 lit. c Organisationsgesetz (bGS 142.12) und Art. 44 Abs. 4 Organisationsverordnung (bGS 142.121)
@@ -48,9 +56,9 @@ Art. 39 lit. c Organisationsgesetz (bGS 142.12) und Art. 44 Abs. 4 Organisations
 Insbesondere V über die Gesundheitsfachpersonen (bGS 811.13) und V über den
 Betrieb des Spitalverbundes AR (Betriebsverordnung; bGS 812.111)
 4)
-Art. 12 Abs. 2 Gesundheitsgesetz
+Art. 9 Gesundheitsgesetz
 * vgl. Änderungstabelle am Schluss des Erlasses
-1061
+Lf. Nr. / Abl. 1061
 1
 2)
 
@@ -58,17 +66,6 @@ Art. 12 Abs. 2 Gesundheitsgesetz
 
 Ausserrhodische Gesetzessammlung
 
-II. Die Organe des Departements Gesundheit
-Art. 3
-
-(2.)
-
-Gesundheitsrat1)
-
-1
-
-Der Gesundheitsrat besorgt die Geschäfte, die ihm durch die Gesetzgebung oder durch Beschluss des Regierungsrates oder des Departements
-Gesundheit zugewiesen werden.
 2
 
 Er wird vom Departement Gesundheit einberufen, so oft dies notwendig ist.
@@ -100,36 +97,20 @@ koordiniert die Massnahmen auf dem Gebiet der Gesundheitsförderung und Prävent
 Art. 6
 1
 
-Amt für Lebensmittelkontrolle (AR/AI/GL/SH)
-
 Das Amt für Lebensmittelkontrolle hat insbesondere folgende Aufgaben: Es
 
 a)
 b)
-
-vollzieht das eidgenössische Lebensmittelgesetz2),
-vollzieht die Bäderverordnung3).
-
 2
+
+Amt für Lebensmittelkontrolle (AR/AI/GL/SH)
+
+vollzieht das eidgenössische Lebensmittelgesetz1),
+vollzieht die Bäderverordnung2).
 
 Es führt das Kantonale Lebensmittelinspektorat.
 
-1)
-
-Art. 9 Gesundheitsgesetz
-LMG (SR 817.0)
-bGS 811.12
-
-2)
-3)
-
-2
-
-Ausserrhodische Gesetzessammlung
-
 Art. 7
-
-811.11
 
 Amt für Soziale Einrichtungen
 
@@ -140,11 +121,26 @@ Es
 a)
 
 vollzieht die eidgenössische und kantonale Gesetzgebung im Bereich
-der Sozialen Einrichtungen, insbesondere der Heime gemäss Heimverordnung1),
+der Sozialen Einrichtungen, insbesondere der Heime gemäss Heimverordnung3),
 b) * …
 c)
 entscheidet bei Beschwerden.
+
+1)
+2)
+3)
+
+2
+
+LMG (SR 817.0)
+bGS 811.12
+bGS 811.113
+
+Ausserrhodische Gesetzessammlung
+
 Art. 8
+
+811.11
 
 Kantonsärztlicher Dienst
 
@@ -160,12 +156,12 @@ e)
 f)
 
 ist zuständig für das Kostengutsprachewesen gemäss
-Art. 41 Abs. 3 des Bundesgesetzes über die Krankenversicherung2),
+Art. 41 Abs. 3 des Bundesgesetzes über die Krankenversicherung1),
 übt die Aufsicht über den schulärztlichen Dienst aus und organisiert
 diesen,
-ist im Rahmen der Substitutionsbehandlungen zuständig für die Erteilung von Bewilligungen und den Vollzug des Betäubungsmittelgesetzes3),
+ist im Rahmen der Substitutionsbehandlungen zuständig für die Erteilung von Bewilligungen und den Vollzug des Betäubungsmittelgesetzes2),
 vollzieht die eidgenössische und kantonale Gesetzgebung im Bereich
-der ansteckenden Krankheiten (Epidemiengesetz4),),
+der ansteckenden Krankheiten (Epidemiengesetz3),),
 ist Mitglied des kantonalen Führungsstabes und koordiniert den Sanitätsdienst in ausserordentlichen Lagen,
 überwacht den Vollzug des legalisierten Schwangerschaftsabbruchs.
 
@@ -177,42 +173,47 @@ Veterinärdienst
 Dem Veterinärdienst obliegen insbesondere die folgenden Aufgaben: Er
 
 a)
-
-vollzieht das Lebensmittelgesetz5) in den Bereichen Tierhaltung, Primärproduktion Milch, Schlachtung und Teilen der Fleischproduktion,
-
-1)
-
-bGS 811.113
-KVG (SR 832.10)
-3)
-BetmG (SR 812.121)
-4)
-EpG (SR 818.101)
-5)
-LMG (SR 817.0)
-2)
-
-3
-
-811.11
 b)
 c)
 d)
 
 e)
 
+vollzieht das Lebensmittelgesetz4) in den Bereichen Tierhaltung, Primärproduktion Milch, Schlachtung und Teilen der Fleischproduktion,
+vollzieht das Landwirtschaftsgesetz5) im Bereich Primärproduktion
+Milch,
+vollzieht das Heilmittelgesetz6) im Bereich Tierarzneimittel7),
+ist zuständig für die Erteilung der Berufsausübungsbewilligungen und
+die Überwachung der Praxen von Tierärztinnen und Tierärzten sowie
+von Tierheilpraktikerinnen und Tierheilpraktikern8),
+erteilt Bewilligungen und überwacht bestehende Privatapotheken von
+Tierärztinnen und Tierärzten sowie von Tierheilpraktikerinnen und Tierheilpraktikern,
+
+1)
+
+KVG (SR 832.10)
+BetmG (SR 812.121)
+3)
+EpG (SR 818.101)
+4)
+LMG (SR 817.0)
+5)
+LwG (SR 910.1)
+6)
+HMG (SR 812.21)
+7)
+Vgl. Tierarzneimittelverordnung (TAMV; SR 812.212.27)
+8)
+Vgl. Art. 16 V über die Gesundheitsfachpersonen (bGS 811.13)
+2)
+
+3
+
+811.11
 f)
 
 Ausserrhodische Gesetzessammlung
 
-vollzieht das Landwirtschaftsgesetz1) im Bereich Primärproduktion
-Milch,
-vollzieht das Heilmittelgesetz2) im Bereich Tierarzneimittel3),
-ist zuständig für die Erteilung der Berufsausübungsbewilligungen und
-die Überwachung der Praxen von Tierärztinnen und Tierärzten sowie
-von Tierheilpraktikerinnen und Tierheilpraktikern4),
-erteilt Bewilligungen und überwacht bestehende Privatapotheken von
-Tierärztinnen und Tierärzten sowie von Tierheilpraktikerinnen und Tierheilpraktikern,
 erteilt Betriebsbewilligungen für weitere tierarzneimittelführende Betriebe, vorbehältlich der Zuständigkeit von Bundesstellen und der Fachstelle Gesundheitsfachpersonen und Heilmittelkontrolle.
 
 Art. 10
@@ -232,8 +233,8 @@ d)
 
 e)
 f)
-
-1)
+g)
+h)
 
 sorgt für die Arzneimittelsicherheit und setzt die amtlichen und gesundheitspolizeilichen Belange gemäss eidgenössischer und kantonaler
 Gesetzgebung um,
@@ -241,37 +242,16 @@ erteilt Bewilligungen für Apotheken, Drogerien, Praxen, Blutlager in
 den Bereichen der Heilmittel und Zulassung von Spezialitäten in kleinen Mengen; sie erteilt und entzieht im Weiteren in ihrem Bereich
 Sonderbewilligungen für die Abgabe bzw. Anwendung von Heilmitteln,
 regelt die Zulassung von Hausspezialitäten in kleinen Mengen gemäss
-Art. 9 Abs. 2 Heilmittelgesetz5),
+Art. 9 Abs. 2 Heilmittelgesetz1),
 überwacht die Herstellung, den Vertrieb und die Inverkehrbringung von
 Arzneimitteln, Medizinprodukten, Blutlagern und Betäubungsmitteln,
 die der Arzneimittelgesetzgebung unterstellt sind,
-ist gemäss Art. 66 Abs. 3 HMG für Verwaltungsmassnahmen zuständig und ist mit dem Vollzug desselben nach Art. 58 betraut,
-vollzieht die Verordnung über die Gesundheitsfachpersonen6) in ihrem
+ist gemäss Art. 66 Abs. 3 HMG für Verwaltungsmassnahmen zuständig
+und ist mit dem Vollzug desselben nach Art. 58 betraut,
+vollzieht die Verordnung über die Gesundheitsfachpersonen2) in ihrem
 Bereich,
-
-LwG (SR 910.1)
-HMG (SR 812.21)
-Vgl. Tierarzneimittelverordnung (TAMV; SR 812.212.27)
-4)
-Vgl. Art. 16 V über die Gesundheitsfachpersonen (bGS 811.13)
-5)
-HMG (SR 812.21)
-6)
-bGS 811.13
-2)
-3)
-
-4
-
-Ausserrhodische Gesetzessammlung
-
-g)
-h)
-
-811.11
-
-vollzieht das Prüfungsreglement über die Heilpraktiker,1)
-vollzieht das eidgenössische Medizinalberufegesetz2).
+vollzieht das Prüfungsreglement über die Heilpraktiker,3)
+vollzieht das eidgenössische Medizinalberufegesetz4).
 
 2
 
@@ -280,7 +260,24 @@ Der Veterinärdienst ist für Betriebe zuständig, deren Sortiment überwiegend 
 
 Das Departement bezeichnet eine zentrale Stelle für die Administration und
 Verwaltung der Dossiers aller Gesundheitsfachpersonen gemäss Gesundheitsgesetz.
+
+1)
+
+HMG (SR 812.21)
+bGS 811.13
+3)
+bGS 811.11.1
+4)
+MedBG (SR 811.11)
+2)
+
+4
+
+Ausserrhodische Gesetzessammlung
+
 Art. 11
+
+811.11
 
 Beratungsstelle für Suchtfragen
 
@@ -296,7 +293,7 @@ c)
 
 vollzieht die Aufgaben in den Bereichen Beratung, Früherkennung und
 Prävention gemäss Einführungsgesetz zum Bundesgesetz über die
-Betäubungsmittel3),
+Betäubungsmittel1),
 ist zuständig für die Beratung von Personen mit Alkoholproblemen und
 anderen substanzgebundenen und substanzungebundenen Suchtformen,
 koordiniert, plant, organisiert und begleitet Aktionen, Projekte, Veranstaltungen und Anlässe im Bereich Prävention und Gesundheitsförderung in Gemeinden, Schulen, Betrieben und Vereinen.
@@ -321,29 +318,28 @@ Heimaufsicht und -beratung
 
 1
 
-Die Aufgaben der Heimaufsicht und -beratung sind in der Heimverordnung4) festgelegt.
-1)
-
-bGS 811.11.1
-MedBG (SR 811.11)
-3)
-bGS 813.21
-4)
-bGS 811.113
-2)
-
-5
-
-811.11
+Die Aufgaben der Heimaufsicht und -beratung sind in der Heimverordnung2) festgelegt.
 Art. 14
-
-Ausserrhodische Gesetzessammlung
 
 Spitexaufsicht und -beratung
 
 1
 
-Die Aufgaben der Spitexaufsicht und -beratung sind in der Spitex-Verordnung1) festgelegt.
+Die Aufgaben der Spitexaufsicht und -beratung sind in der Spitex-Verordnung3) festgelegt.
+
+1)
+2)
+3)
+
+bGS 813.21
+bGS 811.113
+bGS 812.113
+
+5
+
+811.11
+
+Ausserrhodische Gesetzessammlung
 
 III. Leistungsvereinbarungen (Zuständigkeit und Inhalt)
 
@@ -352,7 +348,7 @@ III. Leistungsvereinbarungen (Zuständigkeit und Inhalt)
 Art. 15
 1
 
-Der Regierungsrat2) und das Departement Gesundheit3) können Leistungsaufträge erteilen.
+Der Regierungsrat1) und das Departement Gesundheit2) können Leistungsaufträge erteilen.
 2
 
 Der Leistungsauftrag weist insbesondere die folgenden Merkmale auf: Er
@@ -375,7 +371,6 @@ o)
 
 1)
 2)
-3)
 
 6
 
@@ -397,7 +392,6 @@ QM-Firma),
 bestimmt die Vertragsdauer,
 bestimmt den Gerichtsstand.
 
-bGS 812.113
 Vgl. Art. 7 lit. d Gesundheitsgesetz
 Vgl. Art. 8 Abs. 3 Gesundheitsgesetz
 
@@ -451,8 +445,9 @@ Stellt das kantonale Lebensmittelinspektorat Mängel fest, erstattet es der
 Gemeinde Meldung. *
 3
 
-Das Arbeitsinspektorat kontrolliert die übrigen Raucherräume auf Einhaltung der Vorschriften über die Passivraucherschutzgesetzgebung. Die Kontrolle der Raucherräume erfolgt nach Massgabe der Gesetzgebung über die
-Arbeit in Industrie, Gewerbe und Handel. *
+Das Arbeitsinspektorat kontrolliert die übrigen Raucherräume auf Einhaltung der Vorschriften über die Passivraucherschutzgesetzgebung. Die
+Kontrolle der Raucherräume erfolgt nach Massgabe der Gesetzgebung über
+die Arbeit in Industrie, Gewerbe und Handel. *
 4
 
 Stellt das Arbeitsinspektorat bei der Kontrolle Mängel fest, erstattet es der
@@ -510,137 +505,83 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 15.12.2009
+15.12.2009
+15.12.2009
+15.12.2009
+15.12.2009
+15.12.2009
+13.04.2010
+13.04.2010
+13.04.2010
+13.04.2010
+13.04.2010
+13.12.2011
+13.12.2011
+21.10.2014
 
 Inkrafttreten
 01.05.2010
+01.05.2010
+01.05.2010
+01.05.2010
+01.05.2010
+01.05.2010
+01.05.2010
+01.05.2010
+01.05.2010
+01.05.2010
+01.05.2010
+01.01.2012
+01.01.2012
+21.10.2014
 
 Element
 Art. 16 Abs. 3
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 17 Abs. 4
+Art. 17 Abs. 5
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 17 Abs. 4
+Art. 17 Abs. 5
+Art. 4
+Art. 7 Abs. 1, b)
+Art. 2
 
 Änderung
 eingefügt
-
-15.12.2009
-
-01.05.2010
-
-Art. 17 Abs. 1
-
 aufgehoben
-
-15.12.2009
-
-01.05.2010
-
-Art. 17 Abs. 2
-
 aufgehoben
-
-15.12.2009
-
-01.05.2010
-
-Art. 17 Abs. 3
-
 aufgehoben
-
-15.12.2009
-
-01.05.2010
-
-Art. 17 Abs. 4
-
 aufgehoben
-
-15.12.2009
-
-01.05.2010
-
-Art. 17 Abs. 5
-
 eingefügt
-
-13.04.2010
-
-01.05.2010
-
-Art. 17 Abs. 1
-
 geändert
-
-13.04.2010
-
-01.05.2010
-
-Art. 17 Abs. 2
-
 geändert
-
-13.04.2010
-
-01.05.2010
-
-Art. 17 Abs. 3
-
 geändert
-
-13.04.2010
-
-01.05.2010
-
-Art. 17 Abs. 4
-
 geändert
-
-13.04.2010
-
-01.05.2010
-
-Art. 17 Abs. 5
-
 aufgehoben
-
-13.12.2011
-
-01.01.2012
-
-Art. 4
-
 aufgehoben
-
-13.12.2011
-
-01.01.2012
-
-Art. 7 Abs. 1, b) aufgehoben
+aufgehoben
+aufgehoben
 
 Lf. Nr. / Abl.
-1146 / Abl.
-2009, S. 1673
-1146 / Abl.
-2009, S. 1673
-1146 / Abl.
-2009, S. 1673
-1146 / Abl.
-2009, S. 1673
-1146 / Abl.
-2009, S. 1673
-1146 / Abl.
-2009, S. 1673
-1152 / Abl.
-2010, S. 430
-1152 / Abl.
-2010, S. 430
-1152 / Abl.
-2010, S. 430
-1152 / Abl.
-2010, S. 430
-1152 / Abl.
-2010, S. 430
-1200 / 2011, S.
-1452
-1200 / 2011, S.
-1452
+1146 / 2009, S. 1673
+1146 / 2009, S. 1673
+1146 / 2009, S. 1673
+1146 / 2009, S. 1673
+1146 / 2009, S. 1673
+1146 / 2009, S. 1673
+1152 / 2010, S. 430
+1152 / 2010, S. 430
+1152 / 2010, S. 430
+1152 / 2010, S. 430
+1152 / 2010, S. 430
+1200 / 2011, S. 1452
+1200 / 2011, S. 1452
+1275 / 2014, S. 1116
 
 9
 
@@ -650,137 +591,83 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
+Art. 2
 Art. 4
-
-Inkrafttreten
-01.01.2012
-
-Änderung
-aufgehoben
-
-Art. 7 Abs. 1, b) 13.12.2011
-
-01.01.2012
-
-aufgehoben
-
+Art. 7 Abs. 1, b)
 Art. 16 Abs. 3
-
-15.12.2009
-
-01.05.2010
-
-eingefügt
-
 Art. 17 Abs. 1
-
-15.12.2009
-
-01.05.2010
-
-aufgehoben
-
 Art. 17 Abs. 1
-
-13.04.2010
-
-01.05.2010
-
-geändert
-
 Art. 17 Abs. 2
-
-15.12.2009
-
-01.05.2010
-
-aufgehoben
-
 Art. 17 Abs. 2
-
-13.04.2010
-
-01.05.2010
-
-geändert
-
 Art. 17 Abs. 3
-
-15.12.2009
-
-01.05.2010
-
-aufgehoben
-
 Art. 17 Abs. 3
-
-13.04.2010
-
-01.05.2010
-
-geändert
-
 Art. 17 Abs. 4
-
-15.12.2009
-
-01.05.2010
-
-aufgehoben
-
 Art. 17 Abs. 4
-
-13.04.2010
-
-01.05.2010
-
-geändert
-
 Art. 17 Abs. 5
-
-15.12.2009
-
-01.05.2010
-
-eingefügt
-
 Art. 17 Abs. 5
-
-13.04.2010
-
-01.05.2010
-
-aufgehoben
 
 10
 
 Beschluss
+21.10.2014
 13.12.2011
+13.12.2011
+15.12.2009
+15.12.2009
+13.04.2010
+15.12.2009
+13.04.2010
+15.12.2009
+13.04.2010
+15.12.2009
+13.04.2010
+15.12.2009
+13.04.2010
+
+Inkrafttreten
+21.10.2014
+01.01.2012
+01.01.2012
+01.05.2010
+01.05.2010
+01.05.2010
+01.05.2010
+01.05.2010
+01.05.2010
+01.05.2010
+01.05.2010
+01.05.2010
+01.05.2010
+01.05.2010
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
 
 Lf. Nr. / Abl.
-1200 / 2011, S.
-1452
-1200 / 2011, S.
-1452
-1146 / Abl.
-2009, S. 1673
-1146 / Abl.
-2009, S. 1673
-1152 / Abl.
-2010, S. 430
-1146 / Abl.
-2009, S. 1673
-1152 / Abl.
-2010, S. 430
-1146 / Abl.
-2009, S. 1673
-1152 / Abl.
-2010, S. 430
-1146 / Abl.
-2009, S. 1673
-1152 / Abl.
-2010, S. 430
-1146 / Abl.
-2009, S. 1673
-1152 / Abl.
-2010, S. 430
+1275 / 2014, S. 1116
+1200 / 2011, S. 1452
+1200 / 2011, S. 1452
+1146 / 2009, S. 1673
+1146 / 2009, S. 1673
+1152 / 2010, S. 430
+1146 / 2009, S. 1673
+1152 / 2010, S. 430
+1146 / 2009, S. 1673
+1152 / 2010, S. 430
+1146 / 2009, S. 1673
+1152 / 2010, S. 430
+1146 / 2009, S. 1673
+1152 / 2010, S. 430
