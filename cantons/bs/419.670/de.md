@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "419.670"
 title: "Interkantonale Vereinbarung über die Einführung des Französischunterrichts ab dem 3. und des Englischunterrichts ab dem 5. Schuljahr sowie die gemeinsame Entwicklung des Fremdsprachenunterrichts"
 lang: "de"
-version: "2008-08-21"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/419.670/versions/3109/show_as_json"
+version: "2014-10-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/419.670/versions/3129/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4730"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Interkantonale Vereinbarung über die Einführung des Französischunterrichts ab
 
 (FEUV)
 
-Vom 31. März 2006 (Stand 21. August 2008)
+Vom 31. März 2006 (Stand 26. Oktober 2014)
 
 Die Kantone Basel-Stadt, Basel-Landschaft, Bern, Freiburg, Solothurn und Wallis,
 
@@ -246,7 +246,7 @@ vereinbaren Folgendes:
 
 ###### Art. 22 Dauer
 
-<sup>1</sup> Die Vereinbarung dauert bis am 31. Juli 2014.
+<sup>1</sup> Die Vereinbarung dauert bis am 31. Juli 2018. \*
 
 ###### Art. 23 Kündigung
 
@@ -267,12 +267,14 @@ KB 20.09.2006
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 31.03.2006 | 21.08.2008 | Erlass | Erstfassung | KB 20.09.2006 |
+| 24.05.2013 | 26.10.2014 | Art. 22 Abs. 1 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 31.03.2006 | 21.08.2008 | Erstfassung | KB 20.09.2006 |
+| Art. 22 Abs. 1 | 24.05.2013 | 26.10.2014 | geändert | - |
 
 [^1]: Vom Grossen Rat des Kantons Basel-Stadt genehmigt am 13. 9. 2006 (wirsam seit 2. 11. 2006; Geschäftsnr. 06.1093).
 [^2]: Zustandekommen von der Steuerungsgruppe am 21. 8. 2008 festgestellt.
