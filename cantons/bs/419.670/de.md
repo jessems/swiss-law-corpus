@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "419.670"
 title: "Interkantonale Vereinbarung über die Einführung des Französischunterrichts ab dem 3. und des Englischunterrichts ab dem 5. Schuljahr sowie die gemeinsame Entwicklung des Fremdsprachenunterrichts"
 lang: "de"
-version: "2008-08-21"
-source: "https://www.lexfind.ch/tolv/20644/de"
+version: "2014-10-26"
+source: "https://www.lexfind.ch/tolv/20647/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4730"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Interkantonale Vereinbarung über die Einführung des
 Französischunterrichts ab dem 3. und des Englischunterrichts
 ab dem 5. Schuljahr sowie die gemeinsame Entwicklung des
 Fremdsprachenunterrichts 1) (FEUV)
-Vom 31. März 2006 (Stand 21. August 2008)
+Vom 31. März 2006 (Stand 26. Oktober 2014)
 Die Kantone Basel-Stadt, Basel-Landschaft, Bern, Freiburg, Solothurn
 und Wallis,
 gestützt auf die Strategie und den Arbeitsplan der Schweizerischen
@@ -31,7 +31,7 @@ vereinbaren Folgendes:
 
 1. Allgemeine Grundsätze
 1.1. Zweck der Vereinbarung
-Art. 1.
+Art. 1
 
 Allgemeines Ziel
 
@@ -44,7 +44,7 @@ Sie trägt zu einer koordinierten schweizerischen Sprachenpolitik bei.
 Sie fördert die Optimierung des Volksschulangebots und die Freizügigkeit der Schülerinnen und Schüler sowie deren Eltern.
 1
 
-Art. 2.
+Art. 2
 
 Besondere Ziele
 
@@ -80,7 +80,7 @@ der Kommunikation.
 2
 Die Arbeit wird mit den übrigen Kantonen der Nordwestschweizer
 Erziehungsdirektorenkonferenz und den beiden weiteren deutschsprachigen Sprachregionen abgestimmt.
-Art. 3.
+Art. 3
 
 Interne Beziehungen zwischen den Unterzeichnerkantonen
 
@@ -92,19 +92,19 @@ separat geregelt.
 1
 
 1.2. Subsidiarität der Vereinbarung
-Art. 4.
+Art. 4
 Soweit diese Vereinbarung keine Regelungen enthält, gilt sinngemäss
 die Rahmenvereinbarung vom 24. Juni 2005 für die interkantonale
 Zusammenarbeit mit Lastenausgleich.
 1
 
 1.3. Sitz der Geschäftsstelle
-Art. 5.
+Art. 5
 Das Regionalsekretariat der Nordwestschweizerischen Erziehungsdirektorenkonferenz (NW EDK) ist Geschäftsstelle dieser Vereinbarung.
 1
 
 2. Organe
-Art. 6.
+Art. 6
 1
 
 Die Organe der interkantonalen Trägerschaft sind:
@@ -124,7 +124,7 @@ Fremdsprachenunterricht: Interkant. Vereinbarung
 419.670
 
 2.1. Strategische Leitung
-Art. 7.
+Art. 7
 1
 
 Die Beschlussorgane auf strategischer Ebene sind
@@ -134,7 +134,7 @@ b)
 der Gesamtprojektausschuss.
 
 2.1.1. Die Steuergruppe
-Art. 8.
+Art. 8
 Die beteiligten Erziehungs- oder Bildungsdirektorinnen und -direktoren der Unterzeichnerkantone bilden die Steuergruppe. Sie können
 sich ausnahmsweise vertreten lassen. Die Vertreterinnen und Vertreter sind stimmberechtigt.
 2
@@ -142,7 +142,7 @@ Die Leiterin oder der Leiter des Gesamtprojektausschusses nimmt
 mit beratender Stimme an den Sitzungen der Steuergruppe teil.
 1
 
-Art. 9.
+Art. 9
 
 Aufgaben
 
@@ -180,7 +180,7 @@ m)
 Genehmigung der Jahresrechnung und des Geschäftsberichts.
 1
 
-Art. 10.
+Art. 10
 1
 
 Sitzungen
@@ -201,7 +201,7 @@ mindestens vier Wochen vor der Sitzung beim Präsidium eingegangen
 ist, auf die Traktandenliste gesetzt werden.
 2
 
-Art. 11.
+Art. 11
 
 Beschlussfassung
 
@@ -221,7 +221,7 @@ Budgetanträge von Mitgliedern sind bis spätestens eine Woche vor
 der Sitzung beim Präsidium einzureichen.
 1
 
-Art. 12.
+Art. 12
 
 Wahl und Aufgabe der Präsidentin oder des Präsidenten
 
@@ -236,7 +236,7 @@ zusammen mit der Leiterin oder dem Leiter des Gesamtprojektausschusses.
 1
 
 2.1.2. Der Gesamtprojektausschuss
-Art. 13.
+Art. 13
 1
 
 Zusammensetzung
@@ -249,7 +249,7 @@ sechs kantonalen Delegierten und
 c)
 der Regionalsekretärin bzw. dem Regionalsekretär der Nordwestschweizerischen Erziehungsdirektorenkonferenz (mit beratender Stimme).
 
-Art. 14.
+Art. 14
 
 Aufgaben und Organisation
 
@@ -300,7 +300,7 @@ der Einberufung und des Ablaufs der Sitzungen, die Form der Beschlüsse sowie di
 
 2.2. Operative Leitung
 2.2.1. Gesamtprojektleitung
-Art. 15.
+Art. 15
 Die Gesamtprojektleitung leitet das Projekt operativ.
 Sie setzt insbesondere den Projektauftrag um, plant, führt und steuert die Projektphasen vom Projektauftrag bis zum Projektabschluss.
 3
@@ -311,7 +311,7 @@ Das Nähere legt ein Reglement fest.
 2
 
 2.2.2. Erweiterte Projektleitung
-Art. 16.
+Art. 16
 Die erweiterte Projektleitung setzt sich aus der Gesamtprojektleitung und zwei weiteren Teilprojektleiterinnen oder Teilprojektleitern
 zusammen.
 2
@@ -321,7 +321,7 @@ Sie berät und unterstützt die Gesamtprojektleitung.
 1
 
 2.3. Kontrollorgan
-Art. 17.
+Art. 17
 1
 
 Die Steuergruppe bestimmt das Kontrollorgan der Vereinbarung.
@@ -337,7 +337,7 @@ private Treuhandgesellschaft mit dieser Aufgabe betrauen.
 2
 
 3. Finanzierung
-Art. 18.
+Art. 18
 Die einmaligen Projektkosten werden gemeinsam getragen und nach
 der Einwohnerzahl auf die Unterzeichnerkantone verteilt.
 2
@@ -347,7 +347,7 @@ Kosten, welche den Kantonen aus der Tätigkeit der Steuergruppe entstehen, träg
 
 4. Externe Qualitätssicherung
 4.1. Beirat
-Art. 19.
+Art. 19
 Der Beirat besteht aus sechs Expertinnen und Experten aus den für
 das Projekt relevanten Fachgebieten sowie aus weiteren Vertreterinnen und Vertretern.
 2
@@ -357,7 +357,7 @@ Die Sitzungen des Beirats finden drei- bis viermal jährlich statt.
 1
 
 4.2. Evaluation
-Art. 20.
+Art. 20
 Die Evaluation des Gesamtprojekts bezüglich der vereinbarten Ziele
 und der Qualität der Leistungen erfolgt erstmals im 2. Halbjahr 2007.
 2
@@ -366,7 +366,7 @@ des Projekts.
 1
 
 5. Übergangs- und Schlussbestimmungen
-Art. 21.
+Art. 21
 
 Beitritt
 
@@ -382,16 +382,16 @@ Mit Zustimmung der Unterzeichnerkantone können der Vereinbarung weitere Kantone
 
 Fremdsprachenunterricht: Interkant. Vereinbarung
 
-Art. 22.
+Art. 22
 1
 
 419.670
 
 Dauer
 
-Die Vereinbarung dauert bis am 31. Juli 2014.
+Die Vereinbarung dauert bis am 31. Juli 2018. 2)
 
-Art. 23.
+Art. 23
 
 Kündigung
 
@@ -403,18 +403,20 @@ Kündigt ein Kanton die Vereinbarung, bleiben seine Verpflichtungen
 aus der Vereinbarung bis zum Zeitpunkt des Austritts weiter bestehen.
 1
 
-Art. 24.
+Art. 24
 
 Inkrafttreten
 
 Diese Vereinbarung tritt am 1. August 2006 oder zu einem späteren,
-von der Steuergruppe zu bestimmenden Zeitpunkt in Kraft. 2)
+von der Steuergruppe zu bestimmenden Zeitpunkt in Kraft. 3)
 Bedingung für das Inkrafttreten ist, dass mindestens vier Kantone den
 Beitritt erklärt haben.
 1
 
-2)
-
+Art. 22: Gültigkeitsdatum der Vereinbarung geändert durch Beschluss der
+Steuergruppe vom 24. 5. 2013; genehmigt durch GRB vom 10. 9. 2014 (wirksam seit 26. 10. 2014; Geschäftsnr. 14.0581).
+3)
 Zustandekommen von der Steuerungsgruppe am 21. 8. 2008 festgestellt.
+2)
 
 7
