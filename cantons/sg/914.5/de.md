@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "914.5"
 title: "Gebührentarif für die Grundbuchämter und für die Durchführung der Grundstückschätzung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/71866/de"
+version: "2014-10-28"
+source: "https://www.lexfind.ch/tolv/71867/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14222"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Gebührentarif
 für die Grundbuchämter und für die Durchführung
 der Grundstückschätzung 1
-vom 3. Februar 1998 (Stand 1. Januar 2012)
+vom 3. Februar 1998 (Stand 28. Oktober 2014)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -35,12 +35,9 @@ Nr.
 Allgemeine Bestimmungen
 
 0.1	Die Gebührenpositionen werden sachgemäss für die
-Rechtsgeschäfte angewendet, die das Alpbuch be­
-treffen (Art. 1 der Verordnung über das Alpbuch8).
-0.2	Für Rechtsgeschäfte, die durch den Grundbuch­
-verwalter öffentlich beurkundet werden, werden
-die in den Gebührenpositionen enthaltenen An­
-sätze verdoppelt (Ausnahmen: Zuschläge sowie
+Rechtsgeschäfte angewendet, die das Alpbuch betreffen (Art. 1 der Verordnung über das Alpbuch8).
+0.2	Für Rechtsgeschäfte, die durch den Grundbuchverwalter öffentlich beurkundet werden, werden
+die in den Gebührenpositionen enthaltenen Ansätze verdoppelt (Ausnahmen: Zuschläge sowie
 Nrn. 60.01 bis 60.02).
 
 1
@@ -55,7 +52,7 @@ sGS 821.1.
 sGS 814.11.
 6	In Vollzug ab 1. Juli 1998. Geändert durch Art. 24 VGS vom 5. Dezember 2000, nGS 36–23
 (sGS 814.11); Nachtrag vom 7. September 2004, nGS 39–124; II. Nachtrag vom 17. Januar 2012,
-nGS 47–59.
+nGS 47–59; III. Nachtrag vom 28. Oktober 2014, nGS 2015-018.
 7
 Ingress geändert durch VGS.
 8
@@ -66,19 +63,16 @@ nGS 10–94
 914.5
 Nr.
 
-0.3	Erscheinen die Parteien nicht gleichzeitig zur öf­
-fentlichen Beurkundung, wird für jede zusätzliche
+0.3	Erscheinen die Parteien nicht gleichzeitig zur öffentlichen Beurkundung, wird für jede zusätzliche
 Beurkundung ein Zuschlag von Fr. 50.– erhoben.
 0.4	
 Findet die öffentliche Beurkundung ausserhalb
 der Amtsräumlichkeiten statt, wird ein Zuschlag
 von Fr. 50.– bis 100.– erhoben.
-0.5	Soweit die Gebühren der Mehrwertsteuer unter­
-liegen, wird diese hinzugerechnet.
+0.5	Soweit die Gebühren der Mehrwertsteuer unterliegen, wird diese hinzugerechnet.
 0.69	Die Ergänzung von Personendaten nach Art. 90
 GBV10 erfolgt bei Personen, die vor dem 1. Januar
-2012 im Grundbuch eingetragen worden sind, ge­
-bührenfrei.
+2012 im Grundbuch eingetragen worden sind, gebührenfrei.
 1
 
 Eintragungen
@@ -90,17 +84,14 @@ Grundeigentum
 10.00.0111	Ist kein Erwerbspreis vereinbart oder liegt er unter
 dem Verkehrswert, ist dieser massgebend.
 10.00.02	Besteht für den Erwerb eines landwirtschaftlichen
-Gewerbes, eines landwirtschaftlichen Grund­
-stücks oder eines Miteigentumsanteils an solchen
+Gewerbes, eines landwirtschaftlichen Grundstücks oder eines Miteigentumsanteils an solchen
 ein gesetzlicher Übernahmepreis (Art. 17, 18, 21,
 24, 27, 37, 38, 44, 49, 52 und 55 BGBB12), ist dieser
 für die Gebührenerhebung massgebend.
 10.00.03	Eine Eintragungsgebühr, nicht aber die Gebühr
-für eine allfällig erforderliche öffentliche Beur­
-kundung (siehe Nr. 60.01.01), entfällt bei Ein­
+für eine allfällig erforderliche öffentliche Beurkundung (siehe Nr. 60.01.01), entfällt bei Ein­
 tragungen, die mit Bodenverbesserungen oder
-Boden­austausch zum Zweck der Abrundung land­
-wirtschaftlicher Betriebe (Art. 954 Abs. 2 ZGB13)
+Boden­austausch zum Zweck der Abrundung landwirtschaftlicher Betriebe (Art. 954 Abs. 2 ZGB13)
 oder mit behördlich begleiteten Umlegungen bzw.
 Grenzbereinigungen im Zusammenhang stehen.
 
@@ -127,8 +118,7 @@ eine Personengesellschaft, Ein- und Austritt von
 Mitgliedern einer Gemeinschaft zur gesamten
 Hand: Gebühr gemäss Nr. 10.01 bezogen auf die
 anwachsende Anteilsberechtigung (bei Anwachsen
-infolge Erbgangs gemäss Nr. 10.03.01, bei eheli­
-chem Güterrecht gemäss Nr. 10.04)
+infolge Erbgangs gemäss Nr. 10.03.01, bei ehelichem Güterrecht gemäss Nr. 10.04)
 10.03
 Erwerb von Grundeigentum infolge von:
 10.03.0114	Erbgang, Vermächtnis, Nachvermächtnis, Auslieferung an Nacherbe oder Nachvermächtnisnehmer,
@@ -258,13 +248,10 @@ zusätzliche Gebühr berechnet (Ausnahmen:
 ­
 Nrn. 11.14, 11.15.01 und 11.15.02).
 11.00.02	Eine Eintragungsgebühr, nicht aber die Gebühr
-für eine allfällig erforderliche öffentliche Beur­
-kundung (siehe Nr. 60.01.02) entfällt bei einer
+für eine allfällig erforderliche öffentliche Beurkundung (siehe Nr. 60.01.02) entfällt bei einer
 Eintragung eines Bodenverbesserungspfandrechts
-(Art. 820 ZGB19) und bei der Errichtung und Ab­
-änderung eines Grundpfandrechts zur Sicherung
-von Investitionskrediten sowie Betriebshilfedarle­
-hen und -bürgschaften.
+(Art. 820 ZGB19) und bei der Errichtung und Abänderung eines Grundpfandrechts zur Sicherung
+von Investitionskrediten sowie Betriebshilfedarlehen und -bürgschaften.
 11.0120	Errichtung oder Erhöhung eines Papier-Schuldbriefs oder einer Grundpfandverschreibung: 1,5
 Promille der Pfandsumme bzw. des Erhöhungsbetrags, je Pfandrecht  . . . . . . . . . . . . . . . . . . . . . . . .
 11.01.0121	Errichtung oder Erhöhung eines Register-Schuldbriefs: 1 Promille der Pfandsumme bzw. des Erhöhungsbetrags, je Pfandrecht  . . . . . . . . . . . . . . . . .
@@ -347,14 +334,10 @@ von Nr. 11.01 und 11.01.01 nicht überschritten
 werden  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 11.09.0126	Für die erhöhte Pfandsumme (neue Pfandsumme
 abzüglich Pfandsumme zusammengezogener
-Pfand­rechte) wird ein Zuschlag gemäss den Ansät­
-zen von Nr. 11.01 und 11.01.01 erhoben; ohne An­
-wendung der Minimalgebühr, jedoch höchstens
+Pfand­rechte) wird ein Zuschlag gemäss den Ansätzen von Nr. 11.01 und 11.01.01 erhoben; ohne Anwendung der Minimalgebühr, jedoch höchstens
 Fr. 2000.–.
-Wird mit der Zusammenziehung eine Grund­
-11.09.0227	
-pfandverschreibung durch einen Schuldbrief er­
-setzt, wird vom umgewandelten Pfandbetrag ein
+Wird mit der Zusammenziehung eine Grund11.09.0227	
+pfandverschreibung durch einen Schuldbrief ersetzt, wird vom umgewandelten Pfandbetrag ein
 Zuschlag von 0,75 Promille, jedoch höchstens
 Fr. 750.– erhoben.
 
@@ -709,9 +692,7 @@ Anmerkungen
 30.00	
 Anmerkung öffentlich-rechtlicher Eigentums­
 beschränkungen und Grundlasten, gesetzlicher
-Pfandrechte und jene Anmerkungen, die von Am­
-tes wegen vorzunehmen sind, sowie deren Ände­
-rung erfolgen gebührenfrei.
+Pfandrechte und jene Anmerkungen, die von Amtes wegen vorzunehmen sind, sowie deren Änderung erfolgen gebührenfrei.
 30.01
 
 Zugehör  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -748,14 +729,11 @@ Mitanmerkungen
 
 4
 
-40.0143	Im Fall der Miteintragung (einschliesslich Bestäti­
-gung) von Eigentum oder eines Pfandrechts an
+40.0143	Im Fall der Miteintragung (einschliesslich Bestätigung) von Eigentum oder eines Pfandrechts an
 Grundstücken, die getrennt in verschiedenen
 Grundbuchkreisen liegen, bezieht jene Gemeinde
-die Gebühr für die öffentliche Beurkundung, de­
-ren Grundbuchverwalter dafür zuständig ist. Die
-Eintragungsgebühr wird im Verhältnis der Steuer­
-werte aufgeteilt. Insgesamt darf der jeweilige
+die Gebühr für die öffentliche Beurkundung, deren Grundbuchverwalter dafür zuständig ist. Die
+Eintragungsgebühr wird im Verhältnis der Steuerwerte aufgeteilt. Insgesamt darf der jeweilige
 Höchstansatz nicht überschritten werden.
 40.02	andere Miteintragung,Mitvormerkung,Mitanmerkung oder Gegenbuchung eines Rechts (einschliesslich Bestätigung), je Grundbuchblatt . . . . . . . . . . . .
 
@@ -777,29 +755,29 @@ zum ZGB45)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 10.–
 
 50.03
-
-20.–
-
 Grundbuchauszug, je Grundbuchblatt  . . . . . . . . . .
-
+50.03.0146	elektronische Auskunft nach Art. 27 ff. GBV347, je
+Grundstück  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 50.04	Vorbereitung eines Rechtsgeschäfts, das nicht zustande kommt oder nicht beurkundungsbedürftig
 ist und nicht zur Eintragung gelangt  . . . . . . . . . . . .
 
+20.–
+9.–
+
 50.– bis 1 000.–
 
-50.0546	Abweisung oder Teilabweisung einer Anmeldung
+50.0548	Abweisung oder Teilabweisung einer Anmeldung
 oder andere Verfügung  . . . . . . . . . . . . . . . . . . . . . . .
 50.06	Veröffentlichung des Eigentumserwerbs an einem
 Grundstück (einschliesslich Publikationskosten)
 50.06.01	für jedes weitere Grundstück aufgrund des gleichen
 Rechtsgeschäfts zusätzlich . . . . . . . . . . . . . . . . . . . . .
-50.07	besondere Aufwendungen wie Vorbereitung von
-Vollmachten, Erklärungen usw.  . . . . . . . . . . . . . . . .
-
 43
 44
 45
 46
+47
+48
 
 50.– bis
 
@@ -807,13 +785,12 @@ Vollmachten, Erklärungen usw.  . . . . . . . . . . . . . . . .
 
 50.–
 10.–
-10.– bis
-
-300.–
 
 Fassung gemäss Nachtrag.
 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
 sGS 911.11.
+Eingefügt durch III. Nachtrag.
+Grundbuchverordnung, SR 211.432.1.
 Fassung gemäss II. Nachtrag.
 
 11
@@ -822,6 +799,13 @@ Fassung gemäss II. Nachtrag.
 Nr.
 
 Fr.
+
+50.07	besondere Aufwendungen wie Vorbereitung von
+Vollmachten, Erklärungen usw.  . . . . . . . . . . . . . . . .
+
+10.– bis
+
+300.–
 
 50.08	Auskünfte, Beratungen oder andere Verrichtungen,
 die nicht zu einem gebührenpflichtigen Geschäft
@@ -833,16 +817,16 @@ führen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 50.09	Feststellung der vorkaufsberechtigten Personen auf
 Verlangen des Veräusserers (Art. 42, 47 und 49
-BGBB47), ohne Auslagen für Dokumentenbeschaffung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+BGBB49), ohne Auslagen für Dokumentenbeschaffung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 50.– bis
 
 300.–
 
 50.10	Vorbereitung einer freiwilligen öffentlichen Grundstücksversteigerung (einschliesslich Mitwirkung)		 200.– bis 1 000.–
-50.1148
+50.1150
 
-Verfahren nach Art. 976 a und 976 b ZGB49 1����������� 100.– bis 1 000.–
+Verfahren nach Art. 976 a und 976 b ZGB51 1����������� 100.– bis 1 000.–
 
 6
 
@@ -857,7 +841,7 @@ Ansätze:
 60.01.01	im Fall von Nr. 10.00.03, 10.01 und 10.02 sowie für
 einen Vorvertrag in diesen Fällen: 2 Promille des
 Erwerbspreises . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-60.01.0250	im Fall von Nr. 11.00.02, 11.01, 11.04 und 11.07.02:
+60.01.0252	im Fall von Nr. 11.00.02, 11.01, 11.04 und 11.07.02:
 1,5 Promille der Pfandsumme; im Fall von
 Nr. 11.01.01: 1 Promille der Pfandsumme . . . . . . . .
 60.01.03	im Fall von Nr. 12.01 sowie für einen Vorvertrag
@@ -872,10 +856,10 @@ in diesem Fall: 2 Promille des Werts des Rechts  . . .
 
 100.– bis 1 000.–
 
-47
-48
 49
 50
+51
+52
 
 12
 
@@ -898,42 +882,38 @@ Fr.
 Löschungen und Grundbuchbereinigung
 
 70.01	Die Löschung von Dienstbarkeiten, Grundlasten,
-Pfandrechten, Vormerkungen, Anmerkungen so­
-wie Gläubigerregister-Einschreibungen erfolgt ge­
-bührenfrei.
+Pfandrechten, Vormerkungen, Anmerkungen sowie Gläubigerregister-Einschreibungen erfolgt gebührenfrei.
 70.02	Grundbuchbereinigung: Gebühr nach besonderem
 gemeinderätlichen Tarif  . . . . . . . . . . . . . . . . . . . . . . 		bis
 
 100.–
 
-70.0351	Die Anmerkung nach Art. 142 Abs. 1 GBV52 erfolgt
+70.0353	Die Anmerkung nach Art. 142 Abs. 1 GBV54 erfolgt
 gebührenfrei.
 
-II. Grundstückschätzungen53
-854		Schätzung eines Grundstücks nach Art. 12 des Ge­
-setzes über die Durchführung der Grundstück­
-schätzung vom 9. November 200055):
-80.0156	überbaute nichtlandwirtschaftliche Grundstücke:
+II. Grundstückschätzungen55
+856		Schätzung eines Grundstücks nach Art. 12 des Gesetzes über die Durchführung der Grundstückschätzung vom 9. November 200057):
+80.0158	überbaute nichtlandwirtschaftliche Grundstücke:
 1 Promille des geschätzten Verkehrswerts bis
 Fr. 1 000 000.– zuzüglich 0,2 Promille des darüber
 liegenden geschätzten Verkehrswerts . . . . . . . . . . . .
 
 100.– bis 5 000.–
 
-80.0257	überbaute landwirtschaftliche Grundstücke: 1 Promille des um den geschätzten Verkehrswert nichtlandwirtschaftlicher Nutzungsanteile erhöhten geschätzten Ertragswerts bis Fr. 1 000 000.– zuzüglich 0,2 Promille des darüber liegenden erhöhten
+80.0259	überbaute landwirtschaftliche Grundstücke: 1 Promille des um den geschätzten Verkehrswert nichtlandwirtschaftlicher Nutzungsanteile erhöhten geschätzten Ertragswerts bis Fr. 1 000 000.– zuzüglich 0,2 Promille des darüber liegenden erhöhten
 geschätzten Ertragswerts . . . . . . . . . . . . . . . . . . . . . .
 
 100.– bis 5 000.–
 
-51
-52
 53
 54
 55
 56
 57
+58
+59
 
-Eingefügt durch II. Nachtrag
+Eingefügt durch II. Nachtrag.
 Eidg Grundbuchverordnung vom 23. September 2011, SR 211.432.1.
 Geändert durch VGS.
 Geändert durch VGS.
@@ -948,7 +928,7 @@ Nr.
 
 Fr.
 
-80.0358	unüberbaute Grundstücke: 0,5 Promille des geschätzten Verkehrs- bzw. Ertragswerts (Steuerwert) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+80.0360	unüberbaute Grundstücke: 0,5 Promille des geschätzten Verkehrs- bzw. Ertragswerts (Steuerwert) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 50.– bis
 
@@ -969,20 +949,18 @@ Anteil . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 500.–
 
-80.0559
-80.0660
-80.0761
-8162
-8263
+80.0561
+80.0662
+80.0763
+8164
+8265
 83		vorläufige Schätzung eines landwirtschaftlichen
 Gewerbes oder Grundstücks (Art. 87 Abs. 1
-BGBB64)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-8465	Genehmigung der durch einen Schätzungsexperten vorgenommenen Ertragswertschätzung nach
-Art. 87 Abs. 2 BGBB66durch das landwirtschaftliche
+BGBB66)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+8467	Genehmigung der durch einen Schätzungsexperten vorgenommenen Ertragswertschätzung nach
+Art. 87 Abs. 2 BGBB68durch das landwirtschaftliche
 Fachteam . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-58
-59
 60
 61
 62
@@ -990,6 +968,8 @@ Fachteam . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 64
 65
 66
+67
+68
 
 14
 
@@ -1008,19 +988,21 @@ SR 211.412.11.
 III. Schlussbestimmungen
 1.	Das Grundbuchinspektorat erlässt Richtlinien zur Gebührenbemessung durch
 die Grundbuchämter.
-2.	Der Gebührentarif für die Grundbuchämter und die Grundstückschätzungs­
-kommissionen vom 11. November 197567 wird aufgehoben.
+2.	Der Gebührentarif für die Grundbuchämter und die Grundstückschätzungskommissionen vom 11. November 197569 wird aufgehoben.
 3.	Auf gebührenpflichtige Amtshandlungen, die vor Vollzugsbeginn dieses Tarifs
 ausgeführt wurden, wird das neue Recht angewendet, wenn die Anmeldung zur
 Grundbucheintragung nach Vollzugsbeginn erfolgt.
 		 Die Gebühr für die Neubriefung zufolge Konsolidierung des Baukredits wird
 nach bisherigem Recht (Nr. 16 Abs. 3) festgelegt, sofern die Eintragung der
-Grundpfandverschreibung zur Sicherstellung des Baukredits vor Vollzugsbe­
-ginn dieses Tarifs erfolgte.
+Grundpfandverschreibung zur Sicherstellung des Baukredits vor Vollzugsbeginn dieses Tarifs erfolgte.
 4. Dieser Tarif wird ab 1. Juli 1998 angewendet.
 
-67
+69
 
 nGS 10–94 (sGS 914.5).
 
 15
+
+914.5
+
+16
