@@ -3,15 +3,15 @@ jurisdiction: "NW"
 number: "265.1"
 title: "Verordnung über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/66951/de"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/66952/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13016"
 format: "pdf"
 ---
 
 265.1 Verordnung über das Verwaltungsverfahren und die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegeverordnung)
-vom 08. Februar 1985 1
+(Verwaltungsrechtspflegeverordnung, VRPV 23 )
+vom 8. Februar 1985 1
 Der Landrat,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 66 des Gesetzes vom 28. April 1968 über die
 Organisation und das Verfahren der Gerichte (Gerichtsgesetz) 2 , Art. 78 des Gesetzes vom 30. April 1967 über die
@@ -58,6 +58,11 @@ B.
 
 Begriffe
 
+§ 2a
+
+Realakte 23
+
+Realakte sind tatsächliche behördliche Handlungen, die sich auf öffentliches Recht stützen.
 § 3
 
 Entscheide
@@ -281,10 +286,11 @@ nicht Partei ist.
 3 Kompetenzkonflikte, in denen das Verfassungsgericht Partei ist, werden durch den Landrat entschieden.
 
 B.
-§ 21
 
 Ausstand
 Verwaltungsverfahren 20
+
+§ 21
 
 Im Verwaltungs- und Verwaltungsbeschwerdeverfahren richtet sich der Ausstand nach den Bestimmungen des
 Behörden 5 - beziehungsweise des Personalgesetzes 6 .
@@ -293,7 +299,6 @@ Behörden 5 - beziehungsweise des Personalgesetzes 6 .
 Gerichtsverfahren 20
 
 1 Im Verfahren vor dem Verwaltungsgericht und dem Verfassungsgericht gelten für den Ausstand die Bestimmungen
-
 der Zivilprozessordnung 21 sinngemäss.
 2 Über streitige Ausstandsbegehren entscheidet:
 
@@ -351,10 +356,11 @@ Stelle getroffen werden.
 Frist zur Einreichung der Beschwerde, mit der Androhung, die angeordnete Massnahme falle bei ungenutztem Ablauf
 der Frist ohne Weiteres dahin. 20
 4 Haben sich die Umstände geändert oder erweisen sich die vorsorglichen Massnahmen nachträglich als
+
 ungerechtfertigt, so können sie geändert oder aufgehoben werden. 20
 5 Mit Rechtskraft des Entscheides in der Hauptsache fallen die Massnahmen von Gesetzes wegen dahin. Die Behörde
-kann die Weitergeltung anordnen, wenn es der Vollstreckung dient oder das Gesetz dies vorsieht. 20
 
+kann die Weitergeltung anordnen, wenn es der Vollstreckung dient oder das Gesetz dies vorsieht. 20
 § 25
 
 Sistierung
@@ -368,7 +374,6 @@ Abschreibung
 
 1 Fällt im Verlaufe des Verfahrens das rechtserhebliche Interesse an einem Entscheid in der Sache weg, namentlich
 infolge Rückzuges der Parteibegehren oder Einigung, erklärt die Behörde das Verfahren als erledigt.
-
 2 Sie kann den Parteien die Verfahrenskosten auferlegen.
 
 § 27
@@ -386,11 +391,9 @@ nachweist.
 
 Die Parteiverhandlungen und Beratungen vor den Verwaltungsbehörden sind nicht öffentlich.
 E.
-
-Formvorschriften
-
 § 29
 
+Formvorschriften
 Form und Sprache
 
 1 Das Verfahren ist schriftlich, soweit die Gesetzgebung keine Parteiverhandlungen vorschreibt oder gestattet.
@@ -447,15 +450,14 @@ Amtsblatt erfolgen.
 Die Zustellung gilt auch als rechtmässig erfolgt und ist rechtswirksam, wenn der Adressat die Annahme ausdrücklich
 verweigert oder eine eingeschriebene Sendung nicht binnen der angesetzten Frist abholt.
 F.
-
-Fristen
-
 § 33
 
+Fristen
 Fristenlauf
 
 Gesetzliche Fristen laufen von dem Zeitpunkt an, in welchem die Tatsache, woran sie geknüpft sind, eingetreten ist;
 behördliche Fristen laufen vom Empfang der Mitteilung an, sofern die Behörde nicht etwas anderes bestimmt.
+
 § 33a
 
 Stillstand der Fristen 20
@@ -623,10 +625,9 @@ als Beweismittel dienende Urkunden, Protokolle und Gutachten;
 4.
 
 Ausfertigungen eröffneter Entscheide.
-
 2 Für die Gewährung der Akteneinsicht wird keine Gebühr erhoben, soweit es sich nicht um eine abgeschlossene
-Sache handelt. 19
 
+Sache handelt. 19
 § 45
 
 Ausnahmen
@@ -668,7 +669,6 @@ eröffneten Entscheiden.
 Massgeblichkeit geheimer Akten
 
 Wird einer Partei die Einsichtnahme in ein Aktenstück verweigert, darf auf dieses zum Nachteil der Partei nur abgestellt
-
 werden, wenn ihr die Behörde von seinem für die Sache wesentlichen Inhalt mündlich oder schriftlich Kenntnis und ihr
 ausserdem Gelegenheit gegeben hat, sich zu äussern und Gegenbeweismittel zu beantragen.
 § 47
@@ -777,11 +777,11 @@ der Gesamtregierungsrat, ein Ausschuss oder der Landammann im Rechtsmittelverfah
 
 das Verwaltungsgericht, ein Ausschuss oder der Vorsitzende;
 
-die andern verwaltungsrechtlichen Instanzen, ein Ausschuss oder der Vorsitzende. 17
-
 3.
 
+die andern verwaltungsrechtlichen Instanzen, ein Ausschuss oder der Vorsitzende. 17
 2 Der Regierungsrat kann Personen, die mit einer amtlichen Untersuchung beauftragt sind, zur Zeugeneinvernahme
+
 ermächtigen. 17
 3 … 20
 
@@ -956,13 +956,36 @@ Mangelhafte Eröffnung
 
 Aus mangelhafter Eröffnung darf den Parteien kein Nachteil erwachsen.
 V.
-§ 61
 
 BESONDERE VERFAHREN VOR DEN VERWALTUNGSBEHÖRDEN
+
+§ 60c
+
+Entscheide über Realakte 23
+
+1 Wer durch einen Realakt in seinen Rechten und Pflichten berührt ist und ein schutzwürdiges Interesse an einem
+Entscheid hat, kann verlangen, dass die handelnde Behörde:
+
+1.
+
+die widerrechtliche Handlung unterlässt, einstellt oder widerruft;
+
+2.
+
+die Folgen widerrechtlicher Handlungen beseitigt;
+
+3.
+
+die Widerrechtlichkeit von Handlungen feststellt.
+2 Die Behörde erlässt einen Entscheid.
+
+§ 61
+
 Einsprache
 1. Begriff
 
 Die Einsprache im Sinne dieser Verordnung verpflichtet die Verwaltungsbehörde, ihren angefochtenen Entscheid
+
 gestützt auf die Vorbringen der Partei zu überprüfen und nochmals einen Entscheid in derselben Angelegenheit zu
 erlassen; die Prüfungsbefugnis der Verwaltungsbehörde ist nicht beschränkt.
 § 62
@@ -984,8 +1007,8 @@ bringt sie ihm diese Absicht zur Kenntnis und räumt ihm Gelegenheit zur Vernehm
 
 4. Ergänzende Bestimmungen
 
-1 Das Einspracheverfahren richtet sich unter dem Vorbehalt ausdrücklicher Regelung sinngemäss nach § 70–77
-sowie § 79.
+1 Das Einspracheverfahren richtet sich unter dem Vorbehalt ausdrücklicher Regelung sinngemäss nach § 70–77 sowie
+§ 79.
 2 Auf Antrag des Einsprechers hat die Behörde eine Einspracheverhandlung durchzuführen.
 
 § 65
@@ -1160,6 +1183,7 @@ Vertretungsvollmacht sind beizulegen.17
 3. Mängel
 
 Leidet die Rechtsschrift an einem Mangel oder ist sie unleserlich, ungebührlich, unverständlich, weitschweifig oder in
+
 einer fremden Sprache abgefasst, wird sie zur Verbesserung oder zur Übersetzung unter Ansetzung einer
 angemessenen Frist zurückgewiesen mit der Androhung, dass auf die Sache nicht eingetreten und diese auf Kosten der
 betreffenden Partei vom Protokoll abgeschrieben wird.
@@ -1240,6 +1264,7 @@ bestimmt wird.
 Rechtsverweigerung oder Rechtsverzögerung
 
 1 Eine Partei kann jederzeit gegen eine Behörde wegen Rechtsverweigerung oder Rechtsverzögerung Beschwerde
+
 führen.
 2 Heisst die angerufene Instanz die Beschwerde gut, weist sie die zuständige Behörde an, binnen angemessener Frist
 einen Entscheid zu erlassen.
@@ -1258,7 +1283,6 @@ Beweismittel berufen.
 Massgebende Verhältnisse 17
 
 Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind für die Beurteilung der Verwaltungsbeschwerde die
-
 tatsächlichen und rechtlichen Verhältnisse im Zeitpunkt des Entscheides massgebend.
 § 86
 
@@ -1326,9 +1350,11 @@ erörtern, wovon nichts ins Protokoll aufzunehmen ist.
 
 Das Verwaltungsgericht darf über die zur Sache gestellten Parteianträge nicht hinausgehen.
 3.
-§ 95
 
 Verwaltungsgerichtliche Klage
+
+§ 95
+
 Begriff
 
 Die verwaltungsgerichtliche Klage ist das schriftliche, an eine Frist gebundene Gesuch an das Verwaltungsgericht,
@@ -1340,7 +1366,6 @@ Funktionären anderseits zu beurteilen.
 Zulässigkeit
 
 Die Zulässigkeit der verwaltungsgerichtlichen Klage richtet sich nach der Gesetzgebung.
-
 § 97
 
 Vorverfahren
@@ -1427,6 +1452,7 @@ Widerklage 20
 rechtlichem Zusammenhang stehen.
 2 Die Widerklage ist wie die Klage abzufassen und mit der Antwort einzureichen.
 3 Hinsichtlich der Widerklage tritt die Klägerschaft in die Stellung der beklagten Partei, und es gelten für sie die für die
+
 Rechtsantwort aufgestellten Bestimmungen.
 4 Klage und Widerklage sollen in einem einzigen Verfahren erledigt werden; das Gericht kann jedoch von Amtes
 wegen oder auf Verlangen einer Partei die Widerklage in jedem Stadium des Prozesses in ein besonderes Verfahren
@@ -1445,7 +1471,6 @@ Verhandlung
 Der Vorsitzende ordnet auf Antrag einer Partei oder von Amtes wegen eine Gerichtsverhandlung an, wenn dies
 zweckmässig erscheint; in diesen Fällen kann jede Partei in einem Schlussvortrag den Prozess in rechtlicher Hinsicht
 erörtern, wovon nichts ins Protokoll aufzunehmen ist.
-
 § 104
 
 Streitwert
@@ -1542,7 +1567,6 @@ Zuständigkeit
 
 1 Die Aufsichtsbeschwerde ist bei der Aufsichtsinstanz einzureichen.
 2 Richtet sich die Aufsichtsbeschwerde gegen ein Mitglied einer Kollegialbehörde, ist diese zur Behandlung zuständig.
-
 3 Aufsichtsbeschwerden gegen die oberste Verwaltungsbehörde einer kantonalen Anstalt entscheidet der Landrat.
 
 § 113
@@ -1591,6 +1615,7 @@ Sicherstellung der Kosten 20
 1. Kostenvorschuss
 
 1 Im erstinstanzlichen Verwaltungsverfahren und im verwaltungsinternen Beschwerdeverfahren ist ein
+
 Kostenvorschuss gemäss Art. 17 des Gebührengesetzes 8 zu leisten.
 2 Im Verwaltungsgerichts- und dem Verfassungsgerichtsverfahren hat die beschwerdeführende oder klagende Partei
 einen angemessenen Kostenvorschuss für die amtlichen Kosten zu leisten. Die Gegenpartei kann zur Leistung eines
@@ -1629,8 +1654,8 @@ wenn andere Gründe für eine erhebliche Gefährdung der Parteientschädigung be
 1 Die Verfahrensleitung setzt eine Frist zur Leistung des Kostenvorschusses und der Sicherheit.
 2 Vorsorgliche Massnahmen kann das Gericht schon vor der Leistung der Sicherheit anordnen.
 3 Werden der Kostenvorschuss oder die Sicherheit auch nicht binnen einer kurzen Nachfrist geleistet, tritt das Gericht
-
 auf die Beschwerde oder die Klage nicht ein.
+
 § 120
 
 Verletzung von Verfahrensvorschriften 20
@@ -1716,7 +1741,6 @@ Gesuch und Verfahren
 2 Die gesuchstellende Person hat ihre Einkommens- und Vermögensverhältnisse darzulegen und sich zur Sache sowie
 über ihre Beweismittel zu äussern. Sie kann die Person der gewünschten Rechtsbeiständin oder des gewünschten
 Rechtsbeistands im Gesuch bezeichnen.
-
 3 Der oder die Vorsitzende der Rechtsmittelinstanz entscheidet über das Gesuch im summarischen Verfahren gemäss
 der ZPO 21 . Die Gegenpartei kann angehört werden. Sie ist immer anzuhören, wenn die unentgeltliche Rechtspflege die
 Leistung der Sicherheit für die Parteientschädigung umfassen soll.
@@ -1781,6 +1805,7 @@ Vollstreckbarkeit
 
 1 Entscheide sind vollstreckbar, sobald kein ordentliches Rechtsmittel mehr zulässig ist oder wenn dem Rechtsmittel
 keine aufschiebende Wirkung zukommt.
+
 2 Die Behörde kann, namentlich wenn Gefahr im Verzug ist, die Vollstreckbarkeit schon vor Eintritt der Rechtskraft
 anordnen.
 
@@ -1800,7 +1825,6 @@ Vollstreckungsarten
 Entscheide, die eine Pflicht zur Geldzahlung oder Sicherheitsleistung begründen, werden bei Verzug des Pflichtigen
 nach den Bestimmungen des Bundesgesetzes über Schuldbetreibung und Konkurs 10 vollstreckt; sie sind
 vollstreckbaren Urteilen gemäss Art. 80 dieses Bundesgesetzes gleichgestellt, sobald sie in Rechtskraft erwachsen sind.
-
 § 128
 
 2. Handlung, Dulden, Unterlassen
@@ -1889,7 +1913,6 @@ Verwaltungsbeschwerde beziehungsweise die Verwaltungsgerichtsbeschwerde sinngem�
 
 Geschäftsführung des Regierungsrates und der Kantonsverwaltung (Regierungsratsverordnung) 12 werden
 aufgehoben.
-
 2 Die Regierungsratsverordnung lautet neu: …
 
 § 137
@@ -1925,6 +1948,7 @@ aufgehoben.
 Landwirtschaft
 
 1 § 9 und § 10 der Einführungsverordnung vom 22. Dezember 1962 zum Bundesgesetz über Investitionskredite und
+
 Betriebshilfe in der Landwirtschaft 16 werden aufgehoben.
 2 Die Einführungsverordnung zum Bundesgesetz über Investitionskredite und Betriebshilfe in der Landwirtschaft lautet
 neu: …
@@ -2024,3 +2048,7 @@ SR 272
 22
 
 heute Art. 38 des Gerichtsgesetzes vom 9. Juni 2010
+
+23
+
+Fassung gemäss Landratsbeschluss vom 11. Juni 2014, A 2014, 1085, 1578; in Kraft seit 1. November 2014
