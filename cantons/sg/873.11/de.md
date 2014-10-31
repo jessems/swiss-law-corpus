@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "873.11"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/75566/de"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/75567/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15054"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 zum Gesetz über die Gebäudeversicherung
-vom 18. September 2001 (Stand 23. November 2010)
+vom 18. September 2001 (Stand 1. November 2014)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -111,21 +111,15 @@ Art. 8
 
 Das Geschäftsjahr ist das Kalenderjahr.
 
-Art. 9
-1
-
-Geschäftsjahr
-
-Vermögensverwaltung
-
-Die Vermögensverwaltung wird durch das Finanzdepartement besorgt.
-
-Gebäudeversicherungsanstalt und Finanzdepartement vereinbaren die Einzelheiten.
-2
+Art. 9*
 
 4
 
 2
+
+Geschäftsjahr
+
+…
 
 V über die Finanzkontrolle, sGS 831.3
 
@@ -1050,9 +1044,18 @@ Vollzugsbeginn
 
 Diese Verordnung wird ab 1. Januar 2002 angewendet.
 
+Art. 77*
+
+Übergangsbestimmung des II. Nachtrags vom 28. Oktober 201416
+
+Die Verwaltung der Liegenschaften im Anlagevermögen der Gebäudeversicherungsanstalt wird bis am 31. Dezember 2014 durch das Finanzdepartement besorgt.
+1
+
 15
+16
 
 Anhang 1 der VV zum GVG vom 28. Dezember 1960, nGS 22–65 (sGS 873.11).
+nGS 2015-016.
 
 17
 
@@ -1061,44 +1064,60 @@ Anhang 1 der VV zum GVG vom 28. Dezember 1960, nGS 22–65 (sGS 873.11).
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 9
 Art. 11
 Art. 12
+Art. 77
 
 Änderungstyp
 Grunderlass
+aufgehoben
 geändert
 geändert
+eingefügt
 
 nGS-Fundstelle
 36–94
+2015-016
 46–118
 46–118
+2015-016
 
 Erlassdatum
 18.09.2001
+28.10.2014
 23.11.2010
 23.11.2010
+28.10.2014
 
 Vollzugsbeginn
 01.01.2002
+01.11.2014
 keine Angabe
 keine Angabe
+01.11.2014
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+aufgehoben
+eingefügt
 
 nGS-Fundstelle
 36–94
 46–118
 46–118
+2015-016
+2015-016
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 18.09.2001
 23.11.2010
 23.11.2010
+28.10.2014
+28.10.2014
 
 18
 
@@ -1106,8 +1125,12 @@ Vollzugsbeginn
 01.01.2002
 keine Angabe
 keine Angabe
+01.11.2014
+01.11.2014
 
 Bestimmung
 Erlass
 Art. 11
 Art. 12
+Art. 9
+Art. 77
