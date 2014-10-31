@@ -4,23 +4,23 @@ sr: "0.632.316.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/392"
 title: "Accordo di libero scambio del 14 luglio 2010 tra la Repubblica del Perù e gli Stati dell'AELS (con all.)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/392/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-392-20130101-it-pdf-a.pdf"
+version: "2014-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/392/20141101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-392-20141101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.632.316.411
 
 Accordo di libero scambio
 tra la Repubblica del Perù e gli Stati dell’AELS
 Concluso a Reykjavik il 24 giugno 2010 e a Lima il 14 luglio 2010
-Approvato dall’Assemblea federale il 14 aprile 20112
+Approvato dall’Assemblea federale il 14 aprile 20111
 Strumento di ratifica svizzero depositato il 29 aprile 2011
 Entrato in vigore per la Svizzera il 1° luglio 2011
 
-(Stato 1° gennaio 2013)
+(Stato 6 novembre 2014)
 
 Preambolo
 La Repubblica del Perù,
@@ -41,7 +41,7 @@ mediante l’istituzione di una zona di libero scambio e instaurando a tal fine 
 stretti e duraturi;
 riaffermando il loro impegno per la democrazia, lo stato di diritto, i diritti dell’uomo
 e le libertà fondamentali nel rispetto dei loro obblighi di diritto internazionale,
-inclusi i principi stabiliti dallo Statuto delle Nazioni Unite3 e dalla Dichiarazione
+inclusi i principi stabiliti dallo Statuto delle Nazioni Unite2 e dalla Dichiarazione
 universale dei diritti dell’uomo;
 riconoscendo il rapporto tra buon governo societario, efficiente gestione pubblica e
 solido sviluppo economico, e affermando il loro sostegno ai principi del governo
@@ -50,25 +50,23 @@ trasparenza e di prevenire e combattere la corruzione;
 
 RU 2011 2989; FF 2010 5401
 1
-Traduzione dal testo originale inglese.
-2
 Art. 1 cpv. 1 lett. a del DF del 14 apr. 2011 (RU 2011 2987).
-3
+2
 RS 0.120
 
 1
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 basandosi sui loro rispettivi diritti e obblighi derivanti dall’Accordo di Marrakech
-che istituisce l’Organizzazione mondiale del commercio4 (in seguito denominato
+che istituisce l’Organizzazione mondiale del commercio3 (in seguito denominato
 «Accordo sull’OMC») e dagli altri accordi negoziati in base a tale accordo e da altri
 strumenti multilaterali e bilaterali di cooperazione;
 riaffermando il loro impegno per lo sviluppo economico e sociale e il rispetto per i
 diritti fondamentali dei lavoratori, inclusi i principi stabiliti nelle Convenzioni
-dell’Organizzazione internazionale del lavoro5 (OIL) delle quali le Parti sono firmatarie;
+dell’Organizzazione internazionale del lavoro4 (OIL) delle quali le Parti sono firmatarie;
 con l’obiettivo di creare nuove possibilità di lavoro, migliorare la salute e gli standard di vita e garantire una crescita costante e generalizzata del reddito reale disponibile nei loro rispettivi territori grazie all’espansione degli scambi e dei flussi
 d’investimento, promuovendo così un ampio sviluppo economico in grado di ridurre
 la povertà e di generare opportunità in vista di alternative economiche sostenibili
@@ -97,10 +95,11 @@ Art. 1.1
 Istituzione di una zona di libero scambio
 
 Conformemente all’articolo XXIV dell’Accordo generale dell’OMC sulle tariffe
-doganali e sul commercio del 19946 (in seguito denominato «GATT 1994») e
+doganali e sul commercio del 19945 (in seguito denominato «GATT 1994») e
+
+3
 4
 5
-6
 
 2
 
@@ -108,11 +107,11 @@ RS 0.632.20
 RS 0.820.1
 RS 0.632.20, All. 1A.1
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
-all’articolo V dell’Accordo generale dell’OMC sugli scambi di servizi7 (in seguito
+all’articolo V dell’Accordo generale dell’OMC sugli scambi di servizi6 (in seguito
 denominato «GATS»), le Parti al presente Accordo istituiscono una zona di libero
 scambio in virtù del presente Accordo e in virtù degli accordi agricoli complementari conclusi contemporaneamente tra il Perù e ogni singolo Stato dell’AELS.
 Art. 1.2
@@ -121,8 +120,8 @@ Obiettivi
 
 Gli obiettivi del presente Accordo sono:
 (a) ottenere la liberalizzazione degli scambi di merci conformemente all’articolo
-XXIV del GATT 19948;
-(b) ottenere la liberalizzazione degli scambi di servizi, conformemente all’articolo V del GATS9;
+XXIV del GATT 19947;
+(b) ottenere la liberalizzazione degli scambi di servizi, conformemente all’articolo V del GATS8;
 (c) aumentare sensibilmente le possibilità di investimento nella zona di libero
 scambio per contribuire allo sviluppo sostenibile delle Parti;
 (d) ottenere un’ulteriore liberalizzazione, su base reciproca, dei mercati degli
@@ -144,13 +143,13 @@ Art. 1.4
 Rapporto con altri accordi internazionali
 
 Le disposizioni del presente Accordo non devono pregiudicare i diritti e gli obblighi
-delle Parti derivanti dall’Accordo dell’OMC10, da altri accordi negoziati in virtù di
+delle Parti derivanti dall’Accordo dell’OMC9, da altri accordi negoziati in virtù di
 quest’ultimo e da qualsiasi altro accordo internazionale di cui sono firmatarie.
 
+6
 7
 8
 9
-10
 
 RS 0.632.20, All. 1.B
 RS 0.632.20, All. 1A.1
@@ -160,9 +159,9 @@ RS 0.632.20
 3
 
 0.632.316.411
-Art. 1.5
+rt. 1.5
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 Relazioni economiche e commerciali disciplinate
 dal presente Accordo
@@ -170,7 +169,7 @@ dal presente Accordo
 1. Le disposizioni del presente Accordo si applicano alle relazioni economiche e
 commerciali tra ogni singolo Stato dell’AELS, da una parte, e il Perù dall’altra, ma
 non alle relazioni commerciali tra i singoli Stati dell’AELS, salvo il presente Accordo disponga diversamente.
-2. In virtù dell’unione doganale stabilita dal Trattato del 29 marzo 192311 tra la
+2. In virtù dell’unione doganale stabilita dal Trattato del 29 marzo 192310 tra la
 Confederazione Svizzera e il Principato del Liechtenstein, la Svizzera rappresenta il
 Principato del Liechtenstein nelle questioni disciplinate dal suddetto Trattato.
 Art. 1.6
@@ -185,9 +184,9 @@ Art. 1.7
 Fiscalità
 
 1. Il presente Accordo non limita la sovranità fiscale di una Parte nell’adozione di
-misure fiscali12, fatta eccezione per le discipline qui di seguito elencate:
+misure fiscali11, fatta eccezione per le discipline qui di seguito elencate:
 (a) articolo 2.11 (Trattamento nazionale) e le altri disposizioni del presente Accordo necessarie all’applicazione di tale articolo analogamente all’articolo
-III del GATT 199413;
+III del GATT 199412;
 (b) articolo 5.3 (Trattamento nazionale), vincolato all’articolo 5.8 (Eccezioni).
 2. Nonostante il paragrafo 1, il presente Accordo non pregiudica i diritti e gli obblighi di una Parte ai sensi di qualsiasi convenzione fiscale. In caso di incompatibilità
 tra il presente Accordo e tale convenzione, quest’ultima prevale nella misura
@@ -202,9 +201,9 @@ di beni e di servizi, le Parti si impegnano a intensificare la loro collaborazio
 materia di commercio elettronico per il loro reciproco vantaggio. A tale scopo le
 Parti hanno stabilito il quadro contenuto nell’allegato I (Commercio elettronico).
 
+10
 11
 12
-13
 
 4
 
@@ -213,7 +212,7 @@ RS 0.631.112.514
 elencate nell’art. 2.2. (Definizioni), lett. (b) (ii) e (iii).
 RS 0.632.20, All. 1A.1
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 Art. 1.9
 
@@ -239,7 +238,7 @@ Art. 2.1
 Campo di applicazione
 
 Il presente capitolo si applica ai seguenti prodotti oggetto di scambio tra le Parti:
-(a) prodotti contemplati dai capitoli 25–97 del Sistema armonizzato di designazione e di codificazione delle merci14 (in seguito denominato «SA»), esclusi
+(a) prodotti contemplati dai capitoli 25–97 del Sistema armonizzato di designazione e di codificazione delle merci13 (in seguito denominato «SA»), esclusi
 i prodotti elencati nell’allegato II (Prodotti esclusi);
 (b) prodotti agricoli trasformati specificati nell’allegato III (Prodotti agricoli trasformati) nel rispetto degli accordi previsti nel capitolo 3 (Prodotti agricoli
 trasformati); e
@@ -254,7 +253,7 @@ una Parte, è responsabile dell’amministrazione della sua legislazione doganal
 (b) «dazi doganali all’importazione» designano tutti i diritti e gli oneri imposti
 in relazione all’importazione di merci, comprese tutte le forme di sovrattassa, ad eccezione di:
 
-14
+13
 
 RS 0.632.11
 
@@ -262,12 +261,12 @@ RS 0.632.11
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 (i)
 
 oneri equivalenti a imposte interne applicati in virtù dell’articolo III,
-paragrafo 2 del GATT 199415,
+paragrafo 2 del GATT 199414,
 (ii) dazi antidumping o compensativi applicati conformemente all’articolo
 VI del GATT 1994, o
 (iii) tasse e altri oneri relativi all’importazione, purché siano proporzionati
@@ -305,13 +304,13 @@ sulle regole d’origine e in materia doganale.
 sono le seguenti: scambiare informazioni, controllare l’evoluzione, cercare di appianare ogni differenza tecnica sorta tra le Parti, preparare gli adattamenti tecnici relativi agli allegati II (Prodotti esclusi), III (Prodotti agricoli trasformati), IV (Pesce e
 altri prodotti del mare), V (Regole d’origine e assistenza amministrativa reciproca in
 materia doganale), VI (Assistenza amministrativa reciproca in materia doganale),
-15
+14
 
 6
 
 RS 0.632.20, All. 1A.1
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
@@ -358,7 +357,7 @@ doganali di ogni Parte, per il relativo anno;
 0.632.316.411
 Art. 2.7
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 Tasso di base
 
@@ -382,27 +381,27 @@ Art. 2.9
 Restrizioni all’importazione e all’esportazione
 
 1. Negli scambi tra le Parti non vengono istituite o mantenute proibizioni o restrizioni diverse da dazi, tasse o altri oneri resi effettivi mediante quote, licenze di
-importazione o di esportazione conformemente all’articolo XI del GATT 199416,
+importazione o di esportazione conformemente all’articolo XI del GATT 199415,
 che è inserito nel presente Accordo e ne costituisce parte integrante, mutatis mutandis.
 2. Le Parti convengono che il paragrafo 1 vieta a una Parte di adottare o mantenere:
 (a) requisiti di prezzo all’esportazione e all’importazione, tranne quando permesso nell’applicazione di misure o di accordi compensativi o antidumping;
 (b) licenze d’importazione vincolate all’adempimento di un requisito di prestazione.
 3. Nessuna Parte adotta o mantiene una misura incompatibile con l’Accordo OMC
-relativo alle procedure in materia di licenze d’importazione17. Qualsiasi nuova
+relativo alle procedure in materia di licenze d’importazione16. Qualsiasi nuova
 procedura in materia di licenze d’importazione, qualsiasi modifica delle sue procedure esistenti in materia di licenze d’importazione viene pubblicata, quando possibile, 21 giorni prima della data di entrata in vigore del requisito, ma in ogni caso non
 più tardi di tale data.
 4. I paragrafi 1 e 2 non si applicano alle misure stabilite nell’allegato IX (Prodotti di
 occasione).
 
+15
 16
-17
 
 8
 
 RS 0.632.20, All. 1A.1
 RS 0.632.20, All. 1A.12
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 Art. 2.10
 
@@ -412,7 +411,7 @@ Spese amministrative e formalità
 
 1. Ogni Parte assicura che tutti gli oneri e le tasse di qualsiasi natura diversi dai dazi
 all’importazione e all’esportazione e dalle tasse di cui all’articolo III del GATT
-199418 sono applicati conformemente al paragrafo 1 dell’articolo VIII del GATT
+199417 sono applicati conformemente al paragrafo 1 dell’articolo VIII del GATT
 1994 e delle relative note interpretative.
 2. Nessuna Parte richiede certificati consolari, inclusi i relativi oneri e tasse in
 relazione all’importazione di qualsiasi merce di un’altra Parte. Ai fini del presente
@@ -427,7 +426,7 @@ Art. 2.11
 Trattamento nazionale
 
 Conformemente a quanto disposto dall’allegato IX (Prodotti di occasione), le Parti
-applicano il trattamento nazionale conformemente all’articolo III del GATT 199419,
+applicano il trattamento nazionale conformemente all’articolo III del GATT 199418,
 comprese le note interpretative di detto articolo, il quale è inserito nel presente
 Accordo e ne costituisce parte integrante, mutatis mutandis.
 Art. 2.12
@@ -435,24 +434,24 @@ Art. 2.12
 Imprese commerciali di Stato
 
 I diritti e gli obblighi delle Parti nel rispetto delle imprese commerciali di Stato sono
-disciplinati dall’articolo XVII del GATT 199420 e dall’Intesa sull’interpretazione
-dell’articolo XVII del GATT 199421, i quali sono inseriti nel presente Accordo e ne
+disciplinati dall’articolo XVII del GATT 199419 e dall’Intesa sull’interpretazione
+dell’articolo XVII del GATT 199420, i quali sono inseriti nel presente Accordo e ne
 costituiscono parte integrante, mutatis mutandis.
 Art. 2.13
 
 Misure sanitarie e fitosanitarie
 
-1. Le Parti confermano i loro diritti e obblighi previsti dall’Accordo sull’applicazione di misure sanitarie e fitosanitarie22 dell’OMC (in seguito denominato «Accordo SPS») e risultanti dalle decisioni sull’applicazione dell’Accordo SPS adottate dal
+1. Le Parti confermano i loro diritti e obblighi previsti dall’Accordo sull’applicazione di misure sanitarie e fitosanitarie21 dell’OMC (in seguito denominato «Accordo SPS») e risultanti dalle decisioni sull’applicazione dell’Accordo SPS adottate dal
 Comitato dell’OMC per le misure sanitarie e fitosanitarie. Ai fini del presente capitolo e per qualsiasi comunicazione sulle questioni relative alle misure sanitarie e
 fitosanitarie tra le Parti, si applicano le definizioni nell’allegato A dell’Accordo SPS
 e il glossario dei termini armonizzati delle organizzazioni internazionali interessate.
 2. Le Parti collaborano all’efficace implementazione dell’Accordo SPS e delle
 disposizioni definite nel presente articolo allo scopo di agevolare gli scambi bilaterali, senza pregiudicare il diritto di adottare le misure necessarie per tutelare la salute
+17
 18
 19
 20
 21
-22
 
 RS 0.632.20, All. 1A.1
 RS 0.632.20, All. 1A.1
@@ -464,7 +463,7 @@ RS 0.632.20, All. 1A.4
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 degli uomini, degli animali e delle piante e per raggiungere un livello appropriato di
 protezione sanitaria e fitosanitaria.
@@ -498,16 +497,16 @@ Regolamenti tecnici
 
 1. I diritti e gli obblighi delle Parti concernenti i regolamenti tecnici, le norme e la
 valutazione della conformità sono disciplinati dall’Accordo sugli ostacoli tecnici agli
-scambi23 dell’OMC (in seguito denominato «Accordo TBT»), che è inserito nel
+scambi22 dell’OMC (in seguito denominato «Accordo TBT»), che è inserito nel
 presente Accordo e ne costituisce parte integrante, mutatis mutandis.
 
-23
+22
 
 10
 
 RS 0.632.20, All. 1A.6
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
@@ -544,12 +543,12 @@ dell’articolo 12.5 (Consultazioni).
 0.632.316.411
 Art. 2.15
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 Sovvenzioni e misure compensative
 
 1. I diritti e gli obblighi concernenti le sovvenzioni e le misure compensative sono
-disciplinati dagli articoli VI e XVI del GATT 199424 e dall’Accordo sulle sovvenzioni e sulle misure compensative25 dell’OMC, fatte salve le disposizioni di cui al
+disciplinati dagli articoli VI e XVI del GATT 199423 e dall’Accordo sulle sovvenzioni e sulle misure compensative24 dell’OMC, fatte salve le disposizioni di cui al
 paragrafo 2.
 2. Prima che una Parte avvii un’inchiesta intesa a determinare l’esistenza, il grado e
 l’effetto di una presunta sovvenzione in Perù o in uno Stato dell’AELS, come previsto dall’articolo 11 dell’Accordo sulle sovvenzioni e sulle misure compensative
@@ -562,8 +561,8 @@ Art. 2.16
 
 Antidumping
 
-1. I diritti e gli obblighi relativi alle misure antidumping sono disciplinati dall’articolo VI del GATT 199426 e dall’Accordo relativo all’applicazione dell’articolo VI
-del GATT 199427 dell’OMC (in seguito denominato «Accordo antidumping
+1. I diritti e gli obblighi relativi alle misure antidumping sono disciplinati dall’articolo VI del GATT 199425 e dall’Accordo relativo all’applicazione dell’articolo VI
+del GATT 199426 dell’OMC (in seguito denominato «Accordo antidumping
 dell’OMC»), fatto salvo il paragrafo 2.
 2. Prima di avviare un’inchiesta nel quadro dell’Accordo antidumping dell’OMC, la
 Parte che ha ricevuto una richiesta adeguatamente documentata invia una notifica
@@ -579,13 +578,13 @@ Art. 2.17
 Misure di salvaguardia globali
 
 1. Le Parti confermano i loro diritti e obblighi ai sensi dell’articolo XIX del GATT
-199428 e dell’Accordo sulle misure di salvaguardia29 dell’OMC (in seguito denominato «Accordo di salvaguardia»).
+199427 e dell’Accordo sulle misure di salvaguardia28 dell’OMC (in seguito denominato «Accordo di salvaguardia»).
+23
 24
 25
 26
 27
 28
-29
 
 12
 
@@ -596,7 +595,7 @@ RS 0.632.20, All. 1A.8
 RS 0.632.20, All. 1A.1
 RS 0.632.20, All. 1A.14
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
@@ -628,14 +627,14 @@ per i prodotti elencati in tale allegato; e
 altra causa.
 3. Le misure di salvaguardia vengono adottate unicamente se, a seguito di
 un’inchiesta condotta conformemente alle procedure e secondo le definizioni di cui
-agli articoli 3 e 4 dell’Accordo di salvaguardia30, sussistono prove evidenti che
+agli articoli 3 e 4 dell’Accordo di salvaguardia29, sussistono prove evidenti che
 l’aumento delle importazioni ha causato o minaccia di causare grave pregiudizio.
 4. La Parte che intende adottare o estendere una misura di salvaguardia in virtù del
 presente articolo invia una notifica alle altre Parti e al Comitato misto immediatamente e in ogni caso non più tardi di 30 giorni prima di adottare la misura. La notifica contiene tutte le informazioni pertinenti, che devono includere la prova di grave
 pregiudizio o della minaccia causata da un aumento delle importazioni, una descrizione precisa del prodotto interessato e la misura proposta, nonché la data di completamento della procedura d’indagine di cui al paragrafo 3, la durata prevista e il
 calendario per la progressiva eliminazione della misura.
 
-30
+29
 
 RS 0.632.20, All. 1A.14
 
@@ -643,7 +642,7 @@ RS 0.632.20, All. 1A.14
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 5. Una Parte che applica una misura di salvaguardia bilaterale, dopo aver consultato
 l’altra Parte, fornisce una compensazione per la liberalizzazione degli scambi reciprocamente concordata in forma di concessioni che hanno effetti sugli scambi sostanzialmente equivalenti o pari al valore dei dazi supplementari previsti
@@ -676,7 +675,7 @@ presente Accordo. Le misure compensative consistono in genere nella sospensione
 delle concessioni che hanno ripercussioni commerciali sostanzialmente equivalenti o
 14
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
@@ -708,9 +707,9 @@ Art. 2.19
 Eccezioni generali
 
 Ai fini del presente capitolo, i diritti e gli obblighi delle Parti per quanto riguarda le
-eccezioni generali sono disciplinati dall’articolo XX del GATT 199431, che è inserito nel presente Accordo e ne costituisce parte integrante, mutatis mutandis.
+eccezioni generali sono disciplinati dall’articolo XX del GATT 199430, che è inserito nel presente Accordo e ne costituisce parte integrante, mutatis mutandis.
 
-31
+30
 
 RS 0.632.20, All. 1A.1
 
@@ -719,13 +718,13 @@ RS 0.632.20, All. 1A.1
 0.632.316.411
 Art. 2.20
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 Eccezioni relative alla sicurezza
 
 Ai fini del presente capitolo, i diritti e gli obblighi delle Parti per quanto riguarda le
 eccezioni relative alla sicurezza sono disciplinati dall’articolo XXI del GATT
-199432, che è inserito nel presente Accordo e ne costituisce parte integrante, mutatis
+199431, che è inserito nel presente Accordo e ne costituisce parte integrante, mutatis
 mutandis.
 
 Capitolo 3
@@ -737,7 +736,7 @@ Campo di applicazione
 1. I prodotti agricoli trasformati sono disciplinati dal capitolo 2 (Scambi di merci),
 salvo il presente capitolo disponga diversamente.
 2. Le Parti confermano i loro diritti e i loro obblighi conformemente all’Accordo
-sull’agricoltura33 dell’OMC.
+sull’agricoltura32 dell’OMC.
 Art. 3.2
 
 Misure di compensazione dei prezzi
@@ -759,15 +758,15 @@ riduzione minima garantita da uno Stato dell’AELS al Perù.
 3. Per i prodotti elencati nell’appendice 2 dell’allegato III (Prodotti agricoli trasformati) e originari di uno Stato dell’AELS, il Perù riduce i suoi dazi doganali come ivi
 specificato.
 
+31
 32
-33
 
 16
 
 RS 0.632.20, All. 1A.1
 RS 0.632.20, All. 1A.3
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 Art. 3.4
 
@@ -777,7 +776,7 @@ Sussidi all’esportazione per i prodotti agricoli
 
 1. Nonostante il paragrafo 2 dell’articolo 3.1, le Parti non adottano, mantengono,
 introducono o reintroducono sussidi all’esportazione, come statuito nell’Accordo
-sull’agricoltura34 dell’OMC nei loro scambi di prodotti soggetti a concessioni tariffarie ai sensi del presente Accordo.
+sull’agricoltura33 dell’OMC nei loro scambi di prodotti soggetti a concessioni tariffarie ai sensi del presente Accordo.
 2. Nel caso in cui una Parte adottasse, mantenesse, introducesse o reintroducesse
 sussidi all’esportazione su un prodotto soggetto a concessioni tariffarie ai sensi
 dell’articolo 3.3 (Concessioni tariffarie), l’altra Parte può aumentare l’aliquota di
@@ -815,10 +814,10 @@ Art. 4.1
 Scambi di servizi
 
 1. Le Parti confermano i diritti e gli obblighi assunti tra di loro conformemente al
-GATS35.
+GATS34.
 
+33
 34
-35
 
 RS 0.632.20, All. 1A.3
 RS 0.632.20, All. 1.B
@@ -827,7 +826,7 @@ RS 0.632.20, All. 1.B
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 2. Le Parti riconoscono la crescente importanza dello scambio di servizi per le loro
 economie. Nell’intento di sviluppare e ampliare gradualmente la cooperazione
@@ -845,7 +844,7 @@ Art. 4.2
 Riconoscimento
 
 1. Allo scopo di soddisfare, in tutto o in parte, le proprie norme o criteri per
-l’autorizzazione, la concessione di licenze o la certificazione di fornitori di servizi36,
+l’autorizzazione, la concessione di licenze o la certificazione di fornitori di servizi35,
 e conformemente ai requisiti sanciti nel paragrafo 3, le Parti tengono debitamente
 conto delle richieste di una Parte di riconoscere la formazione o l’esperienza conseguita, i requisiti soddisfatti, le licenze o i certificati concessi in quella particolare
 Parte. Il riconoscimento si può basare su un accordo o un’intesa con la Parte interessata oppure può essere accordato autonomamente.
@@ -865,7 +864,7 @@ servizi oppure una limitazione dissimulata agli scambi di servizi.
 ulteriori diritti e obblighi concernenti il riconoscimento delle qualifiche dei fornitori
 di servizi delle Parti.
 
-36
+35
 
 18
 
@@ -873,7 +872,7 @@ Ai fini del presente art. e dell’all. X (Riconoscimento delle qualifiche dei f
 servizi), per «fornitore di servizi» si intende qualsiasi persona che fornisce o che cerca di
 fornire un servizio.
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
@@ -923,7 +922,7 @@ tale modifica non aumenti la non conformità della riserva all’articolo 5.3
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 (c) qualsiasi nuova riserva adottata da una Parte in virtù del paragrafo 4 del presente articolo e incorporata nell’allegato XI (Riserve), per quanto detta riserva non comprometta l’insieme degli impegni della Parte interessata in virtù
 del presente capitolo;
@@ -966,7 +965,7 @@ paragrafo 1 lettera c dell’articolo 5.2 (Definizioni).
 
 20
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 Art. 5.7
 
@@ -981,7 +980,7 @@ Art. 5.8
 
 Eccezione
 
-L’eccezione di cui alla lettera d del capitolo XIV del GATS37 è inserita nel presente
+L’eccezione di cui alla lettera d del capitolo XIV del GATS36 è inserita nel presente
 capitolo e ne costituisce parte integrante, mutatis mutandis.
 Art. 5.9
 
@@ -1006,11 +1005,11 @@ disposizioni del presente capitolo e degli accordi internazionali ivi menzionati
 2. Ogni Parte applica le disposizioni del presente capitolo e può, senza esservi
 obbligata, attuare nella legislazione nazionale una tutela più ampia di quanto richiesto dal presente capitolo, a condizione che tale protezione non violi le disposizioni
 del presente capitolo.
-3. Le Parti accordano ai cittadini delle altre Parti un trattamento non meno favorevole di quello accordato ai propri cittadini per quanto concerne la protezione38 della
+3. Le Parti accordano ai cittadini delle altre Parti un trattamento non meno favorevole di quello accordato ai propri cittadini per quanto concerne la protezione37 della
 proprietà intellettuale, fatte salve le eccezioni già previste negli articoli 3 e 5
 
+36
 37
-38
 
 RS 0.632.20, All. 1.B
 Ai fini dei par. 3 e 4 il termine «protezione» include questioni che riguardano la disponibilità, l’acquisizione, la portata, il mantenimento e la tutela dei diritti di proprietà intellettuale, nonché i problemi inerenti all’esercizio dei diritti di proprietà intellettuale specificatamente disciplinati nel presente capitolo.
@@ -1019,9 +1018,9 @@ Ai fini dei par. 3 e 4 il termine «protezione» include questioni che riguardan
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
-dell’Accordo sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio39 (in seguito denominato «Accordo TRIPS»).
+dell’Accordo sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio38 (in seguito denominato «Accordo TRIPS»).
 4. Per quanto concerne la protezione della proprietà intellettuale, tutti i vantaggi, i
 favori, i privilegi o le immunità accordati da una Parte ai cittadini di qualsiasi altro
 Paese devono essere accordati immediatamente e incondizionatamente ai cittadini
@@ -1036,7 +1035,7 @@ Art. 6.2
 
 Principi fondamentali
 
-1. Ai sensi dell’articolo 7 dell’Accordo TRIPS40, le Parti riconoscono che la protezione e il rispetto dei diritti di proprietà intellettuale dovrebbero contribuire alla
+1. Ai sensi dell’articolo 7 dell’Accordo TRIPS39, le Parti riconoscono che la protezione e il rispetto dei diritti di proprietà intellettuale dovrebbero contribuire alla
 promozione dell’innovazione tecnologica e al trasferimento e alla diffusione della
 tecnologia, per il vantaggio reciproco dei produttori e dei consumatori di conoscenze
 tecnologiche e in modo tale da favorire il benessere economico e sociale e da equilibrare i diritti e gli obblighi.
@@ -1053,15 +1052,15 @@ riunione ministeriale tenutasi a Doha (Qatar), e nella Decisione del Consiglio g
 adottata il 30 agosto 2003, nonché nella modifica dell’Accordo TRIPS adottata il
 6 dicembre 2005 dal Consiglio generale dell’OMC.
 
+38
 39
-40
 
 22
 
 RS 0.632.20, All. 1.C
 RS 0.632.20, All. 1.C
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 Art. 6.3
 
@@ -1076,27 +1075,28 @@ Art. 6.4
 
 Convenzioni internazionali
 
-1. Fatti salvi i diritti e gli obblighi contenuti nel presente capitolo, le Parti riaffermano i loro diritti e i loro obblighi esistenti, incluso il diritto di applicare le eccezioni e di avvalersi delle flessibilità previste dall’Accordo TRIPS41, da qualsiasi
+1. Fatti salvi i diritti e gli obblighi contenuti nel presente capitolo, le Parti riaffermano i loro diritti e i loro obblighi esistenti, incluso il diritto di applicare le eccezioni e di avvalersi delle flessibilità previste dall’Accordo TRIPS40, da qualsiasi
 altro accordo multilaterale relativo alla proprietà intellettuale, nonché dagli accordi
-amministrati sotto gli auspici dell’Organizzazione mondiale della proprietà intellettuale42 (in seguito denominata «OMPI») ai quali esse partecipano, in particolare i
+amministrati sotto gli auspici dell’Organizzazione mondiale della proprietà intellettuale41 (in seguito denominata «OMPI») ai quali esse partecipano, in particolare i
 seguenti:
-(a) Convenzione di Parigi del 20 marzo 188343 per la protezione della proprietà
+(a) Convenzione di Parigi del 20 marzo 188342 per la protezione della proprietà
 industriale (Atto di Stoccolma, 1967), in seguito denominata «Convenzione
 di Parigi»;
-(b) Convenzione di Berna del 9 settembre 188644 per la protezione delle opere
+(b) Convenzione di Berna del 9 settembre 188643 per la protezione delle opere
 letterarie ed artistiche (Atto di Parigi, 1971); e
-(c) Convenzione internazionale del 26 ottobre 196145 sulla protezione degli artisti interpreti o esecutori, dei produttori di fonogrammi e degli organismi di
+(c) Convenzione internazionale del 26 ottobre 196144 sulla protezione degli artisti interpreti o esecutori, dei produttori di fonogrammi e degli organismi di
 radiodiffusione (Convenzione di Roma).
 2. Le Parti al presente Accordo che non sono parti a uno o più degli accordi qui di
 seguito elencati ratificheranno o aderiranno ai seguenti accordi multilaterali
 all’entrata in vigore del presente Accordo:
-(a) Trattato di Budapest del 28 aprile 197746 sul riconoscimento internazionale
+(a) Trattato di Budapest del 28 aprile 197745 sul riconoscimento internazionale
 del deposito dei microrganismi ai fini della procedura in materia di brevetti;
 (b) Convenzione internazionale per la protezione delle novità vegetali del 1978
-(Convenzione UPOV 1978)47 o Convenzione internazionale per la protezione delle novità vegetali del 1991 (Convenzione UPOV 1991)48;
-(c) Trattato di cooperazione del 19 giugno 197049 in materia di brevetti (Atto di
+(Convenzione UPOV 1978)46 o Convenzione internazionale per la protezione delle novità vegetali del 1991 (Convenzione UPOV 1991)47;
+(c) Trattato di cooperazione del 19 giugno 197048 in materia di brevetti (Atto di
 Washington, emendato nel 1979 e modificato nel 1984).
 
+40
 41
 42
 43
@@ -1105,7 +1105,6 @@ Washington, emendato nel 1979 e modificato nel 1984).
 46
 47
 48
-49
 
 RS 0.632.20, All. 1.C
 RS 0.230
@@ -1121,19 +1120,19 @@ RS 0.232.141.1
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 3. Le Parti al presente Accordo che non sono parti a uno o più degli accordi qui di
 seguito elencati ratificheranno o aderiranno ai seguenti accordi multilaterali entro un
 anno dall’entrata in vigore del presente Accordo:
-(a) Trattato OMPI del 20 dicembre 199650 sulle interpretazioni ed esecuzioni e
+(a) Trattato OMPI del 20 dicembre 199649 sulle interpretazioni ed esecuzioni e
 sui fonogrammi (WPPT, WIPO Performances and Phonograms Treaty); e
-(b) Trattato OMPI del 20 dicembre 199651 sul diritto d’autore (WCT, WIPO
+(b) Trattato OMPI del 20 dicembre 199650 sul diritto d’autore (WCT, WIPO
 Copyright Treaty).
 4. Le Parti svolgeranno il prima possibile le azioni necessarie per sottoporre
 all’esame delle loro autorità nazionali competenti l’adesione all’Atto di Ginevra
 (1999) relativo all’Accordo dell’Aia concernente la registrazione internazionale dei
-disegni e modelli industriali52 e al Protocollo del 27 giugno 198953 relativo all’Accordo di Madrid concernente la registrazione internazionale dei marchi di fabbrica.
+disegni e modelli industriali51 e al Protocollo del 27 giugno 198952 relativo all’Accordo di Madrid concernente la registrazione internazionale dei marchi di fabbrica.
 5. Le Parti al presente Accordo possono stabilire congiuntamente uno scambio di
 opinioni di esperti su attività relative a convenzioni internazionali esistenti o future
 sui diritti di proprietà intellettuale e su qualsiasi altra questione concernente i diritti
@@ -1143,7 +1142,7 @@ Art. 6.5
 Misure relative alla biodiversità
 
 1. Le Parti riaffermano i loro diritti sovrani sulle proprie risorse naturali e riconoscono i rispettivi diritti e obblighi come stabilito dalla Convenzione sulla diversità
-biologica54 per quanto concerne l’accesso alle risorse genetiche e la condivisione
+biologica53 per quanto concerne l’accesso alle risorse genetiche e la condivisione
 giusta ed equa dei benefici che derivano dall’utilizzo di tali risorse genetiche.
 2. Le Parti riconoscono l’importanza e il valore della loro diversità biologica e delle
 relative conoscenze tradizionali, innovazioni e pratiche delle comunità indigene e
@@ -1157,11 +1156,11 @@ sviluppo economico e sociale delle nazioni.
 4. Le Parti considerano di collaborare nei casi riguardanti la violazione delle disposizioni giuridiche applicabili concernenti l’accesso a risorse genetiche, conoscenze
 tradizionali, innovazioni e pratiche.
 
+49
 50
 51
 52
 53
-54
 
 24
 
@@ -1171,7 +1170,7 @@ RS 0.232.121.4
 RS 0.232.112.4
 RS 0.451.43
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
@@ -1192,7 +1191,7 @@ delle suddette comunità.
 l’adempimento dei termini e delle condizioni per l’accesso come stabilito dalle Parti
 per tali risorse genetiche.
 9. Le Parti affermano e riconoscono con reciproco rispetto i diritti e obblighi esistenti derivanti dal Trattato internazionale sulle risorse genetiche delle piante per
-l’alimentazione e l’agricoltura55 dell’Organizzazione per l’alimentazione e l’agricoltura.
+l’alimentazione e l’agricoltura54 dell’Organizzazione per l’alimentazione e l’agricoltura.
 10. Le Parti adottano misure politiche, legali e amministrative allo scopo di garantire la condivisione giusta ed equa dei benefici che derivano dall’utilizzo delle
 risorse genetiche o delle relative conoscenze tradizionali. Tale condivisione è basata
 su condizioni reciprocamente concordate.
@@ -1212,7 +1211,7 @@ far dipendere la loro registrabilità dal carattere distintivo acquisito in segu
 Esse possono inoltre prescrivere, come condizione per la registrazione, che i segni
 siano visivamente percettibili.
 
-55
+54
 
 RS 0.910.6
 
@@ -1220,12 +1219,12 @@ RS 0.910.6
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 2. Le Parti utilizzano la Classificazione internazionale dei prodotti e dei servizi ai
 fini della registrazione dei marchi di fabbrica o di commercio (di seguito denominata
 «Classificazione internazionale») stabilita dall’Accordo di Nizza del 15 giugno
-195756 e i suoi emendamenti entrati in vigore per classificare i prodotti e i servizi ai
+195755 e i suoi emendamenti entrati in vigore per classificare i prodotti e i servizi ai
 quali si applicano i marchi di fabbrica o di commercio.
 3. Le classi di prodotti e di servizi della Classificazione internazionale non sono
 utilizzate per stabilire se i prodotti o i servizi elencati per un particolare marchio di
@@ -1243,7 +1242,7 @@ Indicazioni geografiche, incluse le denominazioni di origine
 e le indicazioni di provenienza
 
 1. Le Parti al presente Accordo garantiscono nella loro legislazione nazionale mezzi
-adeguati ed efficaci per proteggere le indicazioni geografiche, incluse le denominazioni di origine57 e le indicazioni di provenienza.
+adeguati ed efficaci per proteggere le indicazioni geografiche, incluse le denominazioni di origine56 e le indicazioni di provenienza.
 2. Ai fini del presente capitolo:
 (a) per «indicazioni geografiche» si intendono le indicazioni che identificano un
 prodotto quale originario del territorio di una Parte, o di una regione o località di detto territorio, laddove una determinata qualità, la notorietà o altre caratteristiche del prodotto siano essenzialmente attribuibili alla sua origine
@@ -1259,8 +1258,8 @@ per un prodotto o un servizio nel caso in cui tale indicazione sia falsa per qua
 riguardo l’origine geografica o ingannevole oppure se è probabile che il suo utilizzo
 provochi confusione da parte del pubblico per quanto riguarda l’origine geografica
 
+55
 56
-57
 
 26
 
@@ -1269,13 +1268,13 @@ Per maggiore certezza, se una Parte ha previsto la protezione delle denominazion
 origine nella sua legislazione nazionale, nessuna disposizione del presente Acc.
 chiede di modificarla.
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
 del prodotto o del servizio in questione o infine se costituisce un atto di concorrenza
-sleale ai sensi dell’articolo 10bis della Convenzione di Parigi58.
-4. Fatto salvo l’articolo 23 dell’Accordo TRIPS59, le Parti forniscono alle Parti
+sleale ai sensi dell’articolo 10bis della Convenzione di Parigi57.
+4. Fatto salvo l’articolo 23 dell’Accordo TRIPS58, le Parti forniscono alle Parti
 interessate i mezzi legali per evitare l’utilizzo di un’indicazione geografica per
 prodotti identici o comparabili non originari nel luogo indicato dalla designazione in
 questione in modo tale da ingannare o confondere il pubblico per quanto riguarda
@@ -1314,8 +1313,8 @@ paragrafo 3, il conseguimento dei brevetti e il godimento dei relativi diritti n
 soggetti a discriminazioni in base al luogo di invenzione, al settore tecnologico e al
 fatto che i prodotti siano di importazione o di fabbricazione locale.
 
+57
 58
-59
 
 RS 0.232.04
 RS 0.632.20, All. 1.C
@@ -1324,14 +1323,15 @@ RS 0.632.20, All. 1.C
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 2. Ogni Parte può escludere dalla brevettabilità le invenzioni il cui sfruttamento
 commerciale sul suo territorio deve essere impedito per motivi di ordine pubblico o
 di morale, nonché per proteggere la vita o la salute dell’uomo, degli animali o delle
 piante o per evitare gravi danni ambientali, purché l’esclusione non sia dettata unicamente dal fatto che lo sfruttamento è vietato dalla sua legislazione.
 3. Ogni Parte può inoltre escludere dalla brevettabilità:
-(a) metodi diagnostici, terapeutici e chirurgici per la cura dell’uomo o degli animali; e
+(a) metodi diagnostici, terapeutici e chirurgici per la cura dell’uomo o degli
+animali; e
 (b) le piante e gli animali, tranne i microorganismi, e i processi essenzialmente
 biologici per la produzione di piante o animali, tranne i processi non biologici e microbiologici. Tuttavia le Parti prevedono la protezione delle varietà
 di piante mediante brevetti o mediante un efficace sistema sui generis o una
@@ -1362,21 +1362,21 @@ Informazioni riservate e misure relative a determinati
 prodotti soggetti a regolamentazione
 
 1. Le Parti al presente Accordo proteggono le informazioni riservate come stabilito
-dall’articolo 39 dell’Accordo TRIPS60.
+dall’articolo 39 dell’Accordo TRIPS59.
 
-60
+59
 
 28
 
 RS 0.632.20, All. 1.C
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
 2. Se una Parte, come condizione per il benestare alla commercializzazione di
 prodotti farmaceutici o di prodotti chimici per l’agricoltura che utilizzano nuove
-sostanze chimiche61, richiede la presentazione di dati riservati derivanti da prove di
+sostanze chimiche60, richiede la presentazione di dati riservati derivanti da prove di
 sicurezza e di efficacia, la cui preparazione implica un impegno considerevole, la
 Parte non permette la commercializzazione di un prodotto contenente la stessa
 sostanza chimica in base alle informazioni fornite dal primo richiedente senza il suo
@@ -1391,7 +1391,7 @@ biodisponibilità.
 già stati approvati prima dell’esportazione; e
 (b) al fine di evitare l’inutile ripetizione dei test dei prodotti chimici per l’agricoltura che coinvolgono animali vertebrati nel caso in cui il primo richiedente sia stato adeguatamente compensato.
 4. Una Parte può adottare misure per proteggere la salute pubblica conformemente:
-(a) all’attuazione della Dichiarazione sull’Accordo TRIPS e sulla sanità pubblica62 (in seguito denominata «Dichiarazione»);
+(a) all’attuazione della Dichiarazione sull’Accordo TRIPS e sulla sanità pubblica61 (in seguito denominata «Dichiarazione»);
 (b) a qualsiasi deroga delle disposizioni dell’Accordo TRIPS adottato dai membri dell’OMC al fine di attuare la Dichiarazione;
 (c) a qualsiasi modifica dell’Accordo TRIPS per attuare la Dichiarazione.
 5. Nel caso in cui una Parte dipendesse dal benestare alla commercializzazione
@@ -1405,12 +1405,12 @@ Acquisizione e mantenimento dei diritti di proprietà intellettuale
 
 Qualora l’acquisizione di un diritto di proprietà intellettuale sia assoggettato al
 rilascio o alla registrazione, le Parti assicurano che le procedure di rilascio o di
-registrazione siano di livello identico a quello contemplato dall’Accordo TRIPS63, in
+registrazione siano di livello identico a quello contemplato dall’Accordo TRIPS62, in
 particolare nel suo articolo 62.
-61
+60
 
+61
 62
-63
 
 Ai fini del presente par., per «nuovo prodotto chimico per l’agricoltura» si intende un
 prodotto che contiene una sostanza chimica non ancora approvata sul territorio della Parte. Se per mettere in atto il presente Acc. una Parte deve definire una «nuova sostanza
@@ -1424,13 +1424,13 @@ RS 0.632.20, All. 1.C
 0.632.316.411
 Art. 6.13
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 Rispetto dei diritti di proprietà intellettuale
 
 Le Parti adottano nelle rispettive legislazioni nazionali disposizioni di applicazione
 dei diritti di proprietà intellettuale di livello identico a quello contemplato
-dall’Accordo TRIPS64, in particolare nei suoi articoli 41–61.
+dall’Accordo TRIPS63, in particolare nei suoi articoli 41–61.
 Art. 6.14
 
 Diritto all’informazione nei procedimenti civili e amministrativi
@@ -1439,7 +1439,7 @@ Le Parti possono prevedere che, nei procedimenti civili e amministrativi, le aut
 giudiziarie detengano il potere, a patto che ciò non sia sproporzionato alla gravità
 dell’infrazione, di ordinare alla persona che ha commesso l’infrazione di comunicare
 al titolare del diritto l’identità di terzi coinvolti nella produzione e nella distribuzione
-delle merci e dei servizi che violano il diritto e i loro canali di distribuzione.65
+delle merci e dei servizi che violano il diritto e i loro canali di distribuzione.64
 Art. 6.15
 
 Sospensione della messa in circolazione da parte
@@ -1469,8 +1469,8 @@ devono essere restituiti, se possibile prima che le merci siano messe in circola
 o che il loro sequestro sia terminato. Qualsiasi analisi di tali campioni è svolta sotto
 l’unica responsabilità del titolare del diritto.
 
+63
 64
-65
 
 30
 
@@ -1478,7 +1478,7 @@ RS 0.632.20, All. 1.C
 Per maggiore certezza, la presente disposizione non si applica se in conflitto con le
 garanzie costituzionali o legali.
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 Art. 6.17
 
@@ -1502,7 +1502,7 @@ tenendo conto delle loro risorse.
 2. La cooperazione tra il Perù e la Svizzera nei campi menzionati nel paragrafo 1
 può basarsi, in particolare, sulle rispettive lettere d’intenti del 28 dicembre 2006 tra
 la Segreteria di Stato per l’educazione e la ricerca del Dipartimento federale
-dell’interno66 della Confederazione Svizzera e il Consejo Nacional de Ciencia,
+dell’interno65 della Confederazione Svizzera e il Consejo Nacional de Ciencia,
 Tecnología e Innovación Tecnológica (CONCYTEC).
 3. Di conseguenza, il Perù e la Svizzera possono cercare e promuovere possibilità di
 cooperazione in virtù del presente articolo e, ove opportuno, impegnarsi in progetti
@@ -1515,7 +1515,7 @@ sarà formalizzata con mezzi appropriati.
 5. Qualsiasi proposta o richiesta concernente la collaborazione scientifica e tecnologica tra le Parti sarà rivolta a ogni altra Parte mediante i punti di contatto elencati
 nell’allegato XII (Punti di contatto per la collaborazione scientifica).
 
-66
+65
 
 Ora: Segreteria di Stato per la formazione, la ricerca e l’innovazione del Dipartimento
 federale dell’economia, della formazione e della ricerca (vedi RU 2012 3631).
@@ -1524,7 +1524,7 @@ federale dell’economia, della formazione e della ricerca (vedi RU 2012 3631).
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 Capitolo 7
 Appalti pubblici
@@ -1550,7 +1550,7 @@ XIV (Note generali).
 (a) agli accordi non contrattuali o a qualsiasi forma di aiuto accordata da una
 Parte, o da un’impresa statale, inclusi gli accordi di cooperazione, i contributi, i prestiti, le sovvenzioni, le immissioni di capitale, le garanzie e gli incentivi fiscali;
 (b) alle aggiudicazioni o alle acquisizioni di servizi di agenzie fiscali o di deposito, alle liquidazioni e alla gestione di servizi per istituzioni finanziarie regolamentate o ai servizi legati alla vendita, al rimborso e alla distribuzione
-del debito pubblico67, inclusi i prestiti, le obbligazioni di Stato, i titoli di
+del debito pubblico66, inclusi i prestiti, le obbligazioni di Stato, i titoli di
 credito e altri titoli;
 (c) alle aggiudicazioni finanziate da contributi internazionali, prestiti o altri aiuti
 nel caso in cui la procedura o le condizioni applicabili siano incompatibili
@@ -1559,7 +1559,7 @@ con il presente capitolo;
 (i) un accordo internazionale destinato all’applicazione o all’utilizzazione
 congiunta di un progetto da parte delle Parti contraenti, o
 (ii) un accordo internazionale concernente lo stazionamento di truppe;
-67
+66
 
 32
 
@@ -1567,7 +1567,7 @@ Per maggiore certezza, il presente capitolo non si applica all’aggiudicazione 
 bancari, finanziari o specializzati relativi all’indebitamento pubblico o alla gestione del
 debito pubblico.
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
@@ -1614,7 +1614,7 @@ necessarie per tutelare la salute degli uomini, degli animali e delle piante.
 0.632.316.411
 Art. 7.3
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 Definizioni
 
@@ -1658,7 +1658,7 @@ o i processi e i metodi per la loro produzione o fornitura, o
 
 34
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 Art. 7.4
 
@@ -1705,7 +1705,7 @@ privata come specificato negli articoli 7.18 (Gare d’appalto) e 7.20 (Procedur
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 (b) evitare i conflitti d’interesse; e
 (c) prevenire le pratiche corrotte.
@@ -1752,7 +1752,7 @@ per tutto il periodo stabilito per presentare le domande di partecipazione a tal
 (e) l’indirizzo e il contatto presso cui i fornitori possono ottenere tutti i documenti relativi all’appalto;
 36
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
@@ -1799,7 +1799,7 @@ obbligo sostanziale nell’ambito di uno o più contratti precedenti;
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 (e) colpe professionali, atti oppure omissioni che pregiudicano l’integrità commerciale del fornitore; o
 (f) mancato pagamento delle tasse.
@@ -1842,7 +1842,7 @@ essere inclusi in un elenco multiuso e include nell’elenco tutti i fornitori q
 entro un termine ragionevole.
 38
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 Art. 7.14
 
@@ -1887,7 +1887,7 @@ aggiudicatore, se del caso:
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 (a) precisa le specifiche tecniche in termini di prestazione e di requisiti funzionali e non di progettazione o di caratteristiche descrittive; e
 (b) basa le specifiche tecniche su norme internazionali, se esistono, o altrimenti
@@ -1935,14 +1935,15 @@ nazionale e alle disposizioni del presente capitolo e in modo non discriminatori
 
 40
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
 2. Ai fini del presente capitolo:
 (a) «gara a procedura aperta» indica un metodo di aggiudicazione in cui tutti i
 fornitori interessati possono presentare un’offerta. Le Parti sono consapevoli
-che le gare a procedura aperta includono modalità quali accordi quadro e aste inverse in conformità con la rispettiva legislazione nazionale;
+che le gare a procedura aperta includono modalità quali accordi quadro e
+aste inverse in conformità con la rispettiva legislazione nazionale;
 (b) «gara mediante preselezione» designa un metodo di aggiudicazione secondo
 il quale l’ente aggiudicatore invita i fornitori qualificati a presentare
 un’offerta; e
@@ -1984,7 +1985,7 @@ può scegliere di non applicare gli articoli 7.10 (Pubblicazione degli avvisi), 
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 (Aste elettroniche), 7.22 (Negoziati), 7.23 (Apertura delle gare d’appalto) e 7.24
 (Aggiudicazione del contratto) soltanto alle seguenti condizioni:
@@ -2018,7 +2019,7 @@ avviso di appalto previsto, menzionato nell’articolo 7.10 (Pubblicazione
 degli avvisi), e
 42
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
@@ -2066,7 +2067,7 @@ di gara; e
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 (b) nel caso in cui i negoziati siano conclusi, fissa un termine uguale per tutti i
 fornitori partecipanti rimasti in gara per la presentazione di offerte nuove o
@@ -2109,7 +2110,7 @@ forma stampata o elettronica, conformemente all’elenco contenuto nell’allega
 (Note generali), un avviso che include almeno le seguenti informazioni sul contratto:
 44
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
@@ -2158,7 +2159,7 @@ dei suoi enti aggiudicatori, al fine di risolvere tali reclami.
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 2. Ciascuna Parte fornisce una procedura di revisione amministrativa o giuridica
 rapida, efficace, trasparente e non discriminatoria conformemente al principio del
@@ -2196,7 +2197,7 @@ questione, compreso l’interesse pubblico. La decisione di non agire deve esser
 
 46
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
@@ -2245,7 +2246,7 @@ PMI.
 0.632.316.411
 Art. 7.30
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 Cooperazione
 
@@ -2293,7 +2294,7 @@ imprese il cui oggetto o effetto è di prevenire, limitare o distorcere la conco
 
 48
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
@@ -2342,7 +2343,7 @@ lo sviluppo, il mantenimento e l’applicazione della sua politica e della sua l
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 zione in materia di concorrenza, una Parte può chiedere l’avvio di consultazioni in
 seno al Comitato misto. Tale domanda deve indicare il motivo per cui si fa richiesta
@@ -2384,7 +2385,7 @@ commerciali legittimi di qualunque operatore economico.
 
 50
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
@@ -2434,7 +2435,7 @@ con quello delle organizzazioni internazionali interessate ed eventualmente svil
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 2. Ai sensi del presente capitolo, la cooperazione si realizza mediante le attività
 dell’AELS, bilateralmente oppure con una combinazione delle due possibilità.
@@ -2475,7 +2476,7 @@ funzionari da loro delegati a tale scopo.
 concernenti il commercio tra il Perù e gli Stati dell’AELS;
 52
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
@@ -2524,7 +2525,7 @@ tengono alternativamente a Lima e a Ginevra o per il tramite di qualsiasi mezzo
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 tecnologico disponibile. Tali sessioni sono copresiedute dal Perù e da uno Stato
 dell’AELS.
@@ -2570,7 +2571,7 @@ presente Accordo.
 
 54
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 Art. 12.3
 
@@ -2578,12 +2579,12 @@ Art. 12.3
 
 Scelta del foro
 
-1. Le controversie riguardanti la medesima questione derivanti dal presente Accordo e dall’Accordo sull’OMC68 possono essere risolte in un foro o nell’altro, in base
+1. Le controversie riguardanti la medesima questione derivanti dal presente Accordo e dall’Accordo sull’OMC67 possono essere risolte in un foro o nell’altro, in base
 alla decisione della Parte che sporge il reclamo.
 2. Salvo che le Parti della controversia convengano diversamente, se la Parte che
 sporge reclamo ha richiesto la costituzione di un tribunale arbitrale dell’OMC ai
 sensi dell’articolo 6 del Memorandum d’intesa sulle norme e sulle procedure che
-disciplinano la composizione delle controversie69 dell’OMC o di un tribunale arbitrale in virtù del paragrafo 1 dell’articolo 12.6 del presente Accordo (Richiesta di un
+disciplinano la composizione delle controversie68 dell’OMC o di un tribunale arbitrale in virtù del paragrafo 1 dell’articolo 12.6 del presente Accordo (Richiesta di un
 tribunale arbitrale), si farà ricorso al foro prescelto, ad esclusione dell’altro, per
 quanto concerne l’argomento in questione.
 3. Prima che una Parte inizi una procedura di composizione delle controversie
@@ -2609,12 +2610,12 @@ quelle che ricevono la richiesta di consultazioni si accordano in questi termini
 3. La richiesta di consultazioni espone le ragioni del reclamo, inclusa l’identificazione della misura interessata e un’indicazione della base giuridica del reclamo.
 4. Le consultazioni avvengono entro:
 (a) 30 giorni dalla data di ricezione della richiesta di consultazioni riguardanti
-questioni urgenti70;
+questioni urgenti69;
 (b) 45 giorni dalla data di ricezione della richiesta di consultazioni per tutte le
 altre questioni; o
+67
 68
 69
-70
 
 RS 0.632.20
 RS 0.632.20, All. 2
@@ -2627,7 +2628,7 @@ commerciale oltre un certo periodo di tempo.
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 (c) qualsiasi altro periodo concordato dalle Parti che partecipano alle consultazioni.
 5. Le consultazioni possono avvenire di persona o per il tramite di qualsiasi altro
@@ -2664,7 +2665,7 @@ arbitrale è scelto e svolge le sue funzioni in conformità con le disposizioni 
 
 56
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 Art. 12.7
 
@@ -2685,7 +2686,8 @@ membro del tribunale arbitrale, che può essere un suo cittadino, proporre al ma
 quattro candidati per svolgere la funzione di presidente del tribunale arbitrale e
 comunicare per scritto all’altra Parte alla controversia il nome del membro del
 tribunale arbitrale prescelto e dei candidati proposti alla carica di presidente, riportando anche le relative informazioni generali.
-3. Entro un termine di 10 giorni dalla data in cui la Parte resistente riceve la richiesta di costituzione del tribunale arbitrale, le Parti alla controversia cercano di accordarsi e di nominare il presidente tra i canditati proposti da entrambe le Parti.
+3. Entro un termine supplementare di 10 giorni, le Parti alla controversia si impegnano ad accordarsi e a nominare il presidente tra i candidati proposti da entrambe le
+Parti.70
 4. Se uno dei tre membri del tribunale arbitrale non viene designato o nominato
 entro 30 giorni dalla data in cui la Parte resistente riceve la richiesta di costituzione
 del tribunale arbitrale, su richiesta di una qualsiasi Parte alla controversia il Direttore
@@ -2701,15 +2703,22 @@ eletto conformemente al paragrafo 4; e
 giorno in cui il membro del tribunale arbitrale o il presidente si ritira, è revocato o
 non può più svolgere il suo mandato e che termina il giorno in cui viene nominato il
 sostituto.
-7. Se il Direttore generale dell’OMC non è in grado di procedere alle designazioni
-come stabilito nel presente capitolo o è un cittadino di una delle Parti alla controversia, le designazioni verranno effettuate da uno dei sostituti del Direttore generale
-dell’OMC.
+
+70
+
+Correzione giusta la nota del Ministero reale norvegese degli affari esteri
+del 6 novembre 2019 (RU 2020 355).
+
 57
 
 0.632.316.411
-Art. 12.9
 
-Ordinamento tariffale AELS
+Tariffe doganali
+
+7. Se il Direttore generale dell’OMC non è in grado di procedere alle designazioni
+come stabilito nel presente capitolo o è un cittadino di una delle Parti alla controversia, le designazioni verranno effettuate da uno dei sostituti del Direttore generale
+dell’OMC.
+Art. 12.9
 
 Qualifiche dei membri del tribunale arbitrale
 
@@ -2746,16 +2755,15 @@ dell’articolo 12.13 (Rapporto del tribunale arbitrale), paragrafo 3».
 3. Normalmente le decisioni del tribunale arbitrale, compresa l’adozione del rapporto, sono prese consensualmente. Se il tribunale arbitrale non riesce a raggiungere
 il consenso, può adottare le sue decisioni a maggioranza. Nessun tribunale arbitrale
 può comunicare quali membri sostengono le opinioni maggioritarie o minoritarie.
-4. Le relazioni, così come qualsiasi altra decisione del tribunale arbitrale, sono
-comunicate alle Parti. I rapporti sono resi pubblici, salvo che le Parti alla controversia non decidano altrimenti.
-
 58
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
-
-Art. 12.11
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
+
+4. Le relazioni, così come qualsiasi altra decisione del tribunale arbitrale, sono
+comunicate alle Parti. I rapporti sono resi pubblici, salvo che le Parti alla controversia non decidano altrimenti.
+Art. 12.11
 
 Modello di regole di procedura
 
@@ -2792,20 +2800,19 @@ Consolidamento della procedura
 Se più di una Parte chiede la costituzione di un tribunale arbitrale in relazione alla
 stessa questione o misura, si istituisce se possibile un unico tribunale arbitrale per
 esaminare i reclami concernenti lo stesso oggetto.
+
+59
+
+0.632.316.411
 Art. 12.13
+
+Tariffe doganali
 
 Rapporto del tribunale arbitrale
 
 1. Salvo che le Parti alla controversia non abbiano convenuto diversamente, il
 tribunale arbitrale fornisce un rapporto iniziale entro 90 giorni, oppure entro
 50 giorni nel caso di questioni urgenti, a partire dalla data della sua costituzione.
-
-59
-
-0.632.316.411
-
-Ordinamento tariffale AELS
-
 2. Una Parte alla controversia può presentare al tribunale arbitrale osservazioni
 scritte sul suo rapporto iniziale entro i 14 giorni successivi alla sua presentazione. Il
 tribunale arbitrale presenta alle Parti alla controversia un rapporto finale entro
@@ -2844,16 +2851,16 @@ decade, salvo che le Parti alla controversia non abbiano deciso diversamente.
 hanno raggiunto un accordo sulla composizione della controversia, nessun elemento
 della presente disposizione impedisce a una Parte alla controversia di presentare un
 altro reclamo concernente la stessa questione.
-3. Le Parti alla controversia possono convenire di terminare la procedura dinnanzi a
-un tribunale arbitrale in qualsiasi momento, notificando congiuntamente la loro
-decisione al presidente del tribunale arbitrale.
 
 60
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
+3. Le Parti alla controversia possono convenire di terminare la procedura dinnanzi a
+un tribunale arbitrale in qualsiasi momento, notificando congiuntamente la loro
+decisione al presidente del tribunale arbitrale.
 4. La Parte che sporge il reclamo può ritirarlo in qualsiasi momento prima che sia
 pubblicato il rapporto finale. Tale ritiro non pregiudica il suo diritto di presentare in
 un secondo momento un altro reclamo concernente la stessa questione.
@@ -2890,15 +2897,14 @@ paragrafo 2; o
 tempo concordato dalle Parti alla controversia,la Parte che sporge reclamo
 può sospendere i vantaggi concessi in virtù del presente Accordo in misura
 pari a quelli interessati dalla misura che il tribunale arbitrale ha ritenuto violare il presente Accordo, tenendo in considerazione le conclusioni sull’entità
-degli effetti negativi sugli scambi in conformità all’articolo 12.13 (Rapporto
-del tribunale arbitrale), paragrafo 3 lettera c.
-
 61
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
+degli effetti negativi sugli scambi in conformità all’articolo 12.13 (Rapporto
+del tribunale arbitrale), paragrafo 3 lettera c.
 2. Nel considerare quali vantaggi sospendere conformemente al paragrafo 1, la
 Parte che sporge il reclamo deve inizialmente cercare di sospendere l’applicazione
 dei vantaggi nello stesso settore o negli stessi settori di quelli interessati dalla misura
@@ -2939,7 +2945,7 @@ all’articolo 12.8 (Selezione del tribunale arbitrale), paragrafo 5.
 
 62
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
@@ -2992,7 +2998,7 @@ costituzionali, previa approvazione del Comitato misto.
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 3. Gli emendamenti entrano in vigore il primo giorno del terzo mese successivo al
 deposito dell’ultimo strumento di ratifica, accettazione o approvazione, salvo che le
@@ -3039,7 +3045,7 @@ ha effetto conformemente all’articolo 13.5 (Recesso).
 
 64
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 Art. 13.7
 
@@ -3075,7 +3081,7 @@ Il Depositario trasmette copie certificate a tutte le Parti.
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 Indice
 Preambolo
@@ -3148,7 +3154,7 @@ Consultazioni
 
 66
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 0.632.316.411
 
@@ -3305,9 +3311,9 @@ Art. 12.3 Scelta del foro
 Art. 12.4 Buoni uffici, conciliazione o mediazione
 68
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 Art. 12.5
 Art. 12.6
@@ -3353,7 +3359,7 @@ Art. 13.8 Depositario
 
 0.632.316.411
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 Lista degli allegati71
 Annex I
@@ -3421,20 +3427,21 @@ Referred to in Article 5.3 (National Treatment) and Article 5.4 (Reservations)
 regarding Reservations
 Appendix 1 to Annex XI
 Reservations by Peru
-Appendix 2 to Annex XI
 Reservations by Iceland
+Appendix 2 to Annex XI
 Appendix 3 to Annex XI
 Reservations by Liechtenstein
 Appendix 4 to Annex XI
 Reservations by Norway
-Appendix 5 to Annex XI
 Reservations by Switzerland
+Appendix 5 to Annex XI
 Referred to in Paragraph 5 of Article 6.18 regarding Contact Points for Scientific Collaboration
 
-Questi all. e prot. sono disponibili solo in inglese e possono essere consultati sul sito
-Internet dell’AELS, all’indirizzo seguente: www.efta.int/free-trade/free-tradeagreements/peru/
+Questi all. e prot. non sono pubblicati né nella RU né nella RS (RU 2020 829). Possono
+essere ottenuti in inglese presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni, 3003 Berna. È inoltre disponibile in Internet sul sito del Segretariato
+dell’AELS: www.efta.int/free-trade/free-trade-agreements/peru/jcds.aspx
 
-Acc. di libero scambio tra gli Stati dell’AELS ed il Perù
+Libero scambio. Acc. tra il Perù e gli Stati dell’AELS
 
 Annex XIII
 
@@ -3468,4 +3475,4 @@ Appendix 4 to Annex XIV Value of Thresholds
 
 72
 
-Ordinamento tariffale AELS
+Tariffe doganali

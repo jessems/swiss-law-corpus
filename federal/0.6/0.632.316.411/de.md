@@ -4,23 +4,23 @@ sr: "0.632.316.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/392"
 title: "Freihandelsabkommen vom 14. Juli 2010 zwischen der Republik Peru und den EFTA-Staaten (mit Anhängen)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/392/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-392-20130101-de-pdf-a.pdf"
+version: "2014-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/392/20141101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-392-20141101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.632.316.411
 
 Freihandelsabkommen
 zwischen der Republik Peru und den EFTA-Staaten
 Abgeschlossen in Reykjavik am 24. Juni 2010 und in Lima am 14. Juli 2010
-Von der Bundesversammlung genehmigt am 14. April 20112
+Von der Bundesversammlung genehmigt am 14. April 20111
 Schweizerische Ratifikationsurkunde hinterlegt am 29. April 2011
 Für die Schweiz in Kraft getreten am 1. Juli 2011
 
-(Stand am 1. Januar 2013)
+(Stand am 6. November 2019)
 
 Präambel
 Die Republik Peru,
@@ -37,7 +37,7 @@ insbesondere der in Genf am 24. April 2006 unterzeichneten gemeinsamen Zusammena
 Freihandelszone zu festigen und damit enge und dauerhafte Beziehungen herzustellen;
 in Bekräftigung ihres Bekenntnisses zur Demokratie, zum Rechtsstaat, zu den Menschenrechten und den Grundfreiheiten im Einklang mit ihren völkerrechtlichen
 Verpflichtungen, einschliesslich der Grundsätze und Ziele der Charta der Vereinten
-Nationen3 und der Allgemeinen Erklärung der Menschenrechte;
+Nationen2 und der Allgemeinen Erklärung der Menschenrechte;
 in Anerkennung des Zusammenhangs zwischen guter Unternehmens- und Regierungsführung und nachhaltigem Wirtschaftswachstum und in Bekräftigung ihrer
 Unterstützung der Prinzipien der Unternehmungsführung des UN Global Compact
 und ihrer Absicht, Transparenz zu fördern sowie Korruption zu verhindern und zu
@@ -45,25 +45,23 @@ bekämpfen;
 
 AS 2011 2989; BBl 2010 6165
 1
-Übersetzung des englischen Originaltextes.
-2
 Art. 1 Abs. 1 Bst. a des BB vom 14. April 2011 (AS 2011 2987)
-3
+2
 SR 0.120
 
 1
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 aufbauend auf ihre jeweiligen Rechte und Pflichten, die sich aus dem Abkommen
 von Marrakesch zur Errichtung der Welthandelsorganisation (nachfolgend als
-«WTO-Abkommen» bezeichnet)4 und der anderen darunter fallenden Abkommen
+«WTO-Abkommen» bezeichnet)3 und der anderen darunter fallenden Abkommen
 sowie anderer multilateraler und bilateraler Zusammenarbeitsinstrumente ergeben;
 in Bekräftigung ihres Bekenntnisses zu wirtschaftlicher und sozialer Entwicklung
 und zur Einhaltung der grundlegenden Rechte der Arbeiter, einschliesslich der
-Grundsätze der Konventionen der Internationalen Arbeitsorganisation (IAO)5, denen
+Grundsätze der Konventionen der Internationalen Arbeitsorganisation (IAO)4, denen
 beide Vertragsparteien angehören;
 mit dem Ziel, in ihren jeweiligen Hoheitsgebieten neue Arbeitsplätze zu schaffen,
 die Gesundheits- und Lebensbedingungen zu verbessern und durch die Ausweitung
@@ -88,8 +86,8 @@ Umweltfragen zu stärken;
 haben zur Erreichung dieser Ziele folgendes Freihandelsabkommen
 (nachfolgend als «dieses Abkommen» bezeichnet) abgeschlossen:
 
+3
 4
-5
 
 2
 
@@ -109,9 +107,9 @@ Errichtung einer Freihandelszone
 Die Vertragsparteien dieses Abkommens errichten durch dieses Abkommen und die
 Bestimmungen der landwirtschaftlichen Zusatzabkommen, die gleichzeitig zwischen
 Peru und jedem einzelnen EFTA-Staat abgeschlossen werden, eine Freihandelszone
-im Einklang mit Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens6
+im Einklang mit Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens5
 (nachfolgend als «GATT 1994» bezeichnet) und mit Artikel V des Allgemeinen
-Abkommens über den Handel mit Dienstleistungen7 (nachfolgend als «GATS»
+Abkommens über den Handel mit Dienstleistungen6 (nachfolgend als «GATS»
 bezeichnet).
 Art. 1.2
 
@@ -119,8 +117,8 @@ Zielsetzung
 
 Die Ziele dieses Abkommens sind:
 (a) die Liberalisierung des Warenhandels im Einklang mit Artikel XXIV GATT
-19948;
-(b) die Liberalisierung des Handels mit Dienstleistungen im Einklang mit Artikel V GATS9;
+19947;
+(b) die Liberalisierung des Handels mit Dienstleistungen im Einklang mit Artikel V GATS8;
 (c) die substanzielle Ausweitung der Investitionsmöglichkeiten in der Freihandelszone, um zur nachhaltigen Entwicklung der Vertragsparteien beizutragen;
 (d) die weitere, auf Gegenseitigkeit beruhende Liberalisierung der öffentlichen
 Beschaffungsmärkte der Vertragsparteien;
@@ -140,10 +138,10 @@ Svalbard
 
 Dieses Abkommen gilt mit Ausnahme des Warenhandels nicht für das Hoheitsgebiet
 von Svalbard.
+5
 6
 7
 8
-9
 
 SR 0.632.20, Anhang 1A.1
 SR 0.632.20, Anhang 1.B
@@ -155,12 +153,13 @@ SR 0.632.20, Anhang 1.B
 0.632.316.411
 Art. 1.4
 
-Zollbehandlung EFTA
+Zolltarife
 
 Verhältnis zu anderen internationalen Abkommen
 
 Die Bestimmungen dieses Abkommens gelten unbeschadet der Rechte und Pflichten
-der Vertragsparteien, die sich aus dem WTO-Abkommen10 und den anderen darunter fallenden Abkommen, bei denen sie Vertragspartei sind, oder aus irgendeinem
+der Vertragsparteien, die sich aus dem WTO-Abkommen9 und den anderen darunter
+fallenden Abkommen, bei denen sie Vertragspartei sind, oder aus irgendeinem
 anderen internationalen Abkommen, bei dem sie Vertragspartei sind, ergeben.
 Art. 1.5
 
@@ -169,7 +168,7 @@ Umfang der erfassten Handels- und Wirtschaftsbeziehungen
 1. Die Bestimmungen dieses Abkommens gelten für die Handels- und Wirtschaftsbeziehungen zwischen Peru einerseits und jedem einzelnen EFTA-Staat anderseits,
 vorbehältlich anderslautender Bestimmungen in diesem Abkommen nicht aber für
 die Handelsbeziehungen zwischen den einzelnen EFTA-Staaten.
-2. Gestützt auf den Vertrag vom 29. März 192311 zwischen der Schweiz und Liechtenstein über den Anschluss des Fürstentums Liechtenstein an das schweizerische
+2. Gestützt auf den Vertrag vom 29. März 192310 zwischen der Schweiz und Liechtenstein über den Anschluss des Fürstentums Liechtenstein an das schweizerische
 Zollgebiet vertritt die Schweiz das Fürstentum Liechtenstein in den darunter fallenden Angelegenheiten.
 Art. 1.6
 
@@ -183,19 +182,19 @@ Art. 1.7
 
 Besteuerung
 
-1. Mit Ausnahme folgender Disziplinen schränkt dieses Abkommen die Steuerhoheit zur Ergreifung von fiskalischen Massnahmen12 einer Vertragspartei nicht ein:
+1. Mit Ausnahme folgender Disziplinen schränkt dieses Abkommen die Steuerhoheit zur Ergreifung von fiskalischen Massnahmen11 einer Vertragspartei nicht ein:
 (a) Artikel 2.11 (Inländerbehandlung) und andere solche Bestimmungen dieses
-Abkommens, die notwendig sind, um diesem Artikel im selben Masse Wirkung zu verleihen wie Artikel III GATT 199413;
+Abkommens, die notwendig sind, um diesem Artikel im selben Masse Wirkung zu verleihen wie Artikel III GATT 199412;
 (b) Artikel 5.3 (Inländerbehandlung) vorbehältlich Artikel 5.8 (Ausnahmen).
 2. Ungeachtet von Absatz 1 berührt dieses Abkommen keine Rechte und Pflichten
 einer Vertragspartei aus einem Besteuerungsübereinkommen. Im Falle einer Unvereinbarkeit zwischen diesem Abkommen und einem solchen Übereinkommen soll
 letzteres bezüglich dieser Unvereinbarkeit Vorrang haben.
 
+9
 10
 11
-12
 
-13
+12
 
 4
 
@@ -244,11 +243,11 @@ Geltungsbereich
 
 Dieses Kapitel gilt für die folgenden zwischen den Vertragsparteien gehandelten
 Waren:
-(a) Waren, die unter die Kapitel 25–97 des Harmonisierten Systems zur Bezeichnung und Codierung der Waren14 (nachfolgend als «das HS» bezeichnet) fallen, ausgenommen die in Anhang II aufgeführten Erzeugnisse (Ausgenommene Erzeugnisse);
+(a) Waren, die unter die Kapitel 25–97 des Harmonisierten Systems zur Bezeichnung und Codierung der Waren13 (nachfolgend als «das HS» bezeichnet) fallen, ausgenommen die in Anhang II aufgeführten Erzeugnisse (Ausgenommene Erzeugnisse);
 (b) landwirtschaftliche Verarbeitungserzeugnisse nach Anhang III (Landwirtschaftliche Verarbeitungserzeugnissen) unter gebührender Beachtung der im
 3. Kapitel (Landwirtschaftliche Verarbeitungserzeugnisse) vorgesehenen
 Bestimmungen; und
-14
+13
 
 SR 0.632.11
 
@@ -256,7 +255,7 @@ SR 0.632.11
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 (c) Fische und andere Meeresprodukte nach Anhang IV (Fische und andere
 Meeresprodukte).
@@ -269,15 +268,14 @@ Für die Zwecke dieses Kapitels bedeuten, sofern nicht abweichend bestimmt:
 für die Durchführung ihrer Zollgesetzgebung verantwortlich ist;
 (b) «Einfuhrzölle» jegliche Abgabe oder jegliche Gebühr einschliesslich jeglicher Art von Steuerzuschlag oder Zusatzgebühr, die auf oder im Zusammenhang mit der Wareneinfuhr erhoben wird, nicht jedoch:
 (i) die einer internen Steuer entsprechende Belastung gemäss Artikel III
-Absatz 2 GATT 199415,
+Absatz 2 GATT 199414,
 (ii) Antidumping- oder Ausgleichszölle, die nach Artikel VI GATT 1994
 erhoben werden, oder
 (iii) Gebühren oder andere Angaben im Zusammenhang mit Einfuhren, die
 der erbrachten Dienstleistung entsprechen;
 (c) «Zollgesetzgebung» jegliche Rechts- oder Regulierungsbestimmung einer
 Vertragspartei zu Einfuhr, Ausfuhr oder Durchfuhr von Waren und deren
-Unterstellung unter jegliches Zollverfahren, einschliesslich Verbots-,
-Beschränkungs- und Kontrollmassnahmen.
+Unterstellung unter jegliches Zollverfahren, einschliesslich Verbots-, Beschränkungs- und Kontrollmassnahmen.
 Art. 2.3
 
 Ursprungsregeln und Amtshilfe im Zollbereich
@@ -296,7 +294,7 @@ Warenverkehr und die damit verbundenen Dienstleistungen;
 (c) arbeiten die Vertragsparteien innerhalb des Gemischten Ausschusses im Bereich der Handelserleichterung zusammen;
 dies in Übereinstimmung mit den Bestimmungen nach Anhang VII (Zollverfahren
 und Handelserleichterung).
-15
+14
 
 6
 
@@ -343,7 +341,7 @@ nach den Anhängen III (Landwirtschaftliche Verarbeitungserzeugnisse), IV (Fisch
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 und andere Meereserzeugnisse) und VIII (Industriegüter) vor, falls es von den Vertragsparteien im Einklang mit ihren binnenrechtlichen Bestimmungen gutgeheissen
 worden ist.
@@ -377,14 +375,14 @@ Art. 2.9
 Ein- und Ausfuhrbeschränkungen
 
 1. Im Handel zwischen den Vertragsparteien werden im Einklang mit Artikel XI
-GATT 199416, der hiermit zum integrierenden Bestandteil dieses Abkommens
+GATT 199415, der hiermit zum integrierenden Bestandteil dieses Abkommens
 erklärt wird, andere Verbote oder Beschränkungen als Zölle, Steuern oder andere
 Abgaben beseitigt, gleichviel ob diese in Gestalt von Kontingenten, Einfuhr- oder
 Ausfuhrlizenzen oder mittels irgendeines anderen Verfahrens angewendet werden.
 2. Die Vertragsparteien kommen überein, dass Absatz 1 eine Vertragspartei abhält
 von der Einführung oder Beibehaltung von:
 
-16
+15
 
 8
 
@@ -398,7 +396,7 @@ Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 von Ausgleichs- oder Antidumpingmassnahmen und Zusagen erlaubt; oder
 (b) Einfuhrlizenzen, die an die Erfüllung einer Leistungsanforderung geknüpft
 sind.
-3. Keine Vertragspartei ergreift eine Massnahme, die mit dem WTO-Übereinkommen über Einfuhrlizenzverfahren17 unvereinbar ist, oder hält eine solche Massnahme
+3. Keine Vertragspartei ergreift eine Massnahme, die mit dem WTO-Übereinkommen über Einfuhrlizenzverfahren16 unvereinbar ist, oder hält eine solche Massnahme
 aufrecht. Jedes neue Einfuhrlizenzverfahren und jegliche Änderung bestehender
 Einfuhrlizenzverfahren oder Produktelisten ist, soweit durchführbar, 21 Tage vor
 dem Zeitpunkt zu veröffentlichen, in dem die Anforderung wirksam wird, in keinem
@@ -409,7 +407,7 @@ Art. 2.10
 Verwaltungsgebühren und Formalitäten
 
 1. Jede Vertragspartei stellt sicher, dass sämtliche Gebühren und Abgaben jeder
-anderen Art als Ein- und Ausfuhrzölle und Steuern gemäss Artikel III GATT 199418
+anderen Art als Ein- und Ausfuhrzölle und Steuern gemäss Artikel III GATT 199417
 im Einklang mit Artikel VIII Absatz 1 GATT 1994 und seinen Auslegungserläuterungen angewendet werden.
 2. Keine Vertragspartei verlangt im Zusammenhang mit der Einfuhr von Waren
 einer anderen Vertragspartei konsularische Transaktionen, einschliesslich damit
@@ -424,18 +422,18 @@ Art. 2.11
 
 Inländerbehandlung
 
-Vorbehältlich Anhang IX (Gebrauchtwaren) wenden die Vertragsparteien im Einklang mit Artikel III GATT 199419, einschliesslich seiner Auslegungserläuterungen,
+Vorbehältlich Anhang IX (Gebrauchtwaren) wenden die Vertragsparteien im Einklang mit Artikel III GATT 199418, einschliesslich seiner Auslegungserläuterungen,
 der hiermit mutatis mutandis zum integrierenden Bestandteil dieses Abkommens
 erklärt wird, Inländerbehandlung an.
 Art. 2.12
 
 Staatliche Handelsunternehmen
 
-Die Rechte und Pflichten der Vertragsparteien in Bezug auf staatliche Handelsunternehmen richten sich nach Artikel XVII GATT 199420 und nach der Vereinbarung
+Die Rechte und Pflichten der Vertragsparteien in Bezug auf staatliche Handelsunternehmen richten sich nach Artikel XVII GATT 199419 und nach der Vereinbarung
+16
 17
 18
 19
-20
 
 SR 0.632.20, Anhang 1A.12
 SR 0.632.20, Anhang 1A.1
@@ -446,17 +444,17 @@ SR 0.632.20, Anhang 1A.1
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 zur Auslegung des Artikels XVII des Allgemeinen Zoll- und Handelsabkommens
-199421, die hiermit mutatis mutandis zu Bestandteilen dieses Abkommens erklärt
+199420, die hiermit mutatis mutandis zu Bestandteilen dieses Abkommens erklärt
 werden.
 Art. 2.13
 
 Gesundheitspolizeiliche und pflanzenschutzrechtliche Massnahmen
 
 1. Die Vertragsparteien bekräftigen ihre Rechte und Pflichten, die sich aus dem
-WTO-Übereinkommen über die Anwendung gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen22 (nachfolgend als «SPS-Übereinkommen» bezeichnet) und aus den Entscheiden des WTO-Ausschusses für gesundheitspolizeiliche und
+WTO-Übereinkommen über die Anwendung gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen21 (nachfolgend als «SPS-Übereinkommen» bezeichnet) und aus den Entscheiden des WTO-Ausschusses für gesundheitspolizeiliche und
 pflanzenschutzrechtliche Massnahmen zur Anwendung des SPS-Übereinkommens
 ergeben. Für die Zwecke dieses Kapitels und für jegliche Mitteilung zwischen den
 Vertragsparteien zu gesundheitspolizeilichen und pflanzenschutzrechtlichen Angelegenheiten werden die Begriffsbestimmungen von Anhang A des SPS-Übereinkommens sowie das Glossar der harmonisierten Begriffe der einschlägigen internationalen Organisationen angewendet.
@@ -473,8 +471,8 @@ mitzuteilen.
 Forum tritt auf Verlangen einer der Vertragsparteien zusammen. Um eine effiziente
 Nutzung der Ressourcen zu ermöglichen, bemühen sich die Vertragsparteien so weit
 als möglich, moderne Kommunikationsmittel wie elektronische Kommunikation,
+20
 21
-22
 
 10
 
@@ -504,7 +502,7 @@ Technische Vorschriften
 
 1. Die Rechte und Pflichten der Vertragsparteien in Bezug auf die technischen
 Vorschriften, die Normen und die Konformitätsbewertung richten sich nach dem
-WTO-Übereinkommen über die technischen Handelshemmnisse23 (nachfolgend als
+WTO-Übereinkommen über die technischen Handelshemmnisse22 (nachfolgend als
 «TBT-Übereinkommen» bezeichnet), das hiermit mutatis mutandis zum Bestandteil
 dieses Abkommens erklärt wird.
 2. Die Vertragsparteien verstärken ihre Zusammenarbeit im Gebiet der technischen
@@ -519,7 +517,7 @@ Kommission (IEC);
 entsprechenden multilateralen Abkommens zwischen ihren jeweiligen Akkreditierungssystemen oder Akkreditierungsstellen anerkannt worden sind;
 und
 (d) die Verstärkung der Transparenz in der Entwicklung von technischen Vorschriften und Konformitätsbewertungsverfahren der Vertragsparteien, um
-unter anderem sicherzustellen, dass alle anerkannten technischen Vorschrif23
+unter anderem sicherzustellen, dass alle anerkannten technischen Vorschrif22
 
 SR 0.632.20, Anhang 1A.6
 
@@ -527,7 +525,7 @@ SR 0.632.20, Anhang 1A.6
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 ten mit unentgeltlichem und öffentlichem Zugang offiziell im Internet veröffentlicht werden. Hält eine Vertragspartei an einem Eingangshafen Waren
 mit Ursprung in einer anderen Vertragspartei wegen einer festgestellten
@@ -536,9 +534,10 @@ umgehend die Gründe für die Festhaltung.
 3. Die Vertragsparteien tauschen Namen und Adressen von bezeichneten Ansprechstellen für Angelegenheiten rund um technische Handelshemmnisse aus, um technische Konsultationen und den Informationsaustausch zu allen Angelegenheiten, die
 sich aus der Anwendung von besonderen technischen Vorschriften, Normen und
 Konformitätsbewertungsverfahren ergeben können, zu vereinfachen.
-4. Ersucht eine Vertragspartei um Informationen oder Erklärungen nach den Bestimmungen dieses Artikels, so stellt die ersuchte Vertragspartei solche Informationen oder Erklärungen gedruckt oder in elektronischer Form innert angemessener
-Zeit zur Verfügung. Die ersuchte Vertragspartei ist bestrebt, innert 60 Tagen auf ein
-solches Ersuchen zu antworten.
+4. Ersucht eine Vertragspartei um Informationen oder Erklärungen nach den Bestimmungen dieses Artikels, so stellt die ersuchte Vertragspartei solche Informationen
+oder Erklärungen gedruckt oder in elektronischer Form innert angemessener Zeit zur
+Verfügung. Die ersuchte Vertragspartei ist bestrebt, innert 60 Tagen auf ein solches
+Ersuchen zu antworten.
 5. Ist eine Vertragspartei der Ansicht, dass eine andere Vertragspartei mit dem
 TBT-Übereinkommen unvereinbare Massnahmen ergriffen hat, die den Zugang zu
 ihrem Markt beeinträchtigen könnten oder beeinträchtigt haben, kann sie über die
@@ -551,7 +550,7 @@ Art. 2.15
 Subventionen und Ausgleichsmassnahmen
 
 1. Die Rechte und Pflichten in Bezug auf Subventionen und Ausgleichsmassnahmen richten sich vorbehältlich Absatz 2 nach den Artikeln VI und XVI GATT
-199424 und nach dem WTO-Übereinkommen über Subventionen und Ausgleichsmassnahmen25.
+199423 und nach dem WTO-Übereinkommen über Subventionen und Ausgleichsmassnahmen24.
 2. Bevor eine Vertragspartei eine Untersuchung einleitet, um das Vorliegen, die
 Höhe und die Auswirkungen einer angeblichen Subvention in Peru oder in einem
 EFTA-Staat entsprechend den Bestimmungen nach Artikel 11 des WTO-Übereinkommens über Subventionen und Ausgleichsmassnahmen festzustellen, benachrichtigt die Vertragspartei, die eine Untersuchung einleiten will, schriftlich diejenige
@@ -559,8 +558,8 @@ Vertragspartei, deren Waren untersucht werden sollen, und gewährt ihr eine Fris
 von 30 Tagen für Konsultationen, um eine beiderseits annehmbare Lösung zu finden. Die Konsultationen finden innert 15 Tagen nach Zeitpunkt des Erhalts der
 Notifikation im Rahmen der zuständigen Behörden der Vertragsparteien statt, falls
 eine Vertragspartei dies verlangt.
+23
 24
-25
 
 12
 
@@ -576,9 +575,9 @@ Art. 2.16
 
 Antidumping
 
-1. Die Rechte und Pflichten bezüglich der Anwendung von Antidumpingmassnahmen richten sich vorbehältlich Absatz 2 nach Artikel VI GATT 199426 und nach
+1. Die Rechte und Pflichten bezüglich der Anwendung von Antidumpingmassnahmen richten sich vorbehältlich Absatz 2 nach Artikel VI GATT 199425 und nach
 dem WTO-Übereinkommen zur Durchführung des Artikels VI des Allgemeinen
-Zoll- und Handelsabkommens 199427 (nachfolgend als «WTO-AntidumpingÜbereinkommen» bezeichnet).
+Zoll- und Handelsabkommens 199426 (nachfolgend als «WTO-AntidumpingÜbereinkommen» bezeichnet).
 2. Nachdem eine Vertragspartei einen gut dokumentierten Antrag erhalten hat und
 bevor eine Untersuchung nach den Bestimmungen des WTO-Antidumping-Übereinkommens eingeleitet wird, unterrichtet die betroffene Vertragspartei schriftlich
 die andere Vertragspartei, deren Ware vermutungsweise Gegenstand einer Dumpingpraxis ist, über den Antrag und ermöglicht ihr Konsultationen, um innert einer
@@ -593,7 +592,7 @@ Art. 2.17
 Allgemeine Schutzmassnahmen
 
 1. Die Vertragsparteien bekräftigen ihre Rechte und Pflichten, die sich aus Artikel
-XIX GATT 199428 und aus dem WTO-Übereinkommen über Schutzmassnahmen29
+XIX GATT 199427 und aus dem WTO-Übereinkommen über Schutzmassnahmen28
 (nachfolgend als «das Schutzmassnahmen-Übereinkommen» bezeichnet) ergeben.
 2. Ergreift eine Vertragspartei nach den WTO-Vorschriften gemäss Absatz 1 Massnahmen, so erstreckt sie diese nicht auf Einfuhren von Ursprungserzeugnissen aus
 einer oder mehrerer Vertragsparteien, falls solche Einfuhren nicht an sich einen
@@ -604,10 +603,10 @@ WTO-Rechtsprechung durch.
 (a) eine bilaterale Schutzmassnahme durchführen; und
 (b) eine Massnahme nach Artikel XIX GATT 1994 und dem Schutzmassnahmen-Übereinkommen ergreifen.
 
+25
 26
 27
 28
-29
 
 SR 0.632.20, Anhang 1A.1
 SR 0.632.20, Anhang 1A.8
@@ -619,7 +618,7 @@ SR 0.632.20, Anhang 1A.14
 0.632.316.411
 Art. 2.18
 
-Zollbehandlung EFTA
+Zolltarife
 
 Bilaterale Schutzmassnahmen
 
@@ -634,7 +633,7 @@ Dauer zur Aufhebung des Zolls von mehr als zehn Jahren bestimmt ist, bedeutet «
 Zeitspanne; und
 (b) bedeutet «erhebliche Ursache» eine Ursache, die wichtiger ist als jede andere Ursache.
 3. Schutzmassnahmen dürfen nur ergriffen werden, wenn nach einer entsprechend
-den in den Artikeln 3 und 4 des Schutzmassnahmen-Übereinkommens30 festgelegten
+den in den Artikeln 3 und 4 des Schutzmassnahmen-Übereinkommens29 festgelegten
 Verfahrens- und Begriffsbestimmungen durchgeführten Untersuchung eindeutige
 Beweise vorliegen, dass die erhöhten Einfuhren ernsthaften Schaden verursacht
 haben oder zu verursachen drohen.
@@ -653,7 +652,7 @@ Vertragspartei, die die Massnahme ergreift, räumt innert 15 Tagen nach dem Datu
 der Anwendung der bilateralen Schutzmassnahme eine Gelegenheit für solche
 Konsultationen ein.
 
-30
+29
 
 14
 
@@ -675,10 +674,8 @@ höher sein darf als:
 (a) die über das Mass und die Dauer hinausgeht, die zur Vermeidung oder Behebung eines ernsthaften Schadens und zur Erleichterung einer Anpassung
 erforderlich ist;
 (b) über einen länger als zwei Jahre dauernden Zeitraum. Die Dauer kann um
-bis zu einem Jahr verlängert werden, falls die zuständige Behörde im Einklang mit den Verfahren nach den Absätzen 3 und 4 feststellt, dass die
-Massnahme weiterhin zur Verhütung oder Behebung eines ernsthaften
-Schadens und zur Erleichterung einer Anpassung erforderlich ist und der
-Nachweis erbracht ist, dass die inländische Wirtschaft sich anpasst; oder
+bis zu einem Jahr verlängert werden, falls die zuständige Behörde im Einklang mit den Verfahren nach den Absätzen 3 und 4 feststellt, dass die Massnahme weiterhin zur Verhütung oder Behebung eines ernsthaften Schadens
+und zur Erleichterung einer Anpassung erforderlich ist und der Nachweis erbracht ist, dass die inländische Wirtschaft sich anpasst; oder
 (c) über den Ablauf der Übergangsfrist hinaus.
 8. Keine bilaterale Schutzmassnahme kann auf die Einfuhr eines Erzeugnisses
 angewendet werden, das bereits zuvor Gegenstand einer solchen Massnahme war.
@@ -700,7 +697,7 @@ Fall ausschliesslich so lange, wie die Massnahme nach Absatz 6 angewendet wird.
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 11. Zur Erleichterung der Anpassung in einer Situation, in der die erwartete Dauer
 einer Schutzmassnahme ein Jahr oder mehr beträgt, liberalisiert die Vertragspartei,
@@ -724,18 +721,18 @@ Art. 2.19
 
 Allgemeine Ausnahmen
 
-Für die Zwecke dieses Kapitels richten sich die Rechte und Pflichten der Vertragsparteien in Bezug auf die allgemeinen Ausnahmen nach Artikel XX GATT 199431,
+Für die Zwecke dieses Kapitels richten sich die Rechte und Pflichten der Vertragsparteien in Bezug auf die allgemeinen Ausnahmen nach Artikel XX GATT 199430,
 der hiermit mutatis mutandis zum Bestandteil dieses Abkommens erklärt wird.
 Art. 2.20
 
 Ausnahmen zur Wahrung der Sicherheit
 
 Für die Zwecke dieses Kapitels richten sich die Rechte und Pflichten der Vertragsparteien in Bezug auf Ausnahmen aus Gründen der nationalen Sicherheit nach
-Artikel XXI GATT 199432, der hiermit mutatis mutandis zum Bestandteil dieses
+Artikel XXI GATT 199431, der hiermit mutatis mutandis zum Bestandteil dieses
 Abkommens erklärt wird.
 
+30
 31
-32
 
 16
 
@@ -755,7 +752,7 @@ Geltungsbereich
 1. Landwirtschaftliche Verarbeitungserzeugnisse werden vom 2. Kapitel (Warenverkehr) geregelt, vorbehältlich anderslautender Bestimmungen des vorliegenden
 Kapitels.
 2. Die Vertragsparteien bestätigen ihre Rechte und Pflichten, die sich aus dem
-WTO-Übereinkommen über die Landwirtschaft33 ergeben.
+WTO-Übereinkommen über die Landwirtschaft32 ergeben.
 Art. 3.2
 
 Preisausgleichsmassnahmen
@@ -781,12 +778,12 @@ Art. 3.4
 
 Landwirtschaftliche Ausfuhrsubventionen
 
-1. Ungeachtet von Artikel 3.1 Absatz 2 werde Ausfuhrsubventionen gemäss Begriffsbestimmung des WTO-Übereinkommens über die Landwirtschaft34 von den
+1. Ungeachtet von Artikel 3.1 Absatz 2 werde Ausfuhrsubventionen gemäss Begriffsbestimmung des WTO-Übereinkommens über die Landwirtschaft33 von den
 Vertragsparteien in ihrem Handel mit Erzeugnissen, die Gegenstand von Zollkonzessionen nach dem vorliegenden Abkommen sind, nicht beschlossen, beibehalten,
 eingeführt oder wiedereingeführt.
 2. Beschliesst eine Vertragspartei Ausfuhrsubventionen nach Absatz 1 für ein
-Erzeugnis, das Gegenstand einer Zollkonzession im Einklang mit Artikel 3.3 (Zoll33
-34
+Erzeugnis, das Gegenstand einer Zollkonzession im Einklang mit Artikel 3.3 (Zoll32
+33
 
 SR 0.632.20, Anhang 1A.3
 SR 0.632.20, Anhang 1A.3
@@ -795,7 +792,7 @@ SR 0.632.20, Anhang 1A.3
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 konzessionen) ist, behält sie solche bei oder führt sie sie ein oder wieder ein, so
 können die anderen Vertragsparteien den Zollansatz für diese Einfuhren bis zum
@@ -831,13 +828,13 @@ Art. 4.1
 Dienstleistungshandel
 
 1. Die Vertragsparteien bestätigen die Rechte und Pflichten zwischen ihnen gemäss
-dem GATS35.
+dem GATS34.
 2. Die Vertragsparteien anerkennen die wachsende Bedeutung des Dienstleistungshandels für ihre Wirtschaften. Sie arbeiten in ihren Bemühungen zur schrittweisen
 Entwicklung und Ausweitung ihrer Zusammenarbeit mit dem Ziel zusammen, die
 günstigsten Bedingungen zur Erreichung einer weiteren Liberalisierung und zusätzlichen Öffnung ihrer Märkte für den Dienstleistungshandel zu schaffen.
 3. Die Vertragsparteien können im Gemischten Ausschuss gemeinsam alle Angelegenheiten mit Auswirkung auf den Handel mit Dienstleistungen überprüfen.
 4. Die Vertragsparteien handeln auf gegenseitig vorteilhafter Grundlage und unter
-Beachtung von Artikel V GATS ein Kapitel über den Dienstleistungshandel, ein35
+Beachtung von Artikel V GATS ein Kapitel über den Dienstleistungshandel, ein34
 
 18
 
@@ -854,7 +851,7 @@ Art. 4.2
 
 Anerkennung
 
-1. Zum Zweck der vollständigen oder teilweisen Erfüllung der Normen oder Kriterien für die Zulassung, Genehmigung oder Bescheinigung von Dienstleistungserbringern36 und vorbehältlich der Erfordernisse nach Absatz 3 zieht jede Vertragspartei alle Gesuche einer anderen Vertragspartei nach Anerkennung der Ausbildung
+1. Zum Zweck der vollständigen oder teilweisen Erfüllung der Normen oder Kriterien für die Zulassung, Genehmigung oder Bescheinigung von Dienstleistungserbringern35 und vorbehältlich der Erfordernisse nach Absatz 3 zieht jede Vertragspartei alle Gesuche einer anderen Vertragspartei nach Anerkennung der Ausbildung
 oder Berufserfahrung, der Anforderungen oder Zulassungen oder Bescheinigungen,
 die in dieser Vertragspartei erworben, erfüllt oder erteilt worden sind, in Betracht.
 Diese Anerkennung kann auf einer Übereinkunft oder einer Vereinbarung mit dieser
@@ -882,7 +879,7 @@ Art. 5.1
 Geltungsbereich
 
 Dieses Kapitel gilt für die gewerbliche Niederlassung in allen Sektoren, mit Ausnahme sämtlicher Dienstleistungssektoren.
-36
+35
 
 Für den Zweck dieses Artikels und des Anhangs X (Anerkennung der Qualifikationen
 von Dienstleistungserbringern) bedeutet «Dienstleistungserbringer» eine Person, die eine
@@ -893,7 +890,7 @@ Dienstleistung erbringt oder zu erbringen sucht.
 0.632.316.411
 Art. 5.2
 
-Zollbehandlung EFTA
+Zolltarife
 
 Begriffsbestimmungen
 
@@ -973,7 +970,7 @@ der Vertragsparteien aus anderen internationalen Abkommen, denen Peru und ein
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 EFTA-Staat angehören, angewendet. Zur Vermeidung von Missverständnissen wird
 festgehalten, dass behauptete Verstösse gegen dieses Kapitel nicht über die Streitbeilegungsmechanismen aus einem Investitionsschutzabkommen zwischen Peru und
@@ -982,7 +979,8 @@ Art. 5.8
 
 Ausnahme
 
-Die Ausnahme nach Artikel XIV Buchstabe (d) GATS37 wird hiermit mutatis mutandis zum Bestandteil dieses Kapitels erklärt.
+Die Ausnahme nach Artikel XIV Buchstabe (d) GATS36 wird hiermit mutatis
+mutandis zum Bestandteil dieses Kapitels erklärt.
 Art. 5.9
 
 Überprüfung
@@ -1007,11 +1005,11 @@ im Falle der Verletzung, der Fälschung und der Piraterie.
 aber nicht, in ihr Recht einen umfassenderen Schutz als den in diesem Kapitel geforderten aufnehmen, sofern dieser Schutz den Bestimmungen dieses Kapitels nicht
 zuwiderläuft.
 3. Die Vertragsparteien gewähren den Staatsangehörigen der anderen Vertragsparteien eine Behandlung, die diese gegenüber ihren eigenen Staatsangehörigen in
-Bezug auf den Schutz38 des Geistigen Eigentums nicht benachteiligt, vorbehältlich
+Bezug auf den Schutz37 des Geistigen Eigentums nicht benachteiligt, vorbehältlich
 der in den Artikeln 3 und 5 des WTO-Abkommens über handelsbezogene Aspekte
 
+36
 37
-38
 
 22
 
@@ -1025,7 +1023,7 @@ Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 
 0.632.316.411
 
-der Rechte an Geistigem Eigentum39 (nachfolgend als «TRIPS-Abkommen» bezeichnet) vorgesehenen Ausnahmen.
+der Rechte an Geistigem Eigentum38 (nachfolgend als «TRIPS-Abkommen» bezeichnet) vorgesehenen Ausnahmen.
 4. In Bezug auf den Schutz des Geistigen Eigentums werden unter Vorbehalt der
 Ausnahmen von Artikel 4 und 5 des TRIPS-Abkommens alle Vorteile, Vergünstigungen, Vorrechte oder Befreiungen, die eine Vertragspartei den Staatsangehörigen
 eines anderen Landes gewährt, unmittelbar und bedingungslos den Staatsangehörigen der anderen Vertragsparteien gewährt.
@@ -1038,7 +1036,7 @@ Art. 6.2
 
 Grundsätze
 
-1. In Übereinstimmung mit Artikel 7 des TRIPS-Abkommens40 anerkennen die
+1. In Übereinstimmung mit Artikel 7 des TRIPS-Abkommens39 anerkennen die
 Vertragsparteien, dass der Schutz und die Durchsetzung der Rechte an Geistigem
 Eigentum zur Förderung der technischen Innovation sowie zum Transfer und zur
 Verbreitung von Technologie beitragen sollen, dem beiderseitigen Vorteil der Produzenten und der Nutzer technischen Wissens dienen sollen, auf eine dem gesellschaftlichen und wirtschaftlichen Wohl zuträgliche Weise erfolgen und zu einem
@@ -1056,8 +1054,8 @@ vereinbar sind.
 14. November 2001 an ihrer vierten Ministerkonferenz in Doha (Katar) verabschiedeten Erklärung über das TRIPS-Abkommen und die öffentliche Gesundheit, des am
 30. August 2003 verabschiedeten Beschlusses des WTO-Generalrates zur Implementierung von Absatz 6 der Doha-Erklärung und der am 6. Dezember 2005 vom
 WTO-Generalrat verabschiedeten Änderung des TRIPS-Abkommens.
+38
 39
-40
 
 SR 0.632.20, Anhang 1.C
 SR 0.632.20, Anhang 1.C
@@ -1067,7 +1065,7 @@ SR 0.632.20, Anhang 1.C
 0.632.316.411
 Art. 6.3
 
-Zollbehandlung EFTA
+Zolltarife
 
 Begriffsbestimmung des Geistigen Eigentums
 
@@ -1078,23 +1076,24 @@ Art. 6.4
 
 Internationale Konventionen
 
-1. Unbeschadet der Rechte und Pflichten aus diesem Kapitel bekräftigen die Vertragsparteien ihre bestehenden Rechte und Pflichten aus dem TRIPS-Abkommen41,
-einschliesslich des Rechts, die Ausnahmen anzuwenden und Flexibilitäten zu nutzen, aus jedem anderen multilateralen Abkommen mit Bezug zu Geistigem Eigentum sowie aus unter Schirmherrschaft der Weltorganisation für Geistiges Eigentum42 (nachfolgend als «WIPO» bezeichnet) stehenden Abkommen, denen sie
+1. Unbeschadet der Rechte und Pflichten aus diesem Kapitel bekräftigen die Vertragsparteien ihre bestehenden Rechte und Pflichten aus dem TRIPS-Abkommen40,
+einschliesslich des Rechts, die Ausnahmen anzuwenden und Flexibilitäten zu nutzen, aus jedem anderen multilateralen Abkommen mit Bezug zu Geistigem Eigentum sowie aus unter Schirmherrschaft der Weltorganisation für Geistiges Eigentum41 (nachfolgend als «WIPO» bezeichnet) stehenden Abkommen, denen sie
 angehören, insbesondere:
-(a) der Pariser Verbandsübereinkunft vom 20. März 188343 zum Schutz des gewerblichen Eigentums (Stockholmer Fassung, 1967, nachfolgend als «Pariser Verbandsübereinkunft» bezeichnet);
-(b) der Berner Übereinkunft vom 9. September 188644 zum Schutz von Werken
+(a) der Pariser Verbandsübereinkunft vom 20. März 188342 zum Schutz des gewerblichen Eigentums (Stockholmer Fassung, 1967, nachfolgend als «Pariser Verbandsübereinkunft» bezeichnet);
+(b) der Berner Übereinkunft vom 9. September 188643 zum Schutz von Werken
 der Literatur und Kunst (Pariser Fassung, 1971); und
-(c) dem Internationalen Abkommen vom 26. Oktober 196145 über den Schutz
+(c) dem Internationalen Abkommen vom 26. Oktober 196144 über den Schutz
 der ausübenden Künstler, der Hersteller von Tonträgern und der Sendeunternehmen (Rom-Abkommen).
 2. Die Vertragsparteien dieses Abkommens, die nicht einem oder mehreren der
 untenstehenden Abkommen angehören, ratifizieren die folgenden multilateralen
 Abkommen bei Inkrafttreten dieses Abkommens oder treten ihnen bis zu diesem
 Zeitpunkt bei:
-(a) Budapester Vertrag vom 28. April 197746 über die internationale Anerkennung der Hinterlegung von Mikroorganismen für die Zwecke von Patentverfahren;
+(a) Budapester Vertrag vom 28. April 197745 über die internationale Anerkennung der Hinterlegung von Mikroorganismen für die Zwecke von Patentverfahren;
 (b) Internationales Übereinkommen zum Schutz von Pflanzenzüchtungen 1978
-(UPOV-Übereinkommen 1978)47 oder Internationales Übereinkommen zum
-Schutz von Pflanzenzüchtungen 1991 (UPOV-Übereinkommen 1991)48; und
+(UPOV-Übereinkommen 1978)46 oder Internationales Übereinkommen zum
+Schutz von Pflanzenzüchtungen 1991 (UPOV-Übereinkommen 1991)47; und
 
+40
 41
 42
 43
@@ -1102,7 +1101,6 @@ Schutz von Pflanzenzüchtungen 1991 (UPOV-Übereinkommen 1991)48; und
 45
 46
 47
-48
 
 24
 
@@ -1119,20 +1117,20 @@ Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 
 0.632.316.411
 
-(c) Vertrag vom 19. Juni 197049 über die internationale Zusammenarbeit auf
+(c) Vertrag vom 19. Juni 197048 über die internationale Zusammenarbeit auf
 dem Gebiet des Patentwesens (Washingtoner Fassung, revidiert 1979 und
 geändert 1984).
 3. Die Vertragsparteien dieses Abkommens, die nicht einem oder mehreren der
 untenstehenden Abkommen angehören, ratifizieren die folgenden multilateralen
 Abkommen innert Jahresfrist nach Inkrafttreten dieses Abkommens oder treten
 ihnen bis zu diesem Zeitpunkt bei:
-(a) WIPO-Vertrag vom 20. Dezember 199650 über Darbietungen und Tonträger
+(a) WIPO-Vertrag vom 20. Dezember 199649 über Darbietungen und Tonträger
 (WPPT, WIPO Performances and Phonograms Treaty); und
-(b) WIPO-Urheberrechtsvertrag vom 20. Dezember 199651 (WCT, WIPO Copyright Treaty).
+(b) WIPO-Urheberrechtsvertrag vom 20. Dezember 199650 (WCT, WIPO Copyright Treaty).
 4. Die Vertragsparteien unternehmen möglichst rasch die erforderlichen Schritte,
 um den zuständigen nationalen Behörden der Vertragsparteien den Beitritt zur
 Genfer Akte (1999) des Haager Abkommens über die internationale Eintragung
-gewerblicher Muster und Modelle52 und zum Protokoll vom 27. Juni 198953 zum
+gewerblicher Muster und Modelle51 und zum Protokoll vom 27. Juni 198952 zum
 Madrider Abkommen über die internationale Registrierung von Marken zur Annahme vorzulegen.
 5. Die Vertragsparteien dieses Abkommens können in gegenseitigem Einvernehmen
 übereinkommen, einen Meinungsaustausch von Sachverständigen zu bestehenden
@@ -1143,7 +1141,7 @@ Art. 6.5
 
 Massnahmen zur biologischen Vielfalt
 
-1. Die Vertragsparteien bekräftigen ihre souveränen Rechte in Bezug auf ihre natürlichen Ressourcen und anerkennen ihre Rechte und Pflichten nach dem Übereinkommen über die Biologische Vielfalt54 in Bezug auf den Zugang zu genetischen
+1. Die Vertragsparteien bekräftigen ihre souveränen Rechte in Bezug auf ihre natürlichen Ressourcen und anerkennen ihre Rechte und Pflichten nach dem Übereinkommen über die Biologische Vielfalt53 in Bezug auf den Zugang zu genetischen
 Ressourcen und auf die ausgewogene und gerechte Aufteilung der Vorteile, die sich
 aus der Nutzung dieser genetischen Ressourcen ergeben.
 2. Die Vertragsparteien anerkennen die Bedeutung und den Wert ihrer biologischen
@@ -1152,12 +1150,12 @@ von eingeborenen und ortsansässigen Gemeinschaften. Jede Vertragspartei legt di
 Bedingungen für den Zugang zu ihren genetischen Ressourcen in Übereinstimmung
 mit den Grundsätzen und Bestimmungen nach geltenden innerstaatlichen und internationalen Rechtsvorschriften fest.
 3. Die Vertragsparteien anerkennen vergangene, gegenwärtige und künftige Beiträge von eingeborenen und ortsansässigen Gemeinschaften und ihre Kenntnisse,
-Innovationen und Gebräuche zur Erhaltung und nachhaltigen Nutzung von biologi49
+Innovationen und Gebräuche zur Erhaltung und nachhaltigen Nutzung von biologi48
+49
 50
 51
 52
 53
-54
 
 SR 0.232.141.1
 SR 0.231.171.1
@@ -1170,7 +1168,7 @@ SR 0.451.43
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 schen und genetischen Ressourcen sowie den Beitrag der traditionellen Kenntnisse
 ihrer eingeborenen und ortsansässigen Gemeinschaften zu Kultur und wirtschaftlicher und sozialer Entwicklung der Nationen im Allgemeinen.
@@ -1191,7 +1189,7 @@ des Urteils anordnen.
 (b) zu traditionellen Kenntnissen von eingeborenen und ortsansässigen Gemeinschaften, welche diesen Ressourcen zugehören, der Zustimmung und Beteiligung dieser Gemeinschaften.
 8. Jede Vertragspartei ergreift politische, gesetzliche und administrative Massnahmen, um die Erfüllung von Bestimmungen und Bedingungen der Vertragsparteien
 zum Zugang zu derartigen genetischen Ressourcen zu erleichtern.
-9. Die Vertragsparteien bestätigen und anerkennen ihre gegenüber einander bestehenden Rechte und Pflichten aus dem Internationalen Vertrag über pflanzengenetische Ressourcen für Ernährung und Landwirtschaft55 der Ernährungs- und Landwirtschaftsorganisation.
+9. Die Vertragsparteien bestätigen und anerkennen ihre gegenüber einander bestehenden Rechte und Pflichten aus dem Internationalen Vertrag über pflanzengenetische Ressourcen für Ernährung und Landwirtschaft54 der Ernährungs- und Landwirtschaftsorganisation.
 10. Die Vertragsparteien ergreifen wo geeignet gesetzliche, administrative oder
 politische Massnahmen zur Sicherstellung der gerechten und ausgewogenen Aufteilung der Vorteile, die sich aus der Nutzung genetischer Ressourcen oder dazugehöriger traditioneller Kenntnisse ergeben. Eine derartige Aufteilung beruht auf gegenseitig vereinbarten Bestimmungen.
 Art. 6.6
@@ -1200,7 +1198,7 @@ Marken
 
 1. Die Vertragsparteien gewähren den Inhabern der Rechte an Marken für Warenoder Dienstleistungen angemessenen und wirksamen Schutz. Alle Zeichen und alle
 Zeichenkombinationen, die geeignet sind, die Waren oder Dienstleistungen eines
-55
+54
 
 26
 
@@ -1219,7 +1217,7 @@ abhängig machen. Die Vertragsparteien dürfen die visuelle Wahrnehmbarkeit der
 Zeichen zur Voraussetzung für die Eintragung machen.
 2. Die Vertragsparteien verwenden die Internationale Klassifikation von Waren und
 Dienstleistungen für die Eintragung von Marken (nachfolgend als «Internationale
-Klassifikation» bezeichnet) nach dem Abkommen von Nizza vom 15. Juni 195756
+Klassifikation» bezeichnet) nach dem Abkommen von Nizza vom 15. Juni 195755
 und seinen geltenden Änderungen zur Klasseneinteilung der Waren und Dienstleistungen, für welche die Marken gelten sollen.
 3. Die Waren- und Dienstleistungsklassen der Internationalen Klassifikation dürfen
 nicht dazu verwendet werden festzulegen, ob Waren oder Dienstleistungen, die für
@@ -1233,15 +1231,15 @@ Geografische Angaben einschliesslich Ursprungsbezeichnungen
 und geografische Herkunftsangaben
 
 1. Die Vertragsparteien dieses Abkommens stellen in ihren innerstaatlichen Rechtsvorschriften angemessene und wirksame Mittel zum Schutz geografischer Angaben
-einschliesslich Ursprungsbezeichnungen57 und geografischer Herkunftsangaben
+einschliesslich Ursprungsbezeichnungen56 und geografischer Herkunftsangaben
 sicher.
 2. Für die Zwecke dieses Kapitels:
 (a) sind «geografische Angaben» Angaben, die Waren als aus dem Hoheitsgebiet einer Vertragspartei oder aus einer Region oder aus einem Ort in diesem
 Hoheitsgebiet stammend kennzeichnen, wenn eine bestimmte Qualität, ein
 bestimmter Ruf oder ein anderes bestimmtes Merkmal dieser Waren im Wesentlichen ihrem geografischen Ursprung zuzuschreiben ist; und
 
+55
 56
-57
 
 SR 0.232.112.7
 Der Bestimmtheit halber: Hat eine Vertragspartei in ihren innerstaatlichen Rechtsvorschriften den Schutz von Ursprungsbezeichnungen vorgesehen, so verlangt dieses
@@ -1251,7 +1249,7 @@ Abkommen keine Änderung daran.
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 (b) sind «geografische Herkunftsangaben» Namen, Ausdrücke, Bilder, Fahnen
 oder Zeichen, die unmittelbar oder mittelbar Verweise auf ein bestimmtes
@@ -1266,8 +1264,8 @@ Waren oder Dienstleistungen verwendet werden, wenn die Angabe bezüglich der
 geografischen Herkunft falsch oder irreführend ist oder wenn ihre Verwendung
 geeignet ist, die Öffentlichkeit hinsichtlich der geografischen Herkunft dieser Waren
 oder Dienstleistungen irrezuführen, oder einen Akt von unlauterem Wettbewerb
-nach Artikel 10bis der Pariser Verbandsübereinkunft58 darstellt.
-4. Unbeschadet von Artikel 23 des TRIPS-Abkommens59 sehen die Vertragsparteien die rechtlichen Mittel vor, mit denen die beteiligten Parteien die Verwendung
+nach Artikel 10bis der Pariser Verbandsübereinkunft57 darstellt.
+4. Unbeschadet von Artikel 23 des TRIPS-Abkommens58 sehen die Vertragsparteien die rechtlichen Mittel vor, mit denen die beteiligten Parteien die Verwendung
 einer geografischen Angabe untersagen können, die für gleiche oder vergleichbare
 Waren gebraucht wird, welche ihren Ursprung nicht im bezeichneten Gebiet haben,
 und deren Verwendung die Öffentlichkeit hinsichtlich der geografischen Herkunft
@@ -1289,8 +1287,8 @@ Abtretung behält der Urheber zumindest das Recht auf Anerkennung der Urhebersch
 oder Beeinträchtigung des Werkes zu widersetzen, die seiner Ehre oder seinem Ruf
 nachteilig sein könnten.
 
+57
 58
-59
 
 28
 
@@ -1336,7 +1334,7 @@ entschädigen, die auf das Marktzulassungsverfahren in Bezug auf die erste gewer
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 lichkeitsrechte eines Patents nach denselben Beschränkungen und Ausnahmen des
 zugrundeliegenden Patents.
@@ -1353,10 +1351,10 @@ Schutz vertraulicher Informationen und Massnahmen
 bezüglich regulierter Erzeugnisse
 
 1. Die Vertragsparteien dieses Abkommens schützen vertrauliche Informationen in
-Übereinstimmung mit Artikel 39 des TRIPS-Abkommens60.
+Übereinstimmung mit Artikel 39 des TRIPS-Abkommens59.
 2. Schreibt eine Vertragspartei als Voraussetzung für die Marktzulassung von
 pharmazeutischen und agrochemischen Erzeugnissen, in denen neue chemische
-Stoffe61 verwendet werden, die Vorlage vertraulicher Testergebnisse in Bezug auf
+Stoffe60 verwendet werden, die Vorlage vertraulicher Testergebnisse in Bezug auf
 Sicherheit und Wirksamkeit vor, deren Erstellung erhebliche Anstrengungen erfordert, so wird sie für einen angemessenen Zeitraum, der im Fall von Arzneimitteln
 üblicherweise fünf Jahre und im Fall von agrochemischen Erzeugnissen zehn Jahre
 ab dem Zeitpunkt der Marktzulassung im Hoheitsgebiet der Vertragspartei beträgt,
@@ -1370,8 +1368,8 @@ ihrer Ausfuhr bereits zugelassen worden sind; und
 4. Eine Vertragspartei kann Massnahmen zum Schutz der öffentlichen Gesundheit
 ergreifen in Übereinstimmung mit:
 
+59
 60
-61
 
 30
 
@@ -1387,7 +1385,7 @@ Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 0.632.316.411
 
 (a) der Umsetzung der Erklärung zum TRIPS-Abkommen und zur öffentlichen
-Gesundheit62 (nachfolgend als «Erklärung» bezeichnet);
+Gesundheit61 (nachfolgend als «Erklärung» bezeichnet);
 (b) einer von den WTO-Mitgliedern zur Umsetzung der Erklärung angenommenen Entbindung von Bestimmungen des TRIPS-Abkommens; und
 (c) jeglicher Änderung des TRIPS-Abkommens zur Umsetzung der Erklärung.
 5. Stützt sich eine Vertragspartei auf die von einer anderen Vertragspartei erteilte
@@ -1400,21 +1398,20 @@ Art. 6.12
 Erwerb und Aufrechterhaltung der Rechte an Geistigem Eigentum
 
 Setzt der Erwerb eines Rechts an Geistigem Eigentum die Gewährung oder die
-Eintragung des Rechts voraus, so stellen die Vertragsparteien sicher, dass die Verfahren für die Gewährung oder die Eintragung mit denjenigen des TRIPS-Abkommens63, insbesondere von dessen Artikel 62, gleichwertig sind.
+Eintragung des Rechts voraus, so stellen die Vertragsparteien sicher, dass die Verfahren für die Gewährung oder die Eintragung mit denjenigen des TRIPS-Abkommens62, insbesondere von dessen Artikel 62, gleichwertig sind.
 Art. 6.13
 
 Durchsetzung der Rechte an Geistigem Eigentum
 
 Die Vertragsparteien erlassen in ihrem innerstaatlichen Recht Bestimmungen zur
-Durchsetzung der Rechte an Geistigem Eigentum, die mit denjenigen des TRIPSAbkommens64, insbesondere von dessen Artikeln 41–61, gleichwertig sind.
+Durchsetzung der Rechte an Geistigem Eigentum, die mit denjenigen des TRIPSAbkommens63, insbesondere von dessen Artikeln 41–61, gleichwertig sind.
 Art. 6.14
 
 Recht auf Auskunft in Zivil- und Verwaltungsverfahren
 
 Die Vertragsparteien können vorsehen, dass die Justizbehörden in Zivil- und Verwaltungsverfahren befugt sind, den Zuwiderhandelnden anzuweisen, den Rechtsinhaber von der Identität Dritter, die an der Herstellung und an der Verbreitung der
-rechtsverletzenden Waren oder Dienstleistungen beteiligt sind, und von ihren
-Verbreitungswegen in Kenntnis zu setzen, sofern diese Massnahme der Schwere der
-Verletzung nicht unangemessen ist.65
+rechtsverletzenden Waren oder Dienstleistungen beteiligt sind, und von ihren Verbreitungswegen in Kenntnis zu setzen, sofern diese Massnahme der Schwere der
+Verletzung nicht unangemessen ist.64
 Art. 6.15
 
 Aussetzung der Freigabe durch die zuständigen Behörden
@@ -1423,10 +1420,10 @@ Aussetzung der Freigabe durch die zuständigen Behörden
 oder Marken verletzen, kommen kann, bei den zuständigen Verwaltungs- oder
 Justizbehörden schriftlich beantragen kann, dass die Zollbehörden die Freigabe
 dieser Waren aussetzen. Die Vertragsparteien prüfen die Anwendung solcher Massnahmen für andere Rechte an Geistigem Eigentum.
+61
 62
 63
 64
-65
 
 WT/MIN(01)/DEC/2.
 SR 0.632.20, Anhang 1.C
@@ -1438,7 +1435,7 @@ verfassungsrechtlichen oder gesetzlichen Garantien steht.
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 2. Es herrscht Einigkeit darüber, dass es keine Verpflichtung zur Anwendung von
 Verfahren nach Absatz 1 zur Aussetzung der Freigabe von Waren gibt, die vom
@@ -1477,10 +1474,10 @@ Information und der Errichtung und Stärkung ihrer technologischen Fähigkeiten 
 suchen unter Berücksichtigung ihrer Ressourcen die Zusammenarbeit auf solchen
 Gebieten.
 2. Zwischen Peru und der Schweiz kann die Zusammenarbeit auf diesen Gebieten
-insbesondere auf den jeweiligen Absichtserklärungen zwischen dem Staatssekretariat für Bildung und Forschung des Eidgenössischen Departements des Innern66 der
+insbesondere auf den jeweiligen Absichtserklärungen zwischen dem Staatssekretariat für Bildung und Forschung des Eidgenössischen Departements des Innern65 der
 Schweizerischen Eidgenossenschaft und dem Consejo Nacional de Ciencia, Tecnología e Innovación Tecnológica (CONCYTEC) vom 28. Dezember 2006 beruhen.
 
-66
+65
 
 32
 
@@ -1527,12 +1524,12 @@ und XIV (Allgemeine Anmerkungen) unterliegt.
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 (a) nicht vertraglich geregelte Vereinbarungen oder jegliche Form von Hilfe, die
 eine Vertragspartei, einschliesslich eines Staatsunternehmens, leistet, einschliesslich Zusammenarbeitsvereinbarungen, Zuschüssen, Darlehen, Subventionen, Kapitalzuschüssen, Bürgschaften und Steueranreizen;
 (b) die Beschaffung oder den Erwerb von Zahlstellen- oder Wertpapierverwahrungsdienstleistungen, Liquidations- und Verwaltungsdienstleistungen für
-regulierte Finanzinstitutionen und von Verkaufs-, Rückzahlungs- und Vertriebsdienstleistungen für öffentliche Schuldtitel67 einschliesslich Darlehen
+regulierte Finanzinstitutionen und von Verkaufs-, Rückzahlungs- und Vertriebsdienstleistungen für öffentliche Schuldtitel66 einschliesslich Darlehen
 und Staatsanleihen, kurzfristigen Anleihen und anderen Wertschriften;
 (c) Beschaffungen, die mit internationalen Kapitalzuschüssen, Darlehen oder
 anderer Hilfe finanziert werden, wenn das anwendbaren Verfahren oder die
@@ -1542,8 +1539,7 @@ anwendbaren Bedingungen mit diesem Kapitel nicht vereinbar wären;
 Durchführung oder den gemeinsamen Betrieb eines Projekts der Vertragsparteien bestimmt sind, oder
 (ii) einem internationalen Übereinkommen, das sich auf Stationierung von
 Truppen bezieht;
-(e) öffentliche Arbeitsverträge und zugehörige Beschäftigungsmassnahmen;
-oder
+(e) öffentliche Arbeitsverträge und zugehörige Beschäftigungsmassnahmen; oder
 (f) den Erwerb oder die Miete von Land, bestehenden Gebäuden oder anderen
 Immobilien und den Rechten daran.
 3. Schätzt eine Beschaffungsstelle den Wert einer Beschaffung zur Ermittlung ein,
@@ -1559,7 +1555,7 @@ Beschaffung über deren Gesamtdauer einberechnen, wenn für eine Beschaffung Tei
 und über eine bestimmte Dauer einem oder mehreren Anbietern vergeben
 werden.
 
-67
+66
 
 34
 
@@ -1610,7 +1606,7 @@ im Zusammenhang mit einer erfassten Beschaffung;
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 (e) bedeutet «Beschaffung» das Verfahren, durch welches eine Regierung Waren oder Dienstleistungen oder eine beliebige Kombination davon zur Nutzung erlangt oder erwirbt, und zwar für staatliche Zwecke und nicht in der
 Absicht, diese kommerziell zu verkaufen oder weiterzuverkaufen oder für
@@ -1635,8 +1631,7 @@ und
 
 (k) bedeuten «technische Spezifikationen» Vergabeanforderungen, die:
 (i) die Merkmale einschliesslich Qualität, Leistung, Sicherheit und Abmessungen einer zu kaufenden Ware oder Dienstleistung oder die Produktions- oder Bereitstellungsprozesse und -verfahren festlegen, oder
-(ii) die Anforderungen an Terminologie, Symbole, Verpackung, Kennzeichnung und Beschriftung, soweit sie auf die entsprechende Ware
-oder Dienstleistung anwendbar sind, regeln.
+(ii) die Anforderungen an Terminologie, Symbole, Verpackung, Kennzeichnung und Beschriftung, soweit sie auf die entsprechende Ware oder Dienstleistung anwendbar sind, regeln.
 Art. 7.4
 
 Inländerbehandlung und Nichtdiskriminierung
@@ -1693,7 +1688,7 @@ anwendet.
 0.632.316.411
 Art. 7.8
 
-Zollbehandlung EFTA
+Zolltarife
 
 Kompensationsgeschäfte
 
@@ -1781,7 +1776,7 @@ Beschaffungsstellen, einen Anbieter aus folgenden Gründen ausschliessen:
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 (c) erhebliche oder anhaltende Mängel bei der Erfüllung einer wesentlichen Anforderung oder Verpflichtung eines oder mehrerer früherer Aufträge;
 (d) rechtskräftiges Urteil wegen eines schweren Verbrechens oder sonstiger
@@ -1865,7 +1860,7 @@ zugänglich.
 0.632.316.411
 Art. 7.15
 
-Zollbehandlung EFTA
+Zolltarife
 
 Technische Spezifikationen
 
@@ -1950,7 +1945,7 @@ anderen Vertragspartei, die die Teilnahmebedingungen für eine bestimmte Beschaf
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 3. Werden die Vergabeunterlagen bei der Veröffentlichung der Bekanntmachung
 gemäss Absatz 1 nicht öffentlich zugänglich gemacht, so sorgt die Beschaffungsstelle dafür, dass diese Unterlagen allen ausgewählten qualifizierten Anbietern gleichzeitig zur Verfügung gestellt werden.
@@ -2027,12 +2022,13 @@ Zuschlag aufgrund des günstigsten Angebots erfolgt; und
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 2. Für die Zwecke dieses Kapitels bedeutet «elektronische Versteigerung» ein
 iteratives Verfahren, bei dem Anbieter mittels elektronischer Vorrichtungen neue
 Preise und/oder für nicht preisliche, quantifizierbare Komponenten des Angebots
-neue Werte im Verhältnis zu den Evaluationskriterien oder beides vorlegen, wodurch eine Rangliste oder Neuordnung der Angebote entsteht.
+neue Werte im Verhältnis zu den Evaluationskriterien oder beides vorlegen,
+wodurch eine Rangliste oder Neuordnung der Angebote entsteht.
 Art. 7.22
 
 Verhandlungen
@@ -2113,7 +2109,7 @@ Weitergabe von Informationen
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 worden ist. Die Information enthält Informationen zu den Merkmalen und relativen
 Vorteilen des erfolgreichen Angebots.
@@ -2191,7 +2187,7 @@ Vertragsparteien keine ausgleichenden Anpassungen gewähren.
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 2. Eine Vertragspartei kann den Geltungsbereich dieses Kapitels auch anderweitig
 ändern, falls sie:
@@ -2282,7 +2278,7 @@ Rechte und Pflichten aus diesem Kapitel finden nur zwischen Peru und den EFTASta
 0.632.316.411
 Art. 8.3
 
-Zollbehandlung EFTA
+Zolltarife
 
 Zusammenarbeit
 
@@ -2370,7 +2366,7 @@ einander auf Ersuchen Informationen zu Angelegenheiten nach Absatz 1 zur Verfüg
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 4. Dieses Abkommen verpflichtet eine Vertragspartei nicht zur Weitergabe vertraulicher Informationen, welche die Durchsetzung von Rechtsvorschriften behindern,
 dem öffentlichen Interesse anderweitig entgegenstehen oder die berechtigten Geschäftsinteressen eines Wirtschaftsakteurs beeinträchtigen würden.
@@ -2450,7 +2446,7 @@ und wirkt gegebenenfalls als Koordinationsgremium.
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 11. Kapitel
 Verwaltung des Abkommens
@@ -2532,7 +2528,7 @@ das für eine bestimmte Angelegenheit verantwortliche Amt oder den verantwortlic
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 (d) bearbeiten die Abkommenskoordinatoren jede andere Angelegenheit, die
 ihnen der Gemischte Ausschuss zuweist.
@@ -2551,25 +2547,23 @@ Art. 12.2
 
 Geltungsbereich
 
-Vorbehältlich anderslautender Bestimmungen dieses Abkommens gelten die Bestimmungen dieses Kapitels für die Beilegung aller Streitigkeiten zwischen den
-Vertragsparteien in Bezug auf Auslegung oder Anwendung dieses Abkommens,
-insbesondere in dem Fall, dass eine Vertragspartei eine Massnahme einer anderen
+Vorbehältlich anderslautender Bestimmungen dieses Abkommens gelten die Bestimmungen dieses Kapitels für die Beilegung aller Streitigkeiten zwischen den Vertragsparteien in Bezug auf Auslegung oder Anwendung dieses Abkommens, insbesondere in dem Fall, dass eine Vertragspartei eine Massnahme einer anderen
 Vertragspartei als mit den Pflichten aus diesem Abkommen nicht vereinbar betrachtet.
 Art. 12.3
 
 Wahl des Forums
 
 1. Streitigkeiten in derselben Angelegenheit, die sich nach diesem Abkommen und
-dem WTO-Abkommen68 ergeben, können nach freier Wahl der beschwerdeführenden Vertragspartei im einen oder anderen Forum beigelegt werden.
+dem WTO-Abkommen67 ergeben, können nach freier Wahl der beschwerdeführenden Vertragspartei im einen oder anderen Forum beigelegt werden.
 2. Sobald die beschwerdeführende Vertragspartei die Einsetzung eines WTOSchiedsgerichts nach Artikel 6 der WTO-Vereinbarung über Regeln und Verfahren
-für die Streitbeilegung69 oder eines Schiedsgerichts nach diesem Abkommen gemäss
+für die Streitbeilegung68 oder eines Schiedsgerichts nach diesem Abkommen gemäss
 Artikel 12.6 Absatz 1 (Antrag auf ein Schiedsgericht) beantragt hat, schliesst das
 gewählte Forum bezüglich der strittigen Angelegenheit die Benutzung des anderen
 aus, sofern die Vertragsparteien nichts anderes vereinbaren.
 3. Bevor eine Vertragspartei ein Streitbeilegungsverfahren nach dem WTO-Abkommen gegen eine andere Vertragspartei anstrengt, unterrichtet sie die anderen Vertragsparteien von ihrer Absicht.
 
+67
 68
-69
 
 58
 
@@ -2601,7 +2595,7 @@ und die ersuchte Vertragspartei dies so vereinbaren.
 3. Der Antrag auf Konsultationen führt die Gründe für die Beschwerde auf, einschliesslich der Bezeichnung der fraglichen Massnahme und einer Angabe der
 gesetzlichen Grundlage für die Beschwerde.
 4. Konsultationen beginnen innert:
-(a) 30 Tagen nach Erhalt des Antrags auf Konsultationen in dringlichen Angelegenheiten70;
+(a) 30 Tagen nach Erhalt des Antrags auf Konsultationen in dringlichen Angelegenheiten69;
 (b) 45 Tagen nach Erhalt des Antrags auf Konsultationen für alle anderen Angelegenheiten; oder
 (c) derjenigen Frist, auf die sich die konsultierenden Vertragsparteien einigen.
 5. Konsultationen können persönlich durchgeführt werden oder mittels technischer
@@ -2615,7 +2609,7 @@ Funktionieren und die Anwendung dieses Abkommens berühren kann, und behandeln a
 Informationen auf die gleiche Art und Weise wie die Vertragspartei, welche die
 Informationen bereitgestellt hat.
 
-70
+69
 
 Dringliche Angelegenheiten schliessen Waren (Landwirtschaft, Fische und Industrie) und
 Dienstleistungen ein, die ihre Qualität oder ihren momentanen Zustand rasch verlieren.
@@ -2626,7 +2620,7 @@ ein, die nach Ablauf eines gewissen Zeitpunktes ihren Handelswert verlieren.
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 7. Die Konsultationen sind vertraulich und berühren die Rechte der konsultierenden
 Vertragsparteien im Rahmen weiterer Verfahren nicht.
@@ -2681,8 +2675,9 @@ Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 
 schriftlich den Namen des Schiedsrichters und der vorgeschlagenen Kandidaten für
 den Vorsitz des Schiedsgerichts, einschliesslich sachdienlicher Hintergrundinformationen.
-3. Innert zehn Tagen, nachdem die beklagte Vertragspartei den Antrag auf Einsetzung eines Schiedsgerichts erhalten hat, bemühen sich die Streitparteien, sich aus
-den von beiden Vertragsparteien vorgeschlagenen Kandidaten auf einen Vorsitzenden des Schiedsgerichts zu einigen und diesen zu ernennen.
+3.70 Innert weiteren zehn Tagen, bemühen sich die Streitparteien, sich aus den von
+beiden Vertragsparteien vorgeschlagenen Kandidaten auf einen Vorsitzenden des
+Schiedsgerichts zu einigen und diesen zu ernennen.
 4. Wenn nicht alle drei Schiedsrichter innert 30 Tagen, nachdem die beklagte Vertragspartei, den Antrag auf Einsetzung des Schiedsgerichts erhalten hat, bezeichnet
 oder ernannt worden sind, werden auf Antrag einer jeglichen Streitpartei die erforderlichen Ernennungen vom Generaldirektor der WTO vorgenommen, nachdem er
 die Streitparteien konsultiert hat. Diese Ernennung sollte innert 30 Tagen nach
@@ -2710,14 +2705,20 @@ Zuverlässigkeit und einwandfreiem Urteilsvermögen ausgewählt;
 (c) sind unabhängig von jeder Vertragspartei, sind nicht mit ihnen verbunden
 und nehmen von ihnen keine Weisungen entgegen; und
 (d) entsprechen dem nach den Musterverfahrensregeln erstellten Verhaltenskodex.
-2. Hat eine Streitpartei berechtigte Zweifel an der Vereinbarkeit eines Schiedsrichters mit dem nach den Musterverfahrensregeln erstellten Verhaltenskodex, so kann
-sie der anderen Streitpartei die Abberufung des Schiedsrichters vorschlagen. Willigt
+
+70
+
+Berichtigung gemäss Note des Königlich Norwegischen Aussenministeriums
+vom 6. Nov. 2019 (AS 2020 355).
+
 61
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
+2. Hat eine Streitpartei berechtigte Zweifel an der Vereinbarkeit eines Schiedsrichters mit dem nach den Musterverfahrensregeln erstellten Verhaltenskodex, so kann
+sie der anderen Streitpartei die Abberufung des Schiedsrichters vorschlagen. Willigt
 die andere Streitpartei nicht ein oder tritt der Schiedsrichter nicht zurück, so obliegt
 der Entscheid dem Generaldirektor der WTO.
 Art. 12.10
@@ -2759,8 +2760,6 @@ angehört zu werden und die Gelegenheit zu erhalten, schriftlich Eingaben
 und Gegendarstellungen einzureichen;
 (b) die Anhörungen vor dem Schiedsgericht sind öffentlich, sofern von den
 Schiedsparteien nicht anders vereinbart;
-(c) den Schutz von Informationen, die von einer Vertragspartei als vertraulich
-bezeichnet worden sind;
 
 62
 
@@ -2768,6 +2767,8 @@ Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 
 0.632.316.411
 
+(c) den Schutz von Informationen, die von einer Vertragspartei als vertraulich
+bezeichnet worden sind;
 (d) sofern die Streitpartien nichts anderes vereinbaren, finden die Anhörungen
 in Washington D.C. statt;
 (e) bei Vorbringung mündlicher Argumente haben die Streitparteien das Recht,
@@ -2805,15 +2806,15 @@ legt den Streitparteien innert 30 Tagen nach Vorlage des ersten Berichts den abs
 (a) die Tatsachen- und Rechtsfeststellungen sowie die Gründe, auf denen sie beruhen, einschliesslich des Entscheids darüber, ob eine Streitpartei ihren
 Pflichten nach diesem Abkommen nicht nachgekommen ist, oder jeglicher
 anderer nach dem Mandat beantragter Feststellung;
-(b) Empfehlungen zur Beilegung der Streitigkeit und zur Umsetzung des
-Schiedsspruchs;
 
 63
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
+(b) Empfehlungen zur Beilegung der Streitigkeit und zur Umsetzung des
+Schiedsspruchs;
 (c) falls beantragt, Feststellungen über die Höhe der nachteiligen Handelsauswirkungen, die der beschwerdeführenden Vertragspartei dadurch entstanden
 sind, dass die Vertragspartei, gegen die sich die Beschwerde richtete, die
 Pflichten nach dem Abkommen nicht erfüllt hat; und
@@ -2846,19 +2847,19 @@ Beschwerde zu erheben.
 5. Ein Schiedsgericht kann in jeder Phase des Verfahrens bis zur Vorlage des
 Schiedsspruchs vorschlagen, dass die Streitparteien versuchen sollen, die Streitigkeit
 gütlich beizulegen.
-Art. 12.16
-
-Umsetzung des Schiedsspruchs und Ausgleich
-
-1. Die Entscheide des Schiedsgerichts in Angelegenheiten nach Artikel 12.13 (Bericht des Schiedsgerichts) Absatz 3 Buchstaben (a) und (d) sind endgültig und für
-die Streitparteien bindend.
 
 64
 
 Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 
+Art. 12.16
+
 0.632.316.411
 
+Umsetzung des Schiedsspruchs und Ausgleich
+
+1. Die Entscheide des Schiedsgerichts in Angelegenheiten nach Artikel 12.13 (Bericht des Schiedsgerichts) Absatz 3 Buchstaben (a) und (d) sind endgültig und für
+die Streitparteien bindend.
 2. Die beklagte Vertragspartei notifiziert der anderen Vertragspartei innert 30 Tagen
 nach Bekanntmachung des Schiedsspruchs, wann und wie sie den Entscheid umsetzen wird. Die beklagte Vertragspartei setzt den Entscheid unverzüglich oder, falls
 undurchführbar, innerhalb einer angemessenen Zeitdauer um, sofern der Schiedsspruch keine Zeitdauer für die Umsetzung des Entscheids gemäss Artikel 12.13
@@ -2890,17 +2891,17 @@ sind, die das Schiedsgerichts für abkommenswidrig befunden hat.
 sollen, strebt die beschwerdeführende Vertragspartei zunächst an, Vorteile aus
 demselben oder denselben von der Massnahme berührten Sektoren auszusetzen, die
 das Schiedsgericht für mit den Pflichten aus diesem Abkommen unvereinbar befunden hat. Ist nach Auffassung der beschwerdeführenden Vertragspartei die Aussetzung von Vorteilen aus demselben Sektor oder denselben Sektoren nicht durchführbar oder nicht wirksam, so kann sie Vorteile in anderen Sektoren aussetzen.
-3. Die Aussetzung von Vorteilen ist vorübergehend und wird von der beschwerdeführenden Vertragspartei nur angewendet, bis die Massnahme, die als Verletzung
-dieses Abkommens befunden wurde, mit den Entscheiden des Schiedsgerichts in
-Übereinstimmung gebracht worden ist oder bis die Streitparteien die Streitigkeit
-anderweitig beigelegt haben.
 
 65
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
+3. Die Aussetzung von Vorteilen ist vorübergehend und wird von der beschwerdeführenden Vertragspartei nur angewendet, bis die Massnahme, die als Verletzung
+dieses Abkommens befunden wurde, mit den Entscheiden des Schiedsgerichts in
+Übereinstimmung gebracht worden ist oder bis die Streitparteien die Streitigkeit
+anderweitig beigelegt haben.
 4. Die beschwerdeführende Vertragspartei notifiziert spätestens 30 Tage vor dem
 Zeitpunkt, zu dem die Aussetzung wirksam werden soll, der beklagten Vertragspartei die Vorteile, die sie auszusetzen beabsichtigt, die Gründe für die Aussetzung
 und deren Beginn. Innert 15 Tagen nach dieser Notifikation kann die beklagte Vertragspartei dem ursprünglichen Schiedsgericht beantragen, über jede Uneinigkeit in
@@ -2932,7 +2933,14 @@ Anhänge, Appendizes und Fussnoten
 
 Die Anhänge, Appendizes und Fussnoten zu diesem Abkommen sind integraler
 Bestandteil dieses Abkommens.
+
+66
+
+Freihandelsabkommen zwischen Peru und den EFTA-Staaten
+
 Art. 13.2
+
+0.632.316.411
 
 Inkrafttreten
 
@@ -2941,12 +2949,6 @@ Inkrafttreten
 Bestimmungen der Vertragsparteien. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Depositar hinterlegt.
 2. Dieses Abkommen tritt am 1. Juni 2011 in Kraft, falls Peru und mindestens ein
 EFTA-Staat mindestens zwei Monate zuvor ihre Ratifikations-, Annahme- oder
-66
-
-Freihandelsabkommen zwischen Peru und den EFTA-Staaten
-
-0.632.316.411
-
 Genehmigungsurkunden beim Depositar hinterlegt oder ihm die vorläufige Anwendung notifiziert haben.
 3. Tritt dieses Abkommen nicht am 1. Juni 2011 in Kraft, so tritt es am ersten Tag
 des dritten Monats in Kraft, nachdem sowohl Peru als auch mindestens ein EFTAStaat ihre Ratifikations-, Annahme- oder Genehmigungsurkunden beim Depositar
@@ -2977,16 +2979,16 @@ letzten Ratifikations-, Annahme- oder Genehmigungsurkunde in Kraft, sofern die
 Vertragsparteien nichts anderes vereinbaren.
 4. Die Vertragsparteien können vereinbaren, dass eine Änderung für diejenigen
 Vertragsparteien in Kraft tritt, die ihre innerstaatlichen Bestimmungen erfüllt haben,
-falls sich Peru und mindestens ein EFTA-Staat unter diesen Vertragsparteien befinden. Eine Vertragspartei kann bei ausstehender Ratifikation, Annahme oder Genehmigung der Änderung unter Vorbehalt ihrer innerstaatlichen Bestimmungen und ab
-Notifikation des Depositars die Änderung vorläufig anwenden.
-5. Der Änderungstext sowie die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Depositar hinterlegt.
-
-67
+falls sich Peru und mindestens ein EFTA-Staat unter diesen Vertragsparteien befin67
 
 0.632.316.411
-Art. 13.4
 
-Zollbehandlung EFTA
+Zolltarife
+
+den. Eine Vertragspartei kann bei ausstehender Ratifikation, Annahme oder Genehmigung der Änderung unter Vorbehalt ihrer innerstaatlichen Bestimmungen und ab
+Notifikation des Depositars die Änderung vorläufig anwenden.
+5. Der Änderungstext sowie die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Depositar hinterlegt.
+Art. 13.4
 
 Beitritt
 
@@ -3020,7 +3022,14 @@ Kraft bleibt.
 2. Tritt Peru oder ein einzelner EFTA-Staat von dem landwirtschaftlichen Zusatzabkommen zwischen Peru und diesem EFTA-Staat zurück, so besteht Einigkeit, dass
 damit auch der Rücktritt von diesem Abkommen einhergeht. Beide Rücktritte werden zum Zeitpunkt wirksam, an dem der erste Rücktritt nach Artikel 13.5 (Rücktritt)
 Wirkung erlangt.
+
+68
+
+Freihandelsabkommen zwischen Peru und den EFTA-Staaten
+
 Art. 13.7
+
+0.632.316.411
 
 Verbindliche Texte
 
@@ -3030,13 +3039,6 @@ Texte dieses Abkommens gleichermassen gültig und verbindlich. Im Abweichungsfal
 und verbindlich:
 (a) in Englisch:
 (i) die Tabelle in Anhang II (Ausgenommene Erzeugnisse),
-
-68
-
-Freihandelsabkommen zwischen Peru und den EFTA-Staaten
-
-0.632.316.411
-
 (ii) Appendix 1 zu Anhang III (Landwirtschaftliche Verarbeitungserzeugnisse), und
 (iii) die Tabellen 1 und 2 in Anhang IV (Fische und andere Meeresprodukte).
 (b) in Spanisch:
@@ -3060,7 +3062,7 @@ wird. Der Depositar übermittelt den Vertragsparteien beglaubigte Abschriften.
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 Inhaltsverzeichnis
 Präambel
@@ -3233,8 +3235,6 @@ Art. 7.29
 Art. 7.30
 Art. 7.31
 
-Zollbehandlung EFTA
-
 Bekanntmachung von Beschaffungen
 Teilnahmebedingungen
 Registrierungssysteme und Qualifikationsverfahren
@@ -3290,6 +3290,8 @@ Art. 12.3 Wahl des Forums
 Art. 12.4 Gute Dienste, Vergleich oder Vermittlung
 72
 
+Zolltarife
+
 Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 
 Art. 12.5
@@ -3336,7 +3338,7 @@ Art. 13.8 Depositar
 
 0.632.316.411
 
-Zollbehandlung EFTA
+Zolltarife
 
 Liste der Anhänge71
 Annex I
@@ -3354,7 +3356,6 @@ Annex X
 Annex XI
 
 Annex XII
-
 71
 
 74
@@ -3404,18 +3405,18 @@ Referred to in Article 5.3 (National Treatment) and Article 5.4 (Reservations)
 regarding Reservations
 Appendix 1 to Annex XI
 Reservations by Peru
-Appendix 2 to Annex XI
 Reservations by Iceland
+Appendix 2 to Annex XI
 Appendix 3 to Annex XI
 Reservations by Liechtenstein
 Appendix 4 to Annex XI
 Reservations by Norway
-Appendix 5 to Annex XI
 Reservations by Switzerland
+Appendix 5 to Annex XI
 Referred to in Paragraph 5 of Article 6.18 regarding Contact Points for Scientific Collaboration
 
-Die Anhänge und die Protokolle sind nur in englischer Originalsprache verfügbar und
-können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse:
+Die Anhänge, Protokolle und Beschlüsse des Gemischten Ausschusses sind weder in der
+AS noch in der SR veröffentlicht (AS 2020 829). Sie können in englischer Originalsprache beim Bundesamt für Bauten und Logistik, Vertrieb Publikationen, 3003 Bern bezogen werden und ist auf der Internet-Seite des EFTA-Sekretariates:
 www.efta.int/free-trade/free-trade-agreements/peru/
 
 Freihandelsabkommen zwischen Peru und den EFTA-Staaten
@@ -3423,6 +3424,9 @@ Freihandelsabkommen zwischen Peru und den EFTA-Staaten
 Annex XIII
 
 Annex XIV
+
+No 1-13
+No 2-13
 
 0.632.316.411
 
@@ -3446,10 +3450,14 @@ Appendix 2 to Annex XIV Means of Publication
 Appendix 3 to Annex XIV Time Limits
 Appendix 4 to Annex XIV Value of Thresholds
 
+Joint Committee Decisions
+Rules of Procedure
+Amendments to Appendix 2 to Annex V
+
 75
 
 0.632.316.411
 
 76
 
-Zollbehandlung EFTA
+Zolltarife
