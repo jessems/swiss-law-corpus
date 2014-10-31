@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.111"
 title: "Personal - und Besoldungsverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83032/de"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/83034/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16814"
 format: "pdf-layout"
 ---
@@ -221,13 +221,15 @@ Der Regierungsrat erteilt Weisung über die Arbeitszeitkontrolle.
 
 <sup>3</sup> Dauert die Arbeitsverhinderung länger als 30 Tage, kann das Personalamt eine vertrauensärztliche Untersuchung verlangen.
 
-###### § 21 b) Lohnfortzahlung
+###### § 21[^3] b) Lohnfortzahlung
 
 <sup>1</sup> Im unbefristeten Arbeitsverhältnis besteht während der Dauer und im Umfang der Arbeitsunfähigkeit Anspruch auf Lohnfortzahlung während höchstens zwei Jahren. Die Lohnfortzahlung umfasst während des ersten Jahres der Arbeitsverhinderung 100 % und während des zweiten Jahres 80 % der Besoldung.
 
-<sup>2</sup> Im befristeten Arbeitsverhältnis besteht während der Dauer und im Umfang der Arbeitsunfähigkeit Anspruch auf Lohnfortzahlung während höchstens eines Viertels der vertraglichen Dauer des Arbeitsverhältnisses, längstens jedoch bis zum Ende des befristeten Arbeitsvertrages. Die Lohnfortzahlung umfasst 100 % der Besoldung.
+<sup>2</sup> Ist die Arbeitsunfähigkeit längerfristig oder dauernd und wird das unbefristete Arbeitsverhältnis durch die Anstellungsbehörde gekündigt oder einvernehmlich aufgelöst, besteht der restliche Lohnfortzahlungsanspruch über das Ende des Arbeitsverhältnisses hinaus.
 
-<sup>3</sup> Bei Eintritt der Arbeitsunfähigkeit während der Probezeit besteht ein Anspruch auf Lohnfortzahlung während höchstens der Dauer der Probezeit. Die Lohnfortzahlung umfasst 100 % der Besoldung.
+<sup>3</sup> Im befristeten Arbeitsverhältnis besteht während der Dauer und im Umfang der Arbeitsunfähigkeit Anspruch auf Lohnfortzahlung während höchstens eines Viertels der vertraglichen Dauer des Arbeitsverhältnisses, längstens jedoch bis zum Ende des befristeten Arbeitsvertrages. Die Lohnfortzahlung umfasst 100 % der Besoldung.
+
+<sup>4</sup> Bei Eintritt der Arbeitsunfähigkeit während der Probezeit besteht ein Anspruch auf Lohnfortzahlung während höchstens der Dauer der Probezeit. Die Lohnfortzahlung umfasst 100 % der Besoldung.
 
 ###### § 22 c) Teil- und volle Arbeitsleistungen
 
@@ -243,9 +245,9 @@ Der Regierungsrat erteilt Weisung über die Arbeitszeitkontrolle.
 
 <sup>2</sup> Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet, kann der Regierungsrat den Anspruch kürzen.
 
-###### § 24[^3] e) Unfallversicherung
+###### § 24[^4] e) Unfallversicherung
 
-<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter werden nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG)[^4] gegen Berufs- und Nichtberufsunfälle und gegen Berufskrankheiten versichert.
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter werden nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG)[^5] gegen Berufs- und Nichtberufsunfälle und gegen Berufskrankheiten versichert.
 
 <sup>2</sup> Die Prämien gehen zulasten des Kantons. Die Prämien für die Versicherung von Nichtberufsunfällen können auf die Mitarbeiterinnen und Mitarbeiter überwälzt werden.
 
@@ -323,7 +325,7 @@ Ferientage können nachbezogen werden, soweit Krankheits- oder Unfalltage währe
 
 <sup>4</sup> In besonderen Fällen, namentlich bei Naturereignissen, kann der Regierungsrat einem bestimmten Personenkreis für die erforderliche Dauer einen Kurzurlaub bewilligen.
 
-###### § 33[^5] Dienstabwesenheit – a) Begriffe
+###### § 33[^6] Dienstabwesenheit – a) Begriffe
 
 Als Dienstabwesenheit werden anerkannt:
 
@@ -403,7 +405,7 @@ Als Dienstabwesenheit werden anerkannt:
 
 <sup>3</sup> Der Regierungsrat erlässt Richtlinien über die Kostenbeteiligung.
 
-###### § 43[^6] d) Weiterbildungsvereinbarung
+###### § 43[^7] d) Weiterbildungsvereinbarung
 
 <sup>1</sup> Beträgt die Kostenbeteiligung des Kantons mehr als Fr. 5 000.--, hat die oder der Vorgesetzte mit der Mitarbeiterin oder dem Mitarbeiter eine Weiterbildungsvereinbarung abzuschliessen. Darin sind namentlich der Umfang und die Art und Weise der Unterstützung, die Verpflichtungsdauer sowie die Rückzahlungspflicht bei Nichteinhaltung der Vereinbarung zu regeln.
 
@@ -510,7 +512,7 @@ Die Mitarbeiterbeurteilung dient dazu,
 - a) Unterhalt durch Pflege und Erziehung für mindestens ein Kind;
 - b) Unterhaltsbeiträge an mindestens ein Kind.
 
-<sup>2</sup> Der Anspruch, der den Unterhalt eines Kindes voraussetzt, stimmt mit dem Gesetz über die Familienzulagen[^7] überein. Der Anspruch, der Unterhaltsbeiträge voraussetzt, entsteht nur, wenn diese insgesamt mindestens Fr. 6000.-- pro Kalenderjahr betragen.
+<sup>2</sup> Der Anspruch, der den Unterhalt eines Kindes voraussetzt, stimmt mit dem Gesetz über die Familienzulagen[^8] überein. Der Anspruch, der Unterhaltsbeiträge voraussetzt, entsteht nur, wenn diese insgesamt mindestens Fr. 6000.-- pro Kalenderjahr betragen.
 
 ###### § 55 b) Höhe
 
@@ -621,9 +623,9 @@ Trägt der Vorschlag eines Mitarbeiters oder einer Mitarbeiterin zu einer wesent
 
 Wenn sich Mitarbeiterinnen und Mitarbeiter aus dienstlichen Gründen ausserhalb ihres Arbeitsortes aufhalten müssen und sich nicht am gewohnten Ort verpflegen können, werden ihnen folgende Auslagen ersetzt:
 
-| a) | Aussendienst je Halbtag | Fr. 5.-- |
-|---|---|---|
-| b) | Hauptmahlzeit | Fr. 25.--. |
+| a) Aussendienst je Halbtag | Fr. 5.-- |
+|---|---|
+| b) Hauptmahlzeit | Fr. 25.--. |
 
 ###### § 72 Auswärtige Übernachtung
 
@@ -644,7 +646,8 @@ Wenn Mitarbeiterinnen und Mitarbeiter an einen Dienstort oder in eine Dienstwohn
 Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf eine angemessene Kleiderentschädigung, wenn sie
 
 - a) Dienstkleider tragen müssen, die nicht vom Kanton bezahlt werden;
-- b) Zivilkleider tragen und diese wegen der besonderen Arbeit ausserordentlich stark abgenutzt oder verschmutzt werden.
+
+### b) Zivilkleider tragen und diese wegen der besonderen Arbeit ausserordentlich stark abgenutzt oder verschmutzt werden.
 
 ###### § 76 Büroentschädigung
 
@@ -656,19 +659,23 @@ Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf eine angemessene Kleider
 
 ###### § 77 Übergangsbestimmung zur Änderung vom 3. Dezember 1991
 
-Die bis zum 31. Dezember 1991 anrechenbaren Dienstjahre werden nach demjenigen Recht berechnet, welches bis zum Inkrafttreten der Vollzugsverordnung zur Personal- und Besoldungsverordnung vom 3. Dezember 1991[^8] Geltung hatte. Seither gelten als Dienstjahre zwölf Monate öffentlich-rechtlichen Dienstes beim Kanton.
+Die bis zum 31. Dezember 1991 anrechenbaren Dienstjahre werden nach demjenigen Recht berechnet, welches bis zum Inkrafttreten der Vollzugsverordnung zur Personal- und Besoldungsverordnung vom 3. Dezember 1991[^9] Geltung hatte. Seither gelten als Dienstjahre zwölf Monate öffentlich-rechtlichen Dienstes beim Kanton.
 
-###### § 77a[^9] Übergangsbestimmung zur Änderung vom 10. Dezember 2013
+###### § 77a[^10] Übergangsbestimmung zur Änderung vom 10. Dezember 2013
 
 Bis zum 31. Dezember 2017 bedarf jede Weiterbildungsvereinbarung nach § 43 Abs. 4, welche eine Kostenbeteiligung des Kantons von mehr als Fr. 15 000.-- vorsieht, der Genehmigung durch den Regierungsrat.
 
+###### § 77b[^11] Übergangsbestimmung zur Änderung vom 21. Oktober 2014
+
+Die Änderung vom 21. Oktober 2014 betreffend Lohnfortzahlungsanspruch bei längerfristiger oder dauernder Arbeitsunfähigkeit ist auf diejenigen Arbeitsverhältnisse, die zum Zeitpunkt des Inkrafttretens der Änderung noch nicht beendet sind, anwendbar. Der Beginn der Arbeitsunfähigkeit ist unerheblich.
+
 ###### § 78 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zur Personal- und Besoldungsverordnung vom 3. Dezember 1991[^10] aufgehoben.
+Mit Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zur Personal- und Besoldungsverordnung vom 3. Dezember 1991[^12] aufgehoben.
 
 ###### § 79 Änderung bisherigen Rechts
 
-- a) Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen vom 4. Juli 2000:[^11]
+- a) Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen vom 4. Juli 2000:[^13]
 
 | § 4 | Stellenplan |
 |---|---|
@@ -679,29 +686,29 @@ Abs. 2 wird aufgehoben.
 
 ###### § 5 Anstellungsbehörde
 
-<sup>1</sup> In den Berufsfachschulen richtet sich die Zuständigkeit zur Anstellung nach der Verordnung über Berufsbildung, Berufsberatung und Weiterbildung.[^12]
+<sup>1</sup> In den Berufsfachschulen richtet sich die Zuständigkeit zur Anstellung nach der Verordnung über Berufsbildung, Berufsberatung und Weiterbildung.[^14]
 
 <sup>2</sup> In den Mittelschulen stellt der Regierungsrat den Rektor an. Die übrigen Mitglieder der Schulleitung bestimmt der Regierungsrat auf Vorschlag des Rektors. Der Rektor stellt die Lehrpersonen und die übrigen Mitarbeitenden im Rahmen der kantonalen Vorschriften an.
 
-- b) Reglement über die kantonalen Spezialdienste der Volksschule vom 14. Juni 2006:[^13]
+- b) Reglement über die kantonalen Spezialdienste der Volksschule vom 14. Juni 2006:[^15]
 
 § 10 Abs. 2
 
 <sup>2</sup> Anstellungsbehörde ist bis 30. Juni 2008 das Amt für Schuldienste, danach das Amt für Volksschulen und Sport.
 
-- c) Verordnung über die Gebühren und Entschädigungen für die amtliche Fleischkontrolle vom 16. Dezember 1997:[^14]
+- c) Verordnung über die Gebühren und Entschädigungen für die amtliche Fleischkontrolle vom 16. Dezember 1997:[^16]
 
 § 5 Nebenamtliche Fleischkontrolleure werden mit 120 Franken je Arbeitsstunde entlöhnt. Für die Benützung des Privatfahrzeuges erhalten sie 75 Rappen pro Kilometer.
 
 ###### § 80 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2008 in Kraft.[^15]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2008 in Kraft.[^17]
 
 <sup>2</sup> Sie wird zusammen mit dem Einreihungsplan im Anhang im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 # Anhang: Einreihung der Funktionen zu den Lohnklassen und Funktionskategorien
 
-Kaderlohnsystem[^16]
+Kaderlohnsystem[^18]
 
 | Kader- Allgemeine Verwaltung | Technik und Handwerk | Bildung und Soziales | Gerichte, Justiz und |
 |---|---|---|---|
@@ -721,7 +728,7 @@ Kaderlohnsystem[^16]
 | K02 Führungskraft III | Führungskraft III |  | Führungskraft III |
 | K01 Führungskraft III | Führungskraft III |  | Führungskraft III |
 
-Allgemeines Lohnsystem[^17]
+Allgemeines Lohnsystem[^19]
 
 | Lohn- Allgemeine Verwaltung | Technik und Handwerk | Bildung und Soziales | Gerichte, Justiz und |
 |---|---|---|---|
@@ -773,25 +780,23 @@ Allgemeines Lohnsystem[^17]
 | Einschätzer II | Laborant I | Sozialarbeiter |  |
 | Rechnungsführer II | Meister Spezialhandwerker Strassenmeister Revierförster Küchenchef | Wissenschaftlicher Mitarbeiter II |  |
 | 14 Ressortleiter | Ressortleiter | Sozialarbeiter | Gruppenleiter |
-| Sachbearbeiter III | Techn. Sachbearbeiter III Gesundheitsschwester |  | Polizei-Sachbearbeiter II |
-| Einschätzer II | Laborant I | Wissenschaftlicher |  |
+| Sachbearbeiter III | Techn. Sachbearbeiter III Gesundheitsschwester |  | Polizei-Sachbearbeiter |
+| Einschätzer II | Laborant I | Wissenschaftlicher | II |
 | Rechnungsführer II | Spezialhandwerker Revierförster Küchenchef | Mitarbeiter II |  |
 | 13 Gruppenleiter | Gruppenleiter | Sozialarbeiter | Gruppenleiter |
-| Sachbearbeiter III | Techn. Sachbearbeiter III Gesundheitsschwester |  | Polizei-Sachbearbeiter II |
-| Einschätzer II | Laborant I | Wissenschaftlicher |  |
+| Sachbearbeiter III | Techn. Sachbearbeiter III Gesundheitsschwester |  | Polizei-Sachbearbeiter |
+| Einschätzer II | Laborant I | Wissenschaftlicher | II |
 | Rechnungsführer II | Spezialhandwerker Küchenchef | Mitarbeiter II |  |
 | 12 Gruppenleiter | Gruppenleiter | Wissenschaftlicher | Gruppenleiter |
-| Sachbearbeiter III | Techn. Sachbearbeiter III Mitarbeiter III |  | Polizei-Sachbearbeiter II |
-| Einschätzungs-Assistent | Laborant II |  |  |
+| Sachbearbeiter III | Techn. Sachbearbeiter III Mitarbeiter III |  | Polizei-Sachbearbeiter |
+| Einschätzungs-Assistent | Laborant II |  | II |
 | Rechnungsführer- | Handwerker |  |  |
-| Assistent | Strassenunterhalts-Vorarbeiter Forstwart Küchenchef Hauswirtschaftl. Betriebsleiter |  |  |
-
-Haus-/Anlagewart
+| Assistent | Strassenunterhalts-Vorarbeiter Forstwart Küchenchef Hauswirtschaftl. Betriebsleiter Haus-/Anlagewart |  |  |
 
 | 11 Gruppenleiter | Gruppenleiter | Wissenschaftlicher | Gruppenleiter |
 |---|---|---|---|
-| Verwaltungsangestellter | Techn. Angestellter | Mitarbeiter III | Polizei-Sachbearbeiter II |
-| Einschätzungs-Assistent | Laborant II |  |  |
+| Verwaltungsangestellter | Techn. Angestellter | Mitarbeiter III | Polizei-Sachbearbeiter |
+| Einschätzungs-Assistent | Laborant II |  | II |
 | Rechnungsführer- | Handwerker |  |  |
 | Assistent | Strassenunterhalts-Vorarbeiter Strassenunterhalts-Angestellter Forstwart Hauswirtschaftl. Betriebsleiter Haus-/Anlagewart |  |  |
 
@@ -833,20 +838,22 @@ Angestellter Equipenchef Hauswirtschaftl. Angestellter
 | 1 Bürohilfe | Techn. Gehilfe Betriebsgehilfe Baugehilfe Forst-/Landwirtschaftl. Gehilfe Hauswirtschaftl. Gehilfe |
 |---|---|
 
-[^1]: GS 21-155 mit Änderungen vom 19. Februar 2008 (GS 22-1), vom 26. Mai 2010 (GS 22-104), vom 22. August 2012 (Personalreglement der Pädagogischen Hochschule Schwyz, GS 23-53a), vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69d), vom 29. Oktober 2013 (RRB Entlastungsprogramm 2014-2017, GS 23-90b), vom 10. Dezember 2013 (GS 23-93) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 21-155 mit Änderungen vom 19. Februar 2008 (GS 22-1), vom 26. Mai 2010 (GS 22-104), vom 22. August 2012 (Personalreglement der Pädagogischen Hochschule Schwyz, GS 23-53a), vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69d), vom 29. Oktober 2013 (RRB Entlastungsprogramm 2014-2017, GS 23-90b), vom 10. Dezember 2013 (GS 23-93), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 21. Oktober 2014 (GS 24-17a).
 [^2]: SRSZ 145.110.
-[^3]: Abs. 2 in der Fassung vom 10. Dezember 2013.
-[^4]: SR 832.20.
-[^5]: Bst. g in der Fassung vom 26. März 2013.
-[^6]: Abs. 4 in der Fassung vom 29. Oktober 2013.
-[^7]: SRSZ 370.100.
-[^8]: GS 19-624.
-[^9]: Neu eingefügt am 10. Dezember 2013.
-[^10]: GS 18-175.
-[^11]: SRSZ 145.112; GS 19-624.
-[^12]: SRSZ 622.110.
-[^13]: SRSZ 614.211; GS 21-76.
-[^14]: SRSZ 582.312; GS 19-270.
-[^15]: Abl 2007 2387; Änderungen vom 19. Februar 2008 am 1. Januar 2008, vom 26. Mai 2010 am 1. Januar 2011 (Abl 2010 1222), vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812), vom 22. August 2012 am 1. August 2013 (Abl 2012 2123), vom 29. Oktober 2013 am 1. Januar 2014 (Abl 2013 2563), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2853) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
-[^16]: Fassung vom 26. März 2013.
-[^17]: Fassung vom 26. März 2013.
+[^3]: Abs. 2 neu eingefügt am 21. Oktober 2014, Abs. 2 und 3 werden zu Abs. 3 und 4.
+[^4]: Abs. 2 in der Fassung vom 10. Dezember 2013.
+[^5]: SR 832.20.
+[^6]: Bst. g in der Fassung vom 26. März 2013.
+[^7]: Abs. 4 in der Fassung vom 29. Oktober 2013.
+[^8]: SRSZ 370.100.
+[^9]: GS 19-624.
+[^10]: Neu eingefügt am 10. Dezember 2013.
+[^11]: Neu eingefügt am 21. Oktober 2014.
+[^12]: GS 18-175.
+[^13]: SRSZ 145.112; GS 19-624.
+[^14]: SRSZ 622.110.
+[^15]: SRSZ 614.211; GS 21-76.
+[^16]: SRSZ 582.312; GS 19-270.
+[^17]: Abl 2007 2387; Änderungen vom 19. Februar 2008 am 1. Januar 2008, vom 26. Mai 2010 am 1. Januar 2011 (Abl 2010 1222), vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812), vom 22. August 2012 am 1. August 2013 (Abl 2012 2123), vom 29. Oktober 2013 am 1. Januar 2014 (Abl 2013 2563), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2853), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 21. Oktober 2014 am 1. November 2014 (Abl 2014 2393) in Kraft getreten.
+[^18]: Fassung vom 26. März 2013.
+[^19]: Fassung vom 26. März 2013.
