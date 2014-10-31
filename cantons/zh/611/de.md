@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2013-05-06"
-source: "https://zh.odat.ch/cc/611-081.html"
+version: "2014-11-01"
+source: "https://zh.odat.ch/cc/611-087.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -544,15 +544,17 @@ Die Direktionen und die Staatskanzlei sind insbesondere verantwortlich für:
 
 <sup>2</sup> Die Grundstücke des Strassenfonds werden von der für diesen verantwortlichen Direktion verwaltet, die übrigen Grundstücke des Finanzvermögens durch die für die Grundstücke des Verwaltungsvermögens zuständige Direktion.[^8]
 
-# F. Schlussbestimmungen
+# F. Lotteriefonds und Sportfonds[^9]
 
-###### § 61[^3] Lotteriefonds
+###### § 61[^9] Lotteriefonds
 
-<sup>1</sup> Der Kanton führt einen Fonds für wohltätige und gemeinnützige Zwecke.
+<sup>1</sup> Der Kanton führt einen Lotteriefonds.
 
 <sup>2</sup> Der Fonds wird aus Erträgen der Genossenschaft Interkantonale Landeslotterie gespiesen.
 
-<sup>3</sup> Der Regierungsrat entscheidet über Ausgaben bis 500 000 Franken pro Vorhaben und insgesamt bis 10 Millionen Franken pro Jahr.
+<sup>3</sup> Der Regierungsrat entscheidet über Ausgaben bis 500 000 Franken pro Vorhaben und insgesamt bis 20 Millionen Franken pro Jahr.
+
+<sup>4</sup> Der Kantonsrat entscheidet über Ausgaben von mehr als 500 000 Franken pro Vorhaben abschliessend.
 
 ###### § 62[^3] Sportfonds
 
@@ -561,6 +563,8 @@ Die Direktionen und die Staatskanzlei sind insbesondere verantwortlich für:
 <sup>2</sup> Der Fonds wird aus Gewinnanteilen der Sport-Toto-Gesellschaft sowie 21 Prozent des Ertragsanteils der Genossenschaft Interkantonale Landeslotterie gespiesen.
 
 <sup>3</sup> Die Mittel werden vom Regierungsrat für die Förderung des Jugend-, Breiten- und Amateursports verwendet.
+
+# G. Schlussbestimmungen[^10]
 
 ###### § 63[^3] Aufhebung bisherigen Rechts
 
@@ -574,12 +578,12 @@ Das bisherige Recht wird gemäss Anhang geändert.
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. [^3] Das Gemeindegesetz von 6. Juni 1926[^9]: . . .[^10]
-- b. [^3] Das Staatsbeitragsgesetz vom 1. April 1990[^11]: . . .[^10]
-- c. [^12] Das Kantonsratsgesetz vom 5. April 1981[^13]: . . .[^10]
-- d. [^3] Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^14]: . . .[^10]
-- e. [^3] Das Gerichtsverfassungsgesetz vom 13. Juni 1976[^15]: . . .[^10]
-- f. [^3] Das Finanzkontrollgesetz vom 30. Oktober 2000[^16]: . . .[^10]
+- a. [^3] Das Gemeindegesetz von 6. Juni 1926[^11]: . . .[^12]
+- b. [^3] Das Staatsbeitragsgesetz vom 1. April 1990[^13]: . . .[^12]
+- c. [^14] Das Kantonsratsgesetz vom 5. April 1981[^15]: . . .[^12]
+- d. [^3] Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^16]: . . .[^12]
+- e. [^3] Das Gerichtsverfassungsgesetz vom 13. Juni 1976[^17]: . . .[^12]
+- f. [^3] Das Finanzkontrollgesetz vom 30. Oktober 2000[^18]: . . .[^12]
 
 # Übergangsbestimmungen zum Inkraftsetzungsbeschluss vom 12. März 2008
 
@@ -595,6 +599,12 @@ Die mit dem CRG, der Rechnungslegungsverordnung vom 29. August 2007 und der Fina
 
 Bis zur Verselbstständigung der Versicherungskasse für das Staatspersonal (BVK) ist die für die Finanzen zuständige Direktion verantwortlich für die Verwaltung der BVK-Grundstücke des Finanzvermögens.
 
+# Übergangsbestimmung zur Änderung vom 5. Mai 2014
+
+(OS 69, 372)
+
+Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten der Änderung vom 5. Mai 2014, gilt die bisherige Zuständigkeitsordnung.
+
 [^1]: OS 62, 354.
 [^2]: ABl 2004, 89.
 [^3]: Inkrafttreten: 1. April 2008 (OS 63, 134).
@@ -603,11 +613,13 @@ Bis zur Verselbstständigung der Versicherungskasse für das Staatspersonal (BVK
 [^6]: Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
 [^7]: Fassung gemäss G vom 31. Oktober 2011 (OS 67, 136; ABl 2010, 2079). In Kraft seit 1. Mai 2012.
 [^8]: Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
-[^9]: LS 131.1.
-[^10]: Text siehe OS 62, 354.
-[^11]: LS 132.2.
-[^12]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420). Vollständig in Kraft gesetzt auf 1. April 2008 (OS 63, 134).
-[^13]: LS 171.1.
-[^14]: LS 175.2.
-[^15]: LS 211.1.
-[^16]: LS 614.
+[^9]: Fassung gemäss G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
+[^10]: Eingefügt durch G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
+[^11]: LS 131.1.
+[^12]: Text siehe OS 62, 354.
+[^13]: LS 132.2.
+[^14]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420). Vollständig in Kraft gesetzt auf 1. April 2008 (OS 63, 134).
+[^15]: LS 171.1.
+[^16]: LS 175.2.
+[^17]: LS 211.1.
+[^18]: LS 614.
