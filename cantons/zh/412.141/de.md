@@ -3,63 +3,63 @@ jurisdiction: "ZH"
 number: "412.141"
 title: "Verordnung über den Lehrmittelverlag"
 lang: "de"
-version: "1998-09-01"
-source: "https://www.lexfind.ch/tolv/120761/de"
+version: "2014-11-01"
+source: "https://zh.odat.ch/cc/412.141-087.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21856"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
 Verordnung über den Lehrmittelverlag
 
-412.141
+(vom 19. August 1998)[^1]
 
-Verordnung über den Lehrmittelverlag
-(vom 19. August 1998)1
 Der Regierungsrat beschliesst:
-§ 1. Der Lehrmittelverlag ist der Bildungsdirektion unterstellt. Unterstellung
-Er erfüllt seine Aufgaben nach unternehmerischen Grundsätzen.
-§ 2. Der Lehrmittelverlag produziert, erwirbt und vertreibt im Kernleistung
-Auftrag der kantonalen Lehrmittelkommission Lehrmittel sowie Unterrichtshilfen für die Zürcher Volksschule mit dem Ziel der finanziellen Entlastung des Kantons und der Schulgemeinden.
-Die Bildungsdirektion kann dem Lehrmittelverlag Leistungen abgelten, damit er vereinbarte Produkte preiswerter abgeben kann.
-§ 3. Wenn es die Erfüllung der Kernleistung erlaubt, kann der Weitere
-Lehrmittelverlag Lehrmittel sowie Unterrichtshilfen für weitere Be- Leistungen
-reiche des Bildungswesens entwickeln, produzieren, erwerben und
-vertreiben. Die Bildungsdirektion kann dem Lehrmittelverlag weitere
-Aufgaben übertragen.
-Der Lehrmittelverlag kann von der kantonalen Verwaltung und
-von Dritten gegen Entgelt Aufträge für Entwicklung, Produktion und
-Vertrieb von Print- und elektronischen Medien sowie andere Spezialaufträge übernehmen.
-§ 4. Beiträge Dritter dürfen auf den Inhalt der Zürcher Lehrmit- Beiträge Dritter
-tel keinen Einfluss haben und die Unabhängigkeit des Lehrmittelverlages nicht beeinträchtigen.
-§ 5. Der Lehrmittelverlag vergibt in der Regel die Produktion an Produktion
-Dritte.
-§ 6. Die Bildungsdirektion erlässt ein Unternehmensleitbild.
 
-Leitbild
+###### § 1 Unterstellung
 
-§ 7. Der Lehrmittelverlag arbeitet mit den kantonalen sowie mit Zusammeninterkantonalen und internationalen Institutionen des Bildungswesens arbeit
-zusammen. Im Rahmen dieser Zusammenarbeit kann er sich an Lehrmittel- und Medienprojekten beteiligen.
-§ 8. Der Lehrmittelverlag wird von einer Direktorin oder einem Leitung
-Direktor geleitet.
-§ 9. Der Lehrmittelverlag führt eine eigene Finanzbuchhaltung Rechnungsund Kostenrechnung entsprechend der Verordnung über das Global- legung
-budget.
-1.10.98 - 22
+Der Lehrmittelverlag ist der Bildungsdirektion unterstellt. Er erfüllt seine Aufgaben nach unternehmerischen Grundsätzen.
 
-1
+###### § 2 Kernleistung
 
-412.141
-Inkrafttreten
+<sup>1</sup> Der Lehrmittelverlag produziert, erwirbt und vertreibt Lehrmittel sowie Unterrichtshilfen für die Zürcher Volksschule mit dem Ziel der finanziellen Entlastung des Kantons und der Schulgemeinden.[^2]
 
-Verordnung über den Lehrmittelverlag
+<sup>2</sup> Die Bildungsdirektion kann dem Lehrmittelverlag Leistungen abgelten, damit er vereinbarte Produkte preiswerter abgeben kann.
 
-§ 10. Diese Verordnung tritt am 1. September 1998 in Kraft.
-Das Reglement über das Lehrmittelwesen und den Lehrmittelverlag
-vom 9. März 1977 wird auf diesen Zeitpunkt wie folgt geändert: . . .2
+###### § 3 Weitere Leistungen
 
-1
-2
+<sup>1</sup> Wenn es die Erfüllung der Kernleistung erlaubt, kann der Lehrmittelverlag Lehrmittel sowie Unterrichtshilfen für weitere Bereiche des Bildungswesens entwickeln, produzieren, erwerben und vertreiben. Die Bildungsdirektion kann dem Lehrmittelverlag weitere Aufgaben übertragen.
 
-2
+<sup>2</sup> Der Lehrmittelverlag kann von der kantonalen Verwaltung und von Dritten gegen Entgelt Aufträge für Entwicklung, Produktion und Vertrieb von Print- und elektronischen Medien sowie andere Spezialaufträge übernehmen.
 
-OS 54, 670.
-Text siehe OS 54, 670.
+###### § 4 Beiträge Dritter
+
+Beiträge Dritter dürfen auf den Inhalt der Zürcher Lehrmittel keinen Einfluss haben und die Unabhängigkeit des Lehrmittelverlages nicht beeinträchtigen.
+
+###### § 5 Produktion
+
+Der Lehrmittelverlag vergibt in der Regel die Produktion an Dritte.
+
+###### § 6 Leitbild
+
+Die Bildungsdirektion erlässt ein Unternehmensleitbild.
+
+###### § 7 Zusammenarbeit
+
+Der Lehrmittelverlag arbeitet mit den kantonalen sowie mit interkantonalen und internationalen Institutionen des Bildungswesens zusammen. Im Rahmen dieser Zusammenarbeit kann er sich an Lehrmittel- und Medienprojekten beteiligen.
+
+###### § 8 Leitung
+
+Der Lehrmittelverlag wird von einer Direktorin oder einem Direktor geleitet.
+
+###### § 9 Rechnungslegung
+
+Der Lehrmittelverlag führt eine eigene Finanzbuchhaltung und Kostenrechnung entsprechend der Verordnung über das Globalbudget.
+
+###### § 10 Inkrafttreten
+
+Diese Verordnung tritt am 1. September 1998 in Kraft. Das Reglement über das Lehrmittelwesen und den Lehrmittelverlag vom 9. März 1977 wird auf diesen Zeitpunkt wie folgt geändert: . . .[^3]
+
+[^1]: OS 54, 670.
+[^2]: Fassung gemäss RRB vom 20. August 2014 (OS 69, 371; ABl 2014-08-29). In Kraft seit 1. November 2014.
+[^3]: Text siehe OS 54, 670.
