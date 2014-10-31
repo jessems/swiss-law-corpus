@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "421.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/65719/de"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/65720/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12729"
 format: "pdf"
 ---
 
-421.1 Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz
-(Zivilschutzgesetz)
+421.1 Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz (Zivilschutzgesetz, kZSG
+14 )
 vom 22. Oktober 2003 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 4. Oktober 2002 über den
@@ -51,13 +51,13 @@ Zusammenarbeit im Bevölkerungsschutz
 und Massnahmen des Bundes und der Kantone zur Zusammenarbeit mit den Partnerorganisationen des
 Bevölkerungsschutzes gemäss Art. 3 BZG sowie die Massnahmen der Gemeinden zur Schadenbegrenzung und bewältigung.
 2 Die Zusammenarbeit der kantonalen und kommunalen Behörden und Instanzen bei Katastrophen richtet sich nach
-Art. 12–19 des Gesetzes über das Polizeiwesen (Polizeigesetz) 3 .
+Art. 12–19 des Gesetzes über den Katastropheneinsatz (Katastropheneinsatzgesetz, KatEG) 15 . 14
 3 Die nachbarliche und regionale Katastrophenhilfe sowie die Sicherstellung der öffentlichen Dienste in Zeiten des
 Notstandes richtet sich nach dem Gesetz für den Fall von Katastrophen und kriegerischen Ereignissen
 (Notstandsgesetz) 4 .
 4 Der Schutz von Kulturgütern bei bewaffneten Konflikten richtet sich nach dem Einführungsgesetz zur
-
 Bundesgesetzgebung über den Schutz von Kulturgütern bei bewaffneten Konflikten 5 .
+
 II.
 
 ORGANISATION
@@ -74,8 +74,8 @@ Art. 4
 Direktion
 
 1 Die zuständige Direktion vollzieht die Zivilschutzgesetzgebung.
-2 Sie ist insbesondere für die Wahl der Ressortchefinnen und –chefs des Stabes und die Wahl der
-Kompaniekommandantinnen und –kommandanten sowie deren Stellvertretung zuständig.
+2 Sie ist insbesondere für die Wahl der Ressortchefinnen und -chefs des Stabes und die Wahl der
+Kompaniekommandantinnen und -kommandanten sowie deren Stellvertretung zuständig.
 
 Art. 5
 
@@ -193,11 +193,11 @@ Art. 15
 
 2. Bewilligungsverfahren
 
-1 Das zuständige Amt verfügt gestützt auf Art. 48 BZG vor der Erteilung der Baubewilligung über die Pflicht zur
-Erstellung von Schutzräumen oder die Leistung von Ersatzbeiträgen.
-2 Es nimmt zuhanden des Gemeinderates verbindlich Stellung zu Baugesuchen, sofern Schutzräume erstellt werden
-müssen; es ist ermächtigt, in Baubewilligungsverfahren Einsprachen und Beschwerden gemäss Art. 238 des
-Baugesetzes 6 zu erheben.
+1 Das Amt verfügt gestützt auf Art. 48 BZG 2 vor der Erteilung der Baubewilligung über die Pflicht zur Erstellung von
+
+Schutzräumen oder die Leistung von Ersatzbeiträgen.
+2 Es nimmt verbindlich Stellung zu Baugesuchen, sofern Schutzräume erstellt werden müssen.
+3 Das Amt ist ermächtigt, in Baubewilligungsverfahren Einwendungen und Verwaltungsbeschwerden zu erheben.
 
 Art. 16
 
@@ -367,22 +367,22 @@ Art. 30
 
 Das Gesetz vom 28. April 1974 für den Fall von Katastrophen und kriegerischen Ereignissen (Notstandsgesetz) 4 wird
 wie folgt geändert:
-Art. 1 Ziffer 2 ...
+Art. 1 Ziffer 2 …
 
-Art. 18 ...
+Art. 18 …
 Art. 31
 
 2. Spitalgesetz
 
 Das Gesetz vom 24. Mai 2000 über das Kantonsspital (Spitalgesetz) 8 wird wie folgt geändert:
-Art. 3 Abs. 1 Ziff. 5 ...
+Art. 3 Abs. 1 Ziff. 5 …
 Art. 32
 
 3. Notstandsverordnung
 
 Die Verordnung vom 11. März 1998 zum Gesetz für den Fall von Katastrophen und kriegerischen Ereignissen
 (Notstandsverordnung) 9 wird wie folgt ergänzt:
-§ 20a ...
+§ 20a …
 Art. 33
 
 Aufhebung bisherigen Rechts
@@ -461,3 +461,11 @@ A 1972, 263, 690
 13
 
 Fassung gemäss Landratsbeschluss vom 27. Juni 2007, A 2007, 1130, 1580; in Kraft seit 1. Januar 2008
+
+14
+
+Fassung gemäss Landratsbeschluss vom 11. Juni 2014, A 2014, 1085, 1578; in Kraft seit 1. November 2014
+
+15
+
+NG 911.0
