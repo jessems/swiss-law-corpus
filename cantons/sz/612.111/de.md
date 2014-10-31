@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "612.111"
 title: "Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82770/de"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/82772/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16772"
 format: "pdf-layout"
 ---
@@ -286,11 +286,13 @@ Krankheits- oder Unfalltage während der Schulferien können nachträglich nicht
 
 <sup>1</sup> Im unbefristeten Arbeitsverhältnis besteht während der Dauer und im Umfang der Arbeitsunfähigkeit Anspruch auf Lohnfortzahlung während höchstens zwei Jahren. Die Lohnfortzahlung umfasst während des ersten Jahres der Arbeitsverhinderung 100% und während des zweiten Jahres 80% der Besoldung.
 
-<sup>2</sup> Im befristeten Arbeitsverhältnis besteht während der Dauer und im Umfang der Arbeitsunfähigkeit Anspruch auf Lohnfortzahlung während höchstens eines Viertels der vertraglichen Dauer des Arbeitsverhältnisses, längstens jedoch bis zum Ende des befristeten Arbeitsvertrages. Die Lohnfortzahlung umfasst 100% der Besoldung.
+<sup>2</sup> Ist die Arbeitsunfähigkeit längerfristig oder dauernd und wird das unbefristete Arbeitsverhältnis durch die Anstellungsbehörde gekündigt oder einvernehmlich aufgelöst, besteht der restliche Lohnfortzahlungsanspruch über das Ende des Arbeitsverhältnisses hinaus.
 
-<sup>3</sup> Allfällige Leistungen der Sozialversicherungen oder von haftpflichtigen Dritten sowie Einkünfte aus einem Ersatzerwerb fallen im Rahmen der Lohnfortzahlung dem Schulträger zu. Dieser kann verlangen, dass ihm Leistungen der Sozialversicherungen direkt ausbezahlt werden.
+<sup>3</sup> Im befristeten Arbeitsverhältnis besteht während der Dauer und im Umfang der Arbeitsunfähigkeit Anspruch auf Lohnfortzahlung während höchstens eines Viertels der vertraglichen Dauer des Arbeitsverhältnisses, längstens jedoch bis zum Ende des befristeten Arbeitsvertrages. Die Lohnfortzahlung umfasst 100% der Besoldung.
 
-<sup>4</sup> Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet, kann die Anstellungsbehörde den Anspruch kürzen.
+<sup>4</sup> Allfällige Leistungen der Sozialversicherungen oder von haftpflichtigen Dritten sowie Einkünfte aus einem Ersatzerwerb fallen im Rahmen der Lohnfortzahlung dem Schulträger zu. Dieser kann verlangen, dass ihm Leistungen der Sozialversicherungen direkt ausbezahlt werden.
+
+<sup>5</sup> Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet, kann die Anstellungsbehörde den Anspruch kürzen.
 
 ###### § 31a[^18] Teil- und volle Arbeitsleistungen
 
@@ -387,7 +389,11 @@ Abs. 1 und 2 werden aufgehoben.
 
 <sup>2</sup> Der Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-# Anhang[^25]: Umschreibung der Richtpositionen
+###### § 39[^25] Übergangsbestimmung zur Änderung vom 21. Oktober 2014
+
+Die Änderung vom 21. Oktober 2014 betreffend Lohnfortzahlungsanspruch bei längerfristiger oder dauernder Arbeitsunfähigkeit ist auf diejenigen Arbeitsverhältnisse, die zum Zeitpunkt des Inkrafttretens der Änderung noch nicht beendet sind, anwendbar. Der Beginn der Arbeitsunfähigkeit ist unerheblich.
+
+# Anhang[^26]: Umschreibung der Richtpositionen
 
 # A. Richtpositionen zur Lohnklasse 1
 
@@ -440,7 +446,7 @@ Die Ausbildungsdauer beträgt mindestens sechs Semester, davon sind zumindest vi
 - − Lehrpersonen mit einem Lehrdiplom für die Mittelschule (höheres Lehramt)
 - − Lehrpersonen mit einem Sekundarstufen I-Diplom auf Grund einer kürzeren Ausbildungsdauer, die aber eine mindestens 15-jährige Unterrichtstätigkeit in der Sekundarschule vorweisen.
 
-[^1]: GS 20-327 mit Änderungen vom 25. November 2003 (GS 20-462), vom 14. Dezember 2004 (GS 20-606), vom 9. August 2005 (GS 21-31a), vom 14. Juni 2006 (VVzVSV, GS 21-69b), vom 7. November 2006 (GS 21-94b), vom 12. Dezember 2006 (GS 21-105), vom 4. Dezember 2007 (GS 21-156), vom 17. Juni 2008 (GS 22-22x), vom 26. Juni 2012 (GS 23-41), vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69e) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 20-327 mit Änderungen vom 25. November 2003 (GS 20-462), vom 14. Dezember 2004 (GS 20-606), vom 9. August 2005 (GS 21-31a), vom 14. Juni 2006 (VVzVSV, GS 21-69b), vom 7. November 2006 (GS 21-94b), vom 12. Dezember 2006 (GS 21-105), vom 4. Dezember 2007 (GS 21-156), vom 17. Juni 2008 (GS 22-22x), vom 26. Juni 2012 (GS 23-41), vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69e), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 21. Oktober 2014 (GS 24-17b).
 [^2]: SRSZ 612.110.
 [^3]: Neu eingefügt am 26. Juni 2012.
 [^4]: Neu eingefügt am 26. Juni 2012.
@@ -456,12 +462,13 @@ Die Ausbildungsdauer beträgt mindestens sechs Semester, davon sind zumindest vi
 [^14]: Fassung vom 4. Dezember 2007; Abs. 2 aufgehoben.
 [^15]: Fassung vom 4. Dezember 2007; Abs. 4 neu.
 [^16]: Abs. 2 in der Fassung vom 4. Dezember 2007.
-[^17]: Fassung vom 4. Dezember 2007.
+[^17]: Fassung vom 4. Dezember 2007; Abs. 2 neu eingefügt am 21. Oktober 2014, Abs. 2, 3 und 4 werden zu Abs. 3, 4 und 5.
 [^18]: Neu eingefügt am 4. Dezember 2007.
 [^19]: Abs. 1 in der Fassung vom 4. Dezember 2007 und Abs. 4 in der Fassung vom 17. Dezember 2013.
 [^20]: SRSZ 145.111.
 [^21]: Bst. g in der Fassung vom 26. März 2013.
 [^22]: GS 15-591.
 [^23]: SRSZ 611.211.
-[^24]: Abl 2002 2116; Inkrafttreten der Änderungen vom 25. November 2003 am 5. Dezember 2003 (Abl 2003 1942), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9. August 2005 am 12. August 2005 (Abl 2005 1301), vom 14. Juni 2006 am 1. August 2006 (Abl 2006 1064), vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2218), vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2368), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812), vom 26. Juni 2012 am 1. August 2013 (Abl 2012 1623) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974).
-[^25]: Fassung vom 26. Juni 2012.
+[^24]: Abl 2002 2116; Änderungen vom 25. November 2003 am 5. Dezember 2003 (Abl 2003 1942), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9. August 2005 am 12. August 2005 (Abl 2005 1301), vom 14. Juni 2006 am 1. August 2006 (Abl 2006 1064), vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2218), vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2368), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812), vom 26. Juni 2012 am 1. August 2013 (Abl 2012 1623), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 21. Oktober 2014 am 1. November 2014 (Abl 2014 2393) in Kraft getreten.
+[^25]: Neu eingefügt am 21. Oktober 2014.
+[^26]: Fassung vom 26. Juni 2012.
