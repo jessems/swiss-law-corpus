@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20141001-it-pdf-a.pdf"
+version: "2014-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20141101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20141101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° ottobre 2014)
+del 4 aprile 2007 (Stato 1° novembre 2014)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -742,8 +742,8 @@ della DGD dei 19 nov. 2012 (RU 2013 25), del 25 gen. 2013 (RU 2013 393), del 25 
 2013 4127), del 24 dic. 2013 (RU 2014 65), del 28 gen. 2014 (RU 2014 367), del
 26 feb. 2014 (RU 2014 563), del 23 apr. 2014 (RU 2014 985), del 23 mag. 2014
 (RU 2014 1331), del 23 giu. 2014 (RU 2014 2071), del 28 lug. 2014 (RU 2014 2397), del
-21 ago. 2014 (RU 2014 2637) e del 29 set. 2014, in vigore dal 1° ott. 2014 (RU 2014
-3125).
+21 ago. 2014 (RU 2014 2637), del 29 set. 2014 (RU 2014 3125) e del 24 ott. 2014, in
+vigore dal 1° nov. 2014 (RU 2014 3681).
 RS 632.10 all.
 
 11
@@ -794,7 +794,7 @@ Carni e frattaglie commestibili di
 10 00 conigli o di lepri o di selvaggina,
 90 10 congelate
 
-Piccole trote arcobaleno (Oncor91 00 hynchus mykiss) d’un peso unitario
+Piccole trote arcobaleno (Onco91 00 rhynchus mykiss) d’un peso unitario
 non
 eccedente 100 g e d’una lunghezza non
 superiore a 20 cm
@@ -1394,7 +1394,7 @@ peso lordo
 
 8.50
 
-8.50
+8.––
 
 8.50
 
@@ -1628,7 +1628,7 @@ per il foraggiamento
 ––.20
 
 10.—
-13.80
+13.20
 
 10.—
 10.—
@@ -3769,16 +3769,18 @@ Tessuti di cotone, contenenti, in peso,
 Tessuti di cotone, greggi o cremati su
 11 00/ greggio, di peso eccedente 120 g per m2
 19 00
-5208.
-
 5212.
-
 Tessuti batista, calicò, cambrì musso11 00 lina, nansooc, percalle e velo di cotone,
 greggi, di peso non eccedente 60 g
 per m2
 5212.
 Tessuti batista, calicò, cambrì musso11 00 lina, nansooc, percalle e velo di cotone,
 greggi, di un peso tra 60 e 120 g per m2
+5212.
+Tessuti di cotone, greggi o cremati su
+11 00 greggio, di peso eccedente 120 g per m2
+21 00
+5208.
 
 38
 
@@ -3847,24 +3849,25 @@ ricami industriali
 
 10.—
 
+ricami industriali
+
+20.—
+
 631.012
 
 O sulle agevolazioni doganali
 
 Voce di tariffa
 
+5402.
+
+5402.
+
 Designazione della merce
 
-5212.
-
-Tessuti di cotone, greggi o cremati su
-11 00 greggio, di peso eccedente 120 g per m2
-21 00
-5402.
 Filati da multifilamenti di poliammidi,
 11 00 aventi un titolo di 220–5500 decitex
 19 00
-5402.
 
 Filati di filamenti sintetici (diversi dai
 filati per cucire), di poliammidi, greggi,
@@ -3913,17 +3916,11 @@ appannati in bianco
 Monofili sintetici, della lunghezza di
 11 00/ 1,5 m al massimo, anche in fasci,
 19 00 misti con altre fibre
+5404.
+Lamelle di polipropilene fibrillate
+90 00
 
 Impiego
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-ricami industriali
-
-20.—
 
 per la fabbricazione di
 corde, cordoncini,
@@ -3932,14 +3929,19 @@ e cinghie
 per l’avvolgimento a
 spirale
 
-––.50
-
 per la fabbricazione di
 corde, cordoncini,
 nastri
 e cinghie
 per la torcitura o la
 tessitura
+
+Dazio di
+favore
+Fr. / 100 kg
+peso lordo
+
+––.50
 
 10.––
 
@@ -3978,6 +3980,10 @@ spirale
 per la fabbricazione di
 spazzole e pennelli,
 scope e spolverini
+per la fabbricazione di
+corde, cordoncini,
+nastri
+e cinghie
 
 30.—
 
@@ -3987,37 +3993,19 @@ scope e spolverini
 
 10.—
 
+––.50
+
 39
 
 631.012
 
-Ordinamento generale delle dogane
-
 Voce di tariffa
-
-Designazione della merce
-
-Impiego
-
-5404.
-
-Lamelle di polipropilene fibrillate
-
-per la fabbricazione di
-corde, cordoncini,
-nastri
-e cinghie
-per la confezione di
-coperte (diverse da
-quelle a riscaldamento
-elettrico) della voce di
-tariffa 6301 o biancheria da letto della voce di
-tariffa 6302
-ricami industriali
 
 5407.
 
-90 00
+Ordinamento generale delle dogane
+
+Designazione della merce
 
 Tessuti ottenuti con filati a alta tenacità
 10 00 di nylon o di altre poliammidi o di
@@ -4061,18 +4049,33 @@ Filati di fibre sintetiche discontinue
 
 5510.
 
+5512.
+
 40
 
 11 00
 
 Filati di fibre artificiali discontinue
 
+Tessuti di fibre sintetiche discontinue,
+11 00 contenenti, in peso, almeno l’85 % di
+fibre discontinue di poliestere, greggio
+o imbianchiti
+
+Impiego
+
+per la confezione di
+coperte (diverse da
+quelle a riscaldamento
+elettrico) della voce di
+tariffa 6301 o biancheria da letto della voce di
+tariffa 6302
+ricami industriali
+
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
-
-––.50
 
 ––.10
 
@@ -4103,6 +4106,10 @@ tariffa 5604.1000 o di
 spago, corde e funi
 della voce di tariffa
 5607
+per la fabbricazione di
+supporti per abrasivi
+
+––.10
 
 ––.10
 
@@ -4118,11 +4125,6 @@ Designazione della merce
 
 5512.
 
-Tessuti di fibre sintetiche discontinue,
-11 00 contenenti, in peso, almeno l’85 % di
-fibre discontinue di poliestere, greggio
-o imbianchiti
-5512.
 Tessuti di fibre sintetiche discontinue,
 11 00 greggi, imbianchiti o tinti
 19 10
@@ -4144,11 +4146,6 @@ Tessuti di di fibre discontinue di
 29 00
 
 Impiego
-
-per la fabbricazione di
-supporti per abrasivi
-
-––.10
 
 ricami industriali
 
@@ -4190,6 +4187,13 @@ Altri tessuti di fibre sintetiche dis11 10 continue, greggi, imbianchiti o tinti
 91 20
 99 10
 99 20
+5516.
+Tessuti di fibre artificiali discontinue,
+11 00 greggi
+21 00
+31 00
+41 00
+91 00
 
 Dazio di
 favore
@@ -4209,87 +4213,25 @@ ricami industriali
 
 50.—
 
+ricami industriali
+
+30.—
+
 41
 
 631.012
 
-Voce di tariffa
-
 Ordinamento generale delle dogane
+
+Voce di tariffa
 
 Designazione della merce
 
-5516.
-
-Tessuti di fibre artificiali discontinue,
-11 00 greggi
-21 00
-31 00
-41 00
-91 00
-5806.
-Nastri tessuti di fibre sintetiche
-32 00
-5906.
-Stoffe a maglia di iuta, impregnate
-91 00 di gomma naturale mediante procedimento d’immersione, in pezza
-5911.
-Stoffe per carde, con intercalazione
-10 00 o spalmatura di gomma o di sostanze
-simili
-6006.
-Altre stoffe a maglia di cotone
-21 00
-23 00
-
-6006.
-
-31 00
-33 00
-
-Altre stoffe a maglia di fibre sintetiche
-
-6210.
-
-Indumenti in stoffa non tessuta di
-10 00 polipropilene o polietilene, utilizzabili
-una sola volta
-6307.
-Altri manufatti confezionati in stoffa
-90 99 non tessuta di polipropilene o polietilene, utilizzabili una sola volta
-6307.
-Mascherine igieniche o mascherine
-90 99 chirurgiche del tipo II o IIR (norma
-europea EN14683)
-6309.
-Oggetti da rigattiere, di materie tessili,
-00 00 recanti tracce apprezzabili di uso e
-presentati alla rinfusa o in balle, sacchi
-o imballaggi simili
-6403.
-Calzature
-19 00
-7019.
-
-Sacchi filtranti (tasche) di fliselina di
-90 90 fibre di poliestere con strati intermedi
-di fibre di vetro
-7106.
-Argento, altro
-92 90
-
-42
-
 Impiego
 
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
+5806.
 
-ricami industriali
-
-30.—
+Nastri tessuti di fibre sintetiche
 
 per la fabbricazione di
 chiusure lampo
@@ -4341,9 +4283,81 @@ filtri
 
 48.—
 
+32 00
+
+5906.
+
+Stoffe a maglia di iuta, impregnate
+91 00 di gomma naturale mediante procedimento d’immersione, in pezza
+5911.
+Stoffe per carde, con intercalazione
+10 00 o spalmatura di gomma o di sostanze
+simili
+6006.
+Altre stoffe a maglia di cotone
+21 00
+23 00
+
+6006.
+
+31 00
+33 00
+
+Altre stoffe a maglia di fibre sintetiche
+
+6210.
+
+Indumenti in stoffa non tessuta di
+10 00 polipropilene o polietilene, utilizzabili
+una sola volta
+6307.
+Altri manufatti confezionati in stoffa
+90 99 non tessuta di polipropilene o polietilene, utilizzabili una sola volta
+6307.
+Mascherine igieniche o mascherine
+90 99 chirurgiche del tipo II o IIR (norma
+europea EN14683)
+6309.
+Oggetti da rigattiere, di materie tessili,
+00 00 recanti tracce apprezzabili di uso e
+presentati alla rinfusa o in balle, sacchi
+o imballaggi simili
+6403.
+Calzature
+19 00
+7019.
+
+Sacchi filtranti (tasche) di fliselina di
+90 90 fibre di poliestere con strati intermedi
+di fibre di vetro
+7106.
+Argento, altro
+92 90
+7108.
+7110.
+
+42
+
+13 00
+11 00
+
+Oro, semilavorato
+Platino, greggio o in polvere
+
 per la fusione e per il
 recupero dei metalli
 preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+
+Dazio di
+favore
+Fr. / 100 kg
+peso lordo
 
 38.—
 5. —
@@ -4353,6 +4367,8 @@ preziosi
 40.––
 
 27.—
+8.––
+8.––
 8.––
 
 631.012
@@ -4365,16 +4381,10 @@ Designazione della merce
 
 Impiego
 
-7108.
+7110.
 
-Oro, semilavorato
+Palladio
 
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la fusione e per il
-recupero dei metalli
-preziosi
 per la fusione e per il
 recupero dei metalli
 preziosi
@@ -4401,16 +4411,8 @@ costruzione di parti
 elettriche di macchine
 ed apparecchi
 
-7110.
-7110.
-
-13 00
-11 00
 21 00
 29 00
-
-Platino, greggio o in polvere
-Palladio
 
 7113.
 
@@ -4457,8 +4459,6 @@ favore
 Fr. / 100 kg
 peso lordo
 
-8.––
-8.––
 8.––
 8.––
 8.––
