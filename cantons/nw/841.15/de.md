@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "841.15"
 title: "Verordnung über die Wildruhegebiete"
 lang: "de"
-version: "2009-07-07"
-source: "https://www.lexfind.ch/tolv/181366/de"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/181371/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32147"
 format: "pdf"
 ---
@@ -38,18 +38,30 @@ SCHUTZBESTIMMUNGEN
 
 § 3
 
-Wegegebot
+Wegegebot 6
 
-1 Die Wildruhegebiete dürfen in der Zeit vom 15. Dezember bis 30. April nur auf den in den Plänen in roter Farbe
-gekennzeichneten Wegen betreten werden.
-2 Für die Wildruhegebiete Nr. 1, 2 und 3 gilt dieses Gebot bis am 15. Juni. Das Verlassen dieser Wege ist untersagt.
+1 Die Wildruhegebiete dürfen im Zeitraum gemäss Abs. 2 nur auf den in den Plänen in roter Farbe gekennzeichneten
+Wegen betreten werden. Das Verlassen dieser Wege ist untersagt.
+2 Das Wegegebot dauert für:
+
+1.
+
+die Wildruhegebiete Nr. 1–3 vom 15. Dezember bis 15. Juni;
+
+2.
+
+die Wildruhegebiete Nr. 4–13 vom 15. Dezember bis 30. April;
+
+3.
+
+das Wildruhegebiet Nr. 14 vom 15. November bis 15. Mai.
 
 § 4
 
 Weitere Nutzungsbeschränkungen
 
-1 In den Wildruhegebieten gelten vom 15. Dezember bis 30. April, in den Wildruhegebieten Nr. 1, 2 und 3 bis 15. Juni,
-folgende weitere Nutzungsbeschränkungen:
+1 In den Wildruhegebieten gelten im entsprechenden Zeitraum gemäss § 3 Abs. 2 folgende weitere
+Nutzungsbeschränkungen:
 
 1.
 
@@ -65,7 +77,7 @@ Leinenpflicht für Hunde;
 
 4.
 
-Verbot von Anlässen und Veranstaltungen.
+Verbot von Anlässen und Veranstaltungen. 6
 
 2 Ausserhalb der Ruhezeiten gemäss Abs. 1 bedürfen Anlässe und Veranstaltungen einer Bewilligung der Direktion,
 sofern voraussichtlich mehr als 100 Personen als Aktive oder Zuschauerinnen und Zuschauer teilnehmen.
@@ -103,7 +115,6 @@ Bewirtschafterinnen sowie weitere berechtigte Personen haben jederzeit direkten 
 Rettungsdienste und Behörden
 
 Rettungsdienste und Behörden haben in Ausübung ihrer Tätigkeit jederzeit uneingeschränkten Zugang zu den
-
 Wildruhegebieten.
 § 8
 
@@ -160,17 +171,16 @@ Fr. 150.–
 
 3
 
-Gleitschirmfliegen (Start und Landung), Fallschirmspringen
-(§ 4 Abs. 1 Ziff. 1)
+Gleitschirmfliegen (Start und Landung),
+Fallschirmspringen (§ 4 Abs. 1 Ziff. 1)
 
 Fr. 150.–
-
-4
 
 Verletzung der Leinenpflicht (§ 4 Abs. 1 Ziff. 3)
 
 Fr. 150.–
 
+4
 IV.
 
 SCHLUSSBESTIMMUNGEN
@@ -206,3 +216,7 @@ NG 841.11
 5
 
 SR 922.31
+
+6
+
+Fassung gemäss Regierungsratsbeschluss vom 14. Oktober 2014, A 2014, 1802; in Kraft seit 1. November 2014
