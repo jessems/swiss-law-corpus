@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "261.1"
 title: "Gesetz über die Gerichte und die Justizbehörden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/67087/de"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/67089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13058"
 format: "pdf"
 ---
@@ -1304,6 +1304,17 @@ im Gerichtsverfahren vom Kantonsgericht als Einzelgericht.
 3 Benachrichtigungen gemäss Art. 52 Abs. 2 StPO 3 und Gesuche gemäss Art. 53 StPO erfolgen an die
 Staatsanwaltschaft.
 
+Art. 83a
+
+Vereinfachter Informationsaustausch 58
+
+1 Für den vereinfachten Informationsaustausch mit Schengen-Staaten gelten für alle kantonalen
+Strafverfolgungsbehörden die Bestimmungen des Bundesgesetzes über den Informationsaustausch zwischen den
+Strafverfolgungsbehörden des Bundes und denjenigen der anderen Schengen-Staaten (SchengenInformationsaustausch-Gesetz, SIaG) 59 sinngemäss.
+2 Die Polizei nimmt die Aufgaben der kantonalen Anlaufstelle wahr. Sie tritt in dringlichen Fällen für andere
+Strafverfolgungsbehörden auf oder holt stellvertretend für die ersuchte Behörde die erforderliche Zustimmung einer
+anderen kantonalen Justizbehörde ein.
+
 Art. 84
 
 Entscheid über Ausstandsgesuche
@@ -1315,6 +1326,7 @@ Art. 85
 Anzeigepflichten und -rechte
 
 1 Die Anzeigepflicht der Strafbehörden richtet sich nach Art. 302 StPO 3 .
+
 2 Die Behördenmitglieder und Angestellten des Kantons und der Gemeinden sind zur Mitteilung an die
 Staatsanwaltschaft verpflichtet, wenn ihnen in ihrer amtlichen Tätigkeit konkrete Verdachtsgründe für ein von Amtes
 wegen zu verfolgendes Verbrechen bekannt werden; bei Vergehen und Übertretungen sind sie zur Mitteilung berechtigt.
@@ -1341,7 +1353,7 @@ und Private gemäss anderen Erlassen des Bundes und des Kantons 19 .
 
 Art. 86
 
-Mitteilungsrechte und –pflichten
+Mitteilungsrechte und -pflichten
 
 1 Die Strafbehörden dürfen andere Behörden über hängige oder abgeschlossene Strafverfahren informieren, soweit
 diese zur Erfüllung einer gesetzlichen Aufgabe auf die Information angewiesen sind, das öffentliche Interesse an der
@@ -1349,7 +1361,7 @@ Information gegenüber den Persönlichkeitsrechten der Parteien überwiegt und d
 privates Interesse entgegensteht.
 2 Die Strafbehörden haben verfahrenserledigende Entscheide den gemäss Art. 88 Abs. 1 beschwerdeberechtigten
 Behörden und Amtsstellen zu eröffnen.
-3 Vorbehalten bleiben weitere Mitteilungsrechte und –pflichten gemäss anderen Erlassen von Bund und Kanton.
+3 Vorbehalten bleiben weitere Mitteilungsrechte und -pflichten gemäss anderen Erlassen von Bund und Kanton.
 
 Art. 87
 
@@ -1401,6 +1413,7 @@ Art. 90
 Einvernahmen
 
 1 Einvernahmen der Gerichte erfolgen durch die Verfahrensleitung oder werden durch diese der Gerichtsschreiberin
+
 beziehungsweise dem Gerichtsschreiber übertragen.
 2 Die Person, welche die Untersuchung führt, kann den Assistentinnen und Assistenten der Staatsanwaltschaft die
 Einvernahme der beschuldigten Person, der Zeugin oder des Zeugen sowie der Auskunftsperson übertragen.
@@ -1522,7 +1535,6 @@ Kantonalrechtliche Ordnungsbussen
 1. Anwendbarkeit
 
 1 Übertretungen des kantonalen Rechts können in einem vereinfachten Verfahren mit Ordnungsbussen bis zu Fr.
-
 500.– geahndet werden.
 2 Der Regierungsrat bezeichnet die Übertretungen, bei denen das Ordnungsbussenverfahren angewendet wird, und
 bestimmt den Bussenbetrag.
@@ -1587,13 +1599,14 @@ Art. 103
 Meldung der Entscheide
 
 1 Rechtskräftige Strafbefehle und Strafurteile sind unter Vorbehalt der eidgenössischen Verordnung über die Mitteilung
-kantonaler Strafentscheide (Mitteilungsverordnung) 25 binnen 10 Tagen nach Eintritt der Rechtskraft zu melden:
 
+kantonaler Strafentscheide (Mitteilungsverordnung) 25 binnen 10 Tagen nach Eintritt der Rechtskraft zu melden:
 1.
+
+der Gerichtskasse, wenn sie:
 
 2.
 
-der Gerichtskasse, wenn sie:
 a)
 
 auf eine unbedingte oder teilbedingte Geldstrafe oder auf eine Busse lauten;
@@ -1836,7 +1849,6 @@ Art. 128
 Anpassung von Verweisen
 
 1 In folgenden Bestimmungen wird neu auf die Schweizerische Zivilprozessordnung (ZPO) 2 verwiesen: Art. 34 Abs. 5
-
 Enteignungsgesetz und § 8 Abs. 1 Enteignungsverordnung.
 2 In folgenden Bestimmungen wird neu auf die Schweizerische Strafprozessordnung (StPO) 3 verwiesen: § 38 Abs. 2
 
@@ -2143,3 +2155,11 @@ NG 132.2
 57
 
 Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
+
+58
+
+Fassung gemäss Landratsbeschluss vom 11. Juni 2014, A 2014, 1085, 1578; in Kraft seit 1. November 2014
+
+59
+
+SR 780.1
