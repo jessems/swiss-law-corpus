@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2013-05-06"
-source: "https://www.lexfind.ch/tolv/128407/de"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/128411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ ursachen, tragen in der Regel die zumutbaren Kosten.
 2 Bei der Kostenüberwälzung wird insbesondere auf die sozialen
 und wirtschaftlichen Verhältnisse Rücksicht genommen.
 
-1. 7. 13 - 81
+1. 1. 15 - 87
 
 1
 
@@ -146,7 +146,7 @@ die Leistungen vergleichbarer Leistungserbringer, soweit dies zweckmässig und m
 die Entwicklungsschwerpunkte,
 die benötigten finanziellen Mittel.
 
-1. 7. 13 - 81
+1. 1. 15 - 87
 
 3
 
@@ -240,7 +240,7 @@ a. bei dringlichen Vorhaben, wenn der Aufschub für den Kanton nachteilige Folge
 b. wenn das Bundesrecht eine Ausgabe zwingend vorschreibt,
 c. gestützt auf einen rechtskräftigen Entscheid eines Gerichts,
 
-1. 7. 13 - 81
+1. 1. 15 - 87
 
 5
 
@@ -321,7 +321,7 @@ gen zwischen Leistungsgruppen für intern erbrachte Leistungen.
 2 Sie werden vorgenommen, wenn sie für die Aufwand- und Ertragsbestimmung oder die wirtschaftliche Leistungserbringung wesentlich
 sind.
 
-1. 7. 13 - 81
+1. 1. 15 - 87
 
 7
 
@@ -409,7 +409,7 @@ wenn er unter dem Vorbehalt bestimmter finanzieller Beiträge bewilligt wird.
 4 Verpflichtungskredite können eine Bestimmung enthalten, wonach
 sich die bewilligte Ausgabe der Teuerung anpasst (Preisstandsklausel).
 
-1. 7. 13 - 81
+1. 1. 15 - 87
 
 9
 
@@ -503,7 +503,7 @@ veräussert werden können. Das Verwaltungsvermögen umfasst jene
 Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung
 dienen.
 3 Fonds werden dem Eigen- oder Fremdkapital zugerechnet.
-1. 7. 13 - 81
+1. 1. 15 - 87
 
 11
 
@@ -588,7 +588,7 @@ Nutzungsdauer berücksichtigt.
 3 Ist auf einer Position des Verwaltungsvermögens eine dauernde
 Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 
-1. 7. 13 - 81
+1. 1. 15 - 87
 
 13
 
@@ -632,20 +632,21 @@ d. die Erstellung der Staatsfinanzstatistik.
 verantwortlichen Direktion verwaltet, die übrigen Grundstücke des
 Finanzvermögens durch die für die Grundstücke des Verwaltungsvermögens zuständige Direktion.13
 
-F. Schlussbestimmungen
+F. Lotteriefonds und Sportfonds18
 Lotteriefonds
 
-§ 61.12 1 Der Kanton führt einen Fonds für wohltätige und gemeinnützige Zwecke.
-
+§ 61.18 1 Der Kanton führt einen Lotteriefonds.
+2 Der Fonds wird aus Erträgen der Genossenschaft Interkantonale
+Landeslotterie gespiesen.
 14
 
 Gesetz über Controlling und Rechnungslegung (CRG)
 
 611
 
-2 Der Fonds wird aus Erträgen der Genossenschaft Interkantonale
-Landeslotterie gespiesen.
-3 Der Regierungsrat entscheidet über Ausgaben bis 500 000 Franken pro Vorhaben und insgesamt bis 10 Millionen Franken pro Jahr.
+3 Der Regierungsrat entscheidet über Ausgaben bis 500 000 Franken pro Vorhaben und insgesamt bis 20 Millionen Franken pro Jahr.
+4 Der Kantonsrat entscheidet über Ausgaben von mehr als
+500 000 Franken pro Vorhaben abschliessend.
 
 § 62.12 1 Der Kanton führt einen Sportfonds.
 Sportfonds
@@ -653,6 +654,8 @@ Sportfonds
 sowie 21 Prozent des Ertragsanteils der Genossenschaft Interkantonale Landeslotterie gespiesen.
 3 Die Mittel werden vom Regierungsrat für die Förderung des
 Jugend-, Breiten- und Amateursports verwendet.
+
+G. Schlussbestimmungen17
 § 63.12 Das Finanzhaushaltsgesetz vom 2. September 1979 wird Aufhebung bisherigen Rechts
 aufgehoben.
 § 64. Das bisherige Recht wird gemäss Anhang geändert.
@@ -673,9 +676,8 @@ vom 12. März 2008 (OS 63, 134)
 Das bisherige Finanzhaushaltsrecht des Kantons gilt für den Haushaltsvollzug 2008 (einschliesslich Kreditbewilligungen) bis Ende 2008,
 für die Rechnungslegung 2008 bis zur Genehmigung der Rechnung
 2008 durch den Kantonsrat weiter.
-Die mit dem CRG, der Rechnungslegungsverordnung vom 29. August 2007 und der Finanzcontrollingverordnung vom 5. März 2008 aufgehobenen Erlasse werden am 1. Juli 2009 aus der Loseblattsammlung
-entfernt.
-1. 7. 13 - 81
+
+1. 1. 15 - 87
 
 15
 
@@ -683,9 +685,16 @@ entfernt.
 
 Gesetz über Controlling und Rechnungslegung (CRG)
 
+Die mit dem CRG, der Rechnungslegungsverordnung vom 29. August 2007 und der Finanzcontrollingverordnung vom 5. März 2008 aufgehobenen Erlasse werden am 1. Juli 2009 aus der Loseblattsammlung
+entfernt.
+
 Übergangsbestimmung zur Änderung vom 24. November 2008
 (OS 64, 111)
 Bis zur Verselbstständigung der Versicherungskasse für das Staatspersonal (BVK) ist die für die Finanzen zuständige Direktion verantwortlich für die Verwaltung der BVK-Grundstücke des Finanzvermögens.
+
+Übergangsbestimmung zur Änderung vom 5. Mai 2014 (OS 69, 372)
+Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten
+der Änderung vom 5. Mai 2014, gilt die bisherige Zuständigkeitsordnung.
 
 1
 
@@ -703,7 +712,17 @@ ABl 2004, 89.
 gesetzt auf 1. April 2008 (OS 63, 134).
 11 Text siehe OS 62, 354.
 12 Inkrafttreten: 1. April 2008 (OS 63, 134).
-13 Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In
+2
+
+16
+
+Gesetz über Controlling und Rechnungslegung (CRG)
+
+611
+
+13
+
+Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In
 Kraft seit 1. April 2009.
 14 Fassung gemäss G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In
 Kraft seit 1. April 2009.
@@ -711,6 +730,10 @@ Kraft seit 1. April 2009.
 Kraft seit 1. Mai 2012.
 16 Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl
 2012, 189). In Kraft seit 6. Mai 2013.
-2
+17 Eingefügt durch G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit
+1. November 2014.
+18 Fassung gemäss G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit
+1. November 2014.
+1. 1. 15 - 87
 
-16
+17
