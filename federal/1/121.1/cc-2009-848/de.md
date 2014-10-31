@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/848"
 title: "Verordnung vom 4. Dezember 2009 über den Nachrichtendienst des Bundes (V-NDB)"
 short: "V-NDB"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/848/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-848-20140101-de-pdf-a.pdf"
+version: "2014-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/848/20141101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-848-20141101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,15 +16,15 @@ Verordnung
 121.1
 
 (V-NDB)
-vom 4. Dezember 2009 (Stand am 1. Januar 2014)
+vom 4. Dezember 2009 (Stand am 1. November 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 2, 5a Absatz 1, 11 Absätze 1 und 6, 13a Absatz 3,
 17 Absatz 1, 26 Absatz 3 und 30 des Bundesgesetzes vom 21. März 19971 über
 Massnahmen zur Wahrung der inneren Sicherheit (BWIS)
 sowie auf die Artikel 3 Absatz 4, 4 Absatz 2, 5 Absätze 2 und 4 sowie Artikel 7
-des Bundesgesetzes vom 3. Oktober 20082 über die Zuständigkeiten im Bereich des
-zivilen Nachrichtendienstes (ZNDG),3
+des Bundesgesetzes vom 3. Oktober 20082 über die Zuständigkeiten im Bereich
+des zivilen Nachrichtendienstes (ZNDG),3
 verordnet:
 
 1. Abschnitt: Gegenstand
@@ -42,7 +42,8 @@ Dienststellen;
 c.
 
 die Beschaffung, Bearbeitung und Weitergabe von Informationen über die
-innere und äussere Sicherheit sowie von weiteren sicherheitspolitisch bedeutsamen Informationen über das Ausland;
+innere und äussere Sicherheit sowie von weiteren sicherheitspolitisch
+bedeutsamen Informationen über das Ausland;
 
 d.
 
@@ -197,7 +198,8 @@ welche die innere Sicherheit der Schweiz gefährden.
 2 Zusätzlich sind dem NDB durch eidgenössische und kantonale Behörden unaufge-
 
 fordert und ohne Verzug zu melden:
-a.7 die in der vertraulichen Liste des VBS nach Artikel 11 Absatz 2 BWIS genannten Vorgänge;
+a.7 die in der vertraulichen Liste des VBS nach Artikel 11 Absatz 2 BWIS
+genannten Vorgänge;
 
 6
 7
@@ -222,10 +224,12 @@ d.
 
 die in Anhang 1 aufgeführten Feststellungen.
 
-3 Die Organisationen öffentlichen und privaten Rechts, die nach Artikel 13a Ab-
+3 Die
 
-satz 3 BWIS im Rahmen der besonderen Auskunftspflicht der Behörden verpflichtet
-sind, dem NDB Auskünfte zu erteilen, sind in Anhang 5 aufgeführt.9
+Organisationen öffentlichen und privaten Rechts, die nach Artikel 13a
+Absatz 3 BWIS im Rahmen der besonderen Auskunftspflicht der Behörden
+verpflichtet sind, dem NDB Auskünfte zu erteilen, sind in Anhang 5 aufgeführt.9
+
 Art. 5
 
 Zusammenarbeit des NDB mit andern Stellen und Personen
@@ -302,7 +306,8 @@ Nachrichtendienst des Bundes. V
 zung erfolgt insbesondere:
 a.
 
-durch einen regelmässigen Informationsaustausch in den Bereichen, in denen sich die Aufgaben nach den Artikeln 1 ZNDG und 99 Absatz 1 MG
+durch einen regelmässigen Informationsaustausch in den Bereichen, in
+denen sich die Aufgaben nach den Artikeln 1 ZNDG und 99 Absatz 1 MG
 überschneiden;
 
 b.
@@ -466,15 +471,15 @@ Art. 13
 
 Internationaler Informationsaustausch
 
-1 Der NDB kann Informationen an ausländische Dienststellen weiterleiten, soweit
+1 Der NDB kann Informationen an ausländische Dienststellen unter den Bedingun-
 
-dies durch Gesetz oder Staatsvertrag erlaubt oder für die Sicherheit der Eidgenossenschaft erforderlich ist.
+gen nach den Artikeln 6h und 6i ZNDG sowie 17 Absätze 3–5 BWIS weiterleiten.13
 2 Er kann Personendaten auch mittels gemeinsamer Übermittlungseinrichtungen mit
 
 ausländischen Behörden direkt austauschen.
 3 Er beachtet im Verkehr mit Strafverfolgungsbehörden die Grundsätze des Rechts-
 
-hilfegesetzes vom 20. März 198113.
+hilfegesetzes vom 20. März 198114.
 4 Er setzt bei der Weitergabe von Personendaten die Empfängerin oder den Empfän-
 
 ger über die Bewertung und die Aktualität der Daten in Kenntnis.
@@ -500,7 +505,7 @@ Die Kantone informieren den NDB über ihre Zusammenarbeit mit ausländischen
 Dienststellen, die zur Wahrnehmung von Aufgaben im Sinne des BWIS und des
 ZNDG erfolgt.
 
-4a. Abschnitt:14 Bewaffnung
+4a. Abschnitt:15 Bewaffnung
 Art. 14a
 
 Berechtigung zum Tragen einer Dienstwaffe
@@ -521,6 +526,7 @@ denen die Direktorin oder der Direktor des NDB die entsprechende Berechtigung er
 
 13
 14
+15
 
 a.
 
@@ -530,6 +536,8 @@ b.
 
 Feuerwaffen.
 
+Fassung gemäss Art. 46 der V vom 8. Okt. 2014 über die Informationssysteme des
+Nachrichtendienstes des Bundes, in Kraft seit 1. Nov. 2014 (AS 2014 3231).
 SR 351.1
 Eingefügt durch Ziff. I der V vom 15. Juni 2012, in Kraft seit 16. Juli 2012
 (AS 2012 3767).
@@ -678,7 +686,7 @@ nach Personen erschliessbar sind, zu Dokumentationszwecken.
 
 Sicherheit der Eidgenossenschaft
 
-Art. 1815
+Art. 1816
 
 Funkaufklärung
 
@@ -714,32 +722,16 @@ mungen von Artikel 1 ZNDG entspricht. Bei negativem Befund vernichtet der NDB
 nach Absprache mit dem Absender die Informationen oder schickt sie ihm zurück,
 sofern die Informationen aus dem Inland stammen; stammen sie aus dem Ausland
 legt der NDB sie ohne weitere Bearbeitung ab.
-3 Die Daten werden, abhängig vom inhaltlichen Bezug zur Schweiz, in zwei vonein-
+3 Die Originaldokumente der Informationssysteme äussere Sicherheit (ISAS) und
 
-ander logisch getrennten Datensammlungen abgelegt.16
+innere Sicherheit (ISIS) sind, abhängig vom inhaltlichen Bezug zur Schweiz, voneinander logisch getrennt abzulegen.17
 4 Der NDB erlässt eine Kriterienliste zur Präzisierung des Bezuges zur Schweiz nach
 
 Absatz 3.
 5 Für die Erfassung und Bearbeitung der Informationen in ISAS und ISIS gelten die
 
-Vorschriften der Verordnung vom 4. Dezember 200917 über die Informationssysteme des Nachrichtendienstes des Bundes.
-
-15
-16
-17
-
-10
-
-Fassung gemäss Art. 15 Ziff. 2 der V vom 17. Okt. 2012 über die elektronische Kriegführung und die Funkaufklärung, in Kraft seit 1. Nov. 2012 (AS 2012 5527).
-Fassung gemäss Ziff. II der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4359).
-SR 121.2
-
-Nachrichtendienst des Bundes. V
-
+Vorschriften der Verordnung vom 4. Dezember 200918 über die Informationssysteme des Nachrichtendienstes des Bundes.
 Art. 20
-
-121.1
 
 Bearbeitung von Personendaten zu sicherheitspolitisch
 bedeutsamen Informationen über das Ausland
@@ -749,6 +741,22 @@ bedeutsamen Informationen über das Ausland
 NDB kann Personendaten mit Einschluss von besonders schützenswerten
 Personendaten und Persönlichkeitsprofilen bearbeiten bei Vorgängen im Ausland,
 die von sicherheitspolitischer Bedeutung für die Schweiz sind.
+
+16
+17
+18
+
+10
+
+Fassung gemäss Art. 15 Ziff. 2 der V vom 17. Okt. 2012 über die elektronische Kriegführung und die Funkaufklärung, in Kraft seit 1. Nov. 2012 (AS 2012 5527).
+Fassung gemäss Art. 46 der V vom 8. Okt. 2014 über die Informationssysteme des
+Nachrichtendienstes des Bundes, in Kraft seit 1. Nov. 2014 (AS 2014 3231).
+[AS 2009 7041, 2011 6081, 2013 4359. AS 2014 3231 Art. 45]. Siehe heute: die V vom
+8. Okt. 2014 (SR 121.2).
+
+Nachrichtendienst des Bundes. V
+
+121.1
 
 2 Die Bearbeitung darf ohne Wissen der betroffenen Personen erfolgen, solange die
 
@@ -802,9 +810,16 @@ an Vorgesetzte;
 
 b.
 
-im Einzelfall auf Anordnung des NDB oder mit dessen Zustimmung auf begründete Anfrage hin unter Wahrung der Klassifikation:
+im Einzelfall auf Anordnung des NDB oder mit dessen Zustimmung auf
+begründete Anfrage hin unter Wahrung der Klassifikation:
 1. andere Stellen innerhalb des Polizeikorps,
 2. Sicherheitsorgane anderer Kantone,
+3. weitere Behörden und Amtsstellen des eigenen oder eines anderen Kantons,
+4. Private;
+
+c.
+
+an andere kantonale Behörden oder Amtsstellen oder an Private, unter Wahrung der Klassifikation und unter Meldung von Adressat und Grund an den
 
 11
 
@@ -812,19 +827,10 @@ im Einzelfall auf Anordnung des NDB oder mit dessen Zustimmung auf begründete A
 
 Sicherheit der Eidgenossenschaft
 
-3.
-4.
-c.
-
-weitere Behörden und Amtsstellen des eigenen oder eines anderen Kantons,
-Private;
-
-an andere kantonale Behörden oder Amtsstellen oder an Private, unter Wahrung der Klassifikation und unter Meldung von Adressat und Grund an den
 NDB, wenn die direkte Weitergabe aus Gründen der Dringlichkeit geboten
 und zudem notwendig ist:
 1. für die Sicherheit der betroffenen Behörde oder Amtsstelle, oder
 2. zur Abwendung einer erheblichen Gefährdung Privater.
-
 5 Die Weitergabe von Personendaten ist untersagt, wenn ihr überwiegende öffent-
 
 liche oder private Interessen entgegenstehen.
@@ -858,20 +864,14 @@ von Polizei-, Sicherheits- und Strafverfolgungsorganen des Bundes und der Kanton
 durchführen.
 4 Er legt bei seinem Entscheid über präventive Operationen und Fahndungspro-
 
-gramme Zweck, Dauer, einzusetzende Mittel sowie Periodizität und Form der Berichterstattung schriftlich fest.
+gramme Zweck, Dauer, einzusetzende Mittel sowie Periodizität und Form der
+Berichterstattung schriftlich fest.
 5 Er beurteilt periodisch, mindestens jedoch jährlich, die Angemessenheit der Wei-
 
 terführung der einzelnen präventiven Operationen und Fahndungsprogramme. Er
 hält die Beurteilung in einem schriftlichen Bericht zuhanden des Chefs oder der
 Chefin VBS und der Aufsichtsorgane des NDB fest.
-
-12
-
-Nachrichtendienst des Bundes. V
-
 Art. 25
-
-121.1
 
 Prüfverfahren
 
@@ -884,6 +884,12 @@ eines oder mehrerer Kantone ein Prüfverfahren eröffnen.
 2 Das Verfahren dient der Beschaffung und Auswertung aller Informationen über die
 
 betreffenden Personen, Organisationen und Gruppierungen zur Gewinnung gesicherter Erkenntnisse über deren die Sicherheit der Schweiz gefährdende Tätigkeiten.
+12
+
+Nachrichtendienst des Bundes. V
+
+121.1
+
 3 Der NDB legt Umfang und Einsatz der Mittel der Informationsbeschaffung sowie
 
 die Dauer des Verfahrens fest. Er orientiert die Kantone über die Prüfverfahren so
@@ -919,7 +925,8 @@ gewonnen werden können; oder
 
 d.
 
-aufgrund einer neuen Lagebeurteilung die Tätigkeiten der betroffenen Personen, Organisationen oder Gruppierungen keine Gefährdung der inneren Sicherheit mehr darstellen.
+aufgrund einer neuen Lagebeurteilung die Tätigkeiten der betroffenen Personen, Organisationen oder Gruppierungen keine Gefährdung der inneren
+Sicherheit mehr darstellen.
 
 2 Er stellt Prüfverfahren ein, wenn die betroffenen Organisationen oder Gruppierun-
 
@@ -932,13 +939,8 @@ Beobachtungsliste
 1 Das VBS nimmt Organisationen und Gruppierungen in die Beobachtungsliste nach
 
 Artikel 11 Absatz 3 BWIS auf, bei denen aufgrund von konkreten Anhaltspunkten
-der Verdacht besteht, dass sie die innere oder äussere Sicherheit der Schweiz gefährden. Der Verdacht ist insbesondere gegeben:
-13
-
-121.1
-
-Sicherheit der Eidgenossenschaft
-
+der Verdacht besteht, dass sie die innere oder äussere Sicherheit der Schweiz
+gefährden. Der Verdacht ist insbesondere gegeben:
 a.
 
 bei international tätigen Terrororganisationen und Nachrichtendiensten; oder
@@ -946,11 +948,23 @@ bei international tätigen Terrororganisationen und Nachrichtendiensten; oder
 b.
 
 wenn sich im Verlauf eines Prüfverfahrens nach Artikel 25 herausstellt, dass
-sicherheitsgefährdende Tätigkeiten vorliegen.18
+sicherheitsgefährdende Tätigkeiten vorliegen.19
 
 2 Der NDB sammelt und bearbeitet über diese Organisationen und Gruppierungen
 
 sowie über deren Exponentinnen und Exponenten alle Informationen. Soweit
+
+19
+
+Fassung gemäss Ziff. I der V vom 15. Juni 2012, in Kraft seit 16. Juli 2012
+(AS 2012 3767).
+
+13
+
+121.1
+
+Sicherheit der Eidgenossenschaft
+
 zweckdienlich, können Umfang der Bearbeitung und Mittel der Informationsbeschaffung eingegrenzt werden.
 3 Das VBS unterzieht die Beobachtungsliste alle vier Jahre einer Gesamtbeurteilung.
 
@@ -969,7 +983,9 @@ oder keine Gefährdung der Sicherheit der Schweiz mehr darstellt;
 
 c.
 
-die Gesamtbeurteilung ergibt, dass sich in den letzten vier Jahren keine wesentlichen sicherheitsrelevanten Erkenntnisse über die Gefährdung der Sicherheit der Schweiz ergeben haben.
+die Gesamtbeurteilung ergibt, dass sich in den letzten vier Jahren keine
+wesentlichen sicherheitsrelevanten Erkenntnisse über die Gefährdung der
+Sicherheit der Schweiz ergeben haben.
 
 5 Als internationale Organisationen und supranationale Gemeinschaften nach Arti-
 
@@ -980,39 +996,16 @@ die Organisation der Vereinten Nationen;
 
 b.
 
-die Europäische Union.19
+die Europäische Union.20
 
-Art. 28
+Art. 2821
 
 Archivierung
 
-1 Der NDB bietet nicht mehr benötigte oder zur Vernichtung bestimmte Daten und
+Der NDB bietet nicht mehr benötigte oder zur Vernichtung bestimmte Daten dem
+Bundesarchiv zur Archivierung an (Art. 7a ZNDG).
 
-Akten dem Bundesarchiv zur Archivierung an.
-2 Er bietet die aus dem direkten Verkehr mit ausländischen Sicherheitsdiensten und
-
-aus der operativen Beschaffung stammenden klassifizierten Daten und Akten nicht
-zur Archivierung an, sondern bewahrt sie in Absprache mit dem Bundesarchiv intern
-auf und vernichtet sie nach 45 Jahren.
-3 Er vernichtet die vom Bundesarchiv als nicht archivwürdig bezeichneten Daten
-
-sowie die dazugehörigen Akten. Vorbehalten bleiben weitere gesetzliche Bestimmungen über die Datenvernichtung.
-
-18
-19
-
-14
-
-Fassung gemäss Ziff. I der V vom 15. Juni 2012, in Kraft seit 16. Juli 2012
-(AS 2012 3767).
-Eingefügt durch Ziff. I der V vom 15. Juni 2012, in Kraft seit 16. Juli 2012
-(AS 2012 3767).
-
-Nachrichtendienst des Bundes. V
-
-121.1
-
-6a. Abschnitt:20 Auskunftsrecht
+6a. Abschnitt:22 Auskunftsrecht
 Art. 28a
 1 Verlangt eine Person Auskunft darüber, ob in den Informationssystemen des NDB
 
@@ -1022,6 +1015,13 @@ beizulegen.
 2 Der NDB hat die gesuchstellende Person innerhalb von 30 Arbeitstagen nach
 
 Eingang des Gesuchs darüber zu informieren, ob:
+
+20
+21
+22
+
+14
+
 a.
 
 Daten über sie bearbeitet werden; oder
@@ -1029,6 +1029,17 @@ Daten über sie bearbeitet werden; oder
 b.
 
 die Auskunft aufgeschoben wird.
+
+Eingefügt durch Ziff. I der V vom 15. Juni 2012, in Kraft seit 16. Juli 2012
+(AS 2012 3767).
+Fassung gemäss Art. 46 der V vom 8. Okt. 2014 über die Informationssysteme des
+Nachrichtendienstes des Bundes, in Kraft seit 1. Nov. 2014 (AS 2014 3231).
+Eingefügt durch Ziff. I der V vom 15. Juni 2012, in Kraft seit 16. Juli 2012
+(AS 2012 3767).
+
+Nachrichtendienst des Bundes. V
+
+121.1
 
 3 Die Kantone überweisen Gesuche, die sich auf Akten des Bundes beziehen, an den
 
@@ -1062,13 +1073,12 @@ die Funkaufklärung.
 
 der Einzelfallabwägung nach Absatz 1 sind die folgenden Grundsätze zu
 berücksichtigen:
-
-20
-
 a.
 
 Die Identität der Personen, die selber oder deren Angehörige durch eine
-Weitergabe einer ernsthaften Gefahr für ihre physische oder psychische Integrität ausgesetzt würden, ist umfassend zu schützen, ausser wenn die betroffene Person der Weitergabe zustimmt.
+Weitergabe einer ernsthaften Gefahr für ihre physische oder psychische
+Integrität ausgesetzt würden, ist umfassend zu schützen, ausser wenn die
+betroffene Person der Weitergabe zustimmt.
 
 b.
 
@@ -1076,15 +1086,6 @@ Die Identität der ausländischen Sicherheitsorgane wird geheim gehalten,
 ausser wenn:
 1. das ausländische Sicherheitsorgan der Weitergabe zustimmt; oder
 2. die Weitergabe die Weiterführung der Zusammenarbeit mit dem ausländischen Sicherheitsorgan nicht gefährdet.
-
-Eingefügt durch Ziff. I der V vom 15. Juni 2012, in Kraft seit 16. Juli 2012
-(AS 2012 3767).
-
-15
-
-121.1
-
-Sicherheit der Eidgenossenschaft
 
 c.
 
@@ -1105,6 +1106,12 @@ a.
 
 zum Schutz seiner Mitarbeiterinnen und Mitarbeiter, seiner Standorte, seiner
 Infrastruktur und seiner Quellen vor sicherheitsgefährdenden oder geheimdienstlichen Tätigkeiten;
+
+15
+
+121.1
+
+Sicherheit der Eidgenossenschaft
 
 b.
 
@@ -1141,14 +1148,7 @@ Nachrichtendienstliche Aufsicht
 2 Sie überprüft die Tätigkeiten des NDB auf Rechtmässigkeit, Zweckmässigkeit und
 
 Wirksamkeit. Dabei berücksichtigt sie die Prioritäten, die durch die Nachrichtenbedürfnisse der politischen Instanzen vorgegeben sind.
-
-16
-
-Nachrichtendienst des Bundes. V
-
 Art. 33
-
-121.1
 
 Auskunfts- und Akteneinsichtsrecht der
 Nachrichtendienstlichen Aufsicht
@@ -1173,6 +1173,12 @@ Kontrollplan und Berichterstattung
 1 Die Nachrichtendienstliche Aufsicht erstellt jährlich einen Kontrollplan. Dieser
 
 bedarf der Genehmigung durch den Chef oder die Chefin VBS.
+16
+
+Nachrichtendienst des Bundes. V
+
+121.1
+
 2 Die Nachrichtendienstliche Aufsicht stimmt den Kontrollplan mit der parlamenta-
 
 rischen Aufsicht ab.
@@ -1187,7 +1193,7 @@ jährlich Bericht über die durchgeführten Kontrollen.
 5 Der Chef oder die Chefin VBS orientiert jährlich den Bundesrat und die parla-
 
 mentarische Aufsicht.
-Art. 3521
+Art. 3523
 
 Kontrolle in den Kantonen
 
@@ -1200,8 +1206,6 @@ den vorgesetzten Stellen verantwortlich ist.
 Bund.
 3 Die kantonale Dienstaufsicht überprüft:
 
-21
-
 a.
 
 ob die kantonalen Verwaltungsabläufe den massgebenden Rechtsvorschriften entsprechen;
@@ -1209,15 +1213,6 @@ ob die kantonalen Verwaltungsabläufe den massgebenden Rechtsvorschriften entspr
 b.
 
 ob das kantonale Vollzugsorgan die Daten zur Wahrung der inneren Sicherheit von den übrigen polizeilichen Informationen getrennt bearbeitet;
-
-Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
-(AS 2010 3865).
-
-17
-
-121.1
-
-Sicherheit der Eidgenossenschaft
 
 c.
 
@@ -1231,7 +1226,7 @@ Dienstaufsicht bei der Erfüllung ihrer Aufgabe unterstützen.
 5 Die Nachrichtendienstliche Aufsicht des VBS kann die Zusammenarbeit der kan-
 
 tonalen Stellen mit dem NDB im Hinblick auf den Vollzug des BWIS prüfen.
-Art. 35a22
+Art. 35a24
 
 Dateneinsicht
 
@@ -1239,6 +1234,21 @@ Dateneinsicht
 
 im Auftrag des Bundes bearbeitet. Der NDB muss der Einsichtnahme ausdrücklich
 zustimmen.
+
+23
+24
+
+Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
+(AS 2010 3865).
+Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
+(AS 2010 3865).
+
+17
+
+121.1
+
+Sicherheit der Eidgenossenschaft
+
 2 Die Einsicht wird auf Gesuch hin gewährt, wobei das Gesuch themen-, anlass-,
 
 organisations- oder personenbezogen begründet sein muss.
@@ -1259,18 +1269,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
-22
-
 18
-
-Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
-(AS 2010 3865).
 
 121.1
 
 Nachrichtendienst des Bundes. V
 
-Anhang 123
+Anhang 125
 (Art. 4 Abs. 2 Bst. d)
 
 Feststellungen, die eidgenössische und kantonale Behörden dem
@@ -1328,11 +1333,19 @@ Gesuche von Angehörigen ausländischer Staaten oder internationaler Organisatio
 2.6
 
 Gesuche, die nach Artikel 32 Absatz 1 der Verordnung vom 22. Oktober
-200824 über die Einreise und die Visumerteilung dem NDB zu unterbreiten
+200826 über die Einreise und die Visumerteilung dem NDB zu unterbreiten
 sind.
 
-23
-24
+3.
+
+Eidgenössisches Departement des Innern
+
+3.1
+
+Bundesamt für Gesundheit:
+
+25
+26
 
 Bereinigt gemäss Ziff. II der V vom 15. Juni 2012, in Kraft seit 16. Juli 2012
 (AS 2012 3767).
@@ -1344,17 +1357,9 @@ SR 142.204
 
 Sicherheit der Eidgenossenschaft
 
-3.
-
-Eidgenössisches Departement des Innern
-
-3.1
-
-Bundesamt für Gesundheit:
-
 3.1.1
 
-Widerhandlungen gegen das Strahlenschutzgesetz vom 22. März 199125 mit
+Widerhandlungen gegen das Strahlenschutzgesetz vom 22. März 199127 mit
 nationalem Gefährdungspotenzial;
 
 3.1.2
@@ -1364,7 +1369,7 @@ und chemische Substanzen;
 
 3.2
 
-Staatsekretariat für Bildung, Forschung und Innovation26: Meldungen über
+Staatsekretariat für Bildung, Forschung und Innovation28: Meldungen über
 Kooperationsabkommen der Schweiz mit Drittstaaten im Bereich Bildung,
 Forschung und Entwicklung.
 
@@ -1384,12 +1389,12 @@ Bundesamt für Migration:
 4.2.1
 
 Einbürgerungsgesuche zur Stellungnahme nach Artikel 14 Buchstabe d des
-Bürgerrechtsgesetzes vom 29. September 195227;
+Bürgerrechtsgesetzes vom 29. September 195229;
 
 4.2.2
 
 Gesuche, die nach Artikel 32 Absatz 1 der Verordnung vom 22. Oktober
-200828 über die Einreise und die Visumerteilung dem NDB zu unterbreiten
+200830 über die Einreise und die Visumerteilung dem NDB zu unterbreiten
 sind;
 
 4.2.3
@@ -1402,7 +1407,7 @@ Länder- und Lageberichte sowie Länderbeurteilungen;
 
 4.2.5
 
-Asylgesuche zur Stellungnahme nach den Artikeln 53 und 73 des Asylgesetzes vom 26. Juni 199829; beschränkt auf vom NDB zu bezeichnende Herkunftsländer;
+Asylgesuche zur Stellungnahme nach den Artikeln 53 und 73 des Asylgesetzes vom 26. Juni 199831; beschränkt auf vom NDB zu bezeichnende Herkunftsländer;
 
 4.3
 
@@ -1413,7 +1418,7 @@ Bundesanwaltschaft:
 Mitteilung von Urteilen und Einstellungsbeschlüssen über Strafsachen,
 deren Verfolgung und Beurteilung der Bundesgerichtsbarkeit unterstehen
 oder die ihr in Anwendung der Mitteilungsverordnung vom 1. Dezember
-199930 mitgeteilt werden müssen, sofern sie den Aufgabenbereich des BWIS
+199932 mitgeteilt werden müssen, sofern sie den Aufgabenbereich des BWIS
 oder des ZNDG betreffen;
 
 4.3.2
@@ -1421,13 +1426,17 @@ oder des ZNDG betreffen;
 illegale Ein- und Ausfuhr sowie Transit von Gütern, die der Kriegsmaterial-,
 Atom- oder Güterkontrollgesetzgebung unterstellt sind;
 
-25
-26
+4.4
+
+Fedpol:
 
 27
 28
+
 29
 30
+31
+32
 
 20
 
@@ -1443,10 +1452,6 @@ SR 142.31
 Nachrichtendienst des Bundes. V
 
 121.1
-
-4.4
-
-Fedpol:
 
 4.4.1
 
@@ -1521,6 +1526,7 @@ Abrüstungspolitik;
 5.1.3
 
 getroffene Massnahmen im Bereiche der ABC-Sicherheit;
+
 21
 
 121.1
@@ -1535,7 +1541,7 @@ Krankheitserreger und chemische Substanzen;
 5.1.5
 
 Erkenntnisse, die im Rahmen des Vollzugs der Verordnung vom 20. Januar
-199931 über die Personensicherheitsprüfungen gewonnen werden und für die
+199933 über die Personensicherheitsprüfungen gewonnen werden und für die
 innere und äussere Sicherheit der Schweiz bedeutsam sein können;
 
 5.1.6
@@ -1610,10 +1616,9 @@ selbst sowie über Adressatinnen und Adressaten entsprechender Sendungen;
 6.2.4
 
 Sicherstellungen von Material, das zu Propagandazwecken dienen kann und
-dessen Inhalt konkret und ernsthaft zur Gewalttätigkeit gegen Menschen
-oder Sachen aufruft;
+dessen Inhalt konkret und ernsthaft zur Gewalttätigkeit gegen Menschen oder Sachen aufruft;
 
-31
+33
 
 22
 
@@ -1626,11 +1631,12 @@ Nachrichtendienst des Bundes. V
 6.3
 
 Bundesamt für Informatik und Telekommunikation: Beeinträchtigung der
-Sicherheit von EDV-Systemen und -Datenbanken des Bundes durch Einwirkungen, bei denen ein terroristischer, nachrichtendienstlicher oder gewalttätig-extremistischer Bezug nicht ausgeschlossen werden kann.
+Sicherheit von EDV-Systemen und -Datenbanken des Bundes durch Einwirkungen, bei denen ein terroristischer, nachrichtendienstlicher oder
+gewalttätig-extremistischer Bezug nicht ausgeschlossen werden kann.
 
 7.
 
-Eidgenössische Departement für Wirtschaft, Bildung und Forschung32
+Eidgenössische Departement für Wirtschaft, Bildung und Forschung34
 
 7.1
 
@@ -1649,7 +1655,8 @@ gegen das Kriegsmaterial- oder das Güterkontrollgesetz zu verstossen;
 7.1.3
 
 wirtschaftliche und wirtschaftspolitische Informationen über Länder, die für
-die Sicherheit der Schweiz oder ihre sicherheitspolitischen Interessen bedeutsam sein können;
+die Sicherheit der Schweiz oder ihre sicherheitspolitischen Interessen
+bedeutsam sein können;
 
 7.1.4
 
@@ -1661,7 +1668,7 @@ sicherheitsrelevante Aspekte im Bereiche des Arbeitsmarktes;
 
 7.2
 
-Staatsekretariat für Bildung, Forschung und Innovation33: Personalien der
+Staatsekretariat für Bildung, Forschung und Innovation35: Personalien der
 Sprengausweisinhaberinnen und -inhaber.
 
 8.
@@ -1691,7 +1698,7 @@ Erkenntnisse und Berichte über die Bedrohungslage;
 
 8.2.2
 
-Widerhandlungen gegen das Strahlenschutzgesetz vom 22. März 199134 im
+Widerhandlungen gegen das Strahlenschutzgesetz vom 22. März 199136 im
 Bereich von Kernanlagen;
 
 8.2.3
@@ -1700,14 +1707,14 @@ Massnahmen im Bereiche der nuklearen Sicherheit;
 
 8.3
 
-Bundesamt für Umwelt: Störfälle gemäss Störfallverordnung vom 27. Februar 199135 mit nationalem Gefährdungspotenzial.
-
-32
-
-33
+Bundesamt für Umwelt: Störfälle gemäss Störfallverordnung vom 27. Februar 199137 mit nationalem Gefährdungspotenzial.
 
 34
+
 35
+
+36
+37
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
@@ -1731,7 +1738,7 @@ Bundesanwaltschaft
 Mitteilung von Urteilen und Einstellungsbeschlüssen über Strafsachen,
 deren Verfolgung und Beurteilung der Bundesgerichtsbarkeit unterstehen
 oder die ihr in Anwendung der Mitteilungsverordnung vom 1. Dezember
-199936 mitgeteilt werden müssen, sofern sie den Aufgabenbereich des BWIS
+199938 mitgeteilt werden müssen, sofern sie den Aufgabenbereich des BWIS
 oder des ZNDG betreffen;
 
 8a.2
@@ -1769,10 +1776,9 @@ Feststellung von Propagandamaterial mit rassistischem oder gewalttätigextremist
 9.6
 
 Sicherstellungen von Material, das zu Propagandazwecken dienen kann und
-dessen Inhalt konkret und ernsthaft zur Gewalttätigkeit gegen Menschen
-oder Sachen aufruft.
+dessen Inhalt konkret und ernsthaft zur Gewalttätigkeit gegen Menschen oder Sachen aufruft.
 
-36
+38
 
 24
 
@@ -1783,13 +1789,13 @@ oder Sachen aufruft.
 
 Nachrichtendienst des Bundes. V
 
-Anhang 237
+Anhang 239
 (Art. 16 Abs. 2 und 17 Abs. 5)
 
 Mittel, Methoden und Schutzmassnahmen für Mitarbeiterinnen
 und Mitarbeiter des NDB
 
-37
+39
 
 Dieser Anhang und seine Änderungen werden in der AS nicht veröffentlicht.
 
@@ -1799,7 +1805,7 @@ Dieser Anhang und seine Änderungen werden in der AS nicht veröffentlicht.
 
 Sicherheit der Eidgenossenschaft
 
-Anhang 338
+Anhang 340
 (Art. 22 Abs. 1)
 
 Behörden und Amtsstellen, an welche Personendaten
@@ -1862,15 +1868,14 @@ schweizerische Vertretungen im Ausland betreffen;
 
 7.6
 
-für die Beurteilung der Bedrohungslage und der sicherheitspolitischen
-Interessen der Schweiz;
+für die Beurteilung der Bedrohungslage und der sicherheitspolitischen Interessen der Schweiz;
 
 7.7
 
 zur Umfeldabklärung von Entwicklungs- und Förderprogrammen sowie
 aussenpolitischen Initiativen;
 
-38
+40
 
 26
 
@@ -1893,7 +1898,8 @@ Bundesamt für Gesundheit: im Zusammenhang mit dem Vollzug der Strahlenschutz-, 
 
 8.2
 
-Bundesamt für Lebensmittelsicherheit und Veterinärwesen: im Zusammenhang mit dem Vollzug der Lebensmittel-, Tierseuchen-, Tierschutz- und Artenschutzgesetzgebung;
+Bundesamt für Lebensmittelsicherheit und Veterinärwesen: im Zusammenhang mit dem Vollzug der Lebensmittel-, Tierseuchen-, Tierschutz- und
+Artenschutzgesetzgebung;
 
 9.
 
@@ -1936,7 +1942,7 @@ zur Vorbereitung oder Durchführung gerichtspolizeilicher Verfahren;
 9.3.2
 
 zur Bearbeitung von Aufgaben nach dem Bundesgesetz vom 7. Oktober
-199439 über kriminalpolizeiliche Zentralstellen des Bundes;
+199441 über kriminalpolizeiliche Zentralstellen des Bundes;
 
 9.3.3
 
@@ -1975,7 +1981,7 @@ zur Erfüllung ihrer gesetzlichen Aufgaben;
 9.3.13 für die Sicherheit von Personen im Zeugenschutzprogramm sowie von deren
 nahestehenden Angehörigen;
 
-39
+41
 
 SR 360
 
@@ -2020,9 +2026,8 @@ Schutz der Mitglieder des Bundesrates, der Bundeskanzlerin oder des Bundeskanzle
 
 Bundesamt für Bevölkerungsschutz:
 
-10.4.1 Nationale Alarmzentrale im Hinblick auf Beschaffung, Analyse und
-Verbreitung von Informationen nach der Verordnung vom 17. Oktober
-200740 über die Nationale Alarmzentrale;
+10.4.1 Nationale Alarmzentrale im Hinblick auf Beschaffung, Analyse und Verbreitung von Informationen nach der Verordnung vom 17. Oktober 200742
+über die Nationale Alarmzentrale;
 10.4.2 Labor Spiez im Zusammenhang mit Informationen und Erkenntnissen zur
 ABC-Sicherheit;
 10.5
@@ -2041,7 +2046,7 @@ Eidgenössische Finanzverwaltung:
 11.1.1 im Rahmen der Beurteilung von Finanz- und Wirtschaftsfragen sowie der
 Finanzkriminalität;
 
-40
+42
 
 28
 
@@ -2062,7 +2067,8 @@ von Verwaltungsstrafverfahren;
 11.3
 
 Bundesamt für Informatik und Telekommunikation: zur Beurteilung der
-Sicherheit von EDV-Systemen und -Datenbanken des Bundes gegen Einwirkungen, bei denen ein terroristischer, nachrichtendienstlicher oder gewalttätig-extremistischer Bezug nicht ausgeschlossen werden kann;
+Sicherheit von EDV-Systemen und -Datenbanken des Bundes gegen Einwirkungen, bei denen ein terroristischer, nachrichtendienstlicher oder
+gewalttätig-extremistischer Bezug nicht ausgeschlossen werden kann;
 
 12.
 
@@ -2072,8 +2078,8 @@ Eidgenössisches Volkswirtschaftsdepartement:
 
 Staatssekretariat für Wirtschaft (SECO):
 
-12.1.1 zum Vollzug des Kriegsmaterialgesetzes vom 13. Dezember 199641 und des
-Güterkontrollgesetzes vom 13. Dezember 199642;
+12.1.1 zum Vollzug des Kriegsmaterialgesetzes vom 13. Dezember 199643 und des
+Güterkontrollgesetzes vom 13. Dezember 199644;
 12.1.2 zur Ergreifung von Massnahmen auf dem Gebiet des Aussenwirtschaftsrechts;
 12.1.3 zur Vorbereitung oder Durchführung eines gerichtspolizeilichen Ermittlungsverfahrens;
 12.1.4 für die Beurteilung der wirtschaftlichen und wirtschaftspolitischen Lage in
@@ -2104,13 +2110,13 @@ Bundesamt für Energie:
 13.2.2 im Rahmen seiner Mitwirkungsrechte auf dem Gebiet des Aussenwirtschaftsrechts;
 13.3
 
-41
-42
 43
+44
+45
 
 Eidgenössisches Nuklearsicherheitsinspektorat: im Zusammenhang mit dem
 Vollzug der Aufgaben gemäss Artikel 2 Absatz 1 des Bundesgesetzes vom
-22. Juni 200743 über das Eidgenössische Nuklearsicherheitsinspektorat;
+22. Juni 200745 über das Eidgenössische Nuklearsicherheitsinspektorat;
 SR 514.51
 SR 946.202
 SR 732.2
@@ -2142,20 +2148,20 @@ I
 Die folgenden Verordnungen werden aufgehoben:
 a.
 
-Verordnung vom 27. Juni 200144 über Massnahmen zur Wahrung der inneren Sicherheit;
+Verordnung vom 27. Juni 200146 über Massnahmen zur Wahrung der inneren Sicherheit;
 
 b.
 
-Nachrichtendienstverordnung VBS vom 26. September 200345.
+Nachrichtendienstverordnung VBS vom 26. September 200347.
 
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…46
+…48
 
-44
-
-45
 46
+
+47
+48
 
 [AS 2001 1829, 2003 3971 Art. 20, 2004 4813 Anhang Ziff. 1, 2005 5601, 2006 919
 3711, 2008 4943 Ziff. I 1 5441 Art. 56 5747 Anhang Ziff. I 6305 Anhang Ziff. 2,
@@ -2169,13 +2175,13 @@ Die Änderungen können unter AS 2009 6937 konsultiert werden.
 
 Sicherheit der Eidgenossenschaft
 
-Anhang 547
+Anhang 549
 (Art. 4 Abs. 3)
 Folgende Organisationen öffentlichen und privaten Rechts sind verpflichtet, dem
 NDB im Rahmen der besonderen Auskunftspflicht der Behörden Auskünfte zu
 erteilen:
 
-47
+49
 
 32
 
