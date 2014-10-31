@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "873.11"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.11/versions/1776/show_as_json"
+version: "2014-11-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.11/versions/1810/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15054"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Gebäudeversicherung
 
-vom 18.09.2001 (Stand 23.11.2010)
+vom 18.09.2001 (Stand 01.11.2014)
 
 Die Regierung des Kantons St.Gallen
 
@@ -68,11 +68,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Das Geschäftsjahr ist das Kalenderjahr.
 
-###### Art. 9 Vermögensverwaltung
-
-<sup>1</sup> Die Vermögensverwaltung wird durch das Finanzdepartement besorgt.
-
-<sup>2</sup> Gebäudeversicherungsanstalt und Finanzdepartement vereinbaren die Einzelheiten.
+###### Art. 9\* …
 
 # (2.) II. Versicherungspflicht
 
@@ -542,6 +538,10 @@ als Verordnung:[^2]
 
 <sup>1</sup> Diese Verordnung wird ab 1. Januar 2002 angewendet.
 
+###### Art. 77\* Übergangsbestimmung des II. Nachtrags vom 28. Oktober 2014[^16]
+
+<sup>1</sup> Die Verwaltung der Liegenschaften im Anlagevermögen der Gebäudeversicherungsanstalt wird bis am 31. Dezember 2014 durch das Finanzdepartement besorgt.
+
 nGS 36–94
 
 # \* Änderungstabelle - Nach Bestimmung
@@ -549,8 +549,10 @@ nGS 36–94
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 36–94 | 18.09.2001 | 01.01.2002 |
+| Art. 9 | aufgehoben | 2015-016 | 28.10.2014 | 01.11.2014 |
 | Art. 11 | geändert | 46–118 | 23.11.2010 | *keine Angabe* |
 | Art. 12 | geändert | 46–118 | 23.11.2010 | *keine Angabe* |
+| Art. 77 | eingefügt | 2015-016 | 28.10.2014 | 01.11.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -559,6 +561,8 @@ nGS 36–94
 | 18.09.2001 | 01.01.2002 | Erlass | Grunderlass | 36–94 |
 | 23.11.2010 | *keine Angabe* | Art. 11 | geändert | 46–118 |
 | 23.11.2010 | *keine Angabe* | Art. 12 | geändert | 46–118 |
+| 28.10.2014 | 01.11.2014 | Art. 9 | aufgehoben | 2015-016 |
+| 28.10.2014 | 01.11.2014 | Art. 77 | eingefügt | 2015-016 |
 
 [^1]: sGS 873.1.
 [^2]: In Vollzug ab 1. Januar 2002.
@@ -575,3 +579,4 @@ nGS 36–94
 [^13]: Art. 33 GVG, sGS 873.1.
 [^14]: nGS 22–65 (sGS 873.11).
 [^15]: Anhang 1 der VV zum GVG vom 28. Dezember 1960, nGS 22–65 (sGS 873.11).
+[^16]: nGS 2015-016.
