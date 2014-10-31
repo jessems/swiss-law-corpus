@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "761.1"
 title: "Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/64025/de"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/64026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12238"
 format: "pdf"
 ---
 
-761.1 Gesetz über die Sozialhilfe (Sozialhilfegesetz)
+761.1 Gesetz über die Sozialhilfe (Sozialhilfegesetz, SHG 17 )
 vom 29. Januar 1997 1
 Der Landrat von Nidwalden
 gestützt auf Art. 25, 26 und 60 der Kantonsverfassung,
@@ -733,7 +733,7 @@ die Kantonsbeiträge, die gemäss den nachstehenden Bestimmungen ausgerichtet we
 Art. 57
 B.
 
-... 12
+… 12
 
 BAUBEITRÄGE
 
@@ -880,10 +880,10 @@ beschränkt sich die Sozialbehörde auf einen Kostengutspracheentscheid.
 
 Art. 68
 
-Polizeiliche Zuführung
+Polizeiliche Zuführung 17
 
 Erachtet die zuständige Behörde die persönliche Anhörung der gesuchstellenden oder einer hilfebedürftigen Person als
-unerlässlich, kann die betreffende Person nach vorheriger Androhung polizeilich vorgeführt werden.
+unerlässlich, kann die betreffende Person nach vorheriger Androhung polizeilich zugeführt werden.
 Art. 69
 
 Geheimhaltungspflicht
@@ -969,27 +969,27 @@ Art. 79
 
 Das Gesetz vom 29. April 1984 über die Beitragsleistungen an Heime und Anstalten für Hilfebedürftige aus Nidwalden
 (Heimbeitragsgesetz) 7 lautet neu:
-Titel ...
-Art. 1 ...
-Art. 1a ...
-Art. 3 ...
-Art. 4 Abs. 3 ...
+Titel …
+Art. 1 …
+Art. 1a …
+Art. 3 …
+Art. 4 Abs. 3 …
 Art. 80
 
 2. Einführungsgesetz zum Zivilgesetzbuch
 
 Das Gesetz vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum
 Zivilgesetzbuch) 9 lautet neu:
-Art. 42 ...
-Art. 44 Abs. 3 ...
+Art. 42 …
+Art. 44 Abs. 3 …
 Art. 81
 
 3. Gesetz über Ergänzungsleistungen
 
 Das Gesetz vom 24. April 1966 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung 10
 lautet neu:
-Art. 6 ...
-Art. 9a ...
+Art. 6 …
+Art. 9a …
 Art. 82
 
 Vollzug
@@ -1071,3 +1071,7 @@ Fassung gemäss Landratsbeschluss vom 25. Juni 2008, A 2008, 1403, 1845; in Kraf
 
 A 2007, 889; Volksabstimmung vom 28. September 2008, A 2008, 1943, 1944, 2127; A 2009, 199; Datum des
 Inkrafttretens: 1. März 2009
+
+17
+
+Fassung gemäss Landratsbeschluss vom 11. Juni 2014, A 2014, 1085, 1578; in Kraft seit 1. November 2014
