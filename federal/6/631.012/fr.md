@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20141001-fr-pdf-a.pdf"
+version: "2014-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20141101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20141101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er octobre 2014)
+du 4 avril 2007 (Etat le 1er novembre 2014)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -294,10 +294,12 @@ Marchandises exonérées des droits de douane
 
 1 Sont exonérées des droits de douane les marchandises visées dans:
 
-a.6 l’annexe 2 de l’ordonnance du 26 octobre 2011 sur les importations agricoles7, si elles ont été taxées d’après les taux de droits de douane des lignes tarifaires assorties de la mention «pour l’alimentation des animaux»;
+a.6 l’annexe 2 de l’ordonnance du 26 octobre 2011 sur les importations agricoles7, si elles ont été taxées d’après les taux de droits de douane des lignes
+tarifaires assorties de la mention «pour l’alimentation des animaux»;
 b.8 l’annexe 2, ch. 1, de l’ordonnance du DEFR9 du 7 décembre 1998 sur les
 régimes douaniers préférentiels, les valeurs de rendement et les recettes
-standard10 si elles ont été taxées d’après les taux de droits de douane des lignes tarifaires assorties des mentions «pour l’alimentation humaine», «pour
+standard10 si elles ont été taxées d’après les taux de droits de douane des
+lignes tarifaires assorties des mentions «pour l’alimentation humaine», «pour
 usages techniques» ou «pour la fabrication de denrées alimentaires».
 2 Elles sont en franchise si elles sont destinées à l’alimentation:
 
@@ -773,8 +775,8 @@ du 26 sept. 2012 (RO 2012 5419), du 28 nov. 2012 (RO 2012 6799), du DFF du
 (RO 2013 3547), du 21 nov. 2013 (RO 2013 4127), du 24 déc. 2013 (RO 2014 65), du
 28 janv. 2014 (RO 2014 367), du 26 fév. 2014 (RO 2014 563), du 23 avril 2014
 (RO 2014 985), du 23 mai 2014 (RO 2014 1331), du 23 juin 2014 (RO 2014 2071), du
-28 juil. 2014 (RO 2014 2397), du 21 août 2014 (RO 2014 2637) et du 29 sept. 2014, en
-vigueur depuis le 1er oct. 2014 (RO 2014 3125).
+28 juil. 2014 (RO 2014 2397), du 21 août 2014 (RO 2014 2637), du 29 sept. 2014
+(RO 2014 3125) et du 24 oct. 2014, en vigueur depuis le 1er nov. 2014 (RO 2014 3681).
 
 11
 
@@ -887,8 +889,7 @@ et caprine, ainsi que les
 lapins et les volailles
 domestiques)
 pour l’élevage piscicole
-de poissons de
-consommation
+de poissons de consommation
 
 —.10
 
@@ -1421,7 +1422,7 @@ brut
 
 8.50
 
-8.50
+8.––
 
 8.50
 
@@ -1671,7 +1672,7 @@ humaine sans résidus
 pour l’affouragement
 
 10.—
-13.80
+13.20
 
 10.—
 10.—
@@ -2882,13 +2883,16 @@ refonte dans des récipients plus petits
 ou dans des formes déterminées pour
 la vente au détail ne suffit pas.
 1517.
-Mélanges ou préparations alimentai90 62/ res de graisses ou d’huile animales ou
-90 99 végétales ou de fractions de différentes graisses ou huiles, à l’état liquide
+Mélanges ou préparations alimen90 62/ taires de graisses ou d’huile animales
+90 99 ou végétales ou de fractions de
+différentes graisses ou huiles, à l’état
+liquide
 1518.
 Mélanges d’huiles végétales non
 00 19 alimentaires
 1518.
-Mélanges non alimentaires de grais00 97 ses animales
+Mélanges non alimentaires de
+00 97 graisses animales
 1602.
 Viande de bœuf, cuite et congelée, en
 50 99 cubes d’une longueur d’arête
@@ -3426,8 +3430,9 @@ Masse fibreuse formée de fibrilles en
 rectangulaires, imbibées d’eau
 3920.
 Autres plaques, feuilles et pellicules
-10 00/ en matières plastiques non alvéolai73 00 res, autres qu’en fibre vulcanisée, non
-79 90/ renforcées ni stratifiées ni pareille99 00 ment associées à d’autres matières,
+10 00/ en matières plastiques non alvéo73 00 laires, autres qu’en fibre vulcanisée,
+79 90/ non
+99 00 renforcées ni stratifiées ni pareillement associées à d’autres matières,
 sans support
 
 4104.
@@ -4041,8 +4046,8 @@ Désignation de la marchandise
 
 5407.
 
-Tissus de fils de filaments synthéti41 00 ques, écrus, blanchis, matés en blanc
-42 00 ou teints
+Tissus de fils de filaments synthé41 00 tiques, écrus, blanchis, matés en
+42 00 blanc ou teints
 51 00
 52 00
 61 10
@@ -4081,11 +4086,11 @@ Fils de fibres synthétiques disconti21 00 nues
 
 Fils de fibres artificielles discontinues
 
-Tissus de fibres synthétiques dis11 00 continues contenant au moins 85 %
-en poids de fibres discontinues de
+Tissus de fibres synthétiques discon11 00 tinues contenant au moins 85 % en
+poids de fibres discontinues de
 polyester, écrus ou blanchis
 5512.
-Tissus de fibres synthétiques dis11 00 continues, écrus, blanchis ou teints
+Tissus de fibres synthétiques discon11 00 tinues, écrus, blanchis ou teints
 19 10
 21 00
 29 10
@@ -4148,8 +4153,8 @@ No du tarif
 
 Désignation de la marchandise
 
-Tissus de fibres synthétiques discontinues, écrus, blanchis ou teints,
-d’un poids par m2
+Tissus de fibres synthétiques discontinues, écrus, blanchis ou teints, d’un
+poids par m2
 5513.
 Tissus en fibres discontinues de
 11 00 polyester
@@ -4188,8 +4193,8 @@ du tarif 6302
 
 50.—
 
-Tissus de fibres synthétiques dis11 00 continues, contenant moins de 85 %
-12 00 en poids de ces fibres
+Tissus de fibres synthétiques discon11 00 tinues, contenant moins de 85 % en
+12 00 poids de ces fibres
 5515.
 Autres tissus de fibres synthétiques
 11 10 discontinues, écrus, blanchis ou teints
@@ -4217,7 +4222,7 @@ Tissus de fibres artificielles disconti11 00 nues, écrus
 41 00
 91 00
 5806.
-Rubans en tissu de fibres synthéti32 00 ques
+Rubans en tissu de fibres synthé32 00 tiques
 5906.
 Bonneterie de jute, imprégnée de
 91 00 caoutchouc naturel par immersion, en
@@ -4351,9 +4356,8 @@ Masques d’hygiène ou masques
 européenne EN14683)
 6309.
 Articles de friperie en matières
-00 00 textiles, portant des traces appréciables d’usage et présentés en vrac ou
-en balles, sacs ou conditionnements
-similaires
+00 00 textiles, portant des traces appréciables d’usage et présentés en vrac
+ou en balles, sacs ou conditionnements similaires
 6403.
 Souliers
 19 00
