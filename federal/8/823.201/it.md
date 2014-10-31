@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Ordinanza del 21 maggio 2003 sui lavoratori distaccati in Svizzera (ODist)"
 short: "ODist"
 lang: "it"
-version: "2013-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20130715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20130715-it-pdf-a.pdf"
+version: "2014-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20141101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20141101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui lavoratori distaccati in Svizzera
 823.201
 
 (ODist)
-del 21 maggio 2003 (Stato 15 luglio 2013)
+del 21 maggio 2003 (Stato 1° novembre 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2, 4, 6, 7, 9, 14 e 15 della legge federale dell’8 ottobre 19991
@@ -73,6 +73,7 @@ Periodi di lavoro e di riposo
 
 Per periodi di lavoro e di riposo ai sensi dell’articolo 2 capoverso 1 lettera b della
 legge s’intende:
+
 RU 2003 1380
 1
 RS 823.20
@@ -174,7 +175,7 @@ installazione o equipaggiamento;
 
 trasformazione;
 
-Lavoratori distaccati. O
+Lavoratori distaccati in Svizzera. O
 
 7.
 
@@ -229,7 +230,11 @@ legge federale del 23 marzo 20014 sul commercio ambulante;
 
 f.5
 
-industria del sesso.
+industria del sesso;
+
+g.6
+
+paesaggistica.
 
 3 In casi urgenti come riparazioni, incidenti, catastrofi naturali o altri eventi non
 
@@ -241,22 +246,20 @@ della notifica.
 segue:
 a.
 
-cognome, nome, nazionalità, sesso e data di nascita dei lavoratori distaccati
-in Svizzera nonché il numero di registrazione presso le assicurazioni sociali
-dello Stato in cui ha sede il datore di lavoro;
-
-abis.6 lo stipendio orario lordo corrisposto dal datore di lavoro per la prestazione di
-servizio fornita in Svizzera;
 3
 4
 5
 6
 
+cognome, nome, nazionalità, sesso e data di nascita dei lavoratori distaccati
+in Svizzera nonché il numero di registrazione presso le assicurazioni sociali
+dello Stato in cui ha sede il datore di lavoro;
+
 Nuovo testo giusta il n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006
 (RU 2006 965).
 RS 943.1
 Introdotta dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5755).
-Introdotta dal n. I dell’O del 16 apr. 2013, in vigore dal 15 mag. 2013 (RU 2013 1259).
+Introdotta dal n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014 (RU 2014 3175).
 
 3
 
@@ -264,6 +267,8 @@ Introdotta dal n. I dell’O del 16 apr. 2013, in vigore dal 15 mag. 2013 (RU 20
 
 Mercato del lavoro e occasioni di lavoro
 
+abis.7 lo stipendio orario lordo corrisposto dal datore di lavoro per la prestazione di
+servizio fornita in Svizzera;
 b.
 
 data d’inizio dei lavori e presumibile durata;
@@ -284,12 +289,12 @@ del datore di lavoro.
 5 Per i lavoratori distaccati non cittadini dell’Unione europea o dell’AELS la dichiarazione comprende pure il loro statuto di soggiorno nel paese di provenienza.
 6 Su richiesta del datore di lavoro l’autorità deve confermare la ricezione della
 notifica. La conferma della notifica è soggetta a pagamento.
-7 È applicabile l’articolo 19 dell’ordinanza del 23 novembre 19947 sul Registro
+7 È applicabile l’articolo 19 dell’ordinanza del 23 novembre 19948 sul Registro
 
 centrale degli stranieri.
-8 È applicabile l’articolo 18 dell’ordinanza del 12 aprile 20068 concernente il siste-
+8 È applicabile l’articolo 18 dell’ordinanza del 12 aprile 20069 concernente il siste-
 
-ma d’informazione centrale sulla migrazione (ordinanza SIMIC).9
+ma d’informazione centrale sulla migrazione (ordinanza SIMIC).10
 Art. 7
 
 Eccezioni all’obbligo di notifica
@@ -303,21 +308,18 @@ in Svizzera.
 3 Nei rami dotati di contratti collettivi di lavoro di obbligatorietà generale l’autorità
 
 di rilascio delle autorizzazioni o l’autorità cantonale competente in materia di notifiche trasmette una copia della decisione di autorizzazione ai competenti organi
-d’esecuzione paritetici.10
+d’esecuzione paritetici.11
 
-Sezione 3: Prova del versamento dei contributi sociali all’estero
-Art. 8
-Gli organi di controllo possono esigere dal datore di lavoro estero l’esibizione di un
-documento che provi i versamenti dei contributi sociali all’estero a favore dei suoi
-lavoratori se:
 7
-
 8
+
 9
 10
+11
 
 4
 
+Introdotta dal n. I dell’O del 16 apr. 2013, in vigore dal 15 mag. 2013 (RU 2013 1259).
 [RU 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 n. 3, 2003 1380
 art. 18 n. 1, 2004 1569 n. II 3 4813 all. n. 4, 2005 1321. RU 2006 1945 art. 23]. Vedi ora
 l’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione
@@ -327,10 +329,15 @@ Introdotto dal n. 11 dell’all. 3 all’O del 12 apr. 2006 concernente il siste
 d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RU 2006 1945).
 Introdotto dal n. I dell’O del 26 giu. 2013, in vigore dal 15 lug. 2013 (RU 2013 2123).
 
-Lavoratori distaccati. O
+Lavoratori distaccati in Svizzera. O
 
 823.201
 
+Sezione 3: Prova del versamento dei contributi sociali all’estero
+Art. 8
+Gli organi di controllo possono esigere dal datore di lavoro estero l’esibizione di un
+documento che provi i versamenti dei contributi sociali all’estero a favore dei suoi
+lavoratori se:
 a.
 
 un controllo ai sensi dell’articolo 7 della legge ha accertato il mancato
@@ -346,7 +353,7 @@ c.
 altri elementi fanno sorgere nell’autorità il dubbio sul mancato rispetto della
 legge da parte del datore di lavoro.
 
-Sezione 4:11
+Sezione 4:12
 Obbligo di diligenza dell’appaltatore primario nell’attribuzione
 di lavori ai subappaltatori
 Art. 8a
@@ -378,10 +385,9 @@ Rispetto delle condizioni salariali e lavorative minime
 
 condizioni salariali minime di cui all’articolo 2 capoverso 1 lettera a della legge in
 particolare sulla base dei seguenti documenti:
-
-11
-
 a.
+
+12
 
 la conferma del distaccamento firmata dal subappaltatore e dal lavoratore
 con indicazioni concernenti:
@@ -389,6 +395,13 @@ con indicazioni concernenti:
 2. le indennità supplementari accordate e le indennità di cui all’articolo 1,
 3. l’assegnazione alla classe salariale, i salari minimi e i periodi di lavoro
 secondo il contratto collettivo di lavoro di obbligatorietà generale applicabile per l’impiego in Svizzera;
+Introdotta dal n. I dell’O del 26 giu. 2013, in vigore dal 15 lug. 2013 (RU 2013 2123).
+
+5
+
+823.201
+
+Mercato del lavoro e occasioni di lavoro
 
 b.
 
@@ -399,17 +412,7 @@ lavori o di quelli appartenenti al personale fisso in Svizzera,
 2. indicazioni concernenti l’assegnazione alla classe salariale, i salari
 minimi e i periodi di lavoro secondo il contratto collettivo di lavoro di
 obbligatorietà generale applicabile,
-
-Introdotta dal n. I dell’O del 26 giu. 2013, in vigore dal 15 lug. 2013 (RU 2013 2123).
-
-5
-
-823.201
-3.
-
-Mercato del lavoro e occasioni di lavoro
-
-la conferma scritta dei lavoratori in cui dichiarano di ricevere la retribuzione minima prescritta per la loro classe salariale,
+3. la conferma scritta dei lavoratori in cui dichiarano di ricevere la retribuzione minima prescritta per la loro classe salariale,
 
 c.
 
@@ -457,6 +460,10 @@ motivati che il subappaltatore evidenzi nuovamente il rispetto di queste condizi
 
 6
 
+Lavoratori distaccati in Svizzera. O
+
+823.201
+
 a.
 
 importanti modifiche delle condizioni salariali e lavorative nei contratti collettivi di lavoro di obbligatorietà generale;
@@ -474,11 +481,7 @@ d.
 
 infrazioni a condizioni salariali e lavorative vincolanti commesse dal subappaltatore di cui l’appaltatore primario è a conoscenza.
 
-Lavoratori distaccati. O
-
 Art. 8c
-
-823.201
 
 Provvedimenti contrattuali e organizzativi
 
@@ -487,7 +490,7 @@ contrattuali e organizzativi necessari affinché egli possa esigere che i subapp
 incaricati di eseguire lavori nell’ambito o al termine della catena contrattuale dimostrino che rispettano le condizioni salariali e lavorative minime.
 
 Capitolo 2: Finanziamento delle commissioni paritetiche
-Art. 8d12
+Art. 8d13
 
 Contributi alle spese di controllo e alle spese d’esecuzione
 
@@ -498,26 +501,19 @@ sono debitori nei confronti degli organi paritetici istituiti dal CCL dell’imp
 dei contributi a carico dei datori di lavoro e dei lavoratori.
 Art. 9
 
-Indennità degli interlocutori sociali13
+Indennità degli interlocutori sociali14
 
 1 Gli interlocutori sociali che sono parte contraente di un CCL di obbligatorietà
 
 generale hanno diritto a un’indennità per le spese causate dall’applicazione della
-legge in aggiunta all’esecuzione abituale del CCL.14
+legge in aggiunta all’esecuzione abituale del CCL.15
 1bis Essi hanno diritto a un’indennità per le spese non coperte causate, nell’esecuzione del CCL, dai controlli delle assunzioni di impiego soggette all’obbligo di
 notificazione secondo l’articolo 9 capoverso 1bis dell’ordinanza del 22 maggio
-200215 sull’introduzione della libera circolazione delle persone.16
+200216 sull’introduzione della libera circolazione delle persone.17
 2 Le indennità previste nei capoversi 1 e 1bis sono a carico della Confederazione o
 
 del Cantone a seconda di chi dei due abbia deciso il conferimento del carattere
-obbligatorio generale.17
-3 L’importo e le modalità dei diritti all’indennità previsti nei capoversi 1 e 1bis sono
-fissati dalla Direzione del lavoro della Segreteria di Stato dell’economia (SECO) o
-dall’autorità designata a tale scopo dal Cantone. Le indennità sono calcolate sulla
-base dei costi generati dai compiti d’esecuzione. Le autorità possono stipulare convenzioni sulle prestazioni con gli interlocutori sociali. Gli articoli 16b capoversi 2 e
-3 e 16c lettere c–h si applicano per analogia.18
-
-12
+obbligatorio generale.18
 13
 14
 15
@@ -534,14 +530,18 @@ RS 142.203
 Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° dic. 2010
 (RU 2009 5655).
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5655).
 
 7
 
 823.201
 
 Mercato del lavoro e occasioni di lavoro
+
+3 L’importo e le modalità dei diritti all’indennità previsti nei capoversi 1 e 1bis sono
+fissati dalla Direzione del lavoro della Segreteria di Stato dell’economia (SECO) o
+dall’autorità designata a tale scopo dal Cantone. Le indennità sono calcolate sulla
+base dei costi generati dai compiti d’esecuzione. Le autorità possono stipulare convenzioni sulle prestazioni con gli interlocutori sociali. Gli articoli 16b capoversi 2 e
+3 e 16c lettere c–h si applicano per analogia.19
 
 Capitolo 3: Commissioni tripartite
 Sezione 1: Disposizioni generali
@@ -552,12 +552,19 @@ Nomina
 La Confederazione e i Cantoni designano i rappresentanti degli interlocutori sociali
 in seno alle commissioni tripartite scegliendo tra i nomi proposti dalle associazioni
 rappresentative dei datori di lavoro e dei lavoratori, purché queste ultime abbiano
-fatto uso del loro diritto di proposta (art. 360b cpv. 2 CO19).
+fatto uso del loro diritto di proposta (art. 360b cpv. 2 CO20).
 Art. 11
 
 Compiti delle commissioni tripartite
 
 1 Le commissioni tripartite devono svolgere almeno i compiti seguenti:
+
+19
+20
+21
+22
+
+8
 
 a.
 
@@ -572,8 +579,8 @@ presso la Confederazione e i Cantoni;
 
 c.
 
-osservare il mercato del lavoro e accertare gli abusi ai sensi degli articoli 360a capoverso 1 e 360b capoverso 3 CO20 e dell’articolo 1a della legge
-federale del 28 settembre 195621 concernente il conferimento del carattere
+osservare il mercato del lavoro e accertare gli abusi ai sensi degli articoli 360a capoverso 1 e 360b capoverso 3 CO21 e dell’articolo 1a della legge
+federale del 28 settembre 195622 concernente il conferimento del carattere
 obbligatorio generale al contratto collettivo;
 
 d.
@@ -594,6 +601,16 @@ g.
 
 collaborare con altri organi di controllo, conformemente all’articolo 8 capoversi 1 e 2 della legge;
 
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5655).
+RS 220
+RS 220
+RS 221.215.311
+
+Lavoratori distaccati in Svizzera. O
+
+823.201
+
 h.
 
 notificare le infrazioni, conformemente all’articolo 9 capoverso 1 della legge;
@@ -613,21 +630,8 @@ redigere un rapporto annuale di attività all’attenzione della Direzione del
 lavoro della SECO.
 
 2 È tenuto un verbale dei lavori della commissione tripartita.
-19
-20
-21
-
-8
-
-RS 220
-RS 220
-RS 221.215.311
-
-Lavoratori distaccati. O
 
 Art. 12
-
-823.201
 
 Periti
 
@@ -673,6 +677,12 @@ Commissione tripartita della Confederazione
 
 personale e il materiale necessari alla sua attività.
 
+9
+
+823.201
+
+Mercato del lavoro e occasioni di lavoro
+
 Sezione 3: Commissione tripartita della Confederazione
 Art. 16
 
@@ -681,28 +691,21 @@ Organizzazione
 1 All’inizio di ogni legislatura il Consiglio federale nomina i membri della commis-
 
 sione tripartita della Confederazione.
-
-9
-
-823.201
-
-Mercato del lavoro e occasioni di lavoro
-
 2 La commissione tripartita della Confederazione si compone di 18 membri, ossia di
 
-sei rappresentanti delle associazioni dei lavoratori, sei rappresentanti delle associazioni dei datori di lavoro, tre rappresentanti della Confederazione e tre dei Cantoni.22
+sei rappresentanti delle associazioni dei lavoratori, sei rappresentanti delle associazioni dei datori di lavoro, tre rappresentanti della Confederazione e tre dei Cantoni.23
 3 La rappresentanza della Confederazione è composta da un collaboratore dell’Uffi-
 
 cio federale della migrazione e da due collaboratori della Direzione del lavoro della
-SECO.23
+SECO.24
 4 La commissione tripartita della Confederazione è presieduta da un membro della
 
 Direzione del lavoro della SECO. Alla Direzione del lavoro incombe pure il segretariato della commissione. Per il resto la commissione si costituisce autonomamente.
 Essa emana un regolamento che fissa i dettagli della sua organizzazione, in particolare delle proprie competenze, di quelle delle sottocommissioni, dei membri e della
 presidenza. Il suo regolamento è sottoposto all’approvazione del Dipartimento
-federale dell’economia, della formazione e della ricerca (DEFR)24.25
+federale dell’economia, della formazione e della ricerca (DEFR)25.26
 
-Sezione 4:26 Ispettori
+Sezione 4:27 Ispettori
 Art. 16a
 
 Entità dell’attività d’ispezione
@@ -710,11 +713,10 @@ Entità dell’attività d’ispezione
 L’entità dell’attività d’ispezione secondo l’articolo 7a della legge è determinata in
 base ai seguenti elementi:
 
-22
 23
 24
-
 25
+
 26
 27
 
@@ -740,32 +742,31 @@ e.
 
 relazioni transfrontaliere;
 
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5655).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5655).
+La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1°
+gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
+Introdotta dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+
+Lavoratori distaccati in Svizzera. O
+
+823.201
+
 f.
 
 collaborazione esistente tra il Cantone e gli interlocutori sociali ai fini di
 un’esecuzione comune della legge e dell’osservazione della situazione sul
-mercato del lavoro secondo l’articolo 360b capoverso 3 CO27;
+mercato del lavoro secondo l’articolo 360b capoverso 3 CO28;
 
 g.
 
 collaborazione esistente in seno al Cantone tra varie autorità.
 
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5655).
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5655).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
-con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
-Introdotta dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
-RS 220
-
-Lavoratori distaccati. O
-
 Art. 16b
-
-823.201
 
 Convenzione sulle prestazioni
 
@@ -799,13 +800,16 @@ f.
 la durata della convenzione e la denuncia.
 
 3 La convenzione sulle prestazioni può inoltre stabilire indicatori a cui riferirsi per
-valutare le prestazioni e i risultati.
 
+valutare le prestazioni e i risultati.
 Art. 16c
 
 Compiti ispettivi
 
 L’attività d’ispezione comprende i seguenti compiti:
+
+28
+
 a.
 
 verifica delle notifiche ricevute;
@@ -841,7 +845,14 @@ h.
 
 preparazione di decisioni all’attenzione delle autorità competenti.
 
+RS 220
+
+11
+
+823.201
 Art. 16d
+
+Mercato del lavoro e occasioni di lavoro
 
 Finanziamento dell’attività d’ispezione
 
@@ -857,13 +868,7 @@ non sono invece prese in considerazione.
 
 tra le autorità cantonali e gli interlocutori sociali.
 
-11
-
-823.201
-
-Mercato del lavoro e occasioni di lavoro
-
-Sezione 5:28 Numero di controlli
+Sezione 5:29 Numero di controlli
 Art. 16e
 Gli organi paritetici incaricati dell’esecuzione di contratti collettivi di lavoro e le
 commissioni tripartite incaricate dell’attività di ispezione conformemente all’articolo 7a della legge devono eseguire in totale 27 000 controlli all’anno. Il numero di
@@ -879,9 +884,9 @@ Art. 17
 
 DEFR è l’autorità federale competente per trattare i litigi che sorgono
 dall’esecuzione di controlli da parte della commissione tripartita ai sensi
-dell’articolo 360b capoverso 5 CO29.30
+dell’articolo 360b capoverso 5 CO30.31
 
-Art. 17a31
+Art. 17a32
 
 Elenco dei datori di lavoro sanzionati
 
@@ -889,6 +894,15 @@ Elenco dei datori di lavoro sanzionati
 
 richiamo, un elenco dei datori di lavoro che sono stati oggetto di una delle seguenti
 sanzioni:
+
+29
+30
+31
+
+32
+
+12
+
 a.
 
 multe;
@@ -897,38 +911,32 @@ b.
 
 divieto temporaneo di offrire i propri servizi in Svizzera.
 
-2 Le sanzioni sono cancellate dall’elenco cinque anni dopo essere state pronunciate.
-
-Capitolo 5: Disposizioni finali
-Sezione 1: Modifica del diritto previgente
-Art. 18
-…32
-
-28
-29
-30
-
-31
-32
-
-12
-
 Introdotta dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
 RS 220
 Nuovo testo giusta il n. II 86 dell’O dell’8 nov. 2006 concernente l’adeguamento di
 ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
 federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 Introdotto dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
-Le mod. possono essere consultate alla RU 2003 1380.
 
-Lavoratori distaccati. O
+Lavoratori distaccati in Svizzera. O
 
 823.201
+
+2 Le sanzioni sono cancellate dall’elenco cinque anni dopo essere state pronunciate.
+
+Capitolo 5: Disposizioni finali
+Sezione 1: Modifica del diritto previgente
+Art. 18
+…33
 
 Sezione 2: Entrata in vigore
 Art. 19
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° giugno 2003.
 2 Gli articoli 1–9 e 17–18 entrano in vigore il 1° giugno 2004.
+
+33
+
+Le mod. possono essere consultate alla RU 2003 1380.
 
 13
 
@@ -936,9 +944,9 @@ Art. 19
 
 Mercato del lavoro e occasioni di lavoro
 
-Allegato33
+Allegato34
 
-33
+34
 
 14
 
