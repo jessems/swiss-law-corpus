@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20141001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20141001-de-pdf-a.pdf"
+version: "2014-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20141101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20141101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Oktober 2014)
+vom 4. April 2007 (Stand am 1. November 2014)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -706,8 +706,9 @@ vom 24. Mai 2013 (AS 2013 1539), vom 24. Juni 2013 (AS 2013 2063), vom 30. Juli
 2013 (AS 2013 3547), vom 21. Nov. 2013 (AS 2013 4127), vom 24. Dez. 2013 (AS 2014
 65), vom 28. Jan. 2014 (AS 2014 367), vom 26. Febr. 2014 (AS 2014 563), vom 23. April
 2014 (AS 2014 985), vom 23. Mai 2014 (AS 2014 1331), vom 23. Juni 2014 (AS 2014
-2071), vom 28. Juli 2014 (AS 2014 2397), vom 21. Aug. 2014 (AS 2014 2637) und vom
-29. Sept. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 3125).
+2071), vom 28. Juli 2014 (AS 2014 2397), vom 21. Aug. 2014 (AS 2014 2637), vom 29.
+Sept. 2014 (AS 2014 3125) und vom 24. Okt. 2014, in Kraft seit 1. Nov. 2014 (AS 2014
+3681).
 
 631.012
 
@@ -779,8 +780,8 @@ Fleisch und geniessbare Schlacht14 99 nebenprodukte von Geflügel der
 
 0208.
 
-Fleisch und geniessbare Schlachtne10 00 benprodukte von Kaninchen oder
-90 10 Hasen
+Fleisch und geniessbare
+10 00 Schlachtnebenprodukte von Kanin90 10 chen oder Hasen
 oder von Wild
 
 0301.
@@ -853,43 +854,6 @@ pharmazeutischen
 Produkten
 zur Mastkükenproduktion
 
-50.—
-
-als Verarbeitungseier
-für die Nahrungsmittelindustrie
-Verarbeitungseier für die
-Nahrungsmittelindustrie,
-zur Gewinnung von
-Flüssigeigelb und für die
-industrielle Herstellung
-von
-Produkten der Tarifnummer 2103.9000
-zur industriellen
-Herstellung von
-Produkten der
-Tarifnummer 2103.9000
-zur Herstellung von
-Tierfutter für andere als
-landwirtschaftliche
-Nutztiere
-(als landwirtschaftliche
-Nutztiere gelten: Tiere
-der Pferde-, Rindvieh-,
-Schweine-, Schaf- und
-Ziegengattung sowie
-Kaninchen und das
-Hausgeflügel)
-zum Austreiben, für
-die Schnittblumenproduktion
-zur Fabrikation von
-Kaffeesurrogaten
-zur Herstellung von
-Konfitüre
-zur Herstellung von
-Spirituosen
-
-35.—
-
 0405.
 0407.
 0407.
@@ -943,13 +907,48 @@ Kirschen
 
 12
 
+als Verarbeitungseier
+für die Nahrungsmittelindustrie
+Verarbeitungseier für die
+Nahrungsmittelindustrie,
+zur Gewinnung von
+Flüssigeigelb und für die
+industrielle Herstellung
+von
+Produkten der Tarifnummer 2103.9000
+zur industriellen
+Herstellung von
+Produkten der
+Tarifnummer 2103.9000
+zur Herstellung von
+Tierfutter für andere als
+landwirtschaftliche
+Nutztiere
+(als landwirtschaftliche
+Nutztiere gelten: Tiere
+der Pferde-, Rindvieh-,
+Schweine-, Schaf- und
+Ziegengattung sowie
+Kaninchen und das
+Hausgeflügel)
+zum Austreiben, für
+die Schnittblumenproduktion
+zur Fabrikation von
+Kaffeesurrogaten
+zur Herstellung von
+Konfitüre
+zur Herstellung von
+Spirituosen
+
 Zollansatz
 Fr. je 100 kg
 brutto
 
+50.—
+
 20.––
 1.—
-
+35.—
 1.—
 
 1.—
@@ -1292,7 +1291,7 @@ frei
 1.50
 8.50
 8.50
-8.50
+8.––
 8.50
 20.—
 20.—
@@ -1511,7 +1510,7 @@ Futtermittelanfall
 40.—
 ––.35
 10.—
-13.80
+13.20
 10.—
 
 17
@@ -1700,7 +1699,7 @@ Fette von Tieren der Rindvieh-,
 90 91
 90 99
 1503.
-Schmalzstearin, Schmalzöl, Ole00 91 ostearin, Oleomargarin und Talgöl,
+Schmalzstearin, Schmalzöl, Oleo00 91 stearin, Oleomargarin und Talgöl,
 00 99 weder
 emulgiert, vermischt noch in anderer
 Weise zubereitet
