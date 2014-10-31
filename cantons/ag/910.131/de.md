@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "910.131"
 title: "Verordnung über die Abgeltung ökologischer Leistungen"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/1524/de"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/1528/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/578"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Abgeltung ökologischer Leistungen (ÖkoVerordnung, ÖkoV)
-Vom 26. Mai 1999 (Stand 1. August 2012)
+Vom 26. Mai 1999 (Stand 1. November 2014)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 43 Abs. 1 und 45 Abs. 1 des Landwirtschaftsgesetzes des Kantons Aargau (LwG AG) vom 13. Dezember 2011 1), § 40 Abs. 3 lit. c des Gesetzes
@@ -24,7 +24,6 @@ beschliesst:
 1. Allgemeine Bestimmungen
 § 1
 Grundsätze
-1
 Abgeltungen für besondere ökologische Leistungen können gestützt auf eine Vereinbarung über einen gesamtbetrieblichen Massnahmenplan (gesamtbetriebliche
 Vereinbarung) oder über Einzelmassnahmen ausgerichtet werden.
 2
@@ -35,6 +34,7 @@ Die Vereinbarung darf nur abgeschlossen werden, wenn die Bewirtschaftung als
 Ganzes den übrigen kantonalen und bundesrechtlichen Erlassen des Wald-, Tierschutz-, Umweltschutz- und Gewässerschutzrechtes entspricht.
 4
 Ein Anspruch auf Abschluss einer Vereinbarung besteht nicht.
+1
 
 1)
 2)
@@ -52,11 +52,11 @@ AGS 1999 S. 107
 910.131
 § 2
 Anwendungsgebiet
-1
 Die Vereinbarungen können grundsätzlich abgeschlossen werden
 a) * innerhalb der im kantonalen Richtplan bezeichneten Beitrags- und Aufwertungsgebiete gestützt auf § 40 des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 1) in Verbindung mit § 14 des
 Dekrets über den Natur- und Landschaftsschutz;
 b) * im übrigen Gebiet gestützt auf die §§ 41–43 und 45 LwG AG.
+1
 
 2. Bewirtschaftungsvereinbarungen
 § 3
@@ -88,10 +88,7 @@ a)
 ein von der Programmleitung genehmigtes Landschaftsentwicklungskonzept;
 b)
 einen ökologischen Leistungsnachweis gemäss den Bestimmungen des Bundesrechtes über die Direktzahlungen.
-3
-In Abweichung von § 2 können im ganzen Kantonsgebiet
-a)
-gestützt auf das Dekret über den Natur- und Landschaftsschutz Vereinbarungen über Einzelmassnahmen abgeschlossen werden, wenn sie sich auf die Bestimmungen über den Biotopschutz abstützen;
+
 1)
 
 2
@@ -99,6 +96,12 @@ gestützt auf das Dekret über den Natur- und Landschaftsschutz Vereinbarungen �
 SAR 713.100
 
 910.131
+3
+
+In Abweichung von § 2 können im ganzen Kantonsgebiet
+a)
+gestützt auf das Dekret über den Natur- und Landschaftsschutz Vereinbarungen über Einzelmassnahmen abgeschlossen werden, wenn sie sich auf die
+Bestimmungen über den Biotopschutz abstützen;
 b) * …
 § 5
 Höhe der Abgeltungen
@@ -108,6 +111,7 @@ Die Ansätze für die Abgeltungen sind im Anhang zu dieser Verordnung geregelt.
 Ändern die Bundesbeiträge, so sind Anpassungen bis maximal 10 % der kantonalen Ansätze möglich.
 § 6
 Inhalt der Bewirtschaftungsvereinbarungen
+1
 In den Bewirtschaftungsvereinbarungen zwischen dem Kanton und der Bewirtschafterin oder dem Bewirtschafter sind mindestens festzuhalten:
 a) * Art, Lage und Umfang der ökologischen Ausgleichsflächen bzw. der abgeltungsberechtigten Objekte;
 b)
@@ -122,7 +126,6 @@ f)
 Regelungen betreffend Kürzung, Verweigerung und Rückforderung von Abgeltungen bei Nicht- oder Schlechterfüllung der Bewirtschaftungspflichten;
 g)
 die Zahlungsmodalitäten.
-1
 
 3. Massnahmen zum Schutz von Trinkwasservorkommen,
 Gewässern oder Böden
@@ -140,27 +143,28 @@ die Grundlagen für die Festlegung des Kantonsbeitrages.
 4. Vollzug
 § 8
 Gesuchstellung
-1
 Gesuche sind bei der Programmleitung gemäss § 10 einzureichen.
-§ 9
-Zuständigkeit
-Das Departement Bau, Verkehr und Umwelt und das Departement Finanzen und
-Ressourcen vollziehen diese Verordnung.
 
 1
 
 3
 
 910.131
+§ 9
+Zuständigkeit
+Das Departement Bau, Verkehr und Umwelt und das Departement Finanzen und
+Ressourcen vollziehen diese Verordnung.
 2
-
 Das Departement Bau, Verkehr und Umwelt und das Departement Finanzen und
 Ressourcen schliessen mit der interdepartementalen Programmleitung Kontrakte. *
 3
 Dem Departement Bau, Verkehr und Umwelt und dem Departement Finanzen und
 Ressourcen obliegt die Wirkungskontrolle. *
+1
+
 § 10
 Verwaltungsorganisation
+1
 Die interdepartementale Programmleitung besteht aus Vertreterinnen oder Vertretern des Departements Finanzen und Ressourcen sowie des Departements Bau, Verkehr und Umwelt. Der Regierungsrat legt die Zusammensetzung und das Geschäftsreglement fest. *
 2
 Die Aufgaben der Programmleitung umfassen:
@@ -188,7 +192,6 @@ die Anpassung der Ansätze gemäss § 5 Abs. 2.
 Der Regierungsrat kann eine beratende Kommission für Fragen der Ökologie im
 Landwirtschafts-, Naturschutz- und Waldgebiet einsetzen. Ihr gehören Vertreterinnen und Vertreter von interessierten privaten Organisationen (bäuerliche sowie Organisationen des Konsumenten-, Natur- und Umweltschutzes) sowie des Departements Finanzen und Ressourcen und des Departements Bau, Verkehr und Umwelt
 an. *
-1
 
 5. Rechtsschutz
 § 11 *
@@ -200,7 +203,6 @@ an. *
 Verwaltungsbeschwerde
 
 910.131
-
 6. Schlussbestimmung
 § 12
 Publikation und Inkrafttreten
@@ -236,6 +238,7 @@ Beschluss
 23.05.2012
 23.05.2012
 23.05.2012
+15.10.2014
 
 6
 
@@ -254,6 +257,7 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.11.2014
 
 Element
 § 9 Abs. 3
@@ -270,6 +274,7 @@ Ingress
 § 9 Abs. 2
 § 10 Abs. 3
 § 11 Abs. 1
+Anhang 1
 
 Änderung
 geändert
@@ -286,6 +291,7 @@ geändert
 geändert
 geändert
 aufgehoben
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2005 S. 451
@@ -302,6 +308,7 @@ AGS 2012/4-5
 AGS 2012/4-5
 AGS 2012/4-5
 AGS 2012/4-5
+AGS 2014/5-8
 
 910.131
 
@@ -321,6 +328,7 @@ Ingress
 § 10 Abs. 3
 § 11
 § 11 Abs. 1
+Anhang 1
 
 Beschluss
 23.05.2012
@@ -337,6 +345,7 @@ Beschluss
 23.05.2012
 21.05.2008
 23.05.2012
+15.10.2014
 
 Inkrafttreten
 01.08.2012
@@ -353,6 +362,7 @@ Inkrafttreten
 01.08.2012
 01.01.2009
 01.08.2012
+01.11.2014
 
 Änderung
 geändert
@@ -369,6 +379,7 @@ geändert
 geändert
 totalrevidiert
 aufgehoben
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2012/4-5
@@ -385,437 +396,170 @@ AGS 2005 S. 451
 AGS 2012/4-5
 AGS 2008 S. 471
 AGS 2012/4-5
+AGS 2014/5-8
 
 7
 
 910.131
+Anhang: Ansätze für die Abgeltungen 1 (Stand 1. November 2014) 2
+Einschliesslich des Bundesbeitrags für Vernetzung gemäss Verordnung über die
+Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV) vom
+23. Oktober 2013 3
 
-Anhang
-
-Anhang: Ansätze für die Abgeltungen
-Einschliesslich eines allfälligen Bundesbeitrages gemäss
-Verordnung über die Direktzahlungen an die Landwirtschaft
-(Direktzahlungsverordnung, DZV) vom 7. Dezember 1998
-(SR 910.13; AS 1999 229)
-
-A. Vereinbarungen über Einzelmassnahmen
+A. Vereinbarung über Einzelmassnahmen
 Objekte, Massnahmen
 
-NLD LWG Zonen 1)
+Ansatz in Fr. pro Are und Jahr
+V4
 
-Ansatz in Fr.
-pro Are und Jahr
-
-Magerwiese, 1-/2-Schnitt
-(Mindestfläche 15 Aren) 2)
-
-×
-
-AZ, EÜZ, ÜZ, HZ
-BZ 1
-
-Fromentalwiese leicht gedüngt
-(Mindestfläche 30 Aren) 2)
-
-×
-
-AZ, EÜZ, ÜZ / HZ 15.– / 13.–
-BZ 1
-11.–
-
+Magerwiese mit einem Schnitt
+Magerwiese mit einem Schnitt und Herbstweide
+Magerwiese mit zwei Schnitten
 Fromentalwiese ungedüngt
-(Mindestfläche 30 Aren) 2)
+Rückführungsfläche in Fromentalwiese
+Extensiv genutzte Wiese mit Vernetzungsfunktion
+Nährstoffpufferwiese
+Fromentalwiese leicht gedüngt
+Wässermatte ungedüngt
+Extensiv genutzte Weide
+Streuefläche
+Hecke, Feld- und Ufergehölz 6
+Lichte Waldfläche
+Sonderleistungen Naturschutz 8
 
-×
+10
+10
+10
+10
+10
+10
+5
+10
+10
+5
+10
+10
 
-AZ, EÜZ, ÜZ / HZ 17.– / 15.–
-BZ 1
-12.–
+Z-NS 5
+4
+4
+5
+5
+5
+5
+20
 
-Streuwiese
-(Mindestfläche 15 Aren) 2)
+15-30 7
 
-×
+1
 
-AZ, EÜZ, ÜZ, HZ
-BZ 1
-
-15.–
-10.–
-
-Hochstamm-Feldobstbäume
-(in ausgewählten Gebieten;
-mindestens 30 Bäume) 2)
-
-×
-
-Alle Zonen
-
-45.– pro Baum
-
-Wässermatten:
-(Mindestfläche 30 Aren) 2)
-– Grundbeitrag
-– Fläche für artenreiche Wiesen
-– Kleinstrukturen
-– Fläche ungedüngte Dauerwiesen
-
-×
-×
-×
-×
-
-AZ, EÜZ, ÜZ, HZ 30.–
-AZ, EÜZ, ÜZ / HZ 15.– / 12.–
-AZ, EÜZ, ÜZ, HZ 40.–
-6.–
-AZ, EÜZ, ÜZ, HZ
-
-Pufferzone entlang Feuchtgebieten:
-– auf Ackerland
-
-×
-
-– auf Wiesland
-
-×
-
-AZ, EÜZ, ÜZ / HZ 30.– / 27.–
-7.–
-BZ 1
-AZ, EÜZ, ÜZ / HZ 18.– / 12.–
-7.–
-BZ 1
-
-Ruderalflächen
-
-×
-
-Alle Zonen
-
-8.– bis 20.–
-
-Auenprogramm:
-– Streuwiesen nach Humusabtrag
-– Extensiver Ackerbau
-– Extensive Rinderweide auf
-stillgelegtem Ackerland nach
-Humusabtrag
-
-×
-×
-
-AZ, EÜZ, ÜZ
-AZ, EÜZ, ÜZ
-
-max. 37.–
-max. 17.–
-
-AZ, EÜZ, ÜZ
-
-max. 27.–
-
-×
-Waldrandwiese
-(Mindestfläche 15 Aren) 2)
-
-×
-
-20.–
-15.–
-
-AZ, EÜZ, ÜZ / HZ 18.– / 15.–
-BZ 1
-10.–
+Anhang zur Verordnung über die Abgeltung ökologischer Leistungen (Öko-Verordnung,
+Öko-V) vom 26. Mai 1999 (SAR 910.131)
+AGS 2014/5-8
+3
+SR 910.13
+4
+Bundesbeiträge gemäss Direktzahlungsverordnung (90 % dieser Beiträge bezahlt der Bund).
+5
+Kantonale Zusatzbeiträge Naturschutz: Diese Beiträge werden vollständig vom Kanton
+Aargau übernommen, wenn die kantonalen Zusatzanforderungen gemäss Richtlinien erfüllt
+sind.
+6
+Nur in Kombination mit Vertragswiese auf der gleichen Fläche.
+7
+Abhängig von besonderen Erschwernissen.
+8
+Nur in Absprache mit der Abteilung Landschaft und Gewässer, Sektion Natur und Landschaft.
+2
 
 1
 
 910.131
-
-Anhang
-
+B. Gesamtbetriebliche Vereinbarung
 Objekte, Massnahmen
 
-NLD LWG Zonen 1)
+Ansatz in Fr. pro Are und Jahr
+V1
 
-Hecken, Feldgehölze:
-(Mindestfläche 10 Aren) 2)
-– auf Ackerland
+Magerwiese mit einem Schnitt
+Magerwiese mit einem Schnitt und Herbstweide
+Magerwiese mit zwei Schnitten
+Fromentalwiese ungedüngt
+Rückführungsfläche in Fromentalwiese
+Extensiv genutzte Wiese mit Vernetzungsfunktion
+Nährstoffpufferwiese
+Saum auf Wiesland
+Neuansaat artenreiche Wiese
+Fromentalwiese leicht gedüngt
+Wässermatte (Dauerwiese)
+Extensiv genutzte Weide
+Strukturreiche Dauerweide
+Streuefläche
+Hecke, Feld- und Ufergehölz
+Uferwiese entlang von Fliessgewässer
+Buntbrache
+Rotationsbrache
+Ackerschonstreifen
+Saum auf Ackerfläche
+Kiebitz-Brutstandort
+Hochstamm-Feldobstbäume
+Nussbäume
+Einheimische standortgerechte Einzelbäume und Alleen
+Rebfläche mit natürlicher Artenvielfalt
+Lichte Waldfläche
+Sonderleistungen Naturschutz 4
 
-×
+1
 
-– auf Wiesland
+10
+10
+10
+10
+10
+10
+5
+10
+10
+10
+10
+5
+10
+10
+10
+10
+10
+10
+10
+10
+10
+5
+5
+5
+10
 
-×
+Z-NS 2
+4
+4
+5
+5
+5
 
-– in Steillagen
+5
+20
 
-×
+5
+5
 
-Direktsaat, Streifenfrässaat oder
-Direktmulchlegen in Nitratgebieten
-Integraler regelmässiger Auslauf von
-Nutztieren im Freien: Zuschlag pro
-Grossvieheinheit zum Bundesbeitrag
+15-30 3
 
-Ansatz in Fr.
-pro Are und Jahr
-
-AZ, EÜZ, ÜZ / HZ
-BZ 1
-AZ, EÜZ, ÜZ / HZ
-BZ 1
-AZ, EÜZ, ÜZ, HZ
-BZ 1
-
-45.– / 40.–
-35.–
-40.– / 35.–
-30.–
-20.–
-20.–
-
-×
-
-Alle Zonen
-
-2.– bis 6.–
-
-×
-
-Alle Zonen
-
-20.– bis 40.–
-
-B. Gesamtbetriebliche Vereinbarungen
-Die Mindestfläche bzw. Mindestanzahl beträgt in der Regel
-5 Aren pro Objekt bzw. 20 Bäume pro Betrieb.
-
-Betriebsbeitrag
-
-Zonen 1)
-
-Ansatz in Fr.
-pro ha LN 3)
-und Jahr
-
-AZ, EÜZ, ÜZ
-HZ, BZ 1
-AZ, EÜZ, ÜZ
-HZ, BZ 1
-
-100.–
-100.–
-150.–
-150.–
-
-Alle Zonen
-Alle Zonen
-
-80.–
-120.–
-
-Betriebsbeitrag gemäss NLD (Richtplan-Gebiet)
-–
-–
-–
-–
-
-12–20 % Anteil der Öko-Ausgleichsflächen an der LN
-15–25 % Anteil der Öko-Ausgleichsflächen an der LN
-über 20 % Anteil der Öko-Ausgleichsflächen an der LN
-über 25 % Anteil der Öko-Ausgleichsflächen an der LN
-
-Betriebsbeitrag gemäss LWG (übriges Gebiet)
-– 12–18 % Anteil der Öko-Ausgleichsflächen an der LN
-– über 18 % Anteil der Öko-Ausgleichsflächen an der LN
-
+Bundesbeiträge gemäss Direktzahlungsverordnung (90% dieser Beiträge bezahlt der Bund).
+Kantonale Zusatzbeiträge Naturschutz: Diese Beiträge werden vollständig vom Kanton
+Aargau übernommen, wenn die kantonalen Zusatzanforderungen gemäss Richtlinien erfüllt
+sind.
+3
+Abhängig von besonderen Erschwernissen.
+4
+Nur in Absprache mit der Abteilung Landschaft und Gewässer, Sektion Natur und Landschaft.
 2
 
-910.131
-
-Anhang
-
-Objekte, Massnahmen
-a) Objekte, Massnahmen zum ökologischen Ausgleich gemäss Abschnitt A
-b) Objekte, Massnahmen, wie folgt:
-Objekte, Massnahmen
-
-NLD
-
-LWG Zonen 1)
-
-Ansatz in Fr.
-pro Are und Jahr
-
-Buntbrache
-
-×
-
-×
-
-AZ, EÜZ, ÜZ, HZ
-
-45.–
-
-Artenreiche, extensive Wiese auf
-stillgelegtem Ackerland
-
-×
-
-×
-
-AZ, EÜZ, ÜZ / HZ
-BZ 1
-
-25.– / 22.–
-17.–
-25.–
-
-Rotationsbrache
-
-×
-
-×
-
-AZ, EÜZ, ÜZ, HZ
-
-Ackerschonstreifen
-
-×
-
-×
-
-AZ, EÜZ, ÜZ / HZ
-
-15.– / 10.–
-
-Rückführung in Fromentalwiese
-
-×
-
-×
-
-AZ, EÜZ, ÜZ / HZ
-BZ 1
-
-15.– / 12.–
-7.–
-
-Extensive Rinderweide
-
-×
-
-×
-
-Alle Zonen
-
-6.–
-
-Kleinstrukturen
-– auf Ackerland
-
-×
-
-×
-
-– auf Wiesland
-
-×
-
-×
-
-– in Steillagen
-
-×
-
-×
-
-AZ, EÜZ, ÜZ / HZ
-BZ 1
-AZ, EÜZ, ÜZ / HZ
-BZ 1
-AZ, EÜZ, ÜZ, HZ
-BZ 1
-
-45.– / 40.–
-35.–
-40.– / 35.–
-30.–
-20.–
-20.–
-
-Wiesenblumenstreifen
-
-×
-
-×
-
-AZ, EÜZ, ÜZ / HZ
-BZ 1
-
-40.– / 35.–
-30.–
-
-Lichte Waldfläche
-
-×
-
-×
-
-Alle Zonen
-
-18.– bis 45.– 4)
-
-Ungedüngte Obstgartenwiese
-mit Frühschnitt (in ausgewählten
-Gebieten)
-
-×
-
-AZ, EÜZ, ÜZ / HZ
-BZ 1
-
-15.– / 12.–
-7.–
-
-Besonders umweltschonende
-Produktionsformen 5)
-
-×
-
-Alle Zonen
-
-100.– bis 300.–
-pro ha LN und Jahr
-
-×
-
-1)
-
-Gemäss Verordnung über den landwirtschaftlichen Produktionskataster
-und die Ausscheidung von Zonen (Landwirtschaftliche Zonen-Verordnung)
-vom 7. Dezember 1998 (SR 912.1; AS 1999 404):
-AZ = Ackerbauzone; EÜZ = Erweiterte Übergangszone; ÜZ = Übergangszone;
-HZ = Hügelzone; BZ 1 = Bergzone 1
-2) Ausnahmen bezüglich der Mindestflächen sind möglich:
-– Bei Biotopen gemäss Kennartensystem der kantonalen Naturschutzverordnung
-– Auf Flächen mit seltenen oder gefährdeten Arten
-3) LN = Landwirtschaftliche Nutzfläche gemäss Verordnung über landwirtschaftliche Begriffe
-und die Anerkennung von Betriebsformen (Landwirtschaftliche Begriffsverordnung, LBV)
-vom 7. Dezember 1998 (SR 910.91; AS 1999 62)
-4)
-
-Abhängig von besonderen Erschwernissen
-
-5)
-
-Auflagen und Bedingungen werden durch die Programmleitung festgelegt
-
-3
-
-910.131
-
-4
-
-Anhang
+2
