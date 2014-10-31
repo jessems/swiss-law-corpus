@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2014-04-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/85a29fa0-decb-49aa-a570-e2d8cbbd7108/html"
+version: "2014-11-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/819cc51a-57ed-4061-ad36-a99399e94c19/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "portal-html"
 ---
@@ -333,7 +333,7 @@ arrête
 | 12. | Autre autorisation ou inspection prévue par la législation cantonale ou fédérale |  |  | Fr. 200.- | à | Fr. 1000.- |
 | 13. | Autorisation liée à la mise en place d'un dispositif sanitaire lors de manifestations |  |  | Fr. 0.- | à | Fr. 3000.- |
 
-# Chapitre V Département de l'économie[^15]
+# Chapitre V Département de l'économie et du sport[^15]
 
 ###### Art. 5[^16]
 
@@ -355,8 +355,8 @@ arrête
 | 10. | Pour toute autre décision ou autorisation d'exception (loi sur le travail ) |  | Fr. 20.- | à | Fr. 200.- |
 | 11. | Première autorisation annuelle de main-d'oeuvre étrangère |  |  |  | Fr. 400.- |
 | 12. | Renouvellement d'une autorisation annuelle ou changement d'employeur |  |  |  | Fr. 100.- |
-| 13. | Première autorisation pour candidat à l'asile |  |  |  | Fr. 100.- |
-| 14. | Renouvellement ou changement d'employeur pour candidats à l'asile |  |  |  | Fr. 100.- |
+| 13. | Première autorisation pour requérant d'asile en procédure (permis N) |  |  |  | Fr. 100.- |
+| 14. | Renouvellement ou changement d'employeur pour requérant d'asile en procédure (permis N) |  |  |  | Fr. 100.- |
 | 15. | Première autorisation frontalière |  |  |  | Fr. 200.- |
 | 16. | Renouvellement d'autorisations frontalières ou changement d'employeur |  |  |  | Fr. 100.- |
 | 17. | Artistes (musicien, artiste de variété, etc...) |  |  |  | Fr. 120.- |
