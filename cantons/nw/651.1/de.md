@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "651.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/64875/de"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/64877/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12530"
 format: "pdf"
 ---
 
-651.1 Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr
-(Kantonales Strassenverkehrsgesetz)
+651.1 Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr (Kantonales
+Strassenverkehrsgesetz, kSVG 42 )
 vom 22. Oktober 2008 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Strassenverkehrsgesetzes vom 19. Dezember 1958
@@ -34,7 +34,6 @@ Art. 2
 Verwendung von Motorfahrzeugen ausserhalb öffentlicher Strassen
 
 1 Die Verwendung von Motorfahrzeugen im Sinne des Strassenverkehrsgesetzes 2 ist ausserhalb öffentlicher
-
 Strassen grundsätzlich verboten.
 2 Ausgenommen sind Motorfahrzeuge, die verwendet werden für:
 
@@ -64,7 +63,7 @@ Fahrten innerhalb privater Grundstücke;
 
 7.
 
-Ausbildung von Motorfahrzeugführerinnen und –führern.
+Ausbildung von Motorfahrzeugführerinnen und -führern.
 3 Der Kanton kann in weiteren begründeten Fällen Ausnahmebewilligungen erteilen.
 
 II.
@@ -176,12 +175,12 @@ Die Kantonspolizei:
 2.
 
 vollzieht und überwacht die Vorschriften über die Arbeits- und Ruhezeit der berufsmässigen
-Motorfahrzeugführerinnen und –führer 25 ;
+Motorfahrzeugführerinnen und -führer 25 ;
 
 3.
 
 vollzieht und überwacht die Vorschriften über die Beförderung gefährlicher Güter auf der Strasse 26 ,
-ausgenommen die Ausbildung und Prüfung der Fahrzeugführerinnen und –führer 27 und die jährlichen Kontrollen
+ausgenommen die Ausbildung und Prüfung der Fahrzeugführerinnen und -führer 27 und die jährlichen Kontrollen
 für Fahrzeuge 28 ;
 
 4.
@@ -370,12 +369,13 @@ Zur Erhebung von Ordnungsbussen im Strassenverkehr sind der Kanton und betreffen
 zusätzlich die politischen Gemeinden zuständig.
 Art. 18
 
-Hilfspolizei für den ruhenden Verkehr
+Hilfskräfte für den ruhenden Verkehr 42
 
-1 Für die Überwachung des ruhenden Verkehrs können Hilfspolizistinnen oder Hilfspolizisten im Sinne von Art. 11 des
-Polizeigesetzes 36 eingesetzt werden.
-2 Die Direktion erlässt im Einvernehmen mit den Gemeinden Weisungen betreffend die Rekrutierung, die Ausbildung,
-die Weiterbildung und den Einsatz der Hilfspolizei sowie die Erhebung der Ordnungsbussen.
+1 Für die Überwachung des ruhenden Verkehrs können Hilfskräfte mit beschränkten hoheitlichen Befugnissen
+eingesetzt werden.
+2 Ihre Uniformen, Kennzeichen und Ausweise müssen sich deutlich von denen der Polizei unterscheiden.
+3 Die Direktion erlässt im Einvernehmen mit den Gemeinden Weisungen betreffend die Rekrutierung, die Ausbildung,
+die Weiterbildung und den Einsatz der Hilfskräfte sowie die Erhebung der Ordnungsbussen.
 
 Art. 19
 
@@ -394,8 +394,8 @@ Rechtsschutz
 
 1 Verfügungen der Kantonspolizei können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde bei der Direktion
 angefochten werden.
-2 Verfügungen der Direktion sowie des Gemeinderates können binnen 20 Tagen nach erfolgter Zustellung beim
 
+2 Verfügungen der Direktion sowie des Gemeinderates können binnen 20 Tagen nach erfolgter Zustellung beim
 Regierungsrat angefochten werden.
 3 Entscheide und Beschwerdeentscheide des Regierungsrates sowie Beschwerdeentscheide der Direktion können
 binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim Verwaltungsgericht angefochten werden.
@@ -612,3 +612,7 @@ A 1983, 406
 41
 
 A 1972, 125
+
+42
+
+Fassung gemäss Landratsbeschluss vom 11. Juni 2014, A 2014, 1085, 1578; in Kraft seit 1. November 2014
