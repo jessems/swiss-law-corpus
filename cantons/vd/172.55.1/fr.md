@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/103738/fr"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/103740/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "pdf"
 ---
 
-Adopté le 08.01.2001, entrée en vigueur le 01.01.2001 - Etat au 01.04.2014 (en vigueur)
+Adopté le 08.01.2001, entrée en vigueur le 01.01.2001 - Etat au 01.11.2014 (en vigueur)
 
 RÈGLEMENT
 fixant les émoluments en matière administrative
@@ -664,9 +664,9 @@ Administration : procédure et émoluments
 
 Chapitre V
 
-Département de l'économie
+Département de l'économie et du sport33
 
-Art. 5 4, 14, 21
+Art. 5 33
 1
 
 Le Département de l'économie perçoit les émoluments suivants :
@@ -687,9 +687,10 @@ Fr. 40.repos, dispense de la tenue du livret de travail des chauffeurs (par
 chauffeur)
 10. Pour toute autre décision ou autorisation d'exception (loi sur le travail B) Fr. 20.-à Fr. 200.11. Première autorisation annuelle de main-d'oeuvre étrangère
 Fr. 400.12. Renouvellement d'une autorisation annuelle ou changement d'employeur
-Fr. 100.13. Première autorisation pour candidat à l'asile
-Fr. 100.14. Renouvellement ou changement d'employeur pour candidats à l'asile
-Fr. 100.15. Première autorisation frontalière
+Fr. 100.13. Première autorisation pour requérant d'asile en procédure (permis N)
+Fr. 100.14. Renouvellement ou changement d'employeur pour requérant d'asile en
+Fr. 100.procédure (permis N)
+15. Première autorisation frontalière
 Fr. 200.16. Renouvellement d'autorisations frontalières ou changement d'employeur
 Fr. 100.17. Artistes (musicien, artiste de variété, etc...)
 Fr. 120.18. Séjours de courte durée (maximum 12 mois)
@@ -713,13 +714,12 @@ Fr. 40.les certificats vétérinaires suivants ou les pièces suivantes
 Fr. 5.28. Autorisation de pratiquer l'insémination artificielle dans sa propre
 Fr. 100.exploitation
 29. Autorisation de transhumer
-Fr. 100.30. Visite supplémentaire en cas de non-conformité en matière de trafic des
-Fr. 50.-à Fr. 150.animaux, de protection des animaux ou de contrôles vétérinaires officiels
+Fr. 100.30. Visite supplémentaire en cas de non-conformité en matière de trafic des Fr. 50.-à Fr. 150.animaux, de protection des animaux ou de contrôles vétérinaires officiels
 31. Autorisation pour mise de bétail
 Fr. 50.32. Autorisation de commerce et de détention professionnelle d'animaux
 Fr. 100.à Fr. 500.exotiques ou sauvages
 33. Autorisation pour détention d'animaux sauvages par des particuliers
-Fr. 50.-à Fr. 300.34. a) Autorisation pour exhibition ou exposition d'animaux dans des locaux Fr. 50.-à Fr. 500.publics (magasins, vitrines, etc.) ou sur la voie publique (épizooties et
+Fr. 50.-à Fr. 300.34. a) Autorisation pour exhibition ou exposition d'animaux dans des locaux Fr. 50.-à Fr. 500.-
 
 172.55.1
 
@@ -727,6 +727,7 @@ Fr. 50.-à Fr. 300.34. a) Autorisation pour exhibition ou exposition d'animaux d
 
 R. émoluments en matière administrative
 
+publics (magasins, vitrines, etc.) ou sur la voie publique (épizooties et
 protection des animaux)
 b) Idem, mais autorisation valable une année
 Fr. 100.à Fr. 500.35. Autorisation pour manifestation avec des animaux (concours cynologiques, Fr. 40.-à Fr. 200.etc.)
@@ -738,7 +739,8 @@ Fr. 250.non-conformité
 38. Envoi particulier de documentation
 Fr. 20.-à Fr. 50.39. a) Autorisation d'expériences sur animaux vivants (durée maximum 3 ans) Fr. 150.à Fr. 500.b) Autorisation exceptionnelle (en cours d'autorisation selon lettre a)
 Fr. 50.-à Fr. 100.40. Décision sur recours jugé téméraire au sens de l'article 103, alinéa 4, de la
-Fr. 100.loi fédérale sur l'assurance-chômage du 25 juin 1982 C
+Fr. 100.C
+loi fédérale sur l'assurance-chômage du 25 juin 1982
 41. Requête fondée sur la loi concernant la démolition, la transformation et la
 rénovation de maisons d'habitation, ainsi que l'utilisation de logements à
 d'autres fins que l'habitation (LDTR D), lorsque le Département de
@@ -992,7 +994,7 @@ Art. 18
 Les départements sont chargés de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2001.
 
 en vigueur
-Etat au 01.04.2014
+Etat au 01.11.2014
 
 Tableau des modifications ( RE-Adm )
 
@@ -1902,6 +1904,38 @@ Modification
 historique
 
 Introduction
+
+historique
+
+172.55.1-33
+
+modif. en
+
+(RA/FAO 07.11.2014)
+
+ev le 01.11.2014
+
+(RA/FAO 07.11.2014)
+
+bloc le 29.10.2014
+
+Art.
+C5
+
+Alinéa(s)
+
+5
+
+1 ch.13-14
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+Modification
 
 historique
 
