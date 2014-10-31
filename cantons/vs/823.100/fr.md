@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "823.100"
 title: "Reglement zum Ausführungsgesetz betreffend die entsandten Arbeitnehmer (EntsG) und die Schwarzarbeit (BGSA)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/99021/fr"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/99023/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19381"
 format: "pdf"
 ---
@@ -204,6 +204,34 @@ contrôles - qui les transmet à son tour aux autorités compétentes. Un
 exemplaire de toutes les décisions entrées en force est transmis à l'Inspection
 de l'emploi qui est également informée des amendes, frais et émoluments
 ayant effectivement pu être encaissés.
+Art. 10a 1 Sous-traitance et responsabilité solidaire
+1
+
+Les listes permanentes relatives à l'accès aux marchés publics sont reconnues
+en tant que registre professionnel, au sens de l'article 8b alinéa 1 lettre d de
+l'ordonnance fédérale sur les travailleurs détachés.
+2
+Quel que soit le type de marché, le sous-traitant qui n'est pas inscrit sur les
+listes permanentes transmet à son mandant le formulaire correspondant (B ou
+C), rempli et signé, établi par le Service de la protection des travailleurs et des
+relations du travail, ainsi que les attestations récentes y afférentes. Il s'engage
+à respecter les dispositions relatives à la protection des travailleurs, aux
+conditions de travail et de salaires au lieu d'exécution des travaux ou celles du
+lieu de son siège ou domicile en Suisse, pour autant qu'il soit soumis à une
+convention collective de travail de la branche concernée, et s'être acquitté
+pour le moins du paiement des charges sociales.
+3
+L'inspection cantonale de l'emploi et l'inspection cantonale du travail
+fournissent aux listes permanentes les constats et renseignements nécessaires à
+leur mise à jour.
+4
+Quel que soit le type de marché, le Service de protection des travailleurs et
+des relations du travail définit tout autre moyen permettant à toute entreprise
+d'apporter en tout temps la preuve qu'elle et ses sous-traitants respectent les
+conditions de travail et de salaire auxquelles ils sont soumis.
+5
+Les entreprises qui enfreindraient leur devoir de diligence peuvent être
+suspendues ou radiées des listes permanentes.
 Art. 11
 Tarif des émoluments et des frais
 Le Conseil d'Etat fixe par arrêté les émoluments et les frais liés à l'activité de
@@ -216,11 +244,13 @@ aux dispositions de l'arrêté sur l'indemnité des commissions du 23 juin 1999.
 2
 Le défraiement de tiers mandatés par la Commission est fixé par arrêté du
 Conseil d'Etat.
-3
-Le montant et les modalités du droit à la prise en charge des frais qu'entraîne
+
+823.100
+-5Le montant et les modalités du droit à la prise en charge des frais qu'entraîne
 l'application de la Ldét pour les partenaires sociaux en sus de l'exécution
 habituelle des conventions collectives de travail sont fixés par arrêté du
 Conseil d'Etat.
+3
 
 Section 4:
 
@@ -235,5 +265,18 @@ Le présent règlement entre en vigueur au 1er janvier 2008.
 Ainsi arrêté en Conseil d'Etat, à Sion, le 19 décembre 2007.
 Le président du Conseil d'Etat: Jean-Jacques Rey-Bellet
 Le chancelier d'Etat: Henri v. Roten
+Intitulé et modifications
+1
 
 Powered by TCPDF (www.tcpdf.org)
+
+Modification du 5 novembre 2014
+
+Publication
+RO/VS 2008, 313
+BO No 47/2014
+
+Entrée en
+vigueur
+01.01.2008
+01.11.2014
