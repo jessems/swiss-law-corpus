@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "823.100"
 title: "Reglement zum Ausführungsgesetz betreffend die entsandten Arbeitnehmer (EntsG) und die Schwarzarbeit (BGSA)"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/99021/de"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/99023/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19381"
 format: "pdf"
 ---
@@ -226,7 +226,39 @@ wird
 der
 Beschäftigungsinspektion übermittelt, welche ebenfalls über die tatsächlich
 einkassierten Bussen, Kosten und Gebühren informiert wird.
-Art. 11
+Art. 10a 1 Weitervergabe von Aufträgen und Solidarhaftung
+1
+
+Die ständigen Listen hinsichtlich des Zugangs zum öffentlichen
+Beschaffungswesen sind als Berufsregister im Sinne des Artikels 8b Absatz 1
+Buchstabe d der Verordnung über die in die Schweiz entsandten
+Arbeitnehmerinnen und Arbeitnehmer anerkannt.
+2
+Der Subunternehmer, der nicht in den ständigen Listen eingetragen ist, hat,
+unabhängig des Auftrags, seinem Angebot das entsprechende durch die
+Dienststelle für Arbeitnehmerschutz und Arbeitsverhältnisse erstellte
+Formular (B oder C), ausgefüllt und unterzeichnet mit den dazugehörenden
+aktuellen Bestätigungen, beizulegen. Er verpflichtet sich, die Bestimmungen
+betreffend den Arbeitnehmerschutz sowie die Arbeits- und Lohnbedingungen
+am Arbeitsausführungsort einzuhalten, es sei denn, er unterliege dem
+Gesamtarbeitsvertrag der entsprechenden Branche an seinem Geschäfts- oder
+Wohnsitz in der Schweiz, und mit mindestens der Bezahlung der
+Sozialabgaben in Ordnung zu sein.
+3
+Die kantonalen Beschäftigungsinspektion und Arbeitsinspektion liefern zu
+den ständigen Listen die nötigen Daten für ihre Aktualisierung.
+4
+Die Dienststelle für Arbeitnehmerschutz und Arbeitsverhältnisse kann,
+unabhängig des Auftrags, jedes weitere Mittel bestimmen, welches allen
+Unternehmen erlaubt, jederzeit den Nachweis zu erbringen, dass sie und ihre
+Subunternehmer die Arbeits- und Lohnbedingungen, welchen sie unterstellt
+sind, einhalten.
+5
+Die Eintragung in den ständigen Listen derjenigen Unternehmen, die der
+Sorgfaltspflicht zuwider handeln, kann sistiert oder gestrichen werden.
+
+823.100
+-5Art. 11
 Tarif der Gebühren und Kosten
 Der Staatsrat setzt auf dem Beschlusswege die mit der Tätigkeit der
 Beschäftigungsinspektion verbundenen Gebühren und Kosten fest.
@@ -256,10 +288,20 @@ aufgehoben.
 Art. 14
 Inkrafttreten
 Das vorliegende Reglement tritt am 1. Januar 2008 in Kraft.
-
-823.100
--5So beschlossen im Staatsrat zu Sitten, den 19. Dezember 2007
+So beschlossen im Staatsrat zu Sitten, den 19. Dezember 2007
 Der Präsident des Staatsrats: Jean-Jacques Rey-Bellet
 Der Staatskanzler: Henri v. Roten
+Titel und Änderungen
+1
 
 Powered by TCPDF (www.tcpdf.org)
+
+Änderung vom 5. November 2014
+
+Veröffentlichung
+GS/VS 2008, 323
+Abl. Nr. 47/2014
+
+Inkrafftreten
+01.01.2008
+01.11.2014
