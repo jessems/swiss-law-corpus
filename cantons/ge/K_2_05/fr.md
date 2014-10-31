@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/177404/fr"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/177405/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31598"
 format: "pdf"
 ---
@@ -229,16 +229,17 @@ d) 2 membres désignés par le Conseil d’Etat, sur proposition :
 1° du département de la santé du canton de Vaud,
 2° des présidents des Conseils généraux des départements français limitrophes;
 e) le président de l’Association des médecins du canton de Genève;
-f) le président de la Fédération genevoise des caisses-maladie;
+(39)
+f)
 g) 3 membres élus par le personnel. (19)
-2 Le conseil d'Etat désigne le président du conseil d'administration; il le choisit pour la durée de quatre ans parmi les membres de ce conseil. Il peut le reconduire deux fois. Un
-conseiller d'Etat ne peut occuper ce poste. (28)
+2 Le Conseil d'Etat désigne le président du conseil d'administration; il le choisit pour la durée de 4 ans parmi les membres de ce conseil. Il peut le reconduire 2 fois. Un conseiller d'Etat
+ne peut occuper ce poste.(28)
 3 Les administrateurs visés à l’alinéa 1, lettres a, b et c, doivent être de nationalité suisse. (28)
 4 Les administrateurs désignés par le personnel ne sont pas soumis à l’obligation d’être suisses. Ils doivent être choisis au sein du personnel ayant droit de vote, conformément à
 l’alinéa 5.(28)
 5 Ils sont élus au bulletin secret selon le système de la représentation proportionnelle appliqué aux élections fédérales pour le Conseil national, à l’exception de la disposition
 concernant le cumul.(28)
-6 Ont le droit de vote pour élire ces 3 administrateurs, les membres du personnel nommés ou qui ont, au 31 décembre de l’année qui précède l’élection, accompli sans discontinuer leur
+6 Ont le droit de vote pour élire ces 3 administrateurs les membres du personnel nommés ou qui ont, au 31 décembre de l’année qui précède l’élection, accompli sans discontinuer leur
 période probatoire, et qui doivent au moins la moitié de leur temps à leur fonction.(28)
 7 Les délégués du personnel et les médecins-chefs de services perdent leur qualité d’administrateur s’ils cessent leur activité dans les services de l’hôpital. (28)
 Art. 20A(19) Comité de direction
@@ -291,7 +292,7 @@ a) 1 président nommé par le Conseil d’Etat;(19)
 b) 1 membre par parti représenté au Grand Conseil et élu par lui;
 c) 4 membres désignés par le Conseil d’Etat;
 d) 1 membre désigné par l’Association des médecins du canton de Genève;
-e) 1 membre désigné par la Fédération genevoise des caisses-maladie;
+e) (39)
 f) 2 membres désignés par le personnel, dont l’un désigné par le personnel de la clinique de Joli-Mont et l’autre par le personnel de la clinique de Montana. (17)
 2 Les administrateurs visés à l’alinéa 1, lettres a à e, doivent être de nationalité suisse.
 3 Les administrateurs désignés par le personnel ne sont pas soumis à l’obligation d’être suisses. Ils doivent être choisis au sein du personnel ayant le droit de vote, conformément à
@@ -407,6 +408,7 @@ a. : chap. VIII, 17A-17E
 21A bis, 21B >> 21C)
 37. n. : 2A; n.t. : 12/2d
 38. n.t. : 7/2f 2°, 7/2f 3°
+39. a. : 20/1f, 34/1e
 
 15.09.1988
 
@@ -481,9 +483,11 @@ a. : chap. VIII, 17A-17E
 
 23.09.2011
 04.10.2013
+28.08.2014
 
 01.01.2012
 01.01.2014
+01.11.2014
 
 a. loi publiée sous l’ancienne référence
 J 6 1,5 puis changée en K 2 1 lors de sa promulgation
