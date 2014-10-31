@@ -3,186 +3,130 @@ jurisdiction: "NW"
 number: "165.113_Anhang_6"
 title: "Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 6: Inkonvenienzzulagen)"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/67661/de"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/192789/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13189"
 format: "pdf"
 ---
 
-165.113_Anhang_6 Inkonvenienzzulagen 1
+Entlöhnungsverordnung
 
-1.
+Anhang 6 165.113
 
-Ruhetagszulage je Stunde
-a)
+Inkonvenienzzulagen1
+1. Zulagen für Ruhetage und Nachtarbeit5
+1.1 Ruhetagszulage je Stunde
+a) nach Arbeitsplan
+b) aus dem Bereitschaftsdienst
+c) nach unvorhersehbarem Aufgebot
+1.2 Nachtarbeit gemäss § 23 Arbeitszeitverordnung
+a) nach Arbeitsplan
+b) aus dem Bereitschaftsdienst
+c) nach unvorhersehbarem Aufgebot
+2. Bereitschaftsdienst5
+2.1 allgemeiner Bereitschaftsdienst
+Pauschale je Stunde
+oder
+Pauschale je Stunde und
+Zeitausgleich
+2.2 Winterdienst, Pauschale je Winter
+2.3 Hauswartspersonen mit öffentlichem
+Saal oder öffentlicher Aula,
+je Monat
+3.
 
-nach Arbeitsplan
+Präsenzdienst5
+Pauschale je Stunde
 
-–
+Mo - Fr
 
-6.-
+Ruhetage
 
-b)
+-
 
-aus dem Bereitschaftsdienst
-
-–
-
-9.-
-
-c)
-
-nach unvorhersehbarem Aufgebot
-
-–
-
-12.-
-
-1.2
-
-Nachtarbeit gemäss § 23 Arbeitszeitverordnung
-a)
-
-nach Arbeitsplan
+6. 
+9. 
+12. 
 
 6.50
+9. 
+12.
 
 6.50
+9. 
+12. 
 
-b)
-
-aus dem Bereitschaftsdienst
-
-9.-
-
-9.-
-
-c)
-
-nach unvorhersehbarem Aufgebot
-
-12.-
-
-12.-
-
-5.-
+5. 
 
 7.50
 
 1.20
 9.0 %
+1‘500.
 
 3.60
 9.0 %
+inkl.
 
-1'500.-
+270.
 
 inkl.
 
-270.-
+11. 
 
-inkl.
+11. 
 
-11.-
-
-11.-
-
-2.
-
-Bereitschaftsdienst 5
-
-2.1
-
-allgemeiner Bereitschaftsdienst
-Pauschale je Stunde
+Der gleichzeitige Bezug einer Bereitschaftsdienst- oder Präsenzdienstzulage und einer Ruhetags- oder Nachtzulage ist nicht zulässig.
+4. Überzeit
+4.1 Grundsätzlich Kompensation,
+zuzüglich
 oder
-Pauschale je Stunde und
-Zeitausgleich
+Auszahlung (1/2000), zuzüglich
 
-2.3
-3.
+Stand: 1. Januar 2021
 
-Ruhetage
+-
 
-Zulagen für Ruhetage und Nachtarbeit 5
+Ruhetagszulage
 
-1.1
+-
 
-2.2
+Ruhetagszulage
 
-Mo–Fr
+25
 
-Winterdienst, Pauschale je Winter
-Hauswartspersonen mit öffentlichem Saal oder öffentlicher Aula,
-je Monat
-Präsenzdienst 5
-Pauschale je Stunde
+165.113 Anhang 6
 
-Der gleichzeitige Bezug einer Bereitschaftsdienst- oder Präsenzdienstzulage und einer Ruhetags- oder Nachtzulage ist
-nicht zulässig.
-
-4.
-4.1
+Entlöhnungsverordnung
 
 Mo – Fr
 
 Ruhetage
 
-–
-
-Ruhetagszulage
-
-–
-
-Ruhetagszulage
-
-Nachtarbeitszulage
-
-Ruhetags- und
-Nachtarbeitszulage
-
-Nachtarbeitszulage
-
-Ruhetags- und
-Nachtarbeitszulage
-
-Überzeit
-Grundsätzlich Kompensation,
-zuzüglich
-oder
-Auszahlung (1/2000), zuzüglich
-
-4.2
-
-Während der Nachtarbeit gemäss § 23 Arbeitszeitverordnung
+4.2 Während der Nachtarbeit gemäss
+§ 23 Arbeitszeitverordnung
 Kompensation, zuzüglich
 
+Nachtarbeitszulage
+
+Ruhetags- und
+Nachtarbeitszulage
+
 oder
 Auszahlung (1/2000), zuzüglich
 
-5.
+Nachtarbeitszulage
 
-Verpflegungszulagen
-
-5.1
-
-Morgenessen (Einsatz vor 06.00 und Ende nach 09.00 Uhr)
+Ruhetags- und
+Nachtarbeitszulage
 
 8.80
 
 8.80
 
-5.2
+22.
 
-Hauptmahlzeiten (Mittagessen und Nachtessen)
-
-22.-
-
-22.-
-
-5.3
-
-Nachtverpflegung (Einsatz von mindestens 4 Stunden)
+22.
 
 13.20
 
@@ -192,62 +136,99 @@ Nachtverpflegung (Einsatz von mindestens 4 Stunden)
 
 13.20
 
-5.4 2
-6.
+5. Verpflegungszulagen
+5.1 Morgenessen
+(Einsatz vor 06.00 und Ende nach 09.00 Uhr)
 
-Rucksackverpflegung
+5.2 Hauptmahlzeiten
+(Mittagessen und Nachtessen)
 
-Einsatz privater Personenwagen
+5.3 Nachtverpflegung
+(Einsatz von mindestens 4 Stunden)
 
-6.1
+5.42 Rucksackverpflegung
+6. Einsatz privater Personenwagen
+6.1 Fahrt zum Arbeitsplatz, je km
 
-Fahrt zum Arbeitsplatz, je km (aus Bereitschaftsdienst und bei Arbeitsaufgebot)
+-.70
 
-–.70
+(aus Bereitschaftsdienst und bei
+Arbeitsaufgebot)
 
-6.2 4
-Wildhüter
+6.24 Wildhüter
 Pauschale je Monat
-
-900.-
-
-6.3 4
-Revierförster
+6.34 Revierförster
 Pauschale je Monat
-
-1'200.-
-
-7.
-
-Berufskleider
-Wildhüter, Revierförster, je Jahr
-
+7. Berufskleider, persönliche Ausrüstung6
+7.1 Wildhüter, Revierförster, je Jahr
+7.2 Angehörige des Polizeikorps für
+Einsätze in Zivil, je Jahr
+7.3 Angehörige des Polizeikorps für nicht
+bezogene Uniform, alle drei Jahre
+Wird für einen kleineren Betrag bezogen, wird die Differenz erstattet.
+7.4 Angehörige der Alpinen Einsatzgruppe und der Sondergruppe Intervention für die private Ausrüstung, je
+Jahr
 8.
 
-800.-
+26
 
 Instruktionsdienst
 Entschädigung je Instruktionstag
 
-20.-
+900.
+1‘200.
 
-Endnoten
+800.
+300.
+200.
+
+100.
+
+20.
+
+Entlöhnungsverordnung
+
+9. Haltung von Polizeihunden6
+9.1 Ankaufsentschädigung
+
+Anhang 6 165.113
+
+1‘000.
+
+(nach Bestehen der obligatorischen Wesensprüfung)
+
+9.2 monatliches Futtergeld
+150.
+9.3 Abgangsentschädigung für einsatzfähige Hunde mit
+a) Wesensprüfung
+500.
+b) Brevet A/B
+750.
+c) Brevet C
+1‘000.
+9.4 Die Halterhaftpflichtversicherung, die Tierarztkosten sowie
+die jährliche Hundetaxe gehen zu Lasten des Kantons.
+___________________
 1
 
-Fassung gemäss Regierungsratsbeschluss vom 20. November 2001, A 2001, 1701; in Kraft seit 1. Januar 2002
-
+Fassung gemäss Regierungsratsbeschluss vom 20. November 2001, A 2001, 1701; in
+Kraft seit 1. Januar 2002
 2
-
-Fassung gemäss Regierungsratsbeschluss vom 12. November 2002, A 2002, 1858; in Kraft seit 1. Januar 2003
-
+Fassung gemäss Regierungsratsbeschluss vom 12. November 2002, A 2002, 1858; in
+Kraft seit 1. Januar 2003
 3
-
-Fassung gemäss Regierungsratsbeschluss vom 24. Juni 2003, A 2003, 776; in Kraft seit 1. Januar 2004
-
+Fassung gemäss Regierungsratsbeschluss vom 24. Juni 2003, A 2003, 776; in Kraft seit
+1. Januar 2004
 4
-
-Fassung gemäss Regierungsratsbeschluss vom 3. Februar 2004, A 2004, 167; in Kraft seit 1. Januar 2004
-
+Fassung gemäss Regierungsratsbeschluss vom 3. Februar 2004, A 2004, 167; in Kraft
+seit 1. Januar 2004
 5
+Fassung gemäss Regierungsratsbeschluss vom 15. November 2011, A 2011, 1603; in
+Kraft seit 1. Januar 2012
+6
+Fassung gemäss Regierungsratsbeschluss vom 14. Oktober 2014, A 2014, 1790; in
+Kraft seit 1. November 2014
 
-Fassung gemäss Regierungsratsbeschluss vom 15. November 2011, A 2011, 1605, in Kraft seit 1. Januar 2012
+Stand: 1. Januar 2021
+
+27
