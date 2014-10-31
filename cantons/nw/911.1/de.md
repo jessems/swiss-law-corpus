@@ -3,1409 +3,1213 @@ jurisdiction: "NW"
 number: "911.1"
 title: "Gesetz über das Polizeiwesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/63141/de"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/63144/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12016"
 format: "pdf"
 ---
 
-911.1 Gesetz über das Polizeiwesen (Polizeigesetz, PolG) 20
-vom 26. April 1987 1
-Die Landsgemeinde,
-gestützt auf Art. 52 der Kantonsverfassung,
+911.1 Gesetz über das Polizeiwesen (Polizeigesetz, PolG)
+vom 11. Juni 2014 1
+Der Landrat von Nidwalden,
+gestützt auf Art. 60 der Kantonsverfassung,
 beschliesst:
 I.
 
-AUFGABEN DER POLIZEI
+ALLGEMEINE BESTIMMUNGEN
 
 Art. 1
 
-Grundsatz
+Gegenstand
 
-1 Hauptaufgaben der Polizei sind die Kriminal-, die Verkehrs- und die Sicherheitspolizei.
-2 Dem Bürger leistet die Polizei im Rahmen ihrer Dienstausübung Hilfe.
-3 Die Polizei unterstützt die Behörden bei der Durchsetzung der Rechtsordnung, soweit die Anwendung von Zwang
-gegen Personen oder Sachen eine polizeiliche Mitwirkung erfordert.
-4 Die Polizei erfüllt ferner die Aufgaben, die ihr durch besondere Bestimmungen übertragen sind.
+1 Dieses Gesetz regelt:
 
+1.
+
+die Organisation des Polizeiwesens;
+
+2.
+
+die Aufgaben der Polizei (Kantonspolizei) und die Art und Weise ihrer Aufgabenerfüllung;
+
+3.
+
+die dienstrechtlichen Bestimmungen der Polizei; und
+
+4.
+
+das Erbringen von privaten Sicherheitsdienstleistungen.
+2 Es gilt soweit nicht die Schweizerische Strafprozessordnung (StPO) 2 , die Schweizerische
+
+Jugendstrafprozessordnung (JStPO) 3 oder weitere Erlasse oder Vereinbarungen zur Anwendung gelangen.
 Art. 2
 
-Kriminalpolizei, Staatsschutz
+Organisation
+1. Direktion
 
-1 Die Kriminalpolizei verfolgt Straftaten und wirkt bei deren Verhütung mit.
-2 Der Staatsschutz überwacht auf Anordnung der zuständigen Bundesstellen beziehungsweise des Regierungsrates
-Personen oder Personengruppen, welche die Sicherheit des Staates gefährden.
+1 Die Direktion übt die Aufsicht über das Polizeiwesen aus.
+2 Sie übernimmt alle weiteren ihr durch die Gesetzgebung übertragenen Aufgaben.
 
 Art. 3
 
-Verkehrspolizei
+2. Polizei
 
-Die Verkehrspolizei sorgt für Sicherheit und Ordnung im Verkehr auf öffentlichen Strassen und Gewässern.
-Art. 4
-
-Sicherheitspolizei
-
-Die Sicherheitspolizei hält die öffentliche Sicherheit und Ordnung durch Abwehr von Gefahren und Beseitigung von
-Störungen aufrecht.
-II.
-
-AUFGABENVERTEILUNG
+1 Die Polizei ist ein Amt der zuständigen Direktion.
+2 Sie wird von der Kommandantin oder vom Kommandanten geführt.
+3 Sie hat folgende Aufgaben:
 
 1.
 
-Kantonspolizei
+Aufrechterhaltung der öffentlichen Sicherheit und Ordnung;
+
+2.
+
+Abwehr unmittelbar drohender Gefahren für Mensch, Tier und Umwelt;
+
+3.
+
+Beseitigung eingetretener Störungen;
+
+4.
+
+Verhinderung, Verfolgung und Aufklärung von Straftaten und Mitwirkung bei der Strafuntersuchung;
+
+5.
+
+Amts- und Vollzugshilfe für Verwaltung und Justiz;
+
+6.
+
+Betrieb der kantonalen Alarmstelle sowie Hilfeleistung bei Not und im Katastrophenfall;
+
+7.
+
+Wahrnehmung der Aufgaben der Bewilligungsbehörde im Sinne des Konkordates über private
+Sicherheitsdienstleistungen 4 ;
+
+8.
+
+Erfüllung der weiteren ihr durch die Gesetzgebung übertragenen Aufgaben.
+
+Art. 4
+
+3. Hilfskräfte der Polizei
+
+1 Die Polizei kann Hilfskräfte beiziehen.
+2 Hilfskräfte dürfen keinen polizeilichen Zwang anwenden und keine polizeilichen Massnahmen anordnen oder leiten;
+davon ausgenommen sind vorübergehend mit polizeilichen Aufgaben betraute verdeckte Vorermittler gemäss Art. 48.
 
 Art. 5
 
-Unterstellung
+Gewaltmonopol
 
-1 Die Kantonspolizei bildet ein Amt der zuständigen Direktion
-2 Sie wird nach den Weisungen des Direktionsvorstehers vom Polizeikommandanten geführt.
+1 Hoheitliche Befugnisse übt aus, wer den betroffenen Personen ein Handeln, Unterlassen oder Dulden vorschreibt
+und dieses Verhalten rechtmässig durchsetzen kann.
+2 Die Anwendung von polizeilichem Zwang und die Übertragung hoheitlicher Befugnisse im Bereich der polizeilichen
 
+Massnahmen auf Private ist nur zulässig, soweit ein dem Referendum unterliegender Erlass dies vorsieht.
 Art. 6
 
-Kriminalpolizei, Staatsschutz
+Zusammenarbeit
 
-1 Kriminalpolizei und Staatsschutz sind Sache des Kantons, soweit das Gesetz keine andere Regelung vorsieht.
-2 Die Kriminalpolizei verfolgt, unter Vorbehalt von Verkehrsstrafsachen:
-
-1.
-
-Verbrechen und Vergehen;
-
-2.
-
-Übertretungen.
+1 Die Polizei arbeitet mit den kommunalen und kantonalen Amtsstellen sowie mit den Polizeiorganen und weiteren
+Strafverfolgungsbehörden der anderen Kantone, des Bundes und des Auslands zusammen.
+2 Zwischen der Polizei und den Behörden gemäss Abs. 1 dürfen sachbezogene Daten uneingeschränkt ausgetauscht
+werden.
 
 Art. 7
 
-Verkehrspolizei
+Grenzüberschreitende Polizeieinsätze und polizeiliche Handlungen
+1. Grundsätze
 
-1 Die Verkehrspolizei ist Sache des Kantons, soweit das Gesetz keine andere Regelung vorsieht.
-2 Sie verfolgt Verstösse gegen das Verkehrsrecht.
+1 Die Direktion kann andere Kantone und den Bund um den Einsatz von Polizeikräften im Kanton ersuchen oder den
+Einsatz der Nidwaldner Polizei ausserhalb des Kantons anordnen.
+2 In Fällen von hoher zeitlicher Dringlichkeit oder untergeordneter Bedeutung ist die Kommandantin oder der
+Kommandant zuständig.
+3 Nacheile zur Aufrechterhaltung der öffentlichen Sicherheit und Ordnung sowie zur Gefahrenabwehr oder -beseitigung
+ist zulässig, soweit der betreffende Kanton Gegenrecht gewährt. Die örtliche Polizei ist so bald als möglich zu
+informieren und der Einsatz zu übergeben.
+4 Abweichende Bestimmungen interkantonaler Vereinbarungen bleiben vorbehalten.
 
 Art. 8
 
-Sicherheitspolizei
-1. Objekt- und Begleitschutzmassnahmen
+2. rechtliche Stellung der auswärtigen Polizeiangehörigen
 
-Die Kantonspolizei ist zuständig für:
-1.
+1 Polizeiangehörige anderer Kantone, die im Kanton Nidwalden eingesetzt werden, haben die gleichen Rechte und
+Pflichten wie die Polizeiangehörigen des Kantons Nidwalden.
+2 Personalrechtlich unterstehen sie dem Kanton, der sie angestellt hat.
 
-Massnahmen zum Schutz eidgenössischer, kantonaler und kommunaler Behörden und Einrichtungen;
-
-2.
-
-Begleitschutzmassnahmen, wenn sich hohe Vertreter auswärtiger Behörden und Organisationen im Kanton
-
-aufhalten.
 Art. 9
 
-2. Unterstützung der Gemeinden
+3. rechtliche Stellung der Nidwaldner Polizeiangehörigen ausserhalb des Kantons Nidwalden
 
-Ist eine Gemeinde nicht in der Lage, schwere Gefährdungen und Störungen der öffentlichen Sicherheit und Ordnung zu
-beseitigen, trifft die zuständige Direktion auf Begehren des Gemeinderates oder ausnahmsweise von sich aus die
-erforderlichen Massnahmen.
+1 Die Rechte und Pflichten der Polizeiangehörigen des Kantons Nidwalden richten sich bei Einsätzen in anderen
+Kantonen nach der Rechtsordnung am Einsatzort.
+2 Personalrechtlich unterstehen sie dem Kanton Nidwalden.
+3 Soweit die Polizeiangehörigen durch die am Einsatzort geltenden Bestimmungen über die Haftung für von ihnen
+verursachte Schäden schlechter gestellt werden als bei der Anwendung des Gesetz über die Haftung des
+Gemeinwesens und seiner Funktionäre (Haftungsgesetz) 5 , übernimmt der Kanton den Mehrbetrag.
+
+II.
+
+POLIZEILICHES HANDELN
+
+A.
+
+Allgemeine Grundsätze
+
 Art. 10
 
-Dienstleistungen an Gemeinden
+Polizeiliche Generalklausel
 
-Die Kantonspolizei erfüllt nach Möglichkeit die gemeindepolizeilichen Aufgaben.
-2.
-
-Hilfspolizei
-
+Die Polizei trifft im Einzelfall auch ohne besondere gesetzliche Grundlage jene unaufschiebbaren Massnahmen, die zur
+Abwehr unmittelbar drohender, erheblicher Gefahren für die öffentliche Sicherheit und Ordnung oder zur Beseitigung
+eingetretener, erheblicher Störungen notwendig sind.
 Art. 11
 
-Aufgaben
+Verhältnismässigkeit
 
-1 Kanton und Gemeinden können zur Erfüllung der ihnen zugewiesenen Polizeiaufgaben, ausgenommen im Bereich
-der Kriminalpolizei, unbewaffnete Beamte mit beschränkten polizeilichen Befugnissen einsetzen; das Dienstverhältnis
-dieser Beamten untersteht dem öffentlichen Recht.
-2 Ihre Uniformen, Kennzeichen und Ausweise müssen sich deutlich von denen der Kantonspolizei unterscheiden.
-
-III.
-
-KATASTROPHENEINSATZ
+1 Polizeiliches Handeln muss zur Erfüllung der polizeilichen Aufgaben notwendig und geeignet sein.
+2 Unter mehreren geeigneten Massnahmen sind jene zu ergreifen, welche die betroffenen Personen und die
+Allgemeinheit voraussichtlich am wenigsten beeinträchtigen.
+3 Die Massnahmen dürfen nicht zu einem Nachteil führen, der in einem erkennbaren Missverhältnis zum verfolgten
+Zweck steht.
+4 Massnahmen sind aufzuheben, wenn ihr Zweck erreicht ist oder sich zeigt, dass er nicht erreicht werden kann.
 
 Art. 12
 
-Begriff der Katastrophe
+Adressaten des polizeilichen Handelns
+1. Störer
 
-1 Katastrophen sind Ereignisse wie Naturgeschehen oder schwere Unglücksfälle, die in der Regel überraschend
-eintreten, nicht durch sofort einsetzbare Mittel bewältigt werden können und zur Abwehr der Gefahren für Leben und
-Gesundheit von Menschen oder zum Schutz wichtiger Einrichtungen und Interessen rasches Eingreifen und
-umfangreiche Massnahmen erfordern.
-2 Vorbehalten bleiben die Bestimmungen der Notstandsgesetzgebung 2 .
+1 Das polizeiliche Handeln richtet sich in erster Linie gegen die Person, welche die öffentliche Sicherheit und Ordnung
+unmittelbar stört oder gefährdet oder die für das entsprechende Verhalten einer dritten Person verantwortlich ist.
+
+2 Geht eine Störung oder Gefährdung der öffentlichen Sicherheit und Ordnung unmittelbar von einem Tier oder einer
+Sache aus, richtet sich das polizeiliche Handeln gegen das Tier oder die Sache sowie gegen die Person, welche die
+Herrschaft über das Tier oder die Sache ausübt.
 
 Art. 13
 
-Massnahmen
-1. der Gemeinden
+2. andere Personen
 
-1 Im Katastrophenfall treffen die Gemeinden die erforderlichen Massnahmen.
-2 Die Gemeinden können die Evakuierung gefährdeter Personen anordnen und sind befugt, für deren Unterbringung
-Räume Privater zu requirieren, sofern öffentliche Gebäude nicht ausreichen.
-
-Art. 14
-
-2. der Kantonspolizei
-
-Erfordert ein Ereignis Schutz- und Rettungsmassnahmen, die mit den verfügbaren Mitteln der für den Katastrophenort
-zuständigen öffentlichen Dienste voraussichtlich nicht rechtzeitig bewältigt werden können, trifft die Kantonspolizei die
-sofort erforderlichen Massnahmen und koordiniert die eingesetzten Kräfte.
-Art. 15
-
-3. die zuständige Direktion 12
-
-1 Genügen die verfügbaren staatlichen Mittel voraussichtlich nicht, kann die zuständige Direktion:
-
+Das polizeiliche Handeln darf sich gegen eine andere Person richten, wenn:
 1.
 
-alle geeigneten kommunalen und privaten Organisationen und Personen zur Hilfeleistung aufbieten;
+das Gesetz es vorsieht; oder
 
 2.
 
-alle für die Hilfeleistung benötigten Sachen und Räume von Gemeinden und Privaten requirieren.
-2 Die zuständige Direktion kann die Evakuierung gefährdeter Personen anordnen.
+eine unmittelbar drohende oder eingetretene schwere Störung oder Gefährdung der öffentlichen Sicherheit und
+Ordnung nicht anders abgewehrt oder beseitigt werden kann.
+
+B.
+
+Handlungsweise der Polizei
+
+Art. 14
+
+Benachrichtigung bei Gewahrsam
+
+Nimmt die Polizei eine minderjährige oder umfassend verbeiständete Person in Gewahrsam, benachrichtigt die Polizei
+ohne Verzug die Inhaberin oder den Inhaber der elterlichen Sorge oder Obhut, die Kindes- und
+Erwachsenenschutzbehörde oder eine andere zuständige Stelle.
+Art. 15
+
+Betreten privater Grundstücke und Räume
+
+1 Die Polizei kann zur Erfüllung ihrer Aufgaben private Grundstücke ohne Einwilligung der Person betreten, die am
+Grundstück die Sachherrschaft hat.
+2 Sie kann private Räume ohne Einwilligung des Berechtigten nur zur Abwehr einer gegenwärtigen, erheblichen
+Störung oder Gefahr betreten.
 
 Art. 16
 
-4. des Regierungsrates
+Schutz privater Rechte
 
-1 Der Regierungsrat ist für die weiteren Massnahmen zuständig.
-2 Er entscheidet, ob die Massnahmen gemäss Art. 15 aufrechterhalten werden, bestimmt die Einsatzleitung und setzt
-nötigenfalls einen Führungsstab ein.
+Die Polizei kann zum Schutz privater Rechte ausnahmsweise tätig werden, wenn:
+1.
+
+es die Gesetzgebung vorsieht oder der Bestand der privaten Rechte glaubhaft gemacht wird;
+
+2.
+
+der Schutz durch ein Gericht oder eine Verwaltungsbehörde nicht rechtzeitig zu erlangen ist; und
+
+3.
+
+die Gefährdung oder Störung erheblich ist.
 
 Art. 17
 
-Haftung
+Dokumentationspflicht
 
-Die Haftung für Schäden, die Dritten bei Katastropheneinsätzen wegen Massnahmen des Kantons oder der Gemeinden
-entstanden sind, richtet sich nach dem Haftungsgesetz 3 .
+1 Polizeiliches Handeln ist grundsätzlich zu dokumentieren.
+2 Bei Realakten, die keine Rechte oder Pflichten von Dritten berühren, kann auf die Dokumentation verzichtet werden.
+
 Art. 18
 
-Entschädigung
+Information der Öffentlichkeit
 
-1 Der Kanton leistet den Gemeinden, deren Dienste oder Sachen für einen Katastropheneinsatz ausserhalb ihrer
-
-Gemeinde beansprucht worden sind, eine angemessene Entschädigung; vorbehalten bleibt die Entschädigungsregelung
-der Feuerschutzgesetzgebung 4 .
-2 Privaten, deren Dienste oder Sachen für einen Katastropheneinsatz beansprucht worden sind, wird eine
-Entschädigung geleistet.
-3 Die Geltendmachung und Beurteilung solcher Ansprüche erfolgt im Streitfall nach dem Verfahren gemäss
-Haftungsgesetz.
-
+Die Polizei informiert die Öffentlichkeit, soweit keine schützenswerten, übergeordneten Interessen oder gesetzliche
+Bestimmungen entgegenstehen.
 Art. 19
 
-Vorbereitungen
+Archivierung
 
-1 Der Regierungsrat trifft Vorbereitungen, insbesondere organisatorischer Natur, damit im Katastrophenfall die
-vorhandenen Mittel rasch und zweckmässig eingesetzt und die Hilfsmassnahmen koordiniert werden.
-2 Die Feuerwehren, Sanitätsdienste und andere für Katastropheneinsätze besonders ausgebildete kommunale Dienste
-können zu Übungszwecken aufgeboten werden.
-3 Die Gemeinden können für Ihr Gebiet entsprechende Vorbereitungen treffen.
+1 Die Polizei bietet sämtliche nicht mehr häufig benötigten und von Gesetzes wegen nicht zur Löschung bestimmten
+Daten dem Staatsarchiv zur Archivierung an.
+2 Sie vernichtet unverzüglich sämtliche vom Staatsarchiv als nicht archivwürdig bezeichneten Daten.
 
-IV.
+C.
 
-POLIZEILICHE ZUSAMMENARBEIT MIT ANDEREN KANTONEN UND MIT DEM BUND
+Polizeilicher Zwang
 
 Art. 20
 
 Grundsatz
 
-Die Kantonspolizei arbeitet mit den Polizeidienststellen und Polizeibehörden anderer Kantone und des Bundes
-zusammen; vorbehalten bleibt Art. 21 Absatz 3.
+Die Polizei kann zur Erfüllung ihrer Aufgaben im Rahmen der Verhältnismässigkeit unmittelbaren Zwang gegen
+Personen, Tiere oder Sachen anwenden und geeignete Hilfsmittel, Waffen und Munitionstypen einsetzen.
 Art. 21
 
-Grenzüberschreitender Polizeieinsatz
+Androhung
 
-1 Die zuständige Direktion kann andere Kantone um den Einsatz von Polizeikräften im Kanton ersuchen oder den
-Einsatz der Kantonspolizei ausserhalb des Kantons anordnen:
-
-1.
-
-zur verkehrspolizeilichen Unterstützung, insbesondere zur Verkehrsregelung bei besonderen Anlässen;
-
-2.
-
-zur Durchführung von Kontrollen kriminal- und verkehrspolizeilicher Natur.
-2 Über die gleiche Befugnis verfügt das kantonale Polizeikommando:
-
-1.
-
-bei schweren Verbrechen und schweren Vergehen;
-
-2.
-
-in Katastrophenfällen sowie zu humanitären Zwecken.
-
-3 Gemeindebehörden sind nicht befugt, grenzüberschreitende Polizeieinsätze bei andern Kantonen selbst anzufordern;
-in dringlichen Fällen entscheidet die zuständige Direktion über die Bewilligung.
-4 Vorbehalten bleiben anders lautende Bestimmungen rechtskräftiger Konkordate.
-
+Die Anwendung unmittelbaren Zwangs ist anzudrohen, sofern es die Umstände zulassen.
 Art. 22
 
-Amtshandlungen auswärtiger Polizeibeamter im Kanton
+Fesselung
 
-1 Polizeibeamte anderer Kantone, die im Kanton eingesetzt werden, haben die gleichen Rechte und Pflichten wie die
-Beamten der Kantonspolizei.
-2 Ihre Massnahmen gelten als solche der Kantonspolizei.
+1 Die Polizei darf eine Person mit Fesseln sichern, wenn konkrete Anhaltspunkte bestehen, sie werde:
+
+1.
+
+Menschen angreifen, Widerstand gegen polizeiliche Anordnungen leisten, Tiere verletzen, Sachen beschädigen
+oder solche einer Sicherstellung entziehen;
+
+2.
+
+fliehen, andere befreien oder selbst befreit werden; oder
+
+3.
+
+sich töten oder verletzen.
+2 Bei Transporten dürfen Personen aus Sicherheitsgründen gefesselt werden.
 
 Art. 23
 
-Amtshandlungen nidwaldnerischer Polizeibeamter in andern Kantonen
+Schusswaffengebrauch
 
-1 Die Rechte und Pflichten nidwaldnerischer Polizeibeamter bei Einsätzen in andern Kantonen richten sich nach der
-Rechtsordnung am Einsatzort.
-2 Soweit der Polizeibeamte durch die am Einsatzort geltenden Bestimmungen über die Haftung für von ihm
-verursachte Schäden schlechter gestellt wird als bei der Anwendung von nidwaldnerischem Haftungsrecht, übernimmt
-der Kanton den Mehrbetrag.
-3 Das Dienstverhältnis und die disziplinarische Verantwortlichkeit richten sich nach nidwaldnerischem Recht.
-4 Vorbehalten bleiben anders lautende Bestimmungen rechtskräftiger Konkordate.
+1 Die Polizei macht in einer den Umständen angemessenen Weise von der Schusswaffe Gebrauch, sofern andere
+verfügbare Mittel nicht ausreichen.
+2 Der Gebrauch der Schusswaffe kann insbesondere gerechtfertigt sein:
+
+1.
+
+wenn Polizeiangehörige oder andere Personen in gefährlicher Weise angegriffen oder mit einem gefährlichen
+Angriff unmittelbar bedroht werden;
+
+2.
+
+wenn eine Person ein schweres Verbrechen oder ein schweres Vergehen begangen hat oder eines solchen
+dringend verdächtigt wird und sie fliehen will;
+
+3.
+
+wenn eine Person für andere eine unmittelbar drohende Gefahr an Leib und Leben darstellt und sich der
+Festnahme zu entziehen versucht;
+
+4.
+
+zur Befreiung von Geiseln; oder
+
+5.
+
+zur Verhinderung eines unmittelbar drohenden Verbrechens oder schweren Vergehens an Einrichtungen, die der
+Allgemeinheit dienen und die für die Allgemeinheit wegen ihrer Verletzlichkeit eine besondere Gefahr bilden.
+
+3 Dem Schusswaffengebrauch hat ein deutlicher Warnruf vorauszugehen, sofern der Zweck und die Umstände es
+zulassen.
+4 In Fällen, in denen der Schusswaffengebrauch angezeigt ist, kann ein Warnschuss abgegeben werden, wenn ein
+Warnruf nicht zum Erfolg führte oder besondere Umstände den Warnruf zum vornherein als aussichtslos erscheinen
+lassen.
+5 Sofern es die Umstände erfordern, kann die Schusswaffe auch gegen Tiere und Sachen eingesetzt werden.
 
 Art. 24
-
-Kosten
-
-1 Der Regierungsrat verständigt sich mit den an einem grenzüberschreitenden Polizeieinsatz beteiligten Kantonen über
-die Tragung der Kosten, einschliesslich der Verpflichtungen, die sich aus der Haftung für Schaden und den Leistungen
-bei Krankheit, Unfall, Invalidität oder Tod von Polizeibeamten ergeben.
-
-2 Der Regierungsrat kann mit andern Kantonen Vereinbarungen über die Regelung der Haftung bei
-grenzüberschreitenden Polizeieinsätzen abschliessen, die vom nidwaldnerischen Haftungsrecht abweichen; unzulässig
-sind jedoch abweichende Vereinbarungen, welche:
-
-1.
-
-die Haftung für Schaden beschränken, den jemand im Kanton durch widerrechtliche hoheitliche Verrichtungen der
-Polizei erleidet;
-
-2.
-
-den nidwaldnerischen Polizeibeamten schlechter stellen, als wenn er gemäss nidwaldnerischem Recht haftbar
-würde.
-
-Art. 25
-
-Vereinbarungen
-
-1 Der Landrat kann Vereinbarungen mit andern Kantonen oder dem Bund abschliessen über:
-
-1.
-
-die Zusammenarbeit mit andern Polizeidienststellen und den Betrieb gemeinsamer Einrichtungen;
-
-2.
-
-den grenzüberschreitenden Polizeieinsatz gemäss Art. 21;
-
-3.
-
-den direkten Zugriff auf elektronisch gespeicherte Daten oder gemeinsame elektronische Datensammlungen.
-2 Der Landrat kann den Abschluss von Vereinbarungen gemäss Absatz 1 Ziffer 1 an den Regierungsrat delegieren.
-
-Art. 26
-
-Eidgenössische Intervention
-
-1 Vorbehalten bleiben die in Art. 16 der Bundesverfassung 5 dem Regierungsrat eingeräumten Befugnisse und
-
-übertragenen Verpflichtungen bei gestörter Ordnung im Innern.
-2 Bei Einsätzen aufgrund von Art. 16 der Bundesverfassung 5 sind die Artikel 22 und 23 anwendbar.
-
-V.
-
-DIENSTRECHTLICHE BESTIMMUNGEN
-
-Art. 27
-
-Grundsatz
-
-In den Polizeidienst des Kantons dürfen nur Schweizerbürger aufgenommen werden, welche die erforderlichen
-charakterlichen, geistigen und körperlichen Voraussetzungen erfüllen und eine polizeiliche Grundausbildung
-abgeschlossen haben.
-Art. 28
-
-Ergänzende Vorschriften
-
-Der Landrat erlässt durch Verordnung für die Kantonspolizei Vorschriften über:
-1.
-
-die Aufnahme in den Polizeidienst;
-
-2.
-
-die Ziele der Grundausbildung;
-
-3.
-
-die Weiterbildung;
-
-4.
-
-die Organisation der Kantonspolizei;
-
-5.
-
-die Disziplinarrechtspflege in Fällen, bei denen als Massnahme nur ein Verweis in Frage kommt;
-
-6.
-
-die Bekleidung und Ausrüstung;
-
-7.
-
-das Personalrecht;
-
-8.
-
-den Anspruch auf ausserordentliche Entschädigungen und Arbeitszeitkompensationen;
-
-9.
-
-weitere Belange der Polizei.
-
-Art. 29
-
-Polizeischule
-
-Der Kanton sorgt für die Ausbildung der Kantonspolizei; der Regierungsrat kann den Besuch ausserkantonaler
-Polizeischulen durch Vereinbarungen ordnen.
-Art. 30
-
-Rechtsbeistand
-
-1 Der Regierungsrat kann Beamten und Hilfskräften der Kantonspolizei einen Rechtsbeistand bestellen, wenn gegen
-sie wegen Amtshandlungen ein Strafverfahren eröffnet wird.
-2 Die damit verbundenen Kosten können ganz oder teilweise zurückgefordert werden, wenn der Betroffene schuldig
-gesprochen wird.
-
-VI.
-
-GEFAHRENABWEHR DURCH PRIVATE
-
-Art. 31
-
-Bewilligungspflicht
-
-1 Die gewerbsmässige Ausübung folgender Tätigkeiten auf Kantonsgebiet bedarf einer Bewilligung:
-
-1.
-
-die Bewachung von Personen;
-
-2.
-
-die Bewachung von Grundstücken, Gebäuden, gefährlichen Gütern und Werttransporten;
-
-3.
-
-die Tätigkeit als Privatdetektiv, insbesondere die Überprüfung Dritter und die Informationsbeschaffung über sie.
-
-2 Nicht bewilligungspflichtig sind diese Tätigkeiten, wenn sie zum Selbstschutz durch eigenes Personal ausgeübt
-werden; die Artikel 37 und 38 sind jedoch auch auf solche Tätigkeiten anwendbar.
-3 Die Bewilligung zur Ausübung von Tätigkeiten gemäss Absatz 1 verleiht keine hoheitlichen Befugnisse.
-
-Art. 32
-
-Bewilligungserteilung, Voraussetzungen
-1. natürliche Personen
-
-1 Die zuständige Direktion erteilt die Bewilligung, wenn der Bewerber:
-
-1.
-
-handlungsfähig ist;
-
-2.
-
-einen guten Leumund hat;
-
-3.
-
-das Schweizerbürgerrecht oder eine Niederlassungsbewilligung in der Schweiz besitzt;
-
-4.
-
-den Wohnsitz in der Schweiz hat.
-
-2 Bewilligungen werden nicht erteilt, wenn in den letzten fünf Jahren gegen den Bewerber der Konkurs eröffnet oder
-bei ihm eine fruchtlose Pfändung vollzogen worden ist, sofern er nicht nachweist, dass der Konkurs widerrufen worden
-ist oder sämtliche zu Verlust gekommenen Gläubiger befriedigt sind.
-
-Art. 33
-
-2. juristische Personen und Personengemeinschaften
-
-1 Bei juristischen Personen und Personengemeinschaften erhalten die von ihnen bezeichneten Vertreter die
-Bewilligung, sofern sie die Voraussetzungen gemäss Art. 32 erfüllen und im Unternehmen hauptberuflich in leitender
-Stellung tätig sind.
-2 Angestellte einer juristischen Person oder einer Personengemeinschaft, die Tätigkeiten gemäss Art. 31 Absatz 1
-Ziffern 1 und 3 ausüben, bedürfen ebenfalls einer Bewilligung.
-
-Art. 34
-
-Auflagen
-1. im allgemeinen
-
-Die Bewilligung kann bei der Erteilung oder nachträglich mit Auflagen verbunden werden, die dem Schutz der
-Allgemeinheit und der Auftraggeber oder der Koordination mit der Tätigkeit der Polizei dienen.
-Art. 35
-
-2. Haftpflichtversicherung
-
-Der Landrat kann bestimmen, dass der Bewilligungsinhaber zur Deckung von Schäden aus Tätigkeiten gemäss Art. 31
-Absatz 1 eine Haftpflichtversicherung abschliessen muss; er bestimmt deren Mindestumfang.
-Art. 36
-
-Personal
-
-1 Die Bewilligungsinhaber dürfen nur vertrauenswürdiges Personal mit gutem Leumund beschäftigen.
-2 Bei juristischen Personen und Personengemeinschaften wachen ihre Vertreter gemäss Art. 33 Absatz 1 über die
-korrekte Aufgabenerfüllung des eingesetzten Personals.
-
-Art. 37
-
-Zusammenarbeit mit der Polizei
-
-1 Private, deren Tätigkeit gemäss Art. 31 sich im Einzelfall mit Aufgaben der Polizei überschneidet, sind verpflichtet:
-
-1.
-
-der Polizei Auskunft über getroffene und geplante Massnahmen zu erteilen und alle besonderen Vorkommnisse zu
-melden;
-
-2.
-
-über ihre Wahrnehmungen aus dem Bereich der polizeilichen Tätigkeit Stillschweigen zu bewahren;
-
-3.
-
-alles zu unterlassen, was die Erfüllung der Aufgaben der Polizei beeinträchtigen könnte.
-
-2 Die Polizei entscheidet in solchen Fällen über Art und Ausmass der Zusammenarbeit; sie darf Privaten keine
-Aufgaben der Gefahrenabwehr übertragen, die über deren Auftrag hinausreichen.
-3 Die Polizei kann die Weiterführung einer Tätigkeit von Privaten im Einzelfall untersagen, wenn die öffentliche
-Sicherheit und Ordnung dies erfordern.
-
-Art. 38
-
-Unterscheidbarkeit von der Polizei
-
-1 Was zu Verwechslungen von privatem Wachpersonal und Privatdetektiven mit der Polizei führen könnte, muss
-unterlassen werden.
-2 Erfolgt die Tätigkeit in Uniform, muss diese sich deutlich von jener der Polizei unterscheiden.
-
-Art. 39
-
-Bewilligungsentzug
-
-1 Die zuständige Direktion kann die Bewilligung entziehen, wenn:
-
-1.
-
-die Voraussetzungen für deren Erteilung nicht mehr gegeben sind;
-
-2.
-
-ihm nachträglich Tatsachen zur Kenntnis gelangen, aufgrund derer die Bewilligung hätte verweigert werden
-müssen;
-
-3.
-
-der Bewilligungsinhaber in schwerer Weise die Pflichten verletzt hat, die ihm dieses Gesetz auferlegt.
-
-2 Der Entzug kann auf einen Teil der bewilligungspflichtigen Tätigkeiten beschränkt werden und auf bestimmte oder
-unbestimmte Zeit erfolgen.
-
-Art. 40
-
-Ausserkantonale Bewilligungen
-
-Der Regierungsrat kann von einem andern Kanton erteilte Bewilligungen zur Ausübung von Tätigkeiten gemäss Art. 31
-Absatz 1 anerkennen.
-Art. 41
-
-Befreiung von der Bewilligungspflicht
-
-1 Die zuständige Direktion kann Personen und Unternehmen von der Pflicht zur Einholung einer Bewilligung befreien,
-wenn sie ihre Geschäftstätigkeit ausserhalb des Kantons ausüben, die Durchführung eines bestimmten Auftrages jedoch
-auch ein Tätigwerden im Kanton erfordert.
-2 Die Befreiung ist auf den Einzelfall zu beschränken und zu befristen.
-
-VII.
-
-GRUNDSÄTZE POLIZEILICHEN HANDELNS
-
-Art. 42
-
-Gesetzmässigkeit
-
-Die Polizei erfüllt ihre Aufgaben aufgrund und nach Massgabe der Gesetzgebung.
-Art. 43
-
-Allgemeine Ermächtigung zur Gefahrenabwehr; Verhältnis zu Sonderregelungen
-
-1 Soweit besondere Bestimmungen über das Tätigwerden der Polizei und die zu ergreifenden Massnahmen fehlen
-oder keine abschliessende Regelung enthalten, ist die Polizei befugt, jene Massnahmen zu treffen, die notwendig sind,
-um im Einzelfall eine Störung oder Gefährdung der öffentlichen Sicherheit und Ordnung abzuwehren; sie entscheidet
-dabei nach Massgabe der Art. 44 bis 47, ob und wie die Gefährdung abzuwenden ist.
-2 Fällt die Gefahrenabwehr in die Zuständigkeit einer andern Stelle, darf die Polizei von sich aus nur unaufschiebbare
-Massnahmen treffen.
-
-Art. 44
-
-Verhältnismässigkeit
-
-1 Massnahmen müssen zur Wahrung oder Herstellung des gesetzmässigen Zustandes geeignet sein.
-2 Sie dürfen nicht über das hinausgehen, was zur Erreichung des verfolgten Zweckes erforderlich ist.
-3 Sie dürfen nicht zu einem Nachteil führen, der in einem Missverhältnis zum verfolgten Zweck steht.
-
-Art. 45
-
-Verbot von Lockspitzeln
-
-Die Polizei darf bei der Erfüllung ihrer Aufgaben keine Lockspitzel (Agent provocateur) einsetzen; vorbehalten bleibt Art.
-23 Absatz 2 des Bundesgesetzes über die Betäubungsmittel 6 .
-Art. 46
-
-Adressat von Massnahmen gemäss Art. 43
-1. Grundsatz
-
-1 Polizeiliche Massnahmen gemäss Art. 43 richten sich gegen denjenigen, der unmittelbar die öffentliche Sicherheit
-und Ordnung stört oder gefährdet oder der für das Verhalten eines Dritten verantwortlich ist, das zu einer solchen
-Störung oder Gefährdung führt.
-2 Geht eine Störung oder Gefährdung der öffentlichen Sicherheit und Ordnung unmittelbar von einer Sache aus,
-richten sich die Massnahmen gegen jenen, der als Eigentümer oder aus einem andern Grund die tatsächliche Herrschaft
-über die Sache ausübt.
-
-Art. 47
-
-2. Ausnahme
-
-1 Die Polizei darf Massnahmen gegen andere Personen richten, wenn eine schwere Störung oder eine gegenwärtige
-erhebliche Gefahr durch Vorgehen gegen die gemäss Art. 46 verantwortlichen Personen oder durch Einsatz eigener
-Mittel nicht behoben werden kann oder wenn ein solches Vorgehen zu einer unverhältnismässig grossen Störung der
-öffentlichen Sicherheit und Ordnung oder zu einem unverhältnismässigen Einsatz polizeilicher Mittel führen würde.
-2 Solche Massnahmen dürfen nur aufrechterhalten werden, solange diese Voraussetzungen gegeben sind.
-
-Art. 48
-
-Schutz privater Rechte
-
-Die Polizei wird ausnahmsweise zum Schutz privater Rechte tätig, wenn der geltend gemachte Anspruch hinreichend
-glaubhaft gemacht wird, Schutz durch die zur Entscheidung des streitigen Anspruchs zuständige Behörde nicht
-rechtzeitig zu erlangen ist und wenn ohne polizeiliche Hilfe die Verwirklichung des Rechts voraussichtlich vereitelt oder
-wesentlich erschwert würde; die Polizei trifft dabei nur die für die Durchsetzung des Rechts unaufschiebbar scheinenden
-Massnahmen tatsächlicher Natur.
-Art. 49
-
-Hilfeleistungen Privater
-
-1 Für den Schaden, der Privaten aus Hilfeleistungen bei polizeilichem Eingreifen erwächst, haftet der Kanton.
-2 Wird der Schaden durch einen Dritten verursacht, tritt der Kanton bis zur Höhe seiner Leistungen in die Rechte des
-Anspruchsberechtigten; wirkt dieser bei der Geltendmachung des Rückgriffes nicht mit, kann der Kanton seine
-Leistungen kürzen oder ganz aberkennen.
-3 Die Geltendmachung und Beurteilung solcher Ansprüche erfolgt im Verfahren gemäss Haftungsgesetz 3 .
-
-Art. 50
-
-Information der Bevölkerung
-
-1 Die Polizei ist befugt, die Bevölkerung zu informieren, wenn öffentliche Interessen eine Orientierung gebieten; diese
-Interessen sind gegenüber den Interessen von beteiligten Privaten oder des Kantons abzuwägen.
-2 Bei der Verfolgung von Straftaten richtet sich die Information nach den Bestimmungen der Schweizerischen
-
-Strafprozessordnung (StPO 21 ) und der Jugendstrafprozessordnung (JStPO 22 ). 20
-Art. 51
-
-Ausweispflicht
-
-1 Der Polizeibeamte in Zivil legitimiert sich vor jeder Amtshandlung mit seinem Polizeiausweis, sofern die Umstände es
-zulassen.
-2 Wer polizeilich angehalten wird, kann vom Polizeibeamten in Uniform die Nennung des Namens und der
-Diensteinteilung verlangen; der Polizeibeamte ist verpflichtet, diese Angaben zu machen, sofern die Umstände es
-zulassen.
-
-VIII.
-1.
-
-MASSNAHMEN DER POLIZEI
-Allgemeine Bestimmungen
-
-Art. 52
-
-Verhältnis zu andern Gesetzen
-
-1 Soweit andere Gesetze der Polizei Aufgaben zuweisen, ohne dabei die Befugnisse der Polizei näher zu regeln, ist
-dieses Gesetz anwendbar.
-2 Für die Verfolgung von Straftaten gilt die StPO 21 und JStPO 22 . 20
-
-Art. 53
-
-Zuständigkeit
-1. im allgemeinen
-
-1 Die in diesem Abschnitt vorgesehenen Massnahmen können, soweit nichts anderes bestimmt wird, durch die
-Angehörigen der Kantonspolizei getroffen werden.
-2 Die Hilfspolizei darf in ihrem Aufgabenbereich nur Massnahmen gemäss Art. 55 Absätze 1 und 2, Art. 57 und Art. 63
-
-treffen; ferner stehen ihr die Befugnisse gemäss Art. 71 zu.
-Art. 54
-
-2. für besondere Massnahmen
-
-1 Für die Vornahme erkennungsdienstlicher Massnahmen ist die Kantonspolizei zuständig.
-2 Für den Erlass von Vorführungs- und Festnahmebefehlen sowie den Befehl, Räume zu durchsuchen, sind zuständig:
-
-1.
-
-die Kindes- und Erwachsenenschutzbehörde in ihrem Fachbereich;
-
-2. 23
-
-die Kommandantin oder der Kommandant der Kantonspolizei, deren Stellvertretung oder die Pikettoffizierin
-beziehungsweise der Pikettoffizier in den in diesem Gesetz vorgesehenen Fällen.
-
-3 Vorführungen und Zuführungen sind Sache der Kantonspolizei.
-4 Für die Ausschreibung von Personen mit unbekanntem Aufenthaltsort ist die Kantonspolizei zuständig.
-
-2.
-
-Einzelne Massnahmen
-
-Art. 55
-
-Anhalten, Identitätsfeststellung
-
-1 Zur Erfüllung ihrer Aufgaben kann die Polizei eine Person anhalten, deren Identität feststellen und abklären, ob nach
-ihr oder nach Fahrzeugen oder andern Sachen, die sich in ihrem Gewahrsam befinden, gefahndet wird.
-2 Der Angehaltene muss auf Verlangen seine Personalien angeben, mitgeführte Ausweispapiere vorlegen, Sachen in
-seinem Gewahrsam vorzeigen und zu diesem Zweck Fahrzeuge und andere Behältnisse öffnen.
-3 Der Angehaltene kann zu einer Polizeidienststelle gebracht werden, wenn seine Identität an Ort und Stelle nicht
-sicher oder nur mit erheblichen Schwierigkeiten festgestellt werden kann oder wenn Zweifel an der Richtigkeit seiner
-Angaben, an der Echtheit seiner Ausweispapiere oder am rechtmässigen Besitz von Fahrzeugen oder andern Sachen
-besteht.
-
-Art. 56
-
-Erkennungsdienstliche Massnahmen 15
-
-1 Die Polizei kann nebst den in der StPO 21 vorgesehenen Fällen erkennungsdienstliche Massnahmen vornehmen an
-
-Personen: 20
-1.
-
-deren Identität sich auf andere Weise nicht oder nur mit erheblichen Schwierigkeiten feststellen lässt;
-
-2.
-
-die zu einer unbedingten Freiheitsstrafe verurteilt sind oder gegen die eine freiheitsentziehende sichernde
-Massnahme gemäss dem Strafgesetzbuch 9 verhängt wurde;
-
-3.
-
-die wegen eines Vergehens oder Verbrechens festgenommen oder verhaftet wurden;
-
-4.
-
-die des Landes verwiesen werden, sich in Auslieferungshaft befinden oder gegen die eine Einreisesperre besteht.
-
-2 Erkennungsdienstliche Massnahmen sind insbesondere die Abnahme daktyloskopischer Abdrucke, fotografische
-Aufnahmen, die Feststellung körperlicher Merkmale, Messungen und Handschriftproben sowie die Abnahme von
-genetischen Spurenträgern.
-3 Die Polizei kann darüber hinaus im Rahmen von datenbasierenden Analyse-Recherchen unter anderem auch
-erkennungsdienstliche Massnahmen vornehmen, wenn Tatsachen die Annahme rechtfertigen, dass solche
-Massnahmen zur Aufklärung bereits begangener oder künftiger Vergehen und Verbrechen notwendig sind.
-4 Besteht kein hinreichender Grund für die Registrierung erkennungsdienstlicher Unterlagen, sind deren Vernichtung
-sowie die Entfernung entsprechender Registraturhinweise von Amtes wegen vorzunehmen; Betroffene können bei der
-Direktion die Durchsetzung dieser Bestimmungen verlangen.
-
-Art. 57
-
-Befragung, Auskunftspflicht
-
-1 Die Polizei kann eine Person über Sachverhalte befragen, deren Kenntnis zur Erfüllung einer polizeilichen Aufgabe
-von Bedeutung ist.
-2 Jedermann muss der Polizei jene Auskünfte erteilen, die zur Abwendung einer Gefahr notwendig sind; die
-
-Bestimmungen der StPO 21 über die Zeugnisverweigerungsrechte sind anwendbar. 20
-Art. 58
-
-Vorladung
-
-1 Die Polizei kann eine Person unter Angabe des Zwecks vorladen, wenn dies zur Durchführung
-erkennungsdienstlicher Massnahmen oder einer Befragung notwendig ist.
-
-2 Der Vorgeladene ist auf die Folgen des Nichtbeachtens der Vorladung hinzuweisen.
-
-Art. 59
-
-Vorführung
-
-1 Leistet eine Person einer Vorladung ohne hinreichenden Grund keine Folge, kann die Polizei sie vorführen.
-2 Der Befehl, eine Person einer Polizeidienststelle oder einer andern Stelle vorzuführen, wird durch die zuständige
-Instanz schriftlich erlassen; er enthält insbesondere den Grund der Vorführung und deren Rechtsgrundlage.
-3 In dringenden Fällen kann eine Person auch ohne schriftlichen Befehl vorgeführt werden; der schriftliche Befehl muss
-in einem solchen Fall durch die zuständige Instanz nachgebracht werden.
-
-Art. 60
-
-Zuführung von Minderjährigen und umfassend verbeiständeten Personen 23
-
-Die Polizei führt Minderjährige und umfassend verbeiständete Personen, die sich der elterlichen oder fürsorgerischen
-Aufsicht entziehen, auf Begehren Berechtigter der Inhaberin oder dem Inhaber der elterlichen Sorge, der Beiständin oder
-dem Beistand oder der Kindes- und Erwachsenenschutzbehörde zu.
-Art. 61
-
-Ausschreibung
-
-1 Die Polizei schreibt eine Person aus, deren Aufenthaltsort nicht bekannt ist, wenn:
-
-1.
-
-die Gründe für eine Festnahme gegeben sind;
-
-2. 23
-
-die Gründe für eine Vorführung oder für eine Zuführung von Minderjährigen oder umfassend verbeiständete
-Personen gegeben sind;
-
-3.
-
-sie vermisst wird;
-
-4.
-
-ihr Verhalten den Verdacht begründet, dass sie Verbrechen oder Vergehen, die eine besondere Gefahr bilden,
-begeht oder vorbereitet;
-
-5.
-
-ihr eine amtliche Verfügung oder ein amtlicher Entscheid zugestellt werden muss;
-
-6.
-
-aufgrund anderer Gesetze eine Ausschreibung vorgesehen ist.
-2 Die Ausschreibung stellt klar, ob Festnahme, Aufenthaltsausforschung oder Überwachung verlangt wird.
-3 Die Ausschreibung ist zu widerrufen, sobald der Ausschreibungsgrund nicht mehr besteht.
-
-Art. 61a
-
-Auffinden vermisster Personen 18
-
-1 Die Kantonspolizei kann ausserhalb eines Strafverfahrens zur Auffindung einer vermissten Person eine auf
-Teilnehmeridentifikation und Verkehrsdaten beschränkte Überwachung des Fernmeldeverkehrs anordnen.
-2 Die Voraussetzungen und das Verfahren richten sich nach dem Bundesgesetz betreffend die Überwachung des Post-
-
-und Fernmeldeverkehrs (BÜPF) 19 . 20
-Art. 62
-
-Massnahmen auf Ersuchen von Amtsstellen oder Privaten
-
-1 Ersucht eine Amtsstelle oder ein Privater die Polizei, eine ihrer Aufsicht oder Obhut unterstehende Person
-vorzuführen, festzunehmen oder auszuschreiben, müssen sie dartun, dass die gesetzlichen Voraussetzungen für eine
-solche Massnahme gegeben sind.
-2 Vorbehalten bleibt die Zuständigkeit von Amtsstellen aufgrund anderer Gesetze, in eigener Kompetenz Vorführungsund Festnahmebefehle zu erlassen.
-
-Art. 63
-
-Wegweisung, Fernhaltung
-
-Die Polizei kann vorübergehend Personen von einem Ort wegweisen oder fernhalten, wenn sie:
-1.
-
-ernsthaft und unmittelbar gefährdet sind;
-
-2.
-
-Einsätze zur Wiederherstellung oder Aufrechterhaltung der öffentlichen Sicherheit und Ordnung, insbesondere
-durch Polizeikräfte, Feuerwehr oder Rettungsdienste, behindern;
-
-3.
-
-die Polizei an der Durchsetzung vollstreckbarer Anordnungen hindern.
-
-Art. 64
-
-Gewahrsam, Festnahme
-1. Voraussetzungen
-
-1 Die Polizei kann eine Person in Gewahrsam nehmen, wenn sie in einem die freie Willensbetätigung
-beeinträchtigenden Zustand, im Affekt oder in böser Absicht sich selber, andere Personen oder Sachen ernsthaft und
-unmittelbar gefährdet.
-2 Die Polizei kann eine Person festnehmen:
-
-1.
-
-wenn sie sich einer freiheitsentziehenden Massnahme durch Flucht entzogen hat;
-
-2.
-
-zur Sicherstellung des Vollzugs einer durch die zuständige Instanz angeordnete Wegweisung, Ausweisung,
-Landesverweisung oder Auslieferung.
-3 Vorbehalten bleiben polizeiliche Festnahmen aufgrund anderer Gesetze.
-
-Art. 65
-
-2. Anordnung
-
-1 In dringenden Fällen kann jeder Polizeibeamte von sich aus eine Person in Gewahrsam nehmen; die Massnahme
-darf nicht länger als zwölf Stunden dauern.
-2 Der Festnahmebefehl wird durch die zuständige Instanz schriftlich erlassen; er enthält insbesondere den Grund der
-Festnahme, deren Rechtsgrundlage und eine Belehrung über die Rechte der festzunehmenden Person.
-
-Art. 66
-
-3. Rechte betroffener Personen
-
-1 Jede Person, die aufgrund dieses Gesetzes in Gewahrsam genommen oder festgenommen worden ist, muss sobald
-als möglich über die Gründe der Massnahme unterrichtet werden; ihre Stellungnahme wird in einem Protokoll
-festgehalten.
-2 Die festgenommene Person erhält sobald als möglich Gelegenheit, eine Angehörige oder einen Angehörigen oder
-eine Person ihres Vertrauens zu benachrichtigen, soweit dadurch der Zweck der Massnahme nicht gefährdet wird. Die
-Polizei veranlasst die Benachrichtigung, wenn die festgenommene Person dazu nicht in der Lage ist und die
-Benachrichtigung ihrem mutmasslichen Willen nicht widerspricht. Ist die festgenommene Person minderjährig oder
-umfassend verbeiständet, wird diejenige Person benachrichtigt, der die Sorge für sie obliegt. 23
-3 Die festgenommene Person darf in ihrer Freiheit nicht stärker eingeschränkt werden, als es der Zweck der
-Massnahme erfordert.
-4 Soweit es ihr Gesundheitszustand erfordert, muss sie ärztlich betreut werden.
-
-Art. 67
-
-Durchsuchung von Personen
-
-1 Die Polizei kann eine Person durchsuchen, wenn:
-
-1.
-
-die Gründe für eine polizeiliche Festnahme gegeben sind;
-
-2.
-
-Verdacht besteht, dass sie Sachen in Gewahrsam hat, die von Gesetzes wegen sichergestellt werden dürfen;
-
-3.
-
-es zur sicheren Identitätsfeststellung erforderlich ist;
-
-4.
-
-sie sich erkennbar in einem die freie Willensbetätigung ausschliessenden Zustand befindet und die Durchsuchung
-zu ihrem Schutz erforderlich ist.
-
-2 Die Polizei kann eine Person nach Waffen, gefährlichen Werkzeugen und Explosivstoffen durchsuchen, wenn dies
-zum Schutz dieser Person, des Polizeibeamten oder Dritter erforderlich ist.
-3 Die Durchsuchung soll von einer Person gleichen Geschlechts oder einem Arzt vorgenommen werden, es sei denn,
-sie ertrage keinen Aufschub.
-
-Art. 68
-
-Durchsuchung von Sachen
-
-1 Die Polizei kann Fahrzeuge oder andere Sachen durchsuchen, wenn:
-
-1.
-
-sie sich im Gewahrsam einer Person befindet, die gemäss Art. 67 durchsucht werden darf;
-
-2.
-
-Verdacht besteht, dass sich in ihnen eine Person befindet, die widerrechtlich festgehalten wird oder die
-festgenommen werden darf;
-
-3.
-
-Verdacht besteht, dass sich in ihnen ein Gegenstand befindet, der sichergestellt werden darf.
-2 Bei der Durchsuchung von Aufzeichnungen sind Art. 246–248 StPO 21 anzuwenden. 20
-
-Art. 69
-
-Durchsuchung von Räumen
-1. Voraussetzungen
-
-Die Polizei kann Räume ohne Einwilligung des Berechtigten nur durchsuchen:
-1.
-
-zur Abwehr einer gegenwärtigen erheblichen Gefahr;
-
-2.
-
-wenn Verdacht besteht, dass sich dort eine Person befindet, die widerrechtlich festgehalten wird;
-
-3.
-
-wenn Verdacht besteht, dass sich dort eine Person oder eine Sache befindet, die festgenommen beziehungsweise
-sichergestellt werden darf.
-
-Art. 70
-
-2. Verfahren 23
-
-1 Die Durchsuchung ist unter möglichster Schonung von Räumen, Einrichtungen und Sachen vorzunehmen.
-2 Die Durchsuchung von Räumen wird durch die zuständige Instanz angeordnet; in dringenden Fällen kann jede
-Polizistin oder jeder Polizist von sich aus eine Durchsuchung vornehmen.
-3 Die Inhaberin oder der Inhaber des zu durchsuchenden Raumes soll bei der Durchsuchung anwesend sein; ist diese
-beziehungsweise dieser abwesend, soll eine Verwandte oder ein Verwandter, eine volljährige, nicht umfassend
-verbeiständete Hausbewohnerin oder ein volljähriger, nicht umfassend verbeiständeter Hausbewohner oder eine
-Urkundsperson beigezogen werden.
-4 Der Inhaberin beziehungsweise dem Inhaber oder ihrer beziehungsweise seiner Vertretung wird der Grund der
-Durchsuchung unverzüglich bekanntgegeben, soweit dadurch der Zweck der Massnahme nicht gefährdet wird.
-5 Der Grund der Durchsuchung wird der oder dem Betroffenen schriftlich mitgeteilt; über die Durchsuchung wird ein
-Protokoll geführt.
-
-Art. 71
-
-Betreten von Räumen und Grundstücken
-
-1 Die Polizei darf Räume, die der Allgemeinheit zugänglich sind, betreten.
-2 Die Polizei darf private Grundstücke betreten, wenn dies zu ihrer Aufgabenerfüllung notwendig ist.
-
-Art. 71a
-
-Einsatz optischer Überwachungsgeräte 13
-
-1 Die Polizei kann zur Verhütung und allfälligen Beweissicherung von Straftaten in allgemein zugänglichen Bereichen
-optische Überwachungsgeräte einsetzen.
-2 Besteht kein hinreichender Grund für die Aufbewahrung oder Registrierung dieser Aufzeichnungen, sind diese von
-Amtes wegen zu entfernen und zu vernichten.
-
-Art. 72
-
-Sicherstellung
-1. Voraussetzungen
-
-Die Polizei kann eine Sache sicherstellen, um:
-1.
-
-eine Gefahr abzuwehren;
-
-2.
-
-eine missbräuchliche Verwendung durch eine festgenommene Person zu verhindern;
-
-3.
-
-den Eigentümer oder den rechtmässigen Besitzer vor Verlust oder Beschädigung zu schützen.
-
-Art. 73
-
-2. Durchführung
-
-1 Der Grund der Sicherstellung wird dem Betroffenen schriftlich mitgeteilt.
-2 Über die sichergestellten Sachen ist ein Verzeichnis anzulegen.
-3 Die Sachen werden gekennzeichnet und in amtliche Verwahrung genommen.
-
-Art. 74
-
-3. Aufhebung
-
-1 Sobald der Grund für die Sicherstellung dahingefallen ist, werden die Sachen zurückgegeben; vorbehalten bleibt Art.
-
-77.
-2 Im Falle von Art. 72 Ziffer 3 erfolgt die Rückgabe an denjenigen, der sich über seine Berechtigung ausweist. Erheben
-mehrere Personen Anspruch auf eine zurückzugebende Sache oder ist die Berechtigung sonst zweifelhaft, wird den
-Ansprechern eine Frist zur Erwirkung eines richterlichen Herausgabebefehls angesetzt. Nach unbenutztem Ablauf dieser
-
-Frist wird die Verwahrung aufgehoben und die Sache der Person zurückgegeben, bei welcher sie sichergestellt worden
-ist.
-Art. 75
-
-4. Verwertung
-
-1 Eine sichergestellte Sache, auf die niemand Anspruch erhebt, darf durch die Polizei frühestens drei Monate nach
-erfolgter Mitteilung der Aufhebung der Sicherstellung verwertet werden; die Verwertung kann früher erfolgen, wenn:
-
-1.
-
-die Sache schneller Wertverminderung ausgesetzt ist;
-
-2.
-
-ihre Verwahrung mit erheblichen Kosten oder Schwierigkeiten verbunden ist;
-
-3.
-
-sie vom Berechtigten trotz Aufforderung nicht binnen angemessener Frist abgeholt wird.
-
-2 Die Sache ist durch öffentliche Versteigerung zu verwerten; bleibt die Versteigerung erfolglos, wäre sie von
-vornherein ausssichtslos oder würden die Kosten der Versteigerung voraussichtlich den zu erwartenden Erlös
-übersteigen, kann die Sache freihändig verkauft werden.
-3 Der Erlös tritt an die Stelle der verwerteten Sache.
-4 Sachen, deren Verwertung nicht möglich ist, können vernichtet werden, insbesondere wenn sie erhebliche
-Verwahrungskosten verursachen.
-5 Die frühere Verwertung und die Vernichtung bedürfen der Zustimmung des Vorstehers der zuständigen Direktion.
-
-Art. 76
-
-5. Einziehung
-
-1 Der Richter verfügt die Einziehung von Sachen, welche die Sicherheit von Menschen gefährden.
-2 Er kann anordnen, dass sie unbrauchbar gemacht oder vernichtet werden müssen.
-3 Sein Entscheid ist endgültig.
-
-Art. 77
-
-6. Kosten
-
-1 Die Polizei auferlegt die Kosten der Sicherstellung und Verwahrung den gemäss Art. 46 verantwortlichen Personen.
-2 Die Herausgabe der Sache kann von der Zahlung der Kosten abhängig gemacht werden.
-3 Wird die Bezahlung der Kosten nach erfolgloser Ansetzung einer angemessenen Frist verweigert, kann eine
-Verwertung erfolgen.
-
-3.
-
-Rekursrecht
-
-Art. 78
-
-Anfechtbare Anordnungen
-
-1 Von den Anordnungen dieses Abschnittes können mit Beschwerde angefochten werden:
-
-1.
-
-die Abweisung von Begehren über die Vernichtung erkennungsdienstlicher Unterlagen und Entfernung
-entsprechender Registraturhinweise;
-
-2.
-
-die Vorführung;
-
-3.
-
-die Durchsuchung von Räumen;
-
-4.
-
-die Sicherstellung von Sachen unter Einschluss der Kostenregelung.
-2 Vorbehalten bleiben die bei einzelnen Massnahmen vorgesehenen besonderen Rechtsmittel.
-
-Art. 79
-
-Beschwerdeinstanz
-
-1 Beschwerdeinstanzen sind:
-
-1.
-
-bei Anordnungen der Kantonspolizei die zuständige Direktion;
-
-2.
-
-bei Anordnungen und Entscheiden der zuständigen Direktion der Regierungsrat.
-2 Der Entscheid des Regierungsrates ist endgültig.
-
-Art. 80
-
-Beschwerdegründe
-
-Mit der Beschwerde können alle Mängel des Verfahrens und der angefochtenen Verfügung geltend gemacht werden.
-
-Art. 81
-
-Frist, Wirkung der Beschwerdeerhebung
-
-1 Die Beschwerde muss binnen 20 Tagen nach erfolgter Zustellung der anfechtbaren Anordnung bei der
-Beschwerdeinstanz schriftlich eingereicht werden; in den Fällen von Art. 78 Absatz 1 Ziffern 3 und 4 beginnt die Frist mit
-der schriftlichen Mitteilung des Grundes der Massnahme zu laufen.
-2 Die Beschwerde hat keine aufschiebende Wirkung.
-
-Art. 82
-
-Anwendbarkeit der Verwaltungsrechtspflegeverordnung
-
-Für die Zulassung zur Beschwerde, den Inhalt der Beschwerdeschrift und das Beschwerdeverfahren gelten die
-Bestimmungen der Verwaltungsrechtspflegeverordnung 10 über die Beschwerde.
-IX.
-
-POLIZEILICHE DATEN
-
-Art. 83
-
-Polizeiliche Daten 16
-
-1 Die Polizei führt im Rahmen der Datenschutzgesetzgebung 17 die zur Erfüllung ihrer Aufgaben notwendigen
-Datensammlungen; sie kann dazu insbesondere auch besonders schützenswerte Daten und Persönlichkeitsprofile
-bearbeiten, soweit es zur Erfüllung ihrer Aufgaben unentbehrlich ist.
-2 Sie kann anderen Polizeiorganen zu deren Aufgabenerfüllung Auskünfte erteilen und Daten weitergeben.
-3 An andere Verwaltungsbehörden, an Strafverfolgungsbehörden und an Gerichte dürfen Daten nur weitergegeben
-werden, wenn dies zu deren Aufgabenerfüllung erforderlich ist oder wenn die Polizei durch besondere Bestimmungen
-dazu verpflichtet ist.
-4 Verwaltungs- und Strafverfolgungsbehörden sowie Gerichte gewähren der Polizei zur Erfüllung deren Aufgaben
-Einsicht in ihre Akten oder erteilen die notwendigen Auskünfte und geben ihnen die nötigen Daten weiter.
-
-Art. 84
-
-Abrufverfahren 16
-
-Die Einwohnerkontrollen geben der Polizei durch ein Abrufverfahren Daten zur Personenidentifikation bei sicherheitsund kriminalpolizeilichen Ermittlungen bekannt.
-Art. 85 –89
-X.
-
-… 16
-
-ZWANGSANWENDUNG UND STRAFEN
-
-Art. 90
-
-Unmittelbarer Zwang
-1. Voraussetzungen
-
-Zur Abwehr von Gefahren, zur Durchsetzung polizeilicher Massnahmen sowie in den Fällen von Art. 1 Absatz 3 kann
-nötigenfalls unmittelbarer Zwang gegen Personen oder Sachen angewendet werden, wenn andere Mittel nicht in
-Betracht kommen, keinen Erfolg versprechen oder unzweckmässig sind.
-Art. 91
-
-2. Androhung
-
-1 Unmittelbarer Zwang muss vor seiner Anwendung so rechtzeitig angedroht werden, dass die betroffene Person
-Gelegenheit erhält, die an sie gerichtete Anordnung ohne Zwangsanwendung zu befolgen, und dass sich Unbeteiligte
-entfernen können.
-2 Von der Androhung kann abgesehen werden, wenn die Umstände sie nicht zulassen, insbesondere wenn die
-sofortige Anwendung des Zwangsmittels zur Abwehr einer Gefahr notwendig oder wenn die bevorstehende polizeiliche
-Zwangsanwendung offensichtlich ist.
-
-Art. 92
-
-Schusswaffengebrauch
-1. bewaffnete Dienstausübung
-
-1 Der Dienst der Polizei erfolgt bewaffnet.
-2 Davon ausgenommen ist die Hilfspolizei.
-
-Art. 93
-
-2. Voraussetzungen
-
-Die Polizei macht, sofern andere verfügbare Mittel nicht ausreichen, in einer den Umständen angemessenen Weise von
-der Schusswaffe Gebrauch, wenn:
-1.
-
-sie in gefährlicher Weise angegriffen oder mit einem gefährlichen Angriff unmittelbar bedroht wird;
-
-2.
-
-andere Personen in gefährlicher Weise angegriffen oder mit einem gefährlichen Angriff unmittelbar bedroht werden;
-
-3.
-
-die dienstlichen Aufgaben nicht anders als durch Schusswaffengebrauch auszuführen sind, insbesondere:
-a)
-
-wenn Personen, welche ein schweres Verbrechen oder ein schweres Vergehen begangen haben oder eines
-solches dringend verdächtigt werden, sich der Festnahme oder einem bereits angeordneten Freiheitsentzug
-durch Flucht zu entziehen versuchen;
-
-b)
-
-wenn sie aufgrund von Informationen oder eigenen Feststellungen annehmen darf oder muss, dass Personen
-für andere eine unmittelbar drohende Gefahr an Leib und Leben darstellen und sich solche Personen der
-Festnahme oder einem bereits angeordneten Freiheitsentzug durch Flucht zu entziehen versuchen;
-
-c)
-
-zur Befreiung von Geiseln;
-
-d)
-
-zur Verhinderung eines unmittelbar drohenden schweren Verbrechens;
-
-e)
-
-zur Verhinderung eines unmittelbar drohenden schweren Vergehens an Einrichtungen, die der Allgemeinheit
-dienen oder die für die Allgemeinheit wegen ihrer Verletzlichkeit eine besondere Gefahr bilden.
-
-Art. 94
-
-3. Warnung
-
-Dem Schusswaffengebrauch muss eine deutliche Warnung vorangehen, sofern der Zweck und die Umstände es
-zulassen.
-Art. 95
 
 Hilfeleistung
 
 Wird unmittelbar Zwang angewendet, muss Verletzten, soweit die Umstände es zulassen, Beistand geleistet und
 ärztliche Hilfe verschafft werden.
-Art. 96
+III.
 
-Strafbestimmung
+POLIZEILICHE MASSNAHMEN
 
-1 Mit Busse 14 wird bestraft:
+A.
+
+Informationsbericht zur Person und Personennachforschung
+
+Art. 25
+
+Informationsbericht zur Person
+
+1 Die Polizei erstellt für die Verwaltungs- und für die Strafverfolgungsbehörden sowie für zivile und militärische Stellen
+auf deren Gesuch hin einen Informationsbericht zur Person, sofern:
 
 1.
 
-wer die Polizei in der Ausübung ihres Dienstes stört, ihren Anordnungen nicht nachkommt oder deren Zweck
-vereitelt;
+das Gesetz dies ausdrücklich vorsieht;
 
 2.
 
-wer bei Unglücken oder Gefahr der Aufforderung eines Polizeibeamten, Hilfe zu leisten, nicht nachkommt, obwohl
-ihm die Hilfeleistung nach den Umständen zugemutet werden kann;
+es für die Erfüllung einer in der Gesetzgebung umschriebenen Aufgabe der Gesuchstellenden unentbehrlich ist;
+oder
 
 3.
 
-wer andere davon abhält, solche Hilfe zu leisten oder sie dabei stört;
+die betroffene Person im Einzelfall ausdrücklich eingewilligt oder ihre Daten allgemein zugänglich gemacht hat.
 
-4.
+2 Das Gesuch hat den Zweck des Informationsberichts zur Person, die gesetzliche Grundlage und die Art der
+verlangten Information zu enthalten.
+3 Die Polizei macht Erhebungen bei Amtsstellen und bei der betroffenen Person.
+4 Dritte werden nur ausnahmsweise und mit ausdrücklichem Auftrag der ersuchenden Stelle befragt. Die betroffene
+Person muss der Befragung Dritter nicht zustimmen.
+5 Die Berichte müssen sachlich sein.
 
-wer unter Hinweis auf Art. 292 des Schweizerischen Strafgesetzbuches 9 der Pflicht zur Hilfeleistung gemäss Art.
-15 Absatz 1 Ziffer 1 nicht nachkommt oder sich der Requisition widersetzt;
+Art. 26
 
-5.
+Personennachforschung
 
-wer eine Tätigkeit, die gemäss Art. 31 bewilligungspflichtig ist, ohne Bewilligung ausübt oder den in diesem Gesetz
-oder in Auflagen zur Bewilligung festgesetzten Pflichten des Bewilligungsinhabers zuwiderhandelt;
+1 Die Polizei forscht mit geeigneten Mitteln nach einer Person, wenn:
 
-6.
-
-wer bei der Identitätskontrolle oder Befragung durch die Polizei oder bei polizeilichen Durchsuchungsmassnahmen
-seine Mitwirkung verweigert, obwohl er dazu verpflichtet ist;
-
-7.
-
-wer bei der Identitätskontrolle oder Befragung durch die Polizei unrichtige Angaben macht;
-
-8.
-
-wer einer polizeilichen Vorladung ohne hinreichenden Grund keine Folge leistet.
-2 Versuch und Gehilfenschaft sind strafbar.
-3 Bei Übertretungen gemäss Absatz 1 Ziffern 5 und 8 ist auch die fahrlässige Begehung der Tat strafbar.
-
-Art. 97
-
-Verhältnis von Strafen und Massnahmen
-
-Massnahmen zur Herbeiführung des rechtmässigen Zustandes sind unabhängig vom Strafverfahren und der Bestrafung
-zulässig.
-XI.
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-Art. 98
-
-Änderung bisherigen Rechts
-
-Die nachstehenden Gesetze werden wie folgt geändert:
 1.
 
-Gesetz vom 25. April 1971 über die Haftung des Gemeindewesens und seiner Funktionäre (Haftungsgesetz 3 ):
-Art. 4 …
+mindestens eine der Voraussetzungen für den polizeilichen Gewahrsam gegeben ist;
 
 2.
 
-Gesetz vom 25. April 1976 über Handel, Gewerbe und Industrie (Gewerbegesetz 11 ): Art. 9 Abs. 1 Ziff. 8 …
+Anhaltspunkte bestehen, sie könnte verunfallt oder Opfer eines Verbrechens oder Vergehens geworden sein;
 
-Art. 99
+3.
 
-Übergangsbestimmung
+diese der Polizei sachdienliche Informationen zu einer vermissten oder gesuchten Person geben könnte; oder
 
-Personen, die eine bewilligungspflichtige Tätigkeit gemäss Art. 31 ausüben, müssen binnen einem Jahr nach
-Inkrafttreten dieses Gesetzes eine Bewilligung einholen.
-Art. 100
+4.
+
+die Gesetzgebung dies vorsieht.
+2 Erfolgt die Personennachforschung mittels Ausschreibung, wird diese widerrufen, sobald der Grund entfällt.
+
+3 Für die erfolgreiche Mitwirkung Privater bei der Personennachforschung kann die Polizei eine Belohnung aussetzen.
+Soll die Belohnung höher als Fr. 10'000.– ausfallen, bedarf ihre Aussetzung der Genehmigung des Regierungsrates.
+4 Gegen den Entscheid, der Helferin oder dem Helfer eine Belohnung zu gewähren, kann nicht Beschwerde geführt
+werden.
+
+B.
+
+Personenkontrollen, Identitätsfeststellung und erkennungsdienstliche Behandlung
+
+Art. 27
+
+Personenkontrolle, Identitätsfeststellung
+
+1 Die Polizei kann eine Person kontrollieren, um deren Identität festzustellen, sie kurz zu befragen, und abzuklären, ob
+nach ihr oder nach Fahrzeugen, anderen Sachen oder Tieren, die sie bei sich hat, gefahndet wird.
+2 Die zu kontrollierende Person ist verpflichtet, Angaben zur Person zu machen, mitgeführte Ausweis- und
+Bewilligungspapiere vorzuzeigen und Behältnisse und Fahrzeuge zu öffnen.
+3 Die Polizei kann die Person zum Polizeigebäude bringen, wenn die Abklärungen gemäss Abs. 1 vor Ort nicht
+eindeutig oder nur mit erheblichen Schwierigkeiten vorgenommen werden können oder wenn zweifelhaft ist, ob die
+Angaben richtig oder die Ausweis- und Bewilligungspapiere echt sind.
+
+Art. 28
+
+Erkennungsdienstliche Behandlung
+
+1 Die Polizei kann, sofern die Feststellung der Identität einer Person mit anderen vorhandenen Mitteln nicht oder nur
+mit erheblichen Schwierigkeiten erfolgen kann, ausserhalb eines Strafverfahrens:
+
+1.
+
+visuelle Aufnahmen machen;
+
+2.
+
+Körpermerkmale einer Person feststellen;
+
+3.
+
+Abdrücke von Körperteilen nehmen;
+
+4.
+
+Handschriften- oder Sprachproben nehmen; oder
+
+5.
+
+DNA-Analysen erstellen.
+
+2 Vorbehältlich besonderer gesetzlicher Regelungen sind erkennungsdienstlich erhobene Daten zu vernichten, sobald
+die Identität der Person festgestellt wurde oder der Grund für die Erhebung der Daten weggefallen ist.
+
+C.
+
+Polizeiliches Aufgebot und Befragung
+
+Art. 29
+
+Polizeiliches Aufgebot
+
+1 Die Polizei kann eine Person unter Nennung des Grundes insbesondere für Befragungen, Identitätsfeststellungen
+oder erkennungsdienstliche Behandlungen sowie für die Herausgabe von Sachen aufbieten.
+2 Es sind keine besonderen Formvorschriften und Fristen zu beachten.
+
+Art. 30
+
+Befragung
+
+Die Polizei kann eine Person ohne Beachtung besonderer Formvorschriften zu Sachverhalten befragen.
+D.
+
+Wegweisung und Fernhaltung
+
+Art. 31
+
+Wegweisung, Fernhaltung
+
+1 Die Polizei kann eine Person von einem öffentlichen Ort wegweisen oder für längstens 24 Stunden fernhalten, wenn:
+
+1.
+
+die Person oder eine Ansammlung von Personen, der sie angehört, die öffentliche Sicherheit und Ordnung stört
+oder gefährdet;
+
+2.
+
+die Person oder eine Ansammlung von Personen, der sie angehört, Dritte erheblich belästigt, gefährdet oder
+unberechtigterweise an der bestimmungsgemässen Nutzung des öffentlich zugänglichen Raumes hindert;
+
+3.
+
+Einsatzkräfte wie Polizei, Feuerwehr oder Rettungskräfte behindert oder gefährdet werden;
+
+4.
+
+die Person selber ernsthaft und unmittelbar gefährdet ist; oder
+
+5.
+
+die Wahrung der Rechte von Personen dies erfordert.
+2 In besonderen Fällen, insbesondere bei Ausführungs-, Fortsetzungs- oder Wiederholungsgefahr der Gefährdung
+
+oder Störung, kann die Polizei das Verbot unter Androhung der Straffolgen von Art. 292 Strafgesetzbuch (StGB) 6 für
+höchstens 14 Tage verfügen.
+E.
+
+Zu- und Rückführung
+
+Art. 32
+
+Zuführung
+
+Auf Ersuchen der zuständigen Stelle führt die Polizei eine Person dieser Stelle oder einer anderen Stelle zu.
+Art. 33
+
+Zuführung von minderjährigen oder umfassend verbeiständeten Personen
+
+1 Die Polizei kann eine minderjährige oder umfassend verbeiständete Person in ihre Obhut nehmen, wenn die Person:
+
+1.
+
+sich der elterlichen oder der kindes- und erwachsenenschutzrechtlichen Aufsicht entzieht;
+
+2.
+
+sich an Orten aufhält, wo ihr eine Gefahr für ihre körperliche, sexuelle oder psychische Integrität droht; oder
+
+3.
+
+Anzeichen von Alkohol-, Betäubungsmittel-, oder sonstigem Suchtmittelmissbrauch aufweist.
+
+2 Die Polizei führt die Person ohne Verzug der Inhaberin oder dem Inhaber der elterlichen Sorge oder Obhut, der
+Kindes- und Erwachsenenschutzbehörde oder einer anderen zuständigen Stelle zu.
+3 Zuführungen gemäss Abs. 2 können auch bei minderjährigen oder umfassend verbeiständeten Personen erfolgen,
+die in Gewahrsam genommen worden sind.
+
+Art. 34
+
+Rückführung von ausreisepflichtigen Personen
+
+Die Polizei vollzieht die in die Zuständigkeit des Kantons Nidwalden fallenden Rückführungen von ausreisepflichtigen
+Ausländerinnen und Ausländern.
+F.
+
+Polizeilicher Gewahrsam
+
+Art. 35
+
+Voraussetzungen
+
+Die Polizei kann eine Person für höchstens 24 Stunden in Gewahrsam nehmen, wenn:
+1.
+
+sie sich selber, andere Personen, Tiere oder Sachen ernsthaft und unmittelbar gefährdet;
+
+2.
+
+sie sich in einem die freie Willensbildung beeinträchtigenden Zustand befindet;
+
+3.
+
+dadurch weitere Störungen der öffentlichen Sicherheit und Ordnung vermieden werden können;
+
+4.
+
+voraussichtlich eine fürsorgerische Unterbringung anzuordnen ist;
+
+5.
+
+sie sich einer Freiheitsstrafe oder einer freiheitsentziehenden Massnahme durch Flucht entzogen hat; oder
+
+6.
+
+dies zur Sicherstellung einer Zu- oder Rückführung notwendig ist.
+
+Art. 36
+
+Durchführung
+
+1 Hat die Polizei eine Person in Gewahrsam genommen, gibt sie ihr unverzüglich den Grund dafür bekannt.
+2 Sie gibt ihr Gelegenheit, eine ihr nahestehende Person zu benachrichtigen oder benachrichtigen zu lassen, sofern
+dadurch der Zweck des polizeilichen Gewahrsams nicht gefährdet wird.
+
+Art. 37
+
+Richterliche Überprüfung
+
+1 Die Rechtmässigkeit des Freiheitsentzuges ist auf Antrag der betroffenen Person so rasch als möglich richterlich zu
+überprüfen.
+2 Zuständig ist das Verwaltungsgericht als Einzelgericht.
+
+G.
+
+Durchsuchungen
+
+Art. 38
+
+Personen
+
+1 Die Polizei kann in oder an der Kleidung einer Person, an der Körperoberfläche oder in den ohne Hilfsmittel
+einsehbaren Körperöffnungen und Körperhöhlen nach Sachen oder Spuren suchen, wenn:
+
+1.
+
+dies zum Schutz von Polizeiangehörigen oder anderer Personen oder von Sachen von namhaftem Wert erforderlich
+ist;
+
+2.
+
+ein Grund für einen polizeilichen Gewahrsam dieser Person gegeben ist;
+
+3.
+
+konkrete Anhaltspunkte bestehen, dass sie sicherzustellende Sachen bei sich hat;
+
+4.
+
+es zur Feststellung ihrer Identität erforderlich ist; oder
+
+5.
+
+sie sich in einem die freie Willensbildung ausschliessenden Zustand oder in hilfloser Lage befindet und die
+Durchsuchung zu ihrem Schutz erforderlich ist.
+
+2 Die Durchsuchung wird von einer Person gleichen Geschlechts vorgenommen, es sei denn, die Massnahme ertrage
+keinen Aufschub.
+3 Weitergehende körperliche Untersuchungen, insbesondere im Intimbereich, sind unter den Voraussetzungen gemäss
+Abs. 1 Ziff. 1–5 zulässig. Die Polizei beauftragt damit eine Ärztin oder einen Arzt.
+
+Art. 39
+
+Sachen
+
+1 Die Polizei kann Fahrzeuge, Behältnisse und andere Sachen öffnen und durchsuchen, wenn:
+
+1.
+
+dies zum Schutz der Polizeiangehörigen oder anderen Personen erforderlich ist;
+
+2.
+
+Anhaltspunkte bestehen, dass sich Personen darin befinden, die in Gewahrsam genommen werden können oder
+die hilflos sind;
+
+3.
+
+konkrete Anhaltspunkte bestehen, dass sich sicherzustellende Tiere oder Sachen darin befinden; oder
+
+4.
+
+dies zur Ermittlung der Berechtigung an Tieren sowie Fahrzeugen oder anderen Sachen erforderlich ist.
+2 Die Durchsuchung erfolgt nach Möglichkeit in Gegenwart der Person, welche die Sachherrschaft ausübt.
+
+Art. 40
+
+Räume
+
+1 Die Polizei kann Räume durchsuchen, wenn die Umstände ein sofortiges Handeln nötig machen, um:
+
+1.
+
+eine gegenwärtige erhebliche Gefahr für Leib und Leben oder die Freiheit einer Person abzuwehren;
+
+2.
+
+Tiere oder Sachen von namhaftem Wert zu schützen; oder
+
+3.
+
+eine Person in Gewahrsam zu nehmen, wenn konkrete Anhaltspunkte bestehen, dass sie sich in den zu
+durchsuchenden Räumen befindet.
+
+2 Soweit es die Umstände zulassen, zieht die Polizei für die Durchsuchung des Raumes die Besitzerin oder den
+Besitzer bei.
+3 Ist die Besitzerin oder der Besitzer abwesend, zieht die Polizei eine volljährige, nicht umfassend verbeiständete
+Angehörige oder Mitbewohnerin, einen volljährigen, nicht umfassend verbeiständeten Angehörigen oder Mitbewohner
+oder eine Urkundsperson bei.
+
+H.
+
+Sicherstellung von Tieren und Sachen
+
+Art. 41
+
+Voraussetzungen
+
+Die Polizei kann Tiere und Sachen sicherstellen:
+1.
+
+um eine erhebliche Gefahr abzuwehren;
+
+2.
+
+zum Schutz privater Rechte gemäss Art. 16; oder
+
+3.
+
+um zu verhindern, dass eine in Gewahrsam genommene Person sie missbräuchlich verwendet.
+
+Art. 42
+
+Rückgabe
+
+1 Ist der Grund für die Sicherstellung dahingefallen, gibt die Polizei die sichergestellten Tiere und Sachen zurück.
+2 Erheben mehrere Personen Anspruch darauf oder ist die Berechtigung einer Person aus anderen Gründen
+zweifelhaft, so setzt ihnen die Polizei Frist zur gerichtlichen Klage an. Nach unbenutztem Ablauf dieser Frist gibt sie das
+Tier oder die Sache der Person zurück, bei welcher die Sicherstellung erfolgte.
+3 Kann ein Tier weder zurückgegeben noch anderweitig platziert werden, ist über das weitere Vorgehen unter Beizug
+der für das Veterinärwesen zuständigen kantonalen Stelle zu entscheiden.
+
+Art. 43
+
+Verwertung, Vernichtung
+
+1 Erhebt niemand Anspruch auf eine zurückzugebende Sache oder wird er von der berechtigten Person trotz
+Aufforderung nicht binnen angemessener Frist abgeholt, kann ihn die Polizei drei Monate nach Wegfall des Grundes für
+die Sicherstellung verwerten.
+2 Die Polizei kann die Sache früher verwerten, wenn er schneller Wertverminderung ausgesetzt oder seine
+Aufbewahrung mit erheblichen Kosten oder Schwierigkeiten verbunden ist.
+3 Kann die Sache nicht verwertet werden, kann sie die Polizei vernichten.
+
+Art. 44
+
+Wegschaffung, Fernhaltung
+
+Die Polizei darf Tiere sowie Fahrzeuge und andere Sachen von einem Ort fernhalten, wegschaffen oder wegschaffen
+lassen, wenn sie:
+1.
+
+vorschriftswidrig auf öffentlichem Grund abgestellt sind;
+
+2.
+
+öffentliche Arbeiten oder die bestimmungsgemässe Nutzung des öffentlich zugänglichen Raumes behindern oder
+gefährden; oder
+
+3.
+
+eine erhebliche Gefährdung für Personen, Tiere oder Sachen von namhaftem Wert darstellen.
+
+Art. 45
+
+Androhung
+
+Die Massnahmen gemäss Art. 43 und Art. 44 werden der betroffenen Person angedroht. In dringenden Fällen kann von
+der Androhung abgesehen werden.
+I.
+
+Überwachung und Informationsbeschaffung
+
+Art. 46
+
+Observation
+
+1 Die Polizei kann ausserhalb von Strafverfahren zur Informationsbeschaffung oder zur Gefahrenabwehr Personen,
+Sachen und Orte ausserhalb des geschützten Geheim- beziehungsweise Privatbereichs offen oder verdeckt maximal
+während eines Monats beobachten oder überwachen.
+2 Sie kann dazu mit technischen Geräten offen oder verdeckt Bild- und Tonaufnahmen machen oder Daten speichern,
+wenn:
+
+1.
+
+konkrete Anhaltspunkte bestehen, dass es zu Verbrechen oder Vergehen kommen könnte und es sich zur Abwehr
+drohender Gefahren als geeignet und erforderlich erweist;
+
+2.
+
+eine gesetzliche Grundlage dies vorsieht; oder
+
+3.
+
+es sich um einen polizeilichen Sondereinsatz handelt.
+
+3 Eine missbräuchliche Verwendung von Aufzeichnungen, die Personenidentifikationen zulassen, ist durch geeignete
+technische und organisatorische Massnahmen auszuschliessen.
+
+Art. 47
+
+Verdeckte Fahndung
+
+1 Polizeiangehörige können ausserhalb von Strafverfahren zur Informationsbeschaffung oder zur Gefahrenabwehr im
+Rahmen kurzer Einsätze in einer Art und Weise, in der ihre wahre Identität und Funktion nicht erkennbar ist, jedoch ohne
+Legendenbildung, ausserhalb des geschützten Geheim- beziehungsweise Privatbereichs verdeckt fahnden.
+2 Die verdeckte Fahndung ist nur zulässig, wenn:
+
+1.
+
+konkrete Anhaltspunkte bestehen, dass es zu Verbrechen oder Vergehen kommen könnte und es sich zur Abwehr
+drohender Gefahren als geeignet und erforderlich erweist; oder
+
+2.
+
+eine gesetzliche Grundlage dies vorsieht.
+
+3 Sie kann auch in elektronischen Medien erfolgen.
+4 Für den Einsatz technischer Geräte gilt Art. 46 Abs. 2 und 3 sinngemäss.
+
+Art. 48
+
+Verdeckte Vorermittlung
+
+1 Die Polizei kann ausserhalb von Strafverfahren zur Erkennung und Verhinderung von strafbaren Handlungen eine
+Person mit einer Legende ausstatten, um sie durch aktives, zielgerichtetes Verhalten für längere Zeit in einen auffälligen
+Personenkreis einzuschleusen, wenn:
+
+1.
+
+konkrete Anhaltspunkte bestehen, dass es zu Verbrechen oder schweren Vergehen kommen könnte;
+
+2.
+
+die besondere Schwere oder Eigenart der in Betracht fallenden Straftat den Eingriff rechtfertigt; und
+
+3.
+
+andere Massnahmen erfolglos geblieben sind, aussichtslos oder unverhältnismässig erschwert sind.
+
+2 Als verdeckt Vorermittelnde können Polizeiangehörige eines schweizerischen oder ausländischen Polizeikorps oder
+vorübergehend mit polizeilichen Aufgaben beauftragte Personen eingesetzt werden.
+3 Die Polizei stattet die verdeckt Vorermittelnden mit einer Legende aus, die ihnen eine Identität verleiht, die von der
+wahren Identität abweicht.
+4 Für den Einsatz technischer Geräte gilt Art. 46 Abs. 2 und 3 sinngemäss.
+5 Der Einsatz einer verdeckten Vorermittlerin oder eines verdeckten Vorermittlers bedarf vorgängig der Bewilligung
+durch das Zwangsmassnahmengericht. Das Bewilligungsverfahren richtet sich sinngemäss nach Art. 289 StPO 2 .
+
+Art. 49
+
+Verdeckte Registrierung
+
+Die Polizei kann zur Abwehr von Gefahren für die öffentliche Sicherheit Personen und Fahrzeuge gemäss Art. 36 ff. des
+EU-Beschlusses über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems der zweiten
+Generation (SIS II) 7 verdeckt registrieren lassen.
+Art. 50
+
+Vertrauliche Quellen
+
+Zum Zweck der Informationsbeschaffung kann die Polizei unter Zusicherung der Vertraulichkeit von Informantinnen
+beziehungsweise Informanten oder Vertrauenspersonen einzelfallweise Hinweise entgegennehmen, die der polizeilichen
+Aufgabenerfüllung dienen.
+Art. 51
+
+Überwachung des Fernmeldeverkehrs
+
+1 Die Polizei kann ausserhalb von Strafverfahren zur Auffindung einer vermissten Person eine auf
+Teilnehmeridentifikation und Verkehrsdaten beschränkte Überwachung des Fernmeldeverkehrs anordnen.
+2 Die Voraussetzungen und das Verfahren richten sich nach dem Bundesgesetz betreffend die Überwachung des Postund Fernmeldeverkehrs (BÜPF) 8 .
+3 Genehmigungsbehörde ist das Zwangsmassnahmengericht, Beschwerdeinstanz ist das Verwaltungsgericht.
+
+IV.
+
+DIENSTRECHT
+
+Art. 52
+
+Legitimation
+
+1 Polizeiangehörige legitimieren ihre Berechtigung zu Amtshandlungen durch das Tragen der Uniform.
+2 Polizeiangehörige in Zivil belegen ihre Berechtigung, indem sie vor der Amtshandlung den Polizeiausweis vorzeigen.
+Lassen es die Umstände nicht zu, wird dies so bald als möglich nachgeholt.
+3 Polizeiangehörige geben bei der Vornahme von Amtshandlungen ihren Namen bekannt, soweit die Umstände es
+zulassen.
+
+Art. 53
+
+Bewaffnete Dienstausübung
+
+Polizeiangehörige üben ihren Dienst in der Regel bewaffnet aus.
+Art. 54
+
+Handeln in dienstfreier Zeit
+
+Stellen Polizeiangehörige in der dienstfreien Zeit ein Verbrechen oder Vergehen oder eine erhebliche Gefährdung von
+Rechtsgütern fest, leiten sie deren Ahndung beziehungsweise Beseitigung in die Wege.
+Art. 55
+
+Ergänzende Bestimmungen
+
+Der Regierungsrat erlässt in einer Verordnung insbesondere Vorschriften über die Organisation, die Bekleidung, die
+Ausrüstung und die Bewaffnung.
+V.
+
+DATENSCHUTZ
+
+Art. 56
+
+Grundsatz
+
+Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über den Datenschutz (Kantonales
+Datenschutzgesetz, kDSG) 9 .
+Art. 57
+
+Datenbeschaffung und -bearbeitung, Datenbearbeitungssysteme
+
+Die Polizei kann zur Erfüllung ihrer Aufgaben:
+1.
+
+Daten beschaffen, bearbeiten sowie geeignete Datenbearbeitungssysteme aufbauen und betreiben;
+
+2.
+
+besonders schützenswerte Personendaten und Persönlichkeitsprofile bearbeiten, soweit es zur Verhinderung und
+Erkennung von Verbrechen und Vergehen unentbehrlich ist;
+
+3.
+
+nicht verifizierte Daten und Daten über Anhaltspunkte bearbeiten; oder
+
+4.
+
+betroffenen Personen die Einsichtnahme in Daten verweigern, soweit dies für die Erfüllung ihrer Aufgabe notwendig
+ist.
+
+Art. 58
+
+Datenweitergabe
+
+1 Die Polizei kann Daten anderen Strafverfolgungsbehörden und weiteren Behörden bekannt geben, wenn dies:
+
+1.
+
+gesetzlich vorgesehen ist;
+
+2.
+
+zur Erfüllung der jeweiligen öffentlichen Aufgabe zwingend notwendig ist; oder
+
+3.
+
+für den Schutz der Empfängerinnen und Empfänger notwendig ist.
+
+2 Behörden und Amtsstellen liefern der Polizei unter Beachtung der Entbindung vom Amtsgeheimnis beziehungsweise
+der Schweigepflicht jene Daten, die unentbehrlich sind, um die polizeilichen Aufgaben zu erfüllen.
+3 Das gegenseitige Übernehmen von Stammdaten sowie der Austausch von Informationen über laufende und
+abgeschlossene Verfahren zwischen Staatsanwaltschaft und Polizei sind zulässig.
+4 Die Bekanntgabe von Personendaten, die bei einem Schengen-Staat erhoben wurden, an einen Drittstaat, eine
+internationale Einrichtung oder an Private richtet sich ausserhalb von Strafverfahren sinngemäss nach dem
+Bundesgesetz über den Informationsaustausch zwischen den Strafverfolgungsbehörden des Bundes und denjenigen der
+anderen Schengen-Staaten (Schengen-Informationsaustausch-Gesetz, SIaG) 10 .
+5 Besonders schützenswerte Personendaten dürfen nur gemäss Art. 11 Abs. 2 kDSG 9 weitergegeben werden.
+
+Art. 59
+
+Datenaustausch im Abrufverfahren
+
+Die Weitergabe von Personendaten an ein Drittsystem für ein Abrufverfahren unterliegt folgenden Voraussetzungen:
+1.
+
+der Zugriff auf das Drittsystem ist den Strafverfolgungsbehörden vorbehalten;
+
+2.
+
+das Drittsystem gewährleistet den Datenschutz;
+
+3.
+
+die Einwilligung eines allfälligen Opfers zur Erfassung seiner Personalien liegt vor; und
+
+4.
+
+die Weitergabe der Daten wird protokolliert.
+
+Art. 60
+
+Löschen von Aufzeichnungen
+
+1 Personendaten sind von Amtes wegen zu löschen:
+
+1.
+
+spätestens nach 100 Tagen bei Bild- und Tonaufzeichnungen von Überwachungsgeräten, sofern die
+Aufzeichnungen nicht zum Zweck eines Strafverfahrens verwendet werden;
+
+2.
+
+spätestens nach 100 Tagen bei Aufzeichnungen der Gespräche mit der Einsatzzentrale der Polizei, sofern die
+Aufzeichnung nicht zur Beweisführung oder zu Fahndungszwecken sichergestellt worden sind;
+
+3.
+
+spätestens ein Jahr nach der Erstellung von Bild- und Tonaufnahmen bei polizeilichen Sondereinsätzen, sofern die
+Aufnahmen nicht zu Beweiszwecken in Straf-, Staatshaftungs- oder Aufsichtsbeschwerdeverfahren dienen; oder
+
+4.
+
+spätestens 5 Jahren nach deren Erhebung, wenn die Polizei die Daten von sich aus erhoben hat.
+
+2 Besteht berechtigter Grund zur Annahme, dass eine Löschung die schutzwürdigen Interessen der betroffenen Person
+beeinträchtigen würde, werden die personenbezogenen Daten nicht gelöscht, sondern lediglich gesperrt. Gesperrte
+Daten dürfen nur zu dem Zweck verarbeitet werden, der ihrer Löschung entgegenstand.
+3 Anonymisierte Aufnahmen dürfen unbefristet zu Schulungs- und Ausbildungszwecken sowie Öffentlichkeitsarbeit
+verwendet werden.
+
+VI.
+
+KOSTEN UND HAFTUNG
+
+Art. 61
+
+Erhebung von amtlichen Kosten
+
+1 Die Erhebung von amtlichen Kosten für polizeiliche Tätigkeiten richtet sich nach der Gebührengesetzgebung 11 .
+2 Die Bezahlung der amtlichen Kosten wird insbesondere verlangt von:
+
+1.
+
+Verursacherinnen oder Verursachern einer polizeilichen Leistung;
+
+2.
+
+Verursacherinnen oder Verursachern einer Drittleistung, welche die Polizei in Auftrag gegeben hat;
+
+3.
+
+Veranstalterinnen und Veranstalter kommerzieller Anlässe wie Ausstellungen, Sportveranstaltungen oder kulturellen
+Veranstaltungen, die einen aufwendigen Ordnungs- oder Verkehrsdienst erforderlich machen; oder
+
+4.
+
+der Betreiberin oder vom Betreiber einer Alarmanlage für das Ausrücken bei Fehlalarm.
+
+3 Bei bewilligten Veranstaltungen, die der Ausübung des verfassungsmässig garantierten Demonstrationsrechts
+dienen, werden den Veranstaltern keine Kosten auferlegt, sofern sie nicht grobfahrlässig gegen Auflagen der Bewilligung
+verstossen haben.
+
+Art. 62
+
+Kostenauferlegung zulasten des Berechtigten
+
+1 Fallen bei Sicherstellung, Fernhaltung, Wegschaffung, Aufbewahrung, Vorkehrungen zur Werterhaltung, Verwertung
+oder Vernichtung Kosten an, können sie der Person auferlegt werden, die:
+
+1.
+
+am Tier, am Fahrzeug oder an der Sache berechtigt ist; oder
+
+2.
+
+die polizeiliche Massnahme verursacht hat.
+
+2 Die Rückgabe von sichergestellten Tieren, Fahrzeugen und Sachen kann von der Zahlung der Kosten abhängig
+gemacht werden.
+
+Art. 63
+
+Haftung
+
+Die Haftung richtet sich nach den Bestimmungen des Haftungsgesetzes 5 .
+VII.
+
+ALARMANLAGEN
+
+Art. 64
+
+Private Alarmanlagen
+
+1 Private Alarmanlagen, mit denen die Polizei direkt alarmiert werden kann, bedürfen einer Bewilligung der Polizei.
+
+VIII.
+
+RECHTSSCHUTZ
+
+Art. 65
+
+Rechtsmittel
+
+1 Gegen Verfügungen der Polizei kann binnen 20 Tagen nach erfolgter Zustellung Beschwerde beim Regierungsrat
+erhoben werden, soweit die Gesetzgebung nicht eine andere Instanz als zuständig bezeichnet.
+2 Beschwerdeentscheide des Regierungsrates können mit Beschwerde beim Verwaltungsgericht angefochten werden.
+3 Die Beschwerden haben keine aufschiebende Wirkung.
+
+IX.
+
+VOLLZUGS-, ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+
+Art. 66
 
 Vollzug
 
-Der Landrat erlässt auf dem Verordnungsweg die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-Art. 101
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen in einer Verordnung.
+Art. 67
 
-Rechtskraft
+Übergangsbestimmung
 
-1 Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde auf den 1. Januar 1988 in Kraft.
-2 Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
+Für die Tiere, Fahrzeuge und Sachen, welche vor dem Inkrafttreten dieses Gesetzes sichergestellt wurden, gelangt Art.
+
+62 nicht zur Anwendung.
+Art. 68
+
+Änderung bisherigen Rechts
+1. Einführungsgesetz zum Zivilgesetzbuch
+
+Das Gesetz vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum
+Zivilgesetzbuch, EG ZGB) 12 wird wie folgt geändert: …
+Art. 69
+
+2. Gerichtsgesetz
+
+Das Gesetz vom 9. Juni 2010 über die Gerichte und die Justizbehörden (Gerichtsgesetz, GerG) 13 wird wie folgt
+geändert: …
+Art. 70
+
+3. Verwaltungsrechtspflegeverordnung
+
+Die Verordnung über das Verfahren und die Verwaltungsrechtspflege vom 8. Februar 1985
+(Verwaltungsrechtspflegeverordnung) 14 wird wie folgt geändert: …
+Art. 71
+
+4. Zivilschutzgesetz
+
+Das Einführungsgesetz vom 22. Oktober 2003 zur Bundesgesetzgebung über den Zivilschutz (Zivilschutzgesetz) 15
+wird wie folgt geändert: …
+Art. 72
+
+5. Kantonales Strassenverkehrsgesetz
+
+Das Einführungsgesetz vom 22. Oktober 2008 zur Bundesgesetzgebung über den Strassenverkehr (Kantonales
+Strassenverkehrsgesetz) 16 wird wie folgt geändert: …
+Art. 73
+
+6. Sozialhilfegesetz
+
+Das Gesetz vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz) 17 wird wie folgt geändert: …
+Art. 74
+
+7. Polizeigesetz
+
+Das Gesetz vom 26. April 1987 über das Polizeiwesen (Polizeigesetz) 18 wird wie folgt geändert: …
+Art. 75
+
+Aufhebung bisherigen Rechts
+
+Die Vollziehungsverordnung vom 28. Oktober 1987 zum Gesetz über das Polizeiwesen (Polizeiverordnung, PolV) 19
+wird aufgehoben. …
+Art. 76
+
+Inkrafttreten
+
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+2 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest.
 
 Endnoten
 1
 
-A 1987, 647
+A 2014, 1085, 1578; in Kraft seit 1. November 2014
 
 2
 
-NG 152.5
+SR 312.0
 
 3
 
-NG 161.2
+SR 312.1
 
 4
 
-NG 613
+NG 911.2
 
 5
 
-SR 101 (heute Art. 52 BV)
+NG 161.2
 
 6
 
-SR 812.121
+SR 311.0
 
 7
 
-NG 263.1
+Beschluss 2007/533/JI vom 12. Juni 2007, Amtsblatt der EU Nr. L 205/63 vom 7.8.2007
 
 8
 
-SR 210
+SR 780.1
 
 9
 
-SR 311.0
+NG 232.1
 
 10
 
-NG 265.1
+SR 362.2
 
 11
 
-NG 851.1 (heute aufgehoben)
+NG 265.5
 
 12
 
-Der Begriff "zuständiges Departement" ist durch den Begriff "zuständige Direktion" ersetzt; Fassung gemäss
-Landsgemeindebeschluss vom 24. April 1994, A 1994, 682
+NG 211.1
 
 13
 
-Fassung gemäss Landratsbeschluss vom 25. Oktober 2000, A 2000, 1451; A 2001, 40; in Kraft seit 1. Januar 2001
+NG 261.1
 
 14
 
-Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+NG 265.1
 
 15
 
-Fassung gemäss Landratsbeschluss vom 20. Februar 2008, A 2008, 345, 978; in Kraft seit 1. Juni 2008
+NG 421.1
 
 16
 
-Fassung gemäss Landratsbeschluss vom 20. Februar 2008, A 2008, 347, 978; in Kraft seit 1. Juni 2008
+NG 651.1
 
 17
 
-NG 232.1
+NG 761.1
 
 18
 
-Fassung gemäss Landratsbeschluss vom 11. März 2009, A 2009, 389, 948; in Kraft seit 19. Mai 2009
+NG 911.1
 
 19
 
-SR 780.1
-
-20
-
-Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
-
-21
-
-SR 312.0
-
-22
-
-SR 312.1
-
-23
-
-Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
+NG 911.11
