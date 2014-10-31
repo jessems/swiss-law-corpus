@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "161.1"
 title: "Loi sur les droits politiques"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/47098/fr"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/47100/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8856"
 format: "pdf"
 ---
@@ -151,8 +151,11 @@ dans les commissions communales et aux postes de fonctionnaires
 communaux.10)
 5
 
-Les étrangers ayant l’exercice des droits civils et politiques sont éligibles
-dans les conseils de ville et les conseils généraux.11)
+Les étrangers ayant l’exercice des droits civils et politiques sont éligibles :
+dans les conseils de ville et dans les conseils généraux;
+à la présidence et à la vice-présidence des assemblées communales;
+et dans les conseils communaux, à l’exception de la mairie.11)37)
+
 Art. 7 à 1012)
 SOUS-TITRE II : Exercice du droit de vote
 Lieu du scrutin
@@ -171,17 +174,19 @@ Le conseil communal peut ouvrir le scrutin dès le vendredi.33)
 
 Art. 13 1 La qualité d'électeur est établie par la présentation de la carte
 d'électeur.
-1bis
-
-…13)
 
 3
 
 161.1
+
+1bis
+
 2
 
 Fourniture du
 matériel de vote
+
+…13)
 
 Le droit de vote est exercé au moyen d'un bulletin officiel.
 
@@ -234,15 +239,15 @@ conseil communal; il est composé d'au moins trois électeurs domiciliés dans
 son ressort, et d'au moins cinq lors d'élections; dans ce dernier cas, les forces
 politiques y sont équitablement représentées; plusieurs communes peuvent
 former un bureau électoral.8)
-2
-
-La participation au bureau électoral est un devoir auquel nul ne peut se
-soustraire sans justes motifs.
 
 4
 
 161.1
 
+2
+
+La participation au bureau électoral est un devoir auquel nul ne peut se
+soustraire sans justes motifs.
 3
 
 Le bureau électoral veille à la régularité du scrutin et procède au
@@ -294,14 +299,15 @@ Art. 19 1 Le secret du vote doit être assuré.
 
 Les bulletins envoyés par correspondance sont introduits dans l'urne avant
 le dépouillement du scrutin.33)
-Timbre
-
-Art. 20 Tous les bulletins doivent recevoir le timbre du bureau électoral avant
-d'être introduits dans l'urne.
 
 5
 
 161.1
+
+Timbre
+
+Art. 20 Tous les bulletins doivent recevoir le timbre du bureau électoral avant
+d'être introduits dans l'urne.
 
 Bulletins nuls
 
@@ -354,15 +360,14 @@ Le Gouvernement se constitue le lendemain.
 Les autres autorités se constituent dans les quinze premiers jours de l'année
 civile qui suit le jour de l'élection.
 
-4
-
-Les charges des anciennes autorités prennent fin la veille de la séance
-constitutive des nouvelles autorités.
-
 6
 
 161.1
 
+4
+
+Les charges des anciennes autorités prennent fin la veille de la séance
+constitutive des nouvelles autorités.
 5
 
 L'autorité de recours peut, au besoin, prolonger la période de fonction des
@@ -419,13 +424,15 @@ Réélection
 
 Art. 29a18) 1 Les députés et les suppléants ne sont rééligibles que deux fois
 consécutivement.
+7
+
+161.1
+
 2
 
 En cas d'accession à la fonction de suppléant en cours de législature, la
 période n'est pas prise en considération.
-7
 
-161.1
 3
 
 Toute période entamée est réputée complète.
@@ -489,15 +496,14 @@ domiciliés dans le district, dont deux mandataires et un suppléant; si ceux-ci
 ne sont pas désignés, sont considérés comme tels les électeurs dont le nom
 figure en tête de liste.8)
 
-6
-
-Un électeur ne peut apposer sa signature sur plus d'une liste.
-
 8
 
 161.1
+6
 
 Domicile
+
+Un électeur ne peut apposer sa signature sur plus d'une liste.
 
 Art. 34 1 Le député est domicilié dans sa circonscription électorale.
 2
@@ -1793,5 +1799,8 @@ Titre introduit par le ch. l de la loi du 1er septembre 2010, en vigueur depuis 
 Nouvelle teneur selon le ch. IV de la loi du 23 mai 2012 portant modification des actes
 législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
 l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
+37)
+Nouvelle teneur selon le ch. l de la loi du 23 avril 2014, en vigueur depuis le 1er novembre
+2014
 
 30
