@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "700.11"
 title: "LOI sur l'aménagement du territoire et les constructions"
 lang: "fr"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/97712/fr"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/97722/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19170"
 format: "pdf"
 ---
 
-Adopté le 04.12.1985, entrée en vigueur le 01.01.1987 - Etat au 01.03.2011 (en vigueur)
+Adopté le 04.12.1985, entrée en vigueur le 01.01.1987 - Etat au 01.11.2014 (en vigueur)
 
 LOI
 sur l'aménagement du territoire et les constructions
@@ -32,11 +32,8 @@ Buts de la loi
 1
 La loi a pour but d'organiser l'aménagement et l'utilisation judicieuse et mesurée du territoire cantonal.
 2
-
 Elle fixe les règles destinées à assurer la sécurité, la salubrité et l'esthétique des constructions et des agglomérations.
-
 3
-
 L'aménagement du territoire tient compte notamment des activités ayant des effets sur l'organisation du territoire et des
 impératifs posés:
 – par le développement régional, les structures urbaines et les besoins de l'économie;
@@ -50,7 +47,6 @@ Les autorités cantonales et communales procèdent de concert à l'aménagement 
 concordance des dispositions qu'elles prennent dans l'application de la loi. L'Etat laisse aux communes la liberté
 d'appréciation nécessaire à l'accomplissement de leurs tâches.
 2
-
 Les autorités cantonales s'efforcent d'harmoniser leurs actions avec celles des cantons voisins, de la Confédération et des
 autorités étrangères des régions limitrophes au sujet des problèmes communs relatifs à l'aménagement du territoire.
 Art. 3
@@ -69,38 +65,33 @@ Arrêtés, règlements, plans
 La loi est complétée par des arrêtés, des règlements et des plans. Les règlements et les plans portent sur tout ou partie du
 territoire cantonal ou communal.
 2
-
 Le droit fédéral est réservé A.
-
 Art. 5a
 Elaboration des plans d'aménagement 8
 1
 Les plans directeurs, les plans d'affectation et les plans de quartier de compétence municipale, à l'exception de
 modifications de minime importance, sont établis par des personnes qualifiées. L'article 106 est réservé.
 2
-
 La qualité d'élaborer les plans d'aménagement est reconnue:
-– aux personnes inscrites au Registre des aménagistes A ou B du REG (Fondation des registres suisses des
-ingénieurs, des architectes et des techniciens);
+– aux personnes inscrites au Registre des aménagistes A ou B du REG (Fondation des registres suisses des ingénieurs,
+des architectes et des techniciens);
 – aux architectes inscrits au REG A ou B;
-– aux personnes qui possèdent des connaissances approfondies en la matière et qui ont prouvé leur aptitude à
-résoudre les tâches d'aménagement du territoire.
+– aux personnes qui possèdent des connaissances approfondies en la matière et qui ont prouvé leur aptitude à résoudre
+les tâches d'aménagement du territoire.
+3
+Ces personnes ne doivent pas dépendre dans leur situation professionnelle d'intérêts économiques particuliers
+incompatibles avec l'intérêt public.
 
 700.11
 
 L. aménagement du territoire
 
-3
-
-Ces personnes ne doivent pas dépendre dans leur situation professionnelle d'intérêts économiques particuliers
-incompatibles avec l'intérêt public.
 Art. 6
 Restrictions au droit de bâtir
 1
 Les restrictions au droit de bâtir résultant de la loi, des règlements et des plans constituent des limitations du droit de
 propriété de caractère de droit public, les particuliers ne peuvent y déroger conventionnellement.
 2
-
 L'Etat et les communes ne peuvent accorder des dérogations à des particuliers que dans les limites autorisées par la loi, les
 règlements et les plans.
 Art. 7
@@ -115,23 +106,19 @@ AUTORITÉS COMPETENTES
 Art. 8
 Grand Conseil
 1
-Le Grand Conseil adopte le plan directeur cantonal A.
+Le Grand Conseil adopte le plan directeur cantonalA.
 2
-
 L'adoption peut être limitée à certaines parties du plan.
-
 Art. 9
 Conseil d'Etat 2, 6
 1
 Le Conseil d'Etat est l'autorité de surveillance en matière d'aménagement du territoire et de police des constructions.
 2
-
 Ses attributions sont notamment les suivantes:
 a. il soumet à l'adoption du Grand Conseil le plan directeur cantonal et ses modifications;
 b. il édicte les règlements cantonaux d'application de la loi;
 c. il approuve les autres plans directeurs;
 d. ...
-
 Art. 10
 Département en charge de l'aménagement du territoire et de la police des constructions 6, 11, 12
 1
@@ -144,18 +131,14 @@ c. il approuve les plans d'affectation communaux en limitant son pouvoir d'exame
 d. il approuve les plans d'affectation cantonaux et statue sur les oppositions formulées à leur encontre avec plein
 pouvoir d'examen.
 2
-
 Les compétences attribuées à d'autres départements par des dispositions légales ou réglementaires sont réservées.
-
 Art. 10a
 Service de l'aménagement du territoire 6, 11
 1
-Le Service de l'aménagement du territoire procède à l'examen préalable des projets relatifs à un plan général ou partiel
+Le Service de l'aménagement du territoireA procède à l'examen préalable des projets relatifs à un plan général ou partiel
 d'affectation communal ou intercommunal en limitant son pouvoir d'examen à la légalité.
 2
-
 Il est chargé notamment de la coordination de l'ensemble des activités ayant des effets sur l'organisation du territoire.
-
 Art. 11 12
 
 …
@@ -180,6 +163,18 @@ Commission cantonale consultative d'urbanisme et d'architecture 2, 13
 La Commission cantonale consultative d'urbanisme et d'architecture peut être requise par le Conseil d'Etat, ses
 départements, les municipalités ou l'autorité de recours de donner son avis sur toute question relevant de l'urbanisme ou de
 l'architecture, notamment en matière de développement des localités, de plan d'affectation ou de protection des sites.
+2
+Nommée pour cinq ans par le Conseil d'Etat, elle est composée de sept membres, dont un président et un vice-président, et
+de trois suppléants.
+3
+Elle peut siéger si cinq membres au moins sont présents.
+4
+Son secrétariat est assuré par le département.
+Art. 17
+Municipalité 11
+1
+La municipalité est chargée de faire observer les prescriptions légales et réglementaires, ainsi que les plans en matière
+d'aménagement du territoire et de constructions.
 
 Aménagement du territoire et droit de la construction en général
 
@@ -187,34 +182,14 @@ Aménagement du territoire et droit de la construction en général
 
 2
 
-Nommée pour cinq ans par le Conseil d'Etat, elle est composée de sept membres, dont un président et un vice-président, et
-de trois suppléants.
-3
-
-Elle peut siéger si cinq membres au moins sont présents.
-
-4
-
-Son secrétariat est assuré par le département.
-
-Art. 17
-Municipalité 11
-1
-La municipalité est chargée de faire observer les prescriptions légales et réglementaires, ainsi que les plans en matière
-d'aménagement du territoire et de constructions.
-2
-
 Elle exerce les attributions qui lui sont conférées par la loi et les règlements, notamment dans l'établissement des plans
 directeurs communaux et localisés, des plans d'affectation et du plan de quartier de compétence municipale. Elle est
 chargée de l'information et de la participation de la population.
 3
-
 Avant d'accorder le permis de construire, elle vérifie la conformité de tout projet avec les règles légales et les plans et les
 règlements d'affectation.
 4
-
 Elle fait respecter l'effet suspensif accordé aux recours.
-
 Art. 17a
 Conseil général ou communal 11
 1
@@ -226,7 +201,6 @@ Commission de salubrité communale
 1
 L'organisation et les attributions de la commission de salubrité communale sont fixées par la législation sanitaire A.
 2
-
 Dans les communes qui disposent d'un service d'hygiène, celui-ci peut remplacer la commission de salubrité dans la
 mesure prévue par le règlement communal.
 Art. 19
@@ -239,15 +213,11 @@ TITRE III
 
 VOIES DE RECOURS
 
-Art. 20
-
-2
+Art. 20 2
 
 …
 
-Art. 21
-
-2
+Art. 21 2
 
 …
 
@@ -255,15 +225,17 @@ Art. 22 2
 
 …
 
-Art. 23 2
-
-…
+Art. 23
 
 2
 
 …
 
 Art. 24
+
+2
+
+…
 
 TITRE IV
 
@@ -278,29 +250,18 @@ Objectifs
 1
 Les plans directeurs ont pour but d'assurer un aménagement continu et cohérent du territoire.
 2
-
 Ils fixent dans les grandes lignes les objectifs à atteindre, compte tenu du développement souhaité et de l'évolution des
 besoins individuels et collectifs.
 3
-
 Ils indiquent la façon de coordonner les activités qui ont des effets sur l'organisation du territoire.
-
 4
-
 Ils fixent le programme des priorités et les mesures à prendre pour son exécution.
-
 Art. 26
 Coordination
 1
 Les autorités coordonnent leurs activités en fonction de l'interdépendance de leurs tâches.
 2
-
 Cette collaboration s'exerce de manière que les autorités subordonnées disposent de la liberté d'appréciation nécessaire.
-
-700.11
-
-L. aménagement du territoire
-
 Art. 27
 Données de base
 1
@@ -310,13 +271,17 @@ b. les évolutions démographique et économique et leurs conséquences sur l'oc
 c. l'évolution de l'urbanisation;
 d. les options possibles pour le développement futur.
 2
-
 Ils tiennent compte des conceptions et des plans sectoriels de la Confédération, des plans directeurs des cantons voisins,
 ainsi que des plans cantonaux, régionaux et communaux.
 Art. 28
 Information et participation 8
 1
 La population est informée et elle participe de manière appropriée à l'élaboration des plans directeurs.
+
+700.11
+
+L. aménagement du territoire
+
 2
 
 Le projet de plan directeur est soumis à consultation publique durant un délai de trente jours selon avis dans la Feuille des
@@ -325,9 +290,7 @@ s'agit du plan directeur cantonal, ou au greffe municipal des communes intéress
 communal ou d'un plan directeur localisé. Il fait en outre l'objet d'un avis de consultation au pilier public de la commune et
 dans un journal, si possible régional.
 3
-
 Le dossier et les observations sont ensuite transmis à l'autorité compétente pour l'adoption.
-
 Art. 28a
 
 Examen préalable des plans directeurs régionaux et communaux ainsi que des plans directeurs
@@ -336,25 +299,19 @@ localisés 8
 Tout projet relatif à un plan directeur régional ou communal ou localisé est soumis par la ou les municipalités intéressées
 au département avant la consultation publique.
 2
-
 Le département examine le projet et entend s'il y a lieu l'autorité qui l'a établi. Il lui fait part de ses observations dans un
 délai de trois mois.
 3
-
 Le projet est soumis à consultation publique au plus tard trois mois à compter de la communication de l'examen préalable
 par le département.
 4
-
 Le non respect de ces délais doit être justifié.
-
 Art. 29
 Adoption et approbation du plan directeur cantonal 8
 1
 Le plan directeur cantonal adopté par le Grand Conseil Aest soumis à l'approbation du Conseil fédéral.
 2
-
 …
-
 Art. 29a
 
 Adoption et approbation des plans directeurs régionaux et communaux ainsi que des plans
@@ -363,7 +320,6 @@ directeurs localisés 8
 Les plans directeurs régionaux et communaux ainsi que les plans directeurs localisés sont soumis aux conseils
 communaux ou généraux dans un délai de trois mois dès la fin de la consultation publique.
 2
-
 Ils sont soumis à l'approbation du Conseil d'Etat qui prend sa décision dans un délai de trois mois dès la communication
 du dossier complet.
 Art. 30
@@ -372,7 +328,6 @@ Réexamen 8
 Les plans directeurs sont réexaminés tous les quinze ans au moins; de plus, lorsque les circonstances l'exigent, ils sont
 tenus à jour et adaptés.
 2
-
 La procédure des articles 28, 28a, 29 et 29a est applicable aux modifications qui portent sur des éléments essentiels des
 plans directeurs.
 Art. 31
@@ -380,7 +335,6 @@ Portée juridique
 1
 Le plan directeur cantonal approuvé par le Conseil fédéral lie toutes les autorités.
 2
-
 Les autres plans directeurs approuvés par le Conseil d'Etat sont des plans d'intention servant de référence et d'instrument
 de travail pour les autorités cantonales et communales.
 Art. 32
@@ -388,11 +342,7 @@ Publicité des plans
 1
 Les plans directeurs doivent être accessibles au public en tout temps.
 
-Aménagement du territoire et droit de la construction en général
-
 Chapitre II
-
-700.11
 
 Plan directeur cantonal
 
@@ -408,14 +358,18 @@ Le plan directeur cantonal indique:
 a. les options de développement ayant des effets sur l'aménagement du territoire cantonal;
 b. les options régionales qui doivent être coordonnées entre elles et avec les options générales du canton;
 c. les paysages, les sites et les monuments à protéger;
-d. les territoires exposés à des dangers, des risques ou des nuisances importants, dont l'utilisation doit être soumise
-à des conditions particulières;
-e. les équipements d'importance cantonale, existants ou à créer, tels que routes, installations de transports, voies
-de communication, bâtiments publics, gisements de matériaux, de même que les installations destinées à
+d. les territoires exposés à des dangers, des risques ou des nuisances importants, dont l'utilisation doit être soumise à
+des conditions particulières;
+e. les équipements d'importance cantonale, existants ou à créer, tels que routes, installations de transports, voies de
+communication, bâtiments publics, gisements de matériaux, de même que les installations destinées à
 l'approvi-sionnement en eau ou en énergie, à l'épuration des eaux, à l'entreposage et à l'élimination des déchets.
+
+Aménagement du territoire et droit de la construction en général
 
 Chapitre III
 SECTION I
+
+700.11
 
 Plan directeur communal et plan directeur localisé 8
 PLAN DIRECTEUR COMMUNAL 8
@@ -434,13 +388,10 @@ réseaux et les voies de communication, les équipements techniques et les trans
 ressources naturelles à préserver, les territoires exposés à des nuisances ou à des dangers et les installations de délassement
 et de tourisme.
 2
-
 Il contient les mesures qui concrétisent les principes directeurs ainsi que le programme des mesures qui relève de la
 compétence de la municipalité.
 3
-
 Le contenu du plan directeur est adapté aux besoins de la commune.
-
 Art. 37
 Elaboration
 1
@@ -452,7 +403,6 @@ Obligation d'établir le plan directeur
 Les communes de plus de mille habitants doivent établir un plan directeur dans le délai que fixe le Conseil d'Etat. Celui-ci
 peut les en dispenser pour des motifs objectivement fondés.
 2
-
 Le Conseil d'Etat peut, lorsque les circonstances le requièrent, obliger une commune de moins de mille habitants à établir
 un plan directeur.
 
@@ -466,29 +416,19 @@ Mode d'établissement 8
 La ou les communes peuvent établir un plan directeur localisé pour un ou plusieurs secteurs du territoire d'une ou de
 plusieurs communes.
 2
-
 Il peut être élaboré indépendamment ou non de la planification directrice communale ou du plan général d'affectation
 communal ou intercommunal.
 3
-
 L'article 37 est applicable par analogie.
-
 Art. 38b
 But et contenu 8
 1
 Le plan directeur localisé tient compte des options cantonales, régionales et communales de développement ainsi que des
 contraintes liées à la réalité foncière.
-
-700.11
-
-L. aménagement du territoire
-
 2
-
 Il fixe de manière concrète les objectifs et les principes d'aménagement portant notamment sur les espaces publics, les
 constructions et les aménagements extérieurs.
 3
-
 Il détermine les mesures qui concrétisent les objectifs et les principes d'aménagement ainsi que le programme des mesures
 qui relève de la compétence de la municipalité.
 
@@ -501,7 +441,6 @@ Mode d'établissement
 1
 Plusieurs communes peuvent établir ensemble, de leur propre chef, un plan directeur régional.
 2
-
 A la demande de plusieurs communes, le Conseil d'Etat peut imposer l'étude d'un tel plan à des communes contiguës, pour
 assurer la cohérence et la continuité de l'aménagement.
 Art. 40
@@ -509,6 +448,11 @@ But
 1
 Le plan directeur régional détermine les objectifs d'aménagement de la région considérée et la manière de coordonner les
 problèmes d'organisation du territoire dépassant le cadre communal.
+
+700.11
+
+L. aménagement du territoire
+
 Art. 41
 Contenu 10
 1
@@ -526,7 +470,6 @@ Elaboration et coordination
 1
 Le plan directeur régional est élaboré par les municipalités intéressées.
 2
-
 Lorsque des options ou des équipements régionaux ont des effets sur l'organisation du territoire des communes voisines,
 celles-ci sont consultées et, le cas échéant, les plans directeurs respectifs sont harmonisés.
 
@@ -544,9 +487,7 @@ Définition 8
 Les plans d'affectation règlent l'affectation, la mesure de l'utilisation du sol et les conditions de construction dans les
 diverses zones qu'ils délimitent. Ils sont élaborés sur la base des plans directeurs.
 2
-
 Ils comprennent les plans proprement dits et les dispositions réglementaires s'y rapportant.
-
 Art. 44
 Types de plans d'affectation 8
 1
@@ -560,26 +501,16 @@ Autorités compétentes
 1
 Les plans généraux et partiels d'affectation et les plans de quartier sont établis par la ou les communes dont les territoires
 sont concernés.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11
-
 2
-
 Les plans d'affectation cantonaux peuvent être établis par l'Etat dans les cas suivants:
 a. pour les routes ou les sections de routes cantonales existantes ou à créer;
 b. pour des tâches, des entreprises ou des constructions intéressant l'ensemble ou une partie importante du canton;
-c. pour les paysages, les sites, les rives de lacs et de cours d'eau, les localités ou les ensembles méritant protection,
-les arrêtés de classement prévus par la loi sur la protection de la nature, des monuments et des sites Aétant
-réservés;
-d. lorsqu'une commune dûment mise en demeure n'établit pas ou ne modifie pas un plan d'affectation dont la loi
-lui impose l'adoption ou la modification; dans ce cas, la commune assume les frais.
-
+c. pour les paysages, les sites, les rives de lacs et de cours d'eau, les localités ou les ensembles méritant protection, les
+arrêtés de classement prévus par la loi sur la protection de la nature, des monuments et des sites Aétant réservés;
+d. lorsqu'une commune dûment mise en demeure n'établit pas ou ne modifie pas un plan d'affectation dont la loi lui
+impose l'adoption ou la modification; dans ce cas, la commune assume les frais.
 3
-
 La procédure est réglée au chapitre IV ci-dessous.
-
 Art. 46
 Zone réservée 6, 8
 1
@@ -587,11 +518,9 @@ La commune ou l'Etat peuvent établir une zone réservée, à titre provisoire, 
 prolongée de trois ans au maximum lorsque la sauvegarde des buts et des principes régissant l'aménagement du territoire
 l'exige.
 2
-
 La procédure est réglée au chapitre IV ci-dessous.
-
 Art. 47
-Objet des plans et des règlements 8, 14
+Objet des plans et des règlements 8, 14, 21
 1
 Sous réserve des dispositions spéciales des lois et des règlements cantonaux, les plans et les règlements d'affectation
 fixent les prescriptions relatives à l'affectation des zones et au degré de sensibilité au bruit, ainsi qu'à la mesure de
@@ -599,37 +528,39 @@ l'utilisation du sol. La mesure de l'utilisation du sol s'exprime par le coeffic
 masse, ou par la référence aux volumes construits ou à la génération de trafic, ou par toute autre disposition permettant de
 la déterminer.
 2
+Ils peuvent contenir des dispositions relatives notamment :
+1. aux conditions de construction, telles qu'implantation, distances entre bâtiments ou aux limites, cote d'altitude, ordre
+des constructions, limites des constructions, le long, en retrait ou en dehors des voies publiques existantes ou à créer,
+destination et accès des niveaux ou de locaux à usage commun, isolation phonique ;
 
-Ils peuvent contenir des dispositions relatives notamment:
-1. aux conditions de construction, telles qu'implantation, distances entre bâtiments ou aux limites, cote d'altitude,
-ordre des constructions, limites des constructions, le long, en retrait ou en dehors des voies publiques existantes
-ou à créer, destination et accès des niveaux ou de locaux à usage commun, isolation phonique;
-2. aux paysages, aux sites, aux rives de lacs et de cours d'eau, aux localités et aux ensembles ou aux bâtiments
-méritant protection;
-3. à l'aménagement et à la destination des espaces et des voies publiques existants ou à créer ainsi qu'aux accès
-aux constructions;
-4. à la création et à la préservation d'espaces verts par référence notamment au coefficient vert ainsi qu'à la
-plantation et à la protection des arbres;
+Aménagement du territoire et droit de la construction en général
+
+700.11
+
+2. aux paysages, aux sites, aux rives de lacs et de cours d'eau, aux localités et aux ensembles ou aux bâtiments méritant
+protection ;
+3. à l'aménagement et à la destination des espaces et des voies publiques existants ou à créer ainsi qu'aux accès aux
+constructions ;
+4. à la création et à la préservation d'espaces verts par référence notamment au coefficient vert ainsi qu'à la plantation
+et à la protection des arbres ;
 5. à la création d'emplacements de délassement tels que terrains ou locaux de récréation, places et pistes de sports,
-places de jeux, campings et caravanings résidentiels et de lieux d'amarrage pour bateaux;
-6. à la création de garages et de places de stationnement et à la perception de contributions compensatoires,
-destinées à couvrir les frais d'aménagement de places de stationnement, à défaut de terrain privé disponible;
-7. aux exploitations et aux installations susceptibles de porter préjudice au voisinage ou à l'environnement;
-8. aux mesures destinées à encourager une utilisation rationnelle de l'énergie et le recours aux énergies
-renouvelables;
-9. aux étapes de développement de la zone à bâtir;
-10. aux allégements concernant les conditions de construction, tels qu'un bonus d'occupation ou d'utilisation du sol
-en compensation de prestations d'intérêt public en rapport avec l'aménagement du territoire;
-11. aux centres commerciaux dont la surface de vente excède deux mille mètres carrés et dont les impacts doivent
-être définis par un indice de génération de trafic ou, à défaut, par un plan d'affectation spécifique, le
-propriétaire assumant la totalité des frais des équipements publics et privés nécessités par la construction ainsi
-que par l'entretien de ces équipements;
-12. aux mesures de prévention contre l'incendie;
-13. aux zones de protection des sources et captages des eaux souterraines;
+places de jeux, campings et caravanings résidentiels et de lieux d'amarrage pour bateaux ;
+6. à la création de garages et de places de stationnement et à la perception de contributions compensatoires, destinées à
+couvrir les frais d'aménagement de places de stationnement, à défaut de terrain privé disponible ;
+7. aux exploitations et aux installations susceptibles de porter préjudice au voisinage ou à l'environnement ;
+8. aux mesures destinées à encourager une utilisation rationnelle de l'énergie et le recours aux énergies renouvelables,
+notamment par une orientation des constructions favorable à l'utilisation de l'énergie solaire ;
+9. aux étapes de développement de la zone à bâtir ;
+10. aux allégements concernant les conditions de construction, tels qu'un bonus d'occupation ou d'utilisation du sol en
+compensation de prestations d'intérêt public en rapport avec l'aménagement du territoire ;
+11. aux centres commerciaux dont la surface de vente excède deux mille mètres carrés et dont les impacts doivent être
+définis par un indice de génération de trafic ou, à défaut, par un plan d'affectation spécifique, le propriétaire
+assumant la totalité des frais des équipements publics et privés nécessités par la construction ainsi que par l'entretien
+de ces équipements ;
+12. aux mesures de prévention contre l'incendie ;
+13. aux zones de protection des sources et captages des eaux souterraines ;
 14. à la délimitation et à la constatation de la nature forestière.
-
 3
-
 Ils peuvent prévoir qu'un projet de construction peut s'écarter de certaines dispositions adoptées en application de l'alinéa
 2, pourvu que ces dispositions soient exhaustivement énumérées dans le règlement ou le plan lui-même, que le projet soit
 conforme aux prescriptions mentionnées à l'alinéa premier et qu'il respecte en outre le plan directeur localisé approuvé par
@@ -639,18 +570,10 @@ Raccordement aux transports publics 14
 1
 Dans l'élaboration et l'application des plans d'affectation, la municipalité favorise le recours aux transports publics.
 2
-
 Pour les installations à forte fréquentation, l'accessibilité par les transports publics doit être garantie.
-
-700.11
 3
-
-L. aménagement du territoire
-
 Les bâtiments et installations à forte génération de trafic de marchandises sont raccordés au rail.
-
 4
-
 Les alinéas 2 et 3 ne s'appliquent qu'aux constructions nouvelles et pour autant que le raccordement soit techniquement
 possible, raisonnable et sans frais disproportionnés.
 
@@ -668,12 +591,10 @@ installations publiques ainsi qu'aux équipements publics et privés destinés �
 délassement; ces types d'affectation peuvent être exclusifs, prioritaires, mixtes, à option, superposés ou limités dans le
 temps.
 2
-
 Les zones à bâtir doivent être délimitées dans le cadre fixé par les plans directeurs. Elles ne doivent comprendre que des
 terrains déjà largement bâtis ou probablement nécessaires à la construction dans les quinze ans à venir et qui seront équipés
 dans ce délai; l'article 49, alinéa 3, demeure réservé.
 3
-
 En principe seules les surfaces classées en zone à bâtir entrent dans le calcul des coefficients d'occupation et d'utilisation
 du sol. Les règlements communaux peuvent toutefois prévoir des dispositions spéciales dérogeant à cette règle pour les
 parcelles partiellement situées dans l'une des zones prévues à l'article 54, alinéa 1.
@@ -683,7 +604,6 @@ Zones à option 8
 Les zones à option doivent être conformes au plan directeur localisé ou au plan directeur communal approuvés par le
 Conseil d'Etat.
 2
-
 La décision de la municipalité d'opter pour l'une des affectations fait l'objet d'une publication dans la Feuille des avis
 officiels du Canton de Vaud et est communiquée aux propriétaires concernés.
 Art. 49
@@ -691,15 +611,17 @@ Equipement 8
 1
 L'équipement est défini par la loi fédérale sur l'aménagement du territoire A.
 2
-
 Une zone à bâtir ne peut être prévue que si les équipements sont réalisables sans frais disproportionnés.
+
+700.11
+
+L. aménagement du territoire
 
 3
 
 La commune prévoit dans le périmètre des zones à bâtir un programme échelonnant dans le temps la réalisation des
 équipements. La municipalité peut fixer les conditions techniques du raccordement aux installations publiques.
 4
-
 La commune peut faire passer sur les fonds d'autrui les égouts et les conduites souterraines d'eau, de gaz, d'électricité et
 autres conduites semblables, moyennant indemnisation des propriétaires. La loi sur l'expropriation Best applicable.
 Art. 49a
@@ -708,15 +630,12 @@ Droit à l'équipement 8
 Si la commune n'équipe pas les terrains situés en zone à bâtir dans les délais prévus par le programme d'équipement, les
 propriétaires fonciers peuvent faire valoir le droit à l'équipement auprès de la municipalité.
 2
-
 La municipalité statue sur la demande et notifie sa décision au requérant en précisant en outre la voie et le délai de
 recours.
 3
-
 Si le droit à l'équipement est reconnu définitivement, le requérant peut équiper lui-même les terrains sur la base des plans
 approuvés par l'autorité compétente ou faire l'avance des frais d'équipement.
 4
-
 En cas d'avance des frais, la part de la commune est exigible dès le moment où les installations d'équipement sont
 réalisées.
 Art. 50
@@ -726,15 +645,10 @@ Les propriétaires sont tenus de contribuer aux frais d'équipement. Les article
 applicables. Les autres lois prévoyant une participation aux frais d'équipement ou des contributions de plus-value sont
 réservées.
 2
-
 Les propriétaires assument en outre les frais d'équipement de leurs parcelles, jusqu'au point de raccordement avec les
 équipements publics.
 
-Aménagement du territoire et droit de la construction en général
-
 SECTION IBIS
-
-700.11
 
 ZONES SPÉCIALES 8
 
@@ -747,19 +661,14 @@ maintien de l'habitat rural, etc.) ou
 b. pour permettre l'exercice d'activités spécifiques (sports, loisirs, extraction de gravier, etc.) dont la localisation
 s'impose hors de la zone à bâtir.
 2
-
 L'établissement de zones spéciales mentionnées à la lettre a du premier alinéa doit respecter les critères définis par le plan
 directeur cantonal. L'équipement existant doit être suffisant.
 3
-
 Les zones spéciales mentionnées à la lettre b sont prévues dans le cadre fixé par les plans directeurs. Elles sont équipées
 de manière appropriée.
 4
-
 …
-
 5
-
 L'affectation de ces zones peut être inscrite au registre foncier sous forme de mention sur les immeubles compris
 totalement ou partiellement à l'intérieur du périmètre de ces zones.
 
@@ -773,18 +682,15 @@ Définition et délimitation 7
 Les zones intermédiaires comprennent les terrains dont la destination sera définie ultérieurement par des plans
 d'affectation ou de quartier.
 2
-
 Elles sont inconstructibles; le règlement communal peut toutefois y autoriser, dans la mesure où l'affectation future n'en
 sera pas compromise, l'extension de constructions agricoles ou viticoles existantes ou de nouvelles constructions agricoles
 ou viticoles.
 3
-
 L'affectation ultérieure de tout ou partie d'une zone intermédiaire à la construction peut être subordonnée par la commune
 à la condition qu'une péréquation réelle entre les propriétaires assure l'égalité de traitement dans le périmètre, soit par voie
 conventionnelle, soit par un remaniement parcellaire selon la procédure des articles 98 b à 98 d de la loi sur les
 améliorations foncières A.
 4
-
 La procédure d'affectation de la zone intermédiaire est coordonnée à celle du remaniement parcellaire lorsque celle-ci est
 nécessaire en application de l'alinéa 3.
 
@@ -797,13 +703,17 @@ Zones agricoles et viticoles 8, 10
 1
 Les zones agricoles et viticoles sont destinées à l'exploitation agricole, horticole et viticole liée au sol ainsi qu'aux
 activités reconnues conformes à ces zones par le droit fédéral.
+
+Aménagement du territoire et droit de la construction en général
+
+700.11
+
 2
 
 …
+…
 
 3
-
-…
 
 Art. 52a
 Zones agricoles spécialisées 10
@@ -811,27 +721,18 @@ Zones agricoles spécialisées 10
 Les zones agricoles spécialisées sont destinées aux activités dépassant le cadre de ce qui peut être admis au titre de
 développement interne et liées à des exploitations agricoles, horticoles ou viticoles existantes.
 2
-
 Les constructions liées à ces activités y sont autorisées dans la mesure où elles respectent les prescriptions définies par le
 règlement communal.
 3
-
 Les zones agricoles spécialisées doivent être justifiées par un besoin suffisamment concret.
-
 4
-
 Elles ne doivent pas empiéter sur les sites naturels et paysagers protégés par le plan directeur cantonal, un plan
 d'affectation ou une décision de classement.
 5
-
 L'équipement des zones spécialisées doit être approprié. Il est à la charge des propriétaires.
-
 6
-
 Les exploitants doivent pouvoir justifier d'un titre juridique suffisant lors de l'approbation du plan d'affectation.
-
 7
-
 L'affectation de ces zones peut être inscrite au registre foncier sous forme de mention sur les immeubles compris
 totalement ou partiellement à l'intérieur du périmètre de ces zones.
 Art. 53
@@ -839,20 +740,13 @@ Obligation de créer une zone agricole ou viticole 7, 8
 1
 Sauf circonstances exceptionnelles, les communes dont une partie du territoire est affectée à l'agriculture ou à la
 viticulture doivent prévoir une zone agricole ou viticole et lui réserver suffisamment de terres cultivables.
-
-700.11
-
-L. aménagement du territoire
-
 2
-
 Les communes peuvent, avant d'adopter une zone agricole ou viticole, fixer un périmètre provisoire comprenant une zone
 à bâtir conforme aux prescriptions de l'article 48 sur un dixième au maximum de ce périmètre et une zone agricole ou
 viticole sur le solde. Les mesures d'aménagement et les mesures de remaniement parcellaire doivent être coordonnées.
 L'approbation définitive de ces deux zones par le département peut être subordonnée à un remaniement parcellaire soumis à
 péréquation réelle, par exemple sous la forme d'un remaniement parcellaire sur l'ensemble du périmètre.
 3
-
 Les zones agricoles et viticoles ne peuvent être modifiées avant un délai de vingt-cinq ans dès leur approbation par le
 département, sauf dérogations exceptionnelles accordées par celui-ci. Pour les zones agricoles et viticoles conformes à la
 présente loi et approuvées avant son entrée en vigueur, le délai part de cette approbation. L'octroi d'une dérogation peut être
@@ -870,11 +764,9 @@ de lacs et de cours d'eau, des réserves naturelles ou des espaces de verdure. S
 constructions et les installations conformes au but assigné à la zone, ne portant pas préjudice à l'aménagement rationnel du
 territoire et au site ou imposées par leur destination, si aucun intérêt prépondérant ne s'y oppose.
 2
-
 Des mesures de protection adéquates peuvent également être prescrites pour les zones définies aux articles 48, 50a, 51 et
 52.
 3
-
 L'aire forestière est constituée par les terrains soumis au régime forestier, quelle que soit la zone à laquelle ces terrains
 appartiennent. Son statut est défini par la législation forestière A.
 
@@ -887,11 +779,9 @@ Mise en oeuvre 7, 8
 1
 Les mesures d'aménagement du territoire et les mesures de remaniement parcellaire doivent être coordonnées.
 2
-
 L'approbation d'un plan d'affectation ou d'un plan de quartier de compétence municipale peut être subordonnée à un
 remaniement parcellaire.
 3
-
 Les dispositions de la loi sur les améliorations foncières Asont applicables, sous réserve des dispositions de la présente loi.
 
 Chapitre IV
@@ -907,19 +797,22 @@ Examen préalable 4, 6, 11
 Tout projet relatif à un plan général ou partiel d'affectation communal ou intercommunal est soumis au Service de
 l'aménagement du territoire avant l'enquête publique par la ou les municipalités intéressées.
 2
-
 Le Service de l'aménagement du territoire examine le projet en limitant son pouvoir d'examen à la légalité. Il entend s'il y
 a lieu l'autorité qui l'a établi. Il lui fait part de ses observations dans un délai de trois mois, s'il s'agit d'un plan partiel
 d'affectation, et de six mois au maximum, s'il s'agit d'un plan général ou s'appliquant à des fractions importantes du
 territoire. Ces délais sont réduits à un mois et à trois mois dans les cas prévus à l'article 77.
+
+700.11
+
+L. aménagement du territoire
+
 3
 
 …
-
-4
-
 En cas de divergences importantes, le Service de l'aménagement du territoire ou la municipalité peuvent demander l'avis
 de la Commission cantonale consultative d'urbanisme et d'architecture.
+4
+
 Art. 57
 Enquête publique 4, 6, 8, 11, 12
 1
@@ -929,20 +822,12 @@ déposé au greffe municipal de la commune ou des communes intéressées, où le
 est donné de ce dépôt par affichage au pilier public et par insertion, avant le début de l'enquête, dans la Feuille des avis
 officiels du Canton de Vaud et dans un journal au moins, si possible régional.
 2
-
 Les propriétaires dont les immeubles sont touchés sont en outre avisés par lettre recommandée, sauf s'il s'agit du plan
 général d'affectation ou d'un plan partiel s'appliquant à des fractions importantes du territoire de la commune.
 3
-
 Les oppositions et les observations auxquelles donne lieu le projet sont déposées par écrit au greffe municipal ou postées à
 son adresse durant le délai d'enquête.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11
-
 4
-
 En cas d'observations ou d'oppositions collectives, les intervenants désignent un représentant commun auprès duquel ils
 élisent domicile. Ils l'habilitent à participer en leur nom et pour leur compte à tous les actes de la procédure. A défaut de
 représentant commun désigné, le premier signataire le remplace.
@@ -954,28 +839,23 @@ de celle-ci lors d'une séance de conciliation. La municipalité transmet au dé
 de la séance de conciliation et les déterminations des opposants au sujet de ceux-ci. La municipalité transmet au
 département pour information les oppositions, les retraits d'opposition, et le cas échéant, les décisions sur la conciliation.
 2
-
 La municipalité établit à l'intention du conseil de la commune un préavis contenant un résumé des oppositions et des
 observations ainsi que des propositions de réponse aux oppositions non retirées. Les conclusions du préavis indiquent s'il y
 a lieu les modifications proposées au projet soumis à l'enquête.
 3
-
 Le conseil de la commune statue sur les réponses motivées aux oppositions non retirées en même temps qu'il se prononce
 sur l'adoption du plan et du règlement dans un délai de huit mois dès la clôture de l'enquête publique.
 4
-
 Lorsque le conseil de la commune adopte le projet sans modification susceptible de porter atteinte à des intérêts dignes de
 protection, le dossier est adressé sans délai par la municipalité au Service de l'aménagement du territoire en vue de son
 approbation par le département.
 5
-
 Si le conseil apporte des modifications plus importantes, celles-ci sont soumises à une enquête complémentaire de trente
 jours, après l'examen préalable du Service de l'aménagement du territoire. Les oppositions ne sont alors recevables que
 dans la mesure où elles visent les modifications mises à l'enquête publique. Le conseil de la commune adopte le projet dans
 un délai de huit mois dès la clôture de l'enquête publique complémentaire. Les alinéas 1 à 4 sont applicables pour le
 surplus.
 6
-
 L'envoi au Service de l'aménagement du territoire, à l'intention du département, du plan et du règlement définitivement
 adoptés par le conseil de la commune est accompagné de toutes les pièces utiles, notamment du préavis municipal, de
 l'extrait du procès-verbal des séances du conseil de la commune comportant les décisions prises, en particulier les décisions
@@ -999,6 +879,11 @@ Le département notifie à chaque opposant, pour tous les actes de la procédure
 sur son opposition contre laquelle un recours peut être déposé au Tribunal cantonal qui jouit d'un libre pouvoir d'examen.
 Les articles 31 ss LJPA Asont au surplus applicables. La notification des décisions communales sur les oppositions est faite
 simultanément à la notification de la décision d'approbation préalable du département.
+
+Aménagement du territoire et droit de la construction en général
+
+700.11
+
 2
 
 …
@@ -1010,21 +895,12 @@ Approbation et recours au Tribunal cantonal 4, 6, 8, 11, 17, 18
 Le département décide préalablement s'il peut approuver le plan et le règlement, l'approuver partiellement ou l'écarter.
 Son pouvoir d'examen est limité à la légalité.
 2
-
 La décision du département est notifiée par écrit à la commune, aux opposants et aux propriétaires lésés. Elle est
 susceptible d'un recours au Tribunal cantonal. Les articles 31 ss LJPA Asont au surplus applicables.
 3
-
 Le département se prononce préalablement dans un délai de trois mois dès la communication du dossier complet.
-
-700.11
-
-L. aménagement du territoire
-
 4
-
 …
-
 Art. 61a
 Mise en vigueur 11, 17, 18
 1
@@ -1032,28 +908,20 @@ Le département se prononce définitivement sur le plan et le règlement si aucu
 vigueur et abroge simultanément les plans et les règlements antérieurs dans la mesure où ils leurs sont contraires. Cette
 décision n'est pas susceptible d'un recours.
 2
-
 Le département peut mettre en vigueur la partie du plan et du règlement non concernée par les recours dans la mesure où
 l'effet suspensif n'a pas été accordé sur tout le plan et le règlement.
 3
-
 Il met en vigueur la partie du plan concernée par les recours après avoir pris connaissance des arrêts du Tribunal cantonal.
-
 Art. 62
+Modification du plan et du règlement 4, 6, 12
 1
 …
-
-Modification du plan et du règlement 4, 6, 12
-
 2
-
 En cas d'approbation partielle et lorsque les modifications apportées sont susceptibles de porter atteinte à des intérêts
 dignes de protection, le département communique à la municipalité les modifications devant être étudiées et soumises à la
 procédure des articles 56 à 61. Si la municipalité le désire, elle est entendue préalablement par le département.
 3
-
 Le département peut prendre dans l'intervalle des mesures provisionnelles ou prévoir une zone réservée.
-
 Art. 63
 Révision 8
 1
@@ -1070,18 +938,14 @@ Définition
 Le plan de quartier est un plan d'affectation communal ou intercommunal limité à une portion déterminée du territoire et
 fixant des conditions détaillées d'urbanisme, d'implantation et de construction dans ce périmètre.
 2
-
 Les articles 47 à 54 sont applicables.
-
 Art. 65
 Périmètre
 1
 Le périmètre est délimité autant que possible par des voies publiques ou privées existantes ou projetées, par des éléments
 construits importants ou par des obstacles naturels tels que forêts ou cours d'eau.
 2
-
 Il peut comprendre des terrains bâtis ou non.
-
 Art. 66
 Conformité avec les objectifs d'aménagement 8
 1
@@ -1089,21 +953,17 @@ Le plan de quartier peut s'écarter des normes du plan d'affectation, à conditi
 la ou des communes et les principes applicables à l'extension des zones à bâtir. Il abroge dans le périmètre les règles
 générales du plan d'affectation qui lui sont contraires.
 2
-
 Les dispositions relatives au plan de quartier de compétence municipale sont réservées.
-
 Art. 67
 Procédure d'établissement
 1
 La municipalité peut prendre en tout temps l'initiative d'établir un plan de quartier.
 2
-
 Elle est tenue d'établir un plan de quartier lorsque la demande en est faite par la moitié au moins des propriétaires du
 périmètre, dont les immeubles représentent la moitié au moins de l'estimation fiscale totale et pour autant que les conditions
 de l'article 66 sont respectées. La municipalité n'est pas liée par les propositions des propriétaires; elle peut notamment
 étendre ou restreindre le périmètre.
 3
-
 Les règles relatives à l'enquête, à l'adoption, à l'approbation et à la révision du plan de quartier sont les mêmes que celles
 relatives aux plans d'affectation communaux, sous réserve des dispositions qui suivent.
 Art. 68
@@ -1111,28 +971,26 @@ Consultation
 1
 Avant l'élaboration du plan de quartier, la municipalité convoque et entend les propriétaires intéressés.
 
-Aménagement du territoire et droit de la construction en général
-
 700.11
+
+L. aménagement du territoire
 
 Art. 69
 Contenu du plan
 1
 En règle générale, le plan comprend les éléments suivants:
 a. le périmètre général, le cas échéant les sous-périmètres;
-b. le périmètre d'implantation des constructions, les dimensions minimales et maximales et la destination de
-celles-ci, ainsi que leurs prolongements extérieurs;
+b. le périmètre d'implantation des constructions, les dimensions minimales et maximales et la destination de celles-ci,
+ainsi que leurs prolongements extérieurs;
 c. l'indication des bâtiments existants, à conserver ou à démolir;
 d. le cas échéant, les surfaces brutes de plancher, les cotes d'altitude et le nombre de niveaux;
 e. les aires de circulation des piétons et des véhicules, les garages et places de stationnement ainsi que leur accès;
-f. les autres équipements, en particulier les collecteurs et les conduites d'énergie, existants ou à créer, y compris
-leurs raccordements.
+f. les autres équipements, en particulier les collecteurs et les conduites d'énergie, existants ou à créer, y compris leurs
+raccordements.
 2
-
 Le plan peut imposer notamment des emplacements collectifs de jeux et de loisirs, des espaces de verdure et des
 plantations d'arbres, ainsi que des dispositions concernant les étapes et les conditions de réalisation.
 3
-
 La municipalité peut exiger une maquette ou un montage photographique ou la pose de gabarits en vue de l'enquête
 publique.
 Art. 69a
@@ -1141,13 +999,11 @@ Plans de quartier équivalant à un permis de construire 8
 Le plan de quartier ou une partie de celui-ci équivalent à un permis de construire lorsqu'ils sont complétés par les
 éléments d'une demande de permis de construire.
 2
-
 Outre les articles 64 à 69 et à l'exception des prescriptions définissant la procédure et la durée de validité du permis de
 construire, les dispositions de police des constructions sont applicables par analogie au plan de quartier ou à une partie de
 celui-ci équivalant en tout ou partie à un permis de construire, notamment les articles 103, 104, 104a, 106, 113 et 120 à
 129.
 3
-
 Si la construction n'est pas commencée dans les cinq ans dès l'approbation du plan de quartier équivalant à un permis de
 construire, une demande de permis de construire doit être présentée pour chaque projet de construction.
 Art. 70 7
@@ -1161,7 +1017,6 @@ Avant de soumettre le projet de plan à l'examen préalable du Service de l'amé
 convoque à nouveau les propriétaires du périmètre et recueille leurs propositions ou leurs déterminations. Elle peut
 également convoquer les propriétaires de terrains adjacents. Un procès-verbal de la séance est adressé aux intéressés.
 2
-
 Après l'examen préalable du Service de l'aménagement du territoire, la municipalité peut, si les circonstances le justifient
 et notamment si elle entend modifier le projet, convoquer derechef les propriétaires avant l'enquête publique, en leur
 remettant en consultation un exemplaire du projet de règlement et autant que possible du plan, afin de recueillir leurs
@@ -1173,7 +1028,6 @@ Frais d'étude
 Lorsque le plan de quartier est demandé par des propriétaires, les frais d'étude et d'élaboration, y compris les honoraires
 des spécialistes mandatés par la municipalité, peuvent être mis en tout ou partie à la charge des propriétaires concernés.
 2
-
 Lorsque la municipalité prend l'initiative d'établir un plan de quartier, les frais d'étude et d'élaboration du plan demeurent
 à la charge de la commune, sauf convention contraire.
 
@@ -1187,7 +1041,6 @@ Contenu 8
 Le plan de quartier de compétence municipale arrête les conditions régissant les espaces extérieurs, l'implantation et les
 gabarits des constructions applicables à un secteur déterminé du territoire d'une ou de plusieurs communes.
 2
-
 Il équivaut en tout ou partie à un permis de construire lorsqu'il est complété par les éléments d'une demande de permis de
 construire.
 Art. 72b
@@ -1196,23 +1049,22 @@ Conformité au plan directeur localisé et au plan d'affectation 8
 Le plan de quartier de compétence municipale est subordonné à l'existence d'un plan directeur localisé approuvé auquel il
 doit être conforme. Il doit respecter les prescriptions du plan d'affectation définies à l'article 47, alinéa premier. Il peut
 s'écarter des autres prescriptions dans la mesure où le règlement d'affectation le prévoit.
-
-700.11
-
-L. aménagement du territoire
-
 Art. 72c
 Procédure 8
 1
 La procédure d'élaboration des plans de quartier régie par les articles 67, alinéas 1 et 2, 68 et 72, est applicable par
 analogie. La procédure du permis de construire est pour le reste applicable au plan de quartier de compétence municipale,
 notamment les articles 103, 104, 104a, 106, 108, 109, 110, 112 et 114 à 117.
+
+Aménagement du territoire et droit de la construction en général
+
+700.11
+
 2
 
 En outre, les articles 113 et 120 à 129 sont applicables au plan de quartier de compétence municipale équivalant en tout ou
 partie à un permis de construire.
 3
-
 La municipalité transmet pour information le plan de quartier de compétence municipale au département avant l'ouverture
 de l'enquête publique.
 Art. 72d
@@ -1222,7 +1074,6 @@ Si la construction n'est pas commencée dans les cinq ans dès l'adoption du pla
 équivalant à un permis de construire, une demande de permis de construire doit être présentée pour chaque projet de
 construction.
 2
-
 La durée de validité du plan de quartier de compétence municipale n'est pas limitée.
 
 SECTION III
@@ -1236,30 +1087,23 @@ Avant l'enquête publique, le Service de l'aménagement du territoire remet le p
 communes intéressées et recueille leurs déterminations. En cas de désaccord, l'avis de la Commission cantonale
 consultative d'urbanisme et d'architecture peut être requis. Le droit d'opposition de la commune dans l'enquête est réservé.
 2
-
 Le projet fait l'objet d'une enquête publique de trente jours dans les communes dont le territoire est concerné, l'article 57
 étant applicable pour le surplus.
 2bis
-
 A l'issue de l'enquête, la ou les municipalités transmettent les observations et oppositions au département. A la demande
 de l'une des parties, les opposants sont entendus par le département lors d'une séance de conciliation.
 3
-
 Le département statue avec plein pouvoir d'examen, par une décision motivée, sur les oppositions dans un délai de huit
 mois dès la clôture de l'enquête publique en même temps qu'il se prononce sur le plan et le règlement. Il notifie ses
 décisions à chaque opposant par lettre recommandée.
 4
-
 Les décisions du département sont susceptibles d'un recours auprès du Tribunal cantonal. Les articles 31 et ss LJPA Asont
 applicables pour le surplus.
 4bis
-
 Le plan et le règlement entrent en vigueur dès l'approbation du département qui abroge simultanément les plans et les
 règlements antérieurs dans la mesure où ils leur sont contraires. L'effet suspensif d'éventuels recours est réservé.
 5
-
 La procédure d'approbation des zones réservées cantonales est régie par les alinéas 2 à 4bis.
-
 Art. 74
 Force dérogatoire
 1
@@ -1276,28 +1120,19 @@ Portée juridique 8
 Les restrictions au droit de bâtir sont sans limite de durée et, sauf expropriation matérielle, ne confèrent aux propriétaires
 aucun droit à indemnité.
 2
-
 Cependant, tout intéressé peut demander l'abandon ou la révision d'un plan tous les quinze ans au moins après son entrée
 en vigueur, une nouvelle demande ne pouvant être présentée que dix ans après le rejet de la précédente. L'autorité saisie de
 la demande, à savoir la municipalité pour les plans communaux et le département pour les plans cantonaux, doit se
 déterminer dans les trois mois dès réception de la demande; si la demande est agréée, il est procédé conformément aux
 dispositions des chapitres I à IV.
 3
-
 Le délai prévu par l'article 53, alinéa 3, est réservé.
-
 Art. 76
 Expropriation matérielle
 1
 L'expropriation matérielle est régie par l'article 22ter, alinéa 3, de la Constitution fédérale A. La loi vaudoise sur
 l'expropriation Best applicable.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11
-
 2
-
 En cas de jugement exécutoire condamnant une commune à verser à un propriétaire une indemnité au titre d'expropriation
 matérielle à la suite de l'approbation d'une zone agricole ou viticole ou d'une zone intermédiaire, l'Etat verse à la commune
 la moitié de l'indemnité et des frais; si la commune ou le propriétaire obtiennent le droit d'extension au sens de la loi sur
@@ -1309,9 +1144,13 @@ Expropriation formelle 8
 La collectivité publique peut procéder à une expropriation formelle dans des cas d'intérêt public au sens de la loi vaudoise
 sur l'expropriation A.
 2
-
 Les aires d'activités économiques sont reconnues cas d'intérêt public dans la mesure où elles sont comprises à l'intérieur
 du périmètre d'un pôle de développement économique cantonal inscrit au plan directeur cantonal y relatif.
+
+700.11
+
+L. aménagement du territoire
+
 Art. 77
 Plans et règlements en voie d'élaboration
 1
@@ -1321,19 +1160,14 @@ règlement d'affectation communal ou intercommunal envisagé, mais non encore so
 mêmes conditions, le département peut s'opposer à la délivrance du permis de construire par la municipalité lorsqu'un plan
 cantonal d'affectation ou une zone réservée sont envisagés. La décision du département lie l'autorité communale.
 2
-
 L'autorité élaborant le plan ou le règlement est tenue de mettre à l'enquête publique son projet dans le délai de huit mois à
 partir de la communication par la municipalité de la décision du refus de permis, dont un double est remis au département.
 3
-
 Le projet doit être adopté par l'autorité compétente dans les six mois dès le dernier jour de l'enquête publique.
-
 4
-
 Le département, d'office ou sur requête de la municipalité, peut prolonger les délais fixés aux alinéas 2 et 3 de six mois au
 plus chacun. Le Conseil d'Etat dispose de la même faculté lorsqu'il s'agit d'un plan ou d'un règlement cantonal.
 5
-
 Lorsque les délais fixés ci-dessus n'ont pas été observés, le requérant peut renouveler sa demande de permis de construire.
 La municipalité doit statuer dans les trente jours, après avoir consulté le département.
 Art. 78
@@ -1349,7 +1183,6 @@ Plans et règlements soumis à l'enquête publique
 Dès l'ouverture d'une enquête publique concernant un plan ou un règlement d'affectation, la municipalité refuse toute
 autorisation de bâtir allant à l'encontre du projet.
 2
-
 L'article 77, alinéas 3 à 5, est applicable par analogie, les délais des alinéas 3 et 4 ne courant que dès la communication de
 la décision du refus.
 Art. 80
@@ -1359,12 +1192,10 @@ Les bâtiments existants non conformes aux règles de la zone à bâtir entrées
 dimensions des bâtiments, à la distance aux limites, au coefficient d'occupation ou d'utilisation du sol, ou à l'affectation de
 la zone, mais n'empiétant pas sur une limite des constructions, peuvent être entretenus ou réparés.
 2
-
 Leur transformation dans les limites des volumes existants ou leur agrandissement peuvent être autorisés, pour autant qu'il
 n'en résulte pas une atteinte sensible au développement, au caractère ou à la destination de la zone. Les travaux ne doivent
 pas aggraver l'atteinte à la réglementation en vigueur ou les inconvénients qui en résultent pour le voisinage.
 3
-
 Les bâtiments en ruine ou inutilisables qui ne correspondent pas aux règles de la zone mentionnées au premier alinéa ne
 peuvent être reconstruits. Cependant, en cas de destruction accidentelle totale datant de moins de cinq ans, la reconstruction
 d'un bâtiment peut être autorisée dans son gabarit initial, dans la mesure où un volume comparable ne peut être édifié sur la
@@ -1376,28 +1207,19 @@ Pour tous les projets de construction ou de changement de l'affectation d'une co
 situés hors de la zone à bâtir, le département décide si ceux-ci sont conformes à l'affectation de la zone ou si une dérogation
 peut être accordée. Cette décision ne préjuge pas de celle des autorités communales.
 2
-
 Lorsque la construction ou l'installation est conforme à l'affectation de la zone ou imposée par sa destination, cette
 autorisation est accordée à condition qu'aucun intérêt public prépondérant ne s'y oppose et que le terrain soit équipé.
-
-700.11
-
-L. aménagement du territoire
-
 3
-
-Les conditions fixées dans cette autorisation spéciale sont incluses dans l'autorisation communale. Le Département peut
+Les conditions fixées dans cette autorisation spéciale sont incluses dans l'autorisation communale. Le département peut
 subordonner l'autorisation de construire à l'inscription d'une charge foncière ou d'une mention au registre foncier pour
-assurer le maintien et la destination du bâtiment; la mention peut porter en particulier sur l'interdiction de morceler la
+assurer le maintien et la destination du bâtiment ; la mention peut porter en particulier sur l'interdiction de morceler la
 parcelle concernée par l'autorisation.
 4
-
 Le département peut autoriser l'utilisation de bâtiments d'habitation agricoles conservés dans leur substance à des fins
 d'habitation sans rapport avec l'agriculture. Un agrandissement de la partie habitable peut être admis aux conditions fixées
 par le droit fédéral.
 5
-
-Le département en charge de l'application de la législation sur l'agriculture donne son préavis sur les projets de
+Le département en charge de l'application de la législation sur l'agricultureA donne son préavis sur les projets de
 constructions et d'installations liées à des exploitations agricoles situées hors de la zone à bâtir. Il peut confier tout ou partie
 de l'examen nécessaire à l'élaboration du préavis à un professionnel qualifié.
 Art. 81a
@@ -1405,22 +1227,23 @@ Constructions et installations jugées dignes d'être protégées 10, 12
 1
 Le département peut autoriser le changement complet d'affectation de constructions ou d'installations jugées dignes d'être
 protégées et mises sous protection.
+
+Aménagement du territoire et droit de la construction en général
+
+700.11
+
 2
 
 Sont jugées dignes d'être protégées :
 a. les constructions ou installations inscrites à l'inventaire conformément à la loi sur la protection de la nature, des
 monuments et des sites Aou
-b. celles qui présentent un intérêt local en raison de leur valeur architecturale, paysagère, historique ou culturelle
-qui est préservée.
-
+b. celles qui présentent un intérêt local en raison de leur valeur architecturale, paysagère, historique ou culturelle qui
+est préservée.
 3
-
 La mise sous protection peut être assurée par :
 a. le plan d'affectation des zones ou
 b. une décision du département en charge de la protection des monuments et des sites bâtis.
-
 4
-
 Le changement d'affectation doit être adapté aux caractéristiques du bâtiment protégé et ne doit pas porter atteinte à ses
 abords. Une modification des aménagements extérieurs peut être autorisée. Les autres conditions fixées par le droit fédéral
 sont réservées.
@@ -1428,12 +1251,12 @@ Art. 82
 Bâtiments frappés d'une limite des constructions
 1
 L'article 80 est applicable par analogie aux bâtiments frappés d'une limite des constructions, sous les réserves suivantes:
-a. le permis pour les travaux de transformation partielle ou d'agrandissement ne peut être accordé que moyennant
-une convention préalable de précarité passée entre le propriétaire et l'autorité compétente, par laquelle le
-propriétaire s'engage à renoncer, en cas d'expropriation, à réclamer la plus-value résultant des travaux; des
-exceptions peuvent être prévues par voie réglementaire;
-b. la convention de précarité fait l'objet d'une mention au registre foncier qui en précise la portée; elle est
-opposable en tout temps au propriétaire, notamment en cas d'expropriation matérielle ou formelle;
+a. le permis pour les travaux de transformation partielle ou d'agrandissement ne peut être accordé que moyennant une
+convention préalable de précarité passée entre le propriétaire et l'autorité compétente, par laquelle le propriétaire
+s'engage à renoncer, en cas d'expropriation, à réclamer la plus-value résultant des travaux; des exceptions peuvent
+être prévues par voie réglementaire;
+b. la convention de précarité fait l'objet d'une mention au registre foncier qui en précise la portée; elle est opposable en
+tout temps au propriétaire, notamment en cas d'expropriation matérielle ou formelle;
 c. la reconstruction empiétant sur une limite des constructions n'est pas autorisée.
 Art. 83
 Fractionnement 2
@@ -1442,13 +1265,9 @@ Tout fractionnement ou toute modification de limites d'une parcelle, ayant pour 
 réglementaire, sont interdits à moins que la demande présentée au registre foncier ne soit accompagnée d'une réquisition de
 mention signée de la municipalité et ayant pour effet de corriger l'atteinte portée aux règles de la zone.
 2
-
 La mention est accompagnée d'un plan coté; elle indique la portée des restrictions sur les parcelles en cause.
-
 3
-
 …
-
 Art. 84
 Constructions souterraines
 1
@@ -1457,15 +1276,9 @@ considération:
 – dans le calcul de la distance aux limites ou entre bâtiments;
 – dans le coefficient d'occupation ou d'utilisation du sol.
 2
-
 Cette réglementation n'est applicable que dans la mesure où le profil et la nature du sol ne sont pas sensiblement modifiés
 et s'il n'en résulte pas d'inconvénient pour le voisinage.
-
-Aménagement du territoire et droit de la construction en général
-
 Art. 85
-
-700.11
 
 Dérogations dans la zone à bâtir 5
 a) Principe
@@ -1476,7 +1289,6 @@ Dans la mesure où le règlement communal le prévoit, des dérogations aux plan
 être accordées par la municipalité pour autant que des motifs d'intérêt public ou des circonstances objectives le justifient.
 L'octroi de dérogations ne doit pas porter atteinte à un autre intérêt public ou à des intérêts prépondérants de tiers.
 2
-
 Ces dérogations peuvent être accordées à titre temporaire ou définitif et être assorties de conditions et charges
 particulières.
 Art. 85a
@@ -1502,10 +1314,14 @@ Règle générale
 La municipalité veille à ce que les constructions, quelle que soit leur destination, ainsi que les aménagements qui leur sont
 liés, présentent un aspect architectural satisfaisant et s'intègrent à l'environnement.
 2
-
 Elle refuse le permis pour les constructions ou les démolitions susceptibles de compromettre l'aspect et le caractère d'un
 site, d'une localité, d'un quartier ou d'une rue, ou de nuire à l'aspect d'un édifice de valeur historique, artistique ou
 culturelle.
+
+700.11
+
+L. aménagement du territoire
+
 3
 
 Les règlements communaux doivent contenir des dispositions en vue d'éviter l'enlaidissement des localités et de leurs
@@ -1516,28 +1332,21 @@ Réfection ou démolition des constructions inesthétiques
 La municipalité peut exiger la réfection extérieure et l'entretien des abords de tout bâtiment qui nuirait à l'aspect du
 paysage ou du voisinage.
 2
-
 Elle peut également exiger l'exécution de travaux qui, sans frais excessifs pour le propriétaire, sont de nature à remédier à
 la situation; elle peut aussi exiger la plantation d'arbres ou de haies.
 3
-
 Elle ordonne la démolition des constructions et des ouvrages abandonnés qui nuisent à l'aspect des lieux, alors même
 qu'ils ne mettraient pas en danger la sécurité publique.
 4
-
 En cas d'inexécution dans le délai imparti, les travaux sont exécutés par la commune aux frais du propriétaire.
-
 5
-
 Les mesures prévues aux alinéas précédents peuvent être prises par le département, à défaut de la commune.
-
 Art. 88
 Fonds cantonal d'urbanisme 3
 1
 Le Conseil d'Etat gère un fonds destiné à l'aménagement du territoire cantonal, régional et communal A, notamment pour
 faciliter des solutions satisfaisantes en vue de l'intégration des constructions et de la sauvegarde des paysages et des sites.
 2
-
 …
 
 Chapitre II
@@ -1552,7 +1361,6 @@ l'avalanche, l'éboulement, l'inondation, les glissements de terrain, est interd
 d'experts, à le consolider ou à écarter ces dangers; l'autorisation de construire n'engage pas la responsabilité de la commune
 ou de l'Etat.
 2
-
 Les plans de constructions nécessitant des calculs de résistance doivent être établis par un ingénieur; il en est de même des
 plans de fondations et de toute autre partie de la construction lorsque celle-ci présente des dangers spéciaux.
 Art. 90
@@ -1561,25 +1369,16 @@ Normes de construction
 Le règlement cantonal Afixe les normes applicables aux différents genres de constructions et de matériaux utilisés, en vue
 d'assurer la stabilité, la solidité et la salubrité des constructions et de garantir la sécurité des habitants et celle des ouvriers
 pendant l'exécution des travaux. Le droit fédéral est réservé.
-
-700.11
-
-L. aménagement du territoire
-
 2
-
 Le règlement cantonal fixe également les normes en matière d'isolation phonique et thermique, de ventilation, d'éclairage
 et de chauffage des locaux.
 3
-
 Il est tenu compte des normes professionnelles en usage.
-
 Art. 91
 Assainissement et protection du sol
 1
 Le sol affecté à la construction doit être reconnu salubre.
 2
-
 Les mesures nécessaires doivent être prises pour préserver le sol de toute infiltration provenant de la construction, du
 sous-sol ou du voisinage.
 Art. 92
@@ -1588,17 +1387,13 @@ Consolidation ou démolition
 La municipalité ordonne la consolidation, le cas échéant la démolition, de tout ouvrage menaçant ruine ou présentant un
 danger pour le public ou les habitants.
 2
-
 Les mesures prescrites par la municipalité sont communiquées par écrit au propriétaire et au locataire ou à l'occupant. La
 municipalité désigne la personne à qui elles incombent et fixe le délai d'exécution.
 3
-
 En cas d'urgence ou si les travaux ordonnés ne sont pas exécutés dans le délai imparti, la municipalité les fait exécuter aux
 frais du propriétaire.
 4
-
 En cas de carence de la municipalité, le département peut prendre les mesures prévues aux alinéas 1 à 3.
-
 Art. 93
 Inspection des bâtiments
 1
@@ -1606,11 +1401,14 @@ La municipalité fait procéder à des inspections des bâtiments chaque fois qu
 demande motivée des propriétaires, des locataires ou des médecins notamment; le propriétaire et les personnes qui ont
 requis l'inspection en sont avisés. Le règlement communal peut prescrire des inspections périodiques.
 2
-
 Lorsqu'un bâtiment est reconnu insalubre ou dangereux et que le propriétaire ne prend aucune mesure pour y remédier
 dans le délai qui lui est imparti, la municipalité en ordonne l'évacuation et retire le permis d'habiter.
 
+Aménagement du territoire et droit de la construction en général
+
 Chapitre III
+
+700.11
 
 Suppression des barrières architecturales
 
@@ -1642,37 +1440,23 @@ Conception architecturale 14
 1
 Les plans directeurs tiennent compte d'une utilisation rationnelle de l'énergie.
 2
-
 Dans l'élaboration et l'application des plans d'affectation, la municipalité favorise l'utilisation rationnelle de l'énergie et le
 recours aux énergies renouvelables.
 3
-
 La surface ou le volume supplémentaire des éléments de construction destinés à répondre aux exigences d'isolation et de
 ventilation supérieures aux normes en vigueur ne sont pas pris en compte dans le calcul des coefficients d'occupation ou
 d'utilisation du sol et de la hauteur du bâtiment.
 4
-
 Les bâtiments neufs ou rénovés atteignant des performances énergétiques sensiblement supérieures aux normes en vigueur
 bénéficient d'un bonus supplémentaire de 5% dans le calcul des coefficients d'occupation ou d'utilisation du sol.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11
-
 5
-
 Les capteurs solaires implantés dans le terrain ne sont pas pris en compte dans le calcul du coefficient d'occupation du sol
 et peuvent être érigés dans l'espace réglementaire séparant les constructions de la limite de propriété, à condition de ne pas
 dépasser trois mètres de hauteur sur le sol naturel et de ne pas causer de préjudice pour le voisinage.
 6
-
 L'isolation périphérique nouvelle d'un bâtiment existant peut être posée dans l'espace réglementaire séparant les
 constructions de la limite de propriété.
 Art. 98 14
-
-…
-
-Art. 99 14
 
 …
 
@@ -1680,15 +1464,21 @@ Art. 99 14
 
 …
 
+Art. 99
+
+Art. 100 14
+
+…
+
 Art. 101 14
 
 …
 
-Art. 102 14
+14
 
 …
 
-Art. 100
+Art. 102
 
 Chapitre V
 
@@ -1701,37 +1491,35 @@ Aucun travail de construction ou de démolition, en surface ou en sous-sol, modi
 l'apparence ou l'affectation d'un terrain ou d'un bâtiment, ne peut être exécuté avant d'avoir été autorisé. Les articles 69a,
 alinéa 1, et 72a, alinéa 2, sont réservés.
 2
-
 Ne sont pas soumis à autorisation :
 a. les constructions, les démolitions et les installations de minime importance ne servant pas à l'habitation ou à
 l'activité professionnelle et dont l'utilisation est liée à l'occupation du bâtiment principal;
 b. les aménagements extérieurs, les excavations et les travaux de terrassement de minime importance;
 c. les constructions et les installations mises en place pour une durée limitée.
-
 Le règlement cantonal Amentionne les objets non assujettis à autorisation.
 3
-
 Les travaux décrits sous les lettres a à c de l'alinéa 2 doivent respecter les conditions cumulatives suivantes :
-a. ils ne doivent pas porter atteinte à un intérêt public prépondérant telle la protection de la nature, du paysage,
-des sites et des monuments historiques ou à des intérêts privés dignes de protection tels ceux des voisins;
+a. ils ne doivent pas porter atteinte à un intérêt public prépondérant telle la protection de la nature, du paysage, des
+sites et des monuments historiques ou à des intérêts privés dignes de protection tels ceux des voisins;
 b. ils ne doivent pas avoir d'influence sur l'équipement et l'environnement.
+
+700.11
+
+L. aménagement du territoire
 
 4
 
 Les travaux de construction ou de démolition doivent être annoncés à la municipalité. Ils ne peuvent commencer sans la
 décision de cette dernière.
 5
-
 Dans un délai de trente jours, la municipalité décide si le projet de construction ou de démolition nécessite une
 autorisation. Elle consulte le Service de l'aménagement du territoire pour les projets dont l'implantation est située hors de la
-zone à bâtir et le Service chargé des monuments historiques pour les bâtiments inscrits à l'inventaire ou qui présentent un
+zone à bâtir et le service chargé des monuments historiques pour les bâtiments inscrits à l'inventaire ou qui présentent un
 intérêt local en raison de leur valeur architecturale, paysagère, historique ou culturelle qui est préservée.
 6
-
 Ne sont pas assujettis à autorisation :
 a. les objets ne relevant pas de la souveraineté cantonale;
 b. les objets dispensés d'autorisation par la législation cantonale spéciale.
-
 Art. 103a
 Diagnostic amiante 20
 1
@@ -1740,11 +1528,9 @@ avant 1991, le requérant joint à sa demande un diagnostic de présence d'amian
 si cette substance est présente et en fonction de sa quantité, de la localisation et de sa forme, d'un
 programme d'assainissement.
 2
-
 La municipalité veille à ce que le diagnostic et l'assainissement soient effectués conformément aux normes édictées en la
-matière par le département en charge des bâtiments de l'Etat.
+matière par le département en charge des bâtiments de l'EtatA.
 3
-
 Sous réserve de l'approbation du propriétaire (ou requérant), les résultats des diagnostics amiante sont rendus publics et
 actualisés sur Internet.
 Art. 104
@@ -1753,21 +1539,12 @@ Vérifications
 Avant de délivrer le permis, la municipalité s'assure que le projet est conforme aux dispositions légales et réglementaires
 et aux plans d'affectation légalisés ou en voie d'élaboration.
 2
-
 Elle vérifie si les autorisations cantonales et fédérales préalables nécessaires ont été délivrées.
-
-700.11
-
-L. aménagement du territoire
-
 3
-
 Elle n'accorde le permis de construire que lorsque le bien-fonds est équipé pour la construction ou qu'il le sera à
 l'achèvement de la construction et que les équipements empruntant la propriété d'autrui sont au bénéfice d'un titre juridique.
 4
-
 Le permis est personnel. La municipalité est avisée sans délai en cas de changement de titulaire.
-
 Art. 104a
 Qualité pour recourir du Département des infrastructures 8
 1
@@ -1779,9 +1556,7 @@ Travaux non conformes aux dispositions légales et réglementaires
 La municipalité, à son défaut le département, est en droit de faire suspendre et, le cas échéant, supprimer ou modifier, aux
 frais du propriétaire, tous travaux qui ne sont pas conformes aux prescriptions légales et réglementaires.
 2
-
 Les dispositions pénales cantonales et fédérales Asont réservées.
-
 Art. 106
 Elaboration des projets de construction
 1
@@ -1791,19 +1566,15 @@ Art. 107
 Architectes reconnus 1, 8
 1
 La qualité d'architecte est reconnue:
-– aux porteurs du diplôme des Ecoles polytechniques fédérales de Lausanne et de Zurich ou de l'Ecole
-d'architecture de Genève, ainsi qu'aux diplômés bénéficiant d'une équivalence constatée par le département;
+– aux porteurs du diplôme des Ecoles polytechniques fédérales de Lausanne et de Zurich ou de l'Ecole d'architecture
+de Genève, ainsi qu'aux diplômés bénéficiant d'une équivalence constatée par le département;
 – aux porteurs du diplôme des Ecoles techniques supérieures ETS;
-– aux personnes inscrites au Registre des architectes A ou B du REG (Fondation suisse des registres des
-ingénieurs, des architectes et des techniciens).
+– aux personnes inscrites au Registre des architectes A ou B du REG (Fondation suisse des registres des ingénieurs,
+des architectes et des techniciens).
 2
-
 …
-
 3
-
 …
-
 Art. 107a
 Ingénieurs reconnus 8
 1
@@ -1811,11 +1582,14 @@ La qualité d'ingénieur est reconnue:
 – aux porteurs du diplôme des Ecoles polytechniques fédérales de Lausanne et de Zurich, ainsi qu'aux diplômés
 bénéficiant d'une équivalence constatée par le département;
 – aux porteurs du diplôme des Ecoles techniques supérieures ETS;
-– aux personnes inscrites au Registre des ingénieurs A ou B du REG (Fondation suisse des registres des
-ingénieurs, des architectes et des techniciens).
+– aux personnes inscrites au Registre des ingénieurs A ou B du REG (Fondation suisse des registres des ingénieurs,
+des architectes et des techniciens).
 2
-
 La qualité d'ingénieur géomètre est reconnue aux personnes ayant obtenu le brevet fédéral d'ingénieur géomètre.
+
+Aménagement du territoire et droit de la construction en général
+
+700.11
 
 Art. 108
 Forme de la demande de permis
@@ -1824,12 +1598,10 @@ La demande de permis est adressée à la municipalité. Elle est signée par cel
 travaux à exécuter sur le fonds d'autrui, par le propriétaire du fonds. Elle indique les dérogations requises et les dispositions
 réglementaires sur lesquelles elles sont fondées.
 2
-
 Le règlement cantonal Aet les règlements communaux déterminent, pour les divers modes de construction et catégories de
 travaux, les plans et les pièces à produire avec la demande, ainsi que le nombre d'exemplaires requis. La demande n'est
 tenue pour régulièrement déposée que lorsque ces exigences sont remplies.
 3
-
 La municipalité, le cas échéant le département, peut exiger le profilement ou des montages photographiques de la
 construction projetée, aux frais de la personne sollicitant le permis.
 Art. 109
@@ -1837,25 +1609,16 @@ Enquête publique, opposition 8, 16
 1
 La demande de permis est mise à l'enquête publique par la municipalité pendant trente jours.
 2
-
 L'avis d'enquête est affiché au pilier public, publié dans un journal local, dans la Feuille des avis officiels du Canton de
 Vaud ainsi que sur le site Internet officiel de l'Etat de Vaud; il indique de façon précise le propriétaire, l'auteur du projet au
 sens de l'article 106, le lieu d'exécution des travaux projetés et, s'il s'agit d'un bâtiment, sa destination, ainsi que les
 dérogations éventuelles demandées.
 3
-4
-
 Le règlement communal peut exiger en outre la pose d'un panneau indiquant l'objet et les dates de l'enquête publique.
-
+4
 Les oppositions motivées et les observations sur le projet sont déposées par écrit au greffe municipal dans le délai
 d'enquête, durant lequel elles peuvent être consultées par tous les intéressés.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11
-
 5
-
 En cas d'observations ou d'oppositions collectives, les intervenants désignent un représentant commun auprès duquel ils
 élisent domicile. Ils l'habilitent à participer en leur nom et pour leur compte à tous les actes de la procédure. A défaut de
 représentant commun désigné, le premier signataire le remplace.
@@ -1880,7 +1643,6 @@ Dans les cas prévus à l'article 120 et dans tous ceux où l'autorisation ou l'
 municipalité transmet la demande d'autorisation et les pièces annexes aux départements intéressés, avant l'ouverture de
 l'enquête publique. Elle peut les accompagner d'un préavis.
 2
-
 Le délai d'enquête expiré, les oppositions ou les observations auxquelles celle-ci a donné lieu sont immédiatement
 communiquées aux départements intéressés.
 Art. 114
@@ -1891,15 +1653,11 @@ pièces qui doivent l'accompagner, ou dès le profilement exécuté si celui-ci 
 réduit à vingt jours s'il n'y a pas eu d'enquête publique, la municipalité est tenue de se déterminer en accordant ou en
 refusant le permis.
 2
-
 …
-
 3
-
 Lorsque l'autorisation ou l'approbation cantonale doit être requise, les délais prévus au premier alinéa ne courent que dès
 la réception de la décision cantonale.
 4
-
 Lorsque le délai est échu sans que la municipalité se soit prononcée et sur requête écrite de l'instant à l'autorisation, le
 département fixe à la municipalité un ultime délai de dix jours pour se déterminer; si la municipalité ne se prononce pas
 dans ce délai, le département statue sur la demande de permis dans les vingt jours qui suivent.
@@ -1909,15 +1667,17 @@ Motivation de la décision de refus de permis
 Le refus du permis, avec référence aux dispositions légales et réglementaires invoquées, est communiqué au requérant
 sous pli recommandé.
 2
-
 La décision précise en outre la voie, le mode et le délai de recours.
-
 Art. 116
 Avis aux opposants
 1
 Les auteurs d'oppositions motivées ou d'observations sont avisés de la décision accordant ou refusant le permis, avec
 l'indication des dispositions légales et réglementaires invoquées, lorsque l'opposition est écartée.
+
+700.11
 2
+
+L. aménagement du territoire
 
 Pour les oppositions, l'avis, sous pli recommandé, précise en outre la voie, le mode et le délai de recours.
 
@@ -1931,34 +1691,23 @@ Péremption retrait de permis 3
 1
 Le permis de construire est périmé si, dans le délai de deux ans dès sa date, la construction n'est pas commencée.
 2
-
 La municipalité peut en prolonger la validité d'une année si les circonstances le justifient.
-
 3
-
 Le permis de construire peut être retiré si, sans motifs suffisants, l'exécution des travaux n'est pas poursuivie dans les
 délais usuels; la municipalité ou, à défaut, le département peut, en ce cas, exiger la démolition de l'ouvrage et la remise en
 état du sol ou, en cas d'inexécution, y faire procéder aux frais du propriétaire.
 4
-
 La péremption ou le retrait du permis de construire entraîne d'office l'annulation des autorisations et des approbations
 cantonales.
-
-700.11
-
-L. aménagement du territoire
-
 Art. 119
 Autorisation préalable d'implantation 3
 1
 Toute personne envisageant des travaux peut requérir, avant la mise à l'enquête du projet de construction, une autorisation
 préalable d'implantation. Les articles 108 à 110 et 113 à 116 sont applicables.
 2
-
 L'autorisation préalable d'implantation est périmée si, dans les deux ans dès sa délivrance, elle n'est pas suivie d'une
 demande de permis de construire.
 3
-
 L'autorisation ne couvre que les éléments soumis à l'enquête publique préalable.
 
 Chapitre VI
@@ -1971,19 +1720,18 @@ Champ d'application 9, 16
 Indépendamment des dispositions qui précèdent, ne peuvent, sans autorisation spéciale, être construits, reconstruits,
 agrandis, transformés ou modifiés dans leur destination:
 a. les constructions hors des zones à bâtir;
-b. les constructions et les ouvrages nécessitant des mesures particulières de protection contre les dangers
-d'incendie et d'explosion ainsi que contre les dommages causés par les forces de la nature;
-c. sous réserve de l'alinéa 2, les constructions, les ouvrages, les entreprises et les installations publiques ou
-privées, présentant un intérêt général ou susceptibles de porter préjudice à l'environnement ou créant un danger
-ou un risque inhérent à leur présence ou à leur exploitation, faisant l'objet d'une liste annexée au règlement
-cantonal A; cette liste, partie intégrante de ce dernier, indique le département qui a la compétence d'accorder ou
-de refuser l'autorisation exigée. Le Conseil d'Etat peut déléguer ces autorisations aux communes avec ou sans
-conditions. La délégation générale aux communes fera l'objet d'un règlement. Les délégations à une ou des
-communes particulières feront l'objet de décisions qui seront publiées dans la Feuille des avis officiels;
+b. les constructions et les ouvrages nécessitant des mesures particulières de protection contre les dangers d'incendie et
+d'explosion ainsi que contre les dommages causés par les forces de la nature;
+c. sous réserve de l'alinéa 2, les constructions, les ouvrages, les entreprises et les installations publiques ou privées,
+présentant un intérêt général ou susceptibles de porter préjudice à l'environnement ou créant un danger ou un risque
+inhérent à leur présence ou à leur exploitation, faisant l'objet d'une liste annexée au règlement cantonal A; cette liste,
+partie intégrante de ce dernier, indique le département qui a la compétence d'accorder ou de refuser l'autorisation
+exigée. Le Conseil d'Etat peut déléguer ces autorisations aux communes avec ou sans conditions. La délégation
+générale aux communes fera l'objet d'un règlement. Les délégations à une ou des communes particulières feront
+l'objet de décisions qui seront publiées dans la Feuille des avis officiels;
 d. les constructions, les ouvrages, les installations et les équipements soumis à autorisation ou qui doivent être
 approuvés selon des dispositions légales ou réglementaires fédérales ou cantonales.
 2
-
 Les études d'impact sur l'environnement des installations dont l'implantation est prévue en zone à bâtir ou en zone spéciale
 et qui ne sont pas mentionnées dans la liste annexée au règlement cantonal s'effectuent dans le cadre de la procédure de
 permis de construire.
@@ -1993,8 +1741,8 @@ Autorités compétentes 9, 12
 Sont compétents:
 a. le département pour les constructions prévues à l'article 120, lettre a;
 b. ...
-c. les départements désignés dans la liste des catégories d'établissements et de constructions prévues par l'article
-120, lettres b et c sous réserve d'une délégation de compétence aux communes;
+c. les départements désignés dans la liste des catégories d'établissements et de constructions prévues par l'article 120,
+lettres b et c sous réserve d'une délégation de compétence aux communes;
 d. l'autorité désignée dans les dispositions légales et réglementaires spéciales (article 120, lettre d).
 Art. 122
 Procédure, délais 8
@@ -2002,7 +1750,6 @@ Procédure, délais 8
 La demande, accompagnée des plans et des descriptions nécessaires, est adressée par écrit à la municipalité. Elle est jointe
 à la demande de permis de construire, dans la forme prévue aux articles 109 et suivants.
 2
-
 La décision cantonale doit intervenir dans les trente jours dès la réception du dossier complet par l'Etat. Ce délai peut être
 prolongé dans des circonstances particulières, définies dans le règlement cantonal A.
 Art. 123
@@ -2011,8 +1758,11 @@ Décision
 L'autorité saisie statue, sans préjudice des dispositions relatives aux plans et aux règlements communaux d'affectation, sur
 les conditions de situation, de construction, d'installation et, éventuellement, sur les mesures de surveillance.
 2
-
 Elle impose, s'il y a lieu, les mesures propres à assurer la salubrité et la sécurité ainsi qu'à préserver l'environnement.
+
+Aménagement du territoire et droit de la construction en général
+
+700.11
 
 3
 
@@ -2028,13 +1778,7 @@ Direction des travaux
 1
 La municipalité peut exiger que la direction des travaux soit assumée par un mandataire professionnellement qualifié.
 2
-
 Ce droit est également reconnu aux autorités délivrant les autorisations spéciales prévues aux articles 120 et suivants.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11
-
 Art. 125
 Avis de début et d'achèvement des travaux
 1
@@ -2057,11 +1801,8 @@ autorisation, donnée sous la forme d'un permis, ne peut être délivrée que si
 ont été respectées et si l'exécution correspond aux plans mis à l'enquête. Le préavis de la commission de salubrité est
 requis.
 2
-
 La municipalité statue dans le délai de quinze jours dès le dépôt de la demande de permis.
-
 3
-
 Le permis ne comporte pas, pour les entreprises industrielles et celles, non industrielles, présentant des risques importants
 au sens de la législation fédérale sur le travail A, le droit d'exploiter.
 Art. 129
@@ -2081,12 +1822,10 @@ Celui qui contrevient à la présente loi, aux règlements d'application tant ca
 fondées sur ces lois et ces règlements, est passible d'une amende de deux cents francs à deux cent mille francs. La poursuite
 a lieu conformément à la loi sur les contraventions A.
 2
-
 La poursuite a lieu sans préjudice du droit de l'autorité d'exiger, selon les circonstances, la suppression ou la modification
 des travaux non conformes aux prescriptions légales et réglementaires et, en cas d'inexécution, de faire exécuter les travaux
 aux frais des propriétaires. Le permis d'habiter ou d'utiliser peut en outre être retiré.
 3
-
 La municipalité ou l'autorité de recours peut signifier l'ordre de démolir ou de modifier les travaux sous la menace de la
 peine de l'amende prévue à l'article 292 du Code pénal suisse B.
 Art. 131
@@ -2100,7 +1839,6 @@ Les créances de l'autorité fondées sur la présente loi, notamment aux articl
 alinéas 4 et 5, 92, alinéas 3 et 4, 105, alinéa 1, 118, alinéa 2 et 130, alinéa 2, sont garanties par une hypothèque légale
 conformément au code de droit privé judiciaire vaudois A.
 2
-
 L'hypothèque d'un montant supérieur à mille francs est inscrite au registre foncier sur la réquisition de l'autorité
 compétente indiquant le nom du débiteur, les immeubles grevés et la durée de la garantie. La réquisition est accompagnée
 d'une copie de l'avis du montant à percevoir certifiée conforme à l'original, ainsi que, le cas échéant, des décisions prises
@@ -2114,44 +1852,41 @@ Délai pour les plans d'affectation
 1
 Dès l'entrée en vigueur de la présente loi, le Conseil d'Etat établit la liste des communes dont les plans et les règlements
 d'affectation en vigueur sont conformes aux dispositions de ladite loi.
-2
-
-Simultanément, il impartit aux communes, dont les plans d'affectation ne sont pas conformes à la loi ou qui n'ont pas de
-plan d'affectation, un délai, pouvant aller selon les cas jusqu'à deux ans au maximum, pour adopter un plan répondant aux
-exigences légales. Passé ce délai, l'Etat peut procéder conformément à l'article 45, alinéa 2, lettre d.
 
 700.11
 
 L. aménagement du territoire
 
+2
+
+Simultanément, il impartit aux communes, dont les plans d'affectation ne sont pas conformes à la loi ou qui n'ont pas de
+plan d'affectation, un délai, pouvant aller selon les cas jusqu'à deux ans au maximum, pour adopter un plan répondant aux
+exigences légales. Passé ce délai, l'Etat peut procéder conformément à l'article 45, alinéa 2, lettre d.
 Art. 134
 Plans d'affectation non conformes
 1
 Dans les communes ayant un plan d'affectation et un règlement non conformes aux dispositions de la loi, ce plan et ce
 règlement s'appliquent avec les restrictions suivantes:
-a. dans les zones à bâtir, le département peut s'opposer à la délivrance d'un permis de construire s'il s'agit d'une
-zone manifestement trop étendue, ne répondant pas aux critères des articles 48 et 51; dans ce cas, l'Etat doit,
-dans les trois mois qui suivent son opposition, soumettre à l'enquête publique une zone réservée;
-b. hors des zones à bâtir, notamment dans les zones sans affectation spéciale, la délivrance de tout permis de
-construire est subordonnée à l'autorisation préalable du département, qui statue conformément aux articles 81 et
-120, lettre a.
+a. dans les zones à bâtir, le département peut s'opposer à la délivrance d'un permis de construire s'il s'agit d'une zone
+manifestement trop étendue, ne répondant pas aux critères des articles 48 et 51; dans ce cas, l'Etat doit, dans les trois
+mois qui suivent son opposition, soumettre à l'enquête publique une zone réservée;
+b. hors des zones à bâtir, notamment dans les zones sans affectation spéciale, la délivrance de tout permis de construire
+est subordonnée à l'autorisation préalable du département, qui statue conformément aux articles 81 et 120, lettre a.
 Art. 135
 Territoire sans plan d'affectation
 1
 Les territoires ou fractions de territoire d'une commune qui ne sont pas encore régis par un plan d'affectation ou un
 règlement comprennent, de par la loi, le périmètre de localité et le territoire agricole.
 2
-
 Est périmètre de localité l'aire délimitée par une ligne entourant à une distance de cinquante mètres les bâtiments
 extérieurs d'une localité (ville, village ou hameau). A l'intérieur de ce périmètre, les constructions sont autorisées selon les
 règles suivantes:
 a. partout où les bâtiments existants sont construits dans l'ordre contigu, celui-ci est maintenu;
 b. là où l'ordre contigu n'existe pas, l'ordre non contigu est obligatoire; la distance à la limite de la propriété privée
 voisine ne peut être inférieure à cinq mètres;
-c. quel que soit l'ordre des constructions, celles-ci ne peuvent comprendre plus de trois niveaux habitables, ni
-excéder la hauteur de onze mètres à la corniche.
+c. quel que soit l'ordre des constructions, celles-ci ne peuvent comprendre plus de trois niveaux habitables, ni excéder
+la hauteur de onze mètres à la corniche.
 3
-
 Le territoire hors du périmètre d'une localité est dit territoire agricole. Seules les constructions suivantes y sont autorisées,
 sans limitation de hauteur ou de longueur, la distance à la limite de propriété voisine ne pouvant toutefois être inférieure à
 trois mètres:
@@ -2159,7 +1894,6 @@ a. les constructions en rapport avec la culture, l'exploitation du sol et l'éle
 b. les constructions d'habitation de l'exploitant, de sa famille et de son personnel;
 c. les constructions et les installations d'intérêt public ou indispensables à un service public.
 4
-
 Tout permis de construire est subordonné à l'autorisation préalable du département. Dans le périmètre de localité, cette
 autorisation n'est délivrée que si le projet est compatible avec les exigences majeures de l'aménagement du territoire. Dans
 le territoire agricole, l'article 134, lettre b, est applicable.
@@ -2211,13 +1945,12 @@ Le département en charge de l'aménagement du territoire et de la police des co
 communaux et cantonaux et statue sur les recours dirigés contre les décisions communales sur opposition conformément
 aux dispositions transitoires de l'article 3 de la loi du 4 mars 2003 modifiant la LATC.
 2
-
 Le département en charge des affaires intérieures statue sur les recours dirigés contre les plans d'affectation cantonaux
 conformément aux dispositions transitoires de l'article 3 de la loi du 4 mars 2003 modifiant la LATC.
 Entrée en vigueur : 01.01.1987
 
 en vigueur
-Etat au 01.03.2011
+Etat au 01.11.2014
 
 Tableau des modifications ( LATC )
 
@@ -2225,6 +1958,10 @@ Tableau des modifications ( LATC )
 
 Loi sur l'aménagement du territoire et les constructions (LATC)
 du 04.12.1985
+
+(RA/FAO 1985 538)
+
+ev le 01.01.1987
 
 (RA/FAO 1985 538)
 
@@ -2237,9 +1974,17 @@ EMPL :
 03.12.1985 am 1175, pm
 19.11 612,648,20.11 691,714 1194, 1225,
 
+3ème débat :
+04.12.1985 am 1236, 1241, 1251
+
 700.11-01
 
 modif. en
+bloc le 12.11.1986
+
+(RA/FAO 1986 398)
+
+ev le 13.01.1987
 
 EMPL :
 10.11.1986 pm 63
@@ -2258,37 +2003,20 @@ En vigueur le
 Etat
 Modification
 
-(RA/FAO 1986 398)
-
-ev le 01.01.1987
-
-(RA/FAO 1985 538)
-
-3ème débat :
-04.12.1985 am 1236, 1241, 1251
-
-ev le 13.01.1987
-
-(RA/FAO 1986 398)
-
-bloc le 12.11.1986
-
 Alinéa(s)
 2
+
+(RA/FAO 1986 398)
+
+historique
 
 700.11-02
 
 modif. en
+bloc le 18.12.1989
 
 (RA/FAO 1989 653)
 
-historique
-
-ev le 01.07.1991
-
-(RA/FAO 1991 162)
-
-bloc le 18.12.1989
 EMPL :
 21.11.1989 am 514, 623
 
@@ -2355,6 +2083,10 @@ Alinéa(s)
 
 1
 
+ev le 01.07.1991
+
+(RA/FAO 1991 162)
+
 83
 
 3
@@ -2382,6 +2114,7 @@ historique
 700.11-03
 
 modif. en
+bloc le 22.06.1993
 
 (RA/FAO 1993 248)
 
@@ -2410,9 +2143,9 @@ En vigueur le
 Etat
 Modification
 
-88
-
 historique
+
+88
 
 2
 
@@ -2436,21 +2169,19 @@ Modification
 
 historique
 
-(RA/FAO 1993 248)
-
-bloc le 22.06.1993
-
 700.11-04
 
 modif. en
+bloc le 09.02.1994
 
 (RA/FAO 1994 38)
 
 ev le 09.02.1994
 
+(RA/FAO 1993 248)
+
 (RA/FAO 1994 38)
 
-bloc le 09.02.1994
 EMPL :
 par ACE du 09.02.1994
 Il s'agit d'une modiﬁcation a titre transitoire et provisoire eﬀectuée par arrêté qui a pour but de rendre la procédure de requête conforme aux exigences
@@ -2461,8 +2192,7 @@ Art.
 Alinéa(s)
 
 57
-
-1
+58
 
 En vigueur le
 
@@ -2471,13 +2201,17 @@ Modification
 
 historique
 
+1
+
 Modification
 
 historique
 
-58
-
 3-5
+
+Modification
+
+historique
 
 59
 60
@@ -2485,10 +2219,6 @@ historique
 1
 
 60a
-
-Modification
-
-historique
 
 Modification
 
@@ -2550,14 +2280,10 @@ historique
 700.11-05
 
 modif. en
-
-(RA/FAO 1995 479)
-
-ev le 23.01.1996
-
-(RA/FAO 1995 479)
-
 bloc le 14.11.1995
+
+(RA/FAO 1995 479)
+
 EMPL :
 07.11.1995 am 2706
 
@@ -2585,17 +2311,15 @@ Alinéa(s)
 
 85a
 
+ev le 23.01.1996
+
 700.11-06
 
 modif. en
-
-(RA/FAO 1996 21)
-
-ev le 30.04.1996
-
-(RA/FAO 1996 21)
-
 bloc le 20.02.1996
+
+(RA/FAO 1996 21)
+
 EMPL :
 06.11.1995 pm 2542
 
@@ -2642,6 +2366,12 @@ historique
 
 Alinéa(s)
 2c
+
+ev le 30.04.1996
+
+(RA/FAO 1995 479)
+
+(RA/FAO 1996 21)
 
 46
 
@@ -2757,6 +2487,9 @@ historique
 700.11-07
 
 modif. en
+bloc le 05.11.1997
+
+(RA/FAO 1997 585)
 
 EMPL :
 28.10.1997 pm 4033
@@ -2764,15 +2497,12 @@ EMPL :
 1er débat :
 28.10.1997 pm 4152
 
-(RA/FAO 1997 585)
+2ème débat :
+05.11.1997 am 4869
 
 ev le 07.04.1998
 
 (RA/FAO 1997 585)
-
-bloc le 05.11.1997
-2ème débat :
-05.11.1997 am 4869
 
 La modification de l'article 55 a donné lieu à un examen de la Commission de rédaction du Grand Conseil le 14.10.1998
 Art.
@@ -2782,6 +2512,8 @@ Alinéa(s)
 4
 
 53
+
+En vigueur le
 
 Etat
 Introduction
@@ -2816,26 +2548,17 @@ historique
 
 70
 
-En vigueur le
-
 700.11-08
 
 modif. en
+bloc le 04.02.1998
 
 (RA/FAO 1998 85)
 
 ev le 07.04.1998
 
-2ème débat :
-03.02.1998 pm 7917, 7935
-
-3ème débat :
-04.02.1998 am 7945, 7950,
-7954
-
 (RA/FAO 1998 85)
 
-bloc le 04.02.1998
 EMPL :
 26.01.1998 pm 7177
 
@@ -2843,6 +2566,13 @@ EMPL :
 26.01.1998 pm7318,
 27.01.1998 am7347,
 pm7381, 7397
+
+2ème débat :
+03.02.1998 pm 7917, 7935
+
+3ème débat :
+04.02.1998 am 7945, 7950,
+7954
 
 La modification de l'art. 53 al.2 a donné lieu à un examen de la Commission de rédaction du Grand Conseil le 14.10.1998
 Art.
@@ -3221,25 +2951,18 @@ Introduction
 
 historique
 
-Abrogation
-
-historique
-
 104a
 107
 
 2,3
 
+Abrogation
+
+historique
+
 107
 
 1
-
-107a
-109
-
-5
-
-111
 
 Modification
 
@@ -3248,6 +2971,14 @@ historique
 Introduction
 
 historique
+
+107a
+
+109
+
+5
+
+111
 
 Introduction
 
@@ -3276,14 +3007,10 @@ historique
 700.11-09
 
 modif. en
-
-(RA/FAO 2001 795)
-
-ev le 01.01.2002
-
-(RA/FAO 2001 795)
-
 bloc le 05.12.2001
+
+(RA/FAO 2001 795)
+
 EMPL :
 04.12.2001 pm 5840
 
@@ -3293,6 +3020,10 @@ EMPL :
 2ème débat :
 05.12.2001 pm 6390, 6391,
 6394
+
+ev le 01.01.2002
+
+(RA/FAO 2001 795)
 
 L'article 2 prévoit que la dénomination "Département des travaux publics" est remplacée dans l'ensemble de la loi par "Département des
 infrastructures" et "Département de la prévoyance sociale et des assurances" par "Département de la santé et de l'action sociale"
@@ -3308,16 +3039,6 @@ Alinéa(s)
 
 En vigueur le
 
-700.11-10
-
-modif. en
-
-EMPL :
-07.05.2002 am 343
-
-1er débat :
-07.05.2002 am 400, 412
-
 Etat
 Modification
 
@@ -3327,9 +3048,20 @@ Modification
 
 historique
 
+700.11-10
+
+modif. en
+bloc le 28.05.2002
+
 (RA/FAO 2002 244)
 
 ev le 16.08.2002
+
+EMPL :
+07.05.2002 am 343
+
+1er débat :
+07.05.2002 am 400, 412
 
 2ème débat :
 28.05.2002 am 762, 767
@@ -3338,8 +3070,6 @@ ev le 16.08.2002
 28.05.2002 am 767, 769
 
 (RA/FAO 2002 244)
-
-bloc le 28.05.2002
 
 L'art.2 de la loi du 28.05.2002 précise sous rubrique : Maintien de petites entités urbanisées hors de la zone à bâtir avant l'adoption du plan directeur
 cantonal. "Avant l'approbation des critères du plan directeur cantonal, la délimitation de zones spéciales au sens de l'article 50a, alinéa 1, lettre a, de
@@ -3461,14 +3191,10 @@ historique
 700.11-11
 
 modif. en
-
-(RA/FAO 2003 156)
-
-ev le 01.01.2004
-
-(RA/FAO 2003 156)
-
 bloc le 04.03.2003
+
+(RA/FAO 2003 156)
+
 EMPL :
 04.02.2003 pm 6535
 
@@ -3479,6 +3205,10 @@ EMPL :
 2ème débat :
 04.03.2003 pm 7222, 7228,
 7229
+
+ev le 01.01.2004
+
+(RA/FAO 2003 156)
 
 La loi a été mise à jour en application de l'article 2 qui dispose :" la dénomination « Département des infrastructures » est remplacée par « le
 département » aux articles 16 alinéa 4, 28a alinéa 1, 53 alinéas 2 et 3, 75 alinéa 2, 77 alinéas 1, 2, 4 et 5, 87 alinéa 5, 92 alinéa 4, 104a, 105, 107
@@ -3501,6 +3231,8 @@ Alinéa(s)
 
 2
 
+17a
+
 En vigueur le
 
 Etat
@@ -3519,8 +3251,6 @@ historique
 Modification
 
 historique
-
-17a
 
 Introduction
 
@@ -3607,14 +3337,10 @@ historique
 700.11-12
 
 modif. en
-
-(RA/FAO 2004 754)
-
-ev le 01.12.2004
-
-(RA/FAO 2004 754)
-
 bloc le 28.09.2004
+
+(RA/FAO 2004 754)
+
 EMPL :
 22.09.2004 pm 3930
 
@@ -3682,6 +3408,11 @@ historique
 1
 
 59
+
+ev le 01.12.2004
+
+(RA/FAO 2004 754)
+
 62
 
 2-3
@@ -3725,14 +3456,10 @@ historique
 700.11-13
 
 modif. en
+bloc le 21.03.2006
 
 (RA/FAO 21.04.2006)
 
-ev le 01.07.2006
-
-(RA/FAO 16.06.2006)
-
-bloc le 21.03.2006
 EMPL :
 07.03.2006 pm 8432
 
@@ -3756,16 +3483,8 @@ Alinéa(s)
 700.11-14
 
 modif. en
-
-(RA/FAO 06.06.2006)
-
-historique
-
-ev le 01.09.2006
-
-(RA/FAO 15.08.2006)
-
 bloc le 23.05.2006
+
 EMPL :
 04.04.2006 pm 9588
 
@@ -3775,6 +3494,14 @@ Art.
 Alinéa(s)
 1 ch.8
 
+(RA/FAO 06.06.2006)
+
+ev le 01.07.2006
+
+historique
+
+ev le 01.09.2006
+
 1er débat :
 2ème débat :
 04.04.2006 pm 9666, 25.04.2006 am 9758, 16.05.2006 am 214,
@@ -3783,6 +3510,10 @@ pm 218
 En vigueur le
 
 47a
+
+(RA/FAO 16.06.2006)
+
+(RA/FAO 15.08.2006)
 
 3ème débat :
 23.05.2006 am 408
@@ -3847,12 +3578,6 @@ historique
 modif. en
 bloc le 04.07.2006
 
-(RA/FAO 25.07.2006)
-
-ev le 01.01.2007
-
-(RA/FAO 10.10.2006)
-
 EMPL :
 20.06.2006 am 1349
 Art.
@@ -3861,7 +3586,11 @@ Art.
 Alinéa(s)
 1,3
 
-700.11-16
+(RA/FAO 25.07.2006)
+
+ev le 01.01.2007
+
+(RA/FAO 10.10.2006)
 
 1er débat :
 2ème débat :
@@ -3872,6 +3601,11 @@ Etat
 Modification
 
 historique
+
+700.11-16
+
+modif. en
+bloc le 05.09.2006
 
 (RA/FAO 29.09.2006)
 
@@ -3893,11 +3627,7 @@ Modification
 
 historique
 
-modif. en
-
 (RA/FAO 24.11.2006)
-
-bloc le 05.09.2006
 
 Art.
 103
@@ -3962,15 +3692,15 @@ historique
 700.11-17
 
 modif. en
+bloc le 12.06.2007
 
 (RA/FAO 29.06.2007)
 
 ev le 01.01.2008
 
 (RA/FAO 21.08.2007)
-
-bloc le 12.06.2007
 Actes liés
+
 Art.
 60
 
@@ -4011,15 +3741,15 @@ historique
 En vigueur le
 
 modif. en
+bloc le 06.05.2008
 
 (RA/FAO 20.05.2008)
 
 ev le 01.01.2009
 
 (RA/FAO 12.09.2008)
-
-bloc le 06.05.2008
 Actes liés
+
 Art.
 60
 
@@ -4060,15 +3790,15 @@ historique
 En vigueur le
 
 modif. en
+bloc le 16.12.2009
 
 (RA/FAO 26.01.2010)
 
 ev le 01.01.2011
 
 (RA/FAO 27.04.2010)
-
-bloc le 16.12.2009
 Actes liés
+
 Art.
 132
 
@@ -4079,6 +3809,7 @@ Alinéa(s)
 En vigueur le
 
 modif. en
+bloc le 18.05.2010
 
 Etat
 Modification
@@ -4090,13 +3821,14 @@ historique
 ev le 01.03.2011
 
 (RA/FAO 31.12.2010)
-
-bloc le 18.05.2010
 Actes liés
+
 Art.
 103a
 
 Alinéa(s)
+
+700.11-21
 
 En vigueur le
 01.01.2011
@@ -4104,11 +3836,34 @@ En vigueur le
 Etat
 Introduction
 
+modif. en
+bloc le 01.07.2014
+
+(RA/FAO 08.07.2014)
+
 historique
 
-700.11
+ev le 01.11.2014
+
+(RA/FAO 04.11.2014)
+Actes liés
+
+Art.
+47
+
+Alinéa(s)
+2 ch.8
+
+En vigueur le
+
+Etat
+Modification
+
+historique
 
 Tableau des commentaires (LATC)
+
+700.11
 
 en vigueur
 
@@ -4134,65 +3889,130 @@ Art. 8
 
 lien vers article
 
-Comm. A : Décret du 20.05.1987 portant adoption du plan directeur cantonal (RSV 701.412)
+Comm. A : Décret du 05.06.2007 portant adhésion du plan directeur cantonal (RSV 701.412), décret
+du 16.11.2010 portant adhésion de la première adaptation du Plan directeur cantonal
+(RSV 701.412.1) et décret du 25.03.2014 portant adhésion de la troisième adaptation du Plan
+directeur cantonal (RSV 701.412.3)
 
-Art. 18 lien vers article
+Art. 10a lien vers article
+Comm. A : Actuellement Service du développement territorial
+
+Art. 18
+
+lien vers article
+
 Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
 
-Art. 29 lien vers article
-Comm. A : Décret du 20.05.1987 portant adoption du plan directeur cantonal (RSV 701.412)
+Art. 29
 
-Art. 45 lien vers article
+lien vers article
+
+Comm. A : Décret du 05.06.2007 portant adoption du plan directeur cantonal (RSV 701.412)
+
+Art. 45
+
+lien vers article
+
 Comm. A : Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites ( RSV 450.11)
 
-Art. 49 lien vers article
+Art. 49
+
+lien vers article
+
 Comm. A : Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
 Comm. B : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
 
-Art. 50 lien vers article
+Art. 50
+
+lien vers article
+
 Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
 
-Art. 51 lien vers article
+Art. 51
+
+lien vers article
+
 Comm. A : Loi du 29.11.1961 sur les améliorations foncières (RSV 913.11)
 
-Art. 54 lien vers article
+Art. 54
+
+lien vers article
 
 Comm. A : Loi fédérale du 04.10.1991 sur les forêts (RS 921.0), Ordonnance du 30.11.1992 sur les forêts
-(RS 921.01), Loi forestière du 08.05.2012 (RSV 921.01) et Règlement du 08.03.2006 d'application
-de la loi forestière du 19.06.1996 (RSV 921.01.1)
+(RS
+921.01),
+Loi
+forestière
+du
+08.05.2012
+(RSV
+921.01)
+et
+Règlement
+du 18.12.2013 d'application de la loi forestière du 08.05.2012 (RSV 921.01.1)
 
-Art. 55 lien vers article
+Art. 55
+
+lien vers article
+
 Comm. A : Loi du 29.11.1961 sur les améliorations foncières (RSV 913.11)
 
-Art. 60 lien vers article
+Art. 60
+
+lien vers article
+
 Comm. A : Actuellement loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
-Art. 61 lien vers article
+Art. 61
+
+lien vers article
+
 Comm. A : Actuellement loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
-Art. 73 lien vers article
+Art. 73
+
+lien vers article
+
 Comm. A : Actuellement loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
-Art. 76 lien vers article
+Art. 76
+
+lien vers article
+
 Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
 Comm. B : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
 
 Art. 76a lien vers article
 Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
 
+Art. 81
+
+lien vers article
+
+Comm. A : Actuellement Département de l'économie et du sport
+
 Art. 81a lien vers article
 Comm. A : Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites ( RSV 450.11)
 
-Art. 88 lien vers article
-Comm. A : Arrêté du 22.07.1947 relatif à la création d’un fonds destiné à faciliter par l’octroi de subsides à des
-communes ou à des particuliers des solutions satisfaisantes au regard de l’esthétique des
+Art. 88
+
+lien vers article
+
+Comm. A : Arrêté du 22.07.1947 relatif à la création d’un fonds destiné à faciliter par l’octroi de subsides à
+des communes ou à des particuliers des solutions satisfaisantes au regard de l’esthétique des
 constructions (RSV 705.33.1)
 
-Art. 90 lien vers article
+Art. 90
+
+lien vers article
+
 Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
 les constructions (RSV 700.11.1)
 
-Art. 95 lien vers article
+Art. 95
+
+lien vers article
+
 Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
 les constructions (RSV 700.11.1)
 
@@ -4200,8 +4020,32 @@ Art. 103 lien vers article
 Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
 les constructions (RSV 700.11.1)
 
+Art. 103a lien vers article
+Comm. A : Actuellement Département des finances et des relations extérieures
+
 Art. 105 lien vers article
-Comm. A : Voir notamment l'art. 130 al.2 de la présente loi et le Code pénal suisse du 21.12.1937 (RS 311.0)
+Comm. A : Voir notamment l'art. 130
+du 21.12.1937 (RS 311.0)
+
+al.2
+
+de
+
+la
+
+présente
+
+loi
+
+et
+
+le
+
+Code
+
+pénal
+
+suisse
 
 Art. 108 lien vers article
 Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
@@ -4227,6 +4071,7 @@ Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'a
 les constructions (RSV 700.11.1)
 
 Art. 130 lien vers article
+
 Comm. A : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
 Comm. B : Code pénal suisse du 21.12.1937 (RS 311.0)
 
