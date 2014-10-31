@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "216.310"
 title: "Regolamento sulla misurazione ufficiale"
 lang: "it"
-version: "2013-12-13"
-source: "https://www.lexfind.ch/tolv/123042/it"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/123044/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22152"
 format: "pdf"
 ---
@@ -23,19 +23,33 @@ Comprensori di misurazione (art. 3 cpv. 2 LMU)
 Art. 1
 Per sezione è da intendere un comprensorio di misurazione che «per ragioni tecniche e
 organizzative» è suddiviso secondo una delimitazione interna al comprensorio comunale.
+
+1
+
 TITOLO 2
 Autorità competenti
-Competenze (art. 7)
-1Il Dipartimento autorizzato a sottoscrivere il mandato di prestazione quadriennale con
+
+Comune (art. 6)
+2
 Art. 2
-la Confederazione è il Dipartimento delle finanze e dell’economia (in seguito: Dipartimento).
+La procedura per la determinazione e l’armonizzazione dei nomi delle vie è regolata
+dalle direttive emanate dall’Ufficio del catasto e dei riordini fondiari (in seguito: Ufficio).
+Autorità designate dal Consiglio di Stato (art. 7)
+3
+1Il Dipartimento autorizzato a sottoscrivere l’accordo di programma pluriennale con la
+Art. 2a
+Confederazione è il Dipartimento delle finanze e dell’economia (in seguito: Dipartimento).
 2L’autorità competente ad approvare i dati della misurazione ufficiale e gli estratti allestiti sulla loro
 base, segnatamente il piano per il registro fondiario, è il Dipartimento.
-3Il Servizio di vigilanza sulle misurazioni ufficiali è competente per sottoscrivere l’accordo di
-prestazione annuale con la Confederazione.
-4Il servizio di vigilanza sulle misurazioni ufficiali è affidato all’Ufficio della misurazione ufficiale e
-della geoinformazione (in seguito: Ufficio).
-Ingegnere geometra patentato (art. 9 cpv. 2)
+3Il servizio di vigilanza sulle misurazioni ufficiali e il servizio competente per l’insieme dei dati della
+misurazione ufficiale originale e determinante sono affidati all’Ufficio.
+4L’Ufficio è competente per sottoscrivere l’accordo di prestazione annuale con la Confederazione.
+5La Sezione degli enti locali è il servizio competente per sottoporre all’Ufficio federale di topografia
+le modifiche dei nomi dei Comuni ai sensi degli articoli 13 e 15 dell’ordinanza sui nomi geografici
+del 21 maggio 2008 (ONGeo).
+Ingegnere geometra iscritto nel registro dei geometri
+4
+(art. 9)
 1Nel caso di primo rilevamento e di rinnovamento catastale l’ingegnere geometra
 Art. 3
 consegna all’Ufficio i dati della misurazione ufficiale, aggiornati alla data dell’approvazione,
@@ -54,45 +68,60 @@ b) competenze (art. 11)
 Art. 5
 consegna all’Ufficio tutta la documentazione per l’archiviazione.
 2L’Ufficio conserva con diligenza e in luogo sicuro gli atti con i relativi allegati.
-3La Commissione comunica all’Ufficio e al geometra:
-a) l’assenza di opposizioni interposte contro le risultanze degli atti pubblicati alla scadenza dei
-termini di opposizione;
-b) le decisioni contestate dinanzi al giudice civile non appena ne ottiene comunicazione da
+1
+
+Nota marginale modificata dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+3
+Art. introdotto dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+4
+Nota marginale modificata dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+2
+
+3La Commissione comunica all’Ufficio e all’ingegnere geometra:
+
+a)
+
+le decisioni contestate dinanzi al giudice civile non appena ne ottiene comunicazione da
 quest’ultimo;
-c) l’assenza di azioni proposte dinanzi al giudice civile entro i termini previsti dalla legge.
+5
+b) l’assenza di azioni proposte dinanzi al giudice civile entro i termini previsti dalla legge.
 4L’Ufficio provvede immediatamente a inoltrare istanza di menzione a registro fondiario delle
 azioni proposte dinanzi al giudice civile, dandone comunicazione al geometra per le sue
 incombenze.
 c) indennità (art. 12)
-
 1Per le sedute, i sopralluoghi e la preparazione di rapporti o di decisioni, le indennità
 Art. 6
 riconosciute al Presidente, ai Membri e ai Supplenti sono le seguenti:
-a) fr. 225.--, per mezza giornata (almeno 3 ore);
-b) fr. 450.--, per una giornata (almeno 6 ore).
+a) fr. 225.–, per mezza giornata (almeno 3 ore)
+b) fr. 450.–, per una giornata (almeno 6 ore).
 2Per il rimanente fanno stato le norme del Regolamento concernente le commissioni, i gruppi di
-1
+6
 lavoro e le rappresentanze presso enti cantonali di nomina del Consiglio di Stato.
 3Le indennità sono versate dall’Ufficio.
-
 Commissione di nomenclatura (art. 14)
-1Le istruzioni necessarie per l’accertamento dei nomi locali sono comunicate ai
+7
+1I servizi competenti ai quali la Commissione comunica i risultati della verifica della
 Art. 7
-geometri tramite l’Ufficio.
-2La Commissione di nomenclatura trasmette gli atti utilizzati per l’accertamento dei nomi locali al
-Repertorio toponomastico ticinese presso l’Archivio di Stato per la loro conservazione.
+correttezza linguistica dei nomi geografici sono:
+a) la Sezione degli enti locali, per i nomi dei Comuni;
+b) l’Ufficio, per gli altri nomi geografici.
+2Le istruzioni sulla correttezza linguistica emanate dalla Commissione sono comunicate ai
+geometri e ai Comuni tramite l’Ufficio.
 TITOLO 3
 Ampliamenti cantonali del modello dei dati della Confederazione
 Ampliamenti (art. 16)
 Art. 8
-Gli ampliamenti cantonali ai sensi dell’OMU sono i seguenti:
+Gli ampliamenti cantonali ai sensi dell’ordinanza concernente la misurazione ufficiale
+8
+del 18 novembre 1992 (OMU) sono i seguenti:
 a) il tema «punti fissi planimetrici ausiliari», nel livello d’informazione «punti fissi»;
 b) la suddivisione in «nazionale», «cantonale», «comunale», «altra strada e sentiero»
 dell’oggetto «strada-sentiero» appartenente al genere «rivestimento duro», nel livello
 d’informazione «copertura del suolo»;
-c) la suddivisione in «piscina» e «altro bacino idrico» dell’oggetto «bacino idrico» appartenente al
-genere «rivestimento duro», nel livello d’informazione «copertura del suolo»;
-d) la suddivisone in «fiume», «torrente» e «canale» dell’oggetto «corso acqua» appartenente al
+c) la suddivisione in «piscina» e «altro bacino idrico» dell’oggetto «bacino idrico» appartenente
+al genere «rivestimento duro», nel livello d’informazione «copertura del suolo»;
+d) la suddivisione in «fiume», «torrente» e «canale» dell’oggetto «corso acqua» appartenente al
 genere «acque», nel livello d’informazione «copertura del suolo»;
 e) la suddivisione in «muro», «muro di sostegno» e «muro divisorio» dell’oggetto «muro», nel
 livello d’informazione «oggetti singoli»;
@@ -105,40 +134,58 @@ dell’oggetto «altro», nel livello d’informazione «oggetti singoli»;
 i)
 il tema «limite legale del bosco», nel livello d’informazione «suddivisioni amministrative».
 TITOLO 4
-Obbligo di tolleranza e rispetto dei segni della misurazione ufficiale
-Obbligo di tolleranza (art. 17)
+9
+Obblighi di assistenza e di tolleranza e menzione nel Registro fondiario
+Obblighi di assistenza e di tolleranza (art. 17)
+
+5
+
+10
+
+Cpv. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+Cpv. modificato dal R 6.5.2008; in vigore dal 9.5.2008 - BU 2008, 235.
+7
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+8
+Frase modificata dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+9
+Titolo modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+10
+Nota marginale modificata dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+6
+
 Art. 9
-Il geometra assuntore, in accordo con il Municipio del Comune interessato, avverte per
-tempo i proprietari interessati circa l’inizio, l’entità e la durata dei lavori generali di demarcazione e
-di misurazione dei fondi.
-Rispetto dei segni della misurazione ufficiale
-(art. 18)
+L’ingegnere geometra assuntore, in accordo con il Municipio del Comune interessato,
+informa i proprietari interessati il cui indirizzo è noto circa l’inizio, l’entità e la durata dei lavori
+generali di misurazione ufficiale.
+11
+
+Domanda di autorizzazione (art. 18a)
+12
 1I termini per l’inoltro della domanda di autorizzazione sono i seguenti:
 Art. 10
-a) 30 giorni per i punti fissi di competenza federale e cantonale menzionati a registro fondiario;
-b) 15 giorni per gli altri punti fissi e per i punti di confine.
-2Per i punti fissi di competenza federale e cantonale il geometra revisore è tenuto a trasmettere
-tempestivamente la domanda all’Ufficio.
+a) 30 giorni per i punti di misurazione di competenza federale e cantonale menzionati a registro
+fondiario;
+b) 15 giorni per gli altri punti di misurazione.
+2Per i punti di misurazione di competenza federale e cantonale l’ingegnere geometra revisore è
+tenuto a trasmettere tempestivamente la domanda all’Ufficio.
 3La domanda è presentata, di regola, in forma scritta.
 TITOLO 5
 Demarcazione
 Accertamento dei confini (art. 20)
 a) in generale
-1
-
-Cpv. modificato dal R 6.5.2008; in vigore dal 9.5.2008 - BU 2008, 235.
-
 Art. 11
 Gli altri documenti idonei per l’accertamento dei confini sono le foto, le ortofoto, i
 modelli digitali del terreno, i piani delle mappe censuarie, i vecchi registri descrittivi delle proprietà,
 i piani corografici e i piani di mutazione.
-b) nel caso di confini di beni immobili
-e di diritti per sè stanti e permanenti (art. 21)
+b) nel caso di confini di beni immobili e di diritti
+per sè stanti e permanenti (art. 21)
 1Nei casi di accertamento in presenza dei proprietari o di loro rappresentanti che
 Art. 12
-sfociano in una controversia, il geometra assuntore si adopera per ottenere un accomodamento
-bonale fra i proprietari e, ove non giunga a ottenere l’accordo, risolve provvisoriamente la
-controversia agli effetti dell’accertamento secondo lo stato di fatto.
+sfociano in una controversia, l’ingegnere geometra assuntore si adopera per ottenere un
+accomodamento bonale fra i proprietari e, ove non giunga a ottenere l’accordo, risolve
+13
+provvisoriamente la controversia agli effetti dell’accertamento secondo lo stato di fatto.
 2Nei casi di contestazione del diritto di proprietà di beni immobili e di diritti per sè stanti e
 permanenti, essi sono provvisoriamente attribuiti ai contendenti come se ne avessero la proprietà
 in comune.
@@ -146,15 +193,14 @@ in comune.
 è arbitraria o l’accertamento avviene sulla base di una misurazione provvisoria o di una mappa
 censuaria aggiornata approvate. Al proprietario resta sempre riservata la facoltà di far valere i
 propri diritti in sede di pubblicazione.
-c) nel caso di proprietà per piani originarie
-(PPPO) e diritti di sporgenza preesistenti
+c) nel caso di proprietà per piani originarie (PPPO)
+e diritti di sporgenza preesistenti
 1Sono applicabili le relative normative del regolamento concernente la legge sul
 Art. 13
 registro fondiario.
 2Per le proprietà per piani originarie e i diritti di sporgenza preesistenti sono da allestire i piani
 speciali secondo le direttive dell’Ufficio.
-d) nel caso di corsi d’acqua e di altri
-beni demaniali
+d) nel caso di corsi d’acqua e di altri beni demaniali
 1I corsi d’acqua ai sensi della legislazione in materia di demanio pubblico fanno parte
 Art. 14
 del livello copertura suolo oppure del livello oggetti singoli.
@@ -169,27 +215,37 @@ c) i corsi d’acqua definiti come fondi nei raggruppamenti di terreno eseguiti 
 vigore del presente regolamento.
 3Per il resto valgono le disposizioni sulla legislazione in materia di demanio pubblico.
 e) nel caso di confini territoriali comunali (art. 23)
+11
+
+Nota marginale modificata dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+13
+Cpv. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+12
+
+14
+
 1Le operazioni di accertamento sono protocollate in un apposito verbale firmato dal
 Art. 15
-delegato dei Municipi interessati e dal geometra assuntore.
+delegato dei Municipi interessati e dall’ingegnere geometra assuntore.
 2L’incarto di accertamento comprende il verbale di accertamento, il piano con la descrizione
 dell’andamento del confine accertato, la documentazione fotografica e l’estratto della decisione
-degli organi legislativi comunali unitamente ai relativi messaggi; esso va trasmesso dal geometra
-assuntore all’Ufficio.
-3In caso di contestazione, il geometra trasmette il progetto di accertamento alla Commissione di
-misurazione per il tramite dell’Ufficio.
+degli organi legislativi comunali unitamente ai relativi messaggi; esso va trasmesso dall’ingegnere
+geometra assuntore all’Ufficio.
+3In caso di contestazione l’ingegnere geometra trasmette il progetto di accertamento alla
+Commissione di misurazione per il tramite dell’Ufficio.
 4L’incarto completo è archiviato presso l’Ufficio.
-Cessione di territorio di piccola entità
-e rettifica di confini territoriali comunali
+
+Cessione di territorio di piccola entità e
+rettifica di confini territoriali comunali
 a) in via bonale (art. 24)
 Art. 16
-Per territorio di piccola entità è da intendere una superficie che non supera mq 50'000.
+Per territorio di piccola entità è da intendere una superficie che non supera mq 50 000.
 b) in caso di contestazione (art. 25)
 Art. 17
 In caso di contestazione, i Municipi interessati trasmettono l’incarto completo alla
 Commissione di misurazione entro il termine di tre mesi dalla decisione dei rispettivi organi
 legislativi dandone comunicazione all’Ufficio.
-
 Accertamento e rettifica dei confini
 territoriali cantonali (art. 26)
 1Nel caso in cui il confine territoriale comunale sia nel contempo confine territoriale
@@ -202,8 +258,7 @@ trattato intercantonale.
 Consiglio di Stato, su istanza di uno o più Comuni oppure d’ufficio e sentiti i Comuni interessati,
 inoltra alla Confederazione la richiesta di concludere una Convenzione internazionale con l’Italia.
 Sono applicabili le relative disposizioni del diritto internazionale.
-Rinuncia alla posa dei segni
-di terminazione (art. 27)
+Rinuncia alla posa dei segni di terminazione (art. 27)
 1Il Cantone rinuncia alla posa dei segni di terminazione laddove vengono
 Art. 19
 costantemente minacciati dall’attività agricola, nei terreni regolarmente sommersi dall’acqua, nei
@@ -216,34 +271,49 @@ quelli incolti della zona agricola.
 a) terreni che sono stati oggetto di una procedura di raggruppamento dei terreni;
 b) boschi di proprietà patriziale, limitatamente ai punti principali, secondo i criteri indicati nel
 contratto d’appalto;
-c) terreni intorno ai fabbricati compresi nell’inventario dei rustici, fino a una distanza di 50 ml.
-dagli stessi;
+c) terreni intorno ai fabbricati compresi nell’inventario degli edifici situati fuori dalle zone
+15
+edificabili, fino a una distanza di 50 ml. dagli stessi;
 d) terreni nelle zone di movimento permanente ai sensi dell’articolo 660a del CCS;
 e) su richiesta del proprietario, a condizione che egli si assuma le relative spese.
-Caratteristiche dei segni di terminazione e
-modalità di esecuzione della terminazione (art. 28)
+Caratteristiche dei segni di terminazione e modalità
+di esecuzione della terminazione (art. 28)
 Art. 20
 L’Ufficio emana le direttive sulle caratteristiche dei segni di terminazione e sulle
 modalità di esecuzione della terminazione.
-Protocollo per riordini parziali,
-permute e rettifiche (art. 29)
+Protocollo per riordini parziali, permute e rettifiche
+(art. 29)
 1Il protocollo contiene:
 Art. 21
 a) nome, cognome, qualifica e domicilio dell’estensore;
 b) data e luogo della stesura;
-c) nome, cognome, data di nascita, stato civile, attinenza e domicilio dei proprietari;
-d) designazione dei fondi coinvolti;
-e) natura del negozio;
-f) firma dei proprietari e del geometra su ogni pagina del protocollo;
-g) firma del coniuge qualora parti o quote di proprietà costituiscano l’abitazione familiare (art.
+14
+15
+
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+Lett. modificata dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+
+c)
+d)
+e)
+f)
+g)
+
+nome, cognome, data di nascita, stato civile, attinenza e domicilio dei proprietari;
+designazione dei fondi coinvolti;
+natura del negozio;
+16
+firma dei proprietari e dell’ingegnere geometra su ogni pagina del protocollo;
+firma del coniuge qualora parti o quote di proprietà costituiscano l’abitazione familiare (art.
 169 CC).
 2Correzioni del protocollo tramite postille o sbarramento delle parti errate sono ritenute valide solo
 se controfirmate dalle parti, conformemente ai principi della legge notarile.
 3Le pagine del protocollo sono numerate e i protocolli elencati in una rubrica.
-4Prima di proporre riordini parziali, permute e rettifiche, il geometra è tenuto a chiedere all’Autorità
-di vigilanza sul registro fondiario l’elenco dei diritti di pegno immobiliari gravanti i fondi interessati.
-In presenza dei diritti di pegno immobiliari occorre anche il consenso scritto dei creditori ove siano
-toccati i loro interessi.
+4Prima di proporre riordini parziali, permute e rettifiche, l’ingegnere geometra è tenuto a chiedere
+all’Autorità di vigilanza sul registro fondiario l’elenco dei diritti di pegno immobiliari gravanti i fondi
+interessati. In presenza dei diritti di pegno immobiliari occorre anche il consenso scritto dei
+17
+creditori ove siano toccati i loro interessi.
 5Il trasferimento dei diritti di pegno avviene secondo i disposti di cui all’art. 802 CC e all’art. 42 del
 regolamento cantonale concernente la legge sul registro fondiario.
 Procedura d’ufficio (art. 30)
@@ -252,22 +322,21 @@ Art. 22
 particelle appartenenti ad un medesimo proprietario e qualora l’operazione, in entrambi i casi, porti
 ad una riduzione complessiva dei costi.
 2Il protocollo contiene:
-
-nome, cognome, qualifica e domicilio dell’estensore;
-nome, cognome, data di nascita e il domicilio del proprietario; se la data di nascita e il
+a) nome, cognome, qualifica e domicilio dell’estensore;
+b) nome, cognome, data di nascita e il domicilio del proprietario; se la data di nascita e il
 domicilio non sono conosciuti, va eseguita una ricerca nei registri comunali da parte della
 cancelleria comunale;
 c) data e luogo della stesura;
 d) designazione dei fondi coinvolti;
 e) natura dell’operazione;
-f) firma del geometra.
-3Al protocollo è allegata una planimetria indicativa della mutazione, datata e firmata dal geometra.
+18
+f) firma dell’ingegnere geometra.
+3Al protocollo è allegata una planimetria indicativa della mutazione, datata e firmata dall’ingegnere
+19
+geometra.
 4Le pagine del protocollo sono numerate e i protocolli elencati in una rubrica.
 5L’invio del protocollo alle parti avviene unitamente all’avviso di pubblicazione degli schizzi di
 terminazione o della misurazione ufficiale.
-a)
-b)
-
 Schizzi di terminazione e verifica (art. 33)
 1Gli schizzi di terminazione devono contenere:
 Art. 23
@@ -276,55 +345,77 @@ b) il simbolo che definisce il genere del segno di terminazione;
 c) le modifiche di confine eseguite sulla base degli art. 29 e 30 della LMU;
 d) la legenda che riassume i simboli riguardanti i segni di terminazione;
 e) il titolo «schizzo di terminazione» con il suo numero e l’indicazione del Comune, la data
-dell’ultimo aggiornamento, il nome del geometra, la scala e l’indicazione del nord.
+20
+dell’ultimo aggiornamento, il nome dell’ingegnere geometra, la scala e l’indicazione del nord.
 2L’Ufficio emana le direttive sul contenuto del rapporto tecnico.
 TITOLO 6
 Deposito pubblico
-Pubblicazione dell’avviso di
-deposito pubblico (art. 35)
+Pubblicazione dell’avviso di deposito pubblico
+(art. 35)
+21
 1La pubblicazione da parte del Comune interessato avviene nei casi in cui sono stati
 Art. 24
-eseguiti la demarcazione, il primo rilevamento o il rinnovamento catastale del livello di
-informazione beni immobili di misurazioni grafiche e semigrafiche.
-2L’autorizzazione per il deposito pubblico rilasciata dall’Ufficio è subordinata alle seguenti
+eseguiti la demarcazione, il primo rilevamento, il rinnovamento della misurazione ufficiale e la
+correzione di contraddizioni giusta l’art. 14a OMU, se sono toccati i diritti dei proprietari fondiari.
+
+16
+
+Lett. modificata dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+Cpv. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+18
+Lett. modificata dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+19
+Cpv. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+20
+Lett. modificata dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+21
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+17
+
+2L’autorizzazione
+
+per il deposito pubblico rilasciata dall’Ufficio è subordinata alle seguenti
 condizioni:
-a) consegna degli atti della demarcazione, del primo rilevamento o del rinnovamento catastale
-da parte del geometra;
+a) consegna degli atti della demarcazione, del primo rilevamento, del rinnovamento della
+misurazione ufficiale e della correzione di contraddizioni da parte dell’ingegnere geometra;
 b) verifica e allestimento del relativo rapporto;
 c) esecuzione di eventuali correzioni o completamenti richiesti nel rapporto di verifica;
-d) attestato delle avvenute correzioni o completamenti da parte del geometra;
+d) attestato delle avvenute correzioni o completamenti da parte dell’ingegnere geometra;
 e) controllo finale da parte dell’Ufficio.
-3Non è previsto il deposito pubblico di altri documenti oltre quelli richiesti dalla legislazione
-federale.
+3Oltre ai documenti richiesti dalla legislazione federale, può essere previsto il deposito pubblico
+degli schizzi di terminazione.
 4La pubblicazione dell’avviso di deposito pubblico avviene nel Foglio ufficiale e all’albo comunale.
 Opposizioni (art. 36)
-1Le opposizioni devono essere trasmesse alla cancelleria del Comune interessato
+22
+1Le opposizioni sono trasmesse alla cancelleria del Comune interessato entro i termini
 Art. 25
-entro i termini stabiliti nell’avviso di deposito pubblico.
+stabiliti nell’avviso di deposito pubblico.
 2La cancelleria comunale registra ed elenca i ricorsi presentati.
 3Entro 30 giorni dalla scadenza del periodo di esposizione, la cancelleria comunale consegna
 all’Ufficio gli atti esposti con l’attestazione dell’avvenuta pubblicazione, gli eventuali ricorsi con la
-relativa documentazione e l’attestazione postale a comprova dell’avvenuto invio per lettera
-raccomandata dell’avviso dell’apertura del deposito pubblico.
+relativa documentazione ed un elenco dei proprietari fondiari informati per posta.
 4L’Ufficio prende atto della fine della procedura di deposito pubblico e consegna tempestivamente
-l’incarto completo alla Commissione di misurazione per l’evasione delle opposizioni.
-5Errori di cui all’art. 36 cpv. 2 della LMU sono da segnalare, per iscritto, direttamente al geometra
-assuntore dei lavori entro 15 giorni dalla scadenza del periodo di esposizione.
-6Se del caso, il geometra apporta le necessarie correzioni ai documenti e allestisce un protocollo
-di mutazione che viene conservato con gli atti della misurazione. Una copia dello stesso viene
-spedita al proprietario interessato.
-7Una risposta scritta da parte del geometra viene data in ogni caso.
+alla Commissione di misurazione l’incarto completo relativo alle opposizioni.
+5Contraddizioni di cui all’art. 36 cpv. 2 LMU sono da segnalare, per iscritto, direttamente
+all’ingegnere geometra assuntore dei lavori entro 15 giorni dalla scadenza del periodo di
+esposizione.
+6Se del caso, l’ingegnere geometra apporta le necessarie correzioni ai documenti e allestisce un
+protocollo di mutazione che viene conservato con gli atti della misurazione. Una copia dello stesso
+viene spedita al proprietario interessato.
+7Una risposta scritta da parte dell’ingegnere geometra viene data in ogni caso.
 TITOLO 7
-
 Esecuzione della misurazione ufficiale
 Capitolo 1
 Disposizioni generali
-Piani di realizzazione (art. 37)
-1L’Ufficio allestisce e aggiorna annualmente il piano di realizzazione a medio termine
+23
+
+Piano di attuazione ed esecuzione (art. 37 e 8)
+24
+1L’Ufficio allestisce e aggiorna annualmente il piano di attuazione.
 Art. 26
-dopo aver sottoposto ai Municipi dei comuni interessati la valutazione della prevedibile spesa a
-loro carico e il periodo previsto per l’esecuzione.
-2Entro 60 giorni i Municipi inviano le loro osservazioni all’Ufficio.
+2L’Ufficio fissa la data di esecuzione delle singole misurazioni dopo aver sottoposto ai Municipi dei
+Comuni interessati la valutazione della prevedibile spesa a loro carico e il periodo previsto per
+l’esecuzione. Entro 30 giorni i Municipi inviano le loro osservazioni all’Ufficio.
 Diritto di eseguire i lavori (art. 38)
 Art. 27
 Per altri specialisti della misurazione si intendono:
@@ -332,8 +423,8 @@ a) ingegneri geomatici della scuola politecnica federale o della scuola universi
 professionale;
 b) fotogrammetristi o specialisti nel telerilevamento in possesso di un diploma riconosciuto a
 livello nazionale.
-Procedure di aggiudicazione dei lavori e
-contratto di appalto (art. 39)
+Procedure di aggiudicazione dei lavori e contratto
+di appalto (art. 39)
 1L’Ufficio è competente per le procedure di appalto dei lavori ai sensi del Concordato
 Art. 28
 intercantonale degli appalti pubblici rispettivamente della Legge sulle commesse pubbliche.
@@ -342,30 +433,41 @@ la ripetizione e il rinnovo delle procedure di appalto avvengono ad opera del Di
 3Le condizioni generali contrattuali sono stabilite dall’Ufficio.
 Capitolo 2
 Primo rilevamento e rinnovamento
-Punti fissi planimetrici e altimetrici
-di categoria 2 (art. 41)
+22
+
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+Nota marginale modificata dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+24
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+23
+
+Punti fissi planimetrici e altimetrici di categoria 2
+(art. 41)
 Art. 29
 L’esecuzione dei lavori di determinazione dei punti fissi planimetrici di categoria 2 può
 essere affidata a ingegneri geometri patentati esterni nel caso di lavori combinati con la
 determinazione dei punti fissi planimetrici di categoria 3.
 Verifica (art. 43)
+25
 Art. 30
-L’Ufficio emana le direttive sulla consegna per la verifica tecnica degli operati di
-misurazione ufficiale.
+L’Ufficio emana le direttive sulla consegna per la verifica tecnica della misurazione
+ufficiale.
 Dati per il registro fondiario
 a) trasmissione
+26
 Art. 31
-In caso di primo rilevamento, dopo l’approvazione della misurazione il geometra
-trasmette all’Ufficio del registro fondiario competente la descrizione dei beni immobili e una copia
-dei piani per il registro fondiario.
+In caso di primo rilevamento, dopo l’approvazione della misurazione, l’ingegnere
+geometra trasmette all’Ufficio del registro fondiario competente la descrizione dei beni immobili e
+una copia dei piani per il registro fondiario.
 b) aggiornamento (art. 44)
 1In caso di rinnovamento, l’aggiornamento della descrizione dei beni immobili in vigore
 Art. 32
 nel registro fondiario avviene contemporaneamente all’approvazione del nuovo operato di
 misurazione.
-2Prima dell’approvazione del rinnovamento, l’Ufficio coordina i lavori di trasmissione, tra geometra
-e Ufficio del registro fondiario competente, della nuova descrizione dei beni immobili necessaria
-all’aggiornamento.
+2Prima dell’approvazione del rinnovamento, l’Ufficio coordina i lavori di trasmissione, tra
+l’ingegnere geometra e l’Ufficio del registro fondiario competente, della nuova descrizione dei beni
+27
+immobili necessaria all’aggiornamento.
 Capitolo 3
 Digitalizzazione provvisoria
 Digitalizzazione provvisoria (art. 45)
@@ -375,36 +477,60 @@ approvata secondo l’ordinamento previgente, in una forma numerica mediante dig
 provvisoria.
 Sostituzione delle digitalizzazioni provvisorie
 a) in modo completo (art. 46)
-
+28
 Art. 34
 La sostituzione in modo completo (in blocco) delle digitalizzazioni provvisorie è inserita
-nei piani di realizzazione a medio e lungo termine.
+nell’accordo di programma pluriennale.
 b) in modo progressivo (art. 47)
 Art. 35
 L’Ufficio emana le direttive per la sostituzione delle digitalizzazioni provvisorie in modo
 progressivo.
 Capitolo 4
 Tenuta a giorno delle componenti della misurazione ufficiale
-Nomina del geometra revisore (art. 48)
+29
+
+Nomina dell’ingegnere geometra revisore (art. 48)
 1Il contratto è allestito dall’Ufficio sulla base di un contratto tipo.
 Art. 36
 2I gravi motivi di revoca della nomina sono definiti all’art. 337 cpv. 2 CO.
-3Nel caso di revoca della nomina, il Comune designa un geometra revisore ad interim in attesa
-della nomina del nuovo geometra revisore. Il geometra revisore sostituito non avrà diritto ad alcun
-indennizzo.
+3Nel caso di revoca della nomina il Comune designa un ingegnere geometra revisore ad interim in
+attesa della nomina del nuovo ingegnere geometra revisore. L’ingegnere geometra revisore
+30
+sostituito non avrà diritto ad alcun indennizzo.
 4In caso di cessazione anticipata del contratto, l’Ufficio procede alla pubblicazione del bando di
-concorso per la nomina del nuovo geometra. Il relativo contratto è stipulato fino al termine del
-periodo quadriennale in corso.
-Procedura di nomina, doveri e diritti
-del geometra revisore (art. 49)
+concorso per la nomina del nuovo ingegnere geometra revisore. Il relativo contratto è stipulato fino
+31
+al termine del periodo quadriennale in corso.
+25
+
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+27
+Cpv. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+28
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+29
+Nota marginale modificata dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+30
+Cpv. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+31
+Cpv. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+26
+
+Procedura di nomina, doveri e diritti dell’ingegnere
+32
+geometra revisore (art. 49)
+33
 1Il bando di concorso è pubblicato contemporaneamente dall’Ufficio per tutti i Comuni
 Art. 37
-del Cantone ad eccezione di quelli in cui il rinnovo della nomina avviene tacitamente.
+del Cantone ad eccezione di quelli in cui il rinnovo della nomina avviene tacitamente e prevede
+quali requisiti la conoscenza della lingua italiana parlata e scritta e la sede operativa dell’ufficio nel
+Cantone.
 2L’Ufficio esamina l’idoneità dei candidati e comunica un preavviso di nomina al Municipio.
-3Il Municipio nomina il geometra revisore.
-4I diritti e i doveri del geometra revisore sono fissati nel contratto; egli può anche esercitare
-privatamente come libero professionista nei limiti che l’attività prioritaria di geometra revisore gli
-consente.
+3Il Municipio nomina l’ingegnere geometra revisore.
+4I diritti e i doveri dell’ingegnere geometra revisore sono fissati nel contratto; egli può anche
+esercitare privatamente come libero professionista nei limiti che l’attività prioritaria di ingegnere
+geometra revisore gli consente.
 Ratifica e verifica dell’Ufficio (art. 50)
 1I gravi motivi di revoca della ratifica sono definiti all’art. 337 cpv. 2 CO.
 Art. 38
@@ -415,8 +541,9 @@ finanziaria si estende al controllo della corretta applicazione delle tariffe vi
 sul finanziamento, del calcolo del costo totale e della sua ripartizione tra proprietari, Comune,
 Cantone e Confederazione e della qualità formale dei documenti amministrativi richiesti.
 4La verifica viene eseguita a campione.
-5Per la verifica, il geometra mette a disposizione dell’Ufficio ogni elemento della misurazione
-richiesto e fornisce le spiegazioni domandate.
+5Per la verifica l’ingegnere geometra mette a disposizione dell’Ufficio ogni elemento della
+34
+misurazione richiesto e fornisce le spiegazioni domandate.
 Sistema di comunicazione (art. 51)
 1Le autorità di cui all’art. 51, cpv. 2 della LMU sono:
 Art. 39
@@ -429,17 +556,17 @@ permanente di terreno;
 e) la Divisione delle costruzioni per le modifiche dei corsi d’acqua di dominio pubblico e per la
 costruzione di strade cantonali;
 f) l’Amministrazione federale per quanto attiene a:
-- ferrovie, funivie e funicolari;
-- strade nazionali;
-- impianti militari e di protezione civile;
-- linee d’alta tensione e condotte soggette al diritto federale;
-- aeroporti e aerodromi.
+– ferrovie, funivie e funicolari;
+– strade nazionali;
+– impianti militari e di protezione civile;
+– linee d’alta tensione e condotte soggette al diritto federale;
+– aeroporti e aerodromi.
 2Il sistema di comunicazione e i termini della tenuta a giorno sono i seguenti:
 a) per i Municipi, tramite una tabella di notifica con scadenza almeno semestrale;
 b) per gli Uffici dei registri, secondo la legislazione cantonale in materia di registro fondiario;
-
-per la Sezione degli Enti Locali, mediante l’invio immediato del Decreto Legislativo relativo
-alle aggregazioni dei comuni interessati per il tramite dell’Ufficio;
+c) per la Sezione degli enti locali, mediante l’invio immediato del decreto legislativo relativo alle
+35
+aggregazioni dei Comuni interessati per il tramite dell’Ufficio;
 d) per la Sezione forestale, mediante l’invio immediato delle decisioni relative alle modifiche del
 limite del bosco e delle zone di movimento o mediante comunicazione, entro 15 giorni,
 dell’avvenuto collaudo per quanto riguarda le opere;
@@ -447,45 +574,65 @@ e) per la Divisione delle costruzioni, mediante comunicazione scritta, entro 15 
 dall’avvenuto collaudo delle opere;
 f) per le costruzioni di competenza federale (cpv. 1 lett. f) il geometra chiede al Comune, una
 volta all’anno, l’elenco degli oggetti realizzati sul proprio territorio.
-3Il sistema di comunicazione tra il geometra e l’Ufficio dei registri competente avviene secondo le
-direttive emanate dall’Ufficio.
-c)
+3Il sistema di comunicazione tra l’ingegnere geometra e l’Ufficio dei registri competente avviene
+36
+secondo le direttive emanate dall’Ufficio.
+32
+
+Nota marginale modificata dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+34
+Cpv. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+35
+Lett. modificata dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+36
+Cpv. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+33
 
 TAG durante i lavori di misurazione
 e di raggruppamento di terreni (art. 52)
+37
 Art. 40
-Il geometra revisore fornisce tutte le informazioni necessarie per la tenuta a giorno non
-appena ultimata la singola mutazione della misurazione in vigore.
+L’ingegnere geometra revisore fornisce tutte le informazioni necessarie per la tenuta a
+giorno non appena ultimata la singola mutazione della misurazione in vigore.
 Riunione di fondi e quote di PPPO (art. 53)
+38
 1Nel caso di fondi confinanti appartenenti allo stesso proprietario a cavallo dei quali
 Art. 41
-viene eretto un nuovo edificio, il geometra revisore raggruppa questi fondi o ne sposta i confini
-prima del relativo inserimento nella misurazione ufficiale.
+viene eretto un nuovo edificio, l’ingegnere geometra revisore raggruppa questi fondi o ne sposta i
+confini prima del relativo inserimento nella misurazione ufficiale.
 2L’obbligo di riunione delle quote di PPPO nasce allorché, a seguito di trapasso, il proprietario di
 singole quote diventa proprietario di altre quote della medesima PPPO o di diritti di sporgenza.
-3Il geometra revisore notifica al proprietario l’obbligo della mutazione e gli assegna un termine di
-15 giorni per le eventuali osservazioni; la notifica avviene per lettera raccomandata.
-4Se il proprietario non solleva obiezioni fondate entro detto termine, il geometra revisore allestisce
-il piano di mutazione e presenta la relativa istanza d’iscrizione all’Ufficio dei registri competente.
+3L’ingegnere geometra revisore notifica al proprietario l’obbligo della mutazione e gli assegna un
+termine di 15 giorni per le eventuali osservazioni; la notifica avviene per lettera raccomandata.
+4Se il proprietario non solleva obiezioni fondate entro detto termine, l’ingegnere geometra revisore
+allestisce il piano di mutazione e presenta la relativa istanza d’iscrizione all’Ufficio dei registri
+competente.
 TITOLO 8
-Manutenzione e archiviazione delle componenti della MU
+39
+Gestione della misurazione ufficiale
 Verifica periodica (art. 54)
-1Il geometra revisore consegna alla fine di ogni anno all’Ufficio il documento di gestione
+40
+1L’ingegnere geometra revisore consegna alla fine di ogni anno all’Ufficio il documento
 Art. 42
-dei dati e il documento sulla sicurezza dei dati secondo il modello allestito dalla Conferenza dei
-servizi cantonali sul catasto, per la verifica della manutenzione dei dati.
-2La verifica della manutenzione delle altre componenti e dell’archiviazione avvengono a
-discrezione dell’Ufficio.
-Manutenzione (art. 55)
+di gestione dei dati e il documento sulla sicurezza dei dati secondo il modello allestito dalla
+Conferenza dei servizi cantonali sul catasto, per la verifica della gestione dei dati.
+2La verifica della gestione delle altre componenti della misurazione ufficiale avviene a discrezione
+dell’Ufficio.
+41
+
+Gestione (art. 55)
+42
 Art. 43
-L’Ufficio emana le direttive per la manutenzione delle componenti della misurazione
-ufficiale.
-Rettifica di errori (art. 57)
+L’Ufficio emana le direttive per la gestione della misurazione ufficiale.
+43
+
+Rettifica di contraddizioni (art. 56 e 57)
+44
 Art. 44
-L’istanza d’iscrizione nel registro fondiario delle modifiche di confine dovute ad
-accertamento di errore nei documenti della misurazione ufficiale è presentata dal geometra
-revisore nel caso di accordo bonale e dalla parte interessata nel caso di sentenza giudiziaria
-definitiva.
+L’istanza d’iscrizione nel registro fondiario delle modifiche di confine dovute alla rettifica
+di contraddizioni tra i piani della misurazione ufficiale e la realtà o tra i piani stessi è presentata
+dall’ingegnere geometra revisore.
 Diritti di autore
 Art. 45
 I diritti d’autore sulla misurazione ufficiale
@@ -495,25 +642,58 @@ approvata
 
 appartengono
 
+45
+
 alla
 
-Archiviazione (art. 58)
-1L’archiviazione dei documenti secondo gli articoli 54, 55 e 56 OTEMU avviene, di
+Archiviazione e storicizzazione (art. 8 e 55)
+46
+1L’archiviazione dei documenti secondo gli articoli 54, 55, 56 e 105 dell’ordinanza
 Art. 46
-regola, presso il geometra revisore; nel caso di reti di punti fissi che si estendono su più Comuni,
-l’archiviazione di tali documenti avviene presso il geometra revisore designato dall’Ufficio.
-2L’archiviazione dei documenti secondo gli art. 68, 70, e 71 OTEMU avviene presso il geometra
-assuntore.
-3L’archiviazione dei documenti secondo gli art. 65, 66, 67, 69, 72, 73 e 105 OTEMU avviene
-presso il geometra revisore.
-TITOLO 9
+tecnica del DDPS sulla misurazione ufficiale del 10 giugno 1994 (OTEMU) avviene, di regola,
+presso l’ingegnere geometra revisore; nel caso di reti di punti fissi che si estendono su più
+Comuni, l’archiviazione di tali documenti avviene presso l’ingegnere geometra revisore designato
+dall’Ufficio.
+2L’archiviazione dei documenti secondo gli articoli 68, 70 e 71 OTEMU avviene presso l’ingegnere
+geometra assuntore.
+3L’archiviazione e la storicizzazione dei documenti secondo gli articoli 65, 66, 67, 69, 72 e 73
+OTEMU avviene presso l’ingegnere geometra revisore.
+37
 
-Consultazione e diffusione di estratti della misurazione ufficiale
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+39
+Titolo modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+40
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+41
+Nota marginale modificata dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+42
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+43
+Nota marginale modificata dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+44
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+45
+Nota marginale modificata dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+46
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+38
+
+4Gli atti utilizzati per la determinazione dei nomi geografici sono archiviati presso il Repertorio
+
+toponomastico ticinese dell’Archivio di Stato.
+5L’elenco definitivo dei nomi geografici e il piano dei rispettivi perimetri sono archiviati presso
+l’Ufficio.
+TITOLO 9
+47
+Accesso e utilizzazione dei dati della misurazione ufficiale
 Servizi competenti (art. 60)
-1Il geometra revisore è competente per la diffusione di estratti e di elaborati della
+48
+1L’ingegnere geometra revisore è competente per la diffusione di estratti e valutazioni
 Art. 47
-misurazione ufficiale per i comuni o le sezioni a lui affidati.
-2L’Ufficio è competente per il rilascio di estratti e di elaborati della misurazione ufficiale richiesti da
+della misurazione ufficiale per i Comuni o le sezioni a lui affidati.
+2L’Ufficio è competente per il rilascio di estratti e valutazioni della misurazione ufficiale richiesti da
 servizi dell’Amministrazione cantonale e nel caso di richieste riguardanti comprensori di
 misurazione affidati a più geometri.
 3I geometri revisori e l’Ufficio possono organizzare una piattaforma informatica centralizzata per la
@@ -521,124 +701,65 @@ diffusione dei dati, stipulando una convenzione.
 4Sono considerati estratti giuridicamente vincolanti:
 a) l’estratto del piano del registro fondiario;
 b) l’estratto per la tenuta del registro fondiario provvisorio.
-Estratto per la tenuta del registro
-fondiario provvisorio (estratto censuario)
-1Il rilascio dell’estratto ai sensi dell’art. 20 della Legge sul registro fondiario compete:
+Estratto per la tenuta del registro fondiario
+provvisorio (estratto censuario)
+49
+1Il rilascio dell’estratto ai sensi dell’art. 20 della legge sul registro fondiario del 2
 Art. 48
-a) al geometra revisore, per estratti da misurazioni provvisorie approvate (mappe censuarie
-aggiornate e misurazioni aerofotogrammetriche del vecchio particellare);
-b) al geometra assuntore del raggruppamento terreni, per estratti dai documenti di nuovo riparto
-fondi durante il periodo tra l’approvazione in prima istanza e l’approvazione definitiva del
-nuovo riparto fondi;
-c) al geometra assuntore del raggruppamento terreni in collaborazione con l’eventuale geometra
-assuntore della misurazione ufficiale, per estratti dai documenti di nuovo riparto fondi durante
-il periodo tra l’approvazione definitiva del nuovo riparto fondi e l’entrata in vigore della nuova
-misurazione ufficiale;
-d) al geometra revisore, per estratti di misurazioni ufficiali approvate.
-2Nel caso di comuni con comprensori sprovvisti di mappe censuarie aggiornate o senza
+febbraio 1998 compete:
+a) all’ingegnere geometra revisore, per estratti da misurazioni provvisorie approvate (mappe
+censuarie aggiornate e misurazioni aerofotogrammetriche del vecchio particellare);
+b) all’ingegnere geometra assuntore del raggruppamento terreni, per estratti dai documenti di
+nuovo riparto fondi durante il periodo tra l’approvazione in prima istanza e l’approvazione
+definitiva del nuovo riparto fondi;
+c) all’ingegnere geometra assuntore del raggruppamento terreni in collaborazione con
+l’eventuale geometra assuntore della misurazione ufficiale, per estratti dai documenti di nuovo
+riparto fondi durante il periodo tra l’approvazione definitiva del nuovo riparto fondi e l’entrata in
+vigore della nuova misurazione ufficiale;
+d) all’ingegnere geometra revisore, per estratti di misurazioni ufficiali approvate.
+2Nel caso di Comuni con comprensori sprovvisti di mappe censuarie aggiornate o senza
 misurazione valgono le disposizioni del regolamento per la tenuta dei catastrini censuari ufficiali
-dei comuni con il regime del registro fondiario provvisorio del 13 maggio 1958.
-3Il geometra revisore è tenuto a rilasciare o rinnovare l’estratto entro due giorni lavorativi dalla
-richiesta.
+dei Comuni con il regime del registro fondiario provvisorio del 13 maggio 1958.
+3L’ingegnere geometra revisore è tenuto a rilasciare o rinnovare l’estratto entro due giorni
+lavorativi dalla richiesta.
 4La forma e il contenuto dell’estratto sono regolati dalle direttive tecniche emanate dall’Ufficio.
-Accesso diretto (art. 62)
-1L’accesso diretto per la visualizzazione dei dati della misurazione ufficiale è libero.
+50
+
+Accesso e utilizzazione (art. 60)
+1L’accesso per la visualizzazione dei dati della misurazione ufficiale è libero.51
 Art. 49
-2L’accesso diretto per l’utilizzazione dei dati della misurazione ufficiale è subordinato ad una
-domanda scritta da inoltrare all’Ufficio.
+2L’accesso per l’utilizzazione dei dati della misurazione ufficiale è subordinato ad una domanda
+52
+scritta da inoltrare all’Ufficio.
 3La domanda contiene:
-a) la delimitazione del comprensorio a cui si riferisce la domanda,
-b) lo scopo dell’utilizzazione dei dati,
-c) la fonte dei dati a cui il richiedente vuole accedere,
-d) i livelli d’informazione richiesti,
+a) la delimitazione del comprensorio a cui si riferisce la domanda;
+b) lo scopo dell’utilizzazione dei dati;
+c) la fonte dei dati a cui il richiedente vuole accedere;
+d) i livelli d’informazione richiesti;
 e) il tipo di formato desiderato scelto tra quelli disponibili.
 4L’Ufficio decide applicando, di regola, le disposizioni dell’art. 47 del presente regolamento.
 TITOLO 10
-Sistema di informazione del territorio
-Organizzazione, gestione e competenze (art. 65)
-a) in generale
-1Nel sistema di informazione del territorio ticinese (SIT-TI) sono inglobati tutti i dati che
-Art. 50
-hanno una relazione con il territorio (geodati) e la cui natura è regolata da una base legale
-federale o cantonale.
-2Le informazioni raccolte nel SIT-TI possono essere utilizzate dall’Amministrazione cantonale e da
-altri utenti che hanno un interesse giustificato, nel rispetto delle normative di cui alla Legge sulla
-protezione dei dati personali.
-3La sicurezza informatica è regolata dalle Linee direttive per la sicurezza informatica
-nell’Amministrazione cantonale.
-b) comitato direttivo
+47
 
-1Il Consiglio di Stato nomina un Comitato direttivo SIT-TI con i seguenti compiti
-Art. 51
-principali:
-a) definire la strategia e gli obiettivi del SIT-TI, preavvisarne le risorse necessarie e assicurarne
-la sorveglianza;
-b) sostenere l’integrazione del SIT-TI nell’infrastruttura nazionale di geodati (INGD);
-c) approvare le direttive e le raccomandazioni SIT-TI;
-d) determinare le politiche d’acquisizione e diffusione dei dati, e relativi tariffari;
-e) promuovere lo strumento SIT in generale e la collaborazione con i partner esterni.
-2Fanno parte del comitato direttivo un rappresentante del servizio competente ai sensi dell’art. 52
-cpv. 1 del presente regolamento, un rappresentante del Centro sistemi informativi (CSI) e un
-rappresentate per ogni Dipartimento.
+Titolo modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+49
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+50
+Nota marginale modificata dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+51
+Cpv. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+52
+Cpv. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+48
 
-c) servizio competente
-1Il Servizio cantonale competente ai sensi dell’art. 65 cpv. 2 lett. b LMU è l’Ufficio.
-Art. 52
-2L’Ufficio, in collaborazione con il CSI;
-a) coordina i progetti e assicura la promozione e l’informazione in ambito SIT
-dell’Amministrazione cantonale;
-b) elabora le direttive e le raccomandazioni sul SIT-TI;
-c) collabora con gli altri progetti di governo elettronico;
-d) acquisisce da terzi (altri enti pubblici e settore privato) e diffonde a terzi geodati e stipula i
-relativi contratti d’utilizzazione;
-e) assicura il segretariato permanente del Comitato direttivo SIT-TI;
-f) gestisce e pubblica il catalogo dei geodati del SIT-TI e la relativa documentazione
-(geometadati);
-g) coordina l’emanazione di direttive concernenti i modelli di geodati dei diversi servizi;
-h) richiede il preavviso ai servizi dell’Amministrazione cantonale che gestiscono geodati per la
-trasmissione a terzi dei dati di cui sono responsabili;
-i)
-coordina l’accesso ai dati necessari per allestire elaborati particolari che mettono in relazione i
-dati della misurazione ufficiale con quelli del registro fondiario e delle stime immobiliari.
-d) centro sistemi informativi
-1La realizzazione tecnica del SIT-TI è basata su un sistema centrale di diffusione di dati
-Art. 53
-geografici organizzato e gestito dal CSI.
-2Il CSI è responsabile di:
-a) assicurare un supporto tecnico agli utenti del SIT-TI;
-b) stabilire i modelli di strutturazione dei dati tenuto conto delle esigenze dei loro proprietari;
-c) garantire l’adeguamento del sistema ai progressi tecnologici in ambito SIT-TI;
-d) scegliere i prodotti informatici necessari per il buon funzionamento del SIT-TI;
-e) organizzare la formazione e l’informazione in ambito SIT.
-e) altri servizi
-Art. 54
-I servizi dell’Amministrazione cantonale che gestiscono geodati sono tenuti a:
-a) fornire i dati e affidarne la diffusione al SIT-TI;
-b) garantire la qualità e l’aggiornamento;
-c) annunciare i bisogni di geodati;
-d) annunciare i progetti in ambito SIT all’Ufficio per il coordinamento;
-e) collaborare con il CSI nella preparazione di direttive concernenti i propri modelli di geodati;
-f) dare il proprio preavviso all’Ufficio per la trasmissione a terzi di geodati di cui sono
-responsabili.
-f) terzi (enti pubblici e settore privato)
-Art. 55
-Altri enti pubblici e operatori del settore privato che producono geodati nel quadro di un
-mandato pubblico sono tenuti a rispettare le direttive cantonali e a rendere disponibili i loro prodotti
-per il SIT-TI.
-g) consultazione dei geodati
-1In linea di principio, ognuno ha il diritto di consultare geodati o di ricevere informazioni
-Art. 56
-sul loro contenuto.
-2I responsabili dei dati possono imporre restrizioni alla libera consultazione dei geodati quando
-questi abbiano una particolare riservatezza per motivi d’interesse pubblico o di protezione della
-sfera privata.
+53
 
-Partecipazione alle spese (art. 66)
-1La visualizzazione di dati pubblici secondo il catalogo dei dati stilato dall’Ufficio è
-Art. 57
-gratuita.
-2Il tariffario può definire ulteriori eccezioni al pagamento delle prestazioni ai sensi dell’art. 66 cpv.
-2 LMU.
+…
+54
+
+Art. 50-57 …
+
 TITOLO 11
 Ripartizione delle spese
 Capitolo 1
@@ -653,19 +774,19 @@ a) Cantone:
 – tutte le altre zone:
 20%
 b) Comune:
-2
+55
 – tutte le zone:
 20%.
 2La ripartizione dei costi residui a carico dei proprietari avviene in base al numero delle particelle e
-dei punti di confine materializzati. La tabella di ripartizione viene elaborata dal geometra assuntore
-3
-e approvata dall’Ufficio.
+dei punti di confine materializzati. La tabella di ripartizione viene elaborata dall’ingegnere
+56
+geometra assuntore e approvata dall’Ufficio.
 3Al comune interessato viene addebitato, sul suo conto corrente con lo Stato, l’importo di
 partecipazione comunale alle spese di demarcazione e l’anticipo dei costi residui da ripartire fra i
 proprietari fondiari pubblici e privati.
 4L’incasso delle quote a carico di ogni singolo proprietario è di competenza del Municipio.
 Primo rilevamento (art. 68)
-4
+57
 Art. 58a Le spese d’esecuzione del primo rilevamento dei dati della misurazione di cui all’art. 68
 cpv. 2 LMU, dedotte le indennità federali, sono così ripartite:
 a) Comuni finanziariamente forti:
@@ -684,7 +805,7 @@ c) Comuni finanziariamente deboli:
 – Comune:
 50%
 Rinnovamento (art. 69)
-5
+58
 1Le spese di rinnovamento della misurazione ufficiale, dedotte le indennità federali,
 Art. 59
 sono così ripartite:
@@ -706,17 +827,22 @@ c) Comuni finanziariamente deboli:
 2La forza finanziaria dei Comuni è stabilita secondo la legislazione cantonale sulla perequazione
 finanziaria intercomunale.
 3La data della firma del contratto è determinante per stabilire la forza finanziaria dei Comuni.
-Versamento di acconti
-2
+53
 
+Titolo abrogato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+Art. abrogati dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+55
 Cpv. modificato dal R 11.12.2013; in vigore dal 13.12.2013 - BU 2013, 514.
-Cpv. modificato dal R 11.12.2013; in vigore dal 13.12.2013 - BU 2013, 514.
-4
+56
+Cpv. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517 e BU 2015, 1; precedente
+modifica: BU 2013, 514.
+57
 Art. introdotto dal R 11.12.2013; in vigore dal 13.12.2013 - BU 2013, 514.
-5
+58
 Art. modificato dal R 11.12.2013; in vigore dal 13.12.2013 - BU 2013, 514.
-3
+54
 
+Versamento di acconti
 1Per le spese di esecuzione dei lavori di misurazione l’Ufficio può concedere acconti
 Art. 60
 all’ingegnere geometra assuntore nei limiti dell’importo stabilito nel contratto e in funzione dello
@@ -724,21 +850,21 @@ stato di adempimento del compito, sino ad un ammontare massimo pari all’80% de
 contrattuale.
 2La concessione di acconti per le spese di esecuzione dei lavori di tenuta a giorno è di
 competenza comunale.
-
 Capitolo 2
 Tenuta a giorno
 Tenuta a giorno permanente (art. 73)
 1La scala di sussidiamento delle spese di tenuta a giorno riguardanti i livelli
 Art. 61
 d’informazione «copertura del suolo» e «oggetti singoli» è la seguente:
-a) 40%, se il valore ufficiale di stima del terreno non supera i 2.-- fr./mq;
-b) 20%, se il valore ufficiale di stima del terreno è superiore a 2.-- fr./mq e non supera 10 fr./mq;
-c) 10%, se il valore ufficiale di stima del terreno è superiore a 10.-- fr./mq.
+a) 40%, se il valore ufficiale di stima del terreno non supera i 2.– fr./mq;
+b) 20%, se il valore ufficiale di stima del terreno è superiore a 2.– fr./mq e non supera 10 fr./mq;
+c) 10%, se il valore ufficiale di stima del terreno è superiore a 10.– fr./mq.
 Per la determinazione del valore ufficiale di stima dei terreni edificabili o edificati si considera il
 valore del terreno complementare.
 2Il versamento del sussidio cantonale al Comune avviene su ordine dell’Ufficio dopo la verifica
 tecnica e finanziaria.
-Procedura di pagamento del geometra:
+Procedura di pagamento dell’ingegnere geometra:
+59
 a) procedura ordinaria per la TAG permanente
 Art. 62
 La procedura ordinaria di pagamento del geometra revisore per lavori da lui eseguiti nel
@@ -752,49 +878,64 @@ c) ultimata la procedura di verifica, l’Ufficio preavvisa al Comune il pagamen
 d) entro trenta giorni dalla ricezione del preavviso, il Comune paga il geometra e provvede poi
 ad incassare le quote a carico dei proprietari.
 b) eccezioni alla procedura ordinaria
+60
 1La procedura ordinaria di cui sopra ammette le seguenti eccezioni:
 Art. 63
 a) le quote a carico dei proprietari riguardanti mutazioni ordinate direttamente dai proprietari o
-da loro legittimi rappresentanti possono essere incassate direttamente dal geometra;
+da loro legittimi rappresentanti possono essere incassate direttamente dall’ingegnere
+geometra revisore;
 b) le quote a carico dei proprietari riguardanti mutazioni non da loro ordinate possono pure
-essere incassate direttamente dal geometra, a condizione che il Municipio prenda una
-risoluzione volta a delegare la competenza dell’incasso al geometra e sottoscriva un apposito
-contratto di riscossione o inserisca una norma speciale in tal senso nell’ambito del consueto
-contratto di tenuta a giorno.
-2In questi casi, il geometra ne terrà debito conto nell’ambito del calcolo del saldo a lui dovuto.
+essere incassate direttamente dall’ingegnere geometra revisore, a condizione che il Municipio
+prenda una risoluzione volta a delegare la competenza dell’incasso all’ingegnere geometra
+revisore e sottoscriva un apposito contratto di riscossione o inserisca una norma speciale in
+tal senso nell’ambito del consueto contratto di tenuta a giorno.
+2In questi casi, l’ingegnere geometra revisore ne terrà debito conto nell’ambito del calcolo del
+saldo a lui dovuto.
 c) procedura per altre prestazioni
+61
 Art. 64
-Il pagamento del geometra per altre spese di tenuta a giorno che esulano dal campo
-della tenuta a giorno permanente, quali la tenuta a giorno periodica dei punti fissi planimetrici, la
-gestione e manutenzione dei dati o altre operazioni non direttamente fatturabili al committente,
-avviene unitamente al pagamento dei costi di tenuta a giorno permanente nell’ambito della
-procedura ordinaria.
+Il pagamento dell’ingegnere geometra revisore per altre spese di tenuta a giorno che
+esulano dal campo della tenuta a giorno permanente, quali la tenuta a giorno periodica dei punti
+fissi planimetrici, la gestione della misurazione ufficiale o altre operazioni non direttamente
+fatturabili al committente, avviene unitamente al pagamento dei costi di tenuta a giorno
+permanente nell’ambito della procedura ordinaria.
 Riversamento di sussidi federali
 1Alla fine di ogni anno di verifica, e al più tardi entro il 30 marzo dell’anno successivo,
 Art. 65
 l’Ufficio presenta all’ufficio competente l’istanza per l’ottenimento di eventuali sussidi federali.
+59
+
+Nota marginale modificata dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+61
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+60
+
 2Entro un mese dalla ricezione dei sussidi federali l’Ufficio li riversa ai Comuni interessati.
+
 Nel caso di eventi naturali (art. 75)
 Art. 66
 Per la scala e le modalità di sussidiamento sono valide le disposizioni relative alla
 tenuta a giorno permanente.
 Versamento di acconti
-
 Art. 67
 La concessione di acconti per le spese di esecuzione dei lavori di tenuta a giorno è di
 competenza comunale.
 TITOLO 12
 Misurazioni secondo il diritto previgente
-Spese per l’archiviazione (art. 82)
+62
+
+Spese per l’archiviazione (art. 81)
+63
 1Le spese per l’archiviazione sono definite dall’apposito tariffario per i lavori di tenuta a
 Art. 68
 giorno del geometra revisore e sono riconosciute nell’ambito della procedura ordinaria di
-pagamento del geometra.
-2L’archiviazione delle componenti e delle basi della misurazione ufficiale secondo il diritto
-previgente avviene presso il geometra revisore, il quale è responsabile della buona conservazione
-in locali asciutti e sicuri dal fuoco.
-Assicurazione contro gli incendi e
-i danni della natura (art. 83)
+pagamento dell’ingegnere geometra revisore.
+2L’archiviazione delle componenti della misurazione ufficiale allestite secondo le vecchie
+disposizioni avviene presso l’ingegnere geometra revisore, il quale è responsabile della buona
+conservazione in locali asciutti e sicuri dal fuoco.
+Assicurazione contro gli incendi e i danni della natura
+(art. 83)
 Art. 69
 Il Comune assicura contro gli incendi e i danni della natura le componenti della
 misurazione ufficiale ancora in vigore, elaborate secondo il diritto previgente. L’Ufficio fissa la
@@ -832,7 +973,14 @@ Consultazione e diffusione (art. 91)
 1Per la consultazione e la diffusione dei dati sono applicabili per analogia le
 Art. 74
 disposizioni vigenti per le misurazioni ufficiali.
+62
+63
+
+Nota marginale modificata dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 517.
+
 2Sono escluse le mappe censuarie non aggiornate, che restano di competenza del Comune.
+
 TITOLO 13
 Disposizioni transitorie e abrogative
 Disposizioni transitorie (art. 92)
@@ -840,7 +988,6 @@ Art. 75
 L’Ufficio decide se, ed eventualmente fino a che punto, le misurazioni attuate secondo
 il diritto previgente debbano essere aggiornate conformemente al diritto vigente.
 Abrogazioni
-
 Art. 76
 Con l’entrata in vigore del presente regolamento sono abrogati:
 il Regolamento della legge sulla misurazione catastale del 9 luglio 1935;
@@ -856,11 +1003,11 @@ catastali nel Cantone Ticino del 17 dicembre 2002.
 Entrata in vigore
 Art. 77
 Il presente regolamento, unitamente all’allegato, è pubblicato nel Bollettino ufficiale
-6
+64
 delle leggi e degli atti esecutivi ed entra immediatamente in vigore.
 
 Pubblicato nel BU 2006, 414.
 
-6
+64
 
 Entrata in vigore: 13 ottobre 2006 - BU 2006, 414.
