@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "450.11"
 title: "LOI sur la protection de la nature, des monuments et des sites"
 lang: "fr"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/129429/fr"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/129446/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23025"
 format: "pdf"
 ---
 
-Adopté le 10.12.1969, entrée en vigueur le 01.01.1970 - Etat au 01.08.2014 (en vigueur)
+Adopté le 10.12.1969, entrée en vigueur le 01.01.1970 - Etat au 01.11.2014 (en vigueur)
 
 LOI
 sur la protection de la nature, des monuments et des sites
@@ -33,30 +33,18 @@ Art. 1
 But
 1
 La présente loi a pour but, dans l'intérêt de la communauté ou de la science :
-a.
-
-b.
-c.
-d.
-e.
-f.
-g.
-h.
-
-d'assurer la protection et le développement de la diversité du patrimoine naturel et paysager du Canton, en
-ménageant l'espace vital nécessaire à la flore et à la faune et en maintenant les milieux naturels
-caractéristiques ;
-de ménager l'aspect caractéristique du paysage et des localités, les sites évocateurs du passé et les beautés
+a. d'assurer la protection et le développement de la diversité du patrimoine naturel et paysager du Canton, en
+ménageant l'espace vital nécessaire à la flore et à la faune et en maintenant les milieux naturels caractéristiques ;
+b. de ménager l'aspect caractéristique du paysage et des localités, les sites évocateurs du passé et les beautés
 naturelles ;
-de protéger et conserver les monuments de la préhistoire, de l'histoire, de l'art ou de l'architecture et les
-antiquités immobilières ou mobilières situés ou trouvés dans le canton ;
-de promouvoir toutes mesures éducatives en faveur de la protection de la nature, des monuments et des sites ;
-de permettre et faciliter la recherche scientifique dans les domaines intéressés ;
-de soutenir et encourager les efforts entrepris dans le même sens par les communes, les personnes physiques ou
+c. de protéger et conserver les monuments de la préhistoire, de l'histoire, de l'art ou de l'architecture et les antiquités
+immobilières ou mobilières situés ou trouvés dans le canton ;
+d. de promouvoir toutes mesures éducatives en faveur de la protection de la nature, des monuments et des sites ;
+e. de permettre et faciliter la recherche scientifique dans les domaines intéressés ;
+f. de soutenir et encourager les efforts entrepris dans le même sens par les communes, les personnes physiques ou
 morales ;
-de favoriser l'interconnexion des biotopes ;
-de définir les zones et régions protégées.
-
+g. de favoriser l'interconnexion des biotopes ;
+h. de définir les zones et régions protégées.
 Art. 2
 Nature des restrictions à la propriété foncière
 1
@@ -78,34 +66,28 @@ Sont protégés conformément à la présente loi tous les objets, soit tous les
 meubles, qui méritent d'être sauvegardés en raison de l'intérêt général, notamment esthétique, historique, scientifique ou
 éducatif qu'ils présentent.
 2
-
 Aucune atteinte ne peut leur être portée qui en altère le caractère.
-
 Art. 4a
 Protection des biotopes 11, 14
 1
 Sont protégés les biotopes au sens des articles 18 et suivants de la loi fédérale sur la protection de la nature A.
 2
-
 Toute construction ou installation portant atteinte à un biotope doit faire l'objet d'une autorisation spéciale du Département
 de la sécurité et de l'environnement.
 2bis
-
 L'obligation de fournir une mesure de compensation ou de remplacement découlant d'une autorisation spéciale prise en
 vertu de l' alinéa 2 fait l'objet d'une mention au registre foncier sur demande du département.
-
-450.11
-
-L. protection de la nature, des monuments et des sites
-
 3
-
 Le Conseil d'Etat peut déléguer ces autorisations aux communes avec ou sans condition. La délégation ne concerne que
 les biotopes sis en zone à bâtir au sens de la loi fédérale sur l'aménagement du territoire Bqui ne sont ni dans un inventaire
 fédéral, au sens de la loi fédérale sur la protection de la nature, ni dans un inventaire cantonal au sens des articles 12 et
 suivants de la présente loi et qui n'ont pas fait l'objet d'une mesure de classement au sens des articles 20 et suivants de la
 présente loi.
+
+450.11
 4
+
+L. protection de la nature, des monuments et des sites
 
 La délégation fait l'objet d'une décision qui sera publiée dans la Feuille des avis officiels.
 
@@ -118,10 +100,10 @@ Art. 5
 Arbres 3
 1
 Sont protégés les arbres, cordons boisés, boqueteaux et haies vives:
-a. qui sont compris dans un plan de classement cantonal ou qui font l'objet d'une décision de classement au sens
-de l'article 20 de la présente loi;
-b. que désignent les communes par voie de classement ou de règlement communal, et qui doivent être maintenus
-soit en raison de leur valeur esthétique, soit en raison des fonctions biologiques qu'ils assurent.
+a. qui sont compris dans un plan de classement cantonal ou qui font l'objet d'une décision de classement au sens de
+l'article 20 de la présente loi;
+b. que désignent les communes par voie de classement ou de règlement communal, et qui doivent être maintenus soit
+en raison de leur valeur esthétique, soit en raison des fonctions biologiques qu'ils assurent.
 Art. 6
 Abattage des arbres protégés 3
 1
@@ -129,11 +111,9 @@ L'autorisation d'abattre des arbres ou arbustes protégés devra être notamment
 n'est pas satisfaisant et pour les arbres, les haies et boqueteaux lorsqu'ils empêchent une exploitation agricole rationnelle ou
 lorsque des impératifs techniques ou économiques l'imposent (création de routes, chemins, canalisation de ruisseau, etc.).
 2
-
 L'autorité communale peut exiger des plantations de compensation ou, si les circonstances ne le permettent pas, percevoir
 une contribution aux frais d'arborisation. Un règlement communal en fixe les modalités et le montant.
 3
-
 Le règlement d'application Afixe au surplus les conditions dans lesquelles les communes pourront donner l'autorisation
 d'abattage.
 Art. 7
@@ -148,13 +128,9 @@ Suivi de la biodiversité 14
 Le département réalise un suivi de la biodiversité et du paysage dans le canton permettant d'évaluer les mesures de
 préservation à prendre.
 2
-
 Les musées cantonaux de botanique, de zoologie et de géologie participent à ce suivi.
-
 3
-
 Les autorités compétentes rendent compte au département de la réalisation des mesures de compensation.
-
 Art. 8
 Abandon de matériaux et de déchets
 1
@@ -170,24 +146,17 @@ Mesures conservatoires 8
 En présence d'un danger imminent, le Département de la sécurité et de l'environnementAprend les mesures de sauvegarde
 nécessaires.
 2
-3
-
 Les municipalités sont tenues de lui signaler immédiatement de tels dangers.
-
+3
 Il peut notamment ordonner l'arrêt immédiat des travaux qui porteraient atteinte à l'objet, le cas échéant le rétablissement
 de son état antérieur.
-
-Protection de la nature, du paysage, des monuments et des sites
-
-450.11
-
 Art. 11 11, 16
 1
 
 Si aucune enquête en vue du classement de l'objet au sens des dispositions des chapitres III, section II, et V, section II,
 ci-après n'a été ouverte dans un délai de six mois dès la date des mesures conservatoires, celles-ci deviennent caduques. En
 cas de nécessité, le Département de la sécurité et de l'environnement, respectivement le département en charge des
-monuments, sites et archéologieA peut prolonger ce délai de six mois au plus.
+monuments, sites et archéologieApeut prolonger ce délai de six mois au plus.
 Art. 11bis 1
 1
 
@@ -195,8 +164,12 @@ Des agents privés peuvent être chargés de veiller à ce que le public se conf
 arrêtés d'exécution et des décisions de classement et, le cas échéant, de constater les contraventions à ces dispositions. Ils
 peuvent être dotés à cet effet de compétences de police.
 
+Protection de la nature, du paysage, des monuments et des sites
+
 Chapitre III
 SECTION I
+
+450.11
 
 Protection spéciale de la nature et des sites
 INVENTAIRE
@@ -208,19 +181,15 @@ Un inventaire Asera dressé des territoires, paysages, monuments naturels, sites
 situés dans le canton, qui, en raison de l'intérêt général, notamment scientifique, esthétique ou éducatif qu'ils présentent,
 méritent d'être sauvegardés.
 1bis
-
 Lorsque cela renforce la compréhension des objectifs de sauvegarde ou lorsque les éléments relèvent de la protection de
 la nature et des sites, des inventaires spécifiques peuvent être réalisés.
 2
-
 Dans tous les cas, la ou les communes concernées seront consultées.
-
 Art. 13
 Contenu de l'inventaire
 1
 L'inventaire comprend:
-a. la description de l'objet inscrit, le cas échéant de ses abords, de l'intérêt qu'il présente et des dangers qui le
-menacent;
+a. la description de l'objet inscrit, le cas échéant de ses abords, de l'intérêt qu'il présente et des dangers qui le menacent;
 b. le cas échéant, des photographies récentes;
 c. les mesures de protection déjà prises;
 d. la protection à assurer;
@@ -244,11 +213,9 @@ Art. 17
 Effet de l'inventaire 8, 16
 1
 Le Département de la sécurité et de l'environnement, respectivement le département en charge des monuments, sites et
-archéologieA peut, soit autoriser les travaux annoncés, soit ouvrir une enquête en vue de classement.
+archéologieApeut, soit autoriser les travaux annoncés, soit ouvrir une enquête en vue de classement.
 2
-
 Aucune atteinte ne peut être portée à l'objet durant l'enquête.
-
 Art. 18
 1
 
@@ -260,10 +227,6 @@ Inventaires fédéraux
 Les dispositions de la loi fédérale sur la protection de la nature et du paysage Arégissant les inventaires fédéraux sont
 réservées.
 
-450.11
-
-L. protection de la nature, des monuments et des sites
-
 SECTION II
 
 CLASSEMENT
@@ -274,9 +237,7 @@ Décision de classement
 Pour assurer la protection d'un objet digne d'intérêt au sens de l'article 4 de la présente loi, il peut être procédé à son
 classement, par voie de décision, assorti au besoin d'un plan de classement.
 2
-
 Dans tous les cas, la ou les communes concernées seront consultées.
-
 Art. 21
 Contenu de la décision de classement
 1
@@ -293,6 +254,11 @@ Effet du classement 8, 16
 1
 Aucune atteinte ne peut être portée à un objet classé sans autorisation préalable Département de la sécurité et de
 l'environnement, respectivement le département en charge des monuments, sites et archéologieA.
+
+450.11
+
+L. protection de la nature, des monuments et des sites
+
 Art. 24
 Procédure d'enquête publique 7, 9, 10, 11
 1
@@ -309,23 +275,16 @@ Procédure de décision 7, 9, 10, 13
 1
 Le Département de la sécurité et de l'environnement rend la décision de classement et la publie.
 2
-
 Il informe par avis recommandé les propriétaires, les opposants et les communes de sa décision.
-
 3
-
 Pour le surplus, la loi sur la procédure administrative Aest applicable à la décision.
-
 4
-
 …
-
 Art. 27
 Classement 10
 1
 La décision de classement a une durée illimitée.
 2
-
 Il ne peut être modifié ou abrogé que pour des motifs impérieux d'intérêt public ou si l'objet qu'il protège ne présente plus
 d'intérêt du point de vue de la présente loi. Le préavis de la Commission pour la protection de la nature, respectivement la
 Commission des monuments historiques est nécessaire.
@@ -345,37 +304,26 @@ Obligations du propriétaire 8, 13, 16
 Sous réserve des dispositions découlant des articles 32 à 34 ci-après, l'entretien d'un objet classé incombe à son
 propriétaire.
 2
-
 Si besoin est, Département de la sécurité et de l'environnement, respectivement le département en charge des monuments,
-sites et archéologieA lui fixe un délai convenable pour effectuer les travaux d'entretien nécessaires.
+sites et archéologieAlui fixe un délai convenable pour effectuer les travaux d'entretien nécessaires.
 3
-
 …
-
 Art. 30 8, 13, 16
 1
 
 Lorsque le propriétaire d'un objet classé lui a porté atteinte sans autorisation, il est tenu de le rétablir dans son état
 antérieur. Le Département de la sécurité et de l'environnement, respectivement le département en charge des monuments,
-sites et archéologieA lui fixe un délai convenable à cet effet.
-
-Protection de la nature, du paysage, des monuments et des sites
-
-450.11
-
+sites et archéologieAlui fixe un délai convenable à cet effet.
 2
-
 …
-
 Art. 31 8, 15, 16
 1
 
 S'agissant d'un immeuble, les frais engagés par l'Etat en application des articles 29, alinéa 3 et 30, alinéa 2, ci-dessus sont
 garantis par une hypothèque légale, conformément au code de droit privé judiciaire vaudois A.
 2
-
 L'hypothèque d'un montant supérieur à mille francs est inscrite au Registre foncier sur la réquisition Département de la
-sécurité et de l'environnement, respectivement le département en charge des monuments, sites et archéologieA indiquant le
+sécurité et de l'environnement, respectivement le département en charge des monuments, sites et archéologieAindiquant le
 nom du débiteur, les immeubles grevés et la durée de la garantie. La réquisition est accompagnée d'une copie de l'avis de
 perception certifiée conforme à l'original, ainsi que, le cas échéant, des décisions prises par l'autorité de recours.
 Art. 32
@@ -393,13 +341,16 @@ Délégation de compétence
 L'Etat peut confier l'entretien d'objets classés aux communes, à des personnes physiques ou morales poursuivant les buts
 définis à l'article premier.
 2
-
 Il peut accorder des subventions pour couvrir les frais découlant de cette tâche.
-
 Art. 35
 Participation de l'Etat
 1
 Le règlement d'application Afixe les conditions de la participation de l'Etat dans les cas prévus aux articles 33 et 34.
+
+Protection de la nature, du paysage, des monuments et des sites
+
+450.11
+
 Art. 36
 Dispositions spéciales
 1
@@ -421,7 +372,6 @@ Ce fonds est alimenté:
 a. par un crédit annuel prévu au budget de l'Etat;
 b. par des libéralités et autres prestations.
 2
-
 Il est géré par le Département de la sécurité et de l'environnementA.
 
 SECTION V
@@ -436,11 +386,15 @@ Art. 40 4
 
 …
 
+Art. 41
+
 4
 
 …
 
-Art. 42 4
+Art. 42
+
+4
 
 …
 
@@ -448,33 +402,24 @@ Art. 43 4
 
 …
 
-Art. 41
-
 Art. 44
 Acquisitions par l'Etat 9
 1
 L'Etat peut procéder par voie contractuelle ou par voie d'expropriation pour créer ou étendre des réserves naturelles ou
 pour sauvegarder des sites.
 2
-
 La loi cantonale sur l'expropriation Aest applicable.
-
 Art. 45
 Droit de préemption
 1
 L'Etat a un droit de préemption légal sur les fonds et immeubles classés au sens des articles 20 et suivants de la présente
 loi.
-
-450.11
 2
-
-L. protection de la nature, des monuments et des sites
-
 Ce droit doit s'exercer dans un délai de trois mois.
 
-SITES PARTICULIERS 14
-
 SECTION VI
+
+SITES PARTICULIERS 14
 
 Art. 45a
 Lavaux 14
@@ -485,22 +430,14 @@ La Venoge 14
 1
 Les cours, les rives et les abords de la Venoge sont protégés.
 2
-
 Cette protection est assurée par un Plan d'affectation cantonal (PAC) qui en précise l'étendue.
-
 3
-
 Le Plan d'affectation cantonal et les dispositions accessoires ont notamment pour objectifs :
-a.
-b.
-c.
-d.
-
-d'assurer l'assainissement des eaux ;
-de maintenir et de restaurer les milieux naturels favorables à la flore et à la faune, notamment la végétation
+a. d'assurer l'assainissement des eaux ;
+b. de maintenir et de restaurer les milieux naturels favorables à la flore et à la faune, notamment la végétation
 riveraine ;
-de classer les milieux naturels les plus intéressants ;
-d'interdire toute construction, équipement, installation ou intervention dont la réalisation irait à l'encontre des
+c. de classer les milieux naturels les plus intéressants ;
+d. d'interdire toute construction, équipement, installation ou intervention dont la réalisation irait à l'encontre des
 objectifs ci-dessus.
 
 Chapitre IV
@@ -514,22 +451,21 @@ Sont protégés conformément à la présente loi tous les monuments de la préh
 et les antiquités immobilières et mobilières, trouvés dans le canton, qui présentent un intérêt archéologique, historique,
 artistique, scientifique ou éducatif.
 2
-
 Sont également protégés les terrains contenant ces objets et leurs abords.
-
 3
-
 Aucune atteinte ne peut leur être portée qui en altère le caractère.
+
+450.11
+
+L. protection de la nature, des monuments et des sites
 
 Art. 47
 Mesures conservatoires16
 1
-Lorsqu'un danger imminent menace un tel objet, le département en charge des monuments, sites et archéologieA prend les
+Lorsqu'un danger imminent menace un tel objet, le département en charge des monuments, sites et archéologieAprend les
 mesures nécessaires à sa sauvegarde.
 2
-
 L'article 10, alinéas 2 et 3, est applicable.
-
 Art. 48
 1
 
@@ -549,13 +485,10 @@ Un inventaire sera dressé de tous les monuments de la préhistoire, de l'histoi
 immobilières et mobilières A, situés dans le canton, qui méritent d'être conservés en raison de l'intérêt archéologique,
 historique, artistique, scientifique ou éducatif qu'ils présentent.
 1bis
-
 Lorsque cela renforce la compréhension des objectifs de sauvegarde ou lorsque les éléments relèvent de la protection
 des monuments historiques et des antiquités, des inventaires spécifiques peuvent être réalisés.
 2
-
 Dans tous les cas, la ou les communes concernées seront consultées.
-
 Art. 50
 Contenu de l'inventaire
 1
@@ -565,11 +498,6 @@ menacent;
 b. le cas échéant des photographies et un relevé;
 c. les mesures de protection déjà prises;
 d. les mesures de conservation ou de restauration nécessaires.
-
-Protection de la nature, du paysage, des monuments et des sites
-
-450.11
-
 Art. 51
 Renvoi 11
 1
@@ -585,9 +513,7 @@ Classement
 Pour assurer la protection d'un monument historique ou d'une antiquité au sens de l'article 46 de la présente loi, il peut être
 procédé à son classement par voie de décision assorti au besoin d'un plan de classement.
 2
-
 Dans tous les cas, la ou les communes concernées seront consultées.
-
 Art. 53
 Contenu du classement
 1
@@ -610,9 +536,7 @@ Dispositions générales 11, 13
 Sous réserve des dispositions de l'article 56 ci-après, les monuments historiques et les antiquités classés doivent être
 entretenus par leur propriétaire.
 2
-
 Les articles 29, alinéa 2, 30 et 31 sont au surplus applicables, sous réserve de l'autorité compétente.
-
 Art. 56
 Participation financière de l'Etat
 1
@@ -621,17 +545,20 @@ antiquités classés.
 Art. 57 16
 1
 
-Le département en charge des monuments, sites et archéologieA peut réduire ou supprimer les subsides alloués pour des
+Le département en charge des monuments, sites et archéologieApeut réduire ou supprimer les subsides alloués pour des
 fouilles ou des restaurations lorsque les travaux ont été exécutés de manière non conforme aux conditions prescrites.
+
+Protection de la nature, du paysage, des monuments et des sites
+
+450.11
+
 Art. 58
 Délégation de compétence
 1
 L'Etat peut confier l'entretien et la restauration d'objets protégés aux communes, à des personnes physiques ou morales
 poursuivant les buts définis à l'article premier.
 2
-
 Il peut accorder des subventions pour couvrir tout ou partie des frais découlant de cette tâche.
-
 Art. 59
 Dispositions spéciales
 1
@@ -653,7 +580,6 @@ Ce fonds est alimenté par:
 a. un crédit annuel prévu au budget de l'Etat;
 b. des libéralités et autres prestations.
 2
-
 Il est géré par le département en charge des monuments, sites et archéologieA.
 
 SECTION V
@@ -664,11 +590,7 @@ Art. 62
 Mention du classement au registre foncier
 1
 Le classement d'un immeuble est mentionné au registre foncier conformément à l'article 962 CCS A.
-
-450.11
 Art. 63 4
-
-L. protection de la nature, des monuments et des sites
 
 …
 
@@ -678,27 +600,21 @@ Acquisitions par l'Etat 9
 L'Etat peut procéder par voie contractuelle ou par voie d'expropriation à l'acquisition d'un monument historique ou d'une
 antiquité.
 2
-
 La loi cantonale sur l'expropriation Aest applicable.
-
 Art. 65
 Droit de préemption
 1
 L'Etat a un droit de préemption légal sur les monuments historiques et antiquités classés.
 2
-
 En cas de mise en gage d'un objet mobilier, l'Etat a le droit de se substituer aux créanciers gagistes aux conditions de la
 mise en gage.
 3
-
 Ce droit doit s'exercer dans un délai de trois mois.
-
 Art. 66
 Objets mobiliers16
 1
 Les objets mobiliers classés appartenant à l'Etat ou à une commune sont inaliénables.
 2
-
 Lorsque le propriétaire d'un objet classé l'aliène ou le met en gage, il doit en informer immédiatement le département en
 charge des monuments, sites et archéologieA.
 
@@ -709,13 +625,13 @@ Trouvailles et fouilles
 Art. 67
 Régions archéologiques16
 1
-Le département en charge des monuments, sites et archéologieA détermine les régions archéologiques dans lesquelles tous
+Le département en charge des monuments, sites et archéologieAdétermine les régions archéologiques dans lesquelles tous
 travaux dans le sol ou sous les eaux doivent faire l'objet d'une autorisation.
 Art. 68
 Signalement des trouvailles 8, 16
 1
 La découverte de toute construction ancienne ou de tout objet archéologique doit être immédiatement signalée au
-département en charge des monuments, sites et archéologieA et la découverte de toute curiosité naturelle au sens de
+département en charge des monuments, sites et archéologieAet la découverte de toute curiosité naturelle au sens de
 l'article 724 CCSBau Département de la sécurité et de l'environnementC.
 Art. 69
 Suspension des travaux 8
@@ -727,13 +643,15 @@ Remise des trouvailles 8
 Si des objets anciens ou des curiosités naturelles ont été extraits de leur emplacement, ils sont immédiatement remis au
 poste de gendarmerie le plus proche, qui en avise le département concerné.
 2
-
 Celui-ci en dispose conformément à l'article 71 ci-après.
-
 Art. 71
 1
 
 En règle générale, les trouvailles sont déposées dans les musées cantonaux ou musées locaux officiels appropriés.
+
+450.11
+
+L. protection de la nature, des monuments et des sites
 
 Art. 72
 Fouilles archéologiques16
@@ -746,7 +664,6 @@ Art. 73
 Le propriétaire d'un fonds dans lequel se trouvent des curiosités naturelles ou des antiquités offrant un intérêt scientifique
 est tenu de permettre les fouilles nécessaires.
 2
-
 De telles fouilles peuvent donner droit à une indemnité au sens de l'article 724, al. 2 CCS A.
 
 Chapitre VII
@@ -758,18 +675,12 @@ Art. 74
 
 Les musées cantonaux sont en principe dépositaires des trouvailles de la préhistoire, de l'histoire, de l'art et de
 l'architecture trouvés dans le canton, sous réserve des articles 75 et 76 ci-après.
-
-Protection de la nature, du paysage, des monuments et des sites
-
-450.11
-
 Art. 75
 Reconnaissance comme musée officiel
 1
 Le Conseil d'Etat peut, sur proposition de la Commission des monuments historiques, reconnaître comme musée officiel
 un musée local d'archéologie et d'histoire.
 2
-
 Cette décision délimite le territoire dans lequel les trouvailles d'une ou de plusieurs époques seront attribuées à ce musée,
 lorsqu'il est lié à un site important et confié à un conservateur qualifié.
 Art. 76
@@ -794,21 +705,14 @@ Compétences spéciales 2, 6, 8, 9, 14
 1
 Indépendamment des autres compétences qui peuvent lui être attribuées par la présente loi ou ses règlements
 d'application, le Conseil d'Etat :
-1.
-2.
-3.
-4.
-5.
-6.
-
-arrête les règlements d'application de la présente loi ;
-approuve les inventaires ;
-rend les arrêtés conférant ou retirant le caractère officiel aux musées locaux ;
-tranche les conflits de compétence que pourrait soulever l'application de la présente loi et de ses règlements
+1. arrête les règlements d'application de la présente loi ;
+2. approuve les inventaires ;
+3. rend les arrêtés conférant ou retirant le caractère officiel aux musées locaux ;
+4. tranche les conflits de compétence que pourrait soulever l'application de la présente loi et de ses règlements
 d'application ;
-prend toutes mesures utiles pour assurer la collaboration avec les autorités des autres cantons en matière de
+5. prend toutes mesures utiles pour assurer la collaboration avec les autorités des autres cantons en matière de
 protection de la nature, des monuments et des sites ;
-statue sur les demandes de subventions supérieures à Fr. 200'000.-.
+6. statue sur les demandes de subventions supérieures à Fr. 200'000.-.
 
 SECTION II
 
@@ -819,7 +723,6 @@ Composition 3, 8, 10
 1
 La Commission pour la protection de la nature est composée de onze à treize membres, nommés par le Conseil d'Etat.
 2
-
 Présidée par le chef du Département de la sécurité et de l'environnementA, elle comprend notamment le chef du Service
 des forêts, de la faune et de la natureB, le chef du Service de l'aménagement du territoireC, le chef du Service des
 améliorations foncièresD, le chef du Service des eaux, sols et assainissementE, ainsi que quatre membres au moins
@@ -829,28 +732,23 @@ Compétences
 1
 La commission a un caractère consultatif.
 2
-
 Elle peut proposer toutes mesures propres à concourir aux buts de la présente loi.
-
 3
-
 Elle peut déléguer ses pouvoirs à des sous-commissions permanentes ou occasionnelles.
-
 Art. 81 8, 11
 1
 
 Elle donne son préavis, en matière de protection de la nature et des sites, notamment :
-1.
-2.
-3.
-4.
-5.
 
-sur l'inscription d'un objet à l'inventaire ;
-sur les décisions de classement et sur leurs modifications ;
-sur des projets de travaux affectant des objets protégés (art. 10, 17, 23) ;
-sur les achats ou expropriations envisagés ;
-...
+Protection de la nature, du paysage, des monuments et des sites
+
+450.11
+
+1. sur l'inscription d'un objet à l'inventaire ;
+2. sur les décisions de classement et sur leurs modifications ;
+3. sur des projets de travaux affectant des objets protégés (art. 10, 17, 23) ;
+4. sur les achats ou expropriations envisagés ;
+5. ...
 
 SECTION III
 
@@ -860,38 +758,33 @@ Art. 82
 Composition 10, 16
 1
 La Commission des monuments historiques est composée de onze à treize membres, nommés par le Conseil d'Etat.
-
-450.11
-
-L. protection de la nature, des monuments et des sites
-
 2
-
-Présidée par le chef du département en charge des monuments, sites et archéologieA, elle comprend notamment le chef du
-Département des institutions et relations extérieuresB, le chef du Service des affaires culturelles, l'architecte de l'Etat,
-l'archéologue cantonal, le conservateur cantonal des monuments historiques et le directeur du Musée cantonal d'archéologie
-et d'histoire.
+Elle comprend notamment le conservateur cantonal des monuments et sites, l'archéologue cantonal, l'architecte cantonal,
+des professionnels actifs dans le domaine de l'architecture, de l'archéologie, de l'histoire régionale et de la formation
+académique de ces disciplines, ainsi que deux membres au moins d'associations privées poursuivant les buts définis par la
+présente loi.
+3
+Un représentant du département en charge du patrimoine culturel mobilier et immatérielAparticipe aux travaux lorsque
+ceux-ci portent sur un bien culturel immobilier lié à un élément du patrimoine culturel mobilier ou immatériel.
 Art. 83
 Compétences
 1
 La commission a un caractère consultatif.
 2
-
 Elle peut proposer toutes mesures propres à concourir aux buts de la présente loi.
-
 3
-
 Elle peut déléguer ses pouvoirs à des sous-commissions permanentes ou occasionnelles.
-
-Art. 84 11
+Art. 84 11, 16
 1
 
-Elle donne son préavis notamment:
-1. sur l'inscription à l'inventaire des monuments historiques et des antiquités;
-2. sur les décisions de classement et de déclassement des monuments historiques et antiquités;
-3. sur les achats ou expropriations envisagés;
-4. sur les projets de travaux affectant des monuments historiques ou des sites archéologiques (art. 47, 54, 58);
-5. sur la reconnaissance du caractère officiel des musées locaux et sur le retrait de cette reconnaissance.
+Elle donne son préavis notamment :
+1. sur l'inscription à l'inventaire des monuments historiques, des sites bâtis et archéologiques ;
+2. sur les décisions de classement et de déclassement des monuments historiques, des sites bâtis et archéologiques ;
+3. sur les achats ou expropriations envisagés ;
+4. sur les projets de travaux affectant des monuments historiques, des sites bâtis et archéologiques (art. 47, 54, 58) ;
+5. ...
+6. sur tout autre point relevant de la protection, de la conservation et de la mise en valeur des monuments historiques,
+des sites bâtis et archéologiques du canton.
 
 SECTION IV
 
@@ -908,48 +801,38 @@ Art. 86
 La commission pour la protection de la nature et la commission des monuments historiques peuvent désigner dans les
 diverses régions du canton des correspondants ayant mission d'informateurs.
 
-DÉPARTEMENTS 8
-
 SECTION V
+
+DÉPARTEMENTS 8
 
 Art. 87
 Compétences 2, 8, 10, 14, 16
 1
 L'exécution de la présente loi relève du Département :
-a.
-b.
+a. en charge des monuments, sites et archéologieA ;
+b. de la sécurité et de l'environnement.
 2
-
-en charge des monuments, sites et archéologieA ;
-de la sécurité et de l'environnement.
-
 Les compétences spéciales attribuées au Département des institutions et des relations extérieuresBsont réservées.
-
 3
-
 Le département concerné prend à cet effet toutes mesures propres à favoriser la protection de la nature, des monuments et
 des sites.
 4
-
 Le département concerné peut confier à des spécialistes, notamment à l'archéologue cantonal, au conservateur cantonal
 des monuments historiques et au conservateur de la nature, certaines des tâches qui lui incombent.
 5
-
 Le département concerné statue sur les demandes de subventions jusqu'à 200'000 francs.
-
 Art. 88
 Compétences
 1
 Le Département des institutions et des relations extérieuresAest compétent dans les cas suivants :
-1.
-2.
-3.
-4.
+1. il reçoit les avis relatifs aux trouvailles, dans les cas prévus aux articles 68 et 70 ;
+2. il attribue les trouvailles aux collections appropriées ;
+3. il surveille les musées locaux officiels ;
+4. il gère les archives relatives aux monuments historiques et antiquités.
 
-il reçoit les avis relatifs aux trouvailles, dans les cas prévus aux articles 68 et 70 ;
-il attribue les trouvailles aux collections appropriées ;
-il surveille les musées locaux officiels ;
-il gère les archives relatives aux monuments historiques et antiquités.
+450.11
+
+L. protection de la nature, des monuments et des sites
 
 SECTION VI 8
 
@@ -959,9 +842,7 @@ Chapitre IX
 
 Voies de recours
 
-Art. 89
-
-6
+Art. 89 6
 
 …
 
@@ -971,12 +852,7 @@ Droit de recours
 Outre les propriétaires touchés, les communes, de même que les associations d'importance cantonale, qui, aux termes de
 leurs statuts, se vouent à la protection de la nature, des monuments et des sites, ont qualité pour recourir contre les décisions
 prises en application de la présente loi et susceptibles de recours.
-
-Protection de la nature, du paysage, des monuments et des sites
-
 Art. 91 6
-
-450.11
 
 …
 
@@ -1016,13 +892,9 @@ Art. 96
 Sont et demeurent classés en vertu de la présente loi, les monuments historiques, antiquités, sites ou curiosités naturelles
 classés en vertu de la loi du 4 juin 1951 sur la conservation des antiquités et des monuments historiques A.
 2
-
 Sont et demeurent reconnus les musées locaux reconnus en vertu de l'article 26 de ladite loi.
-
 3
-
 Les régions archéologiques déterminées en application de ladite loi subsistent également.
-
 Art. 97
 1
 
@@ -1036,36 +908,32 @@ classement ou de règlement les arbres, cordons boisés, boqueteaux et haies viv
 règlement seront soumis à l'approbation du chef de département concerné. A défaut de mise sur pied d'un tel plan ou
 règlement dans les délais, le département concerné déterminera lui-même les objets qui doivent être maintenus.
 2
-
 Jusqu'au moment où une commune a fait approuver un plan ou un règlement, les dispositions suivantes sont applicables:
-– Seront protégés et ne peuvent être abattus qu'aux conditions posées par l'article 6 de la présente loi, les arbres
-dont le diamètre est supérieur à 30 cm, les cordons boisés, les boqueteaux non soumis au régime forestier et les
-haies vives. Les arbres faisant partie des vergers sont exclus de cette protection.
-
+– Seront protégés et ne peuvent être abattus qu'aux conditions posées par l'article 6 de la présente loi, les arbres dont le
+diamètre est supérieur à 30 cm, les cordons boisés, les boqueteaux non soumis au régime forestier et les haies vives.
+Les arbres faisant partie des vergers sont exclus de cette protection.
 Art. 99 5
 1
 
 La présente loi est applicable aux plantations ne respectant pas la limite au fonds voisin, sauf disposition contraire du code
 rural et foncier A.
 2
-
 Les plantations ne respectant pas les distances prescrites par la législation sur les routes Balors qu'elles sont classées ou
 protégées peuvent néanmoins être écimées, le cas échéant abattues, outre les cas prévus par la présente loi, si elles
 présentent un danger pour la circulation.
+
+Protection de la nature, du paysage, des monuments et des sites
+
+450.11
+
 3
 
 De même, les plantations classées ou protégées peuvent néanmoins être écimées, le cas échéant abattues, outre les cas
 prévus par la présente loi, si elles compromettent la stabilité des rives et des coteaux bordant un cours d'eau dépendant du
 domaine public, au sens de la législation sur la police des eaux C.
 4
-
 Seules les autorités désignées par ces législations spéciales sont compétentes pour statuer sur l'écimage ou l'abattage de la
 plantation classée ou protégée, le code rural et foncier demeurant réservé.
-
-450.11
-
-L. protection de la nature, des monuments et des sites
-
 Art. 100
 1
 
@@ -1084,7 +952,7 @@ sont déjà prononcés au moment de l'entrée en vigueur de la présente loi.
 Entrée en vigueur : 01.01.1970.
 
 en vigueur
-Etat au 01.08.2014
+Etat au 01.11.2014
 
 Tableau des modifications ( LPNMS )
 
@@ -1107,18 +975,10 @@ EMPL :
 450.11-01
 
 modif. en
-
-(RA/FAO 1971 275)
-
-ev le 01.01.1970
-
-(RA/FAO 1969 327)
-
-ev le 08.10.1971
-
-(RA/FAO 1971 275)
-
 bloc le 21.09.1971
+
+(RA/FAO 1971 275)
+
 EMPL :
 08.09.1971 pm 947
 
@@ -1141,8 +1001,17 @@ Alinéa(s)
 450.11-02
 
 modif. en
+bloc le 23.02.1972
 
 (RA/FAO 1972 72)
+
+ev le 01.01.1970
+
+(RA/FAO 1969 327)
+
+ev le 08.10.1971
+
+(RA/FAO 1971 275)
 
 historique
 
@@ -1150,7 +1019,6 @@ ev le 01.04.1972
 
 (RA/FAO 1972 72)
 
-bloc le 23.02.1972
 EMPL :
 1er débat :
 15.02.1972 pm 954, 960, 969 15.02.1972 pm 977
@@ -1177,19 +1045,15 @@ Modification
 
 historique
 
-450.11-03
-
 En vigueur le
 
+450.11-03
+
 modif. en
-
-(RA/FAO 1973 25)
-
-ev le 09.03.1973
-
-(RA/FAO 1973 25)
-
 bloc le 28.02.1973
+
+(RA/FAO 1973 25)
+
 EMPL :
 26.02.1973 pm 934
 
@@ -1238,14 +1102,10 @@ historique
 450.11-04
 
 modif. en
-
-(RA/FAO 1974 241)
-
-ev le 01.01.1975
-
-(RA/FAO 1974 241)
-
 bloc le 25.11.1974
+
+(RA/FAO 1974 241)
+
 EMPL :
 19.11.1974 pm 196, 263
 
@@ -1255,11 +1115,21 @@ EMPL :
 2ème débat :
 25.11.1974 pm 313, 315
 
+ev le 09.03.1973
+
+ev le 01.01.1975
+
+(RA/FAO 1973 25)
+
+(RA/FAO 1974 241)
+
 Abrogés par la loi du 25.11.1974 sur l'expropriation
 Art.
 40
 
 Alinéa(s)
+
+En vigueur le
 
 Etat
 Abrogation
@@ -1292,13 +1162,11 @@ historique
 
 450.11-05
 
-En vigueur le
-
 modif. en
+bloc le 25.11.1987
 
 (RA/FAO 1987 479)
 
-bloc le 25.11.1987
 EMPL :
 16.11.1987 pm 417
 
@@ -1309,10 +1177,12 @@ EMPL :
 25.11.1987 am 785
 
 Art.
+99
 
 En vigueur le
 
 Etat
+Modification
 
 Alinéa(s)
 
@@ -1320,23 +1190,19 @@ ev le 01.05.1988
 
 (RA/FAO 1987 479)
 
-99
-
-Modification
+historique
 
 450.11-06
 
 modif. en
+bloc le 18.12.1989
 
 (RA/FAO 1989 657)
-
-historique
 
 ev le 01.07.1991
 
 (RA/FAO 1991 162)
 
-bloc le 18.12.1989
 EMPL :
 1er débat :
 21.11.1989 am 514, 629, 803 22.11.1989 am 824
@@ -1373,6 +1239,7 @@ Alinéa(s)
 En vigueur le
 
 modif. en
+bloc le 09.02.1994
 
 (RA/FAO 1994 42)
 
@@ -1380,13 +1247,14 @@ ev le 09.02.1994
 
 (RA/FAO 1994 42)
 
-bloc le 09.02.1994
 Il s'agit d'une modiﬁcation a titre transitoire et provisoire eﬀectuée par arrêté qui a pour but de rendre la procédure de requête conforme aux exigences
 de l'art.6 paragraphe 1 CEDH
 Art.
 24
 
 Alinéa(s)
+
+En vigueur le
 
 Etat
 Modification
@@ -1413,17 +1281,11 @@ historique
 
 450.11-08
 
-En vigueur le
-
 modif. en
-
-(RA/FAO 1995 205)
-
-ev le 29.08.1995
-
-(RA/FAO 1995 205)
-
 bloc le 19.06.1995
+
+(RA/FAO 1995 205)
+
 EMPL :
 13.06.1995 am 735
 
@@ -1459,6 +1321,10 @@ Abrogation
 1
 
 23
+
+ev le 29.08.1995
+
+(RA/FAO 1995 205)
 
 historique
 Suite a l'abrogation de la
@@ -1581,6 +1447,9 @@ historique
 450.11-09
 
 modif. en
+bloc le 20.02.1996
+
+(RA/FAO 1996 26)
 
 EMPL :
 06.11.1995 pm 2542
@@ -1599,23 +1468,19 @@ En vigueur le
 Etat
 Modification
 
-(RA/FAO 1996 26)
-
-ev le 30.04.1996
-
-(RA/FAO 1996 26)
-
-bloc le 20.02.1996
-
-Alinéa(s)
-
 historique
-
-25
 
 Abrogation
 
 historique
+
+Alinéa(s)
+
+25
+
+ev le 30.04.1996
+
+(RA/FAO 1996 26)
 
 26
 
@@ -1638,6 +1503,7 @@ Modification
 historique
 
 28
+
 44
 
 2
@@ -1665,16 +1531,12 @@ historique
 450.11-10
 
 modif. en
+bloc le 19.03.2002
 
 (RA/FAO 2002 128)
 
 ev le 07.06.2002
-3ème débat :
-19.03.2002 pm 9461, 9462
 
-(RA/FAO 2002 128)
-
-bloc le 19.03.2002
 EMPL :
 11.02.2002 pm 8770
 
@@ -1683,6 +1545,9 @@ EMPL :
 
 2ème débat :
 19.03.2002 pm 9460, 9461
+
+3ème débat :
+19.03.2002 pm 9461, 9462
 
 Art.
 24
@@ -1701,6 +1566,9 @@ historique
 Alinéa(s)
 
 26
+
+(RA/FAO 2002 128)
+
 27
 
 2
@@ -1736,14 +1604,10 @@ historique
 450.11-11
 
 modif. en
-
-(RA/FAO 2003 101)
-
-ev le 01.01.2004
-
-(RA/FAO 2003 101)
-
 bloc le 11.02.2003
+
+(RA/FAO 2003 101)
+
 EMPL :
 04.02.2003 pm 6535
 
@@ -1795,6 +1659,10 @@ historique
 
 Alinéa(s)
 
+ev le 01.01.2004
+
+(RA/FAO 2003 101)
+
 55
 
 2
@@ -1822,16 +1690,12 @@ historique
 450.11-12
 
 modif. en
+bloc le 03.05.2005
 
 (RA/FAO 24.05.2005)
 
 ev le 01.07.2005
-3ème débat :
-03.05.2005 pm 88
 
-(RA/FAO 08.07.2005)
-
-bloc le 03.05.2005
 EMPL :
 19.04.2005 pm 9071
 
@@ -1841,6 +1705,9 @@ EMPL :
 
 2ème débat :
 03.05.2005 pm 75
+
+3ème débat :
+03.05.2005 pm 88
 
 Art.
 98
@@ -1856,17 +1723,19 @@ Alinéa(s)
 450.11-13
 
 modif. en
+bloc le 28.10.2008
 
 (RA/FAO 11.11.2008)
+
+(RA/FAO 08.07.2005)
 
 historique
 
 ev le 01.01.2009
 
 (RA/FAO 30.12.2008)
-
-bloc le 28.10.2008
 Actes liés
+
 Art.
 26
 
@@ -1915,14 +1784,13 @@ historique
 En vigueur le
 
 modif. en
+bloc le 17.12.2008
 
 (RA/FAO 30.12.2008)
 
 ev le 01.03.2009
 
 (RA/FAO 27.02.2009)
-
-bloc le 17.12.2008
 Actes liés
 
 Art.
@@ -1930,6 +1798,7 @@ C3, S6
 
 Alinéa(s)
 
+1
 1
 
 En vigueur le
@@ -1944,8 +1813,6 @@ historique
 Modification
 
 historique
-
-1
 
 1 g-h
 
@@ -2021,15 +1888,15 @@ historique
 450.11-15
 
 modif. en
+bloc le 16.12.2009
 
 (RA/FAO 26.01.2010)
 
 ev le 01.01.2011
 
 (RA/FAO 01.01.2011)
-
-bloc le 16.12.2009
 Actes liés
+
 Art.
 31
 
@@ -2047,30 +1914,23 @@ modif. diff. le 08.04.2014 (RA/FAO 25.04.2014)
 
 historique
 
-ev le 01.08.2014
+ev le 01.11.2014
 
 (RA/FAO 11.07.2014)
 Actes liés
 
-Pour l'instant seul l'article 2 (dénomination des autorités compétentes) entre en vigueur au 01.08.2014. L'entrée en vigueur du reste de la loi sera ﬁxée
-ultérieurement.
+L'article 2 (dénomination des autorités compétentes) entre en vigueur au 1er août 2014. La modiﬁcation des articles 82 et 84 prévue par l'article
+premier entre en vigueur le 1er novembre 2014. L'entrée en vigueur du reste de la loi sera fixée ultérieurement.
 Art.
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
-historique
-
-Inconnue
-
-historique
-
 11
 
+Alinéa(s)
 1
 
+En vigueur le
+01.08.2014
+
+Etat
 Modification
 
 historique
@@ -2078,6 +1938,8 @@ historique
 16
 
 1
+
+01.08.2014
 
 Modification
 
@@ -2087,6 +1949,8 @@ historique
 
 1
 
+01.08.2014
+
 Modification
 
 historique
@@ -2094,6 +1958,8 @@ historique
 23
 
 1
+
+01.08.2014
 
 Modification
 
@@ -2103,6 +1969,8 @@ historique
 
 1
 
+01.08.2014
+
 Modification
 
 historique
@@ -2110,6 +1978,8 @@ historique
 30
 
 1
+
+01.08.2014
 
 Modification
 
@@ -2119,6 +1989,8 @@ historique
 
 2
 
+01.08.2014
+
 Modification
 
 historique
@@ -2126,6 +1998,8 @@ historique
 47
 
 1
+
+01.08.2014
 
 Modification
 
@@ -2135,6 +2009,8 @@ historique
 
 1
 
+01.08.2014
+
 Modification
 
 historique
@@ -2142,6 +2018,8 @@ historique
 61
 
 2
+
+01.08.2014
 
 Modification
 
@@ -2151,6 +2029,8 @@ historique
 
 2
 
+01.08.2014
+
 Modification
 
 historique
@@ -2158,6 +2038,8 @@ historique
 67
 
 1
+
+01.08.2014
 
 Modification
 
@@ -2167,6 +2049,8 @@ historique
 
 1
 
+01.08.2014
+
 Modification
 
 historique
@@ -2174,6 +2058,18 @@ historique
 72
 
 1
+
+01.08.2014
+
+Modification
+
+historique
+
+82
+
+2
+
+01.08.2014
 
 Modification
 
@@ -2187,6 +2083,38 @@ Modification
 
 historique
 
+82
+
+3
+
+Introduction
+
+historique
+
+84
+
+1 ch.1,2,4
+
+Modification
+
+historique
+
+84
+
+1 ch.5
+
+Abrogation
+
+historique
+
+84
+
+1 ch.6
+
+Introduction
+
+historique
+
 87
 
 1
@@ -2194,6 +2122,8 @@ historique
 Modification
 
 historique
+
+01.08.2014
 
 450.11
 
@@ -2329,10 +2259,7 @@ Comm. D : Actuellement Service des opérations foncières
 Comm. E : Actuellement Direction générale de l'environnement
 
 Art. 82 lien vers article
-Comm. A : Actuellement Département des finances et des relations extérieures
-Comm. B : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature, des
-monuments et des sites (R 2002 128). Actuellement Département des ﬁnances et des relations
-extérieures.
+Comm. A : Département de la formation, de la jeunesse, et de la culture
 
 Art. 87 lien vers article
 Comm. A : Actuellement Département des finances et des relations extérieures
