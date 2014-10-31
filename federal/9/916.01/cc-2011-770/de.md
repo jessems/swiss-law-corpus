@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20141001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20141001-de-pdf-a.pdf"
+version: "2014-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20141101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20141101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. Oktober 2014)
+vom 26. Oktober 2011 (Stand am 1. November 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -306,8 +306,7 @@ tingentsanteilsinhaberin spätestens am der Zollanmeldung vorausgehenden Arbeits
 5 Das BLW kann für Vereinbarungen über die Ausnützung von bestimmten Mengen
 
 Ausnahmen von der Meldung über die Internetanwendung gestatten, wenn es sich
-um Vereinbarungen über geringe Kontingentsanteile oder um einzelne Zollanmeldungen handelt, oder wenn die Vereinbarungen vor der Zuteilung des Kontingentsanteils abgeschlossen werden. Solche Vereinbarungen sind dem BLW innerhalb der
-von ihm angesetzten Frist schriftlich zu melden.
+um Vereinbarungen über geringe Kontingentsanteile oder um einzelne Zollanmeldungen handelt, oder wenn die Vereinbarungen vor der Zuteilung des Kontingentsanteils abgeschlossen werden. Solche Vereinbarungen sind dem BLW innerhalb der von ihm angesetzten Frist schriftlich zu melden.
 6 In der Zollanmeldung ist die GEB-Nummer der Kontingentsanteilsberechtigten
 
 anzugeben.
@@ -672,12 +671,13 @@ entrichten.
 2 Hält ein Verarbeitungsbetrieb die in Artikel 29 Absatz 2 Buchstabe f und in Artikel 30 Absatz 2 festgelegten Mindestausbeuten nicht ein, so ist auf der Differenzmenge der Ausserkontingentszollansatz (AKZA) zu entrichten, der im Zeitpunkt der
 Entstehung der Zollschuld gültig war. Ist dieser Zeitpunkt nicht feststellbar, so wird
 der höchste im entsprechenden Kalenderquartal angewendete Zollansatz verrechnet.
-3 Erreicht ein Verarbeitungsbetrieb die in Artikel 30 Absatz 2 festgelegten Mindest-
+3 Erreicht
 
-ausbeuten aus qualitativen Gründen nicht, so ist auf der Differenzmenge der im
+ein Verarbeitungsbetrieb die in Artikel 30 Absatz 2 festgelegten Mindestausbeuten aus qualitativen Gründen nicht, so ist auf der Differenzmenge der im
 Zeitpunkt der Entstehung der Zollschuld gültige Zollansatz der Tarifnummer
 1101.0059 nachzuzahlen. Ist dieser Zeitpunkt nicht feststellbar, so wird der höchste
 im entsprechenden Kalenderquartal angewendete Zollansatz verrechnet.
+
 4 Die EZV entscheidet über die Nachzahlung aufgrund der Meldungen der Verarbei-
 
 tungsbetriebe oder der von ihr veranlassten Kontrollen in den Verarbeitungsbetrieben.
@@ -7879,6 +7879,18 @@ brutto
 (CHF)
 [1]
 
+Tarifnummer Zollansatz
+je 100 kg
+brutto
+(CHF)
+[1]
+
+Tarifnummer Zollansatz
+je 100 kg
+brutto
+(CHF)
+[1]
+
 0505.9011
 0511.9919
 0713.1011
@@ -7961,142 +7973,46 @@ brutto
 1104.1993
 1104.2390
 
-33
-
-4.70
-3.70
-8.00 *
-0.80 *
-7.00 *
-7.00 *
-0.70 *
-7.00 *
-7.00 *
-0.70 *
-8.00 *
-0.00
-0.00
-0.70
-0.70
-3.70
-0.00
-1.70 *
-1.70 *
-1.40 *
-3.45 *
-42.00
-0.00
-17.00 *
-17.00 *
-17.00 *
-0.20
-17.00 *
-3.00
-0.50 *
-57.00
-17.00 *
-19.00 *
-19.00 *
-22.00 *
-20.00 *
-24.00 *
-14.70
-24.95 *
-5.00 *
-
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
-
-4.70 0511.9110
-7.00 * 0709.9991
-0.80 * 0713.1091
-8.00 * 0713.3111
-7.00 * 0713.3212
-0.70 * 0713.3391
-7.00 * 0713.3511
-7.00 * 0713.3912
-0.70 * 0713.4091
-7.00 * 0713.6011
-8.00 * 0713.9022
-0.00 0714.3010
-0.00 0802.2110
-0.00 0802.3110
-0.00 0813.4081
-3.70 0813.5081
-11.90 1001.1931
-40.00 1001.9931
-55.00 1002.9031
-51.50 1003.9020
-17.00 * 1003.9059
-0.00 1004.9031
-43.00 1005.9021
-1.70 * 1006.1021
-0.00 1006.3021
-0.00 * 1007.9031
-17.00 * 1008.1039
-0.00 1008.2940
-0.10 1008.4031
-17.00 * 1008.5039
-17.00 * 1008.6049
-17.00 * 1008.9040
-26.05 * 1102.2020
-17.00 * 1102.9052
-22.00 * 1103.1320
-11.70 1103.1929
-22.00 * 1103.2022
-20.00 1104.1912
-28.00 * 1104.2220
-31.80 * 1104.2912
-
-0.00
-17.00 *
-8.00 *
-7.00 *
-0.70 *
-7.00 *
-7.00 *
-0.70 *
-7.00 *
-8.00 *
-0.80 *
-0.00
-0.00
-0.00
-0.00
-0.00
-17.00 *
-17.00 *
-17.00 *
-7.50 *
-15.00 *
-17.00 *
-4.25 *
-17.00 *
-17.00 *
-17.00 *
-3.00
-0.00
-17.00 *
-17.00 *
-17.00 *
-0.50 *
-19.00 *
-1.70
-22.00 *
-20.00
-20.00 *
-22.00 *
-20.00
-21.00 *
-
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
+0511.9110
+0709.9991
+0713.1091
+0713.3111
+0713.3212
+0713.3391
+0713.3511
+0713.3912
+0713.4091
+0713.6011
+0713.9022
+0714.3010
+0802.2110
+0802.3110
+0813.4081
+0813.5081
+1001.1931
+1001.9931
+1002.9031
+1003.9020
+1003.9059
+1004.9031
+1005.9021
+1006.1021
+1006.3021
+1007.9031
+1008.1039
+1008.2940
+1008.4031
+1008.5039
+1008.6049
+1008.9040
+1102.2020
+1102.9052
+1103.1320
+1103.1929
+1103.2022
+1104.1912
+1104.2220
+1104.2912
 
 0511.9911
 0712.9070
@@ -8139,49 +8055,174 @@ brutto
 1104.2230
 1104.2923
 
+33
+
+4.70
 3.70
-17.00 *
-8.00 *
-0.70 *
-7.00 *
-7.00 *
-0.70 *
-7.00 *
-7.00 *
-0.80 *
-8.00 *
+8.00
+0.80
+7.00
+7.00
+0.70
+7.00
+7.00
+0.70
+8.00
+0.00
+0.00
+0.70
+0.70
+3.70
+0.00
+1.70
+1.70
+1.30 *
+3.20 *
+42.00
+0.00
+17.00
+17.00
+17.00
+0.20
+17.00
+3.00
+0.50
+57.00
+17.00
+19.00
+18.00 *
+22.00
+19.00 *
+24.00
+14.70
+24.55 *
+5.00
+
+4.70
+7.00
+0.80
+8.00
+7.00
+0.70
+7.00
+7.00
+0.70
+7.00
+8.00
 0.00
 0.00
 0.00
 0.00
 3.70
-17.00 *
-17.00 *
+11.90
+40.00
+55.00
+51.50
+17.00
+0.00
+43.00
+1.70
+0.00
+0.00
+17.00
+0.00
+0.10
+17.00
+17.00
+17.00
+26.05
+16.00 *
+22.00
+11.70
+22.00
+20.00
+28.00
+31.80
+
+0.00
+17.00
+8.00
+7.00
+0.70
+7.00
+7.00
+0.70
+7.00
+8.00
+0.80
+0.00
+0.00
+0.00
+0.00
+0.00
+17.00
+17.00
+17.00
+7.00 *
 14.00 *
-0.45 *
-2.25 *
+17.00
+4.25
+17.00
+17.00
+17.00
+3.00
 0.00
-17.00 *
+17.00
+17.00
+16.00 *
+0.50
+19.00
+1.70
+22.00
+20.00
+19.00 *
+22.00
+20.00
+21.00
+
+3.70
+17.00
+8.00
+0.70
+7.00
+7.00
+0.70
+7.00
+7.00
+0.80
+8.00
 0.00
-0.00 *
+0.00
+0.00
+0.00
+3.70
+17.00
+17.00
+13.00 *
+0.40 *
+2.10 *
+0.00
+17.00
+0.00
+0.00
 7.00
 0.10
-17.00 *
-17.00 *
-0.50 *
-1.70 *
-22.00 *
-20.00 *
-22.00 *
-28.50 *
+17.00
+17.00
+0.50
+1.60 *
+22.00
+19.00 *
+22.00
+28.50
 0.00
-24.00 *
-23.00 *
+24.00
+22.00 *
 14.70
 0.70
 
-Fassung gemäss Ziff. I der V des BLW vom 19. Sept. 2014, in Kraft seit 1. Okt. 2014
-(AS 2014 3047).
+Fassung gemäss Ziff. I der V des BLW vom 21. Okt. 2014, in Kraft seit 1. Nov. 2014
+(AS 2014 3351).
 
 57
 
@@ -8435,9 +8476,9 @@ brutto
 
 58
 
-24.95 *
+24.55 *
 2.70
-10.70 *
+10.70
 2.70
 0.00
 3.70
@@ -8490,7 +8531,7 @@ brutto
 0.00
 0.00
 
-23.00 *
+22.00 *
 0.00
 0.00
 3.70
@@ -8545,7 +8586,7 @@ brutto
 0.00
 0.00
 
-27.00 *
+27.00
 8.70
 9.70
 4.70
@@ -8757,6 +8798,8 @@ brutto
 2309.9089
 3823.1110
 
+[1]
+
 0.00
 0.00
 0.00
@@ -8766,7 +8809,7 @@ brutto
 0.00
 0.00
 0.00
-3.00
+0.00 *
 0.00
 0.00
 0.00
@@ -8786,12 +8829,12 @@ brutto
 8.70
 0.00
 0.00
-8.00 *
+8.00
 0.00
 0.00
 0.00
-7.00 *
-161.50 *
+7.00
+161.50
 11.70
 0.00
 
@@ -8803,14 +8846,14 @@ brutto
 0.00
 0.00
 0.00
-3.00
+0.00 *
 0.00
 0.00
 0.00
 0.00
 2.70
-0.00
-10.60 *
+3.00 *
+10.30 *
 17.70
 
 0.00
@@ -8821,15 +8864,18 @@ brutto
 1.70
 0.00
 0.00
-7.00
+4.00 *
 10.00
 0.00
 0.00
-2.00
+5.00 *
 0.00
-10.60 *
-10.60 *
+10.30 *
+10.30 *
 0.00
+
+Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
+mit einem «*» gekennzeichnet.
 
 59
 
@@ -8914,8 +8960,8 @@ Samen von Stieren (Dosen/Anwendungseinheiten)
 
 Bereinigt gemäss Ziff. I der V vom 23. Mai 2012 (AS 2012 3437), Ziff. II 3 der V vom
 23. Okt. 2013 (AS 2013 3931), Ziff. I der V des BLW vom 9. Jan. 2014 (AS 2014 199),
-vom 27. Jan. 2014 (AS 2014 389) und vom 13. Febr. 2014, in Kraft seit 1.März 2014
-(AS 2014 503).
+vom 27. Jan. 2014 (AS 2014 389), vom 13. Febr. 2014, in Kraft seit 1.März 2014
+(AS 2014 503) und vom 2. Okt. 2014, in Kraft seit 1. Nov. 2014 (AS 2014 3189).
 gültig ab 1. Juli 2012
 
 916.01
@@ -9242,22 +9288,26 @@ Umfang des Zollkontingents (Tonnen)
 
 916.01
 
-Landwirtschaftliche Produktion
-
 Nummer des
 Zollkontingents
 [1]
 
-Erzeugnis
-[1]
-
+14.1.4
 14.2
 
-Kartoffelprodukte
+Landwirtschaftliche Produktion
+
+Erzeugnis
+[1]
 
 Umfang des Zollkontingents (Tonnen)
 [1]
 
+Vorübergehende Erhöhung des Zollkontingents
+für 2014: auf 1. November
+Kartoffelprodukte
+
+1 500
 4 000
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
@@ -9320,15 +9370,10 @@ Zwetschgen) und Schlehen, frisch
 
 Andere Früchte, frisch
 
+64
+
 Umfang des Zollkontingents (Tonnen)
 [1]
-
-[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
-Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der
-Erzeugnisse der Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht
-an die zu verteilende Kontingentsmenge angerechnet.
-
-64
 
 15 800
 [2]
@@ -9349,6 +9394,10 @@ Erzeugnis
 Umfang des Zollkontingents (Tonnen)
 [1]
 
+[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
+Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der
+Erzeugnisse der Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht
+an die zu verteilende Kontingentsmenge angerechnet.
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
 [3] Ohne Produkte zur industriellen Weiterverarbeitung
 

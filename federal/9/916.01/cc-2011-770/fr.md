@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20141001-fr-pdf-a.pdf"
+version: "2014-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20141101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20141101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er octobre 2014)
+du 26 octobre 2011 (Etat le 1er novembre 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -143,8 +143,10 @@ Art. 6
 Droits de douane applicables aux céréales pour l’alimentation
 humaine
 
-1 Le droit de douane applicable aux céréales du contingent tarifaire no 27, des numéros tarifaires 1001.9921, 1002.9021, 1007.9021, 1008.1021, 1008.2921, 1008.4021,
-1008.5021, 1008.6031 et 1008.9023, est fixé par l’OFAG.10
+1 Le droit de douane applicable aux céréales du contingent tarifaire no 27, des nu-
+
+méros tarifaires 1001.9921, 1002.9021, 1007.9021, 1008.1021, 1008.2921,
+1008.4021, 1008.5021, 1008.6031 et 1008.9023, est fixé par l’OFAG.10
 2 L’OFAG fixe le droit de douane aux 1er janvier, 1er avril, 1er juillet et 1er octobre,
 
 en veillant à ce que le prix des céréales importées destinées à l’alimentation humaine, majoré du droit de douane et de la contribution au fonds de garantie (art. 10
@@ -365,8 +367,7 @@ les parts du contingent;
 
 e.
 
-le type et la quantité de produits agricoles effectivement importés sous
-contingents.
+le type et la quantité de produits agricoles effectivement importés sous contingents.
 
 Section 2
 
@@ -526,9 +527,8 @@ Section 6
 Absence de réglementation pour l’attribution d’un contingent tarifaire
 ou d’un contingent tarifaire partiel
 Art. 26
-Lorsque l’autorité compétente décide de ne pas réglementer l’attribution d’un
-contingent tarifaire ou d’un contingent tarifaire partiel déterminé, les ayants droit à
-des parts de ce contingent peuvent effectuer leurs importations au TC.
+Lorsque l’autorité compétente décide de ne pas réglementer l’attribution d’un contingent tarifaire ou d’un contingent tarifaire partiel déterminé, les ayants droit à des
+parts de ce contingent peuvent effectuer leurs importations au TC.
 
 8
 
@@ -685,7 +685,8 @@ O sur les importations agricoles
 
 3 Les importateurs et les preneurs ne sont autorisés à livrer du blé dur importé au TC
 
-qu’à des personnes qui se sont engagées envers l’Administration fédérale des douanes (AFD) à respecter les conditions fixées à l’al. 2.
+qu’à des personnes qui se sont engagées envers l’Administration fédérale des
+douanes (AFD) à respecter les conditions fixées à l’al. 2.
 Art. 31
 
 Contingent tarifaire de blé panifiable
@@ -695,8 +696,8 @@ Contingent tarifaire de blé panifiable
 de réception des déclarations en douane.
 2 Le contingent est libéré en tranches échelonnées et limitées dans le temps, confor-
 
-mément à l’annexe 4. L’OFAG peut modifier les quantités des tranches et les périodes fixées à l’annexe 4. Il peut au surplus modifier la date de libération des tranches
-afin qu’elle ne tombe pas sur un jour férié officiel, un samedi ou un dimanche.
+mément à l’annexe 4. L’OFAG peut modifier les quantités des tranches et les périodes fixées à l’annexe 4. Il peut au surplus modifier la date de libération des
+tranches afin qu’elle ne tombe pas sur un jour férié officiel, un samedi ou un dimanche.
 Art. 32
 
 Paiement ultérieur de droits de douane
@@ -764,9 +765,7 @@ selon le règlement du 22 décembre 1933 concernant les importations en Suisse d
 produits des zones franches24.
 2 Le contingent tarifaire partiel no 07.2 est mis aux enchères en deux tranches, la
 
-première permettant d’importer 100 tonnes pendant l’intégralité de la période
-contingentaire, la deuxième 200 tonnes pendant le second semestre de la période
-contingentaire uniquement.
+première permettant d’importer 100 tonnes pendant l’intégralité de la période contingentaire, la deuxième 200 tonnes pendant le second semestre de la période contingentaire uniquement.
 3 Les
 
 parts du contingent tarifaire partiel no 07.3 sont attribuées dans l’ordre
@@ -896,8 +895,8 @@ entreprises de conditionnement durant la période de référence;
 
 c.
 
-pour les pommes de terre destinées à la transformation, la quantité de pommes de terre prises en charge par les entreprises de transformation durant la
-période de référence.
+pour les pommes de terre destinées à la transformation, la quantité de
+pommes de terre prises en charge par les entreprises de transformation durant la période de référence.
 
 2 La période de référence va du 18e (juillet) au 7e mois (juin) précédant la période
 
@@ -1021,8 +1020,8 @@ Relevé des données nécessaires
 1 Dans la mesure où la mise en œuvre de la réglementation régissant l’importation de
 
 produits agricoles ou l’application d’accords internationaux l’exige, les producteurs,
-les chargeurs, les entrepositaires, les transformateurs, les commerçants, les grossistes, les détaillants, les importateurs, les expéditeurs, leurs organisations respectives
-et leurs services centraux, notamment, peuvent être appelés à collecter et à communiquer des données concernant la situation du marché.
+les chargeurs, les entrepositaires, les transformateurs, les commerçants, les grossistes, les détaillants, les importateurs, les expéditeurs, leurs organisations respectives et leurs services centraux, notamment, peuvent être appelés à collecter et à
+communiquer des données concernant la situation du marché.
 2 Les données doivent correspondre à la situation au moment où elles ont été rele-
 
 vées et être vérifiables par les services chargés de l’exécution des mesures.
@@ -7865,41 +7864,41 @@ douane par tarifaire
 
 4.70
 3.70
-8.00 *
-0.80 *
-7.00 *
-7.00 *
-0.70 *
-7.00 *
-7.00 *
-0.70 *
-8.00 *
+8.00
+0.80
+7.00
+7.00
+0.70
+7.00
+7.00
+0.70
+8.00
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.70 *
-1.70 *
-1.40 *
-3.45 *
+1.70
+1.70
+1.30 *
+3.20 *
 42.00
 0.00
-17.00 *
-17.00 *
-17.00 *
+17.00
+17.00
+17.00
 0.20
-17.00 *
+17.00
 3.00
-0.50 *
+0.50
 57.00
-17.00 *
+17.00
+19.00
+18.00 *
+22.00
 19.00 *
-19.00 *
-22.00 *
-20.00 *
-24.00 *
+24.00
 14.70
 
 0508.0091
@@ -7948,16 +7947,16 @@ douane par tarifaire
 [1]
 
 4.70
-7.00 *
-0.80 *
-8.00 *
-7.00 *
-0.70 *
-7.00 *
-7.00 *
-0.70 *
-7.00 *
-8.00 *
+7.00
+0.80
+8.00
+7.00
+0.70
+7.00
+7.00
+0.70
+7.00
+8.00
 0.00
 0.00
 0.00
@@ -7967,23 +7966,23 @@ douane par tarifaire
 40.00
 55.00
 51.50
-17.00 *
+17.00
 0.00
 43.00
-1.70 *
+1.70
 0.00
-0.00 *
-17.00 *
+0.00
+17.00
 0.00
 0.10
-17.00 *
-17.00 *
-17.00 *
-26.05 *
-17.00 *
-22.00 *
+17.00
+17.00
+17.00
+26.05
+16.00 *
+22.00
 11.70
-22.00 *
+22.00
 20.00
 
 0511.9110
@@ -8032,43 +8031,43 @@ douane par tarifaire
 [1]
 
 0.00
-17.00 *
-8.00 *
+17.00
+8.00
+7.00
+0.70
+7.00
+7.00
+0.70
+7.00
+8.00
+0.80
+0.00
+0.00
+0.00
+0.00
+0.00
+17.00
+17.00
+17.00
 7.00 *
-0.70 *
-7.00 *
-7.00 *
-0.70 *
-7.00 *
-8.00 *
-0.80 *
-0.00
-0.00
-0.00
-0.00
-0.00
-17.00 *
-17.00 *
-17.00 *
-7.50 *
-15.00 *
-17.00 *
-4.25 *
-17.00 *
-17.00 *
-17.00 *
+14.00 *
+17.00
+4.25
+17.00
+17.00
+17.00
 3.00
 0.00
-17.00 *
-17.00 *
-17.00 *
-0.50 *
-19.00 *
+17.00
+17.00
+16.00 *
+0.50
+19.00
 1.70
-22.00 *
+22.00
 20.00
-20.00 *
-22.00 *
+19.00 *
+22.00
 
 0511.9911
 0712.9070
@@ -8116,46 +8115,46 @@ douane par
 [1]
 
 3.70
-17.00 *
-8.00 *
-0.70 *
-7.00 *
-7.00 *
-0.70 *
-7.00 *
-7.00 *
-0.80 *
-8.00 *
+17.00
+8.00
+0.70
+7.00
+7.00
+0.70
+7.00
+7.00
+0.80
+8.00
 0.00
 0.00
 0.00
 0.00
 3.70
-17.00 *
-17.00 *
-14.00 *
-0.45 *
-2.25 *
+17.00
+17.00
+13.00 *
+0.40 *
+2.10 *
 0.00
-17.00 *
+17.00
 0.00
-0.00 *
+0.00
 7.00
 0.10
-17.00 *
-17.00 *
-0.50 *
-1.70 *
-22.00 *
-20.00 *
-22.00 *
-28.50 *
+17.00
+17.00
+0.50
+1.60 *
+22.00
+19.00 *
+22.00
+28.50
 0.00
-24.00 *
-23.00 *
+24.00
+22.00 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 19 sept. 2014, en vigueur depuis le
-1er oct. 2014 (RO 2014 3047).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 21 oct. 2014, en vigueur depuis le
+1er nov. 2014 (RO 2014 3351).
 
 59
 
@@ -8229,11 +8228,11 @@ douane par tarifaire
 (CHF)
 [1]
 
-24.95 *
-5.00 *
-24.95 *
+24.55 *
+5.00
+24.55 *
 2.70
-10.70 *
+10.70
 2.70
 0.00
 3.70
@@ -8345,9 +8344,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-28.00 *
-31.80 *
-23.00 *
+28.00
+31.80
+22.00 *
 0.00
 0.00
 3.70
@@ -8462,8 +8461,8 @@ douane par tarifaire
 [1]
 
 20.00
-21.00 *
-27.00 *
+21.00
+27.00
 8.70
 9.70
 4.70
@@ -8639,6 +8638,12 @@ O sur les importations agricoles
 Numéro
 tarifaire
 
+Droit de Numéro
+douane par tarifaire
+100 kg brut
+(CHF)
+[1]
+
 1513.1991
 1514.1110
 1515.1110
@@ -8659,11 +8664,6 @@ tarifaire
 2309.9041
 3505.1010
 3823.1210
-
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
 [1]
 
 0.00
@@ -8677,7 +8677,7 @@ douane par tarifaire
 0.00
 0.00
 0.00
-3.00
+0.00 *
 0.00
 0.00
 0.00
@@ -8726,12 +8726,12 @@ douane par tarifaire
 8.70
 0.00
 0.00
-8.00 *
+8.00
 0.00
 0.00
 0.00
-7.00 *
-161.50 *
+7.00
+161.50
 11.70
 0.00
 
@@ -8771,14 +8771,14 @@ douane par tarifaire
 0.00
 0.00
 0.00
-3.00
+0.00 *
 0.00
 0.00
 0.00
 0.00
 2.70
-0.00
-10.60 *
+3.00 *
+10.30 *
 17.70
 
 1513.2991
@@ -8817,15 +8817,18 @@ douane par
 1.70
 0.00
 0.00
-7.00
+4.00 *
 10.00
 0.00
 0.00
-2.00
+5.00 *
 0.00
-10.60 *
-10.60 *
+10.30 *
+10.30 *
 0.00
+
+Les droits de douane peuvent s’écarter du tarif général. Les droits de douane
+modifiés sont signalés par un astérisque («*»).
 
 61
 
@@ -8911,8 +8914,8 @@ Semences de taureaux (doses ou unités d’utilisation)
 
 Mise à jour selon le ch. I de l’O du 23 mai 2012 (RO 2012 3437), le ch. II al. 3 de l’O du
 23 oct. 2013 (RO 2013 3931), le ch. I des O de l’OFAG du 9 janv. 2014 (RO 2014 199),
-du 27 janv. 2014 (RO 2014 389) et du 13 fév. 2014, en vigueur depuis le 1er mars 2014
-(RO 2014 503).
+du 27 janv. 2014 (RO 2014 389), du 13 fév. 2014 (RO 2014 503) et du 2 oct. 2014, en
+vigueur depuis le 1er nov. 2014 (RO 2014 3189).
 Applicable à partir du 1er juil. 2012.
 
 O sur les importations agricoles
@@ -9060,7 +9063,8 @@ et abats de volaille
 [2]
 
 de porc, y compris pâté, granulés pour la fabrication
-de soupes et porcs de boucherie provenant des zones franches
+de soupes et porcs de boucherie provenant des zones
+franches
 
 8498
 [2]
@@ -9231,6 +9235,7 @@ Numéro du contingent tarifaire
 14.1.1
 14.1.2
 14.1.3
+14.1.4
 14.2
 
 Désignation de la marchandise
@@ -9245,6 +9250,8 @@ Augmentation temporaire du contingent tarifaire
 pour 2014: au 15 février
 Augmentation temporaire du contingent tarifaire
 pour 2014: au 1er mars
+Augmentation temporaire du contingent tarifaire
+pour 2014: au 1er novembre
 Produits à base de pommes de terre
 
 Contingent tarifaire
@@ -9256,6 +9263,7 @@ Contingent tarifaire
 15 000
 2 000
 12 000
+1 500
 4 000
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
@@ -9451,7 +9459,8 @@ tarifaire
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
 L’importation à partir de zones franches conformément au règlement du
-22 décembre 1933 concernant les importations en Suisse des produits des zones franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
+22 décembre 1933 concernant les importations en Suisse des produits des zones
+franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
 [2] Le contingent tarifaire peut être dépassé.
 
 68
