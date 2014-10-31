@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "612.111"
 title: "Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82770/de"
+version: "2014-11-01"
+source: "https://www.lexfind.ch/tolv/82772/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16772"
 format: "pdf"
 ---
@@ -25,6 +25,7 @@ I. Arbeitszeit
 Unterrichtszeit
 a) im Allgemeinen
 
+1
 Die wöchentliche Unterrichtszeit der Lehrpersonen an der Volksschule umfasst
 im Vollpensum 29 Lektionen zu 45 Minuten.
 2
@@ -32,18 +33,17 @@ Wird die vorgegebene Unterrichtszeit auf Grund der Schülerunterrichtszeiten
 nicht erreicht, können die Lehrpersonen Aufgaben aus dem Schulbetriebs- oder
 Schulentwicklungspool erfüllen. Für die Zuteilung der Aufgaben ist der Schulrat
 oder die Schulleitung verantwortlich.
-1
 
 § 1a 3
 
 b) Klassenlehrpersonen
 
-1
 Die wöchentliche Unterrichtszeit der Klassenlehrpersonen auf der Primar- und
 Sekundarstufe I umfasst im Vollpensum 28 Lektionen zu 45 Minuten.
 2
 Bei einer Pensenteilung oder im Fachlehrersystem ist eine Lehrperson als
 Klassenlehrperson zu bezeichnen, für sie gilt das Pensum nach Abs. 1.
+1
 
 § 1b 4
 
@@ -65,7 +65,7 @@ a) bei Kindergartenlehrpersonen die für den Empfang und die Entlassung der
 Kinder,
 b) bei Lehrpersonen an den Heilpädagogischen Tagesschulen die für die besondere Betreuung der Kinder
 benötigten Zeiten eingeschlossen.
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 1
 
@@ -173,12 +173,12 @@ Die Kursspesen tragen die teilnehmenden Lehrpersonen.
 
 Zusatzausbildung
 
+1
 Der Kanton übernimmt bei Zusatzausbildungen von Lehrkräften das Schulgeld
 gemäss den geltenden Bestimmungen des entsprechenden Schulgeldabkommens oder Konkordates, dem er beigetreten ist.
 2
 An den Schulkosten für Zusatzausbildungen, die nicht Bestandteil eines
 Schulgeldabkommens oder Konkordates sind, kann sich der Kanton zu höchstens einem Drittel beteiligen, sofern der Schulträger gleich hohe Beiträge leistet.
-1
 
 II. Nebenbeschäftigung
 §9
@@ -190,7 +190,7 @@ des schulischen Gesamtauftrages nicht vereinbart werden kann.
 
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 3
 
@@ -303,7 +303,7 @@ zuzüglich Sozialzulagen.
 Der Lektionenansatz wird für jede gehaltene Lektion der Stellvertretung ausgerichtet. Alle finanziellen Ansprüche - insbesondere der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen - sind damit abgegolten.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 5
 
@@ -367,6 +367,7 @@ Der Ansatz der Zulage entspricht dem Landesindex der Konsumentenpreise von
 
 Schulleitung
 
+1
 Der Bezirks- oder Gemeinderat kann nach Anhören des Schulrates eine Schulleitung einsetzen.
 2
 Lehrpersonen, die Schulleitungsaufgaben übernehmen, erhalten für diese
@@ -381,7 +382,6 @@ Funktion fest.
 5
 Entlastungslektionen für Lehrpersonen mit Schulleitungsaufgaben werden
 subventioniert, aber nicht dem Schulbetriebspool belastet.
-1
 
 § 22
 
@@ -412,7 +412,6 @@ massgebend. Unbesoldete Urlaubszeiten zählen nicht dazu.
 Familienzulage
 a) Voraussetzungen
 
-1
 Eine Lehrperson hat Anspruch auf eine Familienzulage, wenn sie mindestens
 ein 20 Prozent-Pensum während eines Semesters unterrichtet und eine der
 folgenden Voraussetzungen erfüllt:
@@ -423,8 +422,9 @@ Der Anspruch, der den Unterhalt eines Kindes voraussetzt, stimmt mit dem
 Gesetz über die Familienzulagen überein. Der Anspruch, der Unterhaltsbeiträge
 voraussetzt, entsteht nur, wenn diese insgesamt Fr. 6 000.-- pro Kalenderjahr
 betragen.
+1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 7
 
@@ -508,16 +508,21 @@ Im unbefristeten Arbeitsverhältnis besteht während der Dauer und im Umfang
 der Arbeitsunfähigkeit Anspruch auf Lohnfortzahlung während höchstens zwei
 Jahren. Die Lohnfortzahlung umfasst während des ersten Jahres der Arbeitsverhinderung 100% und während des zweiten Jahres 80% der Besoldung.
 2
+Ist die Arbeitsunfähigkeit längerfristig oder dauernd und wird das unbefristete
+Arbeitsverhältnis durch die Anstellungsbehörde gekündigt oder einvernehmlich
+aufgelöst, besteht der restliche Lohnfortzahlungsanspruch über das Ende des
+Arbeitsverhältnisses hinaus.
+3
 Im befristeten Arbeitsverhältnis besteht während der Dauer und im Umfang der
 Arbeitsunfähigkeit Anspruch auf Lohnfortzahlung während höchstens eines
 Viertels der vertraglichen Dauer des Arbeitsverhältnisses, längstens jedoch bis
 zum Ende des befristeten Arbeitsvertrages. Die Lohnfortzahlung umfasst 100%
 der Besoldung.
-3
+4
 Allfällige Leistungen der Sozialversicherungen oder von haftpflichtigen Dritten
 sowie Einkünfte aus einem Ersatzerwerb fallen im Rahmen der Lohnfortzahlung
 dem Schulträger zu. Dieser kann verlangen, dass ihm Leistungen der Sozialversicherungen direkt ausbezahlt werden.
-4
+5
 Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet, kann die
 Anstellungsbehörde den Anspruch kürzen.
 1
@@ -541,22 +546,22 @@ Mutterschaftsurlaub
 Die Lehrerin hat nach der Niederkunft Anspruch auf einen Mutterschaftsurlaub
 von 14 Wochen. Sie hat während des Mutterschaftsurlaubs Anspruch auf 80%
 der Besoldung.
-2
-Dauert das Arbeitsverhältnis zum Zeitpunkt der Niederkunft schon mindestens
-zwei Jahre, hat die Lehrerin Anspruch auf einen Mutterschaftsurlaub von 16 Wochen. Mindestens 14 Wochen des Mutterschaftsurlaubs müssen nach der Niederkunft bezogen werden. Die Lehrerin hat während des Mutterschaftsurlaubs Anspruch auf volle Besoldung.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 9
 
 612.111
+Dauert das Arbeitsverhältnis zum Zeitpunkt der Niederkunft schon mindestens
+zwei Jahre, hat die Lehrerin Anspruch auf einen Mutterschaftsurlaub von 16 Wochen. Mindestens 14 Wochen des Mutterschaftsurlaubs müssen nach der Niederkunft bezogen werden. Die Lehrerin hat während des Mutterschaftsurlaubs Anspruch auf volle Besoldung.
+3
 Mutterschaftsurlaub, der in die Schulferien fällt, kann nicht zusätzlich bezogen
 werden.
 4
 Der Erwerbsersatz fällt dem Schulträger zu. § 39 Abs. 1 Satz 2 und Abs. 2 der
 Vollzugsverordnung zum Personalgesetz 20 gelten sinngemäss.
-3
+2
 
 VI. Dienstabwesenheit
 § 33 21
@@ -601,14 +606,16 @@ c) die übrigen Abwesenheiten nach § 33 Buchstabe d bis g während des Schuljah
 3
 Der Lehrperson kann für zusätzliche Unterrichtsabwesenheiten unbesoldeter
 Urlaub gewährt werden.
-4
-Der Erwerbsersatz fällt an den Schulträger, auch wenn die Dienstleistung in die
-unterrichtsfreie Zeit fällt. Der Erwerbsersatz während eines unbesoldeten Urlaubs verbleibt der Lehrperson.
 1
 
 10
 
 612.111
+Der Erwerbsersatz fällt an den Schulträger, auch wenn die Dienstleistung in die
+unterrichtsfreie Zeit fällt. Der Erwerbsersatz während eines unbesoldeten Urlaubs verbleibt der Lehrperson.
+
+4
+
 § 36
 
 Rückerstattung
@@ -654,18 +661,20 @@ nach Massgabe des Voranschlages festgelegt.
 d) Zusatzausbildung (§ 50 Abs. 2 der Verordnung)
 Der Kanton übernimmt bei Zusatzausbildungen von Lehrkräften das Schulgeld
 gemäss den geltenden Bestimmungen des entsprechenden Schulgeldabkommens oder Konkordates, dem er beigetreten ist.
+
+1
+
+SRSZ 1.1.2015
+
+11
+
+612.111
 2
 An Schulkosten für Zusatzausbildungen, die nicht Bestandteil eines Schulgeldabkommens oder Konkordates sind, beteiligt sich der Kanton zu höchstens
 einem Drittel.
 3
 Die Beiträge können davon abhängig gemacht werden, dass auch der Schulträger gleich hohe Beiträge leistet.
-1
 
-SRSZ 1.2.2014
-
-11
-
-612.111
 § 38
 
 Inkrafttreten
@@ -678,7 +687,15 @@ am 1. Januar 2003 in Kraft. Die §§ 1 – 8 und 21 treten auf das Schuljahr
 Der Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 
-Anhang 25: Umschreibung der Richtpositionen
+§ 39 25
+
+Übergangsbestimmung zur Änderung vom 21. Oktober 2014
+
+Die Änderung vom 21. Oktober 2014 betreffend Lohnfortzahlungsanspruch bei
+längerfristiger oder dauernder Arbeitsunfähigkeit ist auf diejenigen Arbeitsverhältnisse, die zum Zeitpunkt des Inkrafttretens der Änderung noch nicht beendet
+sind, anwendbar. Der Beginn der Arbeitsunfähigkeit ist unerheblich.
+
+Anhang 26: Umschreibung der Richtpositionen
 A. Richtpositionen zur Lohnklasse 1
 
 Funktion:
@@ -693,12 +710,15 @@ Ausbildung:
 −
 −
 
+12
+
 Lehrpersonen mit einem Lehrdiplom für einen Fachbereich der Sekundarstufe I. Das Diplom kann an einer Universität, einer Fachhochschule oder einer
 anderen Ausbildungsstätte (z.B. ETS Magglingen, Konservatorium) im Vollzeitstudium oder berufsbegleitend erlangt werden
 Lehrpersonen mit einem Lehrdiplom für Hauswirtschaft und/oder Technisches Gestalten
 Lehrpersonen, die nicht über die erforderliche Ausbildung (Lehrdiplom für
 die Sekundarstufe I) verfügen, die aber vom Erziehungsrat (auf Grund bestimmter Umstände) eine definitive Lehrbewilligung erhalten haben.
 
+612.111
 B. Richtpositionen zur Lohnklasse 2
 
 Funktion:
@@ -715,9 +735,6 @@ Lehramt
 Ausbildungsdauer, die aber eine mindestens 15-jährige Unterrichtstätigkeit
 in der Real- und/oder Werkschule vorweisen.
 
-12
-
-612.111
 C. Richtpositionen zur Lohnklasse 3
 
 Funktion:
@@ -740,17 +757,23 @@ GS 20-327 mit Änderungen vom 25. November 2003 (GS 20-462), vom 14. Dezember 20
 (GS 20-606), vom 9. August 2005 (GS 21-31a), vom 14. Juni 2006 (VVzVSV, GS 21-69b), vom
 7. November 2006 (GS 21-94b), vom 12. Dezember 2006 (GS 21-105), vom 4. Dezember 2007
 (GS 21-156), vom 17. Juni 2008 (GS 22-22x), vom 26. Juni 2012 (GS 23-41), vom 26. März
-2013 (VV zur Verordnung über den Feuerschutz, GS 23-69e) und vom 17. Dezember 2013 (RRB
-Anpassung an neue Kantonsverfassung, GS 23-97).
+2013 (VV zur Verordnung über den Feuerschutz, GS 23-69e), vom 17. Dezember 2013 (RRB
+Anpassung an neue Kantonsverfassung, GS 23-97) und vom 21. Oktober 2014 (GS 24-17b).
 2
 SRSZ 612.110.
 3
 Neu eingefügt am 26. Juni 2012.
 4
 Neu eingefügt am 26. Juni 2012.
+
+SRSZ 1.1.2015
+
+13
+
+612.111
 5
+
 Überschrift in der Fassung vom 26. Juni 2012.
-6
 Neu eingefügt am 14. Juni 2006.
 7
 Neu eingefügt am 14. Juni 2006.
@@ -773,7 +796,8 @@ Fassung vom 4. Dezember 2007; Abs. 4 neu.
 16
 Abs. 2 in der Fassung vom 4. Dezember 2007.
 17
-Fassung vom 4. Dezember 2007.
+Fassung vom 4. Dezember 2007; Abs. 2 neu eingefügt am 21. Oktober 2014, Abs. 2, 3 und 4
+werden zu Abs. 3, 4 und 5.
 18
 Neu eingefügt am 4. Dezember 2007.
 19
@@ -787,20 +811,20 @@ Bst. g in der Fassung vom 26. März 2013.
 GS 15-591.
 23
 SRSZ 611.211.
-SRSZ 1.2.2014
-
-13
-
-612.111
 24
-Abl 2002 2116; Inkrafttreten der Änderungen vom 25. November 2003 am 5. Dezember
-2003 (Abl 2003 1942), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9.
-August 2005 am 12. August 2005 (Abl 2005 1301), vom 14. Juni 2006 am 1. August 2006
-(Abl 2006 1064), vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2218), vom 4. Dezember 2007 am 1. Januar 2008
-(Abl 2007 2368), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 26. März 2013
-am 1. Januar 2013 (Abl 2013 812), vom 26. Juni 2012 am 1. August 2013 (Abl 2012 1623)
-und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974).
+Abl 2002 2116; Änderungen vom 25. November 2003 am 5. Dezember 2003 (Abl 2003
+1942), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9. August 2005 am
+12. August 2005 (Abl 2005 1301), vom 14. Juni 2006 am 1. August 2006 (Abl 2006 1064),
+vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995), vom 12. Dezember 2006 am 1.
+Januar 2007 (Abl 2006 2218), vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2368),
+vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 26. März 2013 am 1. Januar 2013
+(Abl 2013 812), vom 26. Juni 2012 am 1. August 2013 (Abl 2012 1623), vom 17. Dezember
+2013 am 1. Januar 2014 (Abl 2013 2974) und vom 21. Oktober 2014 am 1. November 2014
+(Abl 2014 2393) in Kraft getreten.
 25
+Neu eingefügt am 21. Oktober 2014.
+26
 Fassung vom 26. Juni 2012.
+6
 
 14
