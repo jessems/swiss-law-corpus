@@ -4,23 +4,23 @@ sr: "0.632.316.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/392"
 title: "Accord de libre-échange du 14 juillet 2010 entre la République du Pérou et les États de l'AELE (avec annexes)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/392/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-392-20130101-fr-pdf-a.pdf"
+version: "2014-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/392/20141101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-392-20141101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduction1
+Traduction
 
 0.632.316.411
 
 Accord de libre-échange
-entre la République du Pérou et les Etats de l’AELE
+entre la République du Pérou et les États de l’AELE
 Conclu à Reykjavik le 24 juin 2010 et à Lima le 14 juillet 2010
-Approuvé par l’Assemblée fédérale le 14 avril 20112
+Approuvé par l’Assemblée fédérale le 14 avril 20111
 Instrument de ratification suisse déposé le 29 avril 2011
 Entré en vigueur pour la Suisse le 1er juillet 2011
 
-(Etat le 1er janvier 2013)
+(Etat le 6 novembre 2019)
 
 Préambule
 La République du Pérou,
@@ -28,65 +28,63 @@ La République du Pérou,
 et
 l’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et
 la Confédération suisse
-(ci-après dénommés «les Etats de l’AELE»), d’autre part,
+(ci-après dénommés «les États de l’AELE»), d’autre part,
 ci-après dénommés individuellement «la Partie» ou collectivement «les Parties»:
 résolus à renforcer les liens particuliers d’amitié et de coopération entre leurs nations
 et désireux, en éliminant les obstacles au commerce, de contribuer à l’expansion et
 au développement harmonieux du commerce mondial en catalysant l’élargissement
-de la coopération internationale, en particulier entre l’Europe et l’Amérique du Sud;
-considérant les liens importants entre le Pérou et les Etats de l’AELE, en particulier
+de la coopération internationale, en particulier entre l’Europe et l’Amérique du Sud,
+considérant les liens importants entre le Pérou et les États de l’AELE, en particulier
 la Déclaration conjointe en matière de coopération signée à Genève le 24 avril 2006,
 et désireux de renforcer ces liens en créant une zone de libre-échange établissant des
-relations étroites et durables;
-réaffirmant leur engagement envers la démocratie, l’Etat de droit, les droits de
+relations étroites et durables,
+réaffirmant leur engagement envers la démocratie, l’État de droit, les droits de
 l’homme et les libertés fondamentales, conformément à leurs obligations au titre du
-droit international, y compris les principes établis dans la Charte des Nations Unies3
-et dans la Déclaration universelle des droits de l’homme;
+droit international, y compris les principes établis dans la Charte des Nations Unies2
+et dans la Déclaration universelle des droits de l’homme,
 reconnaissant la relation qui unit la bonne gouvernance des entreprises et du secteur
 public à un développement harmonieux de l’économie, tout en affirmant leur soutien
 aux principes de la gouvernance d’entreprise dans le Pacte Mondial de l’ONU de
 même que leur intention de promouvoir la transparence et de prévenir et combattre
-la corruption;
+la corruption,
 
 RO 2011 2989; FF 2010 5599
 1
-Traduction du texte original anglais.
-2
 Art. 1 al. 1 let. a de l’AF du 14 avril 2011 (RO 2011 2987).
-3
+2
 RS 0.120
 
 1
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 se fondant sur leurs droits et obligations respectifs résultant de l’Accord de Marrakech instituant l’Organisation mondiale du commerce (ci-après dénommé «Accord
-sur l’OMC»)4 et des autres accords négociés dans ce cadre et sur ceux résultant
-d’autres instruments de coopération multilatéraux et bilatéraux;
+sur l’OMC»)3 et des autres accords négociés dans ce cadre et sur ceux résultant
+d’autres instruments de coopération multilatéraux et bilatéraux,
 réaffirmant leur engagement pour le développement économique et social et le
 respect des droits fondamentaux des travailleurs, y compris les principes énoncés
-dans les Conventions de l’Organisation internationale du travail (OIT)5 auxquelles
-ils sont parties;
+dans les Conventions de l’Organisation internationale du travail (OIT)4 auxquelles
+ils sont parties,
 voulant créer de nouvelles opportunités d’emplois, améliorer la santé et le niveau de
 vie et assurer sur leurs territoires respectifs un volume important de revenu réel en
 constante progression grâce à l’expansion du commerce et aux flux d’investissements, promouvant ainsi un développement économique largement étayé dans le but
-de réduire la pauvreté et de générer des opportunités en vue d’alternatives économiques durables à la culture de drogues;
-souhaitant maintenir leur capacité à préserver le bien-être commun;
-entendant renforcer la compétitivité de leurs entreprises sur les marchés globaux;
+de réduire la pauvreté et de générer des opportunités en vue d’alternatives économiques durables à la culture de drogues,
+souhaitant maintenir leur capacité à préserver le bien-être commun,
+entendant renforcer la compétitivité de leurs entreprises sur les marchés globaux,
 déterminés à créer un marché étendu et sûr pour les biens et les services sur leurs
 territoires et à assurer un cadre légal et un environnement prévisibles pour le commerce, les affaires et les activités d’investissement en établissant des règles claires
-mutuellement avantageuses;
+mutuellement avantageuses,
 reconnaissant que les bénéfices de la libéralisation du commerce ne devraient pas
-être compromis par des pratiques anticoncurrentielles;
+être compromis par des pratiques anticoncurrentielles,
 résolus à encourager la créativité et l’innovation en protégeant les droits de propriété
 intellectuelle tout en maintenant un équilibre entre les droits des détenteurs et les
 intérêts du public en général, notamment en matière d’éducation, de recherche, de
-santé publique et d’accès à l’information;
+santé publique et d’accès à l’information,
 déterminés à mettre en œuvre le présent Accord conformément aux dispositions de
 protection et de conservation de l’environnement, à promouvoir le développement
-durable et à renforcer leur coopération dans les domaines environnementaux;
+durable et à renforcer leur coopération dans les domaines environnementaux,
 ont décidé, en conséquence de ce qui précède, de conclure l’Accord de
 libre-échange suivant (ci-après dénommé «le présent Accord»):
 
@@ -97,10 +95,10 @@ Art. 1.1
 Instauration d’une zone de libre-échange
 
 Les Parties au présent Accord, conformément à l’art. XXIV de l’Accord général sur
-les tarifs douaniers et le commerce de 19946 (ci-après dénommé «le GATT de
+les tarifs douaniers et le commerce de 19945 (ci-après dénommé «le GATT de
+3
 4
 5
-6
 
 2
 
@@ -108,14 +106,14 @@ RS 0.632.20
 RS 0.820.1
 RS 0.632.20, annexe 1A.1
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
-1994») et à l’art. V de l’Accord général sur le commerce des services de l’OMC7
+1994») et à l’art. V de l’Accord général sur le commerce des services de l’OMC6
 (ci-après dénommé «l’AGCS»), instaurent une zone de libre-échange en vertu des
 dispositions du présent Accord et des accords complémentaires sur l’agriculture
-conclus parallèlement à titre individuel entre le Pérou et chacun des Etats de
+conclus parallèlement à titre individuel entre le Pérou et chacun des États de
 l’AELE.
 Art. 1.2
 
@@ -123,8 +121,8 @@ Objectifs
 
 Les objectifs du présent Accord sont:
 (a) libéraliser le commerce des marchandises, conformément à l’art. XXIV du
-GATT de 19948;
-(b) libéraliser le commerce des services conformément à l’art. V de l’AGCS9;
+GATT de 19947;
+(b) libéraliser le commerce des services conformément à l’art. V de l’AGCS8;
 (c) accroître substantiellement les possibilités d’investissement dans la zone de
 libre-échange en vue de contribuer au développement durable des Parties;
 (d) poursuivre sur une base de réciprocité la libéralisation des marchés publics
@@ -133,7 +131,7 @@ des Parties;
 des relations économiques entre les Parties;
 (f) assurer une protection adéquate et effective des droits de propriété intellectuelle;
 (g) contribuer, en levant les obstacles au commerce et aux investissements, au
-développement et à l’expansion harmonieux du commerce mondial; et
+développement et à l’expansion harmonieux du commerce mondial, et
 (h) assurer la coopération visant le développement de la capacité commerciale,
 afin d’améliorer et d’accroître les bénéfices du présent Accord et pour réduire la pauvreté en encourageant la concurrence et le développement économique.
 Art. 1.3
@@ -146,14 +144,14 @@ Art. 1.4
 
 Relations avec d’autres accords internationaux
 
-Les Parties confirment leurs droits et obligations découlant de l’Accord de l’OMC10
+Les Parties confirment leurs droits et obligations découlant de l’Accord de l’OMC9
 et des autres accords négociés dans ce cadre auxquels elles sont parties ainsi que de
 tout autre accord international auquel elles sont parties.
 
+6
 7
 8
 9
-10
 
 RS 0.632.20, annexe 1.B
 RS 0.632.20, annexe 1A.1
@@ -165,16 +163,16 @@ RS 0.632.20
 0.632.316.411
 Art. 1.5
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Relations économiques et commerciales couvertes
 par le présent Accord
 
 1. Les dispositions du présent Accord s’appliquent aux relations économiques et
-commerciales entre le Pérou d’une part, et chacun des Etats de l’AELE, d’autre part,
-mais ne s’appliquent pas aux relations commerciales entre les différents Etats de
+commerciales entre le Pérou d’une part, et chacun des États de l’AELE, d’autre part,
+mais ne s’appliquent pas aux relations commerciales entre les différents États de
 l’AELE, sous réserve de dispositions contraires du présent Accord.
-2. En vertu de l’Union douanière établie entre la Suisse et la Principauté de Liechtenstein par le Traité du 29 mars 192311, la Suisse représente la Principauté de
+2. En vertu de l’Union douanière établie entre la Suisse et la Principauté de Liechtenstein par le Traité du 29 mars 192310, la Suisse représente la Principauté de
 Liechtenstein pour toutes les questions couvertes par ce Traité
 Art. 1.6
 
@@ -188,10 +186,10 @@ Art. 1.7
 Fiscalité
 
 1. Le présent Accord ne restreint pas la souveraineté fiscale d’une Partie d’adopter
-des mesures fiscales12, hormis pour les disciplines mentionnées ci-après:
+des mesures fiscales11, hormis pour les disciplines mentionnées ci-après:
 (a) art. 2.11 (Traitement national) et les autres dispositions du présent Accord
 nécessaires à l’application dudit article dans la même mesure que l’art. III du
-GATT de 199413;
+GATT de 199412;
 (b) art. 5.3 (Traitement national), soumis aux dispositions de l’art. 5.8 (Exception).
 2. Nonobstant l’al. 1, le présent Accord n’affecte pas les droits et les obligations
 d’une Partie au titre d’une convention fiscale. En cas d’incompatibilité entre le
@@ -204,11 +202,11 @@ Commerce électronique
 Les Parties reconnaissent le rôle croissant du commerce électronique pour leurs
 échanges commerciaux. Dans la perspective de soutenir les dispositions du présent
 Accord quant au commerce des biens et des services, les Parties entreprennent
-d’intensifier leur coopération en matière de commerce électronique pour leur bénéfice mutuel. A cet effet, les Parties ont établi le cadre contenu à l’Annexe I (Commerce électronique).
+d’intensifier leur coopération en matière de commerce électronique pour leur bénéfice mutuel. À cet effet, les Parties ont établi le cadre contenu à l’Annexe I (Commerce électronique).
 
+10
 11
 12
-13
 
 4
 
@@ -217,7 +215,7 @@ Il est entendu que les mesures fiscales ne comprennent pas: les droits de douane
 importations ou les mesures énumérées à l’art. 2.2 (Définitions), let. (b) (ii) et (iii).
 RS 0.632.20, annexe 1A.1
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 Art. 1.9
 
@@ -247,11 +245,12 @@ Champ d’application
 Le présent chapitre s’applique aux marchandises suivantes faisant l’objet d’un
 commerce entre les Parties:
 (a) les marchandises couvertes par les chap. 25 à 97 du Système harmonisé de
-désignation et de codification des marchandises14 (ci-après dénommé «le
+désignation et de codification des marchandises13 (ci-après dénommé «le
 SH»), à l’exclusion des produits énumérés à l’Annexe II (Produits exclus);
 (b) les produits agricoles transformés spécifiés à l’Annexe III (Produits agricoles transformés), compte dûment tenu des arrangements prévus au chap. 3
-(Produits agricoles transformés); et
-(c) le poisson et les autres produits de la mer selon l’Annexe IV (Poisson et autres produits de la mer).
+(Produits agricoles transformés), et
+(c) le poisson et les autres produits de la mer selon l’Annexe IV (Poisson et
+autres produits de la mer).
 Art. 2.2
 
 Définitions
@@ -259,8 +258,9 @@ Définitions
 Aux fins du présent chapitre, à moins qu’il ne soit spécifié autrement:
 (a) «autorité douanière» signifie l’autorité responsable de l’administration de la
 législation douanière d’une Partie en vertu de sa législation;
-
-14
+(b) «droit de douane sur les importations» signifie tout droit ou toute taxe de
+quelque nature prélevé sur les importations de marchandises ou lié à cellesci, y compris toute forme de surtaxe, à l’exception:
+13
 
 RS 0.632.11
 
@@ -268,12 +268,12 @@ RS 0.632.11
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
-(b) «droit de douane sur les importations» signifie tout droit ou toute taxe de
-quelque nature prélevé sur les importations de marchandises ou lié à cellesci, y compris toute forme de surtaxe, à l’exception:
-(i) des impositions équivalant à une taxe intérieure perçue conformément à
-l’art. III, al. 2 du GATT de 199415,
+(i)
+
+des impositions équivalant à une taxe intérieure perçue conformément à
+l’art. III, al. 2 du GATT de 199414,
 (ii) des droits antidumping ou compensatoires appliqués en vertu de
 l’art. VI du GATT de 1994, ou
 (iii) des frais et autres taxes liées à l’importation, en proportion du coût des
@@ -294,12 +294,12 @@ Art. 2.4
 
 Facilitation du commerce
 
-Afin de faciliter les échanges commerciaux entre le Pérou et les Etats de l’AELE, les
+Afin de faciliter les échanges commerciaux entre le Pérou et les États de l’AELE, les
 Parties:
 (a) simplifient, dans toute la mesure du possible, les procédures pour le commerce des marchandises et des services qui leur sont liés;
 (b) encouragent entre elles la coopération multilatérale dans le but de renforcer
 leur participation au développement et à la mise en œuvre des conventions et
-des recommandations internationales en matière de facilitation du commerce; et
+des recommandations internationales en matière de facilitation du commerce, et
 (c) coopèrent à la facilitation du commerce dans le cadre du Comité mixte,
 conformément aux dispositions contenues à l’Annexe VII (Procédures douanières et
 facilitation du commerce).
@@ -310,32 +310,31 @@ les règles d’origine et les procédures douanières
 
 1. Le sous-comité du Comité mixte sur le commerce des marchandises, les règles
 d’origine et les procédures douanières est institué par le présent Accord.
-
-15
+2. Sauf disposition contraire du présent Accord, les fonctions de ce sous-comité sont
+d’échanger des informations, de passer en revue les développements, d’œuvrer à
+résoudre toute différence technique susceptible de survenir entre les Parties, de
+préparer les amendements techniques concernant les Annexes II (Produits exclus),
+14
 
 6
 
 RS 0.632.20, annexe 1A.1
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
-2. Sauf disposition contraire du présent Accord, les fonctions de ce sous-comité sont
-d’échanger des informations, de passer en revue les développements, d’œuvrer à
-résoudre toute différence technique susceptible de survenir entre les Parties, de
-préparer les amendements techniques concernant les Annexes II (Produits exclus),
 III (Produits agricoles transformés), IV (Poisson et autres produits de la mer),
 V (Règles d’origine et coopération administrative), VI (Assistance administrative
 mutuelle en matière douanière), VII (Procédures douanières et facilitation du commerce) et VIII (Produits industriels) et d’apporter son soutien au Comité mixte.
 3. Le sous-comité est présidé en alternance par un représentant du Pérou ou d’un
-Etat de l’AELE pour une période convenue. Le président est élu lors de la première
+État de l’AELE pour une période convenue. Le président est élu lors de la première
 réunion du sous-comité. Le sous-comité agit par consensus.
 4. Le sous-comité rapporte au Comité mixte. Le sous-comité peut soumettre au
 Comité mixte des recommandations en rapport à son domaine d’activités.
 5. Le sous-comité se réunit aussi souvent que nécessaire. Il peut être convoqué par
 le Comité mixte, par le président du sous-comité à sa propre initiative, ou à la demande de l’une ou l’autre Partie. Le lieu de rendez-vous est choisi en alternance
-entre le Pérou et l’un des Etats de l’AELE.
+entre le Pérou et l’un des États de l’AELE.
 6. Le président prépare un agenda provisoire pour chaque réunion en concertation
 avec les Parties et le leur soumet en général deux semaines au plus tard avant la
 réunion.
@@ -343,9 +342,9 @@ Art. 2.6
 
 Démantèlement des droits à l’importation
 
-1. Dès l’entrée en vigueur du présent Accord, le Pérou élimine ses droits à l’importation sur les produits originaires des Etats de l’AELE, conformément aux dispositions des Annexes III (Produits agricoles transformés), IV (Poisson et autres produits
+1. Dès l’entrée en vigueur du présent Accord, le Pérou élimine ses droits à l’importation sur les produits originaires des États de l’AELE, conformément aux dispositions des Annexes III (Produits agricoles transformés), IV (Poisson et autres produits
 de la mer) et VIII (Produits industriels).
-2. Dès l’entrée en vigueur du présent Accord, les Etats de l’AELE éliminent tous les
+2. Dès l’entrée en vigueur du présent Accord, les États de l’AELE éliminent tous les
 droits de douane à l’importation des marchandises originaires du Pérou couvertes
 par l’art. 2.1 (Champ d’application), sous réserve de dispositions contraires prévues
 aux Annexes III (Produits agricoles transformés) et IV (Poisson et autres produits de
@@ -360,17 +359,16 @@ de la mer) et VIII (Produits industriels).
 de marchandises originaires d’une Partie ne sont introduits et aucun droit de douane
 à l’importation ou autre taxe liée à l’importation déjà appliqués ne sont augmentés
 sous réserve des dispositions du présent Accord.
-
+5. Les Parties reconnaissent pouvoir:
+(a) relever un droit de douane au niveau établi dans la liste de démantèlement
+tarifaire de chaque Partie, pour l’année correspondante, suite à une réduction
+tarifaire unilatérale, ou
 7
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
-5. Les Parties reconnaissent pouvoir:
-(a) relever un droit de douane au niveau établi dans la liste de démantèlement
-tarifaire de chaque Partie, pour l’année correspondante, suite à une réduction
-tarifaire unilatérale; ou
 (b) augmenter un droit de douane conformément à l’art. 12.17 (Non-mise en
 œuvre et suspension des avantages).
 Art. 2.7
@@ -399,39 +397,39 @@ Restrictions à l’importation et à l’exportation
 1. Aucune autre interdiction ou restriction que les droits, taxes et autres surtaxes,
 qu’ils consistent en contingents, licences d’importation ou d’exportation ou en
 d’autres mesures, n’est instituée ou maintenue dans les échanges commerciaux entre
-les Parties, conformément à l’art. XI du GATT de 199416, qui est incorporé au
+les Parties, conformément à l’art. XI du GATT de 199415, qui est incorporé au
 présent Accord et en fait partie intégrante.
 2. Les Parties entendent que l’al. 1 interdit à une Partie d’adopter ou de maintenir:
 (a) des exigences de prix à l’exportation et à l’importation, hormis les cas permis pour exécuter des mesures compensatoires ou antidumping et prendre
-des engagements de la sorte; ou
+des engagements de la sorte, ou
 (b) des licences d’importation dépendant d’exigences de performances.
 3. Aucune Partie n’adopte ou ne maintient une mesure qui est incompatible avec
-l’Accord sur les procédures de licence d’importation de l’OMC17. Les Parties publient, lorsque cela est réalisable, toute nouvelle procédure de licence d’importation
+l’Accord sur les procédures de licence d’importation de l’OMC16. Les Parties publient, lorsque cela est réalisable, toute nouvelle procédure de licence d’importation
 et toute modification de leurs procédures de licence d’importation existantes ou liste
+de produits 21 jours avant la date d’entrée en vigueur de l’exigence visée, mais en
+tout cas à cette échéance au plus tard.
+4. Les al. 1 et 2 ne s’appliquent pas aux mesures présentées à l’Annexe IX (Produits
+remanufacturés).
 
+15
 16
-17
 
 8
 
 RS 0.632.20, annexe 1A.1
 RS 0.632.20, annexe 1A.12
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
+
+Art. 2.10
 
 0.632.316.411
-
-de produits 21 jours avant la date d’entrée en vigueur de l’exigence visée, mais en
-tout cas à cette échéance au plus tard.
-4. Les al. 1 et 2 ne s’appliquent pas aux mesures présentées à l’Annexe IX (Produits
-remanufacturés).
-Art. 2.10
 
 Frais administratifs et formalités
 
 1. Chaque Partie s’assure que tous les frais et taxes, de quelque nature autre que
 celle des droits et taxes d’importation et d’exportation visés à l’art. III du GATT de
-199418, sont appliqués conformément à l’al. 1 de l’art. VIII du GATT de 1994 et ses
+199417, sont appliqués conformément à l’al. 1 de l’art. VIII du GATT de 1994 et ses
 notes interprétatives.
 2. Aucune Partie ne requiert de transactions consulaires, comprenant des frais et
 taxes, en relation avec l’importation de marchandises provenant d’une autre Partie.
@@ -449,7 +447,7 @@ Art. 2.11
 Traitement national
 
 Sous réserve des dispositions de l’Annexe IX (Produits remanufacturés), les Parties
-appliquent le traitement national conformément à l’art. III du GATT de 199419, y
+appliquent le traitement national conformément à l’art. III du GATT de 199418, y
 compris ses notes interprétatives, qui sont incorporés au présent Accord et en font
 partie intégrante mutatis mutandis.
 Art. 2.12
@@ -457,20 +455,25 @@ Art. 2.12
 Entreprises commerciales étatiques
 
 Les droits et obligations des Parties quant aux entreprises commerciales étatiques
-sont régis par l’art. XVII du GATT de 199420 et le Mémorandum d’accord sur
-l’interprétation de l’art. XVII du GATT de 199421 qui sont incorporés au présent
+sont régis par l’art. XVII du GATT de 199419 et le Mémorandum d’accord sur
+l’interprétation de l’art. XVII du GATT de 199420 qui sont incorporés au présent
 Accord dont ils font partie intégrante mutatis mutandis.
 Art. 2.13
 
 Mesures sanitaires et phytosanitaires
 
 1. Les Parties confirment leurs droits et obligations au titre de l’Accord sur
-l’application des mesures sanitaires et phytosanitaires22 de l’OMC (ci-après dénommé «l’Accord SPS») et ceux résultant des décisions adoptées par le Comité de
+l’application des mesures sanitaires et phytosanitaires21 de l’OMC (ci-après dénommé «l’Accord SPS») et ceux résultant des décisions adoptées par le Comité de
+l’OMC sur les mesures sanitaires et phytosanitaires quant à l’application dudit
+Accord. Aux fins du présent chapitre et de toute communication sur des questions
+sanitaires et phytosanitaires entre les Parties, les définitions de l’Annexe A de
+l’Accord SPS et le glossaire des termes harmonisés des organisations internationales
+concernées s’appliquent.
+17
 18
 19
 20
 21
-22
 
 RS 0.632.20, annexe 1A.1
 RS 0.632.20, annexe 1A.1
@@ -482,13 +485,8 @@ RS 0.632.20, annexe 1A.4
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
-l’OMC sur les mesures sanitaires et phytosanitaires quant à l’application dudit
-Accord. Aux fins du présent chapitre et de toute communication sur des questions
-sanitaires et phytosanitaires entre les Parties, les définitions de l’Annexe A de
-l’Accord SPS et le glossaire des termes harmonisés des organisations internationales
-concernées s’appliquent.
 2. Les Parties coopèrent à la mise en œuvre effective de l’Accord SPS et des dispositions du présent article dans le but de faciliter leurs échanges commerciaux bilatéraux, sans préjudice de leur droit d’adopter des mesures nécessaires pour protéger la
 santé et la vie des personnes et des animaux ou préserver les végétaux et pour
 réaliser le niveau approprié de protection sanitaire et phytosanitaire.
@@ -499,7 +497,7 @@ toutefois réservé.
 4. Les Parties renforcent leur coopération dans le domaine des mesures sanitaires et
 phytosanitaires en vue d’améliorer leur compréhension mutuelle de leurs systèmes
 respectifs et d’optimiser leurs systèmes sanitaires et phytosanitaires.
-5. Chaque fois que la nécessité se présente, le Pérou et chaque Etat de l’AELE
+5. Chaque fois que la nécessité se présente, le Pérou et chaque État de l’AELE
 développent des accords bilatéraux, y compris entre leurs autorités réglementaires
 respectives, pour faciliter l’accès à leurs marchés respectifs.
 6. Les Parties s’entendent pour désigner et se communiquer l’une à l’autre, dès
@@ -519,26 +517,26 @@ en temps opportun, conformément à l’Accord SPS;
 (c) évaluer les progrès réalisés quant aux intérêts des Parties s’agissant de
 l’accès au marché;
 (d) discuter de développements futurs de l’Accord SPS;
-(e) considérer les obligations des Parties quant aux aspects sanitaires et phytosanitaires en vertu d’autres accords internationaux; et
+(e) considérer les obligations des Parties quant aux aspects sanitaires et phytosanitaires en vertu d’autres accords internationaux, et
 (f) instituer des groupes d’experts techniques selon les besoins.
-
-10
-
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
-
 Art. 2.14
-
-0.632.316.411
 
 Réglementations techniques
 
 1. Les droits et obligations des Parties concernant les réglementations techniques,
 les normes et l’évaluation de la conformité sont régis par l’Accord sur les obstacles
-techniques au commerce23 de l’OMC (ci-après dénommé «Accord OTC»), lequel est
+
+10
+
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
+
+0.632.316.411
+
+techniques au commerce22 de l’OMC (ci-après dénommé «Accord OTC»), lequel est
 incorporé au présent Accord et en fait partie intégrante mutatis mutandis.
 2. Les Parties renforcent leur coopération en matière de réglementations techniques,
 de normes et d’évaluation de la conformité, en vue d’améliorer la compréhension
-mutuelle de leurs systèmes respectifs et de faciliter l’accès à leurs marchés respectifs. A cette fin, elles coopèrent en particulier à:
+mutuelle de leurs systèmes respectifs et de faciliter l’accès à leurs marchés respectifs. À cette fin, elles coopèrent en particulier à:
 (a) renforcer le rôle des normes internationales comme base des réglementations
 techniques, y compris les procédures d’évaluation de la conformité;
 (b) promouvoir l’accréditation des organismes d’évaluation de la conformité sur
@@ -546,7 +544,7 @@ la base des normes et des guides pertinents de l’Organisation internationale
 de normalisation (ISO) et de la Commission électrotechnique internationale
 (CEI);
 (c) promouvoir l’acceptation mutuelle de résultats d’évaluation de la conformité
-obtenus par les organismes chargés de cette évaluation et qui ont été reconnus en vertu d’un accord multilatéral approprié entre leurs systèmes ou organismes respectifs d’accréditation; et
+obtenus par les organismes chargés de cette évaluation et qui ont été reconnus en vertu d’un accord multilatéral approprié entre leurs systèmes ou organismes respectifs d’accréditation, et
 (d) améliorer la transparence dans le développement des réglementations techniques et des procédures d’évaluation de la conformité des Parties, notamment dans le but de garantir que toutes les réglementations techniques adoptées soient officiellement publiées dans internet, libre d’accès au public. Si
 une Partie détient, à l’un des points d’entrée, des marchandises originaires
 du territoire d’une autre Partie, parce que l’on a décelé une non-conformité
@@ -564,7 +562,10 @@ demandes dans les 60 jours.
 l’Accord OTC qui sont susceptibles d’affecter ou d’avoir affecté l’accès à son marché, elle peut requérir, par l’intermédiaire du point de contact institué en vertu de
 l’al. 3, des consultations techniques en vue de trouver une solution appropriée en
 conformité avec l’Accord OTC. De telles consultations, qui peuvent avoir lieu au
-23
+sein ou hors du cadre du Comité mixte, sont conduites dans un délai de 40 jours à
+compter de la réception de la demande. Des consultations peuvent aussi être menées
+
+22
 
 RS 0.632.20, annexe 1A.6
 
@@ -572,20 +573,17 @@ RS 0.632.20, annexe 1A.6
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
-sein ou hors du cadre du Comité mixte, sont conduites dans un délai de 40 jours à
-compter de la réception de la demande. Des consultations peuvent aussi être menées
 par téléphone ou vidéoconférence. Les consultations au sein du Comité mixte doivent constituer des consultations au sens de l’art. 12.5 (Consultations).
 Art. 2.15
 
 Subventions et mesures compensatoires
 
-1. Les droits et obligations concernant les subventions et les mesures compensatoires sont régis par les art. VI et XVI du GATT de 199424 et par l’Accord de l’OMC
-sur les subventions et les mesures compensatoires25, sous réserve des dispositions
-prévues à l’al. 2.
+1. Les droits et obligations concernant les subventions et les mesures compensatoires sont régis par les art. VI et XVI du GATT de 199423 et par l’Accord de
+l’OMC sur les subventions et les mesures compensatoires24, sous réserve des dispositions prévues à l’al. 2.
 2. Avant qu’une Partie n’entame une enquête visant à déterminer l’existence, le
-degré et l’impact de toute subvention alléguée au Pérou ou dans un Etat de l’AELE,
+degré et l’impact de toute subvention alléguée au Pérou ou dans un État de l’AELE,
 conformément à l’art. 11 de l’Accord sur les subventions et les mesures compensatoires de l’OMC, la Partie qui envisage une telle enquête le notifie par écrit à la
 Partie dont les marchandises seraient soumises à l’enquête et elle ménage une période de consultations de 30 jours pour trouver une solution acceptable de part et
 d’autre. Les consultations ont lieu au sein des autorités compétentes des Parties,
@@ -598,8 +596,8 @@ Art. 2.16
 Mesures antidumping
 
 1. Les droits et les obligations concernant l’application des mesures antidumping
-sont régis par l’art. VI du GATT de 199426 et par l’Accord sur la mise en œuvre
-de l’art. VI du GATT de 199427 (ci-après dénommé «l’Accord antidumping de
+sont régis par l’art. VI du GATT de 199425 et par l’Accord sur la mise en œuvre
+de l’art. VI du GATT de 199426 (ci-après dénommé «l’Accord antidumping de
 l’OMC»), sous réserve des dispositions prévues à l’al. 2.
 2. Avant d’entamer une enquête en vertu de l’Accord antidumping de l’OMC, et
 lorsqu’elle a reçu une demande proprement documentée, la Partie adresse une notification écrite à l’autre Partie dont le produit est soupçonné faire l’objet de dumping,
@@ -612,10 +610,10 @@ encore nécessaire pour réaliser les objectifs de la politique des Parties.
 4. Le chap. 12 (Règlement des différends) ne s’applique pas au présent article,
 hormis à son al. 2.
 
+23
 24
 25
 26
-27
 
 12
 
@@ -624,7 +622,7 @@ RS 0.632.20, annexe 1A.13
 RS 0.632.20, annexe 1A.1
 RS 0.632.20, annexe 1A.8
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 Art. 2.17
 
@@ -633,13 +631,13 @@ Art. 2.17
 Mesures de sauvegarde globales
 
 1. Les Parties confirment leurs droits et obligations conformément à l’art. XIX du
-GATT de 199428 et de l’Accord sur les mesures de sauvegarde29 de l’OMC (ci-après
+GATT de 199427 et de l’Accord sur les mesures de sauvegarde28 de l’OMC (ci-après
 dénommé «l’Accord sur les sauvegardes»).
 2. En prenant des mesures en vertu des dispositions de l’OMC visées à l’al. 1, une
 Partie peut exclure d’importer un produit originaire de l’une ou de plusieurs Parties
 si ces importations causent ou menacent de causer en elles-mêmes de graves préjudices. La Partie qui prend une telle mesure procède à une telle exclusion en conformité avec la jurisprudence de l’OMC.
 3. Aucune Partie n’applique simultanément pour le même produit:
-(a) une mesure de sauvegarde bilatérale; et
+(a) une mesure de sauvegarde bilatérale, et
 (b) une mesure relevant de l’art. XIX du GATT de 1994 et de l’Accord sur les
 sauvegardes.
 Art. 2.18
@@ -654,18 +652,18 @@ pour le prévenir, tout en respectant les conditions fixées par le présent art
 2. Aux fins du présent article:
 (a) «période de transition» signifie dix ans à compter de l’entrée en vigueur du
 présent Accord. Pour les marchandises de l’Annexe VIII (Produits industriels) dont l’élimination des tarifs dure plus de dix ans, «période de transition» signifie la période prévue selon ladite liste pour éliminer les tarifs des
-marchandises considérées; et
+marchandises considérées, et
 (b) est réputée «cause substantielle» une cause plus importante que toute autre
 cause.
 3. Des mesures de sauvegarde ne sont prises que si la preuve est clairement fournie,
-sur la base d’une enquête conduite conformément aux procédures et selon les définitions prévues aux art. 3 et 4 de l’Accord sur les sauvegardes30, que l’accroissement
+sur la base d’une enquête conduite conformément aux procédures et selon les définitions prévues aux art. 3 et 4 de l’Accord sur les sauvegardes29, que l’accroissement
 des importations a causé ou menace de causer un préjudice sérieux.
 4. La Partie qui a l’intention de prendre ou d’étendre une mesure de sauvegarde au
 sens du présent article le notifie aux autres Parties immédiatement, dans tous les cas
 au plus tard 30 jours avant de prendre la mesure visée. La notification contient toute
+27
 28
 29
-30
 
 RS 0.632.20, annexe 1A.1
 RS 0.632.20, annexe 1A.14
@@ -675,7 +673,7 @@ RS 0.632.20, annexe 1A.14
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 information pertinente, notamment la preuve que l’accroissement des importations a
 causé ou menace de causer un préjudice sérieux, une description précise du produit
@@ -690,7 +688,7 @@ de sauvegarde bilatérale.
 6. Si les conditions visées aux al. 1 et 3 sont remplies, la Partie importatrice peut,
 dans la mesure requise pour prévenir un préjudice sérieux ou la menace d’un tel
 préjudice, ou pour y remédier:
-(a) suspendre la réduction supplémentaire de tout taux de droits de douane prévu par le présent Accord pour le produit en question; ou
+(a) suspendre la réduction supplémentaire de tout taux de droits de douane prévu par le présent Accord pour le produit en question, ou
 (b) relever le taux de droits de douane du produit concerné à un niveau qui
 n’excèdera pas la plus faible valeur entre:
 (i) le taux NPF appliqué en vigueur au moment où la mesure est imposée,
@@ -703,7 +701,7 @@ prévenir un préjudice sérieux ou y remédier et pour faciliter un ajustement;
 (b) pour une période excédant deux ans. Cette période peut être étendue de un
 an au plus si l’autorité compétente détermine, en conformité avec les procédures présentées aux al. 3 et 4, que la mesure continue d’être nécessaire pour
 prévenir un préjudice sérieux ou y remédier et à faciliter un ajustement, la
-preuve étant donnée que l’industrie domestique est en voie d’ajustement; ou
+preuve étant donnée que l’industrie domestique est en voie d’ajustement, ou
 (c) au-delà du terme de la période de transition.
 8. Aucune mesure de sauvegarde bilatérale n’est appliquée à l’importation d’un
 produit qui a fait antérieurement l’objet d’une telle mesure.
@@ -714,24 +712,24 @@ faciliter une résolution mutuellement acceptable de la question. La Partie qui 
 engagé la mesure de sauvegarde informe en outre les Parties des résultats de ces
 consultations. En l’absence d’une telle résolution de la question, la Partie importatrice peut adopter une mesure en vertu de l’al. 6.
 10. En l’absence d’une compensation mutuellement acceptée, au sens de l’al. 5, la
-Partie dont le produit est visé par la mesure peut prendre des mesures compensatoires. Les mesures de sauvegarde et compensatoires sont immédiatement notifiées aux
+Partie dont le produit est visé par la mesure peut prendre des mesures compensatoires. Les mesures de sauvegarde et compensatoires sont immédiatement notifiées
 14
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
-autres Parties. Lors du choix des mesures de sauvegarde et compensatoires, priorité
-est donnée à celles qui perturbent le moins le fonctionnement du présent Accord.
-Une mesure compensatoire consiste normalement en la suspension de concessions
-dont l’impact commercial est équivalent ou en concessions correspondant en substance à la valeur des droits additionnels attendus de la mesure de sauvegarde. La
-Partie qui prend une telle mesure l’applique uniquement durant le temps nécessaire à
-réaliser l’impact commercial équivalent et, dans tous les cas de figure, elle ne la
-maintient pas au-delà de la période d’application de la mesure visée à l’al. 6.
+aux autres Parties. Lors du choix des mesures de sauvegarde et compensatoires,
+priorité est donnée à celles qui perturbent le moins le fonctionnement du présent
+Accord. Une mesure compensatoire consiste normalement en la suspension de
+concessions dont l’impact commercial est équivalent ou en concessions correspondant en substance à la valeur des droits additionnels attendus de la mesure de sauvegarde. La Partie qui prend une telle mesure l’applique uniquement durant le temps
+nécessaire à réaliser l’impact commercial équivalent et, dans tous les cas de figure,
+elle ne la maintient pas au-delà de la période d’application de la mesure visée à l’al.
+6.
 11. Afin de faciliter les ajustements, lorsque la durée attendue d’une mesure de
 sauvegarde est d’un an ou plus, la Partie qui l’applique la libéralise progressivement
 à intervalles réguliers pendant la période d’application
-12. A l’expiration de la mesure, le taux des droits de douane est celui qui aurait été
+12. À l’expiration de la mesure, le taux des droits de douane est celui qui aurait été
 en vigueur si la mesure n’avait pas été appliquée.
 13. Si les circonstances sont critiques et qu’un délai entraînerait un dommage difficile à réparer, une Partie peut prendre une mesure de sauvegarde provisoire, suite à
 une preuve préliminaire claire démontrant que l’accroissement des importations
@@ -746,17 +744,17 @@ compte dans le calcul de la durée de la mesure visée à l’al. 7 et de toute 
 (b) une mesure de sauvegarde provisoire ne peut être imposée qu’à titre
 d’augmentation des droits de douane au sens de l’al. 6. Tout droit additionnel effectivement payé est rapidement remboursé et toute garantie est libérée
 si l’enquête décrite à l’al. 3 ne révèle pas que les conditions de l’al. 1 sont
-remplies; et
+remplies, et
 (c) toute compensation ou mesure compensatoire mutuellement entendue est
 basée sur la période totale d’application de la mesure de sauvegarde provisoire et de la mesure de sauvegarde.
 Art. 2.19
 
 Exceptions générales
 
-Aux fins du présent chapitre, les droits et obligations des Parties quant aux exceptions générales sont régis par l’art. XX du GATT de 199431, qui est incorporé au
+Aux fins du présent chapitre, les droits et obligations des Parties quant aux exceptions générales sont régis par l’art. XX du GATT de 199430, qui est incorporé au
 présent Accord et en fait partie intégrante mutatis mutandis.
 
-31
+30
 
 RS 0.632.20, annexe 1A.1
 
@@ -765,11 +763,11 @@ RS 0.632.20, annexe 1A.1
 0.632.316.411
 Art. 2.20
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Exceptions concernant la sécurité
 
-Aux fins du présent chapitre, les droits et obligations des Parties quant aux exceptions en matière de sécurité sont régis par l’art. XXI du GATT de 199432, qui est
+Aux fins du présent chapitre, les droits et obligations des Parties quant aux exceptions en matière de sécurité sont régis par l’art. XXI du GATT de 199431, qui est
 incorporé au présent Accord et en fait partie intégrante mutatis mutandis.
 
 Chapitre 3
@@ -780,7 +778,7 @@ Champ d’application
 
 1. Les produits agricoles transformés sont régis par le chap. 2 (Commerce des
 marchandises), à moins que le présent chapitre n’en dispose autrement.
-2. Les Parties réaffirment leurs droits et obligations en vertu de l’Accord sur l’agriculture33 de l’OMC.
+2. Les Parties réaffirment leurs droits et obligations en vertu de l’Accord sur l’agriculture32 de l’OMC.
 Art. 3.2
 
 Mesures de compensation des prix
@@ -795,33 +793,33 @@ Art. 3.3
 Concessions tarifaires
 
 1. Tenant compte des dispositions prévues à l’art. 3.2 (Mesures de compensation
-des prix), les Etats de l’AELE accordent, pour les produits énumérés dans l’appendice 1 de l’Annexe III (Produits agricoles transformés) originaires du Pérou, un
+des prix), les États de l’AELE accordent, pour les produits énumérés dans l’appendice 1 de l’Annexe III (Produits agricoles transformés) originaires du Pérou, un
 traitement non moins favorable que celui accordé à l’Union européenne.
 2. En se fondant sur toute réduction de droits de douane à l’importation accordée au
-Pérou par les Etats de l’AELE, au sens de l’al. 1, le Pérou réduit réciproquement ses
+Pérou par les États de l’AELE, au sens de l’al. 1, le Pérou réduit réciproquement ses
 droits de douane sur les importations. Cette réduction est proportionnelle à la plus
 faible réduction accordée au Pérou par un pays membre de l’AELE.
-3. Pour les produits énumérés dans l’appendice 2 de l’Annexe III (Produits agricoles transformés) qui sont originaires d’un Etat de l’AELE, le Pérou réduit ses droits
-de douane à l’importation dans la proportion qui s’y trouve spécifiée.
+3. Pour les produits énumérés dans l’appendice 2 de l’Annexe III (Produits agricoles transformés) qui sont originaires d’un État de l’AELE, le Pérou réduit ses
+droits de douane à l’importation dans la proportion qui s’y trouve spécifiée.
 Art. 3.4
 
 Subventions à l’exportation de produits agricoles
 
 1. Nonobstant l’art. 3.1, al. 2, les Parties s’engagent à ne pas adopter, maintenir,
 introduire ou réintroduire de subventions à l’exportation, telles que définies dans
+31
 32
-33
 
 16
 
 RS 0.632.20, annexe 1A.1
 RS 0.632.20, annexe 1A.3
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
-l’Accord sur l’agriculture34 de l’OMC, dans leur commerce de produits bénéficiant
+l’Accord sur l’agriculture33 de l’OMC, dans leur commerce de produits bénéficiant
 de concessions tarifaires conformément au présent Accord.
 2. Si une Partie adopte, maintient, introduit ou réintroduit des subventions à l’exportation pour un produit faisant l’objet de concessions tarifaires conformément à
 l’art. 3.3 (Concessions tarifaires), l’autre Partie peut relever le taux de droit de
@@ -838,17 +836,17 @@ Art. 3.6
 
 Notification
 
-1. Les Etats de l’AELE notifient précocement au Pérou, au plus tard 30 jours après
+1. Les États de l’AELE notifient précocement au Pérou, au plus tard 30 jours après
 l’entrée en vigueur du présent Accord, toutes les mesures appliquées en vertu de
 l’art. 3.2 (Mesures de compensation des prix).
-2. Les Etats de l’AELE informent le Pérou de tout changement survenant dans le
+2. Les États de l’AELE informent le Pérou de tout changement survenant dans le
 traitement accordé à l’Union européenne.
 Art. 3.7
 
 Consultations
 
-Le Pérou et les Etats de l’AELE réexaminent périodiquement le développement de
-leur commerce des produits agricoles transformés couverts par le présent chapitre. A
+Le Pérou et les États de l’AELE réexaminent périodiquement le développement de
+leur commerce des produits agricoles transformés couverts par le présent chapitre. À
 la lumière de ces examens et compte tenu des arrangements entre les Parties et
 l’Union européenne ou au sein de l’OMC, les Parties décident des éventuelles modifications à apporter au présent chapitre.
 
@@ -859,14 +857,14 @@ Art. 4.1
 Commerce des services
 
 1. Les Parties réaffirment les droits et obligations existant entre elles conformément
-aux dispositions de l’AGCS35.
+aux dispositions de l’AGCS34.
 2. Les Parties reconnaissent l’importance croissante du commerce des services dans
 leurs économies. Par leurs efforts visant à développer et élargir progressivement leur
 coopération, elles entendent œuvrer de concert en vue de créer les conditions les
 plus favorables pour poursuivre la libéralisation de leurs marchés et accroître leur
 ouverture mutuelle pour le commerce des services.
+33
 34
-35
 
 RS 0.632.20, annexe 1A.3
 RS 0.632.20, annexe 1.B
@@ -875,7 +873,7 @@ RS 0.632.20, annexe 1.B
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 3. Les Parties peuvent examiner conjointement au sein du Comité mixte toute
 question liée aux mesures affectant le commerce des services.
@@ -888,7 +886,7 @@ Art. 4.2
 Reconnaissance
 
 1. S’agissant d’assurer le respect, en totalité ou en partie, de ses normes ou critères
-concernant la délivrance d’autorisations, de licences ou de certificats pour les fournisseurs de services36, et sous réserve des exigences visées à l’al. 3, chaque Partie
+concernant la délivrance d’autorisations, de licences ou de certificats pour les fournisseurs de services35, et sous réserve des exigences visées à l’al. 3, chaque Partie
 considère dûment toute demande d’une autre Partie de reconnaître l’éducation ou
 l’expérience acquise, les prescriptions remplies, ou les licences ou certificats accordés sur le territoire de cette autre Partie. Cette reconnaissance peut se fonder sur un
 accord ou arrangement avec cette autre Partie ou être accordée de manière autonome.
@@ -907,7 +905,7 @@ concernant la délivrance d’autorisations, de licences ou de certificats pour 
 contient des droits et obligations supplémentaires concernant la reconnaissance des
 qualifications des fournisseurs de services des Parties.
 
-36
+35
 
 18
 
@@ -915,7 +913,7 @@ Aux fins du présent article et de l’Annexe X (Reconnaissance des qualificatio
 fournisseurs de services), «fournisseur de services» signifie toute personne qui fournit ou
 cherche à fournir un service.
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
@@ -933,10 +931,10 @@ Définitions
 
 1. Aux fins du présent chapitre:
 (a) «personne morale d’une Partie» signifie toute personne morale constituée ou
-autrement organisée conformément à la législation du Pérou ou d’un Etat de
+autrement organisée conformément à la législation du Pérou ou d’un État de
 l’AELE, qui est engagée dans des opérations économiques réelles au Pérou ou
-dans l’Etat de l’AELE concerné;
-(b) «personne physique» signifie un ressortissant du Pérou ou d’un Etat de
+dans l’État de l’AELE concerné;
+(b) «personne physique» signifie un ressortissant du Pérou ou d’un État de
 l’AELE, conformément à leur législation respective;
 (c) «présence commerciale» désigne tout type d’établissement commercial ou
 professionnel, y compris sous la forme:
@@ -959,13 +957,13 @@ Réserves
 
 1. Le traitement national visé à l’art. 5.3 (Traitement national) ne s’applique pas:
 (a) à toute réserve indiquée par une Partie dans l’Annexe XI (Réserves);
-(b) à la modification d’une réserve visée à la let. a, pour autant que cette modification n’augmente pas la non-conformité de la réserve avec l’art. 5.3 (Traitement national); et
+(b) à la modification d’une réserve visée à la let. a, pour autant que cette modification n’augmente pas la non-conformité de la réserve avec l’art. 5.3 (Traitement national), et
 
 19
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 (c) à toute nouvelle réserve adoptée par une Partie conformément à l’al. 4 et introduite dans l’annexe XI (Réserves), à condition que cette réserve n’affecte
 pas le niveau général des engagements de cette Partie en vertu du présent
@@ -1006,21 +1004,21 @@ Art. 5.7
 
 Relation avec d’autres accords internationaux
 
-Les dispositions du présent chapitre s’appliquent sans préjudice des droits et obligations des Parties en vertu d’autres accords internationaux sur l’investissement auxquels sont parties le Pérou et un Etat de l’AELE. Il est entendu qu’aucun mécanisme
+Les dispositions du présent chapitre s’appliquent sans préjudice des droits et obligations des Parties en vertu d’autres accords internationaux sur l’investissement auxquels sont parties le Pérou et un État de l’AELE. Il est entendu qu’aucun mécanisme
 20
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
 de règlement des différends d’un accord de protection des investissements auquel le
-Pérou et un Etat de l’AELE sont parties n’est applicable aux violations alléguées du
+Pérou et un État de l’AELE sont parties n’est applicable aux violations alléguées du
 présent chapitre.
 Art. 5.8
 
 Exception
 
-L’exception visée à l’art. XIV, let. d, de l’AGCS37 est incorporée au présent chapitre
+L’exception visée à l’art. XIV, let. d, de l’AGCS36 est incorporée au présent chapitre
 et en fait partie intégrante mutatis mutandis.
 Art. 5.9
 
@@ -1048,13 +1046,13 @@ plus étendue que ne le prescrit le présent chapitre, à condition que cette pr
 contrevienne pas aux dispositions qu’il prévoit.
 3. Les Parties accordent aux ressortissants des autres Parties un traitement non
 moins favorable que celui qu’elles accordent à leurs propres ressortissants en ce qui
-concerne la protection38 de la propriété intellectuelle, sous réserve des exceptions
-déjà prévues aux art. 3 et 5 de l’Accord sur les aspects des droits de propriété intellectuelle qui touchent au commerce39 (ci-après dénommé «Accord sur les ADPIC»).
+concerne la protection37 de la propriété intellectuelle, sous réserve des exceptions
+déjà prévues aux art. 3 et 5 de l’Accord sur les aspects des droits de propriété intellectuelle qui touchent au commerce38 (ci-après dénommé «Accord sur les ADPIC»).
 
+36
 37
-38
 
-39
+38
 
 RS 0.632.20, annexe 1.B
 Aux fins des al. 3 et 4, la «protection» englobera les questions concernant l’existence,
@@ -1066,7 +1064,7 @@ RS 0.632.20, annexe 1.C
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 4. En ce qui concerne la protection de la propriété intellectuelle, tous avantages,
 faveurs, privilèges ou immunités accordés par une Partie aux ressortissants de tout
@@ -1082,12 +1080,13 @@ Art. 6.2
 
 Principes de base
 
-1. Conformément à l’art. 7 de l’Accord sur les ADPIC40, les Parties reconnaissent
+1. Conformément à l’art. 7 de l’Accord sur les ADPIC39, les Parties reconnaissent
 que la protection et le respect des droits de propriété intellectuelle devraient contribuer à la promotion de l’innovation technologique ainsi qu’au transfert et à la diffusion de la technologie, à l’avantage mutuel de ceux qui génèrent et de ceux qui
 utilisent des connaissances techniques et d’une manière propice au bien-être social et
 à la prospérité économique, et à assurer un équilibre des droits et des obligations.
 2. Les Parties reconnaissent que le transfert technologique contribue à renforcer les
-capacités nationales dans le but de constituer une base technologique solide et viable.
+capacités nationales dans le but de constituer une base technologique solide et
+viable.
 3. Les Parties reconnaissent l’impact des technologies de l’information et de la
 communication sur la création et l’utilisation des œuvres littéraires et artistiques.
 4. Conformément à l’art. 8, al. 1 de l’Accord sur les ADPIC, les Parties pourront,
@@ -1106,13 +1105,13 @@ Définition de la propriété intellectuelle
 Aux fins du présent Accord, l’expression «propriété intellectuelle» désigne tous les
 secteurs de la propriété intellectuelle qui font l’objet des art. 6.6 (Marques de fabrique ou de commerce) à 6.11 (Renseignements non divulgués et mesures liées à
 certains produits réglementés).
-40
+39
 
 22
 
 RS 0.632.20, annexe 1.C
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 Art. 6.4
 
@@ -1122,31 +1121,31 @@ Conventions internationales
 
 1. Sans préjudice des droits et obligations prévus au présent chapitre, les Parties
 réaffirment leurs droits et obligations existants, y compris le droit d’appliquer les
-exceptions et de faire usage des flexibilités découlant de l’Accord sur les ADPIC41,
+exceptions et de faire usage des flexibilités découlant de l’Accord sur les ADPIC40,
 de tout autre accord multilatéral relatif à la propriété intellectuelle et des accords
-administrés par l’Organisation mondiale de la propriété intellectuelle42 (ci-après
+administrés par l’Organisation mondiale de la propriété intellectuelle41 (ci-après
 dénommée «OMPI») auxquels elles sont Parties, en particulier des accords suivants:
-(a) Convention de Paris du 20 mars 1883 pour la protection de la propriété industrielle (Acte de Stockholm, 1967)43, ci-après désignée par «Convention
+(a) Convention de Paris du 20 mars 1883 pour la protection de la propriété industrielle (Acte de Stockholm, 1967)42, ci-après désignée par «Convention
 de Paris»;
-(b) Convention de Berne du 9 septembre 1886 pour la protection des œuvres littéraires et artistiques (Acte de Paris, 1971)44; et
+(b) Convention de Berne du 9 septembre 1886 pour la protection des œuvres littéraires et artistiques (Acte de Paris, 1971)43, et
 (c) Convention internationale du 26 octobre 1961 sur la protection des artistes
-interprètes ou exécutants des producteurs de phonogrammes et des organismes de radiodiffusion (Convention de Rome)45.
+interprètes ou exécutants des producteurs de phonogrammes et des organismes de radiodiffusion (Convention de Rome)44.
 2. Les Parties au présent Accord qui ne sont pas parties à l’un ou à plusieurs des
 accords multilatéraux énumérés ci-après les ratifieront ou y adhéreront dès l’entrée
 en vigueur du présent Accord:
 (a) Traité de Budapest du 28 avril 1977 sur la reconnaissance internationale du
-dépôt des micro-organismes aux fins de la procédure en matière de brevets46;
-(b) Convention internationale pour la protection des nouvelles variétés de plantes, 1978 (Convention UPOV de 1978)47, ou de la Convention internationale
-pour la protection des nouvelles variétés de plantes, 1991 (Convention
-UPOV 1991)48; et
-(c) Traité de coopération du 19 juin 1970 en matière de brevets49 (Acte de Washington, modifié en 1979 et modifié en 1984).
+dépôt des micro-organismes aux fins de la procédure en matière de brevets45;
+(b) Convention internationale pour la protection des nouvelles variétés de
+plantes, 1978 (Convention UPOV de 1978)46, ou de la Convention internationale pour la protection des nouvelles variétés de plantes, 1991 (Convention UPOV 1991)47, et
+(c) Traité de coopération du 19 juin 1970 en matière de brevets48 (Acte de Washington, modifié en 1979 et modifié en 1984).
 3. Les Parties au présent Accord qui ne sont pas parties à l’un ou à plusieurs des
 accords multilatéraux énumérés ci-après les ratifieront ou y adhéreront dans un délai
 d’un an à compter de l’entrée en vigueur du présent Accord:
 (a) Traité de l’OMPI du 20 décembre 1996 sur les interprétations et exécutions
 et les phonogrammes (WPPT pour «WIPO Performances and Phonograms
-Treaty»)50; et
+Treaty»)49, et
 
+40
 41
 42
 43
@@ -1156,7 +1155,6 @@ Treaty»)50; et
 47
 48
 49
-50
 
 RS 0.632.20, annexe 1.C
 RS 0.230
@@ -1173,15 +1171,15 @@ RS 0.231.171.1
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 (b) Traité de l’OMPI du 20 décembre 1996 sur le droit d’auteur (WCT pour
-«WIPO Copyright Treaty»)51.
+«WIPO Copyright Treaty»)50.
 4. Les Parties s’acquitteront aussi tôt que possible des actions nécessaires pour que
 leurs autorités nationales compétentes examinent l’adhésion à l’Acte de Genève
 (1999) de l’Arrangement de La Haye concernant l’enregistrement international des
-dessins et modèles industriels52 et l’adhésion au Protocole du 27 juin 1989 relatif à
-l’Arrangement de Madrid concernant l’enregistrement international des marques53.
+dessins et modèles industriels51 et l’adhésion au Protocole du 27 juin 1989 relatif à
+l’Arrangement de Madrid concernant l’enregistrement international des marques52.
 5. Les Parties au présent Accord pourront convenir, sur la base d’un consentement
 mutuel, d’un échange de vues entre experts consacré aux activités relatives à des
 conventions internationales existantes ou futures sur les droits de propriété intellectuelle et sur toute autre question liée aux droits de propriété intellectuelle sur
@@ -1192,7 +1190,7 @@ Mesures relatives à la biodiversité
 
 1. Les Parties réaffirment leurs droits souverains sur leurs ressources naturelles et
 reconnaissent leurs droits et obligations, tels que les définit la Convention sur la
-diversité biologique54, en ce qui concerne l’accès aux ressources génétiques et le
+diversité biologique53, en ce qui concerne l’accès aux ressources génétiques et le
 partage juste et équitable des avantages découlant de l’exploitation de ces ressources
 génétiques.
 2. Les Parties reconnaissent l’importance et la valeur de leur diversité biologique et
@@ -1204,19 +1202,17 @@ pratiques quant à la conservation et à l’utilisation durable des ressources 
 et génétiques et, de manière générale, la contribution des connaissances traditionnelles de leurs communautés autochtones et locales à la culture et au développement
 économique et social des nations.
 4. Les Parties examinent s’il convient de collaborer dans les cas de non observation
-des dispositions légales applicables à l’accès aux ressources génétiques et aux
-connaissances, innovations et pratiques traditionnelles.
+des dispositions légales applicables à l’accès aux ressources génétiques et aux connaissances, innovations et pratiques traditionnelles.
 5. Conformément à leurs dispositions légales nationales, les Parties exigent que les
 demandes de brevets contiennent une déclaration de l’origine ou de la source de la
 ressource génétique à laquelle l’inventeur ou le déposant de demande de brevet a eu
 accès. Dans la mesure où leur législation le prévoit, les Parties exigent aussi le
 consentement préalable donné en connaissance de cause («prior informed consent»,
-PIC) et elles appliquent, le cas échéant, les dispositions du présent article aux
-connaissances traditionnelles.
+PIC) et elles appliquent, le cas échéant, les dispositions du présent article aux connaissances traditionnelles.
+50
 51
 52
 53
-54
 
 24
 
@@ -1225,7 +1221,7 @@ RS 0.232.121.4
 RS 0.232.112.4
 RS 0.451.43
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
@@ -1236,14 +1232,14 @@ source. Le juge peut ordonner la publication de la décision.
 7. Si la législation de l’une des Parties le prévoit:
 (a) l’accès aux ressources génétiques est soumis au consentement préalable
 donné en connaissance de cause de la Partie qui aura fourni les ressources
-génétiques; et
+génétiques, et
 (b) l’accès aux connaissances traditionnelles des communautés autochtones et
 locales associées auxdites ressources est soumis à l’approbation et à la participation de ces communautés.
 8. Chaque Partie prend des mesures politiques, légales et administratives dans le but
 de faciliter l’application des termes et conditions d’accès établis par les Parties pour
 lesdites ressources génétiques.
 9. Les Parties affirment et reconnaissent leurs droits et obligations mutuels existants
-en vertu du Traité international sur les ressources phytogénétiques pour l’alimentation et l’agriculture55 de l’Organisation pour l’alimentation et l’agriculture.
+en vertu du Traité international sur les ressources phytogénétiques pour l’alimentation et l’agriculture54 de l’Organisation pour l’alimentation et l’agriculture.
 10. Les Parties prennent des mesures législatives, administratives ou politiques,
 selon les cas, dans le but de garantir le partage juste et équitable des avantages
 découlant de l’exploitation des ressources génétiques ou des connaissances traditionnelles qui leur sont associées. Un tel partage repose sur des termes mutuellement
@@ -1266,10 +1262,10 @@ Parties pourront exiger, comme condition de l’enregistrement, que les signes s
 perceptibles visuellement.
 2. Les Parties utilisent la classification internationale des produits et des services
 aux fins de l’enregistrement des marques (ci-après désignée par «classification
-internationale»), établie par l’Arrangement de Nice du 15 juin 195756 et ses amendements entrés en vigueur pour catégoriser les produits et les services auxquels les
+internationale»), établie par l’Arrangement de Nice du 15 juin 195755 et ses amendements entrés en vigueur pour catégoriser les produits et les services auxquels les
 marques doivent s’appliquer.
+54
 55
-56
 
 RS 0.910.6
 RS 0.232.112.7
@@ -1278,7 +1274,7 @@ RS 0.232.112.7
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 3. Les classes de produits et de services de la classification internationale visée à
 l’al. 2 ne sont pas utilisées pour déterminer si les produits ou les services cités pour
@@ -1296,10 +1292,10 @@ et les indications de provenance
 
 1. Les Parties au présent Accord garantissent dans leur législation nationale des
 moyens adéquats et efficaces pour protéger les indications géographiques, y compris
-les appellations d’origine57 et les indications de provenance.
+les appellations d’origine56 et les indications de provenance.
 2. Aux fins du présent chapitre:
 (a) «indications géographiques» signifie indications servant à identifier un produit comme étant originaire du territoire d’une Partie, ou d’une région ou localité de ce territoire, dans les cas où une qualité, réputation ou autre caractéristique déterminée du produit peut être attribuée essentiellement à cette
-origine géographique; et
+origine géographique, et
 (b) «indications de provenance», signifie les noms, expressions, images, pavillons ou signes constituant des références directes ou indirectes à un pays,
 une région, une localité ou une place particuliers en tant qu’origine géographique de produits ou de services. Rien, dans le présent Accord, n’exige
 d’une Partie qu’elle modifie sa législation si, à la date d’entrée en vigueur du
@@ -1309,10 +1305,12 @@ origine géographique.
 3. Une indication de provenance ne pourra pas être utilisée au cours d’opérations
 commerciales pour un produit ou un service si cette indication est fausse ou trompeuse en ce qui concerne son origine géographique, ou si son utilisation est susceptible de provoquer une confusion parmi le public quant à l’origine géographique
 dudit produit ou service, ou si elle constitue un acte de concurrence déloyale au sens
-de l’art. 10bis de la Convention de Paris58.
+de l’art. 10bis de la Convention de Paris57.
+4. Sans préjudice de l’art. 23 de l’Accord sur les ADPIC58, les Parties prévoient les
+moyens juridiques permettant aux parties intéressées d’empêcher l’utilisation d’une
+56
 
 57
-
 58
 
 26
@@ -1321,13 +1319,12 @@ Pour plus de certitude: si l’une ou l’autre des Parties prévoit, dans sa l�
 des dispositions en vue de protéger les appellations d’origine, rien dans le présent Accord
 n’exigera leur modification.
 RS 0.232.04
+RS 0.632.20, annexe 1.C
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
-4. Sans préjudice de l’art. 23 de l’Accord sur les ADPIC59, les Parties prévoient les
-moyens juridiques permettant aux parties intéressées d’empêcher l’utilisation d’une
 indication géographique pour des produits identiques ou similaires, non originaires
 du lieu indiqué par l’indication géographique en question, utilisation telle qu’elle
 induit en erreur ou provoque la confusion parmi le public quant à l’origine géographique du produit ou qu’elle constitue un acte de concurrence déloyale au sens de
@@ -1366,20 +1363,17 @@ de brevet sans discrimination quant au lieu de l’invention, au domaine technol
 et au fait que les produits sont importés ou sont d’origine nationale.
 2. Chaque Partie pourra exclure de la brevetabilité les inventions dont il est nécessaire d’empêcher l’exploitation commerciale sur leur territoire pour protéger l’ordre
 public ou la moralité, y compris pour protéger la santé et la vie des personnes et des
-59
-
-RS 0.632.20, annexe 1.C
+animaux ou préserver les végétaux, ou pour éviter de graves atteintes à l’environnement, à condition que cette exclusion ne tienne pas uniquement au fait que
+l’exploitation est interdite par sa législation.
 
 27
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
-animaux ou préserver les végétaux, ou pour éviter de graves atteintes à l’environnement, à condition que cette exclusion ne tienne pas uniquement au fait que
-l’exploitation est interdite par sa législation.
 3. Chaque Partie peut aussi exclure de la brevetabilité:
-(a) les méthodes diagnostiques, thérapeutiques et chirurgicales pour le traitement des personnes ou des animaux; et
+(a) les méthodes diagnostiques, thérapeutiques et chirurgicales pour le traitement des personnes ou des animaux, et
 (b) les végétaux et les animaux autres que les micro-organismes et les procédés
 essentiellement biologiques d’obtention de végétaux ou d’animaux autres
 que les procédés non biologiques et microbiologiques. Toutefois, les Parties
@@ -1408,47 +1402,47 @@ Art. 6.11
 Renseignements non divulgués et mesures liées à certains produits
 réglementés
 
-1. Les Parties au présent Accord protègent les renseignements non divulgués
-conformément à l’art. 39 de l’Accord sur les ADPIC60.
+1. Les Parties au présent Accord protègent les renseignements non divulgués conformément à l’art. 39 de l’Accord sur les ADPIC59.
 2. Lorsqu’une Partie subordonne l’autorisation de mise sur le marché de produits
 pharmaceutiques ou de produits chimiques pour l’agriculture qui comportent des
-entités chimiques nouvelles61 à la communication de données non divulguées résul60
-61
+entités chimiques nouvelles60 à la communication de données non divulguées résul59
+60
 
 28
 
 RS 0.632.20, annexe 1.C
 Aux fins du présent alinéa, «nouveau produit chimique agricole» signifie un produit qui
-contient une entité chimique qui n’a pas encore fait l’objet d’une autorisation sur le terri-
+contient une entité chimique qui n’a pas encore fait l’objet d’une autorisation sur le territoire de la Partie. Si une Partie doit définir «entité chimique nouvelle pour des produits
+pharmaceutiques» dans sa législation nationale aux fins de mettre en œuvre le présent Accord, elle prend en compte les normes internationales qui prévalent avant même l’entrée
+en vigueur du présent Accord.
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
 tant d’essais relatives à la sécurité et à l’efficacité, dont l’établissement demande un
-effort considérable, la Partie n’autorise pas la mise sur le marché d’un produit
-contenant la même entité chimique nouvelle sur la base des informations fournies
-par le premier requérant sans l’accord de celui-ci, et ce pendant une période raisonnable qui est normalement de cinq ans pour les produits pharmaceutiques et de dix
-ans pour les produits chimiques agricoles, à compter de la date d’autorisation de
-commercialisation sur le territoire de la Partie. Sous réserve de cette disposition,
-aucune limitation n’est imposée à l’une ou l’autre Partie quant à la mise en œuvre,
-sur la base d’études de bioéquivalence ou de biodisponibilité, de procédures
-d’autorisation abrégées pour de tels produits.
+effort considérable, la Partie n’autorise pas la mise sur le marché d’un produit contenant la même entité chimique nouvelle sur la base des informations fournies par le
+premier requérant sans l’accord de celui-ci, et ce pendant une période raisonnable
+qui est normalement de cinq ans pour les produits pharmaceutiques et de dix ans
+pour les produits chimiques agricoles, à compter de la date d’autorisation de commercialisation sur le territoire de la Partie. Sous réserve de cette disposition, aucune
+limitation n’est imposée à l’une ou l’autre Partie quant à la mise en œuvre, sur la
+base d’études de bioéquivalence ou de biodisponibilité, de procédures d’autorisation
+abrégées pour de tels produits.
 3. Il est permis de se fier ou de se référer aux données visées à l’al. 2:
-(a) lorsque l’autorisation est demandée pour des produits réimportés qui ont déjà été autorisés avant leur exportation; et
+(a) lorsque l’autorisation est demandée pour des produits réimportés qui ont déjà été autorisés avant leur exportation, et
 (b) dans le but d’éviter la duplication non nécessaire de tests de produits chimiques pour l’agriculture qui impliquent des animaux vertébrés, lorsque le
 premier requérant a reçu une compensation adéquate.
 4. Une Partie peut prendre des mesures visant à protéger la santé publique conformément à:
 (a) la mise en œuvre de la Déclaration sur l’Accord sur les ADPIC et la santé
-publique (désignée ci-après dans le présent article par «la Déclaration»)62;
+publique (désignée ci-après dans le présent article par «la Déclaration»)61;
 (b) toute dérogation à une quelconque disposition de l’Accord sur les ADPIC
-adoptée par les membres de l’OMC afin de mettre en œuvre la Déclaration;
+adoptée par les membres de l’OMC afin de mettre en œuvre la Déclaration,
 et
 (c) toute modification de l’Accord sur les ADPIC pour mettre en œuvre la Déclaration.
 5. Dans le cas où une Partie se fie à l’autorisation de mise sur le marché donnée par
 une autre Partie et qu’elle accorde son autorisation dans les six mois à compter du
-moment où la demande d’autorisation de mise sur le marché complète est enregistrée par la Partie, la période raisonnable d’utilisation exclusive des données soumises en vue d’obtenir l’autorisation à laquelle se fie la Partie débutera à la date de la
-première autorisation de mise sur le marché.
+moment où la demande d’autorisation de mise sur le marché complète est enregistrée par la Partie, la période raisonnable d’utilisation exclusive des données soumises en vue d’obtenir l’autorisation à laquelle se fie la Partie débutera à la date de
+la première autorisation de mise sur le marché.
 Art. 6.12
 
 Acquisition et maintien des droits de propriété intellectuelle
@@ -1456,14 +1450,11 @@ Acquisition et maintien des droits de propriété intellectuelle
 Dans les cas où l’acquisition d’un droit de propriété intellectuelle est subordonnée à
 la condition que ce droit soit octroyé ou enregistré, les Parties s’assurent que les
 procédures d’octroi ou d’enregistrement sont du même niveau que celles prévues par
-l’Accord sur les ADPIC63, en particulier à son art. 62.
+l’Accord sur les ADPIC62, en particulier à son art. 62.
 
+61
 62
-63
 
-toire de la Partie. Si une Partie doit définir «entité chimique nouvelle pour des produits
-pharmaceutiques» dans sa législation nationale aux fins de mettre en œuvre le présent Accord, elle prend en compte les normes internationales qui prévalent avant même l’entrée
-en vigueur du présent Accord.
 WT/MIN(01)/DEC/2.
 RS 0.632.20, annexe 1.C
 
@@ -1472,13 +1463,13 @@ RS 0.632.20, annexe 1.C
 0.632.316.411
 Art. 6.13
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Moyens de faire respecter les droits de propriété intellectuelle
 
 Les Parties arrêtent dans leur législation nationale des dispositions établissant des
 moyens de faire respecter les droits de propriété intellectuelle, du même niveau que
-celles prévues par l’Accord sur les ADPIC64, en particulier à ses art. 41 à 61.
+celles prévues par l’Accord sur les ADPIC63, en particulier à ses art. 41 à 61.
 Art. 6.14
 
 Droit d’information dans le cadre de procédures civiles
@@ -1488,7 +1479,7 @@ Les Parties peuvent disposer que les autorités judiciaires soient habilitées, 
 procédures civiles et administratives, à ordonner au contrevenant d’informer le
 détenteur du droit de l’identité des tiers participant à la production et à la distribution
 des marchandises ou services en cause, ainsi que de leurs circuits de distribution, à
-moins qu’une telle mesure ne soit disproportionnée à la gravité de l’atteinte.65
+moins qu’une telle mesure ne soit disproportionnée à la gravité de l’atteinte.64
 Art. 6.15
 
 Suspension de la mise en circulation par les autorités compétentes
@@ -1517,8 +1508,8 @@ cas où les circonstances le permettent, les échantillons doivent être retourn
 terme de l’analyse technique, s’il est possible avant que les marchandises ne soient
 mises en circulation ou que leur rétention ne soit levée. Toute analyse des échantillons s’effectue sous la seule responsabilité du détenteur du droit.
 
+63
 64
-65
 
 30
 
@@ -1526,7 +1517,7 @@ RS 0.632.20, annexe 1.C
 Pour plus de certitude: la présente disposition ne s’applique pas si elle entre en conflit
 avec des garanties constitutionnelles ou légales.
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 Art. 6.17
 
@@ -1550,8 +1541,8 @@ et de l’innovation
 construire et renforcer leurs capacités technologiques; elles chercheront à coopérer
 dans ces domaines en tenant compte de leurs ressources.
 2. La coopération entre le Pérou et la Confédération suisse dans les domaines mentionnés peut se fonder en particulier sur les lettres d’intention respectives du
-28 décembre 2006 entre le Secrétariat d’Etat à l’éducation et à la recherche du
-Département fédéral de l’intérieur66 de la Confédération suisse et le Consejo Nacional de Ciencia, Tecnología e Innovación Tecnológica (CONCYTEC).
+28 décembre 2006 entre le Secrétariat d’État à l’éducation et à la recherche du
+Département fédéral de l’intérieur65 de la Confédération suisse et le Consejo Nacional de Ciencia, Tecnología e Innovación Tecnológica (CONCYTEC).
 3. En conséquence, le Pérou et la Confédération suisse peuvent rechercher et encourager les opportunités de coopérer au sens du présent article pour s’engager, le
 moment venu, dans des projets de recherche scientifique collaborative. Les entités
 mentionnées à l’al. 2, qui assureront le rôle de points de contact pour faciliter le
@@ -1563,7 +1554,7 @@ moyens appropriés.
 5. Toute proposition ou demande concernant la coopération scientifique et technologique entre les Parties sera adressée à chacune d’entre elles par l’entremise des
 points de contact cités à l’Annexe XII (Points de contact pour la collaboration scientifique).
 
-66
+65
 
 Actuellement: Secrétariat d’Etat à la formation, à la recherche et à l’innovation du
 Département fédéral de l’économie, de la formation et de la recherche (voir
@@ -1573,7 +1564,7 @@ RO 2012 3631).
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Chapitre 7
 Marchés publics
@@ -1587,10 +1578,9 @@ Portée et champ d’application
 (ii) acquis sans intention de les vendre ou de les revendre à titre commercial ou d’être utilisés dans la production ou la fourniture de biens ou de
 services destinés à la vente ou à la revente à titre commercial;
 (b) passé par tout moyen contractuel, y compris sous forme d’achat, de créditbail, de location ou de location-vente, avec ou sans option d’achat;
-(c) pour lequel la valeur estimée conformément aux al. 3 et 4, selon ce qui
-convient, égale ou excède le seuil pertinent spécifié aux Appendices 1 à 3 de
+(c) pour lequel la valeur estimée conformément aux al. 3 et 4, selon ce qui convient, égale ou excède le seuil pertinent spécifié aux Appendices 1 à 3 de
 l’Annexe XIII (Entités couvertes);
-(d) conduit par une entité adjudicatrice; et
+(d) conduit par une entité adjudicatrice, et
 (e) soumis aux conditions spécifiées aux annexes XIII (Entités couvertes) et
 XIV (Notes générales).
 2. Le présent chapitre ne s’applique pas:
@@ -1598,14 +1588,15 @@ XIV (Notes générales).
 également par une entreprise étatique, y compris les accords de coopération,
 dons, prêts, subventions, apports de fonds propres, garanties et incitations
 fiscales;
-(b) à l’achat ou à l’acquisition des services d’agences fiscales ou de dépositaires, à la liquidation et à la gestion des services pour les institutions financières réglementées, ou aux services liés à la vente, au rachat et à la distribution
-de la dette publique67, y compris les prêts et obligations d’Etat, les papiersvaleurs et autres titres;
-(c) aux achats fondés sur des contributions internationales, prêts ou autres formes d’aide, si la procédure ou les conditions applicables ne sont pas compatibles avec le présent chapitre;
+(b) à l’achat ou à l’acquisition des services d’agences fiscales ou de dépositaires, à la liquidation et à la gestion des services pour les institutions financières réglementées, ou aux services liés à la vente, au rachat et à la distribution de la dette publique66, y compris les prêts et obligations d’État, les
+papiers-valeurs et autres titres;
+(c) aux achats fondés sur des contributions internationales, prêts ou autres
+formes d’aide, si la procédure ou les conditions applicables ne sont pas compatibles avec le présent chapitre;
 (d) aux contrats conclus:
 (i) en vertu d’un accord international et visant à la mise en œuvre ou à
 l’exploitation conjointe d’un projet par les Parties au contrat, ou
 (ii) en vertu d’un accord international lié au stationnement de troupes;
-67
+66
 
 32
 
@@ -1613,12 +1604,12 @@ Pour plus de certitude: le présent chapitre ne s’applique pas aux acquisition
 bancaires ou financiers, ni aux services spécialisés concernant l’endettement public ou la
 gestion de la dette publique.
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
 (e) aux contrats des services publics de l’emploi et aux mesures d’embauche qui
-leur sont liées; ou
+leur sont liées, ou
 (f) à l’acquisition ou à la location de terrains, de bâtiments existants ou d’autres
 propriétés immobilières ou des droits qui leur sont liés.
 3. Lors de l’estimation de la valeur d’un marché public en vue de déterminer s’il
@@ -1627,7 +1618,7 @@ s’agit d’un «marché public couvert», l’entité adjudicatrice:
 pas une méthode particulière pour estimer la valeur d’un marché public en
 vue d’éviter l’application du présent chapitre;
 (b) prend en compte toutes les formes de rémunération, y compris toutes formes
-de primes, taxes, commissions, intérêts ou autres flux de recettes susceptibles d’être versés dans le cadre du contrat; si le marché public laisse la possibilité de clauses d’option, on tient également compte de la valeur maximale totale du marché public, y compris les acquisitions en option; et
+de primes, taxes, commissions, intérêts ou autres flux de recettes susceptibles d’être versés dans le cadre du contrat; si le marché public laisse la possibilité de clauses d’option, on tient également compte de la valeur maximale totale du marché public, y compris les acquisitions en option, et
 (c) base son calcul sur la valeur maximale totale du marché public pendant toute
 sa durée, si le marché doit être géré en plusieurs parties et que des contrats
 doivent être conclus simultanément ou pendant une période donnée avec un
@@ -1651,7 +1642,7 @@ Parties, rien dans le présent chapitre ne sera interprété comme empêchant un
 d’adopter ou de maintenir les mesures:
 (a) nécessaires à la protection de la moralité, de l’ordre ou de la sécurité publics;
 (b) nécessaires à la protection de la vie et de la santé des personnes et des animaux ou à la préservation des végétaux;
-(c) nécessaires à la protection de la propriété intellectuelle; ou
+(c) nécessaires à la protection de la propriété intellectuelle, ou
 (d) concernant les biens ou services de personnes handicapées, d’institutions
 philanthropiques ou de personnes purgeant une peine privative de liberté.
 
@@ -1659,7 +1650,7 @@ philanthropiques ou de personnes purgeant une peine privative de liberté.
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 3. Les Parties entendent que l’al. 2, let. b comprend les mesures environnementales
 nécessaires à la protection de la vie et de la santé des personnes et des animaux ou à
@@ -1672,7 +1663,8 @@ Aux fins du présent chapitre:
 (a) «conditions de participation» signifie tout enregistrement, qualification ou
 autres conditions préalables requis pour participer à un marché public;
 (b) «travaux publics» signifie une prestation dont l’objectif est de réaliser, quels
-que soient les moyens, des ouvrages de génie civil ou du bâtiment, sur la base de la division 51 de la Classification centrale de produits provisoire
+que soient les moyens, des ouvrages de génie civil ou du bâtiment, sur la
+base de la division 51 de la Classification centrale de produits provisoire
 (CCP) de l’Organisation des Nations Unies;
 (c) «par écrit» or «écrit» signifie toute expression en mots et en chiffres, ou faisant appel à d’autres symboles, qui peut être lue, reproduite et communiquée
 ultérieurement; les informations transmises et stockées électroniquement
@@ -1695,18 +1687,17 @@ de participation selon l’entité adjudicatrice;
 (i)
 
 «norme» signifie un document approuvé par un organisme reconnu, qui
-fournit, pour des usages communs et répétés, des règles, des lignes directrices ou des caractéristiques pour des biens, des services, des procédés et des
-méthodes de production connexes, dont le respect n’est pas obligatoire; un
-tel document peut également comprendre ou traiter exclusivement des instructions concernant la terminologie, les symboles, l’emballage, le marquage
-ou l’étiquetage d’un bien, d’un service, d’un procédé ou d’une méthode de
-production;
+fournit, pour des usages communs et répétés, des règles, des lignes directrices ou des caractéristiques pour des biens, des services, des procédés et
+des méthodes de production connexes, dont le respect n’est pas obligatoire;
+un tel document peut également comprendre ou traiter exclusivement des
+instructions concernant la terminologie, les symboles, l’emballage, le marquage ou l’étiquetage d’un bien, d’un service, d’un procédé ou d’une méthode de production;
 
 (j)
 
 «fournisseur» signifie une personne ou un groupe de personnes qui fournit
-ou est susceptible de fournir des biens ou des services à une entité adjudicatrice; et
+ou est susceptible de fournir des biens ou des services à une entité adjudicatrice, et
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
@@ -1727,7 +1718,7 @@ celui réservé aux biens, services et fournisseurs nationaux.
 compris ses entités adjudicatrices,
 (a) ne traite pas un fournisseur établi localement moins favorablement qu’un
 autre fournisseur établi localement en raison de son degré d’affiliation ou de
-son appartenance à un acteur étranger; ou
+son appartenance à un acteur étranger, ou
 (b) ne discrimine pas un fournisseur établi localement au motif que les biens ou
 services qu’il propose dans le cadre d’une offre particulière sont des biens
 ou des services d’une autre Partie.
@@ -1749,7 +1740,7 @@ l’entité adjudicatrice:
 (a) s’assure que le marché public est géré au moyen de systèmes informatiques
 et de logiciels, notamment ceux liés à l’authentification et au cryptage de
 l’information, généralement disponibles et interfonctionnant avec les autres
-systèmes informatiques et logiciels généralement disponibles; et
+systèmes informatiques et logiciels généralement disponibles, et
 (b) entretient les mécanismes garantissant l’intégrité des demandes de participation et des offres, y compris l’enregistrement du temps de leur réception, et
 ceux visant à prévenir les accès inappropriés.
 
@@ -1758,7 +1749,7 @@ ceux visant à prévenir les accès inappropriés.
 0.632.316.411
 Art. 7.6
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Conduite des marchés publics
 
@@ -1767,7 +1758,7 @@ manière transparente et impartiale, qui:
 (a) soit compatible avec le présent chapitre, par le recours à des méthodes telles
 que l’appel d’offres ouvert, l’appel d’offres sélectif et l’appel d’offres limité,
 au sens des art. 7.18 (Procédures d’appel d’offres) à 7.20 (Appel d’offres limité);
-(b) évite les conflits d’intérêts; et
+(b) évite les conflits d’intérêts, et
 (c) empêche les pratiques frauduleuses.
 Art. 7.7
 
@@ -1794,7 +1785,7 @@ Publication des informations concernant les marchés publics
 1. Chaque Partie publie rapidement toute mesure d’application générale concernant
 les marchés publics couverts et toute modification apportée à ces informations dans
 les publications appropriées visées à l’Appendice 2 de l’Annexe XIV (Notes générales), y compris dans les médias électroniques officiellement désignés.
-2. A la demande d’une autre Partie, chaque Partie lui fournit des explications quant
+2. À la demande d’une autre Partie, chaque Partie lui fournit des explications quant
 à ces informations.
 Art. 7.10
 
@@ -1809,7 +1800,7 @@ toute la période de soumission des offres prévue pour le marché public visé.
 
 36
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
@@ -1825,8 +1816,7 @@ documents concernant l’appel d’offres;
 participation à l’appel d’offres et le délai imparti à cet effet;
 (g) l’adresse à laquelle les offres doivent être soumises et le délai imparti à cet
 effet;
-(h) les dates de livraison des biens ou des services à fournir ou la durée du
-contrat; et
+(h) les dates de livraison des biens ou des services à fournir ou la durée du contrat, et
 (i)
 
 une indication selon laquelle le marché public est régi par le présent chapitre.
@@ -1858,13 +1848,13 @@ d’offres;
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 (c) elle n’impose pas à un fournisseur, pour qu’il puisse participer à un appel
 d’offres, la condition qu’il ait déjà obtenu antérieurement un ou plusieurs
 contrats de l’une des entités adjudicatrices de la Partie considérée;
 (d) elle peut requérir une expérience antérieure pertinente si cela est essentiel
-pour remplir les exigences du marché visé; et
+pour remplir les exigences du marché visé, et
 (e) elle permet à tous les fournisseurs domestiques et à tous les fournisseurs
 d’une autre Partie qui satisfont aux conditions de participation d’être reconnus comme fournisseurs qualifiés et de participer à l’appel d’offres.
 2. Une Partie, y compris ses entités adjudicatrices, peut exclure un fournisseur
@@ -1875,7 +1865,7 @@ notamment pour les raisons suivantes, à condition de s’appuyer sur des preuve
 d’obligations substantielles dans le cadre d’un ou de plusieurs contrats antérieurs;
 (d) jugements définitifs en matière de crimes graves ou d’autres délits sérieux;
 (e) faute professionnelle, actes ou omissions faisant apparaître le fournisseur
-sous un jour défavorable quant à son intégrité commerciale; ou
+sous un jour défavorable quant à son intégrité commerciale, ou
 (f) manquement au paiement de l’impôt.
 Art. 7.12
 
@@ -1903,7 +1893,7 @@ publié dans les médias appropriés énumérés à l’Appendice 2 de l’Annex
 (Notes générales).
 38
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
@@ -1917,7 +1907,7 @@ aux conditions;
 liste;
 (e) la période de validité de la liste et les moyens de la renouveler ou d’y mettre
 fin; si la période de validité de la liste n’est pas fournie, une indication de la
-méthode prévue pour aviser que son utilisation a pris fin; et
+méthode prévue pour aviser que son utilisation a pris fin, et
 (f) une indication selon laquelle la liste peut être utilisée dans le cadre des marchés publics couverts par le présent chapitre.
 3. L’entité adjudicatrice permet aux fournisseurs de demander en tout temps leur
 intégration dans une liste à usage multiple et elle ajoute à ladite liste tous les fournisseurs qualifiés dans un délai raisonnablement bref.
@@ -1944,20 +1934,19 @@ ces critères;
 électroniques, toute exigence relative à l’authentification et au cryptage ou
 toute autre exigence concernant la réception des informations par la voie
 électronique;
-
+(e) si l’entité adjudicatrice entend organiser une mise aux enchères par la voie
+électronique, au sens de l’art. 7.21 (Mise aux enchères électronique), les
 39
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
-(e) si l’entité adjudicatrice entend organiser une mise aux enchères par la voie
-électronique, au sens de l’art. 7.21 (Mise aux enchères électronique), les règles selon lesquelles cette opération sera conduite, y compris l’identification
-des éléments de l’offre liés aux critères d’évaluation;
+règles selon lesquelles cette opération sera conduite, y compris l’identification des éléments de l’offre liés aux critères d’évaluation;
 (f) si une ouverture publique des offres est prévue, la date, l’heure et le lieu de
 cette ouverture et, le cas échéant, les personnes autorisées à être présentes;
 (g) tout autre terme ou condition, y compris les termes de paiement et toute limitation des moyens de soumission des offres (p. ex. support imprimé ou
-voie électronique); et
+voie électronique), et
 (h) toutes les dates de livraison des biens et de prestation des services ou la durée du contrat.
 2. Si l’entité adjudicatrice ne donne pas un libre accès direct à toute la documentation d’appel d’offres et à tous les documents utiles par la voie électronique, elle met
 la documentation d’appel d’offres à disposition dans les moindres délais à la demande de tout fournisseur intéressé des Parties.
@@ -1969,7 +1958,7 @@ Spécifications techniques
 technique et elle ne prescrit aucune procédure d’évaluation de la conformité dans le
 but ou avec pour effet de créer sans nécessité des obstacles au commerce international entre les Parties.
 2. En prescrivant les spécifications techniques pour les biens et les services à fournir, l’entité adjudicatrice veille, le cas échéant:
-(a) à établir les spécifications techniques en termes de performance et d’exigences fonctionnelles plutôt qu’en définissant une conception ou des caractéristiques descriptives; et
+(a) à établir les spécifications techniques en termes de performance et d’exigences fonctionnelles plutôt qu’en définissant une conception ou des caractéristiques descriptives, et
 (b) à fonder les spécifications techniques sur des normes internationales, si elles
 existent, ou sur des règlements techniques nationaux, des normes nationales
 reconnues ou des normes et règlements de construction.
@@ -1978,20 +1967,20 @@ mentionnent une marque de fabrique ou de commerce ou un nom commercial, un
 brevet, un droit d’auteur, un dessin ou modèle, un type, une origine spécifique, un
 producteur ou un fournisseur, à moins qu’il n’existe pas d’autre moyen suffisamment précis ou intelligible de décrire les exigences de l’appel d’offres et à la condition, en pareils cas, que des expressions comme «ou équivalent» figurent dans la
 documentation d’appel d’offres.
-4. S’il peut en résulter une entrave à la concurrence, l’entité adjudicatrice ne recherche pas ni n’accepte de conseil utilisable dans la préparation ou l’adoption de spécifications techniques pour un marché public spécifique d’une personne susceptible
-d’avoir un intérêt commercial à ce marché.
-
-40
-
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
-
-0.632.316.411
-
+4. S’il peut en résulter une entrave à la concurrence, l’entité adjudicatrice ne recherche pas ni n’accepte de conseil utilisable dans la préparation ou l’adoption de
+spécifications techniques pour un marché public spécifique d’une personne susceptible d’avoir un intérêt commercial à ce marché.
 5. Pour plus de certitude, les Parties entendent qu’une Partie, y compris ses entités
 adjudicatrices, peut préparer, adopter ou appliquer des spécifications techniques, en
 conformité avec le présent article, pour promouvoir la conservation des ressources
 naturelles ou pour protéger l’environnement.
+
+40
+
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
+
 Art. 7.16
+
+0.632.316.411
 
 Modifications de la documentation d’appel d’offres
 et des spécifications techniques
@@ -2004,7 +1993,7 @@ l’appel d’offres, tels qu’ils ont été modifiés ou sont parus de nouveau
 (a) à tous les fournisseurs participants au moment de la modification ou de la
 nouvelle parution, dans les cas où ces fournisseurs sont connus de l’entité, et
 dans tous les autres cas, de la manière dont les renseignements initiaux ont
-été rendus accessibles; et
+été rendus accessibles, et
 (b) en temps utile pour permettre à ces fournisseurs d’apporter des modifications et de représenter les soumissions modifiées, selon qu’il est approprié.
 Art. 7.17
 
@@ -2027,23 +2016,24 @@ entendent que les procédures d’appel d’offres ouvertes comprennent des
 modalités telles que l’accord-cadre et l’enchère inversée, selon leur législation respective;
 (b) «appel d’offres sélectif» signifie une méthode de passation de marchés par
 laquelle l’entité adjudicatrice n’invite que les seuls fournisseurs qualifiés à
-soumettre une offre; et
+soumettre une offre, et
 (c) «appel d’offres limités» signifie une méthode de passation de marchés par
 laquelle l’entité adjudicatrice contacte le ou les fournisseurs de son choix.
-
-41
-
-0.632.316.411
 Art. 7.19
-
-Régime tarifaire AELE
 
 Appel d’offres sélectif
 
 1. Si une entité adjudicatrice entend recourir à la procédure de l’appel d’offres
 sélectif:
+
+41
+
+0.632.316.411
+
+Tarifs douaniers
+
 (a) elle fait figurer dans l’avis de marché public envisagé au moins les informations spécifiées à l’art. 7.10 (Publication des avis), al. 2, let. a, b, c, d, e, f
-et i, tout en invitant les fournisseurs à soumettre une demande de participation; et
+et i, tout en invitant les fournisseurs à soumettre une demande de participation, et
 (b) elle fournit au début de la période de soumissionnement fixée au moins les
 informations prévues à l’art. 7.10 (Publication des avis), al. 2, let. g et h, aux
 fournisseurs qualifiés qu’elle informe par écrit selon les dispositions spécifiées à l’Annexe XIV (Notes générales), Appendice 3, al. 2.
@@ -2062,26 +2052,24 @@ Art. 7.20
 
 Appel d’offres limité
 
-1. A condition qu’elle n’utilise pas la présente disposition aux fins d’éviter la
-concurrence entre les fournisseurs ou de manière à discriminer certains fournisseurs
+1. À condition qu’elle n’utilise pas la présente disposition aux fins d’éviter la concurrence entre les fournisseurs ou de manière à discriminer certains fournisseurs
 d’une autre Partie ou à protéger les fournisseurs domestiques, une entité adjudicatrice peut recourir à la procédure de l’appel d’offres limité et choisir de ne pas appliquer les art. 7.10 (Publication des avis), 7.11 (Conditions de participation), 7.14
 (Documentation d’appel d’offres), 7.15 (Spécifications techniques), 7.16 (Modifications de la documentation d’appel d’offres et des spécifications techniques), 7.17
-(Délais), 7.21 (Mise aux enchères électronique), 7.22 (Négociations), 7.23 (Ouverture de l’appel d’offres) et 7.24 (Attribution du contrat) exclusivement aux conditions
-suivantes:
+(Délais), 7.21 (Mise aux enchères électronique), 7.22 (Négociations), 7.23 (Ouverture de l’appel d’offres) et 7.24 (Attribution du contrat) exclusivement aux conditions suivantes:
 (a) pour autant que les exigences posées par la documentation d’appel d’offres
 ne soient pas substantiellement modifiées et:
 (i) qu’aucune offre n’a été soumise ou aucun fournisseur n’a demandé à
 participer,
 (ii) qu’aucune offre conforme aux exigences essentielles de la documentation d’appel d’offres n’a été soumise,
+(iii) qu’aucun fournisseur n’a satisfait aux conditions de participation, ou
+(iv) que les offres soumises étaient concertées;
 
 42
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
-(iii) qu’aucun fournisseur n’a satisfait aux conditions de participation, ou
-(iv) que les offres soumises étaient concertées;
 (b) si les biens ou services ne peuvent être fournis que par un fournisseur particulier et qu’aucune alternative raisonnable ou biens ou services de substitution n’existe pour l’une ou l’autre des raisons suivantes:
 (i) exigence visant une œuvre d’art,
 (ii) protection des brevets, droits d’auteur ou autres droits d’exclusivité, ou
@@ -2100,7 +2088,7 @@ par un appel d’offres ouvert ou sélectif;
 (f) si une entité adjudicatrice acquiert des prototypes ou un premier bien ou service développés à sa demande dans le cadre et la perspective d’un contrat
 particulier de recherche, d’expérience, d’étude ou de développement original;
 (g) pour les achats réalisés à des conditions exceptionnellement avantageuses,
-qui ne surviennent qu’à très court terme dans les cas de dispositions inhabituelles comme celles liées à une liquidation, un séquestre, une mise aux enchères publique ou une faillite, mais non pas pour les achats de routine auprès de fournisseurs réguliers; ou
+qui ne surviennent qu’à très court terme dans les cas de dispositions inhabituelles comme celles liées à une liquidation, un séquestre, une mise aux enchères publique ou une faillite, mais non pas pour les achats de routine auprès de fournisseurs réguliers, ou
 (h) si un contrat est attribué au lauréat d’un concours, à la condition que:
 (i) le concours a été organisé selon des modalités compatibles avec les
 principes du présent chapitre, notamment en ce qui concerne la publication d’un avis de marché public envisagé conforme à l’art. 7.10 (Publication des avis), et
@@ -2115,7 +2103,7 @@ des conditions décrites à l’al. 1 justifiant le recours à un appel d’offr
 0.632.316.411
 Art. 7.21
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Mise aux enchères électronique
 
@@ -2125,8 +2113,7 @@ chaque participant, avant le début de la mise aux enchères électronique:
 (a) la méthode d’évaluation automatique, y compris les formules mathématiques, basée sur les critères d’évaluation présentés dans la documentation
 d’appel d’offres et qui sera utilisée dans le classement automatique ou son
 adaptation durant la mise aux enchères;
-(b) les résultats de toute évaluation initiale des éléments de son offre, si le
-contrat doit être attribué sur la base de l’offre la plus avantageuse; et
+(b) les résultats de toute évaluation initiale des éléments de son offre, si le contrat doit être attribué sur la base de l’offre la plus avantageuse, et
 (c) toute autre information pertinente concernant la conduite de la mise aux enchères.
 2. Aux fins du présent chapitre, «mise aux enchères électronique» signifie un processus itératif, impliquant l’utilisation des moyens électroniques, qui permet aux
 fournisseurs de présenter soit de nouveaux prix, soit de nouvelles valeurs pour des
@@ -2138,7 +2125,7 @@ Négociations
 
 1. Une Partie peut stipuler que ses entités adjudicatrices conduisent des négociations:
 (a) dans le cadre de marchés publics dans lesquels elles ont indiqué cette intention dans leur avis de marché public envisagé conformément à l’art. 7.10
-(Publication des avis); ou
+(Publication des avis), ou
 (b) s’il apparaît à l’évaluation qu’aucune offre ne présente manifestement plus
 d’avantages selon les critères d’évaluation spécifiques présentés dans les
 avis ou la documentation d’appel d’offres.
@@ -2146,14 +2133,14 @@ avis ou la documentation d’appel d’offres.
 fournisseurs qui y participent.
 3. L’entité adjudicatrice:
 (a) s’assure que toute élimination de fournisseurs participant aux négociations
-est conforme aux critères d’évaluation fixés dans les avis ou la documentation d’appel d’offres; et
+est conforme aux critères d’évaluation fixés dans les avis ou la documentation d’appel d’offres, et
 (b) lorsque les négociations sont terminées, elle fixe une échéance commune
 aux fournisseurs restants, qui ont participé aux négociations, pour qu’ils
 soumettent une offre nouvelle ou modifiée.
 
 44
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 Art. 7.23
 
@@ -2173,7 +2160,7 @@ Attribution du contrat
 1. Pour qu’une offre soit prise en considération en vue de l’adjudication, l’entité
 adjudicatrice demande qu’elle soit soumise:
 (a) en la forme écrite et qu’elle satisfasse, au moment de l’ouverture, aux exigences essentielles spécifiées dans les avis et la documentation d’appel
-d’offres; et
+d’offres, et
 (b) par un fournisseur satisfaisant à toutes les conditions de participation.
 2. Sauf si une entité d’adjudication détermine qu’il n’est pas dans l’intérêt public
 d’attribuer un contrat, l’entité adjuge le marché au fournisseur qu’elle a déterminé
@@ -2205,13 +2192,13 @@ suivantes concernant le contrat:
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 (a) le nom et l’adresse de l’entité adjudicatrice;
 (b) une description des biens et des services faisant l’objet du marché;
 (c) la date de l’adjudication;
 (d) le nom et l’adresse du fournisseur sélectionné;
-(e) la valeur du contrat; et
+(e) la valeur du contrat, et
 (f) la méthode d’appel d’offres utilisée et, si une procédure visée à l’art. 7.20
 (Appel d’offres limité) a été appliquée, une description des circonstances qui
 ont justifié le recours à une telle procédure.
@@ -2223,7 +2210,7 @@ Art. 7.26
 
 Divulgation d’informations
 
-1. A la demande d’une autre Partie, toute Partie fournit dans les moindres délais
+1. À la demande d’une autre Partie, toute Partie fournit dans les moindres délais
 toutes les informations nécessaires pour déterminer si un marché public a été conduit
 équitablement, impartialement et en conformité avec le présent chapitre. Ces informations comprennent des renseignements sur les caractéristiques et les avantages
 relatifs de l’offre retenue.
@@ -2239,7 +2226,7 @@ si la divulgation:
 (a) empêche l’application de la loi;
 (b) est susceptible de porter atteinte à une concurrence équitable entre les fournisseurs;
 (c) porte atteinte aux intérêts commerciaux légitimes de personnes particulières,
-y compris à la protection de la propriété intellectuelle; ou
+y compris à la protection de la propriété intellectuelle, ou
 (d) contrevient par ailleurs aux intérêts publics.
 Art. 7.27
 
@@ -2248,7 +2235,7 @@ Procédures de recours internes
 1. En cas de plainte d’un fournisseur d’une Partie concernant une prétendue violation des dispositions du présent chapitre, dans le contexte d’un marché public couvert, chaque Partie encourage le fournisseur à demander des clarifications auprès de
 46
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
@@ -2275,30 +2262,29 @@ quant à la contestation;
 (c) les participants aient le droit d’être représentés et accompagnés;
 (d) les participants aient accès à tous les éléments de la procédure;
 (e) les participants aient le droit de demander que la procédure se déroule en
-public et que des témoins puissent être présentés; et
+public et que des témoins puissent être présentés, et
 (f) les décisions ou recommandations relatives aux contestations du fournisseur
 soient fournies par écrit en temps opportun et qu’elles soient munies d’une
 explication des éléments justifiant chacune des décisions ou recommandations.
 7. Chaque Partie adopte ou conserve des procédures qui:
 (a) garantissent des mesures provisoires rapides, permettant de préserver les
-chances du fournisseur de participer à l’appel d’offres; ces mesures provisoires peuvent aboutir à la suspension de la procédure d’appel d’offres; les procédures garantissent que les conséquences négatives prépondérantes à
+chances du fournisseur de participer à l’appel d’offres; ces mesures provisoires peuvent aboutir à la suspension de la procédure d’appel d’offres; les
+procédures garantissent que les conséquences négatives prépondérantes à
 l’encontre des intérêts concernés, y compris les intérêts publics, puissent être
 
 47
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 prises en compte au moment de décider si les mesures doivent être appliquées ou non; la renonciation à agir sera dûment justifiée par écrit;
 (b) garantissent une action corrective ou des mesures compensatoires pour la
 perte ou les dommages encourus (à concurrence soit des coûts de préparation
 de l’offre, soit des coûts de contestation de la décision, soit du montant de
 ces coûts cumulés), lorsque l’instance de révision a relevé une violation des
-dispositions du présent chapitre ou, si le fournisseur n’a pas le droit de
-contester directement une infraction aux dispositions du présent chapitre en
-vertu de la législation domestique d’une Partie, lorsque l’entité adjudicatrice
-n’a pas respecté les mesures de la Partie mettant en œuvre les dispositions du
+dispositions du présent chapitre ou, si le fournisseur n’a pas le droit de contester directement une infraction aux dispositions du présent chapitre en vertu de la législation domestique d’une Partie, lorsque l’entité adjudicatrice n’a
+pas respecté les mesures de la Partie mettant en œuvre les dispositions du
 présent chapitre.
 Art. 7.28
 
@@ -2315,7 +2301,7 @@ aux autres Parties.
 aux conditions suivantes:
 (a) elle le notifie par écrit aux autres Parties et leur propose simultanément des
 ajustements compensatoires acceptables visant à maintenir un niveau de
-champ d’application comparable à celui précédant la modification, sous réserve des dispositions prévues à l’al. 3; et
+champ d’application comparable à celui précédant la modification, sous réserve des dispositions prévues à l’al. 3, et
 (b) aucune Partie ne s’y oppose par écrit dans les 30 jours suivant la notification.
 3. Une Partie n’est pas tenue de fournir des ajustements compensatoires si les Parties conviennent que la modification proposée couvre une entité adjudicatrice sur
 laquelle la Partie a effectivement supprimé son contrôle ou son influence. Lorsqu’une Partie conteste que le gouvernement concerné a effectivement supprimé son
@@ -2332,7 +2318,7 @@ entre les fournisseurs de chaque Partie, particulièrement les PME.
 
 48
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
@@ -2351,7 +2337,7 @@ entreprises.
 2. Conformément au chap. 10 (coopération), les Parties cherchent à coopérer dans
 des domaines comme:
 (a) le développement et l’utilisation de la communication électronique dans les
-systèmes de marchés publics gouvernementaux; et
+systèmes de marchés publics gouvernementaux, et
 (b) l’échange d’expériences et d’informations, par exemple sur les cadres réglementaires, les meilleures pratiques et les statistiques.
 Art. 7.31
 
@@ -2372,7 +2358,7 @@ Objectifs
 1. Les Parties reconnaissent que des pratiques anticoncurrentielles sont potentiellement capables de saper les bénéfices de la libéralisation obtenus du présent Accord.
 De telles pratiques sont incompatibles avec le fonctionnement adéquat du présent
 Accord, dans la mesure où elles sont susceptibles d’affecter le commerce entre le
-Pérou et les Etats de l’AELE.
+Pérou et les États de l’AELE.
 2. Les Parties s’emploient à appliquer leurs législations respectives en matière de
 concurrence en vue de proscrire de telles pratiques et de coopérer dans les domaines
 couverts par le présent chapitre. Cette coopération comprend la notification,
@@ -2383,13 +2369,13 @@ l’échange d’informations, l’assistance technique et la consultation.
 0.632.316.411
 Art. 8.2
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Pratiques anticoncurrentielles
 
 1. Aux fins du présent chapitre, les «pratiques anticoncurrentielles» se rapportent:
 (a) aux accords horizontaux ou verticaux, pratiques concertées ou décisions
-d’associations entre entreprises dont l’objet ou l’effet est de prévenir, restreindre ou biaiser la concurrence; et
+d’associations entre entreprises dont l’objet ou l’effet est de prévenir, restreindre ou biaiser la concurrence, et
 (b) à l’abus d’une position dominante sur un marché.
 2. Les politiques de mise en application par les autorités nationales des Parties sont
 conformes aux principes de transparence, de non-discrimination et d’équité procédurale.
@@ -2397,7 +2383,7 @@ conformes aux principes de transparence, de non-discrimination et d’équité p
 présent article dans le cadre de la législation sur la concurrence de la Communauté
 andine («Andean Community») et sous l’autorité d’application de la Communauté
 andine. Les droits et obligations visés par le présent chapitre s’appliquent seulement
-entre le Pérou et les Etats de l’AELE.
+entre le Pérou et les États de l’AELE.
 Art. 8.3
 
 Coopération
@@ -2427,7 +2413,7 @@ Partie requérante de sa décision et du résultat de ladite activité.
 
 50
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
@@ -2454,11 +2440,11 @@ Comité mixte tout appui et toute information utiles, sous réserve des critère
 normes prévus à l’art. 8.3, al. 5 (Coopération).
 Art. 8.5
 
-Entreprises d’Etat et monopoles désignés
+Entreprises d’État et monopoles désignés
 
 1. Aucune disposition du présent chapitre n’est interprétée comme empêchant une
-Partie d’établir ou de maintenir une entreprise d’Etat ou des monopoles désignés.
-2. Les Parties s’assurent que les entreprises d’Etat et les monopoles désignés
+Partie d’établir ou de maintenir une entreprise d’État ou des monopoles désignés.
+2. Les Parties s’assurent que les entreprises d’État et les monopoles désignés
 n’adoptent ni ne maintiennent des pratiques anticoncurrentielles affectant le commerce entre les Parties, dans la mesure ou l’application de cette disposition ne fait
 pas obstacle à l’accomplissement, de facto ou de jure, des tâches publiques particulières qui leur sont assignées.
 3. Le présent article ne s’applique pas aux marchés publics gouvernementaux.
@@ -2473,7 +2459,7 @@ au chap. 12 (Règlement des différends) pour toute affaire relevant du présent
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Chapitre 9
 Transparence
@@ -2515,7 +2501,7 @@ présent Accord.
 
 52
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
@@ -2534,7 +2520,7 @@ nationales et aux objectifs de leurs politiques.
 (a) renforcer et développer les relations existantes entre les Parties en termes de
 TCB;
 (b) accroître et créer de nouvelles opportunités de commerce et d’investissement
-encourageant la compétitivité et l’innovation; et
+encourageant la compétitivité et l’innovation, et
 (c) mettre en œuvre le présent Accord et optimiser ses résultats, afin de donner
 une impulsion à la croissance et au développement économiques et pour
 contribuer à la réduction de la pauvreté.
@@ -2543,14 +2529,14 @@ Art. 10.2
 Méthodes et moyens
 
 1. Les Parties coopèrent dans l’objectif d’identifier et d’employer les méthodes et
-les moyens les plus efficaces pour la mise en œuvre du présent chapitre. A cette fin,
+les moyens les plus efficaces pour la mise en œuvre du présent chapitre. À cette fin,
 elles coordonnent leurs efforts avec ceux des organisations internationales concernées et développent, le cas échéant, des synergies avec d’autres formes de coopération bilatérale entre les Parties.
 2. La coopération au sens du présent chapitre se concrétise soit par des activités de
 l’AELE, soit bilatéralement, soit par une combinaison des deux.
 3. Aux fins de la mise en œuvre du présent chapitre, les Parties recourent notamment aux instruments suivants:
 (a) échanges d’informations et d’expériences;
 (b) identification, développement et mise en œuvre en commun de projets et
-d’activités novatrices de coopération, y compris des séminaires et des ateliers; et
+d’activités novatrices de coopération, y compris des séminaires et des ateliers, et
 (c) coopération administrative et technique.
 4. Les Parties peuvent lancer et réaliser des projets et des activités liés au TCB
 auxquels participent des institutions et des experts nationaux et internationaux.
@@ -2560,20 +2546,20 @@ auxquels participent des institutions et des experts nationaux et internationaux
 0.632.316.411
 Art. 10.3
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Comité mixte et points de contact
 
 1. Les points de contact suivants sont désignés aux fins de mise en œuvre du présent
 chapitre:
-(a) pour les Etats de l’AELE: le Secrétariat de l’AELE; et
+(a) pour les États de l’AELE: le Secrétariat de l’AELE, et
 (b) pour le Pérou: le Ministère du commerce extérieur et du tourisme.
 2. Les points de contact sont responsables de canaliser les propositions de projets.
 En outre, ils sont responsables de gérer et de développer des projets de coopération
-conjoints de l’AELE et constituent le lien avec le Comité mixte. A cet effet, ils
+conjoints de l’AELE et constituent le lien avec le Comité mixte. À cet effet, ils
 instaurent des règles et des procédures pour faciliter ces tâches.
 3. Pour les activités de coopération bilatérale se déroulant dans le cadre du présent
-chapitre, les Etats de l’AELE qui participent à une telle coopération désignent un
+chapitre, les États de l’AELE qui participent à une telle coopération désignent un
 point de contact.
 4. Le Comité mixte réexamine périodiquement la mise en œuvre du présent chapitre
 et il fonctionne, le cas échéant, comme organe de coordination.
@@ -2590,7 +2576,7 @@ membres du cabinet ministériel ou par de hauts fonctionnaires délégués dans 
 (a) contrôle l’accomplissement et l’application correcte des dispositions du présent Accord;
 (b) évalue les résultats obtenus dans l’application du présent Accord;
 (c) supervise l’élaboration future du présent Accord, notamment la possibilité
-d’éliminer les obstacles au commerce restants et les autres mesures restrictives affectant le commerce entre le Pérou et les Etats de l’AELE;
+d’éliminer les obstacles au commerce restants et les autres mesures restrictives affectant le commerce entre le Pérou et les États de l’AELE;
 (d) supervise le travail des sous-comités et groupes de travail établis en vertu du
 présent Accord et leur recommande des actions appropriées;
 (e) adopte ses propres règles de procédure;
@@ -2602,14 +2588,14 @@ différends);
 aux membres du panel;
 54
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
 (i)
 
 prépare et adopte les règles de procédure types pour les panels, lesquelles
-comprennent les normes de conduite des panélistes; et
+comprennent les normes de conduite des panélistes, et
 
 (j)
 
@@ -2621,7 +2607,7 @@ Accord ou que les Parties lui confient.
 des responsabilités. Sauf dispositions contraires spécifiques du présent Accord, les sous-comités et les groupes de travail agissent sur mandat du Comité mixte;
 (b) décider d’amender les annexes et les appendices du présent Accord et, sous
 réserve des dispositions de l’al. 4, fixer la date d’entrée en vigueur de telles
-décisions; et
+décisions, et
 (c) convoquer les Parties pour de futures négociations visant à examiner
 l’approfondissement de la libéralisation déjà réalisée de divers secteurs couverts par le présent Accord.
 4. Si un représentant d’une Partie au sein du Comité mixte a accepté une décision
@@ -2630,7 +2616,7 @@ en vigueur le jour où la dernière Partie notifie au Dépositaire que ses exige
 légales internes ont été remplies, à moins que le libellé de la décision même ne
 spécifie une date ultérieure. Le Comité mixte peut décider que la décision entre en
 vigueur pour les Parties qui ont rempli leurs exigences internes, à condition que le
-Pérou et au moins un Etat de l’AELE en fassent partie. Une Partie peut appliquer
+Pérou et au moins un État de l’AELE en fassent partie. Une Partie peut appliquer
 une décision du Comité mixte à titre provisoire jusqu’à ce que la décision visée entre
 en vigueur conformément à ses exigences légales.
 5. Le Comité mixte se réunit chaque fois que cela est nécessaire, mais normalement
@@ -2638,8 +2624,8 @@ tous les deux ans en séance régulière et en séance spéciale à la demande �
 toute Partie aux autres Parties. Les séances spéciales se tiennent dans les 30 jours à
 compter de la réception de la demande, à moins que les Parties n’en conviennent
 autrement.
-6. A moins que les Parties n’en conviennent autrement, les séances du Comité mixte
-se tiennent en alternance à Lima et à Genève ou à l’aide de tout moyen technologique disponible. De telles séances sont coprésidées par le Pérou et l’un des Etats de
+6. À moins que les Parties n’en conviennent autrement, les séances du Comité mixte
+se tiennent en alternance à Lima et à Genève ou à l’aide de tout moyen technologique disponible. De telles séances sont coprésidées par le Pérou et l’un des États de
 l’AELE.
 7. Le Comité mixte est habilité à prendre des décisions selon les dispositions du
 présent Accord; il peut faire des recommandations sur toutes les autres questions.
@@ -2656,7 +2642,7 @@ vigueur du présent Accord.
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 2. Sauf dispositions contraires du présent Accord, les coordinateurs de l’Accord:
 (a) œuvrent de concert pour établir des ordres du jour, préparent notamment les
@@ -2665,7 +2651,7 @@ selon les besoins;
 (b) jouent le rôle de point de contact pour faciliter la communication entre les
 Parties sur tout sujet couvert par le présent Accord;
 (c) identifient, à la demande d’une Partie, l’office ou le fonctionnaire responsable d’une question déterminée et contribuent à faciliter la communication
-en fonction des besoins; et
+en fonction des besoins, et
 (d) traitent toute autre matière qui leur est confiée par le Comité mixte.
 3. Chaque Partie est responsable du fonctionnement et des dépenses du coordinateur
 de l’Accord qu’elle a désigné.
@@ -2693,21 +2679,21 @@ Art. 12.3
 Choix du forum
 
 1. Les différends touchant le même objet et qui surviennent tant au titre du présent
-Accord que de l’Accord de l’OMC68 peuvent être réglés dans l’une ou l’autre instance, au choix de la Partie plaignante.
-2. A moins que les Parties au litige n’en conviennent autrement, lorsque la Partie
+Accord que de l’Accord de l’OMC67 peuvent être réglés dans l’une ou l’autre instance, au choix de la Partie plaignante.
+2. À moins que les Parties au litige n’en conviennent autrement, lorsque la Partie
 plaignante a requis l’établissement d’un groupe spécial à l’OMC en vertu de l’art. 6
 du Mémorandum d’accord sur les règles et procédures régissant le règlement des
-différends69 ou un panel au sens de l’art. 12.6 (Demande d’un panel), al. 1, du présent Accord, l’enceinte retenue est utilisée à l’exclusion de l’autre pour le sujet en
+différends68 ou un panel au sens de l’art. 12.6 (Demande d’un panel), al. 1, du présent Accord, l’enceinte retenue est utilisée à l’exclusion de l’autre pour le sujet en
 question.
+67
 68
-69
 
 56
 
 RS 0.632.20
 RS 0.632.20, annexe 2
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
@@ -2737,8 +2723,8 @@ et requises en conviennent ainsi.
 l’identification de la mesure concernée et une indication des bases légales fondant la
 plainte.
 4. Les consultations se tiennent:
-(a) dans les 30 jours à compter de la date de réception de la demande de consultations en cas d’affaire urgente70;
-(b) dans les 45 jours à compter de la date de réception de la demande de consultations dans tous les autres cas; ou
+(a) dans les 30 jours à compter de la date de réception de la demande de consultations en cas d’affaire urgente69;
+(b) dans les 45 jours à compter de la date de réception de la demande de consultations dans tous les autres cas, ou
 (c) toute autre période fixée d’entente entre les Parties impliquées.
 5. Les consultations peuvent être tenues en personne ou par la voie de tout moyen
 technique disponible aux Parties impliquées. Si les consultations se font en personne, elles ont lieu à l’endroit que les Parties concernées ont convenu. Si les Parties
@@ -2749,7 +2735,7 @@ vigueur peut affecter le fonctionnement et l’application du présent Accord. L
 Parties aux consultations traitent toute information confidentielle ou classifiée qui
 serait échangée durant les consultations de la même manière que la Partie qui fournit
 cette information.
-70
+69
 
 Les affaires urgentes comprennent les marchandises (produits agricoles et industriels,
 poisson) et les services qui perdent rapidement leur qualité ou leurs propriétés courantes;
@@ -2759,7 +2745,7 @@ elles comprennent les denrées périssables et les services dont la valeur comme
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 7. Les consultations sont confidentielles et ne préjudicient en rien les droits des
 Parties aux consultations dans toute autre procédure.
@@ -2774,7 +2760,7 @@ Demande de constitution d’un panel
 15 jours à compter de la réception de cette demande;
 (b) si les consultations ne sont pas tenues dans les délais prévus à l’art. 12.5
 (Consultations) ou dans tout autre délai éventuellement convenu entre les
-Parties aux consultations; ou
+Parties aux consultations, ou
 (c) si les Parties aux consultations ne parviennent pas à résoudre une question
 dans les 60 jours à compter de la réception de la demande de consultations,
 ou dans les 45 jours en cas d’affaires urgentes, ou dans tout autre délai que
@@ -2785,7 +2771,7 @@ des mesures spécifiques et un bref résumé des bases légales fondant la plain
 suffise à présenter clairement le problème.
 3. Une copie de la demande est transmise aux autres Parties du présent Accord, qui
 peuvent ainsi déterminer si elles entendent participer à la procédure.
-4. A moins que les Parties au différend en aient convenu autrement, le panel est
+4. À moins que les Parties au différend en aient convenu autrement, le panel est
 choisi et il s’acquitte de ses fonctions en conformité avec les dispositions du présent
 chapitre et les règles de procédure types.
 Art. 12.7
@@ -2811,21 +2797,21 @@ qu’elle propose aux fonctions de président, en précisant les antécédents p
 concernant ces personnes.
 58
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
-3. Dans un délai de dix jours à compter de la date à laquelle la Partie visée par la
-plainte reçoit la demande de constitution du panel, les Parties au différend s’efforcent de s’entendre et de nommer le président parmi les candidats proposés par les
-deux Parties.
+3. Dans un délai supplémentaire de dix jours, les Parties au différend s’efforcent de
+s’entendre et de nommer le président parmi les candidats proposés par les deux
+Parties.70
 4. Si les trois membres du panel n’ont pas été tous désignés ou nommés dans les
-30 jours à compter de la date à laquelle la Partie visée par la plainte reçoit la demande de constitution d’un panel, le Directeur général de l’OMC procède aux désignations nécessaires après avoir consulté les Parties au différend, à la demande de toute
-Partie au différend. Les désignations devraient survenir dans un délai de 30 jours à
-compter de la date de réception de cette demande.
+30 jours à compter de la date à laquelle la Partie visée par la plainte reçoit la demande de constitution d’un panel, le Directeur général de l’OMC procède aux désignations nécessaires après avoir consulté les Parties au différend, à la demande de
+toute Partie au différend. Les désignations devraient survenir dans un délai de 30
+jours à compter de la date de réception de cette demande.
 5. Si un membre du panel nommé se retire, est relevé de ses fonctions ou ne peut
 plus s’acquitter de sa tâche, son remplaçant est nommé de la manière suivante:
 (a) s’agissant d’un membre du panel nommé par une Partie, cette Partie désigne
-un nouveau membre du panel dans les 15 jours, faute de quoi le remplacement est réglé selon l’al. 4; et
+un nouveau membre du panel dans les 15 jours, faute de quoi le remplacement est réglé selon l’al. 4, et
 (b) s’agissant du président du panel, les Parties s’entendent sur la nomination
 d’un remplaçant dans les 30 jours, faute de quoi le nouveau président du panel est nommé selon l’al. 4.
 6. Tout délai applicable à la procédure est suspendu pendant une période débutant le
@@ -2847,19 +2833,23 @@ ou de la résolution des différends découlant d’accords commerciaux internat
 (b) sont choisis strictement pour leur objectivité, leur impartialité, leur fiabilité
 et leur discernement;
 (c) sont indépendants de l’une et de l’autre Parties, n’ont d’attaches avec aucune
-d’elles, ni ne reçoivent d’instructions de celles-ci; et
+d’elles, ni ne reçoivent d’instructions de celles-ci, et
 (d) se conforment aux normes de conduite des règles de procédure types.
-2. Si une Partie au différend a des doutes justifiés quant à la conformité d’un membre avec les normes de conduite établies dans les règles de procédure types, elle peut
-proposer à l’autre Partie au différend d’exclure ce membre du panel. Si l’autre Partie
+2. Si une Partie au différend a des doutes justifiés quant à la conformité d’un
+membre avec les normes de conduite établies dans les règles de procédure types, elle
+70
+
+Corrections selon la note du Ministère royal norvégien des affaires étrangères
+du 6 nov. 2019 (RO 2020 355).
 
 59
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
-au différend n’accepte pas, ou si le membre du panel ne se retire pas, la décision est
-rendue par le Directeur général de l’OMC.
+peut proposer à l’autre Partie au différend d’exclure ce membre du panel. Si l’autre
+Partie au différend n’accepte pas, ou si le membre du panel ne se retire pas, la décision est rendue par le Directeur général de l’OMC.
 Art. 12.10
 
 Rôle du panel
@@ -2870,7 +2860,7 @@ aux règles d’interprétation du droit international public, en fonction des o
 et arguments des Parties au différend ainsi que des autres informations reçues durant
 la procédure; il formule les conclusions nécessaires au règlement du différend,
 conformément à la demande de constitution du panel et de son mandat.
-2. A moins que les Parties au différend n’en conviennent autrement, le mandat du
+2. À moins que les Parties au différend n’en conviennent autrement, le mandat du
 panel, pendant les 20 jours suivant la date de réception de la demande de sa constitution, est:
 «D’examiner, à la lumière des dispositions pertinentes du présent Accord, la
 question visée dans la demande de constitution du panel et présenter des
@@ -2898,11 +2888,10 @@ panel; elle a en outre la possibilité de soumettre par écrit ses arguments ini
 au différend en conviennent autrement;
 (c) l’information qualifiée de confidentielle par l’une ou l’autre des Parties est
 protégée;
-(d) sous réserve de dispositions contraires convenues par les Parties au différend, les auditions du panel ont lieu à Washington D.C., Etats-Unis;
-
+(d) sous réserve de dispositions contraires convenues par les Parties au différend, les auditions du panel ont lieu à Washington D.C., États-Unis;
 60
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
@@ -2915,7 +2904,7 @@ panel peut demander des informations et des conseils techniques d’experts
 qu’il juge appropriés;
 (g) chacune des Parties au différend assume ses coûts individuels, y compris les
 coûts de traduction des mémoires, les coûts administratifs et les autres coûts
-liés à la préparation et à l’exécution de la procédure; et
+liés à la préparation et à l’exécution de la procédure, et
 (h) les coûts liés aux membres du panel et les coûts administratifs des auditions
 orales, y compris l’interprétariat, sont assumés à parts égales par les Parties
 au différend. Le panel peut cependant décider que les coûts soient répartis
@@ -2946,7 +2935,7 @@ détermination demandée dans le mandat;
 rapport final;
 (c) si cette information est demandée, les observations faites quant au degré des
 effets commerciaux négatifs causés à la Partie plaignante par le fait que la
-Partie visée par la plaine n’a pas observé les obligations du présent Accord;
+Partie visée par la plaine n’a pas observé les obligations du présent Accord,
 et
 (d) si requis, un délai raisonnable pour mettre en œuvre le rapport final.
 
@@ -2955,7 +2944,7 @@ et
 0.632.316.411
 Art. 12.14
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Demande de clarification du rapport
 
@@ -2981,7 +2970,7 @@ sur le même sujet.
 procédure menée devant un panel en notifiant conjointement leur décision au président du panel.
 4. Une Partie au différend peut retirer sa plainte à tout moment avant que le rapport
 final ne soit produit. Un tel retrait ne préjudicie pas son droit à introduire ultérieurement une nouvelle plainte sur la même question.
-5. A toute étape de la procédure précédant la publication du rapport final, un panel
+5. À toute étape de la procédure précédant la publication du rapport final, un panel
 peut proposer aux Parties au différend de chercher à régler le différend à l’amiable.
 Art. 12.16
 
@@ -3001,7 +2990,7 @@ toutes recommandations du panel en vue de résoudre le différend et de mettre e
 
 62
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
@@ -3021,7 +3010,7 @@ Non-mise en œuvre et suspension des avantages
 1. Si la Partie visée par la plainte:
 (a) manque de se conformer à la décision rendue dans le rapport final dans le
 délai fixé à l’art. 12.16 (Mise en œuvre du rapport final et compensation),
-al. 2; ou
+al. 2, ou
 (b) manque de se conformer à un accord de compensation au sens de l’art. 12.16
 (Mise en œuvre du rapport final et compensation), al. 3, dans le délai convenu par les Parties au différend, la Partie plaignante peut suspendre les
 avantages conférés au titre du présent Accord dans une proportion équivalente à ceux affectés par la mesure que le panel a jugée violer le présent Accord, compte tenu des conclusions quant au degré des effets commerciaux
@@ -3050,7 +3039,7 @@ décision.
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 5. En cas de désaccord quant à savoir si la Partie visée par la plainte a ou n’a pas
 respecté les dispositions du rapport dans les délais fixés à l’art. 12.16 (Mise en
@@ -3058,7 +3047,7 @@ respecté les dispositions du rapport dans les délais fixés à l’art. 12.16 
 différend devant le panel d’origine. Celui-ci rend normalement son rapport dans les
 45 jours à compter de la demande. Les avantages ne sont pas suspendus avant que le
 panel n’ait rendu sa décision.
-6. A la demande d’une Partie au différend, le panel d’origine détermine la conformité à ses décisions selon le présent chapitre de toute mesure de mise en œuvre
+6. À la demande d’une Partie au différend, le panel d’origine détermine la conformité à ses décisions selon le présent chapitre de toute mesure de mise en œuvre
 adoptée par la Partie plaignante après la suspension des avantages et il juge s’il faut
 mettre fin à la suspension des avantages ou lui apporter des modifications. En pareil
 cas, le panel statue dans un délai de 30 jours à dater de la demande.
@@ -3084,24 +3073,24 @@ Entrée en vigueur
 exigences légales et constitutionnelles respectives des Parties. Les instruments de
 ratification, d’acceptation ou d’approbation sont déposés auprès du Dépositaire.
 2. Le présent Accord entre en vigueur le 1er juin 2011, à condition que le Pérou et
-au moins un Etat de l’AELE aient déposé leur instrument de ratification,
+au moins un État de l’AELE aient déposé leur instrument de ratification,
 d’acceptation ou d’approbation ou leur notification d’application provisoire auprès
 du Dépositaire au moins deux mois avant cette date.
 3. Au cas où l’Accord n’entre pas en vigueur le 1er juin 2011, il entre en vigueur le
 premier jour du troisième mois suivant la dernière date à laquelle le Pérou et au
-moins un Etat de l’AELE ont déposé leur instrument de ratification, d’acceptation ou
+moins un État de l’AELE ont déposé leur instrument de ratification, d’acceptation ou
 d’approbation ou leur notification d’application provisoire auprès du Dépositaire.
-4. S’agissant d’un Etat de l’AELE qui dépose son instrument de ratification,
+4. S’agissant d’un État de l’AELE qui dépose son instrument de ratification,
 d’acceptation ou d’approbation après la date d’entrée en vigueur du présent Accord,
 celui-ci prend effet le premier jour du troisième mois suivant le dépôt de son instrument.
 
 64
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
-5. Une fois le présent Accord ratifié par le Pérou, un Etat de l’AELE peut l’appliquer à titre provisoire, si les exigences de sa législation et de sa constitution le
+5. Une fois le présent Accord ratifié par le Pérou, un État de l’AELE peut l’appliquer à titre provisoire, si les exigences de sa législation et de sa constitution le
 permettent, dans l’attente de sa ratification, acceptation ou approbation par ses
 propres instances. L’application provisoire du présent Accord est notifiée au Dépositaire et entre en vigueur le premier jour du troisième mois suivant cette notification.
 6. Si l’Accord n’est pas ratifié, accepté ou approuvé par une Partie qui l’a appliqué
@@ -3114,14 +3103,13 @@ Amendements
 l’examen et à l’approbation du Comité mixte.
 2. Sous réserve d’autres dispositions prévues à l’art. 11.1 (Comité mixte), al. 3,
 let. b, les amendements au présent Accord sont soumis, après approbation par le
-Comité mixte, à la ratification, à l’acceptation ou à l’approbation des Parties,
-conformément à leurs exigences légales et constitutionnelles respectives.
+Comité mixte, à la ratification, à l’acceptation ou à l’approbation des Parties, conformément à leurs exigences légales et constitutionnelles respectives.
 3. Les amendements entrent en vigueur le premier jour du troisième mois suivant le
 dépôt du dernier instrument de ratification, d’acceptation ou d’approbation, à moins
 que les Parties n’en conviennent autrement.
 4. Les Parties peuvent convenir qu’un amendement entre en vigueur pour celles des
 Parties qui ont rempli leurs exigences légales internes, pour autant que le Pérou et au
-moins un Etat de l’AELE soient parmi ces Parties. Sous réserve des exigences de sa
+moins un État de l’AELE soient parmi ces Parties. Sous réserve des exigences de sa
 législation interne et après l’avoir notifié au Dépositaire, une Partie peut appliquer
 l’amendement à titre provisoire dans l’attente de sa ratification, de son acceptation
 ou de son approbation.
@@ -3131,20 +3119,20 @@ Art. 13.4
 
 Adhésion
 
-1. Tout Etat qui devient membre de l’Association européenne de libre-échange
+1. Tout État qui devient membre de l’Association européenne de libre-échange
 (AELE) peut devenir Partie au présent Accord, sous réserve que le Comité mixte
 décide d’approuver son adhésion à l’Accord, aux termes et conditions que pourront
-convenir cet Etat et les Parties.
-2. S’agissant d’un Etat candidat, le présent Accord entre en vigueur le premier jour
+convenir cet État et les Parties.
+2. S’agissant d’un État candidat, le présent Accord entre en vigueur le premier jour
 du troisième mois suivant la dernière date de dépôt de l’instrument d’approbation
-des Parties et de l’instrument d’adhésion dudit Etat.
+des Parties et de l’instrument d’adhésion dudit État.
 
 65
 
 0.632.316.411
 Art. 13.5
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Retrait
 
@@ -3152,20 +3140,20 @@ Retrait
 Parties par écrit. Un tel retrait prend effet six mois après la date de réception de la
 notification par le Dépositaire, sauf si les Parties en ont convenu autrement.
 2. Si le Pérou se retire, le présent Accord s’éteint à la date où ce retrait prend effet.
-3. Si l’un des Etats de l’AELE se retire de la Convention instituant l’Association
-européenne de libre-échange, cet Etat se retire simultanément du présent Accord
+3. Si l’un des États de l’AELE se retire de la Convention instituant l’Association
+européenne de libre-échange, cet État se retire simultanément du présent Accord
 conformément à l’al. 1.
 Art. 13.6
 
 Relation aux accords complémentaires
 
 1. Le présent Accord n’entre pas en vigueur ni n’est appliqué provisoirement entre
-le Pérou et l’un des Etats de l’AELE si l’Accord complémentaire sur l’agriculture
-entre le Pérou et cet Etat de l’AELE, visé à l’art. 1.1 (Instauration d’une zone de
+le Pérou et l’un des États de l’AELE si l’Accord complémentaire sur l’agriculture
+entre le Pérou et cet État de l’AELE, visé à l’art. 1.1 (Instauration d’une zone de
 libre-échange), n’entre pas en vigueur ou n’est pas appliqué simultanément à titre
 provisoire. Le présent Accord reste en vigueur aussi longtemps que l’accord complémentaire reste lui-même en vigueur entre les Parties concernées.
-2. Si l’un des Etats de l’AELE ou le Pérou se retire de l’accord complémentaire sur
-l’agriculture qui les lie l’un à l’autre, il est entendu que cet Etat ou le Pérou se retire
+2. Si l’un des États de l’AELE ou le Pérou se retire de l’accord complémentaire sur
+l’agriculture qui les lie l’un à l’autre, il est entendu que cet État ou le Pérou se retire
 alors également du présent Accord. Les deux retraits sont effectifs à la date où le
 premier retrait prend effet conformément à l’art. 13.5 (Retrait).
 Art. 13.7
@@ -3185,21 +3173,21 @@ en espagnol:
 (i) Appendices 2 et 3 de l’Annexe III (Produits agricoles transformés),
 (ii) Tableau 3 de l’Annexe IV (Poisson et autres produits de la mer), et
 (iii) Tableau de l’Annexe VIII (Produits industriels).
-
-66
-
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
-
 Art. 13.8
-
-0.632.316.411
 
 Dépositaire
 
 Le Gouvernement de Norvège agit en qualité de Dépositaire.
+
+66
+
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
+
+0.632.316.411
+
 En foi de quoi, les soussignés, dûment autorisés par leurs Gouvernement respectifs,
 ont signé le présent Accord.
-Signé par les Etats de l’AELE à Reykjavik, le 24 juin 2010, et par le Pérou à Lima,
+Signé par les États de l’AELE à Reykjavik, le 24 juin 2010, et par le Pérou à Lima,
 le 14 juillet 2010, en un exemplaire original rédigé en anglais et un en espagnol, qui
 sont déposés auprès du Gouvernement de Norvège (Dépositaire). Le Dépositaire
 transmet des copies certifiées aux Parties.
@@ -3209,7 +3197,7 @@ transmet des copies certifiées aux Parties.
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Tables des matières
 Préambule
@@ -3282,7 +3270,7 @@ Art. 3.7
 Consultations
 68
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 0.632.316.411
 
@@ -3418,7 +3406,7 @@ Coopération
 Art. 8.4
 Consultations
 Art. 8.5
-Entreprises d’Etat et monopoles désignés
+Entreprises d’État et monopoles désignés
 Art. 8.6
 Règlement des différends
 Chapitre 9: Transparence
@@ -3439,9 +3427,9 @@ Art. 12.2 Portée de l’application
 Art. 12.3 Choix du forum
 70
 
-Régime tarifaire AELE
+Tarifs douaniers
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 Art. 12.4
 Art. 12.5
@@ -3489,7 +3477,7 @@ Art. 13.8 Dépositaire
 
 0.632.316.411
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Liste des annexes71
 Annex I
@@ -3557,21 +3545,22 @@ Referred to in Article 5.3 (National Treatment) and Article 5.4 (Reservations)
 regarding Reservations
 Appendix 1 to Annex XI
 Reservations by Peru
-Appendix 2 to Annex XI
 Reservations by Iceland
+Appendix 2 to Annex XI
 Appendix 3 to Annex XI
 Reservations by Liechtenstein
 Appendix 4 to Annex XI
 Reservations by Norway
-Appendix 5 to Annex XI
 Reservations by Switzerland
+Appendix 5 to Annex XI
 Referred to in Paragraph 5 of Article 6.18 regarding Contact Points for Scientific Collaboration
 
-Les annexes et protocoles ne sont disponibles qu’en anglais et peuvent être consultés sur
-le site Internet de l’EFTA, à l’adresse suivante:
-www.efta.int/free-trade/free-trade-agreements/peru/
+Les annexes et protocoles ne sont publiés ni au RO, ni au RS (RO 2020 829). Ils ne sont
+disponibles qu’en anglais et peuvent être consultés sur le site Internet du Secrétariat de
+l’AELE: www.efta.int/free-trade/free-trade-agreements/peru/ ou obtenus auprès de
+l’Office fédéral des constructions et de la logistique, Diffusions publications, 3003 Berne.
 
-Ac. de libre-échange entre le Pérou et les Etats de l’AELE
+Libre-échange. Ac. entre le Pérou et les États de l’AELE
 
 Annex XIII
 
@@ -3604,4 +3593,4 @@ Appendix 4 to Annex XIV Value of Thresholds
 
 74
 
-Régime tarifaire AELE
+Tarifs douaniers
