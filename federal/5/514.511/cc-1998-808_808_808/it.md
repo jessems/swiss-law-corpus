@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Ordinanza del 25 febbraio 1998 concernente il materiale bellico (Ordinanza sul materiale bellico, OMB)"
 short: "OMB"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20130101-it-pdf-a.pdf"
+version: "2014-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20141101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20141101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente il materiale bellico
 514.511
 
 (Ordinanza sul materiale bellico, OMB)
-del 25 febbraio 1998 (Stato 1° gennaio 2013)
+del 25 febbraio 1998 (Stato 1° novembre 2014)
 
 Il Consiglio federale svizzero,
 vista la legge del 13 dicembre 19961 sul materiale bellico (LMB);
@@ -80,10 +80,7 @@ a.
 
 un elenco del materiale bellico per il quale è richiesta l’autorizzazione;
 
-b.
-
-…7
-
+b.7 …
 c.
 
 un estratto del registro di commercio;
@@ -129,24 +126,27 @@ a.
 il mantenimento della pace, la sicurezza internazionale e la stabilità regionale;
 
 b.9 la situazione all’interno del Paese destinatario; occorre tener conto in particolare del rispetto dei diritti umani e della rinuncia all’impiego di bambinisoldato;
-c.
+
 7
 8
 9
 
 2
 
-gli sforzi della Svizzera nell’ambito della cooperazione allo sviluppo;
 Abrogata dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 312).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 312).
 
-Ordinanza sul materiale bellico
+O sul materiale bellico
 
 514.511
 
+c.10 gli sforzi della Svizzera nell’ambito della cooperazione allo sviluppo, in particolare il caso possibile in cui il Paese destinatario figura tra i Paesi meno
+sviluppati nell’elenco in vigore dei Paesi beneficiari dell’aiuto pubblico allo
+sviluppo11, stilato dal Comitato d’aiuto allo sviluppo dell’Organizzazione
+per la cooperazione e lo sviluppo economico;
 d.
 
 il comportamento del Paese destinatario rispetto alla comunità internazionale, in particolare in relazione all’osservanza del diritto internazionale;
@@ -167,28 +167,23 @@ b.
 
 il Paese destinatario viola in modo grave e sistematico i diritti umani;
 
-c.
+c.12
 
-il Paese destinatario figura tra i Paesi meno sviluppati nell’elenco in vigore
-dei Paesi beneficiari dell’aiuto pubblico allo sviluppo, stilato dal Comitato di
-aiuto allo sviluppo dell’Organizzazione per la cooperazione e lo sviluppo
-economico10;
+...
 
-d.
-
-esiste un forte rischio che, nel Paese destinatario, le armi da esportare siano
-impiegate contro la popolazione civile; o
-
-e.
-
-esiste un forte rischio che, nel Paese destinatario, le armi da esportare siano
-trasferite a un destinatario finale indesiderato.11
-
+d.13 esiste un forte rischio che, nel Paese destinatario, il materiale bellico da
+esportare sia impiegato contro la popolazione civile; o
+e.14 esiste un forte rischio che, nel Paese destinatario, il materiale bellico da
+esportare sia trasferito a un destinatario finale indesiderato.15
 3 In deroga ai capoversi 1 e 2, può essere rilasciata un’autorizzazione per singole
 
 armi della categoria KM 1 menzionate nell’allegato 1 e per le relative munizioni, se
-le armi sono destinate esclusivamente a uso privato o sportivo.12
-Art. 5a13
+le armi sono destinate esclusivamente a uso privato o sportivo.16
+4 In deroga al capoverso 2 lettera b, un’autorizzazione può essere rilasciata se sus-
+
+siste un rischio esiguo che il materiale bellico da esportare venga impiegato per
+commettere gravi violazioni dei diritti dell’uomo.17
+Art. 5a18
 
 Dichiarazioni di non riesportazione
 (art. 18 LMB)
@@ -197,6 +192,36 @@ Dichiarazioni di non riesportazione
 
 blaggi, a un Governo estero o a un’azienda che agisce per conto di quest’ultimo è
 necessaria una dichiarazione di non riesportazione da parte del Governo del Paese
+
+10
+11
+12
+13
+14
+15
+16
+17
+18
+
+Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014
+(RU 2014 3045).
+L’elenco OECD-DAC può essere consultato al seguente sito Internet: www.oecd.org.
+Abrogata dal n. I dell’O del 19 set. 2014, con effetto dal 1° nov. 2014 (RU 2014 3045).
+Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014
+(RU 2014 3045).
+Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014
+(RU 2014 3045).
+Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
+Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
+Introdotto dal n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014 (RU 2014 3045).
+Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5533).
+
+3
+
+514.511
+
+Equipaggiamento
+
 destinatario. Si rinuncia alla dichiarazione di non riesportazione per le componenti o
 gli assemblaggi di modesto valore.
 2 Con la dichiarazione di non riesportazione il Paese destinatario si impegna a non
@@ -209,36 +234,19 @@ sia trasferito a un destinatario finale indesiderato, l’autorità competente p
 delle autorizzazioni può esigere il diritto di verificare in loco il rispetto della dichiarazione di non riesportazione. Per le esportazioni di grande entità la dichiarazione di
 non riesportazione deve essere richiesta sotto forma di nota diplomatica del Paese
 destinatario.
-10
-11
-12
-13
-
-L’elenco stilato dal Comitato di aiuto allo sviluppo dell’OCSE può essere consultato al
-seguente sito Internet: www.ocde.org.
-Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
-Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
-Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5533).
-
-3
-
-514.511
-
-Equipaggiamento
-
 4 Se vi sono elementi che fanno supporre una violazione della dichiarazione di non
 
 riesportazione, l’autorità competente per il rilascio delle autorizzazioni può adottare
 provvedimenti preventivi. Il Dipartimento federale dell'economia decide in merito
 all’abrogazione di tali provvedimenti.
-Art. 5b14
+Art. 5b19
 
 Esportazioni destinate a servizi non governativi
 (art. 18 LMB)
 
 Chi vuole esportare materiale bellico non destinato a un Governo estero o a un’azienda che agisce per conto di quest’ultimo, quando presenta la domanda d’esportazione deve provare che lo Stato di destinazione finale ha rilasciato la necessaria
 autorizzazione d’importazione o che quest’ultima non è necessaria.
-Art. 615
+Art. 620
 
 Autorizzazione di mediazione o di commercio
 (art. 15 e 16, risp. 16a e 16b LMB)
@@ -255,7 +263,21 @@ principio.
 specifiche, per ogni domanda d’autorizzazione presentata il richiedente deve fornire
 la prova che dispone di una patente per il commercio di armi.
 
-Art. 6a16
+19
+20
+
+4
+
+Originario art. 5a. Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
+
+O sul materiale bellico
+
+Art. 6a21
+
+514.511
 
 Rinuncia all’autorizzazione d’esportazione e di transito
 (art. 17 LMB)
@@ -270,23 +292,6 @@ in seguito.
 2 Chiunque intende far transitare dalla Svizzera con bolletta di scorta armi da fuoco,
 
 relative parti, accessori, munizioni o elementi di munizioni da uno Stato vincolato da
-14
-15
-16
-
-4
-
-Originario art. 5a. Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
-(RU 2002 312).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
-(RU 2002 312).
-Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2002 312). Nuovo testo giusta il n. II 2
-dell’all. 4 all’O del 2 lug. 2008 sulle armi, in vigore dal 12 dic. 2008 (RU 2008 5525).
-
-Ordinanza sul materiale bellico
-
-514.511
-
 un accordo di associazione alla normativa di Schengen (Stato Schengen) verso un
 altro Stato Schengen non necessita di un’autorizzazione di transito.
 3 Chiunque intende esportare, a titolo non professionale, armi da fuoco, relative
@@ -311,20 +316,31 @@ internazionali
 
 La fornitura da e per rappresentanze diplomatiche e consolari nonché da e per organizzazioni internazionali in Svizzera e nel Principato del Liechtenstein è equiparata
 all’importazione e all’esportazione.
-Art. 917
+Art. 922
 
 Agevolazioni per l’esportazione temporanea e il transito
 
 1 Le persone delle categorie seguenti non necessitano di alcuna autorizzazione per
 
 esportare temporaneamente e far transitare armi da fuoco e relative munizioni:
-
-17
-
 a.
+
+21
+22
 
 le persone in transito, se le armi sono iscritte nella carta europea d’arma da
 fuoco;
+
+Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2002 312). Nuovo testo giusta il n. II 2
+dell’all. 4 all’O del 2 lug. 2008 sulle armi, in vigore dal 12 dic. 2008 (RU 2008 5525).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008
+(RU 2008 5495).
+
+5
+
+514.511
+
+Equipaggiamento
 
 b.
 
@@ -348,15 +364,6 @@ f.
 
 i membri degli organi di polizia svizzeri e i collaboratori dell’Amministrazione federale delle dogane in caso di viaggi all’estero a scopo professionale o d’istruzione, se in seguito reimportano le armi;
 
-Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008
-(RU 2008 5495).
-
-5
-
-514.511
-
-Equipaggiamento
-
 g.
 
 le guardie di sicurezza dell’aviazione che accompagnano voli con passeggeri
@@ -372,21 +379,43 @@ armi non escano dalla zona di transito dell’aeroporto.
 parte di persone delle categorie elencate nel capoverso 1 sono rette dalla legislazione
 sulle armi.
 
-Art. 9a18
-Art. 9b19
+Art. 9a23
+Art. 9b24
 
 Procedura semplificata nell’ambito dell’attività di scorta
 a trasporti di valori e a persone
 
 1 Gli agenti di scorta che accompagnano trasporti di valori o persone necessitano,
 
-per esportare, reimportare o far transitare armi da fuoco20 nonché le relative munizioni nell’ambito della loro attività di agenti di scorta, soltanto di un’autorizzazione
+per esportare, reimportare o far transitare armi da fuoco25 nonché le relative munizioni nell’ambito della loro attività di agenti di scorta, soltanto di un’autorizzazione
 per ogni arma e relativa munizione. Detta autorizzazione è valida un anno e consente
 di passare ripetutamente la frontiera.
 2 L’importazione e la riesportazione di armi da fuoco con le relative munizioni
 
 nell’ambito di dette attività sono rette dalla legislazione sulle armi.
-Art. 9c21
+
+23
+
+24
+
+25
+
+6
+
+Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001
+(RU 2001 1009). Abrogato dal n. I dell’O del 27 ago. 2008, con effetto dal 12 dic. 2008
+(RU 2008 5495).
+Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001
+(RU 2001 1009). Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal
+1° mar. 2002 (RU 2002 312).
+Nuova espr. giusta il n. II 2 dell’all. 4 all’O del 2 lug. 2008 sulle armi, in vigore dal
+12 dic. 2008 (RU 2008 5525). Di detta mod. è tenuto conto in tutto il presente testo.
+
+O sul materiale bellico
+
+Art. 9c26
+
+514.511
 
 Procedura semplificata in caso di riparazione, esposizione,
 dimostrazione o valutazione
@@ -400,35 +429,9 @@ anche per la sua reimportazione.
 mente a scopo di esposizione, dimostrazione o valutazione.
 3 Per il materiale bellico che rientra anche nel campo d’applicazione della legge del
 
-20 giugno 199722 sulle armi sono fatte salve le disposizioni della legislazione sulle
+20 giugno 199727 sulle armi sono fatte salve le disposizioni della legislazione sulle
 armi.
-
-18
-
-19
-
-20
-21
-22
-
-6
-
-Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001
-(RU 2001 1009). Abrogato dal n. I dell’O del 27 ago. 2008, con effetto dal 12 dic. 2008
-(RU 2008 5495).
-Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001
-(RU 2001 1009). Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal
-1° mar. 2002 (RU 2002 312).
-Nuova espressione giusta il n. II 2 dell’all. 4 all’O del 2 lug. 2008 sulle armi, in vigore dal
-12 dic. 2008 (RU 2008 5525). Di detta mod. è tenuto conto in tutto il presente testo.
-Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-RS 514.54
-
-Ordinanza sul materiale bellico
-
-Art. 9d23
-
-514.511
+Art. 9d28
 
 Agevolazioni per l’istruzione e l’impiego internazionale
 di truppe militari
@@ -447,9 +450,9 @@ per far transitare attraverso la Svizzera il materiale bellico necessario a cors
 tali impegni internazionali partecipino anche truppe svizzere o i relativi membri.
 4 Per il materiale bellico che rientra anche nel campo d’applicazione della legge del
 
-20 giugno 199724 sulle armi sono fatte salve le disposizioni della legislazione sulle
+20 giugno 199729 sulle armi sono fatte salve le disposizioni della legislazione sulle
 armi.
-Art. 9e25
+Art. 9e30
 
 Procedura semplificata in materia di importazione e di transito
 
@@ -458,38 +461,25 @@ Procedura semplificata in materia di importazione e di transito
 fabbricanti titolari di un’autorizzazione di principio possono chiedere
 un’autorizzazione generale d’importazione (AGI) per importare componenti, assemblaggi o parti staccate di materiale bellico ai sensi dell’articolo 18 capoverso 2 LMB,
 per quanto non si tratti di parti che rientrano parimenti nel campo d’applicazione
-della legge del 20 giugno 199726 sulle armi. L’importazione temporanea di questo
-tipo di materiale bellico con il Carnet ATA o nell’ambito del regime dell’ammissione temporanea necessita in ogni caso di un’autorizzazione specifica.27
-2 I titolari di un’autorizzazione di principio, nonché le imprese di trasporto e le case
+della legge del 20 giugno 199731 sulle armi. L’importazione temporanea di questo
+tipo di materiale bellico con il Carnet ATA o nell’ambito del regime dell’ammissione temporanea necessita in ogni caso di un’autorizzazione specifica.32
 
-di spedizione con sede o domicilio in Svizzera possono chiedere un’autorizzazione
-generale di transito (AGT) per far transitare materiale bellico verso i Paesi di destinazione finali menzionati nell’allegato 2.28
-3 L’autorità che rilascia l’autorizzazione può domandare in qualsiasi momento ai
-
-titolari di un’autorizzazione informazioni sul genere, la quantità, l’imposizione
-doganale e la destinazione finale dei beni che sono o sono stati importati, transitano
-o sono transitati grazie a un’AGI o un’AGT; l’obbligo di informare si estingue dieci
-anni dopo l’imposizione doganale.29
-4 L’autorità che rilascia l’autorizzazione rifiuta di concedere un’AGI o un’AGT se la
-persona fisica o giuridica, o gli organi di quest’ultima, sono stati condannati, nel
-23
-24
-25
 26
 27
 28
 29
+30
+31
+32
 
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
 RS 514.54
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
 RS 514.54
+Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+RS 514.54
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008
 (RU 2008 5495).
-Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008
-(RU 2008 5495).
-Nuovo testo giusta il n. 10 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
 
 7
 
@@ -497,8 +487,20 @@ Nuovo testo giusta il n. 10 dell’all. 9 all’O del 1° nov. 2006 sulle dogane
 
 Equipaggiamento
 
+2 I titolari di un’autorizzazione di principio, nonché le imprese di trasporto e le case
+
+di spedizione con sede o domicilio in Svizzera possono chiedere un’autorizzazione
+generale di transito (AGT) per far transitare materiale bellico verso i Paesi di destinazione finali menzionati nell’allegato 2.33
+3 L’autorità che rilascia l’autorizzazione può domandare in qualsiasi momento ai
+
+titolari di un’autorizzazione informazioni sul genere, la quantità, l’imposizione
+doganale e la destinazione finale dei beni che sono o sono stati importati, transitano
+o sono transitati grazie a un’AGI o un’AGT; l’obbligo di informare si estingue dieci
+anni dopo l’imposizione doganale.34
+4 L’autorità che rilascia l’autorizzazione rifiuta di concedere un’AGI o un’AGT se la
+persona fisica o giuridica, o gli organi di quest’ultima, sono stati condannati, nel
 corso dei due anni precedenti la presentazione della domanda, per violazione della
-LMB, della legge del 13 dicembre 199630 sul controllo dei beni a duplice impiego o
+LMB, della legge del 13 dicembre 199635 sul controllo dei beni a duplice impiego o
 della legge del 20 giugno 1997 sulle armi. Essa rifiuta di concedere un’AGI se ha un
 motivo per farlo conformemente all’articolo 24 LMB.
 5 Se del caso, l’AGI o l’AGT è rifiutata per un anno; in casi motivati tale durata può
@@ -510,7 +512,7 @@ Art. 10
 
 Certificato di importazione
 
-1 Su richiesta scritta dell’importatore, la Segreteria di Stato dell’economia (SECO)31
+1 Su richiesta scritta dell’importatore, la Segreteria di Stato dell’economia (SECO)36
 
 rilascia, assieme all’autorizzazione di importazione, un certificato di importazione
 ufficiale per l’importazione di materiale bellico se:
@@ -518,18 +520,39 @@ a.
 
 lo Stato che fornisce il materiale bellico lo richiede esplicitamente; e
 
-b.32
-
-il richiedente è domiciliato o ha sede in Svizzera o nel Liechtenstein.
-
+b.37 il richiedente è domiciliato o ha sede in Svizzera o nel Liechtenstein.
 2 Esso può subordinare il rilascio di certificati di importazione alla presentazione di
-
 prove relative all’importazione prevista (copie delle ordinazioni ecc.), nonché
 all’utilizzazione finale del materiale bellico.
 3 Esso vigila sulle importazioni di beni per i quali ha rilasciato i certificati di impor-
 
 tazione.
+
+33
+34
+35
+36
+
+37
+
+8
+
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008
+(RU 2008 5495).
+Nuovo testo giusta il n. 10 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+RS 946.202
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto
+conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
+
+O sul materiale bellico
+
 Art. 11
+
+514.511
 
 Oneri
 
@@ -542,7 +565,7 @@ può essere prorogato su richiesta scritta e motivata.
 decisione d’imposizione doganale e le relative fatture dei fornitori. I giustificativi
 sono da esibire immediatamente dopo la ricezione dell’originale della decisione
 d’imposizione doganale. Il regime dell’ammissione temporanea in Svizzera e il
-Carnet ATA non sono considerati imposizione doganale.33
+Carnet ATA non sono considerati imposizione doganale.38
 Art. 12
 
 Certificati di importazione inutilizzati o utilizzati solo parzialmente
@@ -550,27 +573,6 @@ Certificati di importazione inutilizzati o utilizzati solo parzialmente
 1 Se il materiale bellico per il quale è stato rilasciato il certificato di importazione
 
 non è importato in Svizzera, il certificato deve essere restituito alla SECO.
-30
-31
-
-32
-33
-
-8
-
-RS 946.202
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto
-conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
-(RU 2002 312).
-Nuovo testo giusta il n. 10 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-
-Ordinanza sul materiale bellico
-
-514.511
-
 2 Se il certificato di importazione non può più essere richiesto all’autorità estera o se
 solo una parte del materiale bellico notificato è importato, l’importatore deve darne
 comunicazione scritta alla SECO entro il termine fissato per l’importazione del
@@ -583,20 +585,45 @@ Autorità di rilascio
 
 1 Fatto salvo il capoverso 3, la SECO è l’autorità preposta al rilascio delle autorizza-
 
-zioni.34
-2 …35
-2bis …36
+zioni.39
+2 …40
+2bis …41
 3 È fatta salva la competenza per il transito nell’ambito di sorvoli (art. 3a dell’O del
 
-17 ott. 198437 concernente la salvaguardia della sovranità sullo spazio aereo).
+17 ott. 198442 concernente la salvaguardia della sovranità sullo spazio aereo).
+
+38
+39
+40
+41
+
+42
+
+Nuovo testo giusta il n. 10 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
+Abrogato dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
+Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001
+(RU 2001 1009). Abrogato dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002
+(RU 2002 312).
+[RU 1984 1195, 1997 814, 2001 509, 2003 253. RU 2005 1757 art. 17 lett. a]. Vedi ora
+l’O del 23 mar. 2005 concernente la salvaguardia della sovranità sullo spazio aereo
+(RS 748.111.1).
+
+9
+
+514.511
 Art. 14
+
+Equipaggiamento
 
 Procedura
 (art. 29 LMB)
 
 1 La SECO decide delle domande di autorizzazione di principio, dopo aver sentito il
 
-Servizio delle attività informative della Confederazione (SIC).38
+Servizio delle attività informative della Confederazione (SIC).43
 2 Per le autorizzazioni di affari con l’estero (art. 22 LMB) e la conclusione di con-
 
 tratti di cui all’articolo 20 LMB decide la SECO d’intesa con i servizi competenti del
@@ -612,48 +639,18 @@ b.
 
 l’Ufficio federale dell’energia se sono in gioco interessi in materia nucleare.
 
-2bis In caso di importanti procedure d’autorizzazione, la SECO consulta il SIC.39
-
-34
-35
-36
-
-37
-
-38
-39
-
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
-(RU 2002 312).
-Abrogato dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
-Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001
-(RU 2001 1009). Abrogato dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002
-(RU 2002 312).
-[RU 1984 1195, 1997 814, 2001 509, 2003 253. RU 2005 1757 art. 17 lett. a]. Vedi ora
-l’O del 23 mar. 2005 concernente la salvaguardia della sovranità sullo spazio aereo
-(RS 748.111.1).
-Nuovo testo giusta il n. II 20 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività
-informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-Introdotto dal n. I dell’O del 27 ago. 2008 (RU 2008 5495). Nuovo testo giusta il n. II 20
-dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-
-9
-
-514.511
-
-Equipaggiamento
-
+2bis In caso di importanti procedure d’autorizzazione, la SECO consulta il SIC.44
 3 I servizi interessati stabiliscono quali domande sono rilevanti ai fini della politica
 
 estera o di sicurezza ai sensi dell’articolo 29 capoverso 2 LMB e devono pertanto
-essere sottoposte per decisione al Consiglio federale.40
+essere sottoposte per decisione al Consiglio federale.45
 4 Se i servizi interessati non possono accordarsi sulla trattazione di una domanda ai
 
 sensi dei capoversi 2 e 3, la domanda è sottoposta alla decisione del Consiglio federale.
 5 In casi di importanza minore o qualora vi siano dei precedenti, i servizi interessati
 
 possono rinunciare a una trattazione comune e autorizzare la SECO a decidere autonomamente.
-Art. 1541
+Art. 1546
 
 Divieto di trasferire l’autorizzazione e durata della validità
 
@@ -666,7 +663,29 @@ valide un anno e possono essere prorogate di sei mesi al massimo.
 3 Le autorizzazioni generali d’importazione e le autorizzazioni generali di transito
 
 sono valide due anni. Se sono state rilasciate sulla base di un’autorizzazione di principio, esse perdono la loro validità alla scadenza dell’autorizzazione di principio.
-Art. 1642
+
+43
+44
+
+45
+46
+
+10
+
+Nuovo testo giusta il n. II 20 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+Introdotto dal n. I dell’O del 27 ago. 2008 (RU 2008 5495). Nuovo testo giusta il n. II 20
+dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
+
+O sul materiale bellico
+
+Art. 1647
+
+514.511
 
 Imposizione doganale
 
@@ -697,23 +716,6 @@ le date e gli oggetti delle transazioni commerciali.
 2 I documenti seguenti devono poter essere prodotti per dieci anni quali giustificativi
 
 contabili:
-40
-41
-42
-
-10
-
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
-(RU 2002 312).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
-(RU 2002 312).
-Nuovo testo giusta il n. 10 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-
-Ordinanza sul materiale bellico
-
-514.511
-
 a.
 
 le fatture dei fornitori;
@@ -728,7 +730,7 @@ c.
 
 i contratti inerenti alle transazioni di beni immateriali, «know-how» compreso, concernenti materiale bellico;
 
-d.43 i documenti di trasporto con indicazione dei Paesi di transito.
+d.48 i documenti di trasporto con indicazione dei Paesi di transito.
 Art. 18
 
 Obbligo di diligenza
@@ -741,9 +743,25 @@ Art. 19
 Controllo
 
 1 La SECO esegue i controlli.
-2 Il controllo al confine incombe all’Amministrazione federale delle dogane.44
+2 Il controllo al confine incombe all’Amministrazione federale delle dogane.49
 
-Art. 2045
+47
+48
+49
+
+Nuovo testo giusta il n. 10 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+Introdotta dal n. 2 dell’appendice 2 all’O del 21 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6781).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008
+(RU 2008 5495).
+
+11
+
+514.511
+Art. 2050
+
+Equipaggiamento
 
 Esame da parte dell’Ufficio centrale per la repressione
 delle attività illegali concernenti materiale bellico
@@ -751,7 +769,7 @@ delle attività illegali concernenti materiale bellico
 L’Ufficio centrale per la repressione delle attività illegali concernenti materiale
 bellico ha il compito, in particolare, di verificare se le forniture di materiale bellico
 sono arrivate nel luogo di destinazione previsto e autorizzato.
-Art. 2146
+Art. 2151
 
 Misure amministrative
 
@@ -766,25 +784,6 @@ di importazione oppure le prescrizioni o le disposizioni emanate in virtù della
 ritirare le autorizzazioni rilasciate, può rifiutare di prorogarle o di rinnovarle o
 rifiutare di rilasciare, per un periodo determinato, nuove autorizzazioni o certificati
 di importazione.
-43
-44
-45
-46
-
-Introdotta dal n. 2 dell’appendice 2 all’O del 21 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6781).
-Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008
-(RU 2008 5495).
-Nuovo testo giusta il n. 19 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
-(RU 2002 312).
-
-11
-
-514.511
-
-Equipaggiamento
 
 Sezione 7: Emolumenti
 Art. 22
@@ -808,20 +807,36 @@ c.
 0,8 per cento del valore dei beni, ma almeno a 50 franchi e al massimo a
 5000 franchi per le autorizzazioni di importazione o di esportazione;
 
-d.47 200 franchi per le autorizzazioni di mediazione e di commercio, per le autorizzazioni generali d’importazione e di transito nonché per le autorizzazioni
+d.52 200 franchi per le autorizzazioni di mediazione e di commercio, per le autorizzazioni generali d’importazione e di transito nonché per le autorizzazioni
 necessarie per la conclusione di un contratto giusta l’articolo 20 LMB;
-e.
+e.53 …
+f.54 100 franchi per le autorizzazioni specifiche di transito.
 
-…48
+50
+51
+52
+53
+54
 
-f.49
+12
 
-100 franchi per le autorizzazioni specifiche di transito.
+Nuovo testo giusta il n. 19 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6305).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
+Abrogata dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
+Introdotta dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+
+O sul materiale bellico
+
+514.511
 
 2 Se il rilascio di un’autorizzazione comporta spese straordinarie, gli emolumenti
 
 giusta il capoverso 1 lettere a, b, d, f possono essere aumentati al massimo della
-metà.50
+metà.55
 3 Se le autorizzazioni di importazione o di esportazione non sono state utilizzate o lo
 
 sono state solo parzialmente oppure se i beni autorizzati sono stati rispediti, gli
@@ -831,42 +846,17 @@ dal rilascio dell’autorizzazione.
 4 Non è riscosso alcun emolumento per le autorizzazioni di importazione e di espor-
 
 tazione di materiale bellico destinato all’esercito svizzero, all’amministrazione
-federale delle dogane, ai corpi di polizia svizzero e del Liechtenstein o a organizzazioni internazionali o ai loro uffici in Svizzera.51
+federale delle dogane, ai corpi di polizia svizzero e del Liechtenstein o a organizzazioni internazionali o ai loro uffici in Svizzera.56
 5 Non è riscosso alcun emolumento per le autorizzazioni di transito di:
 
-a.52 armi da fuoco e relative munizioni che i tiratori o i cacciatori fanno transitare
+a.57 armi da fuoco e relative munizioni che i tiratori o i cacciatori fanno transitare
 verosimilmente allo scopo di partecipare a gare, esercitazioni di tiro, istruzioni o battute di caccia in uno Stato terzo;
-
-47
-48
-49
-50
-51
-52
-
-12
-
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
-(RU 2002 312).
-Abrogata dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
-Introdotta dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
-(RU 2002 312).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
-(RU 2002 312).
-Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008
-(RU 2008 5495).
-
-Ordinanza sul materiale bellico
-
 b.
-
-514.511
 
 materiale bellico che deve essere fatto transitare dalla Svizzera nel quadro di
 procedure d’indagine di polizia o giudiziarie per inchieste in Stati terzi;
 
-c.53 … 54
+c.58 … 59
 6 Non è riscosso alcun emolumento per:
 
 a.
@@ -885,11 +875,38 @@ i controlli di cui all’articolo 19;
 d.
 
 le prestazioni di servizio, segnatamente le risposte a richieste di chiarimento,
-le ispezioni in aziende e le manifestazioni informative.55
+le ispezioni in aziende e le manifestazioni informative.60
 
 7 Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre
 
-200456 sugli emolumenti.57
+200461 sugli emolumenti.62
+
+55
+56
+57
+58
+59
+60
+61
+62
+
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
+Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008
+(RU 2008 5495).
+Abrogata dal n. I dell’O del 27 ago. 2008, con effetto dal 12 dic. 2008 (RU 2008 5495).
+Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
+RS 172.041.1
+Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
+
+13
+
+514.511
+
+Equipaggiamento
 
 Sezione 8: Disposizioni finali
 Art. 23
@@ -904,47 +921,45 @@ Art. 24
 
 Abrogazione e modifica del diritto vigente
 
-L’ordinanza del 10 gennaio 197358 sul materiale bellico è abrogata.
+L’ordinanza del 10 gennaio 197363 sul materiale bellico è abrogata.
+Art 24a64
+
+Disposizione transitoria della modifica del 19 settembre 2014
+
+Le domande pendenti al momento dell’entrata in vigore della modifica del 19 settembre 2014 sono trattate conformemente al nuovo diritto.
 Art. 25
 
 Disposizioni transitorie
 
-1 e 2 …59
-3 …60
+1 e 2 …65
+3 …66
 
 Art. 26
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 1998.
-53
-54
-55
-56
-57
-58
-59
-60
 
-Abrogata dal n. I dell’O del 27 ago. 2008, con effetto dal 12 dic. 2008 (RU 2008 5495).
-Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
-RS 172.041.1
-Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
+63
+64
+65
+66
+
+14
+
 [RU 1973 120 256, 1978 199, 1980 536 art. 91, 1987 791, 1992 2497, 1996 1035 n. II,
 1997 17 art. 38 n. 2]
+Introdotto dal n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014 (RU 2014 3045).
 Abrogati dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
 Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2002 312). Abrogato dal n. IV 14 dell’O
 del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal
 1° gen. 2008 (RU 2007 4477).
 
-13
-
 514.511
 
-Equipaggiamento
+O sul materiale bellico
 
-Allegato 161
+Allegato 167
 (art. 2)
 
 Elenco del materiale bellico
@@ -1033,26 +1048,26 @@ Altre apparecchiature (robot, ecc.)
 KM 18
 
 (Non contiene nessun KM; figura solo per mantenere il parallelismo
-con la numerazione della ML)
 
-61
-
-14
+67
 
 Aggiornato giusta il n. I dell’O del 25 ago. 1999 (RU 1999 2454) e il n. II dell’O del
 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
 
-Ordinanza sul materiale bellico
+15
+
+514.511
 
 Voce
 
+Equipaggiamento
+
 Descrizione dei beni
 
+con la numerazione della ML)
 KM 19
 
 Sistemi d’arma ad energia diretta (per es. sistemi a laser)
-
-514.511
 
 KM 20
 
@@ -1118,11 +1133,11 @@ Nota:
 Il punto KM 2.b. non sottopone ad autorizzazione le pistole da
 segnalazione.
 
-15
+16
 
 514.511
 
-Equipaggiamento
+O sul materiale bellico
 
 Voce
 
@@ -1167,8 +1182,6 @@ Il punto KM 4 comprende:
 
 KM 5
 
-16
-
 Materiali per la direzione del tiro, appositamente progettati a fini di
 combattimento nonché loro componenti e accessori appositamente
 progettati
@@ -1184,9 +1197,11 @@ distanza dei bersagli e sistemi d’inseguimento dei bersagli; dispositivi di lo
 fusion) e equipaggiamenti per l’integrazione di sensori (sensor
 integration equipment).
 
-Ordinanza sul materiale bellico
+17
 
 514.511
+
+Equipaggiamento
 
 Voce
 
@@ -1233,6 +1248,8 @@ Note:
 
 2.
 
+18
+
 Non sono sottoposti ad autorizzazione:
 a. bromoacetato di etile;
 b. bromuro di xilile;
@@ -1246,11 +1263,9 @@ i. iodacetato di etile;
 j. iodacetone.
 Non sono sottoposti a autorizzazione i gas lacrimogeni o altri agenti antisommossa imballati singolarmente e utilizzati per autodifesa.
 
-17
-
 514.511
 
-Equipaggiamento
+O sul materiale bellico
 
 Voce
 
@@ -1300,11 +1315,11 @@ Nota:
 I combustibili per aeromobili sottoposti a autorizzazione del punto KM 8.c.1.
 sono prodotti finiti e non loro componenti.
 
-18
-
-Ordinanza sul materiale bellico
+19
 
 514.511
+
+Equipaggiamento
 
 Voce
 
@@ -1366,13 +1381,13 @@ loro varianti appositamente progettati a fini militari che:
 a. non sono configurati a fini militari e non sono dotati di attrezzature
 tecniche o dispositivi connessi appositamente progettati o modificati a fini militari; e
 
-19
+20
 
-514.511
+O sul materiale bellico
 
 Voce
 
-Equipaggiamento
+514.511
 
 Descrizione dei beni
 
@@ -1423,8 +1438,6 @@ un bersaglio o per farne fallire la missione.
 Note:
 1.
 
-20
-
 Il punto KM 12 comprende le seguenti apparecchiature qualora siano
 appositamente progettate per i sistemi d’arma a energia cinetica ad alta
 velocità:
@@ -1433,11 +1446,13 @@ b. apparecchiature di produzione di potenza immediatamente disponibile, di scher
 commutazione e di manipolazione del combustibile, interfacce elettriche fra l’alimentazione di energia, il cannone e le altre funzioni di
 comando della torretta;
 
-Ordinanza sul materiale bellico
+21
+
+514.511
 
 Voce
 
-514.511
+Equipaggiamento
 
 Descrizione dei beni
 
@@ -1497,11 +1512,11 @@ base alla composizione, alla geometria o alla funzione e che sono
 appositamente progettati per un bene contemplato nei punti KM 1,
 KM 2, KM 3, KM 4, KM 6, KM 9, KM 10, Km 12 o KM 19
 
-21
+22
 
 514.511
 
-Equipaggiamento
+O sul materiale bellico
 
 Voce
 
@@ -1560,8 +1575,6 @@ Note:
 
 2.
 
-22
-
 I sistemi d’arma ad energia diretta di cui al punto KM 19 comprendono i
 sistemi le cui possibilità derivano dall’applicazione controllata di:
 a. laser a impulsi o a onda continua di potenza sufficiente per effettuare una distruzione simile a quella effettuata con munizioni convenzionali;
@@ -1574,9 +1587,13 @@ progettate per i sistemi d’arma a energia diretta:
 a. apparecchiature di produzione di potenza immediatamente disponibile, di immagazzinamento o di commutazione di energia, di condizionamento di potenza e di manipolazione combustibile;
 b. sistemi di acquisizione e di inseguimento del bersaglio;
 
-Ordinanza sul materiale bellico
+23
+
+514.511
 
 Voce
+
+Equipaggiamento
 
 Descrizione dei beni
 
@@ -1591,8 +1608,6 @@ j.
 k.
 
 KM 20
-
-514.511
 
 sistemi in grado di valutare i danni al bersaglio, la distruzione o il
 fallimento della missione;
@@ -1643,16 +1658,15 @@ beni contemplati dal presente elenco.
 
 KM 22
 
+24
+
 (Non contiene nessun KM; figura solo per mantenere il parallelismo
 con la numerazione della ML)
 
-23
+O sul materiale bellico
 
 514.511
-
-Equipaggiamento
-
-Allegato 262
+Allegato 268
 (art. 6 e 7)
 
 Elenco degli Stati per i quali non è richiesta alcuna
@@ -1683,54 +1697,57 @@ Stati Uniti d’America
 Svezia
 Ungheria
 
-62
-
-24
+68
 
 Aggiornato dal n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 1999 (RU 1999 2454).
 
-Ordinanza sul materiale bellico
+25
 
 514.511
-Allegato 363
+
+Equipaggiamento
+
+Allegato 369
 (art. 6a cpv. 4)
 
 Accordi di associazione alla normativa di Schengen
 Gli accordi di associazione alla normativa di Schengen comprendono:
 
-63
-64
-65
-66
-67
-68
+69
+70
+71
+72
+73
+74
+
+26
 
 a.
 
-l’Accordo del 26 ottobre 200464 tra la Confederazione Svizzera, l’Unione
+l’Accordo del 26 ottobre 200470 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
 (AAS);
 
 b.
 
-l’Accordo del 26 ottobre 200465 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+l’Accordo del 26 ottobre 200471 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
 
 c.
 
-l’Accordo del 17 dicembre 200466 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+l’Accordo del 17 dicembre 200472 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 d.
 
-l’Accordo del 28 aprile 200567 tra la Confederazione Svizzera e il Regno di
+l’Accordo del 28 aprile 200573 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti
 dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato
 che istituisce la Comunità europea;
 
 e.
 
-il Protocollo del 28 febbraio 200868 tra la Confederazione Svizzera, l’Unione
+il Protocollo del 28 febbraio 200874 tra la Confederazione Svizzera, l’Unione
 europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
 del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
 l’Unione europea e la Comunità europea riguardante l’associazione della
@@ -1744,11 +1761,3 @@ RS 0.362.1
 RS 0.362.32
 RS 0.362.33
 RS 0.362.311
-
-25
-
-514.511
-
-26
-
-Equipaggiamento

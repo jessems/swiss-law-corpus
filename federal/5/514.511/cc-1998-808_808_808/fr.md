@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Ordonnance du 25 février 1998 sur le matériel de guerre (OMG)"
 short: "OMG"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20130101-fr-pdf-a.pdf"
+version: "2014-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20141101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20141101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le matériel de guerre
 514.511
 
 (OMG)
-du 25 février 1998 (Etat le 1er janvier 2013)
+du 25 février 1998 (Etat le 1er novembre 2014)
 
 Le Conseil fédéral suisse,
 vu la loi du 13 décembre 1996 sur le matériel de guerre (LFMG)1,
@@ -86,9 +86,9 @@ a.
 
 une liste du matériel de guerre qui fait l’objet de la demande d’autorisation;
 
-b.
+b.7
 
-…7
+…
 
 c.
 
@@ -139,7 +139,6 @@ le maintien de la paix, de la sécurité internationale et de la stabilité rég
 
 b.9 la situation qui prévaut dans le pays de destination; il faut tenir compte notamment du respect des droits de l’homme et de la renonciation à utiliser des
 enfants-soldats;
-c.
 
 7
 8
@@ -147,7 +146,6 @@ c.
 
 2
 
-les efforts déployés par la Suisse dans le domaine de la coopération au développement;
 Abrogé par le ch. I de l’O du 21 nov. 2001, avec effet au 1er mars 2002 (RO 2002 312).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 312).
@@ -158,6 +156,10 @@ Matériel de guerre. O
 
 514.511
 
+c.10 les efforts déployés par la Suisse dans le domaine de la coopération au
+développement, en particulier l’éventualité que le pays de destination figure
+parmi les pays les moins avancés sur la liste en vigueur des pays bénéficiaires de l’aide publique au développement établie par le Comité d’aide au
+développement de l’Organisation de coopération et de développement économiques11;
 d.
 
 l’attitude du pays de destination envers la communauté internationale, notamment sous l’angle du respect du droit international public;
@@ -178,26 +180,50 @@ b.
 si le pays de destination viole systématiquement et gravement les droits de
 l’homme;
 
-c.
-
-si le pays de destination figure parmi les pays les moins avancés sur la liste
-en vigueur des pays bénéficiaires de l’aide publique au développement établie par le Comité d’aide au développement de l’Organisation de coopération
-et de développement économiques10;
-
-d.
-
-s’il y a de forts risques que, dans le pays de destination, les armes à exporter
-soient utilisées contre la population civile; ou
-
-e.
-
-s’il y a de forts risques que, dans le pays de destination, les armes à exporter
-soient transmises à un destinataire final non souhaité.11
-
+c.12 …
+d.13 s’il y a de forts risques que, dans le pays de destination, le matériel de guerre
+à exporter soit utilisé contre la population civile; ou
+e.14 s’il y a de forts risques que, dans le pays de destination, le matériel de guerre
+à exporter soit transmis à un destinataire final non souhaité.15
 3 En dérogation aux al. 1 et 2, une autorisation peut être accordée pour des armes
 
-individuelles de la catégorie KM 1 répertoriées dans l’annexe 1 et pour leurs munitions, lorsqu’elles sont destinées exclusivement à un usage privé ou sportif. 12
-Art. 5a13
+individuelles de la catégorie KM 1 répertoriées dans l’annexe 1 et pour leurs munitions, lorsqu’elles sont destinées exclusivement à un usage privé ou sportif.16
+4 Par dérogation à l’al. 2, let. b, une autorisation peut être accordée si le risque est
+
+faible que le matériel de guerre à exporter soit utilisé pour commettre des violations
+graves des droits de l’homme.17
+
+10
+11
+12
+13
+14
+15
+16
+17
+
+Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014
+(RO 2014 3045).
+La liste établie par le Comité d’aide au développement de l’OCDE peut être consultée
+en ligne à l’adresse suivante: www.ocde.org
+Abrogée par le ch. I de l’O du 19 sept. 2014, avec effet au 1er nov. 2014 (RO 2014 3045).
+Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014
+(RO 2014 3045).
+Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014
+(RO 2014 3045).
+Introduit par le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008
+(RO 2008 5495).
+Introduit par le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008
+(RO 2008 5495).
+Introduit par le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014
+(RO 2014 3045).
+
+3
+
+514.511
+Art. 5a18
+
+Equipement
 
 Déclaration de non-réexportation
 (art. 18 LFMG)
@@ -214,33 +240,13 @@ manière à des tiers sans l’accord des autorités compétentes en matière d�
 3 S’il y a des risques accrus que, dans le pays de destination, le matériel de guerre à
 
 exporter soit transmis à un destinataire final non souhaité, l’autorité compétente en
-matière d’autorisation peut exiger le droit de pouvoir vérifier sur place si la déclara10
-11
-12
-13
-
-La liste établie par le Comité d’aide au développement de l’OCDE peut être consultée sur
-l’internet: www.ocde.org.
-Introduit par le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008
-(RO 2008 5495).
-Introduit par le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008
-(RO 2008 5495).
-Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012
-(RO 2012 5533).
-
-3
-
-514.511
-
-Equipement
-
-tion de non-réexportation est respectée. Pour les exportations volumineuses, la
+matière d’autorisation peut exiger le droit de pouvoir vérifier sur place si la déclaration de non-réexportation est respectée. Pour les exportations volumineuses, la
 déclaration de non-réexportation doit revêtir la forme d’une note diplomatique du
 pays de destination.
 4 S’il y a lieu de soupçonner une violation d’une déclaration de non-réexportation,
 
 l’autorité compétente en matière d’autorisation peut prendre des mesures provisionnelles. Le Département fédéral de l’économie décide de la levée de celles-ci.
-Art. 5b14
+Art. 5b19
 
 Exportations destinées à des services non gouvernementaux
 (art. 18 LFMG)
@@ -249,7 +255,7 @@ Quiconque veut exporter du matériel de guerre vers un destinataire autre qu’u
 lorsqu’il dépose la demande d’exportation, prouver l’existence de l’autorisation
 d’importation requise du pays de destination final ou le fait que cette autorisation
 n’est pas nécessaire.
-Art. 615
+Art. 620
 
 Autorisation de courtage ou de commerce
 (art. 15 et 16, respectivement 16a et 16b, LFMG)
@@ -262,10 +268,28 @@ spécifique que s’il est au bénéfice d’une autorisation initiale de courta
 
 nés dans l’annexe 2 ne requièrent aucune autorisation spécifique; les commerçants et
 courtiers professionnels doivent toutefois être au bénéfice d’une autorisation initiale.
+
+18
+19
+20
+
+4
+
+Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012
+(RO 2012 5533).
+Anciennement art. 5a. Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le
+1er mars 2002 (RO 2002 312).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+
+Matériel de guerre. O
+
+514.511
+
 3 Dans les cas visés aux art. 15, al. 3, ou 16a, al. 3, LFMG, les al. 1 et 2 sont applicables par analogie; dans les cas où des autorisations spécifiques sont requises, il
 faut, lors du dépôt de chaque demande d’autorisation, apporter la preuve de l’existence d’une autorisation de faire le commerce des armes.
 
-Art. 6a16
+Art. 6a21
 
 Renonciation aux autorisations d’exportation et de transit
 (art. 17 LFMG)
@@ -277,24 +301,6 @@ personnel, ainsi que leurs composants et accessoires, leurs munitions et composa
 de munitions, pour autant que ces biens ne quittent pas la zone de transit de
 l’aéroport. Cette règle s’applique par analogie aux bagages envoyés d’avance ou que
 l’on fait suivre.
-14
-15
-16
-
-4
-
-Anciennement art. 5a. Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le
-1er mars 2002 (RO 2002 312).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312). Nouvelle teneur selon le ch. II 2 de l’annexe 4 à l’O du 2 juil. 2008 sur
-les armes, en vigueur depuis le 12 déc. 2008 (RO 2008 5525).
-
-Matériel de guerre. O
-
-514.511
-
 2 Aucune autorisation de transit n’est requise pour les personnes qui veulent faire
 transiter par la Suisse des armes à feu leurs composants, accessoires, munitions ou
 composants de munitions avec un document de suivi d’un Etat lié par l’un des accords d’association à Schengen (Etat Schengen) vers un autre Etat Schengen.
@@ -321,16 +327,25 @@ internationales
 Les fournitures en provenance de représentations diplomatiques ou consulaires, ou
 d’organisations internationales sises en Suisse et dans la Principauté de Liechtenstein sont assimilées à des importations; les fournitures qui leur sont destinées, à des
 exportations.
-Art. 917
+
+21
+
+Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312). Nouvelle teneur selon le ch. II 2 de l’annexe 4 à l’O du 2 juil. 2008 sur
+les armes, en vigueur depuis le 12 déc. 2008 (RO 2008 5525).
+
+5
+
+514.511
+Art. 922
+
+Equipement
 
 Allégements relatifs à l’exportation temporaire et au transit
 
 1 Les personnes des catégories suivantes n’ont besoin d’aucune autorisation pour
 
 exporter temporairement et faire transiter des armes à feu et leurs munitions:
-
-17
-
 a.
 
 les personnes en transit, si lesdites armes sont inscrites sur la carte européenne d’arme à feu;
@@ -354,14 +369,6 @@ e.
 
 les membres des organes de police et des douanes étrangers qui transitent par
 la Suisse pour des raisons professionnelles ou de formation;
-Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008
-(RO 2008 5495).
-
-5
-
-514.511
-
-Equipement
 
 f.
 
@@ -381,23 +388,43 @@ armes ne quittent pas la zone de transit de l’aéroport.
 2 L’importation et la réexportation d’armes à feu et de leurs munitions par des per-
 
 sonnes des catégories visées à l’al. 1 sont régies par la législation sur les armes.
-Art. 9a18
-
-Art. 9b19
+Art. 9a23
+Art. 9b24
 
 Procédures simplifiées pour les agents de sécurité accompagnant
 des transports de valeurs ou des personnes
 
 1 Les agents de sécurité accompagnant des transports de valeurs ou des personnes
 
-n’ont besoin, pour exporter, réimporter ou faire transiter des armes à feu20 ainsi que
+n’ont besoin, pour exporter, réimporter ou faire transiter des armes à feu25 ainsi que
+
+22
+23
+
+24
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008
+(RO 2008 5495).
+Introduit par l’art. 50 ch. 3 de l’O du 21 sept. 1998 sur les armes, dans la teneur
+du 16 mars 2001 (RO 2001 1009). Abrogé par le ch. I de l’O du 27 août 2008, avec effet
+au 12 déc. 2008 (RO 2008 5495).
+Introduit par l’art. 50 ch. 3 de l’O du 21 sept. 1998 sur les armes, dans la teneur
+du 16 mars 2001 (RO 2001 1009). Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001,
+en vigueur depuis le 1er mars 2002 (RO 2002 312).
+
+Matériel de guerre. O
+
+514.511
+
 les munitions afférentes dans le cadre de leur activité d’agent de sécurité, que d’une
 autorisation par arme, munitions comprises. Cette autorisation, valable une année,
 permet des passages répétés de la frontière.
 2 L’importation et la réexportation d’armes à feu ainsi que les munitions afférentes
 
 dans le cadre de cette activité sont réglementées par la législation sur les armes.
-Art. 9c21
+Art. 9c26
 
 Procédures simplifiées en cas de réparation, d’exposition,
 de démonstration ou d’évaluation
@@ -408,37 +435,11 @@ rairement pour être réparé, exposé, évalué ou servir à une démonstration
 2 L’al. 1 s’applique par analogie au matériel de guerre importé temporairement pour
 
 être exposé, évalué ou servir à une démonstration.
-18
-
-19
-
-20
-
-21
-
-6
-
-Introduit par l’art. 50 ch. 3 de l’O du 21 sept. 1998 sur les armes, dans la teneur
-du 16 mars 2001 (RO 2001 1009). Abrogé par le ch. I de l’O du 27 août 2008, avec effet
-au 12 déc. 2008 (RO 2008 5495).
-Introduit par l’art. 50 ch. 3 de l’O du 21 sept. 1998 sur les armes, dans la teneur
-du 16 mars 2001 (RO 2001 1009). Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001,
-en vigueur depuis le 1er mars 2002 (RO 2002 312).
-Nouvelle expression selon le ch. II 2 de l’annexe 4 à l’O du 2 juil. 2008 sur les armes, en
-vigueur depuis le 12 déc. 2008 (RO 2008 5525). Il a été tenu compte de cette mod. dans
-tout le texte.
-Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-
-Matériel de guerre. O
-
-514.511
-
 3 Pour le matériel de guerre qui est également compris dans le champ d’application
-de la loi du 20 juin 1997 sur les armes22, les dispositions de la législation sur les
-armes sont réservées.
 
-Art. 9d23
+de la loi du 20 juin 1997 sur les armes27, les dispositions de la législation sur les
+armes sont réservées.
+Art. 9d28
 
 Allégements relatifs à la formation et aux engagements
 internationaux de troupes
@@ -459,9 +460,32 @@ participent également à ces cours d’instruction ou à ces engagements intern
 
 4 Pour le matériel qui est également compris dans le champ d’application de la loi du
 
-20 juin 1997 sur les armes24, les dispositions de la législation sur les armes sont
+20 juin 1997 sur les armes29, les dispositions de la législation sur les armes sont
 réservées.
-Art. 9e25
+
+25
+
+26
+27
+28
+29
+
+Nouvelle expression selon le ch. II 2 de l’annexe 4 à l’O du 2 juil. 2008 sur les armes, en
+vigueur depuis le 12 déc. 2008 (RO 2008 5525). Il a été tenu compte de cette mod. dans
+tout le texte.
+Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+RS 514.54
+Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+RS 514.54
+
+7
+
+514.511
+Art. 9e30
+
+Equipement
 
 Procédures simplifiées en matière d’importation et de transit
 
@@ -470,55 +494,53 @@ Procédures simplifiées en matière d’importation et de transit
 générale d’importation (LGI) pour importer des pièces détachées, des éléments
 d’assemblage ou des pièces anonymes de matériel de guerre au sens de l’art. 18,
 al. 2, LFMG, pour autant qu’il ne s’agisse pas de pièces qui relèvent également du
-champ d’application de la loi du 20 juin 1997 sur les armes26. Une autorisation
+champ d’application de la loi du 20 juin 1997 sur les armes31. Une autorisation
 spécifique est nécessaire dans chaque cas pour importer temporairement du matériel
 de guerre de ce type avec le carnet ATA ou dans le cadre d’une procédure
-d’admission temporaire. 27
+d’admission temporaire. 32
 2 Les personnes au bénéfice d’une autorisation initiale ainsi que les entreprises de
 
 transport et les transitaires ayant leur siège ou un établissement en Suisse peuvent
-
-22
-23
-24
-25
-26
-27
-
-RS 514.54
-Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-RS 514.54
-Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-RS 514.54
-Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008
-(RO 2008 5495).
-
-7
-
-514.511
-
-Equipement
-
 demander une licence générale de transit (LGT) pour faire transiter du matériel de
-guerre vers les pays de destination finals mentionnés à l’annexe 2. 28
+guerre vers les pays de destination finals mentionnés à l’annexe 2. 33
 3 L’autorité compétente en matière d’autorisation peut demander à n’importe quel
 
 moment aux bénéficiaires d’une autorisation des renseignements sur le genre, la
 quantité, les données relatives au placement sous régime douanier et la destination
 finale des biens qui sont ou ont été importés, transitent ou ont transité au moyen
-d’une LGI ou d’une LGT; l’obligation de renseigner s’éteint dix ans après le placement sous régime douanier.29
+d’une LGI ou d’une LGT; l’obligation de renseigner s’éteint dix ans après le placement sous régime douanier.34
 4 L’autorité compétente en matière d’autorisation refuse d’octroyer une LGI ou une
 
 LGT si la personne physique ou morale, ou les organes de cette dernière, ont été
 condamnés durant les deux ans précédant le dépôt de la demande pour infraction à la
-LFMG, à la loi du 13 décembre 1996 sur le contrôle des biens30 ou à la loi du 20 juin
+LFMG, à la loi du 13 décembre 1996 sur le contrôle des biens35 ou à la loi du 20 juin
 1997 sur les armes. Elle refuse une LGI si elle a des motifs de le faire aux termes de
 l’art. 24 LFMG.
 5 Le cas échéant, la LGI ou la LGT est refusée pour une année; dans des cas fondés,
 
 cette durée peut être ramenée à six mois.
+
+30
+31
+32
+33
+34
+35
+
+8
+
+Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+RS 514.54
+Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008
+(RO 2008 5495).
+Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008
+(RO 2008 5495).
+Nouvelle teneur selon le ch. 10 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+RS 946.202
+
+Matériel de guerre. O
 
 Section 4
 
@@ -528,15 +550,20 @@ Art. 10
 
 Certificat d’importation
 
+514.511
+
 1 Le
 
-Secrétariat d’Etat à l’économie (SECO)31 établit, sur demande écrite de
+Secrétariat d’Etat à l’économie (SECO)36 établit, sur demande écrite de
 l’importateur de matériel de guerre, un certificat d’importation officiel, en complément de l’autorisation d’importer, si
 a.
 
 l’Etat fournisseur du matériel de guerre le demande expressément; et
 
-b.32 le requérant est domicilié ou établi en Suisse ou au Liechtenstein.
+b.37
+
+le requérant est domicilié ou établi en Suisse ou au Liechtenstein.
+
 2 Il peut subordonner l’octroi de certificats d’importation à la présentation de preu-
 
 ves relatives à l’importation envisagée (copies de commandes, etc.) et à l’utilisation
@@ -551,33 +578,11 @@ Charges
 
 du certificat d’importation le matériel de guerre pour lequel il a requis ce certificat.
 Ce délai peut être prolongé sur demande écrite dûment motivée.
-28
-29
-30
-31
-32
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008
-(RO 2008 5495).
-Nouvelle teneur selon le ch. 10 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-RS 946.202
-Nouvelle dénomination selon l’art. 21 ch. 4 de l’O du 17 nov. 1999, en vigueur depuis
-le 1er juil. 1999 (RO 2000 187). Il a été tenu compte de cette mod. dans tout le texte.
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-
-Matériel de guerre. O
-
-514.511
-
 2 Il doit prouver au SECO, au moyen de l’original de la décision de taxation doua-
 
 nière et des factures pertinentes du fournisseur, que l’importation a bien eu lieu. La
 preuve doit être apportée dès réception de l’original de la décision de taxation douanière. Les procédures d’admission temporaire en Suisse telles que celle du carnet
-ATA ne sont pas assimilées à un placement sous régime douanier.33
+ATA ne sont pas assimilées à un placement sous régime douanier.38
 Art. 12
 
 Certificats d’importation inutilisés ou partiellement utilisés
@@ -589,6 +594,23 @@ n’est pas importé en Suisse, le certificat doit être retourné au SECO.
 
 si une partie seulement du matériel de guerre annoncé est réellement importée,
 l’importateur doit en aviser le SECO par écrit, avant l’échéance du délai d’importation.
+
+36
+37
+38
+
+Nouvelle dénomination selon l’art. 21 ch. 4 de l’O du 17 nov. 1999, en vigueur depuis
+le 1er juil. 1999 (RO 2000 187). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+Nouvelle teneur selon le ch. 10 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+
+9
+
+514.511
+
+Equipement
 
 Section 5
 
@@ -602,13 +624,13 @@ Autorité compétente en matière d’autorisation
 
 habilitée à délivrer les autorisations est le SECO, sous réserve de
 
-l’al. 3.34
-2 …35
-2bis …36
+l’al. 3.39
+2 …40
+2bis …41
 3 La compétence en matière de transit aérien (autorisations de survol) est réservée
 
 (art. 3a de l’O du 17 oct. 1984 sur la sauvegarde de la souveraineté sur l’espace
-atmosphérique37).
+atmosphérique42).
 Art. 14
 
 Procédure
@@ -616,39 +638,10 @@ Procédure
 
 1 Le SECO se prononce sur les demandes d’octroi d’une autorisation initiale, après
 
-avoir consulté le Service de renseignement de la Confédération (SRC).38
+avoir consulté le Service de renseignement de la Confédération (SRC).43
 2 Le SECO se prononce, en accord avec les services compétents du Département
 
 fédéral des affaires étrangères (DFAE), sur les demandes d’autorisation concernant
-33
-34
-35
-36
-
-37
-
-38
-
-Nouvelle teneur selon le ch. 10 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-Abrogé par le ch. I de l’O du 21 nov. 2001, avec effet au 1er mars 2002 (RO 2002 312).
-Introduit par l’art. 50 ch. 3 de l’O du 21 sept. 1998 sur les armes, dans la teneur du
-16 mars 2001 (RO 2001 1009). Abrogé par le ch. I de l’O du 21 nov. 2001
-(RO 2002 312).
-[RO 1984 1195, 1997 814, 2001 509, 2003 253. RO 2005 1757 art. 17 let. a]. Voir
-actuellement l’O du 23 mars 2005 sur la sauvegarde de la souveraineté sur l’espace aérien
-(RS 748.111.1).
-Nouvelle teneur selon le ch. II 20 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de
-renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
-
-9
-
-514.511
-
-Equipement
-
 les marchés passés avec l’étranger (art. 22 LFMG) et la conclusion de contrats aux
 termes de l’art. 20 LFMG.
 En outre, la décision du SECO se prend en accord avec:
@@ -662,12 +655,42 @@ l’Office fédéral de l’énergie (OFEN), si le secteur nucléaire est concer
 
 2bis Le SECO consulte le SRC lorsque les procédures d’autorisation sont importan-
 
-tes. 39
+tes. 44
 3 Les services intéressés déterminent les demandes dont la portée sur le plan de la
 
 politique extérieure ou de la politique de sécurité est considérable aux termes de
+
+39
+40
+41
+
+42
+
+43
+44
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+Abrogé par le ch. I de l’O du 21 nov. 2001, avec effet au 1er mars 2002 (RO 2002 312).
+Introduit par l’art. 50 ch. 3 de l’O du 21 sept. 1998 sur les armes, dans la teneur du
+16 mars 2001 (RO 2001 1009). Abrogé par le ch. I de l’O du 21 nov. 2001
+(RO 2002 312).
+[RO 1984 1195, 1997 814, 2001 509, 2003 253. RO 2005 1757 art. 17 let. a]. Voir
+actuellement l’O du 23 mars 2005 sur la sauvegarde de la souveraineté sur l’espace aérien
+(RS 748.111.1).
+Nouvelle teneur selon le ch. II 20 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+Introduit par le ch. I de l’O du 27 août 2008 (RO 2008 5495). Nouvelle teneur selon le
+ch. II 20 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+
+Matériel de guerre. O
+
+514.511
+
 l’art. 29, al. 2, LFMG, et qui doivent par conséquent être soumises pour décision au
-Conseil fédéral.40
+Conseil fédéral.45
 4 Si les services intéressés ne peuvent se mettre d’accord sur le traitement d’une
 
 demande aux termes des al. 2 ou 3, celle-ci est soumise pour décision au Conseil
@@ -676,7 +699,7 @@ fédéral.
 
 ressés peuvent renoncer à traiter les demandes en commun et autoriser le SECO à
 prendre seul la décision.
-Art. 1541
+Art. 1546
 
 Interdiction de céder les autorisations et durée de validité
 
@@ -690,30 +713,11 @@ elles peuvent être prolongées de six mois au plus.
 
 bles deux ans. Si elles ont été établies sur la base d’une autorisation initiale, elles
 deviennent caduques lorsque cette autorisation arrive à échéance.
-Art. 1642
+Art. 1647
 
 Placement sous régime douanier
 
 Le placement sous régime douanier effectué lors d’une importation, d’une exportation ou d’un transit est régi par les dispositions de la législation douanière.
-
-39
-
-40
-41
-42
-
-10
-
-Introduit par le ch. I de l’O du 27 août 2008 (RO 2008 5495). Nouvelle teneur selon le
-ch. II 20 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-Nouvelle teneur selon le ch. 10 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-
-Matériel de guerre. O
 
 Section 6
 
@@ -722,8 +726,6 @@ Contrôle et mesures administratives
 Art. 17
 
 Obligation de tenir des registres
-
-514.511
 
 1 La fabrication, l’achat, la vente, le courtage ou toute autre forme de commerce de
 
@@ -745,6 +747,23 @@ les dates et les objets des transactions commerciales.
 2 Les documents suivants doivent pouvoir être présentés pendant dix ans au titre de
 
 justificatifs comptables:
+45
+46
+47
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+Nouvelle teneur selon le ch. 10 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+
+11
+
+514.511
+
+Equipement
+
 a.
 
 les factures des fournisseurs;
@@ -759,7 +778,7 @@ c.
 
 les contrats portant sur des transactions de biens immatériels, dont le savoirfaire, en matière de matériel de guerre;
 
-d.43 les documents de transport y compris les données sur les pays de transit.
+d.48 les documents de transport y compris les données sur les pays de transit.
 Art. 18
 
 Devoir de diligence
@@ -773,22 +792,9 @@ Art. 19
 Contrôles
 
 1 Le SECO procède aux contrôles.
-2 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.44
+2 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.49
 
-43
-44
-
-Introduite par le ch. 2 de l’appendice 2 à l’O du 21 nov. 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6781).
-Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008
-(RO 2008 5495).
-
-11
-
-514.511
-Art. 2045
-
-Equipement
+Art. 2050
 
 Examen par l’Office central chargé de lutter contre les transactions
 illégales de matériel de guerre
@@ -796,7 +802,7 @@ illégales de matériel de guerre
 L’Office central chargé de lutter contre les transactions illégales de matériel de
 guerre doit notamment vérifier si les livraisons de matériel de guerre sont arrivées
 aux lieux de destination prévus et approuvés.
-Art. 2146
+Art. 2151
 
 Mesures administratives
 
@@ -811,6 +817,23 @@ tions et les certificats d’importation, ni les prescriptions ou dispositions �
 vertu de la législation sur le matériel de guerre, peut se voir retirer par l’autorité
 habilitée à les délivrer les autorisations qui lui ont été accordées, ou refuser leur prolongation ou leur renouvellement, ou refuser pour un certain temps l’octroi d’autres
 autorisations ou certificats d’importation.
+48
+49
+50
+51
+
+12
+
+Introduite par le ch. 2 de l’appendice 2 à l’O du 21 nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6781).
+Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008
+(RO 2008 5495).
+Nouvelle teneur selon le ch. 19 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+
+Matériel de guerre. O
 
 Section 7
 
@@ -819,9 +842,11 @@ Emoluments
 Art. 22
 
 Emoluments
-(art. 31 LFMG)
 
-1 Les autorisations sont soumises aux émoluments suivants:47
+514.511
+
+(art. 31 LFMG)
+1 Les autorisations sont soumises aux émoluments suivants:52
 
 a.
 
@@ -836,42 +861,13 @@ c.
 pour les autorisations d’importation et d’exportation: 0,8 % de la valeur du
 bien, mais au minimum 50 francs et au maximum 5000 francs;
 
-d.48 pour les autorisations de courtage, de commerce, les licences générales d’importation et de transit et les autorisations de conclure un contrat aux termes
+d.53 pour les autorisations de courtage, de commerce, les licences générales d’importation et de transit et les autorisations de conclure un contrat aux termes
 de l’art. 20 LFMG: 200 francs;
-
-45
-46
-47
-48
-49
-
-12
-
-e.
-
-…49
-
-f.50
-
-pour les autorisations spécifiques de transit: 100 francs.
-
-Nouvelle teneur selon le ch. 19 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-Abrogée par le ch. I de l’O du 21 nov. 2001, avec effet au 1er mars 2012 (RO 2002 312).
-
-Matériel de guerre. O
-
-514.511
-
+e.54 …
+f.55 pour les autorisations spécifiques de transit: 100 francs.
 2 Les émoluments perçus conformément à l’al. 1, let. a, b, d et f peuvent être aug-
 
-mentés au maximum de moitié lorsque l’octroi de l’autorisation engendre des dépenses extraordinaires.51
+mentés au maximum de moitié lorsque l’octroi de l’autorisation engendre des dépenses extraordinaires.56
 3 Lorsque les autorisations d’importation ou d’exportation n’ont pas été utilisées, ou
 
 ne l’ont été qu’en partie, ou encore lorsque le matériel a été renvoyé, le trop-perçu
@@ -881,18 +877,45 @@ après l’octroi de l’autorisation.
 
 tion de matériel de guerre destiné à l’armée suisse, à l’administration fédérale des
 douanes, aux corps de police de Suisse et du Liechtenstein, à des organisations
-internationales ou à leurs bureaux en Suisse.52
+internationales ou à leurs bureaux en Suisse.57
 5 Aucun émolument n’est perçu pour les autorisations de transit:
 
-a.53 d’armes à feu et de leurs munitions que des tireurs ou des chasseurs font
+a.58 d’armes à feu et de leurs munitions que des tireurs ou des chasseurs font
 transiter en rendant plausible le fait qu’elles serviront à des concours ou des
 entraînements de tir, à une formation ou à la chasse dans un Etat tiers;
+52
+53
+54
+55
+56
+57
+58
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+Abrogée par le ch. I de l’O du 21 nov. 2001, avec effet au 1er mars 2012 (RO 2002 312).
+Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008
+(RO 2008 5495).
+
+13
+
+514.511
 b.
+
+Equipement
 
 de matériel de guerre qui doit transiter par la Suisse pour servir dans des
 Etats tiers dans le cadre de procédures d’enquête policière ou judiciaire;
 
-c.54 … . 55
+c.59 … .60
 6 Aucun émolument n’est perçu pour:
 
 a.
@@ -911,43 +934,10 @@ les contrôles prévus à l’art. 19;
 d.
 
 les services tels que des réponses à des demandes de renseignements, des
-visites d’entreprises et des séances d’information.56
+visites d’entreprises et des séances d’information.61
 
-7 L’ordonnance générale du 8 septembre 2004 sur les émoluments57 s’applique au
-demeurant.58
-
-50
-51
-52
-53
-54
-55
-56
-57
-58
-
-Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008
-(RO 2008 5495).
-Abrogée par le ch. I de l’O du 27 août 2008, avec effet au 12 déc. 2008 (RO 2008 5495).
-Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
-Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2671).
-RS 172.041.1
-Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2671).
-
-13
-
-514.511
-
-Equipement
+7 L’ordonnance générale du 8 septembre 2004 sur les émoluments62 s’applique au
+demeurant.63
 
 Section 8
 
@@ -965,37 +955,68 @@ Art. 24
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 10 janvier 197359 sur le matériel de guerre est abrogée
-Art. 25
-1 et 2 …60
+L’ordonnance du 10 janvier 1973 sur le matériel de guerre64 est abrogée.
+Art. 24a65
 
-…61
+Disposition transitoire de la modification du 19 septembre 2014
+
+Les demandes qui sont pendantes à l’entrée en vigueur des modifications du
+19 septembre 2014 sont traitées conformément au nouveau droit.
+
+59
+60
+61
+62
+63
+64
+65
+
+14
+
+Abrogée par le ch. I de l’O du 27 août 2008, avec effet au 12 déc. 2008 (RO 2008 5495).
+Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
+Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2671).
+RS 172.041.1
+Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2671).
+[RO 1973 114 256, 1978 199, 1980 536 art. 91, 1987 791, 1992 2497, 1996 1035 ch. II,
+1997 17 art. 38 ch. 2]
+Introduit par le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov.2014
+(RO 2014 3045).
+
+Matériel de guerre. O
+
+514.511
+
+Art. 25
+1 et 2 …66
+3 …67
+
 Art. 26
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 1998.
 
-59
-60
-61
+66
+67
 
-14
-
-[RO 1973 114 256, 1978 199, 1980 536 art. 91, 1987 791, 1992 2497, 1996 1035 ch. II,
-1997 17 art. 38 ch. 2]
-Abrogés par le ch. I de l’O du 21 nov. 2001, avec effet au 1er mars 2012 (RO 2002 312).
+Abrogés par le ch. I de l’O du 21 nov. 2001, avec effet au 1er mars 2002 (RO 2002 312).
 Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2002 312). Abrogé par le ch. IV 14 de
 l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au
 1er janv. 2008 (RO 2007 4477).
 
+15
+
 514.511
 
-Matériel de guerre. O
+Equipement
 
 Liste du matériel de guerre
 
-Annexe 162
+Annexe 168
 (art. 2)
 
 Note:
@@ -1081,25 +1102,25 @@ KM 17
 
 Autres équipements (robots, etc.)
 
-KM 18
+68
 
-(Ne vise pas du matériel de guerre; ne figure que pour que la
-numérotation coïncide avec celle de la LM)
-
-62
+16
 
 Mise à jour selon le ch. I de l’O du 25 août 1999 (RO 1999 2454) et le ch. II de l’O du
 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
 
-15
+Matériel de guerre. O
 
 514.511
-
-Equipement
 
 Rubrique
 
 Désignation des biens
+
+KM 18
+
+(Ne vise pas du matériel de guerre; ne figure que pour que la
+numérotation coïncide avec celle de la LM)
 
 KM 19
 
@@ -1122,33 +1143,33 @@ KM 1
 Armes individuelles à épauler et armes de poing de tout calibre,
 leurs accessoires et leurs composants spécialement conçus,
 à l’exception des armes suivantes:
-a.
-
-armes de chasse et armes de sport incontestablement reconnaissables (p. ex. selon les normes ISSF) qui, dans la même exécution, ne sont pas également des armes de combat;
-
-b.
-
-armes à un coup et armes se chargeant par la bouche;
-
-c.
-
-armes de poing et fusils à répétition tirant des cartouches à percussion annulaire;
-
-d.
-
-armes anciennes, pour lesquelles des munitions utilisables ne
-sont plus fabriquées ou ne se trouvent plus dans le commerce.
+a. armes de chasse et armes de sport incontestablement reconnaissables
+(p. ex. selon les normes ISSF) qui, dans la même exécution, ne sont
+pas également des armes de combat;
+b. armes à un coup et armes se chargeant par la bouche;
+c. armes de poing et fusils à répétition tirant des cartouches à percussion annulaire;
+d. armes anciennes, pour lesquelles des munitions utilisables ne sont
+plus fabriquées ou ne se trouvent plus dans le commerce.
 Notes:
 La rubrique KM 1d vise également les armes suivantes:
 1. mousquets, fusils et carabines fabriqués avant 1890, ainsi que leurs
 reproductions;
-2. revolvers, pistolets et mitrailleuses fabriqués avant 1890, ainsi que
-leurs reproductions.
-
+2. revolvers, pistolets et mitrailleuses fabriqués avant 1890, ainsi que leurs
+reproductions.
 Note:
 Les rubriques KM 1a à KM 1d visent également les armes spécialement conçues
 pour des munitions inertes d’instruction, qui ne peuvent tirer aucune des
 munitions visées à la rubrique KM 3.
+
+17
+
+514.511
+
+Equipement
+
+Rubrique
+
+Désignation des biens
 
 KM 2
 
@@ -1156,51 +1177,40 @@ Armes ou armements de tout calibre (à l’exception des armes
 individuelles à épauler et des armes de poing visées à la rubrique
 KM 1), lance-fumées, lance-gaz, lance-flammes et accessoires,
 comme il suit, et leurs composants spécialement conçus:
-a.
-
-canons, obusiers, mortiers, pièces d’artillerie, armes antichars,
-lance-projectiles, lance-flammes, canons sans recul;
+a. canons, obusiers, mortiers, pièces d’artillerie, armes antichars, lanceprojectiles, lance-flammes, canons sans recul;
 Note:
-La rubrique KM 2a comprend les injecteurs, les dispositifs de mesure,
-les réservoirs de stockage et les autres composants spécialement conçus
-pour servir avec des charges propulsives liquides pour tout matériel visé
-à la rubrique KM 2a.
+La rubrique KM 2a comprend les injecteurs, les dispositifs de mesure, les
+réservoirs de stockage et les autres composants spécialement conçus pour
+servir avec des charges propulsives liquides pour tout matériel visé à la rubrique KM 2a.
 
-b.
-
-matériel militaire pour le lancement ou la production de fumées,
-de gaz et de produits pyrotechniques.
+b. matériel militaire pour le lancement ou la production de fumées, de
+gaz et de produits pyrotechniques.
 Note:
 Le chiffre KM 2b ne vise pas les pistolets de signalisation.
-
-16
-
-Matériel de guerre. O
-
-514.511
-
-Rubrique
-
-Désignation des biens
 
 KM 3
 
 Munitions et leurs composants spécialement conçus, destinés
 aux armes visées aux rubriques KM 1, KM 2 ou KM 12
 Notes:
-1. Les composants spécialement conçus comprennent:
-a. les pièces en métal ou en plastique comme les enclumes d’amorces,
-les godets pour balles, les maillons, les ceintures et les pièces métalliques pour munitions;
-b. les pièces en métal ou en plastique comme les enclumes d’amorces,
-les godets pour balles, les maillons, les ceintures et les pièces métalliques pour munitions;
-c. les dispositifs d’alimentation à puissance de sortie opérationnelle
-élevée fonctionnant une seule fois;
-d. les étuis combustibles pour charges;
-e. les sous-munitions, y compris les petites bombes, les petites mines
-et les projectiles à guidage terminal.
-2. La rubrique KM 3 ne vise pas les munitions serties sans projectile (munition d’exercice, munition de signalisation) et les munitions inertes
-d’instruction à chambre de poudre percée.
 
+1. Les composants spécialement conçus comprennent:
+
+a. les pièces en métal ou en plastique comme les enclumes d’amorces, les
+godets pour balles, les maillons, les ceintures et les pièces métalliques
+pour munitions;
+b. les pièces en métal ou en plastique comme les enclumes d’amorces, les
+godets pour balles, les maillons, les ceintures et les pièces métalliques
+pour munitions;
+c. les dispositifs d’alimentation à puissance de sortie opérationnelle élevée
+fonctionnant une seule fois;
+d. les étuis combustibles pour charges;
+e. les sous-munitions, y compris les petites bombes, les petites mines et les
+projectiles à guidage terminal.
+
+2. La rubrique KM 3 ne vise pas les munitions serties sans projectile
+(munition d’exercice, munition de signalisation) et les munitions
+inertes d’instruction à chambre de poudre percée.
 KM 4
 
 Bombes, torpilles, roquettes, missiles, et équipement et accessoires
@@ -1217,34 +1227,29 @@ La rubrique KM 4 comprend:
 2. les tuyères de vecteurs de missiles et les pointes d’ogives de corps de
 rentrée.
 
+18
+
+Matériel de guerre. O
+
+514.511
+
+Rubrique
+
+Désignation des biens
+
 KM 5
 
 Matériel de conduite de tir, spécialement conçu pour l’engagement
 au combat, et ses composants et accessoires spécialement conçus,
 comme suit:
-a.
-
-viseurs d’armement, calculateurs de bombardement, appareils de
+a. viseurs d’armement, calculateurs de bombardement, appareils de
 pointage et systèmes destinés au contrôle des armements;
-
-b.
-
-système d’acquisition des buts, de coordination des buts, de mesure de l’éloignement des buts ou de poursuite des buts; dispositifs
-de connexion de localisations ou de données (data fusion) et équipements d’intégration de senseurs (sensor integration equipment).
-
+b. système d’acquisition des buts, de coordination des buts, de mesure
+de l’éloignement des buts ou de poursuite des buts; dispositifs de
+connexion de localisations ou de données (data fusion) et équipements d’intégration de senseurs (sensor integration equipment).
 Note:
 sont notamment visés les viseurs d’armement, calculateurs de bombardement,
 appareils de pointage et systèmes destinés au contrôle des armements.
-
-17
-
-514.511
-
-Equipement
-
-Rubrique
-
-Désignation des biens
 
 KM 6
 
@@ -1256,24 +1261,35 @@ Au sens de la rubrique KM 6, le terme ‹véhicule automobile› comprend les
 remorques.
 Notes:
 1. La rubrique KM 6 comprend:
-a. les véhicules blindés armés ou non, spécialement conçus ou modifiés pour l’engagement au combat (sont également inclus les chars
-de dépannage et de sauvetage);
-b. les autres véhicules de toute nature, spécialement conçus ou modifiés pour l’engagement d’armes (tels que les chars de combat, armés ou non, équipés de supports pour armes, d’équipements pour la
-pose de mines ou le lancement de munitions, visés au chiffre KM 4;
+a. les véhicules blindés armés ou non, spécialement conçus ou modifiés pour
+l’engagement au combat (sont également inclus les chars de dépannage et
+de sauvetage);
+b. les autres véhicules de toute nature, spécialement conçus ou modifiés
+pour l’engagement d’armes (tels que les chars de combat, armés ou non,
+équipés de supports pour armes, d’équipements pour la pose de mines ou
+le lancement de munitions, visés au chiffre KM 4;
 c. les véhicules chenillés, spécialement conçus ou modifiés pour
 l’engagement au combat.
 2. La conception ou la modification d’un véhicule automobile pour
-l’engagement au combat peut impliquer une modification structurelle,
-électrique ou mécanique touchant au moins un composant militaire spécialement conçu. Ces composants sont entre autres les suivants:
-a. les enveloppes de pneumatiques à l’épreuve des balles ou pouvant
-rouler à plat;
-b. les systèmes de variation de pression de gonflage de pneumatiques,
-activés de l’intérieur du véhicule pendant son déplacement;
-c. la protection blindée des parties vitales, par exemple les réservoirs à
-carburant ou les cabines;
+l’engagement au combat peut impliquer une modification structurelle, électrique ou mécanique touchant au moins un composant militaire spécialement
+conçu. Ces composants sont entre autres les suivants:
+a. les enveloppes de pneumatiques à l’épreuve des balles ou pouvant rouler
+à plat;
+b. les systèmes de variation de pression de gonflage de pneumatiques, activés de l’intérieur du véhicule pendant son déplacement;
+c. la protection blindée des parties vitales, par exemple les réservoirs à carburant ou les cabines;
 d. les armatures spéciales pour les supports d’armes.
 3. La rubrique KM 6 ne vise pas les véhicules civils ou les fourgons blindés
 servant au transport de valeurs.
+
+19
+
+514.511
+
+Equipement
+
+Rubrique
+
+Désignation des biens
 
 KM 7
 
@@ -1294,131 +1310,117 @@ d. iodure de benzyle;
 e. bromacétone;
 f. bromure de cyanogène;
 g. bromométhyléthylcétone;
+h. chloracétone;
+i. iodacétate d’éthyle;
+j. iodacétone;
+2. Ne sont pas compris: les gaz lacrymogènes et autres substances irritantes
+destinés à l’autodéfense des particuliers.
 
-18
+KM 8
 
-514.511
+Explosifs militaires et combustibles militaires, y compris les agents
+propulsifs:
+a. Explosifs et propergols répondant aux paramètres de performance
+suivants:
+1. explosifs ayant une vitesse de détonation supérieure à 8700 m/s,
+ou une pression de détonation supérieure à 34 GPa (340 kilobars);
+2. explosifs organiques ayant des pressions de détonation égales ou
+supérieures à 25 GPa (250 kilobars) et demeurant stables sur des
+périodes de 5 minutes ou plus à des températures égales ou supérieures à 250 C (523 K);
+3. propergols solides de classe UN 1.1 ayant une impulsion spécifique théorique (dans des conditions standard) de plus de 250 s
+pour les compositions non métallisées ou de plus de 270 s pour
+les compositions aluminées;
+4. propergols solides de classe UN 1.3, ayant une impulsion spécifique théorique de plus de 230 s pour les compositions non halogénées, de plus de 250 s pour les compositions non métallisées et
+de plus de 266 s pour les compositions métallisées;
+5. agent propulsif d’artillerie ayant une constante de force supérieure à 1200 kJ/kg;
+6. explosifs, propergols ou matières pyrotechniques pouvant maintenir un taux de combustion en régime continu de plus de 38
+mm/s dans des conditions standard de pression 6,89 MPa (68,9
+
+20
 
 Matériel de guerre. O
 
 Rubrique
 
-Désignation des biens
-
-2.
-
-KM 8
-
-h. chloracétone;
-i. iodacétate d’éthyle;
-j. iodacétone;
-Ne sont pas compris: les gaz lacrymogènes et autres substances irritantes
-destinés à l’autodéfense des particuliers.
-
-Explosifs militaires et combustibles militaires, y compris les agents
-propulsifs:
-a.
-
-Explosifs et propergols répondant aux paramètres de performance suivants:
-1. explosifs ayant une vitesse de détonation supérieure à
-8700 m/s, ou une pression de détonation supérieure à
-34 GPa (340 kilobars);
-2. explosifs organiques ayant des pressions de détonation
-égales ou supérieures à 25 GPa (250 kilobars) et demeurant stables sur des périodes de 5 minutes ou plus à des
-températures égales ou supérieures à 250 C (523 K);
-3. propergols solides de classe UN 1.1 ayant une impulsion
-spécifique théorique (dans des conditions standard) de plus
-de 250 s pour les compositions non métallisées ou de plus
-de 270 s pour les compositions aluminées;
-4. propergols solides de classe UN 1.3, ayant une impulsion
-spécifique théorique de plus de 230 s pour les compositions non halogénées, de plus de 250 s pour les compositions non métallisées et de plus de 266 s pour les compositions métallisées;
-5. agent propulsif d’artillerie ayant une constante de force
-supérieure à 1200 kJ/kg;
-6. explosifs, propergols ou matières pyrotechniques pouvant
-maintenir un taux de combustion en régime continu de
-plus de 38 mm/s dans des conditions standard de pression
-6,89 MPa (68,9 bars) et de température 21 C (294 K); ou
-7. propergols double base à charge énergétique et élastomères (Nitramite E.R.) avec allongement à contrainte maximale supérieur à 5 pour cent à –40 C (233 K);
-
-b.
-
-Produits pyrotechniques militaires;
-
-c.
-
-Autres substances, comme il suit:
-1. combustibles pour aéronefs spécialement formulés à des
-fins militaires;
-2. matériel militaire comprenant des épaississants pour combustibles hydrocarbonés, spécialement formulés pour les
-lance-flammes ou les munitions incendiaires, notamment
-les stéarates ou palmates métalliques (également appelés
-Octol) (CAS 637–12–7) et gélifiants M1, M2, M3;
-19
-
 514.511
 
-Rubrique
-
-Equipement
-
 Désignation des biens
 
-3.
-
-oxydants liquides, constitués de ou contenant de l’acide nitrique fumant inhibé (IRFNA) ou du difluorure d’oxygène.
-
+bars) et de température 21 C (294 K); ou
+7. propergols double base à charge énergétique et élastomères (Nitramite E.R.) avec allongement à contrainte maximale supérieur à
+5 pour cent à –40 C (233 K);
+b. Produits pyrotechniques militaires;
+c. Autres substances, comme il suit:
+1. combustibles pour aéronefs spécialement formulés à des fins militaires;
+2. matériel militaire comprenant des épaississants pour combustibles hydrocarbonés, spécialement formulés pour les lanceflammes ou les munitions incendiaires, notamment les stéarates
+ou palmates métalliques (également appelés Octol) (CAS 637–
+12–7) et gélifiants M1, M2, M3;
+3. oxydants liquides, constitués de ou contenant de l’acide nitrique
+fumant inhibé (IRFNA) ou du difluorure d’oxygène.
 Note:
 Les combustibles d’aéronefs visés à la rubrique KM 8c1 sont les produits finis et
 non leurs composants.
 
 KM 9
 
-KM 10
-
-20
-
 Navires de guerre et accessoires, comme il suit, et leurs composants,
 spécialement conçus pour l’engagement au combat:
-a.
-
-navires de combat et navires (de surface ou sous-marins) spécialement conçus ou modifiés pour l’attaque ou la défense, transformés ou non en vue de leur utilisation commerciale, quel que
-soit leur état d’entretien ou de fonctionnement, et qu’ils comportent ou non des systèmes de lancement d’armes ou un blindage; et leurs coques ou parties de coques;
-
-b.
-
-moteurs, comme il suit:
-1. moteurs diesels spécialement conçus pour sous-marins,
-présentant les deux caractéristiques suivantes:
+a. navires de combat et navires (de surface ou sous-marins) spécialement conçus ou modifiés pour l’attaque ou la défense, transformés
+ou non en vue de leur utilisation commerciale, quel que soit leur état
+d’entretien ou de fonctionnement, et qu’ils comportent ou non des
+systèmes de lancement d’armes ou un blindage; et leurs coques ou
+parties de coques;
+b. moteurs, comme il suit:
+1. moteurs diesels spécialement conçus pour sous-marins, présentant les deux caractéristiques suivantes:
 a. une puissance de 1,12 MW (1500 CV) ou plus; et
-b. une vitesse de rotation égale ou supérieure à 700
-tr/mn;
-2. moteurs électriques spécialement conçus pour sous-marins,
-présentant toutes les caractéristiques suivantes:
+b. une vitesse de rotation égale ou supérieure à 700 tr/mn;
+2. moteurs électriques spécialement conçus pour sous-marins, présentant toutes les caractéristiques suivantes:
 a. une puissance supérieure à 0,75 MW (1000 CV);
 b. à renversement rapide;
 c. refroidis par liquide; et
 d. hermétiques;
-3. moteurs diesels amagnétiques de 37,3 kW (50 CV) ou plus,
-dont plus de 75 pour cent de la masse composante est amagnétique.
+3. moteurs diesels amagnétiques de 37,3 kW (50 CV) ou plus, dont
+plus de 75 pour cent de la masse composante est amagnétique.
+
+21
+
+514.511
+
+Equipement
+
+Rubrique
+
+Désignation des biens
+
+KM 10
 
 Aéronefs, véhicules aériens non habités, moteurs et matériel
 d’aéronef, matériel connexe et composants, spécialement conçus ou
 modifiés pour l’engagement au combat, comme il suit:
-a.
-
-aéronefs de combat et leurs composants spécialement conçus;
-
-b.
-
-autres aéronefs spécialement conçus ou modifiés pour l’attaque
+a. aéronefs de combat et leurs composants spécialement conçus;
+b. autres aéronefs spécialement conçus ou modifiés pour l’attaque
 militaire;
-
-c.
-
-moteurs pour aéronefs mentionnés aux lettres a et b ci-dessus, et
+c. moteurs pour aéronefs mentionnés aux lettres a et b ci-dessus, et
 leurs composants spécialement conçus;
+d. véhicules aériens non habités, y compris les engins aériens téléguidés (remotely piloted air vehicles – RPVs), et véhicules autonomes programmables spécialement conçus ou modifiés pour
+l’engagement au combat, et leurs lanceurs, appuis au sol et équipements de commande et de contrôle connexes.
+Notes:
+1. La rubrique KM 10 b ne vise pas les aéronefs ou les variantes des aéronefs
+spécialement conçus pour l’usage militaire qui:
+a. ne sont pas configurés pour l’usage militaire ni dotés d’équipements techniques ou d’aménagements supplémentaires spécialement conçus ou modifiés pour l’engagement au combat; et
+b. ont été certifiés pour un usage civil par les services de l’aviation civile
+d’un Etat membre.
+2. La rubrique KM 10 c ne vise pas:
+a. les moteurs aéronautiques conçus ou modifiés pour l’engagement au
+combat et certifiés par les services de l’aviation civile d’un Etat membre
+en vue de l’emploi dans des avions civils, ou leurs composants spécialement conçus;
+b. les moteurs à mouvement alternatif ou leurs composants spécialement
+conçus.
+3. Aux termes des rubriques KM 10 b et KM 10 c, portant sur les composants
+spécialement conçus pour des aéronefs ou moteurs aéronautiques non militaires modifiés pour le combat et le matériel connexe, seuls sont visés les composants militaires et le matériel connexe militaire nécessaires à la modification en vue de l’engagement au combat.
+4. La rubrique KM 10 d ne vise pas les drones d’exploration.
 
-514.511
+22
 
 Matériel de guerre. O
 
@@ -1426,37 +1428,19 @@ Rubrique
 
 Désignation des biens
 
-d.
-
-véhicules aériens non habités, y compris les engins aériens téléguidés (remotely piloted air vehicles – RPVs), et véhicules autonomes programmables spécialement conçus ou modifiés pour
-l’engagement au combat, et leurs lanceurs, appuis au sol et
-équipements de commande et de contrôle connexes.
-
-Notes:
-1. La rubrique KM 10 b ne vise pas les aéronefs ou les variantes des aéronefs spécialement conçus pour l’usage militaire qui:
-a. ne sont pas configurés pour l’usage militaire ni dotés d’équipements techniques ou d’aménagements supplémentaires spécialement conçus ou modifiés pour l’engagement au combat; et
-b. ont été certifiés pour un usage civil par les services de l’aviation civile d’un Etat membre.
-2. La rubrique KM 10 c ne vise pas:
-a. les moteurs aéronautiques conçus ou modifiés pour l’engagement
-au combat et certifiés par les services de l’aviation civile d’un Etat
-membre en vue de l’emploi dans des avions civils, ou leurs composants spécialement conçus;
-b. les moteurs à mouvement alternatif ou leurs composants spécialement conçus.
-3. Aux termes des rubriques KM 10 b et KM 10 c, portant sur les composants spécialement conçus pour des aéronefs ou moteurs aéronautiques
-non militaires modifiés pour le combat et le matériel connexe, seuls sont
-visés les composants militaires et le matériel connexe militaire nécessaires à la modification en vue de l’engagement au combat.
-4. La rubrique KM 10 d ne vise pas les drones d’exploration.
-
 KM 11
 
 Matériel électronique non visé par ailleurs dans cette liste
 spécialement conçu pour l’engagement au combat
 et ses composants spécialement conçus
+
+514.511
+
 Note:
 Le chiffre KM 11 comprend:
-a. le matériel de contre-mesures électroniques (ECM) et de contre-contremesures électroniques (ECCM) (à savoir, matériel conçu pour introduire
-des signaux étrangers ou erronés dans un radar ou dans des récepteurs de
-radio-communications ou pour entraver de toute autre manière la réception, le fonctionnement ou l’efficacité des récepteurs électroniques de
-l’adversaire, y compris son matériel de contremesures); y compris le matériel de brouillage et d’anti-brouillage;
+a. le matériel de contre-mesures électroniques (ECM) et de contre-contremesures électroniques (ECCM) (à savoir, matériel conçu pour introduire des signaux étrangers ou erronés dans un radar ou dans des récepteurs de radiocommunications ou pour entraver de toute autre manière la réception, le fonctionnement ou l’efficacité des récepteurs électroniques de l’adversaire, y
+compris son matériel de contremesures); y compris le matériel de brouillage
+et d’anti-brouillage;
 b. le matériel sous-marin de contremesures (p. ex., le matériel acoustique et
 magnétique de brouillage et de leurre) conçu pour introduire des signaux
 étrangers ou erronés dans des récepteurs sonar.
@@ -1468,68 +1452,52 @@ kinetic energy weapon systems), comme il suit, et leurs composants
 spécialement conçus:
 systèmes d’armes à énergie cinétique spécialement conçus pour détruire
 une cible ou faire avorter sa mission.
-
-21
-
-514.511
-
-Rubrique
-
-Equipement
-
-Désignation des biens
-
 Note:
-1.
-
-2.
-
-3.
-4.
-
-KM 13
-
-La rubrique KM 12 comprend le matériel suivant lorsqu’il est spécialement conçu pour les systèmes d’armes à énergie cinétique:
-a. systèmes de lancement-propulsion capables de faire accélérer des
-masses supérieures à 0,1 g jusqu’à des vitesses dépassant 1,6 km/s,
-en mode de tir simple ou rapide;
-b. matériel de production de puissance immédiatement disponible, de
-blindage électrique, d’emmagasinage d’énergie, d’organisation
-thermique, de conditionnement, de commutation ou de manipulation de combustible; interfaces électriques entre l’alimentation en
-énergie, le canon et les autres fonctions de commande électrique de
-la tourelle;
-c. systèmes d’acquisition et de poursuite de cible, de conduite du tir
-ou d’évaluation des dommages;
-d. systèmes à tête chercheuse autoguidée, de guidage ou de propulsion
-déviée (accélération latérale), pour projectiles.
-La rubrique KM 12 vise les systèmes d’armes utilisant l’une des méthodes de propulsion suivantes:
+1. La rubrique KM 12 comprend le matériel suivant lorsqu’il est spécialement
+conçu pour les systèmes d’armes à énergie cinétique:
+a. systèmes de lancement-propulsion capables de faire accélérer des masses
+supérieures à 0,1 g jusqu’à des vitesses dépassant 1,6 km/s, en mode de tir
+simple ou rapide;
+b. matériel de production de puissance immédiatement disponible, de blindage électrique, d’emmagasinage d’énergie, d’organisation thermique, de
+conditionnement, de commutation ou de manipulation de combustible; interfaces électriques entre l’alimentation en énergie, le canon et les autres
+fonctions de commande électrique de la tourelle;
+c. systèmes d’acquisition et de poursuite de cible, de conduite du tir ou
+d’évaluation des dommages;
+d. systèmes à tête chercheuse autoguidée, de guidage ou de propulsion déviée (accélération latérale), pour projectiles.
+2. La rubrique KM 12 vise les systèmes d’armes utilisant l’une des méthodes de
+propulsion suivantes:
 a. électromagnétique;
 b. électrothermique;
 c. par plasma;
 d. à gaz léger; ou
-e. chimique (uniquement lorsqu’elle est utilisée avec l’une des autres
-méthodes ci-dessus).
-La rubrique KM 12 ne vise pas la technologie afférente à l’induction
-magnétique pour la propulsion continue d’engins de transport civil.
-Pour les systèmes d’armes utilisant des munitions sous-calibrées ou faisant appel exclusivement à la propulsion chimique, et leurs munitions,
-voir les rubriques KM 1, KM 2, KM 3 et KM 4.
+e. chimique (uniquement lorsqu’elle est utilisée avec l’une des autres méthodes ci-dessus).
+3. La rubrique KM 12 ne vise pas la technologie afférente à l’induction magnétique pour la propulsion continue d’engins de transport civil.
+4. Pour les systèmes d’armes utilisant des munitions sous-calibrées ou faisant
+appel exclusivement à la propulsion chimique, et leurs munitions, voir les
+rubriques KM 1, KM 2, KM 3 et KM 4.
+
+23
+
+514.511
+
+Equipement
+
+Rubrique
+
+Désignation des biens
+
+KM 13
 
 Matériel et constructions blindés ou de protection et
 leurs composants, comme il suit:
-a.
-
-plaques de blindage, comme il suit:
-1. fabriquées afin de satisfaire à une norme ou à une spécification militaire; ou
+a. plaques de blindage, comme il suit:
+1. fabriquées afin de satisfaire à une norme ou à une spécification
+militaire; ou
 2. appropriées à l’engagement au combat;
-
-b.
-
-combinaisons de matériaux métalliques ou non métalliques ou
-combinaisons connexes spécialement conçues pour offrir une
-protection balistique à des systèmes militaires.
+b. combinaisons de matériaux métalliques ou non métalliques ou
+combinaisons connexes spécialement conçues pour offrir une protection balistique à des systèmes militaires.
 Note:
-La rubrique KM 13b comprend les matériaux spécialement conçus pour
-constituer des blindages réactifs à l’explosion ou construire des abris militaires (shelters).
+La rubrique KM 13b comprend les matériaux spécialement conçus pour constituer des blindages réactifs à l’explosion ou construire des abris militaires (shelters).
 
 KM 14
 
@@ -1540,16 +1508,6 @@ KM 15
 
 (ne vise pas du matériel de guerre; ne figure que pour qu’il y ait
 coïncidence de la numérotation avec celle de la LM)
-
-22
-
-514.511
-
-Matériel de guerre. O
-
-Rubrique
-
-Désignation des biens
 
 KM 16
 
@@ -1563,21 +1521,14 @@ KM 17
 
 Autres équipements, matériaux et bibliothèques, comme il suit,
 et leurs composants spécialement conçus:
-a.
-
-robots, unités de commande de robots et effecteurs terminaux de
+a. robots, unités de commande de robots et effecteurs terminaux de
 robots spécialement conçus pour des engagements au combat;
-
-b.
-
-bibliothèques (bases de données techniques paramétriques) spécialement conçues pour l’engagement au combat avec du matériel visé par cette liste;
-
-c.
-
-matériel générateur d’énergie ou de propulsion nucléaire, y
-compris les réacteurs nucléaires, spécialement conçus pour l’engagement au combat et leurs composants spécialement conçus
-ou modifiés pour le combat.
-
+b. bibliothèques (bases de données techniques paramétriques) spécialement conçues pour l’engagement au combat avec du matériel
+visé par cette liste;
+c. matériel générateur d’énergie ou de propulsion nucléaire, y compris
+les réacteurs nucléaires, spécialement conçus pour l’engagement au
+combat et leurs composants spécialement conçus ou modifiés pour le
+combat.
 Note technique:
 Aux fins de la rubrique KM 17, le terme bibliothèque (base de données
 techniques paramétriques) signifie un ensemble d’informations techniques
@@ -1586,100 +1537,10 @@ matériel ou des systèmes militaires.
 
 KM 18
 
+24
+
 (ne vise pas du matériel de guerre; ne figure que pour qu’il y ait
 coïncidence de la numérotation avec celle de la LM)
-
-KM 19
-
-Systèmes d’armes à énergie dirigée, comme il suit, et leurs
-composants spécialement conçus:
-a.
-
-systèmes à laser spécialement conçus pour détruire une cible ou
-en faire avorter la mission;
-
-b.
-
-systèmes à faisceau de particules capables de détruire une cible
-ou d’en faire avorter la mission;
-
-c.
-
-systèmes radiofréquence (RF) de grande puissance capables de
-détruire une cible ou d’en faire avorter la mission.
-
-Notes:
-1. Les systèmes d’armes à énergie dirigée visés à la rubrique KM 19 comprennent des systèmes dont les possibilités dérivent de l’application
-contrôlée de:
-a. lasers à ondes entretenues ou à puissance émise en impulsions suffisantes pour effectuer une destruction semblable à celle obtenue par
-des munitions classiques;
-b. accélérateurs de particules projetant un faisceau de particules chargées ou neutres avec une puissance destructrice;
-
-23
-
-514.511
-
-Rubrique
-
-Equipement
-
-Désignation des biens
-
-c.
-
-2.
-
-KM 20
-
-émetteurs de faisceaux de micro-ondes de puissance émise en impulsions élevée ou de puissance moyenne élevée produisant des
-champs suffisamment intenses pour rendre inutilisables les circuits
-électroniques d’une cible éloignée.
-La rubrique KM 19 comprend le matériel suivant lorsqu’il est spécialement conçu pour les systèmes d’armes à énergie dirigée:
-a. matériel de production de puissance immédiatement disponible,
-d’emmagasinage ou de commutation d’énergie, de conditionnement
-de puissance ou de manipulation de combustible;
-b. systèmes d’acquisition ou de poursuite de cible;
-c. systèmes capables d’évaluer les dommages causés à une cible, ou
-de constater sa destruction ou l’avortement de sa mission;
-d. matériel de manipulation, de propagation ou de pointage de faisceau;
-e. matériel à balayage rapide du faisceau pour les opérations rapides
-contre des cibles multiples;
-f. matériel optique adaptatif et dispositifs de conjugaison de phases
-(phase conjugators);
-g. injecteurs de courant pour faisceaux d’ions d’hydrogène négatifs;
-h. composants d’accélérateur qualifiés pour l’usage spatial (accelerator components);
-i. matériel de focalisation de faisceaux d’ions négatifs (negative ion
-beam funelling equipment);
-j. matériel pour le contrôle et l’orientation d’un faisceau d’ions à haute énergie;
-k. feuillards qualifiés pour l’usage spatial pour la neutralisation de
-faisceaux d’isotopes d’hydrogène négatifs.
-
-Matériel cryogénique (à basse température) et supraconducteur
-comme il suit, et ses composants et accessoires spécialement conçus:
-a.
-
-matériel spécialement conçu ou aménagé pour être installé à
-bord d’un véhicule automobile, d’un navire, d’un aéronef ou
-d’un engin spatial selon cette liste, pour l’engagement au combat, et capable de fonctionner en mouvement et de produire ou
-de maintenir des températures inférieures à -170 C (103 K);
-
-Note:
-La rubrique KM 20 a comprend les systèmes mobiles contenant ou utilisant des
-accessoires ou des composants fabriqués à partir de matériaux non métalliques
-ou non conducteurs de l’électricité, tels que les matières plastiques ou les matériaux imprégnés de résines époxydes.
-
-b.
-
-matériel électrique supraconducteur (machines rotatives et
-transformateurs) spécialement conçu ou aménagé pour être installé à bord d’un véhicule automobile, d’un navire, d’un aéronef
-ou d’un engin spatial selon cette liste, pour l’engagement au
-combat, et capable de fonctionner en mouvement.
-
-Note:
-La rubrique KM 20 b ne vise pas les générateurs homopolaires hybrides de courant continu ayant des armatures métalliques normales à un seul pôle tournant
-dans un champ magnétique produit par des bobinages supraconducteurs, à condition que ces bobinages représentent le seul élément supraconducteur du générateur.
-
-24
 
 Matériel de guerre. O
 
@@ -1687,18 +1548,50 @@ Rubrique
 
 Désignation des biens
 
-KM 21
+KM 19
 
-Logiciels, comme il suit:
+Systèmes d’armes à énergie dirigée, comme il suit, et leurs
+composants spécialement conçus:
 
 514.511
 
-logiciels spécialement conçus ou modifiés pour l’utilisation des biens
-visés par cette liste.
-KM 22
-
-(ne vise pas du matériel de guerre; ne figure que pour qu’il y ait
-coïncidence de la numérotation avec celle de la LM)
+a. systèmes à laser spécialement conçus pour détruire une cible ou en
+faire avorter la mission;
+b. systèmes à faisceau de particules capables de détruire une cible ou
+d’en faire avorter la mission;
+c. systèmes radiofréquence (RF) de grande puissance capables de
+détruire une cible ou d’en faire avorter la mission.
+Notes:
+1. Les systèmes d’armes à énergie dirigée visés à la rubrique KM 19 comprennent des systèmes dont les possibilités dérivent de l’application contrôlée
+de:
+a. lasers à ondes entretenues ou à puissance émise en impulsions suffisantes
+pour effectuer une destruction semblable à celle obtenue par des munitions classiques;
+b. accélérateurs de particules projetant un faisceau de particules chargées ou
+neutres avec une puissance destructrice;
+c. émetteurs de faisceaux de micro-ondes de puissance émise en impulsions
+élevée ou de puissance moyenne élevée produisant des champs suffisamment intenses pour rendre inutilisables les circuits électroniques d’une cible éloignée.
+2. La rubrique KM 19 comprend le matériel suivant lorsqu’il est spécialement
+conçu pour les systèmes d’armes à énergie dirigée:
+a. matériel de production de puissance immédiatement disponible,
+d’emmagasinage ou de commutation d’énergie, de conditionnement de
+puissance ou de manipulation de combustible;
+b. systèmes d’acquisition ou de poursuite de cible;
+c. systèmes capables d’évaluer les dommages causés à une cible, ou de
+constater sa destruction ou l’avortement de sa mission;
+d. matériel de manipulation, de propagation ou de pointage de faisceau;
+e. matériel à balayage rapide du faisceau pour les opérations rapides contre
+des cibles multiples;
+f. matériel optique adaptatif et dispositifs de conjugaison de phases (phase
+conjugators);
+g. injecteurs de courant pour faisceaux d’ions d’hydrogène négatifs;
+h. composants d’accélérateur qualifiés pour l’usage spatial (accelerator
+components);
+i. matériel de focalisation de faisceaux d’ions négatifs (negative ion beam
+funelling equipment);
+j. matériel pour le contrôle et l’orientation d’un faisceau d’ions à haute
+énergie;
+k. feuillards qualifiés pour l’usage spatial pour la neutralisation de faisceaux
+d’isotopes d’hydrogène négatifs.
 
 25
 
@@ -1706,7 +1599,50 @@ coïncidence de la numérotation avec celle de la LM)
 
 Equipement
 
-Annexe 263
+Rubrique
+
+Désignation des biens
+
+KM 20
+
+Matériel cryogénique (à basse température) et supraconducteur
+comme il suit, et ses composants et accessoires spécialement conçus:
+a. matériel spécialement conçu ou aménagé pour être installé à bord
+d’un véhicule automobile, d’un navire, d’un aéronef ou d’un engin
+spatial selon cette liste, pour l’engagement au combat, et capable de
+fonctionner en mouvement et de produire ou de maintenir des températures inférieures à -170 C (103 K);
+Note:
+La rubrique KM 20 a comprend les systèmes mobiles contenant ou utilisant
+des accessoires ou des composants fabriqués à partir de matériaux non métalliques ou non conducteurs de l’électricité, tels que les matières plastiques ou
+les matériaux imprégnés de résines époxydes.
+
+b. matériel électrique supraconducteur (machines rotatives et transformateurs) spécialement conçu ou aménagé pour être installé à bord
+d’un véhicule automobile, d’un navire, d’un aéronef ou d’un engin
+spatial selon cette liste, pour l’engagement au combat, et capable de
+fonctionner en mouvement.
+Note:
+La rubrique KM 20 b ne vise pas les générateurs homopolaires hybrides de
+courant continu ayant des armatures métalliques normales à un seul pôle
+tournant dans un champ magnétique produit par des bobinages supraconducteurs, à condition que ces bobinages représentent le seul élément supraconducteur du générateur.
+
+KM 21
+
+Logiciels, comme il suit:
+logiciels spécialement conçus ou modifiés pour l’utilisation des biens
+visés par cette liste.
+
+KM 22
+
+26
+
+(ne vise pas du matériel de guerre; ne figure que pour qu’il y ait
+coïncidence de la numérotation avec celle de la LM)
+
+514.511
+
+Matériel de guerre. O
+
+Annexe 269
 (art. 6 et 7)
 
 Liste des pays pour lesquels, aux termes des art. 6 et 7
@@ -1725,9 +1661,7 @@ France
 Grande-Bretagne
 Grèce
 
-63
-
-26
+69
 
 Hongrie
 Irlande
@@ -1745,33 +1679,37 @@ République tchèque
 Mise à jour selon le ch. I de l’O du 25 août 1999, en vigueur depuis le 1er oct. 1999
 (RO 1999 2454).
 
+27
+
 514.511
 
-Matériel de guerre. O
+Equipement
 
-Annexe 364
+Annexe 370
 (art. 6a, al. 4)
 
 Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-64
-65
-66
-67
-68
-69
+70
+71
+72
+73
+74
+75
+
+28
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen 65;
+Schengen 71;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs66;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs72;
 
 c.
 
@@ -1779,18 +1717,18 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’État responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège67;
+d’asile introduite en Suisse, en Islande ou en Norvège73;
 
 d.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties
-de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne68;
+de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne74;
 
 e.
 
 Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur
 l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au
-développement de l’acquis de Schengen69.
+développement de l’acquis de Schengen75.
 
 Introduite par le ch. II 2 de l’annexe 4 à l’O du 2 juil. 2008 sur les armes, en vigueur
 depuis le 12 déc. 2008 (RO 2008 5525).
@@ -1799,11 +1737,3 @@ RS 0.362.1
 RS 0.362.32
 RS 0.362.33
 RS 0.362.311
-
-27
-
-514.511
-
-28
-
-Equipement
