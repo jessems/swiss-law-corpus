@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.100"
 title: "Bau- und Planungsgesetz"
 lang: "de"
-version: "2014-03-02"
-source: "https://www.lexfind.ch/tolv/18200/de"
+version: "2014-11-02"
+source: "https://www.lexfind.ch/tolv/18201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4252"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Bau- und Planungsgesetz
 730.100
 
 Bau- und Planungsgesetz 1) (BPG)
-Vom 17. November 1999 (Stand 2. März 2014)
+Vom 17. November 1999 (Stand 2. November 2014)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf das Bundesgesetz vom 22. Juni 1979 über die Raumplanung 2), das Wohnbau- und Eigentumsförderungsgesetz vom 4. Oktober 1974 3), das Bundesgesetz über den Umweltschutz vom 7. Oktober
 1983 4) und ihre Ausführungserlasse, auf Antrag seiner Kommission für
@@ -1611,17 +1611,19 @@ Ungenutzte Flachdächer sind mit einer Vegetationsschicht zu überdecken.
 3.VI.6. Abstellplätze für Fahrzeuge
 VI.6.a) Velos, Mofas, Kinderwagen und Kinderfahrzeuge
 § 73. 50)
-Bauten und Anlagen sind mit den für ihre zweckentsprechende Verwendung nötigen Abstellplätzen für Velos, Motorfahrräder, Kinderwagen und Kinderfahrzeuge auszustatten.
+Bei Neubauten, wesentlichen baulichen Änderungen oder Nutzungsänderungen sind die für die zweckentsprechende Verwendung erforderlichen Abstellplätze für Velos, Mofas, Kinderwagen und Kinderfahrzeuge zu erstellen, ausser es sprechen überwiegende Interessen
+dagegen.
 2
-Wenn keine überwiegenden Interessen dagegen sprechen, müssen
-die Abstellplätze so erschlossen werden, dass die Fahrzeuge nicht getragen werden müssen.
+Die Abstellplätze sind gut zugänglich und zweckmässig anzulegen.
 3
-Abstellplätze von Bauten und Anlagen mit grossem Publikumsverkehr müssen von der Strasse her gut zugänglich sein.
+Die Details zu Anzahl, Lage, Zugänglichkeit und Ausrüstung der erforderlichen Abstellplätze sind durch Verordnung zu bestimmen.
+4
+Bei Neubauten, welche mehr als 4'000 m² Bruttogeschossfläche aufweisen, ist die VSS-Norm betreffend Bedarfsermittlung und Standortwahl von Veloparkierungsanlagen einzuhalten.
 1
 
 50)
 
-§ 73 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Rat schlagNr. 9230 , Kommissionsbericht Nr. 9422 ).
+§ 73 in der Fassung des GRB vom 17. 9. 2014 (wirksam seit 2. 11. 2014; Geschäftsnr. 13.1835).
 
 32
 
@@ -3583,19 +3585,25 @@ Für laufende gesetzliche Fristen gilt das Recht, nach dem sie länger
 dauern.
 5
 Abweichende Übergangsbestimmungen bleiben vorbehalten.
+6
+§ 73 Abs. 4 gilt für Neubauten, für die ab Inkrafttreten von § 73 Abs.
+4 ein Baugesuch eingereicht wird. 94)
 1
 
 SG 730.150, Nr. 82a.
 SG 730.150, Nr. 69.
+92)
 § 177 Abs. 3 beigefügt durch Ziff. XIV des GRB vom 15. 1. 2014 (wirksam seit
 2. 3. 2014; Geschäftsnr. 12.0740).
 93)
 § 178: Abs. 1 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
 Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422); Abs. 5 beigefügt durch
 denselben GRB.
+94)
+§ 178 Abs. 6 beigefügt durch GRB vom 17. 9. 2014 (wirksam seit 2. 11. 2014;
+Geschäftsnr. 13.1835).
 90)
 91)
-92)
 
 73
 
@@ -3767,14 +3775,14 @@ Verordnung betreffend die Konzession für Hausentwässerungsanlagen im Gebiet de
 1936;
 Gesetz betreffend die Abwasserreinigung vom 25. Juni 1975.
 
-III. Geänderte Erlasse 94)
+III. Geänderte Erlasse 95)
 
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Vorschriften, welche die Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen im Grundbuch vorsehen, sind dem Bund zur Genehmigung zu unterbreiten. Nach Eintritt der Rechtskraft setzt der Regierungsrat den Zeitpunkt der Wirksamkeit fest. 95)
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Vorschriften, welche die Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen im Grundbuch vorsehen, sind dem Bund zur Genehmigung zu unterbreiten. Nach Eintritt der Rechtskraft setzt der Regierungsrat den Zeitpunkt der Wirksamkeit fest. 96)
 
 Abschn. III. (§§ 187–194) enthält hier nicht abgedruckte, sondern an Ort und
 Stelle berücksichtigte Änderungen anderer Erlasse.
-95)
+96)
 Wirksam seit 1. 1. 2001.
-94)
+95)
 
 77
