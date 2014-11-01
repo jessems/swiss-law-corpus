@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "835.150"
 title: "Verordnung betreffend Zuständigkeit und Organisation beim Vollzug der Arbeitslosenversicherung im Kanton Basel-Stadt"
 lang: "de"
-version: "2012-04-24"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/835.150/versions/3016/show_as_json"
+version: "2014-11-02"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/835.150/versions/3131/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2959"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend Zuständigkeit und Organisation beim Vollzug der Arbeitslosenversicherung im Kanton Basel-Stadt[^1]
 
-Vom 15. November 2011 (Stand 24. April 2012)
+Vom 15. November 2011 (Stand 2. November 2014)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -31,7 +31,9 @@ beschliesst:
 
 <sup>2</sup> Der Kanton führt gemäss Art. 77 AVIG eine öffentliche Arbeitslosenkasse unter dem Namen Öffentliche Arbeitslosenkasse Basel- Stadt. Die Öffentliche Arbeitslosenkasse Basel-Stadt ist eine Abteilung des AWA. Das Organisationsreglement der Öffentlichen Arbeitslosenkasse Basel-Stadt gemäss Art. 79 AVIG wird vom Regierungsrat erlassen und von der Ausgleichsstelle der Arbeitslosenversicherung genehmigt.
 
-<sup>3</sup> Der Kanton richtet die Regionalen Arbeitsvermittlungszentren (RAV) gemäss Art. 85b AVIG ein. Das AWA ist zuständig für die Einrichtung und den Betrieb der RAV.
+<sup>3</sup> Der Kanton richtet die Regionalen Arbeitsvermittlungszentren (RAV) gemäss Art. 85b AVIG ein. Das RAV ist eine Abteilung des AWA. Dieses ist zuständig für die Einrichtung und den Betrieb des RAV. \*
+
+<sup>3<sup>bis</sup></sup> Der Kanton richtet eine Logistikstelle für arbeitsmarktliche Massnahmen (LAM) gemäss Art. 85c AVIG ein. Die LAM ist eine Abteilung des AWA. Dieses ist zuständig für die Einrichtung und den Betrieb der LAM. \*
 
 <sup>4</sup> Der Kanton betreibt ein Arbeitsintegrationszentrum (AIZ). Dieses ist eine Abteilung des AWA und vollzieht für die RAV, die IV-Stelle sowie die Sozialhilfe Basel-Stadt die sich aus deren Spezialgesetzen ergebende Aufgabe zur Abklärung und Unterstützung versicherter bzw. leistungsbezugsberechtigter Personen in Bezug auf die Möglichkeit einer Arbeitsmarktintegration.
 
@@ -48,6 +50,16 @@ beschliesst:
 
 <sup>2</sup> Dem RAV werden sämtliche Kompetenzen übertragen, die mit der ordnungsgemässen Erfüllung der Aufgaben gemäss Abs. 1 in einem sachlichen Zusammenhang stehen.
 
+###### § 4 \* Übertragung von Aufgaben an die LAM
+
+<sup>1</sup> Der LAM werden folgende Aufgaben der Kantonalen Amtsstelle übertragen:
+
+- a) Stellungnahme zu Gesuchen um Beiträge für arbeitsmarktliche Massnahmen gemäss Art. 59c Abs. 3 AVIG und Sicherstellung für ein bedarfsbezogenes und ausreichendes Angebot an solchen Massnahmen;
+- b) periodische Berichterstattung für die Ausgleichsstelle zuhanden der Aufsichtskommission über ihre Entscheide im Bereich der arbeitsmarktlichen Massnahmen;
+- c) periodische Rechnungslegung über die Verwaltungskosten zuhanden der Aufsichtskommission, nach den Weisungen der Ausgleichsstelle.
+
+<sup>2</sup> Der LAM werden sämtliche Kompetenzen übertragen, die mit der ordnungsgemässen Erfüllung der Aufgaben gemäss Abs. 1 in einem sachlichen Zusammenhang stehen.
+
 Schlussbestimmung
 
 Diese Verordnung ist zu publizieren; sie wird nach der Genehmigung durch den Bund gemäss Art. 113 AVIG sofort wirksam.[^3] Auf den gleichen Zeitpunkt wird die Verordnung betreffend die Übertragung von Aufgaben der Kantonalen Amtsstelle an die Regionalen Arbeitsvermittlungszentren und die Logistikstelle für arbeitsmarktliche Massnahmen vom 6. Juli 2004 aufgehoben.
@@ -59,12 +71,18 @@ KB 07.07.2012
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 15.11.2011 | 24.04.2012 | Erlass | Erstfassung | KB 07.07.2012 |
+| 09.09.2014 | 02.11.2014 | § 2 Abs. 3 | geändert | - |
+| 09.09.2014 | 02.11.2014 | § 2 Abs. 3<sup>bis</sup> | eingefügt | - |
+| 09.09.2014 | 02.11.2014 | § 4 | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.11.2011 | 24.04.2012 | Erstfassung | KB 07.07.2012 |
+| § 2 Abs. 3 | 09.09.2014 | 02.11.2014 | geändert | - |
+| § 2 Abs. 3<sup>bis</sup> | 09.09.2014 | 02.11.2014 | eingefügt | - |
+| § 4 | 09.09.2014 | 02.11.2014 | eingefügt | - |
 
 [^1]: Vom Eidgenössischen Volkswirtschaftsdepartment genehmigt am 23. 4. 2012.
 [^2]: SR 837.0.
