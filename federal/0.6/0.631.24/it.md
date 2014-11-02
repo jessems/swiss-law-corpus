@@ -4,8 +4,8 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Convenzione del 26 giugno 1990 relativa all'ammissione temporanea (con All.)"
 lang: "it"
-version: "2011-12-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20111230/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20111230-it-pdf-a.pdf"
+version: "2014-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20141103/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20141103-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 21 settembre 19942
 Ratificata con strumento depositato dalla Svizzera l’11 maggio 1995
 Entrata in vigore per la Svizzera l’11 agosto 1995
 
-(Stato 30 dicembre 2011)
+(Stato 3 novembre 2014)
 
 Preambolo
 Le Parti contraenti della presente convenzione, elaborata sotto gli auspici del Consiglio di cooperazione doganale,
@@ -44,12 +44,10 @@ doganale,
 decise a facilitare l’ammissione temporanea semplificando e armonizzando le relative procedure, perseguendo obiettivi di carattere economico, umanitario, culturale,
 sociale o turistico,
 considerando che l’adozione di modelli standardizzati di titoli di ammissione temporanea, in quanto documenti doganali internazionali corredati di una garanzia
-internazionale, contribuisce a facilitare la procedura di ammissione temporanea
-quando siano richiesti un documento doganale e una garanzia,
+
 RU 1995 4685; FF 1994 II 1
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dall’originale francese.
 2
 RU 1995 4683
 
@@ -59,6 +57,8 @@ RU 1995 4683
 
 Ordinamento generale
 
+internazionale, contribuisce a facilitare la procedura di ammissione temporanea
+quando siano richiesti un documento doganale e una garanzia,
 hanno convenuto quanto segue:
 
 Capitolo I
@@ -114,7 +114,7 @@ f)
 sia una persona fisica che una persona giuridica, a meno che il contesto non
 disponga diversamente;
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 
@@ -206,7 +206,7 @@ tutta la durata del sequestro.
 
 4
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 
@@ -292,7 +292,7 @@ Art. 16
 
 6
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 
@@ -338,13 +338,32 @@ Art. 21
 Le Parti contraenti si comunicano mutualmente, a richiesta e nella misura autorizzata
 dalla normativa nazionale, le informazioni necessarie all’applicazione delle disposizioni della presente convenzione.
 
+Tecniche di trattamento elettronico dei dati4
+Art. 21a5
+Tutte le formalità necessarie all’attuazione delle disposizioni della presente Convenzione possono essere svolte elettronicamente mediante tecniche di trattamento
+elettronico dei dati approvate dalle Parti contraenti.
+
 Capitolo V
 Disposizioni finali
 Comitato di gestione
 Art. 22
 1. Viene costituito un comitato di gestione incaricato di esaminare l’applicazione
 della presente convenzione e di predisporre qualsiasi misura atta a garantire l’interpretazione e l’applicazione uniforme e di esaminare qualsiasi emendamento proposto. Esso decide l’incorporazione nella presente convenzione di nuovi allegati.
-2. Le Parti contraenti sono membri del comitato di gestione. Il comitato può decidere che l’amministrazione competente di qualsiasi membro, Stato o territorio doganale di cui all’articolo 24 che non sia Parte contraente o i rappresentanti delle organizzazioni internazionali possano assistere alle riunioni del comitato, per le questioni
+2. Le Parti contraenti sono membri del comitato di gestione. Il comitato può decidere che l’amministrazione competente di qualsiasi membro, Stato o territorio doga4
+5
+
+8
+
+Introdotto dalla mod. approvata dal Comitato di gestione della Conv. il 26 mar. 2013, in
+vigore per la Svizzera dal 3 nov. 2014 (RU 2014 3215).
+Introdotto dalla mod. approvata dal Comitato di gestione della Conv. il 26 mar. 2013, in
+vigore per la Svizzera dal 3 nov. 2014 (RU 2014 3215).
+
+Ammissione temporanea. Conv.
+
+0.631.24
+
+nale di cui all’articolo 24 che non sia Parte contraente o i rappresentanti delle organizzazioni internazionali possano assistere alle riunioni del comitato, per le questioni
 che li interessano, in qualità di osservatori.
 3. Il Consiglio fornisce al comitato i servizi di segreteria necessari.
 4. Il Comitato procede, in occasione di ciascuna sessione, all’elezione del presidente
@@ -353,13 +372,6 @@ e del vicepresidente.
 proposte motivate di emendamenti alla presente convenzione nonché le domande
 d’iscrizione di questioni all’ordine del giorno delle sessioni del comitato. Il Consiglio informa di tali comunicazioni le autorità competenti delle Parti contraenti e dei
 membri, Stati o territori doganali di cui all’articolo 24 che non sono parti contraenti.
-
-8
-
-Ammissione temporanea
-
-0.631.24
-
 6. Il Consiglio convoca il comitato ad una data stabilita da quest’ultimo, anche a
 richiesta delle amministrazioni competenti di almeno due Parti contraenti. Esso trasmette il progetto di ordine del giorno alle amministrazioni competenti delle Parti
 contraenti e dei membri, Stati o territori doganali di cui all’articolo 24 che non sono
@@ -387,16 +399,16 @@ Art. 23
 1. Qualsiasi controversia tra due o più Parti contraenti in merito all’interpretazione o
 all’applicazione della presente convenzione è composta, per quanto possibile,
 mediante negoziati diretti fra le Parti.
-2. Qualsiasi controversia che non abbia potuto essere composta mediante negoziati
-diretti viene sottoposta dalle parti in causa al comitato di gestione, che la esamina e
-formula raccomandazioni per la sua composizione.
-3. Le parti in causa possono convenire preventivamente di accettare le raccomandazioni del comitato di gestione.
-
 9
 
 0.631.24
 
 Ordinamento generale
+
+2. Qualsiasi controversia che non abbia potuto essere composta mediante negoziati
+diretti viene sottoposta dalle parti in causa al comitato di gestione, che la esamina e
+formula raccomandazioni per la sua composizione.
+3. Le parti in causa possono convenire preventivamente di accettare le raccomandazioni del comitato di gestione.
 
 Firma, ratifica e adesione
 Art. 24
@@ -435,15 +447,16 @@ dell’articolo 2, paragrafi 2 e 3 dell’allegato A e dell’articolo 4 dell’
 notificano anche qualsiasi cambiamento intervenuto nell’applicazione di tali disposizioni.
 7. Ogni unione doganale o economica può, conformemente alle disposizioni dei
 paragrafi 1, 2 e 4, diventare Parte contraente della presente convenzione. Siffatta
-unione doganale o economica informa il depositario delle sue competenze in relazione alle materie contemplate dalla presente convenzione. Tale unione doganale o
-economica, Parte contraente della presente convenzione, esplica, per le questioni di
-sua competenza e a proprio nome, i diritti e si assume le responsabilità che la presente convenzione conferisce ai suoi membri, Parti contraenti della presente convenzione. In tal caso, detti membri non sono abilitati ad esercitare questi diritti individualmente, neppure il diritto di voto.
 
 10
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
+
+unione doganale o economica informa il depositario delle sue competenze in relazione alle materie contemplate dalla presente convenzione. Tale unione doganale o
+economica, Parte contraente della presente convenzione, esplica, per le questioni di
+sua competenza e a proprio nome, i diritti e si assume le responsabilità che la presente convenzione conferisce ai suoi membri, Parti contraenti della presente convenzione. In tal caso, detti membri non sono abilitati ad esercitare questi diritti individualmente, neppure il diritto di voto.
 
 Depositario
 Art. 25
@@ -485,15 +498,15 @@ convenzione;
 – gli emendamenti ritenuti accettati conformemente all’articolo 32 e la
 data della loro entrata in vigore.
 
-3. Quando insorga una controversia tra una Parte contraente e il depositario riguardo
-all’esplicazione delle mansioni di quest’ultimo, il depositario o la Parte in causa
-deve informare le altre Parti contraenti e i firmatari o, all’occorrenza, il Consiglio.
-
 11
 
 0.631.24
 
 Ordinamento generale
+
+3. Quando insorga una controversia tra una Parte contraente e il depositario riguardo
+all’esplicazione delle mansioni di quest’ultimo, il depositario o la Parte in causa
+deve informare le altre Parti contraenti e i firmatari o, all’occorrenza, il Consiglio.
 
 Entrata in vigore
 Art. 26
@@ -525,15 +538,15 @@ Convenzione e allegati
 Art. 28
 1. Ai fini dell’applicazione della presente convenzione gli allegati in vigore nei
 confronti di una Parte contraente costituiscono parte integrante della convenzione;
+12
+
+Ammissione temporanea. Conv.
+
+0.631.24
+
 per quanto riguarda tale Parte contraente, qualsiasi riferimento alla convenzione si
 applica anche, di conseguenza, a tali allegati.
 2. Ai fini della votazione in seno al comitato di gestione si considera che ogni allegato costituisca una convenzione separata.
-
-12
-
-Ammissione temporanea
-
-0.631.24
 
 Riserve
 Art. 29
@@ -568,15 +581,15 @@ Art. 31
 1. La presente convenzione è conclusa per una durata illimitata. Tuttavia, ogni Parte
 contraente può denunciarla in qualsiasi momento dopo la data della sua entrata in
 vigore, quale è stabilita all’articolo 26.
-2. La denunzia è notificata a mezzo di strumento scritto depositato presso il depositario.
-3. La denunzia ha efficacia sei mesi dopo che il depositario ha ricevuto lo strumento
-di denunzia.
 13
 
 0.631.24
 
 Ordinamento generale
 
+2. La denunzia è notificata a mezzo di strumento scritto depositato presso il depositario.
+3. La denunzia ha efficacia sei mesi dopo che il depositario ha ricevuto lo strumento
+di denunzia.
 4. Le disposizioni dei paragrafi 2 e 3 sono applicabili anche per quanto riguarda gli
 allegati della convenzione; ogni Parte contraente può, in qualsiasi momento dopo la
 data della loro entrata in vigore, quale è stabilita all’articolo 26, annullare l’accettazione di uno o più allegati. Si ritiene che la Parte contraente che annulla l’accettazione di tutti gli allegati abbia denunziato la convenzione. Inoltre, si ritiene che la
@@ -604,16 +617,15 @@ Art. 33
 1. Si reputa che ogni Parte contraente che ratifichi la presente convenzione o vi aderisca abbia accettato gli emendamenti entrati in vigore alla data del deposito del suo
 strumento di ratifica o di adesione.
 2. Si reputa che ogni Parte contraente che accetti un allegato abbia accettato gli
-emendamenti di tale allegato entrati in vigore alla data in cui ha notificato al depositario la propria accettazione, salvo il caso in cui abbia formulato riserve conformemente alle disposizioni dell’articolo 29.
+emendamenti di tale allegato entrati in vigore alla data in cui ha notificato al depo14
 
-14
-
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 
+sitario la propria accettazione, salvo il caso in cui abbia formulato riserve conformemente alle disposizioni dell’articolo 29.
 Art. 34
-Conformemente all’articolo 102 dello Statuto delle Nazioni Unite4 la presente convenzione è registrata presso il Segretariato delle Nazioni Unite, a richiesta del depositario.
+Conformemente all’articolo 102 dello Statuto delle Nazioni Unite6 la presente convenzione è registrata presso il Segretariato delle Nazioni Unite, a richiesta del depositario.
 In fede di che i sottoscritti, debitamente autorizzati, hanno firmato la presente convenzione.
 Fatto a Istanbul, il ventisei giugno millenovecentonovanta in un solo esemplare in
 inglese e in francese, i due testi facenti ugualmente fede. Il depositario è invitato a
@@ -621,7 +633,7 @@ predisporre e a trasmettere traduzioni ufficiali della presente convenzione in a
 cinese, spagnolo e russo.
 (Seguono le firme)
 
-4
+6
 
 RS 0.120
 
@@ -635,6 +647,7 @@ Allegato A
 
 Allegato relativo ai titoli di ammissione temporanea
 (Carnet ATA, Carnet CPD)
+
 Capitolo I
 Definizioni
 Art. 1
@@ -696,7 +709,7 @@ i)
 «transito doganale»:
 il regime doganale al quale sono vincolate le merci trasportate sotto controllo doganale da un ufficio doganale ad un altro.
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 
@@ -785,7 +798,7 @@ L’associazione garante non è tenuta al pagamento di una somma che superi di o
 10 per cento l’importo dei dazi e delle tasse all’importazione.
 18
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 
@@ -884,7 +897,7 @@ le diciture apposte dall’autorità doganale di un’altra Parte contraente sui
 diciture apposte su un tagliando staccato dal titolo all’atto dell’importazione
 o della reimportazione nel loro territorio, sempre che tali diciture si riferiscano a una importazione o a una reimportazione che si possa stabilire essere
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 
@@ -958,16 +971,16 @@ cui all’articolo 29 della presente convenzione, in merito all’accettazione d
 ATA per il traffico postale.
 2. Sul presente allegato non possono essere formulate altre riserve.
 Art. 19
-1. Al momento dell’entrata in vigore il presente allegato, conformemente alle disposizioni dell’articolo 27 della presente convenzione, abroga e sostituisce la convenzione doganale sul «carnet ATA» per l’ammissione temporanea delle merci (Bruxelles, 6 dicembre 19615 negli scambi tra le Parti contraenti che hanno accettato tale
+1. Al momento dell’entrata in vigore il presente allegato, conformemente alle disposizioni dell’articolo 27 della presente convenzione, abroga e sostituisce la convenzione doganale sul «carnet ATA» per l’ammissione temporanea delle merci (Bruxelles, 6 dicembre 19617 negli scambi tra le Parti contraenti che hanno accettato tale
 allegato e che sono Parti contraenti della predetta convenzione.
 
-5
+7
 
 22
 
 RS 0.631.244.57
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 
@@ -992,7 +1005,7 @@ mm.
 
 24
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 Appendice II all’Allegato A
@@ -1049,19 +1062,19 @@ Art. 2
 presente convenzione:
 a)
 
-6
+8
 
 26
 
 le merci destinate ad essere esposte o a formare oggetto di dimostrazione nel
 corso di una manifestazione, compreso il materiale di cui agli allegati
 dell’accordo per l’importazione di oggetti a carattere educativo, scientifico o
-culturale (UNESCO, Nuova York, 22 novembre 19506 e relativo protocollo
+culturale (UNESCO, Nuova York, 22 novembre 19508 e relativo protocollo
 (Nairobi, 26 novembre 1976);
 
 RS 0.631.145.141
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 
@@ -1166,7 +1179,7 @@ d)
 stampati, cataloghi, prospetti, listini dei prezzi, manifesti pubblicitari, calendari (illustrati o meno) e fotografie prive di cornice, destinati, manifestamente, ad essere utilizzati a fini pubblicitari per le merci, sempre che:
 i) si tratti di prodotti esteri, forniti gratuitamente, che servono esclusivamente per distribuzioni gratuite al pubblico nel luogo della manifestazione e,
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 ii)
 
@@ -1199,10 +1212,10 @@ Art. 9
 Al momento della sua entrata in vigore il presente allegato abroga e sostituisce,
 conformemente all’articolo 27 della presente convenzione, la convenzione doganale
 per l’importazione di merci destinate a esposizioni, fiere e congressi (Bruxelles, 8
-giugno 19617 negli scambi tra le Parti contraenti che hanno accettato il presente
+giugno 19619 negli scambi tra le Parti contraenti che hanno accettato il presente
 allegato e che sono Parti contraenti della predetta convenzione.
 
-7
+9
 
 RS 0.631.244.56
 
@@ -1212,7 +1225,7 @@ RS 0.631.244.56
 
 Ordinamento generale
 
-Allegato B. 2.8
+Allegato B. 2.10
 
 Allegato relativo al materiale professionale
 Capitolo I
@@ -1251,7 +1264,7 @@ Campo d’applicazione
 Art. 2
 Beneficiano dell’ammissione temporanea conformemente all’articolo 2 della presente convenzione:
 
-8
+10
 
 30
 
@@ -1263,10 +1276,10 @@ b)
 
 le parti staccate importate per la riparazione di materiale professionale vincolato al regime dell’ammissione temporanea in virtù della lettera a).
 
-Aggiornato dalla mod. approvata dal DFF il 20 mag. 2009 ed entrata in vigore per la
-Svizzera il 3 ott. 2009 (RU 2010 2141).
+Aggiornato dalla mod. approvata dal DFF il 20 mag. 2009, in vigore per la Svizzera
+dal 3 ott. 2009 (RU 2010 2141).
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 
@@ -1331,16 +1344,16 @@ Art. 8
 Al momento della sua entrata in vigore il presente allegato abroga e sostituisce,
 conformemente all’articolo 27 della presente convenzione, la convenzione doganale
 relativa all’importazione temporanea di materiale professionale (Bruxelles, 8 giugno
-19619, negli scambi tra le Parti contraenti che hanno accettato il presente allegato e
+196111, negli scambi tra le Parti contraenti che hanno accettato il presente allegato e
 che sono Parti contraenti della predetta convenzione.
 
-9
+11
 
 32
 
 RS 0.631.244.54
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 Appendice I
@@ -1502,7 +1515,7 @@ la diffusione di immagini al rallentatore;
 
 l’illuminazione.
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 Appendice II
@@ -1627,7 +1640,7 @@ F. Materiale necessario agli esperti di archeologia, paleontologia, geografia, z
 
 36
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 
@@ -1648,11 +1661,11 @@ K. Attrazioni da fiera, per quanto il funzionamento o la manutenzione di tale ma
 
 Ordinamento generale
 
-Allegato B.3.10
+Allegato B.3.12
 
 Allegato relativo ai contenitori, alle palette, agli imballaggi,
-ai campioni e alle altre merci importate
-nel quadro di un’operazione commerciale
+ai campioni e alle altre merci importate nel quadro di un’operazione
+commerciale
 Capitolo I
 Definizioni
 Art. 1
@@ -1686,19 +1699,20 @@ iv) che è progettato in modo da poter essere facilmente manipolato, in particol
 v) che è progettato in modo da essere facilmente riempito e vuotato, e
 vi) che ha un volume interno di almeno un metro cubo;
 il termine «contenitore» comprende gli accessori e l’attrezzatura del contenitore in base alla sua categoria, a condizione che siano trasportati con il contenitore. Il termine «contenitore» non comprende i veicoli, gli accessori o i
-pezzi staccati dei veicoli, gli imballaggi e le palette. Le «carrozzerie amovibili» sono assimilate ai contenitori;
 
-10
+12
 
 38
 
-Aggiornato dalla mod. approvata dal DFF il 20 lug. 2010 ed entrata in vigore per la
-Svizzera il 16 gen. 2011 (RU 2010 4161).
+Aggiornato dalla mod. approvata dal DFF il 20 lug. 2010 (RU 2010 4061) e dalla mod.
+approvata del Comitato di gestione della Conv. il 26 mar. 2013, in vigore per la Svizzera
+dal 3 nov. 2014 (RU 2014 3217).
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 
+pezzi staccati dei veicoli, gli imballaggi e le palette. Le «carrozzerie amovibili» sono assimilate ai contenitori;
 d)
 
 «palette»:
@@ -1745,8 +1759,6 @@ b)
 
 i contenitori riempiti o meno di merci nonché gli accessori e le attrezzature
 di contenitori ammessi temporaneamente, importati con il contenitore per
-essere riesportati separatamente o con un altro contenitore, oppure importati
-separatamente per essere riesportati con un contenitore;
 
 39
 
@@ -1754,6 +1766,8 @@ separatamente per essere riesportati con un contenitore;
 
 Ordinamento generale
 
+essere riesportati separatamente o con un altro contenitore, oppure importati
+separatamente per essere riesportati con un contenitore;
 c)
 
 i pezzi staccati importati per la riparazione dei contenitori vincolati al regime
@@ -1817,14 +1831,14 @@ né destinati al loro uso normale tranne per le necessità della dimostrazione,
 né utilizzati in alcun modo in locazione o contro rimunerazione durante la
 permanenza nel territorio di ammissione temporanea;
 
+Ammissione temporanea. Conv.
+
 e)
+
+0.631.24
 
 l’utilizzazione delle merci di cui ai punti 1 e 2 dell’appendice 1 del presente
 allegato non deve costituire un’attività lucrativa.
-
-Ammissione temporanea
-
-0.631.24
 
 2. Ogni Parte contraente ha il diritto di rifiutare l’ammissione temporanea ai contenitori, alle palette o agli imballaggi che hanno formato oggetto di acquisto, locazione-vendita, noleggio o di un contratto simile concluso da una persona stabilita o
 residente nel suo territorio.
@@ -1867,7 +1881,6 @@ dell’articolo 5, paragrafo 1, del presente allegato.
 
 Art. 8
 Le appendici del presente allegato ne costituiscono parte integrante.
-
 41
 
 0.631.24
@@ -1880,28 +1893,28 @@ conformemente all’articolo 27 della presente convenzione, le convenzioni e dis
 –
 
 convenzione europea relativa al regime doganale delle palette utilizzate per
-trasporti internazionali, Ginevra, 9 dicembre 196011;
+trasporti internazionali, Ginevra, 9 dicembre 196013;
 
 –
 
-convenzione doganale relativa all’importazione temporanea degli imballaggi, Bruxelles, 6 ottobre 196012;
+convenzione doganale relativa all’importazione temporanea degli imballaggi, Bruxelles, 6 ottobre 196014;
 
 –
 
-articoli da 2 a 11 e allegati 1, (paragrafi 1 e 2) 2 e 3 della convenzione doganale relativa ai contenitori, Ginevra, 2 dicembre 197213;
+articoli da 2 a 11 e allegati 1, (paragrafi 1 e 2) 2 e 3 della convenzione doganale relativa ai contenitori, Ginevra, 2 dicembre 197215;
 
 –
 
 articoli 3, 5 e 6 (1.b e 2) della convenzione internazionale per facilitare
 l’importazione dei campioni commerciali e del materiale pubblicitario,
-Ginevra, 7 novembre 195214,
+Ginevra, 7 novembre 195216,
 negli scambi tra le Parti contraenti che hanno accettato il presente allegato e che
 sono Parti contraenti delle predette convenzioni.
 
-11
-12
 13
 14
+15
+16
 
 42
 
@@ -1910,7 +1923,7 @@ RS 0.631.244.53
 RS 0.631.250.112
 RS 0.631.244.52
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 Appendice I
@@ -1937,20 +1950,26 @@ Ordinamento generale
 Appendice II
 
 Disposizioni relative alla marcatura dei contenitori
-1. Conformemente alla norma internazionale ISO 6346 i contenitori devono recare,
-in un posto adeguato, in modo ben visibile e indelebile, le seguenti indicazioni:
+1. I contenitori devono recare, in un posto adeguato, in modo ben visibile e indelebile, le seguenti indicazioni:
 a)
 
-la designazione del proprietario o del detentore nonché il numero individuale
-e il numero di controllo del contenitore, come previsto dalla norma ISO
-6346 e dai relativi allegati;
+la designazione del proprietario o del detentore, mediante l’indicazione del
+nome e del cognome oppure mediante un sistema di marcatura usuale, fatta
+esclusione per i simboli quali emblemi o vessilli;
 
 b)
+
+i marchi e i numeri d’identificazione del contenitore adottati dal proprietario
+o dal detentore; e
+
+c)
 
 il peso effettivo del contenitore, compreso l’equipaggiamento saldamente
 fissato.
 
-2. ...
+2. Per i contenitori destinati al trasporto di merci generalmente previsti per uso
+marittimo o per qualsiasi altro contenitore che impiega un prefisso ISO standardizzato (ovvero quattro lettere maiuscole, con una U come lettera finale), la designazione del proprietario o del detentore, il numero d’identificazione della serie del contenitore e il numero di autocontrollo devono essere conformi alle specifiche della
+Norma internazionale ISO e dei relativi allegati.
 3. Affinché i marchi e i numeri d’identificazione figuranti sui contenitori possano
 considerarsi iscritti in modo duraturo, quando venga utilizzato un foglio di plastica
 devono essere soddisfatte le seguenti condizioni:
@@ -1973,7 +1992,7 @@ avvalersi di altri metodi di marcatura duratura.
 
 44
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 Allegato B.4.
@@ -2046,7 +2065,7 @@ mesi a decorrere dalla data della loro ammissione temporanea.
 
 46
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 Allegato B.5.
@@ -2071,8 +2090,8 @@ i) «materiale scientifico e didattico»:
 i modelli, gli strumenti, gli apparecchi, le macchine e i loro accessori
 utilizzati per la ricerca scientifica e l’insegnamento o la formazione professionale;
 ii) «materiale per il conforto dei marittimi»:
-il materiale destinato alle attività di carattere culturale, educativo, ricreativo, religioso o sportivo delle persone che svolgono compiti inerenti
-al funzionamento o al servizio in mare di una nave estera adibita al traffico marittimo internazionale.
+il materiale destinato alle attività di carattere culturale, educativo, ricreativo, religioso o sportivo delle persone che svolgono compiti inerenti al funzionamento o al servizio in mare di una nave estera adibita al
+traffico marittimo internazionale.
 Liste illustrative del «materiale didattico», del «materiale per il conforto dei
 marittimi» e di «ogni altra merce importata nel quadro di un’attività educativa, scientifica o culturale» figurano rispettivamente nelle appendici I, II e III
 del presente allegato.
@@ -2135,7 +2154,7 @@ Le appendici del presente allegato ne costituiscono parte integrante.
 
 48
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 
@@ -2143,15 +2162,15 @@ Art. 8
 Al momento della sua entrata in vigore il presente allegato, conformemente
 all’articolo 27 della presente convenzione, abroga e sostituisce la convenzione
 doganale relativa al materiale ricreativo destinato alla gente di mare (Bruxelles,
-1° dicembre 196415, la convenzione doganale relativa all’importazione temporanea
-di materiale scientifico (Bruxelles, Il giugno 196816, e la convenzione doganale
+1° dicembre 196417, la convenzione doganale relativa all’importazione temporanea
+di materiale scientifico (Bruxelles, Il giugno 196818, e la convenzione doganale
 relativa all’importazione temporanea di materiale pedagogico (Bruxelles, 8 giugno
-197017, negli scambi tra le Parti contraenti che hanno accettato il presente allegato e
+197019, negli scambi tra le Parti contraenti che hanno accettato il presente allegato e
 che sono Parti contraenti delle predette convenzioni.
 
-15
-16
 17
+18
+19
 
 RS 0.631.145.273
 RS 0.631.242.011
@@ -2208,7 +2227,7 @@ Altro materiale, quale:
 esere utilizzati da soccorritori, destinati alla formazione di persone
 chiamate a prestare soccorso.
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 Appendice II
@@ -2285,7 +2304,7 @@ Costumi e accessori di scena inviati a titolo di prestito gratuito a filodrammat
 Spartiti musicali inviati a titolo di prestito gratuito a sale per concerti o ad
 orchestre.
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 Allegato B.6.
@@ -2363,15 +2382,15 @@ Art. 7
 Al momento della sua entrata in vigore il presente allegato abroga e sostituisce,
 conformemente all’articolo 27 della presente convenzione, le disposizioni degli
 articoli da 2 a 5 della convenzione sulle facilitazioni doganali a favore del turismo,
-(Nuova York, 4 giugno 195418, negli scambi tra le Parti contraenti che hanno accettato il presente allegato che sono Parti contraenti della suddetta convenzione.
+(Nuova York, 4 giugno 195420, negli scambi tra le Parti contraenti che hanno accettato il presente allegato che sono Parti contraenti della suddetta convenzione.
 
-18
+20
 
 54
 
 RS 0.631.250.21
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 Appendice I
@@ -2380,16 +2399,15 @@ Lista illustrativa
 1. Indumenti.
 2. Articoli da toeletta.
 3. Gioielli personali.
-4. Apparecchi fotografici e cineprese con una quantità ragionevole di pellicole e
-di accessori.
+4. Apparecchi fotografici e cineprese con una quantità ragionevole di pellicole
+e di accessori.
 5. Proiettori portatili di diapositive o di pellicole e relativi accessori, insieme ad
 una quantità ragionevole di diapositive o di pellicole.
-6. Videocamere e apparecchi portatili di registrazione televisiva accompagnati da
-un quantitativo ragionevole di nastri.
+6. Videocamere e apparecchi portatili di registrazione televisiva accompagnati
+da un quantitativo ragionevole di nastri.
 7. Strumenti musicali portatili.
 8. Fonografi portatili, con dischi.
-9. Apparecchi portatili per la registrazione e la riproduzione del suono, compresi i
-dittafoni, con nastri.
+9. Apparecchi portatili per la registrazione e la riproduzione del suono, compresi i dittafoni, con nastri.
 10. Apparecchi riceventi per la radiodiffusione portatili.
 11. Apparecchi riceventi per la televisione portatili.
 12. Macchine da scrivere portatili.
@@ -2398,12 +2416,10 @@ dittafoni, con nastri.
 15. Binocoli.
 16. Carrozzine.
 17. Carrozzelle per invalidi.
-18. Attrezzi ed attrezzatura sportiva, quali tende ed altro materiale da campeggio,
-oggetti per la pesca, attrezzatura per l’alpinismo, materiale per immersione,
-armi da caccia con cartucce, cicli senza motore, canoe e kayak di lunghezza
-inferiore a 5,5 m, sci, racchette da tennis, tavole da surf, tavole a vela, attrezzatura per il golf, deltaplani, parapendio.
-19. Apparecchi portatili per dialisi e materiale medico affine nonché articoli «usa e
-getta» importati per essere utilizzati con questo materiale.
+18. Attrezzi ed attrezzatura sportiva, quali tende ed altro materiale da campeggio, oggetti per la pesca, attrezzatura per l’alpinismo, materiale per immersione, armi da caccia con cartucce, cicli senza motore, canoe e kayak di lunghezza inferiore a 5,5 m, sci, racchette da tennis, tavole da surf, tavole a
+vela, attrezzatura per il golf, deltaplani, parapendio.
+19. Apparecchi portatili per dialisi e materiale medico affine nonché articoli
+«usa e getta» importati per essere utilizzati con questo materiale.
 20. Altri articoli aventi manifestamente carattere personale.
 
 55
@@ -2502,7 +2518,7 @@ materiale per la ginnastica,
 
 bussole,
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 –
 
@@ -2575,7 +2591,7 @@ dodici mesi a decorrere dalla data della sua ammissione temporanea.
 
 58
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 
@@ -2611,10 +2627,10 @@ Al momento della sua entrata in vigore il presente allegato abroga e sostituisce
 conformemente all’articolo 27 della presente convenzione, il Protocollo aggiuntivo
 alla convenzione sulle facilitazioni doganali a favore del turismo, relativo
 all’importazione di documenti e di materiale di propaganda turistica, (Nuova York, 4
-giugno 195419, negli scambi tra le Parti contraenti che hanno accettato il presente
+giugno 195421, negli scambi tra le Parti contraenti che hanno accettato il presente
 allegato e che sono Parti contraenti del predetto Protocollo.
 
-19
+21
 
 RS 0.631.250.211
 
@@ -2627,24 +2643,40 @@ Ordinamento generale
 Appendice
 
 Lista illustrativa
-1. Oggetti destinati ad essere esposti negli uffici dei rappresentanti accreditati o dei
-corrispondenti designati da enti del turismo ufficiali nazionali o in altri locali
-autorizzati dall’autorità doganale del territorio di ammissione temporanea: quadri
-e disegni, fotografie e ingrandimenti fotografici incorniciati, libri d’arte, dipinti,
-stampe o litografie, sculture, arazzi e altre opere d’arte simili.
-2. Materiale per esposizione (vetrine, supporti e oggetti simili), ivi compresi gli
-apparecchi elettrici o meccanici necessari per il loro funzionamento.
-3. Film documentari, dischi, nastri magnetici impressionati e altre registrazioni
-sonore, destinati a spettacoli gratuiti, ad esclusione di quelli il cui soggetto tende
-alla propaganda commerciale e di quelli correntemente messi in vendita nel
-territorio di ammissione temporanea.
-4. Vessilli in numero ragionevole.
-5. Diorama, modelli, diapositive, clichés per la stampa, negativi fotografici.
-6. Esemplari in numero ragionevole di prodotti dell’artigianato nazionale, di costumi regionali e di altri simili di carattere folcloristico.
 
 60
 
-Ammissione temporanea
+1.
+
+Oggetti destinati ad essere esposti negli uffici dei rappresentanti accreditati o
+dei corrispondenti designati da enti del turismo ufficiali nazionali o in altri
+locali autorizzati dall’autorità doganale del territorio di ammissione temporanea: quadri e disegni, fotografie e ingrandimenti fotografici incorniciati, libri d’arte, dipinti, stampe o litografie, sculture, arazzi e altre opere d’arte simili.
+
+2.
+
+Materiale per esposizione (vetrine, supporti e oggetti simili), ivi compresi gli
+apparecchi elettrici o meccanici necessari per il loro funzionamento.
+
+3.
+
+Film documentari, dischi, nastri magnetici impressionati e altre registrazioni
+sonore, destinati a spettacoli gratuiti, ad esclusione di quelli il cui soggetto
+tende alla propaganda commerciale e di quelli correntemente messi in vendita nel territorio di ammissione temporanea.
+
+4.
+
+Vessilli in numero ragionevole.
+
+5.
+
+Diorama, modelli, diapositive, clichés per la stampa, negativi fotografici.
+
+6.
+
+Esemplari in numero ragionevole di prodotti dell’artigianato nazionale, di
+costumi regionali e di altri simili di carattere folcloristico.
+
+Ammissione temporanea. Conv.
 
 0.631.24
 Allegato B.8.
@@ -2728,7 +2760,7 @@ a lavori ultimati.
 
 62
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 Allegato B.9.
@@ -2795,7 +2827,7 @@ almeno dodici mesi a decorrere dalla data della loro ammissione temporanea.
 
 64
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 Allegato C
@@ -2887,7 +2919,7 @@ a)
 i mezzi di trasporto per uso commerciale devono essere immatricolati in un
 territorio diverso da quello di ammissione temporanea, a nome di una persona stabilita o residente fuori del territorio di ammissione temporanea, ed
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 
@@ -2967,15 +2999,15 @@ Art. 11
 Al momento della sua entrata in vigore il presente allegato abroga e sostituisce,
 conformemente all’articolo 27 della presente convenzione, la convenzione doganale
 relativa all’importazione temporanea dei veicoli stradali privati (Nuova York,
-4 giugno 195420), la convenzione doganale relativa all’importazione temporanea dei
-veicoli stradali commerciali (Ginevra, 18 maggio 195621) e la convenzione doganale
+4 giugno 195422), la convenzione doganale relativa all’importazione temporanea dei
+veicoli stradali commerciali (Ginevra, 18 maggio 195623) e la convenzione doganale
 relativa alla temporanea importazione per uso privato di aerei e delle imbarcazioni
-da diporto (Ginevra, 18 maggio 195622), negli scambi tra le Parti contraenti che
+da diporto (Ginevra, 18 maggio 195624), negli scambi tra le Parti contraenti che
 hanno accettato il presente allegato e che sono Parti contraenti delle predette convenzioni.
 
-20
-21
 22
+23
+24
 
 68
 
@@ -2983,7 +3015,7 @@ RS 0.631.251.4
 RS 0.631.252.52
 RS 0.631.251.7
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 Allegato D
@@ -3062,7 +3094,7 @@ L’appendice del presente allegato ne costituisce parte integrante.
 
 70
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 Appendice
@@ -3074,8 +3106,7 @@ Lista di cui all’articolo 2
 4. Ferratura o pesatura
 5. Trattamento veterinario
 6. Prova (ad esempio in vista dell’acquisto)
-7. Partecipazione a manifestazioni pubbliche, esposizioni, concorsi, competizioni
-o dimostrazioni
+7. Partecipazione a manifestazioni pubbliche, esposizioni, concorsi, competizioni o dimostrazioni
 8. Spettacoli (animali da circo, ecc.)
 9. Trasferimenti turistici (ivi compresi gli animali da compagnia dei viaggiatori)
 10. Esercizio di un’attività (cani o cavalli della polizia, cani da ricerca, cani per
@@ -3130,7 +3161,7 @@ residente fuori del territorio di ammissione temporanea.
 
 72
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 0.631.24
 
@@ -3168,7 +3199,7 @@ allegato, in merito alla sospensione parziale delle tasse all’importazione.
 
 Ordinamento generale
 
-Campo d’applicazione il 30 dicembre 201123
+Campo d’applicazione il 30 dicembre 201125
 Stati partecipanti
 
 Ratifica
@@ -3254,7 +3285,7 @@ Mongolia*
 2 febbraio
 5 giugno
 
-23
+25
 
 74
 
@@ -3386,7 +3417,7 @@ DFAE (www.dfae.admin.ch/trattati).
 
 0.631.24
 
-Ammissione temporanea
+Ammissione temporanea. Conv.
 
 Stati partecipanti
 
@@ -3526,13 +3557,13 @@ internazionali, 3003 Berna.
 Amministrazione doganale.
 
 Riserve e dichiarazioni
-Svizzera24
+Svizzera26
 La Svizzera ha accettato i seguenti allegati con riserve:
 Allegato A
 Allegato B.1
 Allegato B.2
 
-24
+26
 
 relativo ai titoli di ammissione temporanea (Carnet ATA,
 Carnet CPD).
@@ -3570,12 +3601,12 @@ concernente i mezzi di trasporto.
 relativo agli animali.
 
 La Convenzione si applica anche al Principato del Liechtenstein, finché esso rimane
-vincolato alla Confederazione Svizzera da un Trattato di unione doganale25.
+vincolato alla Confederazione Svizzera da un Trattato di unione doganale27.
 
-Campo d’applicazione degli allegati il 10 aprile 200626
+Campo d’applicazione degli allegati il 10 aprile 200628
 
-25
-26
+27
+28
 
 76
 
