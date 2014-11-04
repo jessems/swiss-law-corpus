@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/174196/fr"
+version: "2014-11-05"
+source: "https://www.lexfind.ch/tolv/174197/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
@@ -84,19 +84,20 @@ f) de rendre régulièrement compte au Conseil d'Etat du suivi de ses activités
 a) le service spécialisé (12);
 b) la direction générale du génie civil (17);
 c) l'office de l’urbanisme; (10)
-d) l’office du patrimoine et des sites (5);
-e) la direction générale des transports (17);(10)
-f) les transports publics genevois; (12)
-g) la gendarmerie;(12)
-h) la Ville de Genève. (12)
+d) l'office des autorisations de construire; (18)
+e) l’office du patrimoine et des sites (18);
+f) la direction générale des transports (17);(18)
+g) les transports publics genevois;(18)
+h) la gendarmerie;(18)
+i) la Ville de Genève. (18)
 4 La commission est présidée par un représentant du service spécialisé. Selon les projets, un représentant de la direction générale de la santé ainsi qu'un ou plusieurs représentants de
 la commune concernée sont associés aux travaux de la commission. Pour le surplus, la commission s’organise librement.(12)
 5 Les membres de la commission émettent des préavis sectoriels portant sur la conformité du projet au plan d'assainissement du bruit routier. Ces préavis sont retranscrits dans un
 préavis de synthèse, conformément à l'alinéa 2, lettre e. Les membres de la commission s'assurent de la cohérence de leurs préavis sectoriels avec les préavis émis notamment dans
 le cadre des procédures d'autorisation de construire ou d'approbation des plans auxquelles les projets doivent ultérieurement être soumis.(12)
 Art. 7 Commission de suivi et de coordination relative aux établissements publics
-1 Le Conseil d'Etat institue une commission interdépartementale chargée du suivi de la protection contre le bruit des établissements publics.
 
+1 Le Conseil d'Etat institue une commission interdépartementale chargée du suivi de la protection contre le bruit des établissements publics.
 2 Cette commission est chargée :
 a) de coordonner les décisions des autorités en matière d'octroi d'autorisations de construire, d'exploiter et de diffuser de la musique dans des établissements nouveaux ou
 existants (notamment les salles de concert, cinémas, scènes laser, dancings, cabarets-dancings, buvettes, cafés-restaurants utilisant une animation musicale et salles de
@@ -105,7 +106,7 @@ b) de coordonner les décisions des autorités en matière de traitement des pla
 c) de rendre régulièrement compte au Conseil d'Etat du suivi de ses activités.
 3 Elle est composée de représentants des services suivants, nommés par le Conseil d'Etat :
 a) le service spécialisé (12);
-b) l’office de l’urbanisme (11);
+b) l'office des autorisations de construire; (18)
 c) le service du commerce; (12)
 d) le service de la consommation et des affaires vétérinaires; (12)
 e) l’office cantonal de la protection de la population et des affaires militaires (14);(12)
@@ -128,7 +129,8 @@ construire, sur préavis du service spécialisé(12).(1)
 
 Chapitre IV Bâtiments et installations fixes
 Art. 10 Constructions et transformations des bâtiments dans les zones exposées au bruit
-1 L’office de l’urbanisme(11) prend toutes les décisions nécessaires à l'application des mesures de protection contre le bruit dans le cadre d'une demande en autorisation de construire.
+1 L'office des autorisations de construire prend toutes les décisions nécessaires à l'application des mesures de protection contre le bruit dans le cadre d'une demande en autorisation
+de construire.(18)
 2 Il statue sur les dérogations prévues à l'article 31, alinéa 2, OPB.
 3 Il effectue les contrôles et fait procéder aux expertises nécessaires à l'application de l'article 35 OPB, lesquelles peuvent être confiées au service spécialisé (12). Les frais de contrôle
 sont mis à la charge de celui qui est à l'origine du défaut constaté.(8)
@@ -140,13 +142,13 @@ c) les éléments extérieurs des bâtiments et les éléments de séparation de
 d) les mesures prévues pour respecter les valeurs limites d'immissions conformément à l'article 31 OPB.
 2 Sur demande de l'autorité compétente le requérant établit un pronostic des émissions et des immissions du bruit des installations et des équipements.
 Art. 12 Protection contre le bruit produit par des installations de tir civiles et militaires
-1 L’office de l’urbanisme(11) prend toutes les décisions nécessaires à l'exécution de l'OPB (12) lorsqu'il s'agit de nuisances sonores et de vibrations produites par des installations de tir
-civiles.
+1 L'office des autorisations de construire prend toutes les décisions nécessaires à l'exécution de l'OPB lorsqu'il s'agit de nuisances sonores et de vibrations produites par des
+installations de tir civiles.(18)
 2 Le département chargé des affaires militaires est compétent pour l'exécution de l'OPB lorsqu'il s'agit de nuisances sonores et de vibrations produites par des installations de tir
 militaires.(12)
-Art. 13 Protection contre le bruit des installations sportives ou de loisirs en plein air
-L’office de l’urbanisme (11) est l'autorité compétente pour l'exécution de l'OPB (12) quand il s'agit de nuisances sonores et de vibrations produites par des installations sportives et de
-loisirs en plein air.
+Art. 13(18) Protection contre le bruit des installations sportives ou de loisirs en plein air
+L’office des autorisations de construire est l'autorité compétente pour l'exécution de l'OPB quand il s'agit de nuisances sonores et de vibrations produites par des installations sportives
+et de loisirs en plein air.
 Art. 14 Protection contre le bruit des routes
 1 La direction générale du génie civil (17) prend les décisions nécessaires à l'exécution de l'OPB (12) lorsqu'il s'agit de nuisances sonores et de vibrations produites par le trafic routier.
 La direction générale des transports(17) est consultée à chaque fois que cela est nécessaire.
@@ -179,8 +181,8 @@ gendarmerie, qui fait procéder aux expertises nécessaires. Ces expertises peuv
 
 Chapitre V Appareils et machines mobiles
 Art. 16 Protection contre le bruit des machines mobiles
-
-1 L’office de l’urbanisme(11) prend toutes les décisions nécessaires à l'exécution de l'OPB (12) lorsqu'il s'agit de nuisances sonores et de vibrations produites par des chantiers.
+1 L’office des autorisations de construire prend toutes les décisions nécessaires à l'exécution de l'OPB lorsqu'il s'agit de nuisances sonores et de vibrations produites par des
+chantiers.(18)
 2 Le service spécialisé (12) est l'autorité compétente pour l'exécution de l'OPB (12) lorsqu'il s'agit de nuisances sonores et de vibrations produites par d'autres machines mobiles. Il
 octroie notamment les dérogations exceptionnelles en matière d'utilisation des souffleuses à feuilles selon le règlement concernant la tranquillité publique(11), du 8 août 1956.
 3 Le service cantonal des véhicules ainsi que la gendarmerie prennent les mesures découlant de la limitation du bruit excessif des véhicules à moteur qui a une origine technique ou qui
@@ -278,9 +280,11 @@ vigueur
 
 16.04.2014
 15.05.2014
+29.10.2014
 
 23.04.2014
 15.05.2014
+05.11.2014
 
 Modifications :
 1. n. : 7/3g, (d. : 9/2 >> 9/3) 9/2; n.t. : 4/1g
@@ -311,3 +315,5 @@ n.t. : 4/2h, 7/2a, 15, 15A, 18/2;
 a. : 4/4 (d. : 4/5-6 >> 4/4-5), 20/3
 16. n.t. : 16/3
 17. n.t. : rectification selon 7C/1, B 2 05 (6/3b, 6/3e, 14/1, 17/1, 21/2)
+18. n. : (d. : 6/3d-h >> 6/3e-i) 6/3d;
+n.t. : 7/3b, 10/1, 12/1, 13, 16/1
