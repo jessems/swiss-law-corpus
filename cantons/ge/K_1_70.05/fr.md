@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.05"
 title: "Règlement d’application de l’ordonnance fédérale relative à l’étude de l’impact sur l’environnement"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/177612/fr"
+version: "2014-11-05"
+source: "https://www.lexfind.ch/tolv/177613/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31618"
 format: "pdf"
 ---
@@ -212,60 +212,67 @@ l'aide de la Confédération (art. 12 LF, du 22 mars
 1985, concernant l'utilisation du produit des droits
 d'entrée sur les carburants)
 
-Procédure en une étape (sans plan localisé de quartier préalable) : autorisation de construire DALE(10), direction des
+Procédure en une étape (sans plan localisé de quartier préalable) : autorisation de construire DALE(10), office des
 (art. 7, al. 2, ou 8, al. 1, loi sur les routes) ou;
-autorisations de construire
-(une seule étape) ou;
-Procédure en deux étapes : soit plan localisé de quartier (art. 3, loi générale sur les zones de
+autorisations de
+(11) (une seule
+Procédure en deux étapes : soit plan localisé de quartier (art. 3, loi générale sur les zones de construire
+étape) ou;
 développement, art. 3, loi sur l'extension des voies de communications et l'aménagement
 des quartiers ou localités) puis autorisation de construire, soit autorisations préalable puis
-Conseil d'Etat (1re étape),
 définitive de construire (art. 5 et 3 LCI)
-puis DALE(10), direction des
-autorisations de construire
-(2e étape) ou;
+Conseil d'Etat (1re étape),
+puis DALE(10), office des
+autorisations de
+construire(11) (2 e étape) ou;
 
-DALE(10), direction des
-autorisations de construire
-(1re et 2 e étapes)
+DALE(10), office des
+autorisations de
+construire(11) (1 re et 2 e
+étapes)
 11.3 Autres routes à grand débit et autres routes
 principales (RGD et RP)
 
-Procédure en une étape (sans plan localisé de quartier préalable) : autorisation de construire DALE(10), direction des
+Procédure en une étape (sans plan localisé de quartier préalable) : autorisation de construire DALE(10), office des
 (art. 7, al. 2, ou 8, al. 1, loi sur les routes) ou;
-autorisations de construire
-(une seule étape) ou;
-Procédure en deux étapes : soit plan localisé de quartier (art. 3, loi générale sur les zones de
+autorisations de
+(11) (une seule
+Procédure en deux étapes : soit plan localisé de quartier (art. 3, loi générale sur les zones de construire
+étape) ou;
 développement, art. 3, loi sur l'extension des voies de communications et l'aménagement
 des quartiers ou localités) puis autorisation de construire, soit autorisations préalable puis
-Conseil d'Etat (1re étape),
 définitive de construire (art. 5 et 3 LCI)
-puis DALE(10), direction des
-autorisations de construire
-(2e étape) ou;
+Conseil d'Etat (1re étape),
+puis DALE(10), office des
+autorisations de
+construire(11) (2 e étape) ou;
 
-DALE(10), direction des
-autorisations de construire
-(1re et 2 e étapes)
+DALE(10), office des
+autorisations de
+construire(11) (1 re et 2 e
+étapes)
 11.4 Parcs de stationnement (terrain ou bâtiment) pour
 plus de 500 voitures
 
-Procédure en une étape (sans plan localisé de quartier préalable) : autorisation de construire DALE(10), direction des
+Procédure en une étape (sans plan localisé de quartier préalable) : autorisation de construire DALE(10), office des
 ou;
-autorisations de construire
-(une seule étape) ou;
-Procédure en deux étapes : soit plan localisé de quartier (art. 3, loi générale sur les zones de
+autorisations de
+(11) (une seule
+Procédure en deux étapes : soit plan localisé de quartier (art. 3, loi générale sur les zones de construire
+étape) ou;
 développement, art. 3, loi sur l'extension des voies de communications et l'aménagement
 des quartiers ou localités) puis autorisation de construire, soit autorisations préalable puis
-Conseil d'Etat (1re étape),
 définitive de construire (art. 5 et 3 LCI)
-puis DALE(10), direction des
-autorisations de construire
-(2e étape) ou;
 
-DALE(10), direction des
-autorisations de construire
-(1re et 2 e étapes)
+Conseil d'Etat (1re étape),
+puis DALE(10), office des
+autorisations de
+construire(11) (2 e étape) ou;
+
+DALE(10), office des
+autorisations de
+construire(11) (1 re et 2 e
+étapes)
 12
 
 Trafic ferroviaire
@@ -314,8 +321,8 @@ Fédérale
 
 Contact avec l'autorité fédérale :
 DALE(10),
-direction des autorisations de
-construire
+office des autorisations de
+construire(11)
 
 13.2 Ports industriels avec installations fixes de chargement et de déchargement
 
@@ -323,16 +330,15 @@ Procédure en une étape : autorisation de construire ou;
 Procédure en deux étapes : autorisations préalable puis
 définitive de construire (art. 5 et 3 LCI)
 
-DALE(10), direction des
-autorisations de construire
+DALE(10), office des
+autorisations de construire(11)
 
 13.3 Port de plaisance avec plus de 100 places d'amarrage dans les lacs ou plus de Procédure en une étape : autorisation de construire ou;
 50 places d'amarrage dans les cours d'eau
 Procédure en deux étapes : autorisations préalable puis
 définitive de construire (art. 5 et 3 LCI)
 
-DALE(10), direction des
-autorisations de construire
+DALE(10), office des
 
 13.4 Voies navigables
 
@@ -341,8 +347,10 @@ DALE(10),
 
 Fédérale
 
-direction des autorisations de
-construire
+autorisations de construire(11)
+
+office des autorisations de
+construire(11)
 14
 
 Navigation aérienne
@@ -357,64 +365,63 @@ Procédure(s) décisive(s) Autorité(s) compétente(s)
 Fédérale
 
 Contact avec l'autorité fédérale : DALE (10),
-direction des autorisations de construire
+office des autorisations de construire (11)
 
 14.2 Champs d'aviation (héliports exceptés) avec plus de 15 000 mouvements par an Fédérale
 
 Contact avec l'autorité fédérale : DALE (10),
-direction des autorisations de construire
+office des autorisations de construire (11)
 
 14.3 Héliports avec plus de 1 000 mouvements par an
 
 Contact avec l'autorité fédérale : DALE (10),
-direction des autorisations de construire
+office des autorisations de construire (11)
+
+Fédérale
 
 2 ÉNERGIE
 21
 
 Production d'énergie
 
-Fédérale
-
 N°
 
 Type d'installation
-
-21.1 Equipements destinés à l'utilisation d'énergie nucléaire, à la
-production, à l'emploi, au traitement et au stockage de matières
-nucléaires
 
 Procédure(s) décisive(s)
 
 Autorité(s)
 compétente(s)
 
+21.1 Equipements destinés à l'utilisation d'énergie nucléaire, à la
 Fédérale
+production, à l'emploi, au traitement et au stockage de matières
+nucléaires
 
 Contact avec l'autorité
-fédérale : Conseil
-d'Etat
+fédérale : Conseil d'Etat
 
 21.2 * Installations destinées à la production d'énergie d'une
-Autorisation de construire
 puissance thermique ou pyrolytique
 – supérieure à 100 MWth pour les énergies fossiles
 – supérieure à 20 MWth pour les énergies renouvelables
-– supérieure à 20 MWth pour les énergies combinées (fossiles et
-renouvelables)
+– supérieure à 20 MWth pour les énergies combinées (fossiles
+et renouvelables)
 
-DALE(10), direction
-des autorisations de
-construire
+Autorisation de construire
+
+DALE(10), office des
+autorisations de
+construire(11)
 
 21.2a Installations de fermentation d'une capacité de traitement
 supérieure à 5000 t de substrat (substance fraîche) par an
 
 Autorisation de construire
 
-DALE(10), direction
-des autorisations de
-construire
+DALE(10), office des
+autorisations de
+construire(11)
 
 21.3 * Centrales à accumulation et centrales au fil de l'eau ainsi que
 centrales à pompage-turbinage d'une puissance installée
@@ -424,17 +431,18 @@ Pour les installations touchant les eaux internationales, procédure en une éta
 fédérale.
 
 Contact avec l'autorité
-fédérale : Conseil
-d'Etat
+fédérale : Conseil d'Etat
 
 Pour les installations touchant les eaux nationales, procédure en deux étapes :
 concession (art. 28 et ss, loi sur les eaux, art. 16, loi sur le domaine public), puis
 autorisation de construire
+
 Grand Conseil (1 re
 étape), puis DALE(10),
-direction des
-autorisations de
-construire (2e étape)
+office des autorisations
+de construire (11)
+(2e étape)
+
 21.4 Installation géothermique (y compris celles qui exploitent la
 chaleur des eaux souterraines) d'une puissance supérieure à 5
 MWth
@@ -447,9 +455,9 @@ Conseil d'Etat
 
 Autorisation de construire
 
-DALE(10), direction
-des autorisations de
-construire
+DALE(10), office des
+autorisations de
+construire(11)
 
 21.7 Installations destinées à l'extraction du pétrole, du gaz naturel ou Concession (art. 3, loi sur les mines)
 du charbon
@@ -459,16 +467,16 @@ Conseil d'Etat
 21.8 Installations d'exploitation de l'énergie éolienne d'une puissance Autorisation de construire
 installée supérieure à 5 MW
 
-DALE(10), direction
-des autorisations de
-construire
+DALE(10), office des
+autorisations de
+construire(11)
 
 21.9 Installations photovoltaïques d'une puissance installée
 supérieure à 5 MW, qui ne sont pas fixées sur des bâtiments
 
-DALE(10), direction
-des autorisations de
-construire
+DALE(10), office des
+autorisations de
+construire(11)
 
 22
 
@@ -492,8 +500,8 @@ Fédérale
 
 Contact avec l'autorité
 fédérale : DALE(10),
-direction des autorisations de
-construire
+office des autorisations de
+construire(11)
 
 22.2 Lignes aériennes à haute tension et câbles à haute tension enterrés, dimensionnés pour 220 kV ou plus
 
@@ -501,16 +509,13 @@ Fédérale
 
 Contact avec l'autorité
 fédérale : DALE(10),
-direction des autorisations de
-construire
+office des autorisations de
+construire(11)
 
-22.3 Réservoirs destinés au stockage de gaz, de combustibles ou de carburants, d'une capacité supérieure, en conditions normales,
+22.3 Réservoirs destinés au stockage de gaz, de combustibles ou de carburants, d'une capacité supérieure, en conditions normales, Autorisation de DALE(10), office des
+construire
 à 50 000 m3 de gaz ou 5 000 m 3
-
-Autorisation de DALE(10), direction des
-construire
-autorisations de construire
-
+autorisations de construire(11)
 de liquide
 3 CONSTRUCTIONS HYDRAULIQUES
 30
@@ -521,18 +526,16 @@ N°
 
 Type d'installation
 
-30.1 Ouvrages de régularisation du niveau ou de l'écoulement des eaux
-de lacs naturels d'une superficie moyenne supérieure à 3 km 2 , et
-prescriptions relatives au fonctionnement
-
 Procédure(s) décisive(s)
 
 Autorité(s)
 compétente(s)
 
-Concession (art. 13, acte intercantonal concernant la correction et la régularisation de
+30.1 Ouvrages de régularisation du niveau ou de l'écoulement des eaux Concession (art. 13, acte intercantonal concernant la correction et la régularisation de
 l'écoulement des eaux du lac Léman entre les cantons de Genève, de Vaud et du Valais,
+de lacs naturels d'une superficie moyenne supérieure à 3 km 2 , et
 art. 4, règlement sur la manœuvre de l'ouvrage de régularisation du niveau du lac Léman
+prescriptions relatives au fonctionnement
 à Genève)
 
 Conseil d'Etat
@@ -542,10 +545,10 @@ Approbation (art. 7 et 19, loi sur les eaux)
 corrections, construction d'installations de rétention des matériaux
 charriés ou des crues, lorsque le devis excède 10 millions de francs
 
-DALE(10),
-direction des
-autorisations de
-construire
+DALE(10), office
+des autorisations
+de
+construire(11)
 
 30.3 Déchargements de plus de 10 000 m 3 de matériaux dans des lacs
 
@@ -584,9 +587,9 @@ radioactifs
 
 Fédérale
 
-Contact avec
-l'autorité fédérale :
-Conseil d'Etat
+Contact avec l'autorité
+fédérale : Conseil
+d'Etat
 
 40.2 Installations nucléaires pour l'entreposage d'éléments
 combustibles usés ainsi que pour le conditionnement ou
@@ -594,9 +597,9 @@ l'entreposage de déchets radioactifs
 
 Fédérale
 
-Contact avec
-l'autorité fédérale :
-Conseil d'Etat
+Contact avec l'autorité
+fédérale : Conseil
+d'Etat
 
 40.4 Décharges contrôlées pour matériaux inertes d'un volume de
 plus de 500 000 m3
@@ -655,9 +658,9 @@ supérieure à 20 000 équivalents-habitants
 
 Autorisation de construire
 
-DALE(10), direction
-des autorisations de
-construire
+DALE(10), office des
+autorisations de
+construire(11)
 
 5 CONSTRUCTIONS ET INSTALLATIONS MILITAIRES
 50
@@ -679,8 +682,8 @@ Fédérale
 
 Contact avec l'autorité fédérale :
 DALE(10),
-direction des autorisations de
-construire
+office des autorisations de
+construire(11)
 
 50.2 Centres logistiques
 
@@ -688,8 +691,8 @@ Fédérale
 
 Contact avec l'autorité fédérale :
 DALE(10),
-direction des autorisations de
-construire
+office des autorisations de
+construire(11)
 
 50.3 Aérodromes militaires
 
@@ -697,8 +700,8 @@ Fédérale
 
 Contact avec l'autorité fédérale :
 DALE(10),
-direction des autorisations de
-construire
+office des autorisations de
+construire(11)
 
 50.4 Installations appartenant à l'armée et qui sont assimilables à l'un des types d'installation mentionnés dans la
 présente annexe
@@ -707,8 +710,8 @@ Fédérale
 
 Contact avec l'autorité fédérale :
 DALE(10),
-direction des autorisations de
-construire
+office des autorisations de
+construire(11)
 
 6 SPORT, TOURISME ET LOISIRS
 60
@@ -739,8 +742,8 @@ différents domaines de sports d'hiver
 
 —
 
-60.3 Modifications de terrain supérieures à —
-5 000 m2 pour des installations de
+60.3 Modifications de terrain supérieures —
+à 5 000 m2 pour des installations de
 
 —
 
@@ -760,18 +763,18 @@ ou localités) puis autorisation de construire, soit autorisations préalable pu
 
 —
 
-DALE(10), direction des
-autorisations de construire (une
-seule étape) ou;
+DALE(10), office des
+autorisations de construire(11)
+(une seule étape) ou;
 
 Conseil d'Etat (1re étape), puis
-DALE(10), direction des
-autorisations de construire
+DALE(10), office des
+autorisations de construire(11)
 (2e étape) ou;
 
-DALE(10), direction des
-autorisations de construire (1 re
-et 2 e étapes)
+DALE(10), office des
+autorisations de construire(11)
+(1re et 2 e étapes)
 
 60.6 Parcs d'attractions d'une superficie
 supérieure à 75 000 m2 ou d'une
@@ -784,24 +787,23 @@ développement, art. 3, loi sur l'extension des voies de communications et l'am�
 ou localités) puis autorisation de construire, soit autorisations préalable puis définitive de construire (art.
 5 et 3 LCI)
 
-DALE(10), direction des
-autorisations de construire (une
-seule étape) ou;
+DALE(10), office des
+autorisations de construire(11)
+(une seule étape) ou;
 
 Conseil d'Etat (1re étape), puis
-DALE(10), direction des
-autorisations de construire
+DALE(10), office des
+autorisations de construire(11)
 (2e étape) ou;
 
-DALE(10), direction des
-autorisations de construire (1 re
-et 2 e étapes)
+DALE(10), office des
+autorisations de construire(11)
+(1re et 2 e étapes)
 60.7 Terrain de golf de neuf trous et plus
 
 Autorisation de construire
 
-DALE(10), direction des
-autorisations de construire
+DALE(10), office des
 
 60.8 Pistes pour véhicules motorisés
 destinées à des manifestations
@@ -809,23 +811,25 @@ sportives
 
 Procédure en une étape (sans plan localisé de quartier préalable) : autorisation de construire ou;
 
-DALE(10), direction des
-autorisations de construire (une
-seule étape) ou;
+autorisations de construire(11)
 
 Procédure en deux étapes : soit plan localisé de quartier (art. 3, loi générale sur les zones de
 développement, art. 3, loi sur l'extension des voies de communications et l'aménagement des quartiers
 ou localités) puis autorisation de construire, soit autorisations préalable puis définitive de construire (art.
 5 et 3 LCI)
 
+DALE(10), office des
+autorisations de construire(11)
+(une seule étape) ou;
+
 Conseil d'Etat (1re étape), puis
-DALE(10), direction des
-autorisations de construire
+DALE(10), office des
+autorisations de construire(11)
 (2e étape) ou;
 
-DALE(10), direction des
-autorisations de construire (1 re
-et 2 e étapes)
+DALE(10), office des
+autorisations de construire(11)
+(1re et 2 e étapes)
 7 INDUSTRIE
 70
 
@@ -842,130 +846,160 @@ décisive(s)
 
 * Usines d'aluminium
 
-Autorisation de DALE(10), direction des
+Autorisation de DALE(10), office des
 construire
-autorisations de construire
+autorisations de
 
 70.2
 
 Aciéries
 
-Autorisation de DALE(10), direction des
+Autorisation de DALE(10), office des
 construire
-autorisations de construire
+autorisations de
 
 70.3
 
 Usines de métaux non ferreux
 
-Autorisation de DALE(10), direction des
+Autorisation de DALE(10), office des
 construire
-autorisations de construire
+autorisations de
 
 70.4
 
 Installations destinées au prétraitement et à la fonte de ferraille et de vieux métaux
 
-Autorisation de DALE(10), direction des
+Autorisation de DALE(10), office des
 construire
-autorisations de construire
+autorisations de
 
 70.5
 
 Installations d'une surface d'exploitation supérieure à 5 000 m 2 ou d'une capacité de production supérieure à 1 000 t par an
 pour la synthèse de produits chimiques
 
-Autorisation de DALE(10), direction des
+Autorisation de DALE(10), office des
 construire
-autorisations de construire
+autorisations de
 
 70.5a
 
 Installations d'une capacité de production supérieure à 100 t par an pour la synthèse de substances actives de produits
 phytosanitaires, de biocides et de médicaments
 
-Autorisation de DALE(10), direction des
+Autorisation de DALE(10), office des
 construire
-autorisations de construire
+autorisations de
 
 70.6
 
 Installations d'une surface d'exploitation supérieure à 5 000 m 2 ou d'une capacité de production supérieure à 10 000 t par an
+
+Autorisation de DALE(10), office des
+construire
+autorisations de
+
+construire(11)
+
+construire(11)
+
+construire(11)
+
+construire(11)
+
+construire(11)
+
+construire(11)
 pour la transformation de produits chimiques selon les types d'installations n° 70.5 et 70.5a
 
-Autorisation de DALE(10), direction des
-construire
-autorisations de construire
-
+construire(11)
 70.7
 
 Entrepôts destinés au stockage des produits chimiques, d'une capacité utile supérieure à 1 000 t
 
-Autorisation de DALE(10), direction des
+Autorisation de DALE(10), office des
 construire
-autorisations de construire
+autorisations de
 
 70.8
 
 Fabriques d'explosifs et fabriques de munitions
 
-Autorisation de DALE(10), direction des
+Autorisation de DALE(10), office des
 construire
-autorisations de construire
+autorisations de
 
 70.9
 
 Abattoirs et boucheries en gros d'une capacité de production supérieure à 5 000 t par an
 
-Autorisation de DALE(10), direction des
+Autorisation de DALE(10), office des
 construire
-autorisations de construire
+autorisations de
 
 70.10
 
 Cimenteries
 
-Autorisation de DALE(10), direction des
+Autorisation de DALE(10), office des
 construire
-autorisations de construire
+autorisations de
 
+construire(11)
+
+construire(11)
+
+construire(11)
+
+construire(11)
 70.10a Unités de fabrication de revêtement d'une capacité de production supérieure à 20 000 t par an
 
-Autorisation de DALE(10), direction des
+Autorisation de DALE(10), office des
 construire
-autorisations de construire
+autorisations de
 
 70.11
 
 Verreries d'une capacité de production supérieure à 30 000 t par an
 
-Autorisation de DALE(10), direction des
+Autorisation de DALE(10), office des
 construire
-autorisations de construire
+autorisations de
 
 70.12
 
 Fabriques de cellulose d'une capacité de production supérieure à 50 000 t par an
 
-Autorisation de DALE(10), direction des
+Autorisation de DALE(10), office des
 construire
-autorisations de construire
+autorisations de
 
 70.13
 
 Installations destinées à l'extraction et à la transformation de l'amiante et de matériaux contenant de l'amiante
 
-Autorisation de DALE(10), direction des
+Autorisation de DALE(10), office des
 construire
-autorisations de construire
+autorisations de
 
 70.14
 
 Usines fabriquant des panneaux d'aggloméré
 
-Autorisation de DALE(10), direction des
+Autorisation de DALE(10), office des
 construire
-autorisations de construire
+autorisations de
+
+construire(11)
+
+construire(11)
+
+construir(11)e
+
+construire(11)
+
+construire(11)
 
 8 AUTRES INSTALLATIONS
 80
@@ -978,8 +1012,7 @@ Type d'installation
 
 Procédure(s) décisive(s)
 
-Autorité(s)
-compétente(s)
+Autorité(s) compétente(s)
 
 80.1 Améliorations foncières générales :
 a) améliorations foncières générales de plus de 400 ha
@@ -1022,30 +1055,35 @@ coefficient de conversion en UGB des animaux consommant
 des fourrages grossiers est de 0,5 (ordonnance fédérale du
 7 décembre 1998 sur la terminologie agricole)
 
-DALE(10), direction des
-autorisations de construire
+DALE(10), office des
+autorisations de
+construire(11)
 
 80.5 Centres commerciaux et magasins spécialisés d'une surface Procédure en une étape (sans plan localisé de quartier préalable) : autorisation de
 construire ou;
 de vente supérieure à 7 500 m2
 
-DALE(10), direction des
-autorisations de construire
-(une seule étape) ou;
+DALE(10), office des
+autorisations de
+construire(11) (une seule
 
 Procédure en deux étapes : soit plan localisé de quartier (art. 3, loi générale sur les
 zones de développement, art. 3, loi sur l'extension des voies de communications et
 l'aménagement des quartiers ou localités) puis autorisation de construire, soit
 autorisations préalable puis définitive de construire (art. 5 et 3 LCI)
 
-Conseil d'Etat (1re étape),
-puis DALE(10), direction
-des autorisations de
-construire (2e étape) ou;
+étape) ou;
 
-DALE(10), direction des
-autorisations de construire
-(1re et 2 e étapes)
+Conseil d'Etat (1re étape),
+puis DALE(10), office des
+autorisations de
+construire(11) (2 e étape)
+ou;
+
+DALE(10), office des
+autorisations de
+construire(11) (1 re et 2 e
+étapes)
 80.6 Places de transbordement des marchandises et centres de
 distribution, disposant d'une surface de stockage des
 marchandises supérieure à 20 000 m 2 ou d'un volume de
@@ -1058,18 +1096,21 @@ zones de développement, art. 3, loi sur l'extension des voies de communications
 l'aménagement des quartiers ou localités) puis autorisation de construire, soit
 autorisations préalable puis définitive de construire (art. 5 et 3 LCI)
 
-DALE(10), direction des
-autorisations de construire
-(une seule étape) ou;
+DALE(10), office des
+autorisations de
+construire(11) (une seule
+étape) ou;
 
 Conseil d'Etat (1re étape),
-puis DALE(10), direction
-des autorisations de
-construire (2e étape) ou;
+puis DALE(10), office des
+autorisations de
+construire(11) (2 e étape)
+ou;
 
-DALE(10), direction des
-autorisations de construire
-(1re et 2 e étapes)
+DALE(10), office des
+autorisations de
+construire(11) (1 re et 2 e
+étapes)
 80.7 Installations fixes de radiocommunications (uniquement les
 équipements de transmission) d'une puissance de 500 kW
 ou plus
@@ -1082,55 +1123,26 @@ organismes génétiquement modifiés ou pathogènes des
 classes 3 ou 4 au sens de l'ordonnance fédérale du 25 août
 1999 sur l'utilisation confinée doit être réalisée
 
-DALE(10), direction des
-autorisations de construire
-DALE, direction des
+DALE(10), office des
 autorisations de
-construire(9)
+construire(11)
+DALE, office des
+autorisations de
+construire(11)
 
 RSG
 
 Intitulé
 
+Date
+Entrée en
+d'adoption vigueur
+
 K 1 70.05
 
 R d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement
 
-Date d'adoption
-
-Entrée en vigueur
-
-11.04.2001
-
-21.04.2001
-
-02.03.2001
-11.04.2001
-13.12.2004
-30.05.2006
-16.01.2008
-11.11.2008
-18.05.2010
-07.12.2010
-25.05.2011
-
-—
-01.01.2002
-21.12.2004
-30.05.2006
-01.01.2008
-11.11.2008
-18.05.2010
-16.12.2010
-15.10.2011
-
-03.09.2012
-04.12.2013
-15.05.2014
-
-03.09.2012
-01.06.2014
-15.05.2014
+11.04.2001 21.04.2001
 
 Modifications et commentaires :
 a. approbation par le Conseil fédéral
@@ -1146,3 +1158,20 @@ n.t. : cons., 1/e, 2, 3, 4/3, 5/2, 11/3, 12/4, 13, 14/3 phr. 1, 15/2, chap. IV, 
 8. n.t. : rectification selon 7C/1, B 2 05 (annexe)
 9. n.t. : 9/1, annexe : chiffre 80.8
 10. n.t. : rectification selon 7C/1, B 2 05 (annexe)
+11. n.t. : Remplacement de « direction des autorisations de construire » par « office des autorisations de construire » : annexe : chiffres 11.2, 11.3, 11.4, 13.1, 13.2, 13.3,
+13.4, 14.1, 14.2, 14.3, 21.2, 21.2a, 21.3, 21.6, 21.8, 21.9, 22.1, 22.2, 22.3, 30.2, 40.9, 50.1, 50.2, 50.3, 50.4, 60.5, 60.6, 60.7, 60.8, 70.1, 70.2, 70.3, 70.4, 70.5, 70.5a, 70.6,
+70.7, 70.8, 70.9, 70.10, 70.10a, 70.11, 70.12, 70.13, 70.14, 80.4, 80.5, 80.6, 80.7, 80.8
+
+02.03.2001 —
+11.04.2001 01.01.2002
+13.12.2004 21.12.2004
+30.05.2006 30.05.2006
+16.01.2008 01.01.2008
+11.11.2008 11.11.2008
+18.05.2010 18.05.2010
+07.12.2010 16.12.2010
+25.05.2011 15.10.2011
+03.09.2012 03.09.2012
+04.12.2013 01.06.2014
+15.05.2014 15.05.2014
+29.10.2014 05.11.2014
