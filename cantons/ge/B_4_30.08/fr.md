@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 30.08"
 title: "Règlement concernant la protection de la santé et la sécurité du travail au sein de l’administration cantonale"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/174308/fr"
+version: "2014-11-05"
+source: "https://www.lexfind.ch/tolv/174309/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31319"
 format: "pdf"
 ---
@@ -71,8 +71,8 @@ l’étendue de la contribution qui leur est demandée, ainsi que leurs tâches 
 des données statistiques relatives aux accidents et maladies professionnels, ainsi que des connaissances nécessaires pour garantir la santé et la sécurité au travail.
 4 Ils conseillent et informent les chefs de départements, les chefs de services, le personnel, les élèves et étudiants, sur tous les aspects relatifs à l’hygiène, à la santé et à la sécurité
 au travail.
-5 Ils consultent la direction des autorisations de construire (6) du département de l’aménagement, du logement et de l’énergie (6) ou le service de santé de l'enfance et de la jeunesse (5)
-pour les questions relevant de leurs compétences respectives.
+5 Ils consultent l'office des autorisations de construire du département de l’aménagement, du logement et de l’énergie ou le service de santé de l'enfance et de la jeunesse pour les
+questions relevant de leurs compétences respectives.(7)
 6 Les services spécialisés collaborent étroitement entre eux.
 Art. 8 Tâches et statut des spécialistes
 1 Les spécialistes conseillent l’employeur et l’aident dans les tâches définies à l’article 5. En particulier, ils procèdent aux évaluations ou analyses de risques nécessaires et proposent
@@ -145,6 +145,7 @@ Entrée en vigueur
 03.09.2012
 24.04.2013
 15.05.2014
+29.10.2014
 
 28.02.2006
 11.11.2008
@@ -152,6 +153,7 @@ Entrée en vigueur
 03.09.2012
 01.05.2013
 15.05.2014
+05.11.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (7/5)
@@ -160,3 +162,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (7/5)
 5. n.t. : Remplacement de « service de santé de la jeunesse » par « service de santé de l'enfance et de la jeunesse » : 7/5
 6. n.t. : rectification selon 7C/1, B 2 05 (7/5)
+7. n.t. : 7/5
