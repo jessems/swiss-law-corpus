@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/169794/fr"
+version: "2014-11-05"
+source: "https://www.lexfind.ch/tolv/169795/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -251,8 +251,7 @@ b) l'office de l'urbanisme, qui comprend :
 1° la direction de la planification directrice cantonale et régionale,
 2° la direction du développement urbain – région rive droite,
 3° la direction du développement urbain – région rive gauche,
-4° la direction du développement urbain – région PAV et interfaces CEVA,
-5° la direction des autorisations de construire;
+4° la direction du développement urbain – région PAV et interfaces CEVA;
 c) l'office cantonal du logement et de la planification foncière, qui comprend :
 1° la direction immobilière,
 2° le service locataires,
@@ -268,7 +267,13 @@ e) l'office du patrimoine et des sites,
 – le fonds cantonal des monuments, de la nature et des sites;
 f) l'office du registre foncier et de la mensuration officielle, qui comprend :
 1° le registre foncier,
-2° la direction de la mensuration officielle.
+2° la direction de la mensuration officielle;
+g) l'office des autorisations de construire, qui comprend :
+1° le service des requêtes et du support,
+2° les services des autorisations de construire par procédure ordinaire,
+3° le service des autorisations de construire par procédure accélérée,
+4° le service de la police du feu,
+5° le service de l'inspection des chantiers. (8)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) les fondations immobilières;
 b) les Services industriels de Genève (SIG);
@@ -306,13 +311,13 @@ e) la direction générale de l’environnement, qui comprend :
 f) la direction générale de l’eau, qui comprend :
 1° le service de la planification de l’eau,
 2° le service de l’écologie de l’eau,
+
 3° le service de la renaturation des cours d’eau;
 g) la direction générale de la nature et du paysage, qui comprend :
 1° la direction de la biodiversité,
 2° la direction des espaces naturels,
 3° la direction du paysage;
 h) la direction générale de l’agriculture, qui comprend :
-
 1° le service de l’espace rural,
 2° le service de la production et du développement agricoles,
 3° le service des contributions et des structures.
@@ -420,6 +425,10 @@ Entrée en vigueur
 18.06.2014
 02.07.2014
 
+29.10.2014
+
+05.11.2014
+
 Modifications :
 1. n.t. : 7/1e 1°;
 a. : 7/1e 5° (d. : 7/1e 6° >> 7/1e 5°)
@@ -432,3 +441,4 @@ a. : 7/1e 5° (d. : 7/1e 6° >> 7/1e 5°)
 7. n. : (d. : 4/1b-j >> 4/1d-l) 4/1b, 4/1c;
 n.t. : 4/1k;
 a. : 4/1a 2°, 4/1a 9°, 4/1a 10° (d. : 4/1a 3°‑8° >> 4/1a 2°-7°)
+8. n. : 6/1g; a. : 6/1b 5°
