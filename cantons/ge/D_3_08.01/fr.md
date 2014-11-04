@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.01"
 title: "Règlement d'application de la loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/179652/fr"
+version: "2014-11-05"
+source: "https://www.lexfind.ch/tolv/179653/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31843"
 format: "pdf"
 ---
@@ -669,15 +669,19 @@ le marché immobilier entre le 1er janvier de l’année précédant l’année 
 notamment lorsque le nombre de transactions constatées durant la période est très faible ou que certaines d'entre elles présentent un caractère exceptionnel.(4)
 2 Demeure réservée la catégorie des immeubles HBM, HLM, HCM et HM, soumis au régime institué par la loi générale sur le logement et la protection des locataires, du 4 décembre
 1977, pour lesquels le taux de capitalisation est fondé sur le taux de rendement moyen admis, durant l’année fiscale, par l’office cantonal du logement et de la planification foncière. (6)
-Année fiscale 2013
+Année fiscale 2014
 
-3 Pour l'année fiscale 2013, les taux de capitalisation des immeubles locatifs sont les suivants :
-a) 5,07% pour les immeubles de logements dont l'âge est inférieur à 20 ans au 31 décembre ou à la fin de l'assujettissement;
-b) 5,47% pour les immeubles de logements dont l'âge est égal ou supérieur à 20 ans au 31 décembre ou à la fin de l'assujettissement;
-c) 6,50% pour les immeubles HBM, HLM, HCM et HM;
-d) 3,19% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 1;
-e) 4,37% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 2;
-f) 5,19% pour les immeubles commerciaux et autres immeubles locatifs situés dans les autres zones. (5)
+3 Pour l'année fiscale 2014, les taux de capitalisation des immeubles locatifs sont les suivants :
+a) 5,17% pour les immeubles de logements;
+b) 6,50% pour les immeubles HBM, HLM, HCM et HM;
+c) 3,30% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 1;
+d) 4,10% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 2;
+e) 5,26% pour les immeubles commerciaux et autres immeubles locatifs situés dans les autres zones. (7)
+Commission d'experts
+
+4 La commission d'experts visée à l'article 50, lettre a, LIPP est composée de 8 membres désignés par le Conseil d'Etat. Elle comprend :
+a) 4 représentants de l'administration fiscale;
+b) 4 personnes spécialement qualifiées en matière de propriétés immobilières et désignées par le département des finances. (7)
 
 Chapitre IV Dispositions finales et transitoires
 Art. 26 Clause abrogatoire
@@ -713,6 +717,7 @@ Entrée en vigueur
 31.10.2012
 30.10.2013
 25.06.2014
+29.10.2014
 
 11.11.2010
 11.11.2010
@@ -720,6 +725,7 @@ Entrée en vigueur
 07.11.2012
 06.11.2013
 02.07.2014
+05.11.2014
 
 Modifications :
 1. n.t. : 20/2
@@ -728,3 +734,4 @@ Modifications :
 4. n. : 25/1 phr. 2; n.t. : 25/3
 5. n.t. : 25/3
 6. n.t. : 25/2
+7. n. : 25/4; n.t. : 25/3
