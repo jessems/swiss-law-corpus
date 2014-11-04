@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 55.03"
 title: "Règlement sur les commissions d’urbanisme et d’architecture"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/169926/fr"
+version: "2014-11-05"
+source: "https://www.lexfind.ch/tolv/169927/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30892"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ Art. 6 Fonctionnement
 2 Elle élit, parmi ses membres, un vice-président qui remplace le président en son absence.
 3 La commission peut constituer des sous-commissions dont la composition, les attributions et le mode de fonctionnement sont fixés en accord avec le département (5).
 4 Le président, après un examen préliminaire des dossiers présentés par le département, les transmet aux sous-commissions respectives ou les soumet à la commission plénière. (6)
-5 L’office de l’urbanisme(10) assume le secrétariat de la commission. (4)
+5 L’office des autorisations de construire assume le secrétariat de la commission. (12)
 
 Chapitre III Dispositions communes
 Art. 7 (8)
@@ -114,6 +114,7 @@ Entrée en vigueur
 18.05.2010
 03.09.2012
 15.05.2014
+29.10.2014
 
 30.05.2006
 18.10.2007
@@ -122,6 +123,7 @@ Entrée en vigueur
 18.05.2010
 03.09.2012
 15.05.2014
+05.11.2014
 
 Modifications :
 1. n.t. : 4/1
@@ -138,3 +140,4 @@ a. : 2/3 (d. : 2/4 >> 2/3),
 9. n.t. : rectification selon 7C/1, B 2 05 (1, 3/4c)
 10. n.t. : rectification selon 7C/1, B 2 05 (1, 3/5, 6/5)
 11. n.t. : rectification selon 7C/1, B 2 05 (1)
+12. n.t. : 6/5
