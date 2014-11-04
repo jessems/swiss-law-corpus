@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.06"
 title: "Règlement d’application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour l’environnement"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/175028/fr"
+version: "2014-11-05"
+source: "https://www.lexfind.ch/tolv/175029/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31378"
 format: "pdf"
 ---
@@ -155,7 +155,7 @@ m) de fournir périodiquement à l’Office fédéral de l’environnement, des 
 
 Section 4 Autres constructions et installations
 Art. 14 Compétence
-1 L’office de l’urbanisme(11) est compétent pour l’application de l’article 10, alinéa 1, LPE, dans les cas non prévus aux articles 7 à 13 du présent règlement.
+1 L’office des autorisations de construire est compétent pour l’application de l’article 10, alinéa 1, LPE, dans les cas non prévus aux articles 7 à 13 du présent règlement. (15)
 2 Demeurent réservées les compétences de la police genevoise.
 
 Chapitre IV Protection contre les organismes dangereux pour l’environnement
@@ -314,8 +314,10 @@ vigueur
 01.06.2014
 
 15.05.2014
+29.10.2014
 
 15.05.2014
+05.11.2014
 
 Modifications :
 1. n.t. : 11/1a
@@ -336,3 +338,4 @@ a. : 4/1g (d. : 4/1h >> 4/1g),
 13. n. : (d. : 6°-8°cons. >> 7°-9°cons.) 6°cons., 8/n, ( d. : chap. V-VI >> chap. VII-VIII) chap. V, 18A, chap. VI, 18B, 20A, 20B, 20C, 20D;
 n.t. : 4/1c, 9/b, 11, 20
 14. n.t. : rectification selon 7C/1, B 2 05 (12/2)
+15. n.t. : 14/1
