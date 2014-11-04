@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 02.01"
 title: "Règlement sur les professions de la santé"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/178732/fr"
+version: "2014-11-05"
+source: "https://www.lexfind.ch/tolv/178733/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31734"
 format: "pdf"
 ---
@@ -536,7 +536,6 @@ responsabilités.
 3 Les physiothérapeutes n’ont pas le droit :
 a) de prescrire, d’administrer ou de remettre des médicaments;
 b) de pratiquer des actes de radiologie.
-4 L'activité au domicile des malades est strictement réservée aux physiothérapeutes autorisés à exercer leur profession sous leur propre responsabilité. (4)
 
 Chapitre XVIII Podologues
 Art. 67 Titre
@@ -602,8 +601,8 @@ Art. 79 Titre
 1 L’exercice de la profession de technicien ambulancier est réservé aux titulaires d’un certificat de technicien ambulancier, reconnu par la Conférence des affaires sanitaires et sociales.
 2 Les techniciens ambulanciers doivent également être en possession d’un permis de conduire des véhicules servant au transport professionnel de personnes dont ils joignent une
 copie avec les documents prévus à l’article 3.
-
 Art. 80 Droits
+
 1 La profession de technicien ambulancier ne peut être exercée qu'à titre dépendant sous la responsabilité d’un médecin ou d’un ambulancier inscrit. (4)
 2 Sous réserve des dispositions de la loi et de ses règlements, et dans les limites des compétences attestées par leur certificat, les techniciens ambulanciers inscrits ont le droit :
 a) d’assurer la conduite du véhicule d’intervention sanitaire;
@@ -707,6 +706,7 @@ n.t. : 1/c;
 a. : chap. XX du titre III, 71, 72, 73, 74, 75
 11. n. : 5/3; n.t. : 3
 12. n.t. : rectification selon 7C/1, B 2 05 (2/2)
+13. a. : 66/4
 
 13.09.2006 21.09.2006
 13.06.2007 01.07.2007
@@ -722,3 +722,4 @@ a. : chap. XX du titre III, 71, 72, 73, 74, 75
 
 30.04.2014 10.05.2014
 15.05.2014 15.05.2014
+29.10.2014 05.11.2014
