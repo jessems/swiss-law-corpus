@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "416.110"
 title: "Regolamento della formazione professionale e continua"
 lang: "it"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/108617/it"
+version: "2014-11-07"
+source: "https://www.lexfind.ch/tolv/108620/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20451"
 format: "pdf"
 ---
@@ -425,7 +425,8 @@ formatore attivo nei corsi interaziendali; questi può assentarsi dal corso solo
 preventivamente autorizzato dalla direzione dei corsi, per giustificati motivi e alla condizione che
 sia idoneamente sostituito.
 2In caso di assenza sono applicabili per analogia le disposizioni del regolamento dei dipendenti
-dello Stato del 13 dicembre 1995.
+1
+dello Stato del 2 luglio 2014.
 3Durante i giorni di frequenza scolastica il formatore attivo nei corsi interaziendali con un grado
 d’occupazione pari o superiore al 50% svolge attività di preparazione o di verifica dei corsi.
 4Quando i corsi si svolgono in un centro di formazione di un’OML, ogni formatore attivo nei corsi
@@ -435,9 +436,12 @@ Attività della persona in formazione
 Art. 46
 Durante i corsi la persona in formazione si impegna a conseguire gli obiettivi di
 formazione previsti dal piano di lavoro, adeguandosi alle indicazioni del formatore attivo nei corsi
+1
+
+Cpv. modificato dal R 4.11.2014; in vigore dal 7.11.2014 - BU 2014, 480.
+
 interaziendali e mantenendo un comportamento irreprensibile, in conformità con i regolamenti e
 con le direttive vigenti.
-
 Copertura assicurativa
 Art. 47
 Durante lo svolgimento dei corsi vale per la persona in formazione la copertura
