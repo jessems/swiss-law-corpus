@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.21"
 title: "Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2014-05-03"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.21/versions/1311/show_as_json"
+version: "2014-11-08"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.21/versions/1381/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19930"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Arbeitsverhältnis des Staatspersonals
 
 (Personalgesetz)
 
-Vom 1. September 1994 (Stand 3. Mai 2014)
+Vom 1. September 1994 (Stand 8. November 2014)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -304,6 +304,8 @@ beschliesst:
 <sup>2</sup> Die Pflicht zur Wahrung des Amtsgeheimnisses bleibt nach Auflösung des Arbeitsverhältnisses bestehen.
 
 <sup>3</sup> Zur Mitteilung geheim zu haltender Tatsachen an Drittpersonen und andere Amtsstellen sowie zur Erfüllung der Zeugnispflicht in gerichtlichen Verfahren bedürfen Mitarbeiterinnen und Mitarbeiter unter Vorbehalt von § 28<sup>bis</sup> und § 28<sup>ter</sup> der Entbindung vom Amtsgeheimnis durch die Direktionsvorsteherin oder den Direktionsvorsteher bzw. durch die Präsidentin oder den Präsidenten des Obergerichts bzw. des Verwaltungsgerichts. \*
+
+<sup>4</sup> Das Amtsgeheimnis gilt nicht gegenüber parlamentarischen Untersuchungskommissionen. \*
 
 ###### § 30 Arbeitszeit
 
@@ -1019,6 +1021,7 @@ GS 24, 535
 | 30.01.2014 | 03.05.2014 | § 1 Abs. 3 | geändert | GS 2014/015 |
 | 30.01.2014 | 03.05.2014 | § 45 | Titel geändert | GS 2014/015 |
 | 30.01.2014 | 03.05.2014 | § 45 Abs. 6 | geändert | GS 2014/015 |
+| 28.08.2014 | 08.11.2014 | § 29 Abs. 4 | eingefügt | GS 2014/050 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1059,6 +1062,7 @@ GS 24, 535
 | § 28<sup>quater</sup> | 31.10.2013 | 01.01.2014 | eingefügt | GS 2014/001 |
 | § 29 Abs. 1 | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
 | § 29 Abs. 3 | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
+| § 29 Abs. 4 | 28.08.2014 | 08.11.2014 | eingefügt | GS 2014/050 |
 | § 34 Abs. 2 | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
 | § 37<sup>bis</sup> | 26.11.2006 | 01.01.2008 | eingefügt | GS 29, 33 |
 | § 37<sup>ter</sup> | 26.11.2006 | 01.01.2008 | eingefügt | GS 29, 33 |
