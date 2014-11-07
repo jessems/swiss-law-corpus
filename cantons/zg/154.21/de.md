@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.21"
 title: "Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2014-05-03"
-source: "https://www.lexfind.ch/tolv/103330/de"
+version: "2014-11-08"
+source: "https://www.lexfind.ch/tolv/103338/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19930"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über das Arbeitsverhältnis des Staatspersonals
 (Personalgesetz)
-Vom 1. September 1994 (Stand 3. Mai 2014)
+Vom 1. September 1994 (Stand 8. November 2014)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1), *
@@ -480,6 +480,8 @@ Arbeitsverhältnisses bestehen.
 Zur Mitteilung geheim zu haltender Tatsachen an Drittpersonen und andere Amtsstellen sowie zur Erfüllung der Zeugnispflicht in gerichtlichen Verfahren bedürfen Mitarbeiterinnen und Mitarbeiter unter Vorbehalt von
 § 28bis und § 28ter der Entbindung vom Amtsgeheimnis durch die Direktionsvorsteherin oder den Direktionsvorsteher bzw. durch die Präsidentin oder
 den Präsidenten des Obergerichts bzw. des Verwaltungsgerichts. *
+4
+Das Amtsgeheimnis gilt nicht gegenüber parlamentarischen Untersuchungskommissionen. *
 § 30
 Arbeitszeit
 1
@@ -502,14 +504,14 @@ Arbeitszeitgestaltung treffen.
 1
 Wenn es die Umstände erfordern, sind die Mitarbeiterinnen und Mitarbeiter zur Leistung von Überstundenarbeit verpflichtet, soweit ihnen dies nach
 Treu und Glauben zugemutet werden kann.
-2
-Anspruch auf zeitliche Kompensation bzw., soweit eine solche nicht möglich ist, auf stundenweise Vergütung besteht nur, wenn die Überstundenarbeit zum Voraus angeordnet oder nachträglich genehmigt wird.
 
 13
 
 154.21
-3
+2
 
+Anspruch auf zeitliche Kompensation bzw., soweit eine solche nicht möglich ist, auf stundenweise Vergütung besteht nur, wenn die Überstundenarbeit zum Voraus angeordnet oder nachträglich genehmigt wird.
+3
 Mitarbeiterinnen und Mitarbeiter, die höher als in der 19. Gehaltsklasse
 eingereiht sind, haben, soweit die Überstundenarbeit nicht durch Freizeit
 kompensiert werden kann, keinen Anspruch auf Vergütung.
@@ -547,7 +549,6 @@ Die Ausübung einer Nebenerwerbstätigkeit darf die dienstliche Aufgabenerfüllu
 Ausstandspflicht
 1
 Mitarbeiterinnen und Mitarbeiter sind verpflichtet, in den Ausstand zu treten, wenn sie in einer Angelegenheit ein persönliches Interesse haben.
-
 14
 
 154.21
@@ -1565,7 +1566,7 @@ Beschluss
 31.08.2006
 26.11.2006
 26.11.2006
-26.11.2006
+30.11.2006
 25.01.2007
 25.01.2007
 25.01.2007
@@ -1958,6 +1959,7 @@ Beschluss
 30.01.2014
 30.01.2014
 30.01.2014
+28.08.2014
 
 Inkrafttreten
 01.01.2014
@@ -1980,6 +1982,7 @@ Inkrafttreten
 03.05.2014
 03.05.2014
 03.05.2014
+08.11.2014
 
 Element
 § 56bis Abs. 1
@@ -2002,6 +2005,7 @@ Element
 § 1 Abs. 3
 § 45
 § 45 Abs. 6
+§ 29 Abs. 4
 
 Änderung
 geändert
@@ -2024,6 +2028,7 @@ geändert
 geändert
 Titel geändert
 geändert
+eingefügt
 
 GS Fundstelle
 GS 2014/001
@@ -2046,6 +2051,7 @@ GS 2014/015
 GS 2014/015
 GS 2014/015
 GS 2014/015
+GS 2014/050
 
 37
 
@@ -2088,7 +2094,7 @@ Ingress
 § 28quater
 § 29 Abs. 1
 § 29 Abs. 3
-§ 34 Abs. 2
+§ 29 Abs. 4
 
 38
 
@@ -2128,7 +2134,7 @@ Beschluss
 31.10.2013
 31.10.2013
 31.10.2013
-31.10.2013
+28.08.2014
 
 Inkrafttreten
 01.01.1995
@@ -2166,7 +2172,7 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
+08.11.2014
 
 Änderung
 Erstfassung
@@ -2204,7 +2210,7 @@ eingefügt
 eingefügt
 geändert
 geändert
-geändert
+eingefügt
 
 GS Fundstelle
 GS 24, 535
@@ -2242,10 +2248,11 @@ GS 2014/001
 GS 2014/001
 GS 2014/001
 GS 2014/001
-GS 2014/001
+GS 2014/050
 
 154.21
 Element
+§ 34 Abs. 2
 § 37bis
 § 37ter
 § 37ter Abs. 3
@@ -2284,9 +2291,9 @@ Element
 § 55 Abs. 5
 § 56bis
 § 56bis
-§ 56bis Abs. 1
 
 Beschluss
+31.10.2013
 26.11.2006
 26.11.2006
 31.10.2013
@@ -2323,11 +2330,11 @@ Beschluss
 04.05.1995
 04.05.1995
 04.05.1995
-26.11.2006
-31.10.2013
+30.11.2006
 31.10.2013
 
 Inkrafttreten
+01.01.2014
 01.01.2008
 01.01.2008
 01.01.2014
@@ -2366,9 +2373,9 @@ Inkrafttreten
 01.08.1995
 01.01.2008
 01.01.2014
-01.01.2014
 
 Änderung
+geändert
 eingefügt
 eingefügt
 geändert
@@ -2407,9 +2414,9 @@ geändert
 geändert
 eingefügt
 Titel geändert
-geändert
 
 GS Fundstelle
+GS 2014/001
 GS 29, 33
 GS 29, 33
 GS 2014/001
@@ -2448,12 +2455,12 @@ GS 25, 139
 GS 25, 139
 GS 29, 33
 GS 2014/001
-GS 2014/001
 
 39
 
 154.21
 Element
+§ 56bis Abs. 1
 § 56bis Abs. 2
 § 57
 § 57 Abs. 1
@@ -2482,6 +2489,7 @@ Beschluss
 31.10.2013
 31.10.2013
 31.10.2013
+31.10.2013
 28.08.2008
 31.10.2013
 28.10.1999
@@ -2504,6 +2512,7 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2014
 01.01.2009
 01.01.2014
 01.01.2000
@@ -2522,6 +2531,7 @@ Inkrafttreten
 01.01.2014
 
 Änderung
+geändert
 eingefügt
 Titel geändert
 geändert
@@ -2544,6 +2554,7 @@ eingefügt
 geändert
 
 GS Fundstelle
+GS 2014/001
 GS 2014/001
 GS 2014/001
 GS 2014/001
