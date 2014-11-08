@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.110"
 title: "Verordnung zum Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/19790/de"
+version: "2014-11-09"
+source: "https://www.lexfind.ch/tolv/19792/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4572"
 format: "pdf"
 ---
@@ -15,20 +15,20 @@ Finanzhaushaltverordnung
 
 Verordnung zum Gesetz über den kantonalen Finanzhaushalt
 (Finanzhaushaltverordnung)
-Vom 22. Mai 2012 (Stand 1. April 2012)
+Vom 22. Mai 2012 (Stand 9. November 2014)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 14. März 2012 1),
 beschliesst:
 
 I. Allgemeine Bestimmungen
-§ 1.
+§ 1
 
 Gegenstand der Verordnung
 
 Die Verordnung regelt die Steuerung des Finanzhaushaltes, die Bewilligung von Ausgaben, die Rechnungslegung und die Rechnungsführung.
 1
 
-§ 2.
+§ 2
 
 Geltungsbereich
 
@@ -36,11 +36,11 @@ Die Verordnung gilt für Behörden und Organisationen, soweit sie
 dem Finanzhaushaltgesetz unterstellt sind.
 2
 Ist eine Organisation dem Finanzhaushaltgesetz nicht unterstellt,
-wird aber in der konsolidierten Rechnung erfasst, gelten für die Zwecke der Erstellung der konsolidierten Rechnung die massgebenden
-Bestimmungen dieser Verordnung.
+wird aber in der konsolidierten Rechnung erfasst, gelten für die
+Zwecke der Erstellung der konsolidierten Rechnung die massgebenden Bestimmungen dieser Verordnung.
 1
 
-§ 3.
+§ 3
 
 Steuerungsgrössen
 
@@ -63,33 +63,31 @@ SG 610.100.
 1
 
 610.110
+§ 4
 
 Finanzordnung
-
-§ 4.
 
 Vorprüfung von Vorlagen auf finanzielle Auswirkungen
 
 Der Vorprüfung auf finanzielle und wirtschaftliche Tragweite unterliegen Berichte zur Ausgabenbewilligung durch den Regierungsrat
-und Grossen Rat, Gesetze, Verordnungen, Verträge, Tarife, Leitbilder und Berichte betreffend Reorganisationen und Planungen sowie
+und Grossen Rat, Gesetze, Verordnungen, Verträge, Tarife, Leitbilder
+und Berichte betreffend Reorganisationen und Planungen sowie
 andere Vorlagen, die finanzielle Folgen auslösen können. Nicht der
 Vorprüfung unterliegen Nachtragskredite, Kreditüberschreitungen,
 Kreditübertragungen, Nutzungspläne, schriftliche Anfragen, Interpellationen und Lotteriefondsentnahmen.
 2
 Zuständig für die Vorprüfung ist das Finanzdepartement. Ausnahmen können vom Regierungsrat beschlossen werden. Die Vorprüfung
-erfolgt in der Regel innert 30 Tagen. Vorlagen, die in eine externe
-Vernehmlassung gehen, werden vor der Vernehmlassung vorgeprüft.
+erfolgt in der Regel innert 30 Tagen. Vorlagen, die in eine externe Vernehmlassung gehen, werden vor der Vernehmlassung vorgeprüft.
 3
 Vorlagen müssen mit der Bestätigung der erfolgten Vorprüfung vorgelegt werden. Bestehen Differenzen zwischen dem Fachdepartement
 und dem zuständigen Departement, stellt das für die Vorprüfung zuständige Departement den Grund seines Vorbehalts dem Regierungsrat im Bestätigungsformular der erfolgten Prüfung transparent dar.
 4
 Gebundene Investitionsvorhaben sind zusammen mit einem Bericht
-zur Ausgabenbewilligung beim Antrag auf Aufnahme ins Investitionsprogramm zur Vorprüfung vorzulegen. Sie werden nach erfolgter
-Vorprüfung in der Regel vom Finanzdepartement mit einem Sammelbericht an den Regierungsrat weitergeleitet. In Ausnahmefällen können gebundene Investitionen nach erfolgter Vorprüfung direkt dem
-Regierungsrat vorgelegt werden.
+zur Ausgabenbewilligung beim Antrag auf Aufnahme ins Investitionsprogramm zur Vorprüfung vorzulegen. Sie werden nach erfolgter Vorprüfung in der Regel vom Finanzdepartement mit einem Sammelbericht an den Regierungsrat weitergeleitet. In Ausnahmefällen können
+gebundene Investitionen nach erfolgter Vorprüfung direkt dem Regierungsrat vorgelegt werden.
 1
 
-§ 5.
+§ 5
 
 Handbuch für Steuerung und Ausgaben
 
@@ -109,7 +107,7 @@ Finanzhaushaltverordnung
 
 II. Steuerung des Finanzhaushalts
 (II.) 1. Abschnitt: Finanzplan und Budget 2)
-§ 6.
+§ 6
 
 Grundsätze
 
@@ -118,11 +116,12 @@ Bewertungsgrundsätze gemäss Finanzhaushaltgesetz und gemäss dieser Verordnung
 Budgetierung.
 1
 
-§ 7.
+§ 7
 
 Budgetentwurf des Regierungsrates
 
-Der Regierungsrat beschliesst, gestützt auf die Berichte der Departemente und auf Antrag des Finanzdepartements, jährlich die Vorgaben für die Erstellung des Budgets.
+Der Regierungsrat beschliesst, gestützt auf die Berichte der Departemente und auf Antrag des Finanzdepartements, jährlich die Vorgaben
+für die Erstellung des Budgets.
 2
 Das Finanzdepartement koordiniert die Erstellung des Budgetberichts und integriert die Budgets der direkt dem Grossen Rat unterstellten und zugeordneten Behörden und Abteilungen.
 3
@@ -130,7 +129,7 @@ Der Regierungsrat legt den Budgetentwurf dem Grossen Rat zur
 Genehmigung vor.
 1
 
-§ 8.
+§ 8
 
 Budgetnachtrag des Regierungsrates
 
@@ -140,7 +139,7 @@ Das Finanzdepartement leitet die vom Regierungsrat beschlossenen
 Budgetnachträge an die Finanzkommission zur Genehmigung weiter.
 1
 
-§ 9.
+§ 9
 
 Definitives Budget
 
@@ -149,7 +148,7 @@ Die Departemente nehmen das vom Grossen Rat beschlossene definitive Budget zur K
 Sie setzen bei Abweichungen des definitiven Budgets vom Budgetentwurf des Regierungsrates die nötigen Massnahmen um.
 1
 
-§ 10.
+§ 10
 
 Fehlender Budgetbeschluss
 
@@ -180,7 +179,7 @@ Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder
 Finanzordnung
 
 (II.) 2. Abschnitt: Kreditsteuerung
-§ 11.
+§ 11
 
 Verwaltungsinterne Kreditsteuerung: Erfolgsrechnung
 
@@ -190,9 +189,7 @@ grossen Investitionsbeiträgen.
 2
 Der nicht zweckgebundene Aufwand und Ertrag ist von der Dienststellensteuerung ausgenommen.
 3
-Das Betriebsergebnis vor Abschreibungen und ohne nicht zweckgebundene Erträge oder Aufwände der Departemente wird verwaltungsintern in Pauschalbereiche und Einzelposten unterteilt. Vom
-Regierungsrat festgelegte Einzelposten beinhalten Positionen eines
-Departements,
+Das Betriebsergebnis vor Abschreibungen und ohne nicht zweckgebundene Erträge oder Aufwände der Departemente wird verwaltungsintern in Pauschalbereiche und Einzelposten unterteilt. Vom Regierungsrat festgelegte Einzelposten beinhalten Positionen eines Departements,
 a)
 die aufgrund externer Faktoren schwer zu beeinflussen sind,
 b)
@@ -212,7 +209,7 @@ Pauschalbereich an die Departemente.
 kann der Regierungsrat im nächsten Budget Kompensationsmassnahmen beschliessen.
 1
 
-§ 12.
+§ 12
 
 Verwaltungsinterne Kreditsteuerung: Investitionsrechnung
 
@@ -225,7 +222,7 @@ Eine Überschreitung des Budgets eines Investitionsbereichs ist
 grundsätzlich vollständig im Folgejahr zu kompensieren.
 1
 
-§ 13.
+§ 13
 
 Budgetabweichungen
 
@@ -242,7 +239,7 @@ drei Prozent des budgetierten Wertes und mindestens 100'000 Franken betragen. Ab
 
 Finanzhaushaltverordnung
 
-§ 14.
+§ 14
 
 610.110
 
@@ -258,7 +255,7 @@ als 10 Mio. Franken sind dem Regierungsrat unverzüglich zu melden.
 1
 2
 
-§ 15.
+§ 15
 
 Nachtragskredit
 
@@ -269,7 +266,7 @@ Ausgaben zuständig, wird dem Grossen Rat deren Bewilligung zusammen mit der Bew
 1
 
 (II.) 3. Abschnitt: Kreditübertragungen und Rücklagen
-§ 16.
+§ 16
 
 Kreditübertragungen
 
@@ -284,14 +281,13 @@ kann nicht auf das nächste Jahr übertragen werden.
 4
 Die Departemente melden die Kreditübertragungen dem Finanzdepartement, welches dem Regierungsrat Antrag stellt.
 5
-Verzögert sich ein Vorhaben weiter, ist im Folgejahr erneut eine
-Kreditübertragung zu beantragen.
+Verzögert sich ein Vorhaben weiter, ist im Folgejahr erneut eine Kreditübertragung zu beantragen.
 6
 Kreditübertragungen dürfen für ein bestimmtes Vorhaben maximal
 drei Mal in Folge beantragt werden.
 1
 
-§ 17.
+§ 17
 
 Rücklagen
 
@@ -302,8 +298,8 @@ vollumfänglich über Entgelte, Tarife, Gebühren oder Abgeltungen finanziert we
 2
 Die Basis für die Rücklagenbildung ist der Gewinn nach Abschreibungen auf Grossinvestitionen im Verwaltungsvermögen.
 3
-Der Gesamtbestand an Rücklagen pro Bereich einer Dienststelle
-soll in der Regel 25% seines jährlichen Aufwands nicht übersteigen.
+Der Gesamtbestand an Rücklagen pro Bereich einer Dienststelle soll
+in der Regel 25% seines jährlichen Aufwands nicht übersteigen.
 4
 Die Departemente unterbreiten dem Finanzdepartement Begehren
 auf Bildung von Rücklagen in ihrem Zuständigkeitsbereich.
@@ -333,7 +329,7 @@ Ausgabenkompetenzen.
 5
 
 (II.) 4. Abschnitt: Betriebliche Steuerung
-§ 18.
+§ 18
 
 Interne Verrechnungen
 
@@ -345,7 +341,7 @@ Die Kategorien sind unterteilt in Pflichtkonsum, Monopolleistung
 und Marktleistung.
 1
 
-§ 19.
+§ 19
 
 Kosten- und Leistungsrechnung
 
@@ -359,7 +355,7 @@ Die Dienststellen führen eine ausgebaute Kosten- und Leistungsrechnung, sofern 
 Die Anwendung von Branchenstandards ist erlaubt.
 1
 
-§ 20.
+§ 20
 
 Risikomanagement
 
@@ -382,24 +378,24 @@ Finanzhaushaltverordnung
 610.110
 
 Die Departemente, Gerichte und die dem Grossen Rat direkt unterstellten und zugeordneten Behörden und Abteilungen sind in ihrem
-Aufgabenbereich für die Eindämmung der Risiken verantwortlich.
-Sie ergreifen im Rahmen ihrer Zuständigkeit geeignete Massnahmen
-und sorgen für deren Finanzierung.
+Aufgabenbereich für die Eindämmung der Risiken verantwortlich. Sie
+ergreifen im Rahmen ihrer Zuständigkeit geeignete Massnahmen und
+sorgen für deren Finanzierung.
 3
 Die Departemente führen für alle wesentlichen Beteiligungen und
 unter Einbezug der Kantonsvertretungen eine Risikobeurteilung gemäss den Vorgaben des Regierungsrates durch. Sie stellen des Weiteren sicher, dass die ihnen zugeordneten verselbständigten Einheiten
 über ein geeignetes Risikomanagement verfügen.
 2
 
-§ 21.
+§ 21
 
 Versicherungsverträge
 
 Für die Versicherung von Risiken, die nicht von Gesetzes wegen zu
 versichern sind, gelten folgende Grundsätze:
 a)
-Risiken, die beim Kanton im Schadensfall einen direkten oder
-indirekten Mittelabfluss zur Folge haben, werden grundsätzlich versichert.
+Risiken, die beim Kanton im Schadensfall einen direkten
+oder indirekten Mittelabfluss zur Folge haben, werden grundsätzlich versichert.
 b)
 Risiken mit einem geringen Schadenpotenzial oder einer hohen Schadenshäufigkeit können ganz oder teilweise über eine
 Eigenversicherung abgewickelt werden.
@@ -414,7 +410,7 @@ kantonalen Rahmenverträgen mitversichert werden; Gesuche sind an
 die Finanzverwaltung zu richten.
 1
 
-§ 22.
+§ 22
 
 Internes Kontrollsystem (IKS)
 
@@ -445,14 +441,13 @@ Das interne Kontrollsystem ist in das Führungssystem der Dienststellen eingebun
 Finanzordnung
 
 III. Ausgaben
-§ 23.
+§ 23
 
 Ausgabenbewilligung
 
 Betrifft ein Vorhaben sowohl die Erfolgsrechnung als auch die Investitionsrechnung, ist eine einzige Ausgabenbewilligung einzuholen.
 2
-Neue und gebundene Ausgaben für das gleiche Vorhaben werden
-getrennt ausgewiesen, aber durch einen Beschluss über die Gesamtausgabe bewilligt.
+Neue und gebundene Ausgaben für das gleiche Vorhaben werden getrennt ausgewiesen, aber durch einen Beschluss über die Gesamtausgabe bewilligt.
 3
 Der Regierungsrat legt unter Berücksichtigung der aktuellen Bundesgerichtsentscheide Kriterien für die Unterscheidung von neuen
 und gebundenen Ausgaben fest.
@@ -461,7 +456,7 @@ Ausgabenbewilligungen mit einer Laufzeit von mehr als drei Jahren
 und grösser als fünf Mio. Franken können indexiert werden.
 1
 
-§ 24.
+§ 24
 
 Ausgaben für Leasings
 
@@ -474,7 +469,7 @@ Die Bewilligung von Ausgaben für Leasing mit Kaufabsicht (Finanzierungsleasing)
 Im Antrag auf Ausgabenbewilligungen beim Abschluss von Leasingverträgen ist deren Wirtschaftlichkeit auszuweisen.
 1
 
-§ 25.
+§ 25
 
 Delegation der Ausgabenkompetenzen
 
@@ -498,19 +493,18 @@ Die Departemente können ihre Kompetenzen an die Dienststellen
 delegieren.
 1
 
-§ 26.
+§ 26
 
 Formen der Ausgabenbewilligungen
 
-Ausgaben in der Kompetenz der Departemente werden bei Auftragserteilung durch die berechtigte Person gemäss der Kompetenzordnung des jeweiligen Departements bewilligt. Die Departemente
-erlassen dazu die entsprechenden Weisungen.
+Ausgaben in der Kompetenz der Departemente werden bei Auftragserteilung durch die berechtigte Person gemäss der Kompetenzordnung des jeweiligen Departements bewilligt. Die Departemente erlassen dazu die entsprechenden Weisungen.
 1
 
 8
 
 Finanzhaushaltverordnung
 
-§ 27.
+§ 27
 
 610.110
 
@@ -525,15 +519,14 @@ die beanspruchten Budgetkredite,
 c)
 die Rechtsgrundlage,
 d)
-die rechtliche Qualifikation der Ausgabe (neu oder
-gebunden),
+die rechtliche Qualifikation der Ausgabe (neu oder gebunden),
 e)
 die Nutzungsdauer oder den Zeitpunkt der Verwendung,
 f)
 die betrieblichen, personellen sowie indirekten Folgeaufwendungen und -erträge.
 1
 
-§ 28.
+§ 28
 
 Nicht oder teilweise genutzte Ausgabenbewilligung
 
@@ -541,7 +534,7 @@ Nicht oder nur teilweise genutzte Ausgabenbewilligungen verfallen
 drei Jahre nach Bewilligung oder nach letztmaliger Verwendung.
 1
 
-§ 29.
+§ 29
 
 Erhöhung von Ausgabenbewilligungen
 
@@ -556,7 +549,7 @@ Ausgabenbewilligung für die jeweils noch nicht ausgeführten Arbeiten maximal a
 die Höhe der Ausgabenbewilligung entsprechend.
 1
 
-§ 30.
+§ 30
 
 Kontrolle und Abrechnung
 
@@ -584,7 +577,7 @@ Finanzordnung
 
 IV. Rechnungslegung
 (IV.) 1. Abschnitt: Anwendbare Normen
-§ 31.
+§ 31
 
 Regelwerk
 
@@ -597,7 +590,7 @@ Die massgeblichen Standards und die abweichenden Regelungen
 werden im Anhang zu dieser Verordnung ausgewiesen.
 1
 
-§ 32.
+§ 32
 1
 
 Abweichungen vom Regelwerk
@@ -618,7 +611,7 @@ f)
 die Nichtanwendung des Komponentenansatzes im Bereich
 Tiefbau.
 
-§ 33.
+§ 33
 
 Handbuch für Rechnungslegung
 
@@ -634,7 +627,7 @@ Regierungsrat zur Genehmigung vorgelegt werden.
 1
 
 (IV.) 2. Abschnitt: Jahresrechnung
-§ 34.
+§ 34
 
 Steuerertrag
 
@@ -648,21 +641,20 @@ und wird stetig angewendet.
 
 Finanzhaushaltverordnung
 
-§ 35.
+§ 35
 
 610.110
 
 Investitionsrechnung
 
 Die Ausgaben und Einnahmen der Investitionsrechnung setzen sich
-aus den Zu- und Abgängen von Vermögenswerten im Verwaltungsvermögen mit mehrjähriger Nutzung exklusiv der buchmässigen
-Wertberichtigungen zusammen.
+aus den Zu- und Abgängen von Vermögenswerten im Verwaltungsvermögen mit mehrjähriger Nutzung exklusiv der buchmässigen Wertberichtigungen zusammen.
 2
 Die Ausgaben und Einnahmen sind getrennt darzustellen, sie dürfen
 nicht miteinander verrechnet werden.
 1
 
-§ 36.
+§ 36
 
 Geldflussrechnung
 
@@ -674,15 +666,14 @@ Für die Ermittlung des Geldflusses aus Investitionstätigkeit wird der
 Saldo der Investitionsrechnung um die nicht geldwirksamen Transaktionen bereinigt und um die Zu- und Abgänge von Anlagen im Finanzvermögen ergänzt.
 1
 
-§ 37.
+§ 37
 
 Aktivierungsgrenzen
 
 In der Regel werden Anlagen aktiviert, wenn die jeweiligen Bedingungen für eine Aktivierung gegeben sind und folgende Aktivierungsgrenzen überschritten werden:
 a)
 Mobilien 50'000 Franken,
-b)
-Hoch- und Tiefbauten 300'000 Franken,
+b) 3) Hoch- und Tiefbauten 50'000 Franken,
 c)
 Immaterielle Anlagen 50'000 Franken,
 d)
@@ -695,7 +686,7 @@ Im Handbuch für Rechnungslegung wird festgelegt, wie der für die
 Aktivierung massgebende Betrag ermittelt wird.
 1
 
-§ 38.
+§ 38
 
 Gegebene Investitionsbeiträge
 
@@ -716,18 +707,25 @@ b)
 sie keine Darlehen mit Eigenkapitalcharakter darstellen sowie
 c)
 der Zeitpunkt der Rückzahlung nicht festgelegt ist.
-3
-Investitionsbeiträge werden über die Nutzungsdauer des finanzierten
-Investitionsgutes oder die kürzere Frist der festgelegten Bedingungen
-abgeschrieben. Die Abschreibung wird dem Transferaufwand zugerechnet.
 1
+
+3)
+
+§ 37 Abs. 1 lit. b in der Fassung des RRB vom 4. 11. 2014 (wirksam seit 9. 11.
+2014).
 
 11
 
 610.110
-§ 39.
 
 Finanzordnung
+
+Investitionsbeiträge werden über die Nutzungsdauer des finanzierten
+Investitionsgutes oder die kürzere Frist der festgelegten Bedingungen
+abgeschrieben. Die Abschreibung wird dem Transferaufwand zugerechnet.
+3
+
+§ 39
 
 Erhaltene Investitionsbeiträge
 
@@ -738,14 +736,14 @@ Sie werden über die Nutzungsdauer des mit den erhaltenen Investitionsbeiträgen
 im Transferertrag linear aufgelöst.
 1
 
-§ 40.
+§ 40
 
 Immobilien im Finanzvermögen
 
 Immobilien im Finanzvermögen werden jährlich nach einer Verkehrswertmethode neu bewertet.
 1
 
-§ 41.
+§ 41
 
 Rückstellungen
 
@@ -758,7 +756,7 @@ Der Rückstellungsbedarf wird vom Departement jährlich neu beurteilt und ab 500
 Bei Rückstellungen ab 10 Mio. Franken werden die getroffenen Annahmen dem Regierungsrat zur Genehmigung vorgelegt.
 1
 
-§ 42.
+§ 42
 
 Eventualforderungen und -verbindlichkeiten
 
@@ -769,7 +767,7 @@ Sie melden dem Finanzdepartement ihre Eventualforderungen und
 -verbindlichkeiten im Rahmen der Erstellung des Jahresberichts.
 1
 
-§ 43.
+§ 43
 
 Anhang der Jahresrechnung
 
@@ -790,22 +788,23 @@ f)
 Eventualforderungen und Eventualverbindlichkeiten,
 g)
 finanzielle Zusicherungen,
-h)
-wesentliche Ereignisse nach dem Bilanzstichtag,
-i)
-Informationen zu Nahestehenden und
-j)
-Informationen über die Departemente, Gerichte und Behörden (Segmentinformationen).
 1
 
 12
 
 Finanzhaushaltverordnung
 
-§ 44.
+h)
+i)
+j)
+
+§ 44
 
 610.110
 
+wesentliche Ereignisse nach dem Bilanzstichtag,
+Informationen zu Nahestehenden und
+Informationen über die Departemente, Gerichte und Behörden (Segmentinformationen).
 Treuhänderisch verwaltete Fonds
 
 Treuhänderisch verwaltete Fonds, die 25'000 Franken nicht überschreiten und maximal acht Jahre bestehen, werden nicht bilanziert.
@@ -815,7 +814,7 @@ Treuhänderisch verwaltete Fonds, die zeitlich unbeschränkt sind und
 1
 
 (IV.) 3. Abschnitt: Konsolidierte Rechnung
-§ 45.
+§ 45
 
 Konsolidierungskreis
 
@@ -823,7 +822,7 @@ Der Regierungsrat legt die zu konsolidierenden Organisationen
 durch Beschluss fest.
 1
 
-§ 46.
+§ 46
 
 Vorgaben für konsolidierte Organisationen
 
@@ -834,7 +833,7 @@ Der Regierungsrat erlässt gegenüber den voll konsolidierten Organisationen Vor
 Rechnung.
 1
 
-§ 47.
+§ 47
 1
 
 Anhang der konsolidierten Rechnung
@@ -849,26 +848,16 @@ wesentliche Finanzrisikofaktoren aus Sicht Konzern,
 d)
 weitere Informationen, die im Vergleich mit der Jahresrechnung wesentliche Zusatzinformationen zur Vermögens-, Finanz- und Ertragslage des Kantons enthalten.
 
-§ 48.
+§ 48
 
 Konsolidierungsmethode und Bewertung der Beteiligungen
 
-Für die Konsolidierung wird die Methode der Vollkonsolidierung
-gemäss Regelwerk angewendet.
+Für die Konsolidierung wird die Methode der Vollkonsolidierung gemäss Regelwerk angewendet.
 2
 Wesentliche nicht konsolidierte Beteiligungen mit Beteiligungsanteil
 grösser 20% werden mit dem anteiligen Eigenkapital bewertet.
 3
 Die übrigen Beteiligungen werden zu Anschaffungskosten bewertet.
-1
-
-(IV.) 4. Abschnitt: Rechnungsführung
-§ 49.
-
-Buchführungsgrundsätze
-
-Die buchungspflichtigen Vorgänge werden lückenlos und periodengerecht erfasst. Die Jahresrechnung und die konsolidierte Rechnung
-enthalten alle erfassungspflichtigen Sachverhalte.
 1
 
 13
@@ -877,6 +866,14 @@ enthalten alle erfassungspflichtigen Sachverhalte.
 
 Finanzordnung
 
+(IV.) 4. Abschnitt: Rechnungsführung
+§ 49
+
+Buchführungsgrundsätze
+
+Die buchungspflichtigen Vorgänge werden lückenlos und periodengerecht erfasst. Die Jahresrechnung und die konsolidierte Rechnung
+enthalten alle erfassungspflichtigen Sachverhalte.
+2
 In der Buchhaltung werden die Vorgänge und Sachverhalte willkürfrei und unverfälscht erfasst.
 3
 Die Buchhaltung ist aktuell zu halten.
@@ -886,10 +883,11 @@ Die Vorgänge werden chronologisch verbucht.
 Die Sachverhalte werden in der Buchhaltung klar und verständlich
 erfasst. Korrekturen werden gekennzeichnet.
 6
-Jede Buchung erfordert einen gültigen Beleg, aus dem der wirtschaftliche Sachverhalt hervorgeht.
-2
+Jede Buchung erfordert einen gültigen Beleg, aus dem der
+wirtschaftliche Sachverhalt hervorgeht.
+1
 
-§ 50.
+§ 50
 
 Kontenrahmen
 
@@ -898,7 +896,7 @@ Der Kontenrahmen zeigt die Artengliederung.
 Er ist mit dem Kontenrahmen des harmonisierten Rechnungslegungsmodells der Kantone und Gemeinden abgestimmt.
 1
 
-§ 51.
+§ 51
 
 Organisation
 
@@ -907,7 +905,7 @@ Die Finanzbuchhaltung wird pro Dienststelle gesondert geführt.
 Der nicht zweckgebundene Aufwand und Ertrag wird separat abgebildet.
 1
 
-§ 52.
+§ 52
 
 Inventarführung
 
@@ -917,34 +915,31 @@ Eine Bestandesaufnahme ist periodisch vorzunehmen. Das Handbuch regelt die Einze
 1
 
 V. Zuständigkeiten
-§ 53.
+§ 53
 
 Finanzdepartement
 
 Das Finanzdepartement stellt sicher, dass die Bestimmungen des Finanzhaushaltgesetzes eingehalten werden, soweit die Verantwortung
 nicht den Departementen und diesen untergeordneten oder angegliederten Organisationseinheiten übertragen ist.
 2
-Soweit die Kompetenzen nicht dem Grossen Rat, dem Regierungsrat oder einer anderen organisatorischen Einheit übertragen sind, entscheidet und handelt das Finanzdepartement.
-1
-
-§ 54.
-
-Immobilien Basel-Stadt
-
-Immobilien Basel-Stadt ist als Kompetenzzentrum für das Immobilienmanagement des Kantons Basel-Stadt zuständig für:
-a)
-das Immobilienmanagement des Finanzvermögens entsprechend seiner Zweckbestimmung zur Erzielung einer angemessenen Rendite unter Berücksichtigung der wirtschaftlichen,
-ökologischen und gesellschaftlichen Nachhaltigkeit,
+Soweit die Kompetenzen nicht dem Grossen Rat, dem Regierungsrat
+oder einer anderen organisatorischen Einheit übertragen sind, entscheidet und handelt das Finanzdepartement.
 1
 
 14
 
 Finanzhaushaltverordnung
 
+§ 54
+
 610.110
 
-b)
+Immobilien Basel-Stadt
 
+Immobilien Basel-Stadt ist als Kompetenzzentrum für das Immobilienmanagement des Kantons Basel-Stadt zuständig für:
+a)
+das Immobilienmanagement des Finanzvermögens entsprechend seiner Zweckbestimmung zur Erzielung einer angemessenen Rendite unter Berücksichtigung der wirtschaftlichen, ökologischen und gesellschaftlichen Nachhaltigkeit,
+b)
 das Immobilienmanagement des Verwaltungsvermögens zur
 Wahrnehmung der Interessen der Eigentümerschaft und zur
 Optimierung der wirtschaftlichen Raumnutzung.
@@ -967,7 +962,8 @@ Verhandlungen und Vertragsabschlüsse bei Transaktionen
 e)
 Raumbewirtschaftung und Vermietung der Immobilien des
 Verwaltungsvermögens sowie Zumiete und Vermietung der
-für den Verwaltungsgebrauch eigengenutzten Räume und Flächen (Fremdmieten),
+für den Verwaltungsgebrauch eigengenutzten Räume und
+Flächen (Fremdmieten),
 f)
 Bewirtschaftung sowie Vermietung und Verpachtung der Immobilien des Finanzvermögens,
 g)
@@ -979,7 +975,9 @@ Führung einer Immobilienbuchhaltung und eines Immobiliencontrollings für sämt
 4
 Immobilien Basel-Stadt ist berechtigt, Aufträge zum Immobilienmanagement von Institutionen und Organisationen mit öffentlicher oder
 gemeinnütziger Zwecksetzung gegen Bezahlung mindestens der Vollkosten zu übernehmen.
-§ 55.
+1
+
+§ 55
 1
 
 Finanzverwaltung
@@ -992,12 +990,6 @@ Koordination des staatlichen Rechnungswesens, insbesondere
 Schaffung der Voraussetzungen für eine kantonsweite, einheitliche Rechnungsdarstellung und eine entsprechende Buchungspraxis auf sämtlichen Ebenen der kantonalen Verwaltung,
 c)
 Festlegung der Buchungskreise und des Kontenplans,
-d)
-Koordination und Begleitung der gesamtstaatlichen Rechnungsabschlüsse sowie finanzielle Konsolidierung der Einzelabschlüsse in der kantonalen Verwaltung,
-e)
-Koordination und Begleitung der gesamtstaatlichen Finanzund Investitionsplanung,
-f)
-Koordination und Begleitung des gesamtstaatlichen Budgetprozesses,
 
 15
 
@@ -1005,10 +997,16 @@ Koordination und Begleitung des gesamtstaatlichen Budgetprozesses,
 
 Finanzordnung
 
-g)
-h)
+d)
 
+Koordination und Begleitung der gesamtstaatlichen Rechnungsabschlüsse sowie finanzielle Konsolidierung der Einzelabschlüsse in der kantonalen Verwaltung,
+e)
+Koordination und Begleitung der gesamtstaatlichen Finanzund Investitionsplanung,
+f)
+Koordination und Begleitung des gesamtstaatlichen Budgetprozesses,
+g)
 Finanzielle Berichterstattung auf gesamtstaatlicher Ebene,
+h)
 Koordination und Überwachung des Aufbaus und der Führung von Instrumenten des innerbetrieblichen Rechnungswesens und Controllings in der kantonalen Verwaltung,
 i)
 Kompetenzzentrum für die Weiterentwicklung und den softwaremässigen Betrieb und Unterhalt der gesamtstaatlichen
@@ -1024,11 +1022,13 @@ Zentrale Bewirtschaftung der Finanzaktiven und -passiven
 des Kantons (Asset- & Liability-Management), sofern die
 Kompetenz nicht ausdrücklich dem Finanzdepartement, dem
 Regierungsrat oder dem Grossen Rat vorbehalten ist,
-m) Abwicklung des zentralen Zahlungsverkehrs des Kantons,
+m)
+Abwicklung des zentralen Zahlungsverkehrs des Kantons,
 n)
 Führen der Staatskasse,
 o)
-Kompetenzzentrum für finanzielle, finanzpolitische und volkswirtschaftliche Fragen auf gesamtstaatlicher Ebene,
+Kompetenzzentrum für finanzielle, finanzpolitische und
+volkswirtschaftliche Fragen auf gesamtstaatlicher Ebene,
 p)
 Koordination und Begleitung der gesamtstaatlichen generellen Aufgabenüberprüfung,
 q)
@@ -1036,13 +1036,14 @@ Verwaltung der Werte des Finanzvermögens mit Ausnahme
 der Immobilien,
 r)
 Zahlstelle für die Entrichtung oder Sicherstellung der Handänderungssteuer gemäss § 150b Abs. 2 der Verordnung zum
-Gesetz über die direkten Steuern (Steuerverordnung) vom 14.
-November 2000.
+Gesetz über die direkten Steuern (Steuerverordnung) vom
+14. November 2000.
 2
-Die Finanzverwaltung ist berechtigt, Beratungsaufträge und Aufträge zur Vermögensverwaltung von Institutionen und Organisationen
-mit öffentlicher oder gemeinnütziger Zwecksetzung gegen Bezahlung
+Die Finanzverwaltung ist berechtigt, Beratungsaufträge und Aufträge
+zur Vermögensverwaltung von Institutionen und Organisationen mit
+öffentlicher oder gemeinnütziger Zwecksetzung gegen Bezahlung
 mindestens der Vollkosten zu übernehmen.
-§ 56.
+§ 56
 
 Geld- und Kapitalmarktgeschäfte
 
@@ -1054,13 +1055,6 @@ b)
 Aufnahme und Rückzahlung von mittel- und langfristigen
 Schulden im Rahmen des vom Grossen Rat festgelegten
 Höchstbetrages.
-2
-Der Einsatz von Finanzderivaten innerhalb der vom Regierungsrat
-zu erlassenden Weisungen ist möglich.
-3
-Der Regierungsrat legt auf Antrag des Finanzdepartements periodisch eine Plafondliste fest. Darin sind alle potentiellen Schuldner
-oder Schuldnerkategorien, bei denen die Finanzverwaltung ohne ausdrücklichen Regierungsratsbeschluss Geld anlegen kann, zu nennen,
-und es sind für alle Maximalbeträge festzusetzen.
 1
 
 16
@@ -1069,16 +1063,23 @@ Finanzhaushaltverordnung
 
 610.110
 
+Der Einsatz von Finanzderivaten innerhalb der vom Regierungsrat
+zu erlassenden Weisungen ist möglich.
+3
+Der Regierungsrat legt auf Antrag des Finanzdepartements periodisch eine Plafondliste fest. Darin sind alle potentiellen Schuldner
+oder Schuldnerkategorien, bei denen die Finanzverwaltung ohne ausdrücklichen Regierungsratsbeschluss Geld anlegen kann, zu nennen,
+und es sind für alle Maximalbeträge festzusetzen.
+4
 Die Bonität der Schuldner ist nach Bankgrundsätzen abzuklären und
 periodisch sowie bei besonderer Veranlassung durch die Finanzverwaltung zu überprüfen.
 5
 Die Finanzverwaltung orientiert das Finanzdepartement monatlich
 und den Regierungsrat quartalsweise über alle getätigten Geld- und
 Kapitalmarktgeschäfte.
-4
+2
 
 VI. Übergangs- und Schlussbestimmungen
-§ 57.
+§ 57
 
 Übergangsbestimmung
 
@@ -1087,16 +1088,15 @@ Die bisherige Verordnung gilt für den Haushaltsvollzug bis Ende
 Grossen Rat im 2013.
 1
 
-§ 58.
+§ 58
 
 Publikation und Wirksamkeit
 
-Diese Verordnung ist zu publizieren; sie wird gleichzeitig wie das
-Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz)
-wirksam. 3) Auf den gleichen Zeitpunkt wird die Verordnung zum Gesetz über den kantonalen Finanzhaushalt vom 2. November 1999 aufgehoben.
+Diese Verordnung ist zu publizieren; sie wird gleichzeitig wie das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz)
+wirksam. 4) Auf den gleichen Zeitpunkt wird die Verordnung zum Gesetz über den kantonalen Finanzhaushalt vom 2. November 1999 aufgehoben.
 1
 
-3)
+4)
 
 Wirksam seit 1. 4. 2012 (publiziert am 13. 6. 2012).
 
