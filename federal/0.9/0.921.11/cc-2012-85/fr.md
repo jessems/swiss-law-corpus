@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/85"
 title: "Accord international de 2006 sur les bois tropicaux, du 27 janvier 2006 (avec annexes)"
 lang: "fr"
-version: "2013-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20130417/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-85-20130417-fr-pdf-a.pdf"
+version: "2014-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20141111/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-85-20141111-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 12 mars 20071
 Instrument de ratification suisse déposé le 27 avril 2007
 Entré en vigueur pour la Suisse le 7 décembre 2011
 
-(Etat le 17 avril 2013)
+(Etat le 11 novembre 2014)
 
 Préambule
 Les Parties au présent Accord,
@@ -49,8 +49,7 @@ septembre 2002, le Forum des Nations Unies sur les forêts établi en octobre
 forêts, dont l’Organisation internationale des bois tropicaux est membre,
 ainsi que la Déclaration de Rio sur l’environnement et le développement, la
 Déclaration de principes, non juridiquement contraignante mais faisant autorité, pour un consensus mondial sur la gestion, la conservation et l’exploitation écologiquement viable de tous les types de forêts, et les chapitres pertinents du programme Action 21 adopté par la Conférence des Nations Unies
-sur l’environnement et le développement tenue en juin 1992, la Convention-cadre des Nations Unies sur les changements climatiques4, la Convention des Nations Unies sur la diversité biologique5 et la Convention des
-Nations Unies sur la lutte contre la désertification6;
+sur l’environnement et le développement tenue en juin 1992, la Convention-cadre des Nations Unies sur les changements climatiques4, la Conven-
 
 RO 2012 551; FF 2007 851
 1
@@ -61,25 +60,27 @@ RO 2012 549
 [RO 1998 1206]
 4
 RS 0.814.01
-5
-RS 0.451.43
-6
-RS 0.451.1
 
 1
 
 0.921.11
 
+Forêts
+
+tion des Nations Unies sur la diversité biologique5 et la Convention des
+Nations Unies sur la lutte contre la désertification6;
+
+5
+6
 7
 
 2
 
-Forêts
-
 d)
 
 reconnaissant qu’en vertu de la Charte des Nations Unies7 et des principes
-du droit international, les Etats ont le droit souverain d’exploiter leurs propres ressources selon leur politique environnementale et ont le devoir de
+du droit international, les Etats ont le droit souverain d’exploiter leurs
+propres ressources selon leur politique environnementale et ont le devoir de
 garantir que les activités exercées dans les limites de leur juridiction ou sous
 leur contrôle ne causent pas de dommage à l’environnement d’autres Etats
 ou dans des régions ne relevant d’aucune juridiction nationale, conformément à ce qui est énoncé au principe 1 a) de la Déclaration de principes, non
@@ -114,9 +115,10 @@ besoin de se placer dans une perspective mondiale afin d’améliorer la transpa
 
 i)
 
-réaffirmant leur engagement pour que, dans les délais les plus courts possibles, les exportations de bois tropicaux et de produits dérivés proviennent de
-sources gérées de façon durable (l’objectif fixé pour l’an 2000 par l’Organisation internationale des bois tropicaux), et rappelant la création du Fonds
-pour le Partenariat de Bali;
+réaffirmant leur engagement pour que, dans les délais les plus courts possibles, les exportations de bois tropicaux et de produits dérivés proviennent
+de sources gérées de façon durable (l’objectif fixé pour l’an 2000 par
+l’Organisation internationale des bois tropicaux), et rappelant la création du
+Fonds pour le Partenariat de Bali;
 
 j)
 
@@ -126,9 +128,11 @@ k)
 
 notant qu’une bonne gouvernance, un régime foncier clair et une coordination intersectorielle contribuent à une gestion durable des forêts et à l’exportation de bois provenant de sources licites;
 
+RS 0.451.43
+RS 0.451.1
 RS 0.120
 
-Ac. international de 2006 sur les bois tropicaux
+Bois tropicaux. Ac. international de 2006
 
 l)
 
@@ -158,8 +162,8 @@ faisant observer que le bois est une matière première à haut rendement énerg
 
 q)
 
-reconnaissant la nécessité d’accroître l’investissement dans la gestion durable des forêts, y compris en réinvestissant les recettes tirées des forêts et du
-commerce du bois d’œuvre;
+reconnaissant la nécessité d’accroître l’investissement dans la gestion durable des forêts, y compris en réinvestissant les recettes tirées des forêts et
+du commerce du bois d’œuvre;
 
 r)
 
@@ -225,9 +229,10 @@ des forêts;
 f)
 
 favorisant et appuyant la recherche-développement en vue d’une meilleure
-gestion des forêts, d’une utilisation plus efficace du bois et d’une plus grande compétitivité des produits dérivés par rapport aux matériaux concurrents,
-ainsi que pour accroître la capacité de conserver et de promouvoir d’autres
-richesses de la forêt dans les forêts tropicales productrices de bois d’œuvre;
+gestion des forêts, d’une utilisation plus efficace du bois et d’une plus
+grande compétitivité des produits dérivés par rapport aux matériaux concurrents, ainsi que pour accroître la capacité de conserver et de promouvoir
+d’autres richesses de la forêt dans les forêts tropicales productrices de bois
+d’œuvre;
 
 g)
 
@@ -262,15 +267,15 @@ améliorant la commercialisation et la distribution des exportations de bois
 tropicaux et de produits dérivés qui proviennent de sources faisant l’objet
 d’une gestion durable et d’une exploitation légale et qui sont commercialisées de manière licite, notamment en sensibilisant les consommateurs;
 
+Bois tropicaux. Ac. international de 2006
+
 l)
+
+0.921.11
 
 renforçant la capacité des membres de rassembler, de traiter et de diffuser
 des statistiques sur leur commerce de bois d’œuvre et des informations sur la
 gestion durable de leurs forêts tropicales;
-
-Ac. international de 2006 sur les bois tropicaux
-
-0.921.11
 
 m) encourageant les membres à élaborer des politiques nationales visant à
 l’utilisation durable et à la conservation des forêts productrices de bois
@@ -331,8 +336,6 @@ directifs et les directives techniques pertinentes de l’Organisation.
 3.
 
 Par «membre» il faut entendre un gouvernement, la Communauté européenne ou toute organisation intergouvernementale visée à l’art. 5, qui a
-accepté d’être lié par le présent Accord, que celui-ci soit en vigueur à titre
-provisoire ou à titre définitif.
 
 5
 
@@ -340,6 +343,8 @@ provisoire ou à titre définitif.
 
 Forêts
 
+accepté d’être lié par le présent Accord, que celui-ci soit en vigueur à titre
+provisoire ou à titre définitif.
 4.
 
 Par «membre producteur» il faut entendre tout membre situé entre le tropique du Cancer et le tropique du Capricorne, doté de ressources forestières
@@ -347,7 +352,8 @@ tropicales et/ou exportateur net de bois tropicaux en termes de volume, qui
 est mentionné à l’Annexe A et qui devient partie au présent Accord, ou tout
 membre doté de ressources forestières tropicales et/ou exportateur net de
 bois tropicaux en termes de volume, non mentionné à l’Annexe A et qui
-devient partie à l’Accord et que le Conseil, avec l’assentiment dudit membre, déclare membre producteur.
+devient partie à l’Accord et que le Conseil, avec l’assentiment dudit
+membre, déclare membre producteur.
 
 5.
 
@@ -394,7 +400,7 @@ Cancer et le tropique du Capricorne.
 
 6
 
-Ac. international de 2006 sur les bois tropicaux
+Bois tropicaux. Ac. international de 2006
 
 Chapitre III
 Art. 3
@@ -407,9 +413,8 @@ Siège et structure de l’Organisation internationale des bois tropicaux
 1. L’Organisation internationale des bois tropicaux créée par l’Accord international
 de 1983 sur les bois tropicaux continue d’assurer la mise en œuvre des dispositions
 du présent Accord et d’en surveiller le fonctionnement.
-2. L’Organisation exerce ses fonctions par l’intermédiaire du Conseil institué
-conformément à l’art. 6, des comités et autres organes subsidiaires visés à l’art. 26,
-ainsi que du Directeur exécutif et du personnel.
+2. L’Organisation exerce ses fonctions par l’intermédiaire du Conseil institué conformément à l’art. 6, des comités et autres organes subsidiaires visés à l’art. 26, ainsi
+que du Directeur exécutif et du personnel.
 3. Le siège de l’Organisation est situé en tout temps sur le territoire d’un membre.
 4. L’Organisation a son siège à Yokohama, à moins que le Conseil n’en décide
 autrement par un vote spécial, conformément à l’art. 12.
@@ -504,10 +509,9 @@ Président ou du Vice-Président, ou de l’un et de l’autre.
 4. En cas d’absence temporaire du Président, le Vice-Président assume les fonctions
 de président. En cas d’absence temporaire simultanée du Président et du Vice-Président, ou en cas d’absence de l’un ou de l’autre ou des deux pour la durée du
 mandat restant à courir, le Conseil peut élire de nouveaux titulaires parmi les représentants des membres producteurs ou parmi les représentants des membres
-
 8
 
-Ac. international de 2006 sur les bois tropicaux
+Bois tropicaux. Ac. international de 2006
 
 0.921.11
 
@@ -530,8 +534,7 @@ b)
 
 par une majorité des membres.
 
-3. Les sessions du Conseil ont lieu au siège de l’Organisation à moins que le
-Conseil, par un vote spécial conformément à l’art. 12, n’en décide autrement. A cet
+3. Les sessions du Conseil ont lieu au siège de l’Organisation à moins que le Conseil, par un vote spécial conformément à l’art. 12, n’en décide autrement. A cet
 égard, le Conseil s’efforce de tenir une session sur deux en dehors du siège de
 l’Organisation, de préférence dans un pays producteur.
 4. En examinant la périodicité de ses sessions et le lieu de leur tenue, le Conseil
@@ -543,14 +546,14 @@ Art. 10
 
 Répartition des voix
 
-1. Les membres producteurs détiennent ensemble 1000 voix et les membres
-consommateurs détiennent ensemble 1000 voix.
+1. Les membres producteurs détiennent ensemble 1000 voix et les membres consommateurs détiennent ensemble 1000 voix.
 2. Les voix des membres producteurs sont réparties comme suit:
 a)
 
 400 voix sont réparties également entre les trois régions productrices
 d’Afrique, d’Amérique latine et des Caraïbes et d’Asie-Pacifique. Les voix
-ainsi attribuées à chacune de ces régions sont ensuite réparties également entre les membres producteurs de cette région;
+ainsi attribuées à chacune de ces régions sont ensuite réparties également
+entre les membres producteurs de cette région;
 
 b)
 
@@ -618,7 +621,7 @@ du Conseil.
 
 10
 
-Ac. international de 2006 sur les bois tropicaux
+Bois tropicaux. Ac. international de 2006
 
 Art. 12
 
@@ -646,7 +649,8 @@ la séance ni le lendemain, le quorum est constitué les jours suivants de la se
 la présence de la majorité des membres de chaque catégorie visée à l’art. 4, sous
 réserve que les membres ainsi présents détiennent la majorité du total des voix dans
 leur catégorie.
-3. Tout membre représenté conformément au par. 2 de l’art. 11 est considéré comme présent.
+3. Tout membre représenté conformément au par. 2 de l’art. 11 est considéré
+comme présent.
 Art. 14
 
 Le Directeur exécutif et le personnel
@@ -719,7 +723,7 @@ qui doivent être approuvés par le Conseil, touchant les pouvoirs, privilèges 
 question conclut aussitôt que possible, avec l’Organisation, un accord de siège qui
 doit être approuvé par le Conseil. En attendant la conclusion de cet accord, l’Orga12
 
-Ac. international de 2006 sur les bois tropicaux
+Bois tropicaux. Ac. international de 2006
 
 0.921.11
 
@@ -839,7 +843,8 @@ quelconque ni la nouvelle répartition des voix qui en résulte.
 que ce membre doit détenir et de la fraction non écoulée de l’exercice biennal en
 cours, mais les contributions demandées aux autres membres pour l’exercice biennal
 en cours ne s’en trouvent pas changées.
-7. Les contributions au compte administratif sont exigibles le premier jour de chaque exercice. Les contributions des membres pour l’exercice biennal au cours
+7. Les contributions au compte administratif sont exigibles le premier jour de
+chaque exercice. Les contributions des membres pour l’exercice biennal au cours
 duquel ils deviennent membres de l’Organisation sont exigibles à la date à laquelle
 ils deviennent membres.
 8. Si un membre n’a pas versé intégralement sa contribution au compte administratif dans les quatre mois qui suivent la date à laquelle elle est exigible en vertu du
@@ -847,12 +852,11 @@ par. 7 du présent article, le Directeur exécutif lui demande d’en effectuer 
 le plus tôt possible. Si ce membre n’a toujours pas versé sa contribution dans les
 14
 
-Ac. international de 2006 sur les bois tropicaux
+Bois tropicaux. Ac. international de 2006
 
 0.921.11
 
-deux mois qui suivent cette demande, il est prié d’indiquer les raisons pour lesquelles il n’a pas pu en effectuer le paiement. S’il n’a toujours pas versé sa contribution
-sept mois après la date à laquelle elle est exigible, son droit de vote est suspendu
+deux mois qui suivent cette demande, il est prié d’indiquer les raisons pour lesquelles il n’a pas pu en effectuer le paiement. S’il n’a toujours pas versé sa contribution sept mois après la date à laquelle elle est exigible, son droit de vote est suspendu
 jusqu’au versement intégral de sa contribution, à moins que le Conseil, par un vote
 spécial conformément à l’art. 12, n’en décide autrement. Si un membre n’a pas versé
 l’intégralité de sa contribution pendant deux années consécutives, compte tenu des
@@ -963,7 +967,7 @@ avant-projets et projets répondant aux fins énoncées au par. 1 du présent ar
 approuvés conformément aux art. 24 et 25.
 16
 
-Ac. international de 2006 sur les bois tropicaux
+Bois tropicaux. Ac. international de 2006
 
 0.921.11
 
@@ -985,8 +989,7 @@ des besoins des membres pour mettre en œuvre des programmes de gestion
 durable des forêts.
 
 5. Le Directeur exécutif aide à élaborer des propositions de projet conformément à
-l’art. 25, et s’attache à rechercher, aux conditions et selon les modalités que le
-Conseil peut fixer, un financement adéquat et sûr pour les projets approuvés par le
+l’art. 25, et s’attache à rechercher, aux conditions et selon les modalités que le Conseil peut fixer, un financement adéquat et sûr pour les projets approuvés par le
 Conseil.
 6. Les membres s’efforcent de reconstituer les ressources du Fonds pour le Partenariat de Bali à un niveau suffisant afin de contribuer à la réalisation des objectifs du
 Fonds.
@@ -1068,7 +1071,7 @@ cycle de projets. Il peut aussi prendre les mesures qui s’imposent en décidan
 
 18
 
-Ac. international de 2006 sur les bois tropicaux
+Bois tropicaux. Ac. international de 2006
 
 0.921.11
 
@@ -1201,7 +1204,7 @@ b)
 
 les flux de ressources et les besoins en ce qui concerne les objectifs, les critères et les directives fixés par l’Organisation.
 
-Ac. international de 2006 sur les bois tropicaux
+Bois tropicaux. Ac. international de 2006
 
 0.921.11
 
@@ -1247,10 +1250,8 @@ Mesures différenciées et correctives et mesures spéciales
 
 1. Les membres consommateurs qui sont des pays en développement et dont les
 intérêts sont lésés par des mesures prises en application du présent Accord peuvent
-demander au Conseil des mesures différenciées et correctives appropriées. Le
-Conseil envisage de prendre des mesures appropriées conformément aux par. 3 et 4
-de la section III de la résolution 93 (IV) de la Conférence des Nations Unies sur le
-commerce et le développement.
+demander au Conseil des mesures différenciées et correctives appropriées. Le Conseil envisage de prendre des mesures appropriées conformément aux par. 3 et 4 de la
+section III de la résolution 93 (IV) de la Conférence des Nations Unies sur le commerce et le développement.
 
 21
 
@@ -1313,7 +1314,7 @@ précisées la nature et l’étendue de ses compétences sur les questions rég
 présent Accord, et elle informe le dépositaire de toute modification ultérieure substantielle de ses compétences. Lorsque l’organisation considérée déclare que toutes
 22
 
-Ac. international de 2006 sur les bois tropicaux
+Bois tropicaux. Ac. international de 2006
 
 0.921.11
 
@@ -1357,8 +1358,7 @@ du total des voix attribuées conformément à l’Annexe A du présent Accord e
 gouvernements de consommateurs mentionnés à l’Annexe B et représentant au
 moins 50 % du volume mondial des importations de bois tropicaux enregistré en
 2005, année de référence, ont signé définitivement l’Accord ou l’ont ratifié, accepté
-ou approuvé conformément au par. 2 de l’art. 36 ou ont notifié au dépositaire
-conformément à l’art. 38 qu’ils appliqueront le présent Accord à titre provisoire.
+ou approuvé conformément au par. 2 de l’art. 36 ou ont notifié au dépositaire conformément à l’art. 38 qu’ils appliqueront le présent Accord à titre provisoire.
 3. Si les conditions d’entrée en vigueur prévues au par. 1 ou au par. 2 du présent
 article ne sont pas remplies le 1er septembre 2008, le Secrétaire général de l’Organisation des Nations Unies invite les gouvernements qui ont signé définitivement le
 présent Accord ou l’ont ratifié, accepté ou approuvé conformément au par. 2 de
@@ -1414,7 +1414,7 @@ vigueur de celui-ci, en notifiant son retrait par écrit au dépositaire. Il inf
 
 24
 
-Ac. international de 2006 sur les bois tropicaux
+Bois tropicaux. Ac. international de 2006
 
 0.921.11
 
@@ -1515,15 +1515,16 @@ en arabe, en chinois, en espagnol, en français et en russe faisant également f
 
 0.921.11
 
-Ac. international de 2006 sur les bois tropicaux
+Bois tropicaux. Ac. international de 2006
 
 Annexe A
 
-Liste des gouvernements participant à la Conférence des Nations Unies
-pour la négociation d’un accord destiné à succéder à l’Accord
-international de 1994 sur les bois tropicaux qui sont des membres
-producteurs potentiels aux termes de l’art. 2 (Définitions) et attribution
-indicative des voix conformément à l’art. 10 (Répartition des voix)
+Liste des gouvernements participant à la Conférence des Nations
+Unies pour la négociation d’un accord destiné à succéder à
+l’Accord international de 1994 sur les bois tropicaux qui sont des
+membres producteurs potentiels aux termes de l’art. 2
+(Définitions) et attribution indicative des voix conformément à
+l’art. 10 (Répartition des voix)
 Membres
 
 Total des voix
@@ -1557,6 +1558,13 @@ Papouasie-Nouvelle-Guinée*
 Philippines*
 Thaïlande*
 Vanuatu*
+Amérique latine et Caraïbes
+Barbade
+Bolivie*
+Brésil*
+Colombie*
+Costa Rica
+Equateur*
 
 18
 17
@@ -1583,27 +1591,19 @@ Vanuatu*
 14
 16
 14
-
+362
+7
+19
+157
+19
+7
+11
 27
 
 0.921.11
 
-Forêts
-
 Membres
 
-Total des voix
-
-Amérique latine et Caraïbes
-
-362
-
-Barbade
-Bolivie*
-Brésil*
-Colombie*
-Costa Rica
-Equateur*
 Guatemala*
 Guyana*
 Haïti
@@ -1617,13 +1617,15 @@ République dominicaine
 Suriname*
 Trinité-et-Tobago*
 Venezuela*
+Total
+*
 
-7
-19
-157
-19
-7
-11
+28
+
+Forêts
+
+Total des voix
+
 8
 12
 7
@@ -1637,25 +1639,19 @@ Venezuela*
 10
 7
 18
-
-Total
-*
-
-28
-
 1000
 
 Membre de l’Accord international de 1994 sur les bois tropicaux
 
-Ac. international de 2006 sur les bois tropicaux
+Bois tropicaux. Ac. international de 2006
 
 0.921.11
 Annexe B
 
-Liste des gouvernements participant à la Conférence des Nations Unies
-pour la négociation d’un accord destiné à succéder à l’Accord
-international de 1994 sur les bois tropicaux qui sont des membres
-consommateurs potentiels aux termes de l’art. 2 (Définitions)
+Liste des gouvernements participant à la Conférence des Nations
+Unies pour la négociation d’un accord destiné à succéder à
+l’Accord international de 1994 sur les bois tropicaux qui sont des
+membres consommateurs potentiels aux termes de l’art. 2 (Définitions)
 Albanie
 Algérie
 Australie*
@@ -1689,25 +1685,31 @@ Jamahiriya arabe libyenne
 Japon*
 Lesotho
 Maroc
-Népal*
 29
 
 0.921.11
-
-Forêts
-
+Népal*
 Nouvelle-Zélande*
 Norvège*
 République de Corée*
 Suisse*
 *
 
+30
+
 Membre de l’Accord international de 1994 sur les bois tropicaux
 
-Champ d’application le 17 avril 20138
+Forêts
+
+0.921.11
+
+Bois tropicaux. Ac. international de 2006
+
+Champ d’application le 11 novembre 20148
 Etats parties
 
 Ratification
+Adhésion (A)
 Signature sans
 réserve de ratification
 (Si)
@@ -1720,6 +1722,7 @@ Australie
 Belgiquea
 Bulgarie
 Bénin
+Brésil
 Cambodge
 Cameroun
 Chineb
@@ -1729,6 +1732,7 @@ Colombie
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
+Costa Rica
 Côte d’Ivoire
 Danemarkc
 Equateur
@@ -1744,6 +1748,13 @@ Grèce
 Guatemala
 Guyana
 Honduras
+Hongrie
+Inde
+Indonésie
+Irlande
+Italie
+Japon
+Lettonie
 
 26 octobre
 17 décembre
@@ -1751,6 +1762,7 @@ Honduras
 25 avril
 17 décembre
 7 décembre
+18 octobre
 15 juillet
 21 août
 14 décembre
@@ -1760,6 +1772,7 @@ Honduras
 2 décembre
 21 juillet
 3 février
+1er novembre
 31 octobre
 18 novembre
 5 novembre
@@ -1775,6 +1788,13 @@ Honduras
 3 février
 2 décembre
 14 novembre
+28 mars
+25 juillet
+31 mars
+17 décembre
+23 septembre
+31 août
+15 décembre
 
 7 décembre
 7 décembre
@@ -1782,6 +1802,7 @@ Honduras
 1er janvier
 7 décembre
 7 décembre
+18 octobre
 7 décembre
 7 décembre
 7 décembre
@@ -1791,6 +1812,7 @@ Honduras
 7 décembre
 7 décembre
 7 décembre
+1er novembre
 7 décembre
 7 décembre
 7 décembre
@@ -1800,6 +1822,13 @@ Honduras
 7 décembre
 7 décembre
 7 décembre
+7 décembre
+7 décembre
+7 décembre
+7 décembre
+7 décembre
+7 décembre
+28 mars
 7 décembre
 7 décembre
 7 décembre
@@ -1809,16 +1838,13 @@ Honduras
 
 8
 
-30
-
-RO 2012 551, 2013 1301.
-
 2011 Si
 2009
 2008
 2008 Si
 2009
 2011 Si
+2013
 2009
 2009
 2009
@@ -1828,6 +1854,7 @@ RO 2012 551, 2013 1301.
 2010
 2010
 2009 Si
+2013 A
 2008
 2009 Si
 2008
@@ -1843,6 +1870,13 @@ RO 2012 551, 2013 1301.
 2011
 2008 Si
 2011
+2012
+2008
+2009
+2009
+2009
+2007
+2010
 
 2011
 2011
@@ -1850,8 +1884,13 @@ RO 2012 551, 2013 1301.
 1000
 2011
 2011
+2013
 2011
 2011
+2011
+2011
+2011
+2013
 2011
 2011
 2011
@@ -1871,30 +1910,32 @@ RO 2012 551, 2013 1301.
 2011
 2011
 2011
+2012
 2011
 2011
 2011
+2011
+2011
+2011
+
+RO 2012 551, 2013 1301, 2014 4433.
+
+31
 
 0.921.11
 
-Ac. international de 2006 sur les bois tropicaux
+Forêts
 
 Etats parties
 
 Ratification
+Adhésion (A)
 Signature sans
 réserve de ratification
 (Si)
 
 Entrée en vigueur
 
-Hongrie
-Inde
-Indonésie
-Irlande
-Italie
-Japon
-Lettonie
 Libéria
 Lituanie
 Luxembourg
@@ -1915,21 +1956,17 @@ Portugal
 Pérou
 Roumanie
 Royaume-Uni
+République centrafricaine
 République tchèque
 Slovaquie
 Slovénie
 Suisse
 Suède
+Suriname
 Trinité-et-Tobago
 Union européenne*
+Vietnam
 
-28 mars
-25 juillet
-31 mars
-17 décembre
-23 septembre
-31 août
-15 décembre
 3 novembre
 17 décembre
 7 juillet
@@ -1950,21 +1987,17 @@ Union européenne*
 16 juin
 17 décembre
 5 mars
+4 novembre
 17 décembre
 17 décembre
 17 décembre
 27 avril
 28 octobre
+28 février
 5 novembre
 28 mars
+10 avril
 
-28 mars
-7 décembre
-7 décembre
-7 décembre
-7 décembre
-7 décembre
-7 décembre
 7 décembre
 7 décembre
 7 décembre
@@ -1985,13 +2018,16 @@ Union européenne*
 7 décembre
 7 décembre
 7 décembre
+4 novembre
 7 décembre
 7 décembre
 7 décembre
 7 décembre
 7 décembre
+28 février
 5 janvier
 28 mars
+10 avril
 
 a
 b
@@ -1999,13 +2035,8 @@ c
 d
 e
 
-2012
-2008
-2009
-2009
-2009
-2007
-2010
+32
+
 2008
 2009
 2010
@@ -2026,48 +2057,16 @@ e
 2010
 2009
 2009
+2014
 2009
 2009
 2009
 2007
 2008
+2014 A
 2012 A
 2012
-
-2012
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2012
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2012
-2012
+2014 A
 
 Déclaration d’application provisoire à partir du 7 décembre 2011.
 L’accord ne s’applique pas à Hong Kong.
@@ -2075,10 +2074,33 @@ L’accord ne s’applique pas aux îles Féroé et à Groënland.
 L’accord ne s’applique pas aux Tokélaou.
 Pour le Royaume en Europe.
 
-31
-
-0.921.11
-
-32
-
-Forêts
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2012
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2014
+2011
+2011
+2011
+2011
+2011
+2014
+2012
+2012
+2014

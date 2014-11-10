@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/85"
 title: "Accordo internazionale del 2006 sui legni tropicali del 27 gennaio 2006 (con all.)"
 lang: "it"
-version: "2013-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20130417/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-85-20130417-it-pdf-a.pdf"
+version: "2014-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20141111/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-85-20141111-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 12 marzo 20072
 Ratificato dalla Svizzera con strumento depositato il 27 aprile 2007
 Entrato in vigore per la Svizzera il 7 dicembre 2011
 
-(Stato 17 aprile 2013)
+(Stato 11 novembre 2014)
 
 Preambolo
 Le parti contraenti del presente accordo,
@@ -46,8 +46,6 @@ di principio, non vincolante sotto il profilo giuridico ma facente testo, per un
 consenso mondiale sulla gestione, la conservazione e lo sfruttamento ecologicamente sostenibile di tutti i tipi di foreste, ai capitoli pertinenti
 dell’agenda 21 adottata dalla conferenza delle Nazioni Unite sull’ambiente e
 lo sviluppo svoltasi a Rio de Janeiro nel giugno 1992, alla convenzione quadro delle Nazioni Unite sui cambiamenti climatici5, alla convenzione delle
-Nazioni Unite sulla biodiversità6 e alla convenzione delle Nazioni Unite
-sulla lotta contro la desertificazione7;
 
 RU 2012 551; FF 2007 853
 1
@@ -61,20 +59,21 @@ RU 2012 549
 [RU 1998 1206]
 5
 RS 0.814.01
-6
-RS 0.451.43
-7
-RS 0.451.1
 
 1
 
 0.921.11
 
+Foreste
+
+Nazioni Unite sulla biodiversità6 e alla convenzione delle Nazioni Unite
+sulla lotta contro la desertificazione7;
+
+6
+7
 8
 
 2
-
-Foreste
 
 d)
 
@@ -128,15 +127,18 @@ ricordando che il buon governo, disposizioni chiare in materia di proprietà
 fondiaria e il coordinamento intersettoriale possono contribuire alla gestione
 sostenibile delle foreste e alle esportazioni di legname ottenuto legalmente;
 
+RS 0.451.43
+RS 0.451.1
+RS 0.120
+
+Legni tropicali. Acc. internazionale del 2006
+
 l)
+
+0.921.11
 
 riconoscendo l’importanza della collaborazione tra i membri, le organizzazioni internazionali, il settore privato e la società civile, comprese le comunità indigene e locali nonché le altre parti interessate a promuovere la
 gestione sostenibile delle foreste;
-RS 0.120
-
-Acc. internazionale del 2006 sui legni tropicali
-
-0.921.11
 
 m) riconoscendo inoltre l’importanza di tale collaborazione per migliorare
 l’applicazione della legislazione forestale e promuovere il commercio di
@@ -197,16 +199,15 @@ gli aspetti pertinenti dell’economia mondiale del legname;
 b)
 
 offrendo un forum di consultazione al fine di promuovere pratiche di commercio del legname non discriminatorie;
-
-c)
-
-contribuendo allo sviluppo sostenibile e alla riduzione della povertà;
-
 3
 
 0.921.11
 
 Foreste
+
+c)
+
+contribuendo allo sviluppo sostenibile e alla riduzione della povertà;
 
 d)
 
@@ -267,14 +268,14 @@ gestione sostenibile delle loro foreste tropicali;
 
 m) incoraggiando i membri a elaborare politiche nazionali volte a garantire
 l’utilizzazione e la conservazione sostenibili delle foreste produttrici di
-legname, nonché a mantenere l’equilibrio ecologico, nell’ambito del commercio dei legni tropicali;
 
 4
 
-Acc. internazionale del 2006 sui legni tropicali
+Legni tropicali. Acc. internazionale del 2006
 
 0.921.11
 
+legname, nonché a mantenere l’equilibrio ecologico, nell’ambito del commercio dei legni tropicali;
 n)
 
 potenziando la capacità dei membri di migliorare l’applicazione della legislazione forestale e la governance nel settore, sostenendoli nella lotta contro
@@ -336,15 +337,15 @@ sia in vigore a titolo provvisorio o definitivo;
 
 per «membro produttore» si intende qualsiasi membro situato tra il tropico
 del Cancro e il tropico del Capricorno dotato di foreste tropicali e/o esportatore netto di legni tropicali in termini di volume, purché sia menzionato
-nell’allegato A e sia parte contraente del presente accordo, oppure qualsiasi
-membro non menzionato nell’allegato A, dotato di foreste tropicali e/o
-esportatore netto di legni tropicali in termini di volume, che diventi parte
 5
 
 0.921.11
 
 Foreste
 
+nell’allegato A e sia parte contraente del presente accordo, oppure qualsiasi
+membro non menzionato nell’allegato A, dotato di foreste tropicali e/o
+esportatore netto di legni tropicali in termini di volume, che diventi parte
 contraente del presente accordo e che il Consiglio, con il benestare di detto
 membro, dichiari membro produttore;
 5.
@@ -388,6 +389,12 @@ internazionali e diffusamente negoziata nelle principali borse valori;
 lettera b), per «risorse delle foreste tropicali» si intendono popolamenti naturali a densità colma e piantagioni forestali, situati tra il tropico del Cancro e
 il tropico del Capricorno.
 
+6
+
+Legni tropicali. Acc. internazionale del 2006
+
+0.921.11
+
 Capitolo III: Organizzazione e amministrazione
 Art. 3
 
@@ -396,13 +403,6 @@ Sede e struttura dell’Organizzazione internazionale dei legni tropicali
 1. L’Organizzazione internazionale dei legni tropicali, istituita mediante l’accordo
 internazionale del 1983 sui legni tropicali, continua a far applicare le disposizioni
 del presente accordo e a sorvegliarne il funzionamento.
-
-6
-
-Acc. internazionale del 2006 sui legni tropicali
-
-0.921.11
-
 2. L’Organizzazione esercita le proprie funzioni tramite il Consiglio istituito a
 norma dell’articolo 6, tramite i comitati e gli altri organi ausiliari di cui all’articolo 26, nonché tramite il direttore esecutivo e il personale.
 3. La sede dell’Organizzazione è comunque situata sul territorio di un membro.
@@ -440,6 +440,12 @@ organizzazioni intergovernative di cui al paragrafo 1 dispongono di un numero di
 voti pari al totale dei voti attribuibili ai rispettivi Stati membri che sono parti contraenti dell’accordo a norma dell’articolo 10. In tali casi, gli Stati membri di dette
 organizzazioni non sono autorizzati ad esercitare singolarmente il diritto di voto.
 
+7
+
+0.921.11
+
+Foreste
+
 Capitolo IV: Consiglio internazionale dei legni tropicali
 Art. 6
 
@@ -451,13 +457,7 @@ tropicali, costituito da tutti i membri dell’Organizzazione.
 designare supplenti e consiglieri per partecipare alle sessioni del Consiglio.
 3. Il supplente è autorizzato ad agire e a votare in nome del rappresentante in
 assenza di quest’ultimo o in circostanze speciali.
-
-7
-
-0.921.11
 Art. 7
-
-Foreste
 
 Poteri e funzioni del Consiglio
 
@@ -500,16 +500,20 @@ oppure in caso di assenza dell’uno o dell’altro o di ambedue per il periodo 
 del mandato, il Consiglio può eleggere nuovi titolari tra i rappresentanti dei membri
 produttori e/o tra i rappresentanti dei membri consumatori, a seconda dei casi, a titolo
 provvisorio oppure per il periodo rimanente del mandato dei predecessori.
+
+8
+
+Legni tropicali. Acc. internazionale del 2006
+
 Art. 9
+
+0.921.11
 
 Sessioni del Consiglio
 
 1. Il Consiglio si riunisce di norma in sessione ordinaria almeno una volta l’anno.
 2. Il Consiglio si riunisce in sessione straordinaria di propria iniziativa oppure su
 richiesta di un membro o del direttore esecutivo, d’intesa con il presidente e il vicepresidente del Consiglio, nonché:
-
-8
-
 a)
 
 della maggioranza dei membri produttori o della maggioranza dei membri
@@ -518,10 +522,6 @@ consumatori; oppure
 b)
 
 della maggioranza dei membri.
-
-Acc. internazionale del 2006 sui legni tropicali
-
-0.921.11
 
 3. Le sessioni del Consiglio si tengono presso la sede dell’Organizzazione, a meno
 che il Consiglio non disponga altrimenti con voto speciale in conformità
@@ -564,13 +564,6 @@ Africa: il primo voto al membro produttore che detiene il maggior numero di voti
 calcolati a norma del paragrafo 2, il secondo al membro produttore che occupa il
 secondo posto per numero di voti, e così di seguito fino a quando siano stati ripartiti
 tutti i voti rimanenti.
-4. Fatto salvo il paragrafo 5, i voti dei membri consumatori sono ripartiti come
-segue: ogni membro consumatore dispone di dieci voti di base; i voti rimanenti sono
-ripartiti tra i membri consumatori proporzionalmente al volume medio delle rispettive importazioni nette di legni tropicali nel corso del periodo di cinque anni che
-comincia sei anni civili prima della ripartizione dei voti.
-5. I voti assegnati a un membro consumatore per un dato biennio non superano il
-5 per cento dei voti assegnati allo stesso membro consumatore nel biennio precedente. I voti in eccesso sono ridistribuiti tra i membri consumatori proporzionalmente al volume medio delle loro importazioni nette di legni tropicali nel corso del
-periodo di cinque anni che comincia sei anni civili prima della ripartizione dei voti.
 
 9
 
@@ -578,6 +571,13 @@ periodo di cinque anni che comincia sei anni civili prima della ripartizione dei
 
 Foreste
 
+4. Fatto salvo il paragrafo 5, i voti dei membri consumatori sono ripartiti come
+segue: ogni membro consumatore dispone di dieci voti di base; i voti rimanenti sono
+ripartiti tra i membri consumatori proporzionalmente al volume medio delle rispettive importazioni nette di legni tropicali nel corso del periodo di cinque anni che
+comincia sei anni civili prima della ripartizione dei voti.
+5. I voti assegnati a un membro consumatore per un dato biennio non superano il
+5 per cento dei voti assegnati allo stesso membro consumatore nel biennio precedente. I voti in eccesso sono ridistribuiti tra i membri consumatori proporzionalmente al volume medio delle loro importazioni nette di legni tropicali nel corso del
+periodo di cinque anni che comincia sei anni civili prima della ripartizione dei voti.
 6. Se lo ritiene necessario, il Consiglio, con voto speciale in conformità dell’articolo 12, può adeguare la percentuale minima richiesta ai membri consumatori per un
 voto speciale.
 7. All’inizio della prima sessione di ciascun biennio finanziario, il Consiglio procede alla ripartizione dei voti in conformità delle disposizioni del presente articolo.
@@ -610,6 +610,12 @@ Decisioni e raccomandazioni del Consiglio
 2. Se il consensus non può essere raggiunto, il Consiglio adotta tutte le decisioni e
 raccomandazioni con voto a maggioranza semplice ripartita, salvo i casi per cui il
 presente accordo prevede un voto speciale.
+10
+
+Legni tropicali. Acc. internazionale del 2006
+
+0.921.11
+
 3. Quando un membro si avvale delle disposizioni dell’articolo 11, paragrafo 2, e i
 suoi voti sono espressi in una riunione del Consiglio, tale membro è considerato
 come presente e votante ai sensi del paragrafo 1.
@@ -619,13 +625,6 @@ Quorum per il Consiglio
 
 1. Per le riunioni del Consiglio il quorum è determinato dalla presenza della maggioranza dei membri di ciascuna categoria di cui all’articolo 4, a condizione che essi
 detengano almeno due terzi dei voti totali delle rispettive categorie.
-
-10
-
-Acc. internazionale del 2006 sui legni tropicali
-
-0.921.11
-
 2. Qualora non si raggiunga il quorum in conformità del paragrafo 1 del presente
 articolo nel giorno stabilito per la riunione e nel giorno successivo, nei giorni successivi della riunione il quorum è determinato dalla presenza della maggioranza dei
 membri di ciascuna categoria di cui all’articolo 4, a condizione che detti membri
@@ -661,7 +660,13 @@ Cooperazione e coordinamento con altre organizzazioni
 1. Nel perseguire gli obiettivi dell’accordo, il Consiglio prende tutte le misure
 opportune per favorire le consultazioni e la cooperazione con le Nazioni Unite e i
 suoi organi e istituti specializzati, in particolare la Conferenza delle Nazioni Unite
-per il commercio e lo sviluppo (UNCTAD) e altre organizzazioni e istituzioni internazionali e regionali competenti, nonché con il settore privato, le organizzazioni non
+per il commercio e lo sviluppo (UNCTAD) e altre organizzazioni e istituzioni inter11
+
+0.921.11
+
+Foreste
+
+nazionali e regionali competenti, nonché con il settore privato, le organizzazioni non
 governative e la società civile.
 2. Per quanto possibile, l’Organizzazione si avvale delle strutture, dei servizi e delle
 competenze delle organizzazioni intergovernative, governative e non governative
@@ -669,12 +674,7 @@ nonché della società civile e del settore privato, onde evitare una duplicazio
 sforzi intrapresi per il conseguimento degli obiettivi del presente accordo e rafforzare al contempo la complementarità e l’efficacia delle loro attività.
 3. L’Organizzazione si avvale pienamente delle agevolazioni del Fondo comune per
 i prodotti di base.
-11
-
-0.921.11
 Art. 16
-
-Foreste
 
 Ammissione di osservatori
 
@@ -714,13 +714,13 @@ b)
 se la sede dell’Organizzazione viene trasferita al di fuori del territorio del
 governo ospite; oppure
 
+Legni tropicali. Acc. internazionale del 2006
+
 c)
 
-se l’Organizzazione cessa di esistere.
-
-Acc. internazionale del 2006 sui legni tropicali
-
 0.921.11
+
+se l’Organizzazione cessa di esistere.
 
 Capitolo VI: Disposizioni finanziarie
 Art. 18
@@ -775,15 +775,14 @@ nel modo seguente:
 a)
 
 le spese di cui al paragrafo 2, lettera a), sono suddivise equamente tra i
-membri produttori e i membri consumatori e sono calcolate in base alla proporzione esistente tra il numero di voti di ciascun membro rispetto al totale
-dei voti dell’insieme dei membri;
-
-13
+membri produttori e i membri consumatori e sono calcolate in base alla pro13
 
 0.921.11
 
 Foreste
 
+porzione esistente tra il numero di voti di ciascun membro rispetto al totale
+dei voti dell’insieme dei membri;
 b)
 
 le spese di cui al paragrafo 2, lettera b), sono suddivise tra i membri in una
@@ -834,7 +833,7 @@ comunque tenuto a versare il proprio contributo.
 
 14
 
-Acc. internazionale del 2006 sui legni tropicali
+Legni tropicali. Acc. internazionale del 2006
 
 Art. 20
 
@@ -961,7 +960,7 @@ produttori per conseguire gli obiettivi del Fondo.
 
 16
 
-Acc. internazionale del 2006 sui legni tropicali
+Legni tropicali. Acc. internazionale del 2006
 
 Art. 22
 
@@ -1069,7 +1068,7 @@ compreso sulla produzione e sul commercio dei legni tropicali, sulle tendenze e 
 disparità tra dati nonché di informazioni relative ai legni non tropicali e alla gestione
 18
 
-Acc. internazionale del 2006 sui legni tropicali
+Legni tropicali. Acc. internazionale del 2006
 
 0.921.11
 
@@ -1180,7 +1179,7 @@ esonero.
 
 20
 
-Acc. internazionale del 2006 sui legni tropicali
+Legni tropicali. Acc. internazionale del 2006
 
 Art. 31
 
@@ -1294,7 +1293,7 @@ e dieci governi di paesi consumatori elencati nell’allegato B che rappresentan
 60 per cento del volume globale di importazioni di legni tropicali nell’anno di
 22
 
-Acc. internazionale del 2006 sui legni tropicali
+Legni tropicali. Acc. internazionale del 2006
 
 0.921.11
 
@@ -1393,7 +1392,7 @@ dell’esclusione dal presente accordo a norma dell’articolo 42.
 2. Il Consiglio conserva tutti i contributi versati sui conti finanziari istituiti in conformità dell’articolo 18 da un membro che cessi di far parte del presente accordo.
 24
 
-Acc. internazionale del 2006 sui legni tropicali
+Legni tropicali. Acc. internazionale del 2006
 
 0.921.11
 
@@ -1458,7 +1457,7 @@ lingua araba, cinese, francese, inglese, russa e spagnola fanno tutti egualmente
 
 0.921.11
 
-Acc. internazionale del 2006 sui legni tropicali
+Legni tropicali. Acc. internazionale del 2006
 
 Allegato A
 
@@ -1490,16 +1489,6 @@ Repubblica del Congo*
 Ruanda
 Togo*
 Asia-Pacifico
-Cambogia*
-Figi*
-Filippine*
-India*
-Indonesia*
-Malaysia*
-Myanmar*
-Papua Nuova Guinea*
-Thailandia*
-Vanuatu*
 
 18
 17
@@ -1516,6 +1505,18 @@ Vanuatu*
 17
 17
 389
+
+Cambogia*
+Figi*
+Filippine*
+India*
+Indonesia*
+Malaysia*
+Myanmar*
+Papua Nuova Guinea*
+Thailandia*
+Vanuatu*
+
 15
 14
 14
@@ -1527,16 +1528,6 @@ Vanuatu*
 16
 14
 
-27
-
-0.921.11
-
-Foreste
-
-Membri
-
-Totale dei voti
-
 America Latina/Caraibi
 
 362
@@ -1547,6 +1538,19 @@ Brasile*
 Colombia*
 Costa Rica
 Ecuador*
+
+7
+19
+157
+19
+7
+11
+27
+
+0.921.11
+
+Membri
+
 Guatemala*
 Guyana*
 Haiti
@@ -1560,13 +1564,15 @@ Repubblica dominicana
 Suriname*
 Trinidad e Tobago*
 Venezuela*
+Totale
+*
 
-7
-19
-157
-19
-7
-11
+28
+
+Foreste
+
+Totale dei voti
+
 8
 12
 7
@@ -1580,17 +1586,11 @@ Venezuela*
 10
 7
 18
-
-Totale
-*
-
-28
-
 1000
 
 Membro dell’accordo internazionale del 1994 sui legni tropicali
 
-Acc. internazionale del 2006 sui legni tropicali
+Legni tropicali. Acc. internazionale del 2006
 
 0.921.11
 Allegato B
@@ -1650,23 +1650,28 @@ Foreste
 
 0.921.11
 
-Acc. internazionale del 2006 sui legni tropicali
+Legni tropicali. Acc. internazionale del 2006
 
-Campo d’applicazione il 17 aprile 20139
+Campo d’applicazione l’11 novembre 20149
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
+
+Entrata in vigore
 
 Albania
 Australia
 Austria
 Benin
+Brasile
 Bulgaria
 Cambogia
 Camerun
 Ceca, Repubblica
+Centrafricana, Repubblica
 Cinab
 Macao
 Cipro
@@ -1675,6 +1680,7 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa d’Avorio
+Costa Rica
 Danimarcac
 Ecuador
 Estonia
@@ -1694,176 +1700,110 @@ India
 Indonesia
 Irlanda
 Italia
-Lettonia
-Liberia
-Lituania
-Lussemburgo
 
 26 ottobre
-24 settembre
+2011 F
+24 settembre 2008
 3 febbraio
-7 dicembre
-17 dicembre
+2010
+7 dicembre 2011 F
+18 ottobre
+2013
+17 dicembre 2009
 15 luglio
+2009
 21 agosto
-17 dicembre
-14 dicembre
-14 dicembre
+2009
+17 dicembre 2009
+4 novembre 2014
+14 dicembre 2009
+14 dicembre 2009
 9 luglio
+2010
 15 marzo
-2 dicembre
+2013
+2 dicembre 2010
 21 luglio
+2010
 3 febbraio
+2009 F
 31 ottobre
-18 novembre
-5 novembre
+2008
+1° novembre 2013 A
+18 novembre 2009 F
+5 novembre 2008
 9 agosto
+2011
 23 aprile
+2010
 8 luglio
-17 dicembre
+2009
+17 dicembre 2009
 7 aprile
-11 novembre
-17 dicembre
+2010
+11 novembre 2008
+17 dicembre 2009
 7 ottobre
+2008 F
 31 agosto
+2007
 21 ottobre
+2011
 3 febbraio
-2 dicembre
-14 novembre
+2011
+2 dicembre 2008 F
+14 novembre 2011
 25 luglio
+2008
 31 marzo
-17 dicembre
-23 settembre
-15 dicembre
-3 novembre
-17 dicembre
-7 luglio
+2009
+17 dicembre 2009
+23 settembre 2009
+
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+18 ottobre
+2013
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+4 novembre 2014
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+15 marzo
+2013
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+1° novembre 2013
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
+7 dicembre 2011
 
 9
 
-Entrata in vigore
-
-2011 F
-2008
-2010
-2011 F
-2009
-2009
-2009
-2009
-2009
-2009
-2010
-2013
-2010
-2010
-2009 F
-2008
-2009 F
-2008
-2011
-2010
-2009
-2009
-2010
-2008
-2009
-2008 F
-2007
-2011
-2011
-2008 F
-2011
-2008
-2009
-2009
-2009
-2010
-2008
-2009
-2010
-
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-15 marzo
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-7 dicembre
-
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2013
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-
-RU 2012 551 e 2013 1301.
+RU 2012 551, 2013 1301 e 2014 4433.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1876,9 +1816,14 @@ Foreste
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
+Lettonia
+Liberia
+Lituania
+Lussemburgo
 Malaysia
 Mali
 Malta
@@ -1899,12 +1844,18 @@ Slovacchia
 Slovenia
 Spagna
 Stati Uniti
+Suriname
 Svezia
 Svizzera
 Trinidad e Tobago
 Ungheria
 Unione europea*
+Vietnam
 
+15 dicembre
+3 novembre
+17 dicembre
+7 luglio
 28 settembre
 25 ottobre
 18 novembre
@@ -1925,11 +1876,13 @@ Unione europea*
 17 dicembre
 17 dicembre
 27 aprile
+28 febbraio
 28 ottobre
 27 aprile
 5 novembre
 28 marzo
 28 marzo
+10 aprile
 
 *
 
@@ -1943,6 +1896,10 @@ e
 
 Entrata in vigore
 
+2010
+2008
+2009
+2010
 2007
 2010
 2010 F
@@ -1963,12 +1920,18 @@ Entrata in vigore
 2009
 2009
 2007 F
+2014 A
 2008
 2007
 2012 A
 2012
 2012
+2014 A
 
+7 dicembre
+7 dicembre
+7 dicembre
+7 dicembre
 7 dicembre
 7 dicembre
 7 dicembre
@@ -1989,37 +1952,45 @@ Entrata in vigore
 7 dicembre
 7 dicembre
 7 dicembre
+28 febbraio
 7 dicembre
 7 dicembre
 5 gennaio
 28 marzo
 28 marzo
+10 aprile
 
 2011
 2011
 2011
 2011
-2012
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
 2011
 2011
 2011
 2011
 2012
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2011
+2014
+2011
+2011
 2012
 2012
+2012
+2014
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU.
