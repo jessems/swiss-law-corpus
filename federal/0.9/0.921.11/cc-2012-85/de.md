@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/85"
 title: "Internationales Tropenholz-Übereinkommen von 2006 vom 27. Januar 2006 (mit Anlagen)"
 lang: "de"
-version: "2013-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20130417/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-85-20130417-de-pdf-a.pdf"
+version: "2014-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20141111/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-85-20141111-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 12. März 20072
 Schweizerische Ratifikationsurkunde hinterlegt am 27. April 2007
 Für die Schweiz in Kraft getreten am 7. Dezember 2011
 
-(Stand am 17. April 2013)
+(Stand am 11. November 2014)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens,
@@ -41,10 +41,12 @@ c)
 
 sowie eingedenk der Erklärung und des Durchführungsplans von Johannesburg, die vom Weltgipfel für nachhaltige Entwicklung im September 2002
 angenommen wurden, des im Oktober 2000 eingerichteten Waldforums der
-Vereinten Nationen und der damit verbundenen Schaffung der Kooperationspartnerschaft für Wälder, deren Mitglied die Internationale Tropenholzorganisation ist, sowie der Erklärung von Rio über Umwelt und Entwicklung, der nicht rechtsverbindlichen, massgeblichen Darlegung von Grundsätzen eines weltweiten Konsenses über Bewirtschaftung, Erhaltung und
-nachhaltige Entwicklung aller Waldarten, der einschlägigen Kapitel der von
-der Konferenz der Vereinten Nationen für Umwelt und Entwicklung im Juni
-1992 angenommenen Agenda 21, des Rahmenübereinkommens der Vereinten Nationen über Klimaänderungen5, des Übereinkommens über die biologische Vielfalt6 und des Übereinkommens der Vereinten Nationen zur Bekämpfung der Wüstenbildung7;
+Vereinten Nationen und der damit verbundenen Schaffung der Kooperationspartnerschaft für Wälder, deren Mitglied die Internationale Tropenholzorganisation ist, sowie der Erklärung von Rio über Umwelt und Entwicklung, der nicht rechtsverbindlichen, massgeblichen Darlegung von
+Grundsätzen eines weltweiten Konsenses über Bewirtschaftung, Erhaltung
+und nachhaltige Entwicklung aller Waldarten, der einschlägigen Kapitel der
+von der Konferenz der Vereinten Nationen für Umwelt und Entwicklung im
+Juni 1992 angenommenen Agenda 21, des Rahmenübereinkommens der
+Vereinten Nationen über Klimaänderungen5, des Übereinkommens über die
 
 AS 2012 551; BBl 2007 897
 1
@@ -57,20 +59,21 @@ AS 2012 549
 [AS 1998 1206]
 5
 SR 0.814.01
-6
-SR 0.451.43
-7
-SR 0.451.1
 
 1
 
 0.921.11
 
+Forstwesen
+
+biologische Vielfalt6 und des Übereinkommens der Vereinten Nationen zur
+Bekämpfung der Wüstenbildung7;
+
+6
+7
 8
 
 2
-
-Forstwesen
 
 d)
 
@@ -113,15 +116,17 @@ eingedenk der Zusage der Verbrauchermitglieder von Januar 1994, die nachhaltige 
 k)
 
 in Anbetracht der Bedeutung verantwortungsvoller Regierungsführung, eindeutiger Grundbesitzverhältnisse und sektorübergreifender Koordinierung
-für die Erzielung einer nachhaltige Waldbewirtschaftung und von Holzausfuhren aus legalen Quellen;
 
+SR 0.451.43
+SR 0.451.1
 SR 0.120
 
 Internationales Tropenholz-Übereink. von 2006
 
-l)
-
 0.921.11
+
+für die Erzielung einer nachhaltige Waldbewirtschaftung und von Holzausfuhren aus legalen Quellen;
+l)
 
 in Anerkennung der Bedeutung der Zusammenarbeit zwischen den Mitgliedern, den internationalen Organisationen, der Privatwirtschaft und der Zivilgesellschaft einschliesslich der indigenen und örtlichen Bevölkerung und
 den anderen an der Förderung der nachhaltigen Waldbewirtschaftung interessierten Gruppen;
@@ -173,16 +178,17 @@ Zielsetzung
 Ziel des Internationalen Tropenholz-Übereinkommens von 2006 (im Folgenden als
 «Übereinkommen» bezeichnet) ist es, die Ausweitung und Diversifizierung des
 internationalen Handels mit Tropenholz aus nachhaltig bewirtschafteten und legal
-eingeschlagenen Wäldern zu unterstützen und die nachhaltige Bewirtschaftung von
-Tropenholz produzierenden Wäldern zu fördern, indem:
 
 3
 
 0.921.11
 
-4
-
 Forstwesen
+
+eingeschlagenen Wäldern zu unterstützen und die nachhaltige Bewirtschaftung von
+Tropenholz produzierenden Wäldern zu fördern, indem:
+
+4
 
 a)
 
@@ -240,16 +246,16 @@ j)
 die Mitglieder zur Unterstützung und Entwicklung von Tätigkeiten im Bereich Wiederaufforstung sowie Sanierung und Wiederherstellung geschädigter Wälder unter angemessener Berücksichtigung der Interessen der auf die
 Waldvorkommen angewiesenen örtlichen Bevölkerung ermutigt werden;
 
+Internationales Tropenholz-Übereink. von 2006
+
+0.921.11
+
 k)
 
 die Vermarktung und der Vertrieb von Ausfuhren von Tropenholz und Tropenholzerzeugnissen, die aus nachhaltig bewirtschafteten und legal eingeschlagenen Quellen stammen und legal gehandelt werden, einschliesslich der
 Sensibilisierung der Verbraucher, verbessert werden;
 
-Internationales Tropenholz-Übereink. von 2006
-
 l)
-
-0.921.11
 
 das Potenzial der Mitglieder in Bezug auf das Sammeln, Verarbeiten und
 Verbreiten von Statistiken über ihren Holzhandel und von Informationen
@@ -335,8 +341,7 @@ Einverständnis zum Verbrauchermitglied erklärt wird;
 5.
 
 bedeutet «Verbrauchermitglied» ein in Anlage B aufgeführtes, Tropenholz
-einführendes Mitglied, das Vertragspartei dieses Übereinkommens wird,
-oder jedes in Anlage B nicht aufgeführte Tropenholz einführendes Land, das
+einführendes Mitglied, das Vertragspartei dieses Übereinkommens wird, oder jedes in Anlage B nicht aufgeführte Tropenholz einführendes Land, das
 Vertragspartei dieses Übereinkommens wird und vom Rat mit seinem Einverständnis zum Erzeugermitglied erklärt wird;
 
 6.
@@ -357,12 +362,12 @@ und mindestens der Hälfte der anwesenden und abstimmenden Verbrauchermitglieder
 9.
 
 bedeutet «Abstimmung mit einfacher beiderseitiger Mehrheit» eine Abstimmung, die mehr als die Hälfte der von den anwesenden und abstimmenden
-Erzeugermitgliedern abgegebenen und mehr als die Hälfte der von den anwesenden und abstimmenden Verbrauchermitgliedern abgegebenen und getrennt gezählten Stimmen erfordert;
 
 Internationales Tropenholz-Übereink. von 2006
 
 0.921.11
 
+Erzeugermitgliedern abgegebenen und mehr als die Hälfte der von den anwesenden und abstimmenden Verbrauchermitgliedern abgegebenen und getrennt gezählten Stimmen erfordert;
 10. bedeutet «Zweijahreshaushalt» den Zeitraum vom 1. Januar eines Jahres bis
 zum 31. Dezember des darauf folgenden Jahres;
 11. bedeutet «frei konvertierbare Währungen» den Euro, den japanischen Yen,
@@ -392,6 +397,9 @@ Art. 4
 Mitgliedschaft in der Organisation
 
 Es gibt zwei Kategorien von Mitgliedern der Organisation, nämlich:
+
+9
+
 a)
 
 Erzeugermitglieder; und
@@ -400,7 +408,14 @@ b)
 
 Verbrauchermitglieder.
 
+ITTO
+
+7
+
+0.921.11
 Art. 5
+
+Forstwesen
 
 Mitgliedschaft zwischenstaatlicher Organisationen
 
@@ -408,17 +423,7 @@ Mitgliedschaft zwischenstaatlicher Organisationen
 als Bezugnahme auf die Europäische Gemeinschaft und andere zwischenstaatliche
 Organisationen mit ähnlichen Zuständigkeiten in Bezug auf das Aushandeln, den
 Abschluss und die Anwendung internationaler Übereinkünfte, insbesondere von
-Rohstoff-Übereinkommen. Entsprechend gilt jede Bezugnahme in diesem Überein9
-
-ITTO
-
-7
-
-0.921.11
-
-Forstwesen
-
-kommen auf die Unterzeichnung, Ratifikation, Annahme oder Genehmigung oder
+Rohstoff-Übereinkommen. Entsprechend gilt jede Bezugnahme in diesem Übereinkommen auf die Unterzeichnung, Ratifikation, Annahme oder Genehmigung oder
 auf die Notifikation der vorläufigen Anwendung oder auf den Beitritt hinsichtlich
 einer solchen zwischenstaatlichen Organisation gleichzeitig als Bezugnahme auf die
 Unterzeichnung, Ratifikation, Annahme oder Genehmigung oder auf die Notifikation der vorläufigen Anwendung oder auf den Beitritt durch eine solche zwischenstaatliche Organisation.
@@ -444,15 +449,18 @@ Befugnisse und Aufgaben des Rates
 Der Rat übt alle Befugnisse aus und übernimmt oder veranlasst die Wahrnehmung
 aller Aufgaben, die zur Durchführung dieses Übereinkommens erforderlich sind. Er
 nimmt insbesondere folgende Aufgaben wahr:
+a)
 
 8
-
-a)
 
 Durch besondere Abstimmung nach Artikel 12 nimmt er die zur Durchführung dieses Übereinkommens notwendigen und damit im Einklang stehenden Vorschriften und Regelungen einschliesslich seiner Geschäftsordnung
 sowie der Finanz- und Personalvorschriften der Organisation an. Diese Finanzvorschriften bestimmen unter anderem die Einnahme und die Ausgabe
 von Mitteln im Rahmen der nach Artikel 18 eingerichteten Konten. Der Rat
 kann in seiner Geschäftsordnung ein Verfahren vorsehen, wonach er bestimmte Fragen ohne Sitzung entscheiden kann;
+
+Internationales Tropenholz-Übereink. von 2006
+
+0.921.11
 
 b)
 
@@ -463,11 +471,7 @@ c)
 führt die Unterlagen, die zur Wahrnehmung seiner Aufgaben nach diesem
 Übereinkommen erforderlich sind.
 
-Internationales Tropenholz-Übereink. von 2006
-
 Art. 8
-
-0.921.11
 
 Vorsitzender und stellvertretender Vorsitzender des Rates
 
@@ -479,9 +483,8 @@ gewählt und umgekehrt.
 jedoch hindert dies nicht, dass einer oder beide unter aussergewöhnlichen Umständen wiedergewählt werden.
 4. Bei vorübergehender Abwesenheit des Vorsitzenden übernimmt der stellvertretende Vorsitzende dessen Aufgaben. Bei vorübergehender Abwesenheit des Vorsitzenden und des stellvertretenden Vorsitzenden oder bei Abwesenheit eines oder
 beider für die restliche Amtszeit kann der Rat je nach den Umständen aus der Mitte
-der Vertreter der Erzeugermitglieder und/oder aus der Mitte der Vertreter der
-Verbrauchermitglieder für eine begrenzte Zeit oder für den Rest der Amtszeit des
-oder der Vorgänger neue Vorstandsmitglieder wählen.
+der Vertreter der Erzeugermitglieder und/oder aus der Mitte der Vertreter der Verbrauchermitglieder für eine begrenzte Zeit oder für den Rest der Amtszeit des oder
+der Vorgänger neue Vorstandsmitglieder wählen.
 Art. 9
 
 Tagungen des Rates
@@ -505,6 +508,12 @@ sondern vorzugsweise in einem Erzeugermitgliedsland einzuberufen.
 4. Bei der Frage nach der Häufigkeit und dem Ort ihrer Tagungen prüft der Rat, ob
 ausreichende Mittel zur Verfügung stehen.
 5. Die Ankündigung einer Tagung und deren Tagesordnung werden den Mitgliedern vom Exekutivdirektor spätestens sechs Wochen im Voraus übermittelt, ausser
+9
+
+0.921.11
+
+Forstwesen
+
 in dringenden Fällen, in denen die Ankündigung spätestens sieben Tage im Voraus
 übermittelt werden muss.
 Art. 10
@@ -513,13 +522,6 @@ Verteilung der Stimmen
 
 1. Die Erzeugermitglieder und die Verbrauchermitglieder haben insgesamt jeweils
 1000 Stimmen.
-
-9
-
-0.921.11
-
-Forstwesen
-
 2. Die Stimmen der Erzeugermitglieder verteilen sich wie folgt:
 a)
 
@@ -550,6 +552,13 @@ Verteilung der Stimmen beginnt, verteilt.
 ist, anpassen, wenn er dies für notwendig erachtet.
 7. Der Rat verteilt die Stimmen für jeden Zweijahreshaushalt zu Beginn der ersten
 Tagung in dem betreffenden Zweijahresabschnitt im Einklang mit diesem Artikel.
+
+10
+
+Internationales Tropenholz-Übereink. von 2006
+
+0.921.11
+
 Die Verteilung bleibt für den Rest dieses Zweijahreshaushalts wirksam, soweit nicht
 in Absatz 8 etwas anderes bestimmt ist.
 8. Sobald sich die Mitgliedschaft in der Organisation ändert oder sobald das Stimmrecht eines Mitglieds aufgrund einer Bestimmung dieses Übereinkommens zeitweilig entzogen oder zurückgegeben wird, verteilt der Rat die Stimmen innerhalb der
@@ -557,13 +566,7 @@ betroffenen Mitgliederkategorie oder -kategorien im Einklang mit diesem Artikel
 neu. Der Rat bestimmt in diesem Fall den Zeitpunkt, zu dem die Neuverteilung
 wirksam wird.
 9. Teilstimmen sind nicht zulässig.
-10
-
-Internationales Tropenholz-Übereink. von 2006
-
 Art. 11
-
-0.921.11
 
 Abstimmungsverfahren des Rates
 
@@ -595,6 +598,12 @@ innehaben.
 2. Ist der Rat an dem für die Sitzung festgesetzten Tag und am folgenden Tag nicht
 nach Absatz 1 beschlussfähig, so ist er an den folgenden Tagen der Tagung beschlussfähig, wenn die Mehrheit der Mitglieder jeder in Artikel 4 bezeichneten
 Kategorie anwesend ist; jedoch müssen diese Mitglieder die Mehrheit der Gesamtstimmen in ihrer jeweiligen Kategorie innehaben.
+11
+
+0.921.11
+
+Forstwesen
+
 3. Eine Vertretung im Sinne des Artikels 11 Absatz 2 gilt als Anwesenheit.
 Art. 14
 
@@ -604,12 +613,6 @@ Exekutivdirektor und Personal
 2. Die Anstellungsbedingungen des Exekutivdirektors werden vom Rat bestimmt.
 3. Der Exekutivdirektor ist der oberste Verwaltungsbeamte der Organisation; er ist
 dem Rat für die Anwendung und Durchführung dieses Übereinkommens in Übereinstimmung mit den Beschlüssen des Rates verantwortlich.
-11
-
-0.921.11
-
-Forstwesen
-
 4. Der Exekutivdirektor ernennt das Personal nach den vom Rat festgesetzten Vorschriften. Das Personal ist dem Exekutivdirektor verantwortlich.
 5. Weder der Exekutivdirektor noch ein Mitglied des Personals darf ein finanzielles
 Interesse an der Holzindustrie oder am Holzhandel oder damit zusammenhängenden
@@ -639,6 +642,11 @@ Der Rat kann jeden Mitglied- oder Beobachterstaat der Vereinten Nationen, der
 nicht Vertragspartei dieses Übereinkommens ist, oder jede in Artikel 15 bezeichnete
 Organisation, die an den Tätigkeiten der Organisation Interesse hat, einladen, als
 Beobachter an den Tagungen des Rates teilzunehmen.
+12
+
+Internationales Tropenholz-Übereink. von 2006
+
+0.921.11
 
 Kapitel V: Vorrechte und Immunitäten
 Art. 17
@@ -647,13 +655,6 @@ Vorrechte und Immunitäten
 
 1. Die Organisation besitzt Rechtspersönlichkeit. Sie hat insbesondere die Fähigkeit, Verträge zu schliessen, bewegliches und unbewegliches Vermögen zu erwerben
 und darüber zu verfügen sowie vor Gericht zu stehen.
-
-12
-
-Internationales Tropenholz-Übereink. von 2006
-
-0.921.11
-
 2. Die Rechtsstellung, die Vorrechte und Immunitäten der Organisation, ihres
 Exekutivdirektors, ihres Personals und ihrer Sachverständigen sowie der Vertreter
 der Mitglieder unterliegen im Hoheitsgebiet Japans weiterhin dem am 27. Februar
@@ -701,18 +702,19 @@ c)
 
 sonstige Konten, soweit der Rat dies für angezeigt und notwendig hält.
 
+13
+
+0.921.11
+
+Forstwesen
+
 2. Der Rat legt nach Artikel 7 Finanzvorschriften für eine transparente Führung und
 Verwaltung der Konten fest, zu denen auch Vorschriften über die Kontenabrechnung
 im Fall der Kündigung oder des Ausserkrafttretens dieses Übereinkommens gehören.
 3. Der Exekutivdirektor ist für die Verwaltung dieser Konten verantwortlich; er
 erstattet dem Rat hierüber Bericht.
 
-13
-
-0.921.11
 Art. 19
-
-Forstwesen
 
 Verwaltungskonto
 
@@ -756,8 +758,12 @@ c)
 
 die in Absatz 2 Buchstabe b genannten Ausgaben dürfen ein Drittel der in
 Absatz 2 Buchstabe a genannten Ausgaben nicht übersteigen. Der Rat kann
-im Konsens beschliessen, für einen bestimmten Zweijahreshaushalt von dieser Obergrenze abzuweichen;
 
+Internationales Tropenholz-Übereink. von 2006
+
+0.921.11
+
+im Konsens beschliessen, für einen bestimmten Zweijahreshaushalt von dieser Obergrenze abzuweichen;
 d)
 
 der Rat kann im Zusammenhang mit der Bewertung nach Artikel 33 überprüfen, in welchem Umfang das Verwaltungskonto und die Konten für freiwillige Beiträge zur wirksamen und reibungslosen Arbeitsweise der Organisation beitragen;
@@ -766,10 +772,6 @@ e)
 
 bei der Festsetzung der Beiträge werden die Stimmen jedes Mitglieds so berechnet, dass der zeitweilige Entzug des Stimmrechts eines Mitglieds oder
 die sich daraus ergebende Neuverteilung der Stimmen ausser Betracht bleibt.
-
-Internationales Tropenholz-Übereink. von 2006
-
-0.921.11
 
 6. Den ersten Beitrag eines Mitglieds, das der Organisation nach dem Inkrafttreten
 dieses Übereinkommens beitritt, setzt der Rat auf der Grundlage der diesem Mitglied zustehenden Stimmenzahl und des für den laufenden Zweijahreshaushalt
@@ -804,6 +806,9 @@ b)
 das Unterkonto «Projekte».
 
 2. Die möglichen Finanzquellen für das Sonderkonto sind:
+15
+
+0.921.11
 a)
 
 der Gemeinsame Fonds für Rohstoffe;
@@ -820,16 +825,11 @@ d)
 
 sonstige Quellen.
 
+Forstwesen
+
 3. Der Rat legt Kriterien und Verfahren für die transparente Führung des Sonderkontos fest. Bei der Führung des Unterkontos «Thematische Programme» und des
 Unterkontos «Projekte» werden diese Verfahren die Notwendigkeit einer ausgewogenen Vertretung der Mitglieder, einschliesslich der Beitrag leistenden Mitglieder,
 berücksichtigen.
-
-15
-
-0.921.11
-
-Forstwesen
-
 4. Zweck des Unterkontos «Thematische Programme» ist es, die Zahlung von
 Beiträgen ohne Zweckbindung zur Finanzierung genehmigter Vorprojekte, Projekte
 und Tätigkeiten zu erleichtern, die im Einklang mit thematischen Programmen
@@ -858,19 +858,19 @@ Projekten und Aufgaben im Rahmen des Unterkontos «Projekte» oder des Unterkont
 der Vergütungen und der Reisekosten für Berater und Sachverständige, gehen zu
 Lasten desselben Unterkontos.
 11. Ein Mitglied haftet nicht aufgrund seiner Mitgliedschaft in der Organisation für
-Verbindlichkeiten, die durch Handlungen eines anderen Mitglieds oder eines anderen Rechtsträgers in Verbindung mit Vorprojekten, Projekten oder Tätigkeiten
+Verbindlichkeiten, die durch Handlungen eines anderen Mitglieds oder eines ande16
+
+Internationales Tropenholz-Übereink. von 2006
+
+0.921.11
+
+ren Rechtsträgers in Verbindung mit Vorprojekten, Projekten oder Tätigkeiten
 entstehen.
 12. Der Exekutivdirektor hilft nach den Artikeln 24 und 25 bei der Erarbeitung von
 Vorschlägen für Vorprojekte, Projekte und Tätigkeiten und bemüht sich zu den vom
 Rat zu beschliessenden Bedingungen um eine ausreichende und abgesicherte Finanzierung der genehmigten Vorprojekte, Projekte und Tätigkeiten.
 
-16
-
-Internationales Tropenholz-Übereink. von 2006
-
 Art. 21
-
-0.921.11
 
 Der Bali-Partnerschaftsfonds
 
@@ -918,6 +918,13 @@ beschliessenden Bedingungen um eine ausreichende und abgesicherte Finanzierung
 der vom Rat genehmigten Projekte.
 6. Die Mitglieder sind bestrebt, den Bali-Partnerschaftsfonds auf ein angemessenes
 Niveau aufzufüllen, um zum Erreichen der Ziele des Fonds beizutragen.
+
+17
+
+0.921.11
+
+Forstwesen
+
 7. Der Rat prüft in regelmässigen Abständen, ob die dem Fonds zur Verfügung
 stehenden Mittel ausreichen, und bemüht sich um zusätzliche Mittel, die von den
 Erzeugermitgliedern zur Erfüllung des Zwecks des Fonds benötigt werden.
@@ -928,12 +935,6 @@ Formen der Zahlung
 1. Die finanziellen Beiträge zu den nach Artikel 18 eingerichteten Konten sind in
 frei konvertierbaren Währungen zu zahlen; sie sind von Devisenbeschränkungen
 befreit.
-
-17
-
-0.921.11
-
-Forstwesen
 
 2. Der Rat kann auch beschliessen, andere Formen von Beiträgen zu den nach
 Artikel 18 eingerichteten Konten ausser dem Verwaltungskonto anzunehmen, einschliesslich wissenschaftlicher und technischer Ausrüstungen oder Arbeitskräfte zur
@@ -965,7 +966,13 @@ vom Rat genehmigten Arbeitsprogrammen nieder. Zu den Tätigkeiten im Bereich
 der Strategieentwicklung können die Entwicklung und Erarbeitung von Leitlinien,
 Handbüchern, Studien, Berichten und grundlegenden Hilfsmitteln der Kommunikation und Öffentlichkeitsarbeit und ähnliche im Aktionsplan der Organisation
 festgelegte Tätigkeiten zählen.
+18
+
+Internationales Tropenholz-Übereink. von 2006
+
 Art. 25
+
+0.921.11
 
 Projektarbeit der Organisation
 
@@ -975,12 +982,6 @@ oder mehrerer vordringlicher Arbeitsbereiche oder thematischer Programme beitrag
 und berücksichtigt dabei unter anderem deren Bedeutung im Hinblick auf die Ziele
 dieses Übereinkommens und die vordringlichen Arbeitsbereiche oder thematischen
 Programme, ihre Umweltauswirkungen und sozialen Folgen, ihr Verhältnis zu
-18
-
-Internationales Tropenholz-Übereink. von 2006
-
-0.921.11
-
 nationalen Forstprogrammen und -strategien, ihre Kostenwirksamkeit, technische
 und regionale Bedürfnisse, die Notwendigkeit, Doppelarbeit zu vermeiden, und die
 Notwendigkeit, die gesammelten Erfahrungen einzubeziehen.
@@ -1020,6 +1021,12 @@ der Finanz- und Verwaltungsausschuss.
 nachgeordneter Organe fest. Die Ausschüsse sind dem Rat verantwortlich und
 unterliegen seiner Weisungsbefugnis.
 
+19
+
+0.921.11
+
+Forstwesen
+
 Kapitel VIII: Statistiken, Untersuchungen und Information
 Art. 27
 
@@ -1030,12 +1037,6 @@ zwischenstaatlichen, staatlichen und nichtstaatlichen Organisationen herzustelle
 und zu unterhalten, um die Beschaffung neuer und zuverlässiger Daten und Informationen unter anderem über die Erzeugung von Tropenholz und den Handel damit,
 über Tendenzen und Datenabweichungen sowie zweckdienliche Informationen über
 nicht tropisches Holz und über die Bewirtschaftung von Holz erzeugenden Wäldern
-19
-
-0.921.11
-
-Forstwesen
-
 zu erleichtern. Soweit dies für die Durchführung dieses Übereinkommens erforderlich ist, wird die Organisation in Zusammenarbeit mit solchen Organisationen die
 Informationen sammeln, ordnen, auswerten und veröffentlichen.
 2. Die Organisation trägt zu den Bemühungen um eine Standardisierung und Harmonisierung der internationalen Berichterstattung in Forstangelegenheiten bei, damit
@@ -1065,17 +1066,19 @@ Jahresbericht und zweijährliche Überprüfung
 Informationen, die er für zweckdienlich erachtet.
 2. Der Rat überprüft und beurteilt alle zwei Jahre:
 a)
+20
 
 die internationale Lage im Holzbereich; und
 
+Internationales Tropenholz-Übereink. von 2006
+
 b)
+
+0.921.11
 
 sonstige Faktoren, Fragen und Entwicklungen, die für das Erreichen der Ziele dieses Übereinkommens für wichtig erachtet werden.
 
 3. Die Überprüfung erfolgt anhand:
-
-20
-
 a)
 
 der von den Mitgliedern vorgelegten Informationen über nationale Produktion, Handel, Angebot, Lagervorräte, Verbrauch und Preise von Holz;
@@ -1083,10 +1086,6 @@ der von den Mitgliedern vorgelegten Informationen über nationale Produktion, Ha
 b)
 
 sonstiger von den Mitgliedern auf Anforderung des Rates zur Verfügung gestellter statistischer Daten und spezifischer Indikatoren;
-
-Internationales Tropenholz-Übereink. von 2006
-
-0.921.11
 
 c)
 
@@ -1132,6 +1131,12 @@ Art. 29
 Allgemeine Verpflichtungen der Mitglieder
 
 1. Während der Geltungsdauer dieses Übereinkommens bemühen sich die Mitglieder nach besten Kräften, das Erreichen seiner Ziele zu fördern und dem zuwiderlaufende Massnahmen zu vermeiden, und arbeiten hierbei zusammen.
+21
+
+0.921.11
+
+Forstwesen
+
 2. Die Mitglieder verpflichten sich, die Beschlüsse des Rates aufgrund dieses Übereinkommens anzuerkennen und umzusetzen, und führen keine Massnahmen durch,
 welche diese Beschlüsse einschränken oder ihnen zuwiderlaufen würden.
 Art. 30
@@ -1140,12 +1145,6 @@ Befreiung von Verpflichtungen
 
 1. Sofern dies aufgrund von in diesem Übereinkommen nicht ausdrücklich vorgesehenen aussergewöhnlichen Umständen oder Notfällen oder höherer Gewalt erforderlich ist, kann der Rat durch besondere Abstimmung nach Artikel 12 ein Mitglied von
 einer Verpflichtung aus diesem Übereinkommen befreien, wenn er von diesem
-21
-
-0.921.11
-
-Forstwesen
-
 Mitglied eine zufriedenstellende Erklärung über die Gründe für die Nichterfüllung
 der Verpflichtung erhalten hat.
 2. Bei einer Befreiung nach Absatz 1 legt der Rat ausdrücklich die Bedingungen,
@@ -1183,14 +1182,14 @@ Art. 34
 Nichtdiskriminierung
 
 Dieses Übereinkommen berechtigt nicht dazu, Massnahmen zur Beschränkung oder
-zum Verbot des internationalen Handels mit Holz und Holzerzeugnissen anzuwenden, insbesondere soweit solche Massnahmen die Einfuhr und Verwendung von
-Holz und Holzerzeugnissen betreffen.
-
-22
+zum Verbot des internationalen Handels mit Holz und Holzerzeugnissen anzuwen22
 
 Internationales Tropenholz-Übereink. von 2006
 
 0.921.11
+
+den, insbesondere soweit solche Massnahmen die Einfuhr und Verwendung von
+Holz und Holzerzeugnissen betreffen.
 
 Kapitel X: Schlussbestimmungen
 Art. 35
@@ -1234,16 +1233,17 @@ Art. 37
 Beitritt
 
 1. Dieses Übereinkommen steht den Regierungen zu den vom Rat festgelegten
-Bedingungen, die auch eine Frist für die Hinterlegung der Beitrittsurkunde umfassen, zum Beitritt offen. Der Rat übermittelt diese Bedingungen dem Depositar. Der
+Bedingungen, die auch eine Frist für die Hinterlegung der Beitrittsurkunde umfas23
+
+0.921.11
+
+Forstwesen
+
+sen, zum Beitritt offen. Der Rat übermittelt diese Bedingungen dem Depositar. Der
 Rat kann jedoch Regierungen, die innerhalb der in den Beitrittsbedingungen festgesetzten Frist nicht beitreten können, Fristverlängerungen gewähren.
 2. Der Beitritt erfolgt durch Hinterlegung einer Beitrittsurkunde beim Depositar.
 
-23
-
-0.921.11
 Art. 38
-
-Forstwesen
 
 Notifikation der vorläufigen Anwendung
 
@@ -1279,6 +1279,13 @@ zum frühestmöglichen Zeitpunkt zusammenzutreten, um zu beschliessen, ob sie
 dieses Übereinkommen untereinander ganz oder teilweise vorläufig oder endgültig
 in Kraft setzen wollen. Die Regierungen, die beschliessen, dieses Übereinkommen
 untereinander vorläufig in Kraft zu setzen, können von Zeit zu Zeit zusammentreten,
+
+24
+
+Internationales Tropenholz-Übereink. von 2006
+
+0.921.11
+
 um die Lage zu überprüfen und zu entscheiden, ob dieses Übereinkommen zwischen
 ihnen endgültig in Kraft treten soll.
 4. Für jede Regierung, die dem Depositar nicht nach Artikel 38 notifiziert hat, dass
@@ -1287,13 +1294,7 @@ Annahme-, Genehmigungs- oder Beitrittsurkunde nach Inkrafttreten dieses Überein
 5. Der Exekutivdirektor der Organisation beruft den Rat so bald wie möglich nach
 Inkrafttreten dieses Übereinkommens ein.
 
-24
-
-Internationales Tropenholz-Übereink. von 2006
-
 Art. 40
-
-0.921.11
 
 Änderungen
 
@@ -1319,7 +1320,15 @@ Art. 41
 Rücktritt
 
 1. Ein Mitglied kann jederzeit nach Inkrafttreten dieses Übereinkommens durch
-eine an den Depositar gerichtete schriftliche Rücktrittsanzeige von diesem Übereinkommen zurücktreten. Das Mitglied setzt gleichzeitig den Rat von diesem Schritt in
+eine an den Depositar gerichtete schriftliche Rücktrittsanzeige von diesem Überein-
+
+25
+
+0.921.11
+
+Forstwesen
+
+kommen zurücktreten. Das Mitglied setzt gleichzeitig den Rat von diesem Schritt in
 Kenntnis.
 2. Der Rücktritt wird 90 Tage nach Eingang der Anzeige beim Depositar wirksam.
 3. Von einem Mitglied nach diesem Übereinkommen eingegangene finanzielle
@@ -1332,12 +1341,6 @@ Stellt der Rat fest, dass ein Mitglied seine Verpflichtungen aus diesem Überein
 Durchführung dieses Übereinkommens erheblich beeinträchtigt wird, so kann er das
 Mitglied durch besondere Abstimmung nach Artikel 12 von diesem Übereinkommen
 ausschliessen. Der Rat notifiziert dies umgehend dem Depositar. Sechs Monate nach
-25
-
-0.921.11
-
-Forstwesen
-
 dem Beschluss des Rates scheidet das Mitglied als Vertragspartei dieses Übereinkommens aus.
 Art. 43
 
@@ -1376,6 +1379,13 @@ neu auszuhandeln oder ausser Kraft zu setzen.
 2. Der Rat kann durch besondere Abstimmung nach Artikel 12 beschliessen, dieses
 Übereinkommen zweimal und zwar um einen ersten Zeitabschnitt von fünf Jahren
 und um einen weiteren Zeitabschnitt von drei Jahren zu verlängern.
+
+26
+
+Internationales Tropenholz-Übereink. von 2006
+
+0.921.11
+
 3. Ist vor Ablauf des in Absatz 1 genannten Zeitabschnitts von zehn Jahren beziehungsweise vor Ablauf einer Verlängerungszeit nach Absatz 2 ein neues Übereinkommen zur Ablösung dieses Übereinkommens ausgehandelt worden, jedoch noch
 nicht endgültig oder vorläufig in Kraft getreten, so kann der Rat durch besondere
 Abstimmung nach Artikel 12 dieses Übereinkommen bis zum endgültigen oder
@@ -1385,13 +1395,6 @@ verlängerte Übereinkommen mit Inkrafttreten des neuen Übereinkommens ausser
 Kraft.
 5. Der Rat kann jederzeit durch besondere Abstimmung nach Artikel 12 beschliessen, dieses Übereinkommen mit Wirkung von einem von ihm bestimmten Zeitpunkt
 an ausser Kraft zu setzen.
-
-26
-
-Internationales Tropenholz-Übereink. von 2006
-
-0.921.11
-
 6. Ungeachtet des Ausserkrafttretens dieses Übereinkommens bleibt der Rat höchstens 18 Monate weiterbestehen, um die Auflösung der Organisation, einschliesslich
 der Kontenabrechnung, durchzuführen; vorbehaltlich der einschlägigen Beschlüsse,
 die durch besondere Abstimmung nach Artikel 12 zu fassen sind, hat er während
@@ -1424,11 +1427,12 @@ Forstwesen
 Anlage A
 
 Verzeichnis der an der Konferenz der Vereinten Nationen
-für die Aushandlung eines Folgeübereinkommens des Internationalen
-Tropenholz-Übereinkommens von 1994 beteiligten Regierungen,
-die potenzielle Erzeugermitglieder im Sinne des Artikels 2
-(Begriffsbestimmungen) sind, und Richtwerte für die Zuteilung
-der Stimmen nach Artikel 10 (Verteilung der Stimmen)
+für die Aushandlung eines Folgeübereinkommens des
+Internationalen Tropenholz-Übereinkommens von 1994
+beteiligten Regierungen, die potenzielle Erzeugermitglieder im
+Sinne des Artikels 2 (Begriffsbestimmungen) sind, und
+Richtwerte für die Zuteilung der Stimmen nach Artikel 10
+(Verteilung der Stimmen)
 Mitglieder
 
 Gesamtstimmen
@@ -1559,10 +1563,11 @@ Forstwesen
 Anlage B
 
 Verzeichnis der an der Konferenz der Vereinten Nationen
-für die Aushandlung eines Folgeübereinkommens des Internationalen
-Tropenholz-Übereinkommens von 1994 beteiligten Regierungen,
-die potenzielle Verbrauchermitglieder im Sinne des Artikels 2
-(Begriffsbestimmungen) sind
+für die Aushandlung eines Folgeübereinkommens des
+Internationalen Tropenholz-Übereinkommens von 1994
+beteiligten Regierungen, die potenzielle Verbrauchermitglieder
+im Sinne des Artikels 2 (Begriffsbestimmungen) sind
+
 Ägypten*
 Albanien
 Algerien
@@ -1595,7 +1600,6 @@ Kanada*
 Lesotho
 Libyen
 Marokko
-
 30
 
 Internationales Tropenholz-Übereink. von 2006
@@ -1618,10 +1622,11 @@ Mitglieder des Internationalen Tropenholz-Übereinkommens von 1994
 
 Forstwesen
 
-Geltungsbereich am 17. April 201310
+Geltungsbereich am 11. November 201410
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
@@ -1631,10 +1636,12 @@ Albanien
 Australien
 Belgiena
 Benin
+Brasilien
 Bulgarien
 Chinab
 Macau
-Côte d'Ivoire
+Costa Rica
+Côte d’Ivoire
 Deutschland
 Dänemarkc
 Ecuador
@@ -1662,10 +1669,6 @@ Kongo (Kinshasa)
 Korea (Süd-)
 Lettland
 Liberia
-Litauen
-Luxemburg
-Malaysia
-Mali
 
 26. Oktober
 2011 U
@@ -1675,9 +1678,12 @@ Mali
 7. Dezember 2011
 
 7. Dezember 2011 U
+18. Oktober
+2013
 17. Dezember 2009
 14. Dezember 2009
 14. Dezember 2009
+1. November 2013 B
 31. Oktober
 2008
 17. Dezember 2009
@@ -1722,17 +1728,14 @@ Mali
 2009 U
 15. Dezember 2010
 3. November 2008
-17. Dezember 2009
-7. Juli
-2010
-28. September 2007
-25. Oktober
-2010
 
 7. Dezember 2011
+18. Oktober
+2013
 7. Dezember 2011
 7. Dezember 2011
 7. Dezember 2011
+1. November 2013
 7. Dezember 2011
 7. Dezember 2011
 7. Dezember 2011
@@ -1763,17 +1766,12 @@ Mali
 7. Dezember 2011
 7. Dezember 2011
 7. Dezember 2011
-7. Dezember 2011
-7. Dezember 2011
-7. Dezember 2011
-7. Dezember 2011
 
 10
 
 32
 
-AS 2012 551 und 2013 1301. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2012 551, 2013 1301 und 2014 4433. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.921.11
 
@@ -1782,11 +1780,16 @@ Internationales Tropenholz-Übereink. von 2006
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Litauen
+Luxemburg
+Malaysia
+Mali
 Malta
 Mosambik
 Mexiko
@@ -1806,13 +1809,22 @@ Schweiz
 Slowakei
 Slowenien
 Spanien
+Suriname
 Trinidad und Tobago
 Tschechische Republik
 Ungarn
 Vereinigte Staaten
 Vereinigtes Königreich
+Vietnam
+Zentralafrikanische Republik
 Zypern
 
+17. Dezember 2009
+7. Juli
+2010
+28. September 2007
+25. Oktober
+2010
 18. November 2010 U
 5. November 2012 B
 6. März
@@ -1839,6 +1851,8 @@ Zypern
 17. Dezember 2009
 17. Dezember 2009
 17. Dezember 2009
+28. Februar
+2014 B
 5. November 2012 B
 17. Dezember 2009
 28. März
@@ -1847,9 +1861,16 @@ Zypern
 2007 U
 5. März
 2009
+10. April
+2014 B
+4. November 2014
 9. Juli
 2010
 
+7. Dezember 2011
+7. Dezember 2011
+7. Dezember 2011
+7. Dezember 2011
 7. Dezember 2011
 5. November 2012
 7. Dezember 2011
@@ -1869,6 +1890,8 @@ Zypern
 7. Dezember 2011
 7. Dezember 2011
 7. Dezember 2011
+28. Februar
+2014
 5. Januar
 2012
 7. Dezember 2011
@@ -1876,6 +1899,9 @@ Zypern
 2012
 7. Dezember 2011
 7. Dezember 2011
+10. April
+2014
+4. November 2014
 7. Dezember 2011
 
 *
@@ -1889,7 +1915,7 @@ e
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Erklärung über die vorläufige Anwendung ab dem 7. Dezember 2011.
 Das Übereinkommen gilt nicht für Hong Kong.
 Das Übereinkommen gilt nicht für die Färöer und Grönland.
