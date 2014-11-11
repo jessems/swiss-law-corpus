@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2014-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20140827/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20140827-fr-pdf-a.pdf"
+version: "2014-11-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20141112/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20141112-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 instituant des mesures visant à empêcher le contournement
 de sanctions internationales en lien avec
 la situation en Ukraine
-du 27 août 2014 (Etat le 27 août 2014)
+du 27 août 2014 (Etat le 12 novembre 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -24,25 +24,34 @@ Section 1
 
 Restrictions commerciales
 
-Art. 1
+Art. 12
 
-Refus de permis pour les biens à double usage et les biens militaires
+Charges portant sur les biens à double usage et les biens militaires
 spécifiques
 
-En lien avec la situation en Ukraine, le Secrétariat d’Etat à l’économie (SECO) peut
-refuser d’octroyer un permis pour l’exportation de biens visés à l’annexe 2, partie 2,
-ou à l’annexe 32 de l’ordonnance du 25 juin 1997 sur l’exportation, l’importation et
-le transit des biens utilisables à des fins civiles et militaires et des biens militaires
-spécifiques (OCB)3:
+1 En lien avec la situation en Ukraine, le Secrétariat d’Etat à l’économie (SECO)
+
+peut refuser d’octroyer un permis pour l’exportation de biens visés à l’annexe 2,
+partie 2, ou à l’annexe 33 de l’ordonnance du 25 juin 1997 sur le contrôle des biens
+(OCB)4 lorsque:
 a.
 
-lorsque la totalité ou une partie des biens sont destinés à des fins militaires,
-ou
+la totalité ou une partie des biens sont destinés à un usage militaire;
 
 b.
 
-lorsque les biens sont destinés à un utilisateur final militaire.
+les biens sont destinés à un utilisateur final militaire.
 
+2 La fourniture, directe ou indirecte, à une entreprise citée à l’annexe 4 de services,
+
+en particulier de services financiers, ou d’une assistance technique en rapport avec
+les biens et technologies visés à l’al. 1 doit être déclarée sans délai au SECO.
+3 L’al. 2 ne s’applique pas aux opérations destinées à l’industrie aéronautique et
+
+spatiale.
+4 Les déclarations doivent contenir des indications détaillées sur les parties à l’opéra-
+
+tion, son objet et sa valeur.
 Art. 2
 
 Déclaration obligatoire pour les biens de l’industrie pétrolière
@@ -50,29 +59,52 @@ Déclaration obligatoire pour les biens de l’industrie pétrolière
 1 La vente, la fourniture, l’exportation et le transit des biens visés à l’annexe 1
 
 doivent être déclarés au SECO dans les meilleurs délais si les biens sont destinés à
-être employés pour l’exploration ou l’extraction pétrolière en haute mer ou dans
-l’Arctique ou dans le cadre de projets liés à l’huile de schiste en Russie.
-2 Les
-
-déclarations doivent contenir des indications détaillées sur les parties à
-l’opération, son objet et sa valeur.
 
 RO 2014 2803
 1
 RS 946.231
 2
-Le texte des annexes 2 et 3 OCB n’est publié ni au RO ni au RS. Les annexes peuvent
-être consultées sur le site du SECO: www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à l’exportation > Produits industriels > Bases légales et listes
-des biens.
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014
+(RO 2014 4059).
 3
+Le texte des annexes 2 et 3 OCB n’est publié ni au RO ni au RS. Les annexes peuvent
+être consultées sur le site du SECO: www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à l’exportation > Produits industriels > Bases légales et
+listes des biens.
+4
 RS 946.202.1
 
 1
 
 946.231.176.72
-Art. 3
 
 Commerce extérieur
+
+être employés pour l’exploration ou l’extraction pétrolière en haute mer ou dans
+l’Arctique ou dans le cadre de projets liés à l’huile de schiste en Russie.
+2 Les services suivants doivent être déclarés sans délai au SECO s’ils sont fournis
+
+pour l’exploration ou l’extraction pétrolière en haute mer ou dans l’Arctique ou dans
+le cadre de projets dans le domaine du schiste bitumineux en Russie:
+a.
+
+forage;
+
+b.
+
+essais de puits;
+
+c.
+
+diagraphie et complétion;
+
+d.
+
+fourniture d’unités flottantes.5
+
+3 Les déclarations doivent contenir des indications détaillées sur les parties à l’opéra-
+
+tion, son objet et sa valeur.6
+Art. 3
 
 Importation de biens en provenance de Crimée et de Sébastopol
 
@@ -106,54 +138,88 @@ Art. 5
 Obligation d’obtenir une autorisation pour l’émission d’instruments
 financiers
 
-1 L’émission d’instruments financiers dont l’échéance est supérieure à 90 jours est
+1 L’émission d’instruments financiers dont l’échéance est supérieure à 30 jours est
 
 soumise à autorisation lorsque l’émetteur est:
-a.
+5
+6
 
-une banque sise en Russie visée à l’annexe 2;
-
-b.
-
-une banque, une entreprise ou une entité sise en dehors de la Suisse et
-contrôlée à plus de 50 % par des banques visées à l’annexe 2;
-
-c.
-
-une entreprise ou une entité agissant pour le compte ou selon les instructions
-d’une banque, d’une entreprise ou d’une entité visée aux let. a ou b.
-
-2 L’autorisation est accordée lorsque l’emprunt prévu ne causera pas de dépassement
-
-de la valeur moyenne des instruments financiers détenus par le requérant au cours
-des trois années précédentes. Des dépassements temporaires liés à des refinancements sont permis.
-3 Le SECO octroie l’autorisation après avoir consulté les offices compétents du
-
-Département fédéral des affaires étrangères (DFAE) et du Département fédéral des
-finances (DFF).
-Art. 6
-
-Obligation de déclarer le négoce d’instruments financiers
-
-1 Le négoce d’instruments financiers dont l’échéance est supérieure à 90 jours doit
-
-être déclaré au SECO lorsque les instruments financiers ont été émis après le 27 août
-2014 par une banque, une entreprise ou une entité visée à l’art. 5, al. 1, let a à c.
 2
+
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014
+(RO 2014 4059).
+Introduit par le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014
+(RO 2014 4059).ext
 
 Mesures visant à empêcher le contournement de sanctions internationales
 en lien avec la situation en Ukraine. O
 
 946.231.176.72
 
-2 L’al. 1 ne s’applique pas au négoce d’instruments financiers émis en Suisse ou
+a.
 
-dans l’Union européenne.
+une banque ou une autre entreprise sise en Russie visée à l’annexe 2;
+
+b.
+
+une banque, une entreprise ou une entité sise en dehors de la Suisse et
+contrôlée à plus de 50 % par des banques ou des entreprises visées à
+l’annexe 2;
+
+c.
+
+une entreprise ou une entité agissant pour le compte ou selon les instructions
+d’une banque, d’une entreprise ou d’une entité visée aux let. a ou b.7
+
+1bis L’octroi d’un prêt dont l’échéance est supérieure à 30 jours est soumise à autorisation lorsque le bénéficiaire est visé à l’art. 5, al. 1, let. a à c.8
+2 L’autorisation est accordée lorsque la levée de fonds prévue ne causera pas de
+dépassement de la valeur nominale moyenne des instruments financiers détenus par
+le requérant au cours des trois années précédentes. Des dépassements temporaires
+liés à des refinancements sont permis.9
+3 Le SECO octroie l’autorisation après avoir consulté les offices compétents du
+
+Département fédéral des affaires étrangères (DFAE) et du Département fédéral des
+finances (DFF).
+Art. 610
+
+Déclaration obligatoire
+
+1 Le négoce d’instruments financiers dont l’échéance est supérieure à 90 jours doit
+
+être déclaré au SECO lorsque ces instruments financiers ont été émis du 27 août
+2014 au 12 novembre 2014 par une banque, une entreprise ou une entité visée à
+l’art. 5, al. 1, let. a à c; le négoce d’instruments financiers dont l’échéance est supérieure à 30 jours doit être déclaré au SECO lorsque ces instruments financiers ont été
+émis après le 12 novembre 2014 par une banque, une entreprise ou une entité visée à
+l’art. 5, al. 1, let. a à c.
+2 Le négoce d’instruments financiers émis en Suisse ou dans l’Union européenne
+
+n’est pas soumis à déclaration au SECO.
 3 Les déclarations sont effectuées à la fin de chaque mois.
-4 Les déclarations doivent contenir des informations détaillées sur les instruments
+4 Les déclarations visées à l’al. 1 doivent contenir des indications détaillées sur les
 
-financiers négociés ainsi que sur l’étendue et la valeur des transactions.
+instruments financiers émis ou négociés, l’objet, le volume et la valeur des transactions; les déclarations visées à l’al. 2 doivent contenir des indications détaillées sur
+le prêt accordé, sa valeur et, le cas échéant, les membres du consortium.
+
+7
+8
+9
+10
+
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014
+(RO 2014 4059).
+Introduit par le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014
+(RO 2014 4059).
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014
+(RO 2014 4059).
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014
+(RO 2014 4059).
+
+3
+
+946.231.176.72
 Art. 7
+
+Commerce extérieur
 
 Interdiction de financements et de participations dans certains secteurs économiques en Crimée et à Sébastopol
 
@@ -207,12 +273,7 @@ Contrôle et exécution
 1 Le SECO contrôle l’exécution des art. 1 à 9.
 2 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 
-3
-
-946.231.176.72
 Art. 11
-
-Commerce extérieur
 
 Dispositions pénales
 
@@ -221,6 +282,14 @@ Dispositions pénales
 2 Quiconque enfreint les dispositions des art. 2, 6 ou 9 est puni conformément à
 
 l’art. 10 LEmb.
+
+4
+
+Mesures visant à empêcher le contournement de sanctions internationales
+en lien avec la situation en Ukraine. O
+
+946.231.176.72
+
 3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
 
 ordonner des saisies ou des confiscations.
@@ -229,39 +298,53 @@ Section 4
 
 Publication et dispositions finales
 
-Art. 12
+Art. 1211
 
 Publication
 
-Le texte des annexes 2 et 3 n’est publié ni au Recueil officiel du droit fédéral (RO)
-ni au Recueil systématique du droit fédéral (RS).
+Le texte des annexes 2 à 4 n’est publié ni au Recueil officiel du droit fédéral (RO) ni
+au Recueil systématique du droit fédéral (RS).
 Art. 13
 
 Abrogation d’un autre acte
 
-L’ordonnance du 2 avril 2014 instituant des mesures visant à empêcher le contournement de sanctions internationales en lien avec la situation en Ukraine4 est abrogée.
-Art. 14
+L’ordonnance du 2 avril 2014 instituant des mesures visant à empêcher le contournement de sanctions internationales en lien avec la situation en Ukraine12 est abrogée.
+Art. 1413
 
 Disposition transitoire
 
-Les art. 1, 3, 4 et 7 ne s’appliquent pas aux opérations régies par un contrat antérieur
-au 27 août 2014.
+Les art. 1, al. 1, de même que les art. 3, 4 et 7 ne s’appliquent pas aux opérations
+régies par un contrat antérieur au 27 août 2014.
+Art. 14a14
+
+Disposition transitoire de la modification du 12 novembre 2014
+
+L’art. 1, al. 2, ne s’applique pas aux opérations régies par un contrat antérieur au
+12 novembre 2014, 18 heures.
 Art. 15
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 27 août 2014 à 18 heures.
 
-4
+11
+12
+13
+14
 
-4
-
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014
+(RO 2014 4059).
 [RO 2014 877 1003 1213 2479]
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014
+(RO 2014 4059).
+Introduit par le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014
+(RO 2014 4059).
 
-Mesures visant à empêcher le contournement de sanctions internationales
-en lien avec la situation en Ukraine. O
+5
 
 946.231.176.72
+
+Commerce extérieur
 
 Annexe 1
 (art. 2 et 4)
@@ -329,11 +412,13 @@ Outils interchangeables pour outillage à main, mécanique ou non, ou
 pour machines-outils (à emboutir, à estamper, à poinçonner, à tarauder, à fileter, à percer, à aléser, à brocher, à fraiser, à tourner, à
 visser, par exemple), y compris les filières pour l’étirage ou le filage
 (extrusion) des métaux, ainsi que les outils de forage ou de sondage:
-5
+
+6
+
+Mesures visant à empêcher le contournement de sanctions internationales
+en lien avec la situation en Ukraine. O
 
 946.231.176.72
-
-Commerce extérieur
 
 No du tarif
 
@@ -388,8 +473,6 @@ derricks automobiles pour le sondage ou le forage
 8905 20 00
 8905 90 00
 
-6
-
 Bateaux-phares, bateaux-pompes, bateaux-dragueurs, pontons-grues
 et autres bateaux pour lesquels la navigation n’est qu’accessoire par
 rapport à la fonction principale; docks flottants; plates-formes de
@@ -397,37 +480,60 @@ forage ou d’exploitation, flottantes ou submersibles:
 – plates-formes de forage ou d’exploitation, flottantes ou submersibles
 – autres
 
-Mesures visant à empêcher le contournement de sanctions internationales
-en lien avec la situation en Ukraine. O
-
-946.231.176.72
-
-Annexe 25
-(art. 5)
-
-Banques soumises à des restrictions sur les marchés monétaire et
-financier
-
-5
-
-Non publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes >
-Politique économique extérieure > Sanctions/Embargos.
-
 7
 
 946.231.176.72
 
 Commerce extérieur
 
-Annexe 36
+Annexe 215
+(art. 5)
+
+Banques et autres entreprises ou entités soumises
+à des restrictions sur les marchés monétaire et financier
+
+15
+
+8
+
+Non publiée au RO (voir RO 2014 4059). Le texte de l’annexe peut être commandé au
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+
+Mesures visant à empêcher le contournement de sanctions internationales
+en lien avec la situation en Ukraine. O
+
+946.231.176.72
+
+Annexe 316
 (art. 8)
 
 Personnes physiques, entreprises et organisations visées
 par les mesures financières
 
-6
+16
 
-8
+Non publiée au RO (voir RO 2014 4059). Le texte de l’annexe peut être commandé au
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
-Non publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes >
-Politique économique extérieure > Sanctions/Embargos.
+9
+
+946.231.176.72
+
+Commerce extérieur
+
+Annexe 417
+(art. 1)
+
+Entreprises et entités soumises à des charges portant
+sur les biens à double usage et les biens militaires spécifiques
+
+17
+
+10
+
+Introduite par le ch. II al. 3 de l’O du 12 nov. 2014, en vigueur depuis le 1er nov. 2014.
+Non publiée au RO (voir RO 2014 4059). Le texte de l’annexe peut être commandé au
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
