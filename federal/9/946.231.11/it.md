@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti)"
 lang: "it"
-version: "2013-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20131010/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20131010-it-pdf-a.pdf"
+version: "2014-11-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20141112/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20141112-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ sul commercio internazionale di diamanti grezzi
 946.231.11
 
 (Ordinanza sui diamanti)
-del 29 novembre 2002 (Stato 10 ottobre 2013)
+del 29 novembre 2002 (Stato 12 novembre 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi;
 in esecuzione della decisione del 5 novembre 2002 della conferenza sul processo
 Kimberley2,
 ordina:
+
 Art. 13
 
 Oggetto
@@ -68,10 +69,6 @@ b.
 i diamanti grezzi si trovano in contenitori protetti da manomissioni e muniti
 di sigillo; e
 
-c.
-
-risulta evidente che il certificato si riferisce alla spedizione cui è allegato.
-
 RU 2002 4357
 1
 RS 946.231
@@ -86,18 +83,21 @@ RS 632.10, all.
 1
 
 946.231.11
+c.
 
 Commercio con l’estero
+
+risulta evidente che il certificato si riferisce alla spedizione cui è allegato.
 
 2 Le autorità doganali notificano le irregolarità alla Segreteria di stato dell’economia
 
 (SECO)5.
 Art. 4
-1
 
 Esportazione
 
-L’esportazione di diamanti grezzi è permessa soltanto se:
+1 L’esportazione di diamanti grezzi è permessa soltanto se:
+
 a.
 
 la spedizione è destinata a un partecipante;
@@ -165,7 +165,7 @@ Nuovo testo giusta il n. 66 dell’all. 4 all’O del 1° nov. 2006 sulle dogane
 
 946.231.11
 
-Diamanti grezzi
+O sui diamanti
 
 Art. 88
 
@@ -251,6 +251,7 @@ Cambogia
 Camerun
 Canada
 Cina
+Costa d’Avorio
 Emirati arabi uniti
 Ghana
 Giappone
@@ -265,8 +266,8 @@ Lesotho
 Libano
 Liberia
 Malaysia
-Mali
 
+Mali
 Mauritius
 Messico
 Namibia
@@ -307,5 +308,6 @@ del 4 mag. 2004 (RU 2004 2415), del 30 giu. 2004 (RU 2004 3387), del 13 lug. 200
 del 28 nov. 2006 (RU 2006 4865), del 19 feb. 2007 (RU 2007 509), del 24 mag. 2007
 (RU 2007 2423), del 28 ago. 2007 (RU 2007 4155), dell’11 dic. 2007 (RU 2007 6877),
 del 27 gen. 2009 (RU 2009 489), del 30 gen. 2012 (RU 2012 613), del 26 ott. 2012
-(RU 2012 5853) e del 25 mar. 2013 (RU 2013 951), del 1° giu. 2013 (RU 2013 2153) e
-del 23 set. 2013, in vigore dal 10 ott. 2013 (RU 2013 3271).
+(RU 2012 5853), del del 25 mar. 2013 (RU 2013 951), del 1° giu. 2013 (RU 2013 2153),
+del 23 set. 2013 (RU 2013 3271) e dell’11 nov. 2014, in vigore dal 12 nov. 2014
+(RU 2014 3707).
