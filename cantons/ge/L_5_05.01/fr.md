@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d’application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/176295/fr"
+version: "2014-11-12"
+source: "https://www.lexfind.ch/tolv/176296/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -880,28 +880,48 @@ chargé de l’application de la loi sur l’énergie, du 18 septembre 1986, auq
 instruction et décision.
 Art. 56(83) Qualité thermique de l’enveloppe du bâtiment
 La qualité thermique de l’enveloppe du bâtiment doit, sauf cas particulier, être conforme à la norme SIA 380/1 en vigueur.
-Art. 56A(45) Isolation des embrasures en façade
+Art. 56A(116) Isolation des embrasures en façade
 Constructions neuves
 
 1 Les embrasures en façade (vitrages, cadres de fenêtres, caissons de stores, etc.) de constructions neuves doivent être
-conçues de manière à offrir un indice d’affaiblissement acoustique correspondant aux exigences de la norme SIA 181 de
-l’Association suisse des ingénieurs et architectes.(113)
+
+conçues de manière à respecter les prescriptions énergétiques en matière de construction des bâtiments au sens de la loi sur
+l'énergie, du 18 septembre 1986, soit les normes SIA 180 et 380/1 de la Société suisse des ingénieurs et des architectes et
+à offrir un indice d'affaiblissement acoustique correspondant aux exigences de la norme SIA 181.
 Constructions existantes
 
 2 Les embrasures en façade (vitrages, cadres de fenêtres, caissons de stores, etc.) donnant sur des locaux chauffés des
 
-constructions existantes doivent être adaptées de manière à offrir un coefficient de transmission thermique U ≤ 3.0 W/m2 K
-et un indice d’affaiblissement acoustique correspondant aux exigences de la norme SIA 181 de l’Association suisse des
-ingénieurs et architectes. Ces travaux de mise en conformité, s’agissant de l’isolation thermique, doivent avoir été exécutés
-au 31 janvier 2016 au plus tard.(113)
+constructions existantes doivent être mises en conformité lorsque leur coefficient de transmission thermique U est égal ou
+dépasse 3,0 W/(m2 K), afin de respecter :
+a) les prescriptions énergétiques en matière de rénovation des bâtiments au sens de la loi sur l'énergie, du 18
+septembre 1986, soit les normes SIA 180 et 380/1; et
+b) un indice d'affaiblissement acoustique correspondant aux exigences de la norme SIA 181.
+Ces travaux de mise en conformité, s'agissant de l'isolation thermique, doivent avoir été exécutés au 31 janvier 2016 au
+plus tard.
 Etanchéité
 
-3 L’étanchéité des fenêtres des constructions neuves et existantes doit tenir compte des cas de besoin en renouvellement
-d’air des locaux. Le taux minimum de renouvellement d’air est fixé à 0,5 h-l.(69)
+3 Le degré d'étanchéité des embrasures en façade des constructions neuves et existantes est déterminé selon les exigences
+de la norme SIA 180.
+
+Bâtiments protégés
+
+4 Pour les bâtiments existants des zones protégées au sens du chapitre IX du titre II de la loi, ceux qui font l'objet d'un
+
+classement ou qui figurent à l'inventaire des immeubles dignes d'être protégés, au sens de la loi sur la protection des
+monuments, de la nature et des sites, du 4 juin 1976, et ceux compris à l'intérieur d'un plan de site au sens de cette même
+loi, les travaux de mise en conformité au sens de l'alinéa 2 doivent être réalisés dans les matériaux d'origine. Les dimensions
+des profils ainsi que la partition des vitrages (petits bois structurels) doivent respecter l'architecture du bâtiment. L'office
+chargé de la protection du patrimoine fournit sur demande des conseils.
 Dérogations
 
-4 Des dérogations peuvent être accordées pour les immeubles à propos desquels ces exigences sont notamment
-disproportionnées ou heurtent des objectifs de protection du patrimoine.
+5 Des dérogations aux prescriptions fixées à l'alinéa 2 peuvent être accordées pour les bâtiments à propos desquels ces
+
+exigences sont disproportionnées et pour ceux qui font l'objet d'un classement ou qui sont inscrits à l'inventaire des
+immeubles dignes d'être protégés, au sens de la loi sur la protection des monuments, de la nature et des sites, du 4 juin
+1976, ou pour ceux qui sont visés aux articles 83 à 88 de la loi.
+6 Les dérogations sont accordées sur demande écrite par l'office chargé de l'énergie, par voie de décision administrative,
+dans un délai de 3 mois, sur préavis des services concernés.
 
 Art. 56B(100) Construction de bâtiments publics
 Par bâtiments publics au sens de l'article 113, alinéa 2, de la loi, on entend les bâtiments comprenant des locaux
@@ -932,7 +952,6 @@ Section 4(86) Déchets ménagers
 Art. 61(86) Armoires à poubelles
 Les armoires à poubelle doivent permettre le tri sélectif des déchets. Elles doivent au minimum contenir des dispositifs
 permettant de collecter les ordures ménagères dans un sac de 35 litres, les déchets organiques (compost) dans un sac de
-
 17 litres, ainsi qu'un bac pour collecter les boîtes en fer-blanc et l'aluminium.
 Art. 62(86) Locaux pour conteneurs et emplacements pour la levée
 1 Les immeubles doivent comporter des locaux à conteneurs. Leurs dimensions doivent permettre un stockage et un tri
@@ -993,6 +1012,7 @@ spécialement en vue du stockage du combustible liquide en fûts.
 [Art. 73, 74, 75, 76](74)
 Art. 77 Fonctionnement
 1 Les installations de chauffage doivent répondre aux progrès de la technique et offrir toutes garanties de sécurité et de bon
+
 fonctionnement.
 2 Toute chaufferie doit être pourvue d’instructions précises sur le fonctionnement des installations.
 
@@ -1005,7 +1025,6 @@ automatique de la température du fluide à la température extérieure, aux hor
 figurant dans la recommandation SIA 384/2.(41)
 4 Le dimensionnement de l’installation de production et de distribution d’eau chaude sanitaire doit être conforme aux
 prescriptions figurant dans la recommandation SIA 384/2.(41)
-
 Art. 78(74)
 
 Section 8 Installations de gaz
@@ -1059,7 +1078,9 @@ Art. 95A(85)
 
 Section 11 Voies d’accès(74)
 Art. 96(74) Voies d’accès
+
 1 Hormis les villas, toute construction au sens de l’article 1, lettres a à c, doit être facilement accessible aux engins du
+
 service du feu.
 2 Des emplacements résistants doivent être aménagés permettant aux engins de sauvetage du service du feu d’atteindre
 
@@ -1070,7 +1091,6 @@ doit être exigé; cette exigence ne concerne pas les bâtiments élevés.
 règlement d'application de la loi sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers, du 25
 juillet 1990.(101)
 Art. 97(74)
-
 Art. 98(74) Accès au sous-sol
 1 Les plans des caves, des étages en sous-sol et de leurs accès, de même que les plans des installations des Services
 
@@ -1139,6 +1159,7 @@ agréées par le Conseil d'Etat.(112)
 2 Les « clés de service » sont également remises, par les Services industriels de Genève, aux entreprises définies sous
 l’article 105A, alinéa 1, lettre d.(94)
 3 Les propriétaires qui auront formellement demandé que l'accès à leurs immeubles soit strictement réservé aux seuls
+
 services mentionnés à l'article 105A, alinéa 1, lettres a et b, pourront munir, à leurs frais, les accès d'un cylindre d'une
 hiérarchie limitant cet accès aux seuls services susmentionnés.
 4 Les frais relatifs à la distribution et la gestion des « clés de service » sont facturés aux requérants.
@@ -1211,6 +1232,7 @@ aucun cas être utilisés pour l’habitation.
 
 Section 14 Eclairage
 Art. 125 Eclairage des locaux d’habitation
+
 1 Toute pièce pouvant servir à l’habitation doit être pourvue de jours ouvrant directement sur l’extérieur. La surface
 
 déterminée sur le plan de la façade par la projection de ces jours ne peut être inférieure au dixième de la surface de la pièce
@@ -1287,6 +1309,7 @@ Art. 134(7)
 
 Section 2 Dispositions particulières à certaines catégories d’établissements
 publics(74)
+
 Art. 142(74) Classification
 Les établissements publics au sens de la présente section sont ceux visés par l’article 4, alinéa 3, lettres b et c, de la norme
 de l’Association.
@@ -1350,6 +1373,7 @@ cellule coupe-feu; le système de ventilation de celle-ci doit permettre l’iso
 recevant du public.
 Art. 173(74)
 Art. 174(27)
+
 Art. 175(74) Films inflammables
 Des mesures de sécurité particulières devront être prises lors de toute projection ou utilisation de film sur support
 inflammable.
@@ -1359,7 +1383,6 @@ Section 3 Garages et ateliers de réparation pour véhicules à moteur
 § 1 Généralités
 Art. 181 Définition
 Les garages et les ateliers de réparation pour véhicules à moteur sont divisés en :
-
 a) garages particuliers;
 b) garages collectifs;
 c) ateliers de réparation;
@@ -1416,6 +1439,7 @@ Art. 206 Evacuation
 1 Dans tout atelier doit être installé un dispositif avec tuyau souple branché au pot d’échappement permettant l’évacuation
 directe des gaz d’échappement sur l’extérieur.
 2 Il est interdit d’essayer un moteur sans que les gaz soient évacués par ledit dispositif.
+
 Art. 207(11) Fosses de révision
 Les fosses de révision doivent être ventilées mécaniquement.
 Art. 208(74)
@@ -1426,11 +1450,9 @@ Art. 211 Champ d’application
 1 Les articles 211 à 215 sont applicables à toutes constructions (ci-après : station) qui, par leur nature ou le trafic que
 
 provoque leur destination ou leur exploitation, peuvent créer un danger ou une gêne pour la circulation, soit notamment :
-
 a) les stations-service;
 b) les postes de distribution de carburants;
 c) les installations annexes s’y rapportant.
-
 2 Les articles 211 à 215 ne s’appliquent pas à la construction ou à la transformation d’une station dont l’exploitation est liée
 à celle, considérée comme principale, d’une autre construction, lorsque seuls les usagers de cette dernière peuvent accéder
 à la station du fait de son aménagement.
@@ -1500,6 +1522,7 @@ et séparées par une distance, mesurée le long de l’axe de la chaussée, inf
 6 Le département peut déroger à la présente disposition s’il ne s’agit pas de construire ou de transformer une station-
 
 service ou un poste de distribution de carburants et pour autant que la dérogation soit compatible avec les exigences de la
+
 circulation.
 
 Section 5 Stationnement et utilisation de roulottes
@@ -1550,9 +1573,9 @@ Art. 222 Salubrité et sécurité
 Installations sanitaires
 
 1 En fonction du nombre maximum de ses occupants, un camp doit comporter :
+
 a) aménagés séparément pour hommes et femmes :
 1° un lavabo pour 30 personnes,
-
 2° un W.-C. pour 40 personnes,
 3° une douche pour 60 personnes;
 b) un urinoir pour 300 personnes;
@@ -1714,8 +1737,8 @@ a) des serres s’inscrivant dans un gabarit limité par :
 1° une ligne verticale dont la hauteur n’excède pas 2,50 m;
 2° une ligne oblique formant, avec l’horizontale partant du sommet de la ligne verticale, un angle de 30°;
 3° une ligne horizontale de faîtage située à 6 m du sol au maximum.
-
 Pour les serres édifiées en cinquième zone, l’approbation écrite du propriétaire est nécessaire.(39)
+
 b) des murs en attente dans les conditions particulières fixées par la loi;
 c) des constructions de peu d’importance;
 d) des constructions en sous-sol;
@@ -1786,6 +1809,7 @@ s’il s’agit de constructions basses ou en cas d’accord entre voisins.
 
 Chapitre VIII Emoluments
 Art. 254 Principe
+
 1 Le département perçoit lors de la constitution des dossiers et pour toute autorisation qu’il délivre en application de la loi et
 de ses règlements d’application, les émoluments calculés selon les dispositions du présent chapitre.
 Exonération
@@ -1936,15 +1960,16 @@ Fixe
 — 110 F
 
 B. Demandes définitives :
+
 Objet
 
 Par unité
 
+1. Immeubles d’habitation, villas, habitations rurales
+
 Min.
 
 Fixe
-
-1. Immeubles d’habitation, villas, habitations rurales
 
 11 F 1 100 F
 
@@ -2125,7 +2150,6 @@ la surtaxe « zone de développement » arrondis à la dizaine de F supérieure
 constructions agricoles, entrepôts
 5. Constructions de peu d’importance
 E. Demandes accélérées d’autorisation de construire,
-suivant l’objet de 110 à 1 100 F
 
 —
 
@@ -2133,6 +2157,7 @@ suivant l’objet de 110 à 1 100 F
 
 55 F
 
+suivant l’objet de 110 à 1 100 F
 II. Dépôts de liquides inflammables
 A. Autorisations de construire :
 Objet
@@ -2281,8 +2306,8 @@ propriétaire.
 Frais divers, émolument, amende
 
 2 La restitution de ces choses est subordonnée au paiement des frais d’évacuation et de gardiennage, d’un émolument fixe
-de 16,50 F et, le cas échéant, de l’amende.(93)
 
+de 16,50 F et, le cas échéant, de l’amende.(93)
 Art. 263 Interpellation
 1 A l’échéance du délai fixé à l’article 261, alinéa 1, les propriétaires intéressés sont invités, par avis inséré dans la Feuille
 d’avis officielle, à retirer les choses conservées dans les 10 jours à compter de la publication.
@@ -3111,3 +3136,9 @@ a. : 9/6
 15.05.2014
 
 15.05.2014
+
+116. n.t. : 56A
+
+05.11.2014
+
+12.11.2014
