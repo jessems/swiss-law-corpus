@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2014-06-14"
-source: "https://www.lexfind.ch/tolv/171592/fr"
+version: "2014-11-13"
+source: "https://www.lexfind.ch/tolv/171594/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -602,7 +602,7 @@ Art. 73 Mesures
 Le Conseil d’Etat retire l’autorisation d’exercer leur fonction aux médiateurs qui :
 
 a) ne remplissent pas ou ne remplissent plus les conditions énumérées à l’article 67;
-b sont incapables de l’exercer notamment en raison de leur état de santé.
+b) sont incapables de l’exercer notamment en raison de leur état de santé.
 Art. 74 Tableau
 1 Le Conseil d’Etat dresse et tient à jour un tableau des médiateurs assermentés.
 2 Le cas échéant, le tableau mentionne les qualifications particulières ou les domaines de spécialité des médiateurs.
@@ -950,10 +950,9 @@ Art. 131 Composition
 1 La chambre administrative siège dans la composition de 3 juges.
 2 Elle siège dans la composition de 5 juges :
 a) lorsqu’elle entend se prononcer sur une question de principe ou modifier la jurisprudence;
-b) en matière de votations et d’élections;
-c) lorsqu’elle connaît des décisions du Conseil d’Etat;
-d) lorsqu’elle connaît des décisions du Grand Conseil;
-e) lorsque le règlement de la juridiction le prévoit.
+b) lorsqu’elle connaît des décisions du Conseil d’Etat; (22)
+c) lorsqu’elle connaît des décisions du Grand Conseil; (22)
+d) lorsque le règlement de la juridiction le prévoit. (22)
 Art. 132 Compétence
 1 La chambre administrative est l’autorité supérieure ordinaire de recours en matière administrative. Les compétences de la chambre constitutionnelle et de la chambre des assurances
 sociales sont réservées.(21)
@@ -1199,3 +1198,5 @@ n.t. : 41/1f
 21. n. : (d. : sections 1-2 du chap. IV du titre VIII de la 2 e partie >> sections 2-3 du chap. IV du titre VIII de la 2 e partie) section 1 du chap. IV du titre VIII de la 2 e partie, 130A,
 130B, 143/11, 143/12;
 n.t. : 1/h 3°, 117/1, 118/2c, 132/1 phr. 2
+22. a. : rectification selon 216A/3a, B 1 01 (131/2b ( d. : 131/2c-e >> 131/2b-d))
+13.11.2014 13.11.2014
