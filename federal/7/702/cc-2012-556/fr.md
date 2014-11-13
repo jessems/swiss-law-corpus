@@ -4,8 +4,8 @@ sr: "702"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/556"
 title: "Ordonnance du 22 août 2012 sur les résidences secondaires"
 lang: "fr"
-version: "2013-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/556/20131115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-556-20131115-fr-pdf-a.pdf"
+version: "2014-11-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/556/20141114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-556-20141114-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,12 @@ sur les résidences secondaires
 
 702
 
-du 22 août 2012 (Etat le 15 novembre 2013)
+du 22 août 2012 (Etat le 14 novembre 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 182, al. 2, Cst.1,
 arrête:
+
 Art. 1
 
 Champ d’application
@@ -72,10 +73,6 @@ a.
 s’il s’effectue en rapport avec une succession ou un changement de domicile
 ou d’état civil; ou
 
-b.
-
-s’il contribue au maintien du centre d’une localité.
-
 RO 2012 4583
 1
 RS 101
@@ -87,6 +84,10 @@ RS 431.02
 702
 
 Aménagement national, régional et local du territoire
+
+b.
+
+s’il contribue au maintien du centre d’une localité.
 
 3 Le changement d’affectation d’établissements hôteliers déjà existants le 11 mars
 
@@ -147,7 +148,7 @@ construire une nouvelle résidence délivrées en vertu des art. 4, let. b ou 8,
 
 RS 700.1
 
-Résidences secondaires
+Résidences secondaires. O
 
 Art. 7
 
@@ -240,15 +241,11 @@ BE
 BE
 
 179
-435
 438
-440
 445
-447
-497
+449
 502
 561
-563
 565
 567
 571
@@ -264,22 +261,22 @@ BE
 585
 588
 589
-590
 591
 592
 683
 691
+702
+704
+707
+710
+711
 
 Sternenberg
-La Ferrière
 Orvin
-Plagne
 Sonvilier
-Vauffelin
-Lüscherz
+Sauge
 Vinelz
 Adelboden
-Frutigen
 Kandersteg
 Reichenbach im Kandertal
 Beatenberg
@@ -295,22 +292,27 @@ Lauterbrunnen
 Leissigen
 Niederried bei Interlaken
 Oberried am Brienzersee
-Ringgenberg (BE)
 Saxeten
 Schwanden bei Brienz
 Champoz
 Crémines
+Pontenet
+Roches (BE)
+Saules (BE)
+Sornetan
+Sorvilier
 
 5
 
 4
 
-Mise à jour selon le ch. I de l’O de l’ARE du 2 mai 2013 (RO 2013 1257) et du
-18 oct. 2013, en vigueur depuis le 15 nov. 2013 (RO 2013 3549).
+Mise à jour selon le ch. I des O de l’ARE du 2 mai 2013 (RO 2013 1257), du
+18 oct. 2013 (RO 2013 3549) et du 15 oct. 2014, en vigueur depuis le 14 nov. 2014
+(RO 2014 3567).
 
 702
 
-Résidences secondaires
+Résidences secondaires. O
 
 Canton
 
@@ -336,16 +338,6 @@ BE
 BE
 BE
 BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
-BE
 LU
 LU
 LU
@@ -356,19 +348,21 @@ UR
 UR
 UR
 UR
+UR
+UR
+UR
+UR
+SZ
+SZ
+SZ
+SZ
+SZ
+SZ
 
-702
-704
-707
-710
-711
 712
-722
 724
 756
 762
-766
-781
 783
 784
 791
@@ -381,8 +375,6 @@ UR
 852
 924
 927
-932
-934
 938
 975
 1004
@@ -395,19 +387,21 @@ UR
 1210
 1211
 1212
+1215
+1218
+1219
+1220
+1311
+1343
+1361
+1366
+1368
+1369
 
-Pontenet
-Roches (BE)
-Saules (BE)
-Sornetan
-Sorvilier
 Souboz
-Lamboing
 Nods
 Douanne-Daucher
 Diemtigen
-Oberwil im Simmental
-Gadmen
 Hasliberg
 Innertkirchen
 Boltigen
@@ -420,8 +414,6 @@ Saanen
 Guggisberg
 Eriz
 Heiligenschwendi
-Horrenbach-Buchen
-Oberhofen am Thunersee
 Sigriswil
 Farnern
 Flühli
@@ -434,6 +426,16 @@ Gurtnellen
 Hospental
 Isenthal
 Realp
+Seelisberg
+Spiringen
+Unterschächen
+Wassen
+Gersau
+Innerthal
+Alpthal
+Morschach
+Oberiberg
+Riemenstalden
 5
 
 702
@@ -446,18 +448,6 @@ No de la commune
 
 Nom de la commune
 
-UR
-UR
-UR
-UR
-UR
-SZ
-SZ
-SZ
-SZ
-SZ
-SZ
-SZ
 OW
 NW
 NW
@@ -474,29 +464,29 @@ FR
 FR
 FR
 FR
-FR
 SO
 BL
-BL
-AR
-AR
-AR
 AR
 AR
 SG
+SG
+SG
+SG
+SG
+SG
+SG
+SG
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
 
-1215
-1216
-1218
-1219
-1220
-1311
-1343
-1361
-1366
-1368
-1369
-1371
 1402
 1503
 1504
@@ -505,115 +495,19 @@ SG
 2022
 2038
 2051
-2121
-2126
-2127
 2128
 2130
 2135
 2137
 2138
+2163
+2281
 2299
 2423
-2790
 2889
 3002
-3003
-3025
-3035
 3037
 3291
-
-Seelisberg
-Silenen
-Spiringen
-Unterschächen
-Wassen
-Gersau
-Innerthal
-Alpthal
-Morschach
-Oberiberg
-Riemenstalden
-Sattel
-Engelberg
-Dallenwil
-Emmetten
-Glaris Süd
-Cheyres
-Gletterens
-Prévondavaux
-Delley-Portalban
-Haut-Intyamon
-Cerniat (FR)
-Charmey
-Châtel-sur-Montsalvens
-Crésuz
-Gruyères
-Hauteville
-Jaun
-Planfayon
-Gänsbrunnen
-Roggenburg
-Lauwil
-Hundwil
-Schönengrund
-Trogen
-Reute (AR)
-Walzenhausen
-Bad Ragaz
-
-6
-
-702
-
-Résidences secondaires
-
-Canton
-
-No de la commune
-
-Nom de la commune
-
-SG
-SG
-SG
-SG
-SG
-SG
-SG
-SG
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-
 3292
 3294
 3295
@@ -621,7 +515,6 @@ GR
 3359
 3360
 3372
-3378
 3501
 3502
 3503
@@ -632,6 +525,97 @@ GR
 3512
 3513
 3514
+
+Engelberg
+Dallenwil
+Emmetten
+Glaris Süd
+Cheyres
+Gletterens
+Prévondavaux
+Delley-Portalban
+Châtel-sur-Montsalvens
+Crésuz
+Gruyères
+Hauteville
+Jaun
+Val-de-Charmey
+Haut-Vully
+Planfayon
+Gänsbrunnen
+Lauwil
+Hundwil
+Walzenhausen
+Bad Ragaz
+Flums
+Pfäfers
+Quarten
+Amden
+Wildhaus-Alt St. Johann
+Nesslau
+Hemberg
+Alvaschein
+Mon
+Mutten
+Stierva
+Tiefencastel
+Vaz/Obervaz
+Alvaneu
+Brienz/Brinzauls
+Lantsch/Lenz
+Schmitten (GR)
+
+6
+
+702
+
+Résidences secondaires. O
+
+Canton
+
+No de la commune
+
+Nom de la commune
+
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
+
 3515
 3521
 3522
@@ -644,33 +628,33 @@ GR
 3539
 3540
 3541
-3551
 3561
-3571
 3572
 3575
-3576
-3577
-3578
+3581
+3582
+3598
+3603
+3611
+3612
+3616
+3617
+3618
+3619
+3661
+3662
+3669
+3670
+3671
+3672
+3681
+3691
+3693
+3694
+3695
+3701
+3703
 
-Flums
-Pfäfers
-Quarten
-Amden
-Wildhaus-Alt St. Johann
-Nesslau
-Hemberg
-Neckertal
-Alvaschein
-Mon
-Mutten
-Stierva
-Tiefencastel
-Vaz/Obervaz
-Alvaneu
-Brienz/Brinzauls
-Lantsch/Lenz
-Schmitten (GR)
 Surava
 Bergün/Bravuogn
 Filisur
@@ -683,14 +667,32 @@ Salouf
 Savognin
 Sur
 Tinizong-Rona
-Brusio
 Poschiavo
-Castrisch
 Falera
 Laax
-Ladir
-Luven
-Pitasch
+Sagogn
+Schluein
+St. Martin
+Vals
+Andiast
+Obersaxen
+Waltensburg/Vuorz
+Mundaun
+Lumnezia
+Ilanz/Glion
+Cazis
+Flerden
+Tschappina
+Urmein
+Tomils
+Safiental
+Avers
+Hinterrhein
+Nufenen
+Splügen
+Sufers
+Andeer
+Casti-Wergenstein
 7
 
 702
@@ -742,135 +744,13 @@ GR
 GR
 GR
 
-3579
-3580
-3581
-3582
-3583
-3584
-3593
-3598
-3603
-3611
-3612
-3613
-3614
-3615
-3616
-3617
-3618
-3661
-3662
-3669
-3670
-3671
-3672
-3681
-3691
-3693
-3694
-3695
-3701
-3703
 3705
 3707
 3708
 3712
 3713
 3732
-3733
 3734
-
-Riein
-Ruschein
-Sagogn
-Schluein
-Schnaus
-Sevgein
-Duvin
-St. Martin
-Vals
-Andiast
-Obersaxen
-Pigniu
-Rueun
-Siat
-Waltensburg/Vuorz
-Mundaun
-Lumnezia
-Cazis
-Flerden
-Tschappina
-Urmein
-Tomils
-Safiental
-Avers
-Hinterrhein
-Nufenen
-Splügen
-Sufers
-Andeer
-Casti-Wergenstein
-Donat
-Lohn (GR)
-Mathon
-Zillis-Reischen
-Ferrera
-Flims
-Tamins
-Trin
-
-8
-
-702
-
-Résidences secondaires
-
-Canton
-
-No de la commune
-
-Nom de la commune
-
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-GR
-
 3741
 3742
 3743
@@ -902,14 +782,14 @@ GR
 3808
 3810
 3811
-3822
-3833
-3834
-3835
-3836
-3847
-3851
 
+Donat
+Lohn (GR)
+Mathon
+Zillis-Reischen
+Ferrera
+Flims
+Trin
 Ardez
 Guarda
 Lavin
@@ -941,18 +821,12 @@ Cauco
 Rossa
 Santa Maria in Calanca
 Selma
-Mesocco
-Leggia
-Roveredo (GR)
-San Vittore
-Verdabbio
-Val Müstair
-Davos
-9
+
+8
 
 702
 
-Aménagement national, régional et local du territoire
+Résidences secondaires. O
 
 Canton
 
@@ -979,15 +853,15 @@ GR
 GR
 GR
 GR
+GR
+GR
+GR
+GR
+GR
+GR
+GR
 TG
 TG
-TI
-TI
-TI
-TI
-TI
-TI
-TI
 TI
 TI
 TI
@@ -999,6 +873,13 @@ TI
 TI
 TI
 
+3822
+3833
+3834
+3835
+3836
+3847
+3851
 3861
 3862
 3871
@@ -1030,14 +911,14 @@ TI
 5018
 5048
 5049
-5050
-5061
-5063
-5064
-5071
-5072
-5073
 
+Mesocco
+Leggia
+Roveredo (GR)
+San Vittore
+Verdabbio
+Val Müstair
+Davos
 Fideris
 Furna
 Klosters-Serneus
@@ -1069,143 +950,7 @@ Preonzo
 Sant’Antonio
 Acquarossa
 Blenio
-Serravalle
-Airolo
-Bedretto
-Bodio
-Dalpe
-Faido
-Giornico
-
-10
-
-702
-
-Résidences secondaires
-
-Canton
-
-No de la commune
-
-Nom de la commune
-
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-TI
-
-5076
-5077
-5078
-5079
-5081
-5091
-5095
-5096
-5097
-5102
-5105
-5108
-5109
-5112
-5117
-5118
-5119
-5120
-5121
-5125
-5129
-5132
-5135
-5136
-5137
-5138
-5143
-5144
-5146
-5149
-5154
-5160
-5161
-5171
-5178
-5195
-5198
-5200
-
-Personico
-Pollegio
-Prato (Leventina)
-Quinto
-Sobrio
-Ascona
-Brione (Verzasca)
-Brione sopra Minusio
-Brissago
-Corippo
-Frasco
-Gordola
-Gresso
-Lavertezzo
-Mergoscia
-Minusio
-Mosogno
-Muralto
-Orselina
-Ronco sopra Ascona
-Sonogno
-Vergeletto
-Vogorno
-Onsernone
-Isorno
-Cugnasco-Gerra
-Aranno
-Arogno
-Astano
-Bedigliora
-Bissone
-Brusino Arsizio
-Cademario
-Caslano
-Croglio
-Maroggia
-Melide
-Miglieglia
-11
+9
 
 702
 
@@ -1243,19 +988,156 @@ TI
 TI
 TI
 TI
-VD
-VD
-VD
-VD
-VD
-VD
-VD
-VD
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+
+5050
+5061
+5063
+5064
+5071
+5072
+5073
+5076
+5077
+5078
+5079
+5081
+5091
+5095
+5096
+5097
+5102
+5105
+5108
+5109
+5112
+5117
+5118
+5119
+5120
+5121
+5125
+5129
+5132
+5135
+5136
+5137
+5138
+5143
+5144
+5146
+5149
+5154
+
+Serravalle
+Airolo
+Bedretto
+Bodio
+Dalpe
+Faido
+Giornico
+Personico
+Pollegio
+Prato (Leventina)
+Quinto
+Sobrio
+Ascona
+Brione (Verzasca)
+Brione sopra Minusio
+Brissago
+Corippo
+Frasco
+Gordola
+Gresso
+Lavertezzo
+Mergoscia
+Minusio
+Mosogno
+Muralto
+Orselina
+Ronco sopra Ascona
+Sonogno
+Vergeletto
+Vogorno
+Onsernone
+Isorno
+Cugnasco-Gerra
+Aranno
+Arogno
+Astano
+Bedigliora
+Bissone
+
+10
+
+702
+
+Résidences secondaires. O
+
+Canton
+
+No de la commune
+
+Nom de la commune
+
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
+TI
 VD
 VD
 VD
 VD
 
+5160
+5161
+5171
+5178
+5193
+5195
+5198
+5200
 5202
 5203
 5206
@@ -1282,19 +1164,19 @@ VD
 5396
 5397
 5398
-5402
 5404
 5405
 5406
 5407
-5409
-5410
-5411
-5429
-5434
-5456
-5464
 
+Brusino Arsizio
+Cademario
+Caslano
+Croglio
+Magliaso
+Maroggia
+Melide
+Miglieglia
 Monteggio
 Morcote
 Neggio
@@ -1321,24 +1203,15 @@ Avegno Gordevio
 Terre di Pedemonte
 Centovalli
 Gambarogno
-Bex
 Corbeyrier
 Gryon
 Lavey-Morcles
 Leysin
-Ollon
-Ormont-Dessous
-Ormont-Dessus
-Longirod
-Saint-George
-Cudrefin
-Vully-les-Lacs
-
-12
+11
 
 702
 
-Résidences secondaires
+Aménagement national, régional et local du territoire
 
 Canton
 
@@ -1364,11 +1237,11 @@ VD
 VD
 VD
 VD
-VS
-VS
-VS
-VS
-VS
+VD
+VD
+VD
+VD
+VD
 VS
 VS
 VS
@@ -1385,12 +1258,18 @@ VS
 VS
 VS
 
+5409
+5410
+5411
+5429
+5434
+5456
+5464
 5552
 5554
 5555
 5562
 5566
-5568
 5610
 5727
 5765
@@ -1398,7 +1277,6 @@ VS
 5841
 5842
 5843
-5856
 5871
 5873
 5882
@@ -1418,18 +1296,19 @@ VS
 6052
 6054
 6055
-6056
-6057
-6058
-6061
-6064
 
+Ollon
+Ormont-Dessous
+Ormont-Dessus
+Longirod
+Saint-George
+Cudrefin
+Vully-les-Lacs
 Bullet
 Concise
 Corcelles-près-Concise
 Mauborget
 Provence
-Sainte-Croix
 Saint-Saphorin (Lavaux)
 Saint-Cergue
 Vaulion
@@ -1437,7 +1316,6 @@ Chevroux
 Château-d’Oex
 Rossinière
 Rougemont
-Essertines-sur-Rolle
 L’Abbaye
 Le Lieu
 Chardonne
@@ -1457,11 +1335,135 @@ Vollèges
 Bellwald
 Binn
 Blitzingen
+
+12
+
+702
+
+Résidences secondaires. O
+
+Canton
+
+No de la commune
+
+Nom de la commune
+
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+VS
+
+6056
+6057
+6058
+6061
+6064
+6073
+6074
+6075
+6076
+6081
+6082
+6083
+6084
+6087
+6089
+6090
+6102
+6104
+6109
+6111
+6112
+6116
+6117
+6118
+6131
+6134
+6135
+6137
+6139
+6140
+6142
+6151
+6155
+6156
+6157
+6158
+6172
+6173
+
 Ernen
 Fiesch
 Fieschertal
 Lax
 Niederwald
+Grafschaft
+Münster-Geschinen
+Reckingen-Gluringen
+Obergoms
+Les Agettes
+Ayent
+Evolène
+Hérémence
+Saint-Martin (VS)
+Vex
+Mont-Noble
+Albinen
+Ergisch
+Inden
+Loèche-les-Bains
+Oberems
+Varen
+Guttet-Feschel
+Gampel-Bratsch
+Bovernier
+Isérables
+Leytron
+Martigny-Combe
+Riddes
+Saillon
+Trient
+Champéry
+Saint-Gingolph
+Troistorrents
+Val-d’Illiez
+Vionnaz
+Bister
+Bitsch
 13
 
 702
@@ -1513,135 +1515,7 @@ VS
 VS
 VS
 
-6073
-6074
-6075
-6076
-6081
-6082
-6083
-6084
-6087
-6089
-6090
-6102
-6104
-6109
-6110
-6111
-6112
-6116
-6117
-6118
-6131
-6134
-6135
-6137
-6139
-6140
-6142
-6151
-6154
-6155
-6156
-6157
-6158
-6171
-6172
-6173
 6177
-6178
-
-Grafschaft
-Münster-Geschinen
-Reckingen-Gluringen
-Obergoms
-Les Agettes
-Ayent
-Evolène
-Hérémence
-Saint-Martin (VS)
-Vex
-Mont-Noble
-Albinen
-Ergisch
-Inden
-Loèche
-Loèche-les-Bains
-Oberems
-Varen
-Guttet-Feschel
-Gampel-Bratsch
-Bovernier
-Isérables
-Leytron
-Martigny-Combe
-Riddes
-Saillon
-Trient
-Champéry
-Port-Valais
-Saint-Gingolph
-Troistorrents
-Val-d’Illiez
-Vionnaz
-Betten
-Bister
-Bitsch
-Grengiols
-Martisberg
-
-14
-
-702
-
-Résidences secondaires
-
-Canton
-
-No de la commune
-
-Nom de la commune
-
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-VS
-
 6181
 6191
 6192
@@ -1654,8 +1528,7 @@ VS
 6202
 6203
 6204
-6211
-6212
+6205
 6214
 6218
 6220
@@ -1681,6 +1554,7 @@ VS
 6292
 6293
 
+Grengiols
 Riederalp
 Ausserberg
 Blatten
@@ -1693,8 +1567,7 @@ Unterbäch
 Wiler (Lötschen)
 Mörel-Filet
 Steg-Hohtenn
-Collonges
-Dorénaz
+Bettmeralp
 Finhaut
 Salvan
 Vérossaz
@@ -1719,11 +1592,12 @@ Saas-Fee
 Saas-Grund
 St. Niklaus
 Stalden (VS)
-15
+
+14
 
 702
 
-Aménagement national, régional et local du territoire
+Résidences secondaires. O
 
 Canton
 
@@ -1743,9 +1617,6 @@ NE
 NE
 NE
 NE
-NE
-NE
-JU
 JU
 JU
 JU
@@ -1774,14 +1645,11 @@ JU
 6300
 6405
 6411
-6413
 6422
-6432
 6433
 6504
 6511
 6713
-6716
 6718
 6719
 6728
@@ -1809,14 +1677,11 @@ Zeneggen
 Zermatt
 Brot-Dessous
 Montalchez
-Rochefort
 Les Planchettes
-La Brévine
 Brot-Plamboz
 La Côte-aux-Fées
 Les Verrières
 Ederswiler
-Mettembert
 Movelier
 Pleigne
 Vellerat
@@ -1836,16 +1701,10 @@ Clos du Doubs
 Haute-Ajoie
 La Baroche
 
+15
+
+702
+
 16
-
-Résidences secondaires
-
-702
-
-17
-
-702
-
-18
 
 Aménagement national, régional et local du territoire
