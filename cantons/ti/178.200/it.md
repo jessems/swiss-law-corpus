@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "178.200"
 title: "Legge sulla tariffa giudiziaria"
 lang: "it"
-version: "2012-08-10"
-source: "https://www.lexfind.ch/tolv/125107/it"
+version: "2014-11-14"
+source: "https://www.lexfind.ch/tolv/125109/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22429"
 format: "pdf"
 ---
@@ -76,8 +76,6 @@ Art. 6
 La tassa di giustizia delle decisioni del giudice di pace è fissata tra 50 e 300 franchi.
 Capitolo terzo
 Pretore
-
-1
 
 Procedura ordinaria
 1La tassa di giustizia delle decisioni del Pretore nella procedura ordinaria è fissata
@@ -154,8 +152,6 @@ Ricorso
 
 Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 365.
 
-2
-
 Art. 15
 La tassa di giustizia delle decisioni su ricorso contro le decisioni di autorità
 amministrative è fissata tra 200 e 20'000 franchi.
@@ -221,8 +217,6 @@ Giudice dell’applicazione della pena
 
 Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 365.
 
-3
-
 1Nelle decisioni del giudice dell’applicazione della pena, ai sensi dell’art. 10 lett. a-c
 Art. 26
 della legge del 20 aprile 2010 sull’esecuzione delle pene e delle misure per gli adulti, la tassa di
@@ -234,9 +228,15 @@ Revisione
 Art. 27
 
 La tariffa delle decisioni di revisione è la metà di quella nella procedura originaria.
+
+Sospensione e condono
+3
+Art. 27a 1Il Consiglio di Stato può, se circostanze eccezionali lo giustificano, dilazionare,
+sospendere o condonare in tutto o in parte le tasse e le spese.
+2Contro la decisione del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo; è
+applicabile la legge sulla procedura amministrativa.
 TITOLO IV
 Spese
-
 Giudice di pace e testimone
 1Al testimone è versata un’indennità di 50 franchi per mezza giornata e 100 franchi per
 Art. 28
@@ -275,4 +275,6 @@ pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi e entra i
 
 Pubblicata nel BU 2011, 38.
 
-4
+3
+
+Art. introdotto dalla L 23.9.2014; in vigore dal 14.11.2014 - BU 2014, 487.
