@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "270.100"
 title: "Legge di applicazione del codice di diritto processuale civile svizzero"
 lang: "it"
-version: "2012-08-10"
-source: "https://www.lexfind.ch/tolv/110589/it"
+version: "2014-11-14"
+source: "https://www.lexfind.ch/tolv/110592/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20648"
 format: "pdf"
 ---
@@ -48,31 +48,44 @@ segretario assessore o qualora lo esiga il buon funzionamento della pretura.
 III. Locazione e affitto
 1. Giurisdizione
 Art. 4
-Per le controversie in materia di locazione di locali d’abitazione e commerciali e di
-affitto sono istituiti i seguenti uffici di conciliazione:
+Per le controversie in materia di locazione e affitto di abitazioni e di locali commerciali,
+1
+come pure di posteggi e di terreni sono istituiti i seguenti Uffici di conciliazione:
 a) Ufficio n. 1 con sede a Chiasso e con giurisdizione nei comuni di Chiasso, Balerna, Coldrerio
 e Morbio Inferiore e nel circolo di Caneggio;
 b) Ufficio n. 2 con sede a Mendrisio e con giurisdizione nei comuni di Mendrisio, Arogno, Brusino
 Arsizio, Castel San Pietro, Melano e Rovio e nei Circoli di Stabio e di Riva San Vitale;
 c) Ufficio n. 3 con sede a Lugano e con giurisdizione nel circolo di Lugano ovest;
-d) Ufficio n. 4 con sede a Lugano e con giurisdizione nel circolo di Lugano est;
+2
+d) Ufficio n. 4 con sede a Lugano e con giurisdizione nei circoli di Lugano est e Lugano nord;
 e) Ufficio n. 5 con sede a Agno e con giurisdizione nei comuni di Bissone, Manno, Maroggia e
-Sorengo e nei circoli di Carona, della Magliasina, di Agno, di Sessa e di Breno;
+3
+Sorengo e nei circoli di Paradiso, della Magliasina, di Agno, di Sessa e di Breno;
 f) Ufficio n. 6 con sede a Massagno e con giurisdizione nei comuni di Massagno, Bedano,
 Bironico, Cadempino, Camignolo, Canobbio, Comano, Cureglia, Gravesano, Lamone,
-Mezzovico-Vira, Porza, Rivera, Savosa, Sigirino, Torricella-Taverne, Vezia e circoli di Sonvico
-e di Capriasca;
-g) Ufficio n. 7 con sede a Locarno e con giurisdizione nei comuni di Locarno, Brissago, Losone e
+Mezzovico-Vira, Porza, Rivera, Savosa, Sigirino, Torricella-Taverne, Vezia e circolo di
+4
+Capriasca;
+
+1
+
+Frase modificata dalla L 23.9.2014; in vigore dal 14.11.2014 - BU 2014, 488.
+Lett. modificata dalla L 23.9.2014; in vigore dal 14.11.2014 - BU 2014, 488.
+3
+Lett. modificata dalla L 23.9.2014; in vigore dal 14.11.2014 - BU 2014, 488.
+4
+Lett. modificata dalla L 23.9.2014; in vigore dal 14.11.2014 - BU 2014, 488.
+2
+
+g)
+
+Ufficio n. 7 con sede a Locarno e con giurisdizione nei comuni di Locarno, Brissago, Losone e
 Ronco s/Ascona e nei circoli di Onsernone e della Melezza;
 h) Ufficio n. 8 con sede a Minusio e con giurisdizione nei comuni di Muralto, Ascona e Orselina,
 nei circoli del Gambarogno, della Navegna e della Verzasca e nel distretto di Vallemaggia;
 i)
 Ufficio n. 9 con sede a Bellinzona e con giurisdizione nel comune di Bellinzona;
-
-1
-
 l)
-
 Ufficio n. 10 con sede a Giubiasco e con giurisdizione nei comuni di Arbedo-Castione e
 Lumino e nei circoli del Ticino e di Giubiasco;
 m) Ufficio n. 11 con sede a Biasca e con giurisdizione nei distretti di Riviera, Blenio e Leventina.
@@ -115,29 +128,28 @@ Divieto giudiziale
 1L’azione di convalida del divieto giudiziale è di competenza del pretore.
 Art. 10
 2Il Consiglio di Stato designa l’autorità amministrativa competente a infliggere la multa.
-1
+5
 
 Capitolo terzo bis
 Assistenza giudiziaria internazionale
 Assistenza giudiziaria internazionale in materia civile
-2
+6
 Art. 10a 1Il Tribunale di appello è competente per la notifica degli atti giudiziari nell’ambito
 dell’assistenza giudiziaria internazionale in materia civile.
 2Il pretore è competente per l’esecuzione delle commissioni rogatorie, riservati i casi in cui la legge
 attribuisce la competenza per materia al Tribunale di appello.
 Capitolo quarto
-Norme di procedura
-Deliberazione
-Art. 11
-1
-2
-
-La deliberazione non è pubblica.
+5
+6
 
 Capitolo introdotto dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 365.
 Art. introdotto dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 365.
 
-2
+Norme di procedura
+Deliberazione
+Art. 11
+
+La deliberazione non è pubblica.
 
 Rappresentanza
 1In applicazione dell’articolo 68 capoverso 2 lettera d CPC, limitatamente alle cause
@@ -150,7 +162,7 @@ a) in materia di contratto di locazione e d’affitto:
 - agli amministratori d’immobili oggetto della lite o loro impiegati;
 b) in materia di contratto di lavoro:
 - ai rappresentanti o impiegati di associazioni professionali o di categoria;
-3
+7
 - ai fiduciari con l’autorizzazione cantonale o loro impiegati.
 2Alle persone sopraindicate sarà riconosciuta la rappresentanza processuale solo alla condizione
 che:
@@ -158,7 +170,7 @@ a) siano in possesso di una procura scritta del loro rappresentato;
 b) siano in possesso dell’esercizio dei diritti civili;
 c) siano ritenute dal giudice capaci di proporre e discutere la causa con la necessaria chiarezza.
 Esecuzione effettiva
-4
+8
 Art. 13
 Le polizie comunali e, in via sussidiaria, la polizia cantonale sono le autorità competenti
 ai sensi dell’articolo 343 capoverso 3 CPC.
@@ -172,7 +184,7 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 15
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa l’entrata in vigore. 5
+2Il Consiglio di Stato ne fissa l’entrata in vigore. 9
 
 Pubblicata nel BU 2010, 311.
 
@@ -183,12 +195,10 @@ dell’articolo 375bis e dell’articolo 375ter capoverso 1 del Codice di proced
 1971 decadono il 31 dicembre 2020; la procedura volta a infliggere la multa è retta dalla legge del
 20 aprile 2010 di procedura per le contravvenzioni.
 
-3
+7
 
 Lett. modificata dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 365.
 Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 365.
-5
+9
 Entrata in vigore: 1° gennaio 2010 - BU 2010, 311.
-4
-
-3
+8
