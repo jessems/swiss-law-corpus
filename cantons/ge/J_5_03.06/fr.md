@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 03.06"
 title: "Règlement instituant une commission cantonale de la famille"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/176928/fr"
+version: "2014-11-15"
+source: "https://www.lexfind.ch/tolv/176929/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31553"
 format: "pdf"
 ---
@@ -36,9 +36,9 @@ Art. 3 Composition
 a) 1 président n’appartenant pas aux cadres de l’administration cantonale genevoise;
 b) 4 représentants de l’administration cantonale, soit :
 – 1 représentant du département de l’instruction publique, de la culture et du sport,
-– 1 représentant du département de la sécurité et de l’économie,
+– 1 représentant du département auquel est rattaché le bureau de la promotion de l’égalité entre femmes et hommes (8),
 – 1 représentant du département de l’aménagement, du logement et de l’énergie,
-– 1 représentant du département auquel est rattaché le bureau de la promotion de l’égalité entre femmes et hommes; (7)
+– 1 représentant du département de l’emploi, des affaires sociales et de la santé (8);(7)
 c) 3 représentants de l’Association des communes genevoises, dont 1 désigné par la Ville de Genève;
 d) 6 représentants des associations privées travaillant dans le domaine de la politique familiale;
 e) 3 experts actifs dans les domaines de l’éducation, de la santé, de l’économie ou de la sociologie familiale.
@@ -84,6 +84,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 25.06.2014
+15.11.2014
 
 09.03.2006
 30.05.2006
@@ -92,6 +93,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 02.07.2014
+15.11.2014
 
 Modifications :
 1. n.t. : 3/1b, 6
@@ -101,3 +103,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (3/1b)
 6. n.t. : rectification selon 7C/1, B 2 05 (3/1b, 6)
 7. n.t. : 3/1b
+8. n.t. : rectification selon 7C/1, B 2 05 (3/1b)
