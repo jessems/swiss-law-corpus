@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.413"
 title: "Reglement über die Studiengänge der Pädagogischen Hochschule Zug"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/118757/de"
+version: "2014-11-15"
+source: "https://www.lexfind.ch/tolv/118760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21537"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Reglement
 über die Studiengänge der Pädagogischen Hochschule Zug
 (Studienreglement, StuR)
-Vom 14. Juni 2013 (Stand 1. August 2013)
+Vom 14. Juni 2013 (Stand 15. November 2014)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 gestützt auf § 8 Abs. 2 Bst. c des Gesetzes über die Pädagogische Hochschule Zug vom 28. Februar 20131),
@@ -184,7 +184,7 @@ Zum Studium an der Pädagogischen Hochschule Zug wird zugelassen, wer
 über einen der folgenden Abschlüsse verfügt:
 a) eine gymnasiale Maturität;
 b) ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom;
-c) einen Abschluss einer Hochschule;
+c) * einen Bachelor-, Master- oder Lizentiatsabschluss einer Hochschule;
 d) eine anerkannte Berufsmaturität mit einer Ergänzungsprüfung gemäss
 dem Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen1);
 e) eine anerkannte Fachmaturität für das Berufsfeld Pädagogik.
@@ -606,8 +606,8 @@ Hochschule Zug ausgestellt und von der Präsidentin oder dem Präsidenten
 des Hochschulrates, der Rektorin oder dem Rektor sowie der Leiterin oder
 dem Leiter Ausbildung unterzeichnet.
 2
-Der mit dem Diplom verliehene Titel richtet sich nach dem Reglement
-über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe1).
+Der mit dem Diplom verliehene Titel richtet sich nach Art. 10 Abs. 1 Bst.
+c des Reglements über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe1). *
 3
 Zusätzlich zum Diplom werden folgende Dokumente ausgestellt:
 a) ein Diplomzeugnis, welches die Prüfungsbewertung der Bachelorprüfung, das Thema und die Bewertung der Bachelorarbeit enthält;
@@ -701,37 +701,57 @@ Das Reglement tritt am 1. August 2013 in Kraft.
 Änderungstabelle - Nach Beschluss
 Beschluss
 14.06.2013
+25.06.2014
+25.06.2014
 
 18
 
 Inkrafttreten
 01.08.2013
+15.11.2014
+15.11.2014
 
 Element
 Erlass
+§ 13 Abs. 1, c)
+§ 49 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 GS Fundstelle
 GS 2013/026
+GS 2014/060
+GS 2014/060
 
 414.413
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 13 Abs. 1, c)
+§ 49 Abs. 2
 
 Beschluss
 14.06.2013
+25.06.2014
+25.06.2014
 
 Inkrafttreten
 01.08.2013
+15.11.2014
+15.11.2014
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 GS Fundstelle
 GS 2013/026
+GS 2014/060
+GS 2014/060
 
 19
