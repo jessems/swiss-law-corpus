@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 15.0"
 title: "Loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur la reconnaissance des diplômes de fin d’études"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/172017/fr"
+version: "2014-11-15"
+source: "https://www.lexfind.ch/tolv/172018/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31099"
 format: "pdf"
 ---
@@ -29,6 +29,8 @@ Art. 1 (2) Adhésion
 sanitaires et la conférence suisse des directeurs cantonaux des affaires sociales.
 2 Le Conseil d’Etat est autorisé à adhérer, au nom de la République et canton de Genève, aux modifications de l’accord adoptées par la conférence suisse des directeurs et directrices
 cantonaux de la santé, le 19 mai 2005, et par la conférence suisse des directeurs et directrices cantonaux de l’instruction publique, le 16 juin 2005.
+3 Le Conseil d’Etat est autorisé à adhérer, au nom de la République et canton de Genève, aux modifications de l’accord approuvées par la conférence suisse des directeurs cantonaux
+de l’instruction publique le 24 octobre 2013 et par la conférence suisse des directrices et directeurs cantonaux de la santé le 21 novembre 2013.(7)
 Art. 2 (2) Exécution
 1 Le Conseil d’Etat ainsi que les départements dans l’exercice des compétences que leur confèrent les lois et règlements sont chargés de l’exécution de l’accord dont le texte est
 annexé à la présente loi.
@@ -66,6 +68,7 @@ de fin d’études
 27.08.2009
 18.05.2010
 15.05.2014
+19.09.1014
 
 01.01.1995
 30.05.2006
@@ -74,6 +77,7 @@ de fin d’études
 01.01.2011
 18.05.2010
 15.05.2014
+15.11.2014
 
 Modifications et commentaire :
 a. ad 3 : (modification à une autre loi)
@@ -83,3 +87,4 @@ a. ad 3 : (modification à une autre loi)
 4. n.t. : 3A/2
 5. n.t. : rectification selon 7C/1, B 2 05 (2/2, 3A/1)
 6. n.t. : rectification selon 7C/1, B 2 05 (2/2)
+7. n. : 1/3
