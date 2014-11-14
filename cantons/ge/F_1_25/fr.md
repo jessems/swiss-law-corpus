@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170811/fr"
+version: "2014-11-15"
+source: "https://www.lexfind.ch/tolv/170812/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30984"
 format: "pdf"
 ---
@@ -34,8 +34,8 @@ Données personnelles
 données personnelles, du 5 octobre 2001.(14)
 3 La police peut traiter des données personnelles sensibles et établir des profils de personnalité dans la mesure où la prévention des crimes et délits ou la répression des infractions
 l’imposent. (14)
-4 Sur demande motivée d'une des autorités citées à l'alinéa 1, le service des dossiers fournit un rapport portant sur les affaires mentionnées dans une fiche de renseignements,
-indiquant notamment les suites judiciaires qui leur ont le cas échéant été données.(14)
+4 Sur demande motivée d'une des autorités citées à l'alinéa 1, le service de police compétent en matière de renseignements (27) fournit un rapport portant sur les affaires mentionnées
+dans une fiche de renseignements, indiquant notamment les suites judiciaires qui leur ont le cas échéant été données.(14)
 Art. 1A (2) Secret
 Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu dans les dossiers ou fichiers de police ne peut être communiqué à des tiers, à l’exception des
 autorités désignées par les articles 2, 4 et 6 (art. 320 du code pénal).
@@ -79,7 +79,7 @@ confidentialité des données auxquelles ils ont ainsi accès.
 
 Chapitre II Communication des renseignements
 Art. 4 Communication des renseignements
-1 Le service des dossiers est autorisé à renseigner par écrit les administrations suivantes :
+1 Le service de police compétent en matière de renseignements (27) est autorisé à renseigner par écrit les administrations suivantes :
 a) le secrétariat général du Grand Conseil pour les recours en grâce;
 b) le service des passeports et de la nationalité lors de perte de passeport;
 c) le service chargé des naturalisations;
@@ -224,6 +224,7 @@ Entrée en vigueur
 04.03.2013
 03.06.2013
 15.05.2014
+15.11.2014
 
 11.11.2008
 18.05.2010
@@ -237,6 +238,7 @@ Entrée en vigueur
 04.03.2013
 03.06.2013
 15.05.2014
+15.11.2014
 
 Modifications :
 1. n.t. : 1, 2/2
@@ -268,3 +270,4 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 24. n.t. : rectification selon 7C/1, B 2 05 (4/1e, 4/1f, 4/1g)
 25. n.t. : rectification selon 7C/1, B 2 05 (4/1j)
 26. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 4/1d, 4/1e, 6/2)
+27. n.t. : rectification selon 7C/1, B 2 05 (1/4, 4/1 phr. 1)
