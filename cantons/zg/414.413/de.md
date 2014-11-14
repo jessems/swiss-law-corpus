@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.413"
 title: "Reglement über die Studiengänge der Pädagogischen Hochschule Zug"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.413/versions/1171/show_as_json"
+version: "2014-11-15"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.413/versions/1382/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21537"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Studiengänge der Pädagogischen Hochschule Zug
 
 (Studienreglement, StuR)
 
-Vom 14. Juni 2013 (Stand 1. August 2013)
+Vom 14. Juni 2013 (Stand 15. November 2014)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 
@@ -149,7 +149,7 @@ verfügt:
 
 - a) eine gymnasiale Maturität;
 - b) ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom;
-- c) einen Abschluss einer Hochschule;
+- c) \* einen Bachelor-, Master- oder Lizentiatsabschluss einer Hochschule;
 - d) eine anerkannte Berufsmaturität mit einer Ergänzungsprüfung gemäss dem Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen[^2];
 - e) eine anerkannte Fachmaturität für das Berufsfeld Pädagogik.
 
@@ -481,7 +481,7 @@ verfügt:
 
 <sup>1</sup> Das Diplom bestätigt das Bestehen des Bachelorstudiums in einem Studiengang der Pädagogischen Hochschule Zug und die damit verbundene Erteilung der Lehrbefähigung. Die Urkunde wird von der Pädagogischen Hochschule Zug ausgestellt und von der Präsidentin oder dem Präsidenten des Hochschulrates, der Rektorin oder dem Rektor sowie der Leiterin oder dem Leiter Ausbildung unterzeichnet.
 
-<sup>2</sup> Der mit dem Diplom verliehene Titel richtet sich nach dem Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe[^3].
+<sup>2</sup> Der mit dem Diplom verliehene Titel richtet sich nach Art. 10 Abs. 1 Bst. c des Reglements über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe[^3]. \*
 
 <sup>3</sup> Zusätzlich zum Diplom werden folgende Dokumente ausgestellt:
 
@@ -545,12 +545,16 @@ GS 2013/026
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 14.06.2013 | 01.08.2013 | Erlass | Erstfassung | GS 2013/026 |
+| 25.06.2014 | 15.11.2014 | § 13 Abs. 1, c) | geändert | GS 2014/060 |
+| 25.06.2014 | 15.11.2014 | § 49 Abs. 2 | geändert | GS 2014/060 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.06.2013 | 01.08.2013 | Erstfassung | GS 2013/026 |
+| § 13 Abs. 1, c) | 25.06.2014 | 15.11.2014 | geändert | GS 2014/060 |
+| § 49 Abs. 2 | 25.06.2014 | 15.11.2014 | geändert | GS 2014/060 |
 
 [^1]: BGS 414.41
 [^2]: Rechtssammlung EDK 4.2.1.3.
