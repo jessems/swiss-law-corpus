@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 lang: "fr"
-version: "2014-11-01"
-source: "https://www.lexfind.ch/tolv/177405/fr"
+version: "2014-11-15"
+source: "https://www.lexfind.ch/tolv/177406/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31598"
 format: "pdf"
 ---
@@ -294,7 +294,7 @@ c) 4 membres désignés par le Conseil d’Etat;
 d) 1 membre désigné par l’Association des médecins du canton de Genève;
 e) (39)
 f) 2 membres désignés par le personnel, dont l’un désigné par le personnel de la clinique de Joli-Mont et l’autre par le personnel de la clinique de Montana. (17)
-2 Les administrateurs visés à l’alinéa 1, lettres a à e, doivent être de nationalité suisse.
+2 Les administrateurs visés à l’alinéa 1, lettres a à d (40), doivent être de nationalité suisse.
 3 Les administrateurs désignés par le personnel ne sont pas soumis à l’obligation d’être suisses. Ils doivent être choisis au sein du personnel ayant le droit de vote, conformément à
 l’alinéa 5.
 4 Ils sont élus au bulletin secret par l’ensemble du personnel de chaque clinique, séparément, selon le système majoritaire appliqué à l’élection du Conseil d’Etat.
@@ -488,6 +488,12 @@ a. : chap. VIII, 17A-17E
 01.01.2012
 01.01.2014
 01.11.2014
+
+40. n.t. : rectification selon 7C/1, B 2 05 (34/2)
+
+15.11.2014
+
+15.11.2014
 
 a. loi publiée sous l’ancienne référence
 J 6 1,5 puis changée en K 2 1 lors de sa promulgation
