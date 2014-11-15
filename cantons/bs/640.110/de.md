@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "640.110"
 title: "Verordnung zum Gesetz über die direkten Steuern"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/12042/de"
+version: "2014-11-16"
+source: "https://www.lexfind.ch/tolv/12044/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3056"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Steuerverordnung
 
 Verordnung zum Gesetz über die direkten Steuern
 (Steuerverordnung, StV)
-Vom 14. November 2000 (Stand 1. Januar 2014)
+Vom 14. November 2000 (Stand 16. November 2014)
 Der Regierungsrat des Kantons Basel-Stadt,
 in Ausführung des Gesetzes über die direkten Steuern (StG) vom
 12. April 2000 1),
@@ -2219,9 +2219,9 @@ d)
 
 5.IV.3. Bezugsprovision
 § 114.
-Der Schuldner oder die Schuldnerin der steuerbaren Leistung erhält
-für seine Mitwirkung eine Bezugsprovision in Höhe von 3 Prozent des
-gesamten Quellensteuerbetrages.
+Die Schuldnerin oder der Schuldner der steuerbaren Leistung erhält
+für ihre bzw. seine Mitwirkung eine Bezugsprovision in Höhe von
+2 Prozent des gesamten Quellensteuerbetrages. 70)
 2
 Verletzt der Schuldner oder die Schuldnerin der steuerbaren Leistung seine bzw. ihre Verfahrenspflichten, kann die Steuerverwaltung
 die Bezugsprovision herabsetzen oder ausschliessen. Sie entfällt, wenn
@@ -2229,19 +2229,20 @@ die Steuerverwaltung mangels einer Abrechnung eine Schätzung der
 Quellensteuer vornehmen muss.
 1
 
-5.IV.4. Meldepflicht 70)
-§ 114a. 71)
+5.IV.4. Meldepflicht 71)
+§ 114a. 72)
 Arbeitgeberinnen und Arbeitgeber haben die Beschäftigung von
 Personen, die nach den §§ 90, 95 oder 96 des Steuergesetzes quellensteuerpflichtig sind, der Steuerverwaltung innert acht Tagen ab Stellenantritt auf dem hierfür vorgesehenen Formular zu melden. Bei Abrechnung der Quellensteuer mittels elektronischem Lohnmeldeverfahren kann die Meldung mit der ersten monatlichen Abrechnung erfolgen.
 1
 
-70)
-
+§ 114 Abs. 1 in der Fassung des RRB vom 11. 11. 2014 (wirksam seit 16. 11.
+2014). Ziff. II dieses RRB enhält folgende Übergangsbestimmung: Die Änderung von § 114 Abs. 1 wird erstmals für die Steuerperiode 2015 anwendbar.
 71)
-
 4. Titel eingefügt durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003); dadurch wurden die Titel 4.–8. zu Titel 5.–9.
+72)
 § 114a (eingefügt durch RRB vom 11. 11. 2013) in der Fassung des RRB vom
 17. 12. 2013 (wirksam seit 1. 1. 2014).
+70)
 
 43
 
@@ -2249,16 +2250,16 @@ Personen, die nach den §§ 90, 95 oder 96 des Steuergesetzes quellensteuerpflic
 
 Allgemeine Steuern
 
-5.IV.5. Sicherstellung 72)
-§ 115. 73)
+5.IV.5. Sicherstellung 73)
+§ 115. 74)
 Das Justiz- und Sicherheitsdepartement kann auf Antrag der Steuerverwaltung bei der Erteilung von Bewilligungen für Darbietungen
 von Künstlern, Künstlerinnen, Sportlern, Sportlerinnen, Referenten
 und Referentinnen vom Veranstalter oder von der Veranstalterin Sicherstellung der Quellensteuer verlangen.
 1
 
 5.IV.6. Erhebung der Quellensteuer im Verhältnis zu den
-Gemeinden Bettingen und Riehen 74)
-§ 116. 75)
+Gemeinden Bettingen und Riehen 75)
+§ 116. 76)
 Gemäss § 228 Abs. 3 StG wird die Quellensteuer allein vom Kanton
 erhoben. Der Schuldner oder die Schuldnerin der steuerbaren Leistung hat alle Steuerabzüge an den Kanton nach dessen Tarifen und
 Weisungen vorzunehmen, auch wenn er bzw. sie oder die steuerpflichtige Person das Steuerdomizil in einer der Gemeinden Bettingen oder
@@ -2276,16 +2277,16 @@ der Quellensteuer werden ihnen von der Steuerverwaltung periodisch
 
 5. Titel: Durch Einfügen von § 114a samt Titel 4. durch RRB vom 11. 11. 2003
 (wirksam seit 31. 12. 2003) wurden die Titel 4.–8. zu Titel 5.–9.
-73)
-§ 115 geändert durch § 3 Ziff. 66 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 74)
+§ 115 geändert durch § 3 Ziff. 66 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+75)
 6. Titel in der Fassung von § 3 Ziff. 66 der ZuständigkeitsV vom 9. 12. 2008
 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110). Durch Einfügen von § 114a samt Titel 4. durch RRB vom 11. 11. 2003 (wirksam seit 31. 12.
 2003) wurden die Titel 4.–8. zu Titel 5.–9.
-75)
+76)
 § 116 in der Fassung von § 3 Ziff. 66 der ZuständigkeitsV vom 9. 12. 2008
 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-72)
+73)
 
 44
 
@@ -2294,7 +2295,7 @@ Steuerverordnung
 640.110
 
 5.IV.7. Erhebung der Quellensteuer im interkantonalen
-Verhältnis 76)
+Verhältnis 77)
 § 117.
 
 a) Ausserkantonale Steuerpflichtige
@@ -2341,7 +2342,7 @@ Wohnsitz oder Aufenthalt innerhalb der Schweiz, so ist sie im Kanton
 für die Dauer ihrer Zugehörigkeit steuerpflichtig.
 1
 
-76)
+77)
 
 7. Titel: Durch Einfügen von § 114a samt 4. Titel durch RRB vom 11. 11. 2003
 (wirksam seit 31. 12. 2003) wurden die Titel 4.–8. zu Titel 5.–9.
@@ -2353,7 +2354,7 @@ für die Dauer ihrer Zugehörigkeit steuerpflichtig.
 Allgemeine Steuern
 
 5.IV.8. Erhebung der Quellensteuer im internationalen
-Verhältnis 77)
+Verhältnis 78)
 § 120.
 Der Schuldner oder die Schuldnerin der steuerbaren Leistung ist zur
 ungekürzten Auszahlung oder Gutschrift der steuerbaren Leistung ermächtigt, wenn ein Abkommen des Bundes zur Vermeidung der Doppelbesteuerung die steuerpflichtige Person von einer Besteuerung im
@@ -2377,15 +2378,15 @@ der Kapitalleistung Kenntnis hat.
 1
 
 5.IV.9. Ordentliche Veranlagung bei Vergütungen aus dem
-Ausland 78)
+Ausland 79)
 § 121.
 Erhält die steuerpflichtige Person die Vergütungen von einem Leistungsschuldner oder einer Leistungsschuldnerin im Ausland oder werden diese nicht von einer Betriebsstätte oder einer festen Einrichtung
 in der Schweiz getragen, so wird sie im ordentlichen Verfahren veranlagt.
 1
 
-77)
-
 78)
+
+79)
 
 8. Titel: Durch Einfügen von § 114a samt 4. Titel durch RRB vom 11. 11. 2003
 (wirksam seit 31. 12. 2003) wurden die Titel 4.–8. zu Titel 5.–9.
@@ -2544,7 +2545,7 @@ Amtstätigkeit der Steuerrekurskommission.
 2
 Über die Abschreibung des Verfahrens, Nichteintreten, Stundungsoder Steuererlassgesuche und offensichtlich abzuweisende oder
 gutzuheissende Rekurse entscheidet die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident oder ein anderes
-Mitglied der Steuerrekurskommission als Einzelrichterin bzw. Einzelrichter. 79)
+Mitglied der Steuerrekurskommission als Einzelrichterin bzw. Einzelrichter. 80)
 1
 
 § 130.
@@ -2558,7 +2559,7 @@ b)
 die Organisation der Sitzungen der Steuerrekurskommission,
 1
 
-79)
+80)
 
 § 129 Abs. 2 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3.
 2011).
@@ -2589,7 +2590,7 @@ den Verhandlungen beratende Stimme.
 a) Prozessleitung
 
 Die Prozessleitung obliegt der Präsidentin oder dem Präsidenten der
-Steuerrekurskommission. Sie kann an ein anderes Kommissionsmitglied oder eine Kommissionssekretärin bzw. einen Kommissionssekretär übertragen werden. 80)
+Steuerrekurskommission. Sie kann an ein anderes Kommissionsmitglied oder eine Kommissionssekretärin bzw. einen Kommissionssekretär übertragen werden. 81)
 2
 Die Prozessleitung umfasst namentlich:
 a)
@@ -2626,7 +2627,7 @@ Eingaben einer Partei werden der Gegenpartei jeweils in einem Kopieexemplar zur 
 1
 2
 
-80)
+81)
 
 § 131 Abs. 1 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3.
 2011).
@@ -2647,18 +2648,18 @@ und sind allfällige Untersuchungs- und Beweismassnahmen durchgeführt, werden d
 
 c) Verhandlung
 
-Die Präsidentin oder der Präsident kann auf Antrag eines Kommissionsmitglieds, einer Partei oder von sich aus eine mündliche Parteiverhandlung anordnen. An der Verhandlung erhält jede Partei Gelegenheit, ihren Standpunkt zu erörtern und ihre Vorbringen zu ergänzen. 81)
+Die Präsidentin oder der Präsident kann auf Antrag eines Kommissionsmitglieds, einer Partei oder von sich aus eine mündliche Parteiverhandlung anordnen. An der Verhandlung erhält jede Partei Gelegenheit, ihren Standpunkt zu erörtern und ihre Vorbringen zu ergänzen. 82)
 2
 Die Steuerrekurskommission nimmt die erforderlichen Untersuchungs- und Beweismassnahmen vor. Sie kann die Steuerverwaltung
 um Mitwirkung bei der Abklärung des Sachverhalts ersuchen.
 3
-Die Steuerrekurskommission kann Zeuginnen und Zeugen einvernehmen. Die Bestimmungen der Zivilprozessordnung gelten sinngemäss. 82)
+Die Steuerrekurskommission kann Zeuginnen und Zeugen einvernehmen. Die Bestimmungen der Zivilprozessordnung gelten sinngemäss. 83)
 4
 Die Steuerrekurskommission führt ihre Beratungen unter Ausschluss
 der Parteien durch.
 1
 
-§ 134. 83)
+§ 134. 84)
 
 d) Eröffnung und Ausfertigung von Entscheiden
 
@@ -2672,7 +2673,7 @@ Falle eines begründeten Entscheids eine Rechtsmittelbelehrung zu
 enthalten.
 1
 
-§ 135. 84)
+§ 135. 85)
 
 e) Verfahrenskosten
 
@@ -2685,13 +2686,13 @@ Bei Rückzug, bei sonstiger Erledigung der Streitsache durch Abschreibungsbeschl
 2011).
 § 133 Abs. 3 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3.
 2011).
-83)
-§ 134 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
 84)
+§ 134 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
+85)
 § 135 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-81)
-
 82)
+
+83)
 
 51
 
@@ -2719,7 +2720,7 @@ vergüten.
 6.I.1. Allgemeines
 § 137.
 Der Regierungsrat legt die Sätze für den Zinsausgleich jeweils für
-ein Kalenderjahr fest. 85)
+ein Kalenderjahr fest. 86)
 2
 Die Zinssätze gelten für alle Steuerbeträge und Bussen im betreffenden Kalenderjahr.
 3
@@ -2729,7 +2730,7 @@ Zinseszinsen werden keine erhoben.
 1
 
 6.I.2. Vergütungszins
-§ 138. 86)
+§ 138. 87)
 Der Vergütungszins wird, vorbehältlich der nachstehenden Bestimmungen, auf Vorauszahlungen vom Zahlungseingang bis zum Fälligkeitstermin gewährt.
 2
 Vorauszahlungen werden bei den periodisch geschuldeten Steuern
@@ -2737,8 +2738,8 @@ Vorauszahlungen werden bei den periodisch geschuldeten Steuern
 periodischen Steuern (Grundstückgewinn-, Erbschafts- und Schenkungssteuer) frühestens ab Entstehung des Steueranspruchs.
 1
 
-85)
 86)
+87)
 
 § 137 Abs. 1: Sätze für den Zinsausgleich: Siehe Anhang Ziff. 2.
 § 138: Abs. 2 in der Fassung des RRB vom 11. 11. 2003 (wirksam seit 31. 12.
@@ -2807,16 +2808,16 @@ und begründet einzureichen.
 6.II.4. Gebühren bei nicht rechtzeitiger Zahlung der Steuer
 § 144.
 
-a) Mahn- und Inkassogebühren 87)
+a) Mahn- und Inkassogebühren 88)
 
 Wer ohne rechtzeitiges Fristerstreckungsgesuch die Steuern, Zinsen,
 Bussen oder Gebühren nicht auf den vorgeschriebenen Zahlungstermin entrichtet, wird an den Ablauf der Frist erinnert. Diese
 Erinnerung ist gebührenfrei.
 2
-Bleibt die Zahlungserinnerung ohne Wirkung oder läuft eine erstreckte Frist unbenutzt ab, so wird die zahlungspflichtige Person gemahnt. Für jede Mahnung wird eine Mahngebühr von 40 Franken erhoben. 88)
+Bleibt die Zahlungserinnerung ohne Wirkung oder läuft eine erstreckte Frist unbenutzt ab, so wird die zahlungspflichtige Person gemahnt. Für jede Mahnung wird eine Mahngebühr von 40 Franken erhoben. 89)
 3
 Bleiben die Mahnungen ohne Wirkung und muss gegen die zahlungspflichtige Person die Betreibung eingeleitet werden, erhebt die Steuerverwaltung für ihre Inkassomassnahmen eine Umtriebsgebühr von
-50 Franken. 89)
+50 Franken. 90)
 1
 
 § 145.
@@ -2824,7 +2825,7 @@ Bleiben die Mahnungen ohne Wirkung und muss gegen die zahlungspflichtige Person 
 b) Gebühren für Fristerstreckungen
 
 Für Gesuche um Erstreckung der Frist für die Zahlung der Steuer
-wird eine Fristerstreckungsgebühr von 40 Franken erhoben. 90)
+wird eine Fristerstreckungsgebühr von 40 Franken erhoben. 91)
 2
 Das erste Gesuch um Erstreckung der Frist für die Zahlung der
 Steuer ist gebührenfrei:
@@ -2837,20 +2838,20 @@ länger als bis zum 31. Dezember des Fälligkeitsjahres beantragt wird;
 2006).
 § 144 Abs. 2 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1.
 2006).
-89)
-§ 144 Abs. 3 beigefügt durch RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
 90)
+§ 144 Abs. 3 beigefügt durch RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
+91)
 § 145 Abs. 1 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1.
 2006).
-87)
-
 88)
+
+89)
 
 54
 
 Steuerverordnung
 
-b) 91)
+b) 92)
 
 640.110
 
@@ -2864,20 +2865,20 @@ der Veranlagungsverfügung beantragt wird.
 § 146.
 Ein Steuererlass kann nur für Steuern, Zinsen, Bussen, Gebühren
 oder Verfahrenskosten beantragt werden, die rechtskräftig festgesetzt
-und grundsätzlich noch nicht bezahlt sind. 92)
+und grundsätzlich noch nicht bezahlt sind. 93)
 2
-… 93)
-3
 … 94)
-4
+3
 … 95)
+4
+… 96)
 1
 
 6.III.2. Form und Inhalt von Erlassgesuchen
-§ 147. 96)
+§ 147. 97)
 
 6.III.3. Erlassentscheid
-§ 148. 97)
+§ 148. 98)
 Die Steuerverwaltung berücksichtigt bei ihrem Entscheid die gesamten wirtschaftlichen Verhältnisse der steuerpflichtigen Person.
 Massgebend sind dabei in erster Linie die Situation im Zeitpunkt des
 Entscheides, daneben auch die Entwicklung seit der Veranlagung, auf
@@ -2891,22 +2892,22 @@ mitgeteilt. Er enthält eine kurze Begründung
 12. 2001).
 § 146 Abs. 1 in der Fassung des RRB vom 17. 12. 2013 (wirksam seit 1. 1.
 2014).
-93)
+94)
 § 146 Abs. 2 aufgehoben durch RRB vom 17. 12. 2013 (wirksam seit 1. 1.
 2014).
-94)
+95)
 § 146 Abs. 3 aufgehoben durch RRB vom 17. 12. 2013 (wirksam seit 1. 1.
 2014).
-95)
+96)
 § 146 Abs. 4 (beigefügt durch RRB vom 22. 3. 2011) aufgehoben durch RRB
 vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
-96)
-§ 147 aufgehoben durch RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
 97)
+§ 147 aufgehoben durch RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
+98)
 § 148 in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2009).
-91)
-
 92)
+
+93)
 
 55
 
@@ -2918,16 +2919,16 @@ Steuererlasse über Beträge von mehr als 20'000 Franken bedürfen
 der Genehmigung durch das Finanzdepartement.
 3
 
-7. Teil: Verhältnis zu den Gemeinden Bettingen und Riehen 98)
-7.I. Finanzausgleich 99)
+7. Teil: Verhältnis zu den Gemeinden Bettingen und Riehen 99)
+7.I. Finanzausgleich 100)
 7.I.1. Berechnungsgrundlagen
-§ 149. 100)
+§ 149. 101)
 
 7.I.2. Fälligkeit und Abrechnung
-§ 150. 101)
+§ 150. 102)
 
-7.II. Rekursbehörde 102)
-§ 150a. 103)
+7.II. Rekursbehörde 103)
+§ 150a. 104)
 Die Rechtsprechung über Rekurse gegen Einspracheentscheide der
 Gemeinden Bettingen und Riehen betreffend die kommunale Einkommens- oder Grundstückgewinnsteuer obliegt der kantonalen
 Steuerrekurskommission, sofern sie in den kommunalen Steuerordnungen als Rekursinstanz bezeichnet wird.
@@ -2937,22 +2938,22 @@ Titel 7. Teil in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001,
 publiziert am 7. 7. 2001) und geändert durch § 3 Ziff. 66 der ZuständigkeitsV
 vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG
 153.110).
-99)
+100)
 Titel I eingefügt durch RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001, publiziert
 am 7. 7. 2001).
-100)
+101)
 § 149 aufgehoben durch § 4 der V zum Finanz- und Lastenausgleichsgesetz
 vom 4. 12. 2007 (wirksam seit 1. 1. 2008; SG 170.610).
-101)
+102)
 § 150 aufgehoben durch § 4 der V zum Finanz- und Lastenausgleichsgesetz
 vom 4. 12. 2007 (wirksam seit 1. 1. 2008; SG 170.610).
-102)
-Titel II eingefügt durch RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001; publiziert am 7. 7. 2001).
 103)
+Titel II eingefügt durch RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001; publiziert am 7. 7. 2001).
+104)
 § 150a eingefügt durch RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001; publiziert
 am 7. 7. 2001) und geändert durch § 3 Ziff. 66 der ZuständigkeitsV vom 9. 12.
 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009; SG 153.110).
-98)
+99)
 
 56
 
@@ -2960,8 +2961,8 @@ Steuerverordnung
 
 640.110
 
-8. Teil: Erhebung der Handänderungssteuer 104)
-§ 150b. 105)
+8. Teil: Erhebung der Handänderungssteuer 105)
+§ 150b. 106)
 Der Vollzug des Gesetzes über die Handänderungssteuer obliegt, soweit nicht besondere Behörden bezeichnet sind, der Steuerverwaltung.
 2
 Zahlstelle für die Entrichtung oder Sicherstellung der Handänderungssteuer ist die Finanzverwaltung.
@@ -2971,7 +2972,7 @@ das Handänderungssteuergesetz keine abweichenden Vorschriften
 enthält, auf die Erhebung der Handänderungssteuer sinngemäss Anwendung.
 1
 
-9. Teil: Schlussbestimmungen 106)
+9. Teil: Schlussbestimmungen 107)
 § 151.
 Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 2001
 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung zum Gesetz über die direkten Steuern vom 30. Januar 1990 aufgehoben.
@@ -2980,12 +2981,12 @@ wirksam. Auf den gleichen Zeitpunkt wird die Verordnung zum Gesetz über die dir
 Titel 8. Teil eingefügt durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003);
 dadurch wurde der bisherige Titel 8. Teil zu Titel 9. Teil.
 § 150b eingefügt durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003).
-106)
+107)
 Titel 9. Teil: Durch Einfügen von Titel 8. Teil durch RRB vom 11. 11. 2003
 (wirksam seit 31. 12. 2003) wurde der bisherige Titel 8. Teil zu Titel 9. Teil.
-104)
-
 105)
+
+106)
 
 57
 
