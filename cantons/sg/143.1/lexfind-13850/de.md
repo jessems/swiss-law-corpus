@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.1"
 title: "Personalgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/70185/de"
+version: "2014-11-18"
+source: "https://www.lexfind.ch/tolv/70186/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13850"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ Gesetzessammlung des Kantons St.Gallen
 143.1
 
 Personalgesetz
-vom 25. Januar 2011 (Stand 31. Januar 2012)
+vom 25. Januar 2011 (Stand 18. November 2014)
 
-Der Kantonsrat des Kantons St.Gallen hat von der Botschaft der Regierung vom
-27. April 20101 Kenntnis genommen und
-erlässt
+Der Kantonsrat des Kantons St.Gallen
+hat von der Botschaft der Regierung vom 27. April 20101 Kenntnis genommen und
+erlässt*
 als Gesetz:2
 
 I. Grundlagen
@@ -976,7 +976,7 @@ Art. 67
 
 Geheimhaltungspflicht
 
-Die Mitarbeiterin oder der Mitarbeiter hält Tatsachen geheim, die nach ihrer Natur oder nach besonderer Vorschrift geheim sind. Vorbehalten bleibt die Information nach Art. 3 des Staatsverwaltungsgesetzes vom 16. Juni 1994.12
+Die Mitarbeiterin oder der Mitarbeiter hält Tatsachen geheim, die nach ihrer Natur oder nach besonderer Vorschrift geheim sind. Vorbehalten bleiben die Bestimmungen des Öffentlichkeitsgesetzes vom 18. November 201412.*
 1
 
 2
@@ -1016,7 +1016,7 @@ und an urheberrechtlich geschützten Werken, die sie oder er bei Ausübung der T
 12
 13
 
-sGS 140.1.
+sGS 140.2.
 Vgl. Art. 322octies des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
 
 17
@@ -1511,39 +1511,63 @@ Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Ingress
 Art. 10
+Art. 67, Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+47–31
+2015-003
+47-44
+2015-003
+
+Erlassdatum
+25.01.2011
+18.11.2014
+31.01.2012
+18.11.2014
+
+Vollzugsbeginn
+25.01.2011
+18.11.2014
+keine Angabe
+18.11.2014
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
 geändert
 
 nGS-Fundstelle
 47–31
 47-44
-
-Erlassdatum Vollzugsbeginn
-25.01.2011
-25.01.2011
-31.01.2012
-keine Angabe
+2015-003
+2015-003
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
-25.01.2011
+Erlassdatum
 25.01.2011
 31.01.2012
-keine Angabe
+18.11.2014
+18.11.2014
 
 26
+
+Vollzugsbeginn
+25.01.2011
+keine Angabe
+18.11.2014
+18.11.2014
 
 Bestimmung
 Erlass
 Art. 10
-
-Änderungstyp
-Grunderlass
-geändert
-
-nGS-Fundstelle
-47–31
-47-44
+Ingress
+Art. 67, Abs. 1
