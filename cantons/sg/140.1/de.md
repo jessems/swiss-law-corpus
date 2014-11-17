@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "140.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/140.1/versions/1194/show_as_json"
+version: "2014-11-18"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/140.1/versions/1795/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15305"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Staatsverwaltungsgesetz
 
 (StVG)
 
-vom 16.06.1994 (Stand 01.06.2012)
+vom 16.06.1994 (Stand 18.11.2014)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -54,9 +54,7 @@ als Gesetz:[^4]
 
 <sup>3</sup> Ihre Organe handeln im Rahmen der Zuständigkeit unabhängig. Sie arbeiten bei gemeinsamen Aufgaben zusammen und stimmen ihre Tätigkeit departementsübergreifend aufeinander ab.
 
-###### Art. 3 Information
-
-<sup>1</sup> Die Staatsverwaltung informiert von sich aus oder auf Anfrage über ihre Tätigkeit, soweit keine öffentlichen oder schützenswerten privaten Interessen entgegenstehen.
+###### Art. 3\* …
 
 ###### Art. 3a\* Geheimhaltung
 
@@ -507,6 +505,8 @@ als Gesetz:[^4]
 
 <sup>4</sup> Bei der Erfüllung von besonderen Aufträgen nach Art. 42k dieses Erlasses erfolgt die Berichterstattung nur an die auftraggebende Stelle.
 
+<sup>5</sup> Die Berichte der Finanzkontrolle über die Ergebnisse ihrer Prüfung sind der Öffentlichkeit nach dem Öffentlichkeitsgesetz vom 18. November 2014[^6] nicht zugänglich.\*
+
 ###### Art. 42m\* b) zuhanden von Regierung und Kantonsrat
 
 <sup>1</sup> Die Finanzkontrolle erstattet der zuständigen Kommission des Kantonsrates und der Regierung jährlich Bericht über:
@@ -542,7 +542,7 @@ als Gesetz:[^4]
 
 ## (3.1.) 1. Haushaltsgrundsätze und Rechnungsführung
 
-###### Art. 43 Rechnungsführung[^6]
+###### Art. 43 Rechnungsführung[^7]
 
 <sup>1</sup> Die Rechnungen des Staates werden nach anerkannten Grundsätzen der Rechnungsführung erstellt.
 
@@ -550,15 +550,15 @@ als Gesetz:[^4]
 
 <sup>3</sup> Die Rechnungen des Staates sollen mit den Rechnungen anderer Gemeinwesen vergleichbar sein.
 
-###### Art. 44 Bestandesrechnung a) Inhalt[^7]
+###### Art. 44 Bestandesrechnung a) Inhalt[^8]
 
 <sup>1</sup> Die Bestandesrechnung enthält die Vermögenswerte und die Verpflichtungen sowie das Eigenkapital oder den Bilanzfehlbetrag am Ende des Kalenderjahres.
 
-###### Art. 45 b) Verwaltungsvermögen[^8]
+###### Art. 45 b) Verwaltungsvermögen[^9]
 
 <sup>1</sup> Das Verwaltungsvermögen besteht aus den Vermögenswerten, die unmittelbar der Erfüllung staatlicher Aufgaben dienen.
 
-###### Art. 46 c) Finanzvermögen[^9]
+###### Art. 46 c) Finanzvermögen[^10]
 
 <sup>1</sup> Das Finanzvermögen besteht aus den Vermögenswerten, die nicht unmittelbar der Erfüllung staatlicher Aufgaben dienen.
 
@@ -572,25 +572,25 @@ als Gesetz:[^4]
 
 <sup>3</sup> Der Kantonsrat entscheidet über die Bildung von besonderem Eigenkapital und über die Möglichkeiten des Zugriffs durch allgemein verbindlichen Beschluss.
 
-###### Art. 47 Verwaltungsrechnung a) Inhalt[^10]
+###### Art. 47 Verwaltungsrechnung a) Inhalt[^11]
 
 <sup>1</sup> Die Verwaltungsrechnung enthält Einnahmen und Ausgaben eines Kalenderjahres, die unmittelbar der Erfüllung staatlicher Aufgaben dienen.
 
 <sup>2</sup> Sie setzt sich zusammen aus der laufenden und der Investitionsrechnung.
 
-###### Art. 48 b) laufende Rechnung[^11]
+###### Art. 48 b) laufende Rechnung[^12]
 
 <sup>1</sup> Die laufende Rechnung enthält Ertrag und Aufwand einschliesslich Abschreibungen.
 
-###### Art. 49 c) Investitionsrechnung[^12]
+###### Art. 49 c) Investitionsrechnung[^13]
 
 <sup>1</sup> Die Investitionsrechnung enthält:
 
-- a) Investitionen und Investitionsbeiträge, welche die für das allgemeine fakultative Finanzreferendum massgebende Betragsgrenze[^13] erreichen;
+- a) Investitionen und Investitionsbeiträge, welche die für das allgemeine fakultative Finanzreferendum massgebende Betragsgrenze[^14] erreichen;
 - b) Aufwendungen für den Staatsstrassenbau;
 - c) Finanzierung.
 
-###### Art. 50 d) Abschreibungen[^14]
+###### Art. 50 d) Abschreibungen[^15]
 
 <sup>1</sup> Das Verwaltungsvermögen wird planmässig abgeschrieben. Gleichzeitig mit der Beschlussfassung über Investitionen wird der Abschreibungsplan festgelegt. Mit dem Voranschlag können zusätzliche Abschreibungen vorgesehen werden.
 
@@ -598,7 +598,7 @@ als Gesetz:[^4]
 
 <sup>3</sup> Darlehen und Beteiligungen im Verwaltungsvermögen werden nach kaufmännischen Grundsätzen abgeschrieben.
 
-###### Art. 51 e) Spezialfinanzierung[^15]
+###### Art. 51 e) Spezialfinanzierung[^16]
 
 <sup>1</sup> Eine Spezialfinanzierung entsteht durch Bindung staatlicher Mittel an einen bestimmten Zweck.
 
@@ -646,7 +646,7 @@ als Gesetz:[^4]
 
 ###### Art. 59\* …
 
-###### Art. 60 Voranschlag a) Inhalt[^16]
+###### Art. 60 Voranschlag a) Inhalt[^17]
 
 <sup>1</sup> Für die Verwaltungsrechnung wird ein jährlicher Voranschlag der laufenden und der Investitionsrechnung erstellt.
 
@@ -658,7 +658,7 @@ als Gesetz:[^4]
 
 ###### Art. 62 …
 
-###### Art. 63 Staatsrechnung a) Inhalt[^17]
+###### Art. 63 Staatsrechnung a) Inhalt[^18]
 
 <sup>1</sup> Die Staatsrechnung enthält für ein Kalenderjahr insbesondere:
 
@@ -691,7 +691,7 @@ als Gesetz:[^4]
 <sup>1</sup> Die Regierung beschliesst über:
 
 - a) dringliche Ausgaben und Kreditüberschreitungen;
-- b) Erwerb und Veräusserung von Grundstücken im Verwaltungsvermögen, wenn deren Preis die Betragsgrenze des allgemeinen fakultativen Finanzreferendums[^18] nicht erreicht;
+- b) Erwerb und Veräusserung von Grundstücken im Verwaltungsvermögen, wenn deren Preis die Betragsgrenze des allgemeinen fakultativen Finanzreferendums[^19] nicht erreicht;
 - c) Zweckänderung von Verwaltungsvermögen, wenn damit keine Ausgabe verbunden ist.
 
 <sup>2</sup> Sie wacht über die Verwaltung des Finanzvermögens und ordnet die Beschaffung fremder Mittel.
@@ -702,7 +702,7 @@ als Gesetz:[^4]
 - 2. Zusicherung und Ausrichtung von Staatsbeiträgen;
 - 3. Geltendmachung sowie Stundung und Erlass von Forderungen des Staates.
 
-# (4.) IV. Staatsdienst[^19]
+# (4.) IV. Staatsdienst[^20]
 
 ###### Art. 67\* …
 
@@ -833,33 +833,33 @@ als Gesetz:[^4]
 - f) Finanzhaushalt, Rechnungsführung und Finanzkontrolle;
 - g) …
 
-###### Art. 96 [^20]
+###### Art. 96 [^21]
 
-###### Art. 97 [^21]
+###### Art. 97 [^22]
 
-###### Art. 98 [^22]
+###### Art. 98 [^23]
 
-###### Art. 99 [^23]
+###### Art. 99 [^24]
 
-###### Art. 100 [^24]
+###### Art. 100 [^25]
 
-###### Art. 101 [^25]
+###### Art. 101 [^26]
 
-###### Art. 102 [^26]
+###### Art. 102 [^27]
 
-###### Art. 103 [^27]
+###### Art. 103 [^28]
 
-###### Art. 104 [^28]
+###### Art. 104 [^29]
 
-###### Art. 105 [^29]
+###### Art. 105 [^30]
 
 ###### Art. 106\* Aufhebung bisherigen Rechts
 
 <sup>1</sup> Aufgehoben werden:
 
-- a) das Gesetz über die Organisation und die Verwaltung der Gemeinden und Bezirke (Organisationsgesetz) vom 29. Dezember 1947[^30];
-- b) das Gesetz über den kantonalen Finanzhaushalt vom 17. Juni 1929[^31];
-- c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Erwerb und zur Veräusserung von Grundstücken vom 18. Januar 1975[^32].
+- a) das Gesetz über die Organisation und die Verwaltung der Gemeinden und Bezirke (Organisationsgesetz) vom 29. Dezember 1947[^31];
+- b) das Gesetz über den kantonalen Finanzhaushalt vom 17. Juni 1929[^32];
+- c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Erwerb und zur Veräusserung von Grundstücken vom 18. Januar 1975[^33].
 
 ###### Art. 107 Vollzugsbeginn
 
@@ -873,6 +873,7 @@ nGS 29–68
 |---|---|---|---|---|
 | Erlass | Grunderlass | 29–68 | 16.06.1994 | 01.01.1995 |
 | Art. 2 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
+| Art. 3 | aufgehoben | 2015-003 | 18.11.2014 | 18.11.2014 |
 | Art. 3a | eingefügt | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 4 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
 | Art. 5 | geändert | 46–1 | 16.11.2010 | *keine Angabe* |
@@ -928,6 +929,7 @@ nGS 29–68
 | Art. 42k | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
 | Gliederungstitel 2<sup>bis</sup>.3. | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
 | Art. 42l | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
+| Art. 42l, Abs. 5 | eingefügt | 2015-003 | 18.11.2014 | 18.11.2014 |
 | Art. 42m | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
 | Art. 42n | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
 | Gliederungstitel 2<sup>bis</sup>.4. | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
@@ -1102,27 +1104,29 @@ nGS 29–68
 | 26.06.2012 | *keine Angabe* | Art. 94f | eingefügt | 47–79 |
 | 26.06.2012 | *keine Angabe* | Art. 94g | eingefügt | 47–79 |
 | 26.06.2012 | *keine Angabe* | Art. 94h | eingefügt | 47–79 |
+| 18.11.2014 | 18.11.2014 | Art. 3 | aufgehoben | 2015-003 |
+| 18.11.2014 | 18.11.2014 | Art. 42l, Abs. 5 | eingefügt | 2015-003 |
 
 [^1]: ABl 1993, 758.
 [^2]: Aufgehoben; nGS 25–61 (sGS 111.1).
 [^3]: Überholt; nGS 18–2 (sGS 111.11).
 [^4]: Abgekürzt StVG. nGS 29–68; nGS 39–99; nGS 43–110. Vom Grossen Rat erlassen am 4. Mai 1994; nach unbenützter Referendumsfrist rechtsgültig geworden am 16. Juni 1994; in Vollzug ab 1. Januar 1995 ausser Art. 8 bis 11, 40 bis 51, 59 bis 64, 67 bis 94, 96 Abs. 1 und Art. 106 lit. b dieses Gesetzes. Art. 8 bis 11, 40 bis 42 und 96 Abs. 1 in Vollzug ab 1. Januar 1996; Art. 67 bis 94 in Vollzug ab 1. Juli 1996; Art. 43 bis 51, 59 bis 64 und 106 lit. b in Vollzug ab 1. Januar 1997.
 [^5]: Datenschutzgesetz, sGS 142.1.
-[^6]: In Vollzug ab 1. Januar 1997.
+[^6]: sGS 140.2.
 [^7]: In Vollzug ab 1. Januar 1997.
 [^8]: In Vollzug ab 1. Januar 1997.
 [^9]: In Vollzug ab 1. Januar 1997.
 [^10]: In Vollzug ab 1. Januar 1997.
 [^11]: In Vollzug ab 1. Januar 1997.
 [^12]: In Vollzug ab 1. Januar 1997.
-[^13]: Art. 7 Abs. 1 RIG, sGS 125.1.
-[^14]: In Vollzug ab 1. Januar 1997.
+[^13]: In Vollzug ab 1. Januar 1997.
+[^14]: Art. 7 Abs. 1 RIG, sGS 125.1.
 [^15]: In Vollzug ab 1. Januar 1997.
 [^16]: In Vollzug ab 1. Januar 1997.
 [^17]: In Vollzug ab 1. Januar 1997.
-[^18]: Art. 7 Abs. 1 RIG, sGS 125.1.
-[^19]: Personalgesetz, sGS 143.1.
-[^20]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^18]: In Vollzug ab 1. Januar 1997.
+[^19]: Art. 7 Abs. 1 RIG, sGS 125.1.
+[^20]: Personalgesetz, sGS 143.1.
 [^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^22]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^23]: Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -1132,6 +1136,7 @@ nGS 29–68
 [^27]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^28]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^29]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^30]: nGS 16–52 (sGS 151.1).
-[^31]: nGS 11–105 (sGS 831.1).
-[^32]: nGS 22–50 (sGS 831.5).
+[^30]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^31]: nGS 16–52 (sGS 151.1).
+[^32]: nGS 11–105 (sGS 831.1).
+[^33]: nGS 22–50 (sGS 831.5).
