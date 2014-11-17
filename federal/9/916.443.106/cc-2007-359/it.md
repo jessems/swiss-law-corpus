@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2014-10-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141009/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141009-it-pdf-a.pdf"
+version: "2014-11-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141118/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141118-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -272,8 +272,8 @@ dell’USAV del 29 mar. 2012 (RU 2012 1607), dell’11 giu. 2012 (RU 2012 3469),
 (RU 2014 1209), del 26 mag. 2014 (RU 2014 1265), del 12 giu. 2014 (RU 2014 1711),
 del 19 giu. 2014 (RU 2014 1887), del 15 lug. 2014 (RU 2014 2377), del 16 lug. 2014
 (RU 2014 2379), del 30 lug. 2014 (RU 2014 2469), del 6 ago. 2014 (RU 2014 2497), del
-15 set. 2014 (RU 2014 3017), del 24 set. 2014 (RU 2014 3139) e del 7 ott. 2014, in vigore
-dal 9 ott. 2014 (RU 2014 3191).
+15 set. 2014 (RU 2014 3017), del 24 set. 2014 (RU 2014 3139), del 7 ott. 2014 (RU 2014
+3191) e del 10 nov. 2014, in vigore dal 18 nov. 2014 (RU 2014 4051).
 
 916.443.106
 
@@ -284,7 +284,7 @@ Categoria
 Testo normativo dell’UE
 
 modificata in ultimo dalla decisione di esecuzione
-2014/175/UE, GU L 95 del 29.3.2014, pag. 31.
+2014/759/UE, GU L 311 del 31.10.2014, pag. 78.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una delle
@@ -953,7 +953,7 @@ Produzione agricola
 Testo normativo dell’UE
 
 modificata in ultimo dalla decisione di esecuzione
-2014/175/UE, GU L 95 del 29.3.2014, pag. 31.
+2014/759/UE, GU L 311 del 31.10.2014, pag. 78.
 17. preparazioni di carni
 
 Decisione 2000/572/CE della Commissione, dell’8 settembre
@@ -997,8 +997,8 @@ Regolamento (CE) n. 999/2001 del Parlamento europeo e
 del Consiglio, del 22 maggio 2001, recante disposizioni per
 la prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001,
 pag. 1;
-modificato in ultimo dal regolamento (UE) n. 630/2013,
-GU L 179 del 29.6.2013, pag. 60.
+modificato in ultimo dal regolamento (UE) n. 1148/2014,
+GU L 308 del 29.10.2014, pag. 66.
 Decisione 2003/779/CE della Commissione, del
 31 ottobre 2003, che stabilisce le norme di polizia sanitaria e
 di certificazione veterinaria per l’importazione di involucri
