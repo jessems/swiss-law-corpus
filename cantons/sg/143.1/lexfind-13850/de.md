@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.1"
 title: "Personalgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.1/versions/1557/show_as_json"
+version: "2014-11-18"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.1/versions/1797/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13850"
 format: "lexwork"
 ---
@@ -15,11 +15,13 @@ Personalgesetz
 
 (PersG)
 
-vom 25.01.2011 (Stand 31.01.2012)
+vom 25.01.2011 (Stand 18.11.2014)
 
-Der Kantonsrat des Kantons St.Gallen hat von der Botschaft der Regierung vom 27. April 2010[^1] Kenntnis genommen und
+Der Kantonsrat des Kantons St.Gallen
 
-erlässt
+hat von der Botschaft der Regierung vom 27. April 2010[^1] Kenntnis genommen und
+
+erlässt\*
 
 als Gesetz:[^2]
 
@@ -539,7 +541,7 @@ als Gesetz:[^2]
 
 ###### Art. 67 Geheimhaltungspflicht
 
-<sup>1</sup> Die Mitarbeiterin oder der Mitarbeiter hält Tatsachen geheim, die nach ihrer Natur oder nach besonderer Vorschrift geheim sind. Vorbehalten bleibt die Information nach Art. 3 des Staatsverwaltungsgesetzes vom 16. Juni 1994.[^12]
+<sup>1</sup> Die Mitarbeiterin oder der Mitarbeiter hält Tatsachen geheim, die nach ihrer Natur oder nach besonderer Vorschrift geheim sind. Vorbehalten bleiben die Bestimmungen des Öffentlichkeitsgesetzes vom 18. November 2014[^12].\*
 
 <sup>2</sup> Die Geheimhaltungspflicht dauert nach Auflösung des Arbeitsverhältnisses fort.
 
@@ -812,7 +814,9 @@ nGS 47–31
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 47–31 | 25.01.2011 | 25.01.2011 |
+| Ingress | geändert | 2015-003 | 18.11.2014 | 18.11.2014 |
 | Art. 10 | geändert | 47-44 | 31.01.2012 | *keine Angabe* |
+| Art. 67, Abs. 1 | geändert | 2015-003 | 18.11.2014 | 18.11.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -820,6 +824,8 @@ nGS 47–31
 |---|---|---|---|---|
 | 25.01.2011 | 25.01.2011 | Erlass | Grunderlass | 47–31 |
 | 31.01.2012 | *keine Angabe* | Art. 10 | geändert | 47-44 |
+| 18.11.2014 | 18.11.2014 | Ingress | geändert | 2015-003 |
+| 18.11.2014 | 18.11.2014 | Art. 67, Abs. 1 | geändert | 2015-003 |
 
 [^1]: ABl 2010, 1585 ff.
 [^2]: Abgekürzt PersG. Vom Kantonsrat erlassen am 1. Dezember 2010; nach unbenützter Referendumsfrist rechtsgültig geworden am 25. Januar 2011; die Änderung von Art. 28 des Gemeindegesetzes in Art. 93 in Vollzug ab 1. Januar 2011, Art. 47 in Vollzug ab 1. Januar 2013, übrige Bestimmungen in Vollzug ab 1. Juni 2012.
@@ -832,7 +838,7 @@ nGS 47–31
 [^9]: SR 834.
 [^10]: SR 832.20.
 [^11]: sGS 142.1.
-[^12]: sGS 140.1.
+[^12]: sGS 140.2.
 [^13]: Vgl. Art. 322<sup>octies</sup> des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
 [^14]: SR 220.
 [^15]: sGS 951.1.
