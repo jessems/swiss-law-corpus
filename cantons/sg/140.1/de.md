@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "140.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/76507/de"
+version: "2014-11-18"
+source: "https://www.lexfind.ch/tolv/76509/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15305"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 140.1
 
 Staatsverwaltungsgesetz
-vom 16. Juni 1994 (Stand 1. Juni 2012)
+vom 16. Juni 1994 (Stand 18. November 2014)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 9. März 19931 Kenntnis genommen
@@ -80,12 +80,9 @@ Ihre Organe handeln im Rahmen der Zuständigkeit unabhängig. Sie arbeiten bei
 gemeinsamen Aufgaben zusammen und stimmen ihre Tätigkeit departementsübergreifend aufeinander ab.
 3
 
-Art. 3
+Art. 3*
 
-Information
-
-Die Staatsverwaltung informiert von sich aus oder auf Anfrage über ihre Tätigkeit, soweit keine öffentlichen oder schützenswerten privaten Interessen entgegenstehen.
-1
+…
 
 Art. 3a*
 
@@ -121,21 +118,21 @@ b) der Erfüllung von Aufträgen des Kantonsrates aus Vorlagen und Berichten.
 Art. 5a*
 1
 
-2
-
 b) Geschäftsbericht
 
 Die Regierung unterbreitet dem Kantonsrat jährlich einen Geschäftsbericht.
 
-140.1
 Der Geschäftsbericht enthält Ausführungen insbesondere über:
 a) bedeutende politische Themen;
 b) die Staatstätigkeit sowie deren Planung und Steuerung;
 c) die Ergebnisse des Regierungscontrollings;
-d) bedeutende Themen im Zusammenhang mit Organisationen mit kantonaler
-Beteiligung.
 2
 
+2
+
+140.1
+d) bedeutende Themen im Zusammenhang mit Organisationen mit kantonaler
+Beteiligung.
 3
 
 Der Kantonsrat nimmt vom Geschäftsbericht Kenntnis.
@@ -179,15 +176,13 @@ a) Aufgaben
 Der parlamentarische Kommissionsdienst unterstützt die ständigen Kommissionen sowie die Vertretungen in interkantonalen und internationalen parlamentarischen Gremien insbesondere durch:
 a) Geschäftsführung;
 b) Protokollführung;
+c) Beratung in Verfahrensfragen sowie Erteilung von Sach- und Rechtsauskünften;
+d) Bereitstellung von Dokumentationen.
 1
 
 3
 
 140.1
-c)
-
-Beratung in Verfahrensfragen sowie Erteilung von Sach- und Rechtsauskünften;
-d) Bereitstellung von Dokumentationen.
 Art. 7b*
 
 b) Stellung
@@ -247,20 +242,20 @@ Regierungsräte und Staatssekretär leisten Eid oder Gelübde vor dem Kantonsrat
 zu Beginn jeder Amtsdauer gemeinsam.
 2
 
+Art. 14*
+1
+
 5
 
 4
-
-Datenschutzgesetz, sGS 142.1.
-
-140.1
-Art. 14*
-1
 
 Regierungspräsident
 
 Der Regierungspräsident ist Vorsitzender der Regierung.
 
+Datenschutzgesetz, sGS 142.1.
+
+140.1
 Stellvertreter ist der Regierungspräsident des Vorjahres. Ihm folgen als Stellvertreter die weiteren Regierungsräte in der Reihenfolge ihrer erstmaligen Wahl. Bei
 gleichzeitiger Wahl ist das höhere Lebensalter massgebend.
 2
@@ -316,9 +311,6 @@ Art. 16c*
 
 …
 
-5
-
-140.1
 Art. 16d*
 
 Aufgaben- und Finanzplan
@@ -332,6 +324,9 @@ Voranschlag folgenden Kalenderjahre.
 
 Der Kantonsrat genehmigt den Aufgaben- und Finanzplan.
 
+5
+
+140.1
 Art. 16e*
 
 b) Inhalt
@@ -381,9 +376,6 @@ Die Regierung vertritt den Kanton gegenüber dem Bund, soweit nicht der
 Kantonsrat ausschliesslich zuständig ist.
 1
 
-6
-
-140.1
 Sie kann mit dem Bund ein- oder mehrjährige Programmvereinbarungen abschliessen oder diese Kompetenz an das zuständige Departement übertragen. Sie
 informiert den Kantonsrat periodisch über den Abschluss von Programmvereinbarungen und über deren Umsetzung.
 2
@@ -392,6 +384,9 @@ In untergeordneten Angelegenheiten verkehren Dienststellen unmittelbar mit
 Bundesstellen.
 3
 
+6
+
+140.1
 Art. 18*
 1
 
@@ -440,9 +435,6 @@ d) leitet die Staatskanzlei.
 
 Die Regierung regelt die Stellvertretung.
 
-7
-
-140.1
 2. Departemente
 Art. 21
 
@@ -462,6 +454,9 @@ Das Departement ist in Ämter und Anstalten gegliedert.
 Abteilungen können zu Hauptabteilungen zusammengefasst und in Unterabteilungen gegliedert werden.
 3
 
+7
+
+140.1
 Art. 22
 1
 
@@ -513,9 +508,6 @@ Für die weiteren Dienststellen handeln ihre Leiter.
 
 Die vorgesetzte Dienststelle ordnet die Stellvertretung.
 
-8
-
-140.1
 Art. 27*
 
 Delegation
@@ -531,11 +523,20 @@ Der Generalsekretär:
 a) leitet das Generalsekretariat;
 b) ist für den Geschäftsverkehr des Departementes verantwortlich;
 c) sorgt für den Personaldienst des Departementes;
-d) leitet die Erstellung des Voranschlags des Departementes;
-e) stellt das Departementscontrolling sicher;
-f) sorgt für die Öffentlichkeitsarbeit;
-g) erfüllt weitere ihm vom Departementsvorsteher übertragene Aufgaben.
 1
+
+8
+
+140.1
+d)
+e)
+f)
+g)
+
+leitet die Erstellung des Voranschlags des Departementes;
+stellt das Departementscontrolling sicher;
+sorgt für die Öffentlichkeitsarbeit;
+erfüllt weitere ihm vom Departementsvorsteher übertragene Aufgaben.
 
 Er vertritt den Departementsvorsteher, soweit die Gesetzgebung nichts anderes
 vorsieht.
@@ -581,9 +582,6 @@ Die Staatskanzlei ist Stabsstelle von Regierung und Kantonsrat.
 Sie ist der Regierung, in Angelegenheiten des Kantonsrates dem Präsidium unterstellt.
 2
 
-9
-
-140.1
 Art. 33*
 
 b) Aufgaben
@@ -594,12 +592,17 @@ b) Stellungnahmen zu Gesetzgebung und Verwaltungsorganisation sowie zu allgemein
 c) Koordination der Verwaltungstätigkeit sowie der interkantonalen und der
 grenzüberschreitenden Zusammenarbeit;
 d) allgemeine Öffentlichkeitsarbeit;
-e) Herausgabe von Amtsblatt und Gesetzessammlung sowie anderen Veröffentlichungen;
+1
+
+9
+
+140.1
+e)
+
+Herausgabe von Amtsblatt und Gesetzessammlung sowie anderen Veröffentlichungen;
 f) Erfüllung protokollarischer Aufgaben;
 g) Besorgung der allgemeinen Sekretariatsgeschäfte;
 h) Erfüllung weiterer Aufgaben, die ihr übertragen werden.
-1
-
 Art. 34
 
 c) ergänzendes Recht
@@ -646,9 +649,6 @@ Dienst für politische Planung und Controlling
 Der Dienst für politische Planung und Controlling ist das Fachorgan der Regierung für Planung und Steuerung der Staatstätigkeit.
 1
 
-10
-
-140.1
 Der Dienst für politische Planung und Controlling:
 a) erarbeitet nach Weisung der Regierung die Grundlagen für die Schwerpunktplanung und deren Umsetzung;
 b) erfüllt nach Weisung der Regierung Aufgaben des Regierungscontrollings;
@@ -656,8 +656,14 @@ c) beantragt der Regierung Wirksamkeitsüberprüfungen, stellt deren Durchführu
 d) führt zuhanden der Regierung eine Übersicht über:
 1. die gutgeheissenen parlamentarischen Vorstösse;
 2. die Aufträge des Kantonsrates aus Vorlagen und Berichten;
-e) berät Departemente und Staatskanzlei bei der Erfüllung ihrer Controllingaufgaben.
 2
+
+10
+
+140.1
+e)
+
+berät Departemente und Staatskanzlei bei der Erfüllung ihrer Controllingaufgaben.
 
 Art. 41*
 
@@ -703,9 +709,6 @@ c) die Gerichte und andere Justizbehörden;
 d) die selbständigen öffentlich-rechtlichen Anstalten des Kantons.
 1
 
-11
-
-140.1
 Die Finanzkontrolle übt die Finanzaufsicht auch dort aus, wo nach Gesetz oder
 Statuten eine eigene Revisionsstelle beauftragt ist. Sie stimmt ihre Tätigkeit mit anderen Organen ab, die Prüfungsaufgaben wahrnehmen.
 2
@@ -714,6 +717,9 @@ Die Finanzkontrolle kann bei Organisationen und Personen, die Staatsbeiträge
 empfangen oder denen Staatsaufgaben übertragen sind, in Absprache mit dem zuständigen Departement Prüfungen durchführen.
 3
 
+11
+
+140.1
 Art. 42c*
 
 Geschäftsverkehr
@@ -762,9 +768,6 @@ Die Finanzkontrolle erstellt ihren Abschnitt des Voranschlags selbständig. Die
 Regierung nimmt die Kreditanträge der Finanzkontrolle in den Voranschlagsentwurf zuhanden des Kantonsrates auf. Die Finanzkontrolle vollzieht den Voranschlag in eigener Kompetenz unter sachgemässer Beachtung der allgemeinen Bestimmungen über den Finanzhaushalt.
 1
 
-12
-
-140.1
 2. Prüfungsgrundsätze und Aufgaben*
 Art. 42h*
 
@@ -780,6 +783,9 @@ und nach anerkannten Grundsätzen aus.
 
 Sie darf nicht mit Vollzugsaufgaben beauftragt werden.
 
+12
+
+140.1
 Sie legt jährlich ein Prüfprogramm fest und bringt dieses der zuständigen Kommission des Kantonsrates und der Regierung zur Kenntnis.
 3
 
@@ -824,9 +830,6 @@ c) bei der Erarbeitung von Vorschriften über den Finanzhaushalt.
 Sie kann Aufträge ablehnen, wenn die Abwicklung des ordentlichen Prüfprogramms durch deren Erfüllung beeinträchtigt würde.
 4
 
-13
-
-140.1
 3. Berichterstattung*
 Art. 42l*
 
@@ -839,6 +842,9 @@ Die Finanzkontrolle teilt der geprüften Dienststelle sowie dem zuständigen Dep
 schriftlich mit.
 1
 
+13
+
+140.1
 Bei der Prüfung von Gerichten, von selbständigen öffentlich-rechtlichen Anstalten sowie von Organisationen und Personen ausserhalb der Staatsverwaltung werden die Ergebnisse der Prüfung sowohl diesen als auch den zuständigen Stellen der
 Staatsverwaltung mitgeteilt.
 2
@@ -850,6 +856,9 @@ geprüften Dienststelle.
 Bei der Erfüllung von besonderen Aufträgen nach Art. 42k dieses Erlasses erfolgt
 die Berichterstattung nur an die auftraggebende Stelle.
 4
+
+Die Berichte der Finanzkontrolle über die Ergebnisse ihrer Prüfung sind der Öffentlichkeit nach dem Öffentlichkeitsgesetz vom 18. November 20146 nicht zugänglich.*
+5
 
 Art. 42m*
 
@@ -877,7 +886,11 @@ Kommt auch zwischen der Regierung, dem Präsidium des zuständigen obersten
 kantonalen Gerichtes oder dem obersten Organ der selbständigen öffentlich-rechtlichen Anstalt und der Finanzkontrolle keine Einigung zustande, teilt die Finanzkontrolle dies der zuständigen Kommission des Kantonsrates mit.
 2
 
+6
+
 14
+
+sGS 140.2.
 
 140.1
 4. Einsichtsrechte und Mitwirkungspflicht*
@@ -919,7 +932,7 @@ Art. 43
 (3.)
 (3.1.)
 
-Rechnungsführung6
+Rechnungsführung7
 
 Die Rechnungen des Staates werden nach anerkannten Grundsätzen der Rechnungsführung erstellt.
 1
@@ -932,7 +945,7 @@ Die Rechnungen des Staates sollen mit den Rechnungen anderer Gemeinwesen
 vergleichbar sein.
 3
 
-6
+7
 
 In Vollzug ab 1. Januar 1997.
 
@@ -942,14 +955,14 @@ In Vollzug ab 1. Januar 1997.
 Art. 44
 
 Bestandesrechnung
-a) Inhalt7
+a) Inhalt8
 
 Die Bestandesrechnung enthält die Vermögenswerte und die Verpflichtungen sowie das Eigenkapital oder den Bilanzfehlbetrag am Ende des Kalenderjahres.
 1
 
 Art. 45
 
-b) Verwaltungsvermögen8
+b) Verwaltungsvermögen9
 
 Das Verwaltungsvermögen besteht aus den Vermögenswerten, die unmittelbar
 der Erfüllung staatlicher Aufgaben dienen.
@@ -957,7 +970,7 @@ der Erfüllung staatlicher Aufgaben dienen.
 
 Art. 46
 
-c) Finanzvermögen9
+c) Finanzvermögen10
 
 Das Finanzvermögen besteht aus den Vermögenswerten, die nicht unmittelbar
 der Erfüllung staatlicher Aufgaben dienen.
@@ -986,7 +999,7 @@ Der Kantonsrat entscheidet über die Bildung von besonderem Eigenkapital und
 Art. 47
 
 Verwaltungsrechnung
-a) Inhalt10
+a) Inhalt11
 
 Die Verwaltungsrechnung enthält Einnahmen und Ausgaben eines Kalenderjahres, die unmittelbar der Erfüllung staatlicher Aufgaben dienen.
 1
@@ -997,16 +1010,16 @@ Sie setzt sich zusammen aus der laufenden und der Investitionsrechnung.
 
 Art. 48
 
-b) laufende Rechnung11
+b) laufende Rechnung12
 
 Die laufende Rechnung enthält Ertrag und Aufwand einschliesslich Abschreibungen.
 1
 
-7
 8
 9
 10
 11
+12
 
 16
 
@@ -1019,17 +1032,17 @@ In Vollzug ab 1. Januar 1997.
 140.1
 Art. 49
 
-c) Investitionsrechnung12
+c) Investitionsrechnung13
 
 Die Investitionsrechnung enthält:
-a) Investitionen und Investitionsbeiträge, welche die für das allgemeine fakultative Finanzreferendum massgebende Betragsgrenze 13 erreichen;
+a) Investitionen und Investitionsbeiträge, welche die für das allgemeine fakultative Finanzreferendum massgebende Betragsgrenze 14 erreichen;
 b) Aufwendungen für den Staatsstrassenbau;
 c) Finanzierung.
 1
 
 Art. 50
 
-d) Abschreibungen14
+d) Abschreibungen15
 
 Das Verwaltungsvermögen wird planmässig abgeschrieben. Gleichzeitig mit der
 Beschlussfassung über Investitionen wird der Abschreibungsplan festgelegt. Mit
@@ -1046,7 +1059,7 @@ Darlehen und Beteiligungen im Verwaltungsvermögen werden nach kaufmännischen G
 
 Art. 51
 
-e) Spezialfinanzierung15
+e) Spezialfinanzierung16
 
 Eine Spezialfinanzierung entsteht durch Bindung staatlicher Mittel an einen bestimmten Zweck.
 1
@@ -1074,10 +1087,10 @@ Sonderkredite sind erforderlich für Ausgaben, welche die für das allgemeine fa
 aufgenommen.
 3
 
-12
 13
 14
 15
+16
 
 In Vollzug ab 1. Januar 1997.
 Art. 7 Abs. 1 RIG, sGS 125.1.
@@ -1158,7 +1171,7 @@ Art. 59*
 Art. 60
 
 Voranschlag
-a) Inhalt16
+a) Inhalt17
 
 Für die Verwaltungsrechnung wird ein jährlicher Voranschlag der laufenden und
 der Investitionsrechnung erstellt.
@@ -1182,7 +1195,7 @@ Art. 62
 Art. 63
 
 Staatsrechnung
-a) Inhalt17
+a) Inhalt18
 
 Die Staatsrechnung enthält für ein Kalenderjahr insbesondere:
 a) den Abschluss der Verwaltungsrechnung mit Ausweis der Abweichungen vom
@@ -1205,8 +1218,8 @@ Der Aufwandüberschuss der laufenden Rechnung wird dem Voranschlag des
 übernächsten Jahres belastet, soweit er nicht durch freies Eigenkapital gedeckt werden kann.
 2
 
-16
 17
+18
 
 In Vollzug ab 1. Januar 1997.
 In Vollzug ab 1. Januar 1997.
@@ -1237,7 +1250,7 @@ Regierung
 Die Regierung beschliesst über:
 a) dringliche Ausgaben und Kreditüberschreitungen;
 b) Erwerb und Veräusserung von Grundstücken im Verwaltungsvermögen,
-wenn deren Preis die Betragsgrenze des allgemeinen fakultativen Finanzreferendums18 nicht erreicht;
+wenn deren Preis die Betragsgrenze des allgemeinen fakultativen Finanzreferendums19 nicht erreicht;
 c) Zweckänderung von Verwaltungsvermögen, wenn damit keine Ausgabe verbunden ist.
 1
 
@@ -1252,7 +1265,7 @@ Staatskanzlei sowie weiterer Dienststellen bei:
 3. Geltendmachung sowie Stundung und Erlass von Forderungen des Staates.
 3
 
-IV. Staatsdienst19
+IV. Staatsdienst20
 Art. 67*
 
 …
@@ -1265,8 +1278,8 @@ Art. 69*
 
 …
 
-18
 19
+20
 
 20
 
@@ -1504,55 +1517,54 @@ g) …
 140.1
 Art. 96
 
-20
+21
 
 Art. 97
 
-21
+22
 
 Art. 98
 
-22
+23
 
 Art. 99
 
-23
+24
 
 Art. 100
 
-24
+25
 
 Art. 101
 
-25
+26
 
 Art. 102
 
-26
+27
 
 Art. 103
 
-27
+28
 
 Art. 104
 
-28
+29
 
 Art. 105
 
-29
+30
 
 Art. 106*
 
 Aufhebung bisherigen Rechts
 
 Aufgehoben werden:
-a) das Gesetz über die Organisation und die Verwaltung der Gemeinden und Bezirke (Organisationsgesetz) vom 29. Dezember 194730;
-b) das Gesetz über den kantonalen Finanzhaushalt vom 17. Juni 192931;
-c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Erwerb und zur Veräusserung von Grundstücken vom 18. Januar 197532.
+a) das Gesetz über die Organisation und die Verwaltung der Gemeinden und Bezirke (Organisationsgesetz) vom 29. Dezember 194731;
+b) das Gesetz über den kantonalen Finanzhaushalt vom 17. Juni 192932;
+c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Erwerb und zur Veräusserung von Grundstücken vom 18. Januar 197533.
 1
 
-20
 21
 22
 23
@@ -1565,6 +1577,7 @@ c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Erwe
 30
 31
 32
+33
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -1598,6 +1611,7 @@ Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
 Bestimmung
 Erlass
 Art. 2
+Art. 3
 Art. 3a
 Art. 4
 Art. 5
@@ -1634,38 +1648,38 @@ Art. 36
 Art. 37
 Art. 38
 Art. 39
-Art. 40
 
 Änderungstyp
 Grunderlass
 geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 aufgehoben
@@ -1675,11 +1689,11 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
 
 nGS-Fundstelle
 29–68
 43–108
+2015-003
 47–31
 43–108
 46–1
@@ -1716,11 +1730,11 @@ nGS-Fundstelle
 42–100
 42–100
 42–100
-46–1
 
 Erlassdatum
 16.06.1994
 10.06.2008
+18.11.2014
 25.01.2011
 10.06.2008
 16.11.2010
@@ -1757,12 +1771,11 @@ Erlassdatum
 31.07.2007
 31.07.2007
 31.07.2007
-16.11.2010
 
 Vollzugsbeginn
 01.01.1995
 keine Angabe
-keine Angabe
+18.11.2014
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1804,6 +1817,7 @@ keine Angabe
 
 140.1
 Bestimmung
+Art. 40
 Art. 41
 Art. 42
 Gliederungstitel 2bis.
@@ -1822,6 +1836,7 @@ Art. 42j
 Art. 42k
 Gliederungstitel 2bis.3.
 Art. 42l
+Art. 42l, Abs. 5
 Art. 42m
 Art. 42n
 Gliederungstitel 2bis.4.
@@ -1845,12 +1860,11 @@ Art. 72
 Art. 73
 Art. 74
 Art. 75
-Art. 76
-Art. 77
 
 28
 
 Änderungstyp
+geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -1875,6 +1889,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
@@ -1891,11 +1906,10 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-geändert
 aufgehoben
 
 nGS-Fundstelle
+46–1
 43–108
 43–108
 42–100
@@ -1914,6 +1928,7 @@ nGS-Fundstelle
 42–100
 42–100
 42–100
+2015-003
 42–100
 42–100
 42–100
@@ -1928,8 +1943,6 @@ nGS-Fundstelle
 41-45
 41-45
 43–108
-47–31
-47–31
 47–31
 47–31
 47–31
@@ -1941,6 +1954,7 @@ nGS-Fundstelle
 47–31
 
 Erlassdatum
+16.11.2010
 10.06.2008
 10.06.2008
 31.07.2007
@@ -1959,6 +1973,7 @@ Erlassdatum
 31.07.2007
 31.07.2007
 31.07.2007
+18.11.2014
 31.07.2007
 31.07.2007
 31.07.2007
@@ -1973,8 +1988,6 @@ Erlassdatum
 24.01.2006
 24.01.2006
 10.06.2008
-25.01.2011
-25.01.2011
 25.01.2011
 25.01.2011
 25.01.2011
@@ -2005,7 +2018,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
+18.11.2014
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2032,6 +2045,8 @@ keine Angabe
 
 140.1
 Bestimmung
+Art. 76
+Art. 77
 Art. 78
 Art. 79
 Art. 80
@@ -2065,6 +2080,8 @@ Art. 95
 Art. 106
 
 Änderungstyp
+geändert
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2115,6 +2132,8 @@ nGS-Fundstelle
 47–31
 47–31
 47–31
+47–31
+47–31
 47–79
 47–79
 47–79
@@ -2148,6 +2167,8 @@ Erlassdatum
 25.01.2011
 25.01.2011
 25.01.2011
+25.01.2011
+25.01.2011
 26.06.2012
 26.06.2012
 26.06.2012
@@ -2164,6 +2185,8 @@ Erlassdatum
 10.06.2008
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2202,16 +2225,12 @@ geändert
 geändert
 aufgehoben
 eingefügt
-aufgehoben
-geändert
 
 nGS-Fundstelle
 29–68
 31–27
 35–15
 35–15
-41-45
-41-45
 41-45
 
 * Änderungstabelle - Nach Erlassdatum
@@ -2221,13 +2240,9 @@ Erlassdatum
 01.07.1999
 01.07.1999
 24.01.2006
-24.01.2006
-24.01.2006
 
 Vollzugsbeginn
 01.01.1995
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2239,13 +2254,13 @@ Art. 23, Abs. 1, b)
 Art. 30
 Art. 31
 Art. 46bis
-Art. 61
-Art. 64
 
 29
 
 140.1
 Erlassdatum
+24.01.2006
+24.01.2006
 31.07.2007
 31.07.2007
 31.07.2007
@@ -2272,8 +2287,6 @@ Erlassdatum
 31.07.2007
 31.07.2007
 23.09.2007
-10.06.2008
-10.06.2008
 10.06.2008
 10.06.2008
 10.06.2008
@@ -2338,6 +2351,8 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 61
+Art. 64
 Art. 36
 Art. 37
 Art. 38
@@ -2379,55 +2394,55 @@ Art. 28
 Art. 32
 Art. 33
 Art. 41
-Art. 42
-Gliederungstitel 3.
 
 Änderungstyp
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 
 nGS-Fundstelle
+41-45
+41-45
 42–100
 42–100
 42–100
@@ -2469,8 +2484,6 @@ nGS-Fundstelle
 43–108
 43–108
 43–108
-43–108
-43–108
 
 140.1
 Erlassdatum
@@ -2479,6 +2492,8 @@ Erlassdatum
 10.06.2008
 10.06.2008
 10.06.2008
+10.06.2008
+10.06.2008
 20.01.2009
 20.01.2009
 20.01.2009
@@ -2491,8 +2506,6 @@ Erlassdatum
 16.11.2010
 16.11.2010
 16.11.2010
-25.01.2011
-25.01.2011
 25.01.2011
 25.01.2011
 25.01.2011
@@ -2564,6 +2577,8 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 42
+Gliederungstitel 3.
 Art. 54
 Gliederungstitel 3.3.
 Art. 59
@@ -2605,10 +2620,10 @@ Art. 83
 Art. 84
 Art. 85
 Art. 86
-Art. 87
-Art. 88
 
 Änderungstyp
+aufgehoben
+geändert
 geändert
 geändert
 aufgehoben
@@ -2648,8 +2663,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 
@@ -2659,6 +2672,8 @@ nGS-Fundstelle
 43–108
 43–108
 43–108
+43–108
+43–108
 44–37
 44–37
 44–37
@@ -2671,8 +2686,6 @@ nGS-Fundstelle
 46–1
 46–1
 46–1
-47–31
-47–31
 47–31
 47–31
 47–31
@@ -2709,6 +2722,8 @@ Erlassdatum
 25.01.2011
 25.01.2011
 25.01.2011
+25.01.2011
+25.01.2011
 26.06.2012
 26.06.2012
 26.06.2012
@@ -2722,6 +2737,8 @@ Erlassdatum
 26.06.2012
 26.06.2012
 26.06.2012
+18.11.2014
+18.11.2014
 
 32
 
@@ -2746,8 +2763,14 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+18.11.2014
+18.11.2014
 
 Bestimmung
+Art. 87
+Art. 88
 Art. 89
 Art. 90
 Art. 91
@@ -2768,6 +2791,8 @@ Gliederungstitel 4bis.3.
 Art. 94f
 Art. 94g
 Art. 94h
+Art. 3
+Art. 42l, Abs. 5
 
 Änderungstyp
 aufgehoben
@@ -2776,6 +2801,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -2789,6 +2816,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+aufgehoben
 eingefügt
 
 nGS-Fundstelle
@@ -2799,6 +2828,8 @@ nGS-Fundstelle
 47–31
 47–31
 47–31
+47–31
+47–31
 47–79
 47–79
 47–79
@@ -2812,3 +2843,5 @@ nGS-Fundstelle
 47–79
 47–79
 47–79
+2015-003
+2015-003
