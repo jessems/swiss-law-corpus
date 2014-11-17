@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2014-10-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141009/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141009-fr-pdf-a.pdf"
+version: "2014-11-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141118-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 9 octobre 2014)
+du 16 mai 2007 (Etat le 18 novembre 2014)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -248,18 +248,6 @@ JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
 2014/355/UE, JO L 175 du 14.6.2014, p. 32.
 
-2. produits à base de viande;
-estomacs, vessies et boyaux
-traités destinés à la
-consommation humaine
-
-Décision 2007/777/CE de la Commission du
-29 novembre 2007 établissant les conditions sanitaires et
-de police sanitaire ainsi que les modèles de certificats pour
-l’importation de certains produits à base de viande et
-d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
-décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
-
 20
 
 4
@@ -278,19 +266,31 @@ ch. I des O de l’OSAV du 29 mars 2012 (RO 2012 1607), du 11 juin 2012 (RO 2012
 du 15 mai 2014 (RO 2014 1209), du 26 mai 2014 (RO 2014 1265), du 12 juin 2014
 (RO 2014 1711), du 19 juin 2014 (RO 2014 1887), du 15 juil. 2014 (RO 2014 2377), du
 16 juil. 2014 (RO 2014 2379) et du 30 juil. 2014 (RO 2014 2469), du 6 août 2014
-(RO 2014 2497), du 15 sept. 2014 (RO 2014 3017), du 24 sept. 2014 (RO 2014 3139) et
-du 7 oct. 2014, en vigueur depuis le 9 oct. 2014 (RO 2014 3191).
+(RO 2014 2497), du 15 sept. 2014 (RO 2014 3017), du 24 sept. 2014 (RO 2014 3139), du
+7 oct. 2014 (RO 2014 3191) et du 10 nov. 2014, en vigueur depuis le 18 nov. 2014
+(RO 2014 4051).
 
 O du DFI sur les contrôles OITE
 
-Catégorie
-
 916.443.106
+
+Catégorie
 
 Texte législatif de l’UE
 
+2. produits à base de viande;
+estomacs, vessies et boyaux
+traités destinés à la
+consommation humaine
+
+Décision 2007/777/CE de la Commission du
+29 novembre 2007 établissant les conditions sanitaires et
+de police sanitaire ainsi que les modèles de certificats pour
+l’importation de certains produits à base de viande et
+d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
+décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
 modifiée en dernier lieu par la décision d’exécution
-2014/175/UE, JO L 95 du 29.3.2014, p. 31.
+2014/759/UE, JO L 311 du 31.10.2014, p. 78.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -303,6 +303,7 @@ conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
 2014/355/UE, JO L 175 du 14.6.2014, p. 32.
+
 3. équidés; sperme, ovules et
 embryons de l’espèce équine
 
@@ -349,15 +350,6 @@ JO L 57 du 28.2.2006, p. 19;
 modifiée en dernier lieu par la décision d’exécution
 2013/309/UE, JO L 172 du 25.6.2013, p. 32.
 
-6. sperme d’animaux domestiques de l’espèce bovine
-
-Décision d’exécution 2011/630/UE de la Commission du
-20 septembre 2011 relative aux importations dans l’Union de
-sperme d’animaux domestiques de l’espèce bovine, JO L 247
-du 24.9.2011, p. 32;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
-
 5
 
 916.443.106
@@ -368,13 +360,21 @@ Catégorie
 
 Texte législatif de l’UE
 
-7. sperme de porcs
-domestiques
+6. sperme d’animaux domestiques de l’espèce bovine
 
+Décision d’exécution 2011/630/UE de la Commission du
+20 septembre 2011 relative aux importations dans l’Union de
+sperme d’animaux domestiques de l’espèce bovine, JO L 247
+du 24.9.2011, p. 32;
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 Décision d’exécution 2012/137/UE de la Commission du
 1er mars 2012 relative à l’importation dans l’Union de sperme
 d’animaux domestiques de l’espèce porcine, version du
 JO L 64 du 3.3.2012, p. 29.
+
+7. sperme de porcs
+domestiques
 
 8. sperme, ovules et
 embryons d’ovins et de
@@ -433,6 +433,16 @@ JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
 2014/355/UE, JO L 175 du 14.6.2014, p. 32.
 
+6
+
+O du DFI sur les contrôles OITE
+
+916.443.106
+
+Catégorie
+
+Texte législatif de l’UE
+
 12. escargots, cuisses de
 grenouilles, gélatine, miel et
 gelée royale destinés à la
@@ -445,23 +455,13 @@ humaine visés par la directive 92/118/CEE du Conseil,
 JO L 305 du 22.11.2003, p. 17;
 modifiée en dernier lieu par la décision 2006/696/CE, JO L 295
 du 25.10.2006, p. 1.
-
-6
-
-O du DFI sur les contrôles OITE
-
-Catégorie
-
-916.443.106
-
-Texte législatif de l’UE
-
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
 2014/355/UE, JO L 175 du 14.6.2014, p. 32.
+
 13. sous-produits animaux
 
 Règlement (CE) no 1069/2009 du Parlement européen et du
@@ -503,19 +503,19 @@ Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par la décision d’exécution
-2014/355/UE, JO L 175 du 14.6.2014, p. 32.
 
 7
 
 916.443.106
 
-Production agricole
-
 Catégorie
+
+Production agricole
 
 Texte législatif de l’UE
 
+modifiée en dernier lieu par la décision d’exécution
+2014/355/UE, JO L 175 du 14.6.2014, p. 32.
 15. poissons, mollusques,
 crustacés d’aquaculture,
 produits de ces animaux et
@@ -574,17 +574,13 @@ no 494/2014 , JO L 139 du 14.5.2014, p. 11.
 
 18. foin et paille
 
-2. Entreprises de pays tiers autorisées
-Catégorie
-
 8
-
-Texte législatif de l’UE
 
 O du DFI sur les contrôles OITE
 
 916.443.106
 
+2. Entreprises de pays tiers autorisées
 Catégorie
 
 Texte législatif de l’UE
@@ -981,7 +977,7 @@ Production agricole
 Texte législatif de l’UE
 
 modifiée en dernier lieu par la décision d’exécution
-2014/175/UE, JO L 95 du 29.3.2014, p. 31.
+2014/759/UE, JO L 311 du 31.10.2014, p. 78.
 17. préparations de viandes
 
 Décision 2000/572/CE de la Commission du 8 septembre 2000
@@ -1032,8 +1028,8 @@ Règlement (CE) no 999/2001 du Parlement européen et
 du Conseil du 22 mai 2001 fixant les règles pour la prévention,
 le contrôle et l’éradication de certaines encéphalopathies
 spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1;
-modifié en dernier lieu par le règlement (UE) no 630/2013,
-JO L 179 du 29.6.2013, p. 60.
+modifié en dernier lieu par le règlement (UE) no 1148/2014,
+JO L 308 du 29.10.2014, p. 66.
 Décision 2003/779/CE de la Commission du 31 octobre 2003
 établissant les conditions sanitaires et la certification vétérinaire requises à l’importation de boyaux d’animaux en
 provenance de pays tiers, JO L 285 du 1.11.2003, p. 38;
@@ -1786,8 +1782,8 @@ d’un tel produit;
 
 k.
 
-bouillons et soupes conditionnés pour la vente au consommateur final,
-contenant des extraits de viande, des concentrés de viande, des graisses animales ou des huiles, des poudres ou des extraits de poisson;
+bouillons et soupes conditionnés pour la vente au consommateur final, contenant des extraits de viande, des concentrés de viande, des graisses animales
+ou des huiles, des poudres ou des extraits de poisson;
 
 l.
 
