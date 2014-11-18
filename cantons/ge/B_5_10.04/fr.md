@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles"
 lang: "fr"
-version: "2014-08-25"
-source: "https://www.lexfind.ch/tolv/173805/fr"
+version: "2014-11-19"
+source: "https://www.lexfind.ch/tolv/173806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -309,7 +309,7 @@ Chapitre V Congés
 Art. 27 Principe
 1 Les congés ont pour but de libérer un membre du corps enseignant de ses obligations professionnelles afin qu’il puisse satisfaire à certains devoirs, tâches ou obligations non
 professionnelles.
-2 Si une cause de congé, définie aux articles 29 et 30, survient pendant une période de vacances, le droit au congé ne naît pas.
+2 Si une cause de congé, définie à l’article 29, survient pendant une période de vacances scolaires, le droit au congé ne naît pas. (38)
 Art. 28 Congés officiels
 1 Les jours de congés officiels sont :
 a) le 1 er janvier ou le 2 janvier, si le 1 er janvier tombe un dimanche;
@@ -1526,3 +1526,5 @@ b. ad 7B/4, 7B/6 : (autre date d’entrée en vigueur)
 n.t. : 1B/4, 26, 44, 46, 47/1d, 65/1, 70/2a, 70/2f, 70/2g, 70/3, 80/1, 83/2, 88/2a, 88/2f, 88/2h, 88/3, 97/1, titre VI, 98/2, 100/2, 100/3, 101/a, 101/g, 101/h, 101/i, 101/j, 101/k,
 111/4, 112/1, 117/2a, 117/2g, 117/3, 128/1, 128/3, 132/2a, 132/2f, 132/2g, 132/3, 132/4, 141/1, 167/2;
 a. : 51/1 (d. : 51/2-3 >> 51/1-2), 57/7, 62/8, 63/4, 64/5, 69, 79/4, 87, 96/4, 98/3, 100/4, 101/l, 116, 126/4, 131, 140/4, 146
+38. n.t. : 27/2
+12.11.2014 19.11.2014
