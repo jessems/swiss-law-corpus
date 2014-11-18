@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.1"
 title: "Arrêté concernant la réorganisation et la gestion des achats effectués par les unités de l’administration cantonale et les entités autonomes"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/64040/fr"
+version: "2014-11-19"
+source: "https://www.lexfind.ch/tolv/64041/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12241"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ effectués par les unités de l’administration cantonale et
 les entités autonomes (arrêté sur les achats)
 
 Etat au
-er
-1 août 2013
+19 novembre 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -50,20 +49,21 @@ CHAPITRE 2
 Organisation
 Commission
 
-Art. 32) 1Il est créé une commission de la coordination des achats (ci-après la
+Art. 32) 1Il est créé une commission de la coordination des achats (ci-après: la
 commission).
 2
 
 La commission est présidée par la cheffe ou le chef du Département des
-finances et de la santé.
+finances et de la santé (DFS).
 3
 
 Elle est composée:
 
-a) de la cheffe ou du chef de l'office d'organisation;
-b) de la cheffe ou du chef du service d'achat, de logistique et des imprimés;
-c) de la cheffe ou du chef du service financier;
-d) de la coordinatrice ou du coordinateur des achats.
+a) de la chancelière ou du chancelier d'Etat;
+b) de la cheffe ou du chef de l'office d'organisation;
+c) de la cheffe ou du chef du service d'achat, de logistique et des imprimés;
+d) de la cheffe ou du chef du service financier;
+e) de la coordinatrice ou du coordinateur des achats.
 
 o
 
@@ -71,11 +71,8 @@ FO 2010 N 11
 1)
 RSN 152.100
 2)
-Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat. La désignation du
-département a été adaptée en application de l'article 12 de l'A fixant les attributions et
-l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
-er
-31), avec effet au 1 août 2013.
+Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat et A du 19 novembre
+2014 (FO 2014 N° 47) avec effet immédiat
 
 1
 
@@ -183,7 +180,7 @@ e) Abrogée
 f) Abrogée
 g) Abrogée
 h) Abrogée
-i) Abrogée.
+i) Abrogée
 
 CHAPITRE 4
 Information et outil de gestion
