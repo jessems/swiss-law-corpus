@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.150.10"
 title: "Arrêté d'exécution de la loi du 10 novembre 1920 concernant les émoluments"
 lang: "fr"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/53809/fr"
+version: "2014-11-19"
+source: "https://www.lexfind.ch/tolv/53812/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10118"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Arrêté d'exécution
 de la loi du 10 novembre 1920 concernant les émoluments
 
 Etat au
-er
-1 mai 2014
+12 novembre 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 arrête:
@@ -28,215 +27,13 @@ Article premier Les divers émoluments perçus pour les actes émanant du
 Conseil d'Etat et de ses départements sont fixés comme suit:
 a) Droit civil1)
 b) Santé publique2)
-1. Professions de la santé
-Fr.
-
-Autorisation de pratiquer en qualité de:
-– médecin, médecin dentiste, pharmacien ..................
-– médecin-assistant, dentiste-assistant ......................
-– chiropraticien, psychologue-psychothérapeute ........
-– audioprothésiste, bandagiste-orthopédiste, droguiste
-diplômé, hygiéniste dentaire, pédicure-podologue,
-physiothérapeute, technicien-dentiste, diététicien,
-ergothérapeute, infirmière et infirmier, logopédisteorthophoniste, opticien, ostéopathe, sage-femme ....
-Prolongation ou renouvellement d'une autorisation de
-pratiquer .......................................................................
-Attestation de situation professionnelle ........................
-
-Fr.
-
-450.–
-150.–
-350.–
-
-250.–
-100.–
-60.–
-
-2. Institutions
-Autorisation d'ouvrir, de transformer ou d'exploiter:
-un établissement spécialisé, un hôpital ou une clinique,
-un service extrahospitalier, une institution
-parahospitalière ou une autre institution ..................
-300.– à
-Prolongation, renouvellement ou modification d'une
-autorisation ..................................................................
-100.– à
-Retrait d'une autorisation .............................................
-100.– à
-
-2.000.–
-2.000.–
-1.000.–
-
-RLN I 406
-1)
-er
-Abrogée par A du 9 avril 2014 (RSN 212.120.02; FO 2014 N° 15) avec effet au 1 mai 2014
-2)
-Teneur selon A du 23 mars 1998 (FO 1998 N° 24), A du 20 décembre 2006 (FO 2006 N° 98)
-et A du 2 mai 2012 (FO 2012 N° 18) avec effet immédiat
-
-1
-
-152.150.10
-3. Commerce des agents thérapeutiques / dispositifs médicaux3)
-Autorisation d'ouvrir et exploiter, y compris le
-renouvellement
-– une pharmacie publique, une pharmacie d'hôpital ...
-– une pharmacie d'autre institution .............................
-– une droguerie ..........................................................
-Autorisation cantonale de:
-– fabrication de médicaments, y compris le
-renouvellement ........................................................
-– mise sur le marché de spécialités de comptoir, y
-compris le renouvellement .......................................
-– vente par correspondance de médicaments, y compris
-le renouvellement ....................................................
-– stockage de sang et de produits sanguins, y compris le
-renouvellement ........................................................
-– fabrication, préparation, détention ou commerce de
-stupéfiants. y compris le renouvellement .................
-En sus, des émoluments sont perçus pour:
-– travaux d'inspection, étude de dossiers et rédaction de
-rapports ...................................................................
-– inspections supplémentaires ou extraordinaires, étude
-de dossiers et rédaction de rapports ........................
-Inspection des commerces de gros, y compris étude de
-dossiers et rédaction de rapports .................................
-Inspection dans le cadre du contrôle ultérieur selon
-l'article 24 de l'Ordonnance sur les dispositifs médicaux
-(ODim), du 17 octobre 2001 ..........................................
-Modification de l'autorisation ........................................
-Autorisation pour désinfecter ........................................
-
-400.–
-200.–
-300.–
-
-200.–
-100.–
-200.–
-200.–
-150.–
-
-250.– l'heure
-250.– l'heure
-250.– l'heure
-
-250.– l'heure
-100.– à 200.–
-100.–
-
-4. Police des inhumations
-Laissez-passer pour cadavres .....................................
-Exhumation
-– autorisation ..............................................................
-– intervention du médecin cantonal ............................
-Autorisation d'agrandissement et d'aménagement d'un
-cimetière ......................................................................
-
-5. Interruption de grossesse4)
-6.5)
-
-3)
-4)
-5)
-
-2
-
-Teneur selon A du 2 mai 2012 (FO 2012 N° 18) avec effet immédiat
-Abrogé par A du 20 décembre 2006 (FO 2006 N° 98)
-o
-Abrogé par A du 30 août 1995 (FO 1995 N 67)
-
-150.–
-300.–
-250.– l'heure
-250.–
-
-152.150.10
-c) Police du commerce
-1. Commerce des vins
-Demande de permis d'exercer le commerce des vins ..
-
-200.–
-
-Modification de la demande de permis d'exercer le
-commerce des vins ......................................................
-
-100.–
-
-2. Loteries
-Autorisation d'organiser et d'exploiter une loterie; 2% de
-la valeur d'émission minimum ......................................
-
-10.–
-
-d) Emoluments de chancellerie6)
-1. Légalisations
-a) adoption ..................................................................
-b) personne privée .......................................................
-c) entreprise ................................................................
-
-5.–
-20.–
-25.–
-
-2. Copies d'arrêté
-Copie d'arrêté certifiée conforme .................................
-
-10.–
-
-3. En matière de partenariat enregistré
-a) pour la procédure de reconnaissance d'une déclaration
-de partenariat valablement enregistrée ou d'un
-mariage pouvant y être assimilé, y compris le cas
-échéant son enregistrement et la délivrance de
-l'attestation d'inscription au registre .........................
-
-200.–
-
-b) pour l'enregistrement d'une déclaration de partenariat,
-y compris la délivrance de l'attestation d'inscription au
-registre ....................................................................
-
-100.–
-
-c) pour la radiation d'un partenariat enregistré, sur
-requête commune ....................................................
-
-100.–
-
-d) pour la radiation d'un partenariat enregistré, sur
-requête unilatérale ...................................................
-
-150.–
-
-e) Archives7)
-Art. 1a8) En cas de délivrance d'une autorisation d'aliénation ou de
+Art. 1a3) En cas de délivrance d'une autorisation d'aliénation ou de
 modification d'un immeuble frappé d'une mention au sens de l'article 26 de la
 loi sur les améliorations structurelles dans l'agriculture (LASA), du 10
 novembre 1999, un émolument de 120 francs est perçu.
-Art. 1b9) 1Les décisions formatrices ou de constatation rendues en application
+Art. 1b4) 1Les décisions formatrices ou de constatation rendues en application
 de l'article 10, alinéa 1, lettres a, b et d, de la loi d'introduction de la loi fédérale
-sur le bail à ferme agricole, du 14 octobre 198610), sont soumises à un
-6)
-
-Teneur selon R du 23 juin 2004 (FO 2004 N° 49)
-Abrogé par R du 3 décembre 1965 (RLN III 62)
-8)
-Teneur selon A du 31 janvier 2000 (FO 2000 N° 10) et A du 13 décembre 2006 (FO 2006 N°
-96)
-9)
-Teneur selon A du 13 décembre 2006 (FO 2006 N° 96)
-10)
-RSN 224.3
-7)
-
-3
-
-152.150.10
+sur le bail à ferme agricole, du 14 octobre 19865), sont soumises à un
 émolument de 50 francs; celles rendues en application des lettres c, e et f, à
 un émolument de 120 francs.
 2
@@ -246,14 +43,14 @@ entreprise agricole, l'émolument suivant est perçu:
 Valeur de rendement
 Fr.
 
-Emolument
-
-Fr.
-
 jusqu'à
 de
 100.001.– à
 plus de
+
+Emolument
+
+Fr.
 
 100.000.–
 200.000.–
@@ -274,9 +71,27 @@ Fr.
 Lorsque l'objet de la demande a trait à une estimation du fermage d'un ou de
 plusieurs immeubles agricoles (parcelles ou bâtiments), l'émolument est de
 170 francs.
-Art. 1c11) 1Les décisions rendues par la commission foncière agricole, en
+
+RLN I 406
+1)
+er
+Abrogée par A du 9 avril 2014 (RSN 212.120.02; FO 2014 N° 15) avec effet au 1 mai 2014
+2)
+Abrogée par A du 12 novembre 2014 (RSN 152.150.20; FO 2014 N° 46) avec effet immédiat
+3)
+Teneur selon A du 31 janvier 2000 (FO 2000 N° 10) et A du 13 décembre 2006 (FO 2006 N°
+96)
+4)
+Teneur selon A du 13 décembre 2006 (FO 2006 N° 96)
+5)
+RSN 224.3
+
+1
+
+152.150.10
+Art. 1c6) 1Les décisions rendues par la commission foncière agricole, en
 application de l'article 3 de la loi d'introduction de la loi fédérale sur le droit
-foncier rural, du 4 octobre 199312), sont soumises aux émoluments suivants:
+foncier rural, du 4 octobre 19937), sont soumises aux émoluments suivants:
 a) autorisation exceptionnelle à l'interdiction de partage matériel
 d'une entreprise agricole ...........................................................
 
@@ -368,8 +183,6 @@ de 100.001.– à
 de 200.001.– à
 plus de
 
-11)
-
 50.000.–
 100.000.–
 200.000.–
@@ -385,22 +198,12 @@ Fr.
 ................................................
 ................................................
 
-o
-
 70.–
 100.–
 170.–
 230.–
 280.–
 
-Teneur selon A du 13 décembre 1993 (FO 1993 N 98) et A du 13 décembre 2006 (FO 2006
-N° 96)
-12)
-RSN 215.111
-
-4
-
-152.150.10
 e) estimation ou approbation de la valeur de rendement et de la charge
 maximale d'une entreprise ou d'un immeuble agricole.
 Valeur de rendement
@@ -435,13 +238,27 @@ Les décisions de constatation concernant les autorisations mentionnées aux
 lettres a, b et d sont soumises à un émolument de 70 à 120 francs; les
 décisions de constatation concernant les autorisations mentionnées à la lettre
 c sont soumises à l'émolument prévu pour les décisions formatrices.
-Art. 1d13) Les décisions relatives à la reconnaissance des formes
+
+6)
+
+7)
+
+2
+
+o
+
+Teneur selon A du 13 décembre 1993 (FO 1993 N 98) et A du 13 décembre 2006 (FO 2006
+N° 96)
+RSN 215.111
+
+152.150.10
+Art. 1d8) Les décisions relatives à la reconnaissance des formes
 d'exploitation, des communautés d'exploitation et des étables communautaires
 sont soumises à un émolument de 200 francs.
-Art. 1e14) 1En cas d'octroi d'une subvention d'améliorations foncières pour la
+Art. 1e9) 1En cas d'octroi d'une subvention d'améliorations foncières pour la
 réalisation de constructions rurales mentionnées aux articles 47 à 57 du
 règlement d'exécution de la loi sur les améliorations structurelles dans
-l'agriculture (RELASA), du 19 janvier 200015), l'émolument suivant est perçu:
+l'agriculture (RELASA), du 19 janvier 200010), l'émolument suivant est perçu:
 Montant de la subvention
 Fr.
 Fr.
@@ -508,45 +325,64 @@ construction.
 Les opérations et études géométriques réalisées par ledit office dans le cadre
 des remaniements parcellaires sont facturées sur la base d'un tarif admis par
 la Confédération.
-Art. 1f16) L'admission du bétail sur un marché public conformément à l'article
+Art. 1f11) L'admission du bétail sur un marché public conformément à l'article
 12 du règlement concernant la production animale, du 17 décembre 1997, est
 soumise à un émolument de 50 francs.
-
-13)
-
-Teneur selon R du 17 décembre 1997 (RSN 910.10) et A du 13 décembre 2006 (FO 2006 N°
-96)
-14)
-Introduit par A du 15 avril 1992 (RLN XVI 354), modifié par R du 17 décembre 1997 (RSN
-910.10) et A du 13 décembre 2006 (FO 2006 N° 96)
-15)
-RSN 913.10
-16)
-Teneur selon R du 17 décembre 1997 (RSN 910.10) et A du 13 décembre 2006 (FO 2006 N°
-96)
-
-5
-
-152.150.10
-Art. 1g17) Les travaux d'expertise dans les domaines mentionnés aux articles
+Art. 1g12) Les travaux d'expertise dans les domaines mentionnés aux articles
 1a à 1e et qui ne font pas l'objet d'une décision, ainsi que les travaux
 d'expertise sollicités en matière agricole, sont soumis à un émolument calculé
 selon le temps consacré sur la base d'un tarif horaire de 120 francs hors taxes.
 Recouvrement
 
-Art. 1h18) 1L'office du contentieux général dans le cadre de ses activités de
+Art. 1h13) 1L'office du contentieux général dans le cadre de ses activités de
 recouvrement est habilité à facturer au débiteur les émoluments suivants:
 a. Pour chaque introduction d'une réquisition de poursuite ......
 b. Pour chaque ouverture d'un dossier lié à un propriétaire
 immobilier ............................................................................
 c. Pour des facilités de paiement, hors plan de désendettement et
 par dossier, dont le montant dû est supérieur ou égal à
+
+30.–
+50.–
+
+8)
+
+Teneur selon R du 17 décembre 1997 (RSN 910.10) et A du 13 décembre 2006 (FO 2006 N°
+96)
+9)
+Introduit par A du 15 avril 1992 (RLN XVI 354), modifié par R du 17 décembre 1997 (RSN
+910.10) et A du 13 décembre 2006 (FO 2006 N° 96)
+10)
+RSN 913.10
+11)
+Teneur selon R du 17 décembre 1997 (RSN 910.10) et A du 13 décembre 2006 (FO 2006 N°
+96)
+12)
+o
+Teneur selon A du 12 décembre 1994 (FO 1994 N 97) et A du 13 décembre 2006 (FO 2006
+N° 96)
+13)
+er
+Introduit par A du 16 janvier 2013 (FO 2013 N° 3) avec effet rétroactif au 1 janvier 2013
+
+3
+
+152.150.10
 Fr. 5.000.- ............................................................................
 d. Pour des facilités de paiement de propriétaires immobiliers, hors
 plan de désendettement et par dossier, dont le montant dû est
 supérieur ou égal à Fr. 5.000.- .............................................
 e. Pour chaque demande de radiation de poursuite ..................
+
+30.–
+
 f. Pour des recherches, par heure de travail ............................
+
+80.–
+
+80.–
+50.–
+
 g. Pour des travaux administratifs exceptionnels, par heure de
 travail ....................................................................................
 h. Pour chaque décompte hors procédure dont le montant cumulé
@@ -560,13 +396,6 @@ dépasse pas Fr. 500.000.-; un complément de Fr. 100.- est
 prélevé pour toute tranche supplémentaire de créance de
 Fr. 100.000.-.
 
-30.–
-50.–
-
-30.–
-80.–
-50.–
-80.–
 150.–
 50.–
 100.–
@@ -579,35 +408,11 @@ L'office du contentieux général peut percevoir les émoluments par avance.
 
 Les émoluments liés au recouvrement sont assimilés à un titre exécutoire au
 sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et faillite.
-Art. 219)
-Art. 2a20)
-Art. 2b21)
-Art. 2c22)
-
-17)
-
-o
-
-Teneur selon A du 12 décembre 1994 (FO 1994 N 97) et A du 13 décembre 2006 (FO 2006
-N° 96)
-18)
-er
-Introduit par A du 16 janvier 2013 (FO 2013 N° 3) avec effet rétroactif au 1 janvier 2013
-19)
-er
-Abrogé par A du 18 décembre 2013 (RSN 561.11; FO 2013 N° 51), avec effet au 1 janvier
-2014
-20)
-Abrogé par A du 4 juillet 1983 (RLN IX 322)
-21)
-Abrogé par A du 4 juillet 1983 (RLN IX 322)
-22)
-Abrogé par A du 4 juillet 1983 (RLN IX 322)
-
-6
-
-152.150.10
-Art. 323) 1Le Conseil d'Etat, les départements, la chancellerie d'Etat et les
+Art. 214)
+Art. 2a15)
+Art. 2b16)
+Art. 2c17)
+Art. 318) 1Le Conseil d'Etat, les départements, la chancellerie d'Etat et les
 unités administratives qui en dépendent perçoivent, pour les diverses
 déclarations, autorisations et attestations qu'ils sont appelés à délivrer et qui
 ne sont pas prévues par le présent arrêté ou par d'autres dispositions légales
@@ -623,12 +428,32 @@ d'autres dispositions légales ou réglementaires.
 L'émolument peut dépasser ces montants lorsque l'intervention de
 l'administration se heurte à des difficultés considérables ou nécessite un travail
 particulièrement important.
-Art. 3a24) Lorsqu'un émolument comprend un minimum et un maximum, il est
+
+14)
+
+er
+
+Abrogé par A du 18 décembre 2013 (RSN 561.11; FO 2013 N° 51), avec effet au 1 janvier
+2014
+15)
+Abrogé par A du 4 juillet 1983 (RLN IX 322)
+16)
+Abrogé par A du 4 juillet 1983 (RLN IX 322)
+17)
+Abrogé par A du 4 juillet 1983 (RLN IX 322)
+18)
+Teneur selon A du 11 décembre 1989 (RLN XIV 381) et A du 8 septembre 2004 (FO 2004 N°
+71)
+
+4
+
+152.150.10
+Art. 3a19) Lorsqu'un émolument comprend un minimum et un maximum, il est
 fixé dans chaque cas selon les instructions émises par le département
 compétent.
-Art. 3b à 3g25)
-Art. 426)
-Art. 4a27)
+Art. 3b à 3g20)
+Art. 421)
+Art. 4a22)
 Art. 5 Sont abrogées toutes dispositions contraires au présent arrêté,
 notamment:
 1. le tableau annexé au règlement d’exécution, du 17 mai 1901, de la loi sur
@@ -647,25 +472,6 @@ l'Etat à des droits successoraux;
 la célébration du mariage des étrangers à la Suisse;
 8. l'arrêté du 19 janvier 1917 fixant les émoluments pour sanction des plans ou
 autorisation d'exploitation de locaux industriels;
-23)
-
-Teneur selon A du 11 décembre 1989 (RLN XIV 381) et A du 8 septembre 2004 (FO 2004 N°
-71)
-24)
-Introduit par A du 30 décembre 1977 (RLN VI 824)
-25)
-er
-Abrogés par A du 18 décembre 2013 (RSN 561.11; FO 2013 N° 51), avec effet au 1 janvier
-2014
-26)
-o
-Abrogé par A du 13 décembre 1993 (FO 1993 N 98)
-27)
-Abrogé par A du 4 mars 1985 (RLN XI 15)
-
-7
-
-152.150.10
 9. l'arrêté du 26 janvier 1917 concernant l'exercice du métier de distillateur
 itinérant;
 10. l'arrêté du 8 août 1919 modifiant et complétant celui, du 12 mai 1916,
@@ -673,13 +479,23 @@ concernant les émoluments de chancellerie, de préfecture et de
 départements.
 Art. 6 Le présent arrêté entrera en vigueur le 15 janvier 1921.
 
-Disposition transitoire à la modification du 11 avril 198428)
+Disposition transitoire à la modification du 11 avril 198423)
 Le présent arrêté entre en vigueur:
 – dans les cas des articles 1 et 3, le 1er janvier 1984;
 – dans le cas de l'article 2, le 1er mai 1984.
+19)
 
-28)
-
-8
-
+Introduit par A du 30 décembre 1977 (RLN VI 824)
+er
+Abrogés par A du 18 décembre 2013 (RSN 561.11; FO 2013 N° 51), avec effet au 1 janvier
+2014
+21)
+o
+Abrogé par A du 13 décembre 1993 (FO 1993 N 98)
+22)
+Abrogé par A du 4 mars 1985 (RLN XI 15)
+23)
 RLN X 158
+20)
+
+5
