@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Verordnung vom 18. April 2007 über die Einfuhr von Heimtieren (EHtV)"
 short: "EHtV"
 lang: "de"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20140801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20140801-de-pdf-a.pdf"
+version: "2014-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20141120/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20141120-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.443.14
 
 (EHtV)
-vom 18. April 2007 (Stand am 1. August 2014)
+vom 18. April 2007 (Stand am 20. November 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 25 Absatz 1 des Tierseuchengesetzes vom 1. Juli 19661,
@@ -85,8 +85,7 @@ Landwirtschaftliche Produktion
 verordnung vom 27. Juni 19955, die Verordnung vom 18. April 20076 über die Ein-,
 Durch- und Ausfuhr von Tieren und Tierprodukten und die Verordnung vom
 18. April 20077 über die Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr anwendbar.
-4 Die Bestimmungen der Tierschutzverordnung vom 23. April 20088 und der Verordnung vom 4. September 20139 über den Verkehr mit Tieren und Pflanzen
-geschützter Arten bleiben vorbehalten.10
+4 Die Bestimmungen der Tierschutzverordnung vom 23. April 20088 und der Verordnung vom 4. September 20139 über den Verkehr mit Tieren und Pflanzen geschützter Arten bleiben vorbehalten.10
 
 Art. 3
 
@@ -187,11 +186,9 @@ ablesbar mit einem Lesegerät, das der ISO-Norm 1178519 entspricht.
 
 2 Ist ein Tier mit einem anderen Mikrochip versehen, so muss die Begleitperson bei
 jeder Kontrolle die für das Ablesen des Mikrochips erforderlichen Mittel zur Verfügung stellen.
-3 Tiere,
+3 Tiere, die nachweislich vor dem 3. Juli 2011 mit einer lesbaren Tätowierung ge-
 
-die nachweislich vor dem 3. Juli 2011 mit einer lesbaren Tätowierung
-gekennzeichnet wurden, benötigen keinen Mikrochip.
-
+kennzeichnet wurden, benötigen keinen Mikrochip.
 4 Die Kennzeichnung muss vor der Tollwutimpfung nach Artikel 12 und vor einer
 
 allfälligen Titrierung nach Artikel 16 Absatz 2 Buchstabe b erfolgen. Sie muss im
@@ -204,7 +201,7 @@ Heimtierpass
 
 Staaten nach Artikel 1 Absatz 1 Buchstaben a und b ausgestellt wird. Er muss den
 Anforderungen nach Anhang 3 Ziffer 1 entsprechen. In Heimtierpässen aus Staaten
-und Territorien, die nicht der EU angehören, müssen das Emblem der EU und
+und Territorien, die nicht der EU angehören, müssen das Emblem der EU und An-
 
 15
 16
@@ -225,8 +222,8 @@ Die aufgeführten Normen können eingesehen oder bezogen werden bei der Schweize
 
 Landwirtschaftliche Produktion
 
-Angaben, die auf diese hinweisen, durch die Angaben über das betreffende Land
-ersetzt werden.20
+gaben, die auf diese hinweisen, durch die Angaben über das betreffende Land ersetzt
+werden.20
 2 Einträge in den Heimtierpass müssen durch eine von der zuständigen Behörde
 
 bevollmächtigte Tierärztin oder einen bevollmächtigten Tierarzt erfolgen.
@@ -243,8 +240,7 @@ den Anforderungen nach Anhang 3 Ziffer 2 entsprechen;
 
 b.
 
-eine von der Person nach Artikel 2 Absatz 1 Buchstabe a unterzeichnete
-Bestätigung der Eigentumsverhältnisse enthalten.
+eine von der Person nach Artikel 2 Absatz 1 Buchstabe a unterzeichnete Bestätigung der Eigentumsverhältnisse enthalten.
 
 2 Die Veterinärbescheinigung ist auszufüllen und zu unterzeichnen:
 
@@ -628,25 +624,24 @@ Australien
 Bahrain
 Barbados
 Belarus
+Bermuda
 41
-
 42
 
 10
 
-Fassung gemäss Ziff. II Abs. 1 der V vom 9. Mai 2012 (AS 2012 2865). Bereinigt gemäss
-Ziff. I Abs. 1 der V des BLV vom 26. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 2141).
+Fassung gemäss Ziff. I der V des BLV vom 18. Nov. 2014, in Kraft seit 20. Nov. 2014
+(AS 2014 4055).
 Verordnung (EG) Nr. 998/2003 des Europäischen Parlaments und des Rates vom
-26. Mai 2003 über die Veterinärbedingungen für die Verbringung von Heimtieren zu anderen als Handelszwecken und zur Änderung der Richtlinie 92/65/EWG des Rates,
-ABl. L 146 vom 13.6.2003, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 517/2013,
-ABl. L 158 vom 10.6.2013, S. 1.
+26. Mai 2003 über die Veterinärbedingungen für die Verbringung von Heimtieren zu
+anderen als Handelszwecken und zur Änderung der Richtlinie 92/65/EWG des Rates,
+ABl. L 146 vom 13.6.2003, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 1160/2014,
+ABl. L 311 vom 31.10.2014, S. 17.
 
 Einfuhr von Heimtieren. V
 
 916.443.14
 
-Bermuda
 Bosnien und Herzegowina
 Britische Jungferninseln
 Chile
@@ -661,6 +656,7 @@ Kanada
 Malaysia
 Mauritius
 Mayotte
+Mazedonien
 Mexiko
 Montserrat
 Neukaledonien
@@ -805,11 +801,13 @@ Eingefügt durch Ziff. II Abs. 2 der V vom 9. Mai 2012 (AS 2012 2865). Bereinigt
 gemäss Ziff. I Abs. 2 der V des BLV vom 26. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 2141).
 Entscheidung 2003/803/EG der Kommission vom 26. Nov. 2003 zur Festlegung eines
-Musterausweises für die Verbringung von Hunden, Katzen und Frettchen zwischen Mitgliedstaaten, Fassung gemäss ABl. L 312 vom 27.11.2003, S. 1.
+Musterausweises für die Verbringung von Hunden, Katzen und Frettchen zwischen
+Mitgliedstaaten, Fassung gemäss ABl. L 312 vom 27.11.2003, S. 1.
 Durchführungsbeschluss 2011/874/EU der Kommission vom 15. Dez. 2011 zur Festlegung der Liste der Drittländer und Gebiete, aus denen die Einfuhr von Hunden, Katzen
 und Frettchen und die Verbringung von mehr als fünf Hunden, Katzen oder Frettchen zu
-anderen als Handelszwecken in die Union zulässig sind, sowie zur Festlegung der Bescheinigungsmuster für die Einfuhr dieser Tiere und für deren Verbringung zu anderen als
-Handelszwecken in die Union, Fassung gemäss ABl. L 343 vom 23.12.2011, S. 65.
+anderen als Handelszwecken in die Union zulässig sind, sowie zur Festlegung der
+Bescheinigungsmuster für die Einfuhr dieser Tiere und für deren Verbringung zu anderen
+als Handelszwecken in die Union, Fassung gemäss ABl. L 343 vom 23.12.2011, S. 65.
 Entscheidung 2007/25/EG der Kommission vom 22. Dez. 2006 hinsichtlich bestimmter
 Massnahmen zum Schutz gegen die hoch pathogene Aviäre Influenza und zur Regelung
 der Verbringung von Heimvögeln, die von ihren Besitzern aus Drittländern mitgeführt

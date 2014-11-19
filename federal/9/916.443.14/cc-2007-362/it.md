@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Ordinanza del 18 aprile 2007 concernente l'importazione di animali da compagnia (OIAC)"
 short: "OIAC"
 lang: "it"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20140801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20140801-it-pdf-a.pdf"
+version: "2014-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20141120/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20141120-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 concernente l’importazione di animali da compagnia
 (OIAC)
-del 18 aprile 2007 (Stato 1° agosto 2014)
+del 18 aprile 2007 (Stato 20 novembre 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 25 capoverso 1 della legge del 1° luglio 19661 sulle epizoozie,
@@ -651,26 +651,24 @@ Aruba
 Ascensione
 Australia
 Bahrein
+Barbados
 41
-
 42
 
 10
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del 9 mag. 2012 (RU 2012 2865). Aggiornato dal
-n. I cpv. 1 dell’O dell’USAV del 26 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013
-2141).
-Regolamento (CE) n. 998/2003 del Parlamento europeo e del Consiglio, del 26 maggio
-2003, relativo alle condizioni di polizia sanitaria applicabili ai movimenti a carattere non
+Nuovo testo giusta il n. I dell’O dell’USAV del 18 nov. 2014, in vigore dal 20 nov. 2014
+(RU 2014 4055).
+Regolamento (CE) n. 998/2003 del Parlamento europeo e del Consiglio del 26 maggio
+2003 relativo alle condizioni di polizia sanitaria applicabili ai movimenti a carattere non
 commerciale di animali da compagnia e che modifica la direttiva 92/65/CEE del
 Consiglio, GU L 146 del 13.6.2003, pag. 1; modificato in ultimo dal regolamento (UE)
-n. 517/2013, GU L 158 del 10.6.2013, pag. 1.
+n. 1160/2014, GU L 311 del 31.10.2014, pag. 17.
 
 Importazione di animali da compagnia. O
 
 916.443.14
 
-Barbados
 Bermuda
 Bielorussia
 Bosnia e Erzegovina
@@ -684,6 +682,7 @@ Hong Kong
 Isole Cayman
 Isole Falkland
 Isole Vergini britanniche
+Macedonia
 Malaysia
 Maurizio
 Mayotte

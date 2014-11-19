@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Ordonnance du 18 avril 2007 concernant l'importation d'animaux de compagnie (OIAC)"
 short: "OIAC"
 lang: "fr"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20140801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20140801-fr-pdf-a.pdf"
+version: "2014-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20141120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20141120-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 concernant l’importation d’animaux de compagnie
 (OIAC)
-du 18 avril 2007 (Etat le 1er août 2014)
+du 18 avril 2007 (Etat le 20 novembre 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 25, al. 1, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -681,18 +681,17 @@ Australie
 Bahreïn
 Barbade
 42
-
 43
 
 10
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du 9 mai 2012, en vigueur depuis le
-1er juin 2012 (RO 2012 2865). Mise à jour selon le ch. I al. 1 de l’O de l’OSAV du
-26 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 2141).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 18 nov. 2014, en vigueur depuis
+le 20 nov. 2014 (RO 2014 4055).
 R (CE) no 998/2003 du Parlement européen et du Conseil du 26 mai 2003 concernant les
 conditions de police sanitaire applicables aux mouvements non commerciaux d’animaux
 de compagnie, et modifiant la directive 92/65/CEE du Conseil, JO L 146 du 13.6.2003
-p. 1, modifié en dernier lieu par le R (UE) no 517/2013, JO L 158 du 10.6.2013, p. 1.
+p. 1, modifié en dernier lieu par le règlement (UE) no 1160/2014, JO L 311 du
+31.10.2014, p. 17.
 
 Importation d’animaux de compagnie. O
 
@@ -715,6 +714,7 @@ Iles Vierges britanniques
 Iles Wallis-et-Futuna
 Jamaïque
 Japon
+Macédoine
 Malaisie
 Maurice
 Mayotte
@@ -724,9 +724,9 @@ Nouvelle-Calédonie
 Nouvelle-Zélande
 Polynésie française
 Russie
-Saint-Kitts-et-Nevis
 Sainte-Hélène
 Sainte-Lucie
+Saint-Kitts-et-Nevis
 Saint-Pierre-et-Miquelon
 Saint-Vincent-et-les-Grenadines
 Singapour
