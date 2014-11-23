@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Règlement du Conseil national du 3 octobre 2003 (RCN)"
 short: "RCN"
 lang: "fr"
-version: "2013-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20131125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20131125-fr-pdf-a.pdf"
+version: "2014-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20141124/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20141124-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Règlement du Conseil national
 171.13
 
 (RCN)
-du 3 octobre 2003 (Etat le 25 novembre 2013)
+du 3 octobre 2003 (Etat le 24 novembre 2014)
 
 Le Conseil national,
 vu l’art. 36 de la loi du 13 décembre 2002 sur l’Assemblée fédérale
@@ -75,6 +75,14 @@ i.
 
 élit en bloc les scrutateurs suppléants.
 
+Art. 2
+
+Doyen de fonction
+
+1 Le doyen de fonction est le député qui a exercé le plus long mandat sans interrup-
+
+tion et en cas de durée égale, le plus âgé.
+
 RO 2003 3623
 1
 RS 171.10
@@ -84,15 +92,9 @@ FF 2003 3062
 1
 
 171.13
-Art. 2
 
 Assemblée fédérale
 
-Doyen de fonction
-
-1 Le doyen de fonction est le député qui a exercé le plus long mandat sans interrup-
-
-tion et en cas de durée égale, le plus âgé.
 2 Le bureau du conseil de la législature finissante désigne le doyen de fonction en se
 
 fondant sur le rapport établi par le Conseil fédéral sur les résultats de l’élection du
@@ -130,7 +132,8 @@ Attributions du bureau provisoire
 
 a.
 
-vérifie que l’élection de la majorité des députés n’a fait l’objet d’aucun recours ou a été validée, et, si tel est le cas, propose au conseil de constater
+vérifie que l’élection de la majorité des députés n’a fait l’objet d’aucun
+recours ou a été validée, et, si tel est le cas, propose au conseil de constater
 qu’il est constitué;
 
 b.
@@ -139,7 +142,8 @@ vérifie que les députés nouvellement élus ne font l’objet d’aucune incom
 
 c.
 
-établit le résultat des votes et des élections auxquels procède le conseil jusqu’à l’élection du nouveau bureau.
+établit le résultat des votes et des élections auxquels procède le conseil
+jusqu’à l’élection du nouveau bureau.
 
 2 Les autres attributions du bureau sont assumées par le bureau du conseil de la
 
@@ -453,10 +457,10 @@ vigueur depuis le 5 déc. 2011 (RO 2011 4633; FF 2010 6719 6759).
 RS 161.1
 Nouvelle teneur selon le ch. I de l’A du CN du 1er oct. 2010, en vigueur depuis le
 5 déc. 2011 (RO 2010 4543; FF 2010 5432 5437).
-Introduite par le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-Abrogé par le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), avec effet au 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Introduite par le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Mod. diverses),
+en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Abrogé par le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Mod. diverses),
+avec effet au 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
 
 Conseil national. R
 
@@ -530,9 +534,8 @@ un nouveau groupe est constitué. 11
 
 Nouvelle teneur selon le ch. I de l’A du CN du 1er oct. 2010, en vigueur depuis le
 5 déc. 2011 (RO 2010 4543; FF 2010 5432 5437).
-Introduit par le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur au début de la session d’hiver 2011 (RO 2009 733; FF 2008 1687
-2813).
+Introduit par le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Mod. diverses), en
+vigueur au début de la session d’hiver 2011 (RO 2009 733; FF 2008 1687 2813).
 
 7
 
@@ -657,8 +660,7 @@ des interventions déposées par les députés ou par les groupes.
 2 En ce qui concerne les autres objets soumis à délibération au sens de l’art. 71
 
 LParl, le président examine, sur demande, leur recevabilité dès leur dépôt. Si un
-objet est pendant à l’Assemblée fédérale, le président consulte le président du
-Conseil des Etats.
+objet est pendant à l’Assemblée fédérale, le président consulte le président du Conseil des Etats.
 3 Si le président déclare un objet irrecevable, son auteur peut saisir le bureau, qui
 
 tranche.
@@ -729,9 +731,12 @@ d’autant lors de la session suivante. 15
 
 10
 
-Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Modifications diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Modifications diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Modifications diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Mod.
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Mod.
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Mod.
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
 
 Conseil national. R
 
@@ -791,16 +796,16 @@ des cosignataires.
 
 19
 
-Introduit par le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813). Voir
-aussi les disp. trans. de cette mod. à la fin du texte.
+Introduit par le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Mod. diverses), en
+vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813). Voir aussi les disp.
+trans. de cette mod. à la fin du texte.
 Introduit par le ch. I de l’A du CN du 17 déc. 2010 (RO 2011 637; FF 2010 7367 7375).
 Abrogé par le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des
 procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261
 6297).
-Introduit par le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813). Voir
-aussi les disp. trans. de cette mod., à la fin du texte.
+Introduit par le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Mod. diverses), en
+vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813). Voir aussi les disp.
+trans. de cette mod., à la fin du texte.
 Abrogé par le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des
 procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261
 6297).
@@ -869,7 +874,8 @@ pas lues à la tribune.
 
 12
 
-Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Modifications diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Mod.
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
 Nouvelle teneur selon le ch. I de l’A du CN du 21 juin 2013 (Amélioration de
 l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013
 (RO 2013 3693; FF 2011 6261 6297).
@@ -879,7 +885,8 @@ l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013
 Introduit selon le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et
 des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693;
 FF 2011 6261 6297).
-Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Modifications diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Mod.
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
 
 Conseil national. R
 
@@ -1006,8 +1013,8 @@ Introduite par le ch. I de l’A du CN du 19 déc. 2008 (Rapport de gestion du C
 fédéral), en vigueur depuis le 1er mars 2009 (RO 2009 699; FF 2008 985 995).
 Introduite par le ch. I de l’A du CN du 30 sept. 2011 (Commission de l’immunité), en
 vigueur depuis le 5 déc. 2011 (RO 2011 4633; FF 2010 6719 6759).
-Introduit par le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Introduit par le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Mod. diverses), en
+vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
 RS 171.10
 
 Conseil national. R
@@ -1079,10 +1086,7 @@ a.
 
 les objets traités ou retirés de l’ordre du jour;
 
-b.
-
-le nom des orateurs;
-
+b.30 …
 c.
 
 les propositions déposées;
@@ -1091,23 +1095,27 @@ d.
 
 le résultat des votes et des élections;
 
-e.
+e.31 le nom des députés absents; si un député est excusé selon l’art. 57, al. 4,
+let. e, ceci sera indiqué;
+30
+31
 
-le nom des députés excusés; si un député est empêché en raison d’un mandat
-qui lui a été confié par une délégation permanente au sens de l’art. 60 LParl,
-ce motif sera indiqué;
-
-f.
-
-les communications faites par le président.
-
-2 Le procès-verbal est soumis à l’approbation du président.
+Abrogée par le ch. I de l’A du CN du 26 sept. 2014 (Faire du décès d’un parent proche un
+motif d’empêchement), avec effet au 24 nov. 2014 (RO 2014 3621; FF 2014 6945).
+Nouvelle teneur selon le ch. I de l’A du CN du 26 sept. 2014 (Faire du décès d’un parent
+proche un motif d’empêchement), en vigueur depuis le 24 nov. 2014 (RO 2014 3621;
+FF 2014 6945).
 
 15
 
 171.13
+f.
 
 Assemblée fédérale
+
+les communications faites par le président.
+
+2 Le procès-verbal est soumis à l’approbation du président.
 
 Art. 37
 
@@ -1128,8 +1136,7 @@ Le président vérifie que le quorum est atteint:
 a.
 
 avant une élection, un vote sur l’ensemble ou un vote final, ou un vote sur
-une disposition dont l’adoption requiert l’approbation de la majorité des
-députés, conformément à l’art. 159, al. 3, de la Constitution30;
+une disposition dont l’adoption requiert l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de la Constitution32;
 
 b.
 
@@ -1174,12 +1181,8 @@ Art. 41
 Demande et attribution de parole
 
 1 Nul ne peut prendre la parole s’il n’y a pas été invité par le président.
-2 Quiconque souhaite prendre la parole en fait la demande par écrit au président.
-3 Le président donne la parole aux députés dans l’ordre où ils l’ont demandée. Il peut
 
-toutefois grouper les interventions se rapportant à un même sujet ou faire alterner
-équitablement les langues et les points de vue.
-30
+32
 
 16
 
@@ -1189,6 +1192,11 @@ Conseil national. R
 
 171.13
 
+2 Quiconque souhaite prendre la parole en fait la demande par écrit au président.
+3 Le président donne la parole aux députés dans l’ordre où ils l’ont demandée. Il peut
+
+toutefois grouper les interventions se rapportant à un même sujet ou faire alterner
+équitablement les langues et les points de vue.
 4 La parole est donnée d’abord aux porte-parole des groupes et aux auteurs de pro-
 
 positions.
@@ -1251,16 +1259,17 @@ des groupes, pour les auteurs de propositions, d’initiatives parlementaires ou
 d’interventions et pour les autres députés; il n’y a pas de limitation du temps de
 parole pour les rapporteurs des commissions et pour les représentants du Conseil
 fédéral.
-3 Exceptionnellement, le président peut prolonger les temps de parole visés à l’al. 1.
-
-Sur proposition, le conseil peut prolonger le temps de parole visé à l’al. 2.
 
 17
 
 171.13
-Art. 45
 
 Assemblée fédérale
+
+3 Exceptionnellement, le président peut prolonger les temps de parole visés à l’al. 1.
+
+Sur proposition, le conseil peut prolonger le temps de parole visé à l’al. 2.
+Art. 45
 
 Entrée en matière et discussion par article
 
@@ -1284,8 +1293,8 @@ II:
 
 débat organisé
 
-IIIa:31 débat de groupe
-IIIb:32 débat de groupe réduit
+IIIa:33 débat de groupe
+IIIb:34 débat de groupe réduit
 IV: bref débat
 V: procédure écrite
 2 Lorsqu’il arrête le programme de la session, le bureau décide également des caté-
@@ -1300,38 +1309,41 @@ laquelle il a été classé.
 développer oralement leur intervention, quelle que soit la catégorie dans laquelle elle
 a été classée. La parole est en outre accordée à quiconque a été le premier à proposer
 le rejet du texte en question. L’auteur d’une interpellation peut s’exprimer s’il a été
-décidé de consacrer un débat à cette dernière.33
+décidé de consacrer un débat à cette dernière.35
 5 Lors de l’examen préalable d’une initiative d’un canton et quelle que soit la caté-
 
 gorie dans laquelle elle a été classée, un député du canton dont émane l’initiative
-peut en faire le développement par oral à condition qu’il ait été désigné par la majorité des députés du canton concerné.34
-Art. 47
-
-Débat organisé
-
-1 Peuvent notamment faire l’objet d’un débat organisé:
-31
-
-32
+peut en faire le développement par oral à condition qu’il ait été désigné par la majorité des députés du canton concerné.36
 33
 
 34
+35
+
+36
 
 18
 
 Anciennement ch. III. Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008 (Droit
-parlementaire. Modifications diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733;
+parlementaire. Mod. diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733;
 FF 2008 1687 2813).
-Introduit par le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Introduit par le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Mod. diverses), en
+vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
 Nouvelle teneur selon le ch. I de l’A du CN du 21 juin 2013 (Amélioration de
 l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013
 (RO 2013 3693; FF 2011 6261 6297).
 Introduit par le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des
-procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693;
-FF 2011 6261 6297).
+procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261
+6297).
 
 Conseil national. R
+
+Art. 47
+
+171.13
+
+Débat organisé
+
+1 Peuvent notamment faire l’objet d’un débat organisé:
 
 a.
 
@@ -1340,8 +1352,6 @@ les débats d’entrée en matière;
 b.
 
 l’examen d’une interpellation ou d’un rapport.
-
-171.13
 
 2 Le temps de parole total est limité.
 3 Le président répartit équitablement le temps de parole entre les rapporteurs des
@@ -1355,17 +1365,17 @@ membres le temps de parole qui leur a été attribué.
 à aucun groupe.
 Art. 48
 
-Débat de groupe et bref débat35
+Débat de groupe et bref débat37
 
 1 En débat de groupe, seuls ont droit à la parole les porte-parole des groupes et les
 
 députés ayant déposé une proposition. En débat de groupe réduit, les temps de parole
 applicables au débat d’entrée en matière en vertu de l’art. 44 sont divisés par deux,
-sauf le temps de parole accordé aux autres orateurs visé à l’art. 44, al. 1, let. d. 36
+sauf le temps de parole accordé aux autres orateurs visé à l’art. 44, al. 1, let. d. 38
 2 En bref débat, seuls ont droit à la parole les porte-parole des minorités de commission.
 2bis Lors d’un bref débat traitant de motions ou de postulats déposés par un député ou
 un groupe, le premier député qui a proposé le rejet de l’intervention a droit à la
-parole. 37
+parole. 39
 3 L’art. 46, al. 3 et 4, est réservé en tout état de cause.
 
 Art. 49
@@ -1386,16 +1396,16 @@ concerné.
 2 Lorsqu’une délibération s’annonce longue et difficile, le président peut fixer une
 
 échéance pour le dépôt des propositions.
-3 Dès qu’une proposition est déposée, il vérifie qu’elle est recevable.
-
-35
-36
 37
+38
+39
 
-Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Modifications diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Modifications diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-Introduit par le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Modifications
+Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Mod.
 diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Mod.
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Introduit par le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Mod. diverses), en
+vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
 
 19
 
@@ -1403,12 +1413,13 @@ diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
 
 Assemblée fédérale
 
+3 Dès qu’une proposition est déposée, il vérifie qu’elle est recevable.
 4 Une proposition est soumise à l’examen préalable de la commission compétente si
 celle-ci en fait la demande, ou si le conseil en décide ainsi.
 5 Les propositions concernant un objet classé en catégorie I, II ou III, peuvent être
 
 développées oralement. Les propositions concernant un objet classé en catégorie IV
-ou V ne peuvent être développées que par écrit. L’art. 46, al. 3 et 4, est réservé.38
+ou V ne peuvent être développées que par écrit. L’art. 46, al. 3 et 4, est réservé.40
 6 Si un objet classé en catégorie I, II ou III fait l’objet de plusieurs propositions
 
 identiques, la parole est donnée au député qui a déposé la première proposition. Les
@@ -1420,7 +1431,7 @@ Motion d’ordre
 1 Lorsqu’une motion d’ordre est déposée, le conseil l’examine sur-le-champ.
 2 Lorsqu’une proposition de réexamen est déposée, le conseil se prononce sans
 
-discussion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contreproposition, la possibilité de développer brièvement. 39
+discussion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contreproposition, la possibilité de développer brièvement. 41
 3 Lorsque le conseil approuve une proposition de réexamen, il examine ultérieure-
 
 ment l’article ou le chapitre concerné.
@@ -1451,20 +1462,23 @@ Mise au net du texte
 
 net du texte à la commission compétente, si celle-ci le demande ou si le conseil en
 décide ainsi.
-2 Le texte mis au net est soumis au conseil pour approbation en bloc.
+40
 
-38
-
-39
+41
 
 20
 
 Phrase introduite par le ch. I de l’A du CN du 21 juin 2013 (Amélioration de
 l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013
 (RO 2013 3693; FF 2011 6261 6297).
-Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Modifications diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Mod.
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
 
 Conseil national. R
+
+171.13
+
+2 Le texte mis au net est soumis au conseil pour approbation en bloc.
 
 Section 5
 
@@ -1474,10 +1488,7 @@ Art. 55
 
 Enoncé des propositions
 
-171.13
-
 Avant le vote, le président présente un bref aperçu des propositions déposées et propose au conseil un énoncé des propositions ainsi qu’un ordre de vote, établi conformément aux art. 78 et 79 LParl.
-
 Art. 56
 
 Mode de scrutin
@@ -1496,7 +1507,7 @@ Publication des données relatives aux votes
 que scrutin. Les suffrages des députés et le résultat du vote sont affichés sur des
 panneaux électroniques.
 2 Le président communique le résultat du vote.
-3 Le résultat du vote est publié sous la forme d’une liste nominative. 40
+3 Le résultat du vote est publié sous la forme d’une liste nominative. 42
 4 Pour chacun des députés, une des mentions suivantes figure sur la liste nominative:
 
 a.
@@ -1515,26 +1526,25 @@ d.
 
 n’a pas participé au vote;
 
-e.
-
-excusé; le député qui, avant le début de la séance, a annoncé son absence
+e.43 excusé; le député qui, avant le début de la séance, a annoncé son absence
 pour l’ensemble de la séance en raison d’un mandat qui lui a été confié par
-une délégation permanente au sens de l’art. 60 LParl ou pour cause de
-maternité, d’accident ou de maladie est considéré comme excusé.41
-
-5 …42
-
-40
-41
+une délégation permanente au sens de l’art. 60 LParl ou pour cause de décès
+d’un parent proche, de maternité, d’accident ou de maladie est considéré
+comme excusé.
+5 …44
 
 42
+43
 
-Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Modifications diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-Nouvelle teneur selon le ch. I de l’A du CN du 1er oct. 2010 (Députés excusés sur les
-listes nominatives présentant le résultat des votes), en vigueur depuis le 29 nov. 2010
-(RO 2011 1; FF 2010 5451 5461).
-Abrogé par le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), avec effet au 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+44
+
+Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Mod.
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Nouvelle teneur selon le ch. I de l’A du CN du 26 sept. 2014 (Faire du décès d’un parent
+proche un motif d’empêchement), en vigueur depuis le 24 nov. 2014 (RO 2014 3621;
+FF 2014 6945).
+Abrogé par le ch. I de l’A du CN du 3 oct. 2008 (Droit parlementaire. Mod. diverses),
+avec effet au 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
 
 21
 
@@ -1569,7 +1579,7 @@ c.
 
 lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert
 l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de
-la Constitution43.
+la Constitution45.
 
 Art. 60
 
@@ -1600,7 +1610,7 @@ Accès à la salle du conseil et aux salles adjacentes
 
 chambres et salles des pas perdus) est réservé:
 
-43
+45
 
 22
 
@@ -1677,16 +1687,16 @@ Art. 63
 
 Abrogation du droit en vigueur
 
-Le règlement du Conseil national du 22 juin 199044 est abrogé.
+Le règlement du Conseil national du 22 juin 199046 est abrogé.
 Art. 64
 
 Dispositions transitoires relatives à la vérification des pouvoirs
 
 1 Jusqu’à l’entrée en vigueur de l’art. 189, al. 1, let. f, de la Constitution dans sa ver-
 
-sion du 12 mars 200045, le conseil, sur proposition du bureau provisoire, se prononce
-44
-45
+sion du 12 mars 200047, le conseil, sur proposition du bureau provisoire, se prononce
+46
+47
 
 [RO 1990 954, 1991 2158, 1992 505, 1994 362 2150, 1995 530 4358, 1998 782,
 1999 161 2612]
@@ -1722,7 +1732,7 @@ Entrée en vigueur
 Le présent règlement entre en vigueur le 1er décembre 2003 en même temps que la
 loi sur le Parlement.
 
-Dispositions transitoires de la modification du 3 octobre 200846
+Dispositions transitoires de la modification du 3 octobre 200848
 1. Disposition transitoire concernant l’art. 15
 Tout groupe ayant droit à des sièges supplémentaires au sein des commissions en
 vertu de l’art. 15, al. 1, let. a, se les voit attribuer à l’entrée en vigueur de la présente
@@ -1731,7 +1741,7 @@ modification pour la durée restante du mandat.
 Les art. 28a et 28b s’appliquent aux initiatives parlementaires, motions et postulats
 qui n’ont pas encore été déposés au moment de l’entrée en vigueur de la modification du 3 octobre 2008.
 
-46
+48
 
 24
 
