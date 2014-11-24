@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Codice di diritto processuale penale svizzero del 5 ottobre 2007 (Codice di procedura penale, CPP)"
 short: "CPP"
 lang: "it"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20140701-it-pdf-a.pdf"
+version: "2014-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20141125/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20141125-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Codice di diritto processuale penale svizzero
 312.0
 
 (Codice di procedura penale, CPP)
-del 5 ottobre 2007 (Stato 1° luglio 2014)
+del 5 ottobre 2007 (Stato 25 novembre 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 123 capoverso 1 della Costituzione federale1;
@@ -848,7 +848,7 @@ Codice di procedura penale
 4 Per assistenza giudiziaria s’intende qualsiasi provvedimento richiesto da un’auto-
 
 rità, nell’ambito delle sue competenze, in un procedimento penale pendente.
-Art. 44
+Art. 4412
 
 Obbligo di prestare assistenza giudiziaria
 
@@ -869,7 +869,7 @@ Art. 46
 
 Rapporti diretti tra autorità
 
-1 Le autorità comunicano direttamente tra loro12.
+1 Le autorità comunicano direttamente tra loro13.
 2 Le domande d’assistenza giudiziaria possono essere formulate nella lingua dell’au-
 
 torità richiedente o in quella dell’autorità richiesta.
@@ -899,11 +899,11 @@ Conflitti
 1 I conflitti in materia di assistenza giudiziaria tra autorità dello stesso Cantone sono
 
 decisi definitivamente dalla giurisdizione cantonale di reclamo.
-2 I conflitti tra autorità federali e cantonali o tra autorità di diversi Cantoni sono
-
-decisi dal Tribunale penale federale.
 12
+13
 
+La correzione della CdR del 10 nov. 2014, pubblicata il 25 nov. 2014, concerne soltanto il
+testo francese (RU 2014 4071).
 L’autorità giudiziaria svizzera territorialmente competente per le commissioni rogatorie
 può essere trovata in internet al seguente indirizzo: www.elorge.admin.ch
 
@@ -912,6 +912,10 @@ può essere trovata in internet al seguente indirizzo: www.elorge.admin.ch
 312.0
 
 Procedura penale
+
+2 I conflitti tra autorità federali e cantonali o tra autorità di diversi Cantoni sono
+
+decisi dal Tribunale penale federale.
 
 Sezione 2:
 Atti procedurali eseguiti su domanda della Confederazione
@@ -964,9 +968,6 @@ Principi
 1 I pubblici ministeri, le autorità penali delle contravvenzioni e le autorità giudicanti
 
 dei Cantoni e della Confederazione hanno diritto di disporre ed eseguire direttamente in un altro Cantone tutti gli atti procedurali ai sensi del presente Codice.
-2 Il pubblico ministero del Cantone in cui dev’essere eseguito l’atto procedurale ne è
-
-previamente avvisato. Nei casi urgenti può essere avvisato a posteriori. Per la richiesta di informazioni e documenti non è necessario alcun avviso.
 
 14
 
@@ -974,6 +975,9 @@ Codice di procedura penale
 
 312.0
 
+2 Il pubblico ministero del Cantone in cui dev’essere eseguito l’atto procedurale ne è
+
+previamente avvisato. Nei casi urgenti può essere avvisato a posteriori. Per la richiesta di informazioni e documenti non è necessario alcun avviso.
 3 Le spese degli atti procedurali e i relativi obblighi di indennizzo sono rispettiva-
 
 mente a carico del Cantone che ha eseguito gli atti o della Confederazione; il Cantone o la Confederazione può addossarli alle parti conformemente agli articoli 426
@@ -1022,15 +1026,15 @@ a.
 
 ha un interesse personale nella causa;
 
-b.
-
-ha partecipato alla medesima causa in altra veste, segnatamente come membro di un’autorità, patrocinatore di una parte, perito o testimone;
-
 15
 
 312.0
 
 Procedura penale
+
+b.
+
+ha partecipato alla medesima causa in altra veste, segnatamente come membro di un’autorità, patrocinatore di una parte, perito o testimone;
 
 c.
 
@@ -1098,18 +1102,18 @@ d’appello.
 
 2 La decisione è resa per scritto e motivata.
 3 Fino alla decisione il ricusando continua a esercitare la sua funzione.
-4 Se la domanda è accolta, le spese procedurali sono addossate rispettivamente alla
-
-Confederazione o al Cantone. Se la domanda è respinta o è manifestamente tardiva o
-temeraria, le spese sono addossate al richiedente.
 
 16
 
 Codice di procedura penale
 
-Art. 60
-
 312.0
+
+4 Se la domanda è accolta, le spese procedurali sono addossate rispettivamente alla
+
+Confederazione o al Cantone. Se la domanda è respinta o è manifestamente tardiva o
+temeraria, le spese sono addossate al richiedente.
+Art. 60
 
 Conseguenze della violazione delle norme sulla ricusazione
 
@@ -1170,17 +1174,19 @@ l’ordine durante le udienze.
 
 od offendono le convenienze. In caso di recidiva, può toglier loro la parola, espellerle dalla sala d’udienza e, se necessario, farle custodire dalla polizia sino alla fine
 dell’udienza. Può altresì far sgomberare la sala d’udienza.
+
+17
+
+312.0
+
+Procedura penale
+
 3 Chi dirige il procedimento può chiedere l’aiuto della polizia competente nel luogo
 
 dell’atto procedurale.
 4 Se una parte è allontanata, l’atto procedurale prosegue comunque.
 
-17
-
-312.0
 Art. 64
-
-Procedura penale
 
 Sanzioni disciplinari
 
@@ -1232,17 +1238,16 @@ dirige il procedimento fa capo a un traduttore o interprete. Nei casi semplici o
 urgenti può rinunciare al traduttore o all’interprete se egli stesso e l’estensore del
 verbale padroneggiano sufficientemente la lingua del diretto interessato e questi vi
 acconsente.
-2 Anche se assistito da un difensore, l’imputato è informato in una lingua a lui com-
-
-prensibile, oralmente o per scritto, almeno del contenuto essenziale degli atti procedurali più importanti. Non può essere pretesa una traduzione integrale di tutti gli atti
-procedurali e degli atti di causa.
-
 18
 
 Codice di procedura penale
 
 312.0
 
+2 Anche se assistito da un difensore, l’imputato è informato in una lingua a lui com-
+
+prensibile, oralmente o per scritto, almeno del contenuto essenziale degli atti procedurali più importanti. Non può essere pretesa una traduzione integrale di tutti gli atti
+procedurali e degli atti di causa.
 3 Gli atti che non sono memorie o istanze delle parti sono all’occorrenza tradotti per
 
 scritto o tradotti oralmente per il verbale.
@@ -1307,10 +1312,6 @@ in caso di forte affluenza.
 2 Qualora si proceda a porte chiuse, l’imputato, la vittima e l’accusatore privato pos-
 
 sono farsi accompagnare al massimo da tre persone di fiducia.
-3 Il giudice può consentire a cronisti giudiziari e ad altre persone che hanno un inte-
-
-resse legittimo di assistere, a determinate condizioni, ad udienze non pubbliche ai
-sensi del capoverso 1.
 
 19
 
@@ -1318,6 +1319,8 @@ sensi del capoverso 1.
 
 Procedura penale
 
+3 Il giudice può consentire a cronisti giudiziari e ad altre persone che hanno un interesse legittimo di assistere, a determinate condizioni, ad udienze non pubbliche ai
+sensi del capoverso 1.
 4 Qualora si sia proceduto a porte chiuse, il giudice comunica la sentenza in udienza
 
 pubblica o, se necessario, informa il pubblico in altro modo adeguato sull’esito del
@@ -1351,7 +1354,7 @@ penale serbano il segreto sui fatti di cui vengono a conoscenza nell’esercizio
 loro attività ufficiale.
 2 Se lo scopo del procedimento o un interesse privato lo richiede, chi dirige il proce-
 
-dimento può, richiamato l’articolo 292 CP13, obbligare l’accusatore privato, altri
+dimento può, richiamato l’articolo 292 CP14, obbligare l’accusatore privato, altri
 partecipanti al procedimento e i loro patrocinatori a serbare il segreto sul procedimento medesimo e sulle persone coinvolte. Tale obbligo va limitato nel tempo.
 Art. 74
 
@@ -1379,11 +1382,7 @@ data la particolare importanza del caso.
 2 La polizia, senza far nomi, può inoltre informare il pubblico di propria iniziativa su
 
 incidenti e reati.
-3 Il pubblico è informato rispettando il principio della presunzione di innocenza e i
-
-diritti della personalità degli interessati.
-
-13
+14
 
 20
 
@@ -1393,6 +1392,8 @@ Codice di procedura penale
 
 312.0
 
+3 Il pubblico è informato rispettando il principio della presunzione di innocenza e i
+diritti della personalità degli interessati.
 4 Qualora sia coinvolta una vittima, le autorità e i privati possono, al di fuori di una
 
 procedura giudiziaria pubblica, divulgarne l’identità o informazioni che ne consentano l’identificazione soltanto se:
@@ -1414,12 +1415,12 @@ Comunicazioni ad altre autorità
 competenti autorità d’esecuzione riguardo ai nuovi procedimenti penali e alle decisioni pronunciate.
 2 Se necessario per proteggere l’imputato, il danneggiato o i loro congiunti, le auto-
 
-rità penali informano i servizi sociali e le autorità tutorie14 riguardo ai procedimenti
+rità penali informano i servizi sociali e le autorità tutorie15 riguardo ai procedimenti
 penali avviati e alle decisioni pronunciate.
 3 Se nell’ambito di un procedimento inerente a un reato in cui sono coinvolti mino-
 
 renni accertano che sono necessari ulteriori provvedimenti, le autorità penali ne
-informano senza indugio le autorità tutorie15.
+informano senza indugio le autorità tutorie16.
 4 La Confederazione e i Cantoni possono obbligare o autorizzare le autorità penali a
 
 fornire ulteriori informazioni ad autorità.
@@ -1442,9 +1443,9 @@ degli atti procedurali.
 
 rali avvenga non soltanto per scritto, bensì anche, in tutto o in parte, mediante supporti sonori o visivi. Ne informa previamente i presenti.
 
-14
-
 15
+
+16
 
 Dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle
 persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013: autorità di protezione dei
@@ -1519,13 +1520,13 @@ la sua deposizione.
 gato. Presa conoscenza del verbale, questi lo firma e ne vista ogni pagina. Se rifiuta
 di leggere integralmente il verbale o di firmarlo, il rifiuto e i motivi invocati sono
 annotati nel verbale medesimo.
-5bis Se nella procedura dibattimentale l’interrogatorio è registrato mediante dispositivi tecnici, il giudice può rinunciare a leggere o a dare da leggere il verbale all’interrogato e a farglielo firmare. Le registrazioni sono acquisite agli atti.16
+5bis Se nella procedura dibattimentale l’interrogatorio è registrato mediante dispositivi tecnici, il giudice può rinunciare a leggere o a dare da leggere il verbale all’interrogato e a farglielo firmare. Le registrazioni sono acquisite agli atti.17
 6 Se l’interrogatorio si svolge per videoconferenza, la dichiarazione orale dell’in-
 
 terrogato di aver preso conoscenza del verbale sostituisce la firma e il visto. Tale
 dichiarazione è annotata nel verbale medesimo.
 
-16
+17
 
 22
 
@@ -1539,7 +1540,7 @@ Codice di procedura penale
 7 I verbali manoscritti non ben leggibili e le deposizioni registrate stenograficamente
 
 sono trascritti senza indugio in bella copia. Gli appunti sono conservati sino alla
-chiusura del procedimento.17
+chiusura del procedimento.18
 Art. 79
 
 Rettifica
@@ -1593,7 +1594,7 @@ se impugnabili, l’indicazione dei rimedi giuridici.
 
 2 L’introduzione contiene:
 
-17
+18
 
 a.
 
@@ -1670,7 +1671,7 @@ motiva oralmente la sentenza; e
 b.
 
 non pronuncia una pena detentiva superiore a due anni, un internamento
-secondo l’articolo 64 CP18, un trattamento secondo l’articolo 59 capoverso 3
+secondo l’articolo 64 CP19, un trattamento secondo l’articolo 59 capoverso 3
 CP oppure una privazione di libertà di oltre due anni conseguente alla revoca
 simultanea della sospensione condizionale di sanzioni.
 
@@ -1694,7 +1695,7 @@ comportamento punibile che ha arrecato pregiudizio all’accusatore privato e le
 risdizione inferiore per quanto concerne l’apprezzamento di fatto e di diritto dei fatti
 contestati all’imputato.
 
-18
+19
 
 24
 
@@ -1854,7 +1855,7 @@ evento decorrono dal giorno successivo.
 
 festivo dal diritto federale o cantonale, il termine scade il primo giorno feriale
 seguente. È determinante il diritto del Cantone in cui ha domicilio o sede la parte o il
-suo patrocinatore.19
+suo patrocinatore.20
 Art. 91
 
 Osservanza dei termini
@@ -1885,7 +1886,7 @@ Le autorità possono, d’ufficio o su domanda, prorogare o differire i termini 
 udienze da esse fissati. La domanda dev’essere tempestiva e suffragata da pertinenti
 motivi.
 
-19
+20
 
 Nuovo testo giusta il n. II 7 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
 autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
@@ -1944,18 +1945,18 @@ Comunicazione e utilizzazione in procedimenti pendenti
 comunicare i dati personali relativi a un procedimento pendente affinché siano utilizzati in un altro procedimento pendente.
 2 Sono fatti salvi:
 
-20
+21
 
 28
 
 a.
 
-gli articoli 11, 13, 14 e 20 della legge federale del 21 marzo 199720 sulle
+gli articoli 11, 13, 14 e 20 della legge federale del 21 marzo 199721 sulle
 misure per la salvaguardia della sicurezza interna;
 
 b.
 
-le disposizioni della legge federale del 13 giugno 200821 sui sistemi d’informazione di polizia della Confederazione;
+le disposizioni della legge federale del 13 giugno 200822 sui sistemi d’informazione di polizia della Confederazione;
 
 RS 120
 
@@ -1965,8 +1966,8 @@ Codice di procedura penale
 
 c.
 
-le disposizioni della legge federale del 7 ottobre 199422 sugli Uffici centrali
-di polizia giudiziaria della Confederazione.23
+le disposizioni della legge federale del 7 ottobre 199423 sugli Uffici centrali
+di polizia giudiziaria della Confederazione.24
 
 Art. 97
 
@@ -1996,11 +1997,11 @@ materia di protezione dei dati.
 2 La durata di conservazione dei dati personali dopo la chiusura del procedimento si
 
 determina secondo l’articolo 103.
-3 Sono fatte salve le disposizioni della legge federale del 7 ottobre 199424 sugli
+3 Sono fatte salve le disposizioni della legge federale del 7 ottobre 199425 sugli
 
 Uffici centrali di polizia giudiziaria della Confederazione e della legge federale del
-13 giugno 200825 sui sistemi d’informazione di polizia della Confederazione, nonché quelle del presente Codice relative ai documenti segnaletici e ai profili di
-DNA.26
+13 giugno 200826 sui sistemi d’informazione di polizia della Confederazione, nonché quelle del presente Codice relative ai documenti segnaletici e ai profili di
+DNA.27
 
 Sezione 9: Gestione, esame e conservazione degli atti
 Art. 100
@@ -2010,13 +2011,13 @@ Gestione degli atti
 1 Per ogni causa penale è costituito un fascicolo. Il fascicolo contiene:
 
 a.
-21
 22
 23
-
 24
+
 25
 26
+27
 
 i verbali procedurali e quelli d’interrogatorio;
 RS 361
@@ -2453,13 +2454,13 @@ Aventi causa
 
 1 Se il danneggiato muore senza aver rinunciato ai suoi diritti processuali quale
 
-accusatore privato, i suoi congiunti ai sensi dell’articolo 110 capoverso 1 CP27
+accusatore privato, i suoi congiunti ai sensi dell’articolo 110 capoverso 1 CP28
 subentrano nei suoi diritti nell’ordine della successibilità.
 2 Chi subentra per legge nei diritti del danneggiato è legittimato ad agire soltanto
 civilmente e dispone unicamente dei diritti processuali che concernono direttamente
 l’attuazione dell’azione civile.
 
-27
+28
 
 RS 311.0
 
@@ -2617,7 +2618,7 @@ Procedura penale
 dei diritti civili, di buona reputazione e degna di fiducia; sono fatte salve le restrizioni stabilite dal diritto sull’avvocatura.
 5 La difesa dell’imputato è riservata agli avvocati autorizzati a rappresentare le parti
 
-in giudizio secondo la legge del 23 giugno 200028 sugli avvocati; sono fatte salve le
+in giudizio secondo la legge del 23 giugno 200029 sugli avvocati; sono fatte salve le
 disposizioni derogatorie cantonali concernenti la difesa nella procedura penale in
 materia di contravvenzioni.
 
@@ -2675,7 +2676,7 @@ Garanzia della difesa obbligatoria
 
 gnato senza indugio un difensore.
 
-28
+29
 
 38
 
@@ -3341,7 +3342,7 @@ Obbligo del testimone di serbare il segreto
 
 1 L’autorità interrogante può obbligare il testimone, sotto la comminatoria dell’arti-
 
-colo 292 CP29, a serbare il segreto sull’interrogatorio previsto o già avvenuto, come
+colo 292 CP30, a serbare il segreto sull’interrogatorio previsto o già avvenuto, come
 pure sul suo oggetto.
 2 L’obbligo va limitato nel tempo.
 3 L’obbligo può essere intimato unitamente alla citazione del testimone.
@@ -3368,7 +3369,7 @@ Per legami personali
 
 1 Hanno facoltà di non deporre:
 
-29
+30
 
 48
 
@@ -3405,16 +3406,16 @@ g.
 
 312.0
 
-il tutore, curatore o assistente30 dell’imputato.
+il tutore, curatore o assistente31 dell’imputato.
 
 2 La facoltà di non deporre secondo il capoverso 1 lettere a ed f sussiste anche se il
 
-matrimonio è sciolto oppure qualora in una famiglia affiliante31 il rapporto di affiliazione non sussista più.
+matrimonio è sciolto oppure qualora in una famiglia affiliante32 il rapporto di affiliazione non sussista più.
 3 L’unione domestica registrata è equiparata al matrimonio.
 4 La facoltà di non deporre non sussiste se:
 
-a.32 il procedimento penale concerne un reato di cui agli articoli 111–113, 122,
-124, 140, 184, 185, 187, 189, 190 o 191 CP33; e
+a.33 il procedimento penale concerne un reato di cui agli articoli 111–113, 122,
+124, 140, 184, 185, 187, 189, 190 o 191 CP34; e
 b.
 
 il reato è stato commesso a danno di una persona con cui il testimone ha un
@@ -3452,16 +3453,16 @@ Art. 170
 
 Per segreto d’ufficio
 
-1 I funzionari ai sensi dell’articolo 110 capoverso 3 CP34 come pure i membri di
+1 I funzionari ai sensi dell’articolo 110 capoverso 3 CP35 come pure i membri di
 
 autorità hanno facoltà di non deporre in merito a segreti loro confidati in virtù della
 loro veste ufficiale o di cui sono venuti a conoscenza nell’esercizio delle loro funzioni.
 
-30
 31
 32
 33
 34
+35
 
 Dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle
 persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013: il tutore o il curatore
@@ -3493,7 +3494,7 @@ Per segreto professionale
 dentisti, i chiropratici, i farmacisti, le levatrici, gli psicologi, come pure gli ausiliari
 di questi professionisti hanno facoltà di non deporre in merito a segreti loro confidati
 in virtù della loro professione o di cui sono venuti a conoscenza nell’esercizio della
-medesima.35
+medesima.36
 2 Essi sono tenuti a deporre se:
 
 a.
@@ -3502,7 +3503,7 @@ sottostanno a un obbligo di denuncia; o
 
 b.
 
-ai sensi dell’articolo 321 numero 2 CP36, sono stati liberati dal segreto dal
+ai sensi dell’articolo 321 numero 2 CP37, sono stati liberati dal segreto dal
 titolare del segreto o, per scritto, dall’autorità competente.
 
 3 Anche se il depositario del segreto ne è stato liberato, l’autorità penale tiene conto
@@ -3510,7 +3511,7 @@ titolare del segreto o, per scritto, dall’autorità competente.
 del segreto professionale qualora il depositario renda verosimile che l’interesse del
 titolare del segreto al mantenimento del segreto prevale su quello all’accertamento
 della verità.
-4 Rimane salva la legge del 23 giugno 200037 sugli avvocati.
+4 Rimane salva la legge del 23 giugno 200038 sugli avvocati.
 
 Art. 172
 
@@ -3522,11 +3523,11 @@ parte redazionale di un periodico, nonché i loro ausiliari, hanno facoltà di n
 merito all’identità dell’autore o al contenuto e alle fonti delle loro informazioni.
 2 Esse sono tenute a deporre se:
 
-35
 36
 37
 38
 39
+40
 
 50
 
@@ -3538,9 +3539,9 @@ o l’integrità fisica di una persona;
 b.
 
 senza testimonianza non è possibile far luce su uno dei seguenti reati o catturarne il colpevole:
-1. omicidi ai sensi degli articoli 111–113 CP38,
+1. omicidi ai sensi degli articoli 111–113 CP39,
 2. crimini per i quali è comminata una pena detentiva di almeno tre anni,
-3.39 reati secondo gli articoli 187, 189, 190, 191, 197 capoverso 4, 260ter,
+3.40 reati secondo gli articoli 187, 189, 190, 191, 197 capoverso 4, 260ter,
 260quinquies, 305bis, 305ter e 322ter–322septies CP,
 
 Nuovo testo giusta l’art. 48 n. 2 della LF del 18 mar. 2011 sulle professioni psicologiche,
@@ -3555,8 +3556,8 @@ Codice di procedura penale
 
 312.0
 
-4.40 reati ai sensi dell’articolo 19 capoverso 2 della legge del 3 ottobre
-195141 sugli stupefacenti.
+4.41 reati ai sensi dell’articolo 19 capoverso 2 della legge del 3 ottobre
+195142 sugli stupefacenti.
 Art. 173
 
 Per altri obblighi di segreto
@@ -3567,19 +3568,19 @@ tenuto a deporre soltanto se l’interesse all’accertamento della verità prev
 quello al mantenimento del segreto:
 a.
 
-articolo 321bis CP42;
+articolo 321bis CP43;
 
 b.
 
-articolo 139 capoverso 3 del Codice civile43;
+articolo 139 capoverso 3 del Codice civile44;
 
 c.
 
-articolo 2 della legge federale del 9 ottobre 198144 sui consultori di gravidanza;
+articolo 2 della legge federale del 9 ottobre 198145 sui consultori di gravidanza;
 
-d.45 articolo 11 della legge federale del 23 marzo 200746 concernente l’aiuto alle
+d.46 articolo 11 della legge federale del 23 marzo 200747 concernente l’aiuto alle
 vittime di reati;
-e.47 articolo 3c capoverso 4 della legge del 3 ottobre 195148 sugli stupefacenti.
+e.48 articolo 3c capoverso 4 della legge del 3 ottobre 195149 sugli stupefacenti.
 2 I depositari di altri segreti protetti dalla legge sono tenuti a deporre. Chi dirige il
 
 procedimento può liberarli dall’obbligo di deporre se essi possono rendere verosimile che l’interesse al mantenimento del segreto prevale su quello all’accertamento
@@ -3612,7 +3613,6 @@ Esercizio della facoltà di non deporre
 
 rinuncia alla stessa.
 
-40
 41
 42
 43
@@ -3621,6 +3621,7 @@ rinuncia alla stessa.
 46
 47
 48
+49
 
 Correzione del 19 set. 2011 (RU 2011 4487).
 RS 812.121
@@ -3652,7 +3653,7 @@ Rifiuto non lecito di deporre
 essere obbligato ad assumere i costi e gli indennizzi causati dal rifiuto.
 2 Se persiste nel rifiuto, egli è esortato ancora una volta a deporre sotto la commina-
 
-toria di cui all’articolo 292 CP49. In caso di nuovo rifiuto, si procede penalmente nei
+toria di cui all’articolo 292 CP50. In caso di nuovo rifiuto, si procede penalmente nei
 suoi confronti.
 
 Sezione 3: Interrogatorio dei testimoni
@@ -3660,7 +3661,7 @@ Art. 177
 1 All’inizio di ogni interrogatorio, l’autorità interrogante avvisa il testimone circa
 
 l’obbligo di testimoniare e l’obbligo di dire la verità come pure sulla punibilità della
-falsa testimonianza secondo l’articolo 307 CP50. Se l’avviso è omesso, l’interrogatorio non è valido.
+falsa testimonianza secondo l’articolo 307 CP51. Se l’avviso è omesso, l’interrogatorio non è valido.
 2 All’inizio del primo interrogatorio, l’autorità interroga il testimone sulle sue rela-
 
 zioni con le parti e su altre circostanze che potrebbero essere rilevanti per accertare
@@ -3678,8 +3679,8 @@ Definizione
 
 È interrogato in qualità di persona informata sui fatti:
 
-49
 50
+51
 
 52
 
@@ -3810,7 +3811,7 @@ l’avvertimento che il perito e i suoi eventuali ausiliari sottostanno all’ob
 
 f.
 
-l’avvertimento circa le conseguenze penali di una falsa perizia secondo l’articolo 307 CP51.
+l’avvertimento circa le conseguenze penali di una falsa perizia secondo l’articolo 307 CP52.
 
 3 Chi dirige il procedimento offre previamente alle parti l’opportunità di esprimersi
 
@@ -3842,7 +3843,7 @@ a porre domande alle persone da interrogare.
 3 Se ritiene di aver bisogno di complementi agli atti, il perito ne fa domanda a chi
 
 dirige il procedimento.
-51
+52
 
 54
 
@@ -4595,7 +4596,7 @@ dopo aver già commesso in precedenza reati analoghi.
 
 Codice di procedura penale
 
-Art. 22252
+Art. 22253
 
 312.0
 
@@ -4650,7 +4651,7 @@ clusioni per scritto oppure rinviare a precedenti memorie o istanze.
 4 Il giudice dei provvedimenti coercitivi assume le prove immediatamente disponi-
 
 bili e atte a corroborare o infirmare gli indizi di reato o i motivi di carcerazione.
-52
+53
 
 Nuovo testo giusta il n. II 7 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
 autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
@@ -5030,7 +5031,7 @@ Codice di procedura penale
 3 In merito alla devoluzione della cauzione decide l’autorità dinanzi alla quale la
 
 causa è pendente o che se ne è occupata per ultima.
-4 La cauzione devoluta è utilizzata in applicazione analogica dell’articolo 73 CP53 a
+4 La cauzione devoluta è utilizzata in applicazione analogica dell’articolo 73 CP54 a
 
 copertura delle pretese dei danneggiati e, se vi è un’eccedenza, a copertura delle
 pene pecuniarie, delle multe e delle spese procedurali. Un’eventuale ulteriore eccedenza è devoluta alla Confederazione o al Cantone.
@@ -5086,7 +5087,7 @@ reato in questione, ma che forniscono indizi su un altro reato, devono essere pr
 2 Tali oggetti sono trasmessi a chi dirige il procedimento unitamente a un rapporto;
 chi dirige il procedimento decide in merito alla procedura ulteriore.
 
-53
+54
 
 RS 311.0
 
@@ -5237,7 +5238,7 @@ Procedura penale
 
 corporali e a interventi nella loro integrità fisica soltanto se indispensabile per far
 luce su uno dei reati di cui agli articoli 111–113, 122, 124, 140, 184, 185, 187, 189,
-190 o 191 CP54.55
+190 o 191 CP55.56
 Art. 252
 
 Esecuzione
@@ -5281,8 +5282,8 @@ Condizioni in generale
 allestire un profilo del DNA da:
 a.
 
-54
 55
+56
 
 74
 
@@ -5356,7 +5357,7 @@ Art. 259
 
 Applicabilità della legge sui profili del DNA
 
-Per altro è applicabile la legge del 20 giugno 200356 sui profili del DNA.
+Per altro è applicabile la legge del 20 giugno 200357 sui profili del DNA.
 
 Capitolo 6: Rilevamenti segnaletici, campioni grafologici e vocali
 Art. 260
@@ -5366,7 +5367,7 @@ Rilevamenti segnaletici
 1 Il rilevamento segnaletico consiste nell’accertare le caratteristiche fisiche di una
 
 persona, nonché nel prendere impronte di parti del suo corpo.
-56
+57
 
 RS 363
 
@@ -5482,11 +5483,11 @@ carte e registrazioni personali e corrispondenza dell’imputato, se l’interes
 alla protezione della sua personalità prevale su quello del perseguimento
 penale;
 
-c.57 oggetti e documenti inerenti ai contatti tra l’imputato e persone aventi
+c.58 oggetti e documenti inerenti ai contatti tra l’imputato e persone aventi
 facoltà di non deporre conformemente agli articoli 170–173, sempre che tali
 persone non siano a loro volta imputate nello stesso contesto fattuale;
-d.58 oggetti e documenti inerenti ai contatti tra un’altra persona e il proprio avvocato autorizzato a esercitare la rappresentanza in giudizio in Svizzera
-secondo la legge del 23 giugno 200059 sugli avvocati, sempre che l’avvocato
+d.59 oggetti e documenti inerenti ai contatti tra un’altra persona e il proprio avvocato autorizzato a esercitare la rappresentanza in giudizio in Svizzera
+secondo la legge del 23 giugno 200060 sugli avvocati, sempre che l’avvocato
 non sia a sua volta imputato nello stesso contesto fattuale.
 2 Le limitazioni di cui al capoverso 1 non sono applicabili a oggetti e valori patrimoniali che devono essere sequestrati in vista della loro restituzione al danneggiato o in
 vista della loro confisca.
@@ -5496,11 +5497,11 @@ inammissibile in virtù della facoltà di non rispondere o di non deporre o per 
 motivi, le autorità penali procedono conformemente alle norme sull’apposizione di
 sigilli.
 
-57
-
 58
 
 59
+
+60
 
 Nuovo testo giusta il n. I 6 della LF del 28 set. 2012 che adegua disposizioni di diritto
 procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013
@@ -5544,7 +5545,7 @@ protezione prevale su quello del perseguimento penale.
 3 L’autorità penale può ingiungere all’obbligato di procedere alla consegna e impar-
 
 tirgli un termine a tal fine, avvertendolo che in caso di inadempienza sarà punibile in
-base all’articolo 292 CP60 o con la multa disciplinare.
+base all’articolo 292 CP61 o con la multa disciplinare.
 4 Provvedimenti
 
 coercitivi sono ammissibili soltanto se l’obbligo di consegna è
@@ -5569,7 +5570,7 @@ mento al creditore non estingue il debito.
 
 tenzione, come pure le cartevalori o altri valori quotati in borsa o con un valore di
 mercato possono essere immediatamente realizzati conformemente alle disposizioni
-della legge federale dell’11 aprile 188961 sulla esecuzione e sul fallimento. I proventi di tale realizzazione sono quindi sequestrati.
+della legge federale dell’11 aprile 188962 sulla esecuzione e sul fallimento. I proventi di tale realizzazione sono quindi sequestrati.
 6 Il Consiglio federale disciplina le modalità di collocamento dei valori patrimoniali
 
 sequestrati.
@@ -5580,8 +5581,8 @@ Decisione in merito agli oggetti e ai valori patrimoniali sequestrati
 1 Se il motivo del sequestro viene meno, il pubblico ministero o il giudice dispone il
 
 dissequestro e restituisce gli oggetti o i valori patrimoniali agli aventi diritto.
-60
 61
+62
 
 78
 
@@ -5633,7 +5634,7 @@ le pene pecuniarie e le multe.
 patrimoniale dell’imputato e della sua famiglia.
 3 Sono esclusi dal sequestro i valori patrimoniali non pignorabili ai sensi degli
 
-articoli 92–94 della legge federale dell’11 aprile 188962 sulla esecuzione e sul fallimento.
+articoli 92–94 della legge federale dell’11 aprile 188963 sulla esecuzione e sul fallimento.
 
 Capitolo 8: Misure di sorveglianza segrete
 Sezione 1:
@@ -5647,7 +5648,7 @@ Condizioni
 
 del traffico delle telecomunicazioni se:
 
-62
+63
 
 a.
 
@@ -5673,33 +5674,32 @@ altrimenti le indagini risulterebbero vane o eccessivamente difficili.
 2 La sorveglianza può essere disposta per perseguire i reati di cui alle disposizioni
 
 seguenti:
-a.63 CP64: articoli 111–113, 115, 118 capoverso 2, 122, 124, 127, 129, 135, 138–
+a.64 CP65: articoli 111–113, 115, 118 capoverso 2, 122, 124, 127, 129, 135, 138–
 140, 143, 144 capoverso 3, 144bis numero 1 secondo comma e numero 2
 secondo comma, 146–148, 156, 157 numero 2, 158 numero 1 terzo comma e
 numero 2, 160, 163 numero 1, 180, 181, 182–185, 187, 188 numero 1, 189–
 191, 192 capoverso 1, 195–197, 221 capoversi 1 e 2, 223 numero 1, 224
 capoverso 1, 226, 227 numero 1 primo comma, 228 numero 1 primo comma,
-230bis, 231 numero 165, 232 numero 1, 233 numero 1, 234 capoverso 1, 237
+230bis, 231 numero 166, 232 numero 1, 233 numero 1, 234 capoverso 1, 237
 numero 1, 238 capoverso 1, 240 capoverso 1, 242, 244, 251 numero 1, 258,
 259 capoverso 1, 260bis–260quinquies, 261bis, 264–267, 271, 272 numero 2,
 273, 274 numero 1 secondo comma, 285, 301, 303 numero 1, 305, 305bis
 numero 2, 310, 312, 314, 317 numero 1, 319, 322ter, 322quater e 322septies;
-b.66 legge federale del 16 dicembre 200567 sugli stranieri: articoli 116 capoverso 3 e 118 capoverso 3;
+b.67 legge federale del 16 dicembre 200568 sugli stranieri: articoli 116 capoverso 3 e 118 capoverso 3;
 c.
 
-legge federale del 22 giugno 200168 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni
+legge federale del 22 giugno 200169 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni
 internazionali: articolo 24;
 
-d.69 legge federale del 13 dicembre 199670 sul materiale bellico: articoli 33 capoverso 2 e 34–35b;
+d.70 legge federale del 13 dicembre 199671 sul materiale bellico: articoli 33 capoverso 2 e 34–35b;
 e.
 
-legge federale del 21 marzo 200371 sull’energia nucleare: articoli 88 capoversi 1 e 2, 89 capoversi 1 e 2 e 90 capoverso 1;
+legge federale del 21 marzo 200372 sull’energia nucleare: articoli 88 capoversi 1 e 2, 89 capoversi 1 e 2 e 90 capoverso 1;
 
-f.72 legge del 3 ottobre 195173 sugli stupefacenti: articoli 19 capoverso 2 e 20
+f.73 legge del 3 ottobre 195174 sugli stupefacenti: articoli 19 capoverso 2 e 20
 capoverso 2;
 g.
 
-63
 64
 65
 66
@@ -5711,10 +5711,11 @@ g.
 72
 73
 74
+75
 
 80
 
-legge del 7 ottobre 198374 sulla protezione dell’ambiente: articolo 60 capoverso 1 lettere g–i, nonché m ed o;
+legge del 7 ottobre 198375 sulla protezione dell’ambiente: articolo 60 capoverso 1 lettere g–i, nonché m ed o;
 
 Nuovo testo giusta il n. 2 dell’all. del DF del 27 set. 2013 (Convenzione di Lanzarote), in
 vigore dal 1° lug. 2014 (RU 2014 1159; FF 2012 6761).
@@ -5739,13 +5740,13 @@ h.
 
 312.0
 
-legge del 13 dicembre 199675 sul controllo dei beni a duplice impiego: articolo 14 capoverso 2;
+legge del 13 dicembre 199676 sul controllo dei beni a duplice impiego: articolo 14 capoverso 2;
 
-i.76 legge del 17 giugno 201177 sulla promozione dello sport: articolo 22 capoverso 2;
-j.78 79 legge del 24 marzo 199580 sulle borse: articoli 40 e 40a.
+i.77 legge del 17 giugno 201178 sulla promozione dello sport: articolo 22 capoverso 2;
+j.79 80 legge del 24 marzo 199581 sulle borse: articoli 40 e 40a.
 3 Se il giudizio di un reato che sottostà alla giurisdizione militare è deferito alla giurisdizione ordinaria, la sorveglianza può inoltre essere disposta per perseguire i reati
 di cui all’articolo 70 capoverso 2 della procedura penale militare del 23 marzo
-197981.
+197982.
 
 Art. 270
 
@@ -5787,13 +5788,13 @@ ragioni particolari lo esigono.
 3 Le informazioni raccolte nell’ambito della sorveglianza di altre persone e in merito
 
 alle quali una persona menzionata negli articoli 170–173 potrebbe rifiutarsi di
-75
 76
 77
 78
 79
 80
 81
+82
 
 RS 946.202
 Introdotto dall’art. 34 n. 2 della L del 17 giu. 2011 sulla promozione dello sport, in vigore
@@ -5837,7 +5838,7 @@ identificazione degli utenti
 
 1 Se sussiste il grave sospetto che sia stato commesso un crimine o un delitto o una
 
-contravvenzione a tenore dell’articolo 179septies CP82 e se le condizioni di cui all’articolo 269 capoverso 1 lettere b e c sono soddisfatte, il pubblico ministero può esigere informazioni:
+contravvenzione a tenore dell’articolo 179septies CP83 e se le condizioni di cui all’articolo 269 capoverso 1 lettere b e c sono soddisfatte, il pubblico ministero può esigere informazioni:
 a.
 
 riguardo a quando e con quali persone o collegamenti la persona sorvegliata
@@ -5872,7 +5873,7 @@ la motivazione e gli atti procedurali rilevanti per l’approvazione.
 2 Il giudice dei provvedimenti coercitivi decide con succinta motivazione entro cin-
 
 que giorni dal momento in cui è stata disposta la sorveglianza od ordinata la raccolta
-82
+83
 
 82
 
@@ -5888,7 +5889,7 @@ oneri come pure esigere un complemento degli atti o ulteriori chiarimenti.
 
 pubblico ministero nonché al servizio di sorveglianza della corrispondenza postale e
 del traffico delle telecomunicazioni di cui all’articolo 2 della legge federale del
-6 ottobre 200083 sulla sorveglianza della corrispondenza postale e del traffico delle
+6 ottobre 200084 sulla sorveglianza della corrispondenza postale e del traffico delle
 telecomunicazioni.
 4 L’approvazione menziona espressamente se:
 
@@ -5944,7 +5945,7 @@ non approvata
 vata devono essere distrutti immediatamente. Gli invii postali devono essere immediatamente rimessi ai destinatari.
 2 Le informazioni ottenute mediante la sorveglianza non possono essere utilizzate.
 
-83
+84
 
 RS 780.1
 
@@ -5964,16 +5965,16 @@ l’ordine di sorveglianza, le informazioni ottenute possono essere utilizzate c
 l’imputato nella misura in cui una sorveglianza avrebbe potuto essere disposta anche
 per il perseguimento di tali reati.
 1bis Se nell’ambito della sorveglianza di cui all’articolo 3 della legge federale del
-6 ottobre 200084 sulla sorveglianza della corrispondenza postale e del traffico delle
+6 ottobre 200085 sulla sorveglianza della corrispondenza postale e del traffico delle
 telecomunicazioni vengono scoperti reati, le informazioni possono essere utilizzate
-alle condizioni previste dai capoversi 2 e 3.85
+alle condizioni previste dai capoversi 2 e 3.86
 2 Le informazioni concernenti reati commessi da una persona estranea ai reati men-
 
 zionati nell’ordine di sorveglianza possono essere utilizzate se le condizioni per la
 sorveglianza di tale persona sono soddisfatte.
 3 Nei casi di cui ai capoversi 1, 1bis e 2 il pubblico ministero dispone senza indugio
 
-la sorveglianza e avvia la procedura di approvazione.86
+la sorveglianza e avvia la procedura di approvazione.87
 4 Le registrazioni che non possono essere utilizzate come reperti casuali devono
 
 essere conservate separatamente dagli atti procedurali e devono essere distrutte dopo
@@ -6006,9 +6007,9 @@ interessi pubblici o privati preponderanti.
 vegliato oppure che hanno utilizzato tale collegamento o indirizzo possono interporre reclamo conformemente agli articoli 393–397. Il termine di reclamo decorre
 dalla ricezione della comunicazione.
 
-84
 85
 86
+87
 
 84
 
@@ -6072,7 +6073,7 @@ Condizioni
 
 1 Nei luoghi accessibili al pubblico, il pubblico ministero e, nella procedura investi-
 
-gativa, la polizia possono far osservare in segreto persone e cose ed effettuare registrazioni su supporto visivo o sonoro se:87
+gativa, la polizia possono far osservare in segreto persone e cose ed effettuare registrazioni su supporto visivo o sonoro se:88
 a.
 
 in base a indizi concreti si può ritenere che sia stato commesso un crimine o
@@ -6092,7 +6093,7 @@ Comunicazione
 1 Al più tardi alla chiusura della procedura preliminare il pubblico ministero comu-
 
 nica ai diretti interessati il motivo, il genere e la durata dell’osservazione.
-87
+88
 
 Correzione del 20 feb. 2013 (RU 2013 807).
 
@@ -6154,8 +6155,8 @@ della sorveglianza conformemente all’articolo 279 capoversi 1 e 2.
 conformemente agli articoli 393–397. Il termine di reclamo decorre dalla ricezione
 della comunicazione.
 
-Sezione 5:88 Inchiesta mascherata
-Art. 285a89
+Sezione 5:89 Inchiesta mascherata
+Art. 285a90
 
 Definizione
 
@@ -6163,8 +6164,8 @@ Per inchiesta mascherata s’intende un’operazione nella quale gli agenti di p
 le persone assunte a titolo provvisorio per svolgere compiti di polizia, con un comportamento ingannevole e avvalendosi di una falsa identità attestata da documenti
 (identità fittizia), allacciano contatti con persone per instaurare con esse una rela-
 
-88
 89
+90
 
 86
 
@@ -6200,26 +6201,25 @@ altrimenti le indagini risulterebbero vane o eccessivamente difficili.
 2 L’inchiesta mascherata può essere disposta per perseguire i reati di cui alle dispo-
 
 sizioni seguenti:
-a.90 CP91: articoli 111–113, 122, 124, 129, 135, 138–140, 143 capoverso 1, 144
+a.91 CP92: articoli 111–113, 122, 124, 129, 135, 138–140, 143 capoverso 1, 144
 capoverso 3, 144bis numero 1 secondo comma e numero 2 secondo comma,
 146 capoversi 1 e 2, 147 capoversi 1 e 2, 148, 156, 160, 182–185, 187, 188
 numero 1, 189 capoversi 1 e 3, 190 capoversi 1 e 3, 191, 192 capoverso 1,
 195, 196, 197 capoversi 3–5, 221 capoversi 1 e 2, 223 numero 1, 224 capoverso 1, 227 numero 1 primo comma, 228 numero 1 primo comma, 230bis,
-231 numero 192, 232 numero 1, 233 numero 1, 234 capoverso 1, 237
+231 numero 193, 232 numero 1, 233 numero 1, 234 capoverso 1, 237
 numero 1, 238 capoverso 1, 240 capoverso 1, 242, 244 capoverso 2, 251
 numero 1, 260bis–260quinquies, 264–267, 271, 272 numero 2, 273, 274
 numero 1 secondo comma, 301, 305bis numero 2, 310, 322ter, 322quater e
 322septies;
-b.93 legge federale del 16 dicembre 200594 sugli stranieri: articoli 116 capoverso 3 e 118 capoverso 3;
+b.94 legge federale del 16 dicembre 200595 sugli stranieri: articoli 116 capoverso 3 e 118 capoverso 3;
 c.
 
-legge federale del 22 giugno 200195 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni
+legge federale del 22 giugno 200196 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni
 internazionali: articolo 24;
 
-d.96 legge federale del 13 dicembre 199697 sul materiale bellico: articoli 33 capoverso 2 e 34–35b;
+d.97 legge federale del 13 dicembre 199698 sul materiale bellico: articoli 33 capoverso 2 e 34–35b;
 e.
 
-90
 91
 92
 93
@@ -6228,8 +6228,9 @@ e.
 96
 97
 98
+99
 
-legge federale del 21 marzo 200398 sull’energia nucleare: articoli 88 capoversi 1 e 2, 89 capoversi 1 e 2 e 90 capoverso 1;
+legge federale del 21 marzo 200399 sull’energia nucleare: articoli 88 capoversi 1 e 2, 89 capoversi 1 e 2 e 90 capoverso 1;
 Nuovo testo giusta il n. 2 dell’all. del DF del 27 set. 2013 (Convenzione di Lanzarote), in
 vigore dal 1° lug. 2014 (RU 2014 1159; FF 2012 6761).
 RS 311.0
@@ -6250,17 +6251,17 @@ RS 732.1
 
 Procedura penale
 
-f.99 legge del 3 ottobre 1951100 sugli stupefacenti: articoli 19 capoverso 2 e 20
+f.100 legge del 3 ottobre 1951101 sugli stupefacenti: articoli 19 capoverso 2 e 20
 capoverso 2;
 g.
 
-legge del 13 dicembre 1996101 sul controllo dei beni a duplice impiego: articolo 14 capoverso 2;
+legge del 13 dicembre 1996102 sul controllo dei beni a duplice impiego: articolo 14 capoverso 2;
 
-h.102 legge del 17 giugno 2011103 sulla promozione dello sport: articolo 22 capoverso 2.
+h.103 legge del 17 giugno 2011104 sulla promozione dello sport: articolo 22 capoverso 2.
 3 Se il giudizio di un reato che sottostà alla giurisdizione militare è deferito alla
 
 giurisdizione ordinaria, l’inchiesta mascherata può inoltre essere disposta per perseguire i reati di cui all’articolo 70 capoverso 2 della procedura penale militare del
-23 marzo 1979104.
+23 marzo 1979105.
 Art. 287
 
 Requisiti degli agenti infiltrati
@@ -6286,7 +6287,7 @@ Art. 288
 
 Identità fittizia e garanzia dell’anonimato
 
-1 La polizia assegna un’identità fittizia all’agente infiltrato.105
+1 La polizia assegna un’identità fittizia all’agente infiltrato.106
 2 Il pubblico ministero può garantire all’agente infiltrato che non rivelerà la sua vera
 
 identità nemmeno nell’ambito di un procedimento giudiziario in cui questi compaia
@@ -6302,19 +6303,19 @@ Procedura di approvazione
 
 menti coercitivi.
 
-99
 100
 101
 102
+103
 
 Correzione del 19 set. 2011 (RU 2011 4487).
 RS 812.121
 RS 946.202
 Introdotto dall’art. 34 n. 2 della L del 17 giu. 2011 sulla promozione dello sport, in vigore
 dal 1° ott. 2012 (RU 2012 3953; FF 2009 7113).
-103 RS 415.0
-104 RS 322.1
-105 Nuovo testo giusta il n. I della LF del 14 dic. 2012 sull’inchiesta mascherata e l’indagine
+104 RS 415.0
+105 RS 322.1
+106 Nuovo testo giusta il n. I della LF del 14 dic. 2012 sull’inchiesta mascherata e l’indagine
 in incognito, in vigore dal 1° mag. 2013 (RU 2013 1051; FF 2012 4939 4955).
 
 88
@@ -6430,7 +6431,7 @@ Intervento in occasione del perseguimento di reati
 contro la legge sugli stupefacenti
 
 L’agente infiltrato che agisce nell’ambito di un’inchiesta mascherata approvata non
-è punibile secondo gli articoli 19 e 20–22 della legge del 3 ottobre 1951106 sugli stupefacenti.
+è punibile secondo gli articoli 19 e 20–22 della legge del 3 ottobre 1951107 sugli stupefacenti.
 Art. 295
 
 Importi necessari alla conclusione di una transazione fittizia
@@ -6454,7 +6455,7 @@ Reperti casuali
 
 reato diverso da quelli previsti nell’ordine d’inchiesta possono essere utilizzate se
 per far luce su tale reato si sarebbe potuto disporre un’inchiesta mascherata.
-106
+107
 
 90
 
@@ -6515,7 +6516,7 @@ b.
 interporre reclamo conformemente agli articoli 393–397. Il termine di reclamo
 decorre dalla ricezione della comunicazione.
 
-Sezione 5a:107 Indagine in incognito
+Sezione 5a:108 Indagine in incognito
 Art. 298a
 
 Definizione
@@ -6530,7 +6531,7 @@ in particolare concludendo transazioni fittizie o fingendo di volerne concludere
 colo 285a. La loro vera identità e funzione figurano negli atti procedurali e sono rese
 note in occasione degli interrogatori.
 
-107
+108
 
 Introdotta dal n. I della LF del 14 dic. 2012 sull’inchiesta mascherata e l’indagine in
 incognito, in vigore dal 1° mag. 2013 (RU 2013 1051; FF 2012 4939 4955).
@@ -6705,7 +6706,7 @@ penale delle contravvenzioni, per scritto oppure oralmente a verbale.
 2 Anche la rinuncia alla querela e il suo ritiro richiedono la forma scritta o la forma
 
 orale a verbale.
-Art. 305108
+Art. 305109
 
 Informazione sull’aiuto alle vittime e annuncio dei casi
 
@@ -6761,7 +6762,7 @@ se del caso, fermare e arrestare oppure ricercare gli indiziati di reato.
 mezzi di prova e provvedimenti coercitivi; sono fatte salve le disposizioni speciali
 del presente Codice.
 
-108
+109
 
 94
 
@@ -6965,7 +6966,7 @@ stero può convocare il querelante e l’imputato a un’udienza di conciliazion
 mancata comparizione del querelante vale quale ritiro della querela.
 2 Se entra in considerazione un’impunità a seguito di riparazione secondo l’arti-
 
-colo 53 CP109, il pubblico ministero convoca il danneggiato e l’imputato a
+colo 53 CP110, il pubblico ministero convoca il danneggiato e l’imputato a
 un’udienza allo scopo di ottenere la riparazione.
 3 L’avvenuta conciliazione è messa a verbale e l’accordo è firmato dagli interessati.
 
@@ -6974,7 +6975,7 @@ Il pubblico ministero abbandona quindi il procedimento.
 
 oppure l’udienza ha esito negativo, il pubblico ministero apre senza indugio l’istru-
 
-109
+110
 
 RS 311.0
 
@@ -7650,9 +7651,9 @@ accusatore privato;
 c.
 
 terzi colpiti dalla confisca di oggetti pericolosi o valori patrimoniali (art. 69–
-73 CP110);
+73 CP111);
 
-110
+111
 
 106
 
@@ -7750,7 +7751,7 @@ una pena detentiva non superiore a sei mesi.
 
 2 Ciascuna delle pene di cui al capoverso 1 può essere cumulata con una misura di
 
-cui agli articoli 66–73 CP111.
+cui agli articoli 66–73 CP112.
 3 Le pene di cui al capoverso 1 lettere b–d possono essere cumulate sempre che non
 risulti una pena detentiva complessiva superiore a sei mesi. Il cumulo con la multa è
 sempre possibile.
@@ -7806,7 +7807,7 @@ k.
 
 il nome e la firma dell’estensore.
 
-111
+112
 
 108
 
@@ -8218,7 +8219,7 @@ Art. 372
 
 Presupposti e competenza
 
-1 Se la prestazione di una cauzione preventiva secondo l’articolo 66 CP112 non può
+1 Se la prestazione di una cauzione preventiva secondo l’articolo 66 CP113 non può
 
 essere ordinata nell’ambito del procedimento penale contro l’imputato, è avviata una
 procedura indipendente.
@@ -8226,7 +8227,7 @@ procedura indipendente.
 
 incarcerato per pericolo di recidiva o di messa in atto della minaccia proferita.
 
-112
+113
 
 114
 
@@ -8246,7 +8247,7 @@ Procedura
 1 Il pubblico ministero interroga le persone coinvolte e trasmette in seguito gli atti al
 
 giudice dei provvedimenti coercitivi. Questi ordina le misure di cui all’articolo 66
-CP113. Se è disposta la carcerazione l’interessato può interporre reclamo presso la
+CP114. Se è disposta la carcerazione l’interessato può interporre reclamo presso la
 giurisdizione di reclamo.
 2 Il minacciato dispone degli stessi diritti dell’accusatore privato. In casi motivati,
 
@@ -8267,7 +8268,7 @@ Presupposti e procedura
 
 1 Se l’imputato non è penalmente imputabile e se l’applicazione degli articoli 19
 
-capoverso 4 o 263 CP114 non entra in considerazione, il pubblico ministero propone
+capoverso 4 o 263 CP115 non entra in considerazione, il pubblico ministero propone
 per scritto al tribunale di primo grado una misura di cui agli articoli 59–61, 63, 64,
 67 o 67b CP, senza prima abbandonare il procedimento per incapacità penale
 dell’imputato.
@@ -8289,8 +8290,8 @@ sulle sue pretese civili e sulla proposta del pubblico ministero.
 
 di primo grado.
 
-113
 114
+115
 
 RS 311.0
 RS 311.0
@@ -8405,7 +8406,7 @@ privato non può impugnare una decisione riguardo alla sanzione
 inflitta.
 3 Alla morte dell’imputato, del condannato o dell’accusatore privato, i congiunti giu-
 
-sta l’articolo 110 capoverso 1 CP115 sono legittimati, nell’ordine di successibilità, a
+sta l’articolo 110 capoverso 1 CP116 sono legittimati, nell’ordine di successibilità, a
 interporre ricorso o a continuare la procedura di ricorso già avviata dal defunto, purché siano lesi nei loro interessi giuridicamente protetti.
 Art. 383
 
@@ -8424,7 +8425,7 @@ Decorrenza del termine
 
 Il termine di ricorso decorre da:
 a.
-115
+116
 
 la consegna o la notificazione del dispositivo scritto, per le sentenze;
 RS 311.0
@@ -8947,7 +8948,7 @@ riparazione del torto morale;
 
 e.
 
-sono impugnate soltanto misure ai sensi degli articoli 66–73 CP116.
+sono impugnate soltanto misure ai sensi degli articoli 66–73 CP117.
 
 2 Con il consenso delle parti, chi dirige il procedimento può inoltre ordinare una pro-
 
@@ -9000,7 +9001,7 @@ Nuova sentenza
 Se entra nel merito dell’appello, il tribunale d’appello pronuncia una nuova sentenza
 che si sostituisce a quella di primo grado.
 
-116
+117
 
 124
 
@@ -9051,7 +9052,7 @@ sull’esito del procedimento di cui si chiede la revisione; a tal fine non è
 necessario che l’imputato sia stato condannato; se il procedimento penale
 non può aver luogo, la prova può essere addotta in altro modo.
 
-2 La revisione per violazione della Convenzione europea del 4 novembre 1950117 per la
+2 La revisione per violazione della Convenzione europea del 4 novembre 1950118 per la
 salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) può essere
 chiesta se:
 
@@ -9075,7 +9076,7 @@ nienza della prescrizione.
 
 civile del foro consente la revisione in materia civile.
 
-117
+118
 
 RS 0.101
 
@@ -9288,7 +9289,7 @@ Principi
 
 condotto il procedimento; sono fatte salve disposizioni derogatorie del presente
 Codice.
-2 e 3 …118
+2 e 3 …119
 
 Art. 424
 
@@ -9300,7 +9301,7 @@ fissano gli emolumenti.
 2 Per i casi semplici, possono prevedere emolumenti forfettari che coprano anche i
 
 disborsi.
-118
+119
 
 128
 
@@ -9638,13 +9639,13 @@ Esecuzione delle pene e delle misure
 1 La Confederazione e i Cantoni designano le autorità competenti per l’esecuzione
 
 delle pene e delle misure e stabiliscono la relativa procedura; sono fatte salve le
-norme speciali previste nel presente Codice e nel CP119.
+norme speciali previste nel presente Codice e nel CP120.
 2 L’autorità d’esecuzione emette un ordine d’esecuzione.
 3 Le pene detentive e misure privative della libertà pronunciate con decisione passata
 
 in giudicato sono eseguite immediatamente:
 
-119
+120
 
 a.
 
@@ -9711,7 +9712,7 @@ e le altre prestazioni finanziarie
 1 Le spese procedurali, le pene pecuniarie, le multe e le altre prestazioni finanziarie
 
 da fornire nell’ambito del procedimento penale sono riscosse conformemente alle
-disposizioni della legge federale dell’11 aprile 1889120 sull’esecuzione e sul fallimento.
+disposizioni della legge federale dell’11 aprile 1889121 sull’esecuzione e sul fallimento.
 2 Le pretese per spese procedurali si prescrivono in dieci anni a decorrere dal giudi-
 
 cato della decisione sulle spese. L’interesse moratorio è del 5 per cento.
@@ -9722,7 +9723,7 @@ delle prestazioni finanziarie.
 
 pretese d’indennizzo della parte tenuta al pagamento relative al medesimo procedimento penale, nonché con valori patrimoniali sequestrati.
 
-120
+121
 
 134
 
@@ -9737,7 +9738,7 @@ Art. 443
 Esecuzione delle sentenze penali quanto agli aspetti civili
 
 Nella misura in cui concernono pretese civili, le sentenze sono eseguite conformemente alla procedura civile vigente nel luogo dell’esecuzione e alla legge federale
-dell’11 aprile 1889121 sull’esecuzione e sul fallimento.
+dell’11 aprile 1889122 sull’esecuzione e sul fallimento.
 Art. 444
 
 Pubblicazioni ufficiali
@@ -9778,7 +9779,7 @@ Diritto applicabile
 
 sono continuati secondo il nuovo diritto, in quanto le disposizioni seguenti non prevedano altrimenti.
 
-121
+122
 
 RS 281.1
 
@@ -9882,14 +9883,14 @@ privata secondo il diritto cantonale anteriore pendenti dinanzi a un giudice di 
 grado al momento dell’entrata in vigore del presente Codice sono continuati secondo
 il diritto anteriore dal medesimo giudice.
 
-Sezione 5:122
+Sezione 5:123
 Disposizione transitoria della modifica del 28 settembre 2012
 Art. 456a
 Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
 28 settembre 2012 del presente Codice gli interrogatori svolti dall’entrata in vigore
 della stessa sono retti dal nuovo diritto.
 
-122
+123
 
 Introdotta dal n. I 2 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in
 vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
@@ -9903,9 +9904,9 @@ Art. 457
 1 Il presente Codice sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2011123
+Data dell’entrata in vigore: 1° gennaio 2011124
 
-123
+124
 
 138
 
@@ -9925,25 +9926,25 @@ I
 Sono abrogate:
 1.
 
-la legge federale del 15 giugno 1934124 sulla procedura penale;
+la legge federale del 15 giugno 1934125 sulla procedura penale;
 
 2.
 
-la legge federale del 20 giugno 2003125 sull’inchiesta mascherata.
+la legge federale del 20 giugno 2003126 sull’inchiesta mascherata.
 
 II
 Le leggi federali qui appresso sono modificate come segue:
-…126
+…127
 
-124
+125
 
 [CS 3 286; RU 1971 777n. III 4, 1974 1857 all. n. 2, 1978 688 art. 88 n. 4, 1979 1170,
 1992 288 all. n. 15 2465 all. n. 2, 1993 1993, 1997 2465 all. n. 7, 2000 505 n. I 3 2719 n.
 II 3 2725n. II, 2001 118 n. I 3 3071 n. II 1 3096 all. n. 2 3308, 2003 2133 all. n. 9, 2004
 1633 n. I 4, 2005 5685 all. n. 19, 2006 1205 all. n. 10, 2007 6087, 2008 1607 all. n. 1
 4989 all. 1 n. 6 5463 all. n. 3, 2009 6605 all. n. II 3]
-125 [RU 2004 1409, 2006 2197 all. n. 29 5437 art. 2 n. 2, 2007 5437 all. n. II 6]
-126 Le mod. possono essere consultate alla RU 2010 1881.
+126 [RU 2004 1409, 2006 2197 all. n. 29 5437 art. 2 n. 2, 2007 5437 all. n. II 6]
+127 Le mod. possono essere consultate alla RU 2010 1881.
 
 139
 
@@ -9956,9 +9957,9 @@ Allegato 2
 
 Disposizioni di coordinamento con altri nuovi atti normativi
 1. Coordinamento dell’art. 305 cpv. 2 lett. b del Codice di procedura
-penale con la nuova legge concernente l’aiuto alle vittime di reati127
+penale con la nuova legge concernente l’aiuto alle vittime di reati128
 Indipendentemente dal fatto che entri prima in vigore la legge federale del 23 marzo
-2007128 concernente l’aiuto alle vittime di reati (nuova LAV) o il Codice di procedura penale del 5 ottobre 2007 (CPP), alla seconda di queste entrate in vigore o in
+2007129 concernente l’aiuto alle vittime di reati (nuova LAV) o il Codice di procedura penale del 5 ottobre 2007 (CPP), alla seconda di queste entrate in vigore o in
 caso di entrata in vigore simultanea delle due leggi, l’articolo 305 capoverso 2
 lettera b del presente Codice avrà il seguente tenore:
 …
@@ -9974,13 +9975,13 @@ risulterà modificata conformemente al numero 10 dell’allegato 1 CPP.
 Indipendentemente dal fatto che entri prima in vigore la nuova LAV o il CPP, alla
 seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle
 due leggi, gli articoli 84a, 104 capoverso 3 e 118 capoverso 2 della procedura
-penale militare del 23 marzo 1979129 nel tenore del numero 12 dell’allegato 1 CPP
+penale militare del 23 marzo 1979130 nel tenore del numero 12 dell’allegato 1 CPP
 risulteranno modificate come segue:
 …
 
-127
 128
 129
+130
 
 140
 
@@ -10780,13 +10781,13 @@ Sezione 3: Decisione sull’appello
 Nuova sentenza ...........................................................................Art. 408
 Annullamento e rinvio ................................................................Art. 409
 
-Capitolo 4: Revisione
 157
 
 312.0
 
 Procedura penale
 
+Capitolo 4: Revisione
 Ammissibilità e motivi di revisione ........................................... Art. 410
 Forma e termine ......................................................................... Art. 411
 Esame preliminare ed entrata nel merito ................................... Art. 412
@@ -10826,14 +10827,13 @@ querelante .....................................................................
 Sezione 2: Accusatore privato e terzi
 Accusatore privato ..................................................................... Art. 433
 Terzi ........................................................................................... Art. 434
-
-Sezione 3: Disposizioni particolari
 158
 
 Codice di procedura penale
 
 312.0
 
+Sezione 3: Disposizioni particolari
 Prescrizione ................................................................................Art. 435
 Indennizzo e riparazione del torto morale nell’ambito della
 procedura di ricorso ....................................................................Art. 436
@@ -10872,15 +10872,15 @@ Procedura dibattimentale di primo grado ...................................Art. 
 Decisioni giudiziarie indipendenti successive ............................Art. 451
 Procedura contumaciale..............................................................Art. 452
 
-Sezione 3: Procedura di ricorso
-Decisioni emanate prima dell’entrata in vigore del
-presente Codice ..........................................................................Art. 453
 159
 
 312.0
 
 Procedura penale
 
+Sezione 3: Procedura di ricorso
+Decisioni emanate prima dell’entrata in vigore del
+presente Codice .......................................................................... Art. 453
 Decisioni emanate dopo l’entrata in vigore del presente
 Codice ........................................................................................ Art. 454
 
