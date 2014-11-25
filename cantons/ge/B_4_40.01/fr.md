@@ -3,291 +3,277 @@ jurisdiction: "GE"
 number: "B 4 40.01"
 title: "Règlement d’exécution de la loi sur la statistique publique cantonale"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/178485/fr"
+version: "2014-11-26"
+source: "https://www.lexfind.ch/tolv/178486/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31708"
 format: "pdf"
 ---
 
-Règlement d’exécution de la loi sur la statistique
-publique cantonale
+Règlement d’exécution de la loi sur la
+statistique publique cantonale
 (RStat)
 
 B 4 40.01
 
-Tableau historique
-du 23 juin 1993
-(Entrée en vigueur : 1 er juillet 1993)
+du 19 novembre 2014
+(Entrée en vigueur : 26 novembre 2014)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l’article 19 de la loi sur la statistique publique cantonale, du 11 mars 1993 (ci-après : loi),
+vu la loi sur la statistique publique cantonale, du 24 janvier 2014 (ci-après : la loi),
 arrête :
 
-Chapitre I Dispositions générales
-Art. 1 Définitions
-1 Au sens de la loi, on entend par :
-a) activités statistiques : l’ensemble des étapes de la production de l’information statistique ainsi que les mesures d’accompagnement et les prestations qui lui sont liées, à savoir
-les travaux de conception, d’organisation, de collecte, de contrôle, de traitement, de documentation, d’analyse, de diffusion et d’archivage de l’information statistique publique
-cantonale; ces travaux sont notamment :
-1° l’exploitation à des fins statistiques de données administratives,
-2° les relevés statistiques directs et indirects, avec ou sans questionnement,
-3° la régionalisation de relevés ou de données de la statistique fédérale,
-4° le traitement et l’assemblage de résultats divers et l’élaboration de statistiques de synthèse,
-5° la documentation des résultats statistiques disponibles,
-6° l’interprétation, l’analyse et la diffusion des résultats statistiques,
-7° l’archivage des données statistiques,
-8° l’élaboration de classifications et de nomenclatures ainsi que la définition de concepts et d’unités statistiques,
-9° la création et la gestion d’ensembles de données administratives (fichiers, bases de données, répertoires) qui sont utiles et utilisables à des fins statistiques,
-10° la mise en œuvre de méthodes statistiques pour la collecte et le traitement des données,
-11° la mise en oeuvre d’applications informatiques destinées à la statistique,
-12° l’assistance, les conseils et la formation,
-13° les relations régionales, nationales ou internationales;
-b) données individuelles : les observations (caractères, modalités et mesures) relatives aux unités statistiques utilisées pour la collecte des données ou pour leur classement et
-leur présentation;
-c) unités statistiques : les éléments (individus, personnes, objets, actes, événements) composant une population sur lesquels portent les observations statistiques; les unités
-statistiques sont des unités d’observation ou d’enquête, de classement et de présentation des données recueillies;
-d) données personnelles : les données individuelles qui se rapportent à des personnes physiques ou morales, identifiées ou identifiables;
-e) données statistiques : les résultats statistiques; ces données numériques correspondent à une somme ou à un ensemble de données individuelles; les données statistiques
-peuvent être obtenues par agrégation de données individuelles, se rapporter directement à un ensemble d’unités statistiques ou se déduire d’autres données statistiques;
-f) informations statistiques (statistiques) : des ensembles de données statistiques présentées de façon intelligible et cohérente en vue de leur utilisation par des tiers;
-g) collecte des données : l’ensemble des procédures destinées à recueillir des données individuelles ou statistiques, que ce soit par exploitation de données administratives, par
-obtention ou assemblage de résultats préexistants ou par relevé; on distingue notamment :
-1° les exploitations de données administratives : interrogations et traitements à des fins statistiques de fichiers, répertoires et bases de données de nature administrative,
-2° la régionalisation : participation du canton, en accord avec l’office fédéral compétent, à des relevés fédéraux en vue d’obtenir des résultats représentatifs à l’échelon local; il
-s’agit notamment d’augmenter la taille des échantillons relatifs au canton et d’accroître le nombre d’unités observées,
-3° les relevés sans questionnement : relevés réalisés par des systèmes de mesure automatique ou de comptage ou d’autres systèmes d’observation,
-4° les relevés indirects : relevés statistiques avec questionnement réalisés auprès d’organismes généralement publics afin de collecter des données qu’ils détiennent
-concernant des tiers; dans la règle, les relevés indirects se fondent entièrement ou partiellement sur des données administratives; les organismes interrogés sont, en
-particulier, des services de l’administration cantonale et des institutions ou des corporations de droit public,
-5° les enquêtes statistiques (relevés directs) : relevés statistiques avec questionnement réalisés directement auprès des détenteurs de l’information;
-h) recensements : les relevés exhaustifs qui consistent à dénombrer et à observer la totalité des individus d’une population donnée;
-i) sondages représentatifs : les relevés portant sur une fraction restreinte d’une population donnée, qui constitue un échantillon, de façon à obtenir des résultats représentatifs
-pour l’ensemble de cette population;
-j) relevés partiels : les relevés portant sur une fraction d’une population donnée (relevés ni exhaustifs, ni représentatifs), dont les résultats sont parfois extrapolés pour l’ensemble
-de cette population;
-k) sphère intime : tous les faits ou événements de la vie d’une personne qui ont une grande connotation affective et que la personne concernée n’entend porter qu’à la
-connaissance de proches ou de personnes jouissant de sa confiance; cette notion ne comprend notamment pas la situation financière de la personne concernée.
-2 Ne constituent pas des activités statistiques au sens de la loi :
-a) la production de données chiffrées, à usage propre d’un organisme soumis à la loi ou à diffusion limitée (statistiques d’exploitation, tableaux de bord, indicateurs de gestion);
-b) l’élaboration de données comptables;
-c) la conduite d’enquêtes destinées à connaître l’opinion, les besoins ou les intentions d’usagers ou de bénéficiaires de prestations ou d’équipements publics.
-Art. 2 Autorité compétente
-1 L’office cantonal de la statistique (ci-après : l’office) est l’autorité compétente chargée de l’application de la loi et du présent règlement.
-2 L’office est rattaché au département présidentiel (7).(2)
-Art. 3 Activités confiées à des tiers
-Lorsque des activités statistiques sont confiées à des tiers, le mandataire doit respecter les dispositions prévues par le présent règlement.
-Art. 4 Activités réalisées pour la Confédération ou des organisations internationales
-Les dispositions du présent règlement s’appliquent aux activités statistiques exécutées sur demande de la Confédération ou d’organisations internationales par des services de
-l’administration cantonale, des institutions ou des corporations de droit public, ou des organismes de droit privé soumis à la loi.
-Art. 5 Label statistique
-Les données statistiques produites et gérées par l’office ainsi que les informations statistiques élaborées ou diffusées de manière coordonnée avec lui sont identifiées par le label
-« Statistique-Genève ».
+Chapitre I Organisation de la statistique cantonale
+Art. 1 Autorité compétente
+L’office cantonal de la statistique (ci-après : l’office) est l’autorité compétente (ci-après : l’autorité statistique) au sens des
+articles 7 à 9 de la loi.
+Art. 2 Fonctions attribuées exclusivement à l’autorité statistique
+Les activités suivantes sont du ressort exclusif de l’autorité statistique :
+a) assurer la coordination générale du système cantonal de statistique publique (ci-après : système) et le représenter
+auprès de la Confédération et des offices régionaux et internationaux de statistique;
+b) émettre des observations sur les interprétations erronées et les usages trompeurs des résultats de statistique
+publique;
+c) accomplir les tâches citées à l’article 9, alinéas 2 et 3, de la loi;
+d) émettre les préavis cités aux articles 3 à 6 du présent règlement.
+Art. 3 Entrée volontaire d’un nouveau producteur dans le système
+1 Tout service souhaitant entrer dans le système en présente la requête au Conseil d’Etat via le département auquel il est
 
-Chapitre II Relevés statistiques
-Art. 6 Relevés périodiques
-1 Les enquêtes statistiques et les relevés indirects effectués périodiquement en application de la loi sont répertoriés avec mention des indications prévues à l’article 4, alinéa 7, de la loi.
-2 La régionalisation régulière d’enquêtes fédérales conduites selon une fréquence biennale ou plus brève est répertoriée de façon analogue.
-3 La liste de ces relevés peut être consultée à l’office.
-Art. 7 Collaboration d’organismes de droit privé à des relevés
-1 Pour la réalisation de relevés statistiques, il peut être fait appel à des organismes et des instituts de sondage privés.
-2 Les droits et obligations de ces instituts et organismes sont régis par contrat. Il leur est imposé en particulier de :
-a) n’utiliser les donnés qui leur sont communiquées ou qu’ils ont collectées dans le cadre de leur mandat que pour la stricte exécution de celui-ci;
-b) ne pas lier les relevés qu’ils effectuent dans le cadre du mandat à d’autres relevés;
-c) remettre à l’office, à l’échéance du mandat, tous les documents d’enquête, données et résultats, et de ne pas en conserver trace sur quelque support que cela soit.
-Art. 8 Participation aux enquêtes
-1 Les personnes physiques ou morales, ou leurs représentants, appelées à participer à une enquête, sont invitées à répondre aux questions. Le caractère facultatif ou obligatoire de
-leur participation leur est indiqué.
-2 Les personnes appelées à participer sont informées des buts et caractéristiques des enquêtes, de l’utilisation prévue des données et de la garantie de la protection des données et
-du secret statistique.
-3 Des personnes de confiance peuvent être appelées à répondre aux questions à la place d’une personne sélectionnée se trouvant dans l’incapacité de répondre. Les noms et adresses
-de ces personnes-là sont éliminés des documents d’enquête.
-4 L’interrogation des personnes qui vivent dans des ménages collectifs (homes, internats, hôpitaux, pensions, hôtels ou autres institutions analogues) et qui ne peuvent répondre ellesmêmes se fera selon une procédure choisie en accord avec la direction.
+rattaché. Il inventorie les activités à considérer comme des activités de statistique publique et explique les mesures prises ou
+à prendre afin de répondre aux conditions énoncées aux articles 5 et 6 de la loi.
+2 L’impulsion peut aussi provenir du département auquel est rattaché le service candidat.
+3 La requête fait l’objet d’un préavis de l’autorité statistique à l’intention du Conseil d’Etat, après consultation du service
 
-5 Dans la règle, pour les ménages collectifs, les questionnaires ne portent pas les noms et prénoms des personnes interrogées.
+candidat; ce préavis peut comporter des recommandations.
+4 Le Conseil d’Etat statue par voie d’arrêté, conformément à l’article 7 de la loi. L’arrêté mentionne notamment les activités
+considérées comme des activités de statistique publique.
 
-Chapitre III Organisation de la statistique cantonale
-Art. 9 Fonctions attribuées à l’office
-1 En tant que service statistique central du canton, l’office a pour mission principale d’assurer la gestion de la fonction statistique cantonale. A cette fin, il assure des tâches de
-planification, de coordination, de production et de gestion des données statistiques et de diffusion des informations statistiques. Il rassemble, stocke les données statistiques relatives
-au canton, dont il assure la diffusion.
-2 L’office est notamment chargé :
-a) de préparer le programme pluriannuel de développement de la statistique cantonale;
-b) de dresser un inventaire permanent des relevés statistiques, des statistiques produites et des projets statistiques;
-c) d’établir un répertoire des recherches et études qui ont un volet statistique pouvant intéresser la statistique cantonale;
-d) de coordonner les activités statistiques cantonales et entretenir les relations nécessaires avec les divers partenaires cantonaux, régionaux et fédéraux;
-e) de réaliser les principaux relevés statistiques dans le canton, notamment les enquêtes lorsqu’elles portent sur des données personnelles, sollicitent un nombre élevé d’unités
-ou sont conduites périodiquement;
-f) de produire des statistiques par l’exploitation de sources administratives ou l’assemblage de résultats préexistants;
-g) de traiter, gérer et stocker les données statistiques en garantissant leur mise à disposition aux utilisateurs;
-h) de documenter les données statistiques dans une optique d’aide à leur utilisation;
-i) d’analyser et de diffuser, sous des formes diverses et appropriées, les principaux résultats statistiques;
-j) de centraliser les informations statistiques disponibles sur le plan cantonal en vue notamment de leur diffusion;
-k) de promouvoir une politique de diffusion adaptée aux besoins des divers utilisateurs et mettre à disposition les moyens et supports qu’il détient pour assurer la diffusion
-coordonnée de l’information statistique;
-l) de contribuer à définir les besoins de formation en matière statistique et rechercher les moyens de les satisfaire, notamment en collaboration avec l’université, les autres
-cantons et l’Office fédéral de la statistique;
-m) de remplir une fonction de conseil auprès des services de l’administration et des tiers;
-n) d’encourager le recours à la statistique, notamment au sein de l’administration et dans les institutions et corporations de droit public;
-o) de préparer et de recommander l’utilisation de définitions, nomenclatures et conventions communes et le recours à des méthodes statistiques appropriées.
-3 A des fins de coordination de la statistique cantonale, l’office se prononce sur les relevés prévus, les projets de questionnaires, les méthodes prévues de collecte et de traitement des
-données; il conseille et donne des préavis en matière de publication des résultats statistiques.
-4 Pour réaliser les activités dont il est chargé et assurer la cohérence de la statistique cantonale, l’office établit des relations régulières et coopère notamment avec les services de
-l’administration, l’université, les communes, les offices de statistique et les autres organismes remplissant une fonction statistique à l’échelon des cantons, de la Confédération et de la
-région.
-Art. 10 Correspondants statistiques
-1 Les services de l’administration cantonale, les institutions ou corporations de droit public ainsi que les organismes de droit privé soumis à la loi, qui ont une activité statistique
-régulière, désignent des correspondants statistiques, lesquels assurent une liaison fonctionnelle permanente avec l’office.
-2 Afin de favoriser la collaboration et de renforcer la coordination en matière statistique, l’office réunit périodiquement les correspondants statistiques.
-3 Les réunions des correspondants statistiques ont notamment pour objet de :
-a) permettre un large échange d’informations;
-b) faciliter la collaboration pour l’élaboration du programme pluriannuel de développement de la statistique cantonale et l’inventaire statistique;
-c) contribuer à contrôler et à évaluer l’application de la loi;
-d) définir des bases communes de travail;
-e) promouvoir l’application uniforme des méthodes et outils statistiques (nomenclatures, logiciels statistiques, etc.);
-f) aider à définir la politique de diffusion;
-g) encourager les travaux interdisciplinaires et la collaboration avec la recherche;
-h) favoriser la formation et le perfectionnement professionnels dans le domaine statistique.
-Art. 11 Fourniture des données
-1 Les services de l’administration cantonale, les institutions ou corporations de droit public ainsi que les organismes de droit privé soumis à la loi fournissent gratuitement à l’office les
-données statistiques provenant de l’exploitation de leurs fichiers administratifs ou des relevés qu’ils ont effectués.
-2 La même règle s’applique aux données administratives transmises en vue d’une exploitation statistique.
-Art. 12 Programme pluriannuel
-1 Le programme pluriannuel de développement de la statistique cantonale est un instrument de planification et de coordination des activités statistiques ainsi que d’information pour les
-fournisseurs et les utilisateurs de données. Dans la règle, il coïncide avec la durée d’une législature et il est mis à jour tous les deux ans.
-2 Le programme pluriannuel est conçu sous forme de projets, lesquels correspondent à des activités statistiques prévues à l’échelon du canton ou de la région ou sont liés à des
-révisions ou innovations de la statistique fédérale.
-3 Tous les relevés statistiques prévus par le canton ou la Confédération figurent dans le programme pluriannuel.
-4 Le programme pluriannuel met en évidence les priorités retenues et les principaux objectifs visés. Pour chaque domaine de la statistique cantonale, il mentionne les divers projets,
-leur apport en informations nouvelles et la charge qu’ils représentent pour les fournisseurs de données. Il indique les ressources en personnel, les moyens financiers et matériels requis
-pour la réalisation des projets. Il signale les collaborations prévues à l’échelon des cantons, de la Confédération et de la région.
-5 Pour permettre à l’office de préparer et de mettre à jour le programme pluriannuel, les services de l’administration cantonale, les institutions et les corporations de droit public ainsi que
-les organismes de droit privé soumis à la loi communiquent à l’office les activités statistiques prévues, les objectifs visés, les caractéristiques des projets statistiques et les ressources
-prévues pour les réaliser.
-6 Ces renseignements doivent être fournis à l’office dès qu’une nouvelle activité est prévue ou une révision envisagée.
-7 Dans le cadre de la préparation du programme pluriannuel, l’office informe le conseil de la statistique et sollicite son avis en ce qui concerne les orientations générales et les priorités
-du programme.
-Art. 13 Inventaire statistique
-1 A des fins de coordination et d’information, l’office établit un inventaire permanent des relevés statistiques, des statistiques tirées de sources administratives, des systèmes
-d’information, fichiers et répertoires servant à des exploitations statistiques, des statistiques de synthèse, des nomenclatures et classifications servant à des fins statistiques ainsi que
-des publications statistiques.
-2 L’inventaire porte également sur les projets correspondant aux activités statistiques susmentionnées.
-3 L’inventaire statistique est mis à disposition des principaux intéressés par l’office. Il peut être consulté à l’office.
-4 Pour permettre à l’office la tenue de l’inventaire statistique, les services de l’administration, les institutions et les corporations de droit public, ainsi que les organismes de droit privé
-soumis à la loi, lui communiquent les renseignements requis.
-Art. 14 Répertoire des recherches
-1 L’office tient un répertoire central des recherches et études subventionnées par les pouvoirs publics qui comportent un volet statistique, dans le but de favoriser l’harmonisation des
-données statistiques produites, leur intégration à la statistique publique cantonale, leur utilisation et leur pérennité.
-2 Les dispositions prévues à l’article 13, alinéas 3 et 4, s’appliquent par analogie.
+Art. 4 Entrée d’un nouveau producteur dans le système à l’instigation du Conseil d’Etat
+1 Le Conseil d’Etat peut suggérer qu’un service entre dans le système.
 
-Chapitre IV Conseil de la statistique cantonale
-Art. 15(4) Institution
-1 Il est institué un conseil de la statistique cantonale (ci-après : conseil de la statistique), à caractère consultatif, comprenant au maximum 20 membres. Le conseil de la statistique est
-chargé de traiter des questions de principe et de politique générale concernant la statistique publique cantonale et d’assurer une concertation permanente entre ses divers partenaires.
-2 Le conseil est rattaché au département présidentiel (7). Il réunit des représentants des principaux partenaires de la statistique publique cantonale.
-Art. 16 Mission
-1 Le conseil de la statistique a notamment pour mission de :
-a) participer à la formulation des besoins généraux à satisfaire en matière d’information statistique cantonale;
-b) donner des avis sur l’état de la statistique cantonale et contribuer à la réflexion prospective dans le domaine de l’information statistique;
-c) proposer des lignes directrices et aider à fixer les principales orientations pour la préparation du programme pluriannuel de développement de la statistique cantonale;
-d) émettre des recommandations pour la réalisation de projets et d’activités statistiques;
-e) donner des avis concernant des projets de relevés statistiques qui pourraient porter sur des faits relevant de la sphère intime;
-f) proposer des recommandations relatives à la diffusion de résultats statistiques;
-g) faire toute autre proposition en vue du développement et de l’amélioration de la statistique cantonale.
+2 Le service, avec l’appui du département auquel il est rattaché, inventorie les activités à considérer comme des activités de
 
-Art. 17 Composition
-1 Le conseil de la statistique comprend :
-a) 1 représentant de l'office, en la personne de son directeur; (5)
-b) 1 représentant de la Ville de Genève;
-c) 1 représentant de l’Association des communes genevoises;
-d) 2 représentants de l’Université de Genève;
-e) 1 représentant du bureau de la promotion de l’égalité entre femmes et hommes (6);
-f) 2 représentants de l'Union des associations patronales genevoises; (5)
-g) 2 représentants de la Communauté genevoise d'action syndicale; (5)
+statistique publique et explique les mesures prises ou à prendre afin de répondre aux conditions énoncées aux articles 5 et 6
+de la loi.
+3 La question fait l’objet d’un préavis de l’autorité statistique à l’intention du Conseil d’Etat, après consultation du service
+pressenti; ce préavis peut comporter des recommandations.
+4 Le Conseil d’Etat statue par voie d’arrêté, conformément à l’article 7 de la loi. L’arrêté mentionne notamment les activités
+considérées comme des activités de statistique publique.
+
+Art. 5 Sortie d’un producteur du système à sa demande
+1 Un producteur du système autre que l’autorité statistique peut en sortir à sa demande ou à celle du département auquel il
+
+est rattaché, notamment si sa mission a été redéfinie ou si les conditions de ses activités ne lui permettent plus de respecter
+les principes énoncés aux articles 5 et 6 de la loi.
+2 Il présente sa requête au Conseil d’Etat via le département auquel il est rattaché.
+3 La requête fait l’objet d’un préavis de l’autorité statistique à l’intention du Conseil d’Etat, après consultation du producteur
+concerné; ce préavis peut comporter des recommandations.
+4 Le Conseil d’Etat statue par voie d’arrêté, conformément à l’article 7 de la loi.
+
+Art. 6 Sortie d’un producteur du système par exclusion
+1 Un producteur du système autre que l’autorité statistique peut être dénoncé par quiconque s’il ne respecte pas les
+conditions énoncées aux articles 5 et 6 de la loi.
+2 La dénonciation est adressée au Conseil d’Etat.
+
+3 La question fait l’objet d’un préavis de l’autorité statistique à l’intention du Conseil d’Etat, après consultation du producteur
+concerné; ce préavis peut comporter des recommandations.
+4 Le Conseil d’Etat statue par voie d’arrêté, conformément à l’article 7 de la loi.
+
+Art. 7 Collaboration entre les producteurs du système
+1 L’autorité statistique entretient une collaboration régulière avec les autres producteurs du système en vue de réaliser les
+
+objectifs de la loi.
+2 L’autorité statistique consulte au préalable les autres producteurs sur les normes et prescriptions qu’elle édicte en vertu de
+l’article 9, alinéa 2, de la loi.
+3 Le principe d’indépendance professionnelle n’est pas opposable à l’autorité statistique par un autre producteur du système
+au vu des tâches qui reviennent à l’autorité en vertu de l’article 9, alinéas 2 et 3, de la loi.
+4 En cas de désaccord grave au sein du système, notamment sur l’application concrète des prérogatives de l’autorité
+
+statistique ou sur le respect des conditions énoncées aux articles 5 et 6 de la loi, les départements auxquels sont rattachés
+l’autorité et le producteur concerné ou les producteurs concernés cherchent une solution qui convienne à toutes les parties.
+5 A défaut, le Conseil d'Etat statue.
+
+Art. 8 Programme pluriannuel de la statistique cantonale
+1 Le programme pluriannuel de la statistique cantonale (ci-après : programme pluriannuel) couvre les activités de l’ensemble
+des producteurs du système. Il est élaboré par l’autorité statistique, en collaboration avec les autres producteurs pour les
+domaines pris en charge par ceux-ci.
+2 Le programme pluriannuel inventorie les activités courantes de la statistique cantonale et les principaux projets, soit
+
+principalement les publications, les révisions de statistique et les nouvelles exploitations de données.
+3 Il est alimenté notamment par les besoins exprimés par les autorités et les divers milieux d’utilisateurs, par les orientations
+émises par le conseil de la statistique cantonale ainsi que par les révisions et les innovations de la statistique fédérale.
+4 Le programme pluriannuel couvre l’horizon pertinent en fonction des délais de mise en œuvre des projets et du calendrier
+des projets fédéraux offrant des possibilités pour la statistique cantonale.
+5 Le programme pluriannuel est adapté et complété chaque année.
+
+6 L’autorité statistique examine les projets des autres producteurs du système notamment sous l’angle de l’objectivité, de la
+fiabilité, de la proportionnalité et de la qualité.
+7 A l’occasion de l’élaboration du programme pluriannuel, l’autorité statistique vérifie avec chaque autre producteur du
+
+système si des modifications sont intervenues dans le respect par ce dernier des principes énoncés aux articles 5 et 6 de la
+loi, et si ce respect est toujours assuré.
+Art. 9 Enquêtes
+1 La décision de réaliser des enquêtes statistiques, de participer à la régionalisation de données statistiques fédérales ou de
+
+participer à des enquêtes internationales est prise par le Conseil d’Etat, en vertu de l’article 7, lettres d et e, de la loi :
+a) soit dans le cadre de la validation du programme pluriannuel de la statistique publique cantonale;
+b) soit par voie d’arrêté, notamment pour des raisons de calendrier ou s’il existe des enjeux le nécessitant.
+2 Les producteurs du système sont autorisés à mener des enquêtes pilotes, à des fins de développement, ou des enquêtes
+de contrôle de qualité.
+
+Art. 10 Label statistique
+Les résultats de statistique publique diffusés par les producteurs membres du système respectant les principes et règles
+statistiques définis dans la loi et qui ne constituent pas des prestations de service statistiques au sens de l’article 15 de la loi
+sont identifiés par le label « Statistique Genève », dont le logo figure en annexe.
+
+Chapitre II Conseil de la statistique cantonale
+Art. 11 Mission
+Le conseil de la statistique cantonale a notamment pour mission :
+a) de participer à la formulation des besoins généraux à satisfaire en matière d’information statistique publique
+cantonale;
+b) de donner des avis sur l’état de la statistique publique cantonale et de contribuer à la réflexion prospective dans le
+domaine de l’information statistique publique cantonale;
+c) de proposer des lignes directrices et d’aider à fixer les principales orientations pour la préparation du programme
+pluriannuel de la statistique cantonale;
+d) d’émettre des suggestions pour la réalisation de projets et d’activités statistiques;
+e) d’émettre des suggestions relatives à la diffusion de résultats statistiques;
+f) de faire toute autre proposition en vue du développement et de l’amélioration de la statistique publique cantonale.
+Art. 12 Composition
+1 Le conseil de la statistique cantonale comprend :
+
+a) 1 représentant de l'autorité statistique, en la personne du directeur de l’office;
+b) 1 représentant de chaque autre producteur de statistique publique cantonale;
+c) 1 représentant de la Ville de Genève;
+d) 1 représentant de l’Association des communes genevoises;
+e) 1 représentant de l’Université de Genève;
+f) 1 représentant de l'Union des associations patronales genevoises;
+g) 1 représentant de la Communauté genevoise d'action syndicale;
 h) 1 représentant de la Fédération romande des consommateurs, section de Genève;
 i) 1 représentant de la Chambre genevoise immobilière;
 j) 1 représentant du Rassemblement pour une politique sociale du logement;
-k) 1 représentant de la Chambre de commerce, d'industrie et des services de Genève; (5)
-l) 1 représentant du service cantonal de recherche et d’information statistiques (SCRIS) du canton de Vaud;
-m) 1 représentant de la direction régionale Rhône-Alpes de l’INSEE. (4)
-2 Les membres sont nommés par le Conseil d’Etat sur proposition des départements et des organismes désignés à l’alinéa 1.
-Art. 18 Organisation
-1 Le conseil de la statistique est présidé par le directeur de l’office.
-2 L’office assure le secrétariat du conseil de la statistique.
-Art. 19 Fonctionnement
-1 Le conseil de la statistique se réunit chaque fois que cela s’avère nécessaire, mais au moins 2 fois par an.
-2 Le conseil de la statistique peut faire appel à des experts ou à des délégués des partenaires de la statistique cantonale non représentés en son sein.
-3 Pour l’étude de questions particulières, le conseil de la statistique peut constituer des groupes de travail et s’adjoindre, au besoin, des experts extérieurs. Les groupes de travail sont
-présidés par un membre du conseil de la statistique qui rend compte à ce dernier de l’avancement des travaux et des conclusions de l’étude.
+k) 1 représentant de la Chambre de commerce, d'industrie et des services de Genève;
+l) 1 représentant de Statistique Vaud;
+m) 1 représentant de la direction régionale Rhône-Alpes de l'Institut national de la statistique et des études
+économiques.
 
-Chapitre V Secret statistique
-Art. 20 Délimitation
-Les dispositions concernant le secret statistique ne s’appliquent pas aux collectivités publiques, aux corporations et autres institutions de droit public, lorsque celles-ci font elles-mêmes
-l’objet de statistiques.
-Art. 21 Nombre d’unités statistiques minimal
-Le nombre d’unités statistiques minimal requis pour la publication ou la transmission de données statistiques est, en principe, de 3 unités. Pour les données monétaires ou assimilées,
-ou lorsqu’une seule des unités concernées a une importance nettement prépondérante, cette limite est, dans la règle, de 5 unités.
-Art. 22 Données statistiques localisées
-1 Les données statistiques de caractère banal peuvent être publiées ou transmises sans restrictions, lorsqu’elles se rapportent à une zone géographique de caractère officiel telle que
-commune, secteur et sous-secteur statistiques approuvés par le Conseil d’Etat, à un hectare correspondant au découpage hectométrique du canton, ou à une zone définie à la
-demande groupant au moins 3 adresses ou immeubles distincts.
-2 Les données mentionnées à l’alinéa précédent sont notamment : l’effectif et le mouvement de la population résidente selon le sexe, l’âge, l’état matrimonial, l’activité économique et
-l’origine; le nombre de ménages selon leur taille; le nombre des établissements et des entreprises selon l’activité économique et la nature juridique; l’effectif des personnes occupées
-selon l’activité économique, le sexe et la durée de travail (plein temps/temps partiel); l’effectif des logements selon leur taille, le statut d’occupation, le type et l’époque de construction;
-le cheptel par espèce, la superficie agricole, la surface cultivée.
-Art. 23 Données statistiques à l’adresse
-1 Les effectifs d’habitants, de logements, d’établissements et d’entreprises, sans indication de caractères statistiques complémentaires, qui résultent de dénombrements, peuvent être
-communiqués par adresse. Cette règle vaut également pour les caractères suivants des immeubles: type, mode de financement, nombre d’étages, année de construction, surface,
-nombre de logements et de pièces.
-2 La transmission de ces données est possible pour autant qu’elles soient utilisées à des fins de recherche, de planification, de statistique ou pour l’accomplissement d’une tâche légale
-d’un service de l’administration ou d’une commune. Elle se fait sur demande écrite dûment motivée.
-3 La transmission des données demandées fait l’objet d’un contrat qui en interdit tout autre usage que celui mentionné, engage à respecter l’ensemble des dispositions cantonales en
-matière de secret statistique et exige la communication à l’office des résultats des travaux fondés sur les données transmises.
-Art. 24 Application
-1 Afin d’assurer une application uniforme des principes ayant trait au secret statistique, l’office doit être avisé pour tous les cas de communication de données qui ne sont pas définis
-par la loi ou le règlement.
-2 L’office édicte des directives techniques en matière de secret statistique. Ces directives peuvent être consultées à l’office.
+2 Les membres sont nommés conformément à la procédure instaurée par la loi sur les commissions officielles, du 18
+septembre 2009, et son règlement d’exécution, du 10 mars 2010.
 
-Chapitre VI Dispositions finales et transitoires
-Art. 25 Entrée en vigueur
-Le présent règlement entre en vigueur le 1 er juillet 1993.
+Art. 13 Organisation
+1 Le conseil de la statistique cantonale est présidé par le directeur de l’office.
+2 L’office assure le secrétariat du conseil de la statistique cantonale.
+
+Art. 14 Fonctionnement
+1 Le conseil de la statistique cantonale se réunit au moins une fois par an.
+
+2 Le conseil de la statistique cantonale peut faire appel à des experts ou à des délégués des partenaires de la statistique
+
+cantonale non représentés en son sein, notamment à des représentants des départements et services de l’administration
+cantonale.
+3 Pour l’étude de questions particulières, le conseil de la statistique cantonale peut constituer des groupes de travail et
+s’adjoindre, au besoin, des experts extérieurs. Les groupes de travail sont présidés par un membre du conseil de la
+statistique cantonale qui rend compte à ce dernier de l’avancement des travaux et des conclusions de l’étude.
+
+Chapitre III Relevés statistiques
+Art. 15 Activités confiées à des tiers
+
+1 Il peut être fait appel à des organismes tiers pour exécuter des activités de statistique publique qui ne sont pas du ressort
+exclusif de l’autorité statistique.
+2 Les droits et obligations de ces organismes sont régis par contrat.
+
+3 Pour la réalisation de relevés statistiques, il leur est imposé en particulier de :
+
+a) n’utiliser les données qui leur sont communiquées ou qu’ils ont collectées dans le cadre de leur mandat que pour la
+stricte exécution de celui-ci;
+b) ne pas lier les relevés qu’ils effectuent dans le cadre du mandat à d’autres relevés;
+c) remettre au mandant, à l’échéance du mandat, tous les documents d’enquête, données et résultats, et de ne pas
+en conserver trace sur quelque support que cela soit.
+
+Art. 16 Participation aux enquêtes
+1 Les personnes physiques ou morales, ou leurs représentants, appelées à participer à une enquête sont invitées à répondre
+aux questions. Le caractère obligatoire de leur participation leur est indiqué en cas d’obligation de répondre.
+2 Les personnes appelées à participer sont informées des buts et caractéristiques de l’enquête, de l’utilisation prévue des
+
+données, de la garantie de la protection des données et du secret statistique.
+3 Des personnes de confiance peuvent être appelées à répondre aux questions à la place d’une personne sélectionnée se
+
+trouvant dans l’incapacité de répondre. Les noms et adresses de ces personnes de confiance sont éliminés des documents
+d’enquête.
+4 L’interrogation des personnes qui vivent dans des ménages collectifs (homes, internats, hôpitaux, pensions, hôtels ou
+
+autres institutions analogues) et qui ne peuvent répondre elles-mêmes intervient selon une procédure définie en accord avec
+la direction de l’institution.
+Art. 17 Statistiques effectuées par des entités publiques pour leur usage propre
+1 Les enquêtes statistiques effectuées par des entités publiques qui ne font pas partie du système au sens de l'article 8 de la
+loi sont annoncées à l’autorité statistique 2 mois avant la collecte des données, en vertu de l’article 16 de la loi.
+2 Sont soumises à l’obligation d’annonce les entités publiques qui entrent dans le champ d’application de la loi sur
+
+l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, en vertu de
+son article 3, alinéa 1, lettres a à d.
+3 L’obligation d’annonce s’applique aux enquêtes qui sollicitent plus de 750 personnes physiques ou ménages, ou plus de
+
+200 entreprises. Elle ne s’applique pas aux enquêtes de satisfaction auprès du personnel, des usagers ou des partenaires, ni
+à celles autorisées par une commission d'éthique ou requises par des instances fédérales.
+4 Les entités publiques qui ne font pas partie du système au sens de l'article 8 de la loi peuvent exploiter les données qu'elles
+
+détiennent à des fins statistiques sans devoir l'annoncer à l'autorité statistique.
+
+Chapitre IV Secret statistique
+Art. 18 Nombre d’unités statistiques minimal
+1 Le nombre d’unités statistiques minimal requis pour la diffusion de résultats statistiques est, en principe, de 3 unités. Pour
+les données monétaires ou assimilées, ou lorsqu’une seule des unités concernées revêt une importance prépondérante,
+cette limite est, dans la règle, de 5 unités.
+2 Ces seuils peuvent être relevés si besoin pour éviter toute identification ou déduction d’informations sur la situation
+individuelle d’une personne physique ou morale.
+
+Art. 19 Diffusion de résultats par zone géographique
+Les résultats statistiques suivants peuvent être diffusés lorsqu’ils se rapportent à une zone géographique de caractère officiel
+telle que commune, secteur ou sous-secteur statistique, voire à une zone définie groupant au moins 3 adresses ou
+bâtiments distincts :
+a) l’effectif et le mouvement de la population résidante selon le sexe, l’âge, l’état matrimonial et l’origine;
+b) l’effectif des ménages selon la taille;
+c) l’effectif des bâtiments selon le type, l’époque de construction, le nombre d’étages et le nombre de logements;
+d) l’effectif des logements selon la taille, le statut d’occupation, le type de bâtiment et l’époque de construction;
+e) la superficie agricole, la surface cultivée.
+Art. 20 Diffusion de résultats à l’adresse
+1 L’effectif des habitants et celui des logements, sans indication de caractère statistique complémentaire, peuvent être
+
+transmis par adresse et mis à disposition via un système d’information fournissant des données à l’adresse, pour autant que
+ces résultats soient utilisés à des fins scientifiques, d'études, de planification ou de statistique.
+2 Les modalités de cette transmission sont définies par l’autorité statistique.
+3 Les modalités d’accès à ces résultats via un système d’information sont définies par l’autorité statistique, d’entente avec
+l’administrateur du système.
+
+Art. 21 Application
+1 Afin d’assurer une application uniforme des principes ayant trait au secret statistique, les autres producteurs de statistique
+publique cantonale avisent l'autorité statistique de tous les cas de communication de données qui ne sont pas clairement
+prévus par la loi ou le présent règlement.
+2 L’autorité statistique édicte des directives techniques en matière de secret statistique qui s’appliquent à l’ensemble du
+système cantonal de statistique publique.
+
+Chapitre V Dispositions finales et transitoires
+Art. 22 Clause abrogatoire
+Le règlement d'exécution de la loi sur la statistique publique cantonale, du 23 juin 1993, est abrogé.
+Art. 23 Entrée en vigueur
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
+
+Annexe
+
+Logo du label « Statistique Genève » cité à l’article 10
 
 RSG
 
-Intitulé
-
 B 4 40.01
 
-R d’exécution de la loi sur la statistique publique cantonale
+Intitulé
 
 Date d'adoption
 
 Entrée en vigueur
 
-23.06.1993
+R d’exécution de la loi sur la statistique publique
+cantonale
 
-01.07.1993
+19.11.2014
 
-19.12.2001
-28.02.2006
-11.11.2008
-10.03.2010
-26.05.2010
-04.03.2013
-15.05.2014
+26.11.2014
 
-01.03.2002
-28.02.2006
-11.11.2008
-01.06.2010
-02.06.2010
-04.03.2013
-15.05.2014
-
-Modifications :
-1. n.t. : 15/1, 17/1
-2. n.t. : rectification selon 7C/1, B 2 05 (2, 15)
-3. n.t. : rectification selon 7C/1, B 2 05 (17/1f)
-4. n.t. : 15, 17/1; a. : 17/3
-5. n.t. : 17/1a, 17/1f, 17/1g, 17/1k
-6. n.t. : rectification selon 7C/1, B 2 05 (17/1e)
-7. n.t. : rectification selon 7C/1, B 2 05 (2/2, 15/2)
+Modification : néant
