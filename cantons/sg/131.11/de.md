@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "131.11"
 title: "Geschäftsreglement des Kantonsrates"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/1777/show_as_json"
+version: "2014-11-26"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/1914/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15413"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsreglement des Kantonsrates\*
 
 (GeschKR)
 
-vom 24.10.1979 (Stand 28.09.2011)
+vom 24.10.1979 (Stand 26.11.2014)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -46,7 +46,7 @@ als Reglement:[^7]
 - c) Gesetze;
 - d) …
 - e) dem Finanzreferendum unterstehende Kantonsratsbeschlüsse;
-- f) Genehmigung von Erlassen;
+- f)\* Genehmigung von Erlassen sowie von Regierungsbeschlüssen über Abschluss und Kündigung von zwischenstaatlichen Vereinbarungen mit Verfassungs- und Gesetzesrang;
 - g) einfache Kantonsratsbeschlüsse über Voranschlag und Rechnung des Staates sowie über andere Gegenstände, für die der Kantonsrat abschliessend zuständig ist;
 - h) übrige Beschlüsse, insbesondere über:
   -  Gültigkeit der Kantonsratswahlen,
@@ -90,6 +90,7 @@ als Reglement:[^7]
 - c) wählt Mitglieder und Präsidenten der Kommissionen, soweit sie nicht vom Kantonsrat gewählt werden;
 - c<sup>bis</sup>) genehmigt die Wahl des Leiters des parlamentarischen Kommissionsdienstes;
 - c<sup>ter</sup>) bezeichnet bei vom Kantonsrat eingereichten Standesinitiativen die Vertretung für die Anhörung durch die zuständige Kommission der eidgenössischen Räte;[^8]
+- c<sup>quater</sup>\* genehmigt die Wahl der Leiterin oder des Leiters der kantonalen Fachstelle für Datenschutz bzw. die Auflösung des Dienstverhältnisses;
 - d) legt das Reglement aus und überwacht dessen Anwendung;
 - e) unterbreitet dem Kantonsrat auf Mitte der vierjährigen Amtsdauer einen Bericht über die Tätigkeit des Parlamentes und schlägt gegebenenfalls Verbesserungen von Organisation und Verfahren vor;
 - f) bereitet Reglementsänderungen und Beschlüsse vor, welche die Geschäftsordnung des Kantonsrates betreffen;
@@ -155,7 +156,7 @@ als Reglement:[^7]
 - b) Petitionen;
 - b<sup>bis</sup>) …
 - c) Begnadigungsgesuche;
-- d) Disziplinarfälle sowie Straf- und Verantwortlichkeitsklagen betreffend oberste kantonale Behörden;
+- d)\* Administrativuntersuchungen, Disziplinarfälle sowie Straf- und Verantwortlichkeitsklagen betreffend oberste kantonale Behörden;
 - e) Aufsicht über die Strafuntersuchungs- und Vollzugsbehörden und das Konkursamt sowie über die Gerichte und die ihnen unterstellten Behörden, Beamten und Angestellten.
 
 <sup>2</sup> Der Kantonsrat kann ausnahmsweise eine besondere Kommission bestellen.
@@ -581,11 +582,15 @@ als Reglement:[^7]
 
 <sup>2</sup> Organisatorische Mitteilungen obliegen dem Sekretär.
 
-###### Art. 55 Entschuldigung und Rücktritt\*
+###### Art. 55 Anwesenheit, Abwesenheit und Rücktritt\*
 
-<sup>1</sup> Kann ein Kommissionsmitglied an einer Sitzung nicht teilnehmen, so entschuldigt es sich rechtzeitig beim Präsidenten.
+<sup>1</sup> Die Kommissionsmitglieder nehmen an den Kommissionssitzungen teil.\*
 
-<sup>2</sup> Kann ein Kommissionsmitglied im Wesentlichen nicht an den Verhandlungen teilnehmen, so reicht es dem Fraktionspräsidenten seinen Rücktritt ein. Dieser macht dem Präsidenten einen Vorschlag für die Ersatzwahl.
+<sup>2</sup> Kann ein Kommissionsmitglied an einer Sitzung nicht teilnehmen, so entschuldigt es sich rechtzeitig beim Präsidenten.\*
+
+<sup>3</sup> Kann ein Kommissionsmitglied im Wesentlichen nicht an den Verhandlungen teilnehmen, so reicht es dem Fraktionspräsidenten seinen Rücktritt ein. Dieser macht dem Präsidenten einen Vorschlag für die Ersatzwahl.\*
+
+<sup>4</sup> Das Präsidium kann in besonderen Fällen die Stellvertretung oder den zeitlich begrenzten Ersatz von Mitgliedern nicht ständiger Kommissionen vorsehen.\*
 
 ###### Art. 55<sup>bis</sup>\* Anwesenheit
 
@@ -667,17 +672,29 @@ als Reglement:[^7]
 
 ## (2.4.) 4. Protokoll
 
-###### Art. 65 Im allgemeinen
+###### Art. 65 Allgemeines\*
 
-<sup>1</sup> Das Kommissionsprotokoll enthält in der Regel die Namen der Antragsteller, die Anträge und die Gründe, die zur Annahme oder Ablehnung geführt haben. Auch Minderheitsmeinungen sind wiederzugeben. Ein Mitglied kann verlangen, dass eine Erklärung wörtlich zu Protokoll genommen wird.
+<sup>1</sup> Das Kommissionsprotokoll situiert die Kommissionssitzung und macht sie nachvollziehbar.\*
 
-<sup>2</sup> Der Sekretär legt den Protokollentwurf dem Kommissionspräsidenten innert einer Woche vor. Das Protokoll wird so rasch wie möglich zugestellt.\*
+<sup>2</sup> Es enthält wenigstens:\*
 
-<sup>3</sup> In der Redaktionskommission tritt die Ausfertigung der Anträge an die Stelle des Protokolls.
+- a)\* den wesentlichen Verlauf der Sitzung;
+- b)\* die Anträge und deren Begründung;
+- c)\* die Beschlüsse der Kommission.
 
-###### Art. 66\* Rechtsetzende Erlasse
+<sup>3</sup> Über die Spezialdiskussion von Vorlagen mit rechtsetzenden Erlassen und ihnen gleichgestellten Beschlüssen wird ein ausführliches Protokoll geführt.\*
 
-<sup>1</sup> Über die Beratung von Vorlagen mit rechtsetzenden Erlassen und ihnen gleichkommenden Beschlüssen wird ein ausführliches Protokoll mit Angaben der Votanten geführt.
+<sup>4</sup> Ein Kommissionsmitglied kann verlangen, dass eine Erklärung wörtlich protokolliert wird.\*
+
+###### Art. 66\* Protokollersatz\*
+
+<sup>1</sup> Die Anträge der Redaktionskommission treten an die Stelle eines Sitzungsprotokolls.\*
+
+###### Art. 66<sup>bis</sup>\* Ausfertigung
+
+<sup>1</sup> Der Sekretär legt den Protokollentwurf dem Kommissionspräsidenten innert Wochenfrist zur Genehmigung und Unterzeichnung vor.
+
+<sup>2</sup> Er lässt das genehmigte und unterzeichnete Protokoll verzugslos zustellen.
 
 ###### Art. 67\* Einsichtgabe
 
@@ -814,9 +831,9 @@ als Reglement:[^7]
 
 <sup>2</sup> Vorstösse, die den gleichen Gegenstand betreffen, können miteinander beraten werden.
 
-<sup>3</sup> Ausser den im Geschäftsverzeichnis aufgeführten Geschäften sind nur Mitteilungen des Präsidenten und ausnahmsweise, wenn das Präsidium es gestattet, Erklärungen der Regierung und der Fraktionen sowie Richtigstellungen zulässig.
+<sup>3</sup> Ausser den im Geschäftsverzeichnis aufgeführten Geschäften sind nur Mitteilungen des Präsidenten und ausnahmsweise, wenn das Präsidium es gestattet, Erklärungen der Regierung und der Fraktionen, persönliche Erklärungen von Ratsmitgliedern, die sich auf höchstens drei Minuten beschränken, und Richtigstellungen zulässig.\*
 
-###### Art. 83\* Beratungsunterlagen a) Regel
+###### Art. 83\* Beratungsunterlagen\*
 
 <sup>1</sup> Die Beratungsunterlagen werden den Mitgliedern des Kantonsrates laufend in elektronischer Form zur Verfügung gestellt.
 
@@ -825,17 +842,25 @@ als Reglement:[^7]
 - a) 14 Tage vor Sessionsbeginn in elektronischer Form zur Verfügung stehen;
 - b) 11 Tage vor Sessionsbeginn in gedruckter Form im Besitz der Ratsmitglieder sein.
 
-###### Art. 84\* b) Änderungsanträge
+###### Art. 84\* Anträge a) Anträge in der Sache\*
 
-<sup>1</sup> Änderungsanträge vorberatender Kommissionen und der Regierung, die nicht mit den Beratungsunterlagen zur Verfügung gestellt oder zugestellt werden können, werden so rasch als möglich in elektronischer Form zur Verfügung gestellt und in gedruckter Form vor Sessionsbeginn zugestellt oder verteilt.
+<sup>1</sup> Anträge vorberatender Kommissionen und der Regierung, die nicht mit den Beratungsunterlagen zur Verfügung gestellt oder zugestellt werden können, werden so rasch als möglich in elektronischer Form zur Verfügung gestellt und in gedruckter Form vor Sessionsbeginn zugestellt oder verteilt.\*
 
 <sup>2</sup> Anträge von Ratsmitgliedern werden während der Session ausgeteilt, wenn sie rechtzeitig der Staatskanzlei übermittelt werden. Andernfalls sind sie dem Präsidenten schriftlich einzureichen, der sie dem Rat mündlich bekannt gibt. Der Staatskanzlei und dem Ratspräsidenten schriftlich eingereichte Anträge bedürfen der Bestätigung des Antragstellers bei der Beratung.
 
-###### Art. 85 Ordnungsanträge
+###### Art. 85 b) Ordnungsanträge\*
 
-<sup>1</sup> Anträge, die das Verfahren betreffen, sind Ordnungsanträge.
+<sup>1</sup> Ordnungsanträge sind Anträge, die das Verfahren einer laufenden Beratung, einer laufenden Abstimmung oder einer laufenden Wahl betreffen.\*
+
+<sup>1<sup>bis</sup></sup> Ordnungsanträge, die auf die Gestaltung der Session und der Sitzungen abzielen, sind unzulässig.\*
 
 <sup>2</sup> Ist ein Ordnungsantrag gestellt, so wird die Beratung über den Hauptgegenstand unterbrochen und erst nach Erledigung des Ordnungsantrags wieder aufgenommen.
+
+###### Art. 85<sup>bis</sup>\* c) Zulassung
+
+<sup>1</sup> Wird die Zulässigkeit eines Antrags bestritten, entscheidet der Rat über die Frage der Zulässigkeit.
+
+<sup>2</sup> Die Beratung über den Hauptgegenstand wird unterbrochen und erst nach der Klärung der Frage der Zulässigkeit des Antrags fortgesetzt.
 
 ###### Art. 86 Diskussion a) Zulassung
 
@@ -889,7 +914,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Die Beratung einer Vorlage wird mit dem Eintreten eröffnet.
 
-<sup>2</sup> Wird das Eintreten auf die Vorlage bestritten, wird eine Eintretensdiskussion geführt. Darin können Anträge auf Nichteintreten, auf Verschieben des Eintretensbeschlusses sowie auf Rückweisung der Vorlage an die vorberatende Kommission oder an die Regierung gestellt werden.
+<sup>2</sup> Wird das Eintreten auf die Vorlage bestritten, wird eine Eintretensdiskussion geführt. Darin können Anträge auf Nichteintreten, auf Verschieben des Eintretensbeschlusses sowie auf Rückweisung der Vorlage an die vorberatende Kommission oder an die Regierung gestellt werden. Zuerst wird über Eintreten, dann allenfalls über Rückweisung abgestimmt.\*
 
 <sup>3</sup> Wird das Eintreten nicht bestritten, wird keine Eintretensdiskussion geführt. Das Präsidium oder der Kantonsrat kann aber eine Eintretensdiskussion beschliessen.
 
@@ -1113,9 +1138,13 @@ als Reglement:[^7]
 
 <sup>2</sup> Einreichung des Standesbegehrens, Stellungnahme der Regierung, Eintreten, Beratung und Beschlussfassung richten sich nach den Bestimmungen dieses Erlasses über die Motion.
 
+<sup>3</sup> Das Standesbegehren bedarf der Begründung, insbesondere der Zielsetzungen des Erlasses, der mit der Standesinitiative erwirkt werden will.\*
+
 ###### Art. 124<sup>ter</sup>\* Einreichung der Standesinitiative
 
 <sup>1</sup> Hat der Kantonsrat das Standesbegehren gutgeheissen, reicht das Präsidium die Standesinitiative der Bundesversammlung ein.
+
+<sup>2</sup> Es übernimmt die Begründung des Standesbegehrens in die Standesinitiative.\*
 
 ### (3.2.4.) d) Fragestunde
 
@@ -1346,15 +1375,15 @@ als Reglement:[^7]
 
 ###### Art. 149\* Aufzeichnung a) Aufnahme im Wortlaut
 
-<sup>1</sup> Die Verhandlungen des Kantonsrates können zur Erleichterung der Protokollführung durch technische Hilfsmittel im Wortlaut aufgenommen werden.
+<sup>1</sup> Die Verhandlungen des Kantonsrates werden zur Erleichterung der Protokollführung durch technische Hilfsmittel im Wortlaut aufgenommen.\*
 
 <sup>2</sup> Der Kantonsrat kann in besonderen Fällen ein Wortprotokoll beschliessen.
 
-###### Art. 149<sup>bis</sup>\* b) elektronisches Abstimmen
+###### Art. 149<sup>bis</sup>\* b) Speicherung und Löschung\*
 
-<sup>1</sup> Die elektronischen Daten der Abstimmungen werden gespeichert, bis das Kantonsratsprotokoll massgeblich geworden ist, anschliessend gelöscht.
+<sup>1</sup> Die elektronischen Aufzeichnungen der Verhandlungen des Kantonsrates und die elektronischen Daten der Abstimmungen werden gespeichert, bis das Kantonsratsprotokoll massgeblich geworden ist, anschliessend gelöscht.\*
 
-# (4.) Entschädigungen
+# (4.) IV. Entschädigungen
 
 ## (4.1.) 1. Mitglieder des Kantonsrates\*
 
@@ -1488,16 +1517,19 @@ nGS 14–85
 | Gliederungstitel 1.1. | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 1 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 2 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
+| Art. 2, Abs. 1, f) | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 3 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 4 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 5 | geändert | 41–35 | 04.04.2006 | *keine Angabe* |
 | Art. 7 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
+| Art. 7, Abs. 1, c<sup>quater</sup> | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 8 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 10 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 11 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 12 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 13 | aufgehoben | 30–2 | 01.12.1994 | *keine Angabe* |
 | Art. 14 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
+| Art. 14, Abs. 1, d) | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 14<sup>bis</sup> | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 14<sup>ter</sup> | aufgehoben | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 15 | geändert | 46–50 | 14.02.2011 | *keine Angabe* |
@@ -1548,6 +1580,11 @@ nGS 14–85
 | Art. 53, Abs. 2 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 54 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 55 | Artikeltitel geändert | 22–1 | 27.11.1986 | *keine Angabe* |
+| Art. 55 | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 55, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 55, Abs. 2 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 55, Abs. 3 | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 55, Abs. 4 | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 55<sup>bis</sup> | eingefügt | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 58 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
 | Art. 59, Abs. 2 | geändert | 22–1 | 27.11.1986 | *keine Angabe* |
@@ -1561,8 +1598,19 @@ nGS 14–85
 | Art. 64, Abs. 1 | geändert | 22–1 | 27.11.1986 | *keine Angabe* |
 | Art. 64, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 64, Abs. 2 | eingefügt | 26–30 | 20.02.1991 | *keine Angabe* |
+| Art. 65 | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 65, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 65, Abs. 2 | geändert | 30–2 | 01.12.1994 | *keine Angabe* |
+| Art. 65, Abs. 2 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 65, Abs. 2, a) | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 65, Abs. 2, b) | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 65, Abs. 2, c) | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 65, Abs. 3 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 65, Abs. 4 | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 66 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
+| Art. 66 | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 66, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 66<sup>bis</sup> | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 67 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Gliederungstitel 3. | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 68 | geändert | 46–99 | 28.09.2011 | 01.06.2012 |
@@ -1577,13 +1625,22 @@ nGS 14–85
 | Art. 79 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 80 | aufgehoben | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 82 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 82, Abs. 3 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 83 | geändert | 41–35 | 04.04.2006 | *keine Angabe* |
+| Art. 83 | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 84 | geändert | 41–35 | 04.04.2006 | *keine Angabe* |
+| Art. 84 | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 84, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 85 | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 85, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 85, Abs. 1<sup>bis</sup> | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 85<sup>bis</sup> | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 87 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
 | Art. 88, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 89 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
 | Art. 91 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 93 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 93, Abs. 2 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 94 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
 | Art. 95, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 98 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
@@ -1619,7 +1676,9 @@ nGS 14–85
 | Art. 123 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 124, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 124<sup>bis</sup> | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
+| Art. 124<sup>bis</sup>, Abs. 3 | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 124<sup>ter</sup> | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
+| Art. 124<sup>ter</sup>, Abs. 2 | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 125 | aufgehoben | 26–30 | 20.02.1991 | *keine Angabe* |
 | Art. 126 | aufgehoben | 26–30 | 20.02.1991 | *keine Angabe* |
 | Art. 127 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
@@ -1653,7 +1712,10 @@ nGS 14–85
 | Art. 147<sup>bis</sup> | aufgehoben | 41–35 | 04.04.2006 | *keine Angabe* |
 | Art. 148 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 149 | geändert | 41–35 | 04.04.2006 | *keine Angabe* |
+| Art. 149, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 149<sup>bis</sup> | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 149<sup>bis</sup> | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 149<sup>bis</sup>, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Gliederungstitel 4.1. | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 150 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 150<sup>bis</sup> | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
@@ -1858,6 +1920,39 @@ nGS 14–85
 | 14.02.2011 | *keine Angabe* | Art. 15 | geändert | 46–50 |
 | 14.02.2011 | *keine Angabe* | Art. 106 | geändert | 46–50 |
 | 28.09.2011 | 01.06.2012 | Art. 68 | geändert | 46–99 |
+| 26.11.2014 | 26.11.2014 | Art. 2, Abs. 1, f) | geändert | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 7, Abs. 1, c<sup>quater</sup> | eingefügt | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 14, Abs. 1, d) | geändert | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 55 | Artikeltitel geändert | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 55, Abs. 1 | geändert | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 55, Abs. 2 | geändert | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 55, Abs. 3 | eingefügt | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 55, Abs. 4 | eingefügt | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 65 | Artikeltitel geändert | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 65, Abs. 1 | geändert | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 65, Abs. 2 | geändert | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 65, Abs. 2, a) | eingefügt | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 65, Abs. 2, b) | eingefügt | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 65, Abs. 2, c) | eingefügt | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 65, Abs. 3 | geändert | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 65, Abs. 4 | eingefügt | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 66 | Artikeltitel geändert | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 66, Abs. 1 | geändert | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 66<sup>bis</sup> | eingefügt | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 82, Abs. 3 | geändert | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 83 | Artikeltitel geändert | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 84 | Artikeltitel geändert | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 84, Abs. 1 | geändert | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 85 | Artikeltitel geändert | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 85, Abs. 1 | geändert | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 85, Abs. 1<sup>bis</sup> | eingefügt | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 85<sup>bis</sup> | eingefügt | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 93, Abs. 2 | geändert | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 124<sup>bis</sup>, Abs. 3 | eingefügt | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 124<sup>ter</sup>, Abs. 2 | eingefügt | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 149, Abs. 1 | geändert | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 149<sup>bis</sup> | Artikeltitel geändert | 2015-002 |
+| 26.11.2014 | 26.11.2014 | Art. 149<sup>bis</sup>, Abs. 1 | geändert | 2015-002 |
 
 [^1]: Nunmehr als Präsidium bezeichnet.
 [^2]: Vgl. Schriftenreihe «Der Kanton St.Gallen heute und morgen» Nr. 6: «Parlamentsreform?», Staatskanzlei St.Gallen 1977.
