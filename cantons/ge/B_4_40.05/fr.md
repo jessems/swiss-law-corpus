@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 40.05"
 title: "Règlement sur les émoluments requis pour les prestations de l’office cantonal de la statistique"
 lang: "fr"
-version: "2011-12-29"
-source: "https://www.lexfind.ch/tolv/177857/fr"
+version: "2014-11-26"
+source: "https://www.lexfind.ch/tolv/177859/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31647"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ Tableau historique
 du 9 avril 2008
 (Entrée en vigueur : 17 avril 2008)
 
-Le CONSEIL D’ÉTAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu l’article 23 de la loi sur la statistique publique cantonale, du 24 janvier 2014, (2)
 arrête :
 
 Chapitre I Dispositions générales
@@ -50,9 +51,7 @@ Art. 6 Echéance
 a) dès la notification à l'assujetti;
 b) si la décision est attaquée, dès l'entrée en force de la décision sur recours.
 2 Le délai de paiement est de 30 jours à compter de l'établissement de la facture.
-Art. 7 Utilisation et reproduction des résultats statistiques
-1 Les résultats statistiques peuvent être utilisés librement dans le cadre des dispositions prévues par la loi sur la statistique publique cantonale, du 11 mars 1993.
-2 Le destinataire de résultats statistiques s'engage à mentionner leur source (office producteur) et leur origine (relevé statistique), lorsqu'il les utilise.
+Art. 7 (2)
 
 Chapitre II Montant des émoluments
 Art. 8 Publications
@@ -65,7 +64,7 @@ la demi-heure, il est perçu en sus 50 F par demi-heure supplémentaire.
 3 La remise des documents par voie électronique demeure gratuite, sous réserve de l’alinéa 2.
 Art. 10(1) Feuilles imprimées
 La remise de feuilles imprimées (cartes, plans, graphiques) intervient au prix du marché, moyennant accord préalable portant sur le prix convenu entre le requérant et l'institution, à
-défaut d’un tarif spécifique prévu par voie règlementaire.
+défaut d’un tarif spécifique prévu par voie réglementaire.
 Art. 11 Travaux à la demande
 1 Les frais d'étude sont facturés intégralement lorsqu'une opération exige plus d'une heure de travail.
 2 L'émolument est de 100 F par heure de travail et s'applique dès la première heure. Ensuite, la facturation s’opère par tranches d’une demi-heure. Toute demi-heure entamée est due.
@@ -117,8 +116,11 @@ Entrée en vigueur
 17.04.2008
 
 21.12.2011
+19.11.2014
 
 29.12.2011
+26.11.2014
 
 Modifications :
 1. n.t. : 9, 10
+2. n. : cons.; a. : 7
