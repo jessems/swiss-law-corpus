@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2014-09-06"
-source: "https://www.lexfind.ch/tolv/175757/fr"
+version: "2014-11-26"
+source: "https://www.lexfind.ch/tolv/175758/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -85,14 +85,14 @@ En faveur des autorités cantonales
 1 Le département est autorisé à communiquer les renseignements nécessaires à l'application de la loi sur les bourses et prêts d'études, du 17 décembre 2009; de la loi sur la formation
 continue des adultes, du 18 mai 2000; de la loi d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997; de la loi générale sur le logement et la protection des
 locataires, du 4 décembre 1977 (chapitre III); de la loi générale sur les contributions publiques, du 9 novembre 1887; de la loi d'application du code civil suisse et d’autres lois fédérales
-en matière civile, du 11 octobre 2012; de la loi sur la statistique publique cantonale, du 11 mars 1993; du règlement d'application de diverses dispositions fiscales fédérales, du 30
+en matière civile, du 11 octobre 2012; de la loi sur la statistique publique cantonale, du 24 janvier 2014(29); du règlement d'application de diverses dispositions fiscales fédérales, du 30
 décembre 1958; de la présente loi; de la loi sur l'insertion et l'aide sociale individuelle, du 22 mars 2007; de la loi sur les allocations familiales, du 1 er mars 1996; de la loi sur le service
 de l'emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du
 14 octobre 1965; de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968; de la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; de
 la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le
 
 recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en matière civile,
-administrative et pénale, du 28 juillet 2010; de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; de la loi sur le revenu déterminant unifié, du 19 mai 2005(30); de la
+administrative et pénale, du 28 juillet 2010; de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; de la loi sur le revenu déterminant unifié, du 19 mai 2005(31); de la
 loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006; de la loi fédérale sur
 l'harmonisation des registres des habitants et d'autres registres officiels de personnes, du 23 juin 2006, respectivement : (27)
 a) au personnel du service des bourses et prêts d'études; (16)
@@ -101,8 +101,8 @@ c) à la commission des allocations spéciales, à la chambre des assurances soc
 saisis;(20)
 d) au personnel du service du logement et du service de la surtaxe chargé du contrôle des conditions relatives aux locataires et de la perception des surtaxes;
 e) au personnel des communes genevoises, chargé du traitement des bordereaux de la taxe professionnelle communale;
-f) au personnel de l’office du registre foncier et de la mensuration officielle (29);
-g) au personnel de l’office cantonal de la statistique chargé de l'élaboration des statistiques fiscales cantonales; (1)
+f) au personnel de l’office du registre foncier et de la mensuration officielle (30);
+g) au personnel de l’office cantonal de la statistique chargé de l’élaboration des statistiques cantonales en matière fiscale et en matière de revenus; (29)
 h) au Tribunal administratif de première instance (21) pour l'instruction des cas en matière fiscale dont il est saisi; (12)
 i) au personnel de l'Hospice général chargé de l'application de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007; (22)
 j) au personnel des caisses d’allocations familiales;
@@ -115,12 +115,12 @@ o) au personnel de l’office cantonal de l’assurance-invalidité chargé d’
 p) à l’office cantonal de l’inspection et des relations du travail (5);
 q) au personnel de l’autorité compétente chargée de l’application de la loi sur l’énergie, du 18 septembre 1986;
 r) au personnel du service cantonal d’avance et de recouvrement des pensions alimentaires, au sens de la loi sur l’avance et le recouvrement des pensions alimentaires, du 22
-avril 1977;(30)
-s) au personnel des offices et services chargés de l’application de la loi sur le revenu déterminant unifié, du 19 mai 2005 (30)
+avril 1977;(31)
+s) au personnel des offices et services chargés de l’application de la loi sur le revenu déterminant unifié, du 19 mai 2005; (31)
 t) au personnel des offices et services chargés de l'application de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son
-ordonnance d'application, du 6 septembre 2006;(30)
-u) au personnel de l’institution compétente chargée de l'orientation des bénéficiaires au sens de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; (30)
-v) au personnel de l’office cantonal de la population et des migrations (29).(30)
+ordonnance d'application, du 6 septembre 2006;(31)
+u) au personnel de l’institution compétente chargée de l'orientation des bénéficiaires au sens de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; (31)
+v) au personnel de l’office cantonal de la population et des migrations (30).(31)
 2 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires de l’alinéa 1 du présent article.
 En cas de poursuite pénale
 
@@ -739,8 +739,11 @@ de la 2e partie, 53 (note), 53, 54 (note), 54)
 26. n.t. : rectification selon 7C/1, B 2 05 (12/1 phr. 1)
 27. n.t. : 12/1 phr. 1, 62/6, 65/4, 65/5, 67/2
 28. n.: 34/1d
-29. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1u)
-30. n.: (d. : 12/1r-u >> 12/1s-v) 12/1r;
+29. n.t. : Remplacement de « de la loi sur la statistique publique cantonale, du 11 mars 1993 » par « de la loi sur la statistique publique cantonale, du 24 janvier 2014 » :
+12/1 phr. 1;
+n.t. : 12/1g
+30. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1u)
+31. n.: (d. : 12/1r-u >> 12/1s-v) 12/1r;
 n.t. : Remplacement de « loi sur le revenu déterminant le droit aux prestations sociales cantonales » par « loi sur le revenu déterminant unifié » : 12/1 phr. 1;
 n.t. : 12/1s
 
@@ -764,8 +767,7 @@ n.t. : 12/1s
 21.02.2012
 11.10.2012
 20.09.2013
-15.02.2014
-05.06.2014
+24.01.2014
 
 01.06.2012
 18.05.2010
@@ -781,5 +783,7 @@ n.t. : 12/1s
 21.02.2012
 01.01.2013
 01.01.2014
-15.02.2014
-06.09.2014
+26.11.2014
+
+15.02.2014 15.02.2014
+05.06.2014 06.09.2014
