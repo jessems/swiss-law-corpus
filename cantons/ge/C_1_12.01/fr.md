@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 12.01"
 title: "Règlement sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés"
 lang: "fr"
-version: "2014-07-30"
-source: "https://www.lexfind.ch/tolv/180025/fr"
+version: "2014-11-26"
+source: "https://www.lexfind.ch/tolv/180026/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31895"
 format: "pdf"
 ---
@@ -283,8 +283,7 @@ Art. 31 Conditions et procédure
 1 Pour être accrédités, les logopédistes et les thérapeutes en psychomotricité exerçant à titre indépendant doivent répondre aux conditions cumulatives suivantes :
 a) être en possession d'un diplôme reconnu par la Conférence suisse des directeurs cantonaux de l’instruction publique;
 b) être au bénéfice d'une autorisation de pratique délivrée par le département chargé de la santé;
-c) avoir une pratique de 2 ans au taux minimal de 50% ou une supervision par un prestataire accrédité ou par l'une des structures d'évaluation reconnues figurant à l'article 6,
-lettres a à d, qui démontre l'aptitude à travailler dans le domaine.
+c) avoir une pratique de 2 ans au taux minimal de 50% dans le canton de Genève. (5)
 2 La demande d'accréditation est adressée à la direction générale de l'office de l’enfance et de la jeunesse (2) par la prestataire ou le prestataire concerné.
 Art. 32 Retrait de l'accréditation
 La direction générale de l'office de l’enfance et de la jeunesse (2) peut suspendre, retirer ou modifier l'accréditation pour des motifs d'intérêt public, notamment lorsque les conditions de
@@ -522,6 +521,7 @@ Allocation pour impotent
 
 2 Jusqu'au 31 décembre 2011, lorsque l'enfant ou le jeune à besoins éducatifs particuliers ou handicapé est pris en charge dans une structure à caractère résidentiel, accréditée et
 subventionnée par le département, et qu'il perçoit une allocation pour impotent, complétée par une contribution aux frais de pension, versée par l'assurance-invalidité, cette structure en
+
 refacture la moitié aux représentants légaux pour les jours passés dans l'institution.
 Art. 44 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
@@ -624,10 +624,10 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome de Cantalamessa-Baldini-Ambrosi
 – Syndrome de Caratalo-Cilio-Pessagno
 – Syndrome de Carpenter-Waziri
-
 – Syndrome de Cayler (Q 38.6)
 – Syndrome de Christian
 – Syndrome de Christianson
+
 – Syndrome de Chudley-Lowry
 – Syndrome de Chudley-Rozdilsky
 – Syndrome de Cockayne (Q 87.1)
@@ -734,10 +734,10 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome de MEHMO
 – Syndrome de Menkes (E 83.0)
 – Syndrome de Mietens
-
 – Syndrome de Miller-Dieker (Q 04.3
 – Syndrome de Mirhosseini-Holmes-Walton
 – Syndrome de Mollica-Pavone-Antener
+
 – Syndrome de Morillo-Cucci-Passarge
 – Syndrome de Mowat-Wilson (Q 43.1)
 – Syndrome de Moynahan
@@ -844,10 +844,10 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome Ohaha (G 11.1)
 – Syndrome PEHO
 – Syndrome PIBIDS (Q 80.8)
-
 – Syndrome SCARF
 – Syndrome SeSAME
 – Syndrome SIBIDS
+
 – Syndrome XLAG
 – Tetrasomie (Q 99.8)
 – Toxoplasmose congénitale (P 37.1)
@@ -976,12 +976,12 @@ d)
 Troubles de la tonalité
 
 R 49.2 : Hypernasalité et hyponasalité
-
 e)
 
 Symptômes et signes relatifs au langage et à la voix
 
 R 47.0 : Dysphasie et aphasie (inclure : agrammatisme)
+
 R 47.1 : Dysarthrie et anarthrie
 R 48.0 : Dyslexie et alexie (inclure : anorthographie)
 R 48.1 : Agnosie auditive, verbale
@@ -1034,7 +1034,10 @@ R 48.0 → OIC 222 : Alexie
 R 48.1 → OIC 220 : Agnosie (auditive)
 → OIC 231 : Dysgnosie (auditive)
 R 49.0 → OIC 235 : Dysphonie
-R 49.1 → OIC 226 : Aphonie
+R 49.1 → OIC 226 :
+
+Aphonie
+
 R 49.2 → OIC 239 : Troubles de la tonalité (rhinolalie, rhinophonie)
 Commentaire :
 Afin de faciliter la transition de la codification OIC à la codification obligatoire CIM, les codes OIC peuvent être utilisés conjointement aux codes CIM jusqu'au 30.12.2013.
@@ -1137,10 +1140,10 @@ G 80 à G 83
 →
 OIC
 390 : Paralysies cérébrales congénitales
-
 →
 OIC
 397 : Paralysies et parésies congénitales
+
 G 93.0 / Q 01 /
 Q 05 / Q 06
 (2/4/9)
@@ -1177,6 +1180,7 @@ R sur l'intégration des enfants et des jeunes à besoins éducatifs particulier
 et de la jeunesse » : 4, 5/3, 7/3, 28/3, 28/4, 29/2, 30, 31/2, 32, 41
 3. n.t. : rectification selon 7C/1, B 2 05 (40/2)
 4. n.t. : 38
+5. n.t. : 31/1c
 
 09.11.2011 17.11.2011
 24.04.2013 01.05.2013
@@ -1185,3 +1189,4 @@ Modifications :
 
 15.05.2014 15.05.2014
 23.07.2014 30.07.2014
+19.11.2014 26.11.2014
