@@ -1,27 +1,28 @@
 ---
 jurisdiction: "TI"
 number: "843.310"
-title: "Regolamento della Legge d’applicazione della Legge federale concernente condizioni lavorative e salariali minime per lavoratori distaccati in Svizzera e misure collaterali (LDist) e della Legge federale concernente i provvedimenti in materia di lotta contro il lavoro nero (LLN) dell’11 marzo 2008"
+title: "Regolamento della legge d’applicazione della legge federale concernente le misure collaterali per i lavoratori distaccati e il controllo dei salari minimi previsti nei contratti normali di lavoro e della legge federale concernente i provvedimenti in materia di lotta contro il lavoro nero"
 lang: "it"
-version: "2013-12-20"
-source: "https://www.lexfind.ch/tolv/128002/it"
+version: "2014-11-28"
+source: "https://www.lexfind.ch/tolv/128006/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22829"
 format: "pdf"
 ---
 
 10.1.1.5.1
 Regolamento
-della Legge d’applicazione della Legge federale concernente condizioni
-lavorative e salariali minime per lavoratori distaccati in Svizzera e misure
-collaterali (LDist) e della Legge federale concernente i provvedimenti
-in materia di lotta contro il lavoro nero (LLN) dell’11 marzo 2008
+della legge d’applicazione della legge federale concernente
+le misure collaterali per i lavoratori distaccati e il controllo
+dei salari minimi previsti nei contratti normali di lavoro e della
+legge federale concernente i provvedimenti in materia di lotta
+contro il lavoro nero1
 (del 24 settembre 2008)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamata la Legge d’applicazione della Legge federale concernente condizioni lavorative e
-salariali minime per lavoratori distaccati in Svizzera e misure collaterali (LDist) e della Legge
-federale concernente i provvedimenti in materia di lotta contro il lavoro nero (LLN) dell’11 marzo
-2008 (LLDist-LLN),
+vista la legge d’applicazione della legge federale concernente le misure collaterali per i lavoratori
+distaccati e il controllo dei salari minimi previsti nei contratti normali di lavoro e della legge federale
+2
+concernente i provvedimenti in materia di lotta contro il lavoro nero dell’11 marzo 2008;
 decreta:
 Capitolo primo:
 Autorità competenti
@@ -43,7 +44,7 @@ esercitano un’attività lucrativa fino a 3 mesi o 90 giorni lavorativi per ann
 d) la comminazione di sanzioni per violazioni dell’obbligo di notifica di cui alla lettera c) e per
 violazioni dell’art. 12 cpv. 1 lett. c) LDist, limitatamente ai casi di mancato pagamento
 dell’importo della sanzione amministrativa passata in giudicato a seguito di infrazioni all’art. 6
-1
+3
 LDist;
 e) le decisioni d’esclusione dagli appalti pubblici e di riduzione degli aiuti finanziari (art. 13 LLN);
 f) lo svolgimento dei compiti attribuiti al segretariato permanente della Commissione tripartita
@@ -62,27 +63,32 @@ L’UIL è competente per:
 a) i controlli previsti dalla legislazione federale;
 b) la comminazione delle sanzioni previste dagli art. 9 e 12 LDist, ad eccezione delle sanzioni di
 competenza dell’USML di cui all’art. 2 lett. d) del presente regolamento, e la comminazione
-2
+4
 delle contravvenzioni giusta l’art. 18 LNN;
-c) la trasmissione degli atti all’autorità penale nei casi previsti dalla legislazione federale (art. 12
-LDist);
 1
+
+Titolo modificato dal R 26.11.2014; in vigore dal 28.11.2014 - BU 2014, 500.
+Ingresso modificato dal R 26.11.2014; in vigore dal 28.11.2014 - BU 2014, 500.
+3
+Lett. modificata dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 557.
+4
+Lett. modificata dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 557.
 2
 
-Lett. modificata dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 557.
-Lett. modificata dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 557.
-
+c)
 d)
 
 e)
 
+la trasmissione degli atti all’autorità penale nei casi previsti dalla legislazione federale (art. 12
+LDist);
 i controlli che la legislazione federale attribuisce alla Commissione tripartita per quanto
 riguarda le disposizioni di un contratto normale di lavoro sui salari minimi ai sensi dell’art.
-3
-360a CO;
-la denuncia all’autorità penale, in virtù dell’art. 292 CP, per mancato rispetto dei salari minimi
-4
-obbligatori stabiliti da un CNL ai sensi dell’art. 360a CO.
+360a CO e le disposizioni dell’art. 360b CO inerenti all’osservazione della situazione sul
+5
+mercato del lavoro.
+6
+…
 Capitolo secondo:
 Commissione tripartita
 
@@ -130,22 +136,24 @@ che stabilisce l’ammontare dell’indennità e il numero di controlli da effet
 settore.
 Capitolo quarto:
 Disposizioni finali
+
+5
+
+Lett. modificata dal R 26.11.2014; in vigore dal 28.11.2014 - BU 2014, 500; precedente modifica: BU
+2011, 371.
+6
+Lett. abrogata dal R 26.11.2014; in vigore dal 28.11.2014 - BU 2014, 500; precedente modifica: BU
+2011, 371.
+
 Disposizione finale
-
-3
-4
-
-Lett. introdotta dal R 28.6.2011, in vigore dal 1.7.2011 - BU 2011, 371.
-Lett. introdotta dal R 28.6.2011, in vigore dal 1.7.2011 - BU 2011, 371.
-
 Art. 11
 Il presente Regolamento, unitamente al suo allegato di modifica di altri regolamenti, è
 pubblicato nel Bollettino Ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in
-5
+7
 vigore.
 
 Pubblicato nel BU 2008, 560.
 
-5
+7
 
 Entrata in vigore: 26 settembre 2008 - BU 2008, 560.
