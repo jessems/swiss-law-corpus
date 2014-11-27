@@ -4,8 +4,8 @@ sr: "946.231.123.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/150"
 title: "Ordonnance du 14 mars 2014 instituant des mesures à l'encontre de la République centrafricaine"
 lang: "fr"
-version: "2014-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20140520/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-150-20140520-fr-pdf-a.pdf"
+version: "2014-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20141128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-150-20141128-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ République centrafricaine
 
 946.231.123.6
 
-du 14 mars 2014 (Etat le 20 mai 2014)
+du 14 mars 2014 (Etat le 28 novembre 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -200,6 +200,12 @@ citées dans l’annexe.
 ou le transit sont nécessaires aux fins d’une procédure judiciaire, ou en conformité
 avec les décisions du comité compétent du Conseil de sécurité des Nations Unies.
 
+3
+
+946.231.123.6
+
+Commerce extérieur
+
 Section 2
 
 Exécution et dispositions pénales
@@ -209,13 +215,7 @@ Art. 5
 Contrôle et exécution
 
 1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 1 et 2.
-
-3
-
-946.231.123.6
 2 L’ODM
-
-Commerce extérieur
 
 surveille l’exécution de l’interdiction d’entrée et de transit prévue à
 
@@ -280,7 +280,8 @@ visées par les sanctions financières
 
 5
 
-Cette annexe et ses mod. ne sont publiées ni au RO ni au RS (voir RO 2014 707 1211).
+Cette annexe et ses mod. ne sont publiées ni au RO ni au RS (voir RO 2014 707 1211
+4421).
 Commande: SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne. Téléchargement:
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
