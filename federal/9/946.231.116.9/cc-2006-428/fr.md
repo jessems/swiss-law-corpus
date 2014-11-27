@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Ordonnance du 28 juin 2006 instituant des mesures à l'encontre du Bélarus"
 lang: "fr"
-version: "2014-08-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20140805/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20140805-fr-pdf-a.pdf"
+version: "2014-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20141128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20141128-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Bélarus
 
 946.231.116.9
 
-du 28 juin 2006 (Etat le 5 août 2014)
+du 28 juin 2006 (Etat le 28 novembre 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -49,11 +49,14 @@ a.
 
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
-paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les
-options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
-ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution
-de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
-fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
+paiement, les dépôts, les créances et reconnaissances de dette, les titres et
+titres de dette, les certificats de titres, les obligations, les titres de créances,
+les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital;
+les crédits, les droits à des compensations, les cautions, les garanties
+d’exécution de contrats ou autres engagements financiers; les accréditifs, les
+connaissements, les contrats d’assurance, les documents de titrisation de
+parts à des fonds ou à d’autres ressources financières et tout autre instrument
+de financement des exportations;
 
 RO 2006 2749
 1
@@ -92,9 +95,9 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 citées à l’annexe.3
 2 L’Office fédéral des migrations (ODM) peut accorder des exceptions pour des
 
-motifs humanitaires avérés, lorsque la personne se déplace pour assister à des réunions d’organismes internationaux, à des conférences internationales ou pour
-mener un dialogue politique concernant le Bélarus ou si la protection d’intérêts
-suisses l’exige.
+motifs humanitaires avérés, lorsque la personne se déplace pour assister à des réunions d’organismes internationaux, à des conférences internationales ou pour mener
+un dialogue politique concernant le Bélarus ou si la protection d’intérêts suisses
+l’exige.
 
 Section 2
 
@@ -199,7 +202,7 @@ par les sanctions financières
 4
 
 Anciennement annexe 1. Cette annexe et ses mod. ne sont publiées ni au RO ni au RS
-(voir RO 2013 255 2071 2447 5495, 2014 795 2473). Le texte de l’annexe peut être
+(voir RO 2013 255 2071 2447 5495, 2014 795 2473 4419). Le texte de l’annexe peut être
 commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
