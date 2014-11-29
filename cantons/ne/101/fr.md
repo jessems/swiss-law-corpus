@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 lang: "fr"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/53062/fr"
+version: "2014-11-30"
+source: "https://www.lexfind.ch/tolv/53068/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9978"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Constitution
 de la République et Canton de Neuchâtel (Cst. NE)
 
 Etat au
-er
-1 juillet 2014
+30 novembre 2014
 
 Le peuple du canton de Neuchâtel,
 conscient de ses responsabilités à l’égard de la personne humaine, de la
@@ -196,7 +195,6 @@ Art. 10
 
 Sont interdites les lois rétroactives
 supplémentaires pour les particuliers.
-1
 
 qui
 
@@ -205,6 +203,8 @@ entraînent
 des
 
 charges
+
+1
 
 La liberté personnelle est garantie.
 
@@ -754,7 +754,7 @@ La loi peut prévoir d’autres cas d’incompatibilité.
 
 Récusation
 
-Art. 49 1Les membres des autorités cantonales, de même que le personnel
+Art. 497) 1Les membres des autorités cantonales, de même que le personnel
 de l’administration cantonale, doivent se récuser lorsque sont traitées des
 affaires qui les concernent personnellement.
 2
@@ -770,10 +770,20 @@ ses organes.
 
 La loi peut en outre prévoir des dispositions spéciales sur la poursuite pénale
 des membres du Conseil d'Etat et des tribunaux supérieurs.
+7)
+
+Introduit par D accepté en votation populaire du 30 novembre 2014; promulgué le 19 janvier
+2015 (FO 2014 N° 38) avec effet au 30 novembre 2014
 
 9
 
 101
+Destitution
+
+Art. 50a8) La loi peut prévoir la destitution des membres du Conseil d'Etat et
+des autorités judiciaires, de même que la dissolution du Conseil d'Etat. Elle en
+règle la procédure et les conditions.
+
 Devoir
 d’information
 
@@ -830,7 +840,7 @@ Il peut inviter le Conseil d'Etat à engager des négociations en vue de la
 conclusion d'un traité, ainsi qu'à dénoncer un traité existant.
 Finances
 
-Art. 577) 1Le Grand Conseil arrête le budget et approuve les comptes. Il
+Art. 579) 1Le Grand Conseil arrête le budget et approuve les comptes. Il
 autorise le recours à l’emprunt et fixe la limite de l’endettement.
 2
 
@@ -842,6 +852,20 @@ Conseil d’Etat.
 Doivent être votés à la majorité de trois cinquièmes des membres du Grand
 Conseil les lois et décrets qui entraînent de nouvelles dépenses importantes
 pour le canton, une diminution ou une augmentation importante de ses
+8)
+
+9)
+
+10
+
+Introduit par D accepté en votation populaire le 30 novembre 2014; promulgué le 19 janvier
+2015 (FO 2015 N° 3) avec effet au 30 novembre 2014
+er
+Modifié par D accepté en votation populaire le 5 juin 2005; promulgué le 1 juillet 2005 (FO
+2005 N° 34) et par contre-projet du D accepté en votation populaire le 17 juin 2012;
+promulgué le 24 mars 2014 (FO 2014 N° 13)
+
+101
 recettes fiscales. La loi définit les notions de dépense nouvelle importante, de
 diminution et d'augmentation importantes des recettes fiscales.
 3bis
@@ -851,17 +875,6 @@ du Grand Conseil les lois et décrets qui entraînent des économies importantes
 pour le canton, lorsqu'ils sont adoptés en vue de respecter les dispositions
 prévues par la loi en matière de limite de l'endettement. La loi définit la notion
 d'économies importantes.
-7)
-
-10
-
-er
-
-Modifié par D accepté en votation populaire le 5 juin 2005; promulgué le 1 juillet 2005 (FO
-2005 N° 34) et par contre-projet du D accepté en votation populaire le 17 juin 2012;
-promulgué le 24 mars 2014 (FO 2014 N° 13)
-
-101
 4
 
 La même majorité est requise pour l'adoption de tout budget annuel
@@ -874,7 +887,7 @@ lui attribue.
 
 Haute surveillance
 
-Art. 598) 1Le Grand Conseil exerce la haute surveillance sur l’activité du
+Art. 5910) 1Le Grand Conseil exerce la haute surveillance sur l’activité du
 Conseil d’Etat et de l’administration.
 2
 
@@ -920,26 +933,22 @@ peut prévoir d’autres sessions.
 
 Le Grand Conseil se réunit également à la demande de trente-cinq de ses
 membres ou à l’invitation du Conseil d’Etat.
-Organes
-
-Art. 639) 1Le Grand Conseil élit chaque année sa présidente ou son président
-et forme un bureau.
-2
-
-Les membres du Grand Conseil peuvent se constituer en groupes politiques.
-
-8)
-
-9)
+10)
 
 Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
 (FO 2007 N° 86)
-Modifié par D accepté en votation populaire du 3 mars 2013; promulgué le 25 mars 2013 (FO
-2013 N° 13)
 
 11
 
 101
+Organes
+
+Art. 6311) 1Le Grand Conseil élit chaque année sa présidente ou son
+président et forme un bureau.
+2
+
+Les membres du Grand Conseil peuvent se constituer en groupes politiques.
+
 3
 
 Le Grand Conseil constitue parmi ses membres des commissions qui ont en
@@ -1011,6 +1020,15 @@ et les traités intercantonaux.
 
 L’approbation du Grand Conseil est réservée, à moins qu’une loi ou un traité
 approuvé par le Grand Conseil n’en dispose autrement.
+
+11)
+
+12
+
+Modifié par D accepté en votation populaire du 3 mars 2013; promulgué le 25 mars 2013 (FO
+2013 N° 13)
+
+101
 3
 
 Le Conseil d'Etat informe en temps utile le Grand Conseil de ses intentions en
@@ -1019,12 +1037,8 @@ conclure. La loi prévoit les cas dans lesquels il consulte le Grand Conseil ou
 l’une de ses commissions.
 Finances
 
-12
-
 Art. 71 1Le Conseil d’Etat prépare le projet de budget et présente les
 comptes.
-
-101
 2
 
 Il décide des dépenses ainsi que des acquisitions et des aliénations du
@@ -1101,6 +1115,10 @@ Conseil d’Etat dirige un ou plusieurs départements.
 
 Le Conseil d’Etat nomme le personnel de l’administration, qui est soumis à
 ses instructions et à sa surveillance.
+
+13
+
+101
 La chancellerie d’Etat assiste le Conseil d’Etat dans l’exercice de ses
 compétences. Elle est dirigée par une chancelière ou un chancelier d’Etat,
 nommé par le Conseil d’Etat.
@@ -1114,9 +1132,6 @@ Informations
 
 Art. 79 1Le Grand Conseil et ses commissions ont le droit d’obtenir du
 Conseil d’Etat et de l’administration toutes les informations dont ils ont besoin
-13
-
-101
 pour accomplir leurs tâches, notamment dans l’exercice de la haute
 surveillance. En cas de contestation, le Grand Conseil tranche après avoir
 entendu le Conseil d’Etat.
@@ -1153,7 +1168,7 @@ séances du Grand
 Conseil et de ses
 organes
 
-Art. 8210) 1Les membres du Conseil d'Etat peuvent participer aux séances du
+Art. 8212) 1Les membres du Conseil d'Etat peuvent participer aux séances du
 Grand Conseil, y prendre la parole et y faire des propositions dans la mesure
 prévue par la loi.
 2
@@ -1167,7 +1182,7 @@ Organisation
 judiciaire et
 tribunaux
 
-Art. 8311)
+Art. 8313)
 
 1
 
@@ -1186,6 +1201,17 @@ l’ordre judiciaire
 
 Art. 84 1Les magistrats de l’ordre judiciaire sont élus pour une période de six
 ans. Ils sont rééligibles.
+12)
+
+Modifié par D accepté en votation populaire du 3 mars 2013; promulgué le 25 mars 2013 (FO
+2013 N° 13)
+13)
+Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
+(FO 2007 N° 86)
+
+14
+
+101
 2
 
 Dans l’exercice de leur charge, les juges doivent se comporter de manière
@@ -1202,18 +1228,6 @@ Droit applicable
 
 Art. 86 Les tribunaux appliquent le droit fédéral et le droit cantonal. Ils
 n’appliquent pas les dispositions législatives ou réglementaires qui sont
-
-10)
-
-Modifié par D accepté en votation populaire du 3 mars 2013; promulgué le 25 mars 2013 (FO
-2013 N° 13)
-11)
-Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
-(FO 2007 N° 86)
-
-14
-
-101
 contraires à un droit supérieur. Sont réservées les règles du droit fédéral
 relatives à l’application des lois fédérales.
 TITRE V
@@ -1299,6 +1313,9 @@ nécessaire à l'accomplissement des tâches des communes.
 
 Dans son fonctionnement, la collaboration intercommunale doit ménager les
 procédures démocratiques.
+15
+
+101
 1
 
 Pouvoir fiscal et
@@ -1315,6 +1332,11 @@ communes
 Art. 94 L’autonomie des communes est garantie dans les limites de la
 législation cantonale.
 
+Organisation
+
+Art. 9514) 1Chaque commune a un Conseil général, qui est l’autorité
+législative, et un Conseil communal, qui est l’autorité exécutive.
+
 Le pouvoir fiscal des communes est déterminé par la loi.
 
 2
@@ -1322,13 +1344,6 @@ Le pouvoir fiscal des communes est déterminé par la loi.
 La loi institue une péréquation financière qui atténue l’inégalité des capacités
 financières des communes.
 
-15
-
-101
-Organisation
-
-Art. 95 1Chaque commune a un Conseil général, qui est l’autorité législative,
-et un Conseil communal, qui est l’autorité exécutive.
 2
 
 Les deux Conseils sont élus pour quatre ans.
@@ -1346,6 +1361,10 @@ par le Conseil général et fixe le système électoral.
 
 La loi détermine le corps électoral communal et règle la procédure électorale,
 de même que ce qui a trait à l’initiative et au référendum populaires.
+6
+
+La loi peut prévoir la destitution des membres du Conseil communal. Elle en
+règle la procédure et les conditions.
 Surveillance de
 l’Etat
 
@@ -1390,6 +1409,14 @@ institutions d'intérêt public représentant les traditions chrétiennes du pay
 
 L'Etat perçoit gratuitement la contribution ecclésiastique volontaire que les
 Eglises reconnues demandent à leurs membres.
+14)
+
+16
+
+Modifié par D accepté en votation populaire du 30 novembre 2014; promulgué le 19 janvier
+2015 (FO 2015 N° 3) avec effet au 30 novembre 2014
+
+101
 3
 
 Les services que les Eglises reconnues rendent à la collectivité donnent lieu à
@@ -1406,14 +1433,10 @@ Autres
 communautés
 religieuses
 
-16
-
 Art. 99 D'autres communautés religieuses peuvent demander à être
 reconnues d'intérêt public. La loi fixe les conditions et la procédure de la
 reconnaissance. Elle en règle également les effets, à moins que ceux-ci ne
 fassent l'objet d'un concordat.
-
-101
 TITRE VII
 
 Révision de la Constitution
@@ -1468,6 +1491,9 @@ Art. 103 Toute révision, totale ou partielle, de la Constitution fait l’objet
 deux délibérations suivies chacune d'un vote du Grand Conseil. Le second
 débat ne peut avoir lieu qu’un mois après le premier.
 
+17
+
+101
 Référendum final
 
 Art. 104 Dans tous les cas, la nouvelle Constitution ou la partie révisée de la
@@ -1481,18 +1507,12 @@ Abrogations
 
 Art. 105 Sont abrogés:
 a) la Constitution de la République et Canton de Neuchâtel, du 21 novembre
-185812);
-12)
-
-RLN I 6
-
-17
-
-101
-b) le décret concernant les couleurs cantonales, du 11 avril 184813);
+185815);
+b) le décret concernant les couleurs cantonales, du 11 avril 184816);
 c) le décret constitutionnel concernant l'application de la loi fédérale sur
 l'utilisation pacifique de l'énergie atomique et la protection contre les
-radiations, du 29 janvier 197914).
+radiations, du 29 janvier 197917).
+
 Adaptations
 formelles
 
@@ -1525,20 +1545,22 @@ Constitution adoptée par le Grand Conseil le 25 avril 2000 et par le peuple les
 Selon décret du Grand Conseil, du 19 juin 2001 (FO 2001 No 47), l'entrée en
 vigueur est fixée au 1er janvier 2002.
 
-Disposition transitoire à la modification du 26 janvier 201015)
+Disposition transitoire à la modification du 26 janvier 201018)
 L'élection de la députation du canton au Conseil des Etats suisse selon le
 système de la représentation proportionnelle a lieu en même temps que la
 prochaine élection au Conseil national suisse.
 
-13)
-
-RLN I 28
-RLN VII 224
 15)
+
+RLN I 6
+RLN I 28
+17)
+RLN VII 224
+18)
 Introduit par D accepté en votation populaire le 26 septembre 2010, promulgué le 20 avril
 er
 2011 (FO 2010 N° 5) avec effet au 1 mai 2011
-14)
+16)
 
 18
 
@@ -1685,6 +1707,8 @@ Récusation ....................................................................
 49
 Immunité ....................................................................................
 50
+Destitution ..................................................................................
+50a
 Devoir d’information ...................................................................
 51
 
