@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/615_623_547"
 title: "Verordnung vom 26. Januar 1972 über die Arbeit in Unternehmen des öffentlichen Verkehrs (Verordnung zum Arbeitszeitgesetz, AZGV)"
 short: "AZGV"
 lang: "de"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20130501-de-pdf-a.pdf"
+version: "2014-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20141201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20141201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des öffentlichen Verkehrs
 822.211
 
 (Verordnung zum Arbeitszeitgesetz, AZGV)1
-vom 26. Januar 1972 (Stand am 1. Mai 2013)
+vom 26. Januar 1972 (Stand am 1. Dezember 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 21 und 23 des Bundesgesetzes vom 8. Oktober 19712
@@ -145,9 +145,9 @@ berücksichtigt.
 Fassung gemäss Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
 in Kraft seit 1. Jan. 2010 (AS 2009 5959).
 
-822.211
+V zum Arbeitszeitgesetz
 
-Arbeitszeit. V
+822.211
 
 2 Die in den Artikeln 5 ff. genannten Ausnahmen sind mit den privaten Hilfskräften
 
@@ -183,8 +183,7 @@ Abwicklung des Geldverkehrs;
 Nachrichtenübermittlung in allen Formen;
 Reinigungsarbeiten;
 
-b.13 Bau und Unterhalt der Anlagen, Einrichtungen, Fahrzeuge und Komponenten, die von den Dienststellen, welche die Leistungen nach Buchstabe a
-erbringen, verwendet werden;
+b.13 Bau und Unterhalt der Anlagen, Einrichtungen, Fahrzeuge und Komponenten, die von den Dienststellen, welche die Leistungen nach Buchstabe a erbringen, verwendet werden;
 c.14 Erzeugung, Umwandlung, Steuerung und Übertragung von Energie in den
 eigenen Elektrizitätswerken, Unterwerken und Umformerstationen des Unternehmens;
 d.
@@ -281,9 +280,9 @@ Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
 Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
 (AS 1987 738).
 
-822.211
+V zum Arbeitszeitgesetz
 
-Arbeitszeit. V
+822.211
 
 5 Die Höchstarbeitszeit nach Artikel 4 Absatz 3 AZG kann in Ausnahmefällen und
 
@@ -430,11 +429,11 @@ berücksichtigt.
 Fassung gemäss Ziff. I der V vom 27. Okt. 1993, in Kraft seit 1. Jan. 1994
 (AS 1993 2918).
 
-822.211
-
-Arbeitszeit. V
+V zum Arbeitszeitgesetz
 
 Art. 8a31
+
+822.211
 
 Pikettdienst
 
@@ -559,9 +558,9 @@ Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
 Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
 (AS 1987 738).
 
-822.211
+V zum Arbeitszeitgesetz
 
-Arbeitszeit. V
+822.211
 
 4 Der Stundenlohn ist auf Grund von 300 Arbeitstagen zu 7 Stunden zu berechnen.37
 5 Den privaten Hilfskräften, die von Postagenturinhabern beschäftigt werden, dürfen
@@ -701,7 +700,7 @@ Eingefügt durch Ziff. I der V vom 1. Okt. 2010, in Kraft seit 1. Dez. 2010
 Eingefügt durch Ziff. I der V vom 1. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4545).
 
-Arbeitszeit. V
+V zum Arbeitszeitgesetz
 
 822.211
 
@@ -832,11 +831,11 @@ Eingefügt durch Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. Dez. 2005
 Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 5093 5403).
 
-822.211
-
-Arbeitszeit. V
+V zum Arbeitszeitgesetz
 
 Art. 13
+
+822.211
 
 Nachtarbeit
 
@@ -954,11 +953,11 @@ Fassung des zweiten Satzes gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft sei
 Fassung gemäss Ziff. I der V vom 8. März 2013, in Kraft seit 1. Mai 2013
 (AS 2013 1031).
 
-822.211
-
-Arbeitszeit. V
+V zum Arbeitszeitgesetz
 
 Art. 16
+
+822.211
 
 Verschiebung von Ruhetagen
 
@@ -1013,8 +1012,10 @@ Orte, wo auswärtige Ruhezeiten zu verbringen sind, enthalten.
 2 Vor Beginn eines Kalenderjahres oder Fahrplanjahres ist bei jeder Dienststelle eine
 
 Diensteinteilung für alle Arbeitnehmer nach Beilage B (Jahreseinteilung) aufzulegen. Daraus sollen ersichtlich sein:
-
+a.
 60
+
+Name und dienstliche Stellung des Arbeitnehmers;
 
 Aufgehoben durch Ziff. I 9 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
 mit Wirkung seit 1. Jan. 2010 (AS 2009 5959).
@@ -1024,10 +1025,6 @@ mit Wirkung seit 1. Jan. 2010 (AS 2009 5959).
 822.211
 
 Arbeitnehmerschutz
-
-a.
-
-Name und dienstliche Stellung des Arbeitnehmers;
 
 b.
 
@@ -1042,6 +1039,7 @@ d.
 wenn möglich der zu leistende Dienst.
 
 3 Wo aus dienstlichen Gründen eine Jahreseinteilung nach Absatz 2 nicht möglich
+
 ist, kann eine Einteilung nach Beilage C (Monatseinteilung) erstellt werden. In diesem Fall sind jedem Arbeitnehmer vor Beginn des Kalenderjahres das Datum der
 Ferien und die Zahl der Ruhetage und Ruhesonntage für das ganze Jahr bekanntzugeben.
 4 Das Datum der Ferien ist dem Arbeitnehmer wenn möglich früher bekanntzuge-
@@ -1077,25 +1075,25 @@ Absatz 2 hiernach vorgeschriebenen Ferien nach der durchschnittlichen täglichen
 Arbeitszeit.
 2 Der Arbeitnehmer hat je Kalenderjahr Anspruch auf bezahlte Ferien von:
 
-a.
-
 61
 
 16
 
+a.
+
 5 Wochen bis und mit dem Kalenderjahr, in dem er das 20. Altersjahr vollendet;
-
-SR 822.11
-
-822.211
-
-Arbeitszeit. V
 
 b.
 
 5 Wochen vom Beginn des Kalenderjahres, in dem er das 50. Altersjahr vollendet;
 
+SR 822.11
+
+V zum Arbeitszeitgesetz
+
 c.
+
+822.211
 
 6 Wochen vom Beginn des Kalenderjahres, in dem er das 60. Altersjahr vollendet.62
 
@@ -1141,6 +1139,7 @@ Berufskrankheiten
 1 Auf die dem AZG unterstellten Unternehmen und ihre Arbeitnehmer sind unter
 
 Vorbehalt von Absatz 2 anwendbar:
+
 62
 63
 
@@ -1155,8 +1154,7 @@ seit 1. Okt. 1996 (AS 1996 2685).
 
 Arbeitnehmerschutz
 
-a.64 das Unfallversicherungsgesetz vom 20. März 198165, insbesondere die Artikel 81–87, sowie die aufgrund dieses Gesetzes erlassenen Verordnungen
-betreffend die Verhütung von Berufsunfällen und Berufskrankheiten;
+a.64 das Unfallversicherungsgesetz vom 20. März 198165, insbesondere die Artikel 81–87, sowie die aufgrund dieses Gesetzes erlassenen Verordnungen betreffend die Verhütung von Berufsunfällen und Berufskrankheiten;
 b.66 sinngemäss Artikel 6 des Arbeitsgesetzes vom 13. März 196467 sowie die
 Verordnung 3 vom 18. August 199368 zum Arbeitsgesetz;
 c.69 für dauernde Nachtarbeit sinngemäss die Artikel 17c und 17d des Arbeitsgesetzes vom 13. März 1964 sowie die Artikel 43–45 der Verordnung 1 vom
@@ -1216,9 +1214,9 @@ Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4228).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 
-822.211
+V zum Arbeitszeitgesetz
 
-Arbeitszeit. V
+822.211
 
 dem Eidgenössische Departement für Wirtschaft, Bildung und Forschung74 und nach
 Anhören der beteiligten Unternehmen und Arbeitnehmer oder deren Vertreter Ausführungsbestimmungen zu diesem Artikel zu erlassen.
@@ -1287,12 +1285,12 @@ den gesetzlichen Vorschriften den Arbeitnehmern zur Kenntnis zu bringen.
 VII. Ausnahmebestimmungen
 Art. 2979
 
-Sicherheitsorgane der Transportunternehmen
+Beförderung zu Sportveranstaltungen
 
 Für die Sicherheitsorgane nach Artikel 2 des Bundesgesetzes vom 18. Juni 201080
-über die Sicherheitsorgane der Transportunternehmen im öffentlichen Verkehr, die
-zur Begleitung von Fussballfanextrazügen eingesetzt werden, können die Unternehmen und die Arbeitnehmervertreter schriftlich vereinbaren, dass überschritten
-werden darf:
+über die Sicherheitsorgane der Transportunternehmen im öffentlichen Verkehr und
+für das Zugbegleitpersonal, die für die Beförderung zu Sportveranstaltungen eingesetzt werden, können die Unternehmen und die Arbeitnehmervertreter schriftlich
+vereinbaren, dass überschritten werden darf:
 a.
 
 die Dienstschicht an einzelnen Tagen nach Artikel 6 Absatz 1 zweiter Satz
@@ -1342,15 +1340,15 @@ betragen darf. Die Verlängerung muss mit den Arbeitnehmervertretern vorgängig
 
 20
 
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Dez. 2011
-(AS 2011 4743).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3261).
 SR 745.2
 Fassung gemäss Ziff. I der V vom 8. März 2013, in Kraft seit 1. Mai 2013
 (AS 2013 1031).
 
-822.211
+V zum Arbeitszeitgesetz
 
-Arbeitszeit. V
+822.211
 
 schriftlich vereinbart werden. Das von der Vereinbarung betroffene Personal darf
 nicht während zwei aufeinanderfolgenden Saisons der Ausnahmeregelung unterstellt
@@ -1459,9 +1457,9 @@ Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 (AS 2004 4175).
 
-822.211
+V zum Arbeitszeitgesetz
 
-Arbeitszeit. V
+822.211
 
 IX. Schluss- und Übergangsbestimmungen
 Art. 3588
@@ -1469,9 +1467,9 @@ Art. 36
 
 Aufhebung früherer Bestimmungen
 
-1 Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Be-
+1 Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Best-
 
-stimmungen aufgehoben, insbesondere die Vollziehungsverordnungen I89 und II90
+immungen aufgehoben, insbesondere die Vollziehungsverordnungen I89 und II90
 vom 12. August 1921 zum Bundesgesetz betreffend die Arbeitszeit beim Betriebe
 der Eisenbahnen und anderer Verkehrsanstalten und die Verordnung vom 5. Juli
 192391 betreffend die Beschäftigung jugendlicher Personen bei den Transportanstalten.
@@ -1503,21 +1501,31 @@ Aufgehoben durch Ziff. I der V vom 12. Aug. 1981, mit Wirkung seit 1. Jan. 1983
 
 23
 
+Arbeitnehmerschutz
+
 822.211
+Beilage A1
+
+Dienstplan
 
 24
 
-Arbeitnehmerschutz
-
 Arbeitszeit. V
+
+822.211
+Beilage A2
+
+Dienstplan
 
 25
 
 822.211
 
-822.211
-
 Arbeitnehmerschutz
+
+Beilage B
+
+Diensteinteilung des Personals
 
 ∪
 
@@ -1525,24 +1533,18 @@ Arbeitnehmerschutz
 
 Arbeitszeit. V
 
+822.211
+Beilage C1
+
+Diensteinteilung des Personals
+
 27
 
-822.211
+Arbeitnehmerschutz
 
 822.211
+Beilage C2
+
+Dienst- , Ruhetags- und Ferieneinteilung
 
 28
-
-Arbeitnehmerschutz
-
-Arbeitszeit. V
-
-822.211
-
-29
-
-822.211
-
-30
-
-Arbeitnehmerschutz
