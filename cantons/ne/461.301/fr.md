@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.301"
 title: "Règlement d'application de la loi sur la protection des biens culturels"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/58894/fr"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/58896/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11144"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur la protection des biens culturels
 
 Etat au
 er
-1 août 2013
+1 décembre 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la protection des biens culturels, du 29 mars 19951);
@@ -429,8 +429,7 @@ le département se prononce sur l'avant-projet et invite la commune ou le
 propriétaire à lui adresser, avant le début des travaux, le dossier du projet.
 Durant la phase de l'avant-projet, l'OPAN/CP peut procéder à des
 investigations archéologiques, à des sondages picturaux et à des
-recherches historiques en vue d'améliorer la connaissance du bâtiment si la
-valeur de l'objet et la nature des travaux le justifient.
+
 13)
 14)
 
@@ -440,11 +439,15 @@ er
 
 Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
 er
-Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
+Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012 et A
+er
+du 12 novembre 2014 (RSN 720.1; FO 2014 N° 46) avec effet au 1 décembre 2014
 
 461.301
+recherches historiques en vue d'améliorer la connaissance du bâtiment si la
+valeur de l'objet et la nature des travaux le justifient.
 Les requérants doivent présenter les demandes de permis de construire
-conformément à la loi sur les constructions (LC).
+conformément à la loi sur les constructions (LConstr.), du 25 mars 1996.
 3. Troisième phase: projet
 Le dossier du projet déposé au SPMS contient:
 – les plans détaillés;
@@ -499,10 +502,6 @@ présent règlement.
 La subvention fixée d'après les devis reste inchangée si la dépense effective
 dépasse le montant des devis approuvés; elle est réduite et calculée d'après la
 dépense effective si celle-ci est inférieure aux devis.
-3
-
-Les augmentations liées à l'évolution de l'indice des prix à la construction pour
-l'Espace Mittelland sont prises en considération.
 
 15)
 
@@ -519,6 +518,10 @@ Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 ju
 7
 
 461.301
+3
+
+Les augmentations liées à l'évolution de l'indice des prix à la construction pour
+l'Espace Mittelland sont prises en considération.
 Subvention
 cantonale
 
@@ -602,7 +605,6 @@ construits et des objets classés relèvent de la compétence du Conseil d'Etat.
 
 Les subventions ne dépassant pas 5.000 francs sont de la compétence du
 département.
-
 18)
 19)
 
