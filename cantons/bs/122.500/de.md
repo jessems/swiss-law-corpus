@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "122.500"
 title: "Gesetz über die Integration der Migrationsbevölkerung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/122.500/versions/2660/show_as_json"
+version: "2014-12-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/122.500/versions/3244/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4641"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Integration der Migrationsbevölkerung
 
 (Integrationsgesetz)
 
-Vom 18. April 2007 (Stand 1. Januar 2008)
+Vom 18. April 2007 (Stand 1. Dezember 2014)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -53,6 +53,8 @@ beschliesst:
 
 <sup>3</sup> Sie fördern insbesondere den Spracherwerb, das berufliche Fortkommen, die Gesundheitsvorsorge sowie Massnahmen, welche das gegenseitige Verständnis zwischen den Einheimischen und der Migrationsbevölkerung verbessern und ein gedeihliches Zusammenleben zum Ziel haben.
 
+<sup>3<sup>bis</sup></sup> Der Kanton stellt eine bedarfsgerechte Vielfalt an Sprach- und Integrationskursen sicher. Er bietet den neu zugezogenen Migrantinnen und Migranten während ihres ersten Aufenthaltsjahres in der Schweiz einen kostenlosen Sprachkurs an. Die Kosten für weitere Sprach- oder Integrationskurse bemessen sich nach den finanziellen Verhältnissen der Teilnehmerinnen und Teilnehmer. \*
+
 <sup>4</sup> Der Kanton sorgt für die Vermeidung und Bekämpfung von Diskriminierung gegenüber Migrantinnen und Migranten wie auch gegenüber Einheimischen.
 
 <sup>5</sup> Der Kanton stellt die Schulung der kantonalen Mitarbeiterinnen und Mitarbeiter, die mit der Umsetzung der Fördermassnahmen betraut sind, sicher.
@@ -61,13 +63,16 @@ beschliesst:
 
 <sup>7</sup> Nichterwerbstätige, insbesondere Frauen, werden vom Kanton über die Angebote zur Integrationsförderung informiert und beim Spracherwerb unterstützt.
 
-###### § 5 Sprach- und Integrationskurse
+###### § 5 \* Integrationsvereinbarung
 
-<sup>1</sup> Der Kanton stellt eine bedarfsgerechte Vielfalt an Sprach- und Integrationskursen sicher.
+<sup>1</sup> Die Erteilung und jede Verlängerung einer Aufenthaltsbewilligung können zur Erreichung der Integrationsziele mit einer Integrationsvereinbarung verbunden werden. Bei wesentlichen Integrationsdefiziten ist eine Integrationsvereinbarung abzuschliessen, sofern keine anderen migrationsrechtlichen Massnahmen angezeigt sind.
 
-<sup>2</sup> Die Erteilung und die Verlängerung einer Aufenthaltsbewilligung kann zur Erreichung der Integrationsziele mit der Auflage verbunden werden, dass ein Sprach- oder Integrationskurs mit ernsthaftem Engagement absolviert wird. Dies gilt auch für Bewilligungsverfahren im Rahmen des Familiennachzuges. Die Einzelheiten zum Kursbesuch werden in einer Integrationsvereinbarung festgehalten.
+<sup>2</sup> Die Integrationsvereinbarung enthält:
 
-<sup>3</sup> Die Niederlassungsbewilligung kann bei erfolgreicher Integration, namentlich wenn die betroffene Person über gute Kenntnisse einer Landessprache verfügt, nach ununterbrochenem Aufenthalt mit Aufenthaltsbewilligung während der letzten fünf Jahre erteilt werden.
+- a) das konkrete Integrationsziel mit der Verpflichtung zum Besuch eines Sprachkurses oder die Verpflichtung zu einer anderen Integrationsmassnahme; sowie
+- b) die Folgen für den Fall, dass die vereinbarten Massnahmen nicht erfüllt werden.
+
+<sup>3</sup> Die Einhaltung der Integrationsvereinbarung wird bei der Erteilung, der Verlängerung oder beim Widerruf der Aufenthalts- oder Niederlassungsbewilligung berücksichtigt.
 
 ###### § 6 Finanzielle Beiträge
 
@@ -84,6 +89,18 @@ beschliesst:
 <sup>2</sup> Zuziehende werden auf bestehende Angebote zur Integrationsförderung hingewiesen.
 
 <sup>3</sup> Der Kanton informiert die Bevölkerung über die Integrationspolitik und über die Situation der Einheimischen und der Migrationsbevölkerung.
+
+###### § 7a \* Begrüssungsgespräch
+
+<sup>1</sup> Im Rahmen eines individuellen Begrüssungsgesprächs erhalten zuziehende Migrantinnen und Migranten, die sich persönlich beim Einwohneramt anmelden, die Informationen gemäss § 7 Abs. 1.
+
+###### § 7b \* Integrationsgespräch
+
+<sup>1</sup> Im Hinblick auf die erste Verlängerung ihrer Aufenthaltsbewilligung können Migrantinnen und Migranten zu einem Integrationsgespräch eingeladen werden.
+
+<sup>2</sup> Inhalt des Integrationsgesprächs ist die auf den Einzelfall abgestimmte Beratung oder Aufklärung über die Voraussetzungen für die Bewilligungsverlängerung. Die Bewilligungsverlängerung kann mit der Bedingung verbunden werden, dass ein Sprach- oder Integrationskurs besucht wird.
+
+<sup>3</sup> Zum Integrationsgespräch eingeladene Migrantinnen und Migranten sind verpflichtet am Gespräch teilzunehmen. Die Teilnahme ist Bedingung für die Bewilligungsverlängerung. Höher stehendes Recht bleibt vorbehalten.
 
 ###### § 8 Steuerung, Koordination
 
@@ -116,11 +133,19 @@ KB 21.04.2007
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 18.04.2007 | 01.01.2008 | Erlass | Erstfassung | KB 21.04.2007 |
+| 20.11.2014 | 01.12.2014 | § 5 | totalrevidiert | - |
+| 30.11.2014 | 01.12.2014 | § 4 Abs. 3<sup>bis</sup> | eingefügt | - |
+| 30.11.2014 | 01.12.2014 | § 7a | eingefügt | - |
+| 30.11.2014 | 01.12.2014 | § 7b | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.04.2007 | 01.01.2008 | Erstfassung | KB 21.04.2007 |
+| § 4 Abs. 3<sup>bis</sup> | 30.11.2014 | 01.12.2014 | eingefügt | - |
+| § 5 | 20.11.2014 | 01.12.2014 | totalrevidiert | - |
+| § 7a | 30.11.2014 | 01.12.2014 | eingefügt | - |
+| § 7b | 30.11.2014 | 01.12.2014 | eingefügt | - |
 
 [^1]: Wirksam seit 1. 1. 2008.
