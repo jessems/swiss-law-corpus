@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Verordnung vom 3. Juni 2005 über die Gebühren des Bundesamtes für Umwelt (Gebührenverordnung BAFU, GebV-BAFU)"
 short: "GebV-BAFU"
 lang: "de"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20120601-de-pdf-a.pdf"
+version: "2014-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20141201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20141201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,8 +15,8 @@ Verordnung
 
 814.014
 
-(Gebührenverordnung BAFU; GebV-BAFU)1
-vom 3. Juni 2005 (Stand am 1. Juni 2012)
+(Gebührenverordnung BAFU, GebV-BAFU)1
+vom 3. Juni 2005 (Stand am 1. Dezember 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 48 Absatz 2 des Umweltschutzgesetzes vom 7. Oktober 19832,
@@ -25,6 +25,7 @@ auf Artikel 25 des Gentechnikgesetzes vom 21. März 20034 und
 auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes vom
 21. März 19975,6
 verordnet:
+
 Art. 1
 
 Gegenstand
@@ -136,12 +137,18 @@ b.
 
 ungewöhnlich hohen Aufwand verursacht.
 
-2 Werden Arbeiten bei Dritten in Auftrag gegeben, so kann zusätzlich zu den Aus-
+2 Werden Arbeiten bei Dritten in Auftrag gegeben, so kann zusätzlich zu den Ausla-
 
-lagen ein Verwaltungszuschlag von 20 Prozent der ordentlichen Gebühr in Rechnung gestellt werden.
+gen ein Verwaltungszuschlag von 20 Prozent der ordentlichen Gebühr in Rechnung
+gestellt werden. Sind besondere Fachkenntnisse erforderlich, so kann ein Verwaltungszuschlag von höchstens 100 Franken pro Stunde erhoben werden.9
 3 Gebührenzuschläge sind zu begründen und gesondert auszuweisen.
 
+9
+
 2
+
+Fassung gemäss Ziff. III der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
 
 Gebührenverordnung BAFU
 
@@ -154,19 +161,19 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-Verordnung vom 29. November 19959 über die Gebührensätze des Bundesamtes für Umwelt für Dienstleistungen und Verfügungen nach der Stoffverordnung;
+Verordnung vom 29. November 199510 über die Gebührensätze des Bundesamtes für Umwelt für Dienstleistungen und Verfügungen nach der Stoffverordnung;
 
 b.
 
-Verordnung vom 15. Oktober 200110 über die Gebühren für Dienstleistungen nach der Freisetzungsverordnung.
+Verordnung vom 15. Oktober 200111 über die Gebühren für Dienstleistungen nach der Freisetzungsverordnung.
 
 Art. 8
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-…11
-Art. 8a12
+…12
+Art. 8a13
 
 Übergangsbestimmung zur Änderung vom 22. November 2006
 
@@ -179,10 +186,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 
-9
 10
 11
 12
+13
 
 [AS 1996 272, 2000 548]
 [AS 2001 2877]
@@ -197,7 +204,7 @@ Aufsichtsabgaben des Bundesamtes für Energie, in Kraft seit 1. Jan. 2007
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang13
+Anhang14
 (Art. 4 Abs. 1 Bst. a und b)
 
 Feste Gebührenansätze und Gebührenrahmen
@@ -222,29 +229,28 @@ höchstens aber
 
 20 000
 
-– Bundesgesetz vom 1. Juli 196614 über den Naturund Heimatschutz (Art. 3 Abs. 4)
-– Luftfahrtgesetz vom 21. Dezember 194815
+– Bundesgesetz vom 1. Juli 196615 über den Naturund Heimatschutz (Art. 3 Abs. 4)
+– Luftfahrtgesetz vom 21. Dezember 194816
 (Art. 42 Abs. 3)
-– Luftfahrtverordnung vom 14. November 197316
+– Luftfahrtverordnung vom 14. November 197317
 (Art. 86 Abs. 1)
-– Umweltschutzgesetz vom 7. Oktober 198317
+– Umweltschutzgesetz vom 7. Oktober 198318
 (Art. 41 Abs. 2)
-– Verordnung vom 19. Oktober 198818 über
+– Verordnung vom 19. Oktober 198819 über
 die Umweltverträglichkeitsprüfung (Art. 12 Abs. 2)
-– Gewässerschutzgesetz vom 24. Januar 199119
+– Gewässerschutzgesetz vom 24. Januar 199120
 (Art. 35 Abs. 3 und 48 Abs. 1)
-– Gentechnikgesetz vom 21. März 200320
+– Gentechnikgesetz vom 21. März 200321
 (Art. 21 Abs. 1)
-
-13
-
 14
+
 15
 16
 17
 18
 19
 20
+21
 
 4
 
@@ -271,40 +277,40 @@ Franken
 
 –
 
-Freisetzungsverordnung vom 10. September 200821
+Freisetzungsverordnung vom 10. September 200822
 (Art. 44 Abs. 1)
 
-–– Einschliessungsverordnung vom 9. Mai 201222
+–– Einschliessungsverordnung vom 9. Mai 201223
 (Art. 19 Abs. 1 und 2, 20 Abs. 1 sowie 21 Abs. 1)
-– Pflanzenschutzmittelverordnung vom 18. Mai 200523
+– Pflanzenschutzmittelverordnung vom 18. Mai 200524
 (Art. 56 Abs. 1–4)
-– Dünger-Verordnung vom 10. Januar 200124
+– Dünger-Verordnung vom 10. Januar 200125
 (Art. 18 Abs. 3 und 30 Abs. 1 und 2)
-– Pflanzenschutzverordnung vom 28. Februar 200125
+– Pflanzenschutzverordnung vom 28. Februar 200126
 (Art. 7 Abs. 2)
-– Futtermittel-Verordnung vom 26. Mai 199926
+– Futtermittel-Verordnung vom 26. Mai 199927
 (Art. 26 Abs. 2 und 3)
-– Tierseuchenverordnung vom 27. Juni 199527
+– Tierseuchenverordnung vom 27. Juni 199528
 (Art. 279 Abs. 1)
-– Verordnung vom 20. April 198828 über die Ein-,
+– Verordnung vom 20. April 198829 über die Ein-,
 Durch- und Ausfuhr von Tieren und Tierprodukten
 (Art. 25 Abs. 3 Bst. e und 50 Abs. 2 Bst. c)
-– Waldgesetz vom 4. Oktober 199129 (Art. 49 Abs. 2)
-– Fischereigesetz vom 21. Juni 199130 (Art. 21 Abs. 4)
-21
+– Waldgesetz vom 4. Oktober 199130 (Art. 49 Abs. 2)
+– Fischereigesetz vom 21. Juni 199131 (Art. 21 Abs. 4)
 22
 23
-
 24
-25
 
+25
 26
 
 27
-28
 
+28
 29
+
 30
+31
 
 SR 814.911
 SR 814.912
@@ -347,7 +353,7 @@ Widerruf von Verfügungen über Bundesbeiträge
 2a.
 
 Verwaltungshandlungen nach der Verordnung vom
-22. Juni 200531 über den Verkehr mit Abfällen:
+22. Juni 200532 über den Verkehr mit Abfällen:
 
 500
 
@@ -405,32 +411,32 @@ d. Grenzkontrolle für Waren mit Herkunft aus Drittstaaten:
 
 Kontrolle der Betriebsführung im Bereich des forstlichen
 Vermehrungsguts nach der Waldverordnung
-vom 30. November 199233
+vom 30. November 199234
 
 5.
 
 Bewilligungen nach der Jagdverordnung vom
-29. Februar 198834
+29. Februar 198835
 
 6.
 
 Bewilligung für das Einsetzen von landes- und standortfremden Fischen und Krebsen nach der Verordnung vom
-24. November 199335 zum Bundesgesetz über die Fischerei
+24. November 199336 zum Bundesgesetz über die Fischerei
 
 6
 
 900
 
 Verwaltungshandlungen nach der Pflanzenschutzverordnung
-vom 27. Oktober 201032:
+vom 27. Oktober 201033:
 
 4.
 
-31
 32
 33
 34
 35
+36
 
 0.40
 
@@ -464,10 +470,10 @@ und Jahr
 8.
 
 Dienstleistungen im Bereich Hydrologie
-(Art. 57 des Gewässerschutzgesetzes vom 24. Jan. 199136,
-Art. 13 des BG vom 21. Juni 199137 über den Wasserbau
+(Art. 57 des Gewässerschutzgesetzes vom 24. Jan. 199137,
+Art. 13 des BG vom 21. Juni 199138 über den Wasserbau
 sowie Art. 26 der Wasserbauverordnung vom
-2. Nov. 199438):
+2. Nov. 199439):
 
 8.1
 
@@ -501,9 +507,9 @@ Franken
 
 8.1.2
 
-36
 37
 38
+39
 
 Einzelbezug ohne Abonnement
 Behandlungsgebühr pro Bestellung
