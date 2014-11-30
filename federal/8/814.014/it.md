@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordinanza del 3 giugno 2005 sugli emolumenti dell'Ufficio federale dell'ambiente (Ordinanza sugli emolumenti dell'UFAM, OE-UFAM)"
 short: "OE-UFAM"
 lang: "it"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20120601-it-pdf-a.pdf"
+version: "2014-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20141201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20141201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli emolumenti dell’Ufficio federale dell’ambiente
 814.014
 
 (Ordinanza sugli emolumenti dell’UFAM; OE-UFAM)1
-del 3 giugno 2005 (Stato 1° giugno 2012)
+del 3 giugno 2005 (Stato 1° dicembre 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 48 capoverso 2 della legge federale del 7 ottobre 19832
@@ -27,6 +27,7 @@ visto l’articolo 25 della legge del 21 marzo 20034 sull’ingegneria genetica;
 visto l’articolo 46a della legge del 21 marzo 19975 sull’organizzazione del Governo
 e dell’Amministrazione,6
 ordina:
+
 Art. 1
 
 Oggetto
@@ -48,12 +49,6 @@ dall’UFAM dell’esecuzione (organi esecutivi terzi)
 federali.
 3 Sono fatte salve le disposizioni speciali sugli emolumenti.
 
-Art. 2
-
-Ordinanza generale sugli emolumenti
-
-Per quanto la presente ordinanza non preveda una regolamentazione specifica, si
-applicano le disposizioni dell’ordinanza generale dell’8 settembre 20048 sugli emolumenti.
 RU 2005 2603
 1
 Nuovo testo giusta il n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE,
@@ -73,15 +68,19 @@ in vigore dal 1° gen. 2007 (RU 2006 4889).
 Nuova espr. giusta il n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE,
 in vigore dal 1° gen. 2007 (RU 2006 4889). Di detta mod. é tenuto conto in tutto il
 presente testo.
-8
-RS 172.041.1
 
 1
 
 814.014
-Art. 3
+Art. 2
 
 Protezione dell’equilibrio ecologico
+
+Ordinanza generale sugli emolumenti
+
+Per quanto la presente ordinanza non preveda una regolamentazione specifica, si
+applicano le disposizioni dell’ordinanza generale dell’8 settembre 20048 sugli emolumenti.
+Art. 3
 
 Riscossione di emolumenti da parte di altri organi di esecuzione
 
@@ -123,7 +122,7 @@ Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle 
 il quadro tariffario e la tariffa oraria all’aumento dell’indice svizzero dei prezzi al
 consumo, per quanto l’aumento sia almeno del 5 per cento dall’entrata in vigore
 della presente ordinanza o dall’ultimo adeguamento. Gli importi adeguati sono
-arrotondati ai cinque franchi superiori o inferiori.
+arrotondati ai 5 franchi superiori o inferiori.
 Art. 6
 
 Supplemento dell’emolumento
@@ -141,28 +140,34 @@ richiede un dispendio insolitamente elevato.
 
 2 Se determinati lavori sono conferiti a terzi, può essere fatturato un supplemento
 
-amministrativo del 20 per cento dell’emolumento ordinario.
-3 I supplementi degli emolumenti devono essere motivati e indicati separatamente.
+amministrativo del 20 per cento dell’emolumento ordinario. Se sono necessarie
+8
 
 2
 
-Emolumenti dell’UFAM
+RS 172.041.1
 
-Art. 7
+O sugli emolumenti dell’UFAM
 
 814.014
+
+conoscenze speciali, può essere riscosso un supplemento amministrativo di
+100 franchi l’ora al massimo.9
+3 I supplementi degli emolumenti devono essere motivati e indicati separatamente.
+
+Art. 7
 
 Diritto previgente: abrogazione
 
 Sono abrogate:
 a.
 
-l’ordinanza del 29 novembre 19959 sul tariffario dell’Ufficio federale
+l’ordinanza del 29 novembre 199510 sul tariffario dell’Ufficio federale
 dell’ambiente per prestazioni e decisioni secondo l’ordinanza sulle sostanze;
 
 b.
 
-l’ordinanza del 15 ottobre 200110 relativa agli emolumenti riscossi per le
+l’ordinanza del 15 ottobre 200111 relativa agli emolumenti riscossi per le
 prestazioni stabilite dall’ordinanza sull’emissione deliberata nell’ambiente.
 
 Art. 8
@@ -170,8 +175,8 @@ Art. 8
 Modifica del diritto vigente
 
 Le ordinanze qui appresso sono modificate come segue:
-…11
-Art. 8a12
+…12
+Art. 8a13
 
 Disposizione transitoria relativa alla modifica del 22 novembre 2006
 
@@ -187,7 +192,10 @@ La presente ordinanza entra in vigore il 1° agosto 2005.
 10
 11
 12
+13
 
+Nuovo testo giusta il n. III dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
+(RU 2014 3293).
 [RU 1996 272, 2000 548]
 [RU 2001 2877]
 Le mod. possono essere consultate alla RU 2005 2603.
@@ -200,7 +208,7 @@ dal 1° gen. 2007 (RU 2006 4889).
 
 Protezione dell’equilibrio ecologico
 
-Allegato13
+Allegato14
 (art. 4 cpv. 1 lett. a e b)
 
 Aliquote fisse degli emolumenti e quadro tariffario
@@ -216,42 +224,42 @@ a. pareri che richiedono poco dispendio
 200
 
 b. pareri che richiedono un certo dispendio
-c. pareri che richiedono molto dispendio
-
-–
 
 2 000
-secondo il
+
+c. pareri che richiedono molto dispendio secondo il
 dispendio, ma al
 massimo
 
 20 000
 
-legge federale del 1° luglio 196614 sulla protezione della
+–
+
+legge federale del 1° luglio 196615 sulla protezione della
 natura e del paesaggio (art. 3 cpv. 4)
 
-– legge federale del 21 dicembre 194815 sulla navigazione
+– legge federale del 21 dicembre 194816 sulla navigazione
 aerea (art. 42 cpv. 3)
-– ordinanza del 14 novembre 197316 sulla navigazione aerea
-(art. 86 cpv. 1)
-– legge federale del 7 ottobre 198317 sulla protezione
+– ordinanza del 14 novembre 197317 sulla navigazione
+aerea (art. 86 cpv. 1)
+– legge federale del 7 ottobre 198318 sulla protezione
 dell’ambiente (art. 41 cpv. 2)
-– ordinanza del 19 ottobre 198818 concernente l’esame
+– ordinanza del 19 ottobre 198819 concernente l’esame
 dell’impatto sull’ambiente (art. 12 cpv. 2)
-– legge federale del 24 gennaio 199119 sulla protezione
+– legge federale del 24 gennaio 199120 sulla protezione
 delle acque (art. 35 cpv. 3 e 48 cpv. 1)
-– legge del 21 marzo 200320 sull’ingegneria genetica
+– legge del 21 marzo 200321 sull’ingegneria genetica
 (art. 21 cpv. 1)
 
-13
-
 14
+
 15
 16
 17
 18
 19
 20
+21
 
 4
 
@@ -260,7 +268,7 @@ Aggiornato dal n. II 3 dell’all. 3 all’O del 22 giu. 2005 sul traffico di ri
 2007 2267), dal n. 4 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
 nell’ambiente (RU 2008 4377), dall’art. 61 n. 1 dell’O del 27 ott. 2010 sulla protezione
 dei vegetali (RU 2010 6167), dai n. II delle O dell’11 mar. 2011 (RU 2011 1063), del
-26 ott. 2011 (RU 2011 5293) e dal n. 8 dell'all. 5 all'O del 9 mag. 2012 sull’impiego
+26 ott. 2011 (RU 2011 5293) e dal n. 8 dell’all. 5 all’O del 9 mag. 2012 sull’impiego
 confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
 RS 451
 RS 748.0
@@ -270,7 +278,7 @@ RS 814.011
 RS 814.20
 RS 814.91
 
-Emolumenti dell’UFAM
+O sugli emolumenti dell’UFAM
 
 814.014
 
@@ -278,42 +286,42 @@ franchi
 
 –
 
-ordinanza del 10 settembre 200821 sull’emissione
+ordinanza del 10 settembre 200822 sull’emissione
 deliberata nell’ambiente (art. 44 cpv. 1)
 
-– ordinanza del 9 maggio 201222 sull’impiego confinato
+– ordinanza del 9 maggio 201223 sull’impiego confinato
 (art. 19 cpv. 1 e 2, 20 cpv. 1 nonché 21 cpv. 1)
-– ordinanza del 18 maggio 200523 sui prodotti fitosanitari
+– ordinanza del 18 maggio 200524 sui prodotti fitosanitari
 (art. 56 cpv. 1–4)
-– ordinanza del 10 gennaio 200124 sui concimi
+– ordinanza del 10 gennaio 200125 sui concimi
 (art. 18 cpv. 3 e 30 cpv. 1 e 2)
-– ordinanza del 28 febbraio 200125 sulla protezione dei
+– ordinanza del 28 febbraio 200126 sulla protezione dei
 vegetali (art. 7 cpv. 2)
-– ordinanza del 26 maggio 199926 sugli alimenti per animali
+– ordinanza del 26 maggio 199927 sugli alimenti per animali
 (art. 26 cpv. 2 e 3)
-– ordinanza del 27 giugno 199527 sulle epizozie
+– ordinanza del 27 giugno 199528 sulle epizozie
 (art. 279 cpv. 1)
-– ordinanza del 20 aprile 198828 concernente
+– ordinanza del 20 aprile 198829 concernente
 l’importazione, il transito e l’esportazione di animali e
 prodotti animali (art. 25 cpv. 3 lett. e 50 cpv. 2 lett. c)
-– legge del 4 ottobre 199129 sulle foreste (art. 49 cpv. 2)
-– legge del 21 giugno 199130 sulla pesca (art. 21 cpv. 4)
+– legge del 4 ottobre 199130 sulle foreste (art. 49 cpv. 2)
+– legge del 21 giugno 199131 sulla pesca (art. 21 cpv. 4)
 2.
 
-21
 22
 23
-
 24
-25
 
+25
 26
 
 27
-28
 
+28
 29
+
 30
+31
 
 Revoca di decisioni di sussidi federali
 
@@ -337,7 +345,7 @@ RS 916.401
 art. 314 n. 2, 1997 1121 n. III 2, 1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1337 all. n. 5
 3294 n. II 16, 2002 1411 4065 n. III 2, 2003 1598, 2004 3113, 2005 5493 n. II 4, 2006
 3951 n. III 4705 n. II 104, 2007 1469 all. 4 n. 60. RU 2007 1847 art. 50]. Vedi ora l’O del
-18 apr. 2007 (RS 916.443.10)
+18 apr. 2007 (RS 916.443.10).
 RS 921.0
 RS 923.0
 
@@ -352,7 +360,7 @@ franchi
 2a.
 
 Atti amministrativi secondo l’ordinanza del 22 giugno
-200531 sul traffico di rifiuti
+200532 sul traffico di rifiuti
 a. autorizzazione per l’esportazione di rifiuti
 
 350–2 500
@@ -391,7 +399,7 @@ d. decisione relativa ad altre misure
 
 900
 
-Atti amministrativi secondo l’ordinanza del 27 ottobre 201032 sulla
+Atti amministrativi secondo l’ordinanza del 27 ottobre 201033 sulla
 protezione dei vegetali:
 a. Rilascio di un passaporto fitosanitario
 
@@ -416,14 +424,14 @@ terzi:
 4.
 
 Controllo della gestione del materiale forestale di
-riproduzione secondo l’ordinanza del 30 novembre 199233
+riproduzione secondo l’ordinanza del 30 novembre 199234
 sulle foreste
 
 200– 1 000
 
 5.
 
-Autorizzazioni secondo l’ordinanza del 29 febbraio 198834
+Autorizzazioni secondo l’ordinanza del 29 febbraio 198835
 sulla caccia
 
 500
@@ -431,14 +439,23 @@ sulla caccia
 6.
 
 Autorizzazione per l’introduzione di pesci e gamberi non
-indigeni secondo l’ordinanza del 24 novembre 199335
+indigeni secondo l’ordinanza del 24 novembre 199336
 relativa alla legge federale sulla pesca
 
-31
+500
+
+7.
+
+Sedute di informazione e di perfezionamento, per persona e
+per giorno
+
+200
+
 32
 33
 34
 35
+36
 
 6
 
@@ -448,25 +465,18 @@ RS 921.01
 RS 922.01
 RS 923.01
 
-500
-
 814.014
 
-Emolumenti dell’UFAM
+O sugli emolumenti dell’UFAM
 
 franchi
-
-7.
-
-Sedute di informazione e di perfezionamento, per persona e
-per giorno
 
 8.
 
 Atti amministrativi nel settore dell’idrologia (art. 57 della LF
-del 24 gen. 199136 sulla protezione delle acque, art. 13 della
-LF del 21 giu. 199137 sulla sistemazione dei corsi d’acqua e
-art. 26 dell’O del 2 nov. 199438 sulla sistemazione dei corsi
+del 24 gen. 199137 sulla protezione delle acque, art. 13 della
+LF del 21 giu. 199138 sulla sistemazione dei corsi d’acqua e
+art. 26 dell’O del 2 nov. 199439 sulla sistemazione dei corsi
 d’acqua):
 
 8.1
@@ -494,9 +504,9 @@ Supplemento per idrometria
 
 8.1.3
 
-36
 37
 38
+39
 
 Invio senza abbonamento
 Emolumento di base per ordinazione
@@ -509,8 +519,6 @@ tabelle NADUF
 (intero o iniziato)
 – registrazioni limnigrafiche, delle
 temperature o NADUF
-
-200
 
 540
 24
@@ -544,8 +552,10 @@ Invio di dati idrologici su supporti informatici o in forma
 grafica
 Emolumento di base per ordinazione
 Supplemento per stazione, parametro di misura e anno
+– per medie giornaliere, mensili o valori estremi
 
 100
+1
 
 RS 814.20
 RS 721.100
@@ -559,7 +569,6 @@ Protezione dell’equilibrio ecologico
 
 franchi
 
-– per medie giornaliere, mensili o valori estremi
 Supplemento per stazione, parametro di misura e mese
 – per medie orarie o idrogrammi
 Supplemento per statistiche dei valori estremi secondo la
@@ -602,8 +611,6 @@ Supplemento per giorno
 – rimorchio per taratura
 
 8
-
-1
 
 1
 15
