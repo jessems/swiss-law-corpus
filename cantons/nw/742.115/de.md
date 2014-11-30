@@ -3,15 +3,15 @@ jurisdiction: "NW"
 number: "742.115"
 title: "Regierungsratsbeschluss betreffend die Liste der Heime für die Pflege von Langzeitpatientinnen und -patienten"
 lang: "de"
-version: "2013-12-17"
-source: "https://www.lexfind.ch/tolv/64137/de"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/64139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12267"
 format: "pdf"
 ---
 
 742.115 Regierungsratsbeschluss betreffend die Liste der Heime für die Pflege von
 Langzeitpatientinnen und -patienten (Pflegeheimliste)
-vom 17. Dezember 2013 1
+vom 18. November 2014 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 65 der Kantonsverfassung, in Ausführung von Art. 39 des Bundesgesetzes vom 18. März 1994 über die
 Krankenversicherung (KVG) 2 und Art. 5 Ziff. 2 und 3 des Einführungsgesetzes vom 25. Oktober 2006 zum
@@ -34,7 +34,7 @@ die Altersstiftung Ennetbürgen für das Altersheim Oeltrotte;
 
 d)
 
-die HEiMET für betreute Wohngemeinschaft AG, Ennetbürgen für die HEiMET AG;
+die Alters- und Pflegeheim Heimet AG, Ennetbürgen für die HEiMET;
 
 e)
 
@@ -55,13 +55,16 @@ Einrichtung
 
 Ort
 
-Maximale Anzahl
+Maximale
+Anzahl
 Pflegebetten*
 
 Pflegestufe
 
-Alterswohnheim
-Hungacher
+Akut- &
+Übergangspflege
+
+Alterswohnheim Hungacher
 
 Beckenried
 
@@ -69,14 +72,17 @@ Beckenried
 
 1–12
 
-Alterswohnheim
-Buochs
+a
+
+Alterswohnheim Buochs
 
 Buochs
 
-71
+79
 
 1–12
+
+a
 
 Altersheim Oeltrotte
 
@@ -86,7 +92,9 @@ Ennetbürgen
 
 1–7
 
-HEiMET AG
+a
+
+HEiMET
 
 Ennetbürgen
 
@@ -94,8 +102,7 @@ Ennetbürgen
 
 1–9
 
-Seniorenzentrum
-Zwyden
+Seniorenzentrum Zwyden
 
 Hergiswil
 
@@ -111,22 +118,30 @@ Stans
 
 1–9
 
-Wohnheim Nägeligasse Stans
+Wohnheim Nägeligasse
+
+Stans
 
 121
 
 1–12
 
-*
-
-**
-
-Akut- & Übergangspflege
+a
 
 Ferienbetten
 
+a
+a
+
+a
+
+*
+
 Die maximale Bettenanzahl darf bei begründeten Fällen wie Doppelbelegungen durch Ehepaare oder Geschwister
 kurzzeitig überschritten werden.
+
+**
+
 mit Leistungsvereinbarung 4
 
 3.
@@ -137,7 +152,7 @@ unterstehen einer uneingeschränkten Aufnahmepflicht, sofern sie über freie Bet
 
 2.
 
-ziehen bei der Aufnahme Personen mit bisherigem Wohnsitz im Kanton Nidwalden vor. Abweichende
+ziehen bei der Aufnahme Personen mit bisherigem Wohnsitz im Kanton Nidwalden vor; abweichende
 Bestimmungen in Verträgen mit anderen Kantonen oder ausserkantonalen Gemeinden bleiben vorbehalten; und
 
 3.
@@ -146,10 +161,10 @@ benötigen zur Aufnahme von Personen, die weiterhin Wohnsitz ausserhalb des Kant
 Kostengutsprache des Wohnsitzkantons.
 
 4.
-Der Regierungsratsbeschluss vom 28. August 2012 betreffend die Liste der Heime für die Pflege von
+Der Regierungsratsbeschluss vom 17. Dezember 2013 betreffend die Liste der Heime für die Pflege von
 Langzeitpatientinnen und -patienten (Pflegeheimliste) 5 wird aufgehoben.
 5.
-1 Dieser Beschluss tritt am 17. Dezember 2013 in Kraft.
+1 Dieser Beschluss tritt am 1. Dezember 2014 in Kraft.
 2 Er ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 
 6.
@@ -158,7 +173,7 @@ Beschwerde erhoben werden (Art. 53 des Bundesgesetzes über die Krankenversicher
 Endnoten
 1
 
-A 2014, 30
+A 2014, 2235
 
 2
 
@@ -174,4 +189,4 @@ Die Vereinbarung ist auf der Direktion einsehbar.
 
 5
 
-A 2012, 1324
+A 2014, 30
