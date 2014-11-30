@@ -3,23 +3,24 @@ jurisdiction: "AI"
 number: "450.010"
 title: "Verordnung über den Natur- und Heimatschutz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/3737/de"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/3743/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1108"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 1
 
 450.010
 
-Verordnung über den Natur- und Heimatschutz (VNH)
+Verordnung
+über den Natur- und Heimatschutz (VNH)
 vom 13. März 19891
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf die Bundesgesetzgebung über den Natur- und Heimatschutz und
-Art. 37 ff des Baugesetzes vom 29. April 2012 (BauG),2
+Art. 92 des Baugesetzes vom 29. April 2012 (BauG),2
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -50,15 +51,16 @@ Geschützte Gebiete und Gegenstände werden von der Standeskommission, gegebenen
 pädagogischer Wert, Lage und Verteilung.
 
 1 Mit Revisionen vom 18. Juni 1990, 11. September 2000, 19. November 2001, 24. November 2003,
-23. Oktober 2006, 5. Dezember 2011, 22. Oktober 2012 und 23. Juni 2014.
+23. Oktober 2006, 5. Dezember 2011, 22. Oktober 2012, 23. Juni 2014 und 1. Dezember 2014.
 2 Titel ergänzt und Ingress abgeändert durch GrRB vom 23. Oktober 2006. Ingress abgeändert durch
-Verordnung zum Baugesetz vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
+Verordnung zum Baugesetz vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013) und GrRB vom
+1. Dezember 2014.
 3 Abgeändert (Abs. 2) durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Schutzmassnahmen
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 450.010
 
@@ -99,7 +101,7 @@ Rechtswirkung
 
 1
 
-Die grundsätzliche Zuständigkeit von Bauten und Anlagen richtet sich nach den
+Die grundsätzliche Zulässigkeit von Bauten und Anlagen richtet sich nach den
 Bestimmungen für die jeweilige Grundnutzungszone.
 2
 
@@ -116,12 +118,12 @@ Erlass von Ortsbildschutzzonen
 
 Der Erlass von Ortsbildschutzzonen richtet sich nach der Baugesetzgebung.
 
-1 Abgeändert (Abs. 1) durch GrRB vom 23. Juni 2014 (Inkrafttreten: 1. Januar 2014)
-2 Neue Fassung durch GrRB vom 23. Juni 2014 (Inkrafttreten: 1. Januar 2014)
+1 Abgeändert (Abs. 1) durch GrRB vom 23. Juni 2014 (Inkrafttreten: 1. Januar 2014).
+2 Neue Fassung durch GrRB vom 23. Juni 2014 (Inkrafttreten: 1. Januar 2014).
 3 Abgeändert (Abs. 1) durch Verordnung zum Baugesetz vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013). Abgeändert (Abs. 1) durch GrRB vom 23. Juni 2014 (Inkrafttreten: 1. Januar 2014).
 4 Neue Fassung durch GrRB vom 23. Juni 2014 (Inkrafttreten: 1. Januar 2014).
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 3
 
 450.010
@@ -178,7 +180,7 @@ d) das Aufforsten;
 e) das Ausbringen von Giftstoffen;
 f) das Umpflügen;
 1 Abgeändert (Abs. 3) durch GrRB vom 23. Oktober 2006. Abgeändert durch Verordnung zum Baugesetz vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013). Neue Fassung durch GrRB vom 23. Juni
-(Inkrafttreten: 1. Januar 2014).
+2014 (Inkrafttreten: 1. Januar 2014).
 2 Abgeändert (Abs. 2 lit. a und Abs. 1 lit. a) durch GrRB vom 23. Oktober 2006 und vom 5. Dezember
 2011.
 3 Aufgehoben (Abs. 4) durch GrRB vom 18. Juni 1990. Abgeändert (Abs. 1 lit. a) durch GrRB vom
@@ -187,7 +189,7 @@ f) das Umpflügen;
 Rechtswirkung
 im Allgemeinen
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 450.010
 
@@ -254,7 +256,7 @@ Wassergrenze. Von jedermann begehbare Fussweganlagen sind zulässig.
 
 1 Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 5
 
 450.010
@@ -316,7 +318,7 @@ Die geschützten Arten sind der Bevölkerung und den Touristen in geeigneter Wei
 
 Artenverzeichnisse
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 450.010
 
@@ -394,7 +396,7 @@ Pilze sind schonend von Hand zu pflücken.
 1 Abgeändert (Abs. 2) durch GrRB vom 23. Oktober 2006.
 2 Abgeändert (Abs. 1) und aufgehoben (Abs. 2) durch GrRB vom 19. November 2001.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 7
 
 450.010
@@ -456,7 +458,7 @@ Fundstellen von Mineralien, Weiher;
 Schutzziele und
 Begriffe
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 450.010
 
@@ -514,7 +516,7 @@ teilweise Renovationen (inklusive neue Fenster oder Farbgebung) sowie Zweckände
 1 Neue Fassung durch Archäologieverordnung vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
 2 Abgeändert durch Archäologieverordnung vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 9
 
 450.010
@@ -569,12 +571,12 @@ nach der Baugesetzgebung.
 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
 2 Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
 3 Abgeändert (Abs. 1 und 2) durch GrRB vom 23. Oktober 2006. Abgeändert (Abs. 1) durch Verordnung zum Baugesetz vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
-4 Aufgehoben durch GrRB vom 24. November 2003. Eingefügt durch GrRG vom 23. Juni 2014 (Inkrafttreten: 1. Januar 2014).
+4 Aufgehoben durch GrRB vom 24. November 2003. Eingefügt durch GrRB vom 23. Juni 2014 (Inkrafttreten: 1. Januar 2014).
 
 Fachkommission
 Heimatschutz
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 450.010
 
@@ -615,7 +617,7 @@ Der Kanton und die Bezirke können an weitere, im Rahmen der Zielsetzungen diese
 Der Kanton kann einen Fonds einrichten und unterhalten.
 Art. 414
 
-Naturschutzgebiet
+Naturschutzbeiträge
 
 1
 
@@ -639,7 +641,7 @@ abgeändert (Abs. 4) durch GrRB vom 11. September 2000. Abgeändert durch GrRB v
 Fassung durch GrRB vom 23. Juni 2014 (Inkrafttreten: 1. Januar 2014).
 5 Eingefügt durch GrRB vom 11. September 2000. Abgeändert durch GrRB vom 23. Oktober 2006.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 11
 
 a)
@@ -701,7 +703,7 @@ Ausnahmen
 3 Abgeändert durch GrRB vom 23. Oktober 2006 und Verordnung zum Baugesetz vom 22. Oktober
 2012 (Inkrafttreten: 1. Januar 2013).
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 450.010
 
@@ -752,7 +754,7 @@ Diese Verordnung tritt nach der Annahme durch den Grossen Rat in Kraft.
 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
 3 Aufgehoben durch GrRB vom 23. Oktober 2006.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 450.010
 
@@ -838,11 +840,9 @@ Orchidaceae
 22 Leberbalsam
 Erinus alpinus
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 450.010
-
-14
 
 23 Leimkraut, stengelloses
 24 Lungenenzian
@@ -866,6 +866,8 @@ Gesetzessammlung Appenzell I. Rh. – Juni 2014
 42
 43 Wintergrün, alle Arten
 44 Zwergbirke
+
+14
 
 Silene acaulis
 Gentiana Pneumo-nanthe
@@ -912,10 +914,9 @@ Primula Farinosa
 llex Aquifolium
 Caltha palustris
 Trollius europaeus
-
 Eriophorum vaginatum
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 450.010
 
@@ -1091,7 +1092,7 @@ Grundeigentümer
 
 mit Vertrag (in Franken)
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 450.010
 
@@ -1241,7 +1242,7 @@ Beschlagnahmung
 7
 7
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 17
 
 450.010
