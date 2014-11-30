@@ -3,143 +3,115 @@ jurisdiction: "AI"
 number: "177.310"
 title: "Verordnung über die Gebühren der Anwaltskammer"
 lang: "de"
-version: "2014-02-03"
-source: "https://www.lexfind.ch/tolv/3569/de"
+version: "2014-12-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/177.310/versions/1152/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1069"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2014
-1
-
 177.310
 
-Verordnung
-über die Gebühren der Anwaltskammer
-vom 18. November 20021
+Verordnung über die Gebühren der Anwaltskammer
+
+vom 18.11.2002 (Stand 01.12.2014)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 16 des Gesetzes über die Ausübung des Anwaltsberufes (Anwaltsgesetz, AnwG) vom 28. April 2002 und Art. 46 des Verwaltungsverfahrensgesetzes
-(VerwVG) vom 30. April 2000
+
+gestützt auf Art. 16 des Gesetzes über die Ausübung des Anwaltsberufes (Anwaltsgesetz, AnwG) vom 28. April 2002, \*
+
 beschliesst:
 
-I. Allgemeine Bestimmung
+# I. Allgemeine Bestimmung
 
-Art. 1
-Dieser Tarif gilt für die Verfahren vor der Anwaltskammer und der Prüfungskommission.
+###### Art. 1 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Dieser Tarif gilt für die Verfahren vor der Anwaltskammer und der Prüfungskommission.
 
-II. Gebühren
+# II. Gebühren
 
-Art.22
-1
+###### Art. 2 Prüfungsgebühren
 
-Die Prüfungsgebühr beinhaltet die gesamten Kosten der Prüfung durch die Prüfungskommission:
-a) Anwaltsprüfung oder Eignungsprüfung nach Art. 31 BGFA3
-2‘000.—
-b) Wiederholung eines Prüfungsteils
-je 1‘000.—
-c) Prüfungsgespräch nach Art. 32 BGFA
-1‘000.—
-2
+<sup>1</sup> Die Prüfungsgebühr beinhaltet die gesamten Kosten der Prüfung durch die Prüfungskommission: \*
 
-Bei Nichtantritt einer Prüfung oder eines Prüfungsteils werden Fr. 400.— als Unkostenbeitrag berechnet.
-3
+- a) Anwaltsprüfung oder Eignungsprüfung nach Art. 31 BGFA[^1]:
+- b) Wiederholung eines Prüfungsteils:
+- c) Prüfungsgespräch nach Art. 32 BGFA:
 
-Die Prüfungsgebühren sind bis spätestens 14 Tage vor Beginn der Prüfung der
-Anwaltskammer einzuzahlen, ansonsten der Kandidat* nicht zur Prüfung zugelassen wird.
+<sup>2</sup> Bei Nichtantritt einer Prüfung oder eines Prüfungsteils werden Fr. 400.-- als Unkostenbeitrag berechnet. \*
 
-1 Mit Revisionen vom 23. Juni 2003 und 3 Februar 2014.
-2 Abgeändert (Abs. 1 und 2) und durch GrRB vom 3. Februar 2014.
-3 Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom
-23. Juni 2000 (SR 935.61).
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+<sup>3</sup> Die Prüfungsgebühren sind bis spätestens 14 Tage vor Beginn der Prüfung der Anwaltskammer einzuzahlen, ansonsten der Kandidat[^2] nicht zur Prüfung zugelassen wird.
 
-Prüfungsgebühren
+###### Art. 3 Bewilligungsgebühren
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2014
+<sup>1</sup> Die Bewilligungsgebühren belaufen sich bei:
 
-177.310
+- a) Ausstellung des Anwaltspatents nach bestandener Prüfung:
+- b) Bewilligung für Rechtspraktikanten nach Art. 15 AnwG:
 
-2
+###### Art. 4 Registriergebühren
 
-Art. 3
-Bewilligungsgebühren
+<sup>1</sup> Die Registrierungsgebühren belaufen sich bei:
 
-Die Bewilligungsgebühren belaufen sich bei:
-a) Ausstellung des Anwaltspatents nach bestandener Prüfung
-b) Bewilligung für Rechtspraktikanten nach Art. 15 AnwG
+- a) Eintragung in das Anwaltsregister gemäss Art. 6 BGFA:
+- b) Eintragung in die Liste gemäss Art. 28 BGFA:
 
-200.—
-200.—
+<sup>2</sup> Von Anwälten, welche im Kanton Appenzell I.Rh. wohnen und über das appenzell-innerrhodische Anwaltspatent (Stammpatent) verfügen, werden keine Registrierungsgebühren erhoben. \*
 
-Art. 41
-Registriergebühren
+###### Art. 5 Entscheidgebühren
 
-1
+<sup>1</sup> Die Entscheidgebühr wird für schriftlich eröffnete Entscheide der Anwaltskammer erhoben:
 
-Die Registrierungsgebühren belaufen sich bei:
-a) Eintragung in das Anwaltsregister gemäss Art. 6 BGFA
-b) Eintragung in die Liste gemäss Art. 28 BGFA
+- a) Präsidialentscheid:
+- b) Kammerentscheid:
 
-100.—
-100.—
+<sup>2</sup> Die Kosten für mitwirkende Dritte, insbesondere bei Gutachten, werden entsprechend den tatsächlich ausgerichteten Entschädigungen zusätzlich belastet.
 
-2
+<sup>3</sup> Die mutmasslichen Kosten sind durch die Partei, welche eine Amtshandlung anbegehrt, zu bevorschussen. Entspricht der Betroffene trotz Hinweis auf die Säumnisfolgen der Aufforderung nicht, kann das Verfahren abgeschrieben werden, oder die anbegehrte Amtshandlung unterbleibt.
 
-Von Anwälten, welche im Kanton Appenzell I.Rh. wohnen und über das appenzellinnerrhodische Anwaltspatent (Stammpatent) verfügen, werden keine Registrierungsgebühren erhoben.
-Art. 5
-Entscheidgebühren
+###### Art. 6 Kanzleigebühren
 
-1
+<sup>1</sup> Kanzleigebühren werden für Leistungen erhoben, die nicht Bestandteil des ordentlichen Geschäftsganges eines Verfahrens sind.
 
-Die Entscheidgebühr wird für schriftlich eröffnete Entscheide der Anwaltskammer
-erhoben:
-a) Präsidialentscheid
-100.— bis 1'000.—
-b) Kammerentscheid
-200.— bis 5'000.—
-2
+- a) Fotokopien je Kopie A4:
+- b) Ausfertigung, Abschrift oder Auszug von Schriftstücken pro Seite:
+- c) weitere Bescheinigungen:
+- d) weitere Verrichtungen:
 
-Die Kosten für mitwirkende Dritte, insbesondere bei Gutachten, werden entsprechend den tatsächlich ausgerichteten Entschädigungen zusätzlich belastet.
-3
+<sup>2</sup> Gebühren unter Fr. 10.-- werden nicht in Rechnung gestellt. \*
 
-Die mutmasslichen Kosten sind durch die Partei, welche eine Amtshandlung anbegehrt, zu bevorschussen. Entspricht der Betroffene trotz Hinweis auf die Säumnisfolgen der Aufforderung nicht, kann das Verfahren abgeschrieben werden, oder die
-anbegehrte Amtshandlung unterbleibt.
-Art. 62
-Kanzleigebühren
+# III. Schlussbestimmung
 
-1
+###### Art. 7 \* …
 
-Kanzleigebühren werden für Leistungen erhoben, die nicht Bestandteil des ordentlichen Geschäftsganges eines Verfahrens sind.
-a) Fotokopien je Kopie A4
-1.—
-b) Ausfertigung, Abschrift oder Auszug von Schriftstücken pro Seite
-4.—
-c) weitere Bescheinigungen
-10.— bis
-100.—
-d) weitere Verrichtungen
-nach Aufwand
-2
+###### Art. 8 Inkrafttreten
 
-Gebühren unter Fr. 10.— werden nicht in Rechnung gestellt.
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
 
-1 Angefügt (Abs. 2) durch GrRB vom 23. Juni 2003.
-2 Abgeändert (Abs. 2) durch GrRB vom 23. Juni 2003.
+cGS -
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2014
-3
+# Änderungstabelle – Nach Beschluss
 
-177.310
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 18.11.2002 | 18.11.2002 | Erlass | Erstfassung | - |
+| 23.06.2003 | 23.06.2003 | Art. 4 Abs. 2 | eingefügt | - |
+| 23.06.2003 | 23.06.2003 | Art. 6 Abs. 2 | geändert | - |
+| 23.06.2003 | 23.06.2003 | Art. 7 | aufgehoben | - |
+| 03.02.2014 | 03.02.2014 | Art. 2 Abs. 1 | geändert | - |
+| 03.02.2014 | 03.02.2014 | Art. 2 Abs. 2 | geändert | - |
+| 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
 
-III. Schlussbestimmung
+# Änderungstabelle – Nach Artikel
 
-Art. 71
-Art. 8
-Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 18.11.2002 | 18.11.2002 | Erstfassung | - |
+| Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 2 Abs. 1 | 03.02.2014 | 03.02.2014 | geändert | - |
+| Art. 2 Abs. 2 | 03.02.2014 | 03.02.2014 | geändert | - |
+| Art. 4 Abs. 2 | 23.06.2003 | 23.06.2003 | eingefügt | - |
+| Art. 6 Abs. 2 | 23.06.2003 | 23.06.2003 | geändert | - |
+| Art. 7 | 23.06.2003 | 23.06.2003 | aufgehoben | - |
 
-1 Aufgehoben durch GrRB vom 23. Juni 2003.
-
-Inkrafttreten
+[^1]: Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom 23. Juni 2000 (SR 935.61).
+[^2]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
