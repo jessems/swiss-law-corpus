@@ -3,78 +3,80 @@ jurisdiction: "AI"
 number: "913.020"
 title: "Verordnung über die Beitragsleistung an den Unterhalt von Güter- und Waldstrassen"
 lang: "de"
-version: "2005-10-31"
-source: "https://www.lexfind.ch/tolv/187858/de"
+version: "2014-12-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/913.020/versions/1583/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/928"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-1
+913.020
 
-1048
+Verordnung über die Beitragsleistung an den Unterhalt von Güter- und Waldstrassen
 
-Verordnung
-über die Beitragsleistung an den Unterhalt
-von Güter- und Waldstrassen
-vom 25. November 19861
-Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+vom 25.11.1986 (Stand 01.12.2014)
+
+Der Grosse Rat des Kantons Appenzell I.Rh.,
+
+gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
-Art. 13
-1
 
-An den Unterhalt inkl. Schneebruch von Flurstrassen, Strassen von Weggemeinschaften, Privatstrassen und Waldstrassen leisten die Bezirke pro Laufmeter jährlich
-folgende Mindestbeiträge:
-Belagsstrassen
-– ganzjährig offen
-– nicht ganzjährig offen
+###### Art. 1
 
-Fr. 1.20
-Fr. —.60
+<sup>1</sup> An den Unterhalt inkl. Schneebruch von Flurstrassen, Strassen von Weggemeinschaften, Privatstrassen und Waldstrassen leisten die Bezirke pro Laufmeter jährlich folgende Mindestbeiträge: \*
 
-Naturstrassen
-– ganzjährig offen
-– nicht ganzjährig offen
+- a) Belagsstrassen:
+  -  ganzjährig offen:
+  -  nicht ganzjährig offen:
+- b) Naturstrassen:
+  -  ganzjährig offen:
+  -  nicht ganzjährig offen:
 
-Fr. 1.50
-Fr. —.80
+<sup>2</sup> Diese Beitragsleistungen werden an folgende Voraussetzungen geknüpft:
 
-2
+- a) die Strasse ist gemäss den Weisungen der Standeskommission zu unterhalten;
+- b) die Strasse hat eine Mindestlänge von 250 m aufzuweisen;
+- c) die unterhaltsbelasteten Strasseneigentümer haben bei Belagsstrassen mindestens die Hälfte, bei Naturstrassen einen Drittel der Bezirksbeiträge zu erbringen;
+- d) \* die Zufahrtsstrassen dürfen nicht zu Grundstücken führen, die der Kapitalanlage, der Spekulation oder Ferienzwecken dienen.
 
-Diese Beitragsleistungen werden an folgende Voraussetzungen geknüpft:
-a) die Strasse ist gemäss den Weisungen der Standeskommission zu unterhalten;
-b) die Strasse hat eine Mindestlänge von 250 m aufzuweisen;
-c) die unterhaltsbelasteten Strasseneigentümer haben bei Belagsstrassen mindestens die Hälfte, bei Naturstrassen einen Drittel der Bezirksbeiträge zu erbringen;
-d) die Zufahrtsstrassen dürfen nicht zu Grundstücken führen, die der Kapitalanlage, der Spekulation oder Ferienzwecken dienen.
-Art. 24
-1
+###### Art. 2
 
-Bezüger von Unterhaltsbeiträgen haben ihre Rechnungen gemäss den Weisungen
-der Standeskommission jährlich abzuschliessen und diese dem Bezirk der gelegenen Sache im Sinne des Flurgenossenschaftsgesetzes vom 29. April 1962 (FIG) zur
-Überprüfung einzureichen.
+<sup>1</sup> Bezüger[^1] von Unterhaltsbeiträgen haben ihre Rechnungen gemäss den Weisungen der Standeskommission jährlich abzuschliessen und diese dem Bezirk der gelegenen Sache im Sinne des Gesetzes über die Flurgenossenschaften vom 29. April 2007 (FIG) zur Überprüfung einzureichen. \*
 
-1 Mit Revision vom 31. Oktober 2005.
-2 Ingress abgeändert durch GrRB vom 31. Oktober 2005.
-3 Abgeändert (Einleitungssatz von Abs. 1 und Abs. 2 lit. d) durch GrRB vom 31. Oktober 2005.
-4 Abgeändert (Abs. 1 und 3) durch GrRB vom 31. Oktober 2005.
+<sup>2</sup> Strasseneigentümern, die dieser Vorschrift nicht nachkommen oder die Strasse nicht gemäss den Weisungen der Standeskommission unterhalten, kann die Beitragsleistung verweigert werden.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+<sup>3</sup> Das Meliorationsamt erstattet den Bezirken mindestens alle fünf Jahre Bericht über den Zustand der Strassen. \*
 
-1048
+###### Art. 3
 
-2
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat auf 1. Januar 1987 in Kraft. \*
 
-2
+cGS -
 
-Strasseneigentümern, die dieser Vorschrift nicht nachkommen oder die Strasse
-nicht gemäss den Weisungen der Standeskommission unterhalten, kann die Beitragsleistung verweigert werden.
-3
+# Änderungstabelle – Nach Beschluss
 
-Das Meliorationsamt erstattet den Bezirken mindestens alle fünf Jahre Bericht über
-den Zustand der Strassen.
-Art. 31
-Diese Verordnung tritt nach Annahme durch den Grossen Rat auf 1. Januar 1987 in
-Kraft.
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 25.11.1986 | 01.01.1987 | Erlass | Erstfassung | - |
+| 31.10.2005 | 31.10.2005 | Ingress | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 1 Abs. 1 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 1 Abs. 2, d) | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 2 Abs. 1 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 2 Abs. 3 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 3 Abs. 1 | geändert | - |
+| 01.12.2014 | 01.12.2014 | Art. 2 Abs. 1 | geändert | - |
 
-1 Zweiter Teilsatz aufgehoben durch GrRB vom 31. Oktober 2005.
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 25.11.1986 | 01.01.1987 | Erstfassung | - |
+| Ingress | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 1 Abs. 1 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 1 Abs. 2, d) | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 2 Abs. 1 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 2 Abs. 1 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 2 Abs. 3 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 3 Abs. 1 | 31.10.2005 | 31.10.2005 | geändert | - |
+
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
