@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "175.230"
 title: "Grossratsbeschluss über Grenzbeschriebe der Schulgemeinden des Kantons Appenzell I. Rh."
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/3779/de"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/3783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1114"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 1
 
 175.230
@@ -20,8 +20,8 @@ des Kantons Appenzell I. Rh.
 vom 29. November 19211
 
 Der Grosse Rat des Kantons Appenzell I. Rh.
-in Ausführung von Art. 6 Abs. 2 des Schulgesetzes vom 29. April 1984
-beschliesst2
+gestützt auf Art. 27 Abs. 2 der Kantonsverfassung vom 24. Wintermonat 1872,2
+beschliesst:
 
 Abgrenzung der Schulkreise:
 Schulgemeinde Appenzell3
@@ -38,21 +38,21 @@ dem Sinne, dass folgende Weiden und Alpen dem Schulkreise Appenzell zugeteilt
 werden:
 1.
 2.
-3.
 
 Ahorn (Stark Franz Anton, Haggen),
 Aspedil (Korporation Gemeinmerk, Schwende),
-Unteres Sönderli (Manser, Ratsherr, Sonnenhalb),
 
 1 Mit Revisionen vom 25. November 1940, 27. November 1951, 6. Oktober 1972, 18. November 2002,
-23. Juni 2003 und 19. Oktober 2009.
-2 Abgeändert durch Schulgesetz vom 29. April 1984 (Ingress).
+23. Juni 2003, 19. Oktober 2009 und 1. Dezember 2014.
+2 Ingress abgeändert durch Schulgesetz vom 29. April 1984. Ingress abgeändert durch GrRB vom
+1. Dezember 2014.
 3 Abgeändert durch GrRB vom 18. November 2002 (Eingemeindung der Schulgemeinde Enggenhütten). Abgeändert durch GrRB vom 19. Oktober 2009 (Aufhebung der Schulgemeinde Kau; Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 175.230
 
+3.
 4.
 5.
 6.
@@ -74,6 +74,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
 2
 
+Unteres Sönderli (Manser, Ratsherr, Sonnenhalb),
 Mittleres Sönderli (Korporation Gemeinmerk, Schwende),
 Oberes Sönderli (Broger, alt Bauherr),
 Untere Helchen (Ebneter Franz, z. Loos),
@@ -99,19 +100,20 @@ der Liegenschaft Hundshenke andererseits, die Liegenschaften Rotbach, im
 Schlund, Halten oder Beslers, Beslersweid, Schatten, Hundshenke und Himmelberg
 zum Schulkreis Gonten, die Liegenschaften Kantenstell, Steinebrüggle, Geissfeld,
 Schaienhöhe und der Schattenwald zum Schulkreis Appenzell gehörig. Vom Grat
-auf der Liegenschaft Schatten folgt sie der Bezirksgrenze bis zur Liegenschaft Ebnet, letztere zu Gonten gehörig, geht dann ins Tobel hinunter und dem Bach entlang
-aufwärts bis zur westlichen Grenze des Bauamtswaldes, letzterer entlang aufwärts
-bis zum Grat und diesem wieder entlang bis zum Markstein Nr. 13 auf Steigershöhe.
-Von hier bis zur Einmündung des Buchbaches in die Sitter fällt die Schulgemeindegrenze mit der Kantonsgrenze zusammen, verläuft dann der Sitter entlang aufwärts
-bis zur Einmündung des Zungbaches. Von hier ab bildet der Zungbach die Grenze
-zwischen den Schulkreisen Schlatt und Appenzell bis zur Liegenschaft obere
-Schlepfen, woselbst die Grenze gemeinsam mit derjenigen von Meistersrüte gegen
-den Burgstock hin abzweigt, die Liegenschaft obere Schlepfen zu Appenzell, die
-Liegenschaft Schopf, Rhintlersweid, sowie die ganze Liegenschaft Burg samt Weid
-zu Meistersrüte gehörig. Vom Zungbach weg verläuft die Grenze über die zu Appenzell gehörigen Liegenschaften Hell, Kapf, Ebnet, Opersegg, Schötzlers, absSchötzlers, Köhlen, obere Lauften bis zur Liegenschaft steinernes Brüggli an der
-Gaiserstrasse, wo der Grenzbeschrieb begonnen wurde.
+auf der Liegenschaft Schatten folgt sie der Bezirksgrenze bis zur Liegenschaft Ebnet, letztere zu Gonten gehörig, geht dann ins Tobel hinunter und dem Bach entlang aufwärts bis zur westlichen Grenze des Bauamtswaldes, letzterer entlang aufwärts bis zum Grat und diesem wieder entlang bis zum Markstein Nr. 13 auf
+Steigershöhe. Von hier bis zur Einmündung des Buchbaches in die Sitter fällt die
+Schulgemeindegrenze mit der Kantonsgrenze zusammen, verläuft dann der Sitter
+entlang aufwärts bis zur Einmündung des Zungbaches. Von hier ab bildet der
+Zungbach die Grenze zwischen den Schulkreisen Schlatt und Appenzell bis zur
+Liegenschaft obere Schlepfen, woselbst die Grenze gemeinsam mit derjenigen von
+Meistersrüte gegen den Burgstock hin abzweigt, die Liegenschaft obere Schlepfen
+zu Appenzell, die Liegenschaft Schopf, Rhintlersweid, sowie die ganze Liegenschaft
+Burg samt Weid zu Meistersrüte gehörig. Vom Zungbach weg verläuft die Grenze
+über die zu Appenzell gehörigen Liegenschaften Hell, Kapf, Ebnet, Opersegg,
+Schötzlers, abs-Schötzlers, Köhlen, obere Lauften bis zur Liegenschaft steinernes
+Brüggli an der Gaiserstrasse, wo der Grenzbeschrieb begonnen wurde.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 3
 
 175.230
@@ -121,10 +123,10 @@ Beginnend beim Kantonsmarkstein Nr. 28 in Jäcklisweidle, folgt die Schulkreisgr
 bzw. bis zur Landmark Nr. 45. Von hier weg folgt die Grenzlinie des Schulkreises
 der Bezirksgrenze zwischen Appenzell und Rüte über den Hohen Hirschberg und
 über Hütten bis zum Ursprung des Guggerlochbächleins und diesem letzteren entlang bis zum steinernen Brüggle an der Gaiserstrasse. Hier verlässt die Schulgemeindegrenze die Bezirksgrenze und verläuft im weiteren über die zum Schulkreis
-Meistersrüte gehörigen Liegenschaften steinernes Brüggle, Signersböhl,
-Kosterskarlonis, Filder, Studen bis zur Liegenschaft Burg, letztere samt Weid ebenfalls ganz zu Meistersrüte gehörig. Von der Liegenschaft Burg geht die Grenze über
-die zu Meistersrüte gehörige Rhintlersweid und die zu Appenzell gehörige Liegenschaft Schlepfen an den Zungbach und verläuft von hier ab dem letzteren bzw. der
-Bezirksgrenze zwischen Schlatt-Haslen und Appenzell entlang bis zur Landmark
+Meistersrüte gehörigen Liegenschaften steinernes Brüggle, Signersböhl, Kosterskarlonis, Filder, Studen bis zur Liegenschaft Burg, letztere samt Weid ebenfalls
+ganz zu Meistersrüte gehörig. Von der Liegenschaft Burg geht die Grenze über die
+zu Meistersrüte gehörige Rhintlersweid und die zu Appenzell gehörige Liegenschaft
+Schlepfen an den Zungbach und verläuft von hier ab dem letzteren bzw. der Bezirksgrenze zwischen Schlatt-Haslen und Appenzell entlang bis zur Landmark
 Nr. 28 in Jäcklisweidle, von wo aus der Grenzbeschrieb begonnen wurde. Eine
 Ausnahme auf dieser Grenzlinie bildet einzig die Liegenschaft Schweizerhaus, welche, obschon im Bezirk Schlatt-Haslen gelegen, ganz zum Schulkreis Meistersrüte
 gehört.
@@ -148,7 +150,7 @@ von Brülisau über die zu Schwende gehörigen Weiden Stoffleren, Leugängeli,
 Gross-Leugangen, Bogerlisweid, sodann über die ebenfalls nach Schwende steuerpflichtigen Liegenschaften Fuster Johann Anton, Dörig, Kastenwirt, Wwe. Rusch,
 1 Abgeändert durch GrRB vom 27. November 1951.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 175.230
 
@@ -163,14 +165,14 @@ sowie der Altmann ganz zur Kirch- und Schulgemeinde Schwende.
 Schulgemeinde Brülisau
 Die Grenze der Schulgemeinde Brülisau zieht sich von der Weid Heubühl, wo die
 Schulgemeindegrenzen von Steinegg, Eggerstanden und Brülisau zusammenstossen, über die Weid Fähnernspitz, letztere ganz zu Brülisau gehörig, und über die zu
-Eggerstanden gehörigen Weiden Gross-Heieren, Förstli und Bildstein an die Kantonsgrenze gegen St. Gallen, sodann der letzteren entlang bis zum Altmann, woselbst allfällig entstehende Gebäulichkeiten nach Schwende steuerbar wären. Die
-an der Kantonsgrenze gelegenen Weiden Schaien-Rossberg, oberer Rossberg, Alp
-Soll, Rainhütten, Furgglen, Bollenwies und Fählen sind alle steuerbar nach Brülisau.
-Vom Altmann weg zieht sich die Schulkreisgrenze von Brülisau gemeinsam mit derjenigen von Schwende der Schneeschmelze entlang über den Fählenschafberg auf
-den Hundstein, sodann hinunter auf den Bötzelgrat, dem letzteren entlang über
-Marwies bis Bogarten und obere Mans, letztere ganz zu Schwende gehörig. Von
-der oberen Mans verläuft die Grenze der Bergwand auf dem Siegel entlang bis zur
-Zahmen Gocht, von hier über die zu Brülisau gehörige Weid Bärstein zur Weid
+Eggerstanden gehörigen Weiden Gross-Heieren, Förstli und Bildstein an die Kantonsgrenze gegen St. Gallen, sodann der letzteren entlang bis zum Altmann,
+woselbst allfällig entstehende Gebäulichkeiten nach Schwende steuerbar wären.
+Die an der Kantonsgrenze gelegenen Weiden Schaien-Rossberg, oberer Rossberg,
+Alp Soll, Rainhütten, Furgglen, Bollenwies und Fählen sind alle steuerbar nach Brülisau. Vom Altmann weg zieht sich die Schulkreisgrenze von Brülisau gemeinsam
+mit derjenigen von Schwende der Schneeschmelze entlang über den Fählenschafberg auf den Hundstein, sodann hinunter auf den Bötzelgrat, dem letzteren entlang
+über Marwies bis Bogarten und obere Mans, letztere ganz zu Schwende gehörig.
+Von der oberen Mans verläuft die Grenze der Bergwand auf dem Siegel entlang bis
+zur Zahmen Gocht, von hier über die zu Brülisau gehörige Weid Bärstein zur Weid
 Kehr, welch letztere als Pertinenz zur Liegenschaft des Jos. Ant. Fässler auf dem
 Berg ebenfalls nach Brülisau steuerpflichtig ist. Von hier ab zieht sich die Grenze
 über die zu Schwende gehörige Weid Klepfenleugangen zur Liegenschaft Leugangen, letztere ganz zu Brülisau gehörig, sodann über die ebenfalls nach Brülisau
@@ -185,7 +187,7 @@ begonnen wurde.
 Schulgemeinde Eggerstanden
 Die Grenze des Schulkreises Eggerstanden zieht sich entsprechend der Kirchgemeindegrenze von der Brandegg (Punkt 1178) in östlicher Richtung der Kantonsgrenze entlang bis zum Hörgelkopf, von hier, ebenfalls der Kantonsgrenze folgend,
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 5
 
 175.230
@@ -213,27 +215,29 @@ Vom Studenhüsli an der Sitter zieht sich die Grenze dem Rötelbach entlang aufw
 Unter-Im gesamthaft zu Appenzell, die Liegenschaften Blatten und beide Greben
 sowie Heebs Forrenwald ganz zu Steinegg gehörig. Von der Liegenschaft Rötelbach folgt die Schulkreisgrenze von Steinegg der Grenze zwischen den beiden
 Kirchgemeinden Eggerstanden und Appenzell bis zur Weid Heubühl, die Liegenschaft Hasengaden sowie die Weid Aebiskraut zu Eggerstanden, die Liegenschaft
-Grüt sowie das beim Aebiskraut gelegene Moos von Hauptmann Fässler zu Steinegg gehörig. Von der Weid Heubühl, letztere zu Eggerstanden gehörig, zieht sich
-die Schulkreisgrenze von Steinegg zwischen der zu Brülisau gehörigen Hemmerenweid und den zu Steinegg gehörigen Weiden Fähnernweidli und Mockeweid hinunter bis zur Liegenschaft Gehr, letztere ganz zu Brülisau gehörig, und bis an den
-Ibach, diesem entlang zwischen den zu Steinegg gehörigen Liegenschaften Schötzlers und Hanses oder oberer Alpstein einerseits und den zu Brülisau gehörigen Liegenschaften Goldeners und Halden anderseits hinunter an die Weissbadstrasse, die
-Wirtschaft zum «Alpstein» zum Schulkreis Schwende, die Liegenschaft unterer Alp-
+Grüt sowie das beim Aebiskraut gelegene Moos von Hauptmann Fässler zu
+Steinegg gehörig. Von der Weid Heubühl, letztere zu Eggerstanden gehörig, zieht
+sich die Schulkreisgrenze von Steinegg zwischen der zu Brülisau gehörigen Hemmerenweid und den zu Steinegg gehörigen Weiden Fähnernweidli und Mockeweid
+hinunter bis zur Liegenschaft Gehr, letztere ganz zu Brülisau gehörig, und bis an
+den Ibach, diesem entlang zwischen den zu Steinegg gehörigen Liegenschaften
+Schötzlers und Hanses oder oberer Alpstein einerseits und den zu Brülisau gehörigen Liegenschaften Goldeners und Halden anderseits hinunter an die Weissbadstrasse, die Wirtschaft zum «Alpstein» zum Schulkreis Schwende, die Liegen-
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 175.230
 
 6
 
-stein zum Schulkreis Steinegg gehörig. Von der Weissbadstrasse zieht sich die
-Grenze zwischen der zu Steinegg gehörigen Liegenschaft Dörig, Schuhmacher,
-einerseits und der zu Schwende gehörigen Liegenschaft Jegerlis (Fuchs, Vater)
-anderseits an die Sitter und folgt der letzteren abwärts bis zum Studenhüsli bzw. bis
-zum Einfluss des Rötelbaches, von wo aus der Grenzbeschrieb begonnen wurde.
+schaft unterer Alpstein zum Schulkreis Steinegg gehörig. Von der Weissbadstrasse
+zieht sich die Grenze zwischen der zu Steinegg gehörigen Liegenschaft Dörig,
+Schuhmacher, einerseits und der zu Schwende gehörigen Liegenschaft Jegerlis
+(Fuchs, Vater) anderseits an die Sitter und folgt der letzteren abwärts bis zum Studenhüsli bzw. bis zum Einfluss des Rötelbaches, von wo aus der Grenzbeschrieb
+begonnen wurde.
 Schulgemeinde Haslen
 Vom Einfluss des Sägenstegbaches in die Sitter verläuft die Schulkreisgrenze von
 Haslen gemeinsam mit derjenigen von Schlatt dem Sägenstegbach entlang aufwärts bis zu der zum Schulkreis Haslen gehörigen Liegenschaft untere Halten. Von
-hier ab zieht sich die Grenze über die ebenfalls zu Haslen schulgenössigen Liegenschaften obere Halten, Urches, Bühl oder Boffes, Oberhof, Rüedishaus, Vorder- und
-Hinterberg, Berg, Hasenweid, obere Göbsi und die Liegenschaften Beslers und Krotenböhl bis an den Rotbach. Von hier weg bildet der Rotbach bzw. die Kantonsgrenze auch die Grenze des Schulkreises Haslen bis zu seinem Einfluss in die Sitter. Vom Zusammenfluss von Rotbach und Sitter aufwärts bildet die letztere die
+hier ab zieht sich die Grenze über die ebenfalls zu Haslen schulgenössigen Liegenschaften obere Halten, Urches, Bühl oder Boffes, Oberhof, Rüedishaus, Vorderund Hinterberg, Berg, Hasenweid, obere Göbsi und die Liegenschaften Beslers und
+Krotenböhl bis an den Rotbach. Von hier weg bildet der Rotbach bzw. die Kantonsgrenze auch die Grenze des Schulkreises Haslen bis zu seinem Einfluss in die Sitter. Vom Zusammenfluss von Rotbach und Sitter aufwärts bildet die letztere die
 Schulkreisgrenze bis zum Einfluss des Sägenstegbaches, von wo aus der Grenzbeschrieb begonnen wurde.
 Schulgemeinde Schlatt
 Vom Einfluss des Zungbaches in die Sitter bis zur Landmark Nr. 28 in Jäcklisweidle
@@ -243,28 +247,30 @@ Schlepfen gemeinsam mit der Grenze des Schulkreises Appenzell, von hier ab gemei
 die Liegenschaft Schweizerhaus, welche, obschon im Bezirk Schlatt-Haslen gelegen, in den Schulkreis Meistersrüte schulgenössig und steuerpflichtig ist. Von der
 Landmark Nr. 28 in Jäcklisweidle bildet der Rotbach bzw. die Kantonsgrenze zugleich auch die Schulkreisgrenze von Schlatt bis zur Liegenschaft Brunnern, von wo
 aus die erstere die Kantonsgrenze verlässt und sich über die zum Schulkreis Schlatt
-gehörigen Liegenschaften Brunnern, Mehlersweid, Knopfweidle, obere Linde, Eugst,
-Korofel, Bildstock, Fändrich, ober und unter Buch, Schau, ober und unter Litlers an
-den Sägenstegbach zieht. Von hier ab bildet der Sägenstegbach die Schulkreisgrenze von Schlatt bis zu seinem Einfluss in die Sitter, welche wiederum die Grenze
-bildet bis zum Einfluss des Zungbaches, von wo aus der Grenzbeschrieb begonnen
-wurde.
+gehörigen Liegenschaften Brunnern, Mehlersweid, Knopfweidle, obere Linde,
+Eugst, Korofel, Bildstock, Fändrich, ober und unter Buch, Schau, ober und unter
+Litlers an den Sägenstegbach zieht. Von hier ab bildet der Sägenstegbach die
+Schulkreisgrenze von Schlatt bis zu seinem Einfluss in die Sitter, welche wiederum
+die Grenze bildet bis zum Einfluss des Zungbaches, von wo aus der Grenzbeschrieb begonnen wurde.
 Schulgemeinde Gonten1
 Die Grenze der Schulgemeinde Gonten zieht sich ab dem Einfluss des Rotbächleins in den Kaubach in diesem letzteren entlang aufwärts bis zum Ursprung der
-Zöpfliquellen und hernach in gerader Richtung weiter bis zur Eckmarke in der vor1 Abgeändert durch GrRB vom 19. Oktober 2009 (Aufhebung der Schulgemeinde Kau; Inkrafttreten:
+1 Abgeändert durch GrRB vom 19. Oktober 2009 (Aufhebung der Schulgemeinde Kau; Inkrafttreten:
 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 7
 
 175.230
 
-deren Wasserschaffen, wo die drei Bezirke Appenzell, Gonten und Schwende ihre
+Zöpfliquellen und hernach in gerader Richtung weiter bis zur Eckmarke in der vorderen Wasserschaffen, wo die drei Bezirke Appenzell, Gonten und Schwende ihre
 Grenze gemeinsam haben.
-Ab hier deckt sich die Schulkreisgrenze in westlicher Richtung mit der Grenze zwischen den Bezirken Schwende und Gonten, und zwar bis zur Weid Blatten, der südlichen Grenze dieser Weid entlang, sodann der östlichen Grenze der Weid Vordere
-Wartegg und der Weid Gigen folgend sowie hernach entlang der Grenze des Kapuzinerwaldes bis zu demjenigen Punkt, wo sich die westliche Grenze des Kapuzinerwaldes und der Weissbach treffen. Ab diesem Punkt zieht sich die Grenze dem
-Weissbach entlang aufwärts bis zur Einmündung des Seckbaches, diesem wiederum folgend bis zum Bruggerwald bzw. bis zum Kantonsmarkstein Nr. 2, so dass das
-Potersalperlöchli und die Potersalp ganz zum Schulkreis Schwende, die Weiden
-Langälpli und Schutzenälpli ganz zum Schulkreis Gonten gehören.
+Ab hier deckt sich die Schulkreisgrenze in westlicher Richtung mit der Grenze zwischen den Bezirken Schwende und Gonten, und zwar bis zur Weid Blatten, der
+südlichen Grenze dieser Weid entlang, sodann der östlichen Grenze der Weid Vordere Wartegg und der Weid Gigen folgend sowie hernach entlang der Grenze des
+Kapuzinerwaldes bis zu demjenigen Punkt, wo sich die westliche Grenze des Kapuzinerwaldes und der Weissbach treffen. Ab diesem Punkt zieht sich die Grenze
+dem Weissbach entlang aufwärts bis zur Einmündung des Seckbaches, diesem
+wiederum folgend bis zum Bruggerwald bzw. bis zum Kantonsmarkstein Nr. 2, so
+dass das Potersalperlöchli und die Potersalp ganz zum Schulkreis Schwende, die
+Weiden Langälpli und Schutzenälpli ganz zum Schulkreis Gonten gehören.
 Vom Kantonsmarkstein Nr. 2 folgt die Schulkreisgrenze von Gonten der Kantonsgrenze zum Kantonsmarkstein Nr. 3 auf der Nusshalde und sodann weiter bis zur
 Steigershöhe, das heisst, die Schulgemeindegrenze von Gonten fällt hier durchwegs mit der Kantonsgrenze zusammen. Vom Kantonsmarkstein Nr. 13 auf Steigershöhe verläuft die Grenze wiederum entsprechend der Kirchgemeindegrenze
 dem Grat entlang abwärts bis zur westlichen Grenze des Bauamtswaldes, folgt sodann dieser letzteren ins Tobel hinunter, geht dem Bach entlang bis zur Liegenschaft Ebnet, letztere zu Gonten gehörig, sodann zu der ebenfalls zu Gonten gehörigen Liegenschaft Schatten, dem Schattenwald entlang und über die zu Gonten
