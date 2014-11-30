@@ -3,255 +3,163 @@ jurisdiction: "AI"
 number: "211.450"
 title: "Verordnung über die Schätzung von Grundstücken"
 lang: "de"
-version: "2007-02-26"
-source: "https://www.lexfind.ch/tolv/2349/de"
+version: "2014-12-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.450/versions/1522/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/805"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-1
-
 211.450
 
-Verordnung
-über die Schätzung von Grundstücken
-vom 26. Februar 2007
+Verordnung über die Schätzung von Grundstücken
+
+vom 26.02.2007 (Stand 01.12.2014)
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
-gestützt auf Art. 843 und 848 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB), Art. 90 Abs. 1 lit. e des Bundesgesetzes über das bäuerliche
-Bodenrecht vom 4. Oktober 1991 (BGBB) sowie Art. 45 Abs. 5 des Steuergesetzes
-vom 25. April 1999 (StG),
+
+gestützt auf Art. 843 und 848 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB), Art. 90 Abs. 1 lit. e des Bundesgesetzes über das bäuerliche Bodenrecht vom 4. Oktober 1991 (BGBB) sowie Art. 185 des Steuergesetzes vom 25. April 1999 (StG), \*
+
 beschliesst:
 
-l. Allgemeine Bestimmungen
-Art. 1
-Als Grundstücke im Sinne dieser Verordnung gelten:
-a)
+# l. Allgemeine Bestimmungen
 
-Grundstücke gemäss Art. 655 ZGB, nämlich
+###### Art. 1 Grundstücke
 
-1.
-2.
+<sup>1.</sup> Als Grundstücke im Sinne dieser Verordnung gelten:
 
-Liegenschaften;
-in das Grundbuch aufgenommene selbständige und dauernde Rechte (Art. 779,
-780 ZGB);
-Bergwerke;
-Miteigentumsanteile an Grundstücken (Art. 646 ff., 712a ff. ZGB).
+- a) Grundstücke gemäss Art. 655 ZGB, nämlich
+  -  Liegenschaften;
+  -  in das Grundbuch aufgenommene selbständige und dauernde Rechte (Art. 779, 780 ZGB);
+  -  Bergwerke;
+  -  Miteigentumsanteile an Grundstücken (Art. 646 ff., 712a ff. ZGB).
+- b) Gebäude, welche nicht Bestandteil eines Grundstückes sind, sondern auf Grund eines unselbständigen Baurechtes oder eines schuldrechtlichen Vertrages auf fremdem Boden erstellt wurden.
+- c) im kantonalen Recht begründete Grundstücke, nämlich
+  -  altrechtliche Baurechte;
+  -  Hüttenrechte in den Gemeinalpen gemäss Verordnung über die Gemeinen Alpen vom 12. Februar 1996 (Alpbüchlein);
+  -  selbständige Anteilrechte an privaten Alpen.
 
-3.
-4.
-b)
+###### Art. 2 Grundstückskategorien
 
-Gebäude, welche nicht Bestandteil eines Grundstückes sind, sondern auf
-Grund eines unselbständigen Baurechtes oder eines schuldrechtlichen Vertrages auf fremdem Boden erstellt wurden.
+<sup>1</sup> Für die Schätzung wird zwischen landwirtschaftlichen und nichtlandwirtschaftlichen Grundstücken sowie gemischten Betrieben unterschieden:
 
-c)
+<sup>2</sup> Als landwirtschaftlich gelten Grundstücke im Sinne von Art. 655 ZGB, die dem Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991 (BGBB) unterstellt sind, sowie Grundstücke im Sinne von Art. 1 lit. c Ziff. 2 und 3 dieser Verordnung. Als gemischte Betriebe gelten Grundstücke im Sinne von Art. 2 Abs. 2 lit. d BGBB. Alle andern Grundstücke gelten als nichtlandwirtschaftlich.
 
-im kantonalen Recht begründete Grundstücke, nämlich
+# II. Organisation und Zuständigkeit
 
-1.
-2.
+###### Art. 3 Schätzungsorgane
 
-altrechtliche Baurechte;
-Hüttenrechte in den Gemeinalpen gemäss Verordnung über die Gemeinen Alpen vom 12. Februar 1996 (Alpbüchlein);
-selbständige Anteilrechte an privaten Alpen.
+<sup>1</sup> Schätzungsorgane sind:
 
-3.
+- a) das kantonale Schatzungsamt;
+- b) die landwirtschaftliche Schätzungskommission;
+- c) die nichtlandwirtschaftliche Schätzungskommission;
+- d) das Oberforstamt (für Waldgrundstücke).
 
-Grundstücke
+<sup>2</sup> Der Vorsteher[^1] des kantonalen Schatzungsamtes oder dessen Stellvertreter ist zugleich Präsident der beiden Schätzungskommissionen. Er ist dafür verantwortlich, dass die Schätzungen im ganzen Kanton einheitlich vorgenommen werden. Er besorgt alle administrativen Arbeiten und führt den vollständigen Schätzungskataster. Zu seiner Aufgabe gehört die permanente Instruktion der Mitglieder der Schätzungskommissionen. Er ist kantonaler Angestellter.
 
-Art. 2
-1
+<sup>3</sup> Die landwirtschaftliche und nichtlandwirtschaftliche Schätzungskommission bestehen je aus dem Vorsteher bzw. Stellvertreter des kantonalen Schatzungsamtes als Präsident und je vier Experten als Mitglieder. Bei den Schätzungen haben in der Regel der Vorsteher (bzw. sein Stellvertreter) und ein Mitglied mitzuwirken. Die Experten der beiden Kommissionen können bei Bedarf gegenseitig ausgetauscht werden.
 
-Für die Schätzung wird zwischen landwirtschaftlichen und nichtlandwirtschaftlichen
-Grundstücken sowie gemischten Betrieben unterschieden:
-2
+<sup>4</sup> Die Wahl der Mitglieder der Schätzungskommissionen erfolgt alljährlich durch den Grossen Rat.
 
-Als landwirtschaftlich gelten Grundstücke im Sinne von Art. 655 ZGB, die dem
-Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991 (BGBB) unterstellt sind, sowie Grundstücke im Sinne von Art. 1 lit. c Ziff. 2 und 3 dieser Verord-
+<sup>5</sup> Die Mitglieder der Schätzungskommissionen haben die Ausstandsvorschriften gemäss Art. 121 StG zu beachten.
 
-Grundstückskategorien
+# III. Umfang der Schätzungen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+###### Art. 4 Landwirtschaftliche Grundstücke
 
-211.450
+<sup>1</sup> Bei der Schätzung landwirtschaftlicher Grundstücke und Waldgrundstücke sind nachfolgende Werte zu bestimmen: \*
 
-2
+- a) Ertragswert mit allfälligen Verkehrswertzuschlägen im Sinne von Abs. 3 dieses Artikels als Steuerwert nach Art. 42 Abs. 6 StG;
+- b) Verkehrswert als Steuerwert nach Art. 42 Abs. 6 StG;
+- c) Belastungsgrenze für die Errichtung von Grundpfandrechten im Sinne von Art. 73 f. BGBB.
 
-nung. Als gemischte Betriebe gelten Grundstücke im Sinne von Art. 2 Abs. 2 lit. d
-BGBB. Alle andern Grundstücke gelten als nichtlandwirtschaftlich.
-II. Organisation und Zuständigkeit
-Art. 3
-Schätzungsorgane
+<sup>2</sup> Für die Ertragswertschätzung und die Belastungsgrenze ist die Verordnung über das bäuerliche Bodenrecht vom 4. Oktober 1993 (VBB) massgebend.
 
-1
+<sup>3</sup> Bei nicht land- oder forstwirtschaftlichen Verhältnissen (Bauland, Kies- oder Sandausbeutung etc.) wird ein Verkehrswertzuschlag gemacht.
 
-Schätzungsorgane sind:
-a) das kantonale Schatzungsamt;
-b) die landwirtschaftliche Schätzungskommission;
-c) die nichtlandwirtschaftliche Schätzungskommission; ;
-d) das Oberforstamt (für Waldgrundstücke).
-Der Vorsteher * des kantonalen Schatzungsamtes oder dessen Stellvertreter ist
-zugleich Präsident der beiden Schätzungskommissionen. Er ist dafür verantwortlich,
-dass die Schätzungen im ganzen Kanton einheitlich vorgenommen werden. Er besorgt alle administrativen Arbeiten und führt den vollständigen Schätzungskataster.
-Zu seiner Aufgabe gehört die permanente Instruktion der Mitglieder der Schätzungskommissionen. Er ist kantonaler Angestellter.
+###### Art. 5 \* Nichtlandwirtschaftliche Grundstücke
 
-2
+<sup>1</sup> Bei der Schätzung nichtlandwirtschaftlicher Grundstücke ist der Verkehrswert der Grundstücke als Steuerwert zu bestimmen (Art. 42 Abs. 6 StG).
 
-3
+# IV. Verfahren
 
-Die landwirtschaftliche und nichtlandwirtschaftliche Schätzungskommission bestehen je aus dem Vorsteher bzw. Stellvertreter des kantonalen Schatzungsamtes als
-Präsident und je vier Experten als Mitglieder. Bei den Schätzungen haben in der
-Regel der Vorsteher (bzw. sein Stellvertreter) und ein Mitglied mitzuwirken. Die Experten der beiden Kommissionen können bei Bedarf gegenseitig ausgetauscht werden.
-4
+###### Art. 6 Neuschätzung
 
-Die Wahl der Mitglieder der Schätzungskommissionen erfolgt alljährlich durch den
-Grossen Rat.
-5
+<sup>1</sup> Eine Totalrevision der Grundstückschätzungen findet normalerweise alle zehn Jahre statt.
 
-Die Mitglieder der Schätzungskommissionen haben die Ausstandsvorschriften gemäss Art. 121 StG zu beachten.
+###### Art. 7 Zwischenschätzung
 
-III. Umfang der Schätzungen
-Art. 4
-Landwirtschaftliche
-Grundstücke
+<sup>1</sup> Eine Zwischenrevision der Grundstückschätzungen findet statt:
 
-1
+- a) für neu errichtete Grundstücke;
+- b) auf Verlangen des Grundeigentümers;
+- c) auf Begehren der kantonalen Steuerverwaltung;
+- d) auf Veranlassung des Grundbuchamtes;
+- e) auf Begehren der Perimeterschätzungskommissionen;
+- f) auf Begehren der Bodenrechtskommission.
 
-Bei der Schätzung landwirtschaftlicher Grundstücke und Waldgrundstücke sind
-nachfolgende Werte zu bestimmen:
-a) Ertragswert mit allfälligen Verkehrswertzuschlägen im Sinne von Abs. 4 dieses
-Artikels als Steuerwert nach Art. 42 Abs. 5 StG;
-b) Verkehrswert als Steuerwert nach Art. 42 Abs. 5 StG;
-c) Belastungsgrenze für die Errichtung von Grundpfandrechten im Sinne von Art.
-73 f. BGBB.
+<sup>2</sup> Die Schätzungskommissionen ordnen von sich aus Neuschätzungen an, wenn erhebliche Änderungen (Neu- und Umbauten, Landzukauf, wertverändernde Gegebenheiten usw.) eingetreten sind.
 
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+###### Art. 8 Bekanntgabe
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-3
+<sup>1</sup> Dem Grundeigentümer wird die Vornahme der Schätzung rechtzeitig mitgeteilt. Die Bekanntgabe an weitere Beteiligte (Pächter, Mieter etc.) ist Sache des Eigentümers.
 
-211.450
+<sup>2</sup> Die Schätzung ist, von Ausnahmen abgesehen, aufgrund einer Besichtigung durch die zuständige Schätzungskommission vorzunehmen. Wenn die Schätzung besondere, den Schätzern abgehende Fachkenntnisse erfordert, kann die Schätzungskommission entsprechende Sachverständige beiziehen. Der Grundeigentümer ist verpflichtet, der Schätzung beizuwohnen und der Schätzungskommission alle erforderlichen Auskünfte zu geben. Diese Auskünfte sind auf Verlangen zu belegen. Der Eigentümer sowie die Mieter und Pächter oder andere Berechtigte haben den Schätzern Zutritt zu allen Räumen zu gewähren. Verweigert der Grundeigentümer die verlangten Auskünfte oder steht er den Schätzungsorganen nicht zur Verfügung, so kann die Schätzung nach freiem Ermessen vorgenommen werden.
 
-2
+<sup>3</sup> Kann die Schätzung trotz rechtzeitiger Ankündigung aus Verschulden des Eigentümers nicht vorgenommen werden, so hat dieser für die erwachsenden zusätzlichen Kosten nach Massgabe der zeitlichen Mehrbeanspruchung der Schätzungsorgane und allfälliger Reisekosten aufzukommen. Dies gilt auch, wenn zufolge Auskunftsverweigerung des Eigentümers besondere Erhebungen notwendig sind.
 
-Für die Ertragswertschätzung und die Belastungsgrenze ist die Verordnung über
-das bäuerliche Bodenrecht vom 4. Oktober 1993 (VBB) massgebend.
-3
+###### Art. 9 Protokoll
 
-Bei nicht land- oder forstwirtschaftlichen Verhältnissen (Bauland, Kies- oder Sandausbeutung etc.) wird ein Verkehrswertzuschlag gemacht.
-Art. 5
-Bei der Schätzung nichtlandwirtschaftlicher Grundstücke ist der Verkehrswert der
-Grundstücke als Steuerwert zu bestimmen (Art. 42 Abs. 5 StG).
+<sup>1</sup> Über jede Schätzung ist ein Protokoll anzufertigen. Dieses enthält alle erforderlichen Angaben über die Schätzungsgrundlagen und die Berechnungsart.
 
-Nichtlandwirtschaftliche
-Grundstücke
+###### Art. 10 Eröffnung
 
-IV. Verfahren
-Art. 6
-Eine Totalrevision der Grundstückschätzungen findet normalerweise alle zehn Jahre
-statt.
+<sup>1</sup> Das kantonale Schatzungsamt hat das Ergebnis der Schätzung dem Grundeigentümer und dem Nutzniesser schriftlich und mit Rechtsmittelbelehrung versehen mitzuteilen. Auf entsprechendes Begehren ist diesem auch das Schätzungsprotokoll auszuhändigen.
 
-Neuschätzung
+<sup>2</sup> Der kantonalen Steuerverwaltung ist eine Kopie des Schätzungsprotokolls zu übermitteln.
 
-Art. 7
-1
+<sup>3</sup> Die Grundbuchämter werden vom Ergebnis der Schätzung in Kenntnis gesetzt, sobald diese in Rechtskraft erwachsen ist.
 
-Eine Zwischenrevision der Grundstückschätzungen findet statt:
-a) für neu errichtete Grundstücke;
-b) auf Verlangen des Grundeigentümers;
-c) auf Begehren der kantonalen Steuerverwaltung;
-d) auf Veranlassung des Grundbuchamtes;
-e) auf Begehren der Perimeterschätzungskommissionen;
-f) auf Begehren der Bodenrechtskommission.
+###### Art. 11 Rechtsmittellegitimation der Steuerverwaltung
 
-Zwischenschätzung
+<sup>1</sup> Die Steuerverwaltung hat das Recht, gegen das Ergebnis von Schätzungen Rechtsmittel zu ergreifen.
 
-2
+###### Art. 12 Kostentragung
 
-Die Schätzungskommissionen ordnen von sich aus Neuschätzungen an, wenn erhebliche Änderungen (Neu- und Umbauten, Landzukauf, wertverändernde Gegebenheiten usw.) eingetreten sind.
-Art. 8
-1
+<sup>1</sup> Bezüglich der Kosten der Grundstückschätzungen gelten die Bestimmungen der Verordnung betreffend die Gebühren der kantonalen Verwaltung und der Rechtspflege.
 
-Dem Grundeigentümer wird die Vornahme der Schätzung rechtzeitig mitgeteilt. Die
-Bekanntgabe an weitere Beteiligte (Pächter, Mieter etc.) ist Sache des Eigentümers.
-2
+###### Art. 13 Entschädigung Schätzungskommissionen
 
-Die Schätzung ist, von Ausnahmen abgesehen, aufgrund einer Besichtigung durch
-die zuständige Schätzungskommission vorzunehmen. Wenn die Schätzung besondere, den Schätzern abgehende Fachkenntnisse erfordert, kann die Schätzungskommission entsprechende Sachverständige beiziehen. Der Grundeigentümer ist
-verpflichtet, der Schätzung beizuwohnen und der Schätzungskommission alle erforderlichen Auskünfte zu geben. Diese Auskünfte sind auf Verlangen zu belegen. Der
-Eigentümer sowie die Mieter und Pächter oder andere Berechtigte haben den
-Schätzern Zutritt zu allen Räumen zu gewähren. Verweigert der Grundeigentümer
-die verlangten Auskünfte oder steht er den Schätzungsorganen nicht zur Verfügung,
-so kann die Schätzung nach freiem Ermessen vorgenommen werden.
+<sup>1</sup> Die Entschädigung für die Mitglieder der Schätzungskommissionen erfolgt im Rahmen der kantonalen Besoldungsverordnung.
 
-Bekanntgabe
+###### Art. 14 Ausführungsbestimmungen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+<sup>1</sup> Die Standeskommission erlässt die erforderlichen Ausführungsbestimmungen. Sie ist insbesondere befugt, Schätzungsmethoden und Schätzungshandbücher als anwendbar zu erklären.
 
-211.450
+# V. Schlussbestimmung
 
-4
+###### Art. 15 Inkrafttreten
 
-3
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
 
-Kann die Schätzung trotz rechtzeitiger Ankündigung aus Verschulden des Eigentümers nicht vorgenommen werden, so hat dieser für die erwachsenden zusätzlichen Kosten nach Massgabe der zeitlichen Mehrbeanspruchung der Schätzungsorgane und allfälliger Reisekosten aufzukommen. Dies gilt auch, wenn zufolge
-Auskunftsverweigerung des Eigentümers besondere Erhebungen notwendig sind.
-Art. 9
-Protokoll
+cGS -
 
-Über jede Schätzung ist ein Protokoll anzufertigen. Dieses enthält alle erforderlichen
-Angaben über die Schätzungsgrundlagen und die Berechnungsart.
-Art. 10
+# Änderungstabelle – Nach Beschluss
 
-Eröffnung
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 26.02.2007 | 26.02.2007 | Erlass | Erstfassung | - |
+| 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
+| 01.12.2014 | 01.12.2014 | Art. 4 Abs. 1 | geändert | - |
+| 01.12.2014 | 01.12.2014 | Art. 5 | geändert | - |
 
-1
+# Änderungstabelle – Nach Artikel
 
-Das kantonale Schatzungsamt hat das Ergebnis der Schätzung dem Grundeigentümer und dem Nutzniesser schriftlich und mit Rechtsmittelbelehrung versehen mitzuteilen. Auf entsprechendes Begehren ist diesem auch das Schätzungsprotokoll
-auszuhändigen.
-2
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 26.02.2007 | 26.02.2007 | Erstfassung | - |
+| Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 4 Abs. 1 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 5 | 01.12.2014 | 01.12.2014 | geändert | - |
 
-Der kantonalen Steuerverwaltung ist eine Kopie des Schätzungsprotokolls zu übermitteln.
-3
-
-Die Grundbuchämter werden vom Ergebnis der Schätzung in Kenntnis gesetzt,
-sobald diese in Rechtskraft erwachsen ist.
-Art. 11
-Rechtsmittellegitimation der
-Steuerverwaltung
-
-Die Steuerverwaltung hat das Recht, gegen das Ergebnis von Schätzungen
-Rechtsmittel zu ergreifen.
-
-Kostentragung
-
-Bezüglich der Kosten der Grundstückschätzungen gelten die Bestimmungen der
-Verordnung betreffend die Gebühren der kantonalen Verwaltung und der Rechtspflege.
-
-Art. 12
-
-Art. 13
-Entschädigung
-Schätzungskommissionen
-
-Die Entschädigung für die Mitglieder der Schätzungskommissionen erfolgt im Rahmen der kantonalen Besoldungsverordnung.
-Art. 14
-
-Ausführungsbestimmungen
-
-Die Standeskommission erlässt die erforderlichen Ausführungsbestimmungen. Sie
-ist insbesondere befugt, Schätzungsmethoden und Schätzungshandbücher als anwendbar zu erklären.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-5
-
-211.450
-
-V. Schlussbestimmung
-Art. 15
-Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
-
-Inkrafttreten
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
