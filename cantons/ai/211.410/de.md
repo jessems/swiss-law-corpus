@@ -3,48 +3,54 @@ jurisdiction: "AI"
 number: "211.410"
 title: "Grossratsbeschluss betreffend Erläuterung des Zeddelgesetzes"
 lang: "de"
-version: "2002-11-18"
-source: "https://www.lexfind.ch/tolv/187463/de"
+version: "2014-12-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.410/versions/1452/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1246"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-1
+211.410
 
-202a
+Grossratsbeschluss betreffend Erläuterung des Zeddelgesetzes
 
-Grossratsbeschluss
-betreffend
-Erläuterung des Zeddelgesetzes
-vom 11. März 18971
+vom 11.03.1897 (Stand 01.12.2014)
+
 Der Grosse Rat des Kantons Appenzell I.Rh.
-in Erläuterung des Gesetzes über die Verpfändung der Liegenschaften für den Kanton Appenzell I.Rh. (Zeddelgesetz; ZeG) vom 27. April 1884,
+
+gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
-I.
-Beim Eintritt eines Todesfalles im Sinne von Art. 8 Ziff. 5, auf den hin die Zahlung
-des Zeddels vorgesehen ist, kann letzterer nur auf 6 Monate gekündigt werden.
-II.
-Handwechselzeddel im Sinne von Art. 11 haben beim sofortigen Inkasso eine Kündigungsfrist von 6 Monaten.
-III.
-Die Vergünstigung punkto St. Johannistag im Sinne von Art. 17 Abs. 2 hat auf alle
-Titel mit anderem als Martinizinsfall keine Anwendung.
-Schlusssatz:
-Bei Abzahlung von ausgelaufenen unkündbaren Zeddeln muss, sofern im Zeddel
-nichts anderes bestimmt ist, der Ratazins im Sinne von Art. 17 Abs. 3 bezahlt werden und zwar ohne Rücksicht auf Zinsfuss und Zinsungsart (landrechtlich oder neuzinsig).
-IV.
-Der Ratazins im Sinne Art. 17 Abs. 3 hat keinen Bezug auf kündbare Zeddel, bei
-denen keine Rückdatierung des Zinsverfalls stattfand, sondern die dem Grundsatze
 
-1 Aufgehoben durch LdsgB vom 25. April 1993 (negative Rechtskraft der Gesetzessammlung). In
-revidierter Fassung wieder aufgenommen durch GrRB vom 18. November 2002 (Änderung Titel
-und Ingress, Neunummerierung und redaktionelle Anpassungen)
+###### Art. 1
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+<sup>1</sup> Beim Eintritt eines Todesfalles im Sinne von Art. 8 Ziff. 5, auf den hin die Zahlung des Zeddels vorgesehen ist, kann letzterer nur auf 6 Monate gekündigt werden.
 
-202a
+###### Art. 2
 
-2
+<sup>1</sup> Handwechselzeddel im Sinne von Art. 11 haben beim sofortigen Inkasso eine Kündigungsfrist von 6 Monaten.
 
-gemäss erstellt sind, dass der Zinslauf so lange gehen soll, als die Zeddelschuld
-überhaupt besteht.
+###### Art. 3
+
+<sup>1</sup> Die Vergünstigung punkto St. Johannistag im Sinne von Art. 17 Abs. 2 hat auf alle Titel mit anderem als Martinizinsfall keine Anwendung.
+
+<sup>2</sup> Schlusssatz: Bei Abzahlung von ausgelaufenen unkündbaren Zeddeln muss, sofern im Zeddel nichts anderes bestimmt ist, der Ratazins im Sinne von Art. 17 Abs. 3 bezahlt werden und zwar ohne Rücksicht auf Zinsfuss und Zinsungsart (landrechtlich oder neuzinsig).
+
+###### Art. 4
+
+<sup>1</sup> Der Ratazins im Sinne Art. 17 Abs. 3 hat keinen Bezug auf kündbare Zeddel, bei denen keine Rückdatierung des Zinsverfalls stattfand, sondern die dem Grundsatze gemäss erstellt sind, dass der Zinslauf so lange gehen soll, als die Zeddelschuld überhaupt besteht.
+
+cGS -
+
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 11.03.1897 | 11.03.1897 | Erlass | Erstfassung | - |
+| 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 11.03.1897 | 11.03.1897 | Erstfassung | - |
+| Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
