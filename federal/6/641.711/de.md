@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "de"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20140601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20140601-de-pdf-a.pdf"
+version: "2014-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20141201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20141201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 641.711
 
 (CO2-Verordnung)
-vom 30. November 2012 (Stand am 1. Juni 2014)
+vom 30. November 2012 (Stand am 1. Dezember 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf das CO2-Gesetz vom 23. Dezember 20111 (CO2-Gesetz),
@@ -58,6 +58,16 @@ Stickstofftrifluorid (NF3).
 
 lente (CO2eq) umgerechnet. Die Werte sind in Anhang 1 aufgeführt.
 
+AS 2012 7005
+1
+SR 641.71
+
+1
+
+641.711
+
+Steuern
+
 2. Abschnitt: Begriffe
 Art. 2
 Im Sinne dieser Verordnung bedeuten:
@@ -67,24 +77,9 @@ Personenwagen: Personenwagen nach Artikel 11 Absatz 2 Buchstabe a der
 Verordnung vom 19. Juni 19952 über die technischen Anforderungen an
 Strassenfahrzeuge (VTS), wobei der Zustand bei der definitiven Zulassung
 zum Verkehr massgebend ist; nicht als Personenwagen gelten:
-
-AS 2012 7005
-1
-SR 641.71
-2
-SR 741.41
-
-1
-
-641.711
-1.
-2.
-
-Steuern
-
-beschussgeschützte Fahrzeuge nach Anlage 2 von Anhang XI der
+1. beschussgeschützte Fahrzeuge nach Anlage 2 von Anhang XI der
 Richtlinie 2007/46/EG3, und
-Fahrzeuge mit bewilligten Plätzen für den Transport von Personen in
+2. Fahrzeuge mit bewilligten Plätzen für den Transport von Personen in
 Behindertenfahrstühlen;
 
 b.
@@ -131,18 +126,12 @@ im Sektor Industrie: höchstens 93 Prozent der Emissionen des Jahres 1990.
 Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
 (UVEK) nach Anhörung der Kantone und der betroffenen Kreise dem Bundesrat
 weitere Massnahmen.
-
-4. Abschnitt:
-Anrechnung von Emissionsverminderungen im Ausland
-Art. 4
-1 Emissionsverminderungen im Ausland können sich nur die nach dieser Verord-
-
-nung berechtigten Unternehmen und Personen anrechnen lassen.
-2 Emissionsverminderungen im Ausland sind anrechenbar, wenn:
+2
 3
 
 2
 
+SR 741.41
 Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. Sept. 2007 zur
 Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für
 diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1; zuletzt geändert
@@ -152,114 +141,259 @@ durch Verordnung (EU) Nr. 678/2011, ABl. L 185 vom 15.7.2011, S. 30.
 
 CO2-Verordnung
 
+4. Abschnitt: Emissionsverminderungen im Ausland4
+Art. 4
+
+Anrechenbare Emissionsverminderungen für Projekte im Ausland5
+
+1 Emissionsverminderungen im Ausland können sich nur die nach dieser Verord-
+
+nung berechtigten Unternehmen und Personen anrechnen lassen.
+2 Emissionsverminderungen im Ausland sind anrechenbar, wenn:
+
 a.
 
-sie mit einem Emissionsminderungszertifikat nach dem Rahmenübereinkommen vom 9. Mai 19924 der Vereinten Nationen über Klimaänderungen
+sie mit einem Emissionsminderungszertifikat nach dem Rahmenübereinkommen vom 9. Mai 19926 der Vereinten Nationen über Klimaänderungen
 bescheinigt sind; und
 
 b.
 
 ihre Anrechnung nicht nach Anhang 2 ausgeschlossen ist.
 
-5. Abschnitt: Bescheinigungen für Emissionsverminderungen im Inland
+Art. 4a7
+
+Genehmigungsschreiben für Projekte
+
+1 Wer
+
+für ein Projekt zur Emissionsverminderung im Ausland Emissionsminderungszertifikate erhalten möchte, kann das nach den Regeln von Artikel 6 Absatz 3
+oder von Artikel 12 Absatz 5 des Protokolls von Kyoto vom 11. Dezember 19978
+zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (Kyoto-Protokoll) dafür notwendige Genehmigungsschreiben beim Bundesamt für Umwelt (BAFU) beantragen.
+2 Das BAFU stellt das Genehmigungsschreiben aus, wenn die Voraussetzung nach
+
+Artikel 4 Absatz 2 Buchstabe b erfüllt ist.
+
+5. Abschnitt:9
+Bescheinigungen für Projekte und Programme für
+Emissionsverminderungen im Inland
 Art. 5
 
-Bescheinigungen für Projekte zur Emissionsverminderung im Inland
+Anforderungen
 
-Projekten werden Bescheinigungen für Emissionsverminderungen im Inland ausgestellt, wenn:
+1 Für Projekte und Programme werden Bescheinigungen für Emissionsverminderun-
+
+gen im Inland ausgestellt, wenn:
+
+4
+5
+6
+7
+8
+9
+
 a.
 
 Anhang 3 dies nicht ausschliesst;
 
 b.
 
-das Projekt:
-1. ohne den Erlös aus dem Verkauf der Bescheinigungen nicht wirtschaftlich wäre, und
-2. mindestens dem Stand der Technik entspricht;
+das Projekt oder die Vorhaben des Programms:
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+SR 0.814.01
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+SR 0.814.011
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+3
+
+641.711
+1.
+2.
+3.
+
+Steuern
+
+ohne den Erlös aus dem Verkauf der Bescheinigungen nicht wirtschaftlich wären,
+mindestens dem Stand der Technik entsprechen, und
+Massnahmen vorsehen, die, gemessen an der Referenzentwicklung
+nach Artikel 6 Absatz 2 Buchstabe d, zu einer zusätzlichen Emissionsverminderung führen;
 
 c.
 
 die Emissionsverminderungen:
-1. nachweisbar und quantifizierbar sind, und
-2. nicht in einem EHS-Unternehmen oder einem Unternehmen mit Verminderungsverpflichtung erzielt wurden; und
+1. nachweisbar und quantifizierbar sind,
+2. nicht in einem Unternehmen erzielt wurden, das am Emissionshandelssystem (EHS) teilnimmt, und
+3. nicht in einem Unternehmen mit Verminderungsverpflichtung erzielt
+wurden; Bescheinigungen nach diesem Abschnitt können hingegen
+ausgestellt werden für Emissionsverminderungen, die in einem Unternehmen mit Emissionsziel nach Artikel 67 erzielt, vom Emissionsziel
+aber nicht erfasst sind; und
 
 d.
 
-der Beginn der Umsetzung des Projekts bei der Einreichung des Gesuchs
-nach Artikel 7 nicht länger als drei Monate zurückliegt.
+der Beginn der Umsetzung des Projekts oder des Programms bei der Einreichung des Gesuchs nach Artikel 7 nicht länger als drei Monate zurückliegt.
 
-Art. 6
+2 Als Beginn der Umsetzung gilt der Zeitpunkt, zu dem sich der Gesuchsteller ge-
 
-Validierung des Projekts
+genüber Dritten finanziell massgeblich verpflichtet oder bei sich projekt- oder programmbezogene organisatorische Massnahmen ergreift.
+Art. 5a
 
-1 Wer
+Programme
 
-für ein Projekt zur Emissionsverminderung Bescheinigungen beantragen
-möchte, muss dieses durch eine vom Bundesamt für Umwelt (BAFU) zugelassene
-Validierungsstelle auf eigene Kosten validieren lassen.
-
-2 Die Validierungsstelle prüft, ob das Projekt den Anforderungen nach Artikel 5
-
-entspricht.
-3 Sie fasst die Ergebnisse der Prüfung in einem Validierungsbericht zusammen.
-
-Art. 7
-
-Gesuch um Ausstellung von Bescheinigungen
-
-1 Das Gesuch um Ausstellung von Bescheinigungen für ein Projekt zur Emissions-
-
-verminderung ist dem BAFU einzureichen.
-2 Es muss den Validierungsbericht sowie Angaben enthalten über:
-
-4
+1 Vorhaben können zu einem Programm zusammengefasst werden, wenn:
 
 a.
 
-das Projekt einschliesslich der darin enthaltenen Massnahmen zur Emissionsverminderung;
+sie nebst der Emissionsverminderung einen gemeinsamen Zweck verfolgen;
+
+b.
+
+sie eine der in der Programmbeschreibung festgelegten Technologien einsetzen;
+
+c.
+
+sie die in der Programmbeschreibung festgelegten Aufnahmekriterien erfüllen, die gewährleisten, dass die Vorhaben die Anforderungen nach Artikel 5
+erfüllen; und
+
+d.
+
+mit deren Umsetzung noch nicht begonnen wurde.
+
+2 Vorhaben können in bestehende Programme aufgenommen werden, wenn sie die
+
+Voraussetzungen nach Absatz 1 erfüllen und bereits vor der Aufnahme nachweislich
+beim Programm angemeldet waren.
+Art. 6
+
+Validierung von Projekten und Programmen
+
+1 Wer für ein Projekt oder ein Programm zur Emissionsverminderung Bescheinigun-
+
+gen beantragen möchte, muss dieses durch eine vom BAFU zugelassene Validierungsstelle auf eigene Kosten validieren lassen.
+
+4
+
+641.711
+
+CO2-Verordnung
+
+2 Der Validierungsstelle ist eine Beschreibung des Projekts oder des Programms
+
+einzureichen. Diese muss Angaben enthalten über:
+a.
+
+die Massnahmen zur Emissionsverminderung;
 
 b.
 
 die eingesetzten Technologien;
 
-SR 0.814.01
+c.
 
-3
+die Abgrenzung von anderen klima- und energiepolitischen Instrumenten;
+
+d.
+
+die hypothetische Entwicklung der Treibhausgasemissionen, wenn die emissionsvermindernden Massnahmen des Projekts beziehungsweise des Programms nicht umgesetzt würden (Referenzentwicklung);
+
+e.
+
+den Umfang der erwarteten jährlichen Emissionsverminderungen und die
+zugrundeliegende Berechnungsmethode;
+
+f.
+
+die Organisation des Projekts beziehungsweise des Programms;
+
+g.
+
+die voraussichtlichen Investitions- und Betriebskosten und die voraussichtlichen Erträge;
+
+h.
+
+die Finanzierung;
+
+i.
+
+das Monitoringkonzept, das den Beginn des Monitorings festlegt und die
+Methode zum Nachweis der Emissionsverminderungen umschreibt;
+
+j.
+
+die Dauer des Projekts beziehungsweise des Programms;
+
+k.
+
+bei Programmen zusätzlich: den Zweck, die Kriterien für die Aufnahme der
+Vorhaben ins Programm, die Verwaltung der Vorhaben sowie pro festgelegte Technologie ein Beispiel für ein Vorhaben.
+
+3 Bei der Validierung prüft die Validierungsstelle die Angaben nach Absatz 2 sowie,
+
+ob das Projekt den Anforderungen nach Artikel 5 beziehungsweise ob das Programm den Anforderungen nach den Artikeln 5 und 5a entspricht.
+4 Sie fasst die Ergebnisse der Prüfung in einem Validierungsbericht zusammen.
+
+Art. 7
+
+Gesuch um Ausstellung von Bescheinigungen
+
+1 Das Gesuch um Ausstellung von Bescheinigungen ist dem BAFU einzureichen. Es
+
+umfasst die Projekt- oder Programmbeschreibung und den Validierungsbericht.
+2 Das BAFU kann vom Gesuchsteller zusätzliche Informationen verlangen, soweit
+
+es diese für die Beurteilung des Gesuchs benötigt.
+Art. 8
+
+Entscheid über die Eignung eines Projekts oder Programms
+
+1 Das BAFU entscheidet gestützt auf das Gesuch, ob das Projekt beziehungsweise
+
+das Programm für die Ausstellung von Bescheinigungen geeignet ist.
+2 Der Entscheid gilt für sieben Jahre ab Beginn der Umsetzung des Projekts bezie-
+
+hungsweise des Programms (Kreditierungsperiode).
+3 Für Vorhaben von Programmen werden keine Bescheinigungen ausgestellt, wenn:
+
+5
 
 641.711
 
 Steuern
 
+a.
+
+eine Änderung massgebender gesetzlicher Bestimmungen dazu führt, dass
+während der Kreditierungsperiode emissionsvermindernde Massnahmen
+umgesetzt werden müssen;
+
+b.
+
+die für die Ausstellung von Bescheinigungen geltend gemachten Emissionsverminderungen auf die Umsetzung der Massnahmen nach Buchstabe a zurückzuführen sind; und
+
 c.
 
-die voraussichtlichen Kosten und Erträge des Projekts;
+mit der Umsetzung der Vorhaben erst nach dem Inkrafttreten der Änderung
+der gesetzlichen Bestimmungen begonnen wurde.
 
-d.
+Art. 8a
 
-das Monitoringkonzept, das den Beginn des Monitorings festlegt und die
-Methoden zum Nachweis der Emissionsverminderungen umschreibt;
+Verlängerung der Kreditierungsperiode
 
-e.
+1 Die Kreditierungsperiode wird um jeweils drei weitere Jahre verlängert, wenn der
 
-die Finanzierung des Projekts.
+Gesuchsteller das Projekt oder das Programm erneut validieren lässt und dem BAFU
+spätestens sechs Monate vor Ablauf der Kreditierungsperiode ein Gesuch um Verlängerung einreicht.
+2 Das BAFU genehmigt die Verlängerung, wenn die Anforderungen nach den Arti-
 
-3 Das BAFU kann weitere Angaben verlangen, soweit es diese für die Beurteilung
-
-des Gesuchs benötigt.
-Art. 8
-
-Entscheid über die Eignung des Projekts
-
-1 Das BAFU entscheidet gestützt auf das Gesuch, ob das Projekt für die Ausstellung
-
-von Bescheinigungen geeignet ist.
-2 Der Entscheid gilt für sieben Jahre ab Umsetzung des Projekts. Die Gültigkeit des
-
-Entscheids wird jeweils um drei weitere Jahre verlängert, wenn der Gesuchsteller
-das Projekt erneut validieren lässt. Artikel 11 bleibt vorbehalten.
+keln 5 und 5a weiterhin erfüllt sind.
 Art. 9
 
-Monitoringbericht
+Monitoringbericht und Verifizierung des Monitoringberichts
 
 1 Der Gesuchsteller erhebt die Daten, die gemäss dem Monitoringkonzept für den
 
@@ -268,98 +402,249 @@ Monitoringbericht fest.
 2 Er lässt den Monitoringbericht auf eigene Kosten von einer vom BAFU zugelasse-
 
 nen Verifizierungsstelle verifizieren. Die Verifizierung darf nicht von der Stelle
-durchgeführt werden, die das Projekt validiert hat.
-3 Der erste verifizierte Monitoringbericht ist dem BAFU sechs Monate nach Ablauf
+durchgeführt werden, die das Projekt oder das Programm validiert hat.
+3 Die Verifizierungsstelle prüft, ob die nachgewiesenen Emissionsverminderungen
 
-des Jahres einzureichen, das auf den Beginn des Monitorings folgt. Die nachfolgenden Monitoringberichte sind mindestens alle drei Jahre einzureichen.
+die Anforderungen nach Artikel 5 erfüllen. Bei Programmen prüft sie zusätzlich, ob
+die Vorhaben die Aufnahmekriterien nach Artikel 5a Absatz 1 Buchstabe c erfüllen.
+Sie kann die Prüfung auf einzelne repräsentative Vorhaben beschränken.
+4 Die Verifizierungsstelle hält die Ergebnisse der Verifizierung in einem Verifizie-
+
+rungsbericht fest.
+5 Der erste Monitoringbericht und der dazugehörige Verifizierungsbericht sind dem
+
+BAFU sechs Monate nach Ablauf des Jahres einzureichen, das auf den Beginn des
+Monitorings folgt. Die nachfolgenden Monitoring- und Verifizierungsberichte sind
+mindestens alle drei Jahre einzureichen. Die Emissionsverminderungen sind pro
+Kalenderjahr auszuweisen.
 Art. 10
 
 Ausstellung der Bescheinigungen
 
-1 Das BAFU entscheidet gestützt auf den verifizierten Monitoringbericht über die
+1 Das BAFU entscheidet gestützt auf den Monitoringbericht und den dazugehörigen
 
-Ausstellung der Bescheinigungen.
-2 Die Bescheinigungen werden im Umfang der nachgewiesenen Emissionsverminde-
+Verifizierungsbericht über die Ausstellung der Bescheinigungen.
 
-rungen ausgestellt. Emissionsverminderungen, die ausschliesslich auf die Ausrichtung von Finanzhilfen oder von Mitteln aus dem Zuschlag nach Artikel 15b des
-Energiegesetzes vom 26. Juni 19985 zurückzuführen sind, werden nicht berücksichtigt.
-Art. 11
-
-Wesentliche Änderungen des Projekts
-
-1 Wesentliche Änderungen des Projekts, die nach dem Entscheid über die Eignung
-
-des Projekts erfolgen, müssen dem BAFU gemeldet werden.
-2 Soweit notwendig ordnet das BAFU eine erneute Validierung an.
-
-5
-
-4
-
-SR 730.0
+6
 
 641.711
 
 CO2-Verordnung
 
-Art. 12
+2 Bei Projekten werden Bescheinigungen im Umfang der Emissionsverminderungen
+
+ausgestellt, die bis zum Ende der Kreditierungsperiode nachweislich erzielt wurden.
+3 Bei Programmen werden Bescheinigungen im Umfang der Emissionsverminde-
+
+rungen ausgestellt, die bis längstens zehn Jahre nach Ablauf der Kreditierungsperiode des Programms nachweislich erzielt wurden, sofern mit der Umsetzung des
+betreffenden Vorhabens während der Kreditierungsperiode begonnen wurde.
+4 Emissionsverminderungen, die auf nichtrückzahlbare Geldleistungen von Bund,
+
+Kantonen oder Gemeinden zur Förderung erneuerbarer Energien, der Energieeffizienz oder des Klimaschutzes zurückzuführen sind, werden dem Gesuchsteller nur
+bescheinigt, wenn dieser nachweist, dass das zuständige Gemeinwesen die Emissionsverminderungen nicht anderweitig geltend macht. Nicht bescheinigt werden
+Emissionsverminderungen, die auf die Ausrichtung von Mitteln aus dem Zuschlag
+nach Artikel 15b des Energiegesetzes vom 26. Juni 199810 zurückzuführen sind.
+5 Der ökologische Mehrwert von Emissionsverminderungen ist mit der Ausstellung
+
+der Bescheinigung abgegolten. Ist der ökologische Mehrwert bereits vergütet worden, so werden keine Bescheinigungen ausgestellt.
+Art. 11
+
+Wesentliche Änderungen des Projekts oder des Programms
+
+1 Wesentliche Änderungen des Projekts oder des Programms, die nach dem Ent-
+
+scheid über die Eignung oder die Verlängerung der Kreditierungsperiode erfolgen,
+müssen dem BAFU gemeldet werden.
+2 Eine Änderung eines Projekts oder Programms ist insbesondere dann wesentlich,
+
+wenn:
+a.
+
+die Emissionsverminderungen um mehr als 20 Prozent von den in der Projekt- oder Programmbeschreibung angegebenen erwarteten jährlichen Emissionsverminderungen abweichen;
+
+b.
+
+die Investitions- oder Betriebskosten um mehr als 20 Prozent von den in der
+Projekt- oder Programmbeschreibung angegebenen Werten abweichen.
+
+3 Soweit notwendig ordnet das BAFU eine erneute Validierung an. Emissionsver-
+
+minderungen, die nach einer wesentlichen Änderung erzielt werden, werden erst
+nach dem erneuten Entscheid über die Eignung nach Artikel 8 bescheinigt.
+4 Nach einer erneuten Validierung beträgt die Kreditierungsperiode ab dem Ent-
+
+scheid über die Eignung des Projekts oder Programms:
+
+10
+
+a.
+
+sieben Jahre, wenn die Kreditierungsperiode noch nicht verlängert worden
+ist;
+
+b.
+
+drei Jahre, wenn die Kreditierungsperiode bereits verlängert worden ist.
+
+SR 730.0
+
+7
+
+641.711
+
+Steuern
+
+5a. Abschnitt:
+Bescheinigungen für Unternehmen mit Verminderungsverpflichtung
+und für Unternehmen mit Zielvereinbarung über die Entwicklung des
+Energieverbrauchs11
+Art. 1212
 
 Bescheinigungen für Unternehmen mit Verminderungsverpflichtung
 
-1 Unternehmen
+1 Unternehmen mit Verminderungsverpflichtung nach Artikel 66 Absatz 1, für die
 
-nach Artikel 66 mit Emissionsziel werden Bescheinigungen für
-Emissionsverminderungen im Inland auf Gesuch hin ausgestellt, wenn:
+ein Emissionsziel nach Artikel 67 gilt, werden Bescheinigungen für Emissionsverminderungen im Inland auf Gesuch hin ausgestellt, wenn:
 a.
 
 das Unternehmen glaubhaft darlegen kann, dass es sein Emissionsziel ohne
-Anrechnung von Emissionsminderungszertifikaten erreichen wird; und
+Anrechnung von Emissionsminderungszertifikaten erreichen wird;
 
 b.
 
 die Treibhausgasemissionen des Unternehmens im betreffenden Jahr den
-Reduktionspfad nach Artikel 67 um mehr als 5 Prozent unterschritten haben.
-
-2 Die Bescheinigungen werden im Umfang der Differenz zwischen dem Reduk-
-
-tionspfad abzüglich 5 Prozent und den Treibhausgasemissionen im betreffenden Jahr
-ausgestellt.
-3 Emissionsverminderungen,
-
-für die Bescheinigungen nach Absatz 1 ausgestellt
-wurden, gelten im Hinblick auf die Erfüllung des Emissionsziels als Treibhausgasemissionen des Unternehmens.
-Art. 13
-
-Verwaltung und Übertragung der Bescheinigungen
-
-1 Die Bescheinigungen werden elektronisch ausgestellt und in einer vom BAFU
-
-geführten Datenbank verwaltet.
-2 Die Übertragung von Bescheinigungen muss dem BAFU angemeldet werden.
-3 Das BAFU vollzieht die Übertragung elektronisch.
-4 Die Datenbank umfasst die folgenden Daten:
-
-a.
-
-Vornamen, Namen und Kontaktangaben des Gesuchstellers, der Validierungsstelle, der Verifizierungsstelle und des Inhabers der Bescheinigungen;
-
-b.
-
-die erzielten Emissionsverminderungen pro Bescheinigung;
+Reduktionspfad nach Artikel 67 um mehr als 5 Prozent unterschritten haben;
+und
 
 c.
 
-die Kerndaten des Projekts; und
+dem Unternehmen für emissionsvermindernde Massnahmen weder nichtrückzahlbare Geldleistungen von Bund, Kantonen oder Gemeinden zur Förderung erneuerbarer Energien, der Energieeffizienz oder des Klimaschutzes
+noch Mittel aus dem Zuschlag nach Artikel 15b des Energiegesetzes vom
+26. Juni 199813 für Geothermie, Biomasse oder Abfälle aus Biomasse ausgerichtet wurden; davon ausgenommen sind Unternehmen, die bereits vor dem
+Inkrafttreten der Änderung vom 8. Oktober 2014 für den Erhalt solcher Mittel angemeldet waren.
+
+2 Die Bescheinigungen werden für Emissionsverminderungen im Umfang der Dif-
+
+ferenz zwischen dem Reduktionspfad abzüglich 5 Prozent und den Treibhausgasemissionen im betreffenden Jahr, letztmals 2020, ausgestellt.
+3 Emissionsverminderungen,
+
+für die Bescheinigungen nach Absatz 2 ausgestellt
+werden, gelten im Hinblick auf die Erfüllung des Emissionsziels als Treibhausgasemissionen des Unternehmens.
+Art. 12a14
+
+Bescheinigungen für Unternehmen mit Zielvereinbarung über
+die Entwicklung des Energieverbrauchs
+
+1 Unternehmen,
+
+die mit dem Bund Ziele über die Entwicklung des Energieverbrauchs vereinbart haben und die sich zusätzlich zur Verminderung der CO2Emissionen verpflichten (Zielvereinbarung mit Emissionsziel), ohne dafür von der
+CO2-Abgabe befreit zu werden, werden auf Gesuch hin Bescheinigungen für Emissionsverminderungen im Inland ausgestellt, wenn:
+
+11
+12
+13
+14
+
+8
+
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+SR 730.0
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+641.711
+
+CO2-Verordnung
+
+a.
+
+die Zielvereinbarung mit Emissionsziel den Anforderungen nach Artikel 67
+Absätze 1–3 entspricht und auf Kosten des Unternehmens von einer vom
+BAFU zugelassenen Stelle validiert und vom BAFU als geeignet beurteilt
+worden ist;
+
+b.
+
+das Unternehmen jährlich bis zum 31. Mai einen Monitoringbericht nach Artikel 72 einreicht;
+
+c.
+
+die CO2-Emissionen des Unternehmens während der vergangenen drei Jahre
+den in der Zielvereinbarung mit Emissionsziel vereinbarten Reduktionspfad
+in jedem Jahr um mehr als 5 Prozent unterschritten haben; und
 
 d.
 
-Angaben über die Übertragung der Bescheinigungen.
+dem Unternehmen für emissionsvermindernde Massnahmen weder nichtrückzahlbare Geldleistungen von Bund, Kantonen oder Gemeinden zur Förderung erneuerbarer Energien, der Energieeffizienz oder des Klimaschutzes
+noch Mittel aus dem Zuschlag nach Artikel 15b des Energiegesetzes vom
+26. Juni 199815 für Geothermie, Biomasse oder Abfälle aus Biomasse ausgerichtet wurden; davon ausgenommen sind Unternehmen, die bereits vor dem
+Inkrafttreten der Änderung vom 8. Oktober 2014 für den Erhalt solcher Mittel angemeldet waren.
 
-5 Dem Inhaber einer Bescheinigung wird auf Anfrage Einsicht in die Daten nach
+2 Die validierte Zielvereinbarung mit Emissionsziel ist dem BAFU bis zum 31. Mai
 
-Absatz 4 Buchstaben a, b und d gewährt, die im Zusammenhang mit seiner Bescheinigung stehen. Einsicht in Daten nach Absatz 4 Buchstabe c kann unter Wahrung
-des Fabrikations- und Geschäftsgeheimnisses gewährt werden.
-Art. 14
+des Jahres, ab dem Bescheinigungen beantragt werden, einzureichen.
+3 Wesentliche und dauerhafte Änderungen nach den Artikeln 73 sowie Änderungen
+
+nach Artikel 78 müssen dem BAFU gemeldet werden. Das BAFU ordnet soweit
+notwendig eine erneute Validierung an.
+4 Die Bescheinigungen werden für Emissionsverminderungen im Umfang der Dif-
+
+ferenz zwischen dem Reduktionspfad abzüglich 5 Prozent und den Treibhausgasemissionen im betreffenden Jahr, letztmals 2020, ausgestellt.
+
+5b. Abschnitt: Verwaltung von Bescheinigungen und Datenschutz16
+Art. 1317
+
+Verwaltung der Bescheinigungen und der Daten
+
+1 Wer die Ausstellung von Bescheinigungen beantragt, muss dem BAFU gleich-
+
+zeitig das Betreiber- oder Personenkonto angeben, auf das die Bescheinigungen
+ausgestellt werden sollen. Die Bescheinigungen werden im Emissionshandelsregister ausgestellt und nach den Artikeln 57–65 verwaltet.
+2 Die folgenden Daten und Dokumente werden in einer vom BAFU geführten Da-
+
+tenbank verwaltet:
+
+15
+16
+17
+
+SR 730.0
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+9
+
+641.711
+
+Steuern
+
+a.
+
+Vornamen, Namen und Kontaktangaben des Gesuchstellers, der Validierungsstelle und der Verifizierungsstelle;
+
+b.
+
+die Anzahl ausgestellter Bescheinigungen;
+
+c.
+
+die Kerndaten des Projekts beziehungsweise des Programms; und
+
+d.
+
+die Projekt- und Programmbeschreibung, die Validierungsberichte, die Monitoringberichte und die Verifizierungsberichte.
+
+3 Dem Inhaber einer Bescheinigung wird auf Anfrage Einsicht in die Daten nach
+
+Absatz 2 Buchstaben a und b gewährt, die im Zusammenhang mit seiner Bescheinigung stehen. Einsicht in die Daten und Unterlagen nach Absatz 2 Buchstaben c
+und d kann unter Wahrung des Fabrikations- und Geschäftsgeheimnisses gewährt
+werden.
+Art. 1418
 
 Veröffentlichung von Informationen
 
@@ -367,11 +652,12 @@ Das BAFU kann unter Wahrung des Fabrikations- und Geschäftsgeheimnisses
 veröffentlichen:
 a.
 
-Beschreibungen der Projekte zur Emissionsverminderung im Inland;
+Beschreibungen der Projekte und Programme zur Emissionsverminderung
+im Inland;
 
 b.
 
-die Validierungsberichte nach Artikel 6 Absatz 3;
+die Validierungsberichte nach Artikel 6 Absatz 4;
 
 c.
 
@@ -379,14 +665,7 @@ die Monitoringberichte nach Artikel 9 Absatz 1;
 
 d.
 
-die Berichte über die Verifizierung des Monitoringberichts nach Artikel 9
-Absatz 2.
-
-5
-
-641.711
-
-Steuern
+die Verifizierungsberichte nach Artikel 9 Absatz 4.
 
 6. Abschnitt: Koordination der Anpassungsmassnahmen
 Art. 15
@@ -402,6 +681,17 @@ Art. 16
 
 Kantone erstatten dem BAFU regelmässig Bericht über ihre technischen
 Massnahmen zur Verminderung der CO2-Emissionen von Gebäuden.
+
+18
+
+10
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+641.711
+
+CO2-Verordnung
 
 2 Der Bericht muss Angaben enthalten über:
 
@@ -429,20 +719,10 @@ in der Schweiz zugelassen werden; ausgenommen sind Personenwagen, die im
 Ausland vor mehr als sechs Monaten vor der Zollanmeldung in der Schweiz zugelassen worden sind.
 2 Das Inverkehrsetzen in einem Zollausschlussgebiet nach Artikel 3 Absatz 3 des
 
-Zollgesetzes vom 18. März 20056 sowie in Liechtenstein gilt als Inverkehrsetzen in
+Zollgesetzes vom 18. März 200519 sowie in Liechtenstein gilt als Inverkehrsetzen in
 der Schweiz. Das Inverkehrsetzen in einem Zollanschlussgebiet nach Artikel 3
 Absatz 2 des Zollgesetzes vom 18. März 2005, mit Ausnahme von Liechtenstein,
 gilt als Inverkehrsetzen im Ausland.
-6
-
-6
-
-SR 631.0
-
-641.711
-
-CO2-Verordnung
-
 3 Personenwagen dürfen erst in Verkehr gesetzt werden, wenn der Importeur oder
 
 der Hersteller die Pflichten nach den Artikeln 29 beziehungsweise 30 erfüllt hat.
@@ -467,7 +747,16 @@ Grundsatz
 
 Den Bestimmungen zur Verminderung von CO2-Emissionen von Personenwagen
 untersteht, wer einen Personenwagen, der erstmals in Verkehr gesetzt wird, importiert oder in der Schweiz herstellt.
+19
+
+SR 631.0
+
+11
+
+641.711
 Art. 19
+
+Steuern
 
 Referenzjahr
 
@@ -499,12 +788,6 @@ Art. 22
 Kleinimporteur
 
 Wurden im Jahr vor dem Referenzjahr weniger als 50 Personenwagen eines Importeurs erstmals in Verkehr gesetzt und wird der Importeur im Referenzjahr nicht
-7
-
-641.711
-
-Steuern
-
 provisorisch als Grossimporteur behandelt, so gilt der Importeur im Referenzjahr als
 Kleinimporteur.
 Art. 23
@@ -514,11 +797,16 @@ Emissionsgemeinschaften
 1 Importeure und Hersteller können beim BFE bis zum 30. November vor Beginn
 
 des Referenzjahres beantragen, für die Dauer von maximal fünf Jahren als Emissionsgemeinschaft behandelt zu werden.
-2 Eine Emissionsgemeinschaft hat die Rechte und Pflichten eines einzelnen Grossimporteurs.
+2 Eine Emissionsgemeinschaft hat die Rechte und Pflichten eines einzelnen Gros-
+
+simporteurs.
 3 Sie hat eine Vertreterin oder einen Vertreter zu bezeichnen.
 4 Mitglieder einer Emissionsgemeinschaft, die miteinander nicht durch Stimmen-
 
 mehrheit oder auf andere Weise unter einheitlicher Leitung in einem Konzern verbunden sind, dürfen untereinander nur folgende Informationen austauschen:
+
+12
+
 a.
 
 die durchschnittlichen massgebenden CO2-Emissionen;
@@ -526,6 +814,10 @@ die durchschnittlichen massgebenden CO2-Emissionen;
 b.
 
 die Zielvorgabe für die massgebenden CO2-Emissionen;
+
+641.711
+
+CO2-Verordnung
 
 c.
 
@@ -567,23 +859,11 @@ der Code des Inhabers der Typengenehmigung.
 
 2 Werden diese Daten nicht eingereicht, so sind die Angaben in der Typengenehmi-
 
-gung nach Artikel 97 VTS7 und nach der Verordnung vom 19. Juni 19958 über die
+gung nach Artikel 97 VTS20 und nach der Verordnung vom 19. Juni 199521 über die
 Typengenehmigung von Strassenfahrzeugen (TGV) massgebend.
 3 Das ASTRA kann zur Kontrolle der Daten nach Absatz 1 vom Importeur jederzeit
 
-verlangen, dass dieser eine angemessene Zahl von Übereinstimmungsbescheinigun7
-8
-
-8
-
-SR 741.41
-SR 741.511
-
-641.711
-
-CO2-Verordnung
-
-gen nach Artikel 18 der Richtlinie 2007/46/EG9 (Certificate of Conformity, COC)
+verlangen, dass dieser eine angemessene Zahl von Übereinstimmungsbescheinigungen nach Artikel 18 der Richtlinie 2007/46/EG22 (Certificate of Conformity, COC)
 einreicht.
 Art. 25
 
@@ -592,7 +872,14 @@ Andere Bestimmung der massgebenden CO2-Emissionen
 1 Für
 
 einen Personenwagen, der von der Typengenehmigung befreit ist (Art. 4
-TGV10), werden auch die folgenden Nachweise über die CO2-Emissionen anerkannt:
+TGV23), werden auch die folgenden Nachweise über die CO2-Emissionen anerkannt:
+
+20
+21
+22
+23
+24
+
 a.
 
 das COC;
@@ -604,18 +891,32 @@ Buchstaben m und n TGV;
 
 c.
 
-Genehmigungen, die von ausländischen Staaten nach nationalem oder internationalem Recht erteilt wurden, das in Anhang 2 VTS11 aufgeführt oder
+Genehmigungen, die von ausländischen Staaten nach nationalem oder internationalem Recht erteilt wurden, das in Anhang 2 VTS24 aufgeführt oder
 den schweizerischen Vorschriften mindestens gleichwertig ist; oder
 
+SR 741.41
+SR 741.511
+Siehe Fussnote zu Art. 2 Bst. a Ziff. 1.
+SR 741.511
+SR 741.41
+
+13
+
+641.711
 d.
 
-Prüfberichte, die von Prüfstellen erstellt wurden, welche für diese Prüfungen
-in Anhang 2 TGV aufgeführt oder vom ASTRA nach Artikel 17 Absatz 2
-TGV anerkannt sind.
+Steuern
 
-2 Für einen Personenwagen, der über keinen Nachweis nach Absatz 1 verfügt, wer-
+Prüfungsberichte, die von Prüfstellen erstellt wurden, welche für diese Prüfungen in Anhang 2 TGV aufgeführt oder vom ASTRA nach Artikel 17 Absatz 2 TGV anerkannt sind.25
 
-den die massgebenden CO2-Emissionen nach Anhang 4 berechnet.
+1bis Für einen Personenwagen, der über eine Typengenehmigung verfügt, der vor der
+
+erstmaligen Zulassung für den Betrieb jedoch mit einem anderen Treibstoff nachgerüstet wird und der im Prüfungsbericht über eine entsprechende Kennzeichnung
+der Typengenehmigungsnummer verfügt (Art. 75 der Verkehrszulassungsverordnung vom 27. Okt. 197626), werden die Nachweise nach Absatz 1 Buchstaben b–d
+anerkannt.27
+2 Für einen Personenwagen, der über keinen Nachweis nach Absatz 1 oder 1bis ver-
+
+fügt, werden die massgebenden CO2-Emissionen nach Anhang 4 berechnet.28
 3 Können die CO2-Emissionen eines Personenwagens nicht nach den Formeln in
 
 Anhang 4 berechnet werden, so werden 300 g CO2/km angenommen.
@@ -635,30 +936,11 @@ Art. 27
 
 BFE berücksichtigt Verminderungen der CO2-Emissionen, die durch den
 Einsatz innovativer Technologien erzielt werden, soweit sie nach Artikel 12 der
-Verordnung (EG) Nr. 443/200912 anerkannt werden.
+Verordnung (EG) Nr. 443/200929 anerkannt werden.
 
 2 Der Importeur hat den Nachweis der Verminderung mittels COC zu erbringen.
 
-9
-10
-11
-12
-
-Siehe Fussnote zu Art. 2 Bst. a Ziff. 1.
-SR 741.511
-SR 741.41
-Verordnung (EG) Nr. 443/2009 des Europäischen Parlaments und des Rates vom
-23. April 2009 zur Festsetzung von Emissionsnormen für neue Personenkraftwagen im
-Rahmen des Gesamtkonzepts der Gemeinschaft zur Verringerung der CO2-Emissionen
-von Personenkraftwagen und leichten Nutzfahrzeugen, Fassung gemäss ABl. L 140
-vom 5.6.2009, S. 1.
-
-9
-
-641.711
 Art. 28
-
-Steuern
 
 Zielvorgabe
 
@@ -666,8 +948,33 @@ Zielvorgabe
 
 importeurs oder, im Falle eines Kleinimporteurs oder Herstellers, des einzelnen
 Personenwagens, berechnet sich nach Anhang 5.
-2 Wird einem Hersteller nach Artikel 11 der Verordnung (EG) Nr. 443/200913 eine
 
+25
+26
+27
+28
+29
+
+14
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+SR 741.51
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Verordnung (EG) Nr. 443/2009 des Europäischen Parlaments und des Rates vom
+23. April 2009 zur Festsetzung von Emissionsnormen für neue Personenkraftwagen im
+Rahmen des Gesamtkonzepts der Gemeinschaft zur Verringerung der CO2-Emissionen
+von Personenkraftwagen und leichten Nutzfahrzeugen, Fassung gemäss ABl. L 140
+vom 5.6.2009, S. 1.
+
+641.711
+
+CO2-Verordnung
+
+2 Wird einem Hersteller nach Artikel 11 der Verordnung (EG) Nr. 443/200930 eine
 Ausnahme gewährt, so passt das BFE die Berechnung der Zielvorgabe für Importeure der entsprechenden Personenwagenmarken an.
 3 Die nach Absatz 2 angepassten Zielvorgaben können nicht mit anderen Zielvorga-
 
@@ -706,56 +1013,107 @@ migung oder der Einzelprüfung für jeden erstmals in Verkehr gesetzten Personen
 3 Vor dem erstmaligen Inverkehrsetzen hat der Hersteller die Sanktion, sofern eine
 
 solche geschuldet ist, der für das Inkasso zuständigen Stelle nach Artikel 29 Absatz 3 zu entrichten.
+Art. 3131
 
-13
+Abrechnung für Grossimporteure
 
-10
+1 Das BFE übermittelt jedem Grossimporteur quartalsweise die Liste der bis zum
+
+31. März, 30. Juni, 30. September und 31. Dezember des laufenden Referenzjahrs
+
+30
+31
 
 Siehe Fussnote zu Art. 27 Abs. 1.
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+15
+
+641.711
+
+Steuern
+
+erstmals in Verkehr gesetzten Personenwagen sowie die Zielvorgabe und die massgebenden CO2-Emissionen.
+2 Auf der Grundlage der Anzahl der im Referenzjahr erstmals in Verkehr gesetzten
+
+Personenwagen, der Zielvorgabe und der massgebenden CO2-Emissionen prüft das
+BFE nach Ablauf des Referenzjahres für jeden Grossimporteur, ob dieser eine
+Sanktion schuldet.
+3 Schuldet der Grossimporteur eine Sanktion, so berechnet das BFE deren Betrag
+
+und erstellt unter Berücksichtigung der allfällig eingeforderten und geleisteten
+Anzahlungen nach Artikel 33 die Schlussrechnung.
+Art. 32
+
+Zahlungsfrist für Grossimporteure
+
+1 Der Grossimporteur hat die Sanktion innert 30 Tagen nach Erhalt der Schlussrech-
+
+nung zu entrichten.32
+2 Eine allfällige Rückerstattung erfolgt innerhalb der gleichen Frist.
+
+Art. 3333
+
+Quartalsweise Anzahlungen
+
+1 Das BFE kann von Grossimporteuren quartalsweise Anzahlungen in Anrechnung
+
+an die allfällige Sanktion im Referenzjahr verlangen.
+2 Quartalsweise Anzahlungen können insbesondere verlangt werden von:
+
+a.
+
+Importeuren, die im Referenzjahr provisorisch als Grossimporteur behandelt
+werden (Art. 21);
+
+b.
+
+Grossimporteuren mit Sitz im Ausland;
+
+c.
+
+Grossimporteuren mit laufenden Betreibungen oder bestehenden Verlustscheinen;
+
+d.
+
+Grossimporteuren, bei denen die massgebenden CO2-Emissionen die Zielvorgabe im Referenzjahr um mehr als 5 g CO2 / km überschreiten.
+
+3 Die Rechnung für die Anzahlungen erstellt das BFE jeweils auf der Grundlage der
+
+Daten gemäss Artikel 31 Absatz 1 über die im laufenden Referenzjahr erstmals in
+Verkehr gesetzten Personenwagen. Bereits geleistete Anzahlungen werden bei der
+Rechnungsstellung berücksichtigt. Guthaben werden nach Ende des Referenzjahres
+zurückerstattet.
+4 Ergibt die Schlussrechnung einen Überschuss zugunsten des Grossimporteurs, so
+
+erstattet das BFE diesem das Guthaben mit einem Rückerstattungszins zurück.
+
+32
+33
+
+16
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
 
 641.711
 
 CO2-Verordnung
 
-Art. 31
+Art. 3434
 
-Abrechnung für Grossimporteure
+Verzugszins und Rückerstattungszins
 
-1 Auf der Grundlage der erstmals in Verkehr gesetzten Personenwagen, der Zielvor-
+1 Bezahlt ein Importeur oder Hersteller die Rechnung oder Schlussrechnung nicht
 
-gabe und der massgebenden CO2-Emissionen prüft das BFE nach Ablauf des Referenzjahres für jeden Grossimporteur, ob dieser eine Sanktion schuldet.
-2 Schuldet der Grossimporteur eine Sanktion, so berechnet das BFE deren Betrag
+fristgerecht, so schuldet er einen Verzugszins.
+2 Die Zinssätze für den Verzugs- und den Rückerstattungszins entsprechen denje-
 
-und erstellt die Schlussrechnung.
-Art. 32
-
-Zahlungsfrist für Grossimporteure
-
-1 Der Grossimporteur hat die Sanktion unter Berücksichtigung der geleisteten An-
-
-zahlungen nach Artikel 33 innert 30 Tagen nach Erhalt der Schlussrechnung zu
-entrichten.
-2 Eine allfällige Rückerstattung erfolgt innerhalb der gleichen Frist.
-
-Art. 33
-
-Anzahlungen
-
-1 Wer im Referenzjahr als Grossimporteur gilt, hat dem BFE bis zum 30. April,
-
-31. Juli und 31. Oktober die allfällige Sanktion für die im Quartal vor dem Zahlungstermin erstmals in Verkehr gesetzten Personenwagen als Anzahlung zu überweisen.
-2 Das BFE erstellt eine Rechnung für die Anzahlung auf der Grundlage der Daten
-
-des ASTRA.
-3 Ergibt die Schlussrechnung einen Überschuss zugunsten des Importeurs, so erstat-
-
-tet das BFE diesem das Guthaben mit einem Vergütungszins in der Höhe des Verzugszinses zurück.
-Art. 34
-
-Verzugszins
-
-Bezahlt ein Importeur oder Hersteller die Rechnung oder Schlussrechnung nicht
-fristgerecht, so schuldet er einen Verzugszins von 5 Prozent pro Jahr.
+nigen bei der direkten Bundessteuer nach dem Anhang der Verordnung vom
+10. Dezember 199235 über die Fälligkeit und Verzinsung der direkten Bundessteuer.
 Art. 35
 
 Verfügung
@@ -774,13 +1132,7 @@ vollständigen Begleichung seiner Schulden wie ein Kleinimporteur behandelt wird
 
 kann es vom Importeur deren Sicherstellung in Form einer Barhinterlage oder einer
 Bankgarantie verlangen.
-
-11
-
-641.711
 Art. 37
-
-Steuern
 
 Berichterstattung
 
@@ -800,8 +1152,23 @@ Art. 38
 Verwendung
 
 Der Ertrag aus der Sanktion nach Artikel 13 des CO2-Gesetzes wird für die Finanzierung der Aufgaben nach Artikel 1 Absatz 2 des Infrastrukturfondsgesetzes vom
-6. Oktober 200614 eingesetzt.
+6. Oktober 200636 eingesetzt.
+
+34
+35
+36
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+SR 642.124
+SR 725.13
+
+17
+
+641.711
 Art. 39
+
+Steuern
 
 Verfahren
 
@@ -818,9 +1185,9 @@ Art. 40
 
 Zur Teilnahme verpflichtete Unternehmen
 
-1 Ein Unternehmen ist zur Teilnahme am Emissionshandelssystem (EHS) verpflich-
+1 Ein Unternehmen ist zur Teilnahme am EHS verpflichtet, wenn es eine Tätigkeit
 
-tet, wenn es eine Tätigkeit nach Anhang 6 ausübt.
+nach Anhang 6 ausübt.37
 2 Ein Unternehmen, das eine Tätigkeit nach Anhang 6 neu aufnimmt, meldet dies
 
 dem BAFU spätestens drei Monate nach Aufnahme der Tätigkeit.
@@ -832,17 +1199,6 @@ Ausnahme von der Pflicht zur Teilnahme
 
 kung ab Beginn des Folgejahres von der Pflicht zur Teilnahme am EHS ausgenommen wird, wenn die Treibhausgasemissionen des Unternehmens in den vergangenen
 drei Jahren weniger als 25 000 Tonnen CO2eq pro Jahr betrugen.
-
-14
-
-12
-
-SR 725.13
-
-641.711
-
-CO2-Verordnung
-
 2 Das
 
 Unternehmen muss weiterhin ein Monitoringkonzept (Art. 51) und einen
@@ -869,15 +1225,32 @@ die Gesamtfeuerungswärmeleistung dabei mindestens 10 MW beträgt.
 2 Ein Unternehmen, das neu die Teilnahmevoraussetzungen nach Absatz 1 erfüllt,
 
 muss das Gesuch spätestens sechs Monate nach diesem Zeitpunkt einreichen.
+2bis Ein Unternehmen, das sein Gesuch trotz Vorliegen der Voraussetzungen nach
+
+den Absätzen 1 oder 2 zurückzieht, hat erneut die Möglichkeit, ein Gesuch um
+Teilnahme einzureichen, wenn sich die Gesamtfeuerungswärmeleistung seit dem
+37
+
+18
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+641.711
+
+CO2-Verordnung
+
+letzten Gesuch um mindestens 10 Prozent erhöht hat. Das Gesuch ist spätestens
+sechs Monate nach der Erhöhung einzureichen.38
 3 Das Gesuch muss Angaben enthalten über:
 
 a.
 
 die Tätigkeiten nach Anhang 7;
 
-b.
+b.39
 
-die in den ortsfesten Anlagen des Unternehmens installierten Produktionskapazitäten und Feuerungswärmeleistungen;
+die in den ortsfesten Anlagen des Unternehmens installierten Feuerungswärmeleistungen;
 
 c.
 
@@ -892,8 +1265,9 @@ Nicht berücksichtigte ortsfeste Anlagen
 
 1 Bei der Festlegung, ob ein Unternehmen die Voraussetzungen nach Artikel 40
 
-Absatz 1 oder 42 Absatz 1 erfüllt, sowie bei der Berechnung des Umfangs der Emissionsrechte oder Emissionsminderungszertifikate, die es dem Bund jährlich abgeben
-muss, werden ortsfeste Anlagen in Spitälern nicht berücksichtigt.
+Absatz 1 oder 42 Absatz 1 oder 2bis erfüllt, sowie bei der Berechnung der Menge der
+Emissionsrechte oder Emissionsminderungszertifikate, die es dem Bund jährlich
+abgeben muss, werden ortsfeste Anlagen in Spitälern nicht berücksichtigt.40
 2 Das Unternehmen kann beantragen, dass zudem folgende ortsfeste Anlagen nicht
 
 berücksichtigt werden:
@@ -904,18 +1278,37 @@ neuer Produkte und Prozesse genutzt werden;
 
 b.
 
-Anlagen, deren Hauptzweck die Entsorgung von Sonderabfällen nach Artikel 3 Absatz 2 der technischen Verordnung vom 10. Dezember 199015 über
+Anlagen, deren Hauptzweck die Entsorgung von Sonderabfällen nach Artikel 3 Absatz 2 der technischen Verordnung vom 10. Dezember 199041 über
 Abfälle (TVA) ist.
 
 3 Für Brennstoffe, die in nicht berücksichtigten ortsfesten Anlagen verwendet wer-
 
 den, wird die CO2-Abgabe nicht zurückerstattet.
+Art. 43a42
 
-15
+Austritt
 
+Ein EHS-Unternehmen, das die Voraussetzungen nach Artikel 40 Absatz 1 oder 42
+Absatz 1 dauerhaft nicht mehr erfüllt, kann bis zum 1. Juni beantragen, dass es mit
+Wirkung ab Beginn des Folgejahres nicht mehr am EHS teilnimmt.
+
+38
+39
+40
+41
+42
+
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
 SR 814.600
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
 
-13
+19
 
 641.711
 Art. 44
@@ -954,40 +1347,160 @@ Europäischen Union.
 maximal zur Verfügung stehende Menge der Emissionsrechte abzüglich der Reserve
 nach Artikel 45 Absatz 2, so kürzt das BAFU die an das einzelne EHS-Unternehmen
 zugeteilte Menge anteilsmässig.
-Art. 47
+Art. 46a43
+
+Kostenlose Zuteilung von Emissionsrechten für neue Teilnehmer
+am EHS
+
+1 Ein Unternehmen, das nach dem 1. Januar 2013 neu am EHS teilnimmt, erhält ab
+
+dem Zeitpunkt der Teilnahme am EHS eine kostenlose Zuteilung von Emissionsrechten aus der Reserve nach Artikel 45 Absatz 2.
+2 Die kostenlose Zuteilung von Emissionsrechten richtet sich nach Artikel 46.
+3 Erfolgt die Teilnahme des Unternehmen am EHS nach einem Anbau von ortsfesten
+
+Anlagen oder nach einer physischen Kapazitätserweiterung, so richtet sich die
+kostenlose Zuteilung von Emissionsrechten nach den Artikeln 46 und 46c.
+Art. 46b44
+
+Reduktion der kostenlos zuzuteilenden Emissionsrechte
+
+1 Die Menge der jährlich einem EHS-Unternehmen kostenlos zuzuteilenden Emissi-
+
+onsrechte wird ab Beginn des Folgejahres reduziert, wenn:
+43
+44
+
+20
+
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+641.711
+
+CO2-Verordnung
+
+a.
+
+eine physische Änderung einer ortsfesten Anlage zu einer Verringerung um
+mindestens 10 Prozent der installierten Kapazität einer für die kostenlose
+Zuteilung der Emissionsrechte massgeblichen Einheit (Zuteilungselement)
+führt; ausgenommen sind physische Änderungen, die ausschliesslich der
+Verminderung der Treibhausgasemissionen dienen;
+
+b.
+
+der Betrieb des Unternehmens eingestellt wird.
+
+2 Bei
+
+Teilschliessungen wird die Menge der jährlich einem EHS-Unternehmen
+kostenlos zuzuteilenden Emissionsrechte ab Beginn des Folgejahres wie folgt reduziert:
+a.
+
+um 50 Prozent, wenn die Aktivitätsrate des Zuteilungselements um mindestens 50 Prozent und weniger als 75 Prozent reduziert wird;
+
+b.
+
+um 75 Prozent, wenn die Aktivitätsrate des Zuteilungselements um mindestens 75 Prozent und weniger als 90 Prozent reduziert wird;
+
+c.
+
+um 100 Prozent, wenn die Aktivitätsrate des Zuteilungselements um mindestens 90 Prozent reduziert wird.
+
+Art. 46c45
+
+Erhöhung der kostenlos zuzuteilenden Emissionsrechte
+
+1 Die Menge der jährlich einem EHS-Unternehmen kostenlos zuzuteilenden Emissi-
+
+onsrechte wird erhöht, wenn eine physische Änderung einer ortsfesten Anlage oder
+ein Anbau einer neuen ortsfesten Anlage zu einer Erweiterung um mindestens
+10 Prozent der installierten Kapazität eines Zuteilungselements führt.
+2 Die zusätzlichen Emissionsrechte werden ab dem Zeitpunkt zugeteilt, ab dem die
+
+zusätzliche Kapazität während 90 Tagen zu durchschnittlich mindestens 40 Prozent
+ausgelastet wird (Normalbetrieb).
+3 Entsteht durch eine physische Änderung einer ortsfesten Anlage oder durch einen
+
+Anbau einer neuen ortsfesten Anlage ein neues Zuteilungselement, so werden dem
+EHS-Unternehmen in der Zeit zwischen der physischen Inbetriebnahme und der
+Aufnahme des Normalbetriebs Emissionsrechte nach Massgabe der ausgestossenen
+Treibhausgasemissionen und unter Anwendung der Anpassungsfaktoren nach Anhang 9 zugeteilt. Für die Produktion von Strom werden keine Emissionsrechte
+kostenlos zugeteilt.
+4 Wird der Betrieb von ortsfesten Anlagen nach einer Teilschliessung nach Arti-
+
+kel 46b Absatz 2 wieder hochgefahren, so wird die kostenlose Zuteilung ab dem
+Folgejahr entsprechend angepasst.
+Art. 4746
 
 Versteigerung von Emissionsrechten
 
 1 Das BAFU versteigert die Emissionsrechte, die nicht kostenlos zugeteilt werden,
 
 regelmässig an die EHS-Unternehmen.
-2 Es kann die Versteigerung bei Verdacht auf Wettbewerbsabreden oder unzulässige
+45
+46
 
-Verhaltensweisen marktbeherrschender Unternehmen abbrechen, ohne einen Zuschlag zu erteilen.
-3 An EHS-Unternehmen, die nur wenige Emissionsrechte benötigen, vergibt das
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
 
-BAFU Emissionsrechte zu einem Festpreis. Der Festpreis entspricht dem Ergebnis
-der Versteigerung der Emissionsrechte nach Absatz 1.
-4 Das BAFU kann private Organisationen mit der Versteigerung beauftragen.
+21
 
+641.711
+
+Steuern
+
+2 Es kann die Versteigerung bei Verdacht auf Wettbewerbsabreden oder auf unzu-
+
+lässige Verhaltensweisen marktbeherrschender Unternehmen abbrechen, ohne einen
+Zuschlag zu erteilen. Es hat jeden Verdacht den Wettbewerbsbehörden zu melden.
+3 Es kann den EHS-Unternehmen eine beschränkte Menge Emissionsrechte zu dem
+
+Preis vergeben, der dem Ergebnis der gleichzeitig durchgeführten Versteigerung
+entspricht.
+4 Es kann private Organisationen mit der Versteigerung beauftragen.
+
+Art. 47a47
+
+Teilnahme an der Versteigerung und Verbindlichkeit der
+Versteigerungsgebote
+
+1 EHS-Unternehmen,
+
+die an der Versteigerung teilnehmen, müssen dem BAFU
+vorgängig die folgenden Angaben einreichen:
+a.
+
+Vornamen, Namen, Post- und E-Mail-Adresse, Mobiltelefonnummer und
+Identitätsnachweis von mindestens einer oder einem, höchstens aber zwei
+Auktionsbevollmächtigten;
+
+b.
+
+Vornamen, Namen, Post- und E-Mail-Adresse, Mobiltelefonnummer und
+Identitätsnachweis von mindestens einer Gebotsvalidiererin oder einem Gebotsvalidierer, höchstens aber zwei Gebotsvalidiererinnen und -validierern.
+
+2 Die Angaben werden im Emissionshandelsregister erfasst.
+3 Versteigerungsgebote
+
+werden nach Zustimmung einer Gebotsvalidiererin oder
+eines Gebotsvalidierers verbindlich.
 Art. 48
 
 Emissionsminderungszertifikate
 
-1 Der
+1 Die
 
-maximale Umfang der Emissionsminderungszertifikate, die ein EHSUnternehmen abgeben kann, berechnet sich wie folgt:
+maximale Menge der Emissionsminderungszertifikate, die ein EHS-Unternehmen abgeben kann, berechnet sich wie folgt:48
 a.
 
-14
-
 für ortsfeste Anlagen, die bereits in den Jahren 2008–2012 im EHS berücksichtigt wurden: 11 Prozent des Fünffachen der im Durchschnitt in diesem
-
-641.711
-
-CO2-Verordnung
-
 Zeitraum jährlich zugeteilten Emissionsrechte; abgezogen werden die in diesem Zeitraum angerechneten Emissionsminderungszertifikate;
+
 b.
 
 für die übrigen ortsfesten Anlagen und Treibhausgasemissionen: 4,5 Prozent
@@ -995,18 +1508,37 @@ der Treibhausgasemissionen der Jahre 2013–2020.
 
 2 Für ortsfeste Anlagen, die in den Jahren 2013–2020 nur zeitweise im EHS berück-
 
-sichtigt werden, wird der maximale Umfang der Emissionsminderungszertifikate
-entsprechend dieser Zeitdauer reduziert.
-Art. 49
+sichtigt werden, wird die maximale Menge der Emissionsminderungszertifikate
+entsprechend dieser Zeitdauer reduziert.49
 
-Änderungen im EHS-Unternehmen
+47
+48
+49
 
-1 Die Menge der jährlich kostenlos zuzuteilenden Emissionsrechte und der Emissi-
+22
 
-onsminderungszertifikate, die das EHS-Unternehmen abgeben kann, wird mit Wirkung ab Beginn des Folgejahres neu berechnet, wenn:
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+641.711
+
+CO2-Verordnung
+
+Art. 4950
+
+Neuberechnung der Menge der Emissionsminderungszertifikate
+
+1 Die maximale Menge der Emissionsminderungszertifikate wird mit Wirkung ab
+
+Beginn des Folgejahres neu berechnet, wenn:
 a.
 
-eine physische Änderung mindestens einer ortsfesten Anlage zu einer wesentlichen Erweiterung oder Verringerung der installierten Produktionskapazität oder Feuerungswärmeleistung führt;
+eine physische Änderung mindestens einer ortsfesten Anlage zu einer wesentlichen Erweiterung oder Verringerung der installierten Kapazität eines
+Zuteilungselements führt;
 
 b.
 
@@ -1017,11 +1549,10 @@ c.
 der Betrieb wesentlicher Teile von ortsfesten Anlagen um mindestens die
 Hälfte verringert wird.
 
-2 Ein EHS-Unternehmen kann bis zum 1. Juni beantragen, dass es mit Wirkung ab
+2 Die maximale Menge der Emissionsminderungszertifikate für ortsfeste Anlagen
 
-Beginn des Folgejahres nicht mehr am EHS teilnimmt, wenn es aufgrund einer
-dauerhaften Änderung nach Absatz 1 die Voraussetzungen für die Teilnahme nicht
-mehr erfüllt.
+gemäss Artikel 48 Absatz 1 Buchstabe a wird dabei auf maximal 8 Prozent des
+Fünffachen der im Durchschnitt in den Jahren 2008–2012 jährlich zugeteilten Emissionsrechte abzüglich der in diesem Zeitraum angerechneten Emissionsminderungszertifikate reduziert.
 
 3. Abschnitt: Datenerhebung und Monitoring
 Art. 50
@@ -1044,19 +1575,26 @@ Monitoringkonzept
 tens drei Monate nach Ablauf der Meldefrist nach Artikel 40 Absatz 2 ein Monitoringkonzept zur Genehmigung ein.
 2 Das am EHS auf Gesuch teilnehmende Unternehmen reicht dem BAFU spätestens
 drei Monate nach Ablauf der Frist zur Einreichung des Teilnahmegesuchs nach
-Artikel 42 Absatz 2 ein Monitoringkonzept zur Genehmigung ein.
-
-15
-
-641.711
-
-Steuern
-
+Artikel 42 Absatz 2 oder 2bis ein Monitoringkonzept zur Genehmigung ein.51
 3 Das Monitoringkonzept muss festlegen, wie gewährleistet wird, dass:
 
 a.
 
+50
+51
+
 für die Messung oder Berechnung der Treibhausgasemissionen standardisierte oder andere etablierte Verfahren verwendet werden;
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+23
+
+641.711
+
+Steuern
 
 b.
 
@@ -1068,41 +1606,43 @@ c.
 
 die Messung, die Berechnung und die Dokumentation der Treibhausgasemissionen nachvollziehbar und transparent sind.
 
-4 Das EHS-Unternehmen passt das Monitoringkonzept an, wenn es den Anforderun-
+4 Das EHS-Unternehmen passt das Monitoringkonzept an, wenn dieses den Anfor-
 
-gen von Absatz 3 nicht mehr genügt oder wenn eine Anpassung aufgrund einer
-Änderung nach Artikel 49 notwendig wird. Es reicht das angepasste Monitoringkonzept dem BAFU zur Genehmigung ein.
-Art. 52
+derungen von Absatz 3 nicht mehr genügt oder wenn eine Anpassung aufgrund einer
+Änderung nach den Artikeln 46b und 46c notwendig wird. Es reicht das angepasste
+Monitoringkonzept dem BAFU zur Genehmigung ein.52
+Art. 5253
 
 Monitoringbericht
 
-1 Das EHS-Unternehmen reicht dem BAFU jährlich bis zum 31. März des Folgejah-
+1 Das EHS-Unternehmen reicht dem BAFU jährlich bis zum 31. März des Folge-
 
-res einen Monitoringbericht ein. Dieser enthält:
+jahres einen Monitoringbericht ein. Dieser muss enthalten:
 a.
 
 Angaben über die Entwicklung der Treibhausgasemissionen;
 
 b.
 
-Angaben über die Entwicklung der installierten Produktionskapazitäten und
-Feuerungswärmeleistungen;
+Angaben über die Entwicklung der Produktionsmengen;
 
 c.
 
-eine Warenbuchhaltung der Brennstoffe.
+eine Warenbuchhaltung der Brennstoffe;
+
+d.
+
+Angaben über allfällige Änderungen der installierten Kapazitäten.
 
 2 Die Daten sind in einer Übersichtstabelle den Daten der Vorjahre gegenüberzustel-
 
-len.
+len. Das BAFU legt in einer Richtlinie die Form des Monitoringberichts fest.
 3 Das BAFU kann weitere Angaben verlangen, soweit es diese für das Monitoring
 
 benötigt.
-4 Es
+4 Es kann jederzeit verlangen, dass eine von ihm zugelassene Stelle den Monitoring-
 
-kann verlangen, dass eine unabhängige Drittperson den Monitoringbericht
-verifiziert.
-
+bericht verifiziert.
 5 Reicht das EHS-Unternehmen den Monitoringbericht nicht vollständig oder nicht
 
 fristgemäss ein, so schätzt das BAFU die Treibhausgasemissionen des Unternehmens.
@@ -1111,6 +1651,12 @@ Art. 53
 Meldepflicht bei Änderungen im EHS-Unternehmen
 
 Das EHS-Unternehmen informiert das BAFU unverzüglich über:
+
+52
+53
+
+24
+
 a.
 
 Änderungen, die sich auf die kostenlose Zuteilung der Emissionsrechte auswirken könnten;
@@ -1118,6 +1664,15 @@ a.
 b.
 
 Änderungen der Kontaktangaben.
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+641.711
+
+CO2-Verordnung
 
 Art. 54
 
@@ -1127,12 +1682,6 @@ Aufgaben der Kantone
 
 Artikeln 40 Absatz 2 und 53 nachkommen und ob die gemeldeten Informationen
 vollständig und nachvollziehbar sind.
-16
-
-641.711
-
-CO2-Verordnung
-
 2 Das BAFU stellt den Kantonen die dafür benötigten Angaben zur Verfügung.
 3 Stellt ein Kanton fest, dass die Anforderungen dieser Verordnung nicht erfüllt sind,
 
@@ -1154,6 +1703,63 @@ zulässig Emissionsminderungszertifikate ab. Massgebend sind die relevanten Trei
 
 EHS-Unternehmen erfüllt diese Pflicht jeweils bis zum 30. April für die
 Treibhausgasemissionen des Vorjahres.
+Art. 55a54
+
+Härtefall
+
+1 Das BAFU kann auf Gesuch hin die maximale Menge der Emissionsminderungs-
+
+zertifikate, die ein EHS-Unternehmen nach Artikel 48 abgeben kann, erhöhen, wenn
+dieses nachweist, dass:
+a.
+
+es seine Pflicht zur Abgabe nach Artikel 55 ohne die Erhöhung nicht erfüllen kann;
+
+b.
+
+es an der Versteigerung von Emissionsrechten nach Artikel 47 teilgenommen hat und dabei für die benötigte Menge von Emissionsrechten Gebote zu
+Marktpreisen gemacht hat;
+
+c.
+
+die Beschaffung der fehlenden Emissionsrechte ausserhalb von Versteigerungen die Wettbewerbsfähigkeit des EHS-Unternehmens erheblich beeinträchtigen würde; und
+
+d.
+
+es bereit ist, im Umfang der zusätzlich beantragten Emissionsminderungszertifikate europäische Emissionsrechte zu erwerben.
+
+2 Für die Beurteilung der erheblichen Beeinträchtigung der Wettbewerbsfähigkeit
+
+berücksichtigt das BAFU insbesondere auch die Einnahmen, die das Unternehmen
+aus dem Verkauf von Emissionsrechten erzielt hat.
+
+54
+
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+25
+
+641.711
+
+Steuern
+
+3 Das Gesuch ist dem BAFU spätestens bis zum 31. März des Jahres einzureichen,
+
+das auf das Jahr folgt, für das der Härtefall erstmals geltend gemacht wird. Das
+BAFU entscheidet jährlich über die Menge der zusätzlich anrechenbaren Emissionsminderungszertifikate.
+4 Die nach Absatz 1 Buchstabe d erworbenen europäischen Emissionsrechte sind
+
+jährlich auf ein Konto der Schweizerischen Eidgenossenschaft im Emissionshandelsregister der Europäischen Union zu transferieren.
+5 Das BAFU transferiert die nach Absatz 4 vom EHS-Unternehmen transferierten
+
+europäischen Emissionsrechte an das Unternehmen zurück, wenn bis zum
+31. Dezember 2018 kein Abkommen über die Verknüpfung des schweizerischen mit
+dem europäischen Emissionshandelssystem in Kraft tritt.
+6 Es transferiert die nach Absatz 3 zusätzlich abgegebenen Emissionsminderungs-
+
+zertifikate an das Unternehmen zurück, wenn bis zum 31. Dezember 2018 ein Abkommen über die Verknüpfung des schweizerischen mit dem europäischen Emissionshandelssystem in Kraft tritt. Die europäischen Emissionsrechte werden an die
+Erfüllung der Pflicht angerechnet.
 Art. 56
 
 Nichteinhaltung der Pflicht
@@ -1169,31 +1775,50 @@ Zahlung ist ein Verzugszins von 5 Prozent pro Jahr geschuldet.
 rungszertifikate nicht bis zum 31. Januar des Folgejahres ab, so werden sie mit den
 in diesem Jahr kostenlos zuzuteilenden Emissionsrechten verrechnet.
 
-5. Abschnitt: Nationales Emissionshandelsregister
-Art. 57
+5. Abschnitt: Emissionshandelsregister55
+Art. 5756
 
 Grundsatz
 
-1 EHS-Unternehmen müssen ein Betreiberkonto im nationalen Emissionshandelsre-
+1 EHS-Unternehmen müssen ein Betreiberkonto im Emissionshandelsregister haben.
+2 Unternehmen
 
-gister (Emissionshandelsregister) haben.
-2 Unternehmen und Personen, die mit Emissionsrechten und Emissionsminderungs-
+mit Verminderungsverpflichtung nach dem 5. Kapitel, Betreiber
+fossil-thermischer Kraftwerke nach dem 6. Kapitel sowie Importeure und Hersteller
+fossiler Treibstoffe nach dem 7. Kapitel, die Emissionsrechte, Emissionsminderungszertifikate oder Bescheinigungen im Emissionshandelsregister halten oder mit
+diesen handeln wollen, müssen ein Betreiberkonto oder ein Personenkonto haben.
 
-zertifikaten handeln wollen, müssen ein Personenkonto haben.
-Art. 58
+55
+56
 
-Kontoeröffnung
+26
 
-1 Unternehmen und Personen nach Artikel 57 müssen beim BAFU die Eröffnung
-
-eines Kontos beantragen.
-2 Das Gesuch muss enthalten:
-
-17
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
 
 641.711
 
-Steuern
+CO2-Verordnung
+
+3 Alle übrigen Unternehmen und Personen, die Emissionsrechte, Emissionsminde-
+
+rungszertifikate oder Bescheinigungen im Emissionshandelsregister halten oder mit
+diesen handeln wollen, müssen ein Personenkonto haben.
+4 Wer für ein Projekt oder ein Programm nach Artikel 5, für Emissiosnverminderun-
+
+gen nach Artikel 12 oder für Emissionsverminderungen aus einer Zielvereinbarung
+mit Emissionsziel nach Artikel 12a Bescheinigungen erhält, kann diese auch direkt
+auf das Betreiber- oder Personenkonto einer Drittperson ausstellen lassen.
+Art. 5857
+
+Kontoeröffnung
+
+1 Unternehmen und Personen nach Artikel 57 Absätze 1–3 müssen beim BAFU die
+
+Eröffnung eines Kontos beantragen.
+2 Das Gesuch muss enthalten:
 
 a.
 
@@ -1207,16 +1832,19 @@ für Personen: einen Identitätsnachweis;
 
 c.
 
-Vornamen, Namen, postalische und elektronische Adresse der Gesuchstellerin oder des Gesuchstellers;
+Vornamen, Namen, Post- und E-Mail-Adresse und Identitätsnachweis der
+Gesuchstellerin oder des Gesuchstellers;
 
 d.
 
-Vornamen, Namen, postalische Adressen, elektronische Adressen, Mobiltelefonnummern und Identitätsnachweise von zwei Kontobevollmächtigten;
+Vornamen, Namen, Post- und E-Mail-Adresse, Mobiltelefonnummer und
+Identitätsnachweis von mindestens einer oder einem, höchstens vier Kontobevollmächtigten;
 
 e.
 
-Vornamen, Namen, postalische Adresse, elektronische Adresse, Mobiltelefonnummer und Identitätsnachweis einer Transaktionsvalidiererin oder eines
-Transaktionsvalidierers;
+Vornamen, Namen, Post- und E-Mail-Adresse, Mobiltelefonnummer und
+Identitätsnachweis von mindestens einer Transaktionsvalidiererin oder einem Transaktionsvalidierer, höchstens aber vier Transaktionsvalidiererinnen
+und -validierern;
 
 f.
 
@@ -1231,17 +1859,29 @@ Unternehmens berechtigten Person durch einen anderen Nachweis.
 bigt werden.
 5 Es kann zusätzliche Angaben verlangen, sofern es diese für die Kontoeröffnung
 
-benötigt.
-6 Es eröffnet das beantragte Konto, sobald die Gebühren dafür entrichtet wurden.
+benötigt. Dazu gehören insbesondere Strafregisterauszüge.
+6 Es eröffnet das beantragte Konto, nachdem es die Angaben und Unterlagen geprüft
 
+hat und sobald die Gesuchstellerin oder der Gesuchsteller die Gebühren entrichtet
+hat.
+
+57
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+27
+
+641.711
 Art. 59
+
+Steuern
 
 Zustellungsdomizil
 
-1 Wer
+1 Wer ein Personenkonto nach Artikel 57 hat, muss für die folgenden Personen ein
 
-ein Personenkonto nach Artikel 57 Absatz 2 hat, muss für die folgenden
-Personen ein Zustellungsdomizil in der Schweiz bezeichnen:
+Zustellungsdomizil in der Schweiz bezeichnen:58
 a.
 
 bei Unternehmen die zur Vertretung des Unternehmens berechtigte Person,
@@ -1251,66 +1891,148 @@ b.
 
 die Kontobevollmächtigten; und
 
-c.
+c.59
 
-die Transaktionsvalidiererin oder der Transaktionsvalidierer.
+die Transaktionsvalidiererinnen und -validierer.
 
 2 Absatz 1 gilt nicht, wenn das Konto vor dem 1. Januar 2012 eröffnet wurde.
 
-Art. 60
+Art. 59a60
+
+Ablehnung einer Kontoeröffnung
+
+1 Das BAFU lehnt die Kontoeröffnung oder den Eintrag von Kontobevollmächtig-
+
+ten, Auktionsbevollmächtigten, Transaktionsvalidiererinnen und -validierern sowie
+Gebotsvalidiererinnen und -validierern ab, wenn:
+a.
+
+die übermittelten Angaben oder Unterlagen unrichtig oder nicht nachvollziehbar sind;
+
+b.
+
+das Unternehmen, die Geschäftsführerin oder der Geschäftsführer oder eine
+der im Einleitungssatz genannten Personen in den letzten zehn Jahren wegen
+Geldwäscherei oder strafbarer Handlungen gegen das Vermögen oder wegen
+anderer strafbarer Handlungen im Zusammenhang mit dem Emissionshandel
+oder mit der Börsengesetzgebung verurteilt wurde.
+
+2 Es sistiert die Kontoeröffnung oder den Eintrag, wenn gegen das Unternehmen
+
+oder eine Person nach Absatz 1 Buchstabe b wegen einer in Absatz 1 Buchstabe b
+genannten strafbaren Handlung eine Untersuchung hängig ist.
+3 Wird bei einem Unternehmen, das zur Teilnahme am EHS verpflichtet ist, die
+
+Eröffnung eines Kontos abgelehnt, so eröffnet das BAFU ein Sperrkonto, auf das die
+nach Artikel 46 zugeteilten Emissionsrechte gutgeschrieben werden. Die Sperrung
+des Kontos dauert bis zum Wegfall der Gründe, die zur Ablehnung der Kontoeröffnung geführt haben.
+Art. 6061
 
 Eintragung ins Emissionshandelsregister
 
-1 Sämtliche Emissionsrechte und Emissionsminderungszertifikate müssen im Emis-
+1 Sämtliche Emissionsrechte, Emissionsminderungszertifikate, Bescheinigungen und
 
-sionshandelsregister eingetragen sein.
-2 Veränderungen im Bestand der Emissionsrechte und Emissionsminderungszertifi-
+Versteigerungsgebote müssen im Emissionshandelsregister eingetragen sein.
 
-kate sind nur gültig, wenn sie im Emissionshandelsregister eingetragen sind.
-Art. 61
+58
+59
+60
+61
 
-Übertragung
+28
 
-1 Die Emissionsrechte und Emissionsminderungszertifikate sind frei handelbar.
-
-18
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
 
 641.711
 
 CO2-Verordnung
 
-2 Die Kontobevollmächtigten und die Transaktionsvalidiererin oder der Transak-
+2 Veränderungen im Bestand der Emissionsrechte, Emissionsminderungszertifikate
 
-tionsvalidierer haben Anspruch auf einen gesicherten Zugang zum Emissionshandelsregister.
-3 Die Kontobevollmächtigten müssen bei jeder Anordnung zur Übertragung von
+und Bescheinigungen sind nur gültig, wenn sie im Emissionshandelsregister eingetragen sind.
+3 Emissionsminderungszertifikate
 
-Emissionsrechten oder Emissionsminderungszertifikaten angeben:
+für die folgenden Emissionsverminderungen
+können nicht in das Emissionshandelsregister eingetragen werden:
+a.
+
+langfristig zertifizierte Emissionsreduktionen (lCER);
+
+b.
+
+temporär zertifizierte Emissionsreduktionen (tCER);
+
+c.
+
+zertifizierte Emissionsreduktionen aus Projekten zur CO2-Abscheidung und
+geologischen CO2-Sequestrierung (CCS).
+
+4 Das BAFU führt über die Ausstellung von Bescheinigungen und Emissionsrechten
+
+der zweiten Verpflichtungsperiode 2013–2020 ein Protokoll in der Form einer
+elektronischen Datenbank.
+Art. 6162
+
+Transaktionen
+
+1 Emissionsrechte, Emissionsminderungszertifikate und Bescheinigungen sind frei
+
+handelbar.
+2 Die
+
+Kontobevollmächtigten und Auktionsbevollmächtigten sowie die Transaktionsvalidiererinnen und -validierer und Gebotsvalidiererinnen und -validierer haben
+Anspruch auf einen gesicherten Zugang zum Emissionshandelsregister.
+
+3 Die
+
+Kontobevollmächtigten müssen bei jeder Anordnung zur Transaktion von
+Emissionsrechten, Emissionsminderungszertifikaten oder Bescheinigungen angeben:
 a.
 
 das Quell- und das Zielkonto; und
 
 b.
 
-Art und Menge der zu übertragenden Emissionsrechte oder Emissionsminderungszertifikate.
+Art und Menge der zu transferierenden Emissionsrechte, Emissionsminderungszertifikate oder Bescheinigungen.
 
-4 Die
+4 Die Emissionsrechte, Emissionsminderungszertifikate oder Bescheinigungen wer-
 
-Emissionsrechte oder Emissionsminderungszertifikate werden übertragen,
-wenn die Transaktionsvalidiererin oder der Transaktionsvalidierer der Übertragung
-zustimmt.
+den transferiert, wenn eine Transaktionsvalidierin oder ein Transaktionsvalidierer
+der Transaktion zustimmt.
+5 Die Transaktion erfolgt nach einem standardisierten Verfahren.
 
-5 Die Übertragung erfolgt nach einem standardisierten Verfahren.
-
-Art. 62
+Art. 6263
 
 Registerführung
 
 1 Das BAFU führt das Emissionshandelsregister elektronisch und protokolliert alle
 
-Übertragungen.
-2 Es stellt sicher, dass anhand der bei der Übertragung erstellten Protokolle alle für
+Transaktionen und Versteigerungsgebote.
+2 Es stellt sicher, dass anhand der Protokolle die Transaktionen und Versteigungs-
 
-die Übertragung wesentlichen Elemente jederzeit nachvollzogen werden können.
+gebote jederzeit nachvollzogen werden können.
+
+62
+63
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+29
+
+641.711
+
+Steuern
+
 3 Es kann zusätzlich zu den bei der Kontoeröffnung eingereichten Angaben jederzeit
 
 weitere Angaben verlangen, wenn dies für den sicheren Betrieb des Emissionshandelsregisters notwendig ist.
@@ -1319,10 +2041,7 @@ Art. 63
 Haftungsausschluss
 
 Der Bund haftet nicht für Schäden wegen:
-a.
-
-mangelhafter Übertragung der Emissionsrechte oder Emissionsminderungszertifikate;
-
+a.64 mangelhafter Transaktion der Emissionsrechte, Emissionsminderungszertifikate, Bescheinigungen und Versteigerungsgebote;
 b.
 
 eingeschränkten Zugangs zum Emissionshandelsregister;
@@ -1331,28 +2050,34 @@ c.
 
 Missbrauchs des Emissionshandelsregisters durch Dritte.
 
-Art. 64
+Art. 6465
 
 Kontosperrung und -schliessung
 
-1 Bei Verstössen gegen die Vorschriften über das Emissionshandelsregister sperrt
+1 Wird gegen die Vorschriften über das Emissionshandelsregister verstossen oder ist
 
-das BAFU die betroffenen Nutzerzugänge oder Konten so lange, bis die Vorschriften wieder eingehalten sind.
-2 Es kann Konten, auf denen keine Emissionsrechte und Emissionsminderungszerti-
+wegen einer in Artikel 59a Absatz 1 Buchstabe b genannten strafbaren Handlung
+eine Untersuchung hängig, so sperrt das BAFU die betroffenen Nutzerzugänge oder
+Konten. Die Sperrung dauert so lange, bis die Vorschriften wieder eingehalten sind
+beziehungsweise die Untersuchung eingestellt ist.
+2 Das BAFU kann Konten, auf denen keine Emissionsrechte, Emissionsminderungs-
 
-fikate verbucht sind und die während mindestens einem Jahr nicht benutzt wurden,
-schliessen.
-Art. 65
+zertifikate und Bescheinigungen verbucht sind und die während mindestens einem
+Jahr nicht benutzt wurden, schliessen.
+Art. 6566
 
 Datenschutz
 
-1 Das Emissionshandelsregister umfasst die folgenden Daten:
+1 Das BAFU kann die im Emissionshandelsregister enthaltenen Daten unter Wah-
 
-19
+rung des Fabrikations- und Geschäftsgeheimnisses elektronisch veröffentlichen.
+2 Das Emissionshandelsregister umfasst die folgenden Daten:
 
-641.711
+64
+65
+66
 
-Steuern
+30
 
 a.
 
@@ -1360,49 +2085,103 @@ Kontonummer;
 
 b.
 
-Vornamen, Namen und Kontaktangaben der Kontoinhaberin oder des Kontoinhabers sowie der Personen nach Artikel 59 Absatz 1;
+zu den folgenden Personen die Kontaktangaben und die Daten gemäss Identitätsnachweis:
+1. Personen nach Artikel 57 Absätze 1–3;
+2. Gebotsvalidiererinnen und -validierern;
+3. Auktionsbevollmächtigen;
 
 c.
 
-Emissionsrechte und Emissionsminderungszertifikate pro Konto;
+Emissionsrechte, Emissionsminderungszertifikate und Bescheinigungen pro
+Konto;
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+641.711
+
+CO2-Verordnung
 
 d.
 
-bei EHS-Unternehmen: Emissionsdaten.
+bei EHS-Unternehmen: Versteigerungsgebote, Anlagen- und Emissionsdaten, Menge der kostenlos zugeteilten Emissionsrechte, Menge der zur Erfüllung der Pflicht abgegebenen Emissionsrechte und Emissionsminderungszertifikate;
 
-2 Das BAFU kann die Daten nach Absatz 1 unter Wahrung des Fabrikations- und
+e.
 
-Geschäftsgeheimnisses elektronisch veröffentlichen.
+bei Projekten und Programmen für Emissionsverminderung im Inland: Menge der ausgestellten Bescheinigungen pro Monitoringperiode sowie Kontonummer des Betreiber- oder Personenkontos, auf das die Bescheinigungen
+für das Projekt oder das Programm ausgestellt werden;
+
+f.
+
+bei kompensationspflichtigen Personen: Höhe der Kompensationspflicht,
+Menge der zur Erfüllung der Pflicht abgegebenen Bescheinigungen und
+Emissionsminderungszertifikate;
+
+g.
+
+bei Unternehmen mit Verminderungsverpflichtung: Menge der zur Erfüllung
+der Verminderungsverpflichtung abgegebenen Emissionsminderungszertifikate.
 
 5. Kapitel:
 Verpflichtung zur Verminderung der Treibhausgasemissionen
-Art. 66
+Art. 6667
 
 Voraussetzungen
 
-1 Ein
+1 Ein Unternehmen kann sich nach Artikel 31 Absatz 1 Buchstabe b des CO2-Ge-
 
-Unternehmen kann sich nach Artikel 31 Absatz 1 Buchstabe b des CO2Gesetzes verpflichten, seine Treibhausgasemissionen zu vermindern (Unternehmen
-mit Verminderungsverpflichtung), wenn es:
+setzes verpflichten, seine Treibhausgasemissionen zu vermindern (Unternehmen mit
+Verminderungsverpflichtung), wenn es:
 a.
 
-eine Tätigkeit nach Anhang 7 ausübt; und
+eine Tätigkeit nach Anhang 7 ausübt;
 
 b.
 
-Treibhausgase im Umfang von insgesamt mehr als 100 Tonnen CO2eq pro
-Jahr ausstösst.
+mit der Tätigkeit nach Anhang 7 mindestens 60 Prozent seiner Treibhausgasemissionen verursacht; und
+
+c.
+
+in einem der vergangenen zwei Jahre Treibhausgase im Umfang von insgesamt mehr als 100 Tonnen CO2eq ausgestossen hat.
 
 2 Der Umfang der Verminderung der Treibhausgasemissionen wird mittels eines
 
 Emissions- oder Massnahmenziels festgelegt.
-3 Mehrere Unternehmen, die sich gemeinsam verpflichten, die Treibhausgasemissio-
+3 Mehrere
 
-nen zu vermindern, gelten als ein Unternehmen. Sie haben eine Vertreterin oder
-einen Vertreter zu bezeichnen.
+Unternehmen können sich gemeinsam verpflichten, die Treibhausgasemissionen zu vermindern, wenn:
+a.
+
+jedes von ihnen eine Tätigkeit nach Anhang 7 ausübt;
+
+b.
+
+jedes von ihnen mit der Tätigkeit nach Anhang 7 mindestens 60 Prozent seiner Treibhausgasemissionen verursacht; und
+
+c.
+
+sie gemeinsam in einem der vergangenen zwei Jahre Treibhausgase im Umfang von insgesamt mehr als 100 Tonnen CO2eq ausgestossen haben.
+
+4 Die Unternehmen gelten als ein Unternehmen. Sie müssen eine Vertreterin oder
+
+einen Vertreter bezeichnen.
+67
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+31
+
+641.711
 Art. 67
 
-Emissionsziel
+Steuern
+
+Voraussetzungen
 
 1 Das Emissionsziel umfasst die Gesamtmenge der Treibhausgase, die das Unter-
 
@@ -1411,8 +2190,6 @@ nehmen bis Ende 2020 höchstens ausstossen darf.
 
 tionspfads.
 3 Dieser orientiert sich an Artikel 31 Absatz 3 des CO2-Gesetzes sowie:
-
-20
 
 a.
 
@@ -1434,10 +2211,6 @@ am verbleibenden Verminderungspotenzial;
 e.
 
 an der Wirtschaftlichkeit der möglichen treibhausgaswirksamen Massnahmen;
-
-641.711
-
-CO2-Verordnung
 
 f.
 
@@ -1473,6 +2246,8 @@ ausstösst, kann beantragen, dass der Umfang der Verminderung mittels eines Mass
 das Unternehmen bis Ende 2020 mittels Massnahmen vermindern muss.
 3 Es orientiert sich an Artikel 31 Absatz 3 des CO2-Gesetzes sowie:
 
+32
+
 a.
 
 am Stand der im Unternehmen verwendeten Technik;
@@ -1480,6 +2255,10 @@ am Stand der im Unternehmen verwendeten Technik;
 b.
 
 am verbleibenden Verminderungspotenzial;
+
+641.711
+
+CO2-Verordnung
 
 c.
 
@@ -1504,7 +2283,7 @@ Gesuch um Festlegung einer Verminderungsverpflichtung
 1 Das Gesuch um Festlegung einer Verminderungsverpflichtung ist dem BAFU bis
 
 zum 1. September des Vorjahres einzureichen. Das BAFU kann die Frist auf Gesuch
-hin angemessen erstrecken.
+hin angemessen erstrecken. Es legt in einer Richtlinie die Form des Gesuchs fest.68
 2 Das Gesuch muss Angaben enthalten über:
 
 a.
@@ -1519,12 +2298,10 @@ Jahre;
 c.
 
 das angestrebte Emissions- oder Massnahmenziel.
-21
 
-641.711
+2bis Der Vorschlag für das Massnahmenziel muss unter Beizug einer vom BAFU
 
-Steuern
-
+dazu beauftragten privaten Organisation nach Artikel 130 Absatz 6 erarbeitet werden.69
 3 Soweit es für die Festlegung der Verminderungsverpflichtung notwendig ist, kann
 
 das BAFU weitere Angaben verlangen, insbesondere über:
@@ -1532,9 +2309,10 @@ a.
 
 den Stand der im Unternehmen verwendeten Technik;
 
-b.
+b.70
 
-bereits realisierte treibhausgaswirksame Massnahmen sowie deren Wirkung;
+bereits realisierte treibhausgaswirksame Massnahmen, deren Wirkung und
+Finanzierung;
 
 c.
 
@@ -1548,6 +2326,24 @@ Art. 70
 Verfügung
 
 Das BAFU legt die Verminderungsverpflichtung durch Verfügung fest.
+
+68
+69
+70
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+33
+
+641.711
+
+Steuern
+
 Art. 71
 
 Produkteverbesserungen ausserhalb der eigenen Produktionsanlagen
@@ -1566,13 +2362,18 @@ in direktem Zusammenhang mit der Tätigkeit des Unternehmens stehen.
 
 2 Für das Verfahren gelten die Artikel 6–11 sinngemäss.
 
-Art. 72
+Art. 7271
 
 Monitoringbericht
 
-1 Das Unternehmen reicht dem BAFU jährlich bis zum 31. Mai des Folgejahres
+1 Das
 
-einen Monitoringbericht ein. Dieser enthält:
+Unternehmen reicht den nach Artikel 130 Absatz 6 beauftragten privaten
+Organisationen jährlich bis zum 31. Mai des Folgejahres einen Monitoringbericht
+ein. Diese leiten den Monitoringbericht an das BAFU weiter.
+
+2 Der Monitoringbericht muss enthalten:
+
 a.
 
 Angaben über die Entwicklung der Treibhausgasemissionen;
@@ -1593,35 +2394,43 @@ e.
 
 Angaben über allfällige Abweichungen vom Reduktionspfad oder Massnahmenziel mit einer Begründung und den vorgesehenen Korrekturmassnahmen.
 
-2 Die Daten sind in einer Übersichtstabelle den Daten der Vorjahre gegenüberzustel-
+3 Die Daten sind in einer Übersichtstabelle den Daten der Vorjahre gegenüberzustel-
 
-len.
-3 Das BAFU kann weitere Angaben verlangen, soweit es diese für das Monitoring
+len. Das BAFU legt in einer Richtlinie die Form des Monitoringberichts fest.
+4 Das BAFU kann weitere Angaben verlangen, soweit es diese für das Monitoring
 
 benötigt.
 Art. 73
-1 Das
 
 Anpassung des Emissionsziels
 
+1 Das
+
 BAFU passt das Emissionsziel an, wenn die Treibhausgasemissionen des
-Unternehmens den Reduktionspfad aufgrund einer wesentlichen und dauerhaften
-Änderung der Produktionsmenge oder des Produktemixes über- oder unterschreiten:
+Unternehmens den Reduktionspfad wegen einer wesentlichen und dauerhaften
+Änderung der Produktionsmenge oder des Produktemixes oder wegen eines Wärmeoder Kältebezugs von einem Dritten über- oder unterschreiten:72
 
-22
+71
+72
 
-641.711
-
-CO2-Verordnung
+34
 
 a.
 
-in drei aufeinanderfolgenden Jahren um mindestens 10 Prozent pro Jahr;
-oder
+in drei aufeinanderfolgenden Jahren um mindestens 10 Prozent pro Jahr; oder
 
 b.
 
 in einem Jahr um mindestens 30 Prozent.
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+641.711
+
+CO2-Verordnung
 
 2 Es passt das Emissionsziel rückwirkend auf den Beginn des Jahres an, in dem der
 
@@ -1634,7 +2443,7 @@ Anpassung des Massnahmenziels
 
 1 Das BAFU passt das Massnahmenziel an, wenn sich die Treibhausgasemissionen
 
-des Unternehmens aufgrund einer Änderung der Produktionsmenge oder des Produktemixes erheblich ändern.
+des Unternehmens wegen einer Änderung der Produktionsmenge oder des Produktemixes oder wegen eines Wärme- oder Kältebezugs von einem Dritten erheblich ändern.73
 2 Es berücksichtigt bei der Anpassung die Kriterien nach Artikel 68 Absatz 3.
 
 Art. 75
@@ -1654,11 +2463,10 @@ b.
 für die übrigen Unternehmen und Treibhausgasemissionen: 4,5 Prozent der
 Treibhausgasemissionen der Jahre 2013–2020.
 
-2 Der
+2 Die
 
-Umfang der anrechenbaren Emissionsminderungszertifikate nach Absatz 1
-
-wird:
+Menge der anrechenbaren Emissionsminderungszertifikate nach Absatz 1
+wird:74
 a.
 
 für ein Unternehmen, das in den Jahren 2013–2020 nur zeitweise einer Verminderungsverpflichtung unterliegt: entsprechend dieser Zeitdauer reduziert;
@@ -1670,11 +2478,27 @@ des Unternehmens verwendeten Strom produziert: im Umfang von
 50 Prozent der dadurch erforderlichen zusätzlichen Verminderungsleistung
 erhöht;
 
-c.
+c.75 für ein Unternehmen nach Absatz 1 Buchstabe a, dessen Emissions- oder
+Massnahmenziel angepasst wird: nach Massgabe der Anpassung erhöht oder
+reduziert; die Menge der anrechenbaren Emissionsminderungszertifikate
+wird dabei reduziert auf maximal 8 Prozent des Fünffachen der im Durch73
+74
+75
 
-für ein Unternehmen, dessen Emissions- oder Massnahmenziel angepasst
-wird: nach Massgabe der Anpassung erhöht oder reduziert.
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
 
+35
+
+641.711
+
+Steuern
+
+schnitt in den Jahren 2008–2012 jährlich zugestandenen Emissionen abzüglich der in diesem Zeitraum angerechneten Emissionsminderungszertifikate.
 Art. 76
 
 Nichterfüllung der Verminderungsverpflichtung
@@ -1682,13 +2506,6 @@ Nichterfüllung der Verminderungsverpflichtung
 1 Erfüllt ein Unternehmen seine Verminderungsverpflichtung nicht, so verfügt das
 
 BAFU die Sanktion nach Artikel 32 des CO2-Gesetzes.
-
-23
-
-641.711
-
-Steuern
-
 2 Die Zahlungsfrist beträgt 30 Tage ab Eröffnung der Verfügung. Bei verspäteter
 
 Zahlung ist ein Verzugszins von 5 Prozent pro Jahr geschuldet.
@@ -1718,6 +2535,9 @@ Veröffentlichung von Informationen
 
 Das BAFU kann unter Wahrung des Fabrikations- und Geschäftsgeheimnisses
 veröffentlichen:
+
+36
+
 a.
 
 die Namen der Unternehmen mit Verminderungsverpflichtung;
@@ -1747,6 +2567,10 @@ g.
 die Menge der Bescheinigungen nach Artikel 12, die jedem Unternehmen
 ausgestellt werden.
 
+641.711
+
+CO2-Verordnung
+
 6. Kapitel:
 Kompensation der CO2-Emissionen von fossil-thermischen
 Kraftwerken
@@ -1756,13 +2580,6 @@ Primär auf die Produktion von Wärme ausgelegte Kraftwerke
 
 Als primär auf die Produktion von Wärme ausgelegt gilt ein Kraftwerk, wenn es
 einen Gesamtwirkungsgrad von mindestens 80 Prozent aufweist.
-
-24
-
-641.711
-
-CO2-Verordnung
-
 Art. 81
 
 Gesamtwirkungsgrad
@@ -1791,7 +2608,7 @@ die ausschliesslich für die Forschung, Entwicklung und Prüfung neuer Produkte 
 d.
 
 deren Hauptzweck die Entsorgung von Siedlungs- oder Sonderabfällen nach
-Artikel 3 Absatz 1 beziehungsweise 2 TVA16 ist.
+Artikel 3 Absatz 1 beziehungsweise 2 TVA76 ist.
 
 Art. 83
 
@@ -1799,9 +2616,12 @@ Zulässige Kompensationsmassnahmen
 
 1 Zur Erfüllung der Kompensationspflicht zugelassen sind:
 
-a.
+a.77 vom Kraftwerkbetreiber selbst durchgeführte Projekte und Programme zur
+Emissionsverminderung im Inland, sofern diese den Anforderungen nach
+den Artikeln 5 und 5a sinngemäss entsprechen;
 
-vom Kraftwerkbetreiber selbst durchgeführte Projekte zur Emissionsverminderung im Inland, sofern diese den Anforderungen von Artikel 5 sinngemäss entsprechen;
+76
+77
 
 b.
 
@@ -1822,29 +2642,28 @@ e.
 
 die Abgabe von Emissionsminderungszertifikaten.
 
+SR 814.600
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+37
+
+641.711
+
+Steuern
+
 2 Kompensationsmassnahmen nach Absatz 1 Buchstaben a–c werden im Umfang der
 
 nachgewiesenen Emissionsverminderungen angerechnet. Emissionsverminderungen,
-die ausschliesslich auf die Ausrichtung von Finanzhilfen oder von Mitteln aus dem
-Zuschlag nach Artikel 15b des Energiegesetzes vom 26. Juni 199817 zurückzuführen
-sind, werden nicht berücksichtigt.
+die auf nichtrückzahlbare Geldleistungen von Bund, Kantonen oder Gemeinden zur
+Förderung erneuerbarer Energien, der Energieeffizienz oder des Klimaschutzes
+zurückzuführen sind, werden dem Gesuchsteller nur bescheinigt, wenn dieser nachweist, dass das zuständige Gemeinwesen die Emissionsverminderungen nicht anderweitig geltend macht. Nicht bescheinigt werden Emissionsverminderungen, die auf
+die Ausrichtung von Mitteln aus dem Zuschlag nach Artikel 15b des Energiegesetzes vom 26. Juni 199878 zurückzuführen sind.79
 3 Für die Berechnung der Emissionsverminderungen, die durch Investitionen nach
 
 Absatz 1 Buchstabe b erzielt werden, sind die CO2-Emissionen massgebend, die im
 Durchschnitt bei der Produktion von Strom im Inland entstehen.
-
-16
-17
-
-SR 814.600
-SR 730.0
-
-25
-
-641.711
 Art. 84
-
-Steuern
 
 Kompensationsvertrag
 
@@ -1880,6 +2699,12 @@ Art. 85
 Aufgaben der Kantone
 
 Die Kantone informieren das BAFU:
+
+78
+79
+
+38
+
 a.
 
 jährlich über die bestehenden Kraftwerke auf ihrem Kantonsgebiet;
@@ -1888,6 +2713,14 @@ b.
 
 unverzüglich über den Eingang von Bau- und Betriebsbewilligungsgesuchen
 für Kraftwerke.
+
+SR 730.0
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+641.711
+
+CO2-Verordnung
 
 7. Kapitel: Kompensation der CO2-Emissionen von Treibstoffen
 Art. 86
@@ -1907,7 +2740,7 @@ fossile Gase zu Brennzwecken in Gase nach Anhang 10 zu Treibstoffzwecken umwande
 
 2 Nicht kompensiert werden müssen die CO2-Emissionen von Treibstoffen, die nach
 
-Artikel 17 des Mineralölsteuergesetzes vom 21. Juni 199618 ganz von der Mineralölsteuer befreit sind.
+Artikel 17 des Mineralölsteuergesetzes vom 21. Juni 199680 ganz von der Mineralölsteuer befreit sind.
 Art. 87
 
 Ausnahme von der Kompensationspflicht bei geringen Mengen
@@ -1915,16 +2748,6 @@ Ausnahme von der Kompensationspflicht bei geringen Mengen
 1 Die Pflicht nach Artikel 86 Absatz 1 gilt nicht für Personen, die in den vergange-
 
 nen drei Jahren Treibstoffmengen in den steuerrechtlich freien Verkehr überführt
-18
-
-26
-
-SR 641.61
-
-641.711
-
-CO2-Verordnung
-
 haben, bei deren energetischer Nutzung weniger als 1000 Tonnen CO2 pro Jahr
 ausgestossen wurden.
 2 Die Ausnahme von der Kompensationspflicht dauert bis zum Beginn des Jahres, in
@@ -1954,6 +2777,9 @@ Kompensationssatz
 
 zung der im betreffenden Jahr in den steuerrechtlich freien Verkehr überführten
 Treibstoffe entstehen. Der Kompensationssatz beträgt:
+
+80
+
 a.
 
 für die Jahre 2014 und 2015: 2 Prozent;
@@ -1966,14 +2792,21 @@ c.
 
 für die Jahre 2018 und 2019: 8 Prozent;
 
+SR 641.61
+
+39
+
+641.711
 d.
+
+Steuern
 
 für das Jahr 2020: 10 Prozent.
 
 2 Die CO2-Emissionen je Treibstoff berechnen sich anhand der Emissionsfaktoren
 
 nach Anhang 10.
-Art. 90
+Art. 9081
 
 Zulässige Kompensationsmassnahmen
 
@@ -1981,8 +2814,8 @@ Zulässige Kompensationsmassnahmen
 
 a.
 
-von der kompensationspflichtigen Person selbst durchgeführte Projekte zur
-Emissionsverminderung im Inland, sofern diese den Anforderungen von Artikel 5 sinngemäss entsprechen;
+von der kompensationspflichtigen Person selbst durchgeführte Projekte und
+Programme zur Emissionsverminderung im Inland, sofern diese den Anforderungen nach den Artikeln 5 und 5a sinngemäss entsprechen;
 
 b.
 
@@ -1991,20 +2824,11 @@ die Abgabe von Bescheinigungen für Emissionsverminderungen im Inland.
 2 Kompensationsmassnahmen nach Absatz 1 Buchstabe a werden im Umfang der
 
 nachgewiesenen Emissionsverminderungen angerechnet. Emissionsverminderungen,
-die ausschliesslich auf die Ausrichtung von Finanzhilfen oder von Mitteln aus dem
-Zuschlag nach Artikel 15b des Energiegesetzes vom 26. Juni 199819 zurückzuführen
-sind, werden nicht berücksichtigt.
-
-19
-
-SR 730.0
-
-27
-
-641.711
+die auf nichtrückzahlbare Geldleistungen von Bund, Kantonen oder Gemeinden zur
+Förderung erneuerbarer Energien, der Energieeffizienz oder des Klimaschutzes
+zurückzuführen sind, werden dem Gesuchsteller nur bescheinigt, wenn dieser nachweist, dass das zuständige Gemeinwesen die Emissionsverminderungen nicht anderweitig geltend macht. Nicht bescheinigt werden Emissionsverminderungen, die
+auf die Ausrichtung von Mitteln aus dem Zuschlag nach Artikel 15b des Energiegesetzes vom 26. Juni 199882 zurückzuführen sind.
 Art. 91
-
-Steuern
 
 Erfüllung der Kompensationspflicht
 
@@ -2014,15 +2838,68 @@ zum 1. Juni des Folgejahres.
 2 Für die Erfüllung der Kompensationspflicht des Jahres 2020 werden ausschliess-
 
 lich Emissionsverminderungen angerechnet, die im Jahr 2020 erzielt wurden.
-3 Emissionsverminderungen aus selbst durchgeführten Projekten sind anhand eines
+3 Emissionsverminderungen aus selbst durchgeführten Projekten und Programmen
 
-Monitoringberichts nachzuweisen, der den Anforderungen von Artikel 9 Absatz 2
-entspricht.
+sind anhand eines verifizierten Monitoringberichts nachzuweisen, der den Anforderungen von Artikel 9 entspricht. Pro Projekt und Programm sind beim BAFU ein
+Monitoringbericht und der dazugehörige Verifizierungsbericht einzureichen.83
 4 Mit der Erfüllung der Kompensationspflicht erstattet die kompensationspflichtige
 
 Person detailliert und transparent Bericht über die Kosten je kompensierte Tonne
-CO2. Bei selbst durchgeführten Projekten sind die Projektentwicklungs- und
--betriebskosten getrennt zu dokumentieren.
+CO2. Bei selbst durchgeführten Projekten und Programmen sind die Entwicklungsund Betriebskosten getrennt zu dokumentieren.84
+
+81
+82
+83
+84
+
+40
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+SR 730.0
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+641.711
+
+CO2-Verordnung
+
+5 In einer vom BAFU geführten Datenbank werden pro kompensationspflichtige
+
+Person die folgenden Daten und Dokumente verwaltet:
+a.
+
+das Ausmass der Kompensationspflicht;
+
+b.
+
+die Monitoringberichte und Verifizierungsberichte der selbst durchgeführten
+Projekte oder Programme;
+
+c.
+
+die nachgewiesenen Emissionsverminderungen aus selbst durchgeführten
+Projekten oder Programmen;
+
+d.
+
+Menge der noch nicht zur Kompensation verwendeten Emissionsverminderungen aus selbst durchgeführten Projekten oder Programmen;
+
+e.
+
+Menge der noch nicht zur Kompensation verwendeten Emissionsverminderungen;
+
+f.
+
+Angaben über die Kosten je kompensierte Tonne CO2;
+
+g.
+
+die Entwicklungs- und Betriebskosten bei selbst durchgeführten Projekten
+oder Programmen.85
+
 Art. 92
 
 Nichterfüllung der Kompensationspflicht
@@ -2047,6 +2924,10 @@ Art. 93
 Abgabeobjekt
 
 Der CO2-Abgabe unterliegen die Herstellung, Gewinnung und Einfuhr:
+
+85
+86
+
 a.
 
 von Kohle;
@@ -2054,24 +2935,23 @@ von Kohle;
 b.
 
 der übrigen Brennstoffe nach Artikel 2 Absatz 1 des CO2-Gesetzes, sofern
-sie der Mineralölsteuer nach dem Mineralölsteuergesetz vom 21. Juni 199620
+sie der Mineralölsteuer nach dem Mineralölsteuergesetz vom 21. Juni 199686
 unterliegen.
 
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+SR 641.61
+
+41
+
+641.711
 Art. 94
+
+Steuern
 
 Abgabesatz
 
 1 Der Abgabesatz wird wie folgt erhöht:
-
-20
-
-28
-
-SR 641.61
-
-641.711
-
-CO2-Verordnung
 
 a.
 
@@ -2123,6 +3003,8 @@ Bst. a CO2-Gesetz).
 
 2 Von der CO2-Abgabe befreit sind:
 
+42
+
 a.
 
 EHS-Unternehmen (Art. 17 CO2-Gesetz);
@@ -2135,12 +3017,11 @@ c.
 
 Unternehmen mit Verminderungsverpflichtung (Art. 31 Abs. 1 Bst. b CO2Gesetz).
 
-29
-
 641.711
-Art. 97
 
-Steuern
+CO2-Verordnung
+
+Art. 97
 
 Gesuch um Rückerstattung für von der CO2-Abgabe befreite
 Unternehmen
@@ -2217,21 +3098,20 @@ den angewendeten CO2-Abgabesatz.
 4 Die EZV kann weitere Angaben verlangen, soweit sie diese für den Entscheid über
 
 die Rückerstattung benötigt.
+
+43
+
+641.711
 Art. 100
+
+Steuern
 
 Periodizität der Rückerstattung für nicht energetische Nutzung
 
 1 Ein Rückerstattungsgesuch kann einen Zeitraum von 1–12 Monaten umfassen.
+2 Es ist innerhalb von drei Monaten nach Abschluss des Geschäftsjahres einzu-
 
-30
-
-641.711
-
-CO2-Verordnung
-
-2 Es ist innerhalb von drei Monaten nach Abschluss des Geschäftsjahres einzurei-
-
-chen.
+reichen.
 3 Für Brennstoffe, die mehr als zwei Jahre vor Einreichen des Gesuchs nicht energe-
 
 tisch genutzt worden sind, besteht kein Anspruch auf Rückerstattung mehr.
@@ -2272,12 +3152,20 @@ Gebäude sind von der Förderung ausgeschlossen.
 3 Der Bund kann die globalen Finanzhilfen auch einer Vertretung mehrerer Kantone
 
 gewähren, sofern diese Kantone die Vertretung dazu rechtsgültig ermächtigt haben.
+
+44
+
+641.711
+
+CO2-Verordnung
+
 Art. 105
 
 Angaben des Kantons
 
-Will ein Kanton vom Bund eine globale Finanzhilfe erhalten, so muss er dem BAFU
-Angaben machen über:
+1 Will ein Kanton vom Bund eine globale Finanzhilfe erhalten, so muss er dem BFE
+
+Angaben machen über:87
 a.
 
 die geschätzte CO2-Reduktionsleistung, die mit den Massnahmen während
@@ -2286,19 +3174,16 @@ der Dauer der Programmvereinbarung voraussichtlich erzielt werden kann;
 b.
 
 die geplante Umsetzung des Programms.
-31
 
-641.711
+2 Das BFE leitet die Angaben an das BAFU weiter.88
+
 Art. 106
-
-Steuern
 
 Programmvereinbarung
 
-1 Das BAFU und das BFE schliessen mit dem Kanton gestützt auf die Angaben nach
+1 Das BFE schliesst mit dem Kanton gestützt auf die Angaben nach Artikel 105 eine
 
-Artikel 105 eine Programmvereinbarung zur Gewährung der globalen Finanzhilfe
-ab.
+Programmvereinbarung zur Gewährung der globalen Finanzhilfe ab.89
 2 Gegenstand der Programmvereinbarung sind insbesondere:
 
 a.
@@ -2322,12 +3207,12 @@ e.
 die Kommunikation.
 
 3 Die Dauer der Programmvereinbarung beträgt höchstens fünf Jahre.
-4 Das BAFU, das BFE und die Kantone legen die Kriterien für die Verwendung der
+4 Das BFE und die Kantone legen die Kriterien für die Verwendung der globalen
 
-globalen Finanzhilfen in allen Programmvereinbarungen einheitlich fest.
+Finanzhilfen in allen Programmvereinbarungen einheitlich fest.90
 5 Die Kantone setzen die Beitragssätze für die einzelnen Massnahmen im Einver-
 
-nehmen mit dem BAFU und dem BFE einheitlich fest.
+nehmen mit dem BFE einheitlich fest.91
 Art. 107
 
 Höhe der globalen Finanzhilfe
@@ -2338,12 +3223,35 @@ ziel.
 2 Sie wird als Prozentsatz der jährlich gesamthaft zur Verfügung stehenden Beträge
 
 festgesetzt.
+
+87
+88
+89
+90
+91
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+45
+
+641.711
 Art. 108
+
+Steuern
 
 Auszahlung
 
 Die globale Finanzhilfe wird in Tranchen ausbezahlt.
-Art. 109
+Art. 10992
 
 Vollzugskosten
 
@@ -2351,27 +3259,24 @@ Vollzugskosten
 
 rung bestehender Gebäude zur Verfügung stehen, wird der Kanton für den Vollzug
 der Programmvereinbarung mit höchstens 6,5 Prozent der an ihn ausgerichteten
-globalen Finanzhilfe entschädigt. Er weist den Vollzugsaufwand nach.
-2 Aus den gleichen Mitteln wird das BAFU für die Programmkommunikation mit
+globalen Finanzhilfe entschädigt. Endet die Programmvereinbarung vor dem
+31. Dezember 2019, so passt das UVEK die Entschädigung im Einvernehmen mit
+dem Eidgenössischen Finanzdepartement entsprechend an. Der Kanton weist den
+Vollzugsaufwand nach.
+2 Aus den gleichen Mitteln wird das BFE für die Programmkommunikation mit
 
 höchstens einer Million Franken pro Jahr entschädigt.
-Art. 110
+Art. 11093
 
 Berichterstattung und Kontrolle
 
-1 Der Kanton erstattet dem BAFU jährlich Bericht über die Verwendung der globa-
+1 Der Kanton erstattet dem BFE jährlich Bericht über die Verwendung der globalen
 
-len Finanzhilfe. Der Bericht enthält Angaben über:
+Finanzhilfe. Der Bericht muss Angaben enthalten über:
 a.
-
-32
 
 die erzielten Emissionsverminderungen insgesamt und aufgeteilt nach den
 einzelnen Massnahmen;
-
-641.711
-
-CO2-Verordnung
 
 b.
 
@@ -2385,7 +3290,8 @@ d.
 
 die ausgelösten Investitionen.
 
-2 Das BAFU kontrolliert stichprobenweise:
+2 Das BFE leitet den Bericht an das BAFU weiter.
+3 Das BFE kontrolliert stichprobenweise:
 
 a.
 
@@ -2395,22 +3301,37 @@ b.
 
 die Verwendung der globalen Finanzhilfe.
 
-3 Der Kanton stellt dem BAFU auf Verlangen die notwendigen Unterlagen zum
+4 Der Kanton stellt dem BFE auf Verlangen die notwendigen Unterlagen zum Be-
 
-Bericht zur Verfügung.
+richt zur Verfügung.
 Art. 111
 
 Rückerstattung nicht verwendeter Beträge
 
 Zwei Jahre nach Ablauf der Programmvereinbarung erstattet der Kanton dem Bund
 diejenigen Beträge zurück, die er nicht verwendet hat.
+
+92
+93
+
+46
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+641.711
+
+CO2-Verordnung
+
 Art. 112
 
 Mangelhafte Erfüllung
 
-1 Das BAFU hält die Tranchenzahlungen während der Dauer der Programmver-
+1 Das
 
-einbarung ganz oder teilweise zurück, wenn der Kanton:
+BFE hält die Tranchenzahlungen während der Dauer der Programmvereinbarung ganz oder teilweise zurück, wenn der Kanton:94
 a.
 
 seiner Berichterstattungspflicht nach Artikel 110 Absatz 1 nicht nachkommt;
@@ -2421,11 +3342,11 @@ eine erhebliche Störung seiner Leistung schuldhaft verursacht.
 
 2 Stellt sich bei Ablauf der Programmvereinbarung heraus, dass der Kanton seine
 
-Leistung mangelhaft erbracht hat, so verlangt das BAFU eine Nachbesserung. Es
-setzt dem Kanton eine angemessene Frist.
+Leistung mangelhaft erbracht hat, so verlangt das BFE eine Nachbesserung. Es setzt
+dem Kanton eine angemessene Frist.95
 3 Werden die Mängel nicht behoben, so richtet sich die Rückforderung nach Arti-
 
-kel 28 des Subventionsgesetzes vom 5. Oktober 199021.
+kel 28 des Subventionsgesetzes vom 5. Oktober 199096.
 Art. 113
 
 Zusammenarbeit
@@ -2444,17 +3365,7 @@ Bürgschaft
 des CO2-Gesetzes, wenn:
 a.
 
-21
-
 die Marktchancen der Anlagen und Verfahren gegeben sind;
-
-SR 616.1
-
-33
-
-641.711
-
-Steuern
 
 b.
 
@@ -2468,7 +3379,7 @@ berücksichtigt.
 2 Er
 
 verbürgt nur Darlehen, die eine Bank nach dem Bankengesetz vom
-8. November 193422 oder eine andere geeignete Darlehensgeberin gewährt.
+8. November 193497 oder eine andere geeignete Darlehensgeberin gewährt.
 
 3 Die Bürgschaft kann das verbürgte Darlehen ganz oder teilweise absichern. Sie
 
@@ -2480,6 +3391,25 @@ Zusicherung der Bürgschaft
 1 Das BAFU sichert der Darlehensnehmerin auf Gesuch hin die Gewährung der
 
 Bürgschaft zu, wenn die Anforderungen nach Artikel 114 erfüllt sind.
+
+94
+95
+96
+97
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+SR 616.1
+SR 952.0
+
+47
+
+641.711
+
+Steuern
+
 2 Das Gesuch um Zusicherung der Bürgschaft muss enthalten:
 
 a.
@@ -2503,6 +3433,9 @@ nach Artikel 114 genügen.
 3 Das BAFU kann weitere Angaben verlangen, soweit es diese für die Beurteilung
 
 des Gesuchs benötigt.
+4 Es kann in begründeten Fällen für die Zusicherung der Bürgschaft Sicherheiten
+
+einfordern.98
 Art. 116
 
 Meldepflicht und Berichterstattung
@@ -2518,36 +3451,66 @@ b.
 
 Änderungen der Kontaktangaben.
 
-2 Sie erstattet dem BAFU jährlich Bericht über:
+2 Sie erstattet dem BAFU vierteljährlich Bericht über:99
 
 a.
 
 den Stand des verbürgten Darlehens;
 
-b.
+b.100 den Geschäftsgang und dessen voraussichtliche Entwicklung; und
+c.101 die Liquidität und die Finanzstruktur.
+3 Sie lässt dem BAFU jährlich den Geschäftsbericht sowie die Bilanz und Erfolgs-
 
-ihre Finanzstruktur;
-
-c.
-
-ihre Jahresrechnung.
-
-Art. 117
+rechnung zukommen. Diese sind spätestens drei Monate nach deren Abschluss
+einzureichen.102
+Art. 117103
 
 Vollzug
 
-Das BAFU kann private Organisationen zum Vollzug beiziehen.
+1 Das UVEK setzt zur Verwaltung des Technologiefonds einen Steuerungsausschuss
 
-22
+und mittels verwaltungsrechtlichem Vertrag ein Bürgschaftskomitee und eine Ge98
+99
+100
+101
+102
+103
 
-34
+48
 
-SR 952.0
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
 
 641.711
 
 CO2-Verordnung
 
+schäftsstelle ein. Es legt die Grundsätze über die Bürgschaftsvergabe und über die
+Organisation fest.
+2 Der Steuerungsausschuss hat die strategische Leitung des Technologiefonds.
+3 Das Bürgschaftskomitee beurteilt auf Antrag der Geschäftsstelle die Bürgschafts-
+
+gesuche zuhanden des BAFU.
+4 Die Geschäftsstelle führt den Technologiefonds operativ. Ihr obliegt insbesondere
+
+die Prüfung der Bürgschaftsgesuche, die Verwaltung der Bürgschaften und die
+Abwicklung von Bürgschaftsfällen sowie die Kontrolle der Berichterstattung nach
+Artikel 116. Sie erstattet dem Steuerungsausschuss Bericht über die Tätigkeiten und
+die finanzielle Situation des Technologiefonds.
+5 Die Geschäftsstelle stellt den Bürgschaftsnehmerinnen und –nehmern die Gebüh-
+
+ren in Rechnung. Die Gebühr wird nach Aufwand bemessen; sie beträgt pro Jahr
+höchstens 0,9 Prozent der Bürgschaftssumme.
 Art. 118
 
 Finanzierung
@@ -2585,11 +3548,19 @@ dem geschätzten und dem tatsächlichen Jahresertrag wird jeweils bei der Ertrag
 
 a.
 
-die Versicherer der obligatorischen Krankenversicherung nach dem Bundesgesetz vom 18. März 199423 über die Krankenversicherung (KVG);
+104
 
+die Versicherer der obligatorischen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994104 über die Krankenversicherung (KVG);
+SR 832.10
+
+49
+
+641.711
 b.
 
-die Militärversicherung nach dem Bundesgesetz vom 19. Juni 199224 über
+Steuern
+
+die Militärversicherung nach dem Bundesgesetz vom 19. Juni 1992105 über
 die Militärversicherung (MVG).
 
 3 Die Versicherer verteilen den Ertragsanteil der Bevölkerung in gleichmässigen
@@ -2610,19 +3581,7 @@ versichert sind, werden die Beträge entsprechend dieser Zeitdauer verteilt.
 5 Die Versicherer verrechnen die Beträge mit den im Erhebungsjahr fälligen Prä-
 
 mienrechnungen.
-
-23
-24
-
-SR 832.10
-SR 833.1
-
-35
-
-641.711
 Art. 121
-
-Steuern
 
 Ausrichtung an die Versicherer
 
@@ -2658,8 +3617,20 @@ Art. 123
 Entschädigung der Versicherer
 
 Für den Vollzugsaufwand nach dieser Verordnung sowie nach der Verordnung vom
-12. November 199725 über die Lenkungsabgabe auf flüchtigen organischen Verbindungen werden die Versicherer pro versicherte Person, die per 1. Januar des Erhebungsjahres die Voraussetzungen nach Artikel 120 Absatz 3 erfüllt, mit insgesamt
+12. November 1997106 über die Lenkungsabgabe auf flüchtigen organischen Verbindungen werden die Versicherer pro versicherte Person, die per 1. Januar des Erhebungsjahres die Voraussetzungen nach Artikel 120 Absatz 3 erfüllt, mit insgesamt
 30 Rappen entschädigt.
+
+105
+106
+
+50
+
+SR 833.1
+SR 814.018
+
+641.711
+
+CO2-Verordnung
 
 4. Abschnitt: Verteilung an die Wirtschaft
 Art. 124
@@ -2680,16 +3651,6 @@ Verteilung
 1 Der Ertragsanteil der Wirtschaft wird im Auftrag und unter Aufsicht des BAFU
 
 sowie nach den Weisungen des Bundesamtes für Sozialversicherungen den Arbeitgebern von den AHV-Ausgleichskassen (Ausgleichskassen) verteilt. Die Differenz
-25
-
-36
-
-SR 814.018
-
-641.711
-
-CO2-Verordnung
-
 zwischen dem geschätzten und dem tatsächlichen Jahresertrag wird jeweils bei der
 Ertragsverteilung im übernächsten Jahr ausgeglichen.
 2 Die Ausgleichskassen verteilen den Ertragsanteil der Wirtschaft bis zum 30. Juni
@@ -2705,7 +3666,8 @@ werden nicht berücksichtigt.
 
 den im Erhebungsjahr fälligen Beitragsabrechnungen der Arbeitgeber verrechnen
 oder ihn an die Arbeitgeber auszahlen. Beträge, die nicht verrechnet werden können,
-werden ab einer Höhe von 50 Franken ausgezahlt.
+werden ab einer Höhe von 50 Franken ausbezahlt. Bei Mutationen werden Beträge
+ab einer Höhe von 50 Franken verrechnet oder ausbezahlt.107
 Art. 126
 
 Organisation
@@ -2724,6 +3686,16 @@ die Entschädigung der Ausgleichskassen fest.
 2 Die Entschädigung erfolgt gestützt auf einen Kostenschlüssel, der die Anzahl der
 
 abrechnungspflichtigen Arbeitgeber der betroffenen Ausgleichskassen berücksichtigt.
+107
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+51
+
+641.711
+
+Steuern
 
 10. Kapitel: Aus- und Weiterbildung und Information
 Art. 128
@@ -2732,7 +3704,7 @@ Förderung der Aus- und Weiterbildung
 
 1 Das BAFU fördert in Zusammenarbeit mit den Kantonen und Organisationen der
 
-Arbeitswelt nach Artikel 1 des Berufsbildungsgesetzes vom 13. Dezember 200226
+Arbeitswelt nach Artikel 1 des Berufsbildungsgesetzes vom 13. Dezember 2002108
 die Aus- und Weiterbildung von Personen, die Tätigkeiten im Zusammenhang mit
 der Verminderung der Treibhausgasemissionen oder der Bewältigung der Folgen der
 erhöhten Treibhausgaskonzentration in der Atmosphäre ausüben.
@@ -2740,17 +3712,7 @@ erhöhten Treibhausgaskonzentration in der Atmosphäre ausüben.
 
 private Organisationen, die Aus- und Weiterbildungen im Bereich des Klimaschutzes und der Bewältigung der Folgen der erhöhten Treibhausgaskonzentration in der
 Atmosphäre anbieten.
-
-26
-
-SR 412.10
-
-37
-
-641.711
 Art. 129
-
-Steuern
 
 Information
 
@@ -2781,8 +3743,26 @@ von Personenwagen. Es wird dabei vom ASTRA unterstützt.
 3 Die EZV vollzieht die Bestimmungen über die CO2-Abgabe.
 4 Das BAFU vollzieht im Einvernehmen mit dem BFE die Bestimmungen über die
 
-Bescheinigungen für Emissionsverminderungen im Inland, über die globalen Finanzhilfen an die energetische Sanierung von Gebäuden und über die Förderung von
-Technologien zur Verminderung der Treibhausgasemissionen.
+Bescheinigungen für Emissionsverminderungen im Inland und über die Förderung
+von Technologien zur Verminderung der Treibhausgasemissionen.109
+4bis Das BFE vollzieht im Einvernehmen mit dem BAFU die Bestimmungen über die
+globalen Finanzhilfen an die energetische Sanierung von Gebäuden.110
+
+108
+109
+
+SR 412.10
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+110 Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+52
+
+641.711
+
+CO2-Verordnung
+
 5 Das BAFU vollzieht nach Anhörung des BFE die Bestimmungen über die Förde-
 
 rung der Aus- und Weiterbildung.
@@ -2805,19 +3785,8 @@ Art. 132
 Aufwandsentschädigung
 
 Die Entschädigung für den Vollzugsaufwand beträgt 1,7 Prozent der Einnahmen aus
-der CO2-Abgabe (Einnahmen).27 Das UVEK reduziert den Prozentsatz bei einer
+der CO2-Abgabe (Einnahmen).111 Das UVEK reduziert den Prozentsatz bei einer
 Erhöhung der Einnahmen im Einvernehmen mit dem Eidgenössischen Finanzdepartement angemessen.
-27
-
-38
-
-Fassung gemäss Ziff. I der V des UVEK vom 7. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3841).
-
-641.711
-
-CO2-Verordnung
-
 Art. 133
 
 Kontrollen und Auskunftspflicht
@@ -2849,22 +3818,28 @@ betroffenen Vollzugsbehörden zur Verfügung, soweit sie diese für den Vollzug
 benötigen. Insbesondere übermittelt:
 a.
 
+111
+
 das ASTRA dem BFE die Daten, die für die Berechnung und das Inkasso
 der Sanktion für Grossimporteure (Art. 31) erforderlich sind;
 
-b.
+Fassung gemäss Ziff. I der V des UVEK vom 7. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3841).
 
-das BAFU dem BFE die Daten, die erforderlich sind für die Prüfung der:
-1. Gesuche um Ausstellung von Bescheinigungen,
-2. Gesuche um Festlegung einer Verminderungsverpflichtung, und
-3. Monitoringberichte nach den Artikeln 9, 52 und 72;
+53
 
-c.
+641.711
 
-die EZV dem BAFU die Daten, die erforderlich sind für die Prüfung der:
-1. Erfüllung der Kompensationspflicht bei Treibstoffen, und
-2. Monitoringberichte nach den Artikeln 52 und 72;
+Steuern
 
+b.112 das BAFU dem BFE die Daten, die erforderlich sind für die Prüfung der:
+1. Gesuche um Ausstellung von Bescheinigungen (Art. 7, 12 und 12a),
+2. Gesuche um Festlegung der Verminderungsverpflichtung, und
+3. Monitoringberichte (Art. 9, 52, 72 und 91);
+c.113 die EZV dem BAFU die Daten, die erforderlich sind für die Prüfung der:
+1. Erfüllung der Kompensationspflicht bei Treibstoffen,
+2. Monitoringberichte (Art. 9, 52, 72 und 91), und
+3. Gesuche um Ausstellung von Bescheinigungen (Art. 7, 12 und 12a);
 d.
 
 das BAFU der EZV die Daten, die für die Rückerstattung der CO2-Abgabe
@@ -2873,15 +3848,12 @@ erforderlich sind.
 2 Die Oberzolldirektion und die Schweizerische Pflichtlagerorganisation für flüssige
 
 Treib- und Brennstoffe (Carbura) können Daten für den Vollzug der Bestimmungen
-über die Kompensation der CO2-Emissionen von Treibstoffen austauschen.28
+über die Kompensation der CO2-Emissionen von Treibstoffen austauschen.114
 Art. 135
 
 Anpassung der Anhänge
 
 Das UVEK passt an:
-
-28
-
 a.
 
 Anhang 2: nach Massgabe der Kriterien nach Artikel 6 Absatz 2 des CO2Gesetzes;
@@ -2894,23 +3866,42 @@ c.
 
 Anhang 5 Ziffer 3: zur Festlegung des durchschnittlichen Leergewichts der
 jeweils im Jahr zuvor erstmals in Verkehr gesetzten Personenwagen;
-Fassung gemäss Anhang Ziff. 1 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4479).
-
-39
-
-641.711
-
-Steuern
 
 d.
 
 Anhang 7: wenn weitere Wirtschaftszweige ähnlichen Rahmenbedingungen
 unterliegen;
 
+dbis.115 Anhang 9 Ziffer 3: wenn der Beschluss 2010/2/EU116 ändert;
 e.
 
+112
+113
+114
+115
+116
+
+54
+
 Anhang 11: entsprechend der Erhöhung des Abgabesatzes (Art. 94 Abs. 1).
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Fassung gemäss Anhang Ziff. 1 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4479).
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+Beschluss 2010/2/EU der Kommission vom 24. Dezember 2009 zur Festlegung eines
+Verzeichnisses der Sektoren und Teilsektoren, von denen angenommen wird, dass sie einem erheblichen Risiko einer Verlagerung von CO2-Emissionen ausgesetzt sind, gemäss
+der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates,
+ABl. L 1 vom 5.1.2010, S. 10; zuletzt geändert durch Beschluss 2014/9/EU,
+ABl. L 9 vom 14.1.2014, S. 9.
+
+641.711
+
+CO2-Verordnung
 
 12. Kapitel: Schlussbestimmungen
 1. Abschnitt: Aufhebung und Änderung bisherigen Rechts
@@ -2921,29 +3912,30 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-CO2-Anrechnungsverordnung vom 22. Juni 200529;
+CO2-Anrechnungsverordnung vom 22. Juni 2005117;
 
 2.
 
-CO2-Verordnung vom 8. Juni 200730;
+CO2-Verordnung vom 8. Juni 2007118;
 
 3.
 
-Verordnung des UVEK vom 27. September 200731 über das nationale Emissionshandelsregister;
+Verordnung des UVEK vom 27. September 2007119 über das nationale
+Emissionshandelsregister;
 
 4.
 
-CO2-Kompensationsverordnung vom 24. November 201032;
+CO2-Kompensationsverordnung vom 24. November 2010120;
 
 5.
 
-Verordnung vom 16. Dezember 201133 über die Verminderung der CO2Emissionen von Personenwagen.
+Verordnung vom 16. Dezember 2011121 über die Verminderung der CO2Emissionen von Personenwagen.
 
 Art. 137
 
 Änderung bisherigen Rechts
 
-…34
+…122
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 138
@@ -2953,16 +3945,6 @@ Umwandlung nicht verwendeter Emissionsrechte
 1 Emissionsrechte, die in den Jahren 2008–2012 nicht verwendet wurden, werden
 
 am 30. Juni 2014 umgewandelt:
-
-29
-30
-31
-32
-33
-34
-
-40
-
 a.
 
 für EHS-Unternehmen: in Emissionsrechte nach dieser Verordnung;
@@ -2976,6 +3958,17 @@ c.
 
 für die übrigen Unternehmen und Personen: in Bescheinigungen für Emissionsverminderungen im Inland.
 
+2 Unternehmen mit Verminderungsverpflichtung können jederzeit beantragen, dass
+ihre Gutschriften nach Absatz 1 Buchstabe b in Bescheinigungen umgewandelt
+werden.
+
+117
+118
+119
+120
+121
+122
+
 [AS 2005 3581, 2007 2915 Art. 33, 2012 1195]
 [AS 2007 2915, 2009 5945, 2010 953 2167, 2011 17 Art. 6 1945 3331 Anhang 3 Ziff. 15,
 2012 355 Art. 29]
@@ -2984,23 +3977,21 @@ für die übrigen Unternehmen und Personen: in Bescheinigungen für Emissionsver
 [AS 2012 355 1817]
 Die Änderung kann unter AS 2012 7005 konsultiert werden.
 
+55
+
 641.711
-
-CO2-Verordnung
-
-2 Unternehmen mit Verminderungsverpflichtung können jederzeit beantragen, dass
-ihre Gutschriften nach Absatz 1 Buchstabe b in Bescheinigungen umgewandelt
-werden.
-
 Art. 139
 
+Steuern
+
 Übertragung nicht verwendeter Emissionsminderungszertifikate
+aus dem Zeitraum 2008–2012123
 
 1 EHS-Unternehmen,
 
-Unternehmen mit Verminderungsverpflichtung und Kraftwerkbetreiber können beim BAFU beantragen, dass höchstens so viele nicht verwendete Emissionsminderungszertifikate in den Zeitraum 2013–2020 übertragen
-werden, wie sie zur Erfüllung ihrer Pflichten nach dieser Verordnung voraussichtlich
-abgeben können.
+Unternehmen mit Verminderungsverpflichtung und Kraftwerkbetreiber können beim BAFU beantragen, dass höchstens so viele nicht verwendete Emissionsminderungszertifikate aus dem Zeitraum 2008–2012 in den
+Zeitraum 2013–2020 übertragen werden, wie sie zur Erfüllung ihrer Pflichten nach
+dieser Verordnung voraussichtlich abgeben können.124
 
 2 Es können nur Emissionsminderungszertifikate übertragen werden, die den Anfor-
 
@@ -3011,10 +4002,15 @@ derungen nach Artikel 4 entsprechen.
 4 Die Übertragung wird vorrangig den EHS-Unternehmen und den Unternehmen mit
 
 Verminderungsverpflichtung bewilligt.
-5 Nicht übertragene Emissionsminderungszertifikate aus dem Zeitraum 2008–2012
+5 Nicht übertragene Emissionsminderungszertifikate können bis zum 30. April 2015
 
-können bis zum 31. März 2015 zur Erfüllung von Pflichten nach dieser Verordnung
-abgegeben werden, sofern sie den Anforderungen nach Artikel 4 entsprechen.
+zur Erfüllung von Pflichten nach dieser Verordnung abgegeben werden, sofern sie
+den Anforderungen nach Artikel 4 entsprechen.125
+6 Nicht
+
+übertragene Emissionsminderungszertifikate werden nach dem 30. April
+2015 vom BAFU gelöscht.126
+
 Art. 140
 
 Bescheinigungen für Projekte zur Emissionsverminderung im Inland
@@ -3033,6 +4029,9 @@ Berechnung der CO2-Emissionen von Personenwagen
 Personenwagen mit CO2-Emissionen von weniger als 50 g CO2/km werden bei der
 Berechnung der massgebenden CO2-Emissionen von Grossimporteuren wie folgt
 berücksichtigt:
+
+123
+
 a.
 
 2013: 3,5–fach;
@@ -3045,6 +4044,21 @@ c.
 
 2015: 1,5–fach.
 
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+124 Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+125 Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+126 Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+56
+
+641.711
+
+CO2-Verordnung
+
 Art. 142
 
 Teilnahme am EHS
@@ -3054,13 +4068,6 @@ Teilnahme am EHS
 Tätigkeit nach Anhang 6 ausüben, melden dies dem BAFU bis zum 28. Februar
 2013. Sie reichen dem BAFU bis zum 31. Mai 2013 ein Monitoringkonzept nach
 Artikel 51 zur Genehmigung ein.
-
-41
-
-641.711
-
-Steuern
-
 2 Unternehmen, die im Zeitpunkt des Inkrafttretens dieser Verordnung eine Tätigkeit
 
 nach Anhang 7 ausüben, reichen das Gesuch um Teilnahme am EHS bis zum 1. Juni
@@ -3069,13 +4076,7 @@ nach Artikel 51 zur Genehmigung ein.
 3 EHS-Unternehmen, die ab 2013 von der Pflicht zur Teilnahme am EHS ausge-
 
 nommen werden möchten, reichen das Gesuch bis zum 1. Juni 2013 ein.
-Art. 143
-
-Im EHS nicht berücksichtigte ortsfeste Anlagen
-
-Zusätzlich zu den in Artikel 43 Absatz 1 erwähnten Anlagen werden bis zum
-31. Dezember 2014 auch ortsfeste Anlagen, deren Hauptzweck die Entsorgung von
-Siedlungsabfällen nach Artikel 3 Absatz 1 TVA35 ist, nicht berücksichtigt.
+Art. 143127
 Art. 144
 
 Verpflichtung zur Verminderung der Treibhausgasemissionen
@@ -3104,7 +4105,7 @@ die CO2-Abgabe wird nicht zurückerstattet.
 
 2 Absatz 1 gilt nicht für Kraftwerke gemäss dem Geltungsbereich des Bundesbe-
 
-schlusses vom 23. März 200736 über die Kompensation der CO2-Emissionen von
+schlusses vom 23. März 2007128 über die Kompensation der CO2-Emissionen von
 Gaskombikraftwerken.
 Art. 146
 
@@ -3113,43 +4114,80 @@ Rückerstattung der CO2-Abgabe
 1 Die EZV kann die CO2-Abgabe auf Gesuch vorläufig rückerstatten, wenn das
 
 Unternehmen:
-
-35
-36
-
-42
-
 a.
 
 in den Jahren 2008–2012 einer Verminderungsverpflichtung unterlag; und
 
+127
+
+Aufgehoben durch Ziff. I der V vom 8. Okt. 2014, mit Wirkung seit 1. Dez. 2014
+(AS 2014 3293).
+128 AS 2008 5
+
+57
+
+641.711
 b.
+
+Steuern
 
 dem BAFU seine Pflicht zur Teilnahme am EHS ab dem Jahr 2013 gemeldet
 oder ein Gesuch um Festlegung einer Verminderungsverpflichtung oder um
 Teilnahme am EHS ab dem Jahr 2013 eingereicht hat.
-
-SR 814.600
-AS 2008 5
-
-CO2-Verordnung
-
-641.711
 
 2 Erfüllt das Unternehmen die Voraussetzungen für die Teilnahme am EHS nicht
 
 oder wird das Gesuch um Festlegung einer Verminderungsverpflichtung abgelehnt,
 so muss es die vorläufig rückerstatteten Beträge einschliesslich Zinsen nachzahlen.
 
+2a. Abschnitt:129
+Übergangsbestimmungen zur Änderung vom 8. Oktober 2014
+Art. 146a
+
+Bescheinigungen für Emissionsverminderungen im Inland
+
+Das BAFU überträgt Bescheinigungen für Emissionsverminderungen im Inland, die
+es in der vom BAFU geführten Datenbank ausgestellt hat, bis zum 30. Juni 2015 ins
+Emissionshandelsregister.
+Art. 146b
+
+Emissionsminderungszertifikate, die nicht mehr
+ins Emissionshandelsregister eingetragen werden können
+
+1 Emissionsminderungszertifikate nach Artikel 60 Absatz 3, die vor dem Inkraft-
+
+treten der Änderung vom 8. Oktober 2014 im Emissionshandelsregister eingetragen
+worden sind, müssen spätestens bis zum 30. April 2015:
+a.
+
+in ein Emissionshandelsregister einer anderen Vertragspartei nach Anhang B
+des Kyoto-Protokolls130 transferiert werden; oder
+
+b.
+
+nach den Regeln des Kyoto-Protokolls freiwillig gelöscht werden.
+
+2 Emissionsminderungszertifikate nach Artikel 60 Absatz 3, die vor dem 30. April
+
+2015 ablaufen, können durch die entsprechende Anzahl von nach Artikel 4 anrechenbaren Emissionsminderungszertifikaten nach den Regeln des Kyoto-Protokolls
+ersetzt werden.
+3 Abgelaufene Emissionsminderungszertifikate werden gelöscht.
+
 3. Abschnitt: Inkrafttreten
 Art. 147
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
-43
+129
+
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+130 SR 0.814.011
+
+58
 
 641.711
 
-Steuern
+CO2-Verordnung
 
 Anhang 1
 (Art. 1 Abs. 2)
@@ -3198,8 +4236,6 @@ Stickstofftrifluorid
 CO2
 CH4
 N2O
-
-44
 
 Wirkung in CO2eq
 
@@ -3269,11 +4305,13 @@ NF3
 22 800
 17 200
 
+59
+
 641.711
 
-CO2-Verordnung
+Steuern
 
-Anhang 2
+Anhang 2131
 (Art. 4 Abs. 2 Bst. b)
 
 Nicht anrechenbare Emissionsverminderungen im Ausland
@@ -3284,7 +4322,7 @@ Zertifikate über Emissionsverminderungen, die nicht in einem der am wenigsten e
 
 b.
 
-Zertifikate über Emissionsverminderungen, die durch den Einsatz biologischer oder geologischer CO2-Sequestrierung erzielt wurden;
+Zertifikate über Emissionsverminderungen, die aus Projekten zur biologischen CO2-Sequestrierung oder geologischen CO2-Abscheidung und CO2Sequestrierung erzielt wurden;
 
 c.
 
@@ -3293,7 +4331,7 @@ Zertifikate über Emissionsverminderungen, die durch den Einsatz von Wasserkraft
 
 d.
 
-übrige Zertifikate über Emissionsverminderungen, die nicht mittels erneuerbarer Energien oder mittels verbesserter Energieeffizienz bei den Endverbrauchern erzielt wurden;
+übrige Zertifikate über Emissionsverminderungen, die nicht mittels erneuerbarer Energien, mittels verbesserter Energieeffizienz bei den Endverbrauchern oder mittels Methanabfackelung respektive Vermeidung von Methanemissionen bei Deponien, städtischen Abfallverwertungs- oder -verbrennungsanlagen, Verwertung von landwirtschaftlichen Abfällen, Abwasserreinigung oder durch Kompostierung erzielt wurden;
 
 e.
 
@@ -3317,11 +4355,11 @@ der Anrechnung gebieten.
 
 3. Ziffer 1 Buchstabe a gilt nicht für:
 
-37
+131
 
 a.
 
-Emissionsminderungszertifikate aus Projekten nach Artikel 12 des KyotoProtokolls vom 11. Dezember 199737, die vor dem 1. Januar 2013 registriert
+Emissionsminderungszertifikate aus Projekten nach Artikel 12 des KyotoProtokolls vom 11. Dezember 1997132, die vor dem 1. Januar 2013 registriert
 wurden;
 
 b.
@@ -3329,25 +4367,24 @@ b.
 Emissionsminderungszertifikate aus Projekten nach Artikel 6 des KyotoProtokolls vom 11. Dezember 1997 über Emissionsverminderungen, die vor
 dem 1. Januar 2013 erzielt wurden.
 
-SR 0.814.011
+Bereinigt gemäss Ziff. II der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+132 SR 0.814.011
 
-45
+60
 
 641.711
 
-Steuern
+CO2-Verordnung
 
-Anhang 3
-(Art. 5 Bst. a)
+Anhang 3133
+(Art. 5 Abs. 1 Bst. a)
 
 Emissionsverminderungen im Inland,
 für die keine Bescheinigungen ausgestellt werden
-Für ein Projekt zur Emissionsverminderung im Inland werden keine Bescheinigungen ausgestellt, wenn die Emissionsverminderungen erzielt werden durch:
-
-38
-
-46
-
+Für ein Projekt oder Programm zur Emissionsverminderung im Inland werden keine
+Bescheinigungen ausgestellt, wenn die Emissionsverminderungen erzielt werden
+durch:
 a.
 
 den Einsatz von Kernenergie;
@@ -3356,41 +4393,48 @@ b.
 
 den Einsatz biologischer oder geologischer CO2-Sequestrierung; ausgenommen ist die biologische CO2-Sequestrierung in Holzprodukten;
 
+bbis. die Wiedervernässung von Mooren und Feuchtgebieten;
 c.
 
 Forschung und Entwicklung oder Information und Beratung;
 
 d.
 
-den Einsatz von Treibstoffen aus erneuerbaren Rohstoffen, die den Anforderungen des Mineralölsteuergesetzes vom 21. Juni 199638 und der dazugehörigen Ausführungsvorschriften nicht entsprechen;
+den Einsatz von Treibstoffen aus erneuerbaren Rohstoffen, die den Anforderungen des Mineralölsteuergesetzes vom 21. Juni 1996134 und der dazugehörigen Ausführungsvorschriften nicht entsprechen;
 
 e.
 
-Treibstoffwechsel von Benzin- oder Dieselfahrzeugen zu Erdgasfahrzeugen;
-ausgenommen ist der Wechsel ganzer Fahrzeugflotten;
+einen Treibstoffwechsel von Benzin- oder Dieselfahrzeugen zu Erdgasfahrzeugen; ausgenommen ist der Wechsel ganzer Fahrzeugflotten;
 
 f.
 
-Brennstoffwechsel von Erdölheizungen zu Erdgasheizungen bei Gebäuden.
+den Ersatz von fossilen Heizkesseln durch fossile Heizkessel.
 
-SR 641.61
+133
+
+Bereinigt gemäss Ziff. II der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+134 SR 641.61
+
+61
 
 641.711
 
-CO2-Verordnung
+Steuern
 
 Anhang 4
 (Art. 25 Abs. 2)
 
 Berechnung der massgebenden CO2-Emissionen von
 Personenwagen ohne Angaben nach Artikel 24 oder 25 Absatz 1
+
 1
 
 Berechnung der massgebenden CO2-Emissionen
 
 1.1
 
-Benzinmotor und Getriebe mit Handschaltung39:
+Benzinmotor und Getriebe mit Handschaltung135:
 CO2 = 0,047 m + 0,561 p + 56,621
 
 1.2
@@ -3419,7 +4463,7 @@ p:
 2
 
 kombinierte Masse der CO2-Emissionen in g/km
-Leergewicht des Personenwagens nach Artikel 7 VTS40 über die
+Leergewicht des Personenwagens nach Artikel 7 VTS136 über die
 technischen Anforderungen an Strassenfahrzeuge in fahrbereitem
 Zustand in kg
 Motorhöchstleistung in kW
@@ -3428,8 +4472,7 @@ Rundung der CO2-Masse
 
 Die kombinierte CO2-Masse wird wie folgt auf die nächste ganze Zahl gerundet:
 
-39
-40
+135
 
 a.
 
@@ -3441,18 +4484,18 @@ Ist der Wert der ersten Dezimalstelle 5 oder grösser, so wird aufgerundet.
 
 Als handgeschaltet gelten nur Personenwagen mit rein mechanischem Getriebe mit dem
 Code «m?» gemäss Liste der Abkürzungen des ASTRA.
-SR 741.41
+136 SR 741.41
 
-47
+62
+
+CO2-Verordnung
 
 641.711
-
-Steuern
-
-Anhang 541
+Anhang 5
 (Art. 28 Abs. 1)
 
 Berechnung der Zielvorgabe
+
 1
 
 Berechnung der Zielvorgabe für Kleinimporteure
@@ -3473,10 +4516,8 @@ a:
 
 0,0457 (Steigung der Zielwertgerade)
 
-m: Leergewicht des Personenwagens nach Artikel 7 VTS42 über die technischen
-Anforderungen an Strassenfahrzeuge in fahrbereitem Zustand in kg
-Mi,t: durchschnittliches Leergewicht der im Referenzjahr erstmals in Verkehr
-gesetzten Personenwagen des Importeurs i in kg
+m: Leergewicht des Personenwagens nach Artikel 7 VTS137 über die technischen Anforderungen an Strassenfahrzeuge in fahrbereitem Zustand in kg
+Mi,t: durchschnittliches Leergewicht der im Referenzjahr erstmals in Verkehr gesetzten Personenwagen des Importeurs i in kg
 Mt-2:durchschnittliches Leergewicht der in der Schweiz im vorletzten Kalenderjahr vor dem Referenzjahr erstmals in Verkehr gesetzten Personenwagen in
 kg
 
@@ -3501,19 +4542,17 @@ Das durchschnittliche Leergewicht betrug im Jahr:
 
 1492 kg
 
-41
-42
+137
 
-48
-
-Bereinigt gemäss Ziff. I der V des UVEK vom 9. Mai 2014, in Kraft seit 1. Juni 2014
-(AS 2014 1103).
 SR 741.41
 
-CO2-Verordnung
+63
 
 641.711
-Anhang 6
+
+Steuern
+
+Anhang 6138
 (Art. 40 Abs. 1)
 
 Zur Teilnahme am EHS verpflichtete Unternehmen
@@ -3522,7 +4561,10 @@ EHS teilnehmen:
 1.
 
 Verbrennung von fossilen oder teilweise fossilen Energieträgern mit einer
-Gesamtfeuerungswärmeleistung von über 20 MW;
+Gesamtfeuerungswärmeleistung von über 20 MW; ausgenommen ist die
+Verbrennung von fossilen oder teilweise fossilen Energieträgern in ortsfesten Anlagen, deren Hauptzweck die Entsorgung von Siedlungsabfällen
+nach Artikel 3 Absatz 1 der Technischen Verordnung vom 10. Dezember
+1990139 über Abfälle ist;
 
 2.
 
@@ -3564,19 +4606,25 @@ Betrieb von Verbrennungseinheiten mit einer Gesamtfeuerungswärmeleistung von ü
 Produktionskapazität von über 50 t pro Tag;
 11. Herstellung von Kalk oder Brennen von Dolomit oder Magnesit in Drehrohröfen oder in anderen Öfen mit einer installierten Produktionskapazität
 von über 50 t pro Tag;
+
+138
+
+Bereinigt gemäss Ziff. II der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+139 SR 814.600
+
+64
+
+CO2-Verordnung
+
+641.711
+
 12. Herstellung von Glas einschließlich Glasfasern mit einer Schmelzkapazität
 von über 20 t pro Tag;
 13. Herstellung von keramischen Erzeugnissen wie Dachziegeln, Ziegelsteinen,
 feuerfesten Steinen, Fliesen, Steinzeug oder Porzellan durch Brennen mit einer installierten Produktionskapazität von über 75 t pro Tag;
 14. Herstellung von Dämmmaterial aus Mineralwolle unter Verwendung von
 Glas, Stein oder Schlacke mit einer Schmelzkapazität von über 20 t pro Tag;
-
-49
-
-641.711
-
-Steuern
-
 15. Trocknen oder Brennen von Gips oder Herstellung von Gipskartonplatten
 und sonstigen Gipserzeugnissen bei Betrieb von Verbrennungseinheiten mit
 einer Gesamtfeuerungswärmeleistung von über 20 MW;
@@ -3595,14 +4643,14 @@ partielle Oxidation mit einer installierten Produktionskapazität von über 25 t
 pro Tag;
 25. Herstellung von Soda (Na2CO3) und Natriumbicarbonat (NaHCO3).
 
-50
+65
 
 641.711
 
-CO2-Verordnung
+Steuern
 
-Anhang 7
-(Art. 42 Abs. 1 Bst. a und 66 Abs. 1 Bst. a)
+Anhang 7140
+(Art. 42 Abs. 1 Bst. a, 66 Abs. 1 Bst. a und b und 66 Abs. 3 Bst. a und b)
 
 Tätigkeiten, die zur Teilnahme am EHS oder zur
 Abgabebefreiung mit Verminderungsverpflichtung berechtigen
@@ -3616,8 +4664,9 @@ Gewinnung von Steinen und Erden und sonstiger Bergbau;
 
 3.
 
-Herstellung von Nahrungs- und Futtermitteln;
+Verarbeitung von Erzeugnissen der Landwirtschaft und Fischerei zur Herstellung von Nahrungs- und Futtermitteln;
 
+3bis. Mästerei von Schweinen und Geflügel;
 4.
 
 Getränkeherstellung;
@@ -3628,7 +4677,7 @@ Tabakverarbeitung;
 
 6.
 
-Herstellung von Textilien und Wäscherei;
+Herstellung und Reinigung von Textilien;
 
 7.
 
@@ -3637,38 +4686,55 @@ Pellets;
 
 8.
 
-Herstellung von Papier, Pappe und Waren daraus;
+Herstellung von Holzstoff, Zellstoff, Papier, Karton, Pappe, Erzeugnisse aus
+Papier und Karton wie Wellpapier, Verpackungsmittel, Hygieneartikel und
+Tapeten, Herstellung von trocknungsintensiven Druckerzeugnissen (ohne
+Drucken von Zeitungen, Lichtpausen und Reprographie);
 
 9.
 
 Kokerei und Mineralölverarbeitung;
 
-10. Herstellung von chemischen und pharmazeutischen Erzeugnissen;
+10. Herstellung von chemischen und pharmazeutischen Erzeugnissen sowie die
+dazugehörige Technologieentwicklung;
 11. Herstellung von Kunststoffwaren;
-12. Herstellung von Glas, Glaswaren und Keramik, sowie Verarbeitung von
-Steinen und Erden (ohne Be- und Verarbeitung von Naturwerksteinen und
-Natursteinen);
+12. Herstellung von Glas, Glaswaren und Keramik, Verarbeitung von Steinen
+und Erden (ohne Be- und Verarbeitung von Naturwerksteinen und Natursteinen) sowie Herstellung von Asphaltprodukten;
 13. Metallerzeugung und -bearbeitung, Oberflächenveredelung und Wärmebehandlung sowie Lackieren von Carrosserien, ausgenommen in mechanischen
 Werkstätten und Schlossereien;
 14. Herstellung von Heizkörpern, Schmiede- und Stanzteilen, Drahtwaren, Ketten und Federn;
 15. Herstellung von Generatoren, Transformatoren, elektrischen Haushaltgeräten und elektrischen Drähten und Kabeln;
 16. Herstellung von Uhren;
-17. Herstellung von Maschinen für Tätigkeiten nach Ziffer 1–16, sowie Pumpen,
-Kompressoren, Automobilen und Motoren;
+
+140
+
+66
+
+Bereinigt gemäss Ziff. II der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+CO2-Verordnung
+
+641.711
+
+17. Herstellung von Maschinen für Tätigkeiten nach den Ziffern 1–16, von
+Pumpen, Kompressoren, Automobilen, sonstigen Fahrzeugen und Motoren;
 18. Betrieb von Bädern, Kunsteisbahnen, touristisch genutzten Hotels und
 dampfbetriebenen Schiffen;
 19. Lagerbetrieb in Verteilzentralen;
-20. Produktion von Wärme oder Kälte (allenfalls gekoppelt mit der Produktion
-von Strom), die in regionale Fernwärme- und Fernkältenetze eingespeist
-oder an Unternehmen geliefert wird, die Tätigkeiten nach Ziffer 1–19 ausüben.
+20. Produktion von fossil erzeugter Wärme oder Kälte, allenfalls gekoppelt mit
+der Produktion von Strom, die in regionale Fernwärme- und Fernkältenetze
+eingespeist oder an Unternehmen geliefert wird, die Tätigkeiten nach den
+Ziffern 1–19 und 21 ausüben;
+21. Reinigung von Fässern, Containern und anderen Gebinden, die im Zusammenhang mit Tätigkeiten nach diesem Anhang verwendet werden.
 
-51
+67
 
 641.711
 
 Steuern
 
-Anhang 8
+Anhang 8141
 (Art. 45 Abs. 1)
 
 Berechnung der maximal zur Verfügung stehenden Menge
@@ -3690,23 +4756,32 @@ Summe der im Durchschnitt im Zeitraum 2009–2011 jährlich
 ausgestossenen Treibhausgase in Bezug auf die ortsfesten Anlagen und die Treibhausgasemissionen, die ab 2013 neu im EHS
 berücksichtigt werden
 
-2. Die Menge nach Ziffer 1 wird 2015 unter Einbezug der Anlagen nach Artikel 143
-neu berechnet.
+2. Die Menge nach Ziffer 1 wird gesenkt, falls ein EHS-Unternehmen die von ihm
+benötigte Wärme, die es aus fossilen Energieträgern erzeugt hat, neu von einem
+fossil-thermischen Kraftwerk nach Artikel 22 des CO2-Gesetzes bezieht.
 
-52
+141
+
+68
+
+Bereinigt gemäss Ziff. II der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
 
 641.711
 
 CO2-Verordnung
 
-Anhang 9
-(Art. 46 Abs. 1)
+Anhang 9142
+(Art. 46 Abs. 1 und 46c Abs. 3)
 
 Berechnung der kostenlos zugeteilten Emissionsrechte
+
 1
-1.1
 
 Benchmarks
+
+1.1
+
 Die Menge der jährlich kostenlos zugeteilten Emissionsrechte wird basierend auf den folgenden Produktbenchmarks berechnet:
 
 Produkt
@@ -3745,10 +4820,6 @@ Ungestrichenes Feinpapier
 Gestrichenes Feinpapier
 Tissuepapier
 Testliner und Fluting
-Ungestrichener Karton
-Gestrichener Karton
-Salpetersäure
-Adipinsäure
 
 0,286
 0,171
@@ -3779,11 +4850,13 @@ Adipinsäure
 0,318
 0,334
 0,248
-0,237
-0,273
-0,302
-2,79
-53
+
+142
+
+Bereinigt gemäss Ziff. II der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+69
 
 641.711
 
@@ -3796,6 +4869,10 @@ Produktbenchmark
 pro Tonne hergestellter
 Produkte)
 
+Ungestrichener Karton
+Gestrichener Karton
+Salpetersäure
+Adipinsäure
 Vinylchloridmonomer (VCM)
 Phenol/ Aceton
 S-PVC
@@ -3816,6 +4893,10 @@ Wasserstoff
 Synthesegas
 Ethylenoxid und Ethylenglycole
 
+0,237
+0,273
+0,302
+2,79
 0,204
 0,266
 0,085
@@ -3861,7 +4942,12 @@ Menge der jährlich kostenlos zugeteilten Emissionsrechte basierend auf dem
 Für die Produktion von Strom werden keine Emissionsrechte kostenlos
 zugeteilt.
 
-54
+1.6
+
+Für die bei der Herstellung von Salpetersäure angefallene Wärme werden
+keine Emissionsrechte kostenlos zugeteilt.
+
+70
 
 641.711
 
@@ -3869,52 +4955,188 @@ CO2-Verordnung
 
 2
 
-Anpassungsfaktoren
+Allgemeine Berechnung der kostenlosen Zuteilung der
+Emissionsrechte
 
-Für Sektoren und Teilsektoren, die nicht im Anhang des Beschlusses 2010/2/EU43
-aufgeführt sind, werden die nach Ziffer 1 berechneten Mengen mit den folgenden
-Anpassungsfaktoren multipliziert:
 2.1
 
-für das Jahr 2013: 0,8
+Die kostenlose Zuteilung wird pro Zuteilungselement für jedes Jahr der
+Teilnahme am EHS unter Vorbehalt von Ziffer 4 gemäss folgender Formel
+berechnet:
+Zuteilungi = BM * AR * AFi * SKFi
+Zuteilungi
+
+Zuteilung im Jahr i
+
+BM
+
+Benchmark
+
+AR
+
+Aktivitätsrate (auf den entsprechenden Benchmark bezogen)
+
+AFi
+
+Anpassungsfaktor im Jahr i gemäss Anhang 9 Ziffer 3
+
+SKFi
+
+Sektorübergreifender Korrekturfaktor im Jahr i
 
 2.2
 
-für das Jahr 2014: 0,7286
+Der Benchmark wird pro Zuteilungselement auf Basis der in den Ziffern 1.2–1.4 beschriebenen Benchmark-Hierarchie bestimmt.
 
 2.3
 
-für das Jahr 2015: 0,6571
+Die Aktivitätsrate bezieht sich auf den jeweiligen Benchmark. Sie wird bei
+der Erstzuteilung für jedes Zuteilungselement festgelegt und bei jeder wesentlichen Kapazitätsänderung angepasst. Die Aktivitätsrate entspricht für
+die Erstzuteilung in der Regel dem Median der Jahreswerte in den Jahren
+2005–2008 oder 2009–2010. Liegt keine ausreichend lange, repräsentative
+Bezugsperiode zur Herleitung der Aktivitätsrate vor oder ist eine wesentliche Kapazitätsänderung erfolgt, so werden für die Herleitung der für die
+Zuteilung relevanten Aktivitätsrate die installierte Kapazität sowie ein massgeblicher Auslastungsfaktor beigezogen.
 
 2.4
 
+Die installierte Kapazität einer Anlage bezieht sich auf die von der Anlage
+betroffenen Zuteilungselemente. Sie ist eine Grösse, die dazu dient, die Wesentlichkeit von Kapazitätsänderungen zu beurteilen und die kostenlose Zuteilung von neuen Anlagen und von wesentlich geänderten Anlagen zu berechnen. Das BAFU berechnet die installierte Kapazität einer Anlage auf der
+Basis der zwei höchsten Monatsaktivitätsraten eines vorgegebenen Zeitraums.
+
+3
+
+Anpassungsfaktoren
+
+3.1
+
+Für Sektoren und Teilsektoren, die nicht im Anhang des Beschlusses
+2010/2/EU143 aufgeführt sind, werden die nach den Ziffern 2 und 4 berechneten Mengen mit den folgenden Anpassungsfaktoren multipliziert:
+
+143
+
+Beschluss 2010/2/EU der Kommission vom 24. Dezember 2009 zur Festlegung eines
+Verzeichnisses der Sektoren und Teilsektoren, von denen angenommen wird, dass sie einem erheblichen Risiko einer Verlagerung von CO2-Emissionen ausgesetzt sind, gemäss
+der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates,
+ABl. L 1 vom 5.1.2010, S. 10; zuletzt geändert durch Beschluss 2014/9/EU,
+ABl. L 9 vom 14.1.2014, S. 9.
+
+71
+
+641.711
+3.1.1
+3.1.2
+3.1.3
+3.1.4
+3.1.5
+3.1.6
+3.1.7
+3.1.8
+
+Steuern
+
+für das Jahr 2013: 0,8
+für das Jahr 2014: 0,7286
+für das Jahr 2015: 0,6571
 für das Jahr 2016: 0,5857
-
-2.5
-
 für das Jahr 2017: 0,5143
-
-2.6
-
 für das Jahr 2018: 0,4429
-
-2.7
-
 für das Jahr 2019: 0,3714
-
-2.8
-
 für das Jahr 2020: 0,3
 
-43
+3.2
 
-Beschluss 2010/2/EU der Kommission vom 24. Dez. 2009 zur Festlegung eines Verzeichnisses der Sektoren und Teilsektoren, von denen angenommen wird, dass sie einem
-erheblichen Risiko einer Verlagerung von CO2-Emissionen ausgesetzt sind, gemäss der
-Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates, ABl. L 1 vom
-5.1.2010, S. 10; zuletzt geändert durch Beschluss 2012/498/EU, ABl. L 241 vom
-17.09.2012, S. 52.
+Liefert ein EHS-Unternehmen Wärme an Dritte, so ist der Anpassungsfaktor
+des Wärmebezügers massgebend.
 
-55
+4
+
+Besondere Anpassungsfaktoren bei mit Brennstoffen und
+Strom betriebenen Produktionsprozessen
+
+4.1
+
+Für indirekte Emissionen aus verwendetem Strom werden keine kostenlose
+Emissionsrechte zugeteilt. Bei Benchmarks von Produktionsprozessen, die
+sowohl mit Brennstoffen als auch mit Strom betrieben werden können, wird
+für die indirekten Emissionen aus dem verwendeten Strom 0,465 t CO2 pro
+MWh abgezogen.
+Die Menge der jährlich kostenlos zugeteilten Emissionsrechte wird in diesen
+Fällen wie folgt berechnet:
+Zuteilungi = (Edirekt/(Edirekt+Eindirekt))*BM * AR * AFi * SKFi
+
+72
+
+Zuteilungi
+
+Zuteilung im Jahr i
+
+Edirekt
+
+Direkte Emissionen innerhalb des entsprechenden Zuteilungselements mit Produktbenchmark in der gewählten
+Bezugsperiode. Darin enthalten sind die Emissionen aus der
+innerhalb des Zuteilungselements konsumierten Wärme, die
+direkt von anderen EHS-Unternehmen bezogen wurde.
+
+Eindirekt
+
+Indirekte Emissionen aus der innerhalb des entsprechenden
+Zuteilungselements mit Produktbenchmark konsumierten
+Wärme, die von Dritten ausserhalb des EHS bezogen wurde, sowie aus dem innerhalb des Zuteilungselements konsumierten Strom in der gewählten Bezugsperiode.
+
+BM
+
+Benchmark
+
+AR
+
+Aktivitätsrate (auf den entsprechenden Benchmark bezogen)
+
+AFi
+
+Anpassungsfaktor im Jahr i gemäss Anhang 9, Ziffer 3
+
+SKFi
+
+Sektorübergreifender Korrekturfaktor im Jahr i
+
+CO2-Verordnung
+
+4.2
+
+641.711
+
+Produktionsprozesse, die von folgenden Produktbenchmarks erfasst sind,
+können sowohl mit Brennstoffen als auch mit Strom betrieben werden:
+4.2.1
+Raffinerieprodukte
+4.2.2
+Im Elektrolichtbogenverfahren gewonnener Kohlenstoffstahl
+4.2.3
+Im Elektrolichtbogenverfahren gewonnener hochlegierter Stahl
+4.2.4
+Eisenguss
+4.2.5
+Mineralwolle
+4.2.6
+Gipskarton
+4.2.7
+Industrieruss («Carbon Black»)
+4.2.8
+Ammoniak
+4.2.9
+Steamcracken
+4.2.10
+Aromaten
+4.2.11
+Styrol
+4.2.12
+Wasserstoff
+4.2.13
+Synthesegas
+4.2.14
+Ethylenoxid und Ethylenglycole
+
+73
 
 641.711
 
@@ -3924,21 +5146,14 @@ Anhang 10
 (Art. 86 Abs. 1 und 89 Abs. 2)
 
 Treibstoffe, deren CO2-Emissionen kompensiert werden müssen
-Zolltarifnummer44
-
-2710. 1211
-ex 2710. 1211
+Zolltarifnummer144
 
 Warenbezeichnung
 
 Emissionsfaktor
 t CO2 je 1000 kg
 
-Emissionsfaktor
-t CO2 je TJ
-
-Emissionsfaktor
-t CO2 je m3
+2710. 1211
 
 Benzin und seine
 Fraktionen, ohne
@@ -3947,24 +5162,6 @@ Flugbenzin
 
 3.14
 
-73.90
-
-2.34
-
-3.17
-
-72.50
-
-2. 27
-
-bei einem Heizwert
-(Hu) von 43.7 MJ/kg
-
-bei einer Dichte*
-von 744 kg/m3
-bei einer Dichte*
-von 715 kg/m3
-
 2710. 1911
 
 Petroleum, inkl.
@@ -3972,19 +5169,11 @@ Flugpetrol
 
 3.15
 
-73.20
-
-2.52
-
 2710. 1912
 
 Dieselöl
 
 3.15
-
-73.60
-
-2.63
 
 2711. 1110
 
@@ -3992,28 +5181,18 @@ Erdgas verflüssigt
 
 2.56
 
-55.0
-
-1.15
-
 2711. 2110
 
 Erdgas in gasförmigem Zustand
 
 2.56
 
-55.0
-
-0.002
-
 LPG (Butan,
 Propan)
 
 3.01
 
-65.50
-
-1.63
+ex 2710. 1211
 
 ex 2711
 
@@ -4025,15 +5204,52 @@ bei 15 °C
 bei –161.5 °C
 bei 0 °C, 1 bar
 
-44
+144
 
 SR 632.10 Anhang
 
-56
+74
+
+3.17
+
+Emissionsfaktor
+t CO2 je TJ
+
+Emissionsfaktor
+t CO2 je m3
+
+73.90
+
+2.34
+
+72.50
+
+2. 27
+
+73.20
+
+2.52
+
+73.60
+
+2.63
+
+55.0
+
+1.15
+
+55.0
+
+0.002
+
+65.50
+
+1.63
 
 bei einem Heizwert
 (Hu) von 42.5 MJ/kg
-
+bei einem Heizwert
+(Hu) von 43.7 MJ/kg
 bei einem Heizwert
 (Hu) von 43.0 MJ/kg
 bei einem Heizwert
@@ -4045,6 +5261,10 @@ bei einem Heizwert
 bei einem Heizwert
 (Hu) von 46.0 MJ/kg
 
+bei einer Dichte*
+von 744 kg/m3
+bei einer Dichte*
+von 715 kg/m3
 bei einer Dichte*
 von 800 kg/m3
 bei einer Dichte*
@@ -4059,12 +5279,14 @@ von 540 kg/m3
 CO2-Verordnung
 
 641.711
-Anhang 1145
+Anhang 11145
 (Art. 94 Abs. 2)
 
 Tarif der CO2-Abgabe auf Brennstoffen:
 60 Franken pro Tonne CO2
-Zolltarifnummer46 Warenbezeichnung
+Zolltarifnummer146
+
+Warenbezeichnung
 
 Abgabesatz
 Fr.
@@ -4143,16 +5365,15 @@ je 1000 kg
 
 – – – – – mittel und schwer
 
-45
-46
-
 190.20
+
+145
 
 Fassung gemäss Ziff. II der V des UVEK vom 7. Nov. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3841).
-SR 632.10 Anhang
+146 SR 632.10 Anhang
 
-57
+75
 
 641.711
 
@@ -4249,7 +5470,7 @@ bei 15 °C
 0090
 …
 
-58
+76
 
 Biodiesel und seine Mischungen, keine Erdöle oder Öle aus
 bituminösen Mineralien enthaltend oder mit einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von
