@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "172.310"
 title: "Personalverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/2464/de"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/2465/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/824"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 1
 
 172.310
@@ -18,7 +18,7 @@ Personalverordnung (PeV)
 vom 30. November 19981
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
-gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+gestützt auf Art. 29 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -62,14 +62,14 @@ Art. 3
 
 Aufgaben, Kompetenzen und Verantwortung im Personalbereich liegen bei der
 Standeskommission.
-
-1 Mit Revisionen vom 23. Juni 2003, 27. Juni 2005, 20. November 2006 und 24. Juni 2013.
-2 Titel abgeändert durch GrRB vom 23. Juni 2003.
+1 Mit Revisionen vom 23. Juni 2003, 27. Juni 2005, 20. November 2006, 24. Juni 2013 und 1. Dezember 2014.
+2 Titel abgeändert durch GrRB vom 23. Juni 2003. Ingress abgeändert durch GrRB vom 1. Dezember
+2014.
 3 Abgeändert (Abs. 3) durch GrRB vom 23. Juni 2003.
 
 Zuständigkeit
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 172.310
 
@@ -138,7 +138,7 @@ und Mitarbeiter zur Wohnsitznahme im Kanton verpflichten.
 
 Sie kann die Wohnsitzpflicht vertraglich vereinbaren.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 3
 
 172.310
@@ -205,7 +205,7 @@ Bezahlter Urlaub
 
 1 Abgeändert (Abs. 1 lit. a-d) durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 172.310
 
@@ -279,7 +279,7 @@ Die Mitarbeiterinnen und Mitarbeiter sind zur Verschwiegenheit über amtliche An
 Die Mitarbeiterinnen und Mitarbeiter dürfen für ihre amtlichen Tätigkeiten für sich
 oder andere weder Geld, geldwerte Leistungen, noch Geschenke noch sonstige
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 5
 
 172.310
@@ -351,7 +351,7 @@ Bedingungen gestellt, eingeschränkt oder aufgehoben werden.
 
 Nebenbeschäftigung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 172.310
 
@@ -420,7 +420,7 @@ den darauf entfallenden Lohn zu entrichten, samt einer angemessenen Vergütung
 für ausfallenden Naturallohn, sofern das Arbeitsverhältnis mehr als drei Monate
 gedauert hat oder für mehr als drei Monate eingegangen worden ist.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 172.310
 
@@ -489,7 +489,7 @@ Lohnfortzahlung
 bei Militär- , Rotkreuz-, Zivil- und
 Zivilschutzdienst
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 172.310
 
@@ -552,7 +552,7 @@ Versicherungskasse.
 
 1 Neue Fassung durch GrRB vom 27. Juni 2005 (Inkrafttreten: 1. Juli 2005).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 9
 
 172.310
@@ -603,7 +603,7 @@ durch Verordnung über die Kantonale Versicherungskasse vom 24. Juni 2013 (Inkra
 
 Kündigungsfristen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 172.310
 
