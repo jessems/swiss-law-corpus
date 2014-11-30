@@ -3,82 +3,107 @@ jurisdiction: "AI"
 number: "172.110"
 title: "Verordnung über die Departemente"
 lang: "de"
-version: "2013-03-25"
-source: "https://www.lexfind.ch/tolv/3873/de"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/188535/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1131"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
-1
+Kanton Appenzell Innerrhoden
 
 172.110
 
-Verordnung
-über die Departemente (DepV)
-vom 26. März 20011
-
+Verordnung über die Departemente *
+(DepV)
+vom 26. März 2001 (Stand 1. Dezember 2014)
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+gestützt auf Art. 29 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
+1872, *
 beschliesst:
-l. Gliederung der Departemente
+
+I. Gliederung der Departemente
 Art. 1
+Die Kantonsverwaltung wird in die folgenden sieben Departemente gegliedert:
 1
 
-Die Kantonsverwaltung wird in die folgenden sieben Departemente gegliedert:
-– Bau und Umwelt (BUD)
-– Erziehung (ED)
-– Finanzen (FD)
-– Gesundheit und Soziales (GSD)
-– Justiz, Polizei und Militär (JPMD)
-– Land- und Forstwirtschaft (LFD)
-– Volkswirtschaft (VD)
+a)
+b)
+c)
+d)
+e)
+f)
+g)
 2
+
+Bau und Umwelt (BUD)
+Erziehung (ED)
+Finanzen (FD)
+Gesundheit und Soziales (GSD)
+Justiz, Polizei und Militär (JPMD)
+Land- und Forstwirtschaft (LFD)
+Volkswirtschaft (VD)
 
 Die Ratskanzlei (RK) ist die Stabsstelle der Standeskommission.
+
 II. Hauptaufgaben der Departemente und der Ratskanzlei
-Art. 23
+Art. 2
+1
 
 Bau und Umwelt
-Bau
-– Bau und Unterhalt der Staatsstrassen
-– Bau und Unterhalt kantonaler Hochbauten des Verwaltungsvermögens
-– Raum-, Richt- und Zonenplanung mit Ortsbildschutz
-– Fuss- und Wanderwege
-– Wasserbau und Naturgefahren
-– Energiewesen
-1 Mit Revisionen vom 24. Februar 2003, 23. Juni 2003, 26. Februar 2007, 26. November 2007,
-19. Oktober 2009, 3. Dezember 2012 und 25. März 2013.
-2 Titel abgeändert durch GrRB vom 23. Juni 2003.
-3 Abgeändert (Abschnitt Bau) durch GrRB vom 3. Dezember 2012. Abgeändert (Abschnitt Umwelt)
-durch GrRB vom 25. März 2013.
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Aufgaben Bau *
+
+a)
+b)
+c)
+
+Bau und Unterhalt der Staatsstrassen
+Bau und Unterhalt kantonaler Hochbauten des Verwaltungsvermögens
+Raum-, Richt- und Zonenplanung mit Ortsbildschutz
+1
+
+* vgl. Änderungstabelle am Schluss des Erlasses
 
 172.110
-
-–
-
+d)
+e)
+g)
+h)
 2
 
+Fuss- und Wanderwege
+Wasserbau und Naturgefahren
+Energiewesen
 Seilbahnen und Skilifte
 
-Umwelt
-– Gewässerschutz (inkl. Bau, Betrieb und Unterhalt)
-– Umweltschutz (inkl. Bau, Betrieb und Unterhalt)
-– Schadendienst
-– Jagd und Fischerei
-Art. 31
+Aufgaben Umwelt *
+
+a)
+b)
+c)
+d)
+
+Gewässerschutz (inkl. Bau, Betrieb und Unterhalt)
+Umweltschutz (inkl. Bau, Betrieb und Unterhalt)
+Schadendienst
+Jagd und Fischerei
+
+Art. 3
+1
+
 Erziehung
-–
-–
-–
-–
-–
-–
-–
-–
-–
+
+Aufgaben
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i) *
 
 Volksschule
 Mittelschule
@@ -89,20 +114,25 @@ Stipendien
 Kultur
 Sport
 Kultus
-Art. 42
+
+Art. 4 *
+1
 
 Finanzen
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+
+Aufgaben
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+2
+
+Kanton Appenzell Innerrhoden
 
 Finanzverwaltung
 Rechnungswesen
@@ -112,150 +142,223 @@ Finanzausgleich
 Verwaltung des Finanzvermögens, sofern nicht ein anderes Departement zuständig ist.
 Versicherungen für Kanton, einschliesslich Pensionskasse für Staatsangestellte
 Steuerverwaltung
+
+Kanton Appenzell Innerrhoden
+i)
+j)
+k)
+
 Grundstückschatzungen
 Informatik und Telefonie
 Personal- und Lohnwesen
 
-1 Ergänzt durch GrRB vom 3. Dezember 2012.
-2 Abgeändert durch GrRB vom 3. Dezember 2012.
+Art. 5 *
+1
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+e)
+f)
+g)
+h)
+i)
+j)
+
+Gesundheitsvorsorge und -aufsicht
+Spitäler, Alters- und Pflegeheime
+Alterspflege
+Zusammenarbeit mit ausserkantonalen Krankenanstalten und Pflegeheimen
+Schularzt- und Schulzahnarztdienst
+Krankentransporte
+SPITEX
+Drogen- und Suchtberatung
+Lebensmittelkontrolle
+Vollzugsaufgaben KVG
+
+Aufgaben Soziales *
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+Sozialversicherungen
+Öffentliche Fürsorge
+Kindes- und Erwachsenenschutz
+Heimaufsicht
+Asylbetreuung inkl. baulicher Unterhalt Asylzentrum
+Flüchtlingsfürsorge
+
+Art. 6 *
+1
+
+Gesundheit und Soziales
+
+Aufgaben Gesundheit
+
+a)
+b)
+c)
+d)
+
+2
+
+172.110
+
+Justiz, Polizei und Militär
+
+Aufgaben Justiz *
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+Administration der Gerichte, Gerichtskanzleien, der Staatsanwaltschaft und der Jugendanwaltschaft, soweit diese nicht selbst zuständig sind.
+Strafvollzug
+Bewährungshilfe
+Opferhilfe
+Eichwesen
+Zivilstandswesen
 3
 
 172.110
+g) *
+2
 
-Art. 51
-Gesundheit und Soziales
-Gesundheit
-– Gesundheitsvorsorge und -aufsicht
-– Spital und Pflegeheim Appenzell
-– Alterspflege
-– Zusammenarbeit mit ausserkantonalen Krankenanstalten und Pflegeheimen
-– Schularzt- und Schulzahnarztdienst
-– Krankentransporte
-– SPITEX
-– Drogen- und Suchtberatung
-– Lebensmittelkontrolle
-– Vollzugsaufgaben KVG
-Soziales
-– Sozialversicherungen
-– Öffentliche Fürsorge
-– Kindes- und Erwachsenenschutz
-– Heimaufsicht
-– Asylbetreuung inkl. baulicher Unterhalt Asylzentrum
-– Flüchtlingsfürsorge
-Art. 62
-Justiz, Polizei und Militär
-Justiz
-– Administration der Gerichte, Gerichtskanzleien, der Staatsanwaltschaft und der
-Jugendanwaltschaft, soweit diese nicht selbst zuständig sind.
-– Strafvollzug
-– Bewährungshilfe
-– Opferhilfe
-– Eichwesen
-– Zivilstandswesen
-– Bürgerrecht
-Polizei
-– Kantonspolizei
-– Strassenverkehr (ohne Strassenbau und -unterhalt)
+Bürgerrecht
 
-1 Abgeändert (Abschnitt Soziales) durch GrRB vom 26. November 2007 (Inkrafttreten: 1. Januar
-2008). Abgeändert durch GrRB vom 3. Dezember 2012.
-2 Abgeändert durch GrRB vom 24. Februar 2003. Abgeändert (Abschnitt Justiz) durch GrRB vom
-26. November 2007 (Inkrafttreten: 1. Januar 2008). Abgeändert (Abschnitt Polizei) durch GrRB vom
-19. Oktober 2009. Ergänzt (Abschnitt Justiz) durch GrRB vom 3. Dezember 2012.
+Aufgaben Polizei *
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+a)
+b)
+c)
+d)
+3
 
-172.110
-
-–
-–
-
-4
-
-Einwohnerkontrolle / Niederlassung und Aufenthalt / Asylwesen / Passwesen /
-Integration
+Kantonspolizei
+Strassenverkehr (ohne Strassenbau und -unterhalt)
+Einwohnerkontrolle / Niederlassung und Aufenthalt / Asylwesen /
+Passwesen / Integration
 Gewerbepolizei
 
+Aufgaben Militär
+
+a)
+b)
+c)
+
 Militär
-– Militär
-– Zivilschutz
-– Kantonaler Führungsstab
-Art. 71
+Zivilschutz
+Kantonaler Führungsstab
+
+Art. 7 *
+1
+
+Förderung / Unterstützung
+Milchwirtschaft
+Meliorationen
+Betriebsberatung
+Boden- und Pachtrecht
+Veterinärwesen /Tierseuchenbekämpfung
+Tierschutz
+Landwirtschaftliche Berufsschule und -bildung
+Landwirtschaftliche Liegenschaften
+Natur- und Landschaftsschutz
+
+Aufgaben Forstwirtschaft
+
+a)
+b)
+c)
+d)
+
+Forstwesen
+Staatswaldungen
+Forstwirtschaftliche Schulen
+Vermessungswesen
+
+Art. 8 *
+1
+
+Volkswirtschaft *
+
+Aufgaben
+
+a)
+b)
+4
+
 Land- und Forstwirtschaft
-Landwirtschaft
-– Förderung / Unterstützung
-– Milchwirtschaft
-– Meliorationen
-– Betriebsberatung
-– Boden- und Pachtrecht
-– Veterinärwesen /Tierseuchenbekämpfung
-– Tierschutz
-– Landwirtschaftliche Berufsschule und -bildung
-– Landwirtschaftliche Liegenschaften
-– Natur- und Landschaftsschutz
-Forstwirtschaft
-– Forstwesen
-– Staatswaldungen
-– Forstwirtschaftliche Schulen
-– Vermessungswesen
-Art. 82
-Volkswirtschaft
-–
-–
-–
-–
-–
-–
-–
-–
+
+Aufgaben Landwirtschaft
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+2
+
+Kanton Appenzell Innerrhoden
 
 Wirtschaftspolitik und Wirtschaftsförderung
 Handelsregister
+
+Kanton Appenzell Innerrhoden
+c)
+d) *
+e)
+f)
+g)
+h)
+i)
+j)
+k)
+l)
+m)
+
 Neue Regionalpolitik
 Stiftungsaufsicht
 Öffentlicher Verkehr
 Tourismus
 Arbeitsamt und Arbeitsvermittlung
 Konkursamt
-
-1 Ergänzt durch GrRB vom 3. Dezember 2012.
-2 Abgeändert durch GrRB vom 24. Februar 2003 und 26. Februar 2007 (vierte Lemma). Abgeändert
-durch GrRB vom 3. Dezember 2012.
-
-Gesetzessammlung Appenzell I. Rh. – März 2013
-5
-
-–
-–
-–
-–
-–
-
-172.110
-
 Betreibungsämter
 Grundbuchämter
 Erbschaftsämter
 Wohnbau- und Eigentumsförderung
 Wirtschaftliche Landesversorgung
-Art. 91
+
+Art. 9 *
+1
+
+172.110
 
 Ratskanzlei
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
-Vorbereitung und Protokollierung der Sitzungen des Grossen Rates, des Büros
-und der Standeskommission
+Aufgaben
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+
+Vorbereitung und Protokollierung der Sitzungen des Grossen Rates,
+des Büros und der Standeskommission
 Rechtsdienst
 Informationsdienst
 Abstimmungen und Wahlen
@@ -265,11 +368,429 @@ Kantonsbibliothek
 Schlichtungsstelle für Mietverhältnisse
 Organisation von Anlässen
 Weibeldienst und Materialzentrale
-Art. 10
 
-Aufgaben, die unter den Art. 2 bis 9 nicht aufgeführt sind, werden von der Standeskommission zugewiesen.
-Art. 112
+Art. 10
+Aufgaben, die unter den Art. 2 bis 9 nicht aufgeführt sind, werden von der
+Standeskommission zugewiesen.
+1
+
+Art. 11 *
+1
+
 Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
 
-1 Abgeändert durch GrRB vom 3. Dezember 2012.
-2 Abgeändert durch GrRB vom 23. Juni 2003.
+5
+
+172.110
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+26.03.2001
+
+26.03.2001
+
+Erlass
+
+Erstfassung
+
+-
+
+24.02.2003
+
+24.02.2003
+
+Art. 6
+
+geändert
+
+-
+
+24.02.2003
+
+24.02.2003
+
+Art. 8
+
+geändert
+
+-
+
+23.06.2003
+
+23.06.2003
+
+Erlasstitel
+
+geändert
+
+-
+
+23.06.2003
+
+23.06.2003
+
+Art. 11
+
+geändert
+
+-
+
+26.02.2007
+
+26.02.2007
+
+Art. 8 Abs. 1, d)
+
+geändert
+
+-
+
+26.11.2007
+
+01.01.2008
+
+Art. 5 Abs. 2
+
+geändert
+
+-
+
+26.11.2007
+
+01.01.2008
+
+Art. 6 Abs. 1
+
+geändert
+
+-
+
+19.10.2009
+
+19.10.2009
+
+Art. 6 Abs. 2
+
+geändert
+
+-
+
+03.12.2012
+
+03.12.2012
+
+Art. 2 Abs. 1
+
+geändert
+
+-
+
+03.12.2012
+
+03.12.2012
+
+Art. 3 Abs. 1, i)
+
+eingefügt
+
+-
+
+03.12.2012
+
+03.12.2012
+
+Art. 4
+
+geändert
+
+-
+
+03.12.2012
+
+03.12.2012
+
+Art. 5
+
+geändert
+
+-
+
+03.12.2012
+
+03.12.2012
+
+Art. 6 Abs. 1, g)
+
+eingefügt
+
+-
+
+03.12.2012
+
+03.12.2012
+
+Art. 7
+
+geändert
+
+-
+
+03.12.2012
+
+03.12.2012
+
+Art. 8
+
+Titel geändert
+
+-
+
+03.12.2012
+
+03.12.2012
+
+Art. 9
+
+geändert
+
+-
+
+25.03.2013
+
+25.03.2013
+
+Art. 2 Abs. 2
+
+geändert
+
+-
+
+01.12.2014
+
+01.12.2014
+
+Ingress
+
+geändert
+
+-
+
+6
+
+172.110
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+26.03.2001
+
+26.03.2001
+
+Erstfassung
+
+-
+
+Erlasstitel
+
+23.06.2003
+
+23.06.2003
+
+geändert
+
+-
+
+Ingress
+
+01.12.2014
+
+01.12.2014
+
+geändert
+
+-
+
+Art. 2 Abs. 1
+
+03.12.2012
+
+03.12.2012
+
+geändert
+
+-
+
+Art. 2 Abs. 2
+
+25.03.2013
+
+25.03.2013
+
+geändert
+
+-
+
+Art. 3 Abs. 1, i)
+
+03.12.2012
+
+03.12.2012
+
+eingefügt
+
+-
+
+Art. 4
+
+03.12.2012
+
+03.12.2012
+
+geändert
+
+-
+
+Art. 5
+
+03.12.2012
+
+03.12.2012
+
+geändert
+
+-
+
+Art. 5 Abs. 2
+
+26.11.2007
+
+01.01.2008
+
+geändert
+
+-
+
+Art. 6
+
+24.02.2003
+
+24.02.2003
+
+geändert
+
+-
+
+Art. 6 Abs. 1
+
+26.11.2007
+
+01.01.2008
+
+geändert
+
+-
+
+Art. 6 Abs. 1, g)
+
+03.12.2012
+
+03.12.2012
+
+eingefügt
+
+-
+
+Art. 6 Abs. 2
+
+19.10.2009
+
+19.10.2009
+
+geändert
+
+-
+
+Art. 7
+
+03.12.2012
+
+03.12.2012
+
+geändert
+
+-
+
+Art. 8
+
+24.02.2003
+
+24.02.2003
+
+geändert
+
+-
+
+Art. 8
+
+03.12.2012
+
+03.12.2012
+
+Titel geändert
+
+-
+
+Art. 8 Abs. 1, d)
+
+26.02.2007
+
+26.02.2007
+
+geändert
+
+-
+
+Art. 9
+
+03.12.2012
+
+03.12.2012
+
+geändert
+
+-
+
+Art. 11
+
+23.06.2003
+
+23.06.2003
+
+geändert
+
+-
+
+7
