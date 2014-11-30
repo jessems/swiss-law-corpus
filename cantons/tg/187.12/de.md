@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.12"
 title: "Kirchenordnung der Evangelischen Landeskirche des Kantons Thurgau"
 lang: "de"
-version: "1979-04-01"
-source: "https://www.lexfind.ch/tolv/88335/de"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/237254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17890"
 format: "pdf"
 ---
@@ -13,34 +13,31 @@ format: "pdf"
 
 Kirchenordnung der Evangelischen Landeskirche des
 Kantons Thurgau
-vom 20. Februar 1978 (Stand 1. April 1979)
+vom 17. Februar 2014 (Stand 1. Dezember 2014)
 
-Grundlage allen kirchlichen Lebens ist das Evangelium Jesu Christi gemäss der
-Heiligen Schrift
+Grundlage und Leitlinie für das Leben und Handeln der Evangelischen Landeskirche
+des Kantons Thurgau ist das Evangelium gemäss der Heiligen Schrift Alten und
+Neuen Testaments.
+Wir glauben an Gott, den allmächtigen Vater und Schöpfer, der uns berufen hat zu
+seiner Kindschaft und zum ewigen Leben,
+an Jesus Christus, den Sohn Gottes, in welchem wir die Erlösung haben von unseren
+Sünden und die Versöhnung mit Gott,
+und an den heiligen Geist, der uns erneuert nach dem Bilde Gottes zu wahrhafter
+Gerechtigkeit und Heiligkeit.
+Amen.
+(Thurgauer Bekenntnis von 1874)
 
-1. Abschnitt: Die Zugehörigkeit zur Evangelischen Landeskirche
+1. Mitgliedschaft und Anspruch auf kirchliche Dienste
+1a. Mitgliedschaft
 § 1
-Mitgliedschaft
-1 Jeder evangelische Einwohner des Kantons, der nicht ausdrücklich seinen Austritt
-genommen oder bei der Wohnsitzzunahme im Kanton seine Nichtzugehörigkeit erklärt hat, gehört, gemäss § 3 des Organisationsgesetzes 1) der Evangelische Landeskirche des Kantons Thurgau an und ist damit zugleich Mitglied der Kirchgemeinde
-seines Wohnortes.
+Grundsatz
+1 Mitglied der Evangelischen Landeskirche des Kantons Thurgau ist jede evangelische Person, die im Gemeindegebiet einer Evangelischen Thurgauer Kirchgemeinde
+wohnt und nicht gegenüber der Kirchenvorsteherschaft schriftlich den Austritt erklärt hat.
 § 2
-Aufnahme
-1 Wer nach vollendetem 16. Altersjahr in die Evangelische Landeskirche des
-Kantons Thurgau einzutreten wünscht, ohne vorher einer evangelischen Kirche angehört zu haben, wendet sich an das Pfarramt oder die Kirchenvorsteherschaft seines
-Wohnortes. Die Aufnahme erfolgt nach vorausgegangenem angemessenem Unterricht aufgrund eines Entscheides der Kirchenvorsteherschaft.
-2 Die Einzelheiten werden in einer Verordnung durch den Kirchenrat geregelt.
-§ 3
-Austritt
-1 Der Austritt erfolgt durch persönliche schriftliche Erklärung an die Kirchenvorsteherschaft des Wohnortes.
-§ 4
-Wiedereintritt
-1 Der Wiedereintritt in die Evangelische Landeskirche des Kantons Thurgau erfolgt
-durch schriftliche Anzeige an die Kirchenvorsteherschaft des Wohnortes.
-
-1)
-
-Jetzt Verfassung der Evangelischen Landeskirche des Kantons Thurgau; 187.11.
+Konfessionelle Zugehörigkeit
+1 Die Evangelische Landeskirche des Kantons Thurgau versteht sich als Teil der
+einen weltweiten christlichen Kirche. Sie ist aus der Reformation hervorgegangen
+und bezeugt ihren Glauben in der Verbundenheit mit den altkirchlichen und reformatorischen Bekenntnissen. Die Konfessionsbezeichnung der Landeskirche und ihrer Kirchgemeinden lautet evangelisch.
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -50,72 +47,73 @@ Jetzt Verfassung der Evangelischen Landeskirche des Kantons Thurgau; 187.11.
 
 Kirchenordnung Evangelische Landeskirche
 
-§ 5
-Meldepflicht
-1 Ein- und Austritte sind durch die Kirchenvorsteherschaft dem Kirchenrat und der
-zuständigen Gemeindeverwaltung zu melden.
+Die Evangelische Landeskirche des Kantons Thurgau ist liturgisch und organisatorisch reformiert geprägt und versteht ihren Glauben im Sinne des gemeinsamen Verständnisses des Evangeliums gemäss der Leuenberger Konkordie von 1973.
+3 Die Evangelische Landeskirche des Kantons Thurgau ist dem ökumenischen Anliegen verpflichtet, die Verbundenheit unter den Christen zu fördern.
+2
 
-2. Abschnitt: Der Gottesdienst
-2.1. Allgemeine Bestimmungen
-§ 6
-Bedeutung
-1 In der gottesdienstlichen Feier sammelt sich die Gemeinde zur Anbetung Gottes,
-zum gemeinsamen Hören seines Wortes, zur Stärkung ihrer Glieder und zur Sendung
-in die Welt.
-§ 7
-Zeit und Dauer
-1 Die Gemeinde versammelt sich regelmässig zum Gottesdienst, welcher am Sonntag
-gefeiert wird. In aussergewöhnlichen Fällen jedoch kann die Kirchenvorsteherschaft
-im Einverständnis mit dem Pfarramt einzelne Gottesdienste auf andere Tage ansetzen. Die zeitliche Ansetzung und die Dauer des Gottesdienstes richten sich nach den
-praktischen Gegebenheiten der Gemeinde. Im Einverständnis mit dem Pfarramt
-kann die Kirchenvorsteherschaft in besonderen Fällen Änderungen vornehmen.
-§ 8
-Gottesdienstarten
-1 Erwachsene und Jugendliche versammeln sich in der Regel zu eigenen Gottesdiensten. Beide Feiern können gelegentlich oder zusätzlich als Familiengottesdienst
-gestaltet werden.
-§ 9
-Liturgie, Kollekte, Musik, Geläute
-1 In der Regel sind bei gottesdienstlichen Feiern und Handlungen die von der Synode
-anerkannt Liturgie- und Gesangbücher zu benützen.
-2 Im Gottesdienst wird eine Kollekte erhoben. Die Kirchenvorsteherschaft ist im
-Einvernehmen mit dem Pfarramt in der Zuweisung dieser Liebesgaben frei. In besonderen Fällen kann der Kirchenrat eine Kollekte empfehlen oder anordnen.
-3 Musikalische Beiträge in gottesdienstlichen Feiern und bei gottesdienstlichen
-Handlungen sind rechtzeitig mit dem Pfarrer und dem Organisten zu vereinbaren.
-4 Wo die Möglichkeit besteht, wird mit Glockengeläute zum Gottesdienst eingeladen, und ebenso wird das Ende des Gottesdienstes mit Glockengeläute angezeigt.
+§ 3
+Beginn der Mitgliedschaft
+1 Die Kirchenzugehörigkeit beginnt für Kinder von Kirchenmitgliedern mit der Geburt und dem Eintrag evangelisch auf der Einwohnerkontrolle der Wohngemeinde.
+2 Wer in das Gebiet der Evangelischen Landeskirche des Kantons Thurgau zuzieht,
+ist Mitglied derselben durch seine Erklärung und den Eintrag auf der Einwohnerkontrolle seiner Wohngemeinde.
+§ 4
+Mitgliedschaft religiös nicht Mündiger (Kinder und Jugendliche)
+1 Über die Kirchenzugehörigkeit und damit über die Abgabe von Austritts- oder Beitrittserklärungen von Personen unter 16 Jahren entscheiden die Inhaber der elterlichen Sorge oder der Vormund gemäss Zivilgesetzbuch1).
+2 Beim Austritt der Inhaber der elterlichen Sorge aus der Evangelischen Landeskirche bleibt die Mitgliedschaft der religiös nicht mündigen Kinder und Jugendlichen
+bestehen, sofern die Sorgerechtsinhaber nicht ausdrücklich den Austritt des Kindes
+erklären.
+3 Die Inhaber der elterlichen Sorge oder der Vormund haben urteilsfähigen Kindern
+bezüglich der Kirchenzugehörigkeit ein Mitspracherecht einzuräumen und deren
+Willen zu berücksichtigen.
+§ 5
+Aufnahme
+1 Personen, die im Gebiet der Evangelischen Landeskirche des Kantons Thurgau
+wohnen und nicht Mitglieder der Evangelischen Landeskirche sind, können sich bei
+der Kirchenvorsteherschaft oder beim Pfarramt des Wohnorts durch schriftliches
+Gesuch zur Aufnahme in die Landeskirche anmelden.
+2 Die Aufnahme erfolgt nach vorausgegangener angemessener Einführung in den
+evangelischen Glauben und aufgrund eines Entscheids der Kirchenvorsteherschaft.
+3 Die Beibehaltung der Zugehörigkeit zu einer andern Kirche oder Glaubensgemeinschaft ist möglich, sofern deren Ziele und Inhalte nicht im Widerspruch zu den Auffassungen der Evangelischen Landeskirche stehen.
+
+1)
 
 2
+
+SR 210
 
 Kirchenordnung Evangelische Landeskirche
 
 187.12
 
-2.2. Der Erwachsenengottesdienst
-§ 10
+Kinder, die das siebte Lebensjahr noch nicht vollendet haben und von deren Sorgeberechtigten niemand der Evangelischen Landeskirche angehört, können nur aufgenommen werden, wenn sichergestellt ist, dass andere in die Erziehung involvierte erwachsene Mitglieder einer christlichen Kirche bereit sind, die Verantwortung für die
+Erziehung im christlichen Glauben mitzutragen.
+5 Konfirmanden oder Konfirmandinnen, die bis zur Konfirmation nicht der Evangelischen Landeskirche angehörten, werden durch die Konfirmation aufgenommen. Sie
+und ihre Sorgeberechtigten sind vor der Konfirmationsfeier darauf hinzuweisen.
+6 Die Kirchenvorsteherschaft teilt Aufnahmen der Einwohnerkontrolle der Wohngemeinde mit.
+4
 
-Form, Predigt, Mitwirkung im Gottesdienst, Gemeinsame Gottesdienste,
-Anzeigen, Einstellungen des Gottesdienstes
-1 Der Gottesdienst besteht gemäss reformierter Ordnung grundsätzlich aus Predigt,
-Gemeindegesang, Gebet, Segen und Kollekte. Im Einverständnis mit der Kirchenvorsteherschaft können gelegentlich auch andere Formen evangeliumsgemässer Verkündigung angewendet werden.
-2 Weitreichende und dauernde Änderungen der Gottesdienstform bedürfen eines Beschlusses der Kirchgemeindeversammlung und der Genehmigung durch den Kirchenrat.
-3 Die Predigt ist gegenwartsbezogene Auslegung der Heiligen Schrift. Sie wird in der
-Regel durch einen ordinierten Pfarrer gehalten. Über Ausnahmen entscheidet der
-Kirchenrat.
-4 Im Einverständnis mit der Kirchenvorsteherschaft können neben dem Pfarrer bei
-der gottesdienstlichen Feier geeignete Gemeindeglieder oder Gäste mitwirken.
-5 In Zusammenarbeit mit anderen christlichen Gemeinden können gelegentlich
-gemeinsame Gottesdienste durchgeführt werden.
-6 Die kirchlichen Handlungen und das kirchliche Leben betreffende Anzeigen wer den der Gemeinde im Gottesdienst bekanntgegeben.
-7 Muss der Gottesdienst aus zwingenden Gründen eingestellt werden, holt die Kirchenvorsteherschaft dafür die Bewilligung des Kirchenrates ein. Falls dies aus zeitlichen Gründen nicht mehr möglich ist, begründet sie ihm die Massnahme nachträglich.
+§ 6
+Austritt
+1 Mitglieder, die aus der Evangelischen Landeskirche austreten wollen, haben bei der
+Kirchenvorsteherschaft eine persönliche, schriftliche, datierte Austrittserklärung einzureichen.
+2 Die Kirchenvorsteherschaft nimmt den Austritt zur Kenntnis und bestätigt diesen,
+nachdem die austrittswillige Person schriftlich oder mündlich über Funktion und
+Wesen der Kirche und über die Konsequenzen eines Austritts aufgeklärt worden ist.
+3 Mit Datum des Eingangs des Austrittsschreibens oder einem späteren, vom Austretenden genannten Datum, erlöschen dessen Rechte und Pflichten. Das Erlöschen der
+Steuerpflicht richtet sich nach dem staatlichen Recht.
+§ 7
+Meldepflicht
+1 Ein- und Austritte sind laufend mit Namensnennung der zuständigen Einwohnerkontrolle und mit dem Jahresbericht summarisch dem Kirchenrat zu melden.
+§ 8
+Steuerpflicht
+1 Mitglieder der Evangelischen Landeskirche sind kirchensteuerpflichtig. Der Bestand und Umfang der Steuerpflicht sowie die Fälligkeit der Steuern richten sich
+nach staatlichem Recht. Die Festlegung des Steuerfusses obliegt der Kirchgemeinde.
 
-2.3. Der Jugendgottesdienst (Die Kinderlehre)
-§ 11
-Bedeutung, Form, Leitung, Besuch, Zeit
-1 Der Jugendgottesdienst soll den Jugendlichen eine Hilfe auf dem Weg zum Glauben sein und sie in das gottesdienstliche Leben der Gemeinde einführen.
-2 Er besteht in Gesang, Gebet und Behandlung eines Abschnittes aus der Bibel oder
-aus Geschichte und Gegenwart des christlichen Glaubens und Lebens.
-3 Im allgemeinen wird der Jugendgottesdienst vom Pfarrer gehalten. Die Kirchenvorsteherschaft kann die Leitung auch einem geeigneten Helfer übertragen.
-4 Der Besuch des Jugendgottesdienst beginnt mit dem 5. Schuljahr und dauert bis
-zum Anfang des Konfirmandenunterrichtes. Die Konfirmanden besuchen den Gottesdienst der Erwachsenen. Die Synode regelt den obligatorischen Besuch des Jugendgottesdienstes durch eine Verordnung.
+1b. Anspruch auf kirchliche Dienste
+§ 9
+Grundsatz
+1 Die Mitglieder der Evangelischen Landeskirche haben grundsätzlich Anspruch auf
+die üblichen kirchlichen Dienste.
 
 3
 
@@ -123,33 +121,33 @@ zum Anfang des Konfirmandenunterrichtes. Die Konfirmanden besuchen den Gottesdie
 
 Kirchenordnung Evangelische Landeskirche
 
-Grundsätzlich wird am Sonntag ein Jugendgottesdiensts gehalten. Wo besondere
-Verhältnisse es erfordern, kann der Jugendgottesdienst an einem Werktag stattfinden.
-Die Kirchgemeinde regelt die Ansetzung des Jugendgottesdienstes.
-5
-
-2.4. Der Kindergottesdienst (Die Sonntagsschule)
+§ 10
+Veranstaltungen und besondere Dienste
+1 Für Veranstaltungen der Kirchgemeinde, die nicht gottesdienstlichen Charakter haben und für besondere Dienste können Eintritte beziehungsweise Gebühren gemäss
+entsprechendem Reglement verlangt werden.
+§ 11
+Religions- und Konfirmationsunterricht
+1 Die Teilnahme an Religions- und Konfirmationsunterricht ist grundsätzlich unentgeltlich.
+2 Werden Kinder und Jugendliche nicht in der Kirchgemeinde des Wohnsitzes unterrichtet, erstattet diese die Kosten an die den Unterricht erteilende Kirchgemeinde.
+3 Für den Besuch des Religions- und Konfirmationsunterrichts von Kindern und Jugendlichen, von denen kein Elternteil der evangelischen Landeskirche angehört, haben die Kirchgemeinden das Recht, einen Kostenbeitrag einzufordern.
+4 Das Recht, einen Kostenbeitrag einzufordern, liegt bei der Kirchgemeinde des
+Wohnsitzes.
 § 12
-Durchführung, Leitung
-1 Für Kinder, die den Jugendgottesdienst noch nicht besuchen können, führt jede
-Kirchgemeinde nach Möglichkeit einen Kindergottesdienst durch, dessen Besuch
-freiwillig ist. Er wird von geeigneten Helfern gehalten. Die Kirchenvorsteherschaft
-ist für deren Ausbildung und regelmässige Vorbereitung verantwortlich.
-
-3. Abschnitt: Die kirchlichen Feiertage
+Abdankungen für Nichtmitglieder
+1 Nichtmitglieder haben keinen Anspruch auf eine kirchliche Abdankung.
+2 Wird für Verstorbene, die nicht der Evangelischen Landeskirche angehörten, eine
+kirchliche Abdankung gewünscht, entscheidet darüber das zuständige Pfarramt unter
+Berücksichtigung der Wünsche der Verstorbenen und der seelsorglichen Anliegen
+der Hinterbliebenen und nach Rücksprache mit mindestens einem Mitglied der Kirchenvorsteherschaft oder mit einer von ihr bezeichneten Stelle. Die Kirchenvorsteherschaft kann dafür Rahmenbedingungen festlegen.
+3 Wird für Verstorbene, die nicht der Evangelischen Landeskirche angehört haben,
+eine kirchliche Abdankung gewährt oder werden dafür kirchliche Einrichtungen und
+Personal beansprucht, wird dafür Rechnung gestellt. In begründeten Fällen kann die
+Kirchenvorsteherschaft davon absehen.
 § 13
-Kirchliche Feiertage
-1 Als kirchliche Feiertage gelten und werden mit einem Gottesdienst begangen:
-Weihnachtstag, Neujahrstag, Palmsonntag, Karfreitag, Ostersonntag, Auffahrt,
-Pfingstsonntag, Eidgenössischer Dank-, Buss- und Bettag und Reformationssonntag.
-§ 14
-Nachfeiertage
-1 Stephanstag, Oster- und Pfingstmontag werden in der Regel mit einem Gottesdienst oder sonst in angemessener Weise gefeiert.
-2 Der Stephanstag gilt nicht als Nachfeiertag, wenn er auf einem Samstag oder
-Dienstag fällt.
-§ 15
-Kirchenjahr
-1 Die Festzeiten des Kirchenjahrs sollen in der Gestaltung des Gottesdienstes berücksichtigen werden.
+Kirchliche Dienste ausserhalb der Gemeinde
+1 Für kirchliche Dienste auf dem Gebiet der Landeskirche des Kantons Thurgau, jedoch ausserhalb der Kirchgemeinde des Wohnsitzes, werden die anfallenden Kosten
+bei Angehörigen der Evangelischen Landeskirche des Kantons Thurgau grundsätzlich unter den Kirchgemeinden verrechnet.
+2 Eine Verordnung regelt die Einzelheiten.
 
 4
 
@@ -157,35 +155,36 @@ Kirchenordnung Evangelische Landeskirche
 
 187.12
 
-4. Abschnitt: Die heiligen Handlungen
-4.1. Die Taufe
+2. Gemeindeleitung
+§ 14
+Grundsatz
+1 Ordinierte und nicht ordinierte Mitglieder der Kirchenvorsteherschaft leiten die
+Kirchgemeinde in gemeinsamer Verantwortung.
+2 Kirchliche Behörden und Kommissionen nehmen ihre Leitungsverantwortung im
+Rahmen des Selbstverständnisses der Evangelischen Landeskirche des Kantons
+Thurgau wahr.
+3 Die Aufsicht über die Kirchenvorsteherschaft liegt beim Kirchenrat.
+§ 15
+Verantwortung für das kirchliche Leben
+1 Die Kirchenvorsteherschaft trägt die Verantwortung sowohl für die organisatorischen und administrativen Belange als auch für das geistliche Leben in der Kirchge meinde.
+2 Sie nimmt bei der Gestaltung des kirchlichen Lebens Rücksicht auf die bestehenden Ressourcen und die unterschiedlichen Bedürfnisse der Gemeindeglieder.
+3 Nicht im Kompetenzbereich der Kirchenvorsteherschaft liegen Beschlüsse über die
+inhaltliche Ausrichtung in der Verkündigung und in der Wahrnehmung des Seelsorgeauftrags. Die Pfarrer oder Pfarrerinnen sowie ordinierten Diakone und Diakoninnen sind hierin im Rahmen des Glaubensbekenntnisses und des Ordinationsgelübdes
+frei.
 § 16
-Bedeutung
-1 Die Taufe erfolgt aufgrund des Taufbefehls Jesu Christi. Sie stellt die Annahme
-durch Gott dar und wird als Zeichen der Eingliederung in die christliche Gemeinde
-vollzogen.
+Kollegialitätsprinzip
+1 Die Kirchenvorsteherschaftsmitglieder sind dem Mehrheitsbeschluss verpflichtet.
+Unterlegene Meinungen oder Mehrheitsverhältnisse dürfen nur im Einverständnis
+der Kirchenvorsteherschaft nach aussen getragen werden.
 § 17
-Form
-1 Die Taufe wird in der Regel vor versammelter Gemeinde und in Anwesenheit zwei er Taufzeugen vollzogen.
+Gewissenskonflikte
+1 Amtstätigkeiten, die ein Pfarrer, eine Pfarrerin, ein Diakon oder eine Diakonin
+nicht mit dem Ordinationsgelübde in Einklang bringen kann, kann er oder sie nach
+Rücksprache mit dem zuständigen Dekan ablehnen. Das Präsidium der Kirchenvorsteherschaft ist darüber ins Bild zu setzen.
 § 18
-Kindertaufe
-1 Bei der Taufe eines Kindes sind in der Regel ein Pate und eine Patin als Taufzeugen sowie die Eltern anwesend. Konfirmierte Glieder der Landeskirche oder mindestens 16 Jahre alte Angehörige einer anderen christlichen Konfession können Paten
-sein.
-2 Eltern und Taufpaten verpflichten sich, das Kind im christlichen Glauben zu erziehen und es zum Besuch des kirchlichen Unterrichtes und des Gottesdienstes anzuhalten.
-3 Der Pfarrer führt mit den Eltern ein Taufgespräch.
-§ 19
-Erwachsenentaufe
-1 Bei Erwachsenen erfolgt die Taufe nach entsprechendem Unterricht entweder vor
-versammelter Gemeinde oder in Gegenwart von mindestens zwei Mitgliedern der
-Kirchenvorsteherschaft.
-§ 20
-Einmaligkeit der Taufe
-1 Die Taufe wird nur einmal vollzogen. Daher gilt beim Übertritt aus einer anderen
-Konfession die bereits empfangene Taufe.
-§ 21
-Ausweis
-1 Der Vollzug der Taufe wird durch einen Ausweis bestätigt. Erfolgt die Taufe nicht
-am Wohnort des Täuflings, so soll das Pfarramt der Wohngemeinde verständigt werden. Die Taufe ist in der Gemeinde einzutragen, in der sie vollzogen wurde.
+Aufgabenteilung
+1 Wo mehrere Ordinierte in einer Gemeinde tätig sind, regelt die Kirchenvorsteherschaft die Aufgabenteilung unter den Ordinierten in einer Amtsordnung.
+2 Die Kirchenvorsteherschaft kann zur übersichtlicheren Gestaltung der Gemeindearbeit Pfarrkreise bezeichnen. Sie kann für die Übernahme von Amtshandlungen bestimmte Ordnungen vorsehen.
 
 5
 
@@ -193,37 +192,37 @@ am Wohnort des Täuflings, so soll das Pfarramt der Wohngemeinde verständigt we
 
 Kirchenordnung Evangelische Landeskirche
 
-§ 22
-Elternverpflichtung bei aufgeschobener Taufe
-1 Wenn die Eltern es ihrem Kinde überlassen möchten, später selber die Taufe zu begehren, können sie sich vor der Gemeinde verpflichten, das Kind im christlichen
-Glauben zu erziehen und es zum Besuch des kirchlichen Unterrichts und des Gottesdienstes anzuhalten. Der Kirchenrat erlässt entsprechende Weisungen.
-§ 23
-Taufsonntage
-1 Die Kirchenvorsteherschaft kann Taufsonntage festlegen.
+Wo ein Konvent von Pfarrern, Pfarrerinnen, Diakonen, Diakoninnen oder weiteren
+Mitarbeitenden besteht, weist die Kirchenvorsteherschaft diesem die Aufgaben und
+Kompetenzen zu.
+3
 
-4.2. Das Abendmahl
-§ 24
-Bedeutung
-1 Das Abendmahl wird gefeiert aufgrund der Einsetzung durch Jesus Christus und ist
-sichtbares Zeichen der Verbundenheit mit dem gekreuzigten, auferstandenen, gegenwärtigen und kommenden Herrn und seiner Gemeinde.
-§ 25
-Teilnahme
-1 Eingeladen sind alle, die diese Gemeinschaft suchen. Die Synode regelt durch eine
-Verordnung die Teilnahme von Nichtkonfirmierten.
-§ 26
-Abendmahlsfeiern
-1 An Weihnachten, am Karfreitag, an Ostern, an Pfingsten und am Eidgenössischen
-Dank-, Buss- und Bettag sowie mindestens an drei weiteren von der Kirchgemeinde
-festgelegten Tagen feiert die Gemeinde das Abendmahl. In besonderen Fällen kann
-die Kirchenvorsteherschaft weitere Abendmahlsfeiern ansetzen.
-§ 27
-Einsetzung – Austeilung
-1 Die Einsetzungsworte des Abendmahls werden vom Pfarrer gesprochen. Für die
-Austeilung können neben Kirchenvorstehern und Mesmer weitere Gemeindeglieder
-beigezogen werden.
-§ 28
-Änderungen
-1 Über weitreichende Änderungen der Abendmahlsbräuche entscheidet die Kirchgemeinde. Entsprechende Beschlüsse werden dem Kirchenrat mitgeteilt.
+§ 19
+Ressorts
+1 Für die Übernahme von spezifischen Aufgaben durch einzelne Mitglieder der Kirchenvorsteherschaft können Ressorts geschaffen werden. Die mit der Leitung von
+Ressorts verbundenen Aufgaben und Kompetenzen werden durch die Kirchenvorsteherschaft festgelegt.
+§ 20
+Freiwillige
+1 In der Kirchgemeinde sind alle Glieder aufgerufen, gemäss dem Evangelium
+Gemeinschaft zu pflegen, sich mit ihren Gaben einzubringen und sich für den Dienst
+in der Welt auszurüsten.
+2 Die Kirchgemeinde ist zur Erfüllung ihrer Aufgaben auf Freiwillige angewiesen.
+Sie werden damit von der Kirchenvorsteherschaft betraut.
+3 Sie sind angemessen in ihre Aufgabe einzuführen und zu begleiten. Ihre Arbeit ist
+auf geeignete Weise anzuerkennen.
+§ 21
+Personalrechtliche Zuständigkeit
+1 Für Fragen in finanzieller, administrativer und organisatorischer Hinsicht ist gegenüber den ordinierten und gewählten Amtspersonen die Aufsichtskommission zuständig.
+2 Für Fragen in geistlich-theologischer Hinsicht ist gegenüber den ordinierten und
+gewählten Amtspersonen der Kirchenrat zuständig.
+3 Die personalrechtliche Zuständigkeit für Pfarrämter und Diakonate, die durch Anstellung besetzt sind, richtet sich nach den Bestimmungen einer von der Synode zu
+erlassenden Verordnung zur Rechtsstellung der ordinierten Amtspersonen.
+4 Für alle von der Kirchgemeinde angestellten weiteren Mitarbeitenden liegt die personalrechtliche Zuständigkeit bei der Kirchenvorsteherschaft.
+§ 22
+Aus- und Weiterbildung
+1 Die Kirchenvorsteherschaft fördert und unterstützt die Aus- und Weiterbildung von
+angestellten und freiwilligen Mitarbeitenden sowie von Mitgliedern von Behörde,
+Kommissionen und Arbeitsgruppen.
 
 6
 
@@ -231,37 +230,36 @@ Kirchenordnung Evangelische Landeskirche
 
 187.12
 
-§ 29
-Kranken – Abendmahl
-1 Auf Wunsch von Kranken und Gebrechlichen, die an der Abendmahlsfeier der
-Gemeinde nicht teilnehmen können, soll der Pfarrer das Abendmahl mit ihnen feiern. Wo immer möglich nehmen auch andere Christen daran teil.
-
-5. Abschnitt: Die kirchlichen Handlungen
-5.1. Die Konfirmation
-§ 30
+3. Gottesdienst
+§ 23
 Bedeutung
-1 Die Konfirmation weist hin auf die Verheissung der Taufe und bestätigt die Einladung zum Abendmahl. Sie ruft auf zum christlichen Glauben, zu verantwortlicher
-Mitarbeit in der Kirche und zum Dienst in der Welt.
-2 Die Konfirmation findet nach empfangenem Unterricht vor versammelter Gemeinde in einem Gottesdienst statt.
-§ 31
-Patenamt
-1 Die Konfirmation berechtigt zur Übernahme des Patenamtes.
-§ 32
-Ausweis
-1 Der Besuch des Unterrichts und die vollzogene Konfirmation wird dem Konfirmierten mit einer Urkunde bestätigt.
-§ 33
-Zeit
-1 Die Konfirmation findet an den von der Synode festgelegten Sonn- oder Feiertagen
-statt.
-
-5.2. Die Trauung
-§ 34
-Bedeutung
-1 Die kirchliche Trauung ist ein Gottesdienst. Durch sie wird der Ehebund vor Gott
-bestätigt. Die Neuvermählten erbitten Gottes Segen und versprechen, mit seiner Hilfe ihre Ehe christlich zu führen.
-§ 35
-Voraussetzungen
-1 Der Trauung geht ein Traugespräch mit dem Pfarrer voraus.
+1 Im Gottesdienst versammelt sich die Gemeinde zur Anbetung Gottes, zum gemeinsamen Hören seines Wortes, zur Pflege der Gemeinschaft und zur Stärkung und Sendung für den Dienst in der Welt.
+§ 24
+Teilnahme
+1 Die Gottesdienstteilnahme steht unabhängig von der Kirchenmitgliedschaft allen
+offen.
+§ 25
+Form
+1 Der Gottesdienst wird nach der evangelisch-reformierten Tradition gefeiert. Er besteht aus den Teilen Sammlung, Anbetung, Verkündigung, Fürbitte, Segen und
+Kollekte sowie gegebenenfalls Bekenntnis.
+§ 26
+Leitung
+1 Der Gottesdienst wird von einem ordinierten Pfarrer oder einer ordinierten Pfarrerin geleitet.
+2 Gemeindeglieder sollen nach Möglichkeit einzelne liturgische Teile übernehmen.
+3 Ordinierte Diakone oder ordinierte Diakoninnen können in der eigenen Gemeinde
+Gottesdienststellvertretungen übernehmen.
+4 Der Kirchenrat kann geeigneten Personen aufgrund einer entsprechenden Ausbildung die Erlaubnis zur Gottesdienstleitung erteilen. Die Einzelheiten regelt eine
+Verordnung des Kirchenrates.
+§ 27
+Liturgische Bekleidung
+1 Die Pfarrer oder Pfarrerinnen tragen für die Leitung des Gottesdienstes in der Kirche den schwarzen Talar oder eine andere der Feier angemessene Kleidung.
+2 Bei besonderen Gottesdiensten kann die Kirchenvorsteherschaft für die Pfarrer und
+Pfarrerinnen das Tragen des schwarzen Talars beschliessen.
+3 Weitere Gottesdienst leitende Personen und Mitwirkende tragen eine der Feier
+angemessene Kleidung.
+§ 28
+Ansetzung von Sonntagsgottesdiensten
+1 An jedem Sonntag findet in jeder Kirchgemeinde ein Gottesdienst statt. Der Kirchenrat kann in begründeten Fällen abweichende Regelungen genehmigen.
 
 7
 
@@ -269,38 +267,34 @@ Voraussetzungen
 
 Kirchenordnung Evangelische Landeskirche
 
-Die Vorweisung des zivilstandsamtlichen Ehescheines ist Voraussetzung für die
-kirchliche Trauung.
+Zusätzlich zu den üblichen Gottesdiensten kann die Kirchenvorsteherschaft regelmässig oder aus aktuellem Anlass Gottesdienste ansetzen.
+3 Die zeitliche Ansetzung richtet sich nach den Gegebenheiten der Gemeinde und erfolgt durch die Kirchenvorsteherschaft.
 2
 
-§ 36
-Mischehen
-1 Über die Trauung von Eheleuten verschiedener Konfessionen oder über Sonderfälle erlässt der Kirchenrat Weisungen.
-§ 37
-Auswärtige Paare
-1 Der Pfarrer ist nicht zur Übernahme der Trauung von Brautleuten verpflichtet, die
-nicht in der Gemeinde wohnen.
-2 Wo es die Verhältnisse erfordern, erlässt die Kirchenvorsteherschaft ein Reglement.
-
-5.3. Die Abdankung
-§ 38
-Bedeutung
-1 Die kirchliche Abdankung ist ein Gottesdienst, in welchem der Pfarrer angesichts
-des Todes und Leides die Erlösung durch Jesus Christus verkündigt. Er berücksichtigt auch in angemessener Weise Leben und Person des Verstorbenen.
-§ 39
-Form
-1 Für die Gestaltung der Abdankung ist der Pfarrer in Zusammenarbeit mit der Kirchenvorsteherschaft zuständig. Bei der Abdankung Mitwirkende haben den gottesdienstlichen Charakter zu achten und sich rechtzeitig mit dem Pfarrer zu verständi gen.
-§ 40
-Vereinfachte Bestattungsfeier
-1 Auf Wunsch der Angehörigen oder des Verstorbenen sowie unter besonderen Umständen kann die Abdankung in vereinfachter Form stattfinden (stille Bestattung).
-§ 41
-Gewährung der Abdankung
-1 Wo seelsorgerliche Gründe es als richtig erscheinen lassen, findet eine kirchliche
-Abdankung auch für Verstorbene statt, die nicht der Landeskirche angehört haben.
-§ 42
-Überlassung der kirchlichen Einrichtungen
-1 Die Kirchenvorsteherschaft entscheidet, ob kirchliche Einrichtungen auch für die
-Abdankungen von Verstorbenen anderer christlicher Kirchen und Glaubensgemeinschaften zur Verfügung gestellt werden können.
+§ 29
+Feiertage
+1 Als Feiertage gelten: Weihnachtstag, Stefanstag, Neujahrstag, Karfreitag, Ostersonntag, Ostermontag, Auffahrt, Pfingstsonntag, Pfingstmontag, Eidg. Dank-, Bussund Bettag, Reformationssonntag sowie Ewigkeitssonntag.
+2 An den nicht auf Sonntage fallenden Feiertagen werden am Weihnachtstag, Karfreitag und Auffahrt in jedem Fall Gottesdienste gefeiert.
+3 Vom 24. bis 26. Dezember sind pro Gemeinde mindestens zwei Gottesdienste zu
+feiern; vom 31. Dezember bis 1. Januar mindestens einer und von Gründonnerstag
+bis Ostermontag mindestens drei. In Doppelgemeinden können die Weihnachtsgottesdienste beziehungsweise die Ostergottesdienste auf die beiden Gemeinden aufgeteilt werden.
+§ 30
+Kirchenjahr
+1 Die Festzeiten des Kirchenjahrs werden in der Gottesdienstgestaltung berücksichtigt.
+§ 31
+Ort
+1 Grundsätzlich finden die Gottesdienste in der Kirche statt.
+2 Über Abweichungen von dieser Regel für einen längeren Zeitraum befindet die
+Kirchgemeinde.
+§ 32
+Liturgie
+1 Sonntags- und Feiertagsgottesdienste haben sich an den von der Synode anerkannten Liturgie- und Gesangbüchern zu orientieren.
+2 Für den liturgischen Ablauf ist der Leiter oder die Leiterin des jeweiligen Gottesdienstes verantwortlich.
+3 Wesentliche Neuerungen in der Liturgie sind mit der Kirchenvorsteherschaft abzusprechen.
+§ 33
+Predigt
+1 Im Gottesdienst hat die Predigt als gegenwartsbezogene Auslegung der Heiligen
+Schrift besonderes Gewicht.
 
 8
 
@@ -308,38 +302,35 @@ Kirchenordnung Evangelische Landeskirche
 
 187.12
 
-§ 43
-Zuständigkeit
-1 Die kirchliche Abdankung wird grundsätzlich vom Pfarrer gehalten, in dessen
-Kirchgemeinde oder Amtskreis der Verstorbene zuletzt seinen Wohnsitz hatte.
-2 Von dieser Regelung kann nur im Einverständnis mit dem zuständigen Pfarramt abgewichen werden.
-3 Bei Anständen entscheidet die Kirchenvorsteherschaft; in letzter Instanz der Kirchenrat.
-§ 44
-Staatliche Vorschriften
-1 Die staatlichen Vorschriften über das Bestattungswesen sind zu beachten.
-
-6. Abschnitt: Der kirchliche Unterricht
-6.1. Allgemeine Bestimmungen
-§ 45
-Ziel
-1 Der kirchliche Unterricht hat die Aufgabe, den Jugendlichen in Glauben und Leben
-der christlichen Gemeinde einzuführen. Dabei soll er ihm die Verantwortung vor
-Gott gegenüber der Kirche, der Welt, dem Mitmenschen und sich selbst aufzeigen.
-§ 46
-Grundlagen
-1 Der kirchliche Unterricht gründet auf der christlichen Erziehung im Elternhaus,
-dem Kinder- und Jugendgottesdienst und dem biblischen Unterricht der öffentlichen
-Schule.
-2 Kirchenrat und Kirchenvorsteherschaften unterstützen die Schaffung dieser Grundlagen durch das Angebot von Kursen, Lehrmitteln und weiteren Unterrichtshilfen.
-§ 47
-Umfang
-1 Der kirchliche Unterricht besteht aus
-1.
-dem Religionsunterricht
-2.
-Konfirmandenunterricht
-2 Die Synode regelt in einer Verordnung die Verteilung des Unterrichtes auf die
-Schuljahre.
+§ 34
+Musik
+1 Die Musik ist ein wesentlicher Bestandteil des Gottesdienstes. Sie dient der Anbetung Gottes und soll das Hören des Wortes vorbereiten, unterstützen und vertiefen.
+2 Das Singen der Gemeinde ist Mittelpunkt der Kirchenmusik im Gottesdienst.
+3 Im Gottesdienst wird traditionelles und popularmusikalisches Liedgut gepflegt.
+§ 35
+Mitteilungen
+1 Die das kirchliche Leben und die kirchlichen Handlungen betreffenden Mitteilungen sowie die Verwendung der Kollekte werden der Gemeinde im Gottesdienst bekannt gegeben.
+§ 36
+Öffentlichkeitscharakter
+1 Alle Gottesdienste sind öffentlich. Entsprechend wird mit Glockenläuten zum
+Gottesdienst eingeladen, und ebenso wird das Ende des Gottesdienstes mit Glockenläuten angezeigt.
+§ 37
+Kollekte
+1 Im Gottesdienst wird eine Kollekte erhoben. Mit der Kollekte sollen namentlich
+Werke und Projekte der Diakonie, der Mission, der Entwicklungszusammenarbeit,
+der zwischenkirchlichen Solidarität und des Gemeindeaufbaus unterstützt werden.
+2 Die Kirchenvorsteherschaft legt die Zweckbestimmung der Kollekten im Einvernehmen mit dem örtlichen Pfarramt fest.
+3 Der Kirchenrat kann Kollekten empfehlen oder anordnen.
+§ 38
+Besondere Gottesdienste
+1 In Absprache mit der Kirchenvorsteherschaft können regelmässig alternativ gestaltete Gottesdienste gefeiert werden.
+2 Mit Zustimmung der Kirchenvorsteherschaft können gemeinsame Gottesdienste
+mit anderen landeskirchlichen Gemeinden oder mit weiteren christlichen Gemeinden
+oder Gemeinschaften gefeiert werden.
+3 Der Kirchenrat kann einen Sonntag im Kirchenjahr zum Laiensonntag erklären.
+§ 39
+Bild- und Tonaufnahmen
+1 Bild- und Tonaufnahmen bei Gottesdiensten bedürfen der Einwilligung des verantwortlichen Pfarrers oder der verantwortlichen Pfarrerin. Für Bild- und Tonaufnahmen mit dem Ziel der Veröffentlichung in Medien ist die Zustimmung der Kirchenvorsteherschaft und der betroffenen Personen erforderlich.
 
 9
 
@@ -347,40 +338,39 @@ Schuljahre.
 
 Kirchenordnung Evangelische Landeskirche
 
-§ 48
-Kontrolle
-1 Über die zum Besuch des kirchlichen Unterrichtes, des Jugendgottesdienstes und
-des Gottesdienstes verpflichteten Schüler ist ein Verzeichnis zu führen, in welchem
-die Versäumnisse einzutragen sind.
+§ 40
+Gottesdienste für die ganze Landeskirche
+1 Aus ausserordentlichem Anlass kann der Kirchenrat zu Gottesdiensten oder Gedenkanlässen einladen.
+§ 41
+Überlassung der kirchlichen Einrichtungen
+1 Die Kirchenvorsteherschaft entscheidet, ob und unter welchen Bedingungen kirchliche Gebäude und Einrichtungen auch für Gottesdienste einschliesslich Abdankungen und Trauungen durch Beauftragte anderer christlicher Kirchen benutzt werden
+können.
+2 Bei paritätischen Kirchen ist der diesbezügliche Entscheid im Einvernehmen mit
+den zuständigen Instanzen der katholischen Kirchgemeinde zu fällen.
 
-6.2. Der Religionsunterricht
-§ 49
-Zweck
-1 Der Religionsunterricht führt in die Kenntnis der Heiligen Schrift und wichtiger
-Gestalten und Ereignisse der Kirchengeschichte ein; dabei werden Lebensfragen der
-Gegenwart miteinbezogen.
-§ 50
-Lehrkräfte und Dauer
-1 Der Religionsunterricht wird vom Pfarrer oder von entsprechend ausgebildeten
-Lehrkräften erteilt und soll wöchentlich zwei Lektionen umfassen.
-§ 51
-Religionsunterricht an öffentlichen Schulen
-1 Die in den staatlichen Lehrplänen vorgesehene und von Beauftragten der Landeskirche erteilte Religionskunde gilt als Religionsunterricht.
-
-6.3. Der Konfirmandenunterricht
-§ 52
-Zweck
-1 Der Konfirmandenunterricht legt das Hauptgewicht auf Fragen des Glaubens und
-des Lebens und führt den Jugendlichen in die christliche Gemeinde ein.
-§ 53
-Leitung
-1 Der Konfirmandenunterricht wird vom Pfarrer erteilt. Die Auswahl des Lehrganges
-und der Lehrmittel ist ihm freigestellt.
-§ 54
-Dauer
-1 Der Konfirmandenunterricht beginnt nach dem 8. Schuljahr und muss mindestens
-40 Lektionen umfassen.
-2 Mit dem Einverständnis der Kirchenvorsteherschaft kann der Konfirmandenunterricht durch Kurse, Lager oder andere Veranstaltungen ergänzt werden.
+4. Taufe und Abendmahl
+4a. Taufe
+§ 42
+Bedeutung
+1 Die Taufe erfolgt im Namen des dreieinigen Gottes aufgrund des Taufbefehls Jesu
+Christi. Sie stellt Gottes Annahme des Täuflings und Gottes Anspruch auf sein
+Leben dar. Sie ist Zeichen des Bundes Gottes mit den Menschen in Jesus Christus
+und der Eingliederung in seine weltweite Gemeinde.
+§ 43
+Einmaligkeit
+1 Die Taufe wird nur einmal vollzogen. Daher gilt beim Übertritt aus einer anderen
+Konfession die bereits empfangene Taufe.
+§ 44
+Form
+1 Die Taufe wird von einem Pfarrer oder einer Pfarrerin in der Regel in einem
+Gemeindegottesdienst vollzogen.
+2 Die Kirchenvorsteherschaft kann Taufsonntage oder zusätzliche Taufgottesdienste
+festlegen.
+3 Die Taufe wird mit einem Taufschein bestätigt.
+§ 45
+Kindertaufe
+1 Für die Taufe eines urteilsunfähigen Kindes muss mindestens ein Elternteil der
+Evangelischen Landeskirche angehören.
 
 10
 
@@ -388,39 +378,38 @@ Kirchenordnung Evangelische Landeskirche
 
 187.12
 
-§ 55
-Zulassung zur Konfirmation
-1 Um konfirmiert werden zu können, muss der Konfirmand
-1.
-am 31. Dezember des der Konfirmation vorausgehenden Jahres mindestens 15
-Jahre alt sein;
-2.
-den Religions- und Konfirmandenunterricht sowie die Jugend- und Erwachsenengottesdienste nach Vorschrift besucht haben.
-2 Über Ausnahmen entscheidet die Kirchenvorsteherschaft auf Antrag des Pfarrers in
-erster, der Kirchenrat in zweiter Instanz. Zuzüger haben einen Ausweis über genügenden Unterricht und den Besuch des Gottesdienstes vorzulegen.
-§ 56
-Disziplinarfälle
-1 Für Konfirmanden, welche den Unterricht nicht regelmässig besuchen oder ihn
-durch ihr Betragen stören, trifft die Kirchenvorsteherschaft entsprechende Massnahmen. In schwerwiegenden Fällen kann sie nach vorhergehender Ermahnung einen
-Konfirmanden um ein Jahr zurückstellen oder vom Unterricht ausschliessen.
-§ 57
-Unterrichtsort
-1 Der Konfirmandenunterricht wird beim zuständigen Pfarrer besucht. Eltern, die
-ihre Kinder bei einem anderen Pfarrer unterrichten bzw. konfirmieren lassen wollen,
-haben dies der Kirchenvorsteherschaft des Wohnortes schriftlich mitzuteilen.
-§ 58
-Besuche
-1 Im Jahr vor der Konfirmation besucht der Pfarrer die Eltern seiner Konfirmanden.
+§ 46
+Paten
+1 Bei der Taufe eines Kindes bestimmen die Eltern religiös mündige Personen als
+Paten oder Patinnen, von denen mindestens eine einer christlichen Kirche angehört.
+§ 47
+Elterngespräch
+1 Vor der Taufe führt der Pfarrer oder die Pfarrerin ein Gespräch mit den Eltern über
+die Bedeutung der Taufe, die Aufgabe von Paten oder Patinnen sowie die Gestaltung
+der Tauffeier.
+§ 48
+Taufversprechen
+1 Die Eltern verpflichten sich, das Kind im christlichen Glauben zu erziehen.
+2 Die Paten und Patinnen versprechen, die Eltern in dieser Aufgabe zu unterstützen
+und das Kind auf diesem Weg zu begleiten.
+§ 49
+Taufe von urteilsfähigen Kindern, Jugendlichen und Erwachsenen
+1 Erwachsene und Jugendliche ab dem 16. Altersjahr werden auf eigenen Wunsch
+getauft.
+2 Urteilsfähige Kinder werden vor ihrem 16. Altersjahr auf ihren eigenen Wunsch
+getauft, sofern die Eltern zustimmen.
+3 Auf Wunsch des Täuflings hilft die Kirchenvorsteherschaft bei der Suche nach geeigneten Paten oder Patinnen.
+4 Der Taufe auf eigenes Begehren geht eine dem Alter des Täuflings angemessene
+Vorbereitung voraus.
 
-7. Abschnitt: Die Seelsorge
-§ 59
+4b. Abendmahl
+§ 50
 Bedeutung
-1 Seelsorge geschieht in der Begegnung von Mensch zu Mensch aufgrund der frohen
-Botschaft Jesu Christi.
-§ 60
-Auftrag
-1 Seelsorge ist allen Gemeindegliedern aufgetragen. Insbesondere ist der Pfarrer zur
-Seelsorge verpflichtet. Er soll danach trachten, die Gemeindeglieder persönlich kennenzulernen und sich mit ihren Verhältnissen vertraut zu machen.
+1 Das Abendmahl wird im Gottesdienst aufgrund der Einsetzung durch Jesus Christus gefeiert. Es ist ein sichtbares Zeichen der göttlichen Vergebung und der Verbundenheit mit dem gekreuzigten, auferstandenen, gegenwärtigen und kommenden
+Herrn und seiner Gemeinde.
+§ 51
+Teilnahme
+1 Eingeladen sind alle, die diese Gemeinschaft suchen.
 
 11
 
@@ -428,42 +417,33 @@ Seelsorge verpflichtet. Er soll danach trachten, die Gemeindeglieder persönlich
 
 Kirchenordnung Evangelische Landeskirche
 
-§ 61
-Helfer
-1 In der Seelsorge werden die Pfarrer durch geeignete Gemeindeglieder unterstützt.
-Wo es die Verhältnisse erlauben, überträgt die Kirchenvorsteherschaft entsprechend
-ausgebildeten Helfern besondere seelsorgerliche Aufgaben.
-§ 62
-Aufgaben
-1 Als seelsorgerliche Aufgaben gelten Gespräche mit Menschen in Bedrängnis, insbesondere mit Trauernden, Kranken und Betagten.
-§ 63
-Verschwiegenheit
-1 Seelsorgerliches Handeln verpflichtet zur Verschwiegenheit.
-
-8. Abschnitt: Das Gemeindeleben
-§ 64
-Auftrag und Mitverantwortung
-1 In der Kirchgemeinde sind aller Glieder aufgerufen, gemäss dem Evangelium Jesu
-Christi Gemeinschaft zu pflegen und sich für den Dienst in der Welt zu rüsten.
-§ 65
-Besondere Aufgaben
-1 Die Kirchenvorsteherschaft kann Einzelne oder Gruppen mit besonderen kirchlichen, missionarischen oder diakonischen Aufgaben betrauen.
-§ 66
-Ausbildung von Mitarbeitern
-1 Die Kirchgemeinde unterstützt die Aus- und Weiterbildung von Beauftragten der
-Gemeinde für ihren Dienst.
-§ 67
-Kirchliche Veranstaltungen
-1 Die Kirchenvorsteherschaft fördert in Zusammenarbeit mit dem Pfarrer christliches
-Glauben und Leben durch geeignete Veranstaltungen.
-§ 68
-Kirchenmusik
-1 Pfarrer und Kirchenvorsteherschaft fördern die kirchenmusikalischen Belange im
-Dienste der Kirchgemeinde.
-§ 69
-Jugendarbeit
-1 Die Kirchgemeinde nimmt sich der Jugendlichen an, um ihnen Gemeinschaft und
-Lebenshilfe zu bieten. Sie fördert die Arbeit in den kirchlichen Jugendgruppen.
+§ 52
+Form
+1 Zentrum der Abendmahlsfeier sind die Einsetzungsworte sowie die Austeilung und
+der Empfang von Brot und Wein.
+2 Über Fragen wie Gemeinschafts- oder Einzelkelch, Oblate oder Brot, vergorener
+oder unvergorener Wein sowie über die Form der Austeilung entscheidet die Kirchgemeinde.
+3 Über Abweichungen von der gewohnten Abendmahlsform entscheidet in Einzelfällen die Kirchenvorsteherschaft.
+4 Die Kirchenvorsteherschaft kann für die Austeilung neben Kirchenvorstehern und
+Kirchenvorsteherinnen, Mesmer oder Mesmerin weitere Gemeindeglieder beiziehen.
+§ 53
+Termine
+1 An Weihnachten, am Karfreitag, an Ostern, an Pfingsten und in der Regel am Eidgenössischen Dank-, Buss- und Bettag sowie mindestens an drei weiteren von der
+Kirchgemeinde festgelegten jährlich wiederkehrenden Tagen feiert jede Gemeinde
+das Abendmahl.
+2 Die Kirchenvorsteherschaft kann aus besonderem Anlass weitere Abendmahlsfeiern festlegen.
+§ 54
+Abendmahlsfeier ausserhalb des Gemeindegottesdienstes
+1 Das Abendmahl kann mit Einzelpersonen und Gruppen im Rahmen der Seelsorge
+oder kirchlicher Veranstaltungen auch ausserhalb des Gemeindegottesdienstes gefeiert werden.
+§ 55
+Leitung
+1 Die Abendmahlsfeier wird von einem ordinierten Pfarrer oder einer ordinierten
+Pfarrerin geleitet.
+2 Der Kirchenrat kann entsprechend ausgebildeten Personen die Erlaubnis zur Leitung von Abendmahlsfeiern erteilen, namentlich für Abendmahlsfeiern in Heimen.
+3 Die Kirchenvorsteherschaft kann Diakonen und Diakoninnen oder entsprechend
+ausgebildeten Laien die Erlaubnis zur Leitung nicht öffentlicher Abendmahlsfeiern
+erteilen.
 
 12
 
@@ -471,40 +451,34 @@ Kirchenordnung Evangelische Landeskirche
 
 187.12
 
-§ 70
-Erwachsenenbildung
-1 Die Kirchgemeinde fördert alle Arbeit, die den Erwachsenen eine Vertiefung ihres
-Glaubens und eine Hilfe bei der Auseinandersetzung mit ihren Problemen ermöglicht.
-2 Sie hilft den Gemeindegliedern, ihre christliche Verantwortung der Welt wahrzunehmen.
-§ 71
-Altersbetreuung
-1 Die Kirchgemeinde unterstützt die allgemeinen Bestrebungen zur Betreuung der
-Betagten, fördert Selbsthilfemassnahmen, lädt zu Veranstaltungen ein und sorgt für
-geeignete seelsorgerliche Betreuung.
-§ 72
-Neuzugezogene
-1 Die Kirchgemeinde heisst Neuzugezogene willkommen und erleichtert ihnen die
-Eingliederung in die Gemeinde.
-§ 73
-Diakonie
-1 Die Kirchgemeinde nimmt sich der sozial und wirtschaftlich Benachteiligten an
-und unterstützt entsprechende Bestrebungen.
-§ 74
-Innere und äussere Mission
-1 Die Kirchgemeinde nimmt die Anliegen der Mission und Bruderhilfe wahr. Sie unterstützt geeignete Institutionen und fördert die Anstrengungen der Landeskirche.
-§ 75
-Ökumene
-1 Die Kirchgemeinde fördert auf ihrem Gebiet die Einheit der Christen in Glauben
-und Handeln. Dabei bringt sie die biblisch-reformatorische Grundlage der Landeskirche zur Geltung.
-§ 76
-Übergemeindliche Zusammenarbeit
-1 Wo es angezeigt erscheint, ist durch geeignete Veranstaltungen und Einrichtungen
-regionale und kantonale Zusammenarbeit zu fördern.
-§ 77
-Arbeitsteilung in der Region
-1 Mit dem Einverständnis der betreffenden Kirchgemeinden können die Pfarrer und
-Kirchenvorsteherschaften innerhalb einer Region eine Arbeitsteilung vornehmen.
-Die getroffene Regelung bedarf der Zustimmung des Kirchenrates.
+5. Trauung und Abdankung
+5a. Trauung
+§ 56
+Bedeutung
+1 Die kirchliche Trauung ist ein Gottesdienst (§ 23 ff.). In ihm wird der Ehebund vor
+Gott bestätigt und die eheliche Gemeinschaft unter sein Wort und seinen Segen gestellt.
+2 Die Eheleute bekennen, dass sie einander aus Gottes Hand annehmen und versprechen, ihre Ehe mit seiner Hilfe in christlicher Liebe und Treue zu führen.
+§ 57
+Form
+1 Für die Leitung und Gestaltung der Trauung ist der Pfarrer oder die Pfarrerin zuständig. Weitere Mitwirkende haben den gottesdienstlichen Charakter zu achten.
+2 Ordinierte Diakone oder Diakoninnen können stellvertretungsweise Trauungen
+leiten und gestalten.
+3 Die vollzogene Trauung wird den Eheleuten schriftlich bestätigt.
+§ 58
+Voraussetzungen
+1 Der Trauung geht ein Traugespräch mit dem Pfarrer oder der Pfarrerin voraus.
+2 Die Trauung bedingt die vorherige zivilrechtliche Eheschliessung.
+§ 59
+Konfessionsverschiedene Ehepaare
+1 Die Trauung setzt voraus, dass der Ehemann oder die Ehefrau Mitglied der Evangelischen Landeskirche ist.
+2 Bei konfessionsverschiedenen Ehepaaren kann die Trauung unter Mitwirkung einer
+Amtsperson der anderen Kirche vollzogen werden.
+§ 60
+Ort
+1 Die Trauung findet in einer Kirche statt. Die Trauung an anderen Orten ist in begründeten Ausnahmefällen und mit Zustimmung des Pfarrers oder der Pfarrerin zulässig.
+§ 61
+Zuständigkeit
+1 Die Anmeldung zum Traugottesdienst erfolgt bei dem oder der die Trauung durchführenden Pfarrer oder Pfarrerin.
 
 13
 
@@ -512,34 +486,35 @@ Die getroffene Regelung bedarf der Zustimmung des Kirchenrates.
 
 Kirchenordnung Evangelische Landeskirche
 
-9. Abschnitt: Ergänzende Bestimmungen
-§ 78
-Ausserordentliche Gottesdienste
-1 Ausserordentliche Gottesdienste für die ganze Landeskirche ordnet der Kirchenrat
-an.
-§ 79
-Technische Aufnahmen
-1 Bild- und Tonaufnahmen dürfen gottesdienstliche Anlässe nicht stören und setzen
-die Einwilligung des Pfarrers voraus. Für Fernseh- und Radioübertragungen ist die
-Zustimmung der Kirchenvorsteherschaft notwendig.
-§ 80
-Amtshandlungen in andern Kirchgemeinden
-1 Ein Pfarrer darf nur im Einverständnis mit dem Ortspfarrer in einer anderen Kirchgemeinde eine Amtshandlung vornehmen.
-2 Bei Anständen entscheidet die Kirchenvorsteherschaft, in letzter Instanz der Kirchenrat.
-§ 81
-Verweigerung einer Amtshandlung
-1 Amtshandlungen, die den Pfarrer in Gewissensnot brächten, kann er nach Rücksprache mit seinem Dekan ablehnen.
-§ 82
-Glockengeläute
-1 Jeder Sonn- und Feiertag wird am Vorabend durch Glockengeläute angekündigt.
-§ 83
-Läuteordnung
-1 Die Kirchenvorsteherschaft erstellt eine Läuteordnung, die durch die Kirchgemeindeversammlung zu genehmigen ist.
-§ 84
-Benützung kirchlicher Gebäude
-1 Die Kirchenvorsteherschaft entscheidet, inwiefern kirchliche Gebäude für Anlässe
-zur Verfügung gestellt werden, welche nicht von der Kirchgemeinde veranstaltet
-werden. Dem kirchlichen Charakter des Raumes ist Rechnung zu tragen.
+Die Reservation der Kirche erfolgt bei der von der zuständigen Behörde des Trauungsortes bezeichneten Stelle.
+3 Das Pfarramt, in dessen Gemeinde das Brautpaar wohnt, ist verpflichtet, die Trauung auf Wunsch des Brautpaars auch auswärts durchzuführen, sofern diese im Gebiet der Evangelischen Landeskirche des Kantons Thurgau stattfindet.
+2
+
+5b. Abdankung
+§ 62
+Bedeutung
+1 Die kirchliche Abdankung ist ein Gottesdienst (§ 23 ff.), in welchem angesichts des
+Todes und Leides die Erlösung durch Jesus Christus und die Auferstehung verkündigt wird. Sie tröstet die Hinterbliebenen und versichert sie der Nähe der kirchlichen
+Gemeinschaft. Leben und Person der Verstorbenen sollen in angemessener Weise
+gewürdigt werden.
+§ 63
+Form
+1 Für die Leitung und Gestaltung der Abdankung ist der Pfarrer oder die Pfarrerin
+verantwortlich.
+2 Ordinierte Diakone oder Diakoninnen können stellvertretungsweise Abdankungen
+leiten und gestalten.
+3 Weitere bei der Abdankung Mitwirkende haben den gottesdienstlichen Charakter
+zu achten.
+4 Welche Formen und Bräuche im Zusammenhang mit Abdankungen zu beachten
+sind, entscheidet die Kirchgemeinde, gegebenenfalls im Einvernehmen mit den zuständigen Instanzen der Politischen Gemeinde.
+§ 64
+Vereinfachte Bestattungsfeier
+1 Wo die Umstände dies nahe legen, kann in der Kirche und auf dem Friedhof oder
+auch nur auf dem Friedhof eine vereinfachte Form der Abdankung stattfinden.
+§ 65
+Verzicht auf öffentliche Bekanntmachung
+1 Abdankungsgottesdienste sind grundsätzlich öffentlich und werden mit Glockenläuten angezeigt. Wenn die Angehörigen auf eine öffentliche Bekanntmachung verzichten und die Abdankung im Kreis der nächsten Angehörigen stattfindet, wird auf
+deren Wunsch auf das Glockengeläute verzichtet.
 
 14
 
@@ -547,37 +522,700 @@ Kirchenordnung Evangelische Landeskirche
 
 187.12
 
-10. Abschnitt: Die Registerführung und Archivverwaltung
-§ 85
-Registerführung
-1 Alle in einer Kirchgemeinde vollzogenen Taufen, Konfirmationen, Trauungen und
-Bestattungen sind vom Pfarrer mit den erforderlichen Personalien in das entsprechende Register einzutragen.
-§ 86
-Archivverwaltung
-1 Die Kirchgemeinde sorgt für fachgerechte Führung und Aufbewahrung der pfarramtlichen Register und der übrigen Archivalien im Pfarrarchiv.
-§ 87
-Archivordnung
-1 Der Kirchenrat stellt eine für alle Kirchgemeinden verbindliche Archivordnung auf.
-§ 88
-Amtsübergabe
-1 Der Kirchenrat erlässt eine Verordnung über die Amtsübergabe bei Pfarrwechseln.
+§ 66
+Ewigkeitssonntag
+1 Die Namen der im zurückliegenden Kirchenjahr verstorbenen Gemeindeglieder
+werden am Ewigkeitssonntag im Gottesdienst verlesen.
+§ 67
+Separate Urnenbeisetzung
+1 Auf Wunsch der Hinterbliebenen wirkt der Pfarrer oder die Pfarrerin bei der separaten Urnenbeisetzung mit.
+§ 68
+Zuständigkeit
+1 Für die kirchliche Abdankung ist jenes Pfarramt zuständig, in dessen Kirchgemeinde oder Amtskreis die Verstorbenen zuletzt ihren zivilrechtlichen Wohnsitz hatten.
+2 Wünschen Angehörige, dass eine kirchliche Abdankung nicht durch das zuständige
+Pfarramt, sondern durch einen Pfarrer oder eine Pfarrerin ihrer Wahl durchgeführt
+wird, hat neben dem angefragten Pfarrer oder der angefragten Pfarrerin auch die zuständige Stelle der örtlichen Kirchgemeinde ihr Einverständnis zu geben. Wenn von
+der Kirchenvorsteherschaft keine andere Stelle bezeichnet wird, ist dies das Kirchenvorsteherschaftspräsidium. Diese Stelle macht dem zuständigen Pfarramt Mitteilung.
+3 Falls sich der Grabplatz auf einem auswärtigen Friedhof befindet, ist das zuständige Pfarramt, in dessen Gemeinde oder Amtskreis die Verstorbenen zuletzt ihren zivilrechtlichen Wohnsitz hatten, grundsätzlich verpflichtet, auf Wunsch der Angehörigen die Abdankung oder Urnenbeisetzung am Ort des Grabplatzes durchzuführen,
+sofern dieser im Gebiet der Evangelischen Landeskirche des Kantons Thurgau liegt.
+§ 69
+Rituale ausserhalb von Friedhof und Kirche
+1 Pfarrer und Pfarrerinnen können nicht verpflichtet werden, Rituale, die ausserhalb
+von Friedhof oder Kirche stattfinden sollen, durchzuführen.
 
-11. Abschnitt: Schlussbestimmungen
+6. Weitere gottesdienstliche Handlungen und Segensfeiern
+6a. Ordination
+§ 70
+Bedeutung
+1 Die Ordination stellt die Berufung zum Dienst am Evangelium dar. Sie berechtigt
+zum Dienst als Pfarrerin oder als Pfarrer beziehungsweise als Diakon oder Diakonin
+in der Gemeinde und verpflichtet zum Einsatz für das Reich Gottes durch eine
+Lebensführung und Verkündigung im Einklang mit der heiligen Schrift und zur
+Stärkung der kirchlichen Einheit.
+
+15
+
+187.12
+
+Kirchenordnung Evangelische Landeskirche
+
+§ 71
+Form
+1 Die Ordination erfolgt in einem öffentlichen Gottesdienst durch ein ordiniertes
+Mitglied des Kirchenrates gemäss der in der Liturgie vorgeschriebenen Form.
+§ 72
+Voraussetzung
+1 Die Ordination ins Pfarramt erfolgt aufgrund eines Beschlusses des Kirchenrats.
+Die Voraussetzungen für die Zulassung zur Ordination ins Pfarramt werden bei Kandidaten oder Kandidatinnen, die nicht im Besitz des Wahlfähigkeitszeugnisses des
+Konkordats sind, durch den Kirchenrat geregelt.
+2 Die Ordination ins Diakonat erfolgt frühestens nach zwei Jahren praktischer Tätigkeit nach Ausbildungsabschluss im sozialdiakonischen Dienst aufgrund eines Beschlusses des Kirchenrats. Die Voraussetzungen werden durch den Kirchenrat geregelt.
+3 Die Ordination erfolgt unabhängig von der anschliessenden Übernahme eines
+Amtes in einer Kirchgemeinde oder einer kantonalkirchlichen Beauftragung.
+
+6b. Amtseinsetzung
+§ 73
+Bedeutung
+1 Die Amtseinsetzung stellt die öffentliche Einsetzung eines ordinierten und gewählten Pfarrers oder Diakons beziehungsweise einer ordinierten und gewählten Pfarrerin oder Diakonin in ein Gemeindepfarramt oder Gemeindediakonat dar.
+§ 74
+Form
+1 Von der Gemeinde gewählte Pfarrer, Pfarrerinnen, Diakone und Diakoninnen werden durch den zuständigen Dekan oder die zuständige Dekanin im Auftrag des Kirchenrats gemäss der in der Liturgie vorgeschriebenen Form in das Amt eingesetzt.
+
+6c. Beauftragung
+§ 75
+Bedeutung
+1 Für Verweser oder Verweserinnen, angestellte Pfarrer oder Pfarrerinnen, angestellte Diakone oder Diakoninnen, weitere Angestellte der Kirchgemeinde, für neu
+gewählte Mitglieder von Kirchenvorsteherschaft und Kirchenrat sowie für kantonalkirchliche Beauftragte kann in einem Gottesdienst eine Beauftragung aus Anlass der
+Übernahme der Tätigkeit erfolgen. Im Rahmen der Beauftragung bringen die mit einer neuen Aufgabe Betrauten zum Ausdruck, diese als kirchliche Aufgabe wahrzunehmen.
+
+16
+
+Kirchenordnung Evangelische Landeskirche
+
+187.12
+
+§ 76
+Form
+1 Bei Stellenantritt von pfarramtlichen Verwesern oder Verweserinnen, bei angestellten Pfarrern oder Pfarrerinnen, Diakonen oder Diakoninnen sowie weiteren Angestellten obliegt die Leitung der Beauftragung dem Pfarramt und der Kirchenvorsteherschaft gemeinsam.
+2 Bei Beginn einer neuen Amtsdauer oder Amtsantritt von Behördenmitgliedern innerhalb der Amtsdauer obliegt die Leitung der Beauftragung dem Pfarramt und den
+Kirchenvorsteherschaftsmitgliedern gemeinsam.
+3 Bei Beginn einer neuen Amtsdauer oder Amtsantritt von Mitgliedern des Kirchenrats innerhalb der Amtsdauer obliegt die Leitung der Beauftragung einem oder mehreren Dekanen oder Dekaninnen und dem Synodepräsidium gemeinsam.
+4 Bei Stellenantritt von kantonalkirchlichen Beauftragten obliegt die Leitung der Beauftragung dem Kirchenrat.
+
+6d. Kindersegnung
+§ 77
+Bedeutung
+1 Die Kindersegnung ist Zuspruch der heilvollen Gegenwart Gottes für das Kind.
+Das Zeichen der Handauflegung bekräftigt das Segenswort.
+§ 78
+Form
+1 Die Kindersegnung wird auf Wunsch der Eltern an ungetauften Kindern in der Regel in einem Gemeindegottesdienst vollzogen. Sie ersetzt nicht die Taufe.
+§ 79
+Elterngespräch
+1 Der Pfarrer oder die Pfarrerin führt mit den Eltern ein Gespräch über die Bedeu tung und die Gestaltung der Segnungsfeier.
+
+6e. Taufgedächtnis und Taufbestätigung
+§ 80
+Taufgedächtnis, Bedeutung
+1 Das Taufgedächtnis erinnert die versammelte Gemeinde an die Verheissung und
+Verpflichtung der Taufe und macht diese den Getauften bewusst.
+2 Der Akt des Taufgedächtnisses kann mit einem Glaubensbekenntnis, der Erklärung
+der Verpflichtung zu einem christlichen Leben und einer symbolischen Handlung,
+die sich eindeutig von einer Taufhandlung unterscheiden muss, verbunden werden.
+
+17
+
+187.12
+
+Kirchenordnung Evangelische Landeskirche
+
+§ 81
+Taufgedächtnis, Form
+1 Die Feier des Taufgedächtnisses wird in einem Gottesdienst begangen.
+§ 82
+Taufbestätigung, Bedeutung
+1 Bei der Taufbestätigung werden einzelnen Kirchenmitgliedern die mit ihrer Taufe
+verbundenen Verheissungen bestätigt.
+2 Das Kirchenmitglied kann seinen Glauben vor der Gemeinde bekennen und die mit
+der Taufe verbundene Verpflichtung zu einem christlichen Leben bekräftigen. Dies
+kann mit einer symbolischen Handlung, die sich eindeutig von einer Taufhandlung
+unterscheiden muss, verbunden werden.
+§ 83
+Taufbestätigung, Form
+1 Die Taufbestätigung erfolgt auf Wunsch eines Kirchenmitgliedes und findet nach
+einem vorbereitenden Gespräch mit dem Pfarrer oder der Pfarrerin in einem Gottesdienst statt.
+
+6f. Gottesdienstliche Handlungen und Segensfeiern bei weiteren
+Anlässen
+§ 84
+Feier bei bedeutenden lebensgeschichtlichen Ereignissen von Personen
+1 Aus Anlass bedeutender lebensgeschichtlicher Ereignisse können auf Wunsch der
+Betroffenen gottesdienstliche Handlungen oder Segensfeiern durchgeführt werden.
+Ein Anspruch darauf besteht nicht.
+2 Der Pfarrer oder die Pfarrerin informiert die Kirchenvorsteherschaft über die diesbezüglichen Wünsche, die an sie herangetragen werden, und begründet seine beziehungsweise ihre Entscheidung. Wenn die Feier öffentlichen Charakter hat, ist das
+Einverständnis der Kirchenvorsteherschaft erforderlich.
+§ 85
+Feier bei bedeutenden Ereignissen im Leben von Kirchgemeinden
+1 Aus Anlass bedeutender Ereignisse im Leben von Kirchgemeinden können besondere gottesdienstliche Handlungen und Segensfeiern vollzogen werden.
+
+7. Kind und Jugend
+§ 86
+Grundsatz
+1 Die Verantwortung für die religiöse Erziehung von Kindern und Jugendlichen liegt
+bei den Eltern oder den Sorgeberechtigten.
+
+18
+
+Kirchenordnung Evangelische Landeskirche
+
+187.12
+
+Die Kirche unterstützt die Eltern oder die Sorgeberechtigten bei der mit der Taufe
+übernommenen Verpflichtung, die Kinder im christlichen Glauben zu erziehen. Sie
+bietet ihre diesbezüglichen Dienste auch Eltern oder den Sorgeberechtigten von ungetauften Kindern und Jugendlichen an.
+3 Die Kirche fördert die Kinder und Jugendlichen auf dem Weg zu einem mündigen,
+verantwortungsvollen Christsein. Sie sollen den Glauben kennen lernen und in das
+kirchliche Leben hineinwachsen. In der kirchlichen Gemeinschaft sollen sie Begleitung, Lebenshilfe und Glaubensstärkung erfahren.
+4 Dazu erlässt die Synode eine Verordnung zu den drei Bereichen:
+a)
+Religions- und Konfirmationsunterricht;
+b)
+Kirchliches Feiern mit Kindern und Jugendlichen;
+c)
+Kirchliche Freizeitangebote.
+2
+
+§ 87
+Verantwortung
+1 Die Kirchenvorsteherschaft erlässt im Rahmen der synodalen Verordnung eine
+gemeindeeigene Regelung und trägt die Verantwortung für die Umsetzung.
+§ 88
+Zusammenarbeit mit Eltern
+1 Die Kirchenvorsteherschaft fördert die Mitwirkung in der Gemeinde, die Zusammenarbeit und Kontakte zwischen den Eltern und Mitarbeitenden in allen drei Bereichen.
 § 89
-Kurzfristige Abweichungen
-1 Wenn eine Kirchenvorsteherschaft ein begründetes Gesuch vorlegt, kann der Kirchenrat kurzfristige Abweichungen von einzelnen Bestimmungen dieser Kirchenordnung erlauben. Er erstattet der Synode hierüber Bericht.
+Zusammenarbeit mit Schulen und anderen Kirchen
+1 Die Kirchenvorsteherschaft pflegt und fördert insbesondere im Bereich des Religionsunterrichts die Zusammenarbeit mit den Verantwortlichen der Schulen sowie den
+Verantwortlichen der katholischen Kirchgemeinden und allenfalls anderer Kirchen.
+
+7a. Religionsunterricht
 § 90
+Grundsatz
+1 Im Religionsunterricht lernen Kinder und Jugendliche die Botschaft und den Gebrauch der Bibel, wichtige Personen und Ereignisse der Kirchengeschichte sowie
+kirchliches Liedgut kennen. Sie beschäftigen sich mit Lebens- und Glaubensfragen
+und werden in die Bedeutung von Taufe und Abendmahl eingeführt.
+2 Sowohl in der Primarschule als auch in der Sekundarstufe I wird Religionsunterricht erteilt.
+
+19
+
+187.12
+
+Kirchenordnung Evangelische Landeskirche
+
+§ 91
+Religionsunterricht in der Schule
+1 Der Kirchenrat und die Kirchenvorsteherschaft setzen sich für die Beibehaltung der
+Integration des kirchlichen Religionsunterrichts in der Schule ein.
+§ 92
+Organisation
+1 Die Kirchenvorsteherschaft ist verantwortlich für die Organisation und Durchführung des Religionsunterrichts für alle Schulstandorte in ihrem Einzugsgebiet.
+2 Der Kirchenrat unterstützt die Standortgemeinde bei der Organisation und Durchführung des Religionsunterrichts an Privat-, Sonder- und Sportschulen.
+§ 93
+Unterrichtsformen
+1 Der Religionsunterricht wird in der Regel wöchentlich oder vierzehntäglich im
+Rahmen des Stundenplans der Schule erteilt.
+2 Ein Teil des Religionsunterrichts kann in Blockunterricht, an Projekttagen und in
+Lagern erteilt werden. Diese Unterrichtsformen sind mit den Schulen, den Organen
+der beteiligten evangelischen Kirchgemeinden und ökumenischen Partnern abzusprechen.
+§ 94
+Besuch
+1 Der Besuch des Religionsunterrichts ist für Kinder und Jugendliche, die der Evangelischen Landeskirche des Kantons Thurgau angehören, grundsätzlich obligatorisch.
+§ 95
+
+Zulassung von Kindern, die nicht der Evangelischen Landeskirche angehören
+1 Schüler oder Schülerinnen, die nicht der Evangelischen Landeskirche angehören,
+haben die Möglichkeit, mit Einverständnis der Eltern oder der Sorgeberechtigten den
+Religionsunterricht zu besuchen, sofern nicht die Kirchenvorsteherschaft auf Antrag
+der Lehrperson etwas anderes beschliesst.
+§ 96
+Leitung
+1 Der Religionsunterricht ist auf allen Stufen von dazu ausgebildeten Lehrpersonen
+zu erteilen.
+§ 97
+Lehrplan
+1 Der Religionsunterricht richtet sich inhaltlich nach dem vom Kirchenrat festgelegten Lehrplan.
+
+20
+
+Kirchenordnung Evangelische Landeskirche
+
+187.12
+
+§ 98
+Fachaufsicht
+1 In der Fachaufsicht wird die Kirchenvorsteherschaft von einer vom Kirchenrat bestimmten Fachstelle unterstützt.
+
+7b. Kirchliches Feiern mit Kindern und Jugendlichen
+§ 99
+Grundsatz
+1 Durch Feiern wird Kindern und Jugendlichen ein Zugang zum gottesdienstlichen
+Leben ermöglicht und Wesentliches aus dem christlichen Glauben vermittelt.
+2 Die Teilnahme steht allen offen, unabhängig von ihrer Kirchenzugehörigkeit.
+§ 100
+Feiern für Kleinkinder
+1 Für vorschulpflichtige Kinder bietet die Kirchgemeinde nach Möglichkeit Feiern
+an, zu denen Erwachsene die Kinder begleiten.
+§ 101
+Kindergottesdienst (Sonntagschule)
+1 Für Kinder ab vier Jahren bietet die Kirchgemeinde nach Möglichkeit Kindergottesdienste an.
+§ 102
+Feiern und Anlässe für Jugendliche
+1 Die Kirchgemeinde lädt Kinder und Jugendliche auf Mittel- und Sekundarstufe I zu
+altersgerechten Gottesdiensten und Anlässen ein.
+§ 103
+Generationen übergreifende Anlässe
+1 Die Kirchgemeinde bietet regelmässig Generationen übergreifende Gottesdienste
+an.
+§ 104
+Leitung
+1 Die Leitung von Feiern für Kleinkinder und von Kindergottesdiensten obliegt den
+von der Kirchenvorsteherschaft dazu beauftragten Personen, die die entsprechenden
+Voraussetzungen mitbringen.
+2 Die Leitung der Feiern und Anlässe für Jugendliche obliegt Pfarrern, Pfarrerinnen,
+Diakonen, Diakoninnen oder dafür Ausgebildeten, die von der Kirchenvorsteherschaft dazu beauftragt werden.
+
+21
+
+187.12
+
+Kirchenordnung Evangelische Landeskirche
+
+§ 105
+Zeitliche Ansetzung
+1 Die Kirchenvorsteherschaft regelt die zeitliche Ansetzung der Angebote. Sie sorgt
+dafür, dass über das ganze Jahr verteilt genügend und verschiedenartige Angebote
+bestehen. Davon soll ein angemessener Teil auf den Sonntag gelegt werden.
+
+7c. Konfirmationsjahr
+§ 106
+Grundsatz
+1 Aufgabe und Ziel des Konfirmationsjahrs ist es, den Jugendlichen einen Überblick
+über die wesentlichen Inhalte des christlichen Glaubens zu vermitteln, sie mit dem
+Leben der Kirchgemeinde und dem kirchlichen Liedgut vertraut zu machen, sie zum
+Glauben zu ermutigen sowie die Fähigkeit zu fördern, als Christen zu leben.
+§ 107
+Leitung
+1 Die Erteilung des Unterrichts und die weitere Gestaltung des Konfirmationsjahrs
+ist Aufgabe des Pfarrers oder der Pfarrerin.
+2 Auf Antrag der Kirchenvorsteherschaft kann der Kirchenrat auch andere Personen
+mit der Leitung beauftragen.
+§ 108
+Umfang
+1 Der Konfirmationsunterricht umfasst mindestens 40 Lektionen. Mit Einverständnis
+der Kirchenvorsteherschaft kann der Unterricht mit einem Lager, Gemeinschaft fördernden Aktivitäten und anderen Veranstaltungen ergänzt werden.
+§ 109
+Voraussetzung
+1 Voraussetzung für die Aufnahme ins Konfirmationsjahr ist die Erfüllung der von
+der Kirchenvorsteherschaft aufgrund der Verordnung Kirche, Kind und Jugend erlassenen Regelung.
+2 Der Konfirmationsunterricht beginnt in der Regel im dritten Schuljahr der Sekundarstufe I.
+3 Über Ausnahmen entscheidet die Kirchenvorsteherschaft auf Antrag des zuständigen Pfarramts.
+§ 110
+Disziplinarische Massnahmen
+1 Bei anhaltend und massiv störendem Verhalten kann die Kirchenvorsteherschaft
+nach mündlicher Kontaktaufnahme mit den Eltern und schriftlicher Mahnung einen
+Konfirmanden oder eine Konfirmandin um ein Jahr zurückstellen.
+
+22
+
+Kirchenordnung Evangelische Landeskirche
+
+187.12
+
+§ 111
+Zuständigkeit
+1 Der Konfirmationsunterricht wird beim zuständigen Pfarrer oder der zuständigen
+Pfarrerin der Kirchgemeinde des Wohnsitzes besucht.
+2 Für Gesuche um Zuteilung zu einem andern Pfarrer oder einer andern Pfarrerin innerhalb der eigenen Gemeinde ist die Kirchenvorsteherschaft zuständig.
+3 Eltern, die ihre Jugendlichen in einer andern Kirchgemeinde unterrichten beziehungsweise konfirmieren lassen wollen, stellen ein begründetes Gesuch an die Kirchenvorsteherschaft der Gemeinde, in der der Unterricht oder die Konfirmation stattfinden sollen. Diese entscheidet im Einvernehmen mit dem Pfarramt, bei dem der
+Unterricht besucht oder die Konfirmation vorgenommen werden soll und nach
+Rücksprache mit der Kirchenvorsteherschaft der Wohnsitzkirchgemeinde.
+§ 112
+Elternbesuche
+1 Im Konfirmationsjahr besucht der Pfarrer oder die Pfarrerin die Eltern der Konfirmanden und Konfirmandinnen.
+
+7d. Konfirmation
+§ 113
+Bedeutung
+1 Bei der Konfirmation erhalten die Jugendlichen die Gelegenheit, zusammen mit
+der Gemeinde ihren Glauben zu bekennen und die mit der Taufe verbundene Einladung zu einem christlichen Leben zu bekräftigen. Ihnen wird das Ja Gottes bestätigt,
+das ihnen bei der Taufe zugesprochen worden ist.
+2 Die Konfirmation beinhaltet Segen und Fürbitte für die Jugendlichen und bestätigt
+den Abschluss des kirchlichen Unterrichts sowie die Mitgliedschaft in der Evangelischen Landeskirche.
+3 Den Konfirmanden und Konfirmandinnen wird ein Bibelwort persönlich zugesprochen.
+§ 114
+Form
+1 Die Konfirmation findet nach empfangenem Unterricht vor versammelter
+Gemeinde in einem Gottesdienst statt.
+§ 115
+Zulassung zur Konfirmation
+1 Der regelmässige Besuch des Konfirmationsunterrichts sowie der weiteren Aktivitäten und Veranstaltungen und der Gottesdienste im Rahmen der gemeindeeigenen
+Regelung sind Voraussetzung für die Konfirmation.
+
+23
+
+187.12
+
+Kirchenordnung Evangelische Landeskirche
+
+§ 116
+Urkunde
+1 Die vollzogene Konfirmation wird den Konfirmierten mit einer Urkunde bestätigt.
+§ 117
+Zeitliche Ansetzung
+1 Die Konfirmation findet an einem von der Kirchenvorsteherschaft festgelegten
+Sonn- oder Feiertag statt, frühestens am 4. Sonntag nach Ostern und spätestens am
+Sonntag Trinitatis.
+
+7e. Kirchliche Freizeitangebote
+§ 118
+Bedeutung
+1 Kirchliche Freizeitangebote für Kinder und Jugendliche fördern die soziale Kompetenz und das Erlebnis in der Gemeinschaft und bieten Gelegenheit, im christlichen
+Glauben zu wachsen.
+§ 119
+Angebot
+1 Die Kirchgemeinde fördert und unterstützt geeignete kirchliche Freizeitangebote
+und -projekte für Kinder und Jugendliche auf allen Altersstufen.
+2 Die Verantwortlichen pflegen die regionale Zusammenarbeit und den Kontakt mit
+den entsprechenden Jugendverbänden.
+3 Die Kirchgemeinde kann Angebote offener Jugendarbeit der Schulgemeinde, der
+Politischen Gemeinde oder anderer Institutionen mittragen und unterstützen.
+§ 120
+Leitung
+1 Mit Leitungsaufgaben werden Mitarbeiter und Mitarbeiterinnen betraut, welche die
+entsprechenden Voraussetzungen mitbringen.
+2 Die Kirchgemeinde fördert die freiwillige Mitarbeit junger Erwachsener.
+
+8. Seelsorge
+§ 121
+Bedeutung
+1 Seelsorge ist Lebens- und Glaubenshilfe in der Begegnung von Mensch zu Mensch
+aufgrund des Evangeliums und ist grundsätzlich allen Gemeindegliedern aufgetragen.
+
+24
+
+Kirchenordnung Evangelische Landeskirche
+
+187.12
+
+§ 122
+Auftrag und Form
+1 Landeskirche und Kirchgemeinden sorgen dafür, dass besonders Menschen, welche
+sich in seelischer oder leiblicher Notlage befinden, seelsorglich begleitet werden,
+auch in den Heimen, Spitälern und Gefängnissen.
+2 Seelsorge geschieht durch Wahrnehmung, Zuwendung, Mitfühlen, Zuspruch, Vergebung, im Trösten oder Ermahnen und in der Unterstützung beim Suchen von
+gangbaren Wegen in die Zukunft. Dies kann mit Schriftlesung, Gebet, Abendmahl
+und Segen verbunden sein.
+§ 123
+Seelsorgedienst
+1 Seelsorge ist ein wesentlicher Auftrag des Pfarrers oder der Pfarrerin sowie, je
+nach Pflichtenheft, des Diakons oder der Diakonin oder allfälliger weiterer Mitarbeitender im sozialdiakonischen Dienst.
+2 In der Seelsorge kann, mit Zustimmung der Kirchenvorsteherschaft, der Pfarrer
+oder die Pfarrerin dazu ausgebildete Gemeindeglieder als Seelsorgebeauftragte einsetzen. Er oder sie ist für deren Begleitung zuständig.
+§ 124
+Schweigepflicht
+1 Seelsorgliches Handeln verpflichtet zu Verschwiegenheit.
+2 Pfarrer, Pfarrerinnen, Diakone und Diakoninnen wahren Geheimnisse, die ihnen
+um ihres Berufes willen anvertraut werden oder die sie in dessen Ausübung wahrnehmen. Werden sie von anderen Personen unterstützt, so unterstehen diese der gleichen Geheimhaltungspflicht.
+3 Die zur Wahrung des Berufsgeheimnisses verpflichteten Personen dürfen solche
+Geheimnisse nur mit schriftlicher Bewilligung der anvertrauenden Person oder des
+Kirchenrats offenlegen. Dieser kann die Zustimmung erteilen, wenn überwiegende
+kirchliche, öffentliche oder private Interessen dies gebieten.
+§ 125
+Respekt und Grenzen
+1 Alle in der Seelsorge Tätigen wahren die für den freien und unbefangenen Umgang
+nötige Distanz zu den begleiteten Menschen.
+2 Sie tragen ihren eigenen fachlichen und menschlichen Grenzen Rechnung und helfen, soweit angezeigt, den begleiteten Menschen bei der Suche nach einer geeigneten Fachperson.
+
+25
+
+187.12
+
+Kirchenordnung Evangelische Landeskirche
+
+9. Diakonie, Mission, Ökumene, Entwicklungszusammenarbeit
+und Bewahrung der Schöpfung
+9a. Diakonie
+§ 126
+Bedeutung
+1 Diakonie ist der Auftrag aus dem Evangelium an die christliche Gemeinde, sich für
+jene einzusetzen, die sich in schwierigen Lebenslagen befinden und dauernd oder
+vorübergehend Hilfe, Begleitung oder Trost brauchen.
+2 Das diakonische Handeln orientiert sich an Botschaft, Leben und Handeln von Jesus Christus und der neutestamentlichen Gemeinde.
+§ 127
+Auftrag
+1 Alle Gemeindeglieder sind zum diakonischen Handeln aufgerufen.
+2 Die Angebote der Diakonie sind offen für alle Menschen, unabhängig von Herkunft, Biographie, Konfession und Religion.
+§ 128
+Stellen
+1 Zur Umsetzung des diakonischen Auftrags kann die Kirchgemeinde beim Kirchenrat die Schaffung von Diakonatsstellen beantragen.
+2 Die Kirchgemeinde kann selbst Stellen für entsprechend ausgebildete Mitarbeitende im sozialdiakonischen Dienst schaffen.
+§ 129
+Gruppen
+1 Zur Förderung von diakonischem Handeln in der Gemeinde können Gruppen gebildet werden, namentlich Gruppen für den Besuchsdienst und für Fahrdienste sowie
+Schicksals- und Selbsthilfegruppen.
+§ 130
+Zusammenarbeit
+1 Die Kirchenvorsteherschaft fördert und unterstützt diakonische und soziale Dienste
+und Werke.
+2 Dazu kann sie mit anderen Institutionen zusammenarbeiten und sich am Aufbau regionaler Projekte beteiligen.
+
+26
+
+Kirchenordnung Evangelische Landeskirche
+
+187.12
+
+9b. Mission, Ökumene und Entwicklungszusammenarbeit
+§ 131
+Bedeutung
+1 Mission gehört zum Wesen und Auftrag der Gemeinde Jesu Christi. Sie ist Verkündigung des Evangeliums in Wort und Tat sowie Einladung zur Nachfolge Jesu
+Christi. Dies geschieht innerhalb der Kirche sowie darüber hinaus. Alle Mission erfolgt in Respekt gegenüber christlichen Partnern sowie anderen Religionen und Kulturen.
+2 Ökumene ist das Bestreben, ein gemeinsames Verständnis des Glaubens und die
+Solidarität unter Christen und christlichen Kirchen weltweit zu fördern.
+3 Entwicklungszusammenarbeit ist weltweites diakonisches Engagement. Sie umfasst insbesondere partnerschaftliche Hilfe zur Selbsthilfe.
+§ 132
+Auftrag und Form
+1 Landeskirche und Kirchgemeinden nehmen die Anliegen der Mission, der Ökumene und der Entwicklungszusammenarbeit wahr.
+2 Sie sensibilisieren für die grenzüberschreitende Dimension des christlichen Glaubens und für entwicklungspolitische Fragen.
+3 Sie suchen nach Wegen, auch mit Menschen, die der Kirche fern stehen, im Gespräch zu sein und ihnen das Evangelium zu bezeugen, und motivieren die Mitglieder der Gemeinde, dies ebenfalls zu tun.
+§ 133
+Zusammenarbeit
+1 Wo es der Erfüllung dieses Auftrags dient, arbeiten die Kirchenvorsteherschaft und
+der Kirchenrat mit anderen Kirchen und Missionen sowie mit geeigneten kirchlichen
+und nicht-kirchlichen Institutionen, Werken und Gemeinschaften zusammen.
+§ 134
+Anwendung im innerkirchlichen Bereich
+1 Wo bei kirchlichen Entscheidungen Anliegen der weltweiten Gerechtigkeit betroffen sind, tragen die Verantwortlichen diesen Rechnung.
+§ 135
+Bezug zum Kirchenjahr
+1 Landeskirche und Kirchgemeinden nehmen während des ganzen Kirchenjahrs, namentlich jedoch in der Advents- und Passionszeit, Anliegen der Mission und der
+Entwicklungszusammenarbeit auf.
+
+27
+
+187.12
+
+Kirchenordnung Evangelische Landeskirche
+
+9c. Bewahrung der Schöpfung
+§ 136
+Bedeutung und Auftrag
+1 Der Glaube an Gott den Schöpfer lädt zur Freude an der Schöpfung und zum Lob
+des Schöpfers ein und verpflichtet zu einer nachhaltigen Nutzung der Ressourcen, zu
+einem sorgsamen Umgang mit den Mitgeschöpfen und zum Engagement für die Bewahrung der Lebensgrundlagen.
+§ 137
+Anwendung im innerkirchlichen Bereich
+1 Wo bei kirchlichen Entscheidungen Anliegen der Bewahrung der Schöpfung
+betroffen sind, tragen die Verantwortlichen diesen Rechnung, namentlich bei Fragen
+der Energienutzung im Blick auf den Betrieb von kirchlichen Gebäuden.
+§ 138
+Bezug zum Kirchenjahr
+1 Landeskirche und Kirchgemeinden nehmen während des ganzen Kirchenjahrs, namentlich jedoch in der ökumenischen Schöpfungszeit im Herbst, Anliegen des
+Schöpfungslobs und der Bewahrung der Schöpfung auf.
+
+10. Erwachsenenbildung und Kultur, Bauten
+10a. Erwachsenenbildung und Kultur
+§ 139
+Bedeutung
+1 Landeskirche und Kirchgemeinden ermöglichen ihren erwachsenen Mitgliedern sowie weiteren Kreisen der Bevölkerung, den christlichen Glauben und die vom Christentum geprägte Kultur vertieft kennen und verstehen zu lernen.
+§ 140
+Form
+1 Kirchliche Erwachsenenbildung orientiert sich am christlichen Gottes-, Menschenund Gesellschaftsbild. Sie nimmt erwachsene Menschen ganzheitlich mit ihrem je
+eigenen Lebens- und Erfahrungshintergrund wahr.
+§ 141
+Auftrag
+1 Landeskirche und Kirchgemeinden führen Veranstaltungen und Kurse für Erwachsene durch, die eine Vertiefung ihres Glaubens, Verständnis für Geschichte,
+Gegenwart und Zukunft der Kirche sowie eine Auseinandersetzung mit aktuellen
+Zeitfragen und Herausforderungen ermöglichen.
+
+28
+
+Kirchenordnung Evangelische Landeskirche
+
+187.12
+
+§ 142
+Musik
+1 Landeskirche und Kirchgemeinden fördern die Musik als wesentlichen Ausdruck
+christlichen Glaubens und Lebens, insbesondere Instrumental-, Chor- und solistische
+Musik unterschiedlicher Stilrichtungen, sowie Tanz.
+§ 143
+Bildende und gesellige Veranstaltungen
+1 Die Kirchgemeinde bietet generationenspezifische und generationenübergreifende
+Veranstaltungen an und fördert diesbezügliche Eigeninitiativen.
+§ 144
+Interreligiöser Dialog
+1 Landeskirche und Kirchgemeinden beteiligen sich aktiv am interreligiösen Dialog
+und unterstützen ihre Mitglieder dabei.
+
+10b. Bauten
+§ 145
+Verantwortlichkeit
+1 Die Kirchenvorsteherschaft nimmt die Verantwortung beim Unterhalt und insbesondere bei der Erhaltung wertvoller Bausubstanz von Kirchen und andern Gebäuden im Besitz der Kirchgemeinde wahr.
+2 Sie berücksichtigt bei Renovationen, Neubauten und Ergänzungsbauten liturgische,
+ökologische, praktische, ästhetische, denkmalpflegerische und finanzielle Gesichtspunkte.
+3 Sie ermöglicht den Zugang und die Teilhabe an den Gottesdiensten und Veranstaltungen auch für Menschen mit Behinderung.
+§ 146
+Zugang ausserhalb von Gottesdiensten und Veranstaltungen
+1 Die Kirchenvorsteherschaft ermöglicht durch grosszügig gewährten Zugang auch
+ausserhalb der Gottesdienstzeiten und Veranstaltungen das persönliche Erleben der
+Stille und Besinnung sowie das Kennenlernen der im Kirchenbau erkennbaren Glaubensverkündigung und Kulturgeschichte.
+2 Die Kirchenvorsteherschaft trifft geeignete Massnahmen, dass der Charakter der
+Kirchen als Orte der Stille und Andacht gewahrt bleibt.
+§ 147
+Benutzung kirchlicher Räumlichkeiten
+1 Kirchliche Anlässe haben bei der Benutzung der Räumlichkeiten Vorrang.
+
+29
+
+187.12
+
+Kirchenordnung Evangelische Landeskirche
+
+Die Kirchenvorsteherschaft entscheidet, inwiefern Räumlichkeiten der Kirchgemeinde für Anlässe zur Verfügung gestellt werden, welche nicht von der Kirchgemeinde verantwortet werden. Die Ziele der Anlässe und der betreffenden Trägerschaften dürfen den Zielen der Evangelischen Landeskirche nicht zuwiderlaufen.
+3 Wird die Kirche zur Verfügung gestellt, ist dem Charakter des Raums Rechnung zu
+tragen.
+4 Die Kirchenvorsteherschaft kann ein Reglement für die Nutzung ihrer Räumlichkeiten durch Dritte erlassen.
+2
+
+11. Öffentlichkeitsarbeit
+§ 148
+Bedeutung
+1 Landeskirche und Kirchgemeinden pflegen die Öffentlichkeitsarbeit und machen
+ihr Wirken und das Evangelium auch auf diese Weise bekannt.
+§ 149
+Form
+1 Kirchenrat und Kirchenvorsteherschaften sorgen für sachgemässe und rechtzeitige
+Information gegen innen und aussen.
+§ 150
+Vertretung in der Öffentlichkeit
+1 Der Kirchenrat vertritt die Landeskirche in der Öffentlichkeit. Er kann zu wichtigen Fragen durch öffentliche Erklärungen Stellung nehmen.
+2 Die Kirchenvorsteherschaft vertritt die Kirchgemeinde in der Öffentlichkeit.
+§ 151
+Stellungnahmen
+1 Wo sich kirchliche Amtspersonen im Namen der Kirche zu gesellschaftlichen und
+politischen Themen äussern, sind sie gehalten, sachkompetent und spezifisch
+biblisch-kirchlich zu argumentieren.
+§ 152
+Erscheinungsbild
+1 Der Kirchenrat legt die Rahmenbedingungen für einen einheitlichen Auftritt von
+Landeskirche und Kirchgemeinden fest.
+§ 153
+Publikation
+1 Das offizielle Publikationsorgan der Landeskirche ist das Amtsblatt des Kantons
+Thurgau.
+
+30
+
+Kirchenordnung Evangelische Landeskirche
+
+187.12
+
+Die Landeskirche kann sich an der Herausgabe von kirchlichen Zeitungen beteiligen oder solche selber produzieren. Zuständig für einen solchen Entscheid ist die
+Synode.
+3 Der Kirchenrat kann mit der Trägerschaft des Kirchenboten eine Zusammenarbeit
+vereinbaren.
+4 Landeskirche und Kirchgemeinden sorgen für Präsenz in den Medien.
+2
+
+12. Verschiedenes
+12a. Erneuerung
+§ 154
+Innovationsbemühungen
+1 Die Evangelische Landeskirche des Kantons Thurgau fördert Innovationsbemühungen durch Impulse, Begleitung, Austausch und finanzielle Beiträge.
+
+12b. Registerführung
+§ 155
+Registerführung
+1 Alle im Einzugsgebiet einer Kirchgemeinde vollzogenen Taufen, Konfirmationen,
+Trauungen und Bestattungen sind vom Pfarramt mit den erforderlichen Personalien
+in deren Register einzutragen.
+
+12c. Amtsübergabe
+§ 156
+Amtsübergabe
+1 Anlässlich von Amtsübergaben bei Wechseln im Pfarramt, Präsidium oder Pflegeramt wird ein Protokoll erstellt und im Archiv abgelegt.
+2 Amtsübergaben bei Pfarrwechseln finden in Anwesenheit einer Vertretung des Kirchenrats statt, die auch das Protokoll mitunterzeichnet.
+
+31
+
+187.12
+
+Kirchenordnung Evangelische Landeskirche
+
+12d. Archiv
+§ 157
+Archivverwaltung
+1 Die Kirchenvorsteherschaft bewahrt Register, Urkunden, Protokolle, Verträge und
+andere wichtige Akten sowie Tauf- und Abendmahlsgeschirr, das nicht im Gebrauch
+steht, in einem gesicherten Archiv auf.
+2 Akten der Aufsichts- und Pfarrwahlkommission sind im Archiv separat und unter
+Verschluss aufzubewahren. Zugriff haben das Präsidium und das Aktuariat.
+§ 158
+Archivordnung
+1 Der Kirchenrat erlässt eine Verordnung über die Register- und Aktenführung,
+Amtsübergabe und Archivverwaltung.
+2 Der Kirchenrat prüft die Führung des Archivs im Rahmen von Visitationen und
+Amtsübergaben.
+
+12e. Amtsgeheimnis und Datenschutz
+§ 159
+Amtsgeheimnis
+1 Mitglieder der Behörden und Kommissionen sowie Mitarbeitende der Kirchgemeinden und der Landeskirche sind verpflichtet, in Amts- und Dienstsachen die
+Verschwiegenheit zu beachten, und zwar auch nach Beendigung des Amts- oder
+Dienstverhältnisses.
+2 Zuständig zur Entbindung vom Amtsgeheimnis ist in allen Fällen der Kirchenrat.
+§ 160
+Datenschutz
+1 Die Erfassung und die Bearbeitung von Personendaten richten sich nach dem
+kantonalen Datenschutzgesetz.
+2 Kirchenvorsteherschaften, Pfarrämter und Kirchenrat sind befugt, zur Erfüllung ihrer Aufgabe Daten untereinander auszutauschen.
+
+12f. Glockenläuten
+§ 161
+Glockengeläute am Vorabend
+1 Jeder Sonn- und Feiertag wird am Vorabend durch Glockengeläute angekündigt.
+
+32
+
+Kirchenordnung Evangelische Landeskirche
+
+187.12
+
+§ 162
+Läuteordnung
+1 Die Kirchgemeinde entscheidet über die Läuteordnung, die das liturgische Läuten
+bei Gottesdiensten, zur Anzeige von Betzeiten sowie den Stundenschlag regelt.
+§ 163
+Ausserordentliches Glockenläuten
+1 Aus ausserordentlichem Anlass kann die Kirchenvorsteherschaft für die Kirchen
+im Gebiet der Kirchgemeinde und der Kirchenrat für die Kirchen im Gebiet der
+Landeskirche das Läuten der Glocken anordnen.
+
+12g. Schlussbestimmungen
+§ 164
+Übergang
+1 Wo kantonales oder kommunales landeskirchliches Recht den Bestimmungen dieser Kirchenordnung widerspricht, ist dieses innerhalb einer Frist von fünf Jahren ab
+Inkrafttreten der Kirchenordnung anzupassen.
+§ 165
 Inkraftsetzung
-1 Diese Kirchenordnung der Evangelischen Landeskirche des Kantons Thurgau wird
-der evangelisch-konfessionellen Volksabstimmung unterbreitet. Sie tritt nach Annahme durch die Stimmberechtigten der Evangelischen Landeskirche auf einen vom
-Kirchenrat zu bestimmenden Zeitpunkt in Kraft. Sie ersetzt die Kirchenordnung
-vom 7. März 19211).
+1 Diese Kirchenordnung tritt auf einen durch den Kirchenrat festzulegenden Zeitpunkt in Kraft1).
+2 Diese Kirchenordnung untersteht gemäss § 9 der Verfassung der Evangelischen
+Landeskirche des Kantons Thurgau vom 27. November 2000 dem fakultativen Referendum.
 
 1)
 
-In Kraft gesetzt auf den 1. April 1979.
+In Kraft getreten auf den 1. Dezember 2014.
 
-15
+33
 
 187.12
 
@@ -587,16 +1225,16 @@ Kirchenordnung Evangelische Landeskirche
 Element
 Erlass
 
-16
+34
 
 Beschluss
-20.02.1978
+17.02.2014
 
 Inkrafttreten
-01.04.1979
+01.12.2014
 
 Änderung
 Erstfassung
 
 Amtsblatt
-keine Angabe
+25/2014
