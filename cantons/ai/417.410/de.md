@@ -3,180 +3,143 @@ jurisdiction: "AI"
 number: "417.410"
 title: "Verordnung über die Erwachsenenbildung"
 lang: "de"
-version: "2006-10-23"
-source: "https://www.lexfind.ch/tolv/187563/de"
+version: "2014-12-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/417.410/versions/1547/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/919"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-1
+417.410
 
-447
+Verordnung über die Erwachsenenbildung
 
-Verordnung
-über die Erwachsenenbildung
-vom 26. November 19911
+vom 26.11.1991 (Stand 01.12.2014)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 18 des Gesetzes über Ausbildungsbeiträge vom 26. April 1987,2
+
+gestützt auf Art. 20 des Gesetzes über Ausbildungsbeiträge vom 26. April 1987, \*
+
 beschliesst:
 
-A. Allgemeine Bestimmungen
-Art. 1
-1
+# A. Allgemeine Bestimmungen
 
-Der Kanton fördert die allgemeine Erwachsenenbildung.
+###### Art. 1 Grundsatz
 
-Grundsatz
+<sup>1</sup> Der Kanton fördert die allgemeine Erwachsenenbildung.
 
-2
+<sup>2</sup> Er kann zu diesem Zweck
 
-Er kann zu diesem Zweck
-a) Beiträge ausrichten;
-b) die Erwachsenenbildung im Kanton koordinieren;
-c) Dienstleistungen vermitteln;
-d) Erwachsenenbildungsveranstaltungen anbieten;
-e) die Träger der Erwachsenenbildung oder Einzelpersonen beraten.
-Art. 2
-Die allgemeine Erwachsenenbildung vermittelt Kenntnisse und Fertigkeiten ausserhalb der schulischen Grundausbildung an Personen, die in der Regel das 18. Altersjahr zurückgelegt haben.
+- a) Beiträge ausrichten;
+- b) die Erwachsenenbildung im Kanton koordinieren;
+- c) Dienstleistungen vermitteln;
+- d) Erwachsenenbildungsveranstaltungen anbieten;
+- e) die Träger der Erwachsenenbildung oder Einzelpersonen beraten.
 
-Zweck
+###### Art. 2 Zweck
 
-Art. 3
-1
+<sup>1</sup> Die allgemeine Erwachsenenbildung vermittelt Kenntnisse und Fertigkeiten ausserhalb der schulischen Grundausbildung an Personen, die in der Regel das 18. Altersjahr zurückgelegt haben.
 
-Die Erwachsenenbildung wird soweit möglich durch privatrechtliche oder öffentlichrechtliche Träger angeboten.
-2
+###### Art. 3 Träger
 
-Die Schulgemeinden sollen im Rahmen ihrer Möglichkeiten die Erwachsenenbildung unterstützen, indem sie namentlich ihre Gebäude und Anlagen für diese Zwecke zur Verfügung stellen.
+<sup>1</sup> Die Erwachsenenbildung wird soweit möglich durch privatrechtliche oder öffentlich-rechtliche Träger angeboten.
 
-1 Mit Revisionen vom 25. November 1996, 21. Juni 2004 und 23. Oktober 2006.
-2 Ingress abgeändert durch GrRB vom 21. Juni 2004.
+<sup>2</sup> Die Schulgemeinden sollen im Rahmen ihrer Möglichkeiten die Erwachsenenbildung unterstützen, indem sie namentlich ihre Gebäude und Anlagen für diese Zwecke zur Verfügung stellen.
 
-Träger
+# B. Organisation
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+###### Art. 4 Landesschulkommission
 
-447
+<sup>1</sup> Die Landesschulkommission ist für die Förderung der Erwachsenenbildung zuständig.
 
-2
+<sup>2</sup> Sie entscheidet über die Ausrichtung von Kantonsbeiträgen im Rahmen des Budgets. Sie kann der Kommission für Erwachsenenbildung in diesem Rahmen eine beschränkte Finanzkompetenz erteilen. \*
 
-B. Organisation
-Art. 41
-Landesschulkommission
+###### Art. 5 Kommission für Erwachsenenbildung
 
-1
+<sup>1</sup> Die Landesschulkommission setzt eine Kommission für Erwachsenenbildung ein; diese konstituiert sich selbst.
 
-Die Landesschulkommission ist für die Förderung der Erwachsenenbildung zuständig.
-2
+<sup>2</sup> Der Kommission für Erwachsenenbildung gehören Vertreter des Erziehungsdepartementes, der Schulgemeinde und von Trägern der Erwachsenenbildung an. \*
 
-Sie entscheidet über die Ausrichtung von Kantonsbeiträgen im Rahmen des Budgets. Sie kann der Kommission für Erwachsenenbildung in diesem Rahmen eine
-beschränkte Finanzkompetenz erteilen.
-Art. 52
-Kommission für
-Erwachsenenbildung
+<sup>3</sup> Im Rahmen der Weisungen der Landesschulkommission hat die Kommission für Erwachsenenbildung insbesondere:
 
-1
+- a) die Erwachsenenbildung zusammen mit den Trägerinstitutionen im Kanton zu koordinieren;
+- b) \* gegebenenfalls Aus- und Weiterbildungskurse für Kursleiter im Rahmen der von der Landesschulkommission zugesprochenen Finanzkompetenz finanziell zu unterstützen oder selber Erwachsenenbildungsveranstaltungen durchzuführen;
+- c) \* zu Handen der Landesschulkommission Kriterien für die Gewährung von Beiträgen auszuarbeiten, Beitragsgesuche zu behandeln und, soweit sie die eigene Kompetenz übersteigen, der Landesschulkommission mit Antrag zur Beschlussfassung zu unterbreiten;
+- d) die Landesschulkommission, die Schulgemeinden und die Trägerinstitutionen über Fragen der Erwachsenenbildung zu beraten.
 
-Die Landesschulkommission setzt eine Kommission für Erwachsenenbildung ein;
-diese konstituiert sich selbst.
-2
+# C. Kantonsbeiträge
 
-Der Kommission für Erwachsenenbildung gehören Vertreter des Erziehungsdepartementes, der Schulgemeinde und von Trägern der Erwachsenenbildung an.
-3
+###### Art. 6 Beitragsvoraussetzungen a) hinsichtlich der Institution
 
-Im Rahmen der Weisungen der Landesschulkommission hat die Kommission für
-Erwachsenenbildung insbesondere:
-a) die Erwachsenenbildung zusammen mit den Trägerinstitutionen im Kanton zu
-koordinieren;
-b) gegebenenfalls Aus- und Weiterbildungskurse für Kursleiter im Rahmen der von
-der Landesschulkommission zugesprochenen Finanzkompetenz finanziell zu
-unterstützen oder selber Erwachsenenbildungsveranstaltungen durchzuführen;
-c) zu Handen der Landesschulkommission Kriterien für die Gewährung von Beiträgen auszuarbeiten, Beitragsgesuche zu behandeln und, soweit sie die eigene Kompetenz übersteigen, der Landesschulkommission mit Antrag zur Beschlussfassung zu unterbreiten;
-d) die Landesschulkommission, die Schulgemeinden und die Trägerinstitutionen
-über Fragen der Erwachsenenbildung zu beraten.
-C. Kantonsbeiträge
-Art. 6
-Beitragsvoraussetzungen
-a) hinsichtlich
-der Institution
+<sup>1</sup> Kantonsbeiträge können ausgerichtet werden an öffentliche Körperschaften sowie an privatrechtliche Trägerinstitutionen,
 
-Kantonsbeiträge können ausgerichtet werden an öffentliche Körperschaften sowie
-an privatrechtliche Trägerinstitutionen,
-a) deren Bildungsveranstaltungen in der Regel jedermann offenstehen;
-b) die zur Zusammenarbeit mit anderen Trägerinstitutionen und zur gegenseitigen
-Abstimmung der Bildungsangebote bereit sind;
-c) die angemessene eigene Leistungen erbringen;
+- a) deren Bildungsveranstaltungen in der Regel jedermann offenstehen;
+- b) die zur Zusammenarbeit mit anderen Trägerinstitutionen und zur gegenseitigen Abstimmung der Bildungsangebote bereit sind;
+- c) die angemessene eigene Leistungen erbringen;
+- d) deren Veranstaltungen dem Zweck der Erwachsenenbildung entsprechen und für die ein öffentliches Interesse vorliegt und
+- e) die ihre Kosten und Arbeitsergebnisse offenlegen.
 
-1 Ergänzt (Abs. 2) durch GrRB vom 25. November 1996 (Inkrafttreten: 1. Januar 1997). Abs. 2 abgeändert durch GrRB vom 23. Oktober 2006.
-2 Abgeändert (Abs. 3 lit. b und c) durch GrRB vom 25. November 1996 (Inkrafttreten: 1. Januar 1997).
-Abs. 2 ergänzt durch GrRB vom 23. Oktober 2006.
+###### Art. 7 b) hinsichtlich der Veranstaltungen
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-3
+<sup>1</sup> Kantonsbeiträge werden ausgerichtet:
 
-d)
-e)
+- a) für Weiterbildungsveranstaltungen wie Kurse und Kursreihen, Vorträge und Vortragsreihen;
+- b) für die Aus- und Weiterbildung von Kursleitern und Ausbildnern;
+- c) für die Vorbereitungs- und Einführungskosten von Veranstaltungen, die auf Anregung der Kommission für Erwachsenenbildung von einer Trägerinstitution neu in das Programm aufgenommen werden.
 
-447
+###### Art. 8 \* Beitragsverfahren
 
-deren Veranstaltungen dem Zweck der Erwachsenenbildung entsprechen und
-für die ein öffentliches Interesse vorliegt und
-die ihre Kosten und Arbeitsergebnisse offenlegen.
-Art. 7
+<sup>1</sup> Wer Kantonsbeiträge nach dieser Verordnung beansprucht, hat ein Beitragsgesuch der Kommission für Erwachsenenbildung einzureichen mit Kostenvoranschlag, Unterrichts- bzw. Veranstaltungsprogramm und voraussichtlichen Teilnehmerzahlen.
 
-Kantonsbeiträge werden ausgerichtet:
-a) für Weiterbildungsveranstaltungen wie Kurse und Kursreihen, Vorträge und
-Vortragsreihen;
-b) für die Aus- und Weiterbildung von Kursleitern und Ausbildnern;
-c) für die Vorbereitungs- und Einführungskosten von Veranstaltungen, die auf Anregung der Kommission für Erwachsenenbildung von einer Trägerinstitution neu
-in das Programm aufgenommen werden.
+<sup>2</sup> Übersteigt das Gesuch die Finanzkompetenz der Kommission für Erwachsenenbildung, leitet diese das Gesuch mit Antrag an die Landesschulkommission weiter.
 
-b) hinsichtlich
-der Veranstaltungen
+<sup>3</sup> Die Träger der Erwachsenenbildung sind verpflichtet, nach der Durchführung einer Veranstaltung, für die Kantonsbeiträge zugesichert wurden, eine detaillierte Abrechnung mit Belegen vorzulegen.
 
-Art. 81
-1
+###### Art. 9 Behandlung von Beitragsgesuchen
 
-Wer Kantonsbeiträge nach dieser Verordnung beansprucht, hat ein Beitragsgesuch
-der Kommission für Erwachsenenbildung einzureichen mit Kostenvoranschlag, Unterrichts- bzw. Veranstaltungsprogramm und voraussichtlichen Teilnehmerzahlen.
+<sup>1</sup> Auf die Ausrichtung von Kantonsbeiträgen besteht kein Rechtsanspruch.
 
-Beitragsverfahren
+<sup>2</sup> Die Landesschulkommission entscheidet auf Antrag der Kommission für Erwachsenenbildung endgültig über die Beitragsgewährung.
 
-2
+<sup>3</sup> Zu Unrecht bezogene Beiträge sind zurückzuerstatten.
 
-Übersteigt das Gesuch die Finanzkompetenz der Kommission für Erwachsenenbildung, leitet diese das Gesuch mit Antrag an die Landesschulkommission weiter.
-3
+# D. Schlussbestimmungen
 
-Die Träger der Erwachsenenbildung sind verpflichtet, nach der Durchführung einer
-Veranstaltung, für die Kantonsbeiträge zugesichert wurden, eine detaillierte Abrechnung mit Belegen vorzulegen.
-Art. 9
-1
+###### Art. 10 Ausführungserlasse
 
-Auf die Ausrichtung von Kantonsbeiträgen besteht kein Rechtsanspruch.
+<sup>1</sup> Die Landesschulkommission erlässt zum Vollzug dieser Verordnung die erforderlichen Bestimmungen.
 
-2
+###### Art. 11 Inkrafttreten
 
-Die Landesschulkommission entscheidet auf Antrag der Kommission für Erwachsenenbildung endgültig über die Beitragsgewährung.
+<sup>1</sup> Diese Verordnung tritt mit Annahme durch den Grossen Rat in Kraft.
 
-Behandlung von
-Beitragsgesuchen
+cGS -
 
-3
+# Änderungstabelle – Nach Beschluss
 
-Zu Unrecht bezogene Beiträge sind zurückzuerstatten.
-D. Schlussbestimmungen
-Art. 10
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 26.11.1991 | 26.11.1991 | Erlass | Erstfassung | - |
+| 25.11.1996 | 01.01.1997 | Art. 4 Abs. 2 | eingefügt | - |
+| 25.11.1996 | 01.01.1997 | Art. 5 Abs. 3, b) | geändert | - |
+| 25.11.1996 | 01.01.1997 | Art. 5 Abs. 3, c) | geändert | - |
+| 25.11.1996 | 01.01.1997 | Art. 8 | geändert | - |
+| 21.06.2004 | 21.06.2004 | Ingress | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 4 Abs. 2 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 5 Abs. 2 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 8 | geändert | - |
+| 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
 
-Die Landesschulkommission erlässt zum Vollzug dieser Verordnung die erforderlichen Bestimmungen.
+# Änderungstabelle – Nach Artikel
 
-Ausführungserlasse
-
-Art. 11
-Diese Verordnung tritt mit Annahme durch den Grossen Rat in Kraft.
-
-1 Abgeändert durch GrRB vom 25. November 1996 (Inkrafttreten: 1. Januar 1997). Abs. 1 abgeändert,
-bisheriger Abs. 3 aufgehoben und bisheriger Abs. 4 wird Abs. 3 durch GrRB vom 23. Oktober 2006.
-
-Inkrafttreten
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 26.11.1991 | 26.11.1991 | Erstfassung | - |
+| Ingress | 21.06.2004 | 21.06.2004 | geändert | - |
+| Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 4 Abs. 2 | 25.11.1996 | 01.01.1997 | eingefügt | - |
+| Art. 4 Abs. 2 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 5 Abs. 2 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 5 Abs. 3, b) | 25.11.1996 | 01.01.1997 | geändert | - |
+| Art. 5 Abs. 3, c) | 25.11.1996 | 01.01.1997 | geändert | - |
+| Art. 8 | 25.11.1996 | 01.01.1997 | geändert | - |
+| Art. 8 | 23.10.2006 | 23.10.2006 | geändert | - |
