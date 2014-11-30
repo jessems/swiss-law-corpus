@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.106"
 title: "Arrêté concernant les accès aux voies publiques ouvertes à la circulation"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/56650/fr"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/56651/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10705"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ février
 1989
 
 Arrêté
-concernant les accès aux voies publiques
-ouvertes à la circulation
+concernant les accès aux voies publiques ouvertes à la
+circulation
 
 Etat au
 er
-1 août 2013
+1 décembre 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les constructions, du 12 février 19571);
@@ -146,9 +146,9 @@ juridiction administratives.
 
 Pénalités
 
-Art. 10 Les pénalités prévues à l'article 134 de la loi sur les constructions, du
-12 février 19576), sont applicables aux contraventions au présent arrêté.
-Toutefois, l'amende n'excédera pas 2000 francs.
+Art. 106) Les pénalités prévues à l'article 55 de la loi sur les constructions
+(LConstr.), du 25 mars 1996, sont applicables aux contraventions au présent
+arrêté. Toutefois, l'amende n'excédera pas 2.000 francs.
 
 Abrogation
 
@@ -164,7 +164,9 @@ circulation automobile, du 2 août 19747), est abrogé.
 er
 
 Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-RSN 720.0
+er
+Teneur selon A du 12 novembre 2014 (RSN 720.1; FO 2014 N° 46) avec effet au 1
+décembre 2014
 RLN V 746
 
 761.106
