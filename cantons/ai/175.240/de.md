@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "175.240"
 title: "Grossratsbeschluss über Grenzbeschriebe der Kirchgemeinden des Kantons Appenzell I. Rh."
 lang: "de"
-version: "2012-02-14"
-source: "https://www.lexfind.ch/tolv/2201/de"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/2203/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/778"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2012
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 1
 
 175.240
@@ -20,10 +20,11 @@ des Kantons Appenzell I. Rh.
 vom 13. September 19211
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
+gestützt auf Art. 27 Abs. 2 der Kantonsverfassung vom 24. Wintermonat 1872,2
 beschliesst:
 
 nachfolgende Abgrenzung der Kirchgemeinden:
-Römisch-katholische Kirchgemeinde Appenzell2
+Römisch-katholische Kirchgemeinde Appenzell3
 Die Grenze zieht sich vom Kronberg, Punkt 1666, dem nordöstlichen Grat entlang,
 die Weiden Kronberg, Gross-Kenner, Klein-Kenner, Scheidegg und Klepfhütten zu
 Gonten, die Weiden Hochstein, Studen, hintere, mittlere und vordere Wartegg, Platte, sowie die Liegenschaft Lämmerenwies zu Appenzell gehörig, bis zum Ursprung
@@ -35,18 +36,19 @@ hinunter und dem Bach entlang aufwärts bis zur westlichen Grenze des Bauamtswal
 Sitter fällt die Kirchgemeindegrenze mit der Kantonsgrenze zusammen, zieht sich
 dann der Sitter entlang bis zur Einmündung des Sägibaches und diesem entlang
 aufwärts zu den Grundstücken Untere und Obere Liten, Schau, Unter- und OberBuch, Fähnrichs, Bildstock, Wees, Steigerhaus, Korofel, Eugst, Obere Linde,
-Knopfweidle, Mehlersweid, Brunneren zur Kantonsgrenze (bzw. Rotbach) und dieser entlang über die Landmark Nr. 28 im Jäcklisweidle zu Punkt 1095 auf dem Hohen Hirschberg bzw. zur Landmark Nr. 45. Von hier ab folgt die Kirchgemeinde1 Mit Revisionen vom 31. Mai 1937, 25. November 1940, 1.Juni 1970 (GrRB vom 31. Mai 1937 über
-die Einverleibung des Gebietes von Leimensteig zum Kirchkreis Schlatt ausser Kraft gesetzt) und
-22. Oktober 2007.
-2 Abgeändert durch GrRB vom 1. Juni 1970. Titel ergänzt durch GrRB vom 6. Februar 2012 (Inkrafttreten: 14. Februar 2012).
+1 Mit Revisionen vom 31. Mai 1937, 25. November 1940, 1.Juni 1970 (GrRB vom 31. Mai 1937 über
+die Einverleibung des Gebietes von Leimensteig zum Kirchkreis Schlatt ausser Kraft gesetzt),
+22. Oktober 2007 und 1. Dezember 2014.
+2 Ingress abgeändert durch GrRB vom 1. Dezember 2014.
+3 Abgeändert durch GrRB vom 1. Juni 1970. Titel ergänzt durch GrRB vom 6. Februar 2012 (Inkrafttreten: 14. Februar 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2012
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 175.240
 
 2
 
-grenze wiederum der Bezirksgrenze in westlicher Richtung dem Weg entlang, die
+Knopfweidle, Mehlersweid, Brunneren zur Kantonsgrenze (bzw. Rotbach) und dieser entlang über die Landmark Nr. 28 im Jäcklisweidle zu Punkt 1095 auf dem Hohen Hirschberg bzw. zur Landmark Nr. 45. Von hier ab folgt die Kirchgemeindegrenze wiederum der Bezirksgrenze in westlicher Richtung dem Weg entlang, die
 Grundstücke Eggmartis und Fuchsjockes zu Appenzell, das Dotschenweidle und
 die Liegenschaft Dählershütten zum Kirchkreis Eggerstanden gehörig. Von der Liegenschaftsgrenze auf Dählershütten zieht sich die Kirchgemeindegrenze über
 Strahlhütten (einschliesslich) in südlicher Richtung in das Tobel zwischen den Liegenschaften Hag und Rothaus, erstere zu Appenzell, letztere zu Eggerstanden gehörig, sodann über die Liegenschaft Braunloch (Fam. Weishaupt, einschliesslich)
@@ -70,7 +72,7 @@ Appenzell der Kantonsgrenze bis zum Markstein Nr. 3 auf der Nusshalde, zieht sic
 sodann dem Grat entlang über die zu Gonten gehörigen Weiden Klein-Betten und
 Dorwies auf den höchsten Punkt des Kronberges (1666), von wo der Grenzbeschrieb begonnen wurde.
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2012
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 3
 
 175.240
@@ -103,7 +105,7 @@ Kirch- und Schulgemeinde Brülisau einen einmaligen Abfindungsbetrag von je Fr.
 1 Abschnitt eingefügt durch GrRB vom 6. Februar 2012 (Inkrafttreten: 14. Februar 2012).
 2 Titel Ergänzt durch GrRB vom 6. Februar 2012 (Inkrafttreten: 14. Februar 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2012
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 175.240
 
@@ -139,7 +141,7 @@ Buchbaches. Von hier ab bildet die Sitter die Grenze zwischen der Kirchgemeinde
 1 Titel ergänzt durch GrRB vom 6. Februar 2012 (Inkrafttreten: 14. Februar 2012).
 2 Revidiert durch GrRB vom 31. Mai 1937. Titel ergänzt durch GrRB vom 6. Februar 2012 (Inkrafttreten: 14. Februar 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2012
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 5
 
 175.240
@@ -174,7 +176,7 @@ Landmark Nr. 93 beim hölzernen Kreuz und über die Landmark Nr. 94 auf Neu1 Tit
 4 Ergänzt durch GrRB vom 1. Juni 1970.
 5 Titel ergänzt durch GrRB vom 6. Februar 2012 (Inkrafttreten: 14. Februar 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2012
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 175.240
 
@@ -213,7 +215,7 @@ und von da über Grauenstein, Hintereschen, Bänsoll nach Reutegg, dann östlich
 1 Abgeändert durch GrRB vom 9. Dezember 1968 und 22. Oktober 2007. Titel ergänzt durch GrRB
 vom 6. Februar 2012 (Inkrafttreten: 14. Februar 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Februar 2012
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 7
 
 175.240
