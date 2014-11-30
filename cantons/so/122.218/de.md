@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2014-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4303/show_as_json"
+version: "2014-12-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4327/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.07.2014)
+Vom 25.05.2004 (Stand 01.12.2014)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -109,8 +109,8 @@ beschliesst:
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
   -  der Abschluss von Leistungsvereinbarungen;
   -  die den einzelnen Leitern oder Leiterinnen der Abteilungen des Amtes zugewiesenen Verrichtungen.
-- g)\* vom Leiter oder von der Leiterin Sozialintegration und Prävention Verfügungen und Anordnungen nach der Gesetzgebung über
-  -  die Prävention (insbesondere Sucht und Gewalt);
+- g)\* vom Leiter oder von der Leiterin der Abteilung Soziale Förderung und Generationen Verfügungen und Anordnungen nach der Gesetzgebung über
+  -  …
   -  die Familie;
   -  Kinderbetreuung;
   -  die Pflegekinder;
@@ -119,16 +119,21 @@ beschliesst:
   -  die Jugendhilfe und -förderung;
   -  die Gleichstellung, soweit nicht an die Oberämter delegiert;
   -  das Alter;
-  -  die Integration.
   -  …
-- h)\* vom Leiter oder von der Leiterin der Abteilung Sozialinstitutionen und Organisationen Verfügungen und Anordnungen nach der Gesetzgebung über
+  -  …
+  -  Opferhilfe;
+  -  Bestattungen.
+- g<sup>bis</sup>)\* vom Leiter oder von der Leiterin der Abteilung Sozialintegration und Prävention Verfügungen und Anordnungen nach der Gesetzgebung über
+  -  die Prävention (insbesondere Sucht und Gewalt);
+  -  die Integration.
+- h)\* vom Leiter oder von der Leiterin der Abteilung Lotteriefonds und Soziale Organisationen Verfügungen und Anordnungen nach der Gesetzgebung über
   -  Menschen mit Behinderungen;
   -  die interkantonale Vereinbarung über soziale Institutionen IVSE;
   -  die ambulante Pflege (Spitex);
   -  die Langzeitpflege (Alters- und Pflegeheime);
-  -  Friedhöfe und Bestattungen;
-  -  Fonds und Sammlungen;
-  -  die Opferhilfe.
+  -  …
+  -  Fonds und Sammlungen.
+  -  …
   -  …
   -  …
   -  …
@@ -146,6 +151,7 @@ beschliesst:
   -  …
   -  Vollstreckungen;
   -  die Hundehaltung.
+- j<sup>bis</sup>)\* vom Leiter oder von der Leiterin Rechtsdienst des Amtes für Soziale Sicherheit Beschwerdeentscheide nach den Gesetzgebungen im Amtsbereich.
 - k)\* …
 - l)\* vom Chef oder von der Chefin des Migrationsamtes:
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
@@ -444,6 +450,17 @@ GS 99, 156
 | 24.03.2014 | 01.07.2014 | § 4 Abs. 1, p), 2. | geändert | GS 2014, 8 |
 | 24.03.2014 | 01.07.2014 | § 4 Abs. 1, q) | geändert | GS 2014, 8 |
 | 24.03.2014 | 01.07.2014 | § 4 Abs. 2 | eingefügt | GS 2014, 8 |
+| 19.08.2014 | 01.12.2014 | § 4 Abs. 1, g) | geändert | GS 2014, 30 |
+| 19.08.2014 | 01.12.2014 | § 4 Abs. 1, g), 1. | aufgehoben | GS 2014, 30 |
+| 19.08.2014 | 01.12.2014 | § 4 Abs. 1, g), 10. | aufgehoben | GS 2014, 30 |
+| 19.08.2014 | 01.12.2014 | § 4 Abs. 1, g), 12. | eingefügt | GS 2014, 30 |
+| 19.08.2014 | 01.12.2014 | § 4 Abs. 1, g), 13. | eingefügt | GS 2014, 30 |
+| 19.08.2014 | 01.12.2014 | § 4 Abs. 1, g<sup>bis</sup>) | eingefügt | GS 2014, 30 |
+| 19.08.2014 | 01.12.2014 | § 4 Abs. 1, h) | geändert | GS 2014, 30 |
+| 19.08.2014 | 01.12.2014 | § 4 Abs. 1, h), 5. | aufgehoben | GS 2014, 30 |
+| 19.08.2014 | 01.12.2014 | § 4 Abs. 1, h), 6. | geändert | GS 2014, 30 |
+| 19.08.2014 | 01.12.2014 | § 4 Abs. 1, h), 7. | aufgehoben | GS 2014, 30 |
+| 19.08.2014 | 01.12.2014 | § 4 Abs. 1, j<sup>bis</sup>) | eingefügt | GS 2014, 30 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -473,7 +490,9 @@ GS 99, 156
 | § 4 Abs. 1, f), 3. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, g) | 06.06.2006 | 01.08.2006 | geändert | - |
 | § 4 Abs. 1, g) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, g) | 19.08.2014 | 01.12.2014 | geändert | GS 2014, 30 |
 | § 4 Abs. 1, g), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, g), 1. | 19.08.2014 | 01.12.2014 | aufgehoben | GS 2014, 30 |
 | § 4 Abs. 1, g), 2. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, g), 3. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, g), 4. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
@@ -484,17 +503,25 @@ GS 99, 156
 | § 4 Abs. 1, g), 8. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, g), 9. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, g), 10. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, g), 10. | 19.08.2014 | 01.12.2014 | aufgehoben | GS 2014, 30 |
 | § 4 Abs. 1, g), 11. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, g), 11. | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 55 |
+| § 4 Abs. 1, g), 12. | 19.08.2014 | 01.12.2014 | eingefügt | GS 2014, 30 |
+| § 4 Abs. 1, g), 13. | 19.08.2014 | 01.12.2014 | eingefügt | GS 2014, 30 |
+| § 4 Abs. 1, g<sup>bis</sup>) | 19.08.2014 | 01.12.2014 | eingefügt | GS 2014, 30 |
 | § 4 Abs. 1, h) | 06.06.2006 | 01.08.2006 | geändert | - |
 | § 4 Abs. 1, h) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, h) | 19.08.2014 | 01.12.2014 | geändert | GS 2014, 30 |
 | § 4 Abs. 1, h), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, h), 2. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, h), 3. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, h), 4. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, h), 5. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, h), 5. | 19.08.2014 | 01.12.2014 | aufgehoben | GS 2014, 30 |
 | § 4 Abs. 1, h), 6. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, h), 6. | 19.08.2014 | 01.12.2014 | geändert | GS 2014, 30 |
 | § 4 Abs. 1, h), 7. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, h), 7. | 19.08.2014 | 01.12.2014 | aufgehoben | GS 2014, 30 |
 | § 4 Abs. 1, h), 8. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 4 Abs. 1, h), 9. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 4 Abs. 1, h), 10. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
@@ -514,6 +541,7 @@ GS 99, 156
 | § 4 Abs. 1, j), 3. | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 55 |
 | § 4 Abs. 1, j), 4. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, j), 5. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, j<sup>bis</sup>) | 19.08.2014 | 01.12.2014 | eingefügt | GS 2014, 30 |
 | § 4 Abs. 1, k) | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 4 Abs. 1, l) | 14.01.2014 | 01.04.2014 | geändert | GS 2014, 1 |
 | § 4 Abs. 1, l), 3. | 21.09.2010 | 01.01.2011 | eingefügt | - |
