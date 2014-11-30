@@ -3,81 +3,70 @@ jurisdiction: "AI"
 number: "312.410"
 title: "Verordnung zum Bundesgesetz über die Opferhilfe"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/5933/de"
+version: "2014-12-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/312.410/versions/1451/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1560"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-1
-
 312.410
 
-Verordnung zum Bundesgesetz
-über die Opferhilfe
-vom 16. Juni 2008
+Verordnung zum Bundesgesetz über die Opferhilfe
+
+vom 16.06.2008 (Stand 01.12.2014)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 9 und Art. 29 des Bundesgesetzes über die Hilfe an Opfer von
-Straftaten vom 23. März 2007 (Opferhilfegesetz, OHG),
+
+gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
-Art. 1
-Gesuche um Ausrichtung einer Entschädigung oder Genugtuung oder eines Vorschusses auf eine Entschädigung im Sinne von Art. 24 OHG werden von der Standeskommission auf Antrag der Staatsanwaltschaft entschieden.
 
-Entschädigung
-und Genugtuung
+###### Art. 1 Entschädigung und Genugtuung
 
-Art. 2
-Das Gesuch um Ausrichtung von Entschädigung oder Genugtuung ist mit einer Begründung der Staatsanwaltschaft einzureichen.
+<sup>1</sup> Gesuche um Ausrichtung einer Entschädigung oder Genugtuung oder eines Vorschusses auf eine Entschädigung im Sinne von Art. 24 OHG werden von der Standeskommission auf Antrag der Staatsanwaltschaft entschieden.
 
-Einreichung des
-Gesuches
+###### Art. 2 Einreichung des Gesuches
 
-Art. 3
-1
+<sup>1</sup> Das Gesuch um Ausrichtung von Entschädigung oder Genugtuung ist mit einer Begründung der Staatsanwaltschaft einzureichen.
 
-Die Standeskommission entscheidet aufgrund der Akten.
+###### Art. 3 Entscheidungsgrundlagen
 
-2
+<sup>1</sup> Die Standeskommission entscheidet aufgrund der Akten.
 
-Das Opfer ist verpflichtet, alle zur Beurteilung des Gesuches erforderlichen Informationen und Unterlagen zur Verfügung zu stellen.
+<sup>2</sup> Das Opfer ist verpflichtet, alle zur Beurteilung des Gesuches erforderlichen Informationen und Unterlagen zur Verfügung zu stellen.
 
-Entscheidungsgrundlagen
+###### Art. 4 Rückgriff auf den Täter oder Dritte
 
-Art. 4
-Wird eine Entschädigung oder eine Genugtuung zugesprochen, entscheidet die
-Standeskommission über eine Rückgriffsforderung auf den Täter* oder auf Dritte im
-Umfang der erbrachten Leistungen. Die Rückforderung ist auf dem Wege des Zivilprozesses geltend zu machen.
+<sup>1</sup> Wird eine Entschädigung oder eine Genugtuung zugesprochen, entscheidet die Standeskommission über eine Rückgriffsforderung auf den Täter[^1] oder auf Dritte im Umfang der erbrachten Leistungen. Die Rückforderung ist auf dem Wege des Zivilprozesses geltend zu machen.
 
-* Die Verwendung der männlichen Bezeichnung gilt sinngemäss für beide Geschlechter.
+###### Art. 5 Beschwerdeinstanz
 
-Rückgriff auf den
-Täter oder Dritte
+<sup>1</sup> Entscheide der Standeskommission im Sinne von Art. 1 dieser Verordnung können innert 30 Tagen mit Beschwerde bei der kantonsgerichtlichen Kommission für Entscheide in Strafsachen angefochten werden.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+###### Art. 6 Beratungsstelle
 
-312.410
+<sup>1</sup> Die Standeskommission ist für die Einrichtung einer oder mehrerer Opferberatungsstellen im Sinne von Art. 9 OHG zuständig. Sie kann zu diesem Zwecke Vereinbarungen mit anderen Kantonen oder privaten Institutionen abschliessen oder sich daran beteiligen.
 
-2
+###### Art. 7 Inkrafttreten
 
-Art. 5
-Beschwerdeinstanz
+<sup>1</sup> Diese Verordnung tritt gleichzeitig mit der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^2], Art. 5 bereits mit der Inkraftsetzung des Bundesgesetzes über die Hilfe an Opfer von Straftaten vom 23. März 2007[^3], in Kraft.
 
-Entscheide der Standeskommission im Sinne von Art. 1 dieser Verordnung können
-innert 30 Tagen mit Beschwerde bei der kantonsgerichtlichen Kommission für Entscheide in Strafsachen angefochten werden.
-Art. 6
+cGS -
 
-Beratungsstelle
+# Änderungstabelle – Nach Beschluss
 
-Die Standeskommission ist für die Einrichtung einer oder mehrerer Opferberatungsstellen im Sinne von Art. 9 OHG zuständig. Sie kann zu diesem Zwecke Vereinbarungen mit anderen Kantonen oder privaten Institutionen abschliessen oder sich
-daran beteiligen.
-Art. 7
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 16.06.2008 | 01.01.2009 | Erlass | Erstfassung | - |
+| 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
 
-Inkrafttreten
+# Änderungstabelle – Nach Artikel
 
-Diese Verordnung tritt gleichzeitig mit der Schweizerischen Strafprozessordnung*
-vom 5. Oktober 2007, Art. 5 bereits mit der Inkraftsetzung des Bundesgesetzes über die Hilfe an Opfer von Straftaten** vom 23. März 2007, in Kraft.
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 16.06.2008 | 01.01.2009 | Erstfassung | - |
+| Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
 
-*Inkrafttreten: 1. Januar 2011 (BRB vom 31. März 2010).
-**OHG ist seit 1. Januar 2009 in Kraft.
+[^1]: Die Verwendung der männlichen Bezeichnung gilt sinngemäss für beide Geschlechter.
+[^2]: Inkrafttreten: 1. Januar 2011 (BRB vom 31. März 2010).
+[^3]: OHG ist seit 1. Januar 2009 in Kraft.
