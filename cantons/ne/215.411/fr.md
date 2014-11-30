@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.411"
 title: "Règlement sur le registre foncier"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/57032/fr"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/57034/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10796"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur le registre foncier (RRF)1)
 
 Etat au
 er
-1 août 2013
+1 décembre 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 953 du code civil suisse et 52 du titre final2);
@@ -698,14 +698,7 @@ l'inscription.
 7. En cas d'expropriation, le titre prévu par la législation dont il est fait
 application, soit en cas de doute un certificat constatant le paiement, le
 dépôt ou la garantie de l'indemnité.
-Art. 94a32) Lorsqu'il a été fait application de règlements communaux édictés
-conformément à l'article 38, lettre a, de la loi sur les constructions, du 26 mars
-1912, la stipulation d'actes authentiques n'est pas exigée (art. 664, al. 3, CCS).
-Les mutations cadastrales nécessaires sont opérées par le conservateur du
-registre foncier, sur réquisition du géomètre cantonal, au vu de plans signés
-par le Conseil communal. Il est procédé d'office, par le conservateur du
-registre foncier, à la radiation des hypothèques portant sur les parcelles
-d'immeubles incorporées au domaine public.
+Art. 94a32)
 Art. 95 1Les justifications à produire pour l'inscription des servitudes, des
 charges foncières, de l'usufruit, d'un droit d'usage et d'habitation sont les
 mêmes que celles énumérées à l'article précédent.
@@ -737,13 +730,6 @@ c) en cas d'hypothèques légales (code civil, art. 837):
 1. Par le vendeur, l'acte authentique de vente.
 2. Par le cohéritier ou l'indivis, l'acte de partage ou une déclaration des
 intéressés fixant les créances résultant du partage.
-32)
-
-12
-
-Introduit par A du 10 décembre 1920
-
-215.411
 3. Par un artisan ou un entrepreneur, la reconnaissance par le propriétaire,
 ou, à défaut, par le juge, du montant de la créance garantie par gage ou
 une autorisation d'inscription par le propriétaire.
@@ -751,6 +737,17 @@ une autorisation d'inscription par le propriétaire.
 
 L'inscription d'une hypothèque au profit des artisans et entrepreneurs doit être
 refusée, si le propriétaire fournit des sûretés suffisantes. Les actes à produire
+
+32)
+
+12
+
+er
+
+Abrogé par A du 12 novembre 2014 (RSN 720.1; FO 2014 N° 46) avec effet au 1 décembre
+2014
+
+215.411
 doivent porter la somme pour laquelle l'inscription est requise et dater de
 moins de trois mois (code civil, art. 838 et 839).
 
