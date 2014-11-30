@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "941.21"
 title: "Verordnung des Regierungsrates über den Vollzug der Bundesgesetzgebung über das Messwesen"
 lang: "de"
-version: "2007-06-30"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/941.21/versions/700/show_as_json"
+version: "2014-12-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/941.21/versions/2326/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17767"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über den Vollzug der Bundesgesetzgebung über das Messwesen
 
-vom 26.06.2007 (Stand 30.06.2007)
+vom 26.06.2007 (Stand 01.12.2014)
 
 # 1. Allgemeine Bestimmungen
 
@@ -29,27 +29,9 @@ vom 26.06.2007 (Stand 30.06.2007)
 
 <sup>1</sup> Das Kantonsgebiet wird in die erforderliche Anzahl Eichkreise eingeteilt. Deren genaue Eingrenzung bestimmt das Amt.
 
-# 2. Öffentliche Waagen
+# 2. … \*
 
-###### § 4 Bewilligung
-
-<sup>1</sup> Das Amt erteilt die Bewilligung für den Betrieb öffentlicher Waagen und genehmigt die Gebührentarife.
-
-###### § 5 Betriebsvorschriften
-
-<sup>1</sup> Die Waagzeiten und der Gebührentarif sind gut sichtbar anzuschlagen.
-
-###### § 6 Waagschein
-
-<sup>1</sup> Für jede Wägung ist unentgeltlich ein Waagschein auszustellen.
-
-<sup>2</sup> Die für die amtlichen Wägungen zuständigen Personen dürfen mit ihrer Unterschrift nur Gewichte bescheinigen, die sie persönlich mit dem bewilligten öffentlichen Wiegegerät festgestellt haben.
-
-<sup>3</sup> Ein Exemplar des Waagscheines ist während fünf Jahren aufzubewahren.
-
-###### § 7 Benützungsgebühr für öffentliche Waagen
-
-<sup>1</sup> Besitzerinnen und Besitzer von öffentlichen Waagen können Benützungsgebühren verlangen.
+###### § 4–7 \* …
 
 # 3. Auslagenersatz
 
@@ -75,7 +57,7 @@ vom 26.06.2007 (Stand 30.06.2007)
   -  Wägebereich: über 1 000 kg bis 2 000 kg
   -  Wägebereich: über 2 000 kg
 - 11. Grosswaagen:
-  -  mit Eichlastenzug inklusive Eichgehilfen und Nebenkosten: Fr. 12.- pro Minute
+  -  mit Eichlastenzug inklusive Eichgehilfen und Nebenkosten: Fr. 12 pro Minute
 
 <sup>2</sup> Für die Berechnung ist jeweils die Waage mit dem grössten Wägebereich massgebend.
 
@@ -108,7 +90,7 @@ vom 26.06.2007 (Stand 30.06.2007)
 
 ###### § 14 Hilfspersonal
 
-<sup>1</sup> Das Amt kann für temporäre Einsätze Hilfspersonal beauftragen. Der Stundenansatz für die Eichgehilfinnen und -gehilfen beträgt Fr. 55.-.
+<sup>1</sup> Das Amt kann für temporäre Einsätze Hilfspersonal beauftragen. Der Stundenansatz für die Eichgehilfinnen und -gehilfen beträgt Fr. 55.
 
 ###### § 15 Zertifikate
 
@@ -141,6 +123,11 @@ ABl. 26/2007
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 26.06.2007 | 30.06.2007 | Erstfassung | ABl. 26/2007 |
+| Titel 2. | 18.11.2014 | 01.12.2014 | aufgehoben | 47/2014 |
+| § 4 | 18.11.2014 | 01.12.2014 | aufgehoben | 47/2014 |
+| § 5 | 18.11.2014 | 01.12.2014 | aufgehoben | 47/2014 |
+| § 6 | 18.11.2014 | 01.12.2014 | aufgehoben | 47/2014 |
+| § 7 | 18.11.2014 | 01.12.2014 | aufgehoben | 47/2014 |
 
 [^1]: SR 941.298.1
 [^2]: SR 941.298.1
