@@ -3,24 +3,23 @@ jurisdiction: "AI"
 number: "141.010"
 title: "Verordnung über das Landrecht und das Gemeindebürgerrecht"
 lang: "de"
-version: "2007-08-13"
-source: "https://www.lexfind.ch/tolv/3691/de"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/3696/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1097"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 1
 
 141.010
 
 Verordnung
 über das Landrecht und das Gemeindebürgerrecht
-vom 24. November 1997 1
+vom 24. November 19971
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 24, 27 Abs. 1 und 28 der Kantonsverfassung vom 24. Wintermonat
-1872, 2
+gestützt auf Art. 2 des Landsgemeindebeschlusses über die Erteilung des Bürgerrechtes vom 30. April 1972,2
 beschliesst:
 Art. 1
 Diese Verordnung regelt den Erwerb und den Verlust des Landrechtes und des
@@ -50,14 +49,14 @@ Das Gemeindebürgerrecht ist Grundlage des Landrechtes.
 
 Das Gemeindebürgerrecht wird mit dem Erwerb des Landrechtes wirksam.
 
+3
+
 Verhältnis
 Gemeinde-, Kantonsbürger-recht
 
-3
-
 Zuständige Behörde im Sinne der eidgenössischen Bürgerrechtsgesetzgebung ist
 die Standeskommission.
-Art. 4 3
+Art. 43
 1
 
 Das Gemeindebürgerrecht von Oberegg wird vom Bezirksrat Oberegg, jenes von
@@ -67,30 +66,30 @@ Appenzell vom Grossen Rat verliehen.
 Das Landrecht erteilt der Grosse Rat.
 
 1 Mit Revisionen vom 22. Februar 1999, 1. Oktober 2001, 23. Juni 2003, 25. Oktober 2004,
-31. Oktober 2005, 20. November 2006 und 13. August 2007.
-2 Ingress abgeändert durch GrRB vom 23. Juni 2003.
+31. Oktober 2005, 20. November 2006, 13. August 2007 und 1. Dezember 2014.
+2 Ingress abgeändert durch GrRB vom 23. Juni 2003 und 1. Dezember 2014.
 3 Abgeändert (Abs. 1) durch GrRB vom 25. Oktober 2004. Ergänzt (Marginalie) durch GrRB vom
 31. Oktober 2005 (Inkrafttreten: 1. Januar 2006).
 
 Zuständigkeit
 a. Entscheid
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 141.010
 
 2
 
-Art. 4a 1
+Art. 4a1
 b. Vorprüfung
 und Antragstellung
 
-Bei Bewerbern * aus dem inneren Landesteil prüft die Kommission des Grossen
+1
+
+Bei Bewerbern* aus dem inneren Landesteil prüft die Kommission des Grossen
 Rates die Voraussetzungen und hört diese an. In der Folge stellt sie in Bezug auf
 die Erteilung des Gemeindebürgerrechts von Appenzell und des Landrechts dem
 Grossen Rat gesamthaft Antrag.
-1
-
 2
 
 Bei Bewerbern aus dem Bezirk Oberegg prüft der Bezirksrat die Voraussetzungen.
@@ -109,7 +108,7 @@ Für ausländische Bewerber gelten vorab die Wohnsitzerfordernisse des Bundesges
 2
 
 Die kantonalen Wohnsitzerfordernisse richten sich nach dem Landsgemeindebeschluss über die Erteilung des Bürgerrechtes vom 30. April 1972.
-Art. 6 2
+Art. 62
 Eignung
 
 Das Landrecht und das Gemeindebürgerrecht werden nur Personen verliehen, die
@@ -117,13 +116,14 @@ a) mit den schweizerischen, kantonalen und örtlichen Lebensgewohnheiten vertrau
 b) sich in die lokalen Verhältnisse gut eingegliedert haben;
 c) die Rechtsordnung und die in der Schweiz geltenden Grundregeln des menschlichen Zusammenlebens beachten;
 d) genügende Kenntnisse der deutschen Sprache besitzen.
-Art. 7 3
+Art. 73
 
 Ehepaare, eingetragene Partner
 
 1
 
-Über Gesuche von zweier Personen, die miteinander verheiratet sind oder in eingetragener Partnerschaft leben, wird, sofern nicht ein anders lautendes Begehren gestellt wird, gemeinsam abgestimmt.
+Über Gesuche von zweier Personen, die miteinander verheiratet sind oder in eingetragener Partnerschaft leben, wird, sofern nicht ein anders lautendes Begehren
+gestellt wird, gemeinsam abgestimmt.
 
 1 Eingefügt durch GrRB vom 31. Oktober 2005 (Inkrafttreten: 1. Januar 2006).
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
@@ -131,11 +131,10 @@ Ehepaare, eingetragene Partner
 3 Aufgehoben und ersetzt durch GrRB vom 1. Oktober 2001. Abgeändert Abs. 1 und 2 durch GrRB
 vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+3
 
 141.010
-
-3
 
 2
 
@@ -143,20 +142,22 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2008
 3
 
 Unmündige Kinder, die das 16. Altersjahr vollendet haben, haben das Gesuch mitzuunterzeichnen.
-Art. 8 1
+Art. 81
 Jugendliche können mit Erfüllung des 16. Altersjahres ein selbstständiges Gesuch
 einreichen. Das Gesuch ist vom gesetzlichen Vertreter mitzuunterzeichnen.
 
 Jugendliche
 
-Art. 9 2
-Bei entmündigten Personen ist das Gesuch um selbstständige Einbürgerung durch
-den gesetzlichen Vertreter zu stellen. Zudem ist die Zustimmung der Vormundschaftsbehörde erforderlich.
+Art. 92
+Bei Personen unter umfassender Beistandschaft ist das Gesuch um selbstständige
+Einbürgerung durch den gesetzlichen Vertreter zu stellen. Zudem ist die Zustimmung der Kindes- und Erwachsenenschutzbehörde erforderlich.
 
-Entmündigte
+Personen unter
+umfassender
+Beistandschaft
 
-Art. 10 3
-Art. 11 4
+Art. 103
+Art. 114
 1
 
 Bei der Aufnahme ins Landrecht sind von Bewerbern ohne schweizerische Staatsangehörigkeit folgende Gebühren zu entrichten:
@@ -166,19 +167,15 @@ c)
 d)
 
 Erwachsene ab vollendetem 20. Altersjahr, je Person
+Fr.
 in die Einbürgerung der Eltern bzw. eines Elternteils
 einbezogene unmündige Kinder, je Kind
-unmündige Bewerber nach erfülltem 16. Altersjahr
-mündige Bewerber bis zur Vollendung des 20. Altersjahres
-
 Fr.
+unmündige Bewerber nach erfülltem 16. Altersjahr
+Fr.
+mündige Bewerber bis zur Vollendung des 20. Altersjahres Fr.
 
 1'000.—
-
-Fr.
-Fr.
-Fr.
-
 100.—
 200.—
 500.—
@@ -194,16 +191,16 @@ Bezirk Oberegg steht die Hälfte der Gebühr dem Bezirk Oberegg zu.
 4
 
 Wird das Gesuch nach der Befragung durch die Ratskanzlei bzw. nach der Anhörung vor der zuständigen Kommission zurückgezogen, werden 80 % bzw. 30 % der
-Gebühr zurückerstattet. Bei Ablehnung des Gesuches durch den Bezirksrat Oberegg werden dem Bewerber 30 % der entrichteten Gebühr erstattet.
-
+Gebühr zurückerstattet. Bei Ablehnung des Gesuches durch den Bezirksrat
+Oberegg werden dem Bewerber 30 % der entrichteten Gebühr erstattet.
 1 Aufgehoben und ersetzt durch GrRB vom 1. Oktober 2001
-2 Aufgehoben und ersetzt durch GrRB vom 1. Oktober 2001
+2 Aufgehoben und ersetzt durch GrRB vom 1. Oktober 2001. Abgeändert durch GrRB vom 1. Dezember 2014.
 3 Aufgehoben durch GrRB vom 23. Juni 2003.
 4 Aufgehoben und ersetzt durch GrRB vom 22. Februar 1999. Ergänzt (lit. a) durch GrRB vom 1. Oktober 2001. Neue Fassung durch GrRB vom 31. Oktober 2005 (Inkrafttreten: 1. Januar 2006).
 
 Gebühren
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 141.010
 
@@ -212,8 +209,8 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2008
 Art. 12
 Mehrfache Bürgerrechte
 
-Bewerber, welche nach Erwerb des neuen Bürgerrechtes mehr als zwei Bürgerrechte besitzen würden, haben vor der Einbürgerung schriftlich zu erklären, auf welche
-sie verzichten.
+Bewerber, welche nach Erwerb des neuen Bürgerrechtes mehr als zwei Bürgerrechte besitzen würden, haben vor der Einbürgerung schriftlich zu erklären, auf
+welche sie verzichten.
 Art. 13
 
 Bürgerrechtsentlassung
@@ -228,7 +225,7 @@ hat und er ein anderes Bürgerrecht besitzt oder für den Fall der Entlassung di
 3
 
 Mit dem Verzicht auf das Landrecht fallen auch die innerrhodischen Gemeindebürgerrechte dahin.
-Art. 14 1
+Art. 141
 Ehegatten, eingetragene Partner
 
 1
@@ -238,7 +235,7 @@ Bürgerrecht entlassen.
 2
 
 In begründeten Fällen kann die Entlassung auf einen Ehegatten oder eingetragenen Partner beschränkt werden.
-Art. 15 2
+Art. 152
 
 Kinder und
 Unmündige
@@ -257,7 +254,7 @@ Feststellungsverfahren
 
 Wenn unklar ist, ob jemand das Landrecht oder ein Gemeindebürgerrecht besitzt,
 erlässt die Standeskommission eine entsprechende Verfügung.
-Art. 17 3
+Art. 173
 
 Geheime Beratung
 
@@ -268,16 +265,16 @@ statt.
 2 Abgeändert (Abs. 1) durch GrRB vom 31. Oktober 2005 (Inkrafttreten: 1. Januar 2006).
 3 Eingefügt durch GrRB vom 23. Juni 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 5
 
 141.010
 
-Art. 17a 1
+Art. 17a1
 Art. 18
 Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
 
-1 Eingefügt durch GrRB vom 31. Oktober 2005 (Inkrafttreten: 1. Januar 2006). Aufgehoben durch StKB
-vom 13. August 2007.
+1 Eingefügt durch GrRB vom 31. Oktober 2005 (Inkrafttreten: 1. Januar 2006). Aufgehoben durch
+StKB vom 13. August 2007.
 
 Inkrafttreten
