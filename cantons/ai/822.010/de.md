@@ -3,309 +3,206 @@ jurisdiction: "AI"
 number: "822.010"
 title: "Vollziehungsverordnung zum Arbeitsgesetz"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/187799/de"
+version: "2014-12-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/822.010/versions/1329/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1324"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 44. Nachtrag – Dezember 1996
-1
+822.010
 
-851
+Vollziehungsverordnung zum Arbeitsgesetz
 
-Vollziehungsverordnung
-zum Arbeitsgesetz
-vom 5. Dezember 19661
+vom 05.12.1966 (Stand 01.12.2014)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-in Ausführung der Bestimmungen des Bundesgesetzes vom 13. März 1964 über die
-Arbeit in Industrie, Handel und Gewerbe, nachfolgend Arbeitsgesetz zitiert,
+
+in Ausführung der Bestimmungen des Bundesgesetzes vom 13. März 1964 über die Arbeit in Industrie, Handel und Gewerbe, nachfolgend Arbeitsgesetz zitiert,
+
 beschliesst:
 
-l. Zuständige Behörden
+# l. Zuständige Behörden
 
-Art. 1 (ArG 41 Abs. 1 VO 75, 76) 2
-1
+###### Art. 1 Kanton (ArG 41 Abs. 1, VO 75, 76)
 
-Der Vollzug des Gesetzes obliegt der kantonalen Volkswirtschaftsdirektion. Für die
-Durchführung ihrer Aufgaben steht ihr das kantonale Arbeitsinspektorat zur Verfügung. Dieses gilt als kantonale Behörde im Sinne des Gesetzes und der zugehörigen Verordnungen des Bundesrates, soweit diese Verordnung nichts anderes bestimmt.
+<sup>1</sup> Der Vollzug des Gesetzes obliegt der kantonalen Volkswirtschaftsdirektion. Für die Durchführung ihrer Aufgaben steht ihr das kantonale Arbeitsinspektorat zur Verfügung. Dieses gilt als kantonale Behörde im Sinne des Gesetzes und der zugehörigen Verordnungen des Bundesrates, soweit diese Verordnung nichts anderes bestimmt. \*
 
-Kanton
+<sup>2</sup> Die Kantonspolizei sowie die Organe der Bau-, Sanitäts- und Feuerpolizei können zur Mitwirkung herangezogen werden. \*
 
-2
+###### Art. 2 \* Bezirke
 
-Die Kantonspolizei sowie die Organe der Bau-, Sanitäts- und Feuerpolizei können
-zur Mitwirkung herangezogen werden.
-Art. 23
-1
+<sup>1</sup> Die Bezirke haben die in dieser Verordnung erwähnten Vollzugsaufgaben zu übernehmen und unter Mitteilung an die Volkswirtschaftsdirektion die für die Durchführung ihrer Vollzugsaufgaben verantwortliche Dienststelle zu bezeichnen. Das Arbeitsinspektorat gibt diesen Dienststellen die erforderlichen Anleitungen.
 
-Die Bezirke haben die in dieser Verordnung erwähnten Vollzugsaufgaben zu übernehmen und unter Mitteilung an die Volkswirtschaftsdirektion die für die Durchführung ihrer Vollzugsaufgaben verantwortliche Dienststelle zu bezeichnen. Das Arbeitsinspektorat gibt diesen Dienststellen die erforderlichen Anleitungen.
-2
+<sup>2</sup> Die Volkswirtschaftsdirektion ist zum Erlass besonderer Weisungen zuständig.
 
-Die Volkswirtschaftsdirektion ist zum Erlass besonderer Weisungen zuständig.
+# II. Geltungsbereich
 
-1 Mit Revisionen vom 25. Juni 1984 und 28. Oktober 1996.
-2 Abgeändert (Abs. 1) durch GrRB vom 25. Juni 1984 und 28. Oktober 1996 (Abs. 2; Inkrafttreten:
-1. Januar 1997).
-3 Abgeändert durch GrRB vom 25. Juni 1984.
+###### Art. 3 Ermittlung der Betriebe (VO 20), Auskunftspflicht (ArG 45)
 
-Bezirke
+<sup>1</sup> Die Führung der Verzeichnisse über die industriellen Betriebe obliegt dem Arbeitsinspektorat.
 
-Gesetzessammlung Appenzell I. Rh. – 44. Nachtrag – Dezember 1996
+<sup>2</sup> Die Standeskommission kann die Betriebsverzeichnisse auch für nicht industrielle Betriebe obligatorisch erklären. Diese Verzeichnisse sind von den Bezirken unter Mitteilung an das Arbeitsinspektorat zu führen.
 
-851
+<sup>3</sup> Die Inhaber der dem Arbeitsgesetz unterstellten industriellen Betriebe haben die Eröffnung, Übergabe oder Schliessung eines Betriebes sowie wesentliche Änderungen der Betriebsart dem Arbeitsinspektorat mitzuteilen.
 
-2
+<sup>4</sup> Falls die Erstellung der Verzeichnisse von der Standeskommission im Sinne von Abs. 2 auch für nicht industrielle Betriebe obligatorisch erklärt wird, so gilt Abs. 3 analog auch für diese. Die Meldung ist in diesem Falle an die Bezirksstelle zu erstatten.
 
-II. Geltungsbereich
-Art. 3 (VO 20)
-Ermittlung der
-Betriebe
+###### Art. 4 Industrielle Betriebe (ArG 5)
 
-1
+<sup>1</sup> Das Arbeitsinspektorat beantragt dem Bundesamt für Industrie, Gewerbe und Arbeit die Unterstellung unter die Sondervorschriften für industrielle Betriebe. Ebenso stellt es Antrag auf Änderung oder Aufhebung der Unterstellung.
 
-Die Führung der Verzeichnisse über die industriellen Betriebe obliegt dem Arbeitsinspektorat.
-2
+###### Art. 5 Berichterstattung
 
-Die Standeskommission kann die Betriebsverzeichnisse auch für nicht industrielle
-Betriebe obligatorisch erklären. Diese Verzeichnisse sind von den Bezirken unter
-Mitteilung an das Arbeitsinspektorat zu führen.
-Auskunftspflicht
-(ArG 45)
+<sup>1</sup> Die periodische Berichterstattung an den Bundesrat über den Vollzug gemäss der Vorschrift von Art. 41 Abs. 2 des Arbeitsgesetzes erfolgt durch das Arbeitsinspektorat.
 
-3
+###### Art. 6 Zweifelsfälle
 
-Die Inhaber der dem Arbeitsgesetz unterstellten industriellen Betriebe haben die
-Eröffnung, Übergabe oder Schliessung eines Betriebes sowie wesentliche Änderungen der Betriebsart dem Arbeitsinspektorat mitzuteilen.
-4
+<sup>1</sup> Bestehen Zweifel über die Anwendbarkeit des Arbeitsgesetzes auf nicht industrielle Betriebe oder auf einzelne Arbeitnehmer in industriellen oder nichtindustriellen Betrieben, entscheidet erstinstanzlich das Arbeitsinspektorat.
 
-Falls die Erstellung der Verzeichnisse von der Standeskommission im Sinne von
-Abs. 2 auch für nicht industrielle Betriebe obligatorisch erklärt wird, so gilt Abs. 3
-analog auch für diese. Die Meldung ist in diesem Falle an die Bezirksstelle zu erstatten.
+###### Art. 7 Saisonbetriebe
 
-Art. 4 (ArG 5)
-Industrielle
-Betriebe
+<sup>1</sup> Die Bezeichnung als Saisonbetriebe im Sinne von Art. 24 Abs. 3 lit. a der Verordnung II des Bundesrates hat durch das Arbeitsinspektorat zu erfolgen.
 
-Das Arbeitsinspektorat beantragt dem Bundesamt für Industrie, Gewerbe und Arbeit
-die Unterstellung unter die Sondervorschriften für industrielle Betriebe. Ebenso stellt
-es Antrag auf Änderung oder Aufhebung der Unterstellung.
-Art. 5
+###### Art. 8 Betriebsordnung (ArG 39 Abs. 1)
 
-Berichterstattung
+<sup>1</sup> Die Genehmigung der Betriebsordnung hat durch das Arbeitsinspektorat zu erfolgen.
 
-Die periodische Berichterstattung an den Bundesrat über den Vollzug gemäss der
-Vorschrift von Art. 41 Abs. 2 des Arbeitsgesetzes erfolgt durch das Arbeitsinspektorat.
-Art. 6
+# III. Gesundheitsvorsorge und Unfallverhütung
 
-Zweifelsfälle
+###### Art. 9 Allgemeines
 
-Bestehen Zweifel über die Anwendbarkeit des Arbeitsgesetzes auf nicht industrielle
-Betriebe oder auf einzelne Arbeitnehmer in industriellen oder nichtindustriellen Betrieben, entscheidet erstinstanzlich das Arbeitsinspektorat.
-Art. 7
+<sup>1</sup> Mit der Gesundheitsvorsorge und Unfallverhütung im allgemeinen befasst sich, soweit dies Sache des Kantons ist, das Arbeitsinspektorat.
 
-Saisonbetriebe
+###### Art. 10 Plangenehmigung und Betriebsbewilligung für industrielle Betriebe a) Gesuche (ArG 8 Abs. 1 und 3, VO 22–26)
 
-Die Bezeichnung als Saisonbetriebe im Sinne von Art. 24 Abs. 3 lit. a der Verordnung II des Bundesrates hat durch das Arbeitsinspektorat zu erfolgen.
-Art. 8 (ArG 39 Abs. 1)
+<sup>1</sup> Gesuche um Genehmigung geplanter Anlagen für industrielle Betriebe sind mit den in Art. 23 und 24 der Verordnung l des Bundesrates vorgeschriebenen Unterlagen dem Arbeitsinspektorat einzureichen.
 
-Betriebsordnung
+<sup>2</sup> Gesuche um Erteilung der Betriebsbewilligung sind dem Arbeitsinspektorat einzureichen.
 
-Die Genehmigung der Betriebsordnung hat durch das Arbeitsinspektorat zu erfolgen.
+###### Art. 11 b) Entscheid (ArG 8 Abs. 2 und 3, VO 25, 27)
 
-Gesetzessammlung Appenzell I. Rh. – 44. Nachtrag – Dezember 1996
-3
+<sup>1</sup> Plangenehmigungen und Betriebsbewilligungen werden vom Arbeitsinspektorat erteilt.
 
-851
+###### Art. 12 c) künftige industrielle Betriebe
 
-III. Gesundheitsvorsorge und Unfallverhütung
-Art. 9
-Mit der Gesundheitsvorsorge und Unfallverhütung im allgemeinen befasst sich, soweit dies Sache des Kantons ist, das Arbeitsinspektorat.
+<sup>1</sup> Das Plangenehmigungs- und Betriebsbewilligungsverfahren ist ohne Rücksicht darauf durchzuführen, ob ein Betrieb bereits den Sondervorschriften für industrielle Betriebe unterstellt worden ist, sofern die Unterstellung in absehbarer Zeit in Betracht fällt.
 
-Allgemeines
+###### Art. 13 \* …
 
-Art. 10 (ArG 8 Abs. 1 und 3 VO 22–26)
-1
+# IV. Arbeits- und Ruhezeit
 
-Gesuche um Genehmigung geplanter Anlagen für industrielle Betriebe sind mit den
-in Art. 23 und 24 der Verordnung l des Bundesrates vorgeschriebenen Unterlagen
-dem Arbeitsinspektorat einzureichen.
+###### Art. 14 Stundenpläne (ArG 47)
 
-2
+<sup>1</sup> Der Arbeitgeber eines industriellen Betriebes hat die im Betrieb anzuschlagenden und dem Arbeitsinspektorat mitzuteilenden Stundenpläne auf einheitlichem Formular, das unentgeltlich zur Verfügung gestellt wird, dreifach auszufertigen.
 
-Gesuche um Erteilung der Betriebsbewilligung sind dem Arbeitsinspektorat einzureichen.
+<sup>2</sup> Das Arbeitsinspektorat hat die ihm unterbreiteten Stundenpläne auf ihre Übereinstimmung mit den gesetzlichen Vorschriften zu überprüfen.
 
-Plangenehmigung und Betriebsbewilligung
-für industrielle
-Betriebe
-a) Gesuche
+###### Art. 15 Ausweis über die Arbeitszeit (ArG 46)
 
-Art. 11 (ArG 8 Abs. 2 und 3 VO 25, 27)
-Plangenehmigungen und Betriebsbewilligungen werden vom Arbeitsinspektorat
-erteilt.
+<sup>1</sup> Der Arbeitgeber hat über die Arbeitszeit eine Kontrolle zu führen. Aus dieser Kontrolle müssen jederzeit die von den einzelnen Arbeitnehmern geleisteten Arbeitsstunden ersichtlich sein.
 
-b) Entscheid
+###### Art. 16 Arbeitszeitbewilligungen
 
-Art. 12
-Das Plangenehmigungs- und Betriebsbewilligungsverfahren ist ohne Rücksicht darauf durchzuführen, ob ein Betrieb bereits den Sondervorschriften für industrielle
-Betriebe unterstellt worden ist, sofern die Unterstellung in absehbarer Zeit in Betracht fällt.
+<sup>1</sup> Das Arbeitsinspektorat erteilt die Arbeitszeitbewilligungen, für die nach dem Arbeitsgesetz die kantonale Behörde zuständig ist.
 
-c) künftige industrielle Betriebe
+###### Art. 17 Feiertage (ArG 18 Abs. 2)
 
-Art. 131
+<sup>1</sup> Folgende Feiertage sind im Sinne von Art. 18 Abs. 2 des Arbeitsgesetzes den Sonntagen gleichgestellt: Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. Weihnachtstag, 2. Weihnachtstag, sofern dieser als Feiertag begangen wird.
 
-IV. Arbeits- und Ruhezeit
-Art. 14 (ArG 47)
-1
+# V. Sonderschutz der jugendlichen Arbeitnehmer
 
-Der Arbeitgeber eines industriellen Betriebes hat die im Betrieb anzuschlagenden
-und dem Arbeitsinspektorat mitzuteilenden Stundenpläne auf einheitlichem Formular, das unentgeltlich zur Verfügung gestellt wird, dreifach auszufertigen.
+###### Art. 18 \* Zuständigkeit (ArG 30 Abs. 3)
 
-2
+<sup>1</sup> Zuständig zur Erteilung von Bewilligungen für die regelmässige Beschäftigung schulentlassener Jugendlicher im Sinne von Art. 9 der Verordnung V des Bundesrates ist das Arbeitsinspektorat. Das Gesuch ist in jedem Einzelfall vom Arbeitgeber einzureichen und hat nebst dem ärztlichen Zeugnis auch die Zustimmung des Inhabers der elterlichen Gewalt des Jugendlichen zu enthalten.
 
-Das Arbeitsinspektorat hat die ihm unterbreiteten Stundenpläne auf ihre Übereinstimmung mit den gesetzlichen Vorschriften zu überprüfen.
+<sup>2</sup> Eine Bewilligungspflicht für die Beschäftigung von Jugendlichen im Sinne von Art. 12 und 13 der Verordnung V des Bundesrates besteht nur für industrielle Betriebe. Zuständig hierfür ist ebenfalls das Arbeitsinspektorat.
 
-1 Aufgehoben durch GrRB vom 30. März 1967.
+###### Art. 19 Vorbehalt allgemeiner Weisungen
 
-Stundenpläne
+<sup>1</sup> Die Standeskommission kann im Rahmen der bundesrechtlichen Vorschriften allgemeine Weisungen über die Beschäftigung schulpflichtiger Jugendlicher erlassen.
 
-Gesetzessammlung Appenzell I. Rh. – 44. Nachtrag – Dezember 1996
+# VI. Durchführung
 
-851
+###### Art. 20 Kontrollen (ArG 20, VO 75)
 
-4
+<sup>1</sup> Die Durchführung der gesetzlich vorgeschriebenen Kontrollen in den Betrieben obliegt dem Arbeitsinspektorat.
 
-Art. 15 (ArG 46)
-Ausweis über die
-Arbeitszeit
+<sup>2</sup> Die Volkswirtschaftsdirektion kann bestimmte Aufgaben den Bezirken übertragen. Die Angehörigen der Kantonspolizei haben in ihren Dienstkreisen die Kontrolle über den Vollzug der gesetzlichen Vorschriften nach den Anweisungen der Volkswirtschaftsdirektion und des Arbeitsinspektorates zu besorgen. \*
 
-Der Arbeitgeber hat über die Arbeitszeit eine Kontrolle zu führen. Aus dieser Kontrolle müssen jederzeit die von den einzelnen Arbeitnehmern geleisteten Arbeitsstunden ersichtlich sein.
-Art. 16
+<sup>3</sup> Festgestellte Übertretungen sind dem Arbeitsinspektorat schriftlich zu melden.
 
-Arbeitszeitbewilligungen
+# VII. Verfügungen und Verwaltungsmassnahmen
 
-Das Arbeitsinspektorat erteilt die Arbeitszeitbewilligungen, für die nach dem Arbeitsgesetz die kantonale Behörde zuständig ist.
-Art. 17 (ArG 18 Abs. 2)
+###### Art. 21 \* Verfügungen
 
-Feiertage
+<sup>1</sup> Verfügungen im Sinne der Art. 51 Abs. 2 und Art. 52 des Arbeitsgesetzes trifft das Arbeitsinspektorat. Die Anordnung einer Betriebsschliessung bleibt der Volkswirtschaftsdirektion vorbehalten.
 
-Folgende Feiertage sind im Sinne von Art. 18 Abs. 2 des Arbeitsgesetzes den
-Sonntagen gleichgestellt: Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. Weihnachtstag, 2. Weihnachtstag, sofern dieser als Feiertag
-begangen wird.
-V. Sonderschutz der jugendlichen Arbeitnehmer
-Art. 18 (ArG 30 Abs. 3, VO 59-61)
+###### Art. 22 Anzeigen (ArG 54)
 
-Jugendliche unter 15 Jahren
+<sup>1</sup> Anzeigen wegen Nichtbefolgung des Arbeitsgesetzes, einer Verordnung oder einer Verfügung sind an das Arbeitsinspektorat zu richten.
 
-1
+###### Art. 23 \* Strafverfolgung (ArG 62 Abs. 2)
 
-Zuständig zur Erteilung von Bewilligungen für die regelmässige Beschäftigung
-schulentlassener Jugendlicher im Sinne von Art. 61 der Verordnung l des Bundesrates ist das Arbeitsinspektorat. Das Gesuch ist in jedem Einzelfall vom Arbeitgeber
-einzureichen und hat nebst dem ärztlichen Zeugnis auch die Zustimmung des Inhabers der elterlichen Gewalt des Jugendlichen zu enthalten.
-2
+<sup>1</sup> Für die Einleitung einer allfälligen Strafverfolgung ist das Arbeitsinspektorat zuständig. Das Strafverfahren richtet sich nach der Strafprozessgesetzgebung.
 
-Eine Bewilligungspflicht für die Beschäftigung von Jugendlichen im Sinne von
-Art. 59 und 60 der Verordnung l des Bundesrates besteht nur für industrielle Betriebe. Zuständig hierfür ist ebenfalls das Arbeitsinspektorat.
-Art. 19
-Vorbehalt allgemeiner Weisungen
+# VIII. Rechtspflege
 
-Die Standeskommission kann im Rahmen der bundesrechtlichen Vorschriften allgemeine Weisungen über die Beschäftigung schulpflichtiger Jugendlicher erlassen.
-VI. Durchführung
-Art. 20 (ArG 20, VO 75) 1
+###### Art. 24 Beschwerden (ArG 56, 57)
 
-Kontrollen
+<sup>1</sup> Gegen Verfügungen und Entscheide der Volkswirtschaftsdirektion und des Arbeitsinspektorates kann innert 30 Tagen nach deren Eröffnung bei der Standeskommission Beschwerde geführt werden. \*
 
-1
+<sup>2</sup> Die Beschwerde ist im Doppel unter Beilegung des angefochtenen Entscheides respektive der Verfügung einzureichen.
 
-Die Durchführung der gesetzlich vorgeschriebenen Kontrollen in den Betrieben
-obliegt dem Arbeitsinspektorat.
+<sup>3</sup> Für den Weiterzug von Entscheiden der Standeskommission bleibt Art. 57 des Arbeitsgesetzes vorbehalten.
 
-1 Abgeändert (Abs. 2) durch GrRB vom 25. Juni 1984 und 28. Oktober 1996 (Abs. 2; Inkrafttreten:
-1. Januar 1997).
+# IX. Gebühren
 
-Gesetzessammlung Appenzell I. Rh. – 44. Nachtrag – Dezember 1996
-5
+###### Art. 25 Standeskommissionsbeschluss
 
-851
+<sup>1</sup> Die Standeskommission erlässt einen Beschluss über die Gebühren für Genehmigungen und Bewilligungen gemäss Arbeitsgesetz.
 
-2
+<sup>2</sup> Ergänzungen und Änderungen von Plangenehmigungen und Betriebsbewilligungen sind gebührenfrei.
 
-Die Volkswirtschaftsdirektion kann bestimmte Aufgaben den Bezirken übertragen.
-Die Angehörigen der Kantonspolizei haben in ihren Dienstkreisen die Kontrolle über
-den Vollzug der gesetzlichen Vorschriften nach den Anweisungen der Volkswirtschaftsdirektion und des Arbeitsinspektorates zu besorgen.
-3
+# X. Schlussbestimmungen
 
-Festgestellte Übertretungen sind dem Arbeitsinspektorat schriftlich zu melden.
+###### Art. 26 Inkrafttreten
 
-VII. Verfügungen und Verwaltungsmassnahmen
-Art. 211
-Verfügungen im Sinne der Art. 51 Abs. 2 und 52 des Arbeitsgesetzes trifft das Arbeitsinspektorat. Die Anordnung einer Betriebsschliessung bleibt der Volkswirtschaftsdirektion vorbehalten.
+<sup>1</sup> Diese Vollziehungsverordnung tritt nach der Genehmigung durch den Grossen Rat sofort in Kraft.
 
-Verfügungen
+###### Art. 27 Aufgehobenes Recht
 
-Art. 22 (ArG 54)
-Anzeigen wegen Nichtbefolgung des Arbeitsgesetzes, einer Verordnung oder einer
-Verfügung sind an das Arbeitsinspektorat zu richten.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden alle Vorschriften des Kantons und der Bezirke, die vom Arbeitsgesetz geregelte Sachgebiete betreffen, aufgehoben, insbesondere die Vollziehungsverordnung vom 29. November 1920 zum BG betreffend die Arbeit in den Fabriken vom 18. Juni 1914, die Vollziehungsverordnung vom 7. April 1941 zum BG über das Mindestalter der Arbeitnehmer vom 24. Juni 1938 und der Vollziehungsverordnung vom 24. Februar 1940, der Standeskommissionsbeschluss vom 7. September 1935 über den Vollzug der Bundeserlasse über die wöchentliche Ruhezeit.
 
-Anzeigen
+cGS -
 
-Art. 23 (ArG 62 Abs. 2)
-Für die Einleitung einer allfälligen Strafverfolgung ist das Arbeitsinspektorat zuständig. Das Strafverfahren richtet sich nach den Vorschriften der kantonalen Strafprozessordnung.
+# Änderungstabelle – Nach Beschluss
 
-Strafverfolgung
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 05.12.1966 | 05.12.1966 | Erlass | Erstfassung | - |
+| 30.03.1967 | 30.03.1967 | Art. 13 | aufgehoben | - |
+| 25.06.1984 | 25.06.1984 | Art. 1 Abs. 1 | geändert | - |
+| 25.06.1984 | 25.06.1984 | Art. 2 | geändert | - |
+| 25.06.1984 | 25.06.1984 | Art. 20 Abs. 2 | geändert | - |
+| 25.06.1984 | 25.06.1984 | Art. 21 | geändert | - |
+| 25.06.1984 | 25.06.1984 | Art. 24 Abs. 1 | geändert | - |
+| 28.10.1996 | 01.01.1997 | Art. 1 Abs. 2 | geändert | - |
+| 28.10.1996 | 01.01.1997 | Art. 20 Abs. 2 | geändert | - |
+| 01.12.2014 | 01.12.2014 | Art. 18 | geändert | - |
+| 01.12.2014 | 01.12.2014 | Art. 23 | geändert | - |
 
-VIII. Rechtspflege
-Art. 24 (ArG 56, 57) 2
-1
+# Änderungstabelle – Nach Artikel
 
-Gegen Verfügungen und Entscheide der Volkswirtschaftsdirektion und des Arbeitsinspektorates kann innert 30 Tagen nach deren Eröffnung bei der Standeskommission Beschwerde geführt werden.
-2
-
-Die Beschwerde ist im Doppel unter Beilegung des angefochtenen Entscheides
-respektive der Verfügung einzureichen.
-
-3
-
-Für den Weiterzug von Entscheiden der Standeskommission bleibt Art. 57 des Arbeitsgesetzes vorbehalten.
-
-1 Abgeändert durch GrRB vom 25. Juni 1984.
-2 Abgeändert (Abs. 1) durch GrRB vom 25. Juni 1984.
-
-Beschwerden
-
-Gesetzessammlung Appenzell I. Rh. – 44. Nachtrag – Dezember 1996
-
-851
-
-6
-
-IX. Gebühren
-Art. 25
-Standeskommissionsbeschluss
-
-1
-
-Die Standeskommission erlässt einen Beschluss über die Gebühren für Genehmigungen und Bewilligungen gemäss Arbeitsgesetz.
-2
-
-Ergänzungen und Änderungen von Plangenehmigungen und Betriebsbewilligungen
-sind gebührenfrei.
-
-X. Schlussbestimmungen
-Art. 26
-Inkrafttreten
-
-Diese Vollziehungsverordnung tritt nach der Genehmigung durch den Grossen Rat
-sofort in Kraft.
-Art. 27
-
-Aufgehobenes
-Recht
-
-Mit dem Inkrafttreten dieser Verordnung werden alle Vorschriften des Kantons und
-der Bezirke, die vom Arbeitsgesetz geregelte Sachgebiete betreffen, aufgehoben,
-insbesondere die Vollziehungsverordnung vom 29. November 1920 zum BG betreffend die Arbeit in den Fabriken vom 18. Juni 1914, die Vollziehungsverordnung
-vom 7. April 1941 zum BG über das Mindestalter der Arbeitnehmer vom 24. Juni
-1938 und der Vollziehungsverordnung vom 24. Februar 1940, der Standeskommissionsbeschluss vom 7. September 1935 über den Vollzug der Bundeserlasse über
-die wöchentliche Ruhezeit.
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 05.12.1966 | 05.12.1966 | Erstfassung | - |
+| Art. 1 Abs. 1 | 25.06.1984 | 25.06.1984 | geändert | - |
+| Art. 1 Abs. 2 | 28.10.1996 | 01.01.1997 | geändert | - |
+| Art. 2 | 25.06.1984 | 25.06.1984 | geändert | - |
+| Art. 13 | 30.03.1967 | 30.03.1967 | aufgehoben | - |
+| Art. 18 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 20 Abs. 2 | 25.06.1984 | 25.06.1984 | geändert | - |
+| Art. 20 Abs. 2 | 28.10.1996 | 01.01.1997 | geändert | - |
+| Art. 21 | 25.06.1984 | 25.06.1984 | geändert | - |
+| Art. 23 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 24 Abs. 1 | 25.06.1984 | 25.06.1984 | geändert | - |
