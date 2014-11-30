@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.601"
 title: "Arrêté d'application de la loi concernant l'élimination des véhicules automobiles, des remorques et des bateaux"
 lang: "fr"
-version: "2014-02-12"
-source: "https://www.lexfind.ch/tolv/56483/fr"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/226178/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10633"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'application de la loi concernant l'élimination des
 véhicules automobiles, des remorques et des bateaux
 
 Etat au
-12 février 2014
+1er décembre 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant l'élimination des véhicules automobiles et autres objets
@@ -34,9 +34,9 @@ compétente
 véhicules automobiles, des remorques et des bateaux, du 18 octobre 19714)
 a) Département du
 développement (abrégée ci-après: "loi") incombe au Département du développement territorial
-5)
-territorial et de et de l'environnement (ci-après: le département).
-l'environnement 2
+territorial et de et de l'environnement5) (ci-après: le département).
+l'environnement
+2
 
 Ce département peut faire appel à la collaboration de services relevant
 d'autres départements, notamment à la collaboration du service cantonal de
@@ -74,39 +74,34 @@ constructions et l'aménagement du territoire.
 
 Teneur selon A du 12 février 2014 (FO 2014 N° 7) avec effet immédiat
 RLN V 592
-2)
-Actuellement L sur l'élimination des véhicules automobiles du 18 octobre 1971 (RSN 761.60)
-3)
-Teneur selon A du 12 février 2014 (FO 2014 N° 7) avec effet immédiat
-4)
-Actuellement L sur l'élimination des véhicules automobiles du 18 octobre 1971 (RSN 761.60)
-5)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+2) Actuellement L sur l'élimination des véhicules automobiles du 18 octobre 1971 (RSN 761.60)
+3) Teneur selon A du 12 février 2014 (FO 2014 N° 7) avec effet immédiat
+4) Actuellement L sur l'élimination des véhicules automobiles du 18 octobre 1971 (RSN 761.60)
+5) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-6)
-Teneur selon A du 12 février 2014 (FO 2014 N° 7) avec effet immédiat
-7)
-Actuellement L sur l'élimination des véhicules automobiles du 18 octobre 1971 (RSN 761.60)
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
+6) Teneur selon A du 12 février 2014 (FO 2014 N° 7) avec effet immédiat
+7) Actuellement L sur l'élimination des véhicules automobiles du 18 octobre 1971 (RSN 761.60)
 
 1
 
 761.601
 Places privées
-Art. 4 1Aucune place de parc privée destinée au stationnement de véhicules
+Art. 48) 1Aucune place de parc privée destinée au stationnement de véhicules
 destinées au
 automobiles à des fins commerciales, notamment en vue de leur réparation ou
 stationnement de
 de leur vente, ne peut être ouverte, transformée ou agrandie sans un permis
 véhicules
-8)
-automobiles à des délivré conformément à la loi sur les constructions, du 12 février 1957 .
-fins commerciales 2
-Ce permis est subordonné aux conditions suivantes:
+automobiles à des délivré conformément à la loi sur les constructions (LConstr.), du 25 mars
+fins commerciales 19969).
 a) créées après
+2
 l'entrée en
-vigueur de la loi a) la place se trouve à l'intérieur du périmètre d'une localité;
+Ce permis est subordonné aux conditions suivantes:
+vigueur de la loi
+
+a) la place se trouve à l'intérieur du périmètre d'une localité;
 
 b) elle est aménagée de manière à ne pas porter atteinte à l'aspect des lieux;
 c) elle se trouve dans un endroit admissible sur le plan de la législation sur la
@@ -131,20 +126,20 @@ moyennant observation de toutes les conditions prévues par ledit article.
 Autres objets
 abandonnés
 
-Art. 69)
+Art. 610)
 
 Taxe unique
 
-Art. 710)
+Art. 711)
 
 Arrêtés abrogés
 
 Art. 8 Sont abrogés:
 a) l'arrêté concernant le paiement d'une taxe unique pour tous les véhicules
 automobiles immatriculés pour la première fois dans le canton, du 22
-décembre 197211);
+décembre 197212);
 b) l'arrêté soumettant les motocycles immatriculés pour la première fois dans
-le canton au paiement d'une taxe unique, du 29 décembre 197212).
+le canton au paiement d'une taxe unique, du 29 décembre 197213).
 
 Dispositions
 transitoires
@@ -157,19 +152,18 @@ avant l'entrée en vigueur du présent arrêté, soient conformes aux articles 4
 
 8)
 
-RLN II 638; actuellement L du 25 mars 1996 (RSN 720.0)
-Abrogé par A du 12 février 2014 (FO 2014 N° 7) avec effet immédiat
-10)
-Abrogé par A du 12 février 2014 (FO 2014 N° 7) avec effet immédiat
-11)
-RLN V 222
-12)
-RLN V 237
-9)
+Teneur selon A du 12 novembre 2014 (RSN 720.1; FO 2014 N° 46) avec effet au 1 er
+décembre 2014
+9) RSN 720.0
+10) Abrogé par A du 12 février 2014 (FO 2014 N° 7) avec effet immédiat
+11) Abrogé par A du 12 février 2014 (FO 2014 N° 7) avec effet immédiat
+12) RLN V 222
+13) RLN V 237
 
 2
 
 761.601
+
 Dispositions
 finales
 
