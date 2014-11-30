@@ -4,8 +4,8 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Verordnung vom 24. Februar 2010 über Massnahmen gegenüber Guinea"
 lang: "de"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20130201-de-pdf-a.pdf"
+version: "2014-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20141201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20141201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,63 +14,14 @@ Verordnung
 
 946.231.138.1
 
-vom 24. Februar 2010 (Stand am 1. Februar 2013)
+vom 24. Februar 2010 (Stand am 1. Dezember 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
 verordnet:
 
 1. Abschnitt: Zwangsmassnahmen
-Art. 1
-
-Verbot der Lieferung von Rüstungsgütern und
-verwandtem Material
-
-1 Die Lieferung, der Verkauf, die Ausfuhr und die Durchfuhr von Rüstungsgütern
-
-aller Art, einschliesslich Waffen und Munition, Militärfahrzeugen und -ausrüstung,
-paramilitärischer Ausrüstung sowie Zubehör und Ersatzteilen dafür, nach Guinea
-sind verboten.
-2 Ebenfalls verboten sind die Lieferung, der Verkauf, die Ausfuhr und die Durchfuhr
-
-von Gütern nach Anhang 1, die zur internen Repression benützt werden können,
-nach Guinea.
-3 Die Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleis-
-
-tungen, Vermittlungsdiensten und technischer Beratung, die Gewährung von Finanzmitteln und die Tätigung von Investitionen im Zusammenhang mit der Lieferung, dem Verkauf, der Ausfuhr, der Durchfuhr, der Herstellung oder der
-Verwendung von Gütern nach den Absätzen 1 und 2 in Guinea sind verboten.
-4 Das
-
-Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den
-zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) Ausnahmen von den Verboten der Absätze 1–3 bewilligen für nichtletales militärisches Gerät, das ausschliesslich bestimmt ist für:
-a.
-
-humanitäre Zwecke oder Schutzzwecke;
-
-b.
-
-Programme der Vereinten Nationen, der Europäischen Union oder der
-Schweiz zum Aufbau von Institutionen oder zur Krisenbewältigung.
-
-5 Die
-
-vorübergehende Ausfuhr von Schutzkleidung, einschliesslich kugelsicherer
-Westen und Helme, zur persönlichen Verwendung durch Personal der Vereinten
-Nationen, der Europäischen Union oder des Bundes, Medienvertreter und humanitäres Personal ist von den Verboten der Absätze 1–3 ausgenommen.
-
-AS 2010 767
-1
-SR 946.231
-
-1
-
-946.231.138.1
-
-Aussenhandel
-
-6 Vorbehalten bleiben die Bestimmungen des Güterkontrollgesetzes vom 13. De-
-
-zember 19962 und des Kriegsmaterialgesetzes vom 13. Dezember 19963.
+Art. 12
 Art. 2
 
 Sperrung von Geldern und wirtschaftlichen Ressourcen
@@ -93,12 +44,6 @@ Art. 3
 Begriffsbestimmungen
 
 In dieser Verordnung bedeuten:
-
-2
-3
-
-2
-
 a.
 
 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
@@ -109,6 +54,19 @@ Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung,
 Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen;
 Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur
 Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
+
+AS 2010 767
+1
+SR 946.231
+2
+Aufgehoben gemäss Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Dez. 2014
+(AS 2014 3709).
+
+1
+
+946.231.138.1
+
+Aussenhandel
 
 b.
 
@@ -126,14 +84,7 @@ Sperrung wirtschaftlicher Ressourcen: die Verhinderung ihrer Verwendung
 zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des
 Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
 
-SR 946.202
-SR 514.51
-
-Massnahmen gegenüber Guinea
-
 Art. 4
-
-946.231.138.1
 
 Ein- und Durchreiseverbot
 
@@ -151,9 +102,7 @@ Art. 5
 
 Kontrolle und Vollzug
 
-1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1
-
-und 2.
+1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach Artikel 2.3
 2 Das BFM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 4.
 3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 4 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
@@ -171,24 +120,30 @@ nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
+
+3
+
+2
+
+Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3709).
+
+Massnahmen gegenüber Guinea. V
+
 Art. 7
+
+946.231.138.1
 
 Strafbestimmungen
 
-1 Wer gegen Artikel 1, 2 oder 4 verstösst, wird nach Artikel 9 EmbG bestraft.
+1 Wer gegen Artikel 2 oder 4 verstösst, wird nach Artikel 9 EmbG bestraft.4
 2 Wer gegen Artikel 6 verstösst, wird nach Artikel 10 EmbG bestraft.
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-3
-
-946.231.138.1
-
-Aussenhandel
-
-3. Abschnitt: Veröffentlichung und Inkrafttreten4
-Art. 7a5
+3. Abschnitt: Veröffentlichung und Inkrafttreten5
+Art. 7a6
 
 Veröffentlichung
 
@@ -198,7 +153,7 @@ Art. 8
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 16. Dezember 20096 über Massnahmen gegenüber Guinea
+Die Verordnung vom 16. Dezember 20097 über Massnahmen gegenüber Guinea
 wird aufgehoben.
 Art. 9
 
@@ -209,199 +164,35 @@ Diese Verordnung tritt am 25. Februar 2010 in Kraft.
 4
 5
 6
+7
 
-4
-
+Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3709).
 Fassung gemäss Ziff. I 13 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
 der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 Eingefügt durch Ziff. I 13 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
 der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 [AS 2009 6863]
 
-Massnahmen gegenüber Guinea
-
-946.231.138.1
-Anhang 1
-(Art. 1 Abs. 2)
-
-Güter, die zur internen Repression verwendet werden können
-1
-
-Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 19987 (KMV) und nicht von Anhang 3 der
-Güterkontrollverordnung vom 25. Juni 19978 (GKV) erfasst werden.
-
-2
-
-Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte
-Fahrzeuge, wie folgt:
-2.1
-mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders
-konstruiert oder geändert für die Bekämpfung von Ausschreitungen
-und Unruhen;
-2.2
-Fahrzeuge, besonders konstruiert oder geändert für die Abgabe von
-Stromstössen zur Abwehr von Angreifern;
-2.3
-Fahrzeuge, besonders konstruiert oder geändert für die Beseitigung
-von Barrikaden;
-2.4
-Fahrzeuge, besonders konstruiert für den Transport oder die
-Überstellung von Strafgefangenen und/oder inhaftierten Personen;
-2.5
-Fahrzeuge und Anhänger, besonders konstruiert für die Errichtung
-mobiler Absperrungen;
-2.6
-Bestandteile der in den Ziffern 2.1–2.5 aufgeführten Fahrzeuge,
-besonders konstruiert für die Bekämpfung von Ausschreitungen und
-Unruhen.
-
 3
 
-Explosivstoffe und dazugehörige Ausrüstung, die nicht von Anhang 1 KMV
-und nicht von Anhang 3 GKV erfasst werden, wie folgt:
-3.1
-Geräte und Ausrüstung, besonders konstruiert zum Auslösen
-von Explosionen durch elektrische oder nichtelektrische Mittel,
-einschliesslich Zündvorrichtungen, Sprengkapseln, Zündern, Zündverstärkern, Sprengschnüren, sowie besonders konstruierte Bestandteile hierfür.
-Ausgenommen sind Geräte und Ausrüstung, die in industriellen
-Produkten zur Anwendung kommen, zum Beispiel Anzünder für
-Airbags.
-
-7
-8
-
-SR 514.511
-SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse des SECO:
-www.seco.admin.ch (> Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte > Rechtliche Grundlagen/Güterlisten).
-
-5
-
 946.231.138.1
-
-3.2
 
 Aussenhandel
 
-Andere Explosivstoffe und dazugehörige Stoffe wie folgt:
-a. Amatol;
-b. Nitrocellulose (mit mehr als 12,5 % Stickstoff)
-c. Nitroglykol;
-d. Pentaerythrittetranitrat (PETN);
-e. Pikrylchlorid;
-f. 2,4,6-Trinitrotoluol (TNT).
+Anhang 18
+
+8
 
 4
 
-Schutzausrüstung, die weder von Nummer ML 13 Anhang 3 GKV erfasst
-noch besonders konstruiert ist für den Sport oder als Arbeitsschutz,
-wie folgt:
-4.1
-Körperpanzer mit ballistischem Schutz und/oder Stichschutz;
-4.2
-Helme mit ballistischem Schutz und/oder Splitterschutz, Schutzhelme, Schutzschilde und ballistische Schutzschilde.
+Aufgehoben gemäss Ziff. II der V vom 5. Nov. 2014, mit Wirkung seit 1. Dez. 2014
+(AS 2014 3709).
 
-5
-
-Andere Simulatoren als die von Nummer ML 14 Anhang 3 GKV erfassten,
-für das Training im Gebrauch von Feuerwaffen, und besonders entwickelte
-Software hierfür.
-
-6
-
-Andere Nachtsicht- und Wärmebildausrüstung sowie Bildverstärkerröhren
-als die von den Anhängen 3 und 5 GKV erfassten.
-
-7
-
-Bandstacheldraht.
-
-8
-
-Militärmesser, Kampfmesser und Bajonette mit einer Klingenlänge von
-mehr als 10 cm, die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
-
-9
-
-Güter, die für die Hinrichtung von Menschen konstruiert sind, wie folgt:
-9.1
-Galgen und Fallbeile;
-9.2
-elektrische Stühle;
-9.3
-hermetisch verschliessbare Kammern, zum Beispiel hergestellt aus
-Stahl oder Glas, konstruiert zur Hinrichtung von Menschen durch
-Verabreichung von tödlichen Gasen oder Substanzen;
-9.4
-automatische Injektionssysteme, konstruiert zur Hinrichtung von
-Menschen durch Verabreichung einer letalen chemischen Substanz.
-
-10
-
-Elektroschock-Gürtel, konstruiert, um durch Abgabe von Elektroschocks
-mit einer Leerlaufspannung von mehr als 10 000 Volt auf Menschen Zwang
-auszuüben.
-
-11
-
-Güter, konstruiert zur Fesselung von Menschen, wie folgt:
-11.1 Zwangsstühle und Fesselungsbretter. Nicht erfasst sind Stühle, die
-für behinderte Personen konstruiert sind;
-11.2 Fusseisen, Mehrpersonen-Fesseln, Fesseln und Einzelschellen oder
-Fesselarmbänder. Nicht erfasst sind Handschellen, deren Gesamtlänge einschliesslich Kette, gemessen im geschlossenen Zustand
-vom Aussenrand einer Schelle zum Aussenrand der anderen Schelle,
-zwischen 150 und 280 mm beträgt und die nicht verändert wurden,
-um körperliche Schmerzen oder Leiden zu verursachen.
-
-6
-
-Massnahmen gegenüber Guinea
-
-11.3
+Massnahmen gegenüber Guinea. V
 
 946.231.138.1
-
-Daumenschellen und Daumenschrauben, einschliesslich gezackter
-Daumenschellen.
-
-12
-
-Tragbare Elektroschockgeräte, einschliesslich Elektroschock-Schlagstöcken,
-Elektroschock-Schilden, Elektroschockern (Paralyser) und ElektroschockPfeilwaffen, die eine Leerlaufspannung von mehr als 10 000 Volt haben und
-die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
-Nicht erfasst sind einzelne Elektroschockgeräte, wenn diese zum persönlichen Schutz mitgeführt werden.
-
-13
-
-Substanzen zur Bekämpfung von Ausschreitungen und Unruhen oder zum
-Selbstschutz sowie dazugehörige tragbare Ausbringungsausrüstung,
-wie folgt:
-13.1 Tragbare Geräte zur Bekämpfung von Ausschreitungen und Unruhen
-oder zum Selbstschutz durch Verabreichung oder Verbreitung einer
-handlungsunfähig machenden chemischen Substanz, die nicht von
-Ziffer 1 des Anhangs 5 GKV erfasst werden.
-Nicht erfasst sind einzelne tragbare Geräte mit oder ohne chemische
-Substanz, wenn diese zum persönlichen Schutz mitgeführt werden.
-13.2 Pelargonsäurevanillylamid (Nonivamid, PAVA)
-(CAS-Nr. 2444-46-4);
-13.3 Oleoresin Capsicum (OC) (CAS-Nr. 8023-77-6).
-
-14
-
-Ausrüstung, besonders konstruiert für die Herstellung der in dieser Liste
-aufgeführten Güter.
-
-15
-
-Spezifische Technologie zur Entwicklung, Herstellung oder Verwendung der
-in dieser Liste aufgeführten Güter.
-
-7
-
-946.231.138.1
-
-Aussenhandel
-
-Anhang9
+Anhang 29
 (Art. 2 und 4)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen
@@ -411,9 +202,15 @@ Finanzsanktionen richten
 
 9
 
-8
-
 In der AS nicht veröffentlicht (siehe AS 2013 255). Der Inhalt des Anhangs kann
 beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
 www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
 werden.
+
+5
+
+946.231.138.1
+
+6
+
+Aussenhandel
