@@ -4,15 +4,15 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Ordonnance du 24 février 2010 instituant des mesures à l'encontre de la Guinée"
 lang: "fr"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20130201-fr-pdf-a.pdf"
+version: "2014-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20141201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20141201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.138.1
 Ordonnance
 instituant des mesures à l’encontre de la Guinée
-du 24 février 2010 (Etat le 1er février 2013)
+du 24 février 2010 (Etat le 1er décembre 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -22,59 +22,7 @@ Section 1
 
 Mesures de coercition
 
-Art. 1
-
-Interdiction de fournir des biens d’équipement militaires
-et du matériel connexe
-
-1 La fourniture, la vente, l’exportation et le transit à destination de la Guinée de
-
-biens d’équipement militaires de toute sorte, y compris les armes et les munitions,
-les véhicules et les équipements militaires, le matériel paramilitaire, de même que
-leurs accessoires et pièces de rechange, sont interdits.
-2 La fourniture, la vente, l’exportation et le transit à destination de la Guinée du
-
-matériel cité à l’annexe 1 susceptible d’être utilisé à des fins de répression interne
-sont également interdits.
-3 La fourniture de services de toute sorte, y compris les services financiers, les
-
-services de courtage et la formation technique, l’octroi de moyens financiers et la
-réalisation d’investissements liés à la livraison, à la vente, à l’exportation, au transit,
-à la fabrication ou à l’utilisation des biens cités aux al. 1 et 2 sont interdits.
-4 Le Secrétariat d’Etat à l’économie (SECO) peut, après consultation des services
-
-compétents du Département fédéral des affaires étrangères (DFAE), autoriser des
-exceptions aux interdictions prévues aux al. 1 à 3 pour des équipements militaires
-non létaux destinés exclusivement à:
-a.
-
-un usage humanitaire ou de protection;
-
-b.
-
-des programmes des Nations Unies, de l’Union européenne ou de la Suisse
-pour la mise en place d’institutions ou pour des opérations de gestion de
-crise.
-
-5 Les interdictions prévues aux al. 1 à 3 ne s’appliquent pas à l’exportation tempo-
-
-raire de vêtements de protection, y compris les gilets et casques pare-balles, par le
-personnel des Nations Unies, de l’Union européenne ou de la Confédération, les
-représentants des médias et les agents humanitaires, pour leur usage personnel.
-
-RO 2010 767
-1
-RS 946.231
-
-1
-
-946.231.138.1
-
-Commerce extérieur
-
-6 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens2 et de la
-
-loi fédérale du 13 décembre 1996 sur le matériel de guerre3 sont réservées.
+Art. 12
 Art. 2
 
 Gel des avoirs et des ressources économiques
@@ -96,12 +44,6 @@ Art. 3
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
-
-2
-3
-
-2
-
 a.
 
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
@@ -114,6 +56,18 @@ d’exécution de contrats ou autres engagements financiers; les accréditifs, l
 connaissements, les contrats d’assurance, les documents de titrisation de
 parts à des fonds ou à d’autres ressources financières et tout autre instrument
 de financement des exportations;
+
+RO 2010 767
+1
+RS 946.231
+2
+Abrogé par le ch. I de l’O du 5 nov. 2014, avec effet au 1er déc. 2014 (RO 2014 3709).
+
+1
+
+946.231.138.1
+
+Commerce extérieur
 
 b.
 
@@ -130,14 +84,7 @@ d.
 gel des ressources économiques: toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque
 manière que ce soit, y compris par leur vente, leur location ou leur hypothèque.
 
-RS 946.202
-RS 514.51
-
-Mesures à l’encontre de la Guinée
-
 Art. 4
-
-946.231.138.1
 
 Interdiction d’entrée en Suisse et de transit par la Suisse
 
@@ -157,7 +104,7 @@ Art. 5
 
 Contrôle et exécution
 
-1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 1 et 2.
+1 Le SECO surveille l’exécution des mesures de coercition prévues à l’art. 2.3
 2 L’ODM
 
 surveille l’exécution de l’interdiction d’entrée et de transit prévue à
@@ -179,13 +126,25 @@ coup du gel des avoirs prévu à l’art. 2, al. 1 doivent le déclarer sans dé
 2 La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.
+
+3
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3709).
+
+Mesures à l’encontre de la Guinée. O
+
 Art. 7
+
+946.231.138.1
 
 Dispositions pénales
 
-1 Quiconque viole les dispositions des art. 1, 2 ou 4 est puni conformément à l’art. 9
+1 Quiconque enfreint les dispositions des art. 2 ou 4 est puni conformément à l’art. 9
 
-LEmb.
+LEmb.4
 2 Quiconque viole les dispositions de l’art. 6 est puni conformément à l’art. 10
 
 LEmb.
@@ -193,17 +152,11 @@ LEmb.
 
 ordonner des saisies ou des confiscations.
 
-3
-
-946.231.138.1
-
-Commerce extérieur
-
 Section 3
 
-Publication et entrée en vigueur4
+Publication et entrée en vigueur5
 
-Art. 7a5
+Art. 7a6
 
 Publication
 
@@ -214,7 +167,7 @@ Art. 8
 Abrogation du droit en vigueur
 
 L’ordonnance du 16 décembre 2009 instituant des mesures à l’encontre de la
-Guinée6 est abrogée.
+Guinée7 est abrogée.
 Art. 9
 
 Entrée en vigueur
@@ -224,200 +177,33 @@ La présente ordonnance entre en vigueur le 25 février 2010.
 4
 5
 6
+7
 
-4
-
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3709).
 Nouvelle teneur selon le ch. I 13 de l’O du 19 déc. 2012 modifiant la publication des
 annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 Introduit par le ch. I 13 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
 O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 [RO 2009 6863]
 
-Mesures à l’encontre de la Guinée
-
-946.231.138.1
-Annexe 1
-(art. 1, al. 2)
-
-Biens susceptibles d’être utilisés à des fins de répression interne
-1
-
-Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance
-du 25 février 1998 sur le matériel de guerre (OMG)7 et dans l’annexe 3 de
-l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)8.
-
-2
-
-Véhicules autres que ceux spécialement conçus pour la lutte contre
-l’incendie, comme suit:
-2.1
-véhicules équipés d’un canon à eau, spécialement conçus ou
-modifiés à des fins anti-émeutes;
-2.2
-véhicules spécialement conçus ou modifiés pour être électrifiés
-en vue de repousser des assaillants;
-2.3
-véhicules spécialement conçus ou modifiés pour l’enlèvement
-de barricades;
-2.4
-véhicules spécialement conçus pour le transport ou le transfèrement
-de prisonniers et/ou de détenus;
-2.5
-véhicules et remorques spécialement conçus pour la mise en place
-de barrages mobiles;
-2.6
-composants des véhicules mentionnés aux ch. 2.1 à 2.5 spécialement
-conçus pour lutter contre les troubles et les débordements.
-
 3
-
-Explosifs et dispositifs connexes, autres que ceux cités dans l’annexe 1
-de l’OMG et dans l’annexe 3 de l’OCB, comme suit:
-3.1
-appareils et dispositifs spécialement conçus pour déclencher des
-explosions par des moyens électriques ou non électriques, y compris
-les dispositifs de mise à feu, détonateurs, igniteurs, relais de détonation et cordeaux détonants, et leurs composants spécialement conçus;
-font exception les appareils et dispositifs qui sont utilisés dans les
-produits industriels, par exemple les gonfleurs de coussins d’air de
-voiture;
-3.2
-explosifs et substances connexes, comme suit:
-a. amatol;
-b. nitrocellulose (contenant plus de 12,5 % d’azote);
-c. nitroglycol;
-d. pentaérythritol tétranitrate (PETN);
-e. chlorure de picryle;
-f. 2,4,6-trinitrotoluène (TNT).
-
-7
-8
-
-RS 514.511
-RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch >
-Thèmes > Politique économique extérieure > Contrôles à l’exportation > Produits
-industriels > Bases légales/listes des biens.
-
-5
 
 946.231.138.1
 
 Commerce extérieur
+
+Annexe 18
+
+8
 
 4
 
-Equipements de protection autres que ceux cités dans la rubrique ML 13 de
-l’annexe 3 de l’OCB ou ceux spécialement conçus pour le sport et la
-protection au travail, comme suit:
-4.1
-vêtements blindés offrant une protection balistique et/ou une
-protection contre les armes blanches;
-4.2
-casques offrant une protection balistique et/ou une protection contre
-les éclats, casques anti-émeutes, boucliers anti-émeutes et boucliers
-balistiques.
+Abrogée par le ch. II de l’O du 5 nov. 2014, avec effet au 1er déc. 2014 (RO 2014 3709).
 
-5
-
-Autres simulateurs que ceux cités dans la rubrique ML 14 de l’annexe 3
-de l’OCB pour l’entraînement à l’utilisation d’armes à feu et leurs logiciels
-spécialement conçus.
-
-6
-
-Autres appareils de vision nocturne et d’image thermique et autres tubes
-intensificateurs d’image que ceux cités dans les annexes 3 et 5 de l’OCB.
-
-7
-
-Barbelé rasoir.
-
-8
-
-Couteaux militaires, couteaux de combat et baïonnettes munis d’une lame
-d’une longueur supérieure à 10 cm, autres que ceux cités au ch. 1 de
-l’annexe 5 de l’OCB.
-
-9
-
-Biens conçus pour exécuter des êtres humains, comme suit:
-9.1
-potences et guillotines;
-9.2
-chaises électriques;
-9.3
-chambres hermétiques, en acier ou en verre par exemple, conçues
-pour l’exécution d’êtres humains par l’administration d’un gaz ou
-d’un agent mortel;
-9.4
-systèmes d’injection automatique conçus pour l’exécution d’êtres
-humains par l’administration d’un agent chimique mortel.
-
-10
-
-Ceinturons à décharge électrique conçus pour immobiliser des êtres humains
-par l’administration de décharges électriques et ayant une tension à vide
-supérieure à 10 000 V.
-
-11
-
-Biens conçus pour immobiliser des êtres humains, comme suit:
-11.1 chaises de contrainte et panneaux équipés de menottes; ne sont pas
-visées les chaises conçues pour les personnes handicapées;
-11.2 fers à entraver, chaînes multiples, manilles et menottes ou bracelets à
-manille individuels; ne sont pas visées les menottes dont la dimension totale, chaîne comprise, mesurée depuis le bord extérieur d’une
-menotte jusqu’au bord extérieur de l’autre menotte est comprise
-entre 150 et 280 mm en position verrouillée et qui n’ont pas été
-modifiées de façon à provoquer une douleur physique ou des
-souffrances;
-11.3 poucettes et vis pour les pouces, y compris les poucettes dentelées.
-
-6
-
-Mesures à l’encontre de la Guinée
+Mesures à l’encontre de la Guinée. O
 
 946.231.138.1
-
-12
-
-Dispositifs portatifs à décharge électrique, notamment les matraques à
-décharge électrique, les boucliers à décharges électriques, les armes
-d’étourdissement et les armes à fléchettes à décharge électrique et ayant une
-tension à vide supérieure à 10 000 V, autres que ceux cités au ch. 1 de
-l’annexe 5 de l’OCB;
-ne sont pas visés les dispositifs individuels à décharge électrique lorsqu’ils
-accompagnent leur utilisateur aux fins de la protection personnelle de
-celui-ci.
-
-13
-
-Agents utilisés à des fins de lutte contre les émeutes ou d’autoprotection et
-équipement portatif de projection associé, comme suit:
-13.1 dispositifs portatifs conçus à des fins de lutte contre les émeutes ou
-d’autoprotection par l’administration ou la projection d’un agent
-chimique incapacitant autres que ceux cités au ch. 1 de l’annexe 5
-de l’OCB;
-ce point ne s’applique pas aux dispositifs portatifs individuels
-lorsqu’ils accompagnent leur utilisateur à des fins de protection
-de celui-ci, même s’ils renferment un agent chimique;
-13.2 vanillylamide de l’acide pélargonique (PAVA) (CAS 2444-46-4);
-13.3 capsicum oléorésine (OC) (CAS 8023-77-6).
-
-14
-
-Equipements spécialement conçus pour la production des biens cités dans
-la présente liste.
-
-15
-
-Technologies spécifiques requises pour la mise au point, la production ou
-l’utilisation des biens cités dans la présente liste.
-
-7
-
-946.231.138.1
-
-Commerce extérieur
-
 Annexe 29
 (art. 2 et 4)
 
@@ -427,8 +213,14 @@ par les sanctions financières
 
 9
 
-8
-
 Non publiée au RO (voir RO 2013 255). Le texte de l’annexe peut être commandé au
 SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+
+5
+
+946.231.138.1
+
+6
+
+Commerce extérieur
