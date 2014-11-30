@@ -3,168 +3,136 @@ jurisdiction: "AI"
 number: "831.020"
 title: "Verordnung zum Bundesgesetz über die Invalidenversicherung"
 lang: "de"
-version: "2005-10-31"
-source: "https://www.lexfind.ch/tolv/187813/de"
+version: "2014-12-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/831.020/versions/1347/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1292"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-1
+831.020
 
-930
+Verordnung zum Bundesgesetz über die Invalidenversicherung
 
-Verordnung
-zum Bundesgesetz über die Invalidenversicherung
-vom 25. Oktober 19931
-Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 54 des Bundesgesetzes über die Invalidenversicherung vom 19.
-Juni 1959 (IVG) und auf Art. 24 der Kantonsverfassung vom 24. Wintermonat 1872,2
+vom 25.10.1993 (Stand 01.12.2014)
+
+Der Grosse Rat des Kantons Appenzell I.Rh.,
+
+gestützt auf Art. 54 des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959 (IVG) und auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
-Art. 13
-1
 
-Als Organ der Invalidenversicherung besteht unter dem Namen «IV-Stelle des Kantons Appenzell I. Rh.» (nachfolgend IV-Stelle genannt) eine selbständige Anstalt des
-öffentlichen Rechts.
+###### Art. 1 Invalidenversicherungsstelle (IV-Stelle)
 
-Invalidenversicherungsstelle
-(IV-Stelle)
+<sup>1</sup> Als Organ der Invalidenversicherung besteht unter dem Namen «IV-Stelle des Kantons Appenzell I.Rh.» (nachfolgend IV-Stelle genannt) eine selbständige Anstalt des öffentlichen Rechts. \*
 
-2
+<sup>2</sup> Der Sitz der IV-Stelle befindet sich am Sitz der Ausgleichskasse des Kantons Appenzell I.Rh.
 
-Der Sitz der IV-Stelle befindet sich am Sitz der Ausgleichskasse des Kantons Appenzell I. Rh.
-Art. 24
-1
+###### Art. 2 Aufgaben
 
-Die IV-Stelle übernimmt alle Aufgaben, die ihr das Bundesrecht über die Invalidenversicherung überträgt. Sie kann mit anderen IV-Stellen zusammenarbeiten. Entsprechende Verträge sind von der Standeskommission und vom Bund zu genehmigen.
+<sup>1</sup> Die IV-Stelle übernimmt alle Aufgaben, die ihr das Bundesrecht über die Invalidenversicherung überträgt. Sie kann mit anderen IV-Stellen zusammenarbeiten. Entsprechende Verträge sind von der Standeskommission und vom Bund zu genehmigen. \*
 
-Aufgaben
+<sup>2</sup> Die Standeskommission kann ihr mit Zustimmung des Bundesamtes für Sozialversicherung weitere sachverwandte Aufgaben gegen volle Entschädigung übertragen.
 
-2
+###### Art. 3 Organe
 
-Die Standeskommission kann ihr mit Zustimmung des Bundesamtes für Sozialversicherung weitere sachverwandte Aufgaben gegen volle Entschädigung übertragen.
-Art. 35
-Organe der IV-Stelle sind:
-a) der Leiter;
-b) die Aufsichtskommission.
+<sup>1</sup> Organe der IV-Stelle sind: \*
 
-1 Mit Revisionen vom 28. Oktober 1996 und 31. Oktober 2005.
-2 Ingress abgeändert durch GrRB vom 31. Oktober 2005.
-3 Abgeändert (Abs. 1) durch GrRB vom 31. Oktober 2005.
-4 Abgeändert (Abs. 1) durch GrRB vom 31. Oktober 2005.
-5 Abgeändert (Einleitungssatz) durch GrRB vom 31. Oktober 2005.
+- a) der Leiter[^1];
+- b) die Aufsichtskommission.
 
-Organe
+###### Art. 4 Der Leiter a) Rechtsstellung
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+<sup>1</sup> Der Leiter und seine Mitarbeiter erfüllen ihre Aufgaben unter Aufsicht des Bundesamtes für Sozialversicherung. Vorbehalten bleiben Aufgaben im Sinne von Art. 2 Abs. 2 dieser Verordnung. Vollziehen sie Aufgaben, die ihnen der Kanton nach Art. 2 Abs. 2 dieser Verordnung übertragen hat, unterstehen sie dem Personalrecht des Kantons. \*
 
-930
+###### Art. 5 b) Aufgaben
 
-2
+<sup>1</sup> Der Vorsteher der Ausgleichskasse des Kantons Appenzell I.Rh. ist gleichzeitig Leiter der IV-Stelle. \*
 
-Art. 41
-Der Leiter
-a) Rechtsstellung
+<sup>2</sup> Als geschäftsführendes Organ der IV-Stelle nimmt er alle Aufgaben wahr, die nicht durch Gesetz oder Verordnung einem anderen Organ übertragen sind. Insbesondere vertritt er die IV-Stelle nach aussen und verkehrt mit den Bundes-, Durchführungs- und Spezialstellen sowie mit den Versicherten.
 
-Der Leiter und seine Mitarbeiter erfüllen ihre Aufgaben unter Aufsicht des Bundesamtes für Sozialversicherung. Vorbehalten bleiben Aufgaben im Sinne von Art. 2
-Abs. 2 dieser Verordnung. Vollziehen sie Aufgaben, die ihnen der Kanton nach Art. 2
-Abs. 2 dieser Verordnung übertragen hat, unterstehen sie dem Personalrecht des
-Kantons.
-Art. 52
+<sup>3</sup> Der Leiter sorgt für eine wirkungsvolle Zusammenarbeit mit der Ausgleichkasse des Kantons Appenzell I.Rh. bei der Durchführung der ihr nach Art. 60 IVG zugewiesenen Aufgaben. Beide Anstalten haben auf ihre Bedürfnisse gegenseitig Rücksicht zu nehmen.
 
-b) Aufgaben
+<sup>4</sup> Der Leiter kann Vollzugsaufgaben an seinen Stellvertreter delegieren.
 
-1
+###### Art. 6 \* Aufsichtskommission a) Bezeichnung
 
-Der Vorsteher der Ausgleichskasse des Kantons Appenzell I. Rh. ist gleichzeitig
-Leiter der IV-Stelle.
-2
+<sup>1</sup> Die Aufsicht über die IV-Stelle übt im Rahmen von Art. 64 IVG die Aufsichtskommission für die Ausgleichkasse des Kantons Appenzell I.Rh. aus.
 
-Als geschäftsführendes Organ der IV-Stelle nimmt er alle Aufgaben wahr, die nicht
-durch Gesetz oder Verordnung einem anderen Organ übertragen sind. Insbesondere vertritt er die IV-Stelle nach aussen und verkehrt mit den Bundes-, Durchführungs- und Spezialstellen sowie mit den Versicherten.
-3
+###### Art. 7 b) Aufgaben
 
-Der Leiter sorgt für eine wirkungsvolle Zusammenarbeit mit der Ausgleichkasse des
-Kantons Appenzell I. Rh. bei der Durchführung der ihr nach Art. 60 IVG zugewiesenen Aufgaben. Beide Anstalten haben auf ihre Bedürfnisse gegenseitig Rücksicht zu
-nehmen.
-4
+<sup>1</sup> Die Aufsichtskommission beaufsichtigt die IV-Stelle in personeller, administrativer und organisatorischer Hinsicht, soweit nicht die Aufsichtsinstanzen des Bundes zuständig sind.
 
-Der Leiter kann Vollzugsaufgaben an seinen Stellvertreter delegieren.
-Art. 63
+<sup>2</sup> Insbesondere hat sie:
 
-Aufsichtskommission
-a) Bezeichnung
+- a) \* die Anstellungs- und Arbeitsbedingungen des Personals der IV-Stelle nach dem Personalrecht des Kantons Appenzell I.Rh. zu regeln;
+- b) den jährlichen Geschäftsbericht zur Kenntnis zu nehmen;
+- c) Aufsichtsbeschwerden zu behandeln, soweit sie nicht in die Zuständigkeit der Bundesorgane fallen;
+- d) die erforderlichen Reglemente zu erlassen;
+- e) die Verträge gemäss Art. 2 Abs. 1 dieser Verordnung abzuschliessen und von der Standeskommission sowie vom Bund genehmigen zu lassen.
 
-Die Aufsicht über die IV-Stelle übt im Rahmen von Art. 64 IVG die Aufsichtskommission für die Ausgleichkasse des Kantons Appenzell I. Rh. aus.
-Art. 74
+###### Art. 8 Paritätische Kommission
 
-b) Aufgaben
+<sup>1</sup> Die Standeskommission bezeichnet die Mitglieder des in Art. 26 Abs. 4 IVG vorgesehenen Schiedsgerichtes, das von Fall zu Fall eingesetzt wird.
 
-1
+###### Art. 9 \* …
 
-Die Aufsichtskommission beaufsichtigt die IV-Stelle in personeller, administrativer
-und organisatorischer Hinsicht, soweit nicht die Aufsichtsinstanzen des Bundes zuständig sind.
-2
+###### Art. 10 Haftung
 
-Insbesondere hat sie:
-a) die Anstellungs- und Arbeitsbedingungen des Personals der IV-Stelle nach dem
-Personalrecht des Kantons Appenzell I. Rh. zu regeln;
-b) den jährlichen Geschäftsbericht zur Kenntnis zu nehmen;
-c) Aufsichtsbeschwerden zu behandeln, soweit sie nicht in die Zuständigkeit der
-Bundesorgane fallen;
-d) die erforderlichen Reglemente zu erlassen;
+<sup>1</sup> Soweit die IV-Stelle Aufgaben erfüllt, die ihr der Kanton nach Art. 2 Abs. 2 dieser Verordnung übertragen hat, haften der Leiter und seine Mitarbeiter nach den Bestimmungen des kantonalen Rechts.
 
-1 Abgeändert (letzter Satz) durch GrRB vom 31. Oktober 2005.
-2 Abgeändert (Abs. 1) durch GrRB vom 31. Oktober 2005.
-3 Abgeändert durch GrRB vom 31. Oktober 2005.
-4 Abgeändert (Abs. 2 lit. a) durch GrRB vom 31.Oktober 2005.
+<sup>2</sup> Im übrigen richtet sich die Haftung nach den Bestimmungen des Bundesrechts.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-3
+###### Art. 11 \* Finanzierung
 
-930
+<sup>1</sup> Die Kosten der IV-Stellen gehen nach Art. 67 IVG zulasten der Invalidenversicherung, soweit Bundesaufgaben wahrgenommen werden.
 
-e) die Verträge gemäss Art. 2 Abs. 1 dieser Verordnung abzuschliessen und von
-der Standeskommission sowie vom Bund genehmigen zu lassen.
-Art. 8
-Die Standeskommission bezeichnet die Mitglieder des in Art. 26 Abs. 4 IVG vorgesehenen Schiedsgerichtes, das von Fall zu Fall eingesetzt wird.
+<sup>2</sup> Der Beitrag für die Invalidenversicherung nach Art. 78 IVG geht zulasten des Kantons.
 
-Paritätische
-Kommission
+###### Art. 12 \* …
 
-Art. 91
-Art. 10
-1
+###### Art. 13 \* Genehmigung und Inkrafttreten
 
-Soweit die IV-Stelle Aufgaben erfüllt, die ihr der Kanton nach Art. 2 Abs. 2 dieser
-Verordnung übertragen hat, haften der Leiter und seine Mitarbeiter nach den Bestimmungen des kantonalen Rechts.
+<sup>1</sup> Die Standeskommission bestimmt, unter Vorbehalt der Genehmigung durch den Bund, das Inkrafttreten dieser Verordnung.[^2]
 
-Haftung
+cGS -
 
-2
+# Änderungstabelle – Nach Beschluss
 
-Im übrigen richtet sich die Haftung nach den Bestimmungen des Bundesrechts.
-Art. 112
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 25.10.1993 | 01.01.1994 | Erlass | Erstfassung | - |
+| 28.10.1996 | 01.01.1997 | Art. 11 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Ingress | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 1 Abs. 1 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 2 Abs. 1 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 3 Abs. 1 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 4 Abs. 1 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 5 Abs. 1 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 6 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 7 Abs. 2, a) | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 9 | aufgehoben | - |
+| 31.10.2005 | 31.10.2005 | Art. 12 | aufgehoben | - |
+| 31.10.2005 | 31.10.2005 | Art. 13 | geändert | - |
+| 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
 
-1
+# Änderungstabelle – Nach Artikel
 
-Die Kosten der IV-Stellen gehen nach Art. 67 IVG zulasten der Invalidenversicherung, soweit Bundesaufgaben wahrgenommen werden.
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 25.10.1993 | 01.01.1994 | Erstfassung | - |
+| Ingress | 31.10.2005 | 31.10.2005 | geändert | - |
+| Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 1 Abs. 1 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 2 Abs. 1 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 3 Abs. 1 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 4 Abs. 1 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 5 Abs. 1 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 6 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 7 Abs. 2, a) | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 9 | 31.10.2005 | 31.10.2005 | aufgehoben | - |
+| Art. 11 | 28.10.1996 | 01.01.1997 | geändert | - |
+| Art. 12 | 31.10.2005 | 31.10.2005 | aufgehoben | - |
+| Art. 13 | 31.10.2005 | 31.10.2005 | geändert | - |
 
-Finanzierung
-
-2
-
-Der Beitrag für die Invalidenversicherung nach Art. 78 IVG geht zulasten des Kantons.
-Art. 123
-Art. 134
-Die Standeskommission bestimmt das Inkrafttreten dieser Verordnung, unter Vorbehalt der Genehmigung durch den Bund.
-Vom Eidg. Departement des Innern genehmigt am: 7. Dezember 1993.
-Inkrafttreten: 1. Januar 1994.
-
-1 Aufgehoben durch GrRB vom 31. Oktober 2005.
-2 Neue Fassung durch GrRB vom 28. Oktober 1996 (Inkrafttreten: 1. Januar 1997).
-3 Aufgehoben durch GrRB vom 31. Oktober 2005.
-4 Abgeändert durch GrRB vom 31. Oktober 2005.
-
-Genehmigung
-und Inkrafttreten
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+[^2]: Vom Eidg. Departement des Innern genehmigt am 7. Dezember 1993. Inkrafttreten: 1. Januar 1994.
