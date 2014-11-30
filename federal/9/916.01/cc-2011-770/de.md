@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2014-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20141101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20141101-de-pdf-a.pdf"
+version: "2014-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20141201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20141201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. November 2014)
+vom 26. Oktober 2011 (Stand am 1. Dezember 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -8059,15 +8059,15 @@ brutto
 
 4.70
 3.70
-8.00
-0.80
-7.00
-7.00
-0.70
-7.00
-7.00
-0.70
-8.00
+5.00 *
+0.50 *
+4.00 *
+4.00 *
+0.40 *
+4.00 *
+4.00 *
+0.40 *
+5.00 *
 0.00
 0.00
 0.70
@@ -8076,8 +8076,8 @@ brutto
 0.00
 1.70
 1.70
-1.30 *
-3.20 *
+1.30
+3.20
 42.00
 0.00
 17.00
@@ -8090,25 +8090,25 @@ brutto
 57.00
 17.00
 19.00
-18.00 *
+18.00
 22.00
-19.00 *
+19.00
 24.00
 14.70
-24.55 *
+24.55
 5.00
 
 4.70
-7.00
-0.80
-8.00
-7.00
-0.70
-7.00
-7.00
-0.70
-7.00
-8.00
+4.00 *
+0.50 *
+5.00 *
+4.00 *
+0.40 *
+4.00 *
+4.00 *
+0.40 *
+4.00 *
+5.00 *
 0.00
 0.00
 0.00
@@ -8131,7 +8131,7 @@ brutto
 17.00
 17.00
 26.05
-16.00 *
+16.00
 22.00
 11.70
 22.00
@@ -8141,15 +8141,15 @@ brutto
 
 0.00
 17.00
-8.00
-7.00
-0.70
-7.00
-7.00
-0.70
-7.00
-8.00
-0.80
+5.00 *
+4.00 *
+0.40 *
+4.00 *
+4.00 *
+0.40 *
+4.00 *
+5.00 *
+0.50 *
 0.00
 0.00
 0.00
@@ -8158,8 +8158,8 @@ brutto
 17.00
 17.00
 17.00
-7.00 *
-14.00 *
+7.00
+14.00
 17.00
 4.25
 17.00
@@ -8169,28 +8169,28 @@ brutto
 0.00
 17.00
 17.00
-16.00 *
+16.00
 0.50
 19.00
 1.70
 22.00
 20.00
-19.00 *
+19.00
 22.00
 20.00
 21.00
 
 3.70
 17.00
-8.00
-0.70
-7.00
-7.00
-0.70
-7.00
-7.00
-0.80
-8.00
+5.00 *
+0.40 *
+4.00 *
+4.00 *
+0.40 *
+4.00 *
+4.00 *
+0.50 *
+5.00 *
 0.00
 0.00
 0.00
@@ -8198,9 +8198,9 @@ brutto
 3.70
 17.00
 17.00
-13.00 *
-0.40 *
-2.10 *
+13.00
+0.40
+2.10
 0.00
 17.00
 0.00
@@ -8210,19 +8210,19 @@ brutto
 17.00
 17.00
 0.50
-1.60 *
+1.60
 22.00
-19.00 *
+19.00
 22.00
 28.50
 0.00
 24.00
-22.00 *
+22.00
 14.70
 0.70
 
-Fassung gemäss Ziff. I der V des BLW vom 21. Okt. 2014, in Kraft seit 1. Nov. 2014
-(AS 2014 3351).
+Fassung gemäss Ziff. I der V des BLW vom 18. Nov. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 4005).
 
 57
 
@@ -8476,9 +8476,9 @@ brutto
 
 58
 
-24.55 *
+24.55
 2.70
-10.70
+7.70 *
 2.70
 0.00
 3.70
@@ -8531,7 +8531,7 @@ brutto
 0.00
 0.00
 
-22.00 *
+22.00
 0.00
 0.00
 3.70
@@ -8809,7 +8809,7 @@ brutto
 0.00
 0.00
 0.00
-0.00 *
+0.00
 0.00
 0.00
 0.00
@@ -8846,14 +8846,14 @@ brutto
 0.00
 0.00
 0.00
-0.00 *
+0.00
 0.00
 0.00
 0.00
 0.00
 2.70
-3.00 *
-10.30 *
+3.00
+10.25 *
 17.70
 
 0.00
@@ -8864,14 +8864,14 @@ brutto
 1.70
 0.00
 0.00
-4.00 *
+4.00
 10.00
 0.00
 0.00
-5.00 *
+5.00
 0.00
-10.30 *
-10.30 *
+10.25 *
+10.25 *
 0.00
 
 Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
