@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "411.510"
 title: "Verordnung über die gesundheitlichen Dienste in den Schulen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/5948/de"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/5950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1562"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 1
 
 411.510
@@ -21,7 +21,7 @@ vom 27. März 20001
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872 und
-Art. 16 des Schulgesetzes vom 25. April 2004 sowie Art. 21 des Gesundheitsgesetzes vom 26. April 1998,2
+Art. 73 des Schulgesetzes vom 25. April 2004 sowie Art. 43 des Gesundheitsgesetzes vom 26. April 1998,2
 beschliesst:
 
 I. Schulärztlicher Dienst
@@ -40,7 +40,8 @@ Art. 2
 1
 
 Die Wahl der Schulärzte obliegt nach Rücksprache mit den Schulräten dem Gesundheits- und Sozialdepartement (nachfolgend Departement genannt). Wahlfähig
-sind Ärzte, die über eine Praxisbewilligung im Kanton Appenzell I.Rh. verfügen. Über Ausnahmen entscheidet das Departement.
+sind Ärzte, die über eine Praxisbewilligung im Kanton Appenzell I.Rh. verfügen.
+Über Ausnahmen entscheidet das Departement.
 
 Wahl der Schulärzte und Aufsicht
 
@@ -53,14 +54,14 @@ Art. 33
 Der Schularzt ist der Berater von Schulrat, Lehrerschaft, Eltern bzw. Inhaber der
 elterlichen Sorge und Schülern in schulärztlichen Fragen.
 
-1 Mit Revisionen vom 25. Oktober 2004 und 20. November 2006.
-2 Ingress abgeändert durch GrRB vom 25. Oktober 2004.
+1 Mit Revisionen vom 25. Oktober 2004, 20. November 2006 und 1. Dezember 2014.
+2 Ingress abgeändert durch GrRB vom 25. Oktober 2004 und 1. Dezember 2014.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 3 Abgeändert durch GrRB vom 25. Oktober 2004.
 
 Beratung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 411.510
 
@@ -116,13 +117,14 @@ Ergebnisse
 1
 
 Der Schularzt meldet festgestellte Krankheiten den Eltern bzw. dem Inhaber der
-elterlichen Sorge oder in besonderen Fällen der zuständigen Vormundschaftsbehörde. Er kann den Eltern bzw. dem Inhaber der elterlichen Sorge die Überweisung
-an den schulpsychologischen Dienst beantragen. Ebenso ist er befugt, kranke Kinder vom Schulbesuch oder von einzelnen Fächern zu dispensieren.
+elterlichen Sorge oder in besonderen Fällen der Kindes- und Erwachsenenschutzbehörde. Er kann den Eltern bzw. dem Inhaber der elterlichen Sorge die Überweisung an den Schulpsychologischen Dienst beantragen. Ebenso ist er befugt, kranke
+Kinder vom Schulbesuch oder von einzelnen Fächern zu dispensieren.
 
 1 Abgeändert (Abs. 4) durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
 2 Abgeändert (Abs. 1 und 3) durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
+Abgeändert (Abs. 1) durch GrRB vom 1. Dezember 2014.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 3
 
 411.510
@@ -171,8 +173,7 @@ Aufsicht
 Art. 12
 1
 
-Der Klassenlehrer hat die Schüler nach Weisungen des Departementes über richtige Gebisshygiene aufzuklären sowie zur zweckmässigen und intensiven Zahnpflege
-anzuhalten und anzulernen.
+Der Klassenlehrer hat die Schüler nach Weisungen des Departementes über richtige Gebisshygiene aufzuklären sowie zur zweckmässigen und intensiven Zahnpflege anzuhalten und anzulernen.
 
 Schulzahnpflege
 
@@ -182,18 +183,16 @@ Das Departement kann zum Zweck der prophylaktischen Schulzahnpflege nach
 Rücksprache mit den Schulräten einen Dentalhygieniker oder einen anderen hierfür
 fachlich geeigneten Prophylaxeassistenten anstellen.
 Art. 13
-Beim Schuleintritt wird jedem Schüler durch die Schulgemeinde gratis ein
-Schulzahnpflegeheft abgegeben, in welches Untersuchungsergebnisse sowie Bemerkungen bezüglich der Mund- und Zahnpflege eingetragen werden. Das
+Beim Schuleintritt wird jedem Schüler durch die Schulgemeinde gratis ein Schulzahnpflegeheft abgegeben, in welches Untersuchungsergebnisse sowie Bemerkungen bezüglich der Mund- und Zahnpflege eingetragen werden. Das Schulzahnpflegeheft wird durch den Klassenlehrer bis zur Schulentlassung aufbewahrt.
 
 Schulzahnpflegeheft
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 411.510
 
 4
 
-Schulzahnpflegeheft wird durch den Klassenlehrer bis zur Schulentlassung aufbewahrt.
 Art. 141
 Untersuchungen
 und Behandlungen
@@ -220,7 +219,8 @@ Kosten und Entschädigung
 
 1
 
-Der Schulzahnarzt wird nach dem Schulzahnpflegetarif der Schweizerischen Zahnärztegesellschaft (SSO) bzw. dem UVG-Tarif für seine Leistungen honoriert.
+Der Schulzahnarzt wird nach dem Schulzahnpflegetarif der Schweizerischen
+Zahnärztegesellschaft (SSO) bzw. dem UVG-Tarif für seine Leistungen honoriert.
 2
 
 Die Kosten des schulzahnärztlichen Dienstes übernehmen die Schulgemeinden.
