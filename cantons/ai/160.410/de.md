@@ -3,137 +3,261 @@ jurisdiction: "AI"
 number: "160.410"
 title: "Verordnung über die Landsgemeinde und die Gemeindeversammlungen"
 lang: "de"
-version: "2003-06-23"
-source: "https://www.lexfind.ch/tolv/187434/de"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/4885/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1337"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 1
 
-131
+160.410
 
 Verordnung
 über die Landsgemeinde
 und die Gemeindeversammlungen
-vom 21. November 19241
+vom 1. Dezember 2014
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 16 - 21, 33 - 35 und 46 der Kantonsverfassung vom
-24. Wintermonat 1872,2
+gestützt auf Art. 1 Abs. 3 der Kantonsverfassung vom 24. Wintermonat 1872,
 beschliesst:
-A. Allgemeine Bestimmungen
-Art. 13
-Die Stimmfähigkeit für Wahlen und Abstimmungen besitzen die im Kanton bzw. einer
-Gemeinde desselben wohnhaften Schweizerbürgerinnen und Schweizerbürger mit
-dem vollendeten 18. Altersjahr, sofern keine Ausschliessungsgründe vorliegen.
-Art. 24
-Die Stimmberechtigung beginnt nach Ablauf von fünf Tagen seit der Begründung des
-politischen Wohnsitzes im Kanton bzw. in einem Bezirk.
-Art. 35
-Vom Stimmrecht ausgeschlossen sind diejenigen, welche infolge Geisteskrankheit
-oder Geistesschwäche unter Vormundschaft oder Beistandschaft stehen.
-Art. 4
-Die Stimmberechtigten sind zur Teilnahme an der Landsgemeinde und an den Gemeindeversammlungen verpflichtet, sofern sie nicht durch erhebliche Gründe (z.B.
-Krankheit, Altersschwäche, aus dringenden Gründen nötig gewordene Abwesenheit)
-verhindert sind.
-1 Mit Revisionen vom 30. November 1925, 27. März 1933, 24. November 1941, 11. Juni 1979, 22.
-November 1982, 11. März 1991, 26. April 1992, 21. Juni 1993, 21. November 1994, 18. November
-2002 und 23. Juni 2003.
-2 Titel und Ingress abgeändert durch GrRB vom 23. Juni 2003.
-3 Abgeändert durch GrRB vom 11. März 1991 und LdsgB vom 26. April 1992.
-4 Abgeändert durch GrRB vom 30. November 1925 und Verordnung betreffend die politischen Rechte vom 11. Juni 1979.
-5 Abgeändert durch GrRB vom 23. Juni 2003.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+I. Allgemeines
 
-131
+Art. 1
+Die Verordnung gilt für die Landsgemeinde sowie für Bezirksgemeinden, Kirchgemeinden, Schulgemeinden und die Dunke der Feuerschaugemeinde Appenzell.
+
+Geltungsbereich
+
+Art. 2
+Der Vorsteher* der Exekutive der Körperschaft leitet die Versammlung, bei dessen
+Verhinderung der Stellvertreter und nachfolgend ein anderes Behördenmitglied
+gemäss Rangfolge, bei Fehlen einer solchen nach dem Amtsalter. Erforderlichenfalls wird ein ausserordentlicher Gemeindeführer gewählt.
+
+Versammlungsleitung
+
+Art. 3
+1
+
+Die Grundsätze der Stimmberechtigung richten sich nach der Kantonsverfassung.
+
+Stimmrecht
 
 2
 
-Art. 51
-B. Besondere Bestimmungen
-I. Landsgemeinde
-Art. 62
-Die Geschäftsordnung wird durch den Grossen Rat aufgestellt. Sie ist in der Regel
-spätestens vier Wochen vor der Landsgemeinde öffentlich bekannt zu geben und
-hat neben der Aufzählung der Verhandlungsgegenstände die Einladung an die
-Stimmberechtigten zu enthalten, der Landsgemeinde beizuwohnen.
-Art. 73
-Art. 84
-Als Stimmrechtsausweis gilt die Stimmkarte, für Männer auch das Seitengewehr.
+Die Stimmberechtigung beginnt nach erfolgter Eintragung in das örtliche Stimmregister.
+Art. 4
+1
+
+Über Geschäfte, die nicht in der Geschäftsordnung enthalten sind, kann an der
+Landsgemeinde oder an Gemeindeversammlungen kein Beschluss gefasst werden.
+2
+
+An ausserordentlichen Versammlungen darf nur über Gegenstände abgestimmt
+werden, derentwillen die Versammlung einberufen wurde.
+
+*Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Beschlüsse
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+
+160.410
+
+2
+
+Art. 5
+Wahlen und Abstimmungen
+
+1
+
+Wahlen und Abstimmungen erfolgen mit offenem Handmehr.
+
+2
+
+Die Erwahrung des Mehrs erfolgt durch Abschätzen seitens des Gemeindeführers.
+Im Zweifel werden die weiteren Mitglieder der Exekutivbehörde zugezogen.
+3
+
+Kann die Mehrheit nicht durch Abschätzen festgestellt werden, ordnet der Gemeindeführer die Auszählung der Stimmen an.
+4
+
+Ergibt die Auszählung einen Gleichstand der Stimmen, entscheidet im Falle einer
+Wahl das vom Gemeindeführer zu ziehende Los; im Falle einer Sachabstimmung
+gilt die Vorlage als abgelehnt.
+Art. 6
+Entlassung aus
+dem Amt und
+Rücktritt
+
+1
+
+Möchte eine dem Amtszwang unterstehende Person von ihrem Amt zurücktreten,
+hat sie spätestens 60 Tage vor der Versammlung ein schriftliches Gesuch um Entlassung einzureichen. An der Versammlung wird ohne Diskussion über das Gesuch
+abgestimmt.
+2
+
+Eine dem Amtszwang nicht unterstehende Person kann bis spätestens 60 Tage
+vor der Versammlung schriftlich ihren Rücktritt erklären. Macht sie dies nicht, kann
+sie eine allfällige Wiederwahl nicht ablehnen.
+3
+
+Gesuche um Entlassung und Rücktrittserklärungen sind spätestens 50 Tage vor
+der Versammlung im amtlichen Publikationsorgan zu veröffentlichen.
+4
+
+Wird der Termin für die Versammlung mit weniger als 70 Tagen Vorlauf bekanntgegeben, sind Gesuche um Entlassung und Rücktritte innert 10 Tagen nach der
+Bekanntgabe einzureichen und die Publikation innert weiterer 10 Tage vorzunehmen.
+Art. 7
+Vorgeschlagene
+Kandidaten
+
+1
+
+Steht ein bisheriger Amtsinhaber für sein Amt weiterhin zur Verfügung, gilt er für
+dieses als vorgeschlagen.
+2
+
+Der Gemeindeführer gibt bei jeder Wahl bekannt, ob ein Bisheriger als vorgeschlagen gilt, und gibt der Gemeinde Gelegenheit, weitere Kandidaten zu rufen.
+3
+
+Gilt ein Bisheriger als vorgeschlagen und gibt es keine weiteren Vorschläge, ist er
+gewählt.
+4
+
+Werden aus der Gemeinde Wahlvorschläge gemacht, wird immer ausgemehrt.
+Art. 8
+
+Aussprache über
+Wahlfragen
+
+Abgesehen von allfälligen Erklärungen der Vorgeschlagenen findet an der Versammlung keine Aussprache über Wahlfragen statt.
+
 Art. 9
-Die Landsgemeinde wird durch den regierenden Landammann bzw. durch dessen
-Stellvertreter eröffnet und geleitet.
+Wahlverfahren
+
+1
+
+Gewählt ist, wer die Mehrheit der Stimmen auf sich vereinigt.
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+3
+
+160.410
+
+2
+
+Erreicht kein Kandidat die Mehrheit, wird ausgemehrt. Bei eindeutigen Verhältnissen können pro Wahlgang mehrere Kandidaten aus dem Wahlverfahren entlassen
+werden.
+3
+
+Erreicht einer der Kandidaten mehr Stimmen als die anderen Kandidaten zusammen, kann er als gewählt erklärt werden.
 Art. 10
 1
 
-Die Verhandlungen werden auf Grundlage der vom Grossen Rat aufgestellten Geschäftsordnung, welche alle Verhandlungsgegenstände enthalten soll, geführt.
+Will jemand, der dem Amtszwang nicht untersteht, die Wahl nicht annehmen, muss
+er dies, soweit dieses Recht nicht wegen verspäteten Rücktritts verwirkt ist, unmittelbar nach der getroffenen Wahl mitteilen, ansonsten er als gewählt gilt.
+
+Nichtannahme
+einer Wahl
+
 2
 
-Ueber andere, als in der Geschäftsordnung enthaltenen Gegenstände kann an der
-Landsgemeinde nicht verhandelt werden.
-Art. 10a5
+Ist die gewählte Person, die dem Amtszwang nicht untersteht, an der Versammlung nicht anwesend, hat sie eine allfällige Nichtannahme innert einer Frist von drei
+Tagen zu erklären.
+Art. 11
 1
 
-Nach der Eröffnungsrede hat der Gemeindeführer an der ordentlichen Landsgemeinde einen gedrängten Bericht über die kantonalen Amtsverwaltungen zu erstatten und hierüber das Wort zur Aussprache freizugeben.
+Bei Sachfragen gibt der Gemeindeführer nach erfolgter Einführung das Wort frei
+zur Aussprache.
+
+Sachabstimmungen
+
 2
 
-Wenn das Wort nicht verlangt wird oder wenn keine Anträge gestellt werden,
-schreitet der Gemeindeführer zur Abwicklung des folgenden Geschäftes.
-1 Aufgehoben durch Art. 60 der Verordnung über das kantonale Übertretungsstrafrecht vom 24. November 1941.
-2 Abgeändert durch GrRB vom 11. März 1991.
-3 Aufgehoben durch GrRB vom 11. März 1991.
-4 Abgeändert durch GrRB vom 11. März 1991.
-5 Eingefügt durch GrRB vom 23. Juni 2003.
-
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Änderungsanträge sind nicht möglich. Rückweisungsanträge sind mit einem Auftrag zu verbinden.
 3
 
-131
+Nach Schluss der Aussprache oder bei deren Nichtbenützung wird über das Geschäft abgestimmt. Über Rückweisungsanträge kann auch schon vorher abgestimmt werden.
+II. Landsgemeinde
 
-3
-
-Wenn Anträge gestellt werden, welche nicht auf der Geschäftsliste stehen, lässt der
-Gemeindeführer nach geschlossener Aussprache darüber abstimmen, ob der Antrag dem Grossen Rat zur Prüfung und Berichterstattung zu überweisen oder ob er
-abzulehnen sei.
-Art. 111
+Art. 12
 1
 
-Die Wahl der Mitglieder der Standeskommission und der Mitglieder des Kantonsgerichtes leitet der Gemeindeführer mit den Worten ein: «Bisheriger Inhaber des Amtes
-war N.N. Wollen weitere Vorschläge gemacht werden?» – Werden keine Vorschläge
-gemacht, so erklärt der Gemeindeführer den bisherigen Amtsinhaber für bestätigt.
-Andernfalls wird über den bisherigen Amtsinhaber sowie über die weiterhin Vorgeschlagenen abgestimmt. Erreicht einer der Kandidaten mehr Stimmen, als seine Mitvorgeschlagenen zusammen, so kann ihn der Gemeindeführer als mit dem absoluten Mehr gewählt erklären.
+Die Geschäftsordnung wird durch den Grossen Rat festgelegt und ist in der Regel
+spätestens vier Wochen vor der Landsgemeinde öffentlich bekannt zu geben.
 2
 
-Ist spätestens 40 Tage schriftlich vor Abhaltung der Landsgemeinde bei der Standeskommission von Seite eines bisherigen, dem Amtszwange unterstehenden
-Amtsinhabers das Gesuch an die Landsgemeinde um Entlassung eingereicht worden, so gibt der Gemeindeführer der Landsgemeinde hiervon Kenntnis und fragt dieselbe an, ob sie dem Gesuche entsprechen wolle oder nicht. Im Falle des Nichtentsprechens wird der bisherige Amtsinhaber als wiedergewählt erklärt; im Falle des
-Entsprechens werden die Vorschläge für die Besetzung der betreffenden Stelle entgegengenommen.
+Die Bekanntgabe ist zu verbinden mit der Einladung an die Stimmberechtigten, der
+Landsgemeinde beizuwohnen.
+
+Geschäftsordnung und Einladung
+
 3
 
-Eine Rücktrittserklärung oder ein Rücktrittsgesuch seitens eines bisherigen, dem
-Amtszwange nicht unterstehenden Amtsinhabers wird – sofern hiervon spätestens
-40 Tage schriftlich vor Abhaltung der Landsgemeinde bei der Standeskommission
-zu Handen der Landsgemeinde Mitteilung gemacht wurde – vom Gemeindeführer
-der Landsgemeinde mit der Erklärung eröffnet, dass der bisherige Inhaber das Amt
-gestützt auf sein Alter nicht mehr annehme und infolgedessen nicht mehr zur Abmehrung komme. – Wer gestützt auf sein zurückgelegtes 65. Altersjahr ein Amt
-nicht annehmen will, hat dies dem Gemeindeführer spätestens bis unmittelbar nach
-der getroffenen Wahl mitzuteilen, damit der Landsgemeinde die betreffende Eröffnung gemacht werden kann; andernfalls hat der Gewählte für das folgende Jahr seines Amtes zu walten.
+Das Mandat mit einer Zusammenfassung der Jahresrechnung und Erläuterungen
+zu den Geschäften ist den Stimmberechtigten zusammen mit dem Stimmrechtsausweis spätestens drei Wochen vor der Landsgemeinde zuzustellen.
 4
 
-Rücktrittserklärungen oder Rücktrittsgesuche müssen spätestens 30 Tage vor der
-Landsgemeinde im amtlichen Publikationsorgan veröffentlicht werden.
+In dringlichen Fällen kann die Geschäftsordnung unter sofortiger öffentlicher Bekanntgabe auch später noch angepasst werden, und es können Unterlagen nachgesandt werden.
+Art. 13
+Als Ausweis für die Stimmberechtigung gilt der Stimmrechtsausweis, für Männer
+auch das Seitengewehr.
 
-1 Abgeändert (Abs. 2 und 3) und ergänzt (Abs. 4) durch GrRB vom 22. November 1982; abgeändert
-(Abs. 1) durch GrRB vom 11. März 1991.
+Ausweis für
+Stimmberechtigung
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
-131
+160.410
 
 4
 
-Art. 121
+Art. 14
+Bericht über die
+Amtsverwaltungen
+
+1
+
+An der ordentlichen Landsgemeinde erstattet der Landsgemeindeführer einen gedrängten Bericht über die kantonalen Amtsverwaltungen.
+2
+
+Nach der Berichterstattung wird das Wort zur Aussprache freigegeben.
+
+3
+
+Werden im Rahmen der Aussprache Anträge zu Geschäften gestellt, die nicht in
+der Geschäftsordnung enthalten sind, ist nach geschlossener Aussprache darüber
+abzustimmen, ob der Antrag dem Grossen Rat zur Prüfung und Berichterstattung
+überwiesen oder direkt abgelehnt wird.
+Art. 15
+Wahl
+mann
+
+Landam-
+
+1
+
+Der regierende Landammann gilt nach zwei Jahren in diesem Amt als stillstehender Landammann vorgeschlagen. Gleichzeitig gilt der stillstehende Landammann
+als regierender Landammann vorgeschlagen.
+2
+
+Tritt der regierende Landammann zurück, gilt der stillstehende Landammann für
+das Amt des regierenden Landammanns als vorgeschlagen.
+3
+
+Bei der Wahl des regierenden Landammanns wird immer ausgemehrt.
+Art. 16
+
+Zuzug Kantonsgericht
+
+Zur Erwahrung des Mehrs durch Abschätzen kann der Landsgemeindeführer zusätzlich zur Standeskommission das Kantonsgericht zuziehen. Für eine Auszählung
+wird das Kantonsgericht beigezogen.
+Art. 17
+
+Vereidigung
+
 1
 
 Die Vereidigung von Landammann und Landvolk erfolgt an der Landsgemeinde im
@@ -141,19 +265,156 @@ Anschluss an die Wahl des regierenden und des stillstehenden Landammanns.
 2
 
 Der stillstehende Landammann nimmt dem regierenden und dieser dem Landvolk
-den Eid ab.
-Art. 12a
+den Eid gemäss Anhang ab.
+3
+
+Die Schwurformeln sind von den Vereidigten mit erhobenen Schwurfingern nachzusprechen.
+Art. 18
+Protokoll
+
+Das Protokoll der Landsgemeinde untersteht der Genehmigung des Grossen Rates.
+Art. 19
+
+Weitere Bestimmungen
+
+Die Standeskommission kann nähere Bestimmungen über die Landsgemeinde erlassen.
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+5
+
+160.410
+
+III. Gemeindeversammlungen
+
+Art. 20
+Gemeindeversammlungen finden ordentlicherweise einmal im Jahr statt. Auf Beschluss der Gemeindebehörde können ausserordentliche Versammlungen durchgeführt werden.
+
+Versammlungen
+
+Art. 21
 1
+
+Die Geschäftsordnung der Gemeindeversammlung wird durch die betreffende
+Gemeindebehörde aufgestellt.
+2
+
+Die Geschäftsordnung ist in der Regel spätestens eine Woche vor der Gemeindeversammlung öffentlich bekannt zu geben, mit der Einladung an die Stimmberechtigten, der Gemeinde beizuwohnen.
+
+Geschäftsordnung, Einladung
+und Stimmrechtsausweis
+
+3
+
+In dringlichen Fällen kann die Geschäftsordnung unter sofortiger öffentlicher Bekanntgabe auch später noch angepasst werden, und es können Unterlagen nachgesandt werden.
+4
+
+Der Gemeinde steht es frei, einen Stimmrechtsausweis vorzusehen.
+Art. 22
+
+1
+
+Für Mitglieder der Exekutivbehörde einer Gemeinde gilt die Unvereinbarkeitsregel
+nach Art. 30 Abs. 10 der Kantonsverfassung sinngemäss.
+
+Wahlen
+
+2
+
+Die Gemeinde kann die ordentliche Amtsdauer von Behörden, Kommissionen und
+Abordnungen in einem Reglement auf höchstens vier Jahre festsetzen. Macht eine
+Gemeinde davon Gebrauch, werden im Zwischenjahr nur allfällige Ersatzwahlen
+vorgenommen.
+Art. 23
+Das Protokoll der Gemeindeversammlung untersteht der Genehmigung der Gemeindebehörde.
+
+Protokoll
+
+Art. 24
+1
+
+Von Gemeinden erlassene Reglemente unterliegen der Genehmigung der Standeskommission.
+2
+
+Sie sind der Standeskommission vorgängig zur Vorprüfung vorzulegen.
+
+Reglemente
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+
+160.410
+
+6
+
+IV. Schlussbestimmung
+
+Art. 25
+Änderung bestehenden Rechts
+
+Die Verordnung über die politischen Rechte vom 11. Juni 1979 wird geändert:
+1. Art. 1 Abs. 2 lautet neu:
+2
+
+Für die Teilnahme an der Landsgemeinde und den Gemeindeversammlungen sowie für die Wahl des Vertreters des Kantons im
+Schweizerischen Ständerat gelten die Bestimmungen der Verordnung
+betreffend die Landsgemeinde und die Gemeindeversammlungen
+vom 1. Dezember 2014.
+2. Art. 29 Abs. 2 lautet neu, Abs. 3 wird eingefügt
+2
+
+Eine gewählte, dem Amtszwang nicht mehr unterstehende Person
+kann innert gleicher Frist die Nichtannahme der Wahl erklären. Im
+Falle einer Wiederwahl kann diese nicht abgelehnt werden, wenn
+nicht spätestens 60 Tage vor der Wahl der Rücktritt schriftlich erklärt
+worden ist.
+3
+
+Bleibt eine Beamtung wegen Nichtannahme einer Wahl oder aus anderen Gründen unbesetzt, hat eine Nachwahl stattzufinden. Dabei gilt
+im ersten Wahlgang das einfache, im zweiten das relative Mehr.
+3. Art. 30 erster Satz lautet neu:
+Im Falle einer Wahl entscheidet bei Stimmengleichheit das Los.
+4. Art. 32 lautet neu:
+Reglemente
+1
+
+An der Urne genehmigte Reglemente unterliegen der Genehmigung
+der Standeskommission.
+2
+
+Sie sind der Standeskommission vorgängig zur Vorprüfung vorzulegen.
+Art. 26
+Übergangsregelung
+
+1
+
+Im Falle von Versammlungen, die bis zum 31. März 2015 stattfinden, gelten für
+Gesuche um Entlassung aus dem Amt und für Rücktrittserklärungen eine Frist von
+40 Tagen sowie eine Publikationsfrist von 30 Tagen.
+2
+Art. 26 gilt per 1. April 2015 als aufgehoben.
+Art. 27
+
+Inkrafttreten
+
+Diese Verordnung tritt mit Annahme durch den Grossen Rat in Kraft.
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+7
+
+160.410
+
+Anhang
+1.
+
+Vereidigung des regierenden Landammanns
 
 Der stillstehende Landammann verliest folgende Eidesbelehrung:
 Im Namen der Dreifaltigkeit. Amen.
-Ein jeder, der einen Eid zu schwören hat, soll wohl bedenken, welch ernste und verantwortungsvolle Sache dies ist. Er hat die drei Schwurfinger emporzuhalten, die ihn
-an die drei göttlichen Personen, zu denen er schwört, erinnern. Wenn nun jemand so
-gewissenlos wäre, einen falschen Eid, einen Meineid zu schwören oder etwas, das
-er eidlich versprochen und beschworen hat, nachher nicht zu halten, so solle er wissen, dass er eines der schwersten Verbrechen beginge.
-Wer wissentlich falsch schwört, der ruft Gott zum Zeugen der Lüge an, der verachtet
-die Gerechtigkeit Gottes und macht sich schrecklicher Strafen schuldig, in diesem
-und im jenseitigen Leben.
+Ein jeder, der einen Eid zu schwören hat, soll wohl bedenken, welch ernste und
+verantwortungsvolle Sache dies ist. Er hat die drei Schwurfinger emporzuhalten, die
+ihn an die drei göttlichen Personen, zu denen er schwört, erinnern. Wenn nun jemand so gewissenlos wäre, einen falschen Eid, einen Meineid zu schwören oder
+etwas, das er eidlich versprochen und beschworen hat, nachher nicht zu halten, so
+solle er wissen, dass er eines der schwersten Verbrechen beginge.
+Wer wissentlich falsch schwört, der ruft Gott zum Zeugen der Lüge an, der verachtet die Gerechtigkeit Gottes und macht sich schrecklicher Strafen schuldig, in diesem und im jenseitigen Leben.
 Erstlich soll der Landammann schwören, die Ehre Gottes, sowie des Landes Nutz
 und Ehre zu fördern und den Schaden zu wenden, Witwen und Waisen und sonst
 männiglich zu schirmen und zum Rechten verhelfen zu wollen, so gut er könne und
@@ -161,128 +422,32 @@ es ungefähr vermöge, jedermann zu richten, wie es ihm befohlen wird, nach den
 Rechten, wie sie ihm sein Gewissen weist, weder durch Wertgaben, Freundschaften, Feindschaften noch anderer Sachen willen, nur nach den Rechten und um den
 Lohn, der darauf gesetzt ist. Desgleichen soll er von keinem Fürsten noch Herrn
 keinerlei besondere Pension, Schenkung oder Gaben nehmen, denn in den Landsäckel.
-2
 
 Der regierende Landammann spricht mit erhobenen Schwurfingern dem stillstehenden Landammann die folgende Schwurformel nach:
-Das hab ich wohlverstanden, wie es mir vorgelesen und eröffnet worden ist. Das will
-ich wahr und stets halten, treulich und ungefährlich. Also bitte ich, dass mir Gott und
-die Heiligen helfen. Amen.
-Art. 12b
-1
+Das hab ich wohlverstanden, wie es mir vorgelesen und eröffnet worden ist. Das
+will ich wahr und stets halten, treulich und ungefährlich. Also bitte ich, dass mir Gott
+und die Heiligen helfen. Amen.
+
+2.
+
+Vereidigung der Landleute
 
 Der regierende Landammann verliest folgende Eidesbelehrung:
 Ebenso sollen die Landleute hinwiederum schwören, die Ehre Gottes, die Ehre des
 Landammanns und des Landes Nutz und Ehre zu fördern und den Schaden zu
 wenden und ein Ammann und dessen Gericht und Rat zu schirmen, dem Ammann
 und seinen Boten gehorsam zu sein, wozu jedermann aufgefordert wird, dass er es
-1 Eingefügt (Art. 12 - Art. 12b) durch GrRB vom 23. Juni 2003.
+halte und ein Genüge leiste nach besten Kräften. Es sollen die Landleute auch in
+den Eid nehmen und schwören, dass sie von keinem Fürsten noch Herrn keine besondere Pension, Schenkungen, Miet oder Gaben nehmen wollen, es sei denn in
+den Landsäckel.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-5
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
-131
+160.410
 
-halte und ein Genüge leiste nach besten Kräften. Es sollen die Landleute auch in den
-Eid nehmen und schwören, dass sie von keinem Fürsten noch Herrn keine besondere Pension, Schenkungen, Miet oder Gaben nehmen wollen, es sei denn in den
-Landsäckel.
-2
+8
 
 Die Landleute sprechen mit erhobenen Schwurfingern dem regierenden Landammann die folgende Schwurformel nach:
 Das hab ich wohl verstanden, wie es mir vorgelesen und eröffnet worden ist. Das
-will ich wahr und stets halten, treu und ungefährlich. Also bitte ich, dass mir Gott und
-die Heiligen helfen. Amen.
-Art. 131
-Abgesehen von allfälligen Erklärungen der Vorgeschlagenen oder deren Vertreter
-findet eine Aussprache über Wahlfragen nicht statt.
-Art. 142
-Art. 15
-Bei der Abstimmung über Sachfragen gibt der Gemeindeführer das Wort frei zur
-Aussprache. Nach Schluss derselben oder bei Nichtbenützung der Aussprache wird
-über das Geschäft abgestimmt.
-Art. 16
-1
-
-Die Erwahrung der Stimmenmehrheit erfolgt durch Abschätzen seitens der Standeskommission, in zweifelhaften Fällen unter Beiziehung von Mitgliedern des Kantonsgerichtes.
-2
-
-Kann die Mehrheit nicht durch Abschätzung festgestellt werden, so erfolgt Abzählung.
-Art. 17
-Das Protokoll der Landsgemeinde untersteht der Genehmigung des Grossen Rates.
-Art. 18
-Unter Vorbehalt besonderer Beschlussesfassung durch den Grossen Rat steht der
-Standeskommission der Erlass der näheren Bestimmungen und Verfügungen betreffend die Landsgemeinde zu.
-
-1 Abgeändert durch GrRB vom 27. März 1933 und 23. Juni 2003.
-2 Aufgehoben durch GrRB vom 21. Juni 1993.
-
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-
-131
-
-6
-
-II. Gemeindeversammlungen
-(Bezirksgemeinden, Kirchgemeinden, Schulgemeinden und Feuerschaugemeinde
-Appenzell)
-Art. 19
-Die Gemeinden versammeln sich ordentlicherweise einmal im Jahr, ausserordentlicherweise auf Beschluss der betreffenden Gemeindebehörde hin.
-Art. 20
-Bei Wahlen und Abstimmungen gilt das offene Handmehr.
-Art. 21
-1
-
-Die Geschäftsordnung der Gemeindeversammlung wird durch die betreffende Gemeindebehörde aufgestellt.
-2
-
-Die Geschäftsordnung ist in der Regel spätestens acht Tage vor der Gemeindeversammlung öffentlich bekannt zu geben, mit der Einladung an die Stimmberechtigten,
-der Gemeinde beizuwohnen.
-3
-
-Der Gemeinde steht es frei, einen besonderen Stimmrechtsausweis vorzuschreiben.
-4
-
-Ebenso kann eine Gemeinde beschliessen, dass über die von ihr zu treffende Bestellung von Behörden, Kommissionen und Abordnungen nur jedes zweite Jahr
-«ausgemeindet» werde.
-Art. 221
-Der Gemeindeversammlung steht das Recht zu, Bestimmungen aufzustellen, wonach derjenige Stimmberechtigte, welcher aus unerheblichen Gründen einer Versammlung nicht von Anfang bis Ende beiwohnt, in eine Busse bis zu höchstens
-Fr. 5.— zugunsten der betreffenden Gemeindekasse verfällt wird.
-Art. 23
-Das Protokoll der Gemeinde untersteht der Genehmigung der betreffenden Gemeindebehörde.
-Art. 24
-Im übrigen finden für die Gemeindeversammlungen die Bestimmungen betreffend die
-Landsgemeinde sinngemässe Anwendung.
-1 Aufgehoben (letzter Satz) durch GrRB vom 23. Juni 2003.
-
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-7
-
-131
-
-Art. 24a1
-1
-
-Hat bei der Wahl in den Grossen Rat der Gemeindeführer in den Ausstand zu treten, so vertritt ihn der stillstehende Bezirkshauptmann; hat auch dieser in den Ausstand zu treten, so führt die Gemeinde ein anderes Mitglied des Bezirksrates.
-2
-
-Haben alle Mitglieder des Bezirksrates in den Ausstand zu treten, so führt ein von
-der Gemeinde bezeichneter ausserordentlicher Gemeindeführer die Wahlen in den
-Grossen Rat, bis für den Gemeindeführer oder ein anderes Mitglied des Bezirksrates der Ausstandsgrund entfallen ist.
-Art. 24b2
-Für die durch die Gemeindeversammlung gewählten Exekutivbehörden gelten die
-Bestimmungen von Art. 30 Abs. 10 der Kantonsverfassung sinngemäss.
-Art. 25
-Allfällige von den Versammlungen erlassene Gemeindereglemente unterliegen der
-Genehmigung der Standeskommission.
-Art. 26
-Gegen Beschlüsse der Gemeindeversammlungen kann seitens eines stimmberechtigten Gemeindegenossen innert 10 Tagen Beschwerde bei der Standeskommission
-erhoben werden.
-C. Schlussbestimmung
-
-Art. 273
-Art. 28
-Diese Verordnung tritt sofort in Kraft. 4
-
-1 Eingefügt durch GrRB vom 21. November 1994.
-2 Eingefügt durch GrRB vom 18. November 2002.
-3 Aufgehoben durch GrRB vom 23. Juni 2003.
-4 Abschnitt D aufgehoben durch GrRB vom 23. Juni 2003.
+will ich wahr und stets halten, treu und ungefährlich. Also bitte ich, dass mir Gott
+und die Heiligen helfen. Amen.
