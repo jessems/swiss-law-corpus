@@ -3,104 +3,104 @@ jurisdiction: "AI"
 number: "221.310"
 title: "Verordnung zum Bundesgesetz über die landwirtschaftliche Pacht"
 lang: "de"
-version: "2005-10-31"
-source: "https://www.lexfind.ch/tolv/187849/de"
+version: "2014-12-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/221.310/versions/1171/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1459"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-1
+221.310
 
-1034
+Verordnung zum Bundesgesetz über die landwirtschaftliche Pacht
 
-Verordnung
-zum Bundesgesetz über die
-landwirtschaftliche Pacht
-vom 25. November 19861
+vom 25.11.1986 (Stand 01.12.2014)
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 53 des Bundesgesetzes über die landwirtschaftliche Pacht vom
-4. Oktober 1985 (LPG) sowie gestützt auf Art. 27 Abs. 1 der Kantonsverfassung
-vom 24. Wintermonat 1872,2
+
+gestützt auf Art. 53 des Bundesgesetzes über die landwirtschaftliche Pacht vom 4. Oktober 1985 (LPG) sowie gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
-Art. 13
-Diese Verordnung regelt die Zuständigkeit und das Verfahren im Vollzug des Bundesgesetzes über die landwirtschaftliche Pacht.
 
-Zweck
+###### Art. 1 \* Zweck
 
-Art. 24
-Die Bodenrechtskommission ist zuständig für
-a) die Bewilligung einer verkürzten Pachtdauer (Art. 7 f. LPG);
-b) die Bewilligung der parzellenweisen Verpachtung von landwirtschaftlichen Gewerben (Art. 30–32 LPG);
-c) Entscheide gegen übermässige Zupacht und Fernpacht (Art. 33–35 LPG);
-d) Feststellungsverfügungen (Art. 49 LPG).
+<sup>1</sup> Diese Verordnung regelt die Zuständigkeit und das Verfahren im Vollzug des Bundesgesetzes über die landwirtschaftliche Pacht.
 
-Bodenrechtskommission
+###### Art. 2 Bodenrechtskommission
 
-Art. 35
-1
+<sup>1</sup> Die Bodenrechtskommission ist zuständig für
 
-Die Grundstückschätzungskommission für landwirtschaftliche Grundstücke ist zuständig für:
-a) die Bewilligung des Pachtzinses für ganze Gewerbe (Art. 42 und 44 LPG);
-b) Entscheide über Einsprachen gegen Pachtzinse für einzelne Grundstücke
-(Art. 43 und 44 LPG).
-2
+- a) \* die Bewilligung einer verkürzten Pachtdauer (Art. 7 f. LPG);
+- b) die Bewilligung der parzellenweisen Verpachtung von landwirtschaftlichen Gewerben (Art. 30–32 LPG);
+- c) Entscheide gegen übermässige Zupacht und Fernpacht (Art. 33–35 LPG);
+- d) Feststellungsverfügungen (Art. 49 LPG).
 
-Die Schätzungen richten sich nach der Verordnung über das bäuerliche Bodenrecht
-vom 4. Oktober 1993 (VBB) sowie der Verordnung über die Bemessung des landwirtschaftlichen Pachtzinses vom 11. Februar 1987 (Pachtzinsverordnung).
-1 Mit Revision vom 31. Oktober 2005.
-2 Ingress abgeändert durch GrRB vom 31. Oktober 2005.
-3 Abgeändert durch GrRB vom 31. Oktober 2005.
-4 Abgeändert (lit. a) durch GrRB vom 31. Oktober 2005.
-5 Abgeändert (Abs. 2) durch GrRB vom 31. Oktober 2005.
+###### Art. 3 Grundstückschätzungskommission
 
-Grundstückschätzungskommission
+<sup>1</sup> Die Grundstückschätzungskommission für landwirtschaftliche Grundstücke ist zuständig für:
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+- a) die Bewilligung des Pachtzinses für ganze Gewerbe (Art. 42 und 44 LPG);
+- b) Entscheide über Einsprachen gegen Pachtzinse für einzelne Grundstücke (Art. 43 und 44 LPG).
 
-1034
+<sup>2</sup> Die Schätzungen richten sich nach der Verordnung über das bäuerliche Bodenrecht vom 4. Oktober 1993 (VBB) sowie der Verordnung über die Bemessung des landwirtschaftlichen Pachtzinses vom 11. Februar 1987 (Pachtzinsverordnung). \*
 
-2
+<sup>3</sup> Die Kosten der Schätzung gehen in der Regel zulasten des Auftraggebers[^1].
 
-3
+###### Art. 4 Einspracheberechtigung
 
-Die Kosten der Schätzung gehen in der Regel zulasten des Auftraggebers.
-Art. 41
+<sup>1</sup> Zur Einsprache gegen übermässige Zupacht und Fernpacht ausserhalb des ortsüblichen Bewirtschaftungsbereiches (Art. 33 LPG) sowie gegen den Pachtzins für Grundstücke (Art. 43 LPG) sind berechtigt:
 
-Einspracheberechtigung
+- a) \* der Bezirksrat der gelegenen Sache;
+- b) die Bodenrechtskommission.
 
-1
+<sup>2</sup> Die Standeskommission ist ermächtigt, allenfalls notwendige Verfahrensbestimmungen zu erlassen.
 
-Zur Einsprache gegen übermässige Zupacht und Fernpacht ausserhalb des ortsüblichen Bewirtschaftungsbereiches (Art. 33 LPG) sowie gegen den Pachtzins für
-Grundstücke (Art. 43 LPG) sind berechtigt:
-a) der Bezirksrat der gelegenen Sache;
-b) die Bodenrechtskommission.
-2
+###### Art. 5 \* Rechtsmittel
 
-Die Standeskommission ist ermächtigt, allenfalls notwendige Verfahrensbestimmungen zu erlassen.
-Art. 52
-Rechtsmittel
+<sup>1</sup> Gegen Verfügungen der Bodenrechtskommission und der Grundstückschatzungskommission im Sinne dieser Verordnung kann innert 30 Tagen schriftlich und begründet bei der Standeskommission Rekurs erhoben werden.
 
-1
+<sup>2</sup> Entscheide der Standeskommission unterliegen der Beschwerde an die Rekurskommission EVD (Art. 51 LPG).
 
-Gegen Verfügungen der Bodenrechtskommission und der Grundstückschatzungskommission im Sinne dieser Verordnung kann innert 30 Tagen schriftlich und begründet bei der Standeskommission Rekurs erhoben werden.
-2
+###### Art. 6 \* …
 
-Entscheide der Standeskommission unterliegen der Beschwerde an die Rekurskommission EVD (Art. 51 LPG).
-Art. 63
-Pachterstreckung
+###### Art. 7 Inkrafttreten \*
 
-Für die Pachterstreckung gemäss Art. 15 Abs. 3 sowie Art. 26–28 LPG ist der Bezirksgerichtspräsident nach den Bestimmungen über das summarische Verfahren
-des Gesetzes über die Zivilprozessordnung vom 24. April 1949 und unter Berufungsmöglichkeit an den Kantonsgerichtspräsidenten zuständig.
-Art. 74
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat unter dem Vorbehalt der Genehmigung durch den Bundesrat[^2] in Kraft.
 
-Inkrafttreten
+<sup>2</sup> … \*
 
-Diese Verordnung tritt nach Annahme durch den Grossen Rat unter dem Vorbehalt
-der Genehmigung durch den Bundesrat in Kraft.
-Vom Bundesrat genehmigt am 26. Februar 1987.
+cGS -
 
-1 Abgeändert (Abs. 1 lit. a) durch GrRB vom 31. Oktober 2005.
-2 Abgeändert durch GrRB vom 31. Oktober 2005.
-3 Abgeändert durch GrRB vom 31. Oktober 2005.
-4 Bisheriger Abs. 2 und Absatzzahl 1 aufgehoben, Marginalie abgeändert durch GrRB vom 31. Oktober 2005.
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 25.11.1986 | 25.11.1986 | Erlass | Erstfassung | - |
+| 31.10.2005 | 31.10.2005 | Ingress | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 1 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 2 Abs. 1, a) | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 3 Abs. 2 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 4 Abs. 1, a) | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 5 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 6 | geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 7 | Titel geändert | - |
+| 31.10.2005 | 31.10.2005 | Art. 7 Abs. 2 | aufgehoben | - |
+| 01.12.2014 | 01.12.2014 | Art. 6 | aufgehoben | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 25.11.1986 | 25.11.1986 | Erstfassung | - |
+| Ingress | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 1 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 2 Abs. 1, a) | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 3 Abs. 2 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 4 Abs. 1, a) | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 5 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 6 | 31.10.2005 | 31.10.2005 | geändert | - |
+| Art. 6 | 01.12.2014 | 01.12.2014 | aufgehoben | - |
+| Art. 7 | 31.10.2005 | 31.10.2005 | Titel geändert | - |
+| Art. 7 Abs. 2 | 31.10.2005 | 31.10.2005 | aufgehoben | - |
+
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+[^2]: Vom Bundesrat genehmigt am 26. Februar 1987.
