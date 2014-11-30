@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordinanza del DFI del 30 maggio 2011 sugli elenchi degli stupefacenti, delle sostanze psicotrope, dei precursori e dei coadiuvanti chimici (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)"
 short: "OEStup-DFI"
 lang: "it"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20141001-it-pdf-a.pdf"
+version: "2014-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20141201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20141201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 sugli elenchi degli stupefacenti, delle sostanze psicotrope,
 dei precursori e dei coadiuvanti chimici
 (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)
-del 30 maggio 2011 (Stato 1° ottobre 2014)
+del 30 maggio 2011 (Stato 1° dicembre 2014)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 3 capoverso 1 dell’ordinanza del 25 maggio 20111 sul controllo degli
@@ -5941,6 +5941,25 @@ sono esclusi dalle verifiche di cui ai capitoli 5 e 6 dell’ordinanza del
 necessitano di un’autorizzazione di importazione o di esportazione per
 quantitativi fino a 100 g.
 
+11
+
+12
+
+40
+
+Nuovo testo giusta il n. I dell’O del DFI del 21 nov. 2011 (RU 2011 5649).
+Aggiornato dal n. I delle O del DFI del 20 nov. 2012 (RU 2012 6803), dell’8 nov. 2013
+(RU 2013 4515) e del 3 nov. 2014, in vigore dal 1° dic. 2014 (RU 2014 4381).
+RS 812.121.1
+
+O del DFI sugli elenchi degli stupefacenti
+
+812.121.11
+
+Numero
+
+Designazione
+
 2
 
 Naftilpirovaleroni
@@ -5954,32 +5973,13 @@ alchilici, alcossi, aloalchili o alogenuri, indipendentemente dal fatto che
 questi gruppi siano ulteriormente sostituiti, nel sistema ad anello, da uno
 o più sostituenti univalenti di altro tipo;
 – per sostituzione sulla posizione 3 con un sostituente alchilico;
-
-11
-
-12
-
-40
-
-Nuovo testo giusta il n. I dell’O del DFI del 21 nov. 2011 (RU 2011 5649). Aggiornato
-dal n. I delle O del DFI del 20 nov. 2012 (RU 2012 6803) e dell’8 nov. 2013, in vigore
-dal 1° dic. 2013 (RU 2013 4515).
-RS 812.121.1
-
-O del DFI sugli elenchi degli stupefacenti
-
-Numero
-
-812.121.11
-
-Designazione
-
 – per sostituzione sull’atomo di azoto del gruppo 2-amino con gruppi
 alchilici o dialchilici oppure per inclusione dell’atomo di azoto del gruppo 2-amino in una struttura ciclica.
 Quando sono utilizzati a scopo industriale dalle aziende con autorizzazione
 di esercizio per l’impiego di sostanze controllate dell’elenco e, i naftilpirovaleroni sono esclusi dalle verifiche di cui ai capitoli 5 e 6 dell’ordinanza del
 25 maggio 2011 sul controllo degli stupefacenti. Queste aziende non necessitano di un’autorizzazione di importazione o di esportazione per quantitativi
 fino a 100 g.
+
 3
 
 Naftoilindoli e naftilmetilindoli
@@ -5993,6 +5993,16 @@ di esercizio per l’impiego di sostanze controllate dell’elenco e, i naftoili
 e i naftilmetilindoli sono esclusi dalle verifiche di cui ai capitoli 5 e 6
 dell’ordinanza del 25 maggio 2011 sul controllo degli stupefacenti. Queste
 aziende non necessitano di un’autorizzazione di importazione o di esportazione per quantitativi fino a 100 g.
+
+41
+
+812.121.11
+
+Sostanze terapeutiche
+
+Numero
+
+Designazione
 
 4
 
@@ -6016,18 +6026,9 @@ ulteriori sostituzioni, di qualsiasi portata, sull’anello indenico o sull’an
 naftilico.
 Quando sono utilizzati a scopo industriale dalle aziende con autorizzazione
 di esercizio per l’impiego di sostanze controllate dell’elenco e, i naftilmetilindeni sono esclusi dalle verifiche di cui ai capitoli 5 e 6 dell’ordinanza del
-41
-
-812.121.11
-
-Numero
-
-Sostanze terapeutiche
-
-Designazione
-
 25 maggio 2011 sul controllo degli stupefacenti. Queste aziende non necessitano di un’autorizzazione di importazione o di esportazione per quantitativi
 fino a 100 g.
+
 6
 
 Fenilacetilindoli
@@ -6039,6 +6040,16 @@ Quando sono utilizzati a scopo industriale dalle aziende con autorizzazione
 di esercizio per l’impiego di sostanze controllate dell’elenco e, i fenilacetilindoli sono esclusi dalle verifiche di cui ai capitoli 5 e 6 dell’ordinanza del
 25 maggio 2011 sul controllo degli stupefacenti. Queste aziende non necessitano di un’autorizzazione di importazione o di esportazione per quantitativi
 fino a 100 g.
+
+42
+
+O del DFI sugli elenchi degli stupefacenti
+
+812.121.11
+
+Numero
+
+Designazione
 
 7
 
@@ -6080,18 +6091,8 @@ fino a 100 g.
 
 2-FA
 2-Fluoranfetamina
-
-42
-
-O del DFI sugli elenchi degli stupefacenti
-
-Numero
-
-812.121.11
-
-Designazione
-
 1-(2-Fluorfenil)propan-2-amina
+
 13
 
 3-FA
@@ -6115,6 +6116,14 @@ Designazione
 4-FMA
 4-Fluormetanfetamina
 1-(4-Fluorfenil)-N-metilpropan-2-amina
+
+43
+
+812.121.11
+
+Numero
+
+Designazione
 
 17
 
@@ -6167,15 +6176,6 @@ bk-MDEA
 Pentilone
 bk-MBDP
 1-(1,3-benzodiossol-5-il)-2-(metilamino)pentan-1-one
-43
-
-812.121.11
-
-Sostanze terapeutiche
-
-Numero
-
-Designazione
 
 26
 
@@ -6200,6 +6200,18 @@ alfa-PBP
 α-Pirrolidinopentiofenone
 alfa-PVP
 1-Fenil-2-(1-pirrolidinil)-1-pentanone
+
+44
+
+Sostanze terapeutiche
+
+O del DFI sugli elenchi degli stupefacenti
+
+812.121.11
+
+Numero
+
+Designazione
 
 30
 
@@ -6256,14 +6268,6 @@ JWH-133
 JWH-200
 (1-(2-Morfolin-4-iletil)indol-3-il)-naftalen-1-ilmetanone
 
-44
-
-O del DFI sugli elenchi degli stupefacenti
-
-Numero
-
-Designazione
-
 41
 
 JWH-203
@@ -6294,6 +6298,15 @@ AM-694
 
 AM-2201
 1-[(5-Fluorpentil)-indol-3-il]-(naftalen-1-il)metanone
+45
+
+812.121.11
+
+Sostanze terapeutiche
+
+Numero
+
+Designazione
 
 47
 
@@ -6317,6 +6330,8 @@ MDAI
 2-Aminoindano
 2-AI
 2-Aminoindano
+L’uso industriale è escluso dalle misure di controllo. L’impiego privato non
+è escluso dalle misure di controllo.
 
 51
 
@@ -6339,18 +6354,6 @@ Parafluorfenilpiperazina
 m-FPP
 Metafluorfenilpiperazina
 1-(3-Fluorfenil)piperazina
-
-812.121.11
-
-45
-
-812.121.11
-
-Sostanze terapeutiche
-
-Numero
-
-Designazione
 
 55
 
@@ -6380,8 +6383,18 @@ Difenil(pirrolidin-2-il)metanolo
 
 6,7-Metilendiossi-aminotetralina
 MDAT
-5,6,7,8-Tetraidrobenzo[f][1,3]benzodiossol-6-amina
 
+46
+
+O del DFI sugli elenchi degli stupefacenti
+
+Numero
+
+812.121.11
+
+Designazione
+
+5,6,7,8-Tetraidrobenzo[f][1,3]benzodiossol-6-amina
 60
 
 2C-C
@@ -6431,16 +6444,6 @@ AB001
 MAM-2201
 [1-(5-Fluoropentil)-1H-indol-3-il](4-metil-1-naftil)metanone
 
-46
-
-O del DFI sugli elenchi degli stupefacenti
-
-812.121.11
-
-Numero
-
-Designazione
-
 69
 
 A-796,260
@@ -6470,6 +6473,15 @@ UR-144
 
 STS-135
 1-(5-Fluoropentil)-N-triciclo[3.3.1.13,7]dec-1-il-1H-indol-3-carbossamide
+47
+
+812.121.11
+
+Sostanze terapeutiche
+
+Numero
+
+Designazione
 
 75
 
@@ -6520,17 +6532,8 @@ URB-754
 
 4-Idrossi-N-metil-N-isopropiltriptamina
 4-HO-MIPT
-47
-
-812.121.11
-
-Numero
-
-Sostanze terapeutiche
-
-Designazione
-
 3-(2-[Isopropil(metil)amino]etil)-1H-indol-4-olo
+
 84
 
 4-Metossi-N-metil-N-isopropiltriptamina
@@ -6554,6 +6557,14 @@ N-[2-(5-Metossi-1H-indol-3-il)etil]-N-metilpropan-2-amina
 5-Metossi-N,N-dimetiltriptamina
 5-MeO-DMT
 5-Metossi-N,N-dimetil-1H-indol-3-etanamina
+
+48
+
+O del DFI sugli elenchi degli stupefacenti
+
+Numero
+
+Designazione
 
 88
 
@@ -6606,14 +6617,6 @@ N-Etil-1-(2-metossifenil)propan-2-amina
 4-MA
 1-(4-Metilfenil)propan-2-amina
 
-48
-
-O del DFI sugli elenchi degli stupefacenti
-
-Numero
-
-Designazione
-
 97
 
 3-Metilanfetamina
@@ -6637,6 +6640,18 @@ MBZP
 6-(2-Aminopropil)-2,3-diidrobenzofurano
 6-APDB
 1-(2,3-Diidro-1-benzofuran-6-il)propan-2-amina
+
+812.121.11
+
+49
+
+812.121.11
+
+Sostanze terapeutiche
+
+Numero
+
+Designazione
 
 101
 
@@ -6686,18 +6701,6 @@ Chinolin-8-il-[1-(cicloesilmetil)-1H-indol]-3-carbossilato
 Chinolin-8-il-[1-(5-fluoropentil)-1H-indol-3-il]-carbossilato
 Chinolin-8-il-[1-(5-fluoropentil)-1H-indol]-3-carbossilato
 
-812.121.11
-
-49
-
-812.121.11
-
-Sostanze terapeutiche
-
-Numero
-
-Designazione
-
 109
 
 5F-AKB48
@@ -6721,6 +6724,16 @@ N-(1-Adamantil)-[1-(5-fluoropentil)-1H-indazol]-3-carbossamide
 4-Bromanfetamina
 para-Bromanfetamina
 1-(4-Bromofenil)propil-2-amina
+
+50
+
+O del DFI sugli elenchi degli stupefacenti
+
+812.121.11
+
+Numero
+
+Designazione
 
 113
 
@@ -6771,14 +6784,6 @@ AH-7921
 5-(N-Metil-2-aminopropil)benzofurano
 1-(Benzofuran-5-il)-N-metilpropan-2-amina
 
-50
-
-O del DFI sugli elenchi degli stupefacenti
-
-Numero
-
-Designazione
-
 122
 
 6-MAPB
@@ -6802,6 +6807,16 @@ Designazione
 3-(2-Dietilaminoetil)-1H-indol-4-olo
 4-Idrossi-N,N-dietiltriptamina
 
+51
+
+812.121.11
+
+Sostanze terapeutiche
+
+Numero
+
+Designazione
+
 126
 
 RH-34
@@ -6823,14 +6838,214 @@ Metil-2-(3,4-diclorofenil)-2-(piperidin-2-il)acetato
 
 5-IT
 5-(2-Aminopropil)indolo
+Ogni sostanza (tranne le sostanze controllate degli elenchi a, b, d e f), la cui
+struttura deriva da fenetilamina, N-alchil-fenetilamina, a-metilfenetilamina,
+N-alchil-a-metilfenetilamina, a-etilfenetilamina, o N-alchil-aetilfenetilamina per sostituzione, di qualsiasi portata, nell’anello fenilico con
+gruppi alchilici, alcossi, alchilendiossi o alogenuri, indipendentemente dal
+fatto che questi gruppi siano ulteriormente sostituiti, nell’anello fenilico, da
+uno o più sostituenti univalenti di altro tipo.
+L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego
+privato non è escluso dalle misure di controllo.
+Ogni sostanza la cui struttura deriva dalle sostanze descritte nel numero 130
+del presente elenco per sostituzione nell’atomo di azoto del gruppo aminico
+con un gruppo benzilico, indipendentemente dal fatto che questo gruppo sia
+sostituito nell’anello fenilico in qualsiasi portata. Sono escluse le sostanze
+controllate degli elenchi a, b, d e f.
+L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego
+privato non è escluso dalle misure di controllo.
+
+130
+
+131
+
+132
+
+NM2AI
+N-Metil-2-aminoindano
+N-Metil-2-indanamina
+
+133
+
+Nitracaina
+3-Dietilamino-2,2-dimetilpropil-4-nitrobenzoato
+L’uso industriale per la ricerca e lo sviluppo è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo.
+
+134
+
+Diclazepam
+7-Clor-5-(2-clorfenil)-1,3-diidro-1-metil-2H-1,4-benzodiazepin-2-one
+L’uso industriale per la ricerca e lo sviluppo è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo.
+
+135
+
+Pirazolam
+8-Brom-1-metil-6-(2-pyridinil)-4H-[1,2,4]triazol[4,3-a][1,4]benzo-diazepina
+
+52
+
+O del DFI sugli elenchi degli stupefacenti
+
+Numero
 
 812.121.11
 
-51
+Designazione
+
+L’uso industriale per la ricerca e lo sviluppo è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo.
+136
+
+Flubromazepam
+7-Brom-5-(2-fluorfenil)-1,3-diidro-2H-1,4-benzodiazepin-2-one
+L’uso industriale per la ricerca e lo sviluppo è escluso dalla misure di controllo. L’impiego privato non è escluso dalle misure di controllo.
+
+137
+
+bk-2C-B
+2-Amino-1-(4-brom-2,5-dimetossifenil)etanone
+
+138
+
+Difenidina
+1-(1,2-Difeniletil)piperidina
+
+139
+
+Metossifenidina
+1-[1-(2-Metossifenil)-2-feniletil]piperidina
+
+140
+
+EAM-2201
+(4-Etil-1-naftalinil)[1-(5-fluorpentil)-1H-indol-3-il]metanone
+3-(4-Etil-1-naftoil)-1-(5-fluorpentil)-1H-indolo
+
+141
+
+FUB-PB-22
+Chinolin-8-il-1-(4-fluorbenzil)-1H-indol-3-carbossilato
+
+142
+
+THJ-2201
+(1-(5-Fluorpentil)-1H-indazol-3-il)(1-naftalinil)metanone
+1-(5-Fluorpentil)-3-(1-naftoil)-1H-indazolo
+
+143
+
+25I-NBF
+N-(2-Fluorbenzil)-4-iod-2,5-dimetossifenetilamina
+2-(2,5-Dimetossifenil-4-iod)-N-(2-fluorbenzil)etilamina
+
+144
+
+25C-NBF
+4-Clor-N-(2-fluorbenzil)-2,5-dimetossifenetilamina
+2-(4-Clor-2,5-dimetossifenil)-N-(2-fluorbenzil)etilamina
+
+145
+
+25B-NBF
+4-Brom-N-(2-fluorbenzil)-2,5-dimetossifenetilamina
+2-(4-Brom-2,5-dimetossifenil)-N-(2-fluorbenzil)etilamina
+
+146
+
+BOD
+β,2,5-Trimetossi-4-metilfenetilamina
+2-(2,5-Dimetossi-4-metilfenil)-(2-metossi)etilamina
+
+147
+
+Escalina
+4-Etossi-3,5-dimetossifenetilamina
+2-(4-Etossi-3,5-dimetossifenil)etilamina
+
+148
+
+Allilescalina
+3,5-Dimetossi-4-(2-propenilossi)fenetilamina
+53
 
 812.121.11
+
+Numero
 
 Sostanze terapeutiche
+
+Designazione
+
+2-[3,5-Dimetossi-4-(2-propenilossifenil)]etilamina
+149
+
+Metallilescalina
+3,5-Dimetossi-4-(2-metil-2-propenilossi)fenetilamina
+2-[3,5-Dimetossi-4-(2-metil-2-propenilossifenil)]etilamina
+
+150
+
+25N-NBOMe
+2,5-Dimetossi-4-nitro-N-(2-metossibenzil)fenetilamina
+2-(2,5-Dimetossifenil-4-nitro)-N-(2-metossibenzil)etilamina
+
+151
+
+25E-NBOMe
+4-Etil-2,5-dimetossi-N-(2-metossibenzil)fenetilamina
+2-(4-Etil-2,5-dimetossifenil)-N-(2-metossibenzil)etilamina
+
+152
+
+25C-NBOH
+4-Clor-2,5-dimetossi-N-(2-idrossibenzil)fenetilamina
+2-(4-Clor-2,5-dimetossifenil)-N-(2-idrossibenzil)etilamina
+
+153
+
+25I-NBOH
+4-Iod-2,5-dimetossi-N-(2-idrossibenzil)fenetilamina
+2-(4-Iod-2,5-dimetossifenil)-N-(2-idrossibenzil)etilamina
+
+154
+
+bk-2C-C
+2-Amino-1-(4-clor-2,5-dimetossifenil)etanone
+
+155
+
+bk-2C-I
+2-Amino-1-(4-iod-2,5-dimetossifenil)etanone
+
+156
+
+bk-2C-D
+2-Amino-1-(2,5-dimetossi-4-metilfenil)etanone
+
+157
+
+bk-2C-E
+2-Amino-1-(4-etil-2,5-dimetossifenil)etanone
+
+158
+
+bk-2C-P
+2-Amino-1-(2,5-dimetossi-4-propilfenil)etanone
+
+159
+
+bk-2C-i
+2-Amino-1-(4-isopropil-2,5-dimetossifenil)etanone
+
+160
+
+Alfa-Metiltriptamina
+AMT
+1-(Indol-3-il)propan-2-amina
+
+54
+
+812.121.11
+
+O del DFI sugli elenchi degli stupefacenti
 
 Allegato 713
 (art. 2 cpv. 3)
@@ -6857,14 +7072,14 @@ safrolo
 
 13
 
-52
-
 Aggiornato dal n. I dell’O del DFI del 5 set. 2014, in vigore dal 1° ott. 2014
 (RU 2014 3011).
 
+55
+
 812.121.11
 
-O del DFI sugli elenchi degli stupefacenti
+Sostanze terapeutiche
 
 Allegato 8
 (art. 2. cpv. 4)
@@ -6873,7 +7088,6 @@ Elenco g: Coadiuvanti chimici
 anidride acetica da 20 kg
 potassio permanganato da 5 kg
 I Paesi bersaglio14 sono tutti i Paesi del mondo
-
 acido cloridrico da 100 kg
 acido solforico da 100 kg
 I Paesi bersaglio sono:
@@ -6886,6 +7100,35 @@ Messico
 Perù
 
 Turchia
+Venezuela
+
+Filippine
+Giordania
+Guatemala
+Haiti
+Honduras
+India
+Isole Cayman
+Kazakistan
+Libano
+Madagascar
+Malaysia
+Maldive
+Messico
+Moldova
+Nigeria
+Oman
+
+Pakistan
+Panama
+Paraguay
+Perù
+Repubblica Dominicana
+Russia
+Tagikistan
+Tanzania
+Turchia
+Uruguay
 Venezuela
 
 acetone da 50 kg
@@ -6912,42 +7155,7 @@ Etiopia
 
 14
 
-Filippine
-Giordania
-Guatemala
-Haiti
-Honduras
-India
-Isole Cayman
-Kazakistan
-Libano
-Madagascar
-Malaysia
-Maldive
-Messico
-Moldova
-Nigeria
-Oman
-Pakistan
-
-Panama
-Paraguay
-Perù
-Repubblica Dominicana
-Russia
-Tagikistan
-Tanzania
-Turchia
-Uruguay
-Venezuela
+56
 
 Paesi designati come tali dall’Organo internazionale di controllo degli stupefacenti
 (International Narcotics Control Board) dell’ONU oppure dall’Unione europea.
-
-53
-
-812.121.11
-
-54
-
-Sostanze terapeutiche
