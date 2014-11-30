@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "720.0"
 title: "Loi sur les constructions"
 lang: "fr"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/53195/fr"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/53197/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10003"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les constructions (LConstr.)
 
 Etat au
 er
-1 février 2013
+1 décembre 2014
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 24 août 1994, et d'une commission
@@ -45,53 +45,141 @@ travailleurs et à la police du feu.
 Champ
 d'application
 
-Art. 2 1Sont soumises à la présente loi toutes les constructions et installations
-entreprises par l'homme, conçues pour durer, qui ont un lien étroit avec le sol
-et sont propres à influencer le régime d'affectation de celui-ci, soit en apportant
-une modification sensible à l'aspect du terrain, soit en chargeant les réseaux
-d'équipement, soit en portant atteinte à l'environnement.
+Art. 21) 1Sont soumises à la présente loi toutes les constructions et
+installations entreprises par l'homme, conçues pour durer, qui ont un lien étroit
+avec le sol et sont propres à influencer le régime d'affectation de celui-ci, soit
+en apportant une modification sensible à l'aspect du terrain, soit en chargeant
+les réseaux d'équipement, soit en portant atteinte à l'environnement.
 2
 
-Sont notamment considérés comme des constructions ou des installations:
+Sont notamment assimilés à des constructions:
 
-a) les installations qui servent aux transports, aux communications et à la
-production d'énergie;
-b) les petites constructions telles que les baraques, les kiosques, les capites
-de vigne ainsi que les constructions provisoires;
-c) les dépôts et les décharges;
-d) les installations destinées aux loisirs, au sport ou à la détente et qui
-déploient des effets importants pour l'environnement ou le voisinage;
-e) les murs et les clôtures dont la hauteur dépasse 1 mètre.
+a) tous les bâtiments en surface ou souterrains;
+b) les constructions analogues ou mobilières;
+c) les abris mobiles installés pour un temps non négligeable en un lieu fixe.
+3
+
+Le Conseil d'Etat précise les constructions et les installations soumises à la
+présente loi qui nécessitent un permis de construire au sens de l'article 3a.
 Exceptions
 
-Art. 31)
+Art. 32)
 
 1
 
 Ne sont pas assujetties à la présente loi:
 
+a) les constructions et les installations qui, en vertu de la législation fédérale,
+ne sont pas soumises à la souveraineté du canton en matière de
+constructions;
 o
 
 FO 1996 N 26
 1)
-Teneur selon L du 10 novembre 1999 (FO 1999 N° 89)
+er
+Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+2)
+Teneur selon L du 10 novembre 1999 (FO 1999 N° 89) et L du 27 mars 2012 (FO 2012 N°
+er
+15) avec effet au 1 décembre 2014
 
 1
 
 720.0
-a) les constructions et les installations qui, en vertu de la législation fédérale,
-ne sont pas soumises à la souveraineté du canton en matière de
-constructions;
-b) les constructions mobilières provisoires.
+b) les routes, voies ferrées, voies cyclables, chemins pour piétons, places
+publiques et autres installations publiques d’équipement qui sont prévus par
+un plan d'alignement communal intégrant tous les éléments d'un plan routier
+au sens de l'article 74, alinéa 2, lettre d, de la loi cantonale sur
+l'aménagement du territoire (LCAT), du 2 octobre 19913);
+c) les routes, voies ferrées, voies cyclables, chemins pour piétons, places
+publiques et autres installations publiques d’équipement qui sont prévus par
+un plan d'alignement cantonal intégrant tous les éléments d'un plan routier
+au sens de l'article 22, alinéa 2, de la loi cantonale sur l'aménagement du
+territoire (LCAT), du 2 octobre 1991.
+2Les plans routiers cantonaux qui sont régis par les articles 29 et suivants de la
+
+loi sur les routes et voies publiques (LRVP), du 21 août 18494);
+3Les
+
+constructions et installations érigées dans le cadre d'une procédure
+d'améliorations foncières sont régies par la loi sur les améliorations
+structurelles dans l'agriculture (LASA), du 10 novembre 19995).
+Caractère
+obligatoire du
+permis de
+construire
+
+Art. 3a6) 1La création, la transformation, le changement d'affectation et la
+démolition d'une construction ou d'une installation au sens de l'article 2 sont
+soumis à un permis de construire.
+2Les communes peuvent prévoir dans leur règlement de soumettre à la même
+
+exigence le choix des matériaux et des couleurs du toit et des façades.
+3La réalisation des projets soumis à l'octroi d'un permis de construire ne peut
+
+commencer que lorsque la décision portant sur le permis de construire et les
+autres autorisations nécessaires sont entrées en force; les dispositions
+relatives aux mesures provisionnelles sont réservées, en particulier le début
+anticipé des travaux.
+Dispense du
+permis de
+construire
+
+Art. 3b7) 1L'entretien, l'édification et la démolition des constructions et
+installations de minime importance ne sont pas soumis à l’octroi d’un permis
+de construire pour autant qu'un plan d'aménagement communal, un plan
+spécial ou un plan de quartier n'en dispose pas autrement; c'est le cas
+notamment pour:
+a) les constructions et les installations de minime importance ne servant pas à
+l'habitation ou à l'activité professionnelle et dont l'utilisation est liée à
+l'occupation du bâtiment principal;
+b) les aménagements extérieurs, les excavations et les travaux de
+terrassement de minime importance;
+c) les constructions et les installations mises en place pour une durée limitée.
 2
 
-Les plans routiers cantonaux sont régis par la loi sur les routes et voies
-publiques, du 21 août 18492).
+Le Conseil d'Etat précise les constructions et les installations dispensées de
+permis de construire.
 3
 
-Les constructions et installations érigées dans le cadre d'une procédure
-d'améliorations foncières sont régies par la loi sur les améliorations
-structurelles dans l'agriculture, du 10 novembre 19993).
+Les constructions et installations dispensées du permis de construire ne
+comptent pas dans le calcul du degré d'utilisation des terrains et de la longueur
+des bâtiments et les gabarits ne s'appliquent que vis-à-vis des parcelles
+limitrophes; au surplus, elles ne sont pas libérées de l'obligation de respecter
+3)
+4)
+5)
+6)
+7)
+
+2
+
+RSN 701.0
+RSN 735.10
+RSN 913.1
+er
+Introduit par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+er
+Introduit par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+
+720.0
+les autres prescriptions applicables, comme les périmètres d'évolution des
+constructions, ni de celle de requérir les autres autorisations nécessaires.
+4
+
+Si des constructions ou des installations non soumises à l'octroi d'un permis
+de construire perturbent l'ordre public, la santé, la sécurité, l'esthétique ou la
+protection des sites, de la nature, du paysage ou de l'environnement, l'autorité
+ordonne les mesures nécessaires prévues par les articles 46 et suivants.
+5
+
+Si un projet de construction susceptible d'être dispensé de permis de
+construire touche ou est situé à moins de trente mètres, ou de toute autre
+distance légalisée, d'une zone riveraine (lac et cours d'eau), la forêt, une
+réserve naturelle, un biotope cantonal, une zone de protection de la nature ou
+des sites, une zone de dangers naturels, une route, un objet naturel protégé,
+un monument historique ou l’environnement de ce dernier, et qu’il touche
+l’intérêt correspondant, il est soumis à l’octroi d’un permis de construire.
 
 Section 2: Organisation
 Conseil d'Etat
@@ -147,21 +235,16 @@ Elles tiennent compte de leur environnement naturel ou bâti, notamment par
 rapport aux caractéristiques historiques, artistiques ou culturelles de la localité,
 du quartier ou de la rue.
 
-2)
-3)
-
-2
-
-RSN 735.10
-RSN 913.1
+3
 
 720.0
 Section 2: Sécurité des constructions
 Principe
 
-Art. 8 Toutes constructions et installations doivent être conçues, réalisées et
-entretenues conformément aux règles de l'art et à l'état de la technique, afin
-d'assurer la sécurité des personnes et des biens.
+Art. 88) Toutes les constructions et les installations doivent être conçues,
+réalisées, transformées, entretenues et démolies conformément aux règles de
+l'art et à l'état de la technique, afin d'assurer la sécurité des personnes et des
+biens.
 
 Accès à la voie
 publique
@@ -187,13 +270,14 @@ de dossiers techniques constitués par des ingénieurs spécialisés.
 Section 3: Salubrité des constructions
 Principe
 
-Art. 12 1Toutes constructions et installations doivent être conçues, réalisées
-et entretenues en vue de prévenir tout danger pour la santé de l'homme et des
-animaux.
+Art. 129) 1Toutes les constructions et les installations doivent être conçues,
+réalisées, transformées, entretenues et démolies en vue de prévenir tout
+danger pour la santé de l'homme et des animaux.
 2
 
-En cas de besoin, le terrain destiné à la construction ou à l'installation sera
-préalablement assaini.
+En cas de besoin, le terrain destiné à la construction ou à l'installation,
+respectivement la construction ou l'installation transformée, entretenue ou
+démolie, fera préalablement l'objet d'un diagnostic et d'un assainissement.
 3
 
 La salubrité doit être évaluée, notamment, par rapport à l'environnement
@@ -231,6 +315,18 @@ c) éclairage et vue Art. 16
 
 Les pièces habitables doivent être éclairées par une ou plusieurs
 ouvertures en façade ou en toiture.
+8)
+9)
+
+4
+
+er
+
+Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+er
+Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+
+720.0
 2
 
 La surface d'éclairage doit représenter au minimum le huitième de celle du
@@ -239,21 +335,15 @@ plancher; elle peut être réduite dans les combles et dans des cas particuliers
 
 La vue directe est d'au moins 3 mètres.
 
-3
-
-720.0
 d) isolation et
 aération
 
 Art. 17 Une isolation thermique et phonique, ainsi qu'une protection contre
 les autres nuisances et une aération suffisante seront assurées.
 
-Cuisines, salles de Art. 18
+Cuisines, salles de Art. 18 Les cuisines, salles de bains et WC qui n'ont pas de fenêtre en façade
 bains et WC
-
-Les cuisines, salles de bains et WC qui n'ont pas de fenêtre en façade
 doivent être munis d'une ventilation suffisante.
-
 Contrôle sanitaire
 
 Art. 19 Le Conseil communal exerce le contrôle sanitaire en concours avec la
@@ -288,7 +378,7 @@ intérieure le permettent sans frais disproportionnés.
 Section 5: Délégation au Conseil d'Etat
 Principe
 
-Art. 23 1Le Conseil d'Etat arrête les dispositions nécessaires à l'application
+Art. 2310) 1Le Conseil d'Etat arrête les dispositions nécessaires à l'application
 de la présente loi, en particulier sur:
 a) la sécurité, la salubrité et l'accessibilité des constructions;
 b) l'aménagement d'entreprises de nature à gêner la circulation, en particulier
@@ -300,16 +390,25 @@ de stationnement, ainsi que le nombre maximum et minimum de places
 exigibles;
 e) le contrôle des constructions, notamment la procédure du permis de
 construire et les délais à observer;
-f) les taxes d'administration perçues par l'Etat.
+f) les ouvrages dispensés de permis de construire;
+10)
+
+er
+
+Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+
+5
+
+720.0
+g) les ouvrages soumis à la procédure simplifiée et ceux pour lesquels le
+préavis des services est obligatoire;
+h) les taxes d'administration perçues par l'Etat.
 2
 
 Il peut également arrêter d'autres dispositions de police des constructions
 d'intérêt cantonal et les dispositions qui s'appliquent en l'absence des
 dispositions communales prévues aux articles 24 et suivants.
 
-4
-
-720.0
 CHAPITRE 3
 Dispositions communales de police des constructions
 Section 1: Délégation aux communes
@@ -348,6 +447,7 @@ Principe
 
 Art. 26 1Les règlements communaux
 sanctionnés par le Conseil d'Etat.
+2
 
 des
 
@@ -357,41 +457,95 @@ doivent
 
 être
 
-2
-
 Ils ne sont obligatoires qu'à partir de la publication de leur sanction dans la
 Feuille officielle cantonale.
 
+6
+
+720.0
 CHAPITRE 4
 Contrôle des constructions
 Section 1: Permis de construire
-Caractère
-obligatoire du
-permis
+Détermination de
+la procédure à
+suivre
 
-Art. 27 1La création, la transformation, le changement d'affectation et la
-démolition d'une construction ou d'une installation au sens de l'article 2 sont
-soumis à un permis de construire.
+Art. 2711) 1Tout projet de construction, transformation,
+d'affectation ou de démolition doit être soumis à la commune.
+
+changement
+
 2
 
-Les communes peuvent soumettre à la même exigence le choix des
-matériaux et des couleurs du toit et des façades.
+La commune vérifie s'il nécessite un permis de construire et, le cas échéant,
+détermine:
+a) si les travaux sont de minime importance et, le cas échéant, à quelles
+exigences elle peut renoncer au sens des articles 28 et suivants;
+b) s'ils ne portent pas atteinte à un intérêt public prépondérant comme la
+protection de la nature, du paysage, des sites archéologiques, des sites
+naturels ou construits et des monuments historiques ou à des intérêts privés
+dignes de protection tels ceux des voisins;
+c) s'ils n'ont pas d'influence sur l'équipement et l'environnement.
+3
 
-5
+La commune soumet sans délai le dossier au service en charge de
+l'aménagement du territoire si le projet est situé hors de la zone à bâtir.
+Procédure
+simplifiée
+a) principe
+
+Art. 2812) 1L'autorité communale peut soumettre à la procédure simplifiée les
+constructions ou les installations de minime importance désignées par le
+Conseil d'Etat.
+2Elle peut alors renoncer à exiger:
+
+a) la mise à l'enquête publique si aucune dérogation ou décision spéciale n'est
+nécessaire et avec l'accord écrit préalable des voisins concernés, sous
+réserve de l'article 28a, alinéa 2;
+b) la production de plans d'architecte si la compréhension du projet le permet
+et si les surfaces brutes de plancher utiles, le taux d'occupation du sol ou le
+degré d'utilisation des terrains ne sont pas modifiés;
+c) le préavis des services de l'Etat si aucune dérogation n'est nécessaire et si
+le préavis n'est pas obligatoire en vertu de l'article 28a, alinéas 2 et 3.
+3
+
+Le Conseil d'Etat précise les constructions et les installations de minime
+importance qui peuvent être assujetties à la procédure simplifiée, en ce sens
+qu'elles n'ont que peu d'incidence sur leur environnement et en particulier pour
+les voisins.
+4
+
+La procédure simplifiée ne peut être répétée dans le but de réaliser un projet
+relevant de la procédure ordinaire.
+b) exceptions
+
+Art. 28a13) 1La procédure simplifiée est exclue lorsque le projet touche à des
+intérêts publics importants, en particulier à ceux de la protection de la nature,
+des sites et du patrimoine, de la sécurité du trafic ou de l’aménagement local.
+2
+
+Les constructions ou installations hors de la zone d'urbanisation restent
+toujours soumises à l'approbation du département, au préavis des services de
+l'Etat ainsi qu'à la mise à l'enquête publique (art. 62 LCAT).
+11)
+
+er
+
+Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+er
+Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+13)
+er
+Introduit par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+12)
+
+7
 
 720.0
-Exceptions
+3
 
-Art. 28 Ne sont pas soumises à un permis de construire:
-a) les modifications apportées à l'intérieur d'un bâtiment qui ne figure pas dans
-la première catégorie du plan de site, à condition qu'elles ne soient pas
-liées à un changement d'affectation et qu'elles n'aient pas d'incidence sur la
-sécurité, la salubrité, l'accessibilité et l'aspect extérieur du bâtiment;
-b) les antennes paraboliques individuelles d'un diamètre de 90 cm au
-maximum, dans les limites fixées par le règlement communal;
-c) en zone d'urbanisation, les installations extérieures ou de jardin de peu
-d'importance.
-
+Le Conseil d'Etat détermine les autres cas pour lesquels un préavis des
+services de l'Etat est obligatoire pour la procédure simplifiée.
 Compétences des
 communes
 
@@ -400,28 +554,57 @@ de construire.
 
 Coordination
 
-Art. 30 1Lorsque l'implantation ou la transformation d'une construction ou
-d'une installation nécessite des décisions de plusieurs autorités, une
-coordination suffisante est assurée par le service désigné par le Conseil d'Etat.
+Art. 3014) 1Lorsque la création, la transformation, le changement d'affectation
+ou la démolition d'une construction ou d'une installation nécessite des
+décisions de plusieurs autorités, une coordination suffisante est assurée par le
+service désigné par le Conseil d'Etat ou par les communes qui disposent des
+moyens de contrôle suffisants.
 2
 
 Pour les projets susceptibles d'affecter sensiblement l'environnement, la
 coordination est assurée dans le cadre d'une étude de l'impact sur
 l'environnement.
+3Pour
+
+les projets situés hors de la zone à bâtir, la coordination est toujours
+assurée par le service désigné par le Conseil d'Etat.
+4Pour les projets industriels ou commerciaux, la coordination peut être assurée
+
+par une plate-forme pour les entreprises destinées à accélérer la procédure.
 Préavis des
 services de l'Etat
 
-Art. 31 1Avant d'octroyer le permis de construire, le Conseil communal
+Art. 3115) 1Avant d'octroyer le permis de construire, le Conseil communal
 sollicite le préavis des services concernés de l'Etat.
-2
+2A
 
-A l'exception des projets nécessitant une ou plusieurs décisions spéciales, le
-Conseil d'Etat dispense les communes qui disposent des moyens de contrôle
-suffisants de cette obligation.
+l'exception des projets situés hors de la zone à bâtir, le Conseil d'Etat
+dispense les communes qui disposent des moyens de contrôle suffisants de
+cette obligation.
 Délais
 
-Art. 32 Les délais fixés par le Conseil d'Etat doivent être observés.
+Art. 3216)
 
+1
+
+Les délais fixés par le Conseil d'Etat doivent être observés.
+
+2Si un délai d'ordre fixé par le Conseil d'Etat ne peut être respecté par une
+
+autorité, un service ou tout autre intervenant dans la procédure, il leur
+appartient de solliciter une prolongation de délai qui ne pourra excéder le délai
+prévu initialement.
+3A défaut de réponse ou de demande de prolongation de délai dans le délai
+
+imparti initialement, l'autorité ou le service amené à prendre en compte la
+réponse attendue peut admettre que le retardataire renonce à s'exprimer et
+que son préavis est positif, si les circonstances le permettent et si le projet ne
+nécessite pas de décisions spéciales.
+4Si
+
+le Conseil communal néglige de prendre une décision dans les délais
+d'ordre fixés par le Conseil d'Etat et après l'avoir mis en demeure d'agir dans
+un délai de 30 jours, le département est autorisé à décider à sa place.
 Elaboration des
 projets de
 construction et
@@ -435,53 +618,170 @@ de la loi sur le registre.
 
 Ils sont accompagnés des renseignements techniques nécessaires.
 
+14)
+
+er
+
+Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+er
+Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+16)
+er
+Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+15)
+
+8
+
+720.0
 3
 
 Pour des constructions ou des ouvrages importants, l'autorité communale
 peut également exiger que la direction des travaux soit assurée par un
 spécialiste au sens de l'alinéa 1.
+Gestion et
+traitement
+informatique des
+demandes de
+permis de
+construire
+
+Art. 33a17) 1Sur l'ensemble du canton, la gestion et le traitement des
+demandes de permis de construire sont réalisés à partir d'un système
+d'information unique mis à disposition par l'Etat.
+2
+
+L'autorité, l'entité ou la société autorisée à utiliser ou consulter ce système
+d'information, est habilitée à traiter toutes les données personnelles, y compris
+les données personnelles sensibles, qui sont nécessaires à la gestion des
+permis de construire.
+3
+
+Les développements et les processus d'utilisation du système informatique
+sont gérés par le service désigné par le Conseil d'Etat.
+4
+
+Le service désigné par le Conseil d'Etat est le maître du fichier, au sens de la
+loi sur la protection des données (LCPD), du 30 septembre 200818), des
+données introduites dans le système d'information.
+5
+
+Les données collectées par le système informatique peuvent être traitées à
+des fins de recherche, de planification et de statistique, sous réserve du
+respect des règles de la protection des données personnelles.
+Dépôt de la
+demande de
+permis de
+construire
+
+Art. 33b19) 1Le requérant doit obligatoirement saisir sa demande de permis de
+construire de manière informatique et numériser les plans et les annexes.
+2
+
+Toutes les communes et tous les services cantonaux ont l'obligation de traiter
+les demandes de permis de construire sur le système d'information et de
+gestion des permis de construire.
+3
+
+Le formulaire informatique de demande de permis de construire peut contenir
+des champs obligatoires qui sont destinés à renseigner des indicateurs
+statistiques en lien avec les constructions; les requérants, les communes et les
+services cantonaux sont tenus de les renseigner.
+4
+
+Le Conseil d'Etat détermine les conditions auxquelles la commune et le
+service qu'il désigne peuvent:
+a) exceptionnellement et contre émolument effectuer la saisie et la
+numérisation de la demande de permis de construire en lieu et place du
+requérant;
+b) exiger le dépôt de dossiers papiers en nombre suffisant.
+5
+
+Le Conseil d'Etat fixe l'entrée en vigueur des alinéas précédents en fonction
+de l'évolution et de l'avancement du logiciel de gestion des permis de
+construire.
+Consultation et
+utilisation de la
+base de données
+du système
+d'information
+
+Art. 33c20) Le Conseil d'Etat définit les conditions de consultation et
+d'utilisation du système d'information et du stockage des données dans un
+règlement.
+
+17)
+
+er
+
+Introduit par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+Abrogé FO 2012 N° 40; actuellement RSN 150.30
+19)
+er
+Introduit par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+20)
+er
+Introduit par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+18)
+
+9
+
+720.0
 Enquête publique
 et opposition
 
-Art. 344) 1Tout projet de construction ou d'installation doit être mis à l'enquête
-publique, de façon à permettre aux intéressés de faire opposition.
+Art. 3421) 1Tout projet de construction ou d'installation doit être mis à
+l'enquête publique, de façon à permettre aux intéressés de faire opposition.
 2
 
 La procédure d'opposition est gratuite. Le Conseil communal peut toutefois
 mettre les frais de procédure à la charge de l'opposant qui a agi avec témérité
 ou légèreté, ou qui a usé de procédés de mauvaise foi.
-3
+3Le
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19795), et ses dispositions d'exécution sont applicables par analogie.
+délai d'opposition est de 30 jours dès la première publication dans la
+Feuille officielle.
+4
 
-4)
-5)
+Pour toute demande de permis de construire mise à l'enquête entre le 7 juillet
+et le 25 juillet, le délai d'opposition échoit le 25 août.
+5
 
+Le délai n'est pas suspendu pendant les vacances judiciaires prévues à
+l'article 145 du code de procédure civile (CPC), du 19 décembre 200822); au
+surplus, la loi sur la procédure et la juridiction administratives (LPJA), du 27
+juin 197923), et ses dispositions d'exécution sont applicables par analogie.
 6
 
-Teneur selon L du 6 décembre 2006 (FO 2006 N° 95
-RSN 152.130
-
-720.0
-4
-
 Une opposition abusive peut donner lieu à des dommages-intérêts aux
-conditions prévues par les articles 41 et suivants du code des obligations6).
+conditions prévues par les articles 41 et suivants du code des obligations24).
+7
+
+Les avis d'enquêtes publiques publiés dans la Feuille officielle et les dossiers
+informatiques sont disponibles en libre accès sur le système informatique
+pendant le délai d'opposition.
 Perches-gabarits
 
-Art. 35 1Pendant la durée de l'enquête publique, les limites extérieures des
+Art. 3525) 1Pendant la durée de l'enquête publique, les limites extérieures des
 constructions et installations projetées doivent être marquées par la pose de
 perches-gabarits ou par tout autre moyen adéquat.
-4
+2
 
 Le Conseil communal peut renoncer à cette exigence lorsqu'elle est
 manifestement inutile, notamment en cas d'accord des voisins.
+3
+
+Les perches-gabarits doivent rester en place jusqu'à la décision du Conseil
+communal sur leur maintien.
+4
+
+Le Conseil communal et l'autorité de recours peuvent ordonner la pose ou le
+maintien des perches-gabarits pendant la durée de la procédure d'opposition
+ou de recours.
 Sanction à deux
 degrés
 
-Art. 36 1Le permis de construire ou sanction définitive peut être précédé de la
-sanction préalable, qui liquide définitivement les questions de masse,
+Art. 3626) 1Le permis de construire ou sanction définitive peut être précédé de
+la sanction préalable, qui liquide définitivement les questions de masse,
 d'implantation, d'affectation et d'accès, d'une part, les autorisations spéciales
 ou dérogations pouvant être accordées à ce stade, d'autre part.
 2
@@ -493,20 +793,55 @@ de la demande de sanction préalable.
 Une nouvelle mise à l'enquête publique, lors de la demande de sanction
 définitive, n'intervient que dans la mesure où apparaissent des éléments
 nouveaux qui peuvent avoir une incidence sur les intérêts de tiers.
+4
+
+Le plan de quartier a valeur de sanction préalable lorsqu’il définit le projet
+avec la précision d’une telle sanction.
+21)
+
+Teneur selon L du 6 décembre 2006 (FO 2006 N° 95 et L du 27 mars 2012 (FO 2012 N° 15)
+er
+avec effet au 1 décembre 2014
+22)
+RS 272
+23)
+RSN 152.130
+24)
+RS 220
+25)
+er
+Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+26)
+er
+Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+
+10
+
+720.0
 Durée de validité
 
-Art. 37 1Le permis de construire perd sa validité lorsque l'exécution du projet
-n'a pas commencé dans les deux ans dès son entrée en force ou si elle est
-interrompue pendant plus d'un an.
+Art. 3727) 1Le permis de construire perd sa validité lorsque l'exécution du
+projet n'a pas commencé dans les deux ans dès son entrée en force ou si elle
+est interrompue pendant plus d'un an.
 2
+
+Un projet est réputé commencé dès l'exécution de travaux, d'un changement
+d'affectation ou d'autres mesures qui ressortent des plans sanctionnés et qui, à
+eux seuls, nécessiteraient un permis de construire.
+3
+
+Les aménagements extérieurs doivent être terminés dans le délai d'un an à
+compter de la fin des travaux de la construction ou de l'installation et
+conformément aux plans sanctionnés.
+4
 
 La sanction préalable perd également sa validité si aucune demande de
 sanction définitive n'est déposée dans les deux ans dès son entrée en force.
-3
+5
 
 La validité du permis de construire et de la sanction préalable peut être
 prolongée de deux ans au plus pour de justes motifs.
-4
+6
 
 Le permis de construire et la sanction préalable sont personnels; le Conseil
 communal peut autoriser un changement de titulaire.
@@ -514,59 +849,56 @@ Procédure
 simplifiée
 a) procédure
 
-Art. 38 1L'autorité communale peut soumettre à la procédure simplifiée les
-constructions ou les installations de minime importance, en ce sens qu'elles
-n'ont que peu d'incidence sur leur environnement et en particulier pour les
-voisins.
-2
+Art. 3828)
 
-Elle peut alors renoncer à exiger:
-
-a) la production de plans;
-b) le préavis des services de l'Etat;
-c) la mise à l'enquête publique et lui substituer l'accord écrit préalable des
-voisins concernés.
-3
-
-Les projets de construction ou d'installation hors de la zone d'urbanisation
-restent toutefois soumis à l'approbation du département (art. 62 LCAT).
-b)assujettissement Art. 39
-
-Peuvent notamment être assujettis à la procédure simplifiée:
-
-a) les petites constructions et les agrandissements mineurs des bâtiments,
-ainsi que les ouvertures de fenêtres en façade ou en toiture;
-b) l'installation durable d'un mobilhome, d'une caravane ou d'un motorhome;
-6)
-
-RS 220
-
-7
-
-720.0
-c) les modifications mineures de terrain;
-d) les clôtures dont la hauteur dépasse 1 mètre;
-e) les routes privées et autres installations d'équipement technique
-aménagées à la surface du sol ou souterraines telles que les accès, les
-conduites, les places de stationnement isolées pour véhicules à moteur.
+b)assujettissement Art. 3929)
 Dérogations
 
-Art 40 1Des dérogations au plan d'aménagement et à la présente loi peuvent
-être octroyées si les trois conditions cumulatives suivantes sont remplies:
+Art 4030) 1Des dérogations au plan d'aménagement, à la présente loi ou au
+règlement communal des constructions peuvent être octroyées par l'autorité
+compétente si les trois conditions cumulatives suivantes sont remplies:
 a) elles sont justifiées par des circonstances particulières;
 b) elles ne portent pas atteinte à un intérêt public important, notamment à
 l'aspect historique, esthétique ou pittoresque d'une localité, d'un quartier,
-d'une rue ou d'un bâtiment;
+d'une rue ou d'un bâtiment ou à la protection de l'environnement, de la
+nature ou du paysage;
 c) elles ne causent pas un préjudice sérieux aux voisins.
 2
 
-Les dérogations sont accordées par le Conseil communal, après l'approbation
-du département.
+Les dérogations sont accordées par le département qui rend des décisions
+spéciales, sous réserve des cas prévus par l'alinéa suivant.
 3
+
+Les communes disposant des moyens de contrôle suffisants sont
+compétentes pour accorder les dérogations concernant les dispositions traitant
+des thématiques suivantes:
+a) les prescriptions architecturales et esthétiques au sens de l'article 7 de la
+loi;
+b) la sécurité et la salubrité des constructions au sens des articles 8 et
+suivants de la loi;
+c) la longueur et la profondeur des bâtiments.
+4
 
 Le Conseil d'Etat détermine la forme et le contenu de la demande ainsi que
 les exigences relatives à la mise à l'enquête publique.
+27)
 
+er
+
+Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+er
+Abrogé par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+29)
+er
+Abrogé par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+30)
+er
+Teneur selon L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+28)
+
+11
+
+720.0
 Section 2: Contrôle de conformité et autorisation d'exploiter
 Obligation
 d'informer
@@ -579,7 +911,7 @@ Contrôle de
 conformité
 a) compétence
 
-Art. 427) 1Dans un délai d'un mois dès l'avis de terminaison des travaux, la
+Art. 4231) 1Dans un délai d'un mois dès l'avis de terminaison des travaux, la
 commune contrôle la conformité de l'ouvrage aux plans approuvés et au
 permis de construire.
 2
@@ -589,7 +921,7 @@ même pour l’ouvrage ayant fait l’objet d’une ou de plusieurs autorisation
 spéciales de droit cantonal.
 b) conséquences
 
-Art. 438) Lorsque la construction ou l’installation n'est pas conforme aux
+Art. 4332) Lorsque la construction ou l’installation n'est pas conforme aux
 exigences précitées, la commune, les départements compétents ou les
 services de l’administration cantonale pour ce qui a trait aux autorisations de
 droit cantonal (ci-après: les instances compétentes) ordonnent les mesures
@@ -604,52 +936,67 @@ notamment l'autorisation d'exploiter une entreprise industrielle, sont réservé
 Autorisations
 spéciales
 
-Art. 459)
+Art. 4533)
 
-7)
-8)
-9)
-
-8
-
-er
-
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
-er
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
-er
-Abrogé par L du 30 août 2005 avec effet au 1 janvier 2006
-
-720.0
 Section 3: Mesures administratives
 Nature des
 mesures
 a) dans la zone
 d'urbanisation
 
-Art. 4610) 1Lorsqu'une construction ou une installation n'est pas conforme aux
-prescriptions de la présente loi ou aux autorisations délivrées, les instances
-compétentes peuvent ordonner notamment les mesures suivantes:
+Art. 4634) 1Lorsqu'une construction ou une installation n'est pas conforme aux
+prescriptions de la présente loi ou aux autorisations délivrées, la commune
+peut ordonner notamment les mesures suivantes:
 a) la suspension des travaux;
-b) l'évacuation;
-c) l'interdiction d'occuper les locaux, de les utiliser ou de les exploiter;
-d) la remise en état, l'entretien, la modification, la suppression ou la
-démolition.
+b) l'interdiction d'utiliser des installations ou leur mise hors service;
+c) l'interdiction d'occuper, d'utiliser ou d'exploiter tout ou partie d'un bâtiment
+ou de locaux;
+d) l'évacuation de tout ou partie d'un bâtiment ou de locaux;
+e) les réparations, les transformations, les améliorations et l'entretien jugés
+nécessaires;
+f) la remise en état, la suppression ou la démolition.
 2
 
-Avant de prendre de telles mesures, les instances compétentes peuvent
+Avant de décider de telles mesures, les instances compétentes peuvent
 ordonner une expertise et en faire supporter les frais, en tout ou en partie, au
 propriétaire.
+
+31)
+
+er
+
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
+er
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
+33)
+er
+Abrogé par L du 30 août 2005 avec effet au 1 janvier 2006
+34)
+er
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006 et L du 27
+er
+mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+32)
+
+12
+
+720.0
 3
 
-Elles peuvent informer les créanciers hypothécaires des défauts qu'elles
-constatent et des mesures qu'elles entendent prendre pour y remédier.
+Si l'immeuble est hypothéqué, les instances compétentes invitent les
+créanciers hypothécaires à prendre, dans le même délai que le propriétaire,
+les mesures qui lui sont imposées en vertu de l'alinéa 1 du présent article.
+4
+
+Les instances compétentes informent l’ECAP de leur décision et du délai
+imparti au propriétaire ou aux créanciers hypothécaires pour remédier aux
+défauts constatés.
 b) hors de la zone
 d’urbanisation
 
-Art. 46a11) Les mesures mentionnées à l’article 46 sont de la compétence du
-département pour les constructions ou installations situées hors de la zone
-d’urbanisation.
+Art. 46a35) Les mesures mentionnées aux articles 46 et suivants sont de la
+compétence du département pour les constructions ou installations situées
+hors de la zone d’urbanisation.
 
 Ruines
 
@@ -661,7 +1008,7 @@ naturelles.
 Mesures
 provisionnelles
 
-Art. 4812) 1En cas d’urgence ou si cela paraît nécessaire pour assurer la
+Art. 4836) 1En cas d’urgence ou si cela paraît nécessaire pour assurer la
 sécurité des personnes et des biens, les instances compétentes peuvent
 prendre des mesures provisionnelles sans audition préalable et sans délai
 d’exécution.
@@ -673,46 +1020,71 @@ compter de la notification de la décision.
 
 L'opposition ne suspend point l'exécution des mesures prises.
 
-Exécution par
+Nouvelle
+inspection
+
+Art. 4937) Après l'expiration du délai fixé dans la décision ou, en cas de
+recours, lorsque cette dernière est définitive, une nouvelle inspection a lieu
+dans le but de vérifier l'exécution des mesures ordonnées.
+2
+
+Abrogé.
+
+Inexécution
+1. Avis
+
+Art. 49a38) En cas d'inexécution, le Conseil communal en avise l'ECAP, qui
+peut suspendre partiellement ou totalement l'assurance du bâtiment, tant et
+aussi longtemps que les mesures ordonnées n'ont pas été exécutées par le
+propriétaire ou par les créanciers hypothécaires à la satisfaction de l'autorité.
+
+2. Exécution par
 substitution
 
-Art. 4913) 1Les instances compétentes peuvent décider de faire exécuter les
-décisions entrées en force aux frais du propriétaire, si ce dernier n'obtempère
-pas dans le délai qui lui a été imparti.
+Art. 49b39) 1Le Conseil communal peut faire exécuter les décisions entrées en
+force aux frais du propriétaire, si ce dernier ou les créanciers hypothécaires
+n'obtempèrent pas dans le délai qui leur a été imparti.
 2
+
+Cette exécution ne libère pas le propriétaire des conséquences civiles ou
+pénales de son insoumission.
+3
 
 Les frais d'exécution font l'objet d'une décision.
 
-Hypothèque légale Art. 5014)
+35)
+
+er
+
+Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006 et modifié par
+er
+L du 27 mars 2012 N° 15) avec effet au 1 décembre 2014
+36)
+er
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
+37)
+er
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006 et L du 27
+er
+mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+38)
+er
+Introduit par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+39)
+er
+Introduit par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+
+13
+
+720.0
+Hypothèque légale Art. 5040)
 
 1
 
 Les frais d'exécution par substitution peuvent être garantis par une
 hypothèque légale inscrite au registre foncier conformément aux articles 836
-
-10)
-
-er
-
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
-er
-Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
-12)
-er
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
-13)
-er
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
-14)
-er
-Teneur selon L du 2 octobre 2012 (FO 2012 N°42) avec effet au 1 février 2013
-11)
-
-9
-
-720.0
-du code civil suisse15) et 99 de la loi concernant l'introduction du code civil
-suisse (LI-CC), du 22 mars 191016).
+du code civil suisse41) et 99 de la loi concernant l'introduction du code civil
+suisse (LI-CC), du 22 mars 191042).
 2
 
 Sur requête de la commune, du canton ou des créanciers hypothécaires,
@@ -722,6 +1094,13 @@ décision.
 3
 
 Elle rend la créance garantie productive d'intérêts à cinq pour-cent l'an.
+
+Cession de la
+créance
+
+Art. 50a43) Dans l'ordre de leurs inscriptions, les créanciers hypothécaires
+peuvent exiger de la commune ou du canton la cession de sa créance
+privilégiée contre paiement du capital, des intérêts et des accessoires.
 
 Compétence du
 département
@@ -733,10 +1112,10 @@ département est autorisé à les prendre à sa place.
 Section 4: Voies de droit
 Principes
 
-Art. 5217) 1Les décisions des communes et des autorités compétentes
+Art. 5244) 1Les décisions des communes et des autorités compétentes
 chargées de rendre les décisions spéciales en application de la présente loi
 sont susceptibles d'un recours auprès du Conseil d'Etat, puis au Tribunal
-cantonal, conformément à la LPJA, du 27 juin 197918).
+cantonal, conformément à la LPJA, du 27 juin 197945).
 2
 
 Lorsque la décision a été rendue après une mise à l'enquête publique, les
@@ -744,7 +1123,7 @@ tiers ne sont admis à recourir que s'ils ont fait opposition pendant le délai
 d'enquête.
 Effet suspensif
 
-Art. 5319)
+Art. 5346)
 
 1
 
@@ -766,46 +1145,51 @@ des raisons d'urbanisme, de sécurité ou de salubrité.
 2
 
 La procédure prévue par la loi sur l'expropriation pour cause d'utilité publique
-(LEXUP), du 26 janvier 198720), est applicable.
+(LEXUP), du 26 janvier 198747), est applicable.
 
+40)
+
+er
+
+Teneur selon L du 2 octobre 2012 (FO 2012 N°42) avec effet au 1 février 2013
+RS 210
+42)
+RSN 211.1
+43)
+er
+Introduit par L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1 décembre 2014
+44)
+er
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006 et L du 2
+er
+novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+45)
+RSN 152.130
+46)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+47)
+RSN 710
+41)
+
+14
+
+720.0
 Section 6: Dispositions pénales
 Contraventions
 
-Art. 5521) 1Les infractions à la présente loi et à ses dispositions d'exécution
+Art. 5548) 1Les infractions à la présente loi et à ses dispositions d'exécution
 sont punies de l'amende jusqu'à 40.000 francs.
 2
 
 La tentative et la complicité sont punissables.
 
-15)
-
-RS 210
-RSN 211.1
-17)
-er
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006 et L du 2
-er
-novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-18)
-RSN 152.130
-19)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-20)
-RSN 710
-21)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
-er
-45) avec effet au 1 janvier 2011
-16)
-
-10
-
-720.0
 3
 
-Abrogé
-
+Les architectes, ingénieurs, entrepreneurs et maîtres d'état s'occupant de
+constructions qui contreviennent aux dispositions de la présente loi et de ses
+dispositions d'exécution sont passibles, comme les propriétaires eux-mêmes,
+de la peine prévue à l'alinéa 1.
 Infraction commise Art. 56
 dans la gestion
 morale,
@@ -849,45 +1233,39 @@ construire
 Art. 58 Les demandes de permis de construire pendantes au moment de
 l'entrée en vigueur de la présente loi seront traitées selon le nouveau droit, si
 elles n'ont pas encore été mises à l'enquête publique.
-Art. 59 à 6422)
+Art. 59 à 6449)
 
 Abrogation du droit Art. 65
 antérieur
 
 Sont abrogés, dès l'entrée en vigueur de la présente loi:
 
-a) la loi sur les constructions, du 12 février 195723);
+a) la loi sur les constructions, du 12 février 195750);
 b) l'article 31, lettre a, de la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 197924);
+(LPJA), du 27 juin 197951);
 c) l'article 61 de la loi cantonale sur l'aménagement du territoire (LCAT), du 2
-octobre 199125).
-Art. 6626)
-Art. 6727)
-TITRE V28)
+octobre 199152).
+48)
 
-22)
-
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85), L du 2 novembre 2010 (FO 2010 N°
 er
-
+er
+45) avec effet au 1 janvier 2011 et L du 27 mars 2012 (FO 2012 N° 15) avec effet au 1
+décembre 2014
+49)
+er
 Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+50)
 RLN II 638
-24)
+51)
 RSN 152.130
-25)
-RSN 701.0
-26)
-er
-Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-27)
-er
-Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-28)
-Texte inséré dans ladite L
-23)
 
-11
+15
 
 720.0
+Art. 6653)
+Art. 6754)
+TITRE V55)
 Référendum
 
 Art. 68 La présente loi est soumise au référendum facultatif.
@@ -903,7 +1281,19 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 16 octobre 1996.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
 
-12
+52)
+
+RSN 701.0
+er
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+54)
+er
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+55)
+Texte inséré dans ladite L
+53)
+
+16
 
 720.0
 
@@ -921,6 +1311,10 @@ Champ d'application ............................................................
 2
 Exceptions ......................................................................................
 3
+Caractère obligatoire du permis de construire ................................
+3a
+Dispense du permis de construire ...................................................
+3b
 
 Section 2
 
@@ -1009,18 +1403,21 @@ Principe .......................................................................
 26
 
 CHAPITRE 4
-Section 1
 
 Contrôle des constructions
-Permis de construire
-
-13
+17
 
 720.0
-Caractère obligatoire du permis ......................................................
+Section 1
+
+Permis de construire
+Détermination de la procédure à suivre ..........................................
 27
-Exceptions ......................................................................................
+Procédure simplifiée
+a) principe ......................................................................................
 28
+b) exceptions ..................................................................................
+28a
 Compétences des communes ........................................................
 29
 Coordination ...................................................................................
@@ -1032,6 +1429,14 @@ Délais ........................................................................
 Elaboration des projets de construction et
 direction des travaux .......................................................................
 33
+Gestion et traitement informatique des demandes
+de permis de construire ..................................................................
+33a
+Dépôt de la demande de permis de construire ................................
+33b
+Consultation et utilisation de la base de données
+du système d'information ................................................................
+33c
 Enquête publique et opposition .......................................................
 34
 Perches-gabarits ............................................................................
@@ -1047,56 +1452,8 @@ b) assujettissement ............................................................
 39
 Dérogations ....................................................................................
 40
+
 Section 2
-
-Section 3
-
-Section 4
-
-Voies de droit
-Principes .........................................................................................
-52
-Effet suspensif ................................................................................
-53
-
-Section 5
-
-Expropriation formelle
-Droit d'exproprier ..............................................
-
-54
-
-Section 6
-
-Dispositions pénales
-Contraventions ...............................................................................
-55
-Infraction commise dans la gestion d'une
-entreprise .......................................................................................
-56
-Communication des décisions ........................................................
-57
-
-CHAPITRE 5
-
-Dispositions transitoires et finales
-Dispositions transitoires
-a) permis de construire ...................................................................
-58
-Abrogés ...........................................................................................
-59-64
-Abrogation du droit antérieur ..........................................................
-65
-Abrogés ...................................................................................................
-66-67
-Référendum ......................................................
-68
-Promulgation ....................................................
-69
-
-TITRE V
-
-14
 
 Contrôle de conformité et autorisation d'exploiter
 Obligation d'informer .......................................................................
@@ -1118,9 +1475,68 @@ Ruines .........................................................................
 47
 Mesures provisionnelles .................................................................
 48
-Exécution par substitution ...............................................................
+Nouvelle inspection ........................................................................
 49
+Inexécution
+1. Avis ............................................................................................
+49a
+2. Exécution par substitution ..........................................................
+49b
 Hypothèque légale ..........................................................................
 50
+Cession de la créance ....................................................................
+50a
 Compétence du département .........................................................
 51
+
+Section 3
+
+Section 4
+
+Voies de droit
+Principes .........................................................................................
+52
+Effet suspensif ................................................................................
+53
+
+Section 5
+
+Expropriation formelle
+Droit d'exproprier ..............................................
+
+Section 6
+
+18
+
+54
+
+Dispositions pénales
+Contraventions ...............................................................................
+55
+
+720.0
+Infraction commise dans la gestion d'une
+entreprise .......................................................................................
+56
+Communication des décisions ........................................................
+57
+CHAPITRE 5
+
+TITRE V
+
+Dispositions transitoires et finales
+Dispositions transitoires
+a) permis de construire ...................................................................
+58
+Abrogés ...........................................................................................
+59-64
+Abrogation du droit antérieur ..........................................................
+65
+Abrogés ...................................................................................................
+66-67
+Référendum ......................................................
+68
+Promulgation ....................................................
+69
+
+19
