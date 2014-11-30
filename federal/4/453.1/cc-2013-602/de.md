@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/602"
 title: "Verordnung des EDI vom 4. September 2013 über die Kontrolle des Verkehrs mit Tieren und Pflanzen geschützter Arten (CITES-Kontrollverordnung)"
 lang: "de"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20141001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-602-20141001-de-pdf-a.pdf"
+version: "2014-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20141201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-602-20141201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 über die Kontrolle des Verkehrs mit Tieren und Pflanzen
 geschützter Arten
 (CITES-Kontrollverordnung)
-vom 4. September 2013 (Stand am 1. Oktober 2014)
+vom 4. September 2013 (Stand am 1. Dezember 2014)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 2, 9 Absatz 2, 10 Absatz 3, 11 Absätze 2 und 3
@@ -354,8 +354,7 @@ Robben, Seehunde, Seelöwen und Walrösser (Säugetiere der
 Unterordnung der Pinnipedia)
 Guanako (Lama guanicoe) und Vikunja (Vicugna vicugna)
 alle anderen nicht domestizierten Säugetiere, ausgenommen
-die Frettchen und alle nicht dem CITES12 unterstellten
-Nagetiere (mit Ausnahme von Biber und Eichhörnchen)
+die Frettchen und alle nicht dem CITES12 unterstellten Nagetiere (mit Ausnahme von Biber und Eichhörnchen)
 alle Reptilien
 alle Greifvögel
 alle Papageienvögel, ausgenommen die Wellensittiche,
@@ -373,15 +372,13 @@ Napoleonfisch (Cheilinus undulatus)
 Europäischer Aal (Anguilla anguilla)
 alle Störarten (Acipenseriformes) sowie Arapaima gigas
 Bogenstirn-Hammerhai (Sphyrna lewini), Glatter Hammerhai
-(Sphyrna zygaena), Grosser Hammerhai (Sphyrna mokkarran),
-Heringshai (Lamna nasus), Mantarochen (Manta spp.), Napoleonfisch (Cheilinus undulatus), Riesenhai (Cetorhinus maximus),
-Sägefische (Pristidae spp.), Walhai (Rhincodon typus), Weisser
-Hai (Carcharodon carcharias) und Weissspitzen-Hochseehai
-(Carcharhinus longimanus)
+(Sphyrna zygaena), Grosser Hammerhai (Sphyrna mokarran),
+Heringshai (Lamna nasus), Mantarochen (Manta spp.), Napoleonfisch (Cheilinus undulatus), Riesenhai(Cetorhinus maximus), Sägefische (Pristidae spp.), Walhai (Rhinocodon typus),
+Weisser Hai (Carcharodon carcharias) und WeisspitzenHochseehai (Carcharhinus longimanus)
 Mördermuscheln (Tridacnidae spp.)
 
-Bereinigt gemäss Ziff. I der V des BLV vom 28. Nov. 2013, in Kraft seit 1. Febr. 2014,
-Ziff. 1.1 und 1.2 in Kraft seit 1. Okt. 2014 (AS 2013 4453).
+Bereinigt gemäss Ziff. I der V des BLV vom 28. Nov. 2013 (AS 2013 4453) und Ziff. I
+Abs. 1 der V des BLV vom 11. Nov. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3813).
 SR 0.453
 
 453.1
@@ -422,11 +419,12 @@ Fleisch von CITES-Arten
 ex 0302.7400; 0303.2600
 Fleisch vom Europäischen Aal (Anguilla anguilla)
 ex 0302.8100; 0303.8100
-Fleisch von: Bogenstirn-Hammerhai (Sphyrna lewini), Glattem
-Hammerhai (Sphyrna zygaena), Grossem Hammerhai (Sphyrna
-mokkarran), Heringshai (Lamna nasus), Riesenhai (Cetorhinus
-maximus), Walhai (Rhincodon typus), Weissem Hai (Carcharodon carcharias) und Weissspitzen-Hochseehai (Carcharhinus
-longimanus)
+Fleisch von: Bogenstirn-Hammerhai (Sphyrna lewini), Glatter
+Hammerhai (Sphyrna zygaena), Grosser Hammerhai (Sphyrna
+mokarran), Heringshai (Lamna nasus), Mantarochen (Manta
+spp.), Napoleonfisch (Cheilinus undulatus), Riesenhai (Cetorhinus maximus), Sägefische (Pristidae spp.), Walhai (Rhinocodon
+typus), Weisser Hai (Carcharodon carcharias)
+und Weisspitzen-Hochseehai (Carcharhinus longimanus)
 ex 0302.8200; 0303.8200
 Mantarochen (Manta spp.)
 ex 0302.8910; 0303.8910
@@ -442,46 +440,23 @@ ex 0304.4910; 0304.5910; Fleisch von: allen Störarten (Acipenseriformes) und Ar
 0304.8910; 0305.3910; gigas
 0305.4910; 0305.5910;
 0305.6910
-ex 0304.4990; 0304.5990; Fleisch von: Bogenstirn-Hammerhai (Sphyrna lewini), Glattem
-0304.8990; 0305.3990; Hammerhai (Sphyrna zygaena), Grossem Hammerhai (Sphyrna
-0305.4990; 0305.5990; mokkarran), Heringshai (Lamna nasus), Mantarochen (Manta
+ex 0304.4990; 0304.5990; Fleisch von: Bogenstirn-Hammerhai (Sphyrna lewini), Glatter
+0304.8990; 0305.3990; Hammerhai (Sphyrna zygaena), Grosser Hammerhai (Sphyrna
+0305.4990; 0305.5990; mokarran), Heringshai (Lamna nasus), Mantarochen (Manta
 0305.6990
-spp.), Napoleonfisch (Cheilinus undulatus), Riesenhai (Cetorhinus maximus), Sägefischen (Pristidae spp.), Walhai (Rhincodon
-typus), Weissem Hai (Carcharodon carcharias) und Weissspitzen-Hochseehai (Carcharhinus longimanus)
+spp.), Napoleonfisch (Cheilinus undulatus), Riesenhai (Cetorhinus maximus), Sägefische (Pristidae spp.), Walhai (Rhinocodon
+typus), Weisser Hai (Carcharodon carcharias) und Weisspitzen-Hochseehai (Carcharhinus longimanus)
+ex 0304.9980
+Fleisch von: allen Störarten (Acipenseriformes), Arapaima
+gigas, Bogenstirn-Hammerhai (Sphyrna lewini), Glatter Hammerhai (Sphyrna zygaena), Grosser Hammerhai (Sphyrna
+mokarran), Heringshai (Lamna nasus), Mantarochen (Manta
+spp.), Napoleonfisch (Cheilinus undulatus), Riesen-
 
 7
 
 453.1
 
-Natur- und Heimatschutz
-
 Zolltarifnummer
-
-Warenbezeichnung
-
-ex 0304.9980
-
-Fleisch von: allen Störarten (Acipenseriformes), Arapaima
-gigas, Bogenstirn-Hammerhai (Sphyrna lewini), Glattem Hammerhai (Sphyrna zygaena), Grossem Hammerhai (Sphyrna
-mokkarran), Heringshai (Lamna nasus), Mantarochen (Manta
-spp.), Napoleonfisch (Cheilinus undulatus), Riesenhai (Cetorhinus maximus), Sägefischen (Pristidae spp.), Walhai (Rhincodon
-typus), Weissem Hai (Carcharodon carcharias) und Weissspitzen-Hochseehai (Carcharhinus longimanus)
-Flossen von: Bogenstirn-Hammerhai (Sphyrna lewini), Glattem
-Hammerhai (Sphyrna zygaena), Grossem Hammerhai (Sphyrna
-mokkarran), Heringshai (Lamna nasus), Riesenhai (Cetorhinus
-maximus), Walhai (Rhincodon typus), Weissem Hai (Carcharodon carcharias) und Weissspitzen-Hochseehai (Carcharhinus
-longimanus)
-Fischköpfe, Schwänze, Blasen und andere geniessbare Fischnebenprodukte von: Arapaima gigas, Bogenstirn-Hammerhai
-(Sphyrna lewini), Europäischem Aal (Anguilla anguilla),
-Glattem Hammerhai (Sphyrna zygaena), Grossem Hammerhai
-(Sphyrna mokkarran), Heringshai (Lamna nasus), Mantarochen
-(Manta spp.), Napoleonfisch (Cheilinus undulatus), Riesenhai
-(Cetorhinus maximus), Sägefischen (Pristidae spp.), allen
-Störarten (Acipenseriformes), Walhai (Rhinocodon typus),
-Weissem Hai (Carcharodon carcharias) und WeissspitzenHochseehai (Carcharhinus longimanus)
-Mördermuscheln (Tridacnidae spp.)
-Fechterschnecken (Queen conch, Strombus gigas)
-Eier von Wildvögeln
 
 ex 0305.7100
 
@@ -498,15 +473,34 @@ ex 2104.1000
 
 ex 3304.3000; 3304.9900
 
+Natur- und Heimatschutz
+
+Warenbezeichnung
+
+hai(Cetorhinus maximus), Sägefische (Pristidae spp.), Walhai
+(Rhinocodon typus), Weisser Hai (Carcharodon carcharias) und
+Weisspitzen-Hochseehai (Carcharhinus longimanus)
+Flossen von: Bogenstirn-Hammerhai (Sphyrna lewini), Glatter
+Hammerhai (Sphyrna zygaena), Grosser Hammerhai (Sphyrna
+mokarran), Heringshai (Lamna nasus), Napoleonfisch (Cheilinus undulatus), Riesenhai(Cetorhinus maximus), Sägefische
+(Pristidae spp.), Walhai (Rhinocodon typus), Weisser Hai
+(Carcharodon carcharias) und Weisspitzen-Hochseehai
+(Carcharhinus longimanus)
+Fischköpfe, Schwänze, Blasen und andere geniessbare Fischnebenprodukte von: Arapaima gigas, Bogenstirn-Hammerhai
+(Sphyrna lewini), Glatter Hammerhai (Sphyrna zygaena),
+Grosser Hammerhai (Sphyrna mokarran), Heringshai (Lamna
+nasus), Mantarochen (Manta spp.), Napoleonfisch (Cheilinus
+undulatus), Riesenhai(Cetorhinus maximus), Sägefische (Pristidae spp.), Walhai (Rhinocodon typus), Weisser Hai (Carcharodon carcharias) und Weisspitzen-Hochseehai (Carcharhinus longimanus)
+Mördermuscheln (Tridacnidae spp.)
+Fechterschnecken (Queen conch, Strombus gigas)
+Eier von Wildvögeln
 Fleischkonserven von Fechterschnecken (Queen conch,
 Strombus gigas) und Krokodilen (Crocodylia spp.)
 Kaviar von allen Störarten (Acipenseriformes)
 Fechterschnecken (Queen conch, Strombus gigas)
 Haifischflossensuppe von: Bogenstirn-Hammerhai (Sphyrna
-lewini), Glattem Hammerhai (Sphyrna zygaena), Grossem
-Hammerhai (Sphyrna mokkarran), Heringshai (Lamna nasus),
-Riesenhai (Cetorhinus maximus), Walhai (Rhincodon typus),
-Weissem Hai (Carcharodon carcharias) und WeissspitzenHochseehai (Carcharhinus longimanus)
+lewini), Glatter Hammerhai (Sphyrna zygaena), Grosser Hammerhai (Sphyrna mokarran), Heringshai (Lamna nasus), Napoleonfisch (Cheilinus undulatus), Riesenhai(Cetorhinus maximus), Sägefische (Pristidae spp.), Walhai (Rhinocodon typus),
+Weisser Hai (Carcharodon carcharias) und WeisspitzenHochseehai (Carcharhinus longimanus)
 Kaviarextrakt von allen Störarten (Acipenseriformes)
 enthaltende Produkte
 
@@ -523,6 +517,12 @@ ex 0508.0099
 Blaue Korallen, Schwarze Korallen, Steinkorallen, Rote
 Korallen (Corallium elatius, C. japonicum, C. konjoi,
 C. secundum) und verschiedene andere Korallenarten
+ex 0510.0000
+graue Ambra, Zibet, Moschus, Bärengalle, Schlangengiftdrüsen
+von Brillenschlangen (Naja naja)
+ex 0511.9980
+tote Blutegel, Samen geschützter Tiere (z.B. Elefantensamen,
+Nashornsamen)
 
 8
 
@@ -534,12 +534,11 @@ Zolltarifnummer
 
 Warenbezeichnung
 
-ex 0510.0000
+ex
+ex
+ex
+ex
 
-graue Ambra, Zibet, Moschus, Bärengalle, Schlangengiftdrüsen
-von Brillenschlangen (Naja naja)
-tote Blutegel, Samen geschützter Tiere (z.B. Elefantensamen,
-Nashornsamen)
 Fette und Öle von Walen
 Walrat (Spermaceti)
 Gewebeproben von CITES-Arten
@@ -551,12 +550,6 @@ enthaltende Produkte
 rohe Felle, Häute und Leder von Wildrindern (Bovinae) und
 Wildpferden (Equidae)
 Reptilleder und -häute
-
-ex 0511.9980
-ex
-ex
-ex
-ex
 
 1504.3010–3099
 1521.9010–9020
@@ -590,6 +583,8 @@ ex 4302.1900–3000
 
 ex 4303.1000
 
+ex 4303.9000
+
 Pekarileder und -häute
 Leder und Häute von anderen Wildtieren, ausgenommen solche
 von Rehen, Rothirschen, Elchen und Rentieren
@@ -614,6 +609,8 @@ ausgenommen solche von Schafen, Lämmern, Ziegen, Zickeln,
 Kälbern, Fohlen, Kaninchen, Nerzen, Waschbären, Marderhunden, Nutria, Bisam, Bibern, Rotfüchsen und Farmfüchsen
 (unter anderem Polarfuchs) sowie von Rehen, Rothirschen,
 Elchen und Rentieren
+Waren aus Pelzfellen (andere als Bekleidung und Bekleidungszubehör), ausgenommen solche von Schafen, Lämmern,
+Ziegen, Zickeln, Kälbern, Fohlen, Kaninchen, Nerzen, Waschbären, Marderhunden, Nutria, Bisam, Rotfüchsen und Farmfüchsen (unter anderem Polarfuchs) sowie von Rehen, Rothirschen, Elchen und Rentieren
 
 9
 
@@ -624,13 +621,6 @@ Natur- und Heimatschutz
 Zolltarifnummer
 
 Warenbezeichnung
-
-ex 4303.9000
-
-Waren aus Pelzfellen (andere als Bekleidung und Bekleidungszubehör), ausgenommen solche von Schafen, Lämmern,
-Ziegen, Zickeln, Kälbern, Fohlen, Kaninchen, Nerzen, Waschbären, Marderhunden, Nutria, Bisam, Rotfüchsen und Farmfüchsen (unter anderem Polarfuchs) sowie von Rehen, Rothirschen, Elchen und Rentieren
-Wolle von Vikunja, Guanaco, Saiga-Antilope oder
-Tibetantilope (Shahtoosh)
 
 ex 5102.1900;
 5103.1000–2000;
@@ -656,42 +646,53 @@ ex 5102.1900;
 6205.9020; 6206.2010,
 2090; 6209.9020;
 6214.2000
-Schuhe und Hüte aus Elefanten-, Flusspferd-, Pekari-, Vogel-,
 ex 6403.1900–9993;
-6405.1000; 6406.1000; Reptil- oder Lurchenleder; aus Pelzfellen geschützter Tiere
+6405.1000; 6406.1000;
 6504.0000;
 6506.9910–9990
 ex 6602.0000
-Spazierstöcke, Sitzstöcke, Peitschen oder ähnliche Waren aus
-oder in Verbindung mit Elfenbein oder Reptilleder
+
+Wolle von Vikunja, Guanaco, Saiga-Antilope oder
+Tibetantilope (Shahtoosh)
+
 ex 6603.2000–9000
-Teile, Ausstattungen und Zubehör für Waren der Nr. 6602 aus
-oder in Verbindung mit Elfenbein oder Reptilleder
 ex 6701.0000
-Vogelbälge und andere Vogelteile, ausgenommen von Hausgeflügel und afrikanischen Straussen
 ex 7101.1000
-Perlen aus der Fechterschnecke (Queen conch, Strombus gigas)
 ex 7113.1100–2000;
-Bijouterie und Juwelierwaren sowie Teile davon in Verbindung
 7114.1110;
-mit Blauen Korallen, Schwarzen Korallen, Steinkorallen, Roten
 7117.1100–9000
-Korallen (Corallium elatius, C. japonicum, C. konjoi,
-C. secundum) sowie verschiedenen anderen Korallenarten
 ex 8211; 8212.1000;
-Besteck und Messerschmiedewaren in Verbindung mit Elfenbein, Nashornhorn oder Schildpatt
 8214.1000; 8215
 ex 9003.1900–9000
-Fassungen für Brillen oder für ähnliche Waren und Teile davon
-aus oder in Verbindung mit Schildpatt
 ex 9004.1000–9000
-Brillen und ähnliche Waren aus oder in Verbindung mit Schildpatt
-Uhrmacherwaren in Verbindung mit Schildpatt, Elfenbein,
 ex 9101; 9102; 9103;
-Reptilienleder
 9105.2100–9900
+ex 9113.1000; 9113.2000
 
 10
+
+Schuhe und Hüte aus Elefanten-, Flusspferd-, Pekari-, Vogel-,
+Reptil- oder Lurchenleder; aus Pelzfellen geschützter Tiere
+Spazierstöcke, Sitzstöcke, Peitschen oder ähnliche Waren aus
+oder in Verbindung mit Elfenbein oder Reptilleder
+Teile, Ausstattungen und Zubehör für Waren der Nr. 6602 aus
+oder in Verbindung mit Elfenbein oder Reptilleder
+Vogelbälge und andere Vogelteile, ausgenommen von Hausgeflügel und afrikanischen Straussen
+Perlen aus der Fechterschnecke (Queen conch, Strombus gigas)
+Bijouterie und Juwelierwaren sowie Teile davon in Verbindung
+mit Blauen Korallen, Schwarzen Korallen, Steinkorallen, Roten
+Korallen (Corallium elatius, C. japonicum, C. konjoi,
+C. secundum) sowie verschiedenen anderen Korallenarten
+Besteck und Messerschmiedewaren in Verbindung mit Elfenbein, Nashornhorn oder Schildpatt
+Fassungen für Brillen oder für ähnliche Waren und Teile davon
+aus oder in Verbindung mit Schildpatt
+Brillen und ähnliche Waren aus oder in Verbindung mit Schildpatt
+Uhrmacherwaren in Verbindung mit Schildpatt, Elfenbein,
+Reptilienleder
+Uhrenarmbänder in Verbindung mit Blauen Korallen,
+Schwarzen Korallen, Steinkorallen, Roten Korallen (Corallium
+elatius, C. japonicum, C. konjoi, C. secundum) sowie
+verschiedenen anderen Korallenarten
 
 453.1
 
@@ -701,12 +702,8 @@ Zolltarifnummer
 
 Warenbezeichnung
 
-ex 9113.1000; 9113.2000
+ex 9113.9000
 
-Uhrenarmbänder in Verbindung mit Blauen Korallen,
-Schwarzen Korallen, Steinkorallen, Roten Korallen (Corallium
-elatius, C. japonicum, C. konjoi, C. secundum) sowie
-verschiedenen anderen Korallenarten
 Uhrenarmbänder in Verbindung mit Elefanten-, Pekari-,
 Vogel-, Reptil- oder Lurchenleder, Blauen Korallen, Schwarzen
 Korallen, Steinkorallen, Roten Korallen (Corallium elatius,
@@ -720,8 +717,6 @@ Schlaginstrumente in Verbindung mit Häuten von CITES-Arten
 Spieldosen in Verbindung mit Elfenbein oder Schildpatt
 Klaviaturteile in Verbindung mit Elfenbein oder Schildpatt
 Waffen in Verbindung mit Elfenbein oder Schildpatt
-
-ex 9113.9000
 
 ex 9201.1000–9000
 ex 9202.9000
@@ -752,6 +747,8 @@ ex 9614.0010
 ex 9615.1900
 ex 9701.9090
 ex 9703.0090
+ex 9705.0000
+ex 9706.0000
 
 Sitzmöbel in Verbindung mit Häuten oder Fellen von
 CITES-Arten (z.B. Zebra)
@@ -778,23 +775,14 @@ aus oder in Verbindung mit Schildpatt
 Collagen aus Federn von Wildvögeln oder Teilen von CITESArten
 Bildhauererzeugnisse aus oder in Verbindung mit Elfenbein
 oder Walknochen
+zoologische Sammlungen oder Sammlungsstücke von CITESArten
+Antiquitäten in Verbindung mit Produkten von CITES-Arten
 
 11
 
 453.1
 
 Natur- und Heimatschutz
-
-Zolltarifnummer
-
-Warenbezeichnung
-
-ex 9705.0000
-
-zoologische Sammlungen oder Sammlungsstücke von CITESArten
-Antiquitäten in Verbindung mit Produkten von CITES-Arten
-
-ex 9706.0000
 
 2 Pflanzen und Erzeugnisse pflanzlicher Herkunft
 Zolltarifnummer
@@ -844,17 +832,6 @@ spp., Ceratozamia spp.)
 ex 0714.9020–9080
 Wurzeln und Knollen von Erdorchideen (Salep) (Orchis spp.,
 Orchidaceae spp.)
-
-12
-
-453.1
-
-CITES-Kontrollverordnung
-
-Zolltarifnummer
-
-Warenbezeichnung
-
 2.2.2 Samen von Zierpflanzen, die dem CITES unterstehen
 ex 1209.3000
 insbesondere Arten nach Anhang I CITES, namentlich bestimmte Kakteen (z.B. Ariocarpus spp., Turbinicarpus spp., Uebelmannia spp.), Palmen (nur Chrysalidocarpus decipiens), bestimmte Palmfarne oder Cycadeen (z.B. Encephalartos spp.,
@@ -866,6 +843,17 @@ Araukarie oder Andentanne (Araucaria araucana)
 2.2.3 Andere pflanzliche Erzeugnisse
 ex 1404.9080
 Arten nach Anhang III CITES, Nüsse, Seychellennüsse (Lodoiceae maldivica) mit Ursprung Seychellen
+
+12
+
+453.1
+
+CITES-Kontrollverordnung
+
+Zolltarifnummer
+
+Warenbezeichnung
+
 2.3 Medizinal- und Aromapflanzen
 2.3.1 Unverarbeitete Wurzeln und Pflanzenteile zu Zwecken der Medizin
 ex 1211.2000
@@ -886,12 +874,12 @@ T. globosa, T. floridana]), Frühlings-Adonis (Adonis vernalis),
 Goldsiegelwurzel oder Kanadischem Gelbwurz (Hydrastis
 canadensis), Guajakholz oder Lignum-Vitae oder Palo Santo
 oder Guaïac oder Guayacol (Guaiacum spp., Bulnesia sarmientoi), Himalaya-Maiapfel (Podophyllum hexandrum), Indischer
-Kostuswurzel (Saussurea costus), Indischer Narde (Nardostachys grandiflora), Königin der Nacht (Selenicereus = Cereus
-grandiflorus), Orchideen (z.B. Bletilla striata, Dendrobium
-spp., Gastrodia elata; ausgenommen Früchte von Vanilla spp.),
-Peyote (Lophophora williamsii), Picorhiza kurroa, Rotsandelholzbaum oder Padouk oder Kaliaturholzbaum (Pterocarpus
-santalinus), San Pedro (Trichocereus = Echinopsis pachanoi),
-Schlangenholz (Rauvolfia serpentina), Schneeglöckchen
+Kostuswurzel (Saussurea costus), Indischer Narde (Nardostachys grandiflora), Königin der Nacht (Selenicereus =
+Cereus grandiflorus), Orchideen (z.B. Bletilla striata, Dendrobium spp., Gastrodia elata; ausgenommen Früchte von Vanilla
+spp.), Peyote (Lophophora williamsii), Picorhiza kurroa,
+Rotsandelholzbaum oder Padouk oder Kaliaturholzbaum
+(Pterocarpus santalinus), San Pedro (Trichocereus = Echinopsis
+pachanoi), Schlangenholz (Rauvolfia serpentina), Schneeglöckchen
 (Galanthus spp.), Vegetabilischem Lamm (Cibotium barometz),
 Venus-Fliegenfalle (Dionaea muscipula), Wüstenginseng
 (Cistanche deserticola)
@@ -899,17 +887,6 @@ ex 1301.9080
 Guajakharz (Guaiacum spp., Bulnesia sarmientoi),
 Kap-Aloe-Harz (Aloe ferox, Aloe spp.; betrifft nicht Aloe vera =
 A. barbadensis)
-
-13
-
-453.1
-
-Zolltarifnummer
-
-Natur- und Heimatschutz
-
-Warenbezeichnung
-
 2.3.2 Pflanzensäfte und -auszüge
 ex 1302.1900
 Afrikanisches Sandelholz (Osyris lanceolata), Kap-Aloe-Saft
@@ -922,8 +899,19 @@ T. sumatrana; betrifft nicht die Himalaya-Eibe [Taxus wallichiana] sowie europä
 baccata, T. brevifolia, T. canadensis, T. globosa, T. floridana]),
 Extrakt von Guajakholz (Guajacum spp.), Extrakt von Rotsandelholzbaum oder Padouk oder Kaliaturholzbaum (Pterocarpus
 santalinus)
+
+13
+
+453.1
+
+Zolltarifnummer
+
 2.3.3 Candelillawachs
 ex 1521.1091; 1521.1092
+
+Natur- und Heimatschutz
+
+Warenbezeichnung
 
 Euphorbia antisyphilitica (ausgenommen Produkte, die verpackt
 und versandfertig für den Einzelhandel sind)
@@ -948,8 +936,8 @@ sarmientoi), Rotsandelholzbaum oder Padouk oder Kaliaturholzbaum (Pterocarpus sa
 Holz, Furniere, Holzrahmen für Bilder etc., Bauschreiner- und Zimmermannsarbeiten wie
 Fenster, Türen und deren Rahmen, Pfosten und Balken, zusammengesetzte Fussbodenplatten,
 Schindeln etc.
-ex 4403.1010; 4403.1090
 Arten nach Ziffer 3 dieses Anhangs
+ex 4403.1010; 4403.1090
 4403.2010; 4403.2020;
 4403.2099
 4403.4900
@@ -963,17 +951,6 @@ Arten nach Ziffer 3 dieses Anhangs
 4407.9911; 4407.9919;
 4407.9990
 4408.1000
-
-14
-
-453.1
-
-CITES-Kontrollverordnung
-
-Zolltarifnummer
-
-Warenbezeichnung
-
 4408.3900
 4408.9000
 4409.1000
@@ -991,6 +968,17 @@ Warenbezeichnung
 4419.0000
 4420.1000–9000
 4421.1000–9000
+
+14
+
+453.1
+
+CITES-Kontrollverordnung
+
+Zolltarifnummer
+
+Warenbezeichnung
+
 2.4.3 Griffe und Stiele für Werkzeuge, Besen, Bürsten
 ex 4417.0000
 Ramin (Gonystylus spp.)
@@ -1013,7 +1001,8 @@ Brasilianischem Rosenholz oder Jacaranda (Dalbergia nigra)
 Schlaginstrumente, z.B. Kastagnetten, Marimbas und
 Xylophone, mit Macacauba (Platymiscium pleiostachyum), Rio
 Palisander oder Brasilianischem Rosenholz oder Jacaranda
-(Dalbergia nigra), sowie Regenhölzer aus Kakteenholz (Trichocereus = Echinopsis spp., Eulychnia spp.)
+(Dalbergia nigra), sowie Regenhölzer aus Kakteenholz
+(Trichocereus = Echinopsis spp., Eulychnia spp.)
 Stangen, vorgesägt aus Fernambuk- oder Pernambuco-Holz oder
 Pau-Brasil oder Brazilwood (Caesalpinia echinata), zur Anfertigung von Bogen für Streichinstrumente
 
@@ -1021,13 +1010,6 @@ Pau-Brasil oder Brazilwood (Caesalpinia echinata), zur Anfertigung von Bogen fü
 ex 9302.0000
 Griffe für Gewehre und Revolver aus Rio Palisander oder Brasi9305.1000; 9305.2000
 lianischem Rosenholz oder Jacaranda (Dalbergia nigra)
-
-15
-
-453.1
-
-Zolltarifnummer
-
 2.4.6 Möbel
 ex 9401.3010; 9401.3099
 9401.4090
@@ -1036,21 +1018,6 @@ ex 9401.3010; 9401.3099
 
 2.4.7 Spielzeug, Spiele
 ex 9503.0090
-
-ex 9504.9000
-
-2.4.8 Verschiedene Waren
-ex 9602.0010
-ex 9603.2922
-ex 9603.3010; 9603.3090
-2.5 Sammlungsstücke
-ex 9705.0000
-
-16
-
-Natur- und Heimatschutz
-
-Warenbezeichnung
 
 Afrikanisches Stinkholz oder Pygeum (Prunus africana),
 Almendro (Dipteryx panamensis mit Ursprung Costa Rica und
@@ -1071,8 +1038,29 @@ Musikspielzeug, aus Kakteenholz (Trichocereus = Echinopsis
 spp., Eulychnia spp.) oder in Verbindung mit Rio Palisander
 oder Brasilianischem Rosenholz oder Jacaranda (Dalbergia
 nigra) oder Macacauba (Platymiscium pleiostachyum)
+
+15
+
+453.1
+
+Natur- und Heimatschutz
+
+Zolltarifnummer
+
+Warenbezeichnung
+
+ex 9504.9000
+
 Waren dieser Nummer, insbesondere Kegelspiele oder Bowlingzubehör, aus oder in Verbindung mit Mexikanischem oder
 Honduras-Mahagoni (Swietenia humilis) oder Ramin (Gonystylus spp.)
+
+2.4.8 Verschiedene Waren
+ex 9602.0010
+ex 9603.2922
+ex 9603.3010; 9603.3090
+2.5 Sammlungsstücke
+ex 9705.0000
+
 Schnitzereien aus Adlerholz oder Agarholz (Aquilaria spp. und
 Gyrinops spp.) sowie aus Arten nach Anhang III CITES, Seychellennüsse (Lodoiceae maldivica mit Ursprung Seychellen)
 Bürsten mit Fassung aus Edelholz: Rio Palisander oder
@@ -1081,10 +1069,6 @@ Besen und Bürsten sowie Pinsel mit Griff aus Ramin
 (Gonystylus spp.)
 Sammlungen oder botanische Sammlungsstücke,
 die dem CITES unterstehen
-
-453.1
-
-CITES-Kontrollverordnung
 
 3 Arten, die unter Ziffer 2.4.2 fallen
 Ziffer 2.4.2 umfasst die folgenden Arten:
@@ -1131,7 +1115,8 @@ Agarholz: siehe Adlerholz
 Alerce, Alerchholz, Patagonische
 Zypresse
 Alerchholz: siehe Alerce
-Almendro, Almendro de montaña
+
+16
 
 Pericopsis elata
 (= Afrormosia elata)
@@ -1147,7 +1132,26 @@ I
 
 Fitzroya cupressoides
 
+453.1
+
+CITES-Kontrollverordnung
+
+Handelsnamen
+
+Wissenschaftlicher Name
+
+CITES-Anhang und
+betroffene
+Populationen
+
+Almendro, Almendro de montaña
+
 Dipteryx panamensis
+
+III
+(Populationen
+von Costa Rica
+und Nicaragua)
 
 Amazonas-Mahagoni: siehe Mahagony
 Amerikanischer Mahagoni: siehe Mahagony
@@ -1165,32 +1169,21 @@ Black Rosewood: siehe Rosenholz/Rosewood
 Bois de rose: siehe Rosenholz/Rosewood
 Brasilianisches Rosenholz: siehe Palisander
 Brazil wood: siehe Pernambuco-Holz
-
-III
-(Populationen
-von Costa Rica
-und Nicaragua)
-
-I
-
-I
-
-17
-
-453.1
-
-Handelsnamen
-
 Cedrela: siehe Cedro
 Cedro
+Cedrela fissilis
 Cedro, Cedro Batata, Cedro
 Blanco, Cedro Branco, Cedro
 Colorado, Cedro Misionero,
 Cedro Rosdao, Cedro Vermelho
+Cedrela lilloi
 Cedro Bayo, Cedro Coya, Cedro
 De Altura, Cedro Del Cerro,
-Cedro De Tucumán, Cedro Peludo, Cedro Salteno, Cedro Vírgen
+Cedro De Tucumán, Cedro
+Peludo, Cedro Salteno, Cedro
+Vírgen
 Cedro, Cedrela, Andenzeder,
+Cedrela odorata
 Westindische Zeder, Wohlriechender Cedrobaum
 
 Chilenische Zeder
@@ -1198,44 +1191,44 @@ Chinesische Eibe: siehe Eiben
 Cocobolo: siehe Rosenholz/Rosewood
 Ebenholz
 
+Pilgerodendron uviferum
+
+Diospyros spp.
+
+I
+
+I
+
+III
+(Population von
+Bolivien)
+III
+(Population von
+Bolivien)
+III
+(Populationen
+von Bolivien,
+Brasilien, Guatemala, Kolumbien und Peru)
+I
+
+II
+(Population von
+Madagaskar)
+
 Echter Mahagoni: siehe Mahagony
 Eiben
-Chinesische Eibe
+
+17
+
+453.1
+
+Handelsnamen
 
 Natur- und Heimatschutz
 
 Wissenschaftlicher Name
 
-CITES-Anhang und
-betroffene
-Populationen
-
-Cedrela fissilis
-
-III
-(Population von
-Bolivien)
-
-Cedrela lilloi
-
-III
-(Population von
-Bolivien)
-
-Cedrela odorata
-
-III
-(Populationen
-von Bolivien,
-Brasilien,
-Guatemala,
-Kolumbien und
-Peru)
-I
-
-Pilgerodendron uviferum
-
-Diospyros spp.
+Chinesische Eibe
 
 Taxus chinensis
 inkl. alle subspezifischen
@@ -1254,55 +1247,21 @@ Taxus sumatrana
 inkl. alle subspezifischen
 Unterarten
 Fernambuk-Holz: siehe Pernambuco-Holz
+Fraxinus
+Fraxinus mandshurica
+
 Fu-Eibe: siehe Eiben
 Gateado-Mahagonibaum: siehe Mahagony
 Gavilan
 Oreomunnea pterocarpa
 (= Engelhardia pterocarpa)
 Guajakholz, Argentine Lignum Vitae, Guaiacum spp.
-
-18
-
-II
-(Population von
-Madagaskar)
-
-II
-
-II
-
-II
-
-II
-
-II
-II
-
-453.1
-
-CITES-Kontrollverordnung
-
-Handelsnamen
-
-Wissenschaftlicher Name
-
-CITES-Anhang und
-betroffene
-Populationen
-
 Lignum-Vitae, Palo Santo, Pockholz
 Guatemala-Tanne
-Guayacol, Palo Santo, Paraguay
-Lignum Vitae
-
 Abies guatemalensis
+Guayacol, Palo Santo, Paraguay
 Bulnesia sarmientoi
-
-I
-II
-(Population von
-Argentinien)
-
+Lignum Vitae
 Honduras-Mahagoni: siehe Mahagony
 Honduras-Palisander: siehe Palisander
 Honduras Rosewood: siehe Palisander
@@ -1314,16 +1273,66 @@ Lignum-Vitae: siehe Guajakholz
 Macacauba
 Platymiscium pleiostachyum
 Mahagony, Mahogany
-Mahagony, Gateado-MahaSwietenia humilis
-gonibaum, Honduras-Mahagoni,
+Swietenia humilis
+Mahagony, Gateado-Mahagonibaum, Honduras-Mahagoni,
 (= S. bijuga, S. cirrhata)
 Mexikanischer Mahagoni
+
+18
+
+CITES-Anhang und
+betroffene
+Populationen
+
+II
+
+II
+
+II
+
+II
+
+III
+(Population von
+Russland)
+
+II
+II
+I
+II
+(Population von
+Argentinien)
+
+II
+II
+
+453.1
+
+CITES-Kontrollverordnung
+
+Handelsnamen
+
 Mahagony, Amazonas-Mahagoni,
-Swietenia macrophylla
 Amerikanischer Mahagoni
+
+Wissenschaftlicher Name
+
+CITES-Anhang und
+betroffene
+Populationen
+
+Swietenia macrophylla
 (= S. candollei, S. krukovii,
 S. belizensis,
-S. m. var. marabaensis)
+S. m. var. Marabaensis)
+
+II
+(neotropische
+Populationen
+[Mittel- und
+Südamerika])
+II
+
 Mahagony, Echter Mahagoni,
 Kuba-Mahagoni, Westindischer
 Mahagoni
@@ -1347,39 +1356,14 @@ Honduras-Palisander, Honduras
 Dalbergia stevensonii
 Rosewood, palissandre du
 Honduras
-Rio-Palisander,
+Rio-Palisander, Brasilianisches
 Dalbergia nigra
-Brasilianisches Rosenholz, Jacaranda
+Rosenholz, Jacaranda
 Thailändisches Palisander
 Dalbergia cochinchinensis
-
-II
-II
-II
-(neotropische
-Populationen
-[Mittel- und
-Südamerika])
-II
-
-III
-(Population von
-Nepal)
-
-II
-II
-I
-II
-
-19
-
-453.1
-
-Handelsnamen
-
-Natur- und Heimatschutz
-
-Wissenschaftlicher Name
+Dalbergia grenadillo
+Dalbergia retusa
+Dalberiga tucurensis
 
 Palissandre cocobolo: siehe Rosenholz/Rosewood
 Palissandre du Honduras: siehe Palisander
@@ -1395,12 +1379,55 @@ Pino del Cerro: siehe Pinoholzbaum
 Pinoholzbaum, Pino del Cerro
 Podocarpus parlatorei
 (= P. angustifolia)
+
+III
+(Population von
+Nepal)
+
+II
+II
+I
+II
+II
+II
+III
+(Population von
+Nicaragua)
+
+II
+
+I
+
+19
+
+453.1
+
+Natur- und Heimatschutz
+
+Handelsnamen
+
+Wissenschaftlicher Name
+
+CITES-Anhang und
+betroffene
+Populationen
+
 Pinus
+
 Pinus koraiensis
 
+III
+(Population von
+Russland)
+II
+
 Piquia
+Caryocar costaricense
 Pockholz: siehe Guajakholz
 Pygeum: siehe Afrikanisches Stinkholz
+Quercus
+Quercus mongolica
+
 Ramin
 Rio-Palisander: siehe Palisander
 Rosenholz/Rosewood
@@ -1408,19 +1435,11 @@ Black Rosewood, Cocobolo,
 Nicaraguan Rosewood, palissandre cocobolo
 Panamanian Rosewood, Cocobolo
 
-II
-
-I
-
-Caryocar costaricense
+Gonystylus spp.
 
 III
 (Population von
 Russland)
-II
-
-Gonystylus spp.
-
 II
 
 Dalbergia retusa
@@ -1454,12 +1473,10 @@ M. hodgsonii, M. candolii
 var. obovata)
 Teak: siehe Afromosia
 Westindischer Mahagoni: siehe Mahagony
+Westindische Zeder: siehe Cedro
+Wohlriechender Cedrobaum: siehe Cedro
 
 20
-
-CITES-Anhang und
-betroffene
-Populationen
 
 III
 (Population von
@@ -1468,23 +1485,6 @@ Nepal)
 453.1
 
 CITES-Kontrollverordnung
-
-Handelsnamen
-
-Wissenschaftlicher Name
-
-CITES-Anhang und
-betroffene
-Populationen
-
-Westindische Zeder: siehe Cedro
-Wohlriechender Cedrobaum: siehe Cedro
-
-21
-
-453.1
-
-Natur- und Heimatschutz
 
 Anhang 2
 (Art. 2)
@@ -1543,15 +1543,15 @@ Spix-Ara
 3. Reptilien (Reptilia)
 Crocodylus siamensis
 
-22
-
 Siamkrokodil
+
+21
 
 453.1
 
-CITES-Kontrollverordnung
+Natur- und Heimatschutz
 
-Anhang 3
+Anhang 313
 (Art. 3)
 
 Tiere und Pflanzen, Teile und Erzeugnisse,
@@ -1560,97 +1560,113 @@ Land
 
 Tier, Pflanze, Erzeugnis
 
-Notifikation13
+Notifikation14
 
-Afghanistan
+Äquatorialguinea
 
-alle kommerziellen Ein-, Ausund Wiederausfuhren
 Psittacus erithacus
-Chamaeleo feae
+Trioceros feae
 Prunus africana
 Falco cherrug
 
-Nr. 2013/018 (17. Mai 2013)
-
-Myrmecophila tibicinis
-Pandinus imperator
-alle kommerziellen Ein-,
-Aus- und Wiederausfuhren
-Pericopsis elata
-
-Nr. 2012/059 (25. Sept. 2012)
-Nr. 2013/013 (2. Mai 2013)
-Nr. 2013/019 (17. Mai 2013)
-
-Äquatorialguinea
+Nr.
+2014/039 (12. Aug. 2014)
 
 Bahrain
 (Nicht-Vertragsstaat)
 Belize
+
+Myrmecophila tibicinis
+
 Benin
-Dschibuti
+
+Pandinus imperator
+
 Elfenbeinküste
 (Côte d’Ivoire)
+
+Pericopsis elata
+
+Ghana
 Grenada
+
+Pandinus imperator
+Strombus gigas
+
 Guinea
+
+Balearica pavonina
+
 Haiti (Nicht-Vertragsstaat)
-Iran
+
+Strombus gigas
+
 Kamerun
+
+Hippopotamus amphibius
+
 Kasachstan
+
+Huso huso
+
 Komoren
+
+Phelsuma comorensis;
+Phelsuma v-nigra
+
 Kongo
 (Demokratische Republik)
+
+Poicephalus robustus;
+Stigmochelys pardalis
+
 Laos
 
-Lesotho
-
-13
-
-Nr. 2012/059 (25. Sept. 2012)
-
-Nr. 2012/059 (25. Sept. 2012)
-
-Nr. 2012/059 (25. Sept. 2012)
-
-Strombus gigas
-Nr. 2012/059 (25. Sept. 2012)
-Nr. 2013/017 (16. Mai 2013)
-alle kommerziellen Ein-,
-Aus- und Wiederausfuhren
-Strombus gigas
-Nr. 2012/059 (25. Sept. 2012)
-Huso huso
-Nr. 2013/013 (2. Mai 2013)
-Hippopotamus amphibius
-Nr. 2012/059 (25. Sept. 2012)
-Huso huso
-Nr. 2013/013 (2. Mai 2013)
-Phelsuma comorensis;
-Nr. 2012/059 (25. Sept. 2012)
-Phelsuma v-nigra
-Poicephalus robustus;
-Nr. 2012/059 (25. Sept. 2012)
-Stigmochelys (früher
-Geochelone) pardalis
-Nr. 2012/059 (25. Sept. 2012)
 Cuora galbinifrons
 Heosemys annandalii
 Heosemys grandis
 Naja spp. (= N. atra, N. kaouthia,
 N. siamensis)
 Dendrobium nobile
-alle kommerziellen Ein-,
-Nr. 2013/020 (17. Mai 2013)
-Aus- und Wiederausfuhren
 
+13
+14
+
+22
+
+Nr.
+2014/039 (12. Aug. 2014)
+Nr.
+2014/039 (12. Aug. 2014)
+Nr.
+2014/039 (12. Aug. 2014)
+Nr.
+2014/039 (12. Aug. 2014)
+Nr. 2014/039 (12. Aug. 2014)
+Nr.
+2014/039 (12. Aug. 2014)
+Nr.
+2014/039 (12. Aug. 2014)
+Nr.
+2014/039 (12. Aug. 2014)
+Nr.
+2014/039 (12. Aug. 2014)
+Nr.
+2014/039 (12. Aug. 2014)
+Nr.
+2014/039 (12. Aug. 2014)
+Nr.
+2014/039 (12. Aug. 2014)
+Nr. 2014/039 (12. Aug. 2014)
+
+Fassung gemäss Ziff. I Abs. 2 der V des BLV vom 11. Nov. 2014, in Kraft seit
+1. Dez. 2014 (AS 2014 3813)
 Die Notifikationen sind einsehbar auf den Internetseiten des CITES-Sekretariats:
 www.cites.org > Français > Documents > Notifications aux Parties.
 
-23
-
 453.1
 
-Natur- und Heimatschutz
+CITES-Kontrollverordnung
 
 Land
 
@@ -1659,15 +1675,28 @@ Tier, Pflanze, Erzeugnis
 Madagaskar
 
 Coracopsis vasa;
-Nr. 2012/059 (25. Sept. 2012)
-Calumma spp. (früher
-Chamaeleo spp.) und Furcifer
-spp. (früher Chamaeleo spp.)
+
+Mali
+Mosambik
+
+Niger
+Russland
+Ruanda
+Salomoninseln
+
+Sudan
+Südsudan
+Tansania
+
+Notifikation14
+
+Nr.
+2014/039 (12. Aug. 2014)
+Calumma spp. und Furcifer spp. Nr. 2014/039 (12. Aug. 2014)
 (ausgenommen
 C. andringitraense, C. boettgeri,
-C. brevicorne, C. fallax,
-C. gallus, C. gastrotaenia,
-C. glawi, C. globifer,
+C. brevicorne, C. crypticum,
+C. fallax, C. gallus, C. gastrotaenia, C. glawi, C. globifer,
 C. guillaumeti, C. malthe,
 C. marojezense, C. nausutum,
 C. oshaughnessyi, C. parsonii,
@@ -1677,117 +1706,100 @@ F. lateralis, F. minor,
 F. oustaleti, F. pardalis,
 F. petteri, F. rhinoceratus,
 F. verrucosus und F. willsii)
-Phelsuma spp. (ausgenommen
+Phelsuma spp. (ausgenommen Nr. 2014/039 (12. Aug. 2014)
 P. grandis, P. kochi, P. laticauda,
 P. lineata, P. madagascariensis
 und P. quadriocellata)
-Crocodylus niloticus
-Nr. 2010/015 (17. Juni 2010)
 Poicephalus robustus
-Nr. 2012/059 (25. Sept. 2012)
+Nr.
 Uromastyx dispar
-alle kommerziellen Ein-,
-Nr. 2004/055 (30. Juli 2004)
-Aus- und Wiederausfuhren
-Nr. 2012/059 (25. Sept. 2012)
-Cordylus tropidosternum
+2014/039 (12. Aug. 2014)
 Cordylus mossambicus
+Nr.
+Cordylus tropidosternum
+2014/039 (12. Aug. 2014)
 Hippopotamus amphibius
-Cycadaceae, Stangeriaceae und
+Nr. 2014/039 (12. Aug. 2014)
+Cycadaceae, Stangeriaceae und Nr. 2014/039 (12. Aug. 2014)
 Zamiaceae
-Rauvolfia serpentina
-Nr. 2012/059 (25. Sept. 2012)
 Chamaeleo africanus
-Nr. 2012/059 (25. Sept. 2012)
+Nr.
+2014/039 (12. Aug. 2014)
 Huso huso
-Nr. 2013/013 (2. Mai 2013)
+Nr.
+2014/039 (12. Aug. 2014)
 Balearica regulorum
-Nr. 2013/013 (2. Mai 2013)
+Nr.
+2014/039 (12. Aug. 2014)
 Corucia zebrata
-Nr. 2012/059 (25. Sept. 2012)
+Nr.
 Ornithoptera urvillianus
+2014/039 (12. Aug. 2014)
 Ornithoptera victoriae
-Nr. 2008/041 (3. Juli 2008)
-alle Ein-, Aus- und Wiederausfuhren
-Nr. 2006/074 (14. Dez. 2006)
-Nr. 2004/055 (30. Juli 2004)
 Balearica pavonina
-Nr. 2013/013 (2. Mai 2013)
+Nr.
+2014/039 (12. Aug. 2014)
 Balearica pavonina
-Nr. 2013/013 (2. Mai 2013)
+Nr.
+2014/039 (12. Aug. 2014)
+Agapornis fischeri
+Nr.
+2014/039 (12. Aug. 2014)
+Malacochersus tornieri
+Nr. 2014/039 (12. Aug. 2014)
+Erlaubt ist der Handel mit Exemplaren, die in Einrichtungen
+erzeugt wurden, für die zwischen
 
-Mali
-Mauretanien
-Mosambik
-
-Myanmar
-Niger
-Russland
-Ruanda
-Salomoninseln
-
-Somalia
-
-Sudan
-Südsudan
-
-24
-
-Notifikation
+23
 
 453.1
-
-CITES-Kontrollverordnung
 
 Land
 
-Tier, Pflanze, Erzeugnis
-
-Tansania
-
-Agapornis fischeri
-Nr. 2012/059 (25. Sept. 2012)
-Malacochersus tornieri
-Erlaubt ist der Handel mit Exemplaren, die in Einrichtungen
-erzeugt wurden, für die zwischen
-der CITES-Vollzugsbehörde und
-dem CITES-Sekretariat eine
-jährliche Ausfuhrquote vereinbart
-wird.
-Prunus africana
-Balearica regulorum
-Nr. 2013/013 (2. Mai 2013)
-Poicephalus robustus
-Nr. 2012/059 (25. Sept. 2012)
-Pandinus imperator
-Nr. 2013/013 (2. Mai 2013)
-Hippocampus kuda
-Nr. 2013/013 (2. Mai 2013)
-
 Togo
+
 Vietnam
 
-Notifikation
-
-25
-
-453.1
+24
 
 Natur- und Heimatschutz
 
+Tier, Pflanze, Erzeugnis
+
+Notifikation14
+
+der CITES-Vollzugsbehörde und
+dem CITES-Sekretariat eine
+jährliche Ausfuhrquote vereinbart wird.
+Prunus africana
+Nr. 2014/039 (12. Aug. 2014)
+Balearica regulorum
+Nr.
+2014/039 (12. Aug. 2014)
+Poicephalus robustus
+Nr.
+2014/039 (12. Aug. 2014)
+Pandinus imperator
+Nr.
+2014/039 (12. Aug. 2014)
+Hippocampus kuda
+Nr.
+2014/039 (12. Aug. 2014)
+
+CITES-Kontrollverordnung
+
+453.1
 Anhang 4
 (Art. 8)
 
 Kategorien von Exemplaren,
 für deren Einfuhr Dauerbewilligungen erteilt werden
 
-14
-
-26
+15
 
 1.
 
-Pelze und Felle von Tierarten nach den Anhängen II und III CITES14 und
+Pelze und Felle von Tierarten nach den Anhängen II und III CITES15 und
 aus diesen Pelzen und Fellen hergestellte Waren;
 
 2.
@@ -1810,14 +1822,20 @@ conch, Strombus gigas) nach den Anhängen II und III CITES.
 
 SR 0.453
 
-CITES-Kontrollverordnung
+25
 
 453.1
+
+Natur- und Heimatschutz
+
 Anhang 5
 (Art. 11)
 
 Staaten, deren CITES-Vollzugsbehörden Daten
 des Informationssystems im Abrufverfahren einsehen können
+
+26
+
 1.
 
 Frankreich
@@ -1829,11 +1847,3 @@ Tschechische Republik
 3.
 
 Vereinigtes Königreich
-
-27
-
-453.1
-
-28
-
-Natur- und Heimatschutz

@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/602"
 title: "Ordinanza del DFI del 4 settembre 2013 sui controlli della circolazione delle specie di fauna e di flora protette (Ordinanza sui controlli CITES)"
 lang: "it"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-602-20141001-it-pdf-a.pdf"
+version: "2014-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20141201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-602-20141201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e di flora protette
 453.1
 
 (Ordinanza sui controlli CITES)
-del 4 settembre 2013 (Stato 1° ottobre 2014)
+del 4 settembre 2013 (Stato 1° dicembre 2014)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 2, 9 capoverso 2, 10 capoverso 3, 11 capoversi 2 e 3 e
@@ -370,8 +370,8 @@ Pesce napoleone (Cheilinus undulatus)
 Anguilla (Anguilla anguilla)
 Tutte le specie di storioni (Acipenseriformes) e Arapaima gigas
 
-Aggiornato dal n. I dellʼO dellʼUSAV del 28 nov. 2013, in vigore dal 1° feb. 2014, i n.
-1.1 e 1.2 entrano in vigore il 1° ott. 2014 (RU 2013 4453).
+Aggiornato dal n. I dellʼO dellʼUSAV del 28 nov. 2013 (RU 2013 4453) e dal n. I cpv. 1
+dellʼO dellʼUSAV dellʼ11 nov. 2014, in vigore dal 1° dic. 2014 (RU 2014 3813).
 RS 0.453
 
 453.1
@@ -385,9 +385,9 @@ Designazione della merce
 ex 0301.9980
 
 Squalo martello smerlato (Sphyrna lewini), squalo martello
-(Sphyrna zygaena), squalo martello maggiore (Sphyrna mokkarran), smeriglio (Lamna nasus), mante (Manta spp.), pesce
+(Sphyrna zygaena), squalo martello maggiore (Sphyrna mokarran), smeriglio (Lamna nasus), mante (Manta spp.), pesce
 napoleone (Cheilinus undulatus), squalo gigante (Cetorhinus
-maximus), pesci sega (Pristidae spp.), squalo balena (Rhincodon typus), squalo bianco (Carcharodon carcharias) e squalo
+maximus), pesci sega (Pristidae spp.), squalo balena (Rhinocodon typus), squalo bianco (Carcharodon carcharias) e squalo
 longimano (Carcharhinus longimanus)
 Tridacnidi (Tridacnidae spp.)
 Strombi giganti (Queen conch, Strombus gigas)
@@ -424,9 +424,8 @@ Carne di anguilla (Anguilla anguilla)
 ex 0302.8100; 0303.8100
 Carne di: squalo martello smerlato (Sphyrna lewini), squalo
 martello (Sphyrna zygaena), squalo martello maggiore (Sphyrna
-mokkarran), smeriglio (Lamna nasus), squalo gigante (Cetorhinus maximus), squalo balena (Rhincodon typus), squalo bianco
-(Carcharodon carcharias) e squalo longimano (Carcharhinus
-longimanus)
+mokarran), smeriglio (Lamna nasus), squalo gigante (Cetorhinus maximus), pesci sega (Pristidae spp.), squalo balena (Rhinocodon typus), squalo bianco (Carcharodon carcharias) e
+squalo longimano (Carcharhinus longimanus)
 ex 0302.8200; 0303.8200
 Mante (Manta spp.)
 ex 0302.8910; 0303.8910
@@ -461,28 +460,32 @@ ex 0304.4990; 0304.5990;
 
 Carne di: squalo martello smerlato (Sphyrna lewini), squalo
 martello (Sphyrna zygaena), squalo martello maggiore
-(Sphyrna mokkarran), smeriglio (Lamna nasus), mante
+(Sphyrna mokarran), smeriglio (Lamna nasus), mante
 (Manta spp.), pesce napoleone (Cheilinus undulatus), squalo
 gigante (Cetorhinus maximus), pesci sega (Pristidae spp.),
-squalo balena (Rhincodon typus), squalo bianco
+squalo balena (Rhinocodon typus), squalo bianco
 (Carcharodon carcharias) e squalo longimano (Carcharhinus
 longimanus)
 Carne di: tutte le specie di storione (Acipenseriformes), Arapaima gigas, squalo martello smerlato (Sphyrna lewini), squalo
 martello (Sphyrna zygaena), squalo martello maggiore (Sphyrna
-mokkarran), smeriglio (Lamna nasus), mante (Manta spp.),
+mokarran), smeriglio (Lamna nasus), mante (Manta spp.),
 pesce napoleone (Cheilinus undulatus), squalo gigante (Cetorhinus maximus), pesci sega (Pristidae spp.), squalo balena
-(Rhincodon typus), squalo bianco (Carcharodon carcharias) e
+(Rhinocodon typus), squalo bianco (Carcharodon carcharias) e
 squalo longimano (Carcharhinus longimanus)
 Pinne di: squalo martello smerlato (Sphyrna lewini), squalo
 martello (Sphyrna zygaena), squalo martello maggiore (Sphyrna
-mokkarran), smeriglio (Lamna nasus), squalo gigante (Cetorhinus maximus), squalo balena (Rhincodon typus), squalo bianco
+mokarran), smeriglio (Lamna nasus), squalo gigante (Cetorhinus maximus), squalo balena (Rhinocodon typus), squalo bianco
 (Carcharodon carcharias) e squalo longimano (Carcharhinus
 longimanus)
 Teste, code, vesciche e altri sottoprodotti ittici commestibili di:
-Arapaima gigas, squalo martello smerlato (Sphyrna lewini),
-anguilla (Anguilla anguilla), squalo martello (Sphyrna zygaena), squalo martello maggiore (Sphyrna mokkarran), smeriglio
-(Lamna nasus), mante (Manta spp.), pesce napoleone (Cheilinus undulatus), squalo gigante (Cetorhinus maximus), pesci
-sega (Pristidae spp.), tutte le specie di storione (Acipenseriformes), squalo balena (Rhincodon typus), squalo bianco (Carcharodon carcharias) e squalo longimano (Carcharhinus longimanus)
+tutte le specie di storione (Acipenseriformes), Arapaima gigas,
+squalo martello smerlato (Sphyrna lewini), anguilla (Anguilla
+anguilla), squalo martello (Sphyrna zygaena), squalo martello
+maggiore (Sphyrna mokarran), smeriglio (Lamna nasus), mante
+(Manta spp.), pesce napoleone (Cheilinus undulatus), squalo
+gigante (Cetorhinus maximus), pesci sega (Pristidae spp.),
+squalo balena (Rhinocodon typus), squalo bianco (Carcharodon
+carcharias) e squalo longimano (Carcharhinus longimanus)
 Tridacnidi (Tridacnidae)
 Strombi giganti (Queen conch, Strombus gigas)
 Uova di uccelli selvatici
@@ -511,8 +514,8 @@ Strombi giganti (Queen conch, Strombus gigas)
 Zuppa di pinne di: squalo martello smerlato (Sphyrna lewini),
 squalo martello (Sphyrna zygaena), squalo martello maggiore
 (Sphyrna mokarran), smeriglio (Lamna nasus), squalo gigante
-(Cetorhinus maximus), squalo balena (Rhincodon typus), squalo
-bianco (Carcharodon carcharias) e squalo longimano
+(Cetorhinus maximus), squalo balena (Rhinocodon typus),
+squalo bianco (Carcharodon carcharias) e squalo longimano
 (Carcharhinus longimanus)
 Estratto di caviale di tutte le specie di storioni
 (Acipenseriformes)
@@ -966,8 +969,8 @@ Designazione della merce
 
 2.4.2 Legno grezzo, legno segato, liste e tavolette per parquet, compensato, fogli di impiallacciatura, cornici per quadri, ecc., lavori di falegnameria e di carpenteria come finestre, porte e
 loro telai, pali e travi, pannelli per parquet, assicelle ecc.
-ex 4403.1010; 4403.1090
 Specie secondo il numero 3 del presente allegato
+ex 4403.1010; 4403.1090
 4403.2010; 4403.2020;
 4403.2099
 4403.4900
@@ -977,7 +980,7 @@ Specie secondo il numero 3 del presente allegato
 4407.1019
 4407.1090
 4407.2110; 4407.2190
-4407.2910-2990
+4407.2910–2990
 4407.9911; 4407.9919;
 4407.9990
 4408.1000
@@ -990,14 +993,14 @@ Specie secondo il numero 3 del presente allegato
 4412.9400; 4412.9900
 4414.0000
 4418.1000; 4418.2000
-44.18.5000
+4418.5000
 4418.6000
 4418.7100; 4418.7200;
 4418.7900
 4418.9000
 4419.0000
-4420.1000-9000
-4421.1000-9000
+4420.1000–9000
+4421.1000–9000
 2.4.3 Maniglie e manici di utensili, di spazzole, di scope
 ex 4417.0000
 Ramino (Gonystylus spp.)
@@ -1146,13 +1149,14 @@ Cocobolo: si veda legno di rosa/Rosewood
 Ebano
 Diospyros spp.
 
+Fraxinus
+
+Fraxinus mandshurica
+
 Gavilan
-Guayacol, Palo Santo, Lignum vitae
-del Paraguay
 
 Oreomunnea pterocarpa
 (= Engelhardia pterocarpa)
-Bulnesia sarmientoi
 
 III
 (Popolazioni
@@ -1176,24 +1180,36 @@ Colombia e Perù)
 II
 (Popolazione del
 Madagascar)
+III
+(Popolazione
+della Russia)
 II
+
+17
+
+453.1
+
+Protezione della natura e del paesaggio
+
+Nomi commerciali
+
+Nome scientifico
+
+Allegato CITES e
+popolazioni
+interessate
+
+Guayacol, Palo Santo, Lignum vitae
+del Paraguay
+
+Bulnesia sarmientoi
+
 II
 (Popolazione
 dell’Argentina)
 
 Honduras Rosewood: si veda palissandro
 Jacaranda: si veda palissandro
-
-17
-
-453.1
-
-Nomi commerciali
-
-Protezione della natura e del paesaggio
-
-Nome scientifico
-
 Larice del Cile
 Pilgerodendron uviferum
 Legno di agar
@@ -1236,30 +1252,17 @@ obovata
 M. hodgsonii, M. candolii
 var. obovata)
 Mogano
-Mogano, mogano messicano,
 Swietenia humilis
-mogano dell’Honduras
+Mogano, mogano messicano,
 (= S. bijuga, S. cirrhata)
+mogano dell’Honduras
 Mogano, mogano dell’Honduras
 Swietenia macrophylla
 (= S. candollei, S. krukovii,
 S. belizensis, S. m. var.
 marabaensis)
-Mogano, mogano cubano
-
-Mogano cubano: si veda mogano
 
 18
-
-Swietenia mahagoni
-(= Cedrela mahagoni,
-Cedrus mahogani,
-S. acutifolia, S. m. var.
-praecociflora)
-
-Allegato CITES e
-popolazioni
-interessate
 
 I
 II
@@ -1287,7 +1290,6 @@ II
 neotropicali
 [America
 centrale e meridionale])
-II
 
 453.1
 
@@ -1295,8 +1297,23 @@ O sui controlli CITES
 
 Nomi commerciali
 
+Mogano, mogano cubano
+
 Nome scientifico
 
+Allegato CITES e
+popolazioni
+interessate
+
+Swietenia mahagoni
+(= Cedrela mahagoni,
+Cedrus mahogani,
+S. acutifolia, S. m. var.
+praecociflora)
+
+II
+
+Mogano cubano: si veda mogano
 Mogano dell’Honduras: si veda mogano
 Mogano messicano: si veda mogano
 Nicaraguan Rosewood: si veda legno di rosa/Rosewood
@@ -1313,6 +1330,10 @@ Palissandro di Rio, legno di rosa
 brasiliano, jacaranda
 Palissandro della Thailandia
 Dalbergia cochinchinensis
+Dalbergia granadillo
+Dalbergia retusa
+Dalberiga tucurensis
+
 Palissandro cocobolo: si veda legno di rosa/Rosewood
 Palissandro di Rio: si veda palissandro
 Palissandro Honduras: si veda palissandro
@@ -1331,25 +1352,20 @@ Podocarpo
 Podocarpus neriifolius
 (= P. polyantha, P. decipiens)
 Pruno africano o Pygeum
-Pygeum: si veda Prunus africana
-Ramino
-Sandalo dell’Africa orientale
-
-Tassi
-Tasso cinese
 
 Prunus africana
 (= Pygeum africanum)
-
-Allegato CITES e
-popolazioni
-interessate
 
 II
 II
 II
 I
 II
+II
+II
+III
+(Popolazione del
+Nicaragua)
 
 III
 (Popolazione
@@ -1361,9 +1377,35 @@ III
 Nepal)
 II
 
+Pygeum: si veda Prunus africana
+
+19
+
+453.1
+
+Protezione della natura e del paesaggio
+
+Nomi commerciali
+
+Nome scientifico
+
+Allegato CITES e
+popolazioni
+interessate
+
+Quercus (quercia)
+
+Quercus mongolica
+
+Ramino
+Sandalo dell’Africa orientale
+
 Gonystylus spp.
 Osyris lanceolata
 
+III
+(Popolazione
+della Russia)
 II
 II
 (Popolazioni di
@@ -1371,17 +1413,8 @@ Burundi, Etiopia,
 Kenya, Ruanda e
 Tanzania)
 
-Taxus chinensis
-comprese tutte le sottospecie
-subspecifiche
-
-II
-
-19
-
-453.1
-
-Nomi commerciali
+Tassi
+Tasso cinese
 
 Tasso giapponese
 
@@ -1399,14 +1432,9 @@ Tetracentron sinense
 
 20
 
-Protezione della natura e del paesaggio
-
-Nome scientifico
-
-Allegato CITES e
-popolazioni
-interessate
-
+Taxus chinensis
+comprese tutte le sottospecie
+subspecifiche
 Taxus cuspidata
 comprese tutte le sottospecie
 subspecifiche, inclusa Taxus
@@ -1418,17 +1446,19 @@ Taxus sumatrana
 comprese tutte le sottospecie
 subspecifiche
 
+Tetracentron sinense
+
 II
 
-Tetracentron sinense
+II
+
+II
+
+II
 
 III
 (Popolazione
 del Nepal)
-
-II
-
-II
 
 453.1
 
@@ -1499,7 +1529,7 @@ Coccodrillo siamese
 
 Protezione della natura e del paesaggio
 
-Allegato 3
+Allegato 313
 (art. 3)
 
 Animali e piante, parti e prodotti la cui importazione è vietata
@@ -1507,16 +1537,18 @@ Paese
 
 Animale, pianta, prodotto
 
-Notifica13
+Notifica14
 
-Afghanistan
+Bahrein
+(Stato non contraente)
+Belize
+Benin
+Camerun
+Comore
 
-Tutte le importazioni,
-esportazioni e riesportazioni
-commerciali
 Falco cherrug
 
-N. 2013/018 (17 mag. 2013)
+N. 2014/039 (12 ago. 2014)
 
 Myrmecophila tibicinis
 Pandinus imperator
@@ -1524,27 +1556,15 @@ Hippopotamus amphibius
 Phelsuma comorensis;
 Phelsuma v-nigra
 Poicephalus robustus;
-Stigmochelys (in passato
-Geochelone) pardalis
+Stigmochelys pardalis
 Pericopsis elata
-Tutte le importazioni,
-esportazioni e riesportazioni
-commerciali
+Pandinus imperator
 Strombus gigas
-Tutte le importazioni,
-esportazioni e riesportazioni
-commerciali
+Balearica pavonina
 Psittacus erithacus
-Chamaeleo feae
+Trioceros feae
 Prunus africana
 Strombus gigas
-Huso huso
-
-N. 2012/059 (25 set. 2012)
-N. 2013/013 (2 mag. 2013)
-N. 2012/059 (25 set. 2012)
-N. 2012/059 (25 set. 2012)
-
 Corucia zebrata
 Ornithoptera urvillianus
 Ornithoptera victoriae
@@ -1556,25 +1576,20 @@ Naja spp. (= N. atra,
 N. kaouthia, N. siamensis)
 Dendrobium nobile
 
-N. 2012/059 (25 set. 2012)
+N. 2014/039 (12 ago. 2014)
+N. 2014/039 (12 ago. 2014)
+N. 2014/039 (12 ago. 2014)
+N. 2014/039 (12 ago. 2014)
 
-Bahrein
-(Stato non contraente)
-Belize
-Benin
-Camerun
-Comore
 Congo
 (Repubblica democratica)
 Costa d’Avorio
-Gibuti
+Ghana
 Grenada
 Guinea
 Guinea Equatoriale
 
 Haiti (Stato non contraente)
-Iran
-(Repubblica Islamica dell’)
 Isole Salomone
 
 Kazakistan
@@ -1582,24 +1597,25 @@ Laos (Repubblica Popolare
 Democratica del)
 
 13
+14
 
 22
 
-N. 2012/059 (25 set. 2012)
+N. 2014/039 (12 ago. 2014)
+N. 2014/039 (12 ago. 2014)
+N. 2014/039 (12. ago. 2014)
+N. 2014/039 (12 ago. 2014)
+N. 2014/039 (12 ago. 2014)
+N. 2014/039 (12 ago. 2014)
 
-N. 2012/059 (25 set. 2012)
-N. 2012/059 (25 set. 2012)
-N. 2013/018 (17 mag. 2013)
-N. 2012/059 (25 set. 2012)
-N. 2013/017 (16 mag. 2013)
-N. 2012/059 (25 set. 2012)
+N. 2014/039 (12 ago. 2014)
+N. 2014/039 (12 ago. 2014)
 
-N. 2012/059 (25 set. 2012)
-N. 2013/013 (2 mag. 2013)
+N. 2014/039 (12 ago. 2014)
+N. 2014/039 (12 ago. 2014)
 
-N. 2013/013 (2 mag. 2013)
-N. 2012/059 (25 set. 2012)
-
+Nuovo testo giusta il n. I cpv. 2 dellʼO dellʼUSAV dellʼ11 nov. 2014, in vigore dal
+1° dic. 2014 (RU 2014 3813).
 Le notifiche sono consultabili sul sito internet del Segretariato CITES: www.cites.org >
 Français > Documents > Notifications aux Parties.
 
@@ -1611,19 +1627,33 @@ Paese
 
 Animale, pianta, prodotto
 
-Lesotho
+Notifica14
 
-Tutte le importazioni,
-N. 2013/018 (17 mag. 2013)
-esportazioni e riesportazioni
-commerciali
-N. 2012/059 (25 set. 2012)
+Madagascar
+
 Coracopis vasa
-Calumma spp. (in passato Chamaeleo spp.) e Furcifer spp. (in
-passato Chamaeleo spp.) (eccetto
-C. andringitraense, C. boettgeri,
-C. brevicorne, C. fallax, C. gallus,
-C. gastrotaenia, C. glawi,
+
+N. 2014/039 (12 ago. 2014)
+
+Mali
+Mozambico
+
+Niger
+Ruanda
+Russia (Federazione)
+Sudan
+Sudan del Sud
+Tanzania
+
+Togo
+Vietnam
+
+Calumma spp. e Furcifer spp.
+N. 2014/039 (12 ago. 2014)
+(eccetto C. andringitraense,
+C. boettgeri, C. brevicorne, C.
+crypticum, C. fallax, C. gallus, C.
+gastrotaenia, C. glawi,
 C. globifer, C. guillaumeti,
 C. malthe, C. marojezense,
 C. nausutum, C. oshaughnessyi,
@@ -1633,73 +1663,32 @@ F. pardalis, F. petteri,
 F. rhinoceratus, F. verrucosus e
 F. willsii)
 Phelsuma spp. (eccetto
+N. 2014/039 (12 ago. 2014)
 P. grandis, P. kochi, P. laticauda,
 P. lineata, P. madagascariensis e
 P. quadriocellata)
-N. 2010/015 (17 giu. 2010)
-Crocodylus niloticus
 Poicephalus robustus
-N. 2012/059 (25 set. 2012)
+N. 2014/039 (12 ago. 2014)
 Uromastyx dispar
-Tutte le importazioni,
-N. 2004/055 (30 lug. 2004)
-esportazioni e riesportazioni
-commerciali
-N. 2012/059 (25 set. 2012)
-Cordylus tropidosternum
 Cordylus mossambicus
+N. 2014/039 (12 ago. 2014)
+Cordylus tropidosternum
 Hippopotamus amphibius
 Cycadaceae, Stangeriaceae e
 Zamiaceae
-Rauvolfia serpentina
-N. 2012/059 (25 set. 2012)
 Chamaeleo africanus
-N. 2012/059 (25 set. 2012)
+N. 2014/039 (12 ago. 2014)
 Balearica regulorum
-N. 2013/013 (2 mag. 2013)
+N. 2014/039 (12 ago. 2014)
 Huso huso
-N. 2013/013 (2 mag. 2013)
-Tutte le importazioni,
-N. 2008/041 (3 lug. 2008)
-esportazioni e riesportazioni
-N. 2006/074 (14 dic. 2006)
-N. 2004/055 (30 lug. 2004)
+N. 2014/039 (12 ago. 2014)
 Balearica pavonina
-N. 2013/013 (2 mag. 2013)
+N. 2014/039 (12 ago. 2014)
 Balearica pavonina
-N. 2013/013 (2 mag. 2013)
-
-Madagascar
-
-Mali
-Mauritania
-Mozambico
-
-Myanmar
-Niger
-Ruanda
-Russia (Federazione)
-Somalia
-
-Sudan
-Sudan del Sud
-
-Notifica
-
-23
-
-453.1
-
-Protezione della natura e del paesaggio
-
-Paese
-
-Animale, pianta, prodotto
-
-Tanzania
-
+N. 2014/039 (12 ago. 2014)
 Agapornis fischeri
-N. 2012/059 (25 set. 2012)
+N. 2014/039 (12 ago. 2014)
+N. 2014/039 (12 ago. 2014)
 Malacochersus tornieri
 È consentito il commercio di
 esemplari prodotti in stabilimenti
@@ -1707,36 +1696,35 @@ per i quali è fissata una quota
 annua di esportazione tra l’organo
 di gestione CITES e il Segretariato CITES.
 Prunus africana
+N. 2014/039 (12 ago. 2014)
 Balearica regulorum
-N. 2013/013 (2 mag. 2013)
+N. 2014/039 (12 ago. 2014)
 Poicephalus robustus
-N. 2012/059 (25 set. 2012)
+N. 2014/039 (12 ago. 2014)
 Pandinus imperator
-N. 2013/013 (2 mag. 2013)
+N. 2014/039 (12 ago. 2014)
 Hippocampus kuda
-N. 2013/013 (2 mag. 2013)
+N. 2014/039 (12 ago. 2014)
 
-Togo
-Vietnam
-
-24
-
-Notifica
-
-O sui controlli CITES
+23
 
 453.1
+
+Protezione della natura e del paesaggio
+
 Allegato 4
 (art. 8)
 
 Categorie di esemplari per la cui importazione sono rilasciate
 autorizzazioni permanenti
 
-14
+15
+
+24
 
 1.
 
-Pelami e pellicce delle specie di fauna di cui agli allegati II e III CITES14 e
+Pelami e pellicce delle specie di fauna di cui agli allegati II e III CITES15 e
 prodotti ricavati da questi pelami e pellicce.
 
 2.
@@ -1759,21 +1747,15 @@ gigas) di cui agli allegati II e III CITES.
 
 RS 0.453
 
-25
+O sui controlli CITES
 
 453.1
-
-Protezione della natura e del paesaggio
-
 Allegato 5
 (art. 11)
 
 Stati i cui organi di gestione della CITES possono
 consultare mediante procedura di richiamo i dati
 del sistema d’informazione
-
-26
-
 1.
 
 Francia
@@ -1785,3 +1767,11 @@ Repubblica Ceca
 3.
 
 Regno Unito
+
+25
+
+453.1
+
+26
+
+Protezione della natura e del paesaggio
