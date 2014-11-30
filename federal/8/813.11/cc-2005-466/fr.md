@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/466"
 title: "Ordonnance du 18 mai 2005 sur la protection contre les substances et les préparations dangereuses (Ordonnance sur les produits chimiques, OChim)"
 short: "OChim"
 lang: "fr"
-version: "2014-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20140715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20140715-fr-pdf-a.pdf"
+version: "2014-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20141201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20141201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ les préparations dangereuses
 813.11
 
 (Ordonnance sur les produits chimiques, OChim)
-du 18 mai 2005 (Etat le 15 juillet 2014)
+du 18 mai 2005 (Etat le 1er décembre 2014)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits chimiques (LChim)1,
@@ -185,8 +185,7 @@ son domicile, son siège social ou une succursale en Suisse.
 2 En outre, on entend par:
 
 a.18 objet: produit composé d’une ou de plusieurs substances ou préparations,
-qui, lors de la fabrication, est doté d’une forme, d’une surface ou d’une
-consistance spécifiques et dont l’usage est davantage déterminé par sa nature
+qui, lors de la fabrication, est doté d’une forme, d’une surface ou d’une consistance spécifiques et dont l’usage est davantage déterminé par sa nature
 physique que par sa composition chimique;
 
 15
@@ -409,8 +408,7 @@ a.
 
 explosibles: préparations qui, même sans intervention d’oxygène atmosphérique, peuvent présenter une réaction exothermique avec développement
 rapide de gaz et qui, dans des conditions d’essais déterminées, détonent,
-déflagrent rapidement ou, sous l’effet de la chaleur, explosent en cas de
-confinement partiel;
+déflagrent rapidement ou, sous l’effet de la chaleur, explosent en cas de confinement partiel;
 
 b.
 
@@ -488,8 +486,7 @@ effets néfastes caractéristiques en cas d’exposition ultérieure;
 
 g.
 
-cancérogènes: préparations qui, par inhalation, ingestion ou pénétration
-cutanée, peuvent provoquer le cancer ou en augmenter la fréquence;
+cancérogènes: préparations qui, par inhalation, ingestion ou pénétration cutanée, peuvent provoquer le cancer ou en augmenter la fréquence;
 
 h.
 
@@ -1735,10 +1732,9 @@ un utilisateur final professionnel d’entente avec celui-ci.
 éléments d’étiquetage résultant des exigences prévues dans d’autres actes
 législatifs doivent être placés dans la section réservée aux informations supplémentaires visées à l’art. 25 du règlement UE-CLP.
 
-4 Lorsque le nom de la nomenclature UICPA98 d’une substance dépasse 100 caractè-
-
-res, un autre nom peut être utilisé, à condition que la communication selon l’art. 64
+4 Lorsque le nom de la nomenclature UICPA98 d’une substance dépasse 100 caractères, un autre nom peut être utilisé, à condition que la communication selon l’art. 64
 comprenne à la fois le nom fixé dans la nomenclature UICPA et le nom utilisé.
+
 Art. 34c
 
 Dérogations aux conditions d’étiquetage
@@ -1839,13 +1835,14 @@ c.
 ils ne doivent pas former des composés nocifs ou dangereux par réaction
 avec le contenu;
 
+99
+
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6103).
 100 Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6103).
 101 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6103).
-99
 
 25
 
@@ -2162,13 +2159,14 @@ ch. 7, sur les emballages des préparations ou des objets.122
 d’en faire figurer un autre, à moins qu’il ne démontre que celui-ci est usuel sur le
 plan international.
 
+120
+
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6103).
 121 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6103).
 122 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6103).
-120
 
 29
 
@@ -2217,8 +2215,8 @@ Dérogations aux conditions d’étiquetage128
 
 1 L’organe de réception des notifications peut, d’entente avec les organes d’évalua-
 
-tion, accorder des dérogations concernant les prescriptions d’étiquetage pour certaines préparations ou certains groupes de préparations, autorisant qu’ils ne soient pas
-étiquetés ou qu’ils le soient d’une autre façon appropriée:
+tion, accorder des dérogations concernant les prescriptions d’étiquetage pour certaines préparations ou certains groupes de préparations, autorisant qu’ils ne soient
+pas étiquetés ou qu’ils le soient d’une autre façon appropriée:
 
 123
 124
@@ -2273,8 +2271,7 @@ toxiques sous forme de gaz, de brouillard ou de mélanges pulvérulents.
 2 L’art. 39 ne s’applique pas aux préparations dangereuses mentionnées ci-après
 
 pour autant qu’elles soient mises sur le marché sous une forme n’entraînant aucun
-risque pour la santé humaine – que ce soit par inhalation, par ingestion ou par
-contact avec la peau – ou pour les eaux:132
+risque pour la santé humaine – que ce soit par inhalation, par ingestion ou par contact avec la peau – ou pour les eaux:132
 a.
 
 les métaux massifs;
@@ -2516,6 +2513,8 @@ doit leur fournir une fiche de données de sécurité actuelle.
 
 a.
 
+147
+
 pour les substances et les préparations au sens de l’art. 52, let. a à c: au plus
 tard lors de la première remise et, sur demande, lors des remises ultérieures;
 
@@ -2526,7 +2525,6 @@ du Parlement européen et du Conseil concernant l’enregistrement, l’évaluat
 l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), JO L 133 du 31.5.2010, p. 1.
 149 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6103).
-147
 
 34
 
@@ -2582,13 +2580,14 @@ de sécurité aussi longtemps qu’il utilise la substance ou la préparation co
 Art. 56a151
 Art. 56b à 56e152
 
+150
+
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6103).
 151 Introduit par le ch. I de l’O du 14 janv. 2009 (RO 2009 401). Abrogé par le ch. I de l’O du
 10 nov. 2010, avec effet au 1er déc. 2010 (RO 2010 5223).
 152 Introduit par le ch. I de l’O du 14 janv. 2009 (RO 2009 401). Abrogés par le ch. I de l’O
 du 7 nov. 2012, avec effet au 1er déc. 2012 (RO 2012 6103).
-150
 
 35
 
@@ -2861,10 +2860,11 @@ S’agissant des préparations dangereuses accessibles au grand public, il faut 
 groupes fonctionnels ou par un nom substitutif, conformément aux dispositions de
 l’annexe VI, partie B, de la directive 1999/45/CE161.
 
+160
+
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6103).
 161 Voir note relative à l’art. 12, al. 1.
-160
 
 39
 
@@ -3133,10 +3133,11 @@ présente ordonnance ou selon l’art. 25, al. 6, du règlement UE-CLP178.
 publicitaire pour une utilisation pour laquelle elles ne peuvent être mises sur le
 marché.
 
+177
+
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6103).
 178 Voir note relative à l’art. 2, al. 4.
-177
 
 43
 
@@ -3256,8 +3257,8 @@ prescriptions.
 3 Les
 
 substances et les préparations visées à l’al. 2 ne peuvent être remises à
-l’utilisateur que si le remettant peut raisonnablement admettre que celui-ci est capable de discernement et qu’il est en mesure de satisfaire au devoir de diligence prévu
-par l’art. 8 LChim ainsi qu’aux dispositions de l’art. 28 LPE.
+l’utilisateur que si le remettant peut raisonnablement admettre que celui-ci est capable de discernement et qu’il est en mesure de satisfaire au devoir de diligence
+prévu par l’art. 8 LChim ainsi qu’aux dispositions de l’art. 28 LPE.
 
 4 Les obligations visées aux al. 1 et 2 ne s’appliquent pas à la remise des carburants
 
@@ -3284,13 +3285,14 @@ a.
 les critères à remplir, en tenant compte de la formation professionnelle et de
 l’expérience professionnelle;
 
+184
+
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6103).
 185 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6103).
 186 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6103).
-184
 
 45
 
@@ -3299,8 +3301,7 @@ b.
 
 Produits chimiques
 
-la matière, la durée et les modalités des cours permettant d’acquérir les
-connaissances techniques requises.
+la matière, la durée et les modalités des cours permettant d’acquérir les connaissances techniques requises.
 
 3 L’art. 11 de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux
 
@@ -3583,8 +3584,8 @@ les données recueillies par l’OFAG en application de:
 
 b.203 les données sur les substances étrangères et les composants présents dans les
 denrées alimentaires ainsi que sur les substances présentes dans les objets
-usuels, recueillies par l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires en application de l’ordonnance du 23 novembre 2005 sur les
-denrées alimentaires et les objets usuels204;
+usuels, recueillies par l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires en application de l’ordonnance du 23 novembre 2005 sur
+les denrées alimentaires et les objets usuels204;
 c.205 les données recueillies par l’Administration fédérale des douanes par le biais
 des déclarations en douane;
 200
@@ -4095,8 +4096,7 @@ sont respectées;
 
 f.
 
-que l’obligation de fournir des informations lors de la remise d’un objet
-contenant une substance extrêmement préoccupante (art. 83c) est respectée.216
+que l’obligation de fournir des informations lors de la remise d’un objet contenant une substance extrêmement préoccupante (art. 83c) est respectée.216
 
 Art. 101
 
@@ -4305,7 +4305,8 @@ visée à l’art. 61 jusqu’au 30 novembre 2013.
 7 Les substances et les préparations selon l’art. 78, al. 1, mises sur le marché avant le
 
 1er décembre 2012 et nouvellement exclues de la vente en libre service en raison
-d’un des étiquetages suivants peuvent encore être proposées en libre service jusqu’au 30 novembre 2013:
+d’un des étiquetages suivants peuvent encore être proposées en libre service
+jusqu’au 30 novembre 2013:
 a.
 
 EUH029, EUH031 ou EUH032 selon l’annexe 6, ch. 1.2, let f; ou
@@ -5460,8 +5461,7 @@ dangereuses pour l’environnement;
 c.
 
 la phrase S 46 est obligatoire pour toutes les préparations mentionnées à la
-let. b, sauf si leur ingestion, particulièrement par des enfants, peut être
-considérée comme inoffensive.
+let. b, sauf si leur ingestion, particulièrement par des enfants, peut être considérée comme inoffensive.
 
 5 Les phrases S doivent être choisies compte tenu de l’usage prévu et des conditions
 prévisibles.
@@ -5482,7 +5482,8 @@ Exceptions
 tions mises sur le marché en emballages n’excédant pas 125 ml et:
 a.
 
-qui sont classées comme facilement inflammables, inflammables, comburantes ou irritantes sans la phrase R 41 «Risque de lésions oculaires graves»; ou
+qui sont classées comme facilement inflammables, inflammables, comburantes ou irritantes sans la phrase R 41 «Risque de lésions oculaires graves»;
+ou
 
 b.
 
@@ -5528,14 +5529,15 @@ sensibilisant.
 3 Sous réserve de l’al. 2, il n’est pas nécessaire d’indiquer les substances dange-
 
 reuses conférant à la préparation l’une des classifications suivantes:
-a.
-
-explosible;
 71
 
 813.11
 
 Produits chimiques
+
+a.
+
+explosible;
 
 b.
 
@@ -5561,10 +5563,11 @@ g.
 
 dangereux pour l’environnement.
 
-4 S’agissant des préparations affectées des symboles T+, T ou Xn, seules les substances classées T+, T ou Xn doivent être prises en compte, sous réserve de l’al. 3, et
+4 S’agissant des préparations affectées des symboles T+, T ou Xn, seules les subs-
+
+tances classées T+, T ou Xn doivent être prises en compte, sous réserve de l’al. 3, et
 pour autant que leur concentration soit égale ou supérieure à la limite la plus basse
 (limite Xn) suivante:
-
 a.
 
 la limite Xn établie lors de la classification officielle;
@@ -5574,7 +5577,8 @@ b.
 dans la mesure où il n’y a pas de limite établie au sens de la let. a: la limite
 Xn selon l’annexe II, partie B, de la Directive 1999/45/CE du Parlement
 européen et du Conseil, du 31 mai 1999, concernant le rapprochement des
-dispositions législatives, réglementaires et administratives des Etats membres relatives à la classification, à l’emballage et à l’étiquetage des préparations dangereuses (Directive 1999/45/CE)232.
+dispositions législatives, réglementaires et administratives des Etats
+membres relatives à la classification, à l’emballage et à l’étiquetage des préparations dangereuses (Directive 1999/45/CE)232.
 
 5 S’agissant des préparations affectées du symbole C, seules les substances affectées
 
@@ -5602,13 +5606,6 @@ crylate. Danger. Colle à la peau et aux yeux en quelques secondes. A conserver 
 de portée des enfants.»
 2 Des conseils de prudence adéquats doivent accompagner l’emballage.
 
-5.2
-
-Préparations contenant des isocyanates
-
-Les préparations contenant des isocyanates (monomère, oligomère, prépolymère,
-etc., en tant que tel ou en mélange) doivent porter l’indication suivante: «Contient
-des isocyanates. Voir les informations fournies par le fabricant.»
 232
 
 72
@@ -5618,9 +5615,17 @@ JOCE no L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par la Directive 200
 
 O sur les produits chimiques
 
-5.3
+5.2
 
 813.11
+
+Préparations contenant des isocyanates
+
+Les préparations contenant des isocyanates (monomère, oligomère, prépolymère,
+etc., en tant que tel ou en mélange) doivent porter l’indication suivante: «Contient
+des isocyanates. Voir les informations fournies par le fabricant.»
+
+5.3
 
 Préparations contenant des composés époxydiques
 de poids moléculaire moyen  700
@@ -5661,16 +5666,6 @@ d’aérosol est importé d’un Etat membre de l’EEE, le nom du fabricant peu
 remplacé par le nom de la personne responsable de la mise sur le marché dans
 l’EEE, définie à l’art. 10, ch. 2.2, de la directive 1999/45/CE235.
 
-5.7
-
-Préparations non classées comme sensibilisantes, mais
-contenant au moins une substance classée comme telle
-
-Les préparations non classées comme sensibilisantes, mais contenant au moins une
-substance classée comme telle dans une teneur égale ou supérieure à 0,1 %, ou au
-moins aussi élevée que la concentration spécifiée dans la classification officielle
-(art. 9), doivent porter l’indication suivante: «Contient du/de la ‹nom de la substance
-sensibilisante›. Peut déclencher une réaction allergique.»
 233
 234
 235
@@ -5683,9 +5678,20 @@ Voir note relative à l’art. 12, al. 1.
 
 813.11
 
-5.8
+5.7
 
 Produits chimiques
+
+Préparations non classées comme sensibilisantes, mais
+contenant au moins une substance classée comme telle
+
+Les préparations non classées comme sensibilisantes, mais contenant au moins une
+substance classée comme telle dans une teneur égale ou supérieure à 0,1 %, ou au
+moins aussi élevée que la concentration spécifiée dans la classification officielle
+(art. 9), doivent porter l’indication suivante: «Contient du/de la ‹nom de la substance
+sensibilisante›. Peut déclencher une réaction allergique.»
+
+5.8
 
 Préparations liquides contenant des hydrocarbures
 halogénés
@@ -5739,6 +5745,12 @@ avec les conseils de prudence exigés au ch. 3.3.
 2 Lorsque des préparations sont classées comme toxiques (T) ou corrosives (C) et
 
 qu’il est matériellement impossible de donner une telle information sur l’emballage
+74
+
+813.11
+
+O sur les produits chimiques
+
 lui-même, l’emballage contenant de telles préparations doit être accompagné d’un
 mode d’emploi précis et compréhensible par tous et comprenant, si nécessaire, des
 informations relatives à la destruction de l’emballage vide.
@@ -5750,11 +5762,6 @@ par pulvérisation
 
 Les préparations dangereuses destinées à être mises en œuvre par pulvérisation
 doivent être étiquetées avec la phrase S 23, accompagnée de la phrase S 38 ou S 51.
-74
-
-813.11
-
-O sur les produits chimiques
 
 5.13
 
@@ -5801,6 +5808,12 @@ supérieure à 500 litres
 
 ordonnance et, le cas échéant, aux indications complémentaires d’hygiène et de
 sécurité.
+75
+
+813.11
+
+Produits chimiques
+
 4 Chaque symbole doit occuper au moins un dixième de la surface de l’étiquette sans
 
 toutefois être inférieur à 1 centimètre carré.
@@ -5815,15 +5828,9 @@ doivent être telles que le symbole de danger se démarque clairement du support
 quetage sont réputées remplies lorsque ces bouteilles sont étiquetées de manière
 conforme à l’annexe VI de la Directive 67/548/CEE.
 
-75
-
-813.11
-
 7
 7.1
 Chiffre
-
-Produits chimiques
 
 Etiquetage libre
 Indications de danger pour l’environnement
@@ -5836,8 +5843,9 @@ Toxique pour les abeilles
 Mise en danger des eaux
 souterraines
 
-7.2
-Chiffre
+76
+
+Exemples de mention
 
 Ne pas pulvériser avant et pendant la
 floraison.
@@ -5859,6 +5867,13 @@ Entreposage interdit en zone de protection S
 (S 1, S 2 et S 3): zones de captage d’eaux de
 sources et d’eaux souterraines.
 
+813.11
+
+O sur les produits chimiques
+
+7.2
+Chiffre
+
 Indications de mesures de protection
 Pictogramme
 
@@ -5869,15 +5884,6 @@ Peut être évacué avec les déchets urbains.
 7.2.1
 
 Déchets urbains
-
-76
-
-Exemples de mention
-
-O sur les produits chimiques
-
-813.11
-
 A confier à la maison … avec les déchets
 spéciaux.
 A rapporter au point de vente.
@@ -6333,11 +6339,12 @@ organisme consultatif officiel
 Centre d’information toxicologique
 (art. 91)
 
+245
+
 Introduite par le ch. II al. 3 de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6103).
 246 Voir note relative à l’art. 2, al. 4.
 247 Voir note relative à l’art. 2, al. 4.
-245
 
 85
 
@@ -6582,7 +6589,8 @@ H261: Dégage au contact de l’eau des gaz inflammables.
 EUH006: Danger d’explosion en contact ou sans
 contact avec l’air, ou
 EUH019: Peut former des peroxydes explosifs, ou
-EUH029: Au contact de l’eau, dégage des gaz toxiques, ou
+EUH029: Au contact de l’eau, dégage des gaz
+toxiques, ou
 EUH032: Au contact d’un acide, dégage un gaz très
 toxique.
 
@@ -6701,10 +6709,10 @@ R31: Au contact d’un acide, dégage un gaz toxique
 Produits chimiques
 
 Annexe 7265
-(art. 83b, al. 1, et 97a)
+(art. 7, al. 2 et 2bis, 52, let. c et f, 83b, al. 1, et 97a)
 
 Liste des substances extrêmement préoccupantes («liste des substances candidates»)
-Cette liste a été actualisée en dernier lieu le 22 avril 2013 et comprend 137 substances
+Cette liste a été actualisée en dernier lieu le 1er septembre 2014 et comprend 154 substances.
 Nom de la substance
 
 1,2,3-Trichloropropane
@@ -6712,6 +6720,8 @@ Nom de la substance
 alkyl esters, C7-rich
 1,2-Benzenedicarboxylic acid, di-C7-11-branched
 and linear alkyl esters
+1,2-Benzenedicarboxylic acid, dihexyl ester,
+branched and linear
 1,2-Benzenedicarboxylic acid, dipentylester,
 branched and linear
 1,2-bis(2-methoxyethoxy)ethane (TEGDME;
@@ -6721,13 +6731,13 @@ triglyme)
 1,2-dimethoxyethane; ethylene glycol dimethyl
 ether (EGDME)
 1,3,5-Tris(oxiran-2-ylmethyl)-1,3,5-triazinane2,4,6-trione (TGIC)
-1,3,5-tris[(2S and 2R)-2,3-epoxypropyl]-1,3,5triazine-2,4,6-(1H,3H,5H)-trione (β-TGIC)
+
 265
 
 92
 
-Informations complémentaires
-sur la substance
+Informations complémentaires sur la
+substance
 
 No CE
 
@@ -6747,6 +6757,12 @@ Toxic for reproduction
 271-084-6
 
 68515-42-4
+
+Toxic for reproduction
+
+271-093-5
+
+68515-50-4
 
 Toxic for reproduction
 
@@ -6780,14 +6796,8 @@ Toxic for reproduction
 
 Mutagenic
 
-423-400-0
-
-59653-74-6
-
-Mutagenic
-
-Introduite par le ch. II al. 3 de l’O du 7 nov. 2012 (RO 2012 6103). Nouvelle teneur selon le ch. I de l’O de l’OFSP du 28 juin 2013, en vigueur depuis le
-1er août 2013 (RO 2013 2327).
+Introduite par le ch. II al. 3 de l’O du 7 nov. 2012 (RO 2012 6103). Nouvelle teneur selon le ch. I de l’O de l’OFSP du 17 nov. 2014, en vigueur depuis le
+1er déc. 2014 (RO 2014 3857).
 
 813.11
 
@@ -6795,12 +6805,13 @@ O sur les produits chimiques
 
 Nom de la substance
 
-Informations complémentaires
-sur la substance
+Informations complémentaires sur la
+substance
 
+1,3,5-tris[(2S and 2R)-2,3-epoxypropyl]-1,3,5triazine-2,4,6-(1H,3H,5H)-trione (β-TGIC)
 1-bromopropane (n-propyl bromide)
 1-Methyl-2-pyrrolidone
-2,2'-dichloro-4,4'-methylenedianiline
+2,2’-dichloro-4,4’-methylenedianiline
 2,4-Dinitrotoluene
 2-Ethoxyethanol
 2-Ethoxyethyl acetate
@@ -6809,21 +6820,26 @@ sur la substance
 3-ethyl-2-methyl-2-(3-methylbutyl)-1,3-oxazolidine
 4-(1,1,3,3-tetramethylbutyl)phenol
 4-(1,1,3,3-tetramethylbutyl)phenol, ethoxylated
-4,4'-Diaminodiphenylmethane (MDA)
-4,4'-bis(dimethylamino)-4''-(methylamino)trityl
+4,4’-Diaminodiphenylmethane (MDA)
+4,4’-bis(dimethylamino)-4’’-(methylamino)trityl
 alcohol
-4,4'-bis(dimethylamino)benzophenone
+4,4’-bis(dimethylamino)benzophenone
 (Michler’s ketone)
-[4-[4,4'-bis(dimethylamino) benzhydrylidene]cyclohexa-2,5-dien-1-ylidene]dimethylammonium chloride (C.I. Basic Violet 3)
-[4-[[4-anilino-1-naphthyl][4-(dimethylamino)
-phenyl]methylene]cyclohexa-2,5-dien-1-ylidene]
-dimethylammonium chloride (C.I. Basic Blue 26)
+[4-[4,4’-bis(dimethylamino) benzhydrylidene]cyclohexa-2,5-dien-1-ylidene]dimethylammonium chloride (C.I. Basic Violet 3)
+
+93
 
 No CE
 
 No CAS
 
 Raison de l’inclusion dans la liste
+
+423-400-0
+
+59653-74-6
+
+Mutagenic
 
 203-445-0
 212-828-1
@@ -6881,12 +6897,6 @@ Carcinogenic
 
 Carcinogenic
 
-19-943-6
-
-2580-56-5
-
-Carcinogenic
-
 covering well-defined substances
 and UVCB substances, polymers
 and homologues
@@ -6897,46 +6907,40 @@ base (EC No. 202-959-2)
 with ≥ 0.1 % of Michler’s ketone
 (EC No. 202-027-5) or Michler’s
 base (EC No. 202-959-2)
-with ≥ 0.1 % of Michler’s ketone
-(EC No. 202-027-5) or Michler’s
-base (EC No. 202-959-2)
-
-93
 
 813.11
 
-Nom de la substance
-
-4,4'-methylenedi-o-toluidine
-4,4'-oxydianiline and its salts
-4-Aminoazobenzene
-4-methyl-m-phenylenediamine
-(toluene-2,4-diamine)
-4-Nonylphenol, branched and linear
-
-5-tert-butyl-2,4,6-trinitro-m-xylene (musk xylene)
-6-methoxy-m-toluidine (p-cresidine)
-Acetic acid, lead salt, basic
-Acids generated from chromium trioxide and
-their oligomers. Names of the acids and their
-oligomers: Chromic acid, Dichromic acid,
-Oligomers of chromic acid and dichromic acid.
-Acrylamide
-Alkanes, C10-13, chloro (Short Chain
-Chlorinated Paraffins)
-
-94
-
 Produits chimiques
 
-Informations complémentaires
-sur la substance
+Nom de la substance
+
+Informations complémentaires sur la
+substance
 
 No CE
 
 No CAS
 
 Raison de l’inclusion dans la liste
+
+[4-[[4-anilino-1-naphthyl][4-(dimethylamino)
+phenyl]methylene]cyclohexa-2,5-dien-1-ylidene]
+dimethylammonium chloride (C.I. Basic Blue 26)
+4,4’-methylenedi-o-toluidine
+4,4’-oxydianiline and its salts
+4-Aminoazobenzene
+4-methyl-m-phenylenediamine (toluene-2,4diamine)
+4-Nonylphenol, branched and linear
+
+with ≥ 0.1 % of Michler’s ketone
+(EC No. 202-027-5) or Michler’s
+base (EC No. 202-959-2)
+
+19-943-6
+
+2580-56-5
+
+Carcinogenic
 
 212-658-8
 202-977-0
@@ -6953,6 +6957,14 @@ Carcinogenic
 Carcinogenic
 Carcinogenic
 
+4-Nonylphenol, branched and linear, ethoxylated
+
+5-tert-butyl-2,4,6-trinitro-m-xylene (musk xylene)
+6-methoxy-m-toluidine (p-cresidine)
+Acetic acid, lead salt, basic
+
+94
+
 substances with a linear and/or
 branched alkyl chain with a carbon
 number of 9 covalently bound in
@@ -6960,6 +6972,16 @@ position 4 to phenol, covering also
 UVCB- and well-defined substances which include any of the
 individual isomers or a combination
 thereof
+substances with a linear and/or
+branched alkyl chain with a carbon
+number of 9 covalently bound in
+position 4 to phenol, ethoxylated
+covering UVCB- and well-defined
+substances, polymers and homologues, which include any of the
+individual isomers and/or combinations thereof
+
+Equivalent level of concern having
+probable serious effects to the environment
 
 Equivalent level of concern having
 probable serious effects to the environment
@@ -6967,18 +6989,51 @@ probable serious effects to the environment
 201-329-4
 204-419-1
 257-175-3
-231-801-5,
-236-881-5
 
 81-15-2
 120-71-8
 51404-69-4
-7738-94-5,
-13530-68-2
 
 vPvB
 Carcinogenic
 Toxic for reproduction
+
+813.11
+
+O sur les produits chimiques
+
+Nom de la substance
+
+Acids generated from chromium trioxide and
+their oligomers. Names of the acids and their
+oligomers: Chromic acid, Dichromic acid,
+Oligomers of chromic acid and dichromic acid.
+Acrylamide
+Alkanes, C10-13, chloro (Short Chain
+Chlorinated Paraffins)
+Aluminosilicate Refractory Ceramic Fibres
+
+Ammonium dichromate
+Ammonium pentadecafluorooctanoate (APFO)
+Anthracene
+
+95
+
+Informations complémentaires sur la
+substance
+
+No CE
+
+No CAS
+
+Raison de l’inclusion dans la liste
+
+231-801-5,
+236-881-5
+
+7738-94-5,
+13530-68-2
+
 Carcinogenic
 
 201-173-7
@@ -6990,16 +7045,18 @@ Carcinogenic
 Carcinogenic and mutagenic
 PBT and vPvB
 
-813.11
+Extracted from
+Index no.:
+650-017-00-8
 
-O sur les produits chimiques
+Carcinogenic
 
-Nom de la substance
+7789-09-5
 
-Informations complémentaires
-sur la substance
-
-Aluminosilicate Refractory Ceramic Fibres
+Carcinogenic, mutagenic and toxic for
+reproduction
+Toxic for reproduction
+PBT
 
 are fibres covered by index
 –
@@ -7012,8 +7069,8 @@ of the Council of 16 December
 and packaging of substances and
 mixtures, and fulfil the two following conditions: a) Al2O3 and SiO2
 are present within the following
-concentration ranges:Al2O3:
-43.5–47 % w/w, and SiO2:
+concentration ranges:Al2O3: 43.5–
+47 % w/w, and SiO2:
 49.5–53.5 % w/w, or Al2O3:
 45.5–50.5 % w/w, and SiO2:
 48.5–54 % w/w,b) fibres have a
@@ -7021,8 +7078,17 @@ length weighted geometric mean
 diameter less two standard geometric errors of 6 or less micrometres
 (µm).
 232-143-1
+223-320-4
+204-371-1
 
-Ammonium dichromate
+3825-26-1
+120-12-7
+
+813.11
+
+Produits chimiques
+
+Nom de la substance
 
 No CE
 
@@ -7030,34 +7096,12 @@ No CAS
 
 Raison de l’inclusion dans la liste
 
-Extracted from
-Index no.:
-650-017-00-8
-
-Carcinogenic
-
-7789-09-5
-
-Carcinogenic, mutagenic and toxic for
-reproduction
-PBT
-Carcinogenic[1], PBT and vPvB
-Carcinogenic[2], mutagenic[3],
-PBT and vPvB
-Carcinogenic[2], mutagenic[3],
-PBT and vPvB
-Carcinogenic[2], mutagenic[3],
-PBT and vPvB
-
-Anthracene
 Anthracene oil
 Anthracene oil, anthracene paste
 
-204-371-1
 292-602-7
 292-603-2
 
-120-12-7
 90640-80-5
 90640-81-6
 
@@ -7072,20 +7116,6 @@ Anthracene oil, anthracene paste,distn. lights
 295-278-5
 
 91995-17-4
-
-95
-
-813.11
-
-Nom de la substance
-
-Produits chimiques
-
-No CE
-
-No CAS
-
-Raison de l’inclusion dans la liste
 
 Anthracene oil, anthracene-low
 
@@ -7120,6 +7150,13 @@ Boric acid
 117-82-8
 1163-19-5
 
+Carcinogenic[1], PBT and vPvB
+Carcinogenic[2], mutagenic[3],
+PBT and vPvB
+Carcinogenic[2], mutagenic[3],
+PBT and vPvB
+Carcinogenic[2], mutagenic[3],
+PBT and vPvB
 Carcinogenic[2], mutagenic[3],
 PBT and vPvB
 Carcinogenic
@@ -7133,6 +7170,63 @@ PBT
 200-268-0
 233-139-2/
 234-343-4
+231-152-8
+
+56-35-9
+10043-35-3/
+11113-50-1
+7440-43-9
+
+Cadmium
+
+96
+
+Informations complémentaires sur la
+substance
+
+PBT
+Toxic for reproduction
+Carcinogenic
+
+813.11
+
+O sur les produits chimiques
+
+Nom de la substance
+
+No CE
+
+No CAS
+
+Raison de l’inclusion dans la liste
+
+Cadmium chloride
+
+233-296-7
+
+10108-64-2
+
+Cadmium oxide
+Cadmium sulphide
+Calcium arsenate
+Chromium trioxide
+Cobalt dichloride
+Cobalt(II) carbonate
+Cobalt(II) diacetate
+Cobalt(II) dinitrate
+Cobalt(II) sulphate
+Diarsenic pentaoxide
+Diarsenic trioxide
+Diazene-1,2-dicarboxamide (C,C’azodi(formamide))
+Diboron trioxide
+Dibutyl phthalate (DBP)
+Dibutyltin dichloride (DBTC)
+Dichromium tris(chromate)
+Diethyl sulphate
+Dihexyl phthalate
+
+215-146-2
+215-147-8
 231-904-5
 215-607-8
 231-589-4
@@ -7144,9 +7238,8 @@ PBT
 215-481-4
 204-650-8
 
-56-35-9
-10043-35-3/
-11113-50-1
+1306-19-0
+1306-23-6
 7778-44-1
 1333-82-0
 7646-79-9
@@ -7159,28 +7252,27 @@ PBT
 123-77-3
 
 215-125-8
+201-557-4
+211-670-0
+246-356-2
+200-589-6
+201-559-5
 
 1303-86-2
+84-74-2
+683-18-1
+24613-89-6
+64-67-5
+84-75-3
 
-Calcium arsenate
-Chromium trioxide
-Cobalt dichloride
-Cobalt(II) carbonate
-Cobalt(II) diacetate
-Cobalt(II) dinitrate
-Cobalt(II) sulphate
-Diarsenic pentaoxide
-Diarsenic trioxide
-Diazene-1,2-dicarboxamide (C,C'azodi(formamide))
-Diboron trioxide
-
-96
-
-Informations complémentaires
-sur la substance
-
-PBT
-Toxic for reproduction
+Carcinogenic,
+Mutagenic,
+Toxic for reproduction and
+Equivalent level of concern
+having probable serious
+effects to human health
+Carcinogenic
+Carcinogenic
 Carcinogenic
 Carcinogenic and mutagenic
 Carcinogenic and toxic for reproduction
@@ -7193,15 +7285,22 @@ Carcinogenic
 Equivalent level of concern having
 probable serious effects to human health
 Toxic for reproduction
+Toxic for reproduction
+Toxic for reproduction
+Carcinogenic
+Carcinogenic; Mutagenic
+Toxic for reproduction
+
+97
+
+Informations complémentaires sur la
+substance
 
 813.11
 
-O sur les produits chimiques
+Produits chimiques
 
 Nom de la substance
-
-Informations complémentaires
-sur la substance
 
 No CE
 
@@ -7209,39 +7308,49 @@ No CAS
 
 Raison de l’inclusion dans la liste
 
-Dibutyl phthalate (DBP)
-Dibutyltin dichloride (DBTC)
-Dichromium tris(chromate)
-Diethyl sulphate
 Diisobutyl phthalate
 Diisopentylphthalate
 Dimethyl sulphate
 Dinoseb (6-sec-butyl-2,4-dinitrophenol)
 Dioxobis(stearato)trilead
+Disodium 3,3’-[[1,1’-biphenyl]-4,4’diylbis(azo)]bis(4-aminonaphthalene-1-sulphonate)
+(C.I. Direct Red 28)
+Disodium 4-amino-3-[[4’-[(2,4diaminophenyl)azo][1,1’-biphenyl]-4-yl]azo] -5hydroxy-6-(phenylazo)naphthalene-2,7-disulphonate
+(C.I. Direct Black 38)
 Disodium tetraborate, anhydrous
 
-201-557-4
-211-670-0
-246-356-2
-200-589-6
 201-553-2
 210-088-4
 201-058-1
 201-861-7
 235-702-8
+209-358-4
+
+84-69-5
+605-50-5
+77-78-1
+88-85-7
+12578-12-0
+573-58-0
+
+Toxic for reproduction
+Toxic for reproduction
+Carcinogenic
+Toxic for reproduction
+Toxic for reproduction
+Carcinogenic
+
+217-710-3
+
+1937-37-7
+
+Carcinogenic
+
 215-540-4
 
 Toxic for reproduction
-Toxic for reproduction
-Carcinogenic
-Carcinogenic; Mutagenic
-Toxic for reproduction
-Toxic for reproduction
-Carcinogenic
-Toxic for reproduction
-Toxic for reproduction
-Toxic for reproduction
 
+Dipentyl phthalate (DPP)
 Fatty acids, C16-18, lead salts
 Formaldehyde, oligomeric reaction products
 with aniline
@@ -7252,23 +7361,21 @@ Heptacosafluorotetradecanoic acid
 Hexabromocyclododecane (HBCDD) and
 all major diastereoisomers identified:
 
+205-017-9
 292-966-7
 500-036-1
 
-84-74-2
-683-18-1
-24613-89-6
-64-67-5
-84-69-5
-605-50-5
-77-78-1
-88-85-7
-12578-12-0
 1303-96-4/
 1330-43-4/
 12179-04-3
+131-18-0
 91031-62-8
 25214-70-4
+
+98
+
+Informations complémentaires sur la
+substance
 
 Alpha-hexabromocyclododecane
 Beta-hexabromocyclododecane
@@ -7292,6 +7399,7 @@ Gamma-hexabromocyclododecane
 (134237-52-8)
 
 Toxic for reproduction
+Toxic for reproduction
 Carcinogenic
 Toxic for reproduction
 Carcinogenic
@@ -7299,38 +7407,38 @@ vPvB
 vPvB
 PBT
 
-97
-
 813.11
 
-Produits chimiques
+O sur les produits chimiques
 
 Nom de la substance
 
-Informations complémentaires
-sur la substance
+Informations complémentaires sur la
+substance
 
-Hexahydromethylphthalic anhydride [a],
-Hexahydro-4-methylphthalic anhydride [b],
-Hexahydro-1-methylphthalic anhydride [c],
-Hexahydro-3-methylphthalic anhydride [d]
+Hexahydromethylphthalic anhydride [1],
+Hexahydro-4-methylphthalic anhydride [2],
+Hexahydro-1-methylphthalic anhydride [3],
+Hexahydro-3-methylphthalic anhydride [4]
 
-The individual isomers [b], [c] and 247-094-1,
-[d] (including their cis- and trans- 243-072-0,
+The individual isomers [2], [3] and 247-094-1,
+[4] (including their cis- and trans- 243-072-0,
 stereo isomeric forms) and all
 256-356-4,
 possible combinations of the
-isomers [a] are covered by this
+isomers [1] are covered by this
 260-566-1
 entry
 206-114-9
 
 Hydrazine
+Imidazolidine-2-thione (2-imidazoline-2-thiol)
 Lead bis(tetrafluoroborate)
 Lead chromate
 Lead chromate molybdate sulphate red
 (C.I. Pigment Red 104)
 Lead cyanamidate
+Lead di(acetate)
 Lead diazide, Lead azide
 Lead dinitrate
 Lead dipicrate
@@ -7343,9 +7451,8 @@ Yellow 34)
 Lead titanium trioxide
 Lead titanium zirconium oxide
 Lead(II) bis(methanesulfonate)
-Methoxyacetic acid
 
-98
+99
 
 No CE
 
@@ -7363,21 +7470,25 @@ probable serious effects to human health
 
 Carcinogenic
 
+202-506-9
 237-486-0
 231-846-0
 235-759-9
 
 302-01-2/
 7803-57-8
+96-45-7
 13814-96-5
 7758-97-6
 12656-85-8
 
 Toxic for reproduction
+Toxic for reproduction
 Carcinogenic and toxic for reproduction
 Carcinogenic and toxic for reproduction
 
 244-073-9
+206-104-4
 236-542-1
 233-245-9
 229-335-2
@@ -7388,6 +7499,7 @@ Carcinogenic and toxic for reproduction
 215-693-7
 
 20837-86-9
+301-04-2
 13424-46-9
 10099-74-8
 6477-64-1
@@ -7401,6 +7513,7 @@ Toxic for reproduction
 Toxic for reproduction
 Toxic for reproduction
 Toxic for reproduction
+Toxic for reproduction
 Carcinogenic and toxic for reproduction
 Toxic for reproduction
 Toxic for reproduction
@@ -7410,26 +7523,23 @@ Carcinogenic and toxic for reproduction
 235-038-9
 235-727-4
 401-750-5
-210-894-6
 
 12060-00-3
 12626-81-2
 17570-76-2
-625-45-6
 
-Toxic for reproduction
 Toxic for reproduction
 Toxic for reproduction
 Toxic for reproduction
 
 813.11
 
-O sur les produits chimiques
+Produits chimiques
 
 Nom de la substance
 
-Informations complémentaires
-sur la substance
+Informations complémentaires sur la
+substance
 
 No CE
 
@@ -7437,8 +7547,9 @@ No CAS
 
 Raison de l’inclusion dans la liste
 
+Methoxyacetic acid
 Methyloxirane (Propylene oxide)
-N,N,N',N'-tetramethyl-4,4'-methylenedianiline
+N,N,N’,N’-tetramethyl-4,4’-methylenedianiline
 (Michler’s base)
 N,N-dimethylacetamide
 N,N-dimethylformamide
@@ -7448,6 +7559,7 @@ o-aminoazotoluene
 Orange lead (lead tetroxide)
 o-Toluidine
 Pentacosafluorotridecanoic acid
+Pentadecafluorooctanoic acid (PFOA)
 Pentalead tetraoxide sulphate
 Pentazinc chromate octahydroxide
 Phenolphthalein
@@ -7456,23 +7568,26 @@ Pitch, coal tar, high temp.
 Potassium chromate
 Potassium dichromate
 
+210-894-6
 200-879-2
 202-959-2
 
+625-45-6
 75-56-9
 101-61-1
 
+Toxic for reproduction
 Carcinogenic; Mutagenic
 Carcinogenic
 
 204-826-4
 200-679-5
 201-182-6
-–
 202-591-2
 215-235-6
 202-429-0
 276-745-2
+206-397-9
 235-067-7
 256-418-0
 201-004-7
@@ -7489,6 +7604,7 @@ Carcinogenic
 1314-41-6
 95-53-4
 72629-94-8
+335-67-1
 12065-90-6
 49663-84-5
 77-09-8
@@ -7515,6 +7631,7 @@ Toxic for reproduction
 Carcinogenic
 vPvB
 Toxic for reproduction
+Toxic for reproduction
 Carcinogenic
 Carcinogenic
 Toxic for reproduction
@@ -7525,49 +7642,47 @@ reproduction
 Carcinogenic
 Toxic for reproduction
 
-99
+100
 
 813.11
 
+O sur les produits chimiques
+
 Nom de la substance
 
-Produits chimiques
+No CAS
 
-Informations complémentaires
-sur la substance
+Raison de l’inclusion dans la liste
 
-No CE
-
-272-271-5
 Silicic acid (H2Si2O5), barium salt (1:1), lead-doped with lead (Pb) content above the
+272-271-5
 applicable generic concentration
-limit for «toxicity for reproduction»
+limit for ’toxicity for reproduction’
 Repr. 1A (CLP) or category 1
 (DSD); the substance is a member
-of the group entry of lead compounds, with index number
-082-001-00-6 in Regulation (EC)
-No 1272/2008
+of the group entry of lead compounds, with index number 082001-00-6 in Regulation (EC) No
+1272/2008
 Silicic acid, lead salt
 234-363-3
 Sodium chromate
 231-889-5
+
+68784-75-8
+
+Toxic for reproduction
+
+11120-22-2
+7775-11-3
+
 Sodium dichromate
 
 234-190-3
 
-Strontium chromate
-Sulfurous acid, lead salt, dibasic
-Tetraboron disodium heptaoxide, hydrate
-Tetraethyllead
-Tetralead trioxide sulphate
-Trichloroethylene
-Tricosafluorododecanoic acid
-Triethyl arsenate
-Trilead bis(carbonate)dihydroxide
-Trilead diarsenate
-Trilead dioxide phosphonate
-Tris(2-chloroethyl)phosphate
+Sodium perborate; perboric acid, sodium; salt
 
+239-172-9;
+234-390-0
+231-556-4
 232-142-6
 263-467-1
 235-541-3
@@ -7579,41 +7694,19 @@ Tris(2-chloroethyl)phosphate
 215-290-6
 222-979-5
 235-252-2
-204-118-5
-
-100
-
-No CAS
-
-Raison de l’inclusion dans la liste
-
-68784-75-8
-
-Toxic for reproduction
-
-11120-22-2
-7775-11-3
-
-Toxic for reproduction
-Carcinogenic, mutagenic and toxic for
-reproduction
-Carcinogenic, mutagenic and toxic for
-reproduction
-Carcinogenic
-Toxic for reproduction
-Toxic for reproduction
-Toxic for reproduction
-Toxic for reproduction
-Carcinogenic
-vPvB
-Carcinogenic
-Toxic for reproduction
-Carcinogenic and toxic for reproduction
-Toxic for reproduction
-Toxic for reproduction
 
 7789-12-0/
 10588-01-9
+–
+
+Toxic for reproduction
+Carcinogenic, mutagenic and toxic for
+reproduction
+Carcinogenic, mutagenic and toxic for
+reproduction
+Toxic for reproduction
+
+7632-04-4
 7789-06-2
 62229-08-7
 12267-73-1
@@ -7625,22 +7718,87 @@ Toxic for reproduction
 1319-46-6
 3687-31-8
 12141-20-7
-115-96-8
+
+Toxic for reproduction
+Carcinogenic
+Toxic for reproduction
+Toxic for reproduction
+Toxic for reproduction
+Toxic for reproduction
+Carcinogenic
+vPvB
+Carcinogenic
+Toxic for reproduction
+Carcinogenic and toxic for reproduction
+Toxic for reproduction
+
+Sodium peroxometaborate
+Strontium chromate
+Sulfurous acid, lead salt, dibasic
+Tetraboron disodium heptaoxide, hydrate
+Tetraethyllead
+Tetralead trioxide sulphate
+Trichloroethylene
+Tricosafluorododecanoic acid
+Triethyl arsenate
+Trilead bis(carbonate)dihydroxide
+Trilead diarsenate
+Trilead dioxide phosphonate
+
+101
+
+Informations complémentaires sur la
+substance
+
+No CE
 
 813.11
 
-O sur les produits chimiques
+Produits chimiques
 
 Nom de la substance
 
-Informations complémentaires
-sur la substance
-
+Tris(2-chloroethyl)phosphate
+Trixylyl phosphate
 Zirconia Aluminosilicate Refractory
 Ceramic Fibres
 
-are fibres covered by index
+α,α-Bis[4-(dimethylamino)phenyl]-4(phenylamino)naphthalene-1-methanol
+(C.I. Solvent Blue 4)
+[*]
+[1]
+[2]
+
+102
+
+Informations complémentaires sur la
+substance
+
+No CE
+
+No CAS
+
+Raison de l’inclusion dans la liste
+
+204-118-5
+246-677-8
 –
+
+115-96-8
+25155-23-1
+Extracted from
+Index no.
+650-017-00-8
+
+Toxic for reproduction
+Toxic for reproduction
+Carcinogenic
+
+6786-83-0
+
+Carcinogenic
+
+are fibres covered by index
 number 650-017-00-8 in
 Annex VI, part 3, table 3.2 of
 Regulation (EC) No 1272/2008
@@ -7650,8 +7808,8 @@ of the Council of 16 December
 and packaging of substances and
 mixtures, and fulfil the two following conditions: a) Al2O3, SiO2 and
 ZrO2 are present within the following concentration ranges: Al2O3:
-35–36 % w/w, and SiO2:
-47.5–50 % w/w, and ZrO2:
+35–36 % w/w, and SiO2: 47.5–
+50 % w/w, and ZrO2:
 15–17 % w/w, b) fibres have a
 length weighted geometric mean
 diameter less two standard geometric errors of 6 or less micrometres
@@ -7660,41 +7818,9 @@ with ≥ 0.1 % of Michler’s ketone 229-851-8
 (EC No. 202-027-5) or Michler’s
 base (EC No. 202-959-2)
 
-α,α-Bis[4-(dimethylamino)phenyl]-4(phenylamino)naphthalene-1-methanol
-(C.I. Solvent Blue 4)
-
-[1]
-[2]
-[3]
-
-No CE
-
-No CAS
-
-Raison de l’inclusion dans la liste
-
-Extracted from
-Index no.
-650-017-00-8
-
-Carcinogenic
-
-6786-83-0
-
-Carcinogenic
-
 The EC number includes both anhydrous and hydrated forms of a substance and consequently the entries cover both these forms. The CAS number included
 may be for the anhydrous form only, and therefore the CAS number shown does not always describe the entry accurately.
 The substance does not meet the criteria for identification as a carcinogen in situations where it contains less than 0.005 % (w/w) benzo[a]pyrene
 (EINECS No 200-028-5)
 The substance does not meet the criteria for identification as a carcinogen in situations where it contains less than 0.005 % (w/w) benzo[a]pyrene
 (EINECS No 200-028-5) and less than 0,1 % w/w benzene (EINECS No 200-753-7).]
-Does not meet the criteria for identification as a mutagen if it contains less than 0.1 % w/w benzene (EINECS No 200-753-7)
-
-101
-
-813.11
-
-102
-
-Produits chimiques
