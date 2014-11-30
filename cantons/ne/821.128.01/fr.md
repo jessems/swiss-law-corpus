@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.128.01"
 title: "Arrêté fixant la liste des hôpitaux sis en dehors du canton de Neuchâtel"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/58075/fr"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/58077/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10992"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Neuchâtel
 
 Etat au
 er
-1 août 2013
+1 décembre 2014
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
@@ -117,7 +117,7 @@ antérieur
 L'arrêté fixant la liste des hôpitaux sis en dehors du canton de
 Neuchâtel, du 18 février 1998, est abrogé.
 
-Entrée en vigueur Art. 7
+Entrée en vigueur Art. 76)
 et durée de validité
 
 1
@@ -126,8 +126,8 @@ Le présent arrêté entre en vigueur le 1er janvier 2012.
 
 2
 
-Il est valable jusqu'au 31 décembre 2014.
-
+Il est valable jusqu'au 31 décembre 2014 et prorogé jusqu'au 31 décembre
+2015.
 Publication
 
 Art. 8 Le présent arrêté est publié dans la Feuille officielle et inséré au
@@ -135,21 +135,25 @@ Recueil de la législation neuchâteloise.
 
 5)
 
+6)
+
 2
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
 (FO 2013 N° 31), avec effet au 1 août 2013.
+er
+Teneur selon A du 1 décembre 2014 (FO 2014 N° 49) avec effet immédiat
 
 821.128.01
-Annexe6)
+Annexe7)
 Liste par spécialité FMH des prestations médicales non disponibles dans
 le canton de Neuchâtel
 
 Spécialité FMH
 
-6)
+7)
 
 Prestations non disponibles dans le
 canton de Neuchâtel
