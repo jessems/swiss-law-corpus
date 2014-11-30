@@ -3,59 +3,62 @@ jurisdiction: "AI"
 number: "922.010"
 title: "Verordnung zum Jagdgesetz"
 lang: "de"
-version: "2004-10-25"
-source: "https://www.lexfind.ch/tolv/187731/de"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/2507/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/833"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 1
 
-692
+922.010
 
 Verordnung zum Jagdgesetz (JaV)
 vom 13. Juni 19891
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872 und
 Art. 3 Abs. 1 des Jagdgesetzes vom 30. April 1989 (JaG),2
 beschliesst:
+
 l. Organisation der Jagdbehörden
 Art. 13
 1
 
 Der Standeskommission obliegt der Vollzug der Jagdgesetzgebung; sie ist insbesondere zuständig für:
-a) die Wahl der Jagdkommission, der Jagdprüfungskommission, der Wildschadenkommission, der Hegekommission, des Jagdverwalters, des Wildhüters und der
-Jagdaufseher sowie die Bestimmung der Jagdverwaltung;
+a) die Wahl der Jagdkommission, der Jagdprüfungskommission, der Wildschadenkommission, der Hegekommission, des Jagdverwalters*, des Wildhüters
+und der Jagdaufseher sowie die Bestimmung der Jagdverwaltung;
 b) den Erlass von Reglementen (Jagdprüfung, Wildschaden, Hege etc.);
 c) das Aussetzen jagdbarer Tiere (Art. 6 Abs. 1 des Bundesgesetzes über die
 Jagd und den Schutz wildlebender Säugetiere und Vögel vom 20. Juni 1986,
 JSG);
-d) die Festlegung der Gebühren für Irrtumsabschüsse, Gästebewilligungen und der
-Abschussprämien für schadenstiftende Wild- und Vogelarten;
+d) die Festlegung der Gebühren für Irrtumsabschüsse, Gästebewilligungen und
+der Abschussprämien für schadenstiftende Wild- und Vogelarten;
 e) die Bestimmung der Jagdzeiten, zusätzlicher Schontage, der Abschusszahlen,
 der markier- und vorweisungspflichtigen Tiere sowie des Hegeabschusses geschützter Tierarten (Art. 3 Abs. 1 JSG; Art. 4 Abs. 1 der Verordnung über die
-Jagd und den Schutz wildlebender Säugetiere und Vögel vom 29. Februar 1988,
-JSV);
-f) den Erlass von Schutzbestimmungen für gefährdete einheimische Tierarten (Art.
-5 Abs. 4 JSG);
+Jagd und den Schutz wildlebender Säugetiere und Vögel vom 29. Februar
+1988, JSV);
+f) den Erlass von Schutzbestimmungen für gefährdete einheimische Tierarten
+(Art. 5 Abs. 4 JSG);
 g) den Erlass von Schutzbestimmungen für Mutter- und Jungtiere (Art. 7 Abs. 5
 JSG);
-h) die Einschränkung der Jagdgebiete für bestimmte Wildarten (Art. 3 Abs. 2 JSG),
-der Gästebewilligungen sowie der Zulassung von Jägern mit ausserkantonaler
-Jagdprüfung;
-i) die Ausscheidung von Jagdbann- und Schongebieten (Art. 11 Abs. 4 JSG);
-1 Mit Revisionen vom 13. September 1999, 25. März 2002 und 25. Oktober 2004.
+h) die Einschränkung der Jagdgebiete für bestimmte Wildarten (Art. 3 Abs. 2
+JSG), der Gästebewilligungen sowie der Zulassung von Jägern mit ausserkantonaler Jagdprüfung;
+
+1 Mit Revisionen vom 13. September 1999, 25. März 2002, 25. Oktober 2004 und 1. Dezember 2014.
 2 Titel und Ingress abgeändert durch GrRB vom 25. Oktober 2004.
 3 Abgeändert (Abs. 1 lit. a, d und h) durch GrRB vom 25. März 2002. Abgeändert (Abs. 1 lit. c und e)
 durch GrRB vom 25. Oktober 2004.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Standeskommission
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
-692
+922.010
 
+i)
 k)
 l)
 m)
@@ -63,6 +66,7 @@ n)
 
 2
 
+die Ausscheidung von Jagdbann- und Schongebieten (Art. 11 Abs. 4 JSG);
 den Erlass von Befahrungsverboten für die Jäger während der Jagdzeit;
 den Erlass von Kontrollvorschriften;
 tierseuchenpolizeiliche Massnahmen;
@@ -87,10 +91,11 @@ der damit beauftragten Kommissionen und Amtsstellen aus.
 Es ist zuständig für:
 a) die Aufsicht über das Jagdschiessen;
 b) den Einzug von verbotenen Geräten, Waffen und gefrevelten Tieren; vorbehalten bleibt die Zuständigkeit der Strafverfolgungsbehörde;
-c) die Bewilligung von Gesuchen für Veranstaltungen sportlicher oder anderer Natur gemäss Art. 37 Abs. 2 dieser Verordnung;
+c) die Bewilligung von Gesuchen für Veranstaltungen sportlicher oder anderer
+Natur gemäss Art. 37 Abs. 2 dieser Verordnung;
 d) die Instruktion und die Beaufsichtigung des Wildhüters (Art. 14 Abs. 2 JSG);
-e) die Vernehmlassungen zu Bewilligungsgesuchen für Bauten und Anlagen (Art. 7
-Abs. 6 JSG);
+e) die Vernehmlassungen zu Bewilligungsgesuchen für Bauten und Anlagen
+(Art. 7 Abs. 6 JSG);
 f) die Anordnung von Hege- und Sonderjagden.
 Art. 32
 Jagdkommission
@@ -104,20 +109,20 @@ Die Jagdkommission ist das beratende Organ der Standeskommission.
 Sie besteht aus maximal zehn Mitgliedern. Ihr gehören unter dem Vorsitz des Vorstehers des Bau- und Umweltdepartementes der Landeshauptmann, der Kantonstierarzt, der Oberförster, der Jagdverwalter und/oder der Wildhüter sowie vier Vertreter der Jägerschaft an. Für die Vertreter der Jägerschaft hat der kantonale
 Patentjägerverein das Vorschlagsrecht.
 
-1 Geändert (Abs. 1) durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000. Abs. 2 lit. c
+1 Abgeändert (Abs. 1) durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000. Abs. 2 lit. c
 und d aufgehoben, neu geordnet und mit lit. f ergänzt durch GrRB vom 25. März 2002.
-2 Geändert (Abs. 2) durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000. Abgeändert
-(Abs. 2) durch GrRB vom 25. März 2002.
+2 Abgeändert (Abs. 2) durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000. Abgeändert (Abs. 2) durch GrRB vom 25. März 2002.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 3
 
-692
+922.010
 
 Art. 41
 1
 
-Der Jagdprüfungskommission obliegt die Vorbereitung und Durchführung der Jagdprüfung gemäss den Bestimmungen des Jagdprüfungsreglementes.
+Der Jagdprüfungskommission obliegt die Vorbereitung und Durchführung der
+Jagdprüfung gemäss den Bestimmungen des Jagdprüfungsreglementes.
 
 Jagdprüfungskommission
 
@@ -138,20 +143,17 @@ Wildschadenund Hegekommission
 Art. 62
 1
 
-Soweit weder Bundesrecht noch kantonales Recht ein anderes Organ für zuständig
-erklären, vollzieht die Jagdverwaltung die Vorschriften über die Jagd und den Schutz
-wildlebender Säugetiere und Vögel. Sie untersteht dem Vorsteher des Bau- und
-Umweltdepartementes.
+Soweit weder Bundesrecht noch kantonales Recht ein anderes Organ für zuständig erklären, vollzieht die Jagdverwaltung die Vorschriften über die Jagd und den
+Schutz wildlebender Säugetiere und Vögel. Sie untersteht dem Vorsteher des Bauund Umweltdepartementes.
 2
 
 Sie ist insbesondere zuständig für:
 a) den Vollzug der Jagdvorschriften sowie der Beschlüsse und Verfügungen der
 ihr übergeordneten Organe;
-b) die Überprüfung der Jagdberechtigung der Patentbewerber und die Ausgabe der
-Jagdpatente sowie der Gästebewilligungen;
+b) die Überprüfung der Jagdberechtigung der Patentbewerber und die Ausgabe
+der Jagdpatente sowie der Gästebewilligungen;
 c) die Erstellung der Statistiken und der Jahresberichte;
-d) die Erteilung der Bewilligung an Jagdpolizeiorgane und Jäger, welche verbotene
-Hilfsmittel einsetzen dürfen, sowie die Führung der Liste dieser Berechtigten
+d) die Erteilung der Bewilligung an Jagdpolizeiorgane und Jäger, welche verbotene Hilfsmittel einsetzen dürfen, sowie die Führung der Liste dieser Berechtigten
 (Art. 3 Abs. 2 JSV);
 e) die Führung des Registers der im Kanton wohnhaften Personen, die geschützte
 Tiere präparieren (Art. 5 Abs. 2 JSV);
@@ -159,20 +161,19 @@ f) die Anordnung von Massnahmen gegen Tiere gemäss Art. 8 Abs. 1 JSV, die in
 Freiheit gelangt sind (Art. 8 Abs. 2 JSV);
 g) die Erteilung der Bewilligung zur Markierung jagdbarer Säugetiere und Vögel
 (Art. 13 JSV);
-h) die vorübergehende und dauernde Einstellung der offenen, lauten Niederwildjagd
-bei frühzeitigem Schneefall und ergänzende Bestimmungen zur Passjagd;
+h) die vorübergehende und dauernde Einstellung der offenen, lauten Niederwildjagd bei frühzeitigem Schneefall und ergänzende Bestimmungen zur Passjagd;
 i) die Anordnung des Abschusses von schadenstiftenden Tieren ausserhalb der
 ordentlichen Jagdzeit (Art. 12 Abs. 2 JSG).
 
-1 Geändert (Abs. 2) durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000.
-2 Geändert (Abs. 1) durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000. Ergänzt
+1 Abgeändert (Abs. 2) durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000.
+2 Abgeändert (Abs. 1) durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000. Ergänzt
 (Abs. 2 lit. b, h und i) durch GrRB vom 25. März 2002.
 
 Jagdverwaltung
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
-692
+922.010
 
 4
 
@@ -181,14 +182,14 @@ Wildhüter
 
 1
 
-Der Wildhüter übt insbesondere hegerische und jagdpolizeiliche Funktionen aus. Er
-untersteht dem Vorsteher des Bau- und Umweltdepartementes.
+Der Wildhüter übt insbesondere hegerische und jagdpolizeiliche Funktionen aus.
+Er untersteht dem Vorsteher des Bau- und Umweltdepartementes.
 2
 
 Der Wildhüter wird auf Kosten des Kantons ausgerüstet, bewaffnet und besoldet.
+
 II. Jagdberechtigung
 Art. 82
-
 Voraussetzungen der Jagdberechtigung
 
 1
@@ -197,14 +198,15 @@ Jagdberechtigt ist jede natürliche Person, die
 a) Schweizerbürger oder niedergelassener Ausländer ist und im Kanton Appenzell
 I. Rh. seit mindestens einem Jahr Wohnsitz hat;
 b) volljährig und handlungsfähig ist;
-c) sich über eine gültige Jagdprüfung des Kantons Appenzell I.Rh. oder eines anderen Kantons ausweist;
+c) sich über eine gültige Jagdprüfung des Kantons Appenzell I.Rh. oder eines
+anderen Kantons ausweist;
 d) keinen Verweigerungsgründen nach Art. 10 dieser Verordnung unterliegt;
 e) eine den Vorschriften des JSG entsprechende Haftpflichtversicherung abgeschlossen hat.
 2
 
 Jagdberechtigt sind zudem natürliche Personen, die seit mindestens fünf Jahren
-eine ausserkantonale Jagdprüfung erfolgreich abgelegt, seit mindestens fünf Jahren
-im Kanton Appenzell I.Rh. Wohnsitz und nach den Bestimmungen des Hegereglementes die Mindestanzahl Hegestunden im Kanton absolviert haben und die Voraussetzungen im Sinne von Abs. 1 dieses Artikels erfüllen.
+eine ausserkantonale Jagdprüfung erfolgreich abgelegt, seit mindestens fünf Jahren im Kanton Appenzell I.Rh. Wohnsitz und nach den Bestimmungen des Hegereglementes die Mindestanzahl Hegestunden im Kanton absolviert haben und die
+Voraussetzungen im Sinne von Abs. 1 dieses Artikels erfüllen.
 Art. 8a3
 Gästebewilligungen
 
@@ -214,27 +216,30 @@ Einladungsberechtigt ist, wer die betreffende Patentart gelöst hat.
 
 2
 
-Je Patentart darf eine einladungsberechtigte Person höchstens einen Gast einladen. Die Gültigkeit der Gästebewilligung entspricht grundsätzlich der Dauer der jeweiligen Patentart.
+Je Patentart darf eine einladungsberechtigte Person höchstens einen Gast einladen. Die Gültigkeit der Gästebewilligung entspricht grundsätzlich der Dauer der
+jeweiligen Patentart.
 3
 
 Der Gast muss sich über einen seit fünf Jahren gültigen Jagdfähigkeitsausweis
 sowie eine vorschriftsgemässe Haftpflichtversicherung ausweisen. Er hat unter
-Nennung des einladenden Patentinhabers eine persönliche Gästebewilligung zu lösen. Er ist nur im Beisein und mit Zustimmung des einladenden Patentinhabers berechtigt, Abschüsse auf dessen Abschusskontingent zu tätigen. Nicht kontingentierte Tiere mit Ausnahme des Rot- und Schwarzwildes sind frei.
-1 Geändert (Abs. 1) durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000. Aufgehoben
-(Abs. 3) durch GrRB vom 25. Oktober 2004.
+Nennung des einladenden Patentinhabers eine persönliche Gästebewilligung zu
+lösen. Er ist nur im Beisein und mit Zustimmung des einladenden Patentinhabers
+berechtigt, Abschüsse auf dessen Abschusskontingent zu tätigen. Nicht kontingentierte Tiere mit Ausnahme des Rot- und Schwarzwildes sind frei.
+
+1 Abgeändert (Abs. 1) durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000. Aufgehoben (Abs. 3) durch GrRB vom 25. Oktober 2004.
 2 Abgeändert (Abs. 1 lit. c) und ergänzt (Abs. 2) durch GrRB vom 25. März 2002. Abgeändert (Abs. 1
 lit. d und Abs. 2) durch GrRB vom 25. Oktober 2004.
 3 Eingefügt durch GrRB vom 25. März 2002. Aufgehoben (Abs. 5) durch GrRB vom 25. Oktober 2004.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 5
 
-692
+922.010
 
 4
 
-Die Standeskommission kann die Bewilligungsdauer sowie die Anzahl der
-Bewilligungen und das Abschusskontingent der Gäste einschränken.
+Die Standeskommission kann die Bewilligungsdauer sowie die Anzahl der Bewilligungen und das Abschusskontingent der Gäste einschränken.
+
 III. Jagdpatente
 Art. 9
 1
@@ -248,7 +253,6 @@ Jagdpatent
 
 Die Jagdpatente sind für ein Jagdjahr gültig; das Jagdjahr beginnt am 1. September.
 Art. 101
-
 1
 
 Kein Patent erhalten Bewerber:
@@ -259,14 +263,11 @@ d) die fällige Steuern oder Bussen trotz Zahlungsaufforderung bis zum Erwerb de
 Jagdpatentes nicht beglichen haben;
 e) die zu einer unbedingt vollziehbaren Freiheitsstrafe von mindestens sechs Monaten verurteilt wurden, bis vier Jahre nach Beendigung des Strafvollzugs;
 f) die fällige Jagdbussen, Verfahrenskosten und Patenttaxen nicht bezahlt haben;
-g) die für eine weidgerechte Jagdausübung und Waffenhandhabung keine Gewähr
-bieten;
+g) die für eine weidgerechte Jagdausübung und Waffenhandhabung keine Gewähr bieten;
 h) die das jährlich festgesetzte Jagdschiessen nicht vorschriftsgemäss absolviert,
-sowie das verlangte Kugelprogramm für die Hochwildjagd nicht zu 60 % und das
-Schrotprogramm für die Niederwildjagd nicht zu 50 % bestanden haben. Für die
-kombinierten Waffen ist ein reduziertes Programm erforderlich. Es gelten jedoch
-die gleichen Anforderungen. Die Anzahl der entsprechenden Versuche ist auf
-drei zu beschränken;
+sowie das verlangte Kugelprogramm für die Hochwildjagd nicht zu 60 % und
+das Schrotprogramm für die Niederwildjagd nicht zu 50 % bestanden haben.
+Für die kombinierten Waffen ist ein reduziertes Programm erforderlich. Es gelten jedoch die gleichen Anforderungen. Die Anzahl der entsprechenden Versuche ist auf drei zu beschränken;
 i) die der Hegetätigkeit trotz zweimaliger Aufforderung des Wildhüters oder einer
 von diesem bevollmächtigten Person nicht Folge leisteten;
 auf die Dauer von mindestens zwei Jahren:
@@ -276,16 +277,15 @@ j) die wegen Tierquälerei verurteilt worden sind.
 Keine Gästebewilligung erhalten Bewerber:
 a) denen die Jagdberechtigung entzogen worden ist;
 b) die fällige Jagdbussen, Verfahrenskosten und Patenttaxen nicht bezahlt haben;
-c) die für eine weidgerechte Jagdausübung und Waffenhandhabung keine Gewähr
-bieten;
+c) die für eine weidgerechte Jagdausübung und Waffenhandhabung keine Gewähr bieten;
 1 Abgeändert (Abs. 1) und ergänzt (Abs. 2) durch GrRB vom 25. März 2002. Abgeändert (Abs. 2 lit. c)
 durch GrRB vom 25. Oktober 2004.
 
 Patentverweigerungsgründe
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
-692
+922.010
 
 6
 
@@ -305,7 +305,8 @@ Die Ausübung der Passjagd bedarf einer Bewilligung. Sie wird nur Inhabern des
 Hoch- oder Niederwildjagdpatentes erteilt.
 3
 
-Im Interesse einer artgerechten Bejagung, zur Anpassung der Bestände an die Belastbarkeit des Lebensraumes, zur Begrenzung der Wildschäden und aus seuchenpolizeilichen Gründen kann die Standeskommission weitere Jagdarten bewilligen.
+Im Interesse einer artgerechten Bejagung, zur Anpassung der Bestände an die
+Belastbarkeit des Lebensraumes, zur Begrenzung der Wildschäden und aus seuchenpolizeilichen Gründen kann die Standeskommission weitere Jagdarten bewilligen.
 Art. 121
 Patenterwerb
 a. Anmeldung
@@ -347,13 +348,13 @@ Gebühren für Gästebewilligungen werden nicht zurückerstattet.
 
 1 Abgeändert (Abs. 2) durch GrRB vom 25. März 2002 und 25. Oktober 2004.
 2 Abgeändert durch GrRB vom 25. März 2002.
-3 Geändert durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000. Abgeändert durch
+3 Abgeändert durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000. Abgeändert durch
 GrRB vom 25. März 2002.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 7
 
-692
+922.010
 
 Art. 151
 1
@@ -361,8 +362,9 @@ Art. 151
 Der Jagdpatent- und Gästebewilligungsinhaber ist verpflichtet, die jagdlichen Vorschriften einzuhalten, die Jagd weidmännisch auszuüben und das Wild zu hegen.
 2
 
-Der Jagdpatentinhaber hat insbesondere bei hegerischen Massnahmen und bei der
-Bekämpfung von Tierseuchen, zu welchen er vom Wildhüter oder von einer von diesem bevollmächtigten Person aufgeboten wird, Hegestunden zu leisten.
+Der Jagdpatentinhaber hat insbesondere bei hegerischen Massnahmen und bei
+der Bekämpfung von Tierseuchen, zu welchen er vom Wildhüter oder von einer von
+diesem bevollmächtigten Person aufgeboten wird, Hegestunden zu leisten.
 
 Verpflichtungen
 des Jagdpatentinhabers
@@ -382,7 +384,8 @@ Obligatorisches
 Jagdschiessen
 
 Art. 172
-Das Jagdpatent und die Gästebewilligung sind bei der Ausübung der Jagd stets mitzuführen und auf Verlangen den Jagdpolizeiorganen vorzuweisen.
+Das Jagdpatent und die Gästebewilligung sind bei der Ausübung der Jagd stets
+mitzuführen und auf Verlangen den Jagdpolizeiorganen vorzuweisen.
 
 Vorweispflicht
 
@@ -402,14 +405,13 @@ Die Standeskommission legt die Jagdzeiten alljährlich fest und bestimmt die jag
 
 1 Abgeändert durch GrRB vom 25. März 2002.
 2 Abgeändert durch GrRB vom 25. März 2002.
-3 Geändert (Abs. 3) durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000. Abgeändert
-durch GrRB vom 25. März 2002.
+3 Abgeändert (Abs. 3) durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000. Abgeändert durch GrRB vom 25. März 2002.
 
 Jagdzeiten
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
-692
+922.010
 
 8
 
@@ -427,8 +429,7 @@ Das Jagen ist mit Ausnahme der Passjagd zur Nachtzeit untersagt.
 
 3
 
-Während der offenen, lauten Niederwildjagd sind auch der Mittwoch und der Freitag
-Schontage.
+Während der offenen, lauten Niederwildjagd sind auch der Mittwoch und der Freitag Schontage.
 4
 
 Für die Fallenjagd gelten die Schontage nicht. Die Fallen sind namentlich zu kennzeichnen und täglich zu kontrollieren.
@@ -479,10 +480,10 @@ von Übungspatronen und nicht zugelassener Munition auf der Jagd sind untersagt.
 1 Abgeändert durch GrRB vom 25. März 2002.
 2 Abgeändert (Abs. 1 und 2) durch GrRB vom 25. März 2002.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 9
 
-692
+922.010
 
 Art. 221
 Für seuchenpolizeiliche und hegerische Massnahmen kann die Standeskommission
@@ -496,8 +497,8 @@ Art. 232
 Das Einschiessen von und das Üben mit Jagdwaffen, inkl. Spezialwaffen für Jagdschiessen, ist nur in dafür bestimmten Anlagen gestattet.
 2
 
-Vorbehalten bleibt das Einschiessen während der Jagdzeit bei Unstimmigkeiten der
-Waffe.
+Vorbehalten bleibt das Einschiessen während der Jagdzeit bei Unstimmigkeiten
+der Waffe.
 
 Einschiessen;
 Übungsschiessen
@@ -537,21 +538,20 @@ Die Jagdgebrauchshunde sind mit Rasse, Geschlecht, Farbe und Rufname im
 Jagdpatent einzutragen.
 2
 
-Das Verwenden von Hunden, die in keinem Jagdpatent eingetragen sind, ist auf der
-Jagd untersagt.
+Das Verwenden von Hunden, die in keinem Jagdpatent eingetragen sind, ist auf
+der Jagd untersagt.
 
 1 Abgeändert durch GrRB vom 25. Oktober 2004.
 2 Abgeändert (Abs. 1) durch GrRB vom 25. Oktober 2004.
-3 Geändert (Abs. 2) durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000. Abgeändert
-(Abs. 1) durch GrRB vom 25. März 2002. Abgeändert (Marginalie) durch GrRB vom 25. Oktober
+3 Abgeändert (Abs. 2) durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000. Abgeändert (Abs. 1) durch GrRB vom 25. März 2002. Abgeändert (Marginalie) durch GrRB vom 25. Oktober
 2004.
 4 Abgeändert (Abs. 2) und aufgehoben (bisheriger Abs. 3) durch GrRB vom 25. März 2002. Abgeändert (Abs. 1) durch GrRB vom 25. Oktober 2004.
 
 c. Patenteintrag
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
-692
+922.010
 
 10
 
@@ -576,9 +576,9 @@ Jagdausübung
 
 1
 
-Bei der Ausübung der Jagd hat sich der Jäger weidgerecht zu verhalten. Insbesondere hat er sich vor der Schussabgabe zu vergewissern, dass das Wild jagdbar und
-kein führendes Muttertier ist, die Schussdistanz genügt sowie die Stellung des Tieres eine weidgerechte Erlegung ohne Gefährdung von Menschen und Dritteigentum
-zulässt.
+Bei der Ausübung der Jagd hat sich der Jäger weidgerecht zu verhalten. Insbesondere hat er sich vor der Schussabgabe zu vergewissern, dass das Wild jagdbar
+und kein führendes Muttertier ist, die Schussdistanz genügt sowie die Stellung des
+Tieres eine weidgerechte Erlegung ohne Gefährdung von Menschen und Dritteigentum zulässt.
 2
 
 Liegt das Wild nicht im Feuer, ist der Ort des Anschusses zu markieren und eine
@@ -604,10 +604,10 @@ Jagdausübung nicht.
 1 Abgeändert durch GrRB vom 25. März 2002.
 2 Aufgehoben (Abs. 1) durch GrRB vom 25. März 2002.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 11
 
-692
+922.010
 
 Art. 311
 1
@@ -638,8 +638,9 @@ versehen und die fristgerechte Vorweisung einzuleiten. Über Ausnahmen entscheid
 Art. 333
 Den an Grundstücken Berechtigten oder von ihnen beauftragten Jagdberechtigten
 ist es ohne besondere Bewilligung gestattet:
-a) jagdbares Haarraubwild, das in Gebäulichkeiten eindringt und dort Schaden anrichtet oder anzurichten droht, unschädlich zu machen; als Schusswaffen sind
-nur Schrot- oder Kleinkaliberwaffen zulässig;
+a) jagdbares Haarraubwild, das in Gebäulichkeiten eindringt und dort Schaden
+anrichtet oder anzurichten droht, unschädlich zu machen; als Schusswaffen
+sind nur Schrot- oder Kleinkaliberwaffen zulässig;
 b) im Innern von Gebäuden sowie unter Vordächern Kastenfallen zum Fang von
 jagdbarem Haarraubwild zu stellen;
 c) Krähen und Elstern ausserhalb der Brutzeit mit Kleinkaliber- und Schrotwaffen
@@ -657,15 +658,15 @@ Jagdberechtigte erlegt werden. Es ist unverzüglich dem Wildhüter oder der Jagd
 Ausserhalb der Jagdzeit sind nur der Wildhüter, allenfalls von diesem Beauftragte
 berechtigt, kranke und verletzte Tiere zu erlegen.
 
-1 Geändert (Abs. 2) durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000.
+1 Abgeändert (Abs. 2) durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000.
 2 Abgeändert (Abs. 2) durch GrRB vom 25. März 2002.
 3 Abgeändert (lit. a und c) durch GrRB vom 25. März 2002.
 
 Kranke und verletzte Tiere
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
-692
+922.010
 
 12
 
@@ -676,17 +677,16 @@ Tiere und gefährdete Tiere
 
 1
 
+Bestandesregulierung
+
+1
+
 In Ergänzung zu den bundesrechtlichen Bestimmungen sind geschützt: Birkhahn,
 Murmeltierkätzchen, Ringeltaube, Schneehase und Schneehuhn.
 2
 
 Die Standeskommission kann gefährdete Wild- und Vogelarten auch durch gebietsmässiges Jagdverbot oder durch Beschränkung der Abschusszahlen schützen.
 Art. 36
-
-Bestandesregulierung
-
-1
-
 Der Wildbestand ist mittels Abschusszahlen so zu regulieren, dass er für den Lebensraum sowie für die Land- und Forstwirtschaft tragbar ist.
 2
 
@@ -705,11 +705,13 @@ Schutz des Lebensraumes
 Dem Schutz des Lebensraumes der wildlebenden Säugetiere und Vögel ist besondere Beachtung zu schenken.
 2
 
-Veranstaltungen sportlicher oder anderer Natur, die nachhaltige Störungen des Wildes oder dessen Lebensraumes hervorrufen können, sind bewilligungspflichtig. Das
-Befahren von Wald und Weide mit Motorrädern und Motorfahrrädern ist verboten.
+Veranstaltungen sportlicher oder anderer Natur, die nachhaltige Störungen des
+Wildes oder dessen Lebensraumes hervorrufen können, sind bewilligungspflichtig.
+Das Befahren von Wald und Weide mit Motorrädern und Motorfahrrädern ist verboten.
 3
 
-Zum Schutze von Einstandsgebieten des Wildes kann die Standeskommission örtlich und zeitlich begrenzte Bejagungsverbote erlassen. Aus dem gleichen Grund
+Zum Schutze von Einstandsgebieten des Wildes kann die Standeskommission
+örtlich und zeitlich begrenzte Bejagungsverbote erlassen. Aus dem gleichen Grund
 kann sie das Starten und Landen von Hängegleitern und Gleitschirmen sowie das
 Skifahren und Langlaufen beschränken.
 4
@@ -726,13 +728,14 @@ Schutzgebiete
 1
 
 Zusätzlich zu den eidgenössischen Jagdbannbezirken kann die Standeskommission kantonale Schutzgebiete ausscheiden, die der Stärkung lokal schwacher Wildbestände und dem Schutz bedrohter Wildarten vor Störungen dienen.
+
 1 Ergänzt (Abs. 4 und 5) durch GrRB vom 25. März 2002.
 2 Abgeändert (Abs. 1) durch GrRB vom 25. März 2002.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 13
 
-692
+922.010
 
 2
 
@@ -758,8 +761,8 @@ Errichten von
 Wildfütterungsstellen
 
 Art. 41
-Hunde, die unberechtigt dem Wild nachstellen, sowie streunende Katzen dürfen vom
-Wildhüter und von diesem Beauftragten erlegt werden.
+Hunde, die unberechtigt dem Wild nachstellen, sowie streunende Katzen dürfen
+vom Wildhüter und von diesem Beauftragten erlegt werden.
 
 Jagende Hunde
 und streunende
@@ -795,9 +798,9 @@ Die Standeskommission erlässt ein Wildschadenreglement, in dem die Verfahrensvo
 
 Wildschadenreglement
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
-692
+922.010
 
 14
 
@@ -841,8 +844,8 @@ Wer innerhalb der festgelegten Abschusszahlen Wild irrtümlich erlegt, hat das T
 unverzüglich dem Wildhüter oder einem von diesem bestimmten Stellvertreter vorzuweisen und den Sachverhalt wahrheitsgetreu zu schildern.
 2
 
-Die Jagdverwaltung bezeichnet die Fälle, in denen das Wild dem Erleger unter Entrichtung einer Gebühr und unter Anrechnung an das Abschusskontingent verbleibt.
-Im übrigen gilt Art. 31 Abs. 1 dieser Verordnung.
+Die Jagdverwaltung bezeichnet die Fälle, in denen das Wild dem Erleger unter
+Entrichtung einer Gebühr und unter Anrechnung an das Abschusskontingent verbleibt. Im übrigen gilt Art. 31 Abs. 1 dieser Verordnung.
 Art. 49
 Säugende Tiere
 
@@ -854,10 +857,10 @@ ist eine Gesäugehälfte wissenschaftlich begutachten zu lassen.
 1 Abgeändert durch GrRB vom 25. März 2002. Abgeändert (Abs. 2) durch GrRB vom 25. Oktober
 2004.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 15
 
-692
+922.010
 
 2
 
@@ -865,8 +868,8 @@ Bestätigt der Befund den Milchgehalt, trägt der Erleger die Kosten der Begutac
 Art. 501
 1
 
-Tot aufgefundene Wildtiere und geschützte Vögel gemäss der Bundesgesetzgebung sowie Fallwild und Trophäen geschützter Tiere verfallen dem Kanton. Der Fund
-ist dem Wildhüter oder der Kantonspolizei zu melden.
+Tot aufgefundene Wildtiere und geschützte Vögel gemäss der Bundesgesetzgebung sowie Fallwild und Trophäen geschützter Tiere verfallen dem Kanton. Der
+Fund ist dem Wildhüter oder der Kantonspolizei zu melden.
 
 Fallwild
 
@@ -911,21 +914,21 @@ Geräten
 
 3
 
-Für die Rückgabe der Waffen und Geräte sowie allfällig damit verbundene Bedingungen gilt Art. 64 des Gesetzes über die Strafprozessordnung vom 27. April 1986
-(StPO) sinngemäss.
+Für die Rückgabe der Waffen und Geräte sowie allfällig damit verbundene Bedingungen gilt Art. 267 der Schweizerischen Strafprozessordnung vom 5. Oktober
+2007 (StPO) sinngemäss.
 Art. 534
-Das Verfahren richtet sich nach der Strafprozessordnung.
+Das Verfahren richtet sich nach der Strafprozessgesetzgebung.
 
 1 Abgeändert (Abs. 2) durch GrRB vom 25. März 2002.
 2 Abgeändert (Abs. 4) durch GrRB vom 25. Oktober 2004.
-3 Abgeändert (Abs. 3) durch GrRB vom 25. Oktober 2004.
-4 Abgeändert durch GrRB vom 25. Oktober 2004.
+3 Abgeändert (Abs. 3) durch GrRB vom 25. Oktober 2004 und 1. Dezember 2014.
+4 Abgeändert durch GrRB vom 25. Oktober 2004 und 1. Dezember 2014.
 
 Verfahren
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
-692
+922.010
 
 16
 
@@ -941,8 +944,8 @@ Entzug der Jagdberechtigung
 
 1
 
-Die Jagdberechtigung wird durch den Vorsteher des Bau- und Umweltdepartementes für ein bis fünf Jahre entzogen, wenn der Täter gestützt auf Art. 18 JSG oder Art.
-51 dieser Verordnung bestraft wurde.
+Die Jagdberechtigung wird durch den Vorsteher des Bau- und Umweltdepartementes für ein bis fünf Jahre entzogen, wenn der Täter gestützt auf Art. 18 JSG oder
+Art. 51 dieser Verordnung bestraft wurde.
 2
 
 In leichten Fällen kann statt dessen innerhalb von fünf Jahren einmal eine Verwarnung ausgesprochen werden.
@@ -953,33 +956,33 @@ Art. 562
 Vorläufiger
 Entzug
 
-Dem Jäger, der ein Jagddelikt begangen hat, kann das Jagdpatent durch die Jagdpolizeiorgane oder den Vorsteher des Bau- und Umweltdepartementes vorläufig entzogen werden. Im ersteren Fall ist innert 24 Stunden Rapport an den Vorsteher des
-Bau- und Umweltdepartementes zu erstatten, welcher über den Fortbestand des
-vorläufigen Entzuges unverzüglich entscheidet.
+Dem Jäger, der ein Jagddelikt begangen hat, kann das Jagdpatent durch die Jagdpolizeiorgane oder den Vorsteher des Bau- und Umweltdepartementes vorläufig
+entzogen werden. Im ersteren Fall ist innert 24 Stunden Rapport an den Vorsteher
+des Bau- und Umweltdepartementes zu erstatten, welcher über den Fortbestand
+des vorläufigen Entzuges unverzüglich entscheidet.
 XI. Rechtspflege
 Art. 573
+
 XII. Schluss- und Übergangsbestimmungen
 Art. 584
-
 Ausserkantonale
 Patentbewerber
 
-Ausserkantonale Jagdberechtigte des Jahres 1988 bleiben jagdberechtigt, sofern sie
-die übrigen Voraussetzungen gemäss Art. 8 dieser Verordnung erfüllen und keine
-Verweigerungsgründe gemäss Art. 10 dieser Verordnung vorliegen.
+Ausserkantonale Jagdberechtigte des Jahres 1988 bleiben jagdberechtigt, sofern
+sie die übrigen Voraussetzungen gemäss Art. 8 dieser Verordnung erfüllen und
+keine Verweigerungsgründe gemäss Art. 10 dieser Verordnung vorliegen.
 
-1 Geändert (Abs. 1) durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000. Abgeändert
-(Abs. 1) durch GrRB vom 25. Oktober 2004.
-2 Geändert durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000. Abgeändert durch
+1 Abgeändert (Abs. 1) durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000. Abgeändert (Abs. 1) durch GrRB vom 25. Oktober 2004.
+2 Abgeändert durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000. Abgeändert durch
 GrRB vom 25. Oktober 2004.
-3 Geändert durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000. Aufgehoben durch
+3 Abgeändert durch GrRB vom 13. September 1999; Inkrafttreten: 1. Januar 2000. Aufgehoben durch
 GrRB vom 25. März 2002.
 4 Abgeändert durch GrRB vom 25. Oktober 2004.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 17
 
-692
+922.010
 
 Art. 591
 Art. 602
