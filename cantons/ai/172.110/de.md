@@ -3,273 +3,251 @@ jurisdiction: "AI"
 number: "172.110"
 title: "Verordnung über die Departemente"
 lang: "de"
-version: "2013-03-25"
-source: "https://www.lexfind.ch/tolv/3873/de"
+version: "2014-12-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.110/versions/1824/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1131"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
-1
-
 172.110
 
-Verordnung
-über die Departemente (DepV)
-vom 26. März 20011
+Verordnung über die Departemente \*
+
+(DepV)
+
+vom 26.03.2001 (Stand 01.12.2014)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+
+gestützt auf Art. 29 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
-l. Gliederung der Departemente
-Art. 1
-1
 
-Die Kantonsverwaltung wird in die folgenden sieben Departemente gegliedert:
-– Bau und Umwelt (BUD)
-– Erziehung (ED)
-– Finanzen (FD)
-– Gesundheit und Soziales (GSD)
-– Justiz, Polizei und Militär (JPMD)
-– Land- und Forstwirtschaft (LFD)
-– Volkswirtschaft (VD)
-2
+# I. Gliederung der Departemente
 
-Die Ratskanzlei (RK) ist die Stabsstelle der Standeskommission.
-II. Hauptaufgaben der Departemente und der Ratskanzlei
-Art. 23
+###### Art. 1
 
-Bau und Umwelt
-Bau
-– Bau und Unterhalt der Staatsstrassen
-– Bau und Unterhalt kantonaler Hochbauten des Verwaltungsvermögens
-– Raum-, Richt- und Zonenplanung mit Ortsbildschutz
-– Fuss- und Wanderwege
-– Wasserbau und Naturgefahren
-– Energiewesen
-1 Mit Revisionen vom 24. Februar 2003, 23. Juni 2003, 26. Februar 2007, 26. November 2007,
-19. Oktober 2009, 3. Dezember 2012 und 25. März 2013.
-2 Titel abgeändert durch GrRB vom 23. Juni 2003.
-3 Abgeändert (Abschnitt Bau) durch GrRB vom 3. Dezember 2012. Abgeändert (Abschnitt Umwelt)
-durch GrRB vom 25. März 2013.
+<sup>1</sup> Die Kantonsverwaltung wird in die folgenden sieben Departemente gegliedert:
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+- a) Bau und Umwelt (BUD)
+- b) Erziehung (ED)
+- c) Finanzen (FD)
+- d) Gesundheit und Soziales (GSD)
+- e) Justiz, Polizei und Militär (JPMD)
+- f) Land- und Forstwirtschaft (LFD)
+- g) Volkswirtschaft (VD)
 
-172.110
+<sup>2</sup> Die Ratskanzlei (RK) ist die Stabsstelle der Standeskommission.
 
-–
+# II. Hauptaufgaben der Departemente und der Ratskanzlei
 
-2
+###### Art. 2 Bau und Umwelt
 
-Seilbahnen und Skilifte
+<sup>1</sup> Aufgaben Bau \*
 
-Umwelt
-– Gewässerschutz (inkl. Bau, Betrieb und Unterhalt)
-– Umweltschutz (inkl. Bau, Betrieb und Unterhalt)
-– Schadendienst
-– Jagd und Fischerei
-Art. 31
-Erziehung
-–
-–
-–
-–
-–
-–
-–
-–
-–
+- a) Bau und Unterhalt der Staatsstrassen
+- b) Bau und Unterhalt kantonaler Hochbauten des Verwaltungsvermögens
+- c) Raum-, Richt- und Zonenplanung mit Ortsbildschutz
+- d) Fuss- und Wanderwege
+- e) Wasserbau und Naturgefahren
+- g) Energiewesen
+- h) Seilbahnen und Skilifte
 
-Volksschule
-Mittelschule
-Tertiäre Ausbildung (Universitäten, Fachhochschulen ohne Landwirtschaft etc.)
-Berufsbildung (ohne Landwirtschaft)
-Berufsberatung
-Stipendien
-Kultur
-Sport
-Kultus
-Art. 42
+<sup>2</sup> Aufgaben Umwelt \*
 
-Finanzen
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+- a) Gewässerschutz (inkl. Bau, Betrieb und Unterhalt)
+- b) Umweltschutz (inkl. Bau, Betrieb und Unterhalt)
+- c) Schadendienst
+- d) Jagd und Fischerei
 
-Finanzverwaltung
-Rechnungswesen
-Finanzcontrolling
-Voranschlag, Staatsrechnung, Finanzplanung
-Finanzausgleich
-Verwaltung des Finanzvermögens, sofern nicht ein anderes Departement zuständig ist.
-Versicherungen für Kanton, einschliesslich Pensionskasse für Staatsangestellte
-Steuerverwaltung
-Grundstückschatzungen
-Informatik und Telefonie
-Personal- und Lohnwesen
+###### Art. 3 Erziehung
 
-1 Ergänzt durch GrRB vom 3. Dezember 2012.
-2 Abgeändert durch GrRB vom 3. Dezember 2012.
+<sup>1</sup> Aufgaben
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
-3
+- a) Volksschule
+- b) Mittelschule
+- c) Tertiäre Ausbildung (Universitäten, Fachhochschulen ohne Landwirtschaft etc.)
+- d) Berufsbildung (ohne Landwirtschaft)
+- e) Berufsberatung
+- f) Stipendien
+- g) Kultur
+- h) Sport
+- i) \* Kultus
 
-172.110
+###### Art. 4 \* Finanzen
 
-Art. 51
-Gesundheit und Soziales
-Gesundheit
-– Gesundheitsvorsorge und -aufsicht
-– Spital und Pflegeheim Appenzell
-– Alterspflege
-– Zusammenarbeit mit ausserkantonalen Krankenanstalten und Pflegeheimen
-– Schularzt- und Schulzahnarztdienst
-– Krankentransporte
-– SPITEX
-– Drogen- und Suchtberatung
-– Lebensmittelkontrolle
-– Vollzugsaufgaben KVG
-Soziales
-– Sozialversicherungen
-– Öffentliche Fürsorge
-– Kindes- und Erwachsenenschutz
-– Heimaufsicht
-– Asylbetreuung inkl. baulicher Unterhalt Asylzentrum
-– Flüchtlingsfürsorge
-Art. 62
-Justiz, Polizei und Militär
-Justiz
-– Administration der Gerichte, Gerichtskanzleien, der Staatsanwaltschaft und der
-Jugendanwaltschaft, soweit diese nicht selbst zuständig sind.
-– Strafvollzug
-– Bewährungshilfe
-– Opferhilfe
-– Eichwesen
-– Zivilstandswesen
-– Bürgerrecht
-Polizei
-– Kantonspolizei
-– Strassenverkehr (ohne Strassenbau und -unterhalt)
+<sup>1</sup> Aufgaben
 
-1 Abgeändert (Abschnitt Soziales) durch GrRB vom 26. November 2007 (Inkrafttreten: 1. Januar
-2008). Abgeändert durch GrRB vom 3. Dezember 2012.
-2 Abgeändert durch GrRB vom 24. Februar 2003. Abgeändert (Abschnitt Justiz) durch GrRB vom
-26. November 2007 (Inkrafttreten: 1. Januar 2008). Abgeändert (Abschnitt Polizei) durch GrRB vom
-19. Oktober 2009. Ergänzt (Abschnitt Justiz) durch GrRB vom 3. Dezember 2012.
+- a) Finanzverwaltung
+- b) Rechnungswesen
+- c) Finanzcontrolling
+- d) Voranschlag, Staatsrechnung, Finanzplanung
+- e) Finanzausgleich
+- f) Verwaltung des Finanzvermögens, sofern nicht ein anderes Departement zuständig ist.
+- g) Versicherungen für Kanton, einschliesslich Pensionskasse für Staatsangestellte
+- h) Steuerverwaltung
+- i) Grundstückschatzungen
+- j) Informatik und Telefonie
+- k) Personal- und Lohnwesen
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+###### Art. 5 \* Gesundheit und Soziales
 
-172.110
+<sup>1</sup> Aufgaben Gesundheit
 
-–
-–
+- a) Gesundheitsvorsorge und -aufsicht
+- b) Spitäler, Alters- und Pflegeheime
+- c) Alterspflege
+- d) Zusammenarbeit mit ausserkantonalen Krankenanstalten und Pflegeheimen
+- e) Schularzt- und Schulzahnarztdienst
+- f) Krankentransporte
+- g) SPITEX
+- h) Drogen- und Suchtberatung
+- i) Lebensmittelkontrolle
+- j) Vollzugsaufgaben KVG
 
-4
+<sup>2</sup> Aufgaben Soziales \*
 
-Einwohnerkontrolle / Niederlassung und Aufenthalt / Asylwesen / Passwesen /
-Integration
-Gewerbepolizei
+- a) Sozialversicherungen
+- b) Öffentliche Fürsorge
+- c) Kindes- und Erwachsenenschutz
+- d) Heimaufsicht
+- e) Asylbetreuung inkl. baulicher Unterhalt Asylzentrum
+- f) Flüchtlingsfürsorge
 
-Militär
-– Militär
-– Zivilschutz
-– Kantonaler Führungsstab
-Art. 71
-Land- und Forstwirtschaft
-Landwirtschaft
-– Förderung / Unterstützung
-– Milchwirtschaft
-– Meliorationen
-– Betriebsberatung
-– Boden- und Pachtrecht
-– Veterinärwesen /Tierseuchenbekämpfung
-– Tierschutz
-– Landwirtschaftliche Berufsschule und -bildung
-– Landwirtschaftliche Liegenschaften
-– Natur- und Landschaftsschutz
-Forstwirtschaft
-– Forstwesen
-– Staatswaldungen
-– Forstwirtschaftliche Schulen
-– Vermessungswesen
-Art. 82
-Volkswirtschaft
-–
-–
-–
-–
-–
-–
-–
-–
+###### Art. 6 \* Justiz, Polizei und Militär
 
-Wirtschaftspolitik und Wirtschaftsförderung
-Handelsregister
-Neue Regionalpolitik
-Stiftungsaufsicht
-Öffentlicher Verkehr
-Tourismus
-Arbeitsamt und Arbeitsvermittlung
-Konkursamt
+<sup>1</sup> Aufgaben Justiz \*
 
-1 Ergänzt durch GrRB vom 3. Dezember 2012.
-2 Abgeändert durch GrRB vom 24. Februar 2003 und 26. Februar 2007 (vierte Lemma). Abgeändert
-durch GrRB vom 3. Dezember 2012.
+- a) Administration der Gerichte, Gerichtskanzleien, der Staatsanwaltschaft und der Jugendanwaltschaft, soweit diese nicht selbst zuständig sind.
+- b) Strafvollzug
+- c) Bewährungshilfe
+- d) Opferhilfe
+- e) Eichwesen
+- f) Zivilstandswesen
+- g) \* Bürgerrecht
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
-5
+<sup>2</sup> Aufgaben Polizei \*
 
-–
-–
-–
-–
-–
+- a) Kantonspolizei
+- b) Strassenverkehr (ohne Strassenbau und -unterhalt)
+- c) Einwohnerkontrolle / Niederlassung und Aufenthalt / Asylwesen / Passwesen / Integration
+- d) Gewerbepolizei
 
-172.110
+<sup>3</sup> Aufgaben Militär
 
-Betreibungsämter
-Grundbuchämter
-Erbschaftsämter
-Wohnbau- und Eigentumsförderung
-Wirtschaftliche Landesversorgung
-Art. 91
+- a) Militär
+- b) Zivilschutz
+- c) Kantonaler Führungsstab
 
-Ratskanzlei
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+###### Art. 7 \* Land- und Forstwirtschaft
 
-Vorbereitung und Protokollierung der Sitzungen des Grossen Rates, des Büros
-und der Standeskommission
-Rechtsdienst
-Informationsdienst
-Abstimmungen und Wahlen
-Gesetzessammlung und Rechtssetzung
-Landesarchiv
-Kantonsbibliothek
-Schlichtungsstelle für Mietverhältnisse
-Organisation von Anlässen
-Weibeldienst und Materialzentrale
-Art. 10
+<sup>1</sup> Aufgaben Landwirtschaft
 
-Aufgaben, die unter den Art. 2 bis 9 nicht aufgeführt sind, werden von der Standeskommission zugewiesen.
-Art. 112
-Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
+- a) Förderung / Unterstützung
+- b) Milchwirtschaft
+- c) Meliorationen
+- d) Betriebsberatung
+- e) Boden- und Pachtrecht
+- f) Veterinärwesen /Tierseuchenbekämpfung
+- g) Tierschutz
+- h) Landwirtschaftliche Berufsschule und -bildung
+- i) Landwirtschaftliche Liegenschaften
+- j) Natur- und Landschaftsschutz
 
-1 Abgeändert durch GrRB vom 3. Dezember 2012.
-2 Abgeändert durch GrRB vom 23. Juni 2003.
+<sup>2</sup> Aufgaben Forstwirtschaft
+
+- a) Forstwesen
+- b) Staatswaldungen
+- c) Forstwirtschaftliche Schulen
+- d) Vermessungswesen
+
+###### Art. 8 \* Volkswirtschaft \*
+
+<sup>1</sup> Aufgaben
+
+- a) Wirtschaftspolitik und Wirtschaftsförderung
+- b) Handelsregister
+- c) Neue Regionalpolitik
+- d) \* Stiftungsaufsicht
+- e) Öffentlicher Verkehr
+- f) Tourismus
+- g) Arbeitsamt und Arbeitsvermittlung
+- h) Konkursamt
+- i) Betreibungsämter
+- j) Grundbuchämter
+- k) Erbschaftsämter
+- l) Wohnbau- und Eigentumsförderung
+- m) Wirtschaftliche Landesversorgung
+
+###### Art. 9 \* Ratskanzlei
+
+<sup>1</sup> Aufgaben
+
+- a) Vorbereitung und Protokollierung der Sitzungen des Grossen Rates, des Büros und der Standeskommission
+- b) Rechtsdienst
+- c) Informationsdienst
+- d) Abstimmungen und Wahlen
+- e) Gesetzessammlung und Rechtssetzung
+- f) Landesarchiv
+- g) Kantonsbibliothek
+- h) Schlichtungsstelle für Mietverhältnisse
+- i) Organisation von Anlässen
+- j) Weibeldienst und Materialzentrale
+
+###### Art. 10
+
+<sup>1</sup> Aufgaben, die unter den Art. 2 bis 9 nicht aufgeführt sind, werden von der Standeskommission zugewiesen.
+
+###### Art. 11 \*
+
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
+
+cGS -
+
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 26.03.2001 | 26.03.2001 | Erlass | Erstfassung | - |
+| 24.02.2003 | 24.02.2003 | Art. 6 | geändert | - |
+| 24.02.2003 | 24.02.2003 | Art. 8 | geändert | - |
+| 23.06.2003 | 23.06.2003 | Erlasstitel | geändert | - |
+| 23.06.2003 | 23.06.2003 | Art. 11 | geändert | - |
+| 26.02.2007 | 26.02.2007 | Art. 8 Abs. 1, d) | geändert | - |
+| 26.11.2007 | 01.01.2008 | Art. 5 Abs. 2 | geändert | - |
+| 26.11.2007 | 01.01.2008 | Art. 6 Abs. 1 | geändert | - |
+| 19.10.2009 | 19.10.2009 | Art. 6 Abs. 2 | geändert | - |
+| 03.12.2012 | 03.12.2012 | Art. 2 Abs. 1 | geändert | - |
+| 03.12.2012 | 03.12.2012 | Art. 3 Abs. 1, i) | eingefügt | - |
+| 03.12.2012 | 03.12.2012 | Art. 4 | geändert | - |
+| 03.12.2012 | 03.12.2012 | Art. 5 | geändert | - |
+| 03.12.2012 | 03.12.2012 | Art. 6 Abs. 1, g) | eingefügt | - |
+| 03.12.2012 | 03.12.2012 | Art. 7 | geändert | - |
+| 03.12.2012 | 03.12.2012 | Art. 8 | Titel geändert | - |
+| 03.12.2012 | 03.12.2012 | Art. 9 | geändert | - |
+| 25.03.2013 | 25.03.2013 | Art. 2 Abs. 2 | geändert | - |
+| 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 26.03.2001 | 26.03.2001 | Erstfassung | - |
+| Erlasstitel | 23.06.2003 | 23.06.2003 | geändert | - |
+| Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 2 Abs. 1 | 03.12.2012 | 03.12.2012 | geändert | - |
+| Art. 2 Abs. 2 | 25.03.2013 | 25.03.2013 | geändert | - |
+| Art. 3 Abs. 1, i) | 03.12.2012 | 03.12.2012 | eingefügt | - |
+| Art. 4 | 03.12.2012 | 03.12.2012 | geändert | - |
+| Art. 5 | 03.12.2012 | 03.12.2012 | geändert | - |
+| Art. 5 Abs. 2 | 26.11.2007 | 01.01.2008 | geändert | - |
+| Art. 6 | 24.02.2003 | 24.02.2003 | geändert | - |
+| Art. 6 Abs. 1 | 26.11.2007 | 01.01.2008 | geändert | - |
+| Art. 6 Abs. 1, g) | 03.12.2012 | 03.12.2012 | eingefügt | - |
+| Art. 6 Abs. 2 | 19.10.2009 | 19.10.2009 | geändert | - |
+| Art. 7 | 03.12.2012 | 03.12.2012 | geändert | - |
+| Art. 8 | 24.02.2003 | 24.02.2003 | geändert | - |
+| Art. 8 | 03.12.2012 | 03.12.2012 | Titel geändert | - |
+| Art. 8 Abs. 1, d) | 26.02.2007 | 26.02.2007 | geändert | - |
+| Art. 9 | 03.12.2012 | 03.12.2012 | geändert | - |
+| Art. 11 | 23.06.2003 | 23.06.2003 | geändert | - |
