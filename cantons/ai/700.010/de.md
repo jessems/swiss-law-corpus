@@ -3,23 +3,23 @@ jurisdiction: "AI"
 number: "700.010"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2014-03-11"
-source: "https://www.lexfind.ch/tolv/4275/de"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/4279/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1220"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 1
 
 700.010
 
 Verordnung
 zum Baugesetz (BauV)
-vom 22. Oktober 2012
+vom 22. Oktober 20121
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 90 des Baugesetzes vom 29. April 2012 (BauG),
+gestützt auf Art. 92 des Baugesetzes vom 29. April 2012 (BauG),2
 beschliesst:
 l. Planungsrecht
 Art. 1
@@ -60,6 +60,17 @@ Verfahren
 Für Quartierpläne mit Landumlegung oder Grenzbereinigung gelten die Art. 13 ff.
 dieser Verordnung.
 Art. 4
+Form
+1 Mit Revision vom 1. Dezember 2014.
+2 Ingress abgeändert durch GrRB vom 1. Dezember 2014.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+
+700.010
+
+2
+
 1
 
 Der Quartierplan hat den Massstab 1:500 oder 1:1000 aufzuweisen und bei Bedarf
@@ -67,18 +78,8 @@ Der Quartierplan hat den Massstab 1:500 oder 1:1000 aufzuweisen und bei Bedarf
 2
 
 Auf den Erlass eines Reglementes kann in Ausnahmefällen verzichtet werden.
-
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-Form
-
-Gesetzessammlung Appenzell I. Rh. – März 2014
-
-700.010
-
-2
-
 Art. 5
+
 Kostentragung
 
 1
@@ -131,27 +132,24 @@ Nutzung
 Die Landwirtschaft mit besonderer Nutzung ist beschränkt auf folgende Tierarten
 und Produktionsrichtungen: Schweinezucht, Schweinemast, Legehennenhaltung
 und Legehennenaufzucht.
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+
+700.010
+
+3
+
 2
 
 Für die Landwirtschaft mit besonderer Nutzung werden folgende maximale Tierbestände festgelegt:
 a) Schweinezucht
 b) Schweinemast
 c) Legehennenhaltung
+d) Legehennenaufzucht
 
 250 Tiere
 1'000 Tiere
 18'000 Tiere
-
-Gesetzessammlung Appenzell I. Rh. – März 2014
-
-700.010
-
-3
-
-d)
-
-Legehennenaufzucht
-
 12'000 Tiere
 
 3
@@ -202,18 +200,18 @@ diesem Artikel sind zu beachten.
 
 Die Fälligkeit der Erschliessungsbeiträge tritt 30 Tage nach der Erstellung des
 Werkes auch dann ein, wenn gegen den Kostenverteiler Einsprache oder Rekurs
-erhoben wurde. Im Übrigen gelten die Abs. 2 und 3 von Art. 7 dieser Verordnung
-sinngemäss.
 
 Erschliessungsbeiträge und
 Gebühren
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
 4
 
+erhoben wurde. Im Übrigen gelten die Abs. 2 und 3 von Art. 7 dieser Verordnung
+sinngemäss.
 2. Landumlegung und Grenzbereinigung
 Art. 12
 Einleitungsbeschluss
@@ -269,7 +267,7 @@ die Landumlegung (Neuzuteilung der Parzellen, Bereinigung der beschränkten ding
 die Eintragung im Grundbuch dürfen keine Gebühren erhoben werden. Vorbehalten
 bleibt der Entscheid über Entschädigungen und Verfahrenskosten.
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 5
 
 700.010
@@ -323,7 +321,7 @@ d) die Höhe der Verfahrenskosten und ihre Verteilung auf die Beteiligten und in
 Darstellung und
 Inhalt
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -376,7 +374,7 @@ Quartierplan
 
 Bei einer Landumlegung oder Grenzbereinigung, die mit keinem Quartierplan verbunden sind, gelten die Art. 13 ff. dieser Verordnung, soweit sie sich mit der Landumlegung oder Grenzbereinigung befassen, sinngemäss.
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 7
 
 700.010
@@ -439,7 +437,7 @@ Zulässigkeit von
 Anschriften und
 Reklamen
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -504,7 +502,7 @@ Beim Neubau von gemeinsamen Aussenanlagen mehrerer Wohnbauten ist sicher
 zu stellen, dass Verbindungswege sowie der Zugang zu Einrichtungen wie Sandkästen und Grillstellen im Bedarfsfall behindertengerecht angepasst werden können,
 soweit dies auf Grund der topographischen Verhältnisse nicht zu einem unverhältnismässigen Aufwand führt.
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 9
 
 700.010
@@ -569,7 +567,7 @@ nach der Strassengesetzgebung.
 
 Terrainveränderungen
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -630,7 +628,7 @@ insbesondere bezüglich der Beschränkung der Zahl der Abstellplätze für Perso
 
 Sofern die Bezirke im Baureglement nichts anderes festlegen, gelten als Grossbauten unter anderem Verkaufsstellen mit gesamthaft mehr als 250 m2 Nettoverkaufsfläche.
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 11
 
 700.010
@@ -692,7 +690,7 @@ Als zulässige Masse für An- und Kleinbauten gelten 50 m2 Grundfläche, 10 m Ge
 An-, Klein- und
 Kleinstbauten
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -748,7 +746,7 @@ Fassadenflucht
 Die Fassadenflucht ist die Mantelfläche, gebildet aus den lotrechten Geraden durch
 die äussersten Punkte des Baukörpers über dem massgebenden Terrain: Vorspringende und unbedeutend rückspringende Gebäudeteile werden nicht berücksichtigt.
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 13
 
 700.010
@@ -814,7 +812,7 @@ auch von Gewerbe- oder Industriebauten im Einzelnen festgelegt werden.
 
 Höchstmass
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -882,7 +880,7 @@ a) in der zweigeschossigen Bauweise:
 
 7m
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 15
 
 b)
@@ -949,7 +947,7 @@ Attikageschoss muss bei mindestens einer ganzen Fassade gegenüber dem darunterl
 
 Voll-, Dach-, Attika- und Untergeschosse
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -1007,7 +1005,7 @@ Bei annähernd quadratischen oder unregelmässigen Gebäuden, bei verschiedenen
 Gesamt- und Fassadenhöhen, bei geschweiften und gebrochenen Gebäudeformen
 und bei Ost-West-Ausrichtung des Gebäudes entscheidet die Baubewilligungsbehörde sinngemäss über die Messung des Grenzabstandes.
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -1088,7 +1086,7 @@ Grenzabstand einzuhalten.
 
 Einzelne Vorschriften
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -1158,7 +1156,7 @@ Die Summe aller Geschossflächen besteht aus folgenden Komponenten:
 - Konstruktionsflächen KF
 - Funktionsflächen FF
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 19
 
 700.010
@@ -1240,7 +1238,7 @@ Die Bezirke können in ihren Reglementen und Quartierplänen minimale Geschossfl
 
 Einzelne Vorschriften
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -1298,7 +1296,7 @@ Zweck nicht mehr benötigten Gebäudevolumen untergebracht werden. An- und
 Kleinbauten können als Ausnahme bewilligt werden, wenn das bestehende Gebäudevolumen zur Aufnahme der Wohn- und Nebenräume objektiv nicht ausreicht und
 eine gute gestalterische Lösung sichergestellt ist.
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 21
 
 700.010
@@ -1346,7 +1344,7 @@ besser entsprechende Lösung ermöglicht werden kann.
 Einschränkungen
 für nichtlandwirtschaftliche Nebenbetriebe
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -1404,7 +1402,7 @@ Visierung
 
 Bauten und Anlagen sind grundsätzlich zu visieren.
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 23
 
 700.010
@@ -1469,7 +1467,7 @@ Fristenlauf, sobald der zuständigen Behörde der vollständige Bericht über di
 
 Fristen im Baubewilligungsverfahren
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -1528,7 +1526,7 @@ Zugang der Anzeige auf ihre Übereinstimmung mit den genehmigten Plänen zu
 Mängel sind unverzüglich zu beheben. Behebt die Bauherrschaft die Mängel nicht
 freiwillig, verfügt die Baubewilligungsbehörde die Einstellung der Bauarbeiten, sofern durch deren Fortsetzung die Beseitigung der Mängel erschwert würde und ordnet die notwendigen Massnahmen an.
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 25
 
 700.010
@@ -1560,14 +1558,13 @@ Art. 89
 
 Diese Verordnung tritt gleichzeitig mit dem Baugesetz vom 29. April 2012 auf den
 1. Januar 2013 in Kraft.
-Art. 90
-1
+Art. 901
 
 1 Aufgehoben durch StKB vom 11. März 2014.
 
 Inkrafttreten
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -1618,7 +1615,7 @@ max.
 massgebendes
 Terrain
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 27
 
 700.010
@@ -1635,7 +1632,7 @@ Unterirdische Bauten, Unterniveaubauten
 
 Art. 36, 37
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -1653,7 +1650,7 @@ Fassadenflucht und Fassadenlinie
 
 Art. 39, 40
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 29
 
 700.010
@@ -1666,7 +1663,7 @@ Vorspringende Gebäudeteile (Schnitt)
 
 Art. 42
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -1680,7 +1677,7 @@ Rückspringende und unbedeutend rückspringende Gebäudeteile
 
 Art. 43
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -1718,7 +1715,7 @@ für die Berechnung des Mehrlängenzuschlages massgebende Gebäudelänge
 erlaubte Gebäudelänge
 Mehrlänge
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -1730,7 +1727,7 @@ Gesamthöhe
 Art. 51 ff.
 Art. 51
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 33
 
 Fassadenhöhe
@@ -1744,7 +1741,7 @@ Fassadenhöhe Fh
 
 massgebendes Terrain
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -1758,7 +1755,7 @@ Lichte Höhe
 
 Art. 56
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 35
 
 700.010
@@ -1771,7 +1768,7 @@ Voll-, Dach-, Attika- und Untergeschosse
 
 Art. 57
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -1784,14 +1781,14 @@ Durchschnittsmass =
 Fassadenfläche des Geschosses über der Fassadenlinie
 projizierte Fassadenlinie
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 37
 
 Dachgeschosse
 
 700.010
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -1799,7 +1796,7 @@ Attikageschosse
 
 38
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 39
 
 Abstände und Abstandsbereiche
@@ -1812,7 +1809,7 @@ Bebaubarer Bereich und Baubereich
 Art. 59 ff.
 Art. 59
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -1828,7 +1825,7 @@ Art. 66
 
 Freihalteflächen und Grünflächen, soweit sie Bestandteil der Bauzonen und mit einer entsprechenden Nutzungsziffer belegt sind.
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
@@ -1862,7 +1859,7 @@ BMZ =
 BVm
 aGSF
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 700.010
 
