@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2014-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20141101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20141101-it-pdf-a.pdf"
+version: "2014-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20141201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20141201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° novembre 2014)
+del 26 ottobre 2011 (Stato 1° dicembre 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -53,6 +53,11 @@ Indicazione del PGI nella dichiarazione doganale
 
 La persona soggetta all’obbligo di dichiarazione deve indicare nella dichiarazione
 doganale il numero di PGI dell’importatore, del destinatario o dell’intermediario.
+Art. 3
+
+Invii di domande, notifiche e offerte
+
+1 Sono consentiti invii via fax o Internet.
 
 RU 2011 5325
 1
@@ -67,13 +72,9 @@ RS 632.10
 1
 
 916.01
-Art. 3
 
 Produzione agricola
 
-Invii di domande, notifiche e offerte
-
-1 Sono consentiti invii via fax o Internet.
 2 Per momento della ricezione del fax o dell’invio via Internet si intende rispettiva-
 
 mente l’ora stampata sul fax e l’ora di entrata dell’invio via Internet.
@@ -8245,15 +8246,15 @@ lordi
 
 4.70
 3.70
-8.00
-0.80
-7.00
-7.00
-0.70
-7.00
-7.00
-0.70
-8.00
+5.00 *
+0.50 *
+4.00 *
+4.00 *
+0.40 *
+4.00 *
+4.00 *
+0.40 *
+5.00 *
 0.00
 0.00
 0.70
@@ -8262,8 +8263,8 @@ lordi
 0.00
 1.70
 1.70
-1.30 *
-3.20 *
+1.30
+3.20
 42.00
 0.00
 17.00
@@ -8276,24 +8277,24 @@ lordi
 57.00
 17.00
 19.00
-18.00 *
+18.00
 22.00
-19.00 *
+19.00
 24.00
 14.70
-24.55 *
+24.55
 
 4.70
-7.00
-0.80
-8.00
-7.00
-0.70
-7.00
-7.00
-0.70
-7.00
-8.00
+4.00 *
+0.50 *
+5.00 *
+4.00 *
+0.40 *
+4.00 *
+4.00 *
+0.40 *
+4.00 *
+5.00 *
 0.00
 0.00
 0.00
@@ -8316,7 +8317,7 @@ lordi
 17.00
 17.00
 26.05
-16.00 *
+16.00
 22.00
 11.70
 22.00
@@ -8325,15 +8326,15 @@ lordi
 
 0.00
 17.00
-8.00
-7.00
-0.70
-7.00
-7.00
-0.70
-7.00
-8.00
-0.80
+5.00 *
+4.00 *
+0.40 *
+4.00 *
+4.00 *
+0.40 *
+4.00 *
+5.00 *
+0.50 *
 0.00
 0.00
 0.00
@@ -8342,8 +8343,8 @@ lordi
 17.00
 17.00
 17.00
-7.00 *
-14.00 *
+7.00
+14.00
 17.00
 4.25
 17.00
@@ -8353,13 +8354,13 @@ lordi
 0.00
 17.00
 17.00
-16.00 *
+16.00
 0.50
 19.00
 1.70
 22.00
 20.00
-19.00 *
+19.00
 22.00
 20.00
 
@@ -8492,15 +8493,15 @@ lordi
 
 3.70
 17.00
-8.00
-0.70
-7.00
-7.00
-0.70
-7.00
-7.00
-0.80
-8.00
+5.00 *
+0.40 *
+4.00 *
+4.00 *
+0.40 *
+4.00 *
+4.00 *
+0.50 *
+5.00 *
 0.00
 0.00
 0.00
@@ -8508,9 +8509,9 @@ lordi
 3.70
 17.00
 17.00
-13.00 *
-0.40 *
-2.10 *
+13.00
+0.40
+2.10
 0.00
 17.00
 0.00
@@ -8520,18 +8521,18 @@ lordi
 17.00
 17.00
 0.50
-1.60 *
+1.60
 22.00
-19.00 *
+19.00
 22.00
 28.50
 0.00
 24.00
-22.00 *
+22.00
 14.70
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 21 ott. 2014, in vigore dal 1° nov. 2014
-(RU 2014 3351).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 18 nov. 2014, in vigore dal 1° dic. 2014
+(RU 2014 4005).
 
 916.01
 
@@ -8601,17 +8602,10 @@ lordi
 (CHF)
 [1]
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
 5.00
-24.55 *
+24.55
 2.70
-10.70
+7.70 *
 2.70
 0.00
 3.70
@@ -8650,60 +8644,6 @@ lordi
 6.70
 14.70
 0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-31.80
-22.00 *
-0.00
-0.00
-3.70
-0.00
-4.70
-18.65
-5.70
-0.10
-61.80
-6.70
-0.10
-50.05
-0.00
-0.10
-60.00
-0.00
-0.10
-60.00
-0.00
-0.10
-65.60
-1.70
-0.10
-28.65
-8.70
-0.10
-71.40
-0.00
-0.10
-35.75
-10.70
-0.10
-57.15
-4.70
-0.10
-71.85
-0.00
-0.65
-2.70
-9.70
 0.00
 0.00
 0.00
@@ -8769,6 +8709,67 @@ lordi
 1510.0010
 1512.1110
 1512.2910
+
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+31.80
+22.00
+0.00
+0.00
+3.70
+0.00
+4.70
+18.65
+5.70
+0.10
+61.80
+6.70
+0.10
+50.05
+0.00
+0.10
+60.00
+0.00
+0.10
+60.00
+0.00
+0.10
+65.60
+1.70
+0.10
+28.65
+8.70
+0.10
+71.40
+0.00
+0.10
+35.75
+10.70
+0.10
+57.15
+4.70
+0.10
+71.85
+0.00
+0.65
+2.70
+9.70
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
 
 1104.2912
 1104.2993
@@ -9048,7 +9049,7 @@ lordi
 0.00
 0.00
 0.00
-0.00 *
+0.00
 0.00
 0.00
 0.00
@@ -9144,14 +9145,14 @@ lordi
 0.00
 0.00
 0.00
-0.00 *
+0.00
 0.00
 0.00
 0.00
 0.00
 2.70
-3.00 *
-10.30 *
+3.00
+10.25 *
 17.70
 
 1513.2991
@@ -9191,14 +9192,14 @@ lordi
 1.70
 0.00
 0.00
-4.00 *
+4.00
 10.00
 0.00
 0.00
-5.00 *
+5.00
 0.00
-10.30 *
-10.30 *
+10.25 *
+10.25 *
 0.00
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
