@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "931.15.1"
 title: "RÈGLEMENT d'application de la loi du 24 mai 1988 sur les carrières"
 lang: "fr"
-version: "2004-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/85c9240a-4fad-45b1-b6ee-202c2c29ad97/html"
+version: "2014-12-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/931.15.1?id=575d1c39-3ce8-47eb-a946-d5082b3c26a0"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19940"
 format: "portal-html"
 ---
@@ -21,7 +21,7 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu la loi du 24 mai 1988 sur les carrières[^1]
 
-vu le préavis du Département de la sécurité et de l'environnement (ci-après : le département)
+vu le préavis du Département de la sécurité et de l'environnement (ci-après : le département)[^2]
 
 arrête
 
@@ -33,7 +33,7 @@ arrête
 
 <sup>2</sup> Il ne s'applique pas aux matériaux pris et utilisés sur place pour des ouvrages tels que constructions de routes ou améliorations foncières, si le prélèvement de matériaux ne dépasse pas 5'000 m³ et s'il est effectué dans le cadre des travaux soumis à l'enquête publique.
 
-<sup>3</sup> Les exploitations de moins de 500 m³ de matériaux demeurent régies par les dispositions du Titre VI de la loi sur l'aménagement du territoire et les constructions (ci-après : LATC)[^2] .
+<sup>3</sup> Les exploitations de moins de 500 m³ de matériaux demeurent régies par les dispositions du Titre VI de la loi sur l'aménagement du territoire et les constructions (ci-après : LATC)[^3] .
 
 # Chapitre II Plan directeur des carrières (loi, articles 4 à 5) Programme de gestion
 
@@ -99,7 +99,7 @@ arrête
 
 <sup>3</sup> Il contient toutes les données nécessaires pour permettre d'évaluer l'impact sur l'environnement des exploitations envisagées (en matière de bruit, poussière, pollution de l'air, influence sur le paysage, la faune, la flore et le climat notamment) et les mesures propres à réduire cet impact et à le rendre supportable.
 
-<sup>4</sup> Les exploitations d'un volume global de plus de 300'000 m³ de gravier ou de roche font l'objet d'une étude d'impact sur l'environnement selon les dispositions de l'ordonnance fédérale relative à l'étude d'impact sur l'environnement[^3] et du règlement cantonal du 25 avril 1990 d'application de cette ordonnance[^4] .
+<sup>4</sup> Les exploitations d'un volume global de plus de 300'000 m³ de gravier ou de roche font l'objet d'une étude d'impact sur l'environnement selon les dispositions de l'ordonnance fédérale relative à l'étude d'impact sur l'environnement[^4] et du règlement cantonal du 25 avril 1990 d'application de cette ordonnance[^5] .
 
 ###### Art. 12 Contribution pour usage accru des chaussées
 
@@ -155,16 +155,16 @@ arrête
 
 <sup>1</sup> Le mémoire technique renseigne notamment sur :
 
-- 1. la conformité avec le plan d'extraction ou le plan d'affectation ou, lorsque celui-ci n'est pas exigé par la loi[^1] , la preuve que les conditions de l'article 24 LAT[^5] sont remplies ;
+- 1. la conformité avec le plan d'extraction ou le plan d'affectation ou, lorsque celui-ci n'est pas exigé par la loi[^1] , la preuve que les conditions de l'article 24 LAT[^6] sont remplies ;
 - 2. la nature du sol ;
 - 3. le résultat de l'étude hydrogéologique ou des forages ;
 - 4. les eaux souterraines et les eaux de source captées ou non dans le périmètre d'exploitation ou son voisinage ;
 - 5. le volume des matériaux à extraire, la durée probable de l'exploitation, les moyens mis en oeuvre pour l'extraction et les techniques utilisées ;
 - 6. la profondeur ou la hauteur maximale d'exploitation ;
-- 7. les constructions fixes à ériger sur l'aire de la carrière, dont les plans seront établis selon la LATC[^2] pour les mises à l'enquête (art. 109 et suivants), avec, le cas échéant, les aires et installations destinées au recyclage des matériaux d'excavation sains provenant de chantiers de la région ;
+- 7. les constructions fixes à ériger sur l'aire de la carrière, dont les plans seront établis selon la LATC[^3] pour les mises à l'enquête (art. 109 et suivants), avec, le cas échéant, les aires et installations destinées au recyclage des matériaux d'excavation sains provenant de chantiers de la région ;
 - 8. le réaménagement des lieux après exploitation (profils du terrain, écoulement des eaux, l'affectation et la destination du sol) ;
 - 9. pour les carrières qui doivent être remises en culture ou en forêt une étude pédologique et une proposition des mesures envisagées pour la remise en état ;
-- 10. lorsque l'exploitation porte sur plus de 300'000 m³ de gravier ou de roche, un rapport d'impact au sens de l'OEIE[^3] établi selon les directives de la Commission de coordination interdépartementale pour la protection de l'environnement (CIPE).
+- 10. lorsque l'exploitation porte sur plus de 300'000 m³ de gravier ou de roche, un rapport d'impact au sens de l'OEIE[^4] établi selon les directives de la Commission de coordination interdépartementale pour la protection de l'environnement (CIPE).
 
 <sup>2</sup> Les directives du département fixent pour le surplus le contenu du mémoire technique.
 
@@ -174,7 +174,7 @@ arrête
 
 ###### Art. 23 Délivrance du permis
 
-<sup>1</sup> La demande de permis d'exploiter et ses annexes sont mises à l'enquête publique selon la procédure de l'article 109 LATC[^2] lorsque toutes les conditions réglant d'une manière précise l'exploitation n'ont pas déjà fait l'objet d'une enquête publique dans le cadre du plan d'extraction ou qu'un plan d'extraction n'est pas exigé selon la loi[^1] .
+<sup>1</sup> La demande de permis d'exploiter et ses annexes sont mises à l'enquête publique selon la procédure de l'article 109 LATC[^3] lorsque toutes les conditions réglant d'une manière précise l'exploitation n'ont pas déjà fait l'objet d'une enquête publique dans le cadre du plan d'extraction ou qu'un plan d'extraction n'est pas exigé selon la loi[^1] .
 
 ###### Art. 24 Modification du plan d'extraction
 
@@ -198,7 +198,7 @@ arrête
 
 ###### Art. 28 Emolument
 
-<sup>1</sup> L'émolument perçu à l'approbation du plan ou à la délivrance du permis d'exploitation conformément au règlement du Conseil d'Etat fixant les émoluments en matière administrative[^6] se calcule proportionnellement au volume des matériaux en place dont l'exploitation est autorisée.
+<sup>1</sup> L'émolument perçu à l'approbation du plan ou à la délivrance du permis d'exploitation conformément au règlement du Conseil d'Etat fixant les émoluments en matière administrative[^7] se calcule proportionnellement au volume des matériaux en place dont l'exploitation est autorisée.
 
 ###### Art. 29 Autorisation
 
@@ -270,17 +270,21 @@ arrête
 
 <sup>2</sup> Une assurance responsabilité civile de trois millions de francs au moins couvrant le propriétaire et l'exploitant doit être contractée avant l'ouverture des travaux.
 
-###### Art. 41 Calcul du montant de la garantie[^7]
+###### Art. 41 Calcul du montant de la garantie[^8]
 
 <sup>1</sup> Lorsque l'exploitation est conduite par étapes successives, le montant des sûretés peut être limité aux surfaces des parcelles constituant les étapes en cours d'exploitation et à celles en voie de remise en état.
 
-<sup>2</sup> Les sûretés prévues à l'article 28 de la loi sont calculées à raison de dix francs par m² de surface exploitable avec une majoration de cinq francs par m² pour les surfaces forestières à replanter.
+<sup>2</sup> Dans la règle, les sûretés prévues à l'article 28 de la loi[^1] sont calculées à raison de :
 
-<sup>3</sup> Il est constitué une garantie supplémentaire de quatre francs au minimum par m³ de matériaux de comblement à rapporter, ainsi qu'une somme forfaitaire pour l'évacuation des baraques, d'engins et les aménagements spéciaux.
+- Fr. 15.- par m<sup>2</sup>pour les surfaces forestières à replanter
+- Fr. 2.- par m<sup>2</sup>pour les sols de type industriel (friches)
+- Fr. 10.- par m<sup>2</sup>pour les autres sols.
+
+<sup>3</sup> Il est constitué une garantie d'une somme forfaitaire pour l'évacuation des baraques, d'engins et les aménagements spéciaux.
 
 <sup>4</sup> Les montants pourront être modifiés en proportion de l'évolution de l'indice du prix des sables et graviers publié par l'Office fédéral des statistiques, base mai 2003.
 
-<sup>5</sup> En règle générale, ces sûretés sont constituées par la fourniture d'un cautionnement solidaire d'une banque que le département lève 30 jours après la publication de constat de la bienfacture de la remise en état, s'il n'a suscité aucune intervention.
+<sup>5</sup> En règle générale, les sûretés sont constituées par la fourniture d'une garantie bancaire ou du cautionnement solidaire d'une banque que le département lève 30 jours après la publication de constat de la bienfacture de la remise en état, s'il n'a suscité aucune intervention.
 
 <sup>6</sup> Lorsqu'une carrière provoque un trafic accru au sens de l'article 26 de la loi, une garantie supplémentaire peut être exigée qui tiendra compte de la distance parcourue, de l'état de la chaussée et de l'importance du trafic présumé.
 
@@ -298,7 +302,7 @@ arrête
 
 ###### Art. 44 Mesures de sécurité
 
-<sup>1</sup> Les travaux d'extraction doivent être effectués conformément aux exigences légales relatives à la prévention des maladies et des accidents, notamment selon l'ordonnance fédérale sur les travaux de construction[^8] de même que selon la loi fédérale sur les substances explosibles[^9] et son ordonnance[^10] .
+<sup>1</sup> Les travaux d'extraction doivent être effectués conformément aux exigences légales relatives à la prévention des maladies et des accidents, notamment selon l'ordonnance fédérale sur les travaux de construction[^9] de même que selon la loi fédérale sur les substances explosibles[^10] et son ordonnance[^11] .
 
 ###### Art. 45 Clôtures
 
@@ -362,6 +366,12 @@ arrête
 
 <sup>5</sup> Le constat de reconnaissance établi par le département est publié dans la Feuille des avis officiels du Canton de Vaud, un délai d'intervention d'un mois étant imparti aux personnes ayant un intérêt digne de protection pour faire valoir leur droit.
 
+###### Art. 55a Dispositions transitoires de la modification du 12 novembre 2014[^12]
+
+<sup>1</sup> Le régime créé par la modification de l'article 41, alinéas 2 et 3 est applicable immédiatement aux nouveaux permis.
+
+<sup>2</sup> Les permis existants font l'objet d'un nouveau calcul de la garantie, à l'occasion du passage à de nouvelles étapes, ou à la demande expresse de l'exploitant.
+
 ###### Art. 56 Abrogation
 
 <sup>1</sup> Le présent règlement abroge le règlement du 25 janvier 1991 d'application de la loi du 24 mai 1988 sur les carrières.
@@ -369,13 +379,14 @@ arrête
 <sup>2</sup> Il entre en vigueur le 1er juillet 2004.
 
 [^1]: Loi du 24.05.1988 sur les carrières (BLV 931.15)
-[^2]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-[^3]: Ordonnance du 19.10.1988 relative à l’étude de l’impact sur l’environnement (RS 814.011)
-[^4]: Règlement du 25.04.1990 d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement (BLV 814.03.1)
-[^5]: Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
-[^6]: Règlement du 08.01.2001 fixant les émoluments en matière administrative (BLV 172.55.1)
-[^7]: Historique: Modif. 1 du 17.12.2014 (Modification Al. 2,3,5; entrée en vigueur au 01.12.2014; Introduction Art. 55a; entrée en vigueur au 01.12.2014)
-[^8]: Ordonnance du 29.06.2005 sur la sécurité et la protection de la santé des travailleurs dans les travaux de construction (RS 832.311.141)
-[^9]: Loi fédérale du 25.03.1977 sur les substances explosibles (RS 941.41)
-[^10]: Ordonnance du 27.11.2000 sur les substances explosibles (RS 941.411)
-[^11]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[^4]: Ordonnance du 19.10.1988 relative à l’étude de l’impact sur l’environnement (RS 814.011)
+[^5]: Règlement du 25.04.1990 d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement (BLV 814.03.1)
+[^6]: Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
+[^7]: Règlement du 08.01.2001 fixant les émoluments en matière administrative (BLV 172.55.1)
+[^8]: Historique: Modif. 1 du 17.12.2014 (Modification Al. 2,3,5; entrée en vigueur au 01.12.2014)
+[^9]: Ordonnance du 29.06.2005 sur la sécurité et la protection de la santé des travailleurs dans les travaux de construction (RS 832.311.141)
+[^10]: Loi fédérale du 25.03.1977 sur les substances explosibles (RS 941.41)
+[^11]: Ordonnance du 27.11.2000 sur les substances explosibles (RS 941.411)
+[^12]: Historique: Modif. 1 du 17.12.2014 (Introduction Art. 55a; entrée en vigueur au 01.12.2014)
