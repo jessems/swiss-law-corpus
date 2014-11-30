@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "411.010"
 title: "Schulverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/1984/de"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/1986/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/731"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 1
 
 411.010
@@ -74,14 +74,17 @@ Art. 23
 Die Schulgemeinden des inneren Landesteils beteiligen sich mit jährlichen Beiträgen an den Kosten, welche der Schulgemeinde Appenzell aus der Führung der Vorschul-, Einführungs- und Kleinklassen sowie der Real- und Sekundarschule nach
 Abzug der Grundbeiträge gemäss Art. 26 dieser Verordnung entstehen.
 
-1 Mit Revisionen vom 8. Februar 2006, 23. Oktober 2006, 13. August 2007, 19. Oktober 2010 und
-22. Oktober 2012.
+1 Mit Revisionen vom
+
+8. Februar 2006, 23. Oktober 2006, 13. August 2007, 19. Oktober 2010,
+22. Oktober 2012 und 1. Dezember 2014.
+
 2 Abgeändert durch GrRB vom 19. Oktober 2010 (Inkrafttreten: 1. Januar 2010).
 3 Abgeändert (Abs. 3 geändert und Abs. 4 aufgehoben) durch GrRB vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
 
 Kostenbeteiligung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 411.010
 
@@ -145,7 +148,7 @@ b) Wegweisen aus der Lektion oder aus einer anderen schulischen Veranstaltung;
 1 Abgeändert durch GrRB vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
 2 Ergänzt (Abs. 2 und 3) durch GrRB vom 23. Oktober 2006.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 3
 
 c)
@@ -176,7 +179,7 @@ a) schriftliche Beanstandung an die Eltern auf Antrag des Lehrers. Er kann anord
 b) Ausschluss von einer mehrtägigen schulischen Veranstaltung;
 c) Ausschluss vom Unterricht bis drei Wochen;
 d) Androhung des Ausschlusses von der Schule;
-e) Ausschluss von der Schule mit Benachrichtigung der Vormundschaftsbehörde.
+e) Ausschluss von der Schule mit Benachrichtigung der Kindes- und Erwachsenenschutzbehörde.
 
 Disziplinarmassnahmen des
 Schulrates
@@ -200,12 +203,13 @@ von einer schulischen Veranstaltung oder vom Unterricht werden die Eltern benach
 Eine Disziplinarmassnahme nach Art. 6 Abs. 1 lit. f und Art. 7 dieser Verordnung
 wird den Eltern durch Verfügung eröffnet.
 
-1 Abgeändert (Abs. 2) durch GrRB vom 23. Oktober 2006.
+1 Abgeändert (Abs. 2) durch GrRB vom 23. Oktober 2006. Abgeändert (Abs. 1 lit. e) durch GrRB vom
+1. Dezember 2014.
 2 Ergänzt (Abs. 3) durch GrRB vom 23. Oktober 2006.
 
 Form der Eröffnung von Disziplinarmassnahmen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 411.010
 
@@ -273,7 +277,7 @@ b) in Mehrklassenschulen mindestens 11 und höchstens 22 Schüler;
 1 Neue Fassung durch GrRB vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
 2 Eingefügt durch GrRB vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 5
 
 c)
@@ -309,11 +313,11 @@ Für Schüler, die den ganzen Tag Unterricht haben und die Anspruch auf einen
 Transport hätten, kann die Schulgemeinde anstelle des Mittagstransportes eine Mittagsverpflegung anbieten, wenn dies kostengünstiger ist.
 V. Subventionierung der baulichen Aufwendungen
 
-Art. 14
+Art. 141
 1
 
 Bewegliche Teile der Ausstattung einer Baute oder Anlage werden nur gemäss
-Art. 57 Abs. 2 SchG subventioniert.
+Art. 58 Abs. 2 SchG subventioniert.
 
 Beitragsberechtigte Baukosten
 
@@ -335,24 +339,25 @@ c) über Fr. 250'000.— der Grosse Rat.
 
 Zuständigkeit
 
-Art. 161
+Art. 162
 1
 
 Grundlage für die Berechnung der Bausubvention ist die Steuerkraft pro Einwohner
 der Schulgemeinde.
 2
 
-Die Steuerkraft pro Einwohner im Sinne dieser Verordnung ergibt sich aus der Einkommens- und Vermögenssteuer für natürliche sowie der Gewinn- und Kapitalsteuer für juristische Personen (Steuer-Soll), umgerechnet auf 100 Steuerpunkte divi1 Ergänzt (Abs. 3) durch GrRB vom 23. Oktober 2006.
+Die Steuerkraft pro Einwohner im Sinne dieser Verordnung ergibt sich aus der Einkommens- und Vermögenssteuer für natürliche sowie der Gewinn- und Kapitalsteu1 Abgeändert (Abs. 1) durch GrRB vom 1. Dezember 2014.
+2 Ergänzt (Abs. 3) durch GrRB vom 23. Oktober 2006.
 
 Subventionsansätze
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 411.010
 
 6
 
-diert durch die Einwohnerzahl der Schulgemeinde. Für die Berechnung der Steuerkraft werden die Daten des um zwei Jahre zurückliegenden Steuerjahres verwendet.
+er für juristische Personen (Steuer-Soll), umgerechnet auf 100 Steuerpunkte dividiert durch die Einwohnerzahl der Schulgemeinde. Für die Berechnung der Steuerkraft werden die Daten des um zwei Jahre zurückliegenden Steuerjahres verwendet.
 Der jeweilige Stichtag ist der 31. Dezember vor der Subventionsgutsprache. Massgebend für die Einwohnerzahl ist der 31. Dezember vor der Subventionsgutsprache.
 3
 
@@ -409,7 +414,7 @@ Schulanlagen
 Grosse Rat. Die Schulgemeinden können zu angemessenen Beiträgen verpflichtet
 werden.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 7
 
 411.010
@@ -474,7 +479,7 @@ Bedingungen (Rationalisierung usw.) geknüpft werden.
 
 Ausserordentliche Beiträge
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 411.010
 
@@ -529,7 +534,7 @@ durch GrRB von 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
 2 Abgeändert durch StKB vom 8. Februar 2005 und 13. August 2007.
 3 Eingefügt durch GrRB vom 22. Oktober 2012 (Inkrafttreten: 1. Januar 2013).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 411.010
 
