@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "640.010"
 title: "Steuerverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/2448/de"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/2451/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/819"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 1
 
 640.010
@@ -18,43 +18,42 @@ Steuerverordnung (StV)
 vom 20. November 20001
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
-in Ausführung des Steuergesetzes vom 25. April 1999 (StG),
+gestützt auf Art. 185 des Steuergesetzes vom 25. April 1999 (StG),2
 beschliesst:
 
 I. Allgemeine Bestimmungen
 Art. 1
 Die natürlichen Personen entrichten die Einkommens- und Vermögenssteuern der
-Kirchgemeinde ihrer Konfession. Bei Eintritt in die Kirche oder Austritt aus der Kirche ist für die Steuerpflicht des ganzen Steuerjahres die Zugehörigkeit am Ende des
-Jahres massgebend.
+Kirchgemeinde ihrer Konfession. Bei Eintritt in die Kirche oder Austritt aus der Kirche ist für die Steuerpflicht des ganzen Steuerjahres die Zugehörigkeit am Ende
+des Jahres massgebend.
 
 Kirchensteuer
 (Art. 2 StG)
 
-Art. 22
+Art. 23
 Der Grosse Rat setzt den Steuerfuss gemäss Art. 3 Abs. 2 lit. a StG bei der Budgetberatung fest.
+Art. 2bis4
+Die Stellung eingetragener Partner* im Sinne des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004 entspricht in
+dieser Verordnung derjenigen von Ehegatten.
+Art. 35
+
+II. Einkommens- und Vermögenssteuern
+Art. 46
+
+1 Mit Revisionen vom 26. Juni 2006, 25. Oktober 2010 und 1. Dezember 2014.
+2 Ingress abgeändert durch GrRB vom 1. Dezember 2014.
+3 Abgeändert durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
+4 Eingefügt durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
+5 Aufgehoben durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
+6 Aufgehoben durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter
 
 Steuerfussfestsetzung (Art. 3
 Abs. 2 StG)
-
-Art. 2bis3
-Die Stellung eingetragener Partner* im Sinne des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004 entspricht in
-dieser Verordnung derjenigen von Ehegatten.
-Art. 34
-
-II. Einkommens- und Vermögenssteuern
-Art. 45
-
-1 Mit Revisionen vom 26. Juni 2006 und 25. Oktober 2010.
-2 Abgeändert durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
-3 Eingefügt durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-4 Aufgehoben durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
-5 Aufgehoben durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
-
 Eingetragene
 Partnerschaft
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 640.010
 
@@ -100,9 +99,9 @@ StG)
 Bei kaufmännischer Buchführung gilt als Kapitalgewinn der den Einkommenssteuerwert übersteigende Erlös.
 2
 
-Liegen keine kaufmännisch geführten Bücher vor, wird der Kapitalgewinn nach dem
-Differenzbetrag zwischen dem Erlös und den ausgewiesenen Gestehungskosten
-berechnet. Die steuerlich berücksichtigten Abschreibungen werden von den Gestehungskosten abgerechnet.
+Liegen keine kaufmännisch geführten Bücher vor, wird der Kapitalgewinn nach
+dem Differenzbetrag zwischen dem Erlös und den ausgewiesenen Gestehungskosten berechnet. Die steuerlich berücksichtigten Abschreibungen werden von den
+Gestehungskosten abgerechnet.
 3
 
 Bei der Überführung von Bestandteilen des Geschäftsvermögens in das Privatvermögen gilt der tatsächliche Verkehrswert als massgebender Überführungswert. Bei
@@ -112,7 +111,8 @@ Steuerbehörde eine Neuschätzung verlangt werden.
 
 Bei der Überführung einer dem bäuerlichen Bodenrecht unterstellten Liegenschaft
 in das Privatvermögen ist der im Zeitpunkt der Überführung in guten Treuen realisierbare Verkaufspreis massgebend. Erscheint infolge Verpachtung eine spätere
-Wiederaufnahme des Landwirtschaftsbetriebes durch den Betriebsinhaber oder einen direkten Nachkommen als wahrscheinlich, so verbleibt die landwirtschaftliche
+Wiederaufnahme des Landwirtschaftsbetriebes durch den Betriebsinhaber oder
+einen direkten Nachkommen als wahrscheinlich, so verbleibt die landwirtschaftliche
 Liegenschaft auf Begehren des Steuerpflichtigen gegen Revers weiterhin im Geschäftsvermögen. Die Überführung ins Privatvermögen kann aufgeschoben werden,
 sofern die Liegenschaft weiterhin dem bäuerlichen Bodenrecht unterstellt bleibt und
 ernsthaft damit zu rechnen ist, dass diese später wieder vom Eigentümer selbst
@@ -120,7 +120,7 @@ oder von einem direkten Nachkommen landwirtschaftlich genutzt wird. Ein Revers
 kann in der Regel für die Erstpachtdauer vereinbart werden. Sind die vorgenannten
 Voraussetzungen nach der Erstpachtdauer weiterhin erfüllt, kann der Revers ausnahmsweise bis höchstens 15 Jahre ab Beginn der Verpachtung verlängert werden.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 3
 
 640.010
@@ -183,13 +183,12 @@ den Unterhalt des andern ausrichtet, gelten ausschliesslich die laufenden Beitr�
 selbstgenutzten
 Liegenschaften
 (Art. 24 Abs. 2
-und
-3 StG)
-e) Unterhaltsbeiträge (Art. 26 lit. f
-und Art. 35
+und 3 StG)
+e) Unterhaltsbeiträge (Art. 26
+lit. f und Art. 35
 Abs. 1 lit. c StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 640.010
 
@@ -203,10 +202,13 @@ Abs. 1 lit. a StG)
 
 1
 
-Für Wertverminderungen von Geschäftsaktiven sind Abschreibungen zulässig, soweit sie buchmässig oder in besonderen Abschreibungstabellen ausgewiesen werden.
+Für Wertverminderungen von Geschäftsaktiven sind Abschreibungen zulässig,
+soweit sie buchmässig oder in besonderen Abschreibungstabellen ausgewiesen
+werden.
 2
 
-Die Höhe der Abschreibungen richtet sich nach dem Anlagewert (Anschaffungsoder Herstellungskosten) und dem Endwert des abzuschreibenden Vermögenswertes. Die Abschreibungen entsprechen der Entwertung der einzelnen Vermögenswerte im Geschäftsjahr oder werden nach der voraussichtlichen Gebrauchsdauer angemessen verteilt.
+Die Höhe der Abschreibungen richtet sich nach dem Anlagewert (Anschaffungsoder Herstellungskosten) und dem Endwert des abzuschreibenden Vermögenswertes. Die Abschreibungen entsprechen der Entwertung der einzelnen Vermögenswerte im Geschäftsjahr oder werden nach der voraussichtlichen Gebrauchsdauer
+angemessen verteilt.
 3
 
 Die Höherbewertung von Aktiven kann den Ausgangswert für die Abschreibungen
@@ -252,7 +254,7 @@ Abschreibung auf dem Ersatzobjekt verwendet werden. Die Frist wird erstreckt,
 
 1 Aufgehoben durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 5
 
 640.010
@@ -271,11 +273,6 @@ Anlageobjektes fällt. Auf dem verbleibenden Einkommenssteuerwert können die
 ordentlichen Abschreibungen vorgenommen werden.
 Art. 18
 Als Unterbilanz gilt der Betrag, um den das Fremdkapital die ausgewiesenen Aktiven übersteigt.
-
-e) Verluste
-(Art. 33 Abs. 2
-StG)
-
 Art. 191
 1
 
@@ -287,12 +284,6 @@ b) bei Eigengebrauch die Betriebskosten, soweit sie nicht unmittelbar durch die
 Nutzung bedingt sind;
 c) bei Vermietung oder Verpachtung die Betriebskosten, die nicht auf den Mieter
 oder Pächter überwälzt werden.
-
-Abzüge bei Nutzung von Liegenschaften des
-Privatvermögens
-(Art. 34 Abs. 2
-und 4 StG)
-
 2
 
 Zu den abziehbaren Versicherungsprämien gehören die Prämien für Sach- und
@@ -301,36 +292,44 @@ Haftpflichtversicherung für die Liegenschaft.
 
 Als Verwaltungskosten abziehbar sind auch die notwendigen tatsächlichen Auslagen des Steuerpflichtigen, soweit sie nicht Entschädigung für eigene Arbeit darstellen.
 4
-
 5
 
 Der Steuerpflichtige kann für jede Veranlagungsperiode und für jede Liegenschaft
 zwischen dem Abzug der tatsächlichen Kosten und dem Pauschalabzug wählen.
-Art. 202
-1
-
-Als Kinder gelten die leiblichen Kinder sowie die Adoptiv-, Stief- und Pflegekinder.
 
 1 Abs. 4 aufgehoben durch GrRB vom 25. Oktober 2010 (Inkrafttreten: 1. Januar 2011).
-2 Abgeändert durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
 
-Sozialabzüge
-beim Einkommen
-(Art. 37 StG)
+e) Verluste
+(Art. 33 Abs. 2
+StG)
+Abzüge bei Nutzung von Liegenschaften des
+Privatvermögens
+(Art. 34 Abs. 2
+und 4 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 640.010
 
 6
+
+Art. 201
+Sozialabzüge
+beim Einkommen
+(Art. 37 StG)
+
+1
+
+Als Kinder gelten die leiblichen Kinder sowie die Adoptiv-, Stief- und Pflegekinder.
 
 2
 
 Die Ausbildungskosten gemäss Art. 37 lit. b StG gelten als selbst bezahlt, wenn die
 Kosten der besuchten Schule hauptsächlich durch Elternbeiträge, nicht aber durch
 staatliche Leistungen finanziert werden.
-Art. 211
+Art. 212
 Art. 22
+
 Steuerfreies
 Vermögen
 (Art. 41 Abs. 2
@@ -346,18 +345,21 @@ Als persönliche Gebrauchsgegenstände gelten die Gebrauchsgegenstände des
 Alltags, namentlich Kleider, Schmuck, Sportgeräte, Foto- und Filmapparate.
 3
 
-Nicht zum Hausrat oder zu den persönlichen Gebrauchsgegenständen zählen Motorfahrzeuge, Boote, Reitpferde und Kunstsammlungen sowie Vermögensgegenstände und Sammlungen, deren Wert das gemeinhin Übliche deutlich übersteigt oder
-geeignet sind, zum Anknüpfungspunkt erheblicher Wertzuwachsgewinne zu werden.
-Art. 23
+Nicht zum Hausrat oder zu den persönlichen Gebrauchsgegenständen zählen Motorfahrzeuge, Boote, Reitpferde und Kunstsammlungen sowie Vermögensgegenstände und Sammlungen, deren Wert das gemeinhin Übliche deutlich übersteigt
+oder geeignet sind, zum Anknüpfungspunkt erheblicher Wertzuwachsgewinne zu
+werden.
+Art. 233
 Bewertung der
 Liegenschaften
-(Art. 42 Abs. 5
+(Art. 42 Abs. 6
 StG)
 
 1
 
-Massgebend ist die Schätzung, welche am Bemessungsstichtag in Rechtskraft oder wenigstens eröffnet ist. Ist die eröffnete Schätzung Gegenstand eines Rechtsmittelverfahrens, so erlangt sie mit dessen Abschluss rückwirkend ab dem Datum
-der Eröffnung Rechtsverbindlichkeit.
+Massgebend ist die Schätzung, welche am Bemessungsstichtag in Rechtskraft
+oder wenigstens eröffnet ist. Ist die eröffnete Schätzung Gegenstand eines
+Rechtsmittelverfahrens, so erlangt sie mit dessen Abschluss rückwirkend ab dem
+Datum der Eröffnung Rechtsverbindlichkeit.
 2
 
 Die Grundstücke werden in der Regel alle zehn Jahre neu geschätzt. Der Steuerpflichtige oder die Steuerbehörde können jederzeit eine Neuschatzung verlangen,
@@ -370,20 +372,20 @@ Vermögenssteuer
 Bei der Berechnung der ergänzenden Vermögenssteuer werden keine steuerfreien
 Beträge abgezogen.
 
-Steuerberechnung (Art. 45
-Abs. 4 StG)
+1 Abgeändert durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
+2 Aufgehoben durch GrRB vom 25. Oktober 2010 (Inkrafttreten: 1. Januar 2011).
+3 Abgeändert (Marginalie) durch GrRB vom 1. Dezember 2014.
 
-Die auf einer Beteiligung lastende Vermögenssteuer wird im Verhältnis dieser Beteiligung zum Total der Vermögenswerte berechnet.
-
-Art. 24bis2
-
-1 Aufgehoben durch GrRB vom 25. Oktober 2010 (Inkrafttreten: 1. Januar 2011).
-2 Eingefügt durch GrRB vom 25. Oktober 2010 (Inkrafttreten: 1. Januar 2011).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 7
 
 640.010
+
+Art. 24bis1
+Die auf einer Beteiligung lastende Vermögenssteuer wird im Verhältnis dieser Beteiligung zum Total der Vermögenswerte berechnet.
+
+Steuerberechnung (Art. 45
+Abs. 4 StG)
 
 III. Gewinn- und Kapitalsteuern
 Art. 25
@@ -408,7 +410,7 @@ StG)
 
 Für die Steuerausscheidung wird Art. 55 StG sinngemäss angewendet. Der
 schweizerische Vorausanteil beträgt wenigstens 10 %.
-Art. 261
+Art. 262
 1
 
 Bei internationalen Steuerausscheidungen bedarf der Wechsel zur direkten Zuweisung der Gewinn- und Kapitalanteile der Zustimmung der Steuerbehörde.
@@ -434,16 +436,18 @@ Art. 28
 Juristische Personen, deren Gewinn und Kapital auf die Dauer teilweise ausschliesslich öffentlichen oder gemeinnützigen Zwecken dienen, können die Steuerfreiheit für die entsprechenden Teile des Gewinns und des Kapitals beanspruchen.
 2
 
-Von der Steuerpflicht befreit sind Zweckverbände von Gemeinwesen und öffentlichrechtliche Korporationen, die ausschliesslich öffentliche Aufgaben erfüllen wie Wasserversorgung, Abwasserreinigung und Kehrrichtverwertung.
+Von der Steuerpflicht befreit sind Zweckverbände von Gemeinwesen und öffentlichrechtliche Korporationen, die ausschliesslich öffentliche Aufgaben erfüllen wie
+Wasserversorgung, Abwasserreinigung und Kehrrichtverwertung.
 
-1 Aufgehoben (Abs. 3) durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
+1 Eingefügt durch GrRB vom 25. Oktober 2010 (Inkrafttreten: 1. Januar 2011).
+2 Aufgehoben (Abs. 3) durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
 
 Ausnahmen von
 der Steuerpflicht
 (Art. 58 Abs. 1
 lit. f StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 640.010
 
@@ -507,7 +511,7 @@ Ein qualifizierter Fehlbetrag nach Art. 670 OR ist nicht Voraussetzung für die 
 
 1 Aufgehoben durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 9
 
 640.010
@@ -537,9 +541,9 @@ b) Leistungen, die geschäftsmässig begründeter Aufwand der Gesellschaft oder
 Genossenschaft sind;
 c) Kapital- und Aufwertungsgewinne sowie Erlöse aus dem Verkauf von Bezugsrechten, soweit nicht Art. 68 Abs. 4 StG anwendbar ist.
 
-Steuerberechnung: Gewinnsteuersatz
-bei Ausschüttung
-im Folgejahr
+Steuerberechnung: Gewinnsteuersatz bei
+Ausschüttung im
+Folgejahr
 (Art. 67 Abs. 2
 StG)
 Steuerberechnung:
@@ -552,9 +556,7 @@ Für die Ermittlung der Quote von 10 % können mehrere Veräusserungen oder Aufw
 Art. 36
 1
 
-Als zulässige Verwaltungstätigkeit in der Schweiz gelten die Beteiligungsverwaltung
-in der Holdinggesellschaft, die reine Vermögensverwaltung sowie die Ausübung von
-Hilfsfunktionen für Konzerngesellschaften.
+Als zulässige Verwaltungstätigkeit in der Schweiz gelten die Beteiligungsverwaltung in der Holdinggesellschaft, die reine Vermögensverwaltung sowie die Ausübung von Hilfsfunktionen für Konzerngesellschaften.
 2
 
 Als Beteiligungsverwaltung einer Holdinggesellschaft gelten die Tätigkeiten, welche
@@ -567,7 +569,8 @@ Eine reine Vermögensverwaltung liegt vor, soweit Vermögenswerte verwaltet werd
 auch Darlehen von Beteiligungsinhabern.
 4
 
-Die in der Schweiz ausgeübten Hilfsfunktionen im Konzern dürfen keine eigenständige Bedeutung haben, sondern müssen eng mit der Geschäftstätigkeit der Kon1 Eingefügt durch GrRB vom 25. Oktober 2010 (Inkrafttreten: 1. Januar 2011).
+Die in der Schweiz ausgeübten Hilfsfunktionen im Konzern dürfen keine eigenständige Bedeutung haben, sondern müssen eng mit der Geschäftstätigkeit der
+Konzerngesellschaften verknüpft sein. Als Hilfsfunktionen gelten insbesondere In1 Eingefügt durch GrRB vom 25. Oktober 2010 (Inkrafttreten: 1. Januar 2011).
 2 Abgeändert durch GrRB vom 25. Oktober 2010 (Inkrafttreten: 1. Januar 2011).
 
 b) Kapitalgewinne auf Beteiligungen (Art. 68
@@ -578,16 +581,15 @@ Verwaltungsgesellschaften
 und Art. 70 Abs.
 1 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 640.010
 
 10
 
-zerngesellschaften verknüpft sein. Als Hilfsfunktionen gelten insbesondere Inkasso,
-Fakturierung, Marktuntersuchungen, das Zusammenstellen von technischen und
-wirtschaftlichen Informationen, die Verwertung von Immaterialgüterrechten innerhalb
-des Konzerns sowie die konzerninterne Finanzierung einschliesslich des Cash- Managements.
+kasso, Fakturierung, Marktuntersuchungen, das Zusammenstellen von technischen
+und wirtschaftlichen Informationen, die Verwertung von Immaterialgüterrechten innerhalb des Konzerns sowie die konzerninterne Finanzierung einschliesslich des
+Cash- Managements.
 5
 
 Als unzulässige Geschäftstätigkeit in der Schweiz gelten insbesondere die Fabrikation, der Handel, die Erbringung von Dienstleistungen, die Ausübung von Treuhandfunktionen, die Akquisition, die Werbung und die Vermittlung von Geschäften.
@@ -621,15 +623,14 @@ V. Erbschafts- und Schenkungssteuern
 Art. 39
 
 Grundsätze der
-Steuerberechnung (Art. 95 und
-101 StG)
+Steuerberechnung (Art. 95
+und 101 StG)
 
 1
 
 Die Steuer wird nach den Quoten berechnet, auf die der Erbe oder Bedachte nach
 den Bestimmungen des Erbrechtes oder aufgrund einer Verfügung von Todes wegen Anspruch hat. Hat der Erblasser eine Verfügung von Todes wegen hinterlassen, ist diese für die Ermittlung der steuerbaren Zuwendungen massgebend. Liegt
-keine Verfügung von Todes wegen vor, werden die einzelnen Erbquoten nach
-Massgabe der gesetzlichen Erbfolge berechnet.
+keine Verfügung von Todes wegen vor, werden die einzelnen Erbquoten nach Massgabe der gesetzlichen Erbfolge berechnet.
 2
 
 Die von den Grundsätzen gemäss Abs. 1 abweichenden Teilungen werden steuerlich anerkannt, wenn die unter den Erben getroffene Verständigung weder ungewöhnlich ist, noch vorwiegend der Steuereinsparung dient.
@@ -638,7 +639,7 @@ Die von den Grundsätzen gemäss Abs. 1 abweichenden Teilungen werden steuerlich
 Eine Zuwendung unterliegt auch dann der Schenkungssteuer, wenn zwischen Leistung und Gegenleistung ein offensichtliches Missverhältnis besteht (gemischte
 Schenkung). Steuerlich liegt eine gemischte Schenkung vor, wenn der Wertunterschied mindestens 25 % beträgt.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 11
 
 640.010
@@ -702,7 +703,7 @@ Die Standeskommission kann Mindestwerte festlegen, bis zu denen auf eine Steuere
 Steuerbemessung
 (Art. 114 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 640.010
 
@@ -711,8 +712,8 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2011
 VIII. Handänderungssteuer
 Art. 45
 Steuererhebung
-(Art. 116 und 158
-Abs. 2 StG)
+(Art. 116 und
+158 Abs. 2 StG)
 
 1
 
@@ -774,7 +775,7 @@ Art. 49
 
 1 Abgeändert durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 13
 
 640.010
@@ -786,8 +787,8 @@ regeln.
 
 Elektronischer
 Datenaustausch
-(Art. 133 und 140
-StG)
+(Art. 133 und
+140 StG)
 
 Art. 51
 Die Erben müssen das Erbeninventar als Steuererklärung sowie die Teilungsakten
@@ -833,6 +834,9 @@ e) beim Tod des Steuerpflichtigen.
 
 Der Fälligkeitstermin bleibt unverändert, auch wenn zu diesem Zeitpunkt die Veranlagung noch nicht vorgenommen oder wenn gegen die Veranlagung Einsprache
 oder Beschwerde erhoben worden ist.
+6
+
+Der Steuerpflichtige kann vor Eintritt der Fälligkeit Vorauszahlungen leisten.
 
 1 Bisherigen Abs. 3 aufgehoben und durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
 2 Abgeändert durch GrRB vom 26. Juni 2006 (Inkrafttreten: 1. Januar 2007).
@@ -842,15 +846,11 @@ Zahlungsfrist
 (Art. 160 Abs. 2
 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 640.010
 
 14
-
-6
-
-Der Steuerpflichtige kann vor Eintritt der Fälligkeit Vorauszahlungen leisten.
 
 7
 
@@ -880,9 +880,11 @@ den provisorischen Grundstückgewinnsteuerbetrag als Depot in Rechnung.
 2
 
 Die Grundbuchämter machen die Vertragsparteien ausdrücklich auf das Bestehen
-und die Tragweite des gesetzlichen Pfandrechtes für die Liegenschafts- und Grundstückgewinnsteuern aufmerksam. Sie erwähnen insbesondere, dass das Grundstück des Erwerbers allenfalls für sämtliche noch nicht beglichene Forderungen
-haftet und dass der Erwerber bei der Steuerbehörde schriftlich Auskunft über noch
-nicht bezahlte Grundsteuern verlangen kann. Die Tatsache, dass die Hinweise erfolgt sind, ist in der Urkunde festzuhalten.
+und die Tragweite des gesetzlichen Pfandrechtes für die Liegenschafts- und
+Grundstückgewinnsteuern aufmerksam. Sie erwähnen insbesondere, dass das
+Grundstück des Erwerbers allenfalls für sämtliche noch nicht beglichene Forderungen haftet und dass der Erwerber bei der Steuerbehörde schriftlich Auskunft über
+noch nicht bezahlte Grundsteuern verlangen kann. Die Tatsache, dass die Hinweise
+erfolgt sind, ist in der Urkunde festzuhalten.
 X. Steuerstrafrecht
 Art. 57
 Bussenerträge
@@ -910,9 +912,10 @@ mehr als Franken 1 Million einer Kapitalgesellschaft oder Genossenschaft mit Sit
 im Kanton Appenzell Innerrhoden können von steuerpflichtigen Personen mit
 Wohnsitz am 1. Januar 2001 im Kanton in der Steuererklärung für das Steuerjahr
 2001 zum Geschäftsvermögen erklärt werden.
+
 1 Abgeändert (Abs. 1) durch GrRB vom 26. Juni 2006 (Inkrafttreten. 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 15
 
 640.010
@@ -922,8 +925,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2011
 Auf diesen Beteiligungen können vom Einkommenssteuerwert gemäss Abs. 3 und
 4 dieses Artikels jährlich, längstens während zehn Jahren, Abschreibungen, höchstens im Umfang der jährlichen Erträge aus Ausschüttungen von Altreserven bis zum
 Endwert vorgenommen werden. Für die Bestimmung des Steuersatzes sind diese
-Ausschüttungen vor Abzug der Abschreibungen massgebend. Die ermässigte Dividendenbesteuerung gemäss Art. 38 Abs. 4 StG kommt nicht zur Anwendung, soweit
-diesen Ausschüttungen entsprechende Abschreibungen entgegenstehen.
+Ausschüttungen vor Abzug der Abschreibungen massgebend. Die ermässigte Dividendenbesteuerung gemäss Art. 38 Abs. 4 StG kommt nicht zur Anwendung, soweit diesen Ausschüttungen entsprechende Abschreibungen entgegenstehen.
 3
 
 Der Einkommenssteuerwert der Beteiligung bestimmt sich aufgrund des Nominalwertes der Beteiligung, zuzüglich der im Abschluss des Geschäftsjahres 2000 ausgewiesenen anteiligen offenen Reserven, ohne versteuerte Mehrwerte und ohne
@@ -933,8 +935,8 @@ Endwert beläuft sich auf den Nominalwert der Beteiligung.
 
 Bei Beteiligungen an Kapitalgesellschaften und Genossenschaften, die in den
 Steuerjahren 1999 und 2000 nur für eine Teilquote ihres Gewinnes im Kanton steuerpflichtig waren, bestimmt sich der Einkommenssteuerwert aufgrund des Nominalwertes der Beteiligung, zuzüglich der im Abschluss des Geschäftsjahres 2000 ausgewiesenen anteiligen offenen Reserven, ohne versteuerte Mehrwerte und ohne
-nicht ausschüttbare Reserven der Kapitalgesellschaft oder Genossenschaft. Berücksichtigt wird nur der Teil der Reserven, welcher der im Kanton steuerbaren Quote im Durchschnitt der Steuerjahre 1999 und 2000 entspricht. Der Endwert beläuft
-sich auf den Nominalwert.
+nicht ausschüttbare Reserven der Kapitalgesellschaft oder Genossenschaft. Berücksichtigt wird nur der Teil der Reserven, welcher der im Kanton steuerbaren
+Quote im Durchschnitt der Steuerjahre 1999 und 2000 entspricht. Der Endwert beläuft sich auf den Nominalwert.
 5
 
 Die Beteiligungen gemäss Abs. 1 dieses Artikels gehen, nachdem sie auf den
