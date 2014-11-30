@@ -5,1337 +5,647 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
 title: "Bundesgesetz vom 6. Oktober 1995 über Kartelle und andere Wettbewerbsbeschränkungen (Kartellgesetz, KG)"
 short: "KG"
 lang: "de"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20130501-de-pdf-a.pdf"
-format: "pdf"
+version: "2014-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20141201/de/xml/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20141201-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über Kartelle und andere
-Wettbewerbsbeschränkungen
-
 251
+
+Bundesgesetz<br>über Kartelle und andere <br>Wettbewerbsbeschränkungen
 
 (Kartellgesetz, KG)
-vom 6. Oktober 1995 (Stand am 1. Mai 2013)
+
+vom 6. Oktober 1995 (Stand am 1. Dezember 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 27 Absatz 1, 961, 97 Absatz 2 und 1222
-der Bundesverfassung3,4
-in Ausführung der wettbewerbsrechtlichen Bestimmungen internationaler
-Abkommen,
-nach Einsicht in die Botschaft des Bundesrates vom 23. November 19945,
+
+gestützt auf die Artikel 27 Absatz 1, 96[^1], 97 Absatz 2 und 122[^2] <br>der Bundesverfassung[^3],[^4] <br>in Ausführung der wettbewerbsrechtlichen Bestimmungen internationaler <br>Abkommen, <br>nach Einsicht in die Botschaft des Bundesrates vom 23. November 1994[^5],
+
 beschliesst:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
-Dieses Gesetz bezweckt, volkswirtschaftlich oder sozial schädliche Auswirkungen
-von Kartellen und anderen Wettbewerbsbeschränkungen zu verhindern und damit
-den Wettbewerb im Interesse einer freiheitlichen marktwirtschaftlichen Ordnung zu
-fördern.
-Art. 2
+Dieses Gesetz bezweckt, volkswirtschaftlich oder sozial schädliche Auswirkungen von Kartellen und anderen Wettbewerbsbeschränkungen zu verhindern und damit den Wettbewerb im Interesse einer freiheitlichen marktwirtschaftlichen Ordnung zu fördern.
 
-Geltungsbereich
+###### Art. 2 Geltungsbereich
 
-1 Das Gesetz gilt für Unternehmen des privaten und des öffentlichen Rechts, die
+<sup>1</sup> Das Gesetz gilt für Unternehmen des privaten und des öffentlichen Rechts, die Kartell- oder andere Wettbewerbsabreden treffen, Marktmacht ausüben oder sich an Unternehmenszusammenschlüssen beteiligen.
 
-Kartell- oder andere Wettbewerbsabreden treffen, Marktmacht ausüben oder sich an
-Unternehmenszusammenschlüssen beteiligen.
-1bis Als Unternehmen gelten sämtliche Nachfrager oder Anbieter von Gütern und
-Dienstleistungen im Wirtschaftsprozess, unabhängig von ihrer Rechts- oder Organisationsform.6
-2 Das Gesetz ist auf Sachverhalte anwendbar, die sich in der Schweiz auswirken,
+<sup>1bis</sup> Als Unternehmen gelten sämtliche Nachfrager oder Anbieter von Gütern und Dienstleistungen im Wirtschaftsprozess, unabhängig von ihrer Rechts- oder Organisationsform.[^6]
 
-auch wenn sie im Ausland veranlasst werden.
+<sup>2</sup> Das Gesetz ist auf Sachverhalte anwendbar, die sich in der Schweiz auswirken, auch wenn sie im Ausland veranlasst werden.
 
-AS 1996 546
-1
-Dieser Bestimmung entspricht Art. 31bis der BV vom 29. Mai 1874 [BS 1 3].
-2
-Dieser Bestimmung entspricht Art. 64 der BV vom 29. Mai 1874 [BS 1 3].
-3
-SR 101
-4
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385; BBl 2002 2022 5506).
-5
-BBl 1995 I 468
-6
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385; BBl 2002 2022 5506).
+###### Art. 3 Verhältnis zu anderen Rechtsvorschriften
 
-1
+<sup>1</sup>
 
-251
+Vorbehalten sind Vorschriften, soweit sie auf einem Markt für bestimmte Waren oder Leistungen Wettbewerb nicht zulassen, insbesondere Vorschriften:
 
-Kartelle
+- a. die eine staatliche Markt- oder Preisordnung begründen;
+- b. die einzelne Unternehmen zur Erfüllung öffentlicher Aufgaben mit besonderen Rechten ausstatten.
 
-Art. 3
+<sup>2</sup> Nicht unter das Gesetz fallen Wettbewerbswirkungen, die sich ausschliesslich aus der Gesetzgebung über das geistige Eigentum ergeben. Hingegen unterliegen Einfuhrbeschränkungen, die sich auf Rechte des geistigen Eigentums stützen, der Beurteilung nach diesem Gesetz.[^7]
 
-Verhältnis zu anderen Rechtsvorschriften
+<sup>3</sup> Verfahren zur Beurteilung von Wettbewerbsbeschränkungen nach diesem Gesetz gehen Verfahren nach dem Preisüberwachungsgesetz vom 20. Dezember 1985[^8] vor, es sei denn die Wettbewerbskommission und der Preisüberwacher treffen gemeinsam eine gegenteilige Regelung.
 
-1 Vorbehalten sind Vorschriften, soweit sie auf einem Markt für bestimmte Waren
+###### Art. 4 Begriffe
 
-oder Leistungen Wettbewerb nicht zulassen, insbesondere Vorschriften:
-a.
+<sup>1</sup> Als Wettbewerbsabreden gelten rechtlich erzwingbare oder nicht erzwingbare Vereinbarungen sowie aufeinander abgestimmte Verhaltensweisen von Unternehmen gleicher oder verschiedener Marktstufen, die eine Wettbewerbsbeschränkung bezwecken oder bewirken.
 
-die eine staatliche Markt- oder Preisordnung begründen;
+<sup>2</sup> Als marktbeherrschende Unternehmen gelten einzelne oder mehrere Unternehmen, die auf einem Markt als Anbieter oder Nachfrager in der Lage sind, sich von andern Marktteilnehmern (Mitbewerbern, Anbietern oder Nachfragern) in wesentlichem Umfang unabhängig zu verhalten.[^9]
 
-b.
+<sup>3</sup>
 
-die einzelne Unternehmen zur Erfüllung öffentlicher Aufgaben mit besonderen Rechten ausstatten.
+Als Unternehmenszusammenschluss gilt:
 
-2 Nicht unter das Gesetz fallen Wettbewerbswirkungen, die sich ausschliesslich aus
+- a. die Fusion von zwei oder mehr bisher voneinander unabhängigen Unternehmen;
+- b. jeder Vorgang, wie namentlich der Erwerb einer Beteiligung oder der Abschluss eines Vertrages, durch den ein oder mehrere Unternehmen unmittelbar oder mittelbar die Kontrolle über ein oder mehrere bisher unabhängige Unternehmen oder Teile von solchen erlangen.
 
-der Gesetzgebung über das geistige Eigentum ergeben. Hingegen unterliegen Einfuhrbeschränkungen, die sich auf Rechte des geistigen Eigentums stützen, der Beurteilung nach diesem Gesetz.7
-3 Verfahren zur Beurteilung von Wettbewerbsbeschränkungen nach diesem Gesetz
+# 2. Kapitel: Materiellrechtliche Bestimmungen
 
-gehen Verfahren nach dem Preisüberwachungsgesetz vom 20. Dezember 19858 vor,
-es sei denn die Wettbewerbskommission und der Preisüberwacher treffen gemeinsam eine gegenteilige Regelung.
-Art. 4
+## 1. Abschnitt: Unzulässige Wettbewerbsbeschränkungen
 
-Begriffe
+###### Art. 5 Unzulässige Wettbewerbsabreden
 
-1 Als
+<sup>1</sup> Abreden, die den Wettbewerb auf einem Markt für bestimmte Waren oder Leistungen erheblich beeinträchtigen und sich nicht durch Gründe der wirtschaftlichen Effizienz rechtfertigen lassen, sowie Abreden, die zur Beseitigung wirksamen Wettbewerbs führen, sind unzulässig.
 
-Wettbewerbsabreden gelten rechtlich erzwingbare oder nicht erzwingbare
-Vereinbarungen sowie aufeinander abgestimmte Verhaltensweisen von Unternehmen gleicher oder verschiedener Marktstufen, die eine Wettbewerbsbeschränkung
-bezwecken oder bewirken.
+<sup>2</sup>
 
-2 Als marktbeherrschende Unternehmen gelten einzelne oder mehrere Unternehmen,
+Wettbewerbsabreden sind durch Gründe der wirtschaftlichen Effizienz gerechtfertigt, wenn sie:
 
-die auf einem Markt als Anbieter oder Nachfrager in der Lage sind, sich von andern
-Marktteilnehmern (Mitbewerbern, Anbietern oder Nachfragern) in wesentlichem
-Umfang unabhängig zu verhalten.9
-3 Als Unternehmenszusammenschluss gilt:
+- a. notwendig sind, um die Herstellungs- oder Vertriebskosten zu senken, Produkte oder Produktionsverfahren zu verbessern, die Forschung oder die Verbreitung von technischem oder beruflichem Wissen zu fördern oder um Ressourcen rationeller zu nutzen; und
+- b. den beteiligten Unternehmen in keinem Fall Möglichkeiten eröffnen, wirksamen Wettbewerb zu beseitigen.
 
-7
-8
-9
+<sup>3</sup>
 
-2
+Die Beseitigung wirksamen Wettbewerbs wird bei folgenden Abreden vermutet, sofern sie zwischen Unternehmen getroffen werden, die tatsächlich oder der Möglichkeit nach miteinander im Wettbewerb stehen:
 
-a.
+- a. Abreden über die direkte oder indirekte Festsetzung von Preisen;
+- b. Abreden über die Einschränkung von Produktions-, Bezugs- oder Liefermengen;
+- c. Abreden über die Aufteilung von Märkten nach Gebieten oder Geschäftspartnern.
 
-die Fusion von zwei oder mehr bisher voneinander unabhängigen Unternehmen;
+<sup>4</sup> Die Beseitigung wirksamen Wettbewerbs wird auch vermutet bei Abreden zwischen Unternehmen verschiedener Marktstufen über Mindest- oder Festpreise sowie bei Abreden in Vertriebsverträgen über die Zuweisung von Gebieten, soweit Verkäufe in diese durch gebietsfremde Vertriebspartner ausgeschlossen werden.[^10]
 
-b.
+###### Art. 6 Gerechtfertigte Arten von Wettbewerbsabreden
 
-jeder Vorgang, wie namentlich der Erwerb einer Beteiligung oder der Abschluss eines Vertrages, durch den ein oder mehrere Unternehmen unmittelbar oder mittelbar die Kontrolle über ein oder mehrere bisher unabhängige
-Unternehmen oder Teile von solchen erlangen.
+<sup>1</sup>
 
-Satz eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385; BBl 2002 2022 5506).
-SR 942.20
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385; BBl 2002 2022 5506).
+In Verordnungen oder allgemeinen Bekanntmachungen können die Voraussetzungen umschrieben werden, unter denen einzelne Arten von Wettbewerbsabreden aus Gründen der wirtschaftlichen Effizienz in der Regel als gerechtfertigt gelten. Dabei werden insbesondere die folgenden Abreden in Betracht gezogen:
 
-251
+- a. Abreden über die Zusammenarbeit bei der Forschung und Entwicklung;
+- b. Abreden über die Spezialisierung und Rationalisierung, einschliesslich diesbezügliche Abreden über den Gebrauch von Kalkulationshilfen;
+- c. Abreden über den ausschliesslichen Bezug oder Absatz bestimmter Waren oder Leistungen;
+- d. Abreden über die ausschliessliche Lizenzierung von Rechten des geistigen Eigentums;
+- e.[^11] Abreden mit dem Zweck, die Wettbewerbsfähigkeit kleiner und mittlerer Unternehmen zu verbessern, sofern sie nur eine beschränkte Marktwirkung aufweisen.
 
-Kartellgesetz
+<sup>2</sup> Verordnungen und allgemeine Bekanntmachungen können auch besondere Kooperationsformen in einzelnen Wirtschaftszweigen, namentlich Abreden über die rationelle Umsetzung von öffentlich-rechtlichen Vorschriften zum Schutze von Kunden oder Anlegern im Bereich der Finanzdienstleistungen, als in der Regel gerechtfertigte Wettbewerbsabreden bezeichnen.
 
-2. Kapitel: Materiellrechtliche Bestimmungen
-1. Abschnitt: Unzulässige Wettbewerbsbeschränkungen
-Art. 5
+<sup>3</sup> Allgemeine Bekanntmachungen werden von der Wettbewerbskommission im Bundesblatt veröffentlicht. Verordnungen im Sinne der Absätze 1 und 2 werden vom Bundesrat erlassen.
 
-Unzulässige Wettbewerbsabreden
+###### Art. 7 Unzulässige Verhaltensweisen marktbeherrschender Unternehmen
 
-1 Abreden, die den Wettbewerb auf einem Markt für bestimmte Waren oder Leis-
+<sup>1</sup> Marktbeherrschende Unternehmen verhalten sich unzulässig, wenn sie durch den Missbrauch ihrer Stellung auf dem Markt andere Unternehmen in der Aufnahme oder Ausübung des Wettbewerbs behindern oder die Marktgegenseite benachteiligen.
 
-tungen erheblich beeinträchtigen und sich nicht durch Gründe der wirtschaftlichen
-Effizienz rechtfertigen lassen, sowie Abreden, die zur Beseitigung wirksamen Wettbewerbs führen, sind unzulässig.
-2 Wettbewerbsabreden sind durch Gründe der wirtschaftlichen Effizienz gerecht-
+<sup>2</sup>
 
-fertigt, wenn sie:
-a.
+Als solche Verhaltensweisen fallen insbesondere in Betracht:
 
-notwendig sind, um die Herstellungs- oder Vertriebskosten zu senken, Produkte oder Produktionsverfahren zu verbessern, die Forschung oder die
-Verbreitung von technischem oder beruflichem Wissen zu fördern oder um
-Ressourcen rationeller zu nutzen; und
+- a. die Verweigerung von Geschäftsbeziehungen (z. B. die Liefer- oder Bezugssperre);
+- b. die Diskriminierung von Handelspartnern bei Preisen oder sonstigen Geschäftsbedingungen;
+- c. die Erzwingung unangemessener Preise oder sonstiger unangemessener Geschäftsbedingungen;
+- d. die gegen bestimmte Wettbewerber gerichtete Unterbietung von Preisen oder sonstigen Geschäftsbedingungen;
+- e. die Einschränkung der Erzeugung, des Absatzes oder der technischen Entwicklung;
+- f. die an den Abschluss von Verträgen gekoppelte Bedingung, dass die Vertragspartner zusätzliche Leistungen annehmen oder erbringen.
 
-b.
+###### Art. 8 Ausnahmsweise Zulassung aus überwiegenden öffentlichen <br>Interessen
 
-den beteiligten Unternehmen in keinem Fall Möglichkeiten eröffnen, wirksamen Wettbewerb zu beseitigen.
+Wettbewerbsabreden und Verhaltensweisen marktbeherrschender Unternehmen, die von der zuständigen Behörde für unzulässig erklärt wurden, können vom Bundesrat auf Antrag der Beteiligten zugelassen werden, wenn sie in Ausnahmefällen notwendig sind, um überwiegende öffentliche Interessen zu verwirklichen.
 
-3 Die Beseitigung wirksamen Wettbewerbs wird bei folgenden Abreden vermutet,
+## 2. Abschnitt: Unternehmenszusammenschlüsse
 
-sofern sie zwischen Unternehmen getroffen werden, die tatsächlich oder der Möglichkeit nach miteinander im Wettbewerb stehen:
-a.
+###### Art. 9 Meldung von Zusammenschlussvorhaben
 
-Abreden über die direkte oder indirekte Festsetzung von Preisen;
+<sup>1</sup>
 
-b.
+Vorhaben über Zusammenschlüsse von Unternehmen sind vor ihrem Vollzug der Wettbewerbskommission zu melden, sofern im letzten Geschäftsjahr vor dem Zusammenschluss:
 
-Abreden über die Einschränkung von Produktions-, Bezugs- oder Liefermengen;
+- a. die beteiligten Unternehmen einen Umsatz von insgesamt mindestens 2 Milliarden Franken oder einen auf die Schweiz entfallenden Umsatz von insgesamt mindestens 500 Millionen Franken erzielten; und
+- b. mindestens zwei der beteiligten Unternehmen einen Umsatz in der Schweiz von je mindestens 100 Millionen Franken erzielten.
 
-c.
+<sup>2</sup> …[^12]
 
-Abreden über die Aufteilung von Märkten nach Gebieten oder Geschäftspartnern.
+<sup>3</sup> Bei Versicherungsgesellschaften treten an die Stelle des Umsatzes die jährlichen Bruttoprämieneinnahmen, bei Banken und übrigen Finanzintermediären die Bruttoerträge, sofern sie den Rechnungslegungsvorschriften gemäss dem Bankengesetz vom 8. November 1934[^13] (BankG) unterstellt sind.[^14]
 
-4 Die Beseitigung wirksamen Wettbewerbs wird auch vermutet bei Abreden zwi-
+<sup>4</sup> Die Meldepflicht besteht ungeachtet der Absätze 1–3, wenn am Zusammenschluss ein Unternehmen beteiligt ist, für welches in einem Verfahren nach diesem Gesetz rechtskräftig festgestellt worden ist, dass es in der Schweiz auf einem bestimmten Markt eine beherrschende Stellung hat, und der Zusammenschluss diesen Markt oder einen solchen betrifft, der ihm vor- oder nachgelagert oder benachbart ist.
 
-schen Unternehmen verschiedener Marktstufen über Mindest- oder Festpreise sowie
-bei Abreden in Vertriebsverträgen über die Zuweisung von Gebieten, soweit Verkäufe in diese durch gebietsfremde Vertriebspartner ausgeschlossen werden.10
-Art. 6
+<sup>5</sup>
 
-Gerechtfertigte Arten von Wettbewerbsabreden
+Die Bundesversammlung kann mit allgemeinverbindlichem, nicht referendumspflichtigem Bundesbeschluss:
 
-1 In Verordnungen oder allgemeinen Bekanntmachungen können die Voraussetzun-
+- a. die Grenzbeträge in den Absätzen 1–3 den veränderten Verhältnissen anpassen;
+- b. für die Meldepflicht von Unternehmenszusammenschlüssen in einzelnen Wirtschaftszweigen besondere Voraussetzungen schaffen.
 
-gen umschrieben werden, unter denen einzelne Arten von Wettbewerbsabreden aus
-Gründen der wirtschaftlichen Effizienz in der Regel als gerechtfertigt gelten. Dabei
-werden insbesondere die folgenden Abreden in Betracht gezogen:
+###### Art. 10 Beurteilung von Zusammenschlüssen
 
-10
+<sup>1</sup> Meldepflichtige Zusammenschlüsse unterliegen der Prüfung durch die Wettbewerbskommission, sofern sich in einer vorläufigen Prüfung (Art. 32 Abs. 1) Anhaltspunkte ergeben, dass sie eine marktbeherrschende Stellung begründen oder verstärken.
 
-a.
+<sup>2</sup>
 
-Abreden über die Zusammenarbeit bei der Forschung und Entwicklung;
+Die Wettbewerbskommission kann den Zusammenschluss untersagen oder ihn mit Bedingungen und Auflagen zulassen, wenn die Prüfung ergibt, dass der Zusammenschluss:
 
-b.
+- a. eine marktbeherrschende Stellung, durch die wirksamer Wettbewerb beseitigt werden kann, begründet oder verstärkt; und
+- b. keine Verbesserung der Wettbewerbsverhältnisse in einem anderen Markt bewirkt, welche die Nachteile der marktbeherrschenden Stellung überwiegt.
 
-Abreden über die Spezialisierung und Rationalisierung, einschliesslich diesbezügliche Abreden über den Gebrauch von Kalkulationshilfen;
+<sup>3</sup> Bei Zusammenschlüssen von Banken im Sinne des BankG[^15], die der Eidgenössischen Finanzmarktaufsicht (FINMA) aus Gründen des Gläubigerschutzes als notwendig erscheinen, können die Interessen der Gläubiger vorrangig berücksichtigt werden. In diesen Fällen tritt die FINMA an die Stelle der Wettbewerbskommission; sie lädt die Wettbewerbskommission zur Stellungnahme ein.[^16]
 
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385; BBl 2002 2022 5506).
+<sup>4</sup> Bei der Beurteilung der Auswirkungen eines Zusammenschlusses auf die Wirksamkeit des Wettbewerbs berücksichtigt die Wettbewerbskommission auch die Marktentwicklung sowie die Stellung der Unternehmen im internationalen Wettbewerb.
 
-3
+###### Art. 11 Ausnahmsweise Zulassung aus überwiegenden öffentlichen <br>Interessen
 
-251
+Unternehmenszusammenschlüsse, die nach Artikel 10 untersagt wurden, können vom Bundesrat auf Antrag der beteiligten Unternehmen zugelassen werden, wenn sie in Ausnahmefällen notwendig sind, um überwiegende öffentliche Interessen zu verwirklichen.
 
-Kartelle
+# 3. Kapitel: Zivilrechtliches Verfahren
 
-c.
+###### Art. 12 Ansprüche aus Wettbewerbsbehinderung
 
-Abreden über den ausschliesslichen Bezug oder Absatz bestimmter Waren
-oder Leistungen;
+<sup>1</sup>
 
-d.
+Wer durch eine unzulässige Wettbewerbsbeschränkung in der Aufnahme oder Ausübung des Wettbewerbs behindert wird, hat Anspruch auf:
 
-Abreden über die ausschliessliche Lizenzierung von Rechten des geistigen
-Eigentums;
+- a. Beseitigung oder Unterlassung der Behinderung;
+- b. Schadenersatz und Genugtuung nach Massgabe des Obligationenrechts[^17];
+- c. Herausgabe eines unrechtmässig erzielten Gewinns nach Massgabe der Bestimmungen über die Geschäftsführung ohne Auftrag.
 
-e.11 Abreden mit dem Zweck, die Wettbewerbsfähigkeit kleiner und mittlerer
-Unternehmen zu verbessern, sofern sie nur eine beschränkte Marktwirkung
-aufweisen.
-2 Verordnungen und allgemeine Bekanntmachungen können auch besondere Koope-
+<sup>2</sup> Als Wettbewerbsbehinderung fallen insbesondere die Verweigerung von Geschäftsbeziehungen sowie Diskriminierungsmassnahmen in Betracht.
 
-rationsformen in einzelnen Wirtschaftszweigen, namentlich Abreden über die rationelle Umsetzung von öffentlich-rechtlichen Vorschriften zum Schutze von Kunden
-oder Anlegern im Bereich der Finanzdienstleistungen, als in der Regel gerechtfertigte Wettbewerbsabreden bezeichnen.
-3 Allgemeine
+<sup>3</sup> Die in Absatz 1 genannten Ansprüche hat auch, wer durch eine zulässige Wettbewerbsbeschränkung über das Mass hinaus behindert wird, das zur Durchsetzung der Wettbewerbsbeschränkung notwendig ist.
 
-Bekanntmachungen werden von der Wettbewerbskommission im
-Bundesblatt veröffentlicht. Verordnungen im Sinne der Absätze 1 und 2 werden vom
-Bundesrat erlassen.
-Art. 7
+###### Art. 13 Durchsetzung des Beseitigungs- und Unterlassungsanspruchs
 
-Unzulässige Verhaltensweisen marktbeherrschender Unternehmen
+Zur Durchsetzung des Beseitigungs- und Unterlassungsanspruchs kann das Gericht auf Antrag des Klägers namentlich anordnen, dass:
 
-1 Marktbeherrschende Unternehmen verhalten sich unzulässig, wenn sie durch den
+- a. Verträge ganz oder teilweise ungültig sind;
+- b. der oder die Verursacher der Wettbewerbsbehinderung mit dem Behinderten marktgerechte oder branchenübliche Verträge abzuschliessen haben.
 
-Missbrauch ihrer Stellung auf dem Markt andere Unternehmen in der Aufnahme
-oder Ausübung des Wettbewerbs behindern oder die Marktgegenseite benachteiligen.
-2 Als solche Verhaltensweisen fallen insbesondere in Betracht:
+###### Art. 14[^18]
 
-11
+###### Art. 15 Beurteilung der Zulässigkeit einer Wettbewerbsbeschränkung
 
-4
+<sup>1</sup> Steht in einem zivilrechtlichen Verfahren die Zulässigkeit einer Wettbewerbsbeschränkung in Frage, so wird die Sache der Wettbewerbskommission zur Begutachtung vorgelegt.
 
-a.
+<sup>2</sup> Wird geltend gemacht, eine an sich unzulässige Wettbewerbsbeschränkung sei zur Verwirklichung überwiegender öffentlicher Interessen notwendig, so entscheidet der Bundesrat.
 
-die Verweigerung von Geschäftsbeziehungen (z. B. die Liefer- oder Bezugssperre);
+###### Art. 16 und 17[^19]
 
-b.
+# 4. Kapitel: Verwaltungsrechtliches Verfahren
 
-die Diskriminierung von Handelspartnern bei Preisen oder sonstigen Geschäftsbedingungen;
+## 1. Abschnitt: Wettbewerbsbehörden
 
-c.
+###### Art. 18 Wettbewerbskommission
 
-die Erzwingung unangemessener Preise oder sonstiger unangemessener Geschäftsbedingungen;
+<sup>1</sup> Der Bundesrat bestellt die Wettbewerbskommission und bezeichnet die Mitglieder des Präsidiums.[^20]
 
-d.
+<sup>2</sup> Die Wettbewerbskommission besteht aus 11–15 Mitgliedern. Die Mehrheit der Mitglieder müssen unabhängige Sachverständige sein.
 
-die gegen bestimmte Wettbewerber gerichtete Unterbietung von Preisen oder
-sonstigen Geschäftsbedingungen;
+<sup>2bis</sup> Die Mitglieder der Wettbewerbskommission legen ihre Interessen in einem Interessenbindungsregister offen.[^21]
 
-e.
+<sup>3</sup> Die Wettbewerbskommission trifft die Entscheide und erlässt die Verfügungen, die nicht ausdrücklich einer anderen Behörde vorbehalten sind. Sie gibt Empfehlungen (Art. 45 Abs. 2) und Stellungnahmen (Art. 46 Abs. 2) an die politischen Behörden ab und erstattet Gutachten (Art. 47 Abs. 1).
 
-die Einschränkung der Erzeugung, des Absatzes oder der technischen Entwicklung;
+###### Art. 19 Organisation
 
-f.
+<sup>1</sup> Die Wettbewerbskommission ist von den Verwaltungsbehörden unabhängig. Sie kann sich in Kammern mit selbständiger Entscheidungsbefugnis gliedern. Sie kann ein Mitglied des Präsidiums im Einzelfall ermächtigen, dringliche Fälle oder Fälle untergeordneter Bedeutung direkt zu erledigen.
 
-die an den Abschluss von Verträgen gekoppelte Bedingung, dass die Vertragspartner zusätzliche Leistungen annehmen oder erbringen.
+<sup>2</sup> Die Wettbewerbskommission ist administrativ dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF)[^22] zugeordnet.
 
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385; BBl 2002 2022 5506).
+###### Art. 20 Geschäftsreglement
 
-251
+<sup>1</sup> Die Wettbewerbskommission erlässt ein Geschäftsreglement; darin regelt sie insbesondere die Einzelheiten der Organisation, namentlich die Zuständigkeiten des Präsidiums, der einzelnen Kammern und der Gesamtkommission.
 
-Kartellgesetz
+<sup>2</sup> Das Geschäftsreglement bedarf der Genehmigung durch den Bundesrat.
 
-Art. 8
+###### Art. 21 Beschlussfassung
 
-Ausnahmsweise Zulassung aus überwiegenden öffentlichen
-Interessen
+<sup>1</sup> Die Wettbewerbskommission und die Kammern sind beschlussfähig, wenn mindestens die Hälfte der Mitglieder, in jedem Fall aber mindestens drei Mitglieder, anwesend sind.
 
-Wettbewerbsabreden und Verhaltensweisen marktbeherrschender Unternehmen, die
-von der zuständigen Behörde für unzulässig erklärt wurden, können vom Bundesrat
-auf Antrag der Beteiligten zugelassen werden, wenn sie in Ausnahmefällen notwendig sind, um überwiegende öffentliche Interessen zu verwirklichen.
+<sup>2</sup> Sie fassen ihre Beschlüsse mit dem einfachen Mehr der anwesenden Mitglieder; bei Stimmengleichheit gibt der Präsident oder die Präsidentin den Stichentscheid.
 
-2. Abschnitt: Unternehmenszusammenschlüsse
-Art. 9
+###### Art. 22 Ausstand von Kommissionsmitgliedern
 
-Meldung von Zusammenschlussvorhaben
+<sup>1</sup> Ein Mitglied der Wettbewerbskommission tritt in den Ausstand, wenn ein Ausstandsgrund nach Artikel 10 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^23] vorliegt.
 
-1 Vorhaben über Zusammenschlüsse von Unternehmen sind vor ihrem Vollzug der
+<sup>2</sup> Ein persönliches Interesse oder ein anderer Grund der Befangenheit ist in der Regel nicht gegeben, wenn ein Mitglied der Wettbewerbskommission einen übergeordneten Verband vertritt.
 
-Wettbewerbskommission zu melden, sofern im letzten Geschäftsjahr vor dem Zusammenschluss:
-a.
+<sup>3</sup> Ist der Ausstand streitig, so entscheidet die Wettbewerbskommission oder die entsprechende Kammer unter Ausschluss des betreffenden Mitgliedes.
 
-die beteiligten Unternehmen einen Umsatz von insgesamt mindestens
-2 Milliarden Franken oder einen auf die Schweiz entfallenden Umsatz von
-insgesamt mindestens 500 Millionen Franken erzielten; und
+###### Art. 23 Aufgaben des Sekretariats
 
-b.
+<sup>1</sup> Das Sekretariat bereitet die Geschäfte der Wettbewerbskommission vor, führt die Untersuchungen durch und erlässt zusammen mit einem Mitglied des Präsidiums die notwendigen verfahrensleitenden Verfügungen. Es stellt der Wettbewerbskommission Antrag und vollzieht ihre Entscheide. Es verkehrt mit Beteiligten, Dritten und Behörden direkt.
 
-mindestens zwei der beteiligten Unternehmen einen Umsatz in der Schweiz
-von je mindestens 100 Millionen Franken erzielten.
+<sup>2</sup> Es gibt Stellungnahmen ab (Art. 46 Abs. 1) und berät Amtsstellen und Unternehmen bei Fragen zu diesem Gesetz.
 
-2 …12
-3 Bei Versicherungsgesellschaften treten an die Stelle des Umsatzes die jährlichen
+###### Art. 24 Personal des Sekretariats
 
-Bruttoprämieneinnahmen, bei Banken und übrigen Finanzintermediären die Bruttoerträge, sofern sie den Rechnungslegungsvorschriften gemäss dem Bankengesetz
-vom 8. November 193413 (BankG) unterstellt sind.14
-4 Die Meldepflicht besteht ungeachtet der Absätze 1–3, wenn am Zusammenschluss
+<sup>1</sup> Der Bundesrat wählt die Direktion, die Wettbewerbskommission wählt das übrige Personal des Sekretariats.
 
-ein Unternehmen beteiligt ist, für welches in einem Verfahren nach diesem Gesetz
-rechtskräftig festgestellt worden ist, dass es in der Schweiz auf einem bestimmten
-Markt eine beherrschende Stellung hat, und der Zusammenschluss diesen Markt
-oder einen solchen betrifft, der ihm vor- oder nachgelagert oder benachbart ist.
-5 Die Bundesversammlung kann mit allgemeinverbindlichem, nicht referendums-
+<sup>2</sup> Das Dienstverhältnis richtet sich nach der Personalgesetzgebung des Bundes.
 
-pflichtigem Bundesbeschluss:
+###### Art. 25 Amts- und Geschäftsgeheimnis
 
-12
-13
-14
+<sup>1</sup> Die Wettbewerbsbehörden wahren das Amtsgeheimnis.
 
-a.
+<sup>2</sup> Sie dürfen Kenntnisse, die sie bei ihrer Tätigkeit erlangen, nur zu dem mit der Auskunft oder dem Verfahren verfolgten Zweck verwerten.
 
-die Grenzbeträge in den Absätzen 1–3 den veränderten Verhältnissen anpassen;
+<sup>3</sup> Dem Preisüberwacher dürfen die Wettbewerbsbehörden diejenigen Daten weitergeben, die er für die Erfüllung seiner Aufgaben benötigt.
 
-b.
+<sup>4</sup> Die Veröffentlichungen der Wettbewerbsbehörden dürfen keine Geschäftsgeheimnisse preisgeben.
 
-für die Meldepflicht von Unternehmenszusammenschlüssen in einzelnen
-Wirtschaftszweigen besondere Voraussetzungen schaffen.
+## 2. Abschnitt: Untersuchung von Wettbewerbsbeschränkungen
 
-Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. April 2004
-(AS 2004 1385; BBl 2002 2022 5506).
-SR 952.0
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385; BBl 2002 2022 5506).
+###### Art. 26 Vorabklärung
 
-5
+<sup>1</sup> Das Sekretariat kann Vorabklärungen von Amtes wegen, auf Begehren von Beteiligten oder auf Anzeige von Dritten hin durchführen.
 
-251
+<sup>2</sup> Das Sekretariat kann Massnahmen zur Beseitigung oder Verhinderung von Wettbewerbsbeschränkungen anregen.
 
-Kartelle
+<sup>3</sup> Im Verfahren der Vorabklärung besteht kein Recht auf Akteneinsicht.
 
-Art. 10
+###### Art. 27 Eröffnung einer Untersuchung
 
-Beurteilung von Zusammenschlüssen
+<sup>1</sup> Bestehen Anhaltspunkte für eine unzulässige Wettbewerbsbeschränkung, so eröffnet das Sekretariat im Einvernehmen mit einem Mitglied des Präsidiums eine Untersuchung. Eine Untersuchung wird in jedem Fall eröffnet, wenn das Sekretariat von der Wettbewerbskommission oder vom WBF damit beauftragt wird.[^24]
 
-1 Meldepflichtige
+<sup>2</sup> Die Wettbewerbskommission entscheidet, welche der eröffneten Untersuchungen vorrangig zu behandeln sind.
 
-Zusammenschlüsse unterliegen der Prüfung durch die Wettbewerbskommission, sofern sich in einer vorläufigen Prüfung (Art. 32 Abs. 1)
-Anhaltspunkte ergeben, dass sie eine marktbeherrschende Stellung begründen oder
-verstärken.
+###### Art. 28 Bekanntgabe
 
-2 Die Wettbewerbskommission kann den Zusammenschluss untersagen oder ihn mit
+<sup>1</sup> Das Sekretariat gibt die Eröffnung einer Untersuchung durch amtliche Publikation bekannt.
 
-Bedingungen und Auflagen zulassen, wenn die Prüfung ergibt, dass der Zusammenschluss:
-a.
+<sup>2</sup> Die Bekanntmachung nennt den Gegenstand und die Adressaten der Untersuchung. Sie enthält zudem den Hinweis, dass Dritte sich innert 30 Tagen melden können, falls sie sich an der Untersuchung beteiligen wollen.
 
-eine marktbeherrschende Stellung, durch die wirksamer Wettbewerb beseitigt werden kann, begründet oder verstärkt; und
+<sup>3</sup> Die fehlende Publikation hindert Untersuchungshandlungen nicht.
 
-b.
+###### Art. 29 Einvernehmliche Regelung
 
-keine Verbesserung der Wettbewerbsverhältnisse in einem anderen Markt
-bewirkt, welche die Nachteile der marktbeherrschenden Stellung überwiegt.
+<sup>1</sup> Erachtet das Sekretariat eine Wettbewerbsbeschränkung für unzulässig, so kann es den Beteiligten eine einvernehmliche Regelung über die Art und Weise ihrer Beseitigung vorschlagen.
 
-3 Bei Zusammenschlüssen von Banken im Sinne des BankG15, die der Eidgenössischen Finanzmarktaufsicht (FINMA) aus Gründen des Gläubigerschutzes als notwendig erscheinen, können die Interessen der Gläubiger vorrangig berücksichtigt
-werden. In diesen Fällen tritt die FINMA an die Stelle der Wettbewerbskommission;
-sie lädt die Wettbewerbskommission zur Stellungnahme ein.16
-4 Bei der Beurteilung der Auswirkungen eines Zusammenschlusses auf die Wirk-
+<sup>2</sup> Die einvernehmliche Regelung wird schriftlich abgefasst und bedarf der Genehmigung durch die Wettbewerbskommission.
 
-samkeit des Wettbewerbs berücksichtigt die Wettbewerbskommission auch die
-Marktentwicklung sowie die Stellung der Unternehmen im internationalen Wettbewerb.
-Art. 11
+###### Art. 30 Entscheid
 
-Ausnahmsweise Zulassung aus überwiegenden öffentlichen
-Interessen
+<sup>1</sup> Die Wettbewerbskommission entscheidet auf Antrag des Sekretariats mit Verfügung über die zu treffenden Massnahmen oder die Genehmigung einer einvernehmlichen Regelung.
 
-Unternehmenszusammenschlüsse, die nach Artikel 10 untersagt wurden, können
-vom Bundesrat auf Antrag der beteiligten Unternehmen zugelassen werden, wenn
-sie in Ausnahmefällen notwendig sind, um überwiegende öffentliche Interessen zu
-verwirklichen.
+<sup>2</sup> Die am Verfahren Beteiligten können schriftlich zum Antrag des Sekretariats Stellung nehmen. Die Wettbewerbskommission kann eine Anhörung beschliessen und das Sekretariat mit zusätzlichen Untersuchungsmassnahmen beauftragen.
 
-3. Kapitel: Zivilrechtliches Verfahren
-Art. 12
+<sup>3</sup> Haben sich die tatsächlichen oder rechtlichen Verhältnisse wesentlich geändert, so kann die Wettbewerbskommission auf Antrag des Sekretariats oder der Betroffenen den Entscheid widerrufen oder ändern.
 
-Ansprüche aus Wettbewerbsbehinderung
+###### Art. 31 Ausnahmsweise Zulassung
 
-1 Wer
+<sup>1</sup> Hat die Wettbewerbskommission entschieden, dass eine Wettbewerbsbeschränkung unzulässig ist, so können die Beteiligten innerhalb von 30 Tagen beim WBF eine ausnahmsweise Zulassung durch den Bundesrat aus überwiegenden öffentlichen Interessen beantragen. Ist ein solcher Antrag gestellt, so beginnt die Frist für die Einreichung einer Beschwerde beim Bundesverwaltungsgericht erst mit der Eröffnung des Entscheides des Bundesrates zu laufen.[^25]
 
-durch eine unzulässige Wettbewerbsbeschränkung in der Aufnahme oder
-Ausübung des Wettbewerbs behindert wird, hat Anspruch auf:
-a.
+<sup>2</sup> Der Antrag auf ausnahmsweise Zulassung durch den Bundesrat kann auch innerhalb von 30 Tagen nach Eintritt der Rechtskraft eines Entscheides des Bundesverwaltungsgerichts oder des Bundesgerichts gestellt werden.[^26]
 
-15
-16
+<sup>3</sup> Die Zulassung ist zeitlich zu beschränken; sie kann mit Bedingungen und Auflagen verbunden werden.
 
-6
+<sup>4</sup> Der Bundesrat kann eine Zulassung auf Gesuch hin verlängern, wenn die Voraussetzungen dafür weiterhin erfüllt sind.
 
-Beseitigung oder Unterlassung der Behinderung;
+## 3. Abschnitt: Prüfung von Unternehmenszusammenschlüssen
 
-SR 952.0
-Fassung gemäss Anhang Ziff. 8 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+###### Art. 32 Einleitung des Prüfungsverfahrens
 
-251
+<sup>1</sup> Wird ein Vorhaben über einen Unternehmenszusammenschluss gemeldet (Art. 9), so entscheidet die Wettbewerbskommission, ob eine Prüfung durchzuführen ist. Sie hat die Einleitung dieser Prüfung den beteiligten Unternehmen innerhalb eines Monats seit der Meldung mitzuteilen. Erfolgt innerhalb dieser Frist keine Mitteilung, so kann der Zusammenschluss ohne Vorbehalt vollzogen werden.
 
-Kartellgesetz
+<sup>2</sup> Die beteiligten Unternehmen dürfen den Zusammenschluss innerhalb eines Monats seit der Meldung des Vorhabens nicht vollziehen, es sei denn, die Wettbewerbskommission habe dies auf Antrag dieser Unternehmen aus wichtigen Gründen bewilligt.
 
-b.
+###### Art. 33 Prüfungsverfahren
 
-Schadenersatz und Genugtuung nach Massgabe des Obligationenrechts17;
+<sup>1</sup> Beschliesst die Wettbewerbskommission die Durchführung einer Prüfung, so veröffentlicht das Sekretariat den wesentlichen Inhalt der Meldung des Zusammenschlusses und gibt die Frist bekannt, innerhalb welcher Dritte zum gemeldeten Zusammenschluss Stellung nehmen können.
 
-c.
+<sup>2</sup> Zu Beginn der Prüfung entscheidet die Wettbewerbskommission, ob der Zusammenschluss ausnahmsweise vorläufig vollzogen werden kann oder aufgeschoben bleibt.
 
-Herausgabe eines unrechtmässig erzielten Gewinns nach Massgabe der Bestimmungen über die Geschäftsführung ohne Auftrag.
+<sup>3</sup> Sie führt die Prüfung innerhalb von vier Monaten durch, sofern sie nicht durch Umstände gehindert wird, die von den beteiligten Unternehmen zu verantworten sind.
 
-2 Als
+###### Art. 34 Rechtsfolgen
 
-Wettbewerbsbehinderung fallen insbesondere die Verweigerung von Geschäftsbeziehungen sowie Diskriminierungsmassnahmen in Betracht.
+Die zivilrechtliche Wirksamkeit eines meldepflichtigen Zusammenschlusses bleibt, unter Vorbehalt des Fristablaufs gemäss Artikel 32 Absatz 1 und der Bewilligung zum vorläufigen Vollzug, aufgeschoben. Trifft die Wettbewerbskommission innerhalb der in Artikel 33 Absatz 3 genannten Frist keine Entscheidung, so gilt der Zusammenschluss als zugelassen, es sei denn, die Wettbewerbskommission stelle mit einer Verfügung fest, dass sie bei der Prüfung durch Umstände gehindert worden ist, die von den beteiligten Unternehmen zu verantworten sind.
 
-3 Die in Absatz 1 genannten Ansprüche hat auch, wer durch eine zulässige Wett-
+###### Art. 35 Verletzung der Meldepflicht
 
-bewerbsbeschränkung über das Mass hinaus behindert wird, das zur Durchsetzung
-der Wettbewerbsbeschränkung notwendig ist.
-Art. 13
+Wurde ein meldepflichtiger Unternehmenszusammenschluss ohne Meldung vollzogen, so wird das Verfahren nach den Artikeln 32–38 von Amtes wegen eingeleitet. In einem solchen Fall beginnt die Frist nach Artikel 32 Absatz 1 zu laufen, sobald die Behörde im Besitz der Informationen ist, die eine Meldung enthalten muss.
 
-Durchsetzung des Beseitigungs- und Unterlassungsanspruchs
+###### Art. 36 Verfahren der Ausnahmegenehmigung
 
-Zur Durchsetzung des Beseitigungs- und Unterlassungsanspruchs kann das Gericht
-auf Antrag des Klägers namentlich anordnen, dass:
-a.
+<sup>1</sup> Hat die Wettbewerbskommission den Zusammenschluss untersagt, so können die beteiligten Unternehmen innerhalb von 30 Tagen beim WBF eine ausnahmsweise Zulassung durch den Bundesrat aus überwiegenden öffentlichen Interessen beantragen. Ist ein solcher Antrag gestellt, so beginnt die Frist für die Einreichung einer Beschwerde beim Bundesverwaltungsgericht erst mit der Eröffnung des Entscheides des Bundesrats zu laufen.[^27]
 
-Verträge ganz oder teilweise ungültig sind;
+<sup>2</sup> Der Antrag auf ausnahmsweise Zulassung durch den Bundesrat kann auch innerhalb von 30 Tagen nach Eintritt der Rechtskraft eines Entscheides des Bundesverwaltungsgerichts oder des Bundesgerichts gestellt werden.[^28]
 
-b.
+<sup>3</sup> Der Bundesrat entscheidet über den Antrag möglichst innerhalb von vier Monaten seit Eingang des Antrages.
 
-der oder die Verursacher der Wettbewerbsbehinderung mit dem Behinderten
-marktgerechte oder branchenübliche Verträge abzuschliessen haben.
+###### Art. 37 Wiederherstellung wirksamen Wettbewerbs
 
-Art. 1418
-Art. 15
+<sup>1</sup> Wird ein untersagter Zusammenschluss vollzogen oder ein vollzogener Zusammenschluss untersagt und für den Zusammenschluss keine ausnahmsweise Zulassung beantragt oder erteilt, so sind die beteiligten Unternehmen verpflichtet, die Massnahmen durchzuführen, die zur Wiederherstellung wirksamen Wettbewerbs erforderlich sind.
 
-Beurteilung der Zulässigkeit einer Wettbewerbsbeschränkung
+<sup>2</sup> Die Wettbewerbskommission kann die beteiligten Unternehmen auffordern, verbindliche Vorschläge darüber zu machen, wie wirksamer Wettbewerb wiederhergestellt wird. Sie setzt dafür eine Frist fest.
 
-1 Steht
+<sup>3</sup> Billigt die Wettbewerbskommission die Vorschläge, so kann sie verfügen, wie und innert welcher Frist die beteiligten Unternehmen die Massnahmen durchführen müssen.
 
-in einem zivilrechtlichen Verfahren die Zulässigkeit einer Wettbewerbsbeschränkung in Frage, so wird die Sache der Wettbewerbskommission zur Begutachtung vorgelegt.
+<sup>4</sup>
 
-2 Wird geltend gemacht, eine an sich unzulässige Wettbewerbsbeschränkung sei zur
+Machen die beteiligten Unternehmen trotz Aufforderung der Wettbewerbskommission keine Vorschläge oder werden diese von der Wettbewerbskommission nicht gebilligt, so kann die Wettbewerbskommission folgende Massnahmen verfügen:
 
-Verwirklichung überwiegender öffentlicher Interessen notwendig, so entscheidet der
-Bundesrat.
-Art. 16 und 1719
+- a. die Trennung der zusammengefassten Unternehmen oder Vermögenswerte;
+- b. die Beendigung des kontrollierenden Einflusses;
+- c. andere Massnahmen, die geeignet sind, wirksamen Wettbewerb wiederherzustellen.
 
-17
-18
-19
+###### Art. 38 Widerruf und Revision
 
-SR 220
-Aufgehoben durch Anhang 1 Ziff. II 16 der Zivilprozessordnung vom 19. Dez. 2008, mit
-Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-Aufgehoben durch Anhang 1 Ziff. II 16 der Zivilprozessordnung vom 19. Dez. 2008, mit
-Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+<sup>1</sup>
 
-7
+Die Wettbewerbskommission kann eine Zulassung widerrufen oder die Prüfung eines Zusammenschlusses trotz Ablauf der Frist von Artikel 32 Absatz 1 beschliessen, wenn:
 
-251
+- a. die beteiligten Unternehmen unrichtige Angaben gemacht haben;
+- b. die Zulassung arglistig herbeigeführt worden ist; oder
+- c. die beteiligten Unternehmen einer Auflage zu einer Zulassung in schwerwiegender Weise zuwiderhandeln.
 
-Kartelle
+<sup>2</sup> Der Bundesrat kann eine ausnahmsweise Zulassung aus denselben Gründen widerrufen.
 
-4. Kapitel: Verwaltungsrechtliches Verfahren
-1. Abschnitt: Wettbewerbsbehörden
-Art. 18
+## 4. Abschnitt: Verfahren und Rechtsschutz
 
-Wettbewerbskommission
+###### Art. 39 Grundsatz
 
-1 Der Bundesrat bestellt die Wettbewerbskommission und bezeichnet die Mitglieder
+Auf die Verfahren sind die Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^29] anwendbar, soweit dieses Gesetz nicht davon abweicht.
 
-des Präsidiums.20
-2 Die Wettbewerbskommission besteht aus 11–15 Mitgliedern. Die Mehrheit der
+###### Art. 40 Auskunftspflicht
 
-Mitglieder müssen unabhängige Sachverständige sein.
-2bis Die Mitglieder der Wettbewerbskommission legen ihre Interessen in einem Inte-
+Beteiligte an Abreden, marktmächtige Unternehmen, Beteiligte an Zusammenschlüssen sowie betroffene Dritte haben den Wettbewerbsbehörden alle für deren Abklärungen erforderlichen Auskünfte zu erteilen und die notwendigen Urkunden vorzulegen. Das Recht zur Verweigerung der Auskunft richtet sich nach den Artikeln 16 und 17 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^30] [^31].
 
-ressenbindungsregister offen.21
-3 Die Wettbewerbskommission trifft die Entscheide und erlässt die Verfügungen, die
+###### Art. 41 Amtshilfe
 
-nicht ausdrücklich einer anderen Behörde vorbehalten sind. Sie gibt Empfehlungen
-(Art. 45 Abs. 2) und Stellungnahmen (Art. 46 Abs. 2) an die politischen Behörden
-ab und erstattet Gutachten (Art. 47 Abs. 1).
-Art. 19
+Amtsstellen des Bundes und der Kantone sind verpflichtet, an Abklärungen der Wettbewerbsbehörden mitzuwirken und die notwendigen Unterlagen zur Verfügung zu stellen.
 
-Organisation
+###### Art. 42[^32] Untersuchungsmassnahmen
 
-1 Die Wettbewerbskommission ist von den Verwaltungsbehörden unabhängig. Sie
+<sup>1</sup> Die Wettbewerbsbehörden können Dritte als Zeugen einvernehmen und die von einer Untersuchung Betroffenen zur Beweisaussage verpflichten. Artikel 64 des Bundesgesetzes vom 4. Dezember 1947[^33] über den Bundeszivilprozess ist sinngemäss anwendbar.
 
-kann sich in Kammern mit selbständiger Entscheidungsbefugnis gliedern. Sie kann
-ein Mitglied des Präsidiums im Einzelfall ermächtigen, dringliche Fälle oder Fälle
-untergeordneter Bedeutung direkt zu erledigen.
-2 Die Wettbewerbskommission ist administrativ dem Eidgenössischen Departement
+<sup>2</sup> Die Wettbewerbsbehörden können Hausdurchsuchungen anordnen und Beweisgegenstände sicherstellen. Für diese Zwangsmassnahmen sind die Artikel 45–50 des Bundesgesetzes vom 22. März 1974[^34] über das Verwaltungsstrafrecht sinngemäss anwendbar. Hausdurchsuchungen und Beschlagnahmen werden auf Grund eines Antrages des Sekretariats von einem Mitglied des Präsidiums angeordnet.
 
-für Wirtschaft, Bildung und Forschung (WBF)22 zugeordnet.
-Art. 20
+###### Art. 42a[^35] Untersuchungen in Verfahren nach dem Luftverkehrsabkommen Schweiz–EG
 
-Geschäftsreglement
+<sup>1</sup> Die Wettbewerbskommission ist die schweizerische Behörde, die für die Zusammenarbeit mit den Organen der Europäischen Gemeinschaft nach Artikel 11 des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft vom 21. Juni 1999[^36] über den Luftverkehr zuständig ist.
 
-1 Die Wettbewerbskommission erlässt ein Geschäftsreglement; darin regelt sie ins-
+<sup>2</sup> Widersetzt sich ein Unternehmen in einem auf Artikel 11 des Abkommens gestützten Verfahren der Nachprüfung, so können auf Ersuchen der Kommission der Europäischen Gemeinschaft Untersuchungsmassnahmen nach Artikel 42 vorgenommen werden; Artikel 44 ist anwendbar.
 
-besondere die Einzelheiten der Organisation, namentlich die Zuständigkeiten des
-Präsidiums, der einzelnen Kammern und der Gesamtkommission.
-2 Das Geschäftsreglement bedarf der Genehmigung durch den Bundesrat.
+###### Art. 42b[^37] Bekanntgabe von Daten an eine ausländische Wettbewerbsbehörde
 
-Art. 21
+<sup>1</sup> Eine Bekanntgabe von Daten an eine ausländische Wettbewerbsbehörde ist nur zulässig gestützt auf ein Gesetz, ein internationales Abkommen oder mit Zustimmung der betroffenen Unternehmen.
 
-Beschlussfassung
+<sup>2</sup>
 
-1 Die Wettbewerbskommission und die Kammern sind beschlussfähig, wenn min-
+Ohne Zustimmung der betroffenen Unternehmen können die Wettbewerbsbehörden einer ausländischen Wettbewerbsbehörde vertrauliche Daten, insbesondere Geschäftsgeheimnisse, gestützt auf ein internationales Abkommen nur bekannt geben, wenn:
 
-destens die Hälfte der Mitglieder, in jedem Fall aber mindestens drei Mitglieder,
-anwesend sind.
-2 Sie fassen ihre Beschlüsse mit dem einfachen Mehr der anwesenden Mitglieder;
+- a. die im empfangenden Staat untersuchten Verhaltensweisen auch nach schweizerischem Recht unzulässig sind;
+- b. beide Wettbewerbsbehörden dieselben oder miteinander verbundene Verhaltensweisen oder Rechtsgeschäfte untersuchen;
+- c. die Daten von der ausländischen Wettbewerbsbehörde nur für Zwecke der Anwendung kartellrechtlicher Bestimmungen sowie als Beweismittel in Bezug auf den Untersuchungsgegenstand verwendet werden, für den die Wettbewerbsbehörde das Auskunftsbegehren gestellt hat;
+- d. die Daten nicht in einem Straf- oder Zivilverfahren verwendet werden;
+- e. die Parteirechte und das Amtsgeheimnis im ausländischen Verfahrensrecht gewahrt sind; und
+- f. die vertraulichen Daten der ausländischen Wettbewerbsbehörde nicht im Rahmen einer einvernehmlichen Regelung (Art. 29) oder der Mitwirkung an der Aufdeckung und der Beseitigung einer Wettbewerbsbeschränkung (Art. 49*a* Abs. 2) bekannt gegeben werden.
 
-bei Stimmengleichheit gibt der Präsident oder die Präsidentin den Stichentscheid.
-20
-21
-22
+<sup>3</sup> Die Wettbewerbsbehörden informieren die betroffenen Unternehmen und laden diese zur Stellungnahme ein, bevor sie der ausländischen Wettbewerbsbehörde die Daten übermitteln.
 
-8
+###### Art. 43 Beteiligung Dritter an der Untersuchung
 
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385; BBl 2002 2022 5506).
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385; BBl 2002 2022 5506).
-Ausdruck gemäss Ziff. I 6 der V vom 15. Juni 2012 (Neugliederung der Departemente),
-in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+<sup>1</sup>
 
-251
+Ihre Beteiligung an der Untersuchung einer Wettbewerbsbeschränkung können anmelden:
 
-Kartellgesetz
+- a. Personen, die aufgrund der Wettbewerbsbeschränkung in der Aufnahme oder in der Ausübung des Wettbewerbs behindert sind;
+- b. Berufs- und Wirtschaftsverbände, die nach den Statuten zur Wahrung der wirtschaftlichen Interessen ihrer Mitglieder befugt sind, sofern sich auch Mitglieder des Verbands oder eines Unterverbands an der Untersuchung beteiligen können;
+- c. Organisationen von nationaler oder regionaler Bedeutung, die sich statutengemäss dem Konsumentenschutz widmen.
 
-Art. 22
+<sup>2</sup> Das Sekretariat kann verlangen, dass Gruppen von mehr als fünf am Verfahren Beteiligten mit gleichen Interessen eine gemeinsame Vertretung bestellen, falls die Untersuchung sonst übermässig erschwert würde. Es kann in jedem Fall die Beteiligung auf eine Anhörung beschränken; vorbehalten bleiben die Parteirechte nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^38].
 
-Ausstand von Kommissionsmitgliedern
+<sup>3</sup> Die Absätze 1 und 2 gelten sinngemäss auch im Verfahren der ausnahmsweisen Zulassung einer unzulässigen Wettbewerbsbeschränkung durch den Bundesrat (Art. 8).
 
-1 Ein Mitglied der Wettbewerbskommission tritt in den Ausstand, wenn ein Aus-
+<sup>4</sup> Im Verfahren der Prüfung von Unternehmenszusammenschlüssen haben nur die beteiligten Unternehmen Parteirechte.
 
-standsgrund nach Artikel 10 des Verwaltungsverfahrensgesetzes vom 20. Dezember
-196823 vorliegt.
-2 Ein persönliches Interesse oder ein anderer Grund der Befangenheit ist in der Regel
+###### Art. 44[^39]
 
-nicht gegeben, wenn ein Mitglied der Wettbewerbskommission einen übergeordneten Verband vertritt.
-3 Ist der Ausstand streitig, so entscheidet die Wettbewerbskommission oder die ent-
+## 5. Abschnitt: Übrige Aufgaben und Befugnisse der Wettbewerbsbehörden
 
-sprechende Kammer unter Ausschluss des betreffenden Mitgliedes.
-Art. 23
+###### Art. 45 Empfehlungen an Behörden
 
-Aufgaben des Sekretariats
+<sup>1</sup> Die Wettbewerbskommission beobachtet laufend die Wettbewerbsverhältnisse.
 
-1 Das Sekretariat bereitet die Geschäfte der Wettbewerbskommission vor, führt die
+<sup>2</sup> Sie kann den Behörden Empfehlungen zur Förderung von wirksamem Wettbewerb unterbreiten, insbesondere hinsichtlich der Schaffung und Handhabung wirtschaftsrechtlicher Vorschriften.
 
-Untersuchungen durch und erlässt zusammen mit einem Mitglied des Präsidiums die
-notwendigen verfahrensleitenden Verfügungen. Es stellt der Wettbewerbskommission Antrag und vollzieht ihre Entscheide. Es verkehrt mit Beteiligten, Dritten und
-Behörden direkt.
-2 Es gibt Stellungnahmen ab (Art. 46 Abs. 1) und berät Amtsstellen und Unterneh-
+###### Art. 46 Stellungnahmen
 
-men bei Fragen zu diesem Gesetz.
-Art. 24
+<sup>1</sup> Entwürfe von wirtschaftsrechtlichen Erlassen des Bundes oder andern Bundeserlassen, die den Wettbewerb beeinflussen können, sind dem Sekretariat vorzulegen. Es prüft diese auf Wettbewerbsverfälschungen oder übermässige Wettbewerbsbeschränkungen hin.
 
-Personal des Sekretariats
+<sup>2</sup> Die Wettbewerbskommission nimmt im Vernehmlassungsverfahren Stellung zu Entwürfen von rechtsetzenden Erlassen des Bundes, die den Wettbewerb beschränken oder auf andere Weise beeinflussen. Sie kann zu kantonalen rechtsetzenden Erlassesentwürfen Stellung nehmen.
 
-1 Der Bundesrat wählt die Direktion, die Wettbewerbskommission wählt das übrige
+###### Art. 47 Gutachten
 
-Personal des Sekretariats.
-2 Das Dienstverhältnis richtet sich nach der Personalgesetzgebung des Bundes.
+<sup>1</sup> Die Wettbewerbskommission verfasst für andere Behörden Gutachten zu Wettbewerbsfragen von grundsätzlicher Bedeutung. Sie kann das Sekretariat in Fällen von untergeordneter Bedeutung beauftragen, an ihrer Stelle Gutachten zu erstatten.
 
-Art. 25
+<sup>2</sup> …[^40]
 
-Amts- und Geschäftsgeheimnis
+###### Art. 48 Veröffentlichung von Entscheiden und Urteilen
 
-1 Die Wettbewerbsbehörden wahren das Amtsgeheimnis.
-2 Sie dürfen Kenntnisse, die sie bei ihrer Tätigkeit erlangen, nur zu dem mit der
+<sup>1</sup> Die Wettbewerbsbehörden können ihre Entscheide veröffentlichen.
 
-Auskunft oder dem Verfahren verfolgten Zweck verwerten.
-3 Dem Preisüberwacher dürfen die Wettbewerbsbehörden diejenigen Daten weiter-
+<sup>2</sup> Die Gerichte stellen dem Sekretariat die Urteile, die in Anwendung dieses Gesetzes gefällt werden, unaufgefordert und in vollständiger Abschrift zu. Das Sekretariat sammelt diese Urteile und kann sie periodisch veröffentlichen.
 
-geben, die er für die Erfüllung seiner Aufgaben benötigt.
-4 Die Veröffentlichungen der Wettbewerbsbehörden dürfen keine Geschäftsgeheim-
+###### Art. 49 Informationspflichten
 
-nisse preisgeben.
+<sup>1</sup> Das Sekretariat und die Wettbewerbskommission orientieren die Öffentlichkeit über ihre Tätigkeit.
 
-23
+<sup>2</sup> Die Wettbewerbskommission erstattet dem Bundesrat jährlich einen Tätigkeitsbericht.
 
-SR 172.021
+## 6. Abschnitt: Verwaltungssanktionen[^41]
 
-9
+###### Art. 49a[^42] Sanktion bei unzulässigen Wettbewerbsbeschränkungen
 
-251
+<sup>1</sup> Ein Unternehmen, das an einer unzulässigen Abrede nach Artikel 5 Absätze 3 und 4 beteiligt ist oder sich nach Artikel 7 unzulässig verhält, wird mit einem Betrag bis zu 10 Prozent des in den letzten drei Geschäftsjahren in der Schweiz erzielten Umsatzes belastet. Artikel 9 Absatz 3 ist sinngemäss anwendbar. Der Betrag bemisst sich nach der Dauer und der Schwere des unzulässigen Verhaltens. Der mutmassliche Gewinn, den das Unternehmen dadurch erzielt hat, ist angemessen zu berücksichtigen.
 
-Kartelle
+<sup>2</sup> Wenn das Unternehmen an der Aufdeckung und der Beseitigung der Wettbewerbsbeschränkung mitwirkt, kann auf eine Belastung ganz oder teilweise verzichtet werden.
 
-2. Abschnitt: Untersuchung von Wettbewerbsbeschränkungen
-Art. 26
+<sup>3</sup>
 
-Vorabklärung
+Die Belastung entfällt, wenn:
 
-1 Das Sekretariat kann Vorabklärungen von Amtes wegen, auf Begehren von Betei-
+- a. das Unternehmen die Wettbewerbsbeschränkung meldet, bevor diese Wirkung entfaltet. Wird dem Unternehmen innert fünf Monaten nach der Meldung die Eröffnung eines Verfahrens nach den Artikeln 26–30 mitgeteilt und hält es danach an der Wettbewerbsbeschränkung fest, entfällt die Belastung nicht;
+- b. die Wettbewerbsbeschränkung bei Eröffnung der Untersuchung länger als fünf Jahre nicht mehr ausgeübt worden ist;
+- c. der Bundesrat eine Wettbewerbsbeschränkung nach Artikel 8 zugelassen hat.
 
-ligten oder auf Anzeige von Dritten hin durchführen.
-2 Das Sekretariat kann Massnahmen zur Beseitigung oder Verhinderung von Wett-
+###### Art. 50[^43] Verstösse gegen einvernehmliche Regelungen und <br>behördliche Anordnungen
 
-bewerbsbeschränkungen anregen.
-3 Im Verfahren der Vorabklärung besteht kein Recht auf Akteneinsicht.
+Verstösst ein Unternehmen zu seinem Vorteil gegen eine einvernehmliche Regelung, eine rechtskräftige Verfügung der Wettbewerbsbehörden oder einen Entscheid der Rechtsmittelinstanzen, so wird es mit einem Betrag bis zu 10 Prozent des in den letzten drei Geschäftsjahren in der Schweiz erzielten Umsatzes belastet. Artikel 9 Absatz 3 ist sinngemäss anwendbar. Bei der Bemessung des Betrages ist der mutmassliche Gewinn, den das Unternehmen durch das unzulässige Verhalten erzielt hat, angemessen zu berücksichtigen.
 
-Art. 27
+###### Art. 51 Verstösse im Zusammenhang mit Unternehmenszusammenschlüssen
 
-Eröffnung einer Untersuchung
+<sup>1</sup> Ein Unternehmen, das einen meldepflichtigen Zusammenschluss ohne Meldung vollzieht oder das vorläufige Vollzugsverbot missachtet, gegen eine mit der Zulassung erteilte Auflage verstösst, einen untersagten Zusammenschluss vollzieht oder eine Massnahme zur Wiederherstellung wirksamen Wettbewerbs nicht durchführt, wird mit einem Betrag bis zu einer Million Franken belastet.
 
-1 Bestehen Anhaltspunkte für eine unzulässige Wettbewerbsbeschränkung, so eröff-
+<sup>2</sup> Bei wiederholtem Verstoss gegen eine mit der Zulassung erteilte Auflage wird das Unternehmen mit einem Betrag bis zu 10 Prozent des auf die Schweiz entfallenden Gesamtumsatzes der beteiligten Unternehmen belastet. Artikel 9 Absatz 3 ist sinngemäss anwendbar.
 
-net das Sekretariat im Einvernehmen mit einem Mitglied des Präsidiums eine Untersuchung. Eine Untersuchung wird in jedem Fall eröffnet, wenn das Sekretariat von
-der Wettbewerbskommission oder vom WBF damit beauftragt wird.24
-2 Die Wettbewerbskommission entscheidet, welche der eröffneten Untersuchungen
+###### Art. 52 Andere Verstösse
 
-vorrangig zu behandeln sind.
-Art. 28
+Ein Unternehmen, das die Auskunftspflicht oder die Pflichten zur Vorlage von Urkunden nicht oder nicht richtig erfüllt, wird mit einem Betrag bis zu 100 000 Franken belastet.
 
-Bekanntgabe
+###### Art. 53 Verfahren[^44]
 
-1 Das Sekretariat gibt die Eröffnung einer Untersuchung durch amtliche Publikation
+<sup>1</sup> Verstösse werden vom Sekretariat im Einvernehmen mit einem Mitglied des Präsidiums untersucht. Sie werden von der Wettbewerbskommission beurteilt.
 
-bekannt.
-2 Die Bekanntmachung nennt den Gegenstand und die Adressaten der Untersuchung.
+<sup>2</sup> …[^45]
 
-Sie enthält zudem den Hinweis, dass Dritte sich innert 30 Tagen melden können,
-falls sie sich an der Untersuchung beteiligen wollen.
-3 Die fehlende Publikation hindert Untersuchungshandlungen nicht.
+## 7. Abschnitt:[^46] Gebühren
 
-Art. 29
+###### Art. 53a
 
-Einvernehmliche Regelung
+<sup>1</sup>
 
-1 Erachtet das Sekretariat eine Wettbewerbsbeschränkung für unzulässig, so kann es
+Die Wettbewerbsbehörden erheben Gebühren für:
 
-den Beteiligten eine einvernehmliche Regelung über die Art und Weise ihrer Beseitigung vorschlagen.
-2 Die einvernehmliche Regelung wird schriftlich abgefasst und bedarf der Genehmi-
+- a. Verfügungen über die Untersuchung von Wettbewerbsbeschränkungen nach den Artikeln 26–31;
+- b. die Prüfung von Unternehmenszusammenschlüssen nach den Artikeln 32–38;
+- c. Gutachten und sonstige Dienstleistungen.
 
-gung durch die Wettbewerbskommission.
-Art. 30
+<sup>2</sup> Die Gebühr bemisst sich nach dem Zeitaufwand.
 
-Entscheid
+<sup>3</sup> Der Bundesrat legt die Gebührensätze fest und regelt die Gebührenerhebung. Er kann vorsehen, dass für bestimmte Verfahren oder Dienstleistungen, namentlich bei der Einstellung der Verfahren, keine Gebühren erhoben werden.
 
-1 Die Wettbewerbskommission entscheidet auf Antrag des Sekretariats mit Verfü-
+# 5. Kapitel: Strafsanktionen
 
-gung über die zu treffenden Massnahmen oder die Genehmigung einer einvernehmlichen Regelung.
+###### Art. 54 Widerhandlungen gegen einvernehmliche Regelungen und <br>behördliche Anordnungen
 
-24
+Wer vorsätzlich einer einvernehmlichen Regelung, einer rechtskräftigen Verfügung der Wettbewerbsbehörden oder einem Entscheid der Rechtsmittelinstanzen zuwiderhandelt, wird mit Busse bis zu 100 000 Franken bestraft.
 
-10
+###### Art. 55 Andere Widerhandlungen
 
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385; BBl 2002 2022 5506).
+Wer vorsätzlich Verfügungen der Wettbewerbsbehörden betreffend die Auskunftspflicht (Art. 40) nicht oder nicht richtig befolgt, einen meldepflichtigen Zusammenschluss ohne Meldung vollzieht oder Verfügungen im Zusammenhang mit Unternehmenszusammenschlüssen zuwiderhandelt, wird mit Busse bis zu 20 000 Franken bestraft.
 
-251
+###### Art. 56 Verjährung
 
-Kartellgesetz
+<sup>1</sup> Die Strafverfolgung für Widerhandlungen gegen einvernehmliche Regelungen und behördliche Anordnungen (Art. 54) verjährt nach fünf Jahren. Die Verjährungsfrist kann durch Unterbrechung um nicht mehr als die Hälfte hinausgeschoben werden.
 
-2 Die
+<sup>2</sup> Die Strafverfolgung für andere Widerhandlungen (Art. 55) verjährt nach zwei Jahren.
 
-am Verfahren Beteiligten können schriftlich zum Antrag des Sekretariats
-Stellung nehmen. Die Wettbewerbskommission kann eine Anhörung beschliessen
-und das Sekretariat mit zusätzlichen Untersuchungsmassnahmen beauftragen.
+###### Art. 57 Verfahren und Rechtsmittel
 
-3 Haben sich die tatsächlichen oder rechtlichen Verhältnisse wesentlich geändert, so
+<sup>1</sup> Für die Verfolgung und die Beurteilung der strafbaren Handlung gilt das Bundesgesetz über das Verwaltungsstrafrecht vom 22. März 1974[^47].
 
-kann die Wettbewerbskommission auf Antrag des Sekretariats oder der Betroffenen
-den Entscheid widerrufen oder ändern.
-Art. 31
+<sup>2</sup> Verfolgende Behörde ist das Sekretariat im Einvernehmen mit einem Mitglied des Präsidiums. Urteilende Behörde ist die Wettbewerbskommission.
 
-Ausnahmsweise Zulassung
+# 6. Kapitel: Ausführung internationaler Abkommen
 
-1 Hat
+###### Art. 58 Feststellung des Sachverhalts
 
-die Wettbewerbskommission entschieden, dass eine Wettbewerbsbeschränkung unzulässig ist, so können die Beteiligten innerhalb von 30 Tagen beim WBF
-eine ausnahmsweise Zulassung durch den Bundesrat aus überwiegenden öffentlichen
-Interessen beantragen. Ist ein solcher Antrag gestellt, so beginnt die Frist für die
-Einreichung einer Beschwerde beim Bundesverwaltungsgericht erst mit der Eröffnung des Entscheides des Bundesrates zu laufen.25
+<sup>1</sup> Macht eine Vertragspartei eines internationalen Abkommens geltend, eine Wettbewerbsbeschränkung sei mit dem Abkommen unvereinbar, so kann das WBF das Sekretariat mit einer entsprechenden Vorabklärung beauftragen.
 
-2 Der Antrag auf ausnahmsweise Zulassung durch den Bundesrat kann auch inner-
+<sup>2</sup> Das WBF entscheidet auf Antrag des Sekretariats über das weitere Vorgehen. Es hört zuvor die Beteiligten an.
 
-halb von 30 Tagen nach Eintritt der Rechtskraft eines Entscheides des Bundesverwaltungsgerichts oder des Bundesgerichts gestellt werden.26
-3 Die Zulassung ist zeitlich zu beschränken; sie kann mit Bedingungen und Auflagen
+###### Art. 59 Beseitigung von Unvereinbarkeiten
 
-verbunden werden.
-4 Der Bundesrat kann eine Zulassung auf Gesuch hin verlängern, wenn die Voraus-
+<sup>1</sup> Wird bei der Ausführung eines internationalen Abkommens festgestellt, dass eine Wettbewerbsbeschränkung mit dem Abkommen unvereinbar ist, so kann das WBF im Einvernehmen mit dem Eidgenössischen Departement für auswärtige Angelegenheiten den Beteiligten eine einvernehmliche Regelung über die Beseitigung der Unvereinbarkeit vorschlagen.
 
-setzungen dafür weiterhin erfüllt sind.
+<sup>2</sup> Kommt eine einvernehmliche Regelung nicht rechtzeitig zustande und drohen der Schweiz von der Vertragspartei Schutzmassnahmen, so kann das WBF im Einvernehmen mit dem Eidgenössischen Departement für auswärtige Angelegenheiten die Massnahmen verfügen, die zur Beseitigung der Wettbewerbsbeschränkung erforderlich sind.
 
-3. Abschnitt: Prüfung von Unternehmenszusammenschlüssen
-Art. 32
+# 6a. Kapitel:[^48] Evaluation
 
-Einleitung des Prüfungsverfahrens
+###### Art. 59a
 
-1 Wird ein Vorhaben über einen Unternehmenszusammenschluss gemeldet (Art. 9),
+<sup>1</sup> Der Bundesrat sorgt für die Evaluation der Wirksamkeit der Massnahmen und des Vollzugs dieses Gesetzes.
 
-so entscheidet die Wettbewerbskommission, ob eine Prüfung durchzuführen ist. Sie
-hat die Einleitung dieser Prüfung den beteiligten Unternehmen innerhalb eines
-Monats seit der Meldung mitzuteilen. Erfolgt innerhalb dieser Frist keine Mitteilung,
-so kann der Zusammenschluss ohne Vorbehalt vollzogen werden.
-2 Die beteiligten Unternehmen dürfen den Zusammenschluss innerhalb eines Monats
+<sup>2</sup> Der Bundesrat erstattet nach Abschluss der Evaluation, spätestens aber fünf Jahre nach Inkrafttreten dieser Bestimmung, dem Parlament Bericht und unterbreitet Vorschläge für das weitere Vorgehen.
 
-seit der Meldung des Vorhabens nicht vollziehen, es sei denn, die Wettbewerbskommission habe dies auf Antrag dieser Unternehmen aus wichtigen Gründen
-bewilligt.
+# 7. Kapitel: Schlussbestimmungen
 
-25
-26
-
-Fassung des Satzes gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-
-11
-
-251
-
-Kartelle
-
-Art. 33
-
-Prüfungsverfahren
-
-1 Beschliesst die Wettbewerbskommission die Durchführung einer Prüfung, so ver-
-
-öffentlicht das Sekretariat den wesentlichen Inhalt der Meldung des Zusammenschlusses und gibt die Frist bekannt, innerhalb welcher Dritte zum gemeldeten
-Zusammenschluss Stellung nehmen können.
-2 Zu Beginn der Prüfung entscheidet die Wettbewerbskommission, ob der Zusam-
-
-menschluss ausnahmsweise vorläufig vollzogen werden kann oder aufgeschoben
-bleibt.
-3 Sie führt die Prüfung innerhalb von vier Monaten durch, sofern sie nicht durch
-
-Umstände gehindert wird, die von den beteiligten Unternehmen zu verantworten
-sind.
-Art. 34
-
-Rechtsfolgen
-
-Die zivilrechtliche Wirksamkeit eines meldepflichtigen Zusammenschlusses bleibt,
-unter Vorbehalt des Fristablaufs gemäss Artikel 32 Absatz 1 und der Bewilligung
-zum vorläufigen Vollzug, aufgeschoben. Trifft die Wettbewerbskommission innerhalb der in Artikel 33 Absatz 3 genannten Frist keine Entscheidung, so gilt der
-Zusammenschluss als zugelassen, es sei denn, die Wettbewerbskommission stelle
-mit einer Verfügung fest, dass sie bei der Prüfung durch Umstände gehindert worden
-ist, die von den beteiligten Unternehmen zu verantworten sind.
-Art. 35
-
-Verletzung der Meldepflicht
-
-Wurde ein meldepflichtiger Unternehmenszusammenschluss ohne Meldung vollzogen, so wird das Verfahren nach den Artikeln 32–38 von Amtes wegen eingeleitet.
-In einem solchen Fall beginnt die Frist nach Artikel 32 Absatz 1 zu laufen, sobald
-die Behörde im Besitz der Informationen ist, die eine Meldung enthalten muss.
-Art. 36
-
-Verfahren der Ausnahmegenehmigung
-
-1 Hat die Wettbewerbskommission den Zusammenschluss untersagt, so können die
-
-beteiligten Unternehmen innerhalb von 30 Tagen beim WBF eine ausnahmsweise
-Zulassung durch den Bundesrat aus überwiegenden öffentlichen Interessen beantragen. Ist ein solcher Antrag gestellt, so beginnt die Frist für die Einreichung einer
-Beschwerde beim Bundesverwaltungsgericht erst mit der Eröffnung des Entscheides
-des Bundesrats zu laufen.27
-2 Der Antrag auf ausnahmsweise Zulassung durch den Bundesrat kann auch inner-
-
-halb von 30 Tagen nach Eintritt der Rechtskraft eines Entscheides des Bundesverwaltungsgerichts oder des Bundesgerichts gestellt werden.28
-3 Der Bundesrat entscheidet über den Antrag möglichst innerhalb von vier Monaten
-
-seit Eingang des Antrages.
-27
-28
-
-12
-
-Fassung des Satzes gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-
-251
-
-Kartellgesetz
-
-Art. 37
-
-Wiederherstellung wirksamen Wettbewerbs
-
-1 Wird ein untersagter Zusammenschluss vollzogen oder ein vollzogener Zusam-
-
-menschluss untersagt und für den Zusammenschluss keine ausnahmsweise Zulassung beantragt oder erteilt, so sind die beteiligten Unternehmen verpflichtet, die
-Massnahmen durchzuführen, die zur Wiederherstellung wirksamen Wettbewerbs
-erforderlich sind.
-2 Die Wettbewerbskommission kann die beteiligten Unternehmen auffordern, ver-
-
-bindliche Vorschläge darüber zu machen, wie wirksamer Wettbewerb wiederhergestellt wird. Sie setzt dafür eine Frist fest.
-3 Billigt die Wettbewerbskommission die Vorschläge, so kann sie verfügen, wie und
-
-innert welcher Frist die beteiligten Unternehmen die Massnahmen durchführen
-müssen.
-4 Machen die beteiligten Unternehmen trotz Aufforderung der Wettbewerbskom-
-
-mission keine Vorschläge oder werden diese von der Wettbewerbskommission nicht
-gebilligt, so kann die Wettbewerbskommission folgende Massnahmen verfügen:
-a.
-
-die Trennung der zusammengefassten Unternehmen oder Vermögenswerte;
-
-b.
-
-die Beendigung des kontrollierenden Einflusses;
-
-c.
-
-andere Massnahmen, die geeignet sind, wirksamen Wettbewerb wiederherzustellen.
-
-Art. 38
-
-Widerruf und Revision
-
-1 Die Wettbewerbskommission kann eine Zulassung widerrufen oder die Prüfung
-
-eines Zusammenschlusses trotz Ablauf der Frist von Artikel 32 Absatz 1 beschliessen, wenn:
-a.
-
-die beteiligten Unternehmen unrichtige Angaben gemacht haben;
-
-b.
-
-die Zulassung arglistig herbeigeführt worden ist; oder
-
-c.
-
-die beteiligten Unternehmen einer Auflage zu einer Zulassung in schwerwiegender Weise zuwiderhandeln.
-
-2 Der Bundesrat kann eine ausnahmsweise Zulassung aus denselben Gründen wider-
-
-rufen.
-
-4. Abschnitt: Verfahren und Rechtsschutz
-Art. 39
-
-Grundsatz
-
-Auf die Verfahren sind die Bestimmungen des Verwaltungsverfahrensgesetzes vom
-20. Dezember 196829 anwendbar, soweit dieses Gesetz nicht davon abweicht.
-
-29
-
-SR 172.021
-
-13
-
-251
-
-Kartelle
-
-Art. 40
-
-Auskunftspflicht
-
-Beteiligte an Abreden, marktmächtige Unternehmen, Beteiligte an Zusammenschlüssen sowie betroffene Dritte haben den Wettbewerbsbehörden alle für deren
-Abklärungen erforderlichen Auskünfte zu erteilen und die notwendigen Urkunden
-vorzulegen. Das Recht zur Verweigerung der Auskunft richtet sich nach den Artikeln 16 und 17 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196830 31.
-Art. 41
-
-Amtshilfe
-
-Amtsstellen des Bundes und der Kantone sind verpflichtet, an Abklärungen der
-Wettbewerbsbehörden mitzuwirken und die notwendigen Unterlagen zur Verfügung
-zu stellen.
-Art. 4232
-
-Untersuchungsmassnahmen
-
-1 Die Wettbewerbsbehörden können Dritte als Zeugen einvernehmen und die von
-
-einer Untersuchung Betroffenen zur Beweisaussage verpflichten. Artikel 64 des
-Bundesgesetzes vom 4. Dezember 194733 über den Bundeszivilprozess ist sinngemäss anwendbar.
-2 Die Wettbewerbsbehörden können Hausdurchsuchungen anordnen und Beweis-
-
-gegenstände sicherstellen. Für diese Zwangsmassnahmen sind die Artikel 45–50 des
-Bundesgesetzes vom 22. März 197434 über das Verwaltungsstrafrecht sinngemäss
-anwendbar. Hausdurchsuchungen und Beschlagnahmen werden auf Grund eines
-Antrages des Sekretariats von einem Mitglied des Präsidiums angeordnet.
-Art. 42a35
-
-Untersuchungen in Verfahren nach dem Luftverkehrsabkommen
-Schweiz–EG
-
-1 Die Wettbewerbskommission ist die schweizerische Behörde, die für die Zusam-
-
-menarbeit mit den Organen der Europäischen Gemeinschaft nach Artikel 11 des
-Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft vom 21. Juni 199936 über den Luftverkehr zuständig ist.
-2 Widersetzt sich ein Unternehmen in einem auf Artikel 11 des Abkommens gestütz-
-
-ten Verfahren der Nachprüfung, so können auf Ersuchen der Kommission der Europäischen Gemeinschaft Untersuchungsmassnahmen nach Artikel 42 vorgenommen
-werden; Artikel 44 ist anwendbar.
-
-30
-31
-
-32
-33
-34
-35
-36
-
-14
-
-SR 172.021
-Fassung des zweiten Satzes gemäss Ziff. I 3 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in
-Kraft seit 1. Mai 2013 (AS 2013 847; BBl 2011 8181).
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385; BBl 2002 2022 5506).
-SR 273
-SR 313.0
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385; BBl 2002 2022 5506).
-SR 0.748.127.192.68
-
-251
-
-Kartellgesetz
-
-Art. 43
-
-Beteiligung Dritter an der Untersuchung
-
-1 Ihre
-
-Beteiligung an der Untersuchung einer Wettbewerbsbeschränkung können
-anmelden:
-a.
-
-Personen, die aufgrund der Wettbewerbsbeschränkung in der Aufnahme
-oder in der Ausübung des Wettbewerbs behindert sind;
-
-b.
-
-Berufs- und Wirtschaftsverbände, die nach den Statuten zur Wahrung der
-wirtschaftlichen Interessen ihrer Mitglieder befugt sind, sofern sich auch
-Mitglieder des Verbands oder eines Unterverbands an der Untersuchung
-beteiligen können;
-
-c.
-
-Organisationen von nationaler oder regionaler Bedeutung, die sich statutengemäss dem Konsumentenschutz widmen.
-
-2 Das Sekretariat kann verlangen, dass Gruppen von mehr als fünf am Verfahren
-
-Beteiligten mit gleichen Interessen eine gemeinsame Vertretung bestellen, falls die
-Untersuchung sonst übermässig erschwert würde. Es kann in jedem Fall die Beteiligung auf eine Anhörung beschränken; vorbehalten bleiben die Parteirechte nach dem
-Verwaltungsverfahrensgesetz vom 20. Dezember 196837.
-3 Die Absätze 1 und 2 gelten sinngemäss auch im Verfahren der ausnahmsweisen
-
-Zulassung einer unzulässigen Wettbewerbsbeschränkung durch den Bundesrat
-(Art. 8).
-4 Im Verfahren der Prüfung von Unternehmenszusammenschlüssen haben nur die
-
-beteiligten Unternehmen Parteirechte.
-Art. 4438
-
-5. Abschnitt:
-Übrige Aufgaben und Befugnisse der Wettbewerbsbehörden
-Art. 45
-
-Empfehlungen an Behörden
-
-1 Die Wettbewerbskommission beobachtet laufend die Wettbewerbsverhältnisse.
-2 Sie kann den Behörden Empfehlungen zur Förderung von wirksamem Wettbewerb
-
-unterbreiten, insbesondere hinsichtlich der Schaffung und Handhabung wirtschaftsrechtlicher Vorschriften.
-
-37
-38
-
-SR 172.021
-Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-
-15
-
-251
-
-Kartelle
-
-Art. 46
-
-Stellungnahmen
-
-1 Entwürfe von wirtschaftsrechtlichen Erlassen des Bundes oder andern Bundes-
-
-erlassen, die den Wettbewerb beeinflussen können, sind dem Sekretariat vorzulegen.
-Es prüft diese auf Wettbewerbsverfälschungen oder übermässige Wettbewerbsbeschränkungen hin.
-2 Die Wettbewerbskommission nimmt im Vernehmlassungsverfahren Stellung zu
-
-Entwürfen von rechtsetzenden Erlassen des Bundes, die den Wettbewerb beschränken oder auf andere Weise beeinflussen. Sie kann zu kantonalen rechtsetzenden
-Erlassesentwürfen Stellung nehmen.
-Art. 47
-
-Gutachten
-
-1 Die Wettbewerbskommission verfasst für andere Behörden Gutachten zu Wett-
-
-bewerbsfragen von grundsätzlicher Bedeutung. Sie kann das Sekretariat in Fällen
-von untergeordneter Bedeutung beauftragen, an ihrer Stelle Gutachten zu erstatten.
-2 …39
-
-Art. 48
-
-Veröffentlichung von Entscheiden und Urteilen
-
-1 Die Wettbewerbsbehörden können ihre Entscheide veröffentlichen.
-2 Die Gerichte stellen dem Sekretariat die Urteile, die in Anwendung dieses Gesetzes
-
-gefällt werden, unaufgefordert und in vollständiger Abschrift zu. Das Sekretariat
-sammelt diese Urteile und kann sie periodisch veröffentlichen.
-Art. 49
-
-Informationspflichten
-
-1 Das Sekretariat und die Wettbewerbskommission orientieren die Öffentlichkeit
-
-über ihre Tätigkeit.
-2 Die Wettbewerbskommission erstattet dem Bundesrat jährlich einen Tätigkeits-
-
-bericht.
-
-6. Abschnitt: Verwaltungssanktionen40
-Art. 49a41
-
-Sanktion bei unzulässigen Wettbewerbsbeschränkungen
-
-1 Ein Unternehmen, das an einer unzulässigen Abrede nach Artikel 5 Absätze 3 und
-
-4 beteiligt ist oder sich nach Artikel 7 unzulässig verhält, wird mit einem Betrag bis
-zu 10 Prozent des in den letzten drei Geschäftsjahren in der Schweiz erzielten Umsatzes belastet. Artikel 9 Absatz 3 ist sinngemäss anwendbar. Der Betrag bemisst
-sich nach der Dauer und der Schwere des unzulässigen Verhaltens. Der mut39
-40
-41
-
-16
-
-Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. April 2004
-(AS 2004 1385; BBl 2002 2022 5506).
-Ursprünglich vor Art. 50.
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385; BBl 2002 2022 5506). Siehe auch die SchlB am Ende dieses Erlasses.
-
-251
-
-Kartellgesetz
-
-massliche Gewinn, den das Unternehmen dadurch erzielt hat, ist angemessen zu
-berücksichtigen.
-2 Wenn das Unternehmen an der Aufdeckung und der Beseitigung der Wettbewerbs-
-
-beschränkung mitwirkt, kann auf eine Belastung ganz oder teilweise verzichtet
-werden.
-3 Die Belastung entfällt, wenn:
-
-a.
-
-das Unternehmen die Wettbewerbsbeschränkung meldet, bevor diese Wirkung entfaltet. Wird dem Unternehmen innert fünf Monaten nach der Meldung die Eröffnung eines Verfahrens nach den Artikeln 26–30 mitgeteilt und
-hält es danach an der Wettbewerbsbeschränkung fest, entfällt die Belastung
-nicht;
-
-b.
-
-die Wettbewerbsbeschränkung bei Eröffnung der Untersuchung länger als
-fünf Jahre nicht mehr ausgeübt worden ist;
-
-c.
-
-der Bundesrat eine Wettbewerbsbeschränkung nach Artikel 8 zugelassen hat.
-
-Art. 5042
-
-Verstösse gegen einvernehmliche Regelungen und
-behördliche Anordnungen
-
-Verstösst ein Unternehmen zu seinem Vorteil gegen eine einvernehmliche Regelung,
-eine rechtskräftige Verfügung der Wettbewerbsbehörden oder einen Entscheid der
-Rechtsmittelinstanzen, so wird es mit einem Betrag bis zu 10 Prozent des in den
-letzten drei Geschäftsjahren in der Schweiz erzielten Umsatzes belastet. Artikel 9
-Absatz 3 ist sinngemäss anwendbar. Bei der Bemessung des Betrages ist der mutmassliche Gewinn, den das Unternehmen durch das unzulässige Verhalten erzielt
-hat, angemessen zu berücksichtigen.
-Art. 51
-
-Verstösse im Zusammenhang mit Unternehmenszusammenschlüssen
-
-1 Ein Unternehmen, das einen meldepflichtigen Zusammenschluss ohne Meldung
-
-vollzieht oder das vorläufige Vollzugsverbot missachtet, gegen eine mit der Zulassung erteilte Auflage verstösst, einen untersagten Zusammenschluss vollzieht oder
-eine Massnahme zur Wiederherstellung wirksamen Wettbewerbs nicht durchführt,
-wird mit einem Betrag bis zu einer Million Franken belastet.
-2 Bei wiederholtem Verstoss gegen eine mit der Zulassung erteilte Auflage wird das
-
-Unternehmen mit einem Betrag bis zu 10 Prozent des auf die Schweiz entfallenden
-Gesamtumsatzes der beteiligten Unternehmen belastet. Artikel 9 Absatz 3 ist sinngemäss anwendbar.
-Art. 52
-
-Andere Verstösse
-
-Ein Unternehmen, das die Auskunftspflicht oder die Pflichten zur Vorlage von
-Urkunden nicht oder nicht richtig erfüllt, wird mit einem Betrag bis zu 100 000
-Franken belastet.
-42
-
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385; BBl 2002 2022 5506).
-
-17
-
-251
-
-Kartelle
-
-Art. 53
-
-Verfahren43
-
-1 Verstösse werden vom Sekretariat im Einvernehmen mit einem Mitglied des Prä-
-
-sidiums untersucht. Sie werden von der Wettbewerbskommission beurteilt.
-2 …44
-
-7. Abschnitt:45 Gebühren
-Art. 53a
-1 Die Wettbewerbsbehörden erheben Gebühren für:
-
-a.
-
-Verfügungen über die Untersuchung von Wettbewerbsbeschränkungen nach
-den Artikeln 26–31;
-
-b.
-
-die Prüfung von Unternehmenszusammenschlüssen nach den Artikeln 32–
-38;
-
-c.
-
-Gutachten und sonstige Dienstleistungen.
-
-2 Die Gebühr bemisst sich nach dem Zeitaufwand.
-3 Der Bundesrat legt die Gebührensätze fest und regelt die Gebührenerhebung. Er
-
-kann vorsehen, dass für bestimmte Verfahren oder Dienstleistungen, namentlich bei
-der Einstellung der Verfahren, keine Gebühren erhoben werden.
-
-5. Kapitel: Strafsanktionen
-Art. 54
-
-Widerhandlungen gegen einvernehmliche Regelungen und
-behördliche Anordnungen
-
-Wer vorsätzlich einer einvernehmlichen Regelung, einer rechtskräftigen Verfügung
-der Wettbewerbsbehörden oder einem Entscheid der Rechtsmittelinstanzen zuwiderhandelt, wird mit Busse bis zu 100 000 Franken bestraft.
-Art. 55
-
-Andere Widerhandlungen
-
-Wer vorsätzlich Verfügungen der Wettbewerbsbehörden betreffend die Auskunftspflicht (Art. 40) nicht oder nicht richtig befolgt, einen meldepflichtigen Zusammenschluss ohne Meldung vollzieht oder Verfügungen im Zusammenhang mit Unternehmenszusammenschlüssen zuwiderhandelt, wird mit Busse bis zu 20 000 Franken
-bestraft.
-
-43
-44
-45
-
-18
-
-Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385; BBl 2002 2022 5506).
-
-251
-
-Kartellgesetz
-
-Art. 56
-
-Verjährung
-
-1 Die Strafverfolgung für Widerhandlungen gegen einvernehmliche Regelungen und
-
-behördliche Anordnungen (Art. 54) verjährt nach fünf Jahren. Die Verjährungsfrist
-kann durch Unterbrechung um nicht mehr als die Hälfte hinausgeschoben werden.
-2 Die
-
-Strafverfolgung für andere Widerhandlungen (Art. 55) verjährt nach zwei
-Jahren.
-Art. 57
-
-Verfahren und Rechtsmittel
-
-1 Für die Verfolgung und die Beurteilung der strafbaren Handlung gilt das Bundes-
-
-gesetz über das Verwaltungsstrafrecht vom 22. März 197446.
-2 Verfolgende Behörde ist das Sekretariat im Einvernehmen mit einem Mitglied des
-
-Präsidiums. Urteilende Behörde ist die Wettbewerbskommission.
-
-6. Kapitel: Ausführung internationaler Abkommen
-Art. 58
-
-Feststellung des Sachverhalts
-
-1 Macht eine Vertragspartei eines internationalen Abkommens geltend, eine Wett-
-
-bewerbsbeschränkung sei mit dem Abkommen unvereinbar, so kann das WBF das
-Sekretariat mit einer entsprechenden Vorabklärung beauftragen.
-2 Das WBF entscheidet auf Antrag des Sekretariats über das weitere Vorgehen. Es
-
-hört zuvor die Beteiligten an.
-Art. 59
-
-Beseitigung von Unvereinbarkeiten
-
-1 Wird bei der Ausführung eines internationalen Abkommens festgestellt, dass eine
-
-Wettbewerbsbeschränkung mit dem Abkommen unvereinbar ist, so kann das WBF
-im Einvernehmen mit dem Eidgenössischen Departement für auswärtige Angelegenheiten den Beteiligten eine einvernehmliche Regelung über die Beseitigung der
-Unvereinbarkeit vorschlagen.
-2 Kommt eine einvernehmliche Regelung nicht rechtzeitig zustande und drohen der
-
-Schweiz von der Vertragspartei Schutzmassnahmen, so kann das WBF im Einvernehmen mit dem Eidgenössischen Departement für auswärtige Angelegenheiten die
-Massnahmen verfügen, die zur Beseitigung der Wettbewerbsbeschränkung erforderlich sind.
-
-46
-
-SR 313.0
-
-19
-
-251
-
-Kartelle
-
-6a. Kapitel:47 Evaluation
-Art. 59a
-1 Der Bundesrat sorgt für die Evaluation der Wirksamkeit der Massnahmen und des
-
-Vollzugs dieses Gesetzes.
-2 Der Bundesrat erstattet nach Abschluss der Evaluation, spätestens aber fünf Jahre
-
-nach Inkrafttreten dieser Bestimmung, dem Parlament Bericht und unterbreitet
-Vorschläge für das weitere Vorgehen.
-
-7. Kapitel: Schlussbestimmungen
-Art. 60
-
-Ausführungsbestimmungen
+###### Art. 60 Ausführungsbestimmungen
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
-Art. 61
 
-Aufhebung bisherigen Rechts
+###### Art. 61 Aufhebung bisherigen Rechts
 
-Das Kartellgesetz vom 20. Dezember 198548 wird aufgehoben.
-Art. 62
+Das Kartellgesetz vom 20. Dezember 1985[^49] wird aufgehoben.
 
-Übergangsbestimmungen
+###### Art. 62 Übergangsbestimmungen
 
-1 Laufende Verfahren der Kartellkommission über Wettbewerbsabreden werden mit
+<sup>1</sup> Laufende Verfahren der Kartellkommission über Wettbewerbsabreden werden mit Inkrafttreten dieses Gesetzes sistiert; nötigenfalls werden sie nach Ablauf von sechs Monaten nach neuem Recht weitergeführt.
 
-Inkrafttreten dieses Gesetzes sistiert; nötigenfalls werden sie nach Ablauf von sechs
-Monaten nach neuem Recht weitergeführt.
-2 Neue Verfahren der Wettbewerbskommission über Wettbewerbsabreden können
+<sup>2</sup> Neue Verfahren der Wettbewerbskommission über Wettbewerbsabreden können frühestens sechs Monate nach Inkrafttreten des Gesetzes eingeleitet werden, es sei denn, mögliche Verfügungsadressaten verlangten eine frühere Untersuchung. Vorabklärungen sind jederzeit möglich.
 
-frühestens sechs Monate nach Inkrafttreten des Gesetzes eingeleitet werden, es sei
-denn, mögliche Verfügungsadressaten verlangten eine frühere Untersuchung. Vorabklärungen sind jederzeit möglich.
-3 Rechtskräftige Verfügungen und angenommene Empfehlungen nach dem Kartell-
+<sup>3</sup> Rechtskräftige Verfügungen und angenommene Empfehlungen nach dem Kartellgesetz vom 20. Dezember 1985[^50] unterstehen auch bezüglich der Sanktionen dem bisherigen Recht.
 
-gesetz vom 20. Dezember 198549 unterstehen auch bezüglich der Sanktionen dem
-bisherigen Recht.
-Art. 63
+###### Art. 63 Referendum und Inkrafttreten
 
-Referendum und Inkrafttreten
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-47
-48
-49
+# Schlussbestimmung zur Änderung vom 20. Juni 2003<sup>[^51]</sup>
 
-20
+Wird eine bestehende Wettbewerbsbeschränkung innert eines Jahres nach Inkrafttreten von Artikel 49*a* gemeldet oder aufgelöst, so entfällt eine Belastung nach dieser Bestimmung.
 
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385; BBl 2002 2022 5506).
-[AS 1986 874, 1992 288 Anhang Ziff. 12]
-[AS 1986 874, 1992 288 Anhang Ziff. 12]
-
-Kartellgesetz
-
-251
-
-Schlussbestimmung zur Änderung vom 20. Juni 200350
-Wird eine bestehende Wettbewerbsbeschränkung innert eines Jahres nach Inkrafttreten von Artikel 49a gemeldet oder aufgelöst, so entfällt eine Belastung nach
-dieser Bestimmung.
-Datum des Inkrafttretens:
-Artikel 18–25 am 1. Februar 199651
-alle übrigen Bestimmungen am 1. Juli 199652
-
-50
-51
-52
-
-AS 2004 1385; BBl 2002 2022 5506
-BRB vom 24. Jan. 1996
-V vom 17. Juni 1996 (AS 1996 1805)
-
-21
-
-251
-
-Kartelle
+Datum des Inkrafttretens: <br>Artikel 18–25 am 1. Februar 1996[^52] <br>alle übrigen Bestimmungen am 1. Juli 1996[^53]
 
 Anhang
 
-Änderung von Bundesgesetzen
-…53
+# Änderung von Bundesgesetzen
 
-53
+…[^54]
 
-22
-
-Die Änderungen können unter AS 1996 546 konsultiert werden.
+[^1]: Dieser Bestimmung entspricht Art. 31bis der BV vom 29. Mai 1874 [BS 1 3].
+[^2]: Dieser Bestimmung entspricht Art. 64 der BV vom 29. Mai 1874 [BS 1 3].
+[^3]: SR 101
+[^4]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
+[^5]: BBl 1995 I 468
+[^6]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
+[^7]: Satz eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
+[^8]: SR 942.20
+[^9]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
+[^10]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
+[^11]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
+[^12]: Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
+[^13]: SR 952.0
+[^14]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
+[^15]: SR 952.0
+[^16]: Fassung gemäss Anhang Ziff. 8 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^17]: SR 220
+[^18]: Aufgehoben durch Anhang 1 Ziff. II 16 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^19]: Aufgehoben durch Anhang 1 Ziff. II 16 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^20]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
+[^21]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
+[^22]: Ausdruck gemäss Ziff. I 6 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^23]: SR 172.021
+[^24]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
+[^25]: Fassung des Satzes gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^26]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^27]: Fassung des Satzes gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^28]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^29]: SR 172.021
+[^30]: SR 172.021
+[^31]: Fassung des zweiten Satzes gemäss Ziff. I 3 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013 (AS 2013 847; BBl 2011 8181).
+[^32]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
+[^33]: SR 273
+[^34]: SR 313.0
+[^35]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
+[^36]: SR 0.748.127.192.68
+[^37]: Eingefügt durch Anhang des BB vom 20. Juni 2014 über die Genehmigung des Abk. zwischen der Schweiz und der EU über die Zusammenarbeit bei der Anwendung ihres Wettbewerbsrechts und über die Umsetzung, in Kraft seit 1. Dez. 2014 (AS 2014 3711; BBl 2013 3959).
+[^38]: SR 172.021
+[^39]: Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^40]: Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
+[^41]: Ursprünglich vor Art. 50.
+[^42]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). Siehe auch die SchlB am Ende dieses Erlasses.
+[^43]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
+[^44]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^45]: Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^46]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
+[^47]: SR 313.0
+[^48]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
+[^49]: [AS 1986 874, 1992 288 Anhang Ziff. 12]
+[^50]: [AS 1986 874, 1992 288 Anhang Ziff. 12]
+[^51]: AS 2004 1385; BBl 2002 2022 5506
+[^52]: BRB vom 24. Jan. 1996
+[^53]: V vom 17. Juni 1996 (AS 1996 1805)
+[^54]: Die Änderungen können unter AS 1996 546 konsultiert werden.
