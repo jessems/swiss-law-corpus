@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/117668/de"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/117675/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -701,13 +701,126 @@ Bern, 13. November 2013
 Im Namen des Regierungsrates
 Der Präsident: Neuhaus
 Der Staatsschreiber: Auer
-Anhang [Eingefügt am 14. 5. 2014]
+Anhang [Fassung vom 17. 9. 2014]
 zu Artikel 10
-Region Bern-Mittelland
+1. Region Biel/Bienne-Seeland-Jura Bernois
 
-1. Zur Region Bern-Mittelland gehören die Gemeinden nach Anhang 1 Ziffer 4 der Verordnung vom
-24. Oktober 2007 über die Regionalkonferenzen (RKV [BSG 170.211]).
-2. Folgende Kulturinstitutionen werden in der Region Bern-Mittelland unterstützt:
+1.1 Zur Region Biel/Bienne-Seeland-Jura Bernois gehören die Gemeinden nach Anhang 1 Ziffer 1
+der Verordnung vom 24. Oktober 2007 über die Regionalkonferenzen (RKV) [BSG 170.211]. Sie
+ist unterteilt in zwei Teilregionen.
+1.2 Zur Teilregion Biel/Bienne-Seeland gehören folgende Gemeinden:
+Aarberg, Aegerten, Arch, Bangerten, Bargen (BE), Bellmund, Biel/ Bienne, Brügg, Brüttelen,
+Büetigen, Bühl, Büren an der Aare, Diessbach bei Büren, Dotzigen, Epsach, Erlach, Leubringen,
+Finsterhennen, Gals, Gampelen, Grossaffoltern, Hagneck, Hermrigen, Ins, Ipsach, Jens,
+Kallnach, Kappelen, Lengnau (BE), Leuzigen, Ligerz, Lüscherz, Lyss, Meienried, Meinisberg,
+Merzligen, Mörigen, Müntschemier, Nidau, Oberwil bei Büren, Orpund, Pieterlen, Port,
+Radelfingen, Rapperswil (BE), Rüti bei Büren, Safnern, Scheuren, Schüpfen, Schwadernau,
+Seedorf (BE), Siselen, Studen, Sutz-Lattrigen, Täuffelen, Treiten, Tschugg, Twann-Tüscherz,
+Vinelz, Walperswil, Wengi, Worben.
+1.3 Zur Teilregion Biel/Bienne-Jura Bernois gehören folgende Gemeinden:
+Belprahon, Bévilard, Biel/Bienne, Champoz, Châtelat, Corcelles (BE), Corgémont, Cormoret,
+Cortébert, Court, Courtelary, Crémines, Eschert, Leubringen, Grandval, La Ferrière, La Heutte,
+La Neuveville, Loveresse, Malleray, Monible, Mont-Tramelan, Moutier, Nods, Orvin, Perrefitte,
+Péry, Plateau de Diesse, Pontenet, Rebévelier, Reconvilier, Renan (BE), Roches (BE), Romont
+(BE), Saicourt, Saint-Imier, Sauge, Saules (BE), Schelten, Seehof, Sonceboz-Sombeval,
+Sonvilier, Sornetan, Sorvilier, Souboz, Tavannes, Tramelan, Villeret.
+1.4 Folgende Kulturinstitutionen werden in der gesamten Region Biel/ Bienne-Seeland-Jura Bernois
+unterstützt:
+a
+
+Theater Orchester Biel Solothurn (Standortgemeinde Biel/Bienne),
+
+b
+
+Spectacles français (Standortgemeinde Biel/Bienne),
+
+c
+
+Stadtbibliothek Biel (Standortgemeinde Biel/Bienne),
+
+d
+
+Neues Museum Biel (Standortgemeinde Biel/Bienne),
+
+e
+
+CentrePasquArt (Standortgemeinde Biel/Bienne),
+
+f
+
+PhotoforumPasquArt (Standortgemeinde Biel/Bienne),
+
+g
+
+Théâtre de la Grenouille (Standortgemeinde Biel/Bienne),
+
+h
+
+Bieler Fototage (Standortgemeinde Biel/Bienne),
+
+i
+
+Festival du Film Français d'Helvétie (Standortgemeinde Biel/Bienne).
+
+1.5 Folgende Kulturinstitutionen werden in der Teilregion Biel/Bienne-Seeland unterstützt:
+a
+
+Kulturfabrik KUFA (Standortgemeinde Lyss),
+
+b
+
+Kultur Kreuz Nidau (Standortgemeinde Nidau).
+
+1.6 Folgende Kulturinstitutionen werden in der Teilregion Biel/Bienne-Jura Bernois unterstützt:
+a
+
+Centre de culture et de loisirs (Standortgemeinde Saint-Imier),
+
+b
+
+Centre culturel de la Prévôté (Standortgemeinde Moutier),
+
+c
+
+Café-Théâtre de la Tour de Rive (Standortgemeinde La Neuveville),
+
+d
+
+Centre culturel Le Royal (Standortgemeinde Tavannes),
+
+e
+
+Zeitschrift «Intervalles» (Standortgemeinde Plateau de Diesse),
+
+f
+
+Musée de St-Imier (Standortgemeinde Saint-Imier),
+
+g
+
+Musée d'Art et d'Histoire de la Neuveville (Standortgemeinde La Neuveville),
+
+h
+
+Musée du Tour automatique et d'Histoire de Moutier (Standortgemeinde Moutier),
+
+i
+
+Regionalbibliothek St-Imier (Standortgemeinde Saint-Imier),
+
+k
+
+Regionalbibliothek Moutier (Standortgemeinde Moutier),
+
+l
+
+Regionalbibliothek Tavannes (Standortgemeinde Tavannes),
+
+m Regionalbibliothek La Neuveville (Standortgemeinde La Neuveville).
+
+2. Region Bern-Mittelland
+2.1 Zur Region Bern-Mittelland gehören die Gemeinden nach Anhang 1 Ziffer 4 RKV.
+2.2 Folgende Kulturinstitutionen werden in der Region Bern-Mittelland unterstützt:
 a
 
 BeJazz (Standortgemeinde Köniz),
@@ -763,3 +876,5 @@ BAG 13–103, in Kraft am 1. 1. 2014
 Änderungen
 14.5.2014 V
 BAG 14–50, in Kraft am 1. 7. 2014
+17.9.2014 V
+BAG 14–83, in Kraft am 1. 12. 2014

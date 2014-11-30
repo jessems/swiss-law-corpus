@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "fr"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/117668/fr"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/117675/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -732,10 +732,124 @@ le président: Neuhaus
 le chancelier: Auer
 Annexe [Introduite le 14. 5. 2014]
 à l'article 10
-Région Berne-Mittelland
-1. Relèvent de la région Berne-Mittelland les communes listées à l'annexe 1, chiffre 4 de
-l'ordonnance du 24 octobre 2007 sur les conférences régionales (OCR) [RSB 170.211].
-2. Les institutions culturelles suivantes sont soutenues par les communes de la région BerneMittelland:
+1. Région Biel/Bienne-Seeland-Jura bernois [Introduit le 17. 9. 2014]
+1.1 Les communes listées à l'annexe 1, chiffre 1 de l'ordonnance du 24 octobre 2007 sur les
+conférences régionales (OCR) [RSB 170.211] forment la région Biel/Bienne-Seeland-Jura
+bernois. Cette région est subdivisée en deux sous-régions.
+1.2 La sous-région Biel/Bienne-Seeland se compose des communes suivantes:
+Aarberg, Aegerten, Arch, Bangerten, Bargen (BE), Bellmund, Biel/ Bienne, Brügg, Brüttelen,
+Büetigen, Bühl, Büren an der Aare, Diessbach bei Büren, Dotzigen, Epsach, Erlach, Evilard,
+Finsterhennen, Gals, Gampelen, Grossaffoltern, Hagneck, Hermrigen, Ins, Ipsach, Jens,
+Kallnach, Kappelen, Lengnau (BE), Leuzigen, Ligerz, Lüscherz, Lyss, Meienried, Meinisberg,
+Merzligen, Mörigen, Müntschemier, Nidau, Oberwil bei Büren, Orpund, Pieterlen, Port,
+Radelfingen, Rapperswil (BE), Rüti bei Büren, Safnern, Scheuren, Schüpfen, Schwadernau,
+Seedorf (BE), Siselen, Studen, Sutz- Lattrigen, Täuffelen, Treiten, Tschugg, Twann-Tüscherz,
+Vinelz, Walperswil, Wengi, Worben.
+1.3 La sous-région Biel/Bienne-Jura bernois se compose des communes suivantes:
+Belprahon, Bévilard, Biel/Bienne, Champoz, Châtelat, Corcelles (BE), Corgémont, Cormoret,
+Cortébert, Court, Courtelary, Crémines, Eschert, Evilard, Grandval, La Ferrière, La Heutte, La
+Neuveville, Loveresse, Malleray, Monible, Mont-Tramelan, Moutier, Nods, Orvin, Perrefitte, Péry,
+Plateau de Diesse, Pontenet, Rebévelier, Reconvilier, Renan (BE), Roches (BE), Romont (BE),
+Saicourt, Saint-Imier, Sauge, Saules (BE), Schelten, Seehof, Sonceboz-Sombeval, Sonvilier,
+Sornetan, Sorvilier, Souboz, Tavannes, Tramelan, Villeret.
+1.4 Les institutions culturelles suivantes sont soutenues par l'ensemble des communes de la région
+Biel/Bienne-Seeland-Jura bernois:
+a
+
+Théâtre et Orchestre Bienne Soleure (commune-siège Biel/Bienne),
+
+b
+
+Spectacles français (commune-siège Biel/Bienne),
+
+c
+
+Bibliothèque de la Ville de Bienne (commune-siège Biel/Bienne),
+
+d
+
+Nouveau Musée de Bienne (commune-siège Biel/Bienne),
+
+e
+
+CentrePasquArt (commune-siège Biel/Bienne),
+
+f
+
+PhotoforumPasquArt (commune-siège Biel/Bienne),
+
+g
+
+Théâtre de la Grenouille (commune-siège Biel/Bienne),
+
+h
+
+Journées photographiques de Bienne (commune-siège Biel/Bienne),
+
+i
+
+Festival du Film Français d'Helvétie (commune-siège Biel/ Bienne).
+
+1.5 Les institutions culturelles suivantes sont soutenues par les communes de la sous-région
+Biel/Bienne-Seeland:
+a
+
+Kulturfabrik KUFA (commune-siège Lyss),
+
+b
+
+Kultur Kreuz Nidau (commune-siège Nidau).
+
+1.6 Les institutions culturelles suivantes sont soutenues par les communes de la sous-région
+Biel/Bienne-Jura bernois:
+a
+
+Centre de culture et de loisirs (commune-siège Saint-Imier),
+
+b
+
+Centre culturel de la Prévôté (commune-siège Moutier),
+
+c
+
+Café-Théâtre de la Tour de Rive (commune-siège La Neuveville),
+
+d
+
+Centre culturel Le Royal (commune-siège Tavannes),
+
+e
+
+Revue Intervalles (commune-siège Plateau de Diesse),
+
+f
+
+Musée de St-Imier (commune-siège Saint-Imier),
+
+g
+
+Musée d'Art et d'Histoire de la Neuveville (commune-siège La Neuveville),
+
+h
+
+Musée du Tour automatique et d'Histoire de Moutier (commune-siège: Moutier),
+
+i
+
+Bibliothèque régionale de St-Imier (commune-siège Saint- Imier),
+
+k
+
+Bibliothèque régionale de Moutier (commune-siège Moutier),
+
+l
+
+Bibliothèque régionale de Tavannes (commune-siège Tavannes),
+
+m Bibliothèque régionale de La Neuveville (commune-siège La Neuveville).
+2. Région Berne-Mittelland [Teneur du 17. 9. 2014]
+2.1 Les communes listées à l'annexe 1, chiffre 4 OCR forment la région Berne-Mittelland.
+2.2 Les institutions culturelles suivantes sont soutenues par les communes de la région BerneMittelland: [Ancien chiffre 2]
 a
 
 BeJazz (commune-siège Köniz),
@@ -788,6 +902,8 @@ Reberhaus Bolligen (commune-siège Bolligen).
 Appendice
 13.11.2013 O
 ROB 13–103; en vigueur dès le 1. 1. 2014
-Modification
+Modifications
 14.5.2014 O
 ROB 14–50; en vigueur dès le 1. 7. 2014
+17.9.2014 O
+ROB 14–83; en vigueur dès le 1. 12. 2014
