@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordonnance du 3 juin 2005 sur les émoluments de l'Office fédéral de l'environnement (Ordonnance sur les émoluments de l'OFEV, OEmol-OFEV)"
 short: "OEmol-OFEV"
 lang: "fr"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20120601-fr-pdf-a.pdf"
+version: "2014-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20141201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20141201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les émoluments de l’Office fédéral de l’environnement
 (Ordonnance sur les émoluments de l’OFEV, OEmol-OFEV)1
-du 3 juin 2005 (Etat le 1er juin 2012)
+du 3 juin 2005 (Etat le 1er décembre 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 48, al. 2, de la loi fédérale du 7 octobre 1983 sur la protection de
@@ -24,6 +24,7 @@ vu l’art. 25 de la loi fédérale du 21 mars 2003 sur le génie génétique4,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et de
 l’administration5,6
 arrête:
+
 Art. 1
 
 Objet
@@ -134,14 +135,21 @@ b.
 
 occasionne un investissement exceptionnel.
 
-2 Si des travaux sont confiés à des tiers, un supplément administratif de 20 % de
+2 Si des travaux sont confiés à des tiers, un supplément administratif correspondant à
 
-l’émolument de base peut être facturé en sus des débours.
+20 % de l’émolument de base peut être facturé en sus des débours. Lorsque des
+connaissances particulières s’avèrent nécessaires, un supplément administratif de
+100 francs par heure tout au plus peut être perçu.9
 3 Les suppléments d’émoluments doivent être motivés et indiqués séparément.
+
+9
 
 2
 
-Emoluments de l’OFEV
+Nouvelle teneur selon le ch. III de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+
+O sur les émoluments de l’OFEV
 
 Art. 7
 
@@ -154,20 +162,19 @@ a.
 
 l’ordonnance du 29 novembre 1995 sur les émoluments de l’Office fédéral
 de l’environnement, des forêts et du paysage pour les prestations fournies et
-les décisions prises en relation avec l’ordonnance sur les substances9;
+les décisions prises en relation avec l’ordonnance sur les substances10;
 
 b.
 
 l’ordonnance du 15 octobre 2001 fixant les émoluments pour les prestations
-relevant de l’ordonnance sur la dissémination dans l’environnement10.
+relevant de l’ordonnance sur la dissémination dans l’environnement11.
 
 Art. 8
 
 Modification du droit en vigueur
 
-Les ordonnances mentionnées ci-après sont modifiées comme suit:
-...11
-Art. 8a12
+…12
+Art. 8a13
 
 Disposition transitoire relative à la modification du 22 novembre 2006
 
@@ -180,10 +187,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2005.
 
-9
 10
 11
 12
+13
 
 [RO 1996 272, 2000 548]
 [RO 2001 2877]
@@ -197,7 +204,7 @@ en vigueur depuis le 1er janv. 2007 (RO 2006 4889).
 
 Protection de l'équilibre écologique
 
-Annexe13
+Annexe14
 (art. 4, al. 1, let. a et b)
 
 Taux d’émoluments fixes et tarif-cadre
@@ -209,7 +216,7 @@ Prises de position en cas de consultations et approbations
 Le tarif et le tarif-cadre des émoluments qui s’applique aux
 prises de position et aux approbations conformes aux actes
 législatifs énumérés ci-après sont les suivants:
-a. prises de position nécessitant peut d’investissement
+a. prises de position nécessitant peu d’investissement
 
 200
 
@@ -228,30 +235,30 @@ selon l’investissement,
 mais au maximum
 
 loi fédérale du 1er juillet 1966 sur la protection
-de la nature et du paysage14 (art. 3, al. 4)
+de la nature et du paysage15 (art. 3, al. 4)
 
-– loi fédérale du 21 décembre 1948 sur l’aviation15
+– loi fédérale du 21 décembre 1948 sur l’aviation16
 (art. 42, al. 3)
-– ordonnance du 14 novembre 1973 sur l’aviation16
+– ordonnance du 14 novembre 1973 sur l’aviation17
 (art. 86, al. 1)
 – loi fédérale du 7 octobre 1983 sur la protection
-de l’environnement17 (art. 41, al. 2)
+de l’environnement18 (art. 41, al. 2)
 – ordonnance du 19 octobre 1988 relative à l’étude
-de l’impact sur l’environnement18 (art. 12, al. 2)
-– loi fédérale du 24 janvier 1991 sur la protection des eaux19
+de l’impact sur l’environnement19 (art. 12, al. 2)
+– loi fédérale du 24 janvier 1991 sur la protection des
+eaux20
 (art. 35, al. 3 et 48, al. 1)
-– loi fédérale du 21 mars 2003 sur le génie génétique20
+– loi fédérale du 21 mars 2003 sur le génie génétique21
 (art. 21, al. 1)
-
-13
-
 14
+
 15
 16
 17
 18
 19
 20
+21
 
 4
 
@@ -270,48 +277,48 @@ RS 814.011
 RS 814.20
 RS 814.91
 
-Emoluments de l’OFEV
+O sur les émoluments de l’OFEV
 
 814.014
 
 francs
 
 – ordonnance du 10 septembre 2008 sur la dissémination
-dans l’environnement21 (art. 44, al. 1)
-– ordonnance du 9 mai 2012 sur l’utilisation confinée22
+dans l’environnement22 (art. 44, al. 1)
+– ordonnance du 9 mai 2012 sur l’utilisation confinée23
 (art. 19, al. 1 et 2, art. 20, al. 1, et art. 21, al. 1)
 – ordonnance du 18 mai 2005 sur les produits
-phytosanitaires23 (art. 56, al. 1 à 4)
-– ordonnance du 10 janvier 2001 sur les engrais24
+phytosanitaires24 (art. 56, al. 1 à 4)
+– ordonnance du 10 janvier 2001 sur les engrais25
 (art. 18, al. 3 et 30, al. 1 et 2)
 – ordonnance du 28 février 2001 sur la protection
-des végétaux25 (art. 7, al. 2)
+des végétaux26 (art. 7, al. 2)
 – ordonnance du 26 mai 1999 sur les aliments pour
-animaux26 (art. 26, al. 2 et 3)
-– ordonnance du 27 juin 1995 sur les épizooties27
+animaux27 (art. 26, al. 2 et 3)
+– ordonnance du 27 juin 1995 sur les épizooties28
 (art. 279, al. 1)
 – ordonnance du 20 avril 1988 concernant l’importation,
 le transit et l’exportation d’animaux et de produits
-d’animaux28 (art. 25, al. 3, let. e et 50, al. 2, let. c)
-– loi fédérale du 4 octobre 1991 sur les forêts29
+d’animaux29 (art. 25, al. 3, let. e et 50, al. 2, let. c)
+– loi fédérale du 4 octobre 1991 sur les forêts30
 (art. 49, al. 2)
-– loi fédérale du 21 juin 1991 sur la pêche30
+– loi fédérale du 21 juin 1991 sur la pêche31
 (art. 21, al. 4)
 
-21
 22
 23
-
 24
-25
 
+25
 26
 
 27
-28
 
+28
 29
+
 30
+31
 
 RS 814.911
 RS 814.912
@@ -351,7 +358,7 @@ Révocation de décisions de subventionnement
 2a.
 
 Actes administratifs selon l’ordonnance du 22 juin 2005 sur
-les mouvements de déchets31:
+les mouvements de déchets32:
 a. autorisation d’exporter des déchets
 
 350 – 2 500
@@ -389,7 +396,7 @@ d. décision relative à d’autres mesures
 1 000 – 5 000
 
 Actes administratifs selon l’ordonnance du 27 octobre 2010
-sur la protection des végétaux32:
+sur la protection des végétaux33:
 a. Etablissement d’un passeport phytosanitaire
 
 50
@@ -413,14 +420,14 @@ d’Etats tiers:
 4.
 
 Contrôle de la gestion du matériel forestier de reproduction
-selon l’ordonnance du 30 novembre 1992 sur les forêts33
+selon l’ordonnance du 30 novembre 1992 sur les forêts34
 
 200 – 1 000
 
 5.
 
 Autorisations selon l’ordonnance du 29 février 1988 sur la
-chasse34
+chasse35
 
 500
 
@@ -428,13 +435,13 @@ chasse34
 
 Autorisation pour l’introduction de poissons et d’écrevisses
 étrangers au pays ou à la région selon l’ordonnance
-du 24 novembre 1993 relative à la loi fédérale sur la pêche35
+du 24 novembre 1993 relative à la loi fédérale sur la pêche36
 
-31
 32
 33
 34
 35
+36
 
 6
 
@@ -448,7 +455,7 @@ RS 923.01
 
 814.014
 
-Emoluments de l’OFEV
+O sur les émoluments de l’OFEV
 
 francs
 
@@ -465,9 +472,9 @@ et par an
 
 Travaux administratifs dans le domaine de l’hydrologie
 (art. 57 de la LF du 24 janv. 1991 sur la protection des
-eaux36, art. 13 de la LF du 21 juin 1991 sur l’aménagement
-des cours d’eau37 et art. 26 de l’O du 2 nov. 1994 sur
-l’aménagement des cours d’eau38):
+eaux37, art. 13 de la LF du 21 juin 1991 sur l’aménagement
+des cours d’eau38 et art. 26 de l’O du 2 nov. 1994 sur
+l’aménagement des cours d’eau39):
 
 8.1
 
@@ -503,11 +510,9 @@ francs
 
 8.1.2
 
-8.1.3
-
-36
 37
 38
+39
 
 Fournitures de documents sans abonnement
 Emolument de base par commande
@@ -537,9 +542,6 @@ par graphique
 
 3
 
-Fourniture de données sous forme numérique ou
-de représentation graphique
-
 RS 814.20
 RS 721.100
 RS 721.100.1
@@ -552,6 +554,18 @@ Protection de l'équilibre écologique
 
 francs
 
+8.1.3
+
+8.2
+
+8.3
+
+8.4
+
+8
+
+Fourniture de données sous forme numérique ou
+de représentation graphique
 Emolument de base par commande
 supplément par station, paramètre et année
 – pour moyennes journalières, moyennes mensuelles et
@@ -561,14 +575,6 @@ des valeurs extrêmes selon procédure standard
 – par chronique
 supplément pour traitement des données, graphiques et
 compilations
-8.2
-
-8.3
-
-8.4
-
-8
-
 Fourniture de données de stations de mesure
 Raccordement au système d’alarme-crue
 Abonnement par station et par an
