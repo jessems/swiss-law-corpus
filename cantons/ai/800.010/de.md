@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "800.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/2330/de"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/2334/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/804"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 1
 
 800.010
@@ -20,7 +20,7 @@ vom 27. März 20001
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872 und
-Art. 42 des Gesundheitsgesetzes vom 26. April 1998,2
+Art. 43 des Gesundheitsgesetzes vom 26. April 1998,2
 beschliesst:
 
 I. Berufe im Gesundheitswesen
@@ -45,16 +45,16 @@ Art. 24
 Art. 3
 Über die andern Berufe des Gesundheitswesens gemäss Art. 12 des Gesetzes erlässt die Standeskommission die weiteren Ausführungsbestimmungen.
 
-1 Mit Revisionen vom 25. Oktober 2004 und 14. Juni 2010.
-2 Ingress abgeändert durch GrRB vom 25. Oktober 2004.
+1 Mit Revisionen vom 25. Oktober 2004, 14. Juni 2010 und 1. Dezember 2014.
+2 Ingress abgeändert durch GrRB vom 25. Oktober 2004 und 1. Dezember 2014.
 3 Abgeändert (Abs. 1 und 2) durch GrRB vom 25. Oktober 2004.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 4 Aufgehoben durch GrRB vom 25. Oktober 2004.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Andere Berufe
 des Gesundheitswesens
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 800.010
 
@@ -93,8 +93,7 @@ Fachkommissionen
 Die Standeskommission setzt in den Bereichen Gesundheitsvorsorge und Gesundheitsförderung die notwendigen Fachkommissionen ein.
 Art. 72
 
-Besondere
-Massnahmen
+Besondere Massnahmen
 
 1
 
@@ -111,7 +110,7 @@ In Notfällen ordnet das Departement die vorsorglichen Massnahmen an.
 1 Angefügt (Abs. 2) durch GrRB vom 14. Juni 2010 (Inkrafttreten: 1. Januar 2011).
 2 Aufgehoben (Marginalie bei Abs. 2) durch GrRB vom 25. Oktober 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2010
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 3
 
 800.010
@@ -141,11 +140,9 @@ Art. 8b2
 
 Ausreichend belüftet im Sinne von Art. 2 des Bundesgesetzes zum Schutz vor
 Passivrauchen ist der Raucherraum, wenn er Folgendes enthält:
-3
-
 1.
 
-eine mechanische Lüftung mit einer Zuführung von mindestens 36 m Frischluft
+eine mechanische Lüftung mit einer Zuführung von mindestens 36 m 3 Frischluft
 pro Stunde und Platz oder
 
 2.
@@ -183,7 +180,7 @@ Die Standeskommission erlässt hierzu die erforderlichen Ausführungsbestimmunge
 
 Inverkehrbringen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 800.010
 
@@ -246,7 +243,7 @@ der Leistungserbringer in geeigneter Form zu publizieren.
 1 Abgeändert (Abs. 1) durch GrRB vom 25. Oktober 2004.
 2 Eingefügt durch GrRB vom 14. Juni 2010 (Inkrafttreten: 1. Januar 2011).
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2010
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 5
 
 800.010
@@ -305,7 +302,7 @@ b. im ambulanten Bereich auf Basis des anrechenbaren Aufwandes pro Leistungsart 
 
 Anerkannte Kosten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 
 800.010
 
@@ -319,8 +316,8 @@ Art. 12e1
 Betriebsführung
 und Rechnungslegung
 
-Die Standeskommission kann Bestimmungen über die Betriebs- und Rechnungsführung, die Rechnungslegung, die Anrechnung von Aufwendungen und Erträgen, die
-Taxgestaltung sowie die wirtschaftliche Leistungserbringung erlassen.
+Die Standeskommission kann Bestimmungen über die Betriebs- und Rechnungsführung, die Rechnungslegung, die Anrechnung von Aufwendungen und Erträgen,
+die Taxgestaltung sowie die wirtschaftliche Leistungserbringung erlassen.
 VI. Schlussbestimmung2
 
 Art. 133
