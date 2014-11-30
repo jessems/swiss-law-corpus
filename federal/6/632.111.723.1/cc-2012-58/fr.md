@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Ordonnance du DFF du 9 janvier 2012 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2014-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20141101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20141101-fr-pdf-a.pdf"
+version: "2014-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20141201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20141201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 9 janvier 2012 (Etat le 1er novembre 2014)
+du 9 janvier 2012 (Etat le 1er décembre 2014)
 
 Le Département fédéral des finances (DFF),
 vu les art. 6, al. 2 à 4, et 7, al. 1, de l’ordonnance du 23 novembre 2011
@@ -153,17 +153,17 @@ selon prot. n° 26
 Différence de prix
 déterminante Suisse – UE
 
-151.55
-326.60
-718.30
+187.30
+352.40
+734.85
 
 20
 20
 20
 
-121.25
-261.30
-574.65
+149.85
+281.90
+587.90
 
 19.95
 170.25
@@ -201,9 +201,9 @@ Facteur de
 réduction
 en %
 
-155.05
-360.40
-774.00
+184.50
+374.55
+779.85
 
 20
 20
@@ -218,23 +218,20 @@ déterminante
 Suisse – autres pays
 fr./100 kg
 
-124.05
-288.30
-619.20
+147.60
+299.65
+623.90
 
-c
-
+c 
 monde
 
-
-
-124.05
-288.30
-619.20
+147.60
+299.65
+623.90
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 2 juin 2014 (RO 2014 1395). Mise à jour
-selon le ch. I de l’O du DFF du 28 oct.. 2014, en vigueur depuis le 1er nov. 2014
-(RO 2014 3561).
+selon le ch. I de l’O du DFF du 1er déc. 2014 en vigueur depuis le 1er déc. 2014
+(RO 2014 4343).
 RS 632.10, annexe
 Prot. no 2 du 22 juillet 1972 concernant certains produits agricoles transformés
 (RS 0.632.401.2).
@@ -255,28 +252,7 @@ VMP
 
 Taux graisse du lait UE =
 
-VMP
-
-a
-
-MMP
-
-cUE  a
-VMP
-
-b
-
-MMP
-
-VMP
-
- b MMP  a MMP  b VMP
-
-VMP
-
 Taux protéine du lait UE =
-
- cUE  b
 
 MMP
 
@@ -284,9 +260,27 @@ MMP
 
  cUE
 
+ b VMP
+
+VMP
+
+ b MMP  a MMP  b VMP
+
+cUE
+
+VMP
+
+MMP
+ a MMP  cUE
  a VMP
 
+VMP
+
  a MMP  b MMP  a VMP
+
+a
+
+b
 
 =
 
@@ -335,11 +329,11 @@ MMP
 
 =
 
-767.60
+744.80
 
 =
 
-354.90
+424.00
 
 VMP
 
@@ -414,8 +408,6 @@ a
 
 BUT
 
-Taux protéine du lait monde =
-
 b
 
 BUT
@@ -430,6 +422,8 @@ BUT
 c monde  a
 BUT
 
+Taux protéine du lait monde =
+
 VMP
 
 VMP
@@ -439,11 +433,11 @@ VMP
 
 =
 
-750.60
+755.80
 
 =
 
-372.60
+412.50
 
 BUT
 
@@ -477,10 +471,10 @@ les Etats membres de l’UE
 Pour les exportations
 vers les autres pays
 
-28 %
+25 %
 15 %
 
-47 %
+51 %
 15 %
 
 Taux des contributions à l’exportation de produits agricoles de base.
@@ -516,24 +510,24 @@ les Etats membres de l’UE
 Pour les exportations
 vers les autres pays
 
-42.85a
-42.85a
-42.85a
-42.85a
-42.85a
-42.85a
-42.85a
-42.85a
+43.70a
+43.70a
+43.70a
+43.70a
+43.70a
+43.70a
+43.70a
+43.70a
 24.50c
 
-39.95b
-39.95b
-39.95b
-39.95b
-39.95b
-39.95b
-39.95b
-39.95b
+39.75b
+39.75b
+39.75b
+39.75b
+39.75b
+39.75b
+39.75b
+39.75b
 24.50c
 
 a Le taux des contributions à l’exportation se calcule sur la base de la
