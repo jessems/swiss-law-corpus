@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "2.3321"
 title: "VERORDNUNG über die Organisation der Regierungs- und der Verwaltungstätigkeit"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/90089/de"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/90092/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18158"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 VERORDNUNG
 über die Organisation der Regierungs- und der Verwaltungstätigkeit
 (Organisationsverordnung)
-(vom 9. November 1982; Stand am 1. Januar 2007)
+(vom 9. November 1982; Stand am 1. Dezember 2014)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 59 Buchstabe e und f der Kantonsverfassung1,
+gestützt auf Artikel 59 Buchstabe e und f der Kantonsverfassung 1 ,
 beschliesst:
 1. Titel:
 
@@ -69,11 +69,11 @@ c) Leitung der Kantonsverwaltung
 1 Der Regierungsrat sorgt für eine rechtmässige, leistungsfähige und ratio-
 
 nelle Tätigkeit der gesamten Kantonsverwaltung.
-
 2 Er bestimmt im Rahmen der Gesetzgebung die zweckmässige Organisati-
 
 on der Kantonsverwaltung und sorgt für die Koordination auf allen Ebenen
-der Kantonsverwaltung sowie zwischen dieser und andern Trägern von Verwaltungsaufgaben. Er regelt die Stellvertretung.
+der Kantonsverwaltung sowie zwischen dieser und andern Trägern von
+Verwaltungsaufgaben. Er regelt die Stellvertretung.
 3 Er übt die regelmässige und systematische Aufsicht über die Kantonsverwaltung aus.
 Artikel 5
 
@@ -87,9 +87,10 @@ Artikel 6
 
 e) Vollziehung und Rechtspflege
 
-1 Der Regierungsrat nimmt jene Verwaltungshandlungen selber vor, die auf-
+1 Der
 
-grund der Gesetzgebung oder wegen ihrer Bedeutung nicht nachgeordneten Behörden oder Amtsstellen zur Erledigung übertragen werden können.
+Regierungsrat nimmt jene Verwaltungshandlungen selber vor, die
+aufgrund der Gesetzgebung oder wegen ihrer Bedeutung nicht nachgeordneten Behörden oder Amtsstellen zur Erledigung übertragen werden können.
 2 Er entscheidet über Beschwerden, soweit ihm deren Beurteilung aufgrund
 der Gesetzgebung zukommt.
 Artikel 7
@@ -123,7 +124,6 @@ Ausschüsse
 1 Der Regierungsrat kann zur Planung, Koordination und Vorbereitung von
 
 Geschäften Ausschüsse aus seiner Mitte bestellen.
-
 2 Diese Ausschüsse bereiten Beratungen und Entscheidungen des Regie-
 
 rungsrates vor.
@@ -184,7 +184,8 @@ Direktionsanträge
 
 sen, in welcher der Regierungsrat sie beschliessen soll.
 zu Rechtserlassen und zu wichtigen Geschäften sind
-rechtzeitig jedem Mitglied des Regierungsrates und dem Kanzleidirektor zuzustellen.
+rechtzeitig jedem Mitglied des Regierungsrates und dem Kanzleidirektor
+zuzustellen.
 
 2 Direktionsanträge
 
@@ -213,11 +214,9 @@ Weitere Teilnehmer
 1 Der Kanzleidirektor nimmt an den Verhandlungen des Regierungsrates mit
 
 beratender Stimme teil.
-
 2 Der Regierungsrat zieht Angestellte und ausserhalb der Verwaltung ste-
 
-hende Sachkundige bei, wenn es zu seiner Information als angezeigt erscheint.2
-
+hende Sachkundige bei, wenn es zu seiner Information als angezeigt erscheint. 2
 ___________
 2
 
@@ -316,7 +315,6 @@ Vorsorgliche Massnahmen, Präsidialverfügungen
 1 In dringlichen Fällen ordnet der Landammann vorsorgliche Massnahmen
 
 an.
-
 2 Ist die Einberufung einer Sitzung oder die Durchführung eines ausseror-
 
 dentlichen Verfahrens nicht möglich, entscheidet der Landammann anstelle
@@ -345,11 +343,11 @@ Direktionsvorsteher
 
 1 Jedes Mitglied des Regierungsrates leitet eine oder mehrere Direktionen.
 
-Der Landammann leitet zusätzlich das Landammannamt.3
+Der Landammann leitet zusätzlich das Landammannamt. 3
 2 Für jeden Direktionsvorsteher ist ein anderes Mitglied als Stellvertreter zu
 bezeichnen.
 2. Titel:
-...4
+... 4
 
 STABSSTELLEN DES REGIERUNGSRATES
 
@@ -365,12 +363,11 @@ Artikel 36
 
 Gliederung
 
-1 Der Regierungsrat gliedert die Kantonsverwaltung in Direktionen.5
+1 Der Regierungsrat gliedert die Kantonsverwaltung in Direktionen. 5
 2 Jede Direktion umfasst ein Amt oder mehrere Ämter.
-3 Das Amt kann aus einer Abteilung oder aus mehreren Abteilungen be-
+3 Das Amt kann aus einer Abteilung oder aus mehreren Abteilungen beste-
 
-stehen.
-
+hen.
 4 Die hierarchische Gliederung der Kantonsverwaltung in Direktionen, Ämter
 
 und Abteilungen gilt unabhängig davon, wie die einzelnen Verwaltungseinheiten bezeichnet sind.
@@ -403,42 +400,32 @@ Fassung gemäss LRB vom 29. Januar 1997, in Kraft seit 1. Juni 2000
 
 STELLENBEWIRTSCHAFTUNG
 
-Artikel 37a6
+Artikel 37a 6
 
 Stellenplan
 
 1 Der Stellenplan nennt die Zahl sämtlicher Mitarbeiterinnen und Mitarbeiter
 
-des Kantons, für die der Landrat die Besoldung beschliesst und die der
-Organisationshoheit des Regierungsrates unterstehen.7
+des Kantons, für die der Landrat die Besoldung beschliesst und die der Organisationshoheit des Regierungsrates unterstehen. 7
 2 Der Stellenplan gliedert sich in die:
 a) unbefristeten Vollzeit- und Teilzeitstellen;
 b) überjährigen, befristeten Vollzeit- und Teilzeitstellen;
 c) Lehrstellen.
-2a Nicht in den Stellenplan aufzunehmen sind:8
+2a Nicht in den Stellenplan aufzunehmen sind: 8
 a) Aushilfspersonen;
 b) Praktikantinnen und Praktikanten;
 c) Lehrpersonen;
 d) Polizeianwärterinnen und -anwärter, die eine unbefristet angestellte Person ersetzen werden.
-3 Der Landrat beschliesst den Stellenplan jeweils für zwei Jahre. Die damit
-verbundenen Personalkosten gelten als gebundene Ausgaben.
-Artikel 37b9
-
-Stellenbewirtschaftung
-
+3 Der Landrat beschliesst den Stellenplan jeweils für ein Jahr. Die damit
+verbundenen Personalkosten gelten als gebundene Ausgaben. 9
+4 Zusammen mit dem Stellenplan ist dem Landrat ein Bericht über die bisherige und die zu erwartende zukünftige Stellenentwicklung zu unterbreiten.
+Der Bericht gibt Auskunft über die Entwicklung der eigen- und fremdfinanzierten Stellen, der befristeten Stellen und der Aushilfsstellen. 10
+Artikel 37b 11 Stellenbewirtschaftung
 1 Der
 
 Stellenbewirtschaftung unterliegen alle unbefristeten Vollzeit- oder
 Teilzeitstellen gemäss dem Stellenplan.
-2 Frei werdende und nicht besetzte Stellen aus dem Stellenplan fallen während dessen Gültigkeit in einen Stellenpool.
-3 Der Regierungsrat verfügt über den Stellenpool. Er kann Stellen aus dem
-Stellenpool für die Verwaltungstätigkeit einsetzen, sofern die neu zu besetzende Stelle nicht um mehr als vier Lohnklassen von der unbenutzten Stelle
-im Stellenpool abweicht.
-4 Der Regierungsrat ordnet das Nähere in einem Reglement.
-Übergangsbestimmung zu Absatz 2
-Stellen, die seit dem 1. Januar 1999 frei geworden und nicht besetzt worden sind,
-fallen ebenfalls in den Stellenpool.
-
+1a Die landrätliche Finanzkommission ist über die Entscheide zur Wiederbesetzung von Stellen aus dem Stellenplan laufend zu informieren. 12
 ___________
 6
 
@@ -451,12 +438,32 @@ Fassung gemäss LRB vom 25. September 2002, in Kraft gesetzt auf den 1. Januar 2
 Eingefügt durch LRB vom 25. September 2002, in Kraft gesetzt auf den 1. Januar 2003
 (AB vom 11. Oktober 2002).
 9
+Fassung gemäss LRB vom 22. Oktober 2014, in Kraft gesetzt auf den 1. Dezember 2014
+(AB vom 31. Oktober 2014).
+10
+Eingefügt durch LRB vom 22. Oktober 2014, in Kraft gesetzt auf den 1. Dezember 2014
+(AB vom 31. Oktober 2014).
+11
 Eingefügt durch LRB vom 21. April 1999, in Kraft seit 1. Januar 2000
 (AB vom 30. April 1999)
+12
+Eingefügt durch LRB vom 22. Oktober 2014, in Kraft gesetzt auf den 1. Dezember 2014
+(AB vom 31. Oktober 2014).
 
 8
 
 2.3321
+2 Frei werdende und nicht besetzte Stellen aus dem Stellenplan fallen wäh-
+
+rend dessen Gültigkeit in einen Stellenpool.
+3 Der Regierungsrat verfügt über den Stellenpool. Er kann Stellen aus dem
+
+Stellenpool für die Verwaltungstätigkeit einsetzen, sofern die neu zu besetzende Stelle nicht um mehr als vier Lohnklassen von der unbenutzten Stelle
+im Stellenpool abweicht.
+4 Der Regierungsrat ordnet das Nähere in einem Reglement.
+Übergangsbestimmung zu Absatz 2
+Stellen, die seit dem 1. Januar 1999 frei geworden und nicht besetzt worden sind, fallen ebenfalls in den Stellenpool.
+
 2. Kapitel:
 
 ORGANISATION INNERHALB DER DIREKTIONEN
@@ -470,29 +477,37 @@ Gliederung, Zuteilung der Mitarbeiter
 rungsrat vorgenommen. Er schafft hierüber das Organisationsreglement,
 das zu veröffentlichen ist.
 2 Der Regierungsrat legt fest, wie viele Mitarbeiterinnen und Mitarbeiter den
-einzelnen Verwaltungszweigen zur Verfügung stehen, damit diese ihre Aufgaben erfüllen können.10
+einzelnen Verwaltungszweigen zur Verfügung stehen, damit diese ihre Aufgaben erfüllen können. 13
 Artikel 39
 
 Aufgaben des Direktionsvorstehers
 a) Organisation
 
-Im Rahmen von Artikel 38 organisiert der Direktionsvorsteher seine
-Direktion.
+Im Rahmen von Artikel 38 organisiert der Direktionsvorsteher seine Direktion.
 Artikel 40
 
 b) Leitung
 
 1 Der Direktionsvorsteher leitet seine Direktion nach den Grundsätzen einer
 
-rechtmässigen, sachgerechten und rationellen Verwaltungsführung im Rahmen der vom Regierungsrat beschlossenen Zielsetzung.
+rechtmässigen, sachgerechten und rationellen Verwaltungsführung im
+Rahmen der vom Regierungsrat beschlossenen Zielsetzung.
 2 Er erfüllt seine Aufgaben, indem er insbesondere:
 1. periodisch Aufgaben und Ziele der Direktion festlegt;
 2. die Planung und Budgetierung für die Direktion sicherstellt und überwacht;
 3. den Regierungsrat laufend über alle wichtigen Vorgänge aus dem Bereich der Direktion informiert und die dem Regierungsrat zustehenden
 Entscheidungen vorbereitet;
 4. die seinen Zuständigkeitsbereich betreffenden Beschlüsse des Regierungsrates vollzieht;
-5. die Tätigkeit der Ämter und Abteilungen der Direktion untereinander
-koordiniert;
+___________
+13
+
+Fassung gemäss LRB vom 21. April 1999, in Kraft seit 1. Januar 2000
+(AB vom 30. April 1999)
+
+9
+
+2.3321
+5. die Tätigkeit der Ämter und Abteilungen der Direktion untereinander koordiniert;
 6. die Organisation der Direktion periodisch auf ihre Zweckmässigkeit und
 Wirtschaftlichkeit überprüft und dem Regierungsrat beantragt, sie den
 veränderten Erfordernissen anzupassen.
@@ -503,24 +518,12 @@ Sekretariat
 1 Die allgemeinen Geschäfte der Direktion werden durch deren Sekretariat
 
 besorgt.
-
-___________
-10
-
-Fassung gemäss LRB vom 21. April 1999, in Kraft seit 1. Januar 2000
-(AB vom 30. April 1999)
-
-9
-
-2.3321
 2 Das Sekretariat steht unter der Leitung des Direktionssekretärs, der als
 
 Stabsstelle der Direktion bei der Leitung der Direktion mitwirkt.
-
 3 Zur Schaffung leistungsfähiger Sekretariate können diese zusammenge-
 
 legt werden.
-
 4 Der Direktionssekretär kann gleichzeitig Vorsteher von Ämtern und Abtei-
 
 lungen sein.
@@ -547,6 +550,10 @@ AUFGABENBEREICHE
 Artikel 43
 Der Regierungsrat umschreibt die Aufgabenbereiche der Direktionen, der
 Ämter und der Abteilungen im Organisationsreglement.
+
+10
+
+2.3321
 4. Kapitel:
 
 ZUSTÄNDIGKEITSORDNUNG
@@ -560,10 +567,6 @@ Begriff
 aussen rechtsverbindlich zu handeln, zu entscheiden und Verfügungen zu
 erlassen.
 2 Wo die Gesetzgebung von Zuständigkeit spricht, meint sie die Zuständigkeit zur Entscheidung.
-
-10
-
-2.3321
 Artikel 45
 
 Allgemeine Zuständigkeitsordnung
@@ -579,18 +582,16 @@ a) im Allgemeinen
 1 Grundsätzlich ist unterschriftsberechtigt, wer nach Artikel 44 und 45 zu-
 
 ständig ist.
-
 2 Zeichnungsberechtigt sind:
 
 1. der Direktionsvorsteher, sein Stellvertreter oder der Direktionssekretär,
 wenn die Direktion zuständig ist;
 2. der Vorsitzende einer Kommission allein oder zusammen mit dem Protokollführer oder deren Stellvertreter, wenn die Kommission zuständig ist;
-3. der Vorsteher eines Amtes oder sein Stellvertreter, wenn das Amt
-zuständig ist;
+3. der Vorsteher eines Amtes oder sein Stellvertreter, wenn das Amt zuständig ist;
 4. der Vorsteher einer Abteilung oder sein Stellvertreter, wenn die Abteilung
 zuständig ist.
 3 Der Regierungsrat bestimmt in einem Reglement, wer neben den in Absatz 2 erwähnten Personen für die zuständige Behörde oder Verwaltungsstelle unterschriftsberechtigt ist. Er kann Einzel- oder Kollektivzeichnung
-vorschreiben.11
+vorschreiben. 14
 Artikel 47
 
 b) im Bank- und Postcheckverkehr
@@ -598,6 +599,16 @@ b) im Bank- und Postcheckverkehr
 Der Direktionsvorsteher ordnet die Unterschriftsberechtigung im Bank- und
 Postcheckverkehr. Die allgemeinen Vorschriften und Weisungen über das
 Rechnungswesen sind zu beachten.
+
+___________
+14
+
+Fassung gemäss LRB vom 29. September 1999, in Kraft seit 1. Januar 2000
+(AB vom 8. Oktober 1999)
+
+11
+
+2.3321
 Artikel 48
 
 Kompetenzstreitigkeiten
@@ -608,25 +619,10 @@ Artikel 49
 
 Finanzkompetenzen
 
-1 Die
+1 Die Direktionen verfügen über die ihnen im Voranschlag oder durch be-
 
-Direktionen verfügen über die ihnen im Voranschlag oder durch
-besonderen Beschluss des Landrates eingeräumten Kredite selbständig,
-sofern der Betrag bestimmt bezeichnet und der Empfangsberechtigte
-ausdrücklich erwähnt oder durch den Kreditzweck eindeutig bestimmt ist.
-___________
-
-11
-
-Fassung gemäss LRB vom 29. September 1999, in Kraft seit 1. Januar 2000
-(AB vom 8. Oktober 1999)
-
-11
-
-2.3321
-2 Sind der Betrag oder der Empfangsberechtigte nicht bestimmt, oder han-
-
-delt es sich um Pauschalkredite, kann der Regierungsrat im Rahmen des
+sonderen Beschluss des Landrates eingeräumten Kredite selbständig, sofern der Betrag bestimmt bezeichnet und der Empfangsberechtigte ausdrücklich erwähnt oder durch den Kreditzweck eindeutig bestimmt ist.
+2 Sind der Betrag oder der Empfangsberechtigte nicht bestimmt, oder handelt es sich um Pauschalkredite, kann der Regierungsrat im Rahmen des
 Voranschlags bestimmen, unter welchen Voraussetzungen die Vorsteher
 der Direktionen, Ämter und Abteilungen Ausgaben tätigen können.
 5. Kapitel:
@@ -648,9 +644,9 @@ Artikel 51
 
 Koordinierende Stellen
 
-1 Der Regierungsrat kann die Koordination bestimmter Geschäfte bestehen-
+1 Der
 
-den Verwaltungseinheiten auftragen oder dauernd oder auf Zeit Koordinationsstellen, wie interdepartementale Konferenzen, Ausschüsse und Projektgruppen einsetzen.
+Regierungsrat kann die Koordination bestimmter Geschäfte bestehenden Verwaltungseinheiten auftragen oder dauernd oder auf Zeit Koordinationsstellen, wie interdepartementale Konferenzen, Ausschüsse und Projektgruppen einsetzen.
 2 In diese Koordinationsstellen können auch Sachverständige berufen werden, die nicht der Kantonsverwaltung angehören.
 6. Kapitel:
 
@@ -658,23 +654,18 @@ ERZIEHUNGSRAT
 
 Artikel 52
 Der Erziehungsrat untersteht besonderen Vorschriften. Seine Aufgaben
-richten sich namentlich nach der Kantonsverfassung und nach den
-Bestimmungen der Schulordnung.
+richten sich namentlich nach der Kantonsverfassung und nach den Bestimmungen der Schulordnung.
+
+12
+
+2.3321
 4. Titel:
 
 DAS VERWALTUNGSVERFAHREN
 
 Artikel 53 bis 84
-...12
+... 15
 
-___________
-12
-
-Aufgehoben durch LRB vom 23. März 1994, in Kraft seit 1. Juni 1995
-
-12
-
-2.3321
 5. Titel:
 
 SCHLUSSBESTIMMUNGEN
@@ -711,34 +702,45 @@ geltenden Vorschriften.
 2 Alle weiteren Verfahren sowie ein anschliessendes Rechtsmittelverfahren
 und die Vollstreckung richten sich nach dieser Verordnung.
 3 Im Übrigen erlässt der Regierungsrat die erforderlichen Übergangsbestimmungen.
+
+___________
+15
+
+Aufgehoben durch LRB vom 23. März 1994, in Kraft seit 1. Juni 1995
+
+13
+
+2.3321
 Artikel 89
 
 Referendum und Inkrafttreten
 
 1 Diese Verordnung untersteht dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt das Inkrafttreten. Er kann die Verordnung stu-
+2 Der
 
-fenweise in Kraft setzen.13
+Regierungsrat bestimmt das Inkrafttreten. Er kann die Verordnung
+stufenweise in Kraft setzen. 16
 
 Im Namen des Landrates
 Der Präsident: Otto Tresch
 Der Kanzleidirektor: Dr. Peter Huber
+
 ___________
-13
+16
 
-Vom Regierungsrat in Kraft gesetzt am 1. März 1983, AB vom 11. März 1983
+Vom Regierungsrat in Kraft gesetzt auf den 1. März 1983 (AB vom 11. März 1983).
 
-13
+14
 
 2.3321
 Anhang II
 ORGANISATIONSVERORDNUNG
 (Artikel 86)
-Nachstehende Erlasse werden wie folgt geändert:14
+Nachstehende Erlasse werden wie folgt geändert: 17
 Anhang IIa
 ORGANISATIONSVERORDNUNG
 (Artikel 86a)
-Die nachstehenden Erlasse werden wie folgt geändert:15
+Die nachstehenden Erlasse werden wie folgt geändert: 18
 Anhang III
 ORGANISATIONSVERORDNUNG
 (Artikel 87)
@@ -772,10 +774,10 @@ wohnörtliche Armenunterstützung (RB 20.3442)
 40.1115)
 
 ___________
-14
+17
+18
+
+Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
+Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
+
 15
-
-Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
-Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
-
-14
