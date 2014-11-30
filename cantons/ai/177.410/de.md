@@ -3,415 +3,298 @@ jurisdiction: "AI"
 number: "177.410"
 title: "Verordnung über die Honorare der Anwälte"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/4988/de"
+version: "2014-12-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/177.410/versions/1146/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1359"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-1
-
 177.410
 
-Verordnung über die
-Honorare der Anwälte (AnwHV)
-vom 7. Oktober 2002 1
+Verordnung über die Honorare der Anwälte \*
+
+(AnwHV)
+
+vom 07.10.2002 (Stand 01.12.2014)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 9 Abs. 1 des Anwaltsgesetzes vom 28. April 2002 (AnwG), 2
+
+gestützt auf Art. 9 Abs. 1 des Anwaltsgesetzes vom 28. April 2002 (AnwG), \*
+
 beschliesst:
 
-A. Allgemeine Bestimmungen
-Art. 1
-1
+# A. Allgemeine Bestimmungen
 
-Diese Honorarordnung wird angewendet für die Vorbereitung und Durchführung
-eines Verfahrens:
-a) der Zivil- oder Strafrechtspflege;
-b) der Verwaltungsrechtspflege, wenn ein Gericht zuständig ist oder wenn ein gesetzlicher Anspruch auf Ersatz der ausseramtlichen Kosten besteht.
+###### Art. 1 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Diese Honorarordnung wird angewendet für die Vorbereitung und Durchführung eines Verfahrens:
 
-2
+- a) der Zivil- oder Strafrechtspflege;
+- b) der Verwaltungsrechtspflege, wenn ein Gericht zuständig ist oder wenn ein gesetzlicher Anspruch auf Ersatz der ausseramtlichen Kosten besteht.
 
-Die Bestimmungen dieser Honorarordnung werden in Steuerstreitigkeiten vor Verwaltungsgericht (Art. 8 VerwGG) auf den eidgenössisch dipl. Steuerexperten * sachgemäss angewendet.
-Art. 2
-1
+<sup>2</sup> Die Bestimmungen dieser Honorarordnung werden in Steuerstreitigkeiten vor Verwaltungsgericht (Art. 14 VerwGG) auf den eidgenössisch dipl. Steuerexperten[^1] sachgemäss angewendet. \*
 
-Diese Honorarordnung bindet den Richter und den Rechtsanwalt.
+###### Art. 2 Verbindlichkeit
 
-Verbindlichkeit
+<sup>1</sup> Diese Honorarordnung bindet den Richter und den Rechtsanwalt.
 
-2
+<sup>2</sup> Die zugesprochenen Parteikosten binden den Rechtsanwalt nicht, wenn das Gesetz keine volle Entschädigung vorsieht.
 
-Die zugesprochenen Parteikosten binden den Rechtsanwalt nicht, wenn das Gesetz keine volle Entschädigung vorsieht.
-3
+<sup>3</sup> Rechtsanwalt und Mandant können durch Einzelabrede und unter Hinweis auf die Bestimmungen dieser Honorarordnung die Bemessung des Honorars nach Zeitaufwand zu einem bestimmten Stundenansatz vereinbaren.
 
-Rechtsanwalt und Mandant können durch Einzelabrede und unter Hinweis auf die
-Bestimmungen dieser Honorarordnung die Bemessung des Honorars nach Zeitaufwand zu einem bestimmten Stundenansatz vereinbaren.
-Art. 3
-Vom Honorar nach dieser Honorarordnung kann abgewichen werden, soweit dieses
-in einem krassen Missverhältnis zu den Bemühungen des Rechtsanwalts steht.
+###### Art. 3 Abweichungen
 
-1 Mit Revisionen vom 23. Juni 2003, 20. November 2006 und 26. November 2007.
-2 Titel und Ingress abgeändert durch GrRB vom 23. Juni 2003.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+<sup>1</sup> Vom Honorar nach dieser Honorarordnung kann abgewichen werden, soweit dieses in einem krassen Missverhältnis zu den Bemühungen des Rechtsanwalts steht.
 
-Abweichungen
+###### Art. 4 Honorarnote
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+<sup>1</sup> Der Rechtsanwalt hat in der Honorarnote die Berechnungsgrundlagen und die angewendeten Bestimmungen dieser Honorarordnung anzugeben.
 
-177.410
+###### Art. 5 Begründungspflicht
 
-2
+<sup>1</sup> Überschreitet der Rechtsanwalt das mittlere Honorar, hat er dies in der Honorarnote zu begründen.
 
-Art. 4
-Honorarnote
+<sup>2</sup> Unterschreitet der Richter das mittlere Honorar, begründet er dies im Entscheid.
 
-Der Rechtsanwalt hat in der Honorarnote die Berechnungsgrundlagen und die angewendeten Bestimmungen dieser Honorarordnung anzugeben.
-Art. 5
+###### Art. 6 Honorar nach Ermessen
 
-Begründungspflicht
+<sup>1</sup> Reicht der Rechtsanwalt keine Honorarnote ein, werden die Parteikosten in den gesetzlich zulässigen Fällen nach Ermessen zugesprochen.
 
-1
+###### Art. 7 Rechtliches Gehör
 
-Überschreitet der Rechtsanwalt das mittlere Honorar, hat er dies in der Honorarnote zu begründen.
-2
+<sup>1</sup> Die Gegenpartei kann Einsicht in die Honorarnote verlangen.
 
-Unterschreitet der Richter das mittlere Honorar, begründet er dies im Entscheid.
-Art. 6
+###### Art. 8 Befreiung vom Anwaltsgeheimnis
 
-Honorar nach
-Ermessen
+<sup>1</sup> Der Rechtsanwalt ist vom Anwaltsgeheimnis befreit, soweit dies zur Durchsetzung seiner Ansprüche nach dieser Honorarordnung erforderlich ist.
 
-Reicht der Rechtsanwalt keine Honorarnote ein, werden die Parteikosten in den
-gesetzlich zulässigen Fällen nach Ermessen zugesprochen.
-Art. 7
+# B. Honorarbemessung
 
-Rechtliches Gehör
+## B.1. Honorar nach Streitwert
 
-Die Gegenpartei kann Einsicht in die Honorarnote verlangen.
-Art. 8
+###### Art. 9 Grundsatz
 
-Befreiung vom
-Anwaltsgeheimnis
+<sup>1</sup> Der Streitwert richtet sich sachgemäss nach den Bestimmungen der Schweizerischen Zivilprozessordnung (ZPO). \*
 
-Der Rechtsanwalt ist vom Anwaltsgeheimnis befreit, soweit dies zur Durchsetzung
-seiner Ansprüche nach dieser Honorarordnung erforderlich ist.
-B. Honorarbemessung
+<sup>2</sup> In Rechtsmittelverfahren berechnet sich der Streitwert nach dem Umfang der Anfechtung.
 
-1. Honorar nach Streitwert
-Art. 9
-Grundsatz
+###### Art. 10 Mittleres Honorar a) im Allgemeinen
 
-1
+<sup>1</sup> Das mittlere Honorar (in Fr.) im Zivilprozess beträgt für einen Streitwert (in Fr.):
 
-Der Streitwert richtet sich sachgemäss nach den Bestimmungen des Gesetzes über die Zivilprozessordnung für den Kanton Appenzell I.Rh., wobei jedoch Klage
-und Widerklage zusammengerechnet werden.
-2
+- a) bis 5'000.--:
+- b) über 5'000.-- bis 20'000.--:
+- c) über 20'000.-- bis 50'000.--:
+- d) über 50'000.-- bis 100'000.--:
+- e) über 100'000.-- bis 500'000.--:
+- f) über 500'000.-- bis 1'000'000.--:
+- g) über 1'000'000.-- bis 2'000'000.--:
+- h) über 2'000'000.--:
 
-In Rechtsmittelverfahren berechnet sich der Streitwert nach dem Umfang der Anfechtung.
-Art. 10
-Mittleres Honorar
-a) im Allgemeinen
+###### Art. 11 b) summarisches Verfahren
 
-Das mittlere Honorar (in Fr.) im Zivilprozess beträgt für einen Streitwert (in Fr.):
-a) bis
-5'000.—
-500.— +30,0 % des Streitwertes
-b) über
-5'000.— bis
-20'000.—
-1'230.— +15,4 % des Streitwertes
-c) über
-20'000.— bis
-50'000.—
-1'850.— +12,3 % des Streitwertes
-d) über
-50'000.— bis 100'000.—
-3'600.— + 8,8 % des Streitwertes
-e) über 100'000.— bis 500'000.—
-9'100.— + 3,3 % des Streitwertes
-f) über 500'000.— bis 1'000'000.—
-12'600.— + 2,6 % des Streitwertes
+<sup>1</sup> Bei Verfügungen im summarischen Verfahren wird das mittlere Honorar auf 10 bis 50% herabgesetzt.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+###### Art. 12 \* c) Verfahren vor Kantonsgericht
 
-177.410
+<sup>1</sup> Im Verfahren vor Kantonsgericht, Abteilung Zivil- und Strafgericht, als einziger Instanz im Sinne von Art. 5 ff. ZPO wird das mittlere Honorar um einen Fünftel erhöht.
 
-3
+###### Art. 13 Grundhonorar
 
-g)
-h)
+<sup>1</sup> Das mittlere Honorar kann zur Berücksichtigung besonderer Umstände, namentlich der grundsätzlichen Bedeutung und der Schwierigkeit des Falles, der wirtschaftlichen Verhältnisse der Beteiligten, des notwendigen Zeitaufwands, der Vertretung mehrerer Parteien und ausserordentlicher vorprozessualer Bemühungen, um bis zu einem Viertel unter- oder überschritten werden.
 
-über 1'000'000.— bis 2'000'000.—
-über 2'000'000.—
+###### Art. 14 Zuschläge
 
-15'600.— + 2,6 % des Streitwertes
-37'600.— + 1,2 % des Streitwertes
+<sup>1</sup> Zum Grundhonorar können Zuschläge erhoben werden für:
 
-Art. 11
-Bei Verfügungen im summarischen Verfahren wird das mittlere Honorar auf 10 bis
-50 % herabgesetzt.
+- a) die Teilnahme an einer Vorbereitungsverhandlung, Experteninstruktion, Beweiserhebung oder Schlussverhandlung;
+- b) eine vom Richter verlangte oder zugelassene zusätzliche und erhebliche Eingabe;
+- c) einen aussergewöhnlich komplizierten Prozess;
+- d) vorsorgliche Massnahmen im Hauptprozess;
+- e) aufwendige Vergleichsverhandlungen.
 
-b) summarisches
-Verfahren
+<sup>2</sup> Der einzelne Zuschlag beträgt 10 bis 40% des Grundhonorars. Die Zuschläge dürfen zusammen das Grundhonorar in der Regel nicht überschreiten.
 
-Art. 12
-Im Verfahren vor Kantonsgericht, Abteilung Zivil- und Strafgericht, als einzige Instanz im Sinne von Art. 44 Abs. 1 Ziff. 3 ZPO wird das mittlere Honorar um einen
-Fünftel erhöht.
+## B.2. Honorarpauschale
 
-c) Verfahren vor
-Kantonsgericht
+###### Art. 15 Grundsatz
 
-Art. 13
-Das mittlere Honorar kann zur Berücksichtigung besonderer Umstände, namentlich
-der grundsätzlichen Bedeutung und der Schwierigkeit des Falles, der wirtschaftlichen Verhältnisse der Beteiligten, des notwendigen Zeitaufwands, der Vertretung
-mehrerer Parteien und ausserordentlicher vorprozessualer Bemühungen, um bis zu
-einem Viertel unter- oder überschritten werden.
+<sup>1</sup> Innerhalb des für eine Pauschale gesetzten Rahmens wird das Grundhonorar nach den besonderen Umständen, namentlich nach Art und Umfang der Bemühungen, der Schwierigkeit des Falles und den wirtschaftlichen Verhältnissen der Beteiligten, bemessen.
 
-Grundhonorar
+###### Art. 16 Besondere zivilrechtliche Angelegenheiten \*
 
-Art. 14
-1
+<sup>1</sup> In Ehe- und Verwandtschaftssachen sowie in Angelegenheiten des Kindes- und Erwachsenenschutzes sowie der eingetragenen Partnerschaft beträgt das Honorar pauschal Fr. 1'200.-- bis Fr. 6'500.--. \*
 
-Zum Grundhonorar können Zuschläge erhoben werden für:
-a) die Teilnahme an einer Vorbereitungsverhandlung, Experteninstruktion, Beweiserhebung oder Schlussverhandlung;
-b) eine vom Richter verlangte oder zugelassene zusätzliche und erhebliche Eingabe;
-c) einen aussergewöhnlich komplizierten Prozess;
-d) vorsorgliche Massnahmen im Hauptprozess;
-e) aufwendige Vergleichsverhandlungen.
+<sup>2</sup> Für vorsorgliche Massnahmen kann ein Zuschlag von 10 bis 40% des Grundhonorars erhoben werden.
 
-Zuschläge
+###### Art. 17 Strafprozess
 
-2
+<sup>1</sup> Im Strafprozess beträgt das Honorar für die Verteidigung des Angeschuldigten oder die Vertretung des Klägers pauschal:
 
-Der einzelne Zuschlag beträgt 10 bis 40 % des Grundhonorars. Die Zuschläge dürfen zusammen das Grundhonorar in der Regel nicht überschreiten.
-2. Honorarpauschale
-Art. 15
-Innerhalb des für eine Pauschale gesetzten Rahmens wird das Grundhonorar nach
-den besonderen Umständen, namentlich nach Art und Umfang der Bemühungen,
-der Schwierigkeit des Falles und den wirtschaftlichen Verhältnissen der Beteiligten,
-bemessen.
+- a) Fr. 500.-- bis Fr. 3'000.-- , wenn das Verfahren durch Verfügung der Staatsanwaltschaft abgeschlossen wird;
+- b) Fr. 300.-- bis Fr. 1'500.-- , wenn der Einzelrichter zuständig ist;
+- c) Fr. 1'000.-- bis Fr. 10'000.-- , wenn das Bezirksgericht zuständig ist.
 
-Grundsatz
+###### Art. 18 Verwaltungsgerichtsverfahren
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+<sup>1</sup> Im Verfahren vor der verwaltungsgerichtlichen Abteilung des Kantonsgerichts beträgt das Honorar pauschal Fr. 1'000.-- bis Fr. 10'000.--.
 
-177.410
+## B.3. Honorar nach Zeitaufwand
 
-4
+###### Art. 19 Grundsatz
 
-Art. 16 1
-Ehe-, Verwandtschafts- und
-Vormundschaftssachen sowie
-eingetragene
-Partnerschaft
+<sup>1</sup> Das Honorar wird nach Zeitaufwand bemessen:
 
-1
+- a) in Zivilstreitsachen, wenn ein Streitwert nicht oder nur schwierig zu ermitteln ist;
+- b) in Fällen, für die diese Honorarordnung keine besondere Regelung trifft.
 
-In Ehe-, Verwandtschafts- und Vormundschaftssachen sowie in Angelegenheiten
-der eingetragenen Partnerschaft beträgt das Honorar pauschal Fr. 1'200.— bis Fr.
-6'500.—.
-2
+<sup>2</sup> In Ehe- und Verwandtschaftssachen sowie in Angelegenheiten des Kindes- und Erwachsenenschutzes sowie der eingetragenen Partnerschaft und im Strafprozess kann der Rechtsanwalt das Honorar nach Zeitaufwand bemessen. \*
 
-Für vorsorgliche Massnahmen kann ein Zuschlag von 10 bis 40 % des Grundhonorars erhoben werden.
-Art. 17
+<sup>3</sup> Unnötiger Aufwand fällt ausser Betracht.
 
-Strafprozess
+###### Art. 20 Stundenansatz
 
-Im Strafprozess beträgt das Honorar für die Verteidigung des Angeschuldigten oder
-die Vertretung des Klägers pauschal:
-a) Fr. 500.— bis Fr. 3'000.—, wenn das Verfahren durch Verfügung der Staatsanwaltschaft abgeschlossen wird;
-b) Fr. 300.— bis Fr. 1'500.—, wenn der Einzelrichter zuständig ist;
-c) Fr. 1'000.— bis Fr. 10'000.—, wenn das Bezirksgericht zuständig ist.
-Art. 18
+<sup>1</sup> Das mittlere Honorar beträgt Fr. 200.-- je Stunde.
 
-Verwaltungsgerichtsverfahren
+<sup>2</sup> Es kann zur Berücksichtigung besonderer Umstände um bis zu einem Viertel unter- oder überschritten werden.
 
-Im Verfahren vor der verwaltungsgerichtlichen Abteilung des Kantonsgerichts beträgt das Honorar pauschal Fr. 1'000.— bis Fr. 10'000.—.
-3. Honorar nach Zeitaufwand
-Art. 19 2
+<sup>3</sup> In der güterrechtlichen Auseinandersetzung und für die Ausarbeitung von Vermögensverträgen zwischen eingetragenen Partnern kann es erhöht werden für Ansprüche von: \*
 
-Grundsatz
+- a) über Fr. 250'000.-- auf Fr. 300.--;
+- b) über Fr. 500'000.-- auf Fr. 350.--;
+- c) über Fr. 1'000'000.-- auf Fr. 400.--.
 
-1
+## B.4. Unentgeltliche Rechtspflege oder amtliche Verteidigung
 
-Das Honorar wird nach Zeitaufwand bemessen:
-a) in Zivilstreitsachen, wenn ein Streitwert nicht oder nur schwierig zu ermitteln ist;
-b) in Fällen, für die diese Honorarordnung keine besondere Regelung trifft.
-2
+###### Art. 21 Allgemeiner Grundsatz \*
 
-In Ehe-, Verwandschafts- und Vormundschaftssachen, in Angelegenheiten der eingetragenen Partnerschaft sowie im Strafprozess kann der Rechtsanwalt das Honorar nach Zeitaufwand bemessen.
-3
+<sup>1</sup> Bei unentgeltlicher Rechtspflege oder amtlicher Verteidigung beträgt das Honorar Fr. 170.-- je Stunde plus Mehrwertsteuer.
 
-Unnötiger Aufwand fällt ausser Betracht.
-Art. 20 3
+###### Art. 22 Honorarpauschale
 
-Stundenansatz
+<sup>1</sup> Das Honorar des unentgeltlichen Vertreters in Ehe-, Familien- und Verwandtschaftssachen und des amtlichen Verteidigers wird grundsätzlich als Pauschale bemessen.
 
-1
+<sup>2</sup> In aussergewöhnlichen Fällen kann das Honorar ausnahmsweise nach Zeitaufwand bemessen werden.
 
-Das mittlere Honorar beträgt Fr. 200.— je Stunde.
+<sup>3</sup> Für die unentgeltliche Rechtsberatung in Scheidungssachen, welche zu einer Einigung führt, beträgt das Honorar pauschal Fr. 1'000.-- bis Fr. 3'000.--.
 
-2
+<sup>4</sup> Abs. 1–3 dieses Artikels gelangen in Angelegenheiten der eingetragenen Partnerschaft und deren Auflösung sinngemäss zur Anwendung. \*
 
-Es kann zur Berücksichtigung besonderer Umstände um bis zu einem Viertel unteroder überschritten werden.
+###### Art. 23 Honorar des unentgeltlichen Vertreters bei Obsiegen
 
-1 Marginalie und Abs. 1 ergänzt durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
-2 Abs. 2 ergänzt durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
-3 Abs. 3 ergänzt durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
+<sup>1</sup> Unterliegt die Gegenpartei, hat der unentgeltliche Vertreter die vollen Parteikosten bei der Gegenpartei einzutreiben.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-5
+<sup>2</sup> Für den nicht gedeckten Teil haftet bis zur Höhe des herabgesetzten Honorars der Staat. Im Ausmass der Entschädigung geht die Forderung auf Ersatz der Parteikosten an den Staat über.
 
-177.410
+###### Art. 24 Anspruch gegenüber dem Mandanten
 
-3
+<sup>1</sup> Der unentgeltliche Vertreter und der amtliche Verteidiger dürfen von ihrem Mandanten kein zusätzliches Honorar fordern.
 
-In der güterrechtlichen Auseinandersetzung und für die Ausarbeitung von Vermögensverträgen zwischen eingetragenen Partnern kann es erhöht werden für Ansprüche von:
-a) über Fr. 250'000.— auf Fr. 300.—;
-b) über Fr. 500'000.— auf Fr. 350.—;
-c) über Fr. 1'000'000.— auf Fr. 400.—.
-4. Unentgeltliche Rechtspflege oder amtliche Verteidigung
-Art. 21 1
-Bei unentgeltlicher Rechtspflege oder amtlicher Verteidigung beträgt das Honorar
-Fr. 170.— je Stunde plus Mehrwertsteuer.
+## B.5. Besondere Bestimmungen
 
-Allgemeiner
-Grundsatz
+###### Art. 25 \* Umfang
 
-Art. 22 2
-1
+<sup>1</sup> Das Honorar im Hauptverfahren schliesst ein:
 
-Das Honorar des unentgeltlichen Vertreters in Ehe-, Familien- und Verwandtschaftssachen und des amtlichen Verteidigers wird grundsätzlich als Pauschale
-bemessen.
+- a) im Zivilprozess die vorprozessualen Bemühungen und das Schlichtungsverfahren;
+- b) im Strafprozess das Untersuchungsverfahren.
 
-Honorarpauschale
+###### Art. 26 Rechtsmittelverfahren
 
-2
+<sup>1</sup> Wird das Honorar nach dem Streitwert oder als Pauschale bemessen, beträgt es für das Rechtsmittelverfahren:
 
-In aussergewöhnlichen Fällen kann das Honorar ausnahmsweise nach Zeitaufwand bemessen werden.
-3
+- a) im schriftlichen Verfahren 20 bis 50%;
+- b) im Verfahren mit mündlicher Verhandlung 40 bis 75%.
 
-Für die unentgeltliche Rechtsberatung in Scheidungssachen, welche zu einer Einigung führt, beträgt das Honorar pauschal Fr. 1'000.— bis Fr. 3'000.—.
-4
+###### Art. 27 Unvollständiger Prozess
 
-Abs. 1 - 3 dieses Artikels gelangen in Angelegenheiten der eingetragenen Partnerschaft und deren Auflösung sinngemäss zur Anwendung.
-Art. 23
-1
+<sup>1</sup> Im ordentlichen Zivilprozess beträgt das Honorar für einen Verfahrensabschnitt: \*
 
-Unterliegt die Gegenpartei, hat der unentgeltliche Vertreter die vollen Parteikosten
-bei der Gegenpartei einzutreiben.
-2
+- a) im Schlichtungsverfahren bis zu einem Fünftel;
+- b) im Schriftenwechsel bis zu drei Vierteln;
+- c) in der mündlichen Verhandlung bis zur Hälfte;
+- d) im Rechtsmittelverfahren mit mündlicher Verhandlung bis zu neun Zehnteln.
 
-Für den nicht gedeckten Teil haftet bis zur Höhe des herabgesetzten Honorars der
-Staat. Im Ausmass der Entschädigung geht die Forderung auf Ersatz der Parteikosten an den Staat über.
+<sup>2</sup> In anderen Verfahren wird das Honorar für einen unvollständigen Prozess angemessen gekürzt.
 
-Honorar des unentgeltlichen
-Vertreters bei
-Obsiegen
+<sup>3</sup> Die Mehrkosten eines Anwaltswechsels trägt der Mandant.
 
-Art. 24
-Der unentgeltliche Vertreter und der amtliche Verteidiger dürfen von ihrem Mandanten kein zusätzliches Honorar fordern.
+###### Art. 28 Barauslagen a) effektiv
 
-1 Abgeändert durch GrRB vom 22. Oktober 2007 (Inkrafttreten: 1. Januar 2008).
-2 Abs. 4 angefügt durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
+<sup>1</sup> Zu den Barauslagen gehören insbesondere die Kosten für Fahrten, Versand, Fernmeldedienstleistungen und notwendige Kopien.
 
-Anspruch gegenüber dem
-Mandanten
+<sup>2</sup> Es können berechnet werden:
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+- a) Fr. 0.30 je Kopie;
+- b) die Kosten des Bahnbillets 1. Klasse;
+- c) Fr. 0.60 je Kilometer für die Benützung eines Personenwagens.
 
-177.410
+<sup>3</sup> Die Kosten für Kopien eigener Eingaben, die Anschaffung von Fachliteratur und die Benützung juristischer Datenbanken werden durch das Honorar abgegolten.
 
-6
+###### Art. 29 b) pauschal
 
-5. Besondere Bestimmungen
-Art. 25
-Umfang
+<sup>1</sup> Versand-, Fernmelde- und Kopierkosten können pauschal mit vier Prozent des Honorars, höchstens aber mit Fr. 1'000.-- berechnet werden.
 
-Das Honorar im Hauptverfahren schliesst ein:
-a) im Zivilprozess die vorprozessualen Bemühungen und das Vermittlungsverfahren;
-b) im Strafprozess das Untersuchungsverfahren.
-Art. 26
+<sup>2</sup> Soweit Untersuchungs- oder Parteiakten einen ausserordentlichen Umfang haben, können zusätzliche Kopierkosten berechnet werden.
 
-Rechtsmittelverfahren
+###### Art. 30 Mehrwertsteuer
 
-Wird das Honorar nach dem Streitwert oder als Pauschale bemessen, beträgt es für
-das Rechtsmittelverfahren:
-a) im schriftlichen Verfahren 20 bis 50 %;
-b) im Verfahren mit mündlicher Verhandlung 40 bis 75 %.
-Art. 27
+<sup>1</sup> Die Mehrwertsteuer wird zum Honorar und den Barauslagen hinzugerechnet.
 
-Unvollständiger
-Prozess
+# C. Übergangs- und Schlussbestimmungen
 
-1
+###### Art. 31 Übergangsbestimmung
 
-Im ordentlichen Zivilprozess beträgt das Honorar für einen Verfahrensabschnitt:
-a) im Vermittlungsverfahren bis zu einem Fünftel;
-b) im Schriftenwechsel bis zu drei Vierteln;
-c) in der mündlichen Verhandlung bis zur Hälfte;
-d) im Rechtsmittelverfahren mit mündlicher Verhandlung bis zu neun Zehnteln.
-2
+<sup>1</sup> Diese Verordnung findet Anwendung für die Instanz, bei der das Verfahren im Zeitpunkt ihres Inkrafttretens anhängig ist.
 
-In anderen Verfahren wird das Honorar für einen unvollständigen Prozess angemessen gekürzt.
-3
+###### Art. 32 \* …
 
-Die Mehrkosten eines Anwaltswechsels trägt der Mandant.
-Art. 28
+###### Art. 33 Inkrafttreten
 
-Barauslagen
-a) effektiv
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
 
-1
+cGS -
 
-Zu den Barauslagen gehören insbesondere die Kosten für Fahrten, Versand,
-Fernmeldedienstleistungen und notwendige Kopien.
-2
+# Änderungstabelle – Nach Beschluss
 
-Es können berechnet werden:
-a) Fr. —.30 je Kopie;
-b) die Kosten des Bahnbillets 1. Klasse;
-c) Fr. —.60 je Kilometer für die Benützung eines Personenwagens.
-3
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 07.10.2002 | 07.10.2002 | Erlass | Erstfassung | - |
+| 23.06.2003 | 23.06.2003 | Erlasstitel | geändert | - |
+| 23.06.2003 | 23.06.2003 | Ingress | geändert | - |
+| 23.06.2003 | 23.06.2003 | Art. 32 | aufgehoben | - |
+| 20.11.2006 | 01.01.2007 | Art. 16 | Titel geändert | - |
+| 20.11.2006 | 01.01.2007 | Art. 16 Abs. 1 | geändert | - |
+| 20.11.2006 | 01.01.2007 | Art. 19 Abs. 2 | geändert | - |
+| 20.11.2006 | 01.01.2007 | Art. 20 Abs. 3 | eingefügt | - |
+| 20.11.2006 | 01.01.2007 | Art. 22 Abs. 4 | eingefügt | - |
+| 22.10.2007 | 01.01.2008 | Art. 21 | Titel geändert | - |
+| 01.12.2014 | 01.12.2014 | Art. 1 Abs. 2 | geändert | - |
+| 01.12.2014 | 01.12.2014 | Art. 9 Abs. 1 | geändert | - |
+| 01.12.2014 | 01.12.2014 | Art. 12 | geändert | - |
+| 01.12.2014 | 01.12.2014 | Art. 19 Abs. 2 | geändert | - |
+| 01.12.2014 | 01.12.2014 | Art. 25 | geändert | - |
+| 01.12.2014 | 01.12.2014 | Art. 27 Abs. 1 | geändert | - |
 
-Die Kosten für Kopien eigener Eingaben, die Anschaffung von Fachliteratur und die
-Benützung juristischer Datenbanken werden durch das Honorar abgegolten.
-Art. 29
-b) pauschal
+# Änderungstabelle – Nach Artikel
 
-1
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 07.10.2002 | 07.10.2002 | Erstfassung | - |
+| Erlasstitel | 23.06.2003 | 23.06.2003 | geändert | - |
+| Ingress | 23.06.2003 | 23.06.2003 | geändert | - |
+| Art. 1 Abs. 2 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 9 Abs. 1 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 12 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 16 | 20.11.2006 | 01.01.2007 | Titel geändert | - |
+| Art. 16 Abs. 1 | 20.11.2006 | 01.01.2007 | geändert | - |
+| Art. 19 Abs. 2 | 20.11.2006 | 01.01.2007 | geändert | - |
+| Art. 19 Abs. 2 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 20 Abs. 3 | 20.11.2006 | 01.01.2007 | eingefügt | - |
+| Art. 21 | 22.10.2007 | 01.01.2008 | Titel geändert | - |
+| Art. 22 Abs. 4 | 20.11.2006 | 01.01.2007 | eingefügt | - |
+| Art. 25 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 27 Abs. 1 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 32 | 23.06.2003 | 23.06.2003 | aufgehoben | - |
 
-Versand-, Fernmelde- und Kopierkosten können pauschal mit vier Prozent des Honorars, höchstens aber mit Fr. 1'000.— berechnet werden.
-2
-
-Soweit Untersuchungs- oder Parteiakten einen ausserordentlichen Umfang haben,
-können zusätzliche Kopierkosten berechnet werden.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-7
-
-177.410
-
-Art. 30
-Die Mehrwertsteuer wird zum Honorar und den Barauslagen hinzugerechnet.
-
-Mehrwertsteuer
-
-C. Übergangs- und Schlussbestimmungen
-
-Art. 31
-Diese Verordnung findet Anwendung für die Instanz, bei der das Verfahren im Zeitpunkt ihres Inkrafttretens anhängig ist.
-
-Übergangsbestimmung
-
-Art. 32 1
-Art. 33
-Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
-
-1 Aufgehoben durch GrRB vom 23. Juni 2003.
-
-Inkrafttreten
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
