@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/615_623_547"
 title: "Ordinanza del 26 gennaio 1972 sul lavoro nelle imprese di trasporti pubblici (Ordinanza concernente la legge sulla durata del lavoro, OLDL)"
 short: "OLDL"
 lang: "it"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20130501-it-pdf-a.pdf"
+version: "2014-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20141201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20141201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul lavoro nelle imprese di trasporti pubblici
 822.211
 
 (Ordinanza concernente la legge sulla durata del lavoro, OLDL)1
-del 26 gennaio 1972 (Stato 1° maggio 2013)
+del 26 gennaio 1972 (Stato 1° dicembre 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 21 e 23 della legge federale dell’8 ottobre 19712
@@ -150,7 +150,7 @@ in tutto il presente testo.
 Nuovo testo giusta il n. I 9 dell’O del 4 nov. 2009 (prima fase della Riforma delle
 ferrovie 2), in vigore dal 1° gen. 2010 (RU 2009 5959).
 
-Ordinanza concernente la legge sulla durata del lavoro
+O concernente la L sulla durata del lavoro
 
 822.211
 
@@ -295,7 +295,7 @@ Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 198
 Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987 (RU 1987 738).
 Introdotto dal n. I dell’O del 11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6077).
 
-Ordinanza concernente la legge sulla durata del lavoro
+O concernente la L sulla durata del lavoro
 
 822.211
 
@@ -444,7 +444,7 @@ Nuovo testo giusta il n. I dell’O del 27 ott. 1993, in vigore dal 1° gen. 199
 Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5093 5403).
 Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5093 5403).
 
-Ordinanza concernente la legge sulla durata del lavoro
+O concernente la L sulla durata del lavoro
 
 822.211
 
@@ -491,8 +491,7 @@ piano di servizio, la durata ininterrotta del lavoro può eccedere le 5 ore.
 compensazione è determinata secondo l’articolo 5 capoverso 2 LDL.
 Art. 8d34
 
-Rapporto tra servizio di picchetto e turno di servizio o giorno
-di lavoro
+Rapporto tra servizio di picchetto e turno di servizio o giorno di lavoro
 
 1 Gli interventi di picchetto non sono considerati far parte del turno di servizio o del
 
@@ -593,7 +592,7 @@ Nuovo testo giusta il n. I dell’O del 2 nov. 2005, in vigore dal 1° dic. 2005
 Abrogata dal n. I dell’O del 2 nov. 2005, con effetto dal 1° dic. 2005 (RU 2005 5039).
 Introdotto dal n. I dell’O del 2 nov. 2005, in vigore dal 1° dic. 2005 (RU 2005 5039).
 
-Ordinanza concernente la legge sulla durata del lavoro
+O concernente la L sulla durata del lavoro
 
 822.211
 
@@ -728,7 +727,7 @@ in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 11 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6077).
 
-Ordinanza concernente la legge sulla durata del lavoro
+O concernente la L sulla durata del lavoro
 
 Art. 12
 
@@ -871,7 +870,7 @@ Nuovo testo giusta il n. I dell’O del 11 nov. 2009, in vigore dal 1° gen. 201
 Introdotto dal n. I dell’O del 11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6077).
 Introdotto dal n. I dell’O del 11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6077).
 
-Ordinanza concernente la legge sulla durata del lavoro
+O concernente la L sulla durata del lavoro
 
 Art. 15
 
@@ -1013,7 +1012,7 @@ riposo domenicali per tutto l’anno.
 Abrogato dal n. I 9 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2),
 con effetto dal 1° gen. 2010 (RU 2009 5959).
 
-Ordinanza concernente la legge sulla durata del lavoro
+O concernente la L sulla durata del lavoro
 
 822.211
 
@@ -1150,7 +1149,7 @@ RS 822.113
 Introdotta dal n. I dell’O del 22 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5093 5403).
 RS 822.111
 
-Ordinanza concernente la legge sulla durata del lavoro
+O concernente la L sulla durata del lavoro
 
 822.211
 
@@ -1248,11 +1247,12 @@ autorizzate dalle autorità di vigilanza.
 VII. Eccezioni
 Art. 2982
 
-Organi di sicurezza delle imprese di trasporto
+Trasporto a manifestazioni sportive
 
 Qualora un organo di sicurezza di cui all’articolo 2 della legge federale del 18 giugno
-201083 sugli organi di sicurezza delle imprese di trasporto pubblico sia impiegato per
-accompagnare treni speciali predisposti per i tifosi di calcio, l’impresa e i rappresentanti dei lavoratori possono convenire per scritto di prolungare:
+201083 sugli organi di sicurezza delle imprese di trasporto pubblico e il personale di
+accompagnamento dei treni siano impiegati nell’ambito di un trasporto a manifestazioni sportive, l’impresa e i rappresentanti dei lavoratori possono convenire per scritto
+di prolungare:
 
 80
 81
@@ -1275,22 +1275,20 @@ c.
 
 al massimo di 5 ore la durata del lavoro ammessa in un singolo turno di servizio secondo l’articolo 4 capoverso 3 LDL; tuttavia, essa non deve eccedere
 72 ore nell’arco di 7 giorni di lavoro consecutivi.
-
 Abrogato dal n. I dell’O del 1° set. 2004, con effetto dal 1° ott. 2004 (RU 2004 4175).
 Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003
 (RU 2002 4228).
-Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° dic. 2011
-(RU 2011 4743).
+Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
+(RU 2014 3261).
 RS 745.2
 
-Ordinanza concernente la legge sulla durata del lavoro
+O concernente la L sulla durata del lavoro
 
 Art. 3084
 
 822.211
 
-Ferrovie a dentiera spiccatamente turistiche,
-teleferiche e funicolari
+Ferrovie a dentiera spiccatamente turistiche, teleferiche e funicolari
 
 1 Con l’assenso dei lavoratori interessati o dei loro rappresentanti, la durata massima
 
@@ -1339,7 +1337,14 @@ servizio, turni di riposo e ripartizione dei giorni di riposo domenicali al mass
 8 giorni di lavoro all’anno. Per tali eccezioni occorre l’assenso dei rappresentanti dei
 lavoratori; esse vanno previamente approvate dall’autorità di vigilanza. In nessun
 caso la durata massima del lavoro può eccedere le 15 ore al giorno.
+Art. 32
 
+Imprese di carrozze letti
+
+1 Agli accompagnatori delle carrozze letti e delle carrozze cuccette non sono appli-
+
+cabili le prescrizioni della LDL su la durata massima del lavoro (art. 4 cpv. 3) e il
+turno di servizio (art. 6).
 84
 85
 
@@ -1350,16 +1355,9 @@ Nuovo testo giusta il n. I dell’O del 2 nov. 2005, in vigore dal 1° dic. 2005
 19
 
 822.211
-Art. 32
 
 Tutela dei lavoratori
 
-Imprese di carrozze letti
-
-1 Agli accompagnatori delle carrozze letti e delle carrozze cuccette non sono appli-
-
-cabili le prescrizioni della LDL su la durata massima del lavoro (art. 4 cpv. 3) e il
-turno di servizio (art. 6).
 2 I piani di servizio degli accompagnatori devono essere adeguati alla circolazione
 
 delle carrozze e sono compilati dall’impresa, con l’assenso della maggioranza dei
@@ -1403,9 +1401,12 @@ sulle commissioni.
 
 quando le circostanze lo esigono. Essa va convocata quando almeno 3 membri lo
 domandano. La presentazione d’una siffatta domanda dev’essere comunicata ai
+membri. L’Ufficio federale dei trasporti presenta un rapporto scritto alla Commissione quando le autorità federali esigono una perizia su un determinato oggetto.89
+
 86
 87
 88
+89
 
 20
 
@@ -1413,12 +1414,12 @@ Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 198
 Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4228).
 [RU 1996 1651, 2000 1157, 2008 5949. RU 2009 6137 n. II 1]. Vedi ora l’O del 25 nov.
 1998 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010.1).
+Introdotto dal n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4175).
 
-Ordinanza concernente la legge sulla durata del lavoro
+O concernente la L sulla durata del lavoro
 
 822.211
 
-membri. L’Ufficio federale dei trasporti presenta un rapporto scritto alla Commissione quando le autorità federali esigono una perizia su un determinato oggetto.89
 4 La Commissione della legge sulla durata del lavoro emana un regolamento ammi-
 
 nistrativo concernente la sua gestione.90
@@ -1445,7 +1446,6 @@ Entrata in vigore
 1 La presente ordinanza entra in vigore il 28 maggio 1972.
 2 e 3 …96
 
-89
 90
 91
 92
@@ -1454,7 +1454,6 @@ Entrata in vigore
 95
 96
 
-Introdotto dal n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4175).
 Introdotto dal n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4175).
 Abrogato dal n. I dell’O del 27 ott. 1993, con effetto dal 1° gen. 1994 (RU 1993 2918).
 [CS 8 155; RU 1951 1075, 1956 1351, 1957 182]
@@ -1467,44 +1466,50 @@ Abrogati dal n. I dell’O del 12 ago. 1981, con effetto dal 1° gen. 1983 (RU 1
 
 Tutela dei lavoratori
 
+822.211
+Appendice A1
+
+Piano di servizio
+
 22
+
+O concernente la L sulla durata del lavoro
 
 822.211
 
-Durata del lavoro. OLDL
+Appendice A2
+
+Piano di servizio
 
 23
 
 822.211
 
-822.211
-
 Tutela dei lavoratori
+
+Appendice B1
+
+Ripartizione del servizio del personale
 
 ∪
 
 24
 
-Durata del lavoro. OLDL
+O concernente la L sulla durata del lavoro
+
+822.211
+
+Appendice C1
+
+Ripartizione del servizio del personale
 
 25
 
-822.211
-
 Tutela dei lavoratori
+
+822.211
+Appendice C2
+
+Ripartizione dei servizi, dei giorni di riposo e delle vacanze
 
 26
-
-822.211
-
-Durata del lavoro. OLDL
-
-27
-
-822.211
-
-Tutela dei lavoratori
-
-28
-
-822.211

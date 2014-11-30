@@ -5,23 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/615_623_547"
 title: "Ordonnance du 26 janvier 1972 sur le travail dans les entreprises de transports publics (Ordonnance relative à la loi sur la durée du travail, OLDT)"
 short: "OLDT"
 lang: "fr"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20130501-fr-pdf-a.pdf"
+version: "2014-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20141201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20141201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
-sur le travail dans les entreprises
-de transports publics
-
 822.211
-
+Ordonnance
+sur le travail dans les entreprises de transports publics
 (Ordonnance relative à la loi sur la durée du travail, OLDT)1
-du 26 janvier 1972 (Etat le 1er mai 2013)
+du 26 janvier 1972 (Etat le 1er décembre 2014)
 
 Le Conseil fédéral suisse,
-vu les art. 21 et 23 de la loi fédérale du 8 octobre 1971 sur le travail
-dans les entreprises de transports publics (…2, LDT)3,4
+vu les art. 21 et 23 de la loi fédérale du 8 octobre 1971 sur le travail dans les
+entreprises de transports publics (…2, LDT)3,4
 vu l’art. 131 de la loi fédérale du 13 juin 1911 sur l’assurance en cas de maladie
 et d’accidents5,
 arrête:
@@ -44,27 +41,27 @@ avec des véhicules routiers.6
 exploitent une telle installation en vertu d’une concession fédérale. Sont réputés
 téléphériques les installations à mouvement de va-et-vient ou à mouvement continu,
 les télésièges, y compris ceux qui sont exploités en hiver comme téléskis, les funiluges, les ascenseurs et les installations de transport analogues.
+
 RO 1972 623
 1
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
+Nouvelle teneur selon le ch. I de l’O du 29 avr. 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
 2
-Expression supprimée par le ch. I 9 de l’O du 4 nov. 2009 (première phase de la réforme
-des chemins de fer 2), avec effet au 1er janv. 2010 (RO 2009 5959).
+Expression supprimée par le ch. I 9 de l’O du 4 nov. 2009 (1e phase de la réforme des
+chemins de fer 2), avec effet au 1er janv. 2010 (RO 2009 5959).
 3
 RS 822.21
 4
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
+Nouvelle teneur selon le ch. I de l’O du 29 avr. 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
 5
-[RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2,
-1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114,
-1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511.
-RO 1995 1328 annexe ch. 1]. Actuellement «LF sur l’assurance-maladie». A l’art. 131,
-abrogé, correspond actuellement l’art. 83 de la LF du 20 mars 1981 sur l’assuranceaccidents (RS 832.20).
+[RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2, 1977 2249
+ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114, 1990 1091,
+1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511. RO 1995 1328 annexe ch. 1].
+Actuellement: LF sur l’assurance-maladie. A l’art. 131, abrogé, correspond actuellement
+l’art. 83 de la LF du 20 mars 1981 sur l’assurance-accidents (RS 832.20).
 6
-Nouvelle teneur selon le ch. I 9 de l’O du 4 nov. 2009 (première phase de la réforme des
-chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
+Nouvelle teneur selon le ch. I 9 de l’O du 4 nov. 2009 (1e phase de la réforme des chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
 
 1
 
@@ -141,13 +138,12 @@ est applicable aux aides privés qui sont occupés par des agences postales.9
 
 Introduit par le ch. I de l’O du 1er oct. 2010, en vigueur depuis le 1er déc. 2010
 (RO 2010 4797).
-Nouvelle expression selon le ch. I 9 de l’O du 4 nov. 2009 (première phase de la réforme
-des chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959). Il a été tenu
+Nouvelle expression selon le ch. I 9 de l’O du 4 nov. 2009 (1e phase de la réforme des
+chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959). Il a été tenu
 compte de cette mod. dans tout le présent texte.
-Nouvelle teneur selon le ch. I 9 de l’O du 4 nov. 2009 (première phase de la réforme des
-chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
+Nouvelle teneur selon le ch. I 9 de l’O du 4 nov. 2009 (1e phase de la réforme des chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
 
-Durée du travail dans les entreprises de transports publics. O
+O relative à la loi sur la durée du travail
 
 822.211
 
@@ -203,10 +199,8 @@ administratifs et techniques qui dépendent de celle-ci et des services accessoi
 13
 14
 
-Nouvelle teneur selon le ch. I 9 de l’O du 4 nov. 2009 (première phase de la réforme des
-chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
-Nouvelle teneur selon le ch. I 9 de l’O du 4 nov. 2009 (première phase de la réforme des
-chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
+Nouvelle teneur selon le ch. I 9 de l’O du 4 nov. 2009 (1e phase de la réforme des chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
+Nouvelle teneur selon le ch. I 9 de l’O du 4 nov. 2009 (1e phase de la réforme des chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
 Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
 (RO 2004 4175).
 Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
@@ -275,16 +269,16 @@ Nouvelle teneur selon le ch. I de l’O du 27 oct. 1993, en vigueur depuis le 1e
 (RO 1993 2918).
 Introduite par le ch. I de l’O du 1er nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4545).
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
+Nouvelle teneur selon le ch. I de l’O du 29 avr. 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
 Introduit par le ch. I de l’O du 27 oct. 1993, en vigueur depuis le 1er janv. 1994
 (RO 1993 2918).
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
+Nouvelle teneur selon le ch. I de l’O du 29 avr. 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
+Nouvelle teneur selon le ch. I de l’O du 29 avr. 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
 
-Durée du travail dans les entreprises de transports publics. O
+O relative à la loi sur la durée du travail
 
 822.211
 
@@ -296,10 +290,10 @@ prestation de service, mais de 40 minutes au plus.21
 quotidienne du travail selon l’art. 4, al. 3, LDT, peut, pour les jours de formation ou
 de formation continue, être prolongée de deux heures au plus au titre du temps de
 déplacement sans prestation de service.22
-6 En cas de dépassement de la durée maximale du travail du fait de la prise en comp-
+6 En cas de dépassement de la durée maximale du travail du fait de la prise en
 
-te des temps de déplacement sans prestation de service, la compensation est réglée
-conformément à l’art. 5, al. 2 de la LDT.23
+compte des temps de déplacement sans prestation de service, la compensation est
+réglée conformément à l’art. 5, al. 2 de la LDT.23
 7 Pour assurer le trafic saisonnier estival du 1er mai au 31 octobre, les entreprises de
 navigation et les représentants des employés peuvent conclure par écrit des conventions permettant de prolonger la durée maximale du travail au sens de l’art. 4, al. 3,
 de la LDT de trois heures au plus par tour de service. Toutefois, sur une durée de
@@ -344,20 +338,19 @@ additionnant les temps de travail accomplis sur une période de 365 jours et en 
 26
 27
 
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
+Nouvelle teneur selon le ch. I de l’O du 29 avr. 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
 Introduit par le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6077).
-Introduit par le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
+Introduit par le ch. I de l’O du 29 avr. 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
-Introduit par le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er déc. 2005 (RO 2005
-5039).
+Introduit par le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er déc. 2005
+(RO 2005 5039).
 Introduit par le ch. I de l’O du 1er nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4545).
 Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 5093 5403).
-Nouvelle teneur selon le ch. I 9 de l’O du 4 nov. 2009 (première phase de la réforme des
-chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
+Nouvelle teneur selon le ch. I 9 de l’O du 4 nov. 2009 (1e phase de la réforme des chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
 
 5
 
@@ -429,14 +422,14 @@ de travail ou de présence planifié, l’employé est à disposition pour d’�
 
 6
 
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
+Nouvelle teneur selon le ch. I de l’O du 29 avr. 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
 Nouvelle teneur selon le ch. I de l’O du 27 oct. 1993, en vigueur depuis le 1er janv. 1994
 (RO 1993 2918).
 Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 5093 5403).
 
-Durée du travail dans les entreprises de transports publics. O
+O relative à la loi sur la durée du travail
 
 822.211
 
@@ -516,8 +509,8 @@ durant le service de piquet, la compensation est régie par l’art. 5, al. 2, d
 
 Art. 8d33
 
-Rapport entre les interventions du service de piquet et les tours
-de service ou les jours de travail
+Rapport entre les interventions du service de piquet et les tours de
+service ou les jours de travail
 
 1 Les interventions du service de piquet ne sont pas considérées comme faisant
 
@@ -553,11 +546,9 @@ ment d’au moins 25 %.
 
 indemnisés en espèces que pour 300 heures de travail supplémentaire au maximum
 dans l’année civile.37
-6 Les
+6 Les conducteurs de véhicules à moteur qui sont occupés dans une entreprise con-
 
-conducteurs de véhicules à moteur qui sont occupés dans une entreprise
-concessionnaire d’automobiles (sans les services de transports en commun locaux et
-
+cessionnaire d’automobiles (sans les services de transports en commun locaux et
 33
 34
 35
@@ -570,14 +561,13 @@ Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er déc. 
 (RO 2008 5093 5403).
 Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 5093 5403).
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
+Nouvelle teneur selon le ch. I de l’O du 29 avr. 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
+Nouvelle teneur selon le ch. I de l’O du 29 avr. 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
-Nouvelle teneur selon le ch. I 9 de l’O du 4 nov. 2009 (première phase de la réforme des
-chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
+Nouvelle teneur selon le ch. I 9 de l’O du 4 nov. 2009 (1e phase de la réforme des chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
 
-Durée du travail dans les entreprises de transports publics. O
+O relative à la loi sur la durée du travail
 
 822.211
 
@@ -638,8 +628,7 @@ dans les petites entreprises, pour assurer des courses indispensables du matin
 et du soir. Sont considérées comme petites entreprises celles qui, dans le service public de lignes, n’occupent pas plus de trois travailleurs pendant toute
 l’année pour le service du roulement;
 
-Nouvelle teneur selon le ch. I 9 de l’O du 4 nov. 2009 (première phase de la réforme des
-chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
+Nouvelle teneur selon le ch. I 9 de l’O du 4 nov. 2009 (1e phase de la réforme des chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
 Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er déc. 2005
 (RO 2005 5039).
 Abrogée par le ch. I de l’O du 2 nov. 2005, avec effet au 1er déc. 2005 (RO 2005 5039).
@@ -663,8 +652,7 @@ e.
 
 3bis Les entreprises d’automobiles concessionnaires, à l’exception des services de
 
-transports en commun locaux et suburbains, et les entreprises d’automobiles
-conformément à l’art. 1, al. 1, let. f, LDT peuvent porter la durée du tour de service,
+transports en commun locaux et suburbains, et les entreprises d’automobiles conformément à l’art. 1, al. 1, let. f, LDT peuvent porter la durée du tour de service,
 moyennant l’accord des travailleurs concernés ou de leurs représentants, une fois à
 quatorze heures entre deux jours sans service, pour autant qu’elle ne dépasse pas une
 moyenne de douze heures par jour sur 28 jours et que le travailleur concerné soit
@@ -708,10 +696,9 @@ cinq heures.47
 
 10
 
-Nouvelle teneur selon le ch. I 9 de l’O du 4 nov. 2009 (première phase de la réforme des
-chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
-Abrogée par le ch. I 9 de l’O du 4 nov. 2009 (première phase de la réforme des chemins
-de fer 2), avec effet au 1er janv. 2010 (RO 2009 5959).
+Nouvelle teneur selon le ch. I 9 de l’O du 4 nov. 2009 (1e phase de la réforme des chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
+Abrogée par le ch. I 9 de l’O du 4 nov. 2009 (1e phase de la réforme des chemins de fer
+2), avec effet au 1er janv. 2010 (RO 2009 5959).
 Introduit par le ch. I de l’O du 1er oct. 2010, en vigueur depuis le 1er déc. 2010
 (RO 2010 4797).
 Introduit par le ch. I de l’O du 1er nov. 2006, en vigueur depuis le 1er janv. 2007
@@ -719,7 +706,7 @@ Introduit par le ch. I de l’O du 1er nov. 2006, en vigueur depuis le 1er janv.
 Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6077).
 
-Durée du travail dans les entreprises de transports publics. O
+O relative à la loi sur la durée du travail
 
 822.211
 
@@ -781,8 +768,8 @@ repos moyen.
 
 Introduit par le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6077).
-Nouvelle expression selon le ch. I 9 de l’O du 4 nov. 2009 (première phase de la réforme
-des chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959). Il a été tenu
+Nouvelle expression selon le ch. I 9 de l’O du 4 nov. 2009 (1e phase de la réforme des
+chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959). Il a été tenu
 compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6077).
@@ -859,7 +846,7 @@ Introduit par le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er déc. 2
 Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 5093 5403).
 
-Durée du travail dans les entreprises de transports publics. O
+O relative à la loi sur la durée du travail
 
 822.211
 
@@ -956,8 +943,7 @@ sont accordés.
 
 concessionnaires (sauf les entreprises de transport local et de banlieue) peuvent
 exceptionnellement réduire le nombre de jours de repos à trois jours, dont un
-dimanche de repos. Lorsque le trafic est important à certaines saisons, ces entreprises et les entreprises de navigation peuvent en outre, à titre exceptionnel, prolonger
-de sept jours les intervalles fixés à l’al. 2.59
+dimanche de repos. Lorsque le trafic est important à certaines saisons, ces entreprises et les entreprises de navigation peuvent en outre, à titre exceptionnel, prolonger de sept jours les intervalles fixés à l’al. 2.59
 6 Dans les entreprises de chemins de fer, il est aussi admis, avec l’assentiment des
 
 travailleurs ou de leurs représentants, de prolonger de sept jours l’intervalle entre
@@ -992,7 +978,7 @@ Nouvelle teneur de la phrase selon le ch. I de l’O du 1er sept. 2004, en vigue
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2013, en vigueur depuis le 1er mai 2013
 (RO 2013 1031).
 
-Durée du travail dans les entreprises de transports publics. O
+O relative à la loi sur la durée du travail
 
 Art. 17
 
@@ -1067,8 +1053,8 @@ tition annuelle selon l’al. 2, on établira une répartition mensuelle selon l
 Dans ces cas, on communiquera à chaque travailleur, avant le début de l’année
 60
 
-Abrogé par le ch. I 9 de l’O du 4 nov. 2009 (première phase de la réforme des chemins de
-fer 2), avec effet au 1er janv. 2010 (RO 2009 5959).
+Abrogé par le ch. I 9 de l’O du 4 nov. 2009 (1e phase de la réforme des chemins de fer 2),
+avec effet au 1er janv. 2010 (RO 2009 5959).
 
 15
 
@@ -1135,7 +1121,7 @@ RS 822.11
 Nouvelle teneur selon le ch. I de l’O du 24 sept. 1984, en vigueur depuis le
 1er juil. 1984 (RO 1984 1045).
 
-Durée du travail dans les entreprises de transports publics. O
+O relative à la loi sur la durée du travail
 
 Art. 22
 
@@ -1190,14 +1176,13 @@ ses art. 81 à 87, ainsi qu’aux ordonnances concernant la prévention des acci
 65
 66
 
-Nouvelle teneur selon le ch. 6 de l’appendice 3 à l’O du 11 sept. 1996 sur le service civil,
-en vigueur depuis le 1er oct. 1996 (RO 1996 2685).
-Nouvelle teneur selon le ch. 6 de l’appendice 3 à l’O du 11 sept. 1996 sur le service civil,
-en vigueur depuis le 1er oct. 1996 (RO 1996 2685).
+Nouvelle teneur selon le ch. 6 de l’app. 3 à l’O du 11 sept. 1996 sur le service civil, en
+vigueur depuis le 1er oct. 1996 (RO 1996 2685).
+Nouvelle teneur selon le ch. 6 de l’app. 3 à l’O du 11 sept. 1996 sur le service civil, en
+vigueur depuis le 1er oct. 1996 (RO 1996 2685).
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 5093 5403).
-Nouvelle teneur selon l’art. 106 al. 2 de l’O du 19 déc. 1983 sur la prévention des
-accidents, en vigueur depuis le 1er janv. 1984 (RO 1983 1968).
+Nouvelle teneur selon l’art. 106 al. 2 de l’O du 19 déc. 1983 sur la prévention des accidents, en vigueur depuis le 1er janv. 1984 (RO 1983 1968).
 
 17
 
@@ -1267,7 +1252,7 @@ Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
-Durée du travail dans les entreprises de transports publics. O
+O relative à la loi sur la durée du travail
 
 822.211
 
@@ -1312,10 +1297,10 @@ Les entreprises sont tenues de porter à la connaissance des travailleurs les d�
 79
 80
 
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
+Nouvelle teneur selon le ch. I de l’O du 29 avr. 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
-Abrogé par le ch. I 9 de l’O du 4 nov. 2009 (première phase de la réforme des chemins de
-fer 2), avec effet au 1er janv. 2010 (RO 2009 5959).
+Abrogé par le ch. I 9 de l’O du 4 nov. 2009 (1e phase de la réforme des chemins de fer 2),
+avec effet au 1er janv. 2010 (RO 2009 5959).
 Abrogé par le ch. I de l’O du 1er sept. 2004, avec effet au 1er oct. 2004 (RO 2004 4175).
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4228).
@@ -1328,9 +1313,13 @@ Protection des travailleurs
 
 VII. Dispositions d’exception
 Art. 2981
-Les entreprises et les représentants des employés peuvent convenir par écrit, pour
-l’accompagnement des trains spéciaux pour les supporters de football, de dépassements du temps de travail des organes de sécurité visés à l’art. 2 de la loi fédérale du
-18 juin 2010 sur les organes de sécurité des entreprises de transport publics82:
+
+Transport de personnes à des manifestations sportives
+
+Les entreprises et les représentants des employés peuvent convenir par écrit des
+dépassements suivants du temps de travail des organes de sécurité visés à l’art. 2 de
+la loi fédérale du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics82 et du personnel d’accompagnement pour le transport de personnes à
+des manifestations sportives:
 a.
 
 de deux heures au plus pour les tours de service à des jours isolés conformément à l’art. 6, al. 1, 2e phrase, LDT;
@@ -1381,24 +1370,25 @@ heures au plus. La prolongation doit être conclue au préalable et par écrit a
 représentants des travailleurs. Cette réglementation exceptionnelle ne peut pas être
 appliquée deux saisons de suite au personnel concerné par la convention. L’al. 1 et
 l’art. 11, al. 1, ne sont pas applicables au tour de service concerné; l’al. 2, let. a et b,
-n’est pas applicable à la saison concernée. La durée maximale du travail ne doit pas
-dépasser 72 heures pendant sept jours de travail consécutifs.
+
 81
 82
 83
 
 20
 
-Nouvelle teneur selon le ch. 1 de l’O du 19 oct. 2011, en vigueur depuis le 1er déc. 2011
-(RO 2011 4743).
+Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3261).
 RS 745.2
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2013, en vigueur depuis le 1er mai 2013
 (RO 2013 1031).
 
-Durée du travail dans les entreprises de transports publics. O
+O relative à la loi sur la durée du travail
 
 822.211
 
+n’est pas applicable à la saison concernée. La durée maximale du travail ne doit pas
+dépasser 72 heures pendant sept jours de travail consécutifs.
 4 Afin de faire face à des conditions extraordinaires, des dérogations aux disposi-
 
 tions de la LDT et de la présente ordonnance concernant la durée du travail, les tours
@@ -1446,7 +1436,6 @@ dans les trains
 1 Pour le personnel roulant (personnel de cuisine, du service et auxiliaire), la durée
 
 maximum du travail quotidien peut être portée à treize heures, à condition que la
-
 84
 
 Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er déc. 2005
@@ -1505,7 +1494,7 @@ res sont abrogées, notamment les ordonnances I91 et II92 du 12 août 1921 conce
 
 22
 
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
+Nouvelle teneur selon le ch. I de l’O du 29 avr. 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4228).
@@ -1517,7 +1506,7 @@ Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct.
 (RO 2004 4175).
 Abrogé par le ch. I de l’O du 27 oct. 1993, avec effet au 1er janv. 1994 (RO 1993 2918).
 
-Durée du travail dans les entreprises de transports publics. O
+O relative à la loi sur la durée du travail
 
 822.211
 
@@ -1549,15 +1538,21 @@ Abrogés par le ch. I de l’O du 12 août 1981, avec effet au 1er janv. 1983 (R
 
 Protection des travailleurs
 
+822.211
+Annexe A1
+
+Tableau de service
+
 24
 
-822.211
+O relative à la loi sur la durée du travail
 
-Durée du travail dans les entreprises de transports publics. O
+822.211
+Annexe A2
+
+Plan de service
 
 25
-
-822.211
 
 822.211
 
@@ -1565,18 +1560,26 @@ Protection des travailleurs
 
 Annexe B
 
+Répartition du service du personnel
+
 ∪
 
 26
 
-Durée du travail dans les entreprises de transports publics. O
+O relative à la loi sur la durée du travail
+
+822.211
+Annexe C1
+
+Répartition du service du personnel
 
 27
 
-822.211
-
 Protection des travailleurs
 
-28
-
 822.211
+Annexe C2
+
+Répartition des services, des jours de repos et des vacances
+
+28
