@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "521.10"
 title: "Règlement d'exécution de la loi d'application de la législation fédérale sur la protection de la population et sur la protection civile"
 lang: "fr"
-version: "2014-03-24"
-source: "https://www.lexfind.ch/tolv/54030/fr"
+version: "2014-12-01"
+source: "https://www.lexfind.ch/tolv/54032/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10159"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ de la loi d'application de la législation fédérale sur la
 protection de la population et sur la protection civile
 
 Etat au
-24 mars 2014
+er
+1 décembre 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi d'application de la législation fédérale sur la protection de la population
@@ -626,38 +627,43 @@ le propriétaire.
 Communes
 autonomes
 
-Art. 65 Pour les communes qui disposent de moyens de contrôle suffisants
-au sens de la loi cantonale sur les constructions, du 25 mars 199612), leur
-service d'urbanisme agit en lieu et place du service de l'aménagement du
-territoire.
+Art. 6512) Pour les communes qui disposent de moyens de contrôle suffisants
+au sens de la loi cantonale sur les constructions (LConstr.), du 25 mars
+199613), leur service d'urbanisme agit en lieu et place du service de
+l'aménagement du territoire.
 
 Emoluments
 
 Art. 66 1Le service fixe les émoluments dus dans le cas prévu à l'article 64 du
 présent règlement, conformément à l'article 3 de l'arrêté d'exécution de la loi
-concernant les émoluments, du 7 janvier 192113).
+concernant les émoluments, du 7 janvier 192114).
 2
 
 Les contrôles subséquents de conformité des abris privés sont aussi sujets à
 émoluments.
-Permis de
-construire
-
-Art. 67 Aucun permis de construire ne peut être délivré en vertu de la loi
-cantonale sur les constructions, du 25 mars 1996, avant que la procédure fixée
-aux articles 63 et 64 du présent règlement ait été respectée.
 
 11)
 
 RSN 720.1
-RSN 720.0
+er
+Teneur selon A du 12 novembre 2014 (RSN 720.1; FO 2014 N° 46) avec effet au 1
+décembre 2014
 13)
+RSN 720.0
+14)
 RSN 152.150.10
 12)
 
 8
 
 521.10
+Permis de
+construire
+
+Art. 6715) Aucun permis de construire ne peut être délivré en vertu de la loi
+cantonale sur les constructions (LConstr.), du 25 mars 1996, avant que la
+procédure fixée aux articles 63 et 64 du présent règlement ait été respectée.
+
 Section 9: Dispositions financières
 Clé de répartition
 
@@ -719,6 +725,16 @@ Art. 76 Lors de l'établissement du tableau annuel des cours, le service fixe
 les besoins en instructeur-trice-s professionnel-le-s mis-es à disposition par les
 OPC.
 
+15)
+
+Teneur selon A du 12 novembre 2014 (RSN 720.1; FO 2014 N° 46) avec effet au 1
+décembre 2014
+
+er
+
+9
+
+521.10
 CHAPITRE 4
 Dispositions finales
 Dispositions
@@ -726,21 +742,14 @@ abrogées
 
 Art. 77 Sont abrogés dès l'entrée en vigueur du présent arrêté:
 a) l'arrêté d'application de la loi d'exécution de la législation fédérale sur la
-protection civile, du 22 janvier 199714);
-
-14)
-
-FO 1997 N° 8
-
-9
-
-521.10
+protection civile, du 22 janvier 199716);
 b) l'arrêté concernant le regroupement des communes et les formations
 d'intervention de la protection civile en cas d'urgence, du 14 décembre
-199815);
+199817);
 c) l'arrêté relatif à la création d'une organisation d'intervention et de conduite
 en cas de catastrophe et dans des situations extraordinaires, du 30
-novembre 199816).
+novembre 199818).
+
 Entrée en vigueur
 et publication
 
@@ -751,13 +760,15 @@ entre en vigueur le 1er juin 2005.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-15)
 16)
 
-10
-
+FO 1997 N° 8
 FO 1998 N° 97
+18)
 FO 1998 N° 93
+17)
+
+10
 
 521.10
 REGLEMENT D'EXECUTION DE LA LOI D'APPLICATION
