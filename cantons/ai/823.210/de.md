@@ -3,146 +3,138 @@ jurisdiction: "AI"
 number: "823.210"
 title: "Verordnung über die Errichtung von Einigungsstellen"
 lang: "de"
-version: "2004-10-25"
-source: "https://www.lexfind.ch/tolv/187803/de"
+version: "2014-12-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/823.210/versions/1571/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1256"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-1
+823.210
 
-881
+Verordnung über die Errichtung von Einigungsstellen \*
 
-Verordnung
-über die Errichtung von Einigungsstellen
-vom 3. Juni 19181
+vom 03.06.1918 (Stand 01.12.2014)
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872 und
-das Bundesgesetz betreffend die Arbeit in den Fabriken vom 18. Juni 1914,2
+
+gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872 und das Bundesgesetz betreffend die Arbeit in den Fabriken vom 18. Juni 1914, \*
+
 verordnet:
-l. Allgemeine Bestimmungen
-Art. 13
-1
 
-Zwecks Vermittlung bei Kollektivstreitigkeiten zwischen Arbeitgebern und Arbeitnehmern über das Arbeitsverhältnis, sowie über die Auslegung und Ausführung von
-Gesamtarbeits- und Normalarbeitsverträgen wird eine kantonale Einigungsstelle
-errichtet.
-2
+# l. Allgemeine Bestimmungen
 
-Als Kollektivstreitigkeiten im Sinne dieser Verordnung gelten Streitigkeiten zwischen
-wenigstens einem Inhaber eines im Kanton Appenzell I. Rh. gelegenen industriellen,
-gewerblichen oder landwirtschaftlichen Betriebes und mindestens fünf Arbeitnehmern oder Arbeitnehmerinnen.
-3
+###### Art. 1
 
-Die Standeskommission ist ermächtigt, die Durchführung des Einigungsverfahrens
-auch dann anzuordnen, wenn weniger als fünf Arbeitnehmer am Streite beteiligt sind.
-Art. 2
-Die kantonale Einigungsstelle ist bei Kollektivstreitigkeiten zivilrechtlicher Natur nur
-dann zuständig, wenn beide Parteien das Einigungsamt als Vermittlungsstelle oder
-als Schiedsgericht anrufen.
-Art. 34
-1
+<sup>1</sup> Zwecks Vermittlung bei Kollektivstreitigkeiten zwischen Arbeitgebern[^1] und Arbeitnehmern über das Arbeitsverhältnis, sowie über die Auslegung und Ausführung von Gesamtarbeits- und Normalarbeitsverträgen wird eine kantonale Einigungsstelle errichtet. \*
 
-Wenn Arbeitgeber und Arbeitnehmer der gleichen Berufsgruppen freiwillige Einigungsstellen errichten, treten diese für die Beteiligten an Stelle der amtlichen Tätigkeit.
-1 Mit Revisionen vom 30. November 1959 und 25. Oktober 2004.
-2 Titel und Ingress abgeändert durch GrRB vom 25. Oktober 2004.
-3 Ergänzt (Abs. 4) durch GrRB vom 30. November 1959 . Abgeändert (Abs. 1) und aufgehoben
-(Abs. 4) durch GrRB vom 25. Oktober 2004.
-4 Abgeändert (Abs. 2) durch GrRB vom 25. Oktober 2004.
+<sup>2</sup> Als Kollektivstreitigkeiten im Sinne dieser Verordnung gelten Streitigkeiten zwischen wenigstens einem Inhaber eines im Kanton Appenzell I. Rh. gelegenen industriellen, gewerblichen oder landwirtschaftlichen Betriebes und mindestens fünf Arbeitnehmern oder Arbeitnehmerinnen.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+<sup>3</sup> Die Standeskommission ist ermächtigt, die Durchführung des Einigungsverfahrens auch dann anzuordnen, wenn weniger als fünf Arbeitnehmer am Streite beteiligt sind.
 
-881
+<sup>4</sup> … \*
 
-2
+###### Art. 2
 
-2
+<sup>1</sup> Die kantonale Einigungsstelle ist bei Kollektivstreitigkeiten zivilrechtlicher Natur nur dann zuständig, wenn beide Parteien das Einigungsamt als Vermittlungsstelle oder als Schiedsgericht anrufen.
 
-Die Parteien sind verpflichtet, der Standeskommission ihre freiwilligen Einigungsstellen und die für sie geltenden Vorschriften anzuzeigen. Die Standeskommission
-ist über die Resultate der Tätigkeit der freiwilligen Einigungsstellen von Fall zu Fall
-zu unterrichten.
-Art. 4
-Die kantonale Einigungsstelle schreitet ein, wenn eine Behörde oder Beteiligte es
-verlangen, oder von sich aus, sofern eine gütliche Beilegung durch die Parteien
-selbst nicht innert kurzer Zeit erfolgt.
-Art. 5
-1
+###### Art. 3
 
-Die kantonale Einigungsstelle versucht, auf dem Wege der Vermittlung eine Verständigung herbeizuführen. Kommt eine Vermittlung nicht zustande, so fällt die Einigungsstelle:
-a) auf Verlangen beider Parteien einen rechtsverbindlichen Schiedsspruch oder
-b) auf Verlangen einer Partei oder der Standeskommission einen Schiedsspruch
-ohne Rechtsverbindlichkeit.
-2
+<sup>1</sup> Wenn Arbeitgeber und Arbeitnehmer der gleichen Berufsgruppen freiwillige Einigungsstellen errichten, treten diese für die Beteiligten an Stelle der amtlichen Tätigkeit.
 
-Die kantonale Einigungsstelle hat der Standeskommission über die Tätigkeit von
-Fall zu Fall Bericht zu erstatten.
-II. Organisation
-Art. 6
-1
+<sup>2</sup> Die Parteien sind verpflichtet, der Standeskommission ihre freiwilligen Einigungsstellen und die für sie geltenden Vorschriften anzuzeigen. Die Standeskommission ist über die Resultate der Tätigkeit der freiwilligen Einigungsstellen von Fall zu Fall zu unterrichten. \*
 
-Die kantonale Einigungsstelle besteht aus einer Kommission von drei bis fünf Mitgliedern und einem Aktuar; letzterer hat nur beratende Stimme.
-2
+###### Art. 4
 
-Die Standeskommission wählt auf die Amtsdauer von drei Jahren den Präsidenten
-als ständiges Mitglied und für die gleiche Amtsdauer einen Aktuar. Für beide bestellt
-die Standeskommission Ersatzmänner.
-3
+<sup>1</sup> Die kantonale Einigungsstelle schreitet ein, wenn eine Behörde oder Beteiligte es verlangen, oder von sich aus, sofern eine gütliche Beilegung durch die Parteien selbst nicht innert kurzer Zeit erfolgt.
 
-Die andern zwei bis vier Mitglieder der Einigungsstelle werden von der Standeskommission von Fall zu Fall, nach Anhörung der Wünsche der streitenden Parteien,
-gewählt, je zur Hälfte aus am Streite unbeteiligten Arbeitgebern und Arbeitnehmern.
-4
+###### Art. 5
 
-Der Präsident der Einigungsstelle ist befugt, das Vermittlungsverfahren vorerst allein durchzuführen oder auf Verlangen beider Parteien einen rechtsverbindlichen
-Schiedsspruch zu fällen.
-Art. 7
-1
+<sup>1</sup> Die kantonale Einigungsstelle versucht, auf dem Wege der Vermittlung eine Verständigung herbeizuführen. Kommt eine Vermittlung nicht zustande, so fällt die Einigungsstelle:
 
-Die Kosten des Verfahrens trägt der Kanton, die Kosten der Parteivertretung jede
-Partei selbst.
-2
+- a) auf Verlangen beider Parteien einen rechtsverbindlichen Schiedsspruch oder
+- b) auf Verlangen einer Partei oder der Standeskommission einen Schiedsspruch ohne Rechtsverbindlichkeit.
 
-Die Standeskommission setzt die Entschädigung für die Funktionäre der Einigungsstelle fest.
+<sup>2</sup> Die kantonale Einigungsstelle hat der Standeskommission über die Tätigkeit von Fall zu Fall Bericht zu erstatten.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-3
+# II. Organisation
 
-881
+###### Art. 6
 
-Art. 81
-Das Einigungsamt fällt die Bussen für Nichterscheinen, Nichtverhandeln, Nichtauskunfterteilen, überhaupt für ungebührliches Betragen im Verkehr mit der Einigungsstelle.
-III. Verfahren
-Art. 92
-1
+<sup>1</sup> Die kantonale Einigungsstelle besteht aus einer Kommission von drei bis fünf Mitgliedern und einem Aktuar; letzterer hat nur beratende Stimme.
 
-Die Einigungsstelle handelt im Rahmen dieser Verordnung nach freiem Ermessen.
-Sie ist nicht an die Parteibegehren gebunden.
-2
+<sup>2</sup> Die Standeskommission wählt auf die Amtsdauer von drei Jahren den Präsidenten als ständiges Mitglied und für die gleiche Amtsdauer einen Aktuar. Für beide bestellt die Standeskommission Ersatzmänner.
 
-Die Verhandlungen sollen in der Regel binnen längstens acht Tagen zu Ende geführt sein.
-3
+<sup>3</sup> Die andern zwei bis vier Mitglieder der Einigungsstelle werden von der Standeskommission von Fall zu Fall, nach Anhörung der Wünsche der streitenden Parteien, gewählt, je zur Hälfte aus am Streite unbeteiligten Arbeitgebern und Arbeitnehmern.
 
-Betreffend Ausstand von Mitgliedern gelten die Bestimmungen des Gerichtsorganisationsgesetzes vom 25. April 1999 (GOG) sinngemäss.
-4
+<sup>4</sup> Der Präsident der Einigungsstelle ist befugt, das Vermittlungsverfahren vorerst allein durchzuführen oder auf Verlangen beider Parteien einen rechtsverbindlichen Schiedsspruch zu fällen.
 
-Wenn die Verhandlungen nicht öffentlich sind, ist über dieselben von den Mitgliedern
-der Einigungsstelle das Amtsgeheimnis zu wahren. Der Einigungsstelle steht es zu,
-über den Verlauf der Verhandlungen öffentliche Mitteilungen zu machen.
-5
+###### Art. 7
 
-Wenn ein Vermittlungsgesuch gescheitert ist oder nach erlassenem Schiedsspruch
-eine Kollektivstreitigkeit weiterdauert, kann die Einigungsstelle die Verhandlungen
-jederzeit wieder aufnehmen.
-6
+<sup>1</sup> Die Kosten des Verfahrens trägt der Kanton, die Kosten der Parteivertretung jede Partei selbst.
 
-Nichtigkeitsbeschwerden gegen das Verfahren sowie Bussenverfügungen sind
-innert 30 Tagen beim Kantonsgericht anzubringen, welches endgültig entscheidet.
-Gegen den materiellen Inhalt der Schiedssprüche ist kein Rechtsmittel zulässig
-IV. Schlussbestimmung
-Art. 103
-Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
-Vom Bundesrat genehmigt am: 4. Januar 1923.
+<sup>2</sup> Die Standeskommission setzt die Entschädigung für die Funktionäre der Einigungsstelle fest.
 
-1 Abgeändert durch GrRB vom 25. Oktober 2004.
-2 Abgeändert (Abs. 3 und 6) durch GrRB vom 25. Oktober 2004.
-3 Abgeändert durch GrRB vom 25. Oktober 2004.
+###### Art. 8 \*
+
+<sup>1</sup> Das Einigungsamt fällt die Bussen für Nichterscheinen, Nichtverhandeln, Nichtauskunfterteilen, überhaupt für ungebührliches Betragen im Verkehr mit der Einigungsstelle.
+
+# III. Verfahren
+
+###### Art. 9
+
+<sup>1</sup> Die Einigungsstelle handelt im Rahmen dieser Verordnung nach freiem Ermessen. Sie ist nicht an die Parteibegehren gebunden.
+
+<sup>2</sup> Die Verhandlungen sollen in der Regel binnen längstens acht Tagen zu Ende geführt sein.
+
+<sup>3</sup> Betreffend Ausstand von Mitgliedern gelten die Bestimmungen des Gerichtsorganisationsgesetzes vom 25. April 2010 (GOG) sinngemäss. \*
+
+<sup>4</sup> Wenn die Verhandlungen nicht öffentlich sind, ist über dieselben von den Mitgliedern der Einigungsstelle das Amtsgeheimnis zu wahren. Der Einigungsstelle steht es zu, über den Verlauf der Verhandlungen öffentliche Mitteilungen zu machen.
+
+<sup>5</sup> Wenn ein Vermittlungsgesuch gescheitert ist oder nach erlassenem Schiedsspruch eine Kollektivstreitigkeit weiterdauert, kann die Einigungsstelle die Verhandlungen jederzeit wieder aufnehmen.
+
+<sup>6</sup> Nichtigkeitsbeschwerden gegen das Verfahren sowie Bussenverfügungen sind innert 30 Tagen beim Kantonsgericht anzubringen, welches endgültig entscheidet. Gegen den materiellen Inhalt der Schiedssprüche ist kein Rechtsmittel zulässig \*
+
+# IV. Schlussbestimmung
+
+###### Art. 10 \*
+
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.[^2]
+
+cGS 25.10.2004
+
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 03.06.1918 | 03.06.1918 | Erlass | Erstfassung | 25.10.2004 |
+| 30.11.1959 | 30.11.1959 | Art. 1 Abs. 4 | eingefügt | - |
+| 25.10.2004 | 25.10.2004 | Erlasstitel | geändert | - |
+| 25.10.2004 | 25.10.2004 | Ingress | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 1 Abs. 1 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 1 Abs. 4 | aufgehoben | - |
+| 25.10.2004 | 25.10.2004 | Art. 3 Abs. 2 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 8 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 9 Abs. 3 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 9 Abs. 6 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 10 | geändert | - |
+| 01.12.2014 | 01.12.2014 | Art. 9 Abs. 3 | geändert | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 03.06.1918 | 03.06.1918 | Erstfassung | 25.10.2004 |
+| Erlasstitel | 25.10.2004 | 25.10.2004 | geändert | - |
+| Ingress | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 1 Abs. 1 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 1 Abs. 4 | 30.11.1959 | 30.11.1959 | eingefügt | - |
+| Art. 1 Abs. 4 | 25.10.2004 | 25.10.2004 | aufgehoben | - |
+| Art. 3 Abs. 2 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 8 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 9 Abs. 3 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 9 Abs. 3 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 9 Abs. 6 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 10 | 25.10.2004 | 25.10.2004 | geändert | - |
+
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+[^2]: Vom Bundesrat genehmigt am 4. Januar 1923.
