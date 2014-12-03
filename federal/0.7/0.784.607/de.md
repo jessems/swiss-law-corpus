@@ -4,8 +4,8 @@ sr: "0.784.607"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926"
 title: "Übereinkommen vom 3. September 1976 über die Internationale Organisation für mobile Satellitenkommunikation (mit Anhang und Betriebsvereinbarung samt Anhang)"
 lang: "de"
-version: "2013-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20130531/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20130531-de-pdf-a.pdf"
+version: "2014-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20141204/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20141204-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 16. Dezember 19883
 Schweizerische Beitrittsurkunde hinterlegt am 17. Mai 1989
 In Kraft getreten für die Schweiz am 17. Mai 1989
 
-(Stand am 31. Mai 2013)
+(Stand am 4. Dezember 2014)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anbetracht des in der Entschliessung 1721 (XVI) der Generalversammlung der
@@ -83,6 +83,7 @@ in Bekräftigung der Tatsache, dass ein Bedarf an zwischenstaatlicher Aufsicht
 besteht um sicherzustellen, dass das Unternehmen die Verpflichtungen hinsichtlich
 der Bereitstellung von Diensten für das Weltweite Seenot- und Sicherheitsfunksystem GMDSS erfüllt und die anderen grundlegenden Prinzipien einhält,
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Begriffsbestimmungen
@@ -106,6 +107,10 @@ c)
 «Vertragspartei» bezeichnet einen Staat, für den dieses Übereinkommen in
 Kraft getreten ist.
 
+Internationale Organisation für mobile Satellitenkommunikation. Übereink.
+
+0.784.607
+
 d)
 
 «Vereinbarung über öffentliche Dienstleistungen» bezeichnet die von der
@@ -115,11 +120,7 @@ e)
 
 «GMDSS» bezeichnet das von der Internationalen Seeschifffahrts-Organisation errichtete weltweite Seenot- und Sicherheitsfunksystem.
 
-Internationale Organisation für mobile Satellitenkommunikation
-
 Art. 2
-
-0.784.607
 
 Gründung der Organisation
 
@@ -169,7 +170,13 @@ Einhaltung der in Artikel 3 festgelegten grundlegenden Prinzipien durch das Unte
 befindet, ergreift geeignete, ihren nationalen Gesetzen entsprechende Massnahmen,
 die erforderlich sind, um es dem Unternehmen zu ermöglichen, weiterhin GMDSSDienste bereitzustellen und die anderen, in Artikel 3 aufgeführten grundlegenden
 Prinzipien zu beachten.
+
+3
+
+0.784.607
 Art. 5
+
+Fernmeldeverkehr
 
 Struktur
 
@@ -182,12 +189,7 @@ b)
 
 ein Sekretariat unter Leitung eines Direktors.
 
-3
-
-0.784.607
 Art. 6
-
-Fernmeldeverkehr
 
 Versammlung – Zusammensetzung und Sitzungen
 
@@ -230,6 +232,10 @@ die Einhaltung der in Artikel 4 vorgesehenen grundlegenden Prinzipien
 durch das Unternehmen sicherzustellen, einschliesslich Abschluss, Änderung und Beendigung der Vereinbarung über öffentliche Dienstleistungen
 gemäss Artikel 4 Absatz 1;
 
+Internationale Organisation für mobile Satellitenkommunikation. Übereink.
+
+0.784.607
+
 c)
 
 über Fragen im Zusammenhang mit den förmlichen Beziehungen zwischen
@@ -249,11 +255,7 @@ f)
 alle sonstigen Aufgaben wahrzunehmen, die ihr in einem anderen Artikel
 dieses Übereinkommens übertragen worden sind.
 
-Internationale Organisation für mobile Satellitenkommunikation
-
 Art. 9
-
-0.784.607
 
 Sekretariat
 
@@ -292,20 +294,19 @@ b)
 
 Durchführung der Tagungen der Versammlung; und
 
+5
+
+0.784.607
 c)
+
+Fernmeldeverkehr
 
 Umsetzung aller Massnahmen, welche die Organisation gemäss Artikel 4
 ergreift um sicherzustellen, dass das Unternehmen die grundlegenden Prinzipien einhält.
 
 2) Jede Vertragspartei trägt die Kosten der eigenen Vertretung auf Sitzungen der
 Versammlung.
-
-5
-
-0.784.607
 Art. 11
-
-Fernmeldeverkehr
 
 Haftung
 
@@ -347,6 +348,10 @@ erreicht worden und haben sich die Streitparteien nicht darauf geeinigt, entwede
 
 6
 
+Internationale Organisation für mobile Satellitenkommunikation. Übereink.
+
+0.784.607
+
 a)
 
 bei Streitigkeiten zwischen Vertragsparteien die Streitfälle dem Internationalen Gerichtshof vorzulegen; oder
@@ -357,11 +362,7 @@ bei anderen Streitigkeiten die Fälle einem anderen Verfahren zur Beilegung
 von Streitigkeiten zu unterwerfen, so kann die Streitigkeit, wenn die Streitparteien zustimmen, einem Schiedsverfahren gemäss Anhang zu diesem
 Übereinkommen unterworfen werden.
 
-Internationale Organisation für mobile Satellitenkommunikation
-
 Art. 16
-
-0.784.607
 
 Zustimmungsverpflichtung
 
@@ -407,19 +408,20 @@ frühestens sechs Monate danach unter Berücksichtigung aller Empfehlungen des
 Unternehmens. Diese Frist kann im Einzelfall von der Versammlung durch einen
 Beschluss zur Sache bis zu drei Monaten gekürzt werden.
 2) Wird die Änderung von der Versammlung angenommen, so tritt sie einhundertzwanzig Tage nach dem Tag in Kraft, an dem der Depositar die Notifikationen über
+
+7
+
+0.784.607
+
+Fernmeldeverkehr
+
 ihre Annahme durch zwei Drittel derjenigen Staaten erhalten hat, die zur Zeit der
 Annahme durch die Versammlung Vertragsparteien waren. Mit ihrem Inkrafttreten
 wird die Änderung für die Vertragsparteien, die sie angenommen haben, verbindlich.
 Für alle übrigen Staaten, die zum Zeitpunkt der Annahme der Änderung durch die
 Versammlung Vertragsparteien waren, wird die Änderung an dem Tag verbindlich,
 an dem der Depositar von ihnen eine Notifikation über die Annahme erhält.
-
-7
-
-0.784.607
 Art. 19
-
-Fernmeldeverkehr
 
 Depositar
 
@@ -460,7 +462,6 @@ und spanischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in
 einer Urschrift, die beim Depositar hinterlegt wird; dieser übermittelt der Regierung
 jedes zur Internationalen Konferenz über die Errichtung eines Internationalen Seefunksatellitensystems eingeladenen Staates und der Regierung jedes anderen Staates,
 der dieses Übereinkommen unterzeichnet oder ihm beitritt, eine beglaubigte Abschrift.
-
 (Es folgen die Unterschriften)
 
 9
@@ -469,7 +470,7 @@ der dieses Übereinkommen unterzeichnet oder ihm beitritt, eine beglaubigte Absc
 
 SR 0.120
 
-Internationale Organisation für mobile Satellitenkommunikation
+Internationale Organisation für mobile Satellitenkommunikation. Übereink.
 
 0.784.607
 Anhang
@@ -519,7 +520,6 @@ aufführen, die sich aus dem Streitgegenstand ergeben.
 2) Innerhalb von dreissig Tagen nach Benennung der beiden Mitglieder des Gerichts haben sich diese auf einen dritten Schiedsrichter zu einigen. Er darf nicht
 dieselbe Staatsangehörigkeit besitzen wie eine Streitpartei oder seinen Aufenthalt in
 ihrem Hoheitsgebiet haben oder in ihrem Dienst stehen.
-
 9
 
 0.784.607
@@ -566,7 +566,7 @@ und Zeugenaussagen gemacht werden.
 
 10
 
-Internationale Organisation für mobile Satellitenkommunikation
+Internationale Organisation für mobile Satellitenkommunikation. Übereink.
 
 0.784.607
 
@@ -641,7 +641,7 @@ Kosten als Verwaltungskosten der Organisation.
 
 12
 
-Internationale Organisation für mobile Satellitenkommunikation
+Internationale Organisation für mobile Satellitenkommunikation. Übereink.
 
 0.784.607
 
@@ -653,6 +653,7 @@ in der Erwägung, dass sich die Vertragsstaaten des Übereinkommens über die In
 Übereinkommen verpflichtet haben, diese Betriebsvereinbarung zu unterzeichnen
 oder einen zuständigen Rechtsträger zu bestimmen, der sie unterzeichnet,
 sind wie folgt übereingekommen:
+
 Art. I
 
 Begriffsbestimmungen
@@ -691,13 +692,13 @@ Kapitalbeiträge
 Kapitalbedarf der Organisation und erhält Kapitalrückzahlungen und eine Entschädigung für die Nutzung des Kapitals, wie sie vom Rat nach dem Übereinkommen
 und dieser Vereinbarung festgelegt werden.
 
+2) Der Kapitalbedarf umfasst:
 13
 
 0.784.607
 
 Fernmeldeverkehr
 
-2) Der Kapitalbedarf umfasst:
 a)
 
 alle direkten und indirekten Kosten für die Planung, die Entwicklung, den
@@ -741,15 +742,14 @@ dieser Vereinbarung erhobenen Gebühren ermittelt.
 2) Zur Festlegung der Investitionsanteile wird die Benutzung in beiden Richtungen
 in zwei gleiche Teile geteilt, einen Teil für die bewegliche Erdfunkstelle und einen
 Landteil. Der Teil, der mit dem Schiff, dem Luftfahrzeug oder der beweglichen
-
+Erdfunkstelle an Land verbunden ist, von wo der Verkehr ausgeht oder wo er endet,
+wird dem Unterzeichner der Vertragspartei zugerechnet, in deren Auftrag das Schiff
 14
 
-Internationale Organisation für mobile Satellitenkommunikation
+Internationale Organisation für mobile Satellitenkommunikation. Übereink.
 
 0.784.607
 
-Erdfunkstelle an Land verbunden ist, von wo der Verkehr ausgeht oder wo er endet,
-wird dem Unterzeichner der Vertragspartei zugerechnet, in deren Auftrag das Schiff
 oder Luftfahrzeug oder die bewegliche Erdfunkstelle betrieben wird. Der mit dem
 Landgebiet, von dem der Verkehr ausgeht oder in dem er endet, verbundene Teil
 wird dem Unterzeichner der Vertragspartei zugerechnet, von deren Hoheitsgebiet
@@ -786,6 +786,9 @@ festgelegt.
 festgelegt ist, werden die Investitionsanteile aller anderen Unterzeichner in dem
 Verhältnis angeglichen, das vor der Angleichung zwischen ihren Investitionsanteilen
 bestand. Im Fall des Austritts oder der Beendigung der Mitgliedschaft eines Unterzeichners werden die nach Absatz 8 festgelegten Investitionsanteile von 0,05 Prozent nicht erhöht.
+8) Ungeachtet jeder anderen Bestimmung dieses Artikels darf kein Unterzeichner
+einen Investitionsanteil haben, der niedriger ist als 0,05 Prozent des Gesamtbetrags
+der Investitionsanteile.
 
 15
 
@@ -793,9 +796,6 @@ bestand. Im Fall des Austritts oder der Beendigung der Mitgliedschaft eines Unte
 
 Fernmeldeverkehr
 
-8) Ungeachtet jeder anderen Bestimmung dieses Artikels darf kein Unterzeichner
-einen Investitionsanteil haben, der niedriger ist als 0,05 Prozent des Gesamtbetrags
-der Investitionsanteile.
 9) Bei jeder neuen Festlegung von Investitionsanteilen wird der Anteil eines Unterzeichners nicht auf einmal um mehr als 50 Prozent seines anfänglichen Anteils
 erhöht oder um mehr als 50 Prozent seines gegenwärtigen Anteils verringert.
 10) Alle nach Anwendung der Absätze 2 und 9 nicht zugeteilten Investitionsanteile
@@ -821,9 +821,10 @@ Ausgleich durchgeführt. Die Ausgleichsbeträge werden für jeden Unterzeichner
 festgelegt, indem bei der Bewertung der Unterschied zwischen dem neuen Investitionsanteil jedes Unterzeichners und seinem Investitionsanteil vor der Festlegung
 berücksichtigt wird.
 2) Die Bewertung wird wie folgt durchgeführt:
-a)
 
 16
+
+a)
 
 von den anfänglichen Erwerbskosten aller Vermögenswerte, wie sie zum
 Zeitpunkt des Ausgleichs in den Büchern der Organisation eingetragen sind,
@@ -833,18 +834,18 @@ eingetragenen aufgelaufenen Tilgungsbeträgen;
 ii) den Darlehen und sonstigen zum Zeitpunkt des Ausgleichs bestehenden
 Verbindlichkeiten der Organisation;
 
-Internationale Organisation für mobile Satellitenkommunikation
-
 b)
+
+die nach Buchstabe a erzielten Ergebnisse werden bereinigt, indem der Fehlbetrag bzw. Überschuss der Zahlungen, welche die Organisation als Entschädigung für die Nutzung des Kapitals vom Inkrafttreten dieser Vereinbarung bis zum Wirksamwerden der Bewertung geleistet hat, hinzugezählt
+
+Internationale Organisation für mobile Satellitenkommunikation. Übereink.
 
 0.784.607
 
-die nach Buchstabe a erzielten Ergebnisse werden bereinigt, indem der Fehlbetrag bzw. Überschuss der Zahlungen, welche die Organisation als Entschädigung für die Nutzung des Kapitals vom Inkrafttreten dieser Vereinbarung bis zum Wirksamwerden der Bewertung geleistet hat, hinzugezählt
 bzw. abgezogen wird, wobei die gesamten Verbindlichkeiten aus dieser Vereinbarung gegenübergestellt werden, wie sie sich auf Grund der Entschädigungssätze ergeben, die während der Zeiträume gültig waren, in denen die
 einschlägigen, vom Rat nach Artikel VIII festgelegten Entschädigungssätze
 anzuwenden waren. Zur Bestimmung des gesamten Fehlbetrags bzw. Überschusses wird die zu zahlende Entschädigung monatlich berechnet und auf
 den Nettobetrag der unter Buchstabe a genannten Faktoren bezogen.
-
 3) Die nach diesem Artikel von den Unterzeichnern geschuldeten oder an diese zu
 zahlenden Beträge sind bis zu einem vom Rat festgelegten Zeitpunkt zu zahlen. Für
 jeden zu diesem Zeitpunkt nicht gezahlten Betrag sind Zinsen zu entrichten, die nach
@@ -883,18 +884,18 @@ c)
 
 zur Zahlung von den jeweiligen Investitionsanteilen entsprechenden Beträgen, die eine Kapitalrückzahlung nach den vom Rat festgelegten Abschreibungsbestimmungen darstellen und die in den Büchern der Organisation
 ausgewiesen sind, an die Unterzeichner;
-17
-
-0.784.607
-
-Fernmeldeverkehr
 
 d)
 
 zur Zahlung der einem Unterzeichner, der aus der Organisation ausgetreten
 oder dessen Mitgliedschaft beendet ist, nach Artikel XIII gegebenenfalls zustehenden Beträge;
 
+17
+
+0.784.607
 e)
+
+Fernmeldeverkehr
 
 zur Zahlung des verfügbaren Saldos an die Unterzeichner als Entschädigung
 für die Nutzung des Kapitals, und zwar kumulativ entsprechend ihrem jeweiligen Investitionsanteil.
@@ -929,19 +930,19 @@ bis zum Eingang von Kapitalbeiträgen auszugleichen.
 Rates Kredite aufnehmen, um eine von der Organisation nach Artikel 3 des Übereinkommens ausgeübte Tätigkeit zu finanzieren oder um eine von ihr eingegangene
 Verpflichtung zu erfüllen. Die ausstehenden Beträge dieser Kredite gelten als vertragliche Kapitalverpflichtungen im Sinne des Artikels IV.
 
-18
-
-Internationale Organisation für mobile Satellitenkommunikation
-
 Art. XI
-
-0.784.607
 
 Haftung
 
 1) Wird die Organisation durch ein von einem zuständigen Gericht gefälltes rechtskräftiges Urteil oder auf Grund eines vom Rat angenommenen oder genehmigten
 Vergleichs verpflichtet, eine Forderung einschliesslich der damit verbundenen
 Kosten und Ausgaben zu begleichen, die sich aus einer nach dem Übereinkommen
+18
+
+Internationale Organisation für mobile Satellitenkommunikation. Übereink.
+
+0.784.607
+
 oder dieser Vereinbarung ausgeführten Handlung oder eingegangenen Verpflichtung
 der Organisation ergibt, so haben die Unterzeichner, soweit die Forderung nicht
 durch eine Entschädigung, Versicherung oder sonstige finanzielle Regelung befriedigt wird, ungeachtet jeder durch oder nach Artikel IV festgesetzten Höchstgrenze
@@ -978,16 +979,17 @@ handeln, haften in keiner Weise gegenüber einem Unterzeichner oder der Organisa
 Verzögerung oder Fehlerhaftigkeit von Fernmeldediensten entstanden ist, die nach
 dem Übereinkommen oder dieser Vereinbarung zur Verfügung gestellt worden sind
 oder gestellt werden sollen.
-19
-
-0.784.607
 Art. XIII
-
-Fernmeldeverkehr
 
 Kontenausgleich bei Austritt oder Beendigung
 
-1) Innerhalb von drei Monaten nach Wirksamwerden des Austritts oder der Beendigung der Mitgliedschaft eines Unterzeichners nach Artikel 29 oder 30 des Übereinkommens notifiziert der Rat dem Unterzeichner die vom Rat vorgenommene Feststellung des finanziellen Status des Unterzeichners gegenüber der Organisation zum
+1) Innerhalb von drei Monaten nach Wirksamwerden des Austritts oder der Beendigung der Mitgliedschaft eines Unterzeichners nach Artikel 29 oder 30 des Übereinkommens notifiziert der Rat dem Unterzeichner die vom Rat vorgenommene Fest19
+
+0.784.607
+
+Fernmeldeverkehr
+
+stellung des finanziellen Status des Unterzeichners gegenüber der Organisation zum
 Zeitpunkt des Wirksamwerdens des Austritts oder der Beendigung sowie die Bedingungen, die für den Ausgleich nach Absatz 3 vorgeschlagen werden. Die Notifikation hat eine Aufstellung folgender Beträge zu enthalten:
 a)
 
@@ -1028,20 +1030,20 @@ Unterlassungen der Organisation vor Eingang der Notifikation des Austrittsbeschl
 Rechte, die sonst nach dem Wirksamwerden des Austritts oder der Beendigung
 bestehen blieben und für die er nicht durch den Ausgleich nach diesem Artikel
 entschädigt worden ist.
-
-20
-
-Internationale Organisation für mobile Satellitenkommunikation
-
 Art. XIV
-
-0.784.607
 
 Zulassung von Erdefunkstellen
 
 1) Um das Inmarsat-Weltraumsegment zu benutzen, bedürfen alle Erdefunkstellen
 der Zulassung durch die Organisation nach technischen Normen und Verfahren, die
 der Rat nach Artikel 15 Buchstabe c des Übereinkommens festlegt.
+
+20
+
+Internationale Organisation für mobile Satellitenkommunikation. Übereink.
+
+0.784.607
+
 2) Jeder Antrag auf Zulassung wird der Organisation von dem Unterzeichner der
 Vertragspartei, in deren Hoheitsgebiet sich die Land-Erdfunkstelle befindet oder
 befinden wird, oder von der Vertragspartei oder dem Unterzeichner der Vertragspartei, nach deren Recht die bewegliche Erdfunkstelle oder die Erdfunkstelle auf einer
@@ -1079,18 +1081,17 @@ Vereinbarung sollen durch Verhandlungen zwischen den Streitparteien beigelegt
 werden. Ist innerhalb eines Jahres nach Beantragung der Beilegung durch eine
 Streitpartei keine Beilegung erreicht worden und haben die Streitparteien sich nicht
 auf ein bestimmtes Verfahren zur Beilegung von Streitigkeiten geeinigt, so wird die
-
+Streitigkeit auf Antrag einer Streitpartei einem Schiedsverfahren gemäss Anhang des
+Übereinkommens unterworfen.
+2) Sofern die Parteien nichts anderes vereinbaren, werden Streitigkeiten zwischen
+der Organisation und einem oder mehreren Unterzeichnern auf Grund zwischen
+ihnen geschlossener Übereinkünfte auf Antrag einer Streitpartei innerhalb eines
 21
 
 0.784.607
 
 Fernmeldeverkehr
 
-Streitigkeit auf Antrag einer Streitpartei einem Schiedsverfahren gemäss Anhang des
-Übereinkommens unterworfen.
-2) Sofern die Parteien nichts anderes vereinbaren, werden Streitigkeiten zwischen
-der Organisation und einem oder mehreren Unterzeichnern auf Grund zwischen
-ihnen geschlossener Übereinkünfte auf Antrag einer Streitpartei innerhalb eines
 Jahres von der Beantragung der Beilegung durch eine Streitpartei einem Schiedsverfahren gemäss Anhang des Übereinkommens unterworfen.
 3) Ein Unterzeichner, der als solcher ausscheidet, bleibt durch diesen Artikel in
 Bezug auf Streitigkeiten über Rechte und Pflichten gebunden, die sich daraus ergeben, dass er Unterzeichner dieser Vereinbarung war.
@@ -1126,14 +1127,7 @@ besassen. Die Notifikation der Genehmigung einer Änderung wird dem Depositar
 ausschliesslich von der betreffenden Vertragspartei übermittelt. Diese Notifikation
 bedeutet die Annahme der Änderung durch die Vertragspartei. Mit ihrem Inkrafttreten wird die Änderung für alle Unterzeichner verbindlich, auch für diejenigen, die
 sie nicht angenommen haben.
-
-22
-
-Internationale Organisation für mobile Satellitenkommunikation
-
 Art. XIX
-
-0.784.607
 
 Depositar
 
@@ -1141,8 +1135,13 @@ Depositar
 2) Der Depositar unterrichtet alle Staaten, die diese Vereinbarung unterzeichnen
 oder ihr beitreten, sowie alle Unterzeichner umgehend:
 a)
+22
 
 von jeder Unterzeichnung dieser Vereinbarung;
+
+Internationale Organisation für mobile Satellitenkommunikation. Übereink.
+
+0.784.607
 
 b)
 
@@ -1269,9 +1268,7 @@ UdSSR, Weissrussische SSR und Ukrainische SSR
 0,05
 11,00
 
-0.784.607
-
-Internationale Organisation für mobile Satellitenkommunikation
+Internationale Organisation für mobile Satellitenkommunikation. Übereink.
 
 Vereinigte Republik Kamerun
 Vereinigte Staaten
@@ -1284,6 +1281,8 @@ Vereinigtes Königreich
 Total
 
 101,45
+
+0.784.607
 
 b) Jeder Unterzeichner der Betriebsvereinbarung, der von einem der oben aufgeführten Staaten bestimmt worden ist, kann vor Inkrafttreten des Übereinkommens
 und der Betriebsvereinbarung einem höheren als dem unter Buchstabe a aufgeführten anfänglichen Investitionsanteil zustimmen:
@@ -1330,11 +1329,11 @@ Anhangs erhöht.
 
 26
 
+Internationale Organisation für mobile Satellitenkommunikation. Übereink.
+
 0.784.607
 
-Internationale Organisation für mobile Satellitenkommunikation
-
-Geltungsbereich am 31. Mai 201311
+Geltungsbereich am 4. Dezember 201411
 Vertragsstaaten
 
 Ratifikation
@@ -1345,6 +1344,7 @@ Ratifikationsvorbehalt (U)
 
 Ägypten
 Algerien
+Antigua und Barbuda
 Argentinien
 Australien
 Bahamas
@@ -1359,6 +1359,7 @@ Bulgarien
 Chile
 China*
 Hongkong
+Cook-Inseln
 Costa Rica
 Dänemark
 Deutschland
@@ -1375,14 +1376,12 @@ Island
 Israel
 Italien
 Japan
-Kamerun
-Kanada
-Katar
-Kenia
-Kolumbien
+Jemen
+Jordanien
 
 29. November
 15. Juli
+12. Oktober
 2. Oktober
 16. März
 12. Mai
@@ -1397,6 +1396,7 @@ Kolumbien
 26. Februar
 13. Juli
 17. Juni
+31. Oktober
 5. Juni
 10. Mai
 23. Oktober
@@ -1413,11 +1413,8 @@ Kolumbien
 13. Oktober
 10. Juli
 25. November
-23. Oktober
-17. Mai
-28. September
-21. Juli
-28. Oktober
+24. Januar
+18. November
 
 11
 
@@ -1425,6 +1422,7 @@ Inkrafttreten
 
 1977 B
 1979 U
+2009 B
 1979 B
 1979
 1994 B
@@ -1439,6 +1437,7 @@ Inkrafttreten
 1981
 1979 U
 1997
+2007 B
 1995 B
 1979 U
 1979
@@ -1455,14 +1454,12 @@ Inkrafttreten
 1987 B
 1979
 1977
-1990
-1979 U
-1987 B
-1998 B
-1987 B
+2011 B
+2014 B
 
 16. Juli
 16. Juli
+12. Oktober
 2. Oktober
 16. Juli
 12. Mai
@@ -1477,6 +1474,7 @@ Inkrafttreten
 26. Februar
 16. Juli
 1. Juli
+31. Oktober
 5. Juni
 16. Juli
 23. Oktober
@@ -1493,14 +1491,12 @@ Inkrafttreten
 13. Oktober
 16. Juli
 16. Juli
-23. Oktober
-16. Juli
-28. September
-21. Juli
-28. Oktober
+24. Januar
+18. November
 
 1979
 1979
+2009
 1979
 1979
 1994
@@ -1515,6 +1511,7 @@ Inkrafttreten
 1981
 1979
 1997
+2007
 1995
 1979
 1979
@@ -1531,13 +1528,10 @@ Inkrafttreten
 1987
 1979
 1979
-1990
-1979
-1987
-1998
-1987
+2011
+2014
 
-AS 1989 1926, 1990 1940, 2003 372, 2007 4463 und 2013 1597.
+AS 1989 1926, 1990 1940, 2003 372, 2007 4463, 2013 1597 und 2015 181.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -1555,8 +1549,20 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
+Kamerun
+23. Oktober
+Kanada
+17. Mai
+Katar
+28. September
+Kenia
+21. Juli
+Kolumbien
+28. Oktober
 Komoren
 22. November
+Korea (Nord-)
+15. Oktober
 Korea (Süd-)
 16. September
 Kroatien
@@ -1587,14 +1593,18 @@ Mexiko
 10. Januar
 Monaco
 1. Oktober
+Mongolei
+28. September
 Mosambik
 18. April
+Montenegro
+6. Juni
 Neuseeland
 17. August
 Niederlande* a
 15. Juni
 Aruba
-24. Dezember
+15. Juni
 Curaçao
 15. Juni
 Karibische Gebiete (Bonaire,
@@ -1610,6 +1620,8 @@ Oman
 30. Dezember
 Pakistan
 6. Februar
+Palau
+29. September
 Panama
 26. Oktober
 Peru
@@ -1620,29 +1632,17 @@ Polen
 3. Juli
 Portugal
 13. Juli
-Rumänien
-27. September
-Russland
-13. März
-Saudi-Arabien
-5. Oktober
-Schweden
-19. Juni
-Schweiz
-17. Mai
-Senegal
-16. Juni
-Serbien
-19. Februar
-Singapur
-29. Juni
-Slowakei
-20. Juli
 28
 
 Inkrafttreten
 
+1990
+1979 U
+1987 B
+1998 B
+1987 B
 2000 B
+2013 B
 1985 B
 1992 B
 1989 B
@@ -1658,13 +1658,21 @@ Inkrafttreten
 1992 B
 1994 B
 1990 B
+2011 B
 1990 B
+2006 N
 1977 U
 1979
-1985
+1979
 1979
 
+23. Oktober
+16. Juli
+28. September
+21. Juli
+28. Oktober
 22. November
+15. Oktober
 16. September
 24. November
 25. Juli
@@ -1680,13 +1688,21 @@ Inkrafttreten
 7. Dezember
 10. Januar
 1. Oktober
+28. September
 18. April
+6. Juni
 16. Juli
 16. Juli
-1. Januar
+16. Juli
 16. Juli
 
+1990
+1979
+1987
+1998
+1987
 2000
+2013
 1985
 1992
 1989
@@ -1702,10 +1718,12 @@ Inkrafttreten
 1992
 1994
 1990
+2011
 1990
+2006
 1979
 1979
-1986
+1979
 1979
 
 1979
@@ -1714,20 +1732,12 @@ Inkrafttreten
 1978
 1980 B
 1985 B
+2011 B
 1987 B
 1987 B
 1981 B
 1979
 1979 U
-1990 B
-1979
-1983 B
-1979 U
-1989 B
-1994 B
-2002 N
-1979 U
-1993 B
 
 16. Juli
 16. Juli
@@ -1735,20 +1745,12 @@ Inkrafttreten
 16. Juli
 30. Dezember
 6. Februar
+29. September
 26. Oktober
 30. Oktober
 30. März
 16. Juli
 16. Juli
-27. September
-16. Juli
-5. Oktober
-16. Juli
-17. Mai
-16. Juni
-27. April
-16. Juli
-20. Juli
 
 1979
 1979
@@ -1756,24 +1758,14 @@ Inkrafttreten
 1979
 1980
 1985
+2011
 1987
 1987
 1981
 1979
 1979
-1990
-1979
-1983
-1979
-1989
-1994
-1992
-1979
-1993
 
-0.784.607
-
-Internationale Organisation für mobile Satellitenkommunikation
+Internationale Organisation für mobile Satellitenkommunikation. Übereink.
 
 Vertragsstaaten
 
@@ -1783,6 +1775,15 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
+Rumänien
+Russland
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Serbien
+Singapur
+Slowakei
 Spanien
 Sri Lanka
 Südafrika
@@ -1794,6 +1795,7 @@ Tunesien
 Türkei
 Ukraine
 Ungarn
+Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten
@@ -1802,6 +1804,15 @@ Bermudas
 Vietnam
 Zypern
 
+27. September
+13. März
+5. Oktober
+19. Juni
+17. Mai
+16. Juni
+19. Februar
+29. Juni
+20. Juli
 5. September
 15. Dezember
 3. März
@@ -1813,6 +1824,7 @@ Zypern
 16. November
 29. März
 24. Juli
+20. August
 27. April
 13. Januar
 15. Februar
@@ -1825,8 +1837,19 @@ Zypern
 
 a
 
+0.784.607
+
 Inkrafttreten
 
+1990 B
+1979
+1983 B
+1979 U
+1989 B
+1994 B
+2002 N
+1979 U
+1993 B
 1978
 1981 B
 1994 B
@@ -1838,6 +1861,7 @@ Inkrafttreten
 1989
 1979
 1997 B
+2008
 2005 B
 1983 B
 1979 U
@@ -1846,6 +1870,15 @@ Inkrafttreten
 1998 B
 1992 B
 
+27. September
+16. Juli
+5. Oktober
+16. Juli
+17. Mai
+16. Juni
+27. April
+16. Juli
+20. Juli
 16. Juli
 15. Dezember
 3. März
@@ -1857,6 +1890,7 @@ Inkrafttreten
 16. November
 16. Juli
 24. Juli
+20. August
 27. April
 13. Januar
 16. Juli
@@ -1865,6 +1899,15 @@ Inkrafttreten
 15. April
 8. Juni
 
+1990
+1979
+1983
+1979
+1989
+1994
+1992
+1979
+1993
 1979
 1981
 1994
@@ -1876,6 +1919,7 @@ Inkrafttreten
 1989
 1979
 1997
+2008
 2005
 1983
 1979

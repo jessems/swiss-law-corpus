@@ -4,8 +4,8 @@ sr: "0.784.607"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926"
 title: "Convention du 3 septembre 1976 portant création de l'Organisation internationale de télécommunications mobiles par satellites (avec ac. d'exploitation et annexes)"
 lang: "fr"
-version: "2013-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20130531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20130531-fr-pdf-a.pdf"
+version: "2014-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20141204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20141204-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 16 décembre 19882
 Instrument d’adhésion déposé par la Suisse le 17 mai 1989
 Entrée en vigueur pour la Suisse le 17 mai 1989
 
-(Etat le 31 mai 2013)
+(Etat le 4 décembre 2014)
 
 Les Etats Parties à la présente Convention,
 considérant le principe énoncé dans la résolution 1721 (XVI) de l’Assemblée générale des Nations Unies, selon lequel les nations du monde doivent pouvoir communiquer dès que possible au moyen de satellites sur une base mondiale et non discriminatoire,
@@ -86,11 +86,15 @@ affirmant qu’un contrôle intergouvernemental est nécessaire pour assurer que
 Société remplit les obligations de prestataire de services pour le Système mondial de
 détresse et de sécurité en mer (SMDSM) et respecte les autres principes de base;
 sont convenus de ce qui suit:
+
 Art. 1
 
 Définitions
 
 Aux fins de la présente Convention:
+
+2
+
 a)
 
 Le terme «l’Organisation» désigne l’organisation intergouvernementale établie conformément aux dispositions de l’art. 2.
@@ -115,19 +119,17 @@ e)
 «SMDSM» désigne le Système mondial de détresse et de sécurité en mer, tel
 qu’établi par l’Organisation maritime internationale.
 
+Organisation internationale de télécommunications mobiles par satellites. Conv.
+
 Art. 2
+
+0.784.607
 
 Création de l’Organisation
 
 L’Organisation internationale de télécommunications mobiles par satellites, ci-après
 dénommée «l’Organisation», est créée par les présentes.
-2
-
-Organisation internationale de télécommunications mobiles par satellites
-
 Art. 3
-
-0.784.607
 
 Objectif
 
@@ -139,8 +141,7 @@ assurer la prestation continue des services mondiaux de communications par
 satellite de détresse et de sécurité en mer, notamment ceux qui sont précisés
 dans la Convention internationale de 1974 pour la sauvegarde de la vie
 humaine en mer, avec ses modifications, et dans le Règlement des radiocommunications tel que stipulé dans la Constitution et la Convention de
-l’Union internationale des télécommunications, avec ses modifications,
-concernant le SMDSM;
+l’Union internationale des télécommunications, avec ses modifications, concernant le SMDSM;
 
 b)
 
@@ -192,9 +193,6 @@ Art. 6
 Assemblée – Composition et réunions
 
 1) L’Assemblée se compose de toutes les Parties.
-2) L’Assemblée se réunit tous les deux ans en session ordinaire. Des sessions extraordinaires sont convoquées à la demande d’un tiers des Parties ou à la demande du
-Directeur, ou selon les dispositions figurant dans le règlement intérieur de
-l’Assemblée.
 
 3
 
@@ -202,6 +200,9 @@ l’Assemblée.
 
 Télécommunications
 
+2) L’Assemblée se réunit tous les deux ans en session ordinaire. Des sessions extraordinaires sont convoquées à la demande d’un tiers des Parties ou à la demande
+du Directeur, ou selon les dispositions figurant dans le règlement intérieur de
+l’Assemblée.
 3) Toutes les Parties sont en droit d’assister et de participer aux réunions de
 l’Assemblée indépendamment du lieu où elles se tiennent . Les dispositions arrêtées
 avec le pays hôte doivent être compatibles avec ces obligations.
@@ -253,15 +254,14 @@ l’art. 18 ci-après;
 
 e)
 
-elle nomme un Directeur conformément à l’art. 9 et elle est habilitée à
-congédier le Directeur; et
+elle nomme un Directeur conformément à l’art. 9 et elle est habilitée à congédier le Directeur; et
 
 f)
 
 elle exerce toute autre fonction lui incombant en vertu de l’un quelconque
 des autres articles de la présente Convention.
 
-Organisation internationale de télécommunications mobiles par satellites
+Organisation internationale de télécommunications mobiles par satellites. Conv.
 
 Art. 9
 
@@ -368,7 +368,7 @@ dans le cas d’autres différends, de le soumettre à d’autres procédures de
 règlement des différends, le différend peut, si les Parties y consentent, être
 soumis à l’arbitrage conformément à l’annexe de la présente Convention.
 
-Organisation internationale de télécommunications mobiles par satellites
+Organisation internationale de télécommunications mobiles par satellites. Conv.
 
 Art. 16
 
@@ -469,8 +469,7 @@ l’art. 102 de la Charte des Nations Unies8.
 En foi de quoi, les soussignés, dûment autorisés par leurs Gouvernements respectifs,
 ont signé la présente Convention.
 Fait à Londres ce trois septembre mil neuf cent soixante-seize en langues anglaise,
-espagnole, française et russe, tous les textes faisant également foi, en un seul exemplaire qui est déposé auprès du Dépositaire qui en adresse une copie certifiée
-conforme au Gouvernement de chacun des Etats qui ont été invités à participer à la
+espagnole, française et russe, tous les textes faisant également foi, en un seul exemplaire qui est déposé auprès du Dépositaire qui en adresse une copie certifiée conforme au Gouvernement de chacun des Etats qui ont été invités à participer à la
 Conférence internationale sur la création d’un système maritime international à
 satellites et au Gouvernement de tout autre Etat qui signe la Convention ou qui y
 adhère.
@@ -482,7 +481,7 @@ adhère.
 
 RS 0.120
 
-Organisation internationale de télécommunications mobiles par satellites
+Organisation internationale de télécommunications mobiles par satellites. Conv.
 
 0.784.607
 Annexe
@@ -535,9 +534,7 @@ au service d’aucune d’entre elles.
 3) Si l’une ou l’autre partie omet de désigner un arbitre dans les délais prévus ou si
 le troisième arbitre n’est pas nommé dans les délais prévus, le Président de la Cour
 internationale de Justice ou, s’il en est empêché ou a la même nationalité qu’une
-partie au différend, le Vice-président ou, s’il en est empêché ou a la même nationali-
-
-9
+partie au différend, le Vice-président ou, s’il en est empêché ou a la même nationali9
 
 0.784.607
 
@@ -579,8 +576,8 @@ cette question en priorité.
 preuves écrites à l’appui de son argumentation en fait et en droit. Toutefois, si le
 tribunal le juge opportun, des arguments peuvent être présentés verbalement et des
 témoins entendus.
-5) La procédure commence par la présentation du mémoire de la partie demanderesse, qui contient ses arguments, les faits s’y rapportant avec preuves à l’appui et les
-principes juridiques invoqués. Le mémoire de la partie demanderesse est suivi du
+5) La procédure commence par la présentation du mémoire de la partie demanderesse, qui contient ses arguments, les faits s’y rapportant avec preuves à l’appui et
+les principes juridiques invoqués. Le mémoire de la partie demanderesse est suivi du
 contre-mémoire de la partie défenderesse. La partie demanderesse peut présenter une
 réplique au contre-mémoire de la partie défenderesse, qui peut présenter une
 contre-réplique. Des plaidoiries additionnelles ne sont présentées que si le tribunal
@@ -588,7 +585,7 @@ l’estime nécessaire.
 
 10
 
-Organisation internationale de télécommunications mobiles par satellites
+Organisation internationale de télécommunications mobiles par satellites. Conv.
 
 0.784.607
 
@@ -659,7 +656,7 @@ afférents à l’arbitrage qui lui incombent sont considérés comme une dépen
 
 12
 
-Organisation internationale de télécommunications mobiles par satellites
+Organisation internationale de télécommunications mobiles par satellites. Conv.
 
 0.784.607
 
@@ -670,6 +667,7 @@ Considérant que les Etats Parties à la Convention portant création de l’Org
 internationale de télécommunications maritimes par satellites (INMARSAT) s’engagent dans cette convention à signer le présent Accord d’exploitation ou à désigner un
 organisme compétent pour le signer,
 Sont convenus de ce qui suit:
+
 Art. I
 
 Définitions
@@ -705,8 +703,7 @@ Contributions au capital
 
 1) Chaque Signataire contribue aux besoins en capital de l’Organisation au prorata
 de sa part d’investissement et reçoit le remboursement et la rémunération du capital
-dans les conditions fixées par le Conseil conformément aux dispositions de la
-Convention et du présent Accord.
+dans les conditions fixées par le Conseil conformément aux dispositions de la Convention et du présent Accord.
 
 13
 
@@ -763,7 +760,7 @@ l’aéronef ou à la station terrienne mobile à terre dont provient le trafic 
 
 14
 
-Organisation internationale de télécommunications mobiles par satellites
+Organisation internationale de télécommunications mobiles par satellites. Conv.
 
 0.784.607
 
@@ -774,9 +771,7 @@ est effectué est affectée au Signataire désigné par la Partie correspondant 
 pour un Signataire donné, le rapport entre les parts correspondant à la station terrienne mobile et les parts correspondant au territoire est supérieur à 20:1, ce Signataire se voit affecter, après en avoir fait la demande au Conseil, une utilisation équivalant à deux fois la part correspondant au territoire ou à une part d’investissement
 de 0,1 pour cent, si celle-ci est plus élevée. Aux fins du présent paragraphe, on
 considère comme des navires les structures exploitées en milieu marin pour lesquelles le Conseil a autorisé l’accès au secteur spatial d’INMARSAT.
-3) Avant de déterminer les parts d’investissement sur la base de l’utilisation
-conformément aux par. 1), 2) et 4), on établit la part d’investissement de chaque
-Signataire conformément à l’Annexe du présent Accord.
+3) Avant de déterminer les parts d’investissement sur la base de l’utilisation conformément aux par. 1), 2) et 4), on établit la part d’investissement de chaque Signataire conformément à l’Annexe du présent Accord.
 4) La première détermination des parts d’investissement fondée sur l’utilisation du
 secteur spatial d’INMARSAT conformément aux par. 1) et 2) a lieu deux ans au
 moins et trois ans au plus après l’entrée en service opérationnel du secteur spatial
@@ -861,7 +856,7 @@ le Conseil en vertu de l’art. VIII, étaient applicables. Aux fins d’évalue
 somme représentant toute insuffisance ou tout excès de paiement, la rémunération exigible est calculée mensuellement et se rapporte au montant net des
 éléments visés à l’al. a).
 
-Organisation internationale de télécommunications mobiles par satellites
+Organisation internationale de télécommunications mobiles par satellites. Conv.
 
 0.784.607
 
@@ -951,8 +946,9 @@ Découverts et emprunts
 1) Pour faire face à des insuffisances de liquidités, en attendant la rentrée de recettes
 suffisantes ou des contributions au capital, l’Organisation peut, sur décision du
 Conseil, conclure des accords portant sur des découverts.
-2) Dans des circonstances exceptionnelles et afin de financer toute activité entreprise par elle conformément à l’art. 3 de la Convention ou pour faire face à toute responsabilité encourue par elle, l’Organisation peut contracter des emprunts sur décision du Conseil. L’encours desdits emprunts est considéré comme un engagement
-contractuel en capital aux fins de l’art. IV.
+2) Dans des circonstances exceptionnelles et afin de financer toute activité entreprise par elle conformément à l’art. 3 de la Convention ou pour faire face à toute
+responsabilité encourue par elle, l’Organisation peut contracter des emprunts sur
+décision du Conseil. L’encours desdits emprunts est considéré comme un engagement contractuel en capital aux fins de l’art. IV.
 Art. XI
 
 Responsabilité
@@ -970,7 +966,7 @@ application de cet article.
 
 18
 
-Organisation internationale de télécommunications mobiles par satellites
+Organisation internationale de télécommunications mobiles par satellites. Conv.
 
 0.784.607
 
@@ -1014,8 +1010,8 @@ prend effet et des modalités proposées pour le règlement ainsi qu’il est pr
 par. 3). La notification comprend un relevé:
 a)
 
-de la somme à verser par l’Organisation au Signataire, cette somme étant obtenue en multipliant la part d’investissement du Signataire à la date à laquelle le retrait volontaire ou obligatoire prend effet par le montant fixé à l’issue
-d’une évaluation effectuée conformément à l’article VI à ladite date;
+de la somme à verser par l’Organisation au Signataire, cette somme étant obtenue en multipliant la part d’investissement du Signataire à la date à laquelle le retrait volontaire ou obligatoire prend effet par le montant fixé à
+l’issue d’une évaluation effectuée conformément à l’article VI à ladite date;
 
 19
 
@@ -1066,7 +1062,7 @@ une structure exploitée en milieu marin obtient sa licence ou, dans le cas de s
 
 20
 
-Organisation internationale de télécommunications mobiles par satellites
+Organisation internationale de télécommunications mobiles par satellites. Conv.
 
 0.784.607
 
@@ -1178,7 +1174,7 @@ f)
 
 des autres notifications et communications ayant trait au présent Accord.
 
-Organisation internationale de télécommunications mobiles par satellites
+Organisation internationale de télécommunications mobiles par satellites. Conv.
 
 0.784.607
 
@@ -1188,8 +1184,7 @@ enregistrement et publication, conformément à l’Art. 102 de la Charte des Na
 Unies9.
 En foi de quoi, les soussignés, dûment autorisés, ont signé le présent Accord.
 Fait à Londres ce trois septembre mil neuf cent soixante-seize en langues anglaise,
-espagnole, française et russe, tous les textes faisant également foi, en un seul exemplaire qui est déposé auprès du Dépositaire qui en adresse une copie certifiée
-conforme au Gouvernement de chacun des Etats qui ont été invités à participer à la
+espagnole, française et russe, tous les textes faisant également foi, en un seul exemplaire qui est déposé auprès du Dépositaire qui en adresse une copie certifiée conforme au Gouvernement de chacun des Etats qui ont été invités à participer à la
 Conférence internationale sur la création d’un système maritime international à
 satellites, au Gouvernement de tout autre Etat qui signe la Convention ou qui y
 adhère et à chaque Signataire.
@@ -1248,7 +1243,6 @@ Egypte
 Ghana
 Irak
 République-unie du Cameroun
-
 24
 
 17,00
@@ -1290,7 +1284,7 @@ République-unie du Cameroun
 0,05
 0,05
 
-Organisation internationale de télécommunications mobiles par satellites
+Organisation internationale de télécommunications mobiles par satellites. Conv.
 
 Thaïlande
 Turquie
@@ -1352,11 +1346,11 @@ e) et f) de la présente Annexe.
 
 26
 
-Organisation internationale de télécommunications mobiles par satellites
+Organisation internationale de télécommunications mobiles par satellites. Conv.
 
 0.784.607
 
-Champ d’application le 31 mai 201310
+Champ d’application le 4 décembre 201410
 Etats parties
 
 Ratification
@@ -1372,6 +1366,7 @@ Entrée en vigueur
 Afrique du Sud
 Algérie
 Allemagne*
+Antigua et Barbuda
 Arabie Saoudite
 Argentine
 Australie
@@ -1392,6 +1387,7 @@ Hong Kong
 Chypre
 Colombie
 Comores
+Corée (Nord)
 Corée (Sud)
 Costa Rica
 Croatie
@@ -1403,12 +1399,11 @@ Espagne
 Etats-Unis
 Finlande
 France
-Gabon
-Ghana
 
 3 mars
 15 juillet
 23 octobre
+12 octobre
 5 octobre
 2 octobre
 16 mars
@@ -1429,6 +1424,7 @@ Ghana
 8 juin
 28 octobre
 22 novembre
+15 octobre
 16 septembre
 5 juin
 24 novembre
@@ -1440,12 +1436,11 @@ Ghana
 15 février
 12 juillet
 18 octobre
-28 décembre
-11 juillet
 
 3 mars
 16 juillet
 23 octobre
+12 octobre
 5 octobre
 2 octobre
 16 juillet
@@ -1466,6 +1461,7 @@ Ghana
 8 juin
 28 octobre
 22 novembre
+15 octobre
 16 septembre
 5 juin
 24 novembre
@@ -1477,14 +1473,13 @@ Ghana
 16 juillet
 16 juillet
 18 octobre
-28 décembre
-11 juillet
 
 10
 
 1994 A
 1979 Si
 1979
+2009 A
 1983 A
 1979 A
 1979
@@ -1505,6 +1500,7 @@ Ghana
 1992 A
 1987 A
 2000 A
+2013 A
 1985 A
 1995 A
 1992 A
@@ -1516,12 +1512,11 @@ Ghana
 1979 Si
 1979
 1979
-1984 A
-1995 A
 
 1994
 1979
 1979
+2009
 1983
 1979
 1979
@@ -1542,6 +1537,7 @@ Ghana
 1992
 1987
 2000
+2013
 1985
 1995
 1992
@@ -1553,10 +1549,8 @@ Ghana
 1979
 1979
 1979
-1984
-1995
 
-RO 1989 1926, 1990 1940, 2003 372, 2007 4463, RO 2013 1597.
+RO 1989 1926, 1990 1940, 2003 372, 2007 4463, 2013 1597, 2015 181.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1578,8 +1572,11 @@ réserve de ratification
 
 Entrée en vigueur
 
+Gabon
+Ghana
 Grèce
 Hongrie
+Iles Cook
 Iles Marshall
 Inde
 Indonésie*
@@ -1589,6 +1586,7 @@ Islande
 Israël
 Italie
 Japon
+Jordanie
 Kenya
 Koweït
 Lettonie
@@ -1601,28 +1599,27 @@ Maroc
 Maurice
 Mexique
 Monaco
+Mongolie
+Monténégro
 Mozambique
 Nigéria
 Norvège
 Nouvelle-Zélande
 Oman
 Pakistan
+Palaos
 Panama
-Pays-Bas*
+Pays-Bas* a
 Aruba
 Curaçao
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
-Sint Maarten
-Pérou
-Philippines
-Pologne
-Portugal
-Qatar
-République tchèque
 
+28 décembre
+11 juillet
 13 juillet
 24 juillet
+31 octobre
 12 mai
 6 juin
 9 octobre
@@ -1632,6 +1629,7 @@ République tchèque
 13 octobre
 10 juillet
 25 novembre
+18 novembre
 21 juillet
 25 février
 22 mars
@@ -1644,19 +1642,25 @@ République tchèque
 7 décembre
 10 janvier
 1er octobre
+28 septembre
+6 juin
 18 avril
 23 février
 10 octobre
 17 août
 30 décembre
 6 février
+29 septembre
 26 octobre
 15 juin
-24 décembre
+15 juin
 15 juin
 
+1984 A
+1995 A
 1979
 1997 A
+2007 A
 1997 A
 1978
 1986 A
@@ -1666,6 +1670,7 @@ République tchèque
 1987 A
 1979
 1977
+2014 A
 1998 A
 1977
 1995 A
@@ -1678,19 +1683,25 @@ République tchèque
 1992 A
 1994 A
 1990 A
+2011 A
+2006 S
 1990 A
 1988 A
 1978
 1977 Si
 1980 A
 1985 A
+2011 A
 1987 A
 1979
-1985
+1979
 1979
 
+28 décembre
+11 juillet
 16 juillet
 24 juillet
+31 octobre
 12 mai
 16 juillet
 9 octobre
@@ -1700,6 +1711,7 @@ République tchèque
 13 octobre
 16 juillet
 16 juillet
+18 novembre
 21 juillet
 16 juillet
 22 mars
@@ -1712,19 +1724,25 @@ République tchèque
 7 décembre
 10 janvier
 1er octobre
+28 septembre
+6 juin
 18 avril
 23 février
 16 juillet
 16 juillet
 30 décembre
 6 février
+29 septembre
 26 octobre
 16 juillet
-1er janvier
+16 juillet
 16 juillet
 
+1984
+1995
 1979
 1997
+2007
 1997
 1979
 1986
@@ -1734,6 +1752,7 @@ République tchèque
 1987
 1979
 1979
+2014
 1998
 1979
 1995
@@ -1746,56 +1765,31 @@ République tchèque
 1992
 1994
 1990
+2011
+2006
 1990
 1988
 1979
 1979
 1980
 1985
+2011
 1987
 1979
-1986
+1979
 1979
 
 15 juin
-15 juin
-30 octobre
-30 mars
-3 juillet
-13 juillet
-28 septembre
-31 décembre
 
 1979
-1979
-1987 A
-1981 A
-1979
-1979 Si
-1987 A
-1992 S
 
 16 juillet
-16 juillet
-30 octobre
-30 mars
-16 juillet
-16 juillet
-28 septembre
-1er janvier
 
 1979
-1979
-1987
-1981
-1979
-1979
-1987
-1993
 
 28
 
-Organisation internationale de télécommunications mobiles par satellites
+Organisation internationale de télécommunications mobiles par satellites. Conv.
 
 Etats parties
 
@@ -1807,6 +1801,13 @@ Signature sans
 réserve de ratification
 (Si)
 
+Sint Maarten
+Pérou
+Philippines
+Pologne
+Portugal
+Qatar
+République tchèque
 Roumanie
 Royaume-Uni*
 Bermudes
@@ -1824,9 +1825,18 @@ Tonga
 Tunisie
 Turquie
 Ukraine
+Vanuatu
 Venezuela
 Vietnam
+Yémen
 
+15 juin
+30 octobre
+30 mars
+3 juillet
+13 juillet
+28 septembre
+31 décembre
 27 septembre
 30 avril
 22 août
@@ -1844,15 +1854,26 @@ Vietnam
 9 mai
 16 novembre
 29 mars
+20 août
 27 avril
 15 avril
+24 janvier
 
 *
+
+a
 
 0.784.607
 
 Entrée en vigueur
 
+1979
+1987 A
+1981 A
+1979
+1979 Si
+1987 A
+1992 S
 1990 A
 1979
 1979
@@ -1870,9 +1891,18 @@ Entrée en vigueur
 1983 A
 1989
 1979
+2008
 2005 A
 1998 A
+2011 A
 
+16 juillet
+30 octobre
+30 mars
+16 juillet
+16 juillet
+28 septembre
+1er janvier
 27 septembre
 16 juillet
 22 août
@@ -1890,9 +1920,18 @@ Entrée en vigueur
 9 mai
 16 novembre
 16 juillet
+20 août
 27 avril
 15 avril
+24 janvier
 
+1979
+1987
+1981
+1979
+1979
+1987
+1993
 1990
 1979
 1979
@@ -1910,14 +1949,17 @@ Entrée en vigueur
 1983
 1989
 1979
+2008
 2005
 1998
+2011
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
 consultés à l'adresse du site Internet l’Organisation maritime internationale (OMI):
 www.imo.org ou obtenus à la Direction du droit international public (DDIP), Section des
 traités internationaux, 3003 Berne.
+Pour le Royaume en Europe.
 
 29
 
