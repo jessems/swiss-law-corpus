@@ -4,16 +4,14 @@ sr: "0.784.607"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926"
 title: "Convenzione del 3 settembre 1976 istitutiva dell'Organizzazione internazionale per le telecomunicazioni mobili via satellite (con Acc. operativo e All.)"
 lang: "it"
-version: "2013-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20130531/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20130531-it-pdf-a.pdf"
+version: "2014-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20141204/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20141204-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-?
+Traduzione1
 
 0.784.607
-
-Traduzione1
 
 Convenzione istitutiva
 dell’Organizzazione internazionale per le telecomunicazioni
@@ -23,7 +21,7 @@ Approvata dall’Assemblea federale il 16 dicembre 19883
 Strumento d’adesione depositato dalla Svizzera il 17 maggio 1989
 Entrata in vigore per la Svizzera il 17 maggio 1989
 
-(Stato 31 maggio 2013)
+(Stato 4 dicembre 2014)
 
 Gli Stati parti della presente convenzione,
 Considerando il principio enunciato nella risoluzione 1721 (XVI) dell’Assemblea
@@ -40,10 +38,11 @@ Riconoscendo che l’Organizzazione internazionale per le telecomunicazioni mobi
 via satellite ha creato, conformemente al suo obiettivo originale, un sistema mondiale di comunicazioni mobili via satellite per le comunicazioni marittime, segnatamente dei mezzi che permettono le comunicazioni di soccorso e di sicurezza, che sono
 specificate nella Convenzione internazionale del 19745 per la salvaguardia della vita
 umana in mare, con le sue modifiche, e nel Regolamento delle radiocomunicazioni6
-così come stipulato nella Costituzione7 e nella Convenzione8 dell’Unione internaRU 1989 1926
+così come stipulato nella Costituzione7 e nella Convenzione8 dell’Unione internazionale delle telecomunicazioni, con le sue modifiche, quale risposta ad alcune
+
+RU 1989 1926
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dall’originale francese.
 2
 La presente Conv., nonchè il suo all. e l’Acc. operativo, è stata aggiornata giusta gli
 emendamenti dell’Assemblea Inmarsat del 16 ott. 1985, del 19 gen. 1989
@@ -67,7 +66,6 @@ RS 0.784.02
 
 Telecomunicazioni
 
-zionale delle telecomunicazioni, con le sue modifiche, quale risposta ad alcune
 esigenze di radiocomunicazione del Sistema mondiale di soccorso e sicurezza in
 mare (SMSSM),
 Ricordando che l’Organizzazione aveva allargato il suo obiettivo originale creando
@@ -90,6 +88,7 @@ Affermando che un controllo intergovernativo è necessario per assicurare che la
 Società adempia i suoi obblighi di fornitore di servizi per il Sistema mondiale di
 soccorso e di sicurezza in mare (SMSSM) e rispetti gli altri principi di base,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Definizioni
@@ -123,7 +122,8 @@ e)
 «SMSSM» indica il Sistema mondiale di soccorso e di sicurezza in mare,
 così come stabilito dall’Organizzazione marittima internazionale.
 
-Organizzazione internazionale per le telecomunicazioni mobili via satellite
+Organizzazione internazionale per le telecomunicazioni mobili via satellite.
+Conv. istitutiva
 
 Art. 2
 
@@ -258,7 +258,8 @@ f)
 esercita tutte le altre funzioni che le incombono, in virtù di un qualunque
 altro articolo della presente Convenzione.
 
-Organizzazione internazionale per le telecomunicazioni mobili via satellite
+Organizzazione internazionale per le telecomunicazioni mobili via satellite.
+Conv. istitutiva
 
 Art. 9
 
@@ -315,13 +316,13 @@ Una Parte non è responsabile in quanto tale degli atti e delle obbligazioni
 dell’Organizzazione o della Società, se non per quanto concerne coloro che non sono
 Parti o le persone fisiche o giuridiche che potrebbe rappresentare e unicamente nella
 misura in cui tale responsabilità può derivare dai trattati in vigore tra la Parte e la
-non-Parte interessata. Tuttavia, le disposizioni che precedono non proibiscono ad
 5
 
 0.784.607
 
 Telecomunicazioni
 
+non-Parte interessata. Tuttavia, le disposizioni che precedono non proibiscono ad
 una Parte che sia tenuta, in virtù di un siffatto trattato, ad indennizzare una non-Parte
 o una persona fisica o giuridica che essa rappresenti, di invocare i diritti che possano
 derivare da detto trattato nei confronti di qualsiasi altra Parte.
@@ -376,7 +377,8 @@ a)
 
 firma senza riserva di ratifica, accettazione o approvazione; oppure
 
-Organizzazione internazionale per le telecomunicazioni mobili via satellite
+Organizzazione internazionale per le telecomunicazioni mobili via satellite.
+Conv. istitutiva
 
 0.784.607
 
@@ -478,9 +480,11 @@ la convenzione o che vi aderisca.
 
 RS 0.120
 
-Organizzazione internazionale per le telecomunicazioni mobili via satellite
+Organizzazione internazionale per le telecomunicazioni mobili via satellite.
+Conv. istitutiva
 
 0.784.607
+
 Allegato
 
 Procedure da seguire per la composizione delle controversie
@@ -529,13 +533,13 @@ consultano per la scelta di un terzo arbitro. Questi non deve avere la medesima
 nazionalità di una delle Parti in controversia, non deve risiedere sul territorio di una
 delle Parti né deve essere al servizio di alcuna di esse.
 3) Ove l’una o l’altra Parte non designi un arbitro nei termini previsti o se il terzo
-arbitro non viene nominato nei tempi previsti, il presidente della Corte internazionale di giustizia o, se egli ne è impedito ovvero abbia la medesima nazionalità di una
-9
+arbitro non viene nominato nei tempi previsti, il presidente della Corte internaziona9
 
 0.784.607
 
 Telecomunicazioni
 
+le di giustizia o, se egli ne è impedito ovvero abbia la medesima nazionalità di una
 Parte in controversia, il vice-presidente o, se questo ne è impedito o ha la medesima
 nazionalità di una qualunque delle Parti, il giudice più anziano che non abbia la
 stessa nazionalità di una qualunque delle Parti in controversia può, su richiesta di
@@ -576,10 +580,10 @@ tribunale lo ritenga opportuno si potrà procedere alla presentazione di argomen
 che contiene le sue argomentazioni, la descrizione dei fatti relativi con prove a
 sostegno e i principi giuridici invocati. Il promemoria della Parte attrice è seguito da
 una contromemoria della Parte convenuta. La Parte attrice può presentare una replica alla contromemoria della Parte convenuta che può presentare una controreplica.
-
 10
 
-Organizzazione internazionale per le telecomunicazioni mobili via satellite
+Organizzazione internazionale per le telecomunicazioni mobili via satellite.
+Conv. istitutiva
 
 0.784.607
 
@@ -657,7 +661,8 @@ dell’Organizzazione.
 
 12
 
-Organizzazione internazionale per le telecomunicazioni mobili via satellite
+Organizzazione internazionale per le telecomunicazioni mobili via satellite.
+Conv. istitutiva
 
 0.784.607
 
@@ -669,6 +674,7 @@ internazionale per le telecomunicazioni mobili via satellite (Inmarsat) si impeg
 nella suddetta convenzione a firmare il presente accordo operativo o a designare un
 organismo competente per firmarlo,
 hanno convenuto quanto segue:
+
 Art. I
 
 Definizioni
@@ -711,7 +717,6 @@ a)
 
 tutti i costi diretti e indiretti relativi alla progettazione, alla messa a punto,
 all’acquisizione, alla costruzione e alla messa in opera del settore spaziale
-
 13
 
 0.784.607
@@ -769,7 +774,8 @@ sarà attribuita al Firmatario designato dalla Parte che esercita la sua autorit
 nave, sull’aeromobile o sulla stazione terrestre mobile di terra. La parte corrispondente al territorio del Paese dal quale proviene o al quale è destinato il traffico verrà
 14
 
-Organizzazione internazionale per le telecomunicazioni mobili via satellite
+Organizzazione internazionale per le telecomunicazioni mobili via satellite.
+Conv. istitutiva
 
 0.784.607
 
@@ -869,7 +875,8 @@ indicante ogni insufficienza o eccedenza nei pagamenti, la remunerazione
 esigibile sarà calcolata mensilmente e si riferirà all’ammontare netto degli
 elementi indicati al comma a).
 
-Organizzazione internazionale per le telecomunicazioni mobili via satellite
+Organizzazione internazionale per le telecomunicazioni mobili via satellite.
+Conv. istitutiva
 
 0.784.607
 
@@ -925,7 +932,6 @@ alle loro rispettive quote di investimento, del saldo disponibile a titolo di re
 Firmatari, il Consiglio istituirà un’indennità per i rischi legati agli investimenti
 effettuati nell’Inmarsat e, tenendo conto di tale indennità, fisserà un tasso il più
 vicino possibile al costo del danaro sul mercato internazionale.
-
 17
 
 0.784.607
@@ -981,7 +987,8 @@ ad un obbligo assunto dall’Organizzazione in applicazione della convenzione o 
 
 0.784.607
 
-Organizzazione internazionale per le telecomunicazioni mobili via satellite
+Organizzazione internazionale per le telecomunicazioni mobili via satellite.
+Conv. istitutiva
 
 presente accordo, l’Organizzazione
 dell’indennizzo versato.
@@ -1037,9 +1044,7 @@ valutazione effettuata conformemente all’articolo VI, alla suddetta data;
 b)
 
 di ogni somma dovuta dal Firmatario all’Organizzazione e rappresentante la
-sua quota di contributo al capitale a titolo di impegni contrattuali espressamente autorizzati prima della data di ricevimento dell’avviso della sua decisione di ritirarsi, o, a seconda del caso, prima della data in cui il ritiro obbli-
-
-19
+sua quota di contributo al capitale a titolo di impegni contrattuali espressamente autorizzati prima della data di ricevimento dell’avviso della sua decisione di ritirarsi, o, a seconda del caso, prima della data in cui il ritiro obbli19
 
 0.784.607
 
@@ -1088,7 +1093,8 @@ autorizzato.
 dell’Organizzazione, per quanto riguarda le stazioni terrestri per le quali egli ha
 20
 
-Organizzazione internazionale per le telecomunicazioni mobili via satellite
+Organizzazione internazionale per le telecomunicazioni mobili via satellite.
+Conv. istitutiva
 
 0.784.607
 
@@ -1205,7 +1211,8 @@ Nazioni Unite per la registrazione e la pubblicazione, conformemente all’artic
 
 RS 0.120
 
-Organizzazione internazionale per le telecomunicazioni mobili via satellite
+Organizzazione internazionale per le telecomunicazioni mobili via satellite.
+Conv. istitutiva
 
 0.784.607
 
@@ -1266,7 +1273,7 @@ Algeria
 Egitto
 Ghana
 Iraq
-
+Repubblica unita del Camerun
 24
 
 17,00
@@ -1306,16 +1313,17 @@ Iraq
 0,05
 0,05
 0,05
+0,05
 
-Organizzazione internazionale per le telecomunicazioni mobili via satellite
+Organizzazione internazionale per le telecomunicazioni mobili via satellite.
+Conv. istitutiva
 
-Repubblica unita del Camerun
 Thailandia
 Turchia
 Totale
 
 0.784.607
-0,05
+
 0,05
 0,05
 101,45
@@ -1367,11 +1375,12 @@ dei paragrafi c), d), e) e f) del presente allegato.
 
 26
 
-Organizzazione internazionale per le telecomunicazioni mobili via satellite
+Organizzazione internazionale per le telecomunicazioni mobili via satellite.
+Conv. istitutiva
 
 0.784.607
 
-Campo d’applicazione il 31 maggio 201311
+Campo d’applicazione il 4 dicembre 201411
 Stati partecipanti
 
 Ratifica
@@ -1382,6 +1391,7 @@ Firmato senza riserva
 di ratificazione (F)
 
 Algeria
+Antigua e Barbuda
 Arabia Saudita
 Argentina
 Australia
@@ -1403,6 +1413,8 @@ Hong Kong
 Cipro
 Colombia
 Comore
+Cook, Isole
+Corea (Nord)
 Corea (Sud)
 Costa Rica
 Croazia
@@ -1414,12 +1426,9 @@ Filippine
 Finlandia
 Francia
 Gabon
-Germania
-Ghana
-Giappone
-Grecia
 
 15 luglio
+12 ottobre
 5 ottobre
 2 ottobre
 16 marzo
@@ -1441,6 +1450,8 @@ Grecia
 8 giugno
 28 ottobre
 22 novembre
+31 ottobre
+15 ottobre
 16 settembre
 5 giugno
 24 novembre
@@ -1452,16 +1463,13 @@ Grecia
 12 luglio
 18 ottobre
 28 dicembre
-23 ottobre
-11 luglio
-25 novembre
-13 luglio
 
 11
 
 Entrata in vigore
 
 1979 F
+2009 A
 1983 A
 1979 A
 1979
@@ -1483,6 +1491,8 @@ Entrata in vigore
 1992 A
 1987 A
 2000 A
+2007 A
+2013 A
 1985 A
 1995 A
 1992 A
@@ -1494,12 +1504,9 @@ Entrata in vigore
 1979
 1979
 1984 A
-1979
-1995 A
-1977
-1979
 
 16 luglio
+12 ottobre
 5 ottobre
 2 ottobre
 16 luglio
@@ -1521,6 +1528,8 @@ Entrata in vigore
 8 giugno
 28 ottobre
 22 novembre
+31 ottobre
+15 ottobre
 16 settembre
 5 giugno
 24 novembre
@@ -1532,12 +1541,9 @@ Entrata in vigore
 16 luglio
 18 ottobre
 28 dicembre
-23 ottobre
-11 luglio
-16 luglio
-16 luglio
 
 1979
+2009
 1983
 1979
 1979
@@ -1559,6 +1565,8 @@ Entrata in vigore
 1992
 1987
 2000
+2007
+2013
 1985
 1995
 1992
@@ -1570,12 +1578,8 @@ Entrata in vigore
 1979
 1979
 1984
-1979
-1995
-1979
-1979
 
-RU 1989 1926, 1990 1940, 2003 372, 2007 4463 e 2013 1597.
+RU 1989 1926, 1990 1940, 2003 372, 2007 4463, 2013 1597 e 2015 181.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1594,6 +1598,11 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Germania
+Ghana
+Giappone
+Giordania
+Grecia
 India
 Indonesia*
 Iran
@@ -1614,6 +1623,8 @@ Marshall, Isole
 Maurizio
 Messico
 Monaco
+Mongolia
+Montenegro
 Mozambico
 Nigeria
 Norvegia
@@ -1626,17 +1637,15 @@ Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Sint Maarten
 Pakistan
+Palau
 Panama
 Perù
-Polonia
-Portogallo
-Qatar
-Regno Unito*
-Bermuda
-Romania
-Russia
-Senegal
 
+23 ottobre
+11 luglio
+25 novembre
+18 novembre
+13 luglio
 6 giugno
 9 ottobre
 12 ottobre
@@ -1657,15 +1666,22 @@ Senegal
 7 dicembre
 10 gennaio
 1° ottobre
+28 settembre
+6 giugno
 18 aprile
 23 febbraio
 10 ottobre
 17 agosto
 30 dicembre
 15 giugno
-24 dicembre
+15 giugno
 15 giugno
 
+1979
+1995 A
+1977
+2014 A
+1979
 1978
 1986 A
 1984 A
@@ -1686,15 +1702,22 @@ Senegal
 1992 A
 1994 A
 1990 A
+2011 A
+2006 S
 1990 A
 1988 A
 1978
 1977 F
 1980 A
 1979
-1985
+1979
 1979
 
+23 ottobre
+11 luglio
+16 luglio
+18 novembre
+16 luglio
 16 luglio
 9 ottobre
 12 ottobre
@@ -1715,15 +1738,22 @@ Senegal
 7 dicembre
 10 gennaio
 1° ottobre
+28 settembre
+6 giugno
 18 aprile
 23 febbraio
 16 luglio
 16 luglio
 30 dicembre
 16 luglio
-1° gennaio
+16 luglio
 16 luglio
 
+1979
+1995
+1979
+2014
+1979
 1979
 1986
 1984
@@ -1744,76 +1774,51 @@ Senegal
 1992
 1994
 1990
+2011
+2006
 1990
 1988
 1979
 1979
 1980
 1979
-1986
+1979
 1979
 
 15 giugno
 15 giugno
 6 febbraio
+29 settembre
 26 ottobre
 30 ottobre
-3 luglio
-13 luglio
-28 settembre
-30 aprile
-22 agosto
-27 settembre
-13 marzo
-16 giugno
 
 1979
 1979
 1985 A
+2011 A
 1987 A
 1987 A
-1979
-1979 F
-1987 A
-1979
-1979
-1990 A
-1979
-1994 A
 
 16 luglio
 16 luglio
 6 febbraio
+29 settembre
 26 ottobre
 30 ottobre
-16 luglio
-16 luglio
-28 settembre
-16 luglio
-22 agosto
-27 settembre
-16 luglio
-16 giugno
 
 1979
 1979
 1985
+2011
 1987
 1987
-1979
-1979
-1987
-1979
-1979
-1990
-1979
-1994
 
 28
 
 Entrata in vigore
 
-Organizzazione internazionale per le telecomunicazioni mobili via satellite
+Organizzazione internazionale per le telecomunicazioni mobili via satellite.
+Conv. istitutiva
 
 Stati partecipanti
 
@@ -1824,6 +1829,14 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Polonia
+Portogallo
+Qatar
+Regno Unito*
+Bermuda
+Romania
+Russia
+Senegal
 Serbia
 Singapore
 Slovacchia
@@ -1840,9 +1853,19 @@ Tunisia
 Turchia
 Ucraina
 Ungheria
+Vanuatu
 Venezuela
 Vietnam
+Yemen
 
+3 luglio
+13 luglio
+28 settembre
+30 aprile
+22 agosto
+27 settembre
+13 marzo
+16 giugno
 19 febbraio
 29 giugno
 20 luglio
@@ -1859,13 +1882,23 @@ Vietnam
 16 novembre
 29 marzo
 24 luglio
+20 agosto
 27 aprile
 15 aprile
+24 gennaio
 
 0.784.607
 
 Entrata in vigore
 
+1979
+1979 F
+1987 A
+1979
+1979
+1990 A
+1979
+1994 A
 2002 S
 1979 F
 1993 A
@@ -1882,9 +1915,19 @@ Entrata in vigore
 1989
 1979
 1997 A
+2008
 2005 A
 1998 A
+2011 A
 
+16 luglio
+16 luglio
+28 settembre
+16 luglio
+22 agosto
+27 settembre
+16 luglio
+16 giugno
 27 aprile
 16 luglio
 20 luglio
@@ -1901,9 +1944,19 @@ Entrata in vigore
 16 novembre
 16 luglio
 24 luglio
+20 agosto
 27 aprile
 15 aprile
+24 gennaio
 
+1979
+1979
+1987
+1979
+1979
+1990
+1979
+1994
 1992
 1979
 1993
@@ -1920,8 +1973,10 @@ Entrata in vigore
 1989
 1979
 1997
+2008
 2005
 1998
+2011
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi possono essere
