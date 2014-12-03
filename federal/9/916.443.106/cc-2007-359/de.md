@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2014-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141118/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141118-de-pdf-a.pdf"
+version: "2014-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141204/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141204-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 18. November 2014)
+vom 16. Mai 2007 (Stand am 4. Dezember 2014)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -222,7 +222,7 @@ Tiere und bestimmten frischen Fleisches in die Europäische
 Union zulässig ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 73 vom 20.3.2010, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 1044/2013, ABl. L 284 vom 26.10.2013, S. 12.
+Nr. 1218/2014, ABl. L 329 vom 14.11.2014, S. 20.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
 BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
@@ -266,8 +266,8 @@ vom 15. Mai 2014 (AS 2014 1209), vom 26. Mai 2014 (AS 2014 1265), vom 12. Juni
 2014 (AS 2014 1711), vom 19. Juni 2014 (AS 2014 1887), vom 15. Juli 2014 (AS 2014
 2377), vom 16. Juli 2014 (AS 2014 2379), vom 30. Juli 2014 (AS 2014 2469), vom 6.
 Aug. 2014 (AS 2014 2497), vom 15. Sept. 2014 (AS 2014 3017), vom 24. Sept. 2014 (AS
-2014 3139), vom 7. Okt. 2014 (AS 2014 3191) und vom 10. Nov. 2014, in Kraft seit 18.
-Nov. 2014 (AS 2014 4051).
+2014 3139), vom 7. Okt. 2014 (AS 2014 3191), vom 10. Nov. 2014 (AS 2014 4051) und
+vom 2. Dez. 2014, in Kraft seit 4. Dez. 2014 (AS 2014 4413).
 
 916.443.106
 
@@ -698,6 +698,10 @@ Gemeinschaft, zur Änderung der Richtlinien 90/426/EWG und
 ABl. L 139 vom 30.4.2004, S. 321;
 zuletzt geändert durch Durchführungsbeschluss
 Nr. 2012/253/EU, ABl. L 125 vom 12.5.2012, S. 51.
+Verordnung (EU) Nr. 206/2010 der Kommission vom
+12. März 2010 zur Erstellung von Listen der Drittländer,
+Gebiete und Teile davon, aus denen das Verbringen
+bestimmter Tiere und bestimmten frischen Fleisches in die
 
 10
 
@@ -709,14 +713,10 @@ Kategorie
 
 EU-Erlass
 
-Verordnung (EU) Nr. 206/2010 der Kommission vom
-12. März 2010 zur Erstellung von Listen der Drittländer,
-Gebiete und Teile davon, aus denen das Verbringen
-bestimmter Tiere und bestimmten frischen Fleisches in die
 Europäische Union zulässig ist, und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 73 vom
 20.3.2010, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 1044/2013, ABl. L 284 vom 26.10.2013, S. 12.
+Nr. 1218/2014, ABl. L 329 vom 14.11.2014, S. 20.
 Entscheidung 2005/290/EG der Kommission vom
 4. April 2005 über vereinfachte Veterinärbescheinigungen für
 die Einfuhr von Rindersperma und frischem Schweinefleisch
@@ -770,19 +770,19 @@ Entscheidung 93/196/EWG der Kommission vom
 5. Februar 1993 über die tierseuchenrechtlichen Bedingungen
 und die Beurkundung für die Einfuhr von Schlachtequiden,
 ABl. L 86 vom 6.4.1993, S. 7;
+zuletzt geändert durch Durchführungsbeschluss 2013/718/EU,
+ABl. L 326 vom 6.12.2013, S. 49.
 
 11
 
 916.443.106
 
-Kategorie
-
 Landwirtschaftliche Produktion
+
+Kategorie
 
 EU-Erlass
 
-zuletzt geändert durch Durchführungsbeschluss 2013/718/EU,
-ABl. L 326 vom 6.12.2013, S. 49.
 6. registrierte Equiden;
 Zucht- und Nutzequiden
 
