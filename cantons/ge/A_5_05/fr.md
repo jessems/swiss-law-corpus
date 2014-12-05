@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2014-09-06"
-source: "https://www.lexfind.ch/tolv/169880/fr"
+version: "2014-12-06"
+source: "https://www.lexfind.ch/tolv/169881/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -710,8 +710,7 @@ En cas d’égalité des suffrages, il est procédé à un tirage au sort public
 Art. 100 (64) Second tour
 1 Si un second tour de scrutin est nécessaire pour compléter l’élection, il a lieu dans les 3 semaines suivant le premier tour. A titre exceptionnel, si le nombre élevé de candidatures ne
 permet pas l’organisation du scrutin dans le délai précité, le second tour peut avoir lieu dans les 5 semaines suivant le premier tour.
-2 Dans ce second tour, seuls peuvent déposer une liste les partis politiques, autres associations ou groupements qui ont participé au premier tour. La dénomination de la liste doit être
-identique à celle utilisée lors du premier tour ou correspondre strictement au regroupement de plusieurs listes du premier tour.
+2 Dans ce second tour, seuls peuvent déposer une liste les partis politiques, autres associations ou groupements qui ont participé au premier tour. (65)
 Art. 100A(53) Vacance en cours de mandat
 1 En cas de vacance en cours de mandat, le nouveau magistrat est élu jusqu’à la fin de la période administrative concernée. Le Conseil d’Etat fixe la date d’entrée en fonction.
 2 Une élection complémentaire n’est toutefois pas organisée si une seule vacance se produit dans les 6 mois avant la fin de la période administrative. L’article 119 est réservé.
@@ -740,8 +739,8 @@ Art. 104 Présentation du bulletin de vote
 L’élection des maires et des adjoints se fait sur le même bulletin qui précise à quelle fonction chaque candidat est présenté.
 Art. 105 (53)
 Art. 106 Incompatibilité pour cause de parenté
-
 1 Ne peuvent être élus simultanément dans une même commune aux fonctions de conseiller administratif, de maire et d’adjoint : des conjoints, des partenaires enregistrés, des parents
+
 en ligne directe, des frères et des sœurs, ainsi que des alliés au premier degré.(37)
 2 En cas d’incompatibilité, le candidat ayant obtenu le plus de suffrages est élu.
 3 En cas d’égalité de voix, il est procédé à un tirage au sort public par les soins de la chancellerie d’Etat. (64)
@@ -818,8 +817,8 @@ Art. 123 (17) Liste de candidats
 2 Les listes de candidats doivent être signées par 20 employeurs ou salariés éligibles, appartenant au même groupe professionnel et déposées le lundi avant midi 5 semaines au moins
 avant le jour du scrutin.
 3 Les listes de candidats doivent porter le nom d’un candidat au moins et être accompagnées de l’acceptation écrite de chaque candidat.
-
 4 Les listes sont pourvues d’un numéro d’ordre selon la date de leur dépôt.
+
 5 Le candidat qui ne veut pas être maintenu sur une liste doit en informer, par écrit, le service des votations et élections (34), au plus tard 2 jours après le dépôt des listes de candidats
 (mercredi à midi). Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel au plus tard 3 jours après le dépôt des listes de candidats (jeudi à midi).
 Art. 124 (17) Bulletins
@@ -894,8 +893,8 @@ Lorsque, dans un groupe professionnel, le nombre de juges s’avère insuffisant
 président ou le vice-président du groupe concerné en informe le Conseil d’Etat, lequel peut décider, après consultation des organisations professionnelles, de procéder à un scrutin
 complémentaire.
 Art. 140 (17) Fin de la fonction de prud’hommes
-
 1 La fonction de prud’hommes prend fin, sous réserve de l’âge limite fixé par la loi sur l’organisation judiciaire, du 26 septembre 2010 (44) :
+
 a) lorsque le titulaire employeur ou salarié :
 1° a subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur,
 2° est tombé en faillite ou a été l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur;
@@ -1045,9 +1044,9 @@ a) concernant l’exercice du droit de vote :
 connaît la fausseté,
 4° valide sans droit un bulletin électronique, (38)
 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité,
-
 6° vote plus d’une fois dans une même opération électorale;
 b) (9)
+
 c) concernant le bulletin :
 1° reproduit sans droit ou contrefait un bulletin,
 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait,
@@ -1281,7 +1280,10 @@ a. : 53/4, 98, 103/5, 103/6, 105, § 4 de la section 2 du chap. II du titre II, 
 64. n. : 24/9, (d. : 25/5 >> 25/6) 25/5, 25/7, 58/3;
 n.t. : 19/3, 23/2c, 23/2d, 24/1b, 24/8, 25/3, 25/4, 54, 58/2, 65/1b, 66/3, 82/2b, 99, 100, 106/3, 163/2, 176/2;
 a. : 106/4 (d. : 106/5 >> 106/4), 163/3, 176/3 ( d. : 176/4-5 >> 176/3-4)
+65. a. : 100/2 phr. 2
 
 13.03.2014 01.06.2014
 11.04.2014 14.06.2014
 06.06.2014 06.09.2014
+
+10.10.2014 06.12.2014
