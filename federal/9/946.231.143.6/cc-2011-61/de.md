@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Verordnung vom 19. Januar 2011 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2014-10-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20141017/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20141017-de-pdf-a.pdf"
+version: "2014-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20141206/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20141206-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Islamischen Republik Iran
 
 946.231.143.6
 
-vom 19. Januar 2011 (Stand am 17. Oktober 2014)
+vom 19. Januar 2011 (Stand am 6. Dezember 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -55,7 +55,7 @@ AS 2011 383
 SR 946.231
 2
 Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum
-12. Dez. 2014 (AS 2014 433 2609).
+12. Aug. 2015 (AS 2014 433 2609 4695).
 
 1
 
@@ -118,7 +118,7 @@ könnten.
 2
 
 Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum
-12. Dez. 2014 (AS 2014 433 2609).
+12. Aug. 2015 (AS 2014 433 2609 4695).
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
@@ -323,7 +323,7 @@ Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2
 Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
 Eingefügt durch Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
 Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum
-12. Dez. 2014 (AS 2014 433 2609).
+12. Aug. 2015 (AS 2014 433 2609 4695).
 
 5
 
@@ -388,10 +388,10 @@ sätzen 1 und 2 ausgenommen sind Lebensmittel, Gesundheitsleistungen und medizin
 6
 
 Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum
-12. Dez. 2014 (AS 2014 433 2609).
+12. Aug. 2015 (AS 2014 433 2609 4695).
 Eingefügt durch Ziff. I der V vom 4. Juli 2012 (AS 2012 3869). Fassung gemäss Ziff. I
-der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum
-12. Dez. 2014 (AS 2014 433 2609).
+der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum 12. Aug. 2015
+(AS 2014 433 2609 4695).
 Eingefügt durch Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
@@ -614,11 +614,11 @@ Verbotene Bankbeziehungen mit Iran
 26
 
 Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum
-12. Dez. 2014 (AS 2014 433 2609).
+12. Aug. 2015 (AS 2014 433 2609 4695).
 SR 946.202
 SR 514.51
 Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum
-12. Dez. 2014 (AS 2014 433 2609).
+12. Dez. 2014 (AS 2014 433 2609 4695).
 
 9
 
@@ -803,11 +803,11 @@ Ein- und Durchreiseverbot
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in den
 
 Anhängen 5 und 6 aufgeführten natürlichen Personen verboten.
-2 Das Bundesamt für Migration (BFM) kann in Übereinstimmung mit den Beschlüs-
+2 Das Staatssekretariat für Migration (SEM)31 kann in Übereinstimmung mit den
 
-sen des zuständigen Komitees des UNO-Sicherheitsrates Ausnahmen für natürliche
-Personen nach Anhang 5 gewähren.
-3 Das BFM kann für natürliche Personen nach Anhang 6 Ausnahmen gewähren:
+Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrates Ausnahmen für
+natürliche Personen nach Anhang 5 gewähren.
+3 Das SEM kann für natürliche Personen nach Anhang 6 Ausnahmen gewähren:
 
 a.
 
@@ -827,13 +827,17 @@ Verbot der Erfüllung bestimmter Forderungen
 
 Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen und
 Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung direkt oder indirekt durch Massnahmen nach
-dieser Verordnung oder nach der Verordnung vom 14. Februar 200731 über Massnahmen gegenüber der Islamischen Republik Iran verhindert oder beeinträchtigt
+dieser Verordnung oder nach der Verordnung vom 14. Februar 200732 über Massnahmen gegenüber der Islamischen Republik Iran verhindert oder beeinträchtigt
 wurden:
 
 31
 
+32
+
 12
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 [AS 2007 403, 2008 1821 4101, 2010 2879 3569]
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
@@ -844,7 +848,7 @@ a.
 
 iranische Personen oder Organisationen;
 
-b.32 natürliche Personen, Unternehmen und Organisationen nach den Anhängen
+b.33 natürliche Personen, Unternehmen und Organisationen nach den Anhängen
 5, 6 und 7;
 c.
 
@@ -861,7 +865,7 @@ Kontrolle und Vollzug
 des UNO-Sicherheitsrates und der IAEO in Übereinstimmung mit den Resolutionen
 1737 (2006) und 1803 (2008) die Lieferung von Gütern, Technologie und Software.
 2 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
-3 Das BFM vollzieht Artikel 18.
+3 Das SEM vollzieht Artikel 18.
 4 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
 rung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die
@@ -872,17 +876,17 @@ Strafbestimmungen
 
 1 Wer gegen die Artikel 2–6, 6b, 7–10, 12 Absatz 2 oder 13–19 verstösst, wird nach
 
-Artikel 9 EmbG bestraft.33
+Artikel 9 EmbG bestraft.34
 2 Wer gegen die Artikel 6a, 6c, 11 oder 12 Absatz 1 verstösst, wird nach Artikel 10
 
-EmbG bestraft.34
+EmbG bestraft.35
 3 Verstösse gegen die Artikel 9 und 10 EmbG werden vom SECO verfolgt und
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-32
 33
 34
+35
 
 Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
 Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
@@ -894,8 +898,8 @@ Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2
 
 Aussenhandel
 
-8. Abschnitt: Veröffentlichung und Inkrafttreten35
-Art. 21a36
+8. Abschnitt: Veröffentlichung und Inkrafttreten36
+Art. 21a37
 
 Veröffentlichung
 
@@ -905,16 +909,16 @@ Art. 22
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 14. Februar 200737 über Massnahmen gegenüber der Islamischen Republik Iran wird aufgehoben.
+Die Verordnung vom 14. Februar 200738 über Massnahmen gegenüber der Islamischen Republik Iran wird aufgehoben.
 Art. 23
 
 Inkrafttreten
 
 Diese Verordnung tritt am 20. Januar 2011 in Kraft.
 
-35
 36
 37
+38
 
 14
 
@@ -928,7 +932,7 @@ der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
-Anhang 138
+Anhang 139
 (Art. 2 Abs. 1 und 2, Art. 3)
 
 Güter, Technologie und Software, die unter die Verbote nach
@@ -936,12 +940,12 @@ den Artikeln 2 und 3 fallen
 A. Güter, Technologie und Software
 1.
 
-Güter, Technologie und Software nach Anhang 2 GKV39. Ausgenommen
+Güter, Technologie und Software nach Anhang 2 GKV40. Ausgenommen
 sind Güter, Technologie und Software der Kategorie 5 mit den Exportkontrollnummern 5A002, 5D002, 5E002;
 
 2.
 
-Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 200440.
+Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 200441.
 
 B. Sonstige Güter
 Nummer
@@ -972,10 +976,10 @@ nicht in Nummer 0A001 erfasst, wie folgt:
 2. innenliegende Bestandteile;
 3. Ausrüstung für das Verschliessen sowie für das
 Prüfen und Messen der Verschlüsse.
-38
 39
-
 40
+
+41
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012
 (AS 2012 3869).
@@ -1859,7 +1863,7 @@ in Anhang 2 GKV
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
-Anhang 241
+Anhang 242
 (Art. 4 Abs. 1)
 
 Güter, Technologie und Software, die unter
@@ -1902,7 +1906,7 @@ c) fluorierte Phosphazen-Elastomere, die mindestens
 30 Gew.-% gebundenes Fluor enthalten;
 d) Polychlortrifluorethylen (PCTFE, z.B. Kel-F ®);
 e) Fluorelastomere (z.B. Viton ®, Tecnoflon ®);
-41
+42
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012
 (AS 2012 3869).
@@ -2264,8 +2268,8 @@ Anhang 3
 Güter, die zur internen Repression verwendet werden können
 1
 
-Bomben und Granaten, die nicht von Anhang 1 KMV42 und nicht von
-Anhang 3 GKV43 erfasst werden.
+Bomben und Granaten, die nicht von Anhang 1 KMV43 und nicht von
+Anhang 3 GKV44 erfasst werden.
 
 2
 
@@ -2309,8 +2313,8 @@ c) Nitroglykol;
 d) Pentaerythrittetranitrat (PETN);
 e) Pikrylchlorid;
 
-42
 43
+44
 
 SR 514.511
 SR 946.202.1. Anhang 3 GKV ist auf folgender Internetseite zu finden:
@@ -2435,7 +2439,7 @@ in dieser Liste aufgeführten Güter.
 
 Aussenhandel
 
-Anhang 3a44
+Anhang 3a45
 (Art. 5a Abs. 1)
 
 Ausrüstungen, Technologie oder Software zu
@@ -2458,7 +2462,7 @@ Software, die allgemein zugänglich ist.
 
 A. Liste der Ausrüstungen
 
-44
+45
 
 44
 
@@ -2496,17 +2500,17 @@ Massnahmen gegenüber der Islamischen Republik Iran. V
 
 –
 
-IMSI45, MSISDN46, IMEI47 und TMSI48 Abhör- und Überwachungsausrüstung
+IMSI46, MSISDN47, IMEI48 und TMSI49 Abhör- und Überwachungsausrüstung
 
 –
 
-Taktische Ausrüstung zum Abhören und zur Überwachung von SMS49/
-GSM50/GPS51/GPRS52/UMTS53/ CDMA54/PSTN55
+Taktische Ausrüstung zum Abhören und zur Überwachung von SMS50/
+GSM51/GPS52/GPRS53/UMTS54/ CDMA55/PSTN56
 
 –
 
-Ausrüstung zum Abhören und zur Überwachung von DHCP56/SMTP57 und
-GTP58-Informationen
+Ausrüstung zum Abhören und zur Überwachung von DHCP57/SMTP58 und
+GTP59-Informationen
 
 –
 
@@ -2534,13 +2538,12 @@ oben in Buchstabe A beschriebenen Ausrüstung
 C. Technologie für die Entwicklung, Herstellung oder Verwendung der
 oben in Buchstabe A beschriebenen Ausrüstung
 Ausrüstung, Technologie und Software, die unter diese Kategorien fällt, ist nur
-insoweit Gegenstand des vorliegenden Anhangs, als sie von der allgemeinen Be45
-
-46
+insoweit Gegenstand des vorliegenden Anhangs, als sie von der allgemeinen Be46
 
 47
 
 48
+
 49
 50
 51
@@ -2551,6 +2554,7 @@ insoweit Gegenstand des vorliegenden Anhangs, als sie von der allgemeinen Be45
 56
 57
 58
+59
 
 IMSI: International Mobile Subscriber Identity. Eindeutiger Identifizierungscode für
 jedes Mobilfunkgerät, der fest in der SIM-Karte integriert ist und die Identifizierung der
@@ -2594,7 +2598,7 @@ von Gesprächsinhalten oder Netzdaten.
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
-Anhang 459
+Anhang 460
 (Art. 6 Abs. 1 und 2)
 
 Güter, Technologie und Software der Öl-, Gas- und
@@ -2640,7 +2644,7 @@ c) Für die Zwecke dieser Nummer bezieht sich «API- und ISOSpezifikationen» au
 American Petroleum Institute und/oder die ISO-Normen 10423 und
 13533 für Blowout-Preventer, Bohrlochkopf- und EruptionskreuzAusrüstung zur Verwendung in Erdöl- und/oder Erdgasbohrlöchern.
 
-59
+60
 
 Bereinigt gemäss Ziff. II Abs. 2 der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012
 (AS 2012 3869).
@@ -3080,7 +3084,7 @@ Das technische Wissen wird in der Form von «technischen Unterlagen» oder
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
-Anhang 4a60
+Anhang 4a61
 (Art. 6a Abs. 1)
 
 Erdöl und Erdölprodukte
@@ -3119,7 +3123,7 @@ Asphaltite und Asphaltgesteine
 Bituminöse Mischungen auf der Grundlage von Naturasphalt oderNaturbitumen, Bitumen aus Erdöl, Mineralteer oder Mineralteerpech
 (z.B. Asphaltmastix, Verschnittbitumen)
 
-60
+61
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012
 (AS 2012 3869).
@@ -3130,20 +3134,20 @@ Eingefügt durch Ziff. II Abs. 3 der V vom 4. Juli 2012, in Kraft seit 6. Juli 2
 
 Aussenhandel
 
-Anhang 4b61
+Anhang 4b62
 
-61
+62
 
 56
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 4. Juli 2012 (AS 2012 3869). Aufgehoben
 durch Ziff. II Abs. 1 der V vom 29. Jan. 2014, mit Wirkung vom 30. Jan. 2014 bis zum
-12. Dez. 2014 (AS 2014 433 2609).
+12. Aug. 2015 (AS 2014 433 2609 4695).
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
-Anhang 4c62
+Anhang 4c63
 (Art. 6b Abs. 1)
 
 Diamanten
@@ -3155,11 +3159,11 @@ Bezeichnung
 
 Diamanten, auch bearbeitet, jedoch weder montiert noch gefasst
 
-62
+63
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 4. Juli 2012 (AS 2012 3869). Fassung
 gemäss Ziff. II Abs. 2 der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum
-12. Dez. 2014 (AS 2014 433 2609).
+12. Aug. 2015 (AS 2014 433 2609 4695).
 
 57
 
@@ -3167,7 +3171,7 @@ gemäss Ziff. II Abs. 2 der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis 
 
 Aussenhandel
 
-Anhang 563
+Anhang 564
 (Art. 10 Abs. 1, 18 Abs. 1 und 2 sowie 19 Bst. b)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen und
@@ -3175,7 +3179,7 @@ das Ein- und Durchreiseverbot richten, sowie
 Unternehmen und Organisationen, gegen die sich die
 Finanzsanktionen richten
 
-63
+64
 
 58
 
@@ -3186,7 +3190,7 @@ Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
-Anhang 664
+Anhang 665
 (Art. 10 Abs. 1, 18 Abs. 1 und 3 sowie 19 Bst. b)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen und
@@ -3194,7 +3198,7 @@ das Ein- und Durchreiseverbot richten, sowie
 Unternehmen und Organisationen, gegen die sich die
 Finanzsanktionen richten
 
-64
+65
 
 In der AS nicht veröffentlicht (siehe AS 2013 255 955 2155 3285 5499, 2014 3055 3365).
 Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003
@@ -3207,13 +3211,13 @@ Sanktionen/Embargos eingesehen werden.
 
 Aussenhandel
 
-Anhang 765
+Anhang 766
 (Art. 10 Abs. 1 und 19 Bst. b)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen
 richten
 
-65
+66
 
 60
 
