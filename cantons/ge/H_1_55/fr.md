@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 55"
 title: "Loi sur les Transports publics genevois"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/171902/fr"
+version: "2014-12-06"
+source: "https://www.lexfind.ch/tolv/171903/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31083"
 format: "pdf"
 ---
@@ -101,7 +101,7 @@ lettre e.
 Art. 11 Incompatibilité
 1 Les membres du conseil d’administration, quel que soit leur mode de nomination, ne doivent être ni directement, ni indirectement fournisseurs des TPG.
 2 Ils ne doivent pas être chargés, directement ou indirectement, de travaux pour le compte des TPG.
-3 Les membres du conseil d’administration ne peuvent siéger dans un exécutif cantonal ou communal, à l’exception du membre visé à l’article 9, lettre d. (11)
+3 Les membres du conseil d’administration ne peuvent siéger dans un exécutif cantonal. (13)
 Art. 12(11) Rapport aux autorités
 Les membres du conseil d’administration, désignés par le Conseil d’Etat, l’Association des communes genevoises et le Conseil administratif de la Ville de Genève, sont notamment
 chargés de faire rapport à leurs autorités cantonale ou municipale sur la gestion des TPG et l’activité du conseil d’administration.
@@ -340,6 +340,7 @@ Entrée en vigueur
 02.07.2010
 12.10.2012
 04.10.2013
+09.10.2014
 
 01.01.2006
 05.07.2007
@@ -347,6 +348,7 @@ Entrée en vigueur
 31.08.2010
 08.12.2012
 01.01.2014
+06.12.2014
 
 Modifications :
 1. n. : 7A
@@ -366,3 +368,4 @@ a. : 30, 37/f-g
 10. a. : 13/4
 11. n. : 11/3; n.t. : 9/1b, 9/1c, 9/1d, 12
 12. n.t. : 28/3, 38; a. : 37/e
+13. n.t. : 11/3
