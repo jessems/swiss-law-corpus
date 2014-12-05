@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.14-A1"
 title: "Gesetz über Strassen und Wege (Anhang 1: Verzeichnis der Kantonsstrassen gemäss § 5 GSW)"
 lang: "de"
-version: "2013-11-13"
-source: "https://www.lexfind.ch/tolv/117297/de"
+version: "2014-12-06"
+source: "https://www.lexfind.ch/tolv/117305/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21347"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gesetz
 über Strassen und Wege (Anhang 1: Verzeichnis der
 Kantonsstrassen gemäss § 5 GSW)
 (GSW)
-Vom 30. Mai 1996 (Stand 13. November 2013)
+Vom 30. Mai 1996 (Stand 6. Dezember 2014)
 
 § 1
 1
@@ -163,13 +163,14 @@ Brücken
 1
 Folgende Brücken stehen im Eigentum des Kantons und werden von ihm
 unterhalten:
-a) Holzbrücke Sins
-b) Mühlauerbrücke
-c) Steinbogenbrücke Lorzentobel
+a) * Holzbrücke Sins, Hünenberg
+b) * Mühlauerbrücke, Hünenberg
+c) * Steinbogenbrücke Lorzentobel inkl. Zufahrtsstrecken, Baar und Menzingen
+d) * Alte Sagentobelbrücke, Walchwil
 2
 Folgende Brücke steht im Eigentum des Kantons und wird von der
 Gemeinde unterhalten:
-a) Holzbrücke Lorzentobel
+a) * Holzbrücke Lorzentobel, Baar und Menzingen
 
 3
 
@@ -183,6 +184,16 @@ Erlass
 § 1 Abs. 1, Tabelle, "G" / "Beschrieb"
 14.07.2009 13.11.2013
 § 1 Abs. 1, Tabelle, "H" / "Beschrieb"
+02.12.2014 06.12.2014
+§ 2 Abs. 1, a)
+02.12.2014 06.12.2014
+§ 2 Abs. 1, b)
+02.12.2014 06.12.2014
+§ 2 Abs. 1, c)
+02.12.2014 06.12.2014
+§ 2 Abs. 1, d)
+02.12.2014 06.12.2014
+§ 2 Abs. 2, a)
 
 4
 
@@ -194,6 +205,18 @@ geändert
 
 GS 2014/014
 
+geändert
+geändert
+geändert
+eingefügt
+geändert
+
+GS 2014/064
+GS 2014/064
+GS 2014/064
+GS 2014/064
+GS 2014/064
+
 751.14-A1
 
 Änderungstabelle - Nach Artikel
@@ -201,6 +224,11 @@ Element
 Erlass
 § 1 Abs. 1, Tabelle, "G" / "Beschrieb"
 § 1 Abs. 1, Tabelle, "H" / "Beschrieb"
+§ 2 Abs. 1, a)
+§ 2 Abs. 1, b)
+§ 2 Abs. 1, c)
+§ 2 Abs. 1, d)
+§ 2 Abs. 2, a)
 
 Beschluss Inkrafttreten Änderung GS Fundstelle
 30.05.1996 05.02.2010
@@ -213,5 +241,29 @@ GS 2014/014
 geändert
 
 GS 2014/014
+
+02.12.2014
+02.12.2014
+02.12.2014
+02.12.2014
+02.12.2014
+
+geändert
+geändert
+geändert
+eingefügt
+geändert
+
+GS 2014/064
+GS 2014/064
+GS 2014/064
+GS 2014/064
+GS 2014/064
+
+06.12.2014
+06.12.2014
+06.12.2014
+06.12.2014
+06.12.2014
 
 5
