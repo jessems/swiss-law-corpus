@@ -4,8 +4,8 @@ sr: "916.443.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/642"
 title: "Ordinanza dell'USAV dell' 11 novembre 2014 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria dalla Germania"
 lang: "it"
-version: "2014-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/642/20141112/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-642-20141112-it-pdf-a.pdf"
+version: "2014-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/642/20141206/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-642-20141206-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione
 dell’influenza aviaria dalla Germania
-dell’11 novembre 2014 (Stato 12 novembre 2014)
+dell’11 novembre 2014 (Stato 6 dicembre 2014)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -70,99 +70,114 @@ RS 916.443.10
 
 Produzione agricola
 
-Allegato 1
+Allegato 13
 (art. 2–4)
 
 Zone di protezione
 Sono state definite zone di protezione le seguenti aree della Germania:
-Codice postale
+Al momento nessuna area è colpita.
 
-Comune / parte del comune
-
-17379
-17379
-17379
-
-Heinrichswalde, Heinrichswalde
-Rothemühl, Rothemühl
-Wilhelmsburg, Mühlenhof
+3
 
 2
+
+Nuovo testo giusta il n. I dell’O dell’USAV del 4 dic. 2014, in vigore dal 6 dic. 2014
+(RU 2014 4513).
 
 Istituzione di provvedimenti per evitare l’introduzione
 dell’influenza aviaria dalla Germania. O dell’USAV
 
 916.443.102
 
-Allegato 2
+Allegato 24
 (art. 3 e 4)
 
 Zone di sorveglianza
 Sono state definite zone di sorveglianza le seguenti aree della Germania:
 Codice postale
 
-Comune / parte del comune
+Area
 
+17099
+17337
 17098
-17099
-17099
-17099
-17099
-17099
-17099
-17099
-17309
-17309
-17337
-17337
-17337
-17349
-17349
-17379
-17379
-17379
-17379
-17379
-17379
-17379
-17379
-17379
-17337
 
-Friedland
-Galenbeck, Friedrichshof
-Galenbeck, Galenbeck
-Galenbeck, Klockow
-Galenbeck, Kotelow
-Galenbeck, Rohrkrug
-Galenbeck, Schwichtenberg
-Galenbeck, Wittenborn
-Jatznick, Klein Luckow
-Jatznick, Waldeshöhe
-Gross Luckow, Gross Luckow
-Gross Spiegelberg, Gross Spiegelberg
-Schönhausen
-Schönbeck, Schönbeck
-Voigtsdorf, Voigtsdorf
-Altwigshagen, Altwigshagen
-Altwigshagen, Demnitz
-Ferdinandshof, Ferdinandshof
-Heinrichsruh, Heinrichsruh
-Rothemühl, Rothemühl
-Wilhelmsburg, Eichhof
-Wilhelmsburg, Fleethof
-Wilhelmsburg, Friedrichshagen
-Wilhelmsburg, Mariawerth
-Uckerland comprese le parti del comune Hansfelde e
-Wismar. Questa zona è delimitata a est, nord e ovest
-dalla frontiera dello stato federale di Brandeburgo
-con lo stato federale di Meclenburgo-Pomerania
-Occidentale e a sud dall’autostrada A20.
+Comune di Galenbeck
+Comune di Schönhausen
+Comune di Friedland compresa l’area della Heinrichswalder Wald
+Comune di Heinrichswalde
+Comune di Schönbeck compresa l’area della Ratteyer Wald
+Comune di Voigtsdorf compresa l’area della cava di
+ghiaia
+Comune di Wilhelmsburg comprese le località:
+– Eichhof
+– complesso abitativo di Eichhof
+– Fleethof
+– Friedrichshagen
+– Grünhof
+– Johannesberg
+– Mariawerth
+– Mittagsberg
+– Mühlenhof
+– Wilhelmsburg
+Città di Strasburg comprese le località:
+– Gehren e Schwarzensee con le zone di Rosenthal
+e Klepelshagen
+– Burgwall
+– Wilhelmslust
+– Ziegelhausen
+– complesso abitativo di Schwarzensee
+– Schönburg
+– Marienfelde
+– Karlsfelde
+– Neuensund
+Comune di Altwigshagen comprese le località
+Altwigshagen e Demnitz
+
+17379
+17349
+17349
+17379
+
+17335
+
+17379
+
+4
+
+Nuovo testo giusta il n. I dell’O dell’USAV del 4 dic. 2014, in vigore dal 6 dic. 2014
+(RU 2014 4513).
 
 3
 
 916.443.102
 
-4
-
 Produzione agricola
+
+Codice postale
+
+Area
+
+17309
+
+Comune di Jatznick comprese le località:
+– Klein Luckow
+– Waldeshöhe
+– Groß Spiegelberg
+Comune di Ferdinandshof compresa la località
+Ferdinandshof
+Città di Torgelow compresa la località Heinrichsruh
+Comune di Groß Luckow
+Comune di Rothemühl
+Comune di Uckerland comprese le località Hansfelde
+e Wismar. L’area è delimitata a est, nord e ovest dal
+confine tra il Land Brandeburgo e il Land Meclemburgo-Pomerania Occidentale e a sud dall’autostrada
+A20.
+
+17379
+17358
+17337
+17379
+17337
+
+4
