@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Ordinanza del 19 gennaio 2011 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2014-10-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20141017/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20141017-it-pdf-a.pdf"
+version: "2014-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20141206/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20141206-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran
-del 19 gennaio 2011 (Stato 17 ottobre 2014)
+del 19 gennaio 2011 (Stato 6 dicembre 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -52,7 +52,7 @@ RU 2011 383
 RS 946.231
 2
 Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
-12 dic. 2014 (RU 2014 433 2609).
+12 ago. 2015 (RU 2014 433 2609 4695).
 
 1
 
@@ -121,7 +121,7 @@ le transazioni commissionate dal programma di Cooperazione tecnica
 dell’Agenzia internazionale per l’energia atomica (AIEA);
 
 Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
-12 dic. 2014 (RU 2014 433 2609).
+12 ago. 2015 (RU 2014 433 2609 4695).
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
@@ -328,9 +328,9 @@ Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
 Introdotto dal n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012 (RU 2012 3869).
 Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
-12 dic. 2014 (RU 2014 433 2609).
+12 ago. 2015 (RU 2014 433 2609 4695).
 Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
-12 dic. 2014 (RU 2014 433 2609).
+12 ago. 2015 (RU 2014 433 2609 4695).
 
 5
 
@@ -391,17 +391,16 @@ del gas15
 tecipano alla prospezione o all’estrazione di petrolio e gas naturale, alla raffinazione
 di combustibili, alla liquefazione di gas naturale o all’industria petrolchimica.16
 13
+
 14
 15
-16
 
 6
 
 Introdotto dal n. I dell’O del 4 lug. 2012 (RU 2012 3869). Nuovo testo giusta il n. I dell’O
-del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al 12 dic. 2014 (RU 2014 433 2609).
+del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al 12 ago. 2015 (RU 2014 433 2609
+4695).
 Introdotto dal n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012 (RU 2012 3869).
-Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
-(RU 2012 3869).
 Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
 
@@ -466,13 +465,15 @@ esportazioni codice 101−299.
 2 Alle persone od organizzazioni iraniane è fatto divieto di concedere prestiti o
 
 crediti a imprese di cui al capoverso 1.
-
+16
 17
 18
 19
 
 20
 
+Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
+(RU 2012 3869).
 Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
 RS 732.11
@@ -637,11 +638,11 @@ divieti di cui ai capoversi 1 e 2.
 27
 
 Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
-12 dic. 2014 (RU 2014 433 2609).
+12 ago. 2015 (RU 2014 433 2609 4695).
 RS 946.202
 RS 514.51
 Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
-12 dic. 2014 (RU 2014 433 2609).
+12 ago. 2015 (RU 2014 433 2609 4695).
 
 9
 
@@ -3393,8 +3394,8 @@ Allegato 4b62
 62
 
 Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012 (RU 2012 3869). Abrogato dal
-n. II cpv. 1 dell’O del 29 gen. 2014, con effetto dal 30 gen. 2014 sino al 12 dic. 2014
-(RU 2014 433 2609).
+n. II cpv. 1 dell’O del 29 gen. 2014, con effetto dal 30 gen. 2014 sino al 12 ago. 2015
+(RU 2014 433 2609 4695).
 
 55
 
@@ -3420,7 +3421,7 @@ Diamanti, anche lavorati, ma non montati né incastonati
 
 Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012 (RU 2012 3869). Nuovo testo
 giusta il n. II cpv. 2 dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
-12 dic. 2014 (RU 2014 433 2609).
+12 ago. 2015 (RU 2014 433 2609 4695).
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
