@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.1"
 title: "Gesetz über die Organisation der Zivil- und Strafrechtspflege"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/107622/de"
+version: "2014-12-06"
+source: "https://www.lexfind.ch/tolv/107629/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20357"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über die Organisation der Zivil- und Strafrechtspflege
 (Gerichtsorganisationsgesetz, GOG)
-Vom 26. August 2010 (Stand 1. Oktober 2013)
+Vom 26. August 2010 (Stand 6. Dezember 2014)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf Art. 14 und 445 der Schweizerischen Strafprozessordnung
@@ -1641,19 +1641,20 @@ Sie können Ordnungsbussen für den ruhenden Verkehr und nach den Ordnungsbussen
 Verfahren
 1
 Das Verfahren für den Vollzug des Bundes-Ordnungsbussenrechts richtet
-sich nach den Bestimmungen des OBG 6), dasjenige für den Vollzug des
-kantonalen Ordnungsbussenrechts nach den Bestimmungen des Übertretungsstrafgesetzes7). *
+sich nach den Bestimmungen des jeweiligen Bundesgesetzes, dasjenige für
+den Vollzug des kantonalen Ordnungsbussenrechts nach den Bestimmungen
+des Übertretungsstrafgesetzes6). *
 2
 Lehnt die Täterin oder der Täter das Ordnungsbussenverfahren ab oder bezahlt die Busse nicht innert der Bedenkfrist, so übermitteln die Polizeiorgane die Akten gemäss Art. 307 Abs. 3 StPO an die Staatsanwaltschaft, in den
 Fällen, in welchen die Übertretungsstrafbehörde der Gemeinde zuständig ist
 (§ 53), an diese.
+
 1)
 2)
 3)
 4)
 5)
 6)
-7)
 
 40
 
@@ -1662,7 +1663,6 @@ BGS 312.1
 SR 272
 SR 312.0
 SR 312.1
-SR 741.03
 BGS 312.1
 
 161.1
@@ -1975,6 +1975,7 @@ Beschluss
 23.05.2013
 23.05.2013
 23.05.2013
+25.09.2014
 
 48
 
@@ -1993,6 +1994,7 @@ Inkrafttreten
 01.10.2013
 01.10.2013
 01.10.2013
+06.12.2014
 
 Element
 Erlass
@@ -2009,6 +2011,7 @@ Erlass
 § 105
 § 106 Abs. 1
 § 107 Abs. 2
+§ 106 Abs. 1
 
 Änderung
 Erstfassung
@@ -2023,6 +2026,7 @@ aufgehoben
 aufgehoben
 geändert
 Titel geändert
+geändert
 geändert
 geändert
 
@@ -2041,6 +2045,7 @@ GS 2013/052
 GS 2013/052
 GS 2013/052
 GS 2013/052
+GS 2014/062
 
 161.1
 
@@ -2056,6 +2061,7 @@ Erlass
 § 104 Abs. 1, b)
 § 104 Abs. 2
 § 105
+§ 106 Abs. 1
 § 106 Abs. 1
 § 107 Abs. 2
 § 119a
@@ -2073,6 +2079,7 @@ Beschluss
 23.05.2013
 23.05.2013
 23.05.2013
+25.09.2014
 23.05.2013
 24.02.2011
 24.02.2011
@@ -2089,6 +2096,7 @@ Inkrafttreten
 01.10.2013
 01.10.2013
 01.10.2013
+06.12.2014
 01.10.2013
 01.06.2011
 01.06.2011
@@ -2106,6 +2114,7 @@ geändert
 Titel geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 
@@ -2121,6 +2130,7 @@ GS 2013/052
 GS 2013/052
 GS 2013/052
 GS 2013/052
+GS 2014/062
 GS 2013/052
 GS 31, 131
 GS 31, 131
