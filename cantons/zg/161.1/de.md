@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.1"
 title: "Gesetz über die Organisation der Zivil- und Strafrechtspflege"
 lang: "de"
-version: "2013-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/161.1/versions/1225/show_as_json"
+version: "2014-12-06"
+source: "https://bgs.zg.ch/api/de/texts_of_law/161.1/versions/1384/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20357"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Zivil- und Strafrechtspflege
 
 (Gerichtsorganisationsgesetz, GOG)
 
-Vom 26. August 2010 (Stand 1. Oktober 2013)
+Vom 26. August 2010 (Stand 6. Dezember 2014)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -1114,7 +1114,7 @@ beschliesst:
 
 ###### § 106 Verfahren
 
-<sup>1</sup> Das Verfahren für den Vollzug des Bundes-Ordnungsbussenrechts richtet sich nach den Bestimmungen des OBG[^32], dasjenige für den Vollzug des kantonalen Ordnungsbussenrechts nach den Bestimmungen des Übertretungsstrafgesetzes[^33]. \*
+<sup>1</sup> Das Verfahren für den Vollzug des Bundes-Ordnungsbussenrechts richtet sich nach den Bestimmungen des jeweiligen Bundesgesetzes, dasjenige für den Vollzug des kantonalen Ordnungsbussenrechts nach den Bestimmungen des Übertretungsstrafgesetzes[^32]. \*
 
 <sup>2</sup> Lehnt die Täterin oder der Täter das Ordnungsbussenverfahren ab oder bezahlt die Busse nicht innert der Bedenkfrist, so übermitteln die Polizeiorgane die Akten gemäss Art. 307 Abs. 3 StPO an die Staatsanwaltschaft, in den Fällen, in welchen die Übertretungsstrafbehörde der Gemeinde zuständig ist (§ 53), an diese.
 
@@ -1144,7 +1144,7 @@ beschliesst:
 
 ###### § 111 Verfahren vor dem Kantonsrat
 
-<sup>1</sup> Das Verfahren vor dem Kantonsrat richtet sich nach der Geschäftsordnung des Kantonsrats[^34].
+<sup>1</sup> Das Verfahren vor dem Kantonsrat richtet sich nach der Geschäftsordnung des Kantonsrats[^33].
 
 ###### § 112 Widerruf
 
@@ -1199,7 +1199,7 @@ beschliesst:
 
 <sup>2</sup> Es kann das Konkursamt oder geeignete Dritte mit der Verwertung gemäss Abs. 1 Bst. c beauftragen.
 
-<sup>3</sup> Es ist zuständige kantonale Behörde nach dem Bundesgesetz über die Teilung eingezogener Vermögenswerte (TEVG) vom 19. März 2004[^35].
+<sup>3</sup> Es ist zuständige kantonale Behörde nach dem Bundesgesetz über die Teilung eingezogener Vermögenswerte (TEVG) vom 19. März 2004[^34].
 
 ###### § 117 Kostenteilung
 
@@ -1217,7 +1217,7 @@ beschliesst:
 
 ###### § 119a \* ViCLAS-Konkordat: Meldung
 
-<sup>1</sup> Die Polizei meldet der Leitung der vom Regierungsrat bezeichneten Stelle jene Personen, die im ViCLAS verzeichnet sind und bei welchen eine Freiheitsstrafe oder stationäre Massnahme bevorsteht. Die Leitung meldet den ViCLAS-Koordinierenden der Polizei den Beginn und das Ende von Freiheitsstrafen oder stationären Massnahmen (Art. 13 Abs. 3 in Verbindung mit Art. 13 Abs. 1 Bst. d ViCLAS-Konkordat[^36]).
+<sup>1</sup> Die Polizei meldet der Leitung der vom Regierungsrat bezeichneten Stelle jene Personen, die im ViCLAS verzeichnet sind und bei welchen eine Freiheitsstrafe oder stationäre Massnahme bevorsteht. Die Leitung meldet den ViCLAS-Koordinierenden der Polizei den Beginn und das Ende von Freiheitsstrafen oder stationären Massnahmen (Art. 13 Abs. 3 in Verbindung mit Art. 13 Abs. 1 Bst. d ViCLAS-Konkordat[^35]).
 
 ## 7.7. Straf- und Massnahmenvollzug bei Jugendlichen
 
@@ -1267,7 +1267,7 @@ beschliesst:
 
 ## 8.2. Änderung bisherigen Rechts
 
-###### § 128 [^37]
+###### § 128 [^36]
 
 ## 8.3. Aufhebung bisherigen Rechts
 
@@ -1275,21 +1275,21 @@ beschliesst:
 
 <sup>1</sup> Die folgenden Erlasse werden aufgehoben:
 
-- a) Gesetz über die Organisation der Gerichtsbehörden vom 3. Oktober 1940[^38];
-- b) Zivilprozessordnung für den Kanton Zug vom 3. Oktober 1940[^39];
-- c) Strafprozessordung für den Kanton Zug vom 3. Oktober 1940[^40];
-- d) Einführungsgesetz zum Bundesgesetz über internationale Rechtshilfe in Strafsachen vom 31. Januar 1985[^41];
-- e) Einführungsgesetz über die Behörden und das Verfahren in Mietsachen vom 25. Januar 2001[^42];
-- f) Gesetz betreffend Ablösung von Dienstbarkeiten vom 21. Juni 1900[^43].
+- a) Gesetz über die Organisation der Gerichtsbehörden vom 3. Oktober 1940[^37];
+- b) Zivilprozessordnung für den Kanton Zug vom 3. Oktober 1940[^38];
+- c) Strafprozessordung für den Kanton Zug vom 3. Oktober 1940[^39];
+- d) Einführungsgesetz zum Bundesgesetz über internationale Rechtshilfe in Strafsachen vom 31. Januar 1985[^40];
+- e) Einführungsgesetz über die Behörden und das Verfahren in Mietsachen vom 25. Januar 2001[^41];
+- f) Gesetz betreffend Ablösung von Dienstbarkeiten vom 21. Juni 1900[^42].
 
 <sup>2</sup> Der Beitritt zu folgenden interkantonalen Verträgen wird aufgehoben bzw. gekündigt:
 
-- a) Konkordat über die Rechtshilfe und interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^44];
-- b) Konkordat betreffend die Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten (cautio judicatum solvi) vom 5./20. November 1903[^45];
-- c) Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen vom 26. April 1974 bzw. 8./9. November 1974[^46];
-- d) Konkordat über die Vollstreckung von Zivilurteilen vom 10. März 1977[^47];
-- e) Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche vom 28. Oktober 1971[^48];
-- f) Konkordat über die Schiedsgerichtsbarkeit vom 27. März 1969[^49].
+- a) Konkordat über die Rechtshilfe und interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^43];
+- b) Konkordat betreffend die Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten (cautio judicatum solvi) vom 5./20. November 1903[^44];
+- c) Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen vom 26. April 1974 bzw. 8./9. November 1974[^45];
+- d) Konkordat über die Vollstreckung von Zivilurteilen vom 10. März 1977[^46];
+- e) Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche vom 28. Oktober 1971[^47];
+- f) Konkordat über die Schiedsgerichtsbarkeit vom 27. März 1969[^48].
 
 ## 8.4. Inkrafttreten
 
@@ -1297,7 +1297,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 KV.
 
-<sup>2</sup> Es tritt zum gleichen Zeitpunkt wie die ZPO, StPO und JStPO in Kraft[^50].
+<sup>2</sup> Es tritt zum gleichen Zeitpunkt wie die ZPO, StPO und JStPO in Kraft[^49].
 
 GS 30, 619
 
@@ -1319,6 +1319,7 @@ GS 30, 619
 | 23.05.2013 | 01.10.2013 | § 105 | Titel geändert | GS 2013/052 |
 | 23.05.2013 | 01.10.2013 | § 106 Abs. 1 | geändert | GS 2013/052 |
 | 23.05.2013 | 01.10.2013 | § 107 Abs. 2 | geändert | GS 2013/052 |
+| 25.09.2014 | 06.12.2014 | § 106 Abs. 1 | geändert | GS 2014/062 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1335,6 +1336,7 @@ GS 30, 619
 | § 104 Abs. 2 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 | § 105 | 23.05.2013 | 01.10.2013 | Titel geändert | GS 2013/052 |
 | § 106 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
+| § 106 Abs. 1 | 25.09.2014 | 06.12.2014 | geändert | GS 2014/062 |
 | § 107 Abs. 2 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 | § 119a | 24.02.2011 | 01.06.2011 | eingefügt | GS 31, 131 |
 | § 123 Abs. 1 | 24.02.2011 | 01.06.2011 | geändert | GS 31, 131 |
@@ -1370,22 +1372,21 @@ GS 30, 619
 [^29]: SR 272
 [^30]: SR 312.0
 [^31]: SR 312.1
-[^32]: SR 741.03
-[^33]: BGS 312.1
-[^34]: BGS 141.1
-[^35]: SR 312.4
-[^36]: BGS 511.2
-[^37]: Die Änderungen sind in den entsprechenden Erlassen publiziert. Sie werden hier nicht abgedruckt.
-[^38]: GS 14, 187 (BGS 161.1)
-[^39]: GS 14, 219 (BGS 222.1)
-[^40]: GS 14, 297 (BGS 321.1)
-[^41]: GS 22, 633 (BGS 332.61)
-[^42]: GS 27, 81 (BGS 216.3)
-[^43]: GS 8, 249 (BGS 215.21)
-[^44]: GS 24, 359 (BGS 332.2)
-[^45]: SH III S. 286
-[^46]: GS 21, 439 (BGS 231.5)
-[^47]: GS 21, 433 (BGS 231.4)
-[^48]: GS 20, 307 (BGS 231.2)
-[^49]: GS 22, 73 (BGS 222.4)
-[^50]: In-Kraft-Treten am 1. Jan. 2011
+[^32]: BGS 312.1
+[^33]: BGS 141.1
+[^34]: SR 312.4
+[^35]: BGS 511.2
+[^36]: Die Änderungen sind in den entsprechenden Erlassen publiziert. Sie werden hier nicht abgedruckt.
+[^37]: GS 14, 187 (BGS 161.1)
+[^38]: GS 14, 219 (BGS 222.1)
+[^39]: GS 14, 297 (BGS 321.1)
+[^40]: GS 22, 633 (BGS 332.61)
+[^41]: GS 27, 81 (BGS 216.3)
+[^42]: GS 8, 249 (BGS 215.21)
+[^43]: GS 24, 359 (BGS 332.2)
+[^44]: SH III S. 286
+[^45]: GS 21, 439 (BGS 231.5)
+[^46]: GS 21, 433 (BGS 231.4)
+[^47]: GS 20, 307 (BGS 231.2)
+[^48]: GS 22, 73 (BGS 222.4)
+[^49]: In-Kraft-Treten am 1. Jan. 2011
