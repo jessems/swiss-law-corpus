@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Ordonnance du 19 janvier 2011 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2014-10-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20141017/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20141017-fr-pdf-a.pdf"
+version: "2014-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20141206/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20141206-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de la République islamique d’Iran
 
 946.231.143.6
 
-du 19 janvier 2011 (Etat le 17 octobre 2014)
+du 19 janvier 2011 (Etat le 6 décembre 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -61,7 +61,7 @@ RO 2011 383
 RS 946.231
 2
 Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
-12 déc. 2014 (RO 2014 433 2609).
+12 août 2015 (RO 2014 433 2609 4695).
 
 1
 
@@ -131,7 +131,7 @@ des réacteurs à eau légère dont la construction a débuté avant décembre
 2006;
 
 Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
-12 déc. 2014 (RO 2014 433 2609).
+12 août 2015 (RO 2014 433 2609 4695).
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
@@ -342,9 +342,9 @@ Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 
 Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
-12 déc. 2014 (RO 2014 433 2609).
+12 août 2015 (RO 2014 433 2609 4695).
 Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
-12 déc. 2014 (RO 2014 433 2609).
+12 août 2015 (RO 2014 433 2609 4695).
 
 5
 
@@ -415,9 +415,9 @@ se livrant à l’exploration ou à la production de pétrole brut et de gaz nat
 
 6
 
-Introduit par le ch. I de l’O du 4 juil. 2012 (RO 2012 3869). Nouvelle teneur selon le ch. I
-de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au 12 déc. 2014
-(RO 2014 433 2609).
+Introduit par le ch. I de l’O du 4 juil. 2012 (RO 2012 3869). Nouvelle teneur selon le
+ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au 12 août 2015
+(RO 2014 433 2609 4695).
 Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
@@ -652,11 +652,11 @@ b.
 de nouer une nouvelle relation bancaire avec une banque iranienne;
 
 Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
-12 déc. 2014 (RO 2014 433 2609).
+12 août 2015 (RO 2014 433 2609 4695).
 RS 946.202
 RS 514.51
 Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
-12 déc. 2014 (RO 2014 433 2609).
+12 août 2015 (RO 2014 433 2609 4695).
 
 9
 
@@ -1135,8 +1135,8 @@ de substances radioactives (cellules chaudes).
 
 0B006
 
-II.A0.013 «Uranium naturel» ou «uranium appauvri» ou thorium
 0C001
+II.A0.013 «Uranium naturel» ou «uranium appauvri» ou thorium
 sous la forme d’un métal, d’un alliage, d’un composé
 chimique ou d’un concentré et toute autre matière contenant une ou plusieurs des substances qui précèdent, autres
 que ceux visés sous 0C001.
@@ -1174,8 +1174,8 @@ a. ayant une résistance maximale à la traction égale
 ou supérieure à 460 MPa à 293 K (20 °C); ou
 b. ayant une résistance à la traction égale ou supérieure
 à 415 MPa à 298 K (25 °C).
-1C003a
 II.A1.008 Métaux magnétiques, de tous types et sous toutes
+1C003a
 formes, présentant une perméabilité relative initiale égale
 ou supérieure à 120 000 et une épaisseur comprise
 entre 0,05 et 0,1 mm.
@@ -1550,8 +1550,8 @@ OCB
 
 Désignation
 
-II.A2.014 Contacteurs liquide-liquide (mélangeurs-décanteurs,
 2B350e
+II.A2.014 Contacteurs liquide-liquide (mélangeurs-décanteurs,
 colonnes d’échange pulsées et contacteurs centrifuges);
 et distributeurs de liquide, distributeurs de vapeur ou
 collecteurs de liquide conçus pour ces équipements, dans
@@ -1991,6 +1991,7 @@ Note: Les paramètres visés aux points I.a et I.b sont applicables dans chacune
 suivantes:
 1. vibration aléatoire d’entrée ayant une magnitude
 globale de 7,7 g (valeur efficace) dans la première
+demi-heure et une durée d’essai totale d’une heure
 33
 
 946.231.143.6
@@ -2001,7 +2002,6 @@ Commerce extérieur
 
 Désignation
 
-demi-heure et une durée d’essai totale d’une heure
 et demie par axe dans chacun des trois axes perpendiculaires, lorsque la vibration aléatoire répond aux
 conditions suivantes:
 a. une densité spectrale de puissance (DSP) constante de 0,04 g2/Hz sur un intervalle de fréquence
@@ -2128,8 +2128,8 @@ d. polychlorotrifluoroéthylène (PCTFE), par exemple
 Kel-F ®;
 e. fluoroélastomères (p. ex. Viton ®, Tecnoflon ®);
 f. polytétrafluoroéthylène (PTFE).
-III.A1.004 Equipement individuel pour détecter les rayonnements
 1A004c
+III.A1.004 Equipement individuel pour détecter les rayonnements
 d’origine nucléaire, y compris les dosimètres personnels.
 Note: Ce numéro ne couvre pas les systèmes de détection
 nucléaire désignés sous 1A004c.
@@ -2200,8 +2200,8 @@ a) perfluoroalkyléther (no CAS: 60164-51-4);
 b) perfluoropolyalkyléther (PFPE) (no CAS: 6991-67-9).
 On entend par ‹substances lubrifiantes› des huiles et des
 fluides.
-III.A1.026 Alliages de béryllium-cuivre ou de cuivre-béryllium
 1C002b
+III.A1.026 Alliages de béryllium-cuivre ou de cuivre-béryllium
 sous forme de plaques, de feuilles, de bandes ou de barres,
 dont le principal élément en poids est le cuivre et qui sont
 également composés d’autres éléments contenant moins
@@ -2323,8 +2323,8 @@ leurs composants spécialement conçus.
 
 2B001e1
 
-III.A2.022 Appareil de surveillance des vibrations spécialement
 2B116
+III.A2.022 Appareil de surveillance des vibrations spécialement
 conçu pour les rotors ou le matériel et les machines rotatifs, capable de mesurer n’importe quelle fréquence comprise entre 600 et 2000 Hz.
 III.A2.023 Pompes à vide à anneau liquide, ainsi que leurs composants spécialement conçus.
 
@@ -2751,8 +2751,8 @@ Equipements de reconnaissance et de traitement de la voix.
 Equipements d’interception et de surveillance IMSI45, MSISDN46, IMEI47 et
 TMSI48.
 
-Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012 (RO
-2012 3869).
+Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3869).
 IMSI est le sigle de «International Mobile Subscriber Identity» (identité internationale
 d’abonné mobile). C’est le code d’identification unique de chaque appareil téléphonique
 mobile, qui est intégré dans la carte SIM et permet d’identifier celle-ci via les réseaux
@@ -2871,9 +2871,8 @@ Equipements, véhicules, navires et aéronefs d’étude géophysique spécialem
 2
 
 Capteurs spécialement conçus pour les opérations de fond de puits dans les
-puits de pétrole et de gaz, notamment les capteurs de mesure en cours de
-forage et les équipements associés spécialement conçus pour l’acquisition et
-le stockage de données provenant de ces capteurs.
+puits de pétrole et de gaz, notamment les capteurs de mesure en cours de forage et les équipements associés spécialement conçus pour l’acquisition et le
+stockage de données provenant de ces capteurs.
 
 3
 
@@ -2884,8 +2883,7 @@ d’autres hydrocarbures naturels.
 4
 
 Trépans, tiges de forage, masses-tiges, centreurs et autres équipements,
-spécialement conçus pour être utilisés dans et avec les équipements de
-forage de puits de pétrole et de gaz.
+spécialement conçus pour être utilisés dans et avec les équipements de forage de puits de pétrole et de gaz.
 
 5
 
@@ -2896,14 +2894,13 @@ pétrole et de gaz.
 Notes techniques:
 a. Le «bloc obturateur de puits» est un dispositif installé en principe en
 surface (ou, en cas de forage sous-marin, au fond de la mer) destiné à
-empêcher l’écoulement accidentel de pétrole et/ou de gaz s’échappant du
-puits lors du forage.
+empêcher l’écoulement accidentel de pétrole et/ou de gaz s’échappant
+du puits lors du forage.
 b. L’«arbre de Noël ou arbre de production» est un dispositif normalement
-utilisé pour réguler l’écoulement des fluides provenant du puits lorsqu’il
-est terminé et que la production de pétrole et/ou de gaz a commencé.FR
-27.10.2010 Journal officiel de l’Union européenne L 281/47
-c. Aux fins de la présente rubrique, les «spécifications API et ISO» concernées sont les spécifications 6A, 16A, 17D et 11IW de l’American Petroleum Institute et/ou les spécifications 10423 et 13533 de l’Organisation
-internationale de normalisation concernant les blocs obturateurs de puits,
+utilisé pour réguler l’écoulement des fluides provenant du puits lorsqu’il est terminé et que la production de pétrole et/ou de gaz a commencé.FR 27.10.2010 Journal officiel de l’Union européenne L 281/47
+c. Aux fins de la présente rubrique, les «spécifications API et ISO» concernées sont les spécifications 6A, 16A, 17D et 11IW de l’American
+Petroleum Institute et/ou les spécifications 10423 et 13533 de
+l’Organisation internationale de normalisation concernant les blocs ob-
 
 59
 
@@ -2916,7 +2913,8 @@ Mise à jour par le ch. II al. 2 de l’O du 4 juil. 2012, en vigueur depuis le 
 
 Commerce extérieur
 
-les têtes de puits et les arbres de Noël destinés à équiper les puits de pétrole et/ou de gaz.
+turateurs de puits, les têtes de puits et les arbres de Noël destinés à
+équiper les puits de pétrole et/ou de gaz.
 6
 
 Plateformes de forage et de production de pétrole brut et de gaz naturel.
@@ -2965,8 +2963,7 @@ et/ou formulés pour être utilisés dans les puits de pétrole et de gaz.
 Equipements spécialement conçus pour le prélèvement d’échantillons, les
 essais et l’analyse des propriétés effectués sur les roches, liquides, gaz et
 autres matériaux extraits d’un puits de pétrole et/ou de gaz, soit pendant soit
-après le forage, ou provenant des installations de premier traitement s’y
-rattachant.
+après le forage, ou provenant des installations de premier traitement s’y rattachant.
 
 3
 
@@ -2975,27 +2972,26 @@ d’informations concernant l’état physique et mécanique d’un puits de pé
 et/ou de gaz et pour la détermination des propriétés «in situ» de la formation
 rocheuse et de la couche pétrolifère.
 
+1.C Matériaux
+1
+
 52
+
+Boues de forage, additifs de boues de forage et leurs composants, spécialement formulés pour stabiliser les puits de pétrole et de gaz pendant le forage,
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
-1.C Matériaux
-1
-
-Boues de forage, additifs de boues de forage et leurs composants, spécialement formulés pour stabiliser les puits de pétrole et de gaz pendant le forage,
 pour récupérer les déblais de forage à la surface et pour lubrifier et refroidir
 les équipements de forage dans le puits.
-
 2
 
 Ciments et autres matériaux répondant aux «spécifications API et ISO» et
 destinés à être utilisés dans les puits de pétrole et de gaz.
 Note technique: Les «spécifications API et ISO» en question sont la spécification 10A de l’Institut américain du pétrole ou la spécification 10426 de
 l’Organisation internationale de normalisation concernant les ciments et
-autres matériaux spécialement formulés pour la cimentation des puits de
-pétrole et de gaz.
+autres matériaux spécialement formulés pour la cimentation des puits de pétrole et de gaz.
 
 3
 
@@ -3027,12 +3023,6 @@ telles installations.
 «Technologies» «nécessaires» au «développement», à la «production» et à
 «l’exploitation» des équipements visés aux points 1.A.01 à 1.A.11.
 
-53
-
-946.231.143.6
-
-Commerce extérieur
-
 B. Raffinage du pétrole brut et liquéfaction du gaz naturel
 2.A Equipements
 1
@@ -3045,18 +3035,19 @@ b. échangeurs de chaleur à serpentin spécialement conçus pour la liquéfacti
 
 Pompes cryogéniques pour le transport de matières à une température inférieure à –120 °C présentant une capacité de transport supérieure à 500 m3/h,
 ainsi que leurs composants spécialement conçus.
+53
 
+946.231.143.6
 3
 
+Commerce extérieur
+
 «Boîte froide» et équipements de «boîte froide» non compris au point 2.A1.
-Note technique: Les équipements de «boîte froide» désignent une
-construction spécialement conçue, qui est propre aux installations GNL et
-prend en charge la phase de liquéfaction. La «boîte froide» comprend des
-échangeurs de chaleur, des tuyauteries, divers instruments et des isolants
-thermiques. La température à l’intérieur de la «boîte froide» est d’environ
-–120 °C (conditions de condensation du gaz naturel). Elle a pour
-fonction d’assurer l’isolation thermique des équipements décrits plus
-haut.
+Note technique: Les équipements de «boîte froide» désignent une construction spécialement conçue, qui est propre aux installations GNL et prend en
+charge la phase de liquéfaction. La «boîte froide» comprend des échangeurs
+de chaleur, des tuyauteries, divers instruments et des isolants thermiques. La
+température à l’intérieur de la «boîte froide» est d’environ –120 °C (conditions de condensation du gaz naturel). Elle a pour fonction d’assurer
+l’isolation thermique des équipements décrits plus haut.
 
 4
 
@@ -3101,16 +3092,9 @@ Unités de raffinage pour l’isomérisation de coupes C5-C6, et unités de
 raffinage pour l’alkylation d’oléfines légers, destinées à améliorer l’indice
 d’octane des coupes d’hydrocarbures.
 
-54
-
-Mesures à l’encontre de la République islamique d’Iran. O
-
-946.231.143.6
-
 12
 
-Pompes spécialement conçues pour le transport de pétrole brut et de combustibles, d’une capacité égale ou supérieure à 50 m3/h, ainsi que leurs
-composants spécialement conçus.
+Pompes spécialement conçues pour le transport de pétrole brut et de combustibles, d’une capacité égale ou supérieure à 50 m3/h, ainsi que leurs composants spécialement conçus.
 
 13
 
@@ -3120,16 +3104,21 @@ a. aciers inoxydables contenant au minimum 23 % en poids de chrome;
 b. aciers inoxydables et alliages de nickel présentant un «indice PRE de
 résistance à la corrosion par piqûres» supérieur à 33.
 Note technique: L’indice PRE («Pitting Resistance Equivalent») de résistance à la corrosion par piqûres caractérise la résistance des aciers inoxydables et des alliages du nickel à la corrosion par piqûration ou à la corrosion caverneuse. La résistance à la corrosion des aciers inoxydables et des
-alliages de nickel est déterminée en premier lieu par leur composition, à
-savoir: chrome, molybdène et azote. La formule mathématique de l’indice
-PRE est la suivante: PRE = Cr + 3.3 % Mo + 30 % N
+alliages de nickel est déterminée en premier lieu par leur composition, à sa-
 
+54
+
+Mesures à l’encontre de la République islamique d’Iran. O
+
+946.231.143.6
+
+voir: chrome, molybdène et azote. La formule mathématique de l’indice
+PRE est la suivante: PRE = Cr + 3.3 % Mo + 30 % N
 14
 
 «Racleurs», ainsi que leurs composants spécialement conçus.
 Note technique: Le racleur est un appareil normalement utilisé pour nettoyer
-ou inspecter l’intérieur d’un pipeline (état de corrosion ou formation de
-fissures) et qui est propulsé par la pression du produit dans le pipeline.
+ou inspecter l’intérieur d’un pipeline (état de corrosion ou formation de fissures) et qui est propulsé par la pression du produit dans le pipeline.
 
 15
 
@@ -3146,8 +3135,7 @@ b. réservoirs à toit flottant.
 17
 
 Conduites sous-marines souples spécialement conçues pour le transport
-d’hydrocarbures et de fluides d’injection, d’eau ou de gaz, d’un diamètre
-supérieur à 50 mm.
+d’hydrocarbures et de fluides d’injection, d’eau ou de gaz, d’un diamètre supérieur à 50 mm.
 
 18
 
@@ -3171,12 +3159,6 @@ Equipements spécialement conçus pour les essais et analyses de qualité
 Systèmes de contrôle d’interface spécialement conçus pour le contrôle et
 l’optimisation du processus de dessalage.
 
-55
-
-946.231.143.6
-
-Commerce extérieur
-
 2.C Matériaux
 1
 
@@ -3194,17 +3176,25 @@ craquage catalytique sur lit fluide ou pour la purification et/ou la déshydrata
 4
 
 Catalyseurs de craquage et de conversion d’hydrocarbures, comme suit:
-a. métal unique (groupe du platine) sur support de type alumine ou zéolithe,
-spécialement conçu pour le procédé de reformage catalytique;
+a. métal unique (groupe du platine) sur support de type alumine ou zéolithe, spécialement conçu pour le procédé de reformage catalytique;
 b. espèce métallique mixte (platine combiné à d’autres métaux nobles) sur
-support de type alumine ou zéolithe, spécialement conçue pour le procédé
-de reformage catalytique; FR L 281/50 Journal officiel de l’Union européenne 27.10.2010
-c. catalyseurs au cobalt ou au nickel dopé au molybdène sur support de type
-alumine ou zéolithe, spécialement conçus pour le procédé de désulfuration catalytique;
-d. catalyseurs au palladium, au nickel, au chrome et au tungstène sur support de type alumine ou zéolithe, spécialement conçus pour le procédé
-d’hydrocraquage catalytique.
+support de type alumine ou zéolithe, spécialement conçue pour le procédé de reformage catalytique; FR L 281/50 Journal officiel de l’Union
+européenne 27.10.2010
+
+55
+
+946.231.143.6
+c.
+d.
 
 5
+
+Commerce extérieur
+
+catalyseurs au cobalt ou au nickel dopé au molybdène sur support de
+type alumine ou zéolithe, spécialement conçus pour le procédé de désulfuration catalytique;
+catalyseurs au palladium, au nickel, au chrome et au tungstène sur support de type alumine ou zéolithe, spécialement conçus pour le procédé
+d’hydrocraquage catalytique.
 
 Additifs pour essence spécialement formulés pour accroître l’indice d’octane
 de l’essence.
@@ -3243,12 +3233,6 @@ d’installations de GNL.
 «l’exploitation» de navires de transport maritime spécialement conçus pour
 le transport de gaz naturel liquéfié.
 
-56
-
-Mesures à l’encontre de la République islamique d’Iran. O
-
-946.231.143.6
-
 5
 
 Technologie de stockage du pétrole brut et des combustibles.
@@ -3265,18 +3249,30 @@ C. Industrie pétrochimique
 3.A Equipements
 1
 
+56
+
 Réacteurs:
-a) spécialement conçus pour la production de phosgène (CAS 506-77-4), et
-leurs composants spécialement conçus;
-b) de phosgénation spécialement conçus pour la production de HDI, TDI et
-MDI, et leurs composants spécialement conçus, à l’exception des réacteurs secondaires;
-c) spécialement conçus pour la polymérisation de l’éthylène et du propylène
-à basse pression (maximum de 40 bars), et leurs composants spécialement
-conçus;
-d) spécialement conçus pour le craquage thermique de l’EDC (dichlorure
+a) spécialement conçus pour la production de phosgène (CAS 506-77-4),
+et leurs composants spécialement conçus;
+
+Mesures à l’encontre de la République islamique d’Iran. O
+
+b)
+c)
+d)
+e)
+
+946.231.143.6
+
+de phosgénation spécialement conçus pour la production de HDI, TDI
+et MDI, et leurs composants spécialement conçus, à l’exception des réacteurs secondaires;
+spécialement conçus pour la polymérisation de l’éthylène et du propylène à basse pression (maximum de 40 bars), et leurs composants spécialement conçus;
+spécialement conçus pour le craquage thermique de l’EDC (dichlorure
 d’éthylène), et leurs composants spécialement conçus, à l’exception des
 réacteurs secondaires;
-e) spécialement conçus pour la chloration et l’oxychloration lors de la production de chlorure de vinyle, et leurs composants spécialement conçus,
+spécialement conçus pour la chloration et l’oxychloration lors de la
+production de chlorure de vinyle, et leurs composants spécialement
+conçus,
 à l’exception des réacteurs secondaires.
 
 2
@@ -3287,8 +3283,8 @@ matériaux résistants à l’acide acétique concentré à chaud, et leurs comp
 3
 
 Installations destinées à la séparation d’acide chlorhydrique par électrolyse,
-et leurs composants spécialement conçus, et les logiciels appropriés créés
-à cet effet.
+et leurs composants spécialement conçus, et les logiciels appropriés créés à
+cet effet.
 
 4
 
@@ -3298,32 +3294,25 @@ spécialement conçus.
 5
 
 Robinets à tournant sphérique, conique ou cylindrique en céramique, d’un
-diamètre nominal de 10 mm ou plus, et leurs composants spécialement
-conçus.
+diamètre nominal de 10 mm ou plus, et leurs composants spécialement conçus.
 
 6
 
 Compresseur centrifuge et/ou alternatif ayant une puissance installée supérieure à 2 MW et respectant la norme API610.
 
-57
-
-946.231.143.6
-
-Commerce extérieur
-
 3.B Equipements d’essai et d’inspection
 3.C Matériaux
 1
 
-Catalyseurs intervenant dans les processus de production du trinitrotoluène et
-du nitrate d’ammonium et dans d’autres processus chimiques et pétrochimiques utilisés dans la fabrication des explosifs, et les logiciels appropriés
+Catalyseurs intervenant dans les processus de production du trinitrotoluène
+et du nitrate d’ammonium et dans d’autres processus chimiques et pétrochimiques utilisés dans la fabrication des explosifs, et les logiciels appropriés
 créés à cet effet.
 
 2
 
-Catalyseurs utilisés dans la production de monomères tels que l’éthylène et le
-propylène (unités de vapocraquage et/ou unités de transformation du gaz en
-produits pétrochimiques [GTP]), et les logiciels appropriés créés à cet effet.
+Catalyseurs utilisés dans la production de monomères tels que l’éthylène et
+le propylène (unités de vapocraquage et/ou unités de transformation du gaz
+en produits pétrochimiques [GTP]), et les logiciels appropriés créés à cet effet.
 
 3.D Logiciels
 1
@@ -3335,6 +3324,12 @@ l’utilisation des équipements visés au point 3.A.
 
 Logiciels spécialement conçus pour l’utilisation dans les usines de méthanol
 
+57
+
+946.231.143.6
+
+Commerce extérieur
+
 3.E Technologies
 1
 
@@ -3345,8 +3340,8 @@ du gaz en produits pétrochimiques (GTP).
 2
 
 Technologies «nécessaires» au développement, à la production ou à
-l’«utilisation» des équipements conçus pour produire de l’ammoniaque et des
-usines de méthanol.
+l’«utilisation» des équipements conçus pour produire de l’ammoniaque et
+des usines de méthanol.
 
 3
 
@@ -3406,8 +3401,8 @@ minéral (mastics bitumineux, cut-backs, p. ex.)
 
 60
 
-Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012 (RO
-2012 3869).
+Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3869).
 
 59
 
@@ -3421,9 +3416,9 @@ Annexe 4b61
 
 60
 
-Introduite par le ch. II al. 3 de l’O du 4 juil. 2012 (RO 2012 3869). Abrogée par le ch. II
-al. 1 de l’O du 29 janvier 2014, avec effet du 30 janv. 2014 au 12 déc. 2014
-(RO 2014 433 2609).
+Introduite par le ch. II al. 3 de l’O du 4 juil. 2012 (RO 2012 3869). Abrogée par le
+ch. II al. 1 de l’O du 29 janvier 2014, avec effet du 30 janv. 2014 au 12 août 2015
+(RO 2014 433 2609 4695).
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
@@ -3443,8 +3438,8 @@ Diamants, même travaillés, mais non montés ni sertis
 62
 
 Introduite par le ch. II al. 3 de l’O du 4 juil. 2012 (RO 2012 3869). Nouvelle teneur selon
-le ch. II al. 2 de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au 12 déc. 2014
-(RO 2014 433 2609).
+le ch. II al. 2 de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au 12 août 2015
+(RO 2014 433 2609 4695).
 
 61
 
