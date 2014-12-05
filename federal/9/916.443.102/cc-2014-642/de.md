@@ -4,8 +4,8 @@ sr: "916.443.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/642"
 title: "Verordnung des BLV vom 11. November 2014 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus Deutschland"
 lang: "de"
-version: "2014-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/642/20141112/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-642-20141112-de-pdf-a.pdf"
+version: "2014-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/642/20141206/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-642-20141206-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus Deutschland
-vom 11. November 2014 (Stand am 12. November 2014)
+vom 11. November 2014 (Stand am 6. Dezember 2014)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -70,98 +70,118 @@ SR 916.443.10
 
 Landwirtschaftliche Produktion
 
-Anhang 1
+Anhang 13
 (Art. 2–4)
 
 Schutzzonen
 Folgende Gebiete in Deutschland sind als Schutzzonen definiert worden:
-Postleitzahl
+Aktuell sind keine Gebiete betroffen.
 
-Gemeinde/Gemeindeteil
-
-17379
-17379
-17379
-
-Heinrichswalde, Heinrichswalde
-Rothemühl, Rothemühl
-Wilhelmsburg, Mühlenhof
+3
 
 2
+
+Fassung gemäss Ziff. I der V des BLV vom 4. Dez. 2014, in Kraft seit 6. Dez. 2014
+(AS 2014 4513).
 
 Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza
 aus Deutschland. V des BLV
 
 916.443.102
 
-Anhang 2
+Anhang 24
 (Art. 3 und 4 )
 
 Überwachungszonen
 Folgende Gebiete in Deutschland sind als Überwachungszonen definiert worden:
 Postleitzahl
 
-Gemeinde/Gemeindeteil
+Gebiet
 
+17099
+17337
 17098
-17099
-17099
-17099
-17099
-17099
-17099
-17099
-17309
-17309
-17337
-17337
-17337
-17349
-17349
-17379
-17379
-17379
-17379
-17379
-17379
-17379
-17379
-17379
-17337
 
-Friedland
-Galenbeck, Friedrichshof
-Galenbeck, Galenbeck
-Galenbeck, Klockow
-Galenbeck, Kotelow
-Galenbeck, Rohrkrug
-Galenbeck, Schwichtenberg
-Galenbeck, Wittenborn
-Jatznick, Klein Luckow
-Jatznick, Waldeshöhe
-Gross Luckow, Gross Luckow
-Gross Spiegelberg, Gross Spiegelberg
-Schönhausen
-Schönbeck, Schönbeck
-Voigtsdorf, Voigtsdorf
-Altwigshagen, Altwigshagen
-Altwigshagen, Demnitz
-Ferdinandshof, Ferdinandshof
-Heinrichsruh, Heinrichsruh
-Rothemühl, Rothemühl
-Wilhelmsburg, Eichhof
-Wilhelmsburg, Fleethof
-Wilhelmsburg, Friedrichshagen
-Wilhelmsburg, Mariawerth
-Uckerland mit den Ortsteilen Hansfelde und Wismar.
-Das Gebiet wird östlich, nördlich und westlich von
-der Landesgrenze Brandenburgs zu MecklenburgVorpommern und südlich von der Autobahn A20
-begrenzt.
+Gemeinde Galenbeck
+Gemeinde Schönhausen
+Gemeinde Friedland, einschliesslich des Gebiets des
+Waldes von Heinrichswalde
+Gemeinde Heinrichswalde
+Gemeinde Schönbeck, einschliesslich des Gebiets
+des Waldes von Rattey
+Gemeinde Voigtsdorf, einschliesslich des Gebiets
+der Kiesgrube
+Gemeinde Wilhelmsburg, einschliesslich folgender
+Ortsteile:
+– Eichhof
+– Eichhof Wohnsiedlung
+– Fleethof
+– Friedrichshagen
+– Grünhof
+– Johannesberg
+– Mariawerth
+– Mittagsberg
+– Mühlenhof
+– Wilhelmsburg
+Stadt Strasburg, einschliesslich folgender Ortsteile:
+– Gehren und Schwarzensee mit den Ortsbereichen
+Rosenthal und Klepelshagen
+– Burgwall
+– Wilhelmslust
+– Ziegelhausen
+– Schwarzensee-Siedlung
+– Schönburg
+– Marienfelde
+– Karlsfelde
+– Neuensund
+
+17379
+17349
+17349
+17379
+
+17335
+
+4
+
+Fassung gemäss Ziff. I der V des BLV vom 4. Dez. 2014, in Kraft seit 6. Dez. 2014
+(AS 2014 4513).
 
 3
 
 916.443.102
 
-4
-
 Landwirtschaftliche Produktion
+
+Postleitzahl
+
+Gebiet
+
+17379
+
+Gemeinde Altwigshagen, einschliesslich der
+Ortsteile Altwigshagen und Demnitz
+Gemeinde Jatznick, einschliesslich folgender
+Ortsteile:
+– Klein Luckow
+– Waldeshöhe
+– Groß Spiegelberg
+Gemeinde Ferdinandshof, einschliesslich Ortsteil
+Ferdinandshof
+Stadt Torgelow, einschliesslich Ortsteil Heinrichsruh
+Gemeinde Groß Luckow
+Gemeinde Rothemühl
+Gemeinde Uckerland, einschliesslich der Ortsteile
+Hansfelde und Wismar. Das Gebiet wird östlich,
+nördlich und westlich von der Landesgrenze Brandenburgs zu Mecklenburg-Vorpommern und südlich
+von der Autobahn A20 begrenzt.
+
+17309
+
+17379
+17358
+17337
+17379
+17337
+
+4
