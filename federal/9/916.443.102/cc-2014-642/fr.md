@@ -4,8 +4,8 @@ sr: "916.443.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/642"
 title: "Ordonnance de l'OSAV du 11 novembre 2014 instituant des mesures destinées à prévenir l'introduction de l'influenza aviaire en provenance d'Allemagne"
 lang: "fr"
-version: "2014-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/642/20141112/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-642-20141112-fr-pdf-a.pdf"
+version: "2014-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/642/20141206/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-642-20141206-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de l’influenza aviaire en provenance d’Allemagne
-du 11 novembre 2014 (Etat le 12 novembre 2014)
+du 11 novembre 2014 (Etat le 6 décembre 2014)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -80,22 +80,17 @@ en provenance d’Allemagne. O de l’OSAV
 
 916.443.102
 
-Annexe 1
+Annexe 13
 (art. 2 à 4)
 
 Zones de protection
 Sont classées «zones de protection» les zones d’Allemagne suivantes:
-Code postal
+Aucune zone n’est touchée pour le moment.
 
-Municipalité / partie de la municipalité
+3
 
-17379
-17379
-17379
-
-Heinrichswalde, Heinrichswalde
-Rothemühl, Rothemühl
-Wilhelmsburg, Mühlenhof
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 4 déc. 2014, en vigueur depuis le
+6 déc. 2014 (RO 2014 4513).
 
 3
 
@@ -103,69 +98,107 @@ Wilhelmsburg, Mühlenhof
 
 Production agricole
 
-Annexe 2
+Annexe 24
 (art. 3 et 4)
 
 Zones de surveillance
 Sont classées «zones de surveillance» les zones d’Allemagne suivantes:
 Code postal
 
-Municipalité / partie de la municipalité
+Zones concernées
 
+17099
+17337
 17098
-17099
-17099
-17099
-17099
-17099
-17099
-17099
-17309
-17309
-17337
-17337
-17337
-17349
-17349
-17379
-17379
-17379
-17379
-17379
-17379
-17379
-17379
-17379
-17337
 
-Friedland
-Galenbeck, Friedrichshof
-Galenbeck, Galenbeck
-Galenbeck, Klockow
-Galenbeck, Kotelow
-Galenbeck, Rohrkrug
-Galenbeck, Schwichtenberg
-Galenbeck, Wittenborn
-Jatznick, Klein Luckow
-Jatznick, Waldeshöhe
-Gross Luckow, Gross Luckow
-Gross Spiegelberg, Gross Spiegelberg
-Schönhausen
-Schönbeck, Schönbeck
-Voigtsdorf, Voigtsdorf
-Altwigshagen, Altwigshagen
-Altwigshagen, Demnitz
-Ferdinandshof, Ferdinandshof
-Heinrichsruh, Heinrichsruh
-Rothemühl, Rothemühl
-Wilhelmsburg, Eichhof
-Wilhelmsburg, Fleethof
-Wilhelmsburg, Friedrichshagen
-Wilhelmsburg, Mariawerth
-Municipalité d’Uckerland, avec les localités de
-Hansfelde et Wismar. La zone est délimitée à l’est,
-au nord et à l’ouest, par la frontière séparant le Land
-de Brandebourg du Land de MecklembourgPoméranie occidentale et, au sud, par l’autoroute
-A20.
+Commune de Galenbeck
+Commune de Schönhausen
+Commune de Friedland comprenant la zone de la
+forêt de Heinrichswalder
+Commune de Heinrichswalde
+Commune de Schönbeck comprenant la zone de la
+forêt de Ratteyer
+Commune de Voigtsdorf comprenant la zone de la
+carrière de gravier
+Commune de Wilhelmsburg comprenant les localités
+suivantes:
+– Eichhof
+– Lotissement d’Eichhof
+– Fleethof
+– Friedrichshagen
+– Grünhof
+– Johannesberg
+– Mariawerth
+– Mittagsberg
+– Mühlenhof
+– Wilhelmsburg
+Ville de Strasbourg, comprenant les localités suivantes:
+– Gehren et de Schwarzensee avec les zones de
+Rosenthal et de Klepelshagen:
+– Burgwall
+– Wilhelmslust
+– Ziegelhausen
+– Lotissement de Schwarzensee
+– Schönburg
+– Marienfelde
+– Karlsfelde
+– Neuensund
+
+17379
+17349
+17349
+17379
+
+17335
 
 4
+
+4
+
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 4 déc. 2014, en vigueur depuis le
+6 déc. 2014 (RO 2014 4513).
+
+Mesures destinées à prévenir l’introduction de l’influenza aviaire
+en provenance d’Allemagne. O de l’OSAV
+
+916.443.102
+
+Code postal
+
+Zones concernées
+
+17379
+
+Commune d’Altwigshagen, comprenant les localités
+d’Altwigshagen et de Demnitz
+Commune de Jatznick, comprenant les localités
+suivantes:
+– Klein Luckow
+– Waldeshöhe
+– Groß Spiegelberg
+Commune de Ferdinandshof, comprenant la localité
+de Ferdinandshof
+Ville de Torgelow, comprenant la localité de Heinrichsruh
+Commune de Groß Luckow
+Commune de Rothemühl
+Commune d’Uckerland, comprenant les localités de
+Hansfelde et de Wismar. Cette zone est délimitée, à
+l’est, au nord et à l’ouest, par la frontière séparant le
+Land de Brandebourg du Land de MecklembourgPoméranie occidentale et, au sud, par l’autoroute
+A 20.
+
+17309
+
+17379
+17358
+17337
+17379
+17337
+
+5
+
+916.443.102
+
+6
+
+Production agricole
