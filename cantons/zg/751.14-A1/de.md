@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.14-A1"
 title: "Gesetz über Strassen und Wege (Anhang 1: Verzeichnis der Kantonsstrassen gemäss § 5 GSW)"
 lang: "de"
-version: "2013-11-13"
-source: "https://bgs.zg.ch/api/de/texts_of_law/751.14-A1/versions/1309/show_as_json"
+version: "2014-12-06"
+source: "https://bgs.zg.ch/api/de/texts_of_law/751.14-A1/versions/1387/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21347"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Strassen und Wege (Anhang 1: Verzeichnis der Kantonsstrassen gem
 
 (GSW)
 
-Vom 30. Mai 1996 (Stand 13. November 2013)
+Vom 30. Mai 1996 (Stand 6. Dezember 2014)
 
 ###### § 1
 
@@ -56,13 +56,14 @@ Vom 30. Mai 1996 (Stand 13. November 2013)
 
 <sup>1</sup> Folgende Brücken stehen im Eigentum des Kantons und werden von ihm unterhalten:
 
-- a) Holzbrücke Sins
-- b) Mühlauerbrücke
-- c) Steinbogenbrücke Lorzentobel
+- a) \* Holzbrücke Sins, Hünenberg
+- b) \* Mühlauerbrücke, Hünenberg
+- c) \* Steinbogenbrücke Lorzentobel inkl. Zufahrtsstrecken, Baar und Menzingen
+- d) \* Alte Sagentobelbrücke, Walchwil
 
 <sup>2</sup> Folgende Brücke steht im Eigentum des Kantons und wird von der Gemeinde unterhalten:
 
-- a) Holzbrücke Lorzentobel
+- a) \* Holzbrücke Lorzentobel, Baar und Menzingen
 
 GS 25, 319
 
@@ -73,6 +74,11 @@ GS 25, 319
 | 30.05.1996 | 05.02.2010 | Erlass | Erstfassung | GS 25, 319 |
 | 14.07.2009 | 13.11.2013 | § 1 Abs. 1, Tabelle, "G" / "Beschrieb" | geändert | GS 2014/014 |
 | 14.07.2009 | 13.11.2013 | § 1 Abs. 1, Tabelle, "H" / "Beschrieb" | geändert | GS 2014/014 |
+| 02.12.2014 | 06.12.2014 | § 2 Abs. 1, a) | geändert | GS 2014/064 |
+| 02.12.2014 | 06.12.2014 | § 2 Abs. 1, b) | geändert | GS 2014/064 |
+| 02.12.2014 | 06.12.2014 | § 2 Abs. 1, c) | geändert | GS 2014/064 |
+| 02.12.2014 | 06.12.2014 | § 2 Abs. 1, d) | eingefügt | GS 2014/064 |
+| 02.12.2014 | 06.12.2014 | § 2 Abs. 2, a) | geändert | GS 2014/064 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -81,3 +87,8 @@ GS 25, 319
 | Erlass | 30.05.1996 | 05.02.2010 | Erstfassung | GS 25, 319 |
 | § 1 Abs. 1, Tabelle, "G" / "Beschrieb" | 14.07.2009 | 13.11.2013 | geändert | GS 2014/014 |
 | § 1 Abs. 1, Tabelle, "H" / "Beschrieb" | 14.07.2009 | 13.11.2013 | geändert | GS 2014/014 |
+| § 2 Abs. 1, a) | 02.12.2014 | 06.12.2014 | geändert | GS 2014/064 |
+| § 2 Abs. 1, b) | 02.12.2014 | 06.12.2014 | geändert | GS 2014/064 |
+| § 2 Abs. 1, c) | 02.12.2014 | 06.12.2014 | geändert | GS 2014/064 |
+| § 2 Abs. 1, d) | 02.12.2014 | 06.12.2014 | eingefügt | GS 2014/064 |
+| § 2 Abs. 2, a) | 02.12.2014 | 06.12.2014 | geändert | GS 2014/064 |
