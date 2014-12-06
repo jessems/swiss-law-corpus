@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "170.100"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/170.100/versions/3008/show_as_json"
+version: "2014-12-07"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/170.100/versions/5569/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3683"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gemeindegesetz
 
-Vom 17. Oktober 1984 (Stand 1. Januar 2011)
+Vom 17. Oktober 1984 (Stand 7. Dezember 2014)
 
 Der Grosse Rat des Kantons Basel-Stadt
 
@@ -129,7 +129,7 @@ erlässt aufgrund der §§ 56ff. der Verfassung des Kantons Basel-Stadt vom 23. 
 
 ###### § 13 \* Genehmigungspflichtige Gemeindebeschlüsse
 
-<sup>1</sup> Dem Regierungsrat sind vor derVeröffentlichung zur Genehmigungvorzulegen:
+<sup>1</sup> Dem Regierungsrat sind vor der Veröffentlichung zur Genehmigungvorzulegen:
 
 - a) die Gemeindeordnung;
 - b) Ordnungen über die Erhebung von Steuern und Abgaben;
@@ -139,7 +139,7 @@ erlässt aufgrund der §§ 56ff. der Verfassung des Kantons Basel-Stadt vom 23. 
 - f) Beitritte zu ausserkantonalen Zweckverbänden;
 - g) wichtige Verträge mit Gebietskörperschaften des benachbarten Auslandes.
 
-<sup>2</sup> Wo die Gemeinden ihnen zugewiesene Aufgaben erfüllen, kann derRegierungsrat anordnen, dass ihm weitere Gemeindebeschlüsse zurGenehmigung vorzulegen sind.
+<sup>2</sup> Wo die Gemeinden ihnen zugewiesene Aufgaben erfüllen, kann der Regierungsrat anordnen, dass ihm weitere Gemeindebeschlüsse zur Genehmigung vorzulegen sind.
 
 ###### § 14 Vorlegungspflichtige Gemeindebeschlüsse
 
@@ -149,15 +149,15 @@ erlässt aufgrund der §§ 56ff. der Verfassung des Kantons Basel-Stadt vom 23. 
 - b) die Rechnung;
 - c) der Verwaltungsbericht.
 
-###### § 15 \* Der Gemeinderat, Aufgaben und Befugnisse
+###### § 15 Der Gemeinderat, Aufgaben und Befugnisse
 
-<sup>1</sup> Der Gemeinderat ist die leitende und oberste vollziehende Behörde. Er besteht aus dem Präsidenten und mindestens vier Mitgliedern.
+<sup>1</sup> Der Gemeinderat ist die leitende und oberste vollziehende Behörde. Er besteht aus der Präsidentin bzw. dem Präsidenten und mindestens zwei Mitgliedern. \*
 
-<sup>2</sup> Präsident und Mitglieder werden von der Gesamtheit der Stimmberechtigten im Majorzverfahren gewählt. Vorbehalten bleibt § 22.
+<sup>2</sup> Präsident und Mitglieder werden von der Gesamtheit der Stimmberechtigten im Majorzverfahren gewählt. Vorbehalten bleibt § 22. \*
 
-<sup>3</sup> Der Gemeinderat besorgt alle Geschäfte der Gemeinde, die nicht der Gemeindeversammlung oder dem Gemeindeparlament vorbehalten sind.
+<sup>3</sup> Der Gemeinderat besorgt alle Geschäfte der Gemeinde, die nicht der Gemeindeversammlung oder dem Gemeindeparlament vorbehalten sind. \*
 
-<sup>4</sup> Dem Gemeinderat kommen namentlich folgende Aufgaben und Befugnisse zu:
+<sup>4</sup> Dem Gemeinderat kommen namentlich folgende Aufgaben und Befugnisse zu: \*
 
 - a) Vertretung der Gemeinde nach aussen;
 - b) Einberufung der Gemeindeversammlung oder des Gemeindeparlamentes;
@@ -323,7 +323,9 @@ KB 20.10.1984
 | 06.06.2007 | 01.01.2008 | § 9 Abs. 1 | geändert | - |
 | 06.06.2007 | 01.01.2008 | § 11a | eingefügt | - |
 | 06.06.2007 | 01.01.2008 | § 13 | totalrevidiert | - |
-| 06.06.2007 | 01.01.2008 | § 15 | totalrevidiert | - |
+| 06.06.2007 | 01.01.2008 | § 15 Abs. 2 | geändert | - |
+| 06.06.2007 | 01.01.2008 | § 15 Abs. 3 | geändert | - |
+| 06.06.2007 | 01.01.2008 | § 15 Abs. 4 | geändert | - |
 | 06.06.2007 | 01.01.2008 | § 18a | eingefügt | - |
 | 06.06.2007 | 01.01.2008 | § 18b | eingefügt | - |
 | 06.06.2007 | 01.01.2008 | § 19 | totalrevidiert | - |
@@ -338,6 +340,8 @@ KB 20.10.1984
 | 17.10.2007 | 03.02.2008 | § 25 Abs. 4 | eingefügt | - |
 | 08.09.2010 | 24.10.2010 | § 26 Abs. 3 | eingefügt | - |
 | 13.10.2010 | 01.01.2011 | § 26b Abs. 3 | eingefügt | - |
+| 22.10.2014 | 07.12.2014 | § 15 Abs. 1 | geändert | - |
+| 22.10.2014 | 07.12.2014 | § 15 Abs. 1 | geändert | KB 25.10.2014 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -353,7 +357,11 @@ KB 20.10.1984
 | § 11a | 06.06.2007 | 01.01.2008 | eingefügt | - |
 | § 12 Abs. 2 | 16.01.1991 | 21.07.1991 | eingefügt | - |
 | § 13 | 06.06.2007 | 01.01.2008 | totalrevidiert | - |
-| § 15 | 06.06.2007 | 01.01.2008 | totalrevidiert | - |
+| § 15 Abs. 1 | 22.10.2014 | 07.12.2014 | geändert | - |
+| § 15 Abs. 1 | 22.10.2014 | 07.12.2014 | geändert | KB 25.10.2014 |
+| § 15 Abs. 2 | 06.06.2007 | 01.01.2008 | geändert | - |
+| § 15 Abs. 3 | 06.06.2007 | 01.01.2008 | geändert | - |
+| § 15 Abs. 4 | 06.06.2007 | 01.01.2008 | geändert | - |
 | § 18a | 06.06.2007 | 01.01.2008 | eingefügt | - |
 | § 18b | 06.06.2007 | 01.01.2008 | eingefügt | - |
 | § 19 | 06.06.2007 | 01.01.2008 | totalrevidiert | - |
