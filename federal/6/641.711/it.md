@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordinanza del 30 novembre 2012 sulla riduzione delle emissioni di CO<sub>2</sub> (Ordinanza sul CO<sub>2</sub>)"
 lang: "it"
-version: "2014-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20141201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20141201-it-pdf-a.pdf"
+version: "2014-12-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20141209/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20141209-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla riduzione delle emissioni di CO2
 641.711
 
 (Ordinanza sul CO2)
-del 30 novembre 2012 (Stato 1° dicembre 2014)
+del 30 novembre 2012 (Stato 9 dicembre 2014)
 
 Il Consiglio federale svizzero,
 vista la legge del 23 dicembre 20111 sul CO2 (legge sul CO2),
@@ -48,7 +48,7 @@ perfluorocarburi (PFC);
 
 f.
 
-esafluoro di zolfo (SF6);
+esafluoruro di zolfo (SF6);
 
 g.
 
@@ -584,7 +584,8 @@ imprese che si erano annunciate per ricevere tali fondi già prima dell’entrat
 in vigore della modifica dell’8 ottobre 2014.
 
 RS 730.0
-Introdotto dal n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+Introdotto dal n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293). La
+correzione del 9 dic. 2014 concerne soltanto il testo francese (RU 2014 4437).
 RS 730.0
 
 641.711
@@ -4233,7 +4234,7 @@ C3 F 8
 – Perfluoroesano – PFC-5-1-14
 C6F14
 – Perfluorodecalina – PFC-9-1-18 C10F18
-Esafluoro di zolfo
+Esafluoruro di zolfo
 SF6
 Trifluoruro di azoto
 NF3

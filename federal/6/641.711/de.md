@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "de"
-version: "2014-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20141201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20141201-de-pdf-a.pdf"
+version: "2014-12-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20141209/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20141209-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 641.711
 
 (CO2-Verordnung)
-vom 30. November 2012 (Stand am 1. Dezember 2014)
+vom 30. November 2012 (Stand am 9. Dezember 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf das CO2-Gesetz vom 23. Dezember 20111 (CO2-Gesetz),
@@ -539,7 +539,6 @@ die Entwicklung des Energieverbrauchs
 
 die mit dem Bund Ziele über die Entwicklung des Energieverbrauchs vereinbart haben und die sich zusätzlich zur Verminderung der CO2Emissionen verpflichten (Zielvereinbarung mit Emissionsziel), ohne dafür von der
 CO2-Abgabe befreit zu werden, werden auf Gesuch hin Bescheinigungen für Emissionsverminderungen im Inland ausgestellt, wenn:
-
 11
 12
 13
@@ -553,7 +552,8 @@ Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
 (AS 2014 3293).
 SR 730.0
 Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
-(AS 2014 3293).
+(AS 2014 3293). Die Berichtigung vom 9. Dez. 2014 betrifft nur den französischen Text
+(AS 2014 4437).
 
 641.711
 

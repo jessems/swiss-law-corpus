@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordonnance du 30 novembre 2012 sur la réduction des émissions de CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2014-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20141201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20141201-fr-pdf-a.pdf"
+version: "2014-12-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20141209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20141209-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la réduction des émissions de CO2
 641.711
 
 (Ordonnance sur le CO2)
-du 30 novembre 2012 (Etat le 1er décembre 2014)
+du 30 novembre 2012 (Etat le 9 décembre 2014)
 
 Le Conseil fédéral suisse,
 vu la loi du 23 décembre 2011 sur le CO2 (loi sur le CO2)1,
@@ -578,19 +578,19 @@ Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er
 (RO 2014 3293).
 RS 730.0
 Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
+(RO 2014 3293). Erratum du 9 déc. 2014 (RO 2014 4437).
 
 641.711
 
 O sur le CO2
 
-réduire leurs émissions de CO2 (convention d’objectifs avec objectif de réduction),
+réduire leurs émissions de CO2 (convention d’objectifs avec objectif d’émission),
 sans être pour autant exemptées de la taxe sur le CO2, se voient délivrer, sur
 demande, des attestations pour des réductions d’émissions réalisées en Suisse si les
 conditions suivantes sont réunies:
 a.
 
-la convention d’objectifs avec objectif de réduction est conforme aux exigences de l’art. 67, al. 1 à 3, et a été validée, aux frais de l’entreprise, par un
+la convention d’objectifs avec objectif d’émission est conforme aux exigences de l’art. 67, al. 1 à 3, et a été validée, aux frais de l’entreprise, par un
 organisme agréé par l’OFEV et jugée adéquate par ce dernier;
 
 b.
@@ -602,7 +602,7 @@ c.
 
 les émissions de CO2 de l’entreprise ont été, chaque année, au cours des trois
 années précédentes, inférieures de plus de 5 % à la trajectoire de réduction
-définie dans la convention d’objectifs avec objectif de réduction; et
+définie dans la convention d’objectifs avec objectif d’émission; et
 
 d.
 
@@ -613,10 +613,12 @@ l’énergie géothermique, de la biomasse ou des déchets provenant de la bioma
 pour l’obtention de fonds de ce type avant la modification du 8 octobre
 2014.
 
-2 La convention d’objectifs avec objectif de réduction validée doit être remise à
+2 La
 
+convention d’objectifs avec objectif d’émission validée doit être remise à
 l’OFEV au plus tard le 31 mai de l’année à partir de laquelle les attestations sont
 demandées.
+
 3 Les modifications importantes et durables au sens de l’art. 73 ainsi que les chan-
 
 gements au sens de l’art. 78 doivent être annoncés à l’OFEV. L’OFEV ordonne, si
@@ -1909,10 +1911,10 @@ le Registre, doivent posséder un compte non-exploitant.
 4 Quiconque obtient des attestations pour un projet ou un programme au sens de
 
 l’art. 5, pour des réductions d’émissions au sens de l’art. 12 ou pour des réductions
-d’émissions obtenues grâce à une convention d’objectifs avec objectif de réduction
+d’émissions obtenues grâce à une convention d’objectifs avec objectif d’émission57
 au sens de l’art. 12a, peut également les faire délivrer directement sur le compte
 exploitant ou le compte non-exploitant d’un tiers.
-Art. 5857
+Art. 5858
 
 Ouverture d’un compte
 
@@ -1924,6 +1926,7 @@ l’ouverture d’un compte à l’OFEV.
 55
 56
 57
+58
 
 a.
 
@@ -1938,6 +1941,7 @@ Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er
 (RO 2014 3293).
 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
+Terme adapté selon l’erratum du 9 déc. 2014 (RO 2014 4437).
 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
 
@@ -1987,7 +1991,7 @@ Domicile de notification
 
 1 Quiconque possède un compte non-exploitant au sens de l’art. 57 doit désigner un
 
-domicile de notification en Suisse pour les personnes suivantes:58
+domicile de notification en Suisse pour les personnes suivantes:59
 a.
 
 pour les entreprises, la personne habilitée à la représenter; pour les personnes, le titulaire du compte;
@@ -1996,13 +2000,13 @@ b.
 
 les personnes qui ont procuration sur le compte;
 
-c.59
+c.60
 
 les personnes habilitées à valider les transactions.
 
 2 L’al. 1 ne s’applique pas si le compte a été ouvert avant le 1er janvier 2012.
 
-Art. 59a60
+Art. 59a61
 
 Refus d’ouverture d’un compte
 
@@ -2012,9 +2016,9 @@ ration sur le compte, de personnes habilitées à soumettre des offres, de perso
 habilitées à valider les transactions ou de personnes habilitées à valider les offres
 lorsque:
 
-58
 59
 60
+61
 
 28
 
@@ -2047,7 +2051,7 @@ une des infractions mentionnées à l’al. 1, let. b.
 SEQE, l’OFEV ouvre un compte bloqué sur lequel les droits d’émission attribués au
 sens de l’art. 46 sont crédités. Le compte est bloqué jusqu’à ce que les motifs ayant
 entraîné le refus d’ouverture du compte soient caducs.
-Art. 6061
+Art. 6062
 
 Inscription au Registre
 
@@ -2078,7 +2082,7 @@ de stockage géologique du CO2 (CSC).
 
 période d’engagement allant de 2013 à 2020 sous la forme d’une banque de données
 électronique.
-Art. 6162
+Art. 6163
 
 Transactions
 
@@ -2086,8 +2090,8 @@ Transactions
 
 sont librement échangeables.
 
-61
 62
+63
 
 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
@@ -2121,7 +2125,7 @@ sont transférés dès qu’une personne habilitée à valider les transactions 
 transaction.
 5 La transaction suit une procédure uniformisée.
 
-Art. 6263
+Art. 6264
 
 Gestion du Registre
 
@@ -2140,7 +2144,7 @@ Art. 63
 Exclusion de responsabilité
 
 La Confédération ne répond pas des dommages dus à:
-a.64 une transaction erronée de droits d’émission, de certificats de réduction des
+a.65 une transaction erronée de droits d’émission, de certificats de réduction des
 émissions, d’attestations ou d’offres soumises dans le cadre de mises aux
 enchères;
 b.
@@ -2151,7 +2155,7 @@ c.
 
 un usage abusif du Registre par des tiers.
 
-Art. 6465
+Art. 6466
 
 Blocage et fermeture d’un compte
 
@@ -2159,9 +2163,9 @@ Blocage et fermeture d’un compte
 
 cours en raison d’une des infractions mentionnées à l’art. 59a, al. 1, let. b, l’OFEV
 
-63
 64
 65
+66
 
 30
 
@@ -2181,7 +2185,7 @@ prescriptions soient à nouveau respectées ou que l’enquête soit close.
 2 L’OFEV peut clôturer les comptes sur lesquels n’est inscrit aucun droit d’émission,
 
 certificat de réduction des émissions ni attestation et qui n’ont pas été utilisés pendant un an au moins.
-Art. 6566
+Art. 6567
 
 Protection des données
 
@@ -2190,7 +2194,7 @@ Protection des données
 nique si elles ne compromettent ni le secret de fabrication ni le secret d’affaires.
 2 Le Registre comprend les données suivantes:
 
-66
+67
 
 a.
 
@@ -2244,7 +2248,7 @@ Impôts
 
 Chapitre 5
 Engagement de réduction des émissions de gaz à effet de serre
-Art. 6667
+Art. 6668
 
 Conditions
 
@@ -2299,7 +2303,7 @@ serre que l’entreprise peut rejeter jusqu’à la fin de 2020.
 
 loi sur le CO2 et des éléments suivants:
 
-67
+68
 
 32
 
@@ -2413,7 +2417,7 @@ de l’OFEV au plus tard le 1er septembre de l’année précédente. L’OFEV p
 
 Impôts
 
-demande, prolonger ce délai de manière appropriée. Il définit la forme de la demande dans une directive.68
+demande, prolonger ce délai de manière appropriée. Il définit la forme de la demande dans une directive.69
 2 La demande doit contenir des informations concernant:
 
 a.
@@ -2430,7 +2434,7 @@ c.
 l’objectif d’émission ou l’objectif fondé sur des mesures visé par l’entreprise.
 
 2bis La proposition d’objectif fondé sur des mesures doit être élaborée avec le concours d’un organisme privé mandaté à cet effet par l’OFEV en vertu de l’art. 130,
-al. 6.69
+al. 6.70
 3 L’OFEV peut demander toutes les informations nécessaires pour définir l’enga-
 
 gement de réduction, notamment:
@@ -2438,7 +2442,7 @@ a.
 
 l’état de la technique utilisée dans l’entreprise;
 
-b.70
+b.71
 
 les mesures de réduction des émissions de gaz à effet de serre réalisées, les
 effets de ces mesures et leur financement;
@@ -2474,9 +2478,9 @@ elles ont un lien direct avec l’activité de l’entreprise.
 
 2 La procédure est régie par les art. 6 à 11, qui s’appliquent par analogie.
 
-68
 69
 70
+71
 
 34
 
@@ -2491,7 +2495,7 @@ Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er
 
 O sur le CO2
 
-Art. 7271
+Art. 7272
 
 Rapport de suivi
 
@@ -2541,7 +2545,7 @@ Adaptation de l’objectif d’émission
 
 et durable des volumes de production ou de l’assortiment de produits, ou de par
 l’acquisition de chaleur ou de froid auprès d’un tiers, les émissions de gaz à effet de
-serre de l’entreprise ont été supérieures ou inférieures à la trajectoire de réduction:72
+serre de l’entreprise ont été supérieures ou inférieures à la trajectoire de réduction:73
 a.
 
 d’au moins 10 % par an pendant trois années consécutives; ou
@@ -2563,8 +2567,8 @@ Adaptation de l’objectif fondé sur des mesures
 
 effet de serre de l’entreprise changent de manière importante en raison d’une modi-
 
-71
 72
+73
 
 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
@@ -2578,7 +2582,7 @@ Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er
 Impôts
 
 fication des volumes de production ou de l’assortiment de produits, ou de par
-l’acquisition de chaleur ou de froid auprès d’un tiers.73
+l’acquisition de chaleur ou de froid auprès d’un tiers.74
 2 Il tient compte à cet effet des critères fixés à l’art. 68, al. 3.
 
 Art. 75
@@ -2605,7 +2609,7 @@ pour les autres entreprises et les émissions de gaz à effet de serre: 4,5 % de
 
 2 La quantité des certificats de réduction des émissions pouvant être pris en compte
 
-conformément à l’al. 1 est modifiée comme suit:74
+conformément à l’al. 1 est modifiée comme suit:75
 a.
 
 pour les entreprises qui n’ont pris que temporairement un engagement de réduction au cours de la période allant de 2013 à 2020, il est diminué au prorata de la période applicable;
@@ -2615,7 +2619,7 @@ b.
 pour les entreprises produisant plus d’électricité utilisée en dehors de l’entreprise par rapport à 2012, il est augmenté à raison de 50 % de la prestation de
 réduction supplémentaire nécessaire à cet effet;
 
-c.75 pour les entreprises au sens de l’al. 1, let. a, dont l’objectif d’émission ou
+c.76 pour les entreprises au sens de l’al. 1, let. a, dont l’objectif d’émission ou
 l’objectif fondé sur des mesures est adapté, elle est augmentée ou diminuée
 en fonction de l’adaptation effectuée; la quantité de certificats de réduction
 des émissions imputables est toutefois réduite au maximum à 8 % du quintuple des émissions autorisées en moyenne par an au cours de la période
@@ -2627,9 +2631,9 @@ Non-respect de l’engagement de réduction
 1 Lorsque l’entreprise ne respecte pas son engagement de réduction des émissions,
 
 l’OFEV prononce la sanction prévue à l’art. 32 de la loi sur le CO2.
-73
 74
 75
+76
 
 36
 
@@ -2747,7 +2751,7 @@ installations utilisées exclusivement à des fins de recherche, de développeme
 d.
 
 installations dont le but principal est l’élimination des déchets urbains ou des
-déchets spéciaux au sens de l’art. 3, al. 1 ou 2, OTD76.
+déchets spéciaux au sens de l’art. 3, al. 1 ou 2, OTD77.
 
 Art. 83
 
@@ -2756,7 +2760,7 @@ Mesures compensatoires admises
 1 Les mesures suivantes sont admises pour remplir l’obligation de compenser les
 
 émissions de CO2:
-a.77 projets et programmes de réduction des émissions réalisés en Suisse par
+a.78 projets et programmes de réduction des émissions réalisés en Suisse par
 l’exploitant, pour autant qu’ils satisfassent par analogie aux exigences des
 art. 5 et 5a;
 b.
@@ -2784,12 +2788,12 @@ délivrées au requérant pour des réductions d’émissions qui découlent de 
 pécuniaires à fonds perdu allouées par la Confédération, les cantons ou les communes, destinées à encourager les énergies renouvelables, l’efficacité énergétique ou
 la protection du climat, que si celui-ci prouve que la collectivité publique compétente ne fait pas valoir les réductions d’émissions autrement. Les réductions
 d’émissions qui découlent de l’octroi de fonds provenant du supplément visé à
-l’art. 15b de la loi du 26 juin 1998 sur l’énergie78 ne font pas l’objet d’attestations.79
+l’art. 15b de la loi du 26 juin 1998 sur l’énergie79 ne font pas l’objet d’attestations.80
 
-76
 77
 78
 79
+80
 
 38
 
@@ -2873,9 +2877,9 @@ l’annexe 10.
 
 2 Les émissions de CO2 des carburants qui sont totalement exonérés de l’impôt sur
 les huiles minérales en vertu de l’art. 17 de la loi du 21 juin 1996 sur l’imposition
-des huiles minérales80 ne doivent pas être compensées.
+des huiles minérales81 ne doivent pas être compensées.
 
-80
+81
 
 RS 641.61
 
@@ -2936,7 +2940,7 @@ pour 2020: 10 %.
 2 Les émissions de CO2 de chaque carburant sont calculées à l’aide des facteurs
 
 d’émission définis à l’annexe 10.
-Art. 9081
+Art. 9082
 
 Mesures compensatoires admises
 
@@ -2955,7 +2959,7 @@ remise d’attestations pour des réductions d’émissions réalisées en Suiss
 2 Les mesures compensatoires visées à l’al. 1, let. a, sont prises en compte à hauteur
 
 des réductions d’émissions qui ont été prouvées. Des attestations ne sont délivrées
-81
+82
 
 40
 
@@ -2971,7 +2975,7 @@ destinées à encourager les énergies renouvelables, l’efficacité énergéti
 protection du climat, que si celui-ci prouve que la collectivité publique compétente
 ne fait pas valoir les réductions d’émissions autrement. Les réductions d’émissions
 qui découlent de l’octroi de fonds provenant du supplément visé à l’art. 15b de la loi
-du 26 juin 1998 sur l’énergie82 ne font pas l’objet d’attestations.
+du 26 juin 1998 sur l’énergie83 ne font pas l’objet d’attestations.
 Art. 91
 
 Respect de l’obligation de compenser
@@ -2987,18 +2991,18 @@ compte.
 
 personne soumise à l’obligation de compenser a réalisés elle-même doivent être
 prouvées dans un rapport de suivi vérifié qui satisfasse aux exigences fixées à
-l’art. 9. Un rapport de suivi ainsi que le rapport de vérification correspondant doivent être remis à l’OFEV pour chaque projet et programme.83
+l’art. 9. Un rapport de suivi ainsi que le rapport de vérification correspondant doivent être remis à l’OFEV pour chaque projet et programme.84
 4 Pour respecter son obligation de compenser les émissions de CO2, la personne
 soumise à l’obligation de compenser rend compte de manière détaillée et transparente des coûts par tonne de CO2 compensée. Les coûts liés au développement des
 projets et des programmes qu’elle a réalisés elle-même et à leur exploitation doivent
-être documentés séparément.84
+être documentés séparément.85
 5 Pour chaque personne soumise à l’obligation de compenser, les données et les
 
 documents suivants sont gérés dans une banque de données exploitée par l’OFEV:
 
-82
 83
 84
+85
 
 a.
 
@@ -3039,7 +3043,7 @@ g.
 Impôts
 
 pour des projets et des programmes que la personne a réalisés elle-même, les
-coûts de développement et d’exploitation.85
+coûts de développement et d’exploitation.86
 
 Art. 92
 
@@ -3079,7 +3083,7 @@ b.
 
 autres combustibles énumérés à l’art. 2 de la loi sur le CO2, dans la mesure
 où ils sont soumis à l’impôt sur les huiles minérales au sens de la loi du
-21 juin 1996 sur l’imposition des huiles minérales86.
+21 juin 1996 sur l’imposition des huiles minérales87.
 
 Art. 94
 
@@ -3087,8 +3091,8 @@ Montant de la taxe
 
 1 Le montant de la taxe augmente comme suit:
 
-85
 86
+87
 
 42
 
@@ -3311,7 +3315,7 @@ Informations fournies par le canton
 
 1 Lorsqu’un canton veut obtenir une aide financière de la Confédération, il doit
 
-fournir à l’OFEN des information concernant:87
+fournir à l’OFEN des informations concernant:88
 a.
 
 l’estimation de la réduction de CO2 que les mesures devraient permettre de
@@ -3321,7 +3325,7 @@ b.
 
 les modalités de la mise en œuvre du programme.
 
-2 L’OFEN transmet les informations à l’OFEV.88
+2 L’OFEN transmet les informations à l’OFEV.89
 
 Art. 106
 
@@ -3329,13 +3333,13 @@ Convention-programme
 
 1 L’OFEN conclut une convention-programme avec le canton sur la base des infor-
 
-mations visées à l’art. 105 en vue de l’octroi de l’aide financière globale.89
+mations visées à l’art. 105 en vue de l’octroi de l’aide financière globale.90
 2 La convention-programme porte notamment sur:
 
 a.
-87
 88
 89
+90
 
 l’objectif du programme;
 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
@@ -3370,10 +3374,10 @@ la communication.
 3 La durée de la convention-programme est de cinq ans au plus.
 4 L’OFEN et les cantons fixent les critères d’utilisation des aides financières de
 
-manière uniforme dans toutes les conventions-programmes.90
+manière uniforme dans toutes les conventions-programmes.91
 5 Les cantons fixent les taux de contribution pour les différentes mesures de manière
 
-uniforme en accord avec l’OFEN.91
+uniforme en accord avec l’OFEN.92
 Art. 107
 
 Montant de l’aide financière globale
@@ -3387,7 +3391,7 @@ Art. 108
 Versement
 
 L’aide financière globale est versée de manière échelonnée.
-Art. 10992
+Art. 10993
 
 Frais d’exécution
 
@@ -3401,7 +3405,7 @@ fédéral des finances. Le canton justifie ses frais d’exécution.
 2 L’OFEN perçoit, sur les mêmes fonds, une indemnité d’un million de francs par an
 
 au plus pour assurer la communication relative au programme.
-Art. 11093
+Art. 11094
 
 Rapport et contrôle
 
@@ -3409,10 +3413,10 @@ Rapport et contrôle
 
 financière globale. Celui-ci doit comporter des informations concernant:
 
-90
 91
 92
 93
+94
 
 46
 
@@ -3471,7 +3475,7 @@ Exécution imparfaite
 
 1 L’OFEN retient tout ou partie des paiements échelonnés pendant la durée de la
 
-convention-programme dans les cas suivants:94
+convention-programme dans les cas suivants:95
 a.
 
 le canton ne respecte pas son obligation de remettre le rapport visé à
@@ -3484,10 +3488,10 @@ il entrave considérablement, par sa propre faute, l’exécution de sa prestati
 2 Si, au terme de la durée de la convention-programme, il s’avère que la prestation
 
 fournie par le canton est insuffisante, l’OFEN en exige l’exécution correcte. Il fixe
-un délai approprié au canton.95
+un délai approprié au canton.96
 3 Si le canton ne remédie pas aux insuffisances, la restitution est régie par l’art. 28 de
 
-la loi du 5 octobre 1990 sur les subventions96.
+la loi du 5 octobre 1990 sur les subventions97.
 Art. 113
 
 Collaboration
@@ -3495,9 +3499,9 @@ Collaboration
 La Confédération et les cantons travaillent en étroite collaboration à la mise en
 œuvre du programme.
 
-94
 95
 96
+97
 
 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
@@ -3536,7 +3540,7 @@ du taux d’intérêt.
 
 2 Elle ne cautionne que des prêts accordés par une banque au sens de la loi du
 
-8 novembre 1934 sur les banques97 ou par un autre bailleur de fonds approprié.
+8 novembre 1934 sur les banques98 ou par un autre bailleur de fonds approprié.
 3 Le cautionnement peut garantir tout ou partie du prêt. Il ne peut dépasser trois
 
 millions de francs.
@@ -3572,7 +3576,7 @@ des informations indiquant dans quelle mesure les installations et les procédé
 peut demander toutes les informations qui lui sont nécessaires pour
 évaluer la demande.
 
-4 Il peut, dans des cas fondés, exiger des garanties pour obtenir le cautionnement.98
+4 Il peut, dans des cas fondés, exiger des garanties pour obtenir le cautionnement.99
 
 Art. 116
 
@@ -3581,8 +3585,8 @@ Obligation de communiquer et rapport
 1 Toute entreprise emprunteuse à qui la Confédération a accordé un prêt cautionné
 
 informe immédiatement l’OFEV, pendant la durée du cautionnement:
-97
 98
+99
 
 48
 
@@ -3602,20 +3606,20 @@ b.
 
 des changements de coordonnées.
 
-2 Elle fait chaque trimestre rapport à l’OFEV sur:99
+2 Elle fait chaque trimestre rapport à l’OFEV sur:100
 
 a.
 
 la situation du prêt cautionné;
 
-b.100 l’évolution de l’entreprise et les prévisions concernant son développement;
+b.101 l’évolution de l’entreprise et les prévisions concernant son développement;
 et
-c.101 la liquidité et la structure financière.
+c.102 la liquidité et la structure financière.
 3 Elle fait parvenir chaque année à l’OFEV le rapport d’activité ainsi que le bilan et
 
 le compte de résultats. Ces documents doivent être remis au plus tard trois mois
-après la clôture des comptes.102
-Art. 117103
+après la clôture des comptes.103
+Art. 117104
 
 Exécution
 
@@ -3646,11 +3650,11 @@ Financement
 
 nements.
 
-99
 100
 101
 102
 103
+104
 
 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
@@ -3703,11 +3707,11 @@ ans plus tard.
 a.
 
 ceux qui pratiquent l’assurance-maladie obligatoire selon la loi fédérale du
-18 mars 1994 sur l’assurance-maladie (LAMal)104;
+18 mars 1994 sur l’assurance-maladie (LAMal)105;
 
 b.
 
-l’assurance militaire selon la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)105.
+l’assurance militaire selon la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)106.
 
 3 Les assureurs redistribuent la part de la population en montants égaux à toutes les
 
@@ -3735,8 +3739,8 @@ Versement aux assureurs
 1 La part de la population est versée proportionnellement aux assureurs au plus tard
 
 le 30 juin de l’année de prélèvement.
-104
 105
+106
 
 50
 
@@ -3779,7 +3783,7 @@ Indemnisation des assureurs
 
 Les assureurs reçoivent, à titre d’indemnisation des tâches qu’ils accomplissent en
 application de la présente ordonnance et de l’ordonnance du 12 novembre 1997 sur
-la taxe d’incitation sur les composés organiques volatils106, un montant total de
+la taxe d’incitation sur les composés organiques volatils107, un montant total de
 30 centimes par assuré qui remplit les conditions fixées à l’art. 120, al. 3, au 1er
 janvier de l’année de prélèvement.
 
@@ -3810,7 +3814,7 @@ part des entreprises est redistribuée par les caisses de compensation AVS
 instructions de l’Office fédéral des assurances sociales. La différence entre le montant estimé et le montant effectif est compensée lors de la redistribution du produit
 de la taxe deux ans plus tard.
 
-106
+107
 
 RS 814.018
 
@@ -3833,7 +3837,7 @@ corrigée après un contrôle des employeurs n’est pas prise en compte.
 des cotisations dues par l’employeur pour l’année de prélèvement ou en la versant à
 l’employeur. Les montants ne pouvant pas être déduits des cotisations sont versés à
 partir d’un montant de 50 francs. En cas de mutations, les montants à partir de
-50 francs sont déduits des cotisations ou versés.107
+50 francs sont déduits des cotisations ou versés.108
 Art. 126
 
 Organisation
@@ -3864,7 +3868,7 @@ Encouragement de la formation et de la formation continue
 
 encourage, en collaboration avec les cantons et les organisations du
 monde du travail au sens de l’art. 1 de la loi fédérale du 13 décembre 2002 sur la
-formation professionnelle108, la formation et la formation continue des personnes
+formation professionnelle109, la formation et la formation continue des personnes
 exerçant des activités liées à la réduction des émissions de gaz à effet de serre ou à la
 maîtrise des conséquences de l’augmentation de la concentration des gaz à effet de
 serre dans l’atmosphère.
@@ -3873,11 +3877,11 @@ serre dans l’atmosphère.
 sations publiques ou privées qui proposent des cours de formation et de formation
 continue dans le domaine de la protection du climat et de la maîtrise des conséquences de l’augmentation de la concentration des gaz à effet de serre dans
 l’atmosphère.
-107
+108
 
 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
-108 RS 412.10
+109 RS 412.10
 
 52
 
@@ -3918,9 +3922,9 @@ des voitures de tourisme. Il bénéficie du soutien de l’OFROU.
 4 L’OFEV exécute, en accord avec l’OFEN, les dispositions concernant les attesta-
 
 tions pour des réductions d’émissions réalisées en Suisse et l’encouragement des
-technologies visant la réduction des émissions de gaz à effet de serre.109
+technologies visant la réduction des émissions de gaz à effet de serre.110
 4bis L’OFEN exécute, en accord avec l’OFEV, les dispositions concernant les aides
-financières globales pour l’assainissement énergétique des bâtiments.110
+financières globales pour l’assainissement énergétique des bâtiments.111
 5 L’OFEV
 
 exécute, après consultation de l’OFEN, les dispositions concernant
@@ -3941,11 +3945,11 @@ l’art. 3 de la loi sur le CO2 a été atteint. Les émissions de CO2 des centr
 des contrats de compensation des émissions jusqu’en 2020 ne sont pas prises en
 compte.
 
-109
+110
 
 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
-110 Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+111 Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
 
 53
@@ -3958,7 +3962,7 @@ Impôts
 Indemnisation des frais
 
 L’indemnisation pour les frais d’exécution s’élève à 1,7 % des recettes de la taxe sur
-le CO2 (recettes).111 En cas d’augmentation des recettes, le DETEC abaisse le pourcentage en accord avec le Département fédéral des finances.
+le CO2 (recettes).112 En cas d’augmentation des recettes, le DETEC abaisse le pourcentage en accord avec le Département fédéral des finances.
 Art. 133
 
 Contrôles et obligation de renseigner
@@ -3992,26 +3996,26 @@ a.
 
 l’OFROU transmet à l’OFEN les données nécessaires pour le calcul et le recouvrement de la sanction infligée aux grands importateurs (art. 31);
 
-b.112 l’OFEV transmet à l’OFEN les données nécessaires pour le contrôle:
+b.113 l’OFEV transmet à l’OFEN les données nécessaires pour le contrôle:
 1. des demandes de délivrance d’attestations (art. 7, 12 et 12a),
 2. des demandes de définition d’un engagement de réduction, et
 3. des rapports de suivi (art. 9, 52, 72 et 91);
-c.113 l’AFD transmet à l’OFEV les données nécessaires pour le contrôle:
+c.114 l’AFD transmet à l’OFEV les données nécessaires pour le contrôle:
 1. du respect de l’obligation de compenser les émissions issues des carburants,
 2. des rapports de suivi (art. 9, 52, 72 et 91), et
 3. des demandes de délivrance d’attestations (art. 7, 12 et 12a);
 d.
 
-111
+112
 
 l’OFEV transmet à l’AFD les données nécessaires pour le remboursement de
 la taxe sur le CO2.
 
 Nouvelle teneur selon le ch. I de l’O du DETEC du 7 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3841).
-112 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
 113 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+114 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
 
 54
@@ -4024,7 +4028,7 @@ O sur le CO2
 
 pour carburants et combustibles liquides (Carbura) peuvent échanger des données
 pour l’exécution des dispositions relatives à la compensation des émissions de CO2
-pour les carburants.114
+pour les carburants.115
 Art. 135
 
 Adaptation des annexes
@@ -4049,7 +4053,7 @@ d.
 l’annexe 7 lorsque d’autres secteurs économiques évoluent dans un cadre
 similaire;
 
-dbis.115 l’annexe 9, ch. 3, lorsque la décision 2010/2/UE116 est modifiée;
+dbis.116 l’annexe 9, ch. 3, lorsque la décision 2010/2/UE117 est modifiée;
 e.
 
 l’annexe 11 selon l’augmentation du montant de la taxe (art. 94, al. 1).
@@ -4063,31 +4067,31 @@ Abrogation du droit en vigueur
 
 Les ordonnances suivantes sont abrogées:
 
-114
 115
 116
-
 117
+
 118
 119
 120
+121
 
 1.
 
-ordonnance du 22 juin 2005 sur l’imputation du CO2 117;
+ordonnance du 22 juin 2005 sur l’imputation du CO2 118;
 
 2.
 
-ordonnance du 8 juin 2007 sur le CO2118;
+ordonnance du 8 juin 2007 sur le CO2119;
 
 3.
 
 ordonnance du DETEC du 27 septembre 2007 sur le registre national des
-échanges de quotas d’émission119;
+échanges de quotas d’émission120;
 
 4.
 
-ordonnance du 24 novembre 2010 sur la compensation du CO2120;
+ordonnance du 24 novembre 2010 sur la compensation du CO2121;
 
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 23 oct. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 4479).
@@ -4112,13 +4116,13 @@ JO L 9 du 14.1.2014, p. 9.
 Impôts
 
 ordonnance du 16 décembre 2011 sur la réduction des émissions de CO2 des
-voitures de tourisme121.
+voitures de tourisme122.
 
 Art. 137
 
 Modification du droit en vigueur
 
-…122
+…123
 
 Section 2
 
@@ -4152,7 +4156,7 @@ temps que leurs crédits au sens de l’al. 1, let. b, soient convertis en attes
 Art. 139
 
 Report des certificats de réduction des émissions non utilisés
-de la période allant de 2008 à 2012123
+de la période allant de 2008 à 2012124
 
 1 Les entreprises couvertes par le SEQE, les entreprises ayant pris un engagement de
 
@@ -4160,7 +4164,7 @@ réduction et les exploitants de centrales peuvent demander à l’OFEV de repor
 la période allant de 2013 à 2020, les certificats de réduction des émissions de la
 période allant de 2008 à 2012 qu’ils n’ont pas utilisés, à concurrence du nombre de
 certificats qu’ils pourront probablement remettre au cours de cette période pour
-remplir leurs obligations au sens de la présente ordonnance.124
+remplir leurs obligations au sens de la présente ordonnance.125
 2 Seuls des certificats de réduction des émissions satisfaisant aux conditions fixées à
 
 l’art. 4 peuvent être reportés.
@@ -4170,15 +4174,15 @@ gations internationales de la Suisse.
 4 Il accorde en priorité le report de certificats aux entreprises couvertes par le SEQE
 
 et aux entreprises ayant pris un engagement de réduction.
-121
 122
 123
+124
 
 [RO 2012 355 1817]
 La mod. peut être consultée au RO 2012 7005.
 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
-124 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+125 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
 
 56
@@ -4190,10 +4194,10 @@ O sur le CO2
 5 Les certificats de réduction des émissions qui ne sont pas reportés peuvent être
 
 remis jusqu’au 30 avril 2015 afin de remplir des obligations au sens de la présente
-ordonnance pour autant qu’ils satisfassent aux conditions fixées à l’art. 4.125
+ordonnance pour autant qu’ils satisfassent aux conditions fixées à l’art. 4.126
 6 Les certificats de réduction des émissions non reportés seront annulés par l’OFEV
 
-après le 30 avril 2015.126
+après le 30 avril 2015.127
 Art. 140
 
 Attestations pour des projets de réduction des émissions réalisés
@@ -4244,11 +4248,11 @@ plan de suivi au sens de l’art. 51 au plus tard le 1er septembre 2013.
 l’obligation de participer au SEQE à partir de 2013 doivent déposer leur demande au
 plus tard le 1er juin 2013.
 
-125
+126
 
 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
-126 Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+127 Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
 
 57
@@ -4257,7 +4261,7 @@ Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er
 
 Impôts
 
-Art. 143127
+Art. 143128
 Art. 144
 
 Engagement de réduction des émissions de gaz à effet de serre
@@ -4289,7 +4293,7 @@ la taxe sur le CO2 n’est pas remboursée.
 
 ne s’applique pas aux centrales visées par le champs d’application de
 l’arrêté fédéral du 23 mars 2007 concernant la compensation des émissions de CO2
-des centrales à cycles combinés alimentées au gaz128.
+des centrales à cycles combinés alimentées au gaz129.
 Art. 146
 
 Remboursement de la taxe sur le CO2
@@ -4313,8 +4317,8 @@ ou de participation au SEQE à partir de 2013.
 que la demande de définition d’un engagement de réduction est refusée, elle doit
 restituer les sommes remboursées provisoirement, intérêts compris.
 
-127
 128
+129
 
 58
 
@@ -4325,7 +4329,7 @@ RO 2008 5
 
 O sur le CO2
 
-Section 2a129
+Section 2a130
 Dispositions transitoires relatives à la modification du 8 octobre 2014
 Art. 146a
 
@@ -4346,7 +4350,7 @@ plus tard le 30 avril 2015, être:
 a.
 
 transférés dans le registre des échanges de quotas d’émission d’une autre
-Partie contractante visée à l’annexe B du Protocole de Kyoto130; ou
+Partie contractante visée à l’annexe B du Protocole de Kyoto131; ou
 
 b.
 
@@ -4365,11 +4369,11 @@ Entrée en vigueur
 Art. 147
 La présente ordonnance entre en vigueur le 1er janvier 2013.
 
-129
+130
 
 Introduite par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
-130 RS 0.814.011
+131 RS 0.814.011
 
 59
 
@@ -4499,7 +4503,7 @@ NF3
 
 O sur le CO2
 
-Annexe 2131
+Annexe 2132
 (art. 4, al. 2, let. b)
 
 Réductions d’émissions réalisées à l’étranger non prises
@@ -4554,7 +4558,7 @@ et de développement de la Suisse.
 a.
 
 aux certificats de réduction des émissions découlant de projets au sens de
-l’art. 12 du Protocole de Kyoto du 11 décembre 1997132 enregistrés avant le
+l’art. 12 du Protocole de Kyoto du 11 décembre 1997133 enregistrés avant le
 1er janvier 2013;
 
 b.
@@ -4563,11 +4567,11 @@ aux certificats de réduction des émissions découlant de projets au sens de
 l’art. 6 du Protocole de Kyoto du 11 décembre 1997 pour des réductions
 d’émissions réalisées avant le 1er janvier 2013.
 
-131
+132
 
 Mise à jour selon le ch. II de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
-132 RS 0.814.011
+133 RS 0.814.011
 
 61
 
@@ -4575,7 +4579,7 @@ Mise à jour selon le ch. II de l’O du 8 oct. 2014, en vigueur depuis le 1er d
 
 Impôts
 
-Annexe 3133
+Annexe 3134
 (art. 5, al. 1, let. a)
 
 Réductions d’émissions réalisées en Suisse ne pouvant pas faire
@@ -4593,7 +4597,7 @@ CO2 dans les produits en bois;
 
 bbis. par régénération de marais et de zones humides;
 
-133
+134
 
 c.
 
@@ -4603,7 +4607,7 @@ conseil;
 d.
 
 en ayant recours à des carburants provenant de matières premières renouvelables ne répondant pas aux exigences de la loi fédérale du 21 juin 1996 sur
-l’imposition des huiles minérales134 et des dispositions d’exécution pertinentes;
+l’imposition des huiles minérales135 et des dispositions d’exécution pertinentes;
 
 e.
 
@@ -4616,7 +4620,7 @@ par le remplacement de chaudières à combustibles fossiles par des chaudières 
 
 Mise à jour selon le ch. II de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
-134 RS 641.61
+135 RS 641.61
 
 62
 
@@ -4636,7 +4640,7 @@ Calcul des émissions de CO2 déterminantes
 
 1.1
 
-Moteur à essence et boîte à vitesses manuelle135:
+Moteur à essence et boîte à vitesses manuelle136:
 
 1.2
 
@@ -4665,7 +4669,7 @@ p:
 2
 
 masse combinée des émissions de CO2, exprimée en g/km
-poids à vide au sens de l’art. 7 OETV136, exprimé en kg,
+poids à vide au sens de l’art. 7 OETV137, exprimé en kg,
 de la voiture de tourisme en conditions de marche
 puissance maximale du moteur exprimée en kW
 
@@ -4682,12 +4686,12 @@ b.
 si la première décimale est égale ou supérieure à 5, le total est arrondi à
 l’unité supérieure.
 
-135
+136
 
 Seules les voitures de tourisme équipées d’une boîte à vitesse purement mécanique munie
 du code «m?» selon la liste des abréviations de l’OFROU sont considérées à embrayage
 manuel.
-136 RS 741.41
+137 RS 741.41
 
 63
 
@@ -4695,7 +4699,7 @@ manuel.
 
 Impôts
 
-Annexe 5137
+Annexe 5138
 (art. 28, al. 1)
 
 Calcul de la valeur cible
@@ -4718,7 +4722,7 @@ a:
 
 0,0457 (coefficient angulaire de la droite de la valeur cible)
 
-m: poids à vide au sens de l’art. 7 OETV138, exprimé en kg, de la voiture de
+m: poids à vide au sens de l’art. 7 OETV139, exprimé en kg, de la voiture de
 tourisme en conditions de marche
 Mi,t: poids à vide moyen, exprimé en kg, des voitures de tourisme de l’importateur i immatriculées pour la première fois durant l’année de référence
 Mt-2:poids à vide moyen, exprimé en kg, des voitures de tourisme immatriculées
@@ -4745,18 +4749,18 @@ Le poids à vide moyen s’élevait aux valeurs suivantes pour les années indiq
 
 1492 kg
 
-137
+138
 
 Mise à jour selon le ch. I de l’O du DETEC du 9 mai 2014, en vigueur depuis le
 1er juin 2014 (RO 2014 1103).
-138 RS 741.41
+139 RS 741.41
 
 64
 
 O sur le CO2
 
 641.711
-Annexe 6139
+Annexe 6140
 (art. 40, al. 1)
 
 Entreprises tenues de participer au SEQE
@@ -4766,7 +4770,7 @@ Toute entreprise qui exerce au moins une des activités suivantes est tenue de p
 combustion d’agents énergétiques fossiles ou partiellement fossiles avec une
 puissance calorifique totale de combustion supérieure à 20 MW; à l’exception de l’incinération d’agents énergétiques fossiles ou partiellement fossiles
 dans des installations stationnaires principalement destinées à l’élimination
-des déchets urbains au sens de l’art. 3, al. 1, de l’ordonnance du 10 décembre 1990 sur le traitement des déchets140;
+des déchets urbains au sens de l’art. 3, al. 1, de l’ordonnance du 10 décembre 1990 sur le traitement des déchets141;
 
 2.
 
@@ -4812,11 +4816,11 @@ de fours avec une capacité de production supérieure à 50 tonnes par jour;
 11. production de chaux ou calcination de dolomite ou de magnésite dans des
 fours rotatifs ou dans d’autres types de fours avec une capacité de production installée supérieure à 50 tonnes par jour;
 
-139
+140
 
 Mise à jour selon le ch. II de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
-140 RS 814.600
+141 RS 814.600
 
 65
 
@@ -4855,7 +4859,7 @@ une capacité de production installée supérieure à 100 tonnes par jour;
 
 O sur le CO2
 
-Annexe 7141
+Annexe 7142
 (art. 42, al. 1, let. a, 66, al. 1, let. a et b, et 66, al. 3, let. a et b)
 
 Activités donnant droit de participer au SEQE ou d’être exempté
@@ -4913,7 +4917,7 @@ en fil de fer ou d’acier, de chaînes ou de ressorts;
 16. fabrication de montres;
 17. fabrication de machines pour des activités visées aux ch. 1 à 16, de pompes,
 de compresseurs, d’automobiles, d’autres véhicules ou de moteurs;
-141
+142
 
 Mise à jour selon le ch. II de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
@@ -4939,7 +4943,7 @@ d’activités listées dans cette annexe.
 
 O sur le CO2
 
-Annexe 8142
+Annexe 8143
 (art. 45, al. 1)
 
 Calcul de la quantité maximale de droits d’émission disponibles
@@ -4965,7 +4969,7 @@ compte dans le SEQE à partir 2013
 SEQE, qui avait jusque-là produit la chaleur qui lui était nécessaire à partir d’agents
 énergétiques fossiles, acquiert de la chaleur auprès d’une centrale thermique à combustible fossile au sens de l’art. 22 de la loi sur le CO2.
 
-142
+143
 
 Mise à jour selon le ch. II de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
@@ -4976,7 +4980,7 @@ Mise à jour selon le ch. II de l’O du 8 oct. 2014, en vigueur depuis le 1er d
 
 Impôts
 
-Annexe 9143
+Annexe 9144
 (art. 46, al. 1, et 46c, al. 3)
 
 Calcul des droits d’émission attribués à titre gratuit
@@ -5060,7 +5064,7 @@ Carton couché
 0,237
 0,273
 
-143
+144
 
 70
 
@@ -5223,10 +5227,10 @@ Coefficients d’adaptation
 3.1
 
 Pour les secteurs et les sous-secteurs ne figurant pas dans l’annexe de la
-décision 2010/2/UE144, les quantités calculées selon les règles fixées aux
+décision 2010/2/UE145, les quantités calculées selon les règles fixées aux
 ch. 2 et 4 sont multipliées par les coefficients d’adaptation suivants:
 
-144
+145
 
 Décision no 2010/2/UE de la Commission du 24 décembre 2009 établissant, conformément à la directive 2003/87/CE du Parlement européen et du Conseil, la liste des secteurs
 et sous-secteurs considérés comme exposés à un risque important de fuite de carbone, JO
@@ -5363,7 +5367,7 @@ Annexe 10
 
 Carburants dont les émissions de CO2 doivent être compensées
 No du tarif
-des douanes145
+des douanes146
 
 Désignation
 de la marchandise
@@ -5460,7 +5464,7 @@ ex 2711
 à –161.5 °C
 à 0 °C, 1 bar
 
-145
+146
 
 RS 632.10, annexe
 
@@ -5513,13 +5517,13 @@ de 540 kg/m3
 
 Impôts
 
-Annexe 11146
+Annexe 11147
 (art. 94, al. 2)
 
 Tarif de la taxe sur le CO2 appliquée aux combustibles:
 60 francs par tonne de CO2
 No du tarif
-des douanes147
+des douanes148
 
 Désignation de la marchandise
 
@@ -5601,13 +5605,13 @@ par 1000 kg
 
 – – – – – moyenne et lourde
 
-146
+147
 
 190.20
 
 Nouvelle teneur selon le ch. II de l’O du DETEC du 7 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3841).
-147 RS 632.10, annexe
+148 RS 632.10, annexe
 
 76
 
