@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.100.02"
 title: "Arrêté concernant la mise en service d'équipements techniques lourds et d'autres équipements de médecine de pointe"
 lang: "fr"
-version: "2006-08-30"
-source: "https://www.lexfind.ch/tolv/60750/fr"
+version: "2014-12-10"
+source: "https://www.lexfind.ch/tolv/60752/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11498"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la mise en service d'équipements techniques
 lourds et d'autres équipements de médecine de pointe
 
 Etat au
-30 août 2006
+10 décembre 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 83a de la loi de santé, du 6 février 19951);
@@ -74,8 +74,14 @@ Centre de chirurgie ambulatoire.
 Elle est en outre requise pour tous les équipements dont le coût d'acquisition,
 indépendamment du mode de financement prévu, dépasse un million de
 francs.
+Demande
+d'autorisation
 
-FO 1998 No 27
+Art. 3 1La demande d'autorisation, dûment motivée, est adressée au service
+de la santé publique (ci-après: le service), avec pièces à l'appui.
+o
+
+FO 1998 N 27
 1)
 RSN 800.1
 2)
@@ -84,11 +90,6 @@ Teneur selon A du 30 août 2006 (FO 2006 N° 66)
 1
 
 800.100.02
-Demande
-d'autorisation
-
-Art. 3 1La demande d'autorisation, dûment motivée, est adressée au service
-de la santé publique (ci-après: le service), avec pièces à l'appui.
 2
 
 Le requérant doit notamment démontrer que l'appareil ou l'équipement qu'il
@@ -102,18 +103,22 @@ d'évaluer les coûts induits.
 
 Le service peut requérir tous autres renseignements ou justificatifs utiles.
 
-Préavis du Conseil Art. 4
+Préavis du Conseil Art. 43) 1Lorsque le dossier est complet, le service le soumet à la commission
 de santé
+spéciale que le Conseil de santé a constituée à cet effet, sous réserve de
 
-1
-
-Lorsque le dossier est complet, le service le soumet à la commission
-spéciale que le Conseil de santé a constituée à cet effet.
-
+l'alinéa 3 du présent article.
 2
 
 La commission examine la demande d'autorisation, puis la transmet au
 Conseil de santé, avec son préavis.
+3Le
+
+dossier peut être soumis directement au Conseil de santé, sans
+constitution d'une commission spéciale, lorsqu'il porte sur une demande
+d'autorisation de renouvellement d'équipements. S'il estime ne pas pouvoir
+statuer en l'état du dossier, le Conseil de santé constitue la commission
+spéciale.
 Décision du
 Conseil d'Etat
 
@@ -135,13 +140,16 @@ coûts de la santé.
 Entrée en vigueur
 
 Art. 6
-2
 
 1
 
 Le présent arrêté entre en vigueur le 1er avril 1998.
 
+2
+
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-2
+3)
+
+Teneur selon A du 10 décembre 2014 (FO 2014 N° 50) avec effet immédiat
