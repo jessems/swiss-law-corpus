@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2014-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141204/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141204-it-pdf-a.pdf"
+version: "2014-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141211/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141211-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 4 dicembre 2014)
+del 16 maggio 2007 (Stato 11 dicembre 2014)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -261,19 +261,19 @@ umano e abroga la decisione 2005/432/CE, GU L 312 del
 Nuovo testo giusta il n. I cpv. 1 dell’O dell’USAV del 9 nov. 2010 (RU 2010 5097).
 Aggiornato dai n. I delle O dell’USAV del 29 dic. 2011 (RU 2012 375), del 16 gen. 2012
 (RU 2012 461), dal n. II dell’O del DFI del 13 feb. 2012 (RU 2012 807), dai n. I delle O
-dell’USAV del 29 mar. 2012 (RU 2012 1607), dell’11 giu. 2012 (RU 2012 3469), del
-16 nov. 2012 (RU 2012 6439), del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013
-(RU 2013 1061), del 26 giu. 2013 (RU 2013 2129), del 14 ago. 2013 (RU 2013 2697), del
-30 set. 2013 (RU 2013 3265), del 6 nov. 2013 (RU 2013 4005), dell’11 nov. 2013 (RU
-2013 4089), del 13 nov. 2013 (RU 2013 4093), dell’11 dic. 2013 (RU 2013 5345), del 7
-gen. 2014 (RU 2014 203), del 24 gen. 2014 (RU 2014 391), del 18 feb. 2014 (RU 2014
-509), del 13 mar. 2014 (RU 2014 705), del 2 apr. 2014 (RU 2014 873), del 15 mag. 2014
-(RU 2014 1209), del 26 mag. 2014 (RU 2014 1265), del 12 giu. 2014 (RU 2014 1711),
-del 19 giu. 2014 (RU 2014 1887), del 15 lug. 2014 (RU 2014 2377), del 16 lug. 2014
-(RU 2014 2379), del 30 lug. 2014 (RU 2014 2469), del 6 ago. 2014 (RU 2014 2497), del
-15 set. 2014 (RU 2014 3017), del 24 set. 2014 (RU 2014 3139), del 7 ott. 2014 (RU 2014
-3191), del 10 nov. 2014 (RU 2014 4051) e del 2 dic. 2014, in vigore dal 4 dic. 2014 (RU
-2014 4413).
+dell’USAV del 29 mar. 2012 (RU 2012 1607), dell’11 giu. 2012 (RU 2012 3469), del 16
+nov. 2012 (RU 2012 6439), del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013 (RU 2013
+1061), del 26 giu. 2013 (RU 2013 2129), del 14 ago. 2013 (RU 2013 2697), del 30 set.
+2013 (RU 2013 3265), del 6 nov. 2013 (RU 2013 4005), dell’11 nov. 2013 (RU 2013
+4089), del 13 nov. 2013 (RU 2013 4093), dell’11 dic. 2013 (RU 2013 5345), del 7 gen.
+2014 (RU 2014 203), del 24 gen. 2014 (RU 2014 391), del 18 feb. 2014 (RU 2014 509),
+del 13 mar. 2014 (RU 2014 705), del 2 apr. 2014 (RU 2014 873), del 15 mag. 2014 (RU
+2014 1209), del 26 mag. 2014 (RU 2014 1265), del 12 giu. 2014 (RU 2014 1711), del 19
+giu. 2014 (RU 2014 1887), del 15 lug. 2014 (RU 2014 2377), del 16 lug. 2014 (RU 2014
+2379), del 30 lug. 2014 (RU 2014 2469), del 6 ago. 2014 (RU 2014 2497), del 15 set.
+2014 (RU 2014 3017), del 24 set. 2014 (RU 2014 3139), del 7 ott. 2014 (RU 2014 3191),
+del 10 nov. 2014 (RU 2014 4051), del 2 dic. 2014 (RU 2014 4413) e del 10 dic. 2014, in
+vigore dall’11 dic. 2014 (RU 2014 4679).
 
 916.443.106
 
@@ -1221,35 +1221,22 @@ GU L 203 dellʼ11.7.2014, pag. 91.
 
 3. molluschi bivalvi vivi
 
-Decisione 2008/866/CE della Commissione, del 12 novembre
-2008, relativa a misure di emergenza che sospendono le importazioni dal Perù di determinati molluschi bivalvi destinati al
-consumo umano, GU L 307 del 18.11.2008, pag. 9;
+Decisione 2008/866/CE della Commissione, del
+12 novembre 2008, relativa a misure di emergenza che
+sospendono le importazioni dal Perù di determinati molluschi
+bivalvi destinati al consumo umano, GU L 307 del 18.11.2008,
+pag. 9;
 modificata in ultimo dalla decisione di esecuzione
-2013/636/UE, GU L 293 del 5.11.2013, pag. 42.
+2014/874/UE, GU L 349 del 5.12.2014, pag. 63.
 Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione
 sulle importazioni di molluschi bivalvi originari della Turchia
 destinati al consumo umano, GU L 205 dell’1.8.2013, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 840/2014, GU L 231 del 2.8.2014, pag. 3.
 
-18
-
-916.443.106
-
-O sui controlli OITE
-
-Categoria
-
-Testo normativo dell’UE
-
 4. prodotti della pesca e
 dell’acquacoltura
 
-Decisione 2002/249/CE della Commissione, del 27 marzo
-2002, recante misure di protezione nei confronti di alcuni
-prodotti della pesca e dell’acquacoltura destinati al consumo
-umano e importati dal Myanmar, versione della GU L 84 del
-28.3.2002, pag. 73.
 Decisione 2004/225/CE della Commissione, del 2 marzo 2004,
 recante misure di protezione per quanto riguarda alcuni animali
 vivi e prodotti animali originari o provenienti dall’Albania,
@@ -1273,7 +1260,18 @@ sospendono le importazioni dal Perù di determinati molluschi
 bivalvi destinati al consumo umano, GU L 307 del 18.11.2008,
 pag. 9;
 modificata in ultimo dalla decisione di esecuzione
-2013/636/UE, GU L 293 del 5.11.2013, pag. 42.
+2014/874/UE, GU L 349 del 5.12.2014, pag. 63.
+
+18
+
+916.443.106
+
+O sui controlli OITE
+
+Categoria
+
+Testo normativo dell’UE
+
 Decisione 2010/381/UE della Commissione, dell’8 luglio 2010,
 relativa a misure urgenti da applicare alle partite di prodotti
 dell’acquicoltura importati dall’India e destinati al consumo
@@ -1285,7 +1283,6 @@ importazioni di molluschi bivalvi originari della Turchia
 destinati al consumo umano, GU L 205 dell’1.8.2013, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 840/2014, GU L 231 del 2.8.2014, pag. 3.
-
 5. pesci vivi e prodotti
 dell’acquacoltura
 
@@ -1294,16 +1291,6 @@ Regolamento (CE) n. 1252/2008 della Commissione del
 n. 1251/2008 e sospende le importazioni dalla Malaysia nella
 Comunità delle partite di alcuni animali d’acquacoltura,
 versione della GU L 337 del 16.12.2008, pag. 76.
-
-19
-
-916.443.106
-
-Produzione agricola
-
-Categoria
-
-Testo normativo dell’UE
 
 6. derrate alimentari o
 mangimi contenenti latte o
@@ -1351,6 +1338,16 @@ loro sperma, dei loro ovuli e dei loro embrioni provenienti
 dall’Albania, dall’ex Repubblica iugoslava di Macedonia e
 dalla Serbia e Montenegro, versione della GU L 321 del
 6.12.2003, pag. 61.
+
+19
+
+916.443.106
+
+Produzione agricola
+
+Categoria
+
+Testo normativo dell’UE
 
 10. carne equina e prodotti
 a base di carne equina
