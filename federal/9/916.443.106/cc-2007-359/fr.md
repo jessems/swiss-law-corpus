@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2014-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141204-fr-pdf-a.pdf"
+version: "2014-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141211/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141211-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 4 décembre 2014)
+du 16 mai 2007 (Etat le 11 décembre 2014)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -267,8 +267,8 @@ du 15 mai 2014 (RO 2014 1209), du 26 mai 2014 (RO 2014 1265), du 12 juin 2014
 (RO 2014 1711), du 19 juin 2014 (RO 2014 1887), du 15 juil. 2014 (RO 2014 2377), du
 16 juil. 2014 (RO 2014 2379) et du 30 juil. 2014 (RO 2014 2469), du 6 août 2014
 (RO 2014 2497), du 15 sept. 2014 (RO 2014 3017), du 24 sept. 2014 (RO 2014 3139), du
-7 oct. 2014 (RO 2014 3191), du 10 nov. 2014 (RO 2014 4051) et du 2 déc. 2014, en
-vigueur depuis le 4 déc. 2014 (RO 2014 4413).
+7 oct. 2014 (RO 2014 3191), du 10 nov. 2014 (RO 2014 4051), du 2 déc. 2014
+(RO 2014 4413) et du 10 déc. 2014, en vigueur depuis le 11 déc. 2014 (RO 2014 4679).
 
 O du DFI sur les contrôles OITE
 
@@ -1259,7 +1259,7 @@ Décision 2008/866/CE de la Commission du
 consommation humaine en provenance du Pérou, JO L 307 du
 18.11.2008, p. 9;
 modifiée en dernier lieu par la décision d’exécution
-2013/636/UE, JO L 293 du 5.11.2013, p. 42.
+2014/874/UE, JO L 349 du 5.12.2014, p. 63.
 Règlement d’exécution (UE) no 743/2013 de la Commission du
 31 juillet 2013 concernant des mesures de protection sur les
 importations de mollusques bivalves de Turquie destinés à la
@@ -1270,10 +1270,6 @@ no 840/2014, JO L 231 du 2.8.2014, p. 3.
 4. produits de la pêche et
 de l’aquaculture
 
-Décision 2002/249/CEE de la Commission du 27 mars 2002
-relative à certaines mesures de protection à l’égard de certains
-produits de la pêche et de l’aquaculture destinés à la consommation humaine et importés du Myanmar, version du JO L 84
-du 28.3.2002, p. 73.
 Décision 2004/225/CE de la Commission du 2 mars 2004
 relative à des mesures de protection à l’égard de certains
 animaux vivants et produits animaux originaires ou en provenance d’Albanie, version du JO L 68 du 6.3.2004, p. 34.
@@ -1296,28 +1292,28 @@ Décision 2008/866/CE de la Commission du
 la consommation humaine en provenance du Pérou, JO L 307
 du 18.11.2008, p. 9;
 modifiée en dernier lieu par la décision d’exécution
-2013/636/UE, JO L 293 du 5.11.2013, p. 42.
+2014/874/UE, JO L 349 du 5.12.2014, p. 63.
 Décision 2010/381/UE de la Commission du 8 juillet 2010
 relative à des mesures d’urgence applicables aux lots de produits de l’aquaculture importés d’Inde et destinés à la consommation humaine, JO L 174 du 9.7.2010, p. 51;
 modifiée en dernier lieu par la décision d’exécution
 2012/690/UE, JO L 308 du 8.11.2012, p. 21.
-
-18
-
-O du DFI sur les contrôles OITE
-
-Catégorie
-
-916.443.106
-
-Texte législatif de l’UE
-
 Règlement d’exécution (UE) no 743/2013 de la Commission
 du 31 juillet 2013 concernant des mesures de protection sur
 les importations de mollusques bivalves de Turquie destinés
 à la consommation humaine, JO L 205 du 1.8.2013, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 840/2014, JO L 231 du 2.8.2014, p. 3.
+
+18
+
+O du DFI sur les contrôles OITE
+
+916.443.106
+
+Catégorie
+
+Texte législatif de l’UE
+
 5. poissons vivants et
 produits d’aquaculture
 
@@ -1389,16 +1385,6 @@ relative à certaines mesures de protection concernant certains
 chiens, chats et roussettes provenant de Malaisie (péninsule) et
 d’Australie, version du JO L 55 du 25.2.2006, p. 44.
 
-19
-
-916.443.106
-
-Production agricole
-
-Catégorie
-
-Texte législatif de l’UE
-
 12. artiodactyles et équidés;
 aliments pour animaux
 
@@ -1408,23 +1394,24 @@ l’introduction du virus de la fièvre aphteuse dans l’Union à partir
 de l’Algérie, de la Libye, du Maroc et de la Tunisie, version du
 JO L 287 du 1.10.2014, p. 27.
 
-20
-
-O du DFI sur les contrôles OITE
-
-916.443.106
-Annexe 221
-
-21
-
-Abrogée par le ch. II de l’O du DFI du 31 oct. 2008, avec effet au 1er janv. 2009
-(RO 2008 5273).
-
-21
+19
 
 916.443.106
 
 Production agricole
+
+Annexe 221
+
+21
+
+20
+
+Abrogée par le ch. II de l’O du DFI du 31 oct. 2008, avec effet au 1er janv. 2009
+(RO 2008 5273).
+
+916.443.106
+
+O du DFI sur les contrôles OITE
 
 Annexe 322
 (art. 5a)
@@ -1466,8 +1453,6 @@ animaux ou en dehors de la chaîne alimentaire animale et destinés à être exp
 
 23
 
-22
-
 valable
 jusqu’au
 
@@ -1491,17 +1476,16 @@ certains échantillons et articles exemptés des contrôles vétérinaires effec
 frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier lieu
 par le R (UE) no 294/2013, JO L 98 du 6.4.2013, p. 1.
 
-916.443.106
+21
 
-O du DFI sur les contrôles OITE
+916.443.106
 
 Source
 
+Production agricole
+
 valable à
 partir du
-
-valable
-jusqu’au
 
 4.3.2011
 7. Modèle de déclaration 16 pour la déclaration de l’importateur
@@ -1515,11 +1499,14 @@ du règlement (UE) no 142/2011,
 d’amendements et destinés à être expédiés ou à transiter selon
 l’annexe XV du règlement (UE) no 142/2011.
 
-23
+22
+
+valable
+jusqu’au
 
 916.443.106
 
-Production agricole
+O du DFI sur les contrôles OITE
 
 Annexe 424
 (art. 5b)
@@ -1616,8 +1603,6 @@ Tous
 
 24
 
-24
-
 Extraits de malt et préparations
 alimentaires de farines, gruaux,
 semoules, amidons, fécules ou extraits
@@ -1640,9 +1625,11 @@ Introduite par le ch. II de l’O du DFI du 8 avr. 2009, en vigueur depuis le 1e
 (RO 2009 1619). Mise à jour selon le ch. I de l’O de l’OVF du 26 juin 2013, en vigueur
 depuis le 1er juil. 2013 (RO 2013 2129).
 
+23
+
 916.443.106
 
-O du DFI sur les contrôles OITE
+Production agricole
 
 Numéro de tarif
 des douanes
@@ -1736,6 +1723,9 @@ la laiterie
 
 II. Peuvent être importés sans restriction les produits animaux en provenance
 d’Andorre, de Norvège et de Saint-Marin ainsi que les denrées alimentaires suivantes, à condition qu’elles ne contiennent pas de viande:
+
+24
+
 a.
 
 biscuits et petits produits similaires de la biscuiterie;
@@ -1760,11 +1750,9 @@ f.
 
 capsules en gélatine vides;
 
-25
-
 916.443.106
 
-Production agricole
+O du DFI sur les contrôles OITE
 
 g.
 
@@ -1830,8 +1818,6 @@ base de poisson
 excepté les îles Féroé
 et l’Islande
 
-26
-
 Conditions
 
 au maximum 10 kg
@@ -1847,11 +1833,13 @@ entier éviscéré sans
 limitation de poids par
 personne
 
+25
+
 916.443.106
 
-O du DFI sur les contrôles OITE
-
 Produits
+
+Production agricole
 
 Origine
 
@@ -1872,10 +1860,4 @@ sous le ch. I, let. b. et sous-produits
 animaux destinés à l’alimentation
 des animaux de compagnie
 
-27
-
-916.443.106
-
-28
-
-Production agricole
+26

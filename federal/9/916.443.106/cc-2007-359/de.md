@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2014-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141204/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141204-de-pdf-a.pdf"
+version: "2014-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141211/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141211-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 4. Dezember 2014)
+vom 16. Mai 2007 (Stand am 11. Dezember 2014)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -246,7 +246,6 @@ Hygienebedingungen und der Musterveterinärbescheinigungen
 für die Einfuhr bestimmter Fleischerzeugnisse und behandelter
 Mägen, Blasen und Därme für den menschlichen Verzehr aus
 Drittländern sowie zur Aufhebung der Entscheidung
-2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
 
 20
 
@@ -266,8 +265,9 @@ vom 15. Mai 2014 (AS 2014 1209), vom 26. Mai 2014 (AS 2014 1265), vom 12. Juni
 2014 (AS 2014 1711), vom 19. Juni 2014 (AS 2014 1887), vom 15. Juli 2014 (AS 2014
 2377), vom 16. Juli 2014 (AS 2014 2379), vom 30. Juli 2014 (AS 2014 2469), vom 6.
 Aug. 2014 (AS 2014 2497), vom 15. Sept. 2014 (AS 2014 3017), vom 24. Sept. 2014 (AS
-2014 3139), vom 7. Okt. 2014 (AS 2014 3191), vom 10. Nov. 2014 (AS 2014 4051) und
-vom 2. Dez. 2014, in Kraft seit 4. Dez. 2014 (AS 2014 4413).
+2014 3139), vom 7. Okt. 2014 (AS 2014 3191), vom 10. Nov. 2014 (AS 2014 4051), vom
+2. Dez. 2014 (AS 2014 4413) und vom 10. Dez. 2014, in Kraft seit 11. Dez. 2014 (AS
+2014 4679).
 
 916.443.106
 
@@ -277,6 +277,7 @@ Kategorie
 
 EU-Erlass
 
+2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
 zuletzt geändert durch Durchführungsbeschluss 2014/759/EU,
 ABl. L 311 vom 31.10.2014, S. 78.
 Entscheidung 2007/453/EG der Kommission vom
@@ -340,19 +341,19 @@ ABl. L 172 vom 25.6.2013, S. 32.
 Durchführungsbeschluss 2011/630/EU der Kommission vom
 20. September 2011 über die Einfuhr von Rindersperma in die
 Europäische Union, ABl. L 247 vom 24.9.2011, S. 32;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
 
 5
 
 916.443.106
 
-Landwirtschaftliche Produktion
-
 Kategorie
+
+Landwirtschaftliche Produktion
 
 EU-Erlass
 
+zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
+ABl. L 158 vom 10.6.2013, S. 74.
 7. Sperma von Hausschweinen
 
 Durchführungsbeschluss 2012/137/EU der Kommission vom 1.
@@ -415,16 +416,6 @@ vom 17.3.2011, S. 40;
 zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
 ABl. L 175 vom 14.6.2014, S. 32.
 
-12. Landschnecken,
-Froschschenkel, Gelatine,
-Honig und Gelee Royal
-zum menschlichen Verzehr
-
-Entscheidung 2003/812/EG der Kommission vom
-17. November 2003 zur Festlegung der Listen von Drittländern, aus denen die Mitgliedstaaten die Einfuhr von bestimmten Erzeugnissen der Richtlinie 92/118/EWG des Rates zum
-menschlichen Verzehr zulassen, ABl. L 305 vom 22.11.2003,
-S. 17;
-
 6
 
 916.443.106
@@ -435,6 +426,15 @@ Kategorie
 
 EU-Erlass
 
+12. Landschnecken,
+Froschschenkel, Gelatine,
+Honig und Gelee Royal
+zum menschlichen Verzehr
+
+Entscheidung 2003/812/EG der Kommission vom
+17. November 2003 zur Festlegung der Listen von Drittländern, aus denen die Mitgliedstaaten die Einfuhr von bestimmten Erzeugnissen der Richtlinie 92/118/EWG des Rates zum
+menschlichen Verzehr zulassen, ABl. L 305 vom 22.11.2003,
+S. 17;
 zuletzt geändert durch Entscheidung 2006/696/EG,
 ABl. L 295 vom 25.10.2006, S. 1.
 Beschluss 2011/163/EU der Kommission vom 16. März 2011
@@ -443,6 +443,7 @@ Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
 zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
 ABl. L 175 vom 14.6.2014, S. 32.
+
 13. tierische Nebenprodukte
 
 Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments
@@ -482,19 +483,19 @@ Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
-ABl. L 175 vom 14.6.2014, S. 32.
 
 7
 
 916.443.106
 
-Landwirtschaftliche Produktion
-
 Kategorie
+
+Landwirtschaftliche Produktion
 
 EU-Erlass
 
+zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
+ABl. L 175 vom 14.6.2014, S. 32.
 15. Fische, Weichtiere und
 Krebstiere der Aquakultur
 und ihre Erzeugnisse sowie
@@ -1191,34 +1192,31 @@ Entscheidung 2008/866/EG der Kommission vom
 12. November 2008 über Sofortmassnahmen zur Aussetzung
 der Einfuhr bestimmter Muscheln für den menschlichen
 Verzehr aus Peru, ABl. L 307 vom 18.11.2008, S. 9;
-zuletzt geändert durch Durchführungsbeschluss 2013/636/EU,
-ABl. L 293 vom 5.11.2013, S. 42.
-Durchführungsverordnung (EU) Nr. 743/2013 der Kommission vom 31. Juli 2013 mit Schutzmaßnahmen in Bezug auf die
+zuletzt geändert durch Durchführungsbeschluss 2014/874/EU,
+ABl. L 349 vom 5.12.2014, S. 63.
+Durchführungsverordnung (EU) Nr. 743/2013 der Kommission
+vom 31. Juli 2013 mit Schutzmassnahmen in Bezug auf die
 Einfuhr von zum menschlichen Verzehr bestimmten Muscheln
 aus der Türkei, ABl. L 205 vom 1.8.2013, S. 1;
 zuletzt geändert durch Durchführungsverordnung
 (EU) Nr. 840/2014, ABl. L 231 vom 2.8.2014, S. 3.
 
+4. Fischerei- und
+Aquakulturerzeugnisse
+
+Entscheidung 2004/225/EG der Kommission vom
+2. März 2004 über Schutzmassnahmen im Zusammenhang mit
+
 17
 
 916.443.106
 
-Landwirtschaftliche Produktion
-
 Kategorie
+
+Landwirtschaftliche Produktion
 
 EU-Erlass
 
-4. Fischerei- und
-Aquakulturerzeugnisse
-
-Entscheidung 2002/249/EG der Kommission vom
-27. März 2002 über Schutzmassnahmen betreffend bestimmte
-für den menschlichen Verzehr bestimmte Fischerei- und
-Aquakulturerzeugnisse aus Myanmar, Fassung gemäss
-ABl. L 84 vom 28.3.2002, S. 73.
-Entscheidung 2004/225/EG der Kommission vom
-2. März 2004 über Schutzmassnahmen im Zusammenhang mit
 bestimmten lebenden Tieren und tierischen Erzeugnissen mit
 Ursprung in oder Herkunft aus Albanien, Fassung gemäss
 ABl. L 68 vom 6.3.2004, S. 34.
@@ -1241,19 +1239,19 @@ Entscheidung 2008/866/EG der Kommission vom
 12. November 2008 über Sofortmassnahmen zur Aussetzung
 der Einfuhr bestimmter Muscheln für den menschlichen
 Verzehr aus Peru, ABl. L 307 vom 18.11.2008, S. 9;
-zuletzt geändert durch Durchführungsbeschluss 2013/636/EU,
-ABl. L 293 vom 5.11.2013, S. 42.
+zuletzt geändert durch Durchführungsbeschluss 2014/874/EU,
+ABl. L 349 vom 5.12.2014, S. 63.
 Beschluss 2010/381/EU der Kommission vom 8. Juli 2010
 über Sofortmassnahmen für aus Indien eingeführte Sendungen
 mit zum menschlichen Verzehr bestimmten Aquakulturerzeugnissen, ABl. L 174 vom 9.7.2010, S. 51;
 zuletzt geändert durch Durchführungsbeschluss 2012/690/EU,
 ABl. L 308 vom 8.11.2012, S. 21.
-Durchführungsverordnung (EU) Nr. 743/2013 der Kommission vom 31. Juli 2013 mit Schutzmassnahmen in Bezug auf die
+Durchführungsverordnung (EU) Nr. 743/2013 der Kommission
+vom 31. Juli 2013 mit Schutzmassnahmen in Bezug auf die
 Einfuhr von zum menschlichen Verzehr bestimmten Muscheln
 aus der Türkei, ABl. L 205 vom 1.8.2013, S. 1;
 zuletzt geändert durch Durchführungsverordnung
 (EU) Nr. 840/2014, ABl. L 231 vom 2.8.2014, S. 3.
-
 5. lebende Fische und
 Aquakulturerzeugnisse
 
@@ -1261,6 +1259,15 @@ Verordnung (EG) Nr. 1252/2008 der Kommission vom
 12. Dezember 2008 zur Abweichung von der Verordnung (EG)
 Nr. 1251/2008 und zur Aussetzung der Einfuhr von Sendungen
 bestimmter Tiere in Aquakultur aus Malaysia in die Gemeinschaft, Fassung gemäss ABl. L 337 vom 16.12.2008, S. 76.
+
+6. Lebensmittel oder Futtermittel, die Milch oder
+Milcherzeugnisse enthalten
+
+Verordnung (EG) Nr. 1135/2009 der Kommission vom
+25. November 2009 mit Sondervorschriften für die Einfuhr von
+bestimmten Erzeugnissen, deren Ursprung oder Herkunft China
+ist, und zur Aufhebung der Entscheidung 2008/798/EG, Fassung gemäss ABl. L 311 vom 26.11.2009, S. 3, berichtigt in
+ABl. L 161 vom 29.6.2010, S. 12.
 
 18
 
@@ -1271,15 +1278,6 @@ EDAV-Kontrollverordnung
 Kategorie
 
 EU-Erlass
-
-6. Lebensmittel oder Futtermittel, die Milch oder
-Milcherzeugnisse enthalten
-
-Verordnung (EG) Nr. 1135/2009 der Kommission vom
-25. November 2009 mit Sondervorschriften für die Einfuhr von
-bestimmten Erzeugnissen, deren Ursprung oder Herkunft China
-ist, und zur Aufhebung der Entscheidung 2008/798/EG, Fassung gemäss ABl. L 311 vom 26.11.2009, S. 3, berichtigt in
-ABl. L 161 vom 29.6.2010, S. 12.
 
 7. Erzeugnisse tierischen
 Ursprungs, die für die
