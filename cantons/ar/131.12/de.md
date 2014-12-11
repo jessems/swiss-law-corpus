@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "131.12"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/8524/de"
+version: "2014-12-12"
+source: "https://www.lexfind.ch/tolv/8526/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2342"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 
 Gesetz
 über die politischen Rechte
-vom 24. April 1988 (Stand 1. Januar 2011)
+vom 24. April 1988 (Stand 12. Dezember 2014)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
-gestützt auf Art. 22 Abs. 6 der Kantonsverfassung vom 26. April 19081) sowie auf das Bundesgesetz vom 17. Dezember 1976 über die politischen
-Rechte2),
+gestützt auf Art. 22 Abs. 6 der Kantonsverfassung vom 26. April 19081) sowie
+auf das Bundesgesetz vom 17. Dezember 1976 über die politischen Rechte2),
 beschliesst:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -60,7 +60,7 @@ BPR (SR 161.1)
 3)
 vgl. Art. 50 KV (bGS 111.1)
 * vgl. Änderungstabelle am Schluss des Erlasses
-861
+Lf. Nr. / Abl. 861
 2)
 
 1
@@ -74,7 +74,8 @@ Stimmrechtsbescheinigung
 
 1
 
-Zuständig für die Ausstellung der Stimmrechtsbescheinigung sind die Gemeindekanzleien.
+Zuständig für die Ausstellung der Stimmrechtsbescheinigung sind die
+Gemeindekanzleien.
 Art. 4
 1
 
@@ -91,7 +92,8 @@ Wer statt des Heimatscheines einen anderen Ausweis (Heimatausweis, Interimsschei
 nachweist, dass er am Ort, wo der Heimatschein liegt, nicht im Stimmregister eingetragen ist.
 4
 
-Personen mit unselbständigem zivilrechtlichem Wohnsitz können einen eigenen politischen Wohnsitz begründen.
+Personen mit unselbständigem zivilrechtlichem Wohnsitz können einen
+eigenen politischen Wohnsitz begründen.
 Art. 5
 
 Stimmregister
@@ -170,7 +172,9 @@ Art. 9
 
 Bei jeder Urne ist die Stimmabgabe durch wenigstens zwei Mitglieder des
 Zählbüros zu überwachen. Steht die Urne für die vorzeitige oder briefliche
-Stimmabgabe auf der Gemeindekanzlei, genügt die Anwesenheit des Gemeindeschreibers oder einer anderen vom Gemeinderat bezeichneten verantwortlichen Person.
+Stimmabgabe auf der Gemeindekanzlei, genügt die Anwesenheit des
+Gemeindeschreibers oder einer anderen vom Gemeinderat bezeichneten
+verantwortlichen Person.
 Art. 10
 
 Ermittlung der Ergebnisse
@@ -395,16 +399,16 @@ Grundsatz
 
 1
 
-Für die Nationalratswahl gelten die Bestimmungen des Bundesgesetzes 1).
-Ergänzend finden die Vorschriften dieses Gesetzes über die eidgenössischen Abstimmungen und Nationalratswahlen (Art. 20–23) sowie sinngemäss die Vorschriften über die kantonalen Wahlen (Art. 29–30) und die Wahlen
-in den Gemeinden (Art. 32 ff.) Anwendung.
+Für die Nationalratswahl gelten die Bestimmungen des Bundesgesetzes 2).
+Ergänzend finden die Vorschriften dieses Gesetzes über die eidgenössischen Abstimmungen und Nationalratswahlen (Art. 20–23) sowie sinngemäss die Vorschriften über die kantonalen Wahlen (Art. 29–30) und die
+Wahlen in den Gemeinden (Art. 32 ff.) Anwendung.
 Art. 25 *
 
 …
 
 Art. 26 *
 
-Zustellung der Wahlzettel2)
+Zustellung der Wahlzettel3)
 
 1
 
@@ -438,8 +442,8 @@ Grundsatz
 Kantonale Wahlen und Abstimmungen werden in den Gemeinden an der
 Urne durchgeführt.
 
-1)
 2)
+3)
 
 Art. 16 ff., Art. 47 ff. BPR
 Vgl. Art. 48 BPR
@@ -517,9 +521,9 @@ Abstimmungssonntag zuzustellen. Findet ein zweiter Wahlgang statt, kann
 die Zustellfrist wenn nötig bis auf 10 Tage verkürzt werden. *
 2
 
-Das Abstimmungsmaterial ist allen Stimmberechtigten zuzustellen. Die Gemeinderäte können beschliessen, dass das Budget und die Jahresrechnung
-nur an jede Haushaltung versandt werden. Sie haben aber dafür zu sorgen,
-dass Interessenten diese Unterlagen auf der Gemeindekanzlei abholen können.
+Das Abstimmungsmaterial ist allen Stimmberechtigten zuzustellen. Die
+Gemeinderäte können beschliessen, dass das Budget und die Jahresrechnung nur an jede Haushaltung versandt werden. Sie haben aber dafür zu
+sorgen, dass Interessenten diese Unterlagen auf der Gemeindekanzlei abholen können.
 Art. 33
 
 Stimm- und Wahlzettel
@@ -593,10 +597,9 @@ ProtokolI
 
 Über das Ergebnis jeder Wahl und Abstimmung erstellt das Zählbüro ein
 Protokoll, das die Zahl der Stimmberechtigten, der Stimmenden, der leeren,
-ungültigen und gültigen Stimmzettel sowie die Ja- und Nein-Stimmen (bei Initiativen mit Gegenvorschlag auch die Zahl der Stimmen ohne Antwort) bzw.
-bei Wahlen die Namen der Vorgeschlagenen mit den auf sie entfallenden
-Stimmenzahlen angibt. Ausserdem sind die genauen Urnenöffnungszeiten
-zu vermerken.
+ungültigen und gültigen Stimmzettel sowie die Ja- und Nein-Stimmen (bei
+Initiativen mit Gegenvorschlag auch die Zahl der Stimmen ohne Antwort)
+bzw. bei Wahlen die Namen der Vorgeschlagenen mit den auf sie entfallenden Stimmenzahlen angibt. Ausserdem sind die genauen Urnenöffnungszeiten zu vermerken.
 2
 
 Das Protokoll ist vom Präsidenten und vom Aktuar des Zählbüros zu unterzeichnen und unverzüglich der Kantonskanzlei zuzustellen. Die Stimmzettel
@@ -640,8 +643,7 @@ erreicht, so ist gewählt, wer die meisten Stimmen erhalten hat. Wird das absolu
 das relative Mehr entscheidet; neue Wahlvorschläge sind zulässig. Bei Stimmengleichheit ist ein weiterer Wahlgang durchzuführen.
 2
 
-Wer am zweiten Wahlgang teilnehmen will, hat dies bis spätestens am
-Mittwoch nach dem ersten Wahlgang der Gemeindekanzlei mitzuteilen.
+Wer am zweiten Wahlgang teilnehmen will, hat dies bis spätestens am Mittwoch nach dem ersten Wahlgang der Gemeindekanzlei mitzuteilen.
 3
 
 Stehen im zweiten Wahlgang gleich viele Kandidaten oder Kandidatinnen
@@ -669,7 +671,8 @@ c) Wahltermin
 
 2
 
-Tritt im Verlauf des Amtsjahres eine Vakanz ein, so entscheidet der Gemeinderat, ob eine vorzeitige Ergänzungswahl durchzuführen ist.
+Tritt im Verlauf des Amtsjahres eine Vakanz ein, so entscheidet der
+Gemeinderat, ob eine vorzeitige Ergänzungswahl durchzuführen ist.
 Art. 41bis * cbis) Amtsantritt
 1
 
@@ -691,8 +694,8 @@ d) Ämterkonkurrenz
 
 1
 
-Wird jemand in verschiedene Ämter gewählt, die sich gegenseitig ausschliessen, so hat er sich innert drei Tagen für das eine oder das andere Amt zu
-entscheiden.
+Wird jemand in verschiedene Ämter gewählt, die sich gegenseitig ausschliessen, so hat er sich innert drei Tagen für das eine oder das andere Amt
+zu entscheiden.
 2
 
 Werden verwandte Personen in eine Behörde gewählt, der sie nicht gleichzeitig angehören dürfen (Art. 63 KV), so ist die Wahl für jene gültig, die bereits im Amte war. Bei gleichzeitiger Neuwahl gilt als gewählt, wer mehr
@@ -705,8 +708,8 @@ hat die Wahlablehnung vor Ende der Wahl bekanntzugeben; andernfalls ist
 das Amt mindestens während einer Amtsdauer zu versehen.
 2
 
-Der Rücktritt aus kantonalen Behörden ist spätestens bis Ende November,
-der Rücktritt aus dem Kantonsrat und aus kommunalen Behörden ist spätestens bis Ende Januar schriftlich zu erklären.
+Der Rücktritt aus kantonalen Behörden ist spätestens bis Ende September,
+der Rücktritt aus dem Kantonsrat und aus kommunalen Behörden ist spätestens bis Ende November schriftlich zu erklären. *
 3
 
 Zurücktretende bleiben bis zum Amtsantritt der Neugewählten im Amt.
@@ -744,24 +747,33 @@ selbst.
 Ausserrhodische Gesetzessammlung
 
 Art. 46 *
-1
 
 131.12
 
 Verteilung der Kantonsratssitze auf die Gemeinden
 
-Die 65 Kantonsratssitze werden wie folgt auf die Gemeinden verteilt:
+1
 
-1.
-2.
+Die 65 Sitze des Kantonsrates werden nach folgendem Verfahren auf die
+Gemeinden verteilt: *
+a. *
 
-Jede Gemeinde erhält vorab einen Sitz.
-Die restlichen 45 Sitze werden wie folgt verteilt:
-2.1. Die Zahl der Kantonseinwohner wird durch 45 geteilt (= Verhältniszahl). Anschliessend wird die Einwohnerzahl jeder Gemeinde
-durch die Verhältniszahl geteilt. Jeder Gemeinde werden soviele
-zusätzliche Sitze zugewiesen, als die Verhältniszahl in ihrer Einwohnerzahl enthalten ist.
-2.2. Die verbleibenden Sitze werden der Reihe nach auf jene Gemeinden verteilt, die nach der Teilung ihrer Einwohnerzahl durch
-die Verhältniszahl die grössten Restzahlen aufweisen.
+b. *
+
+c. *
+1. *
+2. *
+
+Die Einwohnerzahl jeder Gemeinde wird durch einen Verteilschlüssel
+geteilt. Ist das Teilungsergebnis kleiner als eins, wird es zu eins aufgerundet. Ist es grösser als eins, wird es zur nächstgelegenen ganzen
+Zahl gerundet. Das Ergebnis ist die Sitzzahl der betreffenden Gemeinde.
+Der Regierungsrat bestimmt den Verteilschlüssel so, dass gemäss lit.
+a insgesamt 65 Kantonsratssitze vergeben werden. Er veröffentlicht
+den Verteilschlüssel und die Sitzverteilung im Amtsblatt.
+Kommt es zu gleichwertigen Rundungsmöglichkeiten, so entscheidet
+der Regierungsrat durch Los.
+…
+…
 
 2
 
@@ -780,9 +792,8 @@ Fakultatives Referendum
 
 1
 
-Die Gemeinden können das fakultative Referendum einführen. Das Gemeindereglement legt die erforderliche Unterschriftenzahl fest; im Übrigen
-gelten die Bestimmungen dieses Gesetzes über das fakultative Referendum
-(Art. 61bis–61novies) sinngemäss. *
+Die Gemeinden können das fakultative Referendum einführen. Das
+Gemeindereglement legt die erforderliche Unterschriftenzahl fest; im Übrigen gelten die Bestimmungen dieses Gesetzes über das fakultative Referendum (Art. 61bis–61novies) sinngemäss. *
 2
 
 …*
@@ -799,9 +810,6 @@ Konsultativabstimmungen
 
 Die Gemeinden sind befugt, zur Abklärung grundsätzlicher Fragen unter
 der Bevölkerung Konsultativabstimmungen durchzuführen.
-2
-
-Den Ergebnissen dieser Abstimmungen kommt keinerlei Rechtswirksamkeit zu. Der Beschwerdeweg ist ausgeschlossen.
 
 13
 
@@ -809,6 +817,9 @@ Den Ergebnissen dieser Abstimmungen kommt keinerlei Rechtswirksamkeit zu. Der Be
 
 Ausserrhodische Gesetzessammlung
 
+2
+
+Den Ergebnissen dieser Abstimmungen kommt keinerlei Rechtswirksamkeit zu. Der Beschwerdeweg ist ausgeschlossen.
 3
 
 Der Regierungsrat kann anordnen, dass eine Konsultativabstimmung über
@@ -861,19 +872,21 @@ eingereicht werden (Art. 52 Abs. 1 KV).
 
 Wird mit einer Initiative der Erlass oder die Änderung von Plänen oder Vorschriften verlangt, für die ein Einspracheverfahren vorgeschrieben ist, so ist
 sie nur als allgemeine Anregung zulässig (Art. 106 Abs. 3 KV).
-Art. 51
-1
 
-Einheit der Materie und der Form
-
-Eine Volksinitiative ist nur gültig, wenn die Einheit der Materie und der
-Form gewahrt ist.
 14
 
 Ausserrhodische Gesetzessammlung
 
+Art. 51
+
 131.12
 
+Einheit der Materie und der Form
+
+1
+
+Eine Volksinitiative ist nur gültig, wenn die Einheit der Materie und der
+Form gewahrt ist.
 2
 
 Die Einheit der Materie ist gewahrt, wenn zwischen den einzelnen Teilen
@@ -922,9 +935,6 @@ Unterzeichnung der Liste
 
 Wer eine Volksinitiative unterzeichnen will, muss auf der Unterschriftenliste
 handschriftlich eintragen: Namen, Vornamen, Geburtsjahr und Adresse.
-2
-
-Auf der gleichen Unterschriftenliste dürfen nur Stimmberechtigte der gleichen Gemeinde unterzeichnen.
 
 1)
 
@@ -933,9 +943,13 @@ Vgl. auch Art. 282bis StGB (SR 311.0)
 15
 
 131.12
-Art. 55
 
 Ausserrhodische Gesetzessammlung
+
+2
+
+Auf der gleichen Unterschriftenliste dürfen nur Stimmberechtigte der gleichen Gemeinde unterzeichnen.
+Art. 55
 
 Einreichung; Stimmrechtsbescheinigung
 
@@ -975,7 +989,8 @@ Bei kommunalen Initiativen obliegt die Prüfung im Sinne von Art. 56 Abs. 1
 der Gemeindekanzlei. Über das Zustandekommen entscheidet der Gemeinderat.
 2
 
-Über die Gültigkeit entscheidet der Gemeinderat; in Gemeinden mit Gemeindeparlament liegt der Entscheid beim Parlament.
+Über die Gültigkeit entscheidet der Gemeinderat; in Gemeinden mit
+Gemeindeparlament liegt der Entscheid beim Parlament.
 Art. 58
 
 Rückzug
@@ -989,21 +1004,21 @@ Bei einem ausgearbeiteten Entwurf ist der Rückzug zulässig
 
 a)
 b)
-3
+
+16
 
 im Kanton: bis am 3. Tag nach der zweiten Lesung im Kantonsrat;
 in der Gemeinde: bis am 5. Tag seit der Veröffentlichung des Datums
 der Volksabstimmung.
 
-Der Rückzug ist gültig, wenn er von der Mehrheit der Rückzugsberechtigten beschlossen wurde; er ist zu veröffentlichen.
-
-16
-
 Ausserrhodische Gesetzessammlung
 
-Art. 59 *
-
 131.12
+
+3
+
+Der Rückzug ist gültig, wenn er von der Mehrheit der Rückzugsberechtigten beschlossen wurde; er ist zu veröffentlichen.
+Art. 59 *
 
 Abstimmungsempfehlung; Gegenentwurf
 
@@ -1050,6 +1065,12 @@ Art. 61 *
 
 …
 
+17
+
+131.12
+
+Ausserrhodische Gesetzessammlung
+
 6. Abschnittbis: Fakultatives Referendum *
 
 (6bis.)
@@ -1059,16 +1080,6 @@ Art. 61bis * Grundsatz
 
 Das Referendum kann nach Massgabe der Kantonsverfassung1) ergriffen
 werden.
-1)
-
-Art. 60bis KV
-
-17
-
-131.12
-
-Ausserrhodische Gesetzessammlung
-
 Art. 61ter * Publikation
 1
 
@@ -1091,11 +1102,9 @@ b)
 
 c)
 
-die Gemeinde, in der die Unterzeichnenden politischen Wohnsitz1) haben;
-die Bezeichnung des Beschlusses, über den die Volksabstimmung
-verlangt wird mit dem Datum der Beschlussfassung durch den
-Kantonsrat;
-den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für ein Referendum fälscht (Art. 282 StGB2)).
+die Gemeinde, in der die Unterzeichnenden politischen Wohnsitz2) haben;
+die Bezeichnung des Beschlusses, über den die Volksabstimmung verlangt wird mit dem Datum der Beschlussfassung durch den Kantonsrat;
+den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für ein Referendum fälscht (Art. 282 StGB3)).
 
 2
 
@@ -1107,10 +1116,25 @@ enthalten.
 4
 
 Bei der Kantonskanzlei können Muster einer leeren Unterschriftenliste unentgeltlich bezogen werden.
+
+1)
+
+Art. 60bis KV
+Art. 4
+3)
+SR 311.0
+2)
+
+18
+
+Ausserrhodische Gesetzessammlung
+
+131.12
+
 Art. 61quinquies * Unterschrift
 1
 
-Es können nur Personen unterzeichnen, die in kantonalen Angelegenheiten stimmberechtigt sind3).
+Es können nur Personen unterzeichnen, die in kantonalen Angelegenheiten stimmberechtigt sind2).
 2
 
 Wer ein Referendumsbegehren unterzeichnen will, muss auf der Unterschriftenliste handschriftlich eintragen: Namen, Vornamen, Geburtsjahr und
@@ -1118,21 +1142,7 @@ Adresse.
 3
 
 Auf der gleichen Unterschriftenliste dürfen nur Stimmberechtigte der gleichen Gemeinde unterzeichnen.
-1)
-2)
-3)
-
-18
-
-Art. 4
-SR 311.0
-Vgl. Art. 50 KV und Art. 2 dieses Gesetzes
-
-Ausserrhodische Gesetzessammlung
-
 Art. 61sexies *
-
-131.12
 
 Einreichung
 
@@ -1164,7 +1174,8 @@ Verweigerung der Stimmrechtsbescheinigung
 
 1
 
-Die Stimmrechtsbescheinigung wird verweigert, wenn die Voraussetzungen von Art. 61quinquies nicht erfüllt sind.
+Die Stimmrechtsbescheinigung wird verweigert, wenn die Voraussetzungen
+von Art. 61quinquies nicht erfüllt sind.
 2
 
 Hat eine stimmberechtigte Person mehrmals unterschrieben, wird nur eine
@@ -1172,6 +1183,16 @@ Unterschrift bescheinigt.
 3
 
 Die Verweigerung einer Stimmrechtsbescheinigung ist kurz zu begründen.
+
+2)
+
+Vgl. Art. 50 KV und Art. 2 dieses Gesetzes
+
+19
+
+131.12
+
+Ausserrhodische Gesetzessammlung
 
 Art. 61novies *
 
@@ -1189,17 +1210,11 @@ Der Regierungsrat entscheidet über das Zustandekommen des Referendums, ordnet g
 Ungültig sind:
 
 a)
-
-Unterschriften auf Listen, welche die Erfordernisse nach Art. 61quater
-nicht erfüllen;
-19
-
-131.12
 b)
 c)
 
-Ausserrhodische Gesetzessammlung
-
+Unterschriften auf Listen, welche die Erfordernisse nach Art. 61quater
+nicht erfüllen;
 Unterschriften von Unterzeichnenden, die nicht oder zu Unrecht bescheinigt worden sind;
 Unterschriften auf Listen, die nach Ablauf der Referendumsfrist eingereicht worden sind.
 
@@ -1236,7 +1251,13 @@ Beschwerdeschrift
 
 Die Beschwerdeschrift muss zur Begründung eine kurze Darstellung des
 Sachverhaltes enthalten.
+20
+
+Ausserrhodische Gesetzessammlung
+
 2
+
+131.12
 
 …*
 
@@ -1251,13 +1272,6 @@ Der Regierungsrat entscheidet innert zehn Tagen nach Eingang der Beschwerde.
 
 Stellt er auf Beschwerde hin oder von Amtes wegen Unregelmässigkeiten
 fest, so trifft er, wenn möglich vor Schluss des Wahl- oder Abstimmungsverfahrens, die notwendigen Verfügungen zur Behebung der Mängel.
-
-20
-
-Ausserrhodische Gesetzessammlung
-
-131.12
-
 3
 
 Der Regierungsrat weist Beschwerden ohne nähere Prüfung ab, wenn die
@@ -1266,7 +1280,7 @@ Art. 65bis * Verwaltungsgerichtsbeschwerde
 1
 
 Beschwerdeentscheide des Regierungsrates können innert 30 Tagen mit
-Beschwerde an das Verwaltungsgericht weitergezogen werden.
+Beschwerde an das Obergericht weitergezogen werden.
 2
 
 Die Verwaltungsgerichtsbeschwerde ist ferner zulässig gegen Entscheide
@@ -1291,10 +1305,17 @@ Vollzug
 
 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen
 Vorschriften und Weisungen.
+
+21
+
+131.12
+
+Ausserrhodische Gesetzessammlung
+
 Art. 67bis * Neuwahlen
 1
 
-Nach der Einführung der vierjährigen Amtsdauer 1) finden für die kantonalen
+Nach der Einführung der vierjährigen Amtsdauer1) finden für die kantonalen
 Behörden Neuwahlen statt, soweit dies nicht schon wegen des Ablaufs der
 bisherigen Amtsperiode der Fall ist.
 Art. 68
@@ -1303,39 +1324,32 @@ Vorschriften der Gemeinden
 
 1
 
-Soweit eidgenössisches und kantonales Recht nicht besteht, sind die Gemeinden zum Erlass eigener Vorschriften befugt. Diese bedürfen zu ihrer
+Soweit eidgenössisches und kantonales Recht nicht besteht, sind die
+Gemeinden zum Erlass eigener Vorschriften befugt. Diese bedürfen zu ihrer
 Gültigkeit der Genehmigung des Regierungsrates.
-
-1)
-
-Vgl. Art. 65 KV
-
-21
-
-131.12
 Art. 69
 1
 
-Ausserrhodische Gesetzessammlung
-
 Inkrafttreten; aufgehobenes Recht
 
-Dieses Gesetz tritt mit seiner Genehmigung durch den Bundesrat1) in Kraft.
+Dieses Gesetz tritt mit seiner Genehmigung durch den Bundesrat2) in Kraft.
 
 2
 
 Mit seinem Inkrafttreten sind die Verordnung vom 6. November 1978 über
-die politischen Rechte2) sowie das Gesetz vom 29. April 1894 über die Ausübung der Volksinitiative3) aufgehoben.
+die politischen Rechte3) sowie das Gesetz vom 29. April 1894 über die Ausübung der Volksinitiative4) aufgehoben.
 
 1)
-2)
+
+Vgl. Art. 65 KV
+24. Mai 1988
 3)
+bGS 131.12 (aGS V/760)
+4)
+bGS 132.1 (aGS I/10)
+2)
 
 22
-
-24. Mai 1988
-bGS 131.12 (aGS V/760)
-bGS 132.1 (aGS I/10)
 
 Ausserrhodische Gesetzessammlung
 
@@ -1344,1241 +1358,719 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 28.04.1996
+28.04.1996
+28.04.1996
+28.04.1996
+28.04.1996
+28.04.1996
+28.04.1996
+28.04.1996
+28.04.1996
+28.04.1996
+28.04.1996
+28.04.1996
+28.04.1996
+28.04.1996
+28.04.1996
+28.04.1996
+28.09.1997
+28.09.1997
+28.09.1997
+28.09.1997
+28.09.1997
+28.09.1997
+28.09.1997
+28.09.1997
+28.09.1997
+07.06.1998
+27.09.1998
+27.09.1998
+27.09.1998
+27.09.1998
+27.09.1998
+27.09.1998
+09.09.2002
+09.09.2002
+09.09.2002
+09.09.2002
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
 
 Inkrafttreten
 01.05.1996
+01.05.1996
+01.05.1996
+01.05.1996
+01.05.1996
+01.05.1996
+01.05.1996
+01.05.1996
+01.05.1996
+01.05.1996
+01.05.1996
+01.05.1996
+01.05.1996
+01.05.1996
+01.05.1996
+01.05.1996
+28.09.1997
+28.09.1997
+28.09.1997
+28.09.1997
+28.09.1997
+28.09.1997
+28.09.1997
+28.09.1997
+28.09.1997
+07.06.1998
+01.11.1998
+01.11.1998
+01.11.1998
+01.11.1998
+01.11.1998
+01.11.1998
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
 
 Element
-Änderung
-Art. 1 Abs. 1, c) aufgehoben
-
-28.04.1996
-
-01.05.1996
-
+Art. 1 Abs. 1, c)
 Art. 13
-
-totalrevidiert
-
-28.04.1996
-
-01.05.1996
-
-geändert
-
-28.04.1996
-
-01.05.1996
-
-Art. 15 Abs. 1,
-b)
+Art. 15 Abs. 1, b)
 Art. 31 Abs. 1
-
-28.04.1996
-
-01.05.1996
-
 Art. 32 Abs. 1
-
-geändert
-
-28.04.1996
-
-01.05.1996
-
-aufgehoben
-
-28.04.1996
-
-01.05.1996
-
-Art. 35 Abs. 2,
-a)
+Art. 35 Abs. 2, a)
 Art. 42 Abs. 2
-
-28.04.1996
-
-01.05.1996
-
 Art. 42bis
-
-eingefügt
-
-28.04.1996
-
-01.05.1996
-
 Art. 43
-
-aufgehoben
-
-28.04.1996
-
-01.05.1996
-
 Art. 45
-
-totalrevidiert
-
-28.04.1996
-
-01.05.1996
-
 Art. 46
-
-totalrevidiert
-
-28.04.1996
-
-01.05.1996
-
 Art. 49bis
-
-eingefügt
-
-28.04.1996
-
-01.05.1996
-
 Art. 50
-
-eingefügt
-
-28.04.1996
-
-01.05.1996
-
 Art. 56
-
-totalrevidiert
-
-28.04.1996
-
-01.05.1996
-
 Art. 57
-
-totalrevidiert
-
-28.04.1996
-
-01.05.1996
-
 Art. 59
-
-totalrevidiert
-
-28.09.1997
-
-28.09.1997
-
-Art. 1 Abs. 1, d) geändert
-
-28.09.1997
-
-28.09.1997
-
+Art. 1 Abs. 1, d)
 Art. 1 Abs. 2
-
-aufgehoben
-
-28.09.1997
-
-28.09.1997
-
 Titel 4.
-
-geändert
-
-28.09.1997
-
-28.09.1997
-
 Art. 29
-
-totalrevidiert
-
-28.09.1997
-
-28.09.1997
-
 Art. 30
+Art. 41bis
+Art. 42bis
+Art. 60
+Art. 61
+Art. 41 Abs. 1
+Art. 8 Abs. 1
+Art. 30bis
+Art. 39
+Art. 42bis
+Art. 45
+Art. 67bis
+Art. 63
+Art. 64 Abs. 2
+Art. 65
+Art. 65bis
+Art. 1 Abs. 1, b)
+Art. 23 Abs. 1
+Art. 24
+Art. 25
+Art. 26
+Art. 27
+Titel 3.
+Art. 28
+Art. 30bis Abs. 2
+Art. 47 Abs. 1
+Art. 47 Abs. 2
+Art. 47 Abs. 3
+Titel 6bis.
 
+Änderung
+aufgehoben
 totalrevidiert
-
 geändert
-
 geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+totalrevidiert
+totalrevidiert
+eingefügt
+eingefügt
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+aufgehoben
+geändert
+totalrevidiert
+totalrevidiert
+eingefügt
+totalrevidiert
+totalrevidiert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+totalrevidiert
+eingefügt
+aufgehoben
+aufgehoben
+totalrevidiert
+eingefügt
+aufgehoben
+geändert
+totalrevidiert
+aufgehoben
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
 
 Lf. Nr. / Abl.
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-657 / Abl.
-1997, S. 779
-657 / Abl.
-1997, S. 779
-657 / Abl.
-1997, S. 779
-657 / Abl.
-1997, S. 779
-657 / Abl.
-1997, S. 779
+588 / 1995, S. 889
+588 / 1995, S. 889
+588 / 1995, S. 889
+588 / 1995, S. 889
+588 / 1995, S. 889
+588 / 1995, S. 889
+588 / 1995, S. 889
+588 / 1995, S. 889
+588 / 1995, S. 889
+588 / 1995, S. 889
+588 / 1995, S. 889
+588 / 1995, S. 889
+588 / 1995, S. 889
+588 / 1995, S. 889
+588 / 1995, S. 889
+588 / 1995, S. 889
+657 / 1997, S. 779
+657 / 1997, S. 779
+657 / 1997, S. 779
+657 / 1997, S. 779
+657 / 1997, S. 779
+657 / 1997, S. 779
+657 / 1997, S. 779
+657 / 1997, S. 779
+657 / 1997, S. 779
+673 / 1997, S. 855
+696 / 1998, S. 677
+696 / 1998, S. 677
+696 / 1998, S. 677
+696 / 1998, S. 677
+696 / 1998, S. 677
+696 / 1998, S. 677
+785 / 2002, S. 840
+785 / 2002, S. 840
+785 / 2002, S. 840
+785 / 2002, S. 840
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
 
 23
 
 131.12
-
-Ausserrhodische Gesetzessammlung
-
 Beschluss
-28.09.1997
-
-Inkrafttreten
-28.09.1997
-
-Element
-Art. 41bis
-
-Änderung
-eingefügt
-
-28.09.1997
-
-28.09.1997
-
-Art. 42bis
-
-totalrevidiert
-
-28.09.1997
-
-28.09.1997
-
-Art. 60
-
-totalrevidiert
-
-28.09.1997
-
-28.09.1997
-
-Art. 61
-
-aufgehoben
-
-07.06.1998
-
-07.06.1998
-
-Art. 41 Abs. 1
-
-aufgehoben
-
-27.09.1998
-
-01.11.1998
-
-Art. 8 Abs. 1
-
-geändert
-
-27.09.1998
-
-01.11.1998
-
-Art. 30bis
-
-eingefügt
-
-27.09.1998
-
-01.11.1998
-
-Art. 39
-
-totalrevidiert
-bis
-
-27.09.1998
-
-01.11.1998
-
-Art. 42
-
-27.09.1998
-
-01.11.1998
-
-Art. 45
-
-totalrevidiert
-
-27.09.1998
-
-01.11.1998
-
-Art. 67bis
-
-eingefügt
-
-09.09.2002
-
-01.01.2003
-
-Art. 63
-
-aufgehoben
-
-09.09.2002
-
-01.01.2003
-
-Art. 64 Abs. 2
-
-aufgehoben
-
-09.09.2002
-
-01.01.2003
-
-Art. 65
-
-totalrevidiert
-
-09.09.2002
-
-01.01.2003
-
-Art. 65bis
-
-eingefügt
-
 12.05.2003
-
-01.09.2003
-
-Art. 1 Abs. 1, b) aufgehoben
-
 12.05.2003
-
-01.09.2003
-
-Art. 23 Abs. 1
-
-geändert
-
 12.05.2003
-
-01.09.2003
-
-Art. 24
-
-totalrevidiert
-
 12.05.2003
-
-01.09.2003
-
-Art. 25
-
-aufgehoben
-
 12.05.2003
-
-01.09.2003
-
-Art. 26
-
-totalrevidiert
-
 12.05.2003
-
-01.09.2003
-
-Art. 27
-
-aufgehoben
-
 12.05.2003
-
-01.09.2003
-
-Titel 3.
-
-aufgehoben
-
 12.05.2003
-
-01.09.2003
-
-Art. 28
-
-aufgehoben
+13.09.2010
+13.09.2010
+22.09.2014
+22.09.2014
+22.09.2014
+22.09.2014
+22.09.2014
+22.09.2014
+22.09.2014
 
 24
 
-totalrevidiert
-
-Lf. Nr. / Abl.
-657 / Abl.
-1997, S. 779
-657 / Abl.
-1997, S. 779
-657 / Abl.
-1997, S. 779
-657 / Abl.
-1997, S. 779
-673 / Abl.
-1997, S. 855
-696 / Abl.
-1998, S. 677
-696 / Abl.
-1998, S. 677
-696 / Abl.
-1998, S. 677
-696 / Abl.
-1998, S. 677
-696 / Abl.
-1998, S. 677
-696 / Abl.
-1998, S. 677
-785 / Abl.
-2002, S. 840
-785 / Abl.
-2002, S. 840
-785 / Abl.
-2002, S. 840
-785 / Abl.
-2002, S. 840
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-
 Ausserrhodische Gesetzessammlung
-
-Beschluss
-12.05.2003
 
 Inkrafttreten
 01.09.2003
+01.09.2003
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2011
+01.01.2011
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
 
 Element
-Änderung
-Art. 30bis Abs. 2 geändert
-
-12.05.2003
-
-01.09.2003
-
-Art. 47 Abs. 1
-
-geändert
-
-12.05.2003
-
-01.09.2003
-
-Art. 47 Abs. 2
-
-aufgehoben
-
-12.05.2003
-
-01.09.2003
-
-Art. 47 Abs. 3
-
-aufgehoben
-
-12.05.2003
-
-01.09.2003
-
-Titel 6bis.
-
-eingefügt
-
-12.05.2003
-
-01.09.2003
-
 Art. 61bis
-
-eingefügt
-
-12.05.2003
-
-01.09.2003
-
 Art. 61ter
-
-eingefügt
-
-12.05.2003
-
-01.01.2004
-
 Art. 61quater
-
-eingefügt
-
-quinquies
-
-12.05.2003
-
-01.01.2004
-
-Art. 61
-
-eingefügt
-
-12.05.2003
-
-01.01.2004
-
+Art. 61quinquies
 Art. 61sexies
-
-eingefügt
-
-12.05.2003
-
-01.01.2004
-
 Art. 61septies
-
-eingefügt
-
-12.05.2003
-
-01.01.2004
-
 Art. 61octies
-
-eingefügt
-
-12.05.2003
-
-01.01.2004
-
 Art. 61novies
+Art. 30bis Abs. 1
+Art. 41bis Abs. 1, a)
+Art. 42bis Abs. 2
+Art. 46 Abs. 1
+Art. 46 Abs. 1, a.
+Art. 46 Abs. 1, b.
+Art. 46 Abs. 1, c.
+Art. 46 Abs. 1, 1.
+Art. 46 Abs. 1, 2.
 
+Änderung
 eingefügt
-
-13.09.2010
-
-01.01.2011
-
-Art. 30bis Abs. 1 geändert
-
-13.09.2010
-
-01.01.2011
-
-Art. 41bis Abs.
-1, a)
-
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+
+Lf. Nr. / Abl.
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+1173 / 2010, S. 1124
+1173 / 2010, S. 1124
+1274 / 2014, S. 1017
+1274 / 2014, S. 1017
+1274 / 2014, S. 1017
+1274 / 2014, S. 1017
+1274 / 2014, S. 1017
+1274 / 2014, S. 1017
+1274 / 2014, S. 1017
+
+Ausserrhodische Gesetzessammlung
 
 131.12
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 1 Abs. 1, b)
+Art. 1 Abs. 1, c)
+Art. 1 Abs. 1, d)
+Art. 1 Abs. 2
+Art. 8 Abs. 1
+Art. 13
+Art. 15 Abs. 1, b)
+Art. 23 Abs. 1
+Art. 24
+Art. 25
+Art. 26
+Art. 27
+Titel 3.
+Art. 28
+Titel 4.
+Art. 29
+Art. 30
+Art. 30bis
+Art. 30bis Abs. 1
+Art. 30bis Abs. 2
+Art. 31 Abs. 1
+Art. 32 Abs. 1
+Art. 35 Abs. 2, a)
+Art. 39
+Art. 41 Abs. 1
+Art. 41bis
+Art. 41bis Abs. 1, a)
+Art. 42 Abs. 2
+Art. 42bis
+Art. 42bis
+Art. 42bis
+Art. 42bis Abs. 2
+Art. 43
+Art. 45
+Art. 45
+Art. 46
+Art. 46 Abs. 1
+Art. 46 Abs. 1, a.
+Art. 46 Abs. 1, b.
+Art. 46 Abs. 1, c.
+Art. 46 Abs. 1, 1.
+Art. 46 Abs. 1, 2.
+Art. 47 Abs. 1
+Art. 47 Abs. 2
+Art. 47 Abs. 3
+Art. 49bis
+Art. 50
+Art. 56
+Art. 57
+
+Beschluss
+12.05.2003
+28.04.1996
+28.09.1997
+28.09.1997
+27.09.1998
+28.04.1996
+28.04.1996
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+28.09.1997
+28.09.1997
+28.09.1997
+27.09.1998
+13.09.2010
+12.05.2003
+28.04.1996
+28.04.1996
+28.04.1996
+27.09.1998
+07.06.1998
+28.09.1997
+13.09.2010
+28.04.1996
+28.04.1996
+28.09.1997
+27.09.1998
+22.09.2014
+28.04.1996
+28.04.1996
+27.09.1998
+28.04.1996
+22.09.2014
+22.09.2014
+22.09.2014
+22.09.2014
+22.09.2014
+22.09.2014
+12.05.2003
+12.05.2003
+12.05.2003
+28.04.1996
+28.04.1996
+28.04.1996
+28.04.1996
+
+Inkrafttreten
+01.09.2003
+01.05.1996
+28.09.1997
+28.09.1997
+01.11.1998
+01.05.1996
+01.05.1996
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+28.09.1997
+28.09.1997
+28.09.1997
+01.11.1998
+01.01.2011
+01.09.2003
+01.05.1996
+01.05.1996
+01.05.1996
+01.11.1998
+07.06.1998
+28.09.1997
+01.01.2011
+01.05.1996
+01.05.1996
+28.09.1997
+01.11.1998
+12.12.2014
+01.05.1996
+01.05.1996
+01.11.1998
+01.05.1996
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+01.09.2003
+01.09.2003
+01.09.2003
+01.05.1996
+01.05.1996
+01.05.1996
+01.05.1996
+
+Änderung
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+aufgehoben
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+totalrevidiert
+totalrevidiert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+totalrevidiert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+geändert
+aufgehoben
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+totalrevidiert
+totalrevidiert
+
 Lf. Nr. / Abl.
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-1173 / Abl.
-2010, S. 1124
-1173 / Abl.
-2010, S. 1124
+841 / 2003, S. 578
+588 / 1995, S. 889
+657 / 1997, S. 779
+657 / 1997, S. 779
+696 / 1998, S. 677
+588 / 1995, S. 889
+588 / 1995, S. 889
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+657 / 1997, S. 779
+657 / 1997, S. 779
+657 / 1997, S. 779
+696 / 1998, S. 677
+1173 / 2010, S. 1124
+841 / 2003, S. 578
+588 / 1995, S. 889
+588 / 1995, S. 889
+588 / 1995, S. 889
+696 / 1998, S. 677
+673 / 1997, S. 855
+657 / 1997, S. 779
+1173 / 2010, S. 1124
+588 / 1995, S. 889
+588 / 1995, S. 889
+657 / 1997, S. 779
+696 / 1998, S. 677
+1274 / 2014, S. 1017
+588 / 1995, S. 889
+588 / 1995, S. 889
+696 / 1998, S. 677
+588 / 1995, S. 889
+1274 / 2014, S. 1017
+1274 / 2014, S. 1017
+1274 / 2014, S. 1017
+1274 / 2014, S. 1017
+1274 / 2014, S. 1017
+1274 / 2014, S. 1017
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+588 / 1995, S. 889
+588 / 1995, S. 889
+588 / 1995, S. 889
+588 / 1995, S. 889
 
 25
 
 131.12
-
-Ausserrhodische Gesetzessammlung
-
-Änderungstabelle - Nach Artikel
 Element
-Beschluss
-Art. 1 Abs. 1, b) 12.05.2003
-
-Inkrafttreten
-01.09.2003
-
-Änderung
-aufgehoben
-
-Art. 1 Abs. 1, c) 28.04.1996
-
-01.05.1996
-
-aufgehoben
-
-Art. 1 Abs. 1, d) 28.09.1997
-
-28.09.1997
-
-geändert
-
-Art. 1 Abs. 2
-
-28.09.1997
-
-28.09.1997
-
-aufgehoben
-
-Art. 8 Abs. 1
-
-27.09.1998
-
-01.11.1998
-
-geändert
-
-Art. 13
-
-28.04.1996
-
-01.05.1996
-
-totalrevidiert
-
-Art. 15 Abs. 1,
-b)
-Art. 23 Abs. 1
-
-28.04.1996
-
-01.05.1996
-
-geändert
-
-12.05.2003
-
-01.09.2003
-
-geändert
-
-Art. 24
-
-12.05.2003
-
-01.09.2003
-
-totalrevidiert
-
-Art. 25
-
-12.05.2003
-
-01.09.2003
-
-aufgehoben
-
-Art. 26
-
-12.05.2003
-
-01.09.2003
-
-totalrevidiert
-
-Art. 27
-
-12.05.2003
-
-01.09.2003
-
-aufgehoben
-
-Titel 3.
-
-12.05.2003
-
-01.09.2003
-
-aufgehoben
-
-Art. 28
-
-12.05.2003
-
-01.09.2003
-
-aufgehoben
-
-Titel 4.
-
-28.09.1997
-
-28.09.1997
-
-geändert
-
-Art. 29
-
-28.09.1997
-
-28.09.1997
-
-totalrevidiert
-
-Art. 30
-
-28.09.1997
-
-28.09.1997
-
-totalrevidiert
-
-Art. 30bis
-
-27.09.1998
-
-01.11.1998
-
-eingefügt
-
-Art. 30bis Abs. 1 13.09.2010
-
-01.01.2011
-
-geändert
-
-01.09.2003
-
-geändert
-
-01.05.1996
-
-geändert
-
-Art. 30
-
-bis
-
-Abs. 2 12.05.2003
-
-Art. 31 Abs. 1
+Art. 59
+Art. 60
+Art. 61
+Titel 6bis.
+Art. 61bis
+Art. 61ter
+Art. 61quater
+Art. 61quinquies
+Art. 61sexies
+Art. 61septies
+Art. 61octies
+Art. 61novies
+Art. 63
+Art. 64 Abs. 2
+Art. 65
+Art. 65bis
+Art. 67bis
 
 26
 
-28.04.1996
-
-Lf. Nr. / Abl.
-841 / Abl.
-2003, S. 578
-588 / Abl.
-1995, S. 889
-657 / Abl.
-1997, S. 779
-657 / Abl.
-1997, S. 779
-696 / Abl.
-1998, S. 677
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-657 / Abl.
-1997, S. 779
-657 / Abl.
-1997, S. 779
-657 / Abl.
-1997, S. 779
-696 / Abl.
-1998, S. 677
-1173 / Abl.
-2010, S. 1124
-841 / Abl.
-2003, S. 578
-588 / Abl.
-1995, S. 889
-
 Ausserrhodische Gesetzessammlung
-
-Element
-Art. 32 Abs. 1
 
 Beschluss
 28.04.1996
+28.09.1997
+28.09.1997
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+09.09.2002
+09.09.2002
+09.09.2002
+09.09.2002
+27.09.1998
 
 Inkrafttreten
 01.05.1996
+28.09.1997
+28.09.1997
+01.09.2003
+01.09.2003
+01.09.2003
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.11.1998
 
 Änderung
-geändert
-
-Art. 35 Abs. 2,
-a)
-Art. 39
-
-28.04.1996
-
-01.05.1996
-
+totalrevidiert
+totalrevidiert
 aufgehoben
-
-27.09.1998
-
-01.11.1998
-
-totalrevidiert
-
-Art. 41 Abs. 1
-
-07.06.1998
-
-07.06.1998
-
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
-
-Art. 41bis
-
-28.09.1997
-
-28.09.1997
-
-eingefügt
-
-Art. 41bis Abs.
-1, a)
-Art. 42 Abs. 2
-
-13.09.2010
-
-01.01.2011
-
-geändert
-
-28.04.1996
-
-01.05.1996
-
-geändert
-
-Art. 42bis
-
-28.04.1996
-
-01.05.1996
-
-eingefügt
-
-bis
-
-28.09.1997
-
-28.09.1997
-
-totalrevidiert
-
-Art. 42bis
-
-27.09.1998
-
-01.11.1998
-
-totalrevidiert
-
-Art. 43
-
-28.04.1996
-
-01.05.1996
-
 aufgehoben
-
-Art. 45
-
-28.04.1996
-
-01.05.1996
-
 totalrevidiert
-
-Art. 45
-
-27.09.1998
-
-01.11.1998
-
-totalrevidiert
-
-Art. 46
-
-28.04.1996
-
-01.05.1996
-
-totalrevidiert
-
-Art. 47 Abs. 1
-
-12.05.2003
-
-01.09.2003
-
-geändert
-
-Art. 47 Abs. 2
-
-12.05.2003
-
-01.09.2003
-
-aufgehoben
-
-Art. 47 Abs. 3
-
-12.05.2003
-
-01.09.2003
-
-aufgehoben
-
-Art. 49bis
-
-28.04.1996
-
-01.05.1996
-
 eingefügt
-
-Art. 50
-
-28.04.1996
-
-01.05.1996
-
 eingefügt
-
-Art. 56
-
-28.04.1996
-
-01.05.1996
-
-totalrevidiert
-
-Art. 57
-
-28.04.1996
-
-01.05.1996
-
-totalrevidiert
-
-Art. 59
-
-28.04.1996
-
-01.05.1996
-
-totalrevidiert
-
-Art. 60
-
-28.09.1997
-
-28.09.1997
-
-totalrevidiert
-
-Art. 42
-
-131.12
-Lf. Nr. / Abl.
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-696 / Abl.
-1998, S. 677
-673 / Abl.
-1997, S. 855
-657 / Abl.
-1997, S. 779
-1173 / Abl.
-2010, S. 1124
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-657 / Abl.
-1997, S. 779
-696 / Abl.
-1998, S. 677
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-696 / Abl.
-1998, S. 677
-588 / Abl.
-1995, S. 889
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-588 / Abl.
-1995, S. 889
-657 / Abl.
-1997, S. 779
-
-27
-
-131.12
-
-Ausserrhodische Gesetzessammlung
-
-Element
-Art. 61
-
-Beschluss
-28.09.1997
-
-Inkrafttreten
-28.09.1997
-
-Änderung
-aufgehoben
-
-Titel 6bis.
-
-12.05.2003
-
-01.09.2003
-
-eingefügt
-
-Art. 61bis
-
-12.05.2003
-
-01.09.2003
-
-eingefügt
-
-ter
-
-12.05.2003
-
-01.09.2003
-
-eingefügt
-
-Art. 61quater
-
-12.05.2003
-
-01.01.2004
-
-eingefügt
-
-Art. 61quinquies
-
-12.05.2003
-
-01.01.2004
-
-eingefügt
-
-Art. 61sexies
-
-12.05.2003
-
-01.01.2004
-
-eingefügt
-
-Art. 61septies
-
-12.05.2003
-
-01.01.2004
-
-eingefügt
-
-octies
-
-12.05.2003
-
-01.01.2004
-
-eingefügt
-
-Art. 61novies
-
-12.05.2003
-
-01.01.2004
-
-eingefügt
-
-Art. 63
-
-09.09.2002
-
-01.01.2003
-
-aufgehoben
-
-Art. 64 Abs. 2
-
-09.09.2002
-
-01.01.2003
-
-aufgehoben
-
-Art. 65
-
-09.09.2002
-
-01.01.2003
-
-totalrevidiert
-
-Art. 65bis
-
-09.09.2002
-
-01.01.2003
-
-eingefügt
-
-Art. 67bis
-
-27.09.1998
-
-01.11.1998
-
-eingefügt
-
-Art. 61
-
-Art. 61
-
-28
 
 Lf. Nr. / Abl.
-657 / Abl.
-1997, S. 779
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-841 / Abl.
-2003, S. 578
-785 / Abl.
-2002, S. 840
-785 / Abl.
-2002, S. 840
-785 / Abl.
-2002, S. 840
-785 / Abl.
-2002, S. 840
-696 / Abl.
-1998, S. 677
+588 / 1995, S. 889
+657 / 1997, S. 779
+657 / 1997, S. 779
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+841 / 2003, S. 578
+785 / 2002, S. 840
+785 / 2002, S. 840
+785 / 2002, S. 840
+785 / 2002, S. 840
+696 / 1998, S. 677
